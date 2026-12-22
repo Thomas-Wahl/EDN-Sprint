@@ -16445,3 +16445,1452 @@ x Le traitement attend des symptômes ⇄ Le traitement se fait sans symptôme
 + Le médecin les adresse à la PMI ⇄ Le médecin les adresse à la mairie
 + Ils servent à l’épidémiologie ⇄ Ils servent à l’inscription en crèche
 + Trois certificats sont prévus ⇄ Huit certificats sont prévus
+
+@ r61-suiv-h3-cert1
+= Examens obligatoires de l’enfant : vrai ou faux ? ⇒ Vrai/Faux
+~ Consultations prévues par la loi pour un enfant : vrai ou faux ?
+~ Visites de l’enfant, nombre et suites : vrai ou faux ?
++ Un certificat est rempli au 9e mois ⇄ Un certificat est rempli au 15e mois
++ Un généraliste peut les faire ⇄ Un hôpital doit les faire
+
+@ r61-suiv-x2-aud2
+= Dépistage de la surdité : vrai ou faux ? ⇒ Vrai/Faux
+~ Bébé qui entend mal ? Le repérer : vrai ou faux ?
+~ Tester l’audition d’un petit : vrai ou faux ?
+x Une otite séromuqueuse épargne l’audition ⇄ Une otite séromuqueuse baisse l’audition
+x Un retard de langage se surveille sans test auditif ⇄ Un retard de langage impose un test auditif
+
+@ r61-acch-x2-cu1
+= Contractions utérines pendant le travail : vrai ou faux ? ⇒ Vrai/Faux
+~ Utérus en travail : vrai ou faux ?
+~ Lire une tocométrie : vrai ou faux ?
+x Un relâchement entre deux contractions est inutile ⇄ Un relâchement entre deux contractions oxygène le fœtus
+x L’ocytocine diminue leur fréquence ⇄ L’ocytocine augmente leur fréquence
+
+@ r61-suiv-y2-cyp1
+= Cyphose thoracique de l’enfant : vrai ou faux ? ⇒ Vrai/Faux
+~ Dos rond de l’adolescent : vrai ou faux ?
+~ Enfant qui se tient voûté : vrai ou faux ?
+x La forme posturale se traite par corset ⇄ La forme posturale relève de l’exercice
+x La Scheuermann touche les vertèbres du cou ⇄ La Scheuermann touche les plateaux vertébraux thoraciques
+
+@ r61-ctr-o3-int1
+= Inducteurs enzymatiques et contraception hormonale : vrai ou faux ? ⇒ Vrai/Faux
+~ Rifampicine et pilule : vrai ou faux ?
+~ Médicaments qui rendent la pilule inefficace : vrai ou faux ?
++ La carbamazépine est inductrice ⇄ Le paracétamol est inducteur
++ L’implant perd de son efficacité ⇄ Le SIU au lévonorgestrel perd toute efficacité
+
+@ r61-resp-j3-disc1
+= Responsabilité disciplinaire du médecin : vrai ou faux ? ⇒ Vrai/Faux
+~ Médecin devant l’Ordre : vrai ou faux ?
+~ Faute déontologique, quelle procédure ? Vrai ou faux ?
++ Le blâme est une sanction possible ⇄ L’emprisonnement est une sanction possible
++ La radiation est la peine la plus lourde ⇄ L’amende est la peine la plus lourde
+
+@ r61-gn-q3-pm2
+= Petits maux de grossesse : pyrosis, constipation et signes atypiques, vrai ou faux ? ⇒ Vrai/Faux
+~ Brûlures d’estomac et transit lent d’une femme enceinte : vrai ou faux ?
+~ Désagréments de la grossesse : vrai ou faux ?
+x Un AINS soulage les lombalgies du 3e trimestre ⇄ Le paracétamol soulage les lombalgies du 3e trimestre
+x Des œdèmes du visage sont banals ⇄ Des œdèmes du visage font mesurer la tension
+
+@ r61-iug-j3-col1
+= Colonisation urinaire gravidique : vrai ou faux ? ⇒ Vrai/Faux
+~ Germe urinaire silencieux chez une femme enceinte, que donner ? Vrai ou faux ?
+~ Bactériurie sans signe et grossesse, l’ordonnance : vrai ou faux ?
++ L’amoxicilline convient si le germe est sensible ⇄ Une fluoroquinolone est le premier choix
++ Le traitement attend l’antibiogramme ⇄ Le traitement probabiliste est urgent
+
+@ r61-ivg-h3-min1
+= IVG chez la mineure : vrai ou faux ? ⇒ Vrai/Faux
+~ Avorter avant 18 ans : vrai ou faux ?
+~ Mineure enceinte qui veut interrompre : vrai ou faux ?
++ L’anonymat est garanti ⇄ L’école est prévenue
++ L’acte est pris en charge à 100 % ⇄ L’acte est à la charge de la mineure
+
+@ r61-geno-j3-def1
+= Médecine génomique : vrai ou faux ? ⇒ Vrai/Faux
+~ Lire tout l’ADN pour soigner : vrai ou faux ?
+~ Plan France Médecine Génomique : vrai ou faux ?
++ Les maladies rares en bénéficient ⇄ Les fractures simples en bénéficient
++ Un consentement est recueilli ⇄ Le résultat est public
+
+@ r61-cg-d3-htag1
+= Définition de l’HTA gravidique : vrai ou faux ? ⇒ Vrai/Faux
+~ Tension élevée de la femme enceinte, le vocabulaire : vrai ou faux ?
+~ Hypertension apparue pendant la grossesse : vrai ou faux ?
++ Seuil : 140/90 mmHg ⇄ Seuil : 160/110 mmHg
++ Une prééclampsie peut suivre ⇄ Une prééclampsie est exclue ensuite
+
+@ r61-cg-s2-hta1
+= HTA gravidique : vrai ou faux ? ⇒ Vrai/Faux
+~ Enceinte de 30 SA, 145/92 sans protéinurie : vrai ou faux ?
+~ Hypertension liée à la grossesse : vrai ou faux ?
+x Un IEC est le premier choix ⇄ Le labétalol est un premier choix
+x Un régime sans sel est prescrit ⇄ Le régime sans sel est déconseillé
+
+@ r61-iug-c3-cys2
+= Signes de cystite gravidique : vrai ou faux ? ⇒ Vrai/Faux
+~ Enceinte, envies pressantes et brûlures : vrai ou faux ?
+~ Cystite de la femme enceinte, le tableau : vrai ou faux ?
+x Des frissons l’accompagnent ⇄ Des frissons évoquent une pyélonéphrite
+x Un traitement attend 5 jours ⇄ Un traitement est débuté sans attendre l’antibiogramme
+
+@ r61-iug-i3-cyst1
+= Cystite aiguë gravidique : vrai ou faux ? ⇒ Vrai/Faux
+~ Brûlures en urinant à 20 SA : vrai ou faux ?
+~ Infection urinaire basse et grossesse : vrai ou faux ?
++ Une fosfomycine unique est le premier choix ⇄ Une fluoroquinolone est le premier choix
++ Un ECBU de contrôle est fait ⇄ La bandelette de contrôle suffit
+
+@ r61-cyme-q3-palm1
+= Ménorragies : classer fibrome, adénomyose et trouble de l’hémostase dans PALM-COEIN, vrai ou faux ? ⇒ Vrai/Faux
+~ Règles trop abondantes, lésion ou fonction ? Vrai ou faux ?
+~ Classification FIGO des saignements utérins : vrai ou faux ?
+x Le polype est une cause fonctionnelle ⇄ Le polype est une cause structurelle
+x Le trouble de l’ovulation est une cause structurelle ⇄ Le trouble de l’ovulation est une cause fonctionnelle
+
+@ r61-tpel-h3-tor1
+= Torsion d’annexe : vrai ou faux ? ⇒ Vrai/Faux
+~ Douleur pelvienne brutale, ovaire tordu : vrai ou faux ?
+~ Annexe tordue, les règles : vrai ou faux ?
++ La cœlioscopie se fait en urgence ⇄ La cœlioscopie se fait à froid
++ Un kyste la favorise ⇄ Une ménopause la favorise
+
+@ r61-tpel-o3-dop1
+= Torsion d’annexe et échographie : vrai ou faux ? ⇒ Vrai/Faux
+~ Ovaire tordu, que montre l’image ? Vrai ou faux ?
+~ Échographie d’une douleur pelvienne aiguë : vrai ou faux ?
++ La clinique décide du bloc ⇄ Le Doppler décide du bloc
++ Un tour de spire peut se voir ⇄ Une image en nid d’abeille se voit
+
+@ r61-rfoet-x2-irr1
+= Irradiation diagnostique et grossesse : vrai ou faux ? ⇒ Vrai/Faux
+~ Radio faite avant de se savoir enceinte : vrai ou faux ?
+~ Rayons X et fœtus : vrai ou faux ?
+x Une échographie est irradiante ⇄ Une échographie est sans rayonnement
+x Un cliché thoracique dépasse le seuil malformatif ⇄ Un cliché thoracique reste très en dessous du seuil malformatif
+
+@ r61-rais-j3-exc1
+= Prescrire un examen complémentaire : vrai ou faux ? ⇒ Vrai/Faux
+~ Faut-il demander cet examen ? Vrai ou faux ?
+~ Bien choisir un test : vrai ou faux ?
++ La probabilité avant le test se discute ⇄ Le coût est le premier critère
++ Un résultat peut être faussement rassurant ⇄ Un résultat normal clôt l’enquête
+
+@ r61-cg-n3-fc1
+= Fausse couche du premier trimestre : vrai ou faux ? ⇒ Vrai/Faux
+~ Grossesse arrêtée au premier trimestre : vrai ou faux ?
+~ Perte d’une grossesse débutante : vrai ou faux ?
++ Le misoprostol est une option ⇄ L’oxytocine IV est une option à 7 SA
++ Une anomalie chromosomique est la cause principale ⇄ Un effort physique est la cause principale
+
+@ r61-qs-e3-dpi1
+= Déclarations publiques d’intérêts des experts : règles, vrai ou faux ? ⇒ Vrai/Faux
+~ Expert payé par un laboratoire, quelles obligations ? Vrai ou faux ?
+~ Transparence des experts de santé : vrai ou faux ?
++ La déclaration est mise à jour ⇄ La déclaration est faite une fois pour toutes
++ Un lien d’intérêts diffère d’un conflit d’intérêts ⇄ Un lien d’intérêts interdit toute expertise
+
+@ r61-rfoet-k3-tab1
+= Tabac pendant la grossesse : vrai ou faux ? ⇒ Vrai/Faux
+~ Fumer en étant enceinte : vrai ou faux ?
+~ Cigarette et fœtus : vrai ou faux ?
++ Le poids de naissance diminue ⇄ Le poids de naissance augmente
++ Un substitut nicotinique est possible ⇄ La varénicline est le premier choix
+
+@ r61-ctr-p3-exa1
+= Première consultation de contraception : examens des seins et gynécologique, vrai ou faux ? ⇒ Vrai/Faux
+~ Première demande de pilule, que faut-il examiner ? Vrai ou faux ?
+~ Prescrire une contraception sans examen gynécologique : vrai ou faux ?
+x Un frottis est requis à 17 ans ⇄ Le dépistage du col débute à 25 ans
+x Les antécédents thromboemboliques familiaux sont secondaires ⇄ Les antécédents thromboemboliques familiaux sont recherchés
+
+@ r61-secp-a-par1
+= Médecin traitant et parcours coordonné : vrai ou faux ? ⇒ Évaluer
+~ Consulter sans médecin traitant : vrai ou faux ?
+~ Choisir son médecin et circuler dans les soins : vrai ou faux ?
+x Un enfant est privé de médecin traitant ⇄ Un enfant peut avoir un médecin traitant
+x Le médecin traitant est désigné par la CPAM ⇄ Le médecin traitant est choisi par le patient
+
+@ r61-cyme-i3-spm1
+= Syndrome prémenstruel : vrai ou faux ? ⇒ Vrai/Faux
+~ Irritabilité et seins tendus avant les règles : vrai ou faux ?
+~ Gêne qui revient chaque mois avant les règles : vrai ou faux ?
++ Les symptômes cèdent avec les règles ⇄ Les symptômes débutent avec les règles
++ L’activité physique aide ⇄ Le repos au lit aide
+
+@ r61-ivg-x2-ci1
+= Méthodes d’IVG : vrai ou faux ? ⇒ Vrai/Faux
+~ Interrompre une grossesse, limites de chaque méthode : vrai ou faux ?
+~ IVG et terrain particulier : vrai ou faux ?
+x Un DIU en place est sans importance ⇄ Un DIU en place est retiré avant
+x Un antécédent de césarienne l’interdit ⇄ Un antécédent de césarienne reste compatible
+
+@ r61-iug-i3-pna1
+= Pyélonéphrite aiguë gravidique : vrai ou faux ? ⇒ Vrai/Faux
+~ Enceinte, fièvre et douleur lombaire : vrai ou faux ?
+~ Infection du rein pendant la grossesse : vrai ou faux ?
++ L’hospitalisation est initiale ⇄ Le traitement est ambulatoire d’emblée
++ Une C3G injectable est débutée ⇄ Une fluoroquinolone est débutée
+
+@ r61-amen-m3-iop1
+= Aménorrhée avant 40 ans avec FSH élevée, définition et causes : vrai ou faux ? ⇒ Vrai/Faux
+~ Ovaires éteints à 35 ans : vrai ou faux ?
+~ Ménopause bien avant l’heure : vrai ou faux ?
++ Un syndrome de Turner est recherché ⇄ Un syndrome de Down est recherché
++ Une ostéoporose est à craindre ⇄ Une arthrose est à craindre
+
+@ r61-ctr-c-urg1
+= Contraception d’urgence : vrai ou faux ? ⇒ Vrai/Faux
+~ Rapport non protégé hier : vrai ou faux ?
+~ Rattraper un oubli de préservatif : vrai ou faux ?
+x Le lévonorgestrel agit jusqu’à 5 jours ⇄ L’ulipristal agit jusqu’à 5 jours
+x Une ordonnance est requise en pharmacie ⇄ La délivrance se fait sans ordonnance
+
+@ r61-gn-c-sur2
+= Surveillance d’une grossesse normale : vrai ou faux ? ⇒ Vrai/Faux
+~ Suivi mois par mois d’une grossesse : vrai ou faux ?
+~ Consultations de la femme enceinte : vrai ou faux ?
+x La première consultation attend 20 SA ⇄ La première consultation se fait avant 15 SA
+x La pression artérielle se mesure au dernier trimestre ⇄ La pression artérielle se mesure à chaque visite
+
+@ r61-gn-p-ter2
+= Terme et datation : vrai ou faux ? ⇒ Vrai/Faux
+~ Calculer l’âge d’une grossesse : vrai ou faux ?
+~ Dater une grossesse à l’échographie : vrai ou faux ?
+x La datation se fait sur le poids fœtal ⇄ La datation se fait sur la longueur cranio-caudale
+x La datation est plus sûre à 32 SA ⇄ La datation est plus sûre à 12 SA
+
+@ r61-vsx-i-epi2
+= Violences sexuelles : chiffres et profils, vrai ou faux ? ⇒ Évaluer
+~ Viols et agressions, qui et combien ? Vrai ou faux ?
+~ Agressions sexuelles en France : vrai ou faux ?
+x Le lieu habituel est la rue ⇄ Le lieu habituel est un domicile
+x Les hommes sont la majorité des victimes ⇄ Les femmes sont la majorité des victimes
+
+@ r61-qs-o-iun1
+= Sonde urinaire : vrai ou faux ? ⇒ Évaluer
+~ Prévenir l’infection liée au sondage : vrai ou faux ?
+~ Porter une sonde vésicale : vrai ou faux ?
+x Le système est ouvert chaque jour ⇄ Le système de drainage reste clos
+x La sonde se garde par confort du service ⇄ La sonde se retire dès que possible
+
+@ r61-endm-o-epi1
+= Endométriose : vrai ou faux ? ⇒ Évaluer
+~ Endométriose, combien et à quel âge ? Vrai ou faux ?
+~ Muqueuse utérine hors de l’utérus, repères : vrai ou faux ?
+x Elle débute après la ménopause ⇄ Elle touche la femme en âge de procréer
+x Elle touche 1 femme sur 1 000 ⇄ Elle touche environ 1 femme sur 10
+
+@ r61-rech-h3-nsn1
+= Nombre de sujets nécessaire : vrai ou faux ? ⇒ Vrai/Faux
+~ Combien de patients inclure ? Vrai ou faux ?
+~ Taille d’un essai : vrai ou faux ?
++ Une puissance plus forte l’augmente ⇄ Un risque alpha plus fort l’augmente
++ Une variance plus grande l’augmente ⇄ Une différence attendue plus grande l’augmente
+
+@ r61-rech-w2-inc1
+= Prévalence et incidence : vrai ou faux ? ⇒ Vrai/Faux
+~ Nouveaux cas et cas existants : vrai ou faux ?
+~ Mesurer la fréquence d’une maladie : vrai ou faux ?
+x La prévalence compte les nouveaux cas ⇄ L’incidence compte les nouveaux cas
+x Un traitement qui prolonge la vie baisse la prévalence ⇄ Un traitement qui prolonge la vie augmente la prévalence
+
+@ r61-ssan-a-cesp1
+= CESP : contreparties pour l’étudiant, vrai ou faux ? ⇒ Évaluer
+~ Étudiant payé contre un engagement d’exercice : vrai ou faux ?
+~ Contrat d’engagement de service public : vrai ou faux ?
+x L’allocation est de 5 000 € par mois ⇄ L’allocation est d’environ 1 200 € par mois
+x L’engagement dure 6 mois ⇄ L’engagement dure au moins 2 ans
+
+@ r61-ssan-a-puma1
+= PUMa : conditions et droits, vrai ou faux ? ⇒ Évaluer
+~ Être couvert parce qu’on réside en France : vrai ou faux ?
+~ Protection universelle maladie : vrai ou faux ?
+x Elle dépend du mariage ⇄ Elle est un droit individuel
+x Elle remplace la mutuelle ⇄ Elle couvre la part obligatoire
+
+@ r61-cg-j3-hpp1
+= Prévention de l’hémorragie du post-partum : vrai ou faux ? ⇒ Vrai/Faux
+~ Éviter de trop saigner après l’accouchement : vrai ou faux ?
+~ HPP, la prévenir : vrai ou faux ?
++ Un utérus surdistendu augmente le risque ⇄ Un petit poids fœtal augmente le risque
++ La vessie est vidée ⇄ La vessie est gardée pleine
+
+@ r61-iug-b3-cys1
+= Cystite gravidique : traitement et suivi, vrai ou faux ? ⇒ Vrai/Faux
+~ Femme enceinte, cystite, traiter et contrôler : vrai ou faux ?
+~ Soigner une cystite de la grossesse : vrai ou faux ?
+x Le traitement est inutile sans fièvre ⇄ Le traitement est donné sans attendre
+x Le suivi s’arrête au traitement ⇄ Un ECBU mensuel suit
+
+@ r61-iug-i3-ctrt1
+= Traitement de la cystite gravidique : vrai ou faux ? ⇒ Vrai/Faux
+~ Quel antibiotique pour une cystite de grossesse ? Vrai ou faux ?
+~ Ordonnance d’une femme enceinte avec cystite : vrai ou faux ?
++ La nitrofurantoïne est une alternative ⇄ La ciprofloxacine est la première alternative
++ Un ECBU précède la prise ⇄ Un scanner précède la prise
+
+@ r61-iug-n3-cyst1
+= Cystite aiguë gravidique : traitement, vrai ou faux ? ⇒ Vrai/Faux
+~ Cystite à 10 SA, l’ordonnance : vrai ou faux ?
+~ Infection urinaire basse chez une femme enceinte : vrai ou faux ?
++ La dose est de 3 g de fosfomycine ⇄ La dose est de 500 mg de fosfomycine
++ Un suivi mensuel des urines est organisé ⇄ Un scanner rénal est organisé
+
+@ r61-acch-i-ut1
+= Utérus pendant la grossesse : vrai ou faux ? ⇒ Évaluer
+~ Muscle utérin de la femme enceinte : vrai ou faux ?
+~ Utérus gravide, sa croissance : vrai ou faux ?
+x Le segment inférieur existe dès 8 SA ⇄ Le segment inférieur se forme au 3e trimestre
+x Son débit sanguin diminue ⇄ Son débit sanguin augmente
+
+@ r61-tpel-j3-tum1
+= Tuméfaction pelvienne de la femme : vrai ou faux ? ⇒ Vrai/Faux
+~ Masse du bas-ventre chez une femme : vrai ou faux ?
+~ Palper une masse pelvienne, que penser ? Vrai ou faux ?
++ L’échographie est la première imagerie ⇄ La cœlioscopie est la première imagerie
++ Un globe vésical est éliminé ⇄ Une splénomégalie est éliminée
+
+@ r61-pub-x2-ret1
+= Retard pubertaire : vrai ou faux ? ⇒ Vrai/Faux
+~ Puberté qui tarde : vrai ou faux ?
+~ Garçon de 14 ans sans développement : vrai ou faux ?
+x La radiographie de la main est inutile ⇄ L’âge osseux est estimé
+x Un Turner touche le garçon ⇄ Un Klinefelter touche le garçon
+
+@ r61-cert-l-liv1
+= Signes post-mortem : vrai ou faux ? ⇒ Évaluer
+~ Constater la mort, les signes tardifs : vrai ou faux ?
+~ Lividités, rigidité et refroidissement : vrai ou faux ?
+x La rigidité débute par les pieds ⇄ La rigidité débute par la mâchoire
+x La putréfaction débute au bras ⇄ La putréfaction débute à la fosse iliaque droite
+
+@ r61-rmm-a-acp1
+= Approche centrée sur le patient : vrai ou faux ? ⇒ Évaluer
+~ Écouter le malade autant que la maladie : vrai ou faux ?
+~ Soigner une personne et son histoire : vrai ou faux ?
+x Elle réserve la décision au médecin ⇄ Elle partage la décision
+x Elle ignore le contexte familial ⇄ Elle prend en compte le contexte de vie
+
+@ r61-rmm-y2-em1
+= Entretien motivationnel : vrai ou faux ? ⇒ Vrai/Faux
+~ Aider un patient à vouloir changer : vrai ou faux ?
+~ Motiver sans imposer : vrai ou faux ?
+x Confronter le patient est efficace ⇄ L’ambivalence est explorée
+x Le médecin argumente pour le changement ⇄ Le patient exprime ses propres raisons
+
+@ r61-ethi-e3-dpi1
+= DPI en France : indications et encadrement légal, vrai ou faux ? ⇒ Vrai/Faux
+~ Analyser un embryon avant transfert : vrai ou faux ?
+~ Diagnostic avant implantation : vrai ou faux ?
++ Il est réalisé dans des centres agréés ⇄ Il est réalisé en ville
++ Le couple donne un consentement écrit ⇄ Le généraliste donne son accord écrit
+
+@ r61-sdc-w2-opp1
+= Ordonnance de placement provisoire : vrai ou faux ? ⇒ Vrai/Faux
+~ Protéger un enfant en urgence par la justice : vrai ou faux ?
+~ OPP : vrai ou faux ?
+x Le médecin la signe ⇄ Un magistrat la signe
+x Le juge des enfants est saisi sous 3 mois ⇄ Le juge des enfants est saisi sous 8 jours
+
+@ r61-ifer-z2-ang1
+= Fertilité, fécondité : vrai ou faux ? ⇒ Vrai/Faux
+~ Mots de la reproduction : vrai ou faux ?
+~ Fertile ou fécond ? Vrai ou faux ?
+x La fertilité se mesure en nombre d’enfants ⇄ La fertilité est une aptitude à concevoir
+x La fécondabilité est de 80 % par cycle ⇄ La fécondabilité est d’environ 25 % par cycle
+
+@ r61-scrot-e3-cryp1
+= Cryptorchidie : âge de la chirurgie et risques, vrai ou faux ? ⇒ Vrai/Faux
+~ Bourse vide, quand opérer et pourquoi ? Vrai ou faux ?
+~ Testicule non descendu, suites : vrai ou faux ?
++ La fertilité peut baisser ⇄ La puberté est absente
++ Une descente spontanée est possible avant 6 mois ⇄ Une descente spontanée est habituelle à 4 ans
+
+@ r61-scrot-x2-cry1
+= Cryptorchidie : vrai ou faux ? ⇒ Vrai/Faux
+~ Testicule absent de la bourse : vrai ou faux ?
+~ Garçon opéré d’un testicule ectopique : vrai ou faux ?
+x Un testicule oscillant s’opère ⇄ Un testicule oscillant se surveille
+x Deux testicules absents sont banals ⇄ Deux testicules absents imposent un bilan hormonal
+
+@ r61-resp-w2-err1
+= Erreur médicale : vrai ou faux ? ⇒ Vrai/Faux
+~ Se tromper en soignant : vrai ou faux ?
+~ Erreur, faute et déclaration : vrai ou faux ?
+x Elle équivaut à une faute ⇄ Elle se distingue de la faute
+x La cacher protège le patient ⇄ Le patient en est informé
+
+@ r61-resp-n3-ale1
+= Aléa thérapeutique : indemnisation, vrai ou faux ? ⇒ Vrai/Faux
+~ Accident médical sans faute : vrai ou faux ?
+~ Dommage sans responsable, qui paie ? Vrai ou faux ?
++ La CCI peut être saisie ⇄ Le conseil de l’Ordre indemnise
++ Un arrêt de travail de 6 mois suffit ⇄ Un arrêt de travail d’un mois suffit
+
+@ r61-ssan-l-ine1
+= Inégalités sociales de santé : vrai ou faux ? ⇒ Évaluer
+~ Santé et position sociale : vrai ou faux ?
+~ Vivre moins longtemps quand on est pauvre : vrai ou faux ?
+x Le système de soins explique l’essentiel ⇄ Les conditions de vie expliquent l’essentiel
+x L’écart d’espérance de vie est de 1 an ⇄ L’écart d’espérance de vie est de 13 ans chez l’homme
+
+@ r61-rech-l-jus1
+= Question de recherche : vrai ou faux ? ⇒ Évaluer
+~ Poser le problème avant l’étude : vrai ou faux ?
+~ De l’idée au protocole : vrai ou faux ?
+x Elle se rédige après les résultats ⇄ Elle se rédige avant le recueil
+x Le C de PICO désigne le coût ⇄ Le C de PICO désigne le comparateur
+
+@ r61-algp-g3-tor1
+= Torsion d’annexe et échographie doppler : vrai ou faux ? ⇒ Vrai/Faux
+~ Suspecter un ovaire tordu à l’échographie : vrai ou faux ?
+~ Douleur pelvienne aiguë, image et décision : vrai ou faux ?
++ Un kyste est souvent présent ⇄ Un stérilet est souvent présent
++ Des vomissements l’accompagnent ⇄ Des métrorragies abondantes l’accompagnent
+
+@ r61-iug-w2-col1
+= Colonisation urinaire gravidique : vrai ou faux ? ⇒ Vrai/Faux
+~ Bactéries dans les urines d’une femme enceinte : vrai ou faux ?
+~ ECBU positif et grossesse sans symptôme : vrai ou faux ?
+x Le seuil est de 10³ UFC/mL ⇄ Le seuil est de 10⁵ UFC/mL
+x Le dépistage débute au 8e mois ⇄ Le dépistage débute au 4e mois
+
+@ r61-rfoet-l-rou1
+= Rougeole pendant la grossesse : vrai ou faux ? ⇒ Évaluer
+~ Femme enceinte non immunisée et rougeole : vrai ou faux ?
+~ Morbillivirus et fœtus : vrai ou faux ?
+x Le vaccin se fait pendant la grossesse ⇄ Des immunoglobulines se discutent après contact
+x Une fausse couche est exclue ⇄ Une fausse couche est possible
+
+@ r61-dage-g3-pec1
+= Imagerie d’une douleur abdominale pendant la grossesse : vrai ou faux ? ⇒ Vrai/Faux
+~ Enceinte avec mal au ventre, quelle image ? Vrai ou faux ?
+~ Explorer un abdomen douloureux de femme enceinte : vrai ou faux ?
++ Le rythme cardiaque fœtal est vérifié ⇄ L’amniocentèse est systématique
++ La radiographie du thorax reste possible ⇄ La TEP est l’examen de recours
+
+@ r61-dage-m3-pec1
+= Douleur abdominale aiguë de la femme enceinte : vrai ou faux ? ⇒ Vrai/Faux
+~ Grossesse et ventre aigu, les règles : vrai ou faux ?
+~ Mal de ventre brutal à 28 SA : vrai ou faux ?
++ L’appendice remonte avec l’utérus ⇄ L’appendice descend avec l’utérus
++ La cœlioscopie reste possible ⇄ La chirurgie attend l’accouchement
+
+@ r61-rech-w2-or1
+= Odds ratio dans une étude cas-témoins : vrai ou faux ? ⇒ Vrai/Faux
+~ Lire un OR : vrai ou faux ?
+~ Cas, témoins et OR : vrai ou faux ?
+x Un OR à 1 signe un effet protecteur ⇄ Un OR à 1 signe l’absence d’association
+x Un OR à 0,5 signe un facteur de risque ⇄ Un OR à 0,5 signe un facteur protecteur
+
+@ r61-ifer-j3-spg1
+= Spermogramme : vrai ou faux ? ⇒ Vrai/Faux
+~ Analyser un sperme : vrai ou faux ?
+~ Compter les spermatozoïdes : vrai ou faux ?
++ L’abstinence est de 2 à 7 jours ⇄ L’abstinence est de 3 semaines
++ Une fièvre récente peut l’altérer ⇄ Une fièvre récente l’améliore
+
+@ r61-ifer-w2-bil1
+= Bilan d’infertilité de première intention : vrai ou faux ? ⇒ Vrai/Faux
+~ Couple sans grossesse après un an : vrai ou faux ?
+~ Premiers examens d’un couple infertile : vrai ou faux ?
+x La femme est explorée avant l’homme ⇄ Les deux partenaires sont explorés ensemble
+x L’AMH prédit une grossesse spontanée ⇄ L’AMH évalue la réserve ovarienne
+
+@ r61-rmm-i-rep1
+= Représentations de la maladie : vrai ou faux ? ⇒ Évaluer
+~ Ce que le patient pense de sa maladie : vrai ou faux ?
+~ Croyances d’un malade : vrai ou faux ?
+x Elles suivent la définition médicale ⇄ Elles dépendent de la culture et du vécu
+x Elles sont figées dans le temps ⇄ Elles évoluent dans le temps
+
+@ r61-allm-u2-med1
+= Allaitement, médicaments et infections maternelles : vrai ou faux ? ⇒ Vrai/Faux
+~ Mère qui allaite et ordonnance : vrai ou faux ?
+~ Allaiter en étant malade : vrai ou faux ?
+x Une grippe impose le sevrage ⇄ Une grippe permet l’allaitement
+x La codéine est sûre ⇄ La codéine est à éviter
+
+@ r61-rfoet-e3-roug1
+= Rougeole gravidique : risques maternels et fœtaux, vrai ou faux ? ⇒ Vrai/Faux
+~ Rougeole chez une femme enceinte, quels dangers ? Vrai ou faux ?
+~ Koplik et grossesse : vrai ou faux ?
++ Une pneumonie maternelle est à craindre ⇄ Une surdité fœtale est à craindre
++ Une prématurité est possible ⇄ Une macrosomie est possible
+
+@ r61-rfoet-j3-rub1
+= Femme enceinte non immunisée exposée à la rougeole : vrai ou faux ? ⇒ Vrai/Faux
+~ Enceinte, contact avec un enfant rougeoleux : vrai ou faux ?
+~ Rougeole dans l’entourage d’une femme enceinte : vrai ou faux ?
++ Une IgG présente rassure ⇄ Une IgG présente impose l’isolement
++ La déclaration est obligatoire ⇄ La déclaration est facultative
+
+@ r61-rfoet-j3-toxo1
+= Femme enceinte séronégative pour la toxoplasmose : vrai ou faux ? ⇒ Vrai/Faux
+~ Suivre une femme sans anticorps antitoxoplasme : vrai ou faux ?
+~ Toxoplasme, prévention pendant la grossesse : vrai ou faux ?
++ La viande est bien cuite ⇄ Le poisson est interdit
++ Un gant protège au jardin ⇄ Un masque protège au jardin
+
+@ r61-rfoet-n3-rou1
+= Rougeole et grossesse : prévention, vrai ou faux ? ⇒ Vrai/Faux
+~ Protéger une femme enceinte de la rougeole : vrai ou faux ?
+~ Se protéger de la rougeole avant et pendant la grossesse : vrai ou faux ?
++ Une contraception d’un mois suit le vaccin ⇄ Une contraception d’un an suit le vaccin
++ L’entourage est vacciné ⇄ L’entourage reçoit de l’aciclovir
+
+@ r61-rfoet-x2-tox1
+= Femme enceinte non immunisée contre la toxoplasmose : vrai ou faux ? ⇒ Vrai/Faux
+~ Toxoplasmose et grossesse, sérologie négative : vrai ou faux ?
+~ IgG et IgM négatives chez une femme enceinte : vrai ou faux ?
+x Le risque de transmission baisse avec le terme ⇄ Le risque de transmission augmente avec le terme
+x L’atteinte fœtale est plus grave au 3e trimestre ⇄ L’atteinte fœtale est plus grave au 1er trimestre
+
+@ r61-rmm-t-emp2
+= Empathie : vrai ou faux ? ⇒ Évaluer
+~ Être empathique en consultation : vrai ou faux ?
+~ Accueillir l’émotion d’un patient : vrai ou faux ?
+x Elle revient à ressentir la même peine ⇄ Elle revient à comprendre la peine
+x Elle allonge beaucoup la consultation ⇄ Elle améliore l’adhésion aux soins
+
+@ r61-allm-y2-epi1
+= Allaitement en France : vrai ou faux ? ⇒ Vrai/Faux
+~ Donner le sein en France, chiffres : vrai ou faux ?
+~ Taux et durée d’allaitement : vrai ou faux ?
+x L’OMS conseille 2 mois exclusifs ⇄ L’OMS conseille 6 mois exclusifs
+x La première tétée attend 24 heures ⇄ La première tétée se fait dans l’heure
+
+@ r61-hgen-u2-adm1
+= Adénomyose et son traitement : vrai ou faux ? ⇒ Vrai/Faux
+~ Endomètre dans le muscle utérin : vrai ou faux ?
+~ Règles abondantes et utérus globuleux : vrai ou faux ?
+x L’hystérectomie est la première étape ⇄ L’hystérectomie est le dernier recours
+x La femme de 20 ans est typique ⇄ La femme de 40 ans est typique
+
+@ r61-rfoet-k3-allo1
+= RAI positive en cours de grossesse, dépistage et suivi fœtal : vrai ou faux ? ⇒ Vrai/Faux
+~ Anticorps contre les globules du fœtus : vrai ou faux ?
+~ Femme enceinte à RAI positive : vrai ou faux ?
++ Le génotype RHD fœtal se lit dans le sang maternel ⇄ Le génotype RHD fœtal se lit dans l’urine
++ Une transfusion in utero est possible ⇄ Une dialyse in utero est possible
+
+@ r61-rfoet-x2-rai1
+= Allo-immunisation antiérythrocytaire : vrai ou faux ? ⇒ Vrai/Faux
+~ Incompatibilité rhésus : vrai ou faux ?
+~ Mère RhD négatif, fœtus RhD positif : vrai ou faux ?
+x La première grossesse est la plus à risque ⇄ Les grossesses suivantes sont plus à risque
+x L’injection d’anti-D se fait à 12 SA ⇄ L’injection d’anti-D se fait à 28 SA
+
+@ r61-suiv-t-org1
+= Suivi obligatoire de l’enfant : vrai ou faux ? ⇒ Évaluer
+~ Consultations de l’enfant, qui et où ? Vrai ou faux ?
+~ Rendez-vous de santé des enfants : vrai ou faux ?
+x Un pédiatre est imposé ⇄ Un généraliste convient
+x Le suivi s’arrête à 6 ans ⇄ Le suivi va jusqu’à 16 ans
+
+@ r61-cg-k3-htag1
+= Surveillance d’une HTA gravidique non sévère : vrai ou faux ? ⇒ Vrai/Faux
+~ Suivre une hypertension de grossesse : vrai ou faux ?
+~ 146/94 à 33 SA, quel suivi ? Vrai ou faux ?
++ Une biologie est répétée ⇄ Un scanner est répété
++ Une échographie de croissance est faite ⇄ Une amniocentèse est faite
+
+@ r61-cyme-k3-spa1
+= Spanioménorrhée : vrai ou faux ? ⇒ Vrai/Faux
+~ Règles trop espacées : vrai ou faux ?
+~ Cycles de 50 jours : vrai ou faux ?
++ Une grossesse est éliminée ⇄ Une appendicite est éliminée
++ La prolactine est dosée ⇄ La calcitonine est dosée
+
+@ r61-valp-a-deo2
+= Code de déontologie médicale : vrai ou faux ? ⇒ Évaluer
+~ Règles morales des médecins inscrites dans la loi : vrai ou faux ?
+~ Déontologie du médecin : vrai ou faux ?
+x Il autorise la publicité commerciale ⇄ Il impose le secret professionnel
+x La HAS en juge les manquements ⇄ L’Ordre en juge les manquements
+
+@ r61-ethi-a-don1
+= Prélèvement sur donneur vivant : vrai ou faux ? ⇒ Évaluer
+~ Donner un organe à un proche : vrai ou faux ?
+~ Greffe entre vivants, règles : vrai ou faux ?
+x Le consentement est irrévocable ⇄ Le consentement est révocable à tout moment
+x Le frère en est exclu ⇄ Un ami de longue date peut donner
+
+@ r61-suiv-w2-sou1
+= Surdité permanente néonatale : vrai ou faux ? ⇒ Vrai/Faux
+~ Bébé sourd, quelle prise en charge ? Vrai ou faux ?
+~ Nourrisson malentendant : vrai ou faux ?
+x L’implant attend 10 ans ⇄ L’implant est posé vers 1 an
+x L’orthophonie débute à l’école ⇄ L’orthophonie débute avant 1 an
+
+@ r61-mrar-a-epi1
+= Maladies rares en chiffres : vrai ou faux ? ⇒ Évaluer
+~ Combien de personnes ont une maladie rare ? Vrai ou faux ?
+~ Rareté d’une maladie, repères : vrai ou faux ?
+x Le seuil est de 1 sur 500 ⇄ Le seuil est de 1 sur 2 000
+x Environ 30 000 Français sont touchés ⇄ Environ 3 millions de Français sont touchés
+
+@ r61-rais-a-aid1
+= Aide informatisée à la décision clinique : vrai ou faux ? ⇒ Évaluer
+~ Logiciel qui aide à décider : vrai ou faux ?
+~ Alertes et recommandations à l’écran : vrai ou faux ?
+x Ils remplacent le médecin ⇄ Ils laissent la décision au médecin
+x Ils suppriment les erreurs ⇄ Ils réduisent certaines erreurs
+
+@ r61-rais-l-sup1
+= Supports au raisonnement clinique : vrai ou faux ? ⇒ Évaluer
+~ S’aider d’une liste ou d’un score : vrai ou faux ?
+~ Aides cognitives du médecin : vrai ou faux ?
+x Une check-list est réservée au débutant ⇄ Une check-list sert aussi à l’expert
+x Un score fait seul le diagnostic ⇄ Un score se lit avec la clinique
+
+@ r61-gn-c-pmx3
+= Nausées et vomissements de grossesse : vrai ou faux ? ⇒ Vrai/Faux
+~ Femme enceinte qui vomit : vrai ou faux ?
+~ Vomir au début de la grossesse : vrai ou faux ?
+x Une môle est hors de cause ⇄ Une môle ou des jumeaux les aggravent
+x La métoclopramide est le premier choix ⇄ La doxylamine est un premier choix
+
+@ r61-geno-h3-diag1
+= Diagnostic d’une maladie génétique : vrai ou faux ? ⇒ Vrai/Faux
+~ Suspecter une anomalie génétique, quel chemin ? Vrai ou faux ?
+~ De l’arbre familial au test : vrai ou faux ?
++ Un consentement écrit précède le test ⇄ Un accord de l’employeur précède le test
++ Le caryotype voit les grands remaniements ⇄ Le caryotype voit les mutations ponctuelles
+
+@ r61-qs-a-iun1
+= Sonde urinaire et infection : vrai ou faux ? ⇒ Évaluer
+~ Germes dans l’urine d’un patient sondé : vrai ou faux ?
+~ Bactéries et sonde à demeure : vrai ou faux ?
+x Une antibioprophylaxie suit la pose ⇄ La pose se fait sans antibioprophylaxie
+x Une urine trouble impose un traitement ⇄ Une fièvre impose un ECBU
+
+@ r61-qs-l-bmr1
+= BMR : transmission, vrai ou faux ? ⇒ Évaluer
+~ Bactérie résistante à l’hôpital, comment passe-t-elle ? Vrai ou faux ?
+~ SARM et BLSE dans un service : vrai ou faux ?
+x Le lavage au savon remplace la SHA ⇄ La friction hydroalcoolique est la mesure clé
+x Le porteur sain est non contagieux ⇄ Le porteur sain peut transmettre
+
+@ r61-rfoet-o-vzv2
+= Vaccin varicelle de la femme en âge de procréer : vrai ou faux ? ⇒ Évaluer
+~ Vacciner contre la varicelle avant une grossesse : vrai ou faux ?
+~ Projet de grossesse sans varicelle passée : vrai ou faux ?
+x Le vaccin est inactivé ⇄ Le vaccin est vivant atténué
+x Il se fait enceinte ⇄ Il est contre-indiqué enceinte
+
+@ r61-spp-w2-sur1
+= Surveillance des suites de couches : vrai ou faux ? ⇒ Vrai/Faux
+~ Jours qui suivent l’accouchement : vrai ou faux ?
+~ Accouchée à la maternité, que surveiller ? Vrai ou faux ?
+x Les lochies durent 3 jours ⇄ Les lochies durent 2 à 4 semaines
+x Le baby blues dure un mois ⇄ Le baby blues dure moins de 2 semaines
+
+@ r61-qs-o-pn1
+= Pneumopathie associée aux soins : vrai ou faux ? ⇒ Évaluer
+~ Pneumonie contractée à l’hôpital : vrai ou faux ?
+~ Infection pulmonaire nosocomiale : vrai ou faux ?
+x Le décubitus à plat la prévient ⇄ La tête surélevée la prévient
+x Le pneumocoque domine après 3 semaines ⇄ Les bacilles à Gram négatif dominent après 5 jours
+
+@ r61-cg-t-map1
+= MAP : vrai ou faux ? ⇒ Évaluer
+~ Contractions avant terme : vrai ou faux ?
+~ Risque d’accoucher à 29 SA : vrai ou faux ?
+x Un col long de 35 mm l’affirme ⇄ Un col < 25 mm l’appuie
+x La tocolyse dure 2 semaines ⇄ La tocolyse dure 48 heures
+
+@ r61-rfoet-i-rou1
+= Rougeole pendant la grossesse : vrai ou faux ? ⇒ Évaluer
+~ Femme enceinte qui a la rougeole : vrai ou faux ?
+~ Rougeole maternelle, conséquences : vrai ou faux ?
+x Le nouveau-né en reste indemne ⇄ Le nouveau-né peut avoir une forme grave
+x Un avortement tardif est exclu ⇄ Une mort fœtale est possible
+
+@ r61-qs-l-tra2
+= Principe de transparence : vrai ou faux ? ⇒ Évaluer
+~ Rendre publics les liens et les résultats : vrai ou faux ?
+~ Informer ouvertement les usagers : vrai ou faux ?
+x Le site QualiScope est réservé aux médecins ⇄ Le site QualiScope est ouvert à tous
+x Les avantages versés par l’industrie restent secrets ⇄ Les avantages versés par l’industrie sont publiés
+
+@ r61-valp-l-nor1
+= Normes et valeurs professionnelles : vrai ou faux ? ⇒ Évaluer
+~ Valeur ou norme ? Vrai ou faux ?
+~ Se conduire en professionnel : vrai ou faux ?
+x Les valeurs sont écrites dans la loi ⇄ Les valeurs sont des idéaux
+x La rentabilité est une valeur du soin ⇄ L’altruisme est une valeur du soin
+
+@ r61-ivg-a-cpl1
+= Complications de l’IVG : vrai ou faux ? ⇒ Évaluer
+~ Risques d’une interruption de grossesse : vrai ou faux ?
+~ Suites d’une IVG : vrai ou faux ?
+x Un risque de cancer du sein existe ⇄ Un risque hémorragique existe
+x Le contrôle est inutile ⇄ Un contrôle se fait vers le 15e jour
+
+@ r61-cg-t-hta2
+= Suivi après HTA gravidique : vrai ou faux ? ⇒ Évaluer
+~ Après une grossesse hypertendue : vrai ou faux ?
+~ Mère hypertendue, l’avenir : vrai ou faux ?
+x Le risque cardiovasculaire est normal ⇄ Le risque cardiovasculaire est augmenté
+x La tension se contrôle après 5 ans ⇄ La tension se contrôle à 3 mois
+
+@ r61-suiv-j3-cert1
+= Certificats de santé obligatoires de l’enfant : vrai ou faux ? ⇒ Vrai/Faux
+~ Papiers obligatoires remplis à trois âges : vrai ou faux ?
+~ Trois certificats du petit enfant : vrai ou faux ?
++ Ils accompagnent un examen médical ⇄ Ils accompagnent une radiographie
++ Ils sont couverts par le secret ⇄ Ils sont transmis à l’employeur
+
+@ r61-suiv-n3-cert1
+= Certificats de santé de l’enfant : vrai ou faux ? ⇒ Vrai/Faux
+~ Certificats du jeune enfant, quand et pour qui ? Vrai ou faux ?
+~ Formulaires de santé de la petite enfance : vrai ou faux ?
++ Le médecin les remplit ⇄ La crèche les remplit
++ Les vaccins y figurent ⇄ Les revenus y figurent
+
+@ r61-rfoet-i-vhb2
+= Hépatite B materno-fœtale : vrai ou faux ? ⇒ Évaluer
+~ Mère porteuse du VHB : vrai ou faux ?
+~ AgHBs positif chez une femme enceinte : vrai ou faux ?
+x La césarienne est systématique ⇄ La voie basse est possible
+x Le vaccin attend 2 mois ⇄ Le vaccin se fait à la naissance
+
+@ r61-pub-y2-ppc1
+= Puberté précoce de la fille : vrai ou faux ? ⇒ Vrai/Faux
+~ Développement des seins à 6 ans : vrai ou faux ?
+~ Puberté avancée de la petite fille : vrai ou faux ?
+x L’âge osseux est en retard ⇄ L’âge osseux est avancé
+x La taille finale est augmentée ⇄ La taille finale est réduite
+
+@ r61-amen-r2-iop1
+= Insuffisance ovarienne prématurée : vrai ou faux ? ⇒ Vrai/Faux
+~ Ménopause à 33 ans : vrai ou faux ?
+~ Ovaires en panne avant 40 ans : vrai ou faux ?
+x Une grossesse spontanée est exclue ⇄ Une grossesse spontanée reste possible
+x Un traitement hormonal est inutile ⇄ Un traitement hormonal est donné jusqu’à 51 ans
+
+@ r61-suiv-k3-vis1
+= Dépistage des troubles visuels de l’enfant : vrai ou faux ? ⇒ Vrai/Faux
+~ Bébé qui voit mal ? Le repérer : vrai ou faux ?
+~ Tester la vue d’un petit : vrai ou faux ?
++ Un strabisme après 4 mois est anormal ⇄ Un strabisme à 2 ans est banal
++ L’amblyopie se traite avant 6 ans ⇄ L’amblyopie se traite après 12 ans
+
+@ r61-rais-k3-ther1
+= Logique de la décision thérapeutique : vrai ou faux ? ⇒ Vrai/Faux
+~ Décider de traiter : vrai ou faux ?
+~ Choisir un traitement : vrai ou faux ?
++ Le bénéfice se compare au risque ⇄ Le prix prime sur le bénéfice
++ Les données probantes comptent ⇄ L’ancienneté du médicament décide
+
+@ r61-suiv-a-dnt1
+= Calendrier dentaire : vrai ou faux ? ⇒ Évaluer
+~ Dents de l’enfant : vrai ou faux ?
+~ Éruption dentaire, repères : vrai ou faux ?
+x La première dent sort à 18 mois ⇄ La première dent sort vers 6 mois
+x La première molaire définitive sort à 12 ans ⇄ La première molaire définitive sort à 6 ans
+
+@ r61-ssan-i-css1
+= Complémentaire santé solidaire : vrai ou faux ? ⇒ Évaluer
+~ Mutuelle des petits revenus : vrai ou faux ?
+~ CSS : vrai ou faux ?
+x Elle est réservée aux chômeurs ⇄ Elle dépend des ressources
+x Elle exclut lunettes et dentaire ⇄ Elle couvre lunettes et dentaire
+
+@ r61-ssan-l-soi2
+= Définition OMS et prévention : vrai ou faux ? ⇒ Évaluer
+~ Qu’est-ce que la santé ? Vrai ou faux ?
+~ Santé et prévention, les mots : vrai ou faux ?
+x Le dépistage est une prévention primaire ⇄ Le dépistage est une prévention secondaire
+x Le vaccin est une prévention tertiaire ⇄ Le vaccin est une prévention primaire
+
+@ r61-rech-a-aju1
+= Modèle multivarié : vrai ou faux ? ⇒ Évaluer
+~ Ajuster une analyse : vrai ou faux ?
+~ Régression à plusieurs variables : vrai ou faux ?
+x L’ajustement corrige un biais de sélection ⇄ L’ajustement corrige une confusion mesurée
+x L’ajustement se décide après les résultats ⇄ Les variables sont choisies avant l’analyse
+
+@ r61-rech-a-ome2
+= Données massives en recherche : vrai ou faux ? ⇒ Évaluer
+~ Big data et santé : vrai ou faux ?
+~ Omiques et entrepôts : vrai ou faux ?
+x Le protéome étudie les gènes ⇄ Le transcriptome étudie les ARN
+x La CNIL est absente du circuit ⇄ La CNIL encadre l’usage des données
+
+@ r61-iug-s2-cys1
+= Cystite aiguë gravidique : vrai ou faux ? ⇒ Vrai/Faux
+~ Enceinte, brûlures urinaires sans fièvre : vrai ou faux ?
+~ Cystite et grossesse, l’essentiel : vrai ou faux ?
+x Un traitement de 14 jours est la règle ⇄ Une dose unique convient
+x La bandelette négative clôt l’enquête ⇄ L’ECBU est nécessaire
+
+@ r61-suiv-k3-scol2
+= Imagerie d’une scoliose de l’enfant : vrai ou faux ? ⇒ Vrai/Faux
+~ Dos dévié d’un enfant, quelles images ? Vrai ou faux ?
+~ Cliché du rachis d’une adolescente : vrai ou faux ?
++ L’angle de Cobb la quantifie ⇄ L’angle de Boehler la quantifie
++ Le test de Risser estime la maturité ⇄ Le test de Risser estime la douleur
+
+@ r61-ampx-i-def1
+= Assistance médicale à la procréation : vrai ou faux ? ⇒ Évaluer
+~ AMP, le cadre : vrai ou faux ?
+~ Aider un couple à concevoir, la loi : vrai ou faux ?
+x Les couples de femmes en sont exclus ⇄ Les femmes seules y ont accès
+x Le mariage est exigé ⇄ Le consentement des membres du couple est exigé
+
+@ r61-rmm-k3-info1
+= Facteurs influençant l’information du patient : vrai ou faux ? ⇒ Vrai/Faux
+~ Faire comprendre une information au patient : vrai ou faux ?
+~ Ce que retient un malade : vrai ou faux ?
++ Des mots simples aident ⇄ Des termes techniques aident
++ Un support écrit complète l’oral ⇄ Un support écrit remplace l’oral
+
+@ r61-rfoet-a-tab1
+= Tabac et grossesse : risques, vrai ou faux ? ⇒ Évaluer
+~ Fumeuse enceinte, que dire ? Vrai ou faux ?
+~ Dangers de la cigarette pour le bébé à naître : vrai ou faux ?
+x Le tabac passif est sans effet ⇄ Le tabac passif est nocif
+x La cigarette électronique est validée ⇄ L’accompagnement comportemental est premier
+
+@ r61-rmm-i-emp2
+= Empathie clinique : vrai ou faux ? ⇒ Évaluer
+~ Comprendre sans se confondre avec le patient : vrai ou faux ?
+~ Empathie, ses composantes : vrai ou faux ?
+x Elle équivaut à la sympathie ⇄ Elle se distingue de la sympathie
+x Elle est innée et figée ⇄ Elle s’apprend
+
+@ r61-rmm-l-coping1
+= Ajustement au stress (coping) : vrai ou faux ? ⇒ Évaluer
+~ Faire face à une maladie : vrai ou faux ?
+~ Stratégies d’adaptation au stress : vrai ou faux ?
+x Il est inconscient comme un mécanisme de défense ⇄ Il se distingue des mécanismes de défense
+x L’évitement est la meilleure stratégie à long terme ⇄ Résoudre le problème est une stratégie
+
+@ r61-ethi-j3-dpi1
+= Analyse génétique de l’embryon avant transfert : conditions, vrai ou faux ? ⇒ Vrai/Faux
+~ DPI, le cadre : vrai ou faux ?
+~ Trier des embryons, ce que la loi permet : vrai ou faux ?
++ Une fécondation in vitro est nécessaire ⇄ Une amniocentèse est nécessaire
++ L’anomalie parentale est connue avant ⇄ L’anomalie est recherchée au hasard
+
+@ r61-iug-l-img1
+= Infection urinaire de la femme enceinte : imagerie, vrai ou faux ? ⇒ Évaluer
+~ Enceinte et infectée, faut-il une échographie ? Vrai ou faux ?
+~ Images et pyélonéphrite de grossesse : vrai ou faux ?
+x Un ASP est la première image ⇄ L’échographie est la première image
+x Un uroscanner est de routine ⇄ Un uroscanner reste exceptionnel
+
+@ r61-suiv-t-cal1
+= Examens obligatoires de l’enfant : vrai ou faux ? ⇒ Évaluer
+~ Rythme des visites du nourrisson : vrai ou faux ?
+~ Calendrier des consultations de l’enfant : vrai ou faux ?
+x La première visite se fait à 1 mois ⇄ La première visite se fait dans les 8 jours
+x Une visite est prévue chaque année jusqu’à 18 ans ⇄ Les visites s’espacent après 3 ans
+
+@ r61-resp-j3-alea1
+= Aléa thérapeutique : vrai ou faux ? ⇒ Vrai/Faux
+~ Dommage médical sans fautif : vrai ou faux ?
+~ Se faire indemniser d’un aléa : vrai ou faux ?
++ La solidarité nationale paie ⇄ L’assureur du médecin paie
++ Le dommage est anormal au vu de l’état initial ⇄ Le dommage est prévisible et bénin
+
+@ r61-ethi-t-don2
+= Prélèvement d’organes post mortem : vrai ou faux ? ⇒ Évaluer
+~ Donner ses organes après la mort : vrai ou faux ?
+~ Prélever sur une personne décédée : vrai ou faux ?
+x Une carte de donneur est nécessaire ⇄ Le consentement est présumé
+x L’identité du donneur est révélée ⇄ L’anonymat est respecté
+
+@ r61-rais-a-dyn1
+= Modèle des dynamiques décisionnelles : vrai ou faux ? ⇒ Évaluer
+~ Décider pas à pas : vrai ou faux ?
+~ Décision médicale dans le temps : vrai ou faux ?
+x La décision est un acte isolé ⇄ La décision est un processus
+x Le patient en est absent ⇄ Le patient y participe
+
+@ r61-ethi-a-gen1
+= Tests génétiques : vrai ou faux ? ⇒ Évaluer
+~ Analyser les gènes d’une personne, la loi : vrai ou faux ?
+~ Test génétique, règles : vrai ou faux ?
+x Un test en ligne est légal en France ⇄ Un test en ligne est interdit en France
+x Un mineur sain est testé sur demande ⇄ Un mineur est testé si un bénéfice existe pour lui
+
+@ r61-ethi-l-vul2
+= Vulnérabilité en éthique médicale : vrai ou faux ? ⇒ Évaluer
+~ Personne vulnérable : vrai ou faux ?
+~ Fragilité et éthique : vrai ou faux ?
+x Elle prive du droit de décider ⇄ Elle appelle une protection adaptée
+x Elle se limite au handicap ⇄ Elle peut venir de la précarité
+
+@ r61-dage-n2-dou1
+= Douleur abdominale aiguë pendant la grossesse : vrai ou faux ? ⇒ Vrai/Faux
+~ Mal au ventre et enceinte : vrai ou faux ?
+~ Ventre aigu de la femme enceinte : vrai ou faux ?
+x L’hyperleucocytose signe l’appendicite ⇄ Une hyperleucocytose modérée est physiologique
+x Un AINS est donné au 8e mois ⇄ Le paracétamol est l’antalgique de base
+
+@ r61-cert-i-sig1
+= Signalement au procureur : conditions et levée du secret, vrai ou faux ? ⇒ Évaluer
+~ Prévenir le procureur en tant que médecin : vrai ou faux ?
+~ Soignant qui alerte la justice : vrai ou faux ?
+x L’accord d’un majeur est inutile en règle ⇄ L’accord d’un majeur est requis en règle
+x Le médecin nomme l’auteur ⇄ Le médecin décrit les faits constatés
+
+@ r61-algp-t-bio2
+= Biologie d’une salpingite : vrai ou faux ? ⇒ Évaluer
+~ Prises de sang et prélèvements d’une IGH : vrai ou faux ?
+~ Douleur pelvienne fébrile, quel bilan ? Vrai ou faux ?
+x Le CA 125 fait le diagnostic ⇄ Le gonocoque est recherché
+x La sérologie Chlamydia suffit ⇄ La sérologie Chlamydia a peu d’intérêt
+
+@ r61-acch-i-sdc1
+= Suites de couches normales : vrai ou faux ? ⇒ Évaluer
+~ Après la naissance, corps de la mère : vrai ou faux ?
+~ Post-partum normal : vrai ou faux ?
+x La montée de lait se fait au premier jour ⇄ La montée de lait se fait vers le 3e jour
+x L’utérus est normal à une semaine ⇄ L’utérus est pelvien vers 2 semaines
+
+@ r61-qs-i-acc1
+= Accréditation des médecins de spécialités à risque : vrai ou faux ? ⇒ Évaluer
+~ Chirurgiens et anesthésistes accrédités : vrai ou faux ?
+~ Démarche volontaire de gestion des risques : vrai ou faux ?
+x Elle est réservée aux généralistes ⇄ Elle dure 4 ans
+x Elle est délivrée par l’Ordre ⇄ Elle est délivrée par la HAS
+
+@ r61-rfoet-a-cmv1
+= Infection congénitale à CMV : vrai ou faux ? ⇒ Évaluer
+~ CMV et fœtus : vrai ou faux ?
+~ Cytomégalovirus de la grossesse : vrai ou faux ?
+x L’amniocentèse est faite avant 12 SA ⇄ L’amniocentèse est faite après 17 SA
+x La surdité est exclue ⇄ La surdité est la séquelle type
+
+@ r61-pub-l-ao1
+= Âge osseux sur la radiographie du poignet : vrai ou faux ? ⇒ Évaluer
+~ Estimer la maturité des os : vrai ou faux ?
+~ Radio de la main gauche : vrai ou faux ?
+x Il est avancé dans l’hypothyroïdie ⇄ Il est avancé dans la puberté précoce
+x La main droite est la référence ⇄ L’atlas de Greulich et Pyle est la référence
+
+@ r61-cg-k3-htafr1
+= HTA de la grossesse : vrai ou faux ? ⇒ Vrai/Faux
+~ Hypertension et grossesse en chiffres : vrai ou faux ?
+~ Combien de femmes enceintes hypertendues ? Vrai ou faux ?
++ La première grossesse y expose ⇄ La troisième grossesse y expose
++ La grossesse gémellaire y expose ⇄ Le placenta praevia y expose
+
+@ r61-qs-o-ind1
+= Indépendance de l’expertise : vrai ou faux ? ⇒ Évaluer
+~ Un expert sans parti pris : vrai ou faux ?
+~ Éviter l’influence de l’industrie : vrai ou faux ?
+x Un lien passé est effacé d’office ⇄ Les liens des 5 dernières années sont déclarés
+x Un repas offert est sans enjeu ⇄ Un repas offert est déclaré par l’industriel
+
+@ r61-tpel-a-kys2
+= Kystes ovariens : vrai ou faux ? ⇒ Évaluer
+~ Kyste de l’ovaire, lequel ? Vrai ou faux ?
+~ Tumeur ou kyste de l’ovaire : vrai ou faux ?
+x Un kyste uniloculaire liquidien est suspect ⇄ Une végétation est suspecte
+x Le corps jaune apparaît avant l’ovulation ⇄ Le corps jaune apparaît après l’ovulation
+
+@ r61-qs-l-ster2
+= Pré-désinfection d’un dispositif : vrai ou faux ? ⇒ Évaluer
+~ Avant le lavage des instruments : vrai ou faux ?
+~ Immerger un instrument souillé : vrai ou faux ?
+x Elle remplace la stérilisation ⇄ Elle réduit la charge microbienne
+x Elle attend la fin de journée ⇄ Elle se fait immédiatement
+
+@ r61-ethi-n3-img1
+= IMG : délai et attestations requises, vrai ou faux ? ⇒ Vrai/Faux
+~ Interrompre une grossesse pour raison médicale : vrai ou faux ?
+~ Interruption médicale, qui décide et quand ? Vrai ou faux ?
++ La décision finale revient à la femme ⇄ La décision finale revient au médecin
++ Un péril grave pour la mère l’autorise ⇄ Un projet professionnel l’autorise
+
+@ r61-ethi-x2-img1
+= IMG, conditions légales : vrai ou faux ? ⇒ Vrai/Faux
+~ Interrompre pour anomalie fœtale grave : vrai ou faux ?
+~ Règles d’une IMG : vrai ou faux ?
+x Le délai limite est de 24 SA ⇄ Le délai est sans limite
+x L’accord du conjoint est exigé ⇄ L’accord du conjoint est facultatif
+
+@ r61-qs-t-iso1
+= Infection du site opératoire : vrai ou faux ? ⇒ Évaluer
+~ Cicatrice infectée après chirurgie : vrai ou faux ?
+~ ISO, comment la définir ? Vrai ou faux ?
+x Une rougeur à J1 suffit ⇄ Un écoulement purulent suffit
+x Le rasage la prévient ⇄ La tonte est préférée au rasage
+
+@ r61-msp-i-evsi1
+= Espérance de vie sans incapacité : vrai ou faux ? ⇒ Évaluer
+~ Vivre longtemps sans être limité : vrai ou faux ?
+~ EVSI : vrai ou faux ?
+x Elle dépasse 80 ans à la naissance ⇄ Elle est d’environ 64 ans à la naissance
+x Elle se déduit des décès seuls ⇄ Elle repose aussi sur une enquête déclarative
+
+@ r61-valp-i-ebm2
+= Médecine fondée sur les preuves : vrai ou faux ? ⇒ Évaluer
+~ Soigner selon les preuves : vrai ou faux ?
+~ EBM, ses piliers : vrai ou faux ?
+x L’avis d’un expert prime sur un essai ⇄ Une méta-analyse d’essais prime sur un avis d’expert
+x L’expérience clinique est écartée ⇄ L’expérience clinique est un des piliers
+
+@ r61-corp-a-cli1
+= Corps dans la pratique clinique : vrai ou faux ? ⇒ Évaluer
+~ Examiner un corps avec respect : vrai ou faux ?
+~ Pudeur et examen médical : vrai ou faux ?
+x Un étudiant examine sans accord ⇄ L’accord vaut aussi pour l’étudiant
+x Le silence vaut refus en urgence vitale ⇄ Le geste est expliqué avant
+
+@ r61-rech-t-bp1
+= Informatique et essais cliniques : vrai ou faux ? ⇒ Évaluer
+~ Données d’un essai, les protéger : vrai ou faux ?
+~ Fichier de recherche : vrai ou faux ?
+x Le nom figure dans la base ⇄ Un code remplace le nom
+x Un tableur partagé par e-mail convient ⇄ Un serveur sécurisé convient
+
+@ r61-ssan-a-inc2
+= Incitations conventionnelles : vrai ou faux ? ⇒ Évaluer
+~ Payer autrement les médecins : vrai ou faux ?
+~ ROSP, forfaits et zones : vrai ou faux ?
+x Elles remplacent le paiement à l’acte ⇄ Elles complètent le paiement à l’acte
+x Elles sont fixées par le médecin ⇄ Elles sont négociées avec l’Assurance maladie
+
+@ r61-secp-i-eq1
+= Travail en équipe pluriprofessionnelle : vrai ou faux ? ⇒ Évaluer
+~ Soigner à plusieurs : vrai ou faux ?
+~ Médecin, infirmier, kiné et les autres : vrai ou faux ?
+x Le partage d’informations est libre sans patient ⇄ Le partage d’informations suppose d’avertir le patient
+x Une MSP réunit un seul métier ⇄ Une MSP réunit plusieurs métiers
+
+@ r61-secp-l-rcp1
+= RCP : composition et champ, vrai ou faux ? ⇒ Évaluer
+~ Réunion qui décide d’un traitement : vrai ou faux ?
+~ Décider à plusieurs spécialistes : vrai ou faux ?
+x Elle remplace l’accord du patient ⇄ L’avis est présenté au patient
+x Elle se fait sans trace ⇄ L’avis est noté au dossier
+
+@ r61-cg-e3-bil1
+= Rapport sFlt-1/PlGF dans la prééclampsie : vrai ou faux ? ⇒ Vrai/Faux
+~ Doser des marqueurs placentaires : vrai ou faux ?
+~ Marqueurs angiogéniques et prééclampsie : vrai ou faux ?
++ Le sFlt-1 augmente ⇄ Le PlGF augmente
++ Le placenta en est l’origine ⇄ Le foie fœtal en est l’origine
+
+@ r61-secu-l-lfss1
+= Loi de financement de la Sécurité sociale : vrai ou faux ? ⇒ Évaluer
+~ Budget annuel de la Sécu : vrai ou faux ?
+~ LFSS : vrai ou faux ?
+x Elle est votée tous les 5 ans ⇄ Elle est votée chaque automne
+x Elle fixe le tarif de chaque acte ⇄ Elle fixe l’ONDAM
+
+@ r61-secu-l-ond1
+= ONDAM : vrai ou faux ? ⇒ Évaluer
+~ Objectif annuel de dépenses maladie : vrai ou faux ?
+~ Dépenses de santé votées : vrai ou faux ?
+x Il couvre les retraites ⇄ Il couvre soins de ville et hôpital
+x Il est voté par la HAS ⇄ Il est voté par le Parlement
+
+@ r61-pub-l-crb1
+= Courbe de croissance en puberté précoce : vrai ou faux ? ⇒ Évaluer
+~ Lire la croissance d’une enfant trop vite pubère : vrai ou faux ?
+~ Taille et puberté avancée : vrai ou faux ?
+x La vitesse de croissance baisse ⇄ La vitesse de croissance s’accélère
+x L’âge osseux retarde ⇄ L’âge osseux avance
+
+@ r61-ethi-o-dpi1
+= Diagnostic préimplantatoire : vrai ou faux ? ⇒ Évaluer
+~ DPI : vrai ou faux ?
+~ Embryon testé avant d’être transféré : vrai ou faux ?
+x Il est ouvert à tout couple ⇄ Il est réservé à une maladie grave incurable
+x Il remplace la FIV ⇄ Une FIV avec ICSI le précède
+
+@ r61-pub-l-tan1
+= Classification de Tanner : vrai ou faux ? ⇒ Évaluer
+~ Coter la puberté : vrai ou faux ?
+~ Pilosité, seins et testicules, cotation : vrai ou faux ?
+x S1 correspond au début de la puberté ⇄ S2 correspond au début de la puberté
+x Les règles surviennent à S2 ⇄ Les règles surviennent vers S4
+
+@ r61-cg-i3-hta1
+= HTA pendant la grossesse : vrai ou faux ? ⇒ Vrai/Faux
+~ Traiter une hypertendue enceinte : vrai ou faux ?
+~ Tension et grossesse, l’ordonnance : vrai ou faux ?
++ La nifédipine est possible ⇄ Le valsartan est possible
++ La cible évite une baisse excessive ⇄ La cible est de 100/60
+
+@ r61-ethi-k3-prot1
+= Mise sous protection juridique : vrai ou faux ? ⇒ Vrai/Faux
+~ Protéger un adulte vulnérable : vrai ou faux ?
+~ Tutelle, curatelle, mandat : vrai ou faux ?
++ Le juge fixe une durée ⇄ La mesure est à vie d’office
++ La curatelle assiste ⇄ La curatelle représente
+
+@ r61-tpel-c-epi1
+= Fibromes : hormones et terrain, vrai ou faux ? ⇒ Vrai/Faux
+~ Myomes utérins, qui et pourquoi ? Vrai ou faux ?
+~ Fréquence des tumeurs pelviennes : vrai ou faux ?
+x Ils grossissent après la ménopause ⇄ Ils régressent après la ménopause
+x La dégénérescence maligne est fréquente ⇄ La dégénérescence maligne est exceptionnelle
+
+@ r61-tpel-h-tor1
+= Torsion d’annexe : vrai ou faux ? ⇒ Doppler normal n’élimine pas
+~ Ovaire tordu, les règles d’urgence : vrai ou faux ?
+~ Annexe tordue, que faire ? Vrai ou faux ?
++ La détorsion est faite même tardivement ⇄ L’ovaire violacé est retiré d’emblée
++ L’hCG est dosée avant ⇄ Le CA 125 est dosé avant
+
+@ r61-acch-a-per1
+= Expulsion : mouvements de la tête, vrai ou faux ? ⇒ Évaluer
+~ Tête du bébé qui sort : vrai ou faux ?
+~ Dernier temps de l’accouchement : vrai ou faux ?
+x La tête sort en flexion ⇄ La tête sort par déflexion
+x Le périnée se protège en accélérant ⇄ Le périnée se protège en ralentissant
+
+@ r61-acch-a-tra1
+= Travail obstétrical : vrai ou faux ? ⇒ Évaluer
+~ Phases du travail : vrai ou faux ?
+~ Latence et phase active : vrai ou faux ?
+x La dilatation complète est de 8 cm ⇄ La dilatation complète est de 10 cm
+x Le travail débute à la perte du bouchon ⇄ Le travail débute par des contractions régulières
+
+@ r61-acch-l-eng1
+= Engagement de la présentation : vrai ou faux ? ⇒ Évaluer
+~ Tête engagée ou pas ? Vrai ou faux ?
+~ Entrée du fœtus dans le bassin : vrai ou faux ?
+x Une tête mobile est engagée ⇄ Une tête fixée est engagée
+x Une ventouse se pose avant ⇄ Une ventouse se pose après
+
+@ r61-acch-l-ori1
+= Orientation de la tête fœtale : vrai ou faux ? ⇒ Évaluer
+~ Sens de la tête au toucher vaginal : vrai ou faux ?
+~ OIGA, OIDP et autres variétés : vrai ou faux ?
+x OIDP est la plus fréquente ⇄ OIGA est la plus fréquente
+x Le nez sert de repère au sommet ⇄ Le menton sert de repère à la face
+
+@ r61-rfoet-l-op1
+= Dépendance aux opioïdes et grossesse : vrai ou faux ? ⇒ Évaluer
+~ Enceinte sous méthadone : vrai ou faux ?
+~ Héroïne et grossesse : vrai ou faux ?
+x L’allaitement est interdit sous substitution ⇄ L’allaitement est possible sous substitution
+x Le nouveau-né est indemne de sevrage ⇄ Le nouveau-né est surveillé pour un sevrage
+
+@ r61-rais-a-con2
+= Controverse : vrai ou faux ? ⇒ Évaluer
+~ Débat scientifique public : vrai ou faux ?
+~ Désaccord durable en médecine : vrai ou faux ?
+x Elle se règle par une étude ⇄ Elle dépasse les seuls faits
+x Elle reste entre médecins ⇄ Elle mobilise le public
+
+@ r61-rfoet-a-hsv1
+= Herpès génital en fin de grossesse : vrai ou faux ? ⇒ Évaluer
+~ Vésicules génitales à terme : vrai ou faux ?
+~ HSV et accouchement : vrai ou faux ?
+x La récurrence est plus à risque ⇄ La primo-infection est plus à risque
+x L’aciclovir est contre-indiqué ⇄ L’aciclovir est donné dès 36 SA
+
+@ r61-ivg-l-nb2
+= Épidémiologie de l’IVG en France : vrai ou faux ? ⇒ Évaluer
+~ Combien d’IVG chaque année ? Vrai ou faux ?
+~ IVG en chiffres : vrai ou faux ?
+x Le total est de 50 000 par an ⇄ Le total dépasse 240 000 par an
+x Les mineures sont les plus concernées ⇄ Les 20-29 ans sont les plus concernées
+
+@ r61-secp-l-chk1
+= Check-list « sécurité du patient au bloc » : vrai ou faux ? ⇒ Évaluer
+~ Trois temps de vérification au bloc : vrai ou faux ?
+~ Vérifier avant d’inciser : vrai ou faux ?
+x Elle est remplie après l’opération ⇄ Elle précède aussi l’incision
+x Le chirurgien la remplit seul ⇄ Un coordonnateur l’anime
+
+@ r61-iug-o-pna2
+= Antibiotiques des infections urinaires gravidiques : vrai ou faux ? ⇒ Évaluer
+~ Quel antibiotique quand on est enceinte ? Vrai ou faux ?
+~ Enceinte, urines infectées et antibiogramme : vrai ou faux ?
+x Les cyclines sont sûres au 3e trimestre ⇄ Les cyclines sont évitées dès le 2e trimestre
+x L’amoxicilline est dangereuse ⇄ L’amoxicilline est sûre
+
+@ r61-pub-k3-croi1
+= Croissance pubertaire : vrai ou faux ? ⇒ Vrai/Faux
+~ Grandir à la puberté : vrai ou faux ?
+~ Poussée de croissance : vrai ou faux ?
++ La fille débute plus tôt ⇄ Le garçon débute plus tôt
++ La vitesse atteint 8 à 10 cm par an ⇄ La vitesse atteint 20 cm par an
+
+@ r61-endm-l-phy1
+= Endométriose : mécanisme, vrai ou faux ? ⇒ Évaluer
+~ Pourquoi de l’endomètre hors de l’utérus ? Vrai ou faux ?
+~ Naissance d’une endométriose : vrai ou faux ?
+x Le ligament rond est le premier site ⇄ L’ovaire est un site fréquent
+x La grossesse l’aggrave ⇄ L’aménorrhée soulage
+
+@ r61-rfoet-a-add1
+= Exposition prénatale aux substances : vrai ou faux ? ⇒ Évaluer
+~ Alcool, cannabis et fœtus : vrai ou faux ?
+~ Drogues pendant la grossesse, quels effets ? Vrai ou faux ?
+x Un verre occasionnel est autorisé ⇄ Zéro alcool est la consigne
+x La cocaïne augmente le débit placentaire ⇄ La cocaïne expose à l’hématome rétroplacentaire
+
+@ r61-cyme-l-spm1
+= Syndrome prémenstruel : mécanisme, vrai ou faux ? ⇒ Évaluer
+~ Gêne prémenstruelle, d’où vient-elle ? Vrai ou faux ?
+~ Humeur et cycle : vrai ou faux ?
+x Elle dure tout le cycle ⇄ Elle cède au début des règles
+x La progestérone est effondrée ⇄ Une sensibilité aux hormones est en cause
+
+@ r61-ctr-w-1re-vf
+= Première prescription d’une pilule combinée : vrai ou faux ? ⇒ 2e génération au lévonorgestrel
+~ Choisir une première pilule : vrai ou faux ?
+~ Débuter une pilule estroprogestative : vrai ou faux ?
+x La pilule débute au 14e jour ⇄ La pilule débute au premier jour des règles
+x Le tabac après 35 ans est compatible ⇄ Le tabac après 35 ans est contre-indiquant
+
+@ r61-ctr-w-risquev
+= Contraception chez une femme à risque vasculaire : vrai ou faux ? ⇒ Œstroprogestatifs contre-indiqués si fumeuse après 35 ans
+~ Migraine, tabac et pilule : vrai ou faux ?
+~ Contraception et artères : vrai ou faux ?
+x Le patch combiné est plus sûr ⇄ Le patch combiné a le même risque
+x Une TVP passée est compatible ⇄ Une TVP passée contre-indique l’estrogène
+
+@ r61-ssan-c-dem1
+= Numerus apertus et féminisation des médecins : vrai ou faux ? ⇒ Vrai/Faux
+~ Combien de médecins en France ? Vrai ou faux ?
+~ Démographie médicale : vrai ou faux ?
+x L’âge moyen est de 38 ans ⇄ L’âge moyen est d’environ 50 ans
+x La répartition est homogène ⇄ La répartition est inégale
+
+@ r61-acch-i-pou1
+= Poussée pendant l’accouchement : vrai ou faux ? ⇒ Évaluer
+~ Pousser pour faire naître : vrai ou faux ?
+~ Efforts expulsifs : vrai ou faux ?
+x La poussée dure 5 heures ⇄ La poussée dure souvent moins d’une heure
+x La vessie pleine aide ⇄ La vessie est vidée
+
+@ r61-ethi-j3-img1
+= IMG pour motif fœtal ou maternel, terme et avis requis : vrai ou faux ? ⇒ Vrai/Faux
+~ IMG selon le motif : vrai ou faux ?
+~ Interrompre pour danger maternel ou fœtal : vrai ou faux ?
++ Le couple rencontre l’équipe ⇄ Le couple consulte un juge
++ Une clause de conscience existe ⇄ Un quota par centre existe
+
+@ r61-valp-c-sta2
+= Exercice des professionnels de santé : vrai ou faux ? ⇒ Vrai/Faux
+~ Libéral, salarié ou hospitalier : vrai ou faux ?
+~ Modes d’exercice d’un médecin : vrai ou faux ?
+x Le salarié perd son indépendance de prescription ⇄ Le salarié garde son indépendance de prescription
+x L’hospitalier est dispensé de secret ⇄ Le secret s’impose à l’hospitalier
+
+@ r61-ssan-a-cnam2
+= Financement de la Sécurité sociale : vrai ou faux ? ⇒ Évaluer
+~ Argent de la Sécu : vrai ou faux ?
+~ D’où vient l’argent de l’Assurance maladie ? Vrai ou faux ?
+x La TVA en est la seule source ⇄ Cotisations et CSG la financent
+x La CNAM relève d’un seul département ⇄ La CNAM est nationale
+
+@ r61-ssan-y2-com1
+= Communes et santé : vrai ou faux ? ⇒ Vrai/Faux
+~ Rôle du maire en santé : vrai ou faux ?
+~ Mairie et hygiène publique : vrai ou faux ?
+x Le maire dirige l’ARS ⇄ Le maire prend des mesures en cas d’épidémie
+x La commune gère la PMI ⇄ Le département gère la PMI
+
+@ r61-ssan-y2-fin1
+= Financement de la santé en France : vrai ou faux ? ⇒ Vrai/Faux
+~ Qui paie les soins ? Vrai ou faux ?
+~ Dépenses de santé, les parts : vrai ou faux ?
+x L’Assurance maladie paie 40 % ⇄ L’Assurance maladie paie près de 80 %
+x L’hôpital est le plus petit poste ⇄ L’hôpital est le premier poste
+
+@ r61-corp-l-dim1
+= Corps et normes sociales : vrai ou faux ? ⇒ Évaluer
+~ Image du corps et société : vrai ou faux ?
+~ Corps idéal et regard des autres : vrai ou faux ?
+x Les normes sont fixes dans l’histoire ⇄ Les normes changent selon l’époque
+x Le poids est sans jugement social ⇄ Le poids est objet de jugement social
+
+@ r61-rfoet-a-alm1
+= Alcool et grossesse : vrai ou faux ? ⇒ Évaluer
+~ Boire enceinte : vrai ou faux ?
+~ Alcool et cerveau du fœtus : vrai ou faux ?
+x La bière est sans danger ⇄ Chaque boisson alcoolisée compte
+x Le risque se limite au 1er trimestre ⇄ Le risque existe à chaque trimestre
+
+@ r61-rais-e3-dec1
+= Analyse décisionnelle formelle : vrai ou faux ? ⇒ Vrai/Faux
+~ Arbre de décision chiffré : vrai ou faux ?
+~ Comparer deux stratégies par le calcul : vrai ou faux ?
++ Un arbre représente les options ⇄ Un funnel plot représente les options
++ L’utilité va de 0 à 1 ⇄ L’utilité s’exprime en euros
+
+@ r61-tlms-k3-eval1
+= Évaluation de la télémédecine : vrai ou faux ? ⇒ Vrai/Faux
+~ Prouver l’intérêt d’un soin à distance : vrai ou faux ?
+~ Mesurer l’effet de la télémédecine : vrai ou faux ?
++ La sécurité est évaluée ⇄ Le coût est hors du champ
++ L’organisation des soins est évaluée ⇄ Un avis d’industriel suffit
+
+@ r61-pub-a-ag1
+= Croissance pubertaire : vrai ou faux ? ⇒ Évaluer
+~ Grandir après les premières règles : vrai ou faux ?
+~ Fin de croissance de la fille : vrai ou faux ?
+x La taille finale est atteinte à 11 ans ⇄ La taille finale est atteinte vers 16 ans
+x L’estradiol retarde la soudure ⇄ L’estradiol accélère la soudure
+
+@ r61-rfoet-l-vag1
+= Vaginose bactérienne pendant la grossesse : vrai ou faux ? ⇒ Évaluer
+~ Gardnerella et femme enceinte : vrai ou faux ?
+~ Odeur de poisson et grossesse : vrai ou faux ?
+x Le fluconazole est le traitement ⇄ Le métronidazole est le traitement
+x Une césarienne est indiquée ⇄ La voie basse reste possible
+
+@ r61-snum-a-mes1
+= Auto-mesure numérique : vrai ou faux ? ⇒ Évaluer
+~ Montres et tensiomètres connectés : vrai ou faux ?
+~ Mesurer sa santé soi-même : vrai ou faux ?
+x Une montre pose seule le diagnostic ⇄ Le médecin confirme le diagnostic
+x L’anxiété est exclue ⇄ L’anxiété peut augmenter
+
+@ r61-rfoet-r-rou1
+= Rougeole et grossesse : vrai ou faux ? ⇒ Évaluer
+~ Enceinte et rougeole dans l’entourage : vrai ou faux ?
+~ Contact rougeoleux pendant la grossesse : vrai ou faux ?
+x Un virus tératogène est en cause ⇄ Le risque est surtout obstétrical
+x Deux doses de ROR passées laissent à risque ⇄ Deux doses de ROR passées protègent
+
+@ r61-tpel-l-fib1
+= Fibromes : nécrobiose et transformation, vrai ou faux ? ⇒ Évaluer
+~ Complications d’un fibrome : vrai ou faux ?
+~ Myome douloureux : vrai ou faux ?
+x La nécrobiose impose l’hystérectomie ⇄ La nécrobiose se traite par antalgiques
+x Un sarcome suit souvent un myome ⇄ Un sarcome naît surtout sans myome préalable
+
+@ r61-rfoet-a-vag1
+= Vaginose bactérienne pendant la grossesse : vrai ou faux ? ⇒ Évaluer
+~ Flore vaginale déséquilibrée et grossesse : vrai ou faux ?
+~ Vaginose de la femme enceinte : vrai ou faux ?
+x Le pH est inférieur à 4 ⇄ Le pH est supérieur à 4,5
+x Les clue-cells l’excluent ⇄ Les clue-cells l’évoquent
+
+@ r61-pub-l-adr1
+= Adrénarche prématurée : vrai ou faux ? ⇒ Évaluer
+~ Pilosité pubienne à 6 ans : vrai ou faux ?
+~ Poils précoces sans seins : vrai ou faux ?
+x La puberté centrale a débuté ⇄ La puberté centrale est au repos
+x La 17-OHP est inutile ⇄ La 17-OHP élimine un bloc surrénalien
+
+@ r61-secp-e3-prot1
+= Protocoles pluriprofessionnels : vrai ou faux ? ⇒ Vrai/Faux
+~ Règles communes d’une maison de santé : vrai ou faux ?
+~ Déléguer un acte entre soignants : vrai ou faux ?
++ Le patient donne son accord ⇄ Le maire donne son accord
++ Un protocole de coopération est validé ⇄ Un accord oral suffit
+
+@ r61-ethi-o-img1
+= Interruption médicale de grossesse : vrai ou faux ? ⇒ Évaluer
+~ IMG en France : vrai ou faux ?
+~ Arrêter une grossesse pour une maladie grave : vrai ou faux ?
+x Une anomalie curable suffit ⇄ Une anomalie incurable grave est requise
+x Un délai d’une semaine est imposé ⇄ Un temps de réflexion est proposé
+
+@ r61-tpel-a-pro1
+= Prolapsus génital : vrai ou faux ? ⇒ Évaluer
+~ Descente d’organes : vrai ou faux ?
+~ Boule qui sort de la vulve : vrai ou faux ?
+x Le pessaire est abandonné ⇄ Le pessaire est une option
+x La césarienne en est la première cause ⇄ L’accouchement par voie basse en est la première cause
+
+@ r61-rfoet-a-imf3
+= Infection materno-fœtale : vrai ou faux ? ⇒ Évaluer
+~ Infecter le fœtus, par où ? Vrai ou faux ?
+~ Voies de contamination du nouveau-né : vrai ou faux ?
+x La Listeria passe par voie ascendante ⇄ La Listeria passe par le placenta
+x Des membranes rompues protègent ⇄ Des membranes rompues exposent
+
+@ r61-ssan-c-eur2
+= Financement des systèmes de santé européens : vrai ou faux ? ⇒ Vrai/Faux
+~ Payer la santé en Europe : vrai ou faux ?
+~ Bismarck ou Beveridge ? Vrai ou faux ?
+x Le Royaume-Uni suit Bismarck ⇄ Le Royaume-Uni suit Beveridge
+x L’Allemagne finance par l’impôt ⇄ L’Allemagne finance par cotisations
+
+@ r61-ampx-a-bil3
+= Bilan pré-AMP : vrai ou faux ? ⇒ Évaluer
+~ Avant une fécondation in vitro : vrai ou faux ?
+~ Sérologies avant AMP : vrai ou faux ?
+x La rougeole est vérifiée chez l’homme ⇄ La rubéole est vérifiée chez la femme
+x La syphilis est oubliée ⇄ La syphilis est dépistée
+
+@ r61-rfoet-c-sgb1
+= Portage vaginal du streptocoque B : vrai ou faux ? ⇒ Vrai/Faux
+~ SGB et accouchement : vrai ou faux ?
+~ Dépister le streptocoque du groupe B : vrai ou faux ?
+x Le prélèvement se fait à 20 SA ⇄ Le prélèvement se fait entre 35 et 38 SA
+x L’antibiotique se donne à 35 SA ⇄ L’antibiotique se donne pendant le travail
+
+@ r61-rfoet-a-rh1
+= Post-partum chez une mère RhD négative : vrai ou faux ? ⇒ Évaluer
+~ Accouchée rhésus négatif : vrai ou faux ?
+~ Anti-D après la naissance : vrai ou faux ?
+x Le délai est de 7 jours ⇄ Le délai est de 72 heures
+x Un enfant RhD négatif l’impose ⇄ Un enfant RhD négatif en dispense
+
+@ r61-rfoet-c-add2
+= Opiacés et grossesse : vrai ou faux ? ⇒ Vrai/Faux
+~ Enceinte et dépendante aux opiacés : vrai ou faux ?
+~ Méthadone et bébé : vrai ou faux ?
+x Le sevrage brutal est conseillé ⇄ Le sevrage brutal expose le fœtus
+x La mère et l’enfant sont séparés ⇄ La mère et l’enfant restent ensemble
+
+@ r61-rfoet-k3-vir1
+= Transmission materno-fœtale des virus : vrai ou faux ? ⇒ Vrai/Faux
+~ Virus et fœtus, quelle voie ? Vrai ou faux ?
+~ Passage d’un virus de la mère à l’enfant : vrai ou faux ?
++ Le VHB passe surtout à la naissance ⇄ Le VHB passe surtout au 1er trimestre
++ Le CMV passe le placenta ⇄ La grippe donne des malformations
+
+@ r61-ampx-c-epi1
+= Assistance médicale à la procréation en France : vrai ou faux ? ⇒ Vrai/Faux
+~ Combien de bébés nés par AMP ? Vrai ou faux ?
+~ AMP en chiffres : vrai ou faux ?
+x Le succès par FIV est de 80 % ⇄ Le succès par FIV est d’environ 20 à 25 %
+x L’âge de la femme est neutre ⇄ L’âge de la femme est déterminant
+
+@ r61-pub-k3-gen1
+= Facteurs influençant l’âge de la puberté : vrai ou faux ? ⇒ Vrai/Faux
+~ Quand débute la puberté ? Vrai ou faux ?
+~ Puberté tôt ou tard, pourquoi ? Vrai ou faux ?
++ L’obésité l’avance chez la fille ⇄ L’obésité la retarde chez la fille
++ La maigreur la retarde ⇄ La maigreur l’avance
+
+@ r61-snum-a-pmsi1
+= PMSI : vrai ou faux ? ⇒ Évaluer
+~ Coder un séjour hospitalier : vrai ou faux ?
+~ Codage des séjours : vrai ou faux ?
+x Le nom du patient y figure ⇄ Les données y sont anonymisées
+x Il sert à juger les médecins ⇄ Il sert à financer l’hôpital
+
+@ r61-snum-c-aid1
+= Évaluer un outil d’aide à la décision : vrai ou faux ? ⇒ Vrai/Faux
+~ Algorithme médical, est-il fiable ? Vrai ou faux ?
+~ Juger une IA en santé : vrai ou faux ?
+x Une validation interne suffit ⇄ Une validation externe est nécessaire
+x Le marquage CE est facultatif ⇄ Le marquage CE est requis
+
+@ r61-snum-c-sit1
+= Information de santé en ligne : vrai ou faux ? ⇒ Vrai/Faux
+~ Chercher sa maladie sur internet : vrai ou faux ?
+~ Sites de santé, lesquels croire ? Vrai ou faux ?
+x La première page trouvée est la plus sûre ⇄ La date et l’auteur se vérifient
+x Le site ameli est privé ⇄ Le site ameli est public
+
+@ r61-snum-c-rgpd1
+= Protection des données de santé : vrai ou faux ? ⇒ Vrai/Faux
+~ RGPD et santé : vrai ou faux ?
+~ Secret des données médicales : vrai ou faux ?
+x Une donnée de santé est banale ⇄ Une donnée de santé est sensible
+x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès

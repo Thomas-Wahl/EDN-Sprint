@@ -23213,3 +23213,759 @@ x Une anémie arégénérative a des réticulocytes hauts ⇄ Une anémie arég�
 ~ Vers et éosinophiles : vrai ou faux ?
 + Une bilharziose peut en être la cause ⇄ Une giardiose en est la cause habituelle
 + Le paludisme donne rarement une éosinophilie ⇄ Le paludisme donne une éosinophilie majeure
+
+@ r61-ic-a-epi1
+= Insuffisance cardiaque en chiffres : vrai ou faux ? ⇒ Évaluer
+~ Cœur défaillant, combien et quel avenir ? Vrai ou faux ?
+~ Insuffisance cardiaque, fréquence et pronostic : vrai ou faux ?
+x Sa fréquence diminue avec l’âge de la population ⇄ Sa fréquence augmente avec l’âge de la population
+x La réhospitalisation est rare ⇄ La réhospitalisation est fréquente
+
+@ r61-dt-j3-phy1
+= Physiopathologie du diabète de type 2 : vrai ou faux ? ⇒ Vrai/Faux
+~ Comment s’installe un diabète de type 2 ? Vrai ou faux ?
+~ Insuline, muscle et foie dans le DT2 : vrai ou faux ?
++ Le foie produit trop de glucose ⇄ Le foie stocke trop de glycogène
++ L’insulinorésistance précède la maladie ⇄ Des anticorps anti-GAD la précèdent
+
+@ r61-ulj-l3-art1
+= Ulcère artériel de jambe : vrai ou faux ? ⇒ Vrai/Faux
+~ Plaie de jambe et pouls absents : vrai ou faux ?
+~ Ulcère par manque de sang : vrai ou faux ?
++ La douleur est vive ⇄ La douleur est absente
++ Une revascularisation est discutée ⇄ Une saphénectomie est discutée
+
+@ r61-ulj-q3-art1
+= Ulcère artériel : terrain, aspect et profondeur, vrai ou faux ? ⇒ Vrai/Faux
+~ Fumeur avec une plaie creusante de jambe : vrai ou faux ?
+~ Reconnaître un ulcère ischémique : vrai ou faux ?
+x Le siège habituel est la malléole interne ⇄ Le siège habituel est suspendu ou distal
+x Une dermite ocre l’entoure ⇄ La peau autour est froide et dépilée
+
+@ r61-dt-s3-pod1
+= Pied diabétique : gradation du risque et suivi, vrai ou faux ? ⇒ Vrai/Faux
+~ Pieds d’un diabétique, quel suivi ? Vrai ou faux ?
+~ Risque de plaie du pied et grades : vrai ou faux ?
+x Le grade 1 correspond à une amputation ⇄ Le grade 1 correspond à une neuropathie isolée
+x Le monofilament teste les artères ⇄ Le monofilament teste la sensibilité
+
+@ r61-eos-j3-bil1
+= Éosinophilie : examens de première intention, vrai ou faux ? ⇒ Vrai/Faux
+~ Éosinophiles élevés, premiers examens : vrai ou faux ?
+~ Explorer 2 000 éosinophiles : vrai ou faux ?
++ Un médicament récent est recherché ⇄ Un déficit en fer est recherché
++ La sérologie de toxocarose est utile ⇄ La sérologie de mononucléose est utile
+
+@ r61-fa-l3-wpw1
+= FA sur voie accessoire (Wolff-Parkinson-White) : vrai ou faux ? ⇒ Vrai/Faux
+~ Arythmie et faisceau de Kent : vrai ou faux ?
+~ WPW qui passe en FA : vrai ou faux ?
++ Mal tolérée, elle est choquée ⇄ Mal tolérée, elle reçoit du vérapamil
++ L’ablation du faisceau est proposée ⇄ Un stimulateur est proposé
+
+@ r61-ekg-m3-qt1
+= Allongement du QT : vrai ou faux ? ⇒ Vrai/Faux
+~ Intervalle QT trop long : vrai ou faux ?
+~ QT et ions : vrai ou faux ?
++ L’amiodarone l’allonge ⇄ La digoxine l’allonge
++ Le magnésium traite les torsades ⇄ Le calcium traite les torsades
+
+@ r61-isur-w2-cor1
+= Insuffisance corticotrope : vrai ou faux ? ⇒ Vrai/Faux
+~ Manque d’ACTH : vrai ou faux ?
+~ Surrénales au repos après corticoïdes : vrai ou faux ?
+x La kaliémie est élevée ⇄ La kaliémie est normale
+x La fludrocortisone est nécessaire ⇄ L’hydrocortisone seule suffit
+
+@ r61-hypot-o3-tpo1
+= Hypothyroïdie : biologie spécifique, vrai ou faux ? ⇒ Vrai/Faux
+~ Thyroïde paresseuse, quels dosages ? Vrai ou faux ?
+~ Biologie d’une hypothyroïdie : vrai ou faux ?
++ La CPK peut augmenter ⇄ La CRP peut augmenter
++ Une hyponatrémie est possible ⇄ Une hypercalcémie est possible
+
+@ r61-trpl-x2-don1
+= Donneur vivant : vrai ou faux ? ⇒ Vrai/Faux
+~ Donner un rein de son vivant : vrai ou faux ?
+~ Vivant donneur d’organe, la loi : vrai ou faux ?
+x Un mineur peut donner un rein ⇄ Un majeur est requis pour un rein
+x Le don est rémunéré ⇄ Le don est gratuit
+
+@ r61-fdr-x2-psy1
+= Facteurs psychosociaux et cœur : vrai ou faux ? ⇒ Vrai/Faux
+~ Stress, dépression et infarctus : vrai ou faux ?
+~ Le mental influence-t-il les artères ? Vrai ou faux ?
+x L’isolement social protège ⇄ L’isolement social augmente le risque
+x La dépression est sans lien avec la coronaropathie ⇄ La dépression aggrave le pronostic coronarien
+
+@ r61-eos-l3-dre1
+= Délai, signes et conduite dans le DRESS : vrai ou faux ? ⇒ Vrai/Faux
+~ Éruption fébrile trois semaines après un médicament : vrai ou faux ?
+~ Toxidermie avec éosinophilie : vrai ou faux ?
++ Le foie est souvent atteint ⇄ Le pancréas est souvent atteint
++ Une réactivation de HHV-6 est décrite ⇄ Une réactivation du VZV est la règle
+
+@ r61-eos-o3-dress1
+= Syndrome DRESS : vrai ou faux ? ⇒ Vrai/Faux
+~ Allopurinol, fièvre et visage gonflé : vrai ou faux ?
+~ Réaction médicamenteuse avec éosinophiles élevés : vrai ou faux ?
++ Des adénopathies sont fréquentes ⇄ Des bulles étendues sont fréquentes
++ L’allopurinol peut en être la cause ⇄ Le paracétamol en est la première cause
+
+@ r61-eos-z2-dr1
+= DRESS : vrai ou faux ? ⇒ Vrai/Faux
+~ Hypersensibilité médicamenteuse avec éosinophilie : vrai ou faux ?
+~ Carbamazépine, fièvre et adénopathies : vrai ou faux ?
+x Le médicament est repris à demi-dose ⇄ Le médicament est contre-indiqué à vie
+x Le délai est de 2 jours ⇄ Le délai est de 2 à 6 semaines
+
+@ r61-ic-m3-bil1
+= Bilan d’une insuffisance cardiaque : vrai ou faux ? ⇒ Vrai/Faux
+~ Cœur défaillant, chercher la cause et la carence : vrai ou faux ?
+~ Bilan d’un cœur qui pompe mal : vrai ou faux ?
++ La coronarographie se discute ⇄ La scintigraphie osseuse est systématique
++ La TSH est dosée ⇄ Le PSA est dosé
+
+@ r61-ivc-s2-fdr1
+= Varices : hérédité, pilule et station debout, vrai ou faux ? ⇒ Vrai/Faux
+~ Pourquoi a-t-on des varices ? Vrai ou faux ?
+~ Veines dilatées, qui est à risque ? Vrai ou faux ?
+x La grossesse les prévient ⇄ La grossesse les favorise
+x La maigreur les favorise ⇄ L’obésité les favorise
+
+@ r61-ulj-j3-mart1
+= Angiodermite nécrotique : vrai ou faux ? ⇒ Vrai/Faux
+~ Plaie noire très douloureuse chez une hypertendue : vrai ou faux ?
+~ Ulcère de Martorell : vrai ou faux ?
++ HTA et diabète en sont le terrain ⇄ Varices et phlébite en sont le terrain
++ Une greffe cutanée soulage ⇄ Une contention forte soulage
+
+@ r61-palp-u2-nev1
+= « Névrose cardiaque » devant des palpitations : vrai ou faux ? ⇒ Vrai/Faux
+~ Palpitations attribuées au stress : vrai ou faux ?
+~ Cœur qui bat fort chez un anxieux : vrai ou faux ?
+x L’ECG est inutile chez l’anxieux ⇄ Un ECG est fait
+x Une anémie est hors de cause ⇄ Une anémie est recherchée
+
+@ r61-mtev-j3-htp1
+= Avant d’arrêter l’anticoagulation après une EP : vrai ou faux ? ⇒ Vrai/Faux
+~ Six mois après une embolie, que vérifier ? Vrai ou faux ?
+~ Fin d’anticoagulation après EP : vrai ou faux ?
++ Une HTP chronique est recherchée ⇄ Une fibrose hépatique est recherchée
++ Le risque de récidive est évalué ⇄ Le groupe sanguin est contrôlé
+
+@ r61-hta-w2-enf1
+= HTA de l’enfant : vrai ou faux ? ⇒ Vrai/Faux
+~ Tension élevée d’un enfant : vrai ou faux ?
+~ Enfant hypertendu, quelle cause ? Vrai ou faux ?
+x Le brassard adulte convient ⇄ Le brassard est adapté au bras
+x Le cœur en est la première cause ⇄ Le rein en est la première cause
+
+@ r61-athr-y2-img1
+= Patient athéromateux : explorations, vrai ou faux ? ⇒ Vrai/Faux
+~ Athérome connu, quels examens ? Vrai ou faux ?
+~ Artères malades, bilan des autres territoires : vrai ou faux ?
+x Une coronarographie est systématique ⇄ Un ECG de repos est fait
+x L’écho-Doppler carotidien est irradiant ⇄ L’écho-Doppler carotidien est sans rayonnement
+
+@ r61-isur-y2-sv1
+= Insuffisance surrénale traitée : surveillance, vrai ou faux ? ⇒ Vrai/Faux
+~ Suivre un addisonien : vrai ou faux ?
+~ Hydrocortisone au long cours, le contrôle : vrai ou faux ?
+x L’ACTH guide la dose ⇄ La clinique guide la dose
+x Une hypotension évoque un surdosage ⇄ Une hypotension évoque un sous-dosage
+
+@ r61-ivc-c-ceap3
+= Maladie veineuse chronique : vrai ou faux ? ⇒ Vrai/Faux
+~ Classer une maladie des veines : vrai ou faux ?
+~ Stades de l’insuffisance veineuse : vrai ou faux ?
+x C6 correspond à un œdème ⇄ C6 correspond à un ulcère actif
+x C2 correspond à des troubles trophiques ⇄ C4 correspond à des troubles trophiques
+
+@ r61-dt-x2-phy1
+= Diabète de type 1 : vrai ou faux ? ⇒ Vrai/Faux
+~ Cellules bêta détruites, comment ? Vrai ou faux ?
+~ Naissance d’un DT1 : vrai ou faux ?
+x Les anticorps apparaissent après le diagnostic ⇄ Les anticorps précèdent le diagnostic
+x La génétique explique tout ⇄ L’environnement intervient aussi
+
+@ r61-peric-l3-cli1
+= Clinique d’une péricardite aiguë : vrai ou faux ? ⇒ Vrai/Faux
+~ Péricarde enflammé, les signes : vrai ou faux ?
+~ Douleur thoracique soulagée penché en avant : vrai ou faux ?
++ Un épisode viral la précède souvent ⇄ Un effort la précède souvent
++ L’inspiration augmente la douleur ⇄ La trinitrine calme la douleur
+
+@ r61-dnut-w2-sri1
+= Syndrome de renutrition inappropriée : vrai ou faux ? ⇒ Vrai/Faux
+~ Renourrir un patient très dénutri : vrai ou faux ?
+~ Reprise alimentaire après un long jeûne : vrai ou faux ?
+x Il survient après un mois ⇄ Il survient dans les premiers jours
+x Le potassium augmente ⇄ Le potassium diminue
+
+@ r61-hta-i3-enf1
+= HTA chez l’enfant : vrai ou faux ? ⇒ Vrai/Faux
+~ Enfant hypertendu, à partir de quand ? Vrai ou faux ?
+~ Chiffres de tension chez l’enfant : vrai ou faux ?
++ Trois consultations confirment ⇄ Une seule mesure confirme
++ Le brassard couvre deux tiers du bras ⇄ Le brassard couvre un tiers du bras
+
+@ r61-hta-s2-enf1
+= PA de l’enfant : abaques et percentiles, vrai ou faux ? ⇒ Vrai/Faux
+~ Mesurer et interpréter la tension d’un enfant : vrai ou faux ?
+~ Tension d’un enfant et courbes : vrai ou faux ?
+x Un souffle fémoral exclut la coarctation ⇄ Des pouls fémoraux absents évoquent la coarctation
+x La mesure débute à 12 ans ⇄ La mesure débute à 3 ans
+
+@ r61-sarc-c-epi1
+= Sarcoïdose : origine et pics d’âge, vrai ou faux ? ⇒ Vrai/Faux
+~ Qui a une sarcoïdose ? Vrai ou faux ?
+~ Granulomatose sans caséum, qui et pourquoi ? Vrai ou faux ?
+x Le tabac en est la cause ⇄ La cause est inconnue
+x L’enfant est le plus touché ⇄ L’adulte de 25 à 45 ans est le plus touché
+
+@ r61-ekg-j3-tdp1
+= TV polymorphe sur QT long, aspect et traitement : vrai ou faux ? ⇒ Vrai/Faux
+~ Tachycardie en torsades : vrai ou faux ?
+~ QRS qui s’enroulent autour de la ligne : vrai ou faux ?
++ La bradycardie les favorise ⇄ La tachycardie les favorise
++ L’hypokaliémie est corrigée ⇄ L’hyperglycémie est corrigée
+
+@ r61-bpco-j3-epi1
+= BPCO en France, fréquence et sous-diagnostic : vrai ou faux ? ⇒ Vrai/Faux
+~ Combien de Français ont une BPCO ? Vrai ou faux ?
+~ Bronches obstruées des fumeurs, chiffres : vrai ou faux ?
++ Le tabac explique environ 80 % des cas ⇄ Le tabac explique environ 20 % des cas
++ La fréquence augmente chez la femme ⇄ La fréquence diminue chez la femme
+
+@ r61-ivc-m3-spt1
+= Séquelles veineuses après une TVP, fréquence et prévention : vrai ou faux ? ⇒ Vrai/Faux
+~ Jambe lourde après une phlébite : vrai ou faux ?
+~ Conséquence chronique d’une phlébite : vrai ou faux ?
++ Une TVP proximale y expose plus ⇄ Une TVP distale y expose plus
++ Une récidive homolatérale y expose ⇄ Une récidive controlatérale y expose
+
+@ r61-ivc-o3-spt1
+= Syndrome post-thrombotique : signes et prévention après TVP, vrai ou faux ? ⇒ Vrai/Faux
+~ Maladie post-phlébitique : vrai ou faux ?
+~ Jambe gonflée deux ans après une TVP : vrai ou faux ?
++ Le score de Villalta l’évalue ⇄ Le score de Wells l’évalue
++ Un ulcère peut survenir ⇄ Une gangrène survient en règle
+
+@ r61-ekg-a3-tv1
+= QRS larges, arguments pour une TV : vrai ou faux ? ⇒ Vrai/Faux
+~ Reconnaître une TV sur l’ECG : vrai ou faux ?
+~ Tachycardie large, ventriculaire ou pas ? Vrai ou faux ?
++ Des complexes de fusion orientent ⇄ Des ondes en dents de scie orientent
++ Une cardiopathie ischémique oriente ⇄ Un âge jeune oriente
+
+@ r61-ekg-p-hvg1
+= HVG électrique : vrai ou faux ? ⇒ Vrai/Faux
+~ Ventricule gauche épais sur l’ECG : vrai ou faux ?
+~ Sokolow élevé : vrai ou faux ?
+x Le seuil de Sokolow est de 20 mm ⇄ Le seuil de Sokolow est de 35 mm
+x L’axe dévie à droite ⇄ L’axe dévie à gauche
+
+@ r61-ekg-q2-tv1
+= Tachycardie à QRS larges : vrai ou faux ? ⇒ Vrai/Faux
+~ QRS larges et cœur rapide : vrai ou faux ?
+~ Tachycardie à 180, QRS à 160 ms : vrai ou faux ?
+x Le vérapamil IV est un test sûr ⇄ Le vérapamil IV est dangereux
+x Une bonne tolérance exclut la TV ⇄ Une bonne tolérance reste compatible avec la TV
+
+@ r61-peric-s2-trt1
+= Traitement de la péricardite aiguë bénigne : vrai ou faux ? ⇒ Vrai/Faux
+~ Soigner une péricardite virale : vrai ou faux ?
+~ Aspirine et colchicine : vrai ou faux ?
+x Un anticoagulant est ajouté ⇄ Un anticoagulant est évité
+x Le sport reprend en une semaine ⇄ Le sport est arrêté jusqu’à guérison
+
+@ r61-isur-l3-ico1
+= Insuffisance corticotrope : vrai ou faux ? ⇒ Vrai/Faux
+~ Hypophyse qui ne commande plus les surrénales : vrai ou faux ?
+~ Déficit en ACTH, biologie : vrai ou faux ?
++ Le cortisol de 8 h est bas ⇄ Le cortisol de 8 h est élevé
++ L’ACTH est basse ou normale ⇄ L’ACTH est très élevée
+
+@ r61-isur-o3-cort1
+= Insuffisance corticotrope : cortisol, ACTH et différences avec l’Addison, vrai ou faux ? ⇒ Vrai/Faux
+~ Insuffisance surrénale haute ou basse ? Vrai ou faux ?
+~ Surrénale privée de commande : vrai ou faux ?
++ La peau est pâle ⇄ La peau est bronzée
++ Une hypoglycémie est possible ⇄ Une hyperglycémie est typique
+
+@ r61-mtmv-t-etp1
+= Objectifs d’ETP : vrai ou faux ? ⇒ Évaluer
+~ Fixer des buts en éducation thérapeutique : vrai ou faux ?
+~ Que viser en ETP ? Vrai ou faux ?
+x Ils sont identiques pour chaque patient ⇄ Ils sont personnalisés
+x Ils sont fixés une fois pour toutes ⇄ Ils sont réévalués
+
+@ r61-ircr-u2-htp1
+= Hypertension pulmonaire (ESC 2022) : vrai ou faux ? ⇒ Vrai/Faux
+~ Définir une HTP : vrai ou faux ?
+~ Pression pulmonaire élevée au cathétérisme : vrai ou faux ?
+x L’échographie suffit au diagnostic ⇄ L’échographie sert au dépistage
+x Le groupe 1 suit une BPCO ⇄ Le groupe 3 suit une BPCO
+
+@ r61-opth-w2-ate1
+= Atélectasie : vrai ou faux ? ⇒ Vrai/Faux
+~ Poumon rétracté sur la radio : vrai ou faux ?
+~ Lobe affaissé : vrai ou faux ?
+x L’hémidiaphragme est abaissé ⇄ L’hémidiaphragme est surélevé
+x Les côtes s’écartent ⇄ Les espaces intercostaux sont pincés
+
+@ r61-ekg-n3-bav1
+= BAV associé à une fibrillation ou un flutter atrial : vrai ou faux ? ⇒ Vrai/Faux
+~ Arythmie atriale et bloc : vrai ou faux ?
+~ FA à 38/min régulière : vrai ou faux ?
++ Un surdosage en bêtabloquant est possible ⇄ Un surdosage en salbutamol est possible
++ Les QRS peuvent être larges ⇄ Les ondes P sont sinusales
+
+@ r61-ekg-x2-wpw1
+= Wolff-Parkinson-White : vrai ou faux ? ⇒ Vrai/Faux
+~ Voie accessoire cardiaque : vrai ou faux ?
+~ Onde delta : vrai ou faux ?
+x Le QRS est affiné ⇄ Le QRS est élargi
+x La digoxine est le premier choix en FA ⇄ La digoxine est dangereuse en FA
+
+@ r61-eos-q2-hel1
+= Éosinophilie et parasitoses : vrai ou faux ? ⇒ Vrai/Faux
+~ Vers et éosinophiles : vrai ou faux ?
+~ Éosinophiles élevés d’origine parasitaire : vrai ou faux ?
+x L’amibiase intestinale en donne une forte ⇄ L’ascaridiose en donne une forte
+x L’oxyurose en donne une majeure ⇄ La distomatose en donne une majeure
+
+@ r61-dt-u2-neu1
+= Neuropathie diabétique : vrai ou faux ? ⇒ Vrai/Faux
+~ Nerfs et diabète : vrai ou faux ?
+~ Pieds qui brûlent chez un diabétique : vrai ou faux ?
+x Les réflexes achilléens sont vifs ⇄ Les réflexes achilléens sont abolis
+x Les mains sont touchées en premier ⇄ Les pieds sont touchés en premier
+
+@ r61-ulj-k3-mart2
+= Aspect d’une angiodermite nécrotique : vrai ou faux ? ⇒ Vrai/Faux
+~ Ulcère nécrotique hyperalgique d’une hypertendue : vrai ou faux ?
+~ Plaie noire superficielle de jambe : vrai ou faux ?
++ La bordure est purpurique ⇄ La bordure est végétante
++ L’extension est rapide ⇄ L’extension prend des années
+
+@ r61-trpl-o-me2
+= Mort encéphalique : vrai ou faux ? ⇒ Évaluer
+~ Mort du cerveau, cœur battant : vrai ou faux ?
+~ Être en mort encéphalique : vrai ou faux ?
+x Un seul EEG suffit ⇄ Deux EEG à 4 heures d’écart conviennent
+x L’hypothermie est sans effet sur l’examen ⇄ L’hypothermie fausse l’examen
+
+@ r61-isur-w2-isa1
+= Insuffisance surrénale aiguë : vrai ou faux ? ⇒ Vrai/Faux
+~ Crise d’Addison, le traitement : vrai ou faux ?
+~ Addisonien en collapsus : vrai ou faux ?
+x La fludrocortisone IV est nécessaire ⇄ Du sérum salé est perfusé
+x La dose est de 10 mg d’hydrocortisone ⇄ La dose est de 100 mg d’hydrocortisone
+
+@ r61-eos-y2-clo1
+= Éosinophilie clonale : vrai ou faux ? ⇒ Vrai/Faux
+~ Éosinophiles proliférant sans cause externe : vrai ou faux ?
+~ Hyperéosinophilie primitive : vrai ou faux ?
+x La tryptase est inutile ⇄ La tryptase peut être élevée
+x Le cœur est épargné ⇄ Le cœur peut être atteint
+
+@ r61-pid-s2-php1
+= Pneumopathie d’hypersensibilité : vrai ou faux ? ⇒ Vrai/Faux
+~ Poumon d’éleveur d’oiseaux : vrai ou faux ?
+~ Poumon de fermier : vrai ou faux ?
+x Le tabac en est la cause ⇄ Les précipitines aident au diagnostic
+x L’éosinophilie sanguine est typique ⇄ Des signes surviennent 4 à 8 h après l’exposition
+
+@ r61-palp-m3-wpw1
+= ECG de Wolff-Parkinson-White : vrai ou faux ? ⇒ Vrai/Faux
+~ Préexcitation ventriculaire : vrai ou faux ?
+~ Faisceau accessoire à l’ECG : vrai ou faux ?
++ Des tachycardies jonctionnelles surviennent ⇄ Des pauses sinusales surviennent
++ Une mort subite est possible ⇄ Une embolie est la complication type
+
+@ r61-palp-o3-wpw1
+= Syndrome de Wolff-Parkinson-White : vrai ou faux ? ⇒ Vrai/Faux
+~ Cœur et faisceau accessoire : vrai ou faux ?
+~ Palpitations et QRS empâté : vrai ou faux ?
++ Le QRS débute par un empâtement ⇄ Le QRS finit par un empâtement
++ Un trouble de repolarisation l’accompagne ⇄ Un sus-décalage diffus l’accompagne
+
+@ r61-athr-h3-pec1
+= Patient polyathéromateux : vrai ou faux ? ⇒ Vrai/Faux
+~ Athérome sur plusieurs territoires, les soins : vrai ou faux ?
+~ Soigner un patient aux artères malades : vrai ou faux ?
++ Un antiagrégant est prescrit ⇄ Un anticoagulant à dose curative est prescrit
++ Le tabac est arrêté ⇄ Le tabac est réduit de moitié
+
+@ r61-fer-k3-mel1
+= Mélanodermie : vrai ou faux ? ⇒ Vrai/Faux
+~ Peau qui fonce : vrai ou faux ?
+~ Teint brun diffus, quelle cause ? Vrai ou faux ?
++ Une maladie d’Addison est possible ⇄ Une maladie de Basedow est la cause type
++ Les plis palmaires foncent dans l’Addison ⇄ Les plis palmaires foncent dans l’hémochromatose
+
+@ r61-peric-m-eti1
+= Étiologie de la péricardite aiguë : vrai ou faux ? ⇒ Évaluer
+~ D’où vient une péricardite ? Vrai ou faux ?
+~ Péricarde enflammé, les causes : vrai ou faux ?
+x La goutte en est une cause classique ⇄ Le lupus en est une cause classique
+x Un infarctus en est indemne ⇄ Un infarctus peut s’en compliquer
+
+@ r61-opth-i3-med1
+= Opacité médiastinale à la radiographie : vrai ou faux ? ⇒ Vrai/Faux
+~ Masse du médiastin sur un cliché : vrai ou faux ?
+~ Lire une opacité du médiastin : vrai ou faux ?
++ Le thymome siège en avant ⇄ Le neurinome siège en avant
++ Le scanner injecté la caractérise ⇄ La scintigraphie osseuse la caractérise
+
+@ r61-dt-n2-hyp1
+= Syndrome hyperosmolaire : vrai ou faux ? ⇒ Vrai/Faux
+~ Diabétique âgé, glycémie à 8 g/L : vrai ou faux ?
+~ Hyperglycémie majeure sans cétose : vrai ou faux ?
+x La cétonurie est massive ⇄ La cétonurie est faible ou absente
+x L’osmolalité est de 290 mOsm/kg ⇄ L’osmolalité dépasse 320 mOsm/kg
+
+@ r61-trpl-y2-me1
+= Mort encéphalique : vrai ou faux ? ⇒ Vrai/Faux
+~ Affirmer la mort encéphalique : vrai ou faux ?
+~ Mort du cerveau, quelles preuves ? Vrai ou faux ?
+x Un médecin de l’équipe de greffe signe ⇄ Deux médecins indépendants signent
+x L’angioscanner est récusé ⇄ L’angioscanner est accepté
+
+@ r61-dysl-i-ath2
+= Lipides et athérosclérose : vrai ou faux ? ⇒ Vrai/Faux
+~ Cholestérol et plaque artérielle : vrai ou faux ?
+~ Comment naît une plaque ? Vrai ou faux ?
+x Le HDL dépose le cholestérol ⇄ Le LDL oxydé pénètre l’intima
+x La plaque débute dans l’adventice ⇄ La plaque débute dans l’intima
+
+@ r61-pnut-o-eq1
+= Alimentation équilibrée : vrai ou faux ? ⇒ Évaluer
+~ Bien manger au quotidien : vrai ou faux ?
+~ Repères du PNNS : vrai ou faux ?
+x Les légumes secs se limitent à une fois par mois ⇄ Les légumes secs se mangent deux fois par semaine
+x Le sel est limité à 12 g par jour ⇄ Le sel est limité à 5 g par jour
+
+@ r61-adp-j3-enf1
+= Adénopathie superficielle de l’enfant : vrai ou faux ? ⇒ Vrai/Faux
+~ Ganglion chez l’enfant : vrai ou faux ?
+~ Enfant avec un ganglion du cou : vrai ou faux ?
++ Une taille > 2 cm persistante inquiète ⇄ Une taille de 5 mm inquiète
++ La maladie des griffes du chat est possible ⇄ La maladie de Horton est possible
+
+@ r61-fa-t-epi2
+= Fibrillation atriale : vrai ou faux ? ⇒ Évaluer
+~ Arythmie complète, combien et pourquoi s’en soucier ? Vrai ou faux ?
+~ FA, quelques repères : vrai ou faux ?
+x Elle touche 0,1 % des plus de 80 ans ⇄ Elle touche plus de 10 % des plus de 80 ans
+x L’alcool la prévient ⇄ L’alcool la favorise
+
+@ r61-fer-i-ong2
+= Koïlonychie : vrai ou faux ? ⇒ Vrai/Faux
+~ Ongles en cuillère : vrai ou faux ?
+~ Ongle creux et cassant : vrai ou faux ?
+x La ferritine est élevée ⇄ La ferritine est basse
+x La lunule est rouge ⇄ Une chéilite peut l’accompagner
+
+@ r61-trpl-o-def1
+= Greffes en France : vrai ou faux ? ⇒ Évaluer
+~ Transplanter en France, quoi et combien ? Vrai ou faux ?
+~ Organes et tissus greffés : vrai ou faux ?
+x Le cœur est l’organe le plus greffé ⇄ Le foie est le deuxième organe greffé
+x La cornée exige une compatibilité HLA ⇄ La cornée se greffe sans typage HLA
+
+@ r61-ekg-w2-tdp1
+= Torsades de pointes : vrai ou faux ? ⇒ Vrai/Faux
+~ TV qui s’enroule autour de la ligne de base : vrai ou faux ?
+~ Torsades, cause et traitement : vrai ou faux ?
+x L’amiodarone est le traitement ⇄ L’amiodarone est dangereuse
+x La durée est de plusieurs heures ⇄ Une dégénérescence en FV est possible
+
+@ r61-fer-a-met1
+= Métabolisme du fer : vrai ou faux ? ⇒ Évaluer
+~ Circuit du fer : vrai ou faux ?
+~ Fer, absorption et recyclage : vrai ou faux ?
+x L’absorption se fait dans l’iléon ⇄ L’absorption se fait dans le duodénum
+x La ferritine le transporte ⇄ La transferrine le transporte
+
+@ r61-pnut-c-ali1
+= Diversification et récompenses alimentaires : vrai ou faux ? ⇒ Vrai/Faux
+~ Premiers aliments d’un bébé : vrai ou faux ?
+~ Faire manger un petit : vrai ou faux ?
+x Le miel est donné à 6 mois ⇄ Le miel attend un an
+x L’arachide attend 3 ans ⇄ L’arachide s’introduit dès la diversification
+
+@ r61-isur-a-enf1
+= Hyperplasie congénitale des surrénales : biologie, vrai ou faux ? ⇒ Évaluer
+~ Bébé avec un bloc surrénalien, les dosages : vrai ou faux ?
+~ 21-hydroxylase et biologie : vrai ou faux ?
+x La 17-OHP est effondrée ⇄ La 17-OHP est élevée
+x Le dépistage se fait à 2 ans ⇄ Le dépistage est néonatal
+
+@ r61-ivc-r2-spt1
+= Syndrome post-thrombotique : vrai ou faux ? ⇒ Vrai/Faux
+~ Phlébite guérie, jambe encore gonflée : vrai ou faux ?
+~ SPT : vrai ou faux ?
+x Il traduit une atteinte artérielle ⇄ Il traduit un reflux ou une obstruction
+x Il survient dans les 3 jours ⇄ Il survient dans les 2 ans
+
+@ r61-dt-r-dt2
+= Diabète de type 2 : vrai ou faux ? ⇒ Évaluer
+~ Mécanismes du DT2 : vrai ou faux ?
+~ Glycémie qui monte avec l’âge et le poids : vrai ou faux ?
+x L’hérédité y est faible ⇄ L’hérédité y est forte
+x Le muscle capte trop de glucose ⇄ Le muscle capte moins de glucose
+
+@ r61-soue-k3-sem1
+= Sémiologie cardiovasculaire de l’enfant : vrai ou faux ? ⇒ Vrai/Faux
+~ Cœur de l’enfant, l’examen : vrai ou faux ?
+~ Enfant avec un souffle, quoi chercher ? Vrai ou faux ?
++ Les pouls fémoraux sont palpés ⇄ Les pouls pédieux suffisent
++ Un souffle innocent est bref et doux ⇄ Un souffle innocent est diastolique
+
+@ r61-abve-k3-cvc1
+= Pose d’un cathéter veineux central : vrai ou faux ? ⇒ Vrai/Faux
+~ Poser une voie centrale : vrai ou faux ?
+~ Prévenir l’infection d’une voie centrale : vrai ou faux ?
++ L’échoguidage est conseillé ⇄ La radioscopie est nécessaire
++ Le retrait se discute chaque jour ⇄ Le changement est systématique à 3 jours
+
+@ r61-fdr-n-alc1
+= Alcool et risque cardiovasculaire : vrai ou faux ? ⇒ Vrai/Faux
+~ Boire et risque pour le cœur : vrai ou faux ?
+~ Vin, tension et arythmie : vrai ou faux ?
+x Un verre de vin par jour est prescrit ⇄ Le repère est de 10 verres par semaine au plus
+x Les triglycérides baissent ⇄ Les triglycérides augmentent
+
+@ r61-hta-t-res1
+= HTA résistante : vrai ou faux ? ⇒ Évaluer
+~ Tension élevée malgré trois médicaments : vrai ou faux ?
+~ HTA qui échappe au traitement : vrai ou faux ?
+x Une cause secondaire est exclue ⇄ Une cause secondaire est recherchée
+x Le diurétique est facultatif ⇄ Un diurétique fait partie des trois
+
+@ r61-pnut-l-sed1
+= Sédentarité et santé : vrai ou faux ? ⇒ Évaluer
+~ Rester assis trop longtemps : vrai ou faux ?
+~ Assis toute la journée : vrai ou faux ?
+x Elle équivaut au manque de sport ⇄ Elle se distingue de l’inactivité physique
+x Le sommeil en fait partie ⇄ Le sommeil en est exclu
+
+@ r61-ekg-j3-bav1
+= Fibrillation atriale avec bloc associé : vrai ou faux ? ⇒ Vrai/Faux
+~ FA et rythme régulier à 35/min : vrai ou faux ?
+~ Bloc complet sur arythmie atriale : vrai ou faux ?
++ Les ondes P sont absentes ⇄ Les ondes P précèdent chaque QRS
++ Un stimulateur se discute ⇄ Une ablation se discute
+
+@ r61-ekg-j3-wpw1
+= Pré-excitation ventriculaire, ECG et conduite : vrai ou faux ? ⇒ Vrai/Faux
+~ Voie de Kent : vrai ou faux ?
+~ PR à 100 ms et QRS empâté : vrai ou faux ?
++ Une FA rapide peut dégénérer en FV ⇄ Une FA rapide est protectrice
++ Le vérapamil est contre-indiqué en FA ⇄ Le vérapamil est conseillé en FA
+
+@ r61-ekg-r-bbd1
+= Blocs de branche : vrai ou faux ? ⇒ Évaluer
+~ QRS élargis par un bloc : vrai ou faux ?
+~ Branche droite ou gauche bloquée : vrai ou faux ?
+x Le bloc droit donne un QS en V1 ⇄ Le bloc droit donne un rSR’ en V1
+x Un bloc gauche récent est banal ⇄ Un bloc gauche récent fait chercher une cardiopathie
+
+@ r61-bioth-t-bil2
+= Vaccins et thérapie ciblée : vrai ou faux ? ⇒ Évaluer
+~ Vacciner avant ou pendant une biothérapie : vrai ou faux ?
+~ Vaccins et immunosuppression : vrai ou faux ?
+x La fièvre jaune est possible sous anti-TNF ⇄ La grippe est vaccinée chaque année
+x Le pneumocoque est sans intérêt ⇄ Le pneumocoque est vacciné
+
+@ r61-bioth-a-csh1
+= Greffe de moelle allogénique : vrai ou faux ? ⇒ Évaluer
+~ Greffer les cellules souches d’un donneur : vrai ou faux ?
+~ Allogreffe de CSH : vrai ou faux ?
+x La compatibilité ABO est exigée ⇄ La compatibilité HLA est exigée
+x La GVH atteint le cerveau en premier ⇄ La GVH atteint peau, foie et intestin
+
+@ r61-isur-x2-dia1
+= Insuffisance surrénale aiguë, confirmation : vrai ou faux ? ⇒ Vrai/Faux
+~ Prouver une crise surrénalienne : vrai ou faux ?
+~ Doser avant de traiter ? Vrai ou faux ?
+x Le résultat est attendu avant de traiter ⇄ Le traitement suit aussitôt le prélèvement
+x La glycémie est élevée ⇄ La glycémie peut être basse
+
+@ r61-hypot-l-cpl2
+= Coma myxœdémateux : vrai ou faux ? ⇒ Évaluer
+~ Hypothyroïdie extrême : vrai ou faux ?
+~ Myxœdème et troubles de conscience : vrai ou faux ?
+x La natrémie est élevée ⇄ La natrémie est basse
+x La mortalité est nulle ⇄ La mortalité est élevée
+
+@ r61-pnut-a-def2
+= Activité physique et sédentarité : vrai ou faux ? ⇒ Évaluer
+~ Bouger plus, rester moins assis : vrai ou faux ?
+~ Mouvement et position assise : vrai ou faux ?
+x L’adulte vise 30 minutes par semaine ⇄ L’adulte vise 30 minutes par jour
+x L’enfant vise 15 minutes par jour ⇄ L’enfant vise 60 minutes par jour
+
+@ r61-bioth-o-gro1
+= Biothérapies, grossesse et voyage : vrai ou faux ? ⇒ Évaluer
+~ Enceinte ou en voyage sous biothérapie : vrai ou faux ?
+~ Anti-TNF, grossesse et vaccins : vrai ou faux ?
+x Le rituximab est sûr au 3e trimestre ⇄ Le méthotrexate est contre-indiqué
+x Le BCG du nouveau-né est fait à la naissance ⇄ Le BCG du nouveau-né exposé attend
+
+@ r61-sarc-l-gra1
+= Granulome de la sarcoïdose : vrai ou faux ? ⇒ Évaluer
+~ Sarcoïdose, comment se forme le granulome ? Vrai ou faux ?
+~ Cellules épithélioïdes de la sarcoïdose : vrai ou faux ?
+x Une nécrose caséeuse est présente ⇄ La nécrose caséeuse est absente
+x Le lymphocyte B le dirige ⇄ Le lymphocyte T CD4 le dirige
+
+@ r61-ekg-j-flu2
+= ECG du flutter commun : vrai ou faux ? ⇒ Aspect en dents de scie
+~ Toits d’usine : vrai ou faux ?
+~ Activité atriale à 300/min : vrai ou faux ?
++ Une conduction 2/1 donne 150/min ⇄ Une conduction 2/1 donne 220/min
++ Les ondes P normales sont absentes ⇄ Les ondes P précèdent chaque QRS
+
+@ r61-fer-v-enfant
+= Carence martiale de l’enfant : vrai ou faux ? ⇒ Prématurité, lait de vache, alimentation
+~ Enfant qui manque de fer : vrai ou faux ?
+~ Fer et petite enfance : vrai ou faux ?
++ La dose est de 5 à 10 mg/kg/j ⇄ La dose est de 0,5 mg/kg/j
++ La durée est d’au moins 3 mois ⇄ La durée est de 10 jours
+
+@ r61-artm-k3-aomi1
+= Artériopathie oblitérante des membres inférieurs : vrai ou faux ? ⇒ Vrai/Faux
+~ Artères des jambes bouchées : vrai ou faux ?
+~ Jambe mal irriguée, causes : vrai ou faux ?
++ Le diabète touche les artères distales ⇄ Le diabète touche l’aorte en priorité
++ Le tabac est le premier facteur ⇄ La sédentarité est le premier facteur
+
+@ r61-ivc-a-epi1
+= Insuffisance veineuse chronique : vrai ou faux ? ⇒ Évaluer
+~ Maladie des veines, combien ? Vrai ou faux ?
+~ Varices et ulcères, chiffres : vrai ou faux ?
+x L’homme est plus touché ⇄ La femme est plus touchée
+x L’âge est sans effet ⇄ La fréquence augmente avec l’âge
+
+@ r61-ulj-v-soins
+= Soins locaux d’un ulcère de jambe : vrai ou faux ? ⇒ Eau, détersion, pansement adapté
+~ Panser un ulcère de jambe : vrai ou faux ?
+~ Soins d’une plaie chronique de jambe : vrai ou faux ?
++ La compression traite la cause veineuse ⇄ Le pansement seul traite la cause veineuse
++ Un émollient protège la peau autour ⇄ Un antibiotique local protège la peau autour
+
+@ r61-trpl-a-dca1
+= Donneur à cœur arrêté (Maastricht 3) : vrai ou faux ? ⇒ Évaluer
+~ Prélever après un arrêt des traitements : vrai ou faux ?
+~ Maastricht 3 : vrai ou faux ?
+x L’équipe de greffe décide l’arrêt des soins ⇄ L’équipe de réanimation décide l’arrêt des soins
+x La mort est encéphalique avec cœur battant ⇄ La mort suit l’arrêt circulatoire
+
+@ r61-pnut-i-ap2
+= Activité physique et santé : vrai ou faux ? ⇒ Vrai/Faux
+~ Bouger pour rester en bonne santé : vrai ou faux ?
+~ Effets de l’exercice : vrai ou faux ?
+x Le bénéfice cesse à 60 ans ⇄ Le bénéfice existe à tout âge
+x Une maladie chronique la contre-indique ⇄ Une maladie chronique est une indication
+
+@ r61-thyx-l-epi1
+= Hyperthyroïdie : épidémiologie, vrai ou faux ? ⇒ Évaluer
+~ Thyroïde trop active, qui et combien ? Vrai ou faux ?
+~ Fréquence des hyperthyroïdies : vrai ou faux ?
+x L’homme est plus touché ⇄ La femme est plus touchée
+x Le goitre toxique est la première cause ⇄ Basedow est la première cause
+
+@ r61-athr-c-epi1
+= Maladies cardiovasculaires en France : vrai ou faux ? ⇒ Vrai/Faux
+~ Cœur et artères, chiffres français : vrai ou faux ?
+~ Combien meurent du cœur en France ? Vrai ou faux ?
+x Elles sont la première cause de mort des hommes ⇄ Elles sont la première cause de mort des femmes
+x La mortalité est plus élevée au sud qu’au nord ⇄ La mortalité est plus élevée au nord qu’au sud
+
+@ r61-ivc-l-phy1
+= Insuffisance veineuse chronique : vrai ou faux ? ⇒ Évaluer
+~ Pourquoi les veines deviennent-elles malades ? Vrai ou faux ?
+~ Reflux et pression veineuse : vrai ou faux ?
+x Le mollet freine le retour ⇄ La pompe du mollet aide le retour
+x Les valvules poussent le sang vers le bas ⇄ Les valvules empêchent le reflux
+
+@ r61-fa-w-comorb
+= Comorbidités de la FA : vrai ou faux ? ⇒ Insuffisance cardiaque fréquemment associée
+~ Maladies associées à une arythmie atriale : vrai ou faux ?
+~ FA et autres maladies : vrai ou faux ?
+x L’apnée du sommeil protège ⇄ L’apnée du sommeil favorise la FA
+x L’obésité est sans lien ⇄ Perdre du poids réduit les récidives
+
+@ r61-bioth-l-aut1
+= Autogreffe de cellules souches hématopoïétiques : vrai ou faux ? ⇒ Évaluer
+~ Réinjecter ses propres cellules souches : vrai ou faux ?
+~ Autogreffe : vrai ou faux ?
+x Un donneur est recherché ⇄ Le patient est son propre donneur
+x Un immunosuppresseur au long cours est nécessaire ⇄ L’immunosuppresseur est inutile
+
+@ r61-fa-q2-frq1
+= Contrôle de fréquence d’une FA : vrai ou faux ? ⇒ Vrai/Faux
+~ Ralentir une FA : vrai ou faux ?
+~ FA rapide, quel médicament ? Vrai ou faux ?
+x La cible de repos est de 60/min ⇄ La cible de repos est inférieure à 110/min
+x Diltiazem et bêtabloquant s’associent sans risque ⇄ Un bêtabloquant est un premier choix
+
+@ r61-athr-a-sit3
+= Athérome et flux sanguin : vrai ou faux ? ⇒ Évaluer
+~ Où se forment les plaques ? Vrai ou faux ?
+~ Bifurcations et athérome : vrai ou faux ?
+x L’artère mammaire interne est un site fréquent ⇄ L’artère mammaire interne est épargnée
+x Les veines en sont atteintes ⇄ Les artères de gros et moyen calibre sont touchées
+
+@ r61-isur-o-eq2
+= Hydrocortisone dans l’insuffisance surrénale : vrai ou faux ? ⇒ Évaluer
+~ Remplacer le cortisol : vrai ou faux ?
+~ Addison, l’hydrocortisone : vrai ou faux ?
+x La dose forte est le soir ⇄ La dose forte est le matin
+x La dose est de 80 mg par jour ⇄ La dose est de 15 à 25 mg par jour
+
+@ r61-peric-i-tam2
+= Tamponnade : vrai ou faux ? ⇒ Vrai/Faux
+~ Cœur comprimé par un épanchement : vrai ou faux ?
+~ Péricarde plein de liquide : vrai ou faux ?
+x Un diurétique soulage ⇄ Un drainage soulage
+x La tension s’élève ⇄ La tension chute
+
+@ r61-gyma-e3-mam1
+= Mammographie devant une gynécomastie : vrai ou faux ? ⇒ Vrai/Faux
+~ Sein de l’homme et imagerie : vrai ou faux ?
+~ Radiographier un sein masculin : vrai ou faux ?
++ L’échographie la complète ⇄ La scintigraphie la complète
++ Un écoulement sanglant l’indique ⇄ Une puberté l’indique
+
+@ r61-trpl-a-hla1
+= Compatibilité immunologique en greffe : vrai ou faux ? ⇒ Évaluer
+~ Greffon et receveur, sont-ils compatibles ? Vrai ou faux ?
+~ HLA, ABO et anticorps : vrai ou faux ?
+x Le HLA est identique chez tous ⇄ Le HLA est très polymorphe
+x Une grossesse évite l’immunisation ⇄ Une grossesse peut immuniser
+
+@ r61-gyma-a-idi1
+= Gynécomastie idiopathique : vrai ou faux ? ⇒ Évaluer
+~ Gros sein masculin sans cause : vrai ou faux ?
+~ Gynécomastie inexpliquée : vrai ou faux ?
+x Elle est rare ⇄ Elle est l’une des formes les plus fréquentes
+x Une fibrose ancienne régresse ⇄ Une fibrose ancienne s’opère
+
+@ r61-gyma-a-gen2
+= Gynécomastie des maladies générales : vrai ou faux ? ⇒ Évaluer
+~ Foie, rein et sein masculin : vrai ou faux ?
+~ Maladie chronique et gynécomastie : vrai ou faux ?
+x L’hypothyroïdie en est la cause type ⇄ L’hyperthyroïdie en est une cause
+x La spironolactone la corrige ⇄ La spironolactone la provoque
+
+@ r61-gyma-c-phy1
+= Physiopathologie de la gynécomastie : vrai ou faux ? ⇒ Vrai/Faux
+~ Pourquoi un homme a-t-il des seins ? Vrai ou faux ?
+~ Œstrogènes, androgènes et sein masculin : vrai ou faux ?
+x Une hausse d’androgènes en est la cause ⇄ Une baisse d’androgènes y contribue
+x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase

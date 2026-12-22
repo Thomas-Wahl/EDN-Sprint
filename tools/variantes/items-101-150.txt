@@ -16237,3 +16237,997 @@ x La radiographie reflète bien la douleur ⇄ La douleur est mal corrélée à 
 ~ Follicule pilosébacé bouché : vrai ou faux ?
 x Le chocolat en est la cause principale ⇄ Les androgènes stimulent la glande sébacée
 x La lésion élémentaire est la bulle ⇄ Le comédon en est la lésion élémentaire
+
+@ r61-vert-i3-sym1
+= Traitement symptomatique d’un vertige aigu : vrai ou faux ? ⇒ Vrai/Faux
+~ Calmer un vertige brutal : vrai ou faux ?
+~ Médicaments du grand vertige : vrai ou faux ?
++ L’acétylleucine est souvent prescrite ⇄ La bétahistine se donne en urgence IV
++ Un antiémétique est utile ⇄ Un antibiotique est utile
+
+@ r61-vert-n3-sym1
+= Traitement symptomatique de la crise vertigineuse : vrai ou faux ? ⇒ Vrai/Faux
+~ Crise de vertige avec vomissements, que donner ? Vrai ou faux ?
+~ Vertige aigu, traitement des symptômes : vrai ou faux ?
++ Le lever précoce est encouragé ⇄ L’obscurité pendant 15 jours est conseillée
++ Une hydratation IV se discute si vomissements ⇄ Un diurétique se discute si vomissements
+
+@ r61-vert-r2-epl1
+= Vertige positionnel paroxystique bénin : vrai ou faux ? ⇒ Vrai/Faux
+~ Vertige bref en se tournant dans le lit, le traitement : vrai ou faux ?
+~ Cristaux de l’oreille interne déplacés : vrai ou faux ?
+x L’IRM précède le traitement ⇄ Le diagnostic est clinique
+x La crise dure plusieurs heures ⇄ La crise dure moins d’une minute
+
+@ r61-dfac-l3-ds1
+= Squames grasses du visage et terrain évocateur : vrai ou faux ? ⇒ Vrai/Faux
+~ Rougeurs squameuses des ailes du nez : vrai ou faux ?
+~ Dermatite séborrhéique, terrain et soins : vrai ou faux ?
++ Le stress l’aggrave ⇄ Le soleil l’aggrave en règle
++ Un antifongique local est efficace ⇄ Un antibiotique local est efficace
+
+@ r61-somm-x2-ttt1
+= Insomnie chronique : vrai ou faux ? ⇒ Vrai/Faux
+~ Mal dormir depuis des mois, quel traitement ? Vrai ou faux ?
+~ Dormir mieux sans dépendre d’un comprimé : vrai ou faux ?
+x La sieste longue compense les nuits ⇄ La sieste longue aggrave les nuits
+x Un hypnotique au long cours est la base ⇄ Un hypnotique se limite à 4 semaines
+
+@ r61-erd-u2-scl1
+= Exanthème scarlatiniforme : vrai ou faux ? ⇒ Vrai/Faux
+~ Peau rugueuse et rouge vif d’un enfant fébrile : vrai ou faux ?
+~ Éruption de type scarlatine : vrai ou faux ?
+x Des intervalles de peau saine la séparent ⇄ Les nappes sont sans intervalle de peau saine
+x Un parvovirus en est la cause ⇄ Une toxine streptococcique en est la cause
+
+@ r61-tnc-m3-lew1
+= Maladie à corps de Lewy : vrai ou faux ? ⇒ Vrai/Faux
+~ Démence avec hallucinations et raideur : vrai ou faux ?
+~ Corps de Lewy, le tableau : vrai ou faux ?
++ La cognition fluctue ⇄ La cognition est stable d’un jour à l’autre
++ Un syndrome parkinsonien l’accompagne ⇄ Une chorée l’accompagne
+
+@ r61-vert-x2-mec1
+= Syndrome vestibulaire périphérique aigu : vrai ou faux ? ⇒ Vrai/Faux
+~ Vestibule détruit d’un côté : vrai ou faux ?
+~ Névrite vestibulaire, l’examen : vrai ou faux ?
+x Le nystagmus est vertical ⇄ Le nystagmus est horizonto-rotatoire
+x La fixation du regard augmente le nystagmus ⇄ La fixation du regard diminue le nystagmus
+
+@ r61-fiev-w2-nn1
+= Fièvre chez un nouveau-né de moins de 28 jours : vrai ou faux ? ⇒ Vrai/Faux
+~ Bébé de 15 jours à 38,2 °C : vrai ou faux ?
+~ Nouveau-né fébrile : vrai ou faux ?
+x Une surveillance à domicile est possible ⇄ Une antibiothérapie IV est débutée
+x La ponction lombaire est facultative ⇄ La ponction lombaire fait partie du bilan
+
+@ r61-erd-i3-roug1
+= Rougeole, incubation, Koplik et début de l’éruption : vrai ou faux ? ⇒ Vrai/Faux
+~ Enfant grognon, toux et taches buccales blanches : vrai ou faux ?
+~ Morbillivirus, les étapes : vrai ou faux ?
++ L’incubation dure environ 10 jours ⇄ L’incubation dure 30 jours
++ L’éruption descend en 3 à 4 jours ⇄ L’éruption monte des pieds au visage
+
+@ r61-dfac-b3-ros1
+= Rosacée : formes et traitements, vrai ou faux ? ⇒ Vrai/Faux
+~ Joues rouges et gros nez : vrai ou faux ?
+~ Rosacée, aspects et déclencheurs : vrai ou faux ?
+x Elle touche surtout l’adolescent ⇄ Elle touche surtout l’adulte de 30 à 50 ans
+x L’eau chaude la calme ⇄ L’eau chaude la déclenche
+
+@ r61-dipl-n3-vi1
+= Atteinte du VI : valeur localisatrice et causes, vrai ou faux ? ⇒ Vrai/Faux
+~ Œil qui ne va plus en dehors : vrai ou faux ?
+~ Paralysie de l’abducens, quelles causes ? Vrai ou faux ?
++ La diplopie est horizontale ⇄ La diplopie est verticale
++ Une dissection carotidienne peut en être la cause ⇄ Une cataracte peut en être la cause
+
+@ r61-arth-j3-cox1
+= Radiographie de coxarthrose : vrai ou faux ? ⇒ Vrai/Faux
+~ Hanche usée, lire les clichés : vrai ou faux ?
+~ Images d’une arthrose de hanche : vrai ou faux ?
++ Une ostéophytose de la tête est visible ⇄ Une ostéolyse à l’emporte-pièce est visible
++ Le bassin est radiographié debout de face ⇄ Le fémur est radiographié couché de profil
+
+@ r61-prur-m3-dg1
+= Démarche diagnostique devant un prurit : vrai ou faux ? ⇒ Vrai/Faux
+~ Patient qui se gratte, quelle enquête ? Vrai ou faux ?
+~ Démangeaisons diffuses, le bilan : vrai ou faux ?
++ Une cholestase est cherchée ⇄ Une hypokaliémie est cherchée
++ La gale est évoquée si l’entourage se gratte ⇄ Le psoriasis est évoqué si l’entourage se gratte
+
+@ r61-depa-p3-vf1
+= Perte d’indépendance du sujet âgé : sens, isolement, alitement, vrai ou faux ? ⇒ Vrai/Faux
+~ Pourquoi un aîné devient-il dépendant ? Vrai ou faux ?
+~ Perte d’autonomie, ce qui y mène : vrai ou faux ?
++ La grille AGGIR la mesure ⇄ Le MMSE la mesure
++ La dénutrition y contribue ⇄ L’activité physique y contribue
+
+@ r61-somm-l3-sas1
+= Syndrome d’apnées obstructives du sommeil : vrai ou faux ? ⇒ Vrai/Faux
+~ Ronfleur somnolent : vrai ou faux ?
+~ Arrêts respiratoires nocturnes : vrai ou faux ?
++ L’obésité le favorise ⇄ La maigreur le favorise
++ Un IAH ≥ 30 est sévère ⇄ Un IAH ≥ 5 est sévère
+
+@ r61-somm-z2-sas1
+= SAHOS et conduite automobile : vrai ou faux ? ⇒ Vrai/Faux
+~ Apnées du sommeil et volant : vrai ou faux ?
+~ Chauffeur apnéique, que dit la loi ? Vrai ou faux ?
+x Le médecin prévient la préfecture ⇄ Le patient fait lui-même la démarche
+x Une PPC efficace interdit la conduite ⇄ Une PPC efficace permet la reprise
+
+@ r61-anst-k3-mort1
+= Mortalité liée à l’anesthésie : vrai ou faux ? ⇒ Vrai/Faux
+~ Meurt-on encore d’une anesthésie ? Vrai ou faux ?
+~ Risque vital de l’anesthésie en France : vrai ou faux ?
++ Le score ASA influe ⇄ Le groupe sanguin influe
++ L’hypovolémie mal compensée en est une cause ⇄ La douleur en est une cause
+
+@ r61-ang-x2-dip1
+= Angine diphtérique : vrai ou faux ? ⇒ Vrai/Faux
+~ Corynebacterium diphtheriae et gorge : vrai ou faux ?
+~ Membranes grises sur les amygdales : vrai ou faux ?
+x Le traitement attend le résultat ⇄ Le sérum est donné en urgence
+x La maladie est à déclaration facultative ⇄ La maladie est à déclaration obligatoire
+
+@ r61-osp-a-epi1
+= Fragilité osseuse en chiffres : vrai ou faux ? ⇒ Évaluer
+~ Ostéoporose, combien de personnes ? Vrai ou faux ?
+~ Col du fémur cassé et os fragile, chiffres : vrai ou faux ?
+x Les hommes sont épargnés ⇄ Les hommes en meurent davantage
+x La fracture du col précède celle du poignet ⇄ La fracture du poignet précède celle du col
+
+@ r61-sin-u2-pre1
+= Prélèvements dans les infections naso-sinusiennes : vrai ou faux ? ⇒ Vrai/Faux
+~ Sinusite, faut-il prélever ? Vrai ou faux ?
+~ Pus du sinus au laboratoire : vrai ou faux ?
+x Un mouchage suffit au laboratoire ⇄ Une ponction ou un méat moyen est prélevé
+x Un patient immunodéprimé en est dispensé ⇄ Un patient immunodéprimé est prélevé
+
+@ r61-dfac-n3-ds1
+= Dermatite séborrhéique du visage : vrai ou faux ? ⇒ Vrai/Faux
+~ Sourcils et sillons du nez qui pèlent : vrai ou faux ?
+~ Visage squameux, Malassezia : vrai ou faux ?
++ Le cuir chevelu est souvent touché ⇄ Les paumes sont souvent touchées
++ L’évolution est chronique par poussées ⇄ L’évolution est aiguë sans récidive
+
+@ r61-dfac-w2-ds1
+= Dermatite séborrhéique : vrai ou faux ? ⇒ Vrai/Faux
+~ Pellicules et rougeurs médiofaciales : vrai ou faux ?
+~ Plaques grasses du visage : vrai ou faux ?
+x Un acarien en est la cause ⇄ Une levure Malassezia est impliquée
+x Le traitement guérit pour toujours ⇄ Les rechutes sont fréquentes
+
+@ r61-sep-h3-norb1
+= Névrite optique rétrobulbaire : vrai ou faux ? ⇒ Vrai/Faux
+~ Œil douloureux et vision trouble à 28 ans : vrai ou faux ?
+~ Nerf optique enflammé : vrai ou faux ?
++ La douleur augmente au mouvement de l’œil ⇄ La douleur augmente à la mastication
++ Le fond d’œil est souvent normal ⇄ Le fond d’œil montre une hémorragie
+
+@ r61-sep-p3-norb1
+= NORB : forme bilatérale sévère et risque à long terme, vrai ou faux ? ⇒ Vrai/Faux
+~ Névrite optique, forme et avenir : vrai ou faux ?
+~ Après une névrite optique, que risque-t-on ? Vrai ou faux ?
+x Le corticoïde IV change le handicap final ⇄ Le corticoïde IV accélère la récupération
+x Les anticorps anti-AQP4 signent une SEP ⇄ Les anticorps anti-AQP4 signent une NMO
+
+@ r61-erd-x2-kaw1
+= Syndrome de Kawasaki : vrai ou faux ? ⇒ Vrai/Faux
+~ Fièvre, lèvres rouges et conjonctivite d’un petit : vrai ou faux ?
+~ Vascularite fébrile de l’enfant : vrai ou faux ?
+x Un antibiotique fait céder la fièvre ⇄ La fièvre résiste aux antibiotiques
+x L’âge habituel est 12 ans ⇄ L’âge habituel est inférieur à 5 ans
+
+@ r61-meno-h3-and2
+= Déficit androgénique lié à l’âge : vrai ou faux ? ⇒ Vrai/Faux
+~ Homme vieillissant et testostérone : vrai ou faux ?
+~ Hypogonadisme du sujet âgé : vrai ou faux ?
++ Le dosage se fait le matin ⇄ Le dosage se fait le soir
++ Un cancer de prostate contre-indique le traitement ⇄ Une calvitie contre-indique le traitement
+
+@ r61-vieil-a-dem1
+= Pyramide des âges française : vrai ou faux ? ⇒ Évaluer
+~ Français de plus en plus âgés, repères : vrai ou faux ?
+~ Population française et âge : vrai ou faux ?
+x L’espérance de vie des hommes dépasse celle des femmes ⇄ L’espérance de vie des femmes dépasse celle des hommes
+x Les plus de 85 ans diminuent ⇄ Les plus de 85 ans augmentent
+
+@ r61-depa-c3-def1
+= Autonomie et dépendance : définitions précises, vrai ou faux ? ⇒ Vrai/Faux
+~ Décider ou faire, deux capacités distinctes : vrai ou faux ?
+~ Que veut dire dépendre d’autrui ? Vrai ou faux ?
+x L’APA concerne la perte de vue ⇄ L’APA concerne la perte d’autonomie
+x Le GIR 6 est le plus dépendant ⇄ Le GIR 1 est le plus dépendant
+
+@ r61-depa-i3-def1
+= Gouverner sa vie ou faire seul ses gestes : vrai ou faux ? ⇒ Vrai/Faux
+~ Autonome ou indépendant ? Vrai ou faux ?
+~ Vocabulaire de la dépendance : vrai ou faux ?
++ Un tétraplégique peut être autonome ⇄ Un tétraplégique perd son autonomie
++ Un dément débutant peut être indépendant ⇄ Un dément débutant est dépendant pour manger
+
+@ r61-arth-p3-loc1
+= Arthrose : traumatismes, sport intensif et inflammation, vrai ou faux ? ⇒ Vrai/Faux
+~ Cartilage qui s’use, quelles causes ? Vrai ou faux ?
+~ Pourquoi une articulation s’use-t-elle ? Vrai ou faux ?
+x La maigreur favorise la gonarthrose ⇄ L’obésité favorise la gonarthrose
+x Une méniscectomie protège le genou ⇄ Une méniscectomie favorise la gonarthrose
+
+@ r61-pk-h3-peri1
+= Traitement antiparkinsonien : vrai ou faux ? ⇒ Vrai/Faux
+~ Parkinsonien au bloc ou aux urgences : vrai ou faux ?
+~ Traiter un Parkinson, les pièges : vrai ou faux ?
++ La dompéridone est l’antiémétique possible ⇄ L’halopéridol est l’antiémétique possible
++ Les horaires de prise sont respectés ⇄ Les prises sont regroupées le soir
+
+@ r61-anst-x2-al1
+= Anesthésiques locaux : vrai ou faux ? ⇒ Vrai/Faux
+~ Lidocaïne et apparentés : vrai ou faux ?
+~ Endormir une zone par injection : vrai ou faux ?
+x L’adrénaline raccourcit leur effet ⇄ L’adrénaline prolonge leur effet
+x La toxicité est surtout rénale ⇄ La toxicité est neurologique et cardiaque
+
+@ r61-anst-y2-amb1
+= Chirurgie ambulatoire et réhabilitation améliorée : vrai ou faux ? ⇒ Vrai/Faux
+~ Rentrer chez soi le jour de l’opération : vrai ou faux ?
+~ Opération à la journée : vrai ou faux ?
+x Le jeûne solide est de 12 heures ⇄ Le jeûne solide est de 6 heures
+x L’âge de 70 ans l’interdit ⇄ L’âge de 70 ans reste compatible
+
+@ r61-erd-n3-sca1
+= Exanthème scarlatiniforme : vrai ou faux ? ⇒ Vrai/Faux
+~ Angine et peau granitée : vrai ou faux ?
+~ Enfant à la langue rouge et à la peau rêche : vrai ou faux ?
++ Une desquamation suit ⇄ Des croûtes suivent
++ L’amoxicilline dure 6 jours ⇄ L’aciclovir dure 6 jours
+
+@ r61-alg-c-p3c
+= Surdosage en morphine : vrai ou faux ? ⇒ Vrai/Faux
+~ Trop de morphine : vrai ou faux ?
+~ Patient somnolent sous morphinique : vrai ou faux ?
+x Les pupilles sont dilatées ⇄ Les pupilles sont serrées
+x La naloxone agit plus longtemps que la morphine ⇄ La morphine agit plus longtemps que la naloxone
+
+@ r61-pk-i3-dec1
+= Phase de déclin de la maladie de Parkinson : vrai ou faux ? ⇒ Vrai/Faux
+~ Parkinson évolué : vrai ou faux ?
+~ Dernières phases d’un Parkinson : vrai ou faux ?
++ Des chutes surviennent ⇄ Une fièvre survient
++ Des hallucinations sont possibles ⇄ Une cécité est possible
+
+@ r61-anst-p-obs1
+= Analgésie et anesthésie obstétricales : vrai ou faux ? ⇒ Vrai/Faux
+~ Endormir ou soulager une femme qui accouche : vrai ou faux ?
+~ Anesthésie et grossesse à terme : vrai ou faux ?
+x La rachianesthésie est contre-indiquée pour une césarienne ⇄ La rachianesthésie est habituelle pour une césarienne
+x Le décubitus dorsal est préféré ⇄ Le décubitus latéral gauche est préféré
+
+@ r61-arth-w2-dig1
+= Arthrose digitale à la radiographie : vrai ou faux ? ⇒ Vrai/Faux
+~ Mains arthrosiques, lire les clichés : vrai ou faux ?
+~ Images d’une arthrose des doigts : vrai ou faux ?
+x Des érosions marginales des MCP sont typiques ⇄ Des ostéophytes des IPD sont typiques
+x Le poignet entier est détruit ⇄ La base du pouce est souvent atteinte
+
+@ r61-incu-l-img1
+= Troubles mictionnels : imagerie, vrai ou faux ? ⇒ Évaluer
+~ Fuites urinaires, faut-il des images ? Vrai ou faux ?
+~ Vessie et imagerie : vrai ou faux ?
+x L’urographie est systématique ⇄ La bandelette urinaire est systématique
+x Une hématurie se surveille ⇄ Une hématurie impose une cystoscopie
+
+@ r61-pf-i3-par1
+= Paralysie faciale progressive avec masse prétragienne : vrai ou faux ? ⇒ Vrai/Faux
+~ Visage qui se paralyse en plusieurs semaines : vrai ou faux ?
+~ Paralysie de la face et glande parotide : vrai ou faux ?
++ Une IRM explore la parotide ⇄ Un EEG explore la parotide
++ Le nerf VII traverse la parotide ⇄ Le nerf V moteur traverse la parotide
+
+@ r61-pf-u2-par1
+= Paralysie faciale et tumeur parotidienne : vrai ou faux ? ⇒ Vrai/Faux
+~ Bosse devant l’oreille et visage asymétrique : vrai ou faux ?
+~ Parotide tumorale et nerf facial : vrai ou faux ?
+x Un adénome pléomorphe paralyse la face ⇄ Un adénome pléomorphe respecte le nerf facial
+x Une biopsie chirurgicale directe est la règle ⇄ Une IRM précède la chirurgie
+
+@ r61-ang-j3-lem1
+= Fièvre et tuméfaction cervicale après une angine : Lemierre, vrai ou faux ? ⇒ Vrai/Faux
+~ Frissons et cou douloureux après un mal de gorge : vrai ou faux ?
+~ Lemierre, délai, image et traitement : vrai ou faux ?
++ Le sujet jeune est touché ⇄ Le vieillard est touché
++ Des emboles pulmonaires sont fréquents ⇄ Des emboles cérébraux sont fréquents
+
+@ r61-ang-n3-lem1
+= Thrombophlébite jugulaire post-angineuse : germe et emboles, vrai ou faux ? ⇒ Vrai/Faux
+~ Veine du cou infectée après une angine : vrai ou faux ?
+~ Angine compliquée d’une phlébite du cou : vrai ou faux ?
++ Des nodules pulmonaires excavés sont possibles ⇄ Des bronchectasies sont habituelles
++ Le germe est anaérobie ⇄ Le germe est aérobie strict
+
+@ r61-vieil-l-fra1
+= Fragilité : réversibilité et repérage, vrai ou faux ? ⇒ Évaluer
+~ Aîné fragile, repérer et inverser : vrai ou faux ?
+~ Vieillard vulnérable : vrai ou faux ?
+x L’âge seul la définit ⇄ La vitesse de marche fait partie des critères
+x Le repos la corrige ⇄ L’exercice la corrige
+
+@ r61-sep-i3-pl1
+= Ponction lombaire et PEV dans la SEP : vrai ou faux ? ⇒ Vrai/Faux
+~ LCS et potentiels évoqués d’une SEP : vrai ou faux ?
+~ Examens au-delà de l’IRM dans la SEP : vrai ou faux ?
++ L’index d’IgG est augmenté ⇄ Le glucose du LCS est effondré
++ Les bandes sont absentes du sérum ⇄ Les bandes sont identiques dans le sérum
+
+@ r61-sep-r2-pl1
+= Ponction lombaire et potentiels évoqués dans la SEP : vrai ou faux ? ⇒ Vrai/Faux
+~ Ponction et PEV, que montrent-ils dans la SEP ? Vrai ou faux ?
+~ Synthèse d’IgG dans le LCS : vrai ou faux ?
+x La protéinorachie dépasse 2 g/L ⇄ La protéinorachie est normale ou peu élevée
+x Une PL normale exclut la SEP ⇄ Une PL normale est possible dans la SEP
+
+@ r61-incu-y2-dia1
+= Incontinence urinaire, diagnostic : vrai ou faux ? ⇒ Vrai/Faux
+~ Fuites d’urine, comment les explorer ? Vrai ou faux ?
+~ Perdre ses urines, le bilan : vrai ou faux ?
+x Une IRM pelvienne ouvre le bilan ⇄ Un ECBU ou une bandelette ouvre le bilan
+x Le test à la toux explore l’urgenturie ⇄ Le test à la toux explore l’incontinence d’effort
+
+@ r61-erd-l3-exa1
+= Causes d’exanthème : vrai ou faux ? ⇒ Vrai/Faux
+~ Rougeur diffuse fébrile, quelle cause ? Vrai ou faux ?
+~ Reconnaître une éruption fébrile : vrai ou faux ?
++ Une primo-infection VIH est à évoquer ⇄ Une hépatite C aiguë est à évoquer
++ La rubéole donne des adénopathies occipitales ⇄ La scarlatine donne des vésicules
+
+@ r61-dfac-x2-for1
+= Formes particulières d’acné : vrai ou faux ? ⇒ Vrai/Faux
+~ Acnés particulières : vrai ou faux ?
+~ Boutons du visage dus à une cause externe : vrai ou faux ?
+x La vitamine C en est une cause ⇄ Les corticoïdes en sont une cause
+x L’acné fulminans est bénigne ⇄ L’acné fulminans est fébrile
+
+@ r61-phan-k3-usa1
+= Partenariat avec les usagers et patients : vrai ou faux ? ⇒ Vrai/Faux
+~ Malades partenaires du système de santé : vrai ou faux ?
+~ Patient expert et associations : vrai ou faux ?
++ Un patient expert peut intervenir en ETP ⇄ Un patient expert peut prescrire
++ Une association agréée siège à l’hôpital ⇄ Une association agréée nomme le directeur
+
+@ r61-dlr-n2-neu1
+= Douleur neuropathique : vrai ou faux ? ⇒ Vrai/Faux
+~ Mal dû à une lésion nerveuse : vrai ou faux ?
+~ Brûlures et décharges électriques : vrai ou faux ?
+x Le DN4 est positif dès 2 ⇄ Le DN4 est positif dès 4
+x Un AINS est le premier choix ⇄ Un antiépileptique est un premier choix
+
+@ r61-dlr-q2-age1
+= Évaluer la douleur du sujet âgé : vrai ou faux ? ⇒ Vrai/Faux
+~ Repérer la souffrance d’un aîné : vrai ou faux ?
+~ Vieillard qui a mal : vrai ou faux ?
+x Le silence exclut la douleur ⇄ Le silence peut cacher la douleur
+x Doloplus explore l’humeur ⇄ Doloplus explore la douleur chronique
+
+@ r61-dlr-r2-sii1
+= Syndrome de l’intestin irritable (Rome IV) : vrai ou faux ? ⇒ Vrai/Faux
+~ Ventre douloureux sans lésion : vrai ou faux ?
+~ Côlon irritable, critères et bilan : vrai ou faux ?
+x Une anémie fait partie du tableau ⇄ Une anémie est un signe d’alarme
+x La coloscopie est systématique à 25 ans ⇄ La coloscopie est réservée aux signes d’alarme
+
+@ r61-marc-i3-ast1
+= Astasie-abasie : vrai ou faux ? ⇒ Vrai/Faux
+~ Impossible de tenir debout sans paralysie : vrai ou faux ?
+~ Marche perdue, force conservée : vrai ou faux ?
++ Une rétropulsion est fréquente ⇄ Un steppage est fréquent
++ Une hydrocéphalie à pression normale est évoquée ⇄ Une sciatique est évoquée
+
+@ r61-dipl-x2-plan1
+= Diplopie après fracture du plancher orbitaire : vrai ou faux ? ⇒ Vrai/Faux
+~ Voir double après un coup sur l’œil : vrai ou faux ?
+~ Plancher de l’orbite cassé : vrai ou faux ?
+x Le muscle droit latéral est incarcéré ⇄ Le muscle droit inférieur est incarcéré
+x L’œil est saillant ⇄ L’œil est enfoncé
+
+@ r61-tnc-r2-flt1
+= Dégénérescence lobaire fronto-temporale : vrai ou faux ? ⇒ Vrai/Faux
+~ Démence frontale : vrai ou faux ?
+~ Désinhibition à 58 ans : vrai ou faux ?
+x Les hallucinations visuelles sont précoces ⇄ Les troubles du comportement sont précoces
+x La donépézil est conseillé ⇄ Les anticholinestérasiques sont inutiles
+
+@ r61-erd-o-meg2
+= Mégalérythème épidémique : vrai ou faux ? ⇒ Évaluer
+~ Joues giflées : vrai ou faux ?
+~ Parvovirus B19 de l’enfant : vrai ou faux ?
+x L’éviction scolaire dure 10 jours ⇄ L’éviction scolaire est inutile
+x La grossesse est sans risque ⇄ La grossesse expose à l’anasarque
+
+@ r61-tme-j3-hto1
+= Hypotension orthostatique : vrai ou faux ? ⇒ Vrai/Faux
+~ Tension qui chute au lever : vrai ou faux ?
+~ Vertige en se levant : vrai ou faux ?
++ Un antihypertenseur peut en être la cause ⇄ Un corticoïde en est la cause habituelle
++ La diastolique perd au moins 10 mmHg ⇄ La diastolique perd au moins 30 mmHg
+
+@ r61-toxi-e3-ter1
+= Toxidermie et infections virales : vrai ou faux ? ⇒ Vrai/Faux
+~ Terrain et réactions cutanées aux médicaments : vrai ou faux ?
+~ Virus, gènes et allergie aux médicaments : vrai ou faux ?
++ HLA-B*5701 prédit la réaction à l’abacavir ⇄ HLA-B27 prédit la réaction à l’abacavir
++ L’exanthème débute entre J4 et J14 ⇄ L’exanthème débute au bout de 3 mois
+
+@ r61-dfac-n2-ros1
+= Rosacée : vrai ou faux ? ⇒ Vrai/Faux
+~ Visage rouge à papules : vrai ou faux ?
+~ Couperose et papules : vrai ou faux ?
+x L’ivermectine crème est contre-indiquée ⇄ L’ivermectine crème est un traitement
+x Les cils sont épargnés ⇄ L’œil peut être atteint
+
+@ r61-dipl-i3-vi1
+= Paralysie du VI : vrai ou faux ? ⇒ Vrai/Faux
+~ Œil bloqué en dehors : vrai ou faux ?
+~ Diplopie horizontale et abducens : vrai ou faux ?
++ L’œil est dévié en dedans ⇄ L’œil est dévié en dehors
++ Le muscle droit latéral est touché ⇄ Le muscle droit médial est touché
+
+@ r61-dipl-s2-vi1
+= Paralysie du nerf abducens (VI) : vrai ou faux ? ⇒ Vrai/Faux
+~ Nerf crânien VI lésé : vrai ou faux ?
+~ Convergence d’un œil et diplopie : vrai ou faux ?
+x La diplopie est monoculaire ⇄ La diplopie cède à l’occlusion d’un œil
+x La pupille est dilatée ⇄ La pupille est normale
+
+@ r61-palc-l-da1
+= Directives anticipées et fin de vie : vrai ou faux ? ⇒ Évaluer
+~ Écrire ses volontés pour la fin de vie : vrai ou faux ?
+~ Volontés anticipées, leur portée : vrai ou faux ?
+x Elles expirent après 3 ans ⇄ Elles sont valables sans limite de durée
+x Elles sont définitives ⇄ Elles sont révisables
+
+@ r61-palc-l-pro1
+= Proportionnalité des soins : vrai ou faux ? ⇒ Évaluer
+~ Ni trop ni trop peu de soins : vrai ou faux ?
+~ Limiter un traitement disproportionné : vrai ou faux ?
+x L’alimentation par sonde est un soin de confort ⇄ L’hydratation artificielle est un traitement
+x Le médecin décide seul de l’arrêt ⇄ Une procédure collégiale précède l’arrêt
+
+@ r61-palc-l-ref1
+= Refus d’un traitement vital : réitération, vrai ou faux ? ⇒ Évaluer
+~ Patient qui refuse un soin salvateur : vrai ou faux ?
+~ Dire non à un traitement : vrai ou faux ?
+x Le refus est transmis au procureur ⇄ Le refus est inscrit au dossier
+x Le médecin passe outre ⇄ Le médecin informe des conséquences
+
+@ r61-phan-l-sen1
+= Évaluation des déficiences sensorielles : vrai ou faux ? ⇒ Évaluer
+~ Tester la vue, l’ouïe et le toucher : vrai ou faux ?
+~ Sens défaillants d’un aîné : vrai ou faux ?
+x Une acuité de 5/10 définit la cécité ⇄ Une acuité inférieure à 1/20 définit la cécité
+x La voix chuchotée teste l’équilibre ⇄ La voix chuchotée teste l’audition
+
+@ r61-dfac-w2-gea1
+= Évaluation de la sévérité d’une acné : vrai ou faux ? ⇒ Vrai/Faux
+~ Coter une acné : vrai ou faux ?
+~ Acné légère ou sévère ? Vrai ou faux ?
+x Les cicatrices sont ignorées ⇄ Les cicatrices se notent aussi
+x Le grade 5 correspond à une peau saine ⇄ Le grade 5 correspond à une acné très sévère
+
+@ r61-psor-o-epi1
+= Psoriasis : vrai ou faux ? ⇒ Évaluer
+~ Plaques squameuses, qui et quand ? Vrai ou faux ?
+~ Fréquence du psoriasis : vrai ou faux ?
+x Il touche 0,1 % de la population ⇄ Il touche environ 2 à 3 % de la population
+x Un rhumatisme est rare ⇄ Un rhumatisme touche environ 20 à 30 % des patients
+
+@ r61-arth-k3-eval1
+= Évaluation d’une arthrose : vrai ou faux ? ⇒ Vrai/Faux
+~ Mesurer la gêne d’une arthrose : vrai ou faux ?
+~ Suivre un arthrosique : vrai ou faux ?
++ Le WOMAC explore la fonction ⇄ Le DAS28 explore la fonction
++ Douleur et image sont peu corrélées ⇄ Douleur et image vont de pair
+
+@ r61-meno-o-bdc2
+= Bouffée de chaleur de la ménopause : vrai ou faux ? ⇒ Évaluer
+~ Avoir subitement chaud à 52 ans : vrai ou faux ?
+~ Flush climatérique : vrai ou faux ?
+x La température monte à 39 °C ⇄ La température reste normale
+x Elle débute par les pieds ⇄ Des sueurs la suivent
+
+@ r61-mvta-a-tre2
+= Tremblement essentiel : vrai ou faux ? ⇒ Évaluer
+~ Mains qui tremblent en portant un verre : vrai ou faux ?
+~ Tremblement familial : vrai ou faux ?
+x Il est de repos ⇄ Il s’améliore avec un peu d’alcool
+x La lévodopa est efficace ⇄ Le propranolol est efficace
+
+@ r61-somm-j3-hyps1
+= Hypersomnolence : vrai ou faux ? ⇒ Vrai/Faux
+~ Dormir trop le jour : vrai ou faux ?
+~ Somnolence diurne, mesurer et classer : vrai ou faux ?
++ Un test itératif de latence mesure l’endormissement ⇄ Une spirométrie mesure l’endormissement
++ L’hypocrétine est effondrée dans la narcolepsie 1 ⇄ La mélatonine est effondrée dans la narcolepsie 1
+
+@ r61-arth-l-trt1
+= Traitement de l’arthrose des membres : vrai ou faux ? ⇒ Évaluer
+~ Soulager une arthrose du genou ou de la main : vrai ou faux ?
+~ Genou arthrosique, que proposer ? Vrai ou faux ?
+x Le repos prolongé protège ⇄ L’activité physique est la base
+x Un AINS oral précède le gel ⇄ Un AINS en gel est un premier choix
+
+@ r61-prur-l-lic1
+= Lichénification : vrai ou faux ? ⇒ Évaluer
+~ Peau épaissie par le grattage : vrai ou faux ?
+~ Plaque épaisse quadrillée : vrai ou faux ?
+x Elle apparaît en 24 heures ⇄ Elle signe un prurit ancien
+x Le quadrillage cutané disparaît ⇄ Le quadrillage cutané est accentué
+
+@ r61-meno-a-tst1
+= Vieillissement testiculaire : vrai ou faux ? ⇒ Évaluer
+~ Testicule après 50 ans : vrai ou faux ?
+~ Andropause, est-ce comme la ménopause ? Vrai ou faux ?
+x La production cesse en un an ⇄ La baisse est progressive
+x Chaque homme de 70 ans est carencé ⇄ Une minorité d’hommes âgés est carencée
+
+@ r61-meno-k3-dala1
+= Déficit androgénique de l’homme âgé : vrai ou faux ? ⇒ Vrai/Faux
+~ Homme de 65 ans, libido et testostérone : vrai ou faux ?
+~ Hypogonadisme tardif : vrai ou faux ?
++ L’hématocrite est surveillé ⇄ La calcémie est surveillée
++ Le PSA est dosé avant ⇄ L’AFP est dosée avant
+
+@ r61-vieil-i-age2
+= Âge de la vieillesse : vrai ou faux ? ⇒ Vrai/Faux
+~ À quel âge est-on vieux ? Vrai ou faux ?
+~ Vieillir, une question d’années ? Vrai ou faux ?
++ L’OMS retient 60 ou 65 ans ⇄ L’OMS retient 50 ans
++ Les comorbidités comptent ⇄ La retraite marque le début biologique
+
+@ r61-reed-l-mpr1
+= Médecin de médecine physique et réadaptation : vrai ou faux ? ⇒ Évaluer
+~ Rôle du médecin de rééducation : vrai ou faux ?
+~ MPR : vrai ou faux ?
+x Il pose les plâtres de routine ⇄ Il prescrit l’appareillage
+x Il exerce le massage quotidien ⇄ Il évalue les incapacités
+
+@ r61-tme-l-exa1
+= Sujet âgé chuteur : examens, vrai ou faux ? ⇒ Évaluer
+~ Chute d’un aîné, quel bilan ? Vrai ou faux ?
+~ Explorer des chutes répétées : vrai ou faux ?
+x Un scanner cérébral est systématique ⇄ L’hypotension orthostatique est cherchée
+x La CPK se dose après une chute brève ⇄ La CPK se dose après une station au sol prolongée
+
+@ r61-reed-l-kin1
+= Kinésithérapie : séances, accord préalable, accès direct, vrai ou faux ? ⇒ Évaluer
+~ Séances de kiné, les règles : vrai ou faux ?
+~ Prescrire un kinésithérapeute : vrai ou faux ?
+x Le nombre de séances est obligatoire ⇄ Le nombre de séances est facultatif sur l’ordonnance
+x Le kinésithérapeute prescrit un arrêt ⇄ Le kinésithérapeute établit un bilan
+
+@ r61-ang-w2-lem1
+= Syndrome de Lemierre : vrai ou faux ? ⇒ Vrai/Faux
+~ Veine jugulaire infectée après une angine : vrai ou faux ?
+~ Angine puis frissons et toux : vrai ou faux ?
+x Le streptocoque A en est la cause ⇄ L’antibiotique dure 3 à 6 semaines
+x Le début suit l’angine de 2 mois ⇄ Le début suit l’angine d’environ une semaine
+
+@ r61-ang-a-cpl2
+= Complications post-streptococciques : vrai ou faux ? ⇒ Évaluer
+~ Après une angine à streptocoque, que craindre ? Vrai ou faux ?
+~ Suites immunologiques d’une angine : vrai ou faux ?
+x Le RAA débute à 48 heures ⇄ Le RAA débute après 2 à 3 semaines
+x L’antibiotique dure 21 jours ⇄ L’antibiotique dure 6 jours
+
+@ r61-anst-e3-act1
+= Activité d’anesthésie en France : vrai ou faux ? ⇒ Vrai/Faux
+~ Combien d’anesthésies par an ? Vrai ou faux ?
+~ Pratique de l’anesthésie en France : vrai ou faux ?
++ La consultation a lieu au moins 48 h avant ⇄ La consultation a lieu au bloc
++ Une visite préanesthésique est faite la veille ou le jour ⇄ La visite préanesthésique est faite par le chirurgien
+
+@ r61-toxi-a-pho2
+= Photosensibilité médicamenteuse : vrai ou faux ? ⇒ Évaluer
+~ Coup de soleil anormal sous médicament : vrai ou faux ?
+~ Doxycycline et soleil : vrai ou faux ?
+x La phototoxicité est immunologique ⇄ La photoallergie est immunologique
+x Le visage est épargné ⇄ Les zones découvertes sont touchées
+
+@ r61-vert-t-mec1
+= Déficit vestibulaire périphérique droit : vrai ou faux ? ⇒ Évaluer
+~ Oreille interne droite détruite : vrai ou faux ?
+~ Vestibule droit muet, l’examen : vrai ou faux ?
+x L’audition est perdue en règle ⇄ L’audition est normale dans la névrite
+x Les bras dévient à gauche ⇄ Les bras dévient à droite
+
+@ r61-meno-y2-dala1
+= Déficit androgénique lié à l’âge : vrai ou faux ? ⇒ Vrai/Faux
+~ Doser la testostérone d’un homme âgé : vrai ou faux ?
+~ Testostérone basse à 70 ans : vrai ou faux ?
+x Un seul dosage suffit ⇄ Deux dosages sont nécessaires
+x La prolactine est inutile ⇄ La LH précise l’origine
+
+@ r61-marc-l-fon1
+= Marche fonctionnelle : diagnostic et simulation, vrai ou faux ? ⇒ Évaluer
+~ Marche bizarre sans lésion : vrai ou faux ?
+~ Trouble fonctionnel de la marche : vrai ou faux ?
+x Le diagnostic est d’élimination pure ⇄ La variabilité à la distraction oriente
+x L’explication au patient est nuisible ⇄ L’explication au patient aide
+
+@ r61-mchr-j3-hand1
+= Handicap et aidants : vrai ou faux ? ⇒ Vrai/Faux
+~ Proches qui aident un malade : vrai ou faux ?
+~ Handicap, la loi et l’entourage : vrai ou faux ?
++ La MDPH évalue les besoins ⇄ La mairie évalue les besoins
++ Un droit au répit existe ⇄ Un salaire automatique existe
+
+@ r61-sedx-e3-loi1
+= Ce que prévoit la loi Claeys-Leonetti de 2016 : vrai ou faux ? ⇒ Vrai/Faux
+~ Fin de vie, que permet la loi ? Vrai ou faux ?
+~ Loi du 2 février 2016 : vrai ou faux ?
++ Les directives anticipées s’imposent en règle ⇄ Les directives anticipées sont consultatives
++ Une décision collégiale est requise ⇄ Une décision du juge est requise
+
+@ r61-phan-l-neg1
+= Négligence spatiale unilatérale : vrai ou faux ? ⇒ Évaluer
+~ Ignorer la moitié gauche du monde : vrai ou faux ?
+~ Héminégligence : vrai ou faux ?
+x Le patient en a conscience ⇄ Le patient en a peu conscience
+x Elle équivaut à une hémianopsie ⇄ Elle se distingue d’une hémianopsie
+
+@ r61-dfac-y2-ds1
+= Dermatite séborrhéique : vrai ou faux ? ⇒ Vrai/Faux
+~ Dermite des sillons nasogéniens : vrai ou faux ?
+~ Levure et peau grasse : vrai ou faux ?
+x Le stress la calme ⇄ Le stress la déclenche
+x Un corticoïde fort est appliqué des mois ⇄ Un antifongique local est appliqué
+
+@ r61-dfac-l-phy2
+= Acné : vrai ou faux ? ⇒ Évaluer
+~ Boutons de l’adolescent, vrai ou idées reçues ? Vrai ou faux ?
+~ D’où vient l’acné ? Vrai ou faux ?
+x Le soleil la guérit ⇄ Le soleil l’améliore puis elle rebondit
+x Percer les boutons aide ⇄ Percer les boutons laisse des cicatrices
+
+@ r61-sedx-i-rec3
+= Équipe mobile de soins palliatifs : vrai ou faux ? ⇒ Vrai/Faux
+~ EMSP : vrai ou faux ?
+~ Soins palliatifs à l’hôpital, l’équipe qui se déplace : vrai ou faux ?
++ Elle conseille le service ⇄ Elle dispose de ses propres lits
++ Elle intervient à la demande ⇄ Elle intervient sur décision du juge
+
+@ r61-alg-z-ne1
+= Douleur neuropathique : vrai ou faux ? ⇒ Vrai
+~ Calmer des brûlures d’origine nerveuse : vrai ou faux ?
+~ Médicaments des douleurs neurogènes : vrai ou faux ?
+x Le paracétamol est très efficace ⇄ La gabapentine est efficace
+x La dose pleine est donnée d’emblée ⇄ La dose est augmentée par paliers
+
+@ r61-smit-l-cnr1
+= CNR : désignation et missions, vrai ou faux ? ⇒ Évaluer
+~ Laboratoires experts d’un germe : vrai ou faux ?
+~ Centres nationaux de référence : vrai ou faux ?
+x Ils soignent les patients ⇄ Ils expertisent les souches
+x Ils dépendent des mairies ⇄ Ils travaillent avec Santé publique France
+
+@ r61-osp-t-phy1
+= Ostéoporose primitive : vrai ou faux ? ⇒ Évaluer
+~ Pourquoi l’os devient-il fragile ? Vrai ou faux ?
+~ Remodelage osseux et ménopause : vrai ou faux ?
+x L’ostéoblaste résorbe l’os ⇄ L’ostéoclaste résorbe l’os
+x Le pic de masse osseuse est à 45 ans ⇄ Le pic de masse osseuse est vers 20-25 ans
+
+@ r61-arth-t-cdr1
+= Coxarthrose destructrice rapide : vrai ou faux ? ⇒ Évaluer
+~ Hanche détruite en quelques mois : vrai ou faux ?
+~ Arthrose de hanche à marche rapide : vrai ou faux ?
+x La CRP est très élevée ⇄ La CRP est normale ou peu élevée
+x Elle touche l’homme de 30 ans ⇄ Elle touche la femme âgée
+
+@ r61-dfac-s-ds3
+= Dermatite séborrhéique : vrai ou faux ? ⇒ Clinique, squames grasses, VIH si sévère
+~ Visage qui pèle autour du nez : vrai ou faux ?
+~ Reconnaître une dermatite séborrhéique : vrai ou faux ?
+x Une biopsie est nécessaire ⇄ La biopsie est inutile
+x La face d’extension des coudes est touchée ⇄ Les sillons nasogéniens sont touchés
+
+@ r61-depa-i-apa2
+= APA : vrai ou faux ? ⇒ Vrai/Faux
+~ Aide à l’autonomie après 60 ans : vrai ou faux ?
+~ Payer l’aide à domicile d’un aîné : vrai ou faux ?
++ Elle concerne les GIR 1 à 4 ⇄ Elle concerne les GIR 5 et 6
++ Une participation dépend des revenus ⇄ Une récupération sur succession existe
+
+@ r61-reed-i-orth2
+= Prescription d’orthophonie : vrai ou faux ? ⇒ Vrai/Faux
+~ Séances d’orthophonie, les règles : vrai ou faux ?
+~ Envoyer un enfant chez l’orthophoniste : vrai ou faux ?
+x Il est réservé aux enfants ⇄ Il traite aussi l’aphasie de l’adulte
+x Il traite la voix par chirurgie ⇄ Il rééduque la déglutition
+
+@ r61-erd-i-ebv2
+= Rash à l’amoxicilline sous EBV : vrai ou faux ? ⇒ Vrai/Faux
+~ Éruption d’une angine traitée par amoxicilline : vrai ou faux ?
+~ MNI et antibiotique : vrai ou faux ?
++ Elle est maculopapuleuse ⇄ Elle est vésiculeuse
++ Un test cutané tranche ⇄ Une biopsie tranche
+
+@ r61-ang-i-ves2
+= Angines vésiculeuses : vrai ou faux ? ⇒ Vrai/Faux
+~ Gorge couverte de petites vésicules : vrai ou faux ?
+~ Herpangine et angine herpétique : vrai ou faux ?
++ Un virus en est la cause ⇄ Un streptocoque en est la cause
++ Le coxsackie donne une herpangine ⇄ L’EBV donne une herpangine
+
+@ r61-dfac-i-ctr2
+= Contraception chez une patiente acnéique : vrai ou faux ? ⇒ Vrai/Faux
+~ Pilule et acné : vrai ou faux ?
+~ Choisir une contraception quand on a de l’acné : vrai ou faux ?
++ L’isotrétinoïne impose une contraception ⇄ Le peroxyde de benzoyle impose une contraception
++ Le norgestimate est une 2e ligne ⇄ La spironolactone est un contraceptif
+
+@ r61-sedx-y2-spc1
+= Sédation profonde et continue jusqu’au décès : vrai ou faux ? ⇒ Vrai/Faux
+~ Endormir un mourant en fin de vie : vrai ou faux ?
+~ SPCJD : vrai ou faux ?
+x L’objectif est de provoquer la mort ⇄ L’objectif est de soulager
+x La morphine est le sédatif ⇄ Le midazolam est le sédatif
+
+@ r61-prur-k3-prg1
+= Prurigo : vrai ou faux ? ⇒ Vrai/Faux
+~ Papules excoriées des bras et jambes : vrai ou faux ?
+~ Boutons de grattage : vrai ou faux ?
++ Une cholestase est recherchée ⇄ Une anémie isolée est recherchée
++ Le milieu du dos est épargné ⇄ Le visage est le premier touché
+
+@ r61-incu-k3-nyc1
+= Nycturie : vrai ou faux ? ⇒ Vrai/Faux
+~ Se lever la nuit pour uriner : vrai ou faux ?
+~ Uriner trois fois par nuit : vrai ou faux ?
++ Une apnée du sommeil est une cause ⇄ Une hypothyroïdie est une cause type
++ L’insuffisance cardiaque en est une cause ⇄ L’hypotension en est une cause
+
+@ r61-mvta-l-tr2
+= Tremblement de repos : vrai ou faux ? ⇒ Évaluer
+~ Mains qui tremblent au repos : vrai ou faux ?
+~ Tremblement parkinsonien : vrai ou faux ?
+x La fréquence est de 12 Hz ⇄ La fréquence est de 4 à 6 Hz
+x Il est symétrique d’emblée ⇄ Il débute d’un seul côté
+
+@ r61-pped-l-per1
+= Soins palliatifs en périnatalité : vrai ou faux ? ⇒ Évaluer
+~ Nouveau-né condamné, l’accompagner : vrai ou faux ?
+~ Naissance et fin de vie : vrai ou faux ?
+x Les parents sont écartés ⇄ Les parents préparent un projet de naissance
+x Le soulagement est secondaire ⇄ Le confort du bébé est la priorité
+
+@ r61-vieil-i-bou2
+= Gériatrie : vrai ou faux ? ⇒ Vrai/Faux
+~ Médecine du grand âge : vrai ou faux ?
+~ Soigner un patient âgé, la méthode : vrai ou faux ?
+x Un organe suffit à expliquer ⇄ Trois facteurs s’additionnent (1+2+3)
+x Le vieillissement seul décompense un organe ⇄ Une maladie aiguë décompense un organe
+
+@ r61-vieil-a-pre2
+= Prévention du vieillissement : vrai ou faux ? ⇒ Évaluer
+~ Bien vieillir : vrai ou faux ?
+~ Prévenir la dépendance : vrai ou faux ?
+x L’exercice est risqué après 70 ans ⇄ L’exercice est conseillé après 70 ans
+x Le vaccin grippe est inutile ⇄ Le vaccin zona est conseillé
+
+@ r61-pk-z-imp
+= Agonistes dopaminergiques : vrai ou faux ? ⇒ Informer patient et entourage
+~ Ropinirole et comportement : vrai ou faux ?
+~ Parkinsonien qui se met à jouer : vrai ou faux ?
+x La lévodopa y expose plus ⇄ L’agoniste y expose plus
+x La dose est augmentée ⇄ La dose est réduite
+
+@ r61-smit-i-se2
+= Indicateurs diagnostiques : vrai ou faux ? ⇒ Vrai/Faux
+~ Sensibilité et valeurs prédictives : vrai ou faux ?
+~ Lire un test selon la fréquence de la maladie : vrai ou faux ?
+x La VPP est propre au test ⇄ La VPP dépend de la prévalence
+x Un test très sensible confirme ⇄ Un test très sensible élimine
+
+@ r61-sedx-l-dem1
+= Demande de sédation profonde par le patient : vrai ou faux ? ⇒ Évaluer
+~ Patient qui demande à être endormi : vrai ou faux ?
+~ Demander une SPCJD : vrai ou faux ?
+x Une douleur chronique bénigne y donne droit ⇄ Une souffrance réfractaire y donne droit
+x La famille décide ⇄ Le patient conscient décide
+
+@ r61-depa-a-iat3
+= Dépendance iatrogène : vrai ou faux ? ⇒ Évaluer
+~ Dépendance créée par l’hôpital : vrai ou faux ?
+~ Hôpital et perte d’autonomie d’un aîné : vrai ou faux ?
+x La sonde urinaire aide ⇄ La sonde urinaire l’aggrave
+x Le repos au lit protège ⇄ L’alitement prolongé est à éviter
+
+@ r61-incu-a-epi1
+= Incontinence urinaire : vrai ou faux ? ⇒ Évaluer
+~ Fuites urinaires, combien et qui ? Vrai ou faux ?
+~ Fréquence de l’incontinence : vrai ou faux ?
+x L’accouchement protège ⇄ L’accouchement favorise
+x Les patientes en parlent facilement ⇄ Beaucoup de patientes le taisent
+
+@ r61-meno-l-epi1
+= Ménopause naturelle : vrai ou faux ? ⇒ Évaluer
+~ Âge de la ménopause : vrai ou faux ?
+~ Fin des règles, quand ? Vrai ou faux ?
+x L’âge moyen est de 45 ans ⇄ L’âge moyen est de 51 ans
+x La pilule la retarde ⇄ La pilule est sans effet sur l’âge
+
+@ r61-hpsy-a-def2
+= Handicap psychique : vrai ou faux ? ⇒ Évaluer
+~ Handicap lié à une maladie mentale : vrai ou faux ?
+~ Schizophrénie et vie quotidienne : vrai ou faux ?
+x Il équivaut au handicap mental ⇄ Il se distingue du handicap mental
+x Il est visible au premier regard ⇄ Il est souvent invisible
+
+@ r61-mvta-c-dys2
+= Dyskinésies tardives aux neuroleptiques : vrai ou faux ? ⇒ Vrai/Faux
+~ Mouvements de la bouche sous neuroleptique : vrai ou faux ?
+~ Mâchonnements après des années d’halopéridol : vrai ou faux ?
+x Un anticholinergique les corrige ⇄ Un anticholinergique les aggrave
+x Elles surviennent au premier jour ⇄ Elles surviennent après des mois
+
+@ r61-vieil-a-bio1
+= Biologie du vieillissement : vrai ou faux ? ⇒ Évaluer
+~ Pourquoi vieillit-on ? Vrai ou faux ?
+~ Cellules qui vieillissent : vrai ou faux ?
+x Les télomères s’allongent ⇄ Les télomères raccourcissent
+x Les gènes expliquent 90 % de la longévité ⇄ Les gènes expliquent une minorité de la longévité
+
+@ r61-vieil-c-org2
+= Vieillissement normal des organes : vrai ou faux ? ⇒ Vrai/Faux
+~ Organes et âge, ce qui est normal : vrai ou faux ?
+~ Normal ou pas à 80 ans ? Vrai ou faux ?
+x Une démence est normale ⇄ Une démence est pathologique
+x Le DFG reste stable ⇄ Le DFG diminue
+
+@ r61-sedx-a-sui2
+= Aide à mourir et sédation : vrai ou faux ? ⇒ Évaluer
+~ Mourir avec une aide, ici et ailleurs : vrai ou faux ?
+~ Suicide assisté, euthanasie, sédation : vrai ou faux ?
+x La sédation vise la mort ⇄ La sédation vise le soulagement
+x La Belgique interdit l’euthanasie ⇄ La Belgique a dépénalisé l’euthanasie
+
+@ r61-tme-a-csq2
+= Après une chute : vrai ou faux ? ⇒ Évaluer
+~ Conséquences d’une chute d’un aîné : vrai ou faux ?
+~ Être tombé à 82 ans : vrai ou faux ?
+x Une fracture survient dans 60 % des chutes ⇄ Une fracture survient dans environ 5 % des chutes
+x Une heure au sol est sans gravité ⇄ Une heure au sol est un facteur de gravité
+
+@ r61-tme-a-mar1
+= Marche du sujet âgé normal : vrai ou faux ? ⇒ Évaluer
+~ Pas d’un aîné : vrai ou faux ?
+~ Marcher à 80 ans : vrai ou faux ?
+x La vitesse normale est de 0,3 m/s ⇄ Une vitesse sous 0,8 m/s alerte
+x Le pas s’allonge ⇄ Le pas raccourcit
+
+@ r61-tme-c-equ2
+= Physiologie de la posture : vrai ou faux ? ⇒ Vrai/Faux
+~ Tenir debout : vrai ou faux ?
+~ Équilibre, les systèmes en jeu : vrai ou faux ?
+x La vue est sans rôle ⇄ La vue participe à l’équilibre
+x Le vestibule informe sur la peau des pieds ⇄ Le vestibule informe sur les accélérations
+
+@ r61-sedx-l-col1
+= Procédure collégiale avant sédation : vrai ou faux ? ⇒ Évaluer
+~ Décider à plusieurs une sédation : vrai ou faux ?
+~ Avis avant d’endormir un mourant : vrai ou faux ?
+x Un vote de l’équipe décide ⇄ L’équipe soignante est consultée
+x La personne de confiance est écartée ⇄ La personne de confiance témoigne
+
+@ r61-vieil-c-eco1
+= Vieillissement de la population : vrai ou faux ? ⇒ Vrai/Faux
+~ Vieillir, l’enjeu économique : vrai ou faux ?
+~ Coût du grand âge : vrai ou faux ?
+x Un résident d’EHPAD paie moins de 500 € par mois ⇄ Un résident d’EHPAD paie environ 2 000 € par mois
+x Les aidants sont surtout des hommes ⇄ Les aidants sont surtout des femmes
+
+@ r61-derec-l-mec2
+= Inhibiteurs de la PDE5 : vrai ou faux ? ⇒ Évaluer
+~ Sildénafil, comment agit-il ? Vrai ou faux ?
+~ Érection et médicaments : vrai ou faux ?
+x Les dérivés nitrés s’y associent ⇄ Les dérivés nitrés sont contre-indiqués
+x Le NO contracte les artères ⇄ Le NO dilate les artères
+
+@ r61-phan-c-aut1
+= Permis de conduire et affection médicale : vrai ou faux ? ⇒ Vrai/Faux
+~ Conduire malgré une maladie : vrai ou faux ?
+~ Médecin, patient et permis : vrai ou faux ?
+x Le médecin traitant retire le permis ⇄ Le préfet retire le permis
+x L’assurance couvre une inaptitude cachée ⇄ L’assurance peut refuser de couvrir
+
+@ r61-phan-c-tra1
+= Travail et handicap : vrai ou faux ? ⇒ Vrai/Faux
+~ Embaucher un travailleur handicapé : vrai ou faux ?
+~ RQTH et emploi : vrai ou faux ?
+x Le diagnostic est révélé à l’employeur ⇄ Le diagnostic reste confidentiel
+x La RQTH est donnée par la CPAM ⇄ La RQTH est donnée par la CDAPH
+
+@ r61-hgio-i-cpl3
+= Propranolol dans l’hémangiome : vrai ou faux ? ⇒ Vrai/Faux
+~ Bêtabloquant contre une fraise : vrai ou faux ?
+~ Traiter un hémangiome infantile : vrai ou faux ?
++ L’hypoglycémie est à craindre ⇄ L’hyperglycémie est à craindre
++ La dose est de 3 mg/kg/j ⇄ La dose est de 30 mg/kg/j
+
+@ r61-reed-a-arr3
+= Arrêt de la rééducation : vrai ou faux ? ⇒ Évaluer
+~ Quand cesser les séances de kiné ? Vrai ou faux ?
+~ Finir une rééducation : vrai ou faux ?
+x Elle dure à vie ⇄ Des objectifs atteints y mettent fin
+x Un bilan final est inutile ⇄ Un bilan final est rédigé
+
+@ r61-mchr-b-def4
+= Vivre avec une maladie chronique : vrai ou faux ? ⇒ Gestion quotidienne, fluctuations
+~ Maladie au long cours et quotidien : vrai ou faux ?
+~ Être malade chronique : vrai ou faux ?
+x La guérison est l’objectif type ⇄ La qualité de vie est un objectif
+x L’entourage est peu concerné ⇄ L’entourage est touché aussi
+
+@ r61-hgio-a-ap1
+= Angiome plan : vrai ou faux ? ⇒ Évaluer
+~ Tache de vin : vrai ou faux ?
+~ Tache rouge plane de naissance : vrai ou faux ?
+x Le laser CO2 est la référence ⇄ Le laser à colorant pulsé est la référence
+x Le territoire du front est bénin ⇄ Le territoire du front évoque Sturge-Weber
+
+@ r61-mvta-a-hun1
+= Maladie de Huntington : vrai ou faux ? ⇒ Évaluer
+~ Chorée héréditaire : vrai ou faux ?
+~ Chorée, démence et hérédité : vrai ou faux ?
+x La transmission est récessive ⇄ La transmission est dominante
+x Le gène est sur le chromosome 21 ⇄ Le gène est sur le chromosome 4
+
+@ r61-hpsy-a-reh1
+= Réhabilitation psychosociale : vrai ou faux ? ⇒ Évaluer
+~ Rétablissement en psychiatrie : vrai ou faux ?
+~ Vivre avec une schizophrénie : vrai ou faux ?
+x Elle attend la guérison ⇄ Elle débute tôt
+x Elle se limite au médicament ⇄ Elle inclut logement et emploi
+
+@ r61-tme-a-hto3
+= Rein âgé et orthostatisme : vrai ou faux ? ⇒ Évaluer
+~ Tension du lever et rein vieilli : vrai ou faux ?
+~ Pourquoi un aîné tombe-t-il en se levant ? Vrai ou faux ?
+x Le baroréflexe s’aiguise ⇄ Le baroréflexe s’émousse
+x La soif augmente ⇄ La soif diminue
+
+@ r61-hgio-c-mav1
+= Malformation artério-veineuse cutanée : vrai ou faux ? ⇒ Vrai/Faux
+~ MAV de la peau : vrai ou faux ?
+~ Masse chaude, battante et soufflante : vrai ou faux ?
+x Elle régresse à la puberté ⇄ Elle s’aggrave à la puberté
+x Elle est froide ⇄ Elle est chaude et pulsatile
+
+@ r61-hgio-a-dd3
+= Hémangiome congénital : vrai ou faux ? ⇒ Évaluer
+~ Tumeur vasculaire formée in utero : vrai ou faux ?
+~ RICH et NICH : vrai ou faux ?
+x Le propranolol est efficace ⇄ Le propranolol est inutile
+x La forme RICH persiste ⇄ La forme RICH régresse vite
+
+@ r61-vieil-a-phy1
+= Vieillissement d’organe : vrai ou faux ? ⇒ Évaluer
+~ Corps âgé en bonne santé : vrai ou faux ?
+~ Réserves fonctionnelles et âge : vrai ou faux ?
+x La réserve augmente ⇄ La réserve diminue
+x L’eau totale augmente ⇄ L’eau totale diminue
+
+@ r61-hgio-a-mv2
+= Malformation veineuse : vrai ou faux ? ⇒ Évaluer
+~ Masse bleue compressible : vrai ou faux ?
+~ Veines malformées sous la peau : vrai ou faux ?
+x Un souffle est audible ⇄ La masse est froide sans souffle
+x Les D-dimères sont bas ⇄ Les D-dimères peuvent être élevés
+
+@ r61-pped-a-acs1
+= Acte d’enfant sans vie : vrai ou faux ? ⇒ Évaluer
+~ Enfant né sans vie, l’état civil : vrai ou faux ?
+~ Mort-né, les papiers : vrai ou faux ?
+x Le livret de famille l’exclut ⇄ Un prénom peut être inscrit
+x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue

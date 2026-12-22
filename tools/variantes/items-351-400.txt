@@ -8887,3 +8887,213 @@ x Un cancer du cæcum est hors de cause ⇄ Un cancer du cæcum est recherché
 ~ Niveaux hydroaériques : vrai ou faux ?
 + Côlon : niveaux périphériques ⇄ Côlon : niveaux centraux
 + Le scanner précise la cause ⇄ L’échographie cardiaque précise la cause
+
+@ r61-peri-j3-tdm1
+= Scanner d’une péritonite : vrai ou faux ? ⇒ Vrai/Faux
+~ Ventre chirurgical, que montre le scanner ? Vrai ou faux ?
+~ Images d’une péritonite : vrai ou faux ?
++ Il oriente vers l’organe en cause ⇄ Il retarde inutilement un patient stable
++ Un abcès pelvien peut s’y voir ⇄ Une hypotension s’y voit
+
+@ r61-panq-w2-trt1
+= Trouble panique, traitement de fond : vrai ou faux ? ⇒ Vrai/Faux
+~ Crises de panique répétées, prévenir les rechutes : vrai ou faux ?
+~ Soigner un trouble panique au long cours : vrai ou faux ?
+x Une benzodiazépine quotidienne est la base ⇄ Une TCC est la base
+x L’effet d’un ISRS est immédiat ⇄ L’effet d’un ISRS prend quelques semaines
+
+@ r61-peri-j3-ast1
+= Péritonite asthénique : vrai ou faux ? ⇒ Vrai/Faux
+~ Péritonite sans ventre de bois : vrai ou faux ?
+~ Ventre trompeur du sujet âgé ou sous corticoïdes : vrai ou faux ?
++ Des troubles hémodynamiques l’accompagnent ⇄ Un transit normal l’exclut
++ Le pronostic est sévère ⇄ Le pronostic est meilleur
+
+@ r61-dra-j3-ceb1
+= Corps étranger bronchique : vrai ou faux ? ⇒ Vrai/Faux
+~ Cacahuète inhalée : vrai ou faux ?
+~ Objet avalé de travers, imagerie et retrait : vrai ou faux ?
++ Le pic d’âge se situe avant 3 ans ⇄ Le pic d’âge se situe vers 10 ans
++ La bronche droite est plus souvent touchée ⇄ La bronche gauche est plus souvent touchée
+
+@ r61-dra-w2-ceb1
+= Corps étranger bronchique, imagerie : vrai ou faux ? ⇒ Vrai/Faux
+~ Images après inhalation d’un objet : vrai ou faux ?
+~ Enfant qui a toussé en mangeant, quel cliché ? Vrai ou faux ?
+x Une cacahuète est radio-opaque ⇄ Une cacahuète est radiotransparente
+x L’atélectasie exclut l’obstacle ⇄ L’atélectasie évoque un obstacle complet
+
+@ r61-panc-n3-tard1
+= Pancréatite aiguë : complications tardives, vrai ou faux ? ⇒ Vrai/Faux
+~ Pancréatite vieille de deux mois, que craindre ? Vrai ou faux ?
+~ Complications à distance d’une pancréatite : vrai ou faux ?
++ Un diabète peut s’installer ⇄ Une hypercalcémie peut s’installer
++ Une coulée de nécrose s’organise en 4 semaines ⇄ Une coulée de nécrose s’organise en 2 jours
+
+@ r61-pa-x2-ent1
+= Entorse de cheville, radiographie : vrai ou faux ? ⇒ Vrai/Faux
+~ Cheville tordue, faut-il un cliché ? Vrai ou faux ?
+~ Imagerie d’une cheville foulée : vrai ou faux ?
+x L’IRM est faite dès le premier jour ⇄ L’imagerie se limite aux critères positifs
+x Marcher 4 pas impose un cliché ⇄ Être incapable de 4 pas impose un cliché
+
+@ r61-pa-x2-lux1
+= Luxation antérieure de l’épaule, radiographie : vrai ou faux ? ⇒ Vrai/Faux
+~ Épaule déboîtée, les clichés : vrai ou faux ?
+~ Images d’une épaule en épaulette : vrai ou faux ?
+x Le cliché de contrôle est superflu ⇄ Un cliché suit la réduction
+x Une fracture associée est exclue ⇄ Une fracture du trochiter est recherchée
+
+@ r61-pa-j3-gen1
+= Imagerie d’un traumatisme du genou : vrai ou faux ? ⇒ Vrai/Faux
+~ Genou tordu, quelle image ? Vrai ou faux ?
+~ Radiographier un genou après un choc : vrai ou faux ?
++ Être incapable de fléchir à 90° l’indique ⇄ Une ecchymose de cuisse l’indique
++ Un âge ≥ 55 ans l’indique ⇄ Un âge < 30 ans l’indique
+
+@ r61-envi-y2-voi1
+= Voies d’exposition aux toxiques : vrai ou faux ? ⇒ Vrai/Faux
+~ Par où pénètre un toxique ? Vrai ou faux ?
+~ Exposition chimique, trois portes d’entrée : vrai ou faux ?
+x L’amiante passe par la peau ⇄ L’amiante passe par les bronches
+x Se laver les mains est sans effet ⇄ Se laver les mains limite l’ingestion
+
+@ r61-panc-i3-grav1
+= Gravité de la pancréatite aiguë : vrai ou faux ? ⇒ Vrai/Faux
+~ Pancréatite bénigne ou sévère ? Vrai ou faux ?
+~ Classer une pancréatite aiguë : vrai ou faux ?
++ Le SRIS à 48 heures a une valeur pronostique ⇄ Le taux de lipase a une valeur pronostique
++ La CRP à 48 heures est utile ⇄ L’amylase à 48 heures est utile
+
+@ r61-pnx-j3-dr1
+= Drainage pleural du pneumothorax : vrai ou faux ? ⇒ Vrai/Faux
+~ Drainer un poumon décollé : vrai ou faux ?
+~ Pneumothorax, exsuffler ou drainer ? Vrai ou faux ?
++ Le 4e espace axillaire est un abord ⇄ Le 10e espace dorsal est un abord
++ Un contrôle radiographique suit ⇄ Une fibroscopie suit
+
+@ r61-panc-w2-cpr1
+= Pancréatite aiguë biliaire : vrai ou faux ? ⇒ Vrai/Faux
+~ Calcul et pancréatite, que faire ensuite ? Vrai ou faux ?
+~ Pancréatite due à un calcul : vrai ou faux ?
+x La vésicule se retire après 6 mois ⇄ La vésicule se retire pendant le séjour
+x La CPRE est systématique ⇄ La CPRE a des indications précises
+
+@ r61-pa-j3-ach1
+= Rupture du tendon d’Achille : vrai ou faux ? ⇒ Vrai/Faux
+~ Claquement du mollet en jouant au tennis : vrai ou faux ?
+~ Tendon d’Achille rompu : vrai ou faux ?
++ Monter sur la pointe d’un pied est impossible ⇄ La marche est impossible
++ Une encoche se palpe ⇄ Un hématome plantaire se palpe
+
+@ r61-hdig-l-end2
+= Hémorragie digestive haute : endoscopie, vrai ou faux ? ⇒ Évaluer
+~ Vomir du sang, l’endoscopie : vrai ou faux ?
+~ FOGD d’une hématémèse : vrai ou faux ?
+x L’adrénaline seule suffit ⇄ L’adrénaline seule est insuffisante
+x L’érythromycine gêne la vision ⇄ L’érythromycine vide l’estomac
+
+@ r61-panq-j3-mod1
+= Trouble panique : vrai ou faux ? ⇒ Vrai/Faux
+~ Pourquoi les attaques de panique reviennent-elles ? Vrai ou faux ?
+~ Cercle vicieux de la panique : vrai ou faux ?
++ L’évitement entretient le trouble ⇄ L’exposition entretient le trouble
++ La caféine peut déclencher une crise ⇄ Le magnésium peut déclencher une crise
+
+@ r61-pa-w2-epa2
+= Épaule douloureuse : vrai ou faux ? ⇒ Vrai/Faux
+~ Épaule raide ou faible ? Vrai ou faux ?
+~ Mobilité active et passive de l’épaule : vrai ou faux ?
+x Jobe teste le subscapulaire ⇄ Jobe teste le supra-épineux
+x La capsulite guérit en 2 semaines ⇄ La capsulite guérit en 1 à 2 ans
+
+@ r61-dra-k3-pompe1
+= Atteinte de la pompe ventilatoire : vrai ou faux ? ⇒ Vrai/Faux
+~ Muscles respiratoires défaillants : vrai ou faux ?
+~ Hypoventilation alvéolaire : vrai ou faux ?
++ Une myasthénie peut en être la cause ⇄ Une embolie en est la cause type
++ La ventilation non invasive aide ⇄ L’oxygène seul suffit
+
+@ r61-frenf-u2-pec1
+= Fractures de l’enfant : vrai ou faux ? ⇒ Vrai/Faux
+~ Soigner un os cassé d’enfant : vrai ou faux ?
+~ Enfant plâtré ou opéré ? Vrai ou faux ?
+x La rééducation est systématique ⇄ La rééducation est rarement utile
+x Le remodelage corrige une rotation ⇄ Le remodelage corrige mal une rotation
+
+@ r61-frac-a-epi1
+= Fracture du fémur proximal en France : vrai ou faux ? ⇒ Vrai/Faux
+~ Col du fémur cassé, combien et qui ? Vrai ou faux ?
+~ Fractures de hanche en chiffres : vrai ou faux ?
+x La mortalité à un an est de 2 % ⇄ La mortalité à un an est d’environ 20 %
+x Un accident de la route en est la cause type ⇄ Une chute de sa hauteur en est la cause type
+
+@ r61-panc-u2-inf1
+= Infection de nécrose pancréatique : vrai ou faux ? ⇒ Vrai/Faux
+~ Coulées de nécrose surinfectées : vrai ou faux ?
+~ Pancréatite qui redevient fébrile : vrai ou faux ?
+x Une antibioprophylaxie est la règle ⇄ L’antibiotique attend la preuve ou la forte suspicion
+x La chirurgie ouverte est le premier geste ⇄ Le drainage percutané ou endoscopique est premier
+
+@ r61-frenf-a-epi1
+= Épidémiologie des fractures de l’enfant : vrai ou faux ? ⇒ Vrai/Faux
+~ Os cassés de l’enfant, chiffres : vrai ou faux ?
+~ Fractures avant 15 ans : vrai ou faux ?
+x Les filles sont plus touchées ⇄ Les garçons sont plus touchés
+x Le fémur est l’os le plus cassé ⇄ Le radius est l’os le plus cassé
+
+@ r61-panq-l-epi1
+= Trouble panique : épidémiologie, vrai ou faux ? ⇒ Évaluer
+~ Attaques de panique répétées, qui et combien ? Vrai ou faux ?
+~ Panique en chiffres : vrai ou faux ?
+x Il touche 20 % de la population ⇄ Il touche 2 à 3 % de la population
+x L’agoraphobie y est rare ⇄ L’agoraphobie y est fréquente
+
+@ r61-frenf-t-che1
+= Fracture de cheville de l’enfant : vrai ou faux ? ⇒ Évaluer
+~ Cheville cassée chez un enfant : vrai ou faux ?
+~ Cartilage de la cheville blessé : vrai ou faux ?
+x Un Salter I a un mauvais pronostic ⇄ Un Salter IV a un mauvais pronostic
+x L’entorse y est plus fréquente que la fracture ⇄ Le cartilage cède avant le ligament
+
+@ r61-app-i-age3
+= Appendicite : vrai ou faux ? ⇒ Vrai/Faux
+~ Appendice enflammé, à quel âge ? Vrai ou faux ?
+~ Appendicite de l’enfant et de l’adulte : vrai ou faux ?
+x Le vieillard a un tableau typique ⇄ Le vieillard a un tableau trompeur
+x Le pic se situe à 50 ans ⇄ Le pic se situe entre 10 et 20 ans
+
+@ r61-panc-a-pro1
+= Pronostic de la pancréatite aiguë : vrai ou faux ? ⇒ Vrai/Faux
+~ Survivre à une pancréatite aiguë : vrai ou faux ?
+~ Pancréatite, combien en meurent et quand ? Vrai ou faux ?
+x La mortalité globale est de 40 % ⇄ La mortalité globale est inférieure à 5 %
+x Le second pic est cardiaque ⇄ Le second pic est infectieux
+
+@ r61-frenf-o-per1
+= Périoste de l’enfant : vrai ou faux ? ⇒ Évaluer
+~ Os d’enfant et remodelage : vrai ou faux ?
+~ Enveloppe de l’os jeune : vrai ou faux ?
+x La consolidation est lente ⇄ La consolidation est rapide
+x Il se rompt facilement ⇄ Il limite le déplacement
+
+@ r61-envi-t-sbe1
+= Biométrologie : vrai ou faux ? ⇒ Évaluer
+~ Doser un toxique dans l’urine ou le sang : vrai ou faux ?
+~ Surveiller l’exposition d’un salarié : vrai ou faux ?
+x Le résultat nominatif va à l’employeur ⇄ Le résultat nominatif va au salarié
+x La plombémie se dose dans les urines ⇄ La plombémie se dose dans le sang
+
+@ r61-frac-i-mec2
+= Fracture du fémur proximal : vrai ou faux ? ⇒ Vrai/Faux
+~ Hanche cassée, comment ? Vrai ou faux ?
+~ Mécanisme d’une fracture du col : vrai ou faux ?
+x Le membre est allongé ⇄ Le membre est raccourci
+x La rotation est interne ⇄ La rotation est externe
+
+@ r61-peri-i-cat3
+= Péritonites : vrai ou faux ? ⇒ Vrai/Faux
+~ Classer une péritonite : vrai ou faux ?
+~ Trois types de péritonite : vrai ou faux ?
+x La primaire est polymicrobienne ⇄ La primaire est monomicrobienne
+x La perforation donne une primaire ⇄ La perforation donne une secondaire

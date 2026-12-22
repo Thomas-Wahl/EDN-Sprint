@@ -24252,3 +24252,941 @@ x Une seule incidence suffit pour un os long ⇄ Deux incidences sont faites pou
 ~ Leucémie avant 10 ans : vrai ou faux ?
 x Un corticoïde d’essai est anodin ⇄ Un corticoïde masque le diagnostic
 x L’hémogramme est normal ⇄ Une ou plusieurs cytopénies sont fréquentes
+
+@ r61-iatr-x2-con1
+= Médicaments contrefaits : vrai ou faux ? ⇒ Vrai/Faux
+~ Faux médicaments achetés en ligne : vrai ou faux ?
+~ Comprimés falsifiés : vrai ou faux ?
+x Le circuit des pharmacies françaises en est la première source ⇄ Le circuit des pharmacies françaises est sécurisé
+x Le dosage affiché est fiable ⇄ Un toxique peut remplacer le principe actif
+
+@ r61-ebm-d3-ass1
+= Assignation secrète (essai randomisé) : vrai ou faux ? ⇒ Vrai/Faux
+~ Cacher le groupe avant d’inclure : vrai ou faux ?
+~ Insu de l’allocation dans un essai : vrai ou faux ?
++ Une randomisation centralisée la garantit ⇄ Une liste affichée au mur la garantit
++ Elle reste possible sans placebo ⇄ Elle suppose un placebo
+
+@ r61-hmen-w2-exc1
+= Anévrisme intracrânien rompu : vrai ou faux ? ⇒ Vrai/Faux
+~ Anévrisme cérébral qui a saigné, le fermer : vrai ou faux ?
+~ HSA par rupture, sécuriser l’anévrisme : vrai ou faux ?
+x L’exclusion attend 3 semaines ⇄ L’exclusion se fait dans les 24 à 72 heures
+x La nimodipine remplace la chirurgie ⇄ La nimodipine prévient l’ischémie retardée
+
+@ r61-tox-o3-bzd2
+= Intoxication aux benzodiazépines : clinique, vrai ou faux ? ⇒ Vrai/Faux
+~ Boîte de diazépam avalée, le tableau : vrai ou faux ?
+~ Somnolence après une surdose d’anxiolytique : vrai ou faux ?
++ Une dépression respiratoire est possible ⇄ Une hypertonie est habituelle
++ Les réflexes sont diminués ⇄ Les convulsions sont habituelles
+
+@ r61-iatr-l3-add1
+= Déclaration d’abus et d’usage détourné : vrai ou faux ? ⇒ Vrai/Faux
+~ Patient qui détourne un médicament : vrai ou faux ?
+~ Signaler un mésusage de psychotrope : vrai ou faux ?
++ Le patient reste anonyme dans la déclaration ⇄ La police reçoit la déclaration
++ La prégabaline est souvent en cause ⇄ L’amoxicilline est souvent en cause
+
+@ r61-iatr-o3-add1
+= Abus et usage détourné de médicaments : déclaration, vrai ou faux ? ⇒ Vrai/Faux
+~ Addictovigilance, qui déclare et à qui ? Vrai ou faux ?
+~ Médicament pris hors de son usage : vrai ou faux ?
++ Les médecins ont l’obligation de déclarer ⇄ La mairie reçoit la déclaration
++ Un cas grave est signalé sans délai ⇄ Un cas grave est signalé en fin d’année
+
+@ r61-iatr-q3-age1
+= Sujet âgé : créatininémie, eau et graisse, modification récente de l’état, vrai ou faux ? ⇒ Vrai/Faux
+~ Médicaments et corps qui vieillit : vrai ou faux ?
+~ Prescrire à 85 ans, ce qui change : vrai ou faux ?
+x La demi-vie des benzodiazépines raccourcit ⇄ La demi-vie des benzodiazépines s’allonge
+x La dose initiale est la même qu’à 40 ans ⇄ La dose initiale est réduite
+
+@ r61-mb-x2-abd1
+= Traumatisme abdominal : vrai ou faux ? ⇒ Vrai/Faux
+~ Choc sur le ventre, opérer ou surveiller ? Vrai ou faux ?
+~ Rate ou foie blessés : vrai ou faux ?
+x Un ventre souple exclut une hémorragie ⇄ Un ventre souple laisse possible une hémorragie
+x L’embolisation est contre-indiquée ⇄ L’embolisation est une option
+
+@ r61-mb-x2-tho1
+= Traumatisme thoracique : vrai ou faux ? ⇒ Vrai/Faux
+~ Côtes cassées et sang dans la plèvre : vrai ou faux ?
+~ Thorax traumatisé, les traitements : vrai ou faux ?
+x Un bandage serré du thorax aide ⇄ Un bandage serré gêne la ventilation
+x Une fracture de côte s’opère en règle ⇄ Une fracture de côte se traite par antalgique
+
+@ r61-syn-d3-eeg1
+= EEG devant une perte de connaissance : vrai ou faux ? ⇒ Vrai/Faux
+~ Malaise, à quoi sert l’EEG ? Vrai ou faux ?
+~ Tracé cérébral après une chute inexpliquée : vrai ou faux ?
++ L’ECG passe avant l’EEG ⇄ L’EEG passe avant l’ECG
++ Une privation de sommeil le sensibilise ⇄ Un anticonvulsivant le sensibilise
+
+@ r61-syn-w2-eeg1
+= EEG et malaise : vrai ou faux ? ⇒ Vrai/Faux
+~ Syncope ou crise, place du tracé cérébral : vrai ou faux ?
+~ Après une perte de connaissance, EEG ou pas ? Vrai ou faux ?
+x Une morsure latérale de langue évoque une syncope ⇄ Une morsure latérale de langue évoque une crise
+x Une confusion prolongée évoque une syncope ⇄ Une confusion prolongée évoque une crise
+
+@ r61-sca-o3-ang1
+= Coronaropathie stable : traitement au long cours, vrai ou faux ? ⇒ Vrai/Faux
+~ Angor stable, l’ordonnance de fond : vrai ou faux ?
+~ Coronarien stable, que prescrire ? Vrai ou faux ?
++ Un bêtabloquant prévient les crises ⇄ Un digitalique prévient les crises
++ L’activité physique est conseillée ⇄ Le repos strict est conseillé
+
+@ r61-mye-i3-def1
+= Plasmocytes clonaux, MGUS et forme indolente : vrai ou faux ? ⇒ Vrai/Faux
+~ De la gammapathie bénigne au myélome : vrai ou faux ?
+~ Moelle envahie par des plasmocytes : vrai ou faux ?
++ La forme indolente est sans atteinte d’organe ⇄ La forme indolente a une anémie sévère
++ 10 % de plasmocytes médullaires font partie des critères ⇄ 2 % de plasmocytes médullaires suffisent
+
+@ r61-mye-n3-def1
+= Myélome multiple : définition, vrai ou faux ? ⇒ Vrai/Faux
+~ Maladie de Kahler, notions : vrai ou faux ?
+~ Cancer du plasmocyte : vrai ou faux ?
++ L’âge médian est d’environ 70 ans ⇄ L’âge médian est d’environ 35 ans
++ Des lésions osseuses lytiques sont fréquentes ⇄ Des lésions osseuses condensantes sont fréquentes
+
+@ r61-syn-m3-sui1
+= Suivi d’un patient après syncope : vrai ou faux ? ⇒ Vrai/Faux
+~ Après une syncope, quelle suite ? Vrai ou faux ?
+~ Syncope explorée, le suivi : vrai ou faux ?
++ La conduite automobile est abordée ⇄ La conduite automobile est interdite à vie
++ Une syncope d’effort impose un avis cardiologique ⇄ Une syncope d’effort se surveille
+
+@ r61-mb-m3-loge2
+= Syndrome des loges compliquant une fracture : vrai ou faux ? ⇒ Vrai/Faux
+~ Jambe cassée, douleur qui dépasse la fracture : vrai ou faux ?
+~ Loge musculaire sous tension : vrai ou faux ?
++ Une pression de loge élevée confirme ⇄ Une radiographie confirme
++ Une aponévrotomie se fait en urgence ⇄ Une surélévation du membre suffit
+
+@ r61-mgn-j3-min1
+= Mort inattendue du nourrisson : vrai ou faux ? ⇒ Vrai/Faux
+~ Bébé trouvé mort dans son lit : vrai ou faux ?
+~ Décès soudain d’un nourrisson, les mots et les règles : vrai ou faux ?
++ Une autopsie est proposée ⇄ Une autopsie est inutile
++ Le transport se fait vers un centre de référence ⇄ Le transport se fait vers la morgue de ville
+
+@ r61-ttes-i3-echo1
+= Masse scrotale : échographie, vrai ou faux ? ⇒ Vrai/Faux
+~ Boule dans une bourse, quelle image ? Vrai ou faux ?
+~ Testicule bosselé, l’échographie : vrai ou faux ?
++ L’AFP et l’hCG complètent le bilan ⇄ Le PSA complète le bilan
++ Une biopsie transscrotale est à éviter ⇄ Une biopsie transscrotale confirme
+
+@ r61-tf-j3-zyg1
+= Fracture du zygoma : vrai ou faux ? ⇒ Vrai/Faux
+~ Pommette enfoncée : vrai ou faux ?
+~ Fracture de la pommette : vrai ou faux ?
++ Une diplopie est recherchée ⇄ Une surdité est recherchée
++ Le scanner du massif facial est l’examen de référence ⇄ Le panoramique dentaire est l’examen de référence
+
+@ r61-tf-n3-mors1
+= Morsure de chien : déclarations à faire, vrai ou faux ? ⇒ Vrai/Faux
+~ Mordu par un chien, les démarches : vrai ou faux ?
+~ Morsure et rage, que prévoit la loi ? Vrai ou faux ?
++ Trois certificats vétérinaires sont établis ⇄ L’animal est euthanasié d’office
++ La surveillance dure 15 jours ⇄ La surveillance dure 6 mois
+
+@ r61-pe-q3-sur1
+= Pré-éclampsie hospitalisée : pression artérielle, magnésium, mouvements fœtaux, vrai ou faux ? ⇒ Vrai/Faux
+~ Surveiller une prééclampsie à l’hôpital : vrai ou faux ?
+~ Prééclampsie, que surveille-t-on chaque jour ? Vrai ou faux ?
+x L’abolition des réflexes est attendue ⇄ L’abolition des réflexes signe un surdosage en magnésium
+x Les plaquettes sont dosées une seule fois ⇄ Les plaquettes sont dosées de façon répétée
+
+@ r61-rau-l3-bil1
+= Bilan initial d’une rétention aiguë d’urine : vrai ou faux ? ⇒ Vrai/Faux
+~ Vessie bloquée, que demander ? Vrai ou faux ?
+~ Globe vésical, bilan : vrai ou faux ?
++ Un ECBU est prélevé au sondage ⇄ Un ECBU est prélevé à un mois
++ Un fécalome est recherché ⇄ Une hernie hiatale est recherchée
+
+@ r61-rau-o3-bil1
+= Rétention aiguë d’urine : bilan initial, vrai ou faux ? ⇒ Vrai/Faux
+~ Globe drainé, quels examens ? Vrai ou faux ?
+~ Rétention d’urine, biologie : vrai ou faux ?
++ Une levée d’obstacle est à surveiller ⇄ Une oligurie est attendue après sondage
++ Une échographie cherche une dilatation ⇄ Une urographie cherche une dilatation
+
+@ r61-dtp-j3-age1
+= Prescription chez le sujet âgé : vrai ou faux ? ⇒ Vrai/Faux
+~ Ordonnance d’un patient de 85 ans : vrai ou faux ?
+~ Médicaments chez l’aîné, les pièges : vrai ou faux ?
++ La fonction rénale se calcule avant de prescrire ⇄ La fonction pulmonaire se calcule avant de prescrire
++ Un seul médicament est débuté à la fois ⇄ Trois médicaments sont débutés ensemble
+
+@ r61-dtp-x2-ir1
+= Prescription chez l’insuffisant rénal : vrai ou faux ? ⇒ Vrai/Faux
+~ Rein défaillant et ordonnance : vrai ou faux ?
+~ DFG à 25, que faut-il adapter ? Vrai ou faux ?
+x Une HBPM curative est préférée ⇄ L’héparine non fractionnée est préférée
+x La dose de charge est divisée par 4 ⇄ L’intervalle entre doses peut s’allonger
+
+@ r61-estm-a-fog1
+= Gastroscopie diagnostique : vrai ou faux ? ⇒ Vrai/Faux
+~ Préparer et faire une FOGD : vrai ou faux ?
+~ Endoscopie haute : vrai ou faux ?
+x Elle explore le jéjunum entier ⇄ Elle explore jusqu’au duodénum
+x La biopsie est douloureuse ⇄ La biopsie est indolore
+
+@ r61-ttes-w2-pre1
+= Tumeur du testicule : vrai ou faux ? ⇒ Vrai/Faux
+~ Boule dure dans un testicule : vrai ou faux ?
+~ Cancer du testicule, le début : vrai ou faux ?
+x La transillumination est positive ⇄ La transillumination est négative
+x L’âge habituel est 70 ans ⇄ L’âge habituel est 15 à 40 ans
+
+@ r61-smp-d3-mol1
+= Syndromes myéloprolifératifs, physiopathologie : vrai ou faux ? ⇒ Vrai/Faux
+~ Mutations des syndromes myéloprolifératifs : vrai ou faux ?
+~ JAK2, BCR-ABL et CALR : vrai ou faux ?
++ CALR est muté dans la TE ⇄ CALR est muté dans la LMC
++ Le t(9;22) fusionne BCR et ABL ⇄ Le t(15;17) fusionne BCR et ABL
+
+@ r61-lam-x2-enf1
+= Myélogramme chez l’enfant : vrai ou faux ? ⇒ Vrai/Faux
+~ Ponction de moelle à 5 ans : vrai ou faux ?
+~ Explorer la moelle d’un enfant : vrai ou faux ?
+x Une thrombopénie le contre-indique ⇄ Une thrombopénie reste compatible
+x Le site est la crête tibiale à 12 ans ⇄ Le site est la crête iliaque
+
+@ r61-ira-n3-ntia1
+= Néphrite tubulo-interstitielle aiguë : vrai ou faux ? ⇒ Vrai/Faux
+~ Rein, fièvre et éruption sous antibiotique : vrai ou faux ?
+~ NTIA : vrai ou faux ?
++ L’arrêt du médicament est le premier geste ⇄ Une dialyse est le premier geste
++ La protéinurie est modérée ⇄ La protéinurie dépasse 5 g/j
+
+@ r61-ebm-t-rand1
+= Randomisation : vrai ou faux ? ⇒ Évaluer
+~ Tirer au sort les patients : vrai ou faux ?
+~ Pourquoi randomiser ? Vrai ou faux ?
+x Elle remplace l’aveugle ⇄ Elle complète l’aveugle
+x Le médecin choisit le groupe ⇄ Le hasard choisit le groupe
+
+@ r61-tcut-j3-cbc1
+= Nodule perlé du visage, diagnostic et marges : vrai ou faux ? ⇒ Vrai/Faux
+~ Petite perle rosée de l’aile du nez : vrai ou faux ?
+~ Cancer cutané le plus fréquent : vrai ou faux ?
++ Le soleil en est le facteur principal ⇄ Le papillomavirus en est le facteur principal
++ L’évolution est locale et lente ⇄ L’évolution est métastatique et rapide
+
+@ r61-tcut-j3-ce1
+= Carcinome épidermoïde cutané : vrai ou faux ? ⇒ Vrai/Faux
+~ Plaie croûteuse de la lèvre d’un fumeur : vrai ou faux ?
+~ Spinocellulaire : vrai ou faux ?
++ Une greffe d’organe augmente le risque ⇄ Une peau noire augmente le risque
++ Une cicatrice de brûlure peut le précéder ⇄ Un psoriasis le précède en règle
+
+@ r61-tcut-w2-bas2
+= Carcinome basocellulaire : vrai ou faux ? ⇒ Vrai/Faux
+~ Tumeur perlée du visage : vrai ou faux ?
+~ Basocellulaire : vrai ou faux ?
+x Un nævus le précède ⇄ Il naît sur peau saine
+x Les muqueuses en sont le siège ⇄ Les muqueuses sont épargnées
+
+@ r61-tcut-x2-kac1
+= Kératoses actiniques : vrai ou faux ? ⇒ Vrai/Faux
+~ Croûtes rugueuses du crâne chauve : vrai ou faux ?
+~ Lésions précancéreuses dues au soleil : vrai ou faux ?
+x Elles siègent sur le ventre ⇄ Elles siègent sur les zones exposées
+x Elles précèdent un mélanome ⇄ Elles précèdent un carcinome épidermoïde
+
+@ r61-tf-i3-pfc1
+= Transfusion de plasma thérapeutique : vrai ou faux ? ⇒ Vrai/Faux
+~ Quand transfuser du plasma ? Vrai ou faux ?
+~ PFC, bonnes et mauvaises raisons : vrai ou faux ?
++ Le plasma AB convient à tous ⇄ Le plasma O convient à tous
++ La dose est de 10 à 15 mL/kg ⇄ La dose est de 1 à 2 mL/kg
+
+@ r61-tf-q2-pfc1
+= Indications du plasma thérapeutique : vrai ou faux ? ⇒ Vrai/Faux
+~ Plasma, à qui le donner ? Vrai ou faux ?
+~ Poche de plasma frais : vrai ou faux ?
+x Il corrige une dénutrition ⇄ Il corrige un déficit en facteurs
+x Il sert de remplissage simple ⇄ Un cristalloïde sert de remplissage simple
+
+@ r61-mb-n2-vas1
+= Fracture d’un membre : vrai ou faux ? ⇒ Vrai/Faux
+~ Os cassé, vérifier les nerfs et les pouls : vrai ou faux ?
+~ Membre déformé après une chute : vrai ou faux ?
+x Une radiographie précède la recherche des pouls ⇄ La recherche des pouls précède la radiographie
+x Le nerf ulnaire longe l’humérus moyen ⇄ Le nerf radial longe l’humérus moyen
+
+@ r61-mb-l3-loge1
+= Complications précoces d’un traumatisme de membre : vrai ou faux ? ⇒ Vrai/Faux
+~ Heures qui suivent une fracture, les dangers : vrai ou faux ?
+~ Fracture récente, que redouter ? Vrai ou faux ?
++ Une pseudarthrose est une complication tardive ⇄ Une pseudarthrose est une complication précoce
++ Un plâtre serré est ouvert en urgence ⇄ Un plâtre serré se garde une nuit
+
+@ r61-mb-o3-loge1
+= Syndrome des loges : signes précoces et traitement, vrai ou faux ? ⇒ Vrai/Faux
+~ Mollet tendu sous plâtre : vrai ou faux ?
+~ Douleur croissante d’une jambe cassée : vrai ou faux ?
++ L’aponévrotomie est le traitement ⇄ L’anticoagulation est le traitement
++ Des paresthésies sont précoces ⇄ Une fièvre est précoce
+
+@ r61-anaph-d3-iv1
+= Adrénaline intraveineuse : indications et doses, vrai ou faux ? ⇒ Vrai/Faux
+~ Choc anaphylactique, passer à l’IV : vrai ou faux ?
+~ Adrénaline dans la veine : vrai ou faux ?
++ Un échec de deux injections IM l’indique ⇄ Une urticaire isolée l’indique
++ Un arrêt cardiaque l’indique ⇄ Une rhinite l’indique
+
+@ r61-pe-u2-sui1
+= Grossesse suivante après pré-éclampsie : vrai ou faux ? ⇒ Vrai/Faux
+~ Enceinte après une première prééclampsie : vrai ou faux ?
+~ Prévenir une nouvelle prééclampsie : vrai ou faux ?
+x L’aspirine est poursuivie jusqu’à l’accouchement ⇄ L’aspirine est arrêtée vers 36 SA
+x La dose est de 1 g d’aspirine ⇄ La dose est de 100 à 160 mg d’aspirine
+
+@ r61-llcx-p-def2
+= Leucémie lymphoïde chronique : vrai ou faux ? ⇒ Vrai/Faux
+~ LLC, définition et frontières : vrai ou faux ?
+~ Lymphocytes B clonaux du sang : vrai ou faux ?
+x La moelle est nécessaire au diagnostic ⇄ L’immunophénotypage sanguin suffit au diagnostic
+x Le score de Matutes compte 10 points ⇄ Le score de Matutes compte 5 points
+
+@ r61-coma-p-hyp1
+= Hypoglycémie avec troubles de conscience : vrai ou faux ? ⇒ Vrai/Faux
+~ Diabétique inconscient à 0,3 g/L : vrai ou faux ?
+~ Corriger une hypoglycémie profonde : vrai ou faux ?
+x Un jus de fruit est donné ⇄ Du glucosé à 30 % est injecté
+x Le glucagon marche sous alcool ⇄ L’alcool gêne l’action du glucagon
+
+@ r61-lam-m3-def1
+= Critères définissant une leucémie aiguë : vrai ou faux ? ⇒ Vrai/Faux
+~ À partir de quand parle-t-on de LA ? Vrai ou faux ?
+~ Blastes de la moelle, le seuil : vrai ou faux ?
++ Le myélogramme fait le diagnostic ⇄ La biopsie ganglionnaire fait le diagnostic
++ Les blastes sanguins peuvent manquer ⇄ Les blastes sanguins sont nécessaires
+
+@ r61-lam-o3-def1
+= Leucémie aiguë : seuil de blastes médullaires et critères, vrai ou faux ? ⇒ Vrai/Faux
+~ Pourcentage de blastes et leucémie aiguë : vrai ou faux ?
+~ Moelle à 25 % de blastes : vrai ou faux ?
++ L’immunophénotypage précise la lignée ⇄ La biochimie précise la lignée
++ Moins de 20 % oriente vers une myélodysplasie ⇄ Moins de 20 % oriente vers un myélome
+
+@ r61-etpo-o-obs2
+= Observance au fil du temps : vrai ou faux ? ⇒ Évaluer
+~ Bien prendre son traitement, une question de temps : vrai ou faux ?
+~ Adhésion au traitement : vrai ou faux ?
+x Elle dépasse 90 % dans les maladies chroniques ⇄ Elle est d’environ 50 % dans les maladies chroniques
+x Multiplier les prises l’améliore ⇄ Réduire les prises l’améliore
+
+@ r61-avc-h3-pron1
+= Pronostic des AVC : vrai ou faux ? ⇒ Vrai/Faux
+~ Après un AVC, quel avenir ? Vrai ou faux ?
+~ Scores et récidive après un AVC : vrai ou faux ?
++ Un tiers des patients gardent une dépendance ⇄ La moitié des patients meurent en une semaine
++ Une dépression est fréquente ensuite ⇄ Une manie est fréquente ensuite
+
+@ r61-coma-a-tdm1
+= Scanner cérébral sans injection : vrai ou faux ? ⇒ Vrai/Faux
+~ Lire un scanner du cerveau en urgence : vrai ou faux ?
+~ Sang et cerveau au scanner : vrai ou faux ?
+x L’HTA donne un hématome occipital ⇄ L’HTA donne un hématome profond
+x L’ischémie est hyperdense ⇄ L’ischémie est hypodense
+
+@ r61-tf-n3-nez1
+= Fracture des os nasaux : critères de gravité, vrai ou faux ? ⇒ Vrai/Faux
+~ Nez cassé, quand s’inquiéter ? Vrai ou faux ?
+~ Choc sur le nez : vrai ou faux ?
++ Le diagnostic est clinique ⇄ L’IRM est nécessaire
++ Un écoulement clair évoque une brèche ⇄ Un écoulement clair est banal après le choc
+
+@ r61-tox-p-par2
+= Intoxication au paracétamol : vrai ou faux ? ⇒ Vrai/Faux
+~ Surdose de Doliprane : vrai ou faux ?
+~ Trop de paracétamol, l’évolution : vrai ou faux ?
+x Le dosage se fait dès la première heure ⇄ Le dosage se fait à partir de 4 heures
+x Le rein est le premier organe atteint ⇄ Le foie est le premier organe atteint
+
+@ r61-acr-r2-nch1
+= Adrénaline dans un rythme non choquable : vrai ou faux ? ⇒ Vrai/Faux
+~ Asystolie, quand injecter ? Vrai ou faux ?
+~ Arrêt cardiaque sans choc possible : vrai ou faux ?
+x L’amiodarone est le premier médicament ⇄ L’adrénaline est le premier médicament
+x Un choc électrique est délivré ⇄ Le massage est repris aussitôt
+
+@ r61-avc-q2-sec1
+= Prévention secondaire après AIT ou AVC ischémique : vrai ou faux ? ⇒ Vrai/Faux
+~ Éviter un second AVC : vrai ou faux ?
+~ Après un AIT, quel traitement ? Vrai ou faux ?
+x Une statine est inutile sans cholestérol élevé ⇄ Une statine vise un LDL < 0,7 g/L
+x La cible tensionnelle est de 160/90 ⇄ La cible tensionnelle est inférieure à 130/80
+
+@ r61-ebm-a-itt1
+= Analyse en intention de traiter : vrai ou faux ? ⇒ Vrai/Faux
+~ Garder chaque patient randomisé dans son groupe : vrai ou faux ?
+~ ITT : vrai ou faux ?
+x Les perdus de vue sont exclus ⇄ Les perdus de vue sont analysés
+x Elle convient seule à la non-infériorité ⇄ La non-infériorité ajoute une analyse per protocole
+
+@ r61-mye-s2-rx1
+= Imagerie des lésions osseuses du myélome : vrai ou faux ? ⇒ Vrai/Faux
+~ Os troués d’un myélome : vrai ou faux ?
+~ Voir les lésions osseuses du myélome : vrai ou faux ?
+x La scintigraphie osseuse est l’examen de choix ⇄ La scintigraphie osseuse est peu sensible
+x Les phosphatases alcalines sont élevées en règle ⇄ Les phosphatases alcalines sont normales en règle
+
+@ r61-dtp-i3-aag1
+= Antiagrégants avant une chirurgie : vrai ou faux ? ⇒ Vrai/Faux
+~ Aspirine, clopidogrel et bloc opératoire : vrai ou faux ?
+~ Opérer un patient sous antiplaquettaire : vrai ou faux ?
++ Un stent récent fait reporter la chirurgie ⇄ Un stent récent fait doubler les doses
++ La neurochirurgie fait arrêter l’aspirine ⇄ La cataracte fait arrêter l’aspirine
+
+@ r61-anaph-s2-brad1
+= Angiœdème bradykinique : vrai ou faux ? ⇒ Vrai/Faux
+~ Gonflement blanc sans prurit : vrai ou faux ?
+~ Œdème de Quincke sans histamine : vrai ou faux ?
+x L’adrénaline est très efficace ⇄ L’adrénaline est inefficace
+x Il disparaît en une heure ⇄ Il dure 24 à 72 heures
+
+@ r61-avc-x2-irm1
+= IRM de l’AVC ischémique aigu : vrai ou faux ? ⇒ Vrai/Faux
+~ AVC et IRM, que voit-on ? Vrai ou faux ?
+~ Séquences d’IRM d’un AVC récent : vrai ou faux ?
+x FLAIR est positif à 30 minutes ⇄ FLAIR est négatif avant 4 h 30 environ
+x TOF montre l’œdème ⇄ TOF montre l’occlusion artérielle
+
+@ r61-mb-x2-bru1
+= Remplissage du brûlé grave : vrai ou faux ? ⇒ Vrai/Faux
+~ Perfuser un grand brûlé : vrai ou faux ?
+~ Brûlure étendue, les premières heures : vrai ou faux ?
+x La diurèse visée est de 0,1 mL/kg/h ⇄ La diurèse visée est de 0,5 mL/kg/h
+x La surface compte le premier degré ⇄ La surface exclut le premier degré
+
+@ r61-tox-t-epi2
+= Intoxications de l’enfant : vrai ou faux ? ⇒ Évaluer
+~ Enfant qui avale un produit : vrai ou faux ?
+~ Ingestion toxique d’un petit : vrai ou faux ?
+x Le vomissement est provoqué ⇄ Le centre antipoison est appelé
+x Le lait est un antidote ⇄ Le lait est à éviter
+
+@ r61-ccr-l-paf1
+= PAF : âge du risque et surveillance, vrai ou faux ? ⇒ Évaluer
+~ Suivre un porteur de mutation APC : vrai ou faux ?
+~ Centaines de polypes, quel risque ? Vrai ou faux ?
+x La colectomie attend le cancer ⇄ La colectomie est préventive
+x La transmission est récessive liée à l’X ⇄ La transmission est dominante
+
+@ r61-ebm-k3-ext1
+= Transposabilité des résultats d’un essai : vrai ou faux ? ⇒ Vrai/Faux
+~ Appliquer un essai à mes patients : vrai ou faux ?
+~ Validité externe : vrai ou faux ?
++ Des critères d’inclusion larges l’améliorent ⇄ Des critères d’inclusion étroits l’améliorent
++ Exclure les sujets âgés la limite ⇄ Exclure les sujets âgés l’améliore
+
+@ r61-mye-s2-def1
+= Myélome multiple : vrai ou faux ? ⇒ Vrai/Faux
+~ Plasmocytes en excès, notions : vrai ou faux ?
+~ Prolifération plasmocytaire maligne : vrai ou faux ?
+x L’IgM est la plus fréquente ⇄ L’IgG est la plus fréquente
+x L’adulte de 30 ans est typique ⇄ Le sujet de 70 ans est typique
+
+@ r61-mb-s2-loge1
+= Syndrome des loges après fracture : vrai ou faux ? ⇒ Vrai/Faux
+~ Os cassé et muscles comprimés : vrai ou faux ?
+~ Fracture de jambe et douleur anormale : vrai ou faux ?
+x La glace et l’attente suffisent ⇄ Le plâtre est fendu d’emblée
+x Les nerfs résistent 24 heures ⇄ Les lésions sont irréversibles après 6 heures environ
+
+@ r61-mgn-s2-idt1
+= Identifier un malaise du nourrisson : vrai ou faux ? ⇒ Vrai/Faux
+~ Bébé devenu bleu et mou : vrai ou faux ?
+~ Malaise d’un bébé de 6 semaines : vrai ou faux ?
+x Un âge de moins de 2 mois rassure ⇄ Un âge de moins de 2 mois est à risque
+x L’ECG est inutile ⇄ L’ECG est fait
+
+@ r61-tf-j3-plan1
+= Fracture du plancher de l’orbite : vrai ou faux ? ⇒ Vrai/Faux
+~ Orbite fracturée par un ballon : vrai ou faux ?
+~ Coup de poing sur l’œil, lire le scanner : vrai ou faux ?
++ La forme en trappe est une urgence ⇄ La forme en trappe se surveille
++ Le mouchage est déconseillé ⇄ Le mouchage est conseillé
+
+@ r61-tf-i3-mors1
+= Morsure de chien : obligations, vrai ou faux ? ⇒ Vrai/Faux
+~ Chien mordeur, qui fait quoi ? Vrai ou faux ?
+~ Après une morsure, démarches et rage : vrai ou faux ?
++ Le centre antirabique décide du vaccin ⇄ La gendarmerie décide du vaccin
++ Le tétanos est vérifié ⇄ La coqueluche est vérifiée
+
+@ r61-rau-n2-bil1
+= Bilan d’une rétention aiguë d’urine : vrai ou faux ? ⇒ Vrai/Faux
+~ Vessie bloquée puis sondée, le bilan : vrai ou faux ?
+~ Analyses après un globe : vrai ou faux ?
+x Un PSA élevé ce jour impose une biopsie ⇄ Un PSA élevé ce jour est ininterprétable
+x La natrémie suffit ⇄ La kaliémie est vérifiée
+
+@ r61-lam-i3-myel1
+= Myélogramme d’une leucémie aiguë : vrai ou faux ? ⇒ Vrai/Faux
+~ Moelle d’une LA au microscope : vrai ou faux ?
+~ Lire la moelle d’une leucémie aiguë : vrai ou faux ?
++ Le caryotype guide le pronostic ⇄ Le groupe sanguin guide le pronostic
++ Des corps d’Auer signent une LAM ⇄ Des corps d’Auer signent une LAL
+
+@ r61-etpo-i-def2
+= Éducation thérapeutique : vrai ou faux ? ⇒ Vrai/Faux
+~ ETP, qu’est-ce que c’est ? Vrai ou faux ?
+~ Rendre un malade compétent : vrai ou faux ?
+x Une brochure suffit ⇄ Des séances sont organisées
+x Un programme se passe de déclaration ⇄ Un programme est déclaré à l’ARS
+
+@ r61-etpo-l-aut1
+= Automédication : vrai ou faux ? ⇒ Évaluer
+~ Se soigner sans ordonnance : vrai ou faux ?
+~ Médicaments achetés librement : vrai ou faux ?
+x L’ibuprofène est en libre accès ⇄ L’ibuprofène est derrière le comptoir
+x L’automédication est rare en France ⇄ L’automédication est fréquente en France
+
+@ r61-tf-i3-fer1
+= Surcharge martiale des polytransfusés : vrai ou faux ? ⇒ Vrai/Faux
+~ Trop de fer après des transfusions répétées : vrai ou faux ?
+~ Hémosidérose post-transfusionnelle : vrai ou faux ?
++ Le cœur peut être atteint ⇄ Le poumon est l’organe cible
++ Un culot apporte 200 mg de fer ⇄ Un culot apporte 10 mg de fer
+
+@ r61-ttes-e3-hist1
+= Tumeurs germinales testiculaires : drainage et curabilité, vrai ou faux ? ⇒ Vrai/Faux
+~ Cancer du testicule, diffusion et guérison : vrai ou faux ?
+~ Séminome et autres germinales : vrai ou faux ?
++ L’orchidectomie se fait par l’aine ⇄ L’orchidectomie se fait par le scrotum
++ Une conservation de sperme est proposée ⇄ Une vasectomie est proposée
+
+@ r61-llcx-t-dia1
+= Leucémie lymphoïde chronique : vrai ou faux ? ⇒ Évaluer
+~ Prouver une LLC : vrai ou faux ?
+~ Lymphocytose clonale, le diagnostic : vrai ou faux ?
+x CD5 est négatif ⇄ CD5 est positif
+x CD23 est négatif ⇄ CD23 est positif
+
+@ r61-mye-x2-wal1
+= Maladie de Waldenström : vrai ou faux ? ⇒ Vrai/Faux
+~ Waldenström : vrai ou faux ?
+~ Lymphome avec IgM : vrai ou faux ?
+x Les lésions osseuses lytiques sont typiques ⇄ La moelle est infiltrée de lymphoplasmocytes
+x BCR-ABL est muté ⇄ MYD88 est muté
+
+@ r61-tcut-l-epi1
+= Cancers cutanés : épidémiologie, vrai ou faux ? ⇒ Évaluer
+~ Fréquence des tumeurs de la peau : vrai ou faux ?
+~ Peau et cancer en chiffres : vrai ou faux ?
+x Le mélanome est le plus fréquent ⇄ Le mélanome est le plus meurtrier
+x Le phototype VI est le plus touché ⇄ Le phototype I est le plus touché
+
+@ r61-ebm-t-bnr3
+= Rapport bénéfice/risque : vrai ou faux ? ⇒ Évaluer
+~ Peser gains et risques d’un traitement : vrai ou faux ?
+~ Balance bénéfice/risque : vrai ou faux ?
+x Elle est fixée à l’AMM ⇄ Elle est réévaluée dans le temps
+x Un NNT élevé signe un grand bénéfice ⇄ Un NNT bas signe un grand bénéfice
+
+@ r61-ebm-a-pla1
+= Effet placebo : vrai ou faux ? ⇒ Vrai/Faux
+~ Comprimé sans principe actif : vrai ou faux ?
+~ Placebo et réponse : vrai ou faux ?
+x Il agit surtout sur les marqueurs biologiques ⇄ Il agit surtout sur les symptômes subjectifs
+x L’effet nocebo est bénéfique ⇄ L’effet nocebo est délétère
+
+@ r61-lam-s2-def1
+= Définition de la leucémie aiguë : vrai ou faux ? ⇒ Vrai/Faux
+~ Qu’est-ce qu’une leucémie aiguë ? Vrai ou faux ?
+~ Prolifération de blastes : vrai ou faux ?
+x L’évolution est indolente ⇄ L’évolution est rapide
+x Les cellules sont matures ⇄ Les cellules sont immatures
+
+@ r61-mb-o-rac1
+= Traumatisé médullaire : vrai ou faux ? ⇒ Évaluer
+~ Moelle épinière blessée : vrai ou faux ?
+~ Tétraplégie aiguë, les soins : vrai ou faux ?
+x Une bradycardie signe une hémorragie ⇄ Une bradycardie signe un choc spinal
+x Le collier est retiré sur place ⇄ L’axe tête-cou-tronc est maintenu
+
+@ r61-presc-o-pro1
+= Prescription et exécution : vrai ou faux ? ⇒ Évaluer
+~ Qui prescrit, qui délivre ? Vrai ou faux ?
+~ Ordonnance, droits et responsabilités : vrai ou faux ?
+x Le médecin prescrit sous sa marque habituelle ⇄ Le médecin prescrit en DCI
+x Une ordonnance se passe de signature ⇄ Une ordonnance est datée et signée
+
+@ r61-pmol-o-ino1
+= Panaris et phlegmon de la main : vrai ou faux ? ⇒ Évaluer
+~ Doigt infecté : vrai ou faux ?
+~ Comment s’infecte une main ? Vrai ou faux ?
+x Le streptocoque B en est le germe type ⇄ S. aureus en est le germe type
+x Le stade collecté se traite par bains ⇄ Le stade collecté se traite au bloc
+
+@ r61-iatr-l-cir1
+= Circuit du médicament et erreurs : vrai ou faux ? ⇒ Évaluer
+~ De la prescription à la prise, où se trompe-t-on ? Vrai ou faux ?
+~ Étapes d’un médicament à l’hôpital : vrai ou faux ?
+x La règle des 3 B suffit ⇄ La règle des 5 B guide l’administration
+x La conciliation concerne la seule sortie ⇄ La conciliation concerne chaque transition
+
+@ r61-dtp-y2-sev1
+= Sevrage en benzodiazépines : vrai ou faux ? ⇒ Vrai/Faux
+~ Arrêter un somnifère ou un anxiolytique : vrai ou faux ?
+~ Bromazépam depuis 5 ans, l’arrêter : vrai ou faux ?
+x Il dure 3 jours ⇄ Il dure 4 à 10 semaines ou plus
+x Un rebond d’anxiété est exclu ⇄ Un rebond d’anxiété est possible
+
+@ r61-tox-t-card2
+= Intoxication digitalique : vrai ou faux ? ⇒ Évaluer
+~ Trop de digoxine : vrai ou faux ?
+~ Surdosage en digoxine : vrai ou faux ?
+x La vision est normale ⇄ Des troubles visuels colorés sont possibles
+x Le calcium est l’antidote ⇄ Des Fab antidigoxine sont l’antidote
+
+@ r61-rau-a-phy2
+= Physiopathologie de la RAU : vrai ou faux ? ⇒ Vrai/Faux
+~ Pourquoi une vessie se bloque-t-elle ? Vrai ou faux ?
+~ Rétention urinaire, les mécanismes : vrai ou faux ?
+x Le système sympathique contracte le détrusor ⇄ Le parasympathique contracte le détrusor
+x Les opioïdes facilitent la miction ⇄ Les opioïdes gênent la miction
+
+@ r61-mb-y2-lc1
+= Traumatisme crânien : lésions, vrai ou faux ? ⇒ Vrai/Faux
+~ Cerveau blessé, lésions immédiates ou secondaires ? Vrai ou faux ?
+~ Agressions secondaires du cerveau : vrai ou faux ?
+x L’hypercapnie réduit la pression intracrânienne ⇄ L’hypercapnie augmente la pression intracrânienne
+x L’hypoxie est sans effet ⇄ L’hypoxie aggrave les lésions
+
+@ r61-cfs-s-cam2
+= Confusion Assessment Method : vrai ou faux ? ⇒ Début aigu et inattention indispensables
+~ CAM : vrai ou faux ?
+~ Dépister une confusion par quatre critères : vrai ou faux ?
+x Une désorientation suffit ⇄ Une pensée désorganisée peut compléter
+x Un début progressif sur un an est requis ⇄ Le test se fait au lit du patient
+
+@ r61-tc-h-grav1
+= Traumatisme crânien grave : vrai ou faux ? ⇒ Glasgow ≤ 8 après correction des fonctions vitales
+~ Glasgow et gravité d’un choc à la tête : vrai ou faux ?
+~ Classer un traumatisme crânien : vrai ou faux ?
++ Une anisocorie est un signe de gravité ⇄ Une bosse est un signe de gravité
++ Le score moteur est le plus informatif ⇄ Le score verbal est le plus informatif
+
+@ r61-tnmd-a-eva1
+= Évaluation des thérapeutiques non médicamenteuses : vrai ou faux ? ⇒ Vrai/Faux
+~ Prouver l’effet d’un soin sans médicament : vrai ou faux ?
+~ Essai de kinésithérapie ou de chirurgie : vrai ou faux ?
+x Le double aveugle est facile ⇄ Le double aveugle est difficile
+x L’expérience du soignant est neutre ⇄ L’expérience du soignant influe
+
+@ r61-tnmd-l-fau1
+= Prescription de fauteuil roulant : vrai ou faux ? ⇒ Évaluer
+~ Choisir un fauteuil roulant : vrai ou faux ?
+~ Fauteuil manuel ou électrique : vrai ou faux ?
+x Le modèle est unique ⇄ Le modèle est essayé avant l’achat
+x Le domicile est sans influence ⇄ Le domicile est pris en compte
+
+@ r61-tnmd-l-pro1
+= Prothèse externe de membre : vrai ou faux ? ⇒ Évaluer
+~ Remplacer un membre amputé : vrai ou faux ?
+~ Jambe artificielle : vrai ou faux ?
+x Elle se porte avant la cicatrisation ⇄ Elle se porte après la cicatrisation
+x Elle est faite par le pharmacien ⇄ Elle est faite par un orthoprothésiste
+
+@ r61-iatr-i-oni2
+= Indemnisation par la CCI : vrai ou faux ? ⇒ Vrai/Faux
+~ Commission d’indemnisation : vrai ou faux ?
+~ Victime d’un accident médical, quel recours ? Vrai ou faux ?
+x Elle prononce une peine ⇄ Elle rend un avis
+x Un avocat est obligatoire ⇄ Un avocat est facultatif
+
+@ r61-estm-l-dif1
+= Lésion ulcérée gastrique : vrai ou faux ? ⇒ Évaluer
+~ Ulcère de l’estomac, cancer ou pas ? Vrai ou faux ?
+~ Creux dans la paroi gastrique : vrai ou faux ?
+x L’ulcère duodénal dégénère souvent ⇄ L’ulcère duodénal reste bénin
+x Le transit suffit à trancher ⇄ L’histologie tranche
+
+@ r61-iatr-j-err2
+= Erreur médicamenteuse : vrai ou faux ? ⇒ Évitable par définition
+~ Se tromper de médicament : vrai ou faux ?
+~ Mauvais médicament administré : vrai ou faux ?
++ Le patient est informé ⇄ Le patient est tenu à l’écart
++ Un presque accident se déclare ⇄ Un presque accident s’oublie
+
+@ r61-etpo-k3-nj1
+= Non-jugement en éducation thérapeutique : vrai ou faux ? ⇒ Vrai/Faux
+~ Parler d’oublis sans culpabiliser : vrai ou faux ?
+~ Accueillir une mauvaise observance : vrai ou faux ?
++ L’écoute précède le conseil ⇄ Le reproche motive
++ Les difficultés sont explorées ⇄ Les difficultés sont minimisées
+
+@ r61-tcut-a-nae2
+= Physiopathologie des nævus : vrai ou faux ? ⇒ Vrai/Faux
+~ Vie d’un grain de beauté : vrai ou faux ?
+~ Grains de beauté, leur évolution : vrai ou faux ?
+x Chaque nævus devient un mélanome ⇄ La plupart des mélanomes naissent sur peau saine
+x Le soleil de l’enfance est neutre ⇄ Le soleil de l’enfance en augmente le nombre
+
+@ r61-tves-k3-cys1
+= Hématurie macroscopique et vessie : vrai ou faux ? ⇒ Vrai/Faux
+~ Sang dans l’urine d’un fumeur : vrai ou faux ?
+~ Chercher une tumeur de la vessie : vrai ou faux ?
++ L’uroscanner explore le haut appareil ⇄ L’ASP explore le haut appareil
++ La résection donne l’histologie ⇄ L’échographie donne l’histologie
+
+@ r61-ebm-r-as1
+= Assignation secrète : vrai ou faux ? ⇒ Évaluer
+~ Cacher la suite de randomisation : vrai ou faux ?
+~ Clause d’ignorance : vrai ou faux ?
+x Une alternance un sur deux la garantit ⇄ Une alternance un sur deux la compromet
+x Elle évite le biais de classement ⇄ Elle évite le biais de sélection
+
+@ r61-ira-i-epi2
+= Insuffisance rénale aiguë : vrai ou faux ? ⇒ Vrai/Faux
+~ Agression rénale aiguë à l’hôpital : vrai ou faux ?
+~ IRA, fréquence et suites : vrai ou faux ?
+x La cause obstructive domine à l’hôpital ⇄ La cause fonctionnelle ou tubulaire domine
+x L’âge protège ⇄ L’âge augmente le risque
+
+@ r61-mb-k3-choc1
+= Traumatisé grave en choc hémorragique à l’arrivée : vrai ou faux ? ⇒ Vrai/Faux
+~ Blessé qui saigne, à l’hôpital : vrai ou faux ?
+~ Traumatisé instable, stratégie : vrai ou faux ?
++ La triade associe hypothermie, acidose, coagulopathie ⇄ La triade associe fièvre, alcalose, thrombose
++ Une ceinture pelvienne réduit le saignement ⇄ Une minerve réduit le saignement
+
+@ r61-ssex-k3-pre1
+= Médecin témoin d’un événement à nombreuses victimes : vrai ou faux ? ⇒ Vrai/Faux
+~ Médecin sur place lors d’un attentat : vrai ou faux ?
+~ Beaucoup de victimes, peu de soignants : vrai ou faux ?
++ Les urgences absolues sont repérées ⇄ Les blessés légers sont évacués en premier
++ Un garrot est posé si hémorragie ⇄ Un garrot est réservé à l’hôpital
+
+@ r61-mb-e3-mort1
+= Mortalité traumatique : vrai ou faux ? ⇒ Vrai/Faux
+~ De quoi meurt un traumatisé ? Vrai ou faux ?
+~ Décès par accident grave : vrai ou faux ?
++ La moitié des décès sont immédiats ⇄ La moitié des décès surviennent après un mois
++ Les hommes jeunes sont surreprésentés ⇄ Les femmes âgées sont surreprésentées
+
+@ r61-mb-l-med1
+= Atteinte médullaire traumatique : vrai ou faux ? ⇒ Évaluer
+~ Niveau de la moelle blessé et conséquences : vrai ou faux ?
+~ Lésion cervicale ou thoracique : vrai ou faux ?
+x Une lésion lombaire paralyse les bras ⇄ Une lésion L1 paralyse les jambes
+x La peau est froide dans le choc neurogénique ⇄ La peau est chaude dans le choc neurogénique
+
+@ r61-ttes-l-nat2
+= Tumeurs germinales du testicule : vrai ou faux ? ⇒ Évaluer
+~ Cancer du testicule, naissance et extension : vrai ou faux ?
+~ Séminome, précurseur et drainage : vrai ou faux ?
+x L’hCG est absente en règle ⇄ L’AFP est normale dans le séminome pur
+x La cryptorchidie protège ⇄ La cryptorchidie est un facteur de risque
+
+@ r61-tovr-o-pro1
+= Femme porteuse BRCA1 : vrai ou faux ? ⇒ Évaluer
+~ Mutation BRCA1, protéger les ovaires : vrai ou faux ?
+~ Réduire le risque de cancer de l’ovaire : vrai ou faux ?
+x L’hystérectomie est le geste clé ⇄ Le retrait des trompes et ovaires est le geste clé
+x L’âge conseillé est 60 ans ⇄ L’âge conseillé est vers 40 ans
+
+@ r61-mb-k3-co1
+= Physiopathologie de l’inhalation de fumées : vrai ou faux ? ⇒ Vrai/Faux
+~ Fumées d’incendie, comment tuent-elles ? Vrai ou faux ?
+~ CO et cyanure : vrai ou faux ?
++ L’hydroxocobalamine est l’antidote du cyanure ⇄ Le bleu de méthylène est l’antidote du CO
++ La SpO2 est faussement normale ⇄ La SpO2 est très basse
+
+@ r61-mb-l-vol2
+= Volet costal : vrai ou faux ? ⇒ Évaluer
+~ Côtes cassées en deux endroits : vrai ou faux ?
+~ Paroi thoracique instable : vrai ou faux ?
+x Une seule côte suffit ⇄ Trois côtes adjacentes au moins
+x La kinésithérapie est contre-indiquée ⇄ Une analgésie locorégionale aide
+
+@ r61-etpo-c-mof1
+= Libre accès en pharmacie : vrai ou faux ? ⇒ Vrai/Faux
+~ Médicaments à portée du client : vrai ou faux ?
+~ Rayon libre d’une pharmacie : vrai ou faux ?
+x Une ordonnance est requise ⇄ L’ordonnance est facultative
+x Un antibiotique peut y figurer ⇄ Une notice claire les accompagne
+
+@ r61-pmol-a-mic1
+= Morsure animale : vrai ou faux ? ⇒ Vrai/Faux
+~ Mordu à la main : vrai ou faux ?
+~ Plaie par dents : vrai ou faux ?
+x Le chat est moins à risque que le chien ⇄ Le chat est plus à risque que le chien
+x La plaie du dos de la main est bénigne ⇄ La plaie du dos de la main est explorée
+
+@ r61-ccr-i-sur3
+= Surveillance des adénomes : vrai ou faux ? ⇒ Vrai/Faux
+~ Après l’ablation de polypes : vrai ou faux ?
+~ Polype retiré, quand recontrôler ? Vrai ou faux ?
+x Un adénome de 5 mm est à haut risque ⇄ Un adénome de 10 mm est à haut risque
+x Un polype hyperplasique du rectum est surveillé ⇄ Un polype hyperplasique du rectum est banal
+
+@ r61-mb-t-pre1
+= Traumatisé hémorragique en préhospitalier : vrai ou faux ? ⇒ Évaluer
+~ Blessé qui saigne, avant l’hôpital : vrai ou faux ?
+~ Hémorragie grave sur la route : vrai ou faux ?
+x Un remplissage massif est préféré ⇄ La noradrénaline est précoce
+x Le réchauffement attend l’hôpital ⇄ L’hypothermie est prévenue
+
+@ r61-ssex-k3-def1
+= Situation sanitaire exceptionnelle : vrai ou faux ? ⇒ Vrai/Faux
+~ Crise sanitaire majeure : vrai ou faux ?
+~ Quand parle-t-on de SSE ? Vrai ou faux ?
++ Une épidémie peut en être une ⇄ Une grippe isolée en est une
++ Un attentat peut en être une ⇄ Un accident simple en est une
+
+@ r61-llcx-l-clo1
+= Leucémie lymphoïde chronique : clonalité, vrai ou faux ? ⇒ Évaluer
+~ Population B clonale : vrai ou faux ?
+~ Kappa ou lambda dans la LLC : vrai ou faux ?
+x La NFS prouve la clonalité ⇄ La cytométrie prouve la clonalité
+x Les deux chaînes légères sont exprimées ⇄ Kappa ou lambda est exprimée
+
+@ r61-coma-r-me1
+= Constat de mort encéphalique : vrai ou faux ? ⇒ Évaluer
+~ Preuves de la mort cérébrale : vrai ou faux ?
+~ Tests d’un coma dépassé : vrai ou faux ?
+x Les réflexes du tronc sont présents ⇄ Les réflexes du tronc sont abolis
+x Une sédation est sans effet ⇄ Une sédation fausse l’EEG
+
+@ r61-etpo-k3-epi1
+= Non-observance : vrai ou faux ? ⇒ Vrai/Faux
+~ Mal suivre son traitement : vrai ou faux ?
+~ Oublis de traitement, l’ampleur : vrai ou faux ?
++ Des hospitalisations en résultent ⇄ Une guérison plus rapide en résulte
++ Le jeune adulte y est exposé ⇄ Le patient informé y est le plus exposé
+
+@ r61-tnmd-k3-orth1
+= Orthèses : vrai ou faux ? ⇒ Vrai/Faux
+~ Attelles, corsets et semelles : vrai ou faux ?
+~ Appareil qui soutient un membre : vrai ou faux ?
++ La peau est inspectée ⇄ La peau est rasée
++ Elle peut limiter un mouvement ⇄ Elle remplace un membre
+
+@ r61-estm-k3-hist1
+= Histologie et évolution du cancer gastrique : vrai ou faux ? ⇒ Vrai/Faux
+~ Cancer de l’estomac au microscope : vrai ou faux ?
+~ Linite et autres cancers gastriques : vrai ou faux ?
++ L’adénocarcinome domine ⇄ Le lymphome domine
++ CDH1 est lié à la forme diffuse héréditaire ⇄ APC est lié à la forme diffuse héréditaire
+
+@ r61-tovr-a-coe1
+= Kyste ovarien et cœlioscopie : vrai ou faux ? ⇒ Vrai/Faux
+~ Opérer un kyste de l’ovaire : vrai ou faux ?
+~ Ovaire kystique, que faire ? Vrai ou faux ?
+x Une ponction du kyste est la règle ⇄ Une ponction du kyste est déconseillée
+x Un kyste suspect se rompt sans risque ⇄ Un kyste suspect se retire sans rupture
+
+@ r61-tnmd-a-dm1
+= Dispositif médical : vrai ou faux ? ⇒ Vrai/Faux
+~ Qu’appelle-t-on un DM ? Vrai ou faux ?
+~ Du pansement au stimulateur : vrai ou faux ?
+x Il agit par voie pharmacologique ⇄ Il agit par un moyen mécanique ou physique
+x Il reçoit une AMM ⇄ Il reçoit un marquage CE
+
+@ r61-ttes-c-epi1
+= Cancer du testicule : âge, fréquence, pronostic, vrai ou faux ? ⇒ Vrai/Faux
+~ Cancer de l’homme jeune, chiffres : vrai ou faux ?
+~ Testicule et cancer, qui et combien ? Vrai ou faux ?
+x Le pic se situe à 70 ans ⇄ Le séminome touche surtout les 30-40 ans
+x L’incidence diminue ⇄ L’incidence augmente
+
+@ r61-tovr-a-ana1
+= Anatomopathologie du cancer de l’ovaire : vrai ou faux ? ⇒ Vrai/Faux
+~ Ovaire tumoral au laboratoire : vrai ou faux ?
+~ Que dit l’histologie d’un cancer de l’ovaire ? Vrai ou faux ?
+x Le type mucineux domine ⇄ Le type séreux de haut grade domine
+x La biopsie transpariétale est la règle si localisé ⇄ La biopsie transpariétale est à éviter si localisé
+
+@ r61-mb-l-inh2
+= Intoxication cyanhydrique des fumées : vrai ou faux ? ⇒ Évaluer
+~ Cyanure et incendie : vrai ou faux ?
+~ Victime d’un feu avec lactates à 12 : vrai ou faux ?
+x L’oxygène seul l’élimine ⇄ L’antidote se donne sur place
+x La peau vire au bleu en règle ⇄ Un collapsus l’accompagne
+
+@ r61-etpo-l-nj1
+= Non-jugement en consultation : vrai ou faux ? ⇒ Évaluer
+~ Écouter sans juger : vrai ou faux ?
+~ Patient qui avoue ses oublis : vrai ou faux ?
+x Faire peur améliore l’observance ⇄ Reconnaître les efforts aide
+x Une question fermée libère la parole ⇄ Une question ouverte libère la parole
+
+@ r61-tves-l-rtu1
+= RTUV : vrai ou faux ? ⇒ Évaluer
+~ Résection d’une tumeur de vessie : vrai ou faux ?
+~ Opérer la vessie par les voies naturelles : vrai ou faux ?
+x Elle suit la cystectomie ⇄ Une seconde résection est parfois faite
+x L’ECBU avant est inutile ⇄ Un ECBU stérile est requis
+
+@ r61-tnmd-a-ort1
+= Prescription d’orthèse : vrai ou faux ? ⇒ Vrai/Faux
+~ Prescrire une attelle : vrai ou faux ?
+~ Ordonnance d’un appareillage : vrai ou faux ?
+x Le grand appareillage relève de tout médecin ⇄ Le grand appareillage relève d’un spécialiste
+x Le côté est facultatif ⇄ Le côté est précisé
+
+@ r61-tves-k3-pro1
+= Tumeur de vessie d’origine professionnelle : vrai ou faux ? ⇒ Vrai/Faux
+~ Vessie et métier à risque : vrai ou faux ?
+~ Colorants, caoutchouc et vessie : vrai ou faux ?
++ Les amines aromatiques sont en cause ⇄ Le plomb est en cause
++ Un suivi après l’exposition est organisé ⇄ Le suivi cesse à la retraite
+
+@ r61-estm-a-epi1
+= Cancer de l’estomac en France : vrai ou faux ? ⇒ Vrai/Faux
+~ Combien de cancers gastriques en France ? Vrai ou faux ?
+~ Estomac et cancer, chiffres : vrai ou faux ?
+x L’incidence monte depuis 40 ans ⇄ L’incidence baisse depuis 40 ans
+x L’âge médian est de 45 ans ⇄ L’âge médian est supérieur à 70 ans
+
+@ r61-tovr-c-epi1
+= Cancer de l’ovaire en France : vrai ou faux ? ⇒ Vrai/Faux
+~ Combien de cancers de l’ovaire ? Vrai ou faux ?
+~ Ovaire et cancer, chiffres : vrai ou faux ?
+x Le stade est précoce en règle ⇄ Le stade est avancé en règle
+x Environ 50 000 cas par an ⇄ Environ 5 000 cas par an
+
+@ r61-tnmd-c-cur1
+= Cure thermale : vrai ou faux ? ⇒ Vrai/Faux
+~ Partir en cure : vrai ou faux ?
+~ Soins thermaux : vrai ou faux ?
+x Le pharmacien la prescrit ⇄ Le médecin la prescrit
+x Deux cures par an sont remboursées ⇄ Une cure par an est remboursée
+
+@ r61-tves-k3-cis1
+= Lésions précancéreuses de vessie : vrai ou faux ? ⇒ Vrai/Faux
+~ Carcinome in situ de vessie : vrai ou faux ?
+~ Vessie, lésion plane de haut grade : vrai ou faux ?
++ La cytologie est souvent positive ⇄ La cytologie est souvent négative
++ La fluorescence aide à le voir ⇄ L’échographie aide à le voir
+
+@ r61-tves-a-epi1
+= Cancer de vessie en France : vrai ou faux ? ⇒ Vrai/Faux
+~ Vessie et cancer, chiffres : vrai ou faux ?
+~ Combien de cancers de vessie ? Vrai ou faux ?
+x Le type épidermoïde domine en France ⇄ Le type urothélial domine en France
+x La plupart infiltrent le muscle ⇄ La plupart sont superficielles
+
+@ r61-tnmd-n3-aid1
+= Aides techniques : vrai ou faux ? ⇒ Vrai/Faux
+~ Matériel pour compenser un handicap : vrai ou faux ?
+~ Barre d’appui, chaise de douche : vrai ou faux ?
++ La MDPH peut aider ⇄ L’ANSM peut aider
++ Un essai est proposé ⇄ Un achat immédiat est imposé
+
+@ r61-mint-l-tc2
+= Homéopathie en France : vrai ou faux ? ⇒ Évaluer
+~ Granules homéopathiques : vrai ou faux ?
+~ Homéopathie : vrai ou faux ?
+x Un effet propre est démontré ⇄ L’effet équivaut au placebo
+x La dilution est faible ⇄ La dilution est extrême
