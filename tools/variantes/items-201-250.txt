@@ -24845,3 +24845,463 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ À quoi sert le Nutri-Score ?
 ~ Lettre A à E sur un emballage : que renseigne-t-elle ?
 - Indiquer la date limite / Garantir l’origine bio / Donner la portion idéale
+
+@ r61-ekg-fa
+= Signes ECG de fibrillation atriale ? ⇒ Absence d’onde P ; RR irréguliers ; Trémulation de la ligne de base
+~ Comment reconnaître une FA sur un tracé ?
+~ FA : quels critères à l’ECG ?
+
+@ lot-227-05
+= Facteurs favorisant l’insuffisance veineuse chronique ? ⇒ Antécédents familiaux ; Station debout prolongée ; Obésité
+~ Qui risque des varices et une insuffisance veineuse ?
+~ Insuffisance veineuse : quels facteurs l’aggravent ou la favorisent ?
+
+@ r61-ivc-d3-fdr1
+= Insuffisance veineuse chronique : facteurs favorisants ? ⇒ Grossesses multiples ; Antécédent de thrombose veineuse profonde ; Station debout prolongée
+~ Quels antécédents et habitudes mènent à une maladie veineuse chronique ?
+~ Jambes lourdes et varices : quels facteurs de risque retrouver ?
+
+@ r61-athr-localisations
+= Localisations préférentielles de l’athérome ? ⇒ Bifurcation carotidienne ; Aorte abdominale sous-rénale ; Artères coronaires
+~ Où se forment surtout les plaques d’athérome ?
+~ Quelles artères sont les plus touchées par l’athérome ?
+
+@ edn-223-hypothyroidie
+= Quelles causes donnent une hyperlipidémie secondaire ? ⇒ Hypothyroïdie ; Syndrome néphrotique ; Cholestase ; Corticothérapie ; Consommation d’alcool
+~ Cholestérol ou triglycérides élevés : quelles causes secondaires chercher ?
+~ Quelles maladies ou substances font monter les lipides ?
+
+@ edn-235-fievre
+= Quels éléments imposent d’hospitaliser une péricardite aiguë ? ⇒ Fièvre supérieure à 38 °C ; Épanchement de plus de 20 mm ; Élévation de la troponine ; Traitement anticoagulant
+~ Péricardite : quels signes font hospitaliser ?
+~ Quels critères de risque interdisent de traiter une péricardite en ville ?
+
+@ edn-225-heparine
+= Mesures urgentes devant une ischémie aiguë de membre ? ⇒ Héparine non fractionnée IV ; Antalgiques morphiniques ; Revascularisation en urgence
+~ Jambe froide et blanche : que faire sans attendre ?
+~ Ischémie aiguë : quels traitements immédiats ?
+
+@ r61-mtmv-benefices
+= Effets bénéfiques de l’activité physique régulière dans les maladies chroniques ? ⇒ Amélioration de l’insulinosensibilité ; Baisse de la pression artérielle ; Réduction de la mortalité ; Amélioration de l’humeur
+~ Pourquoi bouger quand on a une maladie chronique ?
+~ Sport adapté : quels bénéfices attendre ?
+
+@ r61-mtmv-d3-ap1
+= Activité physique régulière : effets dans les maladies chroniques ? ⇒ Baisse de la pression artérielle ; Hausse du HDL-cholestérol ; Moins de fatigue liée au cancer
+~ Que gagne un malade chronique à marcher régulièrement ?
+~ Activité physique : quels effets mesurables sur la santé ?
+
+@ edn-225-ips
+= Examens de première intention devant une claudication suspecte d’AOMI ? ⇒ Index de pression systolique ; Écho-doppler artériel ; Bilan lipidique et glycémique
+~ Mollet douloureux à la marche : quels premiers examens ?
+~ AOMI probable : que mesurer d’abord ?
+
+@ edn-244-neuroleptiques
+= Causes d’hyperprolactinémie à éliminer avant l’IRM ? ⇒ Grossesse ; Neuroleptiques ; Hypothyroïdie périphérique ; Insuffisance rénale chronique ; Macroprolactinémie
+~ Prolactine élevée : que faut-il écarter avant d’imager l’hypophyse ?
+~ Quelles causes banales d’hyperprolactinémie chercher d’abord ?
+
+@ edn-225-masse
+= Signes cliniques d’un anévrisme de l’aorte abdominale non compliqué ? ⇒ Souvent asymptomatique ; Masse battante et expansive ; Souffle abdominal
+~ Anévrisme aortique stable : que trouve-t-on à la palpation ?
+~ AAA non compliqué : quels éléments cliniques ?
+
+@ r61-eos-causes
+= Causes classiques d’éosinophilie ? ⇒ Dermatite atopique ; Helminthose ; Lymphome de Hodgkin
+~ Éosinophiles élevés : à quoi penser d’habitude ?
+~ Quelles maladies augmentent couramment les éosinophiles ?
+
+@ r61-eos-urgence
+= Éosinophilie : quelles situations sont des urgences ? ⇒ Élévation de la troponine ; Éruption fébrile sous allopurinol ; Corticothérapie prévue après séjour tropical
+~ Éosinophiles très hauts : quand agir vite ?
+~ Hyperéosinophilie : quelles situations ne peuvent pas attendre ?
+
+@ edn-208-gravite
+= Quels signes témoignent de la gravité d’une décompensation d’IRC ? ⇒ Respiration abdominale paradoxale ; Astérixis et somnolence ; pH inférieur à 7,35 avec hypercapnie ; Fréquence respiratoire supérieure à 30/min
+~ Insuffisant respiratoire décompensé : quels signes sont graves ?
+~ Décompensation d’IRC : qu’est-ce qui doit alerter ?
+
+@ edn-235-colchicine
+= Quel traitement prescrire pour une péricardite aiguë virale non compliquée ? ⇒ Aspirine ou ibuprofène à dose anti-inflammatoire ; Colchicine pendant 3 mois ; Inhibiteur de la pompe à protons ; Arrêt du sport
+~ Péricardite virale simple : quelle ordonnance ?
+~ Première péricardite aiguë sans gravité : que prescrire ?
+
+@ edn-225-marche
+= Traitement d’une AOMI au stade de claudication ? ⇒ Arrêt du tabac ; Statine ; Antiagrégant plaquettaire
+~ Artérite avec claudication : que prescrire et conseiller ?
+~ Claudication artérielle : quelle prise en charge ?
+
+@ r61-peric-ecg
+= Quels aspects ECG sont typiques d’une péricardite aiguë ? ⇒ Sus-décalage ST diffus concave vers le haut ; Sous-décalage du segment PQ ; Absence d’image en miroir ; Tachycardie sinusale
+~ Péricardite : quelles anomalies électriques ?
+~ Que voit-on sur l’ECG d’une péricardite ?
+
+@ edn-242-basedow
+= Éléments du diagnostic de maladie de Basedow ? ⇒ Goitre diffus vasculaire ; Exophtalmie bilatérale ; Anticorps anti-récepteur de la TSH positifs ; Myxœdème prétibial
+~ Basedow : sur quoi fonde-t-on le diagnostic ?
+~ Quels signes et examens confirment un Basedow ?
+
+@ edn-235-drainage
+= Quels signes imposent d’appeler pour un drainage péricardique en urgence ? ⇒ Hypotension artérielle ; Turgescence jugulaire ; Pouls paradoxal ; Tachycardie
+~ Épanchement péricardique : quand le drainer d’urgence ?
+~ Quels signes annoncent une tamponnade à évacuer ?
+
+@ r61-artm-claudication
+= Caractéristiques d’une claudication intermittente artérielle ? ⇒ Crampe du mollet à la marche ; Distance d’apparition reproductible ; Cède rapidement à l’arrêt debout
+~ Douleur de jambe à la marche : qu’est-ce qui la rend artérielle ?
+~ Claudication d’origine artérielle : quels caractères ?
+
+@ r61-hemo-d3-cau1
+= Hémoptysie : causes principales ? ⇒ Cancer bronchopulmonaire ; Dilatation des bronches ; Tuberculose
+~ Cracher du sang : quelles maladies en cause ?
+~ Hémoptysie : quelles étiologies principales ?
+
+@ r61-ekg-sinus
+= Critères d’un rythme sinusal ? ⇒ Onde P avant chaque QRS ; P positive en DII ; PR constant
+~ Comment affirmer un rythme sinusal ?
+~ ECG normal : quels critères du rythme sinusal ?
+
+@ edn-210-amiodarone
+= Quelles causes de PID secondaire rechercher systématiquement ? ⇒ Amiodarone ; Sclérodermie systémique ; Exposition à l’amiante ; Insuffisance cardiaque gauche ; Lymphangite carcinomateuse
+~ Pneumopathie interstitielle : quelles expositions chercher ?
+~ PID : quelles causes connues éliminer d’abord ?
+
+@ edn-229-02-v58
+= Complications des abords veineux ? ⇒ Bactériémie liée au cathéter ; Thrombophlébite ; Extravasation ; Pneumothorax à la pose d’une voie sous-clavière
+~ Cathéter veineux : que peut-il provoquer ?
+~ Voies veineuses : quelles complications redouter ?
+
+@ r61-athr-pec
+= Principes de prise en charge du malade polyathéromateux ? ⇒ Sevrage tabagique ; Statine de forte intensité ; Antiagrégant plaquettaire au long cours
+~ Athérome sur plusieurs territoires : que mettre en place ?
+~ Polyathéromateux : sur quels axes repose le traitement ?
+
+@ edn-245-glycemie
+= Quels signes évoquent une insuffisance surrénale aiguë ? ⇒ Douleurs abdominales pseudo-chirurgicales ; Hypotension ; Hyponatrémie ; Hyperkaliémie ; Hypoglycémie
+~ Insuffisance surrénale aiguë : comment la reconnaître ?
+~ Crise addisonienne : quels éléments cliniques et biologiques ?
+
+@ edn-245-perte-sel
+= Quels tableaux révèlent une insuffisance surrénale primaire chez le nouveau-né ? ⇒ Déshydratation avec hyponatrémie à 3 semaines ; Hyperkaliémie ; Virilisation des organes génitaux d’une fille ; Hypoglycémie
+~ Nouveau-né aux surrénales défaillantes : quels signes d’appel ?
+~ Bloc surrénalien néonatal : par quoi se révèle-t-il ?
+
+@ r61-abve-e3-vvp1
+= Voie veineuse périphérique : bonnes pratiques de pose ? ⇒ Friction hydroalcoolique ; Antiseptique alcoolique ; Pansement transparent stérile
+~ Poser une perfusion au bras : quelles bonnes pratiques ?
+~ Cathéter périphérique : quelles règles de pose ?
+
+@ r61-bioth-bilan
+= Bilan avant l’initiation d’une biothérapie ? ⇒ Test IGRA ; Sérologie de l’hépatite B ; Mise à jour des vaccinations
+~ Avant un anti-TNF : que vérifier ?
+~ Biothérapie prévue : quel bilan préalable ?
+
+@ edn-245-corticotherapie
+= Quelles sont les deux principales causes d’insuffisance corticotrope ? ⇒ Arrêt d’une corticothérapie prolongée ; Adénome hypophysaire ; Craniopharyngiome
+~ Déficit en ACTH : quelles causes envisager ?
+~ D’où vient une insuffisance corticotrope ?
+
+@ r61-eos-dress
+= Éléments évocateurs d’un DRESS ? ⇒ Œdème du visage ; Délai de 2 à 8 semaines ; Carbamazépine
+~ DRESS : quels signes l’évoquent ?
+~ Éruption médicamenteuse grave avec éosinophiles : quels éléments ?
+
+@ r61-ic2-bilan
+= Examens du bilan initial d’une insuffisance cardiaque ? ⇒ Échocardiographie transthoracique ; NT-proBNP ; Ferritine et saturation de la transferrine ; TSH
+~ IC découverte : quels examens demander ?
+~ Insuffisance cardiaque : que comporte le premier bilan ?
+
+@ r61-palp-examens
+= Examens de première intention devant des palpitations ? ⇒ ECG 12 dérivations ; Kaliémie ; TSH ; Hémogramme
+~ Cœur qui s’emballe : quels examens demander ?
+~ Palpitations : quel bilan initial ?
+
+@ edn-245-potassium
+= Quels signes cliniques et biologiques évoquent une insuffisance surrénale primaire ? ⇒ Mélanodermie ; Hypotension orthostatique ; Hyponatrémie ; Hyperkaliémie ; Asthénie d’aggravation vespérale
+~ Addison : quels signes et quelle biologie ?
+~ Surrénales détruites : que montrent l’examen et le ionogramme ?
+
+@ r61-ekg-f3-ind1
+= Médicaments imposant un ECG avant ou pendant le traitement ? ⇒ Méthadone ; Sotalol ; Hydroxychloroquine
+~ Quels médicaments surveiller par ECG ?
+~ Avant quel traitement faut-il un ECG ?
+
+@ r61-ekg-indic
+= Situations imposant un ECG sans délai ? ⇒ Douleur thoracique ; Syncope ; Hyperkaliémie ; Intoxication aux antidépresseurs tricycliques
+~ Quand faire un ECG immédiatement ?
+~ Quels motifs de consultation imposent un ECG dans les minutes ?
+
+@ r61-ekg-l3-ind1
+= Indications d’un ECG sans délai ? ⇒ Douleur thoracique ; Hyperkaliémie significative ; Intoxication par un cardiotrope
+~ ECG en urgence : pour quels symptômes ou anomalies ?
+~ Devant quels tableaux brancher un ECG tout de suite ?
+
+@ r61-ekg-o3-ind1
+= ECG indiqué sans délai : situations ? ⇒ Douleur thoracique ; Hyperkaliémie ; Syncope ; Intoxication aux tricycliques
+~ Quelles situations ne permettent pas de différer l’ECG ?
+~ Urgences : chez quels patients faire un ECG d’emblée ?
+
+@ r61-opth-c3-int1
+= Syndrome interstitiel radiologique : aspects ? ⇒ Septas interlobulaires épaissis ; Rayon de miel ; Micronodules
+~ Interstitium pulmonaire malade : que voit-on à la radio ?
+~ Quelles images composent un syndrome interstitiel ?
+
+@ r61-pnut-equilibre
+= Principes d’une alimentation équilibrée chez l’adulte ? ⇒ Alimentation variée ; Riche en fibres ; Huiles de colza et d’olive ; Limiter les produits ultra-transformés
+~ Bien manger à l’âge adulte : quels principes ?
+~ Alimentation équilibrée : quelles recommandations ?
+
+@ r61-purp-e3-fv1
+= Purpura fébrile aux urgences : bilan de première intention ? ⇒ Hémocultures ; Bilan de coagulation ; Hémogramme
+~ Fièvre et purpura : que prélever d’abord ?
+~ Purpura fébrile : quels examens en urgence ?
+
+@ r61-dt-f3-neph1
+= Néphropathie diabétique albuminurique : traitements néphroprotecteurs ? ⇒ IEC ou ARA2 ; iSGLT2 ; Finérénone
+~ Diabète et albuminurie : quels médicaments protègent le rein ?
+~ Ralentir une néphropathie diabétique : par quels traitements ?
+
+@ r61-pid-d3-med1
+= Médicaments pourvoyeurs de PID ? ⇒ Amiodarone ; Méthotrexate ; Nitrofurantoïne
+~ Quels médicaments abîment l’interstitium pulmonaire ?
+~ Pneumopathie interstitielle iatrogène : quels suspects ?
+
+@ r61-mtev-e3-spt1
+= Syndrome post-thrombotique : signes cliniques ? ⇒ Œdème de jambe ; Dermite ocre ; Ulcère veineux
+~ Jambe après phlébite : quels signes tardifs ?
+~ Syndrome post-thrombotique : que voit-on sur la jambe ?
+
+@ r61-dt-e3-pied1
+= Pied diabétique : facteurs de risque de plaie ? ⇒ Antécédent d’ulcération ; Orteils en griffe ; Artériopathie
+~ Quels diabétiques risquent une plaie du pied ?
+~ Plaie du pied chez un diabétique : qu’est-ce qui la prépare ?
+
+@ r61-trpl-bioethique
+= Grands principes légaux du don d’organes en France ? ⇒ Consentement présumé ; Gratuité ; Anonymat ; Registre national des refus
+~ Greffe : quelles règles éthiques encadrent le don ?
+~ Donner un organe en France : quels principes de loi ?
+
+@ r61-ulj-o3-art1
+= Ulcère artériel typique : aspect clinique ? ⇒ Ulcère creusant à l’emporte-pièce ; Plaque de nécrose noire ; Pouls distaux abolis ; Peau dépilée
+~ Ulcère de jambe par artérite : à quoi ressemble-t-il ?
+~ Plaie artérielle : quels traits cliniques ?
+
+@ r61-ulj-q2-art1
+= Caractéristiques d’un ulcère artériel de jambe ? ⇒ Creusant, à l’emporte-pièce ; Pouls distaux abolis ; Très douloureux ; Siège antérieur ou distal
+~ Qu’est-ce qui distingue un ulcère artériel d’un ulcère veineux ?
+~ Ulcère artériel : quels éléments de description ?
+
+@ r61-athr-n3-pec1
+= Patient polyathéromateux : mesures thérapeutiques recommandées ? ⇒ Antiagrégant plaquettaire au long cours ; Statine à forte dose ; Arrêt du tabac
+~ Athérome diffus : quels traitements prescrire ?
+~ Artères malades en plusieurs endroits : quelle ordonnance ?
+
+@ r61-isur-n3-cli1
+= Insuffisance surrénale lente primaire : signes cliniques et biologiques ? ⇒ Mélanodermie ; Hyperkaliémie ; Hyponatrémie ; Hypotension artérielle
+~ Addison d’installation progressive : quels éléments ?
+~ Insuffisance surrénale chronique : quels signes et quelles anomalies ?
+
+@ r61-isur-x2-sig1
+= Insuffisance surrénale primaire : signes ? ⇒ Mélanodermie ; Hyperkaliémie ; Asthénie extrême
+~ Surrénales auto-détruites : que remarque-t-on ?
+~ Maladie d’Addison : quels signes la caractérisent ?
+
+@ r61-db-macro-bilan
+= Examens de dépistage macrovasculaire chez un diabétique de type 2 ? ⇒ ECG de repos annuel ; Index de pression systolique ; Bilan lipidique ; Rapport albuminurie/créatininurie
+~ DT2 : comment chercher une atteinte des grosses artères ?
+~ Quels examens dépistent l’athérome d’un diabétique ?
+
+@ r61-dt-l3-mac1
+= Diabète : bilan des complications macrovasculaires ? ⇒ ECG de repos annuel ; Index de pression d’orteil si artères incompressibles ; Ischémie silencieuse si très haut risque
+~ Diabétique : que contrôler côté cœur et artères ?
+~ Macroangiopathie : quel bilan chez un diabétique ?
+
+@ r61-eos-bilan
+= Bilan de première intention d’une éosinophilie ? ⇒ Examen parasitologique des selles répété ; Frottis sanguin ; Troponine si hyperéosinophilie
+~ Éosinophiles élevés : que demander en premier ?
+~ Hyperéosinophilie découverte : quels examens initiaux ?
+
+@ r61-fa-f3-iatr1
+= Fibrillation atriale : causes extracardiaques à rechercher ? ⇒ Hyperthyroïdie ; Alcool ; Syndrome d’apnées du sommeil
+~ FA découverte : quelles causes hors du cœur ?
+~ Quelles situations générales déclenchent une FA ?
+
+@ r61-ekg-a3-qt1
+= Médicaments allongeant le QT ? ⇒ Fluoroquinolones ; Macrolides ; Méthadone
+~ QT trop long : quels médicaments suspecter ?
+~ Quels traitements exposent aux torsades de pointes ?
+
+@ r61-ekg-p3-cat1
+= QT long découvert sur un ECG : conduite à tenir ? ⇒ Doser kaliémie et magnésémie ; Arrêter les médicaments allongeant le QT ; Enquête familiale si forme congénitale suspectée
+~ ECG avec QT allongé : que faire ?
+~ Découverte d’un QT long : quelles mesures ?
+
+@ hypothyro-marquage
+= Anomalies biologiques non spécifiques de l’hypothyroïdie ? ⇒ Hypercholestérolémie ; Hyponatrémie ; Élévation des CPK ; Anémie macrocytaire
+~ Thyroïde lente : quelles anomalies au bilan de routine ?
+~ Hypothyroïdie : que perturbe-t-elle dans la biologie courante ?
+
+@ r61-hypot-d3-bio1
+= Hypothyroïdie avérée : anomalies biologiques non spécifiques ? ⇒ Hypercholestérolémie ; Élévation des CPK ; Hyponatrémie
+~ TSH très haute : quelles autres anomalies sanguines attendre ?
+~ Hypothyroïdie patente : quel retentissement biologique ?
+
+@ r61-hypot-n3-bio1
+= Hypothyroïdie : quelles anomalies du bilan courant ? ⇒ Hypercholestérolémie ; Hyponatrémie ; Élévation des CPK ; Hyperprolactinémie
+~ Bilan standard d’un hypothyroïdien : que trouve-t-on ?
+~ Fatigue et bilan perturbé : quelles anomalies viennent de l’hypothyroïdie ?
+
+@ r61-dthx-angor-fonctionnel
+= Causes d’angor fonctionnel, sans sténose coronaire ? ⇒ Anémie ; Rétrécissement aortique ; Cardiomyopathie hypertrophique
+~ Angor à coronaires saines : quelles causes ?
+~ Quelles maladies privent le cœur d’oxygène sans sténose ?
+
+@ r61-dthx-n3-fct1
+= Angor d’effort sans sténose coronaire : causes fonctionnelles ? ⇒ Rétrécissement aortique serré ; Anémie sévère ; Cardiomyopathie hypertrophique ; Hyperthyroïdie
+~ Douleur d’effort, coronaires normales : quels mécanismes ?
+~ Angor fonctionnel : quelles étiologies vérifier ?
+
+@ r61-trpl-donneur-vivant
+= Conditions encadrant le don d’organe par un donneur vivant ? ⇒ Consentement devant le tribunal judiciaire ; Avis d’un comité d’experts ; Suivi médical à vie ; Don croisé possible
+~ Donner un rein de son vivant : à quelles conditions ?
+~ Donneur vivant : quelles règles à respecter ?
+
+@ r61-trpl-e3-viv1
+= Don d’organe d’un donneur vivant : garanties légales ? ⇒ Consentement devant le tribunal judiciaire ; Consentement révocable à tout moment ; Suivi médical à vie du donneur
+~ Donneur vivant : comment la loi le protège-t-elle ?
+~ Quelles garanties entourent le don entre vivants ?
+
+@ r61-hta-d3-sec1
+= HTA : éléments faisant rechercher une cause secondaire ? ⇒ HTA avant 30 ans ; Hypokaliémie ; HTA résistante à trois médicaments
+~ Hypertendu : quand chercher une cause ?
+~ Quels éléments font douter d’une HTA essentielle ?
+
+@ r61-eos-g3-dress1
+= DRESS : conduite à tenir ? ⇒ Arrêt du médicament suspect ; Recherche d’atteinte viscérale ; Déclaration de pharmacovigilance
+~ DRESS confirmé : que faire ?
+~ Suspicion de DRESS : quelles mesures prendre ?
+
+@ edn-235-recidive
+= Quelles sont les principales complications d’une péricardite aiguë ? ⇒ Récidive ; Tamponnade ; Péricardite chronique constrictive ; Myopéricardite
+~ Péricardite aiguë : que peut-il arriver ensuite ?
+~ Après une péricardite : quelles complications craindre ?
+
+@ r61-peric-e3-tamp1
+= Tamponnade : signes cliniques ? ⇒ Pouls paradoxal ; Turgescence jugulaire ; Hypotension artérielle
+~ Cœur comprimé : quels signes à l’examen ?
+~ Tamponnade : comment la reconnaître cliniquement ?
+
+@ edn-228-06-qc
+= Éléments du diagnostic d’angiodermite nécrotique ? ⇒ Femme âgée hypertendue ; Début brutal ; Douleur intense
+~ Ulcère nécrotique hyperalgique : quels éléments pour l’angiodermite ?
+~ Angiodermite nécrotique : sur quoi la reconnaît-on ?
+
+@ r61-isur-w2-sig1
+= Insuffisance surrénale primaire : signes cliniques et biologiques ? ⇒ Mélanodermie des plis palmaires ; Taches ardoisées des muqueuses ; Hyponatrémie avec natriurèse inadaptée ; Hyperkaliémie
+~ Quels éléments font reconnaître une maladie d’Addison ?
+~ Déficit surrénalien primaire : quel tableau clinique et biologique ?
+
+@ edn-243-coma
+= Complications de l’hypothyroïdie ? ⇒ Coma myxœdémateux ; Péricardite ; Insuffisance coronaire ; Fausse couche
+~ Hypothyroïdie non traitée : que risque-t-on ?
+~ Quelles complications a une hypothyroïdie profonde ?
+
+@ r61-mtmv-e3-ali1
+= Maladie rénale chronique : conseils alimentaires ? ⇒ Apports protidiques modérés ; Sel limité ; Surveillance du potassium
+~ MRC : que conseiller à table ?
+~ Rein malade : quelles règles alimentaires ?
+
+@ r61-athr-imagerie
+= Recherche d’autres localisations chez un patient athéromateux ? ⇒ Index de pression systolique ; ECG de repos ; Écho-Doppler des troncs supra-aortiques selon le contexte
+~ Athérome connu d’un territoire : où et comment en chercher ailleurs ?
+~ Patient athéromateux : quels examens pour les autres artères ?
+
+@ edn-245-carte
+= Comment prévenir l’insuffisance surrénale aiguë ? ⇒ Éducation thérapeutique ; Hydrocortisone parentérale lors d’une chirurgie ; Décroissance progressive d’une corticothérapie prolongée ; Carte d’insuffisant surrénalien
+~ Insuffisant surrénalien : comment éviter la crise ?
+~ Crise surrénalienne : quelles consignes de prévention ?
+
+@ r61-isur-e3-prev1
+= Insuffisance surrénale traitée : outils de prévention de la crise ? ⇒ Carte d’insuffisant surrénalien ; Hydrocortisone injectable au domicile ; Dose augmentée en cas de fièvre
+~ Addison traité : que doit-il toujours avoir ou savoir ?
+~ Patient sous hydrocortisone : quels moyens de sécurité ?
+
+@ r61-dnut-e3-adu1
+= Dénutrition de l’adulte : causes iatrogènes ? ⇒ Régime restrictif prolongé ; Chimiothérapie ; Polymédication
+~ Quels soins ou médicaments peuvent dénutrir un adulte ?
+~ Dénutrition iatrogène : par quels mécanismes ?
+
+@ r61-dnut-fdr-adulte
+= Quels facteurs favorisent la dénutrition chez l’adulte ? ⇒ Cancer évolutif ; Isolement social ; Mauvais état dentaire ; Dépression ; Régime sans sel strict
+~ Adulte : qu’est-ce qui expose à la dénutrition ?
+~ Pourquoi un adulte se dénutrit-il ?
+
+@ r61-dnut-fdr-enfant
+= Quels facteurs favorisent la dénutrition chez l’enfant ? ⇒ Mucoviscidose ; Maladie cœliaque ; Négligence parentale ; Anorexie mentale à l’adolescence
+~ Enfant : qu’est-ce qui expose à la dénutrition ?
+~ Pourquoi un enfant se dénutrit-il ?
+
+@ r61-adp-d3-bio1
+= Adénopathie de l’enfant sans cause évidente : examens de première intention ? ⇒ NFS avec frottis ; Échographie ganglionnaire ; Radiographie thoracique
+~ Ganglion d’un enfant, cause inconnue : que demander ?
+~ Adénopathie infantile inexpliquée : quel premier bilan ?
+
+@ edn-243-autoimmunite
+= Facteurs de risque justifiant un dosage de TSH ? ⇒ Traitement par amiodarone ; Traitement par lithium ; Irradiation cervicale ; Diabète de type 1
+~ Chez qui doser la TSH ?
+~ Quels antécédents font contrôler la thyroïde ?
+
+@ r61-peric-g3-trt1
+= Péricardite aiguë idiopathique : traitement de référence ? ⇒ Colchicine ; AINS ou aspirine ; Repos sportif
+~ Péricardite aiguë bénigne : quelle ordonnance de référence ?
+~ Quels médicaments traitent une péricardite idiopathique ?
+
+@ r61-peric-o3-cli1
+= Péricardite aiguë : signes cliniques évocateurs ? ⇒ Douleur soulagée en antéflexion ; Douleur majorée à l’inspiration ; Frottement péricardique ; Syndrome grippal récent
+~ Péricardite aiguë : comment la reconnaître ?
+~ Douleur thoracique : quels signes pointent le péricarde ?
+
+@ r61-peric-s2-cli1
+= Signes cliniques d’une péricardite aiguë ? ⇒ Douleur augmentée à l’inspiration ; Soulagement penché en avant ; Frottement péricardique ; Fièvre modérée
+~ Quels signes d’examen et d’interrogatoire évoquent une péricardite ?
+~ Péricarde enflammé : quel tableau clinique ?
+
+@ r61-bioth-b3-csc1
+= Traitements de fond synthétiques conventionnels ? ⇒ Sulfasalazine ; Hydroxychloroquine ; Méthotrexate
+~ Quels csDMARD connaître ?
+~ PR : quels traitements de fond classiques, non biologiques ?
+
+@ r61-bioth-g3-tnf1
+= Avant un anti-TNF : dépistages indispensables ? ⇒ Tuberculose latente ; Sérologie VHB ; Mise à jour des vaccinations
+~ Infliximab prévu : que dépister et mettre à jour ?
+~ Quels contrôles infectieux avant un anti-TNF ?
+
+@ r61-ekg-d3-tdp1
+= Torsades de pointes : traitement ? ⇒ Sulfate de magnésium IV ; Correction de l’hypokaliémie ; Isoprénaline
+~ Torsade de pointes : que donner ou faire ?
+~ Quel traitement stoppe et prévient les torsades ?
+
+@ r61-ekg-n3-hvd1
+= Hypertrophie ventriculaire droite : signes ECG ? ⇒ Déviation axiale droite ; Grande onde R en V1 ; Onde S profonde en V6 ; Onde P ample en DII
+~ Gros ventricule droit : que montre l’ECG ?
+~ HVD : quels critères électriques ?
+
+@ r61-ekg-n3-tdp1
+= Torsades de pointes : mesures thérapeutiques ? ⇒ Sulfate de magnésium IV ; Correction de l’hypokaliémie ; Arrêt des médicaments allongeant le QT ; Entraînement électrosystolique
+~ Torsades répétées sur QT long : quelles mesures ?
+~ Scope avec torsades : que mettre en œuvre ?
+
+@ r61-ivc-b3-mec1
+= Syndrome post-thrombotique : mécanismes ? ⇒ Obstruction résiduelle ; Destruction valvulaire
+~ Pourquoi la jambe reste-t-elle malade après une phlébite ?
+~ Syndrome post-thrombotique : comment se constitue-t-il ?
+
+@ r61-ivc-q3-sig1
+= Séquelles veineuses d’une TVP : manifestations cliniques attendues ? ⇒ Œdème de jambe ; Lourdeurs ; Varices secondaires ; Ulcère veineux
+~ Ancienne TVP : que voit-on des années après ?
+~ Après une phlébite profonde : quels signes veineux chroniques ?
+
+@ r61-isur-g3-urg1
+= Insuffisance surrénale aiguë : traitement immédiat ? ⇒ Hydrocortisone 100 mg IV ; Sérum salé isotonique ; Apport glucosé
+~ Crise surrénalienne : que faire sans attendre ?
+~ Insuffisance surrénale aiguë : quels traitements injecter ?

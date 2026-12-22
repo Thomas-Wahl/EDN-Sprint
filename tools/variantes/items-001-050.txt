@@ -18770,3 +18770,683 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Combien d’hôpitaux et cliniques en France ?
 ~ Nombre d’établissements de santé français : quel ordre de grandeur ?
 - ≈ 10 000 / ≈ 100 / ≈ 100 000
+
+@ lot-040-06
+= Quelles causes de douleur pelvienne aiguë sont des urgences chirurgicales ? ⇒ Grossesse extra-utérine rompue ; Torsion d’annexe ; Appendicite aiguë ; Abcès tubo-ovarien rompu
+~ Mal au bas-ventre chez une femme : quelles causes faut-il opérer vite ?
+~ Douleur pelvienne brutale : quels diagnostics mènent au bloc ?
+
+@ lot-009-05
+= Conditions d’un consentement valable aux soins ? ⇒ Libre ; Éclairé par une information préalable ; Révocable à tout moment
+~ Quelles qualités doit avoir le consentement d’un patient ?
+~ Accord du patient aux soins : à quelles conditions vaut-il ?
+
+@ lot-009-17
+= Droits du patient en fin de vie selon la loi Claeys-Leonetti ? ⇒ Refuser l’obstination déraisonnable ; Être soulagé même au risque d’abréger la vie ; Sédation profonde et continue dans certains cas ; Rédiger des directives anticipées
+~ Loi Claeys-Leonetti : que peut demander un patient en fin de vie ?
+~ Quels droits la loi de 2016 donne-t-elle en fin de vie ?
+
+@ lot-030-02
+= Signes de détresse respiratoire du nouveau-né ? ⇒ Polypnée supérieure à 60 par minute ; Geignement expiratoire ; Battement des ailes du nez ; Balancement thoraco-abdominal
+~ Nouveau-né qui respire mal : quels signes regarder ?
+~ Comment repérer une détresse respiratoire à la naissance ?
+
+@ r61-cg-map-fdr
+= Facteurs de risque d’accouchement prématuré ? ⇒ Antécédent d’accouchement prématuré ; Grossesse gémellaire ; Infection urinaire ; Conisation
+~ Quelles femmes risquent d’accoucher trop tôt ?
+~ Prématurité : quels antécédents et situations y exposent ?
+
+@ r61-gn-consult
+= Éléments de chaque consultation prénatale mensuelle ? ⇒ Pression artérielle ; Hauteur utérine ; Bandelette urinaire
+~ Suivi mensuel de grossesse : que mesure-t-on à chaque fois ?
+~ Femme enceinte en consultation : quels contrôles systématiques ?
+
+@ lot-003-15
+= Quels éléments composent la procédure collégiale de limitation des traitements ? ⇒ Concertation avec l’équipe de soins ; Avis d’un médecin consultant sans lien hiérarchique ; Recherche des directives anticipées ; Inscription motivée dans le dossier
+~ Limiter les traitements : quelles étapes pour une décision collégiale ?
+~ Arrêt de traitement d’un patient inconscient : que comporte la procédure ?
+
+@ r61-cg-aspirine
+= Prévention de la prééclampsie lors d’une grossesse ultérieure ? ⇒ Aspirine faible dose ; Début avant 16 SA ; Prise le soir
+~ Antécédent de prééclampsie sévère : que prescrire, quand et comment ?
+~ Nouvelle grossesse après une prééclampsie : quelle prévention ?
+
+@ r61-qs-iu-prev
+= Mesures de prévention des infections urinaires sur sonde ? ⇒ Système clos ; Réévaluation quotidienne de l’indication ; Pose aseptique
+~ Sonde urinaire : comment éviter l’infection ?
+~ Quelles règles de pose et de suivi protègent un patient sondé ?
+
+@ lot-037-05
+= Conditions légales de l’IVG en France ? ⇒ Possible jusqu’à 16 SA ; Entretien psychosocial obligatoire pour une mineure ; Prise en charge à 100 % ; Mineure accompagnée d’un majeur de son choix
+~ Que prévoit la loi française sur l’IVG ?
+~ IVG : quelles règles s’appliquent aujourd’hui ?
+
+@ r61-rech-nsn
+= Paramètres du calcul du nombre de sujets nécessaire ? ⇒ Risque alpha ; Puissance souhaitée ; Différence attendue
+~ De quoi a-t-on besoin pour calculer la taille d’un essai ?
+~ Nombre de patients à inclure : quels éléments le déterminent ?
+
+@ r61-cg-map-bilan
+= Bilan d’une menace d’accouchement prématuré ? ⇒ Échographie du col ; ECBU ; Prélèvement vaginal ; Rythme cardiaque fœtal
+~ Contractions avant terme : quels examens demander ?
+~ Menace d’accouchement prématuré : que comporte le bilan initial ?
+
+@ lot-003-03
+= Quelles caractéristiques ont les recommandations de bonne pratique ? ⇒ Élaborées selon une méthode explicite ; Gradées selon le niveau de preuve ; À adapter au patient ; À actualiser régulièrement
+~ Recommandations de la HAS : comment les décrire ?
+~ Que faut-il savoir sur la valeur des recommandations professionnelles ?
+
+@ r61-rais-e3-ebm1
+= Médecine fondée sur les preuves : composantes ? ⇒ Données de la recherche ; Expertise du clinicien ; Préférences du patient
+~ Quels éléments l’EBM associe-t-elle ?
+~ Décision médicale fondée sur les preuves : quels ingrédients ?
+
+@ r61-rfoet-listeria-prev
+= Quels aliments éviter pendant la grossesse pour prévenir la listériose ? ⇒ Fromages au lait cru ; Rillettes et pâtés ; Saumon fumé ; Coquillages crus
+~ Femme enceinte et listériose : que ne doit-elle pas manger ?
+~ Prévenir la listériose pendant la grossesse : quels aliments écarter ?
+
+@ edn-037-02-v58
+= Causes de grossesses non désirées ? ⇒ Oubli de pilule ; Accident de préservatif ; Méconnaissance de la contraception d’urgence ; Violences sexuelles
+~ Pourquoi survient une grossesse non désirée ?
+~ Grossesse non prévue : quelles causes retrouve-t-on ?
+
+@ r61-cyme-bilan-sua
+= Quels examens réaliser devant des ménométrorragies ? ⇒ Dosage des β-hCG ; NFS et ferritine ; Échographie pelvienne endovaginale ; Frottis ou test HPV à jour
+~ Saignements utérins abondants et irréguliers : que demander ?
+~ Ménométrorragies : quel bilan faire ?
+
+@ edn-005-02-v58
+= Responsabilité pénale du médecin : vrais énoncés ? ⇒ Elle sanctionne une infraction du Code pénal ; Elle est personnelle ; Elle n’est pas assurable ; La prescription des délits est de 6 ans
+~ Médecin devant le juge pénal : quelles affirmations sont justes ?
+~ Que sait-on de la responsabilité pénale médicale ?
+
+@ r61-rfoet-saf
+= Quels signes composent le syndrome d’alcoolisation fœtale ? ⇒ Fentes palpébrales courtes ; Philtrum lisse ; Retard de croissance ; Microcéphalie ; Troubles de l’attention
+~ Alcool pendant la grossesse : quels signes chez l’enfant ?
+~ SAF : quelles anomalies le définissent ?
+
+@ r61-ssan-departement
+= Missions sanitaires et sociales des conseils départementaux ? ⇒ Protection maternelle et infantile ; Aide sociale à l’enfance ; Allocation personnalisée d’autonomie ; Centres de santé sexuelle
+~ Santé et social : de quoi s’occupe le département ?
+~ Quelles compétences sanitaires et sociales ont les départements ?
+
+@ lot-019-09
+= Missions de l’assurance maladie du régime général ? ⇒ Rembourser les soins ; Verser les indemnités journalières ; Financer des actions de prévention
+~ Régime général : que fait l’assurance maladie ?
+~ Quel est le rôle de la branche maladie de la Sécurité sociale ?
+
+@ lot-009-23
+= Principes du don d’organes en France ? ⇒ Consentement présumé ; Gratuité ; Anonymat ; Registre national des refus
+~ Quelles règles encadrent le don d’organes ?
+~ Don d’organes : quels grands principes en droit français ?
+
+@ r61-gn-f3-rgo1
+= Pyrosis de la femme enceinte : mesures ? ⇒ Repas fractionnés ; Surélévation de la tête du lit ; Alginates
+~ Brûlures d’estomac pendant la grossesse : que proposer ?
+~ RGO de la femme enceinte : quels moyens ?
+
+@ lot-041-04
+= Symptômes évocateurs d’endométriose ? ⇒ Dysménorrhée intense ; Dyspareunie profonde ; Dyschésie cataméniale ; Infertilité
+~ Quelles douleurs et gênes font penser à l’endométriose ?
+~ Endométriose : quels symptômes chercher à l’interrogatoire ?
+
+@ r61-rech-hill
+= Critères de causalité de Bradford Hill ? ⇒ Antériorité de l’exposition ; Relation dose-effet ; Force de l’association
+~ Association ou cause ? Quels critères de Hill ?
+~ Bradford Hill : quels arguments plaident pour un lien causal ?
+
+@ lot-038-07
+= Bilan de première intention d’un couple infertile ? ⇒ Spermogramme ; FSH, LH et œstradiol en début de cycle ; Échographie pelvienne endovaginale ; Hystérosalpingographie
+~ Couple sans grossesse depuis un an : quels examens ?
+~ Infertilité : quel bilan initial chez l’homme et la femme ?
+
+@ r61-suiv-c3-acc1
+= Prévention de la mort inattendue du nourrisson : mesures ? ⇒ Couchage sur le dos ; Sans oreiller ni couette ; Pièce à 18-20 °C
+~ Coucher un bébé en sécurité : quels conseils ?
+~ Mort inattendue du nourrisson : que dire aux parents ?
+
+@ r61-suiv-r2-acc1
+= Prévention des accidents chez le jeune enfant ? ⇒ Médicaments hors de portée ; Siège auto adapté ; Barrières d’escalier ; Couchage sur le dos
+~ Maison et tout-petit : quels conseils de sécurité ?
+~ Comment éviter les accidents domestiques d’un jeune enfant ?
+
+@ r61-tlms-e3-int1
+= Télésanté : intérêts pour les pratiques ? ⇒ Accès aux soins en zone sous-dotée ; Moins de déplacements ; Accès à l’expertise
+~ Qu’apporte la télésanté aux soignants ?
+~ Télémédecine et télésoin : quels avantages ?
+
+@ lot-044-08
+= Arguments pour un kyste fonctionnel de l’ovaire ? ⇒ Kyste uniloculaire anéchogène ; Paroi fine sans végétation ; Disparition au contrôle à 3 mois ; Femme non ménopausée
+~ Kyste de l’ovaire : qu’est-ce qui le rend fonctionnel ?
+~ Quels éléments rassurent devant un kyste ovarien ?
+
+@ lot-042-10
+= Causes d’hyperprolactinémie à rechercher ? ⇒ Grossesse ; Métoclopramide ; Hypothyroïdie ; Adénome à prolactine
+~ Pourquoi la prolactine serait-elle élevée ?
+~ Hyperprolactinémie : quelles origines envisager ?
+
+@ r61-cg-map-def
+= Définition de la menace d’accouchement prématuré ? ⇒ Contractions utérines régulières ; Modification du col ; Terme avant 37 SA
+~ MAP : quels éléments la définissent ?
+~ Quand parle-t-on de menace d’accouchement prématuré ?
+
+@ edn-031-04-v58
+= Contractions utérines du travail : vrais énoncés ? ⇒ Elles dilatent le col ; Elles font progresser le fœtus ; Surveillance par tocographie externe ; Plus de 5 par 10 minutes : hypercinésie
+~ Travail obstétrical : que sait-on des contractions ?
+~ Contractions de l’accouchement : quelles affirmations sont justes ?
+
+@ r61-cg-htag-cx
+= Complications maternelles et fœtales de la prééclampsie ? ⇒ Éclampsie ; HELLP syndrome ; Hématome rétroplacentaire ; Retard de croissance intra-utérin
+~ Prééclampsie : que risquent la mère et l’enfant ?
+~ Quelles complications suivent une prééclampsie ?
+
+@ r61-cg-severite
+= Critères de sévérité d’une prééclampsie ? ⇒ PAS à 165 mmHg ; Barre épigastrique ; Phosphènes persistants ; Plaquettes à 80 000/mm³
+~ Quand une prééclampsie est-elle sévère ?
+~ Prééclampsie : quels signes de sévérité ?
+
+@ edn-044-16-v54
+= Signes cliniques d’un prolapsus génital ? ⇒ Sensation de boule vaginale ; Aggravation en position debout ; Dysurie ; Dyschésie
+~ Descente d’organes : quels symptômes et signes ?
+~ Prolapsus génital : de quoi se plaint la patiente et que voit-on ?
+
+@ lot-044-04
+= Signes cliniques évocateurs d’un fibrome utérin ? ⇒ Ménorragies ; Pesanteur pelvienne ; Masse solidaire de l’utérus ; Pollakiurie par compression
+~ Fibrome : comment se manifeste-t-il ?
+~ Myome utérin : quels symptômes et quel examen clinique ?
+
+@ r61-cg-htag-seuil
+= Seuils définissant l’HTA au cours de la grossesse ? ⇒ PAS ≥ 140 mmHg ; PAD ≥ 90 mmHg
+~ Femme enceinte : à partir de quels chiffres est-elle hypertendue ?
+~ HTA gravidique : quels seuils de pression ?
+
+@ lot-028-06
+= Signes de cystite aiguë gravidique ? ⇒ Brûlures mictionnelles ; Pollakiurie ; Absence de fièvre ; Impériosités mictionnelles
+~ Femme enceinte avec cystite : quels symptômes ?
+~ Cystite de la grossesse : que retrouve-t-on ?
+
+@ lot-028-09
+= Signes de pyélonéphrite aiguë gravidique ? ⇒ Fièvre avec frissons ; Douleur lombaire droite ; Contractions utérines possibles ; Risque d’accouchement prématuré
+~ Pyélonéphrite chez une femme enceinte : quels signes ?
+~ Grossesse et infection du rein : quel tableau ?
+
+@ r61-cyme-menorragies
+= Quelles causes rechercher devant des ménorragies ? ⇒ Fibrome sous-muqueux ; Adénomyose ; DIU au cuivre ; Maladie de Willebrand
+~ Règles trop abondantes : quelles causes ?
+~ Ménorragies : quelles étiologies envisager ?
+
+@ lot-044-10
+= Torsion d’annexe : vrais énoncés ? ⇒ Douleur brutale latéralisée ; Nausées et vomissements ; Cœlioscopie en urgence ; Détorsion conservatrice
+~ Ovaire tordu : que peut-on affirmer ?
+~ Que sait-on de la torsion d’annexe ?
+
+@ r61-rfoet-med-cat
+= Exposition à un médicament en début de grossesse : que faire ? ⇒ Dater l’exposition par rapport à la conception ; Consulter le CRAT ; Ne pas interrompre brutalement un traitement nécessaire ; Adapter la surveillance échographique
+~ Médicament pris sans savoir la grossesse : quelle conduite ?
+~ Femme enceinte inquiète d’un traitement déjà pris : que faire ?
+
+@ r61-rfoet-toxo-prev
+= Quels conseils donner à une femme enceinte non immunisée contre la toxoplasmose ? ⇒ Bien cuire la viande ; Laver fruits et légumes ; Gants pour jardiner ; Éviter de changer la litière du chat
+~ Éviter la toxoplasmose enceinte : quels gestes ?
+~ Grossesse sans immunité contre la toxoplasmose : quelles précautions ?
+
+@ r61-rfoet-vhb-prev
+= Mère AgHBs positive : quelles mesures pour l’enfant ? ⇒ Immunoglobulines anti-HBs dans les 12 heures ; Vaccin anti-VHB dans les 12 heures ; Sérologie de l’enfant après 9 mois ; Ténofovir maternel si charge virale élevée
+~ Bébé d’une mère porteuse du VHB : que faire à la naissance ?
+~ Prévenir l’hépatite B du nouveau-né : quelles mesures ?
+
+@ lot-003-07
+= Quels principes guident la prescription d’un examen complémentaire ? ⇒ Son résultat doit pouvoir modifier la décision ; Il s’interprète selon la probabilité pré-test ; Ses risques et son coût comptent ; Il expose à des découvertes fortuites
+~ Prescrire un examen à bon escient : quels principes ?
+~ Examen complémentaire : quelles affirmations guident sa prescription ?
+
+@ r61-spp-surveillance
+= Quels éléments surveiller quotidiennement en suites de couches ? ⇒ Température et pouls ; Hauteur et consistance de l’utérus ; Aspect des lochies ; Mollets ; Humeur
+~ Après l’accouchement : que vérifier chaque jour ?
+~ Suites de couches : quels points contrôler au quotidien ?
+
+@ lot-031-08
+= Éléments de surveillance d’un accouchement normal ? ⇒ Rythme cardiaque fœtal ; Aspect du liquide amniotique ; Dilatation du col au toucher vaginal ; Température maternelle
+~ Femme en travail : que surveille-t-on ?
+~ Travail normal : quels paramètres suivre chez la mère et l’enfant ?
+
+@ r61-rfoet-addicto-reperage
+= Quels facteurs de risque associés rechercher lors du repérage des addictions pendant la grossesse ? ⇒ Précarité ; Violences conjugales ; Troubles psychiatriques ; Grossesse découverte tardivement
+~ Femme enceinte avec addiction : quelles fragilités chercher ?
+~ Addictions et grossesse : quels facteurs associés explorer ?
+
+@ r61-rfoet-e3-add1
+= Grossesse : outils de repérage des consommations ? ⇒ Entretien prénatal précoce ; Questionnaire T-ACE ; Mesure du CO expiré
+~ Tabac, alcool, drogues pendant la grossesse : avec quels outils dépister ?
+~ Repérer une consommation chez une femme enceinte : par quels moyens ?
+
+@ r61-rfoet-tabac-csq
+= Quelles complications le tabagisme favorise-t-il pendant la grossesse ? ⇒ Retard de croissance intra-utérin ; Hématome rétroplacentaire ; Accouchement prématuré ; Grossesse extra-utérine ; Mort inattendue du nourrisson
+~ Fumer enceinte : quels risques ?
+~ Tabac et grossesse : quelles complications ?
+
+@ lot-040-04
+= Quels éléments recueillir en priorité devant une douleur pelvienne aiguë ? ⇒ Date des dernières règles ; Test de grossesse ; Pression artérielle et pouls ; Toucher vaginal
+~ Douleur pelvienne brutale : que demander et faire d’abord ?
+~ Femme qui a mal au bas-ventre : quelles informations prioritaires ?
+
+@ r61-suiv-c3-carie1
+= Carie dentaire : facteurs favorisants ? ⇒ Grignotage sucré ; Biberon sucré au coucher ; Brossage insuffisant
+~ Pourquoi un enfant fait-il des caries ?
+~ Caries : quelles habitudes les favorisent ?
+
+@ r61-pub-precoce-clinique
+= Quels éléments recueillir devant une suspicion de puberté précoce ? ⇒ Stades de Tanner ; Accélération de la vitesse de croissance ; Céphalées et troubles visuels ; Taches café au lait
+~ Puberté trop précoce : que relever à l’examen ?
+~ Fille de 6 ans avec des seins : quelles données cliniques réunir ?
+
+@ r61-cyme-metrorragies
+= Quelles causes évoquer devant des métrorragies chez une femme en âge de procréer ? ⇒ Grossesse extra-utérine ; Cancer du col utérin ; Polype endométrial ; Contraception progestative ; Cervicite à Chlamydia
+~ Saignement entre les règles : quelles causes ?
+~ Métrorragies d’une femme jeune : à quoi penser ?
+
+@ lot-031-15
+= Surveillance d’une accouchée dans les deux heures suivant la naissance ? ⇒ Quantifier les saignements ; Palper le globe utérin ; Injection anti-D si mère rhésus négatif et enfant positif ; Pouls et pression artérielle
+~ Deux heures après l’accouchement : que contrôler ?
+~ Salle de naissance : quelle surveillance du post-partum immédiat ?
+
+@ lot-001-13
+= Attitudes empathiques en consultation ? ⇒ Nommer l’émotion perçue ; Reformuler ; Respecter les silences ; Légitimer l’émotion
+~ Comment montrer de l’empathie à un patient ?
+~ Quels comportements traduisent l’empathie du soignant ?
+
+@ r61-suiv-c3-pmi1
+= Certificats de santé obligatoires de l’enfant : finalités ? ⇒ Repérage des enfants à risque ; Suivi épidémiologique
+~ À quoi servent les certificats de santé de l’enfant ?
+~ Certificats envoyés à la PMI : dans quels buts ?
+
+@ r61-suiv-oblig
+= Examens donnant lieu à un certificat de santé obligatoire ? ⇒ 8e jour ; 9e mois ; 24e mois
+~ Quels examens d’enfant s’accompagnent d’un certificat ?
+~ Certificat de santé : à quels âges le remplir ?
+
+@ lot-044-01
+= Deux causes les plus fréquentes de tuméfaction pelvienne ? ⇒ Fibrome utérin ; Kyste de l’ovaire
+~ Grosseur du petit bassin : quelles deux causes d’abord ?
+~ Masse pelvienne de la femme : quel duo étiologique domine ?
+
+@ lot-038-04
+= Éléments à recueillir chez la femme à la première consultation ? ⇒ Régularité des cycles ; Antécédent de salpingite ; Dysménorrhée ; Indice de masse corporelle
+~ Infertilité, première visite : que demander à la femme ?
+~ Couple infertile : quelles données recueillir côté femme ?
+
+@ r61-ifer-d3-int1
+= Infertilité : éléments de l’interrogatoire et examen féminins ? ⇒ Antécédents de fausses couches ; Statut vaccinal rubéole ; Frottis à jour
+~ Bilan de fertilité féminin : quels points d’interrogatoire et d’examen ?
+~ Femme consultant pour infertilité : que chercher cliniquement ?
+
+@ r61-ifer-u2-int1
+= Infertilité du couple : éléments d’interrogatoire de la femme ? ⇒ Âge ; Durée d’infertilité ; Antécédents de salpingite ou chirurgie pelvienne ; Fréquence des rapports
+~ Désir de grossesse non abouti : quelles questions à la femme ?
+~ Antécédents et habitudes d’une femme infertile : lesquels préciser ?
+
+@ r61-mrar-d3-fr1
+= Maladies rares en France : caractéristiques ? ⇒ 3 millions de personnes ; Errance diagnostique fréquente ; Environ 80 % génétiques
+~ Que sait-on des maladies rares en France ?
+~ Maladies rares : quels chiffres et quels traits communs ?
+
+@ r61-suiv-ado
+= Particularités de la consultation de l’adolescent ? ⇒ Temps seul avec l’adolescent ; Confidentialité ; Repérage des idées suicidaires ; Stade pubertaire
+~ Ado en consultation : qu’est-ce qui change ?
+~ Recevoir un adolescent : quelles règles suivre ?
+
+@ r61-suiv-y2-ado1
+= Examen de suivi de l’adolescent : éléments ? ⇒ Grille HEADSS ; Temps seul avec l’adolescent ; Pression artérielle
+~ Bilan de santé d’un adolescent : que contrôler ?
+~ Visite de suivi à 15 ans : quels points aborder ?
+
+@ lot-003-05
+= Quels outils peuvent soutenir le raisonnement clinique ? ⇒ Score de Wells ; Check-list de sécurité ; Algorithme décisionnel ; Second avis d’un confrère
+~ Raisonner devant un patient : sur quels outils s’appuyer ?
+~ Quelles aides structurent la démarche diagnostique ?
+
+@ r61-ctr-f3-ipp1
+= Contraception sous inducteur enzymatique : méthodes efficaces ? ⇒ DIU au cuivre ; DIU au lévonorgestrel ; Médroxyprogestérone injectable
+~ Carbamazépine et désir de contraception : quels choix fiables ?
+~ Quelles contraceptions résistent aux inducteurs enzymatiques ?
+
+@ r61-ctr-interac
+= Médicaments diminuant l’efficacité des contraceptifs hormonaux ? ⇒ Rifampicine ; Carbamazépine ; Millepertuis ; Phénytoïne
+~ Pilule rendue inefficace : par quels médicaments ?
+~ Quels traitements réduisent l’effet d’un contraceptif hormonal ?
+
+@ r61-ctr-z2-ind2
+= Inducteur enzymatique au long cours : contraceptions restant efficaces ? ⇒ DIU au cuivre ; DIU au lévonorgestrel ; Médroxyprogestérone injectable
+~ Patiente sous inducteur depuis des années : que lui proposer ?
+~ Rifampicine prolongée : quelles méthodes contraceptives gardent leur effet ?
+
+@ r61-ivg-h3-etap1
+= IVG : éléments de la prise en charge initiale ? ⇒ Datation de la grossesse ; Groupe sanguin rhésus ; Dépistage de Chlamydia
+~ Demande d’IVG : que fait-on à la première consultation ?
+~ Femme demandant une IVG : quelles étapes au début ?
+
+@ r61-geno-c3-def1
+= Médecine génomique : applications ? ⇒ Pharmacogénétique ; Thérapies ciblées en oncologie ; Diagnostic des maladies rares
+~ À quoi sert la génomique en médecine ?
+~ Séquençage à très haut débit : pour quels usages ?
+
+@ r61-geno-u2-def1
+= Applications de la médecine génomique ? ⇒ Diagnostic des maladies rares ; Analyse de l’ADN tumoral ; Choix de thérapies ciblées ; Prédiction de la réponse aux médicaments
+~ Dans quels domaines utilise-t-on la médecine génomique ?
+~ Génome du patient : quelles utilisations concrètes ?
+
+@ lot-038-09
+= Principales causes d’infertilité féminine ? ⇒ Syndrome des ovaires polykystiques ; Séquelles d’infection à Chlamydia ; Endométriose ; Synéchies utérines
+~ Pourquoi une femme n’arrive-t-elle pas à être enceinte ?
+~ Infertilité féminine : quelles grandes étiologies ?
+
+@ r61-ifer-d3-iop1
+= Infertilité féminine : causes ovulatoires ? ⇒ SOPK ; Insuffisance ovarienne prématurée ; Hyperprolactinémie
+~ Absence d’ovulation : quelles maladies en cause ?
+~ Infertilité par trouble de l’ovulation : quelles causes ?
+
+@ r61-ifer-j3-cau1
+= Infertilité féminine : causes principales ? ⇒ SOPK ; Séquelles d’infection à Chlamydia ; Aménorrhée hypothalamique du sport intensif
+~ Bilan d’infertilité féminine : quelles anomalies trouve-t-on ?
+~ Femme infertile : quelles causes chercher en priorité ?
+
+@ r61-cyme-b3-cau1
+= Règles abondantes : causes organiques ? ⇒ Adénomyose ; Polype endométrial ; DIU au cuivre
+~ Ménorragies : quelles lésions ou maladies en cause ?
+~ Saignements menstruels abondants : quelles causes organiques ?
+
+@ r61-cyme-l3-men1
+= Ménorragies : causes à rechercher ? ⇒ Fibrome sous-muqueux ; Maladie de Willebrand ; DIU au cuivre
+~ Femme aux règles hémorragiques : que rechercher ?
+~ Règles trop longues et abondantes : quelles étiologies vérifier ?
+
+@ r61-tpel-d3-tors1
+= Torsion d’annexe : conduite à tenir ? ⇒ Dosage de l’hCG ; Cœlioscopie en urgence ; Détorsion conservatrice
+~ Annexe tordue : que faut-il faire ?
+~ Torsion d’annexe : quelle prise en charge ?
+
+@ r61-tpel-n3-tor1
+= Torsion d’annexe : éléments évocateurs ? ⇒ Douleur brutale latéralisée ; Vomissements ; Kyste ovarien connu
+~ Douleur d’un côté du pelvis : quels indices de torsion ?
+~ Quels signes cliniques et échographiques évoquent une annexe tordue ?
+
+@ r61-suiv-k3-lch1
+= Luxation congénitale de hanche : complications ? ⇒ Ostéonécrose de la tête fémorale ; Inégalité de longueur ; Coxarthrose précoce
+~ Hanche luxée de naissance non traitée : quelles suites ?
+~ Luxation congénitale : que risque la hanche ?
+
+@ lot-042-05
+= Deux principales causes utérines d’aménorrhée secondaire ? ⇒ Synéchies utérines ; Sténose cervicale
+~ Règles disparues par cause utérine : quelles deux origines ?
+~ Utérus responsable d’une aménorrhée secondaire : quelles deux causes ?
+
+@ r61-amen-i3-gona1
+= FSH et LH basses avec œstradiol bas : causes possibles ? ⇒ Syndrome de Sheehan ; Histiocytose ; Hyperprolactinémie
+~ Aménorrhée avec gonadotrophines basses : quelles causes ?
+~ Hypogonadisme hypogonadotrope féminin : d’où vient-il ?
+
+@ r61-amen-n3-ut1
+= Aménorrhée secondaire d’origine utérine : causes principales ? ⇒ Synéchies après curetage ; Sténose du col après conisation
+~ Aménorrhée secondaire à hormones normales : quelles causes utérines ?
+~ Quelles lésions de l’utérus suppriment les règles ?
+
+@ r61-qs-bmr-trans
+= Modes de transmission des BMR à l’hôpital ? ⇒ Mains des soignants ; Matériel partagé ; Environnement
+~ Bactérie multirésistante à l’hôpital : comment circule-t-elle ?
+~ BMR : par quelles voies passe-t-on d’un patient à l’autre ?
+
+@ r61-qs-has-missions
+= Missions de la HAS en qualité et sécurité des soins ? ⇒ Certifier les établissements ; Élaborer des recommandations ; Accréditer les médecins
+~ Qualité des soins : que fait la HAS ?
+~ Quel est le rôle de la HAS pour la sécurité des patients ?
+
+@ r61-rais-d3-casc1
+= Examen complémentaire non indispensable : inconvénients ? ⇒ Cascade d’examens ; Faux positifs ; Geste invasif secondaire
+~ Prescrire un examen inutile : quelles conséquences ?
+~ Examen de trop : quels effets néfastes ?
+
+@ r61-cg-fc-def
+= Critères échographiques de grossesse arrêtée ? ⇒ Embryon de 8 mm sans activité cardiaque ; Sac de 28 mm sans embryon
+~ Quelles images affirment l’arrêt d’une grossesse ?
+~ Échographie précoce : quand conclure à un arrêt de grossesse ?
+
+@ r61-cg-h3-fc1
+= Fausse couche précoce : principes de prise en charge ? ⇒ Options choisies avec la patiente ; Soutien psychologique ; Bilan si fausses couches répétées
+~ Fausse couche du premier trimestre : quelles règles de traitement ?
+~ Grossesse arrêtée : comment la prendre en charge ?
+
+@ r61-qs-pavm-prev
+= Mesures de prévention des pneumopathies sous ventilation ? ⇒ Tête surélevée à 30-45° ; Ventilation non invasive si possible ; Sédation minimale
+~ Patient intubé : comment éviter une pneumonie ?
+~ Ventilation mécanique : quelles mesures réduisent les pneumopathies ?
+
+@ r61-qs-y2-pav1
+= Prévention des pneumopathies acquises sous ventilation mécanique ? ⇒ Tête du lit à 30-45° ; Pression du ballonnet contrôlée ; Pause de sédation quotidienne
+~ PAVM : quels moyens de prévention ?
+~ Réanimation : que faire pour protéger les poumons d’un ventilé ?
+
+@ r61-rfoet-x2-tab1
+= Conséquences du tabagisme pendant la grossesse ? ⇒ Retard de croissance intra-utérin ; Placenta praevia ; Rupture prématurée des membranes
+~ Tabac chez la femme enceinte : que craindre ?
+~ Quels effets a le tabac sur la grossesse et l’enfant ?
+
+@ r61-ctr-cs
+= Éléments indispensables avant de prescrire une contraception hormonale ? ⇒ Antécédents familiaux de thrombose ; Tabagisme ; Pression artérielle ; Type de migraine
+~ Première contraception hormonale : que vérifier avant ?
+~ Avant une pilule : quels temps de consultation obligatoires ?
+
+@ r61-ctr-m3-exa1
+= Avant une contraception œstroprogestative : éléments à rechercher ? ⇒ Antécédent familial thromboembolique ; Tension artérielle ; Migraine avec aura
+~ Pilule combinée demandée : quels antécédents et mesures ?
+~ Œstroprogestatif : que chercher pour écarter une contre-indication ?
+
+@ r61-algp-f3-gro1
+= Douleur pelvienne aiguë, hCG positives : signes de GEU rompue ? ⇒ Scapulalgie ; Tachycardie ; Cri du Douglas
+~ GEU : quels signes annoncent la rupture ?
+~ Test de grossesse positif et ventre douloureux : quelles alertes ?
+
+@ r61-algp-l3-ex1
+= Douleur pelvienne aiguë : éléments d’orientation exacts ? ⇒ Masse latéro-utérine douloureuse : torsion ; Douleur à la mobilisation utérine : infection ; hCG positifs : grossesse extra-utérine
+~ Bas-ventre douloureux chez une femme : quelles associations sont justes ?
+~ Douleur pelvienne brutale : quels indices mènent au bon diagnostic ?
+
+@ lot-005-11
+= Conditions d’indemnisation d’un aléa thérapeutique par l’ONIAM ? ⇒ Absence de faute ; Conséquences anormales au regard de l’évolution prévisible ; Seuil de gravité atteint ; Saisine possible de la CCI
+~ Accident médical sans faute : quand l’ONIAM paie-t-il ?
+~ Aléa thérapeutique : quelles conditions pour être indemnisé ?
+
+@ r61-tlms-d3-actes1
+= Télémédecine (CSP) : actes réglementaires ? ⇒ Télésurveillance ; Téléassistance ; Régulation médicale
+~ Quels actes de télémédecine le Code de la santé reconnaît-il ?
+~ Télémédecine : quels actes sont définis par la loi ?
+
+@ r61-secp-a-rmm1
+= Revue de morbi-mortalité : caractéristiques ? ⇒ Analyse collective et rétrospective ; Non culpabilisante ; Actions d’amélioration suivies
+~ RMM : qu’est-ce qui la caractérise ?
+~ Réunion sur les décès et complications : quels principes ?
+
+@ r61-rfoet-e3-vhb1
+= Mère AgHBs positive : prévention chez le nouveau-né ? ⇒ Immunoglobulines anti-HBs à la naissance ; Vaccination dans les 12 h ; Allaitement autorisé
+~ Bébé né d’une mère AgHBs positive : quelles mesures ?
+~ Accouchement d’une mère porteuse du VHB : que recevra l’enfant ?
+
+@ r61-pub-j3-pp1
+= Puberté précoce : éléments à rechercher ? ⇒ Antécédent d’irradiation cérébrale ; Exposition à des estrogènes exogènes ; Champ visuel
+~ Puberté avant l’âge : que chercher ?
+~ Développement précoce : quels points de l’examen et du bilan ?
+
+@ r61-cyme-r3-palm1
+= Saignements utérins anormaux : causes structurelles du groupe PALM ? ⇒ Polype ; Adénomyose ; Léiomyome ; Malignité
+~ PALM : à quoi correspondent les quatre lettres ?
+~ Saignement utérin : quelles lésions anatomiques en cause ?
+
+@ r61-cyme-c3-spm1
+= Syndrome prémenstruel : symptômes ? ⇒ Mastodynies ; Prise de poids ; Irritabilité
+~ Avant les règles : quels symptômes ?
+~ SPM : de quoi se plaignent les patientes ?
+
+@ r61-iug-pna-bio
+= Examens biologiques d’une pyélonéphrite gravidique ? ⇒ ECBU avant antibiothérapie ; Hémocultures ; CRP ; Créatininémie
+~ Femme enceinte avec pyélonéphrite : quelles analyses ?
+~ PNA de la grossesse : quel bilan biologique ?
+
+@ edn-042-06-v58
+= Causes d’insuffisance ovarienne prématurée ? ⇒ Syndrome de Turner ; Prémutation FMR1 ; Chimiothérapie par alkylant ; Origine auto-immune
+~ IOP : d’où vient-elle ?
+~ Ménopause avant 40 ans : quelles causes ?
+
+@ r61-amen-b3-iop1
+= Insuffisance ovarienne prématurée : étiologies génétiques et acquises ? ⇒ Prémutation FMR1 ; Syndrome de Turner ; Chimiothérapie
+~ Ovaires épuisés trop tôt : quelles origines ?
+~ IOP : quelles étiologies génétiques, auto-immunes ou iatrogènes ?
+
+@ r61-amen-o3-iop1
+= Insuffisance ovarienne prématurée : causes ? ⇒ Prémutation FMR1 ; Syndrome de Turner ; Chimiothérapie ; Auto-immunité surrénalienne
+~ FSH élevée avant 40 ans : quelles causes chercher ?
+~ Insuffisance ovarienne précoce : quelles étiologies ?
+
+@ lot-028-01
+= Facteurs favorisant les infections urinaires pendant la grossesse ? ⇒ Effet myorelaxant de la progestérone ; Compression urétérale par l’utérus ; Glycosurie physiologique ; Antécédent d’infection urinaire
+~ Enceinte : pourquoi les infections urinaires sont-elles plus fréquentes ?
+~ Quelles femmes enceintes risquent une infection urinaire ?
+
+@ r61-resp-e3-fac1
+= Facteurs favorisant l’erreur humaine en soins ? ⇒ Interruptions de tâche ; Fatigue ; Défaut de transmissions
+~ Pourquoi se trompe-t-on en soignant ?
+~ Erreur de soin : quels facteurs humains et d’organisation ?
+
+@ r61-rech-predatrices
+= Signes d’une revue prédatrice ? ⇒ Sollicitations répétées par courriel ; Acceptation en quelques jours ; Faux facteur d’impact
+~ Comment repérer une revue scientifique douteuse ?
+~ Revue prédatrice : quels indices ?
+
+@ r61-cg-hpp-prev
+= Mesures de prévention de l’hémorragie du post-partum ? ⇒ Ocytocine après la naissance ; Sac de recueil gradué ; Examen du placenta ; Surveillance 2 heures en salle de naissance
+~ Accouchement : comment éviter une hémorragie ?
+~ HPP : quelles mesures préventives ?
+
+@ r61-rfoet-alloimm-dg
+= Quels examens servent au diagnostic et au suivi d’une allo-immunisation anti-érythrocytaire ? ⇒ Recherche d’agglutinines irrégulières ; Titrage de l’anticorps ; Génotypage RHD fœtal sur sang maternel ; Doppler de l’artère cérébrale moyenne fœtale
+~ Allo-immunisation fœto-maternelle : quels examens de suivi ?
+~ RAI positives chez une femme enceinte : comment surveiller ?
+
+@ r61-rfoet-med-risque
+= Quels médicaments sont tératogènes ? ⇒ Valproate ; Isotrétinoïne ; Mycophénolate ; Méthotrexate ; Warfarine
+~ Grossesse : quels médicaments malforment le fœtus ?
+~ Quels traitements arrêter avant une grossesse car tératogènes ?
+
+@ lot-002-05
+= Composantes de la médecine fondée sur les preuves ? ⇒ Données de la recherche ; Expertise clinique ; Préférences du patient
+~ Médecine fondée sur les preuves : que faut-il réunir ?
+~ De quoi se compose l’EBM ?
+
+@ r61-mrar-exemples
+= Maladies rares parmi les plus fréquentes en France ? ⇒ Drépanocytose ; Mucoviscidose ; Neurofibromatose de type 1 ; Myopathie de Duchenne
+~ Parmi les maladies rares, lesquelles voit-on le plus ?
+~ Quelles maladies rares touchent pourtant beaucoup de Français ?
+
+@ r61-pub-thelarche
+= Fille de {12-24} mois avec développement mammaire isolé : quels éléments rassurent ? ⇒ Absence d’accélération de la vitesse de croissance ; Âge osseux normal ; Absence de pilosité pubienne ; Utérus prépubère à l’échographie
+~ Seins isolés chez une fillette de {12-24} mois : qu’est-ce qui est rassurant ?
+~ Prématurité mammaire isolée : quels éléments bénins ?
+
+@ r61-pub-retard-clinique
+= Quels éléments orientent vers un retard pubertaire simple ? ⇒ Antécédents familiaux de puberté tardive ; Âge osseux retardé ; Taille cohérente avec l’âge osseux ; Examen clinique normal
+~ Puberté tardive : qu’est-ce qui plaide pour une forme bénigne ?
+~ Garçon petit et impubère : quels éléments de retard simple ?
+
+@ r61-cyme-spm-favorisants
+= Quelles situations favorisent ou aggravent un syndrome prémenstruel ? ⇒ Périménopause ; Post-partum ; Antécédent de dépression ; Stress
+~ SPM : quels terrains le rendent plus marqué ?
+~ Quand le syndrome prémenstruel s’aggrave-t-il ?
+
+@ r61-cyme-y2-spm1
+= Situations aggravant un syndrome prémenstruel ? ⇒ Préménopause ; Stress ; Post-partum
+~ Qu’est-ce qui majore les symptômes prémenstruels ?
+~ Symptômes prémenstruels plus forts : dans quelles périodes ?
+
+@ r61-rfoet-alloimm-prev
+= Femme RhD négative, fœtus RhD positif : quelles mesures de prévention ? ⇒ Génotypage RHD fœtal sur sang maternel ; Anti-D systématique à 28 SA ; Anti-D dans les 72 h après un traumatisme abdominal ; Anti-D après une amniocentèse
+~ Mère rhésus négatif : comment éviter l’allo-immunisation ?
+~ Prévention anti-D : quelles mesures pendant et après la grossesse ?
+
+@ r61-rfoet-rubeole-csq
+= Quelles anomalies composent l’embryopathie rubéoleuse ? ⇒ Cataracte ; Surdité ; Cardiopathie ; Microcéphalie
+~ Rubéole en début de grossesse : quelles malformations ?
+~ Rubéole congénitale : quels organes sont atteints ?
+
+@ lot-001-04
+= Principes de l’approche centrée sur le patient ? ⇒ Explorer l’expérience de la maladie ; Comprendre la personne dans son contexte ; Trouver un terrain d’entente ; Décision partagée
+~ Soins centrés sur le patient : sur quoi reposent-ils ?
+~ Approche centrée sur le patient : quelles règles ?
+
+@ lot-001-12
+= Principes de l’entretien motivationnel ? ⇒ Explorer l’ambivalence ; Questions ouvertes ; Reflets ; Respecter l’autonomie
+~ Entretien motivationnel : comment le mener ?
+~ Aider au changement sans convaincre : quels principes ?
+
+@ r61-scrot-crypto-risques
+= Complications d’une cryptorchidie ? ⇒ Hypofertilité ; Cancer du testicule ; Torsion ; Hernie inguinale
+~ Testicule non descendu : quels risques ?
+~ Cryptorchidie non traitée : que craindre ?
+
+@ r61-scrot-d3-four1
+= Gangrène de Fournier : caractéristiques ? ⇒ Polymicrobienne ; Débridement chirurgical ; Terrain diabétique
+~ Fournier : que faut-il retenir ?
+~ Gangrène du périnée : quels traits et quel traitement ?
+
+@ r61-scrot-d3-tor1
+= Torsion du cordon : geste chirurgical ? ⇒ Détorsion ; Orchidopexie controlatérale ; Orchidopexie du côté atteint
+~ Torsion testiculaire au bloc : que fait-on ?
+~ Testicule tordu : quels temps opératoires ?
+
+@ r61-scrot-fournier
+= Prise en charge d’une gangrène de Fournier ? ⇒ Débridement chirurgical en urgence ; Antibiothérapie large intraveineuse ; Réanimation ; Équilibre du diabète
+~ Gangrène de Fournier : que faire en urgence ?
+~ Nécrose extensive du périnée : quelles mesures ?
+
+@ r61-resp-d3-alea1
+= Procédure amiable en CCI : caractéristiques ? ⇒ Gratuite ; Expertise prise en charge ; Avocat non obligatoire
+~ CCI : comment se déroule la voie amiable ?
+~ Saisir une CCI : quelles particularités ?
+
+@ r61-resp-x2-ale1
+= Aléa thérapeutique : caractéristiques ? ⇒ Accident médical sans faute ; Indemnisé par l’ONIAM ; Loi du 4 mars 2002
+~ Qu’est-ce qu’un aléa thérapeutique et qui paie ?
+~ Accident médical non fautif : que faut-il savoir ?
+
+@ r61-cyme-e3-bil1
+= Aménorrhée secondaire, β-hCG négatifs : dosages de première intention ? ⇒ Prolactine ; FSH ; TSH
+~ Plus de règles et test négatif : que doser ?
+~ Aménorrhée secondaire hors grossesse : quels dosages d’abord ?
+
+@ r61-cyme-x2-bil1
+= Aménorrhée secondaire : bilan de première étape ? ⇒ β-hCG ; Prolactine ; FSH et œstradiol
+~ Règles arrêtées depuis des mois : par quels examens commencer ?
+~ Aménorrhée secondaire : quels premiers examens ?
+
+@ r61-ethi-vulnerable
+= Situations de vulnérabilité au sens éthique ? ⇒ Altération des facultés mentales ; Détenu ; Grande précarité sociale ; Mineur
+~ Qui est vulnérable aux yeux de l’éthique ?
+~ Personnes à protéger particulièrement : lesquelles ?
+
+@ r61-dage-pec-generale
+= Quels éléments évaluer d’emblée chez une femme enceinte de 30 SA douloureuse ? ⇒ Pression artérielle ; Rythme cardiaque fœtal ; Bandelette urinaire ; Palpation de l’utérus
+~ Enceinte de 30 SA avec mal au ventre : que vérifier d’abord ?
+~ Douleur abdominale au troisième trimestre : quels premiers contrôles ?
+
+@ r61-qs-e3-apri1
+= Outils de gestion des risques a priori ? ⇒ Cartographie des risques ; AMDEC ; Check-list au bloc opératoire
+~ Prévenir un accident avant qu’il n’arrive : quels outils ?
+~ Gestion des risques : quelles méthodes a priori ?
+
+@ r61-qs-e3-bhr1
+= Patient porteur de BHRe : mesures ? ⇒ Précautions complémentaires contact ; Dépistage des patients contacts ; Personnel dédié si possible
+~ BHRe détectée : que mettre en place ?
+~ Bactérie hautement résistante dans un service : quelles mesures ?
+
+@ r61-qs-germes
+= Trois micro-organismes les plus fréquents dans les IAS ? ⇒ Escherichia coli ; Staphylococcus aureus ; Enterococcus faecalis
+~ Infections nosocomiales : quels trois germes en tête ?
+~ IAS : quelles bactéries dominent ?
