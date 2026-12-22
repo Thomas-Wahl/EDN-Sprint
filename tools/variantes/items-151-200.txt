@@ -29490,3 +29490,1515 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Endocardite : combien de cas par million d’habitants et par an ?
 ~ Incidence annuelle française de l’endocardite, par million ?
 ~ France : nombre annuel d’endocardites par million d’habitants ?
+
+@ r61-migr-definition
+= Définition d’un immigré selon l’Insee ? ⇒ Né étranger à l’étranger, résidant en France
+~ Selon l’Insee, qui est immigré ?
+~ Qu’appelle-t-on un immigré en France ?
+- Enfant né en France d’un parent étranger / Français né à l’étranger de parents français / Demandeur d’asile en attente
+
+@ r61-mai-b-aan1
+= Anticorps antinucléaires : technique de dépistage ? ⇒ Immunofluorescence sur HEp-2
+~ Comment dépister des anticorps antinucléaires ?
+~ Quel test de première ligne pour les AAN ?
+- Test de Coombs direct / PCR / Cytométrie en flux
+
+@ r61-mai-b-aan2
+= AAN négatifs : conséquence pour le lupus ? ⇒ Très improbable
+~ Suspicion de lupus, AAN négatifs : que conclure ?
+~ Absence d’anticorps antinucléaires : quel effet sur le diagnostic de lupus ?
+- Probable à 50 % / À confirmer par anti-ADN / Limité à la peau
+
+@ r61-mai-d-comp1
+= Lupus actif avec néphropathie : profil du complément ? ⇒ C3 et C4 abaissés
+~ Poussée de lupus rénal : que montre le complément ?
+~ Néphropathie lupique active : quel complément ?
+- C3 et C4 normaux / C3 bas, C4 augmenté / C1q augmenté isolé
+
+@ r61-spa-d-asas1
+= Critères ASAS axiaux : âge de début de la lombalgie ? ⇒ Avant 45 ans
+~ Spondyloarthrite axiale : avant quel âge débute le mal de dos (ASAS) ?
+~ Critères ASAS : quel âge de début retenir ?
+- Avant 25 ans / Après 45 ans / Avant 16 ans
+
+@ edn-178-01-v58
+= Définition d’un risque émergent ? ⇒ Menace nouvelle ou croissante
+~ Qu’est-ce qu’un risque sanitaire émergent ?
+~ Risque dit « émergent » : que désigne-t-il ?
+- Risque déjà éliminé / Risque lié à l’âge / Danger saisonnier habituel
+
+@ r61-tbc-d-rx1
+= Tuberculose pulmonaire commune : localisation préférentielle ? ⇒ Segments apicaux et postérieurs des lobes supérieurs
+~ Où siège d’habitude la tuberculose pulmonaire ?
+~ Radio de tuberculose : quelle zone regarder d’abord ?
+- Culs-de-sac pleuraux / Régions péri-hilaires inférieures / Segments basaux postérieurs
+
+@ r61-epan-arthralgie
+= Principale cause d’arthralgies diffuses sans atteinte articulaire objective ? ⇒ Fibromyalgie
+~ Mal partout, articulations normales : quelle cause principale ?
+~ Douleurs diffuses sans synovite : à quoi penser d’abord ?
+- Lupus / Spondyloarthrite / Chondrocalcinose
+
+@ r61-allg-q-al3
+= Enfant d’âge scolaire : allergène alimentaire le plus fréquent ? ⇒ Arachide
+~ Quel aliment donne le plus d’allergies chez l’écolier ?
+~ Allergie alimentaire à 8 ans : quel aliment domine ?
+- Banane / Poulet / Courgette
+
+@ r61-sep-ov3-site1
+= Sepsis, ictère, douleur de l’hypochondre droit : site infectieux ? ⇒ Angiocholite
+~ Sepsis, jaunisse et douleur sous les côtes droites : quel foyer ?
+~ Ictère fébrile douloureux avec sepsis : quel site infecté ?
+- Appendicite / Hépatite virale / Endocardite
+
+@ r61-sep3-e-site1
+= Sepsis avec céphalées et raideur de nuque : site infectieux ? ⇒ Méninges
+~ Sepsis, mal de tête et nuque raide : quel foyer ?
+~ Patient septique à la nuque raide : où est l’infection ?
+- Sinus / Peau / Voies biliaires
+
+@ r61-spa-i-b27a
+= Porteurs de HLA-B27 développant une spondyloarthrite ? ⇒ Environ 5 %
+~ Porteur de HLA-B27 : quel risque de spondyloarthrite ?
+~ Combien de sujets HLA-B27 développent une spondyloarthrite ?
+- Environ 0,1 % / Environ 35 % / Environ 75 %
+
+@ r61-spa-o-ent2
+= Spondyloarthrite : traduction radiologique de l’enthésite rachidienne ? ⇒ Syndesmophytes
+~ Rachis d’une spondyloarthrite : quel signe radiologique ?
+~ Quelle ossification suit l’enthésite vertébrale ?
+- Tassement cunéiforme / Pincement discal isolé / Vertèbre ivoire
+
+@ r61-fimd-g3-trt1
+= Neutropénie fébrile profonde hospitalisée : antibiothérapie probabiliste ? ⇒ Pipéracilline-tazobactam
+~ Aplasie profonde et fièvre : quel antibiotique d’emblée ?
+~ Neutropénie fébrile à haut risque : que perfuser ?
+- Vancomycine seule / Doxycycline / Pénicilline G
+
+@ r61-mai-i-epi2
+= Lupus systémique : sex-ratio ? ⇒ 9 femmes pour 1 homme
+~ Lupus : combien de femmes pour un homme ?
+~ Quelle répartition entre les sexes dans le lupus ?
+- 2 femmes pour 1 homme / 5 hommes pour 1 femme / 50 femmes pour 1 homme
+
+@ r61-vasc-i-typ3
+= Nom actuel du syndrome de Churg-Strauss ? ⇒ Granulomatose éosinophilique avec polyangéite
+~ Churg-Strauss : comment l’appelle-t-on aujourd’hui ?
+~ Quel est le nouveau nom de la maladie de Churg et Strauss ?
+- Granulomatose avec polyangéite / Artérite de Takayasu / Maladie de Behçet
+
+@ r61-fimd-b-nf3
+= Neutropénie fébrile, colonisation à BLSE : choix ? ⇒ Carbapénème
+~ Aplasie fébrile et portage de BLSE : quel antibiotique ?
+~ Neutropénique colonisé à BLSE : que perfuser ?
+- Ceftriaxone / Pénicilline V / Macrolide
+
+@ r61-gale-b-trt1
+= Gale : application de la perméthrine 5 % ? ⇒ Du cou aux orteils, 8 à 12 h
+~ Perméthrine 5 % : comment l’appliquer ?
+~ Crème contre la gale : où et combien de temps ?
+- Cuir chevelu seul, 10 minutes / Plis des doigts, une nuit / Corps entier, 1 heure
+
+@ r61-gale-b-trt2
+= Gale : linge non lavable à 60 °C ? ⇒ Sac fermé 72 h
+~ Vêtements fragiles d’un galeux : comment les traiter ?
+~ Gale : que faire du linge qui ne supporte pas 60 °C ?
+- Exposition au soleil 1 h / Aération 12 h / Lavage à la main
+
+@ r61-radp-b-src1
+= Exposition moyenne aux rayonnements en France ? ⇒ ≈ 4,5 mSv/an
+~ Dose annuelle moyenne reçue par un Français ?
+~ Irradiation moyenne en France, toutes sources : combien par an ?
+- ≈ 1 mSv/an / ≈ 10 mSv/an / ≈ 100 mSv/an
+
+@ r61-radp-b-src2
+= Première source artificielle d’exposition ? ⇒ Imagerie médicale
+~ Exposition artificielle moyenne en France : principale origine ?
+~ Quelle source artificielle irradie le plus la population française ?
+- Radon des habitations / Déchets radioactifs / Détecteurs de fumée
+
+@ r61-fpro-m-def1
+= Fièvre prolongée classique : durée ? ⇒ > 3 semaines
+~ À partir de quelle durée parle-t-on de fièvre prolongée classique ?
+~ Fièvre prolongée de l’adulte : seuil de durée ?
+- > 5 jours / > 10 jours / > 3 mois
+
+@ r61-crist-radio-bassin
+= Calcification linéaire de la symphyse pubienne chez un sujet âgé : diagnostic ? ⇒ Chondrocalcinose
+~ Liseré calcique de la symphyse pubienne à la radiographie : maladie ?
+~ Radiographie du bassin, sujet âgé : calcification fine de la symphyse, cause ?
+- Ostéite pubienne infectieuse / Maladie de Forestier / Ostéopétrose
+
+@ r61-ioa-l-mec2
+= Infection sur prothèse : pourquoi la chirurgie ? ⇒ Biofilm protégeant les bactéries
+~ Prothèse infectée : pourquoi les antibiotiques seuls échouent-ils ?
+~ Infection de matériel : quel obstacle impose un geste chirurgical ?
+- Bactéries dépourvues de paroi / Immunodépression créée par le métal / Allergie au ciment
+
+@ r61-gale-dermoscopie
+= Intérêt du dermatoscope dans la gale ? ⇒ Voir le sarcopte au bout du sillon
+~ Suspicion de gale : qu’apporte le dermatoscope ?
+~ Pourquoi examiner les sillons au dermatoscope ?
+- Dater la contamination / Repérer une surinfection virale / Mesurer la charge en acariens
+
+@ r61-gale-e3-derm1
+= Gale en dermoscopie : où se trouve le sarcopte ? ⇒ À l’extrémité du sillon
+~ Au dermatoscope, à quel endroit chercher le sarcopte ?
+~ Où se loge la femelle sarcopte visible en dermoscopie ?
+- Sous l’ongle du pouce / Dans une croûte de grattage / Au milieu d’une plaque d’eczéma
+
+@ r61-gale-y2-der1
+= Gale en dermatoscopie : aspect de l’acarien ? ⇒ Triangle sombre en deltaplane
+~ Quel signe dermoscopique correspond au sarcopte ?
+~ À quoi ressemble le sarcopte vu au dermatoscope ?
+- Globules bruns groupés / Voile bleu-blanc / Anneau blanc périphérique
+
+@ r61-icut-l-abc2
+= Abcès de l’adulte nécessitant un antibiotique : choix ? ⇒ Clindamycine
+~ Abcès cutané justifiant une antibiothérapie orale chez l’adulte : molécule ?
+~ Quel antibiotique associer au drainage d’un abcès cutané à risque ?
+- Céfixime / Azithromycine / Métronidazole
+
+@ r61-icut-o-fur1
+= Furoncle : définition ? ⇒ Folliculite nécrosante à S. aureus
+~ Qu’est-ce qu’un furoncle ?
+~ Quelle lésion correspond à un furoncle ?
+- Abcès d’une glande sudorale / Infection virale du follicule / Pustule stérile du visage
+
+@ r61-gale-e-are1
+= Gale chez la femme : localisation évocatrice au tronc ? ⇒ Aréoles mammaires
+~ Quel site du thorax féminin est évocateur de gale ?
+~ Gale de la femme : lésions typiques à chercher au niveau du sein ?
+- Sillon intermammaire / Région sternale / Nuque
+
+@ r61-men-e-port1
+= Abcès cérébral : porte d’entrée à rechercher ? ⇒ Foyer ORL ou dentaire
+~ Quelle porte d’entrée chercher devant un abcès du cerveau ?
+~ Abcès cérébral : quel foyer infectieux de voisinage rechercher ?
+- Sigmoïdite / Érysipèle de jambe / Prostatite
+
+@ r61-icut-d-fur1
+= Furoncle : évolution en quelques jours ? ⇒ Nécrose, bourbillon puis cratère
+~ Comment évolue un furoncle non traité ?
+~ Quelle est la suite naturelle d’un furoncle ?
+- Lichénification puis pigmentation / Atrophie puis sclérose / Macule puis desquamation
+
+@ r61-icut-n-imp1
+= Impétigo : aspect des croûtes ? ⇒ Mélicériques
+~ Quel aspect prennent les croûtes de l’impétigo ?
+~ Enfant avec impétigo : de quel type sont les croûtes ?
+- Blanches et grasses / Verdâtres épaisses / Brunes et sèches en carte
+
+@ r61-as-ov1-rhin
+= Asthme allergique de l’adulte : comorbidité ORL la plus fréquente ? ⇒ Rhinite allergique
+~ Quelle atteinte ORL accompagne le plus souvent l’asthme allergique ?
+~ Asthmatique allergique : quel trouble du nez rechercher ?
+- Épistaxis récidivante / Déviation de cloison / Rhinopharyngite chronique adénoïdienne
+
+@ lot-181-10
+= Structure régionale de l’addictovigilance ? ⇒ CEIP-A
+~ Quel centre régional recueille les cas de dépendance aux médicaments ?
+~ Addictovigilance : à quel centre déclarer un abus de médicament ?
+- CLIN / ARS / CSAPA
+
+@ r61-allg-a-hs2
+= Hypersensibilité : définition ? ⇒ Symptômes reproductibles à dose tolérée
+~ Qu’appelle-t-on hypersensibilité en allergologie ?
+~ Quel phénomène définit une réaction d’hypersensibilité ?
+- Intolérance d’origine psychologique / Interaction entre deux médicaments / Carence enzymatique acquise
+
+@ r61-bcm-b-sa1
+= Bactériémie à S. aureus non compliquée : durée d’antibiotique ? ⇒ 14 jours
+~ S. aureus dans le sang, sans complication : combien de temps traiter ?
+~ Durée minimale d’antibiothérapie d’une bactériémie simple à staphylocoque doré ?
+- 3 jours / 10 jours / 6 semaines
+
+@ r61-polyr-b-act2
+= Polyarthrite rhumatoïde : score du retentissement fonctionnel ? ⇒ HAQ
+~ Quel questionnaire mesure le handicap fonctionnel dans la PR ?
+~ PR : quel indice évalue la gêne dans la vie quotidienne ?
+- ASDAS / BREF / MMSE
+
+@ r61-ist-o-igh3
+= Infection génitale haute : place de la cœlioscopie ? ⇒ En cas de doute diagnostique
+~ Quand recourir à la cœlioscopie dans une infection génitale haute ?
+~ Infection génitale haute : quelle indication de la cœlioscopie ?
+- Un an après la guérison / Dès une CRP élevée / Avant l’échographie
+
+@ r61-zoo-o-lei2
+= Leishmaniose : vecteur ? ⇒ Phlébotome
+~ Quel insecte transmet la leishmaniose ?
+~ Leishmaniose : par quelle piqûre se contamine-t-on ?
+- Triatome / Aedes / Pou de corps
+
+@ r61-voy-n-dia1
+= Diarrhée du voyageur : premier germe ? ⇒ E. coli entérotoxinogène
+~ Turista : quelle bactérie est la plus souvent en cause ?
+~ Quel germe domine dans la diarrhée du voyageur ?
+- Bacillus cereus / Yersinia enterocolitica / Listeria monocytogenes
+
+@ r61-icut-e-dhd2
+= Dermohypodermite nécrosante : prise en charge ? ⇒ Médico-chirurgicale urgente
+~ Fasciite nécrosante : quel type de prise en charge ?
+~ Que nécessite une dermohypodermite nécrosante ?
+- Pansements gras en ville / Antifongique intraveineux / Bandes de contention
+
+@ r61-ist-e3-hpv1
+= Condylomes pendant la grossesse : traitement contre-indiqué ? ⇒ Podophyllotoxine
+~ Femme enceinte porteuse de condylomes : quel traitement éviter ?
+~ Quel produit contre les condylomes est interdit pendant la grossesse ?
+- Azote liquide / Électrocoagulation / Acide trichloracétique
+
+@ r61-irb-b-doc1
+= PAC sans gravité en ville : documentation microbiologique ? ⇒ Pas nécessaire
+~ Faut-il rechercher le germe d’une pneumonie traitée en ville ?
+~ PAC ambulatoire simple : quel prélèvement microbiologique ?
+- Ponction pleurale / Fibroscopie avec lavage / Sérologies atypiques
+
+@ r61-eaux-e3-inv1
+= Investigation de TIAC : type d’enquête épidémiologique ? ⇒ Cohorte rétrospective en population fermée
+~ Repas de noces suivi d’une TIAC : quelle enquête mener ?
+~ Quelle étude cherche l’aliment responsable parmi les convives ?
+- Méta-analyse / Enquête de prévalence nationale / Essai croisé
+
+@ r61-tbc-i-tdm2
+= Micronodules diffus de répartition aléatoire au scanner : diagnostic ? ⇒ Miliaire tuberculeuse
+~ Quelle infection sème des micronodules au hasard dans les deux poumons ?
+~ Scanner : miliaire de distribution hématogène chez un fébrile, cause ?
+- Pneumopathie d’hypersensibilité / Silicose / Bronchiolite infectieuse
+
+@ r61-ainf-l-res2
+= Pneumocoque de sensibilité diminuée à la pénicilline : mécanisme ? ⇒ PLP modifiées
+~ Comment le pneumocoque résiste-t-il à la pénicilline ?
+~ Pneumocoque peu sensible à l’amoxicilline : quelle modification bactérienne ?
+- Méthylation du ribosome / Carbapénémase / Absence de paroi
+
+@ r61-zoo-l-ech2
+= Échinococcose alvéolaire : évolution hépatique ? ⇒ Pseudo-tumorale infiltrante
+~ Comment se comporte l’échinococcose alvéolaire dans le foie ?
+~ Echinococcus multilocularis : quel type de lésion hépatique ?
+- Thrombose portale isolée / Stéatose diffuse / Nodules calcifiés inactifs
+
+@ r61-ist-x2-fhc1
+= Salpingite et douleur de l’hypochondre droit : diagnostic ? ⇒ Fitz-Hugh-Curtis
+~ Infection à Chlamydia, douleur sous-costale droite : quel syndrome ?
+~ Périhépatite au cours d’une salpingite : comment s’appelle-t-elle ?
+- Syndrome de Mirizzi / Syndrome de Reiter / Pyélonéphrite droite
+
+@ r61-pdig-d-man1
+= Ascaridiose : manifestation pulmonaire lors de la migration larvaire ? ⇒ Syndrome de Löffler
+~ Larves d’ascaris dans le poumon : quel syndrome ?
+~ Toux, infiltrats labiles et éosinophilie au début d’une ascaridiose : nom ?
+- Syndrome de Mendelson / Bronchectasie / Asthme professionnel
+
+@ r61-pdig-e3-cry1
+= Cryptosporidiose : diagnostic biologique ? ⇒ Selles : Ziehl-Neelsen modifiée ou PCR
+~ Suspicion de cryptosporidiose : quel examen demander ?
+~ Comment met-on en évidence Cryptosporidium ?
+- Dosage des IgE spécifiques / Scotch-test anal / Biopsie musculaire
+
+@ r61-icut-r-abc1
+= Abcès cutané : germe le plus fréquent ? ⇒ Staphylococcus aureus
+~ Quel germe trouve-t-on le plus dans le pus d’un abcès cutané ?
+~ Abcès de la peau : bactérie habituelle ?
+- Clostridium perfringens / Pasteurella multocida / Enterococcus faecalis
+
+@ r61-alim-m-ara3
+= Enfant allergique à l’arachide à l’école : dispositif ? ⇒ PAI
+~ Allergie à l’arachide : quel document organise l’accueil à l’école ?
+~ Quel projet permet de garder l’adrénaline à l’école ?
+- Certificat de vaccination / PPRE / Dossier d’AEEH
+
+@ r61-icut-n-fol1
+= Folliculite : lésion élémentaire ? ⇒ Pustule centrée par un poil
+~ Quelle lésion observe-t-on dans une folliculite ?
+~ À quoi reconnaît-on une folliculite ?
+- Plaque squameuse annulaire / Nodule sous-cutané froid / Comédon noir
+
+@ r61-icut-n-fol2
+= Folliculite des jambes après épilation : germe ? ⇒ S. aureus
+~ Quel germe infecte les follicules après une épilation ?
+~ Pustules des jambes après rasage : bactérie en cause ?
+- Escherichia coli / Candida albicans / Pasteurella multocida
+
+@ r61-remg-bioterrorisme
+= Définition du bioterrorisme ? ⇒ Usage intentionnel d’agents pathogènes
+~ Qu’est-ce que le bioterrorisme ?
+~ Libérer volontairement un agent infectieux pour nuire : quel concept décrit-on ?
+- Pollution chimique d’un fleuve / Émergence liée au climat / Contamination par défaut d’hygiène
+
+@ r61-orei-l-pre2
+= Épidémie d’oreillons en collectivité : mesure vaccinale ? ⇒ Dose supplémentaire de ROR
+~ Cas groupés d’oreillons sur un campus : que proposer aux contacts vaccinés ?
+~ Foyer d’oreillons : quelle action vaccinale ?
+- Vaccin contre la varicelle / Isolement de six semaines / BCG de rappel
+
+@ r61-voy-d-frag1
+= Femme enceinte : destination déconseillée ? ⇒ Zone de Zika
+~ Grossesse et voyage : quelle destination déconseiller ?
+~ Quel lieu de séjour éviter pendant une grossesse pour raison infectieuse ?
+- Bord de mer méditerranéen / Japon urbain / Îles Britanniques
+
+@ r61-voy-a-par2
+= Baignade en eau douce africaine : délai de positivité de la sérologie bilharzienne ? ⇒ 6 à 8 semaines
+~ Quand demander la sérologie de bilharziose après un bain à risque ?
+~ Bilharziose : délai avant que la sérologie devienne positive ?
+- 7 jours / 9 mois / 2 ans
+
+@ r61-ei-d-comp1
+= Endocardite : première cause de mortalité ? ⇒ Insuffisance cardiaque
+~ De quoi meurent le plus souvent les patients avec endocardite ?
+~ Quelle complication de l’endocardite tue le plus ?
+- Splénomégalie / Arthrite septique / Faux panaris
+
+@ r61-fpro-o-img2
+= Fièvre prolongée avec souffle cardiaque nouveau : imagerie ? ⇒ Échocardiographie transœsophagienne
+~ Fièvre qui dure et nouveau souffle : quel examen confirme l’endocardite ?
+~ Souffle récent chez un patient fébrile depuis un mois : quelle imagerie ?
+- Coronarographie / Échographie Doppler veineuse / Scanner cérébral
+
+@ r61-fpro-ov1-tep
+= Fièvre prolongée, scanner thoraco-abdomino-pelvien normal : imagerie de deuxième ligne ? ⇒ TEP-scanner
+~ Fièvre inexpliquée malgré un scanner normal : quel examen ensuite ?
+~ Quelle imagerie métabolique aide dans une fièvre prolongée inexpliquée ?
+- IRM du genou / Transit œso-gastro-duodénal / Densitométrie osseuse
+
+@ r61-bcm-m-fon2
+= Fongémie : espèce la plus fréquente ? ⇒ Candida albicans
+~ Quel Candida trouve-t-on le plus dans les hémocultures ?
+~ Levure dans le sang : espèce dominante ?
+- Candida auris / Pneumocystis jirovecii / Malassezia furfur
+
+@ r61-ist-g-cand1
+= Leucorrhées blanches caillebottées, prurit vulvaire intense : diagnostic ? ⇒ Candidose vulvovaginale
+~ Pertes en lait caillé et démangeaisons : quel diagnostic ?
+~ Quelle infection vaginale donne un prurit intense et des pertes grumeleuses ?
+- Herpès génital / Lichen scléreux / Gonococcie
+
+@ r61-ist-ov4-cerv1
+= Métrorragies post-coïtales, col saignant au contact, leucorrhées : diagnostic ? ⇒ Cervicite
+~ Saignement après rapport, col inflammatoire et friable : quelle affection ?
+~ Quel diagnostic évoque un col qui saigne au contact avec pertes ?
+- Endométriose / Atrophie ménopausique / Trichomonase
+
+@ r61-tbc-d-rx2
+= Opacité excavée apicale chez un sujet fébrile amaigri : lésion évoquée ? ⇒ Caverne
+~ Cavité du sommet pulmonaire chez un patient qui maigrit : nom de l’image ?
+~ Quelle lésion radiologique évoque une tuberculose contagieuse ?
+- Pleurésie / Bronchectasie / Ligne de Kerley
+
+@ r61-tbc-d-rx3
+= Tuberculose miliaire : aspect radiographique ? ⇒ Micronodules diffus
+~ Que montre la radiographie d’une miliaire tuberculeuse ?
+~ Tuberculose hématogène : quelle image pulmonaire ?
+- Caverne unique / Calcification hilaire / Pneumothorax
+
+@ r61-eaux-a-pal2
+= Échinococcose alvéolaire : source de contamination ? ⇒ Végétaux souillés par le renard
+~ Comment se contamine-t-on par l’échinococcose alvéolaire ?
+~ Quels aliments transmettent Echinococcus multilocularis ?
+- Lait cru / Coquillages / Œufs peu cuits
+
+@ r61-gale-l-ech2
+= Prurit 3 semaines après un traitement de gale bien conduit : interprétation ? ⇒ Prurit post-scabieux attendu
+~ Démangeaisons persistantes trois semaines après traitement de la gale : que penser ?
+~ Gale bien traitée, prurit encore présent à J21 : signification ?
+- Réinfestation prouvée / Allergie aux draps / Psoriasis débutant
+
+@ r61-allg-q-al1
+= Prurit buccal en mangeant une pomme crue, allergie au bouleau : mécanisme ? ⇒ Allergie croisée pollens-aliments
+~ Pollinose au bouleau et bouche qui gratte avec la pomme : explication ?
+~ Syndrome oral aux fruits crus : quel mécanisme ?
+- Toxicité des pesticides / Aversion psychologique / Déficit en histaminase
+
+@ r61-allg-q-al2
+= Union européenne : nombre d’allergènes majeurs à étiquetage obligatoire ? ⇒ 14
+~ Étiquetage européen : combien d’allergènes doivent figurer ?
+~ Nombre d’allergènes alimentaires à déclaration obligatoire en Europe ?
+- 5 / 10 / 25
+
+@ r61-vihi-n-tr1
+= Rapport sexuel : pratique au risque maximal de VIH ? ⇒ Anal réceptif
+~ Quelle pratique sexuelle expose le plus au VIH ?
+~ VIH : quel rapport a le risque de transmission le plus élevé ?
+- Oral réceptif avec préservatif / Masturbation mutuelle / Vaginal avec préservatif
+
+@ r61-sep3-b-pf1
+= Purpura fulminans chez un asplénique : germe à évoquer ? ⇒ Pneumocoque
+~ Patient sans rate, purpura extensif et fièvre : quelle bactérie ?
+~ Quel germe tue le plus les patients aspléniques ?
+- Legionella pneumophila / Enterococcus faecalis / Clostridioides difficile
+
+@ r61-icut-l-imp2
+= Impétigo à lésions non protégeables : éviction ? ⇒ 72 h après le début de l’antibiotique
+~ Impétigo non couvrable : quand retourner à l’école ?
+~ Éviction scolaire d’un impétigo étendu : quelle durée ?
+- 24 h après le début de l’antibiotique / 7 jours / 1 mois
+
+@ r61-icut-ov1-atb
+= Impétigo peu étendu chez un enfant sain : traitement ? ⇒ Antibiotique local
+~ Impétigo de quelques lésions : que prescrire ?
+~ Enfant avec trois lésions d’impétigo : quel traitement ?
+- Azithromycine orale / Aciclovir / Nitrate d’argent
+
+@ r61-zoo-o-q2
+= Fièvre Q : mode de transmission principal ? ⇒ Inhalation d’aérosols de mise bas
+~ Comment s’attrape la fièvre Q ?
+~ Coxiella burnetii : par quelle voie contamine-t-elle l’éleveur ?
+- Piqûre de moustique / Consommation de coquillages / Griffure de chat
+
+@ r61-pdig-a-oxy2
+= Prurit anal vespéral de l’enfant : examen diagnostique ? ⇒ Scotch-test anal
+~ Oxyurose suspectée : quel prélèvement réaliser ?
+~ Quel examen met en évidence les œufs d’oxyure ?
+- Goutte épaisse / Hémocultures / Biopsie rectale
+
+@ r61-pdig-a-oxy3
+= Petits vers ronds blancs mobiles à la marge anale : parasite ? ⇒ Enterobius vermicularis
+~ Vers blancs de 1 cm qui bougent autour de l’anus : espèce ?
+~ Quel nématode sort le soir à la marge anale de l’enfant ?
+- Ancylostoma duodenale / Trichuris trichiura / Strongyloides stercoralis
+
+@ r61-pdig-oxyure-aspect
+= Petits vers blancs filiformes d’environ 1 cm à la marge anale ? ⇒ Oxyures
+~ Quels parasites ressemblent à de petits fils blancs périanaux ?
+~ Enfant : filaments blancs mobiles à l’anus, quel parasite ?
+- Trichines / Ankylostomes / Filaires / Schistosomes
+
+@ r61-fimd-b-nf2
+= Neutropénie fébrile à bas risque : traitement possible ? ⇒ Amoxicilline-clavulanate + ciprofloxacine
+~ Neutropénie fébrile, score MASCC favorable : quelle association orale ?
+~ Neutropénie fébrile sans gravité à domicile : quels antibiotiques ?
+- Doxycycline + rifampicine / Cotrimoxazole + métronidazole / Fosfomycine + pristinamycine
+
+@ r61-gale-b-trt3
+= Poux de tête : traitement de première intention ? ⇒ Produit à action physique
+~ Pédiculose du cuir chevelu : que proposer d’abord ?
+~ Quel type de produit traite les poux en premier ?
+- Shampooing antifongique / Corticoïde local / Vinaigre seul
+
+@ r61-radp-b-src3
+= Rayonnement ionisant : définition ? ⇒ Capable d’arracher des électrons
+~ Qu’est-ce qu’un rayonnement ionisant ?
+~ Pourquoi les rayons X sont-ils dits ionisants ?
+- Transportent des bactéries mortes / Produisent un champ magnétique statique / Émis par les ondes radio
+
+@ r61-radp-b-src4
+= Exposition naturelle : part de la dose moyenne ? ⇒ Environ deux tiers
+~ Quelle part de l’irradiation annuelle est d’origine naturelle ?
+~ Radon, cosmos, sols : quelle part de la dose reçue ?
+- Environ 1 % / Environ 95 % / Environ 20 %
+
+@ r61-fpro-m-def2
+= Fièvre prolongée : première étape ? ⇒ Éliminer une fausse fièvre
+~ Fièvre qui dure : que vérifier avant tout bilan ?
+~ Par quoi commencer devant une fièvre prolongée ?
+- Corticothérapie d’épreuve / Scintigraphie osseuse / Myélogramme
+
+@ r61-pdig-t-tae2
+= Anneaux mobiles dans les sous-vêtements : parasite ? ⇒ Taenia saginata
+~ Rubans blancs mobiles émis hors des selles : quel ver ?
+~ Quel parasite libère des anneaux retrouvés dans le linge ?
+- Trichocéphale / Oxyure / Ankylostome
+
+@ r61-vasc-i-pur2
+= Purpura vasculaire : examen de confirmation ? ⇒ Biopsie cutanée avec immunofluorescence
+~ Purpura palpable des jambes : quel prélèvement confirme la vascularite ?
+~ Quel examen prouve une vascularite cutanée ?
+- Intradermoréaction / Examen mycologique / Test de fragilité capillaire
+
+@ r61-irb-e-reev1
+= PAC, fièvre persistante à 72 h, matité de la base : complication ? ⇒ Pleurésie
+~ Pneumonie traitée depuis 3 jours, base mate et fièvre : que suspecter ?
+~ Matité basale persistante d’une PAC : quelle complication ?
+- Emphysème / Embolie amniotique / Pneumomédiastin
+
+@ r61-irb-ov4-reev1
+= Adulte jeune, pneumonie sans gravité, fébrile à {48|72} h d’amoxicilline : antibiotique ? ⇒ Relais par un macrolide
+~ PAC du jeune sans amélioration sous amoxicilline : que changer ?
+~ Échec de l’amoxicilline, germe atypique probable : quel antibiotique ?
+- Relais par la vancomycine / Ajout de métronidazole / Relais par la pénicilline V
+
+@ r61-ist-i-age2
+= Gonococcie chez une fillette : à évoquer ? ⇒ Violences sexuelles
+~ Gonocoque isolé chez une enfant : que faut-il envisager ?
+~ IST bactérienne prépubère : quelle origine redouter ?
+- Portage physiologique / Transmission par les toilettes / Contamination alimentaire
+
+@ r61-ist-i-ext2
+= Ténosynovite et pustules acrales chez un jeune adulte : IST ? ⇒ Gonococcie disséminée
+~ Arthralgies, ténosynovite et pustules des mains : quelle IST ?
+~ Quelle IST dissémine vers la peau et les tendons ?
+- Chancre mou / Condylomatose / Donovanose
+
+@ r61-tbc-s-tox1
+= Antituberculeux responsable d’une névrite optique rétrobulbaire ? ⇒ Éthambutol
+~ Quel antituberculeux surveiller par un examen ophtalmologique ?
+~ Baisse de la vision des couleurs sous antituberculeux : lequel ?
+- Streptomycine / Moxifloxacine / Bédaquiline
+
+@ r61-tbc-s-tox2
+= Femme sous rifampicine et pilule œstroprogestative : conseil ? ⇒ Contraception non hormonale
+~ Pilule et rifampicine : quelle contraception conseiller ?
+~ Rifampicine chez une femme sous pilule : que proposer ?
+- Pilule prise le soir / Anneau vaginal / Patch hebdomadaire
+
+@ r61-allg-a-ven2
+= Dizaines de piqûres de guêpes sans antécédent allergique : mécanisme ? ⇒ Réaction toxique
+~ Attaque par un essaim, malaise sans terrain allergique : explication ?
+~ Piqûres multiples simultanées d’hyménoptères : quel type de réaction ?
+- Réaction vagale / Allergie croisée / Infection cutanée
+
+@ r61-pdig-o-ang2
+= Ancien séjour tropical, corticothérapie prévue : mesure ? ⇒ Ivermectine présomptive
+~ Avant des corticoïdes chez un ancien voyageur tropical : quelle précaution ?
+~ Risque d’anguillulose maligne : que donner avant la corticothérapie ?
+- Praziquantel / Méfloquine / Vaccin contre la fièvre jaune
+
+@ r61-pdig-crypto-prescription
+= Comment rechercher des cryptosporidies dans les selles ? ⇒ Ziehl-Neelsen modifié ou PCR
+~ Quel examen de selles demander pour Cryptosporidium ?
+~ Diarrhée d’un immunodéprimé : comment identifier la cryptosporidiose ?
+- Méthode de Baermann / Coproculture / Recherche de sang occulte / Antigène de Giardia
+
+@ r61-men-e-abc1
+= Suspicion d’abcès cérébral : examen avant toute ponction lombaire ? ⇒ Imagerie avec injection
+~ Abcès du cerveau redouté : que faire avant de piquer ?
+~ Fièvre et signe focal : quel examen précède la ponction lombaire ?
+- Potentiels évoqués / Doppler transcrânien / Dosage de procalcitonine
+
+@ r61-zoo-i-ech2
+= Échinococcoses : rôle de l’homme dans le cycle ? ⇒ Impasse parasitaire
+~ Quelle place tient l’homme dans le cycle des échinocoques ?
+~ L’homme infecté transmet-il l’échinocoque ?
+- Hôte amplificateur / Porteur sain contagieux / Réservoir saisonnier
+
+@ r61-ainf-i-c3g2
+= Purpura fulminans au domicile : antibiotique ? ⇒ Ceftriaxone
+~ Purpura fulminans vu à domicile : que injecter ?
+~ Quelle injection faire avant le transfert d’un purpura fulminans ?
+- Gentamicine / Métronidazole / Clindamycine
+
+@ r61-voy-a-der2
+= Ulcération indolore à bordure infiltrée au retour du Maghreb : vecteur ? ⇒ Phlébotome
+~ Quel insecte est responsable d’un clou de Biskra ?
+~ Leishmaniose cutanée du Maghreb : quel vecteur ?
+- Mouche tsé-tsé / Simulie / Triatome
+
+@ r61-icut-o-fur2
+= Furonculose récidivante : toxine staphylococcique en cause ? ⇒ Leucocidine de Panton-Valentine
+~ Quelle toxine explique des furoncles à répétition ?
+~ Furoncles familiaux récurrents : quelle toxine de S. aureus rechercher ?
+- Toxine botulique / TSST-1 / Toxine diphtérique
+
+@ r61-icut-t-dhb2
+= Varicelle avec placard inflammatoire extensif : crainte ? ⇒ Forme nécrosante
+~ Placard rouge qui s’étend vite pendant une varicelle : que redouter ?
+~ Varicelle surinfectée très douloureuse : quelle complication cutanée ?
+- Zona / Érythème noueux / Pityriasis rosé
+
+@ r61-dimm-i-adu2
+= DIP symptomatique le plus fréquent révélé à l’âge adulte ? ⇒ DICV
+~ Quel déficit immunitaire primitif se découvre surtout à l’âge adulte ?
+~ Adulte jeune, infections ORL répétées, IgG basses : quel DIP ?
+- Granulomatose septique chronique / Syndrome de DiGeorge / Ataxie-télangiectasie
+
+@ r61-icut-d-fur2
+= Furoncle non compliqué : délai d’élimination du bourbillon ? ⇒ 5 à 10 jours
+~ Quand le bourbillon d’un furoncle s’élimine-t-il ?
+~ Furoncle simple : combien de jours avant l’évacuation du bourbillon ?
+- 1 à 2 jours / 3 à 4 semaines / 45 jours
+
+@ r61-icut-n-imp2
+= Ecthyma : définition ? ⇒ Impétigo creusant
+~ Qu’est-ce que l’ecthyma ?
+~ Quelle forme d’impétigo atteint le derme ?
+- Impétigo sec du visage / Furoncle multiple / Mycose croûteuse
+
+@ r61-crist-l-gou2
+= Goutte chronique : aspect radiographique des érosions ? ⇒ En pince de homard
+~ À quoi ressemblent les érosions de la goutte à la radiographie ?
+~ Érosion à l’emporte-pièce avec crochet osseux : quelle image de goutte ?
+- En rail de tramway / En vitre brisée / En patte d’éléphant
+
+@ r61-crist-a-phy2
+= Crise de goutte : cytokine clé ? ⇒ Interleukine 1β
+~ Quelle cytokine déclenche l’inflammation goutteuse ?
+~ Cristaux d’urate et inflammasome : quelle cytokine libérée ?
+- Interleukine 10 / Interleukine 4 / Érythropoïétine
+
+@ r61-bcm-b-sa3
+= Bactériémie à S. aureus avec endocardite : durée ? ⇒ 4 à 6 semaines
+~ Endocardite à staphylocoque doré : combien de temps traiter ?
+~ Durée de l’antibiothérapie d’une bactériémie compliquée d’endocardite ?
+- 10 jours / 3 semaines / 12 semaines
+
+@ r61-zoo-g-pas1
+= Pasteurellose après morsure : antibiotique de choix ? ⇒ Amoxicilline-acide clavulanique
+~ Morsure infectée à Pasteurella : que prescrire ?
+~ Quel antibiotique traite une pasteurellose de la main ?
+- Clindamycine seule / Oxacilline / Érythromycine
+
+@ r61-voy-n-dia2
+= Diarrhée de plus de 2 semaines au retour : évoquer ? ⇒ Parasite
+~ Diarrhée persistante du voyageur : quel type d’agent chercher ?
+~ Retour de voyage, diarrhée depuis 3 semaines : cause probable ?
+- Rotavirus / Toxine de Bacillus cereus / Shigella
+
+@ r61-voy-n-dia3
+= Campylobacter rapporté d’Asie : résistance fréquente ? ⇒ Fluoroquinolones
+~ Pourquoi éviter la ciprofloxacine au retour d’Asie ?
+~ Campylobacter asiatique : à quel antibiotique est-il souvent résistant ?
+- Céfixime par voie orale seulement / Fosfomycine / Tigécycline
+
+@ r61-migr-l-def2
+= Immigré naturalisé français : statut statistique ? ⇒ Reste immigré
+~ Un immigré qui devient français reste-t-il immigré ?
+~ Statistique publique : que devient l’immigré après naturalisation ?
+- Devient expatrié / Devient descendant d’immigré / Devient réfugié
+
+@ r61-icut-e-dhd1
+= Dermohypodermite : aspect de l’œdème évoquant une forme nécrosante ? ⇒ Induré, dépassant l’érythème
+~ Quel œdème doit faire craindre une fasciite nécrosante ?
+~ Dermohypodermite grave : comment est l’œdème ?
+- Bleuté et froid / Bilatéral et mou / Blanc et déclive
+
+@ r61-icut-n-cfg2
+= Cellulite faciale, ptosis, ophtalmoplégie : complication ? ⇒ Thrombophlébite caverneuse
+~ Infection du visage puis paralysie oculaire : quelle complication ?
+~ Staphylococcie de la face avec ptosis : quelle veine est atteinte ?
+- Abcès amygdalien / Zona ophtalmique / Dissection carotidienne
+
+@ r61-voy-i-inc2
+= Fièvre 4 jours après l’arrivée en zone d’endémie : paludisme ? ⇒ Impossible
+~ Peut-on avoir un paludisme 4 jours après son arrivée ?
+~ Fièvre au 4e jour de voyage tropical : que penser du paludisme ?
+- Certain avec un frottis négatif / Fréquent sans prophylaxie / Typique de P. vivax
+
+@ r61-herp-n-rec2
+= Herpès récurrent : prophylaxie à partir de combien de récurrences par an ? ⇒ Environ 6
+~ Combien de poussées d’herpès par an justifient un traitement continu ?
+~ Herpès à répétition : seuil annuel du valaciclovir quotidien ?
+- Environ 3 / Environ 12 / Environ 15
+
+@ r61-vasc-o-ffs2
+= Vascularite nécrosante, FFS = 1 : traitement ? ⇒ Corticoïdes et immunosuppresseur
+~ Un point au FFS : comment traiter la vascularite ?
+~ Vascularite avec atteinte grave d’organe : quel schéma ?
+- Antibiotiques prolongés / Plasmaphérèses seules / Antihistaminiques
+
+@ r61-radp-d-pr2
+= Optimisation des doses en imagerie : outil de comparaison ? ⇒ Niveaux de référence diagnostiques
+~ À quoi comparer ses doses de scanner pour les optimiser ?
+~ NRD : quel est l’outil d’optimisation en radiologie ?
+- Seuil d’érythème cutané / Doses de radiothérapie / Irradiation naturelle locale
+
+@ r61-radp-d-pr3
+= Principe de justification : consigne pratique ? ⇒ Privilégier une technique non irradiante
+~ Comment appliquer la justification avant un examen irradiant ?
+~ Échographie ou scanner à apport égal : quel choix impose la justification ?
+- Choisir l’examen le plus récent / Augmenter la tension du tube / Laisser le patient décider seul
+
+@ r61-irb-b-doc2
+= PAC en réanimation intubée : prélèvement ? ⇒ Prélèvement profond
+~ Pneumonie grave sous ventilation : comment documenter le germe ?
+~ Patient intubé pour PAC : quel prélèvement respiratoire ?
+- Écouvillon nasal seul / Hémoculture unique à J7 / Crachat spontané
+
+@ r61-mai-w-compl
+= Lupus avec néphropathie active : complément attendu ? ⇒ C3 et C4 bas
+~ Poussée rénale de lupus : que fait le complément ?
+~ Lupus actif : comment évoluent C3 et C4 ?
+- C3 normal, C4 normal / C3 haut, C4 bas / CH50 normal, C3 haut
+
+@ r61-mai-w-titre
+= Anticorps antinucléaires à 1/80 chez un sujet âgé : signification ? ⇒ Faible, souvent non pathologique
+~ AAN faiblement positifs à 75 ans : que conclure ?
+~ Titre d’anticorps antinucléaires à 1/80 : quelle valeur ?
+- Polyarthrite certaine / Urgence néphrologique / Infection virale aiguë
+
+@ r61-ist-m-chan2
+= Chancre syphilitique : délai après le contact ? ⇒ Environ 3 semaines
+~ Combien de temps après le rapport apparaît le chancre syphilitique ?
+~ Incubation de la syphilis primaire ?
+- Environ 3 jours / Environ 1 an / Environ 5 mois
+
+@ r61-spa-w-asas
+= Critères ASAS axiaux : âge maximal du début des lombalgies ? ⇒ 45 ans
+~ Jusqu’à quel âge de début applique-t-on les critères ASAS ?
+~ Lombalgie chronique et spondyloarthrite : âge limite de début selon l’ASAS ?
+- 25 ans / 55 ans / 70 ans
+
+@ r61-sep-ov3-src1
+= Fièvre, colique néphrétique, calcul urétéral, PA {75-90}/{40-50} : urgence ? ⇒ Dérivation des urines
+~ Calcul obstructif, fièvre et hypotension : que faire en urgence ?
+~ Colique néphrétique fébrile en choc : quel geste sauve ?
+- Alphabloquant / Scintigraphie rénale / Néphrectomie première
+
+@ r61-sep3-w-source
+= Choc septique sur pyélonéphrite obstructive : geste urgent ? ⇒ Dérivation des urines
+~ Pyélonéphrite sur obstacle avec choc : que faire en plus des antibiotiques ?
+~ Choc septique urinaire obstructif : comment contrôler la source ?
+- Cystoscopie diagnostique / Irrigation vésicale / Diurétique de l’anse
+
+@ r61-iu-n-ex3
+= PNA encore fébrile à 72 h : examen ? ⇒ Uroscanner
+~ Pyélonéphrite sans amélioration au 3e jour : quelle imagerie ?
+~ Fièvre persistante malgré un antibiotique adapté, PNA : que demander ?
+- Échographie cardiaque / Scintigraphie rénale / IRM lombaire
+
+@ r61-grip-q-dd1
+= Syndrome grippal hors période épidémique : attitude diagnostique ? ⇒ Chercher un autre diagnostic
+~ Tableau de grippe en plein été : que faire ?
+~ Fièvre et courbatures en août, sans épidémie : quelle démarche ?
+- Paracétamol et arrêt de 10 jours / Antibiotique probabiliste / Sérologie grippale
+
+@ r61-epan-f-mec1
+= Adolescent, épanchement mécanique du genou, fragment ostéochondral du condyle : diagnostic ? ⇒ Ostéochondrite disséquante
+~ Genou d’adolescent : fragment d’os et de cartilage détaché, quel nom ?
+~ Genou gonflé d’un jeune sportif, lésion du condyle interne : maladie ?
+- Osgood-Schlatter / Hémophilie / Ostéosarcome
+
+@ r61-epan-w-meca2
+= Épanchement mécanique du genou chez le sportif après torsion : cause ? ⇒ Lésion méniscale
+~ Genou gonflé après une torsion, liquide mécanique : quelle lésion ?
+~ Footballeur, torsion puis épanchement citrin : cause ?
+- Chondrocalcinose / Bursite prérotulienne / Tuberculose articulaire
+
+@ r61-bcm-ov4-cand1
+= Réanimation, chirurgie digestive, voie centrale, fièvre sous antibiotiques larges : diagnostic ? ⇒ Candidémie
+~ Fièvre en réanimation malgré antibiotiques larges et cathéter : quel champignon ?
+~ Opéré du ventre, cathéter central, fièvre rebelle : quelle infection ?
+- Cryptococcose / Mucormycose / Pneumocystose
+
+@ r61-ist-w-vag
+= Leucorrhées grisâtres malodorantes, odeur de poisson pourri : diagnostic ? ⇒ Vaginose bactérienne
+~ Pertes à odeur de poisson : quelle affection ?
+~ Leucorrhées grises, test à la potasse positif : diagnostic ?
+- Vaginite atrophique / Trichomonose / Lichen vulvaire
+
+@ r61-pdig-d-man2
+= Fillette, prurit anal nocturne et vulvite : parasite ? ⇒ Oxyure
+~ Petite fille au prurit anal la nuit : quel ver ?
+~ Vulvite et prurit nocturne d’une enfant : parasite responsable ?
+- Ascaris / Trichine / Douve
+
+@ r61-tbc-w-rx
+= Tuberculose pulmonaire maladie : localisation radiographique typique ? ⇒ Lobes supérieurs
+~ Où la tuberculose maladie siège-t-elle dans le poumon ?
+~ Radiographie : territoire préféré de la tuberculose commune ?
+- Plèvre diaphragmatique / Hiles seuls / Région rétrocardiaque
+
+@ r61-infl-e3-med1
+= Cytokine principale de la synthèse hépatique des protéines inflammatoires ? ⇒ Interleukine 6
+~ Quelle cytokine fait monter la CRP ?
+~ Réaction inflammatoire : quel messager commande le foie ?
+- Interleukine 2 / Interleukine 5 / Érythropoïétine
+
+@ r61-icut-a-fur2
+= Furoncle compliqué de bactériémie : risque principal ? ⇒ Localisations secondaires
+~ Staphylocoque passé dans le sang depuis un furoncle : que craindre ?
+~ Bactériémie sur furoncle : quel danger pour l’os et le cœur ?
+- Syndrome de Lyell / Hémolyse / Psoriasis pustuleux
+
+@ r61-allg-v-alim
+= Allergène alimentaire le plus fréquent chez le nourrisson ? ⇒ Lait de vache
+~ Quel aliment sensibilise le plus les bébés ?
+~ Première allergie alimentaire avant 1 an ?
+- Riz / Blé / Poisson
+
+@ r61-crist-e3-echo1
+= Échographie : liseré hyperéchogène à la surface du cartilage ? ⇒ Double contour de la goutte
+~ Cartilage bordé d’une ligne brillante à l’échographie : quelle image ?
+~ Goutte : quel signe échographique sur le cartilage ?
+- Érosion centrale du cartilage / Synovite Doppler simple / Corps étranger
+
+@ r61-sep3-w-site
+= Sepsis avec érythème et pus au point d’insertion d’un cathéter : site infectieux ? ⇒ Infection de cathéter
+~ Cathéter au point de ponction purulent, patient septique : d’où vient l’infection ?
+~ Quel foyer évoque du pus à l’entrée d’une voie veineuse ?
+- Endocardite native / Sinusite / Cholécystite
+
+@ r61-migr-o-dep2
+= Migrante d’Afrique de l’Ouest : examen à proposer avec tact ? ⇒ Recherche de mutilations sexuelles
+~ Femme migrante d’un pays à risque d’excision : que rechercher ?
+~ Quel examen gynécologique proposer, avec délicatesse, à une femme malienne ?
+- Dosage de l’AMH / Hystéroscopie / Radiographie du bassin
+
+@ r61-fpro-f-cli1
+= Fièvre prolongée : outil simple pour caractériser le profil fébrile ? ⇒ Courbe thermique
+~ Comment objectiver une fièvre au long cours ?
+~ Fièvre prolongée : que faire noter chaque jour au patient ?
+- Agenda du sommeil / Pesée quotidienne / Journal alimentaire
+
+@ r61-ist-ov4-igh1
+= DIU récent, fièvre, douleur à la mobilisation utérine : diagnostic ? ⇒ Infection génitale haute
+~ Pose de DIU, puis fièvre et utérus douloureux : que suspecter ?
+~ Quelle infection complique la pose récente d’un DIU ?
+- Cystite / Perforation colique / Mycose vaginale
+
+@ r61-voy-o-vha1
+= Voyageur né en zone d’endémie : avant le vaccin hépatite A ? ⇒ Sérologie IgG anti-VHA
+~ Avant de vacciner contre l’hépatite A un natif d’Afrique : quel test ?
+~ Comment savoir si un voyageur est déjà immunisé contre l’hépatite A ?
+- Transaminases / Antigène HBs / Biopsie hépatique
+
+@ r61-vasc-n-dif2
+= Orteils pourpres et insuffisance rénale après coronarographie : diagnostic ? ⇒ Emboles de cholestérol
+~ Orteils bleus après un cathétérisme aortique : quelle cause ?
+~ Quel accident fait suite au passage d’une sonde dans une aorte athéromateuse ?
+- Engelures / Syndrome de Raynaud primaire / Endocardite
+
+@ r61-grip-n-pre2
+= Contact grippal fragile : prophylaxie médicamenteuse ? ⇒ Oséltamivir
+~ Résident fragile exposé à la grippe : quel antiviral préventif ?
+~ Grippe en EHPAD : quel médicament en prophylaxie ?
+- Ribavirine / Azithromycine / Ganciclovir
+
+@ r61-mai-f-sys1
+= Maladie auto-immune non spécifique d’organe : cible des autoanticorps ? ⇒ Antigènes ubiquitaires
+~ Lupus : que visent les autoanticorps ?
+~ Maladies auto-immunes systémiques : quel type d’antigène est ciblé ?
+- Peroxydase thyroïdienne / Récepteur de l’acétylcholine / Transglutaminase tissulaire
+
+@ r61-mai-w-syst
+= MAI systémique : terrain le plus fréquent ? ⇒ Femme jeune
+~ Qui est le plus souvent atteint de maladie auto-immune systémique ?
+~ Profil type d’un patient lupique ?
+- Homme jeune / Femme après 80 ans / Nouveau-né
+
+@ r61-gale-o-der1
+= Gale en dermoscopie : signe caractéristique ? ⇒ Image en deltaplane
+~ Quel dessin voit-on au dermatoscope sur un sillon de gale ?
+~ Dermoscopie : quelle image prouve la gale ?
+- Rosette blanche / Lacunes rouges / Feuille d’érable
+
+@ r61-vihi-n-io1
+= VIH : arrêt de la prophylaxie par cotrimoxazole quand ? ⇒ CD4 > 200 durablement
+~ Quand arrêter le cotrimoxazole préventif d’un patient VIH ?
+~ Prophylaxie de la pneumocystose sous antirétroviraux : quelle condition d’arrêt ?
+- CD4 > 50 à un contrôle / Après 6 mois sans fièvre / CD4 > 100 à un contrôle
+
+@ r61-vihi-n-io2
+= Cryptococcose méningée avec HTIC : geste associé ? ⇒ Ponctions lombaires évacuatrices
+~ Cryptococcose méningée hypertensive : comment abaisser la pression du LCS ?
+~ Méningite à cryptocoque et céphalées intenses : quel geste répéter ?
+- Craniectomie décompressive / Acétazolamide seul / Restriction hydrique
+
+@ r61-alim-m-ara2
+= IgE anti-Ara h 2 élevées : signification ? ⇒ Risque de réaction sévère
+~ Arachide : que veut dire un taux élevé d’IgE anti-Ara h 2 ?
+~ Ara h 2 positif chez un enfant : quel danger ?
+- Sensibilisation sans conséquence / Intolérance au gluten / Allergie de contact
+
+@ r61-fimd-w-atb
+= Neutropénie fébrile à haut risque : antibiothérapie probabiliste ? ⇒ Bêtalactamine antipyocyanique IV
+~ Aplasie fébrile à haut risque : quel antibiotique d’emblée ?
+~ Neutropénie profonde et fièvre : que perfuser sans attendre ?
+- Macrolide IV / Pénicilline G IV / Antifongique seul
+
+@ r61-gale-w-trt
+= Gale commune de l’adulte : traitement oral ? ⇒ Ivermectine
+~ Quel comprimé traite la gale ?
+~ Gale de l’adulte : quel antiparasitaire per os ?
+- Praziquantel / Atovaquone / Griséofulvine
+
+@ r61-radp-w-source
+= Rayonnement ionisant d’origine naturelle le plus important en France ? ⇒ Radon
+~ Quel gaz naturel irradie le plus les Français ?
+~ Première source naturelle d’exposition aux rayonnements ?
+- Ozone / Uranium des aliments / Argon de l’air
+
+@ r61-irb-w-reeval-delai
+= Pneumonie traitée en ville : délai de réévaluation clinique ? ⇒ 48 à 72 heures
+~ Quand revoir un patient traité pour pneumonie en ville ?
+~ PAC ambulatoire : après combien de temps juger l’antibiotique ?
+- 12 heures / 7 jours / 3 semaines
+
+@ r61-voy-i-fie2
+= Fièvre au retour du Mali sans rythme régulier : paludisme à falciparum ? ⇒ Possible
+~ Retour du Mali, fièvre irrégulière : le paludisme est-il envisageable ?
+~ Fièvre anarchique au retour d’Afrique : que penser de P. falciparum ?
+- Exclu après 10 jours / Exclu sans splénomégalie / Exclu si diarrhée
+
+@ r61-voy-d-frag2
+= Paludisme d’importation : population de voyageurs la plus touchée ? ⇒ Migrants retournant au pays
+~ Qui rapporte le plus de paludismes en France ?
+~ Paludisme d’importation : quel profil de voyageur ?
+- Randonneurs en altitude / Croisiéristes / Voyageurs d’affaires en Asie
+
+@ r61-ei-d-comp2
+= Endocardite aortique, apparition d’un BAV : complication ? ⇒ Abcès périannulaire
+~ Endocardite et allongement du PR : quelle extension ?
+~ Trouble conductif au cours d’une endocardite aortique : cause ?
+- Embolie pulmonaire / Digitalisation excessive / Rupture de cordage mitral
+
+@ r61-ei-d-comp3
+= Endocardite : fréquence des emboles cérébraux symptomatiques ? ⇒ Environ 25 %
+~ Quelle part des endocardites se complique d’AVC embolique ?
+~ Embolie cérébrale clinique au cours d’une endocardite : fréquence ?
+- Environ 5 % / Environ 45 % / Environ 70 %
+
+@ r61-dia-ov4-endo1
+= Greffe rénale, diarrhée {2-4} semaines, coproculture et EPS négatifs : examen ? ⇒ Coloscopie avec biopsies
+~ Greffé, diarrhée prolongée, selles négatives : quelle étape ?
+~ Diarrhée du transplanté sans germe : comment chercher un CMV digestif ?
+- Traitement antiparasitaire d’épreuve / Fibroscopie bronchique / Test respiratoire au lactose
+
+@ r61-men-w-abces
+= Céphalées, déficit focal progressif, sinusite frontale récente : diagnostic à évoquer ? ⇒ Abcès cérébral
+~ Sinusite, puis hémiparésie et maux de tête : quelle complication ?
+~ Quelle complication intracrânienne suit une sinusite frontale ?
+- Hématome extradural / Tumeur gliale / Névralgie faciale
+
+@ r61-irb-t-phy1
+= Pneumonie communautaire : mécanisme principal ? ⇒ Micro-inhalation oropharyngée
+~ Comment le germe arrive-t-il dans le poumon lors d’une PAC ?
+~ Pneumonie : quelle voie de contamination domine ?
+- Passage transcutané / Translocation digestive / Inoculation par cathéter
+
+@ r61-zoo-o-lym1
+= Érythème migrant isolé de l’adulte (SPILF 2019) : traitement ? ⇒ Doxycycline 7 jours
+~ Lyme au stade d’érythème migrant : quel antibiotique ?
+~ Érythème migrant : molécule et durée ?
+- Ciprofloxacine 3 jours / Pénicilline G IV 14 jours / Doxycycline 2 mois
+
+@ r61-migr-a-dep3
+= Migrant fébrile de retour d’une zone d’endémie palustre : examen urgent ? ⇒ Frottis-goutte épaisse
+~ Fièvre chez un migrant arrivé d’Afrique centrale : quel test sans délai ?
+~ Comment écarter un paludisme en urgence ?
+- Hémoculture sur milieu fongique / Myélogramme / Sérologie du paludisme
+
+@ r61-ist-ov4-dep1
+= Femme de {15-25} ans, sexuellement active : dépistage d’IST à proposer ? ⇒ PCR sur auto-prélèvement vaginal
+~ Jeune femme de 20 ans : comment dépister Chlamydia ?
+~ Dépistage opportuniste avant 26 ans : quel test ?
+- Examen direct au microscope / Sérologie de l’herpès / Biopsie du col
+
+@ r61-polyr-ov4-das1
+= PR sous méthotrexate, DAS28 à {5,3-6,0} : interprétation ? ⇒ Activité forte
+~ DAS28 supérieur à 5,1 : quel niveau d’activité de la PR ?
+~ PR traitée, DAS28 à 5,6 : comment la juger ?
+- Activité minime / Réponse complète / Activité indéterminée
+
+@ r61-polyr-w-das
+= Score d’activité de la PR intégrant articulations douloureuses, gonflées et VS ou CRP ? ⇒ DAS28
+~ Quel score combine 28 articulations et l’inflammation dans la PR ?
+~ Suivi d’une PR : quel score d’activité calculer ?
+- ASDAS / Score de Lequesne / Indice de Karnofsky
+
+@ r61-zoo-w-past
+= Morsure de chat, douleur et inflammation locale en moins de 24 h : diagnostic ? ⇒ Pasteurellose
+~ Main rouge et douloureuse 6 heures après une morsure de chat : infection ?
+~ Quelle infection se déclare en quelques heures après une morsure ?
+- Rage / Tularémie / Leptospirose
+
+@ r61-pdig-i-sol1
+= Épilepsie acquise en pays d’endémie : parasitose en cause ? ⇒ Cysticercose
+~ Adulte d’Amérique latine, première crise d’épilepsie : quel parasite ?
+~ Quelle parasitose cérébrale est liée au ténia du porc ?
+- Paludisme / Trichinose / Bilharziose urinaire
+
+@ r61-fimd-f-pe1
+= Neutropénie fébrile après chimiothérapie : porte d’entrée digestive à examiner ? ⇒ Mucite buccale
+~ Aplasique fébrile : que regarder dans la bouche ?
+~ Neutropénie fébrile : quelle lésion digestive haute chercher ?
+- Aphte commissural ancien / Tartre / Langue géographique
+
+@ r61-spa-b-ext2
+= Spondylarthrite ankylosante : atteinte cardiaque classique ? ⇒ Insuffisance aortique
+~ Quelle valvulopathie accompagne la spondylarthrite ankylosante ?
+~ Spondylarthrite ancienne avec souffle diastolique : lésion ?
+- Rétrécissement pulmonaire / Prolapsus mitral / Communication interauriculaire
+
+@ r61-icut-w-dhd
+= Érysipèle avec nécrose, crépitation et douleur intense : diagnostic ? ⇒ Dermohypodermite nécrosante
+~ Placard rouge avec nécrose et crépitants : quel diagnostic ?
+~ Quelle infection des parties molles crépite et menace la vie ?
+- Phlébite superficielle / Zona nécrotique / Panniculite
+
+@ r61-icut-w-face
+= Cellulite d’origine dentaire avec trismus et dysphagie : risque ? ⇒ Extension cervicale et médiastinale
+~ Infection dentaire et bouche qui ne s’ouvre plus : que redouter ?
+~ Vers où s’étend une cellulite de dents mandibulaires ?
+- Extension orbitaire bénigne / Paralysie laryngée isolée / Otite moyenne
+
+@ r61-eaux-a-pol2
+= Eau du robinet : contaminant lié aux canalisations anciennes ? ⇒ Plomb
+~ Vieilles tuyauteries : quel métal dans l’eau ?
+~ Quel toxique libèrent les canalisations d’immeubles anciens ?
+- Mercure / Chlore / Pesticides
+
+@ r61-infl-w-crp
+= Marqueur inflammatoire qui s’élève le plus vite (6-8 h) ? ⇒ CRP
+~ Quelle protéine monte quelques heures après une agression ?
+~ Inflammation débutante : quel dosage est le plus précoce ?
+- Ferritine / Transferrine / Complément C3
+
+@ r61-ainf-f-cl1
+= Métronidazole : classe d’antibiotiques ? ⇒ Nitro-imidazolés
+~ À quelle famille appartient le métronidazole ?
+~ Quelle classe d’antibiotiques agit sur les anaérobies et l’amibe ?
+- Sulfamides / Aminosides / Cyclines
+
+@ r61-radp-w-princ
+= Principe de radioprotection imposant le bénéfice supérieur au risque ? ⇒ Justification
+~ Peser l’intérêt d’un scanner contre son risque : quel principe ?
+~ Quel principe interdit un examen irradiant inutile ?
+- Compensation / Équité / Traçabilité
+
+@ r61-irb-ov4-legio1
+= Tabagisme, pneumonie, diarrhée, natrémie à {124-130} mmol/L : examen ciblé ? ⇒ Antigénurie Legionella
+~ Pneumonie, diarrhée et hyponatrémie : quel test urinaire ?
+~ Fumeur confus avec pneumopathie et sodium bas : quel examen ?
+- Test de la sueur / Sérologie grippale / Antigène cryptococcique
+
+@ r61-irb-w-micro-ville
+= Pneumonie sans gravité traitée en ville : examens microbiologiques ? ⇒ Pas d’examen
+~ PAC simple à domicile : faut-il un prélèvement ?
+~ Pneumonie ambulatoire : quel examen bactériologique prescrire ?
+- ECBC pour tous / PCR multiplex pour tous / Écouvillon de gorge
+
+@ r61-fimd-i-pat2
+= Neutropénie de 15 jours, fièvre persistante sous antibiotiques : agents ? ⇒ Champignons
+~ Aplasie longue, fièvre malgré les antibiotiques : quels agents ?
+~ Neutropénie prolongée : quelle infection non bactérienne craindre ?
+- Mycoplasmes / Helminthes / Rickettsies
+
+@ r61-ist-w-chancre
+= Chancre syphilitique : caractéristique à la palpation ? ⇒ Induré et indolore
+~ Que sent-on en palpant un chancre syphilitique ?
+~ Chancre de la syphilis : que donne la palpation ?
+- Souple et prurigineux / Fluctuant et chaud / Friable et hémorragique
+
+@ r61-infl-i-cin2
+= Inflammation aiguë : meilleur marqueur de suivi ? ⇒ CRP
+~ Quel dosage suivre pendant une inflammation aiguë ?
+~ Quelle protéine reflète le mieux l’évolution d’une infection ?
+- Orosomucoïde / Ferritine / Électrophorèse
+
+@ r61-icut-i-cel2
+= Cellulite cervico-faciale diffuse : prise en charge ? ⇒ Urgence chirurgicale
+~ Cellulite du cou qui diffuse : que faire ?
+~ Quel traitement ne supporte aucun retard dans la cellulite cervicale diffuse ?
+- Corticoïdes oraux / Bains de bouche / Kinésithérapie
+
+@ r61-grip-q-dd2
+= Syndrome grippal avec éruption et ulcérations buccales après rapport à risque : diagnostic ? ⇒ Primo-infection VIH
+~ Fièvre, éruption et ulcères buccaux 3 semaines après un rapport : cause ?
+~ Quel virus mime une grippe après une exposition sexuelle ?
+- Zona / Oreillons / Dengue
+
+@ r61-grip-w-ddx
+= Syndrome pseudo-grippal au retour d’Afrique subsaharienne : diagnostic à éliminer ? ⇒ Paludisme
+~ Fièvre et courbatures au retour du Cameroun : que chercher d’abord ?
+~ Pseudo-grippe du voyageur : quel diagnostic peut tuer ?
+- Hépatite A / Schistosomiase chronique / Rhinovirus
+
+@ r61-ainf-i-gri2
+= Grippe grave hospitalisée au 5e jour : oseltamivir ? ⇒ Oui, sans limite de délai
+~ Grippe sévère vue tard : donner l’oseltamivir ?
+~ Patient en réanimation, grippe depuis 5 jours : quel choix antiviral ?
+- Non, remplacé par la ribavirine / Oui, après la culture virale / Non, amantadine préférée
+
+@ r61-prov-d-des2
+= Hémolyse mécanique sur prothèse : test de Coombs ? ⇒ Négatif
+~ Schizocytes sur valve mécanique : que montre le Coombs ?
+~ Fuite paraprothétique hémolysante : résultat du test à l’antiglobuline ?
+- Positif après réchauffement / Positif anti-D / Faiblement positif IgA
+
+@ r61-prov-d-des3
+= Fuite paraprothétique mitrale : examen qui la précise ? ⇒ ETO
+~ Suspicion de fuite autour d’une prothèse mitrale : quel examen ?
+~ Comment localiser une désinsertion de prothèse mitrale ?
+- Échographie abdominale / Scintigraphie myocardique / Mesure du BNP
+
+@ r61-dimm-i-adu3
+= Méningococcies récidivantes chez l’adulte : déficit à rechercher ? ⇒ Déficit en complément
+~ Deux méningites à méningocoque chez un adulte : quel déficit ?
+~ Infections à Neisseria répétées : que doser ?
+- Hypogammaglobulinémie transitoire / Granulomatose septique / Déficit en IgE
+
+@ lot-181-05
+= Principe de sécurité sanitaire fondé sur l’analyse bénéfice-risque d’un produit ? ⇒ Principe d’évaluation
+~ Peser bénéfices et risques d’un produit de santé : quel principe ?
+~ Quel principe de sécurité sanitaire repose sur l’expertise du rapport bénéfice-risque ?
+- Principe de solidarité / Principe d’indépendance / Principe de subsidiarité
+
+@ r61-fpro-w-clin
+= Fièvre prolongée : signe d’examen à rechercher de façon répétée ? ⇒ Souffle cardiaque nouveau
+~ Fièvre prolongée : que réécouter à chaque visite ?
+~ Patient fébrile depuis un mois : quel signe cardiaque guetter ?
+- Bruits intestinaux / Réflexe cornéen / Force de préhension
+
+@ r61-voy-o-fhv2
+= Fièvre hémorragique virale : délai maximal après le retour ? ⇒ 21 jours
+~ Jusqu’à combien de jours après le retour penser à Ebola ?
+~ Incubation maximale d’une fièvre hémorragique virale ?
+- 5 jours / 45 jours / 60 jours
+
+@ r61-voy-t-typ2
+= Typhoïde : examen diagnostique de référence ? ⇒ Hémocultures
+~ Quel examen isole Salmonella Typhi ?
+~ Fièvre en plateau au retour d’Inde : quel prélèvement ?
+- Test respiratoire / Biopsie cutanée / Intradermoréaction
+
+@ r61-grip-w-trans
+= Patient grippal hospitalisé : précautions complémentaires ? ⇒ Précautions gouttelettes
+~ Grippe à l’hôpital : quel type de précautions ?
+~ Entrer dans la chambre d’un grippé : quelles précautions ?
+- Précautions entériques / Précautions standard seules / Quarantaine de 14 jours
+
+@ r61-remg-l-bio2
+= Bioterrorisme : finalité ? ⇒ Créer la peur
+~ Que cherche avant tout un acte bioterroriste ?
+~ But principal du bioterrorisme ?
+- Dépolluer un site / Obtenir un brevet / Immuniser la population
+
+@ r61-icut-a-fol2
+= Folliculite : évolution profonde caractéristique ? ⇒ Furoncle
+~ Folliculite qui s’enfonce dans le derme : que devient-elle ?
+~ Quelle complication suit l’infection profonde d’un follicule ?
+- Kyste épidermique / Ecthyma / Molluscum
+
+@ r61-icut-a-frx2
+= Furonculose : prélèvement de dépistage clé ? ⇒ Écouvillon nasal
+~ Furoncles à répétition : où rechercher le portage ?
+~ Quel prélèvement cherche un réservoir de staphylocoque ?
+- Coproculture / Ponction veineuse / Prélèvement de gorge isolé
+
+@ r61-icut-a-imp3
+= Impétigo streptococcique, œdèmes et HTA 3 semaines après : diagnostic ? ⇒ Glomérulonéphrite post-streptococcique
+~ Urines foncées et œdèmes après un impétigo : quelle maladie du rein ?
+~ Quelle complication rénale suit une infection cutanée streptococcique ?
+- Lithiase / Syndrome hémolytique et urémique / Néphropathie lupique
+
+@ r61-icut-e3-fur1
+= Furoncle centro-facial manipulé : complication grave ? ⇒ Staphylococcie maligne de la face
+~ Presser un furoncle de la lèvre : que risque-t-on ?
+~ Pourquoi ne pas manipuler un furoncle du visage ?
+- Cicatrice chéloïde du dos / Zona facial / Sinusite chronique
+
+@ r61-icut-e3-cel1
+= Cellulite dentaire : facteur favorisant la diffusion ? ⇒ Prise d’AINS
+~ Quel médicament favorise l’extension d’une cellulite dentaire ?
+~ Infection dentaire devenue diffuse : quelle prise médicamenteuse chercher ?
+- Prise de paracétamol / Prise de fluor / Prise d’amoxicilline
+
+@ r61-voy-w-fragile
+= Voyageur à risque particulier de paludisme grave ? ⇒ Femme enceinte
+~ Quel voyageur risque un paludisme grave ?
+~ Séjour en zone palustre : chez qui la maladie est-elle sévère ?
+- Groupe sanguin O / Voyageur sous doxycycline / Étudiant de 20 ans
+
+@ r61-epan-i-art1
+= Arthralgies diffuses, examen et imagerie normaux : cause principale ? ⇒ Fibromyalgie
+~ Douleurs articulaires partout, bilan normal : quelle cause fréquente ?
+~ Polyarthralgies sans synovite ni anomalie : diagnostic principal ?
+- Lupus / Chondrocalcinose / Hémochromatose
+
+@ r61-epan-i-art3
+= Arthralgies chez une femme traitée pour cancer du sein : médicament ? ⇒ Inhibiteur de l’aromatase
+~ Douleurs articulaires après un cancer du sein : quel traitement en cause ?
+~ Hormonothérapie du sein et raideurs : quelle classe ?
+- Bisphosphonate / Anti-HER2 / Antiémétique
+
+@ r61-ist-t-ighc2
+= Syndrome de Fitz-Hugh-Curtis : de quoi s’agit-il ? ⇒ Périhépatite
+~ Quel organe est enflammé dans le syndrome de Fitz-Hugh-Curtis ?
+~ Adhérences en cordes de violon sous le diaphragme : quelle affection ?
+- Péricardite / Pancréatite / Cystite
+
+@ r61-ist-ov4-gono1
+= Écoulement urétral purulent abondant {2-5} jours après un rapport : germe ? ⇒ Gonocoque
+~ Urétrite purulente après 3 jours d’incubation : quelle bactérie ?
+~ Goutte de pus au méat peu après un rapport : germe ?
+- Treponema pallidum / Ureaplasma urealyticum / Haemophilus ducreyi
+
+@ r61-orei-y2-cf1
+= Oreillons : examen de confirmation privilégié ? ⇒ RT-PCR salivaire
+~ Oreillons : quel prélèvement confirme le diagnostic ?
+~ Parotidite chez un vacciné : quel test demander ?
+- Amylase urinaire / Culture bactérienne de salive / Échographie parotidienne
+
+@ edn-198-prevalence
+= Prévalence de la goutte chez l’adulte en France ? ⇒ Environ 1 %
+~ Combien d’adultes français ont la goutte ?
+~ Goutte : fréquence en France ?
+- Environ 5 % / Environ 0,1 % / Environ 15 %
+
+@ r61-fimd-w-porte
+= Neutropénie fébrile : porte d’entrée liée au matériel ? ⇒ Cathéter veineux central
+~ Aplasique fébrile : quel dispositif suspecter d’abord ?
+~ Quel matériel implanté infecte souvent les patients d’oncologie ?
+- Lentilles de contact / Prothèse dentaire / Capteur de glycémie
+
+@ r61-spa-w-uveite
+= Œil rouge douloureux dans une spondyloarthrite : diagnostic à évoquer ? ⇒ Uvéite antérieure aiguë
+~ Spondyloarthrite et œil rouge soudain : quelle atteinte ?
+~ Quelle maladie de l’œil accompagne la spondyloarthrite ?
+- Épisclérite allergique / Rétinopathie / Cataracte
+
+@ lot-181-06
+= Agir sans attendre la certitude scientifique d’un risque grave : quel principe ? ⇒ Principe de précaution
+~ Danger grave possible, preuves incomplètes : quel principe appliquer ?
+~ Quel principe fait agir avant la certitude ?
+- Principe de réparation / Principe de proportionnalité / Principe de neutralité
+
+@ lot-181-12
+= Vigilance des incidents liés aux dispositifs médicaux ? ⇒ Matériovigilance
+~ Pompe à perfusion défaillante : quelle vigilance alerter ?
+~ Incident avec une prothèse : à quelle vigilance le déclarer ?
+- Addictovigilance / Cosmétovigilance / Hémovigilance
+
+@ r61-secs-a-tox2
+= Toxicovigilance : structures de réponse téléphonique à l’urgence ? ⇒ Centres antipoison
+~ Ingestion toxique à domicile : quel centre appeler pour un avis ?
+~ Toxicovigilance : qui répond au téléphone jour et nuit ?
+- Laboratoires pharmaceutiques / Agences régionales de santé / Mairies
+
+@ r61-ainf-w-classes
+= Ceftriaxone : classe d’antibiotiques ? ⇒ Céphalosporine de 3e génération
+~ À quelle famille appartient la ceftriaxone ?
+~ Quel type d’antibiotique est la ceftriaxone ?
+- Pénicilline M / Macrolide / Céphalosporine de 1re génération
+
+@ r61-prov-w-desins
+= Désinsertion de prothèse : signe biologique d’hémolyse ? ⇒ Haptoglobine effondrée
+~ Valve qui fuit et hémolyse : quel dosage le prouve ?
+~ Hémolyse intravasculaire sur prothèse : quelle anomalie sanguine ?
+- Bilirubine basse / LDH basses / Hémoglobine élevée
+
+@ r61-gale-c-tr2
+= Gale, première infestation : durée d’incubation ? ⇒ ≈ 3 semaines
+~ Combien de temps après le contact la gale démange-t-elle ?
+~ Première gale : incubation habituelle ?
+- ≈ 1 semaine / ≈ 3 mois / ≈ 12 heures
+
+@ r61-pdig-i-ami1
+= Abcès amibien traité par métronidazole : relais ? ⇒ Tiliquinol-tilbroquinol
+~ Après le métronidazole, quel amœbicide de contact ?
+~ Amibiase tissulaire traitée : comment éliminer les kystes digestifs ?
+- Mébendazole / Nitazoxanide / Atovaquone
+
+@ r61-pdig-i-ami2
+= Abcès amibien du foie : indication du drainage percutané ? ⇒ Abcès volumineux menaçant de se rompre
+~ Quand ponctionner un abcès amibien du foie ?
+~ Abcès amibien : quelle situation impose un drainage ?
+- Sérologie amibienne positive / Abcès unique de 2 cm / Transaminases élevées
+
+@ r61-secs-i-add3
+= Suspicion de soumission chimique : réseau mobilisé ? ⇒ Addictovigilance
+~ Drogue versée dans un verre : quelle vigilance prévenir ?
+~ Soumission chimique : quel réseau d’expertise ?
+- Réactovigilance / Biovigilance / Infectiovigilance
+
+@ r61-infl-l-med2
+= Prostaglandines et leucotriènes : origine ? ⇒ Acide arachidonique
+~ De quel lipide dérivent les prostaglandines ?
+~ Quel précurseur membranaire donne les leucotriènes ?
+- Acide palmitique / Tyrosine / Glycogène
+
+@ r61-orei-e3-ttt1
+= Orchite ourlienne : traitement ? ⇒ Symptomatique : antalgiques et suspensoir
+~ Testicule gonflé après des oreillons : comment traiter ?
+~ Orchite des oreillons : quelle prise en charge ?
+- Corticoïdes et chirurgie / Vaccination immédiate / Ponction testiculaire
+
+@ r61-orei-traitement
+= Traitement des oreillons non compliqués ? ⇒ Symptomatique
+~ Enfant avec oreillons : que prescrire ?
+~ Parotidite ourlienne simple : quel traitement ?
+- Immunoglobulines / Azithromycine / Drainage de la parotide
+
+@ r61-pdig-i-crs2
+= Diarrhée chronique d’un patient VIH, EPS standard négatif : conduite ? ⇒ Recherche spécifique de Cryptosporidium
+~ Patient VIH, diarrhée chronique, selles standard négatives : que demander ?
+~ EPS négatif chez un immunodéprimé diarrhéique : étape suivante ?
+- Arrêt des antirétroviraux / Régime sans gluten / Recherche de Giardia par sérologie
+
+@ r61-orei-a-evo3
+= Après des oreillons : immunité ? ⇒ Durable
+~ Peut-on refaire les oreillons ?
+~ Oreillons guéris : combien de temps est-on protégé ?
+- Limitée à 5 ans / Présente chez l’enfant seul / Limitée à une saison
+
+@ r61-orei-evolution
+= Évolution habituelle d’une parotidite ourlienne non compliquée ? ⇒ Guérison spontanée en 10 jours
+~ Comment évoluent des oreillons simples ?
+~ Parotidite ourlienne : en combien de temps guérit-elle ?
+- Guérison en 3 mois / Fibrose de la glande / Lithiase salivaire
+
+@ r61-icut-i-exa2
+= Cellulite cervicale diffuse : imagerie ? ⇒ Scanner cervico-thoracique injecté
+~ Cellulite du cou étendue : comment chercher une médiastinite ?
+~ Quelle imagerie avant d’opérer une cellulite cervicale ?
+- Panoramique dentaire seul / Scintigraphie / Échographie thyroïdienne
+
+@ lot-181-22
+= Agence de sécurité sanitaire de l’alimentation, de l’environnement et du travail ? ⇒ Anses
+~ Quelle agence évalue les risques de l’alimentation et du travail ?
+~ Aliments, environnement, travail : quelle agence sanitaire ?
+- INCa / Agence de la biomédecine / ATIH
+
+@ r61-secs-c-abm2
+= Registre national des refus de prélèvement : géré par ? ⇒ Agence de la biomédecine
+~ Refuser le don d’organes : quelle agence tient le registre ?
+~ À quelle agence envoyer son refus de prélèvement ?
+- Santé publique France / Préfecture / Assurance maladie
+
+@ r61-migr-a-dep2
+= Migrant devant recevoir des corticoïdes : risque parasitaire ? ⇒ Anguillulose maligne
+~ Corticoïdes chez un migrant non déparasité : quel danger ?
+~ Quelle parasitose devient mortelle sous corticoïdes ?
+- Ascaridiose / Oxyurose / Bilharziose urinaire
+
+@ r61-gale-a-pou2
+= Pou de corps : où vit-il ? ⇒ Coutures des vêtements
+~ Où trouve-t-on le pou de corps ?
+~ Personne sans abri infestée : où chercher les poux ?
+- Sourcils / Paume des mains / Ongles
+
+@ lot-181-07
+= Principe imposant aux experts une déclaration publique d’intérêts ? ⇒ Principe d’impartialité
+~ Déclarer ses liens d’intérêts : quel principe ?
+~ Expert sanitaire sans conflit d’intérêts : quel principe ?
+- Principe de réversibilité / Principe de transparence / Principe de subsidiarité
+
+@ lot-181-08
+= Principe imposant de rendre publiques les décisions et leurs motifs ? ⇒ Principe de transparence
+~ Publier décisions et comptes rendus d’experts : quel principe ?
+~ Rendre accessibles les motifs d’une décision sanitaire : quel principe ?
+- Principe de prévention / Principe de confidentialité / Principe d’urgence
+
+@ lot-181-13
+= Vigilance des dispositifs médicaux de diagnostic in vitro (réactifs) ? ⇒ Réactovigilance
+~ Réactif de laboratoire défectueux : quelle vigilance ?
+~ Test de diagnostic erroné : quelle vigilance alerter ?
+- Pharmacovigilance / Biovigilance / Identitovigilance
+
+@ lot-181-14
+= Vigilance des effets indésirables des produits cosmétiques ? ⇒ Cosmétovigilance
+~ Eczéma dû à une crème de beauté : quelle vigilance ?
+~ Effet indésirable d’un maquillage : quelle vigilance ?
+- Pharmacovigilance / Réactovigilance / Toxicovigilance
+
+@ lot-181-18
+= Structures assurant la toxicovigilance ? ⇒ Centres antipoison
+~ Qui recueille les cas d’intoxication en France ?
+~ Toxicovigilance : quels centres ?
+- CIRE / CLAT / Pharmacies de garde
+
+@ lot-181-19
+= Agence chargée de la nutrivigilance (compléments alimentaires) ? ⇒ Anses
+~ Boisson énergisante et malaise : à quelle agence le signaler ?
+~ Complément alimentaire : quelle agence surveille ses effets ?
+- Agence de la biomédecine / DGCCRF / EFSA
+
+@ lot-181-20
+= Vigilance des organes, tissus et cellules à usage thérapeutique ? ⇒ Biovigilance
+~ Infection après une greffe de cornée : quelle vigilance ?
+~ Greffon contaminé : quelle vigilance ?
+- Pharmacovigilance / Réactovigilance / Nutrivigilance
+
+@ r61-secs-a-bio2
+= Biovigilance : agence responsable ? ⇒ Agence de la biomédecine
+~ Incident lié à un greffon : quelle agence prévenir ?
+~ Quelle agence gère la surveillance des organes et tissus greffés ?
+- Établissement français du sang / HAS / INCa
+
+@ r61-secs-a-imp2
+= Loi renforçant l’impartialité de l’expertise après le Mediator : année ? ⇒ 2011
+~ Après le Mediator, quelle année la loi a-t-elle encadré les liens d’intérêts ?
+~ Loi Bertrand sur la sécurité du médicament : quelle année ?
+- 2005 / 2009 / 2019
+
+@ r61-secs-a-imp3
+= Déclarations publiques d’intérêts des experts : site ? ⇒ DPI-Santé
+~ Où lire les liens d’intérêts d’un expert ?
+~ Site public des déclarations d’intérêts : lequel ?
+- Mon espace santé / Vidal / Transparence des marchés
+
+@ r61-secs-a-mat2
+= Rupture d’un implant mammaire : vigilance ? ⇒ Matériovigilance
+~ Prothèse mammaire rompue : quelle vigilance ?
+~ Implant qui casse : à quel système le signaler ?
+- Hémovigilance / Cosmétovigilance / Addictovigilance
+
+@ r61-secs-a-mat3
+= Incident grave avec une pompe à perfusion à l’hôpital : circuit de déclaration ? ⇒ Correspondant local puis ANSM
+~ Pompe à perfusion en panne avec dommage : qui avertir ?
+~ Matériovigilance à l’hôpital : quel est le circuit ?
+- Police puis préfet / Pharmacien de ville / Patient directement
+
+@ r61-secs-a-nut2
+= Hépatite après un complément alimentaire : agence de vigilance ? ⇒ Anses
+~ Hépatite et gélules minceur : quelle agence alerter ?
+~ Nutrivigilance : quelle agence la pilote ?
+- Santé publique France / DGCCRF / Agence de l’eau
+
+@ r61-secs-a-pre3
+= Principe de précaution : texte constitutionnel ? ⇒ Charte de l’environnement
+~ Quel texte de 2005 inscrit la précaution dans la Constitution ?
+~ D’où vient la valeur constitutionnelle du principe de précaution ?
+- Déclaration de Genève / Loi de bioéthique / Code du travail
+
+@ r61-secs-a-rea2
+= Test de dépistage VIH donnant un faux négatif lié au réactif : vigilance ? ⇒ Réactovigilance
+~ Sérologie VIH faussement négative par défaut du kit : quelle vigilance ?
+~ Faux négatif dû au réactif : à quelle vigilance le déclarer ?
+- Pharmacovigilance / Infectiovigilance / Biovigilance
+
+@ r61-secs-a-tra2
+= Principe de transparence en sécurité sanitaire : finalité ? ⇒ Permettre le débat public
+~ Pourquoi publier les avis des agences sanitaires ?
+~ Transparence des décisions sanitaires : dans quel but ?
+- Diminuer les impôts / Alléger les dossiers / Protéger les experts
+
+@ r61-orei-a-tt2
+= Oreillons : éviction de la collectivité recommandée jusqu’à ? ⇒ 9 jours après la parotidite
+~ Combien de temps isoler un enfant avec oreillons ?
+~ Oreillons : durée d’éviction scolaire ?
+- 3 jours après la parotidite / 21 jours après / 14 jours après la fièvre
+
+@ r61-orei-a-evo2
+= Épidémies récentes d’oreillons : population typique ? ⇒ Jeunes adultes en collectivité
+~ Qui est touché par les foyers actuels d’oreillons ?
+~ Oreillons : dans quel groupe surviennent les épidémies récentes ?
+- Agriculteurs / Enfants de 2 ans vaccinés récemment / Voyageurs en croisière
+
+@ r61-orei-a-exa2
+= Méningite ourlienne : aspect du LCS ? ⇒ Liquide clair lymphocytaire
+~ Que montre la ponction lombaire d’une méningite ourlienne ?
+~ Oreillons et raideur de nuque : quel aspect du LCS ?
+- Liquide xanthochromique / Liquide à éosinophiles / Liquide trouble à cocci
+
+@ r61-orei-a-exa3
+= Oreillons : amylasémie élevée, signification ? ⇒ Atteinte salivaire
+~ Amylase haute pendant des oreillons : d’où vient-elle ?
+~ Oreillons sans douleur abdominale, amylasémie élevée : que conclure ?
+- Occlusion intestinale / Erreur de laboratoire / Ulcère perforé
+
+@ r61-orei-examens
+= Quand demander des examens dans une suspicion d’oreillons ? ⇒ Forme atypique ou compliquée
+~ Oreillons : dans quels cas faire un bilan ?
+~ Parotidite chez un vacciné ou compliquée : quand confirmer par un test ?
+- À chaque cas du foyer / Après guérison / Avant tout antalgique
+
+@ r61-remg-a-bio3
+= Charbon d’inhalation : signe radiologique évocateur ? ⇒ Élargissement médiastinal
+~ Radiographie d’un charbon pulmonaire : que voit-on ?
+~ Fièvre et détresse après inhalation de spores : quel signe au cliché ?
+- Miliaire / Opacité ronde isolée / Fractures costales
+
+@ r61-remg-a-bio4
+= Bioterrorisme catégorie C : type d’agents ? ⇒ Agents émergents manipulables
+~ Quels agents forment la catégorie C du bioterrorisme ?
+~ Hantavirus, virus Nipah : quel type d’agents de bioterrorisme ?
+- Agents sans danger / Agents chimiques de guerre / Agents alimentaires courants
+
+@ r61-remg-charbon
+= Médiastinite hémorragique avec élargissement médiastinal après enveloppe suspecte ? ⇒ Charbon d’inhalation
+~ Lettre poudreuse, puis fièvre et médiastin élargi : maladie ?
+~ Quelle infection par spores élargit le médiastin ?
+- Tularémie cutanée / Coqueluche / Botulisme

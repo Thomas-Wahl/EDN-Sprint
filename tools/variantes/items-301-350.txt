@@ -29110,3 +29110,1299 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Malades chroniques : combien sur cent suivent bien leur traitement ?
 ~ OMS : taux d’observance dans les pays développés ?
 ~ Observance au long cours : quelle proportion de patients ?
+
+@ r61-tcut-o-cbc2
+= Carcinome basocellulaire nodulaire : traitement de référence ? ⇒ Exérèse avec marges adaptées
+~ Carcinome basocellulaire nodulaire : que proposer en premier ?
+~ Nodule perlé basocellulaire : quel traitement de choix ?
+- Radiothérapie de l’aire ganglionnaire / Immunothérapie anti-PD-1 / Corticoïde local puissant
+
+@ r61-tcut-o-cec2
+= Carcinome cutané à risque de métastases ganglionnaires ? ⇒ Épidermoïde
+~ Quel cancer de la peau peut envahir les ganglions ?
+~ Carcinome cutané lymphophile : lequel ?
+- Basocellulaire sclérodermiforme / Kératoacanthome régressif / Basocellulaire pigmenté
+
+@ r61-tcut-o-ka2
+= Kératose actinique isolée : traitement de référence ? ⇒ Cryothérapie
+~ Une seule kératose actinique : que faire ?
+~ Lésion précancéreuse isolée du visage : quel traitement ?
+- Chimiothérapie systémique / Antifongique local / Biopsie puis curage ganglionnaire
+
+@ r61-tovr-fonctionnel
+= Kyste ovarien uniloculaire anéchogène de 4 cm : conduite ? ⇒ Échographie à 3 mois
+~ Kyste de l’ovaire de 4 cm, liquide pur, une loge : que faire ?
+~ Kyste ovarien d’allure fonctionnelle : quelle conduite ?
+- Annexectomie programmée / Antibiotiques 14 jours / IRM pelvienne en urgence
+
+@ r61-iatr-e-start1
+= Absence de statine après un infarctus : type de prescription inappropriée ? ⇒ Insuffisance de traitement
+~ Infarctus sans statine à la sortie : quel défaut de prescription ?
+~ Traitement utile oublié : comment nommer cette erreur ?
+- Interaction médicamenteuse / Surdosage / Automédication
+
+@ r61-iatr-e-stopp1
+= Outil de détection des prescriptions inappropriées chez le sujet âgé ? ⇒ Critères STOPP/START
+~ Ordonnance du sujet âgé : quel outil repère les erreurs ?
+~ Quels critères pour revoir les prescriptions en gériatrie ?
+- Échelle ADL de Katz / Score MMSE / Grille AGGIR
+
+@ lot-320-04
+= Quelle immunoglobuline monoclonale caractérise la maladie de Waldenström ? ⇒ IgM
+~ Waldenström : quel type d’immunoglobuline ?
+~ Pic monoclonal de la maladie de Waldenström : quel isotype ?
+- IgD / Chaînes légères kappa isolées / Chaînes lourdes alpha
+
+@ r61-mb-b-img1
+= Traumatisme d’un membre : règle des radiographies ? ⇒ Deux incidences, articulations adjacentes
+~ Membre traumatisé : comment demander les radiographies ?
+~ Quelle règle pour radiographier un os long cassé ?
+- Clichés comparatifs systématiques / Scanner injecté / Un cliché en charge
+
+@ r61-tc-d-img1
+= TC léger : Glasgow 14 à 2 h : imagerie ? ⇒ Scanner immédiat
+~ Traumatisme crânien, Glasgow 14 à la 2e heure : que faire ?
+~ Choc à la tête, Glasgow à 14 après 2 heures : quelle imagerie ?
+- Scanner à J3 / Écho-Doppler cervical / Fond d’œil
+
+@ r61-thx-b-rx1
+= Pneumothorax : signe radiographique ? ⇒ Ligne pleurale viscérale
+~ Radio de pneumothorax : que cherche-t-on ?
+~ Quel signe radiologique prouve un pneumothorax ?
+- Lignes B de Kerley / Émoussement du cul-de-sac / Silhouette cardiaque en sabot
+
+@ r61-thx-b-rx3
+= Pneumothorax avec déviation médiastinale controlatérale : signification ? ⇒ Compression
+~ Pneumothorax qui pousse le médiastin : que signifie ce signe ?
+~ Médiastin refoulé du côté opposé : que craindre ?
+- Chronicité / Fibrose pulmonaire / Guérison en cours
+
+@ r61-trau-e-pelv1
+= Traumatisé, fracture du bassin instable suspectée : geste préhospitalier ? ⇒ Ceinture pelvienne
+~ Bassin instable sur les lieux de l’accident : quel geste ?
+~ Que poser sur un traumatisé au bassin fracturé ?
+- Garrot de cuisse / Collier cervical seul / Matelas chauffant
+
+@ r61-ira-d-dia1
+= Hémodialyse : principe d’épuration des solutés ? ⇒ Diffusion
+~ Comment l’hémodialyse épure-t-elle l’urée ?
+~ Hémodialyse : quel phénomène physique retire les solutés ?
+- Filtration par gravité / Électrophorèse / Transport actif
+
+@ lot-305-03
+= Nombre de nouveaux cancers de l’œsophage par an en France ? ⇒ Environ 5 000
+~ Cancer de l’œsophage : combien de cas par an en France ?
+~ Incidence annuelle du cancer œsophagien en France ?
+- Environ 1 000 / Environ 20 000 / Environ 100 000
+
+@ r61-coma-p-urg2
+= Coma avec HTA, bradycardie et troubles respiratoires : signification ? ⇒ Engagement par hypertension intracrânienne
+~ Coma, tension haute et pouls lent : que craindre ?
+~ Triade de Cushing chez un comateux : que traduit-elle ?
+- Choc septique / Hypoglycémie / Embolie pulmonaire
+
+@ r61-ebm-t-bnr2
+= Réduction absolue du risque de 5 % : NNT ? ⇒ 20
+~ RAR de 5 % : combien de patients traiter pour éviter un événement ?
+~ Le risque baisse de 5 points sous traitement : nombre à traiter ?
+- 10 / 25 / 200
+
+@ r61-lam-b3-fab1
+= Leucémie aiguë : seuil de blastes de l’ancienne classification FAB ? ⇒ 30 %
+~ Classification FAB : quel pourcentage de blastes définissait la leucémie aiguë ?
+~ Ancien seuil FAB de blastes médullaires pour une leucémie aiguë ?
+- 5 % / 15 % / 70 %
+
+@ r61-tox-c-bzd2
+= Pourquoi le flumazénil n’est-il pas donné en routine ? ⇒ Risque de convulsions
+~ Quel risque limite l’usage du flumazénil ?
+~ Intoxication aux benzodiazépines : que peut déclencher le flumazénil ?
+- Risque de fibrose pulmonaire / Risque d’hémorragie digestive / Risque d’hyperkaliémie
+
+@ lot-318-02
+= Moyen simple de prouver la clonalité B d’une lymphocytose ? ⇒ Restriction kappa ou lambda
+~ Comment montrer simplement qu’une lymphocytose B est clonale ?
+~ Cytométrie d’une lymphocytose B : quel résultat signe la clonalité ?
+- Rapport CD4/CD8 inversé / Sérologie EBV / Vitesse de sédimentation
+
+@ r61-llcx-e3-clo1
+= Immunophénotypage d’une LLC : score diagnostique ? ⇒ Score de Matutes
+~ Quel score immunophénotypique confirme une LLC ?
+~ LLC : quel score s’établit à partir des marqueurs de surface ?
+- Score IPSS / Score de Child-Pugh / Score de Wells
+
+@ r61-mb-o-abd1
+= Lésion de rate, patient stable, fuite active au scanner : traitement ? ⇒ Embolisation
+~ Trauma de rate, hémodynamique stable, extravasation de produit de contraste : que faire ?
+~ Saignement splénique actif au scanner chez un patient stable : quel geste ?
+- Remplissage puis sortie / Laparotomie écourtée / Drainage chirurgical de la loge
+
+@ r61-presc-i-dpc2
+= Développement professionnel continu : périodicité de l’obligation ? ⇒ Triennale
+~ Tous les combien le médecin doit-il justifier de son DPC ?
+~ DPC du médecin : durée du cycle d’obligation ?
+- Semestrielle / Quinquennale / Biennale
+
+@ r61-presc-o-pro2
+= Ordonnance dangereuse : devoir du pharmacien ? ⇒ Refuser ou contacter le prescripteur
+~ Pharmacien face à une prescription dangereuse : que doit-il faire ?
+~ Quelle attitude le pharmacien adopte-t-il devant une posologie toxique ?
+- Délivrer la moitié de la dose / Renvoyer le patient aux urgences / Délivrer après signature du patient
+
+@ r61-sca-p-ang1
+= Coronarien à très haut risque : cible de LDL-cholestérol (ESC) ? ⇒ Moins de 0,55 g/L
+~ Après un infarctus, quel LDL-cholestérol viser selon l’ESC ?
+~ Prévention secondaire coronarienne : objectif de LDL ?
+- Moins de 1,00 g/L / Moins de 0,10 g/L / Moins de 1,15 g/L
+
+@ r61-mye-b-def2
+= Myélome : stade précurseur constant ? ⇒ MGUS
+~ Quelle anomalie précède systématiquement le myélome multiple ?
+~ De quel état prémalin dérive un myélome ?
+- Syndrome myélodysplasique / Lymphocytose B monoclonale / Polyglobulie de Vaquez
+
+@ r61-syn-d-ryt1
+= Syncopes récidivantes inexpliquées suspectes de cause rythmique : examen ? ⇒ Moniteur ECG implantable
+~ Syncopes répétées, bilan négatif, cause rythmique probable : quel enregistreur ?
+~ Quel dispositif surveille le rythme pendant des mois après syncopes inexpliquées ?
+- Enregistreur de pression ambulatoire / Tomodensitométrie coronaire / Oxymétrie nocturne
+
+@ r61-ira-b-glo1
+= IRA rapidement progressive avec hématurie et ANCA : examen clé ? ⇒ Biopsie rénale
+~ GNRP avec ANCA positifs : quel examen établit la lésion ?
+~ Hématurie, créatinine qui grimpe en quelques jours, ANCA : que réaliser vite ?
+- Cystoscopie / Urographie intraveineuse / Artériographie rénale
+
+@ r61-tovr-brca
+= Porteuse BRCA1 : prévention du cancer ovarien recommandée ? ⇒ Annexectomie bilatérale vers 40 ans
+~ Mutation BRCA1 : quel geste prévient le cancer de l’ovaire ?
+~ Quelle chirurgie proposer vers 40 ans à une femme mutée BRCA1 ?
+- Ligature tubaire simple / Conisation préventive / Curage pelvien
+
+@ r61-tovr-o-pro2
+= Pilule œstroprogestative 5 ans : effet sur le risque de cancer de l’ovaire ? ⇒ Baisse d’environ 50 %
+~ Cancer de l’ovaire : que devient le risque après 5 ans de pilule ?
+~ De combien la pilule prise 5 ans modifie-t-elle le risque ovarien ?
+- Baisse d’environ 5 % / Hausse d’environ 10 % / Triplement du risque
+
+@ r61-coma-e-pup1
+= Coma toxique ou métabolique : état habituel des pupilles ? ⇒ Réactives
+~ Comment sont les pupilles dans un coma métabolique ?
+~ Coma d’origine toxique ou métabolique : réflexe photomoteur ?
+- Aboli d’un seul côté / Pupilles déformées en ovale / Paradoxal à la lumière
+
+@ r61-mgn-e-rep1
+= Malaise du nourrisson pendant ou juste après le biberon : orientation ? ⇒ Reflux ou fausse route
+~ Malaise au moment du biberon chez un nourrisson : cause à évoquer ?
+~ Nourrisson qui bleuit en buvant : quel mécanisme rechercher ?
+- Spasme du sanglot / Intoxication au CO / Méningite
+
+@ r61-coma-q-or2
+= Coma calme, hypotonique, sans signe de localisation : intoxication évoquée ? ⇒ Benzodiazépines
+~ Coma calme avec hypotonie : quel toxique suspecter ?
+~ Quelle classe donne un coma hypotonique sans signe focal ?
+- Amphétamines / Salicylés / Isoniazide
+
+@ r61-tovr-torsion
+= Douleur pelvienne brutale et vomissements sur kyste ovarien : conduite ? ⇒ Cœlioscopie en urgence
+~ Kyste ovarien connu, douleur aiguë et vomissements : que faire ?
+~ Suspicion de torsion d’annexe : quelle prise en charge ?
+- Contraception orale et repos / Scanner à une semaine / Antibiothérapie probabiliste
+
+@ edn-328-02-v58
+= Ce qui distingue un dispositif médical d’un médicament ? ⇒ Action non pharmacologique
+~ Par quoi un dispositif médical se différencie-t-il d’un médicament ?
+~ Dispositif médical : quelle est sa particularité face au médicament ?
+- Remboursement intégral / Délivrance en grande surface / Usage limité à l’hôpital
+
+@ r61-dtp-ov2-aod1
+= Interruption préopératoire d’un AOD : donnée biologique modulant sa durée ? ⇒ Clairance de la créatinine
+~ Arrêt d’un AOD avant chirurgie : quel paramètre biologique consulter ?
+~ Chirurgie programmée sous AOD : quelle mesure règle le délai d’arrêt ?
+- Dosage du fibrinogène / Taux de prothrombine / Protéine C réactive
+
+@ r61-tf-b-zyg3
+= Traumatisé de la face : gonflement crépitant après mouchage ? ⇒ Emphysème sous-cutané
+~ Traumatisé qui gonfle de la joue en se mouchant : signification ?
+~ Fracture d’un sinus de la face : que provoque le mouchage ?
+- Fistule salivaire / Rupture du globe oculaire / Lymphangite
+
+@ r61-bonu-d-stp1
+= Suivi thérapeutique pharmacologique : définition ? ⇒ Adapter la dose à la concentration
+~ En quoi consiste le suivi thérapeutique pharmacologique ?
+~ À quoi servent les dosages sanguins répétés d’un médicament ?
+- Contrôler le prix du médicament / Vérifier la date de péremption / Dépister une grossesse
+
+@ r61-bonu-l-con1
+= Conciliation médicamenteuse : objectif ? ⇒ Éviter les erreurs de transition
+~ À quoi sert la conciliation médicamenteuse ?
+~ Quel est le but de la conciliation des traitements à l’hôpital ?
+- Arrêter les traitements chroniques / Vendre les médicaments à l’unité / Recruter pour un essai clinique
+
+@ r61-estm-a-his1
+= Cancer de l’estomac : type histologique majoritaire ? ⇒ Adénocarcinome
+~ Quel est le type le plus courant de cancer gastrique ?
+~ Histologie dominante des cancers de l’estomac ?
+- Tumeur neuroendocrine / Sarcome / Mélanome
+
+@ r61-ira-m-nta2
+= NTA : durée habituelle de la phase d’état ? ⇒ 1 à 3 semaines
+~ Combien de temps dure la phase d’état d’une nécrose tubulaire ?
+~ Nécrose tubulaire aiguë : quand la fonction rénale reprend-elle d’habitude ?
+- 3 à 4 mois / 6 à 12 heures / 1 an
+
+@ r61-gjr-d-diff1
+= Grosse jambe douloureuse après effort, gonarthrose connue, doppler normal : diagnostic ? ⇒ Rupture de kyste poplité
+~ Mollet gonflé brutalement, arthrose du genou, veines perméables : quelle cause ?
+~ Quel diagnostic différentiel de phlébite survient sur genou arthrosique ?
+- Fracture de fatigue du tibia / Lymphœdème primaire / Insuffisance cardiaque
+
+@ r61-estm-o-hp2
+= Contrôle de l’éradication d’H. pylori : modalité ? ⇒ Test respiratoire à 4 semaines
+~ Comment vérifier la disparition d’Helicobacter pylori ?
+~ Quatre semaines après l’antibiothérapie, quel contrôle d’H. pylori ?
+- Hémocultures / Dosage de la gastrine / Transit œso-gastro-duodénal
+
+@ r61-choc-a-phy2
+= Choc septique après remplissage : débit cardiaque habituel ? ⇒ Normal ou élevé
+~ Choc septique rempli : que montre le débit cardiaque ?
+~ Profil hémodynamique d’un choc septique après expansion volémique : débit ?
+- Bas avec résistances hautes / Diminué de moitié / Nul en diastole
+
+@ r61-ttes-b-pre1
+= Cancer du testicule : présentation la plus fréquente ? ⇒ Masse indolore
+~ Comment se révèle le plus souvent un cancer du testicule ?
+~ Quel signe amène à consulter pour un cancer du testicule ?
+- Douleur brutale du scrotum / Hématurie / Brûlures mictionnelles
+
+@ r61-mb-m-def2
+= Vittel : nombre de critères suffisant pour un trauma center ? ⇒ Un
+~ Combien de critères de Vittel faut-il pour orienter en trauma center ?
+~ Critères de Vittel : à partir de combien le blessé est-il suspect de gravité ?
+- Quatre / Six / Dix
+
+@ r61-coma-d-def1
+= Coma : définition ? ⇒ Altération de l’éveil non corrigée par stimulation
+~ Qu’est-ce qu’un coma ?
+~ Quelle est la caractéristique d’un patient comateux ?
+- Perte de mémoire brève / Sommeil paradoxal prolongé / Mutisme volontaire
+
+@ r61-iatr-a-epi2
+= Hospitalisation iatrogène : classe la plus en cause ? ⇒ Anticoagulants
+~ Quels médicaments mènent le plus souvent à l’hôpital par effet indésirable ?
+~ Effets indésirables graves : première classe responsable d’hospitalisation ?
+- Laxatifs / Antihistaminiques / Vitamines
+
+@ r61-smp-b-phy1
+= LMC : anomalie moléculaire ? ⇒ BCR-ABL1
+~ Quel gène de fusion définit la leucémie myéloïde chronique ?
+~ Chromosome Philadelphie : quel transcrit recherche-t-on ?
+- FLT3-ITD / BCL2-IGH / MYC-IGH
+
+@ r61-smp-b-phy2
+= Maladie de Vaquez : mutation dans plus de 95 % des cas ? ⇒ JAK2 V617F
+~ Quelle mutation retrouve-t-on presque toujours dans la polyglobulie de Vaquez ?
+~ Suspicion de Vaquez : quelle mutation chercher ?
+- CALR / NPM1 / TP53
+
+@ r61-tf-m-hem2
+= Surcharge martiale du polytransfusé : traitement ? ⇒ Chélateur du fer
+~ Patient transfusé à répétition, ferritine très haute : que prescrire ?
+~ Hémochromatose post-transfusionnelle : quel traitement ?
+- Érythropoïétine / Zinc / Colchicine
+
+@ r61-ira-b-vas1
+= IRA, orteils pourpres et éosinophilie après coronarographie : diagnostic ? ⇒ Emboles de cholestérol
+~ Livedo, orteils bleus et créatinine élevée après un cathétérisme : cause ?
+~ Coronarographie puis insuffisance rénale et éosinophilie : quel mécanisme ?
+- Thrombose des veines rénales / Rhabdomyolyse / Néphrite à dépôts d’IgA
+
+@ r61-ebm-e3-ext1
+= Essai à critères d’inclusion larges en conditions réelles : nom ? ⇒ Essai pragmatique
+~ Comment appelle-t-on un essai mené en vie réelle, peu sélectif ?
+~ Essai à forte validité externe, soins courants : quel qualificatif ?
+- Essai de non-infériorité / Essai factoriel / Essai de bioéquivalence
+
+@ r61-iatr-j-err1
+= Traitement habituel oublié à l’admission : outil de prévention ? ⇒ Conciliation médicamenteuse
+~ Quelle démarche évite d’oublier un traitement habituel à l’entrée ?
+~ Traitement personnel non repris à l’hôpital : quelle démarche l’aurait évité ?
+- Éducation thérapeutique / Dosage plasmatique / Revue de morbi-mortalité
+
+@ r61-iatr-v-err-type
+= Une infirmière administre le traitement du voisin de chambre : type d’erreur ? ⇒ Erreur de patient
+~ Médicament donné au voisin de lit : quelle erreur ?
+~ Bon médicament, mauvaise personne : comment classer l’erreur ?
+- Erreur de conservation / Erreur de dispensation / Erreur de durée
+
+@ r61-mb-b-img2
+= Fracture de jambe avec pouls pédieux absent : examen ? ⇒ Angioscanner
+~ Fracture de jambe et pied froid sans pouls : quelle imagerie ?
+~ Quel examen confirme une lésion artérielle sur fracture de jambe ?
+- Échographie musculaire / Phlébographie / EMG
+
+@ r61-mb-ov3-ott1
+= {18-54} ans, entorse de cheville, marche 4 pas, malléoles non douloureuses : radiographie ? ⇒ Non indiquée
+~ Entorse de cheville, appui possible, os indolores : faut-il une radiographie ?
+~ Critères d’Ottawa négatifs chez un adulte : radiographie de cheville ?
+- À faire à J8 / Indiquée en urgence / Des deux chevilles en comparaison
+
+@ r61-rach-d-img2
+= Traumatisme rachidien avec déficit neurologique : examen ? ⇒ IRM
+~ Trauma du rachis avec paralysie : quelle imagerie montre la moelle ?
+~ Quel examen explore la moelle d’un traumatisé avec déficit ?
+- Scintigraphie / Potentiels évoqués / Ponction lombaire
+
+@ r61-rach-d-img3
+= Règles canadiennes du rachis cervical : objectif ? ⇒ Éviter l’imagerie inutile
+~ À quoi servent les règles canadiennes du rachis cervical ?
+~ Pourquoi appliquer la Canadian C-Spine Rule aux urgences ?
+- Prédire le handicap / Fixer la date de reprise du sport / Dater la fracture
+
+@ r61-tc-d-img2
+= Traumatisme crânien : place de la radiographie du crâne ? ⇒ Aucune
+~ Faut-il radiographier le crâne après un traumatisme ?
+~ Quel rôle reste-t-il à la radiographie de crâne en traumatologie ?
+- Pour dater la lésion / Après chaque chute / Pour surveiller à 24 h
+
+@ r61-thx-b-rx2
+= Hémothorax du traumatisé allongé : aspect radiographique ? ⇒ Voile homogène
+~ Radiographie couchée d’un hémothorax : que voit-on ?
+~ Blessé allongé, épanchement de sang pleural : quelle image ?
+- Croissant gazeux / Déviation du diaphragme vers le bas / Images en rail
+
+@ lot-324-12
+= Pourquoi adopter une attitude de non-jugement sur l’observance ? ⇒ Pour que le patient ose en parler
+~ Pourquoi ne pas juger un patient qui oublie son traitement ?
+~ Observance : qu’apporte une attitude sans jugement ?
+- Pour respecter le secret médical / Pour limiter le nombre d’ordonnances / Pour obtenir un consentement écrit
+
+@ r61-etpo-e3-nj1
+= Évaluer l’observance sans juger : question adaptée ? ⇒ Il arrive souvent d’oublier, combien de fois cette semaine ?
+~ Quelle question facilite l’aveu d’un oubli de traitement ?
+~ Comment interroger sans culpabiliser sur les prises oubliées ?
+- Pouvez-vous me jurer de l’avoir pris ? / Êtes-vous un patient sérieux ? / Faut-il que je prévienne votre famille ?
+
+@ r61-rau-i-son3
+= Rétention aiguë d’urine fébrile, prostatite : drainage ? ⇒ Cathéter sus-pubien
+~ Prostatite aiguë en rétention : comment drainer la vessie ?
+~ Quel drainage évite l’urètre dans une prostatite avec rétention ?
+- Néphrostomie percutanée / Sonde double J / Résection de prostate en urgence
+
+@ r61-lam-u-enf1
+= Enfant, douleurs osseuses, pâleur, purpura : diagnostic à évoquer ? ⇒ Leucémie aiguë
+~ Enfant pâle qui a mal aux os et saigne : quelle maladie craindre ?
+~ Quelle hémopathie donne pâleur, purpura et douleurs osseuses chez l’enfant ?
+- Drépanocytose / Hémophilie / Ostéochondrite de hanche
+
+@ r61-lam-u-enf2
+= Enfant avec adénopathies et cytopénies inexpliquées : traitement à éviter avant diagnostic ? ⇒ Corticoïdes
+~ Suspicion d’hémopathie de l’enfant : quel médicament peut masquer le diagnostic ?
+~ Quel traitement fausse le myélogramme s’il est donné trop tôt ?
+- Vitamine D / Fer oral / Antihistaminique
+
+@ r61-ira-d-dia2
+= Hémofiltration : principe ? ⇒ Convection
+~ Sur quel principe repose l’hémofiltration ?
+~ Quel transfert de solutés utilise l’hémofiltration ?
+- Osmose inverse / Adsorption / Électrophorèse
+
+@ r61-ira-d-dia3
+= Dialyse péritonéale : membrane utilisée ? ⇒ Péritoine
+~ Dialyse péritonéale : à travers quoi se font les échanges ?
+~ Quelle membrane naturelle sert de filtre en dialyse péritonéale ?
+- Plèvre / Paroi vésicale / Endothélium de la fistule
+
+@ r61-tos-g-bio1
+= Lésion osseuse condensante chez un homme : dosage biologique orientant ? ⇒ PSA
+~ Métastases osseuses condensantes masculines : quel marqueur doser ?
+~ Homme avec vertèbre blanche à la radiographie : quel dosage ?
+- Calcitonine / CA 19-9 / Thyroglobuline
+
+@ r61-trau-d-cpl1
+= Syndrome des loges de jambe : les pouls distaux ? ⇒ Souvent présents
+~ Syndrome des loges : le pouls pédieux est-il perçu ?
+~ Loge de jambe sous tension : comment sont les pouls ?
+- Remplacés par un souffle / Ralentis / Supprimés après 10 minutes
+
+@ r61-coma-s-urg2
+= Tout coma non expliqué : premier examen biologique au lit ? ⇒ Glycémie capillaire
+~ Coma sans cause évidente : que mesurer immédiatement ?
+~ Quel dosage au doigt faire devant tout coma ?
+- Lactates capillaires / Troponine au lit / INR capillaire
+
+@ r61-mb-i-tc2
+= TC léger sous AOD, scanner avec petit hématome sous-dural : conduite ? ⇒ Hospitalisation avec avis neurochirurgical
+~ Traumatisé sous AOD, petit sous-dural au scanner : que faire ?
+~ Petit saignement intracrânien sous anticoagulant : quelle orientation ?
+- Consultation chez le généraliste / Ponction lombaire / Relais par héparine et sortie
+
+@ r61-dtp-d-int1
+= Rifampicine associée : effet sur les médicaments métabolisés par le CYP3A4 ? ⇒ Baisse des concentrations
+~ Que fait la rifampicine sur les taux des autres médicaments ?
+~ Rifampicine et substrat du CYP3A4 : que devient ce dernier ?
+- Accumulation tissulaire / Élimination biliaire bloquée / Doublement de la demi-vie
+
+@ r61-tf-h-plq1
+= Seuil plaquettaire avant neurochirurgie ? ⇒ 100 G/L
+~ Combien de plaquettes faut-il pour opérer un cerveau ?
+~ Chirurgie intracrânienne : taux minimal de plaquettes ?
+- 30 G/L / 10 G/L / 250 G/L
+
+@ r61-tf-ov4-plaq1
+= Leucémie aiguë, thrombopénie à {4-9} G/L, sans saignement : conduite ? ⇒ Transfusion de plaquettes
+~ Leucémie, plaquettes à 6 G/L, pas de saignement : que faire ?
+~ Thrombopénie centrale sous 10 G/L : quelle mesure préventive ?
+- Corticoïdes à forte dose / Splénectomie / Fer intraveineux
+
+@ r61-tf-ov4-ptt1
+= Schizocytes, thrombopénie, confusion, sans saignement : transfusion de plaquettes ? ⇒ Contre-indiquée sauf hémorragie grave
+~ PTT suspecté : peut-on transfuser des plaquettes ?
+~ Microangiopathie thrombotique avec confusion : place des concentrés plaquettaires ?
+- Recommandée deux fois par jour / Indiquée avant la ponction veineuse / Utile pour relancer la moelle
+
+@ r61-ccr-m-acp2
+= Colectomie pour cancer : ganglions minimum à examiner ? ⇒ 12
+~ Combien de ganglions l’anatomopathologiste doit-il analyser après colectomie ?
+~ Cancer du côlon opéré : nombre minimal de ganglions pour le pN ?
+- 1 / 8 / 40
+
+@ r61-etpo-o-aut2
+= Publicité grand public pour un médicament : autorisée pour ? ⇒ Médicaments non remboursables
+~ Pour quels médicaments la publicité au public est-elle permise ?
+~ Quel médicament peut être vanté à la télévision ?
+- Stupéfiants / Médicaments réservés à l’hôpital / Vaccins contre le cancer
+
+@ r61-tox-g-toxi1
+= Myosis, hypersalivation, bradycardie, bronchorrhée après exposition à un pesticide : toxidrome ? ⇒ Cholinergique
+~ Agriculteur en myosis, encombré et bradycarde : quel toxidrome ?
+~ Intoxication aux organophosphorés : quel syndrome ?
+- Stabilisant de membrane / Sevrage / Malin des neuroleptiques
+
+@ r61-tox-w-sedatif
+= Coma calme hypotonique, sans myosis serré, respiration conservée : toxidrome probable ? ⇒ Sédatif hypnotique
+~ Coma hypotonique, pupilles normales, bonne ventilation : quel toxidrome ?
+~ Quel toxidrome donnent les benzodiazépines ?
+- Cholinergique / Sérotoninergique / Sevrage alcoolique
+
+@ r61-iatr-g-age1
+= Sujet âgé : paramètre à estimer avant de doser un médicament éliminé par le rein ? ⇒ Clairance de la créatinine
+~ Avant d’adapter une dose chez un sujet âgé, que calculer ?
+~ Quelle estimation rénale guide la posologie après 75 ans ?
+- Indice de masse corporelle / Natrémie / Pression artérielle moyenne
+
+@ r61-ssex-y2-cump1
+= Prise en charge psychologique des impliqués : quelle structure ? ⇒ CUMP
+~ Attentat : quel dispositif soigne les blessés psychiques ?
+~ Urgence médico-psychologique : quelle cellule intervient ?
+- CSAPA / CIP / SESSAD
+
+@ r61-lam-d-def1
+= Leucémie aiguë (OMS) : seuil de blastes médullaires ? ⇒ 20 %
+~ Combien de blastes faut-il pour parler de leucémie aiguë ?
+~ Moelle osseuse : pourcentage de blastes définissant la leucémie aiguë ?
+- 10 % / 40 % / 80 %
+
+@ r61-avc-b-prn1
+= AVC : rang comme cause de handicap acquis de l’adulte ? ⇒ Première
+~ Quelle place occupe l’AVC parmi les causes de handicap acquis ?
+~ AVC de l’adulte : rang parmi les causes de handicap ?
+- Cinquième / Septième / Quatrième
+
+@ r61-avc-b-prn2
+= Score mesurant le handicap après AVC ? ⇒ Rankin modifié
+~ Quelle échelle chiffre l’autonomie après un AVC ?
+~ À 3 mois d’un AVC : quel score de dépendance ?
+- EDSS / UPDRS / Braden
+
+@ r61-syn-m-eeg1
+= Première crise épileptique : délai idéal de l’EEG ? ⇒ < 48 h
+~ Quand enregistrer l’EEG après une première crise ?
+~ EEG après crise inaugurale : dans quel délai ?
+- À 1 mois / À 2 semaines / À 6 mois
+
+@ r61-tfac-t-nez2
+= Hématome de cloison nasale : conduite ? ⇒ Drainage chirurgical urgent
+~ Cloison nasale gonflée et violacée après un choc : que faire ?
+~ Quel traitement évite la nécrose du cartilage après hématome septal ?
+- Corticoïde nasal / Attelle pendant 3 semaines / Ponction à J15
+
+@ r61-mye-b-def3
+= Myélome : âge médian au diagnostic ? ⇒ ≈ 70 ans
+~ À quel âge médian découvre-t-on un myélome ?
+~ Myélome multiple : âge habituel du patient ?
+- ≈ 55 ans / ≈ 20 ans / ≈ 35 ans
+
+@ lot-313-03
+= Premier relais ganglionnaire d’une tumeur du testicule ? ⇒ Ganglions lombo-aortiques
+~ Cancer du testicule : où sont les premiers ganglions atteints ?
+~ Vers quel territoire lymphatique se draine le testicule ?
+- Ganglions mésentériques / Ganglions poplités / Ganglions obturateurs
+
+@ r61-pmol-i-pan2
+= Panaris avec douleur pulsatile insomniante : traitement ? ⇒ Excision chirurgicale
+~ Panaris qui empêche de dormir : que faire ?
+~ Panaris au stade collecté : quel traitement ?
+- Corticoïde local / Attelle et repos / Pansement occlusif
+
+@ r61-pmol-i-ter2
+= Dermohypodermite traitée par AINS : risque ? ⇒ Forme nécrosante masquée
+~ Pourquoi éviter les AINS devant un érysipèle ?
+~ AINS et infection des parties molles : quel danger ?
+- Lymphœdème accéléré / Récidive à un an / Antibiotique inactivé
+
+@ r61-mgn-e-rpp1
+= Nouveau-né, pauses respiratoires < 20 s sans changement de couleur : interprétation ? ⇒ Respiration périodique physiologique
+~ Nouveau-né qui marque des pauses de 10 s, bien rose : que dire aux parents ?
+~ Brèves pauses respiratoires sans cyanose à 5 jours de vie : signification ?
+- Coqueluche / Hypoglycémie néonatale / Bronchiolite débutante
+
+@ r61-coma-q-or1
+= Coma avec mydriase, convulsions et QRS élargis : intoxication évoquée ? ⇒ Antidépresseurs tricycliques
+~ Quelle intoxication élargit les QRS et dilate les pupilles ?
+~ Convulsions, mydriase, trouble conductif : quel médicament en cause ?
+- Paracétamol / Digoxine / Bêtabloquants
+
+@ r61-tfac-r-pla2
+= Scanner coronal : image en goutte suspendue au toit du sinus maxillaire ? ⇒ Fracture du plancher
+~ Que signale une goutte au plafond du sinus maxillaire ?
+~ Diplopie après coup de poing, goutte sinusienne au scanner : lésion ?
+- Fracture des os propres du nez / Fracture de l’os frontal / Mucocèle
+
+@ r61-tf-b-zyg2
+= Fracture de l’arcade zygomatique : cause de limitation buccale ? ⇒ Blocage du coroné
+~ Pourquoi une fracture du zygoma empêche-t-elle d’ouvrir la bouche ?
+~ Limitation d’ouverture buccale après choc de la pommette : mécanisme ?
+- Tétanos localisé / Fracture dentaire / Hématome de la langue
+
+@ r61-tf-e-lef1
+= Fracture de Le Fort : trouble de l’articulé dentaire au niveau des molaires ? ⇒ Contact prématuré
+~ Que ressent le patient en serrant les dents après un Le Fort ?
+~ Disjonction crânio-faciale : comment sont les molaires en occlusion ?
+- Béance postérieure / Prognathisme vrai / Édentement
+
+@ r61-tf-e-lef2
+= Fracture de Le Fort : aspect du profil facial ? ⇒ Aplatissement de l’étage moyen
+~ Comment est le visage après une fracture de Le Fort ?
+~ Disjonction du massif facial : quelle déformation de profil ?
+- Front fuyant / Menton saillant / Exophtalmie pulsatile
+
+@ r61-bonu-d-stp3
+= Dosage résiduel : quand prélever ? ⇒ Juste avant la dose suivante
+~ À quel moment prélever un taux résiduel ?
+~ Concentration minimale d’un médicament : quand faire la prise de sang ?
+- Une heure après la prise / Au milieu de l’intervalle / Après l’arrêt du traitement
+
+@ r61-pe-f-sur1
+= Pré-éclampsie sévère hospitalisée : fréquence de la mesure de la pression artérielle ? ⇒ Pluriquotidienne
+~ Femme hospitalisée pour pré-éclampsie : à quel rythme prendre la tension ?
+~ Pré-éclampsie sévère : surveillance tensionnelle ?
+- Un jour sur deux / Deux fois par semaine / En cas de céphalée seulement
+
+@ r61-pe-ov4-mg1
+= Sous sulfate de magnésium, réflexes abolis, bradypnée : antidote ? ⇒ Gluconate de calcium
+~ Surdosage en magnésium : que injecter ?
+~ Éclampsie traitée, réflexes disparus : quel antidote du magnésium ?
+- Bicarbonate de sodium / Atropine / Chlorure de potassium
+
+@ r61-mb-e3-abd1
+= Traumatisme abdominal, ceinture de sécurité : lésion à craindre ? ⇒ Perforation du grêle
+~ Marque de ceinture sur l’abdomen : quelle lésion d’organe creux ?
+~ Accidenté ceinturé, ecchymose abdominale : que rechercher ?
+- Volvulus du sigmoïde / Hernie hiatale / Appendicite
+
+@ r61-mb-l-vol1
+= Volet costal : définition ? ⇒ 2 fractures sur 3 côtes consécutives
+~ Quand parle-t-on de volet costal ?
+~ Respiration paradoxale du traumatisé : quelle lésion la provoque ?
+- Fractures de la 1re et de la 12e côte / Luxation sterno-claviculaire / Fissures costales isolées
+
+@ r61-brul-j-gr1
+= Adulte : surface de brûlure profonde définissant la gravité ? ⇒ > 10 %
+~ À partir de quelle surface une brûlure profonde est-elle grave ?
+~ Brûlure du 3e degré de l’adulte : seuil de gravité ?
+- > 30 % / > 3 % / > 60 %
+
+@ r61-brul-j-gr2
+= Brûlé en milieu clos, suies narinaires, voix rauque : complication à craindre ? ⇒ Inhalation de fumées
+~ Suie dans le nez après un incendie : quel risque ?
+~ Victime d’incendie à la voix enrouée : que redouter ?
+- Asthme allergique / Pleurésie / Contusion pulmonaire
+
+@ r61-dtp-b-pre1
+= Aspirine en prévention secondaire avant chirurgie : conduite ? ⇒ Maintien habituel
+~ Coronarien sous aspirine à opérer : faut-il l’arrêter ?
+~ Aspirine et chirurgie chez un patient stenté : attitude habituelle ?
+- Doublement la veille / Remplacement par un AINS / Arrêt 5 semaines avant
+
+@ r61-dtp-b-pre2
+= AOD avant chirurgie programmée : délai d’arrêt ? ⇒ 24 à 72 heures
+~ Combien de temps avant une opération suspendre un AOD ?
+~ Rivaroxaban et chirurgie réglée : quel délai sans prise ?
+- 6 heures / 7 à 8 jours / 12 heures
+
+@ r61-oeso-w-img
+= Cancer de l’œsophage : examen du bilan d’extension de première intention ? ⇒ Scanner thoraco-abdomino-pelvien
+~ Cancer de l’œsophage confirmé : quelle imagerie d’abord ?
+~ Quel examen cherche les métastases d’un cancer de l’œsophage ?
+- Échographie hépatique seule / Radiographie du thorax / Coloscopie totale
+
+@ r61-gjr-d-diff2
+= Diabétique neuropathe, pied chaud, rouge, peu douloureux, sans fièvre : diagnostic ? ⇒ Pied de Charcot
+~ Pied rouge et gonflé, insensible, chez un diabétique sans fièvre : cause ?
+~ Arthropathie destructrice du pied neuropathique : quel nom ?
+- Ostéite fébrile / Algodystrophie / Eczéma de stase
+
+@ r61-estm-w-exam
+= Cancer gastrique : adénopathie sus-claviculaire gauche à rechercher ? ⇒ Ganglion de Troisier
+~ Quel ganglion palper dans un cancer de l’estomac ?
+~ Ganglion sus-claviculaire gauche d’un cancer digestif : quel nom ?
+- Signe de Cullen / Ganglion sentinelle / Ganglion de Cloquet
+
+@ r61-iatr-w-pmi
+= Prescription inappropriée chez le sujet âgé : exemple ? ⇒ Benzodiazépine à demi-vie longue
+~ Quel médicament est inapproprié après 75 ans ?
+~ Liste de Laroche : quel exemple de médicament à éviter ?
+- Macrogol / Lévothyroxine / Inhibiteur de l’enzyme de conversion
+
+@ r61-pmol-a-mic2
+= Morsure de chat, inflammation très douloureuse en quelques heures : germe ? ⇒ Pasteurella multocida
+~ Griffure et morsure de chat, main gonflée en 6 heures : bactérie ?
+~ Quel germe infecte une morsure de chat dès les premières heures ?
+- Borrelia burgdorferi / Francisella tularensis / Streptobacillus moniliformis
+
+@ r61-mye-w-crab
+= Critères CRAB : signification du R ? ⇒ Insuffisance rénale
+~ Que veut dire le R de CRAB ?
+~ Dans CRAB, quel organe le R désigne-t-il ?
+- Réticulocytose / Résorption osseuse / Rouleaux érythrocytaires
+
+@ r61-mye-w-mgus
+= MGUS : plasmocytose médullaire maximale ? ⇒ < 10 %
+~ Sous quel seuil de plasmocytes reste-t-on dans un MGUS ?
+~ MGUS ou myélome : plasmocytose médullaire limite ?
+- < 20 % / < 5 % / < 40 %
+
+@ r61-tpan-s-cli1
+= Pancréatite aiguë inexpliquée après 50 ans : cause à rechercher ? ⇒ Tumeur du pancréas
+~ Première pancréatite à 60 ans sans cause : que rechercher ?
+~ Quelle tumeur peut se révéler par une pancréatite aiguë ?
+- Lymphome du grêle / Médicament récent / Oreillons
+
+@ r61-tpan-s-cli2
+= Hypoglycémies à jeun avec insuline inadaptée élevée : tumeur ? ⇒ Insulinome
+~ Malaises à jeun, insuline et peptide C hauts : quelle tumeur ?
+~ Quelle tumeur endocrine du pancréas donne des hypoglycémies ?
+- Somatostatinome / Phéochromocytome / Tumeur carcinoïde
+
+@ r61-rau-g-bil1
+= RAU de l’homme : moment adapté pour doser le PSA ? ⇒ À distance de l’épisode
+~ PSA après une rétention aiguë : quand le doser ?
+~ Rétention aiguë drainée : à quel moment mesurer le PSA ?
+- Le jour même / Deux heures après le sondage / Pendant la fièvre
+
+@ r61-ccr-i-sur2
+= Adénome de 6 mm en dysplasie de haut grade, exérèse complète : prochaine coloscopie ? ⇒ À 3 ans
+~ Polype de haut grade enlevé en entier : quand refaire la coloscopie ?
+~ Adénome avancé réséqué : délai de contrôle endoscopique ?
+- À 6 mois / À 7 ans / À 15 ans
+
+@ lot-324-04
+= Point de départ d’un projet pédagogique individualisé ? ⇒ Diagnostic éducatif partagé
+~ Par quoi commence un projet d’éducation thérapeutique ?
+~ ETP : quelle première étape, menée avec le patient ?
+- Évaluation finale / Séance collective / Contrat financier
+
+@ r61-iatr-w-err
+= Erreur médicamenteuse : définition ? ⇒ Écart non intentionnel évitable
+~ Qu’est-ce qu’une erreur médicamenteuse ?
+~ À quoi correspond une erreur dans le circuit du médicament ?
+- Refus de soins du patient / Interaction attendue / Prescription hors AMM justifiée
+
+@ r61-dtp-n-age2
+= Prescription chez le sujet âgé : outil de revue ? ⇒ STOPP/START
+~ Quel outil traque les prescriptions inadaptées après 65 ans ?
+~ Réviser l’ordonnance d’un sujet âgé : quelle grille ?
+- Mini-GDS / MNA / Norton
+
+@ r61-mb-w-img
+= Suspicion de fracture d’un os long : radiographies à demander ? ⇒ Deux incidences orthogonales
+~ Fracture de jambe suspectée : quelles radiographies ?
+~ Combien d’incidences demander pour un os long ?
+- Un cliché comparatif / Quatre obliques / Un profil seul
+
+@ r61-rach-w-img
+= Déficit neurologique après traumatisme rachidien : examen précisant l’atteinte médullaire ? ⇒ IRM médullaire
+~ Paraplégie après un accident : comment voir la moelle ?
+~ Quel examen montre une contusion médullaire ?
+- Myélogramme / Scanner sans injection du crâne / EMG
+
+@ r61-tc-w-img
+= TC léger, amnésie rétrograde > 30 min, seul facteur de risque : délai du scanner ? ⇒ Dans les 8 heures
+~ Traumatisme léger avec amnésie rétrograde de 45 min : quand scanner ?
+~ Un seul facteur de risque après un TC léger : dans quel délai imager ?
+- Dans les 48 heures / Dans les 72 heures / Au bout d’un mois
+
+@ r61-thx-w-rx
+= Radiographie debout : opacité déclive effaçant le cul-de-sac, ligne bordante concave ? ⇒ Hémothorax
+~ Épanchement de sang chez un blessé debout : que montre le cliché ?
+~ Traumatisme thoracique, ligne de Damoiseau : quel épanchement ?
+- Emphysème / Atélectasie du sommet / Fracture de côte isolée
+
+@ r61-lam-w-enf
+= Enfant, douleurs osseuses, boiterie, pâleur, hépatosplénomégalie : diagnostic à évoquer ? ⇒ Leucémie aiguë lymphoblastique
+~ Enfant qui boite, pâle, grosse rate : quel cancer ?
+~ Quelle hémopathie maligne domine chez l’enfant ?
+- Leucémie myéloïde chronique / Neuroblastome / Myélome
+
+@ r61-choc-n-car2
+= Choc cardiogénique avec remplissage indiqué : situation ? ⇒ Infarctus du ventricule droit
+~ Quel choc cardiogénique peut-on remplir ?
+~ Infarctus inférieur, hypotension, poumons clairs : quelle atteinte répond au remplissage ?
+- Infarctus antérieur étendu / Myocardite fulminante / Rupture de pilier mitral
+
+@ r61-trau-w-pre
+= Traumatisé sévère : objectif de PAS en préhospitalier sans traumatisme crânien ? ⇒ 80 à 90 mmHg
+~ Hémorragie traumatique, crâne indemne : quelle pression systolique viser ?
+~ Hypotension permissive du traumatisé : quelle PAS ?
+- 60 à 65 mmHg / 100 à 115 mmHg / 140 à 150 mmHg
+
+@ r61-tpan-l-epi2
+= Adénocarcinome du pancréas : survie à 5 ans ? ⇒ < 10 %
+~ Combien de patients survivent 5 ans à un cancer du pancréas ?
+~ Pronostic de l’adénocarcinome pancréatique à 5 ans ?
+- ≈ 20 % / ≈ 40 % / ≈ 65 %
+
+@ r61-ira-w-dialyse-conv
+= Transfert de solutés entraînés par l’eau sous un gradient de pression : nom ? ⇒ Convection
+~ Quel transfert suit l’eau poussée par la pression ?
+~ Hémofiltration : comment les solutés traversent-ils la membrane ?
+- Électrophorèse / Pinocytose / Adsorption
+
+@ r61-tos-w-bio
+= Lésion osseuse lytique chez un adulte : dosage biologique à demander ? ⇒ Électrophorèse des protéines
+~ Trou osseux au rachis à 65 ans : quel examen de sang ?
+~ Lésions lytiques multiples : quel bilan cherche un myélome ?
+- Fer sérique / D-dimères / Prolactine
+
+@ r61-estm-d-circ2
+= Tumeur de Krukenberg : définition ? ⇒ Métastase ovarienne d’un cancer digestif
+~ Qu’est-ce qu’une tumeur de Krukenberg ?
+~ Masses ovariennes bilatérales d’un cancer gastrique : quel mécanisme ?
+- Métastase utérine d’un cancer du sein / Endométriome bilatéral / Fibrome ovarien
+
+@ r61-estm-d-circ3
+= Cancer gastrique : manifestation cutanée paranéoplasique ? ⇒ Acanthosis nigricans
+~ Taches brunes veloutées des plis et cancer gastrique : quel signe ?
+~ Quelle lésion cutanée peut révéler un adénocarcinome de l’estomac ?
+- Lichen plan / Rosacée / Ichtyose congénitale
+
+@ r61-ttes-b-pre2
+= Tumeur du testicule douloureuse aiguë : mécanisme ? ⇒ Saignement intratumoral
+~ Pourquoi un cancer du testicule devient-il soudain douloureux ?
+~ Tumeur testiculaire et douleur aiguë : que s’est-il passé ?
+- Rupture de varicocèle / Colique néphrétique / Reflux d’urine
+
+@ r61-ttes-b-pre3
+= Cancer du testicule : adénopathie métastatique palpable ? ⇒ Sus-claviculaire gauche
+~ Cancer du testicule : quel ganglion superficiel palper ?
+~ Tumeur testiculaire diffusée : où sentir un ganglion ?
+- Cervicale postérieure / Épitrochléenne / Poplitée
+
+@ r61-trau-ov3-vit1
+= {Piéton|Cycliste} renversé à {50-80} km/h, conscient, PA et SpO2 normales : classement ? ⇒ Traumatisé sévère
+~ Cycliste percuté à 60 km/h, constantes normales : quel niveau de gravité ?
+~ Haute cinétique, patient stable : comment le classer d’emblée ?
+- Contusionné simple / Classement après 24 heures / Blessé non prioritaire
+
+@ r61-coma-s-urg1
+= Coma avec HTA, bradycardie et irrégularité respiratoire : signification ? ⇒ Engagement imminent
+~ Triade de Cushing chez un comateux : que se passe-t-il ?
+~ Coma, pouls lent, tension haute, souffle irrégulier : quelle menace ?
+- Choc septique / Embolie pulmonaire / Sevrage alcoolique
+
+@ r61-coma-w-urg
+= Coma avec mydriase unilatérale aréactive : urgence ? ⇒ Engagement cérébral
+~ Une pupille large et fixe chez un comateux : quelle urgence ?
+~ Mydriase d’un seul côté et coma : que craindre ?
+- Coma simulé / Intoxication aux benzodiazépines / Hyponatrémie
+
+@ r61-mb-o-bru1
+= Brûlé grave : remplissage des 24 premières heures (Baxter) ? ⇒ 4 mL/kg/% de surface brûlée
+~ Formule de Baxter : quel volume pour 24 heures ?
+~ Grand brûlé : combien de cristalloïdes le premier jour ?
+- 0,4 mL/kg/% de surface brûlée / 8 mL/kg/% de surface brûlée / 30 mL/kg par heure
+
+@ r61-mb-o-bru2
+= Brûlé grave : objectif de diurèse ? ⇒ 0,5-1 mL/kg/h
+~ Quel débit urinaire viser chez un brûlé grave ?
+~ Remplissage d’un brûlé adulte : diurèse cible ?
+- 0,1-0,2 mL/kg/h / 3-4 mL/kg/h / 15 mL/kg/h
+
+@ r61-mb-t-pre2
+= Acide tranexamique : schéma chez le traumatisé ? ⇒ 1 g en 10 min puis 1 g sur 8 h
+~ Comment administrer l’acide tranexamique à un traumatisé ?
+~ Traumatisé hémorragique : quelles doses d’acide tranexamique ?
+- 10 g en 24 h / 500 mg par voie orale toutes les 6 h / 2 g en 48 h
+
+@ r61-smp-b-phy4
+= Imatinib : cible ? ⇒ Tyrosine kinase BCR-ABL1
+~ Que bloque l’imatinib ?
+~ LMC : sur quelle protéine agit l’imatinib ?
+- Protéasome / Récepteur PD-1 / Topoisomérase II
+
+@ r61-mb-l-dia1
+= Fracture diaphysaire fémorale chez un enfant qui ne marche pas : évoquer ? ⇒ Maltraitance
+~ Bébé non marcheur, fémur cassé : quelle origine redouter ?
+~ Fracture diaphysaire du fémur à 6 mois : première hypothèse ?
+- Fracture spontanée bénigne / Tumeur osseuse / Carence en vitamine C
+
+@ r61-tf-w-plaq-gestes
+= Seuil plaquettaire habituel avant la pose d’un cathéter veineux central ? ⇒ 20 G/L
+~ Combien de plaquettes pour poser une voie centrale ?
+~ Pose d’un cathéter central : seuil plaquettaire ?
+- 100 G/L / 80 G/L / 2 G/L
+
+@ edn-333-01-v58
+= Définition d’une situation sanitaire exceptionnelle ? ⇒ Dépasse les capacités habituelles
+~ Quand parle-t-on de situation sanitaire exceptionnelle ?
+~ Qu’est-ce qui rend une crise sanitaire exceptionnelle ?
+- Décès d’un patient en réanimation / Grève du personnel / Fermeture d’un service en été
+
+@ r61-llcx-l-clo2
+= Lymphocytose chronique : examen simple prouvant la clonalité ? ⇒ Immunophénotypage sanguin
+~ Lymphocytose persistante à 60 ans : quel examen de sang ?
+~ Comment prouver simplement qu’une lymphocytose est monoclonale ?
+- Test de Coombs / Dosage des LDH / Ponction ganglionnaire
+
+@ r61-etpo-a-epi1
+= Maladies chroniques (OMS) : part de patients observants ? ⇒ ≈ 50 %
+~ Quelle proportion de malades chroniques suit bien son traitement ?
+~ OMS : taux d’observance dans les maladies chroniques ?
+- ≈ 25 % / ≈ 70 % / ≈ 5 %
+
+@ r61-ira-b-nti2
+= NTIA immunoallergique : classe classique ? ⇒ Bêtalactamines
+~ Quels antibiotiques donnent une néphrite immunoallergique ?
+~ Fièvre, éruption et IRA sous antibiotique : quelle famille ?
+- Tétracyclines / Polymyxines / Antifongiques azolés
+
+@ r61-ira-b-vas2
+= IRA avec anémie hémolytique à schizocytes et thrombopénie : cause ? ⇒ Microangiopathie thrombotique
+~ Quel syndrome associe IRA, schizocytes et plaquettes basses ?
+~ Hémolyse mécanique et insuffisance rénale : diagnostic ?
+- Glomérulonéphrite lupique / Rhabdomyolyse / Lyse tumorale
+
+@ r61-ira-d-nta2
+= Choc septique prolongé, IRA persistante après correction : lésion ? ⇒ NTA ischémique
+~ Créatinine haute après un choc septique corrigé : quelle atteinte ?
+~ IRA qui persiste malgré le remplissage : quelle lésion du rein ?
+- Insuffisance rénale fonctionnelle / Pyélonéphrite / Thrombose artérielle rénale
+
+@ r61-mgn-i-enq3
+= Malaise grave du nourrisson, hématome inexpliqué : examen prioritaire ? ⇒ Imagerie cérébrale
+~ Bébé malaisé avec un bleu inexpliqué : que rechercher par imagerie ?
+~ Suspicion de secouement : quel examen en premier ?
+- Radiographie de l’abdomen / Échocardiographie / Bilan allergologique
+
+@ r61-iatr-w-abus
+= Ordonnance falsifiée de tramadol présentée en pharmacie : déclaration à ? ⇒ CEIP-A
+~ À quel centre signaler un détournement de tramadol ?
+~ Pharmacien face à une fausse ordonnance : quelle vigilance alerter ?
+- CNIL / Centre antipoison / Laboratoire fabricant
+
+@ r61-smdy-m-eti2
+= Part des SMD secondaires à un traitement ? ⇒ ≈ 10-20 %
+~ Combien de myélodysplasies viennent d’une chimiothérapie antérieure ?
+~ SMD secondaires à un traitement : quelle fréquence ?
+- ≈ 35 % / ≈ 0,1 % / ≈ 85 %
+
+@ r61-sca-w-angor-tt
+= Angor stable : traitement antiangineux de première intention ? ⇒ Bêtabloquant
+~ Angor d’effort : quel médicament de fond en premier ?
+~ Quelle classe prévient les crises d’angor stable ?
+- Alphabloquant / Héparine / Antiarythmique de classe I
+
+@ r61-tnmd-orthese-def
+= Définition d’une orthèse ? ⇒ Appareil externe suppléant une fonction
+~ Qu’est-ce qu’une orthèse ?
+~ Attelle, corset, semelle : quel est leur point commun ?
+- Prothèse esthétique / Médicament à libération locale / Aliment de régime
+
+@ r61-mye-w-def
+= Myélome multiple : cellule proliférante ? ⇒ Plasmocyte
+~ Quelle cellule prolifère dans le myélome ?
+~ De quelle cellule tumorale vient le pic monoclonal du myélome ?
+- Lymphocyte NK / Monocyte / Érythroblaste
+
+@ r61-tnmd-a-dm2
+= Dispositif médical : condition de mise sur le marché ? ⇒ Marquage CE
+~ Que faut-il pour vendre un dispositif médical en Europe ?
+~ Dispositif médical : quel sésame avant commercialisation ?
+- Brevet européen / Inscription à la LPPR / Avis du Comité de protection des personnes
+
+@ r61-syn-w-suivi-ryth
+= Syncopes récidivantes inexpliquées, bilan initial négatif : examen de suivi ? ⇒ Holter implantable
+~ Syncopes répétées sans cause : quel enregistreur poser ?
+~ Comment capter un trouble du rythme rare chez un patient qui syncope ?
+- Télémétrie de 24 heures / IRM cardiaque / Tensiomètre à domicile
+
+@ r61-estm-l-dif2
+= Linite suspectée, biopsies standard négatives : examen utile ? ⇒ Écho-endoscopie
+~ Estomac rigide mais biopsies normales : quel examen ?
+~ Linite gastrique : comment voir l’épaississement de la paroi ?
+- Coloscopie / Radiographie du thorax / Dosage du CA 125
+
+@ r61-mb-f-cpl1
+= Fracture de jambe plâtrée : signe précoce évocateur d’un syndrome des loges ? ⇒ Douleur à l’étirement passif
+~ Jambe plâtrée très douloureuse : quel signe guetter ?
+~ Syndrome des loges débutant : que provoque l’extension des orteils ?
+- Disparition du pouls / Fourmillements des mains / Rougeur du genou
+
+@ r61-mb-w-comp
+= Syndrome des loges de jambe confirmé : traitement ? ⇒ Aponévrotomie en urgence
+~ Loges de jambe sous tension : que faire en urgence ?
+~ Quel geste libère les muscles d’un syndrome des loges ?
+- Amputation d’emblée / Glace et repos / Ponction de l’hématome
+
+@ r61-trau-d-cpl2
+= Syndrome des loges confirmé : traitement ? ⇒ Aponévrotomie
+~ Loge musculaire à pression trop haute : quel traitement ?
+~ Syndrome des loges : quel geste chirurgical décomprime ?
+- Botte plâtrée / Drainage lymphatique / Corticoïdes intraveineux
+
+@ r61-coma-e-mhm1
+= Nourrisson, coma avec hyperammoniémie après un jeûne : cause ? ⇒ Maladie héréditaire du métabolisme
+~ Bébé comateux, ammoniaque élevée : quelle cause chercher ?
+~ Coma du nourrisson déclenché par le jeûne : quel groupe de maladies ?
+- Intoxication au paracétamol / Tumeur cérébrale / Maladie cœliaque
+
+@ r61-coma-w-cause
+= Coma non traumatique de l’adulte : cause la plus fréquente ? ⇒ Toxique
+~ Adulte comateux sans traumatisme : quelle cause domine ?
+~ Quelle est la première cause de coma non traumatique ?
+- Infectieuse / Endocrinienne / Épileptique
+
+@ r61-mgn-w-id
+= Malaise grave du nourrisson : signe évocateur rapporté par les parents ? ⇒ Changement de couleur
+~ Que décrivent les parents lors d’un malaise du nourrisson ?
+~ Quel signe cutané rapporté définit un malaise inopiné ?
+- Selles vertes / Hoquet répété / Régurgitations
+
+@ r61-coma-w-orient
+= Coma avec myosis serré et bradypnée : orientation ? ⇒ Intoxication aux opiacés
+~ Pupilles en tête d’épingle et respiration lente : quelle intoxication ?
+~ Coma, 6 cycles par minute, pupilles punctiformes : cause ?
+- Intoxication au méthanol / Intoxication aux antihistaminiques / Intoxication au CO
+
+@ r61-dtp-d-int3
+= Pilule et carbamazépine : risque ? ⇒ Échec contraceptif
+~ Carbamazépine et pilule : que peut-il arriver ?
+~ Épileptique traitée par carbamazépine, sous pilule : quel risque ?
+- Aménorrhée définitive / Hyponatrémie par la pilule / Épilepsie réfractaire
+
+@ r61-tf-w-lefort-beance
+= Fracture de Le Fort : trouble de l’articulé typique ? ⇒ Béance antérieure
+~ Le Fort : que constate-t-on quand le patient mord ?
+~ Quel trouble dentaire trahit une disjonction crânio-faciale ?
+- Diastème / Rotation des incisives / Perte des molaires
+
+@ r61-tf-w-morsure-decl
+= Morsure par un chien : démarche administrative obligatoire ? ⇒ Déclaration en mairie
+~ Morsure de chien : à qui la déclarer ?
+~ Quelle formalité suit une morsure de chien ?
+- Déclaration à la préfecture maritime / Inscription au registre vétérinaire / Signalement au Conseil de l’Ordre
+
+@ r61-tf-w-zygoma
+= Fracture du zygoma : signe à la palpation du rebord orbitaire inférieur ? ⇒ Marche d’escalier
+~ Pommette cassée : que sent-on sous l’œil ?
+~ Rebord orbitaire inférieur : quel signe de fracture palper ?
+- Pulsation / Tuméfaction élastique / Point douloureux dentaire
+
+@ r61-pe-w-surv
+= Pré-éclampsie sous sulfate de magnésium : surveillance clinique clé ? ⇒ Réflexes ostéotendineux
+~ Magnésium intraveineux : quel signe annonce un surdosage ?
+~ Que contrôler au marteau chez une patiente sous magnésium ?
+- Diamètre pupillaire / Coloration cutanée / Œdèmes
+
+@ r61-brul-w-grav
+= Brûlure de l’adulte : surface cutanée brûlée définissant une brûlure grave ? ⇒ > 20 % de la surface corporelle
+~ À partir de quelle surface totale une brûlure d’adulte est-elle grave ?
+~ Adulte brûlé : quel pourcentage impose un centre spécialisé ?
+- > 40 % de la surface corporelle / > 2 % de la surface / > 80 % de la surface
+
+@ r61-lam-m-mye2
+= Seuil médullaire de blastes définissant la leucémie aiguë ? ⇒ ≥ 20 %
+~ Combien de blastes au myélogramme pour une leucémie aiguë ?
+~ Leucémie aiguë : pourcentage médullaire minimal de blastes ?
+- ≥ 1 % / ≥ 40 % / ≥ 75 %
+
+@ r61-gjr-ov3-pas1
+= Morsure de {chien au mollet|chat à la main}, rougeur douloureuse en {3-12} h : germe ? ⇒ Pasteurella multocida
+~ Morsure infectée en moins de 12 heures : quelle bactérie ?
+~ Quel germe infecte très vite une morsure de chien ou de chat ?
+- Eikenella corrodens / Bartonella henselae / Francisella tularensis
+
+@ r61-gjr-ov3-sta1
+= Rougeur {de jambe|de l’avant-bras} centrée sur un abcès purulent : germe ? ⇒ Staphylocoque doré
+~ Collection purulente entourée de rougeur : quel germe ?
+~ Quelle bactérie donne une cellulite avec abcès ?
+- Haemophilus influenzae / Entérocoque / Corynebacterium minutissimum
+
+@ r61-gjr-w-autre
+= Diabétique, pied rouge, chaud, déformé, non fébrile : diagnostic à évoquer ? ⇒ Pied de Charcot aigu
+~ Pied diabétique chaud et déformé sans fièvre : que penser ?
+~ Neuropathie, pied rouge aux os fragmentés : quel nom ?
+- Goutte tophacée / Ostéite bactérienne / Entorse simple
+
+@ r61-ebm-ov2-pro1
+= Essai PROBE : qui reste en insu du traitement reçu ? ⇒ Le comité d’évaluation
+~ Essai PROBE : qui ignore le groupe du patient ?
+~ Que signifie l’aveugle dans un essai PROBE ?
+- Le pharmacien / Le promoteur / L’infirmier de recherche
+
+@ r61-lam-d-def2
+= Leucémie aiguë : anomalie fondamentale ? ⇒ Blocage de différenciation précoce
+~ Quel défaut cellulaire définit une leucémie aiguë ?
+~ Pourquoi les blastes s’accumulent-ils dans la moelle ?
+- Allongement de vie des plaquettes / Destruction splénique / Fibrose primitive
+
+@ r61-lam-d-def3
+= Leucémie aiguë avec t(15;17), 12 % de blastes : diagnostic retenu ? ⇒ Oui
+~ Translocation PML-RARA avec 12 % de blastes : est-ce une leucémie ?
+~ t(15;17) et moins de 20 % de blastes : que conclure ?
+- Non, myélodysplasie / Non, réaction leucémoïde / Oui, si plaquettes normales
+
+@ r61-avc-b-prn3
+= AVC carotidien, sténose symptomatique à 80 % : prévention ? ⇒ Endartériectomie
+~ AVC sur carotide sténosée à 80 % : quel geste prévient la récidive ?
+~ Sténose carotide symptomatique serrée : quelle chirurgie ?
+- Pontage coronaire / Fermeture de foramen ovale / Craniectomie
+
+@ r61-rau-w-bilan
+= RAU : examen biologique à prélever à la pose de la sonde ? ⇒ ECBU
+~ Rétention d’urine : que prélever lors du sondage ?
+~ Quel examen d’urine accompagne la pose de sonde ?
+- Protéinurie des 24 heures / Cytologie urinaire / Osmolalité
+
+@ r61-mb-e3-gust1
+= Fracture ouverte avec lésion vasculaire à réparer : type de Gustilo ? ⇒ IIIC
+~ Fracture ouverte avec artère rompue : quel stade de Gustilo ?
+~ Classification de Gustilo : stade avec réparation vasculaire ?
+- IV / IIIB / 0
+
+@ r61-estm-w-decouv
+= Épigastralgies, amaigrissement, anémie ferriprive : examen clé ? ⇒ Gastroscopie avec biopsies
+~ Amaigrissement, anémie et douleur gastrique : quel examen ?
+~ Suspicion de cancer de l’estomac : comment le prouver ?
+- Test au rouge Congo / pH-métrie / Sérologie H. pylori
+
+@ r61-coma-w-def
+= Coma : score de Glasgow habituellement retenu ? ⇒ ≤ 8
+~ À partir de quel Glasgow parle-t-on de coma ?
+~ Glasgow définissant le coma ?
+- ≤ 10 / ≤ 13 / ≤ 5
+
+@ r61-tovr-o-typ2
+= Kyste fonctionnel ovarien : effet d’une pilule œstroprogestative ? ⇒ Pas de régression du kyste
+~ Une pilule fait-elle disparaître un kyste fonctionnel ?
+~ Kyste fonctionnel sous pilule combinée : quel bénéfice attendre ?
+- Transformation en kyste organique / Régression en un cycle / Torsion évitée
+
+@ r61-tf-ov4-fer1
+= Thalassémie, transfusions répétées, ferritine à {1 500|2 500|3 500} µg/L : traitement ? ⇒ Chélation du fer
+~ Thalassémique polytransfusé à la ferritine élevée : que prescrire ?
+~ Surcharge en fer transfusionnelle : quel traitement ?
+- Acide folique / Érythropoïétine / Splénectomie seule
+
+@ r61-dtp-b-pre3
+= Bêtabloquant au long cours avant chirurgie : conduite ? ⇒ Maintien
+~ Opéré sous bisoprolol : que faire du traitement ?
+~ Chirurgie programmée : faut-il interrompre un bêtabloquant ancien ?
+- Arrêt un mois avant / Doublement de la dose / Relais par un nitré
+
+@ r61-mye-i-wal3
+= Waldenström avec céphalées, flou visuel et épistaxis : complication ? ⇒ Syndrome d’hyperviscosité
+~ IgM très élevée, vision trouble et saignement de nez : syndrome ?
+~ Waldenström : quelle urgence justifie des plasmaphérèses ?
+- Syndrome de lyse / Infiltration méningée / Cryoglobulinémie isolée
+
+@ r61-hmen-t-cmp2
+= Hémorragie méningée avec hyponatrémie : traitement à éviter ? ⇒ Restriction hydrique
+~ Sodium bas après une hémorragie méningée : que ne pas faire ?
+~ Hémorragie sous-arachnoïdienne et hyponatrémie : mesure dangereuse ?
+- Remplissage prudent / Surveillance de la diurèse / Nimodipine
+
+@ r61-tves-l-rtu2
+= RTUV : pourquoi exiger du muscle dans les copeaux ? ⇒ Exclure l’infiltration du détrusor
+~ Pourquoi du muscle doit-il figurer sur la résection de vessie ?
+~ Tumeur de vessie réséquée : que vérifie le pathologiste dans le muscle ?
+- Mesurer la contractilité / Chercher une bilharziose / Estimer le débit
+
+@ r61-mb-w-prec
+= Fracture fermée récente du fémur : complication générale précoce ? ⇒ Embolie graisseuse
+~ Détresse respiratoire et pétéchies après une fracture du fémur : cause ?
+~ Quelle embolie menace dans les 72 heures d’une fracture du fémur ?
+- Embolie gazeuse / Raideur du genou / Consolidation retardée
+
+@ r61-mb-a-mor1
+= Traumatisé grave : première cause de mortalité globale ? ⇒ Lésions cérébrales
+~ De quoi meurent surtout les traumatisés graves ?
+~ Traumatisme sévère : quelles lésions tuent le plus ?
+- Lésions rénales / Lésions digestives basses / Fractures du bassin
+
+@ r61-lam-w-def
+= Leucémie aiguë : mécanisme définissant la maladie ? ⇒ Prolifération de précurseurs bloqués
+~ Qu’est-ce qui caractérise une leucémie aiguë ?
+~ Pourquoi le sang est-il pauvre en cellules normales dans une leucémie aiguë ?
+- Prolifération de plasmocytes / Hyperproduction d’hématies / Fibrose isolée
+
+@ r61-ttes-a-fdr2
+= Cryptorchidie : multiplication du risque de cancer testiculaire ? ⇒ × 4 à 6
+~ De combien une cryptorchidie augmente-t-elle le risque de cancer ?
+~ Testicule non descendu : facteur multiplicatif du risque tumoral ?
+- × 20 / × 1,5 / × 100
+
+@ r61-avc-w-prono
+= Échelle évaluant le handicap fonctionnel après un AVC ? ⇒ Rankin modifiée
+~ Quelle échelle va de 0 à 6 pour le handicap après AVC ?
+~ Pronostic fonctionnel à 3 mois d’un AVC : quel score ?
+- Hunt et Hess / ASPECTS / CHA2DS2-VA
+
+@ r61-tves-y2-mp2
+= Maladie professionnelle : qui fait la déclaration ? ⇒ Le patient
+~ Qui déclare une maladie professionnelle à la caisse ?
+~ Maladie professionnelle : à qui revient la démarche ?
+- Le syndicat / L’inspecteur du travail / Le pharmacien
+
+@ r61-ebm-c-met2
+= Méta-analyse : graphique pour évaluer le biais de publication ? ⇒ Funnel plot
+~ Quel graphique cherche des études non publiées ?
+~ Méta-analyse : comment voir un biais de publication ?
+- Histogramme / Diagramme de Venn / Boîte à moustaches
+
+@ r61-dtp-i-sev2
+= Arrêt d’une benzodiazépine au long cours : modalité ? ⇒ Paliers de 10 à 25 % sur 4 à 12 semaines
+~ Comment arrêter une benzodiazépine ancienne ?
+~ Zopiclone ou bromazépam depuis 10 ans : quel schéma d’arrêt ?
+- Arrêt un jour sur deux / Réduction de moitié puis arrêt à J3 / Paliers de 1 % sur 5 ans
+
+@ r61-dtp-i-sev3
+= Addiction aux opioïdes : stratégie de première intention ? ⇒ Traitement de substitution
+~ Dépendance à l’héroïne : que proposer d’abord ?
+~ Opioïdes : quelle prise en charge limite rechute et surdose ?
+- Hospitalisation sous contrainte / Neuroleptique retard / Isolement
+
+@ r61-ebm-a-ins1
+= Essai ouvert à critère jugé en aveugle : nom ? ⇒ PROBE
+~ Médecin et patient informés, évaluateur en aveugle : quel essai ?
+~ Quel plan d’essai associe traitement ouvert et évaluation masquée ?
+- Double insu / Essai de phase I / Essai adaptatif
+
+@ r61-tovr-a-ana2
+= Cancer de l’ovaire : quand proposer l’oncogénétique ? ⇒ Épithélial non mucineux de haut grade
+~ Quel cancer de l’ovaire fait demander un test BRCA ?
+~ Quelle histologie ovarienne justifie une consultation d’oncogénétique ?
+- Fibrome ovarien / Tumeur de la granulosa / Tératome mature
+
+@ lot-303-02
+= Nombre de nouveaux cancers de l’estomac par an en France ? ⇒ Environ 6 500
+~ Combien de cancers gastriques découvre-t-on par an en France ?
+~ Incidence annuelle du cancer de l’estomac en France ?
+- Environ 25 000 / Environ 1 200 / Environ 300
+
+@ r61-estm-a-evo2
+= Cancer gastrique : nom de la métastase ovarienne ? ⇒ Tumeur de Krukenberg
+~ Métastase ovarienne d’un cancer de l’estomac : quel nom ?
+~ Quel nom porte l’atteinte ovarienne d’un cancer digestif ?
+- Tumeur de Wilms / Tumeur de Klatskin / Tumeur de Pancoast
+
+@ r61-estm-i-exa2
+= Cancer gastrique localement avancé : examen pour la carcinose ? ⇒ Cœlioscopie exploratrice
+~ Avant de traiter un gros cancer gastrique : comment chercher une carcinose ?
+~ Quel examen voit de petites métastases péritonéales ?
+- Transit gastrique / Myélogramme / Radiographie du thorax
+
+@ r61-tovr-a-mar2
+= Jeune femme, masse ovarienne solide : diagnostic à évoquer ? ⇒ Tumeur germinale maligne
+~ Tumeur solide de l’ovaire à 18 ans : quel type craindre ?
+~ Masse ovarienne solide de l’adolescente : diagnostic ?
+- Métastase d’un cancer du sein / Kyste du corps jaune / Hydrosalpinx
+
+@ r61-tovr-germinaux
+= Masse ovarienne solide à 20 ans : marqueurs à doser ? ⇒ AFP, hCG et LDH
+~ Tumeur ovarienne d’une fille de 18 ans : quel bilan sanguin ?
+~ Suspicion de tumeur germinale : quels marqueurs ?
+- CA 125 seul / Calcitonine et ACE / SCC et CYFRA
+
+@ r61-tovr-ov1-ca125
+= Masse ovarienne suspecte chez une femme ménopausée : marqueur sérique de référence ? ⇒ CA-125
+~ Quel marqueur doser devant une masse ovarienne après 60 ans ?
+~ Carcinome ovarien suspecté : quel marqueur ?
+- CA 15-3 / Calcitonine / Thyroglobuline
+
+@ r61-tnmd-e3-lppr1
+= Dispositif médical : commission HAS donnant l’avis de remboursement ? ⇒ CNEDiMTS
+~ Quelle commission évalue un dispositif médical pour son remboursement ?
+~ Inscription à la LPPR : qui rend l’avis scientifique ?
+- Comité économique des produits de santé / Haut Conseil de la santé publique / CNIL
+
+@ r61-tves-e3-cis1
+= Carcinome in situ vésical : examen urinaire évocateur ? ⇒ Cytologie urinaire positive
+~ Quel examen d’urine fait suspecter un carcinome in situ ?
+~ Brûlures mictionnelles sans infection chez un fumeur : quel examen urinaire est parlant ?
+- Osmolalité urinaire basse / Cristallurie / Glycosurie
+
+@ r61-tves-a-epi2
+= Cancer de vessie : nouveaux cas annuels en France ? ⇒ ≈ 13 000
+~ Combien de cancers de la vessie par an en France ?
+~ Incidence annuelle du cancer de vessie ?
+- ≈ 40 000 / ≈ 4 000 / ≈ 75 000
+
+@ r61-tves-a-pro2
+= Cancer de vessie professionnel : qui déclare la maladie ? ⇒ Le patient
+~ Ouvrier exposé aux amines, cancer de vessie : qui fait la démarche ?
+~ Reconnaissance d’un cancer professionnel : qui remplit la déclaration ?
+- Le pharmacien / Le syndicat / Le maire
+
+@ r61-tves-e3-pro1
+= Cancer de vessie professionnel : délai entre exposition et cancer ? ⇒ 20 à 30 ans
+~ Combien d’années après l’exposition apparaît un cancer de vessie ?
+~ Amines aromatiques et vessie : temps de latence ?
+- 3 à 5 ans / 60 à 70 ans / Quelques semaines
+
+@ r61-estm-a-evo1
+= Linite gastrique : particularité ? ⇒ Infiltration de la paroi
+~ Qu’est-ce qui caractérise une linite ?
+~ Estomac rétréci et rigide : quelle propriété de la tumeur ?
+- Ulcération bien limitée / Pédicule fin / Régression sous IPP
+
+@ r61-mint-meditation
+= Indication validée des programmes de pleine conscience (MBCT) ? ⇒ Prévention de la rechute dépressive
+~ À quoi sert la MBCT en psychiatrie ?
+~ Pleine conscience : quelle indication est validée ?
+- Traitement du delirium / Traitement de la manie / Guérison de l’autisme
+
+@ lot-314-03
+= Lésion plane de haut grade à haut risque de progression ? ⇒ Carcinome in situ (CIS)
+~ Quelle lésion plane de la vessie devient souvent infiltrante ?
+~ Tumeur vésicale plane et agressive : laquelle ?
+- Polype fibroépithélial / Leucoplasie / Papillome urothélial
+
+@ r61-tnmd-c-aid1
+= Siège de douche, couverts adaptés : de quoi s’agit-il ? ⇒ Aides techniques
+~ Barre d’appui, enfile-bas : à quelle catégorie appartiennent-ils ?
+~ Objets qui compensent une incapacité : quel nom ?
+- Orthèses sur mesure / Implants / Médicaments
+
+@ r61-tnmd-e3-aide1
+= Aides techniques d’une personne handicapée : prestation de la MDPH ? ⇒ Prestation de compensation du handicap
+~ Financer un fauteuil roulant avec la MDPH : quelle prestation ?
+~ Compenser un handicap avant 60 ans : quelle aide financière ?
+- Pension d’invalidité / Prime de naissance / Chèque énergie
+
+@ r61-tves-a-cis2
+= CIS de vessie non traité : risque principal ? ⇒ Tumeur infiltrante
+~ Que devient un carcinome in situ de vessie laissé seul ?
+~ CIS vésical : pourquoi le traiter sans attendre ?
+- Infection urinaire / Incontinence / Rétention
