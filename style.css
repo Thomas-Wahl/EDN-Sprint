@@ -4458,6 +4458,78 @@ body.immersive .course {
   }
 }
 
+/* Téléphone (data-compact, réglé par game.js) : le panneau de réponse recouvre
+   le bas de la piste. L’énoncé n’est donc plus une bulle : il s’affiche en
+   entier en haut du panneau, dès le début. Les bulles d’indices gardent la
+   piste, sur deux rangées entre le HUD et le panneau. */
+.arena[data-compact="true"] #clues li.opening {
+  display: none;
+}
+
+/* La barre du navigateur réduit la hauteur utile (≈ 660 px sur un écran de
+   844) : la piste garde assez de place pour que les réponses restent lisibles. */
+body:not(.immersive) .arena[data-compact="true"] .course {
+  height: clamp(355px, max(55dvh, min(100dvh - 150px, 464px)), 640px);
+}
+
+.arena[data-compact="true"] #clues li {
+  width: auto;
+  max-width: 54%;
+  padding: 5px 9px;
+  gap: 7px;
+  font-size: 14px;
+}
+
+.arena[data-compact="true"] #clues li svg {
+  width: 18px;
+}
+
+.arena[data-compact="true"] #clues li:nth-child(even) {
+  top: calc(var(--hud-bottom, 88px) + 5px);
+  bottom: auto;
+}
+
+.arena[data-compact="true"] #clues li:nth-child(odd) {
+  bottom: calc(var(--answer-extra) + 3px);
+}
+
+.arena[data-compact="true"] .answer-head {
+  flex-wrap: wrap;
+  row-gap: 4px;
+}
+
+.arena[data-compact="true"] .head-line {
+  display: contents;
+}
+
+.arena[data-compact="true"] .head-line > * {
+  white-space: normal;
+}
+
+.arena[data-compact="true"] .head-line #questionRecall {
+  order: -1;
+  flex: 1 0 100%;
+  font-size: 1rem;
+  line-height: 1.3;
+}
+
+.arena[data-compact="true"] .head-line #questionRecall::before {
+  content: attr(data-label) " · ";
+}
+
+.arena[data-compact="true"] .head-line #answerPrompt {
+  flex: 1;
+}
+
+.arena[data-compact="true"] .head-line > #answerHint {
+  opacity: 1;
+}
+
+.arena[data-compact="true"] .head-line:has(> #answerPrompt:not([hidden])) #answerHint,
+.arena[data-compact="true"] .head-line:has(> #answerPrompt:not([hidden])) #questionRecall {
+  display: none;
+}
+
 /* Alerte affichée seulement quand aucune sauvegarde n’est possible. */
 .save-alert {
   position: fixed;

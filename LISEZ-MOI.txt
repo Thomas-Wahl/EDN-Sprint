@@ -115,6 +115,13 @@ Seconde relecture du 22 décembre 2026 (questions v70 sans chiffre)
     mot de l'énoncé et orientait mal (« Cadre légal » pour une douleur de la
     fosse iliaque droite, à cause du mot « droit »).
 
+Affichage sur téléphone (22 décembre 2026)
+  Le panneau de réponse cachait l'énoncé, puis le rappelait coupé sur une
+    ligne. L'énoncé s'affiche maintenant en entier en haut du panneau, dès le
+    début, et les bulles d'indices restent au-dessus. Mesuré sous Chrome, de
+    360x640 à 430x932 et en 844x390 : énoncé lisible à tout moment dans
+    toutes les questions essayées. Rien ne change sur ordinateur.
+
 Nouveautés v69 (déclinaisons des questions, recommandations 2024-2026)
   Une question qui revient n'est presque plus jamais affichée à l'identique.
     data/offline-variantes.js ajoute à une carte des reformulations de son

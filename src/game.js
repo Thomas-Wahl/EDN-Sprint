@@ -475,9 +475,12 @@ function startRound() {
   round.bonus = 0;
   round.precisionLog = [];
   el('answerPrompt').hidden = true;
-  el('questionRecall').hidden = true;
+  // Sur téléphone, l'énoncé est lisible dans le panneau dès le début (style.css).
+  round.recall = compactScreen();
+  el('questionRecall').hidden = !round.recall;
   el('questionRecall').textContent = variant.clues[0].text;
   el('questionRecall').title = variant.clues[0].text;
+  el('questionRecall').dataset.label = variant.clues[0].label || 'Énoncé';
   el('precisionTrack').replaceChildren();
   round.response = prepareResponse(variant, resolveAnswer);
   round.coreMode = round.response.mode;
@@ -1307,6 +1310,11 @@ function announceRank(event) {
 }
 
 // Option LCA : retire la lecture critique du tirage et des statistiques.
+// Téléphone, dans les deux sens : la piste est trop basse pour montrer à la
+// fois l'énoncé, les indices et le panneau de réponse.
+function compactScreen() {
+  return innerWidth < 700 || innerHeight < 500;
+}
 // Panneau de réponse extensible : la place supplémentaire demandée par le
 // contenu est prise sur la piste (variable --answer-extra, voir style.css).
 const answerFit = (() => {
@@ -1331,11 +1339,24 @@ const answerFit = (() => {
     };
     // Le panneau monte par-dessus la piste sans la décaler. Pendant la saisie,
     // il laisse 200 px visibles en haut (HUD, indices, vaisseau) ; pendant la
-    // correction (piste à l'arrêt), 140 px (rien sur téléphone).
+    // correction (piste à l'arrêt), 140 px (rien sur téléphone). Sur téléphone,
+    // il reste sous le HUD deux rangées d'indices.
     const narrow = innerWidth < 700;
-    const floor = round?.active ? (narrow ? 150 : 200) : (narrow ? 0 : 140);
+    const compact = compactScreen();
+    const metrics = document.querySelector('.course .metrics');
+    const hud = metrics.offsetTop + metrics.offsetHeight;
+    const floor = round?.active ? (compact ? hud + 84 : 200) : (narrow ? 0 : 140);
     arena.style.setProperty('--course-floor', floor + 'px');
-    const course = immersive
+    arena.style.setProperty('--hud-bottom', hud + 'px');
+    if (arena.dataset.compact !== String(compact)) {
+      arena.dataset.compact = String(compact);
+      // Écran tourné en pleine question : l'énoncé rejoint le panneau.
+      if (compact && round?.active && round.phase === 'core') {
+        round.recall = true;
+        el('questionRecall').hidden = false;
+      }
+    }
+    const course = immersive || compact
       ? el('course').offsetHeight
       : Math.min(640, Math.max(355, innerHeight * 0.55));
     const cap = Math.max(0, course - floor);
