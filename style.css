@@ -4458,6 +4458,20 @@ body.immersive .course {
   }
 }
 
+/* La rangée du bas se place au-dessus du panneau de réponse au lieu d’être
+   recouverte (--clue-lift), et un énoncé très long se place un peu plus bas
+   pour ne pas passer sous le HUD (--clue-ceiling). Réglé par game.js. */
+#clues li:nth-child(odd) {
+  bottom: min(max(29%, var(--clue-lift, 0px)), var(--clue-ceiling, 100%));
+  transition: bottom var(--lift-time, 0s) cubic-bezier(0.25, 0.9, 0.3, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #clues li:nth-child(odd) {
+    transition: none;
+  }
+}
+
 /* Téléphone (data-compact, réglé par game.js) : le panneau de réponse recouvre
    le bas de la piste. L’énoncé n’est donc plus une bulle : il s’affiche en
    entier en haut du panneau, dès le début. Les bulles d’indices gardent la

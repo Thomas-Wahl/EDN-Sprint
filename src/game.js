@@ -1374,6 +1374,16 @@ const answerFit = (() => {
       needed = measure();
     }
     const extra = Math.round(Math.max(0, Math.min(cap, needed - base)));
+    // Sur ordinateur, l'énoncé et les indices de la rangée du bas se placent
+    // d'emblée au-dessus du panneau, sans passer sous le HUD (voir style.css).
+    // Ils ne remontent ensuite que si le panneau grandit pendant la question.
+    if (round?.active) {
+      const opening = el('clues').firstElementChild?.offsetHeight ?? 0;
+      arena.style.setProperty('--lift-time', round.lift === undefined ? '0s' : '0.34s');
+      round.lift = Math.max(round.lift ?? 0, extra + 12);
+      arena.style.setProperty('--clue-lift', round.lift + 'px');
+      arena.style.setProperty('--clue-ceiling', Math.max(0, course - hud - opening - 4) + 'px');
+    }
     if (Math.abs(extra - current) < 4) return;
     current = extra;
     arena.style.setProperty('--answer-extra', extra + 'px');

@@ -122,6 +122,14 @@ Affichage sur téléphone (22 décembre 2026)
     360x640 à 430x932 et en 844x390 : énoncé lisible à tout moment dans
     toutes les questions essayées. Rien ne change sur ordinateur.
 
+Affichage sur écran d'ordinateur peu haut (22 décembre 2026)
+  Quand le panneau de réponse était grand (vrai ou faux, remise en ordre,
+    tri, associations), il recouvrait le bas de l'énoncé : environ 18 % des
+    questions en 1366x650, 3 % en 1280x720. L'énoncé et la rangée d'indices
+    du bas se placent maintenant au-dessus du panneau dès le début de la
+    question. Mesuré sous Chrome sur 381 questions par taille, de 800x600 à
+    1920x1080 : énoncé jamais recouvert. Rien ne change sur téléphone.
+
 Nouveautés v69 (déclinaisons des questions, recommandations 2024-2026)
   Une question qui revient n'est presque plus jamais affichée à l'identique.
     data/offline-variantes.js ajoute à une carte des reformulations de son

@@ -106,6 +106,8 @@ Scripts classiques avec `defer`, sans modules ES. **L'ordre des balises dans `in
 
 **Téléphone** : sous 700 px de large ou 500 px de haut, `compactScreen()` (`game.js`) pose `data-compact` sur `.arena`. L'énoncé s'affiche alors en entier en haut du panneau de réponse au lieu d'être une bulle, et les bulles d'indices restent au-dessus du panneau (`style.css`, section « Téléphone »).
 
+**Ordinateur** : la bulle de l'énoncé et la rangée d'indices du bas se placent dès le début de la question au-dessus du panneau de réponse (`--clue-lift` et `--clue-ceiling`, réglés par `answerFit` dans `game.js`). Elles ne remontent ensuite que si le panneau grandit pendant la question.
+
 `decors.js` est chargé juste après la piste, sans `defer`, pour que le décor soit juste dès le premier affichage. `secrets.js` doit précéder `game.js`.
 
 ## 4. Comment le jeu choisit une question
@@ -207,7 +209,7 @@ Le contrôle du 22 décembre 2026 n'a trouvé ni mot de passe, ni clé, ni adres
 Par ordre d'intérêt :
 
 1. **Éviter le mélange de versions après une mise à jour** : le navigateur peut garder d'anciens fichiers quelques minutes. Ajouter `?v=70` aux adresses des scripts et de la feuille de style dans `index.html`, et changer ce numéro à chaque publication.
-2. **Tester sous Safari et Firefox**, ordinateur et téléphone. Seul Chrome a été testé, le téléphone par simulation (de 360×640 à 430×932, et 844×390). Sur un portable bas (1366×650), le panneau de réponse mord encore sur la bulle de l'énoncé dans 7 questions sur 25.
+2. **Tester sous Safari et Firefox**, ordinateur et téléphone. Seul Chrome a été testé, le téléphone par simulation (de 360×640 à 430×932, et 844×390).
 3. **Vérifier l'exactitude** : un sondage par un médecin, puis les questions d'avant la v70. Remplacer aussi les sources génériques par la page exacte.
 4. **Coder la prochaine session des EDN** dans `data/annales.txt`.
 5. **Corriger et varier plutôt qu'ajouter** : sur les objectifs fréquents, environ 4 idées sur 10 sont déjà dans la banque. Écrire des reformulations pour les questions qui n'en ont pas encore, en commençant par les plus tirées.
