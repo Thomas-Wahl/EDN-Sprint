@@ -20230,3 +20230,927 @@ x L’EPO est autorisée hors compétition ⇄ L’EPO est interdite en permanen
 ~ Joueur excessif, le parcours : vrai ou faux ?
 x La femme est plus touchée ⇄ L’homme est plus touché
 x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquents
+
+@ r61-prc-b3-pass1
+= Hôpital : dispositif d’accès aux soins des personnes sans couverture ? ⇒ PASS
+~ Patient sans droits ouverts : où l’adresser à l’hôpital ?
+~ Structure hospitalière pour patients précaires sans Assurance maladie ?
+- SAMU social / Service des urgences / CCAS
+
+@ r61-alc-f3-rep1
+= Repères à moindre risque : jours sans alcool par semaine ? ⇒ Plusieurs jours
+~ Consommation d’alcool à faible risque : pauses conseillées dans la semaine ?
+~ Alcool : combien de jours sans boire chaque semaine ?
+- Un jour sur dix / Seulement les jours fériés / Un seul jour par trimestre
+
+@ edn-097-01-v58
+= Comment définit-on une polyradiculonévrite ? ⇒ Atteinte des racines et des troncs nerveux
+~ Que lèse une polyradiculonévrite ?
+~ Polyradiculonévrite : quelles structures nerveuses sont touchées ?
+- Atteinte d’un seul tronc nerveux / Atteinte des cordons postérieurs / Atteinte des fibres musculaires
+
+@ lot-089-12
+= Surdité de perception unilatérale de l’adulte : imagerie à demander ? ⇒ IRM des conduits auditifs internes
+~ Perte d’audition d’un seul côté, type perception : quelle image ?
+~ Adulte sourd d’une oreille par atteinte neurosensorielle : quel examen d’imagerie ?
+- TEP cérébrale / Scanner des rochers injecté / Échographie cervicale
+
+@ r61-paup-chalazion
+= Nodule palpébral peu douloureux, à distance du bord libre, depuis 3 semaines : diagnostic ? ⇒ Chalazion
+~ Boule ferme de la paupière, peu sensible, loin des cils : quel nom ?
+~ Granulome d’une glande de Meibomius : comment l’appelle-t-on ?
+- Xanthélasma / Blépharite / Kyste dermoïde
+
+@ r61-paup-ectropion
+= Bord libre de la paupière inférieure éversé vers l’extérieur : diagnostic ? ⇒ Ectropion
+~ Paupière inférieure retournée vers la joue : quel terme ?
+~ Comment appelle-t-on une paupière qui bascule en dehors ?
+- Trichiasis / Lagophtalmie / Dermatochalasis
+
+@ r61-paup-orgelet
+= Petite tuméfaction rouge douloureuse du bord libre centrée par un cil : diagnostic ? ⇒ Orgelet
+~ Furoncle d’un cil : quel nom lui donne-t-on ?
+~ Infection aiguë du follicule d’un cil : diagnostic ?
+- Blépharite / Dacryocystite / Conjonctivite
+
+@ r61-paup-ptosis
+= Comment définit-on un ptosis ? ⇒ Paupière supérieure abaissée
+~ Ptosis : que voit-on ?
+~ Que signifie le mot ptosis ?
+- Paupière rétractée / Cils tournés vers l’œil / Peau palpébrale en excès
+
+@ r61-rcsp-turner
+= Retard statural isolé à −2,5 DS chez une fille : examen à ne pas oublier ? ⇒ Caryotype
+~ Fille petite sans autre signe : quel examen génétique demander ?
+~ Fille à −2,5 DS sans cause évidente : quel examen y penser ?
+- Puce à ADN / Dosage de la prolactine / Séquençage de l’exome
+
+@ edn-087-01-v55
+= Qu’est-ce qu’une épistaxis ? ⇒ Saignement des fosses nasales
+~ Épistaxis : d’où vient le sang ?
+~ Que signifie le mot épistaxis ?
+- Saignement de l’oreille / Saignement du pharynx / Saignement des voies aériennes basses
+
+@ lot-078-10
+= Usage sans dommage, mais au volant : quel type d’usage ? ⇒ Usage à risque
+~ Boire puis conduire, sans dommage pour l’instant : quel usage ?
+~ Consommation d’alcool sans conséquence mais dangereuse par le contexte : comment la nommer ?
+- Mésusage sévère / Sevrage / Abstinence
+
+@ r61-mig-a3-cat1
+= Migraine survenant le samedi matin : facteur favorisant classique ? ⇒ Détente après le stress
+~ Migraine du week-end : quel déclencheur ?
+~ Pourquoi une migraine survient-elle le premier jour de repos ?
+- Exposition au froid / Carence en magnésium / Reprise du travail
+
+@ r61-refr-emmetrope
+= Définition de l’œil emmétrope ? ⇒ Image nette sur la rétine sans accommodation
+~ Qu’est-ce qu’un œil sans défaut optique ?
+~ Œil emmétrope : où se forme l’image ?
+- Œil qui accommode en permanence / Œil dont l’image se forme derrière la rétine / Œil sans cristallin
+
+@ r61-rch-c3-sonn1
+= Lombalgie : douleur radiculaire reproduite par la pression paravertébrale ? ⇒ Signe de la sonnette
+~ Appuyer près de l’épineuse déclenche la sciatique : quel signe ?
+~ Quel signe rachidien réveille la douleur dans la jambe à la pression ?
+- Signe de Léri / Signe de Babinski / Signe de Trousseau
+
+@ r61-alc-g3-soc1
+= Seuil légal d’alcoolémie pour un conducteur titulaire du permis probatoire ? ⇒ 0,2 g/L
+~ Jeune conducteur : quelle alcoolémie maximale ?
+~ Permis probatoire : à partir de quel taux est-on en infraction ?
+- 0,1 g/L / 0,3 g/L / 0,7 g/L
+
+@ r61-alc-m3-rep1
+= Repère de consommation à faible risque : nombre maximal de verres standard par semaine ? ⇒ 10
+~ Combien de verres par semaine au plus selon Santé publique France ?
+~ Alcool : quelle limite hebdomadaire conseillée ?
+- 15 / 5 / 12
+
+@ r61-alc-r3-vst1
+= Verre standard d’alcool en France : quantité d’alcool pur ? ⇒ 10 g
+~ Un verre servi au bar contient combien d’alcool pur ?
+~ Combien de grammes d’alcool dans un verre standard français ?
+- 14 g / 8 g / 25 g
+
+@ r61-alc-t3-tc1
+= Conducteur de transport en commun : seuil légal d’alcoolémie ? ⇒ 0,2 g/L
+~ Chauffeur de bus : quelle alcoolémie maximale ?
+~ Transport de voyageurs : à partir de quel taux est-on en infraction ?
+- 0,1 g/L / 0,3 g/L / 0,6 g/L
+
+@ r61-rad-a3-c7
+= Douleur face postérieure du bras jusqu’au majeur : racine ? ⇒ C7
+~ Névralgie qui descend au majeur : quelle racine ?
+~ Quelle racine donne une douleur jusqu’au 3e doigt ?
+- T1 / C4 / C3
+
+@ r61-rad-f3-cerv1
+= Douleur du bord ulnaire de la main jusqu’à l’auriculaire : racine ? ⇒ C8
+~ Douleur jusqu’au petit doigt : quelle racine cervicale ?
+~ Névralgie cervico-brachiale touchant le 5e doigt : quelle racine ?
+- T2 / C4 / C3
+
+@ r61-oeil-lentilles
+= Porteur de lentilles, œil très douloureux, tache blanche cornéenne : diagnostic ? ⇒ Abcès de cornée
+~ Lentilles et point blanc sur la cornée : que craindre ?
+~ Infiltrat cornéen blanc chez un porteur de lentilles : diagnostic ?
+- Ptérygion / Uvéite antérieure / Kératite herpétique dendritique
+
+@ r61-oeil-z2-ker1
+= Kératite infectieuse : place des corticoïdes locaux ? ⇒ Contre-indiqués
+~ Cornée infectée : faut-il un collyre corticoïde ?
+~ Collyre corticoïde et kératite infectieuse : quelle règle ?
+- Débutés avant l’antibiotique / Autorisés si l’œil est rouge / Utiles pour calmer la douleur
+
+@ r61-cm-z2-ves1
+= Vessie neurologique rétentionnelle : objectif des autosondages ? ⇒ Protéger le haut appareil urinaire
+~ Pourquoi se sonder plusieurs fois par jour après une lésion médullaire ?
+~ Autosondage : que cherche-t-on à préserver ?
+- Éviter la constipation / Rétablir la sensibilité / Obtenir une urine colorée
+
+@ r61-taba-a3-inef1
+= Arrêt du tabac : méthode sans efficacité démontrée ? ⇒ Auriculothérapie
+~ Quelle aide au sevrage tabagique manque de preuve ?
+~ Arrêter de fumer : quelle technique est sans effet prouvé ?
+- Entretien motivationnel / Bupropion / Patch et gomme associés
+
+@ lot-082-02
+= Cécité monoculaire transitoire de quelques minutes : signification ? ⇒ AIT rétinien
+~ Perte de vue d’un œil pendant 5 minutes : de quoi s’agit-il ?
+~ Amaurose fugace : que traduit-elle ?
+- Glaucome chronique / Névrite optique / Crise d’épilepsie occipitale
+
+@ r61-mig-b3-trij1
+= Névralgie du trijumeau typique : examen recommandé ? ⇒ IRM cérébrale
+~ Décharges électriques de la joue : quelle imagerie ?
+~ Trijumeau : quel examen avant de parler de forme essentielle ?
+- Doppler des carotides / Scanner dentaire / Radiographie de la mandibule
+
+@ r61-surd-x2-irm1
+= Surdité de perception unilatérale inexpliquée : imagerie ? ⇒ IRM des angles ponto-cérébelleux
+~ Oreille gauche moins bonne sans explication, type perception : quelle image ?
+~ Éliminer un schwannome vestibulaire : quel examen ?
+- Scanner des rochers sans injection / Panoramique dentaire / Artériographie cérébrale
+
+@ r61-sal-a3-sten1
+= Ostium du canal de Sténon : repère dentaire ? ⇒ 2e molaire supérieure
+~ Face à quelle dent s’ouvre le canal de la parotide ?
+~ Canal de Sténon : près de quelle dent débouche-t-il ?
+- 1re prémolaire inférieure / Incisive latérale supérieure / 1re molaire inférieure
+
+@ r61-sal-g3-lith1
+= Tuméfaction sous-mandibulaire douloureuse au repas, régressive ensuite : diagnostic ? ⇒ Lithiase submandibulaire
+~ Gonflement sous la mâchoire à chaque repas : quelle cause ?
+~ Hernie salivaire sous-mandibulaire : quel diagnostic ?
+- Abcès dentaire / Syndrome de Gougerot-Sjögren / Adénome pléomorphe
+
+@ r61-sal-q2-ste1
+= Ostium du canal de Sténon : situation ? ⇒ Face interne de la joue
+~ Où cherche-t-on l’orifice du Sténon ?
+~ La salive parotidienne arrive où dans la bouche ?
+- Base de langue / Palais dur / Crête gingivale inférieure
+
+@ r61-vis-z2-ams1
+= Grille d’Amsler : modalités d’utilisation ? ⇒ Œil par œil à 30 cm
+~ Comment regarder la grille d’Amsler ?
+~ Test d’Amsler à la maison : quelle consigne ?
+- Deux yeux ouverts à 30 cm / Dans l’obscurité à 1 mètre / Œil par œil à 2 mètres
+
+@ edn-060-01-v58
+= Définition OMS de la santé mentale ? ⇒ Bien-être face aux difficultés
+~ Santé mentale selon l’OMS : quelle idée centrale ?
+~ Comment l’OMS décrit-elle la santé mentale ?
+- Absence d’émotion négative / Réussite professionnelle / Capacité à vivre seul
+
+@ r61-taba-u3-ec1
+= Cigarette électronique : principe de fonctionnement ? ⇒ Aérosol d’un liquide chauffé, sans combustion
+~ Vapoter : que se passe-t-il dans l’appareil ?
+~ Comment une e-cigarette délivre-t-elle la nicotine ?
+- Dissolution de nicotine dans la salive / Pyrolyse de feuilles de tabac / Gaz comprimé nicotiné
+
+@ r61-glc-c3-iri1
+= Glaucome aigu par fermeture de l’angle : traitement définitif ? ⇒ Iridotomie au laser bilatérale
+~ Fermeture aiguë de l’angle : quel geste évite la récidive ?
+~ Après une crise de glaucome aigu : que faire aux deux yeux ?
+- Vitrectomie / Injection intravitréenne d’anti-VEGF / Greffe de cornée
+
+@ r61-alc-b3-sev1
+= Prévention du sevrage alcoolique : adaptation des benzodiazépines ? ⇒ Score de Cushman
+~ Sevrage alcoolique : quel score guide la dose de diazépam ?
+~ Quel score surveille l’intensité d’un sevrage alcoolique ?
+- Score CAGE / Score FACE / Score de Child-Pugh
+
+@ r61-pra-t3-inh1
+= Guillain-Barré avec troubles de déglutition : risque principal ? ⇒ Pneumopathie d’inhalation
+~ Guillain-Barré et fausses routes : que craindre ?
+~ Atteinte bulbaire d’une PRN aiguë : quelle complication ?
+- Perforation œsophagienne / Méningite bactérienne / Embolie gazeuse
+
+@ r61-pra-z2-gb1
+= Guillain-Barré : proportion de patients nécessitant une ventilation mécanique ? ⇒ Environ 25 %
+~ Combien de Guillain-Barré finissent sous respirateur ?
+~ Guillain-Barré : quelle part passe par la ventilation ?
+- Environ 5 % / Environ 50 % / Environ 75 %
+
+@ r61-paup-iii
+= Ptosis brutal avec mydriase et céphalée : examen à faire en urgence ? ⇒ Angioscanner ou angio-IRM cérébrale
+~ Paupière tombée, pupille dilatée et mal de tête : quel examen ?
+~ III douloureux et mydriase : quelle imagerie sans attendre ?
+- Doppler des carotides / Scanner des orbites sans injection / Radiographie du crâne
+
+@ r61-p66-adapt-enfant-ttt
+= Traitement de première intention d’un trouble de l’adaptation chez l’enfant ? ⇒ Psychothérapie et soutien familial
+~ Enfant mal adapté à un déménagement : quel traitement ?
+~ Aider un enfant après un stress : que proposer d’abord ?
+- Mélatonine au long cours / Hospitalisation en pédopsychiatrie / Méthylphénidate
+
+@ r61-rch-t3-met1
+= Rachialgie tumorale : cause la plus fréquente ? ⇒ Métastase vertébrale
+~ Mal de dos d’origine tumorale : quelle lésion le plus souvent ?
+~ Quelle tumeur de vertèbre est la plus fréquente ?
+- Ostéome ostéoïde / Chordome / Méningiome
+
+@ r61-paup-a3-ent1
+= Entropion en attente de chirurgie : mesure temporaire ? ⇒ Adhésif tirant la paupière
+~ Paupière enroulée vers l’œil : que faire en attendant l’opération ?
+~ Entropion : quel geste simple protège la cornée ?
+- Occlusion de l’œil sain / Compresses froides / Injection de corticoïde
+
+@ r61-paup-a3-org1
+= Orgelet : de quelle infection s’agit-il ? ⇒ Furoncle du follicule d’un cil
+~ Orgelet : où est l’infection ?
+~ Quelle structure est infectée dans un orgelet ?
+- Infection de la glande lacrymale / Kyste épidermique / Infection de la conjonctive bulbaire
+
+@ r61-paup-f3-chal1
+= Nodule palpébral indolore, chronique, à distance du bord libre : diagnostic ? ⇒ Chalazion
+~ Boule de paupière froide, présente depuis un mois : quel nom ?
+~ Quel nodule palpébral est inflammatoire mais non infectieux ?
+- Carcinome sébacé / Xanthélasma / Molluscum
+
+@ r61-paup-f3-ect1
+= Ectropion sénile symptomatique : traitement ? ⇒ Chirurgie palpébrale
+~ Paupière éversée qui larmoie chez un aîné : que proposer ?
+~ Ectropion gênant : quel traitement définitif ?
+- Larmes artificielles seules / Toxine botulique / Laser argon
+
+@ r61-paup-f3-ent1
+= Cils déviés vers la cornée sur un bord palpébral normalement positionné ? ⇒ Trichiasis
+~ Cils qui frottent la cornée, paupière en place : quel nom ?
+~ Comment appelle-t-on une mauvaise direction des cils ?
+- Distichiasis / Madarose / Blépharochalasis
+
+@ r61-paup-g3-ch1
+= Chalazion récent : traitement de première intention ? ⇒ Compresses chaudes et massages
+~ Chalazion de quelques jours : que conseiller ?
+~ Boule de paupière récente : quels soins ?
+- Collyre anesthésique / Aciclovir pommade / Occlusion palpébrale
+
+@ r61-oeil-t3-hsc1
+= Hémorragie sous-conjonctivale isolée : délai de régression ? ⇒ 1 à 3 semaines
+~ Tache rouge du blanc de l’œil : en combien de temps part-elle ?
+~ Hémorragie sous-conjonctivale banale : quelle durée ?
+- 2 à 3 jours / 2 à 3 mois / Moins de 6 heures
+
+@ r61-dpm-f3-som1
+= Jeune enfant, cris en début de nuit, amnésie au réveil : diagnostic ? ⇒ Terreurs nocturnes
+~ Enfant qui hurle la nuit et oublie tout : quel trouble ?
+~ Éveil en pleurs une heure après l’endormissement, sans souvenir : diagnostic ?
+- Somnambulisme / Insomnie d’endormissement / Narcolepsie
+
+@ r61-dpm-z2-enc1
+= Encoprésie : âge à partir duquel on la retient ? ⇒ 4 ans
+~ À partir de quel âge parle-t-on d’encoprésie ?
+~ Souillures fécales : quel âge minimal pour le diagnostic ?
+- 3 ans / 6 ans / 8 ans
+
+@ r61-dpm-z2-reg1
+= Régression des acquisitions d’un nourrisson : conduite ? ⇒ Bilan neurologique rapide
+~ Bébé qui perd ce qu’il savait faire : que faire ?
+~ Perte d’acquisitions chez un nourrisson : quelle suite donner ?
+- Rassurer les parents / Contrôle au prochain vaccin / Entrée en crèche
+
+@ r61-mal2-sbs-tdm-cas
+= Nourrisson, HSD bilatéral et de la faux, récit absent : évoquer ? ⇒ Syndrome du bébé secoué
+~ Bébé, sang sous-dural bilatéral sans explication : que suspecter ?
+~ Quelle cause à un HSD interhémisphérique du nourrisson ?
+- Convulsion fébrile simple / Rupture d’anévrisme / Accouchement par ventouse
+
+@ lot-074-16
+= Attaque de panique aux urgences, échec de la réassurance : traitement ? ⇒ Benzodiazépine per os, demi-vie courte
+~ Crise d’angoisse persistante aux urgences : quel médicament ?
+~ La réassurance échoue pendant une attaque de panique : que donner ?
+- Valproate intraveineux / Paroxétine en dose unique / Mélatonine
+
+@ lot-074-18
+= Traitement de première intention de l’insomnie chronique de l’adulte ? ⇒ TCC de l’insomnie
+~ Dormir mal depuis plus de trois mois : quel traitement d’abord ?
+~ Insomnie chronique : que recommander en premier ?
+- Mirtazapine / Alimémazine / Doxylamine chaque soir
+
+@ r61-psyt-u2-hyp1
+= Hypnotique pour insomnie : durée maximale de prescription, sevrage compris ? ⇒ 4 semaines
+~ Combien de temps au plus prescrire un somnifère ?
+~ Zolpidem : quelle durée maximale ?
+- 2 semaines / 10 jours / 24 semaines
+
+@ r61-am-z2-bou1
+= Boulimie : pourquoi régulariser les repas ? ⇒ Casser le cycle restriction-crise
+~ Boulimie : quel intérêt à manger à heures fixes ?
+~ Pourquoi demander des repas réguliers à une patiente boulimique ?
+- Éviter les vomissements par la fatigue / Prendre du poids vite / Remplacer la psychothérapie
+
+@ r61-rcsp-b3-sta1
+= Retard statural avec poids conservé : orientation ? ⇒ Cause endocrinienne
+~ Enfant petit mais bien nourri : quelle piste ?
+~ Taille qui ralentit, poids normal : quelle origine ?
+- Cause psychiatrique / Parasitose digestive / Maladie de Crohn
+
+@ r61-oeil-q3-her1
+= Uvéite antérieure : condition avant de prescrire des corticoïdes locaux ? ⇒ Exclure une kératite herpétique
+~ Avant un collyre corticoïde dans une uvéite : que faut-il écarter ?
+~ Uvéite antérieure : quelle infection cornéenne éliminer avant les corticoïdes ?
+- Une conjonctivite allergique / Une cataracte / Une myopie forte
+
+@ r61-oeil-uveite-cause
+= Homme jeune, lombalgies nocturnes, uvéite antérieure aiguë unilatérale : cause ? ⇒ Spondyloarthrite HLA-B27
+~ Uvéite brutale d’un œil et dos raide la nuit : quelle maladie ?
+~ Quel rhumatisme donne des uvéites antérieures à bascule ?
+- Polyarthrite rhumatoïde / Lupus / Sarcoïdose
+
+@ r61-tsom-a3-som1
+= Symptôme somatique pénible avec pensées et temps consacrés excessifs : trouble ? ⇒ Symptomatologie somatique
+~ Douleur réelle et inquiétude envahissante pour sa santé : quel trouble ?
+~ Symptôme physique plus pensées excessives : quel diagnostic DSM-5 ?
+- Trouble panique / Trouble obsessionnel-compulsif / Trouble dysmorphique
+
+@ r61-epis-a3-post1
+= Épistaxis : écoulement surtout pharyngé, signe de quel type ? ⇒ Postérieure
+~ Sang qui coule dans la gorge plutôt que par le nez : quelle épistaxis ?
+~ Saignement nasal visible au fond de la gorge : quelle origine ?
+- D’origine sinusienne / D’origine gingivale / D’origine digestive
+
+@ r61-avis-c3-eth1
+= Neuropathie optique sous éthambutol : conduite ? ⇒ Arrêt de l’éthambutol
+~ Baisse de vision sous antituberculeux : que faire ?
+~ Éthambutol et vision des couleurs altérée : quelle mesure ?
+- Ajout de vitamine B1 / Prescription de lunettes / Poursuite sous surveillance
+
+@ r61-paup-x2-org1
+= Photo : nodule douloureux du bord libre centré sur un cil avec point jaune ? ⇒ Orgelet
+~ Point jaune douloureux à la racine d’un cil : diagnostic ?
+~ Photo : petite pustule rouge au bord de la paupière, quel nom ?
+- Papillome / Blépharite / Kyste de Moll
+
+@ r61-p66-b3-tsa1
+= Symptômes post-traumatiques de 3 jours à 1 mois : diagnostic ? ⇒ Trouble de stress aigu
+~ Reviviscences dix jours après une agression : quel trouble ?
+~ Symptômes de stress moins d’un mois après un traumatisme : quel nom ?
+- Trouble dissociatif de l’identité / Deuil pathologique / Trouble psychotique bref
+
+@ r61-p66-z2-rec1
+= Trouble dépressif récurrent : nombre minimal d’épisodes ? ⇒ 2 épisodes
+~ À partir de combien d’épisodes la dépression est-elle récurrente ?
+~ Dépression récurrente : combien d’épisodes ?
+- 3 épisodes / 4 épisodes / 1 épisode de deux ans
+
+@ r61-am-b3-hb1
+= Crises de boulimie sans vomissements ni jeûne compensatoire : trouble ? ⇒ Hyperphagie boulimique
+~ Compulsions alimentaires sans compensation : quel TCA ?
+~ Accès de gloutonnerie sans purge et prise de poids : diagnostic ?
+- Pica / Potomanie / Grignotage normal
+
+@ r61-am-f3-bou2
+= Vomissements provoqués répétés : glande salivaire hypertrophiée ? ⇒ Parotide
+~ Boulimie avec vomissements : quelle glande gonfle ?
+~ Joues élargies d’une patiente qui vomit : quelle glande ?
+- Glande sous-maxillaire droite seule / Ganglion prétragien / Hypophyse
+
+@ r61-am-q3-bfr1
+= Boulimie : fréquence et durée minimales des crises selon le DSM-5 ? ⇒ 1/semaine pendant 3 mois
+~ Combien de crises de boulimie pour porter le diagnostic ?
+~ DSM-5 et boulimie : quelle fréquence minimale ?
+- 3/semaine pendant 1 mois / 1/semaine pendant 1 an / 2/mois pendant 6 mois
+
+@ r61-am-q3-hcp1
+= Hyperphagie boulimique : ce qui la distingue de la boulimie ? ⇒ Pas de compensation
+~ Boulimie ou hyperphagie boulimique : quelle différence ?
+~ Qu’est-ce qui sépare l’hyperphagie boulimique de la boulimie ?
+- Présence de vomissements / Absence de culpabilité / Restriction alimentaire permanente
+
+@ r61-am-s3-hyp1
+= Hyperphagie boulimique : fréquence et durée minimales des crises (DSM-5) ? ⇒ 1 fois par semaine pendant 3 mois
+~ Hyperphagie boulimique : quel rythme de crises pour le diagnostic ?
+~ Quel seuil DSM-5 pour l’hyperphagie boulimique ?
+- 5 fois par semaine pendant 1 an / 2 fois par mois pendant 2 mois / 1 fois par semaine pendant 2 semaines
+
+@ r61-am-z2-bou2
+= Boulimie : pourquoi le trouble reste-t-il souvent caché ? ⇒ Poids habituellement normal
+~ Pourquoi l’entourage ignore-t-il souvent une boulimie ?
+~ Boulimie : qu’est-ce qui la rend peu visible ?
+- Crises en public / Chute de cheveux / Amaigrissement rapide
+
+@ r61-refr-a3-ast1
+= Astigmatisme : type de verres correcteurs ? ⇒ Cylindriques
+~ Corriger un astigmatisme : quels verres ?
+~ Quelle forme de verre compense un astigmatisme ?
+- Verres teintés / Verres plans filtrants / Loupes biconvexes
+
+@ r61-refr-f3-pres1
+= Presbytie : mécanisme ? ⇒ Perte d’accommodation du cristallin
+~ Lire de loin après 45 ans : que se passe-t-il dans l’œil ?
+~ Pourquoi devient-on presbyte ?
+- Rétrécissement de la pupille / Déshydratation du vitré / Dégénérescence de la macula
+
+@ r61-ppsy-u3-umb1
+= Psychose puerpérale : lieu d’hospitalisation à privilégier ? ⇒ Unité mère-bébé
+~ Mère délirante après l’accouchement : où l’hospitaliser idéalement ?
+~ Quelle structure soigne la mère sans la séparer du nouveau-né ?
+- Service de pédiatrie / Foyer de l’enfance / Hôpital de jour gériatrique
+
+@ r61-oeil-avec-bav
+= Œil rouge douloureux avec baisse d’acuité : conduite ? ⇒ Avis ophtalmologique en urgence
+~ Œil rouge et vue qui baisse : que faire ?
+~ Rougeur, douleur et vision trouble d’un œil : quelle suite ?
+- Compresses et contrôle à une semaine / Changement de lunettes / Collyre antihistaminique
+
+@ r61-adro-f3-tso1
+= Méthadone : qui peut faire la primo-prescription ? ⇒ Médecin de CSAPA ou hospitalier
+~ Débuter la méthadone : quel prescripteur ?
+~ Qui a le droit d’initier un traitement par méthadone ?
+- Tout médecin généraliste seul / Tout infirmier scolaire / Tout chirurgien-dentiste
+
+@ r61-glc-o3-ref1
+= Après chirurgie réfractive cornéenne : effet sur la mesure de la PIO ? ⇒ PIO sous-estimée
+~ Patient opéré de myopie au laser : que vaut sa PIO mesurée ?
+~ Cornée amincie par le laser : quelle erreur sur la PIO ?
+- PIO variable selon la pupille / PIO égale au double / PIO nulle à l’air
+
+@ r61-glc-ov2-pachy
+= Mesure de l’épaisseur cornéenne centrale : nom de l’examen ? ⇒ Pachymétrie
+~ Glaucome : quel examen mesure l’épaisseur de la cornée ?
+~ Comment s’appelle la mesure d’épaisseur de la cornée ?
+- Tonométrie / Périmétrie / Topographie rétinienne
+
+@ r61-p66-b3-bip1
+= Avant de prescrire un antidépresseur : antécédent à rechercher ? ⇒ Épisode maniaque
+~ Dépression : que chercher dans le passé avant l’antidépresseur ?
+~ Quel antécédent contre-indique un antidépresseur seul ?
+- Crise d’épilepsie fébrile / Énurésie / Allergie au pollen
+
+@ r61-p66-g3-edc1
+= Épisode dépressif caractérisé : durée minimale des symptômes ? ⇒ 2 semaines
+~ Tristesse et anhédonie : depuis combien de temps pour un EDC ?
+~ Quelle durée faut-il pour parler d’épisode dépressif ?
+- 5 jours / 3 mois / 1 an
+
+@ r61-avis-d3-cmt1
+= Cécité monoculaire transitoire : pourquoi explorer la carotide homolatérale ? ⇒ Artère ophtalmique issue de la carotide interne
+~ Perte de vue d’un œil quelques minutes : pourquoi regarder la carotide du même côté ?
+~ Amaurose fugace : quel lien anatomique avec la carotide ?
+- Artère centrale de la rétine issue de l’aorte / Nerf optique traversant la carotide / Artère ophtalmique issue de la carotide externe
+
+@ r61-rad-t3-mp1
+= Canal carpien d’origine professionnelle : tableau de maladie professionnelle ? ⇒ Tableau 57
+~ Canal carpien d’une caissière : quel tableau du régime général ?
+~ Quel tableau couvre les troubles musculo-squelettiques des membres supérieurs ?
+- Tableau 4 / Tableau 16 bis / Tableau 25
+
+@ r61-psyt-h3-bzd2
+= Benzodiazépine prise depuis des mois : modalité d’arrêt ? ⇒ Arrêt progressif sur plusieurs semaines
+~ Comment arrêter une benzodiazépine prise au long cours ?
+~ Dépendance au bromazépam : comment sevrer ?
+- Arrêt en deux jours à l’hôpital / Passage à une dose double puis arrêt / Prise un jour sur deux sans limite
+
+@ r61-opsy-secteur
+= Principe de la sectorisation psychiatrique ? ⇒ Zone géographique, équipe unique
+~ Qu’est-ce qu’un secteur de psychiatrie ?
+~ Comment les soins psychiatriques publics sont-ils découpés ?
+- Tri selon l’âge seulement / Tri selon la gravité / Choix libre d’un hôpital national
+
+@ r61-defn-l3-pl1
+= Déficit neurologique récent fébrile, suspicion de méningo-encéphalite : examen après l’imagerie ? ⇒ Ponction lombaire
+~ Fièvre et aphasie, scanner sans contre-indication : que faire ensuite ?
+~ Méningo-encéphalite possible : quel geste après le scanner ?
+- Artériographie cérébrale / Potentiels évoqués / Biopsie cérébrale d’emblée
+
+@ r61-defn-r3-eto1
+= AVC ischémique du sujet jeune sans cause évidente : examen cardiaque à discuter ? ⇒ Échographie transœsophagienne
+~ Infarctus cérébral à 35 ans : comment chercher un foramen ovale perméable ?
+~ AVC du jeune adulte inexpliqué : quel examen du cœur ?
+- Radiographie du thorax / Test d’inclinaison / Mesure ambulatoire de la tension
+
+@ r61-voix-u3-lar1
+= Laryngite chronique de l’adulte : facteur principal ? ⇒ Tabagisme
+~ Voix rauque depuis des années : quelle cause principale ?
+~ Quel facteur entretient le plus une laryngite chronique ?
+- Mycose buccale / Carence en fer / Air climatisé
+
+@ r61-pra-g3-lcr1
+= Guillain-Barré : aspect typique du LCR ? ⇒ Dissociation albumino-cytologique
+~ Quel LCR attendre dans un Guillain-Barré ?
+~ Protéines hautes et cellules normales dans le LCR : comment l’appeler ?
+- Pléiocytose à neutrophiles / LCR xanthochromique / LCR purulent
+
+@ r61-paup-t3-emb1
+= Paralysie du III par anévrisme intracrânien : traitement de première intention ? ⇒ Embolisation endovasculaire
+~ III douloureux par anévrisme : quel traitement ?
+~ Anévrisme comprimant le III : comment le traiter ?
+- Prisme sur les lunettes / Surveillance par IRM annuelle / Anticoagulation curative
+
+@ r61-mal2-radio-cas
+= Fracture métaphysaire en anse de seau chez un nourrisson : évoquer ? ⇒ Traumatisme non accidentel
+~ Radio d’un bébé : arrachement métaphysaire. À quoi penser ?
+~ Fracture en anse de seau avant la marche : quelle cause ?
+- Scorbut / Tumeur osseuse / Chute banale du lit
+
+@ r61-p66-adapt-hospit
+= Principale indication d’hospitalisation dans un trouble de l’adaptation ? ⇒ Crise suicidaire à risque élevé
+~ Trouble de l’adaptation : quand hospitaliser ?
+~ Quelle situation impose l’hôpital après un stress mal vécu ?
+- Fatigue au réveil / Conflit avec un collègue / Refus de psychothérapie
+
+@ r61-am-q3-kal1
+= Boulimie avec vomissements : dosage biologique prioritaire pour les complications ? ⇒ Kaliémie
+~ Vomissements provoqués : quel ion surveiller ?
+~ Patiente boulimique qui vomit : quel dosage protège son cœur ?
+- Vitamine D / Cholestérol / Calcitonine
+
+@ r61-am-b3-mery1
+= Mérycisme : terrain fréquemment associé ? ⇒ Déficience intellectuelle
+~ Chez qui voit-on souvent un mérycisme ?
+~ Remastication des aliments : quel terrain y chercher ?
+- Sportif de haut niveau / Patient cirrhotique / Adulte allergique
+
+@ r61-am-n3-mer1
+= Mérycisme : de quoi s’agit-il ? ⇒ Régurgitations répétées d’aliments remâchés
+~ Remonter et remâcher ses aliments : comment définir ce trouble ?
+~ Que fait un patient atteint de mérycisme ?
+- Refus sélectif de certains aliments / Avale de grandes quantités d’eau / Mange la nuit sans souvenir
+
+@ r61-am-p3-mer1
+= Mérycisme : durée minimale des régurgitations pour retenir le diagnostic ? ⇒ 1 mois
+~ Mérycisme : depuis combien de temps pour l’affirmer ?
+~ DSM-5 et mérycisme : quel recul faut-il ?
+- 10 jours / 1 an / 2 ans
+
+@ edn-088-04-v55
+= Définition d’une dysphonie ? ⇒ Altération de la voix
+~ Qu’est-ce qu’une dysphonie ?
+~ Voix enrouée : quel terme médical ?
+- Manque du mot / Douleur en avalant / Bruit inspiratoire
+
+@ r61-p66-adapt-dd
+= Tristesse après un licenciement remplissant les critères d’EDC : diagnostic retenu ? ⇒ Épisode dépressif caractérisé
+~ Licencié, triste, avec tous les critères de dépression : que retenir ?
+~ Un événement déclenche une dépression complète : quel diagnostic prime ?
+- Trouble panique / Burn-out / Trouble dysthymique
+
+@ r61-p66-toc-age
+= TOC débutant à 70 ans : que rechercher d’abord ? ⇒ Une cause neurologique
+~ Premiers rituels à 70 ans : quelle origine chercher ?
+~ TOC tardif : à quoi penser en premier ?
+- Un deuil ancien / Une carence en vitamine C / Une addiction au jeu
+
+@ r61-p66-x2-toc1
+= TOC débutant après 50 ans : conduite ? ⇒ Rechercher une cause organique
+~ Obsessions apparues à 60 ans : que faire ?
+~ TOC de début tardif : quelle démarche ?
+- Prescrire une benzodiazépine à vie / Attendre un an d’évolution / Orienter vers une sophrologue
+
+@ r61-taba-x2-mor1
+= Tabac en France : place dans la mortalité évitable ? ⇒ Première cause
+~ Décès évitables : quel rang occupe le tabac ?
+~ Quelle place tient le tabac parmi les causes de mort évitables ?
+- Cinquième cause / Deuxième cause derrière l’obésité / Quatrième cause
+
+@ r61-paup-d3-chal1
+= Chalazion : nature ? ⇒ Granulome inflammatoire meibomien
+~ Qu’est-ce qu’un chalazion ?
+~ Glande de Meibomius bouchée : quelle lésion se forme ?
+- Infection d’une glande lacrymale / Tumeur vasculaire bénigne / Dépôt de cholestérol
+
+@ r61-myas-d3-thym1
+= Myasthénie : pourquoi un scanner thoracique ? ⇒ Rechercher un thymome
+~ Que cherche-t-on dans le médiastin d’un myasthénique ?
+~ Quel lien entre myasthénie et scanner du thorax ?
+- Rechercher un goitre plongeant / Rechercher un anévrisme / Rechercher un lymphome de Hodgkin
+
+@ r61-rch-d3-sac1
+= Sacralgie de la femme âgée, radiographies normales : examen ? ⇒ IRM du bassin
+~ Douleur du sacrum à 80 ans sans fracture visible : quelle image ?
+~ Fracture du sacrum par insuffisance osseuse : comment la voir ?
+- Myélographie / Ostéodensitométrie / Écho-Doppler pelvien
+
+@ lot-078-15
+= Coma, myosis, bradypnée chez un héroïnomane : antidote ? ⇒ Naloxone
+~ Overdose d’héroïne : que donner ?
+~ Pupilles serrées et respiration très lente : quel antidote ?
+- Atropine / Physostigmine / Hydroxocobalamine
+
+@ r61-scz-d3-cloz1
+= Clozapine : surveillance hématologique imposée ? ⇒ NFS régulière
+~ Quel examen de sang accompagne la clozapine ?
+~ Patient sous clozapine : quelle surveillance obligatoire ?
+- Calcémie mensuelle / TSH chaque semaine / Créatininémie quotidienne
+
+@ r61-myas-g3-ach1
+= Myasthénie généralisée : anticorps le plus fréquent ? ⇒ Anti-récepteurs de l’acétylcholine
+~ Quel anticorps trouve-t-on surtout dans une myasthénie ?
+~ Fatigabilité musculaire généralisée : quel anticorps doser en premier ?
+- Anti-GM1 / Anti-NMDA / Anti-synthétase
+
+@ r61-psyt-b3-vir1
+= Début d’antidépresseur : risque lié à la levée d’inhibition ? ⇒ Passage à l’acte suicidaire
+~ Premiers jours d’antidépresseur : que surveiller ?
+~ Pourquoi revoir vite un patient sous antidépresseur ?
+- Baisse de la vue / Hypothyroïdie / Phlébite
+
+@ edn-089-01-v58
+= Que mesure l’audiométrie tonale liminaire ? ⇒ Seuil auditif par fréquence
+~ Que teste l’audiogramme tonal ?
+~ Casque et sons purs : que recherche-t-on ?
+- Équilibre vestibulaire / Pression de l’oreille moyenne / Activité du tronc cérébral
+
+@ r61-p66-d3-erp1
+= Exposition avec prévention de la réponse : principe ? ⇒ S’exposer sans réaliser la compulsion
+~ EPR : que demande-t-on au patient ?
+~ TOC : en quoi consiste l’exposition avec prévention de la réponse ?
+- Compter ses obsessions sans rien changer / Remplacer un rituel par un autre / Se distraire dès l’angoisse
+
+@ r61-p66-n3-toc1
+= Trouble obsessionnel compulsif : psychothérapie de référence ? ⇒ TCC avec exposition et prévention de la réponse
+~ Quelle thérapie propose-t-on en premier dans un TOC ?
+~ TOC invalidant : quelle psychothérapie choisir ?
+- EMDR en séance unique / Thérapie familiale systémique seule / Sophrologie
+
+@ r61-p66-toc-epr
+= Psychothérapie de référence du TOC ? ⇒ Exposition et prévention de la réponse
+~ TOC : quelle technique comportementale a fait ses preuves ?
+~ Quelle méthode combat les rituels d’un TOC ?
+- Remédiation cognitive / Art-thérapie / Hypnose de groupe
+
+@ r61-p66-w2-tcc1
+= TOC : traitement non médicamenteux de référence ? ⇒ TCC par exposition avec prévention de la réponse
+~ Soigner un TOC sans médicament : par quoi ?
+~ Quelle prise en charge non médicamenteuse pour des rituels de lavage ?
+- Activité physique seule / Régime sans caféine / Stimulation lumineuse
+
+@ r61-sexn-u3-ori1
+= Dysfonction sexuelle sans cause organique, retentissement sur le couple : orientation ? ⇒ Sexothérapie ou thérapie de couple
+~ Trouble sexuel d’origine relationnelle : vers qui orienter ?
+~ Couple en difficulté sexuelle, bilan normal : que proposer ?
+- Chirurgie esthétique / Avis cardiologique / Traitement hormonal
+
+@ r61-alc-c3-nlep1
+= Sevrage alcoolique avec agitation : pourquoi éviter les neuroleptiques ? ⇒ Abaissent le seuil épileptogène
+~ Delirium tremens : quel danger avec un neuroleptique ?
+~ Sevrage d’alcool agité : que risque-t-on avec l’halopéridol ?
+- Provoquent un effet antabuse / Prolongent l’alcoolémie / Bloquent l’absorption de la thiamine
+
+@ r61-tsom-u3-fon1
+= Médecine générale : part des consultations pour symptômes physiques sans explication ? ⇒ Environ un quart
+~ Symptômes sans cause retrouvée : quelle part des consultations de ville ?
+~ Combien de consultations de généraliste portent sur un symptôme inexpliqué ?
+- Environ la moitié / Environ 5 % / Environ 8 %
+
+@ r61-p66-u3-ada1
+= Trouble de l’adaptation : délai de disparition attendu après la fin du stress ? ⇒ 6 mois
+~ Stress terminé : en combien de temps un trouble de l’adaptation cède-t-il ?
+~ Trouble de l’adaptation : durée maximale une fois la cause levée ?
+- 3 mois / 1 an / 15 jours
+
+@ edn-056-01-v58
+= Selon la loi de 2005, le handicap est défini comme : ⇒ Limitation subie dans son environnement
+~ Loi de 2005 : qu’est-ce que le handicap ?
+~ Comment la loi française définit-elle le handicap ?
+- Taux d’invalidité de la Sécurité sociale / Perte d’un emploi / Dépendance liée à l’âge
+
+@ lot-092-04
+= Hypoesthésie thermoalgique de l’hémiface droite et de l’hémicorps gauche : lésion ? ⇒ Tronc cérébral à droite
+~ Face droite et corps gauche insensibles à la douleur : où est la lésion ?
+~ Hypoesthésie alterne, visage à droite : quel siège ?
+- Thalamus droit / Cervelet gauche / Capsule interne gauche
+
+@ r61-am-p-bou2
+= Boulimie : rythme alimentaire recommandé ? ⇒ 3 repas et 2 collations
+~ Boulimie : comment répartir les repas ?
+~ Combien de prises alimentaires conseiller à une patiente boulimique ?
+- 2 repas sans collation / 6 repas liquides / Repas libres selon la faim
+
+@ r61-rcsp-c-pon2
+= Cassure pondérale et infections respiratoires récidivantes : diagnostic à évoquer ? ⇒ Mucoviscidose
+~ Nourrisson qui ne grossit plus et tousse sans cesse : que chercher ?
+~ Infections bronchiques à répétition et maigreur : quelle maladie génétique ?
+- Maladie de Hirschsprung / Intolérance au lactose / Drépanocytose
+
+@ r61-rcsp-c-sta2
+= Fille, petite taille inexpliquée sans dysmorphie : examen ? ⇒ Caryotype
+~ Fillette anormalement petite sans autre signe : quel examen génétique ?
+~ Petite taille d’une fille : que faut-il demander systématiquement ?
+- IRM rachidienne / Électrophorèse de l’hémoglobine / Test de la sueur
+
+@ r61-taba-ov2-mor1
+= Fumeurs réguliers : proportion qui mourra d’une maladie liée au tabac ? ⇒ Environ un sur deux
+~ Combien de fumeurs meurent de leur tabac ?
+~ Fumeur au long cours : quelle probabilité d’en mourir ?
+- Environ un sur vingt / Environ un sur trois / Environ un sur cent
+
+@ r61-oeil-c-uve2
+= Uvéite antérieure aiguë unilatérale récidivante : maladie à évoquer ? ⇒ Spondyloarthrite
+~ Uvéites aiguës à répétition d’un œil à l’autre : quelle maladie articulaire ?
+~ HLA-B27 et uvéite antérieure : quel rhumatisme ?
+- Goutte / Arthrose / Polyarthrite rhumatoïde
+
+@ r61-tsom-g3-hoov1
+= Signe de Hoover : trouble évoqué ? ⇒ Déficit moteur fonctionnel
+~ Signe de Hoover positif : que suggère-t-il ?
+~ Extension de hanche qui revient quand l’autre jambe lève : quel trouble ?
+- Myopathie des ceintures / Syndrome pyramidal vrai / Hernie discale
+
+@ r61-p66-p-tsp2
+= TSPT : durée minimale des symptômes après l’événement ? ⇒ Plus d’un mois
+~ À partir de quand un stress post-traumatique mérite-t-il ce nom ?
+~ Cauchemars et évitement après un accident : au-delà de quel délai est-ce un TSPT ?
+- Plus de 3 jours / Plus de 10 jours / Plus de 3 mois
+
+@ r61-am-p-hyp2
+= Hyperphagie boulimique : complication somatique principale ? ⇒ Obésité et ses complications
+~ Quelles conséquences physiques a l’hyperphagie boulimique ?
+~ Crises sans compensation : quel risque pour le corps ?
+- Érosions dentaires par l’acidité / Ostéoporose par maigreur / Rupture de l’œsophage
+
+@ r61-refr-e-ast1
+= Focalisation différente selon les méridiens de la cornée : amétropie ? ⇒ Astigmatisme
+~ Cornée courbée inégalement : quel défaut visuel ?
+~ Ballon de rugby plutôt que ballon rond : quelle amétropie ?
+- Amblyopie / Anisométropie / Kératite
+
+@ r61-mict-instabilite
+= Signe évocateur d’une instabilité vésicale chez l’enfant ? ⇒ Talon sur le périnée
+~ Enfant qui s’accroupit sur son talon : que trahit ce geste ?
+~ Quelle posture d’enfant fait suspecter une vessie hyperactive ?
+- Marche sur la pointe des pieds / Douleur lombaire à la miction / Attente prolongée avant le jet
+
+@ r61-avis-oedeme-papillaire
+= Œdème papillaire bilatéral, acuité visuelle normale, céphalées : hypothèse ? ⇒ Hypertension intracrânienne
+~ Papilles gonflées des deux côtés, vue conservée : quelle cause ?
+~ Fond d’œil : œdème papillaire bilatéral. Que craindre ?
+- Presbytie / Neuropathie optique ischémique / Uvéite postérieure
+
+@ r61-sexn-ov2-bio1
+= Baisse du désir sous ISRS : composante de la sexualité concernée ? ⇒ Biologique
+~ Antidépresseur qui coupe l’envie : quelle dimension de la sexualité ?
+~ Effet d’un médicament sur le désir : quel versant du modèle biopsychosocial ?
+- Éducative / Spirituelle / Conjugale
+
+@ r61-sexn-p3-mod1
+= Trouble sexuel : modèle de compréhension et de prise en charge recommandé ? ⇒ Biopsychosocial
+~ Quel modèle guide la prise en charge d’un trouble sexuel ?
+~ Corps, psychisme, relation : quel modèle les combine ?
+- Purement hormonal / Génétique / Moral
+
+@ r61-sexn-q3-rel1
+= Sexualité : composante dont relève la communication du couple ? ⇒ Relationnelle
+~ Couple qui ne se parle plus : quelle dimension de la sexualité ?
+~ Communication entre partenaires : à quelle composante la rattacher ?
+- Hormonale / Vasculaire / Neurologique
+
+@ r61-npp-g3-mm1
+= Mononeuropathie multiple douloureuse, AEG, asthme : diagnostic ? ⇒ Granulomatose éosinophilique avec polyangéite
+~ Asthmatique amaigri, plusieurs nerfs atteints : quelle vascularite ?
+~ Pied tombant douloureux et asthme récent : à quoi penser ?
+- Artérite de Takayasu / Maladie de Behçet / Neuropathie diabétique
+
+@ r61-paup-e3-pto1
+= Ptosis avec mydriase et diplopie douloureuse : cause à éliminer ? ⇒ Anévrisme de la communicante postérieure
+~ Paupière tombante, pupille large et douleur : quelle lésion vasculaire ?
+~ III complet et douloureux : quelle cause éliminer en urgence ?
+- Dissection vertébrale isolée / Thrombose de la veine ophtalmique / Fistule durale spinale
+
+@ r61-defn-c-exa2
+= Déficit après une crise, imagerie normale : examen utile ? ⇒ EEG
+~ Paralysie de Todd possible, IRM normale : quel examen ?
+~ Déficit transitoire après convulsion : que demander ?
+- Artériographie / Polysomnographie / Biopsie musculaire
+
+@ r61-defn-c-exa3
+= Déficit focal fébrile avec confusion : examen après l’imagerie ? ⇒ Ponction lombaire
+~ Fièvre, confusion et aphasie : que faire après le scanner ?
+~ Encéphalite suspectée, imagerie faite : quel geste ?
+- Angiographie / Test d’inclinaison / Échographie cardiaque
+
+@ r61-sexn-l-gen2
+= CIM-11 : place de l’incongruence de genre ? ⇒ Chapitre de la santé sexuelle
+~ Où la CIM-11 range-t-elle l’incongruence de genre ?
+~ CIM-11 : quel chapitre pour l’incongruence de genre ?
+- Troubles psychotiques / Troubles dissociatifs / Maladies endocriniennes
+
+@ r61-pra-c-pha2
+= Guillain-Barré : délai d’atteinte du nadir ? ⇒ Moins de 4 semaines
+~ Guillain-Barré : jusqu’à quand les signes peuvent-ils s’aggraver ?
+~ Au bout de combien de temps un Guillain-Barré atteint-il son maximum ?
+- Plus de 8 semaines / Moins de 48 heures / Environ 6 mois
+
+@ r61-paup-p-iii1
+= Ptosis douloureux avec mydriase aréactive : diagnostic à suspecter ? ⇒ Anévrisme de la communicante postérieure
+~ Paupière qui tombe, pupille dilatée et douleur : que suspecter ?
+~ III intrinsèque et douloureux : quelle lésion ?
+- Névralgie d’Arnold / Blépharospasme / Orbitopathie de Basedow
+
+@ r61-paup-z2-iii1
+= Paralysie du III pupille épargnée chez un diabétique : conduite ? ⇒ Surveillance de la pupille
+~ III sans mydriase chez un diabétique : que surveiller ?
+~ Paralysie du III d’allure ischémique : quel suivi ?
+- Prisme définitif d’emblée / Embolisation préventive / Chirurgie de la paupière rapide
+
+@ r61-am-ov2-psy1
+= Thérapie familiale : indication de référence parmi les troubles des conduites alimentaires ? ⇒ Anorexie mentale de l’adolescent
+~ Dans quel TCA la thérapie familiale est-elle la référence ?
+~ Thérapie avec les parents : pour quel trouble alimentaire ?
+- Pica de l’enfant / Potomanie / Mérycisme de l’adulte
+
+@ r61-am-ov2-psy2
+= Anorexie mentale, IMC à 13 : préalable au travail psychothérapeutique ? ⇒ Renutrition
+~ IMC à 13 : par quoi commencer avant la psychothérapie ?
+~ Anorexie très dénutrie : quelle priorité ?
+- Activité physique encadrée / Psychanalyse / Reprise des études
+
+@ r61-am-f3-bou3
+= Boulimie (DSM-5) : critère de gradation de la sévérité ? ⇒ Fréquence des compensations
+~ Boulimie légère ou sévère : sur quoi se fonde le DSM-5 ?
+~ Quel critère mesure la gravité d’une boulimie ?
+- Quantité de calories ingérées / Âge de début / Nombre de tentatives de régime
+
+@ r61-am-z2-bo3
+= Boulimie (DSM-5) : condition vis-à-vis de l’anorexie ? ⇒ Hors épisode d’anorexie
+~ Boulimie : que doit-on exclure pour poser le diagnostic ?
+~ DSM-5 : quelle relation entre boulimie et anorexie ?
+- Avant la puberté / En dehors de toute dépression / Après un épisode d’hyperphagie
+
+@ r61-voix-x2-imm1
+= Dyspnée laryngée après thyroïdectomie : conduite immédiate ? ⇒ Appel ORL et anesthésiste immédiat
+~ Étouffe après une opération de la thyroïde : que faire ?
+~ Stridor postopératoire du cou : quel réflexe ?
+- Aérosol de sérum salé et attente / Bronchodilatateur inhalé et sortie / Radiographie du cou le lendemain
+
+@ r61-mig-o-int2
+= Algie vasculaire de la face : durée d’une crise ? ⇒ 15 à 180 minutes
+~ Combien de temps dure une crise d’algie vasculaire ?
+~ Algie vasculaire de la face : quelle durée typique ?
+- 1 à 2 secondes / 12 à 24 heures / 6 à 8 heures
+
+@ r61-p66-d3-emdr1
+= EMDR : signification ? ⇒ Retraitement par mouvements oculaires
+~ EMDR : quel est le principe ?
+~ Quelle thérapie du psychotraumatisme utilise des mouvements des yeux ?
+- Stimulation magnétique du cortex / Thérapie par la lumière / Réalité virtuelle en équipe
+
+@ r61-p66-o-dsm1
+= Stress post-traumatique (DSM-5) : durée des symptômes ? ⇒ Plus d’un mois
+~ TSPT : depuis combien de temps selon le DSM-5 ?
+~ DSM-5 : à partir de quand le stress aigu devient-il TSPT ?
+- Plus de 24 heures / Plus de 3 mois / Plus de 10 jours
+
+@ r61-opsy-liaison
+= Rôle de la psychiatrie de liaison ? ⇒ Intervenir dans les services non psychiatriques
+~ Patient chirurgical déprimé : quel service psychiatrique vient au lit ?
+~ Que fait une équipe de psychiatrie de liaison ?
+- Assurer le transport des patients / Tenir un centre médico-psychologique / Contrôler les cliniques privées
+
+@ r61-myas-ov1-emg
+= Ptosis fluctuant, anticorps anti-récepteurs de l’acétylcholine négatifs : examen diagnostique clé ? ⇒ Électromyogramme
+~ Myasthénie sans anticorps : quel examen la montre ?
+~ Chercher un décrément : par quel examen ?
+- EEG de sommeil / Biopsie de nerf / Potentiels évoqués auditifs
+
+@ r61-rad-p3-ext1
+= IRM : hernie discale L4-L5 extraforaminale, racine comprimée ? ⇒ L4
+~ Hernie L4-L5 en dehors du foramen : quelle racine souffre ?
+~ Hernie extraforaminale à l’étage L4-L5 : quel territoire douloureux ?
+- L2 / S2 / S3
+
+@ r61-myas-b3-cris1
+= Myasthénique en aggravation sous fortes doses d’anticholinestérasiques : à éliminer ? ⇒ Crise cholinergique
+~ Trop de pyridostigmine : quelle crise redouter ?
+~ Myasthénique qui s’aggrave malgré de fortes doses : quelle cause iatrogène ?
+- Accident vasculaire / Crise d’épilepsie / Hypoglycémie
+
+@ r61-p66-o-bio2
+= Trouble panique déjà diagnostiqué, crise typique : examens ? ⇒ Pas de répétition des examens
+~ Attaques de panique connues : faut-il refaire des examens ?
+~ Nouvelle crise typique d’un trouble panique : quel bilan ?
+- Bilan thyroïdien à chaque crise / Épreuve d’effort annuelle / EEG systématique
+
+@ r61-taba-csp
+= Groupe où la prévalence du tabagisme est la plus élevée en France ? ⇒ Personnes au chômage
+~ Quelle catégorie de Français fume le plus ?
+~ Tabac : quelle situation professionnelle est la plus touchée ?
+- Agriculteurs / Enseignants / Professions libérales
+
+@ r61-abzd-u3-epi1
+= Benzodiazépines en France : problème épidémiologique principal ? ⇒ Durées prolongées au-delà des recommandations
+~ Que reproche-t-on à l’usage français des benzodiazépines ?
+~ Benzodiazépines : quel mésusage domine en France ?
+- Vente libre en pharmacie / Usage limité à l’hôpital / Doses trop faibles

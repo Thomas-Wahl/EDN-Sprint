@@ -18081,3 +18081,921 @@ x La dialyse débute vers 25 ans ⇄ La dialyse débute vers 55-60 ans
 ~ Polykystose, fièvre et douleur lombaire : vrai ou faux ?
 x L’amoxicilline pénètre bien le kyste ⇄ Le TEP-scanner localise le kyste
 x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
+
+@ lot-299-01
+= Tumeurs intracrâniennes les plus fréquentes chez l’adulte ? ⇒ Métastases cérébrales
+~ Quelles tumeurs sont les plus fréquentes dans le cerveau de l’adulte ?
+~ Tumeur cérébrale de l’adulte : première cause ?
+- Schwannomes vestibulaires / Adénomes hypophysaires / Médulloblastomes
+
+@ lot-272-13
+= Traitement probabiliste de H. pylori, sensibilité inconnue ? ⇒ Quadrithérapie bismuthée 10 jours
+~ H. pylori sans antibiogramme : quel traitement donner ?
+~ Éradiquer H. pylori quand la résistance est inconnue : que prescrire ?
+- Bithérapie IPP-amoxicilline 14 jours / Métronidazole seul 10 jours / Trithérapie 14 jours
+
+@ edn-275-01-v58
+= Définition clinique de la splénomégalie chez l’adulte ? ⇒ Rate palpable
+~ Comment reconnaît-on une splénomégalie à l’examen ?
+~ Grosse rate de l’adulte : quel signe clinique suffit ?
+- Douleur de l’hypochondre gauche / Rate de plus de 10 cm au scanner / Gargouillement du flanc gauche
+
+@ r61-irc-a3-ter1
+= Maladie rénale chronique : DFG définissant le stade terminal ? ⇒ < 15 mL/min/1,73 m²
+~ À partir de quel DFG parle-t-on de stade 5 ?
+~ Insuffisance rénale terminale : quel débit de filtration ?
+- < 5 mL/min/1,73 m² / < 10 mL/min/1,73 m² / < 20 mL/min/1,73 m²
+
+@ edn-286-01-v58
+= Définition d’une diarrhée aiguë ? ⇒ ≥ 3 selles molles par jour depuis < 14 jours
+~ À partir de quand parle-t-on de diarrhée aiguë ?
+~ Diarrhée aiguë : quels fréquence et délai ?
+- Une selle molle par jour / Selles dures et rares / Selles liquides depuis plus de 4 semaines
+
+@ r61-ict-echo
+= Objectif principal de l’échographie devant un ictère à bilirubine conjuguée ? ⇒ Rechercher une dilatation biliaire
+~ Ictère cholestatique : que cherche d’abord l’échographie ?
+~ Jaunisse avec bilirubine conjuguée élevée : à quoi sert l’échographie ?
+- Rechercher une ascite / Peser le foie / Guider une biopsie
+
+@ edn-277-22-v58
+= Traitement d’une lithiase vésiculaire symptomatique non compliquée ? ⇒ Cholécystectomie par cœlioscopie
+~ Colique hépatique simple : quel traitement de fond ?
+~ Calculs vésiculaires qui font mal : que proposer ?
+- Sphinctérotomie endoscopique / Régime sans graisse à vie / Drainage percutané
+
+@ colique-nephretique
+= Qu’est-ce qu’une colique néphrétique ? ⇒ Douleur aiguë par mise en tension de la voie excrétrice
+~ Quel mécanisme explique la colique néphrétique ?
+~ Colique néphrétique : à quoi est due la douleur ?
+- Irritation du péritoine / Infarctus du rein / Rupture de la vessie
+
+@ edn-296-01-v58
+= Seuil de polynucléaires neutrophiles définissant l’agranulocytose ? ⇒ Moins de 0,5 G/L
+~ Agranulocytose : quel taux de neutrophiles ?
+~ En dessous de combien de neutrophiles parle-t-on d’agranulocytose ?
+- Moins de 0,1 G/L / Moins de 4 G/L / Moins de 0,8 G/L
+
+@ edn-265-calcul
+= Quelle différence entre lithiase et calcul urinaires ? ⇒ Lithiase : maladie ; calcul : concrétion
+~ Lithiase et calcul : que désigne chaque mot ?
+~ Faut-il dire lithiase ou calcul ? Quelle nuance ?
+- Lithiase : infection ; calcul : obstacle / Lithiase : bile ; calcul : urine / Lithiase : sable ; calcul : caillou
+
+@ r61-diar-a3-ev1
+= Nourrisson diarrhéique : perte de poids définissant une déshydratation modérée ? ⇒ 5 à 9 %
+~ Déshydratation modérée du nourrisson : quel pourcentage de poids perdu ?
+~ Quelle perte de poids classe une déshydratation du nourrisson comme modérée ?
+- 3 à 4 % / 11 à 13 % / 15 à 20 %
+
+@ lot-272-01
+= Qu’est-ce qui distingue un ulcère d’une érosion gastrique ? ⇒ Perte de substance au-delà de la musculaire muqueuse
+~ Ulcère ou érosion de l’estomac : quelle profondeur les sépare ?
+~ Quelle couche est franchie dans un ulcère gastrique ?
+- Perforation de la séreuse / Inflammation sans perte de substance / Simple rougeur de la muqueuse
+
+@ r61-dab-volvulus
+= Nouveau-né, vomissements verts brutaux : diagnostic à éliminer en urgence ? ⇒ Volvulus sur mésentère commun
+~ Nouveau-né qui vomit vert : quelle urgence redouter ?
+~ Vomissements bilieux du nouveau-né : quel diagnostic d’abord ?
+- Gastroentérite virale / Entérocolite ulcéro-nécrosante / Mucoviscidose
+
+@ r61-hemu-z2-ac1
+= Hématurie sous anticoagulant équilibré : interprétation ? ⇒ Lésion révélée à rechercher
+~ Patient sous AVK bien équilibré, urines rouges : que penser ?
+~ Hématurie sous AOD à dose correcte : que faut-il en conclure ?
+- Surdosage certain / Allergie au traitement / Effet attendu, sans suite
+
+@ r61-hemu-c-arb2
+= Hématurie microscopique : seuil à l’ECBU ? ⇒ ≥ 10 hématies/mm³
+~ À partir de combien d’hématies parle-t-on d’hématurie ?
+~ ECBU : quel compte de globules rouges est anormal ?
+- ≥ 2 hématies/mm³ / ≥ 100 hématies/mm³ / ≥ 50 hématies/mm³
+
+@ r61-hemu-t3-ecbu1
+= Bandelette positive pour le sang : examen pour confirmer l’hématurie ? ⇒ ECBU avec compte des hématies
+~ Bandelette avec sang ++ : quel examen ensuite ?
+~ Comment prouver une hématurie vue à la bandelette ?
+- Dosage de la myoglobine / Échographie prostatique / Hémogramme
+
+@ r61-canc-h3-sym1
+= Hypercalcémie maligne avec polyurie : premier traitement ? ⇒ Réhydratation par sérum salé isotonique
+~ Calcémie élevée d’origine tumorale : que faire en premier ?
+~ Patient cancéreux déshydraté, calcium à 3,4 mmol/L : premier geste ?
+- Dialyse immédiate / Vitamine D / Phosphore intraveineux
+
+@ lot-277-08
+= Examen de première intention pour une lithiase vésiculaire symptomatique ? ⇒ Échographie abdominale
+~ Colique hépatique : quelle image demander d’abord ?
+~ Comment confirmer des calculs de la vésicule ?
+- Radiographie d’abdomen / Échoendoscopie / Scintigraphie biliaire
+
+@ lot-277-19
+= Suspicion de cholécystite aiguë : examen de première intention ? ⇒ Échographie abdominale
+~ Fièvre et Murphy positif : quelle première image ?
+~ Vésicule infectée : par quelle imagerie commencer ?
+- Radiographie d’abdomen / Échoendoscopie / Scintigraphie au HIDA
+
+@ r61-kepi-b3-lyn1
+= Syndrome de Lynch : gènes en cause ? ⇒ Gènes de réparation des mésappariements
+~ Lynch : quel type de gènes est muté ?
+~ MLH1, MSH2 et MSH6 : à quelle fonction servent-ils ?
+- CDH1 / RET / MEN1
+
+@ r61-kepi-z2-pou1
+= Cancer bronchique : qu’est-ce qui pèse le plus dans le risque tabagique ? ⇒ La durée du tabagisme
+~ Fumer longtemps ou beaucoup : qu’est-ce qui compte le plus ?
+~ Risque de cancer du poumon : quel paramètre du tabagisme domine ?
+- Le type de filtre / L’heure de la première cigarette / Le taux de goudron affiché
+
+@ r61-crea-f3-ira1
+= IRA (KDIGO) : critère de diurèse ? ⇒ Moins de 0,5 mL/kg/h pendant 6 h
+~ Quel débit urinaire signe une agression rénale aiguë ?
+~ KDIGO : quelle oligurie définit une IRA ?
+- Moins de 1 mL/kg/h pendant 24 h / Moins de 0,1 mL/kg/h pendant 1 h / Moins de 1 L par 24 h
+
+@ r61-crea-z2-kd1
+= IRA (KDIGO) : hausse relative de créatinine sur 7 jours ? ⇒ Au moins 1,5 fois
+~ IRA : de combien la créatinine doit-elle monter en une semaine ?
+~ KDIGO : quel rapport de créatinine définit une IRA ?
+- Au moins 2,5 fois / Au moins 3 fois / Au moins 1,2 fois
+
+@ r61-colu-w2-hpv1
+= Vaccin HPV utilisé en France ? ⇒ Gardasil 9
+~ Quel vaccin protège des papillomavirus en France ?
+~ Prévenir l’infection à HPV : quel produit prescrire ?
+- Gardasil quadrivalent / Shingrix / Engerix
+
+@ r61-colu-f3-end1
+= Cancer de l’endomètre : circonstance de découverte principale ? ⇒ Métrorragies post-ménopausiques
+~ Cancer du corps de l’utérus : quel signe le révèle ?
+~ Quel symptôme fait découvrir un cancer de l’endomètre ?
+- Leucorrhées isolées avant 40 ans / Constipation récente / Anémie sans saignement
+
+@ r61-irc-s3-ven1
+= Maladie rénale chronique : bras à épargner des ponctions veineuses ? ⇒ Bras non dominant
+~ Rein malade : quel bras protéger pour une future fistule ?
+~ Prise de sang d’un insuffisant rénal : quel bras préserver ?
+- Bras du côté gauche chez tous / Bras déjà perfusé / Bras droit chez le droitier
+
+@ lot-272-11
+= Contracture abdominale brutale : quel examen en première intention ? ⇒ Scanner abdominopelvien
+~ Ventre de bois brutal : quelle imagerie ?
+~ Suspicion de perforation digestive : quel examen demander ?
+- Transit œso-gastro-duodénal / IRM abdominale / Coloscopie
+
+@ lot-277-17
+= Examen d’imagerie de première intention en urgence devant une angiocholite ? ⇒ Échographie abdominale
+~ Fièvre, douleur et ictère : quelle image en urgence ?
+~ Triade de Charcot : par quel examen commencer ?
+- Scintigraphie biliaire / Échoendoscopie d’emblée / Artériographie hépatique
+
+@ r61-lith-ov2-cli1
+= Douleur lombaire unilatérale brutale irradiant aux bourses, patient agité : diagnostic ? ⇒ Colique néphrétique
+~ Flanc douloureux, patient qui ne tient pas en place : diagnostic ?
+~ Quelle douleur descend du flanc vers les organes génitaux ?
+- Sciatique L5 / Hernie inguinale étranglée / Dissection aortique
+
+@ r61-lith-q3-frp1
+= Obstacle urétéral par gangue fibreuse péri-aortique : diagnostic ? ⇒ Fibrose rétropéritonéale
+~ Uretères attirés en dedans et engainés autour de l’aorte : quel diagnostic ?
+~ Quelle maladie enserre l’aorte et les uretères ?
+- Lymphocèle / Endométriose vésicale / Anévrisme iliaque
+
+@ r61-agra-l3-def1
+= Sujet d’origine africaine : seuil de neutropénie habituellement retenu ? ⇒ < 1,2 G/L
+~ Neutropénie ethnique : à partir de quel taux parler d’anomalie ?
+~ Patient africain : quel taux de neutrophiles est vraiment bas ?
+- < 1,8 G/L / < 2 G/L / < 0,2 G/L
+
+@ edn-295-07-v58
+= Que sont les soins oncologiques de support ? ⇒ Soins associés tout au long de la maladie
+~ Soins de support : que désigne ce terme ?
+~ Cancer : que recouvrent les soins de support ?
+- Soins à la charge du patient / Essais cliniques de phase I / Chirurgie de rattrapage
+
+@ edn-285-04-v58
+= Durée définissant une diarrhée chronique ? ⇒ Plus de 4 semaines
+~ À partir de quand une diarrhée est-elle chronique ?
+~ Diarrhée chronique : quelle durée ?
+- Plus de 2 semaines / Plus de 10 jours / Plus de 3 mois
+
+@ lot-289-05
+= Hernie inguinale non compliquée : signe clinique typique ? ⇒ Tuméfaction impulsive à la toux
+~ Quel signe à l’examen évoque une hernie de l’aine ?
+~ Hernie de l’aine simple : que sent-on quand le patient tousse ?
+- Souffle à l’auscultation / Peau rouge et chaude / Empâtement de la fosse iliaque
+
+@ r61-cgen-w2-apc1
+= Polypose adénomateuse familiale : gène en cause ? ⇒ APC
+~ Quel gène est muté dans la PAF ?
+~ Centaines d’adénomes coliques héréditaires : quel gène ?
+- STK11 / PTEN / CDH1
+
+@ r61-bili-b3-ang1
+= Angiocholite grave avec défaillance d’organe : geste urgent ? ⇒ Drainage biliaire endoscopique
+~ Angiocholite avec choc : quel geste sans attendre ?
+~ Voies biliaires infectées et défaillance d’organe : que faire ?
+- Lithotritie extracorporelle / Anastomose bilio-digestive / Embolisation hépatique
+
+@ r61-el-q3-nas1
+= Hyponatrémie : seuil de forme profonde selon les recommandations européennes ? ⇒ < 125 mmol/L
+~ Sous quelle natrémie parle-t-on d’hyponatrémie profonde ?
+~ Hyponatrémie profonde : quel seuil européen ?
+- < 120 mmol/L / < 132 mmol/L / < 110 mmol/L
+
+@ r61-el-r3-nasev1
+= Hyponatrémie : critère principal pour décider d’un traitement d’urgence ? ⇒ Sévérité des symptômes
+~ Hyponatrémie : qu’est-ce qui impose un traitement urgent ?
+~ Faut-il du salé hypertonique ? Sur quel critère décider ?
+- Âge du patient / Kaliémie associée / Glycémie
+
+@ r61-hern-u3-img1
+= Hernie inguinale cliniquement typique : imagerie avant chirurgie ? ⇒ Aucune
+~ Hernie de l’aine évidente à l’examen : quelle image demander ?
+~ Avant d’opérer une hernie inguinale typique : quel examen ?
+- Échographie de principe / Radiographie d’abdomen / Coloscopie
+
+@ r61-ugd-b3-b12
+= Gastrite auto-immune avec carence en B12 : traitement ? ⇒ Vitamine B12 à vie
+~ Maladie de Biermer : quel traitement au long cours ?
+~ Atrophie gastrique auto-immune et anémie : que donner à vie ?
+- Acide folique seul / Corticothérapie / Gastrectomie
+
+@ r61-ugd-b3-ctl1
+= Contrôle de l’éradication de H. pylori après gastrite : méthode ? ⇒ Test respiratoire à l’urée
+~ Vérifier que H. pylori a disparu : quel test ?
+~ Quel examen contrôle l’efficacité du traitement d’H. pylori ?
+- Hémoculture / Transit baryté / Dosage du pepsinogène
+
+@ r61-kepi-z2-gen1
+= Part des cancers expliqués par des facteurs génétiques héréditaires ? ⇒ 5 à 10 %
+~ Quelle proportion des cancers est héréditaire ?
+~ Cancers dus à une mutation familiale : quelle part ?
+- 20 à 25 % / 1 à 2 pour mille / 60 à 70 %
+
+@ r61-obes-n3-reb1
+= Rebond d’adiposité : à partir de quel âge est-il précoce ? ⇒ Avant 6 ans
+~ IMC qui remonte trop tôt chez l’enfant : avant quel âge ?
+~ Rebond précoce de l’IMC : quelle limite d’âge ?
+- Avant 3 ans / Avant 8 ans / Avant 10 ans
+
+@ lot-300-14
+= Examen de référence du bilan locorégional d’un cancer de l’endomètre ? ⇒ IRM pelvienne
+~ Endomètre cancéreux : quel examen évalue l’envahissement du myomètre ?
+~ Quelle imagerie avant d’opérer un cancer de l’endomètre ?
+- Hystérosalpingographie / Échographie rénale / Cystoscopie
+
+@ r61-colu-w2-end1
+= Cancer de l’endomètre : imagerie du bilan locorégional ? ⇒ IRM pelvienne
+~ Bilan local d’un cancer du corps utérin : quelle image ?
+~ Quel examen d’imagerie classe localement un cancer de l’endomètre ?
+- Scanner thoracique / Lymphographie / Coloscopie
+
+@ r61-ugd-a3-ains1
+= Ulcère compliqué : facteur favorisant médicamenteux principal ? ⇒ AINS
+~ Ulcère qui saigne : quel médicament chercher ?
+~ Quels médicaments font saigner ou perforer un ulcère ?
+- Statines / Bêtabloquants / Antihistaminiques H1
+
+@ r61-ugd-f3-perf2
+= Ulcère perforé : traitement chirurgical habituel ? ⇒ Suture cœlioscopique et toilette
+~ Ulcère duodénal perforé : quelle opération ?
+~ Péritonite par ulcère perforé : que fait le chirurgien ?
+- Duodéno-pancréatectomie / Colostomie de décharge / Embolisation artérielle
+
+@ r61-ugd-z2-end1
+= Douleur ulcéreuse typique sans gravité : examen ? ⇒ Endoscopie programmée avec biopsies
+~ Brûlure épigastrique calmée par les repas : quel examen ?
+~ Confirmer un ulcère non compliqué : par quel moyen ?
+- pH-métrie de 24 heures / Échographie abdominale seule / Dosage de la lipase
+
+@ r61-dgk-w2-def1
+= Syndrome paranéoplasique : définition ? ⇒ Manifestation à distance de la tumeur
+~ Qu’est-ce qu’un syndrome paranéoplasique ?
+~ Hypercalcémie par PTHrp tumorale : dans quel cadre l’inscrire ?
+- Récidive locale après chirurgie / Seconde tumeur primitive / Complication infectieuse du cancer
+
+@ r61-nglo-a3-gnrp1
+= GNRP suspectée : pourquoi la biopsie rénale est-elle urgente ? ⇒ Débuter le traitement sans retard
+~ Créatinine qui flambe et hématurie : pourquoi biopsier vite ?
+~ GN rapidement progressive : à quoi sert la biopsie en urgence ?
+- Dater une HTA ancienne / Choisir un diurétique / Préparer une greffe préemptive
+
+@ r61-hemr-photo-thrombose
+= Nodule bleuté, tendu, douloureux de la marge anale : diagnostic ? ⇒ Thrombose hémorroïdaire
+~ Photo : boule bleue très sensible à l’anus. Quel diagnostic ?
+~ Douleur anale brutale et tuméfaction violacée : de quoi s’agit-il ?
+- Kyste pilonidal / Fistule anale / Mélanome anal
+
+@ r61-hemr-x2-thr1
+= Photo : tuméfaction anale bleutée douloureuse, caillot noir visible ? ⇒ Thrombose hémorroïdaire externe
+~ Photo : caillot visible sous la peau de l’anus. Quel nom ?
+~ Photo : tuméfaction anale bleue apparue ce matin. Diagnostic ?
+- Marisque / Condylome acuminé / Carcinome épidermoïde
+
+@ r61-agra-clozapine
+= Antipsychotique imposant une surveillance régulière de l’hémogramme ? ⇒ Clozapine
+~ Quel antipsychotique oblige à contrôler les neutrophiles ?
+~ Schizophrénie résistante : quel médicament expose à l’agranulocytose ?
+- Halopéridol / Amisulpride / Quétiapine
+
+@ r61-agra-z2-rei1
+= Agranulocytose médicamenteuse : réintroduction pour tester l’imputabilité ? ⇒ Non, contre-indication
+~ Agranulocytose guérie : peut-on redonner le médicament suspect ?
+~ Médicament responsable d’une agranulocytose : quelle conduite future ?
+- Oui, sous G-CSF / Oui, par voie orale seulement / Non, sauf accord du patient
+
+@ r61-lomb-b3-meta1
+= Cancer connu, dorsalgie et faiblesse des jambes : diagnostic urgent ? ⇒ Compression médullaire métastatique
+~ Cancer du sein, dos douloureux et jambes faibles : que craindre ?
+~ Patient cancéreux qui marche moins bien avec mal au dos : quelle urgence ?
+- Sciatique L5 / Neuropathie de chimiothérapie / Myasthénie
+
+@ lot-275-04
+= Douleur brutale de l’hypochondre gauche irradiant à l’épaule gauche, splénomégalie : diagnostic ? ⇒ Infarctus splénique
+~ Grosse rate et douleur soudaine du flanc gauche haut : que s’est-il passé ?
+~ Splénomégalie qui devient brutalement douloureuse : quelle cause ?
+- Ulcère gastrique / Zona intercostal / Pneumopathie droite
+
+@ lot-277-10
+= Douleur biliaire brève, transaminases à 15 N le jour même : diagnostic ? ⇒ Migration lithiasique
+~ Transaminases très hautes puis normales en 48 h après une colique : que penser ?
+~ Douleur hépatique fugace et cytolyse rapide : quelle cause ?
+- Infarctus splénique / Kyste hépatique / Ulcère duodénal
+
+@ lot-272-14
+= Sur quel examen repose le diagnostic de gastrite ? ⇒ Histologie gastrique
+~ Qu’est-ce qui affirme une gastrite ?
+~ Diagnostiquer une gastrite : par quel moyen sûr ?
+- Test respiratoire à l’urée / Scanner abdominal / Dosage de la gastrine
+
+@ r61-ticr-e3-def1
+= Tumeur primitive intracrânienne la plus fréquente de l’adulte ? ⇒ Méningiome
+~ Quelle tumeur née dans le crâne est la plus courante chez l’adulte ?
+~ Tumeur intracrânienne primitive : laquelle vient en tête à l’âge adulte ?
+- Craniopharyngiome / Schwannome vestibulaire / Oligodendrogliome
+
+@ r61-ugd-hp-controle
+= Quel test pour contrôler l’éradication de H. pylori ? ⇒ Test respiratoire à l’urée 13C
+~ H. pylori traité : quel test sans fibroscopie pour vérifier ?
+~ Un mois après l’antibiothérapie d’H. pylori : quel contrôle ?
+- Antibiogramme de contrôle / Fibroscopie sans biopsie / Dosage de la gastrinémie
+
+@ r61-kepi-q3-ina1
+= France : part des cancers attribuables à l’inactivité physique ? ⇒ ≈ 1 %
+~ Cancers dus au manque d’activité physique : quelle part en France ?
+~ Inactivité physique : quel poids dans les cancers français ?
+- ≈ 15 % / ≈ 40 % / ≈ 25 %
+
+@ r61-kepi-t3-pds1
+= France : part des cancers attribuables au surpoids et à l’obésité ? ⇒ Environ 5 %
+~ Surpoids : quelle part des cancers en France ?
+~ Quelle proportion des cancers français vient de l’excès de poids ?
+- Environ 30 % des cas / Environ 15 % des cas / Environ 60 % des cas
+
+@ r61-kepi-z2-att1
+= Part des cancers attribuables à des facteurs modifiables en France ? ⇒ Environ 40 %
+~ Cancers évitables : quelle proportion en France ?
+~ Quelle part des cancers viendrait du mode de vie et de l’environnement ?
+- Environ 15 % / Environ 1 % / Environ 85 %
+
+@ r61-sii-a3-bio1
+= Diarrhée chronique, coloscopie normale : but des biopsies étagées ? ⇒ Colite microscopique
+~ Diarrhée aqueuse, côlon d’aspect normal : pourquoi biopsier ?
+~ Que cherchent des biopsies sur un côlon macroscopiquement sain ?
+- Endométriose digestive / Lipome colique / Angiodysplasie
+
+@ r61-sii-q3-rom1
+= Intestin irritable (Rome IV) : fréquence minimale des douleurs abdominales ? ⇒ ≥ 1 j/semaine sur 3 mois
+~ Rome IV : à quel rythme doit-on avoir mal au ventre ?
+~ Combien de jours douloureux pour un intestin irritable ?
+- ≥ 1 j/an sur 5 ans / ≥ 5 j/semaine sur 1 mois / ≥ 2 j/mois sur 24 mois
+
+@ r61-asci-a3-pnn1
+= Liquide d’ascite : seuil de PNN définissant l’infection ? ⇒ > 250/mm³
+~ Ascite infectée : combien de neutrophiles faut-il ?
+~ Ponction d’ascite d’un cirrhotique : quel taux de PNN impose l’antibiotique ?
+- > 100/mm³ / > 500/mm³ / > 2 500/mm³
+
+@ r61-oedm-e3-lym1
+= Lymphœdème : signe d’impossibilité de plisser la peau du 2e orteil ? ⇒ Signe de Stemmer
+~ Peau du 2e orteil impossible à pincer : quel signe ?
+~ Quel signe confirme un lymphœdème à l’examen du pied ?
+- Signe de Babinski / Signe de Lhermitte / Signe de Tinel
+
+@ r61-sii-c3-rome1
+= Critères de Rome IV du SII : fréquence de la douleur ? ⇒ Au moins 1 jour par semaine
+~ Côlon irritable : quelle fréquence de douleur exige Rome IV ?
+~ Combien de jours douloureux par semaine pour retenir un SII ?
+- Au moins 5 jours par semaine / Au moins 1 jour par trimestre / Au moins 2 jours par an
+
+@ r61-snep-c3-thr1
+= Syndrome néphrotique : facteur majeur du risque thrombotique ? ⇒ Albuminémie basse
+~ Néphrose et phlébite : quel dosage annonce le risque ?
+~ Quelle anomalie biologique expose un néphrotique à la thrombose ?
+- Cholestérol HDL élevé / Calcémie élevée / Leucocytose
+
+@ r61-colu-z2-aro1
+= Obésité post-ménopausique : origine des œstrogènes en excès ? ⇒ Aromatisation dans le tissu adipeux
+~ Pourquoi l’obésité expose-t-elle au cancer de l’endomètre ?
+~ Après la ménopause, d’où viennent les œstrogènes d’une femme obèse ?
+- Stockage hypophysaire / Production par l’endomètre / Alimentation riche en soja
+
+@ r61-acp-z2-fix1
+= Prélèvement pour immunohistochimie : durée de fixation au formol ? ⇒ 6 à 72 heures
+~ Combien de temps laisser une biopsie dans le formol ?
+~ Fixation d’une pièce avant immunomarquage : quelle durée convient ?
+- 30 minutes / 10 à 15 jours / 3 mois
+
+@ r61-ugd-a3-sca1
+= Contracture abdominale : avantage du scanner sur l’ASP ? ⇒ Plus sensible et étiologique
+~ Ventre de bois : pourquoi préférer le scanner à la radio ?
+~ Qu’apporte le scanner devant une contracture ?
+- Moins cher que l’ASP / Dispense d’avis chirurgical / Dispense de bilan sanguin
+
+@ r61-ugd-f3-perf1
+= Pneumopéritoine sur radiographie debout : signe ? ⇒ Croissant gazeux sous-diaphragmatique
+~ Perforation digestive : que voit-on sous la coupole ?
+~ Air libre dans l’abdomen : quel signe à la radio debout ?
+- Anse sentinelle isolée / Comblement du cul-de-sac pleural / Iléus colique droit
+
+@ r61-ugd-m3-cont1
+= Contracture abdominale brutale : examen d’imagerie de première intention ? ⇒ Scanner abdomino-pelvien
+~ Abdomen de bois soudain : quelle image demander ?
+~ Perforation digestive suspectée : quelle imagerie d’abord ?
+- IRM abdominale / Transit aux hydrosolubles / TEP-scanner
+
+@ r61-ugd-ov2-ctr1
+= Douleur épigastrique en coup de poignard, ventre de bois : examen à demander ? ⇒ Scanner abdomino-pelvien
+~ Coup de poignard épigastrique et contracture : quel examen ?
+~ Ulcère perforé probable : comment le confirmer ?
+- Coloscopie / Écho-endoscopie / Test respiratoire à l’urée
+
+@ r61-ugd-s3-chir1
+= Contracture abdominale généralisée : avis spécialisé à demander sans attendre ? ⇒ Chirurgien viscéral
+~ Péritonite généralisée : quel spécialiste appeler ?
+~ Devant un ventre de bois, qui faut-il joindre tout de suite ?
+- Radiothérapeute / Hépatologue / Urologue
+
+@ edn-261-synchrone
+= Hématurie macroscopique 48 h après une angine : diagnostic ? ⇒ Néphropathie à IgA
+~ Urines rouges deux jours après un mal de gorge : quelle néphropathie ?
+~ Quelle maladie du rein saigne pendant l’infection ORL ?
+- Néphropathie lupique / Purpura thrombotique / Polykystose rénale
+
+@ r61-bili-c3-scan1
+= Angiocholite, échographie non contributive et doute diagnostique : examen ? ⇒ Scanner abdominal injecté
+~ Angiocholite probable, échographie douteuse : quel examen rapide ?
+~ Voies biliaires mal vues à l’échographie en urgence : quelle image ?
+- Fibroscopie gastrique / TEP-scanner / Transit baryté
+
+@ r61-bili-d3-cho1
+= Cholécystite aiguë lithiasique : traitement chirurgical ? ⇒ Cholécystectomie cœlioscopique précoce
+~ Cholécystite : quand et comment opérer ?
+~ Quel traitement définitif pour une cholécystite lithiasique ?
+- Ponction de la vésicule à répétition / Acide ursodésoxycholique / Cholécystectomie après six mois de régime
+
+@ r61-hemr-w2-thr1
+= Tuméfaction anale bleutée très douloureuse après une constipation : diagnostic ? ⇒ Thrombose hémorroïdaire externe
+~ Boule bleue à l’anus après un effort de poussée : quel diagnostic ?
+~ Douleur anale soudaine avec caillot sous la peau : de quoi s’agit-il ?
+- Fistule anale / Proctite / Marisque
+
+@ r61-vomi-p3-dur1
+= Vomissements : au-delà de quelle durée parle-t-on de forme chronique ? ⇒ 1 mois
+~ À partir de quand des vomissements sont-ils chroniques ?
+~ Vomissements chroniques : quelle durée ?
+- 10 jours / 3 mois / 1 an
+
+@ r61-rgoh-g3-trt1
+= RGO typique sans signe d’alarme avant 50 ans : traitement ? ⇒ IPP 4 semaines sans endoscopie
+~ Brûlures rétrosternales typiques à 35 ans : que prescrire ?
+~ Reflux simple de l’adulte jeune : quelle conduite ?
+- Triple antibiothérapie / Manométrie œsophagienne / Dilatation endoscopique
+
+@ r61-rgoh-q3-pyr1
+= Reflux gastro-œsophagien : définition du pyrosis ? ⇒ Brûlure rétrosternale ascendante
+~ Comment décrire un pyrosis ?
+~ « Ça brûle derrière le sternum » : que désigne le pyrosis ?
+- Douleur constrictive à l’effort / Nausée matinale / Hoquet persistant
+
+@ r61-rgoh-r3-pyr1
+= Pyrosis : circonstance qui le majore typiquement ? ⇒ Antéflexion du tronc
+~ Lacer ses chaussures réveille la brûlure : quel facteur ?
+~ Quelle position aggrave un pyrosis ?
+- Station debout immobile / Position assise bien droite / Extension du cou
+
+@ r61-crea-q3-mm1
+= Femme âgée dénutrie, créatininémie basse : que vaut le DFG estimé ? ⇒ Surestimé
+~ Peu de muscle, créatinine basse : que penser du DFG calculé ?
+~ Sarcopénie : dans quel sens la formule se trompe-t-elle ?
+- Égal à zéro / Réservé à l’homme / Doublé par l’âge
+
+@ r61-hern-d3-crur1
+= Hernie de l’aine sous la ligne de Malgaigne, femme âgée : type ? ⇒ Hernie crurale
+~ Femme âgée, tuméfaction sous le pli de l’aine : quelle hernie ?
+~ Hernie passant sous l’arcade crurale : quel nom ?
+- Hernie inguinale indirecte / Hernie de Spiegel / Hernie lombaire
+
+@ lot-291-10
+= Définition de la polypose adénomateuse familiale ? ⇒ APC, centaines d’adénomes
+~ Que sait-on de la PAF : gène et polypes ?
+~ PAF : quel gène, quelle présentation colique ?
+- STK11, taches des lèvres / TP53, sarcomes / CDH1, cancer gastrique diffus
+
+@ r61-dgk-y2-st1
+= Syndrome tumoral : définition ? ⇒ Effets physiques de la masse
+~ Que désigne le syndrome tumoral ?
+~ Douleur ou compression par la masse : quel terme regroupe ces signes ?
+- Effets indésirables du traitement / Prédisposition familiale au cancer / Métastases à distance
+
+@ r61-mici-q3-col1
+= Poussée grave de rectocolite hémorragique : complication à rechercher à l’imagerie ? ⇒ Colectasie
+~ RCH en poussée sévère : que chercher sur l’imagerie ?
+~ Colite aiguë grave : quelle dilatation redouter ?
+- Appendicite / Invagination du grêle / Hernie étranglée
+
+@ r61-dgk-e3-ps1
+= Patient alité plus de 50 % de la journée : score OMS ? ⇒ 3
+~ Au lit plus de la moitié du jour mais pas toujours : quel score OMS ?
+~ Performance status d’un patient alité 60 % du temps : combien ?
+- 5 / 4 / 2 bis
+
+@ r61-colu-u3-age1
+= Cancer du col de l’utérus : cause nécessaire ? ⇒ Infection persistante à HPV oncogène
+~ Sans quel agent n’y a-t-il pas de cancer du col ?
+~ Qu’est-ce qui cause le cancer du col utérin ?
+- Infection à Chlamydia / Carence en folates / Multiparité seule
+
+@ r61-colu-w2-irm1
+= Cancer du col : examen clé du bilan locorégional ? ⇒ IRM pelvienne
+~ Cancer du col confirmé : quelle image mesure l’extension locale ?
+~ Quel examen juge l’envahissement des paramètres ?
+- Radiographie du bassin / Coloscopie / Scintigraphie osseuse
+
+@ r61-hepm-e3-ex1
+= Hépatomégalie douloureuse avec reflux hépato-jugulaire : origine ? ⇒ Insuffisance cardiaque droite
+~ Gros foie sensible et jugulaires qui gonflent à la pression : quelle cause ?
+~ Foie cardiaque : quelle maladie en est responsable ?
+- Hépatite A débutante / Hémochromatose / Abcès amibien
+
+@ r61-vomi-q3-cho1
+= Vomissements, fièvre et douleur de l’hypochondre droit : cause ? ⇒ Cholécystite aiguë
+~ Vomissements avec signe de Murphy et fièvre : quel diagnostic ?
+~ Patiente fébrile qui vomit et souffre sous les côtes droites : que penser ?
+- Ulcère gastrique / Appendicite pelvienne / Occlusion du grêle
+
+@ r61-splm-q3-htp1
+= Splénomégalie avec signes d’hépatopathie : mécanisme évoqué ? ⇒ Hypertension portale
+~ Cirrhose et grosse rate : quel lien ?
+~ Rate palpable chez un cirrhotique : par quel mécanisme ?
+- Thrombose de la veine rénale / Surcharge lipidique / Réaction médicamenteuse
+
+@ lot-281-03
+= Principale cause de pancréatite chronique ? ⇒ Alcool
+~ Pancréas calcifié à 45 ans : quelle cause en premier ?
+~ D’où vient le plus souvent une pancréatite chronique ?
+- Mucoviscidose / Hyperparathyroïdie / Auto-immunité
+
+@ r61-kepi-ov1-hpv
+= Dépistage du cancer du col : âge du passage de la cytologie au test HPV ? ⇒ Âge de 30 ans
+~ Dépister le col : à partir de quand le test HPV ?
+~ À quel âge remplace-t-on le frottis par le test HPV ?
+- Âge de 35 ans / Âge de 20 ans / Âge de 45 ans
+
+@ r61-ugd-g3-hp1
+= Éradication de H. pylori sans antibiogramme : schéma de première intention ? ⇒ Quadrithérapie bismuthée 10 jours
+~ H. pylori sans résistance connue : quel traitement en première ligne ?
+~ Quel schéma probabiliste contre H. pylori ?
+- Métronidazole seul pendant 10 jours / Bismuth seul pendant 1 mois / Doxycycline et IPP pendant 7 jours
+
+@ r61-kepi-j-fdr1
+= France : premier facteur de risque évitable de cancer ? ⇒ Tabac
+~ Quel facteur évitable cause le plus de cancers en France ?
+~ Prévenir les cancers : sur quel facteur agir en premier ?
+- Alimentation pauvre en fibres / Exposition solaire / Infections
+
+@ r61-crea-y2-pbr1
+= Atteinte parenchymateuse : PBR en urgence si ? ⇒ Glomérulonéphrite rapidement progressive
+~ Quand biopsier un rein sans attendre ?
+~ Quelle situation impose une PBR urgente ?
+- Colique néphrétique hyperalgique / Polykystose familiale / HTA essentielle
+
+@ r61-tcan-u3-irv1
+= Radiothérapie interne vectorisée : indication historique de l’iode 131 ? ⇒ Cancer différencié de la thyroïde
+~ Iode 131 : quel cancer traite-t-il ?
+~ Quel cancer capte l’iode radioactif ?
+- Cancer du sein / Lymphome cérébral / Cancer anaplasique de la thyroïde
+
+@ r61-bili-vbp-ttt
+= Deux traitements pour désobstruer la VBP hors urgence septique ? ⇒ Sphinctérotomie endoscopique
+~ Calcul du cholédoque sans infection : quels moyens de l’enlever ?
+~ Lithiase de la VBP : que proposer hors urgence ?
+- Colectomie ou coloscopie / Ponction hépatique ou antispasmodique / Gastrectomie ou régime
+
+@ r61-crea-o-fon2
+= IRA fonctionnelle : ce qui confirme le diagnostic ? ⇒ Correction rapide après remplissage
+~ IRA fonctionnelle : quelle réponse au traitement la prouve ?
+~ Comment vérifier qu’une IRA était fonctionnelle ?
+- Persistance malgré le remplissage / Reins de grande taille / Sodium urinaire élevé
+
+@ r61-tcan-a3-cyt1
+= Chimiothérapie cytotoxique : cellules ciblées ? ⇒ Les cellules en division
+~ Que visent les cytotoxiques ?
+~ Pourquoi la chimiothérapie touche-t-elle aussi cheveux et moelle ?
+- Les cellules quiescentes / Les vaisseaux de la tumeur seuls / Les globules rouges circulants
+
+@ r61-tcan-q3-tra1
+= Trastuzumab : surveillance spécifique au cours du traitement ? ⇒ FEVG en échocardiographie
+~ Anti-HER2 : quel organe contrôler régulièrement ?
+~ Patiente sous trastuzumab : quel examen répéter ?
+- Densitométrie osseuse / Myélogramme / Échographie thyroïdienne
+
+@ r61-tcan-r3-ai1
+= Inhibiteurs de l’aromatase : indication principale ? ⇒ Cancer du sein RH+ ménopausée
+~ À qui prescrit-on un anti-aromatase ?
+~ Létrozole : dans quel cancer ?
+- Cancer du sein triple négatif / Cancer de l’ovaire séreux / Cancer du col de l’utérus
+
+@ r61-acp-a3-bouin1
+= Analyse moléculaire tumorale : fixateur à éviter ? ⇒ Liquide de Bouin
+~ Quel fixateur abîme l’ADN tumoral ?
+~ Biologie moléculaire prévue : quel liquide ne pas utiliser ?
+- Azote liquide / Milieu de culture / Solution de Ringer
+
+@ r61-acp-g3-mol1
+= Analyses moléculaires ultérieures : conservation recommandée d’un fragment tumoral frais ? ⇒ Congélation à -80 °C
+~ Garder une tumeur fraîche pour l’ADN et l’ARN : comment ?
+~ Tumorothèque : dans quelles conditions conserver le fragment ?
+- Réfrigération à +4 °C pendant un mois / Inclusion dans la résine / Séchage à l’air
+
+@ r61-ugd-b3-dou1
+= Douleur épigastrique déclenchée par le décubitus, soulagée assis : orientation ? ⇒ Péricardite
+~ Mal à l’épigastre couché, mieux assis : quelle cause non digestive ?
+~ Quelle maladie du cœur simule une douleur gastrique positionnelle ?
+- Appendicite / Infarctus inférieur / Embolie pulmonaire
+
+@ r61-colu-i-his2
+= Type histologique le plus fréquent du cancer de l’endomètre ? ⇒ Adénocarcinome endométrioïde
+~ Quel type de cancer trouve-t-on surtout dans l’endomètre ?
+~ Cancer du corps utérin : quelle histologie domine ?
+- Léiomyosarcome / Choriocarcinome / Adénocarcinome à cellules claires
+
+@ edn-281-01-v58
+= Définition d’une pancréatite chronique ? ⇒ Inflammation chronique et fibrose
+~ Qu’est-ce qu’une pancréatite chronique ?
+~ Pancréas remplacé peu à peu par de la fibrose : quelle maladie ?
+- Nécrose aiguë par lithiase / Malformation du canal pancréatique / Dépôt de fer isolé
+
+@ r61-ugd-a3-tay1
+= Ulcère perforé : traitement médical seul dans des cas sélectionnés ? ⇒ Méthode de Taylor
+~ Aspiration, IPP et antibiotiques sans opérer : quel nom ?
+~ Comment appelle-t-on le traitement non opératoire d’un ulcère perforé ?
+- Méthode de Heimlich / Manœuvre de Valsalva / Méthode de Hartmann
+
+@ r61-ugd-f3-hdh1
+= Hémorragie digestive haute : score de risque avant endoscopie ? ⇒ Glasgow-Blatchford
+~ Hématémèse : quel score calculer avant la fibroscopie ?
+~ Trier un saignement digestif haut avant l’endoscopie : quel score ?
+- Score d’Alvarado / Score de Wells / Score de Ranson modifié
+
+@ r61-ugd-p-gra2
+= Douleur épigastrique rythmée par les repas sans signe de gravité : conduite ? ⇒ Endoscopie programmée
+~ Ulcère probable non compliqué : quel examen, à quel rythme ?
+~ Épigastralgies calmées par les repas : que programmer ?
+- Test au baclofène / Dosage de la gastrine d’abord / Traitement par AINS d’épreuve
+
+@ edn-261-corticodependance
+= Mode évolutif le plus fréquent d’un SNLGM corticosensible de l’enfant ? ⇒ Rechutes, parfois corticodépendance
+~ Néphrose de l’enfant : que se passe-t-il après la première guérison ?
+~ Syndrome néphrotique corticosensible : quelle évolution prévoir ?
+- Transformation en lupus / Greffe rénale dans l’année / Rein unique fonctionnel
+
+@ r61-el-h3-ecg1
+= Hypocalcémie sévère : risque rythmique principal ? ⇒ Torsades de pointes
+~ Calcium très bas : quel trouble du rythme craindre ?
+~ Quelle arythmie menace un patient très hypocalcémique ?
+- Tachycardie atriale focale / Maladie de Bouveret / Extrasystoles atriales isolées
+
+@ r61-el-n3-hca1
+= Hypocalcémie : anomalie ECG caractéristique ? ⇒ QT long par allongement du ST
+~ Comment l’ECG change-t-il quand le calcium baisse ?
+~ Hypocalcémie : quel intervalle s’allonge ?
+- Espace PR court avec onde delta / QRS élargis sinusoïdaux / Ondes P disparues
+
+@ r61-el-p3-hca1
+= Hypercalcémie : effet sur l’intervalle QT, à opposer à l’hypocalcémie ? ⇒ Raccourcissement
+~ Calcium trop haut : que devient le QT ?
+~ ECG d’hypercalcémie : dans quel sens le QT bouge-t-il ?
+- Dispersion d’un battement à l’autre / Allongement avec bloc de branche / Disparition du QT
+
+@ r61-el-w2-hca1
+= Hypocalcémie : anomalie ECG typique ? ⇒ Allongement du QT par allongement du ST
+~ Calcémie très basse : quelle modification de l’ECG ?
+~ Tétanie et ECG : quelle anomalie électrique attendre ?
+- Sus-décalage diffus du ST / Aplatissement de l’onde T isolé / Onde d’Osborn
+
+@ lot-288-17
+= Évolution spontanée d’une thrombose hémorroïdaire externe ? ⇒ Régression en 2 à 3 semaines
+~ Thrombose hémorroïdaire externe non opérée : que devient-elle ?
+~ Combien de temps dure une thrombose hémorroïdaire laissée tranquille ?
+- Transformation en cancer / Guérison en 24 heures / Fistulisation en règle
+
+@ r61-cgen-b3-lyn2
+= Cancer colorectal MSI : anomalie éliminant un syndrome de Lynch ? ⇒ Hyperméthylation de MLH1
+~ Tumeur MSI d’origine sporadique : quel marqueur le prouve ?
+~ MSI sans Lynch : quelle anomalie du promoteur chercher ?
+- Mutation de KRAS / Amplification de HER2 / Perte de MSH6
+
+@ r61-dgk-t-pro2
+= Cancer : facteur pronostique clinique le plus important ? ⇒ Stade TNM
+~ Qu’est-ce qui prédit le mieux l’évolution d’un cancer ?
+~ Quel élément du bilan pèse le plus dans le pronostic d’un cancer ?
+- Taux de marqueur isolé / Antécédents familiaux / Groupe sanguin
+
+@ lot-272-17
+= Protocole de biopsies pour une gastrite (Sydney) ? ⇒ Antre, angle et fundus
+~ Biopser une gastrite : où prélever ?
+~ Protocole de Sydney : quels sites de biopsie ?
+- Œsophage et cardia / Deuxième duodénum / Pylore seul
+
+@ r61-nglo-p-gnr2
+= GNRP suspectée : examen à réaliser en urgence ? ⇒ Ponction-biopsie rénale
+~ Hématurie, protéinurie et créatinine qui double en quinze jours : quel examen ?
+~ GNRP possible : quel geste ne pas différer ?
+- Cystoscopie / Scanner injecté / Cystographie rétrograde
+
+@ r61-vomi-p-enf2
+= Nourrisson, vomissements verts : conduite ? ⇒ Avis chirurgical urgent
+~ Bébé qui vomit vert : que faire ?
+~ Vomissements bilieux chez un nourrisson : quelle urgence ?
+- Changement de lait / Consultation à distance / Antiémétique à domicile
+
+@ r61-agra-p-eti2
+= Antithyroïdiens de synthèse : surveillance de l’hémogramme ? ⇒ Avant, puis chaque mois
+~ Carbimazole : quand contrôler les neutrophiles ?
+~ Antithyroïdien de synthèse : à quel rythme faire l’hémogramme ?
+- Chaque jour pendant 6 mois / Tous les 6 mois / Une seule fois à l’arrêt
+
+@ r61-bili-g3-mig1
+= Calcul de la voie biliaire principale : traitement le plus fréquent ? ⇒ Sphinctérotomie endoscopique
+~ Cholédoque obstrué par un calcul : quel geste ?
+~ Comment retire-t-on habituellement un calcul du cholédoque ?
+- Dilatation au ballon du pylore / Cholécystostomie seule / Anastomose bilio-digestive
+
+@ r61-bili-e3-echo1
+= Douleur maximale au passage de la sonde sur la vésicule : nom ? ⇒ Signe de Murphy échographique
+~ L’échographiste appuie sur la vésicule et fait mal : quel signe ?
+~ Quel signe échographique plaide pour une cholécystite ?
+- Signe de la queue de comète / Signe de McBurney / Signe de Blumberg
+
+@ r61-bili-irm
+= Bili-IRM : multiples images en hyposignal dans une VBP dilatée. Diagnostic ? ⇒ Empierrement cholédocien
+~ Photo de bili-IRM : cholédoque large plein de vides ronds. Quel diagnostic ?
+~ Bili-IRM : plusieurs lacunes dans la voie biliaire. De quoi s’agit-il ?
+- Ampullome vatérien / Ascaridiose biliaire / Sténose post-opératoire
+
+@ r61-kepi-ov2-alc1
+= France : part des nouveaux cancers attribuables à l’alcool ? ⇒ Environ 8 %
+~ Alcool : quelle proportion des cancers français ?
+~ Combien de cancers sur cent sont dus à l’alcool en France ?
+- Environ 15 % / Environ 30 % / Environ 0,1 %
+
+@ r61-asci-c-dem4
+= Ascite d’apparition brutale, foie douloureux : diagnostic à chercher au Doppler ? ⇒ Syndrome de Budd-Chiari
+~ Gros foie douloureux et ascite en quelques jours : quelle veine est bouchée ?
+~ Thrombose des veines hépatiques : quel syndrome ?
+- Maladie de Wilson / Hépatite E / Kyste hydatique rompu
+
+@ r61-asci-g3-gr1
+= Gradient d’albumine sérum-ascite ≥ 11 g/L : orientation ? ⇒ Hypertension portale
+~ GASA à 15 g/L : quelle cause d’ascite ?
+~ Gradient d’albumine élevé : quel mécanisme d’ascite ?
+- Syndrome néphrotique / Lymphome péritonéal / Chylopéritoine
+
+@ r61-colu-c-fdr2
+= Cancer de l’endomètre : facteur protecteur ? ⇒ Contraception œstroprogestative
+~ Qu’est-ce qui réduit le risque de cancer de l’endomètre ?
+~ Quel traitement hormonal protège l’endomètre ?
+- Estrogènes seuls après la ménopause / Diabète de type 2 / Ménopause tardive
+
+@ r61-colu-c-fdr3
+= Obésité et cancer de l’endomètre : mécanisme ? ⇒ Aromatisation périphérique
+~ Obésité : quel mécanisme hormonal stimule l’endomètre ?
+~ Surpoids : pourquoi l’endomètre est-il trop stimulé ?
+- Hyperthyroïdie / Stockage du fer / Déficit en FSH
+
+@ r61-acp-g3-ext1
+= Examen anatomopathologique peropératoire sur tissu congelé : nom ? ⇒ Examen extemporané
+~ Réponse du pathologiste pendant l’opération : quel examen ?
+~ Tissu congelé lu en quelques minutes au bloc : comment l’appeler ?
+- Relecture nationale / Autopsie scientifique / Caryotype tumoral
+
+@ r61-ticr-e-prim1
+= Métastase cérébrale : primitif le plus fréquent ? ⇒ Poumon
+~ Métastases cérébrales : de quel cancer viennent-elles surtout ?
+~ Lésions cérébrales multiples révélatrices : quel organe chercher d’abord ?
+- Vessie / Ovaire / Pancréas
+
+@ r61-hemr-e-rect1
+= Hémorroïdes internes : aspect des rectorragies ? ⇒ Sang rouge éclaboussant la cuvette
+~ Hémorroïdes qui saignent : à quoi ressemble le sang ?
+~ Rectorragies hémorroïdaires : quelle description typique ?
+- Sang noir et collant / Sang avec pus / Caillots mêlés à une diarrhée
+
+@ r61-hemr-e-thr1
+= Thrombose hémorroïdaire externe typique : examen complémentaire ? ⇒ Aucun nécessaire
+~ Caillot anal évident à l’examen : que faut-il demander ?
+~ Thrombose hémorroïdaire externe : quel bilan ?
+- Bilan de thrombophilie / Manométrie anorectale / Scanner pelvien
+
+@ edn-276-01-v58
+= Définition d’une masse abdominale ? ⇒ Masse intra-abdominale palpable
+~ Que désigne une masse abdominale ?
+~ Grosseur sentie en palpant le ventre : quel terme ?
+- Contracture pariétale / Vergetures larges / Bruits hydroaériques
+
+@ r61-dch-t-def2
+= Selles liquides après plusieurs jours sans selles : évoquer ? ⇒ Fausse diarrhée du constipé
+~ Constipé depuis dix jours, puis selles liquides : que penser ?
+~ Débâcle liquide autour d’un fécalome : quel nom ?
+- Dysenterie / Stéatorrhée / Incontinence urinaire
+
+@ r61-crea-p-dos2
+= Médicament à élimination rénale : pourquoi doser la créatinine ? ⇒ Adapter la posologie au DFG
+~ Pourquoi vérifier le rein avant une daptomycine ou un aminoside ?
+~ Avant un médicament éliminé par le rein : à quoi sert la créatinine ?
+- Calculer l’osmolarité / Prévoir une allergie / Choisir la voie d’administration
+
+@ r61-hern-e-img1
+= Hernie inguinale non compliquée typique : imagerie ? ⇒ Pas nécessaire
+~ Hernie de l’aine typique : faut-il une image ?
+~ Diagnostic de hernie inguinale évident : quel examen ajouter ?
+- Coloscopie / Échographie Doppler artériel / Transit baryté
+
+@ r61-bili-e3-ang1
+= Angiocholite lithiasique : technique de drainage de première intention ? ⇒ Sphinctérotomie endoscopique
+~ Angiocholite : quel geste endoscopique draine la voie biliaire ?
+~ Bile infectée sous pression : quelle voie d’abord ?
+- Hépaticojéjunostomie / Lithotritie extracorporelle / Drain nasogastrique
+
+@ r61-hemr-e3-chir1
+= Hémorroïdes internes de stade II hémorragiques : traitement instrumental ? ⇒ Ligature élastique
+~ Hémorroïdes de stade II qui saignent : quel geste en consultation ?
+~ Quel petit élastique traite des hémorroïdes internes ?
+- Colostomie / Drainage par séton / Sutures de plicature colique
+
+@ edn-263-shu
+= Définition du syndrome hémolytique et urémique ? ⇒ MAT avec insuffisance rénale aiguë prédominante
+~ SHU : comment le définir ?
+~ Rein bloqué, plaquettes basses et schizocytes : quel syndrome ?
+- MAT avec atteinte cérébrale prédominante / Thrombopénie auto-immune et arthrite / Pyélonéphrite avec coagulopathie
+
+@ r61-hern-u3-cru1
+= Hernie crurale : terrain le plus typique ? ⇒ Femme âgée
+~ Chez qui voit-on une hernie crurale ?
+~ Hernie fémorale : quel patient type ?
+- Homme obèse de 50 ans / Garçon prématuré / Femme enceinte de 20 ans
+
+@ r61-mici-c3-trul1
+= Colite aiguë grave de la RCH : critères classiques ? ⇒ Truelove et Witts
+~ RCH sévère : quels critères la définissent ?
+~ Combien de selles, pouls, fièvre, Hb : quel score de colite grave ?
+- Rome IV / Milan / Forrest
+
+@ r61-mici-h3-surv1
+= Colite étendue : début de la surveillance coloscopique ? ⇒ 8 ans après le début
+~ Pancolite : quand débuter les coloscopies de dépistage ?
+~ MICI étendue : après combien d’années surveiller le côlon ?
+- Dès le diagnostic posé, chaque mois / 15 ans après le début / 25 ans après le début
+
+@ r61-lomb-ov1-com
+= Douleur lombaire mécanique depuis 10 jours, {25-45} ans, sans drapeau rouge : diagnostic ? ⇒ Lombalgie commune
+~ Mal au bas du dos depuis dix jours, rien d’inquiétant : quel diagnostic ?
+~ Lombalgie d’un adulte jeune sans signe d’alerte : que retenir ?
+- Métastase vertébrale / Myélome / Syndrome de la queue de cheval
+
+@ r61-hemr-i-pho2
+= Tuméfaction bleutée douloureuse de la marge anale : diagnostic ? ⇒ Thrombose hémorroïdaire externe
+~ Photo : boule bleutée au bord de l’anus. Que voit-on ?
+~ Marge anale bleue et tendue : quel diagnostic ?
+- Mélanome anal / Marisque / Fistule
+
+@ r61-diar-ov1-gev
+= Nourrisson, diarrhée aqueuse et vomissements en hiver, sans sang ni forte fièvre ? ⇒ Gastro-entérite virale
+~ Bébé qui vomit et a la diarrhée en janvier : quelle cause ?
+~ Rotavirus : quel tableau de nourrisson évoque-t-il ?
+- Appendicite / Maladie cœliaque / Salmonellose invasive
+
+@ r61-cnst-ov2-fec1
+= Sujet âgé constipé, selles liquides peu abondantes, masse dure au toucher rectal : diagnostic ? ⇒ Fausse diarrhée sur fécalome
+~ Aîné constipé qui fuit des selles liquides : quel diagnostic ?
+~ Rectum plein et petites selles liquides : que se passe-t-il ?
+- Maladie de Crohn / Diarrhée médicamenteuse / Prolapsus rectal
+
+@ r61-splm-scanner
+= Scanner : rate dépassant le pôle inférieur du rein gauche. Interprétation ? ⇒ Splénomégalie
+~ Scanner : rate qui descend plus bas que le rein. Que conclure ?
+~ Rate dépassant le pôle rénal : est-ce normal ?
+- Rein ectopique / Ptose du rein / Infarctus splénique

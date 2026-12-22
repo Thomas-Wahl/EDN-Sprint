@@ -20,7 +20,7 @@ EDN Sprint est un jeu de révision pour les épreuves dématérialisées nationa
 | Questions | 34 330, dont 8 506 ajoutées en v70 et 104 en v71 |
 | Objectifs officiels couverts | 4 879 sur 4 879, au moins 2 questions chacun |
 | Rang des objectifs | A 2 717, B 2 155, LCA 7 |
-| Questions avec reformulations | 27 337, les plus souvent tirées |
+| Questions avec reformulations | 28 401, les plus souvent tirées |
 | Formats | choix unique, choix multiple, vrai/faux, appariement, tri, ordre, saisie, curseur, intervalle |
 
 `python3 -B tools/build_content.py` affiche le nombre de questions et d'objectifs à jour.
@@ -124,13 +124,13 @@ Repères du simulateur, 100 questions par jour pendant 10 jours, moyenne de troi
 
 | Réussite du joueur | Affichage identique | Même énoncé | Même question, toutes formes |
 | --- | --- | --- | --- |
-| 10 % | 0,3 % (0,8) | 11,1 % (12,1) | 42,8 % (38,9) |
-| 30 % | 0,2 % (0,4) | 9,1 % (10,9) | 47,3 % (45,5) |
-| 50 % | 0,2 % (0,4) | 7,4 % (7,7) | 43,4 % (41,8) |
-| 70 % | 0,1 % (0,4) | 3,1 % (4,9) | 36,9 % (36,1) |
-| 90 % | 0,0 % (0,2) | 2,4 % (2,9) | 30,7 % (30,2) |
+| 10 % | 0,1 % (0,8) | 7,5 % (12,1) | 42,2 % (38,9) |
+| 30 % | 0,1 % (0,4) | 8,0 % (10,9) | 46,3 % (45,5) |
+| 50 % | 0,3 % (0,4) | 5,8 % (7,7) | 43,3 % (41,8) |
+| 70 % | 0,1 % (0,4) | 4,4 % (4,9) | 36,5 % (36,1) |
+| 90 % | 0,0 % (0,2) | 1,8 % (2,9) | 30,9 % (30,2) |
 
-Un écart de quelques dixièmes sur une ligne reste dans le bruit. Presque toutes les répétitions à l'identique viennent des questions sans déclinaison : le jeu n'a alors rien à changer. Les vrai/faux à trois affirmations, les pires, sont tous déclinés ; restent surtout des choix uniques et multiples (`tools/decliner.py liste unique 0 100`).
+Un écart de quelques dixièmes sur une ligne reste dans le bruit. Presque toutes les répétitions à l'identique viennent des questions sans déclinaison : le jeu n'a alors rien à changer. Les vrai/faux à trois affirmations et les choix uniques les plus tirés sont déclinés ; restent surtout des choix multiples, des appariements et 1 670 choix uniques (`tools/decliner.py liste unique 0 100`).
 
 ## 5. Écrire une question
 

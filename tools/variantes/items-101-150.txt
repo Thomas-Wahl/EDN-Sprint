@@ -17231,3 +17231,753 @@ x Les D-dimères sont bas ⇄ Les D-dimères peuvent être élevés
 ~ Mort-né, les papiers : vrai ou faux ?
 x Le livret de famille l’exclut ⇄ Un prénom peut être inscrit
 x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
+
+@ r61-pall-identifier
+= Quelle question aide à identifier un patient relevant d’une démarche palliative ? ⇒ Seriez-vous surpris qu’il décède sous 1 an ?
+~ Question surprise pour repérer un besoin palliatif : laquelle ?
+~ Que se demande le médecin pour repérer un patient en fin de vie ?
+- Combien de médicaments prend-il ? / Vit-il seul à domicile ? / Est-il hospitalisé depuis 15 jours ?
+
+@ r61-meno-diag
+= Femme de {50-56} ans, aménorrhée de 12 mois, bouffées de chaleur : examen hormonal nécessaire ? ⇒ Aucun, diagnostic clinique
+~ Aménorrhée d’un an et bouffées de chaleur à 52 ans : quel dosage ?
+~ Affirmer une ménopause à l’âge habituel : quel examen ?
+- Inhibine B / Prolactine / Échographie ovarienne
+
+@ r61-meno-metrorragie
+= Métrorragie chez une femme ménopausée sans THM : premier examen ? ⇒ Échographie endovaginale
+~ Saignement après la ménopause : par quoi commencer ?
+~ Une femme ménopausée saigne : quel examen demander d’abord ?
+- Hystéroscopie opératoire / IRM pelvienne / Test à l’œstradiol
+
+@ r61-ang-a3-def1
+= Angine : inflammation de quelle région ? ⇒ Amygdales, voire oropharynx
+~ Quelle zone est enflammée dans une angine ?
+~ Où siège l’inflammation d’une angine ?
+- Trachée et bronches / Conduit auditif et tympan / Langue et gencives
+
+@ r61-ang-def
+= Définition d’une angine ? ⇒ Inflammation amygdalo-pharyngée
+~ Qu’appelle-t-on une angine ?
+~ Angine : quelle est sa définition ?
+- Infection de la trachée / Infection de la parotide / Inflammation des végétations seules
+
+@ r61-pag-fragilite
+= Comment définit-on la fragilité en gériatrie ? ⇒ Réserves diminuées, état réversible
+~ Fragilité du sujet âgé : que signifie ce terme ?
+~ Qu’est-ce qu’une personne âgée fragile ?
+- État irréversible de fin de vie / IMC inférieur à 22 / Chute dans l’année
+
+@ r61-pag-polymedication
+= À partir de combien de médicaments parle-t-on de polymédication ? ⇒ 5
+~ Polymédication : combien de médicaments au minimum ?
+~ Quel nombre de médicaments définit la polymédication ?
+- 2 / 12 / 15
+
+@ r61-pag-polypatho
+= Comment définit-on la polypathologie ? ⇒ Coexistence de plusieurs maladies chroniques
+~ Polypathologie : que désigne ce mot ?
+~ Quand dit-on qu’un patient est polypathologique ?
+- Plusieurs hospitalisations dans l’année / Une maladie rare / Plusieurs symptômes d’une même maladie
+
+@ r61-erd-photo-erythrodermie
+= Rougeur de tout le tégument avec desquamation diffuse depuis 3 semaines : diagnostic ? ⇒ Érythrodermie
+~ Toute la peau est rouge et pèle depuis trois semaines : quel syndrome ?
+~ Érythème de plus de 90 % du corps, squameux et durable : diagnostic ?
+- Scarlatine staphylococcique / Nécrolyse épidermique / Pityriasis rosé
+
+@ r61-dbai-lesion
+= Quelle taille distingue une bulle d’une vésicule ? ⇒ Plus de 5 mm
+~ À partir de quel diamètre parle-t-on de bulle ?
+~ Bulle ou vésicule : quel diamètre fait la différence ?
+- Plus de 2 mm / Plus de 1,5 cm / Plus de 3 cm
+
+@ r61-ang-d3-vin1
+= Angine ulcéro-nécrotique unilatérale, mauvaise hygiène dentaire : diagnostic ? ⇒ Angine de Vincent
+~ Ulcère amygdalien d’un seul côté avec haleine fétide : diagnostic ?
+~ Quelle angine unilatérale est due à l’association fuso-spirillaire ?
+- Mononucléose infectieuse / Diphtérie / Phlegmon périamygdalien
+
+@ r61-dipl-c-vi2
+= Nerf VI : muscle innervé ? ⇒ Droit latéral
+~ Quel muscle dépend du nerf abducens ?
+~ Paralysie du VI : quel muscle est touché ?
+- Droit supérieur / Oblique inférieur / Droit inférieur
+
+@ r61-dipl-photo-vi
+= Regard à droite : œil droit bloqué sur la ligne médiane. Diagnostic ? ⇒ Paralysie du VI droit
+~ Œil droit qui ne passe pas la ligne médiane en dehors : quel nerf ?
+~ Abduction de l’œil droit impossible : diagnostic ?
+- Paralysie du VI gauche / Paralysie du V droit / Paralysie du VII droit
+
+@ r61-dipl-t3-htic1
+= Paralysie du VI au cours d’une hypertension intracrânienne : valeur localisatrice ? ⇒ Aucune
+~ HTIC et paralysie du VI : que dit-elle du siège de la lésion ?
+~ Le nerf VI est touché par une HTIC : quelle indication topographique ?
+- Lésion occipitale / Lésion du cervelet / Lésion de l’hypophyse
+
+@ r61-dlre-b3-seuil1
+= Enfant en autoévaluation (EVA) : seuil de traitement antalgique ? ⇒ 3/10
+~ À partir de quel score EVA traite-t-on un enfant ?
+~ Douleur auto-évaluée par l’enfant : quel score fait traiter ?
+- 2/10 / 6/10 / 8/10
+
+@ r61-osp-t3-cor1
+= Ostéoporose cortisonique : dose et durée de corticothérapie à risque ? ⇒ ≥ 7,5 mg/j, ≥ 3 mois
+~ Prednisone : à partir de quelle dose et durée l’os est-il menacé ?
+~ Corticoïdes : quel seuil fait prévenir une ostéoporose ?
+- ≥ 20 mg/j pendant 5 jours / ≥ 40 mg/j pendant 10 jours / ≥ 2 mg/j pendant 2 semaines
+
+@ edn-125-02-qc
+= Définition de l’incontinence urinaire ? ⇒ Toute perte involontaire d’urine
+~ Qu’appelle-t-on incontinence urinaire ?
+~ Incontinence urinaire : quelle définition ?
+- Besoin d’uriner fréquent / Difficulté à vider la vessie / Perte d’urine à l’effort seule
+
+@ r61-hbpr-d3-zone1
+= HBP : zone prostatique concernée ? ⇒ Zone de transition
+~ Où se développe l’hypertrophie bénigne de la prostate ?
+~ Adénome de prostate : dans quelle zone ?
+- Vésicules séminales / Apex prostatique / Capsule prostatique
+
+@ r61-ang-q3-dur1
+= Angine à streptocoque : durée de l’amoxicilline ? ⇒ 6 jours
+~ Amoxicilline pour une angine à SGA : combien de jours ?
+~ TDR positif : combien de temps donner l’amoxicilline ?
+- 5 jours / 7 jours / 21 jours
+
+@ r61-sep-d3-oct1
+= NORB : intérêt de l’OCT ? ⇒ Mesure de l’épaisseur des fibres rétiniennes
+~ Névrite optique : que mesure l’OCT ?
+~ Pourquoi demander une OCT après une névrite optique ?
+- Mesure du champ visuel / Mesure du flux carotidien / Mesure de la courbure cornéenne
+
+@ edn-111-01-v56
+= Quelle structure est le siège de l’acné ? ⇒ Follicule pilosébacé
+~ Où naît une lésion d’acné ?
+~ Quelle annexe cutanée est malade dans l’acné ?
+- Glande apocrine / Jonction dermo-épidermique / Hypoderme
+
+@ r61-tnc-b3-spcd1
+= Agitation récente d’un patient dément : première démarche ? ⇒ Rechercher une cause somatique
+~ Patient Alzheimer agité depuis hier : que faire d’abord ?
+~ Trouble du comportement brutal d’un dément : premier réflexe ?
+- Entrée en EHPAD / Anticholinestérasique à double dose / Isolement en chambre fermée
+
+@ r61-meno-b3-dalla1
+= Testostérone pour un déficit androgénique : conditions du prélèvement ? ⇒ Le matin, à jeun
+~ Quand prélever la testostérone ?
+~ Doser la testostérone d’un homme : à quel moment ?
+- En fin d’après-midi / Après un effort / La nuit
+
+@ r61-toxi-b3-epf1
+= Seule toxidermie de diagnostic quasi certain à l’interrogatoire ? ⇒ Érythème pigmenté fixe
+~ Quelle éruption médicamenteuse récidive au même endroit ?
+~ Toxidermie reconnue dès l’interrogatoire : laquelle ?
+- DRESS / Syndrome de Stevens-Johnson / Photosensibilité
+
+@ r61-alg-t3-nal1
+= Surdosage morphinique traité par naloxone : risque après la reprise respiratoire ? ⇒ Récidive de la dépression respiratoire
+~ Naloxone efficace, puis que craindre dans l’heure ?
+~ Pourquoi surveiller longtemps après une injection de naloxone ?
+- Dépendance à la naloxone / Insuffisance rénale aiguë / Coma hypoglycémique
+
+@ r61-dipl-u2-duc1
+= Mouvement simultané des deux yeux en sens opposé, par exemple convergence ? ⇒ Vergence
+~ Yeux qui convergent : comment nommer ce mouvement ?
+~ Deux yeux en sens inverse : quel type de mouvement oculaire ?
+- Saccade / Nystagmus / Torsion
+
+@ r61-erd-photo-morbilli
+= Maculopapules rouges confluentes, intervalles de peau saine, début derrière les oreilles : type d’exanthème ? ⇒ Morbilliforme
+~ Éruption maculopapuleuse avec peau saine entre les lésions : quel type ?
+~ Quel exanthème ressemble à celui de la rougeole ?
+- Vésiculeux / Urticarien / Purpurique
+
+@ r61-erd-photo-scarlatini
+= Nappes rouge vif sans peau saine, granitées, accentuées aux plis : type d’exanthème ? ⇒ Scarlatiniforme
+~ Peau rouge, rugueuse, sans intervalle sain : quel exanthème ?
+~ Quel type d’éruption donne une sensation de granité ?
+- Bulleux / Vésiculeux / Purpurique
+
+@ r61-anst-c3-jeu1
+= Chirurgie programmée : jeûne pour les liquides clairs ? ⇒ 2 heures
+~ Avant une anesthésie, jusqu’à quand peut-on boire de l’eau ?
+~ Eau, thé, café sans lait : quel délai avant l’anesthésie ?
+- 4 heures / 8 heures / 1 heure
+
+@ r61-imob-z2-dps1
+= Désadaptation psychomotrice : comment la dépister ? ⇒ En le faisant asseoir et lever
+~ Rétropulsion d’un aîné : comment la repérer ?
+~ Quel test simple dépiste une désadaptation psychomotrice ?
+- Par le MMSE / Par une radiographie du rachis / Par la force de préhension
+
+@ r61-arth-radio-genou
+= Genou en charge : pincement fémorotibial médial et ostéophytes. Diagnostic ? ⇒ Gonarthrose fémorotibiale médiale
+~ Genou interne usé à la radiographie : quel diagnostic ?
+~ Pincement interne et becs osseux sur un genou en charge : que conclure ?
+- Gonarthrose fémoro-patellaire / Polyarthrite rhumatoïde / Fracture du plateau tibial
+
+@ r61-ang-g3-tdr1
+= Angine érythémato-pultacée de l’adulte, score de McIsaac ≥ 2 : examen ? ⇒ Test de diagnostic rapide du streptocoque
+~ Angine rouge, McIsaac à 3 : que faire avant de prescrire ?
+~ Gorge rouge et ganglions, adulte : quel test au cabinet ?
+- Sérologie EBV / Dosage des ASLO / Hémoculture
+
+@ r61-derec-ov2-cv1
+= Symptôme sexuel précédant souvent de 2 à 5 ans un événement coronarien ? ⇒ Dysfonction érectile
+~ Quel trouble sexuel annonce parfois un infarctus ?
+~ Quel symptôme sexuel est un marqueur d’athérome débutant ?
+- Priapisme / Anéjaculation / Dyspareunie
+
+@ r61-dbai-c-bul1
+= Bulle : taille minimale ? ⇒ Plus de 5 mm
+~ À partir de quelle taille parle-t-on de bulle ?
+~ Vésicule ou bulle : à partir de quel diamètre ?
+- Plus de 2 cm / Plus de 10 cm / Plus de 1 mm
+
+@ r61-dbai-c-bul4
+= Dermatose bulleuse auto-immune la plus fréquente ? ⇒ Pemphigoïde bulleuse
+~ Quelle bullose auto-immune voit-on le plus ?
+~ Bulles tendues du sujet âgé : quelle maladie auto-immune domine ?
+- Pemphigus foliacé / Pemphigoïde cicatricielle / Lichen bulleux
+
+@ r61-somm-amygdales-photo
+= Photo : amygdales se touchant sur la ligne médiane, enfant ronfleur. Conduite ? ⇒ Adénoamygdalectomie si SAOS
+~ Grosses amygdales jointives et apnées : que proposer ?
+~ Enfant avec SAOS par hypertrophie amygdalienne : quel traitement ?
+- Ventilation à vie d’emblée / Lavages de nez seuls / Uvuloplastie
+
+@ r61-depa-a3-gir1
+= Personne âgée GIR 5 ou 6 : quelles aides ? ⇒ Aides des caisses de retraite
+~ GIR 5 ou 6 : quel organisme aide ?
+~ Aîné peu dépendant (GIR 6) : à quoi a-t-il droit ?
+- Majoration pour tierce personne / Prime d’activité / Pension d’invalidité
+
+@ r61-depa-g3-gir1
+= Grille AGGIR : niveaux ouvrant droit à l’APA ? ⇒ GIR 1 à 4
+~ Quels GIR permettent l’APA ?
+~ APA : quels niveaux de la grille AGGIR ?
+- GIR 1 à 3 / GIR 3 à 6 / GIR 4 à 6
+
+@ r61-pk-b3-lune1
+= Parkinson : phase de bonne réponse stable au traitement ? ⇒ Lune de miel
+~ Premières années sous L-dopa, tout va bien : quel nom ?
+~ Comment appelle-t-on la période où la L-dopa marche parfaitement ?
+- Phase des dyskinésies / Phase axiale / Phase de sevrage
+
+@ r61-alg-q3-dn41
+= Questionnaire DN4 : nombre d’items relevant de l’examen clinique ? ⇒ 3
+~ DN4 : combien d’items se cherchent en touchant le patient ?
+~ Combien de points du DN4 viennent de l’examen ?
+- 5 / 6 / 1
+
+@ r61-derec-d3-cv1
+= Dysfonction érectile organique : signification pronostique ? ⇒ Marqueur de risque cardiovasculaire
+~ Troubles de l’érection à 55 ans : que craindre à côté ?
+~ Pourquoi bilanter le cœur d’un patient avec dysfonction érectile ?
+- Marqueur de cancer du testicule / Marqueur d’infertilité masculine / Marqueur de maladie de Parkinson
+
+@ r61-erd-t3-prp1
+= Érythrodermie de l’adulte : cause dermatologique rare ? ⇒ Pityriasis rubra pilaire
+~ Érythrodermie avec îlots de peau saine : quelle dermatose y penser ?
+~ Quelle maladie rare de peau donne une érythrodermie orangée ?
+- Kératose pilaire simple / Granulome annulaire / Pityriasis versicolor
+
+@ r61-marc-d3-hpn1
+= Marche à petits pas, troubles cognitifs, incontinence : signe d’imagerie attendu ? ⇒ Dilatation ventriculaire
+~ Triade de Hakim : que montre le scanner ?
+~ Hydrocéphalie à pression normale : quel signe à l’imagerie ?
+- Hématome sous-dural / Atrophie du mésencéphale / Infarctus lacunaire unique
+
+@ r61-dlr-a3-sii1
+= Intestin irritable (Rome IV) : symptôme central ? ⇒ Douleur liée à la défécation
+~ Rome IV : autour de quel symptôme définit-on l’intestin irritable ?
+~ Quel symptôme faut-il pour parler d’intestin irritable ?
+- Fièvre récurrente / Vomissements matinaux / Ballonnement sans douleur
+
+@ r61-dlr-b3-neu1
+= Douleur neuropathique : définition (IASP) ? ⇒ Lésion du système somatosensoriel
+~ Qu’est-ce qui définit une douleur neuropathique ?
+~ IASP : à quoi est due une douleur neuropathique ?
+- Contracture musculaire réflexe / Trouble psychique associé / Ischémie d’un membre
+
+@ r61-smit-e3-goutt1
+= Transmission par gouttelettes : distance de projection habituelle ? ⇒ Moins de 1 à 2 mètres
+~ Gouttelettes d’un malade qui tousse : jusqu’où vont-elles ?
+~ Quelle distance franchissent les gouttelettes respiratoires ?
+- Environ 5 à 8 mètres / Moins de 10 centimètres / Environ 25 mètres
+
+@ r61-vert-b3-dh1
+= VPPB du canal postérieur : nystagmus à la manœuvre de Dix-Hallpike ? ⇒ Géotropique rotatoire
+~ Vertige en se couchant : quel nystagmus déclenche Dix-Hallpike ?
+~ Canal postérieur en cause : comment bat l’œil lors de la manœuvre ?
+- Vertical supérieur isolé / Multidirectionnel / Absent malgré le vertige
+
+@ r61-vert-d3-sed1
+= Grand vertige : pourquoi limiter les sédatifs vestibulaires ? ⇒ Ils retardent la compensation centrale
+~ Pourquoi arrêter vite l’acétylleucine et les sédatifs après un vertige ?
+~ Sédatifs trop longs après une névrite vestibulaire : quel inconvénient ?
+- Ils déplacent les otolithes / Ils font monter la tension / Ils endommagent la cochlée
+
+@ r61-vert-o3-dur1
+= Crise vertigineuse : durée recommandée des médicaments symptomatiques ? ⇒ Quelques jours au plus
+~ Médicaments du vertige aigu : combien de temps les donner ?
+~ Névrite vestibulaire : quand arrêter les antivertigineux ?
+- Trois semaines au moins / Six mois / Jusqu’à la fin de la rééducation
+
+@ r61-vert-p3-epl1
+= Manœuvre libératoire d’Epley dans un VPPB : comment agit-elle ? ⇒ Elle ramène les débris otolithiques du canal vers l’utricule
+~ À quoi sert la manœuvre d’Epley ?
+~ VPPB : que devient l’otolithe pendant la manœuvre d’Epley ?
+- Elle dissout les débris otolithiques par agitation / Elle abaisse la pression de l’endolymphe / Elle détend les muscles du cou
+
+@ r61-vert-q3-ace1
+= Crise vertigineuse : molécule antivertigineuse classique ? ⇒ Acétylleucine
+~ Quel médicament donne-t-on pour calmer une crise de vertige ?
+~ Vertige aigu : quel antivertigineux courant ?
+- Amlodipine / Lévétiracétam / Pyridostigmine
+
+@ r61-dfac-a3-tt1
+= Dermatite séborrhéique du visage : traitement de première intention ? ⇒ Kétoconazole local
+~ Plaques grasses des ailes du nez : quel traitement ?
+~ Dermatite séborrhéique : quelle crème d’abord ?
+- Trétinoïne locale / Antiviral local / Tacrolimus oral
+
+@ r61-dfac-f3-ds1
+= Nourrisson : croûtes jaunâtres grasses du cuir chevelu ? ⇒ Croûtes de lait
+~ Bébé avec squames grasses et jaunes sur la tête : de quoi s’agit-il ?
+~ Croûtes épaisses du crâne d’un nourrisson en forme : quel nom ?
+- Pédiculose / Cutis aplasia / Histiocytose
+
+@ edn-109-06-v58
+= Astasie-abasie : définition ? ⇒ Station et marche impossibles sans déficit
+~ Ne peut ni tenir debout ni marcher, examen normal : quel nom ?
+~ Que décrit une astasie-abasie ?
+- Marche en steppage bilatéral / Faiblesse des muscles proximaux / Marche fauchante d’un côté
+
+@ r61-somm-x2-ret1
+= Coucher tardif, sommeil normal en vacances, lever difficile : diagnostic ? ⇒ Retard de phase
+~ Adolescent qui dort bien mais trop tard : quel trouble ?
+~ Endormissement à 3 h, nuits complètes en vacances : que diagnostiquer ?
+- Avance de phase / Syndrome des jambes sans repos / Hypersomnie idiopathique
+
+@ r61-tnc-d3-dlft2
+= DLFT : atrophie attendue à l’IRM ? ⇒ Frontale et temporale antérieure
+~ Où s’atrophie le cerveau dans une DLFT ?
+~ IRM d’une démence frontotemporale : quelle région est rétractée ?
+- Noyau caudé seul / Corps calleux postérieur / Substance noire
+
+@ r61-incu-d3-post1
+= SBAU : symptôme de la phase post-mictionnelle ? ⇒ Gouttes retardataires
+~ Après avoir uriné, quel trouble fait partie du SBAU ?
+~ Quel signe urinaire survient une fois la miction finie ?
+- Retard au démarrage / Nycturie / Dysurie en début de jet
+
+@ r61-prur-scalp
+= Cause de prurit du cuir chevelu à rechercher systématiquement ? ⇒ Pédiculose du cuir chevelu
+~ Gratter sa tête sans cesse : que faut-il chercher ?
+~ Démangeaison du cuir chevelu : quel parasite éliminer ?
+- Kyste sébacé / Naevus / Carence en zinc
+
+@ r61-prur-w2-sca1
+= Prurit du cuir chevelu chez l’enfant scolarisé : cause à rechercher ? ⇒ Pédiculose
+~ Écolier qui se gratte la tête : quelle cause d’abord ?
+~ Prurit de la nuque et du crâne d’un enfant de 7 ans : que chercher ?
+- Pelade / Varicelle / Urticaire
+
+@ r61-dfac-rosacee-forme
+= Nez hypertrophique, bosselé et rouge : diagnostic ? ⇒ Rhinophyma compliquant une rosacée
+~ Gros nez rouge et bosselé d’un homme mûr : quel nom ?
+~ Quelle forme de rosacée épaissit le nez ?
+- Lupus pernio / Granulome facial / Kératoacanthome
+
+@ r61-marc-d3-tap1
+= Hydrocéphalie à pression normale : principe du test de soustraction ? ⇒ Soustraction de LCS puis réévaluation de la marche
+~ Tap test : en quoi consiste-t-il ?
+~ Avant une dérivation pour HPN : quel test de marche ?
+- Marche après une dose de L-dopa / Marche après pose de semelles / Injection d’air dans les ventricules
+
+@ r61-dipl-d3-cov1
+= Cover test : œil qui bouge pour fixer quand on cache l’autre ? ⇒ Tropie
+~ On cache un œil, l’autre bouge : que révèle ce test ?
+~ Test de l’écran : le mouvement de l’œil découvert signe quoi ?
+- Amblyopie / Anisocorie / Exophtalmie
+
+@ r61-dipl-vi-local
+= Pourquoi la paralysie du VI a-t-elle une faible valeur localisatrice ? ⇒ Long trajet, sensible à l’HTIC
+~ VI paralysé : pourquoi ne pas en déduire le siège de la lésion ?
+~ Pourquoi l’HTIC touche-t-elle souvent le nerf VI ?
+- Nerf dépourvu de noyau / Nerf uniquement sensitif / Double innervation du droit latéral
+
+@ r61-arth-d3-cox1
+= Coxarthrose : forme radiologique la plus fréquente ? ⇒ Supéro-externe
+~ Arthrose de hanche : où pince-t-elle le plus souvent ?
+~ Quelle zone de la hanche s’use d’abord ?
+- Postéro-inférieure / Interne isolée / Globale d’emblée
+
+@ r61-arth-radio-hanche
+= Pincement supéroexterne, ostéophyte du toit et géodes cotyloïdiennes : diagnostic ? ⇒ Coxarthrose supéroexterne
+~ Radio de hanche : interligne pincé en haut et en dehors, ostéophytes. Diagnostic ?
+~ Hanche avec géodes et ostéophyte du toit : quelle maladie ?
+- Maladie de Paget / Chondromatose synoviale / Dysplasie sans arthrose
+
+@ r61-dfac-acne-classe
+= Comédons prédominants, quelques papules : quelle forme clinique d’acné ? ⇒ Acné mixte rétentionnelle
+~ Points noirs surtout et petits boutons : quelle acné ?
+~ Microkystes et rares papules : comment classer cette acné ?
+- Acné néonatale / Acné chéloïdienne / Acné excoriée
+
+@ r61-smit-d3-r01
+= R effectif inférieur à 1 : signification ? ⇒ Décroissance de l’épidémie
+~ R sous 1 : que devient l’épidémie ?
+~ Chaque malade en contamine moins d’un : que prévoir ?
+- Doublement tous les trois jours / Mutation du virus / Immunité de groupe disparue
+
+@ r61-somm-g3-sas1
+= Échelle évaluant la somnolence diurne dans le SAHOS ? ⇒ Epworth
+~ S’endort devant la télévision : quel questionnaire chiffre cette somnolence ?
+~ Somnolence de jour : quel score ?
+- AUDIT / Beck / Berlin
+
+@ r61-pag-fried-cas
+= Sujet âgé : perte de 5 kg en un an, marche lente, épuisement. Statut ? ⇒ Fragile
+~ Trois critères de Fried chez une aînée : quel statut ?
+~ Amaigrie, lente et épuisée : comment la classer selon Fried ?
+- Sarcopénique sévère / Grabataire / En fin de vie
+
+@ edn-117-01-v58
+= Quelle proportion de la population française est atteinte de psoriasis ? ⇒ Environ 2 à 4 %
+~ Psoriasis : combien de Français touchés ?
+~ Quelle est la fréquence du psoriasis ?
+- Environ 8 à 12 % / Environ 50 % / Environ 1 pour 10 000
+
+@ r61-anst-d3-mort1
+= Décès imputables à l’anesthésie : principal facteur ? ⇒ Défaut de surveillance postopératoire
+~ Pourquoi meurt-on encore d’une anesthésie ?
+~ Quel manquement explique le plus de décès anesthésiques ?
+- Panne électrique du bloc / Toxicité du protoxyde d’azote / Phlébite du bras perfusé
+
+@ r61-anst-mortalite
+= Mortalité totalement imputable à l’anesthésie en France ? ⇒ Environ 1 pour 145 000
+~ Quel est le risque de mourir de la seule anesthésie ?
+~ Mortalité purement anesthésique : quel ordre de grandeur ?
+- Environ 1 pour 100 / Environ 1 pour 5 000 / Environ 1 pour 2 500
+
+@ r61-ang-a-epi1
+= Angine de l’enfant : part du streptocoque du groupe A ? ⇒ 25 à 40 %
+~ Mal de gorge d’un écolier : quelle probabilité de streptocoque ?
+~ Quelle proportion d’angines d’enfant est streptococcique ?
+- 5 à 10 % / 50 à 70 % / 80 à 90 %
+
+@ r61-erd-cause-principale
+= Principale cause d’exanthème chez l’enfant ? ⇒ Infection virale
+~ Éruption fébrile d’un enfant : quelle cause domine ?
+~ Enfant couvert de taches rouges : quelle origine est la plus banale ?
+- Maladie auto-immune / Infection fongique / Piqûres d’insectes
+
+@ r61-hbpr-b3-psa1
+= SBAU évoquant une HBP : condition pour doser le PSA ? ⇒ Espérance de vie > 10 ans
+~ Doser le PSA d’un homme gêné pour uriner : à quelle condition ?
+~ HBP probable : chez qui proposer un PSA ?
+- Refus de l’examen clinique / Infection urinaire en cours / Âge > 85 ans avec comorbidités
+
+@ r61-hbpr-f3-cat1
+= SBAU avec nycturie : outil quantifiant fréquences et volumes ? ⇒ Calendrier mictionnel
+~ Se lève quatre fois la nuit : quel relevé demander ?
+~ Noter heures et volumes d’urine : quel outil ?
+- Auto-questionnaire de qualité de vie / Bandelette urinaire / Carnet alimentaire
+
+@ r61-hbpr-q3-cre1
+= Symptômes urinaires évoquant une HBP : quand doser la créatininémie ? ⇒ Si retentissement rénal suspecté
+~ HBP : dans quel cas vérifier la créatinine ?
+~ Prostate gênante : quand contrôler la fonction rénale ?
+- Chaque mois par principe / Si PSA normal / Si sexualité perturbée
+
+@ r61-hbpr-r3-echo1
+= SBAU évoquant une HBP : examen d’imagerie de première intention ? ⇒ Échographie réno-vésico-prostatique
+~ Homme gêné pour uriner : quelle image d’abord ?
+~ Mesurer la prostate et le résidu : par quel examen ?
+- Radiographie du bassin / Scintigraphie rénale / TEP au PSMA
+
+@ r61-prur-c3-pemph1
+= Pemphigoïde bulleuse suspectée : examen de confirmation ? ⇒ Biopsie avec immunofluorescence directe
+~ Bulles et prurit à 82 ans : quel examen confirme ?
+~ Dépôts d’IgG sur la membrane basale : quel examen les montre ?
+- Culture du liquide de bulle / Patch-tests / Examen en lumière de Wood
+
+@ r61-dfac-ds-reconn
+= Homme parkinsonien, rougeurs squameuses des sourcils et des ailes du nez : diagnostic ? ⇒ Dermatite séborrhéique
+~ Parkinson et squames grasses des sourcils : quelle dermatose ?
+~ Quelle dermatose du visage accompagne souvent un parkinson ?
+- Dermatite atopique / Kératose actinique / Dermatophytie du visage
+
+@ r61-sep-c3-norb1
+= NORB isolée avec IRM cérébrale normale : risque de SEP ultérieure ? ⇒ Faible
+~ Névrite optique avec IRM propre : quel risque de SEP ?
+~ NORB sans lésion cérébrale : que dire de l’avenir ?
+- Une chance sur deux à un an / Trois chances sur quatre / Identique à une SEP certaine
+
+@ r61-sep-n3-norb1
+= Après une névrite optique rétrobulbaire : facteur prédictif principal de SEP ? ⇒ Le nombre de lésions IRM de la substance blanche
+~ Névrite optique : qu’est-ce qui prédit le mieux une SEP ?
+~ Risque de SEP après une NORB : que regarde-t-on ?
+- Le taux de vitamine B12 / L’aspect du champ visuel / Le délai de récupération visuelle
+
+@ r61-prur-lichenification
+= Plaque épaissie, quadrillage cutané accentué, après grattage chronique ? ⇒ Lichénification
+~ À force de se gratter, la peau s’épaissit : quel nom ?
+~ Peau quadrillée et épaisse d’un prurit ancien : quelle lésion ?
+- Sclérose / Atrophie / Acanthosis nigricans
+
+@ edn-123-01-v58
+= Définition du vieillissement ? ⇒ Modifications progressives liées au temps
+~ Qu’est-ce que vieillir, au sens biologique ?
+~ Comment définit-on le vieillissement ?
+- Fait d’avoir plus de 65 ans / Accumulation de médicaments / Entrée en institution
+
+@ r61-vieil-age
+= Âge retenu par l’OMS pour définir une personne âgée ? ⇒ 65 ans
+~ À partir de quel âge l’OMS parle-t-elle de personne âgée ?
+~ Personne âgée selon l’OMS : quel âge ?
+- 55 ans / 70 ans / 80 ans
+
+@ r61-pk-sevrage
+= Risque d’un arrêt brutal de la lévodopa ? ⇒ Syndrome malin
+~ Lévodopa stoppée d’un coup : que craindre ?
+~ Pourquoi ne pas interrompre brutalement la L-dopa ?
+- Dyskinésies de pic / Hypertension maligne / Hyperthyroïdie
+
+@ r61-anst-al-mecanisme
+= Mécanisme d’action des anesthésiques locaux ? ⇒ Blocage des canaux sodiques
+~ Comment la lidocaïne endort-elle un nerf ?
+~ Quel canal ionique bloque un anesthésique local ?
+- Ouverture des canaux potassiques / Inhibition de l’acétylcholinestérase / Blocage des récepteurs nicotiniques
+
+@ r61-erd-q3-def1
+= Érythrodermie : surface cutanée atteinte retenue dans la définition ? ⇒ Plus de 90 %
+~ Érythrodermie : quelle proportion de peau rouge faut-il ?
+~ À partir de quelle surface parle-t-on d’érythrodermie ?
+- Plus de 70 % / Plus de 60 % / Plus de 20 %
+
+@ r61-smit-sentinelles
+= Définition d’un réseau sentinelle ? ⇒ Médecins volontaires déclarants
+~ Réseau sentinelle : qui le compose ?
+~ Suivi de la grippe en ville : quel dispositif et avec qui ?
+- Patients tirés au sort chaque semaine / Pharmaciens tenus de déclarer / Capteurs posés dans les eaux usées
+
+@ edn-131-15-v58
+= Comment définit-on l’hypotension orthostatique ? ⇒ Baisse PAS ≥ 20 ou PAD ≥ 10 en 3 min
+~ Quels chiffres signent une hypotension orthostatique ?
+~ Tension prise debout : quelle chute est pathologique ?
+- Baisse PAS ≥ 5 ou PAD ≥ 5 en 1 min / Baisse PAS ≥ 40 en 30 min / PAD inférieure à 70 mmHg debout
+
+@ r61-reed-prescription-ortho
+= Que prescrit le médecin en première intention à l’orthophoniste ? ⇒ Un bilan orthophonique
+~ Enfant qui parle mal : que mentionne l’ordonnance d’orthophonie ?
+~ Première ordonnance d’orthophonie : que demander ?
+- Dix séances d’essai / Une guidance parentale seule / Un certificat d’aptitude scolaire
+
+@ r61-prur-n3-scal1
+= Écolier qui se gratte la tête : diagnostic à évoquer d’abord ? ⇒ Pédiculose du cuir chevelu
+~ Démangeaisons du crâne chez un enfant de l’école primaire : quelle cause ?
+~ Cuir chevelu qui démange à 6 ans : quel diagnostic en premier ?
+- Dermatite séborrhéique / Eczéma au shampoing / Impétigo
+
+@ r61-ang-d3-lem1
+= Syndrome de Lemierre : germe typique ? ⇒ Fusobacterium necrophorum
+~ Angine puis thrombose jugulaire et emboles pulmonaires : quel germe ?
+~ Quelle bactérie anaérobie cause un syndrome de Lemierre ?
+- Bacteroides fragilis / Mycoplasma pneumoniae / Neisseria gonorrhoeae
+
+@ r61-derec-e-img1
+= Dysfonction érectile : imagerie de première intention ? ⇒ Pas d’imagerie
+~ Trouble de l’érection : quelle image demander d’emblée ?
+~ Bilan initial d’une dysfonction érectile : faut-il une imagerie ?
+- Scanner du pelvis / IRM hypophysaire de principe / Cystographie
+
+@ r61-somm-d3-hyp1
+= Hypopnée : critères ? ⇒ Baisse ≥ 30 % avec désaturation ≥ 3 %
+~ Comment définir une hypopnée sur un enregistrement ?
+~ Polygraphie : quelle baisse de débit compte comme hypopnée ?
+- Baisse ≥ 5 % avec ronflement / Baisse ≥ 10 % avec bradycardie / Pause respiratoire de 3 secondes
+
+@ r61-somm-e-apn1
+= Apnée au cours du sommeil : durée minimale d’arrêt du débit aérien ? ⇒ 10 secondes
+~ Combien de temps sans souffle pour compter une apnée ?
+~ Polysomnographie : à partir de quelle durée une pause est-elle une apnée ?
+- 5 secondes / 20 secondes / 2 minutes
+
+@ r61-erd-b3-roseo1
+= Exanthème subit (roséole) : virus en cause ? ⇒ HHV-6
+~ Quel virus donne la roséole du nourrisson ?
+~ Trois jours de fièvre puis éruption chez un bébé : quel virus ?
+- EBV / VZV / Virus de la rubéole
+
+@ r61-erd-q3-rou1
+= Rougeole : durée d’incubation ? ⇒ 10 à 12 jours
+~ Rougeole : combien de jours entre contage et symptômes ?
+~ Contage de rougeole : quand attendre les premiers signes ?
+- 5 à 7 jours / 24 à 48 heures / 21 à 28 jours
+
+@ r61-sep-b3-nmo1
+= NMOSD : particularité vis-à-vis des traitements de la SEP ? ⇒ Certains l’aggravent
+~ Pourquoi distinguer NMOSD et SEP avant de traiter ?
+~ NMOSD traitée comme une SEP : quel danger ?
+- Ils déclenchent une épilepsie dans les deux / Ils retardent seulement le diagnostic / Ils guérissent la maladie
+
+@ r61-palc-a-acc2
+= Patient en soins palliatifs en service de médecine : renfort ? ⇒ Équipe mobile de soins palliatifs
+~ Fin de vie difficile en médecine : qui appeler en renfort ?
+~ Quelle équipe aide un service non spécialisé en soins palliatifs ?
+- Service de rééducation / Équipe mobile d’hygiène / Médecine du travail
+
+@ r61-depa-o-heb2
+= Unités de soins de longue durée : rattachement ? ⇒ À un hôpital
+~ USLD : de quoi dépend cette structure ?
+~ À quoi sont adossées les unités de soins de longue durée ?
+- À une association sportive / À une pharmacie / À un établissement scolaire spécialisé
+
+@ r61-arth-ov1-dig
+= Nodosités dures des interphalangiennes distales, douleurs mécaniques des doigts : diagnostic ? ⇒ Arthrose digitale
+~ Doigts déformés par des nodules durs d’Heberden : quelle maladie ?
+~ Nodosités des dernières phalanges d’une femme mûre : diagnostic ?
+- Lupus / Sclérodermie / Chondrocalcinose
+
+@ r61-tme-q3-spc1
+= Chute du sujet âgé : que désigne le syndrome post-chute ? ⇒ Peur de rechuter limitant la marche
+~ Après une chute, l’aîné n’ose plus marcher : quel syndrome ?
+~ Qu’est-ce que le syndrome post-chute ?
+- Vertige positionnel après trauma / Dépression réactionnelle isolée / Entorse du genou
+
+@ r61-arth-u3-pre1
+= Arthrose : place parmi les maladies articulaires ? ⇒ La plus fréquente
+~ Arthrose : est-ce une maladie fréquente ?
+~ Quel rang occupe l’arthrose chez les maladies des articulations ?
+- Après la polyarthrite rhumatoïde / Moins fréquente que les spondyloarthrites / Quasi absente chez la femme
+
+@ r61-dfac-p-ds2
+= Dermatite séborrhéique étendue et résistante : infection à rechercher ? ⇒ VIH
+~ Dermatite séborrhéique profuse d’un homme jeune : quel test ?
+~ Squames grasses très étendues : quelle sérologie demander ?
+- Rubéole / Lyme / Toxoplasmose
+
+@ r61-vieil-agisme
+= Définition de l’âgisme ? ⇒ Discrimination fondée sur l’âge
+~ Refuser un soin à cause de l’âge : quel mot ?
+~ Que désigne le terme âgisme ?
+- Augmentation de la longévité / Étude des centenaires / Dépendance physique
+
+@ r61-phan-iadl
+= Échelle des activités instrumentales de la vie quotidienne ? ⇒ IADL de Lawton
+~ Téléphone, courses, budget : quelle échelle les évalue ?
+~ Quel outil mesure les activités instrumentales ?
+- GIR / Score de Fried / Échelle de Braden
+
+@ r61-dipl-horton
+= Diplopie, céphalées temporales, {65-85} ans : conduite immédiate ? ⇒ VS, CRP et corticothérapie urgente
+~ Vision double et mal aux tempes à 75 ans : que faire tout de suite ?
+~ Horton probable avec diplopie : quelle conduite sans attendre ?
+- Angio-IRM puis avis à 15 jours / Prisme et surveillance / Triptan et repos
+
+@ r61-dipl-trauma
+= Diplopie verticale après coup de poing, hypoesthésie sous-orbitaire : diagnostic ? ⇒ Fracture du plancher orbitaire
+~ Coup sur l’œil puis vision double et joue endormie : quelle lésion ?
+~ Diplopie en regardant en haut après un choc : que suspecter ?
+- Luxation du cristallin / Décollement de rétine / Fracture du nez isolée
+
+@ r61-dipl-x2-act1
+= Diplopie chez un sujet âgé avec céphalées temporales : risque ? ⇒ Cécité imminente
+~ Vision double et mal de tête à 78 ans : que risque l’œil ?
+~ Horton avec diplopie : quelle complication visuelle redouter ?
+- Glaucome congénital / Cataracte rapide / Uvéite infectieuse
+
+@ r61-tnc-b3-dat1
+= Maladie à corps de Lewy : examen d’imagerie en appui du diagnostic ? ⇒ DaTscan
+~ Démence avec hallucinations : quelle scintigraphie aide ?
+~ Corps de Lewy ou Alzheimer ? Quel examen isotopique départage ?
+- Scintigraphie osseuse / Scintigraphie pulmonaire / Tractographie du corps calleux
+
+@ r61-tme-x2-hto2
+= Hypotension orthostatique : baisse de PAS ? ⇒ ≥ 20 mmHg
+~ Passer debout : quelle baisse de systolique est anormale ?
+~ Hypotension orthostatique : quel seuil de PAS ?
+- ≥ 50 mmHg / ≥ 60 mmHg / ≥ 2 mmHg
+
+@ r61-smit-e3-cnr2
+= Centres nationaux de référence : qui les désigne ? ⇒ Ministre chargé de la Santé
+~ Qui nomme les CNR ?
+~ Centre national de référence : quelle autorité le désigne ?
+- Préfet de région / Académie de médecine / Institut Pasteur seul
+
+@ r61-smit-performance
+= Quel indicateur dépend de la prévalence de la maladie ? ⇒ Valeur prédictive positive
+~ Quelle valeur d’un test change selon la fréquence de la maladie ?
+~ Même test, population différente : quel indicateur varie ?
+- Reproductibilité / Indice de Youden / Coefficient de variation
+
+@ r61-prur-u3-his1
+= Prurit cholestatique : efficacité des antihistaminiques ? ⇒ Faible
+~ Cholestase et démangeaisons : que vaut un anti-H1 ?
+~ Prurit d’origine biliaire : quel effet attendre des antihistaminiques ?
+- Paradoxale, avec aggravation du prurit / Durable après une dose / Supérieure à la colestyramine
+
+@ r61-anst-ov1-hm
+= Au bloc, après halogénés : hypercapnie, rigidité, tachycardie puis hyperthermie : diagnostic ? ⇒ Hyperthermie maligne
+~ Patient rigide et CO2 qui monte sous gaz anesthésique : que craindre ?
+~ Quelle réaction aux halogénés impose le dantrolène ?
+- Embolie amniotique / Curarisation résiduelle / Thyréotoxicose
+
+@ r61-dlr-u3-chr1
+= Douleur chronique en France : proportion des adultes concernés ? ⇒ Environ 30 %
+~ Combien d’adultes français ont une douleur chronique ?
+~ Douleur chronique : quelle prévalence en France ?
+- Environ 80 % / Environ 8 % / Environ 50 %
+
+@ r61-somm-p-sas2
+= SAHOS somnolent non traité : conduite automobile ? ⇒ Restreinte jusqu’au traitement efficace
+~ Apnées et somnolence sans traitement : peut-on conduire ?
+~ Que dire de la conduite à un patient apnéique somnolent ?
+- Permise avec café / Permise sur petits trajets / Suspendue pour 10 ans
+
+@ r61-erd-langue
+= Langue rouge vif dépapillée après un enduit blanc, angine et éruption des plis : diagnostic ? ⇒ Scarlatine
+~ Langue framboisée et angine : quelle maladie ?
+~ Éruption granitée des plis avec angine : à quoi penser ?
+- Mononucléose / Varicelle / Roséole
+
+@ r61-somm-u3-sas1
+= Syndrome d’apnées obstructives du sommeil de l’adulte : fréquence et diagnostic ? ⇒ Fréquent et sous-diagnostiqué
+~ Apnées du sommeil : fréquence réelle et repérage ?
+~ Que dire de l’épidémiologie du SAOS adulte ?
+- Rare mais bien repéré / Limité aux patients obèses / En voie de disparition
+
+@ r61-reed-a-aux2
+= Aides techniques et aménagement du domicile : professionnel ? ⇒ Ergothérapeute
+~ Qui choisit barres d’appui et fauteuil adapté ?
+~ Adapter la maison d’un patient handicapé : quel rééducateur ?
+- Pédicure-podologue / Orthophoniste / Audioprothésiste
+
+@ r61-psor-o-epi2
+= Prévalence du psoriasis en France ? ⇒ ≈ 2 à 3 %
+~ Combien de Français ont un psoriasis ?
+~ Psoriasis : quel pourcentage de la population ?
+- ≈ 10 % / ≈ 0,2 % / ≈ 60 %
+
+@ r61-arth-u3-car1
+= Arthrose : tissu dont la dégradation est centrale ? ⇒ Cartilage articulaire
+~ Que détruit d’abord l’arthrose ?
+~ Dans l’arthrose, quel tissu s’use surtout ?
+- Moelle osseuse / Nerf articulaire / Ménisque isolé
+
+@ r61-sep-u2-norb1
+= Après une névrite optique rétrobulbaire, facteur prédictif de SEP ultérieure ? ⇒ Lésions de substance blanche à l’IRM
+~ NORB : quel élément fait craindre une SEP ?
+~ Névrite optique : sur quoi estime-t-on le risque de SEP ?
+- Pâleur de la papille / Sexe féminin seul / Vitesse de sédimentation
+
+@ edn-123-02-v58
+= Discipline étudiant le vieillissement sous tous ses aspects ? ⇒ Gérontologie
+~ Quelle science étudie le vieillissement en général ?
+~ Biologie, société, psychologie du vieillir : quel domaine ?
+- Épidémiologie / Anthropologie / Pédiatrie

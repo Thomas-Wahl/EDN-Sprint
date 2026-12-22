@@ -17894,3 +17894,879 @@ x Le site ameli est privé ⇄ Le site ameli est public
 ~ Secret des données médicales : vrai ou faux ?
 x Une donnée de santé est banale ⇄ Une donnée de santé est sensible
 x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
+
+@ lot-020-29
+= RR = 1,4 avec IC 95 % [0,9-2,1] : interprétation ? ⇒ Association non significative
+~ Intervalle de confiance d’un RR allant de 0,9 à 2,1 : conclusion ?
+~ L’IC 95 % d’un RR contient 1 : que conclure ?
+- Facteur de risque démontré / Étude sans valeur / Absence d’effet prouvée
+
+@ r61-ifer-f3-def1
+= Infertilité du couple : délai de définition (OMS) ? ⇒ 12 mois
+~ Après combien de temps parle-t-on d’infertilité ?
+~ Couple sans grossesse : à partir de quel délai est-il infertile ?
+- 24 mois / 6 mois / 9 mois
+
+@ edn-022-05-v58
+= Aucun diagnostic malgré toutes les investigations disponibles : comment l’appeler ? ⇒ Impasse diagnostique
+~ Patient exploré à fond, toujours sans diagnostic : quel terme ?
+~ Toutes les explorations sont faites, la maladie reste inconnue : quel nom ?
+- Annonce diagnostique / Diagnostic différé / Diagnostic d’élimination
+
+@ lot-009-03
+= Qu’est-ce que la déontologie médicale ? ⇒ Devoirs des médecins, codifiés dans le CSP
+~ Déontologie médicale : que désigne ce mot ?
+~ Que contient la déontologie médicale ?
+- Lois de bioéthique / Règlement intérieur de l’hôpital / Science des maladies
+
+@ r61-gn-z2-afo1
+= Acide folique : quand débuter la supplémentation ? ⇒ Dès le projet de grossesse
+~ Vitamine B9 et grossesse : à quel moment commencer ?
+~ Folates préventifs : quand les prescrire ?
+- Au 4e mois / Au diagnostic de grossesse à 10 SA / À l’entretien prénatal
+
+@ r61-algp-t3-dop1
+= Suspicion clinique forte de torsion d’annexe, Doppler ovarien normal : conduite ? ⇒ Cœlioscopie en urgence
+~ Doppler rassurant mais torsion d’ovaire très probable : que faire ?
+~ Torsion d’annexe suspectée avec flux ovarien conservé : quelle suite ?
+- Doppler de contrôle à 24 heures / Scanner pelvien / Progestatif et surveillance
+
+@ r61-scrot-oe-ttt-ist
+= Traitement probabiliste d’une orchi-épididymite à 25 ans ? ⇒ Ceftriaxone et doxycycline
+~ Épididymite du jeune sexuellement actif : quels antibiotiques ?
+~ Homme de 25 ans, épididyme douloureux et écoulement : que donner ?
+- Ofloxacine seule 3 jours / Cotrimoxazole 14 jours / Métronidazole 7 jours
+
+@ r61-scrot-oe-ttt-uri
+= Traitement d’une orchi-épididymite à E. coli à 70 ans ? ⇒ Fluoroquinolone 10 jours
+~ Épididymite d’origine urinaire à 70 ans : quel antibiotique et combien de temps ?
+~ Orchi-épididymite à colibacille sensible : que prescrire ?
+- Amoxicilline 3 jours / Doxycycline 7 jours / Azithromycine dose unique
+
+@ r61-scrot-t3-c3g1
+= Orchi-épididymite non liée aux IST, signes de gravité : antibiothérapie initiale ? ⇒ C3G parentérale
+~ Épididymite urinaire avec sepsis : quel premier antibiotique ?
+~ Homme âgé fébrile et frissonnant, épididymite : quelle antibiothérapie débuter ?
+- Nitrofurantoïne orale / Vancomycine seule / Métronidazole IV
+
+@ r61-suiv-c3-scol1
+= Scoliose évolutive en période pubertaire : surveillance ? ⇒ Rapprochée pendant la croissance
+~ Scoliose qui s’aggrave à la puberté : quel rythme de contrôle ?
+~ Adolescente avec scoliose évolutive : comment la suivre ?
+- Tous les 2 ans / Arrêt du suivi à 12 ans / Seulement en cas de douleur
+
+@ r61-gn-f3-term1
+= Grossesse : terme à partir duquel on parle de dépassement de terme ? ⇒ 42 SA
+~ À partir de combien de semaines le terme est-il dépassé ?
+~ Dépassement de terme : quel âge gestationnel ?
+- 38 SA / 40 SA / 44 SA
+
+@ r61-gn-z2-ter1
+= Datation du 1er trimestre : peut-on la modifier ensuite ? ⇒ Non, elle reste la référence
+~ Terme fixé à l’échographie de 12 SA : change-t-il plus tard ?
+~ Écho du 3e trimestre discordante : faut-il corriger le terme ?
+- Oui, selon la hauteur utérine / Oui, selon le poids estimé / Non, sauf si le fœtus est gros
+
+@ lot-028-02
+= Germe le plus fréquent des infections urinaires gravidiques ? ⇒ Escherichia coli
+~ Femme enceinte et infection urinaire : quelle bactérie domine ?
+~ Quelle bactérie cause la plupart des cystites de grossesse ?
+- Klebsiella pneumoniae / Streptococcus agalactiae / Proteus mirabilis
+
+@ r61-rech-b3-nsn1
+= Augmenter la puissance d’un essai : effet sur le nombre de sujets nécessaire ? ⇒ Il augmente
+~ Passer de 80 à 90 % de puissance : que devient l’effectif ?
+~ Vouloir un essai plus puissant : quelle conséquence sur l’effectif ?
+- Il est divisé par quatre / Il devient imprévisible / Il baisse de 10 %
+
+@ r61-rech-prev-duree
+= Un traitement allonge la survie sans guérir : effet sur la prévalence ? ⇒ La prévalence augmente
+~ Malades qui vivent plus longtemps : que devient la prévalence ?
+~ Survie prolongée sans guérison : quel indicateur change, et dans quel sens ?
+- L’incidence augmente / La létalité augmente / La prévalence s’annule
+
+@ r61-t21-t3-fmr1
+= Prémutation FMR1 transmise par le père : devenir chez ses filles ? ⇒ Prémutation, sans expansion
+~ Père porteur d’une prémutation FMR1 : que reçoivent ses filles ?
+~ Transmission paternelle de la prémutation X fragile : quel résultat ?
+- Mutation complète une fois sur deux / Allèle normal / Duplication du chromosome X
+
+@ r61-cg-f3-pyel1
+= Femme enceinte fébrile, douleur lombaire droite : diagnostic ? ⇒ Pyélonéphrite aiguë
+~ Enceinte, 39 °C et fosse lombaire sensible : quel diagnostic ?
+~ Fièvre et lombalgie droite pendant la grossesse : que retenir ?
+- Colique hépatique / Appendicite / Fibrome en nécrobiose
+
+@ r61-cg-z2-hpp1
+= Hémorragie du post-partum : place dans la mortalité maternelle ? ⇒ Première cause évitable
+~ Mortalité maternelle : que représente l’HPP ?
+~ Quelle part tient l’hémorragie de la délivrance dans les décès maternels ?
+- Cause évitée en France / Cause propre aux pays pauvres / Cause seulement après césarienne
+
+@ edn-027-09-v58
+= Comment définit-on la rougeole materno-fœtale ? ⇒ Rougeole maternelle périnatale
+~ Rougeole materno-fœtale : quelle situation désigne-t-elle ?
+~ De quoi parle-t-on quand on dit « rougeole materno-fœtale » ?
+- Rougeole maternelle avant 12 SA / Vaccination pendant la grossesse / Rougeole du père
+
+@ edn-003-11-v58
+= Qu’est-ce qu’une décision médicale ? ⇒ Choix entre options dans l’incertitude
+~ Décision médicale : comment la définir ?
+~ Que fait le médecin quand il décide ?
+- L’avis du plus expérimenté / Le choix du traitement le moins cher / Un calcul statistique
+
+@ edn-022-01-v57
+= Seuil de prévalence définissant une maladie rare en Europe ? ⇒ Moins de 1 personne sur 2 000
+~ À partir de quelle fréquence une maladie est-elle dite rare ?
+~ Maladie rare : quel seuil européen ?
+- Moins de 1 personne sur 500 / Moins de 1 personne sur 20 000 / Moins de 1 personne sur 1 000
+
+@ r61-mrar-w2-def1
+= Maladie rare en Europe : prévalence maximale ? ⇒ 1 personne sur 2 000
+~ Combien de malades au plus pour parler de maladie rare ?
+~ Seuil européen de rareté : lequel ?
+- 1 personne sur 1 000 / 1 personne sur 5 000 / 1 personne sur 10 000
+
+@ r61-gn-g3-pm1
+= Constipation de la femme enceinte : traitement de première intention ? ⇒ Règles hygiéno-diététiques
+~ Enceinte et constipée : que conseiller d’abord ?
+~ Transit lent pendant la grossesse : première mesure ?
+- Huile de ricin / Suppositoire quotidien / Repos allongé
+
+@ r61-scrot-b3-lic1
+= Phimosis par lichen scléreux : traitement de première intention ? ⇒ Dermocorticoïde fort
+~ Prépuce blanc et scléreux qui se rétracte mal : quel topique ?
+~ Lichen scléreux du prépuce : que prescrire d’abord ?
+- Rétinoïde local / Crème hydratante / Podophyllotoxine
+
+@ r61-scrot-g3-para1
+= Paraphimosis : conduite immédiate ? ⇒ Réduction manuelle en urgence
+~ Prépuce bloqué derrière le gland : que faire ?
+~ Paraphimosis : quel geste sans attendre ?
+- Sondage vésical / Échographie-Doppler / Glace et retour à domicile
+
+@ r61-scrot-photo-phimosis
+= Photo : gland violacé gonflé, anneau serré en arrière du gland. Diagnostic ? ⇒ Paraphimosis
+~ Gland étranglé par un anneau préputial rétracté : diagnostic ?
+~ Quelle urgence survient si le prépuce n’est pas remis en place ?
+- Priapisme / Fracture de verge / Gangrène de Fournier
+
+@ r61-scrot-photo-phimosis2
+= Photo : prépuce fermé, orifice punctiforme blanchâtre, gland invisible. Diagnostic ? ⇒ Phimosis
+~ Prépuce impossible à décalotter, orifice étroit : quel nom ?
+~ Comment nomme-t-on un anneau préputial trop serré ?
+- Hypospadias / Adhérences balano-préputiales / Verge enfouie
+
+@ edn-009-01-v58
+= Quelle définition correspond à l’éthique ? ⇒ Réflexion sur les valeurs qui guident l’action
+~ Éthique : quelle définition ?
+~ Qu’est-ce que l’éthique, par rapport à la morale et au droit ?
+- Conformité aux habitudes du service / Règles religieuses / Code écrit d’une profession
+
+@ r61-ivg-a3-dat1
+= IVG : délai légal actuel en France ? ⇒ 14 SG (16 SA)
+~ Jusqu’à combien de semaines l’IVG est-elle légale en France ?
+~ Loi de mars 2022 : quelle limite pour l’IVG ?
+- 16 SG (18 SA) / 8 SG (10 SA) / 22 SG (24 SA)
+
+@ r61-sdc-opp-def
+= Qui décide habituellement de l’hospitalisation psychiatrique d’un mineur ? ⇒ Les titulaires de l’autorité parentale
+~ Hospitaliser un mineur en psychiatrie : qui donne l’accord ?
+~ Adolescent à hospitaliser en psychiatrie : quelle autorisation ?
+- Le mineur seul / Le chef d’établissement scolaire / Le maire
+
+@ r61-t21-c-cf3
+= Deux parents hétérozygotes CFTR : risque d’enfant atteint ? ⇒ 1 sur 4
+~ Père et mère porteurs sains CFTR : quelle probabilité d’enfant malade ?
+~ Mucoviscidose, deux parents porteurs : quel risque à chaque grossesse ?
+- 1 sur 8 / 2 sur 3 / 1 sur 16
+
+@ r61-t21-g3-muco1
+= Dépistage néonatal de la mucoviscidose : premier dosage ? ⇒ Trypsine immunoréactive
+~ Mucoviscidose : que dose-t-on sur le buvard de J3 ?
+~ Quel dosage sanguin ouvre le dépistage néonatal de la mucoviscidose ?
+- 17-hydroxyprogestérone / TSH / Phénylalanine
+
+@ r61-t21-t3-cf1
+= Couple hétérozygote CFTR aux mutations connues : technique de diagnostic prénatal ? ⇒ Biopsie de trophoblaste
+~ Mucoviscidose, risque connu : quel prélèvement fœtal ?
+~ Quel geste permet de tester CFTR chez le fœtus ?
+- Prise de sang du père / Radiographie du contenu utérin / Dosage de l’AFP maternelle
+
+@ lot-005-08
+= Erreur médicale : définition ? ⇒ Écart non intentionnel à l’attendu
+~ Comment définir une erreur médicale ?
+~ Erreur médicale : que désigne-t-on par là ?
+- Mauvais résultat malgré un soin conforme / Refus de soin / Plainte d’un patient
+
+@ r61-pub-courbe
+= Fille de {5-7} ans, courbe staturale franchissant deux couloirs vers le haut : interprétation ? ⇒ Accélération de la croissance
+~ Taille d’une fille de 6 ans qui monte de deux couloirs : que dire ?
+~ Courbe de taille en hausse rapide à 6 ans : comment la lire ?
+- Erreur sans intérêt / Retard de croissance / Obésité probable
+
+@ r61-ethi-b3-od1
+= Patient conscient demandant l’arrêt d’un traitement de survie : qui décide ? ⇒ Le patient lui-même
+~ Malade lucide refusant un soin vital : à qui revient la décision ?
+~ Arrêt de traitement demandé par un patient conscient : qui tranche ?
+- Le juge des contentieux de la protection / La famille proche / Le directeur d’hôpital
+
+@ r61-ethi-c3-tut1
+= Curatelle : situation de la personne protégée ? ⇒ Assistée pour les actes importants
+~ Que change une curatelle pour la personne ?
+~ Être sous curatelle : quel degré d’autonomie ?
+- Hospitalisée sur décision du juge / Remplacée par sa famille / Privée de compte bancaire
+
+@ r61-mrar-f3-err1
+= Maladies rares en France : durée moyenne d’errance diagnostique ? ⇒ Environ 5 ans
+~ Combien de temps attend-on en moyenne un diagnostic de maladie rare ?
+~ Errance diagnostique d’une maladie rare : quelle durée moyenne ?
+- Environ 18 mois / Environ 20 ans / Environ 2 mois
+
+@ r61-rech-a-hyp1
+= Test statistique : hypothèse nulle H0 ? ⇒ Pas d’association
+~ Que suppose l’hypothèse nulle ?
+~ H0 : que dit cette hypothèse ?
+- Efficacité prouvée / Échantillon non représentatif / Supériorité du témoin
+
+@ r61-algp-b3-ist1
+= Infection génitale haute non compliquée : antibiothérapie probabiliste ? ⇒ Ceftriaxone, doxycycline, métronidazole
+~ Salpingite simple : quels antibiotiques en ville ?
+~ IGH sans abcès : quelle association prescrire ?
+- Azithromycine dose unique / Cotrimoxazole pendant 10 jours / Pénicilline V et gentamicine
+
+@ r61-msp-e3-smr1
+= SMR de 1,3 : interprétation ? ⇒ Surmortalité de 30 % à âge égal
+~ Comment lire un SMR à 1,3 ?
+~ SMR à 1,3 dans une région : que conclure ?
+- 1,3 % de décès / 130 décès par an / Mortalité doublée
+
+@ r61-ampx-u3-def1
+= Préservation de la fertilité : en quoi consiste-t-elle ? ⇒ Conserver gamètes ou tissu germinal avant traitement
+~ Préserver la fertilité avant une chimiothérapie : que fait-on ?
+~ Fertilité et cancer : que proposer avant le traitement ?
+- Différer le traitement d’un an / Bloquer les règles à vie / Transférer un embryon pendant la chimiothérapie
+
+@ r61-tpel-d3-kys1
+= Masse latéro-utérine au toucher vaginal : argument annexiel ? ⇒ Mouvements non transmis au col
+~ Au toucher vaginal, quel signe oriente vers l’ovaire ?
+~ Masse pelvienne séparée de l’utérus : quel argument clinique ?
+- Augmentation de taille de l’utérus / Douleur à la miction / Col déplacé en avant
+
+@ r61-rfoet-vhb-def
+= Sans prévention, risque de transmission du VHB par une mère AgHBe positive ? ⇒ Environ 90 %
+~ Mère AgHBe positive sans prophylaxie : quel risque pour le bébé ?
+~ VHB et accouchement sans prévention, AgHBe présent : quelle fréquence de transmission ?
+- Environ 50 % / Environ 15 % / Environ 60 %
+
+@ r61-rech-vpp
+= Même test appliqué en population générale plutôt qu’en service spécialisé : effet ? ⇒ La VPP diminue
+~ Un test utilisé là où la maladie est plus rare : que devient la VPP ?
+~ Dépister une population peu touchée : quelle valeur change ?
+- La VPN diminue / La VPP reste stable / La sensibilité augmente
+
+@ r61-scrot-x2-hyd1
+= Hydrocèle typique transilluminable de l’enfant : imagerie ? ⇒ Aucune en règle
+~ Bourse d’enfant qui laisse passer la lumière : quel examen ?
+~ Hydrocèle évidente d’un garçon : faut-il une image ?
+- Échographie-Doppler en urgence / Radiographie du bassin / Scintigraphie testiculaire
+
+@ r61-gu-b3-bio1
+= Bilan préopératoire de GEU : nombre de déterminations du groupe sanguin ? ⇒ Deux
+~ GEU opérée : combien de cartes de groupe faut-il avant le bloc ?
+~ Combien de prélèvements de groupe sanguin avant d’opérer une GEU ?
+- Cinq / Aucune / Six
+
+@ r61-gu-g3-bilmtx1
+= GEU traitée par méthotrexate : examen de suivi de l’efficacité ? ⇒ Dosages répétés de β-hCG
+~ Après méthotrexate pour GEU : quel dosage suit l’évolution ?
+~ Comment vérifier que le méthotrexate a guéri une GEU ?
+- IRM pelvienne mensuelle / Dosages répétés de l’AFP / Hystéroscopie de contrôle
+
+@ edn-035-01-v58
+= Comment définit-on le syndrome prémenstruel ? ⇒ Symptômes lutéaux cédant aux règles
+~ Syndrome prémenstruel : quelle chronologie des symptômes ?
+~ Irritabilité et seins tendus avant les règles : comment définir ce syndrome ?
+- Symptômes limités à l’ovulation / Absence de règles et bouffées de chaleur / Symptômes apparus après la ménopause
+
+@ lot-001-05
+= Qu’appelle-t-on représentation de la maladie ? ⇒ Croyances du patient sur sa maladie
+~ Ce que le patient pense de sa maladie : quel concept ?
+~ Représentation de la maladie : de quoi parle-t-on ?
+- Résumé du dossier médical / Classification internationale des maladies / Avis du médecin traitant
+
+@ r61-rmm-a-def1
+= Relation médecin-malade : texte qui fonde les droits des malades ? ⇒ Loi du 4 mars 2002
+~ Consentement et accès au dossier : quelle loi les a posés ?
+~ Quelle loi a consacré les droits des malades ?
+- Loi Huriet-Sérusclat de 1988 / Loi Veil de 1975 / Loi de bioéthique de 2021
+
+@ r61-qs-antisepsie
+= Sur quoi porte l’antisepsie ? ⇒ Tissus vivants
+~ Antiseptique : sur quoi l’appliquer ?
+~ Quelle est la cible d’une antisepsie ?
+- Eau du réseau / Vaisselle des patients / Sols et paillasses
+
+@ r61-qs-w2-ats2
+= Antisepsie : sur quel support s’applique-t-elle ? ⇒ Tissus vivants
+~ Où utilise-t-on un antiseptique ?
+~ Désinfection ou antisepsie : qu’est-ce qui relève de l’antisepsie ?
+- Endoscopes entre deux patients / Table d’opération / Eau des fontaines
+
+@ r61-cg-e3-map1
+= Menace d’accouchement prématuré : examen évaluant le risque ? ⇒ Mesure échographique de la longueur cervicale
+~ Contractions à 29 SA : quel examen estime le risque ?
+~ Menace d’accouchement prématuré : que mesurer à l’échographie ?
+- Épaisseur du placenta / Clarté nucale / Longueur du fémur fœtal
+
+@ r61-ctr-1re
+= Pilule estroprogestative de première intention ? ⇒ 2e génération au lévonorgestrel
+~ Première pilule combinée : quelle génération choisir ?
+~ Jeune femme sans facteur de risque : quelle pilule combinée d’abord ?
+- 3e génération au désogestrel / 1re génération fortement dosée / Acétate de cyprotérone
+
+@ r61-tpel-c3-hcg1
+= Masse pelvienne, femme non ménopausée : premier dosage ? ⇒ hCG
+~ Masse annexielle à 30 ans : que doser d’abord ?
+~ Kyste ou grossesse extra-utérine ? Quel dosage tranche ?
+- CA 19-9 / FSH / Prolactine
+
+@ r61-ctr-l3-ind1
+= Sous inducteur enzymatique, contraception dont l’efficacité est conservée ? ⇒ DIU au cuivre
+~ Carbamazépine et contraception : quelle méthode reste fiable ?
+~ Patiente sous rifampicine : quelle contraception garde son efficacité ?
+- Patch transdermique / Anneau vaginal / Pilule au désogestrel
+
+@ r61-resp-x2-dis1
+= Responsabilité disciplinaire : sanctionne quoi ? ⇒ Manquement au Code de déontologie
+~ Chambre disciplinaire de l’Ordre : que juge-t-elle ?
+~ Faute déontologique d’un médecin : quelle responsabilité engage-t-elle ?
+- Retard de cotisation sociale / Préjudice moral à indemniser / Crime ou délit
+
+@ r61-gn-a3-pm1
+= À 35 SA, « jambes lourdes » et mollet droit douloureux : à éliminer ? ⇒ Thrombose veineuse profonde
+~ Fin de grossesse, un mollet gonflé et sensible : que faut-il écarter ?
+~ Mollet douloureux d’un seul côté à 35 SA : quelle urgence ?
+- Rétention hydrosodée physiologique / Syndrome des jambes sans repos / Lymphœdème congénital
+
+@ r61-iug-e3-ctrl1
+= Colonisation urinaire gravidique traitée : suivi ? ⇒ ECBU mensuel jusqu’à l’accouchement
+~ Bactériurie traitée chez une femme enceinte : comment la surveiller ?
+~ Après traitement d’une colonisation gravidique : à quel rythme refaire l’ECBU ?
+- ECBU quotidien pendant 10 jours / ECBU six semaines après l’accouchement / Échographie rénale mensuelle
+
+@ r61-iug-x2-col1
+= Colonisation urinaire gravidique : antibiothérapie ? ⇒ Selon l’antibiogramme
+~ Bactériurie asymptomatique de la grossesse : quel antibiotique ?
+~ Colonisation urinaire à 20 SA : comment choisir le traitement ?
+- Cotrimoxazole de principe / Fosfomycine à vie / Doxycycline
+
+@ edn-046-01-v58
+= Définition de la médecine génomique ? ⇒ Utiliser le génome pour le soin
+~ Que recouvre la médecine génomique ?
+~ Séquencer un patient pour adapter ses soins : quel domaine ?
+- Fabriquer des clones / Étudier la nutrition / Dater des fossiles humains
+
+@ r61-rech-d3-nnh1
+= Nombre de sujets à traiter : à quoi le comparer ? ⇒ Nombre de sujets à traiter pour nuire
+~ NST connu : quel chiffre mettre en face pour juger la balance ?
+~ À quel nombre opposer le NST avant de prescrire ?
+- Nombre de centres / Nombre de perdus de vue / Âge moyen des patients
+
+@ r61-rech-d3-pop1
+= Essai sur des diabétiques de 30 centres : population source ? ⇒ Patients des centres participants
+~ Où recrute-t-on les patients d’un essai : quelle population ?
+~ Population source d’un essai mené dans 30 centres : laquelle ?
+- Patients du groupe traité / Population générale française / Patients cités dans les essais antérieurs
+
+@ r61-rech-w2-nst1
+= Risque témoin 15 %, risque traité 10 % : NST ? ⇒ 20
+~ Passer de 15 % à 10 % d’événements : quel NST ?
+~ Réduction absolue de 5 % : combien de sujets à traiter ?
+- 50 / 10 / 100
+
+@ r61-tpel-q3-tou1
+= Torsion d’annexe : signe échographique évocateur ? ⇒ Signe du tourbillon
+~ Pédicule ovarien enroulé : quel signe à l’échographie ?
+~ Quel signe échographique évoque une annexe tordue ?
+- Signe de la cible / Signe du delta / Signe du halo
+
+@ r61-amen-g3-ash1
+= Synéchie utérine suspectée : examen diagnostique de référence ? ⇒ Hystéroscopie
+~ Règles disparues après un curetage : quel examen confirme ?
+~ Voir directement des synéchies : par quel examen ?
+- Biopsie du col / Radiographie du bassin / Test aux progestatifs seul
+
+@ r61-amen-q3-tbc1
+= Aménorrhée secondaire utérine, patiente d’une zone d’endémie : cause infectieuse ? ⇒ Tuberculose génitale
+~ Quelle infection chronique détruit l’endomètre dans certains pays ?
+~ Aménorrhée par synéchies, séjour en zone d’endémie : quelle infection ?
+- Candidose / Herpès génital / Toxoplasmose
+
+@ r61-geno-c-dia3
+= Arbre généalogique : nombre minimal de générations ? ⇒ Trois
+~ Arbre généalogique médical : combien de générations tracer ?
+~ Consultation de génétique : jusqu’à quelle profondeur dessiner l’arbre ?
+- Quatre / Cinq / Huit
+
+@ r61-rais-x2-vpp1
+= Test demandé dans une population à faible prévalence : conséquence ? ⇒ Valeur prédictive positive basse
+~ Maladie rare et test positif : que vaut ce résultat ?
+~ Dépister une maladie très rare : quelle valeur s’effondre ?
+- Prévalence augmentée / Valeur prédictive négative nulle / Reproductibilité diminuée
+
+@ r61-cg-a3-fc1
+= Fausse couche traitée par misoprostol : but du contrôle à 7-14 jours ? ⇒ Vérifier la vacuité utérine
+~ Pourquoi revoir une patiente deux semaines après du misoprostol ?
+~ Fausse couche médicamenteuse : que vérifie-t-on ensuite ?
+- Dépister un diabète / Mesurer la longueur du col / Doser la TSH
+
+@ r61-cg-c-fc2
+= Fausse couche précoce : terme limite ? ⇒ Avant 14 SA
+~ Jusqu’à quel terme une fausse couche est-elle précoce ?
+~ Fausse couche précoce ou tardive : où est la limite ?
+- Avant 10 SA / Avant 18 SA / Avant 6 SA
+
+@ r61-amen-x2-axe2
+= Sport intensif et aménorrhée : mécanisme ? ⇒ Baisse de la pulsatilité de la GnRH
+~ Marathonienne sans règles : que se passe-t-il dans l’hypothalamus ?
+~ Pourquoi un entraînement excessif coupe-t-il les règles ?
+- Hausse de la sécrétion de FSH / Excès d’œstrogènes ovariens / Obstruction du col utérin
+
+@ r61-suiv-e3-lchi1
+= Dépistage de la luxation de hanche : radiographie du bassin à quel âge ? ⇒ À partir de 4 mois
+~ À quel âge une radio du bassin devient-elle lisible chez le bébé ?
+~ Hanche du nourrisson : quand la radiographie remplace-t-elle l’échographie ?
+- À 15 jours / Après 2 ans / Avant la fin du 1er mois
+
+@ r61-ctr-b3-bil1
+= Œstroprogestatif sans facteur de risque : quand faire le bilan glucido-lipidique ? ⇒ Dans les 3 à 6 mois
+~ Première pilule combinée : à quel moment doser glycémie et lipides ?
+~ Jeune femme saine sous pilule : quand prescrire le bilan ?
+- Dans les 8 jours / Tous les mois / Après 10 ans d’utilisation
+
+@ r61-ctr-g3-ex1
+= Migraine avec aura : contraception hormonale contre-indiquée ? ⇒ Œstroprogestatif
+~ Aura migraineuse : quel contraceptif est interdit ?
+~ Patiente migraineuse avec aura : quelle contraception éviter ?
+- DIU au cuivre / Préservatif / Pilule au lévonorgestrel seul
+
+@ r61-algp-c-cli3
+= Femme en âge de procréer, douleur pelvienne aiguë : premier examen ? ⇒ hCG
+~ Mal au bas-ventre chez une femme jeune : que doser en premier ?
+~ Douleur pelvienne brutale à 28 ans : quel test avant tout ?
+- Prolactine / FSH / Frottis cervical
+
+@ r61-algp-q3-tor1
+= Suspicion clinique de torsion d’annexe : conduite ? ⇒ Cœlioscopie en urgence
+~ Annexe probablement tordue : que faire ?
+~ Douleur pelvienne brutale évoquant une torsion : quelle suite ?
+- Hystéroscopie / Pilule et contrôle à 3 mois / Ponction du Douglas
+
+@ r61-valp-a-act1
+= Démocratie sanitaire : loi fondatrice ? ⇒ Loi du 4 mars 2002
+~ Quelle loi a posé la démocratie sanitaire ?
+~ Usagers représentés dans les hôpitaux : depuis quelle loi ?
+- Loi Touraine de 2016 / Loi HPST de 2009 / Loi Evin de 1991
+
+@ r61-qs-x2-pdca2
+= Roue de Deming : modèle de quoi ? ⇒ Amélioration continue de la qualité
+~ PDCA : que décrit ce cycle ?
+~ Plan, do, check, act : à quoi sert cette roue ?
+- Gestion des lits / Calcul du coût des soins / Recueil des plaintes
+
+@ r61-suiv-x2-fdi1
+= Numérotation FDI : dent 36 ? ⇒ 1re molaire inférieure gauche
+~ À quelle dent correspond le numéro 36 ?
+~ Dent 36 : laquelle ?
+- 2e prémolaire inférieure droite / Incisive centrale supérieure / 3e molaire inférieure gauche
+
+@ r61-pub-e3-garc1
+= Garçon : puberté précoce si début avant quel âge ? ⇒ 9 ans
+~ Avant quel âge une puberté de garçon est-elle précoce ?
+~ Testicules qui grossissent tôt : avant quel âge s’inquiéter ?
+- 12 ans / 7 ans / 13 ans
+
+@ r61-cyme-q3-nne1
+= Nouveau-née de 5 jours, saignement vaginal minime : cause ? ⇒ Crise génitale du nouveau-né
+~ Bébé fille de 5 jours, petite perte de sang vaginale : que penser ?
+~ Seins gonflés et métrorragie minime à J5 : quelle cause ?
+- Puberté précoce centrale / Infection urinaire / Corps étranger vaginal
+
+@ r61-cyme-u2-spm1
+= Syndrome prémenstruel : survenue des symptômes au cours du cycle ? ⇒ Phase lutéale, cédant avec les règles
+~ Quand dans le cycle surviennent les signes prémenstruels ?
+~ Syndrome prémenstruel : quelle phase du cycle ?
+- Toute la durée du cycle / Une semaine avant l’ovulation / Premier jour des règles
+
+@ r61-iug-d3-dil1
+= PNA gravidique : dilatation pyélocalicielle droite modérée à l’échographie ? ⇒ Souvent physiologique
+~ Femme enceinte : pyélon droit un peu dilaté, que penser ?
+~ Dilatation droite modérée pendant la grossesse : quelle signification ?
+- Malformation rénale / Tumeur urétérale / Rein en fer à cheval
+
+@ r61-ampx-y2-inf1
+= Infertilité : absence de grossesse après quelle durée ? ⇒ 12 mois
+~ À partir de quand parle-t-on d’infertilité ?
+~ Couple sans grossesse : après combien de temps est-il infertile ?
+- 6 mois / 24 mois / 5 ans
+
+@ r61-rfoet-toxo-surv
+= Femme enceinte séronégative pour la toxoplasmose : quelle surveillance ? ⇒ Sérologie mensuelle
+~ Non immunisée contre la toxoplasmose et enceinte : quel suivi ?
+~ Toxoplasmose et grossesse : à quel rythme contrôler une séronégative ?
+- Sérologie chaque semaine / Amniocentèse systématique / Sérologie à l’accouchement seulement
+
+@ r61-ifer-d3-tub1
+= Infertilité après chirurgie pelvienne : examen d’orientation ? ⇒ Hystérosalpingographie
+~ Infertilité et antécédent d’appendicite compliquée : quel examen des trompes ?
+~ Trompes bouchées ? Quel examen radiologique le montre ?
+- Biopsie d’endomètre / Réserve ovarienne par AMH / IRM hypophysaire
+
+@ r61-ifer-u3-del1
+= Couple fertile en population générale : proportion de grossesses obtenues en 12 mois ? ⇒ Environ 85 %
+~ Sur 100 couples, combien conçoivent en un an ?
+~ Probabilité de grossesse en 12 mois d’essais : combien ?
+- Environ 40 % / Environ 10 % / Environ 70 %
+
+@ r61-ssan-complementaire
+= Dispositif de complémentaire gratuite ou à faible coût selon les ressources ? ⇒ Complémentaire santé solidaire
+~ Petits revenus : quelle complémentaire demander ?
+~ C2S : que signifie ce sigle ?
+- Contrat local de santé / Allocation supplémentaire d’invalidité / Carte de soins européenne
+
+@ r61-cg-x2-hpp2
+= Délivrance dirigée : dose d’ocytocine ? ⇒ 5 à 10 UI
+~ Prévenir l’hémorragie à la sortie de l’épaule : combien d’ocytocine ?
+~ Ocytocine préventive à l’accouchement : quelle dose ?
+- 1 à 2 UI / 20 à 30 UI / 50 UI
+
+@ lot-028-08
+= Antibiotique probabiliste de première intention d’une cystite gravidique ? ⇒ Fosfomycine-trométamol
+~ Cystite d’une femme enceinte : quel antibiotique avant l’antibiogramme ?
+~ Cystite de la grossesse : que prescrire d’abord ?
+- Norfloxacine / Cotrimoxazole au 1er trimestre / Minocycline
+
+@ r61-cyme-spanio
+= Cause la plus fréquente de spanioménorrhée chez la femme jeune ? ⇒ Ovaires polykystiques
+~ Règles tous les deux mois à 20 ans : quelle cause d’abord ?
+~ Cycles trop longs chez une femme jeune : à quoi penser ?
+- Fibrome utérin / Adénome corticotrope / Endométriose
+
+@ r61-tpel-p3-sil1
+= Masse latéro-utérine séparée de l’utérus par un sillon au toucher vaginal : origine ? ⇒ Annexielle
+~ Un sillon sépare la masse de l’utérus : d’où vient-elle ?
+~ Masse pelvienne mobile à côté de l’utérus : quelle origine ?
+- Vésicale / Osseuse / Cervicale
+
+@ edn-039-01-v58
+= Définition de l’assistance médicale à la procréation ? ⇒ Techniques cliniques et biologiques
+~ Que recouvre l’assistance médicale à la procréation ?
+~ AMP : de quoi s’agit-il ?
+- Accompagnement psychologique du couple / Contraception après grossesse / Suivi des grossesses à risque
+
+@ lot-001-09
+= Définition de l’empathie clinique ? ⇒ Comprendre et signifier le ressenti du patient
+~ Être empathique avec un patient : que fait-on ?
+~ Qu’est-ce que l’empathie en consultation ?
+- Approuver tous les choix du patient / Garder ses distances et se taire / Détourner la conversation
+
+@ r61-mrar-e-err1
+= Diagnostic non posé faute d’investigations appropriées : terme ? ⇒ Errance diagnostique
+~ Malade qui court de médecin en médecin sans examen adapté : quel terme ?
+~ Maladie rare non reconnue car mal explorée : comment dit-on ?
+- Refus de soins / Perte de chance / Faux négatif
+
+@ r61-qs-d3-pdca1
+= Roue de Deming : contenu de l’étape « vérifier » ? ⇒ Mesurer les résultats
+~ PDCA : que fait-on à l’étape Check ?
+~ Roue de Deming, lettre C : quelle action ?
+- Former les équipes / Constituer le groupe de travail / Publier le protocole
+
+@ r61-gn-p-mx2
+= Acide folique en prévention : jusqu’à quel terme ? ⇒ 12 SA
+~ Folates de prévention : quand les arrêter ?
+~ Acide folique débuté avant la grossesse : à poursuivre jusqu’à quand ?
+- 16 SA / 28 SA / 32 SA
+
+@ r61-gn-q-maux2
+= Douleur pendant la grossesse : antalgique de première intention ? ⇒ Paracétamol
+~ Femme enceinte qui a mal au dos : quel médicament d’abord ?
+~ Quel antidouleur choisir en premier pendant la grossesse ?
+- Kétoprofène / Codéine / Néfopam
+
+@ r61-pub-c3-fille1
+= Retard pubertaire de la fille : définition ? ⇒ Pas de seins à 13 ans
+~ Fille sans aucun développement mammaire : à partir de quel âge s’inquiéter ?
+~ Quand parle-t-on de retard pubertaire chez une fille ?
+- Pas de seins à 11 ans / Pas de seins à 15 ans / Pas de poussée de croissance à 9 ans
+
+@ r61-pub-g3-rp1
+= Garçon : âge du retard pubertaire si testicules < 4 mL ? ⇒ 14 ans
+~ Testicules encore impubères : à quel âge est-ce un retard ?
+~ Garçon sans puberté : quel âge définit le retard ?
+- 13 ans / 15 ans / 18 ans
+
+@ r61-dage-c3-mag1
+= Accouchement imminent à 29 SA : intérêt du sulfate de magnésium ? ⇒ Neuroprotection fœtale
+~ Grand prématuré à naître : pourquoi perfuser du magnésium ?
+~ Sulfate de magnésium avant 32 SA : quel but ?
+- Prévention de l’infection néonatale / Hausse du poids fœtal / Prévention de l’ictère
+
+@ r61-dage-p3-vit1
+= Femme enceinte, douleur abdominale aiguë et choc : quelle priorité ? ⇒ Réanimation maternelle d’abord
+~ Enceinte, choquée et douloureuse : par quoi commencer ?
+~ Grossesse et état de choc abdominal : qui stabiliser d’abord ?
+- Césarienne avant toute perfusion / Transfert en maternité sans traitement / Corticoïdes pour le fœtus d’abord
+
+@ r61-dage-q3-sca1
+= Femme enceinte, scanner abdominal indispensable au diagnostic : attitude ? ⇒ Le réaliser
+~ Grossesse et urgence vitale : peut-on faire un scanner ?
+~ Femme enceinte, embolie ou perforation possible : que faire du scanner ?
+- Le remplacer par une radiographie du crâne / Le reporter après l’accouchement / Le limiter au 3e trimestre
+
+@ r61-iug-ov2-kleb
+= Cystite gravidique à Klebsiella pneumoniae : seuil de bactériurie significatif ? ⇒ ≥ 10^4 UFC/mL
+~ Klebsiella et cystite de la grossesse : quel seuil retenir ?
+~ Entérobactérie du groupe 2 dans l’ECBU d’une femme enceinte : quelle bactériurie ?
+- ≥ 10^6 UFC/mL / ≥ 10^1 UFC/mL / ≥ 10^7 UFC/mL
+
+@ r61-rfoet-addicto-pec
+= Femme enceinte dépendante à l’héroïne : quelle prise en charge ? ⇒ Substitution et suivi pluridisciplinaire
+~ Héroïne et grossesse : que proposer ?
+~ Future mère dépendante aux opioïdes : quelle conduite ?
+- Interruption médicale de grossesse / Benzodiazépines à forte dose seules / Naltrexone d’emblée
+
+@ r61-sdc-p-mod2
+= Hospitalisation complète sans consentement : contrôle du juge avant quel délai ? ⇒ 12 jours
+~ Soins psychiatriques sans consentement : quand le juge intervient-il ?
+~ Hospitalisation sous contrainte : quel délai pour le juge ?
+- 24 heures / 21 jours / 3 mois
+
+@ r61-amen-d3-prl1
+= Macroadénome non sécrétant : mécanisme de l’hyperprolactinémie ? ⇒ Levée du frein dopaminergique
+~ Gros adénome comprimant la tige : pourquoi la prolactine monte-t-elle ?
+~ Hyperprolactinémie de déconnexion : quel mécanisme ?
+- Prise de neuroleptique associée / Grossesse méconnue / Défaut d’élimination rénale
+
+@ r61-amen-e-prl1
+= Hyperprolactinémie chez une femme jeune : premier examen ? ⇒ β-hCG
+~ Prolactine haute à 28 ans : que vérifier d’abord ?
+~ Avant l’IRM d’une hyperprolactinémie : quel test ?
+- TRH / Champ visuel / Testostérone
+
+@ r61-rfoet-d3-toxo1
+= Femme enceinte non immunisée contre la toxoplasmose : dernier contrôle sérologique ? ⇒ 2 à 4 semaines après l’accouchement
+~ Suivi toxoplasmose : quand fait-on la dernière sérologie ?
+~ Jusqu’à quand contrôler une mère séronégative pour la toxoplasmose ?
+- Au 3e mois de grossesse / À l’entrée en salle de naissance / Six mois après l’accouchement
+
+@ r61-rfoet-rougeole-prev
+= Femme enceinte non immunisée contage de rougeole il y a 3 jours : conduite ? ⇒ Immunoglobulines IV sous 6 jours
+~ Enceinte, non vaccinée, rougeole côtoyée il y a 3 jours : que faire ?
+~ Contage de rougeole pendant la grossesse : quelle protection ?
+- Ribavirine préventive / Vitamine A seule / Vaccin ROR après 6 jours
+
+@ r61-suiv-o-cer1
+= Examens donnant lieu à un certificat de santé obligatoire ? ⇒ 8e jour, 9e mois, 24e mois
+~ À quels âges remplit-on les certificats obligatoires ?
+~ Certificats de santé de l’enfant : quels trois examens ?
+- 15e jour, 3e mois, 12e mois / 2e mois, 11e mois, 16e mois / 2 ans, 4 ans, 6 ans
+
+@ edn-002-02-v58
+= Définition de l’éthique en médecine ? ⇒ Réflexion sur les valeurs guidant l’action
+~ Qu’est-ce que l’éthique médicale ?
+~ Éthique : en quoi se distingue-t-elle du droit ?
+- Ensemble des sanctions ordinales / Protocole de recherche écrit / Tradition religieuse du soignant
+
+@ r61-valp-a-deo1
+= Liens d’intérêts des médecins : base publique de déclaration ? ⇒ Transparence-Santé
+~ Quel site montre les cadeaux reçus par un médecin ?
+~ Rendre publics les liens avec l’industrie : quelle base ?
+- Santé.fr / Thériaque / Répertoire Finess
+
+@ r61-ssan-definition
+= Définition OMS d’un système de santé ? ⇒ Organisations visant à améliorer la santé
+~ OMS : qu’est-ce qu’un système de santé ?
+~ Que comprend un système de santé ?
+- Budget voté par le Parlement / Réseau des pharmacies / Ministère de la Santé seul
+
+@ r61-cyme-l-ame1
+= Aménorrhée primaire : définition ? ⇒ Pas de règles à 15 ans
+~ À quel âge l’absence de règles devient-elle anormale ?
+~ Jamais réglée : à partir de quand parle-t-on d’aménorrhée primaire ?
+- Pas de règles à 13 ans / Pas de règles à 20 ans / Pas de règles à 11 ans
+
+@ r61-hgen-ov1-surv
+= Myome utérin asymptomatique de 3 cm découvert fortuitement : conduite ? ⇒ Surveillance simple
+~ Fibrome de 3 cm sans symptôme : que proposer ?
+~ Petit myome trouvé par hasard : quelle prise en charge ?
+- Embolisation / Agoniste de la GnRH / Biopsie du myome
+
+@ edn-006-01-v58
+= Définition du travail en équipe pluriprofessionnelle ? ⇒ Métiers différents, objectifs communs
+~ Équipe pluriprofessionnelle : qu’est-ce qui la définit ?
+~ Travailler ensemble entre métiers du soin : quel principe ?
+- Même diplôme, mêmes horaires / Médecin seul décideur / Patients répartis au hasard
+
+@ r61-resp-d3-disc1
+= Praticien hospitalier public : qui peut saisir la chambre disciplinaire ? ⇒ Certaines autorités publiques
+~ Plainte contre un médecin de l’hôpital public : qui peut saisir l’instance disciplinaire ?
+~ Médecin hospitalier public : par qui la chambre disciplinaire est-elle saisie ?
+- Un confrère en désaccord / Le conjoint du patient / Une association de quartier
+
+@ r61-gn-c-pmx1
+= Douleur épigastrique en barre au 3e trimestre : diagnostic à éliminer ? ⇒ Prééclampsie
+~ Barre épigastrique à 33 SA : que faut-il écarter ?
+~ Enceinte de huit mois, mal à l’estomac en barre : quelle urgence ?
+- Hernie hiatale / Candidose œsophagienne / Contractions de Braxton-Hicks
+
+@ r61-ivg-p-bil1
+= Avant une IVG : examen biologique indispensable ? ⇒ Groupe sanguin rhésus
+~ Avant une IVG : quelle analyse de sang faut-il ?
+~ Pourquoi prélever une patiente avant son IVG : quel examen ?
+- Glycémie à jeun / TSH / Électrophorèse de l’hémoglobine
+
+@ r61-ivg-p-min1
+= Mineure souhaitant garder le secret pour son IVG : possible ? ⇒ Oui, avec un adulte de son choix
+~ IVG à 16 ans sans prévenir les parents : que dit la loi ?
+~ Adolescente enceinte voulant le secret : peut-elle avorter ?
+- Non, sauf urgence vitale / Oui, mais seule et sans entretien / Oui, à l’étranger seulement
+
+@ r61-geno-c-dia1
+= Déficience intellectuelle inexpliquée : test génétique de première intention ? ⇒ Puce à ADN
+~ Enfant avec déficience intellectuelle : quel test chromosomique d’abord ?
+~ Chercher une microdélétion : par quel examen ?
+- Groupe HLA / Test de paternité / Électrophorèse de l’ADN fœtal
+
+@ r61-qs-a-apo1
+= Analyse a posteriori d’un événement indésirable : méthode classique ? ⇒ ALARM
+~ Un accident est survenu : quelle méthode l’analyse ?
+~ Quelle grille cherche les causes profondes d’un événement indésirable ?
+- PDCA / Score de Charlson / Méthode Delphi
+
+@ r61-cg-c-fc3
+= Fausse couche traitée médicalement : délai du contrôle ? ⇒ 7 à 14 jours
+~ Après misoprostol pour fausse couche : quand revoir la patiente ?
+~ Contrôle de vacuité utérine : à quel moment ?
+- 48 heures / 2 mois / 6 semaines
+
+@ r61-cg-c-fc4
+= Fausses couches précoces répétées : définition ? ⇒ Au moins 3 consécutives
+~ Fausses couches à répétition : combien pour parler de maladie ?
+~ À partir de combien de fausses couches fait-on un bilan ?
+- Au moins 1 avant 20 ans / Au moins 6 consécutives / Au moins 4 avec césarienne
+
+@ r61-qs-independance
+= Outil garantissant l’indépendance des experts en santé ? ⇒ Déclaration publique d’intérêts
+~ Expert sollicité par la HAS : quel document doit-il remplir ?
+~ Comment rend-on visibles les conflits d’intérêts d’un expert ?
+- Attestation d’assurance / Charte de laïcité / Bulletin de casier judiciaire
+
+@ r61-qs-l-iso1
+= Antibioprophylaxie : moment d’injection ? ⇒ 30 à 60 min avant l’incision
+~ Antibioprophylaxie : quand piquer avant l’incision ?
+~ Prévenir l’infection du site opératoire : à quel moment donner l’antibiotique ?
+- Six heures avant l’incision / Deux heures après l’incision / Le lendemain matin
+
+@ r61-qs-l-tra1
+= Résultats qualité des établissements : site public ? ⇒ Qualiscope
+~ Où comparer la qualité des hôpitaux ?
+~ Quel site de la HAS affiche les résultats des établissements ?
+- Légifrance / Santé publique France / Annuaire de l’Ordre
+
+@ r61-suiv-o-han1
+= Échographie de hanche du nourrisson : quand ? ⇒ Vers 4-6 semaines si facteur de risque
+~ Bébé né en siège : quand faire l’échographie de hanches ?
+~ Dépister une luxation de hanche : à quel âge l’échographie ?
+- Vers 6 mois chez tous / Avant la sortie de maternité / Vers 1 an si boiterie
+
+@ r61-algp-c-cli2
+= Douleur à la mobilisation utérine : orientation ? ⇒ Infection génitale haute
+~ Toucher vaginal : bouger l’utérus fait très mal. Que penser ?
+~ Fièvre et utérus douloureux à la mobilisation : quel diagnostic ?
+- Colique néphrétique / Constipation / Adénomyose sans fièvre
+
+@ r61-algp-z2-tor1
+= Suspicion de torsion d’annexe, Doppler normal : conclusion ? ⇒ N’élimine pas la torsion
+~ Flux ovarien normal au Doppler : peut-on écarter une torsion ?
+~ Torsion suspectée mais Doppler rassurant : que conclure ?
+- Affirme un kyste fonctionnel / Autorise un suivi à un mois / Prouve une salpingite
+
+@ r61-suiv-d3-fdi1
+= Numérotation FDI : quadrants des dents temporaires ? ⇒ 5 à 8
+~ Dent 54 : que signifie le 5 ?
+~ Dents de lait : quels chiffres de quadrant ?
+- 0 à 3 / I à IV / 2 à 5
+
+@ r61-pub-precoce-fille
+= Fille de {5-7} ans, seins S3, pilosité P2 et taille accélérée : diagnostic ? ⇒ Puberté précoce
+~ Fille de 6 ans avec seins, poils et poussée de croissance : quel diagnostic ?
+~ Avant 8 ans, seins et accélération de la taille : que penser ?
+- Obésité simple / Syndrome de Turner / Hypothyroïdie acquise
+
+@ r61-pub-tanner
+= Fille avec bourgeon mammaire palpable et aréole élargie : stade de Tanner ? ⇒ S2
+~ Petit bourgeon sous l’aréole : quel stade de Tanner ?
+~ Premier signe mammaire de la puberté : quel stade ?
+- S3 / S0 / S6
+
+@ r61-amen-h3-iop1
+= Insuffisance ovarienne prématurée : critère hormonal ? ⇒ FSH > 25 UI/L à deux reprises
+~ Ménopause précoce : quel dosage répété la confirme ?
+~ IOP : quel résultat hormonal faut-il ?
+- AMH élevée / Progestérone > 10 ng/mL / TSH < 0,1 mUI/L à deux reprises
+
+@ r61-suiv-x2-str1
+= Test de l’écran : restitution de l’œil découvert ? ⇒ Strabisme manifeste
+~ Œil qui se recentre quand on cache l’autre : que signifie ce mouvement ?
+~ Cover test positif chez un enfant : que conclure ?
+- Myopie simple / Cataracte congénitale / Paralysie faciale
+
+@ r61-cg-mgso4
+= Indication du sulfate de magnésium dans la prééclampsie ? ⇒ Prévenir et traiter l’éclampsie
+~ Prééclampsie sévère : à quoi sert le magnésium IV ?
+~ Quel but a le sulfate de magnésium chez une prééclamptique ?
+- Accélérer la diurèse / Mûrir le col / Remonter les plaquettes
+
+@ edn-019-07-v58
+= Définition de l’ONDAM ? ⇒ Objectif de dépenses voté en LFSS
+~ ONDAM : que signifie ce sigle ?
+~ Qui fixe et que fixe l’ONDAM ?
+- Nombre de médecins à former / Tarif de la consultation / Cotisation des mutuelles
+
+@ r61-suiv-a-dnt2
+= Première dent de lait : âge habituel ? ⇒ Environ 6 mois
+~ Quand perce la première dent ?
+~ Bébé sans dent : à quel âge la première sort-elle d’habitude ?
+- Environ 12 mois / Environ 2 ans / À la naissance
+
+@ r61-rech-mediane-survie
+= Lecture d’une courbe de Kaplan-Meier : qu’est-ce que la médiane de survie ? ⇒ Délai où la survie atteint 50 %
+~ Kaplan-Meier : que lit-on à 50 % ?
+~ Survie médiane : que signifie-t-elle ?
+- Durée de vie du plus vieux patient / Âge moyen au décès / Proportion de guéris
+
+@ r61-ifer-ov2-iop1
+= Femme de {30-38} ans, aménorrhée, bouffées de chaleur, FSH élevée : cause d’infertilité ? ⇒ Insuffisance ovarienne prématurée
+~ Bouffées de chaleur à 34 ans et FSH haute : quel diagnostic ?
+~ Infertile, sans règles, FSH élevée : quelle cause ?
+- Endométriose / Obstruction tubaire / Déficit gonadotrope
+
+@ lot-031-09
+= Signe clinique d’une tête fœtale engagée au toucher vaginal ? ⇒ Signe de Farabeuf
+~ Deux doigts ne passent plus entre tête et sacrum : quel signe ?
+~ Quel signe confirme l’engagement de la tête fœtale ?
+- Signe de Homans / Signe de Chvostek / Signe de Spalding
+
+@ lot-031-10
+= Orientation la plus fréquente de la tête fœtale à l’engagement ? ⇒ Occipito-iliaque gauche antérieure
+~ Comment la tête se présente-t-elle le plus souvent à l’engagement ?
+~ OIGA : que désigne cette position fréquente ?
+- Occipito-pubienne d’emblée / Naso-iliaque postérieure / Sacro-iliaque gauche
+
+@ r61-ssan-l-eta2
+= France : nombre d’établissements de santé ? ⇒ ≈ 3 000
+~ Combien d’hôpitaux et cliniques en France ?
+~ Nombre d’établissements de santé français : quel ordre de grandeur ?
+- ≈ 10 000 / ≈ 100 / ≈ 100 000

@@ -23969,3 +23969,879 @@ x La spironolactone la corrige ⇄ La spironolactone la provoque
 ~ Œstrogènes, androgènes et sein masculin : vrai ou faux ?
 x Une hausse d’androgènes en est la cause ⇄ Une baisse d’androgènes y contribue
 x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
+
+@ edn-228-01-qc
+= Définition d’un ulcère de jambe ? ⇒ Plaie de jambe non cicatrisée > 1 mois
+~ À partir de quand parle-t-on d’ulcère de jambe ?
+~ Plaie de jambe : quel critère en fait un ulcère ?
+- Plaie de jambe depuis 10 jours / Toute plaie de cheville / Plaie avec os visible
+
+@ r61-adhy-micro-macro
+= Seuil de taille séparant microadénome et macroadénome ? ⇒ 10 mm
+~ À partir de quelle taille un adénome hypophysaire est-il « macro » ?
+~ Adénome de l’hypophyse : quelle limite entre micro et macro ?
+- 15 mm / 3 mm / 8 mm
+
+@ edn-235-tamponnade
+= Quel examen confirme le diagnostic de tamponnade au lit du patient ? ⇒ Échocardiographie
+~ Tamponnade suspectée : quel examen au lit ?
+~ Quel examen montre un épanchement comprimant le cœur ?
+- Radiographie thoracique / Cathétérisme droit / ECG d’effort
+
+@ edn-235-virale
+= Adulte jeune, péricardite après une rhinopharyngite : étiologie la plus probable ? ⇒ Virale ou idiopathique
+~ Péricardite aiguë bénigne du jeune : quelle origine est attendue ?
+~ Quelle cause retenir devant une péricardite après un rhume ?
+- Lupique / Urémique / Post-infarctus
+
+@ r61-ulj-photo-veineux
+= Ulcère large et superficiel sus-malléolaire interne, dermite ocre, pouls perçus : diagnostic ? ⇒ Ulcère veineux
+~ Plaie de cheville superficielle avec dermite ocre : quel type ?
+~ Quel ulcère s’accompagne de dermite ocre avec des pouls présents ?
+- Ulcère de vascularite / Pyoderma gangrenosum / Escarre talonnière
+
+@ r61-hta-b3-cab1
+= Seuil d’HTA en mesure de consultation ? ⇒ 140/90 mmHg
+~ Au cabinet, à partir de quels chiffres parle-t-on d’HTA ?
+~ HTA : quel seuil au cabinet du médecin ?
+- 135/85 mmHg / 150/95 mmHg / 180/110 mmHg
+
+@ edn-211-restriction
+= Anomalie fonctionnelle respiratoire la plus sensible dans la sarcoïdose ? ⇒ Baisse de la DLCO
+~ EFR d’une sarcoïdose : quel paramètre s’altère en premier ?
+~ Quel paramètre respiratoire détecte le mieux une sarcoïdose pulmonaire ?
+- Baisse du débit de pointe / Augmentation du volume résiduel / Baisse du rapport VEMS/CV
+
+@ r61-ircr-b3-def1
+= Insuffisance respiratoire chronique hypercapnique : seuil de PaCO2 ? ⇒ > 45 mmHg
+~ Hypercapnie chronique : au-dessus de quelle PaCO2 ?
+~ Quelle PaCO2 définit une hypercapnie ?
+- > 35 mmHg / > 55 mmHg / > 70 mmHg
+
+@ r61-ircr-b3-oxy1
+= Oxygénothérapie de longue durée : seuil de PaO2 sans complication ? ⇒ ≤ 55 mmHg
+~ Quelle PaO2 justifie une OLD en l’absence de complication ?
+~ Oxygène à domicile au long cours : sous quelle PaO2 ?
+- ≤ 60 mmHg / ≤ 45 mmHg / ≤ 75 mmHg
+
+@ r61-dnut-a3-mna1
+= MNA chez la personne âgée : rôle ? ⇒ Outil de dépistage
+~ À quoi sert le MNA ?
+~ Mini Nutritional Assessment : quelle est sa place ?
+- Mesure de la masse musculaire / Calcul des besoins énergétiques / Diagnostic de démence
+
+@ r61-dnut-l3-imc1
+= Dénutrition à partir de 70 ans : seuil d’IMC parmi les critères phénotypiques ? ⇒ < 22 kg/m²
+~ Après 70 ans, sous quel IMC parle-t-on de dénutrition ?
+~ Quel IMC est un critère de dénutrition chez l’aîné ?
+- < 20 kg/m² / < 24 kg/m² / < 16 kg/m²
+
+@ r61-dnut-s3-age1
+= Personne âgée de 70 ans ou plus : seuil d’IMC de dénutrition sévère ? ⇒ < 20
+~ Après 70 ans, sous quel IMC la dénutrition est-elle sévère ?
+~ Quel IMC signe une dénutrition sévère à 75 ans ?
+- < 24 / < 16 / < 25
+
+@ r61-bav-b3-iso1
+= Bradycardie mal tolérée : médicament tachycardisant de référence en perfusion ? ⇒ Isoprénaline
+~ BAV mal toléré en attendant l’entraînement : quel médicament perfuser ?
+~ Quel bêta-mimétique accélère un cœur trop lent en urgence ?
+- Adénosine / Esmolol / Lidocaïne
+
+@ r61-palp-anxiete
+= Palpitations anxieuses, ECG et Holter symptomatique sinusaux : conclusion ? ⇒ Palpitations sans trouble du rythme
+~ Palpitations pendant un Holter en rythme sinusal : qu’en déduire ?
+~ Symptômes présents, tracé sinusal : quel diagnostic retenir ?
+- Fibrillation atriale paroxystique / Trouble conductif probable / Indication à un stimulateur
+
+@ r61-fa-a3-ic1
+= FA rapide avec FE réduite : classe bradycardisante à éviter ? ⇒ Inhibiteurs calciques bradycardisants
+~ Cœur à FEVG basse et FA rapide : quel ralentisseur éviter ?
+~ Diltiazem et vérapamil : que faire si la FEVG est altérée ?
+- Digitaliques à dose adaptée / Héparines / Bêtabloquants au long cours
+
+@ r61-ekg-f3-axe1
+= ECG à 25 mm/s : 3 grands carreaux entre deux QRS ? ⇒ 100/min
+~ R-R de 3 grands carreaux : quelle fréquence ?
+~ Deux QRS séparés de 15 mm à 25 mm/s : quelle fréquence cardiaque ?
+- 75/min / 60/min / 200/min
+
+@ r61-ekg-z2-ind1
+= Douleur thoracique : délai pour réaliser l’ECG ? ⇒ Dans les 10 minutes
+~ Patient qui a mal dans la poitrine : ECG dans quel délai ?
+~ ECG et suspicion de SCA : en combien de temps ?
+- Dans l’heure / Dans les 30 minutes / Dès le lendemain matin
+
+@ r61-eos-helminthes
+= Quels parasites donnent essentiellement une éosinophilie ? ⇒ Les helminthes
+~ Éosinophilie parasitaire : quel groupe de parasites ?
+~ Quel type de parasite fait monter les éosinophiles ?
+- Les trichomonas / Les champignons / Les toxoplasmes
+
+@ r61-ivc-c3-var1
+= Varice : définition ? ⇒ Veine dilatée ≥ 3 mm debout
+~ À partir de quel diamètre parle-t-on de varice ?
+~ Varice : quelle veine et quel diamètre ?
+- Veine superficielle rouge et chaude / Veine de 1 à 2 mm sous la peau / Veine perforante normale
+
+@ r61-hta-c3-abaq1
+= PA de l’enfant de moins de 13 ans : outil d’interprétation ? ⇒ Abaques selon l’âge, le sexe et la taille
+~ Interpréter 118/76 chez un enfant de 7 ans : avec quoi ?
+~ Tension d’un enfant : à quoi la comparer ?
+- Seuil fixe de 130/80 mmHg / Formule poids × 2 / Valeur mesurée à la naissance
+
+@ r61-hta-n3-ped1
+= HTA de l’enfant : comment est-elle définie ? ⇒ PA ≥ 95e percentile pour l’âge à 3 reprises
+~ Enfant hypertendu : quel critère ?
+~ Quelle définition de l’HTA avant 16 ans ?
+- PA ≥ 97e percentile une seule fois / PA ≥ 130/80 mmHg dès 3 ans / PA ≥ 50e percentile pour la taille
+
+@ r61-hta-o3-ped2
+= À partir de quel âge applique-t-on les seuils tensionnels de l’adulte ? ⇒ 16 ans
+~ Dès quel âge 140/90 devient-il le seuil d’HTA ?
+~ Seuils d’HTA de l’adulte : utilisables à partir de quand ?
+- 12 ans / 25 ans / 8 ans
+
+@ r61-ekg-g3-pace1
+= Dysfonction sinusale symptomatique sans cause réversible : traitement ? ⇒ Stimulateur cardiaque
+~ Pauses sinusales symptomatiques et irréversibles : que proposer ?
+~ Maladie du sinus avec syncopes : quel traitement ?
+- Ablation par radiofréquence / Défibrillateur implantable / Atropine orale
+
+@ r61-pid-q3-int1
+= Pneumopathie interstitielle diffuse : où se situe l’interstitium pulmonaire ? ⇒ Tissu entre épithélium alvéolaire et capillaires
+~ Interstitium du poumon : quelle localisation ?
+~ Où se trouve le tissu atteint dans une PID ?
+- Lumière des vaisseaux / Muscle bronchique / Médiastin
+
+@ r61-pid-t3-sar1
+= Pneumopathies interstitielles diffuses : granulomatose la plus fréquente ? ⇒ Sarcoïdose
+~ PID granulomateuse : laquelle domine ?
+~ Quelle maladie à granulomes touche le plus souvent l’interstitium ?
+- Silicose / Histiocytose langerhansienne / Granulomatose avec polyangéite
+
+@ r61-fer-q3-age1
+= Carence martiale de l’enfant : tranche d’âge la plus exposée ? ⇒ 6 mois à 3 ans
+~ À quel âge l’enfant manque-t-il le plus de fer ?
+~ Carence en fer : quel âge surveiller chez le petit ?
+- 1 à 5 mois / 10 à 12 ans / 4 à 6 ans
+
+@ r61-fer-r3-mec1
+= Enfant, rectorragies indolores et carence martiale : cause à évoquer ? ⇒ Diverticule de Meckel
+~ Sang rouge sans douleur et anémie à 3 ans : quelle malformation ?
+~ Hémorragie digestive indolore de l’enfant : que rechercher ?
+- Duplication œsophagienne / Hernie hiatale / Mucoviscidose
+
+@ r61-trpl-me-definition
+= Définition de la mort encéphalique ? ⇒ Destruction irréversible de l’encéphale
+~ Mort encéphalique : que signifie ce terme ?
+~ Quand parle-t-on de mort encéphalique ?
+- Coma d’origine toxique / Locked-in syndrome / EEG ralenti
+
+@ r61-peric-u3-rx1
+= Péricardite aiguë sans épanchement abondant : radiographie thoracique ? ⇒ Souvent normale
+~ Péricardite sans gros épanchement : que montre le cliché du thorax ?
+~ Radio du thorax d’une péricardite sèche : quel aspect attendre ?
+- Calcifications du péricarde en règle / Pneumopéricarde / Dilatation de l’aorte
+
+@ r61-adhy-prl-neuroleptique
+= Aménorrhée sous rispéridone, prolactine élevée : première démarche ? ⇒ Cause médicamenteuse, avis psy
+~ Patiente sous antipsychotique, prolactine haute : que faire d’abord ?
+~ Hyperprolactinémie sous neuroleptique : quelle attitude ?
+- Chirurgie hypophysaire / Estroprogestatif seul / Dosage de la GH
+
+@ r61-ekg-e3-bbd1
+= Bloc de branche droit complet : aspect en V1 ? ⇒ Aspect rSR' en M
+~ BBD complet : que voit-on en V1 ?
+~ Quel aspect a V1 quand la branche droite est bloquée ?
+- Onde Q isolée / Onde R absente / Sus-décalage en dôme
+
+@ r61-ulj-h3-soin2
+= Ulcère avec nécrose sèche : pansement adapté ? ⇒ Hydrogel
+~ Plaque noire et sèche sur un ulcère : que poser ?
+~ Quel pansement ramollit une nécrose sèche ?
+- Pansement au charbon / Pansement à l’argent / Compresse sèche
+
+@ edn-208-surveillance
+= Patient BPCO hypercapnique en décompensation : objectif de SpO2 sous oxygène ? ⇒ 88 à 92 %
+~ BPCO qui retient le CO2 : quelle SpO2 viser ?
+~ Oxygène chez un hypercapnique chronique : quelle cible ?
+- 92 à 96 % / 85 à 87 % / 70 à 80 %
+
+@ r61-ulj-photo-arteriel
+= Ulcère creusant du dos du pied, fond noirâtre, très douloureux, pouls abolis : diagnostic ? ⇒ Ulcère artériel
+~ Plaie profonde du pied, pouls absents, douleur vive : quel type ?
+~ Quel ulcère est à l’emporte-pièce avec une peau froide ?
+- Mal perforant plantaire / Angiodermite nécrotique / Ulcère de Buruli
+
+@ r61-dt-f3-ret1
+= Diabétique sans rétinopathie, équilibré : rythme de dépistage ? ⇒ Tous les 1 à 2 ans
+~ Fond d’œil normal chez un diabétique équilibré : quand le refaire ?
+~ Rétine saine, HbA1c à l’objectif : quel rythme de contrôle ?
+- Tous les 3 mois / Tous les 10 ans / Une seule fois
+
+@ r61-dt-z2-ret1
+= Œdème maculaire diabétique central avec baisse d’acuité : traitement ? ⇒ Anti-VEGF intravitréens
+~ Macula œdémateuse d’un diabétique qui voit moins : que proposer ?
+~ Quel traitement injecter dans un œdème maculaire diabétique ?
+- Collyre à l’atropine / Phacoémulsification / Aspirine à forte dose
+
+@ r61-thr-c3-myelo1
+= Thrombopénie : situation où le myélogramme est inutile ? ⇒ PTI typique de l’enfant
+~ Plaquettes basses : quand se passer de myélogramme ?
+~ Quelle thrombopénie dispense d’une ponction de moelle ?
+- Thrombopénie avec splénomégalie tumorale / Thrombopénie avec macrocytose / Thrombopénie avec myélémie
+
+@ r61-ircr-f3-o2
+= BPCO décompensée hypercapnique : cible de SpO2 ? ⇒ 88 à 92 %
+~ Exacerbation de BPCO avec hypercapnie : quelle SpO2 viser ?
+~ Oxygéner sans aggraver l’hypercapnie : quel objectif ?
+- 92 à 94 % / 80 à 85 % / 96 à 98 %
+
+@ r61-ircr-z2-gaz1
+= Décompensation hypercapnique : critère gazométrique de gravité ? ⇒ Acidose avec pH < 7,35
+~ BPCO décompensée : quel gaz du sang inquiète ?
+~ Quel résultat gazométrique fait discuter une VNI ?
+- PaO2 à 70 mmHg / pH supérieur à 7,50 / PaCO2 à 38 mmHg
+
+@ r61-nod-e3-beth1
+= Cytologie thyroïdienne Bethesda I : conduite ? ⇒ Nouvelle cytoponction
+~ Cytoponction thyroïdienne non contributive : que faire ?
+~ Bethesda I : quelle suite ?
+- Lobectomie / Scintigraphie seule / Hormone thyroïdienne freinatrice
+
+@ r61-adhy-a3-thy1
+= Insuffisance thyréotrope sous lévothyroxine : paramètre de suivi ? ⇒ T4 libre
+~ Déficit en TSH traité : quel dosage guide la dose ?
+~ Insuffisance thyréotrope : que doser pour adapter la lévothyroxine ?
+- T3 totale / Anti-TPO / TRH
+
+@ r61-adhy-q3-cyc1
+= Femme non ménopausée : élément rassurant sur l’axe gonadotrope ? ⇒ Cycles réguliers
+~ Quel signe clinique suffit à écarter un déficit en LH et FSH ?
+~ Femme jeune, hypophyse explorée : qu’est-ce qui rassure sur les gonadotrophines ?
+- Poids stable / Tension normale / TSH normale
+
+@ r61-adhy-tsh-piege
+= T4 libre basse, TSH normale : interprétation ? ⇒ Insuffisance thyréotrope
+~ T4L effondrée et TSH dans la norme : quel diagnostic ?
+~ T4 libre basse sans TSH élevée : où est la panne ?
+- Résistance aux hormones thyroïdiennes / Surdosage en lévothyroxine / Thyroïdite subaiguë
+
+@ r61-artm-b3-ldl1
+= AOMI symptomatique : cible de LDL-cholestérol ? ⇒ < 0,55 g/L
+~ Artérite des jambes avec claudication : quel LDL viser ?
+~ AOMI : sous quel LDL descendre ?
+- < 1,9 g/L / < 1,15 g/L / < 0,20 g/L
+
+@ r61-artm-g3-rev1
+= Ischémie chronique menaçant le membre : conduite ? ⇒ Revascularisation rapide
+~ Douleurs de repos et orteil nécrosé par artérite : que faire ?
+~ Jambe menacée par une artérite évoluée : quel traitement ?
+- Bas de contention forts / Anticoagulation seule au long cours / Sympathectomie de principe
+
+@ r61-peric-e3-ecg1
+= Péricardite : anomalie du segment PQ ? ⇒ Sous-décalage diffus
+~ ECG de péricardite : que fait le segment PQ ?
+~ Quel changement du PQ oriente vers une péricardite ?
+- Raccourcissement avec onde delta / Dissociation du PQ / Allongement progressif jusqu’au blocage
+
+@ r61-dysp-b3-img1
+= Dyspnée aiguë, probabilité d’EP non forte, D-dimères positifs : examen ? ⇒ Angioscanner thoracique
+~ D-dimères élevés et essoufflement soudain : quelle image demander ?
+~ Embolie possible, D-dimères positifs : quel examen ?
+- Doppler transcrânien / Bronchoscopie / TEP-scanner
+
+@ r61-bioth-ov2-cept
+= Abatacept : nature de la molécule d’après son suffixe ? ⇒ Protéine de fusion
+~ Suffixe -cept : quel type de biothérapie ?
+~ Étanercept, abatacept : à quelle famille appartient ce suffixe ?
+- Vaccin thérapeutique / Oligonucléotide antisens / Corticoïde de synthèse
+
+@ r61-thyx-q3-t41
+= Basedow sous antithyroïdiens : dosage de suivi les premiers mois ? ⇒ T4 libre
+~ Carbimazole débuté : quelle hormone surveiller d’abord ?
+~ Premier mois de traitement d’un Basedow : que doser ?
+- Calcitonine / Anticorps anti-récepteur de la TSH / TRH
+
+@ r61-thyx-r3-trak1
+= Maladie de Basedow : anticorps confirmant le diagnostic ? ⇒ Anti-récepteur de la TSH
+~ Hyperthyroïdie avec exophtalmie : quel anticorps chercher ?
+~ TRAK : quelle cible visent ces anticorps du Basedow ?
+- Anti-îlots de Langerhans / Anti-21-hydroxylase / Anti-récepteur de l’acétylcholine
+
+@ r61-fa-a3-form1
+= FA continue depuis plus d’un an, contrôle du rythme envisagé : forme ? ⇒ Persistante prolongée
+~ FA depuis 14 mois qu’on veut réduire : comment la classer ?
+~ FA ancienne de plus d’un an, réduction prévue : quel nom ?
+- Postopératoire / Valvulaire / Silencieuse
+
+@ r61-bav-r3-hol1
+= Malaises paroxystiques, ECG de repos normal : examen pour un trouble conductif ? ⇒ Holter ECG des 24 heures
+~ Lipothymies brèves, ECG normal : comment piéger un bloc ?
+~ Quel enregistrement cherche un bloc paroxystique ?
+- Échographie transthoracique / Épreuve d’effort de principe / Dosage de troponine
+
+@ r61-fer-photo-ongles
+= Photo : ongles concaves en cuillère, minces et fragiles. Diagnostic ? ⇒ Koïlonychie
+~ Photo : ongles creusés comme une cuillère. Quel nom ?
+~ Photo : ongles à bords relevés, cassants. Quel signe ?
+- Lignes de Beau / Leuconychie / Hématome sous-unguéal
+
+@ r61-isur-c3-cort1
+= Insuffisance corticotrope : anomalie du ionogramme possible ? ⇒ Hyponatrémie
+~ Déficit en ACTH : que peut montrer l’ionogramme ?
+~ Panne corticotrope : quel trouble ionique possible ?
+- Hypophosphatémie isolée / Hyperchlorémie / Hypermagnésémie
+
+@ r61-mtmv-objectifs
+= Caractéristique d’un objectif éducatif bien défini avec le patient ? ⇒ Concret, réaliste et négocié
+~ Fixer un objectif de mode de vie : quelles qualités ?
+~ Changer d’habitudes : à quoi ressemble un bon objectif ?
+- Fixé par la famille / Lointain et secret / Calqué sur un autre patient
+
+@ r61-artm-c3-fon1
+= Claudication au-delà de 200 m : stade de Leriche-Fontaine ? ⇒ IIa
+~ Crampe du mollet après 300 m : quel stade ?
+~ Artérite : douleur seulement au-delà de 200 m, quel stade de Leriche ?
+- I / 0 / V
+
+@ r61-artm-cmi
+= Douleur de décubitus soulagée jambe pendante : quelle situation ? ⇒ Ischémie critique de membre
+~ Pied douloureux la nuit, calmé hors du lit : que craindre ?
+~ Artéritique qui dort jambe pendante : quel stade de gravité ?
+- Canal lombaire étroit / Goutte du gros orteil / Syndrome des jambes sans repos
+
+@ r61-ulj-q3-bou1
+= Ulcère de jambe : tissu rouge vif comblant la perte de substance, phase ? ⇒ Bourgeonnement
+~ Fond d’ulcère rouge et granuleux : à quel stade ?
+~ Plaie qui se comble de tissu rouge : quelle phase de cicatrisation ?
+- Nécrose / Infection / Remodelage
+
+@ r61-ulj-r3-epi1
+= Ulcère en phase d’épidermisation : aspect ? ⇒ Liseré rosé depuis les berges
+~ Ulcère qui se referme par les bords : à quoi ressemble-t-il ?
+~ Fin de cicatrisation d’un ulcère : quel aspect ?
+- Fond verdâtre malodorant / Croûte hémorragique épaisse / Bords décollés violacés
+
+@ r61-smn-e3-fro1
+= Syndrome mononucléosique : définition sur l’hémogramme ? ⇒ Lymphocytes activés au-delà de 10 %
+~ Hémogramme d’un syndrome mononucléosique : que voit-on ?
+~ Quel frottis définit un syndrome mononucléosique ?
+- Monocytes au-delà de 50 % / Lymphopénie profonde / Plasmocytes au-delà de 20 %
+
+@ r61-smn-frottis-photo
+= Grands lymphocytes à cytoplasme bleu foncé, bord festonné sur les hématies : interprétation ? ⇒ Lymphocytes activés
+~ Frottis : grandes cellules bleues épousant les hématies. Lesquelles ?
+~ Photo d’un frottis de MNI : quelles sont ces cellules ?
+- Monocytes normaux / Cellules de Sézary / Érythroblastes
+
+@ r61-ekg-a3-flu1
+= Flutter commun : dérivations montrant le mieux les dents de scie ? ⇒ DII, DIII, aVF
+~ Où voir le mieux un flutter commun à l’ECG ?
+~ Dents de scie du flutter : quelles dérivations regarder ?
+- V7, V8, V9 / V3R et V4R / V3 et V4
+
+@ r61-ekg-f3-flut1
+= Flutter atrial commun récidivant : traitement de référence ? ⇒ Ablation de l’isthme cavo-tricuspide
+~ Flutter qui revient : quel geste le guérit ?
+~ Flutter commun récurrent : que proposer ?
+- Isolement des veines pulmonaires seul / Ablation du faisceau de His / Vérapamil à la demande
+
+@ r61-ekg-q3-axe1
+= ECG de l’adulte : seuil de déviation axiale droite du QRS ? ⇒ 110 degrés
+~ À partir de combien de degrés l’axe du QRS est-il dévié à droite ?
+~ Déviation axiale droite : quelle valeur limite ?
+- 30 degrés / 80 degrés / 0 degré
+
+@ r61-ekg-q3-flu2
+= Flutter atrial commun : siège du circuit de réentrée ? ⇒ Autour de l’anneau tricuspide
+~ Où tourne le flutter commun ?
+~ Macro-réentrée du flutter typique : autour de quelle structure ?
+- Autour de l’anneau mitral / Autour de l’auricule gauche / Dans la paroi du ventricule droit
+
+@ r61-ekg-r3-syn1
+= Syncope : indication de l’ECG 12 dérivations ? ⇒ Systématique
+~ Après une syncope : chez qui faire un ECG ?
+~ Syncope d’allure banale à 20 ans : faut-il un ECG ?
+- Si traumatisme associé / Si antécédent familial seulement / Après avis cardiologique
+
+@ r61-ekg-z2-fv1
+= FV choquée : que faire immédiatement après le choc ? ⇒ Reprendre le massage 2 minutes
+~ Choc délivré pour une FV : quel geste suit aussitôt ?
+~ Juste après la défibrillation : que faire ?
+- Intuber le patient / Délivrer trois chocs de suite / Injecter du bicarbonate
+
+@ r61-opth-mediastin-enfant
+= Opacité médiastinale avec compression trachéale chez un enfant : examen ? ⇒ Scanner thoracique injecté
+~ Enfant dyspnéique, médiastin élargi : quelle image demander ?
+~ Masse du médiastin comprimant la trachée d’un enfant : quel examen ?
+- Transit pharyngo-œsophagien / Scintigraphie pulmonaire / Médiastinoscopie sans imagerie
+
+@ r61-nfs-b3-sph1
+= Sphérocytes au frottis avec anémie hémolytique : causes ? ⇒ Hémolyse auto-immune ou sphérocytose
+~ Sphérocytes et anémie : à quelles maladies penser ?
+~ Frottis : petites hématies rondes et denses. Quelles causes ?
+- Thalassémie mineure ou hémoglobinose C / Carence en fer ou inflammation / Cirrhose ou hypothyroïdie
+
+@ r61-nfs-b3-tear1
+= Hématies en larme (dacryocytes) au frottis : contexte évocateur ? ⇒ Myélofibrose
+~ Frottis avec hématies en poire : quelle maladie évoquer ?
+~ Dacryocytes : à quoi penser ?
+- Sphérocytose héréditaire / Déficit en G6PD / Drépanocytose
+
+@ r61-nfs-g3-reti1
+= Anémie normocytaire avec réticulocytes à 250 G/L : orientation ? ⇒ Hémolyse ou hémorragie
+~ Anémie et réticulocytes très élevés : quel mécanisme ?
+~ Réticulocytes à 250 G/L : que signifie cette anémie ?
+- Insuffisance rénale / Envahissement de la moelle / Érythroblastopénie
+
+@ r61-nfs-s3-ret1
+= Anémie normocytaire, réticulocytes à 40 G/L : origine ? ⇒ Centrale (médullaire)
+~ Réticulocytes bas et anémie normocytaire : d’où vient-elle ?
+~ Moelle qui ne répond pas à une anémie : quelle origine ?
+- Hypersplénisme / Rupture de rate / Accident transfusionnel
+
+@ r61-eos-b3-lav1
+= Courbe de Lavier : évolution de l’éosinophilie dans une helminthose ? ⇒ Pic à l’invasion puis décroissance
+~ Helminthose : comment évoluent les éosinophiles au fil du temps ?
+~ Que décrit la courbe de Lavier ?
+- Éosinophiles bas puis pic tardif isolé / Oscillations quotidiennes / Éosinopénie prolongée
+
+@ r61-dt-q3-pa1
+= Néphropathie diabétique : objectif de pression artérielle ? ⇒ < 130/80 mmHg
+~ Diabète et albuminurie : quelle tension viser ?
+~ Rein diabétique : sous quelle pression artérielle rester ?
+- < 170/100 mmHg / < 145/95 mmHg / < 100/50 mmHg
+
+@ r61-soue-still
+= Enfant fébrile, souffle systolique vibratoire 2/6 isolé : nature ? ⇒ Souffle fonctionnel
+~ Souffle musical, bref et doux d’un enfant fiévreux : que signifie-t-il ?
+~ Souffle de Still chez un enfant : de quel type ?
+- Persistance du canal artériel / Insuffisance mitrale rhumatismale / Coarctation
+
+@ edn-235-position
+= Quelle caractéristique de la douleur thoracique évoque une péricardite ? ⇒ Soulagée par l’antéflexion du tronc
+~ Quelle position soulage une douleur de péricardite ?
+~ Douleur du thorax mieux penché en avant : quel profil évoque la péricardite ?
+- Calmée par la position couchée / Calmée par l’alimentation / Reproduite à la palpation costale
+
+@ edn-225-echo-depistage
+= Population ciblée par le dépistage échographique de l’anévrisme de l’aorte abdominale ? ⇒ Hommes de 65-75 ans fumeurs
+~ Anévrisme de l’aorte : chez qui faire une échographie de dépistage ?
+~ Quel profil justifie de dépister un AAA ?
+- Hommes de 40 à 50 ans non fumeurs / Femmes enceintes hypertendues / Sportifs de haut niveau
+
+@ r61-toux-iec
+= Toux sèche chronique sous IEC : conduite ? ⇒ Remplacer l’IEC par un ARA2
+~ Patient sous ramipril qui tousse à sec : que proposer ?
+~ Toux due à un IEC : que faire du traitement ?
+- Changer d’IEC au sein de la classe / Prescrire un antibiotique / Attendre six mois
+
+@ r61-dt-y2-pd1
+= Pied diabétique : premier facteur de risque de plaie ? ⇒ Neuropathie sensitive
+~ Pourquoi un diabétique se blesse-t-il le pied sans le savoir ?
+~ Quel trouble prépare le plus la plaie du pied diabétique ?
+- Insuffisance veineuse / Obésité / Hypoglycémies répétées
+
+@ r61-ulj-a3-art1
+= Ulcère artériel typique : bilan à engager ? ⇒ Bilan de revascularisation
+~ Plaie de jambe d’origine artérielle : que prévoir ?
+~ Ulcère et pouls abolis : quel bilan ?
+- Bilan allergologique / Bilan de thrombophilie seul / Biopsie de principe avant tout examen
+
+@ r61-ekg-e3-oad1
+= ECG : onde P bifide de plus de 120 ms en DII ? ⇒ Hypertrophie atriale gauche
+~ P large et bifide en DII : que signifie-t-elle ?
+~ Quelle anomalie cardiaque élargit l’onde P ?
+- Hypertrophie ventriculaire droite / Préexcitation / Hyperkaliémie
+
+@ r61-dt-g3-pied1
+= Dépistage de la neuropathie du pied diabétique : test de référence ? ⇒ Monofilament de 10 g
+~ Pied diabétique : avec quoi teste-t-on la sensibilité ?
+~ Neuropathie du diabétique : quel test simple au cabinet ?
+- Marteau à réflexes au genou / Électromyogramme annuel / Mesure de l’IPS
+
+@ r61-dt-q3-gr01
+= Diabétique, monofilament perçu, pas de déformation ni d’artériopathie : grade podologique ? ⇒ Grade 0
+~ Diabétique qui sent le monofilament : quel grade de risque ?
+~ Pied diabétique sans neuropathie : quel grade ?
+- Grade 4 / Grade 5 / Grade 2 bis
+
+@ r61-eos-e3-bil1
+= Hyperéosinophilie : seuil sanguin ? ⇒ Supérieure à 1,5 G/L
+~ À partir de quel taux y a-t-il hyperéosinophilie ?
+~ Hyperéosinophilie : quelle valeur sanguine ?
+- Supérieure à 5 G/L / Supérieure à 0,2 G/L / Supérieure à 10 G/L
+
+@ r61-fa-q3-vag1
+= Sportif d’endurance, FA survenant la nuit ou au repos : forme ? ⇒ FA vagale
+~ FA du sportif au repos : quel mécanisme ?
+~ FA qui démarre après le dîner ou la nuit : quel type ?
+- FA ischémique / FA d’effort / FA valvulaire
+
+@ r61-fa-r3-wpw1
+= FA pré-excitée par voie accessoire : traitement définitif ? ⇒ Ablation de la voie accessoire
+~ WPW et FA : comment guérir le patient ?
+~ Faisceau de Kent symptomatique : quel traitement définitif ?
+- Bêtabloquant à vie / Défibrillateur implantable / Fermeture de l’auricule
+
+@ r61-ekg-q3-tdp1
+= Torsades de pointes dégénérant en fibrillation ventriculaire : traitement immédiat ? ⇒ Choc électrique externe
+~ Torsade devenue FV : quel geste ?
+~ Torsades de pointes et perte du pouls : que faire tout de suite ?
+- Potassium IV lent / Entraînement électrosystolique seul / Amiodarone IV
+
+@ r61-opth-c3-sil1
+= Opacité médiastinale : signe localisant sur la radiographie ? ⇒ Signe de la silhouette
+~ Bord du cœur effacé par une opacité : quel signe ?
+~ Quel signe radiologique situe une opacité en avant ou en arrière ?
+- Signe du halo / Bronchogramme aérien / Signe de Westermark
+
+@ r61-opth-mediastin
+= Opacité médiastinale à la radiographie : quel examen ensuite ? ⇒ Scanner thoracique injecté
+~ Médiastin élargi à la radio : que demander ?
+~ Masse du médiastin découverte à la radio : quel examen la précise ?
+- Radiographie en expiration / Échographie abdominale / Spirométrie
+
+@ r61-eos-q3-tt1
+= DRESS sans atteinte viscérale sévère : traitement ? ⇒ Dermocorticoïdes forts
+~ DRESS peu sévère : que prescrire ?
+~ Éruption du DRESS sans organe menacé : quel traitement ?
+- Ciclosporine orale / Antiviral IV / Photothérapie UVB
+
+@ r61-eos-s3-del1
+= DRESS : délai d’apparition après le début du médicament ? ⇒ 2 à 8 semaines
+~ Combien de temps après le médicament survient un DRESS ?
+~ DRESS : à quel moment après l’introduction du produit ?
+- 1 à 2 jours / 6 à 12 mois / Moins d’une heure
+
+@ edn-245-aldosterone
+= Pourquoi n’y a-t-il pas d’hyperkaliémie dans l’insuffisance corticotrope ? ⇒ L’aldostérone est préservée
+~ Déficit en ACTH : pourquoi la kaliémie reste-t-elle normale ?
+~ Insuffisance surrénale haute : qu’est-ce qui protège du surplus de potassium ?
+- Le rein élimine moins de sodium / L’adrénaline compense / La vasopressine est absente
+
+@ r61-mtev-d3-htp1
+= Dyspnée persistante après EP, écho évocatrice d’HTP : examen suivant ? ⇒ Scintigraphie de ventilation-perfusion
+~ Essoufflé trois mois après une EP : quel examen cherche des séquelles ?
+~ HTP possible après embolie : quelle imagerie de dépistage ?
+- Coronarographie / Bronchoscopie / Gazométrie veineuse
+
+@ edn-245-surveillance
+= Comment surveille-t-on le traitement substitutif d’une insuffisance surrénale ? ⇒ Cliniquement
+~ Hydrocortisone substitutive : sur quoi juge-t-on la dose ?
+~ Addison traité : quel suivi ?
+- Par le cortisol libre urinaire / Par le cortisol salivaire de minuit / Par la glycémie à jeun
+
+@ r61-adp-examens-enfant
+= Enfant, adénopathie cervicale inflammatoire après une angine, bon état général : conduite ? ⇒ Antibiotique et réévaluation
+~ Ganglion du cou douloureux chez un enfant après une angine : que faire ?
+~ Adénite cervicale simple de l’enfant : quelle prise en charge ?
+- Exérèse du ganglion / Scanner cervical d’emblée / Corticoïdes oraux
+
+@ r61-peric-b3-ecg1
+= Péricardite aiguë : aspect typique du segment ST ? ⇒ Sus-décalage diffus concave
+~ ST d’une péricardite : quel dessin ?
+~ ECG de péricardite aiguë : que fait le segment ST ?
+- ST isoélectrique avec onde J / Sus-décalage limité à V1-V2 en dôme / Sous-décalage diffus descendant
+
+@ r61-peric-q3-hos1
+= Péricardite aiguë, premier épisode : durée de la colchicine ? ⇒ 3 mois
+~ Colchicine pour une première péricardite : combien de temps ?
+~ Premier épisode de péricardite : quand arrêter la colchicine ?
+- 15 jours / 24 mois / 5 semaines
+
+@ r61-peric-r3-pos1
+= Péricardite aiguë : position qui soulage la douleur ? ⇒ Antéflexion du tronc
+~ Comment se place un patient atteint de péricardite pour moins souffrir ?
+~ Quelle position calme la douleur péricardique ?
+- Extension du cou / Bras levés / Jambes surélevées
+
+@ r61-bioth-b3-il17
+= Sécukinumab : cible thérapeutique ? ⇒ IL-17
+~ Que bloque le sécukinumab ?
+~ Sécukinumab : quelle cytokine neutralise-t-il ?
+- IL-23 / IL-5 / IL-1
+
+@ edn-245-acth
+= Cortisol de 8 h effondré, ACTH très élevée : interprétation ? ⇒ Insuffisance surrénale primaire
+~ Cortisol bas et ACTH haute : quelle glande est en panne ?
+~ ACTH très élevée avec cortisol effondré : quel diagnostic ?
+- Hypercorticisme ectopique / Corticothérapie cachée / Bloc hypothalamique
+
+@ edn-227-03-v58
+= Syndrome post-thrombotique : définition ? ⇒ IVC secondaire à une thrombose veineuse profonde
+~ Des années après une phlébite, jambe lourde et œdème : quel syndrome ?
+~ Qu’est-ce que le syndrome post-thrombotique ?
+- Embolie pulmonaire chronique / Artérite inflammatoire du mollet / Neuropathie après immobilisation
+
+@ r61-athr-u3-ini1
+= Athérome : âge d’apparition des premières stries lipidiques ? ⇒ Enfance
+~ Stries lipidiques : dès quel moment de la vie ?
+~ Quand l’athérome commence-t-il en silence ?
+- Vers 45 ans / Après 30 ans de tabagisme / Lors de la première HTA
+
+@ r61-hta-b3-nuit1
+= MAPA : seuil d’HTA nocturne ? ⇒ 120/70 mmHg
+~ Tension de nuit en MAPA : quel seuil ?
+~ MAPA : à partir de combien la nuit est-elle hypertendue ?
+- 130/80 mmHg / 100/60 mmHg / 125/85 mmHg
+
+@ r61-ekg-b3-corn1
+= Indice de Cornell : seuil d’HVG chez la femme ? ⇒ > 20 mm
+~ Cornell chez la femme : au-delà de combien de millimètres ?
+~ HVG féminine selon Cornell : quelle limite ?
+- > 12 mm / > 24 mm / > 40 mm
+
+@ r61-an-c3-epo1
+= Stimulus principal de la sécrétion d’érythropoïétine ? ⇒ L’hypoxie tissulaire
+~ Qu’est-ce qui fait sécréter l’EPO par le rein ?
+~ Pourquoi l’altitude augmente-t-elle l’EPO ?
+- L’hyperkaliémie / La baisse de la tension / La chute du cholestérol
+
+@ r61-an-c3-ret1
+= Réticulocyte : durée de présence dans le sang avant maturation ? ⇒ 1 à 2 jours
+~ Combien de temps un réticulocyte circule-t-il ?
+~ Réticulocyte sanguin : en combien de temps devient-il hématie ?
+- 8 à 10 jours / 60 jours / 1 à 2 mois
+
+@ r61-adhy-g3-somat1
+= Bilan statique de l’axe somatotrope chez l’adulte : dosage ? ⇒ IGF-1
+~ Explorer la GH sans test dynamique : que doser ?
+~ Quel dosage reflète la sécrétion de GH ?
+- TSH / ACTH / Insulinémie
+
+@ r61-adhy-ov2-gon1
+= Homme : testostérone basse, LH et FSH normales : interprétation ? ⇒ Insuffisance gonadotrope
+~ Testostérone effondrée sans hausse de LH : où est la panne ?
+~ Homme hypogonadique, LH « normale » : quel diagnostic ?
+- Syndrome de Klinefelter / Cryptorchidie opérée / Hyperplasie des surrénales
+
+@ r61-isur-b3-cort1
+= Corticothérapie exposant à une insuffisance corticotrope à l’arrêt : durée ? ⇒ Plus de 3 semaines
+~ Corticoïdes : au-delà de quelle durée l’axe est-il freiné ?
+~ Arrêt de prednisone : après combien de temps craindre une insuffisance surrénale ?
+- Plus de 24 heures / Plus d’un an / Plus de 7 jours
+
+@ r61-isur-b3-k1
+= Insuffisance corticotrope : pourquoi la kaliémie est-elle normale ? ⇒ Aldostérone préservée
+~ Déficit hypophysaire en ACTH : pourquoi pas d’hyperkaliémie ?
+~ Potassium normal dans une panne d’ACTH : quelle explication ?
+- Rénine absente / Excès d’hormone de croissance / Diurèse osmotique
+
+@ r61-isur-ov2-gly1
+= Insuffisance corticotrope : anomalie glycémique attendue ? ⇒ Hypoglycémie
+~ Manque de cortisol d’origine hypophysaire : que fait la glycémie ?
+~ Panhypopituitarisme et malaise à jeun : quelle glycémie ?
+- Glycosurie sans hyperglycémie / Hyperglycémie nocturne / Glycémie instable avec cétose
+
+@ r61-isur-r3-mel1
+= Insuffisance corticotrope : signe cutané absent, contrairement à l’insuffisance surrénale primaire ? ⇒ Mélanodermie
+~ Peau pâle ou bronzée ? Quel signe manque dans la forme hypophysaire ?
+~ Quel signe de peau oriente vers une maladie d’Addison et non hypophysaire ?
+- Vergetures pourpres / Hirsutisme / Acanthosis nigricans
+
+@ r61-fa-g3-val1
+= FA valvulaire imposant un AVK : valvulopathies concernées ? ⇒ Rétrécissement mitral serré ou valve mécanique
+~ Quelles valvulopathies interdisent les AOD dans la FA ?
+~ FA : quelles valves imposent la warfarine ?
+- Prolapsus mitral ou bicuspidie aortique / Insuffisance tricuspide ou foramen ovale / Insuffisance aortique modérée ou endocardite guérie
+
+@ r61-fer-i-ong1
+= Ongles concaves en cuillère : carence en cause ? ⇒ Fer
+~ Koïlonychie : quel élément manque ?
+~ Quelle carence creuse les ongles ?
+- Cuivre / Iode / Vitamine D
+
+@ r61-peric-n2-dr1
+= Tamponnade confirmée en échographie : traitement ? ⇒ Drainage péricardique urgent
+~ Cœur comprimé par un épanchement : que faire ?
+~ Pouls paradoxal, choc et épanchement péricardique : quel geste ?
+- Bêtabloquant IV / Choc électrique externe / Colchicine et surveillance
+
+@ r61-mtmv-t-etp2
+= Objectif d’ETP le mieux formulé ? ⇒ Marcher 20 min 3 fois par semaine
+~ Quel objectif d’activité physique est assez précis ?
+~ Choisir le meilleur objectif avec un patient sédentaire : lequel ?
+- Devenir sportif / Bouger quand il y pense / Suivre les conseils reçus
+
+@ r61-fdr-l-epi2
+= INTERHEART : part du risque d’infarctus expliquée par 9 facteurs modifiables ? ⇒ ≈ 90 %
+~ Neuf facteurs modifiables : quelle part des infarctus expliquent-ils ?
+~ Étude INTERHEART : quel pourcentage du risque est évitable ?
+- ≈ 70 % / ≈ 20 % / ≈ 5 %
+
+@ r61-ekg-a3-axe1
+= Axe du QRS au-delà de −45° : diagnostic ? ⇒ Hémibloc antérieur gauche
+~ QRS négatif en DII, axe à −60° : quel bloc ?
+~ Axe hypergauche : quel trouble de conduction ?
+- Bloc sino-atrial / Préexcitation droite / Hypertrophie atriale droite
+
+@ r61-ekg-f3-fv1
+= FV réfractaire après 3 chocs : antiarythmique ? ⇒ Amiodarone 300 mg
+~ FV malgré trois chocs : quel médicament ajouter à l’adrénaline ?
+~ Quel antiarythmique au cours d’un arrêt avec FV persistante ?
+- Isoprénaline 1 mg / Adénosine 12 mg / Flécaïnide 100 mg
+
+@ r61-ekg-p-fv1
+= ECG : oscillations rapides anarchiques sans QRS identifiable ? ⇒ Fibrillation ventriculaire
+~ Tracé anarchique sans complexe : quel rythme ?
+~ Inconscient, tracé ondulant désordonné : que lit-on ?
+- Asystolie / Rythme idioventriculaire / Tachycardie jonctionnelle
+
+@ r61-opth-u2-int1
+= Opacités réticulaires et septas interlobulaires épaissis : quel syndrome radiologique ? ⇒ Syndrome interstitiel
+~ Lignes de Kerley et fines mailles : quel syndrome ?
+~ Radio du thorax avec petites lignes et réseau : quel compartiment atteint ?
+- Syndrome cavitaire / Syndrome médiastinal / Syndrome nodulaire
+
+@ r61-nfs-c-fro3
+= Corps de Howell-Jolly au frottis : signification ? ⇒ Asplénie
+~ Petites boules violettes dans les hématies : que signifient-elles ?
+~ Frottis avec corps de Jolly : quel organe manque ?
+- Paludisme / Déficit en G6PD / Carence en vitamine C
+
+@ r61-ekg-d3-faba1
+= FA à rythme ventriculaire lent et régulier : mécanisme ? ⇒ BAV complet avec échappement
+~ FA sous digoxine, pouls régulier à 40 : que se passe-t-il ?
+~ Pas d’onde P, QRS réguliers et lents : quel mécanisme ?
+- Bigéminisme ventriculaire / Dysfonction du pacemaker / Bloc de branche isolé
+
+@ r61-eos-b3-prot1
+= Protozoaire faisant exception en donnant une éosinophilie ? ⇒ Cystoisospora belli
+~ Quel protozoaire élève les éosinophiles ?
+~ Éosinophilie et diarrhée : quel protozoaire exceptionnel ?
+- Leishmania infantum / Trichomonas vaginalis / Toxoplasma gondii
+
+@ r61-isur-a-eti2
+= Insuffisance surrénale primaire de l’adulte : première cause ? ⇒ Auto-immune
+~ Maladie d’Addison de l’adulte : quelle cause d’abord ?
+~ Pourquoi les surrénales s’arrêtent-elles le plus souvent en France ?
+- Amylose / Hémochromatose / Surrénalectomie
+
+@ r61-ulj-angiodermite-photo
+= Plaque nécrotique à bordure purpurique, face antéroexterne de jambe, pouls perçus : diagnostic ? ⇒ Angiodermite nécrotique
+~ Photo : nécrose de jambe cernée de violet, très douloureuse. Diagnostic ?
+~ Photo : ulcère nécrotique superficiel d’une hypertendue. Quel nom ?
+- Ulcère artériel / Pyoderma gangrenosum / Fasciite nécrosante
+
+@ r61-ulj-e3-mart2
+= Ulcère de jambe hyperalgique, pouls perçus, femme hypertendue : diagnostic ? ⇒ Angiodermite nécrotique
+~ Plaie de jambe superficielle atrocement douloureuse d’une hypertendue : quel ulcère ?
+~ Ulcère de Martorell : à quel tableau correspond-il ?
+- Ulcère post-thrombotique / Ulcère infectieux / Ulcère factice
+
+@ r61-dt-e3-ins1
+= DT2 : anomalie précoce de la sécrétion d’insuline ? ⇒ Perte du pic précoce
+~ DT2 débutant : que perd d’abord la cellule bêta ?
+~ Quelle anomalie de l’insuline précède le DT2 ?
+- Absence totale d’insuline / Production d’anti-insuline / Perte du rythme nocturne seul
+
+@ edn-245-prelevements
+= Insuffisance surrénale aiguë suspectée en réanimation : quel dosage confirme le diagnostic ? ⇒ Cortisolémie basse inadaptée au stress
+~ Patient en choc : quel dosage prouve l’insuffisance surrénale aiguë ?
+~ Insuffisance surrénale aiguë : quel résultat hormonal attendre ?
+- Aldostérone urinaire élevée / ACTH après dexaméthasone / Cortisol salivaire de minuit
+
+@ edn-245-revelation
+= Choc, douleurs abdominales et hyperkaliémie sous anticoagulant, sans antécédent : hypothèse ? ⇒ Insuffisance surrénale aiguë
+~ Hémorragie des surrénales sous anticoagulant : quel tableau ?
+~ Collapsus et potassium haut sous héparine : que suspecter ?
+- Phéochromocytome / Hépatite fulminante / Rupture d’anévrisme de l’aorte
+
+@ r61-palp-g3-wpw1
+= Syndrome de Wolff-Parkinson-White symptomatique : traitement de référence ? ⇒ Ablation par radiofréquence
+~ WPW avec palpitations : comment le guérir ?
+~ Voie accessoire symptomatique : quel traitement choisir ?
+- Bêtabloquant au long cours / Choc électrique mensuel / Chirurgie valvulaire
+
+@ r61-palp-q3-ecg1
+= Pré-excitation de Wolff-Parkinson-White : aspect ECG ? ⇒ PR court, onde delta, QRS large
+~ ECG de WPW : quels trois signes ?
+~ Quel aspect du début du QRS trahit une préexcitation ?
+- PR long, QRS fin, onde T négative / PR variable, pauses, BBG / PR court, QRS fin, onde U
+
+@ r61-ulj-g3-art1
+= Ulcère artériel avec IPS à 0,45 : traitement contre-indiqué ? ⇒ Compression veineuse forte
+~ IPS à 0,45 : quel traitement de l’ulcère est dangereux ?
+~ Ulcère et pouls absents : que ne faut-il pas poser ?
+- Pansement hydrocolloïde / Lit incliné / Antalgiques avant les soins
+
+@ r61-athr-c-pec1
+= Patient à très haut risque cardiovasculaire (ESC) : cible de LDL ? ⇒ < 0,55 g/L
+~ Après un infarctus : quel LDL viser ?
+~ Très haut risque cardiovasculaire : sous quel LDL descendre ?
+- < 0,70 g/L / < 1,00 g/L / < 1,16 g/L
+
+@ r61-athr-c-pec3
+= Diabète de type 2 avec maladie cardiovasculaire avérée : classe à associer ? ⇒ iSGLT2 ou agoniste du GLP-1
+~ Diabétique coronarien : quel antidiabétique protège son cœur ?
+~ DT2 et infarctus ancien : quelle classe ajouter ?
+- Inhibiteur de la DPP-4 / Insuline rapide seule / Glitazone
+
+@ r61-isur-ov2-iono
+= Asthénie, hypotension, natrémie 128 et kaliémie 5,8 mmol/L : diagnostic à évoquer ? ⇒ Insuffisance surrénale primaire
+~ Fatigué, hypotendu, sodium bas et potassium haut : quelle maladie ?
+~ Quel déficit hormonal associe natrémie basse et kaliémie haute ?
+- Hyperaldostéronisme primaire / Diabète insipide / Phéochromocytome
+
+@ r61-isur-u2-enf1
+= Nourrisson, vomissements, déshydratation, hyponatrémie, hyperkaliémie : diagnostic ? ⇒ Hyperplasie congénitale des surrénales
+~ Nouveau-né déshydraté qui perd son sel : quelle maladie surrénalienne ?
+~ Bloc en 21-hydroxylase : par quel tableau se révèle-t-il à 15 jours ?
+- Galactosémie / Mucoviscidose / Hypothyroïdie congénitale
+
+@ r61-fer-photo-melanodermie
+= Photo : pigmentation brun-gris diffuse, diabète et arthralgies : diagnostic ? ⇒ Hémochromatose
+~ Photo : peau brun-gris d’un diabétique aux mains douloureuses. Quelle maladie ?
+~ Photo : teint gris ardoisé et cirrhose. Que doser et suspecter ?
+- Ictère / Maladie de Wilson / Carence en vitamine B12
+
+@ r61-fer-x2-mel1
+= Mélanodermie avec pigmentation des muqueuses : diagnostic ? ⇒ Insuffisance surrénale primaire
+~ Bouche et plis bruns : quelle maladie hormonale ?
+~ Taches brunes des gencives et fatigue : à quoi penser ?
+- Hyperthyroïdie / Diabète / Hypoparathyroïdie
+
+@ r61-dt-a3-ips1
+= Diabétique, IPS à 1,45 : interprétation ? ⇒ Non interprétable (médiacalcose)
+~ IPS trop haut chez un diabétique : que conclure ?
+~ Artères calcifiées : que vaut l’IPS ?
+- Hypertension veineuse / Hyperpression du brassard prouvant une HTA / Artères souples et saines
+
+@ r61-fa-z2-mo1
+= Maladie rythmique auriculaire : pourquoi un stimulateur ? ⇒ Permettre les ralentisseurs
+~ Alternance de FA rapide et de pauses : à quoi sert le pacemaker ?
+~ Bradycardie-tachycardie : pourquoi implanter un stimulateur ?
+- Diminuer la tension / Dissoudre un thrombus / Arrêter les crises de FA
+
+@ r61-ic-c3-fer1
+= IC à FEVG réduite : seuil de carence martiale justifiant du fer IV ? ⇒ Ferritine < 100 µg/L
+~ FEVG basse : sous quelle ferritine perfuser du fer ?
+~ Fer intraveineux et insuffisance cardiaque : quel seuil simple ?
+- Ferritine < 5 µg/L / Ferritine > 800 µg/L / Fer sérique < 20 µmol/L
+
+@ r61-ic-h3-fer1
+= Insuffisance cardiaque : définition de la carence martiale ? ⇒ Ferritine < 100, ou 100-299 avec saturation < 20 %
+~ Insuffisant cardiaque : comment reconnaître un manque de fer ?
+~ Quels chiffres de ferritine et de saturation retenir dans l’IC ?
+- Transferrine basse et CRP élevée / Fer sérique bas isolé / Ferritine > 300 avec saturation < 45 %
+
+@ edn-246-definition
+= Définition d’une gynécomastie ? ⇒ Hypertrophie mammaire masculine
+~ Seins d’homme augmentés de volume : quel mot ?
+~ Qu’est-ce qu’une gynécomastie ?
+- Abcès mammaire de l’homme / Absence de mamelon / Hypertrophie des pectoraux
+
+@ r61-isur-ov1-vit
+= Insuffisance surrénale primaire auto-immune : dermatose auto-immune parfois associée ? ⇒ Vitiligo
+~ Addison et taches blanches : quelle dermatose auto-immune ?
+~ Quelle atteinte de peau accompagne parfois une insuffisance surrénale auto-immune ?
+- Dermatomyosite / Eczéma / Rosacée
+
+@ r61-pnut-o-eq2
+= Nutri-Score : objectif ? ⇒ Comparer la qualité nutritionnelle
+~ À quoi sert le Nutri-Score ?
+~ Lettre A à E sur un emballage : que renseigne-t-elle ?
+- Indiquer la date limite / Garantir l’origine bio / Donner la portion idéale
