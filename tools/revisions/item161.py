@@ -1,0 +1,1432 @@
+"""Item 161 · Infections urinaires de l'enfant et de l'adulte."""
+
+from outils import Carte, Lot, appariement, curseur, intervalle, multiple, ordre, precision as P, tri, unique, vrai_faux
+
+PILLY = ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf")
+HAS = ("HAS · Antibiothérapie de la cystite", "https://www.has-sante.fr/jcms/c_2722827/fr/choix-et-durees-d-antibiotherapies-cystite-aigue-simple-a-risque-de-complication-ou-recidivante-de-la-femme")
+PNA = ("Assurance Maladie · Pyélonéphrite", "https://www.ameli.fr/assure/sante/themes/pyelonephrite/symptomes-diagnostic")
+
+LOT = Lot(items=[161], theme={161: "uro"}, icone={161: "bladder"}, etiquette={161: "Infections urinaires"})
+C = LOT.cartes.append
+
+C(Carte("iu-ecoli", "161-02", "germes", "Escherichia coli", "recall", 1,
+    "Premier germe responsable des infections urinaires communautaires ?",
+    ["Escherichia coli", "E. coli"],
+    ["Environ 80 % des cas", "Entérobactérie", "Origine digestive"],
+    "Bacille Gram négatif",
+    "E. coli est responsable de la grande majorité des infections urinaires communautaires.",
+    PILLY, precisions=[P("Deuxième germe chez la femme jeune ?", ["Staphylococcus saprophyticus", "S. saprophyticus"])]))
+C(Carte("iu-bu", "161-05", "biologie", "Bandelette urinaire", "exam", 2,
+    "Examen de première intention devant des signes de cystite simple ?",
+    ["Bandelette urinaire", "BU"],
+    ["Leucocytes et nitrites", "Excellente valeur prédictive négative chez la femme"],
+    "Au cabinet",
+    "La BU suffit pour la cystite simple ; négative (leucocytes et nitrites), elle rend l’infection très improbable chez la femme.",
+    PILLY, precisions=[P("Germes non détectés par les nitrites ?", saisie=unique("+Staphylocoques et entérocoques",
+                                                                                 "Escherichia coli", "Proteus mirabilis"))]))
+C(Carte("iu-ecbu-seuils", "161-06", "seuils", "ECBU : leucocyturie ≥ 10⁴/mL", "value", 4,
+    "Seuil de leucocyturie significative à l’ECBU ?",
+    ["10 000/mL", "10⁴/mL"],
+    ["Avec bactériurie significative", "Bactériurie : seuil selon le germe et le sexe"],
+    "Interprétation de l’ECBU",
+    "Leucocyturie ≥ 10⁴/mL ; bactériurie ≥ 10³ UFC/mL pour E. coli (cystite), ≥ 10⁴ chez l’homme selon les germes.",
+    PILLY, saisie=curseur("Leucocyturie (milliers/mL)", 10, 1, 100, 1, "× 10³/mL")))
+C(Carte("iu-colonisation", "161-07", "maladies", "Colonisation urinaire", "diagnosis", 3,
+    "Bactériurie sans aucun symptôme : comment la nomme-t-on ?",
+    ["Colonisation urinaire", "Bactériurie asymptomatique"],
+    ["Fréquente chez le sujet âgé ou sondé", "Ne pas traiter, sauf grossesse ou avant geste urologique"],
+    "Absence de symptôme",
+    "La colonisation urinaire ne se dépiste ni ne se traite, sauf chez la femme enceinte et avant un geste urologique.",
+    PILLY, precisions=[P("Situation imposant de la traiter ?", saisie=unique("+Grossesse", "Sujet âgé", "Sonde à demeure"))]))
+C(Carte("iu-classification", "161-01", "scores", "IU simples, à risque de complication et graves", "sort", 5,
+    "Range chaque situation : infection urinaire simple ou à risque de complication ?",
+    ["Risque de complication : homme, grossesse, uropathie, âge > 65 ans fragile, DFG < 30, immunodépression"],
+    ["Conditionne le traitement", "Grave : sepsis, choc, geste urologique urgent"],
+    "Facteurs de risque",
+    "À risque de complication : anomalie de l’arbre urinaire, sexe masculin, grossesse, sujet > 75 ans ou > 65 ans fragile, immunodépression grave, DFG < 30.",
+    PILLY, saisie=tri("Simple", "À risque de complication", a=["Femme de 30 ans sans antécédent", "Femme ménopausée de 55 ans"],
+                      b=["Grossesse", "Homme", "Lithiase urinaire", "Femme de 80 ans fragile"])))
+C(Carte("iu-cystite-ttt", "161-10", "medicaments", "Fosfomycine-trométamol", "treatment", 2,
+    "Cystite aiguë simple : antibiotique de première intention ?",
+    ["Fosfomycine-trométamol", "Fosfomycine"],
+    ["Dose unique", "Pas d’ECBU nécessaire"],
+    "Cystite simple",
+    "Fosfomycine-trométamol 3 g en dose unique en première intention ; pivmécillinam 3 jours en alternative (SPILF). Ancienne règle : pivmécillinam 5 jours. Vérifier l’actualisation SPILF en cours.",
+    HAS, precisions=[P("Alternative de deuxième intention ?", ["Pivmécillinam", "Selexid"])]))
+C(Carte("iu-pna", "161-09", "maladies", "Pyélonéphrite aiguë", "diagnosis", 2,
+    "Fièvre, douleur lombaire unilatérale et signes urinaires : diagnostic ?",
+    ["Pyélonéphrite aiguë", "Pyélonéphrite", "PNA"],
+    ["Fosse lombaire douloureuse", "ECBU systématique"],
+    "Infection du parenchyme rénal",
+    "La pyélonéphrite associe fièvre, douleur lombaire et signes de cystite ; ECBU systématique.",
+    PNA, precisions=[P("Examen d’imagerie si PNA à risque de complication ?", ["Uroscanner", "Scanner abdomino-pelvien",
+                                                                                 "Tomodensitométrie"])]))
+C(Carte("iu-pna-ttt", "161-11", "medicaments", "Traitement probabiliste de la PNA simple", "treatment", 4,
+    "PNA simple sans gravité : antibiothérapie probabiliste ?",
+    ["Ceftriaxone", "C3G", "Céphalosporine de 3e génération", "Fluoroquinolone", "Ciprofloxacine"],
+    ["Pas d’amoxicilline seule en probabiliste", "Puis adaptation à l’antibiogramme"],
+    "Pyélonéphrite simple",
+    "Fluoroquinolone (si pas de prise < 6 mois) ou C3G parentérale ; relais adapté ; durée 7 jours (FQ ou bêta-lactamine parentérale) à 10 jours.",
+    PILLY, precisions=[P("Durée totale avec une fluoroquinolone ?", saisie=curseur("Durée", 7, 3, 21, 1, "jours"))]))
+C(Carte("iu-grave", "161-13", "prises-en-charge", "Pyélonéphrite grave", "signs", 6,
+    "PNA avec sepsis grave : quelles mesures ?",
+    ["C3G et amikacine, imagerie en urgence, drainage si obstacle"],
+    ["qSOFA", "Imagerie urgente"],
+    "Infection urinaire grave",
+    "Hémocultures, ECBU, C3G IV + amikacine (carbapénème si choc et risque de BLSE), uroscanner en urgence, drainage d’un obstacle.",
+    PILLY, saisie=multiple("+Céphalosporine de 3e génération IV", "+Amikacine", "+Uroscanner en urgence",
+                           "+Drainage d’un obstacle", "Fosfomycine monodose", "Abstention thérapeutique en attendant l’ECBU")))
+C(Carte("iu-obstacle", "161-13", "prises-en-charge", "PNA obstructive", "recall", 5,
+    "PNA avec dilatation des cavités rénales : quelle urgence ?",
+    ["Drainage des urines", "Drainage en urgence", "Sonde JJ", "Néphrostomie"],
+    ["Urgence urologique", "Antibiothérapie seule insuffisante"],
+    "Obstacle sur la voie excrétrice",
+    "Une pyélonéphrite sur obstacle impose un drainage urgent (sonde JJ ou néphrostomie).",
+    PILLY))
+C(Carte("iu-homme", "161-14", "prises-en-charge", "Infection urinaire masculine", "truefalse", 5,
+    "Vrai ou faux : infection urinaire de l’homme.",
+    ["ECBU systématique, pas de fosfomycine monodose, prostate souvent atteinte"],
+    ["Prostatite", "Toucher rectal prudent"],
+    "Homme",
+    "Chez l’homme : ECBU systématique, échographie si rétention, traitement d’au moins 14 jours en cas de fièvre (fluoroquinolone ou cotrimoxazole), pas de monodose.",
+    PILLY, saisie=vrai_faux("V Un ECBU est toujours nécessaire | Un ECBU est facultatif", "F La fosfomycine en dose unique suffit | La fosfomycine en dose unique ne suffit pas",
+                            "V La prostate est souvent impliquée | La prostate est rarement impliquée", "F Le traitement dure 3 jours | Le traitement dure au moins 7 jours")))
+C(Carte("iu-grossesse", "161-15", "prises-en-charge", "Infection urinaire de la femme enceinte", "signs", 5,
+    "Femme enceinte : quelles règles pour les infections urinaires ?",
+    ["Dépistage par BU mensuelle, traitement des colonisations, ECBU de contrôle"],
+    ["Risque de PNA et d’accouchement prématuré", "Pas de fluoroquinolone"],
+    "Grossesse",
+    "BU mensuelle dès le 4e mois, traitement des colonisations (amoxicilline selon antibiogramme), ECBU de contrôle, fluoroquinolones évitées.",
+    PILLY, saisie=multiple("+Bandelette urinaire mensuelle", "+Traiter une colonisation", "+ECBU de contrôle",
+                           "Fluoroquinolone en première intention", "Abstention en cas de colonisation")))
+C(Carte("iu-enfant", "161-17", "maladies", "Infection urinaire fébrile de l’enfant", "diagnosis", 4,
+    "Nourrisson avec fièvre isolée sans point d’appel : quelle infection rechercher ?",
+    ["Infection urinaire", "Pyélonéphrite", "Infection urinaire fébrile"],
+    ["BU puis ECBU", "Sondage ou milieu de jet"],
+    "Fièvre sans foyer",
+    "Une fièvre isolée du nourrisson fait rechercher une infection urinaire par BU puis ECBU (prélèvement fiable).",
+    PILLY, precisions=[P("Malformation recherchée après une PNA récidivante ?", ["Reflux vésico-urétéral", "RVU"])]))
+C(Carte("iu-ecbu-recueil", "161-06", "prises-en-charge", "Recueil de l’ECBU", "order", 4,
+    "Ordonne le recueil d’un ECBU de qualité.",
+    ["Toilette → éliminer le premier jet → recueillir le milieu de jet → acheminer rapidement"],
+    ["Contamination si mal recueilli", "Conserver à 4 °C si délai"],
+    "Prélèvement",
+    "Toilette locale, élimination du premier jet, recueil du milieu de jet en flacon stérile, acheminement rapide (< 2 h, ou 4 °C).",
+    PILLY, saisie=ordre("Toilette locale", "Éliminer le premier jet",
+                                               "Recueillir le milieu de jet", "Acheminer au laboratoire en moins de 2 h")))
+C(Carte("iu-recidive", "161-10", "prises-en-charge", "Cystites récidivantes", "signs", 5,
+    "Cystites récidivantes : quelles mesures préventives ?",
+    ["Boissons abondantes, mictions régulières et post-coïtales, lutte contre la constipation"],
+    ["Au moins 4 épisodes par an", "Antibioprophylaxie en dernier recours"],
+    "Prévention",
+    "Apports hydriques suffisants, mictions non retenues et post-coïtales, régularisation du transit, arrêt des spermicides ; antibioprophylaxie si échec.",
+    HAS, saisie=multiple("+Boissons abondantes", "+Miction après les rapports", "+Lutter contre la constipation",
+                         "Toilette vaginale antiseptique quotidienne", "Port de sous-vêtements serrés synthétiques")))
+
+C(Carte("iu-ancien", "161-10", "medicaments", "Anciennes règles de la cystite", "sort", 4,
+    "Cystite simple : ancienne règle ou règle actuelle ?",
+    ["Actuelle : pivmécillinam 3 jours"],
+    ["Fosfomycine monodose", "Fluoroquinolones évitées"],
+    "Ancienne ou actuelle",
+    "Cystite simple : fosfomycine-trométamol en dose unique, pivmécillinam 3 jours en alternative ; les fluoroquinolones ne sont plus proposées en première intention (épargne et effets indésirables). Ancienne règle : pivmécillinam 5 jours.",
+    HAS, saisie=tri("Ancienne règle", "Règle actuelle", a=["Pivmécillinam 5 jours", "Fluoroquinolone en première intention"],
+                    b=["Pivmécillinam 3 jours", "Fosfomycine en dose unique"])))
+SFP = ("GPIP-SFP 2023 · Infections urinaires de l’enfant", "https://www.infectiologie.com/UserFiles/File/spilf/recos/2023-gpip-iu-enfant.pdf")
+
+C(Carte("iu2-exam1", "161-03", "biologie", "Examens de première intention selon l’infection urinaire", "match", 2,
+    "Associe chaque infection urinaire à ses examens de première intention.",
+    ["Cystite simple : BU ; à risque : ECBU ; PNA : ECBU, ± imagerie"],
+    ["Bandelette suffit si simple", "Échographie si PNA"],
+    "Type d’IU",
+    "Cystite simple : bandelette urinaire seule. Cystite à risque de complication : BU et ECBU. Pyélonéphrite simple : BU, ECBU, échographie si hyperalgique (sinon pas d’imagerie si évolution favorable) ; PNA à risque de complication : ECBU, créatininémie, uroscanner dans les 24 h. IU masculine : ECBU, hémocultures si fièvre, échographie si rétention ou douleur.",
+    PILLY, saisie=appariement(("Cystite simple", "Bandelette urinaire seule"), ("Cystite à risque de complication", "BU et ECBU"), ("PNA à risque de complication", "ECBU et uroscanner"))))
+C(Carte("iu2-exam2", "161-04", "imagerie", "Examens de deuxième intention", "multi", 3,
+    "Indications d’examens de deuxième intention dans une infection urinaire ?",
+    ["Échec à 72 h, récidives, IU masculine récidivante, PNA récidivante"],
+    ["Uroscanner", "Débitmétrie, cystoscopie"],
+    "Échec",
+    "Examens de deuxième intention (uroscanner, échographie, débitmétrie, cystographie, cystoscopie, consultation urologique) : évolution défavorable à 72 h (rechercher un abcès, un obstacle), PNA récidivante, IU masculine récidivante (rechercher une cause prostatique ou une sténose urétrale), cystites récidivantes avec anomalie clinique, hématurie persistante.",
+    PILLY, saisie=multiple("+Fièvre persistante à 72 h", "+PNA récidivante", "Premier épisode de cystite", "+Hématurie persistante", "Premier épisode de cystite simple", "Colonisation asymptomatique")))
+C(Carte("iu2-cystite-diag", "161-08", "signes", "Diagnostic d’une cystite aiguë", "truefalse", 2,
+    "Cystite aiguë : vrai ou faux ?",
+    ["Brûlures, pollakiurie, impériosités, sans fièvre ; BU positive"],
+    ["Hématurie possible", "Facteurs de risque de complication"],
+    "Sans fièvre",
+    "Cystite : brûlures mictionnelles, pollakiurie, impériosités, parfois hématurie, sans fièvre ni douleur lombaire. Simple si aucun facteur de risque de complication ; à risque de complication si anomalie de l’arbre urinaire, sujet âgé fragile ou de plus de 75 ans, insuffisance rénale sévère, immunodépression grave, grossesse (le sexe masculin définit l’IU masculine).",
+    HAS, saisie=vrai_faux("V La fièvre est absente | La fièvre est présente", "V Une hématurie n’est pas un critère de gravité | Une hématurie est un critère de gravité", "F Le diabète est un facteur de risque de complication | Le diabète n’est plus un facteur de risque de complication", "V Une femme de 80 ans relève du risque de complication | Une femme de 80 ans relève de la cystite simple")))
+C(Carte("iu2-pna-comp", "161-12", "prises-en-charge", "Pyélonéphrite à risque de complication", "truefalse", 2,
+    "PNA à risque de complication sans gravité : vrai ou faux ?",
+    ["ECBU, uroscanner, C3G ou fluoroquinolone, 10 à 14 jours"],
+    ["Drainage si obstacle", "Adaptation à l’antibiogramme"],
+    "Uroscanner",
+    "PNA à risque de complication : ECBU, créatininémie, uroscanner (ou échographie) dans les 24 h, antibiothérapie probabiliste par C3G injectable ou fluoroquinolone, puis adaptée à l’antibiogramme, durée 10 jours (jusqu’à 14 jours selon la molécule) ; drainage en urgence d’un obstacle infecté. Hospitalisation si gravité, échec, impossibilité de suivi.",
+    PILLY, saisie=vrai_faux("V Un uroscanner est fait dans les 24 h | L’imagerie n’est pas indiquée", "V Un obstacle infecté est drainé en urgence | Un obstacle infecté est drainé à distance", "F La durée est de 3 jours | La durée est de 10 à 14 jours", "V L’antibiotique est adapté à l’antibiogramme | L’antibiotique reste probabiliste malgré l’antibiogramme")))
+C(Carte("iu2-age", "161-16", "signes", "Infection urinaire du sujet âgé", "multi", 2,
+    "Particularités de l’infection urinaire chez la personne âgée ?",
+    ["Signes atypiques, colonisation fréquente, confusion, chutes"],
+    ["Bactériurie fréquente", "Vidange vésicale"],
+    "Atypique",
+    "Chez la personne âgée : présentation souvent atypique (confusion, chute, perte d’autonomie, incontinence récente, fièvre isolée), colonisation urinaire très fréquente (à ne pas dépister ni traiter), BU de faible valeur prédictive positive, rechercher une rétention ou un fécalome. Le sujet de plus de 75 ans ou fragile de plus de 65 ans relève du risque de complication.",
+    PILLY, saisie=multiple("+Confusion", "+Chute", "Colonisation rare", "+Rechercher une rétention", "Traiter une BU positive asymptomatique", "Brûlures mictionnelles constantes")))
+C(Carte("iu2-enfant-exam", "161-18", "biologie", "Prélèvement urinaire chez l’enfant", "truefalse", 2,
+    "ECBU chez le nourrisson : vrai ou faux ?",
+    ["BU d’orientation après 1 mois ; ECBU par sondage ou mi-jet, pas de poche"],
+    ["Seuil 10⁵ UFC/mL en poche", "Leucocyturie"],
+    "Mode de recueil",
+    "Chez l’enfant : BU pour orienter (non fiable avant 1 mois), ECBU pour confirmer, prélevé par sondage vésical ou au mi-jet chez l’enfant continent ; la poche à urine n’est plus recommandée (contamination), sauf à la rigueur si BU négative pour l’exclure. Seuils de bactériurie selon le mode de recueil. PNA : CRP, procalcitonine, créatininémie, hémocultures si gravité ; échographie rénale.",
+    SFP, saisie=vrai_faux("V Le sondage vésical est un mode de recueil fiable | Le sondage vésical est un mode de recueil peu fiable", "F La poche à urine est le prélèvement de référence | La poche à urine expose aux contaminations", "V La BU oriente après 1 mois | La BU est fiable dès la naissance", "V Une échographie rénale est faite en cas de PNA | Une échographie n’est pas faite en cas de PNA")))
+C(Carte("iu2-enfant-ttt", "161-19", "medicaments", "Traitement d’une PNA de l’enfant", "truefalse", 2,
+    "PNA de l’enfant : vrai ou faux ?",
+    ["C3G IV ou IM puis relais oral ; amikacine si moins de 3 mois ou gravité"],
+    ["Durée 7 à 10 jours", "Relais selon antibiogramme"],
+    "C3G",
+    "PNA de l’enfant : ceftriaxone IV ou IM (ou céfixime oral dans certaines formes simples après 3 mois), amikacine en monothérapie ou association si allergie, nourrisson de moins de 3 mois ou sepsis ; relais oral selon l’antibiogramme (amoxicilline-acide clavulanique, céfixime, cotrimoxazole), durée totale 7 à 10 jours. Cystite de l’enfant : amoxicilline-acide clavulanique, céfixime ou cotrimoxazole 5 jours.",
+    SFP, saisie=vrai_faux("V La ceftriaxone est un traitement de première intention | La ceftriaxone est contre-indiquée", "V Un relais oral est possible | Un relais oral est impossible", "F Les fluoroquinolones sont le traitement de référence | Les fluoroquinolones sont évitées chez l’enfant", "V L’amikacine est utilisée en cas de sepsis | L’amikacine est proscrite en cas de sepsis")))
+C(Carte("iu2-recid-exam", "161-20", "imagerie", "Bilan des cystites récidivantes", "truefalse", 3,
+    "Bilan de cystites récidivantes chez la femme : vrai ou faux ?",
+    ["ECBU des épisodes ; imagerie seulement si atypie"],
+    ["Au moins 4 épisodes par an", "Ménopause"],
+    "Bilan limité",
+    "Cystites récidivantes : au moins 4 épisodes en 12 mois. ECBU lors des premiers épisodes. Pas d’exploration systématique chez la femme non ménopausée sans anomalie clinique ; bilan (échographie, débitmétrie, uroscanner, cystoscopie, avis urologique) si hématurie, anomalie de l’examen, ménopause avec signes urologiques, pyélonéphrite, germe inhabituel.",
+    HAS, saisie=vrai_faux("V La récidive se définit par au moins 4 épisodes par an | La récidive se définit par au moins 2 épisodes par an", "V Un ECBU est fait pour les épisodes | Un ECBU est inutile", "F Une cystoscopie est systématique | Une cystoscopie n’est pas systématique", "V Une hématurie persistante justifie un bilan | Une hématurie persistante est banale")))
+C(Carte("iu2-recid-ttt", "161-21", "prises-en-charge", "Traitement des cystites récidivantes", "multi", 2,
+    "Mesures préventives des cystites récidivantes ?",
+    ["Hydratation, mictions non retenues, canneberge, antibioprophylaxie si échec"],
+    ["Rapports sexuels", "Trophicité vaginale"],
+    "Prévention",
+    "Curatif : traitement de chaque épisode comme une cystite simple, éventuellement en auto-traitement après ECBU initial. Préventif : apports hydriques, mictions non retenues, régularisation du transit, miction post-coïtale, canneberge, œstrogènes locaux après la ménopause ; antibioprophylaxie (fosfomycine ou triméthoprime) continue ou post-coïtale si au moins 1 épisode par mois malgré ces mesures.",
+    HAS, saisie=multiple("+Apports hydriques suffisants", "+Miction post-coïtale", "Œstrogènes oraux à forte dose", "+Antibioprophylaxie si échec", "Ciprofloxacine au long cours en première intention", "Restriction hydrique")))
+C(Carte("iu2-enfant-epid", "161-22", "sante-publique", "Épidémiologie de l’infection urinaire de l’enfant", "truefalse", 2,
+    "Infection urinaire de l’enfant : vrai ou faux ?",
+    ["Fréquente ; garçons avant 1 an, filles après ; E. coli"],
+    ["Uropathie malformative", "Reflux vésico-urétéral"],
+    "Sex-ratio",
+    "L’infection urinaire est l’infection bactérienne grave la plus fréquente de l’enfant fébrile. Avant 1 an, elle touche davantage les garçons (non circoncis, uropathie) ; après, surtout les filles. E. coli domine (plus de 80 %). Facteurs favorisants : uropathie malformative, reflux vésico-urétéral, dysfonction vésicale, constipation.",
+    SFP, saisie=vrai_faux("V E. coli est le germe principal | Staphylococcus aureus est le germe principal", "V Les garçons dominent avant 1 an | Les filles dominent avant 1 an", "F Elle est exceptionnelle chez le nourrisson fébrile | Elle est fréquente chez le nourrisson fébrile", "V La constipation favorise les récidives | La constipation protège des récidives")))
+
+LOT.combos += [
+    ("Cystite simple", ["iu-bu", "iu-ecoli", "iu-cystite-ttt", "iu-recidive"]),
+    ("ECBU", ["iu-ecbu-recueil", "iu-ecbu-seuils", "iu-colonisation"]),
+    ("Pyélonéphrite", ["iu-classification", "iu-pna", "iu-pna-ttt", "iu-grave", "iu-obstacle"]),
+    ("Terrains particuliers", ["iu-homme", "iu-grossesse", "iu-enfant"]),
+]
+
+# --- variantes 2026-12 ---
+C(Carte("iu-v-pna-ttt", "161-11", "medicaments", "Traitement de la PNA simple", "truefalse", 5,
+    "Pyélonéphrite aiguë simple sans gravité : vrai ou faux ?",
+    ["C3G ou fluoroquinolone, relais oral, 7 à 10 jours"],
+    ["Antibiogramme", "Ambulatoire", "Durée"],
+    "Traitement",
+    "La PNA simple sans signe de gravité se traite en ambulatoire par ceftriaxone ou fluoroquinolone (si pas de prise dans les 6 mois), puis relais oral adapté à l’antibiogramme. Durée : 7 jours sous fluoroquinolone ou β-lactamine injectable, 10 jours sinon. L’amoxicilline n’est pas probabiliste du fait des résistances.",
+    PILLY, saisie=vrai_faux("V Le relais oral est guidé par l’antibiogramme | Le relais oral se fait sans tenir compte de l’antibiogramme",
+                            "V Une fluoroquinolone prise dans les 6 mois la contre-indique en probabiliste | Une fluoroquinolone prise dans les 6 mois est sans conséquence",
+                            "F L’amoxicilline est un traitement probabiliste adapté | L’amoxicilline n’est pas un traitement probabiliste adapté")))
+C(Carte("iu-v-homme", "161-14", "medicaments", "Prostatite aiguë", "single", 6,
+    "Prostatite aiguë, germe sensible : durée totale de l’antibiotique ?",
+    ["14 jours"],
+    ["Diffusion prostatique", "Fièvre", "Ofloxacine"],
+    "Durée",
+    "La prostatite aiguë (signes urinaires et fièvre) se traite 14 jours, par une molécule qui diffuse dans la prostate (fluoroquinolone ou cotrimoxazole si le germe est sensible). La cystite sans fièvre de l’homme se traite 7 jours, l’orchi-épididymite 10 jours (SPILF 2026).",
+    ("SPILF 2026 · Infections urinaires masculines communautaires", "https://medqual.fr/images/PRO/SLIDESHOW/2026-Synthese-reco-SPILF-IUMACA-VF.pdf"), saisie=unique("+14 jours", "3 jours", "Dose unique", "6 semaines")))
+C(Carte("iu-v-grossesse", "161-15", "prises-en-charge", "Infection urinaire de la femme enceinte", "truefalse", 6,
+    "Infection urinaire pendant la grossesse : vrai ou faux ?",
+    ["Colonisation traitée, ECBU de contrôle puis mensuel"],
+    ["Amoxicilline", "Fosfomycine", "Risque de PNA"],
+    "Grossesse",
+    "Chez la femme enceinte, la colonisation urinaire est traitée selon l’antibiogramme (amoxicilline, fosfomycine monodose, pivmécillinam…) pour éviter la PNA et l’accouchement prématuré. ECBU de contrôle 8-10 jours après, puis ECBU mensuel jusqu’à l’accouchement. Les fluoroquinolones sont évitées.",
+    PILLY, saisie=vrai_faux("V La colonisation urinaire est traitée pendant la grossesse | La colonisation urinaire n’est pas traitée pendant la grossesse",
+                            "V Un ECBU mensuel suit l’épisode | Le contrôle se limite à la clinique après l’épisode",
+                            "F Les fluoroquinolones sont le traitement de référence | Les fluoroquinolones sont évitées")))
+C(Carte("iu-v-age", "161-16", "signes", "Infection urinaire du sujet âgé", "single", 5,
+    "Confusion récente, BU positive, sans fièvre ni signe urinaire : conduite ?",
+    ["Chercher d’abord une autre cause"],
+    ["Colonisation fréquente", "Valeur prédictive négative", "Diagnostic d’élimination"],
+    "Sujet âgé",
+    "Chez le sujet âgé, la colonisation urinaire est très fréquente : une BU positive sans signe urinaire ni fièvre ne suffit pas à attribuer une confusion à une infection urinaire. On cherche une autre cause et on ne traite pas la colonisation. Une BU négative a en revanche une bonne valeur prédictive négative.",
+    PILLY, saisie=unique("+Chercher une autre cause", "Antibiothérapie probabiliste", "Sondage urinaire à demeure", "Fosfomycine monodose")))
+C(Carte("iu-v-enfant-ttt", "161-19", "medicaments", "PNA de l’enfant : relais oral", "multi", 6,
+    "PNA de l’enfant : antibiotiques possibles en relais oral selon l’antibiogramme ?",
+    ["Céfixime, cotrimoxazole, amoxicilline-acide clavulanique"],
+    ["Après 24-48 h d’apyrexie", "Durée 10 jours", "Pédiatrie"],
+    "Relais",
+    "Après traitement initial par C3G parentérale (ou amikacine), le relais oral chez l’enfant se fait selon l’antibiogramme par cotrimoxazole (après 1 mois), céfixime ou amoxicilline-acide clavulanique, pour une durée totale de 10 jours. Les fluoroquinolones ne sont pas utilisées en première intention chez l’enfant.",
+    SFP, saisie=multiple("+Céfixime", "+Cotrimoxazole", "+Amoxicilline-acide clavulanique", "Ciprofloxacine en première intention", "Nitrofurantoïne")))
+C(Carte("iu-v-cystite-risque", "161-08", "signes", "Cystite à risque de complication", "multi", 5,
+    "Facteurs rendant une cystite à risque de complication ?",
+    ["Uropathie, grossesse, homme, sujet âgé fragile, DFG < 30"],
+    ["Terrain", "Anomalie de l’arbre urinaire", "Rein"],
+    "Classification",
+    "Une infection urinaire est à risque de complication en cas d’anomalie de l’arbre urinaire, de sexe masculin, de grossesse, d’âge > 65 ans avec fragilité ou > 75 ans, d’immunodépression grave ou d’insuffisance rénale sévère (DFG < 30). Le diabète n’est plus un facteur de risque de complication à lui seul.",
+    PILLY, saisie=multiple("+Grossesse", "+Uropathie connue", "+DFG à 25 mL/min", "Femme de 50 ans", "Diabète équilibré", "Cystites récidivantes")))
+C(Carte("iu-v-pna-grave", "161-09", "signes", "PNA grave", "truefalse", 6,
+    "Pyélonéphrite aiguë : vrai ou faux ?",
+    ["Gravité : sepsis, choc, drainage nécessaire"],
+    ["qSOFA", "Obstacle", "Imagerie"],
+    "Gravité",
+    "La PNA est grave en cas de sepsis, de choc septique ou d’indication de drainage chirurgical ou interventionnel (obstacle). Une échographie dans les 24 h est indiquée si PNA à risque de complication ; un uroscanner en urgence si gravité. Une PNA simple d’évolution favorable ne nécessite pas d’imagerie systématique.",
+    PILLY, saisie=vrai_faux("V Un obstacle à drainer rend la PNA grave | Un obstacle à drainer ne modifie pas la gravité",
+                            "V L’uroscanner est fait en urgence si PNA grave | L’uroscanner est inutile si PNA grave",
+                            "F Une PNA simple impose un uroscanner d’emblée | Une PNA simple d’évolution favorable ne requiert pas d’imagerie")))
+C(Carte("iu-v-enfant-evoq", "161-17", "signes", "Infection urinaire de l’enfant", "multi", 5,
+    "Signes devant faire évoquer une infection urinaire chez le nourrisson ?",
+    ["Fièvre isolée, troubles digestifs, mauvaise prise de poids"],
+    ["Peu spécifique", "Moins de 3 mois", "Urines malodorantes"],
+    "Évocation",
+    "Chez le nourrisson, l’infection urinaire se manifeste souvent par une fièvre isolée sans point d’appel, des troubles digestifs (vomissements, refus du biberon), une stagnation pondérale, une irritabilité, voire un ictère chez le nouveau-né. Toute fièvre inexpliquée du nourrisson fait réaliser une BU.",
+    SFP, saisie=multiple("+Fièvre sans point d’appel", "+Vomissements", "Prise de poids rapide", "+Ictère néonatal", "Éruption vésiculeuse", "Rhinorrhée claire")))
+C(Carte("iu-v-exam1", "161-03", "biologie", "Examens selon le type d’infection urinaire", "truefalse", 5,
+    "Examens de première intention des infections urinaires : vrai ou faux ?",
+    ["BU seule pour la cystite simple"],
+    ["ECBU", "Échographie", "Antibiogramme"],
+    "Examens",
+    "Cystite simple : BU seule. Cystite à risque de complication, cystite récidivante, PNA, infection masculine : ECBU avant antibiotique. PNA à risque de complication : échographie (ou uroscanner) dans les 24 h. Les hémocultures sont faites si fièvre élevée, doute diagnostique ou gravité.",
+    PILLY, saisie=vrai_faux("V La cystite simple ne nécessite pas d’ECBU | La cystite simple nécessite un ECBU",
+                            "V Une infection urinaire masculine impose un ECBU | Une infection urinaire masculine se traite sur la BU",
+                            "F La PNA simple impose une échographie avant le traitement | La PNA simple débute sans attendre l’imagerie")))
+C(Carte("iu-v-bu", "161-05", "biologie", "Bandelette urinaire", "truefalse", 5,
+    "Bandelette urinaire : vrai ou faux ?",
+    ["Leucocytes et nitrites, forte VPN chez la femme"],
+    ["Valeur prédictive négative", "Nitrate réductase", "Faux négatifs"],
+    "Interprétation",
+    "La BU détecte les leucocytes (leucocyte-estérase) et les nitrites (bactéries à nitrate réductase, entérobactéries). Chez la femme symptomatique, une BU négative a une très bonne valeur prédictive négative. Chez l’homme, une BU positive oriente mais une BU négative n’élimine pas. Staphylocoque, entérocoque et Pseudomonas ne produisent pas de nitrites.",
+    PILLY, saisie=vrai_faux("V Les entérocoques ne produisent pas de nitrites | Les entérocoques produisent des nitrites",
+                            "V Chez l’homme, une BU négative n’élimine pas l’infection | Chez l’homme, une BU négative élimine l’infection",
+                            "F Les urines doivent avoir séjourné moins de 30 min dans la vessie | Les urines doivent avoir séjourné au moins 4 h dans la vessie")))
+C(Carte("iu-v-enfant-exam", "161-18", "biologie", "ECBU chez l’enfant", "single", 6,
+    "Nourrisson fébrile, BU non interprétable : mode de recueil de l’ECBU ?",
+    ["Sondage urinaire"],
+    ["Contamination", "Poche déconseillée", "Moins de 3 mois"],
+    "Prélèvement",
+    "Chez l’enfant qui n’est pas propre, l’ECBU se prélève par sondage vésical (ou ponction sus-pubienne), éventuellement par mi-jet guidé chez le grand nourrisson. La poche à urine, très contaminée, n’est plus recommandée pour l’ECBU. La BU est peu fiable avant 1 mois.",
+    SFP, saisie=unique("+Sondage urinaire", "Poche à urine", "Recueil sur couche", "Urines de la nuit")))
+C(Carte("iu-v-resistance", "161-02", "germes", "Résistances des entérobactéries urinaires", "truefalse", 6,
+    "Résistance des E. coli urinaires communautaires : vrai ou faux ?",
+    ["Amoxicilline ≈ 50 %, fosfomycine < 3 %"],
+    ["BLSE", "Écologie", "Choix probabiliste"],
+    "Résistances",
+    "En France, environ 50 % des E. coli communautaires sont résistants à l’amoxicilline, 20 à 25 % à l’amoxicilline-acide clavulanique et au cotrimoxazole, < 10 % aux fluoroquinolones en l’absence d’exposition récente. La fosfomycine et la nitrofurantoïne restent actives sur plus de 95 %. Les entérobactéries BLSE représentent quelques %.",
+    PILLY, saisie=vrai_faux("V La fosfomycine reste active sur la grande majorité des E. coli | La fosfomycine est inactive sur la majorité des E. coli",
+                            "V Environ la moitié des E. coli résistent à l’amoxicilline | Moins de 5 % des E. coli résistent à l’amoxicilline",
+                            "F Les BLSE sont majoritaires en ville | Les BLSE sont minoritaires en ville")))
+C(Carte("iu-v-types", "161-01", "maladies", "Fréquence des infections urinaires", "truefalse", 5,
+    "Épidémiologie des infections urinaires : vrai ou faux ?",
+    ["Fréquentes chez la femme, cystite la plus courante"],
+    ["Urètre court", "Activité sexuelle", "Âge"],
+    "Épidémiologie",
+    "Les infections urinaires sont très fréquentes chez la femme (urètre court ; environ une femme sur deux en fera au moins une). La cystite simple est la forme la plus courante. Chez l’homme, elles sont rares avant 50 ans puis augmentent avec la pathologie prostatique.",
+    PILLY, saisie=vrai_faux("V La cystite est la forme la plus fréquente | La PNA est la forme la plus fréquente",
+                            "V Chez l’homme, la fréquence augmente avec l’âge | Chez l’homme, la fréquence diminue avec l’âge",
+                            "F Les femmes sont moins touchées que les hommes | Les femmes sont plus touchées que les hommes")))
+C(Carte("iu-v-colonisation", "161-07", "maladies", "Colonisation urinaire", "single", 5,
+    "Colonisation urinaire chez un patient non enceinte avant une pose de prothèse de hanche : conduite ?",
+    ["Pas de traitement"],
+    ["Asymptomatique", "Exceptions", "Antibiogramme"],
+    "Colonisation",
+    "La colonisation urinaire (bactériurie sans symptôme) ne se dépiste ni ne se traite, sauf avant un geste urologique invasif et chez la femme enceinte. Avant une chirurgie orthopédique, elle ne nécessite pas de traitement. La leucocyturie n’entre pas dans la définition.",
+    PILLY, saisie=unique("+Pas de traitement", "Fosfomycine monodose", "Antibiothérapie de 7 jours", "Report de l’intervention")))
+C(Carte("iu-w-pna-duree", "161-11", "medicaments", "Traitement de la PNA simple", "single", 5,
+    "PNA simple traitée par fluoroquinolone : durée totale ?",
+    ["7 jours"],
+    ["Durée", "Quinolone", "Simple"],
+    "Traitement court",
+    "PNA simple : C3G parentérale ou fluoroquinolone en probabiliste, adaptée à l’antibiogramme ; durée 7 jours pour une fluoroquinolone ou une β-lactamine parentérale, 10 jours pour les autres. Échographie si hyperalgique ou évolution défavorable.",
+    PILLY, saisie=unique("+7 jours", "3 jours", "21 jours", "Dose unique")))
+C(Carte("iu-w-homme", "161-14", "medicaments", "Infection urinaire masculine", "single", 6,
+    "Prostatite à E. coli sensible : classe d’antibiotique à bonne diffusion prostatique ?",
+    ["Fluoroquinolone"],
+    ["Prostate", "Diffusion", "Relais oral"],
+    "Molécule de référence",
+    "Les fluoroquinolones (et le cotrimoxazole) diffusent bien dans la prostate : ce sont les relais oraux de référence d’une prostatite à germe sensible, 14 jours au total. La cystite sans fièvre de l’homme ne relève plus d’une fluoroquinolone (SPILF 2026).",
+    ("SPILF 2026 · Infections urinaires masculines communautaires", "https://medqual.fr/images/PRO/SLIDESHOW/2026-Synthese-reco-SPILF-IUMACA-VF.pdf"), saisie=unique("+Fluoroquinolone", "Nitrofurantoïne", "Fosfomycine-trométamol", "Amoxicilline-acide clavulanique")))
+C(Carte("iu-w-gros", "161-15", "medicaments", "Infection urinaire de la grossesse", "single", 5,
+    "Colonisation urinaire à E. coli au 2e trimestre, sensible à tout : traitement ?",
+    ["Amoxicilline 7 jours"],
+    ["Antibiogramme", "Grossesse", "Colonisation"],
+    "Traitement documenté",
+    "Chez la femme enceinte, la colonisation urinaire est dépistée par BU mensuelle et traitée selon l’antibiogramme (amoxicilline en première intention, 7 jours) ; ECBU de contrôle 8-10 jours après puis mensuel. Pas de fluoroquinolone.",
+    PILLY, saisie=unique("+Amoxicilline 7 jours", "Ciprofloxacine 3 jours", "Abstention et surveillance", "Cotrimoxazole au 3e trimestre")))
+C(Carte("iu-w-age", "161-16", "maladies", "Infection urinaire de la personne âgée", "single", 6,
+    "EHPAD : BU positive chez une résidente asymptomatique sondée. Conduite ?",
+    ["Pas de traitement"],
+    ["Colonisation", "Sonde", "Asymptomatique"],
+    "Bactériurie",
+    "Chez la personne âgée, la colonisation urinaire est fréquente (surtout sondée) et ne se traite pas en l’absence de symptômes : ne pas faire de BU ou d’ECBU systématiques. L’infection peut être atypique (confusion, chute, décompensation).",
+    PILLY, saisie=unique("+Pas de traitement", "Antibiothérapie de 3 jours", "Changement de sonde et antibiotique", "Fosfomycine en dose unique")))
+C(Carte("iu-w-enf-ttt", "161-19", "medicaments", "Traitement de l’infection urinaire de l’enfant", "single", 6,
+    "PNA du nourrisson de 3 mois, sans signe de gravité : traitement initial ?",
+    ["Ceftriaxone IV ou IM"],
+    ["Parentéral", "Âge", "Relais"],
+    "Avant 3 mois prudence",
+    "PNA de l’enfant : C3G parentérale (ceftriaxone) ou amikacine si allergie, puis relais oral adapté à l’antibiogramme (céfixime, cotrimoxazole, amoxicilline-acide clavulanique selon l’âge), durée totale 7 à 10 jours. Hospitalisation avant 3 mois.",
+    SFP, saisie=unique("+Ceftriaxone IV ou IM", "Nitrofurantoïne orale", "Fosfomycine-trométamol", "Amoxicilline orale d’emblée")))
+C(Carte("iu-w-cyst-simple", "161-08", "maladies", "Cystite simple ou à risque", "single", 5,
+    "Femme, brûlures mictionnelles, sans fièvre ni facteur de risque, BU positive : diagnostic ?",
+    ["Cystite simple"],
+    ["Apyrexie", "Terrain", "BU"],
+    "Sans complication",
+    "Cystite simple : femme sans facteur de risque de complication (anomalie urologique, grossesse, homme, sujet âgé fragile, IRC sévère, immunodépression), sans fièvre ni douleur lombaire. BU suffisante, pas d’ECBU ; fosfomycine en dose unique.",
+    HAS, saisie=unique("+Cystite simple", "Pyélonéphrite aiguë", "Prostatite aiguë", "Cystite à risque de complication")))
+C(Carte("iu-w-pna-clin", "161-09", "signes", "Diagnostic des PNA", "single", 5,
+    "PNA : signe clinique typique à l’examen ?",
+    ["Douleur lombaire à l’ébranlement"],
+    ["Flanc", "Percussion", "Unilatéral"],
+    "Atteinte haute",
+    "PNA : fièvre, frissons, douleur lombaire ou de la fosse lombaire unilatérale spontanée ou à l’ébranlement, signes de cystite inconstants. BU, ECBU, CRP ; échographie si hyperalgique, imagerie en urgence (uroscanner) si gravité ou obstacle suspecté.",
+    PNA, saisie=unique("+Douleur lombaire à l’ébranlement", "Signe de Murphy positif", "Défense en fosse iliaque gauche", "Contracture généralisée")))
+C(Carte("iu-w-enf-evoq", "161-17", "signes", "Infection urinaire de l’enfant", "single", 5,
+    "Nourrisson fébrile sans point d’appel clinique : infection bactérienne à rechercher en premier ?",
+    ["Infection urinaire"],
+    ["Fièvre isolée", "BU", "Fréquente"],
+    "Cause fréquente",
+    "L’infection urinaire est la première infection bactérienne sévère du nourrisson fébrile sans point d’appel. Signes trompeurs : fièvre isolée, troubles digestifs, cassure pondérale, irritabilité. Rechercher une uropathie (antécédents, échographie).",
+    SFP, saisie=unique("+Infection urinaire", "Méningite bactérienne", "Pneumopathie franche lobaire", "Ostéomyélite aiguë")))
+C(Carte("iu-w-exam1", "161-03", "biologie", "Examens de première intention", "single", 5,
+    "Cystite simple : examen complémentaire recommandé ?",
+    ["Bandelette urinaire"],
+    ["Orientation", "Rapide", "Simple"],
+    "Pas d’ECBU",
+    "Cystite simple : BU seule. Cystite à risque de complication, PNA, IU masculine : BU et ECBU. PNA grave ou masculine fébrile : hémocultures et bilan biologique ; imagerie selon le contexte (échographie, uroscanner).",
+    PILLY, saisie=unique("+Bandelette urinaire", "ECBU avec antibiogramme", "Échographie rénale et vésicale", "Uroscanner injecté")))
+C(Carte("iu-w-bu-faux", "161-05", "biologie", "Interprétation de la bandelette urinaire", "single", 6,
+    "Cystite à Enterococcus faecalis : résultat attendu des nitrites à la BU ?",
+    ["Négatifs"],
+    ["Nitrate réductase", "Gram positif", "Germe"],
+    "Piège de la BU",
+    "Les nitrites ne sont produits que par les entérobactéries (nitrate réductase) : faux négatifs avec entérocoques, staphylocoques, Pseudomonas, ou urines peu concentrées. La BU a une bonne valeur prédictive négative chez la femme symptomatique.",
+    PILLY, saisie=unique("+Négatifs", "Fortement positifs", "Positifs puis négatifs à 1 h", "Ininterprétables")))
+C(Carte("iu-w-enf-recueil", "161-18", "methodologie", "Examens chez l’enfant", "single", 5,
+    "Nourrisson fébrile, BU par poche positive : ECBU prélevé comment ?",
+    ["Sondage urinaire aller-retour"],
+    ["Contamination", "Poche", "Fiabilité"],
+    "Méthode fiable",
+    "Chez le nourrisson non continent, la poche sert à la BU d’orientation ; l’ECBU se fait par sondage aller-retour (ou ponction sus-pubienne), car la poche est trop souvent contaminée. Chez l’enfant continent : milieu de jet.",
+    SFP, saisie=unique("+Sondage urinaire aller-retour", "Poche collectrice laissée 2 heures", "Recueil sur la couche", "Recueil après 24 heures de poche")))
+C(Carte("iu-w-germes", "161-02", "germes", "Agents des infections urinaires", "single", 5,
+    "Jeune femme, cystite à cocci à Gram positif : germe le plus probable ?",
+    ["Staphylococcus saprophyticus"],
+    ["Coque", "Jeune", "Coagulase"],
+    "Deuxième germe",
+    "E. coli cause 70 à 95 % des IU communautaires ; Staphylococcus saprophyticus est la deuxième cause de cystite de la femme jeune ; Proteus, Klebsiella, entérocoques plus fréquents en cas d’IU à risque ou associée aux soins.",
+    PILLY, saisie=unique("+Staphylococcus saprophyticus", "Streptococcus pneumoniae", "Neisseria gonorrhoeae", "Streptocoque B")))
+C(Carte("iu-w-homme-diag", "161-13", "signes", "Diagnostic des IU masculines", "single", 5,
+    "Fièvre, brûlures mictionnelles, prostate douloureuse au toucher : diagnostic ?",
+    ["Prostatite aiguë"],
+    ["Toucher rectal", "Glande", "Fièvre"],
+    "IU masculine",
+    "Toute IU de l’homme est considérée comme à risque de complication (atteinte prostatique possible) : BU, ECBU, hémocultures si fièvre, échographie des voies urinaires par voie sus-pubienne si douleur ou rétention. Pas de massage prostatique.",
+    PILLY, saisie=unique("+Prostatite aiguë", "Cystite simple", "Orchite ourlienne", "Pyélonéphrite emphysémateuse")))
+C(Carte("iu-w-ecbu", "161-06", "biologie", "Interprétation de l’ECBU", "single", 6,
+    "Cystite de la femme, leucocyturie 10⁵/mL, E. coli 10³ UFC/mL : interprétation ?",
+    ["Infection significative"],
+    ["Seuil", "Entérobactérie", "Femme"],
+    "Bactériurie",
+    "Seuils ECBU : leucocyturie ≥ 10⁴/mL ; bactériurie ≥ 10³ UFC/mL pour E. coli et S. saprophyticus (tous sexes), ≥ 10³ chez l’homme, ≥ 10⁴ chez la femme pour les autres germes. Plusieurs germes : contamination probable.",
+    PILLY, saisie=unique("+Infection significative", "Contamination probable", "ECBU à refaire en urgence", "Colonisation sans infection")))
+
+# --- couverture 2026-12 (vague 3) ---
+C(Carte("iu-z-ho1", "161-13", "maladies", "IU masculine", "truefalse", 5,
+    "Infection urinaire de l’homme : vrai ou faux ?",
+    ["Vrai"],
+    ["Prostate", "Échographie", "Risque"],
+    "Diagnostic",
+    "Toute IU de l’homme est considérée comme à risque de complication, avec atteinte prostatique possible ; ECBU systématique ; échographie des voies urinaires par voie sus-pubienne si douleur ou rétention ; une pyélonéphrite sur obstacle impose un drainage urgent.",
+    PILLY, saisie=vrai_faux("V Elle est considérée à risque de complication | Elle est considérée comme simple",
+                            "V L’ECBU est systématique | L’ECBU est inutile chez l’homme",
+                            "V L’échographie se fait par voie sus-pubienne si douleur | L’échographie endorectale est faite en urgence")))
+C(Carte("iu-z-ho2", "161-13", "signes", "Prostatite aiguë", "multi", 5,
+    "Prostatite aiguë : signes évocateurs ?",
+    ["Fièvre", "Brûlures mictionnelles", "Prostate douloureuse au toucher"],
+    ["Température", "Miction", "Examen rectal"],
+    "Clinique",
+    "Prostatite aiguë : fièvre, signes urinaires (brûlures, pollakiurie, dysurie), voire rétention ; prostate augmentée et douloureuse au toucher rectal (qui doit rester doux, sans massage).",
+    PILLY, saisie=multiple("+Fièvre", "+Brûlures mictionnelles", "+Prostate douloureuse au toucher", "Hématémèse", "Prurit généralisé")))
+
+# --- couverture 2026-12 (vague 4) ---
+C(Carte("iu-u-enf1", "161-17", "signes", "Infection urinaire du nourrisson", "multi", 5,
+    "Nourrisson fébrile : signes pouvant révéler une infection urinaire ?",
+    ["Refus du biberon", "Irritabilité", "Ictère néonatal", "Vomissements"],
+    ["Fièvre isolée", "Nouveau-né", "Digestif"],
+    "Signes trompeurs",
+    "Chez le nourrisson, l’infection urinaire se révèle souvent par une fièvre isolée, un refus du biberon, des vomissements, une irritabilité, voire un ictère chez le nouveau-né ; prélèvement fiable et recherche d’une uropathie.",
+    SFP, saisie=multiple("+Refus du biberon", "+Irritabilité", "Prurit", "+Vomissements", "Toux productive", "Éruption vésiculeuse")))
+C(Carte("iu-u-enf2", "161-17", "biologie", "Prélèvement urinaire de l’enfant", "single", 5,
+    "Nourrisson sans propreté, BU positive : prélèvement pour l’ECBU ?",
+    ["Sondage ou milieu de jet"],
+    ["Contamination", "Fiabilité", "Poche"],
+    "Prélèvement",
+    "L’ECBU doit être prélevé de façon fiable : sondage vésical (fille) ou milieu de jet ; la poche collectrice est utile pour la BU mais trop contaminée pour l’ECBU.",
+    SFP, saisie=unique("+Sondage ou milieu de jet", "Poche collectrice laissée 2 heures", "Urines de la couche", "Urines du pot de la veille")))
+C(Carte("iu-u-cyst", "161-10", "prises-en-charge", "Prévention des cystites récidivantes", "multi", 5,
+    "Cystites récidivantes : mesures préventives non antibiotiques ?",
+    ["Apports hydriques suffisants", "Régularisation du transit", "Arrêt des spermicides", "Mictions post-coïtales"],
+    ["Hydratation", "Constipation", "Contraception"],
+    "Prévention",
+    "Prévention des cystites récidivantes : apports hydriques suffisants, mictions non retenues et post-coïtales, régularisation du transit, arrêt des spermicides, canneberge possible ; antibioprophylaxie si échec.",
+    PILLY, saisie=multiple("+Apports hydriques suffisants", "+Régularisation du transit", "+Arrêt des spermicides", "Mictions retenues après les rapports", "Toilettes vaginales quotidiennes", "Restriction hydrique le soir")))
+C(Carte("iu-u-age1", "161-16", "biologie", "BU chez la personne âgée", "truefalse", 5,
+    "Infection urinaire du sujet âgé : vrai ou faux ?",
+    ["BU négative utile, positive peu fiable"],
+    ["Colonisation", "Confusion", "Valeur prédictive"],
+    "Bandelette",
+    "Chez le sujet âgé, la colonisation est fréquente : BU de faible valeur prédictive positive, mais une BU négative a une bonne valeur prédictive négative ; une BU positive sans signe urinaire ni fièvre ne suffit pas à attribuer une confusion à une infection urinaire ; la colonisation ne se traite pas.",
+    PILLY, saisie=vrai_faux("V Une BU négative a une bonne valeur prédictive négative | Une BU négative est sans valeur chez le sujet âgé",
+                            "V Une colonisation sans symptôme ne se traite pas | Une colonisation sans symptôme justifie un antibiotique",
+                            "V Une BU positive ne suffit pas à expliquer une confusion | Une BU positive explique une confusion fébrile ou non")))
+C(Carte("iu-u-age2", "161-16", "prises-en-charge", "Sujet âgé fragile", "single", 5,
+    "Cystite d’une femme de plus de 75 ans : catégorie de cystite ?",
+    ["À risque de complication"],
+    ["Fragilité", "Âge", "Classification"],
+    "Classement",
+    "Une femme de plus de 65 ans fragile, ou de plus de 75 ans, relève de la cystite à risque de complication (pas de traitement court probabiliste comme la cystite simple, ECBU).",
+    PILLY, saisie=unique("+À risque de complication", "Cystite simple", "Cystite récidivante simple", "Colonisation asymptomatique")))
+
+# --- couverture 2026-12 (vague 5) ---
+C(Carte("iu-s-ecbu1", "161-06", "biologie", "ECBU polymicrobien", "single", 5,
+    "ECBU : plusieurs germes différents isolés : interprétation ?",
+    ["Contamination probable"],
+    ["Recueil", "Flore", "À refaire"],
+    "Interprétation",
+    "Seuils ECBU : leucocyturie ≥ 10⁴/mL ; bactériurie ≥ 10³ UFC/mL pour E. coli et S. saprophyticus, ≥ 10⁴ pour les autres chez la femme, ≥ 10³ chez l’homme ; plusieurs germes : contamination probable, à refaire.",
+    PILLY, saisie=unique("+Contamination probable", "Infection grave", "Prostatite", "Pyélonéphrite")))
+C(Carte("iu-s-ecbu2", "161-06", "biologie", "Seuil chez l’homme", "single", 6,
+    "Infection urinaire masculine à E. coli : seuil de bactériurie significatif ?",
+    ["10³ UFC/mL"],
+    ["Homme", "Seuil", "Entérobactérie"],
+    "Interprétation",
+    "Chez l’homme, une bactériurie ≥ 10³ UFC/mL est significative quel que soit le germe ; chez la femme : ≥ 10³ pour E. coli et S. saprophyticus, ≥ 10⁴ pour les autres germes.",
+    PILLY, saisie=unique("+10³ UFC/mL", "10⁵ UFC/mL", "10⁶ UFC/mL", "10 UFC/mL")))
+
+# --- couverture 2026-12 (vague 6) ---
+C(Carte("iu-q-hom1", "161-14", "seuils", "Cystite de l’homme", "single", 6,
+    "Cystite de l’homme sans fièvre : durée de l’antibiotique ?",
+    ["7 jours"],
+    ["Brûlures", "Sans fièvre", "ECBU"],
+    "Durée",
+    "Signes urinaires sans fièvre chez l’homme : cystite, traitée comme une cystite à risque de complication. ECBU systématique, antibiotique différé et guidé par l’antibiogramme si possible, 7 jours, sans fluoroquinolone. Une fièvre fait parler de prostatite, traitée 14 jours (SPILF 2026).",
+    ("SPILF 2026 · Infections urinaires masculines communautaires", "https://medqual.fr/images/PRO/SLIDESHOW/2026-Synthese-reco-SPILF-IUMACA-VF.pdf"), saisie=unique("+7 jours", "1 jour", "14 jours", "21 jours")))
+C(Carte("iu-q-hom2", "161-14", "medicaments", "Cotrimoxazole", "single", 5,
+    "Prostatite, E. coli résistant aux fluoroquinolones : relais oral à bonne diffusion prostatique ?",
+    ["Cotrimoxazole"],
+    ["Sulfamide", "Alternative", "Prostate"],
+    "Traitement",
+    "En cas de résistance ou de contre-indication aux fluoroquinolones, le cotrimoxazole est l’alternative orale de choix (bonne diffusion prostatique).",
+    PILLY, saisie=unique("+Cotrimoxazole", "Amoxicilline", "Fosfomycine monodose", "Nitrofurantoïne")))
+
+# --- couverture 2026-12 (vague 8) ---
+C(Carte("iu-h-pna1", "161-11", "medicaments", "PNA : relais", "single", 5,
+    "PNA simple traitée par ceftriaxone : durée totale avec relais par β-lactamine orale ?",
+    ["10 jours"],
+    ["Antibiogramme", "Relais"],
+    "Durée",
+    "PNA simple : C3G parentérale ou fluoroquinolone en probabiliste, relais selon l’antibiogramme ; durée 7 jours si fluoroquinolone ou C3G parentérale tout du long, 10 jours avec relais par β-lactamine orale ou autre molécule.",
+    PILLY, saisie=unique("+10 jours", "3 jours", "5 jours", "21 jours")))
+
+# --- couverture 2026-12 (vague 9) ---
+C(Carte("iu-g-col1", "161-07", "methodologie", "Colonisation : exceptions", "multi", 5,
+    "Colonisation urinaire : situations où on la traite ?",
+    ["Grossesse", "Avant geste urologique invasif"],
+    ["Bactériurie", "Asymptomatique"],
+    "Conduite",
+    "La colonisation urinaire (bactériurie sans symptôme) ne se dépiste ni ne se traite, sauf chez la femme enceinte et avant un geste urologique invasif ; pas avant une prothèse de hanche, ni chez le sondé ou le sujet âgé.",
+    PILLY, saisie=multiple("+Grossesse", "+Avant geste urologique invasif", "Sujet âgé en EHPAD", "Patient sondé à demeure", "Avant prothèse de hanche")))
+C(Carte("iu-g-ger1", "161-02", "germes", "E. coli : résistances", "single", 6,
+    "E. coli urinaire communautaire : résistance à l’amoxicilline-acide clavulanique ?",
+    ["20 à 25 %"],
+    ["Antibiogramme", "Communautaire"],
+    "Résistances",
+    "E. coli communautaire : amoxicilline ≈ 50 % de résistance, amoxicilline-acide clavulanique 20-25 %, fluoroquinolones < 10 % en l’absence d’exposition récente, C3G < 5 % (BLSE), fosfomycine et nitrofurantoïne < 5 %.",
+    PILLY, saisie=unique("+20 à 25 %", "Moins de 3 %", "Environ 50 %", "Plus de 80 %")))
+
+# --- couverture 2026-12 (vague 12) ---
+C(Carte("iu-d-gro1", "161-15", "prises-en-charge", "Cystite gravidique", "single", 4,
+    "Cystite de la femme enceinte, germe sensible : première intention ?",
+    ["Amoxicilline"],
+    ["Antibiogramme", "Grossesse"],
+    "Choix",
+    "Chez la femme enceinte : toute colonisation ou cystite est traitée selon l’antibiogramme : amoxicilline en première intention, puis pivmécillinam, fosfomycine monodose… ; ECBU mensuel ; la PNA expose à l’accouchement prématuré, à hospitaliser.",
+    PILLY, saisie=unique("+Amoxicilline", "Fluoroquinolone", "Doxycycline", "Triméthoprime au 1er trimestre")))
+C(Carte("iu-d-gro2", "161-15", "complications", "PNA gravidique", "single", 5,
+    "Pyélonéphrite pendant la grossesse : complication obstétricale ?",
+    ["Accouchement prématuré"],
+    ["Contractions", "Terme"],
+    "Risque",
+    "La PNA gravidique expose à l’accouchement prématuré et au sepsis : hospitalisation, C3G parentérale.",
+    PILLY, saisie=unique("+Accouchement prématuré", "Placenta prævia", "Diabète gestationnel", "Grossesse prolongée")))
+C(Carte("iu-d-enf1", "161-19", "prises-en-charge", "PNA de l’enfant", "single", 4,
+    "PNA de l’enfant : durée totale de l’antibiothérapie ?",
+    ["10 jours"],
+    ["Relais", "C3G"],
+    "Durée",
+    "PNA de l’enfant : C3G parentérale (ou céfixime oral dans certaines formes simples après 3 mois), puis relais oral selon l’antibiogramme après 2-4 jours ; durée totale 10 jours ; aminoside en association si allergie ou avant 1 mois.",
+    SFP, saisie=unique("+10 jours", "3 jours", "21 jours", "6 semaines")))
+C(Carte("iu-d-enf2", "161-19", "prises-en-charge", "Céfixime chez l’enfant", "single", 5,
+    "PNA simple de l’enfant : âge minimal pour un traitement oral par céfixime d’emblée ?",
+    ["3 mois"],
+    ["Céphalosporine orale", "Nourrisson"],
+    "Âge",
+    "Avant 3 mois : voie parentérale ; après 3 mois, certaines formes simples peuvent être traitées par céfixime oral.",
+    SFP, saisie=unique("+3 mois", "1 an", "6 ans", "15 jours")))
+C(Carte("iu-d-cys1", "161-08", "maladies", "Cystite à risque de complication", "multi", 4,
+    "Cystite à risque de complication : facteurs ?",
+    ["Anomalie urinaire, grossesse, âge ≥ 75 ans ou fragile"],
+    ["Terrain", "Voies excrétrices"],
+    "Facteurs",
+    "Une infection urinaire est à risque de complication en cas d’anomalie de l’arbre urinaire, de grossesse, d’âge > 65 ans avec ≥ 3 critères de fragilité ou ≥ 75 ans, d’immunodépression grave, d’insuffisance rénale sévère (DFG < 30). Le sexe masculin définit l’IU masculine. Cystite simple : sans fièvre ni douleur lombaire, fosfomycine en dose unique.",
+    PILLY, saisie=multiple("+Grossesse", "+Insuffisance rénale sévère", "+Immunodépression grave", "Diabète de type 2 équilibré", "Âge de 40 ans")))
+C(Carte("iu-d-cys2", "161-08", "maladies", "Cystite simple", "single", 5,
+    "Cystite aiguë : symptôme qui la fait sortir du cadre simple ?",
+    ["Fièvre"],
+    ["Parenchyme", "Haut appareil"],
+    "Bascule",
+    "La cystite est sans fièvre ni douleur lombaire ; la fièvre signe une atteinte parenchymateuse (PNA, prostatite).",
+    PILLY, saisie=unique("+Fièvre", "Pollakiurie", "Brûlures mictionnelles", "Hématurie macroscopique")))
+C(Carte("iu-d-pna1", "161-09", "imagerie", "Échographie dans la PNA", "single", 4,
+    "PNA à risque de complication : délai de l’échographie ?",
+    ["Dans les 24 h"],
+    ["Obstacle", "Drainage"],
+    "Délai",
+    "PNA : fièvre, douleur de la fosse lombaire unilatérale spontanée, signes de cystite inconstants ; ECBU systématique. PNA simple : échographie si hyperalgique ; à risque de complication : échographie dans les 24 h ; grave : uroscanner ou échographie en urgence, à la recherche d’un obstacle ou d’une indication de drainage chirurgical.",
+    PILLY, saisie=unique("+Dans les 24 h", "Après 7 jours", "À la fin du traitement", "À un mois")))
+C(Carte("iu-d-pna2", "161-09", "imagerie", "PNA simple", "single", 5,
+    "PNA simple non hyperalgique : imagerie ?",
+    ["Non"],
+    ["Échographie", "Douleur"],
+    "Indication",
+    "PNA simple : pas d’imagerie d’emblée, sauf forme hyperalgique ; échographie si évolution défavorable à 72 h.",
+    PILLY, saisie=unique("+Non", "Uroscanner en urgence", "Urographie intraveineuse", "IRM rénale")))
+C(Carte("iu-d-bu1", "161-05", "biologie", "Nitrites de la BU", "single", 4,
+    "BU : nitrites négatifs malgré infection : germe possible ?",
+    ["Staphylocoque saprophyticus"],
+    ["Nitrate réductase", "Gram positif"],
+    "Enzyme",
+    "La BU détecte les leucocytes et les nitrites (bactéries à nitrate réductase : entérobactéries). Faux négatifs des nitrites : staphylocoque, entérocoque, Pseudomonas, urines diluées. La BU a une bonne valeur prédictive négative chez la femme symptomatique : négative, elle rend l’infection très improbable. La BU suffit pour la cystite simple.",
+    PILLY, saisie=unique("+Staphylocoque saprophyticus", "Escherichia coli", "Klebsiella pneumoniae", "Proteus mirabilis")))
+C(Carte("iu-d-bu2", "161-05", "biologie", "BU négative", "single", 5,
+    "BU négative chez une femme symptomatique : conclusion ?",
+    ["Infection très improbable"],
+    ["Valeur prédictive", "Négative"],
+    "Interprétation",
+    "Chez la femme symptomatique, la BU a une bonne valeur prédictive négative ; ce n’est pas le cas chez l’homme.",
+    PILLY, saisie=unique("+Infection très improbable", "Infection confirmée à germe atypique", "ECBU de confirmation indispensable", "Pyélonéphrite à évoquer")))
+
+# --- couverture 2026-12 (vague 13) ---
+C(Carte("iu-b-rec1", "161-21", "prises-en-charge", "Cystites récidivantes : épisode", "single", 4,
+    "Cystite récidivante : traitement de chaque épisode ?",
+    ["Comme une cystite simple"],
+    ["Auto-traitement", "Fosfomycine"],
+    "Curatif",
+    "Cystites récidivantes : chaque épisode est traité comme une cystite simple, éventuellement en auto-traitement après ECBU initial. Préventif : hydratation, mictions non retenues, régularisation du transit, œstrogènes locaux après la ménopause ; antibioprophylaxie si au moins 1 épisode par mois malgré ces mesures (post-coïtale si rythmés par les rapports).",
+    PILLY, saisie=unique("+Comme une cystite simple", "Comme une pyélonéphrite", "Antibiotique 3 semaines", "Pas de traitement")))
+C(Carte("iu-b-rec2", "161-21", "prises-en-charge", "Antibioprophylaxie des cystites", "single", 5,
+    "Cystites récidivantes : seuil d’antibioprophylaxie ?",
+    ["Au moins 1 épisode par mois"],
+    ["Mesures préventives", "Post-coïtale"],
+    "Seuil",
+    "Antibioprophylaxie si au moins 1 épisode par mois malgré les mesures non médicamenteuses ; post-coïtale si les épisodes suivent les rapports.",
+    HAS, saisie=unique("+Au moins 1 épisode par mois", "Dès le 2e épisode dans l’année", "Après 10 épisodes", "Dès le 1er épisode")))
+
+# --- couverture 2026-12 (vague 14) ---
+C(Carte("iu-n-ex2", "161-04", "imagerie", "IU : examens de deuxième intention", "multiple", 5,
+    "Infection urinaire : imagerie de deuxième intention si ?",
+    ["Échec à 72 h", "PNA à risque", "Cystites récidivantes atypiques"],
+    ["Abcès", "Obstacle"],
+    "Indications",
+    "Deuxième intention : évolution défavorable à 72 h (uroscanner : obstacle, abcès), cystites récidivantes avec anomalie clinique, IU masculine récidivante (rechercher une cause prostatique), consultation urologique.",
+    PILLY, saisie=multiple("+Échec à 72 h", "+PNA à risque", "+Cystites récidivantes atypiques", "Cystite simple", "Colonisation de la femme enceinte")))
+C(Carte("iu-n-ex3", "161-04", "imagerie", "PNA qui traîne", "single", 5,
+    "PNA encore fébrile à 72 h : examen ?",
+    ["Uroscanner"],
+    ["Abcès", "Obstacle"],
+    "Examen",
+    "PNA avec évolution défavorable à 72 h : uroscanner pour rechercher un abcès ou un obstacle, et ECBU de contrôle.",
+    PILLY, saisie=unique("+Uroscanner", "Cystoscopie", "Urographie intraveineuse", "Radiographie de l’abdomen")))
+
+# --- couverture 2026-12 (vague 16) ---
+C(Carte("iu-r-ecbu1", "161-18", "biologie", "ECBU chez l’enfant", "match", 5,
+    "Associer situation et mode de recueil d’urines",
+    ["Associer"],
+    ["Propre", "Poche"],
+    "Prélèvement",
+    "Enfant continent : mi-jet ; nourrisson non propre : sondage urinaire ou ponction sus-pubienne, éventuellement mi-jet guidé chez le grand nourrisson ; poche à éviter, sauf à la rigueur si BU négative pour l’exclure ; hémocultures si gravité.",
+    SFP, saisie=appariement(("Enfant continent", "Mi-jet"), ("Nourrisson fébrile", "Sondage"), ("Poche avec BU négative", "Infection exclue"))))
+
+# --- couverture 2026-12 (vague 18) ---
+C(Carte("iu-o-rec1", "161-20", "imagerie", "Cystites récidivantes : explorations", "unique", 3,
+    "Cystites récidivantes, femme jeune, examen normal : exploration ?",
+    ["Pas d’exploration systématique"],
+    ["Bilan", "Urologue"],
+    "Explorations",
+    "Pas d’exploration systématique chez la femme non ménopausée sans anomalie clinique. Explorations (échographie, avis urologique, uroscanner, cystoscopie) si anomalie de l’examen, ménopause avec signes urologiques, hématurie, germe inhabituel ou pyélonéphrites.",
+    PILLY, saisie=unique("+Pas d’exploration systématique", "Uroscanner d’emblée", "Cystoscopie à chaque épisode", "Bilan urodynamique de principe")))
+C(Carte("iu-o-rec2", "161-20", "imagerie", "Cystites récidivantes : quand explorer ?", "multiple", 4,
+    "Cystites récidivantes : situations justifiant une exploration ?",
+    ["Anomalie de l’examen clinique", "Ménopause avec signes urologiques", "Germe inhabituel", "Hématurie persistante"],
+    ["Échographie", "Urologue"],
+    "Indications",
+    "Explorer (échographie, avis urologique, uroscanner, cystoscopie selon le cas) si anomalie de l’examen, ménopause avec signes urologiques, germe inhabituel (Proteus : lithiase), hématurie persistante, pyélonéphrites récidivantes.",
+    HAS, saisie=multiple("+Anomalie de l’examen clinique", "+Ménopause avec signes urologiques", "+Germe inhabituel", "+Hématurie persistante", "Rapports sexuels déclencheurs", "Femme de 25 ans sans anomalie")))
+
+# --- couverture 2026-12 (vague 19) ---
+C(Carte("iu-i-pnc1", "161-12", "prises-en-charge", "PNA à risque de complication", "multiple", 4,
+    "PNA à risque de complication sans gravité : prise en charge ?",
+    ["ECBU avant antibiotique", "Créatininémie", "Uro-scanner dans les 24 heures", "Ambulatoire si suivi possible"],
+    ["Échographie", "Hospitalisation"],
+    "PNA",
+    "PNA à risque de complication : ECBU, hémocultures selon le cas, créatininémie, uro-scanner (ou échographie si contre-indication) dans les 24 h ; traitement ambulatoire possible ; hospitalisation si gravité, impossibilité de suivi ou de traitement oral. C3G ou fluoroquinolone, 10 à 14 jours.",
+    PNA, saisie=multiple("+ECBU avant antibiotique", "+Créatininémie", "+Uro-scanner dans les 24 heures", "+Ambulatoire si suivi possible", "Antibiothérapie de 3 jours", "Pas d’imagerie si apyrexie à 48 heures")))
+
+# --- couverture 2026-12 (vague 22) ---
+C(Carte("iu-c-hom1", "161-14", "medicaments", "IU masculine documentée", "multiple", 3,
+    "Prostatite aiguë : molécules à bonne diffusion prostatique ?",
+    ["Fluoroquinolone", "Cotrimoxazole"],
+    ["Prostate", "Diffusion"],
+    "Choix",
+    "Fluoroquinolone ou cotrimoxazole, de bonne diffusion prostatique : traitement de référence d’une prostatite à germe sensible, 14 jours. Les molécules qui restent dans l’urine (nitrofurantoïne, fosfomycine en dose unique) sont réservées à la cystite.",
+    ("SPILF 2026 · Infections urinaires masculines communautaires", "https://medqual.fr/images/PRO/SLIDESHOW/2026-Synthese-reco-SPILF-IUMACA-VF.pdf"), saisie=multiple("+Fluoroquinolone", "+Cotrimoxazole", "Amoxicilline-acide clavulanique", "Fosfomycine-trométamol", "Nitrofurantoïne")))
+C(Carte("iu-c-hom2", "161-14", "medicaments", "Durée de l’IU masculine", "match", 3,
+    "Infection urinaire de l’homme et durée d’antibiotique : appariez.",
+    ["Appariement"],
+    ["Prostate", "Durée"],
+    "Durées",
+    "SPILF 2026 : cystite sans fièvre, 7 jours ; orchi-épididymite à germe urinaire, 10 jours ; prostatite aiguë, 14 jours. Pyélonéphrite de l’homme : 7 jours si fluoroquinolone, cotrimoxazole ou bêta-lactamine injectable, 10 jours sinon.",
+    ("SPILF 2026 · Infections urinaires masculines communautaires", "https://medqual.fr/images/PRO/SLIDESHOW/2026-Synthese-reco-SPILF-IUMACA-VF.pdf"), saisie=appariement(("Cystite sans fièvre", "7 jours"), ("Orchi-épididymite", "10 jours"), ("Prostatite aiguë", "14 jours"))))
+C(Carte("iu-c-enf1", "161-22", "sante-publique", "IU de l’enfant", "truefalse", 3,
+    "Pyélonéphrite de l’enfant : sexe, germe, reflux, vrai ou faux ?",
+    ["Vrai/Faux"],
+    ["Nourrisson", "Uropathie"],
+    "Épidémiologie",
+    "Avant 1 an elle touche davantage les garçons (surtout non circoncis), puis surtout les filles ; E. coli dans plus de 80 % ; facteurs : uropathie malformative, reflux vésico-urétéral, dysfonction vésicale, constipation.",
+    SFP, saisie=vrai_faux("V Garçons plus touchés avant 1 an | Filles plus touchées avant 1 an", "V E. coli dans plus de 80 % | E. coli dans moins de 20 %", "V Reflux vésico-urétéral favorisant | Reflux vésico-urétéral protecteur")))
+
+# --- couverture 2026-12 (vague 24) ---
+C(Carte("iu-n2-col1", "161-07", "maladies", "Colonisation urinaire", "truefalse", 3,
+    "Colonisation urinaire : vrai ou faux ?",
+    ["Vrai/Faux"],
+    ["Urine", "Sans symptôme"],
+    "Bactériurie",
+    "Colonisation = micro-organisme dans l’urine sans manifestation clinique, quelle que soit la leucocyturie (qui n’entre pas dans la définition). On ne la dépiste et ne la traite pas, sauf chez la femme enceinte et avant une chirurgie urologique invasive ; pas avant une prothèse de hanche.",
+    PILLY, saisie=vrai_faux("V Leucocyturie hors définition | Leucocyturie indispensable à la définition", "V Traitée chez la femme enceinte | Traitée chez le diabétique", "V Pas de dépistage avant prothèse de hanche | Dépistage avant prothèse de hanche")))
+C(Carte("iu-n2-enf1", "161-17", "signes", "Infection urinaire du nourrisson", "unique", 2,
+    "Nourrisson, BU positive sur poche : suite ?",
+    ["ECBU par sondage"],
+    ["Urine", "Nourrisson"],
+    "Prélèvement",
+    "La poche collectrice est utile pour la BU (bonne valeur négative) mais trop souvent contaminée pour l’ECBU : prélever l’ECBU de façon fiable (sondage, mi-jet ou ponction sus-pubienne). Signes trompeurs : fièvre isolée, troubles digestifs, cassure pondérale, ictère chez le nouveau-né.",
+    SFP, saisie=unique("+ECBU par sondage", "ECBU sur la même poche", "Antibiothérapie sans ECBU", "Échographie rénale d’emblée")))
+
+# --- couverture 2026-12 (vague 25) ---
+C(Carte("iu-q2-res1", "161-02", "germes", "Résistances d’E. coli communautaire", "match", 4,
+    "Antibiotique et résistance d’E. coli communautaire : appariez.",
+    ["Appariement"],
+    ["Urine", "Antibiogramme"],
+    "Épidémiologie",
+    "E. coli cause 70 à 95 % des IU communautaires. Amoxicilline : ≈ 50 % de résistance ; cotrimoxazole ≈ 20 % ; fluoroquinolones < 10 % en l’absence d’exposition récente ; fosfomycine et nitrofurantoïne actives sur plus de 95 %. BLSE : quelques %.",
+    PILLY, saisie=appariement(("Amoxicilline", "Résistance ≈ 50 %"), ("Cotrimoxazole", "Résistance ≈ 20 %"), ("Fosfomycine", "Active sur > 95 %"))))
+C(Carte("iu-q2-ris1", "161-01", "etiologies", "IU à risque de complication", "multiple", 3,
+    "Facteurs de risque de complication d’une infection urinaire ?",
+    ["Anomalie de l’arbre urinaire", "Grossesse", "Âge > 75 ans", "Clairance < 30 mL/min"],
+    ["Urine", "Terrain"],
+    "Terrain",
+    "IU à risque de complication : anomalie organique ou fonctionnelle de l’arbre urinaire, sexe masculin, grossesse, sujet > 75 ans (ou > 65 ans fragile), immunodépression grave, insuffisance rénale sévère (clairance < 30 mL/min). Le diabète n’en fait plus partie.",
+    PILLY, saisie=multiple("+Anomalie de l’arbre urinaire", "+Grossesse", "+Âge > 75 ans", "+Clairance < 30 mL/min", "Diabète équilibré", "Ménopause")))
+
+# --- couverture 2026-12 (vague 26) ---
+C(Carte("iu-r2-ecb1", "161-06", "biologie", "ECBU : seuils", "truefalse", 3,
+    "Interprétation de l’ECBU : vrai ou faux ?",
+    ["Vrai/Faux"],
+    ["Urine", "Culture"],
+    "Seuils",
+    "Leucocyturie significative ≥ 10⁴/mL. Bactériurie : ≥ 10³ UFC/mL pour E. coli et S. saprophyticus (cystite), ≥ 10⁴ chez l’homme selon les germes. Plusieurs germes : contamination probable, refaire. Transport < 2 h ou conservation à 4 °C.",
+    PILLY, saisie=vrai_faux("V Leucocyturie ≥ 10⁴/mL | Leucocyturie ≥ 10⁷/mL", "V E. coli en cystite : ≥ 10³ UFC/mL | E. coli en cystite : ≥ 10⁷ UFC/mL", "V Plusieurs germes : contamination probable | Plusieurs germes : infection grave")))
+C(Carte("iu-r2-rec1", "161-10", "prises-en-charge", "Cystites récidivantes : prévention", "multiple", 3,
+    "Prévention des cystites récidivantes ?",
+    ["Apports hydriques suffisants", "Mictions non retenues", "Lutte contre la constipation", "Antibioprophylaxie si échec"],
+    ["Femme", "Récidive"],
+    "Récidives",
+    "Cystite simple : fosfomycine-trométamol dose unique (ou pivmécillinam). Récidivante (≥ 4/an) : mesures hygiéno-diététiques (boissons, mictions régulières et post-coïtales, régularisation du transit), canneberge possible, œstrogènes locaux après la ménopause, antibioprophylaxie si échec, en pesant les effets indésirables. Vérifier l’actualisation SPILF en cours.",
+    PILLY, saisie=multiple("+Apports hydriques suffisants", "+Mictions non retenues", "+Lutte contre la constipation", "+Antibioprophylaxie si échec", "Toilette intime antiseptique quotidienne", "ECBU de contrôle mensuel")))
+
+# --- couverture 2026-12 (vague 29) ---
+C(Carte("iu-w2-2nd1", "161-04", "imagerie", "Infection urinaire : examens de 2e intention", "match", 3,
+    "Associer chaque situation d’infection urinaire à l’examen de 2e intention.",
+    ["Appariement"],
+    ["Rein", "Urines"],
+    "Deuxième intention",
+    "Examens de deuxième intention : PNA avec évolution défavorable à 72 h → uroscanner pour rechercher un abcès ou un obstacle. Infection urinaire masculine récidivante → rechercher une cause prostatique, échographie, consultation urologique, débitmétrie (une sténose urétrale). Cystites récidivantes : bilan seulement si atypie.",
+    PILLY, saisie=appariement(("PNA sans amélioration à 72 h", "Uroscanner"), ("Infection masculine récidivante", "Avis urologique"), ("Dysurie et jet faible", "Débitmétrie"))))
+C(Carte("iu-w2-rec1", "161-21", "prises-en-charge", "Cystites récidivantes", "truefalse", 3,
+    "Cystites récidivantes : vrai ou faux ?",
+    ["Vrai/Faux"],
+    ["Femme", "Récidive"],
+    "Prévention",
+    "Cystites récidivantes (≥ 4 par an) : curatif identique à une cystite simple, éventuellement en auto-traitement après ECBU initial. Préventif : hydratation, mictions non retenues, régularisation du transit, œstrogènes locaux après la ménopause, canneberge ; antibioprophylaxie (fosfomycine hebdomadaire, triméthoprime) en dernier recours ou post-coïtale.",
+    PILLY, saisie=vrai_faux("V Auto-traitement possible | Auto-traitement contre-indiqué", "V Œstrogènes locaux après la ménopause | Œstrogènes locaux contre-indiqués", "V Antibioprophylaxie en dernier recours | Antibioprophylaxie en première ligne")))
+
+# --- couverture 2026-12 (vague 32) ---
+C(Carte("iu-z2-hom1", "161-14", "medicaments", "Molécules non adaptées à la prostatite", "multiple", 2,
+    "Prostatite aiguë probable : antibiotiques à ne pas choisir d’emblée ?",
+    ["Fosfomycine en dose unique", "Nitrofurantoïne", "Amoxicilline-acide clavulanique"],
+    ["Prostate", "Urine"],
+    "Diffusion",
+    "Prostatite aiguë : céphalosporine de 3e génération injectable, ou fluoroquinolone si pas de prise dans les 6 mois, puis relais selon l’antibiogramme, 14 jours au total. La nitrofurantoïne et la fosfomycine en dose unique ne traitent que la cystite.",
+    ("SPILF 2026 · Infections urinaires masculines communautaires", "https://medqual.fr/images/PRO/SLIDESHOW/2026-Synthese-reco-SPILF-IUMACA-VF.pdf"), saisie=multiple("+Fosfomycine en dose unique", "+Nitrofurantoïne", "+Amoxicilline-acide clavulanique", "Ceftriaxone", "Lévofloxacine")))
+
+# --- couverture 2026-12 (vague 33) ---
+C(Carte("iu-a3-bu1", "161-17", "biologie", "Bandelette urinaire chez le nourrisson", "truefalse", 2,
+    "Infection urinaire du nourrisson, prélèvements : vrai ou faux ?",
+    ["Vrai/Faux"],
+    ["Fièvre", "Nourrisson"],
+    "Prélèvement",
+    "Infection urinaire du nourrisson : fièvre isolée, troubles digestifs, refus du biberon, stagnation pondérale, voire ictère chez le nouveau-né. BU (bonne valeur négative) ; la poche collectrice est utile pour la BU mais trop contaminée pour l’ECBU, qui doit être prélevé de façon fiable (sondage ou milieu de jet).",
+    SFP, saisie=vrai_faux("V BU sur poche acceptable | BU par ponction obligatoire", "V ECBU par sondage ou milieu de jet | ECBU sur poche fiable", "V Stagnation pondérale possible | Toujours une fièvre élevée")))
+
+# --- couverture 2026-12 (vague 34) ---
+C(Carte("iu-b3-pna1", "161-11", "imagerie", "PNA simple : imagerie", "unique", 2,
+    "Pyélonéphrite simple : indication d’une échographie dans les 24 h ?",
+    ["Forme hyperalgique"],
+    ["Rein", "Fièvre"],
+    "Indication",
+    "PNA simple sans gravité : ECBU puis C3G parentérale ou fluoroquinolone ; relais oral selon antibiogramme ; durée 7 jours (fluoroquinolone ou β-lactamine injectable), 10 jours si autre molécule ; C3G parentérale tout du long possible ; échographie si hyperalgique (dans les 24 h) ou si évolution défavorable.",
+    PNA, saisie=unique("+Forme hyperalgique", "Premier épisode typique", "Femme de moins de 65 ans", "Fièvre inférieure à 39 °C")))
+
+# --- couverture 2026-12 (vague 35) ---
+C(Carte("iu-c3-fq1", "161-02", "germes", "E. coli urinaire : résistance aux FQ", "unique", 2,
+    "E. coli urinaire communautaire sans exposition récente : résistance aux fluoroquinolones ?",
+    ["Moins de 10 %"],
+    ["Cystite", "Antibiogramme"],
+    "Taux",
+    "Résistance d’E. coli dans les infections urinaires communautaires : amoxicilline ≈ 50 %, amoxicilline-acide clavulanique 20-25 %, cotrimoxazole ≈ 20 %, fluoroquinolones < 10 % en l’absence d’exposition récente (plus si traitement par quinolone dans les 6 mois), C3G et entérobactéries BLSE quelques %, fosfomycine et nitrofurantoïne < 5 %.",
+    PILLY, saisie=unique("+Moins de 10 %", "Environ 50 %", "Environ 30 à 40 % des souches", "Plus de 70 % des souches")))
+C(Carte("iu-c3-ent1", "161-02", "germes", "IU à risque : germes plus fréquents", "multiple", 2,
+    "IU à risque de complication ou associée aux soins : germes plus fréquents ?",
+    ["Entérocoques", "Pseudomonas aeruginosa", "Entérobactéries BLSE"],
+    ["Sonde", "Hospitalisation"],
+    "Germes",
+    "IU à risque de complication ou associée aux soins : E. coli reste majoritaire, mais plus d’entérocoques, de Klebsiella, Proteus, Pseudomonas et d’entérobactéries BLSE ; adapter l’antibiothérapie à l’antibiogramme ; S. saprophyticus concerne surtout la cystite de la femme jeune.",
+    PILLY, saisie=multiple("+Entérocoques", "+Pseudomonas aeruginosa", "+Entérobactéries BLSE", "Streptococcus pneumoniae", "Haemophilus influenzae")))
+C(Carte("iu-c3-blse1", "161-02", "germes", "BLSE en ville : fréquence", "vrai_faux", 2,
+    "Entérobactéries BLSE dans les IU communautaires : vrai ou faux ?",
+    ["Vrai/Faux"],
+    ["Cystite", "Résistance"],
+    "Fréquence",
+    "Entérobactéries productrices de BLSE dans les infections urinaires communautaires : quelques % (≈ 3-5 %), plus si antibiothérapie récente, hospitalisation, voyage en zone d’endémie ou institution ; la fosfomycine-trométamol reste active sur la majorité des souches.",
+    PILLY, saisie=vrai_faux("V Quelques % des souches | Plus de la moitié des souches", "V Plus fréquentes après antibiothérapie récente | Plus rares après antibiothérapie récente", "F Fosfomycine inactive sur la plupart | Fosfomycine active sur la plupart")))
+C(Carte("iu-c3-epi1", "161-01", "sante-publique", "IU de la femme : fréquence", "unique", 1,
+    "Proportion de femmes ayant au moins une infection urinaire dans leur vie ?",
+    ["Environ une sur deux"],
+    ["Femme", "Épidémiologie"],
+    "Proportion",
+    "Épidémiologie : les infections urinaires sont très fréquentes chez la femme (environ une femme sur deux en fera au moins une dans sa vie), avec deux pics (début de l’activité sexuelle, ménopause) ; chez l’homme, elles augmentent avec l’âge et la pathologie prostatique.",
+    PILLY, saisie=unique("+Environ une sur deux", "Environ une sur vingt", "Environ une sur cent", "Plus de 95 %")))
+
+# --- couverture 2026-12 (vague 36) ---
+C(Carte("iu-d3-2e1", "161-04", "imagerie", "IU : 2e intention", "match", 2,
+    "Situation d’infection urinaire et examen : appariez.",
+    ["Appariement"],
+    ["Urine", "Infection"],
+    "Examens",
+    "Examens de deuxième intention : PNA avec évolution défavorable à 72 h → uroscanner pour rechercher un abcès ou un obstacle ; cystites récidivantes de la femme : bilan seulement si atypie ; IU masculine récidivante : rechercher une cause prostatique, une sténose urétrale (débitmétrie, échographie avec résidu, urétrocystoscopie) et ECBU de contrôle.",
+    PILLY, saisie=appariement(("PNA fébrile à 72 h", "Uroscanner"), ("IU masculine récidivante", "Débitmétrie et résidu"), ("Cystite récidivante sans atypie", "Pas de bilan"), ("Suspicion de sténose urétrale", "Urétrocystoscopie"))))
+
+# --- couverture 2026-12 (vague 39) ---
+C(Carte("iu-g3-hom1", "161-14", "biologie", "Infection urinaire masculine : examens", "multiple", 2,
+    "Infection urinaire masculine fébrile : examens initiaux ?",
+    ["ECBU", "Hémocultures si fièvre", "Échographie si rétention"],
+    ["Prostate", "Urine"],
+    "Examens",
+    "Infection urinaire masculine : ECBU systématique avant antibiotique ; hémocultures si fièvre ; échographie des voies urinaires par voie sus-pubienne en urgence si douleur lombaire, rétention, sepsis (rechercher un obstacle, un abcès) ; PSA inutile en phase aiguë (faussement élevé) ; toucher rectal prudent.",
+    PILLY, saisie=multiple("+ECBU", "+Hémocultures si fièvre", "+Échographie si rétention", "PSA en phase aiguë", "Biopsie prostatique en urgence")))
+
+# --- couverture 2026-12 (vague 41) ---
+C(Carte("iu-i3-def1", "161-01", "maladies", "Infections urinaires à risque de complication", "multiple", 2,
+    "Cystite : terrains qui la classent à risque de complication ?",
+    ["Anomalie de l’arbre urinaire", "Sexe masculin", "Insuffisance rénale sévère"],
+    ["Urines", "Risque"],
+    "Complication",
+    "Facteurs de risque de complication : anomalie de l’arbre urinaire, sexe masculin, grossesse, sujet âgé fragile ou > 75 ans, immunodépression grave, insuffisance rénale sévère (DFG < 30) ; le diabète n’en fait plus partie ; chez la femme, l’urètre court et le début de l’activité sexuelle favorisent les cystites (environ une femme sur deux en fera au moins une).",
+    PILLY, saisie=multiple("+Anomalie de l’arbre urinaire", "+Sexe masculin", "+Insuffisance rénale sévère", "Diabète équilibré", "Âge de 30 ans")))
+
+# --- couverture 2026-12 (vague 43) ---
+C(Carte("iu-k3-col1", "161-07", "maladies", "Colonisation urinaire", "truefalse", 2,
+    "Bactériurie sans symptôme, quand traiter : vrai ou faux ?",
+    ["Vrai/Faux"],
+    ["Urine", "Bactérie"],
+    "Colonisation",
+    "Colonisation = micro-organisme dans l’urine sans manifestation clinique, quelle que soit la leucocyturie ; pas de dépistage ni de traitement, sauf avant un geste urologique invasif et chez la femme enceinte ; pas de traitement avant une chirurgie orthopédique.",
+    PILLY, saisie=vrai_faux("V Quelle que soit la leucocyturie | Seulement sans leucocyturie", "V Traitée avant une chirurgie urologique invasive | Traitée avant une chirurgie orthopédique", "F Traitée avant une prothèse de hanche | Non traitée avant une prothèse de hanche")))
+
+# --- couverture 2026-12 (vague 44) ---
+C(Carte("iu-l3-hom1", "161-14", "medicaments", "Infection urinaire masculine : traitement", "truefalse", 2,
+    "Traitement de l’infection urinaire masculine : vrai ou faux ?",
+    ["Vrai/Faux"],
+    ["Homme", "Urine"],
+    "Traitement",
+    "IU masculine : fluoroquinolone (bonne diffusion prostatique) traitement de référence de l’IU documentée sensible, 14 jours (7 jours possible si pauci-symptomatique avec fluoroquinolone) ; le cotrimoxazole est l’alternative orale de choix en cas de résistance ou de contre-indication aux fluoroquinolones ; les traitements courts ne conviennent pas ; échographie des voies urinaires par voie sus-pubienne en urgence si douleur lombaire, rétention ou sepsis.",
+    PILLY, saisie=vrai_faux("V Fluoroquinolone : bonne diffusion prostatique | Fluoroquinolone : mauvaise diffusion prostatique", "V Cotrimoxazole : alternative orale | Amoxicilline-acide clavulanique : alternative orale de choix", "F Traitement court de 3 jours adapté | Traitement court inadapté")))
+
+# --- couverture 2026-12 (vague 51) ---
+C(Carte("iu-s3-c3g1", "161-11", "medicaments", "PNA simple : C3G", "truefalse", 2,
+    "PNA simple traitée par C3G parentérale : modalités, vrai ou faux ?",
+    ["Vrai/Faux"],
+    ["Rein", "Injection"],
+    "Modalités",
+    "PNA simple sans gravité : probabiliste par C3G parentérale (ceftriaxone) ou fluoroquinolone ; une C3G parentérale tout du long est possible : durée totale de 7 jours, comme pour une fluoroquinolone ; relais oral adapté à l’antibiogramme sinon, durée 10 jours ; réévaluation et imagerie si évolution défavorable à 72 h.",
+    PILLY, saisie=vrai_faux("V C3G parentérale possible tout du long | C3G parentérale interdite au-delà de 48 h", "V Réévaluation si évolution défavorable à 72 h | Réévaluation inutile à 72 h", "V 7 jours si C3G parentérale tout du long | 21 jours si C3G parentérale tout du long")))
+C(Carte("iu-s3-smx1", "161-14", "medicaments", "IU masculine sans fluoroquinolone", "unique", 2,
+    "Prostatite aiguë, fluoroquinolone contre-indiquée, germe sensible : relais oral ?",
+    ["Cotrimoxazole"],
+    ["Homme", "Urines"],
+    "Relais",
+    "Prostatite aiguë : fluoroquinolone ou cotrimoxazole, de bonne diffusion prostatique, 14 jours au total ; le cotrimoxazole remplace la fluoroquinolone contre-indiquée. Échographie par voie sus-pubienne en urgence si une rétention est suspectée.",
+    PILLY, saisie=unique("+Cotrimoxazole", "Amoxicilline-acide clavulanique", "Fosfomycine-trométamol monodose", "Nitrofurantoïne")))
+C(Carte("iu-s3-gro1", "161-15", "medicaments", "Cystite gravidique : probabiliste", "unique", 2,
+    "Cystite de la femme enceinte : antibiothérapie probabiliste de première intention ?",
+    ["Fosfomycine monodose"],
+    ["Grossesse", "Urines"],
+    "Probabiliste",
+    "Chez la femme enceinte : colonisation et cystite sont traitées ; cystite : fosfomycine monodose en probabiliste puis adaptation selon l’antibiogramme (amoxicilline si sensible) ; ECBU de contrôle et mensuel jusqu’à l’accouchement ; pyélonéphrite à hospitaliser.",
+    PILLY, saisie=unique("+Fosfomycine monodose", "Ciprofloxacine pendant 3 jours", "Cotrimoxazole pendant 5 jours", "Doxycycline pendant 7 jours")))
+C(Carte("iu-s3-age1", "161-16", "maladies", "Cystite de la femme de 70 ans", "unique", 2,
+    "Cystite d’une femme de {66-74} ans sans critère de fragilité : catégorie ?",
+    ["Cystite simple"],
+    ["Âge", "Vessie"],
+    "Catégorie",
+    "Chez la personne âgée : une femme de plus de 65 ans fragile (au moins 3 critères de Fried) ou de plus de 75 ans a une cystite à risque de complication : pas de traitement court probabiliste comme la cystite simple ; signes atypiques (confusion, chute, perte d’autonomie) ; bactériurie asymptomatique non traitée.",
+    PILLY, saisie=unique("+Cystite simple", "Cystite à risque de complication", "Cystite grave", "Cystite récidivante")))
+C(Carte("iu-s3-rel1", "161-19", "medicaments", "PNA de l’enfant : relais oral", "unique", 2,
+    "PNA de l’enfant sous C3G parentérale : moment du relais oral ?",
+    ["Après 2 à 4 jours, selon l’antibiogramme"],
+    ["Enfant", "Rein"],
+    "Relais",
+    "Infection urinaire de l’enfant : PNA traitée par C3G parentérale puis relais oral selon l’antibiogramme après 2-4 jours (durée totale 10 jours) ; certaines formes simples peuvent être traitées par céfixime oral d’emblée ; cystite : antibiothérapie orale courte.",
+    SFP, saisie=unique("+Après 2 à 4 jours, selon l’antibiogramme", "Après la première injection, sans antibiogramme", "Après 14 jours de traitement IV exclusif", "Aucun relais oral : traitement IV complet")))
+C(Carte("iu-s3-ecbu1", "161-09", "biologie", "PNA : examen systématique", "unique", 2,
+    "Pyélonéphrite aiguë : examen systématique quelle que soit la forme ?",
+    ["ECBU avec antibiogramme"],
+    ["Rein", "Urines"],
+    "Examen",
+    "Diagnostic de PNA : fièvre, douleur de la fosse lombaire unilatérale spontanée ou provoquée, signes de cystite ; ECBU systématique avec antibiogramme ; PNA à risque de complication : imagerie (uroscanner) dans les 24 h à la recherche d’un obstacle ou d’indication de drainage chirurgical ; PNA simple : imagerie (uroscanner) si évolution défavorable à 72 h.",
+    PILLY, saisie=unique("+ECBU avec antibiogramme", "Hémocultures en série", "Uroscanner injecté", "Échographie rénale et vésicale")))
+
+# --- couverture 2026-12 (vague 52) ---
+C(Carte("iu-t3-kt1", "161-13", "prises-en-charge", "IU masculine et rétention", "unique", 2,
+    "IU masculine fébrile avec rétention aiguë d’urine : drainage préféré ?",
+    ["Cathéter sus-pubien"],
+    ["Homme", "Vessie"],
+    "Drainage",
+    "IU masculine : atteinte prostatique possible, voire rétention ; ECBU, hémocultures, échographie ; rétention : drainage de préférence par cathéter sus-pubien ; une pyélonéphrite sur obstacle impose un drainage urgent ; choc septique : antibiothérapie élargie selon les facteurs de risque.",
+    PILLY, saisie=unique("+Cathéter sus-pubien", "Sonde urinaire à demeure prolongée", "Aucun drainage, antibiotiques seuls", "Néphrostomie bilatérale")))
+C(Carte("iu-t3-poc1", "161-17", "biologie", "Poche collectrice : intérêt", "unique", 2,
+    "Nourrisson non propre : intérêt de la bandelette sur poche collectrice ?",
+    ["Bonne valeur prédictive négative"],
+    ["Nourrisson", "Urines"],
+    "Intérêt",
+    "Infection urinaire de l’enfant : fièvre isolée, troubles digestifs, voire un ictère chez le nouveau-né ; la BU a une bonne valeur négative ; la poche collectrice est utile pour la BU mais trop contaminée pour l’ECBU : l’ECBU doit être prélevé de façon fiable (sondage, ponction sus-pubienne, mi-jet).",
+    SFP, saisie=unique("+Bonne valeur prédictive négative", "Diagnostic de certitude de l’infection urinaire", "Identification rapide du germe en cause", "Antibiogramme rapide")))
+C(Carte("iu-t3-bus1", "161-05", "biologie", "Cystite simple : ECBU", "unique", 2,
+    "Cystite simple de la femme, bandelette positive : place de l’ECBU ?",
+    ["Inutile"],
+    ["Femme", "Urines"],
+    "ECBU",
+    "Bandelette urinaire : leucocytes et nitrites (bactéries à nitrate réductase : entérobactéries ; faux négatifs avec entérocoque, staphylocoque) ; la BU a une bonne valeur prédictive négative chez la femme symptomatique : négative, elle rend l’infection très improbable ; la BU suffit pour la cystite simple, sans ECBU.",
+    PILLY, saisie=unique("+Inutile", "Systématique avant traitement", "Avant et après traitement", "Seulement si nitrites positifs")))
+C(Carte("iu-t3-c4c1", "161-06", "biologie", "ECBU : conservation", "unique", 2,
+    "ECBU dont l’analyse est différée : conservation ?",
+    ["À 4 °C, 24 heures au plus"],
+    ["Urines", "Laboratoire"],
+    "Conservation",
+    "ECBU : toilette, recueil du 2e jet, acheminement rapide (moins de 2 h à température ambiante) ou conservation à 4 °C (24 h au plus) ; seuils : leucocyturie ≥ 10⁴/mL ; bactériurie ≥ 10³ UFC/mL pour E. coli et S. saprophyticus, ≥ 10⁴ pour les autres germes chez la femme ; chez l’homme une bactériurie ≥ 10³ UFC/mL est significative quel que soit le germe.",
+    PILLY, saisie=unique("+À 4 °C, 24 heures au plus", "À température ambiante pendant 48 heures", "Congelé à − 20 °C jusqu’à l’analyse", "À 37 °C à l’étuve")))
+
+# --- surapprentissage 2026-12 (S1) ---
+C(Carte("iu-ov1-scin", "161-04", "imagerie", "Pyélonéphrite de l’enfant : cicatrices", "unique", 3,
+    "Pyélonéphrite de l’enfant : examen de référence des cicatrices rénales ?",
+    ["Scintigraphie rénale"],
+    ["DMSA", "4 à 6 mois"],
+    "Séquelles",
+    "Pyélonéphrite de l’enfant : échographie rénale et vésicale ; la scintigraphie rénale au DMSA, réalisée à distance (4 à 6 mois), est l’examen de référence des cicatrices parenchymateuses, demandée en cas de récidive ou d’anomalie ; la cystographie rétrograde recherche un reflux vésico-urétéral (récidive, anomalie échographique).",
+    SFP, saisie=unique("+Scintigraphie rénale", "Échographie rénale", "Cystographie", "Uroscanner")))
+
+# --- surapprentissage 2026-12 (S4) ---
+C(Carte("iu-ov4-diab1", "161-01", "maladies", "Diabète, même insulinotraité : pas un facteur de risque de complication urinaire", "unique", 5,
+    "Femme diabétique {sous insuline|sous metformine}, brûlures mictionnelles sans fièvre : catégorie ?",
+    ["Cystite simple"],
+    ["Diabète non retenu comme facteur de risque", "Pas de fièvre"],
+    "Le diabète ne classe pas à risque",
+    "Depuis les recommandations de 2014-2015, le diabète, même insulinotraité, n’est plus un facteur de risque de complication des infections urinaires. Sans autre facteur (anomalie de l’arbre urinaire, grossesse, âge > 75 ans ou > 65 ans avec fragilité, immunodépression grave, DFG < 30 mL/min), des brûlures mictionnelles sans fièvre chez une diabétique correspondent à une cystite simple : bandelette urinaire puis fosfomycine-trométamol en dose unique.",
+    PILLY, saisie=unique("+Cystite simple", "Cystite à risque de complication", "Pyélonéphrite à risque de complication", "Infection urinaire grave")))
+C(Carte("iu-ov4-bu1", "161-05", "biologie", "Bandelette négative chez l’homme : n’élimine pas l’infection, ECBU", "unique", 6,
+    "Homme, brûlures mictionnelles, bandelette urinaire négative : conduite ?",
+    ["Faire un ECBU"],
+    ["Valeur prédictive négative insuffisante chez l’homme", "Bonne valeur prédictive positive"],
+    "Bandelette faussement rassurante chez l’homme",
+    "Chez l’homme, la bandelette urinaire a une bonne valeur prédictive positive : positive, elle oriente fortement vers une infection. Mais une bandelette négative n’élimine pas une infection urinaire masculine : devant des signes évocateurs, l’ECBU est indispensable. Chez la femme symptomatique, à l’inverse, une bandelette négative (leucocytes et nitrites) rend l’infection très improbable.",
+    PILLY, saisie=unique("+Faire un ECBU", "Infection urinaire exclue", "Fosfomycine en dose unique", "Uroscanner en urgence")))
+C(Carte("iu-ov4-pnc1", "161-12", "imagerie", "PNA à risque de complication : uroscanner dans les 24 heures", "unique", 5,
+    "Fièvre, douleur lombaire, lithiase rénale connue : imagerie ?",
+    ["Uroscanner sous 24 heures"],
+    ["Pyélonéphrite à risque de complication", "Recherche d’un obstacle"],
+    "Lithiase : obstacle possible",
+    "Fièvre et douleur lombaire évoquent une pyélonéphrite aiguë ; une lithiase connue (anomalie de l’arbre urinaire) la classe à risque de complication. Il faut un ECBU, une créatininémie et un uroscanner dans les 24 heures (échographie en cas de contre-indication), à la recherche d’un obstacle à drainer ou d’un abcès. Une pyélonéphrite simple non hyperalgique ne justifie pas d’imagerie initiale.",
+    PILLY, saisie=unique("+Uroscanner sous 24 heures", "Pas d’imagerie initiale", "Échographie rénale après guérison", "IRM rénale programmée")))
+C(Carte("iu-ov4-grav1", "161-09", "maladies", "Pyélonéphrite avec qSOFA ≥ 2 : pyélonéphrite grave", "unique", 6,
+    "Fièvre, douleur lombaire, PAS {80-95} mmHg, FR {24-30}/min : catégorie ?",
+    ["Pyélonéphrite aiguë grave"],
+    ["Score qSOFA à 2", "Sepsis"],
+    "Pression artérielle basse et polypnée",
+    "Fièvre et douleur lombaire évoquent une pyélonéphrite aiguë. Elle est grave en cas de sepsis (score qSOFA ≥ 2 : PAS ≤ 100 mmHg, fréquence respiratoire ≥ 22/min, confusion), de choc septique ou de drainage nécessaire. La forme grave impose une hospitalisation, des hémocultures, un ECBU, un uroscanner en urgence et une bithérapie : céphalosporine de 3e génération IV plus amikacine.",
+    PILLY, saisie=unique("+Pyélonéphrite aiguë grave", "Pyélonéphrite simple", "Pyélonéphrite à risque de complication", "Cystite à risque de complication")))
+C(Carte("iu-ov4-rec1", "161-21", "prises-en-charge", "Cystites récidivantes rythmées par les rapports : antibioprophylaxie post-coïtale", "unique", 6,
+    "Cystites mensuelles après les rapports, mesures générales inefficaces : prévention ?",
+    ["Antibioprophylaxie post-coïtale"],
+    ["Au moins un épisode par mois", "Lien avec les rapports"],
+    "Épisodes rythmés par les rapports",
+    "Cystites récidivantes : au moins 4 épisodes par an. Après échec des mesures générales (hydratation, mictions non retenues et après les rapports, régularisation du transit, arrêt des spermicides), une antibioprophylaxie est proposée si les épisodes sont au moins mensuels ; quand ils suivent les rapports, la prise est post-coïtale (dans les 2 heures avant ou après le rapport) plutôt que continue. Chaque épisode reste traité comme une cystite simple.",
+    PILLY, saisie=unique("+Antibioprophylaxie post-coïtale", "Antibioprophylaxie continue d’emblée", "Cystographie rétrograde", "Uroscanner annuel")))
+C(Carte("iu-ov4-sgb1", "161-15", "prises-en-charge", "Streptocoque B urinaire pendant la grossesse : traiter et antibioprophylaxie per-partum", "unique", 7,
+    "{16-28} SA, sans symptôme, ECBU à streptocoque B {10⁵|10⁶} UFC/mL : conduite ?",
+    ["Traitement et prophylaxie per-partum"],
+    ["Colonisation gravidique", "Risque d’infection néonatale précoce"],
+    "Germe de l’infection néonatale précoce",
+    "Pendant la grossesse, toute colonisation urinaire (bactériurie ≥ 10⁵ UFC/mL d’un seul germe) est traitée selon l’antibiogramme, en raison du risque de pyélonéphrite. Un streptocoque B dans les urines témoigne d’une colonisation vaginale importante : il impose en plus une antibioprophylaxie per-partum pour prévenir l’infection néonatale précoce. ECBU de contrôle 8 à 10 jours après le traitement, puis mensuel.",
+    PILLY, saisie=unique("+Traitement et prophylaxie per-partum", "Surveillance sans traitement", "Traitement si fièvre ultérieure", "Contrôle de l’ECBU au moment de l’accouchement")))
+C(Carte("iu-ov4-psa1", "161-13", "biologie", "Prostatite aiguë : PSA ininterprétable pendant l’épisode", "unique", 7,
+    "Prostatite aiguë traitée, dépistage du cancer souhaité : dosage du PSA ?",
+    ["À distance de l’infection"],
+    ["Élévation transitoire du PSA", "Inflammation prostatique"],
+    "PSA faussement élevé",
+    "Le PSA augmente de façon transitoire lors d’une prostatite aiguë : son dosage pendant l’épisode est ininterprétable et n’a pas sa place dans le bilan initial. Si un dépistage est souhaité, il se fait à distance, plusieurs mois après la guérison. Le bilan initial d’une infection urinaire masculine comprend ECBU, hémocultures si fièvre et échographie en urgence si rétention ou douleur lombaire.",
+    PILLY, saisie=unique("+À distance de l’infection", "Immédiatement, avant antibiotique", "À la fin de l’antibiothérapie", "Pendant la phase aiguë")))
+C(Carte("iu-ov4-ech1", "161-10", "prises-en-charge", "Cystite simple : signes persistants après 3 jours, ECBU", "unique", 6,
+    "Cystite simple traitée, signes persistants à {3-5} jours : conduite ?",
+    ["ECBU avec antibiogramme"],
+    ["Échec clinique", "Résistance possible"],
+    "Persistance au-delà de 3 jours",
+    "Après une cystite simple, aucun contrôle n’est nécessaire si l’évolution est favorable. En cas de persistance des signes au-delà de 3 jours ou de récidive précoce dans les 2 semaines, il faut un ECBU avec antibiogramme et un traitement adapté, sans répéter la même molécule à l’aveugle.",
+    PILLY, saisie=unique("+ECBU avec antibiogramme", "Deuxième dose de fosfomycine", "Uroscanner en urgence", "Attendre une semaine de plus")))
+
+# --- questions nouvelles v69 ---
+C(Carte("v69-161-01", "161-03", "imagerie", "PNA à risque", "unique", 5,
+    "Pyélonéphrite à risque de complication : quelle imagerie, dans quel délai ?",
+    ["Uroscanner sous 24 heures"],
+    ["Terrain fragile ou uropathie", "Chercher un obstacle"],
+    "Injection si rein correct",
+    "PNA à risque de complication : uroscanner dans les 24 heures (échographie si contre-indication) pour chercher obstacle ou abcès.",
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+Uroscanner sous 24 heures", "Échographie sous un mois", "IRM sous une semaine", "Radiographie sans délai")))
+C(Carte("v69-161-02", "161-03", "imagerie", "PNA simple douloureuse", "unique", 5,
+    "Pyélonéphrite simple très douloureuse : quelle imagerie en premier ?",
+    ["Échographie rénale"],
+    ["Femme jeune sans terrain", "Moins de 24 heures"],
+    "Écarter une dilatation",
+    "Une PNA simple n’a pas besoin d’imagerie ; si elle est hyperalgique, une échographie dans les 24 heures cherche une dilatation des cavités.",
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+Échographie rénale", "Uroscanner", "Cystoscopie", "Scintigraphie")))
+C(Carte("v69-161-03", "161-18", "biologie", "Urines du nouveau-né", "unique", 5,
+    "Nouveau-né de 15 jours fébrile : quel examen d’urines ?",
+    ["ECBU d’emblée"],
+    ["Bandelette peu fiable à cet âge", "Sondage"],
+    "Avant un mois",
+    "Avant 1 mois, la bandelette manque de sensibilité : l’ECBU est fait d’emblée, par sondage, avec hémocultures et ponction lombaire selon l’état.",
+    ("GPIP-SFP 2023 · Infections urinaires de l’enfant", "https://www.infectiologie.com/UserFiles/File/spilf/recos/2023-gpip-iu-enfant.pdf"), saisie=unique("+ECBU d’emblée", "Bandelette seule", "Protéinurie des 24 heures", "Cytologie urinaire")))
+
+# --- questions nouvelles v70, lot 1 ---
+C(Carte("v70-161-01", "161-03", "imagerie", "Infections urinaires", "unique", 5,
+    "Prostatite aiguë : échographie par quelle voie en phase aiguë ?",
+    ["Sus-pubienne"],
+    ["Résidu, rétention", "Pas de voie endorectale"],
+    "Imagerie",
+    "L’échographie endorectale est douloureuse et contre-indiquée à la phase aiguë.",
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+Sus-pubienne", "Endorectale", "Périnéale seule", "Endo-urétrale")))
+C(Carte("v70-161-02", "161-03", "biologie", "Infections urinaires", "unique", 5,
+    "Bandelette d’une femme symptomatique, leucocytes et nitrites négatifs : que penser ?",
+    ["Autre diagnostic probable"],
+    ["VPN > 95 %", "Vaginite"],
+    "Biologie",
+    "VPN élevée chez la femme symptomatique : chercher vaginite, urétrite, sécheresse.",
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+Autre diagnostic probable", "Cystite certaine", "Germe résistant", "ECBU stérile inutile")))
+C(Carte("v70-161-03", "161-07", "biologie", "Infections urinaires", "unique", 5,
+    "Femme enceinte : seuil de bactériurie d’une colonisation à traiter ?",
+    ["10⁵ UFC/mL"],
+    ["ECBU", "Sans symptôme"],
+    "Repère",
+    "≥ 10⁵ UFC/mL d’une seule bactérie : traiter chez la femme enceinte.",
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+10⁵ UFC/mL", "10² UFC/mL", "10³ UFC/mL", "10⁷ UFC/mL")))
+C(Carte("v70-161-04", "161-08", "maladies", "Infections urinaires", "unique", 5,
+    "Cystites récidivantes : à partir de combien par an ?",
+    ["4 épisodes"],
+    ["12 mois", "Prophylaxie discutée"],
+    "Nombre",
+    "Au moins 4 cystites sur 12 mois définissent la forme récidivante.",
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+4 épisodes", "2 épisodes", "10 épisodes", "12 épisodes")))
+C(Carte("v70-161-05", "161-08", "signes", "Infections urinaires", "unique", 5,
+    "Brûlures mictionnelles avec leucorrhées et prurit : plutôt cystite ou ?",
+    ["Vaginite"],
+    ["Examen gynécologique", "BU négative"],
+    "Sémiologie",
+    "Leucorrhées et prurit diminuent la probabilité de cystite.",
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+Vaginite", "Néphrite", "Prostatite", "Colique")))
+C(Carte("v70-161-06", "161-09", "signes", "Infections urinaires", "unique", 5,
+    "Pyélonéphrite : signe digestif trompeur fréquent ?",
+    ["Vomissements"],
+    ["Fièvre, lombalgie", "Relais oral impossible"],
+    "Sémiologie",
+    "Vomissements, météorisme, diarrhée peuvent dominer et empêcher le traitement oral.",
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+Vomissements", "Pyrosis", "Ictère", "Rectorragie")))
+C(Carte("v70-161-07", "161-10", "medicaments", "Cystites", "unique", 5,
+    "Cystite simple : antibiotique de deuxième intention ?",
+    ["Pivmécillinam"],
+    ["3 jours", "Après fosfomycine"],
+    "Antibiothérapie",
+    "Pivmécillinam 400 mg × 2/j pendant 3 jours, si la fosfomycine ne convient pas.",
+    ("HAS · Antibiothérapie de la cystite", "https://www.has-sante.fr/jcms/c_2722827/fr/choix-et-durees-d-antibiotherapies-cystite-aigue-simple-a-risque-de-complication-ou-recidivante-de-la-femme"), saisie=unique("+Pivmécillinam", "Ciprofloxacine", "Ceftriaxone", "Amoxicilline-acide clavulanique")))
+C(Carte("v70-161-08", "161-10", "medicaments", "Cystites", "unique", 5,
+    "Cystite simple : guérison spontanée possible en ?",
+    ["Quelques jours"],
+    ["25 à 45 % des cas", "Antibiotique pour le confort"],
+    "Traitement",
+    "Un quart à la moitié guérit seule ; l’antibiotique accélère le soulagement.",
+    ("HAS · Antibiothérapie de la cystite", "https://www.has-sante.fr/jcms/c_2722827/fr/choix-et-durees-d-antibiotherapies-cystite-aigue-simple-a-risque-de-complication-ou-recidivante-de-la-femme"), saisie=unique("+Quelques jours", "Jamais", "Quelques heures", "Un an")))
+C(Carte("v70-161-09", "161-11", "medicaments", "Pyélonéphrites", "unique", 5,
+    "PNA : quand adapter l’antibiotique à l’antibiogramme ?",
+    ["48 à 72 heures"],
+    ["Relais oral", "ECBU"],
+    "Délai",
+    "Réévaluation systématique à 48-72 h avec l’antibiogramme.",
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+48 à 72 heures", "2 heures", "10 jours", "À la fin")))
+C(Carte("v70-161-10", "161-15", "medicaments", "Grossesse et infection urinaire", "unique", 5,
+    "Grossesse et infection urinaire : antibiotique à éviter ?",
+    ["Fluoroquinolone"],
+    ["Cotrimoxazole au 1er trimestre aussi", "Alternatives nombreuses"],
+    "Antibiothérapie",
+    "Fluoroquinolones à éviter ; cotrimoxazole déconseillé avant 10 SA.",
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+Fluoroquinolone", "Pivmécillinam", "Amoxicilline", "Céfixime")))
+C(Carte("v70-161-11", "161-16", "signes", "Infection urinaire du sujet âgé", "unique", 5,
+    "Sujet âgé sondé, urines malodorantes, apyrexie : traiter ?",
+    ["Non, colonisation habituelle"],
+    ["Odeur non significative", "Corps étranger"],
+    "Principe",
+    "L’odeur ou l’aspect trouble ne justifient ni ECBU ni antibiotique.",
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+Non, colonisation habituelle", "Non, sauf sonde récente", "Oui, fosfomycine", "Oui, pendant 7 jours")))
+C(Carte("v70-161-12", "161-16", "signes", "Infection urinaire du sujet âgé", "unique", 5,
+    "Chez le sujet âgé, quel signe d’infection urinaire manque souvent ?",
+    ["Fièvre"],
+    ["Confusion, chute", "Présentation atypique"],
+    "Sémiologie",
+    "Fièvre et brûlures peuvent manquer ; chercher un signe nouveau et un diagnostic alternatif.",
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+Fièvre", "Leucocyturie", "Bactériurie", "Pollakiurie nocturne")))
+C(Carte("v70-161-13", "161-18", "prises-en-charge", "Infections urinaires de l’enfant", "unique", 5,
+    "Filles et garçons : à partir de quel âge la BU est-elle fiable ?",
+    ["1 mois"],
+    ["Nitrites", "Nouveau-né exclu"],
+    "Repère",
+    "Avant 1 mois, faible sensibilité : ECBU d’emblée.",
+    ("GPIP-SFP 2023 · Infections urinaires de l’enfant", "https://www.infectiologie.com/UserFiles/File/spilf/recos/2023-gpip-iu-enfant.pdf"), saisie=unique("+1 mois", "12 mois", "2 ans", "6 ans")))
+C(Carte("v70-161-14", "161-18", "imagerie", "Infections urinaires de l’enfant", "unique", 5,
+    "Première pyélonéphrite de l’enfant : quelle imagerie ?",
+    ["Échographie rénale"],
+    ["Dilatation, malformation", "Sans radiation"],
+    "Repère",
+    "Échographie après toute première PNA ; cystographie seulement si anomalie ou récidive.",
+    ("GPIP-SFP 2023 · Infections urinaires de l’enfant", "https://www.infectiologie.com/UserFiles/File/spilf/recos/2023-gpip-iu-enfant.pdf"), saisie=unique("+Échographie rénale", "Cystographie", "Urographie", "Scintigraphie")))
+C(Carte("v70-161-15", "161-19", "medicaments", "Infections urinaires de l’enfant", "unique", 5,
+    "Cystite de la fillette de 8 ans : durée du traitement ?",
+    ["5 jours"],
+    ["Amoxicilline-acide clavulanique", "Apyrexie"],
+    "Repère",
+    "Amoxicilline-acide clavulanique, céfixime ou cotrimoxazole, 5 jours.",
+    ("GPIP-SFP 2023 · Infections urinaires de l’enfant", "https://www.infectiologie.com/UserFiles/File/spilf/recos/2023-gpip-iu-enfant.pdf"), saisie=unique("+5 jours", "12 heures", "14 jours", "21 jours")))
+
+# --- questions nouvelles v70, lot 3 ---
+C(Carte("v70-161-16", "161-08", "maladies", "Cystite", "unique", 4,
+    "Cystite entre 65 et 75 ans : quel élément la classe à risque ?",
+    ["Fragilité gériatrique"],
+    ["Perte de poids, fatigue", "Marche lente"],
+    "Diagnostic",
+    "À risque : > 75 ans, ou > 65 ans avec au moins 3 critères de Fried.",
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+Fragilité gériatrique", "Ménopause ancienne", "Hypertension traitée", "Antécédent de cystite")))
+C(Carte("v70-161-17", "161-11", "prises-en-charge", "Pyélonéphrite", "unique", 4,
+    "Pyélonéphrite simple : quelle imagerie systématique ?",
+    ["Aucune"],
+    ["Amélioration à 72 h", "Recommandations SPILF"],
+    "Prise en charge",
+    "Échographie si hyperalgique ; uroscanner si évolution défavorable à 72 h.",
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+Aucune", "Uroscanner", "Échographie sous 24 h", "Cystographie")))
+C(Carte("v70-161-18", "161-13", "signes", "Infection urinaire masculine", "unique", 4,
+    "Homme fébrile avec signes urinaires : quel geste est interdit ?",
+    ["Massage prostatique"],
+    ["Bactériémie", "Dosage du PSA inutile"],
+    "Sémiologie",
+    "Pas de massage, pas de PSA à la phase aiguë.",
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+Massage prostatique", "Toucher rectal doux", "Échographie", "ECBU")))
+
+# --- questions nouvelles v70, lot 4 ---
+C(Carte("v70-161-19", "161-05", "seuils", "Bandelette urinaire", "unique", 4,
+    "Nitrites fiables : combien de temps l’urine doit-elle rester dans la vessie ?",
+    ["4 heures"],
+    ["Faux négatifs", "Entérobactéries"],
+    "Durée",
+    "Les bactéries ont besoin de temps pour réduire les nitrates.",
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+4 heures", "10 minutes", "1 heure", "12 heures")))
+C(Carte("v70-161-20", "161-10", "prises-en-charge", "Cystites récidivantes", "unique", 5,
+    "Cystites répétées après la ménopause : quel traitement local préventif ?",
+    ["Œstrogènes vaginaux"],
+    ["Atrophie vulvovaginale", "Flore protectrice"],
+    "Prise en charge",
+    "Ils restaurent les lactobacilles et réduisent les récidives.",
+    ("HAS · Antibiothérapie de la cystite", "https://www.has-sante.fr/jcms/c_2722827/fr/choix-et-durees-d-antibiotherapies-cystite-aigue-simple-a-risque-de-complication-ou-recidivante-de-la-femme"), saisie=unique("+Œstrogènes vaginaux", "Antifongique vaginal", "Progestérone orale", "Dermocorticoïde")))
+C(Carte("v70-161-21", "161-10", "prises-en-charge", "Cystites récidivantes", "unique", 6,
+    "Canneberge : contre quel germe prévient-elle les cystites ?",
+    ["Escherichia coli"],
+    ["36 mg de proanthocyanidines", "Adhésion bloquée"],
+    "Microbiologie",
+    "Elle empêche les fimbriae de se fixer à la paroi de la vessie.",
+    ("HAS · Antibiothérapie de la cystite", "https://www.has-sante.fr/jcms/c_2722827/fr/choix-et-durees-d-antibiotherapies-cystite-aigue-simple-a-risque-de-complication-ou-recidivante-de-la-femme"), saisie=unique("+Escherichia coli", "Enterococcus faecalis", "Candida albicans", "Pseudomonas aeruginosa")))
+C(Carte("v70-161-22", "161-17", "sante-publique", "Infection urinaire de l’enfant", "unique", 5,
+    "Pyélonéphrite avant 3 mois : quel sexe est le plus touché ?",
+    ["Garçons"],
+    ["Prépuce", "Tendance inverse ensuite"],
+    "Santé publique",
+    "Après 1 an, les filles deviennent très majoritaires.",
+    ("GPIP-SFP 2023 · Infections urinaires de l’enfant", "https://www.infectiologie.com/UserFiles/File/spilf/recos/2023-gpip-iu-enfant.pdf"), saisie=unique("+Garçons", "Filles nées à terme", "Aucun, fréquence égale", "Filles prématurées")))
+
+# --- questions nouvelles v70, lot 5 ---
+C(Carte("v70-161-23", "161-06", "biologie", "ECBU", "unique", 6,
+    "ECBU stérile avec leucocyturie : quelle maladie chronique évoquer ?",
+    ["Tuberculose"],
+    ["Pyurie acide aseptique", "Trois recherches de BK"],
+    "Biologie",
+    "Antibiotique préalable et Chlamydia sont aussi des causes.",
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+Tuberculose", "Diabète", "Goutte", "Hypothyroïdie")))
+C(Carte("v70-161-24", "161-07", "sante-publique", "Colonisation urinaire", "unique", 6,
+    "Sonde à demeure depuis un mois : quelle fréquence de colonisation ?",
+    ["Presque 100 %"],
+    ["Biofilm", "3 à 10 % de plus par jour"],
+    "Santé publique",
+    "D’où l’inutilité d’un ECBU sans symptôme.",
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+Presque 100 %", "≈ 5 %", "≈ 20 %", "≈ 50 %")))
+C(Carte("v70-161-25", "161-09", "signes", "Pyélonéphrite aiguë", "unique", 6,
+    "Pyélonéphrite : vers où irradie la douleur lombaire ?",
+    ["Organes génitaux"],
+    ["Trajet descendant", "Fosse lombaire sensible"],
+    "Sémiologie",
+    "Les signes urinaires bas manquent une fois sur deux.",
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+Organes génitaux", "Épaule", "Mâchoire", "Genou")))
+C(Carte("v70-161-26", "161-11", "prises-en-charge", "Pyélonéphrite aiguë", "unique", 6,
+    "Pyélonéphrite simple guérie : quel ECBU de contrôle ?",
+    ["Aucun"],
+    ["Évolution favorable", "Pas d’imagerie non plus"],
+    "Prise en charge",
+    "Il n’est fait qu’en cas d’échec clinique à 72 h.",
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+Aucun", "À 48 heures", "À 1 semaine", "Tous les mois")))
+C(Carte("v70-161-27", "161-12", "medicaments", "Pyélonéphrite à risque", "unique", 7,
+    "Pyélonéphrite avec choc : quel aminoside associer ?",
+    ["Amikacine"],
+    ["Dose unique élevée", "Bactéricide rapide"],
+    "Traitement",
+    "25 à 30 mg/kg en une perfusion.",
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+Amikacine", "Streptomycine", "Néomycine", "Paromomycine")))
+C(Carte("v70-161-28", "161-12", "prises-en-charge", "Pyélonéphrite à risque", "unique", 7,
+    "Pyélonéphrite sur calcul : quand retirer la pierre ?",
+    ["À distance"],
+    ["Après drainage", "Urines stériles"],
+    "Prise en charge",
+    "En urgence, on dérive les urines sans toucher au calcul.",
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+À distance", "Dans l’heure", "Avant l’antibiotique", "Jamais")))
+C(Carte("v70-161-29", "161-13", "biologie", "Infection urinaire masculine", "unique", 7,
+    "Prostatite aiguë : que devient le PSA ?",
+    ["Il monte"],
+    ["Ne pas doser", "Retour en quelques mois"],
+    "Biologie",
+    "Le doser fait craindre un cancer à tort.",
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+Il monte", "Il s’annule", "Il reste nul", "Il baisse")))
+C(Carte("v70-161-30", "161-15", "seuils", "Infection urinaire et grossesse", "unique", 6,
+    "Grossesse à bas risque : à quel mois débute la bandelette mensuelle ?",
+    ["4e mois"],
+    ["Leucocytes et nitrites", "Chaque consultation"],
+    "Durée",
+    "ECBU mensuel d’emblée si terrain à risque.",
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+4e mois", "2e mois", "7e mois", "9e mois")))
+C(Carte("v70-161-31", "161-15", "medicaments", "Infection urinaire et grossesse", "unique", 7,
+    "Femme enceinte : pourquoi éviter le cotrimoxazole au 1er trimestre ?",
+    ["Il bloque les folates"],
+    ["Tube neural", "Antagoniste"],
+    "Traitement",
+    "Les cyclines, elles, colorent les dents.",
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+Il bloque les folates", "Il colore les dents", "Il ferme le canal artériel", "Il rend sourd")))
+C(Carte("v70-161-32", "161-16", "signes", "Infection urinaire de l’âgé", "unique", 6,
+    "Sujet âgé, incontinence brutale : quelle cause infectieuse chercher ?",
+    ["Infection urinaire"],
+    ["Rupture avec l’état antérieur", "Rétention aussi"],
+    "Sémiologie",
+    "Une incontinence ancienne n’a pas cette valeur.",
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+Infection urinaire", "Angine", "Zona", "Méningite")))
+C(Carte("v70-161-33", "161-18", "biologie", "Infection urinaire de l’enfant", "unique", 6,
+    "Fillette propre de 6 ans : comment recueillir les urines ?",
+    ["Jet intermédiaire"],
+    ["Toilette préalable", "Deuxième partie du jet"],
+    "Biologie",
+    "Chez le nourrisson, le jet à la volée est possible.",
+    ("GPIP-SFP 2023 · Infections urinaires de l’enfant", "https://www.infectiologie.com/UserFiles/File/spilf/recos/2023-gpip-iu-enfant.pdf"), saisie=unique("+Jet intermédiaire", "Poche adhésive", "Sondage", "Ponction sus-pubienne")))
+C(Carte("v70-161-34", "161-19", "medicaments", "Infection urinaire de l’enfant", "unique", 7,
+    "Pyélonéphrite du nourrisson de moins de 3 mois : où traiter ?",
+    ["Hospitalisation"],
+    ["Bactériémie fréquente", "Voie IV"],
+    "Traitement",
+    "Céfotaxime ou ceftriaxone associée à l’amikacine si grave.",
+    ("GPIP-SFP 2023 · Infections urinaires de l’enfant", "https://www.infectiologie.com/UserFiles/File/spilf/recos/2023-gpip-iu-enfant.pdf"), saisie=unique("+Hospitalisation", "À domicile", "En crèche", "En consultation externe")))
+
+# --- questions nouvelles v70, lot 6 ---
+C(Carte("v70-161-35", "161-01", "signes", "Infection urinaire", "unique", 6,
+    "Infection urinaire : à partir de quel âge le risque est-il retenu d’emblée ?",
+    ["75 ans"],
+    ["Avant, chercher la fragilité", "Femme"],
+    "Repère",
+    "Entre 65 et 75 ans, il faut trois critères de Fried.",
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+75 ans", "50 ans", "90 ans", "60 ans")))
+C(Carte("v70-161-36", "161-03", "prises-en-charge", "Infection urinaire", "unique", 7,
+    "Cystite à risque peu gênante : pourquoi différer l’antibiotique ?",
+    ["Attendre l’antibiogramme"],
+    ["Résistances fréquentes", "Traiter ciblé"],
+    "Prise en charge",
+    "Si l’on ne peut attendre : nitrofurantoïne en première intention.",
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+Attendre l’antibiogramme", "Attendre la fièvre", "Confirmer par échographie", "Laisser passer les règles")))
+C(Carte("v70-161-37", "161-03", "biologie", "Infection urinaire", "unique", 7,
+    "Prostatite aiguë : quel dosage sanguin est inutile ?",
+    ["PSA"],
+    ["Élevé des semaines", "Fausse alerte de cancer"],
+    "Biologie",
+    "Le contrôler à distance, au moins 6 mois après.",
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+PSA", "Créatinine", "Hémogramme", "CRP")))
+C(Carte("v70-161-38", "161-05", "biologie", "Bandelette urinaire", "unique", 6,
+    "Bandelette urinaire : quand lire la plage des leucocytes ?",
+    ["À 2 minutes"],
+    ["Lecture à la lumière", "Couleur comparée"],
+    "Délai",
+    "Les nitrites se lisent à 1 minute.",
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+À 2 minutes", "Immédiatement", "À 15 minutes", "À 1 heure")))
+C(Carte("v70-161-39", "161-06", "biologie", "Infection urinaire", "unique", 7,
+    "ECBU riche en cellules épithéliales : que conclure ?",
+    ["Recueil souillé"],
+    ["Flore variée", "Peau et vulve"],
+    "Biologie",
+    "Refaire après toilette, au milieu du jet.",
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+Recueil souillé", "Cancer de vessie", "Pyélonéphrite", "Insuffisance rénale")))
+C(Carte("v70-161-40", "161-08", "sante-publique", "Cystite", "unique", 7,
+    "Cystite simple sans antibiotique : quelle part guérit seule ?",
+    ["Un tiers environ"],
+    ["Risque de pyélonéphrite faible", "Placebo"],
+    "Proportion",
+    "L’antibiotique raccourcit surtout les symptômes.",
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+Un tiers environ", "Les trois quarts", "Presque toutes", "Un cas sur cent")))
+C(Carte("v70-161-41", "161-11", "medicaments", "Pyélonéphrite", "unique", 8,
+    "Pyélonéphrite simple, allergie aux céphalosporines, quinolone récente : quel antibiotique ?",
+    ["Amikacine"],
+    ["Injection quotidienne", "Fonction rénale normale"],
+    "Antibiothérapie",
+    "L’aztréonam est l’autre recours.",
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+Amikacine", "Fosfomycine orale", "Pivmécillinam", "Doxycycline")))
+C(Carte("v70-161-42", "161-16", "sante-publique", "Infection urinaire", "unique", 7,
+    "Femmes en EHPAD : quelle part a des urines colonisées ?",
+    ["Jusqu’à la moitié"],
+    ["Sans symptômes", "Pas de traitement"],
+    "Proportion",
+    "L’antibiotique sélectionne des résistances sans bénéfice.",
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+Jusqu’à la moitié", "Moins de 1 %", "Toutes", "Environ 5 %")))
+C(Carte("v70-161-43", "161-18", "imagerie", "Infection urinaire de l’enfant", "unique", 8,
+    "Cicatrice après pyélonéphrite : quelle scintigraphie la montre ?",
+    ["DMSA"],
+    ["Fixation corticale", "Au moins 6 mois après"],
+    "Imagerie",
+    "Le MAG3 étudie, lui, l’excrétion.",
+    ("GPIP-SFP 2023 · Infections urinaires de l’enfant", "https://www.infectiologie.com/UserFiles/File/spilf/recos/2023-gpip-iu-enfant.pdf"), saisie=unique("+DMSA", "MIBG", "Bisphosphonates", "Technétium pulmonaire")))
+C(Carte("v70-161-44", "161-19", "prises-en-charge", "Infection urinaire de l’enfant", "unique", 7,
+    "Infections urinaires répétées de la fillette : quel trouble digestif traiter ?",
+    ["Constipation"],
+    ["Vessie mal vidée", "Fécalome"],
+    "Prise en charge",
+    "Boissons, mictions régulières et selles quotidiennes.",
+    ("GPIP-SFP 2023 · Infections urinaires de l’enfant", "https://www.infectiologie.com/UserFiles/File/spilf/recos/2023-gpip-iu-enfant.pdf"), saisie=unique("+Constipation", "Reflux gastrique", "Maladie cœliaque", "Hernie ombilicale")))
+C(Carte("v70-161-45", "161-19", "prises-en-charge", "Infection urinaire de l’enfant", "unique", 6,
+    "Fillette qui se retient à l’école : quel conseil préventif ?",
+    ["Uriner toutes les 3 heures"],
+    ["Vessie instable", "Fuites diurnes"],
+    "Prise en charge",
+    "S’asseoir, pieds posés, sans se presser.",
+    ("GPIP-SFP 2023 · Infections urinaires de l’enfant", "https://www.infectiologie.com/UserFiles/File/spilf/recos/2023-gpip-iu-enfant.pdf"), saisie=unique("+Uriner toutes les 3 heures", "Boire moins", "Uriner une fois par jour", "Porter une couche")))
+
+# --- questions nouvelles v70, lot 7 ---
+C(Carte("v70-161-46", "161-09", "signes", "Pyélonéphrite", "unique", 6,
+    "Pyélonéphrite : au bout de combien d’heures de traitement la fièvre doit-elle céder ?",
+    ["72 heures"],
+    ["Sinon ECBU et uroscanner", "Réévaluation"],
+    "Délai",
+    "Chercher un abcès, un obstacle ou une résistance.",
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+72 heures", "6 heures", "12 heures", "10 jours")))
+C(Carte("v70-161-47", "161-17", "germes", "Infection urinaire de l’enfant", "unique", 7,
+    "Pyélonéphrite de l’enfant à germe autre qu’E. coli : que suspecter ?",
+    ["Uropathie"],
+    ["Pseudomonas, Klebsiella", "Échographie"],
+    "Microbiologie",
+    "Un germe inhabituel est une indication d’avis spécialisé.",
+    ("GPIP-SFP 2023 · Infections urinaires de l’enfant", "https://www.infectiologie.com/UserFiles/File/spilf/recos/2023-gpip-iu-enfant.pdf"), saisie=unique("+Uropathie", "Diabète", "Mauvaise hygiène", "Virose")))
+
+# --- questions nouvelles v70, lot 9 ---
+C(Carte("v70-161-48", "161-08", "etiologies", "Cystite", "unique", 7,
+    "Cystites récidivantes : quel facteur favorise après la ménopause ?",
+    ["Carence œstrogénique"],
+    ["Atrophie vaginale", "Prolapsus, résidu"],
+    "Risque",
+    "Œstrogènes locaux.",
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+Carence œstrogénique", "Excès de calcium", "Hyperthyroïdie", "Tabac froid")))
+C(Carte("v70-161-49", "161-13", "medicaments", "Infection urinaire masculine", "unique", 7,
+    "Infection urinaire masculine peu symptomatique : que faire avant de traiter ?",
+    ["Attendre l’ECBU"],
+    ["Antibiotique guidé par l’antibiogramme", "Diffusion prostatique"],
+    "Traitement",
+    "Si fièvre : traiter sans attendre.",
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+Attendre l’ECBU", "Débuter une C3G", "Fosfomycine d’emblée", "Rien demander")))
+C(Carte("v70-161-50", "161-13", "imagerie", "Infection urinaire masculine", "unique", 7,
+    "Infection urinaire masculine fébrile : quelle imagerie sous 24 heures si douleur lombaire ?",
+    ["Échographie rénale et vésicale"],
+    ["Obstacle ou rétention", "Résidu post-mictionnel"],
+    "Repère",
+    "Voie sus-pubienne.",
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+Échographie rénale et vésicale", "IRM prostatique", "Scintigraphie", "Cystographie rétrograde")))
+C(Carte("v70-161-51", "161-20", "signes", "Infections urinaires récidivantes", "unique", 7,
+    "Cystites récidivantes : quel examen urodynamique simple ?",
+    ["Résidu post-mictionnel"],
+    ["Vessie qui se vide mal", "Échographie sus-pubienne"],
+    "Exploration",
+    "Après 60 ans surtout.",
+    ("HAS · Antibiothérapie de la cystite", "https://www.has-sante.fr/jcms/c_2722827/fr/choix-et-durees-d-antibiotherapies-cystite-aigue-simple-a-risque-de-complication-ou-recidivante-de-la-femme"), saisie=unique("+Résidu post-mictionnel", "Urée plasmatique", "Clairance", "Échographie cardiaque")))
+C(Carte("v70-161-52", "161-20", "imagerie", "Infections urinaires récidivantes", "unique", 7,
+    "Pyélonéphrites récidivantes du même côté : quelle imagerie ?",
+    ["Uroscanner"],
+    ["Calcul, malformation", "Reflux"],
+    "Anatomie",
+    "Cystographie si reflux suspecté.",
+    ("HAS · Antibiothérapie de la cystite", "https://www.has-sante.fr/jcms/c_2722827/fr/choix-et-durees-d-antibiotherapies-cystite-aigue-simple-a-risque-de-complication-ou-recidivante-de-la-femme"), saisie=unique("+Uroscanner", "Scanner cérébral", "Scintigraphie osseuse", "Transit")))
+
+# --- questions nouvelles v70, lot 10 ---
+C(Carte("v70-161-53", "161-12", "complications", "Pyélonéphrites", "unique", 7,
+    "Diabétique fébrile, gaz dans le parenchyme rénal : quelle infection ?",
+    ["Pyélonéphrite emphysémateuse"],
+    ["Scanner", "Drainage ou néphrectomie"],
+    "Complication",
+    "E. coli, Klebsiella.",
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+Pyélonéphrite emphysémateuse", "Pyélonéphrite xanthogranulomateuse", "Abcès périnéphrétique", "Tuberculose")))
+C(Carte("v70-161-54", "161-21", "medicaments", "Cystites", "unique", 7,
+    "Cystites récidivantes : quel jus ou extrait végétal est proposé ?",
+    ["Canneberge"],
+    ["Proanthocyanidines 36 mg/j", "E. coli"],
+    "Traitement",
+    "Preuve modeste.",
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+Canneberge", "Pamplemousse", "Millepertuis", "Réglisse")))
+
+# --- questions nouvelles v70, lot 11 ---
+C(Carte("v70-161-55", "161-22", "sante-publique", "Infections urinaires", "unique", 7,
+    "Quel geste réduit les pyélonéphrites du petit garçon ?",
+    ["Circoncision"],
+    ["Surtout avant 1 an", "Décalottage inutile"],
+    "Santé publique",
+    "Traiter la constipation.",
+    ("GPIP-SFP 2023 · Infections urinaires de l’enfant", "https://www.infectiologie.com/UserFiles/File/spilf/recos/2023-gpip-iu-enfant.pdf"), saisie=unique("+Circoncision", "Bains moussants", "Sondage", "Antibiotique au long cours pour tous")))

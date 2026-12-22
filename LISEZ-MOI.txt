@@ -1,0 +1,661 @@
+EDN Sprint v70
+
+Décompresse l’archive et ouvre index.html dans un navigateur récent.
+Le jeu fonctionne hors ligne. Les liens des corrections restent en ligne.
+Le bouton pause suspend la manche et le délai avant la question suivante.
+L’historique est stocké dans le navigateur. Utilise Exporter puis Importer
+pour le déplacer vers une autre installation. La démo a son propre historique.
+
+État de la banque (décembre 2026)
+  34 226 cartes révisées jouables (22 décembre 2026).
+  Les 367 items et la LCA ont chacun leur module dans tools/revisions/
+  (itemNNN.py, itemlca.py) : les 4 879 objectifs officiels sont couverts
+  (2 717 de rang A, 2 155 de rang B, 7 de LCA), au moins une carte par
+  objectif.
+  Le nombre de cartes d'un objectif suit sa probabilité aux EDN
+  (max(1, ⌈2 336 · p / Z⌉), p issu de data/modele.json), soit 20 à 35
+  cartes pour un item fréquent. Cible estimée : ≈ 5 800 questions
+  (fourchette 5 500-6 800), dépassée pour couvrir tous les objectifs.
+  Extrapolation façon concepteurs : au-delà des annales, les cartes
+  privilégient ce qu'un interne en service et un futur généraliste
+  doivent savoir (urgences, conduites à tenir, seuils, iatrogénie).
+  Litiges et sources divergentes : quand les référentiels, les fiches
+  LiSA, les recommandations récentes ou la loi divergent, la correction
+  le signale. 44 cartes de tri « Ancienne règle ou règle actuelle ? »
+  (identifiants en -ancien) opposent l'ancienne et la nouvelle règle.
+  Les règles de rédaction (nombre exact de bonnes réponses, distracteurs
+  faux selon la source, synonymes de saisie, critère de tri nommé, pas
+  de fuite de réponse entre cartes) sont celles du guide des litiges.
+  Progression conservée : chaque ancienne carte transmet son historique
+  à une carte révisée (champ historique), ou reste dans
+  data/retirees.json pour l'import des sauvegardes.
+  data/couverture.csv recense les objectifs officiels et les cartes associées.
+  Une notion citée comme indice ne compte pas comme objectif couvert.
+
+Nouveautés v61
+  Modèle de probabilité (data/modele.json, tools/build_model.py)
+    Les 16 sujets officiels CNG 2023-2026 sont codés item par item dans
+    data/annales.txt (568 cas cliniques, 111 questions de LCA). Chaque cas
+    pèse selon son format (QI 1, KFP et TCS 3, DP 6) et la LCA compte double,
+    comme au concours (≈ 14,7 % des points). Un a priori fondé sur le nombre
+    d'objectifs de rang A et sur les urgences lisse les quatre années.
+    Dans un item, rang A = 1, rang B = 0,35, pondérés par la rubrique.
+    A priori « concepteur » (data/apriori-expert.txt) : chaque item est noté
+    de 0 à 3 sur la médecine générale, l'urgence, l'utilité pour un interne
+    et la densité de notions questionnables. Il pèse autant que quatre
+    années d'annales : un item jamais tombé garde une probabilité réaliste.
+    Le tirage suit la probabilité de chaque objectif, partagée entre ses cartes.
+    Relancer python3 tools/build_model.py après avoir codé une nouvelle année.
+  Menu de progression : 14 cases (maladies, étiologies, complications,
+    signes, scores, biologie, imagerie, médicaments, prises en charge,
+    germes, seuils, mécanismes, santé publique, méthodologie). La liste
+    est définie dans tools/build_content.py (NOTION_KINDS).
+  Combos : 10 % de chances au départ, jusqu'à 70 % en maîtrise. La
+    longueur maximale vaut 2 + le nombre de combos réussis d'affilée,
+    plafonnée à 8 ; un échec la ramène à 2. Les figures, l'éclat et la
+    musique ont des paliers ×3-4, ×5-6 et ×7-8.
+  Indices : tous les indices de la carte défilent (2 à 8 signes, plus le
+    contexte et le discriminant). Chacun dispose d'un intervalle de lecture
+    ajusté à sa longueur : la durée de la manche suit leur nombre.
+  Seules les cartes révisées sont jouées et affichées. Les anciennes
+    restent dans relations.json pour être réécrites et pour l'import des
+    sauvegardes. La LCA est ramenée à 6 % des tirages (7 objectifs de cours, moins à apprendre que le clinique ; constante LCA_SHARE dans selection.js).
+  Modalités : saisie, choix unique, choix multiples, curseur, intervalle
+    (deux bornes), ordre, appariement (3 à 6 paires), tri en deux colonnes,
+    rafale vrai/faux (3 à 6 affirmations). Voir tools/revisions/outils.py.
+  Menu de progression : onglets Fiches, Programme, À revoir ; les 14 cases
+    sont des tuiles avec anneau de maîtrise.
+
+Nouveautés v70 (beaucoup plus de questions)
+  8 506 questions nouvelles, préfixe « v70- » (tous les items), chacune sur un
+    fait absent de la banque, avec deux reformulations et trois pièges de
+    rechange. Elles sont à la fin des modules (bloc « questions nouvelles
+    v70, lot N »).
+  68 anciennes questions Oui/Non réécrites : un seul « Non » face à trois
+    « Oui » donnait la réponse ; il y a maintenant deux réponses de chaque sens.
+  Environ 130 reformulations corrigées (question Oui/Non dont la réponse
+    changeait de sens ou de type).
+  Banque scindée pour lever la limite de 25 Mo par fichier : data/relations.json
+    garde la structure et la première partie des cartes, relations-2.json (puis
+    -3…) les suivantes ; le jeu charge offline-data.js, offline-data-2.js et
+    offline-data-3.js. appliquer.py et build_content.py lisent et écrivent
+    toutes les parties : rien à faire à la main. Garder les trois fichiers
+    offline-data ensemble avec index.html.
+
+Relecture médicale du 22 décembre 2026 (54 questions corrigées)
+  Relecture faite par un modèle de langage, avec recherche en ligne. Elle ne
+    remplace pas celle d'un médecin ; ce qui reste à relire est dans
+    PASSATION.md, section 7.
+  Bonne réponse changée (8 questions) : rappel après une plaie souillée,
+    10 ans à partir de 65 ans et 20 ans avant (v70-160-05, v70-160-06,
+    HCSP 2013) ; amoxicilline de la sinusite 1 g x 3/j (v70-148-26, HAS) ;
+    scarlatine, retour après 24 h d'antibiotique (v70-145-02, HCSP 2023) ;
+    CRB-65, systolique < 90 mmHg (v70-154-09) ; après un arrêt cardiaque,
+    37,5 °C au plus (v70-331-33, ERC 2025) ; alerter avant de vérifier la
+    respiration (acr-algo, ERC 2025) ; 5 minutes au plus pour trouver une
+    veine chez l'enfant en choc (v70-331-20).
+  Question réécrite : metformine et anesthésie générale (v70-136-05).
+  Corrections mises à jour : calendrier vaccinal 2026 (HPV jusqu'à 26 ans
+    révolus pour tous, rappels de l'adulte tous en dTcaP, VPC21 possible,
+    méningocoques), surveillance de la clozapine (ANSM 2025), BCG dès 1 mois,
+    fin de la collagénase dans la maladie de Lapeyronie.
+
+Nouveautés v69 (déclinaisons des questions, recommandations 2024-2026)
+  Une question qui revient n'est presque plus jamais affichée à l'identique.
+    data/offline-variantes.js ajoute à une carte des reformulations de son
+    énoncé, des pièges de rechange, des affirmations et des paires. Ces
+    textes s'écrivent dans tools/variantes/items-*.txt, puis
+    python3 -B tools/build_variantes.py les contrôle et les assemble (le
+    format est décrit en tête de ce script). La carte elle-même et son
+    historique ne changent pas : le jeu tourne aussi sans ce fichier.
+    Une carte corrigée après coup perd ses déclinaisons tant que la ligne
+    témoin « = » n'a pas été relue (le script les signale « périmés »).
+  Nouvelles formes au retour d'une question (src/formes.js) : intrus,
+    associations à juger, une seule catégorie d'un tri, premier ou dernier
+    élément d'un ordre, valeur à choisir pour un curseur. À la première
+    rencontre, la question garde sa forme habituelle et montre toutes ses
+    bonnes réponses.
+  Un QCM déjà réussi montre au hasard une partie de ses bonnes réponses ;
+    les autres sont rappelées dans la correction.
+  L'historique garde chaque affichage d'une question (énoncé et réponses
+    proposées). Au retour, le jeu tire jusqu'à dix fois pour en trouver un
+    jamais montré ; à défaut, le plus ancien revient. Après une erreur, la
+    question peut aussi changer de forme (environ une fois sur trois,
+    jamais à écrire) ; avant, elle gardait toujours la même.
+  391 questions nouvelles (330 cliniques, 61 en lecture critique d'article),
+    préfixe « v69- », sur les objectifs les plus souvent tirés au sort qui
+    avaient le moins de questions. Chacune porte sur un fait absent de la
+    banque, avec deux reformulations et trois pièges de rechange. Elles sont
+    à la fin des modules (bloc « questions nouvelles v69 »).
+  Recommandations mises à jour : infection urinaire de l'homme (SPILF 2026),
+    pneumonie (SPILF 2025), coqueluche et endocardite (HAS 2024), pyélonéphrite
+    de l'enfant (GPIP 2024), CMV et grossesse (HAS 2025), paracétamol (RCP
+    2024), aide à mourir (loi du 19 août 2026), délai de l'IVG en semaines
+    de grossesse et d'aménorrhée, première prescription du méthylphénidate
+    (en ville depuis 2021), dépendance à l'alcool (CIM-11 : trois mois si
+    l'usage est continu), antibiotiques de l'endocardite (ESC 2023 et
+    consensus français 2025), vitamine K1 du nouveau-né, éviction scolaire
+    de l'angine et de la scarlatine à streptocoque (24 heures, HCSP 2023),
+    taux de pauvreté (15,4 % en 2024, INSEE), VIH et allaitement (possible
+    sous conditions strictes, HAS-CNS-ANRS 2024), grippe (pas de vaccin
+    avant 6 mois : on vaccine la mère enceinte et l'entourage).
+  Vrai/faux : les affirmations en « il » ou « elle » ont été relues avec
+    leur énoncé ; 17 cartes où le pronom ne désignait rien de clair nomment
+    maintenant leur sujet.
+
+Nouveautés v68 (corrections d'affichage et clavier)
+  Appariement incomplet : les liens manquants partent de la bonne
+    étiquette (ils partaient du coin haut gauche) et la copie corrigée
+    retrace ses liens sur sa propre mise en page (téléphone compris).
+  Temps écoulé ou question passée : choix multiples et unique montrent les
+    bonnes réponses en pointillé ; la rafale vrai/faux corrige
+    l'affirmation en cours ; l'ordre n'affiche plus « 0 → n » pour une
+    étape non placée ; le tri range les éléments restés au centre dans
+    leur bonne colonne, en pointillé.
+  Cartes corrigées pleinement lisibles (n'étaient plus qu'à 40 %),
+    pastilles V/F centrées, mots longs coupés avec un trait d'union.
+  Clavier : plein écran sur E (F ne veut plus dire que « Faux »), Échap
+    quitte le plein écran, Entrée valide une grille complète, et les
+    boutons du pupitre ou la liste des musiques ne gardent plus le focus
+    après un clic (Espace rejouait le dernier bouton, la liste bloquait
+    tous les raccourcis).
+  Décor et vaisseau en plein écran : le décor garde ses proportions (la
+    hauteur de la piste fixe l'échelle, la largeur montre plus ou moins
+    de paysage au lieu de l'étirer). Le vaisseau, ses lignes de vol, sa
+    flamme et son ombre grandissent dans le même rapport (référence :
+    piste de 440 px de haut ; taille inchangée en fenêtre et sur
+    téléphone). Dès le chargement, le décor est à ses proportions
+    et dans son état de départ (grille au sol, ombre du vaisseau) :
+    decors.js est chargé juste après la piste, avant le reste du jeu.
+  Son mémorisé : s'il était activé, le bouton reste activé au
+    rechargement et la musique démarre au premier clic ou à la première
+    touche (le navigateur interdit le son avant un geste du joueur).
+  Pause : passer en plein écran ou en fenêtre pendant la pause
+    redessine aussitôt la piste, le vaisseau et sa traînée à la bonne
+    taille (ils attendaient la reprise).
+
+Nouveautés v67 (refonte)
+  Plein écran : bouton en haut à droite ou touche F (Échap pour sortir).
+    F est réservé à « Faux » (v68). La piste et le panneau de réponse
+    occupent tout l'écran, sans en-tête ni tableau de bord.
+  LCA activable : le bouton « LCA » retire la LCA du tirage, des combos, de
+    la couverture et des barres de maîtrise (réglage gardé dans le
+    navigateur, clé edn-sprint-lca).
+  Grade à la place du score : la tuile du haut montre le rang global et le
+    pourcentage restant jusqu'au rang suivant ; chaque bonne réponse
+    affiche son gain. « Série » compte les bonnes réponses d'affilée,
+    rapides ou non.
+  Montées de rang : celle d'une matière est un petit bandeau à son logo et
+    sa couleur ; la montée globale prend l'écran avec rayons, éclair et
+    fanfare.
+  Acquis : une carte n'est plus « acquise » après un seul rappel. Sa part
+    verte se consolide à chaque rappel espacé (échelle de 7 jours) et
+    pâlit avec le temps.
+  Musique refaite (src/musique.js, data/banques-musicales.js) : 12 pistes
+    électro (supersaw, reese, wobble, chiptune, piano…) qui ajoutent des
+    couches avec l'allure, montent en tension puis lâchent un « drop » de
+    8 mesures à chaque palier (niveaux 4, 7 et 11), et varient la mélodie
+    toutes les 4 mesures. Format d'une banque : bpm, gamme, 4 accords,
+    motifs de 16 pas (kick, snare, hat, basse, arpège, lead), mélodies de
+    32 pas.
+  Phases secrètes (src/secrets.js) : 9 niveaux cachés (8 bits, hyperespace,
+    abysses, aurore, cristal, minuit, encre, supernova, éclipse), chacun
+    avec décor, couleurs, musique et règle propres. Rares au début, plus
+    fréquentes aux hautes difficultés, jamais deux de suite (30 réponses
+    d'écart). Une erreur interrompt la phase ; la réussir l'inscrit dans
+    la collection « Secrets » du tableau de bord (clé edn-sprint-secrets).
+  Annales : les TCS 1 à 4 de 2024-P2 sont codés ; modele.json recalculé.
+  Contrôle qualité : 36 indices qui contenaient la réponse et 5 alias
+    repris dans l'énoncé corrigés. Deux cartes jumelles (même question
+    posée par deux items) ne reviennent plus dans la même fenêtre.
+  Réponses plus « jeu » : le panneau est compact et monte en douceur
+    par-dessus le bas de la piste quand il faut (rien d'autre ne bouge ;
+    HUD à largeurs fixes). Le rappel de l'énoncé et la précision bonus
+    s'affichent sur la ligne de consigne, les propositions sur une rangée
+    réservée : ils ne font plus grandir le panneau. L'appariement
+    se fait en reliant deux colonnes (clic ou glisser, une couleur par paire),
+    le tri par flèches qui envoient chaque élément dans sa colonne, l'ordre
+    sur une frise numérotée ; la correction s'affiche en place (vert, rouge,
+    lien attendu en pointillés).
+  Plus de défilement dans le panneau : pendant la correction la piste peut
+    descendre plus bas, la correction passe sur deux colonnes sur grand
+    écran (Valider masqué), et le texte rétrécit légèrement si besoin.
+  Récapitulatif : la notion précède chaque question, une pastille remplace
+    la barre pleine des cartes seules, « Par item » suit l'ordre de
+    probabilité (la liste en double est retirée).
+  Nettoyage : graphe-edn.json, lca.py, precisions_v62.py et
+    _sauvegarde-v60 supprimés ; feuille de style dédoublonnée.
+
+Nouveautés v66 (interface et récapitulatif)
+  Saisie : une faute de frappe est tolérée (1 lettre dès 6 caractères,
+    2 dès 14), jamais sur les chiffres, entre hypo et hyper, ni quand la
+    saisie est une autre réponse connue (typoMatch dans src/reponses.js).
+    La correction le signale et affiche « Ta réponse » en cas d'erreur.
+  Curseurs : boutons −/+ d'un cran ; unités accordées (1 paire, 1 jour).
+  Raccourcis : 1-9 pour les choix et l'ordre, ← Vrai / → Faux (ou V / N)
+    pour la rafale, P pour
+    la pause, F pour le plein écran (Échap pour sortir), Entrée pour
+    valider une grille complète (ordre, appariement, tri ; Espace active
+    le bouton sous le focus), Entrée ou Espace pour la question suivante.
+  Énoncé : quand la bulle de la question quitte la piste, elle reste
+    lisible au-dessus de la réponse (« Énoncé · … »).
+  Correction : survoler le panneau retient la question suivante ; la
+    barre du haut décompte le temps avant la suite.
+  Onglet Session : questions, réussite, points, meilleure série, combos,
+    précisions, temps moyen, réussite par matière, régularité sur 14
+    jours et erreurs de la session avec leur corrigé.
+  Entraînement ciblé : bouton « S'entraîner » sur une case de fiches,
+    un item ou une matière ; « Rejouer » les erreurs de la session ou de
+    l'onglet À revoir jusqu'à les réussir. Pas de combo pendant ce mode.
+    Les réponses sont enregistrées comme d'habitude (format inchangé).
+  Programme : groupe « Priorités », items jouables triés par probabilité
+    EDN, avec la part estimée de l'épreuve pour chaque item.
+
+  Maîtrise des EDN (en-tête du tableau de bord) : grande barre totale,
+    rangs A et B, titre de joueur (Externe … Prêt pour les EDN). Vert =
+    acquis, rouge = erreur à corriger, vide = pas encore testé ou oublié.
+    100 % = toutes les questions possibles du programme rappelées, chaque
+    objectif pesant sa probabilité aux EDN ; un objectif sans carte compte
+    vide. Les mêmes barres apparaissent par UE (tout le programme), par
+    matière, par item, sur les tuiles et les fiches.
+  Mémoire (memoryStates et cardMemory dans src/progression.js), calculée
+    depuis l'historique sans champ de sauvegarde en plus : le rappel
+    estimé d'une carte vaut 2^(−t / demi-vie). Première réussite : 2 jours
+    de demi-vie ; chaque réussite la multiplie par 1,6 à 3,2 (plus si la
+    carte était presque oubliée). Une erreur la divise par 3 (12 h au
+    moins) et met la carte en rouge ; ce rouge s'estompe (demi-vie 7 j).
+    Une erreur revient après trois questions et 1 min au moins, d'abord en
+    variante (autre carte du même objectif, de préférence jamais vue et
+    proche par ses réponses), puis telle quelle 30 min après une variante
+    réussie. Ratée encore, elle s'espace : 5 min, 20 min, 2 h, le lendemain
+    (relearnSteps). Les rappels d'erreurs prennent au plus 75 % des tirages
+    et les erreurs du jour passent avant celles des jours précédents. Une
+    carte acquise
+    revient quand son rappel passe sous 85 % (dueReview, src/selection.js).
+    Onglet Mémoire : cartes dues, acquises, en train de pâlir, en erreur,
+    jamais vues, prévision sur 7 jours, « Réviser les questions dues ».
+
+  Grades façon parties classées (src/dashboard.js, rankTiers) : Externe,
+    Interne, Chef de clinique, Praticien hospitalier, Professeur (III, II,
+    I), Doyen, Major des EDN, selon la maîtrise pondérée. Badge en haut de
+    page, grade par matière et par UE, rangs A et B. Note estimée sur 20
+    (maîtrise × 20) ; rang A validé à 14/20 (repère doré sur la barre).
+    Classement : « top X % » et rang estimé, au choix sur la promotion
+    EDN 2023 ou 2024 (constante cohorts). Le CNG ne publie pas la
+    distribution des notes ; seul repère public, en 2023 87,5 % des 8 161
+    présents ont atteint 14/20 au rang A. Les notes sont supposées
+    normales (écart-type 1,4/20) avec une moyenne calée sur ce taux.
+    Promotion ou rétrogradation : annonce sur la piste avec écusson, éclat
+    et son (sfx promote / demote dans src/musique.js) ; par matière, seuls
+    les changements de grade sont annoncés.
+
+Nouveautés v65
+  Son de combo validé : la basse glissée (qui sonnait comme une voix) est
+    remplacée par une basse franche dans l'accord ; l'accord tenu n'a plus
+    de vibrato.
+  Rafale vrai/faux : les boutons ne gardent plus l'état de la réponse
+    précédente. Chaque affirmation sort à gauche, la suivante entre avec un
+    balayage lumineux ; des pastilles V/F suivent la progression.
+  Projecteur : dans un QCM à plusieurs réponses, chaque bonne réponse
+    cliquée s'affiche en grand sur la piste (« 2 / 4 »). À la correction,
+    les réponses composées défilent une par une en grand sur la piste,
+    synchronisées avec les pastilles du panneau (spotlight et
+    trackSequence dans src/game.js).
+  Nouveaux items : 76 (alcool), 353 (risque suicidaire), 195 (Horton, PPR,
+    Takayasu), 226 (TVP et embolie pulmonaire).
+
+Nouveautés v64
+  Étiquette de la piste : elle annonce la case de la notion attendue
+    (Diagnostic, Médicament, Germe ou toxique, Valeur · mmol/L…) et la
+    modalité (· 3 réponses, · ordre, · associations). Les précisions bonus
+    ont leur propre étiquette (« Précision · Médicament »). Code :
+    answerTypeLabel et precisionTypeLabel dans src/questions.js.
+  Sons ajoutés : annonce d'une précision bonus (fanfare qui monte à chaque
+    précision), précision ratée, départ de combo (montée dont la longueur
+    annonce la taille). Chaque taille de combo ×2 à ×8 a sa signature
+    (arpège plus long, basse plus grave, accord tenu au-delà de ×4) et
+    chaque relais monte d'un degré.
+  Réponses à taper : le mot-clé suffit. « Brown-Séquard » valide
+    « Syndrome de Brown-Séquard », « Gilbert », « temps immortel »… (têtes
+    génériques retirées par answerKeys dans src/reponses.js). Les
+    qualificatifs passent en précision bonus (Hématome sous-dural, puis
+    « Forme ? Chronique ») ; les réponses doubles deviennent des QCM.
+  Nouveaux items : 232 (fibrillation atriale), 339 (SCA), 279 (cirrhose).
+
+Nouveautés v63
+  Effets des réponses : chaque clic juste fait une note montante et des
+    étincelles, une erreur un son grave et une secousse, une précision
+    réussie un carillon doré. Rafale vrai/faux : chaque affirmation glisse.
+    Les sons passent par SprintMusic.sfx (src/musique.js) et suivent
+    l'harmonie de la musique en cours.
+  Correction révélée une sous-réponse à la fois : les réponses composées
+    sont découpées en pastilles qui apparaissent une par une avec un son,
+    suivies des précisions bonus en doré. L'explication s'affiche ensuite.
+  Salve de contenus : 14 items de plus (234, 188, 161, 187, 66, 278, 213,
+    81, 194, 335, 108, 151, 340, 57). Toutes les matières sont couvertes.
+
+Nouveautés v62
+  Réponses notées de 0 à 1. Choix unique, choix multiples et vrai/faux
+    se valident au clic : une bonne réponse se verrouille, une erreur arrête
+    la question. Appariement, tri, ordre et intervalle comptent au prorata.
+    Les points suivent la part réussie ; la manche compte comme réussie pour
+    la difficulté à partir de 75 % ; seul un 100 % prolonge un combo.
+  Précisions bonus : après une réponse parfaite, une carte peut enchaîner
+    une ou plusieurs questions courtes (dose, seuil, examen, antidote…).
+    Leur probabilité et leur nombre augmentent avec la difficulté. Une
+    précision ratée ou le temps écoulé arrêtent la série sans pénalité.
+    Elles sont écrites dans le champ precisions d'une carte ou dans
+    tools/revisions/precisions.py, à appliquer après les modules d'items.
+  Durée et points selon la modalité : chaque modalité a une charge de
+    réponse (nombre d'options, de paires, d'affirmations…) qui allonge la
+    fenêtre de réponse et pondère les points, avec la difficulté de la carte.
+  Panneau de réponse agrandi : consigne et progression en en-tête, choix en
+    cartes lisibles, grille corrigée conservée dans la correction.
+  Le bot de démo répond à toutes les modalités et aux précisions.
+
+Réécrire un item (cartes « révisées »)
+  1. Écrire un module dans tools/revisions/ (voir item152.py) : énoncé de
+     15 mots au plus, réponse = une notion canonique rangée dans une case,
+     2 à 8 indices de cours et 1 discriminant, modalité adaptée (saisie,
+     choix unique, choix multiples, curseur, ordre), combos.
+  2. python3 tools/revisions/appliquer.py <module> retire les anciennes
+     cartes de l'item, reprend leurs identifiants d'historique quand une
+     nouvelle carte les remplace, et ajoute les autres à data/retirees.json
+     pour que les sauvegardes restent importables.
+  3. python3 tools/build_content.py vérifie les règles des cartes révisées.
+  4. Règles vérifiées par le compilateur : énoncé ≤ 15 mots, réponse
+     principale ≤ 6 mots hors saisie, 2 à 8 signes, appariement de 3 à 6
+     paires aux libellés de droite uniques, tri de 4 à 8
+     éléments, case parmi NOTION_KINDS, icône de data/pictogrammes.js,
+     thème de data/themes.js, identifiants uniques (préfixe par item).
+  Tous les items sont réécrits (368 modules, 7 362 cartes).
+
+Ajouter des questions
+
+  Mode d’emploi complet : tools/ATELIER.md. En bref :
+  1. Écrire un fichier texte, une question par ligne (13 champs).
+  2. python3 -B tools/ajouter.py nouvelles.txt contrôle le fichier : format,
+     réponse trahie par l’énoncé ou les indices, question déjà posée.
+  3. python3 -B tools/ajouter.py nouvelles.txt --ecrire ajoute les cartes à la
+     fin des modules, leurs déclinaisons à tools/variantes/, puis reconstruit
+     le jeu.
+  Ne pas modifier à la main data/relations*.json, data/notions.json,
+  data/offline-*.js ni data/couverture.csv : ils sont produits par les outils
+  et toute retouche serait perdue. La source d’une carte est son module
+  (tools/revisions/itemNNN.py), celle de ses déclinaisons tools/variantes/.
+
+Organisation du code
+
+  data/relations.json         Banque de questions, indices, alias et combos.
+  data/relations-indices.json Liens indice → carte (clueEdges), séparés de relations.json
+                              pour rester sous la limite de synchronisation (≈ 25 Mo).
+  data/relations-cues.json    Indices des cartes (cues), séparés de relations.json depuis la
+                              vague 33 pour la même raison (relations.json : 25,4 → 20,6 Mo).
+  data/referentiel.json       Items, objectifs et relevés partiels d’annales.
+  data/notions.json           Notions, lacunes indexées et fiches complémentaires.
+  data/sigles.json             Développements affichés et alias générés.
+  data/{themes,pictogrammes}.js   Palettes et tracés SVG.
+  data/banques-musicales.js   Rythmes, gammes et timbres.
+  data/obstacles.js           Altitudes et profils des lignes de vol.
+  tools/ajouter.py           Contrôle et ajout de questions depuis un fichier texte.
+  tools/revisions/           Un module par item : source unique des cartes.
+  tools/variantes/           Reformulations et pièges de rechange (source).
+  tools/build_content.py     Validation et génération des exports.
+  tools/build_variantes.py   tools/variantes/ → data/offline-variantes.js.
+  src/questions.js           Index de la banque et variantes d’indices.
+  src/selection.js           Tirage des cartes et planification des combos.
+  src/formes.js              Formes de révision (rappel, vrai/faux, paire, tri) et mesure Transfert.
+  src/reponses.js            Saisie, suggestions et contrôles de réponse.
+  src/sauvegarde.js          Lecture, écriture, export et import de la progression.
+  src/progression.js         Score, difficulté et mémoire, calculés depuis l’historique.
+  src/dashboard.js           Consultation du référentiel et de la couverture.
+  src/game.js                Horloge de jeu et transitions entre manches.
+  src/{decors,piste,propulsion,visuels}.js   Rendu du parcours.
+  src/musique.js             Synthèse, arrangement adaptatif et jingles.
+  src/secrets.js             Phases secrètes, décors et collection.
+
+Le HTML charge des scripts classiques différés dans un ordre explicite.
+Conserver cet ordre pour que l’ouverture directe de index.html fonctionne.
+
+Sauvegarde (en ligne ou en ouverture directe)
+  La progression reste dans le navigateur du joueur : base IndexedDB
+  « edn-sprint », une fiche par réponse. Rien n’est envoyé sur le site.
+  Elle est liée à l’adresse : https://nom.github.io, quel que soit le
+  dossier, a une seule sauvegarde. Une version d’essai publiée sous la
+  même adresse partage donc la progression du vrai jeu ; pour un essai
+  séparé, changer saveDatabase, storageKey et secretKey, ou utiliser localhost.
+  L’ancienne sauvegarde (localStorage, clé edn-sprint-pilot-v1) est reprise
+  au premier lancement. Cette clé sert ensuite de secours si IndexedDB
+  est indisponible.
+  Une réponse à une carte inconnue est mise de côté, jamais supprimée, et
+  compte de nouveau si la carte revient. Garder tout de même stables les
+  identifiants des cartes, sinon le joueur repart de zéro sur la carte renommée.
+  Le fichier exporté (version 1) contient les réponses et la collection
+  secrète. L’import fusionne et ne retire rien. Pour passer d’un appareil
+  à l’autre : Exporter, puis Importer.
+  Safari peut effacer les données d’un site resté 7 jours sans visite :
+  exporter une copie de temps en temps.
+
+Tirage adaptatif
+  Le tirage pioche dans toute la banque : le niveau ne restreint plus le
+  stock, il donne une préférence. Le poids d’une carte combine la
+  probabilité de son objectif (répartie entre ses cartes), le poids de
+  son item, la proximité entre le niveau et sa difficulté ressentie
+  (décroissance exponentielle, échelle 1,5 niveau) et une priorité :
+  nouvelle 4, ratée 2,5, réussie 1. La difficulté ressentie est la
+  difficulté auteur corrigée par le taux d’échec observé du joueur
+  (lissé, réponses lentes comptées pour 0,3 erreur). Les 120 dernières
+  cartes sont normalement écartées. La LCA garde sa part des tirages.
+  Révisions espacées : une première réussite rapide sans erreur donne
+  une demi-vie de 6 jours (2 jours sinon) ; chaque réussite suivante la
+  multiplie selon le rappel attendu, ×1,2 si rapide, ×0,8 si lente. Les
+  révisions dues occupent au plus 35 % des tirages.
+  Réapprentissage par carte sœur : après une erreur, le premier rappel
+  repose la même carte ; ensuite, un rappel sur deux passe par une autre
+  carte du même objectif (siblingFor/standInFor dans selection.js,
+  state.recalls dans progression.js). La notion est revue sous un autre
+  angle, ce qui évite d'apprendre une formulation par cœur.
+  Les combos suivent les transitions de la banque. Ils commencent à
+  deux cartes et peuvent atteindre cinq. Le taux de réussite sur les
+  douze derniers combos évalués module le tirage de leur fréquence et
+  de leur longueur. Les étapes peuvent mélanger saisie libre, choix
+  unique, choix multiples, curseurs et remise en ordre. Si aucun chemin
+  de la taille tirée ne convient au niveau, le jeu en cherche un plus
+  court. Les anciennes sauvegardes restent compatibles.
+
+Vrai/faux doublés
+  Dans les modules, une affirmation peut porter son inverse :
+  "V Texte vrai | texte faux" (ou "F Texte faux | texte vrai").
+  À chaque partie, le jeu affiche l’une des deux versions au hasard,
+  ce qui empêche d’apprendre la réponse par la forme de la phrase.
+  L’inverse garde les mêmes mots et change le fait décisif. Environ
+  3 570 affirmations sur 3 720 en ont un. Les mots absolus (toujours,
+  jamais, seul…) ont été neutralisés : ils ne signalent plus une
+  réponse fausse, ni dans les vrai/faux ni dans les options de choix.
+
+Après une baisse, trois bonnes réponses consécutives récupèrent un
+palier déjà atteint. Le compteur « Remontée » indique leur nombre.
+Les nouveaux paliers utilisent la moyenne récente et le taux cumulé,
+avec au moins sept réponses depuis le dernier changement de niveau.
+Passer une question compte comme une erreur pour la difficulté.
+
+La distance de chaque manche dépend du nombre de mots réellement
+affichés : énoncé, indices de la variante et choix ou libellés des
+contrôles. À vitesse égale, la durée varie entre −15 % et +50 %
+par rapport à une carte de 45 mots. Le bonus de rapidité et le
+déclenchement des indices suivent la distance propre à la manche.
+
+Vague 1 d'ajout (décembre 2026) : ≈ 1 000 cartes cliniques de
+difficulté 4-6 (identifiants « -v- » ou « -v2- ») sur les objectifs au
+plus fort taux de tirage par carte, la LCA exclue. Elles sont écrites en
+fin de module, dans un bloc « # --- variantes 2026-12 --- », généré
+depuis des fichiers texte de travail : ne pas les éditer à la main dans
+le module, elles seraient écrasées à la prochaine application du bloc.
+
+Vagues 2 à 4 d'ajout (décembre 2026) : 3 001 cartes de plus
+(identifiants « -w- »), réparties selon la même règle (objectif au plus
+fort taux de tirage par carte, plafonds 15 rang A, 8 rang B, LCA exclue).
+Même bloc de fin de module, mêmes fichiers de travail
+(travail-vf/variantes/itemNNN.txt). Contrôle qualité passé : aucune fuite
+d'indice, aucun mot absolu dans les mauvaises options, bonne réponse
+jamais systématiquement la plus longue, réponses ≤ 6 mots, 27 quasi-doublons
+avec des cartes existantes réécrits sous un autre angle, seuils et
+posologies relus (antibioprophylaxie de l'endocardite : clindamycine
+retirée par l'ESC 2023 ; TAVI : seuil d'âge 75 ans en 2021, 70 ans en 2025).
+
+Vague « couverture » (décembre 2026) : 538 cartes de plus (identifiants
+« -x- ») sur les 104 objectifs les plus mal couverts selon l'analyse des
+facettes (/mnt/project-files/analyse-objectifs : couverture_facettes.py
+puis classer.py). Elles sont dans le même fichier de travail
+travail-vf/variantes/itemNNN.txt, après la ligne
+« # --- couverture 2026-12 (vague 1) --- ». Résultat sur ces 104
+objectifs : couverture médiane 36 % → 64 %, robustesse 6 % → 30 %,
+besoin estimé 997 → 106 cartes ; 59 sont désormais « Correct ».
+Contrôle qualité passé (fuites, mots absolus, réponse la plus longue,
+quasi-doublons réécrits). Raccourcis : travail-vf/couverture/voirx.py
+ITEMS (objectifs de la vague) et voiry.py NNN-OO (objectifs choisis).
+
+Vague « couverture » 2 (décembre 2026) : 423 cartes de plus (identifiants
+« -y- ») sur les 130 objectifs suivants du classement (84 items), après la
+ligne « # --- couverture 2026-12 (vague 2) --- » des fichiers
+travail-vf/variantes/itemNNN.txt. Résultat sur ces 130 objectifs :
+couverture médiane 33 % → 60 %, robustesse 5 % → 29 %, besoin estimé
+997 → 164 cartes ; 49 « Correct ». Contrôle qualité passé (vérificateur
+propre, quasi-doublons réécrits). Banque : 11 324 cartes. La vague
+suivante du classement compte 139 objectifs (besoin ≈ 1 000 cartes).
+
+Vague « couverture » 3 (décembre 2026) : 331 cartes de plus (identifiants
+« -z- ») sur les 139 objectifs suivants (99 items ; l’item 176, déjà
+couvert en vague 2, a été laissé), après la ligne
+« # --- couverture 2026-12 (vague 3) --- ». Résultat sur ces 139 objectifs :
+couverture médiane 33 % → 55 %, robustesse 5 % → 27 %, besoin estimé
+998 → 323 cartes ; 34 « Correct ». Contrôle qualité passé (vérificateur
+propre, 7 quasi-doublons réécrits, test navigateur). Banque : 11 655 cartes.
+Copie du classement d’avant : analyse-objectifs/classement-avant-vague3.csv.
+
+Couverture, vague 4 (2026-12-06) : 263 cartes « -u- » pour 143 objectifs de
+97 items (5 items déjà couverts laissés tels quels), bloc
+« # --- couverture 2026-12 (vague 4) --- ». Résultat sur ces 143 objectifs :
+couverture médiane 33 % → 50 %, robustesse 5 % → 20 %, besoin estimé
+999 → 545 cartes ; 16 « Correct ». Contrôle qualité passé (vérificateur
+propre, 26 quasi-doublons réécrits, test navigateur). Banque : 11 918 cartes.
+Copie du classement d’avant : analyse-objectifs/classement-avant-vague4.csv.
+
+Couverture, vague 5 (2026-12-06) : 283 cartes « -s- » pour 148 objectifs
+jamais traités par les vagues précédentes (liste :
+analyse-objectifs/vague5-objectifs.txt, lue par couverture/voirx.py), 108 items,
+bloc « # --- couverture 2026-12 (vague 5) --- ». Résultat sur ces 148 objectifs :
+couverture médiane 30 % → 42 %, robustesse 5 % → 14 %, besoin estimé
+1 000 → 786 cartes. Contrôle qualité passé (vérificateur propre, 1 quasi-doublon
+réécrit, test navigateur). Banque : 12 201 cartes.
+Copie du classement d’avant : analyse-objectifs/classement-avant-vague5.csv.
+
+Couverture, vague 6 (2026-12-06) : 295 cartes « -q- » pour 152 objectifs
+jamais traités (liste : analyse-objectifs/vague6-objectifs.txt), 93 items
+(152, 337, 278, 11, 108, 280 sautés car déjà très fournis), bloc
+« # --- couverture 2026-12 (vague 6) --- ». Résultat sur ces 152 objectifs :
+couverture médiane 28 % → 39 %, robustesse 4 % → 13 %, besoin estimé
+1 002 → 803 cartes. Contrôle qualité passé (vérificateur propre, aucun vrai
+doublon, test navigateur). Banque : 12 496 cartes.
+Copie du classement d’avant : analyse-objectifs/classement-avant-vague6.csv.
+
+Couverture, vague 7 (2026-12-06) : 204 cartes « -j- » sur 172 objectifs jamais
+traités (104 items ; 239, 337, 353, 33, 310, 15, 167, 309 sautés car déjà bien
+couverts), bloc « # --- couverture 2026-12 (vague 7) --- ». Résultat :
+couverture médiane 26 % → 36 %, robustesse 7 % → 14 %, besoin estimé
+1 000 → 779 cartes. Contrôle qualité passé (vérificateur propre, aucun vrai
+doublon, test navigateur). Banque : 12 700 cartes.
+Copie du classement d’avant : analyse-objectifs/classement-avant-vague7.csv.
+
+Couverture, vague 8 (2026-12-06) : 146 cartes « -h- » sur 168 objectifs jamais
+traités (112 items, 214 sauté car déjà fourni), bloc « # --- couverture 2026-12
+(vague 8) --- ». Résultat : couverture médiane 26 % → 38 %, robustesse
+4 % → 15 %, besoin estimé 1 003 → 736 cartes. Contrôle qualité passé.
+Banque : 12 846 cartes. Classement d’avant : classement-avant-vague8.csv.
+
+Vague 9 de couverture (2026-12-06, nuit) : 167 cartes « -g- » sur 177 objectifs jamais traités (127 items, liste analyse-objectifs/vague9-objectifs.txt), bloc « # --- couverture 2026-12 (vague 9) --- » des fichiers travail-vf/variantes/itemNNN.txt. Couverture médiane des objectifs visés 33 → 36 %, robustesse 5 → 11 %, besoin estimé 1 003 → 903. Gain de couverture plus faible : beaucoup de cartes testent des notions absentes des corrections existantes. QC : aucun doublon, test navigateur OK. Banque : 13 013 cartes.
+
+Vague 10 de couverture (2026-12-06, nuit) : 190 cartes « -f- » sur 193 objectifs jamais traités (analyse-objectifs/vague10-objectifs.txt, choisis par analyse-objectifs/selection_vague.py), bloc « # --- couverture 2026-12 (vague 10) --- ». Cartes écrites sur les facettes manquantes repérées par voirx.py : couverture médiane 29 → 36 %, robustesse 5 → 8 %, besoin 1 004 → 941. Le vérificateur (travail-vf/verif_nouvelles.py) ne rejette plus une QRU dont la bonne réponse est la plus longue : il affiche le taux, à viser autour de 25 % (la banque était tombée à 3 %). QC : aucun doublon. Banque : 13 203 cartes.
+
+Vague 11 de couverture (2026-12-06, nuit) : 340 cartes « -e- » sur 207 objectifs jamais traités (132 items, analyse-objectifs/vague11-objectifs.txt), bloc « # --- couverture 2026-12 (vague 11) --- ». Cartes ciblées sur les facettes manquantes (lignes « J » de voirx.py), environ 1,6 carte par objectif : couverture médiane 32 → 41 %, robustesse 5 → 9 %, besoin 1 000 → 868. Nouveau fichier travail-vf/variantes/item288.txt. Bonne réponse la plus longue dans 41 % des QRU de la vague (correctif, la banque était à 3 %). QC : aucun vrai doublon, test navigateur OK. Banque : 13 543 cartes.
+
+Rééquilibrage des formes (2026-12-06, nuit, après la rétrospective 2) : 865 QRU réécrites (un piège raccourci ou allongé, la bonne réponse inchangée) : rang de la bonne réponse par longueur 1er/2e/3e/4e = 24/32/25/19 % au lieu de 13/47/22/19 %, la longueur ne trahit plus la réponse. 510 QRM « 4 bonnes sur 5-6 » : une bonne réponse transformée en piège proche (même thème, fait décisif changé), la correction écrite reste vraie ; part des QRM à 4 bonnes 70 → 50 %, à 3 bonnes 27 → 46 %. Les cartes des blocs variantes ont été corrigées aussi dans travail-vf/variantes/*.txt. Fichiers de travail : travail-vf/reequilibrage/. Banque inchangée : 13 543 cartes.
+
+Vague 12 de couverture (2026-12-07, nuit) : 488 cartes « -d- » sur 227 objectifs jamais traités (148 items, analyse-objectifs/vague12-objectifs.txt), bloc « # --- couverture 2026-12 (vague 12) --- ». Cartes ciblées sur les lignes « J » de voirx.py, environ 2,1 cartes par objectif : couverture moyenne des objectifs visés 32 → 45 %, robustesse 13 → 18 %, besoin 1 003 → 725 (besoin total de la banque 17 227 → 16 910). 20 quasi-doublons retirés au QC, test navigateur OK. Bonne réponse la plus longue dans 30 % des QRU de la vague (hasard 25 %). Banque : 14 031 cartes.
+
+Vague 13 de couverture (2026-12-07, nuit) : 536 cartes « -b- » sur 226 objectifs jamais traités (154 items, analyse-objectifs/vague13-objectifs.txt), bloc « # --- couverture 2026-12 (vague 13) --- ». Couverture moyenne des objectifs visés 30 → 44 %, robustesse 11 → 17 %, besoin 1 000 → 671 (besoin total de la banque 16 910 → 16 634). 43 quasi-doublons retirés au QC, test navigateur OK. Bonne réponse la plus longue dans 24 % des QRU de la vague, la plus courte dans 21 % (hasard 25 %). Banque : 14 567 cartes.
+
+Vague 14 de couverture (2026-12-07, nuit) : 434 cartes « -n- » sur 233 objectifs jamais traités (141 items, analyse-objectifs/vague14-objectifs.txt), bloc « # --- couverture 2026-12 (vague 14) --- ». Couverture moyenne des objectifs visés 29 → 44 %, robustesse 11 → 18 %, besoin 1 001 → 619 (besoin total de la banque 16 634 → 16 034). 36 quasi-doublons retirés au QC, test navigateur OK. Bonne réponse la plus longue dans 20 % des QRU de la vague, la plus courte dans 26 % (hasard 25 %). Banque : 15 001 cartes.
+
+Vague de couverture 15 (2026-12-07) : 327 cartes « -m- » (37 quasi-doublons retirés) sur 240 objectifs jamais traités de 145 items ; couverture des facettes 28 → 42 %, robustesse 8 → 16 %, besoin de ces objectifs 1 004 → 570 (total 16 034 → 15 529). Banque : 15 328 cartes.
+
+Vague de couverture 16 (2026-12-07) : 270 cartes « -r- » (30 quasi-doublons retirés, 22 V/F renommées pour se distinguer des cartes existantes) sur 289 objectifs jamais traités de 164 items ; couverture des facettes 30 → 44 %, robustesse 13 → 22 %, besoin de ces objectifs 1 000 → 498 (total 15 529 → 15 024). Banque : 15 598 cartes.
+
+Vague de couverture 17 (2026-12-07) : 365 cartes « -t- » (18 quasi-doublons retirés, 23 V/F renommées pour se distinguer des cartes existantes) sur 251 des 260 objectifs jamais traités de 149 items (analyse-objectifs/vague17-objectifs.txt) ; couverture des facettes 26 → 44 %, robustesse 6 → 20 %, besoin de ces objectifs 1 000 → 389 (total 15 024 → 14 386). QRU de la vague : bonne la plus longue 25 %, la plus courte 14 %. Banque : 15 963 cartes.
+
+Vague de couverture 18 (2026-12-07) : 390 cartes « -o- » (22 quasi-doublons retirés, 19 V/F renommées pour se distinguer des cartes existantes) sur 267 des 274 objectifs jamais traités de 141 items (analyse-objectifs/vague18-objectifs.txt) ; couverture des facettes 25 → 44 %, robustesse 6 → 17 %, besoin de ces objectifs 1 002 → 434 (total 14 386 → 13 510). QRU de la vague : bonne la plus longue 21 %, la plus courte 14 %. Banque : 16 353 cartes.
+
+Vague de couverture 19 (2026-12-07) : 582 cartes « -i- » (21 quasi-doublons retirés, 23 cartes renommées pour se distinguer des cartes existantes) sur 317 des 321 objectifs jamais traités de 166 items (analyse-objectifs/vague19-objectifs.txt) ; couverture des facettes 28 → 51 %, robustesse 7 → 22 %, besoin de ces objectifs 1 000 → 240 (total 13 510 → 12 757). QRU de la vague : bonne la plus longue 24 %, la plus courte 21 %. Banque : 16 935 cartes. relations.json scindé ensuite : les liens indice → carte (clueEdges) sont dans data/relations-indices.json (4,7 Mo), relations.json passe à 21,1 Mo ; appliquer.py et build_content.py lisent et écrivent les deux fichiers, résultat de construction identique.
+
+Vague de couverture 20 (2026-12-07) : 516 cartes « -l- » (9 quasi-doublons retirés, 56 cartes renommées pour se distinguer des cartes existantes) sur 367 des 373 objectifs jamais traités de 168 items (analyse-objectifs/vague20-objectifs.txt) ; couverture des facettes 27 → 47 %, robustesse 0 → 20 % (médianes), besoin de ces objectifs 1 001 → 239 (total 12 757 → 12 009). QRU de la vague : bonne la plus longue 22 %, la plus courte 16 %. Banque : 17 451 cartes.
+
+Vague de couverture 21 (2026-12-07) : 758 cartes « -a- » (13 quasi-doublons retirés, 54 cartes renommées pour se distinguer des cartes existantes) sur 433 des 439 objectifs jamais traités de 156 items (analyse-objectifs/vague21-objectifs.txt) ; couverture des facettes 28 → 47 %, robustesse 0 → 23 % (médianes), besoin de ces objectifs 1 001 → 207 (total 12 009 → 11 263). QRU de la vague : bonne la plus longue 25 %, la plus courte 14 %. Banque : 18 209 cartes.
+
+Vague 22 (2026-12-07, 2e passage sur les objectifs déjà traités au besoin le plus fort) : 407 cartes « -c- » (22 quasi-doublons retirés, 29 renommées), 208/209 objectifs, 142 items. Couverture médiane 35 → 53 %, robustesse 4 → 23 %, besoin 1 003 → 346 (total 11 263 → 10 607). Banque : 18 616 cartes.
+
+Vague 23 (2026-12-07, 2e passage) : 232 cartes « -p- » (27 quasi-doublons retirés, 8 renommées), 146/152 objectifs, 110 items. Couverture médiane 35 → 49 %, robustesse 7 → 16 %, besoin 1 006 → 604 (total 10 607 → 10 227). Banque : 18 848 cartes.
+
+2026-12-07 : vague de couverture 24 (2e passage) : 163 cartes « -n2- » (12 quasi-doublons retirés, 5 renommées), 158/170 objectifs, couverture médiane 35→44 %, robustesse 9→17 %, besoin 1 005→671 (total 10 227→9 897).
+
+2026-12-07 : vague de couverture 25 (2e passage) : 162 cartes « -q2- » (15 quasi-doublons retirés, 7 renommées), 162/182 objectifs, couverture médiane 35→45 %, robustesse 9→20 %, besoin 1 001→571 (total 9 897→9 465).
+
+2026-12-07 : vague de couverture 26 (2e passage) : 138 cartes « -r2- » (16 quasi-doublons retirés, 14 renommées), 138/185 objectifs, couverture médiane 35→45 %, robustesse 9→18 %, besoin 1 003→655 (total 9 465→9 115).
+
+2026-12-07 : compaction de data/offline-data.js (25,1 → 21,2 Mo) : les indices sont rangés dans leur carte (champ k), history omis quand il vaut id, revised quand il vaut true ; le script en fin de fichier reconstruit ednGraph.cues et clueEdges à l’identique (comparaison node : données identiques, test navigateur OK).
+
+2026-12-07 : vague de couverture 27 (2e passage) : 154 cartes « -s2- » (15 quasi-doublons retirés, 16 renommées), 154/205 objectifs, couverture médiane 35→48 %, robustesse 9→20 %, besoin 1 005→557 (total 9 115→8 795).
+2026-12-07 : vague de couverture 28 (2e passage) : 192 cartes « -u2- » (22 quasi-doublons retirés, 3 renommées), 192/214 objectifs, couverture médiane 36→50 %, robustesse 6→19 %, besoin 1 000→477 (total 8 795→8 326).
+2026-12-07 : vague de couverture 29 (2e passage) : 225 cartes « -w2- » (39 quasi-doublons retirés, 3 renommées), 203/235 objectifs, couverture médiane 33→45 %, robustesse 5→17 %, besoin 1 000→433 (total 8 326→7 759).
+2026-12-07 : vague de couverture 30 (2e passage) : 212 cartes « -x2- » (53 quasi-doublons retirés, 2 renommées), 208/270 objectifs, couverture médiane 33→43 %, robustesse 4→12 %, besoin 1 001→526 (total 7 759→7 225).
+
+- Vague 31 (2026-12-07, fin du 2e passage) : 102 cartes « -y2- » (23 quasi-doublons retirés), 97/116 objectifs, couverture médiane 33→47 %, robustesse 0→9 %, besoin 370→166 (total 7 225→7 074) ; banque 20 196 cartes.
+
+- Vague 32 (2026-12-07, 3e passage, analyse-objectifs/selection_vague3.py) : 186 cartes « -z2- » (3 quasi-doublons retirés, 15 renommées), 182/190 objectifs, couverture médiane 40→50 %, robustesse 13→17 %, besoin 1 003→748 (total 7 074→6 820) ; banque 20 382 cartes.
+
+- Vague 33 (2026-12-07, 3e passage) : 197 cartes « -a3- » (3 quasi-doublons retirés, 18 renommées), 197/223 objectifs, couverture médiane 41→47 %, robustesse 15→19 %, besoin 1 000→754 (total 6 820→6 576) ; banque 20 579 cartes.
+  relations.json scindé ensuite : les indices (cues) sont dans data/relations-cues.json (4,7 Mo), relations.json passe de 25,4 à 20,6 Mo ; appliquer.py, build_content.py et verif_nouvelles.py lisent les deux, construction identique (offline-data.js inchangé à l’octet).
+
+- Vague 34 (2026-12-07, 3e passage) : 290 cartes « -b3- » (9 quasi-doublons retirés, 29 renommées), 254/270 objectifs, couverture médiane 45→52 %, robustesse 18→21 %, besoin 1 004→738 (total 6 576→6 312) ; banque 20 869 cartes.
+- Vague 35 (2026-12-07, 3e passage) : 344 cartes « -c3- » (33 quasi-doublons retirés, 6 renommées), 306/334 objectifs, couverture médiane 44→54 %, robustesse 21→24 %, besoin 1 001→644 (total 6 312→5 984) ; banque 21 213 cartes.
+- Vague 36 (2026-12-07, 3e passage) : 304 cartes « -d3- » (48 quasi-doublons retirés, 6 renommées), 296/360 objectifs, couverture médiane 40→46 %, robustesse 14→19 %, besoin 1 003→643 (total 5 984→5 697) ; banque 21 517 cartes.
+- Vague 37 (2026-12-07, fin du 3e passage) : 365 cartes « -e3- » (429 écrites, 64 quasi-doublons retirés, 12 renommées), 363/430 objectifs ; couverture médiane 41 → 48 %, robustesse 6 → 12 % ; besoin 965 → 519 (total 5 697 → 5 355) ; banque 21 882 cartes.
+- Vague 38 (2026-12-07, 4e passage) : 188 cartes « -f3- » (198 écrites, 10 quasi-doublons retirés, 12 fuites corrigées), 197 objectifs, couverture médiane 42→47 %, robustesse 13→17 %, besoin 1 001→897 ; banque 22 070 cartes.
+- Vague 39 (2026-12-07, 4e passage) : 249 cartes « -g3- » (258 écrites, 9 quasi-doublons retirés, 18 fuites corrigées), 258 objectifs, couverture médiane 46→50 %, robustesse 16,5→17 % ; besoin calculé stable (1 000→1 001) car les nouvelles facettes élargissent aussi les facettes attendues ; banque 22 319 cartes.
+- Vague 40 (2026-12-07) : 224 cartes « -h3- » (variantes ciblant les facettes non testées, 200 objectifs, 136 items) ; couverture médiane 46 → 56 %, robustesse 19,5 → 30,5 % ; besoin 604 → 238 (total 5 467 → 5 103) ; banque 22 543 cartes.
+- Vague 41 (2026-12-07) : 201 cartes « -i3- » (variantes ciblant les facettes non testées, 200 objectifs, 134 items) ; couverture médiane 43,5 → 52 %, robustesse 17 → 29 % ; besoin 582 → 196 (total 5 103 → 4 718) ; banque 22 744 cartes.
+- Vague 42 (2026-12-07) : 200 cartes « -j3- » (variantes ciblant les facettes non testées, 200 objectifs, 124 items) ; couverture médiane 42 → 50 %, robustesse 12 → 25 % ; besoin 511 → 133 (total 4 718 → 4 409) ; banque 22 944 cartes.
+- Vague 43 (2026-12-07) : 165 cartes « -k3- » (variantes ciblant les facettes non testées, 165 derniers objectifs candidats du 4e passage, 124 items) ; couverture médiane 46 → 57 %, robustesse 7 → 27 % ; besoin 357 → 70 (total 4 409 → 4 122) ; banque 23 109 cartes.
+- Vague 44 (2026-12-07) : 161 cartes « -l3- » (5e passage : objectifs encore « Manque de questions », variantes ciblant les facettes non testées, 110 items) ; couverture médiane 43 → 53 %, robustesse 14 → 25 % ; besoin 1 007 → 442 (total 4 122 → 3 557) ; banque 23 270 cartes.
+- Vague 45 (2026-12-07) : 200 cartes « -m3- » (5e passage, variantes ciblant les facettes non testées, 200 objectifs, 123 items) ; couverture médiane 47 → 54 %, robustesse 16 → 29 % ; besoin 817 → 298 (total 3 557 → 3 038) ; banque 23 470 cartes.
+- Vague 46 (2026-12-07) : 186 cartes « -n3- » (5e passage, tous les candidats restants de selection_vague5, 186 objectifs, 117 items) ; couverture médiane 42 → 49 %, robustesse 17 → 26 % ; besoin 449 → 179 (total 3 038 → 2 771) ; banque 23 656 cartes.
+- Vague 47 (2026-12-07) : 200 cartes « -o3- » (6e passage, selection_vague6 47 | head -200, 200 objectifs, 132 items) ; couverture médiane 46 → 51,5 %, robustesse 22 → 29 % ; besoin 676 → 387 (total 2 771 → 2 483) ; banque 23 856 cartes.
+- Vague 48 (2026-12-07) : 39 cartes « -p3- » (fin du 6e passage, tous les candidats restants de selection_vague6, 39 objectifs, 36 items) ; couverture médiane 35 → 48 %, robustesse 18 → 24 % ; besoin 80 → 33 (total 2 483 → 2 436) ; banque 23 895 cartes.
+- Vague 49 (2026-12-07) : 111 cartes « -q3- » (7e passage, selection_vague7, 111 objectifs, 85 items) ; couverture médiane 46 → 50 %, robustesse 24 → 28 % ; besoin 337 → 220 (total 2 436 → 2 319) ; banque 24 006 cartes.
+- Vague 50 (2026-12-07) : 192 cartes « -r3- » (8e passage large, selection_vague8, 200 objectifs, 107 items ; 9 quasi-doublons retirés ou réécrits) ; couverture médiane 55 → 58,5 %, robustesse 33 → 35 % ; besoin 296 → 198 (total 2 319 → 2 221) ; banque 24 198 cartes.
+- Vague 51 (2026-12-07) : 200 cartes « -s3- » (8e passage large, selection_vague8, 200 objectifs, 88 items ; 2 quasi-doublons réécrits) ; couverture médiane 55 → 59 %, robustesse 35 → 38 % ; besoin 208 → 118 (total 2 221 → 2 204) ; banque 24 398 cartes.
+- Vague 52 (2026-12-07, dernière vague) : 198 cartes « -t3- » (8e passage large, selection_vague8, 200 objectifs, 102 items ; 2 doublons retirés, 1 réécrit) ; couverture médiane 56 → 61 %, robustesse 33 → 35,5 % ; besoin 224 → 107 (total 2 204 → 2 122) ; banque 24 596 cartes.
+- Exactitude médicale (2026-12-07) : relecture des cartes à fort enjeu (paires contradictoires, 203 doses, 230 cartes au hasard) ; 4 corrections (germes des IAS selon l’ENP 2022, seuil de l’éosinophilie, rémission du syndrome néphrotique < 0,15 g/g, drainage biliaire dans les 72 heures). Rapport : plans/audit-programme/exactitude.md.
+- Biais QRM (2026-12-07) : un distracteur ajouté à chacune des 2 024 QRM les plus faciles à deviner (3 bonnes sur 4 → 3 sur 5, 4 bonnes sur 5 → 4 sur 6) ; chance de réussir au hasard 25 % → 10 % et 20 % → 6,7 % ; 333 modules touchés, banque inchangée (24 596 cartes).
+- Vague 53 (2026-12-07, complément de l’audit) : 64 cartes « -u3- », une par objectif qui n’avait qu’une seule carte (56 items) ; plus aucun objectif à une seule carte ; 8 indices trop parlants corrigés ; banque 24 660 cartes.
+- Module des erreurs (2026-12-07) : une carte ratée revient d'abord en variante (même objectif) après ≈ 4 questions au lieu de 8, puis telle quelle ; simulations : retour plus rapide pour tous les profils (joueur moyen 8 → 4 questions, faible 11-19 → 9), part des retours en variante 9-71 % → 57-100 %.
+- Fuites de réponse (2026-12-09) : tools/fuites.py détecte la réponse visible dans le titre, l’énoncé ou les indices. build_content.py remplace désormais le titre d’une carte par sa matière (ex. « Infectiologie ») quand le titre d’item donne la réponse (312 cartes, dont « Endocardite infectieuse » → « quelle infection touche l’endocarde ? »). 36 cartes réécrites à la main (énoncés, indices chiffrés des curseurs, indices égaux à la réponse, précisions bonus déjà répondues par l’énoncé). Restent 9 cas jugés inhérents à la question (ex. « VI gauche : regard ? »). Lancer python3 -B tools/fuites.py après chaque vague.
+- Joueur qui rate beaucoup (2026-12-09) : il ne tourne plus sur les mêmes questions. Variante proposée même quand beaucoup d’erreurs attendent, espacement des cartes ratées plusieurs fois, erreurs du jour d’abord. Simulation (60 questions, profils très faible / faible / moyen / fort) : questions différentes au jour 1 33 / 38 / 45 / 52 → 49 / 52 / 54 / 58 ; même carte revue le même jour 45 / 36 / 24 / 13 % → 18 / 12 / 9 / 3 % (jours 2-3 : ≈ 30 % → ≤ 11 %) ; erreurs retestées dans la séance 89-92 % → 82-89 %.
+- Vitesse et musique (2026-12-09) : une baisse de niveau s’affiche aussi dans la correction (« Vitesse réduite : niveau N »).
+- Temps par question (2026-12-09) : la manche dure un temps en secondes calculé sur le texte à lire (énoncé, indices, choix ou affirmations, ≈ 3,5 mots/s) et le geste de réponse (roundSeconds dans src/game.js), puis la piste est étirée à la vitesse du niveau. Le niveau ne réduit plus le temps que de × 1,46 (niveau 2) à × 1,0 (niveau 12). Médianes avant → après, QRU : niveau 2 15,6 → 16,9 s, niveau 6 8,3 → 14,8 s, niveau 10 5,0 → 12,7 s ; QRM 15,8 / 8,4 / 5,1 → 19,7 / 17,2 / 14,8 s. Une question longue reçoit jusqu’à ≈ 2,5 fois le temps d’une courte.
+- Surapprentissage (2026-12-09) : le joueur est vu comme un réseau qu’on entraîne ; revoir une carte toujours sous la même forme fait apprendre la carte plus que la notion. Diagnostic (analyse-surapprentissage/) : 97 % des cartes à options fixes, 85 % des réponses courtes dans une seule carte, un joueur qui retient seulement quelles étiquettes sont « bonnes » réussit 41 % des QRU (hasard 25 %). Remède moteur (src/formes.js) : une carte déjà réussie revient, une fois sur deux en moyenne, sous une autre forme construite depuis ses données : QRU → réponse à écrire (suggestions tirées de toute la banque, même case de notion ; réponses de 4 mots au plus, ni oui/non ni « moins de… ») ou vrai/faux sur 3 propositions ; QRM → vrai/faux sur 4 propositions sur 7 ; appariement → QRU sur une paire, dans un sens ou dans l’autre ; tri → vrai/faux sur la colonne de 4 éléments. La tentative reste notée sur la carte (champ form, gardé à l’import) ; les indices qui citeraient la nouvelle réponse sont retirés. Pas d’autre forme dans les combos ni dans les entraînements sur les erreurs. Onglet Mémoire, bloc Transfert : réussite sur les questions nouvelles d’objectifs déjà réussis, sur les questions déjà réussies (même forme, autre forme) et l’écart ; dès 20 réponses par groupe, la part des révisions sous une autre forme suit l’écart (40 à 70 %). Suggestions de saisie : saisie exacte d’abord, puis débuts de mot, puis les plus courtes.
+- Surapprentissage, étape 2 (2026-12-09) : 77 cartes « -ov1- » (bloc « # --- surapprentissage 2026-12 (S1) --- » de travail-vf/variantes/itemNNN.txt) où une étiquette qui n’était jamais la bonne réponse le devient (groupe sanguin, EMG, scintigraphie, coronarographie, myopie…) : étiquettes jamais bonnes vues au moins 5 fois 340 → 274 (2 841 → 1 812 apparitions) ; les examens obsolètes (radio du crâne, ASP, UIV) restent des pièges à raison. 42 cartes clones (énoncé quasi identique et même réponse qu’une autre carte du même objectif) réécrites en « -ov2- » sous un autre angle (vignette clinique, sens inverse, autre facette) ; les anciennes rejoignent data/retirees.json ; il ne reste aucune paire de ce type. Banque : 24 737 cartes. Attention : travail-vf/appliquer_variantes.py réécrit le bloc variantes de tous les modules depuis les .txt ; une correction faite directement dans un module y est perdue, corriger le .txt.
+- Surapprentissage, étape 3 (2026-12-09) : 340 cartes « -ov3- » (bloc « # --- surapprentissage 2026-12 (S3) --- » de travail-vf/variantes/itemNNN.txt) sur les 40 items les plus exposés (classement analyse-surapprentissage/surapprentissage-par-item.csv), 8 à 10 par item : énoncés de 15 mots au plus, 97 % en vignette clinique (âge, sexe, contexte), 63 % reprennent comme réponse un fait déjà enseigné dans l’item (deuxième formulation), 43 % citent dans l’énoncé un fait déjà enseigné pour demander autre chose (sens inverse), pièges proches choisis parmi des étiquettes souvent bonnes ailleurs pour que la mémoire des étiquettes ne suffise pas (heuristique des étiquettes 35 % sur ces QRU, 40 % sur la banque, hasard 25 %). Deux paires minimales (même vignette, un détail change la réponse) : AIT ou infarctus selon l’IRM de diffusion (avc-ov3-ait1 / def1), ictère ou caroténodermie (ict-ov3-caro1 / conj1). 14 pièges remplacés pour qu’aucune étiquette ne redevienne « toujours fausse » : 274 étiquettes pièges au moins 5 fois et jamais bonnes (340 au départ). Sur ces 40 items : vignettes 11 → 17 % des cartes (moyenne), indice de surapprentissage 62 → 58 (moyenne). Banque : 25 077 cartes. Reconstruction complète vérifiée identique carte à carte. Outils et lots : analyse-surapprentissage/etape3/.
+- Mini-cas à gabarit (2026-12-10) : dans une vignette, un détail précis (âge exact, valeur chiffrée) devient vite un repère qu’on mémorise à la place du raisonnement. L’énoncé peut donc contenir des gabarits tirés au hasard à chaque affichage : « {a|b} » tire une formulation, « {55-75} » un entier, « {7,05-7,20} » un décimal au même nombre de décimales, et les accolades s’emboîtent (« {Jeune femme|Femme de {19-34} ans} sous pilule »). Règle d’écriture : ne garder que l’information utile à l’objectif ; faire varier ce qui ne décide pas de la réponse (âge, sexe quand il ne compte pas, molécule d’une même classe, valeurs) dans une plage où la réponse reste la même ; les seuils qui sont la notion restent du bon côté à chaque tirage (ex. PAS 65-85 et lactates 3-7 pour un choc, chlore sudoral 62-95 pour la mucoviscidose) ; une valeur dont dépend la réponse chiffrée reste fixe. Les 326 cartes S3 qui ont un patient sont écrites ainsi (les 14 autres n’en ont pas). Moteur : fillTemplate dans src/questions.js (tirage dans makeVariant ; la clé de variante ignore le tirage ; le tableau de bord affiche la première formulation et les plages « a–b ») ; outils : tools/gabarits.py (tirer, neutre, variantes, mots_max) ; build_content.py compte les 15 mots sur la formulation la plus longue ; fuites.py contrôle toutes les formulations. Gabarits et contrôles : analyse-surapprentissage/mini-cas/.
+- Écrans bas (2026-12-10) : sur un portable hors plein écran (≈ 650 px de haut), la boîte d’énoncé d’un mini-cas montait sous les panneaux du haut (97 % des mini-cas à 1366×650, 39 % des autres cartes). style.css (fin du fichier) : le texte des boîtes d’indices suit aussi la hauteur de l’écran (min(clamp(17px, 1,9vw, 23px), max(14px, 2,6vh))) et, sous 820 px de haut, les boîtes se resserrent et la boîte d’énoncé s’élargit (44 %). Mesuré sur les 25 077 cartes : aucune boîte sous les panneaux de 1280×650 à 1920×1080, plein écran compris ; rien ne change à 1920×1080.
+- Mini-cas : garder les signes, couper le décor (2026-12-10, choix de Neperion). Le jeu vise la connaissance brute du cours sous des formes variées et minimales ; il n’imite pas la forme des questions EDN (énoncés longs, cas cliniques, distracteurs évidents) quand elle ajoute des repères qu’on mémorise à la place du cours. Les 592 mini-cas (340 « -ov3- » du bloc S3 et 252 « -ov4- » du bloc S4 de travail-vf/variantes/itemNNN.txt, ces derniers écrits le 2026-12-10 sur 32 items) ne gardent que les signes et valeurs utiles à la notion, sans âge, sexe, métier ni décor ; l’âge ou le sexe reste seulement quand il décide de la réponse (nourrisson, garçon pour une maladie liée à l’X, âge d’un score ou d’un seuil : 37 cartes), et les valeurs restent tirées dans une plage du bon côté du seuil. Ce sont des variantes plus difficiles des questions de cours : leur difficulté passe à 4-8 (difficulté médiane des cartes du même objectif + 2, au moins + 2), si bien qu’elles sortent surtout quand le niveau du joueur monte. Les 371 énoncés de cours un temps réécrits en mini-cas ont repris leur forme d’origine (26 dont l’original portait déjà un âge fixe sont réduits aux signes). Cartes dont l’énoncé porte un âge ou dépasse 15 mots : 1 386 → 554 (anciennes vignettes). Banque inchangée : 25 329 cartes ; reconstruction complète vérifiée identique. Avant/après et outils : analyse-surapprentissage/mini-cas/decor/ ; indice de surapprentissage v5 (critère « décor » à la place de « peu de vignettes ») : analyse-surapprentissage/m5.py.
+- Anciennes vignettes à âge fixe (2026-12-10, choix de Neperion « Oui, même traitement ») : sur 516 cartes dont l’énoncé portait un âge fixe, 220 le gardent parce qu’il est la notion (seuil, durée, âge de développement, calcul des D-dimères). 296 sont réécrites : âge, sexe et décor retirés quand ils ne décident pas (205 cartes ; l’âge devient au besoin « nourrisson », « jeune enfant », « sujet âgé », « femme en âge de procréer »), âge tiré au hasard dans une plage du bon côté du seuil quand il décide (91 cartes). Difficulté inchangée : ce sont souvent les cartes de cours de leur objectif. 4 quasi-doublons évités par réécriture. Banque inchangée (25 329 cartes), seuls ces 296 énoncés changent ; reconstruction complète vérifiée identique. Avant/après et outil : analyse-surapprentissage/mini-cas/decor/anciennes/.

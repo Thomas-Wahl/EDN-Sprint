@@ -1,0 +1,6 @@
+# Le compilateur produit ces fichiers pour le jeu et les exports.
+data/offline-data.js
+data/graphe-edn.json
+data/couverture.csv
+# Référentiel importé, conservé dans sa représentation d'origine.
+data/referentiel.json

@@ -1,0 +1,211 @@
+# EDN Sprint : document de passation
+
+Ce document s'adresse à la personne ou au modèle qui reprend le développement. Il rassemble les décisions, les règles et les pièges qui ne se lisent pas dans le code. État au 22 décembre 2026, version 70.
+
+- Mode d'emploi pour ajouter des questions : [tools/ATELIER.md](tools/ATELIER.md)
+- Règles de rédaction détaillées et divergences entre sources officielles : [docs/litiges-et-redaction.md](docs/litiges-et-redaction.md)
+- Plan des mini-jeux, non commencé : [docs/mini-jeux.md](docs/mini-jeux.md)
+- Fonctionnement du jeu et historique des versions : [LISEZ-MOI.txt](LISEZ-MOI.txt)
+
+LISEZ-MOI.txt est un journal : ses sections anciennes décrivent parfois un état dépassé et citent des dossiers de travail (`travail-vf`, `analyse-objectifs`, `plans`, `/mnt/project-files/…`) qui ne sont pas dans le dépôt. En cas de désaccord, le code l'emporte, puis ce document.
+
+## 1. Le projet
+
+EDN Sprint est un jeu de révision pour les épreuves dématérialisées nationales (EDN) de médecine. Le joueur pilote un vaisseau, des indices défilent, et il répond avant la fin de la piste. Tout tourne dans le navigateur, sans serveur, sans installation et sans dépendance.
+
+**But** : maximiser la vitesse à laquelle le joueur mémorise le programme.
+
+| Repère | Valeur |
+| --- | --- |
+| Questions | 34 226, dont 8 506 ajoutées en v70 |
+| Objectifs officiels couverts | 4 879 sur 4 879, au moins 2 questions chacun |
+| Rang des objectifs | A 2 717, B 2 155, LCA 7 |
+| Questions avec reformulations | 25 133, les plus souvent tirées |
+| Formats | choix unique, choix multiple, vrai/faux, appariement, tri, ordre, saisie, curseur, intervalle |
+
+`python3 -B tools/build_content.py` affiche le nombre de questions et d'objectifs à jour.
+
+## 2. Décisions de l'auteur
+
+Ces choix sont faits. Ne pas revenir dessus sans le lui demander.
+
+**Pédagogie**
+
+- Le jeu fait réviser par cœur les notions clés. Il ne simule pas l'EDN : ni dossier progressif, ni TCS.
+- Garder au maximum des questions de cours brutes. Ne pas imiter la forme des questions EDN (énoncés longs, cas cliniques, distracteurs évidents) : elle ajoute des repères qu'on mémorise à la place du cours.
+- Les mini-cas existants sont des variantes plus difficiles, réduites aux signes utiles, sans âge, sexe ni décor quand ils ne décident pas de la réponse. Ne plus en ajouter.
+- Contre la répétition, la vraie solution est d'avoir plus de questions et des variantes intelligentes. Une question ne doit presque jamais revenir à l'identique.
+- Toujours distinguer « nouvelle question » (un fait absent de la banque) et « variation » (le même fait posé autrement), et donner les deux chiffres.
+- Réponses courtes, validées au clic. Pas de bouton Valider à la fin d'un choix multiple.
+- Au-delà des annales, privilégier ce qu'un interne en service et un futur généraliste doivent savoir.
+- La LCA pèse 6 % des tirages (`LCA_SHARE` dans `src/selection.js`), moins que son poids à l'examen, car elle demande peu de connaissances. Elle peut être désactivée par le joueur.
+
+**Interface**
+
+- Le panneau de réponse grandit vers le haut, par-dessus la piste. Rien d'autre ne bouge et il n'y a jamais de défilement.
+- Le décor garde ses proportions : une grande piste montre plus de paysage, elle ne l'étire pas. Le vaisseau grandit avec l'écran.
+- Pas d'écran « Chargement… » : corriger l'élément précis qui s'affiche mal.
+- Pendant la correction, la musique peut ralentir mais ne perd pas ses couches.
+- La musique s'inspire de l'énergie de Geometry Dash et doit rester originale.
+- Phases secrètes : rares au début, plus fréquentes aux hautes difficultés, avec leurs propres décors, couleurs et musiques.
+- Touches : F plein écran, P pause, ← ou V pour Vrai, → ou N pour Faux, 1 à 9 pour les choix, Entrée pour valider ou continuer. Certaines sections anciennes de LISEZ-MOI.txt donnent E pour le plein écran et F pour Faux : c'est dépassé.
+
+## 3. Organisation
+
+### Ce qui se modifie et ce qui est produit
+
+| Fichier | Rôle | Se modifie à la main ? |
+| --- | --- | --- |
+| `tools/revisions/itemNNN.py`, `itemlca.py` | **Source unique des questions**, un module par item | Oui |
+| `tools/revisions/precisions.py` | Questions bonus ajoutées à des cartes existantes | Oui |
+| `tools/variantes/items-*.txt` | **Source des reformulations** et pièges de rechange | Oui |
+| `data/annales.txt`, `data/apriori-expert.txt` | Codage des sujets 2023-2026 et notes par item | Oui |
+| `data/referentiel.json` | Programme officiel (items, objectifs, rangs) | Seulement si le programme change |
+| `data/sigles.json`, `themes.js`, `pictogrammes.js`, `banques-musicales.js`, `obstacles.js` | Sigles, matières, icônes, musiques, piste | Oui |
+| `data/relations*.json`, `notions.json`, `retirees.json` | Banque assemblée par `appliquer.py` | Non |
+| `data/offline-*.js`, `couverture.csv` | Fichiers chargés par le jeu | Non |
+| `data/modele.json` | Probabilités produites par `tools/build_model.py` | Non |
+
+`relations.json` et `notions.json` contiennent aussi quelques données de structure (lexique, liste de notions à suivre) qui n'existent pas dans les modules : ne pas supprimer ces fichiers en pensant tout régénérer.
+
+### Commandes
+
+Python 3.10 ou plus suffit, sans paquet à installer. Node ne sert qu'au simulateur.
+
+```sh
+# Après avoir modifié item152.py et item226.py (depuis tools/revisions)
+python3 -B appliquer.py item152 item226 precisions
+
+# Puis depuis la racine
+python3 -B tools/build_content.py     # contrôle la banque et produit les fichiers du jeu
+python3 -B tools/build_variantes.py   # contrôle et assemble les reformulations
+python3 -B tools/fuites.py            # liste les réponses visibles dans l'énoncé ou les indices
+node tools/simuler.js                 # répétition vue par cinq profils de joueurs, environ 1 min
+python3 -m http.server                # essai local sur http://localhost:8000
+```
+
+- `precisions` passe toujours en dernier, sinon les questions bonus des items réappliqués disparaissent.
+- Tous les modules à la fois : environ 35 secondes. La reconstruction complète depuis les modules a été vérifiée le 22 décembre 2026 sur les 34 226 cartes : aucune manquante, aucune modifiée. Seul l'ordre des cartes dans les fichiers change.
+- `tools/ajouter.py` automatise l'ajout d'un lot de questions : voir [tools/ATELIER.md](tools/ATELIER.md).
+
+### Code du jeu
+
+Scripts classiques avec `defer`, sans modules ES. **L'ordre des balises dans `index.html` compte** ; le jeu doit aussi s'ouvrir en double-cliquant sur le fichier.
+
+| Fichier | Rôle |
+| --- | --- |
+| `src/questions.js` | Index de la banque, gabarits d'énoncé, choix des indices |
+| `src/formes.js` | Reformulations et changements de forme quand une question revient |
+| `src/selection.js` | Tirage, révisions espacées, retour des erreurs, combos |
+| `src/progression.js` | Mémoire, score, niveau de difficulté |
+| `src/sauvegarde.js` | Lecture, écriture, export et import de la progression |
+| `src/reponses.js` | Tous les formats de réponse et leur correction |
+| `src/game.js` | Déroulement d'une manche, clavier, panneau de réponse |
+| `src/dashboard.js` | Progression, grades, programme, statistiques |
+| `src/secrets.js`, `musique.js`, `decors.js`, `piste.js`, `propulsion.js`, `visuels.js` | Phases secrètes, son et rendu |
+
+`decors.js` est chargé juste après la piste, sans `defer`, pour que le décor soit juste dès le premier affichage. `secrets.js` doit précéder `game.js`.
+
+## 4. Comment le jeu choisit une question
+
+- **Poids d'une question** = probabilité de son objectif aux EDN, partagée entre ses questions, × proximité entre le niveau et la difficulté × priorité aux questions jamais vues. Le niveau oriente le tirage, il ne ferme jamais une partie de la banque.
+- **Probabilités** : elles combinent les sujets officiels 2023-2026 et une note par item. Après une nouvelle session, la coder dans `data/annales.txt`, puis lancer `build_model.py` et `build_content.py`.
+- **Après une erreur** : une autre question du même objectif revient au bout d'une minute, puis l'originale. Ratée encore, elle s'espace : 5 min, 20 min, 2 h, le lendemain (`relearnSteps`). Les rappels d'erreurs prennent au plus 75 % des tirages.
+- **Révisions à long terme** : au plus 35 % des tirages.
+- **Quand une question revient**, le jeu tire jusqu'à dix fois pour trouver un affichage jamais montré, et peut changer sa forme (choix unique en saisie, choix multiple en vrai/faux, etc.).
+- **Temps de réponse** : calculé sur la longueur du texte et le geste demandé (`roundSeconds` dans `src/game.js`).
+
+Repères du simulateur, version 70, 100 questions par jour pendant 10 jours, un seul tirage par profil :
+
+| Réussite du joueur | Affichage identique | Même énoncé | Même question, toutes formes |
+| --- | --- | --- | --- |
+| 10 % | 0,5 % | 9,7 % | 40,6 % |
+| 30 % | 1,0 % | 11,6 % | 44,6 % |
+| 50 % | 0,2 % | 6,8 % | 41,7 % |
+| 70 % | 0,3 % | 6,3 % | 38,1 % |
+| 90 % | 0,1 % | 2,9 % | 31,8 % |
+
+## 5. Écrire une question
+
+Contrôlé par `build_content.py` (le build s'arrête) :
+
+- énoncé de 15 mots au plus ; réponse principale de 6 mots au plus, hors saisie ;
+- 2 à 8 indices (« signes ») et 1 discriminant ;
+- 3 à 6 paires, 4 à 8 éléments de tri, 3 à 6 affirmations vrai/faux ;
+- case parmi `NOTION_KINDS`, identifiant unique, source en `https://`.
+
+À contrôler soi-même ou avec les outils :
+
+- **Pas de fuite.** Les indices s'affichent pendant la manche : aucun mot de la réponse, ni synonyme, ni mot qui la distingue des autres options. Le titre de l'item est masqué automatiquement s'il donne la réponse.
+- **Pas de mot absolu** (toujours, jamais, seul, aucun, systématique…) dans un piège ou une affirmation fausse : le joueur apprendrait à repérer la forme.
+- **La bonne réponse n'est pas la plus longue** plus souvent que le hasard, environ 25 % avec quatre options. Trop rarement est aussi un biais.
+- **Vrai/faux doublés** : `"V texte vrai | texte faux"`. L'inverse garde les mêmes mots et change le fait décisif.
+- **Aucun piège « presque vrai »** : chaque piège est faux selon la source citée.
+- **Une seule question par énoncé**, et une réponse du type attendu : pas de « combien sur dix » si la réponse est en %, pas de réponse oui/non sans question oui/non, pas un seul « Non » face à trois « Oui ».
+- **Un piège ne doit pas être toujours faux dans toute la banque** : une étiquette vue cinq fois comme piège et jamais comme bonne réponse devient un repère.
+- **Pas de doublon** : chercher d'abord si la banque enseigne déjà ce fait.
+- **Une donnée qui change** (dose, seuil, calendrier, loi) se vérifie en ligne et porte l'année de sa source. Si deux sources officielles divergent, la correction le signale.
+
+Gabarits d'énoncé, tirés au hasard à chaque affichage : `{a|b}` pour une formulation, `{55-75}` pour un entier, `{7,05-7,20}` pour un décimal. Ne faire varier que ce qui ne décide pas de la réponse, et rester du bon côté du seuil sur toute la plage.
+
+## 6. Pièges connus
+
+- **Ne jamais renommer ni réutiliser l'identifiant d'une question publiée.** L'historique du joueur en dépend. `appliquer.py` range les identifiants retirés dans `data/retirees.json`. Une question remplacée transmet son historique par `historique=`.
+- **Le bloc « variantes 2026-12 » des modules** : LISEZ-MOI.txt dit de ne pas l'éditer, car un script le réécrivait. Ce script n'est pas dans le dépôt. Les blocs se modifient désormais directement dans les modules.
+- **Reformulations périmées** : la ligne `=` de `tools/variantes/*.txt` recopie l'énoncé et la réponse d'origine. Si la question change, ses reformulations sont ignorées et signalées « périmées » jusqu'à ce qu'elles soient relues et la ligne corrigée.
+- **Trois fichiers de questions au plus** (`offline-data.js`, `-2`, `-3`). Au-delà d'environ 54 Mo, le build s'arrête et demande d'en ajouter un quatrième dans `index.html`. Le découpage à 18 Mo venait d'une limite de copie qui n'existe plus avec git ; il reste utile, car GitHub signale les fichiers de plus de 50 Mio.
+- **Une contradiction entre deux questions** est la première source d'erreurs trouvée lors des relectures. Avant de corriger un chiffre, chercher toutes les questions qui le citent, corrections comprises.
+
+### Sauvegarde
+
+- Chaque réponse est une fiche dans IndexedDB (base `edn-sprint`, magasin `reponses`). L'ancienne clé `edn-sprint-pilot-v1` de localStorage est migrée au premier lancement, puis sert de secours.
+- Un nouveau champ dans une réponse doit être ajouté à `cleanAttempt`, sinon il est perdu à la relecture. Appeler `store([réponses modifiées])`.
+- La lecture est asynchrone : attendre `saveReady` avant de démarrer une partie.
+- La sauvegarde est liée à l'adresse du site. Ouvrir le fichier local et le site en ligne donne deux progressions distinctes : passer par Exporter puis Importer. À l'inverse, tous les sites d'un même `nom.github.io` la partagent, version d'essai comprise.
+
+Détail : section « Sauvegarde » de LISEZ-MOI.txt.
+
+## 7. Qualité du contenu : ce qui est vérifié et ce qui ne l'est pas
+
+Les questions ont été écrites avec des modèles de langage. **Aucun médecin n'a relu l'ensemble.**
+
+- **Relu** : cohérence interne, doses (203 questions), échantillon de 230 questions au hasard, contradictions entre questions proches, au 7 décembre 2026. La banque comptait alors environ 24 600 questions. Les 8 506 questions de la v70 n'ont pas toutes été comparées à leur source.
+- **Relu le 22 décembre 2026** (relecture par modèle de langage, 54 questions corrigées, liste dans LISEZ-MOI.txt) : vaccins et tétanos comparés au calendrier vaccinal 2026 et au tableau du HCSP ; item 331 comparé à un résumé des recommandations de réanimation 2025 ; les 3 353 questions chiffrées de la v70 lues une par une, avec recherche en ligne pour celles qui semblaient douteuses.
+- **Vérifié en ligne** en décembre 2026 : une quinzaine de recommandations récentes, listées dans LISEZ-MOI.txt (v69).
+- **Non vérifié** : les fiches LiSA, qui demandent un compte UNESS ; environ 5 000 questions de la v70 sans donnée chiffrée ; la plupart des questions d'avant la v70. Du calendrier vaccinal 2026, le texte complet n'a pas pu être lu pour la varicelle, le zona, le VRS et les populations particulières (résumés seulement).
+- **Sources à préciser** : environ 72 % des questions renvoient à la page d'accueil d'un organisme (HAS, collège, société savante), pas à la page exacte du fait. Le lien indique qui fait autorité ; il ne prouve pas la réponse.
+- **Biais de forme restant** : la bonne réponse est la plus longue dans environ un tiers des questions de la v70, contre un quart au hasard. `fuites.py` signale aussi 19 énoncés qui contiennent un mot de leur réponse, jugés bénins.
+- **Images** : 183 objectifs « contenu multimédia » sont testés par une description, car le jeu n'affiche aucune image médicale.
+
+## 8. Mettre en ligne sur GitHub Pages
+
+Le jeu est prêt pour un site statique : chemins relatifs, aucune requête externe, noms de fichiers en minuscules. Testé sous Chrome en HTTP dans un sous-dossier, comme `nom.github.io/depot/`.
+
+1. Créer le dépôt et envoyer le dossier avec git ou GitHub Desktop. L'envoi par la page web de GitHub se limite à 25 Mio par fichier et convient mal à plusieurs centaines de fichiers.
+2. Dans Settings, Pages, choisir la branche `main` et le dossier racine.
+3. Garder `.nojekyll`, qui évite un traitement inutile du site.
+
+Repères : le dossier pèse environ 120 Mo, pour 1 Go au plus par site. Une première visite télécharge environ 8 Mo si le serveur compresse les fichiers (39 Mo sinon). La limite indicative est de 100 Go par mois. Sources : [limites de GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits), [fichiers volumineux](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github).
+
+**Historique git** : chaque reconstruction réécrit une centaine de Mo, soit jusqu'à 15 Mo compressés par version enregistrée. Regrouper les ajouts de questions dans peu de versions, sinon le dépôt grossit vite.
+
+**Avant de rendre le dépôt public**
+
+- Utiliser l'adresse e-mail `noreply` de GitHub pour les versions enregistrées : l'adresse de l'auteur est visible dans l'historique public ([réglage](https://docs.github.com/en/account-and-profile/how-tos/email-preferences/blocking-command-line-pushes-that-expose-your-personal-email-address)).
+- Choisir une licence. Sans fichier `LICENSE`, personne n'a le droit de réutiliser le contenu.
+- Garder l'avertissement du README : outil de révision, pas une référence médicale.
+- Ne jamais enregistrer une progression exportée (`edn-sprint-progression*.json`, déjà dans `.gitignore`).
+
+Le contrôle du 22 décembre 2026 n'a trouvé ni mot de passe, ni clé, ni adresse e-mail. Le pseudonyme de l'auteur apparaît dans quelques commentaires et dans LISEZ-MOI.txt. `referentiel.json` contient 43 comptages d'items tirés d'une analyse tierce (RÉFOUA), avec sa source. Les questions n'ont pas été comparées automatiquement aux énoncés des annales.
+
+## 9. Reste à faire
+
+Par ordre d'intérêt :
+
+1. **Éviter le mélange de versions après une mise à jour** : le navigateur peut garder d'anciens fichiers quelques minutes. Ajouter `?v=70` aux adresses des scripts et de la feuille de style dans `index.html`, et changer ce numéro à chaque publication.
+2. **Tester sous Safari et Firefox**, ordinateur et téléphone. Seul Chrome a été testé.
+3. **Vérifier l'exactitude** : les questions de la v70 sans donnée chiffrée, puis un sondage par un médecin. Remplacer aussi les sources génériques par la page exacte.
+4. **Coder la prochaine session des EDN** dans `data/annales.txt`.
+5. **Corriger et varier plutôt qu'ajouter** : sur les objectifs fréquents, environ 4 idées sur 10 sont déjà dans la banque. Écrire des reformulations pour les questions qui n'en ont pas encore, en commençant par les plus tirées.
+6. **Mini-jeux thématiques** (médicaments, biologie, scores, vaccins, ECG) : le plan est prêt, six choix de l'auteur sont attendus en fin de document.
+7. **Synchroniser la progression entre appareils** : aujourd'hui, Exporter puis Importer.

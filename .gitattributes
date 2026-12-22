@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.csv -text
+
+# Fichiers produits : pas de comparaison ligne à ligne
+data/offline-*.js -diff linguist-generated
+data/relations*.json -diff linguist-generated
+data/notions.json -diff linguist-generated

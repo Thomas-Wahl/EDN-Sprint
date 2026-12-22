@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>EDN Sprint</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <header class="game-header">
+        <h1>EDN Sprint</h1>
+        <small>Cas cliniques · Lecture critique</small>
+        <span id="playerBadge" class="player-badge"></span>
+      </header>
+      <section class="panel arena" id="arena" aria-label="Question">
+        <div class="row game-toolbar">
+          <small id="type">Suis les bulles et trouve la réponse</small>
+          <div class="toolbar-controls">
+            <div class="controls audio-controls" role="group" aria-label="Audio">
+              <button
+                id="sound"
+                class="icon-control"
+                type="button"
+                aria-label="Son"
+                aria-pressed="false"
+                title="Activer le son"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M3 9h4l5-4v14l-5-4H3z" />
+                  <path class="sound-off" d="m16 9 5 6m0-6-5 6" />
+                  <path class="sound-on" d="M16 9q3 3 0 6m3-9q6 6 0 12" />
+                </svg>
+              </button>
+              <select id="musicBank" aria-label="Banque musicale"></select>
+            </div>
+            <div class="controls view-controls" role="group" aria-label="Affichage">
+              <button
+                id="lcaToggle"
+                class="text-toggle"
+                type="button"
+                aria-pressed="true"
+                title="Inclure la lecture critique d’article dans le tirage et les statistiques"
+              >
+                LCA
+              </button
+              ><button
+                id="fullscreen"
+                class="icon-control"
+                type="button"
+                aria-pressed="false"
+                aria-label="Plein écran"
+                title="Plein écran (F)"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path class="enter-full" d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5" />
+                  <path class="exit-full" d="M9 4v5H4M20 9h-5V4M15 20v-5h5M4 15h5v5" />
+                </svg>
+              </button>
+            </div>
+            <div class="controls flight-controls" role="group" aria-label="Commandes de jeu">
+              <button id="brake" type="button" disabled aria-pressed="false">Ralentir</button
+              ><button
+                id="pause"
+                class="icon-control"
+                type="button"
+                disabled
+                aria-label="Mettre en pause"
+                title="Mettre en pause (P)"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path class="pause-icon" d="M8 5v14m8-14v14" />
+                  <path class="resume-icon" d="M8 5v14l11-7z" />
+                </svg>
+              </button
+              ><button
+                id="skip"
+                class="icon-control"
+                type="button"
+                disabled
+                aria-label="Passer la question"
+                title="Passer la question"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5v14l11-7zM19 5v14" /></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div id="focusBanner" class="focus-banner" hidden>
+          <span class="focus-tag">Entraînement ciblé</span>
+          <strong id="focusLabel"></strong>
+          <small id="focusCount"></small>
+          <button id="focusExit" type="button">Revenir au tirage normal</button>
+        </div>
+        <div class="timer-slot">
+          <progress id="timer" max="1" value="1" aria-label="Distance restante"></progress>
+        </div>
+        <div class="course" id="course">
+          <div class="metrics" aria-label="Indicateurs de partie">
+            <div class="metric grade-metric" id="gradeMetric">
+              <small id="gradeNext">Grade</small><b id="grade">—</b>
+              <span class="grade-progress"><span id="gradeBar"></span></span>
+            </div>
+            <div class="metric"><small>Série</small><b id="streak">0</b></div>
+            <div class="metric"><small>Difficulté</small><b id="level">2 / 12</b><small id="levelRecovery" hidden></small></div>
+            <div class="metric"><small>Vitesse</small><b id="clock">—</b></div>
+          </div>
+
+          <svg class="scenery" id="scenery" viewBox="0 0 900 220" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <defs>
+              <linearGradient id="sky" x2="0" y2="1">
+                <stop class="sky-start" />
+                <stop offset="1" class="sky-end" />
+              </linearGradient>
+              <radialGradient id="riderShadowGradient">
+                <stop stop-color="#020410" stop-opacity=".93" />
+                <stop offset=".58" stop-color="#020410" stop-opacity=".45" />
+                <stop offset="1" stop-color="#020410" stop-opacity="0" />
+              </radialGradient>
+              <linearGradient id="floor" x2="0" y2="1">
+                <stop class="floor-start" />
+                <stop offset="1" class="floor-end" />
+              </linearGradient>
+              <pattern id="grid" width="64" height="220" patternUnits="userSpaceOnUse">
+                <path d="M8 46h3m32 25h2M27 100h1m29 33h2" class="stars" />
+              </pattern>
+              <pattern id="mountains" width="420" height="220" patternUnits="userSpaceOnUse">
+                <g transform="translate(0 25) scale(1 .66)">
+                  <path
+                    class="outline"
+                    d="M0 161h27l37-29h27l43-67h21l47 87h42l22-20h26l44-58h22l44 87h18"
+                  />
+                  <path
+                    class="ruins"
+                    d="M0 175h36l32-34h26l38-59h22l46 86h51l21-20h29l39-55h18l40 82H420"
+                  />
+                  <path
+                    class="ruin-detail"
+                    d="m108 119 34-45 20 38m-38 31 18-31 25 47m148-21 34-53 24 49"
+                  />
+                </g>
+              </pattern>
+              <pattern id="ocean" width="420" height="220" patternUnits="userSpaceOnUse">
+                <path class="ruins" d="M18 117l19-3 22-12 24-4 15-9 21 5 24 17 28 6ZM232 115l27-6 17-13 17-3 14 5 12 8 25 9ZM359 120l17-7 16-1 15 8Z" />
+                <path class="outline" d="M61 103l22-5 15-9 21 5 24 17m116-2 17-13 17-3 14 5 12 8" />
+                <path class="ruin-detail" d="M-1 122H421M15 132h56m23 8h79m32-12h46m43 9h67m19-7h29M9 153h52m76 8h63m34-11h87m27 12h44" />
+              </pattern>
+              <pattern id="desert" width="420" height="220" patternUnits="userSpaceOnUse">
+                <path class="outline" d="M0 132C42 118 83 92 128 93s83 46 138 40C318 126 378 146 420 132" />
+                <path class="ruins" d="M0 143c42-12 79 3 116-10l22-8 20 2 15 13c46 15 80-31 116-28 34 3 89 43 131 31" />
+                <path class="ruin-detail" d="M46 143v-42m0 21h-9l-5-5v-10m14 5h9l5-4v-9m287 39v-35m0 21h-8l-4-4v-7m12 5h8l4-4v-9M95 153q36-4 67-19m84 12q26-16 43-19" />
+              </pattern>
+              <pattern id="forest" width="420" height="220" patternUnits="userSpaceOnUse">
+                <path class="outline" d="M0 132h12l19-37 19 37 21-25 17 25 26-46 25 46 24-30 17 30 24-39 27 39 21-26 19 26 28-43 25 43 24-34 19 34 23-27 16 27h14" />
+                <path class="ruins" d="M0 150h15l12-23h-6l14-25 15 25h-6l13 23h9l17-34h-8l20-34 18 34h-8l18 34h13l14-26h-7l17-28 16 28h-6l14 26h16l18-34h-9l20-37 20 37h-9l18 34h15l12-22h-5l15-26 14 26h-5l11 22h16l16-31h-8l19-33 17 33h-8l16 31h4l8-15h-4l9-15 9 15h-4l8 15H420" />
+                <path class="ruin-detail" d="M35 123v27m60-43v43m65-31v31m69-46v46m63-26v26m64-40v40m44-19v19" />
+              </pattern>
+              <pattern id="orbit" width="720" height="220" patternUnits="userSpaceOnUse">
+                <circle class="ruins" cx="250" cy="93" r="40" />
+                <path class="outline" d="M210 89q37 15 77-3m-75 21q30 13 72-3m-55 22q16 4 36 0" />
+                <path class="orbit-ring" d="M212 83c-20 8-32 18-28 24 4 8 37 8 74-2s65-25 62-33c-2-6-15-7-39-4" />
+                <circle class="ruins" cx="527" cy="62" r="17" />
+                <circle class="ruin-detail" cx="523" cy="59" r="5" />
+                <circle class="ruin-detail" cx="534" cy="67" r="3" />
+                <path class="outline" d="m63 124 9-10 14 3 4 10-11 6Zm531-19 10-9 17 4 4 9-12 8-14-3Zm55 19 5-6 9 3-3 8-8 1Z" />
+                <path class="stars" d="M39 66h10m-5-5v10m104 18h6m-3-3v6m224-16h12m-6-6v12m77 28h8m-4-4v8m142-63h8m-4-4v8m95 25h8m-4-4v8" />
+              </pattern>
+              <pattern id="ticks" width="90" height="46" patternUnits="userSpaceOnUse">
+                <path d="M-8 35 23 0M24 46l41-46M64 46l41-46" class="track-lines" />
+                <path d="M8 14h42m19 17h14" class="track-lights" />
+              </pattern>
+            </defs>
+            <rect x="-1000" width="2900" height="220" fill="url(#sky)" />
+            <rect x="-1000" width="2900" height="220" fill="url(#grid)" />
+            <g id="horizonRays" class="horizon-grid"></g>
+            <path class="horizon-grid" d="M-1000 112h2900M-1000 118h2900M-1000 126h2900M-1000 137h2900M-1000 152h2900M-1000 174h2900" />
+            <g id="surfaceScenery">
+              <rect class="landscape" x="-1000" width="2900" height="195" fill="url(#mountains)" />
+              <rect class="landscape" x="-1000" width="2900" height="195" fill="url(#ocean)" opacity="0" />
+              <rect class="landscape" x="-1000" width="2900" height="195" fill="url(#desert)" opacity="0" />
+              <rect class="landscape" x="-1000" width="2900" height="195" fill="url(#forest)" opacity="0" />
+            </g>
+            <svg id="orbitScenery" x="-1000" width="2900" height="220" viewBox="-1000 0 2900 220">
+              <rect x="-1000" width="2900" height="195" fill="url(#orbit)" />
+            </svg>
+            <rect x="-1000" y="177" width="2900" height="43" fill="url(#floor)" />
+            <rect x="-1000" y="177" width="2900" height="43" fill="url(#ticks)" />
+            <ellipse id="riderShadow" cx="135" cy="198.5" rx="22" ry="5" fill="url(#riderShadowGradient)" />
+            <path class="track-rail" d="M-1000 177h2900M-1000 214h2900" />
+          </svg>
+          <canvas id="secretSky" aria-hidden="true"></canvas>
+          <div id="burst" aria-hidden="true"></div>
+          <div id="reward" role="status" hidden></div>
+          <ol id="comboTrack" aria-label="Étapes du combo" hidden></ol>
+          <div class="beat-glow" aria-hidden="true"></div>
+          <canvas id="wake" aria-hidden="true"></canvas>
+          <div class="rider" id="rider" aria-hidden="true">
+            <svg viewBox="0 0 82 48">
+              <path
+                class="ship-fin"
+                d="M 32 18 L 23 10 H 35 L 49 18 M 35 32 L 28 37 H 43 L 52 32"
+              />
+              <path
+                class="ship"
+                d="M 24 21 L 33 16 H 53 L 74 23 Q 78 25 73 28 L 51 34 H 35 L 24 30 Z"
+              />
+              <path class="ship" d="M 24 22 H 18 L 16 25 L 18 29 H 24 Z" />
+              <path class="cockpit" d="M 38 19 H 51 L 63 23 L 53 26 H 35 Z" />
+            </svg>
+          </div>
+          <script src="src/decors.js"></script>
+          <div id="subjectBadge" hidden>
+            <span id="signature" aria-hidden="true"></span><span id="subjectName"></span>
+          </div>
+          <div id="obstacleLayer" aria-hidden="true"></div>
+          <span id="obstacleLabel" hidden></span>
+          <div id="spotlight" aria-hidden="true"></div>
+          <div id="rankup" role="status" hidden></div>
+          <div id="subjectRank" role="status" hidden></div>
+          <div id="secretBadge" hidden></div>
+          <div id="secretBanner" role="status" hidden></div>
+          <div id="trackAnswer" hidden aria-hidden="true">
+            <small id="trackOutcome"></small><strong id="trackSolution"></strong>
+          </div>
+          <ol id="clues" class="beacons" aria-label="Balises d’indices"></ol>
+          <div class="launch-overlay" id="launch">
+            <button id="play" type="button" aria-label="Lancer une partie">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4v16l13-8z" /></svg>
+            </button>
+            <strong>En piste</strong>
+            <small class="launch-hint">F pour jouer en plein écran</small>
+            <button id="demo" type="button" aria-pressed="false">Lancer la démo</button>
+          </div>
+        </div>
+        <div id="clueAnnouncement" class="sr-only" aria-live="polite"></div>
+        <div class="answer-slot">
+        <div class="answer-dock">
+          <div class="answer-content">
+            <div id="feedback" role="status">La correction et sa source s’afficheront ici.</div>
+            <form id="response" hidden>
+              <div class="answer-head">
+                <span class="head-line">
+                  <span id="answerHint"></span>
+                  <span id="questionRecall" hidden></span>
+                  <span id="answerPrompt" hidden></span>
+                </span>
+                <ol id="precisionTrack" aria-label="Précisions bonus"></ol>
+                <span id="answerProgress" aria-live="polite"></span>
+              </div>
+              <div id="specialAnswer" hidden></div>
+              <input
+                id="answer"
+                type="text"
+                autocomplete="off"
+                spellcheck="false"
+                role="combobox"
+                aria-autocomplete="list"
+                aria-controls="suggestions"
+                aria-expanded="false"
+                aria-label="Ta réponse"
+                placeholder="Commence à taper…"
+              />
+
+              <div id="suggestions" role="listbox" aria-label="Suggestions de réponse" hidden></div>
+            </form>
+          </div>
+          <div class="answer-actions">
+            <button id="validate" class="primary" type="submit" form="response" disabled>
+              Valider
+            </button>
+          </div>
+        </div>
+        </div>
+        <div class="row">
+          <small id="nextHint">Démarre une partie ou lance la démo.</small>
+          <div class="controls">
+            <button id="stopDemo" type="button" disabled>Quitter la démo</button
+            ><button id="next" class="primary" disabled>Question suivante</button>
+          </div>
+        </div>
+      </section>
+      <section class="panel progress-panel">
+        <div class="row">
+          <h2>Progression et couverture</h2>
+          <a href="data/couverture.csv" download>Exporter la couverture CSV</a>
+        </div>
+        <div id="mastery" class="mastery"></div>
+        <div id="secrets" class="secret-collection"></div>
+        <p id="coverage"></p>
+        <div class="dashboard-tools">
+          <label for="progressSearch"
+            >Rechercher
+            <input id="progressSearch" type="search" placeholder="Ex. asthme, 226, amoxicilline…"
+          /></label>
+          <label class="gap-filter"
+            ><input id="onlyGaps" type="checkbox" /> Lacunes uniquement</label
+          >
+        </div>
+        <p class="dashboard-legend">
+          <span class="legend-green">Acquis (se consolide à chaque rappel espacé, pâlit avec le temps)</span><span class="legend-red">Erreur à corriger</span><span class="legend-empty">Pas encore testé</span>
+        </p>
+        <div id="results" class="dashboard-results"></div>
+        <div class="row">
+          <small id="status" role="status"></small>
+          <div class="row">
+            <button id="export">Exporter</button><button id="importButton">Importer</button
+            ><input id="importFile" type="file" accept=".json,application/json" hidden />
+          </div>
+        </div>
+      </section>
+    </main>
+    <div id="saveAlert" class="save-alert" role="alert" hidden>
+      Le navigateur refuse d’enregistrer tes réponses.
+      <button id="saveAlertExport" type="button">Exporter ma progression</button>
+    </div>
+    <script src="data/offline-data.js" defer></script>
+    <script src="data/offline-data-2.js" defer></script>
+    <script src="data/offline-data-3.js" defer></script>
+    <script src="data/offline-programme.js" defer></script>
+    <script src="data/themes.js" defer></script>
+    <script src="data/pictogrammes.js" defer></script>
+    <script src="data/banques-musicales.js" defer></script>
+    <script src="data/obstacles.js" defer></script>
+    <script src="data/offline-variantes.js" defer></script>
+    <script src="src/questions.js" defer></script>
+    <script src="src/visuels.js" defer></script>
+    <script src="src/musique.js" defer></script>
+    <script src="src/reponses.js" defer></script>
+    <script src="src/sauvegarde.js" defer></script>
+    <script src="src/progression.js" defer></script>
+    <script src="src/dashboard.js" defer></script>
+    <script src="src/selection.js" defer></script>
+    <script src="src/formes.js" defer></script>
+    <script src="src/piste.js" defer></script>
+    <script src="src/propulsion.js" defer></script>
+    <script src="src/secrets.js" defer></script>
+    <script src="src/game.js" defer></script>
+  </body>
+</html>

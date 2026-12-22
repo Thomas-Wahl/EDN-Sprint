@@ -1,0 +1,478 @@
+"""Item 16 · Organisation du système de soins. Sa régulation. Les indicateurs. Parcours de soins."""
+
+from outils import Carte, Lot, appariement, curseur, multiple, ordre, tri, unique, vrai_faux
+
+CSP = ("Collège universitaire des enseignants de santé publique · Référentiel, item 16 Organisation du système de soins", "https://www.cuesp.fr")
+DREES = ("DREES · Les dépenses de santé, édition annuelle", "https://drees.solidarites-sante.gouv.fr")
+AMELI = ("Assurance maladie · Protection universelle maladie et complémentaire santé solidaire", "https://www.ameli.fr")
+
+LOT = Lot(items=[16], theme={16: "prevention"}, icone={16: "ethics"}, etiquette={16: "Système de soins"})
+C = LOT.cartes.append
+
+C(Carte("ssan-definition", "16-01", "sante-publique", "Définition du système de santé", "single", 2,
+    "Définition OMS d’un système de santé ?",
+    ["Organisations visant à améliorer la santé"],
+    ["Objectif", "Ressources"],
+    "OMS",
+    "Système de santé (OMS 2000) : ensemble des organisations, institutions et ressources dont l’objectif principal est d’améliorer la santé. Objectifs : améliorer l’état de santé de la population, répondre aux attentes légitimes (réactivité), assurer une contribution financière équitable. Fonctionnement : financement, production de soins et de services, gestion des ressources (humaines, matérielles), régulation (pilotage par l’État). En France, il repose sur la solidarité nationale (Sécurité sociale de 1945).",
+    CSP, saisie=unique("+Organisations visant à améliorer la santé", "Ensemble des hôpitaux publics", "Assurance maladie obligatoire", "Ensemble des professionnels libéraux")))
+C(Carte("ssan-sante-soins", "16-02", "sante-publique", "Santé et soins", "truefalse", 2,
+    "Vrai ou faux sur la différence entre santé et soins ?",
+    ["Les soins ne déterminent qu’une partie de la santé"],
+    ["Conditions de vie", "Bien-être"],
+    "Déterminants",
+    "Santé (OMS 1946) : état de complet bien-être physique, mental et social, ne consistant pas seulement en une absence de maladie ou d’infirmité. Soins : ensemble des actions (prévention, diagnostic, traitement, réadaptation, accompagnement) destinées à maintenir ou restaurer la santé. Les soins ne sont qu’un déterminant parmi d’autres de la santé (conditions de vie, éducation, revenus, environnement, comportements, génétique) ; on estime leur part à environ 10 à 20 %.",
+    CSP, saisie=vrai_faux("V Les soins sont un déterminant parmi d’autres | Les soins sont le principal déterminant de la santé", "V La définition OMS de la santé inclut le bien-être social | La définition OMS de la santé exclut le bien-être social", "F La santé se résume à l’absence de maladie | La santé ne se résume pas à l’absence de maladie", "F Les soins expliquent l’essentiel de l’état de santé")))
+C(Carte("ssan-etat", "16-03", "sante-publique", "Rôle de l’État", "match", 2,
+    "Associez chaque institution à son rôle dans le système de santé.",
+    ["Parlement → vote la LFSS et l’ONDAM"],
+    ["LFSS", "DGS"],
+    "Niveau politique",
+    "Parlement : vote chaque année la loi de financement de la sécurité sociale (LFSS, depuis 1996), qui fixe l’objectif national des dépenses d’assurance maladie (ONDAM), et les lois de santé publique. Gouvernement et ministère chargé de la santé : définit la politique de santé (stratégie nationale de santé) par ses directions, DGS (santé publique, veille et sécurité sanitaire), DGOS (offre de soins, établissements), DSS (financement de la Sécurité sociale).",
+    CSP, saisie=appariement(("Parlement", "Vote la LFSS et l’ONDAM"), ("DGS", "Politique de santé publique"), ("DGOS", "Organisation de l’offre de soins"), ("DSS", "Financement de la Sécurité sociale"))))
+C(Carte("ssan-ars", "16-04", "sante-publique", "Agences régionales de santé", "truefalse", 1,
+    "Vrai ou faux sur les agences régionales de santé (ARS) ?",
+    ["Créées par la loi HPST de 2009"],
+    ["Région", "Délégation départementale"],
+    "ARS",
+    "Les ARS, créées par la loi HPST (2009), pilotent la politique de santé en région : veille et sécurité sanitaire (réception des signalements), prévention, organisation de l’offre de soins ambulatoire, hospitalière et médico-sociale (autorisations, projet régional de santé), allocation de ressources, contrôle. Elles disposent de délégations départementales. À l’échelle territoriale : conseils territoriaux de santé, communautés professionnelles territoriales de santé (CPTS), contrats locaux de santé.",
+    CSP, saisie=vrai_faux("V Elles ont été créées par la loi HPST | Elles ont été créées par la loi Kouchner", "V Elles autorisent les activités de soins des établissements | Elles n’autorisent pas les activités de soins", "F Elles relèvent des conseils départementaux | Elles relèvent de l’État", "F Elles ne s’occupent que des hôpitaux | Elles couvrent aussi la prévention et le médico-social")))
+C(Carte("ssan-cnam", "16-05", "sante-publique", "Assurance maladie et État", "single", 3,
+    "Quel contrat lie la Caisse nationale d’assurance maladie à l’État ?",
+    ["Convention d’objectifs et de gestion"],
+    ["Contrat pluriannuel", "LFSS"],
+    "COG",
+    "La Caisse nationale de l’assurance maladie (CNAM), établissement public, gère la branche maladie du régime général et pilote le réseau des CPAM. Elle signe avec l’État une convention d’objectifs et de gestion (COG) pluriannuelle, qui fixe ses objectifs et ses moyens. Elle négocie les conventions avec les professions de santé libérales. À ne pas confondre : les finances de la Sécurité sociale (LFSS, ONDAM) sont distinctes du budget de l’État (loi de finances).",
+    CSP, saisie=unique("+Convention d’objectifs et gestion", "Loi de finances", "Projet régional de santé", "Convention médicale")))
+C(Carte("ssan-agences", "16-06", "sante-publique", "Structures nationales", "match", 2,
+    "Associez chaque structure nationale à sa mission principale.",
+    ["HAS → recommandations et certification"],
+    ["ANSM", "Santé publique France"],
+    "Agences",
+    "Haute Autorité de santé (HAS) : recommandations de bonne pratique, évaluation des médicaments et des actes, certification des établissements. ANSM : sécurité des produits de santé (autorisations, pharmacovigilance). Santé publique France : surveillance, alerte, prévention. Haut Conseil de la santé publique (HCSP) : expertise (vaccinations, risques). Agence de la biomédecine : greffes, procréation, génétique. INCa : cancer. Conférence nationale de santé : démocratie sanitaire (consultatif).",
+    CSP, saisie=appariement(("HAS", "Recommandations et certification"), ("ANSM", "Sécurité des produits de santé"), ("Santé publique France", "Surveillance et prévention"), ("Agence de la biomédecine", "Greffes et procréation"))))
+C(Carte("ssan-departement", "16-07", "sante-publique", "Missions des conseils départementaux", "multi", 1,
+    "Missions sanitaires et sociales des conseils départementaux ?",
+    ["Protection maternelle et infantile"],
+    ["Collectivité territoriale", "Enfance"],
+    "Mère et enfant",
+    "Les conseils départementaux assurent : la protection maternelle et infantile (PMI : consultations prénatales et infantiles, vaccinations, bilans de santé en école maternelle, agrément des assistantes maternelles), la planification et l’éducation familiale (centres de santé sexuelle), l’aide sociale à l’enfance (ASE), l’allocation personnalisée d’autonomie (APA) et la prestation de compensation du handicap, certaines actions de dépistage et de vaccination par convention avec l’État.",
+    CSP, saisie=multiple("+Protection maternelle et infantile", "+Aide sociale à l’enfance", "+Allocation personnalisée d’autonomie", "+Centres de santé sexuelle", "Autorisation des hôpitaux", "Fixation du prix des médicaments")))
+C(Carte("ssan-communes", "16-08", "sante-publique", "Missions des communes", "single", 3,
+    "Service communal chargé notamment de l’hygiène et de l’eau potable ?",
+    ["Service communal d’hygiène et de santé"],
+    ["Municipalité", "Salubrité"],
+    "SCHS",
+    "Les communes (le maire, par son pouvoir de police sanitaire) interviennent sur la salubrité publique : les services communaux d’hygiène et de santé (SCHS) des grandes villes contrôlent l’hygiène de l’habitat (insalubrité, saturnisme), la qualité de l’eau potable distribuée, la lutte contre les nuisances (bruit) et les vecteurs, la désinfection. Les centres communaux d’action sociale (CCAS) relèvent de l’aide sociale.",
+    CSP, saisie=unique("+Service communal d’hygiène et de santé", "Agence régionale de santé", "Centre de PMI", "Caisse primaire d’assurance maladie")))
+C(Carte("ssan-offre", "16-09", "sante-publique", "Trois composantes de l’offre de soins", "multi", 3,
+    "Trois composantes de l’offre de soins en France ?",
+    ["Soins ambulatoires de ville"],
+    ["Hôpitaux et cliniques", "Handicap et grand âge"],
+    "Organisation",
+    "Trois composantes de l’offre de soins : les soins ambulatoires ou de ville (médecins généralistes et spécialistes libéraux, auxiliaires médicaux, pharmacies, laboratoires, centres et maisons de santé), le secteur hospitalier (établissements de santé publics et privés) et le secteur médico-social (établissements pour personnes âgées dépendantes, pour personnes handicapées, services de soins infirmiers à domicile). L’enjeu est leur coordination (parcours de soins).",
+    CSP, saisie=multiple("+Soins ambulatoires de ville", "+Établissements de santé", "+Secteur médico-social", "Agences sanitaires", "Mutuelles")))
+C(Carte("ssan-etablissements", "16-10", "sante-publique", "Types d’établissements de santé", "match", 1,
+    "Associez chaque catégorie d’établissement à un exemple.",
+    ["ESPIC → centre de lutte contre le cancer"],
+    ["Public", "Lucratif"],
+    "Statuts",
+    "Établissements de santé : publics (CHU, centres hospitaliers, assurant le service public hospitalier), privés d’intérêt collectif ou ESPIC (privés à but non lucratif, comme les centres de lutte contre le cancer, participant au service public hospitalier), privés à but lucratif (cliniques commerciales). Environ 3 000 établissements ; le secteur public concentre la majorité des lits, le privé lucratif une part importante de la chirurgie.",
+    CSP, saisie=appariement(("Public", "Centre hospitalier universitaire"), ("ESPIC", "Centre de lutte contre le cancer"), ("Privé à but lucratif", "Clinique commerciale"))))
+C(Carte("ssan-demographie", "16-11", "sante-publique", "Démographie médicale", "truefalse", 2,
+    "Vrai ou faux sur la démographie médicale en France ?",
+    ["Inégale répartition territoriale"],
+    ["Féminisation", "Zones sous-denses"],
+    "Inégalités",
+    "Démographie médicale : environ 230 000 médecins en activité, dont près de la moitié de généralistes ; effectifs globalement stables mais densité de généralistes en baisse ; profession féminisée (plus de la moitié des médecins actifs) et vieillissante ; fortes inégalités territoriales (zones sous-denses rurales et périurbaines) ; recul de l’exercice libéral isolé au profit de l’exercice salarié ou regroupé. Le numerus clausus a été remplacé par un numerus apertus en 2021.",
+    CSP, saisie=vrai_faux("V La répartition territoriale est inégale | La répartition territoriale est homogène", "V La profession est majoritairement féminine | La profession est majoritairement masculine", "F Le numerus clausus reste en vigueur | Le numerus clausus a été supprimé", "F La densité de généralistes augmente fortement | La densité de généralistes stagne ou baisse")))
+C(Carte("ssan-financement-europe", "16-12", "sante-publique", "Modèles de financement en Europe", "sort", 2,
+    "Modèle bismarckien ou beveridgien ?",
+    ["Financement par cotisations sociales : bismarckien"],
+    ["Cotisations", "Impôt"],
+    "Deux modèles",
+    "Modèle bismarckien (assurance sociale, Allemagne, France historiquement) : financement par cotisations sur les salaires, droits ouverts par l’activité professionnelle, gestion par des caisses. Modèle beveridgien (Royaume-Uni, pays nordiques) : financement par l’impôt, couverture universelle de tous les résidents, service national de santé. Les systèmes européens convergent vers des modèles mixtes : en France, fiscalisation croissante (CSG) et universalisation (PUMa).",
+    CSP, saisie=tri("Bismarckien", "Beveridgien", a=["Cotisations sur les salaires", "Droits liés à l’emploi", "Gestion par des caisses"], b=["Financement par l’impôt", "Couverture de tous les résidents", "Service national de santé"])))
+C(Carte("ssan-orientations", "16-13", "sante-publique", "Évolutions communes en Europe", "multi", 3,
+    "Orientations communes des systèmes de santé européens ?",
+    ["Recentrage vers les soins primaires"],
+    ["Hôpital de jour", "Parcours"],
+    "Premier recours",
+    "Orientations communes : recentrage sur les soins primaires et le rôle de pivot du médecin généraliste (médecin traitant), virage ambulatoire, coordination des parcours (maladies chroniques), développement de la prévention, maîtrise des dépenses (enveloppes, tarification à l’activité), évaluation de la qualité et des pratiques, développement du numérique en santé, participation des usagers.",
+    CSP, saisie=multiple("+Recentrage sur les soins primaires", "+Virage ambulatoire", "+Coordination des parcours", "+Maîtrise des dépenses", "Augmentation du nombre de lits hospitaliers", "Suppression de la médecine générale")))
+C(Carte("ssan-depenses", "16-14", "sante-publique", "Postes de dépenses de santé", "order", 2,
+    "Classez les postes de la consommation de soins, du plus au moins coûteux.",
+    ["Soins hospitaliers en premier"],
+    ["CSBM", "Poste dominant"],
+    "Hôpital",
+    "Consommation de soins et de biens médicaux (CSBM, environ 9 % du PIB) : soins hospitaliers (près de la moitié), puis soins de ville (médecins, auxiliaires, dentistes, laboratoires), puis médicaments, puis autres biens médicaux (optique, prothèses) et transports sanitaires. La dépense courante de santé au sens international représente environ 11 à 12 % du PIB, parmi les plus élevées d’Europe. L’assurance maladie obligatoire finance environ 80 % de la CSBM.",
+    DREES, saisie=ordre("Soins hospitaliers", "Soins de ville", "Médicaments", "Autres biens médicaux")))
+C(Carte("ssan-recours", "16-15", "sante-publique", "Évolution du recours aux soins", "truefalse", 3,
+    "Vrai ou faux sur l’évolution du recours aux soins ?",
+    ["Il augmente avec le vieillissement"],
+    ["Maladies chroniques", "ALD"],
+    "Croissance",
+    "Le recours aux soins augmente régulièrement en volume, sous l’effet du vieillissement de la population, de l’augmentation des maladies chroniques (plus de 12 millions de personnes en affection de longue durée, qui concentrent environ deux tiers des dépenses), du progrès technique et des attentes de la population. Les dépenses croissent plus vite que la richesse nationale sur le long terme, d’où les politiques de régulation (ONDAM).",
+    DREES, saisie=vrai_faux("V Le vieillissement augmente le recours aux soins | Le vieillissement réduit le recours aux soins", "V Les ALD concentrent une large part des dépenses | Les ALD pèsent peu dans les dépenses", "F Le recours aux soins diminue depuis 20 ans", "F Les maladies chroniques sont en recul | Les maladies chroniques progressent")))
+C(Carte("ssan-inegalites", "16-16", "sante-publique", "Inégalités sociales de recours aux soins", "multi", 2,
+    "Manifestations des inégalités sociales d’utilisation des services de santé ?",
+    ["Renoncement aux soins pour raison financière"],
+    ["Gradient social", "Prévention"],
+    "Gradient",
+    "Inégalités sociales : gradient social de santé (espérance de vie à 35 ans plus courte de plusieurs années chez les ouvriers que chez les cadres) ; à besoin égal, les catégories défavorisées recourent moins aux spécialistes, aux soins dentaires et optiques, au dépistage et à la prévention, plus tardivement et davantage aux urgences ; renoncement aux soins pour raisons financières ou d’accès. Facteurs : reste à charge, dépassements d’honoraires, absence de complémentaire, littératie, distance.",
+    CSP, saisie=multiple("+Renoncement aux soins pour raison financière", "+Moindre recours au dépistage", "+Moindre recours aux spécialistes", "+Moindre recours aux soins dentaires", "Recours plus fréquent à la prévention", "Moins de renoncement chez les précaires")))
+C(Carte("ssan-puma", "16-17", "sante-publique", "Protection universelle maladie", "truefalse", 1,
+    "Vrai ou faux sur la protection universelle maladie (PUMa) ?",
+    ["Résidence stable et régulière suffit"],
+    ["2016", "Universelle"],
+    "Résidence",
+    "La protection universelle maladie (PUMa, 2016, qui a remplacé la CMU de base) garantit la prise en charge des frais de santé à toute personne qui travaille ou réside en France de manière stable (plus de 3 mois) et régulière, sans condition d’activité professionnelle. Elle simplifie les droits (pas de rupture en cas de changement de situation). Les étrangers en situation irrégulière relèvent de l’aide médicale de l’État (AME), sous conditions de ressources.",
+    AMELI, saisie=vrai_faux("V La résidence stable et régulière suffit à ouvrir les droits", "V Elle a remplacé la CMU de base | Elle a remplacé l’AME", "F Elle exige une activité professionnelle", "F Elle couvre les étrangers en situation irrégulière | Les étrangers en situation irrégulière relèvent de l’AME")))
+C(Carte("ssan-complementaire", "16-18", "sante-publique", "Complémentaire santé", "single", 2,
+    "Dispositif de complémentaire gratuite ou à faible coût selon les ressources ?",
+    ["Complémentaire santé solidaire"],
+    ["Ex-CMU-C", "Ressources"],
+    "CSS",
+    "Assurance maladie complémentaire (mutuelles, institutions de prévoyance, assurances) : prend en charge tout ou partie du ticket modérateur et des dépassements. Rendue plus accessible pour réduire les inégalités : complémentaire santé solidaire (CSS, 2019, fusion de la CMU complémentaire et de l’aide à la complémentaire santé), gratuite ou avec une participation de moins de 1 € par jour selon les ressources, sans dépassement d’honoraires ni avance de frais ; généralisation de la complémentaire d’entreprise (2016) ; réforme 100 % santé (optique, dentaire, audiologie sans reste à charge).",
+    AMELI, saisie=unique("+Complémentaire santé solidaire", "Protection universelle maladie", "Aide médicale de l’État", "Affection de longue durée")))
+C(Carte("ssan-incitations", "16-19", "sante-publique", "Mesures incitatives contre les déserts médicaux", "multi", 2,
+    "Mesures incitatives à l’installation en zone sous-dense ?",
+    ["Contrat d’engagement de service public"],
+    ["Convention médicale", "Exercice regroupé"],
+    "Incitations",
+    "Méthodes incitatives (et non coercitives) : contrat d’engagement de service public (CESP) pour les étudiants et internes, aides conventionnelles de l’assurance maladie à l’installation et à l’exercice en zone sous-dense (contrats démographiques), exonérations fiscales, soutien à l’exercice regroupé et pluriprofessionnel (maisons de santé pluriprofessionnelles, centres de santé), assistants médicaux, stages en zone sous-dense, docteurs juniors de médecine générale. Le cas de la régulation de l’installation (conventionnement sélectif) existe pour d’autres professions (infirmiers, pharmaciens), pas pour les médecins.",
+    CSP, saisie=multiple("+Contrat d’engagement de service public", "+Aides conventionnelles à l’installation", "+Maisons de santé pluriprofessionnelles", "+Assistants médicaux", "Interdiction d’installation en zone dense", "Fermeture des maisons de santé")))
+C(Carte("ssan-cesp", "16-20", "sante-publique", "Contrat d’engagement de service public", "truefalse", 2,
+    "Vrai ou faux sur le contrat d’engagement de service public (CESP) ?",
+    ["Allocation mensuelle contre exercice en zone sous-dense"],
+    ["Allocation", "Durée équivalente"],
+    "Engagement",
+    "Le CESP (loi HPST 2009) verse aux étudiants en médecine (et en odontologie) et aux internes une allocation mensuelle (environ 1 200 € brut) en échange d’un engagement à exercer, après la formation, dans une zone où l’offre de soins est insuffisante, pendant une durée égale à celle du versement (minimum 2 ans). Le signataire choisit son lieu d’exercice sur une liste de zones prioritaires. Rupture possible contre remboursement et pénalité.",
+    CSP, saisie=vrai_faux("V Il comporte une allocation mensuelle | Il ne comporte pas d’allocation", "V La durée d’exercice égale celle de l’aide, au moins 2 ans | La durée d’exercice est fixée à 10 ans", "F Il impose un lieu d’exercice tiré au sort | Le lieu d’exercice est choisi dans une zone sous-dotée", "F Il est réservé aux médecins déjà installés | Il s’adresse aux étudiants et aux internes")))
+C(Carte("ssan-information", "16-21", "methodologie", "Traitement de l’information en santé", "match", 2,
+    "Associez chaque outil à son usage dans l’information hospitalière.",
+    ["CIM-10 → codage des diagnostics"],
+    ["Activité hospitalière", "T2A"],
+    "PMSI",
+    "Programme de médicalisation des systèmes d’information (PMSI) : chaque séjour hospitalier fait l’objet d’un résumé de sortie standardisé, avec codage des diagnostics (CIM-10, diagnostic principal et associés) et des actes (classification commune des actes médicaux, CCAM), anonymisé, groupé en groupe homogène de malades (GHM) auquel correspond un tarif (groupe homogène de séjours, tarification à l’activité, T2A). Données réunies dans le Système national des données de santé (SNDS) avec celles de l’assurance maladie, utilisées pour le financement, l’épidémiologie et l’évaluation.",
+    CSP, saisie=appariement(("CIM-10", "Codage des diagnostics"), ("CCAM", "Codage des actes"), ("GHM", "Groupe de séjours comparables"), ("SNDS", "Base nationale des données de santé"))))
+
+# --- variantes 2026-12 ---
+# --- couverture 2026-12 (vague 19) ---
+C(Carte("ssan-i-def1", "016-01", "sante-publique", "Système de santé : objectifs (OMS)", "multiple", 3,
+    "Système de santé (OMS) : objectifs ?",
+    ["Améliorer la santé", "Contribution financière équitable", "Répondre aux attentes légitimes"],
+    ["Ressources", "Solidarité"],
+    "Objectifs",
+    "Système de santé = ensemble des organisations, institutions et ressources dont l’objectif principal est d’améliorer la santé ; objectifs OMS : améliorer la santé, répondre aux attentes légitimes de la population, assurer une contribution financière équitable. En France, il repose sur la solidarité nationale (Sécurité sociale de 1945) ; fonctions : production de soins, financement, régulation.",
+    CSP, saisie=multiple("+Améliorer la santé", "+Contribution financière équitable", "+Répondre aux attentes légitimes", "Maximiser les profits", "Réduire le nombre de médecins")))
+C(Carte("ssan-i-def2", "016-01", "sante-publique", "Fondement du système français", "unique", 3,
+    "Système de santé français : principe fondateur ?",
+    ["Solidarité nationale"],
+    ["1945", "Sécurité sociale"],
+    "Fondement",
+    "Le système de santé français repose sur la solidarité nationale, avec la Sécurité sociale de 1945 (ordonnances) : chacun cotise selon ses moyens et reçoit selon ses besoins.",
+    DREES, saisie=unique("+Solidarité nationale", "Assurance privée imposée", "Paiement direct intégral", "Charité religieuse")))
+C(Carte("ssan-i-css1", "016-18", "sante-publique", "Complémentaire santé solidaire", "truefalse", 3,
+    "Complémentaire santé solidaire : vrai ou faux ?",
+    ["Évaluer"],
+    ["Ressources", "Ticket modérateur"],
+    "CSS",
+    "La CSS prend en charge la part complémentaire (ticket modérateur, forfait hospitalier, dispositifs) sans dépassement d’honoraires ni avance de frais ; gratuite sous un plafond de ressources, avec une participation de moins de 1 € par jour au-dessus ; complément de la PUMa. Autre mesure : généralisation de la complémentaire d’entreprise.",
+    AMELI, saisie=vrai_faux("V Sans avance de frais | Avance de frais exigée", "V Participation de moins de 1 € par jour selon ressources | Cotisation fixe de 100 € par mois", "V Sans dépassement d’honoraires | Dépassements libres")))
+C(Carte("ssan-i-css2", "016-18", "sante-publique", "Accès à la complémentaire", "multiple", 3,
+    "Mesures rendant la complémentaire santé plus accessible ?",
+    ["Complémentaire santé solidaire", "Complémentaire d’entreprise généralisée"],
+    ["Inégalités", "Accès"],
+    "Accès",
+    "Pour réduire les inégalités d’accès : complémentaire santé solidaire (CSS, ex-CMU-C et ACS) sous condition de ressources ; généralisation de la complémentaire d’entreprise financée au moins pour moitié par l’employeur (ANI 2016).",
+    AMELI, saisie=multiple("+Complémentaire santé solidaire", "+Complémentaire d’entreprise généralisée", "Suppression de la PUMa", "Hausse du ticket modérateur")))
+
+# --- couverture 2026-12 (vague 20) ---
+C(Carte("ssan-l-dep1", "016-07", "sante-publique", "Missions des conseils départementaux", "multiple", 3,
+    "Conseil départemental : missions sanitaires ?",
+    ["Protection maternelle et infantile", "Agrément des assistantes maternelles", "Prestation de compensation du handicap"],
+    ["Territoire", "Enfance"],
+    "Missions",
+    "Les conseils départementaux assurent la PMI (consultations prénatales et infantiles, bilans de santé en école maternelle), l’agrément des assistantes maternelles, l’aide sociale à l’enfance, l’APA et la prestation de compensation du handicap, et certaines actions de dépistage et de vaccination par convention avec l’État.",
+    CSP, saisie=multiple("+Protection maternelle et infantile", "+Agrément des assistantes maternelles", "+Prestation de compensation du handicap", "Certification des hôpitaux", "Fixation de l’ONDAM")))
+C(Carte("ssan-l-eta1", "016-10", "sante-publique", "Types d’établissements de santé", "match", 3,
+    "Statut et caractéristique : appariez.",
+    ["Appariement"],
+    ["Hôpital", "Clinique"],
+    "Statuts",
+    "Environ 3 000 établissements de santé : public (CHU, CH ; majorité des lits), privé lucratif (cliniques ; part importante de la chirurgie), ESPIC (établissements de santé privés d’intérêt collectif, non lucratifs : centres de lutte contre le cancer).",
+    DREES, saisie=appariement(("Public", "Majorité des lits"), ("Privé lucratif", "Part importante de la chirurgie"), ("ESPIC", "Privé non lucratif"))))
+C(Carte("ssan-l-eta2", "016-10", "seuils", "Nombre d’établissements", "unique", 3,
+    "France : nombre d’établissements de santé ?",
+    ["≈ 3 000"],
+    ["Hôpital", "Clinique"],
+    "Ordre de grandeur",
+    "La France compte environ 3 000 établissements de santé (≈ 1 350 publics, ≈ 650 ESPIC, ≈ 1 000 privés lucratifs) ; le public concentre la majorité des lits.",
+    DREES, saisie=unique("+≈ 3 000", "≈ 300", "≈ 30 000", "≈ 800")))
+C(Carte("ssan-l-ine1", "016-16", "sante-publique", "Inégalités sociales de recours", "truefalse", 3,
+    "Inégalités sociales de santé : vrai ou faux ?",
+    ["Évaluer"],
+    ["Gradient", "Catégories"],
+    "Recours",
+    "Inégalités sociales : gradient social de santé (espérance de vie à 35 ans plus courte de plusieurs années chez les ouvriers que chez les cadres). À besoin égal, les plus modestes consultent moins les spécialistes et recourent davantage aux urgences ; le reste à charge favorise le renoncement.",
+    DREES, saisie=vrai_faux("V Gradient sur l’ensemble de l’échelle sociale | Écart limité aux plus pauvres", "V Recours plus fréquent aux urgences | Recours moins fréquent aux urgences", "V Moins de spécialistes à besoin égal | Plus de spécialistes à besoin égal")))
+C(Carte("ssan-l-pmsi1", "016-21", "sante-publique", "PMSI et T2A", "order", 3,
+    "PMSI : du séjour au financement ?",
+    ["Résumé de sortie standardisé", "Groupe homogène de malades", "Tarif du séjour"],
+    ["Codage", "Hôpital"],
+    "Chaîne",
+    "PMSI : chaque séjour fait l’objet d’un résumé de sortie standardisé (diagnostics en CIM-10, actes en CCAM), groupé en groupe homogène de malades (GHM), auquel correspond un tarif (GHS) dans la tarification à l’activité. Les données sont chaînées avec celles de l’assurance maladie (SNDS).",
+    AMELI, saisie=ordre("Résumé de sortie standardisé", "Groupe homogène de malades", "Tarif du séjour")))
+C(Carte("ssan-l-pmsi2", "016-21", "sante-publique", "Nomenclatures", "match", 3,
+    "Nomenclature et objet : appariez.",
+    ["Appariement"],
+    ["Codage", "PMSI"],
+    "Nomenclatures",
+    "CIM-10 : classification des diagnostics. CCAM : classification commune des actes médicaux. GHM : groupe homogène de malades. SNDS : système national des données de santé qui chaîne PMSI et données de l’assurance maladie.",
+    AMELI, saisie=appariement(("CIM-10", "Diagnostics"), ("CCAM", "Actes médicaux"), ("GHM", "Regroupement de séjours"), ("SNDS", "Chaînage des bases"))))
+C(Carte("ssan-l-soi1", "016-02", "sante-publique", "Santé et soins", "unique", 3,
+    "Part des soins dans l’état de santé ?",
+    ["≈ 10 à 20 %"],
+    ["Déterminants", "Population"],
+    "Ordre de grandeur",
+    "Santé (OMS 1946) : état de complet bien-être physique, mental et social, pas seulement absence de maladie ou d’infirmité. Soins : ensemble des actions destinées à maintenir ou rétablir la santé (prévention, diagnostic, traitement). On estime leur part dans l’état de santé à environ 10 à 20 %, le reste relevant des comportements, de l’environnement et des facteurs sociaux.",
+    DREES, saisie=unique("+≈ 10 à 20 %", "≈ 50 %", "≈ 80 %", "≈ 2 %")))
+C(Carte("ssan-l-soi2", "016-02", "sante-publique", "Définition des soins", "truefalse", 3,
+    "Définition OMS et prévention : vrai ou faux ?",
+    ["Évaluer"],
+    ["OMS", "Bien-être"],
+    "Définitions",
+    "La santé (OMS 1946) ne se réduit pas à l’absence de maladie ou d’infirmité. Les soins sont l’ensemble des actions destinées à maintenir ou rétablir la santé, prévention comprise.",
+    DREES, saisie=vrai_faux("V La prévention fait partie des soins | La prévention est hors du champ des soins", "V Santé : pas seulement absence d’infirmité | Santé : absence de maladie et rien d’autre", "V Définition OMS de 1946 | Définition OMS de 1978")))
+
+# --- couverture 2026-12 (vague 21) ---
+C(Carte("ssan-a-inc1", "016-19", "sante-publique", "Méthodes incitatives", "multiple", 2,
+    "Installation en zone sous-dense : leviers incitatifs ?",
+    ["Contrat d’engagement de service public", "Aides conventionnelles", "Exonérations fiscales"],
+    ["Démographie", "Désert"],
+    "Incitations",
+    "Méthodes incitatives : contrat d’engagement de service public (CESP), aides de la convention médicale à l’exercice en zone sous-dense, soutien à l’exercice regroupé (maisons de santé), exonérations fiscales, docteurs juniors de médecine générale. Ces dispositifs existent aussi pour d’autres professions.",
+    AMELI, saisie=multiple("+Contrat d’engagement de service public", "+Aides conventionnelles", "+Exonérations fiscales", "Interdiction d’installation en ville", "Gel des honoraires")))
+C(Carte("ssan-a-inc2", "016-19", "sante-publique", "Incitations et maladies chroniques", "truefalse", 3,
+    "Incitations conventionnelles : vrai ou faux ?",
+    ["Évaluer"],
+    ["Convention", "Chronique"],
+    "Incitations",
+    "La convention médicale rémunère des objectifs de santé publique (ROSP : suivi du diabète de type 2, de la BPCO, de l’asthme, de l’insuffisance rénale) et soutient l’exercice regroupé ; le CESP concerne les étudiants et internes.",
+    AMELI, saisie=vrai_faux("V Rémunère le suivi du diabète | Sanctionne le suivi du diabète", "V Soutient l’exercice regroupé | Pénalise l’exercice regroupé", "V Le CESP vise des étudiants | Le CESP vise des retraités")))
+C(Carte("ssan-a-cnam1", "016-05", "sante-publique", "CNAM", "multiple", 2,
+    "Caisse nationale de l’assurance maladie : rôles ?",
+    ["Gère la branche maladie", "Négocie les conventions", "Pilote le réseau des CPAM"],
+    ["Régime", "Libéraux"],
+    "Rôles",
+    "La CNAM gère la branche maladie du régime général, pilote le réseau des CPAM, négocie les conventions avec les professions de santé libérales et signe un contrat (convention d’objectifs et de gestion) avec l’État. Les finances de la Sécurité sociale (LFSS) sont distinctes du budget de l’État.",
+    AMELI, saisie=multiple("+Gère la branche maladie", "+Négocie les conventions", "+Pilote le réseau des CPAM", "Vote l’ONDAM", "Délivre les autorisations de mise sur le marché")))
+C(Carte("ssan-a-cnam2", "016-05", "sante-publique", "Finances sociales", "truefalse", 2,
+    "Financement de la Sécurité sociale : vrai ou faux ?",
+    ["Évaluer"],
+    ["Parlement", "Budget"],
+    "Finances",
+    "Les finances de la Sécurité sociale sont votées dans la loi de financement de la Sécurité sociale (LFSS) depuis 1996, distincte de la loi de finances (budget de l’État). La CNAM a un contrat d’objectifs avec l’État.",
+    AMELI, saisie=vrai_faux("V Loi de financement distincte du budget | Financement inclus dans le budget de l’État", "V Contrat d’objectifs avec l’État | Indépendance totale vis-à-vis de l’État", "V Vote annuel par le Parlement | Vote par le conseil de la CNAM")))
+C(Carte("ssan-a-cnam3", "016-05", "sante-publique", "Convention médicale", "unique", 3,
+    "Convention médicale : signataires ?",
+    ["Assurance maladie et syndicats"],
+    ["Tarifs", "Libéral"],
+    "Convention",
+    "La convention médicale est négociée et signée entre l’Assurance maladie (UNCAM) et les syndicats représentatifs de médecins libéraux ; elle fixe tarifs, secteurs, rémunérations forfaitaires et engagements.",
+    AMELI, saisie=unique("+Assurance maladie et syndicats", "Ordre des médecins et ministère", "Parlement et ARS", "HAS et mutuelles")))
+C(Carte("ssan-a-ars1", "016-04", "sante-publique", "ARS", "multiple", 2,
+    "Agences régionales de santé : missions ?",
+    ["Projet régional de santé", "Offre de soins ambulatoire", "Contrats locaux de santé"],
+    ["Région", "Délégations"],
+    "Territoire",
+    "Les ARS pilotent la politique de santé en région : projet régional de santé, organisation de l’offre de soins hospitalière et ambulatoire, contrats locaux de santé avec les collectivités ; elles disposent de délégations départementales et s’appuient sur les communautés professionnelles territoriales de santé (CPTS).",
+    CSP, saisie=multiple("+Projet régional de santé", "+Offre de soins ambulatoire", "+Contrats locaux de santé", "Négociation de la convention médicale", "Jugement disciplinaire des médecins")))
+C(Carte("ssan-a-puma1", "016-17", "sante-publique", "PUMA", "truefalse", 2,
+    "PUMa : conditions et droits, vrai ou faux ?",
+    ["Évaluer"],
+    ["Résidence", "Assuré"],
+    "PUMA",
+    "Depuis 2016, la PUMA garantit la prise en charge des frais de santé à toute personne qui travaille ou réside en France de manière stable et régulière (plus de 3 mois), sans rupture en cas de changement de situation. La complémentaire santé solidaire est accordée sous conditions de ressources.",
+    AMELI, saisie=vrai_faux("V Résidence stable de plus de 3 mois | Résidence de plus de 5 ans", "V Pas de rupture au changement de situation | Droits suspendus au changement d’emploi", "V Créée en 2016 | Créée en 1945")))
+C(Carte("ssan-a-cesp1", "016-20", "sante-publique", "CESP", "truefalse", 2,
+    "CESP : contreparties pour l’étudiant, vrai ou faux ?",
+    ["Évaluer"],
+    ["Allocation", "Étudiant"],
+    "CESP",
+    "Créé par la loi HPST 2009, le CESP verse une allocation mensuelle (environ 1 200 € brut) aux étudiants et internes en échange d’un engagement à exercer dans une zone où l’offre de soins est insuffisante, choisie sur une liste de zones prioritaires, pour une durée égale à celle de l’allocation. Rupture possible contre remboursement.",
+    AMELI, saisie=vrai_faux("V Rupture possible contre remboursement | Rupture interdite par la loi", "V Lieu choisi sur une liste de zones | Lieu imposé par l’ARS", "V Créé par la loi HPST | Créé par la loi Kouchner")))
+C(Carte("ssan-a-com1", "016-08", "sante-publique", "Communes et santé", "multiple", 3,
+    "Communes : missions sanitaires ?",
+    ["Salubrité publique", "Qualité de l’eau distribuée", "Lutte contre les nuisances"],
+    ["Maire", "Police"],
+    "Communes",
+    "Le maire, par son pouvoir de police sanitaire, intervient sur la salubrité publique ; les services communaux d’hygiène et de santé des grandes villes contrôlent l’hygiène de l’habitat, la qualité de l’eau potable distribuée et luttent contre les nuisances. Les centres communaux d’action sociale gèrent l’aide sociale de proximité.",
+    CSP, saisie=multiple("+Salubrité publique", "+Qualité de l’eau distribuée", "+Lutte contre les nuisances", "Autorisation des hôpitaux", "Fixation des tarifs médicaux")))
+C(Carte("ssan-a-com2", "016-08", "sante-publique", "Pouvoir du maire", "unique", 3,
+    "Insalubrité d’un logement : autorité locale compétente ?",
+    ["Le maire"],
+    ["Police", "Habitat"],
+    "Communes",
+    "Le maire dispose d’un pouvoir de police sanitaire ; dans les grandes villes, le service communal d’hygiène et de santé contrôle l’hygiène de l’habitat.",
+    CSP, saisie=unique("+Le maire", "Le directeur de la CPAM", "Le conseil de l’Ordre", "Le médecin traitant")))
+C(Carte("ssan-a-dep2", "016-14", "sante-publique", "Financement de la CSBM", "unique", 3,
+    "CSBM : part financée par l’assurance maladie obligatoire ?",
+    ["Environ 80 %"],
+    ["Consommation", "Reste à charge"],
+    "Financement",
+    "L’assurance maladie obligatoire finance environ 80 % de la CSBM, les complémentaires environ 12 %, le reste à charge des ménages est parmi les plus faibles d’Europe. La dépense courante de santé au sens international atteint 11 à 12 % du PIB, parmi les plus élevées d’Europe.",
+    DREES, saisie=unique("+Environ 80 %", "Environ 50 %", "Environ 30 %", "Environ 95 %")))
+C(Carte("ssan-a-eta1", "016-03", "sante-publique", "Rôle de l’État", "match", 3,
+    "Acteur de l’État et rôle : appariez.",
+    ["Appariement"],
+    ["Politique", "Dépenses"],
+    "Rôles",
+    "Le Parlement vote chaque année la LFSS, qui fixe l’ONDAM depuis 1996. Le Gouvernement définit la stratégie nationale de santé. Le ministère chargé de la santé agit par ses directions (DGS, DGOS).",
+    CSP, saisie=appariement(("Parlement", "Vote de l’ONDAM"), ("Gouvernement", "Stratégie nationale de santé"), ("Ministère", "Action par ses directions"))))
+C(Carte("ssan-a-eta2", "016-03", "sante-publique", "ONDAM", "unique", 3,
+    "ONDAM : voté depuis quelle année ?",
+    ["1996"],
+    ["Parlement", "Plafond"],
+    "Dépenses",
+    "L’objectif national des dépenses d’assurance maladie est fixé chaque année par le Parlement dans la LFSS, instaurée par les ordonnances Juppé de 1996.",
+    CSP, saisie=unique("+1996", "1945", "2004", "2016")))
+C(Carte("ssan-a-nat1", "016-06", "sante-publique", "Organismes nationaux", "match", 3,
+    "Organisme et mission : appariez.",
+    ["Appariement"],
+    ["État", "National"],
+    "Agences",
+    "HAS : recommandations de bonne pratique et évaluation des médicaments (commission de la transparence). ANSM : pharmacovigilance et sécurité des produits. Santé publique France : veille et prévention. Conférence nationale de santé : démocratie sanitaire. HCSP : expertise en santé publique.",
+    CSP, saisie=appariement(("HAS", "Recommandations de bonne pratique"), ("ANSM", "Pharmacovigilance"), ("Conférence nationale de santé", "Démocratie sanitaire"), ("HCSP", "Expertise de santé publique"))))
+C(Carte("ssan-a-nat2", "016-06", "sante-publique", "HAS", "multiple", 3,
+    "Haute Autorité de santé : missions ?",
+    ["Recommandations de bonne pratique", "Évaluation des médicaments", "Certification des établissements"],
+    ["Autorité", "Qualité"],
+    "HAS",
+    "La HAS, autorité publique indépendante, élabore des recommandations de bonne pratique, évalue médicaments et dispositifs (commission de la transparence) et certifie les établissements de santé. La pharmacovigilance relève de l’ANSM.",
+    CSP, saisie=multiple("+Recommandations de bonne pratique", "+Évaluation des médicaments", "+Certification des établissements", "Pharmacovigilance", "Négociation des tarifs")))
+C(Carte("ssan-a-off1", "016-09", "sante-publique", "Offre de soins", "match", 3,
+    "Composante de l’offre et exemple : appariez.",
+    ["Appariement"],
+    ["Ville", "Secteurs"],
+    "Composantes",
+    "Trois composantes : soins ambulatoires (médecins généralistes, spécialistes libéraux, auxiliaires médicaux), établissements de santé (hôpitaux publics et privés), secteur médico-social (EHPAD, SSIAD, établissements pour personnes handicapées).",
+    CSP, saisie=appariement(("Ambulatoire", "Médecins généralistes"), ("Établissements de santé", "Centres hospitaliers"), ("Médico-social", "EHPAD"))))
+C(Carte("ssan-a-off2", "016-09", "sante-publique", "Secteur médico-social", "multiple", 3,
+    "Offre médico-sociale : exemples ?",
+    ["EHPAD", "Services de soins infirmiers à domicile", "Établissements pour handicapés"],
+    ["Dépendance", "Composante"],
+    "Médico-social",
+    "Le secteur médico-social comprend les établissements pour personnes âgées dépendantes (EHPAD), les services de soins infirmiers à domicile (SSIAD) et les établissements pour personnes handicapées (MAS, FAM, IME).",
+    CSP, saisie=multiple("+EHPAD", "+Services de soins infirmiers à domicile", "+Établissements pour handicapés", "Cabinets de spécialistes libéraux", "Centres hospitaliers universitaires")))
+
+# --- couverture 2026-12 (vague 22) ---
+C(Carte("ssan-c-eur1", "016-12", "sante-publique", "Bismarck et Beveridge", "match", 3,
+    "Modèle de protection sociale et pays : appariez.",
+    ["Appariement"],
+    ["Europe", "Financement"],
+    "Modèles",
+    "Modèle bismarckien : droits ouverts par l’activité professionnelle, cotisations (Allemagne, France historiquement). Modèle beveridgien : financement par l’impôt, couverture universelle (Royaume-Uni, pays nordiques). Les systèmes convergent vers des modèles mixtes (fiscalisation croissante en France avec la CSG).",
+    DREES, saisie=appariement(("Bismarckien", "Allemagne"), ("Beveridgien", "Royaume-Uni"), ("Modèle mixte", "France actuelle"))))
+C(Carte("ssan-c-eur2", "016-12", "sante-publique", "Convergence européenne", "truefalse", 3,
+    "Financement des systèmes de santé européens : vrai ou faux ?",
+    ["Vrai/Faux"],
+    ["Europe", "Cotisations"],
+    "Convergence",
+    "Les systèmes européens convergent vers des modèles mixtes : fiscalisation croissante des systèmes bismarckiens (CSG en France), et part de cotisations ou d’assurances dans des systèmes beveridgiens.",
+    DREES, saisie=vrai_faux("V France : fiscalisation croissante | France : fiscalisation en recul", "V Bismarck : droits liés au travail | Bismarck : droits liés à la résidence", "V Pays nordiques : financement fiscal | Pays nordiques : cotisations salariales")))
+C(Carte("ssan-c-dem1", "016-11", "sante-publique", "Démographie médicale", "truefalse", 3,
+    "Numerus apertus et féminisation des médecins : vrai ou faux ?",
+    ["Vrai/Faux"],
+    ["Effectifs", "Territoire"],
+    "Démographie",
+    "Environ 230 000 médecins en activité, dont près de la moitié de généralistes ; féminisation (plus de la moitié des médecins actifs) ; recul de l’exercice libéral isolé au profit du salariat et de l’exercice regroupé ; zones sous-denses rurales ; numerus clausus remplacé par un numerus apertus en 2021.",
+    DREES, saisie=vrai_faux("V Numerus apertus depuis 2021 | Numerus clausus renforcé depuis 2021", "V Femmes majoritaires parmi les actifs | Femmes minoritaires parmi les actifs", "V Libéral isolé en recul | Libéral isolé en forte hausse")))
+C(Carte("ssan-c-rec1", "016-15", "sante-publique", "Croissance du recours aux soins", "multiple", 3,
+    "Hausse du recours aux soins : causes ?",
+    ["Vieillissement", "Maladies chroniques", "Progrès techniques"],
+    ["Dépenses", "Tendance"],
+    "Déterminants",
+    "Sous l’effet du vieillissement de la population, des maladies chroniques (plus de 12 millions de personnes en ALD), du progrès technique et des attentes de la population, les dépenses croissent plus vite que la richesse nationale, d’où les politiques de régulation.",
+    DREES, saisie=multiple("+Vieillissement", "+Maladies chroniques", "+Progrès techniques", "Baisse de la natalité", "Recul de l’espérance de vie")))
+
+# --- couverture 2026-12 (vague 31) ---
+C(Carte("ssan-y2-com1", "016-08", "sante-publique", "Missions sanitaires des communes", "truefalse", 2,
+    "Communes et santé : vrai ou faux ?",
+    ["Vrai/Faux"],
+    ["Mairie", "Hygiène"],
+    "Compétences",
+    "Le maire dispose d’un pouvoir de police sanitaire (salubrité, insalubrité, eau potable) ; les services communaux d’hygiène et de santé des grandes villes contrôlent l’hygiène de l’habitat et l’eau ; les centres communaux d’action sociale gèrent l’aide sociale de proximité.",
+    CSP, saisie=vrai_faux("V Pouvoir de police sanitaire du maire | Police sanitaire réservée au ministre", "V CCAS : aide sociale de proximité | CCAS : soins hospitaliers", "V SCHS : hygiène de l’habitat | SCHS : remboursement des soins")))
+C(Carte("ssan-y2-dep1", "016-14", "sante-publique", "Postes de dépense de santé", "order", 2,
+    "Ordonner les postes de dépense de santé, du plus au moins important.",
+    ["Ordre"],
+    ["Dépense", "Financement"],
+    "Poids",
+    "Consommation de soins et biens médicaux : soins hospitaliers (près de la moitié), puis soins de ville, puis médicaments, puis autres biens médicaux et transports sanitaires. Dépense courante de santé ≈ 11 à 12 % du PIB ; financement : Sécurité sociale ≈ 80 %, complémentaires ≈ 12 % ; reste à charge des ménages parmi les plus faibles d’Europe.",
+    DREES, saisie=ordre("Soins hospitaliers", "Soins de ville", "Médicaments", "Transports sanitaires")))
+C(Carte("ssan-y2-fin1", "016-14", "sante-publique", "Financement des dépenses de santé", "truefalse", 2,
+    "Financement de la santé en France : vrai ou faux ?",
+    ["Vrai/Faux"],
+    ["Dépense", "Financement"],
+    "Parts",
+    "Dépense courante de santé ≈ 11 à 12 % du PIB, parmi les plus élevées d’Europe ; Sécurité sociale ≈ 80 %, complémentaires environ 12 %, reste à charge des ménages ≈ 7 %, parmi les plus faibles d’Europe.",
+    DREES, saisie=vrai_faux("V Reste à charge parmi les plus faibles d’Europe | Reste à charge parmi les plus élevés d’Europe", "V Complémentaires ≈ 12 % | Complémentaires ≈ 50 %", "V Environ 11-12 % du PIB | Environ 3 % du PIB")))
+
+# --- couverture 2026-12 (vague 37) ---
+C(Carte("ssan-e3-niv1", "016-01", "sante-publique", "Système de santé : acteurs", "match", 2,
+    "Acteur du système de santé et rôle : appariez.",
+    ["Appariement"],
+    ["Système de santé", "Régulation"],
+    "Acteurs",
+    "Système de santé français : solidarité nationale ; État (ministère : politique de santé), ARS (pilotage régional de l’offre de soins), Assurance maladie (financement), HAS (évaluation, recommandations, certification), ANSM (sécurité des produits de santé), Santé publique France (veille et prévention).",
+    CSP, saisie=appariement(("ARS", "Pilotage régional de l’offre"), ("HAS", "Recommandations et certification"), ("ANSM", "Sécurité des médicaments"), ("Assurance maladie", "Financement des soins"))))
+
+# --- couverture 2026-12 (vague 43) ---
+C(Carte("ssan-k3-eur1", "016-13", "sante-publique", "Systèmes de santé européens : orientations", "multiple", 2,
+    "Systèmes de santé en Europe : orientations communes ?",
+    ["Recentrage sur les soins primaires", "Virage ambulatoire", "Développement de la prévention"],
+    ["Europe", "Politique"],
+    "Orientations",
+    "Orientations communes : recentrage sur les soins primaires avec le rôle de pivot du médecin généraliste (médecin traitant), virage ambulatoire, coordination des parcours pour les maladies chroniques, développement de la prévention, développement du numérique en santé, maîtrise des dépenses.",
+    DREES, saisie=multiple("+Recentrage sur les soins primaires", "+Virage ambulatoire", "+Développement de la prévention", "Augmentation des lits d’hospitalisation complète", "Suppression des médecins généralistes")))
+
+# --- questions nouvelles v70, lot 10 ---
+C(Carte("v70-016-01", "016-04", "sante-publique", "Organisation des soins", "unique", 7,
+    "Qui dirige l’ARS ?",
+    ["Un directeur général nommé par l’État"],
+    ["Loi HPST", "Conseil de surveillance présidé par le préfet"],
+    "Acteur",
+    "Nommé en Conseil des ministres.",
+    ("Collège universitaire des enseignants de santé publique · Référentiel, item 16 Organisation du système de soins", "https://www.cuesp.fr"), saisie=unique("+Un directeur général nommé par l’État", "Le préfet", "Un élu régional", "Le président du département")))
+C(Carte("v70-016-02", "016-17", "sante-publique", "Protection sociale", "unique", 7,
+    "Consultation du généraliste, parcours respecté : quel taux de remboursement ?",
+    ["70 %"],
+    ["Moins 2 € de participation", "Reste : mutuelle"],
+    "Proportion",
+    "Hors parcours : 30 %.",
+    ("Assurance maladie · Protection universelle maladie et complémentaire santé solidaire", "https://www.ameli.fr"), saisie=unique("+70 %", "30 %", "50 %", "100 %")))
+C(Carte("v70-016-03", "016-19", "sante-publique", "Démographie médicale", "unique", 7,
+    "Quelle structure salariée peut ouvrir une commune sans médecin ?",
+    ["Centre de santé"],
+    ["Tiers payant", "Médecins salariés"],
+    "Acteur",
+    "MSP : libéraux.",
+    ("Assurance maladie · Protection universelle maladie et complémentaire santé solidaire", "https://www.ameli.fr"), saisie=unique("+Centre de santé", "Clinique privée", "Pharmacie", "CMP")))
+C(Carte("v70-016-04", "016-20", "sante-publique", "Démographie médicale", "unique", 7,
+    "CESP : combien verse-t-on par mois à l’étudiant ?",
+    ["≈ 1 200 € brut"],
+    ["Engagement à exercer en zone sous-dotée", "Dès la 2e année"],
+    "Santé publique",
+    "Durée au moins égale au versement, 2 ans minimum.",
+    ("Collège universitaire des enseignants de santé publique · Référentiel, item 16 Organisation du système de soins", "https://www.cuesp.fr"), saisie=unique("+≈ 1 200 € brut", "≈ 100 €", "≈ 5 000 €", "Rien")))
+
+# --- questions nouvelles v70, lot 11 ---
+C(Carte("v70-016-05", "016-12", "sante-publique", "Systèmes de santé", "unique", 7,
+    "Modèle financé par l’impôt et ouvert à tous les résidents : quel nom ?",
+    ["Beveridge"],
+    ["Royaume-Uni, 1942", "File d’attente"],
+    "Santé publique",
+    "Bismarck : cotisations du travail.",
+    ("DREES · Les dépenses de santé, édition annuelle", "https://drees.solidarites-sante.gouv.fr"), saisie=unique("+Beveridge", "Bismarck", "Libéral", "Mutualiste")))
