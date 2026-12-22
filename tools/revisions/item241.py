@@ -583,7 +583,7 @@ C(Carte("v70-241-01", "241-01", "signes", "Goitre", "unique", 5,
     "Goitre : à partir de quelle taille d’un lobe à la palpation ?",
     ["Phalange du pouce du patient"],
     ["Critère clinique OMS", "Lobe latéral"],
-    "Anatomie",
+    "Seuil",
     "Lobe plus grand que la dernière phalange du pouce du sujet.",
     ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques · Référentiel, item 241", "https://www.sfendocrino.org"), saisie=unique("+Phalange du pouce du patient", "Main fermée du médecin", "Poing", "Mandarine obligatoire")))
 C(Carte("v70-241-02", "241-01", "signes", "Goitre", "unique", 5,

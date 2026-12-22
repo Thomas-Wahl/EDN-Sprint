@@ -743,7 +743,7 @@ C(Carte("v70-354-02", "354-01", "mecanismes", "Occlusion", "unique", 5,
     "Loi de Laplace dans l’occlusion colique : où se perfore le côlon ?",
     ["Cæcum"],
     ["Diamètre maximal", "12 cm"],
-    "Cadre légal",
+    "Anatomie",
     "Perforation diastatique du cæcum si valvule continente.",
     ("SNFGE · Occlusions intestinales", "https://www.snfge.org"), saisie=unique("+Cæcum", "Sigmoïde", "Grêle terminal", "Angle gauche")))
 C(Carte("v70-354-03", "354-04", "signes", "Occlusion", "unique", 4,
@@ -934,7 +934,7 @@ C(Carte("v70-354-29", "354-13", "medicaments", "Occlusion", "unique", 5,
     ["Récidive précoce 10 %", "Réalimentation"],
     "Durée",
     "Surveillance hospitalière courte : risque de récidive ≈ 10 %.",
-    ("Société française de chirurgie pédiatrique", "https://www.sfcp.fr"), saisie=unique("+24 à 48 heures", "15 minutes", "10 jours", "Pendant 10 jours")))
+    ("Société française de chirurgie pédiatrique", "https://www.sfcp.fr"), saisie=unique("+24 à 48 heures", "15 minutes", "10 jours", "Un mois")))
 C(Carte("v70-354-30", "354-13", "medicaments", "Occlusion", "unique", 5,
     "Lavement d’invagination : quel critère prouve la réduction ?",
     ["Passage dans l’iléon"],

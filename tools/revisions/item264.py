@@ -1020,7 +1020,7 @@ C(Carte("v70-264-07", "264-19", "medicaments", "Troubles phosphocalciques", "uni
     "MRC, phosphatémie haute malgré le régime : quel médicament ?",
     ["Sévélamer"],
     ["Pris pendant les repas", "Agit dans l’intestin"],
-    "Nutrition",
+    "Traitement",
     "Chélateur du phosphore, comme le carbonate de calcium et le lanthane.",
     ("KDIGO 2017 · Troubles minéraux et osseux de la MRC", "https://doi.org/10.1016/j.kisu.2017.04.001"), saisie=unique("+Sévélamer", "Allopurinol", "Furosémide", "Spironolactone")))
 C(Carte("v70-264-08", "264-19", "complications", "Troubles phosphocalciques", "unique", 7,

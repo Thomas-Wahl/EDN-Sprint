@@ -688,7 +688,7 @@ C(Carte("v70-301-11", "301-06", "signes", "Cancer colorectal", "unique", 6,
     "Masse palpable de la fosse iliaque droite et anémie : quel cancer ?",
     ["Cæcum"],
     ["Transit peu modifié", "Coloscopie complète"],
-    "Cadre légal",
+    "Sémiologie",
     "Le calibre large retarde l’occlusion.",
     ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 301", "https://www.snfge.org"), saisie=unique("+Cæcum", "Angle gauche", "Sigmoïde", "Canal anal")))
 C(Carte("v70-301-12", "301-12", "signes", "Cancer colorectal", "unique", 7,

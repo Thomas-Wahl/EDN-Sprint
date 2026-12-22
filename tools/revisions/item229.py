@@ -213,7 +213,7 @@ C(Carte("v70-229-05", "229-03", "medicaments", "Voie veineuse", "unique", 7,
     "Remplissage rapide : quel calibre de cathéter périphérique ?",
     ["14 à 16 G"],
     ["Gris ou orange", "Pli du coude"],
-    "Dose",
+    "Repère",
     "Plus le chiffre est petit, plus il est gros.",
     ("SF2H · Prévention des infections liées aux cathéters périphériques vasculaires et sous-cutanés (2019)", "https://www.sf2h.net"), saisie=unique("+14 à 16 G", "24 G", "22 G", "26 G")))
 C(Carte("v70-229-06", "229-04", "signes", "Voie veineuse", "unique", 7,

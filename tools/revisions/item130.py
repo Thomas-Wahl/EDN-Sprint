@@ -518,7 +518,7 @@ C(Carte("v70-130-08", "130-05", "mecanismes", "Personne âgée", "unique", 7,
     "Schéma de Bouchon : que représente le facteur 3 ?",
     ["La maladie aiguë"],
     ["Précipitant", "Pousse sous le seuil"],
-    "Risque",
+    "Mécanisme",
     "Facteur 1 : âge ; facteur 2 : maladies chroniques.",
     ("Collège national des enseignants de gériatrie (CNEG) · Référentiel de gériatrie, item 130", "https://www.sfgg.org"), saisie=unique("+La maladie aiguë", "Le vieillissement normal", "La maladie chronique", "Le handicap social")))
 C(Carte("v70-130-09", "130-06", "sante-publique", "Personne âgée", "unique", 7,

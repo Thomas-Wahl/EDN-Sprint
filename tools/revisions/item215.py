@@ -776,7 +776,7 @@ C(Carte("v70-215-32", "215-06", "biologie", "Purpura", "unique", 6,
     "Purpura fébrile : quel prélèvement sanguin microbiologique faire sans retarder l’antibiotique ?",
     ["Hémoculture"],
     ["Avant ou juste après la dose", "PCR méningocoque aussi"],
-    "Antibiothérapie",
+    "Microbiologie",
     "La biopsie cutanée aide aussi.",
     ("Collège français des enseignants d’hématologie · Référentiel, item 215", "https://doi.org/10.1016/B978-2-294-77587-5"), saisie=unique("+Hémoculture", "Test à la tuberculine", "Sérologie de Lyme", "Dosage des ASLO")))
 C(Carte("v70-215-33", "215-09", "prises-en-charge", "Purpura", "unique", 7,

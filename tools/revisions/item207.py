@@ -453,7 +453,7 @@ C(Carte("v70-207-03", "207-04", "imagerie", "Pneumothorax", "unique", 5,
     "Pneumothorax en position couchée : où l’air se collecte-t-il ?",
     ["En avant et en bas"],
     ["Signe du sulcus profond", "Traumatisé"],
-    "Geste",
+    "Imagerie",
     "Couché, l’air monte en avant : cul-de-sac costo-diaphragmatique trop clair et profond.",
     ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 207 Opacités et masses intrathoraciques", "https://www.splf.fr"), saisie=unique("+En avant et en bas", "À l’apex", "En arrière", "Dans la scissure")))
 C(Carte("v70-207-04", "207-09", "imagerie", "Radiographie du thorax", "unique", 5,

@@ -284,7 +284,7 @@ C(Carte("v70-299-06", "299-08", "signes", "Tumeurs cérébrales", "unique", 7,
     "Tumeur du lobe frontal : quel type de crise révélatrice de l’aire motrice ?",
     ["Bravais-jacksonienne"],
     ["Marche des secousses", "Déficit post-critique"],
-    "Anatomie",
+    "Sémiologie",
     "IRM injectée.",
     ("Collège des enseignants de neurologie · Référentiel, item 299 Tumeurs intracrâniennes", "https://www.cen-neurologie.fr"), saisie=unique("+Bravais-jacksonienne", "Syncope convulsivante", "Spasme en flexion", "Crise gélastique")))
 

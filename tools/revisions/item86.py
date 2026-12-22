@@ -617,7 +617,7 @@ C(Carte("v70-086-06", "086-03", "maladies", "Ptosis", "unique", 7,
     "Mobilité de la paupière supérieure : quelle amplitude mesure le muscle releveur ?",
     ["≈ 15 mm"],
     ["Du regard bas au regard haut", "Choix de l’opération"],
-    "Anatomie",
+    "Repère",
     "Faible si < 5 mm.",
     ("Collège des ophtalmologistes universitaires de France (COUF) · Ophtalmologie, item 86 Pathologie des paupières", "https://www.sfo-online.fr"), saisie=unique("+≈ 15 mm", "≈ 2 mm", "≈ 30 mm", "≈ 50 mm")))
 C(Carte("v70-086-07", "086-11", "signes", "Paupières", "unique", 7,

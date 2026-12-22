@@ -397,7 +397,7 @@ C(Carte("v70-273-03", "273-03", "signes", "Dysphagie", "unique", 5,
     "Régurgitation d’aliments non digérés plusieurs heures après le repas : quelle cause ?",
     ["Diverticule de Zenker"],
     ["Haleine fétide", "Sujet âgé"],
-    "Nutrition",
+    "Diagnostic",
     "Diverticule pharyngo-œsophagien : régurgitations, halitose, gargouillement cervical.",
     ("Collégiale des universitaires en hépato-gastro-entérologie (CDU-HGE) · Référentiel, item 273 Dysphagie", "https://www.snfge.org"), saisie=unique("+Diverticule de Zenker", "Ulcère du duodénum", "Gastroparésie du diabète", "Hernie hiatale par glissement")))
 
@@ -438,7 +438,7 @@ C(Carte("v70-273-08", "273-06", "maladies", "Dysphagie", "unique", 8,
     "Artère sous-clavière aberrante comprimant l’œsophage : quel nom ?",
     ["Dysphagia lusoria"],
     ["Trajet rétro-œsophagien", "Angioscanner"],
-    "Anatomie",
+    "Diagnostic",
     "Souvent asymptomatique et découverte par hasard.",
     ("Collégiale des universitaires en hépato-gastro-entérologie (CDU-HGE) · Référentiel, item 273 Dysphagie", "https://www.snfge.org"), saisie=unique("+Dysphagia lusoria", "Anneau de Schatzki", "Diverticule de Zenker", "Syndrome de Plummer-Vinson")))
 

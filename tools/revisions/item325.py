@@ -850,7 +850,7 @@ C(Carte("v70-325-04", "325-11", "sante-publique", "Addictovigilance", "unique", 
     "Ordonnance falsifiée de prégabaline : quel réseau d’observation alimente-t-elle ?",
     ["OSIAP"],
     ["Pharmaciens", "Médicaments détournés"],
-    "Nutrition",
+    "Acteur",
     "Ordonnances suspectes, indicateur d’abus possible.",
     ("Code de la santé publique, articles R5121-150 et suivants (pharmacovigilance), R5132-97 et suivants (addictovigilance), R5212-1 et suivants (matériovigilance)", "https://www.legifrance.gouv.fr"), saisie=unique("+OSIAP", "SENTINELLES", "OSCOUR", "SurSaUD")))
 C(Carte("v70-325-05", "325-17", "sante-publique", "Erreur médicamenteuse", "unique", 6,

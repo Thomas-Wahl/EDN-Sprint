@@ -1845,7 +1845,7 @@ C(Carte("v70-lca-04", "jo2023-lca-01", "methodologie", "Critère de jugement", "
     ["Composantes à lire séparément", "Prudence"],
     "Méthode",
     "L’effet global peut venir de la composante la moins grave.",
-    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Aucune preuve sur la mortalité", "Mortalité réduite", "Mortalité réduite de moitié", "Critère invalide d’office")))
+    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Aucune preuve sur la mortalité", "Mortalité réduite", "Mortalité augmentée", "Critère invalide d’office")))
 C(Carte("v70-lca-05", "jo2023-lca-01", "methodologie", "Question de recherche", "unique", 4,
     "L’investigateur n’impose aucune exposition : comment qualifier l’étude ?",
     ["Observationnelle"],
@@ -1978,7 +1978,7 @@ C(Carte("v70-lca-23", "jo2023-lca-03", "methodologie", "Biais", "unique", 4,
     ["Auto-questionnaire", "Déclaration"],
     "Méthode",
     "Biais de déclaration, dans le sens socialement valorisé.",
-    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Désirabilité sociale", "Survie sélective", "Biais d’avance", "Biais de survie sélective")))
+    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Désirabilité sociale", "Survie sélective", "Biais d’avance", "Biais de Berkson")))
 C(Carte("v70-lca-24", "jo2023-lca-03", "methodologie", "Biais", "unique", 5,
     "Cancers lents découverts surtout par le dépistage : quel biais ?",
     ["Biais de durée"],
@@ -1999,7 +1999,7 @@ C(Carte("v70-lca-26", "jo2023-lca-03", "methodologie", "Biais", "unique", 4,
     ["Facteurs connus et inconnus", "Au départ"],
     "Méthode",
     "Comparabilité initiale, y compris sur les facteurs inconnus.",
-    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Des groupes comparables", "Un aveugle parfait", "Un aveugle parfaitement respecté", "Une forte puissance")))
+    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Des groupes comparables", "Un aveugle parfait", "L’absence de perdus de vue", "Une forte puissance")))
 C(Carte("v70-lca-27", "jo2023-lca-03", "methodologie", "Biais", "unique", 4,
     "Aveugle : que maintient-il pendant l’essai ?",
     ["La comparabilité"],
@@ -2027,7 +2027,7 @@ C(Carte("v70-lca-30", "jo2023-lca-03", "methodologie", "Biais", "unique", 5,
     ["Probabilité d’être traité", "Sans tirage au sort"],
     "Évaluation",
     "Appariement ou pondération sur la probabilité de traitement.",
-    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Rapprocher deux groupes observés", "Calculer la puissance de l’essai", "Mesurer la douleur", "Calculer la puissance")))
+    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Rapprocher deux groupes observés", "Calculer la puissance de l’essai", "Mesurer la douleur", "Repérer un biais de publication")))
 C(Carte("v70-lca-31", "jo2023-lca-03", "methodologie", "Biais", "unique", 5,
     "Score de propension : quelle limite demeure ?",
     ["Facteurs non mesurés"],
@@ -2111,7 +2111,7 @@ C(Carte("v70-lca-42", "jo2023-lca-04", "methodologie", "Test statistique", "uniq
     ["Perte d’efficacité", "Pertinence clinique"],
     "Méthode",
     "Une marge laxiste valide une perte d’efficacité importante.",
-    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Accepter un traitement moins bon", "Rejeter un bon traitement", "Augmenter l’effectif inutilement", "Augmenter l’effectif")))
+    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Accepter un traitement moins bon", "Rejeter un bon traitement", "Augmenter l’effectif inutilement", "Lever l’aveugle")))
 C(Carte("v70-lca-43", "jo2023-lca-04", "methodologie", "Test statistique", "unique", 5,
     "Critère secondaire testé alors que le principal est négatif : quelle valeur ?",
     ["Exploratoire"],
@@ -2167,7 +2167,7 @@ C(Carte("v70-lca-50", "jo2023-lca-05", "methodologie", "Essai clinique", "unique
     ["Avant tirage au sort", "Sélection"],
     "Méthode",
     "Sélectionne les observants ou tolérants : validité externe réduite.",
-    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Écarter les non-observants", "Doubler l’effectif", "Mesurer la mortalité toutes causes", "Mesurer la mortalité")))
+    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Écarter les non-observants", "Doubler l’effectif", "Mesurer la mortalité toutes causes", "Lever l’aveugle")))
 C(Carte("v70-lca-51", "jo2023-lca-05", "methodologie", "Essai clinique", "unique", 4,
     "Randomisation par grappes : que tire-t-on au sort ?",
     ["Des groupes de personnes"],
@@ -2370,7 +2370,7 @@ C(Carte("v70-lca-79", "jo2023-lca-07", "methodologie", "Méta-analyse", "unique"
     ["Caractéristiques des études", "Exploratoire"],
     "Méthode",
     "Explorer l’hétérogénéité par sous-groupes et méta-régression.",
-    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Sous-groupes ou méta-régression", "Calcul du kappa", "Comparaison par le test de Student", "Test de Student")))
+    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Sous-groupes ou méta-régression", "Calcul du kappa", "Analyse en intention de traiter", "Test de Student")))
 C(Carte("v70-lca-80", "jo2023-lca-07", "methodologie", "Méta-analyse", "unique", 4,
     "Méta-analyse d’études biaisées : quel résultat obtient-on ?",
     ["Des conclusions fausses"],
@@ -2384,7 +2384,7 @@ C(Carte("v70-lca-81", "jo2023-lca-07", "methodologie", "Niveau de preuve", "uniq
     ["Sommet de la pyramide", "Grade A"],
     "Méthode",
     "Niveau 1 : essais randomisés puissants et leurs méta-analyses.",
-    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Méta-analyse d’essais randomisés", "Avis d’expert", "Cohorte rétrospective", "Cohorte rétrospective nationale")))
+    ("Collège national des enseignants · LCA et méthodologie (CNCI)", "https://www.cnci.univ-paris5.fr"), saisie=unique("+Méta-analyse d’essais randomisés", "Avis d’expert", "Cohorte rétrospective", "Série de cas")))
 C(Carte("v70-lca-82", "jo2023-lca-07", "methodologie", "Niveau de preuve", "unique", 4,
     "Recommandation fondée sur un avis d’experts : quel sigle HAS ?",
     ["AE"],
@@ -2496,7 +2496,7 @@ C(Carte("v70-lca-97", "jo2023-lca-02", "methodologie", "Lecture d’article", "u
     "Facteur d’impact : que mesure-t-il ?",
     ["Citations moyennes de la revue"],
     ["Deux années", "Indicateur contesté"],
-    "Risque",
+    "Méthode",
     "Il ne juge ni la méthode ni l’exactitude d’un article.",
     ("NLM · PubMed User Guide", "https://pubmed.ncbi.nlm.nih.gov/help/"), saisie=unique("+Citations moyennes de la revue", "Qualité de chaque article publié", "Nombre de lecteurs", "Budget de la revue")))
 C(Carte("v70-lca-98", "jo2023-lca-02", "methodologie", "Lecture d’article", "unique", 5,
@@ -2545,7 +2545,7 @@ C(Carte("v70-lca-104", "jo2023-lca-02", "methodologie", "Lecture d’article", "
     "Ne lire que le résumé d’un article : quel danger ?",
     ["Conclusion enjolivée"],
     ["Critère principal parfois passé sous silence", "Spin"],
-    "Cadre légal",
+    "Méthode",
     "Vérifier dans les résultats le critère principal.",
     ("NLM · PubMed User Guide", "https://pubmed.ncbi.nlm.nih.gov/help/"), saisie=unique("+Conclusion enjolivée", "Texte trop long", "Traduction absente", "Virus informatique")))
 C(Carte("v70-lca-105", "jo2023-lca-03", "methodologie", "Biais", "unique", 5,
@@ -2743,7 +2743,7 @@ C(Carte("v70-lca-132", "jo2023-lca-02", "methodologie", "Lecture d’article", "
     "Article biomédical : que signifie souvent la dernière place dans la liste des auteurs ?",
     ["Responsable de l’équipe"],
     ["Premier : a fait le travail", "Usage courant"],
-    "Cadre légal",
+    "Méthode",
     "L’auteur correspondant est indiqué à part.",
     ("NLM · PubMed User Guide", "https://pubmed.ncbi.nlm.nih.gov/help/"), saisie=unique("+Responsable de l’équipe", "Auteur le moins impliqué", "Statisticien", "Traducteur")))
 C(Carte("v70-lca-133", "jo2023-lca-02", "methodologie", "Recherche documentaire", "unique", 6,

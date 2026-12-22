@@ -2366,7 +2366,7 @@ C(Carte("v70-267-35", "267-20", "imagerie", "ECG et hypokaliémie", "unique", 7,
     "Hypokaliémie : que devient le segment ST ?",
     ["Sous-décalage"],
     ["Diffus", "Onde T plate"],
-    "Anatomie",
+    "Exploration",
     "Il précède souvent l’onde U.",
     ("MSD · Hypokaliémie", "https://www.msdmanuals.com/professional/nephrology/electrolyte-disorders/hypokalemia"), saisie=unique("+Sous-décalage", "Sus-décalage", "Aucun changement", "Raccourcissement isolé")))
 C(Carte("v70-267-36", "267-26", "etiologies", "Hyponatrémie", "unique", 7,

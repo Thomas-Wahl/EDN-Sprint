@@ -660,7 +660,7 @@ C(Carte("v70-323-14", "323-22", "methodologie", "Comparabilité initiale", "uniq
     "Quel procédé équilibre un facteur pronostique majeur dès le tirage ?",
     ["Stratification"],
     ["Par centre ou par stade", "Avant l’allocation"],
-    "Risque",
+    "Méthode",
     "Utile surtout quand l’effectif est petit.",
     ("CONSORT 2010 · Schulz KF et al. BMJ 2010;340:c332", "https://doi.org/10.1136/bmj.c332"), saisie=unique("+Stratification", "Imputation", "Appariement a posteriori", "Double aveugle")))
 

@@ -698,7 +698,7 @@ C(Carte("v70-129-01", "129-09", "imagerie", "Arthrose", "unique", 5,
     "Coxarthrose débutante postérieure : quelle incidence la montre ?",
     ["Faux profil de Lequesne"],
     ["Interligne antéro-supérieur aussi", "Debout"],
-    "Principe",
+    "Imagerie",
     "Le faux profil dégage les parties antérieure et postérieure de l’interligne coxofémoral.",
     ("Collège français des enseignants en rhumatologie (COFER) · Item 129, arthrose", "https://www.rhumatologie.asso.fr"), saisie=unique("+Faux profil de Lequesne", "Bassin de face couché", "Schuss", "Fémoro-patellaire")))
 
@@ -707,7 +707,7 @@ C(Carte("v70-129-02", "129-08", "maladies", "Douleur de hanche", "unique", 5,
     "Douleur latérale de hanche, impossible de dormir sur ce côté : quel diagnostic ?",
     ["Tendinopathie du moyen fessier"],
     ["Grand trochanter sensible", "Mobilité normale"],
-    "Anatomie",
+    "Diagnostic",
     "La coxarthrose fait mal au pli de l’aine, pas sur le côté.",
     ("Collège français des enseignants en rhumatologie (COFER) · Item 129, arthrose", "https://www.rhumatologie.asso.fr"), saisie=unique("+Tendinopathie du moyen fessier", "Sacro-iliite", "Cruralgie", "Hernie inguinale")))
 C(Carte("v70-129-03", "129-09", "imagerie", "Gonarthrose", "unique", 6,
@@ -802,7 +802,7 @@ C(Carte("v70-129-15", "129-22", "signes", "Arthrose", "unique", 7,
     "Omarthrose centrée : quelle structure est intacte ?",
     ["Coiffe des rotateurs"],
     ["Prothèse anatomique possible", "Testing normal"],
-    "Acteur",
+    "Anatomie",
     "Excentrée : ascension de la tête.",
     ("Collège français des enseignants en rhumatologie (COFER) · Item 129, arthrose", "https://www.rhumatologie.asso.fr"), saisie=unique("+Coiffe des rotateurs", "Cartilage glénoïdien", "Tête humérale", "Interligne")))
 

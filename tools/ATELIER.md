@@ -41,7 +41,7 @@ Les questions servent à apprendre le cours par cœur, pas à imiter l'épreuve.
 - Énoncé et reformulations : 15 mots au plus. Réponse : 6 mots au plus.
 - Une question de cours brute d'abord. Le mini-cas ne vient qu'en reformulation B, réduit aux signes utiles, sans âge ni décor s'ils ne décident rien.
 - Une seule question par énoncé, et chaque reformulation appelle exactement le même type de réponse.
-- Signes et discriminant s'affichent **avant** la réponse : ils ne doivent pas la donner. Le discriminant est un mot neutre (« Seuil », « Imagerie », « Étiologie »).
+- Signes et discriminant s'affichent **avant** la réponse : ils ne doivent pas la donner. Le discriminant est un mot neutre (« Seuil », « Imagerie », « Étiologie ») qui correspond à ce que la question demande : ne pas le poser automatiquement d'après un mot de l'énoncé (« droit » avait donné « Cadre légal »).
 - Pièges plausibles, du même type et de la même longueur que la réponse, jamais un synonyme, jamais absurdes. La bonne réponse ne doit pas être la plus longue plus souvent que le hasard (1 sur 4).
 - Une étiquette utilisée cinq fois comme piège doit être au moins une fois la bonne réponse ailleurs, sinon le joueur apprend à l'éliminer.
 - Jamais un « Non » isolé face à trois « Oui ».

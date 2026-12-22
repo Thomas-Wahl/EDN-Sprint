@@ -171,9 +171,11 @@ Les questions ont été écrites avec des modèles de langage. **Aucun médecin 
 
 - **Relu** : cohérence interne, doses (203 questions), échantillon de 230 questions au hasard, contradictions entre questions proches, au 7 décembre 2026. La banque comptait alors environ 24 600 questions. Les 8 506 questions de la v70 n'ont pas toutes été comparées à leur source.
 - **Relu le 22 décembre 2026** (relecture par modèle de langage, 54 questions corrigées, liste dans LISEZ-MOI.txt) : vaccins et tétanos comparés au calendrier vaccinal 2026 et au tableau du HCSP ; item 331 comparé à un résumé des recommandations de réanimation 2025 ; les 3 353 questions chiffrées de la v70 lues une par une, avec recherche en ligne pour celles qui semblaient douteuses.
+- **Seconde relecture du 22 décembre 2026** (même méthode) : les 5 077 questions de la v70 sans donnée chiffrée, lues une par une. 22 questions corrigées, dont une seule où la réponse attendue était fausse, et 199 étiquettes d'indice trompeuses remplacées. Toute la v70 a donc été lue une fois.
 - **Vérifié en ligne** en décembre 2026 : une quinzaine de recommandations récentes, listées dans LISEZ-MOI.txt (v69).
-- **Non vérifié** : les fiches LiSA, qui demandent un compte UNESS ; environ 5 000 questions de la v70 sans donnée chiffrée ; la plupart des questions d'avant la v70. Du calendrier vaccinal 2026, le texte complet n'a pas pu être lu pour la varicelle, le zona, le VRS et les populations particulières (résumés seulement).
+- **Non vérifié** : les fiches LiSA, qui demandent un compte UNESS ; la plupart des questions d'avant la v70. Du calendrier vaccinal 2026, le texte complet n'a pas pu être lu pour la varicelle, le zona, le VRS et les populations particulières (résumés seulement).
 - **Sources à préciser** : environ 72 % des questions renvoient à la page d'accueil d'un organisme (HAS, collège, société savante), pas à la page exacte du fait. Le lien indique qui fait autorité ; il ne prouve pas la réponse.
+- **Pièges trop proches** : dans une vingtaine de questions à choix multiples d'avant la v70, deux pièges disent presque la même chose (par exemple crist-ppca-ttt, « Allopurinol » et « Allopurinol d'emblée »). Ce n'est pas une erreur, mais la question en devient plus facile.
 - **Biais de forme restant** : la bonne réponse est la plus longue dans environ un tiers des questions de la v70, contre un quart au hasard. `fuites.py` signale aussi 19 énoncés qui contiennent un mot de leur réponse, jugés bénins.
 - **Images** : 183 objectifs « contenu multimédia » sont testés par une description, car le jeu n'affiche aucune image médicale.
 
@@ -181,7 +183,7 @@ Les questions ont été écrites avec des modèles de langage. **Aucun médecin 
 
 Le jeu est prêt pour un site statique : chemins relatifs, aucune requête externe, noms de fichiers en minuscules. Testé sous Chrome en HTTP dans un sous-dossier, comme `nom.github.io/depot/`.
 
-1. Créer le dépôt et envoyer le dossier avec git ou GitHub Desktop. L'envoi par la page web de GitHub se limite à 25 Mio par fichier et convient mal à plusieurs centaines de fichiers.
+1. Fait le 22 décembre 2026 : le dépôt existe, en privé (<https://github.com/Thomas-Wahl/EDN-Sprint>). Pour l'envoyer ailleurs, utiliser git ou GitHub Desktop. L'envoi par la page web de GitHub se limite à 25 Mio par fichier et convient mal à plusieurs centaines de fichiers.
 2. Dans Settings, Pages, choisir la branche `main` et le dossier racine.
 3. Garder `.nojekyll`, qui évite un traitement inutile du site.
 
@@ -203,8 +205,8 @@ Le contrôle du 22 décembre 2026 n'a trouvé ni mot de passe, ni clé, ni adres
 Par ordre d'intérêt :
 
 1. **Éviter le mélange de versions après une mise à jour** : le navigateur peut garder d'anciens fichiers quelques minutes. Ajouter `?v=70` aux adresses des scripts et de la feuille de style dans `index.html`, et changer ce numéro à chaque publication.
-2. **Tester sous Safari et Firefox**, ordinateur et téléphone. Seul Chrome a été testé.
-3. **Vérifier l'exactitude** : les questions de la v70 sans donnée chiffrée, puis un sondage par un médecin. Remplacer aussi les sources génériques par la page exacte.
+2. **Corriger l'affichage sur téléphone** : la bulle de la question passe en partie sous le panneau de réponse. Mesuré le 22 décembre 2026 sous Chrome : 19 questions sur 25 en 390×844 (environ 45 px cachés), 14 sur 25 en 844×390. Sur ordinateur (1280×860), rien à signaler. **Safari et Firefox** restent à tester.
+3. **Vérifier l'exactitude** : un sondage par un médecin, puis les questions d'avant la v70. Remplacer aussi les sources génériques par la page exacte.
 4. **Coder la prochaine session des EDN** dans `data/annales.txt`.
 5. **Corriger et varier plutôt qu'ajouter** : sur les objectifs fréquents, environ 4 idées sur 10 sont déjà dans la banque. Écrire des reformulations pour les questions qui n'en ont pas encore, en commençant par les plus tirées.
 6. **Mini-jeux thématiques** (médicaments, biologie, scores, vaccins, ECG) : le plan est prêt, six choix de l'auteur sont attendus en fin de document.

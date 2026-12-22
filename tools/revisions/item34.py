@@ -326,7 +326,7 @@ C(Carte("v70-034-02", "034-06", "imagerie", "Thrombose du post-partum", "unique"
     "Fièvre et douleur pelvienne post-partum sous antibiotiques : quel examen montre une veine ovarique thrombosée ?",
     ["Scanner injecté"],
     ["Thrombophlébite pelvienne", "Veine ovarique droite"],
-    "Anatomie",
+    "Imagerie",
     "La thrombophlébite pelvienne touche souvent la veine ovarique droite ; le scanner injecté ou l’IRM la montre.",
     ("CNGOF · Référentiel de gynécologie-obstétrique, item 34 Suites de couches pathologiques", "https://cngof.fr"), saisie=unique("+Scanner injecté", "Phlébographie des jambes", "Hystéroscopie", "Écho-Doppler des jambes")))
 C(Carte("v70-034-03", "034-07", "medicaments", "Thrombose du post-partum", "unique", 5,
@@ -349,7 +349,7 @@ C(Carte("v70-034-05", "034-03", "medicaments", "Fièvre du post-partum", "unique
     "Thrombophlébite pelvienne du post-partum : quel traitement associer aux antibiotiques ?",
     ["Héparine"],
     ["Fièvre persistante", "Douleur latéro-utérine"],
-    "Antibiothérapie",
+    "Traitement",
     "Fièvre malgré les antibiotiques d’une endométrite : scanner, puis anticoagulation.",
     ("CNGOF · Référentiel de gynécologie-obstétrique, item 34 Suites de couches pathologiques", "https://cngof.fr"), saisie=unique("+Héparine", "Corticoïdes", "Ocytocine", "Aspirine seule")))
 C(Carte("v70-034-06", "034-05", "complications", "Rétention placentaire", "unique", 6,
@@ -397,7 +397,7 @@ C(Carte("v70-034-11", "034-04", "imagerie", "Post-partum", "unique", 7,
     "Utérus vide mais saignement pulsatile à J20 d’une césarienne : quelle lésion vasculaire ?",
     ["Faux anévrisme"],
     ["Artère utérine", "Embolisation"],
-    "Principe",
+    "Imagerie",
     "Éviter le curetage avant le Doppler.",
     ("CNGOF · Référentiel de gynécologie-obstétrique, item 34 Suites de couches pathologiques", "https://cngof.fr"), saisie=unique("+Faux anévrisme", "Varice vulvaire", "Hémangiome", "Angiome stellaire")))
 

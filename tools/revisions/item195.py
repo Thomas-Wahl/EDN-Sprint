@@ -844,7 +844,7 @@ C(Carte("v70-195-08", "195-09", "medicaments", "Artérite à cellules géantes",
     ["Voie orale", "Sans attendre la biopsie"],
     "Quantité",
     "0,7 mg/kg/j sans signe visuel, 1 mg/kg/j ou bolus si signe ophtalmologique.",
-    ("PNDS Artérite à cellules géantes (Horton), 2024", "https://has-sante.fr/upload/docs/application/pdf/2024-03/pnds_acg_vf_1.pdf"), saisie=unique("+40 à 60 mg/j", "10 à 15 mg/j", "15 mg/j", "1 g/j IV")))
+    ("PNDS Artérite à cellules géantes (Horton), 2024", "https://has-sante.fr/upload/docs/application/pdf/2024-03/pnds_acg_vf_1.pdf"), saisie=unique("+40 à 60 mg/j", "10 à 15 mg/j", "5 mg/j", "1 g/j IV")))
 C(Carte("v70-195-09", "195-09", "medicaments", "Artérite à cellules géantes", "unique", 5,
     "ACG : quel antiagrégant discuter au début ?",
     ["Aspirine à faible dose"],
@@ -891,7 +891,7 @@ C(Carte("v70-195-15", "195-16", "biologie", "Artérite à cellules géantes", "u
     "Biopsie d’artère temporale typique : cellule caractéristique ?",
     ["Cellule géante multinucléée"],
     ["Granulome", "Limitante élastique rompue"],
-    "Anatomie",
+    "Biologie",
     "Panartérite granulomateuse à cellules géantes avec rupture de la limitante élastique interne.",
     ("PNDS Artérite à cellules géantes (Horton), 2024", "https://has-sante.fr/upload/docs/application/pdf/2024-03/pnds_acg_vf_1.pdf"), saisie=unique("+Cellule géante multinucléée", "Cellule de Reed-Sternberg", "Mastocyte dégranulé", "Blaste")))
 
@@ -907,14 +907,14 @@ C(Carte("v70-195-17", "195-07", "seuils", "Maladie de Horton", "unique", 7,
     "Biopsie d’artère temporale : pendant combien de temps reste-t-elle positive sous corticoïdes ?",
     ["≈ 2 semaines"],
     ["Ne pas retarder le traitement", "Fragment ≥ 1 cm"],
-    "Anatomie",
+    "Durée",
     "On traite d’abord, on biopsie ensuite.",
     ("PNDS Artérite à cellules géantes (Horton), 2024", "https://has-sante.fr/upload/docs/application/pdf/2024-03/pnds_acg_vf_1.pdf"), saisie=unique("+≈ 2 semaines", "≈ 2 heures", "≈ 1 jour", "≈ 1 an")))
 C(Carte("v70-195-18", "195-07", "imagerie", "Maladie de Horton", "unique", 5,
     "Échographie de l’artère temporale : quel signe de Horton ?",
     ["Halo hypoéchogène"],
     ["Œdème de la paroi", "Bilatéral"],
-    "Anatomie",
+    "Imagerie",
     "Il disparaît en quelques jours à semaines sous corticoïdes.",
     ("PNDS Artérite à cellules géantes (Horton), 2024", "https://has-sante.fr/upload/docs/application/pdf/2024-03/pnds_acg_vf_1.pdf"), saisie=unique("+Halo hypoéchogène", "Signe du croissant", "Queue de comète", "Signe de Murphy")))
 C(Carte("v70-195-19", "195-10", "medicaments", "PPR", "unique", 5,
@@ -1025,7 +1025,7 @@ C(Carte("v70-195-33", "195-06", "signes", "Artérite à cellules géantes", "uni
     "Cécité par Horton : que montre le réflexe pupillaire direct du côté atteint ?",
     ["Il est aboli"],
     ["Réflexe consensuel conservé", "Nerf optique ischémié"],
-    "Anatomie",
+    "Sémiologie",
     "Mydriase aréflexique afférente.",
     ("PNDS Artérite à cellules géantes (Horton), 2024", "https://has-sante.fr/upload/docs/application/pdf/2024-03/pnds_acg_vf_1.pdf"), saisie=unique("+Il est aboli", "Il est exagéré", "Il est normal", "Il est inversé")))
 C(Carte("v70-195-34", "195-06", "mecanismes", "Artérite à cellules géantes", "unique", 7,

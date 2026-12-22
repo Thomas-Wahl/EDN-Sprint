@@ -904,7 +904,7 @@ C(Carte("v70-050-18", "050-01", "signes", "Bourses", "unique", 7,
     "Bourse volumineuse qui se réduit en position couchée : quel diagnostic ?",
     ["Hernie inguino-scrotale"],
     ["Impulsion à la toux", "Bruits hydroaériques"],
-    "Geste",
+    "Diagnostic",
     "Pas de limite supérieure palpable.",
     ("Collège français des urologues · Référentiel d’urologie, item 50", "https://www.urofrance.org"), saisie=unique("+Hernie inguino-scrotale", "Tumeur du testicule", "Hydrocèle", "Orchite")))
 C(Carte("v70-050-19", "050-02", "signes", "Urgences génitales", "unique", 7,

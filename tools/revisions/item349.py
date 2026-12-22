@@ -678,7 +678,7 @@ C(Carte("v70-349-14", "349-12", "medicaments", "Infections de la main", "unique"
     "Panaris excisé sans fièvre ni terrain fragile : quelle antibiothérapie ?",
     ["Aucune"],
     ["Traitement chirurgical suffisant", "Pansement quotidien"],
-    "Risque",
+    "Traitement",
     "Antibiotique si cellulite, lymphangite ou immunodépression.",
     ("SPILF, SFD · Prise en charge des infections cutanées bactériennes courantes, HAS 2019", "https://www.has-sante.fr"), saisie=unique("+Aucune", "Doxycycline 21 jours", "Clindamycine 1 mois", "Pénicilline V à vie")))
 C(Carte("v70-349-15", "349-12", "medicaments", "Infections de la main", "unique", 7,

@@ -701,7 +701,7 @@ C(Carte("v70-011-27", "011-08", "mecanismes", "Violences institutionnelles", "un
     "Goffman : lieu où l’on vit, dort et mange sous une même autorité, quel concept ?",
     ["Institution totale"],
     ["Asile, prison", "Dépersonnalisation"],
-    "Cadre légal",
+    "Mécanisme",
     "Institution totale (Asiles, 1961).",
     ("HAS · Bientraitance et maltraitance ordinaire", "https://www.has-sante.fr"), saisie=unique("+Institution totale", "Panoptique carcéral", "Famille élargie", "Communauté thérapeutique")))
 

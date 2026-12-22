@@ -1178,7 +1178,7 @@ C(Carte("v70-151-28", "151-02", "signes", "Syndrome méningé", "unique", 6,
     "Méningite : quelle position des yeux et de la lumière gêne le malade ?",
     ["Photophobie"],
     ["Phonophobie associée", "Vomissements en jet"],
-    "Geste",
+    "Sémiologie",
     "La céphalée n’est pas calmée par les antalgiques usuels.",
     ("CMIT · Pilly étudiant, item 151", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-151-web.pdf"), saisie=unique("+Photophobie", "Diplopie", "Cécité nocturne", "Hémianopsie")))
 C(Carte("v70-151-29", "151-03", "signes", "Encéphalite", "unique", 7,
@@ -1331,7 +1331,7 @@ C(Carte("v70-151-49", "151-12", "complications", "Méningite bactérienne", "uni
     "Méningite bactérienne traitée, natrémie à 122 mmol/L : quel mécanisme ?",
     ["SIADH"],
     ["Osmolalité urinaire élevée", "Euvolémie"],
-    "Microbiologie",
+    "Complication",
     "Éviter les solutés hypotoniques.",
     ("SPILF · Méningites bactériennes aiguës communautaires", "https://recospilf.infectiologie.com/pathologie/neuromeningees/meningites-bacteriennes-aigues-communautaires-a-lexclusion-du-nouveau-ne/"), saisie=unique("+SIADH", "Diabète insipide", "Insuffisance surrénalienne chronique", "Polydipsie")))
 
@@ -1428,6 +1428,6 @@ C(Carte("v70-151-62", "151-12", "signes", "Méningite", "unique", 7,
     "Méningite : quel signe cutané impose l’antibiotique avant la ponction ?",
     ["Purpura extensif"],
     ["Même au domicile", "Ceftriaxone"],
-    "Antibiothérapie",
+    "Sémiologie",
     "Le choc et l’engagement différent la ponction.",
     ("SPILF · Méningites bactériennes aiguës communautaires", "https://recospilf.infectiologie.com/pathologie/neuromeningees/meningites-bacteriennes-aigues-communautaires-a-lexclusion-du-nouveau-ne/"), saisie=unique("+Purpura extensif", "Urticaire", "Érythème solaire", "Livedo ancien")))

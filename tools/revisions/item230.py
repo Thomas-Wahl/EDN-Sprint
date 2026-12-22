@@ -831,7 +831,7 @@ C(Carte("v70-230-16", "230-02", "signes", "Douleur thoracique", "unique", 6,
     "Douleur thoracique, choc : quel signe du cou évoque le cœur droit ?",
     ["Turgescence jugulaire"],
     ["EP, tamponnade ou infarctus droit", "Position à 45 degrés"],
-    "Cadre légal",
+    "Sémiologie",
     "Des veines plates orientent vers une hypovolémie.",
     ("Collège national des enseignants de cardiologie · Référentiel", "https://www.sfcardio.fr/page/referentiel-cardiologie"), saisie=unique("+Turgescence jugulaire", "Goitre", "Adénopathie", "Souffle carotidien")))
 C(Carte("v70-230-17", "230-03", "medicaments", "Douleur thoracique", "unique", 7,

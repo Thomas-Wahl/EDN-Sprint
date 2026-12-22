@@ -616,7 +616,7 @@ C(Carte("v70-042-10", "042-09", "maladies", "Aménorrhée hypothalamique", "uniq
     "Sportive, aménorrhée, os fragile, apports insuffisants : quel sigle ?",
     ["RED-S"],
     ["Déficit énergétique relatif", "Hommes aussi"],
-    "Anatomie",
+    "Diagnostic",
     "Le traitement est d’augmenter les apports et d’alléger l’entraînement.",
     ("Collège des enseignants d’endocrinologie (CEEDMM) · Aménorrhée et hyperprolactinémie", "https://www.sfendocrino.org"), saisie=unique("+RED-S", "SOPK", "SAPHO", "POTS")))
 

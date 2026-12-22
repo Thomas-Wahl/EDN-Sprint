@@ -365,7 +365,7 @@ C(Carte("v70-053-02", "053-01", "mecanismes", "Croissance", "unique", 4,
     "Facteur principal de la croissance pendant la première année ?",
     ["Nutrition"],
     ["Insuline et IGF", "Prise de poids"],
-    "Risque",
+    "Mécanisme",
     "La croissance de la première année dépend surtout des apports nutritionnels.",
     ("SFEDP · Courbes de croissance AFPA-CRESS-Inserm 2018 et démarche devant une petite taille", "https://www.sfedp.org"), saisie=unique("+Nutrition", "Stéroïdes sexuels", "Hormone de croissance seule", "Activité physique")))
 C(Carte("v70-053-03", "053-01", "signes", "Croissance", "unique", 4,

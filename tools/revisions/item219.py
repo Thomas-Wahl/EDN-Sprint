@@ -800,7 +800,7 @@ C(Carte("v70-219-13", "219-02", "mecanismes", "Métabolisme du fer", "unique", 6
     "Combien de fer contient un adulte sain ?",
     ["3 à 4 g"],
     ["Deux tiers dans l’hémoglobine", "Pertes 1 mg/j"],
-    "Dose",
+    "Repère",
     "L’hémochromatose évoluée peut dépasser 20 g.",
     ("HAS · Choix des examens du métabolisme du fer en cas de suspicion de carence ou de surcharge, 2011", "https://www.has-sante.fr"), saisie=unique("+3 à 4 g", "30 à 40 mg", "30 à 40 g", "300 mg")))
 C(Carte("v70-219-14", "219-05", "signes", "Carence martiale", "unique", 6,

@@ -529,7 +529,7 @@ C(Carte("v70-109-05", "109-08", "mecanismes", "Troubles de la marche", "unique",
     "Bassin qui bascule du côté levé : quel signe ?",
     ["Trendelenburg"],
     ["Moyen fessier faible", "Appui unipodal"],
-    "Anatomie",
+    "Mécanisme",
     "Boiterie d’épaule si compensée.",
     ("Collège des enseignants de neurologie · Référentiel, item 109 Troubles de la marche et de l’équilibre", "https://www.cen-neurologie.fr"), saisie=unique("+Trendelenburg", "Romberg", "Galeazzi", "Thomas")))
 C(Carte("v70-109-06", "109-09", "medicaments", "Trouble de la marche", "unique", 7,

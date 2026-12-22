@@ -799,7 +799,7 @@ C(Carte("v70-209-24", "209-10", "complications", "Exacerbation de BPCO", "unique
     "VNI : principale contre-indication ?",
     ["Coma non hypercapnique"],
     ["Vomissements", "Protection des voies aériennes"],
-    "Pharmacologie",
+    "Risque",
     "Coma, vomissements, choc, traumatisme facial, pneumothorax non drainé.",
     ("GOLD · Global Strategy for COPD", "https://goldcopd.org"), saisie=unique("+Coma non hypercapnique", "Âge > 70 ans", "Obésité", "Barbe")))
 C(Carte("v70-209-25", "209-11", "medicaments", "BPCO", "unique", 5,
@@ -961,7 +961,7 @@ C(Carte("v70-209-46", "209-04", "signes", "BPCO", "unique", 7,
     "Exacerbation de BPCO : quel signe d’insuffisance cardiaque droite chercher ?",
     ["Reflux hépatojugulaire"],
     ["Œdèmes des chevilles", "Cœur pulmonaire"],
-    "Cadre légal",
+    "Sémiologie",
     "Turgescence jugulaire.",
     ("SPLF · Prise en charge de la BPCO (2021)", "https://splf.fr"), saisie=unique("+Reflux hépatojugulaire", "Crépitants des bases", "Souffle carotidien", "Galop gauche")))
 C(Carte("v70-209-47", "209-06", "biologie", "BPCO", "unique", 7,

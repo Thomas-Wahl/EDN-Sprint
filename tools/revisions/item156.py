@@ -737,7 +737,7 @@ C(Carte("v70-156-01", "156-01", "maladies", "Infections ostéo-articulaires", "u
     "Infection de l’os après fracture ouverte : quel terme ?",
     ["Ostéite"],
     ["Inoculation directe", "Pseudarthrose septique"],
-    "Anatomie",
+    "Diagnostic",
     "Ostéite : inoculation ou contiguïté ; ostéomyélite : voie hématogène.",
     ("CMIT · ECN Pilly, infections ostéo-articulaires", "https://www.infectiologie.com"), saisie=unique("+Ostéite", "Ostéomyélite hématogène", "Arthrite", "Spondylodiscite")))
 C(Carte("v70-156-02", "156-05", "signes", "Infections ostéo-articulaires", "unique", 5,
@@ -751,7 +751,7 @@ C(Carte("v70-156-03", "156-05", "signes", "Infections ostéo-articulaires", "uni
     "Mal perforant du pied où le stylet touche l’os : quelle complication ?",
     ["Ostéite probable"],
     ["Mal perforant", "Radiographie"],
-    "Anatomie",
+    "Sémiologie",
     "Un contact osseux rugueux au stylet a une forte valeur prédictive d’ostéite.",
     ("GPIP-SFP · Infections ostéo-articulaires de l’enfant", "https://gpip.sfpediatrie.com"), saisie=unique("+Ostéite probable", "Artérite", "Neuropathie", "Gangrène gazeuse")))
 C(Carte("v70-156-04", "156-06", "imagerie", "Infections ostéo-articulaires", "unique", 5,
@@ -816,7 +816,7 @@ C(Carte("v70-156-12", "156-01", "signes", "Ostéite chronique", "unique", 6,
     "Fragment d’os mort au sein d’une ostéite : quel nom ?",
     ["Séquestre"],
     ["Scanner", "Foyer entretenu"],
-    "Anatomie",
+    "Sémiologie",
     "Non vascularisé, il abrite le germe : l’antibiotique seul échoue, il faut l’exciser.",
     ("CMIT · ECN Pilly, infections ostéo-articulaires", "https://www.infectiologie.com"), saisie=unique("+Séquestre", "Cal osseux", "Ostéophyte", "Géode")))
 C(Carte("v70-156-13", "156-05", "germes", "Sacro-iliite infectieuse", "unique", 6,

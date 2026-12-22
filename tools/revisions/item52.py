@@ -439,7 +439,7 @@ C(Carte("v70-052-09", "052-04", "etiologies", "Amblyopie", "unique", 4,
     "Cause la plus fréquente d’amblyopie avec yeux droits ?",
     ["Anisométropie"],
     ["Différence de réfraction", "Aucun signe visible"],
-    "Cadre légal",
+    "Étiologie",
     "Quand un œil est beaucoup plus hypermétrope, son image floue est négligée : amblyopie sans strabisme.",
     ("Collège des ophtalmologistes universitaires de France (COUF) · Item 52, strabisme et amblyopie", "https://www.sfo-online.fr"), saisie=unique("+Anisométropie", "Cataracte", "Daltonisme", "Rétinopathie")))
 C(Carte("v70-052-10", "052-05", "maladies", "Strabisme", "unique", 5,

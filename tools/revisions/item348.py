@@ -1213,7 +1213,7 @@ C(Carte("v70-348-18", "348-17", "medicaments", "Insuffisance rénale aiguë", "u
     "Déshydratation modérée du sujet âgé : quelle voie de réhydratation si pas de veine ?",
     ["Sous-cutanée"],
     ["Hypodermoclyse", "1 à 1,5 L par jour"],
-    "Anatomie",
+    "Traitement",
     "Perfusion sous-cutanée de NaCl 0,9 % ou G5 salé.",
     ("Collège universitaire des enseignants de néphrologie", "https://cuen.fr"), saisie=unique("+Sous-cutanée", "Intramusculaire", "Rectale", "Intrathécale")))
 C(Carte("v70-348-19", "348-17", "medicaments", "Insuffisance rénale aiguë", "unique", 4,
@@ -1250,7 +1250,7 @@ C(Carte("v70-348-23", "348-06", "etiologies", "IRA obstructive", "unique", 6,
     "Lithiase urétérale d’un seul côté et anurie : que faut-il suspecter ?",
     ["Rein unique fonctionnel"],
     ["Un seul uretère bouché", "Échographie"],
-    "Anatomie",
+    "Étiologie",
     "Un obstacle unilatéral ne rend pas anurique si l’autre rein marche.",
     ("Collège universitaire des enseignants de néphrologie", "https://cuen.fr"), saisie=unique("+Rein unique fonctionnel", "Fistule urinaire", "Reflux bilatéral", "Vessie neurologique")))
 C(Carte("v70-348-24", "348-06", "etiologies", "IRA obstructive", "unique", 7,

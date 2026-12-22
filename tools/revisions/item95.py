@@ -1076,7 +1076,7 @@ C(Carte("v70-095-08", "095-17", "medicaments", "Syndromes canalaires", "unique",
     "Nerf ulnaire comprimé au coude : quel conseil d’attitude ?",
     ["Éviter la flexion prolongée"],
     ["Attelle de nuit en extension", "Coussin"],
-    "Anatomie",
+    "Traitement",
     "La décompression se discute en cas de déficit.",
     ("HAS · Syndrome du canal carpien : prise en charge (2012)", "https://www.has-sante.fr"), saisie=unique("+Éviter la flexion prolongée", "Dormir coude plié", "Porter une charge", "Masser au froid")))
 
@@ -1127,7 +1127,7 @@ C(Carte("v70-095-15", "095-10", "signes", "Syndrome canalaire", "unique", 7,
     "Percuter le nerf reproduit les fourmillements : quel signe ?",
     ["Tinel"],
     ["Poignet, coude ou cheville", "Décharge électrique"],
-    "Anatomie",
+    "Sémiologie",
     "Sensibilité moyenne.",
     ("HAS · Syndrome du canal carpien : prise en charge (2012)", "https://www.has-sante.fr"), saisie=unique("+Tinel", "Froment", "Phalen", "Wartenberg")))
 C(Carte("v70-095-16", "095-10", "signes", "Syndrome canalaire", "unique", 7,

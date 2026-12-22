@@ -519,7 +519,7 @@ C(Carte("v70-206-14", "206-07", "imagerie", "Pleurésie", "unique", 6,
     "Hémithorax opaque, trachée attirée du même côté : quelle cause ?",
     ["Atélectasie"],
     ["Perte de volume", "Bronche bouchée"],
-    "Anatomie",
+    "Imagerie",
     "Une pleurésie abondante refoule la trachée du côté opposé.",
     ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 206", "https://cep.splf.fr"), saisie=unique("+Atélectasie", "Pleurésie abondante", "Pneumothorax", "Emphysème")))
 

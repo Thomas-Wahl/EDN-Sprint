@@ -563,7 +563,7 @@ C(Carte("v70-332-09", "332-07", "biologie", "Choc hémorragique", "unique", 6,
     "Hémorragie massive : quel facteur de coagulation chute en premier ?",
     ["Fibrinogène"],
     ["Cible > 1,5 à 2 g/L", "Concentré ou plasma"],
-    "Risque",
+    "Biologie",
     "Associer calcium, réchauffement et transfusion équilibrée.",
     ("European guideline on management of major bleeding and coagulopathy following trauma, 6th ed. Crit Care 2023;27:80", "https://doi.org/10.1186/s13054-023-04327-7"), saisie=unique("+Fibrinogène", "Facteur VIII", "Facteur von Willebrand", "Prothrombine")))
 C(Carte("v70-332-10", "332-13", "biologie", "Choc anaphylactique", "unique", 6,

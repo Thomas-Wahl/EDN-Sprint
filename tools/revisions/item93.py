@@ -1278,7 +1278,7 @@ C(Carte("v70-093-17", "093-10", "prises-en-charge", "Compression médullaire", "
     "Abcès épidural avec déficit : quel traitement s’ajoute aux antibiotiques ?",
     ["Drainage chirurgical"],
     ["Hémocultures", "Staphylocoque"],
-    "Antibiothérapie",
+    "Geste",
     "Spondylodiscite compliquée d’un abcès compressif : décompression en urgence et antibiothérapie prolongée.",
     ("NICE · Compression médullaire métastatique, NG234", "https://www.nice.org.uk/guidance/ng234/resources/spinal-metastases-and-metastatic-spinal-cord-compression-pdf-66143896133317"), saisie=unique("+Drainage chirurgical", "Radiothérapie", "Anticoagulation", "Corset seul")))
 C(Carte("v70-093-18", "093-10", "prises-en-charge", "Compression médullaire", "unique", 5,
@@ -1515,7 +1515,7 @@ C(Carte("v70-093-50", "093-16", "maladies", "Diagnostic différentiel de la queu
     "Faiblesse flasque des jambes, Babinski présent : quelle structure est touchée ?",
     ["Moelle"],
     ["Signe pyramidal", "Exclut la queue de cheval pure"],
-    "Acteur",
+    "Anatomie",
     "La queue de cheval ne donne jamais de signe pyramidal.",
     ("WFNS · Queue de cheval et cône médullaire (2024)", "https://doi.org/10.1016/j.wnsx.2024.100274"), saisie=unique("+Moelle", "Racines lombaires", "Plexus sacré", "Muscle")))
 C(Carte("v70-093-51", "093-19", "complications", "Lésion médullaire", "unique", 7,
@@ -1538,7 +1538,7 @@ C(Carte("v70-093-53", "093-13", "imagerie", "Queue de cheval", "unique", 7,
     "IRM lombaire : quelle coupe juge le mieux l’espace des racines ?",
     ["Axiale T2"],
     ["Sac dural écrasé", "LCS blanc"],
-    "Cadre légal",
+    "Imagerie",
     "La coupe sagittale montre l’étage, l’axiale le calibre.",
     ("WFNS · Queue de cheval et cône médullaire (2024)", "https://doi.org/10.1016/j.wnsx.2024.100274"), saisie=unique("+Axiale T2", "Sagittale T1", "Coronale STIR", "Diffusion")))
 C(Carte("v70-093-54", "093-13", "complications", "Queue de cheval", "unique", 7,

@@ -1068,7 +1068,7 @@ C(Carte("v70-110-22", "110-20", "prises-en-charge", "Apnées du sommeil", "uniqu
     "Orthèse d’avancée mandibulaire : quelle contre-indication ?",
     ["Parodontite sévère"],
     ["Dents piliers nécessaires", "Avis dentaire"],
-    "Pharmacologie",
+    "Risque",
     "ATM douloureuse également.",
     ("HAS · Évaluation clinique et économique des dispositifs de traitement du SAHOS, 2014", "https://www.has-sante.fr"), saisie=unique("+Parodontite sévère", "Obésité", "HTA", "Ronflement")))
 

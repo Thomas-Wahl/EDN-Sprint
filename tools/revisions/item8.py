@@ -300,7 +300,7 @@ C(Carte("v70-008-03", "008-01", "maladies", "Discrimination", "unique", 4,
     "Jugement affectif négatif envers un groupe : quel terme ?",
     ["Préjugé"],
     ["Attitude", "Dimension émotionnelle"],
-    "Cadre légal",
+    "Diagnostic",
     "Préjugé : attitude ; il peut conduire à un acte.",
     ("Code pénal, article 225-1 · Code de la santé publique, article L1110-3", "https://www.legifrance.gouv.fr"), saisie=unique("+Préjugé", "Stéréotype", "Discrimination", "Diagnostic")))
 C(Carte("v70-008-04", "008-01", "maladies", "Discrimination", "unique", 5,

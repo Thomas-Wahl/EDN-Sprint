@@ -2275,7 +2275,7 @@ C(Carte("v70-334-15", "334-23", "signes", "Traumatisme thoracique", "unique", 7,
     "Volet costal : combien de côtes fracturées en deux points ?",
     ["3 consécutives"],
     ["Respiration paradoxale", "Contusion pulmonaire"],
-    "Score",
+    "Nombre",
     "Analgésie, ventilation.",
     ("American College of Surgeons · ATLS", "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"), saisie=unique("+3 consécutives", "5 non contiguës", "2 espacées", "10")))
 C(Carte("v70-334-16", "334-30", "signes", "Traumatisme abdominal", "unique", 7,

@@ -588,7 +588,7 @@ C(Carte("v70-240-18", "240-06", "etiologies", "Hypoglycémie organique", "unique
     "Hypoglycémie, volumineuse tumeur du foie, insuline basse : quel facteur ?",
     ["IGF-2"],
     ["Tumeur mésenchymateuse", "Peptide C bas"],
-    "Risque",
+    "Mécanisme",
     "Syndrome paranéoplasique rare.",
     ("SFE · Consensus sur l’exploration des hypoglycémies chez l’adulte non diabétique, Ann Endocrinol 2014", "https://www.sfendocrino.org"), saisie=unique("+IGF-2", "Gastrine", "Calcitonine", "Rénine")))
 

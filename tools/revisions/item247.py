@@ -1678,7 +1678,7 @@ C(Carte("v70-247-13", "247-15", "scores", "Diabète", "unique", 5,
     "DT2 depuis 12 ans sans atteinte d’organe : catégorie de risque sans SCORE2 élevé ?",
     ["Modéré à élevé"],
     ["Durée > 10 ans", "Facteurs associés"],
-    "Anatomie",
+    "Évaluation",
     "SCORE2-Diabetes précise la catégorie ; atteinte d’organe : très élevé.",
     ("Collège des enseignants d’endocrinologie (CEEDMM) · Référentiel", "https://www.sfendocrino.org"), saisie=unique("+Modéré à élevé", "Très élevé d’office", "Équivalent infarctus", "Faible à vie")))
 C(Carte("v70-247-14", "247-15", "biologie", "Diabète", "unique", 5,

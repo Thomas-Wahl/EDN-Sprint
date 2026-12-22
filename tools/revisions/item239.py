@@ -644,7 +644,7 @@ C(Carte("v70-239-16", "239-03", "etiologies", "Acrosyndromes", "unique", 5,
     "Raynaud d’un seul côté : ce que cela impose ?",
     ["Bilan artériel"],
     ["Doppler", "Côte cervicale"],
-    "Anatomie",
+    "Étiologie",
     "L’unilatéralité fait rechercher une cause locorégionale : artériopathie, défilé, marteau hypothénar.",
     ("Collège des enseignants de médecine vasculaire · Référentiel", "https://www.portail-vasculaire.fr"), saisie=unique("+Bilan artériel", "Aucun examen", "Test psychologique", "Dosage du fer")))
 C(Carte("v70-239-17", "239-05", "signes", "Manœuvre d’Allen", "unique", 5,
@@ -831,7 +831,7 @@ C(Carte("v70-239-41", "239-03", "imagerie", "Phénomène de Raynaud", "unique", 
     "Raynaud avec pouls radial absent d’un côté : quel examen demander ?",
     ["Écho-Doppler artériel"],
     ["Atteinte des gros troncs", "Asymétrie tensionnelle"],
-    "Anatomie",
+    "Exploration",
     "Puis angioscanner.",
     ("Collège des enseignants de médecine vasculaire · Référentiel", "https://www.portail-vasculaire.fr"), saisie=unique("+Écho-Doppler artériel", "Capillaroscopie seule", "Radiographie du poignet", "Électromyogramme")))
 

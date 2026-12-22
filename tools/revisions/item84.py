@@ -1058,6 +1058,6 @@ C(Carte("v70-084-49", "084-14", "germes", "Glaucome aigu", "unique", 7,
     "Quelle particularité de l’œil prédispose au glaucome par fermeture de l’angle ?",
     ["Œil court hypermétrope"],
     ["Chambre antérieure étroite", "Femme asiatique"],
-    "Microbiologie",
+    "Risque",
     "Le cristallin épaissi avec l’âge aggrave.",
     ("Collège des ophtalmologistes universitaires de France · Référentiel", "https://www.sfo-online.fr"), saisie=unique("+Œil court hypermétrope", "Œil long myope", "Œil bleu", "Œil vairon")))

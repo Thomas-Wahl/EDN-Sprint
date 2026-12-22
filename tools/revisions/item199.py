@@ -620,7 +620,7 @@ C(Carte("v70-199-19", "199-04", "maladies", "SDRC", "unique", 5,
     "Douleur du pied, os fissuré par la marche : diagnostic différentiel du SDRC ?",
     ["Fracture de fatigue"],
     ["Surcharge", "IRM"],
-    "Anatomie",
+    "Diagnostic",
     "La fissure osseuse donne douleur mécanique et œdème osseux à l’IRM.",
     ("Harden RN et al. · Critères de Budapest validés (Pain 2010)", "https://doi.org/10.1016/j.pain.2010.04.020"), saisie=unique("+Fracture de fatigue", "Tendinite d’Achille", "Sciatique", "Verrue")))
 C(Carte("v70-199-20", "199-04", "prises-en-charge", "SDRC", "unique", 5,

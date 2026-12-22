@@ -1114,7 +1114,7 @@ C(Carte("v70-203-20", "203-17", "imagerie", "Corps étranger bronchique", "uniqu
     ["Pile, vis", "Visible directement"],
     "Imagerie",
     "La majorité (cacahuètes, plastique) est invisible : chercher des signes indirects.",
-    ("Société française de pédiatrie · Corps étranger inhalé", "https://www.sfpediatrie.com"), saisie=unique("+Métallique", "Végétal", "Plastique", "Perle en plastique")))
+    ("Société française de pédiatrie · Corps étranger inhalé", "https://www.sfpediatrie.com"), saisie=unique("+Métallique", "Végétal", "Plastique", "Tissu")))
 C(Carte("v70-203-21", "203-17", "imagerie", "Corps étranger bronchique", "unique", 5,
     "Corps étranger bronchique : côté le plus fréquent chez l’adulte ?",
     ["Droit"],
@@ -1140,7 +1140,7 @@ C(Carte("v70-203-24", "203-18", "imagerie", "Corps étranger bronchique", "uniqu
     "Hémithorax droit opaque et rétracté après une fausse route : interprétation ?",
     ["Atélectasie obstructive"],
     ["Médiastin attiré", "Bouchon complet"],
-    "Cadre légal",
+    "Imagerie",
     "Obstruction complète : opacité rétractile, médiastin attiré vers la lésion.",
     ("Société française de pédiatrie · Corps étranger inhalé", "https://www.sfpediatrie.com"), saisie=unique("+Atélectasie obstructive", "Pleurésie", "Lâcher de ballons", "Pneumothorax compressif")))
 
@@ -1411,7 +1411,7 @@ C(Carte("v70-203-61", "203-16", "imagerie", "Dyspnée aiguë de l’enfant", "un
     "Radiographie en expiration d’un corps étranger : que voit-on du côté atteint ?",
     ["Poumon qui reste clair"],
     ["Piégeage de l’air", "Médiastin refoulé"],
-    "Anatomie",
+    "Imagerie",
     "Un cliché normal n’élimine pas.",
     ("Société française de pédiatrie · Corps étranger inhalé", "https://www.sfpediatrie.com"), saisie=unique("+Poumon qui reste clair", "Poumon blanc complet", "Rien", "Coupole surélevée")))
 

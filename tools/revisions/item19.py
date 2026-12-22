@@ -316,7 +316,7 @@ C(Carte("v70-019-04", "019-08", "sante-publique", "Protection sociale", "unique"
     "Régime local plus favorable : dans quelle région ?",
     ["Alsace-Moselle"],
     ["Histoire", "Remboursement à 90 %"],
-    "Anatomie",
+    "Santé publique",
     "Régime local d’Alsace-Moselle : complément obligatoire.",
     ("CUESP · Santé publique, référentiel du Collège universitaire des enseignants de santé publique, item 19", "https://www.cuesp.fr"), saisie=unique("+Alsace-Moselle", "Corse", "Bretagne", "Île-de-France")))
 C(Carte("v70-019-05", "019-10", "sante-publique", "Protection sociale", "unique", 4,

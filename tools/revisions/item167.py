@@ -792,7 +792,7 @@ C(Carte("v70-167-09", "167-05", "biologie", "Hépatite aiguë", "unique", 5,
     "Hépatite aiguë : examen qui juge la gravité ?",
     ["TP et facteur V"],
     ["Synthèse hépatique", "< 50 % = sévère"],
-    "Cadre légal",
+    "Biologie",
     "La gravité se juge sur le TP, pas sur la hauteur des transaminases.",
     ("CMIT · E. Pilly, hépatites virales", "https://www.infectiologie.com"), saisie=unique("+TP et facteur V", "Phosphatases alcalines", "Bilirubine", "Gamma-GT")))
 C(Carte("v70-167-10", "167-05", "biologie", "Hépatite aiguë", "unique", 5,

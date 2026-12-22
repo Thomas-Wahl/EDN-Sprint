@@ -1365,7 +1365,7 @@ C(Carte("v70-161-47", "161-17", "germes", "Infection urinaire de l’enfant", "u
     "Pyélonéphrite de l’enfant à germe autre qu’E. coli : que suspecter ?",
     ["Uropathie"],
     ["Pseudomonas, Klebsiella", "Échographie"],
-    "Microbiologie",
+    "Étiologie",
     "Un germe inhabituel est une indication d’avis spécialisé.",
     ("GPIP-SFP 2023 · Infections urinaires de l’enfant", "https://www.infectiologie.com/UserFiles/File/spilf/recos/2023-gpip-iu-enfant.pdf"), saisie=unique("+Uropathie", "Diabète", "Mauvaise hygiène", "Virose")))
 
@@ -1402,7 +1402,7 @@ C(Carte("v70-161-52", "161-20", "imagerie", "Infections urinaires récidivantes"
     "Pyélonéphrites récidivantes du même côté : quelle imagerie ?",
     ["Uroscanner"],
     ["Calcul, malformation", "Reflux"],
-    "Anatomie",
+    "Imagerie",
     "Cystographie si reflux suspecté.",
     ("HAS · Antibiothérapie de la cystite", "https://www.has-sante.fr/jcms/c_2722827/fr/choix-et-durees-d-antibiotherapies-cystite-aigue-simple-a-risque-de-complication-ou-recidivante-de-la-femme"), saisie=unique("+Uroscanner", "Scanner cérébral", "Scintigraphie osseuse", "Transit")))
 

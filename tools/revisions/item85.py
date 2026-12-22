@@ -260,7 +260,7 @@ C(Carte("v70-085-03", "085-06", "mecanismes", "Réfraction", "unique", 7,
     "Presbytie : quelle structure perd sa souplesse ?",
     ["Cristallin"],
     ["Dès 45 ans", "Bras qui s’allongent pour lire"],
-    "Acteur",
+    "Anatomie",
     "Verres convexes de près.",
     ("Collège des ophtalmologistes universitaires de France · Référentiel, item 85 Troubles de la réfraction", "https://www.sfo-online.fr"), saisie=unique("+Cristallin", "Nerf optique", "Rétine", "Sclère")))
 C(Carte("v70-085-04", "085-06", "mecanismes", "Réfraction", "unique", 7,

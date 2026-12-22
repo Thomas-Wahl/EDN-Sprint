@@ -440,7 +440,7 @@ C(Carte("v70-280-13", "280-03", "biologie", "Ascite", "unique", 5,
     "Ascite infectée à plusieurs germes, glucose bas : que craindre ?",
     ["Perforation digestive"],
     ["Péritonite secondaire", "Scanner"],
-    "Microbiologie",
+    "Complication",
     "Flore polymicrobienne, glucose bas, LDH hauts : péritonite secondaire.",
     ("EASL Clinical Practice Guidelines for the management of patients with decompensated cirrhosis. J Hepatol 2018;69:406-60", "https://doi.org/10.1016/j.jhep.2018.03.024"), saisie=unique("+Perforation digestive", "Infection spontanée banale", "Contamination cutanée", "Tuberculose")))
 C(Carte("v70-280-14", "280-05", "imagerie", "Ascite", "unique", 4,

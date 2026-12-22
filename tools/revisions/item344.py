@@ -658,7 +658,7 @@ C(Carte("v70-344-01", "344-01", "biologie", "Pré-éclampsie", "unique", 4,
     "Rapport protéinurie/créatininurie : quel seuil évoque une pré-éclampsie ?",
     ["30 mg/mmol"],
     ["Échantillon urinaire", "Équivaut aux urines de 24 h"],
-    "Dose",
+    "Seuil",
     "≥ 30 mg/mmol équivaut à ≥ 0,3 g/24 h.",
     ("SFAR-CNGOF 2020 · Prise en charge de la pré-éclampsie", "https://www.cngof.fr"), saisie=unique("+30 mg/mmol", "3 mg/mmol", "100 mg/mmol", "300 mg/mmol")))
 C(Carte("v70-344-02", "344-03", "etiologies", "Pré-éclampsie", "unique", 4,

@@ -666,7 +666,7 @@ C(Carte("v70-102-01", "102-08", "signes", "Paralysie du III", "unique", 5,
     "III complet : position de l’œil au repos ?",
     ["En dehors et en bas"],
     ["Ptosis", "Droit latéral et oblique supérieur seuls"],
-    "Geste",
+    "Sémiologie",
     "Restent actifs le VI (dehors) et le IV (bas) : œil en abduction et légèrement abaissé.",
     ("Collège des ophtalmologistes universitaires de France · Référentiel d’ophtalmologie, item 102", "https://www.sfo-online.fr"), saisie=unique("+En dehors et en bas", "En dedans et en haut", "Centré", "En haut")))
 C(Carte("v70-102-02", "102-10", "biologie", "Myasthénie", "unique", 5,

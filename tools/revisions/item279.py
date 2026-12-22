@@ -1017,7 +1017,7 @@ C(Carte("v70-279-28", "279-08", "medicaments", "Cirrhose", "unique", 5,
     "Infection du liquide d’ascite : quelle perfusion associer à l’antibiotique ?",
     ["Albumine"],
     ["J1 et J3", "Prévention rénale"],
-    "Antibiothérapie",
+    "Traitement",
     "Albumine 1,5 g/kg à J1 et 1 g/kg à J3 : prévient le syndrome hépatorénal.",
     ("EASL 2018 · Cirrhose décompensée", "https://doi.org/10.1016/j.jhep.2018.03.024"), saisie=unique("+Albumine", "Plasma frais", "Gélatine", "Sérum salé à 7 %")))
 C(Carte("v70-279-29", "279-08", "medicaments", "Cirrhose", "unique", 4,

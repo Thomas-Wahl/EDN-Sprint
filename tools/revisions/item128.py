@@ -594,7 +594,7 @@ C(Carte("v70-128-03", "128-07", "prises-en-charge", "Ostéoporose", "unique", 4,
     "Ostéoporose : type d’exercice qui stimule l’os ?",
     ["Activité en charge"],
     ["Marche, course", "Impact"],
-    "Anatomie",
+    "Prise en charge",
     "Les activités avec impact (marche rapide, danse, escaliers) freinent la perte osseuse, pas la natation.",
     ("SFR-GRIO · Actualisation des recommandations du traitement de l’ostéoporose post-ménopausique, Joint Bone Spine 2018", "https://doi.org/10.1016/j.jbspin.2018.02.009"), saisie=unique("+Activité en charge", "Natation", "Vélo assis", "Étirements")))
 C(Carte("v70-128-04", "128-08", "medicaments", "Ostéoporose", "unique", 5,

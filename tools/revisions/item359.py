@@ -1166,7 +1166,7 @@ C(Carte("v70-359-26", "359-18", "prises-en-charge", "Corps étranger des voies a
     "Après une manœuvre de Heimlich réussie : que faire ?",
     ["Examen médical"],
     ["Lésion viscérale possible", "Fragment résiduel"],
-    "Geste",
+    "Prise en charge",
     "Rupture de rate ou d’estomac décrites.",
     ("ERC 2021 · Guidelines for Resuscitation", "https://doi.org/10.1016/j.resuscitation.2021.02.003"), saisie=unique("+Examen médical", "Rien de plus", "Laxatif", "Jeûne de 48 h")))
 C(Carte("v70-359-27", "359-19", "prises-en-charge", "Oxygénothérapie", "unique", 7,

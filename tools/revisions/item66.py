@@ -2301,7 +2301,7 @@ C(Carte("v70-066-17", "066-34", "signes", "Trouble obsessionnel", "unique", 6,
     "Vérifier la porte vingt fois en jugeant cela absurde : quel terme ?",
     ["Égodystonie"],
     ["Pensée étrangère au moi", "Lutte anxieuse"],
-    "Cadre légal",
+    "Sémiologie",
     "Elle distingue le TOC de la personnalité obsessionnelle.",
     ("AESP · Référentiel de psychiatrie et addictologie (4e éd.)", "https://www.asso-aesp.fr/wp-content/uploads/2024/04/EDN-Psychiatrie-et-addictologie-4ed-bd.pdf"), saisie=unique("+Égodystonie", "Anosognosie", "Alexithymie", "Anhédonie")))
 C(Carte("v70-066-18", "066-70", "signes", "Personnalité", "unique", 7,

@@ -394,7 +394,7 @@ C(Carte("v70-092-06", "092-05", "signes", "Signes localisateurs", "unique", 6,
     "Déficit droit et regard dévié vers la gauche : quelle lésion ?",
     ["Hémisphère gauche"],
     ["« Il regarde sa lésion »", "Déviation conjuguée"],
-    "Cadre légal",
+    "Sémiologie",
     "Dans le pont, les yeux regardent l’hémiplégie.",
     ("Collège des enseignants de neurologie (CEN) · Référentiel, item 92 Déficit moteur et/ou sensitif des membres", "https://www.cen-neurologie.fr"), saisie=unique("+Hémisphère gauche", "Hémisphère droit", "Protubérance gauche", "Moelle cervicale")))
 

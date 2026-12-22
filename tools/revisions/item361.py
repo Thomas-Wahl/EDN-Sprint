@@ -913,7 +913,7 @@ C(Carte("v70-361-07", "361-13", "imagerie", "Tendinopathie", "unique", 4,
     "Ligament croisé antérieur : quel examen confirme la rupture ?",
     ["IRM"],
     ["Lésions méniscales associées", "Non urgente"],
-    "Anatomie",
+    "Exploration",
     "IRM : ligament, ménisques, contusions osseuses.",
     ("HAS · Prise en charge des tendinopathies de la coiffe des rotateurs", "https://www.has-sante.fr"), saisie=unique("+IRM", "Téléradiographie", "Doppler", "Scintigraphie")))
 C(Carte("v70-361-08", "361-13", "imagerie", "Tendinopathie", "unique", 5,
@@ -1031,7 +1031,7 @@ C(Carte("v70-361-23", "361-01", "mecanismes", "Tendinopathie", "unique", 6,
     "Tendinopathie chronique : que montre l’histologie du tendon ?",
     ["Dégénérescence du collagène"],
     ["Néovaisseaux", "Peu de cellules inflammatoires"],
-    "Anatomie",
+    "Mécanisme",
     "Le travail excentrique stimule la réparation.",
     ("COFER · Collège français des enseignants en rhumatologie, référentiel", "https://www.rhumatologie.asso.fr"), saisie=unique("+Dégénérescence du collagène", "Pus", "Cartilage hyalin", "Granulome caséeux")))
 

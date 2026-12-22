@@ -481,7 +481,7 @@ C(Carte("v70-048-15", "048-04", "complications", "Diversification", "unique", 4,
     "Aliment rond et dur à éviter avant 5 ans : quel accident prévenir ?",
     ["Inhalation"],
     ["Cacahuètes, raisins entiers", "Syndrome de pénétration"],
-    "Nutrition",
+    "Complication",
     "Fruits à coque entiers et grains de raisin exposent à l’inhalation de corps étranger ; on les propose écrasés ou coupés.",
     ("Santé publique France · Pas à pas, votre enfant mange comme un grand (PNNS, 2021)", "https://www.mangerbouger.fr"), saisie=unique("+Inhalation", "Occlusion du grêle", "Intoxication", "Carie")))
 C(Carte("v70-048-16", "048-04", "complications", "Diversification", "unique", 5,

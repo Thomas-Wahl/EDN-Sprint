@@ -1355,7 +1355,7 @@ C(Carte("v70-342-38", "342-15", "prises-en-charge", "Crise convulsive", "unique"
     "Crise convulsive : quand tourner le malade sur le côté ?",
     ["À la fin des secousses"],
     ["Voies aériennes libres", "Ne rien contenir"],
-    "Anatomie",
+    "Prise en charge",
     "Noter l’heure de début et desserrer les vêtements.",
     ("SFMU-SRLF · État de mal épileptique (2018)", "https://doi.org/10.1007/s13341-018-0921-0"), saisie=unique("+À la fin des secousses", "Dès la première secousse", "Après le réveil complet", "Jamais")))
 C(Carte("v70-342-39", "342-15", "etiologies", "Crise convulsive", "unique", 6,

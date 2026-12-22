@@ -806,7 +806,7 @@ C(Carte("v70-157-14", "157-03", "germes", "Bactériémie", "unique", 7,
     "Bactériémie à Clostridium septicum : quelle maladie chercher ?",
     ["Cancer colique"],
     ["Coloscopie", "Myonécrose spontanée"],
-    "Microbiologie",
+    "Étiologie",
     "Comme Streptococcus gallolyticus, il révèle souvent une tumeur du côlon.",
     ("CMIT · Pilly étudiant, bactériémies et fongémies", "https://www.infectiologie.com/fr/pilly-etudiant.html"), saisie=unique("+Cancer colique", "Endocardite", "Lithiase biliaire", "Cancer du poumon")))
 C(Carte("v70-157-15", "157-11", "biologie", "Procalcitonine", "unique", 5,
@@ -843,7 +843,7 @@ C(Carte("v70-157-19", "157-12", "prises-en-charge", "Bactériémie", "unique", 6
     "Bactériémie liée à un urètre bouché : quel geste avec l’antibiotique ?",
     ["Drainer les urines"],
     ["Sonde ou cathéter", "Source contrôlée"],
-    "Antibiothérapie",
+    "Geste",
     "Un obstacle rend l’antibiotique inefficace.",
     ("CMIT · Pilly étudiant, bactériémies et fongémies", "https://www.infectiologie.com/fr/pilly-etudiant.html"), saisie=unique("+Drainer les urines", "Transfuser", "Dialyser d’emblée", "Faire jeûner")))
 C(Carte("v70-157-20", "157-13", "prises-en-charge", "Bactériémie", "unique", 7,

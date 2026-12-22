@@ -747,7 +747,7 @@ C(Carte("v70-300-17", "300-07", "signes", "Cancer du col", "unique", 7,
     "Cancer du col : quelle structure explore-t-on au toucher rectal ?",
     ["Les paramètres"],
     ["Base des ligaments larges", "Stade IIB si envahis"],
-    "Acteur",
+    "Anatomie",
     "L’examen est parfois fait sous anesthésie.",
     ("Collège national des gynécologues et obstétriciens français · Référentiel de gynécologie, item 300", "https://www.cngof.fr"), saisie=unique("+Les paramètres", "Les ovaires", "L’appendice", "Le rein")))
 C(Carte("v70-300-18", "300-07", "germes", "Cancer du col", "unique", 7,

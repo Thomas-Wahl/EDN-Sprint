@@ -896,7 +896,7 @@ C(Carte("v70-213-03", "213-02", "etiologies", "Anémie", "unique", 5,
     "Seconde cause d’anémie du sujet âgé hospitalisé après la carence martiale ?",
     ["Inflammation"],
     ["Ferritine haute, CRP haute", "Hepcidine"],
-    "Nutrition",
+    "Étiologie",
     "Anémie inflammatoire : infection, cancer, maladie auto-immune.",
     ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+Inflammation", "Thalassémie", "Hémolyse congénitale", "Paludisme")))
 C(Carte("v70-213-04", "213-04", "biologie", "Anémie", "unique", 5,

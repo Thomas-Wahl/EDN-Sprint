@@ -633,7 +633,7 @@ C(Carte("v70-081-03", "081-01", "signes", "Altération visuelle", "unique", 5,
     "Vision déformée des lignes droites : quel terme ?",
     ["Métamorphopsies"],
     ["Grille d’Amsler", "Macula"],
-    "Cadre légal",
+    "Sémiologie",
     "Des métamorphopsies récentes chez un sujet âgé font suspecter une DMLA exsudative : avis en quelques jours.",
     ("Assurance Maladie · Glaucome", "https://www.ameli.fr/assure/sante/themes/glaucome/comprendre-glaucome"), saisie=unique("+Métamorphopsies", "Phosphènes", "Diplopie", "Héméralopie")))
 C(Carte("v70-081-04", "081-01", "scores", "Altération visuelle", "unique", 5,
@@ -817,7 +817,7 @@ C(Carte("v70-081-29", "081-05", "mecanismes", "Examens ophtalmologiques", "uniqu
     "Électrorétinogramme : quelle structure explore-t-il ?",
     ["Les photorécepteurs"],
     ["Rétinopathie pigmentaire", "Stimulation lumineuse"],
-    "Acteur",
+    "Anatomie",
     "Il enregistre la réponse électrique de la rétine à un flash.",
     ("Collège des ophtalmologistes universitaires de France · Référentiel", "https://www.sfo-online.fr"), saisie=unique("+Les photorécepteurs", "La cornée", "Le cristallin", "Les muscles oculomoteurs")))
 C(Carte("v70-081-30", "081-06", "mecanismes", "DMLA", "unique", 8,

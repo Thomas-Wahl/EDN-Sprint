@@ -674,6 +674,6 @@ C(Carte("v70-285-18", "285-18", "complications", "Maladie cœliaque", "unique", 
     "Cœliaque sous régime strict, rechute de diarrhée et amaigrissement : quelle tumeur ?",
     ["Lymphome T du grêle"],
     ["Sprue réfractaire", "Capsule, entéro-IRM"],
-    "Nutrition",
+    "Complication",
     "Écart de régime d’abord.",
     ("Al-Toma A et al. European Society for the Study of Coeliac Disease guideline for adults. United European Gastroenterol J 2019;7:583-613", "https://doi.org/10.1177/2050640619844125"), saisie=unique("+Lymphome T du grêle", "Adénome du côlon", "Mélanome", "Tumeur carcinoïde")))

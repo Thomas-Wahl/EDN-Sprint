@@ -520,7 +520,7 @@ C(Carte("v70-236-07", "236-02", "imagerie", "Trouble de conduction", "unique", 6
     "ECG : bloc de branche droit et axe à −60° : quel bloc associé ?",
     ["Hémibloc antérieur gauche"],
     ["Bloc bifasciculaire", "Syncope suspecte"],
-    "Cadre légal",
+    "Exploration",
     "Une étude électrophysiologique se discute après une syncope.",
     ("Collège national des enseignants de cardiologie (CNEC) · Référentiel de cardiologie, item 236", "https://www.sfcardio.fr"), saisie=unique("+Hémibloc antérieur gauche", "Hémibloc postérieur gauche", "BAV 1", "Bloc sino-atrial")))
 

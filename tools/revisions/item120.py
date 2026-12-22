@@ -396,7 +396,7 @@ C(Carte("v70-120-01", "120-06", "imagerie", "Décubitus", "unique", 5,
     "Douleur et raideur de hanche chez un blessé médullaire, os extra-squelettique : diagnostic ?",
     ["Ostéome neurogène"],
     ["Paraostéoarthropathie", "Phosphatases augmentées"],
-    "Anatomie",
+    "Imagerie",
     "Les paraostéoarthropathies neurogènes surviennent après lésion médullaire ou traumatisme crânien.",
     ("Collège national des enseignants de gériatrie (CNEG) · Référentiel, item 120 Complications de l’immobilité et du décubitus", "https://www.sfgg.org"), saisie=unique("+Ostéome neurogène", "Arthrite septique", "Chondrocalcinose", "Algodystrophie")))
 C(Carte("v70-120-02", "120-06", "prises-en-charge", "Décubitus", "unique", 5,

@@ -1297,7 +1297,7 @@ C(Carte("v70-312-23", "312-06", "signes", "Cancer du sein", "unique", 4,
     "Nodule du sein mal limité, dur, fixé : comment juger la fixation au muscle ?",
     ["Manœuvre de Tillaux"],
     ["Adduction contrariée", "Grand pectoral"],
-    "Anatomie",
+    "Sémiologie",
     "La contraction du grand pectoral immobilise une tumeur adhérente.",
     ("CNGOF · Référentiel de gynécologie-obstétrique, tumeurs du sein", "https://www.cngof.fr"), saisie=unique("+Manœuvre de Tillaux", "Manœuvre de Jendrassik", "Signe de Murphy", "Test de Schober")))
 C(Carte("v70-312-24", "312-06", "signes", "Cancer du sein", "unique", 5,
@@ -1727,7 +1727,7 @@ C(Carte("v70-312-83", "312-05", "sante-publique", "Dépistage du cancer du sein"
     "Dépistage organisé du sein : quel centre l’organise en région ?",
     ["CRCDC"],
     ["Coordination des dépistages", "Côlon et col aussi"],
-    "Anatomie",
+    "Acteur",
     "Gère aussi la relecture.",
     ("INCa · Cancer du sein, dépistage et prise en charge", "https://www.e-cancer.fr"), saisie=unique("+CRCDC", "CHRS", "CRRMP", "CLIN")))
 C(Carte("v70-312-84", "312-05", "sante-publique", "Dépistage du cancer du sein", "unique", 7,

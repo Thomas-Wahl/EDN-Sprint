@@ -670,7 +670,7 @@ C(Carte("v70-310-08", "310-03", "sante-publique", "Cancer de la prostate", "uniq
     "Cancer de la prostate lié aux pesticides : quel régime l’indemnise chez l’agriculteur ?",
     ["Maladie professionnelle"],
     ["Tableau 61 agricole", "Exposition de 10 ans"],
-    "Nutrition",
+    "Santé publique",
     "Tableau n° 61 du régime agricole depuis 2021 : 10 ans d’exposition.",
     ("AFU · Recommandations cancer de la prostate (CCAFU)", "https://www.urofrance.org"), saisie=unique("+Maladie professionnelle", "Longue maladie de droit", "Accident du travail", "Invalidité de 3e catégorie")))
 C(Carte("v70-310-09", "310-03", "sante-publique", "Cancer de la prostate", "unique", 4,
@@ -733,7 +733,7 @@ C(Carte("v70-310-17", "310-05", "signes", "Cancer de la prostate", "unique", 5,
     "Cancer de la prostate palpable dans un seul lobe : quel stade T ?",
     ["T2"],
     ["Limité à la glande", "Toucher rectal"],
-    "Anatomie",
+    "Évaluation",
     "T1 non palpable, T2 limité, T3 extracapsulaire, T4 organes voisins.",
     ("AFU · Recommandations cancer de la prostate (CCAFU)", "https://www.urofrance.org"), saisie=unique("+T2", "T1", "T3", "T4")))
 C(Carte("v70-310-18", "310-05", "signes", "Cancer de la prostate", "unique", 5,
@@ -908,7 +908,7 @@ C(Carte("v70-310-42", "310-07", "medicaments", "Cancer de la prostate", "unique"
     "Cancer localisé de la prostate : quelle irradiation place des grains dans la glande ?",
     ["Curiethérapie"],
     ["Iode 125", "Faible risque"],
-    "Anatomie",
+    "Traitement",
     "Implants permanents d’iode 125, pour faible risque et petite prostate.",
     ("AFU · Recommandations cancer de la prostate (CCAFU)", "https://www.urofrance.org"), saisie=unique("+Curiethérapie", "Cobaltothérapie externe", "Protonthérapie du bassin", "Radiofréquence")))
 C(Carte("v70-310-43", "310-07", "complications", "Cancer de la prostate", "unique", 5,
@@ -1086,7 +1086,7 @@ C(Carte("v70-310-66", "310-04", "signes", "Cancer de la prostate", "unique", 7,
     "Cancer de la prostate localement avancé : quelle structure voisine envahit-il ?",
     ["Vésicule séminale"],
     ["Stade T3b", "Capsule franchie"],
-    "Acteur",
+    "Anatomie",
     "Trigone : stade T4.",
     ("AFU · Recommandations cancer de la prostate (CCAFU)", "https://www.urofrance.org"), saisie=unique("+Vésicule séminale", "Côlon transverse", "Sigmoïde haut", "Uretère pelvien haut")))
 

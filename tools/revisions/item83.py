@@ -779,7 +779,7 @@ C(Carte("v70-083-19", "083-06", "signes", "Œil rouge", "unique", 7,
     "Œil rouge et cercle périkératique : quelle structure est touchée ?",
     ["Segment antérieur"],
     ["Kératite, uvéite, glaucome", "Rougeur autour de la cornée"],
-    "Acteur",
+    "Anatomie",
     "Culs-de-sac : conjonctivite.",
     ("Collège des ophtalmologistes universitaires de France · Référentiel d’ophtalmologie, item 83", "https://www.sfo-online.fr"), saisie=unique("+Segment antérieur", "Conjonctive seule", "Rétine", "Paupière")))
 C(Carte("v70-083-20", "083-10", "signes", "Sécheresse oculaire", "unique", 7,

@@ -429,7 +429,7 @@ C(Carte("v70-192-05", "192-03", "maladies", "Auto-immunité", "unique", 5,
     ["Carence en B12", "Anti-facteur intrinsèque"],
     "Diagnostic",
     "Gastrite atrophique fundique, anémie macrocytaire ; surveillance endoscopique.",
-    ("Collège de médecine interne (SNFMI) · Référentiel, maladies auto-immunes systémiques", "https://www.snfmi.org"), saisie=unique("+Maladie de Biermer", "Maladie de Whipple", "Lupus", "Whipple")))
+    ("Collège de médecine interne (SNFMI) · Référentiel, maladies auto-immunes systémiques", "https://www.snfmi.org"), saisie=unique("+Maladie de Biermer", "Maladie de Whipple", "Lupus", "Maladie cœliaque")))
 C(Carte("v70-192-06", "192-04", "biologie", "Auto-anticorps", "unique", 5,
     "Auto-anticorps de la myosite avec atteinte pulmonaire ?",
     ["Anti-JO1"],
@@ -496,7 +496,7 @@ C(Carte("v70-192-14", "192-01", "mecanismes", "Auto-immunité", "unique", 8,
     "Lymphocytes T régulateurs : quel facteur de transcription ?",
     ["FOXP3"],
     ["Déficit : syndrome IPEX", "CD25 fort"],
-    "Risque",
+    "Mécanisme",
     "AIRE, lui, agit dans la médullaire du thymus.",
     ("Collège des enseignants d’immunologie (ASSIM) · Immunopathologie, item 192", "https://www.assim.refer.org"), saisie=unique("+FOXP3", "AIRE", "STAT1", "TP53")))
 C(Carte("v70-192-15", "192-03", "maladies", "Auto-immunité", "unique", 6,

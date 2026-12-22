@@ -750,7 +750,7 @@ C(Carte("v70-358-12", "358-12", "prises-en-charge", "Pancréatite aiguë", "uniq
     "Pancréatite bénigne : quand reprendre l’alimentation orale ?",
     ["Dès que la douleur cède"],
     ["Repas pauvre en graisses", "Pas de palier liquide obligatoire"],
-    "Nutrition",
+    "Échéance",
     "En pratique dans les 24 à 72 heures.",
     ("Banks PA et al. Classification of acute pancreatitis 2012: revision of the Atlanta classification. Gut 2013;62:102-11", "https://doi.org/10.1136/gutjnl-2012-302779"), saisie=unique("+Dès que la douleur cède", "Après lipase normale", "Après un scanner normal", "Après cholécystectomie")))
 C(Carte("v70-358-13", "358-14", "prises-en-charge", "Pancréatite aiguë", "unique", 7,

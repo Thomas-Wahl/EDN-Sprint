@@ -411,7 +411,7 @@ C(Carte("v70-193-02", "193-09", "biologie", "Vascularites", "unique", 5,
     "Purpura, C4 effondré et facteur rhumatoïde : que doser ?",
     ["Cryoglobuline"],
     ["Transport à 37 °C", "Hépatite C"],
-    "Risque",
+    "Biologie",
     "C4 bas avec purpura et FR : cryoglobulinémie mixte, chercher VHC et hémopathie.",
     ("Collège des enseignants de médecine interne (CEMI) · Référentiel, item 193 Vascularites systémiques", "https://www.snfmi.org"), saisie=unique("+Cryoglobuline", "ANCA", "Anti-CCP", "IgE")))
 C(Carte("v70-193-03", "193-10", "medicaments", "Vascularites", "unique", 5,

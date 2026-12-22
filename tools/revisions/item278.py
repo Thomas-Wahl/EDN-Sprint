@@ -1377,7 +1377,7 @@ C(Carte("v70-278-58", "278-12", "biologie", "Ictère", "unique", 6,
     "Ictère fébrile : quel prélèvement faire avant l’antibiotique ?",
     ["Hémocultures"],
     ["Angiocholite en tête", "Colibacille"],
-    "Antibiothérapie",
+    "Microbiologie",
     "Drainage biliaire urgent.",
     ("SNFGE · Référentiel de l’item ictère", "https://www.snfge.org/sites/www.snfge.org/files/SNFGE/Formation/dsn_cdu-hge_2022-decembre.pdf"), saisie=unique("+Hémocultures", "Coproculture", "Ponction lombaire", "Myélogramme")))
 C(Carte("v70-278-59", "278-12", "imagerie", "Ictère", "unique", 7,

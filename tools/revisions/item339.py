@@ -921,7 +921,7 @@ C(Carte("v70-339-20", "339-11", "medicaments", "Syndrome coronarien", "unique", 
     "Fibrinolyse d’un infarctus : comment juger l’échec ?",
     ["ST abaissé de moins de 50 %"],
     ["60 à 90 minutes", "Angioplastie de sauvetage"],
-    "Cadre légal",
+    "Traitement",
     "Régression du ST < 50 % à 60-90 min : angioplastie de sauvetage.",
     ("ESC 2023 · Syndromes coronariens aigus", "https://doi.org/10.1093/eurheartj/ehad191"), saisie=unique("+ST abaissé de moins de 50 %", "Troponine encore positive", "Persistance d’une fatigue", "Apparition d’extrasystoles")))
 

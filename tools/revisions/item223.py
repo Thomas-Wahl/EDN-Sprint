@@ -483,7 +483,7 @@ C(Carte("v70-223-07", "223-06", "signes", "Dyslipidémie", "unique", 6,
     "Tendon d’Achille épaissi et LDL à 2,8 g/L : quelle maladie ?",
     ["Hypercholestérolémie familiale"],
     ["Xanthomes tendineux", "Infarctus précoce"],
-    "Anatomie",
+    "Diagnostic",
     "Transmission dominante, une personne sur 250 à 300.",
     ("Collège des enseignants d’endocrinologie (CEEDMM) · Référentiel, item 223 Dyslipidémies", "https://www.sfendocrino.org"), saisie=unique("+Hypercholestérolémie familiale", "Goutte", "Hypothyroïdie", "Spondyloarthrite")))
 C(Carte("v70-223-08", "223-06", "sante-publique", "Hypercholestérolémie familiale", "unique", 5,

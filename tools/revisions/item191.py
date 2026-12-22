@@ -581,7 +581,7 @@ C(Carte("v70-191-04", "191-03", "signes", "Neutropénie fébrile", "unique", 6,
     "Neutropénique fébrile, douleur de fosse iliaque droite : quelle complication digestive ?",
     ["Typhlite"],
     ["Paroi cæcale épaissie", "Aplasie profonde"],
-    "Cadre légal",
+    "Sémiologie",
     "Ou entérocolite du neutropénique : scanner, antibiotiques actifs sur les anaérobies, avis chirurgical.",
     ("ECIL et IDSA 2010-2018 · Neutropénie fébrile : prise en charge empirique ; MASCC", "https://www.ecil-leukaemia.com"), saisie=unique("+Typhlite", "Appendagite", "Colite ischémique", "Maladie de Crohn")))
 C(Carte("v70-191-05", "191-03", "signes", "Neutropénie fébrile", "unique", 6,

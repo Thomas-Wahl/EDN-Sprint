@@ -247,7 +247,7 @@ C(Carte("v70-065-02", "065-06", "signes", "Délire", "unique", 7,
     "Délire hypocondriaque d’infestation cutanée par des parasites : quel syndrome ?",
     ["Ekbom"],
     ["Boîte d’allumettes remplie de débris", "Sujet âgé seul"],
-    "Microbiologie",
+    "Diagnostic",
     "Cocaïne et carence à écarter.",
     ("Collège national des universitaires de psychiatrie · Référentiel, item 65 Trouble délirant persistant", "https://www.asso-aesp.fr"), saisie=unique("+Ekbom", "Cotard", "Capgras", "Clérambault")))
 C(Carte("v70-065-03", "065-08", "medicaments", "Troubles délirants persistants", "unique", 7,

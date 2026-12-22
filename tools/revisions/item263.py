@@ -275,7 +275,7 @@ C(Carte("v70-263-02", "263-09", "imagerie", "Artères rénales", "unique", 7,
     "Artère rénale en collier de perles : quelle maladie ?",
     ["Dysplasie fibromusculaire"],
     ["Femme jeune", "Deux tiers distaux"],
-    "Anatomie",
+    "Imagerie",
     "Angioplastie sans stent.",
     ("Collège universitaire des enseignants de néphrologie · Référentiel, item 263 Néphropathies vasculaires", "https://www.cuen.fr"), saisie=unique("+Dysplasie fibromusculaire", "Athérome", "Takayasu", "Dissection")))
 

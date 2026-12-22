@@ -616,10 +616,10 @@ C(Carte("v70-243-17", "243-05", "biologie", "Hypothyroïdie", "unique", 7,
 C(Carte("v70-243-18", "243-10", "medicaments", "Hypothyroïdie", "unique", 7,
     "Lévothyroxine : comprimé oublié la veille, que faire ?",
     ["Le prendre avec celui du jour"],
-    ["Demi-vie d’une semaine", "Sans danger"],
+    ["Demi-vie d’une semaine", "Cœur sain"],
     "Traitement",
-    "Une prise double isolée est bien tolérée hors coronaropathie.",
-    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques (CEEDMM) · Item 243", "https://www.sfendocrino.org"), saisie=unique("+Le prendre avec celui du jour", "Arrêter une semaine", "Doser la TSH en urgence", "Diviser la dose")))
+    "Double prise possible une fois si le cœur est sain (ATA) ; après plusieurs oublis, appeler le médecin (notice).",
+    ("American Thyroid Association · Thyroid Hormone Treatment ; notice du Lévothyrox (ANSM)", "https://www.thyroid.org/patient-thyroid-information/thyroid-hormone-treatment/"), saisie=unique("+Le prendre avec celui du jour", "Arrêter une semaine", "Doser la TSH en urgence", "Diviser la dose")))
 C(Carte("v70-243-19", "243-11", "seuils", "Hypothyroïdie", "unique", 7,
     "Hypothyroïdie du sujet de plus de 80 ans : quelle TSH tolérer ?",
     ["Jusqu’à 10 mUI/L"],

@@ -1457,7 +1457,7 @@ C(Carte("v70-335-16", "335-07", "complications", "Traumatisme dentaire", "unique
     "Fracture coronaire avec point rouge central : quelle structure est exposée ?",
     ["La pulpe"],
     ["Douloureux", "Dentiste en urgence"],
-    "Acteur",
+    "Anatomie",
     "Exposition pulpaire : coiffage ou pulpotomie rapide.",
     ("R2C · Item 335, traumatisme maxillo-facial et oculaire", "https://www.s-ecn.com/sites/default/files/ITEM-R2C%20335%20-%20TRAUMATISME%20MAXILLO-FACIAL%20ET%20OCULAIRE%20-V2.pdf"), saisie=unique("+La pulpe", "L’émail", "Le cément", "L’os")))
 C(Carte("v70-335-17", "335-11", "signes", "Fracture de mandibule", "unique", 4,
@@ -1513,7 +1513,7 @@ C(Carte("v70-335-24", "335-19", "complications", "Fracture de l’orbite", "uniq
     "Incarcération du droit inférieur non opérée : quelle séquelle ?",
     ["Diplopie définitive"],
     ["Ischémie musculaire", "Rétraction"],
-    "Cadre légal",
+    "Complication",
     "L’ischémie musculaire évolue vers la fibrose (Volkmann orbitaire).",
     ("Collège de chirurgie maxillo-faciale et stomatologie · Référentiel", "https://www.sfscmfco.fr"), saisie=unique("+Diplopie définitive", "Glaucome chronique", "Cataracte précoce", "Myopie forte")))
 C(Carte("v70-335-25", "335-20", "prises-en-charge", "Fracture de l’orbite", "unique", 4,

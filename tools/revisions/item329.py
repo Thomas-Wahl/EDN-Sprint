@@ -935,7 +935,7 @@ C(Carte("v70-329-08", "329-08", "medicaments", "Épargne transfusionnelle", "uni
     "Récupération de sang en chirurgie : quelle contre-indication ?",
     ["Champ opératoire infecté"],
     ["Sang lavé puis rendu", "Tumeur discutée"],
-    "Pharmacologie",
+    "Risque",
     "Sang aspiré, lavé et retransfusé : contre-indiqué en zone septique.",
     ("HAS · Transfusion de globules rouges homologues (2014)", "https://www.has-sante.fr"), saisie=unique("+Champ opératoire infecté", "Groupe sanguin rare", "Anémie préopératoire", "Chirurgie cardiaque")))
 C(Carte("v70-329-09", "329-08", "medicaments", "Épargne transfusionnelle", "unique", 5,

@@ -853,7 +853,7 @@ C(Carte("v70-353-33", "353-10", "sante-publique", "Suicide", "unique", 7,
     "Article qui montre une crise suicidaire surmontée : quel effet protecteur ?",
     ["Effet Papageno"],
     ["Média responsable", "Inverse de la contagion"],
-    "Cadre légal",
+    "Santé publique",
     "L’effet Werther désigne au contraire l’imitation.",
     ("HAS · Idées et conduites suicidaires chez l’enfant et l’adolescent (2021)", "https://www.has-sante.fr/upload/docs/application/pdf/2021-09/reco348_argumentaire_idees_conduites_suicidaires_2021_09_29.pdf"), saisie=unique("+Effet Papageno", "Effet Hawthorne", "Effet Werther", "Effet nocebo")))
 

@@ -518,7 +518,7 @@ C(Carte("v70-139-15", "139-03", "signes", "Soins palliatifs", "unique", 7,
     "Insuffisance d’organe : quelle trajectoire de fin de vie est typique ?",
     ["Déclin avec exacerbations"],
     ["BPCO, insuffisance cardiaque", "Pronostic incertain"],
-    "Anatomie",
+    "Repère",
     "Cancer : chute rapide terminale.",
     ("SFAP · Outil PALLIA 10 et recommandations de la Société française d’accompagnement et de soins palliatifs", "https://www.sfap.org"), saisie=unique("+Déclin avec exacerbations", "Déclin rapide unique", "Plateau puis guérison", "Aucun déclin")))
 C(Carte("v70-139-16", "139-03", "signes", "Soins palliatifs", "unique", 7,

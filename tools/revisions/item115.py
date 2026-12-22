@@ -545,7 +545,7 @@ C(Carte("v70-115-04", "115-08", "signes", "Anaphylaxie", "unique", 5,
     ["Ring et Messmer", "Menace vitale"],
     "Sémiologie",
     "I : peau ; II : atteinte modérée de deux organes ; III : menace vitale ; IV : arrêt cardiaque.",
-    ("Collège des enseignants en dermatologie de France (CEDEF) · Item 115, toxidermies", "https://www.sfdermato.org"), saisie=unique("+Grade III", "Grade II bis", "Grade II", "Grade IV")))
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Item 115, toxidermies", "https://www.sfdermato.org"), saisie=unique("+Grade III", "Grade I", "Grade II", "Grade IV")))
 C(Carte("v70-115-05", "115-10", "prises-en-charge", "Toxidermies", "unique", 5,
     "Premier outil pour imputer une toxidermie : que construire ?",
     ["Frise chronologique"],

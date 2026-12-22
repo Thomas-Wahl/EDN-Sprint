@@ -1423,7 +1423,7 @@ C(Carte("v70-047-28", "047-11", "sante-publique", "Troubles auditifs de l’enfa
     "Méningite bactérienne guérie : quand faire l’audiogramme ?",
     ["Dans les 15 jours"],
     ["Ossification de la cochlée", "Implant rapide"],
-    "Microbiologie",
+    "Échéance",
     "Contrôles la première année.",
     ("HAS · Surdité de l’enfant : repérage et diagnostic", "https://www.has-sante.fr"), saisie=unique("+Dans les 15 jours", "Après 5 ans", "À l’entrée au CP", "Seulement si plainte")))
 C(Carte("v70-047-29", "047-14", "signes", "Surdité de l’enfant", "unique", 7,
@@ -1474,7 +1474,7 @@ C(Carte("v70-047-35", "047-29", "sante-publique", "Scoliose", "unique", 7,
     ["Croissance restante", "Progression de 5° en 6 mois"],
     "Seuil",
     "Chirurgie : > 45-50°.",
-    ("SOFOP · Société française d’orthopédie pédiatrique", "https://www.sofop.org"), saisie=unique("+20 à 25°", "45 à 50°", "50°", "70°")))
+    ("SOFOP · Société française d’orthopédie pédiatrique", "https://www.sofop.org"), saisie=unique("+20 à 25°", "45 à 50°", "10°", "70°")))
 C(Carte("v70-047-36", "047-29", "signes", "Scoliose", "unique", 7,
     "Test de Risser : que mesure-t-il ?",
     ["Ossification de la crête iliaque"],

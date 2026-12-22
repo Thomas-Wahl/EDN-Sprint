@@ -577,7 +577,7 @@ C(Carte("v70-233-03", "233-04", "signes", "Valvulopathie", "unique", 5,
     "Souffle systolique éjectionnel râpeux au 2e espace droit irradiant aux carotides ?",
     ["Rétrécissement aortique"],
     ["B2 diminué", "Triade d’effort"],
-    "Cadre légal",
+    "Sémiologie",
     "Mésosystolique, râpeux, irradiant aux carotides ; B2 aboli si serré.",
     ("Collège national des enseignants de cardiologie · Référentiel, item 233", "https://www.sfcardio.fr"), saisie=unique("+Rétrécissement aortique", "Canal artériel", "Insuffisance aortique", "CIV")))
 C(Carte("v70-233-04", "233-04", "signes", "Valvulopathie", "unique", 5,

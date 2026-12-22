@@ -895,7 +895,7 @@ C(Carte("v70-059-19", "059-06", "sante-publique", "Repérage de la précarité",
     "Score EPICES : quelle question porte sur les loisirs récents ?",
     ["Spectacles sur 12 mois"],
     ["Sport et vacances aussi", "Onze questions"],
-    "Cadre légal",
+    "Évaluation",
     "Il explore aussi l’aide matérielle et l’hébergement par un proche.",
     ("Assurance maladie · Centres d’examens de santé, score EPICES", "https://www.ameli.fr"), saisie=unique("+Spectacles sur 12 mois", "Lecture quotidienne", "Télévision", "Jeux vidéo")))
 C(Carte("v70-059-20", "059-07", "sante-publique", "Refus de soins", "unique", 6,

@@ -947,7 +947,7 @@ C(Carte("v70-214-31", "214-07", "medicaments", "PTT", "unique", 8,
     "PTT : quel nanocorps bloque le facteur Willebrand ?",
     ["Caplacizumab"],
     ["Réponse plaquettaire plus rapide", "Échanges plasmatiques associés"],
-    "Risque",
+    "Traitement",
     "Rituximab et corticoïdes traitent la cause auto-immune.",
     ("HAS · PNDS purpura thrombopénique immunologique", "https://www.has-sante.fr"), saisie=unique("+Caplacizumab", "Idarucizumab", "Émicizumab", "Romiplostim")))
 C(Carte("v70-214-32", "214-07", "signes", "TIH", "unique", 6,

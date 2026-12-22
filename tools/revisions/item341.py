@@ -617,7 +617,7 @@ C(Carte("v70-341-09", "341-10", "medicaments", "Hémorragie méningée", "unique
     ["Coils ou clip", "Resaignement"],
     "Échéance",
     "Le plus tôt possible, idéalement dans les 24 heures.",
-    ("SFAR, SFNR, ANARLF · Prise en charge de l’hémorragie sous-arachnoïdienne anévrysmale grave, Anaesth Crit Care Pain Med 2023", "https://sfar.org"), saisie=unique("+24 à 72 heures", "3 semaines", "3 mois", "Au-delà de 3 semaines")))
+    ("SFAR, SFNR, ANARLF · Prise en charge de l’hémorragie sous-arachnoïdienne anévrysmale grave, Anaesth Crit Care Pain Med 2023", "https://sfar.org"), saisie=unique("+24 à 72 heures", "3 semaines", "3 mois", "7 à 10 jours")))
 
 # --- questions nouvelles v70, lot 4 ---
 C(Carte("v70-341-10", "341-03", "sante-publique", "Hémorragie méningée", "unique", 6,

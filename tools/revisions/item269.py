@@ -868,7 +868,7 @@ C(Carte("v70-269-18", "269-08", "imagerie", "Douleur abdominale aiguë", "unique
     "Femme enceinte, fosse iliaque droite douloureuse : quelle imagerie d’abord ?",
     ["Échographie"],
     ["Sans irradiation", "Opérateur entraîné"],
-    "Cadre légal",
+    "Imagerie",
     "IRM sans gadolinium en cas de doute.",
     ("HAS · Douleur abdominale aiguë de l’adulte : imagerie, 2009", "https://www.has-sante.fr"), saisie=unique("+Échographie", "Scanner", "Scintigraphie", "PET-scan")))
 C(Carte("v70-269-19", "269-09", "signes", "Douleur abdominale aiguë", "unique", 7,

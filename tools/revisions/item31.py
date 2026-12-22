@@ -512,7 +512,7 @@ C(Carte("v70-031-17", "031-11", "complications", "Accouchement", "unique", 7,
     "Déchirure périnéale du 3e degré : quelle structure est atteinte ?",
     ["Sphincter anal"],
     ["LOSA", "Suture au bloc"],
-    "Acteur",
+    "Anatomie",
     "4e degré : muqueuse rectale.",
     ("CNGOF · Gynécologie obstétrique, référentiel du Collège, item 31 Accouchement, délivrance et suites de couches ; RPC prévention de la protraction du travail (2020)", "https://www.cngof.fr"), saisie=unique("+Sphincter anal", "Peau seule", "Vessie", "Muqueuse rectale")))
 C(Carte("v70-031-18", "031-13", "signes", "Délivrance", "unique", 7,

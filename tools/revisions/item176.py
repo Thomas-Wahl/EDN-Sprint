@@ -949,7 +949,7 @@ C(Carte("v70-176-11", "176-07", "biologie", "Diarrhée aiguë", "unique", 7,
     "Diarrhée post-antibiotique : quelle toxine rechercher dans les selles ?",
     ["Toxine de C. difficile"],
     ["GDH et toxines A/B", "Selles liquides seulement"],
-    "Antibiothérapie",
+    "Microbiologie",
     "Jamais de contrôle après guérison.",
     ("IDSA 2017 · Infectious diarrhea", "https://doi.org/10.1093/cid/cix669"), saisie=unique("+Toxine de C. difficile", "Toxine de choc toxique", "Toxine botulique", "Toxine tétanique")))
 C(Carte("v70-176-12", "176-11", "mecanismes", "Réhydratation", "unique", 7,
@@ -1037,7 +1037,7 @@ C(Carte("v70-176-23", "176-01", "seuils", "Diarrhée", "unique", 6,
     "Diarrhée : quel poids de selles par jour la définit ?",
     ["300 g"],
     ["Régime occidental", "Mesure rarement utile"],
-    "Dose",
+    "Seuil",
     "Critère pratique : au moins 3 selles molles ou liquides.",
     ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+300 g", "50 g", "100 g", "1 500 g")))
 

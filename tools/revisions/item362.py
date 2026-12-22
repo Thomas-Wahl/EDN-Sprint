@@ -425,7 +425,7 @@ C(Carte("v70-362-08", "362-01", "prises-en-charge", "Chirurgie orthopédique", "
     "Couper un os pour corriger son axe : quel terme ?",
     ["Ostéotomie"],
     ["Genu varum", "Sujet encore jeune"],
-    "Anatomie",
+    "Prise en charge",
     "Elle retarde la prothèse du genou.",
     ("SOFCOT · Référentiel du collège d’orthopédie et de traumatologie, item 362", "https://www.sofcot.fr"), saisie=unique("+Ostéotomie", "Arthrodèse", "Ostéosynthèse", "Ostéopénie")))
 C(Carte("v70-362-09", "362-04", "prises-en-charge", "Embolie graisseuse", "unique", 6,

@@ -980,7 +980,7 @@ C(Carte("v70-224-04", "224-13", "sante-publique", "HTA", "unique", 5,
     "Observance dans l’HTA : question à poser sans juger ?",
     ["« Vous arrive-t-il d’oublier ? »"],
     ["Entretien ouvert", "Effets indésirables"],
-    "Cadre légal",
+    "Santé publique",
     "Normaliser l’oubli facilite l’aveu : questionnaire de Girerd.",
     ("HAS · Prise en charge de l’HTA de l’adulte (2016)", "https://www.has-sante.fr"), saisie=unique("+« Vous arrive-t-il d’oublier ? »", "« Pourquoi désobéissez-vous ? »", "« Êtes-vous négligent ? »", "Aucune")))
 C(Carte("v70-224-05", "224-13", "sante-publique", "HTA", "unique", 5,
@@ -1177,7 +1177,7 @@ C(Carte("v70-224-31", "224-20", "prises-en-charge", "Hypertension secondaire", "
     "Sténose athéromateuse d’une artère rénale : quel traitement de base ?",
     ["Traitement médical"],
     ["Statine, aspirine, antihypertenseurs", "Essais CORAL et ASTRAL"],
-    "Anatomie",
+    "Prise en charge",
     "Stent si OAP flash, HTA réfractaire ou rein unique.",
     ("SFHTA · Recommandations HTA de l’adulte", "https://www.sfhta.eu"), saisie=unique("+Traitement médical", "Angioplastie systématique", "Néphrectomie", "Dénervation rénale")))
 

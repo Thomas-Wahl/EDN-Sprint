@@ -1391,7 +1391,7 @@ C(Carte("v70-162-15", "162-12", "biologie", "IST", "unique", 7,
     "Vaginose bactérienne : quels quatre critères ?",
     ["Amsel"],
     ["pH > 4,5", "Clue cells"],
-    "Microbiologie",
+    "Évaluation",
     "Test à la potasse : odeur de poisson.",
     ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Amsel", "Duke", "Jones", "Light")))
 C(Carte("v70-162-16", "162-15", "biologie", "IST", "unique", 7,

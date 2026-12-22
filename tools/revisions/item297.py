@@ -412,7 +412,7 @@ C(Carte("v70-297-03", "297-05", "signes", "Tumeur médiastinale de l’enfant", 
     "Enfant, ptosis et myosis du même côté : quelle tumeur chercher au thorax ?",
     ["Neuroblastome"],
     ["Claude Bernard-Horner", "Gouttière paravertébrale"],
-    "Anatomie",
+    "Diagnostic",
     "Atteinte du ganglion stellaire : faire une radiographie puis un scanner.",
     ("Société française de lutte contre les cancers et leucémies de l’enfant et de l’adolescent (SFCE) · Référentiel du collège de pédiatrie, item 297", "https://www.sfce.org"), saisie=unique("+Neuroblastome", "Kyste bronchogénique", "Tératome", "Lymphome")))
 C(Carte("v70-297-04", "297-06", "medicaments", "Ostéosarcome", "unique", 6,

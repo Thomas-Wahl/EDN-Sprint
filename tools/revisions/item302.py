@@ -678,7 +678,7 @@ C(Carte("v70-302-05", "302-07", "etiologies", "Carcinomes cutanés", "unique", 5
     "Greffé d’organe : quel cancer de la peau est le plus augmenté ?",
     ["Carcinome épidermoïde"],
     ["Immunosuppresseurs", "HPV"],
-    "Anatomie",
+    "Étiologie",
     "Risque multiplié par 65 à 100 ; le rapport CBC/CEC s’inverse.",
     ("CEDEF · Collège des enseignants en dermatologie de France, item 302", "https://www.sfdermato.org"), saisie=unique("+Carcinome épidermoïde", "Dermatofibrosarcome", "Lymphome épidermotrope", "Hidradénome")))
 C(Carte("v70-302-06", "302-07", "sante-publique", "Carcinomes cutanés", "unique", 4,
