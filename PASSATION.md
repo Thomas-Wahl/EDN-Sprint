@@ -185,7 +185,7 @@ Les questions ont été écrites avec des modèles de langage. **Aucun médecin 
 
 Le jeu est prêt pour un site statique : chemins relatifs, aucune requête externe, noms de fichiers en minuscules. Testé sous Chrome en HTTP dans un sous-dossier, comme `nom.github.io/depot/`.
 
-1. Fait le 22 décembre 2026 : le dépôt existe, en privé (<https://github.com/Thomas-Wahl/EDN-Sprint>). Pour l'envoyer ailleurs, utiliser git ou GitHub Desktop. L'envoi par la page web de GitHub se limite à 25 Mio par fichier et convient mal à plusieurs centaines de fichiers.
+1. Fait le 22 décembre 2026 : le dépôt est public (<https://github.com/Thomas-Wahl/EDN-Sprint>) et le site activé (<https://thomas-wahl.github.io/EDN-Sprint/>, étape 2 faite). Chaque envoi sur `main` met le site à jour en quelques minutes. Pour l'envoyer ailleurs, utiliser git ou GitHub Desktop. L'envoi par la page web de GitHub se limite à 25 Mio par fichier et convient mal à plusieurs centaines de fichiers.
 2. Dans Settings, Pages, choisir la branche `main` et le dossier racine.
 3. Garder `.nojekyll`, qui évite un traitement inutile du site.
 

@@ -9,7 +9,7 @@ Jeu de révision pour les épreuves dématérialisées nationales (EDN) de méde
 
 ## Jouer
 
-Ouvrir `index.html` dans un navigateur récent, ou le site du dépôt une fois GitHub Pages activé. Pour changer d'appareil, utiliser **Exporter** puis **Importer** en bas de page.
+Ouvrir `index.html` dans un navigateur récent, ou aller sur <https://thomas-wahl.github.io/EDN-Sprint/>. Pour changer d'appareil, utiliser **Exporter** puis **Importer** en bas de page.
 
 ## Avertissement
 
