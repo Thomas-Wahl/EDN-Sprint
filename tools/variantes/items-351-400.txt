@@ -786,6 +786,8 @@ x Les femmes âgées en meurent le plus ⇄ Les hommes âgés en meurent le plus
 = Principal facteur de risque de suicide abouti ? ⇒ Antécédent de tentative de suicide
 ~ Quel antécédent prédit le mieux un suicide ?
 ~ Suicide : quel élément du passé pèse le plus dans le risque ?
+~ Qu’est-ce qui augmente le plus le risque de suicide ?
+~ Dossier d’un patient suicidaire : quel antécédent recherche-t-on d’abord ?
 
 @ r61-sui-hospit
 = Urgence suicidaire élevée : quelle orientation ? ⇒ Hospitalisation
@@ -798,6 +800,8 @@ x Les femmes âgées en meurent le plus ⇄ Les hommes âgés en meurent le plus
 ~ Il parle de mourir : vrai ou faux ?
 + Un calme soudain peut inquiéter ⇄ Un calme soudain rassure en général
 x Celui qui en parle ne le fait pas ⇄ Celui qui en parle peut le faire
+~ Idées suicidaires : que faut-il faire ? Vrai ou faux ?
+~ Parler du suicide avec un patient : vrai ou faux ?
 
 @ r61-sui-moyens
 = Mesure de prévention primaire du suicide la plus efficace en population ? ⇒ Restriction des moyens létaux
@@ -859,6 +863,8 @@ x On promet le secret absolu à l’adolescent ⇄ On ne promet pas un secret ab
 = Trois dimensions évaluées devant une crise suicidaire (sigle) ? ⇒ RUD
 ~ Quel sigle résume l’évaluation d’un patient suicidaire ?
 ~ Facteurs, délai, moyens : quel acronyme pour évaluer la crise suicidaire ?
+~ Risque, urgence, dangerosité : quel sigle ?
+~ Quel sigle de trois lettres structure l’évaluation du risque suicidaire ?
 
 @ r61-sui-s2-prv1
 = Associer chaque mesure de prévention du suicide à son niveau. ⇒ Appariement
@@ -1072,6 +1078,8 @@ x Il faut une ordonnance pour l’appeler ⇄ Toute personne peut l’appeler
 ~ Protéger une personne suicidaire : vrai ou faux ?
 + On lui demande s’il a un plan ⇄ On évite de parler d’un plan
 x Une promesse de ne rien faire suffit ⇄ Une promesse ne suffit pas à la protéger
+~ Mettre les armes et médicaments hors de portée : vrai ou faux ?
+~ Crise suicidaire : comment mener l’entretien ? Vrai ou faux ?
 
 @ r61-sui2-ages
 = Associe chaque âge à sa forme typique de conduite suicidaire. ⇒ Enfant impulsif, adolescent conflictuel, sujet âgé létal et silencieux
@@ -1094,6 +1102,8 @@ x Une promesse de ne rien faire suffit ⇄ Une promesse ne suffit pas à la prot
 ~ Le passage à l’acte est proche : vrai ou faux ?
 + Un scénario précis avec date aggrave l’urgence ⇄ Un scénario précis rassure
 x Un calme soudain est en général rassurant ⇄ Un calme soudain peut inquiéter
+~ Scénario suicidaire précis : que faire ? Vrai ou faux ?
+~ Suicidaire en urgence élevée : vrai ou faux ?
 
 @ r61-sui2-v-ages
 = Relier chaque âge à sa présentation fréquente de crise suicidaire ? ⇒ Enfant, adolescent, sujet âgé
@@ -1655,6 +1665,8 @@ x Une bouillie barytée orale est l’examen d’entrée ⇄ L’échographie es
 ~ Ventre bloqué : quelle zone oublie-t-on souvent de palper ?
 ~ Femme obèse en occlusion : quelle zone examiner avec soin ?
 ~ Aine et ombilic d’un patient occlus : que cherche-t-on à palper ?
+~ Occlusion sans cicatrice abdominale : que palper avec soin ?
+~ Étranglement caché : quels points de la paroi examiner ?
 
 @ r61-occ-iia
 = Nourrisson, crises de pleurs paroxystiques avec pâleur et refus du biberon : diagnostic ? ⇒ Invagination intestinale aiguë
@@ -3830,6 +3842,8 @@ x Le patient a très faim ⇄ Le patient n’a pas faim
 ~ Enfant au ventre dur : vrai ou faux ?
 + L’appendicite en est la cause habituelle ⇄ L’ulcère en est la cause habituelle
 x Un enfant qui ne bouge plus va mieux ⇄ Un enfant figé dans son lit inquiète
+~ Contracture abdominale de l’enfant : vrai ou faux ?
+~ Péritonite pédiatrique : causes et gestes. Vrai ou faux ?
 
 @ lot-357-07
 = Terrains favorisant une péritonite asthénique, sans contracture ? ⇒ Âge de 90 ans ; Corticothérapie au long cours ; Chimiothérapie en cours ; Patient sédaté en réanimation
@@ -5564,6 +5578,8 @@ x L’âge typique est 10 ans ⇄ L’âge typique est de 1 à 3 ans
 ~ Aspiration de l’air à l’aiguille : vrai ou faux ?
 + On pique au bord supérieur de la côte ⇄ On pique au bord inférieur de la côte
 x On pique au milieu du sternum ⇄ On ne pique jamais le sternum
+~ Exsufflation à l’aiguille : vrai ou faux ?
+~ Exsufflation pleurale : quand et comment ? Vrai ou faux ?
 
 @ edn-360-ligne
 = Signes radiographiques d’un pneumothorax ? ⇒ Hyperclarté avasculaire périphérique ; Liseré pleural viscéral ; Poumon rétracté vers le hile
@@ -9399,3 +9415,108 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 = Fracture du fémur proximal du sujet âgé : complications générales ? ⇒ Confusion ; Escarres ; Perte d’autonomie
 ~ Fracture de hanche : quelles complications hors de l’os ?
 ~ Aîné opéré de la hanche : quelles complications générales ?
+
+@ r61-occ-complic
+= Complications d’une occlusion intestinale ? ⇒ Déshydratation extracellulaire ; Ischémie intestinale ; Perforation diastatique du cæcum ; Pneumopathie d’inhalation
+~ Occlusion non traitée : que craindre ?
+~ Intestin bloqué : quelles complications ?
+
+@ r61-panq-mecanismes
+= Mécanismes et facteurs de risque de l’attaque de panique ? ⇒ Hyperventilation avec hypocapnie ; Interprétation catastrophiste des sensations ; Consommation de cannabis ; Antécédents familiaux de troubles anxieux
+~ Attaque de panique : comment survient-elle ?
+~ Panique : quels processus et quels terrains ?
+
+@ r61-panq-x2-mec1
+= Trouble panique : mécanismes psychophysiologiques ? ⇒ Hyperactivité noradrénergique ; Alcalose respiratoire ; Interprétation catastrophiste
+~ Panique : que se passe-t-il dans le corps et la pensée ?
+~ Trouble panique : comment s’explique-t-il ?
+
+@ r61-panq-epidemio
+= Épidémiologie des attaques de panique : vrais énoncés ? ⇒ Plus de 10 % de la population sur la vie ; Début chez l’adulte jeune ; Prédominance féminine ; Agoraphobie souvent associée
+~ Attaques de panique : quels chiffres sont exacts ?
+~ Qui fait des attaques de panique ?
+
+@ r61-pnx-l-phy2
+= Pneumothorax secondaire : causes ? ⇒ Histiocytose langerhansienne ; Lymphangioléiomyomatose ; Tuberculose
+~ Pneumothorax sur poumon malade : quelles maladies ?
+~ Quelles pneumopathies se compliquent de pneumothorax ?
+
+@ r61-frac-i-cpl1
+= Fracture de hanche opérée à 85 ans : complications des premiers jours ? ⇒ Maladie thromboembolique ; Escarres ; Confusion ; Anémie surtout trochantérienne
+~ Hanche opérée d’un aîné : que craindre les premiers jours ?
+~ Suites d’une fracture de hanche à 85 ans : quelles complications ?
+
+@ r61-frac-i-cpl2
+= Fracture de hanche du sujet âgé : prévention des complications ? ⇒ Chirurgie dans les 48 heures ; Lever précoce ; Anticoagulation préventive ; Matelas adapté
+~ Aîné à la hanche cassée : comment limiter les complications ?
+~ Fracture de hanche : quelles mesures améliorent les suites ?
+
+@ r61-dra-o-pom1
+= Atteintes de la pompe ventilatoire ? ⇒ Atteinte de la commande ; Myopathie ; Cyphoscoliose ; Obésité morbide
+~ Pompe ventilatoire défaillante : à quels niveaux ?
+~ Hypoventilation à poumon sain : quelles atteintes ?
+
+@ r61-dra-pompe
+= Causes d’insuffisance respiratoire par atteinte de la pompe ventilatoire ? ⇒ Syndrome de Guillain-Barré ; Myasthénie ; Surdosage en opioïdes ; Volet costal
+~ Quelles maladies empêchent de ventiler ?
+~ Détresse respiratoire à poumons sains : quelles causes ?
+
+@ r61-dra-o-mmh1
+= Maladie des membranes hyalines : prévention et traitement ? ⇒ Corticothérapie anténatale ; Surfactant exogène ; Ventilation en pression positive
+~ Prématuré sans surfactant : comment prévenir et traiter ?
+~ Membranes hyalines : quelles mesures avant et après la naissance ?
+
+@ r61-dra-o-sdra1
+= SDRA (Berlin) : critères ? ⇒ Délai < 7 jours ; Opacités bilatérales ; PaO2/FiO2 ≤ 300 sous PEP ≥ 5 ; Œdème non expliqué par le cœur
+~ SDRA : comment le définir ?
+~ Critères de Berlin : lesquels ?
+
+@ r61-panq-r-fdr1
+= Trouble panique : facteurs de risque ? ⇒ Sexe féminin ; Affectivité négative ; Événements de vie stressants ; Maltraitance dans l’enfance
+~ Qui risque un trouble panique ?
+~ Trouble panique : quels terrains ?
+
+@ r61-dra-i3-enf1
+= Associer chaque détresse respiratoire de l’enfant à son contexte ⇒ Appariement
+~ Enfant qui respire mal : quel contexte pour quelle cause ?
+~ Reliez chaque dyspnée pédiatrique à ses circonstances.
+
+@ r61-frac-l3-eir1
+= Associer chaque fracture du poignet à son trait ⇒ Appariement
+~ Poignet cassé : quel nom pour quel déplacement ?
+~ Reliez chaque fracture du radius à son trait.
+
+@ r61-agit-causes-age
+= Associe chaque terrain à la cause d’agitation la plus probable. ⇒ Sujet âgé : confusion (rétention, fécalome) ; adulte jeune : toxiques
+~ Agitation : quelle cause selon le patient ?
+~ Reliez le terrain de l’agité à sa cause.
+
+@ r61-panc-o3-cau1
+= Associer chaque élément à la cause de pancréatite aiguë évoquée ⇒ Appariement
+~ Pancréatite aiguë : quelle cause derrière chaque élément ?
+~ Indice étiologique : à quelle pancréatite pense-t-on ?
+
+@ r61-hdig-endoscopie
+= Endoscopie dans les hémorragies digestives : vrai ou faux ? ⇒ Haute dans les 24 h, diagnostique et thérapeutique ; coloscopie préparée si basse
+~ Endoscopie pour saignement digestif : quand et comment ? Vrai ou faux ?
+~ Fibroscopie en urgence pour hématémèse : vrai ou faux ?
+
+@ r61-app-epid
+= Épidémiologie de l’appendicite : vrai ou faux ? ⇒ Pic entre 10 et 20 ans, rare avant 3 ans, mortalité très faible sauf sujet âgé
+~ Appendicite : qui, quand ? Vrai ou faux ?
+~ Fréquence de l’appendicite : vrai ou faux ?
+
+@ lot-364-04
+= Épidémiologie des fractures de l’enfant : vrai ou faux ? ⇒ Fréquentes, membre supérieur, garçons plus touchés
+~ Os cassés chez l’enfant : qui, où ? Vrai ou faux ?
+~ Fréquence des fractures pédiatriques : vrai ou faux ?
+
+@ lot-355-02
+= Épidémiologie des hémorragies digestives : vrai ou faux ? ⇒ Haute plus fréquente ; mortalité 5 à 10 % ; AINS, anticoagulants, cirrhose
+~ Saigner du tube digestif : fréquence et gravité. Vrai ou faux ?
+~ Hémorragies digestives : qui, d’où ? Vrai ou faux ?
+
+@ r61-pa-capsulite
+= Vrai ou faux sur la capsulite rétractile ⇒ Diagnostic clinique ; radiographies normales
+~ Épaule gelée : vrai ou faux ?
+~ Épaule raide dans tous les sens : vrai ou faux ?

@@ -1192,6 +1192,8 @@ x Les cabines UV préparent la peau sans risque ⇄ Les cabines UV augmentent le
 ~ Boule de 2 cm dans un foie cirrhotique : vrai ou faux ?
 + Le cas se discute en réunion multidisciplinaire ⇄ Le chirurgien décide seul
 x Un scanner sans injection suffit ⇄ Il faut une image injectée
+~ Carcinome hépatocellulaire : biopsie nécessaire ? Vrai ou faux ?
+~ Lésion hypervasculaire sur foie cirrhotique : vrai ou faux ?
 
 @ r61-tfoie-e-ceus1
 = Caractérisation d’un nodule hépatique, scanner et IRM contre-indiqués : examen ? ⇒ Échographie de contraste
@@ -1222,6 +1224,8 @@ x Un scanner sans injection suffit ⇄ Il faut une image injectée
 ~ CHC : dépister et affirmer. Vrai ou faux ?
 + Un nodule de moins de 1 cm se recontrôle à 3 mois ⇄ Il se biopsie le jour même
 x Le CHC naît surtout sur foie sain ⇄ Le CHC naît surtout sur cirrhose
+~ Échographie semestrielle du cirrhotique : vrai ou faux ?
+~ Cirrhose et cancer du foie : vrai ou faux ?
 
 @ r61-tfoie-m-pec1
 = Associer tumeur hépatique et prise en charge ⇒ Associer
@@ -2417,6 +2421,8 @@ x Une tumeur de l’os se biopsie n’importe où ⇄ La biopsie se fait en cent
 = Examen de preuve histologique d’une tumeur bronchique proximale ? ⇒ Fibroscopie bronchique
 ~ Tumeur visible dans une grosse bronche : comment la prélever ?
 ~ Cancer bronchique central : quel examen donne la preuve ?
+~ Masse hilaire du fumeur : quel examen pour biopsier ?
+~ Hémoptysie et tumeur centrale : quelle endoscopie ?
 
 @ r61-kbp-g-tdm1
 = Scanner : nodule pulmonaire spiculé de 25 mm chez un fumeur : conduite ? ⇒ Preuve histologique
@@ -2569,6 +2575,8 @@ x Le traitement est le même quelle que soit l’histologie ⇄ L’histologie g
 = Radiographie : opacité ronde périphérique à contours spiculés chez un fumeur ? ⇒ Adénocarcinome
 ~ Boule hérissée en périphérie du poumon d’un fumeur : quel diagnostic ?
 ~ Nodule spiculé chez un gros fumeur : que craindre avant tout ?
+~ Cancer périphérique du poumon : quel type histologique ?
+~ Type histologique le plus fréquent des cancers bronchiques ?
 
 @ r61-kbp-radio-vf
 = Radiographie thoracique et cancer bronchique : vrai ou faux ? ⇒ Une radiographie normale n’élimine pas le diagnostic ; le scanner est indispensable
@@ -2597,6 +2605,8 @@ x Une pneumonie qui récidive au même endroit est banale ⇄ Une pneumonie qui 
 ~ Quel produit explique plus de 80 % des cancers bronchiques ?
 ~ Quelle habitude arrêter pour éviter un cancer du poumon ?
 ~ Cancer bronchique : quelle cause évitable domine ?
+~ Quel toxique inhalé domine dans le cancer du poumon ?
+~ Cancer bronchopulmonaire : quel facteur chercher en premier ?
 
 @ r61-kbp-tdm
 = Signes scanographiques de malignité d’un nodule pulmonaire ? ⇒ Contours spiculés ; Croissance sur deux scanners ; Rétraction pleurale
@@ -2845,6 +2855,8 @@ x Les non-fumeurs n’ont pas de mutation ciblable ⇄ Les non-fumeurs ont souve
 ~ Poumon, métier et environnement : vrai ou faux ?
 + Le tabac et l’amiante multiplient leurs effets ⇄ Le tabac annule l’effet de l’amiante
 x Le cannabis fumé est sans effet ⇄ Le cannabis fumé augmente le risque
+~ Amiante, radon et poumon : vrai ou faux ?
+~ Cancer du poumon reconnu comme maladie professionnelle : vrai ou faux ?
 
 @ r61-v69-309-01
 = Cancer bronchique : quelle part chez des personnes n’ayant jamais fumé ? ⇒ 10 à 15 %
@@ -3227,6 +3239,8 @@ x Le cannabis fumé est sans effet ⇄ Le cannabis fumé augmente le risque
 = Présentation la plus fréquente d’un cancer de la prostate localisé ? ⇒ Asymptomatique
 ~ Cancer prostatique débutant : quels signes donne-t-il ?
 ~ Comment se présente le plus souvent un petit cancer de la prostate ?
+~ Cancer localisé de la prostate : que ressent le patient en général ?
+~ Pourquoi découvre-t-on souvent un cancer prostatique par le PSA seul ?
 
 @ r61-pros-biopsie
 = Examen qui affirme le diagnostic de cancer de la prostate ? ⇒ Biopsies prostatiques
@@ -3288,6 +3302,8 @@ x Le cannabis fumé est sans effet ⇄ Le cannabis fumé augmente le risque
 ~ Qui risque un cancer de la prostate ? Vrai ou faux ?
 + Le risque croît avec l’âge ⇄ Le risque diminue avec l’âge
 x Une prostatite aiguë l’annonce ⇄ Une prostatite aiguë n’est pas un état précancéreux
+~ HBP et cancer : quel lien ? Vrai ou faux ?
+~ Prostate : âge, famille, origine : vrai ou faux ?
 
 @ r61-pros-gleason
 = Classification histopronostique de l’adénocarcinome prostatique ? ⇒ ISUP
@@ -3310,6 +3326,8 @@ x Une prostatite aiguë l’annonce ⇄ Une prostatite aiguë n’est pas un ét
 ~ Risque de cancer de la prostate : vrai ou faux ?
 + Il augmente avec l’âge ⇄ Il diminue après 60 ans
 x L’adénome de prostate devient un cancer ⇄ L’adénome et le cancer sont deux maladies distinctes
+~ Prostate : hérédité, origine et PSA. Vrai ou faux ?
+~ Quand proposer un dosage du PSA ? Vrai ou faux ?
 
 @ r61-pros-lesions
 = Range chaque lésion prostatique : bénigne ou maligne ? ⇒ Bénigne : HBP, prostatite ; maligne : adénocarcinome
@@ -3389,6 +3407,8 @@ x L’adénome de prostate devient un cancer ⇄ L’adénome et le cancer sont 
 ~ Quel dosage propose-t-on à un homme pour dépister sa prostate ?
 ~ Quelle protéine prostatique monte dans le sang en cas de cancer ?
 ~ Quel dosage surveille un cancer de la prostate opéré ?
+~ Antigène prostatique spécifique : quel sigle ?
+~ {6-15} ng/mL chez un homme de 60 ans : quel dosage ?
 
 @ r61-pros-psa-pratique
 = Dosage du PSA : vrai ou faux ? ⇒ Pas de dépistage de masse ; information préalable ; à distance d’une prostatite
@@ -3410,6 +3430,8 @@ x Un PSA normal exclut tout cancer ⇄ Un cancer est possible malgré un PSA nor
 = Toucher rectal : nodule dur, irrégulier, non douloureux d’un lobe prostatique ? ⇒ Cancer de la prostate
 ~ Nodule pierreux senti au toucher rectal : quel diagnostic ?
 ~ Toucher rectal, lobe dur et irrégulier : que craindre ?
+~ Homme de 65 ans, prostate pierreuse d’un côté : quel diagnostic suspecter ?
+~ Prostate asymétrique et indurée au doigt : quelle maladie ?
 
 @ r61-pros-v-compression
 = Cancer prostatique connu, dorsalgie et faiblesse des jambes depuis 24 h. Diagnostic à éliminer ? ⇒ Compression médullaire
@@ -4270,12 +4292,16 @@ x Elle dissémine fréquemment la tumeur ⇄ Elle dissémine très rarement la t
 ~ Cancer du rein qui entre dans la veine : vrai ou faux ?
 + Une varicocèle droite récente peut le révéler ⇄ Une varicocèle récente n’a pas de valeur
 x Il respecte la veine cave ⇄ Il peut gagner la veine cave
+~ Envahissement veineux d’un cancer du rein : vrai ou faux ?
+~ Thrombus tumoral du rein : vrai ou faux ?
 
 @ r61-rein-triade
 = Triade du cancer du rein : vrai ou faux ? ⇒ Hématurie, douleur lombaire, masse
 ~ La triade classique du cancer du rein : vrai ou faux ?
 + Le cancer du rein est souvent trouvé par hasard ⇄ Le cancer du rein est rarement trouvé par hasard
 x Une varicocèle récente à gauche est sans valeur ⇄ Une varicocèle récente à gauche fait explorer le rein
+~ Triade clinique d’une tumeur rénale : vrai ou faux ?
+~ La triade rénale est-elle fréquente ? Vrai ou faux ?
 
 @ r61-rein-u-kyste1
 = Échographie : critères d’un kyste rénal simple ? ⇒ Anéchogène ; Paroi fine et régulière ; Renforcement postérieur
@@ -4695,6 +4721,8 @@ x Leur retour après chirurgie est sans valeur ⇄ Leur retour après chirurgie 
 ~ Cancer du sein qui reste dans le canal : vrai ou faux ?
 + La chirurgie est le traitement de base ⇄ La surveillance simple est la règle
 x Il donne déjà des métastases ⇄ Il ne donne pas de métastases
+~ CCIS du sein : vrai ou faux ?
+~ Microcalcifications et carcinome in situ : vrai ou faux ?
 
 @ r61-conservateur
 = Traitement obligatoire après une tumorectomie pour cancer infiltrant ? ⇒ Radiothérapie du sein
@@ -4821,6 +4849,8 @@ x Il donne déjà des métastases ⇄ Il ne donne pas de métastases
 ~ Le dépistage par mammographie : vrai ou faux ?
 + La mammographie est proposée tous les 2 ans de 50 à 74 ans ⇄ La mammographie est proposée chaque année dès 30 ans
 x Une seule lecture suffit ⇄ Une seconde lecture est prévue
+~ Dépistage organisé du sein : vrai ou faux ?
+~ Dépistage mammographique : bénéfices et limites. Vrai ou faux ?
 
 @ r61-sein-dep-risque
 = Associe chaque niveau de risque à la modalité de dépistage. ⇒ Moyen : organisé ; élevé : individuel ; très élevé : IRM
@@ -5307,6 +5337,8 @@ x Une contraception hormonale est conseillée ensuite ⇄ Une contraception horm
 ~ Médicaments du cancer du sein : vrai ou faux ?
 + Un cancer HER2 positif reçoit du trastuzumab ⇄ Un cancer HER2 négatif reçoit du trastuzumab
 x Le tamoxifène protège de la phlébite ⇄ Le tamoxifène augmente le risque de phlébite
+~ HER2, hormones et chimiothérapie du sein : vrai ou faux ?
+~ Traitements généraux d’un cancer mammaire : vrai ou faux ?
 
 @ r61-v69-312-01
 = Cancer du sein : quel âge médian au diagnostic en France ? ⇒ Environ 64 ans
@@ -9598,6 +9630,8 @@ x On transfuse d’emblée une anémie bien tolérée ⇄ On traite d’abord la
 ~ Molécules contre l’insomnie et l’anxiété : vrai ou faux ?
 + Avec l’alcool, elles peuvent arrêter la respiration ⇄ Avec l’alcool, elles ne posent pas de problème
 x Elles améliorent la mémoire ⇄ Elles peuvent troubler la mémoire
+~ Prescrire des benzodiazépines : vrai ou faux ?
+~ Benzodiazépines : durée, dépendance, sujet âgé. Vrai ou faux ?
 
 @ r61-med-c-aap2
 = Après SCA traité par angioplastie : vrai ou faux ? ⇒ Vrai/Faux
@@ -10807,12 +10841,16 @@ x Il faut attendre les secours pour masser ⇄ Le témoin masse avant l’arriv�
 ~ Massage et ventilation d’un adulte : quelle alternance ?
 ~ Combien de compressions puis d’insufflations chez l’adulte ?
 ~ RCP de l’adulte : quel rythme entre massage et souffle ?
+~ Arrêt cardiaque de l’adulte à deux sauveteurs : quel cycle ?
+~ Après combien de compressions insuffle-t-on, et combien de fois ?
 
 @ r61-acr-ventil2
 = Vrai ou faux sur la ventilation pendant la réanimation ⇒ Compressions seules acceptables pour le témoin non formé
 ~ Souffler ou masser ? Vrai ou faux ?
 + Une fois intubé, on masse sans pause ⇄ Une fois intubé, on arrête de masser
 x On ventile avant tout chez l’adulte ⇄ On masse d’abord chez l’adulte
+~ Insufflations pendant un arrêt cardiaque : vrai ou faux ?
+~ RCP : faut-il ventiler ? Vrai ou faux ?
 
 @ r61-acr-voies
 = Échec de voie veineuse périphérique pendant la RCP : voie suivante ? ⇒ Voie intra-osseuse
@@ -14394,6 +14432,8 @@ x Les médicaments sont rarement en cause ⇄ Les médicaments sont souvent en c
 ~ Il a avalé des comprimés pour le cœur : vrai ou faux ?
 + Un ECG répété est nécessaire ⇄ Un seul ECG normal suffit
 x Un patient éveillé peut rentrer chez lui ⇄ Un patient éveillé peut s’effondrer plus tard
+~ Surdosage en bêta-bloquant ou digitalique : vrai ou faux ?
+~ Cardiotropes avalés : combien de temps surveiller ? Vrai ou faux ?
 
 @ r61-tox-s3-prv1
 = Prévention des intoxications de l’enfant : associe chaque risque à sa mesure. ⇒ Appariement
@@ -14790,6 +14830,8 @@ x La SpO2 baisse nettement ⇄ La SpO2 est faussement normale
 ~ Après une tentative de suicide : vrai ou faux ?
 + Le patient est rappelé après sa sortie ⇄ Le patient rappelle lui-même s’il le souhaite
 x Parler du suicide donne l’idée ⇄ Parler du suicide ne donne pas l’idée
+~ Intoxication volontaire : et après ? Vrai ou faux ?
+~ Suicidant : suivi et risque de récidive. Vrai ou faux ?
 
 @ r61-tricycliques
 = Mydriase, tachycardie, convulsions et QRS larges : quelle intoxication ? ⇒ Tricycliques
@@ -15357,6 +15399,8 @@ x Parler du suicide donne l’idée ⇄ Parler du suicide ne donne pas l’idée
 ~ Reconnaître une anaphylaxie : vrai ou faux ?
 + Elle commence en minutes à quelques heures ⇄ Elle commence après trois jours
 x Un œdème du visage isolé suffit au diagnostic ⇄ Il faut une atteinte respiratoire, circulatoire ou digestive associée
+~ Quand parler d’anaphylaxie ? Vrai ou faux ?
+~ Réaction allergique grave : quels critères ? Vrai ou faux ?
 
 @ lot-338-05
 = Facteurs de gravité d’une anaphylaxie ? ⇒ Asthme mal contrôlé ; Traitement bêtabloquant ; Atteinte laryngée ; Retard à l’adrénaline
@@ -16447,6 +16491,8 @@ x Le patient rejoint l’hôpital en bus ⇄ Le patient part avec le SMUR
 ~ Infarctus en France : vrai ou faux ?
 + Les femmes jeunes sont de plus en plus touchées ⇄ Les femmes jeunes sont de moins en moins touchées
 x Le tabac ne joue pas avant 50 ans ⇄ Le tabac est la première cause avant 50 ans
+~ SCA : fréquence et mortalité : vrai ou faux ?
+~ Qui fait un infarctus en France ? Vrai ou faux ?
 
 @ r61-sca2-physio
 = Associe chaque situation coronaire à son mécanisme. ⇒ Thrombus occlusif, non occlusif, sténose fixe
@@ -16992,6 +17038,8 @@ x Le tabac ne joue pas avant 50 ans ⇄ Le tabac est la première cause avant 50
 ~ Bras qui tombe, bouche de travers : vrai ou faux ?
 + L’heure du dernier moment normal est cruciale ⇄ L’heure de début n’a pas d’intérêt
 x On attend de voir si cela passe ⇄ On appelle même si cela passe
+~ Suspicion d’AVC : que faire ? Vrai ou faux ?
+~ AVC : chaque minute compte. Vrai ou faux ?
 
 @ r61-avc-thrombectomie
 = Occlusion d’une grosse artère intracrânienne : quel traitement endovasculaire ? ⇒ Thrombectomie mécanique
@@ -18360,6 +18408,8 @@ x Elle remplace le traitement de l’anévrisme ⇄ L’anévrisme doit être tr
 = Perte de connaissance brève, à début rapide, récupération spontanée complète : quel terme ? ⇒ Syncope
 ~ Il s’évanouit puis revient à lui, normal, en quelques secondes : quel mot ?
 ~ Perte de connaissance par manque de sang au cerveau : quel terme ?
+~ Perte de connaissance par hypoperfusion cérébrale globale : quel nom ?
+~ Différent de la crise d’épilepsie et du malaise : bref évanouissement, quel terme ?
 
 @ r61-syn-e-enc1
 = Crise épileptique inaugurale fébrile avec confusion : cause à éliminer ? ⇒ Méningo-encéphalite
@@ -18395,6 +18445,8 @@ x Elle remplace le traitement de l’anévrisme ⇄ L’anévrisme doit être tr
 = Examen complémentaire systématique devant toute syncope ? ⇒ ECG
 ~ Il a fait une syncope : quel examen pour tous ?
 ~ Quel examen simple ne manque jamais après une syncope ?
+~ Malaise avec chute, déjà récupéré : quel examen au lit pour tous ?
+~ Chercher un trouble conductif après syncope : par quel examen initial ?
 
 @ r61-syn-ecg-anomalies
 = Anomalies ECG qui orientent vers une syncope rythmique ? ⇒ BAV du 2e degré Mobitz 2 ; Bloc de branche bifasciculaire ; QT long ; Aspect de Brugada
@@ -18793,6 +18845,8 @@ x Il faut un pacemaker ⇄ Les conseils simples suffisent le plus souvent
 = Station debout prolongée, chaleur, nausées, sueurs puis perte de connaissance brève : diagnostic ? ⇒ Syncope vasovagale
 ~ Malaise dans une file d’attente en plein été, avec sueurs : quel diagnostic ?
 ~ Il pâlit, transpire puis tombe à la vue du sang : quel diagnostic ?
+~ Syncope la plus fréquente du sujet jeune : laquelle ?
+~ Debout longtemps à la chaleur, il s’effondre puis récupère vite : diagnostic ?
 
 @ r61-syn-w-avis-cardio
 = Syncope et avis spécialisé urgent : vrai ou faux ? ⇒ BAV de haut degré : avis cardiologique
@@ -19308,6 +19362,8 @@ x Un scanner cérébral est souvent utile ⇄ Le scanner cérébral est rarement
 ~ Désorienté depuis hier, tantôt mieux tantôt pire, inattentif : quel syndrome ?
 ~ Quel trouble de la conscience a toujours une cause organique ou toxique ?
 ~ Inversion du sommeil, perplexité, attention impossible : quel diagnostic ?
+~ Aîné agité la nuit, désorienté depuis deux jours : quel syndrome ?
+~ Delirium : quel est son nom français ?
 
 @ r61-cfs-enfant
 = Confusion chez l’enfant : vrai ou faux ? ⇒ Rechercher une intoxication, une méningo-encéphalite, une hypoglycémie, un traumatisme non accidentel
@@ -19651,6 +19707,8 @@ x La forme hypoactive a un meilleur pronostic ⇄ La forme hypoactive a un prono
 = Traitement à administrer avant tout soluté glucosé chez un alcoolique confus ? ⇒ Thiamine
 ~ Alcoolique confus à perfuser : quelle vitamine avant le sucre ?
 ~ Que faut-il injecter avant le glucosé chez un buveur dénutri ?
+~ Prévenir l’encéphalopathie de Gayet-Wernicke : que perfuser d’abord ?
+~ Vitamine B1 : quel est son autre nom ?
 
 @ r61-cfs-x-ur1
 = Confusion aiguë aux urgences : ordre des étapes ? ⇒ Fonctions vitales
@@ -21322,6 +21380,8 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 ~ Créatinine qui flambe : quelle image demander à tous ?
 ~ IRA : quel examen élimine un obstacle ?
 ~ Dilatation des cavités rénales : avec quel examen la chercher ?
+~ IRA : quel examen dit si les reins sont dilatés ?
+~ Obstacle, taille des reins : quel examen simple les montre ?
 
 @ r61-ira-bu
 = Examen urinaire simple qui oriente vers une IRA glomérulaire ? ⇒ Bandelette urinaire
@@ -22685,6 +22745,8 @@ x Tout abcès simple est hospitalisé ⇄ Un abcès simple se soigne en ambulato
 ~ Frissons puis plaque rouge chaude de la jambe : quelle maladie ?
 ~ Streptocoque et peau de la jambe : quel nom ?
 ~ Placard inflammatoire fébrile bien limité d’une jambe : diagnostic ?
+~ Dermohypodermite aiguë non nécrosante : quel autre nom ?
+~ Intertrigo, fièvre, jambe rouge et chaude : quel diagnostic ?
 
 @ r61-gjr-etio
 = Principales causes de grosse jambe rouge aiguë ? ⇒ Érysipèle ; Thrombose veineuse profonde ; Eczéma de contact ; Fasciite nécrosante
@@ -26708,3 +26770,768 @@ x La dilution est faible ⇄ La dilution est extrême
 = Terrains à risque d’infection grave des parties molles ? ⇒ Diabète ; Corticothérapie au long cours ; Toxicomanie intraveineuse ; Artériopathie
 ~ Quels patients font des infections cutanées graves ?
 ~ Infection des parties molles : quels terrains la rendent sévère ?
+
+@ r61-iatr-prevention-circuit
+= Mesures de prévention des dysfonctionnements du circuit du médicament ? ⇒ Prescription informatisée ; Conciliation médicamenteuse ; Règle des 5 B ; Double vérification des médicaments à haut risque
+~ Comment sécuriser le circuit du médicament ?
+~ Éviter les erreurs entre prescription et prise : quelles mesures ?
+
+@ lot-303-05
+= Indications de la recherche d’Helicobacter pylori ? ⇒ Ulcère gastroduodénal ; Lymphome du MALT ; Apparenté au premier degré d’un cancer gastrique ; Anémie ferriprive inexpliquée
+~ Helicobacter pylori : quand le chercher ?
+~ Quels patients tester pour H. pylori ?
+
+@ r61-estm-e3-hp1
+= Recherche de H. pylori : indications en dehors de l’ulcère ? ⇒ Anémie ferriprive inexpliquée ; Apparenté de cancer gastrique ; Lymphome du MALT
+~ Sans ulcère, quand chercher H. pylori ?
+~ H. pylori : quelles autres raisons de le dépister ?
+
+@ r61-mb-e3-fast1
+= Échographie FAST : épanchements recherchés ? ⇒ Péritonéal ; Péricardique ; Pleural
+~ FAST : où cherche-t-on du liquide ?
+~ Quels espaces explore la FAST ?
+
+@ r61-mb-x2-dec1
+= Traumatisé grave en salle de déchocage : bilan initial ? ⇒ Échographie FAST ; Radiographie du bassin ; Groupe et RAI
+~ Déchocage : quels examens d’emblée ?
+~ Polytraumatisé qui arrive : quel premier bilan ?
+
+@ r61-coma-tdm-engagement
+= Quels signes scanographiques témoignent d’un effet de masse ? ⇒ Déviation de la ligne médiane ; Compression d’un ventricule latéral ; Effacement des citernes de la base ; Effacement des sillons corticaux
+~ Scanner cérébral : à quoi voit-on un effet de masse ?
+~ Effet de masse intracrânien : quelles images ?
+
+@ lot-325-06
+= Médicaments les plus souvent en cause dans les hospitalisations iatrogènes ? ⇒ Anticoagulants ; Psychotropes ; Diurétiques ; Insuline et sulfamides ; AINS
+~ Quels médicaments envoient le plus à l’hôpital ?
+~ Hospitalisation pour effet indésirable : quelles classes ?
+
+@ r61-tnmd-prothese
+= Généralités sur les prothèses de membre ? ⇒ Remplace un segment absent ; Emboîture sur mesure ; Rééducation à la marche associée
+~ Prothèse de membre : que faut-il savoir ?
+~ Amputé appareillé : quelles affirmations sont justes ?
+
+@ lot-323-19
+= Quels éléments limitent la transposabilité d’un essai à vos patients ? ⇒ Exclusion des patients âgés polypathologiques ; Réalisation dans des centres experts ; Suivi plus intensif qu’en pratique courante ; Période de pré-inclusion excluant les non-observants
+~ Essai clinique : pourquoi vos patients peuvent-ils différer ?
+~ Validité externe : qu’est-ce qui la réduit ?
+
+@ lot-308-02
+= Facteurs de risque de l’adénocarcinome du pancréas ? ⇒ Tabac ; Pancréatite chronique ; Mutation BRCA2 ; Obésité
+~ Qui risque un cancer du pancréas ?
+~ Cancer pancréatique : quels facteurs de risque ?
+
+@ r61-mgn-k3-fdr1
+= Mort inattendue du nourrisson : facteurs de risque ? ⇒ Couchage en décubitus ventral ; Tabagisme maternel pendant la grossesse ; Petit poids de naissance
+~ MIN : qu’est-ce qui l’augmente ?
+~ Mort subite du bébé : quelles situations à risque ?
+
+@ lot-315-07
+= Quels examens réalise-t-on sur le myélogramme d’une leucémie aiguë ? ⇒ Cytologie ; Immunophénotypage ; Caryotype ; Biologie moléculaire
+~ Leucémie aiguë : que fait-on sur la moelle ponctionnée ?
+~ Moelle d’un leucémique : quelles techniques d’analyse ?
+
+@ r61-lam-d3-myel1
+= Leucémie aiguë : analyses réalisées sur le myélogramme ? ⇒ Immunophénotypage ; Caryotype ; Biologie moléculaire
+~ Ponction de moelle : quelles analyses pour classer une leucémie aiguë ?
+~ Classer une leucémie aiguë : quels tests sur la moelle ?
+
+@ r61-lam-n3-mye1
+= Leucémie aiguë : à quoi sert la ponction médullaire ? ⇒ Affirmer le diagnostic ; Préciser la lignée ; Caryotype pronostique ; Évaluer la réponse au traitement
+~ Que recherche-t-on dans la moelle d’une leucémie aiguë ?
+~ Leucémie aiguë suspectée : que renseigne le myélogramme ?
+
+@ r61-lam-x2-mye1
+= Myélogramme d’une leucémie aiguë : analyses ? ⇒ Cytométrie en flux ; Caryotype médullaire ; Biologie moléculaire
+~ Quels examens lance-t-on à partir d’un myélogramme leucémique ?
+~ Blastes dans la moelle : quelles analyses demander ?
+
+@ r61-mb-e3-dc1
+= Choc hémorragique traumatique : réanimation à l’arrivée ? ⇒ Acide tranexamique précoce ; Plasma et CGR à ratio proche ; Réchauffement
+~ Traumatisé exsangue : comment le réanimer ?
+~ Hémorragie traumatique massive : que perfuser ou administrer ?
+
+@ r61-ira-c3-ntia1
+= Néphrite tubulo-interstitielle aiguë : causes ? ⇒ Pyélonéphrite ; Leptospirose ; Sarcoïdose
+~ Rein : d’où vient une inflammation tubulo-interstitielle aiguë ?
+~ NTIA : à quoi est-elle due ?
+
+@ r61-ira-nta
+= Causes de nécrose tubulaire aiguë ? ⇒ Choc septique ; Rhabdomyolyse ; Aminosides ; Produit de contraste iodé
+~ Tubules rénaux nécrosés : pourquoi ?
+~ NTA : quelles étiologies ?
+
+@ r61-ira-u2-ntia1
+= Causes médicamenteuses classiques de NTIA immunoallergique ? ⇒ Bêtalactamines ; AINS ; Inhibiteurs de la pompe à protons ; Rifampicine
+~ NTIA allergique : quels médicaments ?
+~ Fièvre, éruption et créatinine en hausse : quels médicaments suspecter ?
+
+@ lot-323-04
+= Pourquoi réaliser des études de pharmaco-épidémiologie après la mise sur le marché ? ⇒ Détecter des effets indésirables rares ; Étudier des populations exclues des essais ; Décrire l’usage en vie réelle ; Repérer le mésusage
+~ Médicament déjà vendu : pourquoi l’étudier encore ?
+~ Après l’AMM, à quoi sert la pharmaco-épidémiologie ?
+
+@ r61-ebm-e3-pe1
+= Pharmaco-épidémiologie : types d’études utilisés ? ⇒ Cohortes sur bases médico-administratives ; Études cas-témoins ; Notifications de pharmacovigilance
+~ Étudier un médicament en vie réelle : quels schémas ?
+~ Pharmaco-épidémiologie : par quelles études ?
+
+@ r61-tcut-o-cbc1
+= Carcinome basocellulaire nodulaire : aspect ? ⇒ Nodule translucide ; Télangiectasies ; Ulcération centrale possible
+~ À quoi ressemble un carcinome basocellulaire nodulaire ?
+~ Basocellulaire nodulaire : quels traits cliniques ?
+
+@ r61-smdy-j3-eti1
+= Syndromes myélodysplasiques : causes ? ⇒ Inhibiteurs de topo-isomérase II ; Anémie de Fanconi ; Mutations germinales de GATA2
+~ Qu’est-ce qui provoque une myélodysplasie ?
+~ SMD : quelles origines toxiques ou génétiques ?
+
+@ r61-coma-a-mec1
+= Coma : lésions ou dysfonctions pouvant le provoquer ? ⇒ Substance réticulée du tronc ; Atteinte bihémisphérique diffuse
+~ Quelles atteintes cérébrales font perdre la vigilance ?
+~ Coma : où se situe la lésion ?
+
+@ r61-mye-e3-wal1
+= Maladie de Waldenström : manifestations possibles ? ⇒ Syndrome d’hyperviscosité ; Neuropathie anti-MAG ; Splénomégalie
+~ Waldenström : quels signes ou syndromes ?
+~ Lymphome avec IgM monoclonale : quelles manifestations ?
+
+@ r61-pmol-morsure-ttt
+= Prise en charge d’une morsure de chien à la main ? ⇒ Lavage abondant ; Amoxicilline-acide clavulanique ; Vérification du tétanos ; Évaluation du risque rabique
+~ Main mordue par un chien : que faire ?
+~ Morsure récente de la main : quels soins ?
+
+@ r61-mb-g3-emb1
+= Embolie graisseuse après fracture du fémur : signes ? ⇒ Hypoxémie ; Confusion ; Pétéchies axillaires
+~ Fémur cassé, puis détresse : quels signes d’embolie graisseuse ?
+~ Embolie graisseuse : comment se manifeste-t-elle ?
+
+@ lot-313-10
+= Diagnostics différentiels d’une tumeur germinale du testicule ? ⇒ Kyste de l’épididyme ; Hydrocèle ; Orchi-épididymite ; Kyste épidermoïde
+~ Masse scrotale : quoi d’autre qu’une tumeur germinale ?
+~ Quelles lésions imitent un cancer du testicule ?
+
+@ lot-324-05
+= Éléments d’une prescription favorisant l’observance ? ⇒ Expliquer le but du traitement ; Prévenir des effets indésirables ; Simplifier le schéma de prise ; Vérifier la compréhension
+~ Ordonnance : comment aider le patient à la suivre ?
+~ Prescrire pour être bien suivi : que faire ?
+
+@ lot-324-21
+= Principes pour personnaliser une prise en charge médicale ? ⇒ Décision médicale partagée ; Prise en compte des comorbidités ; Préférences du patient ; Fonction rénale
+~ Adapter un traitement à la personne : sur quoi s’appuyer ?
+~ Médecine personnalisée : de quoi tenir compte ?
+
+@ r61-etpo-a-arg1
+= Améliorer l’observance dès la prescription : leviers ? ⇒ Ordonnance claire ; Associations fixes ; Préférences du patient
+~ Au moment de prescrire, comment soutenir l’observance ?
+~ Rédiger une ordonnance facile à suivre : comment ?
+
+@ r61-etpo-e3-pers1
+= Décision médicale partagée : éléments ? ⇒ Présentation des options ; Recueil des préférences ; Délibération commune
+~ Décider avec le patient : quelles étapes ?
+~ En quoi consiste une décision partagée ?
+
+@ r61-etpo-y2-arg1
+= Prescription : facteurs favorisant l’observance ? ⇒ Prises quotidiennes réduites ; Préférences du patient ; Bénéfice expliqué
+~ Qu’est-ce qui aide un patient à suivre sa prescription ?
+~ Traitement bien suivi : grâce à quoi ?
+
+@ r61-etpo-o-aut1
+= Automédication : facteurs influençant le choix ? ⇒ Expérience antérieure ; Perception de la bénignité ; Accès aux soins ; Ordonnances antérieures
+~ Se soigner seul : qu’est-ce qui guide le choix ?
+~ Automédication : pourquoi y recourt-on ?
+
+@ lot-323-07
+= Quels facteurs augmentent l’effet placebo ? ⇒ Relation de confiance avec le soignant ; Administration par injection ; Prix élevé annoncé ; Symptôme subjectif comme la douleur
+~ Qu’est-ce qui renforce l’effet placebo ?
+~ Placebo : dans quelles conditions agit-il davantage ?
+
+@ r61-mb-y2-mal1
+= Fracture diaphysaire chez un enfant qui ne marche pas : bilan ? ⇒ Bilan squelettique complet ; Imagerie cérébrale ; Fond d’œil
+~ Nourrisson au fémur cassé : que rechercher ?
+~ Fracture chez un bébé : quels examens pour une maltraitance ?
+
+@ r61-mb-l-inh1
+= Syndrome d’inhalation de fumées : composantes ? ⇒ Brûlure thermique des voies aériennes ; Lésions chimiques bronchiques ; Intoxication au CO et aux cyanures
+~ Fumées inhalées : quelles atteintes ?
+~ Incendie : que provoquent les fumées sur l’organisme ?
+
+@ r61-hmen-complic-autres
+= Complications générales d’une hémorragie méningée grave ? ⇒ Hyponatrémie ; Cardiomyopathie de stress ; Œdème pulmonaire neurogénique ; Crises d’épilepsie
+~ Hémorragie méningée grave : quelles complications cardiaques, hydriques ou épileptiques ?
+~ Hémorragie méningée sévère : quelles autres complications ?
+
+@ edn-313-04-v58
+= Facteurs de risque des tumeurs germinales du testicule ? ⇒ Cryptorchidie ; Antécédent de tumeur controlatérale ; Antécédent familial au premier degré ; Infertilité
+~ Cancer du testicule : quels antécédents y exposent ?
+~ Tumeur germinale : quels hommes sont à risque ?
+
+@ lot-322-12
+= Quels principes guident le sevrage d’une benzodiazépine prise depuis des années ? ⇒ Décroissance progressive par paliers ; Durée de plusieurs semaines à mois ; Accompagnement psychologique ; Information sur le rebond d’insomnie
+~ Arrêter une benzodiazépine ancienne : comment ?
+~ Sevrage en benzodiazépine : quelles règles ?
+
+@ r61-mb-o-arr1
+= Polytraumatisé instable au déchocage : imagerie immédiate ? ⇒ Échographie FAST ; Radiographie thoracique ; Radiographie du bassin
+~ Polytraumatisé en choc : quelles images d’emblée ?
+~ Déchocage, patient instable : quels examens au lit ?
+
+@ r61-rau-a-phy1
+= Rétention aiguë d’urine : facteurs déclenchants ? ⇒ Anticholinergiques ; Stimulation alpha-adrénergique ; Stress post-opératoire
+~ Qu’est-ce qui déclenche une rétention d’urine ?
+~ Vessie soudain bloquée : quels facteurs ?
+
+@ r61-coma-l-eng2
+= Scanner cérébral : signes d’effet de masse ? ⇒ Déviation du septum pellucidum ; Dilatation du ventricule controlatéral ; Effacement des sillons
+~ Scanner : quelles images d’un cerveau repoussé ?
+~ Lésion expansive au scanner : quels retentissements ?
+
+@ r61-mb-e3-brul1
+= Brûlure étendue : complications des jours suivants ? ⇒ Infection ; Hypermétabolisme ; Dénutrition
+~ Grand brûlé : que craindre après les premiers jours ?
+~ Brûlure grave : quelles complications secondaires ?
+
+@ r61-iatr-a-epi1
+= Effets indésirables graves : classes les plus impliquées ? ⇒ Anticoagulants ; Benzodiazépines ; Antihypertenseurs
+~ Quelles classes causent le plus d’accidents médicamenteux ?
+~ Iatrogénie grave : quels médicaments en tête ?
+
+@ r61-tnmd-chaussage
+= Indications du chaussage orthopédique ? ⇒ Pied diabétique à risque élevé ; Déformations rhumatismales majeures ; Inégalité de longueur des membres
+~ Chaussures orthopédiques : pour qui ?
+~ Quand prescrire un chaussage orthopédique ?
+
+@ r61-tnmd-evaluation
+= Difficultés d’évaluation des thérapeutiques non médicamenteuses ? ⇒ Double aveugle souvent impossible ; Effet opérateur ; Interventions complexes
+~ Traitement sans médicament : pourquoi est-il dur à évaluer ?
+~ Évaluer la rééducation par un essai : quels obstacles ?
+
+@ r61-tnmd-fauteuil
+= Modalités de prescription d’un fauteuil roulant ? ⇒ Manuel ou électrique précisé ; Location ou achat ; Essai et évaluation avant l’électrique
+~ Ordonnance de fauteuil roulant : que préciser ?
+~ Fauteuil roulant : comment le prescrire ?
+
+@ r61-ebm-l-ext1
+= Essai thérapeutique : limites de la transposabilité ? ⇒ Exclusion des insuffisants rénaux ; Traitement de référence différent ; Durée de suivi courte
+~ Essai clinique : pourquoi ses résultats peuvent-ils mal s’appliquer ?
+~ Extrapoler un essai : quels obstacles ?
+
+@ r61-ttes-a-and1
+= Cancer du testicule : volet andrologique avant traitement ? ⇒ Autoconservation de sperme ; Dosage de testostérone ; Spermogramme
+~ Homme avec cancer du testicule : que faire pour la fertilité ?
+~ Avant orchidectomie : quelles précautions andrologiques ?
+
+@ r61-tcut-o-cec1
+= Lésion ulcéro-bourgeonnante indurée de la lèvre inférieure : conduite ? ⇒ Biopsie ; Palpation des aires cervicales ; Bilan d’extension selon le risque
+~ Ulcération indurée de la lèvre : que faire ?
+~ Lésion suspecte de la lèvre inférieure : quelle démarche ?
+
+@ r61-iatr-o-cf2
+= Contrefaçon de médicaments : risques et classes ciblées ? ⇒ Résistances aux anti-infectieux ; Retard au diagnostic ; Dysfonction érectile ; Stéroïdes anabolisants
+~ Faux médicaments : quelles conséquences et quelles cibles ?
+~ Contrefaçon médicamenteuse : que faut-il savoir ?
+
+@ r61-estm-differentiels
+= Diagnostics différentiels d’un adénocarcinome gastrique ? ⇒ Ulcère gastrique bénin ; Lymphome gastrique ; Tumeur stromale ; Maladie de Ménétrier
+~ Lésion gastrique suspecte : quoi d’autre qu’un adénocarcinome ?
+~ Quelles maladies imitent un cancer de l’estomac ?
+
+@ r61-etpo-k3-com1
+= Évaluer l’observance : techniques adaptées ? ⇒ Questions ouvertes ; Reformulation ; Données de délivrance en pharmacie
+~ Savoir si le traitement est pris : comment ?
+~ Observance : quels moyens pour l’apprécier ?
+
+@ r61-etpo-n3-com1
+= Évaluer l’observance : techniques de communication adaptées ? ⇒ Questions ouvertes ; Normaliser l’oubli ; Écoute active ; Entretien motivationnel
+~ Parler de l’observance sans juger : comment ?
+~ Comment aborder les oublis de comprimés ?
+
+@ lot-314-06
+= Rôles de la résection transurétrale de vessie ? ⇒ Diagnostic histologique ; Stadification avec muscle présent ; Traitement des TVNIM
+~ RTUV : à quoi sert-elle ?
+~ Tumeur de vessie : pourquoi résecter par voie endoscopique ?
+
+@ lot-324-08
+= Conséquences possibles de la malobservance ? ⇒ Échec thérapeutique ; Sélection de résistances ; Effet rebond à l’arrêt brutal ; Escalade thérapeutique injustifiée
+~ Traitement mal pris : quelles conséquences ?
+~ Ne pas suivre son ordonnance : que risque-t-on ?
+
+@ r61-etpo-a-mal1
+= Malobservance : formes possibles ? ⇒ Prises irrégulières ; Modification des doses ; Règles hygiéno-diététiques négligées
+~ Malobservance : comment se présente-t-elle ?
+~ Quelles façons de mal suivre un traitement ?
+
+@ r61-ssex-prehospitalier
+= Gestes de sauveteur face à un blessé hémorragique en tuerie de masse ? ⇒ Garrot sur hémorragie de membre ; Compression directe ; Protection contre l’hypothermie
+~ Attentat, blessé qui saigne : que faire ?
+~ Hémorragie sur les lieux d’une tuerie : quels gestes ?
+
+@ r61-ssex-y2-pre1
+= Médecin témoin d’une catastrophe : conduite ? ⇒ Se signaler aux secours ; Gestes de sauvetage ; Arrêt des hémorragies
+~ Médecin présent sur une catastrophe : que faire ?
+~ Catastrophe sous vos yeux : quelle conduite ?
+
+@ r61-avc-prev
+= Infarctus cérébral athéromateux : quelle prévention secondaire ? ⇒ Antiagrégant plaquettaire ; Statine ; Contrôle tensionnel ; Arrêt du tabac
+~ Après un AVC d’origine athéromateuse : que prescrire ?
+~ Éviter une récidive d’infarctus cérébral athéromateux : comment ?
+
+@ r61-tfac-t-nez1
+= Fracture des os nasaux : critères de gravité ? ⇒ Hématome de cloison ; Épistaxis abondante ; Rhinorrhée claire
+~ Nez fracturé : quand s’inquiéter ?
+~ Fracture nasale : quels signes graves ?
+
+@ r61-presc-i-dpc1
+= Information fiable sur le médicament : sources ? ⇒ Avis de la Commission de la transparence ; Résumés des caractéristiques du produit ; Recommandations des sociétés savantes ; Recommandations de la HAS
+~ Médicament : où lire une information sûre ?
+~ S’informer sur un médicament : quelles sources fiables ?
+
+@ r61-ttes-k3-fdr1
+= Homme jeune : terrains exposant au cancer du testicule ? ⇒ Cryptorchidie ; Antécédent familial au premier degré ; Dysgénésie gonadique
+~ Quels hommes jeunes surveiller pour un cancer testiculaire ?
+~ Tumeur du testicule : quels facteurs prédisposants ?
+
+@ r61-ebm-a-phe1
+= Essais avant AMM : limites justifiant la pharmaco-épidémiologie ? ⇒ Durée courte ; Sujets âgés exclus ; Femmes enceintes exclues
+~ Que ne montrent pas les essais avant AMM ?
+~ Essais précoces : quelles limites justifient une surveillance ultérieure ?
+
+@ r61-etpo-a-etp1
+= Éducation thérapeutique : compétences visées ? ⇒ Soulager ses symptômes ; Gestes techniques ; Compétences de sécurité
+~ ETP : que doit savoir faire le patient ?
+~ Éduquer un patient : quelles compétences lui transmettre ?
+
+@ r61-tovr-malin
+= Signes échographiques évocateurs de malignité ovarienne ? ⇒ Végétations endokystiques ; Ascite ; Vascularisation centrale abondante
+~ Ovaire suspect : que voit l’échographie ?
+~ Masse ovarienne : quels signes échographiques font craindre un cancer ?
+
+@ r61-ssex-nrbc
+= Mesures de protection face à une victime contaminée chimique ? ⇒ Déshabillage de la victime ; Décontamination avant l’hôpital ; Équipement de protection respiratoire
+~ Victime couverte de produit chimique : que faire ?
+~ Risque chimique : comment protéger victimes et soignants ?
+
+@ r61-etpo-a-per1
+= Personnaliser une prise en charge : éléments à intégrer ? ⇒ Données de la science ; Expertise clinique ; Contexte social
+~ Adapter les soins à un patient : que considérer ?
+~ Soins personnalisés : sur quels éléments ?
+
+@ r61-tpan-e3-gen1
+= Adénocarcinome du pancréas : situations prédisposantes ? ⇒ Mutation BRCA2 ; TIPMP ; Pancréatite chronique
+~ Cancer du pancréas : quels terrains le favorisent ?
+~ Quels patients surveiller pour un cancer pancréatique ?
+
+@ r61-tpan-l-epi1
+= Pancréas : facteurs de risque génétiques et toxiques ? ⇒ Tabac ; Mutation BRCA2 ; Mélanome familial CDKN2A
+~ Cancer du pancréas : quels gènes et quel toxique ?
+~ Prédisposition au cancer pancréatique : quels facteurs ?
+
+@ r61-ssex-a-def1
+= Situation sanitaire exceptionnelle : caractéristiques ? ⇒ Inadéquation besoins-moyens ; Organisation spécifique ; Origine indifférente
+~ SSE : comment la définir ?
+~ Quels traits font une situation sanitaire exceptionnelle ?
+
+@ r61-ssex-a-def2
+= Situations sanitaires exceptionnelles : exemples ? ⇒ Accident collectif ; Afflux massif de blessés ; Épidémie
+~ SSE : quels événements citer ?
+~ Quels événements dépassent les soins courants ?
+
+@ r61-etpo-e3-obs1
+= Non-observance : facteurs liés au traitement ? ⇒ Nombre de prises élevé ; Effets indésirables ; Coût
+~ Médicament mal suivi : qu’a-t-il de gênant ?
+~ Quelles caractéristiques d’un traitement découragent le patient ?
+
+@ r61-mgn-i-enq1
+= Malaise grave du nourrisson : examens orientés ? ⇒ ECG ; Fond d’œil si suspicion de maltraitance ; Glycémie et bilan métabolique ; pH-métrie ou polygraphie selon le contexte
+~ Nourrisson après un malaise grave : quels examens ?
+~ Malaise du bébé : que demander selon le contexte ?
+
+@ r61-smdy-m-eti1
+= Étiologies des syndromes myélodysplasiques ? ⇒ Âge ; Chimiothérapie antérieure ; Radiothérapie ; Benzène
+~ SMD : quels facteurs les favorisent ?
+~ Pourquoi développe-t-on une myélodysplasie ?
+
+@ r61-presc-o-smr2
+= Service médical rendu : critères ? ⇒ Gravité de la maladie ; Efficacité et effets indésirables ; Intérêt de santé publique ; Alternatives disponibles
+~ SMR : sur quoi est-il jugé ?
+~ Comment la HAS fixe-t-elle le SMR ?
+
+@ r61-estm-e3-his1
+= Adénocarcinome gastrique : facteurs de risque ? ⇒ Helicobacter pylori ; Maladie de Biermer ; Alimentation salée
+~ Cancer de l’estomac : qui est à risque ?
+~ Qu’est-ce qui favorise un cancer gastrique ?
+
+@ lot-306-06
+= Indications de la cœlioscopie devant une tumeur ovarienne ? ⇒ Kyste organique persistant ; Suspicion de torsion d’annexe ; Évaluation d’une carcinose
+~ Tumeur de l’ovaire : quand faire une cœlioscopie ?
+~ Masse ovarienne : quelles raisons d’opérer par cœlioscopie ?
+
+@ r61-estm-a-car2
+= Cancer gastrique : lésions prédisposantes ? ⇒ Maladie de Biermer ; Moignon de gastrectomie ; Maladie de Ménétrier
+~ Estomac : quelles lésions dégénèrent en cancer ?
+~ Quels états précancéreux de l’estomac ?
+
+@ r61-estm-a-his2
+= Estomac : tumeurs malignes plus rares que l’adénocarcinome ? ⇒ Lymphome ; GIST ; Tumeur neuroendocrine
+~ Cancers de l’estomac : lesquels ne sont pas des adénocarcinomes ?
+~ Tumeur gastrique maligne rare : quels types ?
+
+@ r61-dtp-d-int2
+= Inhibiteurs du CYP3A4 ? ⇒ Clarithromycine ; Kétoconazole ; Ritonavir
+~ CYP3A4 : quels médicaments le bloquent ?
+~ Quels médicaments freinent le CYP3A4 ?
+
+@ lot-323-16
+= Dans quelles situations un essai sans double insu reste-t-il acceptable ? ⇒ Comparaison d’une chirurgie et d’un médicament ; Critère de jugement objectif comme la mortalité ; Évaluation par un comité aveugle
+~ Essai en ouvert : quand est-ce acceptable ?
+~ Quand peut-on se passer du double insu ?
+
+@ r61-ebm-y2-ins1
+= Essai : situations justifiant l’absence de double insu ? ⇒ Comparaison chirurgie-médicament ; Effets indésirables caractéristiques ; Schémas d’administration différents
+~ Pourquoi certains essais ne sont-ils pas en double insu ?
+~ Double insu impossible : dans quels cas ?
+
+@ lot-314-02
+= Facteurs de risque des tumeurs de vessie ? ⇒ Tabagisme ; Amines aromatiques ; Cyclophosphamide
+~ Cancer de vessie : qu’est-ce qui le favorise ?
+~ Tumeur vésicale : quels toxiques ?
+
+@ lot-306-08
+= Apports de l’anatomopathologie d’une tumeur ovarienne ? ⇒ Diagnostic de certitude ; Type et grade histologiques ; Indication de recherche BRCA
+~ Tumeur ovarienne : que dit l’anatomopathologiste ?
+~ Analyser une tumeur de l’ovaire : pour savoir quoi ?
+
+@ r61-tves-i-his2
+= Carcinome épidermoïde de vessie : facteurs favorisants ? ⇒ Bilharziose urinaire ; Sondage chronique ; Lithiase vésicale ; Infections urinaires chroniques
+~ Cancer épidermoïde de vessie : quelles irritations chroniques ?
+~ Vessie : qu’est-ce qui favorise un carcinome épidermoïde ?
+
+@ r61-mb-t-dcs2
+= Polytraumatisé : triade létale ? ⇒ Hypothermie ; Acidose ; Coagulopathie
+~ Triade létale : de quoi se compose-t-elle ?
+~ Traumatisé exsangue : quels trois éléments s’aggravent mutuellement ?
+
+@ r61-ssex-planblanc
+= Mesures d’un plan blanc hospitalier ? ⇒ Activation d’une cellule de crise ; Rappel du personnel ; Déprogrammation des activités non urgentes
+~ Plan blanc : que déclenche-t-on ?
+~ Afflux de blessés à l’hôpital : quelles mesures d’organisation ?
+
+@ r61-mb-l-acsos1
+= Traumatisme crânien : agressions secondaires à prévenir ? ⇒ Hypotension ; Hypoxémie ; Hyperthermie
+~ Cerveau traumatisé : quelles agressions éviter ?
+~ ACSOS : lesquelles prévenir ?
+
+@ r61-mb-l-bru1
+= Brûlure étendue : complications ? ⇒ Hypovolémie ; Infections ; Hypermétabolisme
+~ Grand brûlé : quelles complications ?
+~ Brûlure de grande surface : que craindre ?
+
+@ r61-ssex-entrainement
+= Comment se préparer et apprendre d’une SSE ? ⇒ Exercices de simulation réguliers ; Retour d’expérience écrit ; Débriefing des équipes
+~ Se préparer à une crise sanitaire : comment ?
+~ SSE : comment un hôpital progresse-t-il ?
+
+@ r61-mye-i-wal1
+= Maladie de Waldenström : caractéristiques ? ⇒ Lymphome lymphoplasmocytaire ; IgM monoclonale ; Mutation MYD88 L265P ; Infiltration médullaire
+~ Waldenström : que faut-il savoir ?
+~ Maladie de Waldenström : quels traits la définissent ?
+
+@ lot-324-13
+= Techniques de communication pour évaluer l’observance ? ⇒ Questions ouvertes ; Normaliser l’oubli ; Reformulation ; Questionnaire de Girerd
+~ Observance : quelles questions ou attitudes ?
+~ Faire parler un patient de ses prises : comment ?
+
+@ r61-etpo-l-com1
+= Observance : comment la faire dire ? ⇒ Question ouverte sur la prise ; Données de délivrance en pharmacie ; Normaliser les oublis
+~ Savoir si un patient prend ses médicaments : par quoi ?
+~ Observance : quels moyens de la révéler ?
+
+@ r61-tnmd-prescription
+= Éléments d’une prescription d’orthèse ? ⇒ Type et segment concerné ; Série ou sur mesure ; Durée et horaires de port
+~ Prescrire une orthèse : que préciser ?
+~ Ordonnance d’orthèse : quelles mentions ?
+
+@ r61-ttes-a-fdr1
+= Tumeur germinale du testicule : facteurs de risque ? ⇒ Cryptorchidie même opérée ; Antécédent controlatéral ; Infertilité
+~ Testicule : qu’est-ce qui prédispose au cancer ?
+~ Quels antécédents exposent à une tumeur germinale ?
+
+@ lot-314-04
+= Professions exposant au cancer de vessie ? ⇒ Industrie des colorants ; Industrie du caoutchouc ; Exposition aux goudrons
+~ Cancer de vessie : quels métiers exposés ?
+~ Tumeur vésicale professionnelle : dans quelles industries ?
+
+@ r61-tovr-a-ima2
+= Masse ovarienne : signes échographiques suspects ? ⇒ Tumeur solide irrégulière ; Multiloculaire solide > 10 cm ; Ascite
+~ Kyste ou tumeur maligne de l’ovaire : quels signes à l’échographie ?
+~ Échographie ovarienne : qu’est-ce qui inquiète ?
+
+@ r61-lam-m-mye1
+= Leucémie aiguë : apports du myélogramme ? ⇒ Affirme le diagnostic ; Immunophénotypage ; Caryotype ; Biologie moléculaire
+~ À quoi sert le myélogramme dans une leucémie aiguë ?
+~ Leucémie aiguë : que fournit la ponction de moelle ?
+
+@ r61-dtp-i-sev1
+= Sevrage médicamenteux : indications ? ⇒ Usage prolongé non justifié ; Médicament inapproprié chez le sujet âgé ; Addiction ; Effets indésirables
+~ Quand arrêter un médicament progressivement ?
+~ Déprescrire : dans quelles situations ?
+
+@ r61-etpo-c-mof2
+= Automédication : rôle du médecin en consultation ? ⇒ Interroger sur les prises sans ordonnance ; Informer sur les risques
+~ Patient qui s’automédique : que fait le médecin ?
+~ Automédication : comment l’aborder en consultation ?
+
+@ r61-etpo-a-epi2
+= Non-observance : conséquences en santé publique ? ⇒ Hospitalisations évitables ; Échecs thérapeutiques ; Escalade de prescriptions
+~ Traitements mal suivis : quel coût pour la société ?
+~ Mauvaise observance : quels effets collectifs ?
+
+@ r61-estm-a-epi2
+= Cancer gastrique distal : causes de la baisse d’incidence ? ⇒ Recul d’Helicobacter pylori ; Réfrigération des aliments
+~ Pourquoi le cancer de l’antre gastrique recule-t-il ?
+~ Cancer gastrique distal en baisse : grâce à quoi ?
+
+@ lot-306-03
+= Épidémiologie du cancer de l’ovaire en France ? ⇒ 75 % découverts à un stade avancé ; Survie à 5 ans < 50 % ; Pas de dépistage organisé
+~ Cancer de l’ovaire : quels chiffres français ?
+~ Que sait-on de la fréquence et du pronostic du cancer ovarien ?
+
+@ r61-tnmd-l-ort2
+= Orthèse : objectifs possibles ? ⇒ Stabiliser un segment ; Corriger une déformation ; Assister un mouvement
+~ À quoi sert une orthèse ?
+~ Orthèse : pour obtenir quoi ?
+
+@ lot-306-09
+= Bon usage du CA 125 dans les tumeurs ovariennes ? ⇒ Suivi de la réponse au traitement ; Élevé aussi dans l’endométriose ; Élevé dans les épanchements
+~ CA 125 : comment bien l’utiliser ?
+~ CA 125 et ovaire : quelles affirmations sont justes ?
+
+@ r61-mint-risques
+= Risques des thérapies complémentaires ? ⇒ Retard au traitement efficace ; Interaction du millepertuis ; Dérives sectaires
+~ Médecines complémentaires : quels dangers ?
+~ Thérapies complémentaires : que peut-il arriver de fâcheux ?
+
+@ r61-tnmd-c-app1
+= Dispositifs du petit appareillage, prescriptibles par tout médecin ? ⇒ Ceinture lombaire ; Orthèses plantaires
+~ Petit appareillage : que peut prescrire tout médecin ?
+~ Quels appareillages prescrire sans être spécialiste ?
+
+@ r61-tnmd-cure
+= Définition et modalités d’une cure thermale ? ⇒ Eaux minérales en station agréée ; 18 jours de soins ; Prescription avec orientation
+~ Cure thermale : en quoi consiste-t-elle ?
+~ Prescrire une cure thermale : que faut-il savoir ?
+
+@ r61-tnmd-remboursement
+= Aspects réglementaires du remboursement des dispositifs médicaux ? ⇒ Inscription à la LPPR ; Avis de la CNEDiMTS ; Matériovigilance par l’ANSM
+~ Dispositif médical remboursé : quelles règles ?
+~ Comment un dispositif médical est-il pris en charge ?
+
+@ r61-ssex-c-ent1
+= Préparation des soignants aux situations sanitaires exceptionnelles ? ⇒ AFGSU spécialisée ; Exercices testant le plan blanc ; Soutien psychologique des soignants
+~ Former les soignants aux catastrophes : comment ?
+~ Soignants et SSE : quelles préparations ?
+
+@ edn-306-04-v58
+= Physiopathologie des carcinomes séreux de haut grade ? ⇒ Origine dans la trompe fréquente ; Mutation TP53 quasi constante ; Extension péritonéale
+~ Cancer séreux de l’ovaire : comment naît-il ?
+~ Carcinome séreux de haut grade : quelles origines ?
+
+@ r61-tves-a-pro1
+= Cancer de vessie : expositions professionnelles ? ⇒ Amines aromatiques ; HAP ; Teintures anciennes
+~ Quels produits du travail causent un cancer de vessie ?
+~ Vessie : quels cancérogènes professionnels ?
+
+@ r61-mint-acupuncture
+= Ce que l’on sait de l’acupuncture ? ⇒ Effet sur les nausées postopératoires ; Effet placebo difficile à séparer ; Risques rares mais réels
+~ Acupuncture : que prouvent les études ?
+~ Acupuncture : quelles affirmations sont justes ?
+
+@ r61-mint-hypnose
+= Indications de l’hypnose étayées par l’évaluation ? ⇒ Gestes douloureux et anesthésie ; Syndrome de l’intestin irritable ; Réduction des sédatifs
+~ Hypnose : pour quoi est-elle efficace ?
+~ Quand proposer l’hypnose ?
+
+@ r61-tves-a-cis1
+= Carcinome in situ vésical : caractéristiques ? ⇒ Lésion plane ; Cytologie urinaire positive ; Haut grade
+~ CIS de la vessie : quels traits ?
+~ Carcinome in situ de vessie : que faut-il savoir ?
+
+@ lot-302-11
+= Associe chaque lettre de la règle ABCDE au critère de mélanome. ⇒ Asymétrie, Bords, Couleur, Diamètre, Évolution
+~ Mélanome : que signifie chaque lettre d’ABCDE ?
+~ À quel critère correspond chaque lettre d’ABCDE ?
+
+@ lot-322-02
+= Associez chaque médicament à sa restriction pédiatrique. ⇒ Codéine → contre-indiquée avant 12 ans
+~ Enfant : quelle précaution pour chaque médicament ?
+~ Reliez le médicament à sa limite chez l’enfant.
+
+@ r61-tox-f3-ant1
+= Intoxication et antidote : appariez. ⇒ Appariement
+~ Quel antidote pour quelle intoxication ?
+~ Toxiques : reliez produit et antidote.
+
+@ r61-tox-l3-ant1
+= Associer chaque intoxication à son antidote ou traitement ⇒ Appariement
+~ Intoxications : quel traitement pour chacune ?
+~ Reliez le toxique à ce que l’on administre.
+
+@ r61-tox-o3-psy1
+= Associer chaque intoxication à son traitement spécifique ⇒ Appariement
+~ Intoxications médicamenteuses : quel traitement propre à chacune ?
+~ Surdosage : quel traitement spécifique ?
+
+@ r61-lam-z2-med1
+= Associer chaque complication de leucémie aiguë à son mécanisme. ⇒ Appariement
+~ Leucémie aiguë : pourquoi survient chaque complication ?
+~ Reliez complication leucémique et mécanisme.
+
+@ r61-acr-d3-flow1
+= Période d’arrêt cardiaque et définition : appariez. ⇒ Appariement
+~ No-flow et low-flow : que mesurent-ils ?
+~ Arrêt cardiaque : quel nom pour chaque période ?
+
+@ r61-sca2-coro
+= Associe chaque situation à l’examen coronaire adapté. ⇒ Coronarographie : diagnostic et traitement ; coroscanner : exclusion
+~ Suspicion coronaire : quel examen selon la situation ?
+~ Coronaires : quel examen pour quel patient ?
+
+@ r61-tos-n3-rad1
+= Associer chaque signe radiologique au caractère de la tumeur osseuse ⇒ Appariement
+~ Tumeur osseuse : signe bénin ou malin ?
+~ Radiographie : que dit chaque signe sur la tumeur ?
+
+@ lot-320-05
+= Associez chaque lettre de CRAB à son atteinte. ⇒ C → hypercalcémie
+~ CRAB : que désigne chaque lettre ?
+~ Myélome : quelle atteinte derrière chaque lettre ?
+
+@ r61-mb-f3-bru1
+= Règle des 9 de Wallace chez l’adulte : appariez. ⇒ Appariement
+~ Wallace : combien de % pour chaque région ?
+~ Brûlure de l’adulte : quelle part du corps par région ?
+
+@ r61-mb-n3-surf1
+= Associer chaque région à sa part de surface corporelle (adulte) ⇒ Appariement
+~ Surface brûlée : combien vaut chaque région ?
+~ Règle des 9 : reliez région et pourcentage.
+
+@ r61-mb-o3-vit1
+= Associer chaque élément à sa catégorie dans les critères de gravité ⇒ Appariement
+~ Critères de Vittel : dans quelle catégorie ranger chaque élément ?
+~ Traumatisé grave : de quel type est chaque critère ?
+
+@ lot-322-10
+= Associez chaque apport à la durée de jeûne avant une anesthésie programmée. ⇒ Liquides clairs → 2 heures
+~ Avant une anesthésie : combien d’heures de jeûne ?
+~ Jeûne préopératoire : quelle durée selon l’apport ?
+
+@ r61-coma-g3-gcs1
+= Réponse motrice et cotation du Glasgow : appariez. ⇒ Appariement
+~ Glasgow moteur : quelle note pour chaque réponse ?
+~ Réponse motrice : combien de points ?
+
+@ r61-coma-m3-neu1
+= Associer chaque signe du coma à sa signification ⇒ Appariement
+~ Comateux : que signifie chaque signe ?
+~ Coma : reliez le signe neurologique à son sens.
+
+@ r61-coma-s2-gcs1
+= Associer chaque réponse motrice à son score de Glasgow. ⇒ Appariement
+~ Score moteur de Glasgow : combien pour chaque réponse ?
+~ Coma : cotez chaque réponse motrice.
+
+@ r61-mb-d3-sauv1
+= Situation traumatique et geste de sauvetage : appariez. ⇒ Appariement
+~ Traumatisé : quel geste sauve dans chaque situation ?
+~ Lésion menaçante : quel geste immédiat ?
+
+@ r61-mb-o3-hem1
+= Associer chaque situation de choc hémorragique à la technique d’hémostase ⇒ Appariement
+~ Hémorragie traumatique : comment arrêter chacune ?
+~ Saignement : quelle technique selon le siège ?
+
+@ lot-324-06
+= Associez chaque notion à sa définition. ⇒ Observance → conformité aux prescriptions
+~ Observance, concordance, alliance : quelle nuance ?
+~ Suivi du traitement : que signifie chaque mot ?
+
+@ lot-338-10
+= Associe chaque atteinte respiratoire à son traitement complémentaire. ⇒ Bronchospasme : salbutamol ; œdème laryngé : adrénaline nébulisée ; asphyxie : intubation
+~ Anaphylaxie respiratoire : que donner après l’adrénaline ?
+~ Bronches ou larynx : quel traitement ajouter ?
+
+@ r61-anaph-d3-resp1
+= Atteinte respiratoire anaphylactique et traitement complémentaire : appariez. ⇒ Appariement
+~ Choc allergique et respiration : quel traitement ajouter ?
+~ Anaphylaxie : quel complément selon la gêne respiratoire ?
+
+@ lot-325-02
+= Enjeux du risque iatrogène : vrai ou faux ? ⇒ Cause fréquente d’hospitalisation, surtout chez le sujet âgé, souvent évitable
+~ Accidents dus aux médicaments en France : vrai ou faux ?
+~ Pourquoi s’intéresser à la iatrogénie ? Vrai ou faux ?
+
+@ lot-324-11
+= Vrai ou faux sur les comportements de non-observance ? ⇒ Un patient peut avoir plusieurs comportements
+~ Patients qui ne prennent pas leur traitement : vrai ou faux ?
+~ Non-observance : qui, comment ? Vrai ou faux ?
+
+@ lot-302-12
+= Pronostic du mélanome : vrai ou faux ? ⇒ Breslow principal facteur, ulcération, ganglion sentinelle si > 0,8 mm
+~ Mélanome : qu’est-ce qui prédit l’évolution ? Vrai ou faux ?
+~ Breslow, ulcération et survie : vrai ou faux ?
+
+@ r61-acr-dae
+= Vrai ou faux sur l’utilisation d’un défibrillateur ⇒ Ne pas toucher la victime pendant l’analyse
+~ Se servir d’un DAE : vrai ou faux ?
+~ Défibrillateur automatique : que faire ? Vrai ou faux ?
+
+@ lot-323-02
+= Évaluation d’une thérapeutique, médicamenteuse ou non : vrai ou faux ? ⇒ Essai randomisé contrôlé, même exigence
+~ Prouver qu’un traitement marche : vrai ou faux ?
+~ Évaluer un médicament ou une rééducation : vrai ou faux ?
+
+@ lot-301-11
+= Polypose adénomateuse familiale : vrai ou faux ? ⇒ Mutation APC autosomique dominante, centaines d’adénomes, colectomie prophylactique
+~ PAF : gène APC et côlon. Vrai ou faux ?
+~ Des centaines de polypes à l’adolescence : vrai ou faux ?
+
+@ r61-tf2-morsure-decl
+= Morsure de chien : vrai ou faux ? ⇒ Déclaration en mairie et surveillance vétérinaire du chien
+~ Mordu par un chien : que déclarer ? Vrai ou faux ?
+~ Chien mordeur et rage : vrai ou faux ?
+
+@ lot-302-06
+= Pronostic des carcinomes cutanés : vrai ou faux ? ⇒ CBC : récidive locale, pas de métastase ; CE : métastases dans quelques %
+~ Basocellulaire ou épidermoïde : quel avenir ? Vrai ou faux ?
+~ Carcinome de la peau : métastases et guérison. Vrai ou faux ?
+
+@ r61-estm-gastroscopie
+= Gastroscopie avec biopsies : vrai ou faux ? ⇒ Jeûne préalable, rétrovision du cardia
+~ Fibroscopie de l’estomac : vrai ou faux ?
+~ Cancer gastrique : comment biopsier ? Vrai ou faux ?
+
+@ r61-tf2-condyle-ankylose
+= Fracture du condyle chez l’enfant : vrai ou faux ? ⇒ Risque d’ankylose temporo-mandibulaire et de trouble de croissance
+~ Enfant tombé sur le menton : vrai ou faux ?
+~ Condyle mandibulaire cassé avant la puberté : vrai ou faux ?
+
+@ r61-pe-sflt
+= Rapport sFlt-1/PlGF : vrai ou faux ? ⇒ Valeur basse : exclut la pré-éclampsie à 1 semaine
+~ Rapport de deux marqueurs de prééclampsie : vrai ou faux ?
+~ Dosage de sFlt-1 et PlGF : vrai ou faux ?
+
+@ lot-338-09
+= Adrénaline IV dans l’anaphylaxie : vrai ou faux ? ⇒ Titration par bolus de 0,05 à 0,1 mg ou perfusion, sous monitorage ; 1 mg si arrêt
+~ Choc anaphylactique : adrénaline dans la veine ? Vrai ou faux ?
+~ Voie IV de l’adrénaline : vrai ou faux ?
+
+@ lot-301-08
+= Épidémiologie du cancer colorectal en France : vrai ou faux ? ⇒ ≈ 47 000 cas par an, 2e cause de décès par cancer, rectum ≈ un tiers
+~ Cancer du côlon : chiffres français. Vrai ou faux ?
+~ Fréquence du cancer colorectal : vrai ou faux ?
+
+@ lot-318-06
+= Vrai ou faux sur le traitement de la LLC ? ⇒ Pas de traitement au stade A
+~ LLC : quand et comment traiter ? Vrai ou faux ?
+~ Leucémie lymphoïde chronique : traiter ou surveiller ? Vrai ou faux ?

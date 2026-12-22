@@ -300,6 +300,8 @@ x Un enfant qui va mieux peut rentrer sans avis ⇄ Un syndrome de pénétration
 ~ « Je manque d’air » : quel symptôme en termes médicaux ?
 ~ Quel symptôme cote-t-on avec l’échelle mMRC ?
 ~ Respirer devient pénible et conscient : comment dit-on ?
+~ Essoufflement : quel mot médical ?
+~ NYHA et mMRC classent quel symptôme ?
 
 @ r61-dysp-e-ct1
 = Dyspnée chronique, suspicion de pneumopathie interstitielle : scanner ? ⇒ Sans injection, haute résolution
@@ -335,6 +337,8 @@ x Un enfant qui va mieux peut rentrer sans avis ⇄ Un syndrome de pénétration
 = Jeune enfant, toux brutale en mangeant des cacahuètes puis sibilant unilatéral : diagnostic ? ⇒ Corps étranger bronchique
 ~ Enfant qui s’étouffe à l’apéritif puis siffle d’un seul côté : quel diagnostic ?
 ~ Sibilant localisé à un poumon après un accès de suffocation : que chercher ?
+~ Syndrome de pénétration chez un enfant de {2-3} ans : quel diagnostic ?
+~ Cacahuète avalée de travers, poumon distendu d’un côté : diagnostic ?
 
 @ r61-dysp-enfant-strat
 = Imagerie de première intention devant une dyspnée aiguë fébrile de l’enfant ? ⇒ Radiographie thoracique de face
@@ -2076,6 +2080,8 @@ x Le choc hémorragique tue avant l’asphyxie ⇄ L’asphyxie tue avant le cho
 ~ Pneumonie et liquide pleural : vrai ou faux ?
 + Du pus dans la plèvre doit être drainé ⇄ Du pus dans la plèvre guérit sans drainage
 x Un glucose pleural très bas rassure ⇄ Un glucose pleural très bas inquiète
+~ Épanchement au cours d’une pneumonie : vrai ou faux ?
+~ Ponctionner une plèvre infectée : vrai ou faux ?
 
 @ r61-plr-r2-pur1
 = Pleurésie purulente : vrai ou faux ? ⇒ Vrai/Faux
@@ -3189,6 +3195,8 @@ x Un antibiotique est donné à chaque fois ⇄ Un antibiotique se donne surtout
 ~ BPCO et gaz du sang : vrai ou faux ?
 + Trop d’oxygène peut faire monter le CO₂ ⇄ Trop d’oxygène fait baisser le CO₂
 x Une PaCO₂ haute prouve une décompensation aiguë ⇄ Une PaCO₂ haute peut être ancienne
+~ Exacerbation de BPCO : que montre le gaz du sang ? Vrai ou faux ?
+~ Capnie, pH et BPCO : vrai ou faux ?
 
 @ r61-bpco-gold
 = Associe chaque VEMS post-bronchodilatateur au stade GOLD ⇒ Appariement VEMS et stade GOLD
@@ -4935,6 +4943,8 @@ x Des leucocytes à 8 G/L sont trop hauts ⇄ Des leucocytes à 8 G/L sont norma
 ~ Anémie : est-ce grave ? Vrai ou faux ?
 + Un essoufflement au repos inquiète ⇄ Un essoufflement au repos rassure
 x Le chiffre d’hémoglobine suffit à juger ⇄ La tolérance compte autant que le chiffre
+~ Quand transfuser ou s’inquiéter d’une anémie ? Vrai ou faux ?
+~ Anémie mal supportée : vrai ou faux ?
 
 @ r61-an-r3-ter1
 = Anémie : terrains diminuant la tolérance clinique ? ⇒ Coronaropathie ; Insuffisance cardiaque ; Grand âge ; Insuffisance respiratoire
@@ -7036,6 +7046,8 @@ x On attend la NFS pour injecter ⇄ On injecte avant tout résultat
 = Thrombopénie à 40 G/L sans aucun saignement : premier réflexe ? ⇒ Contrôle sur tube citraté
 ~ Plaquettes à 40 G/L chez une personne qui ne saigne pas : que vérifier ?
 ~ Thrombopénie de découverte fortuite : quelle vérification avant tout ?
+~ Agrégats plaquettaires sous EDTA : quel contrôle demander ?
+~ Fausse thrombopénie possible : comment la démasquer ?
 
 @ r61-hem-civd
 = Choc septique, saignements aux points de ponction, plaquettes basses, fibrinogène effondré, D-dimères élevés ? ⇒ CIVD
@@ -7102,6 +7114,8 @@ x On attend la NFS pour injecter ⇄ On injecte avant tout résultat
 ~ Petit garçon au genou plein de sang, TCA seul allongé : quelle maladie ?
 ~ Quelle maladie liée à l’X donne des hémarthroses ?
 ~ Quelle maladie de la coagulation se transmet par les mères et touche les fils ?
+~ Déficit en facteur VIII ou IX : quelle maladie ?
+~ Hématomes profonds dès la marche chez un garçon : quelle maladie ?
 
 @ r61-hem-interro
 = Éléments d’interrogatoire devant un syndrome hémorragique ? ⇒ Saignements lors d’extractions dentaires ; Ménorragies ; Antécédents familiaux
@@ -9145,6 +9159,8 @@ x Tout ganglion palpable se biopsie ⇄ La plupart des ganglions de l’enfant s
 ~ Tabac, tension, cholestérol réunis : vrai ou faux ?
 + Baisser un seul facteur réduit déjà le risque ⇄ Un seul facteur corrigé ne change rien
 x Deux facteurs modérés ne comptent pas ⇄ Deux facteurs modérés pèsent lourd ensemble
+~ Plusieurs facteurs de risque réunis : vrai ou faux ?
+~ Facteurs de risque cardiovasculaire associés : vrai ou faux ?
 
 @ r61-fdr-alcool
 = Effets cardiovasculaires d’une consommation excessive d’alcool ? ⇒ HTA ; Fibrillation atriale ; AVC hémorragique
@@ -14139,6 +14155,8 @@ x Elle fait en général mal dans la poitrine ⇄ Elle peut être totalement sil
 ~ FA et mode de vie : vrai ou faux ?
 + Bouger régulièrement est conseillé ⇄ Le repos strict est conseillé
 x Quelques verres par jour protègent ⇄ Quelques verres par jour favorisent les récidives
+~ Poids, alcool, apnées et FA : vrai ou faux ?
+~ Réduire les récidives de FA par l’hygiène de vie : vrai ou faux ?
 
 @ r61-fa2-physio
 = Physiopathologie de la fibrillation atriale : vrai ou faux ? ⇒ Gâchettes des veines pulmonaires sur substrat atrial remodelé
@@ -16789,6 +16807,8 @@ x Un BAV complet est normal chez lui ⇄ Un BAV complet n’est jamais physiolog
 ~ Symptôme et tracé doivent coïncider : vrai ou faux ?
 + Un ECG pendant la crise vaut mieux que dix après ⇄ Un ECG entre les crises est préféré
 x Des palpitations signent une arythmie ⇄ Des palpitations peuvent exister sans arythmie
+~ Palpitations pendant un Holter : vrai ou faux ?
+~ Relier la sensation au rythme cardiaque : vrai ou faux ?
 
 @ r61-palp-q-es1
 = Extrasystoles : sensation typiquement décrite ? ⇒ Raté puis coup fort
@@ -17098,6 +17118,8 @@ x Elle dépasse 220/min chez l’adulte âgé ⇄ Sa fréquence reste sous la ma
 ~ Cyanose permanente et moite des mains : vrai ou faux ?
 + La jeune femme mince est le profil habituel ⇄ L’homme âgé est le profil habituel
 x Un vasodilatateur est indispensable ⇄ Aucun traitement n’est nécessaire
+~ L’acrocyanose d’une jeune femme : vrai ou faux ?
+~ Acrocyanose : est-ce grave ? Vrai ou faux ?
 
 @ r61-acro-allen
 = Ordonne la réalisation de la manœuvre d’Allen ⇒ Compresser radiale et ulnaire, poing, relâcher une artère
@@ -17125,6 +17147,8 @@ x Un vasodilatateur est indispensable ⇄ Aucun traitement n’est nécessaire
 ~ Raynaud bénin : à quoi le reconnaître ? Vrai ou faux ?
 + Il commence souvent avant 30 ans ⇄ Il commence souvent après 60 ans
 x Il laisse des ulcères de pulpe ⇄ Les ulcères de pulpe orientent vers une maladie associée
+~ Maladie de Raynaud : quels traits ? Vrai ou faux ?
+~ Doigts blancs puis bleus puis rouges, bénins : vrai ou faux ?
 
 @ r61-acro-c-ray3
 = Raynaud : arguments pour une forme secondaire ? ⇒ Atteinte du pouce ; Ulcérations digitales ; Début après 40 ans
@@ -17273,6 +17297,8 @@ x Il laisse des ulcères de pulpe ⇄ Les ulcères de pulpe orientent vers une m
 ~ Doigts blancs au froid : bénin ou non ? Vrai ou faux ?
 + Des plaies de la pulpe font craindre une sclérodermie ⇄ Des plaies de la pulpe sont banales
 x Le Raynaud primaire commence après 60 ans ⇄ Le Raynaud primaire commence chez la femme jeune
+~ Raynaud : primitif ou secondaire ? Vrai ou faux ?
+~ Raynaud d’apparition tardive : vrai ou faux ?
 
 @ r61-acro-r3-pha1
 = Phénomène de Raynaud : remettre les phases de la crise dans l’ordre ⇒ Ordre
@@ -25305,3 +25331,593 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Insuffisance surrénale aiguë : traitement immédiat ? ⇒ Hydrocortisone 100 mg IV ; Sérum salé isotonique ; Apport glucosé
 ~ Crise surrénalienne : que faire sans attendre ?
 ~ Insuffisance surrénale aiguë : quels traitements injecter ?
+
+@ edn-245-autoimmunite
+= Quelles sont des causes d’insuffisance surrénale primaire de l’adulte ? ⇒ Rétraction corticale auto-immune ; Tuberculose surrénalienne ; Hémorragie bilatérale sous anticoagulant ; Métastases bilatérales
+~ Surrénales détruites chez l’adulte : par quoi ?
+~ Maladie d’Addison de l’adulte : quelles étiologies ?
+
+@ edn-245-sheehan
+= Quelles autres causes peuvent donner une insuffisance corticotrope ? ⇒ Apoplexie hypophysaire ; Syndrome de Sheehan ; Hypophysite sous immunothérapie ; Traumatisme crânien grave
+~ Déficit en ACTH : quelles autres origines ?
+~ Insuffisance surrénale d’origine hypophysaire : quelles autres causes ?
+
+@ r61-hypot-y2-fdr1
+= Hypothyroïdie : terrains justifiant une TSH ? ⇒ Traitement par lithium ; Antécédent de thyroïdectomie ; Diabète de type 1
+~ Chez qui rechercher une hypothyroïdie ?
+~ Quels terrains font doser la TSH ?
+
+@ r61-pnut-effets-ap
+= Effets de l’activité physique régulière en prévention primaire ? ⇒ Réduction de la mortalité ; Moins de cancers du côlon ; Moins de diabète de type 2 ; Moins de dépression
+~ Bouger régulièrement : quels bénéfices prouvés ?
+~ Activité physique : que prévient-elle ?
+
+@ r61-eos-e3-ext1
+= Éosinophilie non parasitaire : causes allergiques ou systémiques ? ⇒ Granulomatose éosinophilique avec polyangéite ; Lymphome de Hodgkin ; Asthme
+~ Éosinophiles élevés sans parasite : quelles maladies ?
+~ Quelles maladies non parasitaires élèvent les éosinophiles ?
+
+@ r61-eos-non-parasit
+= Causes non parasitaires d’éosinophilie ? ⇒ Pemphigoïde bulleuse ; Mastocytose systémique ; Lymphome T
+~ Éosinophilie sans parasite : pourquoi ?
+~ Quelles causes d’éosinophilie en dehors des helminthes ?
+
+@ r61-eos-y2-cnp1
+= Éosinophilie non parasitaire : causes médicamenteuses, tumorales ou endocrines ? ⇒ DRESS ; Lymphome de Hodgkin ; Insuffisance surrénale
+~ Éosinophilie : quels médicaments, tumeurs ou déficits hormonaux ?
+~ Éosinophiles hauts sans voyage : quelles causes non allergiques ?
+
+@ r61-palp-wpw
+= Signes ECG de pré-excitation (Wolff-Parkinson-White) ? ⇒ PR court ; Onde delta ; QRS élargi
+~ Wolff-Parkinson-White : que montre l’ECG ?
+~ Faisceau accessoire : quels signes sur le tracé ?
+
+@ edn-235-cause-tamponnade
+= Quelles causes évoquer en priorité devant une tamponnade ? ⇒ Péricardite néoplasique ; Dissection aortique de type A ; Rupture de la paroi libre post-infarctus ; Perforation lors d’une procédure cardiaque
+~ Cœur comprimé par du liquide : quelles causes graves ?
+~ Tamponnade : d’où vient-elle le plus souvent ?
+
+@ edn-235-tuberculose
+= Quelles causes moins fréquentes de péricardite faut-il savoir rechercher ? ⇒ Tuberculose ; Lupus systémique ; Insuffisance rénale terminale ; Métastases d’un cancer bronchique
+~ Péricardite non virale : quelles étiologies chercher ?
+~ Péricardite récidivante ou traînante : quelles causes plus rares ?
+
+@ edn-246-palpation
+= Signes d’une gynécomastie à la palpation ? ⇒ Disque rétro-aréolaire ferme ; Centré sur le mamelon ; Examen des testicules associé
+~ Sein masculin : que palpe-t-on dans une gynécomastie ?
+~ Gynécomastie vraie : quels caractères au toucher ?
+
+@ r61-eos-p-dre1
+= DRESS : éléments caractéristiques ? ⇒ Délai long après introduction ; Hyperéosinophilie ; Lymphocytes atypiques ; Réactivation virale
+~ DRESS : à quoi le reconnaître ?
+~ Toxidermie avec éosinophilie et atteinte d’organe : quels traits ?
+
+@ r61-ic-s2-bil1
+= Bilan biologique d’une insuffisance cardiaque ? ⇒ NT-proBNP ; Ferritine et saturation de la transferrine ; Ionogramme et créatinine ; TSH
+~ Cœur défaillant : quelle prise de sang ?
+~ Insuffisance cardiaque : que doser ?
+
+@ r61-trpl-me-criteres
+= Critères cliniques de mort encéphalique ? ⇒ Coma aréactif ; Abolition des réflexes du tronc cérébral ; Absence de ventilation à l’épreuve d’hypercapnie
+~ Mort encéphalique : quels signes à l’examen ?
+~ Avant un don d’organes, quels critères cliniques de décès ?
+
+@ r61-ulj-e3-mart1
+= Angiodermite nécrotique : prise en charge ? ⇒ Antalgiques puissants ; Greffe cutanée précoce ; Contrôle tensionnel
+~ Ulcère nécrotique très douloureux de l’hypertendu : quels soins ?
+~ Comment soigner une angiodermite nécrotique ?
+
+@ r61-isur-c3-ca1
+= Insuffisance surrénale primaire : anomalies biologiques ? ⇒ Rénine élevée ; Hypercalcémie modérée ; Éosinophilie
+~ Maladie d’Addison : que montre le bilan ?
+~ Déficit surrénalien primaire : quelles perturbations sanguines ?
+
+@ r61-hypot-l-cpl1
+= Hypothyroïdie : complications non cardiaques et cardiaques ? ⇒ Canal carpien ; Apnées du sommeil ; Athérome coronarien
+~ Thyroïde insuffisante non traitée : que craindre ?
+~ Hypothyroïdie ancienne : quelles complications ?
+
+@ r61-isur-o-pre1
+= Insuffisance surrénale chronique : prévention de la crise ? ⇒ Doubler la dose si fièvre ; Injection avant acte invasif ; Carte d’insuffisant surrénalien ; Éducation de l’entourage
+~ Addisonien : comment éviter la crise aiguë ?
+~ Insuffisant surrénalien : que lui apprendre pour éviter une crise ?
+
+@ r61-dnut-o-fdr1
+= Dénutrition de l’adulte : facteurs de risque ? ⇒ Anorexie ; Chirurgie digestive ; Insuffisances d’organe ; Cancer
+~ Quels adultes risquent la dénutrition ?
+~ Dénutrition : quelles situations y exposent ?
+
+@ r61-pnut-e3-fib1
+= Fibres alimentaires : effets démontrés ? ⇒ Moindre risque de cancer colorectal ; Moindre risque de diabète de type 2 ; Amélioration du transit
+~ Manger des fibres : quels bénéfices ?
+~ Fibres : que prouve-t-on sur la santé ?
+
+@ edn-245-enzyme
+= Quelles causes d’insuffisance surrénale chez le nouveau-né et le nourrisson ? ⇒ Déficit en 21-hydroxylase ; Hypoplasie congénitale des surrénales ; Hémorragie surrénalienne néonatale ; Déficit corticotrope congénital
+~ Bébé en insuffisance surrénale : pourquoi ?
+~ Surrénales défaillantes à la naissance : quelles causes ?
+
+@ edn-245-infection
+= Quelles causes déclenchent une insuffisance surrénale aiguë chez un patient traité ? ⇒ Gastroentérite avec vomissements ; Infection fébrile ; Chirurgie sans adaptation ; Introduction de rifampicine ; Introduction de lévothyroxine sans hydrocortisone
+~ Addisonien traité : qu’est-ce qui provoque une crise ?
+~ Crise surrénalienne sous traitement : quels facteurs déclenchants ?
+
+@ lot-227-02
+= Mécanismes de l’insuffisance veineuse chronique ? ⇒ Incontinence valvulaire ; Obstruction post-thrombotique ; Défaillance de la pompe du mollet
+~ Insuffisance veineuse : pourquoi le sang stagne-t-il ?
+~ Reflux et stase veineuse : quels mécanismes ?
+
+@ r61-nod-medullaire
+= Cancer médullaire de la thyroïde : vrai pour quels éléments ? ⇒ Calcitonine élevée ; Mutation de RET ; Recherche de phéochromocytome ; Dépistage génétique familial
+~ Carcinome médullaire thyroïdien : que faut-il savoir ?
+~ Cancer des cellules C : quels éléments sont exacts ?
+
+@ r61-ekg-tdp
+= Torsades de pointes : éléments du diagnostic et du traitement ? ⇒ QT allongé ; Sulfate de magnésium IV ; Correction de l’hypokaliémie
+~ Torsades : comment les reconnaître et les traiter ?
+~ Torsades de pointes : que faut-il savoir ?
+
+@ r61-fer-l-abs2
+= Carence martiale par défaut d’absorption : causes ? ⇒ Gastrectomie ; IPP au long cours ; Helicobacter pylori
+~ Fer mal absorbé : pourquoi ?
+~ Anémie ferriprive sans saignement : quelles causes de malabsorption ?
+
+@ r61-fer-metabolisme
+= Métabolisme du fer : vrai pour quels éléments ? ⇒ Absorption de 1 à 2 mg par jour ; Régulation par l’hepcidine ; Absence d’excrétion active
+~ Le fer dans l’organisme : quelles affirmations sont justes ?
+~ Fer : comment entre-t-il et comment est-il réglé ?
+
+@ r61-eos-a-tox1
+= Hyperéosinophilie prolongée : organes menacés ? ⇒ Cœur ; Endothélium vasculaire ; Système nerveux
+~ Éosinophiles très élevés durablement : quels organes en danger ?
+~ Toxicité des éosinophiles : sur quels tissus ?
+
+@ r61-pnut-c-ent1
+= Entretien : paramètres de l’activité physique à préciser ? ⇒ Fréquence ; Intensité ; Heures assises
+~ Activité physique : que faire préciser au patient ?
+~ Évaluer l’activité physique : quelles questions ?
+
+@ r61-soue-semio
+= Éléments de l’examen cardiovasculaire de l’enfant ? ⇒ Palpation des pouls fémoraux ; Recherche d’hépatomégalie ; Saturation pré- et postductale
+~ Cœur d’un enfant : que faut-il examiner ?
+~ Souffle de l’enfant : quels temps de l’examen ?
+
+@ edn-225-atherosclerose
+= Facteurs de risque principaux de l’AOMI ? ⇒ Tabagisme ; Diabète ; Âge
+~ AOMI : qui est à risque ?
+~ Artères des jambes bouchées : quels facteurs principaux ?
+
+@ r61-ulj-a-mec2
+= Ulcère veineux : mécanismes microcirculatoires ? ⇒ Dilatation capillaire ; Fuite de fibrinogène ; Hyperpression veineuse
+~ Ulcère veineux : que se passe-t-il dans les capillaires ?
+~ Stase veineuse : comment crée-t-elle un ulcère ?
+
+@ r61-abve-y2-cvc1
+= Pose de cathéter veineux central : précautions ? ⇒ Habillage stérile ; Échoguidage ; Site sous-clavier préféré
+~ Poser une voie centrale : comment limiter les risques ?
+~ Cathéter central : quelles règles de pose ?
+
+@ r61-dthx-i3-fonc1
+= Angor sans sténose coronaire : causes fonctionnelles ? ⇒ Rétrécissement aortique serré ; Cardiomyopathie hypertrophique obstructive ; Anémie profonde
+~ Coronaires normales et angor : quelles causes ?
+~ Angor fonctionnel : à quoi est-il dû ?
+
+@ r61-ekg-peri
+= Signes ECG de péricardite aiguë ? ⇒ Sus-décalage ST diffus concave ; Sous-décalage du PR ; Absence de miroir
+~ Péricardite : que montre le tracé ?
+~ ECG d’une péricardite : quels critères ?
+
+@ r61-palp-u2-wpw1
+= Syndrome de Wolff-Parkinson-White : caractéristiques ? ⇒ PR court ; Onde delta ; QRS élargi ; Risque de FA pré-excitée
+~ WPW : quels traits retenir ?
+~ Préexcitation ventriculaire : que faut-il savoir ?
+
+@ r61-isur-o-sur1
+= Insuffisance surrénale traitée : éléments de surveillance ? ⇒ Asthénie ; Pression artérielle couchée-debout ; Prise de poids ; Troubles du sommeil
+~ Addisonien substitué : que surveiller ?
+~ Hydrocortisone au long cours : quel suivi clinique ?
+
+@ r61-nod-l-his2
+= Cancer médullaire de la thyroïde : caractéristiques ? ⇒ Calcitonine élevée ; Diarrhée motrice ; Forme héréditaire possible
+~ Carcinome médullaire de la thyroïde : quels traits ?
+~ Tumeur thyroïdienne des cellules C : comment se présente-t-elle ?
+
+@ r61-artm-e3-buer1
+= Thromboangéite oblitérante : caractéristiques ? ⇒ Sujet jeune gros fumeur ; Atteinte distale ; Phlébites superficielles
+~ Maladie de Buerger : quels traits ?
+~ Buerger : quel terrain et quels signes ?
+
+@ r61-isur-i-acth1
+= Dosage de l’ACTH : modalités ? ⇒ À 8 heures ; Avec le cortisol ; Tube EDTA réfrigéré ; Acheminement rapide
+~ Prélever l’ACTH : quelles précautions ?
+~ ACTH : comment réussir le dosage ?
+
+@ r61-pnut-i-ap1
+= Sédentaire qui reprend une activité : maladies évitées ? ⇒ Moins de maladies cardiovasculaires ; Moins de diabète de type 2 ; Moins de certains cancers ; Moins de déclin cognitif
+~ Reprendre le sport : quelles maladies évite-t-on ?
+~ Sortir de la sédentarité : quels bénéfices ?
+
+@ r61-athr-tendances
+= Tendances épidémiologiques des maladies athéromateuses en France ? ⇒ AVC première cause de handicap acquis ; Deuxième cause de décès en France ; Première cause de mortalité mondiale
+~ Athérome en France : quelles affirmations sont justes ?
+~ Maladies artérielles : que disent les chiffres français ?
+
+@ r61-isur-a-dec1
+= Insuffisance surrénale traitée : causes de décompensation ? ⇒ Vomissements empêchant la prise orale ; Inducteur enzymatique ; Infection intercurrente
+~ Addisonien traité qui décompense : pourquoi ?
+~ Qu’est-ce qui déséquilibre une insuffisance surrénale substituée ?
+
+@ r61-isur-e3-dec1
+= Insuffisance surrénale traitée : médicaments favorisant une décompensation ? ⇒ Rifampicine ; Carbamazépine ; Lévothyroxine débutée seule
+~ Sous hydrocortisone, quels médicaments sont risqués ?
+~ Quels médicaments déséquilibrent un addisonien traité ?
+
+@ r61-ivc-l-phy2
+= IVC : facteurs altérant la pompe musculaire ? ⇒ Ankylose de cheville ; Sédentarité ; Obésité
+~ Mollet qui pompe mal : pourquoi ?
+~ Insuffisance veineuse : qu’est-ce qui affaiblit la pompe du mollet ?
+
+@ r61-ekg-t-wpw1
+= Wolff-Parkinson-White : signes ECG ? ⇒ PR < 120 ms ; Onde delta ; QRS élargi
+~ WPW : quels critères sur le tracé ?
+~ ECG d’un Wolff-Parkinson-White : que voit-on ?
+
+@ r61-ekg-wpw
+= Aspect ECG d’une pré-excitation ventriculaire ? ⇒ PR court ; Onde delta ; QRS élargi
+~ Pré-excitation : comment est l’ECG ?
+~ Voie accessoire : quel aspect électrique ?
+
+@ r61-isur-l-cor1
+= Insuffisance corticotrope : causes hors corticothérapie ? ⇒ Syndrome de Sheehan ; Hypophysite sous anti-CTLA-4 ; Opioïdes au long cours
+~ Déficit en ACTH sans corticoïdes : quelles causes ?
+~ Hypophyse qui ne sécrète plus d’ACTH : pourquoi ?
+
+@ r61-hypot-o-fdr1
+= Hypothyroïdie : facteurs de risque ? ⇒ Sexe féminin ; Maladie auto-immune personnelle ; Inhibiteurs de points de contrôle ; Inhibiteurs de tyrosine kinase
+~ Qui risque une hypothyroïdie ?
+~ Thyroïde lente : quels facteurs prédisposants ?
+
+@ r61-athr-a-sit1
+= Athérome : sites de prédilection ? ⇒ Zones de bifurcation ; Artères de gros et moyen calibre ; Zones de faibles forces de cisaillement
+~ Où se forment les plaques d’athérome ?
+~ Plaques artérielles : quelles zones touchées en priorité ?
+
+@ r61-ulj-i-ang1
+= Angiodermite nécrotique : caractéristiques ? ⇒ Face antéroexterne de jambe ; Liseré purpurique en extension ; Douleur très intense ; Femme âgée hypertendue
+~ Ulcère nécrotique de l’hypertendu : quels traits ?
+~ Angiodermite nécrotique : comment se présente-t-elle ?
+
+@ r61-isur-i-isa1
+= Insuffisance surrénale aiguë inaugurale : circonstances ? ⇒ Infection chez une IS lente méconnue ; Hémorragie surrénalienne sous anticoagulant ; Syndrome de Waterhouse-Friderichsen ; Arrêt brutal d’une corticothérapie
+~ Première crise surrénalienne : dans quels contextes ?
+~ Insuffisance surrénale aiguë révélatrice : quelles situations ?
+
+@ r61-isur-o-dg1
+= Suspicion d’insuffisance surrénale aiguë : bonnes pratiques ? ⇒ Prélever cortisol et ACTH ; Hydrocortisone sans attendre ; Synacthène à distance
+~ Crise surrénalienne probable : comment s’y prendre ?
+~ IS aiguë suspectée : quelles règles suivre ?
+
+@ r61-trpl-compatibilite
+= Règles de compatibilité immunologique avant une greffe d’organe ? ⇒ Compatibilité ABO ; Cross-match négatif ; Absence d’anticorps anti-HLA du donneur ; Meilleure compatibilité HLA possible
+~ Greffe d’organe : que vérifier entre donneur et receveur ?
+~ Avant une greffe, quelles règles immunologiques ?
+
+@ r61-palp-b-wpw1
+= ECG de pré-excitation : signes ? ⇒ PR court ; Onde delta ; QRS large
+~ Voie accessoire : comment la voir à l’ECG ?
+~ Pré-excitation : quels trois signes électriques ?
+
+@ r61-abve-central
+= Conditions de pose d’un cathéter veineux central ? ⇒ Asepsie de type chirurgical ; Échoguidage ; Contrôle de la position de l’extrémité ; Recherche d’un pneumothorax
+~ Voie centrale : dans quelles conditions la poser ?
+~ Cathéter central : que faut-il respecter ?
+
+@ r61-peric-i-eti1
+= Péricardite : causes à rechercher selon le contexte ? ⇒ Post-chirurgie cardiaque ; Post-radique ; Néoplasique ; Polyarthrite rhumatoïde
+~ Péricardite : quelles causes non banales ?
+~ Péricardite selon le terrain : à quoi penser ?
+
+@ r61-peric-i-tam1
+= Tamponnade : principales causes ? ⇒ Néoplasique ; Traumatisme thoracique ; Dissection aortique ; Bactérienne purulente
+~ Tamponnade : à quoi est-elle due ?
+~ Péricarde rempli brutalement : quelles causes ?
+
+@ r61-gyma-i-cli1
+= Gynécomastie vraie : signes ? ⇒ Disque glandulaire ferme rétro-aréolaire ; Souvent sensible au début ; Perçue en pinçant entre pouce et index ; Bilatérale le plus souvent
+~ Gynécomastie : que sent-on sous le mamelon ?
+~ Quels signes distinguent la gynécomastie de la graisse ?
+
+@ r61-gyma-i-cli3
+= Gynécomastie : examen général ? ⇒ Palpation testiculaire ; Caractères sexuels secondaires ; Signes d’insuffisance hépatocellulaire ; Signes d’hyperthyroïdie
+~ Devant une gynécomastie, que faut-il aussi examiner ?
+~ Gynécomastie : que cherche-t-on hors du sein ?
+
+@ edn-246-testosterone
+= Bilan hormonal de première intention d’une gynécomastie de l’adulte ? ⇒ Testostérone, œstradiol, LH, FSH ; β-hCG ; Prolactine et TSH
+~ Homme avec gynécomastie : que doser ?
+~ Gynécomastie : quelles hormones mesurer d’abord ?
+
+@ r61-ulj-i-phy1
+= Angiodermite nécrotique : physiopathologie ? ⇒ Artériolosclérose ; Réduction de la lumière artériolaire ; Gros troncs perméables ; Traumatisme minime déclenchant
+~ Angiodermite nécrotique : que se passe-t-il dans les artérioles ?
+~ Pourquoi la peau se nécrose-t-elle chez l’hypertendu ?
+
+@ r61-ekg-t-bav2
+= FA régularisée lente : causes à rechercher ? ⇒ Surdosage digitalique ; Bêta-bloquant ; Hyperkaliémie
+~ FA devenue régulière et lente : pourquoi ?
+~ Fibrillation atriale avec BAV complet : quelles causes ?
+
+@ r61-soue-o-ic1
+= Insuffisance cardiaque du nourrisson : signes ? ⇒ Difficultés alimentaires ; Sueurs aux biberons ; Hépatomégalie ; Polypnée
+~ Bébé qui décompense son cœur : quels signes ?
+~ Nourrisson en insuffisance cardiaque : que remarque-t-on ?
+
+@ r61-pnut-moyens
+= Moyens collectifs de prévention primaire par la nutrition ? ⇒ Programme national nutrition santé ; Nutri-Score ; Taxe sur les boissons sucrées ; Encadrement de la restauration scolaire
+~ Mieux nourrir la population : quelles mesures collectives ?
+~ Prévention nutritionnelle : quels outils publics ?
+
+@ r61-eos-i-tro1
+= Éosinophilie après séjour tropical : helminthoses à évoquer ? ⇒ Anguillulose ; Bilharziose ; Ankylostomose ; Filarioses
+~ Éosinophiles élevés après les tropiques : quels vers ?
+~ Voyageur éosinophile : quelles helminthoses ?
+
+@ r61-abve-i-cvc2
+= Cathéter veineux central : indications ? ⇒ Médicaments veinotoxiques ; Nutrition parentérale ; Absence d’abord périphérique ; Amines vasopressives
+~ Quand faut-il une voie centrale ?
+~ Cathéter central : pour quels besoins ?
+
+@ edn-246-cirrhose
+= Causes générales de gynécomastie ? ⇒ Cirrhose ; Insuffisance rénale chronique ; Hyperthyroïdie
+~ Gynécomastie : quelles maladies générales ?
+~ Quelles maladies chroniques font pousser les seins ?
+
+@ r61-trpl-a-hla2
+= Immunisation anti-HLA du receveur : causes ? ⇒ Transfusions ; Grossesses ; Greffe antérieure
+~ Anticorps anti-HLA : d’où viennent-ils ?
+~ Comment un receveur s’immunise-t-il contre le HLA ?
+
+@ r61-isur-i-hcs1
+= Insuffisance surrénale néonatale : causes ? ⇒ Déficit en 21-hydroxylase ; Déficit en 3-bêta-HSD ; Mutation de StAR ; Hypoplasie congénitale DAX1
+~ Nouveau-né en insuffisance surrénale : quelles causes ?
+~ Quels déficits touchent les surrénales du nouveau-né ?
+
+@ r61-soue-examens
+= Apports des examens de première intention devant un souffle organique ? ⇒ Échocardiographie-Doppler ; ECG : hypertrophie, axe ; Radiographie : cardiomégalie, vascularisation
+~ Souffle organique : que montrent les premiers examens ?
+~ Écho, ECG, radio : qu’apportent-ils devant un souffle ?
+
+@ r61-pnut-k3-fre1
+= Freins au changement de comportement nutritionnel ? ⇒ Faible sentiment d’efficacité personnelle ; Contraintes économiques ; Environnement défavorable
+~ Mieux manger : qu’est-ce qui en empêche ?
+~ Changer d’alimentation : quels obstacles ?
+
+@ edn-246-spironolactone
+= Médicaments ou toxiques donnant une gynécomastie ? ⇒ Spironolactone ; Bicalutamide ; Stéroïdes anabolisants
+~ Seins chez l’homme : quels médicaments ou produits ?
+~ Gynécomastie iatrogène ou toxique : quels suspects ?
+
+@ r61-pnut-a-pnns2
+= PNNS 4 : consommations à augmenter ? ⇒ Fruits à coque non salés ; Féculents complets ; Légumes secs
+~ PNNS 4 : que faut-il manger davantage ?
+~ Quels aliments le PNNS 4 encourage-t-il ?
+
+@ r61-pnut-a-eva1
+= Mesurer l’activité physique d’un patient : outils ? ⇒ Questionnaire validé ; Podomètre ; Test du lever de chaise
+~ Comment mesurer l’activité physique d’un patient ?
+~ Activité physique : quels outils de mesure ?
+
+@ r61-pnut-evaluation
+= Outils d’évaluation du niveau d’activité physique ? ⇒ Questionnaire GPAQ ; Podomètre ; Accéléromètre ; Test de marche de 6 minutes
+~ Niveau d’activité physique : par quels tests ?
+~ Quels outils quantifient l’activité physique ?
+
+@ r61-gyma-a-mam1
+= Gynécomastie : signes justifiant une mammographie ? ⇒ Masse unilatérale dure ; Rétraction du mamelon ; Écoulement sanglant
+~ Sein d’homme : quand faire une mammographie ?
+~ Gynécomastie : quels signes font craindre un cancer ?
+
+@ r61-gyma-e3-tox1
+= Gynécomastie : toxiques en cause ? ⇒ Alcool ; Cannabis ; Stéroïdes anabolisants
+~ Quels toxiques donnent une gynécomastie ?
+~ Gynécomastie : quelles substances consommées en cause ?
+
+@ r61-gyma-physio
+= Périodes de gynécomastie physiologique ? ⇒ Période néonatale ; Puberté ; Sujet âgé
+~ Gynécomastie normale : à quels âges ?
+~ À quels moments de la vie une gynécomastie est-elle banale ?
+
+@ r61-pnut-a-fre1
+= Changement de comportement nutritionnel : freins ? ⇒ Plaisir associé aux habitudes ; Horaires de travail ; Normes familiales
+~ Pourquoi est-il dur de changer son alimentation ?
+~ Habitudes alimentaires : qu’est-ce qui les fige ?
+
+@ r61-pnut-freins
+= Freins aux changements de comportements alimentaires et d’activité physique ? ⇒ Manque de temps ; Coût des aliments ; Faible sentiment d’efficacité personnelle ; Absence d’infrastructures
+~ Manger mieux et bouger plus : quels freins ?
+~ Pourquoi ne suit-on pas les conseils nutritionnels ?
+
+@ r61-gyma-a-med1
+= Gynécomastie : médicaments en cause ? ⇒ Spironolactone ; Agonistes de la GnRH ; Inhibiteurs de la 5α-réductase
+~ Quels médicaments font gonfler les seins d’un homme ?
+~ Gynécomastie sous traitement : quels médicaments ?
+
+@ edn-204-duree
+= Associe chaque durée de toux à sa qualification. ⇒ Aiguë : moins de 3 semaines ; chronique : plus de 8 semaines chez l’adulte
+~ Toux : quel nom selon la durée ?
+~ Aiguë, subaiguë, chronique : à quelle durée de toux ?
+
+@ r61-toux-c3-def1
+= Durée de toux de l’adulte et qualification : appariez. ⇒ Appariement
+~ Toux de l’adulte : comment l’appeler selon sa durée ?
+~ Reliez l’ancienneté de la toux à son nom.
+
+@ edn-208-volumes
+= Associez chaque résultat d’EFR au trouble ventilatoire. ⇒ VEMS/CVF < 0,7 → obstructif
+~ EFR : quel trouble derrière chaque résultat ?
+~ Reliez les chiffres de spirométrie au trouble.
+
+@ edn-225-aomi
+= Associe chaque valeur d’IPS à son interprétation. ⇒ < 0,90 : AOMI ; 0,90-1,40 : normal ; > 1,40 : artères incompressibles
+~ IPS : que signifie chaque valeur ?
+~ Reliez l’index de pression systolique à sa lecture.
+
+@ r61-ic2-fe
+= Associe chaque FEVG à la catégorie d’insuffisance cardiaque. ⇒ FEr ≤ 40 %, FEmr 41-49 %, FEp ≥ 50 %
+~ FEVG : quelle forme d’insuffisance cardiaque ?
+~ Préservée, modérée, réduite : à quelle FEVG ?
+
+@ edn-201-01-v58
+= Associez chaque type de donneur à sa définition. ⇒ Maastricht III → arrêt après limitation des thérapeutiques
+~ Donneurs d’organes : que recouvre chaque catégorie ?
+~ Greffe : reliez le type de donneur à son sens.
+
+@ r61-dnut-o3-crit1
+= Après 70 ans : associer chaque critère au degré de dénutrition ⇒ Appariement
+~ Aîné : dénutrition modérée ou sévère ?
+~ Sujet âgé : quel critère pour quelle sévérité de dénutrition ?
+
+@ edn-208-pompe
+= Associez chaque cause d’IRC à son mécanisme. ⇒ SLA → pompe ventilatoire
+~ Insuffisance respiratoire chronique : par quel mécanisme ?
+~ Poumon, paroi ou commande : reliez cause et mécanisme.
+
+@ r61-dysl-k3-typ1
+= Associer chaque dyslipidémie à sa description ⇒ Appariement
+~ Dyslipidémies : qu’est-ce qui caractérise chacune ?
+~ Reliez le type de dyslipidémie à ses traits.
+
+@ r61-dysl-n3-typ1
+= Associer chaque bilan lipidique au type de dyslipidémie ⇒ Appariement
+~ Bilan lipidique : quel type de dyslipidémie ?
+~ Cholestérol, triglycérides : nommez l’anomalie de chaque bilan.
+
+@ r61-ulj-h3-def1
+= Associer chaque ulcère de jambe à sa présentation ⇒ Appariement
+~ Ulcères de jambe : quel trait pour chacun ?
+~ Ulcère de jambe : reliez chaque type à sa particularité.
+
+@ edn-225-claudication
+= Associe chaque stade de Leriche et Fontaine à sa clinique. ⇒ I : asymptomatique ; II : claudication ; III : douleur de décubitus ; IV : troubles trophiques
+~ Leriche et Fontaine : que ressent-on à chaque stade ?
+~ AOMI : reliez stade et symptômes.
+
+@ r61-hta-n3-cpl1
+= Associer chaque organe à son atteinte par l’HTA ⇒ Appariement
+~ HTA : que devient chaque organe ?
+~ Hypertendu : quelle atteinte pour quel organe ?
+
+@ r61-hta-organes
+= Associe chaque organe à son atteinte hypertensive ⇒ Appariement organes cibles
+~ Organes cibles de l’HTA : quelle lésion pour chacun ?
+~ Reliez l’organe à la lésion hypertensive.
+
+@ r61-pid-o3-cat1
+= Associer chaque pneumopathie interstitielle à sa catégorie ⇒ Appariement
+~ PID : quelle catégorie pour chaque contexte ?
+~ Pneumopathie interstitielle : reliez contexte et diagnostic.
+
+@ r61-ircr-i3-orient1
+= Associer chaque indice clinique à l’insuffisance respiratoire chronique ⇒ Appariement
+~ IRC : quelle maladie derrière chaque indice ?
+~ Insuffisant respiratoire : reliez signe et cause.
+
+@ r61-valv-chirurgie
+= Associe chaque valvulopathie à la technique chirurgicale privilégiée. ⇒ RA : remplacement valvulaire ; IM primaire : plastie mitrale ; IA : remplacement ± aorte
+~ Valve malade : réparer ou remplacer ?
+~ Quelle intervention pour chaque valvulopathie ?
+
+@ r61-artm-o3-exa1
+= Associer chaque examen de l’artériopathie à son intérêt ⇒ Appariement
+~ AOMI : à quoi sert chaque examen ?
+~ Artères des jambes : quel examen pour quoi ?
+
+@ r61-ekg-e3-sin1
+= Forme de dysfonction sinusale et ECG : appariez. ⇒ Appariement
+~ Sinus défaillant : quel tracé pour quelle forme ?
+~ Dysfonction sinusale : que montre l’ECG ?
+
+@ r61-ekg-j3-pace1
+= Associer chaque stimulation à son aspect ECG ⇒ Appariement
+~ Pacemaker : quel aspect selon le mode ?
+~ Stimulation atriale ou ventriculaire : que voit-on ?
+
+@ r61-ulj-i3-pho1
+= Associer chaque aspect d’ulcère à son type ⇒ Appariement
+~ Ulcère de jambe : quel type selon l’aspect ?
+~ Regardez l’ulcère : veineux, artériel ou autre ?
+
+@ edn-208-ald
+= Implications médico-sociales de l’insuffisance respiratoire chronique : vrai ou faux ? ⇒ ALD 14 si IRC grave
+~ IRC : droits et prise en charge sociale : vrai ou faux ?
+~ Vivre avec une insuffisance respiratoire chronique : vrai ou faux ?
+
+@ edn-235-echo
+= Imagerie d’une péricardite aiguë : vrai ou faux ? ⇒ Échographie systématique ; normale n’élimine pas
+~ Échographie et péricardite : vrai ou faux ?
+~ Péricardite : quels examens d’image ? Vrai ou faux ?
+
+@ edn-228-14-qc
+= Soins locaux d’un ulcère de jambe : vrai ou faux ? ⇒ Lavage à l’eau ou au sérum, pas d’antiseptique, détersion mécanique, pansement selon l’exsudat
+~ Panser un ulcère de jambe : vrai ou faux ?
+~ Ulcère de jambe : que mettre sur la plaie ? Vrai ou faux ?
+
+@ edn-243-frequence
+= Prévalence de l’hypothyroïdie : vrai ou faux ? ⇒ Fréquente, surtout chez la femme et avec l’âge ; forme fruste plus fréquente
+~ Hypothyroïdie : qui est touché ? Vrai ou faux ?
+~ L’hypothyroïdie en population générale : vrai ou faux ?
+
+@ r61-abve-retrait
+= Vrai ou faux sur le retrait d’un cathéter veineux ? ⇒ Retrait dès qu’il n’est plus utile
+~ Quand enlever une voie veineuse ? Vrai ou faux ?
+~ Ôter un cathéter : vrai ou faux ?
+
+@ r61-abve-surveillance
+= Vrai ou faux sur la surveillance d’un cathéter veineux ? ⇒ Évaluer chaque jour l’utilité du cathéter
+~ Patient perfusé : que vérifier ? Vrai ou faux ?
+~ Voie veineuse en place : quels soins ? Vrai ou faux ?
+
+@ r61-mtmv-apa
+= Vrai ou faux sur l’activité physique adaptée (APA) ? ⇒ Prescriptible par tout médecin
+~ L’APA sur ordonnance : vrai ou faux ?
+~ Activité physique prescrite à un malade : vrai ou faux ?
+
+@ r61-ic2-epid
+= Épidémiologie de l’insuffisance cardiaque : vrai ou faux ? ⇒ Fréquente, âgée, 1re cause d’hospitalisation après 65 ans, pronostic sévère
+~ Combien de Français ont une insuffisance cardiaque ? Vrai ou faux ?
+~ Insuffisance cardiaque en France : fréquence et pronostic. Vrai ou faux ?
+
+@ edn-245-17-ohp
+= Diagnostic biologique de l’insuffisance surrénale de l’enfant : vrai ou faux ? ⇒ Dépistage néonatal de la 17-OHP, doses adaptées du Synacthène
+~ Hyperplasie congénitale : quel dosage ? Vrai ou faux ?
+~ 17-OHP et dépistage néonatal : vrai ou faux ?
+
+@ r61-eos-toxicite
+= Rôle délétère de l’excès d’éosinophiles : vrai ou faux ? ⇒ Libération de protéines cationiques cytotoxiques
+~ Éosinophilie massive : quels dégâts ? Vrai ou faux ?
+~ Éosinophilie prolongée et organes : vrai ou faux ?
+
+@ r61-artm-aaa-ttt
+= Traitement de l’anévrisme de l’aorte abdominale : vrai ou faux ? ⇒ Surveillance sous seuil ; chirurgie ouverte ou endoprothèse au-delà
+~ Anévrisme aortique : opérer ou surveiller ? Vrai ou faux ?
+~ AAA : diamètre et chirurgie. Vrai ou faux ?
+
+@ r61-mtmv-psychosociales
+= Vrai ou faux sur le renforcement des compétences psychosociales ? ⇒ Renforcer le sentiment d’efficacité personnelle
+~ Compétences psychosociales : à quoi servent-elles ? Vrai ou faux ?
+~ Apprendre à gérer ses émotions, dès l’enfance : vrai ou faux ?
+
+@ r61-fdr-epid
+= Épidémiologie des facteurs de risque cardiovasculaire : vrai ou faux ? ⇒ Neuf facteurs modifiables expliquent 90 % des infarctus
+~ HTA, diabète, tabac en France : vrai ou faux ?
+~ Facteurs de risque cardiaque : combien de Français ? Vrai ou faux ?
+
+@ r61-pnut-sedentarite
+= Vrai ou faux sur l’inactivité physique et la sédentarité ? ⇒ La sédentarité est un facteur de risque indépendant
+~ Rester assis, ne pas bouger : vrai ou faux ?
+~ Sédentaire ou inactif : quelle différence ? Vrai ou faux ?
+
+@ r61-eos-she
+= Syndrome hyperéosinophilique : vrai ou faux ? ⇒ HE > 1,5 G/L avec atteinte d’organe
+~ SHE : seuil, durée, organes. Vrai ou faux ?
+~ Éosinophiles très élevés depuis des mois : vrai ou faux ?

@@ -980,6 +980,8 @@ x Il ne récidive pas aux grossesses suivantes ⇄ Il récidive souvent aux gros
 ~ Grosse jambe d’un seul côté : comment traiter ? Vrai ou faux ?
 + Surélever la jambe soulage un œdème veineux ⇄ Surélever la jambe aggrave un œdème veineux
 x Une ponction du lymphœdème est conseillée ⇄ Une ponction du lymphœdème est déconseillée
+~ Compression et œdème d’un membre : vrai ou faux ?
+~ Lymphœdème ou insuffisance veineuse : quel traitement ? Vrai ou faux ?
 
 @ r61-oedm-diuretiques
 = Diurétique indiqué ou non pour cet œdème ? ⇒ Indiqué : rétention hydrosodée ; non : veineux, lymphatique, inhibiteur calcique
@@ -5888,6 +5890,8 @@ x L’ECG est inutile ⇄ L’ECG est fait même sans symptôme
 ~ Calcium haut : que faut-il vérifier ? Vrai ou faux ?
 + On le confirme par un second dosage ⇄ Un seul dosage suffit
 x L’albumine n’a pas d’influence ⇄ L’albumine modifie le calcium total
+~ Calcémie élevée : corriger ou recontrôler ? Vrai ou faux ?
+~ Calcium et albumine : vrai ou faux ?
 
 @ r61-hca-ionise
 = Valeurs normales de la calcémie ionisée ? ⇒ 1,15 à 1,30 mmol/L
@@ -8512,6 +8516,8 @@ x La doxylamine est interdite pendant la grossesse ⇄ La doxylamine est possibl
 ~ Conjonctives jaunes : quel signe ?
 ~ Bilirubine au-dessus de {45-60} µmol/L : que voit-on sur la peau ?
 ~ Peau jaune et yeux jaunes : quel mot médical ?
+~ Urines foncées et sclères jaunes : quel signe ?
+~ Hyperbilirubinémie visible à l’œil nu : quel nom ?
 
 @ r61-ict-demarche
 = Ordonne la démarche devant un ictère de l’adulte. ⇒ Bilirubine libre ou conjuguée → bilan hépatique → échographie → examen ciblé
@@ -8629,6 +8635,8 @@ x Les selles sont décolorées ⇄ Les selles sont colorées
 = Ictère apparu à J3 chez un nouveau-né à terme en bonne santé : diagnostic ? ⇒ Ictère physiologique
 ~ Bébé à terme en forme qui jaunit au 3e jour : quel diagnostic ?
 ~ Jaunisse banale de la première semaine de vie : quel nom ?
+~ Bilirubine libre modérée à J{2-4}, bébé qui tète bien : quel ictère ?
+~ Immaturité de la glucuronoconjugaison à la naissance : quel ictère ?
 
 @ r61-ict-nn-precoce
 = Quels éléments rendent un ictère néonatal pathologique ? ⇒ Apparition avant 24 h de vie ; Selles décolorées ; Persistance au-delà de 14 jours
@@ -9690,6 +9698,8 @@ x Un calcul de la vésicule en est la cause habituelle ⇄ Un calcul de la vési
 = Fibrose hépatique diffuse avec nodules de régénération : quelle maladie ? ⇒ Cirrhose
 ~ Quel stade final de fibrose du foie se définit par des nodules ?
 ~ Foie dur, bosselé et cicatriciel : quelle maladie ?
+~ Nodules et fibrose annulaire à la biopsie du foie : quel diagnostic ?
+~ Stade F4 de fibrose hépatique : quel nom ?
 
 @ r61-cir-diag
 = Méthodes diagnostiques d’une cirrhose compensée ? ⇒ Élastométrie impulsionnelle ; Score FIB-4 ; Échographie hépatique ; Biopsie hépatique en cas de doute
@@ -9827,12 +9837,16 @@ x Un calcul de la vésicule en est la cause habituelle ⇄ Un calcul de la vési
 ~ Cirrhose : que voit-on sur la peau ? Vrai ou faux ?
 + Les ongles peuvent blanchir ⇄ Les ongles deviennent verts
 x Une peau normale l’exclut ⇄ Une peau normale ne l’exclut pas
+~ Peau et ongles du cirrhotique : vrai ou faux ?
+~ Signes cutanés d’une maladie du foie : vrai ou faux ?
 
 @ r61-cir-r3-pon1
 = Cirrhose avec ascite : indications et technique de la ponction exploratrice, vrai ou faux ? ⇒ Vrai/Faux
 ~ Piquer une ascite : vrai ou faux ?
 + Plus de 250 neutrophiles par mm³ prouvent l’infection ⇄ Il en faut plus de 5 000 par mm³
 x On ne pique que si le patient a mal ⇄ On pique toute ascite récente ou qui s’aggrave
+~ Ponction d’ascite chez un cirrhotique : vrai ou faux ?
+~ Ascite : quand et où ponctionner ? Vrai ou faux ?
 
 @ r61-cir-s-hd1
 = Hémorragie digestive du cirrhotique : hémoglobine cible de la transfusion ? ⇒ 7 à 8 g/dL
@@ -10652,6 +10666,8 @@ x Les reins sont petits à l’échographie ⇄ Les reins sont normaux à l’é
 ~ D’où vient cette ascite ? Vrai ou faux ?
 + Le gradient d’albumine aide à trouver la cause ⇄ La couleur du liquide suffit à trouver la cause
 x Une ascite sanglante est habituelle dans la cirrhose ⇄ Une ascite sanglante fait craindre un cancer
+~ Liquide dans le ventre : pourquoi ? Vrai ou faux ?
+~ Cirrhose, cancer, cœur et ascite : vrai ou faux ?
 
 @ r61-asci-r3-vol1
 = Ascite : volume minimal détectable à l’échographie ? ⇒ Environ 100 mL
@@ -15563,6 +15579,8 @@ x Un traumatisme récent exclut une tumeur ⇄ Un traumatisme peut faire découv
 ~ Menuisier et cancer du nez : vrai ou faux ?
 + Le signe d’appel est un nez bouché d’un côté ⇄ Le nez reste en général libre
 x Le tabac en est la cause principale ⇄ Les poussières de bois en sont la cause principale
+~ Adénocarcinome nasal et poussières de bois : vrai ou faux ?
+~ Cancer ORL du menuisier : vrai ou faux ?
 
 @ r61-vads-buccal
 = Aspect typique d’un carcinome de la cavité buccale ? ⇒ Base indurée à la palpation ; Saignement au contact ; Persistance au-delà de 3 semaines
@@ -15685,6 +15703,8 @@ x Le tabac en est la cause principale ⇄ Les poussières de bois en sont la cau
 ~ Voix enrouée du fumeur : vrai ou faux ?
 + Plus de 3 semaines impose de regarder les cordes ⇄ On peut attendre six mois avant de regarder les cordes
 x Un cancer des cordes fait vite des métastases ⇄ Un cancer des cordes métastase tard
+~ Dysphonie et cancer laryngé : vrai ou faux ?
+~ Que savoir du cancer du larynx ? Vrai ou faux ?
 
 @ r61-vads-localisation
 = Associe chaque cancer à son signe révélateur typique. ⇒ Larynx : dysphonie ; hypopharynx : dysphagie ; cavum : otite séromuqueuse
@@ -15696,6 +15716,8 @@ x Un cancer des cordes fait vite des métastases ⇄ Un cancer des cordes métas
 ~ Ganglions des cancers ORL : vrai ou faux ?
 + Le cavum donne souvent des ganglions du cou ⇄ Le cavum donne rarement des ganglions du cou
 x Une adénopathie cervicale isolée exclut un cancer ORL ⇄ Une adénopathie cervicale isolée peut révéler un cancer ORL
+~ Où métastasent les cancers ORL ? Vrai ou faux ?
+~ Aires ganglionnaires du cou : vrai ou faux ?
 
 @ r61-vads-otalgie
 = Otalgie chez un fumeur, tympan normal : examen à faire ? ⇒ Examen ORL complet avec nasofibroscopie
@@ -15718,6 +15740,8 @@ x Une adénopathie cervicale isolée exclut un cancer ORL ⇄ Une adénopathie c
 ~ Trouver tôt un cancer de la bouche : vrai ou faux ?
 + Une tache blanche persistante se montre ⇄ Une tache blanche persistante est banale
 x Seuls les hommes âgés sont touchés ⇄ Des sujets jeunes sont touchés, dont par HPV
+~ Buveur et fumeur : examiner la bouche. Vrai ou faux ?
+~ Cancers ORL : dépistage possible ? Vrai ou faux ?
 
 @ r61-vads-prev-tert
 = Mesures de suivi après traitement d’un cancer des VADS ? ⇒ Arrêt du tabac ; Dosage régulier de la TSH ; Fluoration dentaire ; Surveillance d’un second cancer
@@ -19774,3 +19798,773 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Quels facteurs favorisent la formation des calculs ? ⇒ Diurèse insuffisante ; Hypercalciurie ; Hypocitraturie ; Stase urinaire ; Infection à germe uréasique
 ~ Pourquoi fait-on des calculs urinaires ?
 ~ Lithiase : quels facteurs la favorisent ?
+
+@ r61-bili-echo-cholecystite
+= Signes échographiques de cholécystite aiguë ? ⇒ Paroi épaissie de plus de 4 mm ; Double contour pariétal ; Calcul enclavé dans le collet ; Murphy échographique
+~ Cholécystite : que montre l’échographie ?
+~ Vésicule infectée : quels aspects échographiques ?
+
+@ r61-bili-k3-chol1
+= Échographie de cholécystite aiguë : signes ? ⇒ Paroi épaissie feuilletée ; Calcul enclavé dans le collet ; Douleur au passage de la sonde
+~ Vésicule inflammatoire : que voit l’échographiste ?
+~ Quels signes d’échographie confirment une cholécystite ?
+
+@ r61-dnsa-j3-comp1
+= Dénutrition du sujet âgé : complications ? ⇒ Infections urinaires ; Allongement des hospitalisations ; Escarres
+~ Que provoque la dénutrition à un âge avancé ?
+~ Aîné amaigri et dénutri : quelles complications ?
+
+@ r61-dnsa-n3-cpl1
+= Sujet âgé dénutri : conséquences à redouter ? ⇒ Infections ; Escarres ; Chutes ; Mortalité accrue
+~ Dénutrition à 85 ans : que craindre ?
+~ Quelles conséquences si un aîné reste dénutri ?
+
+@ r61-dnsa-x2-cpl1
+= Complications de la dénutrition du sujet âgé ? ⇒ Retard de cicatrisation ; Toxicité médicamenteuse ; Entrée en institution
+~ Dénutrition après 70 ans : quels dangers ?
+~ Manque d’apports chez l’aîné : quelles suites ?
+
+@ r61-ugd-u3-hp1
+= Ulcère gastroduodénal : deux principales causes ? ⇒ Helicobacter pylori ; AINS et aspirine
+~ Ulcère de l’estomac ou du duodénum : pourquoi ?
+~ D’où viennent la plupart des ulcères gastroduodénaux ?
+
+@ r61-pchr-e3-gen1
+= Pancréatite chronique : causes en dehors de l’alcool ? ⇒ Mutation CFTR ; Pancréatite auto-immune ; Hyperparathyroïdie
+~ Pancréatite chronique d’un abstinent : quelles causes ?
+~ Pancréas calcifié sans alcool : pourquoi ?
+
+@ lot-275-10
+= Mesures avant une splénectomie programmée ? ⇒ Vaccination antipneumococcique ; Vaccination antiméningococcique ; Vaccination anti-Haemophilus b ; Antibioprophylaxie par pénicilline V
+~ Avant de retirer une rate : que prévoir ?
+~ Splénectomie prévue : quelles précautions ?
+
+@ r61-tcan-g3-ext1
+= Extravasation de chimiothérapie : conduite ? ⇒ Arrêt immédiat de la perfusion ; Aspiration par le cathéter laissé en place ; Avis spécialisé
+~ Chimiothérapie passée sous la peau : que faire ?
+~ Perfusion de cytotoxique hors de la veine : quels gestes ?
+
+@ lot-282-05
+= Examens du diagnostic positif d’une MICI ? ⇒ Iléocoloscopie avec biopsies ; Entéro-IRM ; Calprotectine fécale ; Recherche de Clostridioides difficile
+~ Confirmer une MICI : par quels examens ?
+~ Crohn ou RCH suspecté : quels examens demander ?
+
+@ r61-hemr-t-thr1
+= Thrombose hémorroïdaire externe : aspect ? ⇒ Tuméfaction bleutée ; Marge anale ; Douleur brutale
+~ Thrombose hémorroïdaire : que voit-on ?
+~ Douleur anale brutale par thrombose : quel examen ?
+
+@ edn-261-prognostic
+= Quels facteurs sont de mauvais pronostic dans la néphropathie à IgA ? ⇒ Protéinurie persistante supérieure à 1 g/24 h ; HTA ; Insuffisance rénale au diagnostic ; Fibrose interstitielle à la biopsie
+~ Maladie de Berger : quand craindre l’insuffisance rénale ?
+~ Néphropathie à IgA : qu’est-ce qui assombrit l’avenir ?
+
+@ r61-hemr-l-fac1
+= Pathologie hémorroïdaire : facteurs favorisants ? ⇒ Station assise prolongée aux toilettes ; Troubles du transit ; Grossesse et post-partum
+~ Qu’est-ce qui favorise les hémorroïdes ?
+~ Crises hémorroïdaires : dans quels contextes ?
+
+@ edn-266-pression
+= Traitement non spécifique de la polykystose rénale ? ⇒ IEC ou ARA2 contre l’HTA ; Hydratation abondante ; Éviter les AINS
+~ Polykystose rénale : quelles mesures pour tous ?
+~ Reins polykystiques : quelles mesures générales ?
+
+@ r61-nglo-d3-gna1
+= GNA post-streptococcique : arguments paracliniques ? ⇒ C3 abaissé ; ASLO élevées ; Hématurie avec cylindres hématiques
+~ Rein après une angine à streptocoque : quels résultats ?
+~ GNA post-streptococcique : que montrent les examens ?
+
+@ r61-nglo-x2-gna1
+= GNA post-infectieuse : arguments paracliniques ? ⇒ C3 abaissé transitoirement ; ASLO élevés ; Hématurie
+~ GNA après une infection : quels examens l’appuient ?
+~ Syndrome néphritique post-infectieux : quelles données biologiques ?
+
+@ r61-bili-e3-cpl1
+= Cholécystite aiguë : complications ? ⇒ Perforation ; Iléus biliaire ; Cholécystite gangréneuse
+~ Cholécystite négligée : que craindre ?
+~ Vésicule infectée : quelles complications ?
+
+@ lot-272-16
+= Quelles sont des causes de gastrite ou de gastropathie ? ⇒ Helicobacter pylori ; Auto-immunité ; AINS ; Reflux biliaire ; Maladie de Crohn
+~ Muqueuse gastrique inflammée : quelles origines ?
+~ Gastrite : à quoi peut-elle être due ?
+
+@ r61-apsp-examen-adulte
+= Éléments de l’examen de non-contre-indication au sport chez l’adulte ? ⇒ Antécédents familiaux de mort subite ; Symptômes à l’effort ; Auscultation cardiaque ; Pression artérielle
+~ Certificat de sport d’un adulte : que vérifier ?
+~ Avant le sport, que comporte l’examen d’un adulte ?
+
+@ lot-285-19
+= Causes de diarrhée sécrétoire ? ⇒ Colite microscopique ; VIPome ; Adénome villeux du rectum ; Malabsorption des sels biliaires
+~ Diarrhée abondante persistant à jeun : quelles causes ?
+~ Quelles maladies font sécréter l’intestin ?
+
+@ r61-bili-e3-chol1
+= Lithiase cholestérolique : médicaments favorisants ? ⇒ Fibrates ; Analogues de la somatostatine ; Œstrogènes
+~ Quels médicaments favorisent les calculs de cholestérol ?
+~ Calculs biliaires sous traitement : quels médicaments ?
+
+@ lot-288-07
+= Rectorragies attribuées aux hémorroïdes : quand faire une coloscopie ? ⇒ Âge supérieur à 50 ans ; Anémie ferriprive ; Antécédent familial de cancer colorectal ; Sang mêlé aux selles
+~ Sang rouge et hémorroïdes : quand explorer le côlon ?
+~ Hémorroïdes qui saignent : quels éléments imposent une coloscopie ?
+
+@ r61-dnsa-i-bes1
+= Besoins nutritionnels du sujet âgé : principes ? ⇒ Besoins non diminués ; Protéines augmentées en cas d’agression ; Hydratation malgré une soif diminuée ; Vitamine D supplémentée
+~ Nourrir un aîné : quels principes ?
+~ Après 70 ans, quels besoins alimentaires ?
+
+@ r61-obes-e3-evo1
+= Après amaigrissement : mécanismes favorisant la reprise pondérale ? ⇒ Baisse de la leptine ; Hausse de la ghréline ; Baisse de la dépense de repos
+~ Pourquoi reprend-on du poids après un régime ?
+~ Poids perdu puis repris : quels mécanismes ?
+
+@ r61-apsp-a-nen1
+= Enfant sportif : principes nutritionnels ? ⇒ Couvrir les besoins de croissance ; Goûter avant l’entraînement ; Surveiller la courbe de croissance
+~ Jeune sportif : comment l’alimenter ?
+~ Enfant qui s’entraîne : quelles règles alimentaires ?
+
+@ r61-amgr-e3-dep1
+= Malabsorption : anomalies biologiques évocatrices ? ⇒ Hypoalbuminémie ; Baisse du TP ; Hypocalcémie
+~ Malabsorption : que montre la prise de sang ?
+~ Intestin qui absorbe mal : quels résultats perturbés ?
+
+@ r61-amgr-malabsorption
+= Signes cliniques évoquant une malabsorption ? ⇒ Stéatorrhée ; Appétit conservé ; Anémie carentielle ; Hématomes par carence en vitamine K
+~ Malabsorption : quels signes ?
+~ Maigrir en mangeant bien : quels signes de malabsorption ?
+
+@ lot-292-13
+= Éléments du bilan préthérapeutique clinique ? ⇒ Performance status ; Évaluation de l’état nutritionnel ; Score G8 chez le sujet âgé ; Consultation dentaire avant bisphosphonates
+~ Avant de traiter un cancer : qu’évaluer cliniquement ?
+~ Cancer : quel bilan clinique avant traitement ?
+
+@ r61-dgk-a-pre1
+= Bilan préthérapeutique d’un cancer : éléments cliniques ? ⇒ Score G8 si âgé ; Préservation de la fertilité ; État nutritionnel
+~ Cancer à traiter : que vérifier chez le patient ?
+~ Bilan avant traitement anticancéreux : quels points cliniques ?
+
+@ r61-amgr-mecanismes
+= Quatre grands mécanismes d’amaigrissement ? ⇒ Diminution des apports ; Malabsorption ou maldigestion ; Augmentation des dépenses ; Pertes urinaires de glucose
+~ Perdre du poids : par quels quatre mécanismes ?
+~ Amaigrissement : comment classer ses causes ?
+
+@ r61-lomb-l-chr1
+= Lombalgie : facteurs de chronicisation (drapeaux jaunes) ? ⇒ Croyances erronées ; Faible soutien social ; Peur-évitement
+~ Drapeaux jaunes : lesquels citer ?
+~ Mal de dos : quels facteurs psychosociaux le font durer ?
+
+@ r61-mici-r2-cpl1
+= Complications des MICI ? ⇒ Colectasie ; Thromboses veineuses ; Cancer colorectal ; Abcès et fistules
+~ Crohn ou RCH : que craindre ?
+~ MICI évoluée : quelles complications ?
+
+@ r61-tcan-e3-ici1
+= Inhibiteurs de checkpoint : toxicités immunologiques ? ⇒ Thyroïdite ; Colite ; Pneumopathie
+~ Immunothérapie anticancéreuse : quels effets indésirables ?
+~ Anti-PD-1 : quels organes peuvent s’enflammer ?
+
+@ r61-lomb-w2-dd1
+= Lombalgie : drapeaux rouges orientant vers une cause secondaire ? ⇒ Âge > 50 ans au début ; Fièvre ; Antécédent de cancer ; Douleur non mécanique nocturne
+~ Mal de dos : quels signes font craindre une maladie grave ?
+~ Lombalgie : quels éléments d’alarme ?
+
+@ r61-cnst-y2-org1
+= Constipation de l’enfant : causes organiques ou congénitales ? ⇒ Maladie de Hirschsprung ; Hypothyroïdie ; Maladie cœliaque
+~ Enfant constipé : quelles maladies chercher ?
+~ Constipation secondaire de l’enfant : quelles causes ?
+
+@ lot-285-07
+= Médicaments fréquemment responsables de diarrhée chronique ? ⇒ Metformine ; Colchicine ; Inhibiteur de la pompe à protons ; Olmésartan
+~ Quels médicaments entretiennent une diarrhée ?
+~ Selles liquides au long cours : quels traitements suspecter ?
+
+@ r61-dch-k3-med1
+= Diarrhée chronique : médicaments fréquemment en cause ? ⇒ Metformine ; Mycophénolate ; Inhibiteurs de points de contrôle immunitaire
+~ Diarrhée persistante : que chercher sur l’ordonnance ?
+~ Quels médicaments provoquent une diarrhée durable ?
+
+@ r61-hemu-a-mec2
+= Hématurie d’origine glomérulaire : arguments ? ⇒ Hématies déformées ; Cylindres hématiques ; Protéinurie associée
+~ Sang urinaire venant du glomérule : quels indices ?
+~ Quels éléments urinaires signent une origine glomérulaire ?
+
+@ r61-irc-a-cau2
+= Atteinte tubulo-interstitielle chronique : étiologies ? ⇒ Inhibiteurs de calcineurine ; Lithium ; Uropathie obstructive
+~ Tubules et interstitium lentement détruits : par quoi ?
+~ Néphropathie interstitielle chronique : quelles causes ?
+
+@ r61-rgoh-l-sio1
+= RGO : mécanismes ? ⇒ Hypotonie permanente du sphincter ; Perte de la pince diaphragmatique ; Ralentissement de la vidange gastrique
+~ Pourquoi l’acide remonte-t-il dans l’œsophage ?
+~ Reflux : quelles défaillances anatomiques ou motrices ?
+
+@ lot-292-16
+= Facteurs pronostiques anatomopathologiques ? ⇒ Grade histologique ; Nombre de ganglions envahis ; Emboles lymphovasculaires ; Marges de résection
+~ Pièce opératoire d’un cancer : quels éléments pronostiques ?
+~ Analyse d’une tumeur : qu’est-ce qui prédit l’évolution ?
+
+@ r61-dgk-a-pro1
+= Compte rendu anatomopathologique : facteurs pronostiques ? ⇒ Emboles vasculaires ; Marges d’exérèse ; Grade
+~ Compte rendu d’anapath : que lire pour le pronostic ?
+~ Tumeur opérée : quels critères microscopiques comptent ?
+
+@ edn-289-03-v58
+= Facteurs de risque de hernie ou d’éventration ? ⇒ Toux chronique ; Ascite ; Infection du site opératoire ; Prématurité
+~ Hernies : quels facteurs favorisants ?
+~ Éventration ou hernie : qui est à risque ?
+
+@ r61-hepm-examens
+= Examens de première intention devant une hépatomégalie ? ⇒ Échographie abdominale ; Bilan hépatique complet ; TP et NFS-plaquettes
+~ Gros foie : quels examens d’abord ?
+~ Hépatomégalie : quel bilan initial ?
+
+@ r61-hepm-i-def1
+= Hépatomégalie : définition clinique ? ⇒ Flèche hépatique > 12 cm ; Mesure sur la ligne médioclaviculaire droite ; Bord inférieur palpable sans ptose ; Limite supérieure de matité repérée
+~ Comment définit-on un gros foie à l’examen ?
+~ Mesurer un foie : quels critères d’hépatomégalie ?
+
+@ r61-nglo-t-ttt1
+= Glomérulopathie : traitement néphroprotecteur ? ⇒ IEC ou ARA2 ; PA < 130/80 ; Restriction sodée ; Inhibiteur de SGLT2
+~ Protéger le rein dans une glomérulopathie : comment ?
+~ Protéinurie glomérulaire : quelles mesures non spécifiques ?
+
+@ r61-cgen-i-pro1
+= Cancers professionnels en France : données ? ⇒ 15 000 à 30 000 cas par an ; Moins de 2 000 reconnus par an ; Majorité liée à l’amiante ; Environ 80 % chez l’homme
+~ Cancers liés au travail : quels chiffres ?
+~ Cancer professionnel : quelles affirmations sont justes ?
+
+@ r61-tcan-t-ini1
+= Avant une chimiothérapie : mesures ? ⇒ Chambre implantable ; Soins dentaires ; Sérologie VHB ; Bilan rénal et hépatique
+~ Chimiothérapie prévue : que faire avant ?
+~ Préparer une chimiothérapie : quelles précautions ?
+
+@ r61-hemr-chirurgie
+= Indications de la chirurgie hémorroïdaire ? ⇒ Prolapsus permanent ; Échec du traitement instrumental ; Thromboses récidivantes ; Fissure anale associée
+~ Hémorroïdes : quand opérer ?
+~ Quels patients proposer à l’hémorroïdectomie ?
+
+@ r61-hemr-l-chi1
+= Hémorroïdectomie de Milligan-Morgan : complications ? ⇒ Douleur postopératoire ; Rétention urinaire ; Hémorragie secondaire vers J10
+~ Après hémorroïdectomie : que craindre ?
+~ Milligan-Morgan : quelles suites compliquées ?
+
+@ r61-splm-l-pro1
+= Asplénie programmée : vaccins et antibiotique ? ⇒ Vaccination antipneumococcique ; Vaccination antiméningococcique ; Antibioprophylaxie par pénicilline V
+~ Rate à retirer : comment prévenir les infections ?
+~ Avant splénectomie : quelles mesures anti-infectieuses ?
+
+@ r61-amgr-e3-amai1
+= Amaigrissement avec appétit conservé : causes ? ⇒ Hyperthyroïdie ; Diabète décompensé ; Malabsorption
+~ Maigrir en mangeant bien : pourquoi ?
+~ Perte de poids sans anorexie : quelles causes ?
+
+@ edn-266-revelation
+= Circonstances de découverte d’une polykystose rénale ? ⇒ Hypertension artérielle précoce ; Gros reins bilatéraux palpables ; Hématurie macroscopique
+~ Comment découvre-t-on une polykystose rénale ?
+~ PKRAD : quels signes la révèlent ?
+
+@ r61-pkad-k3-cli1
+= Polykystose rénale autosomique dominante : circonstances de découverte ? ⇒ HTA précoce ; Gros reins palpables ; Hémorragie méningée
+~ Polykystose rénale : par quels tableaux se révèle-t-elle ?
+~ Quels signes amènent au diagnostic de PKRAD ?
+
+@ r61-nvas-i-dia1
+= Sténose de l’artère rénale : imagerie ? ⇒ Écho-doppler des artères rénales ; Angioscanner ; Angio-IRM ; Index de résistance
+~ Artère rénale rétrécie : quels examens la montrent ?
+~ HTA rénovasculaire suspectée : quelle imagerie ?
+
+@ r61-splm-b-hep1
+= Splénomégalie : signes orientant vers une hépatopathie ? ⇒ Angiomes stellaires ; Circulation collatérale ; Foie dur à bord tranchant ; Ongles blancs
+~ Rate palpable : quels signes de cirrhose ?
+~ Grosse rate d’origine hépatique : quels indices ?
+
+@ r61-cnst-complications-enfant
+= Complications de la constipation chronique de l’enfant ? ⇒ Encoprésie ; Fécalome ; Infections urinaires récidivantes ; Fissure anale
+~ Enfant constipé depuis des mois : que craindre ?
+~ Constipation infantile prolongée : quelles complications ?
+
+@ r61-cnst-k3-comp1
+= Constipation chronique de l’enfant : complications ? ⇒ Encoprésie par regorgement ; Fissure anale ; Infections urinaires
+~ Que provoque une constipation négligée chez l’enfant ?
+~ Selles retenues chez l’enfant : quelles suites ?
+
+@ r61-cnst-n3-enf1
+= Enfant constipé chronique : conséquences possibles ? ⇒ Encoprésie ; Fissure anale ; Infections urinaires ; Retentissement psychologique
+~ Constipation persistante d’un enfant : quels retentissements ?
+~ Enfant qui ne va pas à la selle : quelles conséquences ?
+
+@ r61-cnst-p3-cpl1
+= Constipation chronique de l’enfant : complications urinaires et psychosociales ? ⇒ Troubles mictionnels ; Infections urinaires ; Moqueries et conflits familiaux
+~ Enfant constipé : quels effets sur la vessie et la vie sociale ?
+~ Constipation de l’enfant : quelles conséquences hors du tube digestif ?
+
+@ r61-dch-e3-coel1
+= Maladie cœliaque : complications non tumorales ? ⇒ Ostéoporose ; Hyposplénisme ; Infertilité
+~ Maladie cœliaque négligée : quelles complications bénignes ?
+~ Cœliaque non traité : que craindre hors lymphome ?
+
+@ lot-271-01
+= Facteurs favorisant le reflux gastro-œsophagien de l’adulte ? ⇒ Surpoids ; Hernie hiatale ; Grossesse ; Inhibiteurs calciques
+~ Qu’est-ce qui favorise le RGO ?
+~ Reflux de l’adulte : quels facteurs ?
+
+@ r61-kepi-hpv
+= Types d’HPV à haut risque oncogène ? ⇒ HPV 16 ; HPV 18 ; HPV 31
+~ Quels HPV donnent des cancers ?
+~ HPV oncogènes : lesquels retenir ?
+
+@ r61-dch-m-ex1
+= Diarrhée chronique : biologie de première intention ? ⇒ NFS ; Ionogramme sanguin ; CRP ; TSH
+~ Diarrhée chronique : quel premier bilan sanguin ?
+~ Diarrhée qui traîne : que doser d’emblée ?
+
+@ r61-crea-o-par1
+= IRA présumée parenchymateuse : examens ? ⇒ Bandelette urinaire ; Albuminurie ; Chaînes légères libres ; Bilan immunologique orienté
+~ IRA organique : quels examens ?
+~ Atteinte du parenchyme rénal : que demander ?
+
+@ r61-bili-i-vbp2
+= Calcul de la VBP hors urgence : options ? ⇒ Sphinctérotomie endoscopique puis cholécystectomie ; Extraction transcystique peropératoire ; Cholédocotomie sous cœlioscopie
+~ Calcul du cholédoque sans urgence : que faire ?
+~ Lithiase de la VBP non compliquée : quels traitements ?
+
+@ lot-285-01
+= Diarrhée chronique de l’enfant : causes organiques à rechercher ? ⇒ Maladie cœliaque ; Mucoviscidose ; Allergie aux protéines du lait de vache ; Giardiose
+~ Enfant diarrhéique depuis un mois : quelles maladies ?
+~ Diarrhée qui dure chez l’enfant : quelles causes organiques ?
+
+@ r61-amgr-c-dia1
+= Perte de poids significative : seuils ? ⇒ ≥ 5 % en 1 mois ; ≥ 10 % en 6 mois
+~ À partir de combien une perte de poids compte-t-elle ?
+~ Amaigrissement : quels pourcentages alertent ?
+
+@ r61-ugd-fdr-compl
+= Quels facteurs favorisent les complications d’un ulcère ? ⇒ AINS ; Aspirine à faible dose ; Anticoagulants ; Âge supérieur à 65 ans ; Antécédent d’ulcère compliqué
+~ Ulcère : quels patients risquent de saigner ou perforer ?
+~ Ulcère compliqué : quels facteurs de risque ?
+
+@ r61-ugd-a-gas1
+= Gastrite : causes ? ⇒ Helicobacter pylori ; AINS et aspirine ; Auto-immunité
+~ Qu’est-ce qui enflamme l’estomac ?
+~ Gastrite : quelles étiologies ?
+
+@ lot-281-07
+= Biologie évocatrice de pancréatite chronique ? ⇒ Élastase fécale abaissée ; Hyperglycémie ; Cholestase si sténose biliaire
+~ Pancréatite chronique : quels résultats sanguins ou fécaux ?
+~ Quels dosages plaident pour une pancréatite chronique ?
+
+@ r61-hepm-kyste
+= Aspect scanner d’un kyste biliaire simple ? ⇒ Densité liquidienne homogène ; Paroi fine ; Absence de rehaussement
+~ Kyste du foie banal : que montre le scanner ?
+~ Scanner hépatique : quels traits d’un kyste simple ?
+
+@ r61-hern-e3-fdr1
+= Hernie inguinale de l’adulte : facteurs favorisants ? ⇒ Toux chronique ; Dysurie par adénome prostatique ; Sexe masculin
+~ Hernie de l’aine : qu’est-ce qui la favorise ?
+~ Quels adultes font une hernie inguinale ?
+
+@ edn-252-risque
+= Facteurs de risque de dénutrition chez le sujet âgé ? ⇒ Mauvais état bucco-dentaire ; Isolement social ; Régime sans sel strict ; Dépression
+~ Quels aînés risquent la dénutrition ?
+~ Aîné qui mange mal : quels facteurs en cause ?
+
+@ r61-irc-nic
+= Causes de néphropathie interstitielle chronique ? ⇒ Reflux vésico-urétéral ; Lithium ; Intoxication au plomb ; Sarcoïdose
+~ Rein interstitiel chronique : quelles causes ?
+~ NIC : quelles étiologies ?
+
+@ lot-277-05
+= Mécanismes de formation des calculs cholestéroliques ? ⇒ Sursaturation de la bile en cholestérol ; Nucléation de cristaux ; Hypomotilité vésiculaire
+~ Calcul de cholestérol : comment se forme-t-il ?
+~ Pourquoi la bile précipite-t-elle en calculs cholestéroliques ?
+
+@ r61-bili-a-phy1
+= Lithiase pigmentaire noire : causes favorisantes ? ⇒ Hémolyse chronique ; Cirrhose ; Nutrition parentérale
+~ Calculs pigmentaires noirs : chez qui ?
+~ Quelles maladies donnent des calculs biliaires noirs ?
+
+@ r61-dnsa-l-pec2
+= Dénutrition du sujet âgé : mesures associées ? ⇒ Levée des régimes restrictifs ; Activité physique ; Prévention du syndrome de renutrition
+~ Aîné dénutri : que faire à côté des apports ?
+~ Renutrition d’un aîné : quelles mesures complémentaires ?
+
+@ r61-pchr-insuffisances
+= Manifestations de l’insuffisance pancréatique au stade tardif ? ⇒ Stéatorrhée ; Diabète insulinoprive ; Carence en vitamine D
+~ Pancréas détruit : quels signes ?
+~ Pancréatite chronique tardive : quelles carences ou maladies ?
+
+@ r61-vomi-g-cau1
+= Causes extradigestives de vomissements ? ⇒ Hypercalcémie ; Hypertension intracrânienne ; Grossesse
+~ Vomissements : quelles causes hors du tube digestif ?
+~ Vomir à ventre souple : à quoi penser ?
+
+@ r61-nvas-i-sar3
+= Sténose athéromateuse de l’artère rénale : évolution ? ⇒ Occlusion ; Atrophie rénale ; Insuffisance rénale ; Œdème pulmonaire flash
+~ Artère rénale athéromateuse : que devient-elle ?
+~ Sténose rénale non traitée : quelles suites ?
+
+@ r61-amgr-depistage
+= Examens de dépistage d’une malabsorption ou d’une maldigestion ? ⇒ Anticorps anti-transglutaminase IgA ; Dosage des IgA totales ; Élastase fécale ; Vitamine B12 et folates
+~ Malabsorption suspectée : quels tests d’abord ?
+~ Intestin ou pancréas en cause : quels examens de débrouillage ?
+
+@ r61-cnst-e3-hir1
+= Constipation du nouveau-né : signes évocateurs de Hirschsprung ? ⇒ Retard d’émission du méconium ; Distension abdominale ; Débâcle au toucher rectal
+~ Hirschsprung du nouveau-né : quels signes ?
+~ Bébé constipé dès la naissance : quand craindre un Hirschsprung ?
+
+@ r61-cnst-l-org1
+= Constipation de l’adulte : causes secondaires ? ⇒ Inhibiteurs calciques ; Diabète avec neuropathie ; Sclérose en plaques
+~ Adulte constipé : quelles causes secondaires ?
+~ Constipation : quels médicaments ou maladies en cause ?
+
+@ r61-apsp-i-ci1
+= Certificat de non-contre-indication : situations qui l’interdisent ? ⇒ Cardiopathie à risque de mort subite ; Myocardite récente ; Épilepsie non contrôlée pour certains sports ; Décollement de rétine pour les sports de contact
+~ Quand refuser un certificat de sport ?
+~ Sport interdit : quelles maladies ?
+
+@ r61-apsp-i-ci3
+= Cardiopathies à risque de mort subite du sportif ? ⇒ Cardiomyopathie hypertrophique ; Dysplasie arythmogène du ventricule droit ; Anomalie de naissance des coronaires ; Syndrome du QT long
+~ Sportif jeune : quelles maladies cardiaques peuvent tuer ?
+~ Mort subite sur le terrain : quelles cardiopathies ?
+
+@ r61-mici-o-dg1
+= Suspicion de maladie de Crohn : examens ? ⇒ Iléocoloscopie avec biopsies ; Entéro-IRM ; Calprotectine fécale ; Examens des selles
+~ Maladie de Crohn : quels examens pour l’affirmer ?
+~ Crohn probable : que demander ?
+
+@ lot-281-10
+= Principes du traitement de la pancréatite chronique ? ⇒ Sevrage alcoolique et tabagique ; Extraits pancréatiques aux repas ; Insulinothérapie si diabète
+~ Pancréatite chronique : comment la prendre en charge ?
+~ Traiter une pancréatite chronique : quelles mesures ?
+
+@ r61-tcan-e3-rt1
+= Radiothérapie : facteurs augmentant la radiosensibilité tumorale ? ⇒ Bonne oxygénation ; Prolifération rapide ; Chimiothérapie concomitante
+~ Tumeur radiosensible : quels facteurs ?
+~ Qu’est-ce qui rend une radiothérapie plus efficace ?
+
+@ r61-hepm-pbh-ci
+= Contre-indications de la biopsie hépatique transpariétale ? ⇒ TP < 50 % ou plaquettes < 60 000 ; Ascite abondante ; Suspicion de kyste hydatique
+~ Piquer le foie à travers la peau : quand l’éviter ?
+~ Biopsie du foie : qu’est-ce qui l’interdit ?
+
+@ r61-hepm-pbh-ind
+= Indications de la biopsie hépatique ? ⇒ Hépatopathie de cause indéterminée ; Suspicion d’hépatite auto-immune ; Nodule non caractérisé
+~ Biopsie du foie : dans quels cas ?
+~ Pourquoi biopsier un foie ?
+
+@ r61-pkad-i-trt2
+= Polykystose : douleur lombaire aiguë, causes ? ⇒ Hémorragie intrakystique ; Infection de kyste ; Lithiase ; Rupture de kyste
+~ Polykystique qui a brutalement mal au flanc : pourquoi ?
+~ PKRAD et douleur aiguë : quelles causes ?
+
+@ lot-282-03
+= Facteurs impliqués dans la physiopathologie des MICI ? ⇒ Prédisposition génétique ; Dysbiose du microbiote ; Tabac aggravant la maladie de Crohn ; Réponse immunitaire muqueuse dérégulée
+~ D’où viennent les MICI ?
+~ MICI : quels mécanismes en cause ?
+
+@ r61-nglo-o-gna1
+= Glomérulonéphrite aiguë post-streptococcique : arguments biologiques ? ⇒ Baisse transitoire du C3 ; Anticorps antistreptococciques élevés ; Hématurie avec protéinurie
+~ GNA post-streptococcique : que montre la prise de sang ?
+~ Syndrome néphritique après angine : quels marqueurs ?
+
+@ r61-hemr-physiopath
+= Mécanismes de la maladie hémorroïdaire ? ⇒ Relâchement du tissu de soutien ; Hyperpression lors des efforts de poussée ; Congestion vasculaire ; Thrombose
+~ Hémorroïdes : comment apparaissent-elles ?
+~ Pourquoi les hémorroïdes deviennent-elles malades ?
+
+@ r61-apsp-a-ekg1
+= Certificat sportif de l’enfant : éléments d’examen ? ⇒ Pouls fémoraux ; Recherche d’une scoliose ; Pression artérielle
+~ Enfant qui veut faire du sport : que vérifier ?
+~ Certificat de sport d’un enfant : que regarder ?
+
+@ r61-apsp-examen-enfant
+= Points spécifiques de l’examen de l’enfant sportif ? ⇒ Courbe de croissance ; Stade pubertaire ; Examen du rachis ; Volume d’entraînement
+~ Sportif enfant : quels points d’examen propres à son âge ?
+~ Examiner un jeune sportif : que regarder en plus ?
+
+@ r61-dch-i-enf2
+= Diarrhée chronique avec cassure staturo-pondérale : examens ? ⇒ Anticorps anti-transglutaminase IgA ; IgA totales ; Test de la sueur ; Élastase fécale
+~ Enfant diarrhéique qui ne grandit plus : quels examens ?
+~ Diarrhée et cassure de courbe : que demander ?
+
+@ r61-hern-a-ana1
+= Hernie inguinale oblique externe : caractéristiques ? ⇒ Orifice inguinal profond ; Adulte jeune ; Descente scrotale possible
+~ Hernie inguinale indirecte : quels traits ?
+~ Hernie oblique externe : que faut-il savoir ?
+
+@ r61-nvas-i-shu1
+= SHU typique de l’enfant : éléments du diagnostic ? ⇒ Diarrhée glairo-sanglante 3 à 7 jours avant ; Enfant de moins de 3 ans ; Anémie hémolytique avec schizocytes ; Thrombopénie
+~ SHU de l’enfant : quels éléments le signent ?
+~ SHU typique : à quoi le reconnaître ?
+
+@ r61-nvas-i-shu2
+= SHU typique : sources de contamination ? ⇒ Viande hachée peu cuite ; Fromages au lait cru ; Contact avec des animaux de ferme ; Transmission de personne à personne
+~ E. coli du SHU : où l’attrape-t-on ?
+~ SHU typique : quels aliments ou contacts en cause ?
+
+@ r61-nvas-l-mat2
+= Microangiopathie thrombotique : causes médicamenteuses ? ⇒ Anti-VEGF ; Gemcitabine ; Anticalcineurines
+~ MAT : quels médicaments responsables ?
+~ Quels médicaments provoquent une microangiopathie thrombotique ?
+
+@ r61-amgr-a-cau1
+= Amaigrissement : grandes catégories de causes ? ⇒ Cancers ; Causes psychiatriques ; Causes endocriniennes
+~ Maigrir sans le vouloir : quelles familles de causes ?
+~ Amaigrissement : quelles grandes origines ?
+
+@ lot-285-18
+= Complications de la maladie cœliaque ? ⇒ Lymphome T ; Adénocarcinome du grêle ; Sprue réfractaire ; Ostéoporose
+~ Maladie cœliaque : que craindre ?
+~ Cœliaque sans régime : quelles complications ?
+
+@ r61-hemr-i-dif1
+= Rectorragies chez un patient hémorroïdaire : coloscopie si ? ⇒ Âge de 50 ans ou plus ; Modification du transit ; Rectorragies atypiques ; Persistance malgré le traitement
+~ Hémorroïdes et sang rouge : qui doit avoir une coloscopie ?
+~ Saignement attribué aux hémorroïdes : quand explorer davantage ?
+
+@ edn-266-transmission
+= Génétique de la polykystose rénale autosomique dominante ? ⇒ Risque de transmission de 50 % ; PKD1 plus fréquent et plus sévère ; Néomutations possibles
+~ Polykystose dominante : que sait-on de l’hérédité ?
+~ PKRAD : quelles affirmations génétiques sont justes ?
+
+@ r61-ugd-a-hem2
+= Ulcère compliqué : facteurs favorisants ? ⇒ AINS ; Corticoïdes associés aux AINS ; Anticoagulants
+~ Ulcère qui saigne : quels facteurs l’ont favorisé ?
+~ Qu’est-ce qui complique un ulcère gastroduodénal ?
+
+@ r61-amgr-i-mal1
+= Malabsorption : signes évocateurs ? ⇒ Selles graisseuses ; Amaigrissement ; Troubles de l’hémostase ; Signes cutanéo-muqueux
+~ Intestin qui absorbe mal : quels indices cliniques ?
+~ Quels signes font penser à une malabsorption ?
+
+@ lot-281-04
+= Causes rares de pancréatite chronique ? ⇒ Pancréatite auto-immune ; Mutation génétique (PRSS1, CFTR) ; Hyperparathyroïdie primaire
+~ Pancréatite chronique : quelles origines peu fréquentes ?
+~ Pancréatite chronique inexpliquée : quelles causes rares ?
+
+@ r61-pchr-a-eti2
+= Pancréatite chronique sans alcool : étiologies ? ⇒ Hypercalcémie chronique ; Mucoviscidose ; Mutation génétique
+~ Pancréatite chronique chez un non-buveur : pourquoi ?
+~ Pancréas calcifié, pas d’alcool : quelles étiologies ?
+
+@ r61-dnsa-a-csq1
+= Sujet âgé dénutri : retentissement ? ⇒ Perte de masse musculaire ; Hausse de la fraction libre des médicaments ; Perte d’autonomie
+~ Dénutrition de l’aîné : quels effets dans l’organisme ?
+~ Aîné dénutri : quelles répercussions ?
+
+@ r61-dnsa-consequences
+= Conséquences physiopathologiques de la dénutrition chez le sujet âgé ? ⇒ Sarcopénie ; Déficit immunitaire ; Retard de cicatrisation ; Toxicité accrue des médicaments liés à l’albumine
+~ Dénutri à 80 ans : que se passe-t-il dans le corps ?
+~ Dénutrition de l’âge : quels effets physiologiques ?
+
+@ lot-285-13
+= Terrains associés à un risque accru de maladie cœliaque ? ⇒ Apparenté au premier degré atteint ; Diabète de type 1 ; Trisomie 21 ; Thyroïdite auto-immune
+~ Qui risque une maladie cœliaque ?
+~ Maladie cœliaque : quels terrains ?
+
+@ r61-dch-a-epi1
+= Maladie cœliaque : groupes à dépister ? ⇒ Diabète de type 1 ; Trisomie 21 ; Apparentés au 1er degré
+~ Chez qui dépister la maladie cœliaque ?
+~ Dépistage cœliaque : quels patients ?
+
+@ r61-nglo-i-iga1
+= Néphropathie à IgA : facteurs de mauvais pronostic ? ⇒ Protéinurie > 1 g/j ; HTA ; Insuffisance rénale au diagnostic ; Lésions chroniques à la biopsie
+~ Berger : quels signes de mauvais pronostic ?
+~ IgA glomérulaires : qu’est-ce qui annonce une aggravation ?
+
+@ r61-pchr-a-cpl1
+= Pancréatite chronique : complications à reconnaître ? ⇒ Pseudokystes ; Cholestase ; Poussées aiguës
+~ Pancréatite chronique : quelles complications ?
+~ Pancréatite chronique qui évolue : que redouter ?
+
+@ r61-pchr-a-ima1
+= Pancréatite chronique : signes de scanner évocateurs ? ⇒ Calcifications ; Wirsung dilaté irrégulier ; Atrophie
+~ Scanner d’une pancréatite chronique : que voit-on ?
+~ Pancréas chroniquement malade : quelles images ?
+
+@ r61-ugd-i-gas1
+= Ulcère gastrique : suivi ? ⇒ Biopsies multiples des berges au diagnostic ; Endoscopie de contrôle à 6-8 semaines ; Nouvelles biopsies au contrôle ; Test respiratoire de contrôle d’éradication
+~ Ulcère de l’estomac : quels contrôles ?
+~ Ulcère gastrique : comment écarter un cancer dans le temps ?
+
+@ r61-dch-l-cpl1
+= Maladie cœliaque de l’adulte : surveillance ? ⇒ Sérologie à 6 et 12 mois ; Densitométrie au diagnostic ; Vaccination antipneumococcique
+~ Cœliaque adulte sous régime : quel suivi ?
+~ Maladie cœliaque : que contrôler après le diagnostic ?
+
+@ r61-ab-regulation
+= Quels systèmes régulent l’équilibre acide-base ? ⇒ Système tampon bicarbonate ; Élimination pulmonaire du CO₂ ; Excrétion rénale d’ammonium
+~ Comment le corps maintient-il son pH ?
+~ pH sanguin : quels mécanismes le stabilisent ?
+
+@ lot-281-02
+= Épidémiologie de la pancréatite chronique alcoolique ? ⇒ Prédominance masculine ; Diagnostic vers 40-45 ans ; Tabagisme associé très fréquent
+~ Pancréatite chronique alcoolique : qui touche-t-elle ?
+~ Pancréatite alcoolique : quelles données épidémiologiques ?
+
+@ r61-amgr-i-exa2
+= Diarrhée graisseuse chronique : examens de première ligne ? ⇒ Élastase fécale ; Fécalogramme ; Sérologie de la maladie cœliaque ; Bilan des carences
+~ Selles grasses depuis des mois : quels examens ?
+~ Stéatorrhée : que demander d’abord ?
+
+@ r61-hepm-a-cau3
+= Hépatomégalie homogène : causes ? ⇒ Stéatose ; Foie cardiaque ; Hémopathie infiltrante
+~ Gros foie sans nodule : quelles causes ?
+~ Hépatomégalie diffuse régulière : à quoi penser ?
+
+@ r61-pkad-c-cpl1
+= Polykystose rénale autosomique dominante : complications ? ⇒ Infection de kyste ; Hémorragie intrakystique ; Anévrysme intracrânien
+~ Reins polykystiques : quelles complications ?
+~ PKRAD : que craindre ?
+
+@ edn-258-parenchyme
+= Associe chaque tableau à l’atteinte parenchymateuse évoquée. ⇒ Protéinurie et hématurie : glomérulaire ; leucocyturie aseptique : interstitielle ; schizocytes : vasculaire
+~ IRA organique : quel compartiment rénal pour chaque tableau ?
+~ Rein lésé : reliez chaque tableau à la structure atteinte.
+
+@ lot-295-05
+= Associe chaque situation à sa prise en charge urgente. ⇒ Compression médullaire : corticoïdes et IRM ; hypercalcémie : hydratation et bisphosphonate
+~ Urgences en cancérologie : quel traitement pour chacune ?
+~ Patient cancéreux en urgence : reliez situation et conduite.
+
+@ r61-vads-fdr
+= Associe chaque facteur de risque au cancer correspondant. ⇒ Tabac-alcool, HPV 16, EBV, bois
+~ Cancers ORL : quel facteur pour quel siège ?
+~ Reliez chaque exposition à son cancer ORL.
+
+@ edn-287-01-v58
+= Associe chaque terme à sa définition. ⇒ Diverticule : hernie muqueuse ; diverticulose : diverticules multiples ; diverticulite : inflammation ; compliquée : abcès, péritonite, fistule, sténose
+~ Diverticules du côlon : que signifie chaque mot ?
+~ Diverticule, diverticulose, diverticulite : quel sens pour chacun ?
+
+@ r61-kepi-j3-prev1
+= Associer chaque niveau de prévention à un exemple ⇒ Appariement
+~ Prévention primaire, secondaire, tertiaire : quel exemple ?
+~ Cancer : reliez niveau de prévention et action.
+
+@ r61-kepi-prev
+= Associe chaque action au niveau de prévention ⇒ Vaccination HPV : primaire
+~ Cette action relève-t-elle du primaire, secondaire ou tertiaire ?
+~ À quel niveau de prévention appartient chaque action ?
+
+@ edn-272-08-v58
+= Associe chaque complication de l’ulcère à son signe révélateur. ⇒ Hémorragie : méléna ; perforation : contracture ; sténose : vomissements ; cancer : ulcère gastrique
+~ Ulcère compliqué : quel signe pour quelle complication ?
+~ Hémorragie, perforation, sténose : comment se révèlent-elles ?
+
+@ lot-294-02
+= Associez chaque technique de radiothérapie à sa définition. ⇒ Curiethérapie → source radioactive au contact
+~ Radiothérapies : comment chacune délivre-t-elle la dose ?
+~ Reliez la technique d’irradiation à son principe.
+
+@ edn-277-01-v58
+= Associe chaque terme à sa définition. ⇒ Cholécystolithiase : calculs vésiculaires ; cholédocolithiase : calcul de la VBP ; cholécystite : inflammation de la vésicule
+~ Calculs biliaires : que signifie chaque terme ?
+~ Cholécystite, angiocholite, cholédocolithiase : quelle différence ?
+
+@ r61-crea-o3-ira1
+= Associer chaque argument au caractère aigu ou chronique de l’insuffisance rénale ⇒ Appariement
+~ Créatinine élevée : argument pour l’aigu ou le chronique ?
+~ IRA ou MRC : que suggère chaque élément ?
+
+@ r61-hemu-d3-loc1
+= Chronologie de l’hématurie et origine : appariez. ⇒ Appariement
+~ Hématurie initiale, terminale, totale : d’où vient le sang ?
+~ Moment du saignement urinaire : quelle origine ?
+
+@ r61-agra-n2-def1
+= Polynucléaires neutrophiles et interprétation : appariez. ⇒ Appariement
+~ Neutrophiles : comment lire chaque chiffre ?
+~ PNN : normal, neutropénie ou agranulocytose ?
+
+@ r61-agra-o3-def1
+= Associer chaque taux de neutrophiles à sa signification ⇒ Appariement
+~ Que signifie chaque taux de neutrophiles ?
+~ Nombre de PNN : quel niveau de gravité ?
+
+@ r61-agra-seuils
+= Associe chaque taux de neutrophiles à sa définition. ⇒ < 1,5 G/L : neutropénie ; < 0,5 G/L : agranulocytose
+~ Neutropénie : quel seuil pour quelle définition ?
+~ Reliez les seuils de PNN à leur nom.
+
+@ r61-kepi-d3-col1
+= Âge et test de dépistage du col : appariez. ⇒ Appariement
+~ Dépister le col : que faire à chaque âge ?
+~ Quel examen du col selon l’âge ?
+
+@ r61-kepi-d3-prev1
+= Type de prévention (Gordon) et exemple : appariez. ⇒ Appariement
+~ Prévention de Gordon : quel exemple pour chaque type ?
+~ Universelle, sélective, ciblée : quelle action ?
+
+@ r61-kepi-u2-dpo1
+= Associer chaque dépistage organisé à sa modalité. ⇒ Appariement
+~ Dépistages organisés : comment se fait chacun ?
+~ Sein, côlon, col : quelle modalité ?
+
+@ lot-300-09
+= Cancer de l’endomètre en France : vrai ou faux ? ⇒ Premier cancer gynécologique pelvien, environ 8 000 cas par an, femme ménopausée
+~ Cancer du corps utérin : chiffres français : vrai ou faux ?
+~ Qui a un cancer de l’endomètre ? Vrai ou faux ?
+
+@ lot-292-08
+= Marqueurs tumoraux : vrai ou faux ? ⇒ Utiles au suivi, pas au diagnostic
+~ Marqueurs tumoraux : quand les doser ? Vrai ou faux ?
+~ À quoi servent les marqueurs tumoraux ? Vrai ou faux ?
+
+@ lot-286-06
+= Diarrhée nosocomiale : vrai ou faux ? ⇒ Après 72 h d’hospitalisation ; C. difficile au premier plan ; précautions contact, lavage des mains à l’eau et au savon
+~ Diarrhée apparue à l’hôpital : vrai ou faux ?
+~ Diarrhée d’un patient hospitalisé depuis une semaine : vrai ou faux ?
+
+@ lot-294-08
+= Chimiothérapie anticancéreuse : vrai ou faux ? ⇒ Index thérapeutique étroit, dose selon surface corporelle
+~ Médicaments cytotoxiques : vrai ou faux ?
+~ Que faut-il savoir d’une chimiothérapie ? Vrai ou faux ?
+
+@ lot-300-01
+= Cancer du col en France : vrai ou faux ? ⇒ Environ 3 000 cas et 1 100 décès par an, pic vers 50 ans, incidence en baisse
+~ Col de l’utérus : chiffres français du cancer. Vrai ou faux ?
+~ Fréquence et mortalité du cancer du col : vrai ou faux ?
+
+@ edn-261-corticoides
+= Traitement d’un syndrome néphrotique idiopathique de l’enfant : vrai ou faux ? ⇒ Corticothérapie orale sans biopsie
+~ Néphrose de l’enfant et corticoïdes : vrai ou faux ?
+~ Enfant œdématié néphrotique : quel traitement ? Vrai ou faux ?
+
+@ edn-271-07-v58
+= Vrai ou faux sur le traitement médicamenteux du RGO ? ⇒ IPP en traitement de référence
+~ IPP et reflux : vrai ou faux ?
+~ Médicaments contre les brûlures gastriques : vrai ou faux ?
+
+@ lot-297-01
+= Cancers de l’enfant : vrai ou faux ? ⇒ Rares, leucémies puis tumeurs cérébrales, survie environ 80 %
+~ Cancers pédiatriques : fréquence et guérison : vrai ou faux ?
+~ Que savoir des cancers avant 15 ans ? Vrai ou faux ?
+
+@ lot-289-09
+= Vrai ou faux sur l’imagerie devant une hernie pariétale ? ⇒ Inutile si diagnostic clinique certain
+~ Hernie : faut-il une échographie ou un scanner ? Vrai ou faux ?
+~ Explorer une hernie de la paroi : vrai ou faux ?
+
+@ lot-289-10
+= Vrai ou faux sur la prise en charge des hernies ? ⇒ Hernie étranglée : chirurgie en urgence
+~ Opérer une hernie : vrai ou faux ?
+~ Hernie de la paroi : quel traitement ? Vrai ou faux ?
+
+@ lot-287-02
+= Diverticulose : vrai ou faux ? ⇒ Fréquente après 60 ans, asymptomatique en majorité, une minorité fait une diverticulite
+~ Diverticulose du côlon : vrai ou faux ?
+~ Diverticulose : quelle surveillance ? Vrai ou faux ?
+
+@ edn-263-infarctus
+= Vrai ou faux sur le diagnostic des néphropathies vasculaires ? ⇒ Emboles de cholestérol : orteils pourpres et éosinophilie
+~ Rein et vaisseaux : comment conclure ? Vrai ou faux ?
+~ Diagnostiquer une maladie vasculaire du rein : vrai ou faux ?
+
+@ r61-dgest-insuline
+= Vrai ou faux sur le métabolisme glucidique pendant la grossesse ? ⇒ Insulinorésistance au 2e et 3e trimestre
+~ Insuline et grossesse normale : vrai ou faux ?
+~ Sucre et grossesse : que se passe-t-il ? Vrai ou faux ?

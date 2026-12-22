@@ -7,6 +7,8 @@
 ~ Paralysie du visage née dans le cerveau : vrai ou faux ?
 + Le patient peut encore plisser le front ⇄ Le patient ne peut plus plisser le front
 x Elle guérit avec des corticoïdes ⇄ Son traitement est celui de sa cause
+~ Bouche déviée mais front mobile : vrai ou faux ?
+~ Paralysie faciale par AVC : vrai ou faux ?
 
 @ r61-pf-anatomie
 = Ordonne le trajet du nerf facial du tronc cérébral à la face ⇒ Pont, angle pontocérébelleux, rocher, foramen stylomastoïdien, parotide
@@ -51,6 +53,8 @@ x Elle guérit avec des corticoïdes ⇄ Son traitement est celui de sa cause
 = Traitement de la PF a frigore débuté dans les 72 heures ? ⇒ Corticothérapie
 ~ Paralysie de Bell vue tôt : quelle classe de médicaments prescrire ?
 ~ Quel traitement précoce améliore la récupération d’une PF a frigore ?
+~ Paralysie faciale idiopathique d’hier : quel traitement ?
+~ Paralysie de Bell : quels médicaments freinent l’œdème du nerf ?
 
 @ r61-pf-e-dl1
 = Paralysie faciale a frigore : prodrome fréquent ? ⇒ Douleur rétro-auriculaire
@@ -139,6 +143,8 @@ x Elle guérit avec des corticoïdes ⇄ Son traitement est celui de sa cause
 = Photographie : front lisse d’un côté, œil non fermé, bouche déviée du côté sain ? ⇒ Paralysie faciale périphérique
 ~ Moitié du visage immobile, front compris, œil ouvert : quel diagnostic ?
 ~ Rides du front effacées et œil qui ne ferme pas : de quoi s’agit-il ?
+~ Signe de Charles Bell : dans quelle paralysie ?
+~ Atteinte du nerf VII lui-même : comment qualifier cette paralysie ?
 
 @ r61-pf-mm-unilat
 = Photographie d’une PFP droite : vrai ou faux ? ⇒ Lagophtalmie droite, bouche attirée à gauche, front lisse à droite
@@ -168,6 +174,8 @@ x Les paupières gauches ne se ferment plus ⇄ Les paupières gauches se fermen
 ~ L’œil ne se ferme plus : que risque la cornée ?
 ~ Paralysie faciale : pourquoi larmes artificielles et pansement la nuit ?
 ~ Quelle atteinte de la cornée menace un œil mal fermé ?
+~ Occlusion palpébrale nocturne : quelle complication évite-t-elle ?
+~ Signe de Charles Bell et œil sec : quelle lésion redouter ?
 
 @ r61-pf-otite
 = PFP progressive chez un patient avec otorrhée fétide chronique ? ⇒ Cholestéatome
@@ -447,6 +455,8 @@ x Une primo-infection par le VIH est hors de cause ⇄ Une primo-infection par l
 = PFP avec vésicules dans la conque, otalgie et vertiges ? ⇒ Zona auriculaire
 ~ Vésicules de l’oreille, vertige et visage paralysé : quel diagnostic ?
 ~ Réactivation du VZV avec paralysie faciale : quel nom ?
+~ Syndrome de Ramsay-Hunt : quelle est la maladie ?
+~ Éruption de la zone de Ramsay-Hunt avec PFP : quel diagnostic ?
 
 @ r61-v69-101-01
 = Yeux fermés fort, cils plus visibles d’un côté : quel signe ? ⇒ Signe de Souques
@@ -1649,6 +1659,8 @@ x Le diabète protège du III ⇄ Le diabète peut léser le III en épargnant l
 ~ Tout tourne autour du patient : quel est ce symptôme ?
 ~ Impression fausse que la pièce bouge : terme médical ?
 ~ Quel symptôme distingue-t-on du malaise et de l’instabilité par la sensation de rotation ?
+~ « La pièce tourne comme un manège » : quel symptôme ?
+~ Atteinte vestibulaire : quel symptôme typique ?
 
 @ r61-vert-e-coch1
 = Vertige rotatoire avec acouphènes et hypoacousie : élément d’orientation ? ⇒ Signes cochléaires
@@ -1868,6 +1880,8 @@ x Un vertige isolé écarte un AVC du cervelet ⇄ Un vertige isolé peut révé
 ~ Ça tourne quelques secondes à chaque changement de position au lit : diagnostic ?
 ~ Vertige dû à des cristaux déplacés dans l’oreille interne ?
 ~ Quel vertige guérit par une manœuvre de Sémont ou d’Epley ?
+~ Dix-Hallpike positif : quel diagnostic ?
+~ Canalolithiase du canal postérieur : quelle maladie ?
 
 @ r61-vert-vppb-nystag
 = Manœuvre de Dix-Hallpike dans un VPPB postérieur : vrai ou faux ? ⇒ Nystagmus après une latence, transitoire, torsionnel et vertical vers le haut, épuisable
@@ -5492,6 +5506,8 @@ x Une benzodiazépine est donnée en première intention ⇄ Les benzodiazépine
 ~ Bébé et sommeil : vrai ou faux ?
 + Le nouveau-né dort environ 16 heures par jour ⇄ Le nouveau-né dort environ 9 heures par jour
 x La plupart des nourrissons font leurs nuits à 1 mois ⇄ Les nuits complètes viennent souvent après 3 mois
+~ Comment dort un nouveau-né ? Vrai ou faux ?
+~ Cycles de sommeil avant un an : vrai ou faux ?
 
 @ edn-110-05-v58
 = Causes d’insomnie à rechercher ? ⇒ Dépression ; Douleur chronique ; Syndrome des jambes sans repos
@@ -12346,6 +12362,8 @@ x Ils ne servent qu’aux derniers jours ⇄ Ils peuvent commencer tôt
 ~ Arrêter un traitement en réanimation : vrai ou faux ?
 + La décision suit une réunion collégiale ⇄ Un seul soignant décide sans discuter
 x Arrêter un traitement, c’est abandonner le malade ⇄ Les soins et la présence continuent
+~ Soins devenus disproportionnés en réanimation : vrai ou faux ?
+~ Décider de ne pas réanimer davantage : vrai ou faux ?
 
 @ r61-larea-t3-eth1
 = Non-admission en réanimation : principes éthiques invoqués ? ⇒ Bienfaisance ; Non-malfaisance ; Justice distributive
@@ -18661,3 +18679,1048 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Dysfonction érectile : examen clinique ? ⇒ Examen des organes génitaux ; Caractères sexuels secondaires ; Examen neurologique périnéal
 ~ Trouble de l’érection : que comprend l’examen physique ?
 ~ Dysfonction érectile : que faut-il examiner ?
+
+@ r61-palc-a-acc1
+= Maladie grave : repères d’accompagnement ? ⇒ Soins de confort ; Attention aux besoins spirituels ; Souhaits sur le lieu de décès
+~ Fin de vie : à quoi veiller auprès du malade ?
+~ Accompagner une maladie incurable : quelles priorités ?
+
+@ r61-tme-bilan-gravite
+= Patiente retrouvée au sol depuis la nuit : quels examens biologiques de gravité ? ⇒ CPK ; Créatinine et kaliémie ; Glycémie ; ECG
+~ Restée au sol toute la nuit : que doser ?
+~ Chute avec nuit passée au sol : quelle biologie ?
+
+@ r61-tme-j3-bil1
+= Station au sol prolongée : examens à demander ? ⇒ CPK ; Créatininémie ; ECG
+~ Aîné resté des heures par terre : que demander ?
+~ Longue immobilisation au sol : quels examens ?
+
+@ r61-tme-n3-grav1
+= Chute du sujet âgé avec station au sol prolongée : complications à rechercher ? ⇒ Rhabdomyolyse ; Hypothermie ; Escarre ; Pneumopathie d’inhalation
+~ Aîné resté longtemps au sol : quelles complications ?
+~ Des heures par terre après une chute : que craindre ?
+
+@ r61-tme-p3-grav1
+= Chute du sujet âgé : éléments à évaluer pour la gravité ? ⇒ Recherche de fracture ; ECG ; Recherche d’hypotension orthostatique ; Durée de la station au sol
+~ Aîné tombé : comment juger de la gravité ?
+~ Chute gériatrique : quels points de gravité examiner ?
+
+@ r61-tme-x2-bil1
+= Chute avec station au sol prolongée : bilan ? ⇒ CPK ; Créatininémie ; ECG
+~ Retrouvé au sol après plusieurs heures : quelles explorations ?
+~ Quel bilan après une longue station au sol ?
+
+@ r61-arth-secondaire-diag
+= Éléments orientant vers une coxarthrose ou une gonarthrose secondaire ? ⇒ Coxarthrose à 38 ans ; Défaut de couverture de la tête fémorale ; Antécédent de fracture du plateau tibial
+~ Hanche ou genou arthrosique : quand chercher une autre cause ?
+~ Arthrose secondaire : quels indices ?
+
+@ r61-hbpr-premiere
+= Examens de première intention d’une HBP symptomatique ? ⇒ Bandelette urinaire ; Résidu post-mictionnel échographique ; PSA après information
+~ Homme gêné par sa prostate : quels premiers examens ?
+~ HBP avec symptômes : quel bilan initial ?
+
+@ r61-vieil-fried
+= Critères du phénotype de fragilité de Fried ? ⇒ Perte de poids involontaire ; Épuisement ; Vitesse de marche lente ; Faible force de préhension
+~ Fried : quels sont ses critères ?
+~ Phénotype fragile : sur quels signes ?
+
+@ r61-phan-negligence
+= Signes d’une négligence spatiale unilatérale gauche ? ⇒ Ignore les stimulations à gauche ; Mange la moitié droite de l’assiette ; Échec au test de barrage à gauche ; Anosognosie de l’hémiplégie
+~ Patient qui ignore son côté gauche : quels signes ?
+~ Héminégligence gauche : comment se voit-elle ?
+
+@ r61-erd-j3-morb2
+= Exanthème morbilliforme : principales causes ? ⇒ Rougeole ; Toxidermie maculopapuleuse ; Dengue
+~ Taches rouges séparées par de la peau saine : quelles causes ?
+~ Éruption de type rougeole : à quoi penser ?
+
+@ r61-erd-morbilliforme
+= Causes principales d’exanthème morbilliforme ? ⇒ Rougeole ; Toxidermie ; Mononucléose sous amoxicilline
+~ Éruption morbilliforme : quelles étiologies ?
+~ Maculopapules confluentes avec peau saine : quelles maladies ?
+
+@ r61-erd-n3-mor1
+= Exanthème morbilliforme : causes principales ? ⇒ Rougeole ; Toxidermie ; Primo-infection VIH ; Mononucléose sous amoxicilline
+~ Éruption ressemblant à la rougeole : quels diagnostics ?
+~ Exanthème morbilliforme : que faut-il évoquer ?
+
+@ r61-erd-roseoliforme
+= Causes principales d’exanthème roséoliforme ? ⇒ Exanthème subit ; Rubéole ; Syphilis secondaire
+~ Petites taches rose pâle : quelles causes ?
+~ Éruption roséoliforme : quels diagnostics ?
+
+@ r61-dfac-acne-physio
+= Quels mécanismes participent à la formation des lésions d’acné ? ⇒ Hyperséborrhée sous dépendance androgénique ; Hyperkératinisation du canal folliculaire ; Inflammation favorisée par Cutibacterium acnes
+~ Comment naissent les lésions d’acné ?
+~ Acné : quels mécanismes en cause ?
+
+@ r61-imob-y2-cpl1
+= Complications de l’alitement prolongé ? ⇒ Hypotension orthostatique ; Rétractions articulaires ; Escarres
+~ Rester au lit : que risque-t-on ?
+~ Décubitus prolongé : quelles conséquences ?
+
+@ r61-tme-e3-hto1
+= Recherche d’une hypotension orthostatique : modalités ? ⇒ Repos allongé 5 minutes ; Mesures à 1 et 3 minutes debout ; Fréquence cardiaque associée
+~ Comment mesurer la tension couché puis debout ?
+~ Hypotension orthostatique : quelle technique de mesure ?
+
+@ r61-toxi-virus
+= Situations augmentant le risque de toxidermie ? ⇒ Mononucléose traitée par amoxicilline ; Infection par le VIH ; HLA-B*57:01 sous abacavir
+~ Qu’est-ce qui rend une éruption médicamenteuse plus probable ?
+~ Toxidermie : quels terrains y exposent ?
+
+@ r61-smit-e3-cnr1
+= Centres nationaux de référence : missions ? ⇒ Expertise microbiologique ; Surveillance épidémiologique ; Alerte
+~ À quoi servent les CNR ?
+~ CNR : quel rôle face aux agents infectieux ?
+
+@ r61-erd-e3-scar2
+= Scarlatine : signes caractéristiques ? ⇒ Langue framboisée ; Pâleur péribuccale ; Accentuation aux plis
+~ À quoi reconnaît-on une scarlatine ?
+~ Scarlatine : que voit-on sur la peau et la langue ?
+
+@ r61-tme-a-kin1
+= Sujet âgé chuteur : contenu de la kinésithérapie ? ⇒ Équilibre en double tâche ; Apprentissage du relever du sol ; Travail sur la peur de tomber
+~ Rééduquer un aîné qui tombe : que travaille-t-on ?
+~ Kinésithérapie après une chute : quels exercices ?
+
+@ r61-ang-diphterie
+= Prise en charge d’une angine diphtérique suspectée ? ⇒ Sérothérapie antidiphtérique ; Antibiothérapie ; Isolement ; Déclaration obligatoire
+~ Fausses membranes et suspicion de diphtérie : que faire ?
+~ Angine diphtérique : quelles mesures immédiates ?
+
+@ r61-arth-evaluation
+= Outils d’évaluation du retentissement d’une arthrose ? ⇒ Indice algofonctionnel de Lequesne ; Échelle visuelle analogique de douleur ; WOMAC
+~ Mesurer la gêne d’un arthrosique : avec quels outils ?
+~ Arthrose : quelles échelles de douleur et de fonction ?
+
+@ r61-mvta-essentiel
+= Caractéristiques du tremblement essentiel ? ⇒ Postural et d’action ; Bilatéral ; Histoire familiale fréquente
+~ Tremblement essentiel : comment est-il ?
+~ Quels traits définissent un tremblement essentiel ?
+
+@ r61-mvta-tics
+= Caractéristiques des tics ? ⇒ Sensation prémonitoire ; Contrôlables transitoirement ; Début dans l’enfance
+~ Tics : quels traits les définissent ?
+~ À quoi reconnaît-on un tic ?
+
+@ r61-somm-e3-hyp1
+= Narcolepsie de type 1 : symptômes ? ⇒ Cataplexie ; Hallucinations hypnagogiques ; Paralysie du sommeil
+~ Narcolepsie avec cataplexie : quels signes ?
+~ Déficit en hypocrétine : que ressent le patient ?
+
+@ r61-somm-hypersomnolence
+= Causes de somnolence diurne excessive ? ⇒ Privation de sommeil ; Apnées du sommeil ; Narcolepsie
+~ Dormir le jour malgré soi : quelles causes ?
+~ Patient somnolent en journée : à quoi penser ?
+
+@ r61-hbpr-a-exp2
+= HBP : apports de l’échographie réno-vésico-prostatique ? ⇒ Dilatation du haut appareil ; Lithiase vésicale ; Résidu post-mictionnel
+~ Prostate gênante : que montre l’échographie ?
+~ Échographie dans une HBP : que renseigne-t-elle ?
+
+@ r61-vieil-k3-fried1
+= Critères de fragilité de Fried ? ⇒ Vitesse de marche lente ; Faible force de préhension ; Perte de poids involontaire
+~ Fragilité selon Fried : que recherche-t-on ?
+~ Quels éléments composent le score de Fried ?
+
+@ r61-pk-c3-icomt1
+= Parkinson : médicaments réduisant les akinésies de fin de dose ? ⇒ Inhibiteurs de la COMT ; Inhibiteurs de la MAO-B ; Fractionnement des prises
+~ Dopa qui s’épuise trop vite : qu’ajouter ?
+~ Parkinsonien bloqué avant la prise suivante : quels médicaments ?
+
+@ r61-palc-adaptation
+= Mécanismes de défense du patient atteint de maladie grave ? ⇒ Déni ; Projection agressive ; Régression ; Combativité
+~ Malade grave : comment se protège-t-il psychiquement ?
+~ Face à une maladie mortelle, quels mécanismes de défense ?
+
+@ r61-phan-moteur
+= Éléments de l’évaluation clinique d’une déficience motrice ? ⇒ Testing musculaire ; Échelle d’Ashworth ; Goniométrie ; Analyse de la marche
+~ Déficience motrice : que mesure-t-on ?
+~ Handicap moteur : par quels outils l’évaluer ?
+
+@ r61-erd-p-urg1
+= Érythrodermie : mesures urgentes ? ⇒ Arrêt des médicaments récents non indispensables ; Correction des troubles ioniques ; Soins locaux émollients ; Surveillance de la température
+~ Érythrodermie : que faire en premier ?
+~ Peau entièrement rouge : quelles mesures sans délai ?
+
+@ r61-erd-p-urg2
+= Érythrodermie : complications liées à la perte de la barrière cutanée ? ⇒ Déshydratation ; Hypothermie ; Surinfection
+~ Peau rouge partout : que risque-t-on sans barrière cutanée ?
+~ Barrière cutanée perdue : quels dangers généraux ?
+
+@ r61-depa-t-aid1
+= Aidant d’une personne dépendante : conséquences ? ⇒ Troubles du sommeil ; Isolement social ; Dégradation de sa santé
+~ S’occuper d’un proche dépendant : quels effets sur soi ?
+~ Aidant familial : que risque-t-il ?
+
+@ r61-reed-a-med1
+= Prescripteur de kinésithérapie : missions ? ⇒ Poser le diagnostic ; Rédiger la prescription ; Vérifier les contre-indications
+~ Séances de kinésithérapie : que doit faire le médecin ?
+~ Prescrire de la kinésithérapie : quel rôle pour le médecin ?
+
+@ r61-prur-grossesse
+= Causes de prurit spécifiques de la grossesse ? ⇒ Cholestase intrahépatique gravidique ; Pemphigoïde gestationnelle ; Éruption polymorphe de la grossesse
+~ Enceinte qui se gratte : quelles maladies propres à la grossesse ?
+~ Prurit gravidique : quelles causes ?
+
+@ r61-depa-i-apa1
+= Allocation personnalisée d’autonomie : conditions ? ⇒ Âge de 60 ans ou plus ; GIR 1 à 4 ; Résidence stable en France ; Évaluation par l’équipe médico-sociale
+~ Quelles conditions pour toucher l’APA ?
+~ APA : que faut-il pour l’obtenir ?
+
+@ r61-smit-a-spf1
+= Agence nationale de santé publique : rôle en infectiologie ? ⇒ Surveillance épidémiologique ; Alerte sanitaire ; Gestion des stocks stratégiques
+~ Infections : que fait l’agence nationale de santé publique ?
+~ Épidémie : quel rôle pour Santé publique France ?
+
+@ r61-smit-spf
+= Missions de Santé publique France dans le champ des maladies infectieuses ? ⇒ Surveillance épidémiologique ; Veille et alerte sanitaire ; Prévention et promotion de la santé ; Préparation et réponse aux crises
+~ Santé publique France : à quoi sert-elle face aux infections ?
+~ Quelles missions infectieuses pour Santé publique France ?
+
+@ r61-reed-i-ind1
+= Programme de rééducation : indications ? ⇒ Accident vasculaire cérébral ; Lésion médullaire ; Réhabilitation respiratoire de la BPCO ; Prothèse totale de hanche
+~ Quelles maladies justifient un programme de rééducation ?
+~ Rééducation organisée : pour quels patients ?
+
+@ r61-reed-i-kin1
+= Kinésithérapie : indications ? ⇒ Lombalgie chronique ; Incontinence urinaire d’effort ; Réhabilitation respiratoire ; Hémiplégie vasculaire
+~ Quand prescrire de la kinésithérapie ?
+~ Kinésithérapeute : pour quels problèmes ?
+
+@ r61-ang-lemierre
+= Éléments du syndrome de Lemierre ? ⇒ Thrombose de la veine jugulaire interne ; Fusobacterium necrophorum ; Emboles septiques pulmonaires ; Douleur cervicale latérale
+~ Syndrome de Lemierre : quels éléments ?
+~ Angine compliquée de phlébite jugulaire : quels traits ?
+
+@ r61-mvta-dystonie
+= Quelles sont des dystonies focales ? ⇒ Torticolis spasmodique ; Blépharospasme ; Crampe de l’écrivain
+~ Dystonies focales : lesquelles ?
+~ Contractures limitées à une région : quels exemples ?
+
+@ r61-ang-i-ves3
+= Angine vésiculeuse : agents ? ⇒ Coxsackie A ; HSV-1 ; Entérovirus 71
+~ Vésicules dans la gorge : quels virus ?
+~ Angine vésiculeuse : à quoi est-elle due ?
+
+@ r61-vieil-a-pre1
+= Bien vieillir : actions de prévention ? ⇒ Renforcement musculaire ; Révision régulière des médicaments ; Repérage de la fragilité
+~ Vieillir en bonne santé : que conseiller ?
+~ Prévenir la dépendance : quelles actions ?
+
+@ r61-vieil-prevention
+= Stratégies de prévention du vieillissement pathologique ? ⇒ Activité physique régulière ; Apports protéiques suffisants ; Maintien du lien social ; Correction des déficits auditifs
+~ Vieillissement pathologique : comment le retarder ?
+~ Aîné robuste : que faire pour le rester ?
+
+@ r61-palc-a-com1
+= Annonce du passage en soins palliatifs : repères ? ⇒ Laisser place aux émotions ; Recentrer sur le confort ; Préserver un espoir réaliste
+~ Dire le passage aux soins palliatifs : comment ?
+~ Annoncer l’arrêt des traitements curatifs : quelle attitude ?
+
+@ r61-marc-l-fon2
+= Marche fonctionnelle : signes positifs ? ⇒ Amélioration à la distraction ; Grande dépense d’énergie sans chute ; Variabilité du trouble
+~ Marche étrange sans lésion : quels signes fonctionnels ?
+~ Trouble de marche fonctionnel : à quoi le voit-on ?
+
+@ r61-mchr-aidants
+= Ce qu’il faut savoir des proches aidants ? ⇒ Risque d’épuisement ; Solutions de répit ; Congé de proche aidant
+~ Proches aidants : quelles affirmations sont justes ?
+~ Aider un proche malade : que faut-il savoir ?
+
+@ r61-mchr-e3-aid1
+= Proches aidants : risques et dispositifs ? ⇒ Risque d’épuisement ; Congé de proche aidant ; Solutions de répit
+~ Aidants : quels dangers et quelles aides ?
+~ Proche aidant : que craindre et que proposer ?
+
+@ r61-mchr-vecu
+= Dimensions du vécu d’une personne avec maladie chronique ? ⇒ Remaniement de l’identité ; Incertitude sur l’avenir ; Savoirs expérientiels
+~ Vivre avec une maladie chronique : qu’est-ce que cela change ?
+~ Maladie chronique : quelles dimensions du vécu ?
+
+@ r61-pag-l-pre1
+= Sujet âgé décompensé : facteurs précipitants fréquents ? ⇒ Modification de dose d’un médicament ; Hyponatrémie ; Changement d’environnement
+~ Aîné qui décompense : quel facteur aigu chercher ?
+~ Décompensation gériatrique : quels éléments déclenchants ?
+
+@ r61-imob-l-phy2
+= Escarre : facteurs mécaniques ? ⇒ Pression prolongée ; Cisaillement ; Saillie osseuse
+~ Escarre : quelles forces abîment la peau ?
+~ Formation d’une escarre : quels facteurs locaux ?
+
+@ r61-phan-l-usa1
+= Partenariat avec les usagers : formes ? ⇒ Représentants des usagers ; Participation à la formation des soignants ; Décision partagée
+~ Usagers partenaires des soins : comment ?
+~ Associer les usagers au système de santé : sous quelles formes ?
+
+@ r61-phan-usagers
+= Formes de partenariat avec les personnes handicapées et leurs proches ? ⇒ Projet de vie co-construit ; Associations de personnes handicapées ; Pair-aidance ; Implication des aidants
+~ Personnes handicapées et proches : comment les associer ?
+~ Handicap : quels partenariats avec les personnes concernées ?
+
+@ r61-depa-iatrogene
+= Facteurs de dépendance iatrogène à l’hôpital ? ⇒ Alitement prolongé ; Contention physique ; Prescription de psychotropes sédatifs
+~ Séjour hospitalier : qu’est-ce qui rend un aîné dépendant ?
+~ Dépendance acquise à l’hôpital : quelles causes évitables ?
+
+@ r61-hbpr-l-exa2
+= Hypertrophie bénigne de prostate : examens de première intention ? ⇒ Débitmétrie ; Résidu post-mictionnel ; ECBU
+~ Prostate hypertrophiée : quels examens d’abord ?
+~ HBP : que demander en premier ?
+
+@ r61-sedx-euthanasie
+= Attitude devant une demande d’euthanasie ? ⇒ Explorer la souffrance sous-jacente ; Rechercher une dépression ; Informer du cadre légal
+~ Patient qui demande à mourir : que faire ?
+~ Demande d’euthanasie : comment y répondre ?
+
+@ r61-pped-antenatal
+= Options devant une pathologie fœtale létale diagnostiquée en anténatal ? ⇒ Interruption médicale de grossesse ; Accompagnement palliatif à la naissance ; Décision du couple informé
+~ Fœtus atteint d’une maladie mortelle : quelles possibilités ?
+~ Pathologie fœtale létale : que proposer aux parents ?
+
+@ r61-pped-neonat
+= Spécificités des décisions de limitation en réanimation néonatale ? ⇒ Procédure collégiale ; Avis des parents recueilli ; Analgésie et soins de confort
+~ Nouveau-né en réanimation : comment décider une limitation ?
+~ Limiter les traitements d’un nouveau-né : quelles règles ?
+
+@ r61-vieil-i-agi1
+= Âgisme : manifestations ? ⇒ Limitation de traitement injustifiée ; Moindre inclusion dans les essais cliniques ; Symptômes attribués au « grand âge » ; Stéréotypes sur les personnes âgées
+~ Âgisme dans les soins : comment se traduit-il ?
+~ Discrimination liée à l’âge : sous quelles formes ?
+
+@ r61-hbpr-chroniques
+= Complications chroniques de l’HBP ? ⇒ Rétention chronique avec regorgement ; Diverticule vésical ; Insuffisance rénale chronique obstructive
+~ HBP ancienne : quelles complications ?
+~ Obstacle prostatique prolongé : que craindre ?
+
+@ r61-hbpr-l-cpl1
+= HBP : complications chroniques imposant la chirurgie ? ⇒ Insuffisance rénale obstructive ; Infections urinaires récidivantes ; Lithiase vésicale
+~ HBP : quelles complications conduisent au bloc ?
+~ Prostate obstructive : quand faut-il opérer ?
+
+@ r61-toxi-a-ter1
+= Toxidermies : facteurs de terrain favorisants ? ⇒ Infection par le VIH ; Infection à EBV ; HLA-B*15:02 et carbamazépine
+~ Quels terrains favorisent une toxidermie ?
+~ Éruption médicamenteuse : qui est exposé ?
+
+@ r61-marc-e3-dand1
+= Démarche dandinante : signes associés évocateurs d’une myopathie ? ⇒ Signe de Gowers ; Difficulté à monter les escaliers ; Pseudo-hypertrophie des mollets
+~ Marche en canard : quels signes de maladie musculaire ?
+~ Dandinement : qu’est-ce qui fait penser à une myopathie ?
+
+@ r61-depa-t-aid2
+= Aidant épuisé : propositions ? ⇒ Accueil de jour ; Hébergement temporaire ; Congé de proche aidant
+~ Soulager un aidant : que proposer ?
+~ Aidant à bout : quelles solutions ?
+
+@ r61-hgio-ulceration
+= Complications des hémangiomes infantiles ? ⇒ Ulcération douloureuse ; Amblyopie ; Séquelle esthétique
+~ Hémangiome du nourrisson : que peut-il causer ?
+~ Fraise de l’enfant : quelles complications ?
+
+@ r61-anst-al-molecules
+= Toxicité systémique des anesthésiques locaux : vrais signes ? ⇒ Goût métallique ; Paresthésies péribuccales ; Arythmie ventriculaire
+~ Lidocaïne passée dans le sang : quels signes ?
+~ Intoxication aux anesthésiques locaux : que ressent-on ou voit-on ?
+
+@ r61-erd-l-lan2
+= Langue framboisée : causes ? ⇒ Scarlatine ; Syndrome de Kawasaki ; Choc toxique staphylococcique
+~ Langue rouge et granuleuse : à quoi penser ?
+~ Quelles maladies donnent une langue framboisée ?
+
+@ r61-smit-i-sen1
+= Réseau Sentinelles : caractéristiques ? ⇒ Médecins généralistes libéraux ; Pédiatres libéraux ; Surveillance non exhaustive ; Détection précoce des épidémies
+~ Réseau Sentinelles : comment fonctionne-t-il ?
+~ Qui compose le réseau Sentinelles et que fait-il ?
+
+@ r61-smit-i-sen2
+= Pathologies suivies par le réseau Sentinelles ? ⇒ Syndromes grippaux ; Diarrhées aiguës ; Varicelle ; Zona
+~ Que surveille le réseau Sentinelles ?
+~ Sentinelles : quelles maladies sont comptées ?
+
+@ r61-reed-i-obj2
+= Réadaptation : moyens ? ⇒ Aides techniques ; Apprentissage de nouvelles stratégies ; Aménagement du domicile ; Aides humaines
+~ Vivre avec un déficit fixé : par quels moyens ?
+~ Réadapter un patient : comment ?
+
+@ r61-reed-i-orth1
+= Ordonnance d’orthophonie : règles ? ⇒ Bilan orthophonique avec motif ; Nombre de séances fixé par l’orthophoniste ; Compte rendu adressé au prescripteur ; Bilan de renouvellement si besoin
+~ Prescrire de l’orthophonie : comment ?
+~ Orthophonie : que doit contenir l’ordonnance ?
+
+@ r61-arth-l-eva1
+= Arthrose : éléments d’évaluation guidant la chirurgie ? ⇒ Gêne fonctionnelle ; Utilisation d’une canne ; Stade de Kellgren-Lawrence
+~ Arthrose : qu’est-ce qui fait discuter une prothèse ?
+~ Opérer une arthrose : sur quels éléments ?
+
+@ r61-somm-x2-hyp1
+= Narcolepsie de type 1 : éléments diagnostiques ? ⇒ Cataplexie ; Déficit en hypocrétine ; Endormissements en sommeil paradoxal
+~ Narcolepsie-cataplexie : qu’est-ce qui l’affirme ?
+~ Quels éléments prouvent une narcolepsie de type 1 ?
+
+@ r61-vieil-i-ger1
+= Gérontologie : aspects étudiés ? ⇒ Biologique ; Psychologique ; Social ; Économique
+~ Gérontologie : que recouvre-t-elle ?
+~ Étudier le vieillissement : sous quels angles ?
+
+@ r61-tme-n-grv1
+= Chute du sujet âgé : signes de gravité ? ⇒ Station au sol prolongée ; Chutes répétées ; Syndrome post-chute
+~ Aîné qui chute : qu’est-ce qui inquiète ?
+~ Chute grave du sujet âgé : quels critères ?
+
+@ r61-tme-n-grv2
+= Station au sol prolongée : complications ? ⇒ Rhabdomyolyse ; Hypothermie ; Inhalation ; Escarres
+~ Des heures au sol : quelles conséquences ?
+~ Aîné incapable de se relever seul : que craindre ?
+
+@ r61-incu-i-dia1
+= Incontinence urinaire de la femme : examen clinique ? ⇒ Manœuvre de soutènement de l’urètre moyen ; Testing des muscles du périnée ; Examen neurologique périnéal ; Résidu post-mictionnel
+~ Femme incontinente : que faire à l’examen ?
+~ Fuites urinaires féminines : quels temps d’examen ?
+
+@ r61-phan-i-iad1
+= Activités instrumentales de la vie quotidienne ? ⇒ Utiliser le téléphone ; Préparer les repas ; Gérer ses médicaments ; Utiliser les transports
+~ IADL : quels gestes évalue-t-on ?
+~ Échelle de Lawton : quelles activités ?
+
+@ r61-dfac-o-med1
+= Éruption acnéiforme médicamenteuse : caractéristiques ? ⇒ Lésions monomorphes ; Début brutal après le médicament ; Extension hors zones habituelles
+~ Boutons dus à un médicament : quels traits ?
+~ Éruption acnéiforme iatrogène : comment la distinguer d’une acné ?
+
+@ r61-prur-e3-prg1
+= Prurigo chronique : causes à rechercher ? ⇒ Dermatite atopique ; Insuffisance rénale chronique ; Cholestase
+~ Prurigo qui dure : quelles maladies chercher ?
+~ Prurigo chronique : à quoi est-il dû ?
+
+@ r61-tme-consequences
+= Quelles conséquences psychosociales peuvent suivre une chute chez le sujet âgé ? ⇒ Peur de tomber ; Restriction des activités ; Isolement social ; Entrée en institution
+~ Chute sans fracture : quels effets sur la vie de l’aîné ?
+~ Après une chute, comment change la vie sociale ?
+
+@ r61-derec-t-bil1
+= Dysfonction érectile : à l’interrogatoire ? ⇒ Mode d’installation ; Érections nocturnes ; Contexte relationnel
+~ Trouble de l’érection : que demander ?
+~ Dysfonction érectile : quels points d’interrogatoire ?
+
+@ edn-125-10-qc
+= Causes de nycturie à rechercher ? ⇒ Syndrome d’apnées du sommeil ; Insuffisance cardiaque ; Hypertrophie bénigne de la prostate
+~ Se lever la nuit pour uriner : quelles causes ?
+~ Nycturie : que faut-il chercher ?
+
+@ r61-incu-o-noc2
+= Nycturie par polyurie nocturne : mesures ? ⇒ Réduire les boissons le soir ; Calendrier mictionnel ; Traiter une cause
+~ Trop d’urine la nuit : que faire ?
+~ Polyurie nocturne : quelles mesures ?
+
+@ r61-incu-y2-nyc1
+= Nycturie : causes et mesures ? ⇒ Apnées du sommeil ; Surélever les jambes l’après-midi ; Hyponatrémie sous desmopressine
+~ Nycturie : à quoi est-elle due et que proposer ?
+~ Mictions nocturnes répétées : que retenir ?
+
+@ r61-tme-vieillissement
+= Quelles modifications de la marche sont liées au vieillissement normal ? ⇒ Diminution de la vitesse de marche ; Pas plus courts ; Temps de double appui allongé ; Moins bonnes performances en double tâche
+~ Marcher à 80 ans : qu’est-ce qui change normalement ?
+~ Vieillissement normal : comment la marche évolue-t-elle ?
+
+@ r61-prur-a-loc2
+= Prurit du cuir chevelu : causes ? ⇒ Pédiculose ; Dermite séborrhéique ; Psoriasis
+~ Tête qui gratte : quelles causes ?
+~ Cuir chevelu qui démange : à quoi penser ?
+
+@ r61-arth-t-sec1
+= Coxarthrose secondaire : causes ? ⇒ Dysplasie de hanche ; Conflit fémoro-acétabulaire ; Séquelle de fracture articulaire ; Hémochromatose
+~ Hanche arthrosique jeune : quelles causes ?
+~ Quelles anomalies de hanche mènent à l’arthrose ?
+
+@ r61-incu-a-mec2
+= Hyperactivité détrusorienne : causes ? ⇒ Idiopathique ; Neurologique ; Obstruction sous-vésicale
+~ Vessie hyperactive : d’où cela vient-il ?
+~ Urgenturies par contractions du détrusor : quelles origines ?
+
+@ r61-vieil-i-bou1
+= Schéma 1 + 2 + 3 de Bouchon : composantes ? ⇒ Effet du vieillissement ; Affections chroniques ; Facteur précipitant
+~ Schéma de Bouchon : que représentent ses trois éléments ?
+~ Bouchon 1 + 2 + 3 : à quoi correspond chaque terme ?
+
+@ r61-smit-c-pre2
+= Infections à transmission aérienne ? ⇒ Tuberculose ; Rougeole ; Varicelle
+~ Quelles maladies passent par l’air ?
+~ Isolement « air » : pour quelles infections ?
+
+@ r61-anst-a-epi1
+= Actes d’anesthésie les plus fréquents ? ⇒ Endoscopies digestives ; Chirurgie de la cataracte ; Analgésie péridurale obstétricale
+~ Pour quels actes anesthésie-t-on le plus ?
+~ Anesthésie en France : quels actes dominent ?
+
+@ r61-dipl-t-orb1
+= Fracture du plancher de l’orbite : signes ? ⇒ Diplopie verticale ; Hypoesthésie sous-orbitaire ; Énophtalmie
+~ Plancher orbitaire cassé : que constate-t-on ?
+~ Coup sur l’œil : quels signes de fracture du plancher ?
+
+@ r61-imob-i-dec1
+= Décubitus prolongé : complications ? ⇒ Thrombose veineuse ; Perte de force musculaire ; Flessum de hanche ; Perte d’autonomie
+~ Aîné alité : que craindre ?
+~ Alitement : quelles complications en quelques jours ou semaines ?
+
+@ r61-phan-c-loi1
+= Loi du 11 février 2005 : apports ? ⇒ Définition légale du handicap ; Création des MDPH ; Prestation de compensation
+~ Loi handicap de 2005 : qu’a-t-elle créé ?
+~ Que doit-on à la loi du 11 février 2005 ?
+
+@ r61-erd-q-urg2
+= Complications aiguës d’une érythrodermie ? ⇒ Déshydratation ; Hypothermie ; Sepsis
+~ Peau entièrement rouge : quelles complications aiguës ?
+~ Érythrodermie aiguë : que redouter ?
+
+@ r61-reed-c-ent1
+= Rééducation d’entretien : indications ? ⇒ Sclérose latérale amyotrophique ; Sujets âgés fragiles ; Séquelles importantes
+~ Rééducation sans espoir de guérison : pour qui ?
+~ Quels patients gardent une rééducation au long cours ?
+
+@ r61-phan-a-log1
+= Adaptation du logement d’une personne en fauteuil : mesures ? ⇒ Suppression des obstacles ; Salle de bains adaptée ; Largeur de passage pour le fauteuil
+~ Logement et fauteuil roulant : que modifier ?
+~ Rendre une maison accessible : quels travaux ?
+
+@ r61-phan-travail
+= Dispositifs favorisant le retour au travail d’une personne handicapée ? ⇒ Reconnaissance de la qualité de travailleur handicapé ; Visite de préreprise avec le médecin du travail ; Aménagement de poste ; Établissement et service d’aide par le travail
+~ Handicap et emploi : quelles aides à la reprise ?
+~ Retravailler avec un handicap : quels dispositifs ?
+
+@ r61-sedx-collegiale
+= Caractéristiques de la procédure collégiale ? ⇒ Avis d’un médecin consultant extérieur ; Concertation avec l’équipe soignante ; Décision motivée dans le dossier
+~ Limiter des traitements : comment se passe la collégialité ?
+~ Procédure collégiale : que comporte-t-elle ?
+
+@ r61-depa-a-iat1
+= Hospitalisation du sujet âgé : facteurs de dépendance iatrogène ? ⇒ Perfusions entravant la mobilité ; Protections non justifiées ; Régimes restrictifs
+~ Hôpital et aîné : qu’est-ce qui fait perdre l’autonomie ?
+~ Quels soins hospitaliers rendent un aîné dépendant ?
+
+@ r61-sedx-l-eut1
+= Demande d’euthanasie : conduite ? ⇒ Accueillir sans jugement ; Faire appel à l’équipe de soins palliatifs ; Rappeler le droit au refus de traitement
+~ Un patient demande l’euthanasie : quelle attitude ?
+~ « Aidez-moi à mourir » : comment réagir ?
+
+@ r61-incu-a-epi2
+= Incontinence urinaire d’effort : facteurs de risque ? ⇒ Accouchement par voie basse ; Obésité ; Toux chronique
+~ Fuites à l’effort : qui est à risque ?
+~ Qu’est-ce qui favorise l’incontinence d’effort ?
+
+@ r61-marc-l-vid1
+= Marche parkinsonienne : signes ? ⇒ Perte asymétrique du ballant des bras ; Demi-tour en plusieurs pas ; Enrayage cinétique au démarrage
+~ Parkinson : comment marche le patient ?
+~ Marche à petits pas : quels autres signes parkinsoniens ?
+
+@ r61-dfac-l-ds2
+= Dermatite séborrhéique : terrains favorisants ? ⇒ Maladie de Parkinson ; Infection par le VIH ; Alcoolisme chronique
+~ Dermatite séborrhéique étendue : chez qui ?
+~ Quelles maladies s’accompagnent de dermatite séborrhéique ?
+
+@ r61-tme-r-sol1
+= Chute avec station au sol prolongée : complications à rechercher ? ⇒ Rhabdomyolyse ; Escarres ; Pneumopathie d’inhalation ; Hypothermie
+~ Aîné découvert au sol : quelles complications chercher ?
+~ Rester à terre des heures : quels dangers ?
+
+@ r61-arth-i-sec1
+= Arthrose secondaire : causes ? ⇒ Conflit fémoro-acétabulaire ; Dysplasie de hanche ; Hémochromatose ; Chondrocalcinose
+~ Arthrose précoce : quelles causes chercher ?
+~ Quelles maladies ou malformations donnent une arthrose ?
+
+@ r61-erd-i-meg1
+= Mégalérythème épidémique : éruption ? ⇒ Érythème œdémateux des joues ; Épargne du pourtour de la bouche ; Éruption réticulée en guirlandes ; Recrudescence au soleil
+~ Mégalérythème : que voit-on ?
+~ Cinquième maladie : quels traits ?
+
+@ r61-hgio-angiome-plan
+= Caractéristiques d’un angiome plan ? ⇒ Présent dès la naissance ; Plan, non palpable ; Ne régresse pas
+~ Angiome plan : à quoi le reconnaître ?
+~ Tache de vin : quels traits ?
+
+@ r61-mchr-soin
+= Principes du soin dans la maladie chronique ? ⇒ Décision médicale partagée ; Éducation thérapeutique ; Coordination pluriprofessionnelle
+~ Soigner une maladie chronique : selon quels principes ?
+~ Maladie chronique : comment organiser le soin ?
+
+@ r61-hpsy-e3-psy1
+= Handicap psychique : approches psychothérapeutiques ? ⇒ Psychoéducation des familles ; Remédiation cognitive ; Habiletés sociales
+~ Schizophrène stabilisé : quelles psychothérapies pour le handicap ?
+~ Handicap psychique : quelles thérapies structurées proposer ?
+
+@ r61-hpsy-pec
+= Principes de prise en charge du handicap psychique ? ⇒ Soins et accompagnement associés ; Droits ouverts par la MDPH ; Visée de rétablissement
+~ Handicap psychique : comment l’accompagner ?
+~ Quels principes pour aider une personne en handicap psychique ?
+
+@ r61-mvta-i-dsc2
+= Dystonies focales de l’adulte ? ⇒ Crampe de l’écrivain ; Torticolis spasmodique ; Blépharospasme ; Dysphonie spasmodique
+~ Adulte : quelles dystonies touchent une seule région ?
+~ Quels exemples de dystonie focale ?
+
+@ r61-vieil-a-bio2
+= Biogérontologie : facteurs modulant le vieillissement ? ⇒ Génétique ; Environnement ; Restriction calorique
+~ Vieillir plus ou moins vite : de quoi cela dépend-il ?
+~ Vitesse du vieillissement : quels facteurs la modifient ?
+
+@ r61-mvta-i-med3
+= Syndrome parkinsonien iatrogène : médicaments en cause ? ⇒ Halopéridol ; Métoclopramide ; Métopimazine ; Flunarizine
+~ Quels médicaments donnent un syndrome parkinsonien ?
+~ Parkinsonisme sous traitement : quels responsables ?
+
+@ edn-141-02-v58
+= Indications de la sédation profonde et continue jusqu’au décès ? ⇒ Souffrance réfractaire, pronostic à court terme ; Arrêt d’un traitement vital demandé par le patient ; Arrêt des traitements chez un patient hors d’état de s’exprimer
+~ Sédation jusqu’au décès : quand la proposer ?
+~ Dans quels cas la loi permet-elle la sédation profonde et continue ?
+
+@ r61-sedx-a-sui1
+= Demande de suicide assisté : attitude du médecin ? ⇒ Explorer les motifs ; Rechercher un trouble psychiatrique curable ; Informer sur le cadre légal
+~ Patient qui demande un suicide assisté : que fait le médecin ?
+~ Demande d’aide à mourir : quelle attitude du médecin ?
+
+@ r61-sedx-suicide
+= Repères devant une demande de suicide assisté ? ⇒ Évaluer le risque suicidaire ; Proposer les alternatives légales ; Maintenir le lien de soin
+~ Suicide assisté demandé : quels repères ?
+~ Comment se situer face à une demande de suicide assisté ?
+
+@ r61-prur-l-prg1
+= Prurigo : caractéristiques ? ⇒ Nodules fermes excoriés ; Zones accessibles au grattage ; Cicatrices pigmentées
+~ Prurigo : à quoi ressemble-t-il ?
+~ Quels traits définissent un prurigo ?
+
+@ r61-tme-a-csq1
+= Chute du sujet âgé : conséquences ? ⇒ Syndrome post-chute ; Complications de la station au sol ; Restriction d’activité
+~ Que peut entraîner une chute après 75 ans ?
+~ Aîné tombé : quelles suites possibles ?
+
+@ r61-tme-a-csq3
+= Station au sol prolongée après chute : complications ? ⇒ Rhabdomyolyse ; Déshydratation ; Escarres
+~ Aîné longtemps à terre : que redouter ?
+~ Impossible de se relever pendant des heures : quelles complications ?
+
+@ r61-phan-a-def3
+= Classification de Wood (1980) : niveaux ? ⇒ Déficience ; Incapacité ; Désavantage
+~ Modèle de Wood : quels trois niveaux ?
+~ Handicap selon Wood : comment se décompose-t-il ?
+
+@ r61-tme-a-mar2
+= Vieillissement normal : modifications de la marche ? ⇒ Diminution du ballant des bras ; Légère antéflexion du tronc ; Pas raccourcis
+~ Marche d’un aîné bien portant : quels changements ?
+~ Que modifie l’âge dans la marche ?
+
+@ r61-tme-c-equ1
+= Équilibre : afférences sensorielles ? ⇒ Vestibulaire ; Visuelle ; Proprioceptive
+~ Tenir debout : quels sens informent le cerveau ?
+~ Équilibre : quelles informations sensorielles ?
+
+@ r61-phan-i-mem2
+= Évaluer la mémoire : outils ? ⇒ Rappel des 3 mots du MMSE ; Test des 5 mots de Dubois ; RL/RI-16 ; Interrogatoire de l’entourage
+~ Tester la mémoire : avec quoi ?
+~ Quels tests évaluent la mémoire ?
+
+@ r61-somm-r-cat1
+= Cataplexie : caractéristiques ? ⇒ Perte brutale du tonus ; Conscience préservée ; Déclenchée par une émotion
+~ Cataplexie : comment se manifeste-t-elle ?
+~ Cataplexie : quels traits la définissent ?
+
+@ r61-vieil-k3-meca1
+= Mécanismes biologiques du vieillissement ? ⇒ Radicaux libres ; Raccourcissement des télomères ; Glycation non enzymatique des protéines
+~ Pourquoi nos cellules vieillissent-elles ?
+~ Vieillissement biologique : quels mécanismes ?
+
+@ r61-vieil-consequences
+= Conséquences économiques et sociales du vieillissement de la population ? ⇒ Hausse des dépenses de dépendance ; Pression sur les retraites ; Rôle croissant des aidants ; Adaptation des logements
+~ Population qui vieillit : quels effets sur la société ?
+~ Vieillissement démographique : quelles conséquences ?
+
+@ r61-marc-i-dan1
+= Démarche dandinante : causes ? ⇒ Myopathie des ceintures ; Dystrophie de Duchenne ; Luxation congénitale bilatérale de hanche ; Ostéomalacie
+~ Marche en canard : quelles causes ?
+~ Qu’est-ce qui fait marcher en se dandinant ?
+
+@ r61-phan-c-tra2
+= Retour au travail d’une personne handicapée : outils ? ⇒ Temps partiel thérapeutique ; Reclassement professionnel ; Aides de l’Agefiph
+~ Handicap : quels moyens pour reprendre le travail ?
+~ Salarié devenu handicapé : quels aménagements ?
+
+@ r61-prur-i-aqu2
+= Prurit aquagénique : bilan ? ⇒ Hémogramme ; Mutation JAK2 V617F ; Tryptase sérique ; Frottis sanguin
+~ Démangeaisons après la douche : quels examens ?
+~ Prurit au contact de l’eau : que demander ?
+
+@ r61-prur-i-aqu3
+= Prurit aquagénique : causes ? ⇒ Polyglobulie de Vaquez ; Syndrome myélodysplasique ; Mastocytose ; Forme idiopathique
+~ Démangeaisons après la douche : quelles maladies ?
+~ Prurit au contact de l’eau : à quoi penser ?
+
+@ r61-hgio-mav
+= Complications d’une malformation artério-veineuse cutanée ? ⇒ Insuffisance cardiaque à haut débit ; Ulcération et nécrose ; Hémorragies
+~ MAV de la peau : que craindre ?
+~ Malformation artério-veineuse : quelles complications ?
+
+@ r61-dlr-a-neu3
+= Douleur : composantes ? ⇒ Sensori-discriminative ; Émotionnelle ; Cognitive
+~ De quoi se compose l’expérience douloureuse ?
+~ Douleur : quelles dimensions ?
+
+@ r61-erd-i-meg3
+= Parvovirus B19 : terrains à risque ? ⇒ Femme enceinte ; Drépanocytose ; Immunodéprimé ; Sphérocytose héréditaire
+~ Parvovirus B19 : pour qui est-il dangereux ?
+~ Quels patients protéger du parvovirus B19 ?
+
+@ r61-mchr-i-acc1
+= Maladie chronique : principes de l’accompagnement ? ⇒ Prise en compte des priorités du patient ; Qualité de vie comme objectif ; Coordination des intervenants ; Reconnaissance des difficultés des soignants
+~ Accompagner un malade chronique : comment ?
+~ Maladie au long cours : sur quoi centrer l’accompagnement ?
+
+@ r61-mchr-i-acc3
+= Parcours complexe en ville : ressources de coordination ? ⇒ Dispositif d’appui à la coordination ; Infirmier de pratique avancée ; Médecin traitant ; Éducation thérapeutique
+~ Cas complexe en ville : qui peut aider à coordonner ?
+~ Parcours compliqué : quels appuis pour le médecin traitant ?
+
+@ r61-reed-a-arr1
+= Rééducation : quand l’interrompre ? ⇒ Plateau de récupération ; Autonomie suffisante pour l’auto-rééducation ; Contre-indication intercurrente
+~ Quand arrêter des séances de rééducation ?
+~ Rééducation : quels signes de fin ?
+
+@ r61-reed-arret
+= Motifs d’arrêt d’une rééducation ? ⇒ Objectifs atteints ; Plateau de récupération ; Relais par l’auto-rééducation ; Refus du patient
+~ Pourquoi mettre fin à une rééducation ?
+~ Kinésithérapie : quand faut-il s’arrêter ?
+
+@ r61-vieil-cardio
+= Conséquences cliniques du vieillissement cardiovasculaire ? ⇒ HTA systolique isolée ; Insuffisance cardiaque à FE préservée ; Hypotension orthostatique ; Mauvaise tolérance de la fibrillation atriale
+~ Cœur et artères âgés : quelles conséquences ?
+~ Vieillissement cardiovasculaire : que voit-on en clinique ?
+
+@ edn-107-05-v58
+= Signes de la maladie de Huntington ? ⇒ Mouvements choréiques ; Syndrome dysexécutif ; Dépression, irritabilité
+~ Huntington : quels signes ?
+~ Maladie de Huntington : comment se manifeste-t-elle ?
+
+@ r61-hpsy-a-pec1
+= Schizophrénie stabilisée et handicap : accompagnement ? ⇒ Coordination par un case manager ; Traitement des comorbidités somatiques ; Accompagnement médico-social
+~ Schizophrène stabilisé : comment l’aider au quotidien ?
+~ Schizophrénie stable : que comporte l’accompagnement ?
+
+@ r61-hpsy-a-psy1
+= Psychoéducation des familles (schizophrénie) : objectifs ? ⇒ Connaissance de la maladie ; Réduction des émotions exprimées ; Gestion du stress
+~ Familles de schizophrènes : à quoi sert la psychoéducation ?
+~ Former les proches d’un schizophrène : dans quel but ?
+
+@ r61-hpsy-psychotherapie
+= Psychothérapies utiles dans le handicap psychique ? ⇒ Psychoéducation ; Entraînement aux habiletés sociales ; Interventions familiales
+~ Handicap psychique : quelles psychothérapies ?
+~ Quelles thérapies améliorent le fonctionnement psychique ?
+
+@ r61-tme-a-hto1
+= Hypotension orthostatique du sujet âgé : facteurs favorisants ? ⇒ Baroréflexe émoussé ; Moindre rétention rénale du sodium ; Dysfonction diastolique
+~ Pourquoi la tension chute-t-elle debout avec l’âge ?
+~ Aîné : qu’est-ce qui explique une hypotension orthostatique ?
+
+@ r61-tme-hto-age
+= Quels facteurs favorisent l’hypotension orthostatique avec l’âge ? ⇒ Baroréflexe moins sensible ; Rigidité artérielle ; Diminution de la sensation de soif ; Polymédication
+~ Hypotension debout : quels effets du vieillissement en cause ?
+~ Vieillir : pourquoi tolère-t-on moins bien la station debout ?
+
+@ r61-pped-deuil
+= Caractéristiques du deuil périnatal ? ⇒ Peu reconnu par l’entourage ; Culpabilité fréquente ; Anxiété lors de la grossesse suivante
+~ Perdre un bébé : quelles particularités du deuil ?
+~ Deuil périnatal : quels traits ?
+
+@ r61-vieil-a-mec1
+= Sénescence : processus cellulaires impliqués ? ⇒ Sénescence cellulaire ; Dysfonction mitochondriale ; Épuisement des cellules souches
+~ Vieillissement : que se passe-t-il dans la cellule ?
+~ Quels processus cellulaires accompagnent l’âge ?
+
+@ r61-vieil-mecanismes
+= Mécanismes biologiques impliqués dans le vieillissement ? ⇒ Raccourcissement des télomères ; Stress oxydant ; Glycation des protéines ; Inflammation chronique de bas grade
+~ Vieillir : par quels mécanismes biologiques ?
+~ Biologie du vieillissement : quels processus ?
+
+@ r61-hgio-differentiel
+= Diagnostics différentiels d’un hémangiome du nourrisson ? ⇒ Malformation veineuse ; Granulome pyogénique ; Rhabdomyosarcome
+~ Tuméfaction rouge du nourrisson : quoi d’autre qu’un hémangiome ?
+~ Quelles lésions imitent un hémangiome ?
+
+@ r61-vieil-a-phy2
+= Vieillissement : modifications de la composition corporelle ? ⇒ Baisse de la masse maigre ; Hausse de la masse grasse ; Baisse de l’eau totale
+~ Vieillir : que deviennent muscle, graisse et eau ?
+~ Composition du corps : que change l’âge ?
+
+@ r61-hgio-veineuse
+= Complications d’une malformation veineuse ? ⇒ Thromboses douloureuses ; Coagulation intravasculaire localisée ; Déformation du membre
+~ Malformation veineuse : que craindre ?
+~ Angiome veineux : quelles complications ?
+
+@ r61-pped-a-acs3
+= Deuil périnatal : accompagnement des parents ? ⇒ Voir l’enfant s’ils le souhaitent ; Porter l’enfant ; Recueillir des souvenirs
+~ Parents endeuillés d’un bébé : que leur proposer ?
+~ Mort d’un nouveau-né : comment entourer les parents ?
+
+@ r61-erd-types
+= Associe chaque type d’exanthème à sa description. ⇒ Morbilliforme : maculopapules avec peau saine ; roséoliforme : macules rosées pâles ; scarlatiniforme : nappes rouges sans peau saine
+~ Exanthèmes : quel aspect pour quel type ?
+~ Reliez chaque éruption à ce que l’on voit.
+
+@ r61-pk-nonmed
+= Associe chaque intervenant à son rôle dans la maladie de Parkinson. ⇒ Kinésithérapeute, orthophoniste, ergothérapeute
+~ Parkinson : quel professionnel pour quel besoin ?
+~ Autour du parkinsonien : qui fait quoi ?
+
+@ r61-pall-organisation
+= Associe chaque structure de soins palliatifs à son rôle. ⇒ USP : situations complexes ; EMSP : conseil ; LISP : lits dans un service ; HAD : domicile
+~ Soins palliatifs : quelle structure fait quoi ?
+~ Reliez chaque dispositif palliatif à sa mission.
+
+@ r61-dlr-evaluation
+= Associez chaque outil à son usage. ⇒ DN4 → dépistage d’une douleur neuropathique
+~ Échelles de douleur : à quoi sert chacune ?
+~ Quel outil pour évaluer quoi chez un douloureux ?
+
+@ r61-dlre-evaluation
+= Associez chaque situation à l’outil d’évaluation adapté. ⇒ Enfant de 2 ans aux urgences → EVENDOL
+~ Enfant douloureux : quelle échelle selon la situation ?
+~ Reliez l’enfant à l’outil de mesure de douleur.
+
+@ r61-dlre-h3-ech1
+= Associer chaque échelle de douleur pédiatrique à son usage ⇒ Appariement
+~ Échelles de douleur de l’enfant : laquelle pour quoi ?
+~ À quoi sert chaque échelle pédiatrique ?
+
+@ r61-dlre-q2-ech1
+= Âge de l’enfant et échelle de douleur : appariez. ⇒ Appariement
+~ Douleur : quelle échelle à quel âge ?
+~ Reliez l’âge à l’outil d’évaluation de la douleur.
+
+@ r61-depa-d3-aide1
+= Intervenant au domicile et rôle : appariez. ⇒ Appariement
+~ Aide à domicile : qui fait quoi ?
+~ Reliez chaque professionnel du domicile à sa tâche.
+
+@ edn-124-01-v58
+= Associe chaque terme à sa définition. ⇒ Ménopause : arrêt définitif des règles ; périménopause : transition avec cycles irréguliers
+~ Ménopause, périménopause, postménopause : quelle différence ?
+~ Autour de la ménopause : que signifie chaque mot ?
+
+@ r61-tme-e3-img1
+= Examen d’imagerie après chute et objectif : appariez. ⇒ Appariement
+~ Aîné tombé : quel examen pour chercher quoi ?
+~ Imagerie après chute : que cherche chaque examen ?
+
+@ r61-incu-d3-type1
+= Type d’incontinence et mécanisme : appariez. ⇒ Appariement
+~ Incontinences : quel mécanisme pour chacune ?
+~ Effort, urgence, regorgement : pourquoi fuit-on ?
+
+@ r61-arth-diag-sites
+= Associe chaque tableau à la localisation arthrosique. ⇒ Douleur inguinale et rotation interne limitée : coxarthrose ; nodules d’Heberden : arthrose digitale
+~ Arthrose : quelle articulation derrière chaque tableau ?
+~ Reliez la douleur mécanique à son articulation.
+
+@ r61-depa-echelles
+= Associez chaque échelle à ce qu’elle évalue. ⇒ IADL de Lawton → activités instrumentales
+~ Échelles gériatriques : que mesure chacune ?
+~ ADL, IADL, AGGIR : pour évaluer quoi ?
+
+@ r61-ang-i3-ulc1
+= Associer chaque angine ulcéreuse à son indice ⇒ Appariement
+~ Angine ulcéreuse : quel indice pour quelle cause ?
+~ Ulcération de la gorge : reliez cause et signe.
+
+@ r61-tme-urgences
+= Associez chaque conséquence urgente à son contexte. ⇒ Station au sol prolongée → rhabdomyolyse
+~ Après une chute : quelle urgence derrière chaque signe ?
+~ Aîné tombé : reliez le tableau à sa conséquence.
+
+@ r61-smit-transmission
+= Associez chaque mode de transmission à son exemple type. ⇒ Air → tuberculose
+~ Modes de transmission : quel exemple pour chacun ?
+~ Comment se transmet chaque infection citée ?
+
+@ r61-toxi-l3-typ1
+= Associer chaque toxidermie à son trait ⇒ Appariement
+~ Toxidermies : quel trait pour chacune ?
+~ Éruption médicamenteuse : reliez forme et caractéristique.
+
+@ r61-toxi-o3-typ1
+= Associer chaque toxidermie à son délai d’apparition typique ⇒ Appariement
+~ Toxidermies : après combien de jours ?
+~ Quel délai entre médicament et chaque toxidermie ?
+
+@ r61-toxi-types
+= Associe chaque toxidermie à son aspect. ⇒ EMP : morbilliforme ; PEAG : pustules ; érythème pigmenté fixe : plaque récidivant au même site
+~ Toxidermies : que voit-on dans chacune ?
+~ Reliez la toxidermie à ses lésions.
+
+@ r61-alg-conversion
+= Associe chaque voie à la dose équivalente à 60 mg de morphine orale. ⇒ IV : 20 mg ; SC : 30 mg
+~ 60 mg de morphine orale : quel équivalent par voie ?
+~ Changer de voie : quelle dose de morphine ?
+
+@ r61-marc-etiologies
+= Associez chaque démarche à son étiologie. ⇒ Steppage → paralysie des releveurs du pied
+~ Troubles de la marche : quelle cause pour chacun ?
+~ À quelle maladie correspond chaque démarche ?
+
+@ edn-102-04-v58
+= Associe chaque mouvement oculaire à sa définition. ⇒ Duction : un œil ; version : deux yeux même sens ; vergence : sens opposés
+~ Duction, version, vergence : quel mouvement ?
+~ Mouvements des yeux : que signifie chaque terme ?
+
+@ r61-dipl-h3-duc1
+= Associer chaque mouvement oculaire à sa définition ⇒ Appariement
+~ Oculomotricité : reliez chaque mot à son mouvement.
+~ Comment nomme-t-on chaque mouvement des yeux ?
+
+@ r61-psor-e3-enf1
+= Forme de psoriasis de l’enfant et particularité : appariez. ⇒ Appariement
+~ Psoriasis pédiatrique : quelle particularité par forme ?
+~ Enfant psoriasique : reliez forme et trait.
+
+@ r61-psor-i3-grav1
+= Associer chaque forme grave de psoriasis à sa description ⇒ Appariement
+~ Psoriasis graves : à quoi ressemble chacun ?
+~ Érythrodermique, pustuleux, arthropathique : quelle description ?
+
+@ r61-oto-epidemio
+= Épidémiologie de l’OMA : vrai ou faux ? ⇒ Pic entre 6 et 24 mois, pneumocoque et H. influenzae
+~ OMA : âge, fréquence, facteurs : vrai ou faux ?
+~ Qui fait des otites moyennes aiguës ? Vrai ou faux ?
+
+@ r61-alg-ad
+= Amitriptyline à visée antalgique : vrai ou faux ? ⇒ Faible dose, le soir, titration lente
+~ L’amitriptyline contre la douleur : vrai ou faux ?
+~ Douleur neuropathique et amitriptyline : vrai ou faux ?
+
+@ r61-dlr-cancer
+= Douleur du cancer : vrai ou faux ? ⇒ Souvent mixte, accès paroxystiques fréquents
+~ La douleur d’un patient cancéreux : vrai ou faux ?
+~ Douleur et cancer : que faut-il savoir ? Vrai ou faux ?
+
+@ r61-erd-rougeole
+= Rougeole : vrai ou faux ? ⇒ Catarrhe oculonasal, toux, Köplik, éruption descendante derrière les oreilles ; déclaration obligatoire
+~ Que savoir de la rougeole ? Vrai ou faux ?
+~ Virus morbilleux : contagion, signes, déclaration. Vrai ou faux ?
+
+@ r61-dfac-acne-contra
+= Isotrétinoïne orale chez une femme en âge de procréer : vrai ou faux ? ⇒ Contraception efficace et tests de grossesse
+~ Isotrétinoïne chez une femme jeune : vrai ou faux ?
+~ Isotrétinoïne et contraception : vrai ou faux ?
+
+@ r61-vieil-fragilite
+= Vrai ou faux sur la fragilité du sujet âgé ? ⇒ Réversible avec une intervention précoce
+~ La fragilité après 75 ans : vrai ou faux ?
+~ Fragilité : est-elle réversible ? Vrai ou faux ?
+
+@ r61-palc-refus
+= Vrai ou faux sur le refus de traitement par un patient ? ⇒ Le médecin respecte la volonté du patient informé
+~ Patient qui refuse un soin : vrai ou faux ?
+~ Refus de soins : que doit faire le médecin ? Vrai ou faux ?
+
+@ edn-115-03-v58
+= Épidémiologie des toxidermies : vrai ou faux ? ⇒ Fréquentes, exanthème maculopapuleux le plus fréquent, le plus souvent bénignes
+~ Toxidermies : fréquence et gravité. Vrai ou faux ?
+~ Éruptions médicamenteuses en chiffres : vrai ou faux ?
+
+@ edn-133-01-v58
+= Autonomie et dépendance : vrai ou faux ? ⇒ On peut être dépendant mais autonome
+~ Être autonome, être indépendant : vrai ou faux ?
+~ Autonomie ou dépendance : quelle différence ? Vrai ou faux ?
+
+@ r61-alg-meopa-usage
+= Protoxyde d’azote : vrai ou faux ? ⇒ Action rapide et réversible, soins courts, mésusage neurologique
+~ Gaz antalgique avant un soin : vrai ou faux ?
+~ MEOPA : quand et comment ? Vrai ou faux ?
+
+@ r61-erd-ampicilline
+= Éruption sous amoxicilline au cours d’une mononucléose : vrai ou faux ? ⇒ Exanthème morbilliforme fréquent, non allergique, sans contre-indication définitive
+~ Éruption après amoxicilline dans une MNI : vrai ou faux ?
+~ Éruption, EBV et pénicilline A : vrai ou faux ?
+
+@ r61-phan-cognitif
+= Vrai ou faux sur l’évaluation d’une déficience cognitive ? ⇒ Tests de dépistage puis bilan neuropsychologique
+~ Tester la cognition d’un patient : vrai ou faux ?
+~ Déficience cognitive : comment l’évaluer ? Vrai ou faux ?
+
+@ r61-somm-sas-eval
+= Explorations d’un SAHOS suspecté : vrai ou faux ? ⇒ Polygraphie ventilatoire en première intention si forte suspicion ; polysomnographie sinon
+~ Ronfleur somnolent : quels examens ? Vrai ou faux ?
+~ Polysomnographie et polygraphie : vrai ou faux ?
+
+@ r61-meno-thm
+= Traitement hormonal de la ménopause : vrai ou faux ? ⇒ Œstrogène, de préférence transdermique, plus progestatif si utérus
+~ Hormones à la ménopause : vrai ou faux ?
+~ THM : bénéfices et risques. Vrai ou faux ?
+
+@ r61-tme-kine
+= Kinésithérapie du sujet âgé chuteur : vrai ou faux ? ⇒ Équilibre, renforcement, relever du sol
+~ Kinésithérapie après des chutes répétées : vrai ou faux ?
+~ Kinésithérapie de l’aîné : que comporte-t-elle ? Vrai ou faux ?
+
+@ r61-meno-testicule
+= Évolution de la fonction testiculaire avec l’âge : vrai ou faux ? ⇒ Baisse progressive de la testostérone, hausse de la SHBG
+~ Testostérone et vieillissement : vrai ou faux ?
+~ Testicule de l’homme âgé : vrai ou faux ?
+
+@ r61-vieil-demographie
+= Vrai ou faux sur le vieillissement démographique ? ⇒ Augmentation de la part des personnes âgées
+~ Vieillissement de la population française : vrai ou faux ?
+~ Vieillissement démographique : d’où vient-il ? Vrai ou faux ?
+
+@ r61-pf-evol
+= Évolution d’une paralysie faciale a frigore : vrai ou faux ? ⇒ Récupération complète dans ≈ 70-85 % ; séquelles : syncinésies, hémispasme, larmes de crocodile
+~ Paralysie de Bell : récupère-t-on ? Vrai ou faux ?
+~ Que devient une paralysie faciale idiopathique ? Vrai ou faux ?
+
+@ edn-122-01-v58
+= Vrai ou faux sur le rôle du médecin prescripteur de rééducation ? ⇒ Pose l’indication et coordonne
+~ Que doit faire le médecin qui prescrit de la rééducation ? Vrai ou faux ?
+~ Rééducation : rôle du prescripteur. Vrai ou faux ?
+
+@ r61-sedx-legal
+= Vrai ou faux sur le droit français de la fin de vie ? ⇒ La SPCMJD est un droit encadré
+~ Que dit la loi Claeys-Leonetti ? Vrai ou faux ?
+~ Fin de vie : que permet la loi ? Vrai ou faux ?
+
+@ r61-reed-prescription-kine
+= Vrai ou faux sur la prescription de kinésithérapie ? ⇒ Le kinésithérapeute choisit les techniques
+~ Rédiger une ordonnance de kinésithérapie : vrai ou faux ?
+~ Kinésithérapie : que préciser au kiné ? Vrai ou faux ?
+
+@ r61-smit-eviction
+= Vrai ou faux sur l’éviction des collectivités d’enfants ? ⇒ Liste dans le guide du HCSP
+~ Enfant malade : crèche ou maison ? Vrai ou faux ?
+~ Quelles infections interdisent l’école ? Vrai ou faux ?
+
+@ r61-palc-communication
+= Vrai ou faux sur l’annonce du passage à une visée palliative ? ⇒ Explorer ce que le patient sait et souhaite
+~ Annoncer que l’on ne guérira plus : vrai ou faux ?
+~ Dire le passage en soins palliatifs : vrai ou faux ?
+
+@ r61-smit-organisation
+= Vrai ou faux sur l’organisation de la surveillance des maladies transmissibles ? ⇒ Règlement sanitaire international de l’OMS
+~ Qui surveille les maladies infectieuses en France ? Vrai ou faux ?
+~ Surveillance épidémiologique : comment ? Vrai ou faux ?
+
+@ edn-129-02-v58
+= Prévalence de l’arthrose : vrai ou faux ? ⇒ Maladie articulaire la plus fréquente, millions de Français, augmente avec l’âge
+~ Arthrose : qui, combien ? Vrai ou faux ?
+~ Fréquence de l’arthrose selon l’âge : vrai ou faux ?
+
+@ r61-vert-tt
+= Traitement symptomatique d’un grand vertige : vrai ou faux ? ⇒ Antiémétique et antivertigineux courts ; mobilisation et rééducation précoces
+~ Grand vertige : que donner ? Vrai ou faux ?
+~ Névrite vestibulaire : traiter les symptômes. Vrai ou faux ?
+
+@ r61-arth-erosive
+= Arthrose digitale érosive : vrai ou faux ? ⇒ Poussées inflammatoires des IPD et IPP, érosions centrales, femme périménopausique
+~ Arthrose inflammatoire des doigts : vrai ou faux ?
+~ Arthrose des doigts destructrice : vrai ou faux ?
+
+@ r61-somm-sas-pro
+= SAHOS avec somnolence chez un chauffeur routier : vrai ou faux ? ⇒ Conduite incompatible jusqu’au traitement efficace ; avis d’un médecin agréé
+~ Apnées et conduite professionnelle : vrai ou faux ?
+~ Chauffeur qui s’endort au volant : vrai ou faux ?

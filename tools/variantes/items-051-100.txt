@@ -1938,6 +1938,8 @@ x Les parents doivent donner leur accord ⇄ L’accord des parents n’est pas 
 ~ Enfant peut-être abusé : vrai ou faux ?
 + Ses paroles sont notées telles quelles ⇄ Ses paroles sont résumées par le médecin
 x Un enfant qui se rétracte a menti ⇄ Une rétractation ne prouve pas un mensonge
+~ Violences sexuelles sur mineur : vrai ou faux ?
+~ Enfant victime : que faire et ne pas faire ? Vrai ou faux ?
 
 @ r61-mal2-imagerie-ind
 = Imagerie devant une suspicion de maltraitance : vrai ou faux ? ⇒ Squelette complet avant 2 ans ; imagerie cérébrale chez le nourrisson
@@ -3070,6 +3072,8 @@ x Il demande le montant du salaire ⇄ Il explore aussi les loisirs et les liens
 ~ Les précaires et le médecin : vrai ou faux ?
 + Les urgences servent souvent de premier recours ⇄ Les urgences leur servent rarement de recours
 x La C2S impose une avance de frais ⇄ La C2S dispense d’avancer les frais
+~ Renoncer aux soins faute d’argent : vrai ou faux ?
+~ Précarité et accès aux soins : vrai ou faux ?
 
 @ r61-prc-reperage
 = Score de repérage individuel de la précarité en 11 questions ? ⇒ EPICES
@@ -3689,6 +3693,8 @@ x Un salarié ne peut pas être précaire ⇄ Un salarié peut être précaire
 ~ Comment commence une schizophrénie ? Vrai ou faux ?
 + Le cannabis peut précipiter le début ⇄ Le cannabis protège du début
 x La plupart débutent avant 10 ans ⇄ La plupart débutent entre 15 et 35 ans
+~ Premiers signes de schizophrénie : vrai ou faux ?
+~ Schizophrénie : âge et mode de début. Vrai ou faux ?
 
 @ r61-scz-def
 = Vrai ou faux sur les critères de durée de la schizophrénie ⇒ DSM-5 : 6 mois de troubles, dont 1 mois de symptômes
@@ -4274,6 +4280,8 @@ x L’antidépresseur seul est recommandé ⇄ L’antidépresseur seul est à �
 ~ Bipolarité et antidépresseurs : vrai ou faux ?
 + On les associe à un thymorégulateur ⇄ On les prescrit sans thymorégulateur
 x Ils traitent l’accès maniaque ⇄ Ils sont arrêtés en cas d’accès maniaque
+~ Antidépresseurs chez un bipolaire : vrai ou faux ?
+~ Antidépresseurs et bipolarité : quels risques ? Vrai ou faux ?
 
 @ r61-bip-b-dep1
 = Épisode dépressif : éléments évocateurs de bipolarité ? ⇒ Début précoce ; Hypersomnie et hyperphagie ; Antécédent familial de bipolarité
@@ -10393,6 +10401,8 @@ x Elle rend l’œil rouge et douloureux ⇄ Elle laisse l’œil blanc et indol
 ~ Il éloigne son journal pour lire depuis la quarantaine : diagnostic ?
 ~ Perte d’accommodation liée à l’âge : nom ?
 ~ Vision de loin intacte, lecture floue vers {43-50} ans : quel trouble ?
+~ Lunettes de lecture à 45 ans, vision de loin parfaite : pourquoi ?
+~ Cristallin moins souple avec l’âge : quel trouble visuel ?
 
 @ r61-vis-q2-med1
 = Médicament et atteinte visuelle : appariez. ⇒ Appariement
@@ -10410,6 +10420,8 @@ x Elle rend l’œil rouge et douloureux ⇄ Elle laisse l’œil blanc et indol
 ~ Opérer une cataracte : vrai ou faux ?
 + L’opération se fait en ambulatoire ⇄ L’opération demande une semaine d’hôpital
 x On attend que le cristallin soit blanc ⇄ On opère quand la gêne le justifie
+~ Cataracte : comment se passe l’opération ? Vrai ou faux ?
+~ Remplacer un cristallin opaque : vrai ou faux ?
 
 @ r61-vis-r3-gpn1
 = Neuropathie glaucomateuse avec pression intraoculaire normale : diagnostic possible ? ⇒ Oui, glaucome à pression normale
@@ -11569,6 +11581,8 @@ x La presbytie rend aveugle ⇄ La presbytie se corrige par des verres
 ~ Soigner un glaucome chronique : vrai ou faux ?
 + Un collyre est le plus souvent le premier traitement ⇄ Le bloc opératoire vient d’emblée
 x On arrête les gouttes quand la vue est bonne ⇄ On garde les gouttes même sans gêne
+~ Collyres, laser ou chirurgie du glaucome : vrai ou faux ?
+~ Traiter une pression oculaire élevée : vrai ou faux ?
 
 @ r61-glc-u-gfa1
 = Crise de fermeture de l’angle : traitements d’urgence ? ⇒ Acétazolamide IV ; Mannitol IV ; Collyre bêtabloquant ; Collyre à la pilocarpine
@@ -12684,6 +12698,8 @@ x La vision reste normale ⇄ La vision chute
 ~ Boule sous la mâchoire qui gonfle en mangeant : quelle cause ?
 ~ Gonflement sous-mandibulaire rythmé par les repas : diagnostic ?
 ~ Hernie salivaire récidivante sous la mandibule : quelle maladie ?
+~ Calcul du canal de Wharton : quelle maladie ?
+~ Glande sous-maxillaire gonflée à table puis normale : quelle cause ?
 
 @ r61-sal-d-sial1
 = Oreillons : complication neurologique classique ? ⇒ Méningite lymphocytaire
@@ -12866,6 +12882,8 @@ x Elle paralyse souvent le visage ⇄ Elle ne paralyse pas le visage
 = Nodule parotidien unilatéral ferme, indolore, d’évolution lente : quelle origine ? ⇒ Tumeur parotidienne
 ~ Boule devant l’oreille qui grossit depuis des années sans douleur : que suspecter ?
 ~ Masse prétragienne ferme, ancienne et indolore : quel type de lésion ?
+~ Parotide : nodule isolé, dur, présent depuis des années. Que craindre ?
+~ Adénome pléomorphe : de quel type de lésion parotidienne s’agit-il ?
 
 @ r61-sal-tumeur-tt
 = Traitement d’une tumeur parotidienne bénigne ? ⇒ Parotidectomie
@@ -21749,3 +21767,1178 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Comorbidités fréquentes du jeu pathologique ? ⇒ Dépression ; Trouble de l’usage d’alcool ; TDAH
 ~ Joueur pathologique : quels troubles associés ?
 ~ Jeu d’argent excessif : quelles comorbidités ?
+
+@ r61-addc-types
+= Principales addictions comportementales ? ⇒ Jeu d’argent pathologique ; Jeux vidéo ; Achats compulsifs
+~ Addictions sans produit : lesquelles ?
+~ À quels comportements peut-on devenir dépendant ?
+
+@ r61-epis-autres
+= Quelles autres causes peuvent donner une épistaxis ? ⇒ Corps étranger nasal chez l’enfant ; Granulomatose avec polyangéite ; Prise de cocaïne nasale ; Pose d’une sonde nasogastrique
+~ Saignement de nez : quelles autres origines ?
+~ Épistaxis : que chercher en dehors de la cause la plus banale ?
+
+@ lot-074-05
+= Surveillance d’un antipsychotique de deuxième génération ? ⇒ Poids et périmètre abdominal ; Glycémie à jeun ; Bilan lipidique ; ECG
+~ Antipsychotique atypique : que surveiller ?
+~ Sous olanzapine ou rispéridone, que contrôle-t-on ?
+
+@ lot-074-26
+= Surveillance d’un enfant sous méthylphénidate ? ⇒ Poids et taille sur la courbe ; Pression artérielle ; Fréquence cardiaque ; Qualité du sommeil
+~ Enfant sous méthylphénidate : que mesurer régulièrement ?
+~ Méthylphénidate au long cours : quel suivi ?
+
+@ r61-psyt-k3-mph1
+= Méthylphénidate : effets indésirables et surveillance ? ⇒ Baisse de l’appétit ; Ralentissement de la croissance ; Hausse de la fréquence cardiaque
+~ Méthylphénidate prescrit : que redouter et que mesurer ?
+~ TDAH traité par psychostimulant : quels effets et quel suivi ?
+
+@ r61-myas-e3-urg1
+= Crise myasthénique : prise en charge ? ⇒ Immunoglobulines IV ; Échanges plasmatiques ; Surveillance de la capacité vitale
+~ Myasthénique en détresse : que faire ?
+~ Poussée grave de myasthénie : quelles mesures ?
+
+@ r61-ehan-multidisciplinarite
+= Structures de prise en charge précoce de l’enfant handicapé ? ⇒ CAMSP ; SESSAD ; Plateforme de coordination et d’orientation ; Psychomotricien
+~ Jeune enfant handicapé : quelles structures l’accueillent ?
+~ Handicap du petit enfant : où orienter tôt ?
+
+@ r61-p66-e3-ddedc1
+= Épisode dépressif : diagnostics différentiels non psychiatriques ? ⇒ Hypothyroïdie ; Maladie de Parkinson ; Syndrome d’apnées du sommeil
+~ Tristesse et ralentissement : quelles maladies somatiques ?
+~ Fausse dépression : quelles causes organiques ?
+
+@ r61-npp-examens
+= Bilan biologique de première intention d’une polyneuropathie ? ⇒ Glycémie à jeun ; TSH ; Vitamine B12 ; Électrophorèse des protéines sériques
+~ Polyneuropathie : quelle biologie d’abord ?
+~ Neuropathie longueur-dépendante : que doser en premier ?
+
+@ lot-082-16
+= Quels facteurs favorisent un décollement de rétine rhegmatogène ? ⇒ Myopie forte ; Antécédent de chirurgie de la cataracte ; Traumatisme oculaire ; Décollement de rétine de l’autre œil
+~ Qui risque un décollement de rétine ?
+~ Rétine qui se déchire : quels terrains ?
+
+@ r61-myas-associations
+= Pathologies à rechercher chez un patient myasthénique ? ⇒ Thymome ; Dysthyroïdie auto-immune ; Lupus
+~ Myasthénique : quelles autres maladies chercher ?
+~ Myasthénie : à quoi s’associe-t-elle ?
+
+@ r61-myas-j3-ass1
+= Myasthénie découverte : maladies associées à dépister ? ⇒ Thymome ; Dysthyroïdie auto-immune ; Anémie de Biermer
+~ Myasthénie récente : que dépister en plus ?
+~ Devant une myasthénie, quelles pathologies associées ?
+
+@ r61-voix-trainante
+= Éléments orientant vers un cancer du larynx devant une dysphonie traînante ? ⇒ Tabagisme ; Otalgie réflexe ; Adénopathie cervicale ; Dysphagie
+~ Dysphonie qui dure : quand craindre un cancer ?
+~ Cancer laryngé : quels indices devant une voix rauque ?
+
+@ r61-sexn-composantes
+= Quatre composantes impliquées dans la sexualité ? ⇒ Biologique ; Psychologique ; Relationnelle ; Socioculturelle
+~ Sexualité : sur quelles quatre dimensions repose-t-elle ?
+~ Quelles dimensions explorer en sexologie ?
+
+@ r61-sexn-j3-comp1
+= Sexualité : composantes en interaction ? ⇒ Biologique ; Relationnelle ; Socioculturelle
+~ De quoi dépend une vie sexuelle satisfaisante ?
+~ Quelles dimensions se combinent dans la sexualité ?
+
+@ r61-ehan-evaluation
+= Éléments de l’évaluation clinique d’un enfant handicapé ? ⇒ Développement psychomoteur ; Périmètre crânien ; Évaluation de l’audition et de la vision ; Recherche d’une épilepsie
+~ Enfant handicapé : que faut-il évaluer ?
+~ Consultation d’un enfant handicapé : quels domaines examiner ?
+
+@ r61-ehan-x2-eva1
+= Évaluation d’un enfant en situation de handicap ? ⇒ Évaluation sensorielle ; Examen neurologique ; Recherche d’une régression
+~ Enfant en situation de handicap : quel bilan clinique ?
+~ Handicap de l’enfant : que comporte l’évaluation ?
+
+@ r61-opsy-epidemio
+= Contexte épidémiologique des troubles psychiques en France ? ⇒ ≈ 1 personne sur 5 chaque année ; Premier poste de dépenses de l’Assurance maladie ; ≈ 9 000 suicides par an
+~ Santé mentale en France : quels chiffres sont justes ?
+~ Troubles psychiques : que disent les données françaises ?
+
+@ r61-sexn-autres
+= Causes psychologiques et relationnelles de dysfonctions sexuelles ? ⇒ Anxiété de performance ; Dépression ; Conflit conjugal ; Antécédent de violences sexuelles
+~ Difficulté sexuelle : quelles origines psychiques ou de couple ?
+~ Trouble sexuel sans cause organique : pourquoi ?
+
+@ r61-p66-e3-edc1
+= Épisode dépressif : indications d’imagerie cérébrale ? ⇒ Signe neurologique focal ; Début tardif ; Troubles cognitifs associés
+~ Dépression : quand demander une IRM cérébrale ?
+~ Déprimé : quels éléments justifient une imagerie ?
+
+@ r61-p66-edc-bilan
+= Examens de première intention devant un premier EDC ? ⇒ TSH ; NFS ; Ionogramme sanguin ; Glycémie
+~ Première dépression : quels examens de base ?
+~ EDC inaugural : quelle biologie demander ?
+
+@ r61-p66-x2-bio1
+= Syndrome dépressif : examens utiles ? ⇒ TSH ; Calcémie ; β-hCG si femme en âge de procréer
+~ Déprimé : que doser pour éliminer une cause organique ?
+~ Quels examens avant de retenir une dépression primaire ?
+
+@ lot-055-09
+= Quels facteurs de risque de trouble du neurodéveloppement justifient une surveillance renforcée ? ⇒ Naissance avant 32 SA ; Exposition prénatale à l’alcool ; Exposition in utero au valproate ; TND chez un frère
+~ Quels nourrissons surveiller pour leur neurodéveloppement ?
+~ TND : quels antécédents imposent un suivi rapproché ?
+
+@ r61-voix-j3-imm1
+= Immobilité laryngée : situations menaçant le pronostic vital ? ⇒ Paralysie récurrentielle bilatérale après thyroïdectomie ; Ankylose crico-aryténoïdienne après intubation prolongée ; Immobilité bilatérale en fermeture
+~ Cordes vocales immobiles : quand la vie est-elle en jeu ?
+~ Paralysie laryngée : quelles situations sont des urgences ?
+
+@ r61-voix-urgence
+= Signes de gravité d’une immobilité laryngée bilatérale ? ⇒ Stridor inspiratoire ; Tirage ; Cyanose ; Agitation
+~ Deux cordes vocales immobiles : quels signes graves ?
+~ Paralysie laryngée bilatérale : qu’est-ce qui alerte ?
+
+@ r61-p66-i3-emdr1
+= TSPT : psychothérapies recommandées ? ⇒ EMDR ; TCC avec exposition ; Restructuration cognitive
+~ TSPT : quelles thérapies par la parole ?
+~ Après un traumatisme psychique durable, quelle psychothérapie ?
+
+@ r61-p66-tspt-psy
+= Psychothérapies recommandées dans le TSPT ? ⇒ TCC centrée sur le traumatisme ; EMDR
+~ Stress post-traumatique : quelles psychothérapies ont fait leurs preuves ?
+~ Quelle thérapie proposer dans un TSPT ?
+
+@ r61-p66-x2-tsp1
+= Trouble de stress post-traumatique : psychothérapies de première intention ? ⇒ TCC centrée sur le trauma ; EMDR
+~ TSPT : par quelle psychothérapie débuter ?
+~ Flash-back après agression : quelles psychothérapies ?
+
+@ r61-mict-associes
+= Troubles fréquemment associés aux troubles mictionnels de l’enfant ? ⇒ Constipation ; Infections urinaires récidivantes ; TDAH ; Apnées du sommeil
+~ Enfant qui se mouille : quels troubles associés ?
+~ Énurésie ou fuites : que chercher en plus ?
+
+@ r61-opsy-urgences
+= Organisation des urgences psychiatriques ? ⇒ Examen somatique systématique ; Évaluation du risque suicidaire ; Numéro national 3114
+~ Crise psychiatrique : quels dispositifs d’accueil ?
+~ Urgence psychiatrique : comment s’organisent les soins ?
+
+@ lot-074-22
+= Bilan à réaliser avant d’instaurer le lithium ? ⇒ Créatininémie ; TSH ; ECG ; Test de grossesse
+~ Lithium prévu : que contrôler avant ?
+~ Débuter le lithium : quels examens préalables ?
+
+@ r61-psyt-x2-lit1
+= Contre-indications du lithium ? ⇒ Insuffisance rénale ; Régime désodé ; Insuffisance cardiaque
+~ À quels patients ne pas donner de lithium ?
+~ Lithium : quelles situations l’interdisent ?
+
+@ r61-avis-a-cv2
+= Hémianopsie bitemporale : causes ? ⇒ Adénome hypophysaire ; Craniopharyngiome ; Méningiome
+~ Champs temporaux amputés des deux côtés : quelles causes ?
+~ Compression du chiasma : par quelles lésions ?
+
+@ r61-prpsy-a-esp1
+= Surmortalité des troubles psychiques sévères : causes ? ⇒ Comorbidités addictives ; Syndrome métabolique ; Moindre accès aux soins somatiques
+~ Maladie psychique grave : pourquoi meurt-on plus tôt ?
+~ Schizophrénie ou bipolarité : qu’est-ce qui écourte la vie ?
+
+@ r61-myas-q2-cri1
+= Myasthénie : signes de crise imposant la réanimation ? ⇒ Troubles de déglutition ; Chute de la capacité vitale ; Voix nasonnée ; Toux inefficace
+~ Myasthénique : quand appeler le réanimateur ?
+~ Myasthénie : quels signes menacent la vie ?
+
+@ r61-sexn-e3-int1
+= Trouble de la sexualité : questions à poser ? ⇒ Caractère situationnel ou généralisé ; Médicaments en cours ; Contexte de couple
+~ Difficulté sexuelle : que demander au patient ?
+~ Plainte sexuelle : comment conduire l’interrogatoire ?
+
+@ r61-psag-psychotropes
+= Règles de prescription des psychotropes chez le sujet âgé ? ⇒ Commencer à faible dose ; Surveiller la natrémie sous ISRS ; Éviter les tricycliques ; Antipsychotique à faible dose et durée courte
+~ Psychotrope après 75 ans : quelles précautions ?
+~ Aîné : comment prescrire un psychotrope ?
+
+@ r61-am-j3-bil1
+= Anorexie mentale : éléments du bilan ? ⇒ Kaliémie ; ECG ; Ostéodensitométrie si aménorrhée prolongée
+~ Anorexique : que faut-il évaluer ?
+~ Anorexie mentale : que contient le premier bilan ?
+
+@ r61-am-n3-bil1
+= Anorexie mentale : éléments du bilan clinique et paraclinique ? ⇒ Kaliémie ; Phosphorémie ; ECG ; Ostéodensitométrie si aménorrhée prolongée
+~ Anorexie mentale : que rechercher à l’examen et au laboratoire ?
+~ Anorexique : quels examens cliniques et complémentaires ?
+
+@ r61-bip-i-pro1
+= Trouble bipolaire : morbi-mortalité ? ⇒ Suicide nettement plus fréquent ; Comorbidités anxieuses ; Addictions ; Comorbidités cardiovasculaires
+~ Bipolarité : quelles conséquences sur la santé ?
+~ Patient bipolaire : quels risques associés ?
+
+@ r61-scz-y2-mul1
+= Schizophrénie : facteurs étiologiques ? ⇒ Cannabis ; Infections prénatales ; Traumatismes infantiles
+~ D’où vient la schizophrénie ?
+~ Schizophrénie : quelles origines combinées ?
+
+@ r61-scz-a-fdr1
+= Schizophrénie : facteurs de risque ? ⇒ Complications obstétricales ; Âge paternel élevé ; Cannabis à l’adolescence
+~ Qu’est-ce qui augmente le risque de schizophrénie ?
+~ Schizophrénie : quels antécédents l’ont favorisée ?
+
+@ r61-scz-a-pro1
+= Schizophrénie : facteurs de mauvais pronostic ? ⇒ Durée de psychose non traitée longue ; Mauvais niveau prémorbide ; Début insidieux
+~ Schizophrénie : qu’est-ce qui annonce une évolution difficile ?
+~ Quels éléments assombrissent l’avenir d’un schizophrène ?
+
+@ lot-091-03
+= Arguments positifs pour un déficit moteur fonctionnel ? ⇒ Signe de Hoover ; Lâchage brusque à l’effort ; Inconstance entre deux examens ; Absence de signe de Babinski
+~ Faiblesse fonctionnelle : quels signes l’affirment ?
+~ Déficit moteur sans lésion : quels signes positifs ?
+
+@ r61-defn-j3-fnd1
+= Déficit moteur fonctionnel : signes positifs ? ⇒ Signe de Hoover ; Déficit sans systématisation anatomique ; Chute sans pronation au Barré
+~ Paralysie fonctionnelle : que montre l’examen ?
+~ Quels signes prouvent un déficit fonctionnel ?
+
+@ r61-defn-u2-hoo1
+= Arguments en faveur d’un déficit moteur fonctionnel (somatomorphe) ? ⇒ Signe de Hoover ; Réflexes normaux sans Babinski ; Lâchage brusque à l’effort
+~ Déficit moteur : qu’est-ce qui plaide pour une origine fonctionnelle ?
+~ Quels éléments d’examen évoquent un trouble neurologique fonctionnel ?
+
+@ r61-am-hospit
+= Critères somatiques d’hospitalisation d’une anorexie mentale chez l’adulte ? ⇒ IMC à 13 kg/m² ; Fréquence cardiaque à 38/min ; Kaliémie à 2,6 mmol/L ; Risque suicidaire élevé
+~ Anorexique adulte : quand l’hospitaliser ?
+~ Anorexie mentale : quels signes de danger imposent l’hôpital ?
+
+@ r61-alc-u2-dt1
+= Delirium tremens : éléments de la prise en charge ? ⇒ Hospitalisation en soins intensifs ou réanimation ; Benzodiazépine à forte dose ; Réhydratation intraveineuse ; Vitamine B1 parentérale
+~ Sevrage alcoolique avec délire : quelle prise en charge ?
+~ Delirium tremens : où et comment traiter ?
+
+@ r61-alc-u2-sev1
+= Sevrage d’alcool encadré : prescriptions recommandées ? ⇒ Benzodiazépine à demi-vie longue ; Vitamine B1 ; Hydratation orale ; Surveillance par le score de Cushman
+~ Arrêter l’alcool sans risque : que prescrire ?
+~ Sevrage alcoolique programmé : quels traitements et quel suivi ?
+
+@ r61-p66-a-tp1
+= Personnalité borderline : facteurs de mauvais pronostic ? ⇒ Comorbidités addictives ; Troubles anxieux associés ; Difficultés sociales
+~ Borderline : qu’est-ce qui aggrave l’évolution ?
+~ Trouble borderline : quels éléments assombrissent l’avenir ?
+
+@ r61-dpm-e3-fdr1
+= Facteurs de risque de troubles du neurodéveloppement ? ⇒ Grande prématurité ; Exposition prénatale au valproate ; Antécédent de TND dans la fratrie
+~ TND : quels antécédents y exposent ?
+~ Neurodéveloppement : quels enfants sont à risque ?
+
+@ r61-psyt-e3-int1
+= Médicaments augmentant la lithiémie ? ⇒ AINS ; IEC ; Diurétique thiazidique
+~ Sous lithium, quels médicaments éviter ?
+~ Quels médicaments font monter le lithium sanguin ?
+
+@ lot-092-07
+= Quels facteurs s’associent souvent chez un sujet âgé ayant une faiblesse des jambes ? ⇒ Myélopathie cervicarthrosique ; Neuropathie diabétique ; Sarcopénie ; Hypokaliémie sous diurétique
+~ Aîné aux jambes faibles : que chercher en association ?
+~ Jambes faibles après 75 ans : quelles causes se combinent ?
+
+@ r61-surd-a-img1
+= Surdité de perception sévère de l’enfant : anomalies recherchées en imagerie ? ⇒ Dilatation de l’aqueduc du vestibule ; Agénésie du nerf cochléaire ; Ossification après méningite
+~ Enfant sourd profond : que cherche l’imagerie ?
+~ Surdité de perception de l’enfant : quelles anomalies au scanner ou à l’IRM ?
+
+@ r61-paup-u3-lac1
+= Imperforation du canal lacrymonasal du nourrisson : signes ? ⇒ Larmoiement chronique ; Reflux à la pression du sac ; Sécrétions sans rougeur oculaire
+~ Bébé à l’œil qui coule : quels signes d’obstruction lacrymale ?
+~ Canal lacrymal bouché : comment cela se voit-il ?
+
+@ r61-adro-c3-coc1
+= SCA sous cocaïne : traitements à privilégier ? ⇒ Benzodiazépines ; Dérivés nitrés ; Inhibiteurs calciques
+~ Douleur coronaire après cocaïne : que donner ?
+~ Infarctus et cocaïne : quels médicaments préférer ?
+
+@ r61-adro-u2-coc1
+= Complications de la consommation de cocaïne ? ⇒ Infarctus du myocarde, même chez le jeune ; Troubles du rythme ; Pneumopathie (« crack lung ») ; Dépression avec risque suicidaire à l’arrêt
+~ Cocaïne : quels accidents ?
+~ Prise de cocaïne : que craindre ?
+
+@ r61-oeil-secheresse
+= Facteurs aggravants de la sécheresse oculaire ? ⇒ Travail prolongé sur écran ; Climatisation ; Port de lentilles ; Médicaments anticholinergiques ; Syndrome de Gougerot-Sjögren
+~ Œil sec : qu’est-ce qui l’aggrave ?
+~ Sécheresse oculaire : quels facteurs corriger ?
+
+@ r61-ppsy-bilan
+= Examens en urgence devant une psychose puerpérale inaugurale ? ⇒ TSH ; Pression artérielle et protéinurie ; Imagerie cérébrale si atypie ; Glycémie
+~ Mère délirante après l’accouchement : quels examens ?
+~ Psychose puerpérale : que vérifier sans tarder ?
+
+@ r61-ppsy-k3-bil1
+= Premier épisode psychiatrique du post-partum : examens urgents ? ⇒ IRM avec séquences veineuses si céphalées ; TSH ; EEG si suspicion d’encéphalite
+~ Trouble psychique inaugural après une naissance : quel bilan ?
+~ Post-partum et délire : quels examens demander vite ?
+
+@ r61-tcea-e3-prot1
+= Troubles des conduites de l’enfant : facteurs protecteurs ? ⇒ Attachement sécure ; Parentalité cohérente ; Réussite scolaire
+~ Enfant difficile : qu’est-ce qui le protège ?
+~ Troubles des conduites : qu’est-ce qui en réduit le risque ?
+
+@ r61-npp-neuronopathie
+= Arguments pour une neuronopathie sensitive ? ⇒ Ataxie proprioceptive ; Atteinte précoce des membres supérieurs ; Absence de déficit moteur ; Potentiels sensitifs abolis de façon diffuse
+~ Ganglion sensitif atteint : quels signes ?
+~ Neuronopathie sensitive : à quoi la reconnaître ?
+
+@ r61-tcea-fdr
+= Facteurs de risque de troubles du comportement chez l’enfant ? ⇒ Maltraitance ; Violences conjugales ; TDAH ; Pratiques éducatives incohérentes
+~ Enfant violent ou opposant : quels facteurs de risque ?
+~ Troubles du comportement : quels contextes y exposent ?
+
+@ r61-avis-i-oed1
+= Œdème papillaire : aspect au fond d’œil ? ⇒ Papille saillante ; Bords flous ; Vaisseaux effacés au bord ; Nodules cotonneux péripapillaires
+~ Fond d’œil d’une HTIC : que voit-on ?
+~ Œdème papillaire : comment est la papille ?
+
+@ r61-ppsy-fdr
+= Facteurs de risque de troubles psychiques du post-partum ? ⇒ Antécédent de trouble bipolaire ; Arrêt d’un thymorégulateur ; Isolement social ; Violences conjugales
+~ Qui risque un trouble psychique après l’accouchement ?
+~ Post-partum : quels facteurs de décompensation psychique ?
+
+@ r61-psyt-o-mph2
+= Méthylphénidate : effets indésirables ? ⇒ Insomnie d’endormissement ; Baisse de l’appétit ; Douleurs abdominales ; Ralentissement de la croissance
+~ Enfant sous méthylphénidate : que peut-il ressentir ?
+~ Quels effets indésirables pour le méthylphénidate ?
+
+@ r61-p66-a-dep1
+= Épisode dépressif caractérisé : facteurs de risque ? ⇒ Sexe féminin ; Antécédents personnels ; Maladie somatique chronique
+~ Qui risque une dépression ?
+~ Dépression : quels terrains y exposent ?
+
+@ r61-myas-urgence-pec
+= Traitements de la crise myasthénique ? ⇒ Immunoglobulines intraveineuses ; Échanges plasmatiques ; Surveillance de la capacité vitale ; Traitement du facteur déclenchant
+~ Détresse myasthénique : quels traitements ?
+~ Crise myasthénique : que mettre en œuvre ?
+
+@ edn-079-01-v58
+= Critères d’une addiction comportementale ? ⇒ Perte de contrôle ; Poursuite malgré les dommages ; Craving
+~ Addiction sans substance : quels critères ?
+~ Quand un comportement devient-il une addiction ?
+
+@ r61-tsom-a-fac2
+= Trouble à symptomatologie somatique : facteurs de maintien ? ⇒ Attention sélective aux sensations ; Réassurance médicale inefficace ; Évitement des activités
+~ Symptômes somatiques persistants : qu’est-ce qui les entretient ?
+~ Trouble somatoforme : quels facteurs l’entretiennent ?
+
+@ r61-psag-differentiel
+= Causes à éliminer devant un trouble psychique d’apparition récente chez le sujet âgé ? ⇒ Syndrome confusionnel ; Iatrogénie anticholinergique ; Hématome sous-dural ; Hyponatrémie
+~ Aîné soudain délirant ou triste : quelles causes organiques ?
+~ Trouble psychique nouveau chez un aîné : qu’exclure ?
+
+@ r61-psag-e3-ddx1
+= Sujet âgé, trouble psychique récent : causes à éliminer ? ⇒ Syndrome confusionnel ; Hématome sous-dural ; Iatrogénie anticholinergique
+~ Trouble du comportement récent à 80 ans : que chercher ?
+~ Symptômes psychiques nouveaux du sujet âgé : quelles causes ?
+
+@ r61-ehan-o-mdph1
+= Enfant handicapé : aides attribuées par la MDPH ? ⇒ AEEH ; PCH ; Accompagnant AESH
+~ Enfant handicapé : que peut accorder la MDPH ?
+~ MDPH : quels droits pour un enfant ?
+
+@ lot-075-05
+= Mécanismes de l’atteinte artérielle liée au tabac ? ⇒ Dysfonction endothéliale ; Vasoconstriction ; Activation plaquettaire ; Inflammation
+~ Comment le tabac abîme-t-il les artères ?
+~ Tabac et artères : quels mécanismes ?
+
+@ r61-psag-bilan
+= Bilan d’un premier trouble psychiatrique après 65 ans ? ⇒ Imagerie cérébrale ; TSH ; Natrémie et calcémie ; Évaluation cognitive
+~ Premier épisode psychiatrique à 70 ans : quel bilan ?
+~ Aîné sans antécédent psychiatrique : quels examens ?
+
+@ r61-mict-j3-ass1
+= Troubles mictionnels de l’enfant : troubles associés à rechercher ? ⇒ Constipation ; Infections urinaires récidivantes ; TDAH
+~ Enfant aux mictions perturbées : que chercher d’autre ?
+~ Vessie immature de l’enfant : quels troubles associés ?
+
+@ r61-npp-neuronopathie-causes
+= Causes de neuronopathie sensitive ? ⇒ Syndrome de Gougerot-Sjögren ; Syndrome paranéoplasique anti-Hu ; Cisplatine ; Surdosage en vitamine B6
+~ Ganglions sensitifs détruits : par quoi ?
+~ Neuronopathie sensitive : quelles étiologies ?
+
+@ r61-ppsy-i-dd1
+= Trouble psychique du post-partum : diagnostics différentiels organiques ? ⇒ Thrombophlébite cérébrale ; Encéphalite anti-NMDA ; Encéphalopathie postérieure réversible ; Thyroïdite du post-partum
+~ Délire après accouchement : quelles causes neurologiques ?
+~ Post-partum et trouble psychique : quelle maladie organique ?
+
+@ r61-ppsy-l-ant1
+= Grossesse : signes d’alerte psychique ? ⇒ Méconnaissance de la grossesse tardive ; Vomissements incoercibles ; Consommation de substances
+~ Enceinte : quels signes de souffrance psychique ?
+~ Suivi de grossesse : quand craindre un trouble psychique ?
+
+@ r61-psyt-o-li2
+= Lithium : indications ? ⇒ Épisode maniaque ; Prévention des rechutes bipolaires ; Potentialisation d’un antidépresseur
+~ À quoi sert le lithium en psychiatrie ?
+~ Quand prescrire du lithium ?
+
+@ r61-mig-physio
+= Mécanismes impliqués dans la migraine ? ⇒ Activation du système trigémino-vasculaire ; Libération de CGRP ; Dépression corticale envahissante pendant l’aura
+~ Migraine : comment naît la crise ?
+~ Crise migraineuse : quels mécanismes ?
+
+@ r61-addc-i-typ1
+= Addictions comportementales reconnues ou discutées ? ⇒ Jeu d’argent pathologique ; Trouble du jeu vidéo ; Addiction à l’exercice physique ; Usage problématique des écrans
+~ À quels comportements s’applique la notion d’addiction ?
+~ Addictions sans produit : quels exemples ?
+
+@ r61-taba-a-tnd1
+= Baisse récente du tabagisme en France : mesures associées ? ⇒ Paquet neutre ; Remboursement des substituts ; Mois sans tabac
+~ Moins de fumeurs en France : grâce à quoi ?
+~ Quelles mesures ont fait reculer le tabac ?
+
+@ r61-p66-l-toc2
+= TOC : causes du retard diagnostique ? ⇒ Honte ; Dissimulation des symptômes ; Rituels vécus comme absurdes
+~ TOC : pourquoi le découvre-t-on si tard ?
+~ Patients avec TOC : pourquoi consultent-ils tard ?
+
+@ r61-sexn-interrogatoire
+= Éléments de l’interrogatoire devant un trouble de la sexualité ? ⇒ Ancienneté et mode d’installation ; Caractère situationnel ; Contexte relationnel ; Traitements en cours
+~ Trouble sexuel : que faire préciser ?
+~ Plainte sexuelle : quels points éclaircir ?
+
+@ r61-sexn-l-int1
+= Dysfonction sexuelle : éléments d’interrogatoire ? ⇒ Facteurs de risque cardiovasculaire ; Histoire sexuelle ; Troubles psychiatriques
+~ Dysfonction sexuelle : quels antécédents recueillir ?
+~ Interroger sur la sexualité : que rechercher ?
+
+@ r61-am-bilan
+= Examens complémentaires du bilan d’une anorexie mentale ? ⇒ Kaliémie ; Phosphorémie ; ECG ; Ostéodensitométrie
+~ Anorexie mentale : quels examens prescrire ?
+~ Anorexique : que doser et explorer ?
+
+@ r61-voix-c-ima1
+= Paralysie laryngée sans cause évidente : imagerie ? ⇒ Scanner jusqu’à la crosse aortique ; Échographie thyroïdienne
+~ Corde vocale immobile inexpliquée : quels examens ?
+~ Trajet du nerf récurrent : par quelle imagerie l’explorer ?
+
+@ r61-adro-n-cpl2
+= Complications cardiovasculaires de la cocaïne ? ⇒ SCA ; Dissection aortique ; AVC
+~ Cocaïne : quels accidents vasculaires ?
+~ Cœur et vaisseaux sous cocaïne : que craindre ?
+
+@ r61-pthe-a-cou2
+= Psychothérapies structurées reconnues ? ⇒ EMDR ; Thérapie interpersonnelle ; Thérapie familiale
+~ Psychothérapies validées : lesquelles citer ?
+~ Quelles psychothérapies ont une méthode reconnue ?
+
+@ r61-pthe-l-def1
+= Psychothérapie : ce qui la définit ? ⇒ Relation patient-thérapeute ; Méthode théorisée ; Thérapeute formé
+~ Qu’est-ce qu’une psychothérapie ?
+~ Psychothérapie : quels éléments indispensables ?
+
+@ r61-ppsy-i-bil1
+= Tableau psychiatrique aigu du post-partum : bilan en urgence ? ⇒ Examen neurologique complet ; IRM avec séquences veineuses ; Bilan hépatique ; TSH
+~ Mère agitée et délirante : quel bilan urgent ?
+~ Post-partum psychiatrique aigu : que demander sans attendre ?
+
+@ r61-scz-etio
+= Modèles explicatifs de la schizophrénie ? ⇒ Modèle vulnérabilité-stress ; Hypothèse neurodéveloppementale ; Dysrégulation dopaminergique
+~ Schizophrénie : quelles théories l’expliquent ?
+~ Comment explique-t-on la schizophrénie ?
+
+@ r61-scz-o-env1
+= Schizophrénie : facteurs environnementaux ? ⇒ Cannabis à l’adolescence ; Migration ; Urbanicité ; Complications obstétricales
+~ Schizophrénie : quelle part de l’environnement ?
+~ Milieu et mode de vie : quels risques de schizophrénie ?
+
+@ r61-epis-o-eti1
+= Épistaxis : causes générales ? ⇒ Insuffisance hépatique ; Insuffisance rénale ; Intoxication aux raticides ; Fièvre typhoïde
+~ Épistaxis : quelles maladies ou traitements généraux ?
+~ Saignement de nez sans cause locale : que chercher ?
+
+@ r61-myas-o-urg2
+= Crise myasthénique : mesures ? ⇒ Échanges plasmatiques ou IgIV ; Arrêt des médicaments contre-indiqués ; Arrêt de l’alimentation orale ; Prévention des complications de décubitus
+~ Myasthénie décompensée : quelles mesures ?
+~ Myasthénique qui s’étouffe : que mettre en route ?
+
+@ r61-dpm-l-tnd2
+= Enfant à risque de TND : facteurs ? ⇒ Retard de croissance intra-utérin ; Encéphalopathie anoxo-ischémique ; Apparenté du premier degré atteint
+~ Quels événements autour de la naissance exposent à un TND ?
+~ TND : quels antécédents périnatals chercher ?
+
+@ r61-myas-o-ass1
+= Myasthénie : pathologies associées à rechercher ? ⇒ Thymome ; Hyperplasie thymique ; Dysthyroïdie auto-immune
+~ Myasthénie : que chercher au thymus et à la thyroïde ?
+~ Quelles maladies accompagnent la myasthénie ?
+
+@ r61-myas-o-ind1
+= Médicaments pouvant induire une myasthénie ? ⇒ D-pénicillamine ; Inhibiteurs de points de contrôle
+~ Quels médicaments déclenchent une vraie myasthénie ?
+~ Myasthénie iatrogène : quels responsables ?
+
+@ r61-voix-o-cau2
+= Dysphonie : causes neurologiques ? ⇒ Maladie de Parkinson ; Dysphonie spasmodique ; Paralysie récurrentielle
+~ Voix altérée : quelles causes neurologiques ?
+~ Quelles maladies nerveuses modifient la voix ?
+
+@ r61-taba-l-art1
+= Tabac et artères : mécanismes ? ⇒ Hausse du fibrinogène ; Polyglobulie par le CO ; Spasme artériel
+~ Fumer : quels effets sur le sang et les artères ?
+~ Tabac et thrombose : quels mécanismes ?
+
+@ r61-addc-k3-jeu1
+= Jeu pathologique : mesures associées ? ⇒ Interdiction volontaire de jeu ; Dossier de surendettement ; Réduire un agoniste dopaminergique en cause
+~ Joueur pathologique : quelles aides proposer ?
+~ Jeu d’argent excessif : quelles mesures en plus des soins ?
+
+@ r61-clsm-trouble
+= Éléments nécessaires pour parler de trouble mental ? ⇒ Perturbation cliniquement significative ; Détresse ou altération du fonctionnement ; Pas une simple réaction culturellement attendue
+~ Trouble mental : quels critères ?
+~ Quand un comportement devient-il un trouble mental ?
+
+@ r61-oeil-a-sec1
+= Œil sec : facteurs d’aggravation du quotidien ? ⇒ Écrans avec clignement réduit ; Collyres avec conservateurs ; Chirurgie réfractive
+~ Yeux secs : quelles habitudes les aggravent ?
+~ Sécheresse oculaire : que corriger au quotidien ?
+
+@ r61-p66-t-edcb2
+= Dépression : examens usuels ? ⇒ TSH ; NFS ; β-hCG ; ECG
+~ Déprimé vu pour la première fois : que demander ?
+~ Bilan d’une dépression : quels examens courants ?
+
+@ r61-tcea-l-fdr1
+= Troubles des conduites : facteurs prénatals et familiaux ? ⇒ Exposition prénatale à l’alcool ; Conduites antisociales des parents ; Tempérament difficile
+~ Troubles des conduites : quels facteurs avant et autour de la naissance ?
+~ Troubles des conduites : que chercher dans l’histoire familiale ?
+
+@ r61-p66-t-ptst1
+= ESPT : psychothérapies recommandées ? ⇒ TCC centrée sur le trauma ; EMDR
+~ TSPT : quelles psychothérapies choisir ?
+~ Trauma psychique : quelles deux thérapies de référence ?
+
+@ r61-bip-b-diff2
+= Causes de manie secondaire ? ⇒ Corticoïdes ; Amphétamines ; Sclérose en plaques
+~ Manie : quels médicaments ou maladies en cause ?
+~ État maniaque organique : quelles origines ?
+
+@ r61-opsy-pedopsy
+= Structures de soins en pédopsychiatrie ? ⇒ CMP infanto-juvénile ; CMPP ; CAMSP (0-6 ans)
+~ Enfant en souffrance psychique : quelles structures ?
+~ Pédopsychiatrie : où adresser un enfant ?
+
+@ r61-dmot-m-alt2
+= Syndrome de Wallenberg : signes homolatéraux ? ⇒ Claude Bernard-Horner ; Hypoesthésie de l’hémiface ; Syndrome cérébelleux
+~ Wallenberg : que trouve-t-on du côté de la lésion ?
+~ Infarctus latéral du bulbe : quels signes du même côté ?
+
+@ r61-npp-axonale-rare
+= Causes plus rares de polyneuropathie axonale longueur-dépendante ? ⇒ Amylose à transthyrétine ; Intoxication à l’arsenic ; Charcot-Marie-Tooth de type 2 ; Cryoglobulinémie
+~ Polyneuropathie sans diabète ni alcool : quelles causes rares ?
+~ Neuropathie axonale inexpliquée : à quoi penser ?
+
+@ r61-psag-l-dif1
+= Sujet âgé, trouble psychique récent : à rechercher ? ⇒ Cause somatique ; Confusion ; Trouble neurocognitif débutant
+~ Aîné au comportement changé : que rechercher ?
+~ Trouble psychique tardif : quelles causes envisager ?
+
+@ r61-dopg-prescription
+= Prescription chez un sportif licencié : bonnes pratiques ? ⇒ Vérifier la liste des interdictions ; Demander une AUT si indispensable ; Informer le sportif
+~ Prescrire à un sportif licencié : que vérifier ?
+~ Sportif sous contrôle antidopage : quelles précautions d’ordonnance ?
+
+@ r61-am-t-bil1
+= Anorexie mentale : bilan initial ? ⇒ Kaliémie ; Phosphorémie ; ECG ; Albumine
+~ Anorexique : quels premiers examens ?
+~ Anorexie mentale : que demander au départ ?
+
+@ r61-myas-l-musk1
+= Myasthénie à anticorps anti-MuSK : caractéristiques ? ⇒ Atteinte bulbaire et faciale ; Femme jeune ; Réponse moindre aux anticholinestérasiques
+~ Myasthénie anti-MuSK : quelles particularités ?
+~ Anticorps anti-MuSK : quel tableau ?
+
+@ r61-psag-a-bil1
+= Trouble psychiatrique du sujet âgé : bilan ? ⇒ Revue des médicaments ; Évaluation cognitive ; État nutritionnel
+~ Aîné avec trouble psychiatrique : que vérifier ?
+~ Trouble psychique après 65 ans : quelle évaluation ?
+
+@ r61-psag-a-bil3
+= Dépression tardive : biologie utile ? ⇒ Natrémie ; TSH ; Vitamine B12
+~ Première dépression à 75 ans : que doser ?
+~ Aîné déprimé : quelle prise de sang ?
+
+@ r61-pthe-e3-sout1
+= Psychothérapie de soutien : techniques ? ⇒ Écoute empathique ; Réassurance ; Valorisation
+~ Soutenir un patient par la parole : comment ?
+~ Psychothérapie de soutien : quels outils ?
+
+@ r61-sexo-m-com1
+= Sexualité : composantes ? ⇒ Biologique ; Psychologique ; Relationnelle ; Socioculturelle
+~ Sexualité : que recouvre-t-elle ?
+~ Quelles sont les dimensions de la sexualité ?
+
+@ r61-psyt-o-li4
+= Lithium : effets indésirables ? ⇒ Diabète insipide néphrogénique ; Hypothyroïdie ; Hyperparathyroïdie ; Tremblement fin
+~ Lithium : que craindre au long cours ?
+~ Quels effets indésirables sous lithium ?
+
+@ r61-ppsy-a-fdr1
+= Dépression du post-partum : facteurs de risque ? ⇒ Épisode dépressif antérieur ; Anxiété anténatale ; Grossesse non désirée
+~ Dépression après l’accouchement : qui est à risque ?
+~ Quelles mères risquent une dépression du post-partum ?
+
+@ r61-voix-larynx
+= Fonctions du larynx ? ⇒ Respiration ; Protection des voies aériennes ; Phonation
+~ À quoi sert le larynx ?
+~ Larynx : quels rôles ?
+
+@ r61-voix-c-par1
+= Paralysie récurrentielle gauche : causes thoraciques à rechercher ? ⇒ Cancer bronchique ; Adénopathies médiastinales ; Anévrisme de l’aorte
+~ Corde vocale gauche immobile : que chercher dans le thorax ?
+~ Nerf récurrent gauche lésé : quelles causes intrathoraciques ?
+
+@ r61-opsy-penitentiaire
+= Offre de soins psychiatriques pour les personnes détenues ? ⇒ UHSA ; SMPR ; USMP
+~ Prison : quelles structures de soins psychiatriques ?
+~ Détenu malade psychiquement : où est-il soigné ?
+
+@ r61-npp-i-dem2
+= Charcot-Marie-Tooth démyélinisante : indices ? ⇒ Pieds creux ; Ralentissement homogène des vitesses ; Histoire familiale ; Évolution lente
+~ Neuropathie héréditaire démyélinisante : quels indices ?
+~ CMT1 : qu’est-ce qui y fait penser ?
+
+@ r61-voix-a-par1
+= Syndrome parkinsonien : caractéristiques de la parole ? ⇒ Voix voilée de faible intensité ; Débit accéléré par paroxysmes ; Prosodie monotone
+~ Parkinson : comment parle le patient ?
+~ Dysarthrie parkinsonienne : quels traits ?
+
+@ r61-voix-a-plg3
+= Paralysie laryngée unilatérale : signes ? ⇒ Voix bitonale ; Fausses routes aux liquides ; Toux inefficace
+~ Une corde vocale paralysée : que constate-t-on ?
+~ Atteinte d’un seul nerf récurrent : quels signes ?
+
+@ r61-mig-i-phy1
+= Migraine : mécanismes ? ⇒ Dépression corticale envahissante ; Activation trigémino-vasculaire ; Inflammation neurogène des méninges ; Rôle de l’hypothalamus
+~ Que se passe-t-il pendant une migraine ?
+~ Migraine : quels phénomènes cérébraux et vasculaires ?
+
+@ r61-addc-e3-cog1
+= Joueur pathologique : distorsions cognitives ? ⇒ Illusion de contrôle ; Erreur du joueur ; Volonté de se refaire
+~ Joueur : quelles fausses croyances ?
+~ Jeu pathologique : quelles erreurs de pensée ?
+
+@ r61-addc-pec
+= Principes de prise en charge du jeu pathologique ? ⇒ TCC ; Entretien motivationnel ; Traitement des comorbidités
+~ Jeu pathologique : comment le soigner ?
+~ Joueur dépendant : quels soins proposer ?
+
+@ r61-pthe-tcc
+= Caractéristiques des TCC ? ⇒ Brèves et structurées ; Exposition graduée ; Restructuration cognitive
+~ TCC : quels traits ?
+~ À quoi reconnaît-on une thérapie comportementale et cognitive ?
+
+@ r61-addc-mesures
+= Mesures associées au soin du jeu pathologique ? ⇒ Interdiction volontaire de jeu ; Dossier de surendettement ; Curatelle si besoin
+~ Joueur endetté : quelles mesures de protection ?
+~ Aider un joueur pathologique au-delà de la thérapie : comment ?
+
+@ r61-pthe-a-com1
+= Psychothérapies : facteurs communs d’efficacité ? ⇒ Alliance thérapeutique ; Espoir de changement ; Objectifs réévalués
+~ Pourquoi les psychothérapies marchent-elles ?
+~ Efficacité des psychothérapies : quels éléments partagés ?
+
+@ r61-pthe-a-rem2
+= Remédiation cognitive : fonctions ciblées ? ⇒ Mémoire de travail ; Attention ; Fonctions exécutives
+~ Remédiation cognitive : que cherche-t-on à améliorer ?
+~ Quelles fonctions entraîne la remédiation cognitive ?
+
+@ r61-pthe-communs
+= Principes communs à toutes les psychothérapies ? ⇒ Alliance thérapeutique ; Cadre explicite ; Empathie et non-jugement
+~ Que partagent toutes les psychothérapies ?
+~ Psychothérapies : quel socle commun ?
+
+@ r61-clsm-a-def2
+= Trouble mental : domaines perturbés ? ⇒ Cognition ; Régulation émotionnelle ; Comportement
+~ Trouble mental : quelles fonctions sont touchées ?
+~ Définition du trouble mental : quels domaines cite-t-on ?
+
+@ r61-tdpe-a-fdr1
+= Paranoïa délirante : terrain favorisant ? ⇒ Antécédents familiaux de trouble délirant ; Isolement social ; Déficit sensoriel
+~ Paranoïa : quels terrains y mènent ?
+~ Délire paranoïaque : quels facteurs favorisants ?
+
+@ r61-tdpe-fdr
+= Facteurs de risque d’un trouble délirant persistant ? ⇒ Personnalité paranoïaque ; Isolement social ; Surdité ; Âge avancé
+~ Trouble délirant persistant : qui est à risque ?
+~ Délire chronique non schizophrénique : quels facteurs ?
+
+@ r61-dopg-a-qua1
+= Inscription d’une substance sur la liste AMA : critères ? ⇒ Améliore la performance ; Risque pour la santé ; Contraire à l’esprit sportif
+~ Pourquoi l’AMA interdit-elle un produit ?
+~ Produit interdit au sport : sur quels critères ?
+
+@ r61-dopg-criteres
+= Critères pour inscrire une substance sur la liste de l’AMA ? ⇒ Amélioration de la performance ; Risque pour la santé ; Contraire à l’esprit sportif
+~ AMA : comment décide-t-elle d’interdire une substance ?
+~ Liste antidopage : quels motifs d’inscription ?
+
+@ r61-opsy-medicosocial
+= Structures médico-sociales accueillant des personnes avec handicap psychique ? ⇒ SAMSAH ; ESAT ; Groupe d’entraide mutuelle
+~ Handicap psychique : quelles structures d’accueil ?
+~ Vivre et travailler avec une schizophrénie : quelles structures ?
+
+@ r61-myas-i-trt2
+= Myasthénie : principes du traitement ? ⇒ Anticholinestérasiques ajustés à la fatigabilité ; Corticoïdes à dose progressive ; Liste des médicaments contre-indiqués ; Immunosuppresseur d’épargne
+~ Myasthénie : comment la traiter ?
+~ Traiter une myasthénie : quelles grandes lignes ?
+
+@ r61-dopg-a-pre1
+= Prescription à un sportif : produits à surveiller ? ⇒ Pseudoéphédrine ; Corticoïdes systémiques ; Bêta-2 agonistes hors doses autorisées
+~ Quels médicaments courants piègent un sportif contrôlé ?
+~ Sportif : quels produits vérifier avant de prescrire ?
+
+@ r61-clsm-a-cat2
+= Grandes catégories du DSM-5 ? ⇒ Troubles liés aux traumatismes ; Troubles des conduites alimentaires ; Troubles neurodéveloppementaux
+~ DSM-5 : quelles grandes familles de troubles ?
+~ Quelles catégories trouve-t-on dans le DSM-5 ?
+
+@ r61-clsm-dsm
+= Caractéristiques du DSM-5 ? ⇒ Athéorique ; Critères diagnostiques explicites ; Publié par l’Association américaine de psychiatrie
+~ DSM-5 : que faut-il savoir ?
+~ Comment le DSM-5 est-il construit ?
+
+@ r61-psag-a-ev2
+= Dépression du sujet âgé : facteurs de risque spécifiques ? ⇒ Lésions vasculaires cérébrales ; Perte d’autonomie ; Troubles neurocognitifs débutants
+~ Dépression tardive : quels facteurs propres à l’âge ?
+~ Qu’est-ce qui rend un aîné dépressif ?
+
+@ r61-psag-specificites
+= Facteurs de risque spécifiques des troubles psychiatriques du sujet âgé ? ⇒ Isolement social ; Veuvage ; Comorbidités somatiques ; Déficits sensoriels
+~ Trouble psychiatrique de l’aîné : quels facteurs propres à l’âge ?
+~ Vieillir : qu’est-ce qui fragilise le psychisme ?
+
+@ r61-addc-c-pre1
+= Jeux d’argent : mesures de prévention ? ⇒ Modérateurs de jeu ; Joueurs Info Service ; Repérage précoce
+~ Jeu excessif : comment le prévenir ?
+~ Prévenir l’addiction aux jeux : par quels moyens ?
+
+@ r61-npp-i-rar1
+= Axonale distale, bilan courant négatif : étiologies rares ? ⇒ Porphyrie aiguë ; Maladie cœliaque ; Syndrome paranéoplasique ; Intoxication au plomb
+~ Neuropathie axonale à bilan normal : que chercher de rare ?
+~ Polyneuropathie inexpliquée : quelles étiologies exceptionnelles ?
+
+@ r61-dopg-a-def2
+= Violations des règles antidopage ? ⇒ Refus de contrôle ; Manquements de localisation ; Présence d’une substance interdite
+~ Antidopage : quels manquements sont sanctionnés ?
+~ Qu’est-ce qui constitue une violation antidopage ?
+
+@ r61-pthe-reglementation
+= Aspects réglementaires du titre de psychothérapeute ? ⇒ Titre protégé par la loi ; Registre tenu par l’ARS ; Formation en psychopathologie exigée
+~ Se dire psychothérapeute : quelles règles ?
+~ Titre de psychothérapeute : que dit la loi ?
+
+@ r61-ehan-a-eti1
+= Déficience intellectuelle : examens de première intention ? ⇒ ACPA (puce à ADN) ; Recherche de l’X fragile ; Examen clinique dysmorphologique
+~ Enfant déficient intellectuel : quels premiers examens ?
+~ Déficience intellectuelle inexpliquée : par quoi commencer ?
+
+@ r61-ehan-etiologie
+= Examens de la démarche étiologique d’une déficience intellectuelle de l’enfant ? ⇒ Analyse chromosomique sur puce à ADN ; Recherche de l’X fragile ; Consultation de génétique ; IRM cérébrale selon les signes
+~ Chercher la cause d’une déficience intellectuelle : comment ?
+~ Retard intellectuel de l’enfant : quel bilan étiologique ?
+
+@ r61-dopg-a-pre4
+= Lutte antidopage : actions de prévention ? ⇒ Information des jeunes sportifs ; Lutte contre les compléments contaminés ; Promotion des valeurs du sport
+~ Prévenir le dopage : par quelles actions ?
+~ Dopage : comment protéger les sportifs ?
+
+@ r61-dopg-prevention
+= Principes de la politique de prévention du dopage ? ⇒ Éducation des jeunes sportifs ; Numéro Écoute Dopage ; Formation des prescripteurs
+~ Politique antidopage : quels principes de prévention ?
+~ Dopage : quels moyens de prévention en France ?
+
+@ r61-ehan-situations
+= Situations de handicap fréquentes chez l’enfant en France ? ⇒ Troubles du neurodéveloppement ; Paralysie cérébrale ; Trouble du spectre de l’autisme ; Surdité permanente
+~ Enfants handicapés en France : quelles situations dominent ?
+~ Handicap de l’enfant : quelles causes fréquentes ?
+
+@ r61-dopg-medecin
+= Obligations du médecin qui suspecte un dopage ? ⇒ Transmettre ses constatations à l’AMPD ; Informer le patient des risques ; Refuser le certificat d’aptitude
+~ Médecin face à un sportif dopé : que doit-il faire ?
+~ Suspicion de dopage : quelles obligations médicales ?
+
+@ r61-addc-fdr
+= Facteurs de risque du jeu d’argent pathologique ? ⇒ Homme jeune ; Impulsivité ; Agonistes dopaminergiques
+~ Qui devient joueur pathologique ?
+~ Jeu d’argent : quels facteurs de dépendance ?
+
+@ r61-dopg-c-for1
+= Méthodes dopantes interdites ? ⇒ Transfusion autologue ; Perfusion > 100 mL par 12 h ; Transfert de gènes
+~ Quelles méthodes de dopage sont interdites ?
+~ Dopage sans médicament : par quels procédés ?
+
+@ r61-dopg-formes
+= Diverses formes de dopage ? ⇒ Dopage sanguin ; Dopage génétique ; Falsification d’échantillon
+~ Dopage : sous quelles formes ?
+~ Quelles façons de se doper ?
+
+@ r61-addc-evolution
+= Évolution et complications du jeu pathologique ? ⇒ Surendettement ; Risque suicidaire élevé ; Rechutes fréquentes
+~ Jeu pathologique : quelles suites ?
+~ Joueur dépendant : que risque-t-il ?
+
+@ lot-092-01
+= Associez chaque tableau déficitaire à sa topographie lésionnelle. ⇒ Hémiplégie proportionnelle → capsule interne
+~ Déficit moteur : où est la lésion ?
+~ Quelle topographie pour chaque déficit ?
+
+@ lot-074-01
+= Associe chaque molécule à sa classe de psychotrope. ⇒ Antipsychotique, antidépresseur, anxiolytique, hypnotique, thymorégulateur, psychostimulant
+~ Psychotropes : à quelle classe appartient chaque molécule ?
+~ Reliez chaque psychotrope à sa famille.
+
+@ lot-074-08
+= Associe chaque antidépresseur à sa classe. ⇒ ISRS, IRSNa, imipraminiques, IMAO, mirtazapine
+~ Antidépresseurs : ISRS, IRSNA ou autre ?
+~ À quelle famille appartient chaque antidépresseur ?
+
+@ r61-tsom-semiologie
+= Associez chaque trouble à sa présentation typique. ⇒ Conversion → déficit moteur avec signe de Hoover
+~ Troubles somatoformes : quel tableau pour chacun ?
+~ Reliez chaque trouble à un cas typique.
+
+@ r61-p66-u2-anx1
+= Associer chaque trouble anxieux à sa définition. ⇒ Appariement
+~ Troubles anxieux : à quoi reconnaît-on chacun ?
+~ Panique, phobie, TAG : quelle définition ?
+
+@ r61-adro-i3-usg1
+= Usage à risque, nocif ou trouble de l’usage : associer chaque terme ⇒ Appariement
+~ Consommer une substance : que désigne chaque niveau ?
+~ Usage simple ou pathologique : reliez terme et sens.
+
+@ r61-adro-u2-us1
+= Associer chaque niveau d’usage à sa définition. ⇒ Appariement
+~ Niveaux de consommation : comment les distinguer ?
+~ Substances : quelle définition pour chaque usage ?
+
+@ r61-alc-b3-csapa1
+= Associer chaque structure d’addictologie à sa mission. ⇒ Appariement
+~ Addictologie : quelle structure fait quoi ?
+~ CSAPA, CAARUD, CJC : quelle mission ?
+
+@ r61-alc-m3-soc1
+= Associer chaque repère alcool et société à sa valeur ⇒ Appariement
+~ Alcool en France : quel chiffre pour quel repère ?
+~ Reliez chaque repère sur l’alcool à sa valeur.
+
+@ r61-rad-l3-top1
+= Associer chaque racine à son trajet douloureux ⇒ Appariement
+~ Radiculalgies : quel trajet pour quelle racine ?
+~ Où fait mal chaque racine ?
+
+@ r61-rad-o3-top1
+= Associer chaque territoire douloureux à sa racine ⇒ Appariement
+~ Douleur de jambe ou de bras : quelle racine ?
+~ Retrouvez la racine d’après le trajet douloureux.
+
+@ r61-rad-topo
+= Associe chaque racine à son signe déficitaire ⇒ S1 : réflexe achilléen aboli
+~ Quel déficit pour quelle racine atteinte ?
+~ Racine lésée : quel signe moteur ou réflexe ?
+
+@ r61-cm-o3-seq1
+= Associer chaque séquelle d’atteinte médullaire à sa prise en charge ⇒ Appariement
+~ Blessé médullaire : quel soin pour chaque séquelle ?
+~ Séquelles de moelle : comment traiter chacune ?
+
+@ r61-dms-o3-cpl1
+= Associer chaque complication d’un déficit des membres inférieurs à sa prévention ⇒ Appariement
+~ Paraplégique : comment prévenir chaque complication ?
+~ Jambes paralysées : reliez risque et prévention.
+
+@ r61-taba-o3-tt1
+= Associer chaque traitement du tabagisme à sa place ou son effet ⇒ Appariement
+~ Arrêt du tabac : que retenir de chaque traitement ?
+~ Reliez l’aide au sevrage tabagique à son rôle.
+
+@ r61-face-causes
+= Associe chaque douleur faciale à son indice clinique. ⇒ Zona, glaucome, Horton, dissection, ATM
+~ Douleur du visage : quel indice pour quelle cause ?
+~ Reliez l’algie faciale à son signe.
+
+@ r61-mig-m3-face1
+= Associer chaque douleur de la face à sa cause ⇒ Appariement
+~ Mal au visage : quelle cause derrière chaque douleur ?
+~ Reliez la description de la douleur faciale à sa cause.
+
+@ r61-sal-o3-ico1
+= Associer chaque aspect clinique à la pathologie salivaire ⇒ Appariement
+~ Glandes salivaires : à quoi renvoie chaque constat ?
+~ Bouche et salive : que vous évoque chaque aspect ?
+
+@ r61-prpsy-prevention
+= Associez chaque niveau de prévention à un exemple en psychiatrie. ⇒ Prévention tertiaire → réhabilitation psychosociale
+~ Psychiatrie : quel exemple pour chaque niveau de prévention ?
+~ Prévenir en santé mentale : primaire, secondaire ou tertiaire ?
+
+@ r61-alc-o3-sev1
+= Associer chaque accident du sevrage alcoolique à sa prévention ou son signe ⇒ Appariement
+~ Sevrage d’alcool : quel signe ou quelle prévention pour chaque accident ?
+~ Accidents du sevrage : que retenir de chacun ?
+
+@ r61-am-f3-dd1
+= Indice et diagnostic différentiel de l’anorexie mentale : appariez. ⇒ Appariement
+~ Maigreur : qu’est-ce qui oriente ailleurs que vers l’anorexie ?
+~ Fausse anorexie mentale : reliez indice et maladie.
+
+@ r61-am-m3-dd1
+= Associer chaque diagnostic différentiel de l’anorexie mentale à son trait ⇒ Appariement
+~ Ressembler à une anorexie : quel trait distingue chaque maladie ?
+~ Diagnostics différentiels de l’anorexie mentale : quel signe propre ?
+
+@ edn-086-04-v58
+= Associe chaque tableau de ptosis à son étiologie. ⇒ Sujet âgé, lentilles : aponévrotique ; fluctuant le soir : myasthénie ; myosis : Claude Bernard-Horner
+~ Paupière tombante : quelle cause selon les signes ?
+~ Ptosis : reliez signes associés et origine.
+
+@ r61-abzd-b3-reb1
+= Associer chaque phénomène à l’arrêt des benzodiazépines à sa définition. ⇒ Appariement
+~ Rebond, sevrage, rechute : quelle différence ?
+~ Arrêt d’une benzodiazépine : nommez chaque phénomène.
+
+@ r61-pra-o3-gra1
+= Associer chaque signe de gravité du Guillain-Barré à sa conséquence ⇒ Appariement
+~ Guillain-Barré : que fait craindre chaque signe ?
+~ PRN : reliez signe d’alarme et danger.
+
+@ r61-rch-l3-sec1
+= Associer chaque rachialgie secondaire à son élément d’orientation ⇒ Appariement
+~ Mal de dos secondaire : quel indice pour chaque cause ?
+~ Rachialgies symptomatiques : reliez cause et indice.
+
+@ r61-rch-o3-sec1
+= Associer chaque contexte de rachialgie à sa cause secondaire ⇒ Appariement
+~ Mal de dos : quelle cause selon le contexte ?
+~ Rachialgie non banale : reliez terrain et maladie.
+
+@ r61-psyt-d3-anx1
+= Molécule à visée anxiolytique et classe : appariez. ⇒ Appariement
+~ Anxiolytiques : de quelle classe est chacun ?
+~ Molécule contre l’anxiété : quelle famille ?
+
+@ r61-npp-e3-topo1
+= Type de neuropathie et topographie : appariez. ⇒ Appariement
+~ Neuropathies : quelle distribution pour chacune ?
+~ Poly, mono, multinévrite : où sont les signes ?
+
+@ r61-npp-u2-typ1
+= Associer chaque neuropathie à sa topographie. ⇒ Appariement
+~ Atteinte nerveuse : quelle topographie pour quel nom ?
+~ Reliez la neuropathie à sa répartition.
+
+@ r61-paup-o3-cha2
+= Associer chaque lésion palpébrale à ses caractéristiques ⇒ Appariement
+~ Orgelet ou chalazion : à quoi renvoie chaque élément ?
+~ Boule de la paupière : reliez chaque description à sa réponse.
+
+@ r61-paup-q2-ect1
+= Anomalie palpébrale et conséquence : appariez. ⇒ Appariement
+~ Entropion, ectropion, ptosis : que provoquent-ils ?
+~ Paupière mal placée : quelle conséquence ?
+
+@ r61-paup-q2-org1
+= Lésion palpébrale et caractéristique : appariez. ⇒ Appariement
+~ Paupière : à quoi reconnaît-on chaque lésion ?
+~ Tuméfaction palpébrale : nommez-la d’après ses traits.
+
+@ r61-ceph-chroniques
+= Associe chaque céphalée primaire à ses caractéristiques. ⇒ Migraine : pulsatile, unilatérale, 4-72 h ; tension : en étau, bilatérale ; AVF : orbitaire, 15-180 min, larmoiement
+~ Migraine, tension, algie vasculaire : quel profil ?
+~ Céphalées primaires : quels traits pour chacune ?
+
+@ r61-oeil-z2-epi1
+= Associer chaque œil rouge sans baisse d’acuité à sa conduite. ⇒ Appariement
+~ Œil rouge à vision normale : que faire ?
+~ Conjonctivite, épisclérite, hémorragie : quelle conduite ?
+
+@ r61-dpm-f3-lang1
+= Âge et signe d’alerte du langage : appariez. ⇒ Appariement
+~ Langage : quel signe inquiète à quel âge ?
+~ Retard de parole : reliez âge et alerte.
+
+@ r61-dpm-l3-rep1
+= Associer chaque trouble de l’enfant à sa caractéristique ⇒ Appariement
+~ Sommeil et propreté de l’enfant : quel trait pour chaque trouble ?
+~ Enfant : à quoi reconnaît-on chaque trouble ?
+
+@ r61-dpm-o3-dev1
+= Associer chaque absence d’acquisition à l’âge où elle doit alerter ⇒ Appariement
+~ Acquisition absente : à quel âge s’inquiéter ?
+~ Développement : quel âge limite pour chaque acquis ?
+
+@ r61-tdpe-formes
+= Associez chaque forme de trouble délirant à sa conviction. ⇒ Érotomanie → être aimé d’une personne
+~ Délires persistants : quelle conviction pour chaque forme ?
+~ Érotomanie, jalousie, persécution : que croit le patient ?
+
+@ r61-voix-demarche
+= Vrai ou faux sur la démarche devant une dysphonie ? ⇒ Examen laryngé si plus de 3 semaines
+~ Patient enroué : comment s’y prendre ? Vrai ou faux ?
+~ Explorer un trouble de la voix : vrai ou faux ?
+
+@ lot-075-28
+= Fumeur hospitalisé pour infarctus : vrai ou faux ? ⇒ Arrêt complet immédiat, substituts possibles, réadaptation cardiaque
+~ Infarctus chez un fumeur : que faire pour le tabac ? Vrai ou faux ?
+~ Sevrage tabagique en cardiologie : vrai ou faux ?
+
+@ lot-075-30
+= Arrêt du tabac à long terme : vrai ou faux ? ⇒ Rechutes fréquentes, plusieurs tentatives souvent nécessaires, reproposer l’aide
+~ Dix ans sans fumer : quels bénéfices ? Vrai ou faux ?
+~ Ancien fumeur : que devient son risque ? Vrai ou faux ?
+
+@ r61-p66-anx-enfant-ttt
+= Trouble anxieux de l’enfant : vrai ou faux ? ⇒ TCC en première intention, ISRS si sévère, guidance parentale
+~ Soigner un enfant anxieux : vrai ou faux ?
+~ Anxiété de l’enfant : psychothérapie ou médicament ? Vrai ou faux ?
+
+@ r61-p66-edc-ad
+= Antidépresseur dans l’EDC de l’adulte : vrai ou faux ? ⇒ Modéré à sévère ; ISRS en première intention ; 6 à 12 mois
+~ Prescrire un antidépresseur à un adulte déprimé : vrai ou faux ?
+~ EDC et antidépresseur : choix, durée, surveillance. Vrai ou faux ?
+
+@ lot-074-10
+= Antidépresseurs, règles de bon usage : vrai ou faux ? ⇒ Délai d’action 2 à 4 semaines, traitement 6 mois à 1 an après rémission, arrêt progressif
+~ Bien prescrire un antidépresseur : vrai ou faux ?
+~ Débuter ou arrêter un antidépresseur : vrai ou faux ?
+
+@ r61-pra-pec
+= Prise en charge du syndrome de Guillain-Barré : vrai ou faux ? ⇒ Immunoglobulines IV ou échanges plasmatiques
+~ Traiter et surveiller une PRN aiguë : vrai ou faux ?
+~ Guillain-Barré : où et comment soigner ? Vrai ou faux ?
+
+@ r61-mal2-requisition
+= Réquisition judiciaire d’un médecin : vrai ou faux ? ⇒ Demande écrite d’une autorité judiciaire ; obligation d’y répondre
+~ Médecin requis par la justice : vrai ou faux ?
+~ Peut-on refuser une réquisition ? Vrai ou faux ?
+
+@ r61-p66-anx-age-sujet
+= Trouble anxieux chez le sujet âgé : vrai ou faux ? ⇒ Début tardif : chercher dépression ou cause organique
+~ Aîné anxieux : vrai ou faux ?
+~ Anxiété après 65 ans : vrai ou faux ?
+
+@ r61-p66-edc-age
+= Dépression du sujet âgé : vrai ou faux ? ⇒ Plaintes somatiques, troubles cognitifs, tristesse moins exprimée
+~ Dépression après 65 ans : vrai ou faux ?
+~ Aîné déprimé : particularités ? Vrai ou faux ?
+
+@ r61-ppsy-pec
+= Vrai ou faux sur la prise en charge des troubles psychiques périnatals ? ⇒ Hospitalisation mère-bébé si possible
+~ Mère en souffrance psychique : quelle aide ? Vrai ou faux ?
+~ Soins psychiatriques autour de la naissance : vrai ou faux ?
+
+@ lot-089-11
+= Vrai ou faux sur la surdité de perception ? ⇒ Conductions aérienne et osseuse abaissées
+~ Surdité d’oreille interne : vrai ou faux ?
+~ Atteinte de la cochlée ou du nerf auditif : vrai ou faux ?
+
+@ edn-056-06-v58
+= Vrai ou faux sur la MDPH ? ⇒ Guichet unique créé par la loi de 2005
+~ À quoi sert la MDPH ? Vrai ou faux ?
+~ Maison départementale des personnes handicapées : vrai ou faux ?
+
+@ lot-055-11
+= Diagnostic d’un trouble du neurodéveloppement : vrai ou faux ? ⇒ Orientation vers une PCO, bilan pluridisciplinaire
+~ Affirmer un TND : vrai ou faux ?
+~ Enfant au développement atypique : comment conclure ? Vrai ou faux ?
+
+@ r61-epis-embolisation
+= Embolisation dans l’épistaxis : vrai ou faux ? ⇒ Branches de la carotide externe ; pas les artères ethmoïdales
+~ Boucher l’artère d’une épistaxis grave : vrai ou faux ?
+~ Épistaxis rebelle : que penser de l’embolisation ? Vrai ou faux ?
+
+@ r61-epis-hta
+= HTA et épistaxis : vrai ou faux ? ⇒ HTA souvent réactionnelle, ne pas la baisser brutalement
+~ Saignement de nez et tension élevée : vrai ou faux ?
+~ L’hypertension cause-t-elle l’épistaxis ? Vrai ou faux ?
+
+@ r61-epis-tamponnement-ap
+= Tamponnement antéropostérieur : vrai ou faux ? ⇒ Sonde à double ballonnet, hospitalisation, surveillance
+~ Méchage par l’avant et l’arrière : vrai ou faux ?
+~ Tamponnement nasal complet : vrai ou faux ?
+
+@ r61-psag-semiologie
+= Vrai ou faux sur la dépression du sujet âgé ? ⇒ Plaintes somatiques au premier plan
+~ Comment se présente la dépression d’un aîné ? Vrai ou faux ?
+~ Signes de dépression après 75 ans : vrai ou faux ?
+
+@ r61-voix-laryngite
+= Vrai ou faux sur les laryngites ? ⇒ Laryngite aiguë virale : repos vocal
+~ Larynx enflammé : vrai ou faux ?
+~ Laryngite aiguë ou chronique : vrai ou faux ?
+
+@ r61-p66-anx-principes
+= Prise en charge d’un trouble anxieux : vrai ou faux ? ⇒ Psychoéducation, TCC, ISRS au long cours, benzodiazépines brèves
+~ Soigner un trouble anxieux : vrai ou faux ?
+~ Anxieux chronique : quelle prise en charge ? Vrai ou faux ?
+
+@ r61-rch-prev
+= Épidémiologie des rachialgies : vrai ou faux ? ⇒ Lombalgie : plus de 80 % des adultes au cours de la vie
+~ Mal de dos : combien de personnes ? Vrai ou faux ?
+~ Rachialgies en population : vrai ou faux ?
+
+@ lot-075-23
+= Tabac et troubles psychiatriques : vrai ou faux ? ⇒ Tabagisme très fréquent dans la schizophrénie, la dépression, les autres addictions
+~ Fumer quand on a une maladie psychique : vrai ou faux ?
+~ Sevrage tabagique et dépression : vrai ou faux ?
+
+@ r61-vis2-cata-epid
+= Épidémiologie de la cataracte : vrai ou faux ? ⇒ Première cause de cécité réversible dans le monde ; chirurgie la plus fréquente
+~ Cataracte : qui, combien ? Vrai ou faux ?
+~ Fréquence de la cataracte : vrai ou faux ?
+
+@ r61-vis2-dmla-epid
+= Épidémiologie de la DMLA : vrai ou faux ? ⇒ Première cause de malvoyance après 50 ans ; âge, tabac, génétique
+~ DMLA : qui, combien ? Vrai ou faux ?
+~ DMLA : fréquence et facteurs. Vrai ou faux ?
+
+@ r61-prpsy-esperance
+= Vrai ou faux sur l’espérance de vie des patients atteints de troubles psychiatriques sévères ? ⇒ Réduite de 10 à 20 ans
+~ Schizophrénie, bipolarité et durée de vie : vrai ou faux ?
+~ Santé physique des malades psychiatriques : vrai ou faux ?
+
+@ r61-tdpe-pec
+= Vrai ou faux sur la prise en charge du trouble délirant persistant ? ⇒ Alliance thérapeutique difficile mais centrale
+~ Soigner un délirant chronique : vrai ou faux ?
+~ Délire persistant : quel traitement ? Vrai ou faux ?
+
+@ lot-089-15
+= Vrai ou faux sur la surdité de perception de l’enfant ? ⇒ Dépistage néonatal systématique
+~ Enfant sourd de l’oreille interne : vrai ou faux ?
+~ Surdité neurosensorielle de l’enfant : vrai ou faux ?
+
+@ r61-sexn-pec
+= Vrai ou faux sur la prise en charge d’un couple ayant des troubles sexuels ? ⇒ Impliquer le partenaire si possible
+~ Couple en difficulté sexuelle : que faire ? Vrai ou faux ?
+~ Traiter un trouble sexuel à deux : vrai ou faux ?
+
+@ r61-am-medic
+= Médicaments et anorexie mentale : vrai ou faux ? ⇒ Aucun médicament ne traite l’anorexie ; traiter les comorbidités
+~ Anorexie mentale : quelle place aux médicaments ? Vrai ou faux ?
+~ Prescrire à une patiente anorexique : vrai ou faux ?
+
+@ r61-p66-adapt-evol
+= Évolution du trouble de l’adaptation : vrai ou faux ? ⇒ Le plus souvent favorable ; risque suicidaire et évolution vers un EDC
+~ Que devient un trouble de l’adaptation ? Vrai ou faux ?
+~ Réaction au stress : durée et suites. Vrai ou faux ?
+
+@ r61-p66-perso-evol
+= Troubles de la personnalité : vrai ou faux ? ⇒ Maltraitance précoce, comorbidités, suicide ; amélioration possible avec l’âge
+~ Personnalité pathologique : comment évolue-t-elle ? Vrai ou faux ?
+~ Que devient un patient borderline ? Vrai ou faux ?
+
+@ r61-glc-formes
+= Vrai ou faux sur les formes de glaucome primitif à angle ouvert ⇒ Forme à pression normale possible
+~ Glaucome chronique : quelles formes ? Vrai ou faux ?
+~ GPAO à pression normale ou élevée : vrai ou faux ?
+
+@ r61-glc-pio
+= Vrai ou faux sur la mesure de la pression intra-oculaire ⇒ Normale 10 à 21 mmHg ; corrigée par la pachymétrie
+~ Prendre la tension de l’œil : vrai ou faux ?
+~ Tonométrie et cornée : vrai ou faux ?
+
+@ r61-ehan-scolarisation
+= Vrai ou faux sur la scolarisation de l’enfant handicapé ? ⇒ Scolarisation en milieu ordinaire privilégiée
+~ Enfant handicapé à l’école : vrai ou faux ?
+~ PPS, AESH, ULIS : vrai ou faux ?
+
+@ r61-scz-schizoaff
+= Vrai ou faux sur le trouble schizo-affectif (DSM-5) ⇒ Épisode thymique avec symptômes schizophréniques
+~ Schizophrénie ou trouble de l’humeur : le schizo-affectif. Vrai ou faux ?
+~ Trouble schizo-affectif : critères. Vrai ou faux ?

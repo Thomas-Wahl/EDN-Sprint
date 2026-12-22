@@ -2431,6 +2431,8 @@ x Les violences se limitent aux coups ⇄ Les violences peuvent être psychologi
 ~ Soigner sans brutaliser : vrai ou faux ?
 + La présence d’un proche peut être proposée ⇄ La présence d’un proche est refusée
 x Une douleur brève n’a pas à être signalée ⇄ Une douleur prévisible s’annonce avant le geste
+~ Maltraitance ordinaire dans les soins : vrai ou faux ?
+~ Bientraitance : que faire au quotidien ? Vrai ou faux ?
 
 @ r61-vio-soin3
 = Toilette faite porte ouverte et à la hâte en EHPAD : il s’agit de ? ⇒ Maltraitance ordinaire
@@ -2924,6 +2926,8 @@ x Le médecin doit prouver les faits ⇄ Le médecin rapporte ce qu’il voit et
 ~ Viol au sein du couple : vrai ou faux ?
 + La victime peut porter plainte contre son mari ⇄ Une épouse ne peut pas porter plainte
 x Une ancienne relation consentie vaut accord ⇄ Chaque rapport demande un accord
+~ Mariage et consentement sexuel : vrai ou faux ?
+~ Contrainte sexuelle par le partenaire : vrai ou faux ?
 
 @ r61-vsx-conj2
 = Signes devant faire évoquer des violences conjugales ? ⇒ Ecchymoses d’âges différents ; Conjoint qui répond à sa place ; IVG répétées ; Plaintes somatiques répétées
@@ -6228,6 +6232,8 @@ x Une échographie normale exclut toute malformation ⇄ Une échographie normal
 ~ GEU chez une femme RhD négatif : que lui injecter ?
 ~ Patiente O négatif traitée pour GEU : prévention de l’allo-immunisation ?
 ~ Saignement de GEU et Rhésus négatif : quel produit ne pas oublier ?
+~ RhD négatif et saignement de grossesse : quelle injection ?
+~ Métrorragies de GEU, mère A négatif : quelle prévention ?
 
 @ r61-gu-b-geu1
 = GEU avec choc hémorragique : traitement ? ⇒ Chirurgie en urgence
@@ -6262,6 +6268,8 @@ x Une échographie normale exclut toute malformation ⇄ Une échographie normal
 ~ Où s’implante le plus souvent une grossesse extra-utérine ?
 ~ Siège habituel d’une GEU ?
 ~ Grossesse ectopique : dans quel organe la plupart du temps ?
+~ GEU : quel organe est touché dans plus de 90 % des cas ?
+~ Ampoule, isthme, pavillon : quel organe héberge la GEU ?
 
 @ r61-gu-diff
 = Associe chaque tableau au diagnostic ⇒ Utérus plein, saignements : fausse couche
@@ -7725,6 +7733,8 @@ x L’aspirine est donnée en urgence ⇄ L’aspirine est contre-indiquée
 ~ Enceinte et exposée au travail : quels droits ? Vrai ou faux ?
 + Le salaire est maintenu en cas de dispense ⇄ La dispense fait perdre tout revenu
 x Le reclassement réduit le salaire ⇄ Le reclassement garde le salaire
+~ Grossesse et poste dangereux : vrai ou faux ?
+~ Droits d’une salariée enceinte face aux toxiques : vrai ou faux ?
 
 @ r61-rpro-r3-exp1
 = Grossesse : relier chaque exposition professionnelle à son risque principal ⇒ Appariement
@@ -8503,6 +8513,8 @@ x Une manipulatrice radio est licenciée ⇄ Une manipulatrice radio change de p
 ~ Premiers gestes chez un nouveau-né : vrai ou faux ?
 + On le sèche et on le réchauffe ⇄ On le baigne aussitôt
 x La vitamine K se donne en cas de saignement ⇄ La vitamine K se donne à tous
+~ Bébé qui vient de naître : que faire ? Vrai ou faux ?
+~ Séchage, peau à peau, collyre, vitamine K : vrai ou faux ?
 
 @ r61-nn-l3-avis1
 = Nouveau-né : situations imposant un avis pédiatrique ? ⇒ Perte de poids > 10 % ; Méconium non émis à 48 h ; Glycémie < 2,5 mmol/L
@@ -12225,6 +12237,8 @@ x Un cancer de l’endomètre est une cause fonctionnelle ⇄ Un cancer de l’e
 = Dépistage néonatal positif : quel examen confirme la mucoviscidose ? ⇒ Test de la sueur
 ~ TIR élevée et mutation CFTR : par quel examen confirmer la maladie ?
 ~ Quel examen de référence affirme la mucoviscidose ?
+~ Chlorures sudoraux à {75-110} mmol/L : quel examen les a mesurés ?
+~ Diagnostic de mucoviscidose : quel examen simple de la peau ?
 
 @ muco-tir
 = Dosage du dépistage néonatal de la mucoviscidose sur buvard ? ⇒ Trypsine immunoréactive
@@ -12550,6 +12564,8 @@ x Le souhait des parents suffit pour tester l’enfant ⇄ Le souhait des parent
 = Principal facteur de risque de trisomie 21 libre ? ⇒ Âge maternel
 ~ Qu’est-ce qui augmente surtout le risque de trisomie 21 libre ?
 ~ Trisomie 21 par non-disjonction : quel facteur favorisant ?
+~ Trisomie 21 libre : qu’est-ce qui explique surtout sa fréquence ?
+~ Non-disjonction méiotique : quel facteur en augmente la fréquence ?
 
 @ r61-t21-c-cf2
 = Biopsie de trophoblaste : terme habituel ? ⇒ 11-13 SA
@@ -14610,6 +14626,8 @@ x Le garçon atteint a un petit volume testiculaire ⇄ Le garçon atteint a de 
 ~ Œuf, arachide, gluten : quand les donner ? Vrai ou faux ?
 + L’arachide se donne en poudre ou en pâte fine ⇄ L’arachide se donne entière dès 6 mois
 x Les allergènes s’introduisent après 1 an ⇄ Les allergènes s’introduisent dès le début de la diversification
+~ Bébé et aliments à risque d’allergie : vrai ou faux ?
+~ Diversifier : faut-il retarder l’œuf ou l’arachide ? Vrai ou faux ?
 
 @ r61-nour-ancien
 = Ancienne règle ou règle actuelle ? ⇒ Ancienne : retarder les allergènes, lait HA préventif ; actuelle : introduction précoce
@@ -14676,6 +14694,8 @@ x Le gluten est introduit après 1 an ⇄ Le gluten est introduit entre 4 et 12 
 ~ Passer du lait aux purées : vrai ou faux ?
 + La viande apporte du fer utile ⇄ La viande est interdite avant 1 an
 x On diversifie dès 2 mois ⇄ On diversifie entre 4 et 6 mois
+~ Quand et comment diversifier ? Vrai ou faux ?
+~ Première cuillère de bébé : vrai ou faux ?
 
 @ r61-nour-r3-vk1
 = Nouveau-né allaité : schéma préventif de vitamine K ? ⇒ 2 mg per os à J0, J4-J7 et 1 mois
@@ -14823,6 +14843,8 @@ x On force un bébé qui refuse ⇄ On respecte l’appétit du bébé
 ~ Vitamines et lait du bébé : vrai ou faux ?
 + Le lait de vache ordinaire attend 1 an au moins ⇄ Le lait de vache ordinaire convient dès 3 mois
 x La vitamine C se donne chaque jour en gouttes ⇄ Seules les vitamines K et D sont systématiques
+~ Vitamine D et vitamine K du nourrisson : vrai ou faux ?
+~ Que donner en plus du lait ? Vrai ou faux ?
 
 @ r61-v69-048-01
 = Quel réflexe doit avoir disparu pour manger à la cuillère ? ⇒ Extrusion de la langue
@@ -19450,3 +19472,1128 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Trois micro-organismes les plus fréquents dans les IAS ? ⇒ Escherichia coli ; Staphylococcus aureus ; Enterococcus faecalis
 ~ Infections nosocomiales : quels trois germes en tête ?
 ~ IAS : quelles bactéries dominent ?
+
+@ r61-allm-prevalence
+= Quels facteurs sont associés à un allaitement plus fréquent et plus long ? ⇒ Niveau d’études élevé ; Soutien du conjoint ; Peau à peau précoce ; Mère née à l’étranger
+~ Quelles mères allaitent le plus et le plus longtemps ?
+~ Allaitement prolongé : qu’est-ce qui le favorise ?
+
+@ r61-rfoet-j3-ter1
+= Grossesse : médicaments tératogènes majeurs ? ⇒ Isotrétinoïne ; Méthotrexate ; Thalidomide
+~ Quels médicaments causent les malformations les plus graves ?
+~ Femme enceinte : quels médicaments fortement tératogènes ?
+
+@ r61-rfoet-n3-med1
+= Médicaments tératogènes majeurs pendant la grossesse ? ⇒ Acide valproïque ; Isotrétinoïne ; Mycophénolate ; Méthotrexate
+~ Quels médicaments proscrire pour le risque malformatif ?
+~ Embryon en danger : quels traitements maternels en cause ?
+
+@ r61-cg-htag-surv
+= Éléments de surveillance d’une HTA gravidique ? ⇒ Protéinurie à la bandelette ; Céphalées et troubles visuels ; Croissance fœtale
+~ HTA de la grossesse : que surveiller ?
+~ Enceinte hypertendue : quel suivi ?
+
+@ r61-mrar-e3-ville1
+= Maladie rare : ressources pour le médecin généraliste ? ⇒ Orphanet ; Centres de référence ; PNDS de la HAS
+~ Généraliste face à une maladie rare : où s’adresser ?
+~ Maladie rare : quels appuis en ville ?
+
+@ r61-mrar-ville
+= Rôle du médecin généraliste dans les maladies rares ? ⇒ Orienter vers un centre de référence ; Demander l’ALD ; Coordonner avec l’équipe experte ; Orienter vers les associations de patients
+~ Maladie rare : que fait le généraliste ?
+~ Médecin traitant et maladie rare : quelles missions ?
+
+@ r61-suiv-d3-surd1
+= Surdité de l’enfant : facteurs de risque ? ⇒ CMV congénital ; Hyperbilirubinémie sévère ; Méningite bactérienne
+~ Quels enfants risquent d’être sourds ?
+~ Surdité infantile : quels antécédents l’annoncent ?
+
+@ r61-suiv-j3-aud1
+= Enfant : situations à risque de surdité ? ⇒ Séjour en réanimation néonatale ; Médicaments ototoxiques ; Otites séromuqueuses récidivantes
+~ Quand surveiller de près l’audition d’un enfant ?
+~ Audition de l’enfant : quels contextes à risque ?
+
+@ r61-suiv-n3-aud1
+= Enfant : situations à risque de trouble auditif ? ⇒ Infection congénitale à CMV ; Méningite bactérienne ; Antécédent familial de surdité ; Traitement par aminosides
+~ Trouble auditif de l’enfant : quels terrains ?
+~ Quels enfants adresser pour un contrôle de l’audition ?
+
+@ r61-ssan-a-inc1
+= Installation en zone sous-dense : leviers incitatifs ? ⇒ Contrat d’engagement de service public ; Aides conventionnelles ; Exonérations fiscales
+~ Désert médical : comment attirer des médecins ?
+~ Zone sous-dense : quelles aides à l’installation ?
+
+@ r61-ssan-incitations
+= Mesures incitatives à l’installation en zone sous-dense ? ⇒ Contrat d’engagement de service public ; Aides conventionnelles à l’installation ; Maisons de santé pluriprofessionnelles ; Assistants médicaux
+~ Quelles aides pour s’installer là où les médecins manquent ?
+~ Zones sous-dotées : quels dispositifs encouragent l’installation ?
+
+@ lot-006-02
+= Dispositifs favorisant le travail en équipe pluriprofessionnelle en ville ? ⇒ Maison de santé pluriprofessionnelle ; CPTS ; Dispositif d’appui à la coordination ; Messagerie sécurisée de santé
+~ Travailler à plusieurs en ville : par quels dispositifs ?
+~ Équipe de soins primaires : quels cadres ?
+
+@ r61-rfoet-y2-rub1
+= Rubéole congénitale : atteintes ? ⇒ Cataracte ; Surdité ; Persistance du canal artériel
+~ Fœtus atteint de rubéole : quelles lésions ?
+~ Que provoque la rubéole chez l’embryon ?
+
+@ r61-cg-htag-bilan
+= Bilan maternel d’une HTA gravidique ? ⇒ Plaquettes ; Transaminases ; Protéinurie des 24 heures ; Créatinine
+~ Enceinte hypertendue : que doser chez la mère ?
+~ HTA de la grossesse : quelles analyses maternelles ?
+
+@ r61-cg-htag-bilan-f
+= Bilan fœtal d’une HTA gravidique ? ⇒ Biométries fœtales ; Doppler ombilical ; Rythme cardiaque fœtal
+~ HTA de la grossesse : comment évaluer le fœtus ?
+~ Mère hypertendue : quels examens fœtaux ?
+
+@ r61-pub-bilan-precoce
+= Quels examens prescrire devant une puberté précoce avérée ? ⇒ Radiographie de la main et du poignet gauches ; Test de stimulation à la LHRH ; Estradiol ou testostérone ; Échographie pelvienne chez la fille
+~ Puberté précoce confirmée : quel bilan ?
+~ Seins à 6 ans, poussée de croissance : quels examens ?
+
+@ r61-ampx-preservation-indications
+= Indications de préservation de la fertilité ? ⇒ Chimiothérapie gonadotoxique ; Radiothérapie pelvienne ; Chirurgie ovarienne itérative ; Autoconservation sans raison médicale
+~ Congeler ses gamètes : dans quels cas ?
+~ Quand proposer une préservation de la fertilité ?
+
+@ r61-qs-c-ris1
+= Événements indésirables graves liés aux soins : trois grandes causes ? ⇒ Médicaments ; Actes invasifs ; Infections associées aux soins
+~ À quoi sont dus la plupart des EIG ?
+~ Accidents graves de soins : quels trois domaines ?
+
+@ r61-qs-trois-causes
+= Trois grandes causes d’EIG liés aux soins (ENEIS) ? ⇒ Actes invasifs et chirurgie ; Produits de santé ; Infections associées aux soins
+~ ENEIS : quelles sont les principales sources d’EIG ?
+~ Quels trois domaines génèrent les événements graves de soins ?
+
+@ lot-044-09
+= Complications des kystes ovariens ? ⇒ Torsion d’annexe ; Hémorragie intrakystique ; Rupture ; Compression vésicale
+~ Kyste de l’ovaire : que peut-il arriver ?
+~ Kyste ovarien : quels accidents évolutifs ?
+
+@ r61-iug-u2-pna1
+= Pyélonéphrite aiguë gravidique : examens du bilan initial ? ⇒ ECBU avant antibiotique ; Hémocultures ; NFS, CRP, créatinine avec ionogramme ; Échographie des voies urinaires
+~ Enceinte avec fièvre et douleur lombaire : quels examens ?
+~ PNA de la grossesse : que demander à l’arrivée ?
+
+@ r61-suiv-e3-vis1
+= Nourrisson : signes d’alerte visuelle ? ⇒ Leucocorie ; Nystagmus ; Strabisme persistant après 4 mois
+~ Bébé qui voit mal : quels signes ?
+~ Vision du nourrisson : qu’est-ce qui doit alerter ?
+
+@ r61-rais-e3-log1
+= Choix d’un traitement : éléments de la balance bénéfice-risque ? ⇒ Efficacité sur un critère clinique ; Effets indésirables ; Interactions médicamenteuses
+~ Bénéfice et risque : que mettre dans la balance ?
+~ Choisir un traitement : que faut-il peser ?
+
+@ r61-cg-e3-anti1
+= Grossesse : antihypertenseurs contre-indiqués ? ⇒ IEC ; Antagonistes des récepteurs de l’angiotensine II ; Aliskiren
+~ Enceinte hypertendue : quels médicaments proscrire ?
+~ Quels antihypertenseurs sont toxiques pour le fœtus ?
+
+@ r61-ethi-e3-prot1
+= Demande de tutelle : pièces nécessaires ? ⇒ Requête au juge ; Certificat d’un médecin inscrit sur la liste ; Audition de la personne
+~ Ouvrir une tutelle : quels documents ?
+~ Dossier de protection juridique : que faut-il joindre ?
+
+@ lot-019-06
+= Loi de financement de la Sécurité sociale : vrais énoncés ? ⇒ Votée chaque année par le Parlement ; Fixe l’ONDAM ; Prévoit les recettes
+~ LFSS : que sait-on de cette loi ?
+~ Budget de la Sécurité sociale : quelles affirmations sont exactes ?
+
+@ r61-qs-e3-iqss1
+= Indicateurs de qualité et sécurité des soins : usages ? ⇒ Pilotage interne ; Diffusion publique ; Financement à la qualité
+~ À quoi servent les IQSS ?
+~ Mesurer la qualité d’un hôpital : pour quoi faire ?
+
+@ r61-ssan-i-css2
+= Mesures rendant la complémentaire santé plus accessible ? ⇒ Complémentaire santé solidaire ; Complémentaire d’entreprise généralisée
+~ Complémentaire santé : comment en faciliter l’accès ?
+~ Payer moins cher sa mutuelle : quels dispositifs ?
+
+@ r61-rech-a-pub2
+= Journal scientifique douteux : indices ? ⇒ Comité éditorial fictif ; Absence d’indexation ; Nom imitant une revue connue
+~ Revue prédatrice : à quoi la reconnaître ?
+~ Quels signes trahissent une revue peu sérieuse ?
+
+@ r61-ampx-i-def2
+= AMP : activités incluses ? ⇒ Insémination artificielle ; Fécondation in vitro ; Conservation des gamètes ; Conservation des tissus germinaux
+~ Que regroupe l’AMP ?
+~ Quels actes relèvent de l’AMP ?
+
+@ r61-pub-courbe-precoce
+= Sur une courbe de croissance, quels éléments évoquent une puberté précoce ? ⇒ Accélération de la vitesse de croissance ; Franchissement de couloirs vers le haut ; Âge osseux avancé de plus de 2 ans ; Risque de taille adulte réduite
+~ Puberté précoce : que montre la courbe de croissance ?
+~ Courbe de taille : quand craindre une puberté précoce ?
+
+@ r61-pub-l-the1
+= Prémature thélarche isolée : caractéristiques ? ⇒ Avant 2-3 ans le plus souvent ; Vitesse de croissance normale ; Stabilisation spontanée
+~ Seins isolés de la petite fille : quels traits ?
+~ Prémature thélarche : comment évolue-t-elle ?
+
+@ lot-001-06
+= Facteurs influençant l’information délivrée au patient ? ⇒ Souhait du patient de savoir ; État émotionnel ; Niveau de littératie ; Émotions du médecin
+~ Informer un patient : qu’est-ce qui modifie l’échange ?
+~ Information du malade : de quoi dépend-elle ?
+
+@ r61-rmm-e3-info1
+= Information du patient : obstacles à la compréhension ? ⇒ Sidération après une annonce ; Faible littératie en santé ; Jargon médical
+~ Pourquoi un patient ne comprend-il pas ce qu’on lui dit ?
+~ Information médicale mal comprise : quelles raisons ?
+
+@ r61-rfoet-hsv
+= Quelles mesures préviennent l’herpès néonatal ? ⇒ Valaciclovir à partir de 36 SA si herpès récurrent ; Césarienne si primo-infection récente ; Éviter les électrodes de scalp ; Prélèvement PCR des lésions à l’entrée en travail
+~ Mère porteuse d’herpès : comment protéger le nouveau-né ?
+~ Herpès néonatal : comment l’éviter ?
+
+@ r61-rmm-a-acp2
+= Approche centrée sur le patient : dimensions explorées ? ⇒ Émotions ; Attentes ; Retentissement de la maladie
+~ Approche centrée sur le patient : que demander ?
+~ Perspective du patient : que faut-il explorer ?
+
+@ r61-rmm-i-em2
+= Entretien motivationnel : indications ? ⇒ Addictions ; Maladies chroniques ; Observance thérapeutique
+~ Entretien motivationnel : pour quels problèmes ?
+~ Quand utiliser l’entretien motivationnel ?
+
+@ r61-rmm-l-def1
+= Annonce : mécanismes de défense du soignant ? ⇒ Fausse réassurance ; Fuite en avant ; Rationalisation
+~ Annonce difficile : comment le soignant se protège-t-il ?
+~ Mauvaise nouvelle : quelles défenses chez le médecin ?
+
+@ r61-scrot-o-tor1
+= Suspicion de torsion testiculaire : conduite ? ⇒ Exploration chirurgicale immédiate ; Orchidopexie bilatérale
+~ Testicule brutalement douloureux et ascensionné : que faire ?
+~ Torsion testiculaire probable : quelles mesures ?
+
+@ r61-rfoet-addicto-long
+= Quelles conséquences à long terme chez les enfants exposés in utero aux substances ? ⇒ Troubles neurodéveloppementaux ; Troubles de l’attention ; Difficultés scolaires ; Risque accru de carences de soins
+~ Drogues pendant la grossesse : quelles suites pour l’enfant ?
+~ Enfant exposé in utero à des toxiques : quel avenir ?
+
+@ r61-ampx-k3-pres1
+= Préservation de la fertilité : indications ? ⇒ Chimiothérapie gonadotoxique ; Syndrome de Turner ; Transition de genre
+~ Quand mettre des gamètes en réserve ?
+~ Fertilité menacée : quelles situations font conserver des gamètes ?
+
+@ r61-ampx-n3-pres1
+= Situations justifiant une préservation de la fertilité ? ⇒ Chimiothérapie gonadotoxique ; Prémutation FMR1 ; Greffe de moelle pour drépanocytose ; Endométriose sévère
+~ Quelles patientes adresser pour préserver leur fertilité ?
+~ Risque d’infertilité : quand congeler ovocytes ou tissu ovarien ?
+
+@ r61-pub-bilan-retard
+= Quels examens de première intention devant un retard pubertaire ? ⇒ LH et FSH ; Estradiol ou testostérone ; Âge osseux ; Anticorps anti-transglutaminase
+~ Pas de puberté à 14 ans : que demander ?
+~ Retard pubertaire : par quels examens commencer ?
+
+@ r61-pub-y2-bio1
+= Retard pubertaire : bilan initial ? ⇒ Âge osseux ; LH et FSH ; Sérologie de maladie cœliaque
+~ Puberté qui tarde : quels premiers examens ?
+~ Adolescent impubère : quel bilan de départ ?
+
+@ r61-qs-iso-fdr
+= Facteurs de risque d’infection du site opératoire ? ⇒ Diabète déséquilibré ; Tabagisme ; Chirurgie contaminée ; Durée opératoire prolongée
+~ Infection après chirurgie : qui est à risque ?
+~ ISO : qu’est-ce qui l’augmente ?
+
+@ r61-ssan-k3-eur1
+= Systèmes de santé en Europe : orientations communes ? ⇒ Recentrage sur les soins primaires ; Virage ambulatoire ; Développement de la prévention
+~ Pays européens : vers quoi évoluent leurs systèmes de santé ?
+~ Réformes de santé en Europe : quels traits communs ?
+
+@ lot-019-04
+= Sources de financement de la protection sociale ? ⇒ Cotisations sociales ; CSG ; Taxes sur le tabac
+~ Protection sociale : d’où vient l’argent ?
+~ Qu’est-ce qui finance la protection sociale ?
+
+@ r61-mrar-a-org1
+= Maladies rares : organisation en France ? ⇒ Centres de référence ; Plans nationaux depuis 2005 ; Réseaux européens de référence
+~ Maladies rares : quels dispositifs en France ?
+~ Comment la France organise-t-elle les soins des maladies rares ?
+
+@ r61-rais-a-csa1
+= Controverse en santé : particularités ? ⇒ Enjeux vitaux individuels ; Conflits d’intérêts réels ; Rôle actif des patients
+~ Débat public en santé : qu’a-t-il de particulier ?
+~ Controverses sanitaires : quels traits les distinguent ?
+
+@ lot-040-03
+= Quels mécanismes expliquent la chronicisation d’une douleur pelvienne ? ⇒ Sensibilisation centrale ; Convergence viscéro-viscérale ; Composante neuropathique ; Facteurs psychologiques
+~ Douleur pelvienne : pourquoi devient-elle chronique ?
+~ Pelvis douloureux depuis des mois : quels mécanismes ?
+
+@ r61-rais-l-si1
+= Système d’information de santé : exigences ? ⇒ Hébergement agréé des données ; Traçabilité des accès ; Terminologies communes
+~ Données de santé : quelles règles pour le logiciel ?
+~ Dossier informatisé : quelles exigences ?
+
+@ r61-ivg-y2-rec1
+= IVG : prévenir une récidive ? ⇒ Contraception efficace dès l’IVG ; Repérage des violences ; Dépistage des IST
+~ Après une IVG, comment éviter une nouvelle grossesse non voulue ?
+~ Consultation d’IVG : quelles actions de prévention ?
+
+@ r61-qs-ilc-diag
+= Critères de bactériémie liée au cathéter veineux central ? ⇒ Culture du cathéter ≥ 10³ UFC/mL au même germe ; Délai différentiel de positivité ≥ 2 heures ; Pus à l’émergence au même germe
+~ Infection de voie centrale : comment la prouver ?
+~ Bactériémie sur cathéter : quels critères microbiologiques ?
+
+@ r61-iug-pna-ttt
+= Traitement de la pyélonéphrite aiguë gravidique ? ⇒ Céfotaxime ou ceftriaxone en probabiliste ; Aminoside si signes de gravité ; Relais selon l’antibiogramme ; Durée totale de 10 à 14 jours
+~ Enceinte avec pyélonéphrite : que prescrire ?
+~ PNA de la grossesse : quel traitement ?
+
+@ r61-cg-l-hta1
+= HTA gravidique ambulatoire : signes d’alerte à surveiller ? ⇒ Mouvements actifs fœtaux ; Barre épigastrique ; Rythme cardiaque fœtal
+~ Enceinte hypertendue suivie à domicile : que surveiller ?
+~ HTA de la grossesse en ambulatoire : quels éléments suivre ?
+
+@ r61-cyme-a-csq1
+= Anovulation chronique : conséquences ? ⇒ Hyperplasie endométriale ; Carence martiale ; Infertilité
+~ Ne pas ovuler pendant des mois : quelles conséquences ?
+~ Anovulation qui dure : que craindre ?
+
+@ r61-cyme-a-csq2
+= Hypoestrogénie prolongée : risques ? ⇒ Ostéoporose ; Risque cardiovasculaire ; Troubles sexuels
+~ Manque d’estrogènes prolongé : quels dangers ?
+~ Carence estrogénique : quelles conséquences ?
+
+@ r61-cyme-d3-span1
+= Spanioménorrhée : causes possibles ? ⇒ Hyperprolactinémie ; Hyperplasie congénitale des surrénales non classique ; Dysthyroïdie
+~ Cycles trop longs : quelles causes ?
+~ Règles espacées de plus de 45 jours : à quoi penser ?
+
+@ r61-valp-i-ebm1
+= Médecine fondée sur les preuves : piliers ? ⇒ Données de la recherche ; Expérience du praticien ; Préférences du patient
+~ EBM : sur quoi repose-t-elle ?
+~ Décision fondée sur les preuves : quels éléments croiser ?
+
+@ r61-corp-clinique
+= Respect du corps du patient lors de l’examen clinique ? ⇒ Expliquer chaque geste ; Recueillir le consentement ; Respecter la pudeur
+~ Examiner un patient avec respect : comment ?
+~ Examen physique : quelles attitudes respectueuses ?
+
+@ r61-corp-dimensions
+= Dimensions sociales et culturelles du corps ? ⇒ Normes esthétiques ; Pratiques alimentaires ; Normes de genre
+~ Corps : quelles influences de la société ?
+~ Culture et corps : quels aspects ?
+
+@ r61-suiv-audi-risque
+= Facteurs de risque de surdité chez l’enfant ? ⇒ CMV congénital ; Méningite à pneumocoque ; Traitement par aminoside ; Surdité chez un parent
+~ Quels enfants surveiller pour une surdité ?
+~ Audition menacée : quels facteurs chez l’enfant ?
+
+@ r61-ssan-i-def1
+= Système de santé (OMS) : objectifs ? ⇒ Améliorer la santé ; Contribution financière équitable ; Répondre aux attentes légitimes
+~ OMS : que vise un système de santé ?
+~ Un système de santé : dans quels buts ?
+
+@ r61-rfoet-l-rh1
+= Femme RhD négative non immunisée : situations d’injection d’immunoglobulines anti-D ? ⇒ Fausse couche ; Grossesse extra-utérine ; Prophylaxie à 28 SA
+~ Enceinte RhD négative : quand injecter les anti-D ?
+~ Anti-D : quelles indications ?
+
+@ r61-resp-l-sys1
+= Culture positive de l’erreur : principes ? ⇒ L’erreur est humaine ; Causes surtout organisationnelles ; Sanction des violations délibérées
+~ Erreur médicale : quels principes pour en tirer profit ?
+~ Culture juste de l’erreur : quelles idées ?
+
+@ lot-037-12
+= Facteurs de risque de récidive d’IVG ? ⇒ Jeune âge ; Précarité ; Violences conjugales ; Contraception inadaptée après l’IVG
+~ Quelles femmes risquent plusieurs IVG ?
+~ Nouvelle IVG : quels facteurs l’expliquent ?
+
+@ r61-ivg-i-rec2
+= IVG répétées : facteurs de risque ? ⇒ Jeune âge au premier recours ; Difficultés d’accès aux soins ; Violences subies
+~ Recours répété à l’IVG : quels facteurs ?
+~ Plusieurs IVG : quelles situations à repérer ?
+
+@ r61-rfoet-tabac-physio
+= Par quels mécanismes le tabac nuit-il au fœtus ? ⇒ Fixation du CO sur l’hémoglobine ; Vasoconstriction utéroplacentaire ; Hypoxie fœtale chronique ; Altération de la placentation
+~ Mère fumeuse : comment le fœtus souffre-t-il ?
+~ Tabac et grossesse : quels mécanismes fœtaux ?
+
+@ edn-044-05-v54
+= Complications des fibromes utérins ? ⇒ Anémie ferriprive ; Nécrobiose aseptique ; Torsion d’un fibrome pédiculé ; Hydronéphrose
+~ Fibrome utérin : que peut-il causer ?
+~ Myome utérin : quelles complications ?
+
+@ r61-ampx-complications
+= Complications des techniques d’AMP ? ⇒ Syndrome d’hyperstimulation ovarienne ; Grossesse multiple ; Grossesse extra-utérine ; Hémorragie après ponction
+~ AMP : quels risques ?
+~ Fécondation in vitro : que craindre ?
+
+@ r61-acch-l-ctr2
+= Méthode de l’allaitement maternel et de l’aménorrhée : conditions ? ⇒ Allaitement exclusif ; Aménorrhée persistante ; Moins de 6 mois post-partum
+~ Allaiter comme contraception : à quelles conditions ?
+~ MAMA : quels critères d’efficacité ?
+
+@ r61-suiv-i-sco1
+= Scoliose congénitale : malformations à rechercher ? ⇒ Cardiaques ; Rénales ; Médullaires
+~ Scoliose présente à la naissance : quels organes explorer ?
+~ Vertèbre malformée : quelles malformations associées ?
+
+@ r61-suiv-scol-malf
+= Radiographie d’une scoliose malformative : anomalies attendues ? ⇒ Hémivertèbre ; Barre d’union ; Bloc vertébral
+~ Scoliose malformative : que voit-on sur les clichés ?
+~ Vertèbres mal formées : quels aspects radiologiques ?
+
+@ r61-rais-a-inf1
+= Bases d’information fiables pour décider ? ⇒ Recommandations de bonne pratique ; Résumés des caractéristiques du produit ; Méta-analyses
+~ Décider avec des données sûres : quelles sources ?
+~ Où trouver des preuves solides pour décider ?
+
+@ r61-rais-l-the2
+= Objectifs possibles d’un traitement ? ⇒ Prévenir ; Soulager ; Retarder l’évolution
+~ Traiter : dans quels buts possibles ?
+~ À quoi peut viser une thérapeutique ?
+
+@ lot-009-12
+= Procédure d’ouverture d’une curatelle ou tutelle : éléments exacts ? ⇒ Certificat d’un médecin inscrit sur la liste du procureur ; Décision du juge des contentieux de la protection ; Audition de la personne par le juge
+~ Ouvrir une curatelle ou une tutelle : comment ?
+~ Protection juridique : quelles étapes sont exactes ?
+
+@ r61-ethi-x2-tut1
+= Demande de mesure de protection : pièces ? ⇒ Certificat d’un médecin inscrit sur la liste du procureur ; Avis du médecin traitant joint ; Audition de la personne
+~ Protection juridique : que contient la demande ?
+~ Quels documents envoyer au juge des tutelles ?
+
+@ r61-gn-a-frg1
+= Grossesse : facteurs de risque professionnels ? ⇒ Station debout prolongée ; Travail de nuit ; Exposition aux toxiques
+~ Travail et grossesse : quels facteurs de risque ?
+~ Enceinte qui travaille : quelles conditions dangereuses ?
+
+@ r61-gn-e3-pro1
+= Grossesse : expositions professionnelles à risque ? ⇒ Station debout prolongée ; Solvants organiques ; Travail en crèche
+~ Quels métiers ou produits menacent une grossesse ?
+~ Enceinte au travail : quelles expositions éviter ?
+
+@ r61-gn-y2-cmv1
+= Grossesse : expositions professionnelles à risque infectieux ? ⇒ Crèche ; École maternelle ; Soignante
+~ Enceinte : où risque-t-on une infection au travail ?
+~ Quels métiers exposent une femme enceinte aux infections ?
+
+@ r61-ethi-l-cor1
+= Corps humain (Code civil) : principes ? ⇒ Pas de droit patrimonial ; Gratuité du don ; Anonymat du don
+~ Que dit le Code civil sur le corps ?
+~ Corps humain : quelles règles juridiques ?
+
+@ lot-005-12
+= Facteurs favorisant une plainte après un accident médical ? ⇒ Absence d’annonce du dommage ; Défaut d’information préalable ; Sentiment d’abandon ; Gravité du dommage
+~ Accident médical : pourquoi porte-t-on plainte ?
+~ Patient qui attaque son médecin : quelles raisons ?
+
+@ r61-resp-c-con1
+= Accident médical : motifs qui poussent au contentieux ? ⇒ Dissimulation perçue ; Besoin de comprendre ; Éviter la récidive
+~ Accident de soins : qu’est-ce qui mène au procès ?
+~ Pourquoi un patient lésé va-t-il en justice ?
+
+@ r61-qs-i-iqss1
+= IQSS : usages ? ⇒ Pilotage interne ; Information du public ; Incitation financière
+~ IQSS : pour quoi faire ?
+~ Que fait-on des indicateurs de qualité hospitaliers ?
+
+@ r61-qs-iqss
+= Exemples d’indicateurs nationaux de qualité et sécurité des soins ? ⇒ Consommation de solutions hydro-alcooliques ; Qualité de la lettre de liaison ; Satisfaction des patients
+~ IQSS : que mesurent-ils ?
+~ Qualité à l’hôpital : quels indicateurs nationaux ?
+
+@ r61-rfoet-vaginose-risque
+= À quoi expose une vaginose bactérienne pendant la grossesse ? ⇒ Accouchement prématuré ; Rupture prématurée des membranes ; Fausse couche tardive ; Endométrite du post-partum
+~ Vaginose chez une femme enceinte : quels risques ?
+~ Vaginose et grossesse : que craindre ?
+
+@ r61-rais-a-con1
+= Controverse : caractéristiques ? ⇒ Acteurs aux positions opposées ; Espace public de discussion ; Clôture éventuelle
+~ Controverse publique : quels traits ?
+~ À quoi reconnaît-on une controverse ?
+
+@ r61-rais-controverse
+= Quelles caractéristiques définissent une controverse ? ⇒ Débat public et durable ; Connaissances incertaines ou valeurs divergentes ; Pluralité d’acteurs ; Enjeux sanitaires ou sociaux
+~ Qu’est-ce qu’une controverse ?
+~ Débat d’experts : quand parle-t-on de controverse ?
+
+@ r61-suiv-scol-img
+= Imagerie d’une scoliose : éléments justes ? ⇒ Rachis entier debout ; Face et profil ; Angle de Cobb d’au moins 10° ; IRM si signe neurologique
+~ Scoliose : comment la radiographier ?
+~ Clichés de scoliose : quelles règles ?
+
+@ r61-rmm-l-inf1
+= Information délivrée : facteurs qui l’influencent ? ⇒ Anxiété du patient ; Gravité de la maladie ; Mécanismes de défense du médecin
+~ Parler au malade : qu’est-ce qui influence l’information ?
+~ Information au patient : quels éléments la modifient ?
+
+@ lot-018-03
+= Enjeux éthiques de la santé numérique ? ⇒ Confidentialité des données ; Fracture numérique ; Garantie humaine des algorithmes
+~ E-santé : quelles questions éthiques ?
+~ Numérique en santé : quels principes éthiques en jeu ?
+
+@ r61-rfoet-a-sev1
+= Sevrage néonatal aux opioïdes : prise en charge initiale ? ⇒ Environnement calme ; Peau à peau ; Allaitement encouragé
+~ Nouveau-né en sevrage d’opioïdes : que faire d’abord ?
+~ Bébé de mère sous méthadone, trémulant : quels premiers soins ?
+
+@ r61-endm-l-phy2
+= Endométriose : facteurs favorisants ? ⇒ Ménarche précoce ; Cycles courts ; Règles abondantes
+~ Endométriose : qui est à risque ?
+~ Quelles caractéristiques des règles favorisent l’endométriose ?
+
+@ r61-rfoet-r-med1
+= Médicaments tératogènes majeurs ? ⇒ Valproate ; Isotrétinoïne ; Mycophénolate ; Topiramate
+~ Quels médicaments bannir d’abord avant une grossesse ?
+~ Malformations fœtales : quels médicaments en tête ?
+
+@ r61-rfoet-a-add2
+= Exposition in utero : substances à risque neurodéveloppemental ? ⇒ Alcool ; Cannabis ; Opioïdes
+~ Quelles drogues perturbent le cerveau du fœtus ?
+~ Cerveau fœtal : quelles substances le menacent ?
+
+@ r61-pub-a-pp1
+= Puberté précoce périphérique : étiologies ? ⇒ Kyste ovarien autonome ; Mutation activatrice de GNAS ; Déficit en 21-hydroxylase
+~ Puberté précoce indépendante des gonadotrophines : quelles causes ?
+~ Puberté précoce avec LH freinée : à quoi penser ?
+
+@ r61-mrar-t-evoq1
+= Signes évocateurs d’une maladie rare ? ⇒ Atteinte multisystémique ; Histoire familiale ; Symptômes inhabituels
+~ Quand penser à une maladie rare ?
+~ Quels éléments font suspecter une maladie rare ?
+
+@ r61-mrar-t-ville1
+= Maladie rare : rôle du médecin traitant ? ⇒ Demander l’ALD ; Suivre le PNDS ; Remettre la carte d’urgence
+~ Patient avec maladie rare : que fait son médecin traitant ?
+~ Suivre une maladie rare en ville : quelles tâches ?
+
+@ r61-cyme-o-spa1
+= Spanioménorrhée : causes ? ⇒ SOPK ; Bloc en 21-hydroxylase non classique ; Aménorrhée hypothalamique fonctionnelle ; Insuffisance ovarienne débutante
+~ Règles trop espacées : quelles causes ?
+~ Cycles longs : quelles maladies chercher ?
+
+@ r61-cyme-l-spm2
+= Syndrome prémenstruel : traitements efficaces ? ⇒ Inhibiteurs de recapture de la sérotonine ; Contraception bloquant l’ovulation ; Agonistes de la GnRH
+~ Syndrome prémenstruel : que prescrire ?
+~ Soulager un SPM sévère : par quoi ?
+
+@ r61-qs-a-iso1
+= Opéré à risque d’infection de site : facteurs liés au terrain ? ⇒ Score ASA élevé ; Séjour préopératoire long ; Âges extrêmes
+~ ISO : quels éléments du patient augmentent le risque ?
+~ Quels opérés s’infectent le plus ?
+
+@ r61-qs-a-iso2
+= Score NNIS : composantes ? ⇒ Score ASA ; Classe d’Altemeier ; Durée opératoire
+~ NNIS : que prend-on en compte ?
+~ Quels trois éléments composent le score NNIS ?
+
+@ r61-ssan-c-rec1
+= Hausse du recours aux soins : causes ? ⇒ Vieillissement ; Maladies chroniques ; Progrès techniques
+~ Pourquoi consomme-t-on plus de soins ?
+~ Demande de soins en hausse : quelles raisons ?
+
+@ r61-ssan-orientations
+= Orientations communes des systèmes de santé européens ? ⇒ Recentrage sur les soins primaires ; Virage ambulatoire ; Coordination des parcours ; Maîtrise des dépenses
+~ Systèmes de santé européens : quelles évolutions partagées ?
+~ En Europe, vers où vont les politiques de santé ?
+
+@ r61-secu-a-pre2
+= Prestations en espèces de l’assurance maladie ? ⇒ Indemnités journalières maladie ; Indemnités de maternité ; Pension d’invalidité
+~ Assurance maladie : quels revenus de remplacement verse-t-elle ?
+~ Prestations en espèces : lesquelles citer ?
+
+@ r61-ethi-a-pro2
+= Mesure de protection des majeurs : principes ? ⇒ Nécessité ; Subsidiarité ; Proportionnalité
+~ Curatelle, tutelle : quels principes les encadrent ?
+~ Protéger un majeur : selon quels principes légaux ?
+
+@ r61-cg-i-hta1
+= HTA gravidique : bilan maternel ? ⇒ Protéinurie ; Plaquettes et hémostase ; Transaminases ; Haptoglobine
+~ Enceinte hypertendue : quelles analyses ?
+~ HTA gravidique : que surveiller dans le sang et l’urine ?
+
+@ lot-031-12
+= Techniques de poussée et de dégagement : vrais énoncés ? ⇒ Poussée à dilatation complète ; Poussée glotte ouverte possible ; Dégagement lent de la tête ; Épaule antérieure dégagée en premier
+~ Accouchement : quelles règles pour la poussée et le dégagement ?
+~ Phase d’expulsion : que faut-il savoir ?
+
+@ r61-acch-i-pou2
+= Techniques de poussée ? ⇒ Inspiration bloquée ; Expiration freinée
+~ Pousser à l’accouchement : quelles façons ?
+~ Efforts expulsifs : quels modes respiratoires ?
+
+@ r61-cg-l-hta3
+= Prééclampsie : facteurs de risque ? ⇒ Primiparité ; Grossesse multiple ; Maladie auto-immune
+~ Prééclampsie : quelles femmes risquent d’en faire ?
+~ Qui développe une prééclampsie ?
+
+@ r61-pub-l-pp1
+= Fille de {5-7} ans, S3 et pilosité pubienne : bilan initial ? ⇒ Âge osseux ; Test LHRH ; Échographie pelvienne
+~ Fille pubère avant 8 ans : quels examens ?
+~ Fillette pubère trop tôt : que demander ?
+
+@ r61-ssan-a-cnam1
+= Caisse nationale de l’assurance maladie : rôles ? ⇒ Gère la branche maladie ; Négocie les conventions ; Pilote le réseau des CPAM
+~ CNAM : à quoi sert-elle ?
+~ Que fait la Caisse nationale de l’assurance maladie ?
+
+@ r61-corp-l-dim2
+= Stigmatisation du poids en soins : conséquences ? ⇒ Retard diagnostique ; Renoncement aux soins ; Symptômes attribués au poids
+~ Patient obèse jugé par ses soignants : quelles conséquences ?
+~ Grossophobie médicale : quels effets sur la santé ?
+
+@ r61-resp-m-alea1
+= Aléa thérapeutique : critères de gravité pour l’ONIAM ? ⇒ Atteinte permanente > 24 % ; Gêne temporaire ≥ 50 % sur 6 mois ; Inaptitude professionnelle définitive
+~ ONIAM : à partir de quelle gravité indemnise-t-il ?
+~ Aléa thérapeutique : quels seuils ouvrent l’indemnisation ?
+
+@ r61-ampx-bilan
+= Examens minimaux du couple avant une AMP ? ⇒ Spermogramme ; Sérologies VIH, VHB, VHC, syphilis ; Évaluation de la réserve ovarienne ; Exploration tubaire
+~ Couple candidat à l’AMP : quels examens ?
+~ Avant une AMP, quel bilan minimal ?
+
+@ lot-017-06
+= Dimensions de l’évaluation d’un projet de télémédecine ? ⇒ Impact clinique ; Efficience économique ; Satisfaction des patients ; Sécurité des données
+~ Projet de télémédecine : que faut-il évaluer ?
+~ Juger une télémédecine : sur quels critères ?
+
+@ lot-018-08
+= Implications de l’auto-mesure connectée ? ⇒ Autonomisation du patient ; Fiabilité variable des objets ; Risque d’anxiété
+~ Objets connectés de santé : quels effets pour le patient ?
+~ Se mesurer soi-même par objet connecté : quelles conséquences ?
+
+@ r61-rfoet-c-tab1
+= Tabac pendant la grossesse : mécanismes toxiques ? ⇒ Carboxyhémoglobine ; Vasoconstriction placentaire ; Transport tubaire altéré
+~ Fumer enceinte : que se passe-t-il pour le placenta ?
+~ Tabagisme maternel : quels effets toxiques sur les échanges ?
+
+@ r61-tpel-l-fib2
+= Nécrobiose aseptique d’un fibrome : signes ? ⇒ Douleur pelvienne aiguë ; Fièvre modérée ; Augmentation du volume utérin
+~ Fibrome qui se nécrose : quels signes ?
+~ Nécrobiose aseptique : comment se révèle-t-elle ?
+
+@ r61-ampx-o-pre1
+= Préservation de la fertilité à proposer avant ? ⇒ Chimiothérapie gonadotoxique ; Irradiation corporelle totale ; Greffe de cellules souches
+~ Avant quels traitements préserver la fertilité ?
+~ Quels traitements menacent la fertilité ?
+
+@ r61-pub-l-ret1
+= Retard pubertaire : bilan ? ⇒ LH et FSH ; Caryotype si gonadotrophines élevées ; Bilan de maladie chronique
+~ Adolescent sans puberté : quels examens ?
+~ Puberté absente : quel bilan ?
+
+@ r61-rfoet-a-lis1
+= Fièvre pendant la grossesse : examens pour la listériose ? ⇒ Hémocultures ; Rythme cardiaque fœtal ; Prélèvement vaginal
+~ Enceinte fébrile : comment chercher une listériose ?
+~ Listériose de la grossesse : quels prélèvements et examens ?
+
+@ r61-ssan-a-nat2
+= Haute Autorité de santé : missions ? ⇒ Recommandations de bonne pratique ; Évaluation des médicaments ; Certification des établissements
+~ À quoi sert la HAS ?
+~ Que fait la Haute Autorité de santé ?
+
+@ r61-ssan-a-off2
+= Offre médico-sociale : exemples ? ⇒ EHPAD ; Services de soins infirmiers à domicile ; Établissements pour handicapés
+~ Médico-social : quelles structures citer ?
+~ Quels services relèvent du secteur médico-social ?
+
+@ r61-ssan-offre
+= Trois composantes de l’offre de soins en France ? ⇒ Soins ambulatoires de ville ; Établissements de santé ; Secteur médico-social
+~ Offre de soins : quels trois piliers ?
+~ De quoi se compose l’offre de soins française ?
+
+@ r61-rfoet-a-vag2
+= Vaginose bactérienne : germes en cause ? ⇒ Gardnerella vaginalis ; Anaérobies
+~ Vaginose : quelles bactéries prolifèrent ?
+~ Flore vaginale déséquilibrée : quels germes de vaginose ?
+
+@ edn-002-08-v58
+= Missions de l’Ordre des médecins ? ⇒ Tenue du tableau ; Juridiction disciplinaire ; Respect du Code de déontologie ; Conciliation
+~ Ordre des médecins : à quoi sert-il ?
+~ Que fait l’Ordre des médecins ?
+
+@ r61-valp-a-ord1
+= Conseil de l’Ordre : rôles disciplinaire et consultatif ? ⇒ Discipline ; Avis aux pouvoirs publics ; Tenue du tableau
+~ Conseil de l’Ordre : quelles fonctions ?
+~ Quels rôles joue le Conseil de l’Ordre ?
+
+@ r61-rfoet-e3-rh1
+= Femme RhD négative : situations justifiant des immunoglobulines anti-D ? ⇒ Fausse couche ; Amniocentèse ; Traumatisme abdominal
+~ RhD négative enceinte : quand protéger par anti-D ?
+~ Quels événements de grossesse imposent des anti-D ?
+
+@ r61-snum-c-eth1
+= Numérique en santé : risques éthiques et sociaux ? ⇒ Inégalités d’accès ; Exploitation commerciale des données ; Responsabilité en cas d’erreur
+~ E-santé : quels dangers pour l’équité et la vie privée ?
+~ Santé numérique : quelles dérives possibles ?
+
+@ r61-pub-e3-env1
+= Facteurs environnementaux influençant l’âge de la puberté ? ⇒ Obésité ; Sport intensif ; Perturbateurs endocriniens
+~ Puberté avancée ou retardée : quels facteurs de milieu ?
+~ Mode de vie : qu’est-ce qui modifie l’âge pubertaire ?
+
+@ r61-hgro-m-hta1
+= HTA gravidique : antihypertenseurs utilisables ? ⇒ Labétalol ; Nicardipine ; Méthyldopa
+~ Enceinte hypertendue : quels médicaments sont permis ?
+~ HTA de la grossesse : par quoi traiter ?
+
+@ r61-rais-l-dec1
+= Analyse décisionnelle : composantes ? ⇒ Probabilités des événements ; Utilités des issues ; Analyse de sensibilité
+~ Analyse de décision : de quoi se compose-t-elle ?
+~ Arbre de décision : quels éléments faut-il ?
+
+@ r61-tlms-l-eva1
+= Télémédecine : dimensions à évaluer ? ⇒ Qualité des soins ; Accès aux soins ; Hospitalisations évitées
+~ Télémédecine : que mesurer pour l’évaluer ?
+~ Une télémédecine est-elle utile ? Quels critères examiner ?
+
+@ r61-ampx-a-hso1
+= Syndrome d’hyperstimulation ovarienne : signes ? ⇒ Augmentation du volume ovarien ; Ascite ; Épanchement pleural
+~ Ovaires hyperstimulés : quels signes ?
+~ Stimulation ovarienne excessive : que voit-on ?
+
+@ r61-qs-a-prv2
+= IAS : sites les plus fréquents ? ⇒ Infections urinaires ; Pneumonies ; Infections du site opératoire
+~ Où siègent surtout les infections nosocomiales ?
+~ IAS : quelles localisations dominent ?
+
+@ r61-ssan-a-com1
+= Communes : missions sanitaires ? ⇒ Salubrité publique ; Qualité de l’eau distribuée ; Lutte contre les nuisances
+~ Santé : que fait la mairie ?
+~ Commune : quel rôle sanitaire ?
+
+@ r61-ampx-a-bil1
+= Bilan minimal féminin avant AMP ? ⇒ Compte des follicules antraux ; AMH ; Sérologies infectieuses
+~ Femme candidate à l’AMP : quels examens ?
+~ Avant une AMP, que demander chez la femme ?
+
+@ r61-rfoet-a-lim2
+= Listériose materno-fœtale : conséquences ? ⇒ Fausse couche ; Prématurité ; Infection néonatale grave
+~ Listériose de la femme enceinte : quels effets sur l’enfant ?
+~ Listeria et grossesse : que craindre pour le fœtus ?
+
+@ r61-snum-a-mes2
+= Suivi numérique utile : exemples validés ? ⇒ Capteur de glucose ; Automesure tensionnelle ; Télésurveillance de l’insuffisance cardiaque
+~ Quels suivis connectés ont fait leurs preuves ?
+~ Objets connectés : lesquels sont validés pour soigner ?
+
+@ r61-corp-a-ima1
+= Maladie chronique visible : répercussions sur le corps vécu ? ⇒ Atteinte de l’estime de soi ; Corps objet de surveillance ; Atteinte de l’identité
+~ Maladie qui se voit : quels effets sur le vécu du corps ?
+~ Corps marqué par la maladie : que ressent-on ?
+
+@ r61-corp-a-ima2
+= Altération de l’image du corps : soins de support possibles ? ⇒ Socio-esthétique ; Prothèses capillaires ; Soutien psychologique
+~ Image du corps abîmée : quelles aides ?
+~ Corps transformé par les traitements : quels soins de support ?
+
+@ r61-corp-maladie
+= Impacts de la maladie sur l’expérience du corps ? ⇒ Altération de l’image du corps ; Baisse de l’estime de soi ; Retentissement sur la sexualité
+~ Être malade : que devient le rapport au corps ?
+~ Maladie et corps vécu : quels changements ?
+
+@ r61-valp-a-ord2
+= Professions de santé dotées d’un ordre ? ⇒ Sages-femmes ; Chirurgiens-dentistes ; Pharmaciens
+~ Quelles professions de santé ont un ordre ?
+~ Ordre professionnel : pour quels soignants ?
+
+@ lot-006-04
+= Objectifs des protocoles pluriprofessionnels ? ⇒ Harmoniser les pratiques ; Clarifier les rôles ; Sécuriser la prise en charge ; S’appuyer sur les recommandations
+~ Protocole d’équipe en ville : à quoi sert-il ?
+~ Pourquoi rédiger un protocole pluriprofessionnel ?
+
+@ r61-rfoet-c-all2
+= Femme RhD négative : situations exposant à l’immunisation ? ⇒ Accouchement ; Fausse couche ; Traumatisme abdominal
+~ RhD négative : quand peut-elle s’immuniser ?
+~ Passage de sang fœtal : dans quelles circonstances ?
+
+@ r61-secp-a-pro1
+= Protocole pluriprofessionnel : caractéristiques ? ⇒ Élaboré par l’équipe ; Adapté au contexte local ; Situation fréquente
+~ Protocole pluriprofessionnel : à quoi le reconnaît-on ?
+~ Que doit être un protocole d’équipe ?
+
+@ r61-snum-e3-ia1
+= Intelligence artificielle en santé : limites ? ⇒ Biais des données d’apprentissage ; Opacité des décisions ; Validation clinique nécessaire
+~ IA en santé : quelles faiblesses ?
+~ Algorithme médical : de quoi se méfier ?
+
+@ r61-pub-a-fac1
+= Âge de la puberté : facteurs d’influence ? ⇒ Âge pubertaire des parents ; État nutritionnel ; Origine ethnique
+~ De quoi dépend l’âge de la puberté ?
+~ Puberté : qu’est-ce qui en fixe la date ?
+
+@ lot-018-10
+= Évaluer de façon critique un outil d’aide à la décision ? ⇒ Validation externe ; Population d’apprentissage comparable ; Impact clinique démontré
+~ Outil d’aide à la décision : comment le juger ?
+~ Algorithme diagnostique : que vérifier avant de s’y fier ?
+
+@ r61-snum-a-snds1
+= Système national des données de santé : sources ? ⇒ PMSI hospitalier ; Soins de ville remboursés ; Causes médicales de décès
+~ SNDS : que contient-il ?
+~ De quelles bases le SNDS est-il fait ?
+
+@ lot-018-05
+= Règles de protection des données de santé ? ⇒ Données sensibles selon le RGPD ; Hébergeur certifié HDS ; Droit d’accès du patient
+~ Données de santé : comment la loi les protège-t-elle ?
+~ Dossier médical : quelles règles de confidentialité numérique ?
+
+@ r61-snum-k3-outil1
+= Avant d’adopter un outil numérique en santé : éléments à vérifier ? ⇒ Conformité RGPD ; Marquage CE si dispositif médical ; Impact sur le temps médical
+~ Outil numérique : que vérifier avant de l’utiliser ?
+~ Application de santé : quels contrôles avant usage ?
+
+@ lot-018-01
+= Ressources numériques fiables pour la pratique clinique ? ⇒ Base de données publique des médicaments ; Recommandations de la HAS ; PubMed
+~ En ligne, où trouver une information médicale fiable ?
+~ Médecin : quels sites ou bases consulter ?
+
+@ lot-018-04
+= Effets du numérique sur l’organisation des soins ? ⇒ Développement de la télémédecine ; Nouveaux métiers ; Recherche sur entrepôts de données
+~ Numérique : que change-t-il dans l’organisation des soins ?
+~ Soins à l’ère numérique : quelles transformations ?
+
+@ r61-snum-c-imp1
+= Numérique et parcours de soins : changements apportés ? ⇒ Accès en déserts médicaux ; Coordination à distance ; Nouveaux métiers
+~ Numérique : que change-t-il dans le parcours du patient ?
+~ Parcours de soins : qu’apporte le numérique ?
+
+@ lot-018-07
+= Applications et limites de l’IA en santé ? ⇒ Aide à l’interprétation d’images ; Biais des données d’apprentissage ; Validation externe nécessaire
+~ IA médicale : que sait-elle faire et où échoue-t-elle ?
+~ IA en santé : quelles affirmations sont justes ?
+
+@ r61-snum-c-ia1
+= Intelligence artificielle en santé : applications ? ⇒ Prédiction de risque ; Traitement du langage ; Épidémiologie sur données massives
+~ À quoi sert l’IA en médecine ?
+~ IA en santé : pour quelles tâches ?
+
+@ lot-018-11
+= Points à vérifier avant d’adopter un outil numérique en cabinet ? ⇒ Conformité RGPD et HDS ; Interopérabilité avec le dossier ; Formation des utilisateurs
+~ Logiciel pour le cabinet : quels points vérifier ?
+~ Avant d’équiper son cabinet : quels critères numériques ?
+
+@ r61-snum-c-out1
+= Outil numérique au cabinet : critères avant adoption ? ⇒ Aspects juridiques ; Intégration au parcours ; Formation des utilisateurs
+~ Choisir un outil numérique : sur quels critères ?
+~ Nouvel outil numérique au cabinet : que considérer ?
+
+@ r61-qs-pc
+= Associe chaque infection au type de précautions complémentaires. ⇒ Contact, gouttelettes, air
+~ Air, contact ou gouttelettes : pour quelle infection ?
+~ Quel isolement pour chaque infection ?
+
+@ lot-020-20
+= Associe chaque mesure de fréquence à sa définition. ⇒ Prévalence : cas présents ; incidence : nouveaux cas ; taux : par personnes-temps
+~ Prévalence, risque, taux : que mesure chacun ?
+~ Reliez chaque indicateur de fréquence à ce qu’il compte.
+
+@ r61-rech-acteurs
+= Associe chaque acteur de la recherche clinique à son rôle. ⇒ Promoteur : responsable et finance ; investigateur : dirige l’étude sur site ; CPP : avis éthique
+~ Recherche clinique : qui fait quoi ?
+~ Quel rôle pour chaque acteur d’un essai ?
+
+@ r61-cg-fievre-orient
+= Associe chaque tableau fébrile à son diagnostic. ⇒ Pyélonéphrite, chorioamniotite, listériose, grippe
+~ Enceinte fébrile : quel diagnostic pour chaque tableau ?
+~ Fièvre et grossesse : reliez signes et cause.
+
+@ lot-031-05
+= Associez chaque terme à sa définition. ⇒ Accouchement eutocique → spontané sans difficulté
+~ Types d’accouchement : que signifie chaque terme ?
+~ Vocabulaire de l’accouchement : reliez mot et sens.
+
+@ r61-acch-e3-type1
+= Terme d’accouchement et définition : appariez. ⇒ Appariement
+~ Accouchement : que veut dire chaque mot ?
+~ Reliez chaque appellation d’accouchement à son sens.
+
+@ edn-003-01-v58
+= Associez chaque grade de recommandation HAS à son niveau de preuve. ⇒ Grade A → preuve scientifique établie
+~ Grades A, B, C de la HAS : quelles preuves ?
+~ À quel niveau de preuve renvoie chaque grade HAS ?
+
+@ lot-003-12
+= Associez chaque modèle de décision à sa description. ⇒ Décision partagée → échange d’informations et choix commun
+~ Modèles de décision médicale : comment décide-t-on dans chacun ?
+~ Paternaliste, partagé, informatif : que recouvre chaque modèle ?
+
+@ r61-suiv-ages
+= Associe chaque tranche d’âge à sa dénomination ⇒ Moins de 28 jours : nouveau-né
+~ Nouveau-né, nourrisson, enfant : à quels âges ?
+~ Quel nom pour chaque tranche d’âge ?
+
+@ lot-040-08
+= Associez chaque douleur pelvienne chronique à sa cause évocatrice. ⇒ Dysménorrhée secondaire, dyspareunie → endométriose
+~ Douleur pelvienne chronique : quelle cause derrière chaque description ?
+~ Reliez le type de douleur pelvienne à son origine.
+
+@ lot-009-11
+= Associe chaque mesure de protection à son principe. ⇒ Sauvegarde : temporaire ; curatelle : assistance ; tutelle : représentation
+~ Tutelle, curatelle, sauvegarde : que permet chacune ?
+~ Protection juridique : reliez mesure et principe.
+
+@ lot-009-04
+= Associe chaque principe de Beauchamp et Childress à sa définition. ⇒ Autonomie, bienfaisance, non-malfaisance, justice
+~ Quatre principes d’éthique médicale : que signifient-ils ?
+~ Autonomie, bienfaisance, justice : quel sens pour chaque principe ?
+
+@ lot-020-23
+= Associe chaque étude à la mesure d’association estimable. ⇒ Cohorte : RR ; cas-témoins : OR ; essai : RR, RAR
+~ Cohorte, cas-témoins : quelle mesure d’association ?
+~ Reliez le type d’étude à RR ou OR.
+
+@ r61-suiv-accidents
+= Associe chaque accident à sa mesure de prévention ⇒ Noyade : barrière et surveillance
+~ Accidents domestiques de l’enfant : comment éviter chacun ?
+~ Reliez le danger domestique à sa prévention.
+
+@ r61-gn-c3-hu1
+= Hauteur utérine et cause à rechercher : appariez. ⇒ Appariement
+~ Hauteur utérine anormale : à quoi penser ?
+~ Utérus trop grand ou trop petit : quelle cause ?
+
+@ r61-qs-c3-asep1
+= Opération d’hygiène et support : appariez. ⇒ Appariement
+~ Antisepsie, désinfection, stérilisation : sur quoi ?
+~ Hygiène : quelle opération sur quoi ?
+
+@ edn-041-01-v54
+= Associez chaque terme à sa définition. ⇒ Adénomyose → endomètre dans le myomètre
+~ Endométriose, adénomyose, dysménorrhée : quel sens ?
+~ Règles douloureuses : que désigne chaque terme ?
+
+@ lot-003-06
+= Associez chaque biais cognitif à sa description. ⇒ Ancrage → rester fixé sur la première hypothèse
+~ Biais cognitifs : en quoi consiste chacun ?
+~ Erreur de raisonnement : reliez biais et description.
+
+@ r61-scrot-q2-phi1
+= Aspect du prépuce et diagnostic : appariez. ⇒ Appariement
+~ Prépuce : quel diagnostic selon l’aspect ?
+~ Phimosis, paraphimosis, balanite : que voit-on ?
+
+@ r61-cg-htag-def
+= Associe chaque situation tensionnelle à son diagnostic. ⇒ HTA gravidique, prééclampsie, HTA chronique
+~ Tension chez une femme enceinte : quel diagnostic ?
+~ HTA et grossesse : nommez chaque situation.
+
+@ edn-038-01-v58
+= Associez chaque terme à sa définition. ⇒ Fécondabilité → probabilité de concevoir par cycle
+~ Fertilité, fécondité, fécondabilité : quelle différence ?
+~ Reproduction : que veut dire chaque mot ?
+
+@ r61-ifer-o3-def1
+= Associer chaque terme de reproduction à sa définition ⇒ Appariement
+~ Vocabulaire de la fertilité : quel sens ?
+~ Concevoir : reliez terme et définition.
+
+@ r61-t21-z2-cf1
+= Associer chaque prélèvement fœtal à son terme habituel. ⇒ Appariement
+~ Trophoblaste, amnios, sang fœtal : à quel terme ?
+~ Diagnostic prénatal : quand faire chaque prélèvement ?
+
+@ r61-pub-x2-cour1
+= Associer chaque courbe à son orientation. ⇒ Appariement
+~ Courbe de croissance : à quoi fait-elle penser ?
+~ Puberté et croissance : reliez courbe et diagnostic.
+
+@ r61-rfoet-vih
+= Dépistage et prévention du VIH pendant la grossesse : vrai ou faux ? ⇒ Sérologie proposée à toutes, traitement antirétroviral efficace
+~ Enceinte et VIH : vrai ou faux ?
+~ Éviter la transmission mère-enfant du VIH : vrai ou faux ?
+
+@ lot-009-06
+= Information du patient : vrai ou faux ? ⇒ Preuve à la charge du médecin, par tout moyen ; respecter le refus de savoir
+~ Que doit-on dire au patient ? Vrai ou faux ?
+~ Droit à l’information médicale : vrai ou faux ?
+
+@ lot-020-05
+= Hypothèses d’une étude : vrai ou faux ? ⇒ H0 : pas de différence ; posée a priori ; critère principal unique
+~ Poser une hypothèse de recherche : vrai ou faux ?
+~ Hypothèse nulle et alternative d’une étude : vrai ou faux ?
+
+@ lot-020-08
+= Recueil des données d’une étude : vrai ou faux ? ⇒ Standardisé, cahier d’observation, prospectif plus fiable
+~ Recueillir des données de recherche : vrai ou faux ?
+~ Questionnaire, dossier, mesure : quelle qualité ? Vrai ou faux ?
+
+@ edn-039-02-v58
+= Vrai ou faux sur la préservation de la fertilité ? ⇒ Conserver gamètes ou tissus germinaux avant un traitement
+~ La préservation de la fertilité avant un traitement : vrai ou faux ?
+~ Préservation de la fertilité et chimiothérapie : vrai ou faux ?
+
+@ edn-006-03-v58
+= Vrai ou faux sur le parcours de soins ? ⇒ Coordonné par le médecin traitant
+~ Médecin traitant et accès au spécialiste : vrai ou faux ?
+~ Consulter sans passer par son médecin traitant : vrai ou faux ?
+
+@ lot-028-07
+= Diagnostic biologique de la cystite gravidique : vrai ou faux ? ⇒ ECBU systématique, BU insuffisante
+~ ECBU chez une femme enceinte : vrai ou faux ?
+~ Cystite de la grossesse : quel examen ? Vrai ou faux ?
+
+@ r61-rfoet-toxo-csq
+= Toxoplasmose et grossesse : vrai ou faux ? ⇒ Transmission croît avec le terme, gravité décroît
+~ Toxoplasme et fœtus : vrai ou faux ?
+~ Séroconversion toxoplasmique pendant la grossesse : vrai ou faux ?
+
+@ edn-001-01-v58
+= Vrai ou faux sur la relation médecin-malade ? ⇒ Relation asymétrique fondée sur la confiance
+~ Relation de soin : vrai ou faux ?
+~ Relation entre médecin et malade : sur quoi repose-t-elle ? Vrai ou faux ?
+
+@ lot-001-10
+= Vrai ou faux sur l’alliance thérapeutique ? ⇒ Collaboration autour d’objectifs communs
+~ Alliance entre patient et soignant : vrai ou faux ?
+~ Alliance avec le patient : que faut-il savoir ? Vrai ou faux ?
+
+@ lot-017-05
+= Vrai ou faux sur la mise en œuvre d’une téléconsultation ? ⇒ Vidéotransmission obligatoire
+~ Consulter à distance : vrai ou faux ?
+~ Téléconsultation : quelles règles ? Vrai ou faux ?
+
+@ r61-sdc-principes
+= Soins psychiatriques sans consentement : vrai ou faux ? ⇒ Exception au consentement, contrôlée par le JLD
+~ Soins imposés à un patient : vrai ou faux ?
+~ Soins sans consentement : quels droits ? Vrai ou faux ?
+
+@ r61-ssan-ars
+= Vrai ou faux sur les agences régionales de santé (ARS) ? ⇒ Créées par la loi HPST de 2009
+~ Que font les ARS ? Vrai ou faux ?
+~ ARS : quel rôle en région ? Vrai ou faux ?
+
+@ r61-ssan-puma
+= Vrai ou faux sur la protection universelle maladie (PUMa) ? ⇒ Résidence stable et régulière suffit
+~ PUMa : qui en bénéficie ? Vrai ou faux ?
+~ Protection maladie des résidents en France : vrai ou faux ?
+
+@ lot-009-20
+= Directives anticipées : vrai ou faux ? ⇒ Écrites, sans limite de durée, révocables, contraignantes sauf exceptions
+~ Volontés écrites de fin de vie : vrai ou faux ?
+~ Directives anticipées : valeur et durée. Vrai ou faux ?
+
+@ r61-rfoet-alcool-depistage
+= Dépistage de la consommation d’alcool pendant la grossesse : vrai ou faux ? ⇒ Questionner systématiquement, à chaque consultation
+~ Demander à une femme enceinte si elle boit : vrai ou faux ?
+~ Alcool et grossesse : comment dépister ? Vrai ou faux ?
+
+@ lot-003-20
+= Systèmes d’aide à la décision médicale : vrai ou faux ? ⇒ Aident sans remplacer le médecin
+~ Logiciels qui conseillent le médecin : vrai ou faux ?
+~ Systèmes informatiques et décision du médecin : vrai ou faux ?
+
+@ r61-rfoet-rubeole-prev
+= Prévention de la rubéole congénitale : vrai ou faux ? ⇒ ROR avant ou après la grossesse, jamais pendant
+~ Vacciner contre la rubéole avant une grossesse : vrai ou faux ?
+~ Éviter la rubéole chez la femme enceinte : vrai ou faux ?
+
+@ r61-gn-physio
+= Modifications physiologiques de la grossesse : vrai ou faux ? ⇒ Débit cardiaque et DFG augmentés, anémie de dilution
+~ Corps de la femme enceinte : ce qui change. Vrai ou faux ?
+~ Grossesse normale : tension, sang, reins. Vrai ou faux ?
+
+@ r61-cert-signalement-def
+= Signalement judiciaire : vrai ou faux ? ⇒ Transmission au procureur de faits faisant présumer une infraction ou un danger
+~ Signalement d’un danger à la justice : vrai ou faux ?
+~ Un signalement judiciaire : que contient-il ? Vrai ou faux ?
+
+@ r61-qs-aposteriori
+= Revue de morbi-mortalité : vrai ou faux ? ⇒ Analyse collective, systémique, non punitive
+~ Réunion d’analyse d’un décès : vrai ou faux ?
+~ RMM : but et règles. Vrai ou faux ?
+
+@ r61-rfoet-vzv
+= Prévention de la varicelle congénitale : vrai ou faux ? ⇒ Vacciner avant la grossesse les femmes non immunisées
+~ Varicelle et femme enceinte : vrai ou faux ?
+~ Enceinte non immunisée contre la varicelle : vrai ou faux ?
+
+@ r61-qs-iso-prev
+= Prévention des infections du site opératoire : vrai ou faux ? ⇒ Douche, pas de rasage, antibioprophylaxie courte, check-list
+~ Éviter l’infection après une opération : vrai ou faux ?
+~ Préparer la peau et antibioprophylaxie : vrai ou faux ?
+
+@ lot-002-09
+= Vrai ou faux sur les acteurs de santé et leurs interactions ? ⇒ Le patient est un acteur de sa santé
+~ Qui influence la santé ? Vrai ou faux ?
+~ Soignants, patients, institutions : quels liens ? Vrai ou faux ?
+
+@ lot-006-07
+= Vrai ou faux sur la revue de morbi-mortalité ? ⇒ Analyse collective, systémique et non punitive
+~ Une RMM dans un service : vrai ou faux ?
+~ Revue d’un cas grave en équipe : vrai ou faux ?
+
+@ edn-027-12-v58
+= CMV et grossesse : vrai ou faux ? ⇒ Première infection virale congénitale, première cause de surdité acquise
+~ Cytomégalovirus chez la femme enceinte : vrai ou faux ?
+~ CMV : que risque le fœtus ? Vrai ou faux ?
+
+@ r61-qs-ministere
+= Rôle du ministère chargé de la santé : vrai ou faux ? ⇒ Politique nationale, réglementation, tutelle des ARS
+~ Que fait le ministère de la santé ? Vrai ou faux ?
+~ Le ministère et la qualité des soins : vrai ou faux ?
+
+@ r61-ssan-cesp
+= Vrai ou faux sur le contrat d’engagement de service public (CESP) ? ⇒ Allocation mensuelle contre exercice en zone sous-dense
+~ Contrat proposé aux étudiants en médecine : vrai ou faux ?
+~ CESP : quelles obligations ? Vrai ou faux ?
+
+@ r61-ssan-sante-soins
+= Vrai ou faux sur la différence entre santé et soins ? ⇒ Les soins ne déterminent qu’une partie de la santé
+~ Être en bonne santé : grâce aux soins ? Vrai ou faux ?
+~ Santé ou soins : ne pas confondre. Vrai ou faux ?
+
+@ lot-020-14
+= Ajustement d’une analyse : vrai ou faux ? ⇒ Contrôle les facteurs de confusion mesurés ; OR ajusté « à âge et sexe égaux »
+~ Prendre en compte les facteurs de confusion : vrai ou faux ?
+~ Pourquoi ajuster ? Vrai ou faux ?
+
+@ r61-rech-p
+= Interprétation du degré de signification p : vrai ou faux ? ⇒ p < α : rejet de H0 ; p ne mesure ni l’effet ni sa pertinence clinique
+~ Que signifie p < 0,05 ? Vrai ou faux ?
+~ Petit p, grand effet ? Vrai ou faux ?
+
+@ lot-006-05
+= Vrai ou faux sur la réunion de concertation pluridisciplinaire en cancérologie ? ⇒ Obligatoire pour tout patient atteint de cancer
+~ RCP en cancérologie : vrai ou faux ?
+~ Réunion entre spécialistes du cancer : vrai ou faux ?
+
+@ r61-cert-photo-lividites
+= Lividités et rigidité cadavériques : vrai ou faux ? ⇒ Lividités déclives qui se fixent en quelques heures ; rigidité de la nuque vers les membres puis levée
+~ Signes de mort : lividités, raideur : vrai ou faux ?
+~ Corps rigide avec taches violacées : vrai ou faux ?
+
+@ r61-scrot-phimosis-ttt
+= Phimosis du garçon : vrai ou faux ? ⇒ Physiologique jusqu’à 3 à 5 ans ; dermocorticoïde puis chirurgie si échec
+~ Prépuce serré du petit garçon : que faire ? Vrai ou faux ?
+~ Faut-il opérer un phimosis ? Vrai ou faux ?
+
+@ lot-009-27
+= Examen des caractéristiques génétiques : vrai ou faux ? ⇒ Consentement écrit, information de la parentèle, interdiction de discrimination
+~ Test génétique d’un patient : vrai ou faux ?
+~ Génétique : consentement et famille. Vrai ou faux ?
+
+@ lot-001-03
+= Vrai ou faux sur les effets de la relation médecin-malade ? ⇒ Elle influence l’observance
+~ Bonne relation médecin-malade : quels effets ? Vrai ou faux ?
+~ L’écoute change-t-elle les soins ? Vrai ou faux ?
+
+@ r61-qs-certif
+= Certification HAS des établissements de santé : vrai ou faux ? ⇒ Obligatoire, tous les 4 ans, résultats publics
+~ Certification d’un hôpital : vrai ou faux ?
+~ Certification : but et rythme. Vrai ou faux ?
+
+@ lot-009-25
+= Don d’organe entre vivants : vrai ou faux ? ⇒ Consentement devant le président du tribunal judiciaire, comité d’experts, dons croisés
+~ Donner un rein de son vivant : vrai ou faux ?
+~ Donneur vivant : que dit la loi ? Vrai ou faux ?
+
+@ r61-ampx-reglementation
+= Vrai ou faux sur l’encadrement légal de l’AMP en France ? ⇒ Ouverte aux couples de femmes et femmes seules
+~ Qui a droit à l’AMP ? Vrai ou faux ?
+~ AMP : que dit la loi française ? Vrai ou faux ?
+
+@ r61-qs-iu-diag
+= Infection urinaire associée aux soins : vrai ou faux ? ⇒ Signes cliniques et uroculture positive
+~ Patient sondé : est-ce une infection urinaire ? Vrai ou faux ?
+~ Urines infectées à l’hôpital : vrai ou faux ?
+
+@ r61-qs-plasmide
+= Résistances bactériennes transférables : vrai ou faux ? ⇒ Plasmides, conjugaison, BLSE et carbapénémases
+~ Plasmides et résistance : vrai ou faux ?
+~ Comment une résistance passe-t-elle d’un germe à l’autre ? Vrai ou faux ?
