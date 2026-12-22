@@ -123,9 +123,11 @@
 
 @ r61-agit-imagerie
 = Imagerie cérébrale devant une agitation : vrai ou faux ? ⇒ Indiquée si signes neurologiques, trauma, confusion, premier épisode atypique ou âgé
-~ Image du cerveau chez un agité : vrai ou faux ?
+~ L’imagerie du cerveau chez un agité : vrai ou faux ?
 + Une fièvre associée fait chercher une cause du cerveau ⇄ Une fièvre associée évoque une manie
 x Un antécédent psychiatrique dispense de chercher une cause organique ⇄ Une cause organique se cherche aussi chez un patient psychiatrique
+~ Imagerie d’un patient agité, pour qui ? Vrai ou faux ?
+~ Agitation aiguë et imagerie cérébrale : vrai ou faux ?
 
 @ r61-agit-m-org1
 = Agitation : arguments pour une cause non psychiatrique ? ⇒ Début brutal ; Troubles de la vigilance ; Anomalie des constantes ; Âge > 40 ans sans antécédent
@@ -159,6 +161,8 @@ x Un antécédent psychiatrique dispense de chercher une cause organique ⇄ Une
 ~ La bouffée délirante d’un sujet jeune : vrai ou faux ?
 + L’humeur change d’un moment à l’autre ⇄ L’humeur reste stable
 x Le délire est bien organisé ⇄ Le délire est mal organisé
+~ La BDA, début et évolution : vrai ou faux ?
+~ Une bouffée délirante chez un jeune adulte : vrai ou faux ?
 
 @ r61-agit-s3-eeg1
 = Agitation confuse fluctuante inexpliquée : examen recherchant un état de mal non convulsif ? ⇒ EEG
@@ -753,6 +757,8 @@ x Le délire est bien organisé ⇄ Le délire est mal organisé
 ~ Suicide après 75 ans : vrai ou faux ?
 + Les moyens employés sont souvent violents ⇄ Les moyens employés sont peu dangereux
 x Les femmes âgées en meurent le plus ⇄ Les hommes âgés en meurent le plus
+~ Risque suicidaire du sujet âgé : vrai ou faux ?
+~ Dépression et suicide au grand âge : vrai ou faux ?
 
 @ r61-sui-defs
 = Associe chaque terme à sa définition. ⇒ Suicidé : décédé ; suicidant : survivant d’une tentative ; suicidaire : idées
@@ -846,6 +852,8 @@ x Celui qui en parle ne le fait pas ⇄ Celui qui en parle peut le faire
 ~ Parler du suicide avec un patient : vrai ou faux ?
 + On demande s’il a un plan et un moyen ⇄ On évite de parler des moyens
 x On promet le secret absolu à l’adolescent ⇄ On ne promet pas un secret absolu
+~ Interroger sur les idées suicidaires : vrai ou faux ?
+~ Aborder le suicide en consultation : vrai ou faux ?
 
 @ r61-sui-r3-ide1
 = Idéation suicidaire : définition ? ⇒ Pensées de mort par suicide
@@ -876,6 +884,8 @@ x On promet le secret absolu à l’adolescent ⇄ On ne promet pas un secret ab
 ~ Qui se suicide en France ? Vrai ou faux ?
 + Les hommes en meurent plus que les femmes ⇄ Les femmes en meurent plus que les hommes
 x Le nombre de tentatives est inférieur aux décès ⇄ Les tentatives sont bien plus nombreuses que les décès
+~ Suicides et tentatives en France : vrai ou faux ?
+~ Suicide : quel âge, quel sexe ? Vrai ou faux ?
 
 @ r61-sui-t-epi2
 = Suicides aboutis plus fréquents chez les hommes : raison ? ⇒ Moyens plus létaux
@@ -888,6 +898,8 @@ x Le nombre de tentatives est inférieur aux décès ⇄ Les tentatives sont bie
 ~ Ado et geste suicidaire : vrai ou faux ?
 + Le harcèlement est un facteur de risque ⇄ Le harcèlement n’a pas d’effet
 x Un geste léger n’est qu’une comédie ⇄ Tout geste est pris au sérieux
+~ Suicide et tentatives à l’adolescence : vrai ou faux ?
+~ Adolescent suicidant, chiffres et prise en charge : vrai ou faux ?
 
 @ r61-sui-u-ado2
 = Adolescente, intoxication médicamenteuse bénigne volontaire : orientation ? ⇒ Hospitalisation en unité adaptée
@@ -910,12 +922,16 @@ x Un geste léger n’est qu’une comédie ⇄ Tout geste est pris au sérieux
 ~ Ado et suicide : vrai ou faux ?
 + Toute tentative mérite une évaluation psychiatrique ⇄ Une tentative bénigne ne se discute pas
 x Un geste sans gravité médicale est sans valeur ⇄ La gravité médicale ne dit pas l’intention
+~ Risque suicidaire de l’adolescent : vrai ou faux ?
+~ Adolescent en crise, les facteurs de risque : vrai ou faux ?
 
 @ r61-sui-v2-age-vf
 = Suicide du sujet âgé : vrai ou faux ? ⇒ Létalité élevée, dépression souvent sous-diagnostiquée
 ~ Personne âgée et idées de mort : vrai ou faux ?
 + Une dépression se traite aussi à cet âge ⇄ Une dépression ne se traite plus à cet âge
 x L’idée de mourir est normale avec l’âge ⇄ L’idée de se tuer n’est jamais normale
+~ Suicide et grand âge : vrai ou faux ?
+~ Dépression, veuvage et suicide du sujet âgé : vrai ou faux ?
 
 @ r61-sui-v2-crise-diag
 = Éléments à évaluer pour diagnostiquer une crise suicidaire ? ⇒ Existence d’un scénario ; Accès à un moyen létal ; Isolement social
@@ -933,6 +949,8 @@ x L’idée de mourir est normale avec l’âge ⇄ L’idée de se tuer n’est
 ~ Suicidaire, suicidant, suicidé : vrai ou faux ?
 + Un suicidant a survécu à son geste ⇄ Un suicidant n’a fait aucun geste
 x Une idée noire est une tentative ⇄ Une idée noire n’est pas un geste
+~ Définitions autour du suicide : vrai ou faux ?
+~ Les mots justes du suicide : vrai ou faux ?
 
 @ r61-sui-v2-entretien
 = Patient déprimé : comment aborder les idées suicidaires ? ⇒ Poser la question directement
@@ -955,6 +973,8 @@ x Une idée noire est une tentative ⇄ Une idée noire n’est pas un geste
 ~ Passage à l’acte imminent : vrai ou faux ?
 + La personne ne doit pas rester seule ⇄ La personne peut rester seule
 x Un scénario précis rassure ⇄ Un scénario précis inquiète
+~ Urgence suicidaire élevée, protéger le patient : vrai ou faux ?
+~ Risque suicidaire imminent, la conduite : vrai ou faux ?
 
 @ r61-sui-v2-urgence-niveaux
 = Associe chaque niveau d’urgence suicidaire à sa description. ⇒ Élevée : passage à l’acte planifié, imminent
@@ -972,6 +992,8 @@ x Un scénario précis rassure ⇄ Un scénario précis inquiète
 ~ Vieillir et penser au suicide : vrai ou faux ?
 + Une maladie grave récente est un risque ⇄ Une maladie grave récente protège
 x Les tentatives sont plus nombreuses que chez les jeunes ⇄ Les tentatives sont moins nombreuses que chez les jeunes
+~ Létalité des gestes suicidaires du sujet âgé : vrai ou faux ?
+~ Facteurs de risque suicidaire après 75 ans : vrai ou faux ?
 
 @ r61-sui-w-ages-ado
 = Adolescent : signes d’alerte de risque suicidaire ? ⇒ Chute des résultats scolaires ; Scarifications ; Isolement
@@ -1007,6 +1029,8 @@ x Les tentatives sont plus nombreuses que chez les jeunes ⇄ Les tentatives son
 ~ Repérer une crise suicidaire : vrai ou faux ?
 + Donner ses objets personnels inquiète ⇄ Donner ses objets personnels rassure
 x Une personne qui en parle ne passe pas à l’acte ⇄ Une personne qui en parle peut passer à l’acte
+~ Crise suicidaire, les signes d’alerte : vrai ou faux ?
+~ Reconnaître un patient en crise suicidaire : vrai ou faux ?
 
 @ r61-sui-w-def-idees
 = Personne ayant des idées de suicide sans passage à l’acte : terme ? ⇒ Suicidaire
@@ -1025,6 +1049,8 @@ x Une personne qui en parle ne passe pas à l’acte ⇄ Une personne qui en par
 ~ Parler avec quelqu’un qui pense au suicide : vrai ou faux ?
 + On demande s’il a un moyen à portée ⇄ On évite de parler des moyens
 x On promet de garder le secret ⇄ On ne promet pas un secret absolu
+~ Explorer un scénario suicidaire : vrai ou faux ?
+~ Entretien de crise suicidaire : vrai ou faux ?
 
 @ r61-sui-w-epid
 = France : nombre approximatif de décès par suicide par an ? ⇒ 9 000
@@ -1054,12 +1080,16 @@ x On promet de garder le secret ⇄ On ne promet pas un secret absolu
 ~ Mesurer le risque de suicide : vrai ou faux ?
 + On demande si un scénario existe ⇄ On évite de parler du scénario
 x Un questionnaire suffit ⇄ Un questionnaire ne remplace pas l’entretien
+~ Risque suicidaire, quand et comment l’évaluer ? Vrai ou faux ?
+~ Récidive suicidaire, les facteurs : vrai ou faux ?
 
 @ r61-sui-w-urg-3114
 = Crise suicidaire : vrai ou faux ? ⇒ 3114 : numéro national de prévention
 ~ Demander de l’aide : vrai ou faux ?
 + Le 3114 est gratuit ⇄ Le 3114 est payant
 x Il faut une ordonnance pour l’appeler ⇄ Toute personne peut l’appeler
+~ Le 3114 et le 15 : vrai ou faux ?
+~ Appeler à l’aide pour une crise suicidaire : vrai ou faux ?
 
 @ r61-sui-w-urg-recontact
 = Après une tentative de suicide, sortie des urgences : dispositif de prévention de la récidive ? ⇒ VigilanS
@@ -1115,6 +1145,8 @@ x Un calme soudain est en général rassurant ⇄ Un calme soudain peut inquiét
 ~ Idées reçues sur le suicide : vrai ou faux ?
 + Un antécédent de tentative augmente le risque ⇄ Une première tentative protège des suivantes
 x Seuls les dépressifs se suicident ⇄ On peut se suicider sans dépression
+~ La crise suicidaire et ses mythes : vrai ou faux ?
+~ Prévention du suicide, le vrai du faux.
 
 @ r61-sui2-v-urgence
 = Crise suicidaire avec urgence élevée : mesures immédiates ? ⇒ Ne pas laisser le patient seul ; Hospitalisation, au besoin sans consentement ; Retrait des moyens létaux ; Information de l’entourage
@@ -1621,6 +1653,8 @@ x Seuls les dépressifs se suicident ⇄ On peut se suicider sans dépression
 ~ Enfant en occlusion : vrai ou faux ?
 + Les orifices herniaires sont palpés ⇄ Une hernie est impossible avant 10 ans
 x Une bouillie barytée orale est l’examen d’entrée ⇄ L’échographie est souvent l’examen d’entrée
+~ Occlusion pédiatrique, la prise en charge : vrai ou faux ?
+~ Enfant qui vomit vert, la conduite : vrai ou faux ?
 
 @ r61-occ-enfant-tt
 = Traitement d’une invagination intestinale aiguë du nourrisson sans signe de gravité ? ⇒ Lavement
@@ -1761,6 +1795,8 @@ x Une bouillie barytée orale est l’examen d’entrée ⇄ L’échographie es
 ~ Bébé dont l’intestin rentre dans lui-même : vrai ou faux ?
 + Des selles sanglantes sont un signe tardif ⇄ Des selles sanglantes sont le premier signe
 x Une fièvre haute est constante ⇄ La fièvre est en général absente au début
+~ IIA du nourrisson, diagnostic et traitement : vrai ou faux ?
+~ Invagination du nourrisson, l’essentiel : vrai ou faux ?
 
 @ r61-occ-u-et1
 = Associe chaque occlusion à son terrain évocateur. ⇒ Cicatrices : bride ; sujet âgé alité : fécalome
@@ -1784,6 +1820,8 @@ x Une fièvre haute est constante ⇄ La fièvre est en général absente au dé
 ~ Occlusion : que valent les chiffres ? Vrai ou faux ?
 + Des leucocytes très hauts inquiètent ⇄ Les leucocytes n’ont pas d’intérêt
 x Une créatinine haute interdit l’opération ⇄ Une créatinine haute traduit souvent le manque d’eau
+~ Lactate et ionogramme d’une occlusion : vrai ou faux ?
+~ Bilan sanguin d’une occlusion : vrai ou faux ?
 
 @ r61-occ-v-cardinaux
 = Classe ces signes selon l’occlusion qu’ils évoquent. ⇒ Grêle : vomissements précoces ; côlon : météorisme important
@@ -1795,6 +1833,8 @@ x Une créatinine haute interdit l’opération ⇄ Une créatinine haute tradui
 ~ Intestin bloqué : vrai ou faux ?
 + Un étranglement menace la paroi intestinale ⇄ Un étranglement est sans danger
 x Un iléus est par définition mécanique ⇄ Un iléus peut être fonctionnel
+~ Occlusion mécanique ou fonctionnelle : vrai ou faux ?
+~ Iléus et occlusion, les causes : vrai ou faux ?
 
 @ r61-occ-v-gravite-enfant
 = Associe chaque tableau occlusif pédiatrique à sa cause. ⇒ Vomissements verts du nouveau-né : volvulus ; boudin : invagination
@@ -1806,12 +1846,16 @@ x Un iléus est par définition mécanique ⇄ Un iléus peut être fonctionnel
 ~ Ventre ballonné, plus de gaz : que palper ? Vrai ou faux ?
 + Une cicatrice d’opération est un indice ⇄ Les cicatrices n’ont pas d’intérêt
 x Un ventre souple exclut l’occlusion ⇄ Le ventre peut rester souple au début
+~ Occlusion, l’interrogatoire et l’examen : vrai ou faux ?
+~ Examiner un patient en occlusion : vrai ou faux ?
 
 @ r61-occ-v-tdm
 = Scanner devant une occlusion : vrai ou faux ? ⇒ Siège, mécanisme, cause, gravité
 ~ Scanner d’un intestin bouché : vrai ou faux ?
 + Il montre la cause de l’obstacle ⇄ Il laisse la cause de l’obstacle inconnue
 x Un grêle dilaté mesure moins de 1 cm ⇄ Un grêle dilaté dépasse 2,5 cm
+~ TDM d’une occlusion, que chercher ? Vrai ou faux ?
+~ Occlusion, scanner ou ASP : vrai ou faux ?
 
 @ r61-occ-volvulus
 = Volvulus du sigmoïde sans signe d’ischémie : premier geste ? ⇒ Détorsion endoscopique
@@ -1847,6 +1891,8 @@ x Un grêle dilaté mesure moins de 1 cm ⇄ Un grêle dilaté dépasse 2,5 cm
 ~ Quatre signes d’occlusion : vrai ou faux ?
 + La douleur est le signe le plus constant ⇄ L’occlusion est en général indolore
 x Des gaz encore émis écartent le diagnostic ⇄ L’arrêt des gaz peut manquer au début
+~ Vomissements, gaz et météorisme de l’occlusion : vrai ou faux ?
+~ Occlusion haute ou basse, les signes : vrai ou faux ?
 
 @ r61-occ-w-causes-colon
 = Première cause d’occlusion colique de l’adulte âgé ? ⇒ Cancer colorectal
@@ -1877,6 +1923,8 @@ x Des gaz encore émis écartent le diagnostic ⇄ L’arrêt des gaz peut manqu
 ~ Nouveau-né qui vomit vert : vrai ou faux ?
 + L’absence de méconium est un signe d’alerte ⇄ L’absence de méconium est normale pendant 5 jours
 x On continue les biberons ⇄ On arrête l’alimentation
+~ Nouveau-né aux vomissements verts : vrai ou faux ?
+~ Volvulus et occlusion néonatale : vrai ou faux ?
 
 @ r61-occ-w-exam-cicat
 = Occlusion du grêle chez un opéré abdominal ancien : cause la plus probable ? ⇒ Bride
@@ -1889,6 +1937,8 @@ x On continue les biberons ⇄ On arrête l’alimentation
 ~ Écouter et palper un ventre bouché : vrai ou faux ?
 + Des bruits de lutte évoquent un obstacle ⇄ Des bruits de lutte évoquent une paralysie
 x Une défense est attendue sans gravité ⇄ Une défense fait craindre une souffrance
+~ Auscultation et toucher rectal dans l’occlusion : vrai ou faux ?
+~ Occlusion, les signes physiques : vrai ou faux ?
 
 @ r61-occ-w-grav-cli
 = Occlusion : signe clinique imposant une chirurgie urgente ? ⇒ Défense abdominale
@@ -1924,6 +1974,8 @@ x Une défense est attendue sans gravité ⇄ Une défense fait craindre une sou
 ~ Occlusion et signes inquiétants : vrai ou faux ?
 + Une défense abdominale est un signe de gravité ⇄ Une défense abdominale est banale dans l’occlusion
 x Des lactates normaux excluent toute souffrance ⇄ Des lactates normaux n’excluent pas une souffrance
+~ Souffrance de l’anse, les signes : vrai ou faux ?
+~ Occlusion compliquée, quand opérer ? Vrai ou faux ?
 
 @ r61-occ-y-gr2
 = Associez l’enfant à la cause d’occlusion à évoquer. ⇒ Nouveau-né, vomissements bilieux : volvulus
@@ -1941,6 +1993,8 @@ x Des lactates normaux excluent toute souffrance ⇄ Des lactates normaux n’ex
 ~ Sonde dans l’estomac et occlusion : vrai ou faux ?
 + Elle vide l’estomac en aspiration douce ⇄ Elle sert à nourrir le patient
 x Elle lève une strangulation ⇄ Elle ne lève pas une strangulation
+~ La sonde gastrique d’une occlusion : vrai ou faux ?
+~ Poser une sonde gastrique dans l’occlusion, pourquoi ? Vrai ou faux ?
 
 @ r61-occ-y-pc2
 = Occlusion du grêle sur bride traitée médicalement : délai avant chirurgie en cas d’échec ? ⇒ 48 à 72 heures
@@ -2412,6 +2466,8 @@ x Elle lève une strangulation ⇄ Elle ne lève pas une strangulation
 ~ Enfant qui vomit du sang : vrai ou faux ?
 + Un saignement de nez avalé est une cause banale ⇄ Un saignement de nez avalé est hors de cause
 x Un ulcère est impossible avant 10 ans ⇄ Un ulcère est possible avant 10 ans
+~ Hématémèse chez le nourrisson et l’enfant : vrai ou faux ?
+~ Vomissement de sang chez l’enfant, la conduite : vrai ou faux ?
 
 @ lot-355-16
 = Associe chaque cause de rectorragie de l’enfant à son traitement. ⇒ Laxatifs, éviction des protéines du lait, lavement, chirurgie, polypectomie
@@ -2654,6 +2710,8 @@ x Un ulcère est impossible avant 10 ans ⇄ Un ulcère est possible avant 10 an
 ~ Il vomit du sang : vrai ou faux ?
 + Le cœur rapide est un signe précoce ⇄ Le cœur ralentit en premier
 x Une tension normale exclut une perte grave ⇄ Une tension normale n’exclut pas une perte grave
+~ Évaluer une hémorragie digestive haute : vrai ou faux ?
+~ Hémoglobine, perfusion et score de Blatchford : vrai ou faux ?
 
 @ r61-hdig-ulcere-suite
 = Mesures après une hémorragie sur ulcère duodénal ? ⇒ Éradication de Helicobacter pylori ; Contrôle de l’éradication ; Arrêt des AINS ; Reprise de l’aspirine sous IPP si indiquée
@@ -2665,6 +2723,8 @@ x Une tension normale exclut une perte grave ⇄ Une tension normale n’exclut 
 ~ Il saigne du tube digestif : que lire sur le bilan ? Vrai ou faux ?
 + L’hémoglobine peut être normale au début ⇄ L’hémoglobine chute dès la première minute
 x Le groupe sanguin peut attendre le lendemain ⇄ Le groupe sanguin est prélevé d’emblée
+~ Urée, hémoglobine et RAI d’une hémorragie digestive : vrai ou faux ?
+~ Bilan sanguin d’un saignement digestif : vrai ou faux ?
 
 @ r61-hdig-v-causes
 = Cirrhotique, hématémèse abondante. Cause la plus probable ? ⇒ Varices œsophagiennes
@@ -2682,6 +2742,8 @@ x Le groupe sanguin peut attendre le lendemain ⇄ Le groupe sanguin est prélev
 ~ Saignement digestif : est-ce grave ? Vrai ou faux ?
 + Un malaise debout est un signe de perte importante ⇄ Un malaise debout est sans valeur
 x L’âge ne change pas le pronostic ⇄ L’âge aggrave le pronostic
+~ Hémorragie digestive, les critères de gravité : vrai ou faux ?
+~ Trier un patient qui saigne du tube digestif : vrai ou faux ?
 
 @ r61-hdig-v-iia
 = Nourrisson, crises de pleurs, pâleur, selles « gelée de groseille » : diagnostic ? ⇒ Invagination intestinale aiguë
@@ -2694,6 +2756,8 @@ x L’âge ne change pas le pronostic ⇄ L’âge aggrave le pronostic
 ~ Vomir ou perdre du sang : vrai ou faux ?
 + Le méléna sent très mauvais ⇄ Le méléna n’a pas d’odeur
 x Une hématémèse vient du côlon ⇄ Une hématémèse vient d’au-dessus du jéjunum
+~ Hématémèse, méléna, rectorragie : vrai ou faux ?
+~ Saignement digestif, d’où vient le sang ? Vrai ou faux ?
 
 @ r61-hdig-v-ulcere
 = Associe chaque élément de l’ulcère hémorragique à sa donnée. ⇒ Cause : AINS, H. pylori ; traitement : IPP, endoscopie
@@ -3026,6 +3090,8 @@ x Une hématémèse vient du côlon ⇄ Une hématémèse vient d’au-dessus du
 ~ Antibiothérapie seule dans l’appendicite : vrai ou faux ?
 + Le scanner vérifie d’abord que l’appendicite est simple ⇄ Le scanner est réservé à l’échec des antibiotiques
 x Une réévaluation est prévue à un mois ⇄ Une réévaluation est prévue à 48 heures
+~ Appendicite sans opérer, la place de l’antibiothérapie : vrai ou faux ?
+~ L’antibiothérapie d’une appendicite simple : vrai ou faux ?
 
 @ r61-app-b3-adl1
 = Douleur de fosse iliaque droite : arguments pour une adénolymphite mésentérique ? ⇒ Rhinopharyngite récente ; Gros ganglions à l’échographie ; Fièvre élevée d’emblée
@@ -3123,6 +3189,8 @@ x Une réévaluation est prévue à un mois ⇄ Une réévaluation est prévue �
 ~ Appendicite avant 5 ans : vrai ou faux ?
 + La perforation est fréquente au diagnostic ⇄ La perforation est exceptionnelle
 x Une diarrhée l’exclut ⇄ Une diarrhée est possible
+~ Appendicite du tout-petit, les particularités : vrai ou faux ?
+~ Appendicite avant l’âge scolaire : vrai ou faux ?
 
 @ r61-app-g3-imag1
 = Suspicion d’appendicite chez l’adulte jeune : imagerie de première intention ? ⇒ Scanner abdominopelvien
@@ -3309,6 +3377,8 @@ x Une diarrhée l’exclut ⇄ Une diarrhée est possible
 ~ Appendicite : que savoir ? Vrai ou faux ?
 + La douleur commence souvent près du nombril ⇄ La douleur commence souvent à gauche
 x Une CRP normale l’exclut au début ⇄ Une CRP normale au début ne l’exclut pas
+~ L’appendicite, définition et fréquence : vrai ou faux ?
+~ Une appendicite, les notions de base : vrai ou faux ?
 
 @ r61-app-v-enfant
 = Pourquoi l’appendicite du jeune enfant se complique-t-elle souvent ? ⇒ Diagnostic tardif
@@ -3465,6 +3535,8 @@ x Une CRP normale l’exclut au début ⇄ Une CRP normale au début ne l’excl
 ~ Retirer un appendice simple : vrai ou faux ?
 + La pièce est envoyée au laboratoire ⇄ La pièce est jetée sans analyse
 x Le geste se fait à la minute de l’arrivée ⇄ Quelques heures d’attente sont acceptables
+~ Appendicectomie, antibiotiques et voie d’abord : vrai ou faux ?
+~ Opérer une appendicite simple : vrai ou faux ?
 
 @ r61-app-z-df1
 = Score d’Alvarado intermédiaire : conduite ? ⇒ Imagerie
@@ -3488,12 +3560,16 @@ x Le geste se fait à la minute de l’arrivée ⇄ Quelques heures d’attente 
 ~ Enfant peut-être atteint d’appendicite : vrai ou faux ?
 + L’échographie est l’examen de première ligne ⇄ Le scanner est l’examen de première ligne
 x Une CRP normale au début exclut le diagnostic ⇄ Une CRP normale au début n’exclut rien
+~ Appendicite pédiatrique, examiner et soulager : vrai ou faux ?
+~ Douleur iliaque droite de l’enfant, la conduite : vrai ou faux ?
 
 @ r61-app-z-ty1
 = Douleur de l’appendicite typique : vrai ou faux ? ⇒ Vrai
 ~ Douleur typique d’appendicite : vrai ou faux ?
 + Elle glisse vers la droite en quelques heures ⇄ Elle glisse vers la gauche
 x Le patient a très faim ⇄ Le patient n’a pas faim
+~ Appendicite, histoire et examen typiques : vrai ou faux ?
+~ Appendicite : quelle douleur, quelle fièvre ? Vrai ou faux ?
 
 @ r61-app-z-ty2
 = Appendicite : signe d’examen traduisant l’irritation péritonéale localisée ? ⇒ Défense de la fosse iliaque droite
@@ -4044,6 +4120,8 @@ x Un enfant qui ne bouge plus va mieux ⇄ Un enfant figé dans son lit inquièt
 ~ Péritonite : que trouve-t-on ? Vrai ou faux ?
 + Le patient reste immobile ⇄ Le patient s’agite sans cesse
 x Le ventre respire normalement ⇄ Le ventre ne suit plus la respiration
+~ Ventre de bois, l’examen : vrai ou faux ?
+~ Péritonite généralisée, les signes physiques : vrai ou faux ?
 
 @ r61-peri-v-enfant
 = Jeune enfant, fièvre, diarrhée, altération de l’état général : piège à évoquer ? ⇒ Péritonite appendiculaire
@@ -4482,6 +4560,8 @@ x Le ventre respire normalement ⇄ Le ventre ne suit plus la respiration
 ~ Lipase haute : pancréas à coup sûr ? Vrai ou faux ?
 + Une insuffisance rénale peut l’élever un peu ⇄ Une insuffisance rénale la fait baisser
 x Plus elle est haute, plus c’est grave ⇄ Son taux ne dit pas la gravité
+~ Interpréter une lipase élevée : vrai ou faux ?
+~ Lipasémie et pancréatite : vrai ou faux ?
 
 @ r61-panc-v-cause
 = Pancréatite chez une femme non buveuse, cytolyse transitoire : cause ? ⇒ Lithiase biliaire
@@ -4512,6 +4592,8 @@ x Plus elle est haute, plus c’est grave ⇄ Son taux ne dit pas la gravité
 ~ Imager une pancréatite : vrai ou faux ?
 + Un scanner précoce sert surtout en cas de doute ⇄ Un scanner précoce est nécessaire au diagnostic
 x L’IRM ne voit pas les calculs du cholédoque ⇄ La bili-IRM voit les calculs du cholédoque
+~ Pancréatite, scanner ou échographie ? Vrai ou faux ?
+~ Quand scanner une pancréatite aiguë ? Vrai ou faux ?
 
 @ r61-panc-w-cause-alcool
 = Pancréatite aiguë, échographie et bili-IRM sans lithiase, chez un homme : cause la plus fréquente ? ⇒ Alcool
@@ -4823,6 +4905,8 @@ x L’IRM ne voit pas les calculs du cholédoque ⇄ La bili-IRM voit les calcul
 ~ Il jouait avec des perles et a suffoqué : vrai ou faux ?
 + Une toux brutale est évocatrice ⇄ La toux s’installe en plusieurs jours
 x On balaye la bouche au doigt à l’aveugle ⇄ On ne retire que ce qu’on voit
+~ Syndrome de pénétration, la suite : vrai ou faux ?
+~ Corps étranger des voies aériennes de l’enfant : vrai ou faux ?
 
 @ r61-dra-g3-adu1
 = Adulte conscient qui s’étouffe, toux inefficace : ordre des gestes. ⇒ Ordre
@@ -5086,6 +5170,8 @@ x On balaye la bouche au doigt à l’aveugle ⇄ On ne retire que ce qu’on vo
 ~ Il respire mal : comment trouver la cause ? Vrai ou faux ?
 + La radio du thorax est faite au lit ⇄ Le patient est envoyé debout en radiologie
 x Un BNP bas confirme l’OAP ⇄ Un BNP bas écarte presque l’OAP
+~ Détresse respiratoire, l’ordre des examens : vrai ou faux ?
+~ D-dimères, échographie et angioscanner dans l’IRA : vrai ou faux ?
 
 @ r61-dra-v-causes-adulte
 = Insuffisance respiratoire aiguë de l’adulte : vrai ou faux ? ⇒ Pneumonie, OAP, BPCO, EP : causes fréquentes
@@ -5110,6 +5196,8 @@ x Une femme enceinte reçoit des compressions abdominales ⇄ Une femme enceinte
 ~ Il manque d’air : vrai ou faux ?
 + Le tirage est un signe de lutte ⇄ Le tirage est un signe de sommeil
 x Une SpO₂ à 98 % exclut toute gravité ⇄ Une SpO₂ normale n’exclut pas l’épuisement
+~ IRA, seuils gazométriques et signes : vrai ou faux ?
+~ Hypoxémie et hypercapnie, les définitions : vrai ou faux ?
 
 @ r61-dra-v-epiglottite-gestes
 = Enfant suspect d’épiglottite : vrai ou faux ? ⇒ Laisser assis, oxygène, transfert médicalisé
@@ -5127,12 +5215,16 @@ x Une SpO₂ à 98 % exclut toute gravité ⇄ Une SpO₂ normale n’exclut pas
 ~ Donner de l’oxygène en urgence : vrai ou faux ?
 + Le débit se règle sur la saturation ⇄ Le débit d’oxygène est fixé à 15 L/min
 x On vise 100 % de saturation ⇄ On ne vise pas 100 % chez tous
+~ Oxygène, débit et cible de saturation : vrai ou faux ?
+~ Détresse respiratoire, l’oxygène d’abord : vrai ou faux ?
 
 @ r61-dra-v-oap-radio-vf
 = Radiographie d’un OAP cardiogénique : vrai ou faux ? ⇒ Opacités bilatérales péri-hilaires, cardiomégalie
 ~ Radio d’un cœur qui déborde sur les poumons : vrai ou faux ?
 + Le cœur est souvent gros ⇄ Le cœur est souvent petit
 x Les images sont celles d’un seul lobe ⇄ Les images sont des deux côtés
+~ OAP cardiogénique, l’image thoracique : vrai ou faux ?
+~ Signes radiologiques d’un œdème pulmonaire : vrai ou faux ?
 
 @ r61-dra-v-orient-anamnese
 = Associe chaque élément d’anamnèse à l’hypothèse qu’il suggère. ⇒ Alitement : EP ; orthopnée : OAP ; fièvre, toux : pneumonie
@@ -5150,12 +5242,16 @@ x Les images sont celles d’un seul lobe ⇄ Les images sont des deux côtés
 ~ Radio d’une pneumonie à pneumocoque : vrai ou faux ?
 + On voit les bronches aérées dans l’opacité ⇄ Les bronches sont invisibles dans l’opacité
 x L’image disparaît avant la fièvre ⇄ L’image disparaît après la fièvre
+~ PFLA, l’opacité à la radio : vrai ou faux ?
+~ Opacité d’un lobe pulmonaire : vrai ou faux ?
 
 @ r61-dra-w-bilan-vf
 = Bilan d’une insuffisance respiratoire aiguë de l’adulte : vrai ou faux ? ⇒ Gaz du sang, radiographie, ECG d’emblée
 ~ Détresse respiratoire : quels examens ? Vrai ou faux ?
 + Les gaz du sang mesurent la gravité ⇄ Les gaz du sang sont facultatifs
 x La spirométrie est faite en urgence ⇄ La spirométrie attend l’état stable
+~ IRA de l’adulte, les examens d’urgence : vrai ou faux ?
+~ Dyspnée aiguë sévère, le bilan étiologique : vrai ou faux ?
 
 @ r61-dra-w-causes-adulte
 = BPCO connue, majoration de dyspnée et d’expectoration purulente : cause de l’IRA ? ⇒ Exacerbation de BPCO
@@ -5174,6 +5270,8 @@ x La spirométrie est faite en urgence ⇄ La spirométrie attend l’état stab
 ~ Corps étranger dans une bronche : vrai ou faux ?
 + L’endoscopie enlève l’objet ⇄ L’antibiotique dissout l’objet
 x L’âge typique est 10 ans ⇄ L’âge typique est de 1 à 3 ans
+~ Corps étranger bronchique, évolution et radio : vrai ou faux ?
+~ Corps étranger inhalé passé inaperçu : vrai ou faux ?
 
 @ r61-dra-w-ce-signes
 = Enfant : signes d’un syndrome de pénétration ? ⇒ Suffocation brutale ; Toux quinteuse ; Cyanose transitoire
@@ -5575,7 +5673,7 @@ x L’âge typique est 10 ans ⇄ L’âge typique est de 1 à 3 ans
 
 @ edn-360-decompression
 = Exsufflation d’un pneumothorax : vrai ou faux ? ⇒ Aiguille ou cathéter, 2e espace médioclaviculaire, primaire symptomatique, en ambulatoire possible
-~ Aspiration de l’air à l’aiguille : vrai ou faux ?
+~ L’exsufflation à l’aiguille : vrai ou faux ?
 + On pique au bord supérieur de la côte ⇄ On pique au bord inférieur de la côte
 x On pique au milieu du sternum ⇄ On ne pique jamais le sternum
 ~ Exsufflation à l’aiguille : vrai ou faux ?
@@ -5704,6 +5802,8 @@ x On pique au milieu du sternum ⇄ On ne pique jamais le sternum
 ~ Poumon totalement décollé : vrai ou faux ?
 + Le thorax sonne creux de ce côté ⇄ Le thorax est mat de ce côté
 x Le murmure est renforcé ⇄ Le murmure a disparu
+~ Radio d’un pneumothorax complet : vrai ou faux ?
+~ Pneumothorax complet, signes et tolérance : vrai ou faux ?
 
 @ r61-pnx-q3-vm1
 = Pneumothorax chez un patient sous ventilation mécanique : mécanisme ? ⇒ Barotraumatisme
@@ -5738,6 +5838,8 @@ x Le murmure est renforcé ⇄ Le murmure a disparu
 ~ Bulle ou pneumothorax ? Vrai ou faux ?
 + Le scanner aide à faire la différence ⇄ Le scanner n’aide pas à faire la différence
 x Un petit décollement est bien toléré sur un emphysème ⇄ Un petit décollement peut être grave sur un poumon malade
+~ Bulle d’emphysème et air pleural : vrai ou faux ?
+~ Pneumothorax chez un emphysémateux : vrai ou faux ?
 
 @ r61-pnx-u-echo
 = Échographie pleurale : signe évoquant un pneumothorax ? ⇒ Abolition du glissement pleural
@@ -5762,6 +5864,8 @@ x Un petit décollement est bien toléré sur un emphysème ⇄ Un petit décoll
 ~ Un pneumothorax chez un jeune fumeur : vrai ou faux ?
 + Le fumeur grand et mince y est exposé ⇄ Le tabac en protège
 x Le poumon se remplit de liquide ⇄ Le poumon se rétracte
+~ Un pneumothorax, primaire ou secondaire : vrai ou faux ?
+~ Pneumothorax, définitions : vrai ou faux ?
 
 @ r61-pnx-v-etio
 = Pneumothorax chez un emphysémateux : type ? ⇒ Spontané secondaire
@@ -5803,6 +5907,8 @@ x Le poumon se remplit de liquide ⇄ Le poumon se rétracte
 ~ Le pneumothorax et ses causes : vrai ou faux ?
 + La douleur est brutale ⇄ La douleur monte sur des semaines
 x Il touche surtout la femme âgée ⇄ Le primaire touche surtout l’homme jeune
+~ Le pneumothorax, siège de l’air et terrain : vrai ou faux ?
+~ Un pneumothorax spontané ou traumatique : vrai ou faux ?
 
 @ r61-pnx-w-etio-iatro
 = Dyspnée après pose d’un cathéter veineux sous-clavier : complication ? ⇒ Pneumothorax iatrogène
@@ -5849,6 +5955,8 @@ x Il touche surtout la femme âgée ⇄ Le primaire touche surtout l’homme jeu
 ~ Pneumothorax : que faire ? Vrai ou faux ?
 + Prendre l’avion est interdit avant la guérison ⇄ Prendre l’avion est possible le jour même
 x Le tabac n’a pas d’influence ⇄ Le tabac augmente les récidives
+~ Drainer, exsuffler ou surveiller un pneumothorax : vrai ou faux ?
+~ Traitement d’un pneumothorax spontané : vrai ou faux ?
 
 @ r61-pnx-y-gr4
 = Pneumothorax : fréquence cardiaque au-delà de laquelle on parle de gravité ? ⇒ 120
@@ -6264,6 +6372,8 @@ x Le tabac n’a pas d’influence ⇄ Le tabac augmente les récidives
 ~ Mal à l’épaule : quelles images ? Vrai ou faux ?
 + Des calcifications se voient à la radiographie ⇄ Une radiographie ne montre pas les calcifications
 x L’IRM se fait d’emblée ⇄ L’IRM se discute après les radios et l’échographie
+~ Radiographie et échographie d’une épaule douloureuse : vrai ou faux ?
+~ Imagerie de l’épaule, l’ordre des examens : vrai ou faux ?
 
 @ r61-pa-r-che1
 = Entorse grave de cheville : objectif de la radiographie ? ⇒ Éliminer une fracture
@@ -6341,9 +6451,11 @@ x L’IRM se fait d’emblée ⇄ L’IRM se discute après les radios et l’é
 
 @ r61-pa-u-men
 = Lésions méniscales : vrai ou faux ? ⇒ Traumatique jeune, dégénérative après 40 ans
-~ Ménisque abîmé : vrai ou faux ?
+~ Lésions d’un ménisque : vrai ou faux ?
 + La douleur siège sur l’interligne ⇄ La douleur siège sur la rotule
 x Toute lésion se retire au bloc ⇄ Une lésion dégénérative se traite d’abord sans chirurgie
+~ Les lésions du ménisque après 45 ans : vrai ou faux ?
+~ Lésions méniscales, traumatiques ou d’usure : vrai ou faux ?
 
 @ r61-pa-v-def
 = Atteinte de l’insertion osseuse d’un tendon ou d’un ligament ? ⇒ Enthésopathie
@@ -6368,6 +6480,8 @@ x Toute lésion se retire au bloc ⇄ Une lésion dégénérative se traite d’
 ~ Tendon douloureux : vrai ou faux ?
 + La palpation du tendon fait mal ⇄ La palpation du tendon est indolore
 x Une radio normale l’exclut ⇄ La radio est souvent normale
+~ Tendinopathie, les tests cliniques : vrai ou faux ?
+~ Examiner un tendon malade : vrai ou faux ?
 
 @ r61-pa-w-burs-germ
 = Germe le plus fréquent d’une bursite septique ? ⇒ Staphylococcus aureus
@@ -6456,6 +6570,8 @@ x Une radio normale l’exclut ⇄ La radio est souvent normale
 ~ Épaule atroce depuis hier : vrai ou faux ?
 + Une calcification qui se résorbe en est souvent la cause ⇄ Une fracture en est souvent la cause
 x Le patient dort bien ⇄ La douleur empêche de dormir
+~ Épaule aiguë hyperalgique, la conduite : vrai ou faux ?
+~ Crise de résorption calcique de l’épaule : vrai ou faux ?
 
 @ r61-pa-y-co3
 = Rupture traumatique de coiffe chez un sujet actif : délai de l’avis chirurgical ? ⇒ Précoce
@@ -6728,6 +6844,8 @@ x Le patient dort bien ⇄ La douleur empêche de dormir
 ~ Plaque, vis ou prothèse : vrai ou faux ?
 + Une prothèse peut s’user avec les années ⇄ Une prothèse dure en général toute une vie sans usure
 x Une plaque dispense l’os de consolider ⇄ L’os doit consolider malgré la plaque
+~ Matériel d’ostéosynthèse ou prothèse articulaire : vrai ou faux ?
+~ Prothèse et ostéosynthèse, les différences : vrai ou faux ?
 
 @ r61-prot-q-def2
 = Fracture diaphysaire du fémur de l’adulte : matériel d’ostéosynthèse usuel ? ⇒ Clou centromédullaire
@@ -6815,6 +6933,8 @@ x Une plaque dispense l’os de consolider ⇄ L’os doit consolider malgré la
 ~ Plaque infectée dans les semaines après la pose : vrai ou faux ?
 + Une cicatrice qui coule est suspecte ⇄ Une cicatrice qui coule est normale
 x On traite sans reprendre au bloc ⇄ Une reprise au bloc est en général nécessaire
+~ Matériel d’ostéosynthèse infecté : vrai ou faux ?
+~ Infection postopératoire précoce sur matériel : vrai ou faux ?
 
 @ r61-prot-x-in2
 = Infection précoce d’ostéosynthèse : ordonne la prise en charge. ⇒ Avis chirurgical urgent
@@ -7159,6 +7279,8 @@ x On traite sans reprendre au bloc ⇄ Une reprise au bloc est en général néc
 ~ Hanche cassée : vrai ou faux ?
 + Le membre est raccourci et tourné en dehors ⇄ Le membre est allongé et tourné en dedans
 x On attend une semaine pour opérer ⇄ On opère si possible dans les 48 heures
+~ Fracture du col ou luxation de hanche : vrai ou faux ?
+~ Examen d’une fracture du fémur proximal : vrai ou faux ?
 
 @ r61-frac-u-urg1
 = Fracture du fémur proximal opérée du sujet âgé : reprise de l’appui ? ⇒ Précoce, selon la douleur
@@ -7468,6 +7590,8 @@ x On attend une semaine pour opérer ⇄ On opère si possible dans les 48 heure
 ~ Fracture du condyle externe de l’enfant : vrai ou faux ?
 + Elle touche le cartilage de croissance ⇄ Elle épargne le cartilage de croissance
 x Elle se surveille sans radiographie ⇄ Elle peut se déplacer sous plâtre
+~ Condyle latéral de l’humérus chez l’enfant : vrai ou faux ?
+~ Fracture du condyle latéral, traitement et risques : vrai ou faux ?
 
 @ r61-frenf-r-img1
 = Associer situation et imagerie chez l’enfant ⇒ Associer
@@ -7502,6 +7626,8 @@ x Elle se surveille sans radiographie ⇄ Elle peut se déplacer sous plâtre
 ~ Enfant qui se tord la cheville : vrai ou faux ?
 + La radio peut être normale malgré la lésion ⇄ Une radio normale écarte la lésion
 x Une entorse est plus fréquente qu’une lésion osseuse avant 10 ans ⇄ L’os cède plus que le ligament avant 10 ans
+~ Entorse ou décollement chez l’enfant : vrai ou faux ?
+~ Cheville de l’enfant, radio et fractures : vrai ou faux ?
 
 @ r61-frenf-u-pec
 = Enfant de {2-6} ans traumatisé : échelle d’évaluation de la douleur ? ⇒ EVENDOL
@@ -7584,6 +7710,8 @@ x Une entorse est plus fréquente qu’une lésion osseuse avant 10 ans ⇄ L’
 ~ Enfant fracturé : accident ou coups ? Vrai ou faux ?
 + Des fractures d’âges différents alertent ⇄ Des fractures d’âges différents sont banales
 x Un enfant de 3 mois se casse le fémur en roulant ⇄ Un bébé qui ne marche pas se casse rarement un os seul
+~ Fractures suspectes de maltraitance : vrai ou faux ?
+~ Fractures du nourrisson, lesquelles alertent ? Vrai ou faux ?
 
 @ r61-frenf-y-pc1
 = Fracture de membre chez l’enfant : mesures initiales ? ⇒ Retrait des bagues ; Mise à jeun si geste prévu ; Recherche de complications vasculonerveuses ; Vérification des vaccinations
@@ -7606,6 +7734,8 @@ x Un enfant de 3 mois se casse le fémur en roulant ⇄ Un bébé qui ne marche 
 ~ Coude cassé d’un enfant : vrai ou faux ?
 + Le pouls radial se vérifie avant et après ⇄ Le pouls radial se vérifie à la visite de contrôle
 x Un plâtre serré soulage la douleur ⇄ Une douleur sous plâtre fait ouvrir le plâtre
+~ Fracture du coude de l’enfant, les risques : vrai ou faux ?
+~ Supracondylienne, vaisseaux et nerfs : vrai ou faux ?
 
 @ r61-frenf-z-sc2
 = Après fracture supracondylienne, douleur croissante à l’extension passive des doigts : complication ? ⇒ Syndrome des loges
@@ -7866,6 +7996,8 @@ x Un plâtre serré soulage la douleur ⇄ Une douleur sous plâtre fait ouvrir 
 ~ Plâtre douloureux : que faire ? Vrai ou faux ?
 + Le pouls et la sensibilité sont vérifiés ⇄ Le pouls n’a pas besoin d’être vérifié
 x On rappelle le patient dans une semaine ⇄ On voit le patient le jour même
+~ Douleur sous plâtre : vrai ou faux ?
+~ Patient plâtré qui a mal, la conduite : vrai ou faux ?
 
 @ r61-plat-p-urg1
 = Syndrome des loges suspecté sous plâtre : ordonnez la conduite. ⇒ Fendre le plâtre et le matelassage
@@ -7900,12 +8032,16 @@ x On rappelle le patient dans une semaine ⇄ On voit le patient le jour même
 ~ Un bon plâtre : vrai ou faux ?
 + Les doigts doivent rester visibles ⇄ Les doigts sont recouverts
 x Des fourmis sous plâtre sont normales ⇄ Des fourmis sous plâtre font consulter
+~ Poser un plâtre dans les règles : vrai ou faux ?
+~ Immobilisation plâtrée, la pose et le contrôle : vrai ou faux ?
 
 @ r61-plat-v-cause
 = Causes de douleur sous plâtre : vrai ou faux ? ⇒ Loges, compression, thrombose, déplacement
 ~ Mal sous le plâtre : pourquoi ? Vrai ou faux ?
 + Un plâtre trop serré comprime ⇄ Un plâtre ne peut pas comprimer
 x On double l’antalgique et on attend ⇄ On contrôle le plâtre sans attendre
+~ Douleur sous plâtre, les causes : vrai ou faux ?
+~ Membre plâtré douloureux, à quoi penser ? Vrai ou faux ?
 
 @ r61-plat-v-hbpm
 = Plâtre du membre inférieur, appui interdit, facteurs de risque. Prévention à prescrire ? ⇒ HBPM préventive
@@ -7924,6 +8060,8 @@ x On double l’antalgique et on attend ⇄ On contrôle le plâtre sans attendr
 ~ Poser un plâtre ou une résine : vrai ou faux ?
 + On contrôle le pouls et la sensibilité après la pose ⇄ Le contrôle se fait au retrait
 x La peau abîmée se plâtre sans regarder ⇄ La peau est inspectée avant
+~ Immobiliser un membre par plâtre : vrai ou faux ?
+~ Technique d’un plâtre circulaire : vrai ou faux ?
 
 @ r61-plat-v-urg
 = Douleur et troubles sensitifs sous un plâtre. Premier geste ? ⇒ Fendre le plâtre
@@ -8206,6 +8344,8 @@ x La peau abîmée se plâtre sans regarder ⇄ La peau est inspectée avant
 ~ Tester le patient source : vrai ou faux ?
 + Les hépatites B et C sont aussi cherchées ⇄ Seul le VIH est cherché
 x Une source inconnue interdit le traitement ⇄ Un traitement reste possible si la source est inconnue
+~ Statut du patient source après une piqûre : vrai ou faux ?
+~ AES : que demander à la personne source ? Vrai ou faux ?
 
 @ r61-aes-s2-vio1
 = Après un viol : mesures à proposer ? ⇒ Prophylaxie VIH selon l’évaluation ; Contraception d’urgence ; Sérologies initiales ; Test de grossesse
@@ -8336,6 +8476,8 @@ x Une source inconnue interdit le traitement ⇄ Un traitement reste possible si
 ~ Soignant non protégé, piqûre avec un sang AgHBs + : vrai ou faux ?
 + Le vaccin se complète par d’autres doses ⇄ Une seule dose de vaccin suffit
 x On attend la sérologie à 3 mois pour agir ⇄ On agit dans les 48 à 72 heures
+~ Protection contre l’hépatite B après exposition au sang : vrai ou faux ?
+~ AES à risque VHB, que donner ? Vrai ou faux ?
 
 @ r61-aes-z-hb2
 = Soignant vacciné dont l’anti-HBs a dépassé 10 UI/L une fois, puis a baissé : statut ? ⇒ Protégé
@@ -8587,7 +8729,7 @@ x On attend la sérologie à 3 mois pour agir ⇄ On agit dans les 48 à 72 heur
 
 @ lot-357-01
 = Péritonite aiguë : vrai ou faux ? ⇒ Inflammation aiguë du péritoine, urgence médicochirurgicale, mortalité élevée
-~ Ventre de bois et fièvre : vrai ou faux ?
+~ La péritonite, ventre de bois et fièvre : vrai ou faux ?
 ~ Inflammation aiguë du péritoine : vrai ou faux ?
 + Une perforation digestive en est une cause ⇄ Une gastroentérite virale en est la cause habituelle
 
@@ -8857,7 +8999,7 @@ x Un verre isolé en est la cause habituelle ⇄ Une CPRE peut en être la cause
 
 @ r61-panq-n3-def1
 = Attaque de panique : définition, vrai ou faux ? ⇒ Vrai/Faux
-~ Bouffée de peur intense, les critères : vrai ou faux ?
+~ L’attaque de panique, les critères : vrai ou faux ?
 ~ Qu’appelle-t-on une attaque de panique ? Vrai ou faux ?
 + Au moins 4 symptômes sur 13 ⇄ Au moins 8 symptômes sur 13
 + Elle peut réveiller le patient la nuit ⇄ Elle épargne le sommeil
@@ -9088,8 +9230,8 @@ x Le second pic est cardiaque ⇄ Le second pic est infectieux
 
 @ r61-frenf-o-per1
 = Périoste de l’enfant : vrai ou faux ? ⇒ Évaluer
-~ Os d’enfant et remodelage : vrai ou faux ?
-~ Enveloppe de l’os jeune : vrai ou faux ?
+~ Le périoste et le remodelage : vrai ou faux ?
+~ Périoste, enveloppe de l’os jeune : vrai ou faux ?
 x La consolidation est lente ⇄ La consolidation est rapide
 x Il se rompt facilement ⇄ Il limite le déplacement
 
@@ -9520,3 +9662,8 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 = Vrai ou faux sur la capsulite rétractile ⇒ Diagnostic clinique ; radiographies normales
 ~ Épaule gelée : vrai ou faux ?
 ~ Épaule raide dans tous les sens : vrai ou faux ?
+
+@ lot-367-02
+= Vrai ou faux sur l’impact de la pollution de l’air en France ? ⇒ Environ 40 000 décès par an liés aux PM2,5
+~ Air pollué et santé en France : vrai ou faux ?
+~ Particules fines et radon : vrai ou faux ?

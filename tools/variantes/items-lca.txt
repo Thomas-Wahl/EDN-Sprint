@@ -274,9 +274,11 @@ x Un arrêt décidé par les investigateurs seuls est la règle ⇄ Un comité i
 
 @ r61-lca-aveugle-diag
 = Étude diagnostique : vrai ou faux ? ⇒ Recrutement consécutif, référence chez tous, lectures en aveugle
-~ Évaluer un test diagnostique : vrai ou faux ?
+~ Qualité d’une étude diagnostique : vrai ou faux ?
 + Des patients douteux doivent être inclus ⇄ Seuls des cas évidents doivent être inclus
 x Les témoins sains suffisent ⇄ Des témoins sains surestiment les performances
+~ Évaluer la performance d’un test : vrai ou faux ?
+~ Biais d’une étude de test diagnostique : vrai ou faux ?
 
 @ r61-lca-aveugle-impossible
 = Essai chirurgie contre médicament, aveugle impossible : comment limiter les biais ? ⇒ Évaluation du critère en aveugle ; Critère objectif ; Comité d’adjudication indépendant
@@ -673,7 +675,7 @@ x H1 affirme que les traitements sont identiques ⇄ H1 affirme que les traiteme
 
 @ r61-lca-hypothese-posthoc
 = Hypothèse formulée après l’examen des données : vrai ou faux ? ⇒ Exploratoire ; doit être confirmée sur de nouvelles données
-~ Idée née en regardant les résultats : vrai ou faux ?
+~ Hypothèse née en regardant les résultats : vrai ou faux ?
 + Le risque de faux positif est élevé ⇄ Le risque de faux positif est nul
 x Un p < 0,001 la rend prouvée ⇄ Même un p < 0,001 ne la prouve pas
 ~ Une hypothèse post hoc : vrai ou faux ?

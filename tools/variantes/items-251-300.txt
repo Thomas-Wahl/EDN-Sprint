@@ -461,7 +461,7 @@ x Un régime strict est prescrit ⇄ Un régime strict est déconseillé
 
 @ r61-obes-x-tt2
 = Obésité abdominale : vrai ou faux ? ⇒ Vrai
-~ Graisse du ventre : que sais-tu ?
+~ L’obésité du ventre : que sais-tu ?
 ~ Obésité du tronc : vrai ou faux ?
 + Elle augmente le risque de diabète ⇄ Elle diminue le risque de diabète
 
@@ -1034,7 +1034,7 @@ x Une ponction du lymphœdème est conseillée ⇄ Une ponction du lymphœdème 
 @ r61-oedm-p-god1
 = Œdème de rétention hydrosodée : vrai ou faux ? ⇒ Vrai/Faux
 ~ Œdème par excès de sel et d’eau : que sais-tu ?
-~ Jambes gonflées qui gardent la marque du doigt : tri du vrai et du faux.
+~ Un œdème qui garde la marque du doigt : tri du vrai et du faux.
 + Il est blanc, mou et indolore ⇄ Il est dur, rouge et douloureux
 
 @ r61-oedm-p-god2
@@ -1081,6 +1081,8 @@ x Une ponction du lymphœdème est conseillée ⇄ Une ponction du lymphœdème 
 ~ Trop d’eau et de sel : vrai ou faux ?
 + Un épanchement pleural est possible ⇄ Un épanchement pleural est exclu
 x Les œdèmes apparaissent avant toute prise de poids ⇄ Le poids augmente avant les œdèmes
+~ La rétention d’eau et de sel, les signes : vrai ou faux ?
+~ Œdèmes et poids d’un patient en surcharge : vrai ou faux ?
 
 @ r61-oedm-v-def
 = Excès de liquide dans le secteur interstitiel ? ⇒ Œdème
@@ -1771,6 +1773,8 @@ x Une bandelette négative exclut un myélome ⇄ Une bandelette négative n’e
 ~ Combien d’albumine ou de protéines est anormal ? Vrai ou faux ?
 + Un effort intense peut donner une protéinurie passagère ⇄ Une protéinurie d’effort signe une maladie rénale
 x Une bandelette négative exclut un myélome ⇄ Une bandelette négative n’exclut pas un myélome
+~ Seuils de protéinurie et d’albuminurie : vrai ou faux ?
+~ Protéinurie, à partir de quand ? Vrai ou faux ?
 
 @ r61-snep-v-rpc
 = Rapport protéinurie/créatininurie physiologique : valeur maximale ? ⇒ 15 mg/mmol
@@ -2088,6 +2092,8 @@ x Le risque infectieux est nul sans corticoïdes ⇄ Le risque infectieux existe
 ~ Que lit la case « sang » d’une bandelette ? Vrai ou faux ?
 + L’eau de Javel peut fausser sa lecture ⇄ L’eau de Javel améliore sa lecture
 x Elle distingue hématies et hémoglobine à coup sûr ⇄ Elle ne sépare pas sûrement hématies et hémoglobine
+~ Bandelette positive au sang, l’interpréter : vrai ou faux ?
+~ BU et sang, vrais et faux positifs : vrai ou faux ?
 
 @ r61-hemu-h-def1
 = Bandelette positive pour le sang : examen de confirmation ? ⇒ Examen cytologique urinaire
@@ -2194,6 +2200,8 @@ x Elle distingue hématies et hémoglobine à coup sûr ⇄ Elle ne sépare pas 
 ~ Du sang dans les urines : vrai ou faux ?
 + Les caillots évoquent une cause urologique ⇄ Les caillots évoquent une cause glomérulaire
 x Un anticoagulant suffit à expliquer une hématurie ⇄ Sous anticoagulant, on cherche quand même une cause
+~ Hématurie, bandelette et cytologie : vrai ou faux ?
+~ Urines rouges, hématurie ou non ? Vrai ou faux ?
 
 @ r61-hemu-w-arbre
 = Hématurie : premier temps de l’arbre diagnostique ? ⇒ Confirmer la présence d’hématies
@@ -3283,6 +3291,8 @@ x Un anticoagulant suffit à expliquer une hématurie ⇄ Sous anticoagulant, on
 ~ Protéger des reins malades : vrai ou faux ?
 + Un iSGLT2 ralentit la perte de fonction ⇄ Un iSGLT2 accélère la perte de fonction
 x Il faut manger beaucoup de sel ⇄ Le sel est limité à environ 6 g par jour
+~ Ralentir une maladie rénale chronique : vrai ou faux ?
+~ Objectifs de tension et de protéinurie de l’IRC : vrai ou faux ?
 
 @ r61-irc-u-np2
 = MRC : apport protéique conseillé (g/kg/j) ? ⇒ 0,8 g/kg/j
@@ -3795,6 +3805,8 @@ x Il faut manger beaucoup de sel ⇄ Le sel est limité à environ 6 g par jour
 ~ Vivre avec des calculs : vrai ou faux ?
 + Il faut boire plus de 2 litres par jour ⇄ Il faut boire moins d’un litre par jour
 x Le sel protège des calculs ⇄ Trop de sel favorise les calculs
+~ Lithiase urinaire, expulsion et régime : vrai ou faux ?
+~ Calculs calciques, régime et médicaments : vrai ou faux ?
 
 @ r61-lith-u2-fdr1
 = Facteurs favorisant la lithiase urinaire ? ⇒ Faibles apports hydriques ; Apports excessifs en oxalate ; Excès de sel et de protéines animales ; Immobilisation prolongée
@@ -4774,12 +4786,16 @@ x Le sel protège des calculs ⇄ Trop de sel favorise les calculs
 ~ Insuffisant rénal au potassium un peu haut : vrai ou faux ?
 + Limiter les aliments riches en potassium aide ⇄ Les fruits secs sont conseillés
 x Les sels de régime sont sans danger ⇄ Les sels de régime contiennent du potassium
+~ Kaliémie élevée de l’IRC, que faire ? Vrai ou faux ?
+~ Contrôler le potassium d’un insuffisant rénal : vrai ou faux ?
 
 @ r61-el-v-hyperna-diag
 = Hypernatrémie : vrai ou faux ? ⇒ Natrémie > 145 mmol/L, déficit en eau
 ~ Natrémie trop haute : vrai ou faux ?
 + La soif est le premier signe ⇄ La soif disparaît d’abord
 x Elle vient en général d’un excès de sel mangé ⇄ Elle vient en général d’un manque d’eau
+~ L’hypernatrémie, mécanisme et urines : vrai ou faux ?
+~ Une hypernatrémie, comment l’interpréter ? Vrai ou faux ?
 
 @ r61-el-v-hyperna-grave
 = Hypernatrémie aiguë sévère : lésion cérébrale redoutée ? ⇒ Hémorragie intracérébrale
@@ -4803,6 +4819,8 @@ x Elle vient en général d’un excès de sel mangé ⇄ Elle vient en généra
 ~ Remonter le calcium : vrai ou faux ?
 + Le calcium IV se fait sous scope ⇄ Le calcium IV se fait sans surveillance
 x Un diurétique de l’anse aide ⇄ Un diurétique de l’anse fait perdre du calcium
+~ Traiter une hypocalcémie : vrai ou faux ?
+~ Calcium, magnésium et vitamine D : vrai ou faux ?
 
 @ r61-el-v-hypok-indic
 = Situations justifiant un dosage de la kaliémie ? ⇒ Diurétique thiazidique ; Diarrhée profuse ; Troubles du rythme
@@ -4828,7 +4846,7 @@ x Un diurétique de l’anse aide ⇄ Un diurétique de l’anse fait perdre du 
 
 @ r61-el-v-kcl-vf
 = Hypokaliémie sévère traitée par KCl IV : vrai ou faux ? ⇒ Perfusion lente sous scope
-~ Perfuser du potassium : que sais-tu ?
+~ KCl intraveineux : que sais-tu ?
 ~ KCl IV : tri du vrai et du faux.
 + Il est dilué avant la perfusion ⇄ Il est injecté pur
 
@@ -5070,6 +5088,8 @@ x Un diurétique de l’anse aide ⇄ Un diurétique de l’anse fait perdre du 
 ~ Corriger trop vite un sodium bas : vrai ou faux ?
 + La dénutrition augmente le danger ⇄ La dénutrition protège
 x Le danger survient dans la première heure ⇄ Les signes apparaissent après quelques jours
+~ Myélinolyse centropontine, qui est à risque ? Vrai ou faux ?
+~ Hyponatrémie, éviter une correction excessive : vrai ou faux ?
 
 @ r61-el-w-na-indic
 = Natrémie à 122 mmol/L : sévérité biologique ? ⇒ Profonde
@@ -5097,7 +5117,7 @@ x Le danger survient dans la première heure ⇄ Les signes apparaissent après 
 @ r61-el-y-gr1
 = Conséquences d’une acidose sévère : vrai ou faux ? ⇒ Vrai
 ~ Acidose grave : que fait-elle au corps ?
-~ pH très bas : tri du vrai et du faux.
+~ Acidose à pH très bas : tri du vrai et du faux.
 + Elle fait sortir le potassium des cellules ⇄ Elle fait entrer le potassium dans les cellules
 
 @ r61-el-y-gr2
@@ -5122,6 +5142,8 @@ x Le danger survient dans la première heure ⇄ Les signes apparaissent après 
 ~ Hypernatrémie ancienne à corriger : vrai ou faux ?
 + On vise au plus 10 mmol/L par jour ⇄ On vise 30 mmol/L par jour
 x L’eau pure se perfuse dans la veine ⇄ L’eau pure ne se perfuse jamais
+~ L’hypernatrémie chronique et sa correction : vrai ou faux ?
+~ Une hypernatrémie de plus de deux jours : vrai ou faux ?
 
 @ r61-el-y-na3
 = Hypernatrémie déshydratée : ordre de la prise en charge ? ⇒ Restaurer la volémie
@@ -5176,6 +5198,8 @@ x L’eau pure se perfuse dans la veine ⇄ L’eau pure ne se perfuse jamais
 ~ Potassium haut et tracé : vrai ou faux ?
 + Un bloc de conduction peut apparaître ⇄ La conduction s’accélère
 x L’ECG se fait après le traitement ⇄ L’ECG se fait tout de suite
+~ Tracé d’une hyperkaliémie : vrai ou faux ?
+~ Onde P, QRS et potassium : vrai ou faux ?
 
 @ r61-k-j-ind1
 = Situations justifiant un dosage de la kaliémie ? ⇒ Vomissements répétés ; Insuffisance rénale ; Traitement par IEC
@@ -5244,6 +5268,8 @@ x L’ECG se fait après le traitement ⇄ L’ECG se fait tout de suite
 ~ Potassium haut chez un patient en forme : vrai ou faux ?
 + Un second prélèvement vérifie le chiffre ⇄ Le premier chiffre suffit
 x L’ECG est inutile ⇄ L’ECG est fait même sans symptôme
+~ Vraie ou fausse hyperkaliémie : vrai ou faux ?
+~ Kaliémie élevée sans symptôme, que vérifier ? Vrai ou faux ?
 
 @ r61-na-hyper-causes
 = Quelles situations causent une hypernatrémie ? ⇒ Personne âgée sans accès à l’eau ; Fièvre prolongée ; Diabète insipide ; Hyperglycémie avec glycosurie
@@ -6058,6 +6084,8 @@ x L’albumine n’a pas d’influence ⇄ L’albumine modifie le calcium total
 ~ Trop de calcium : quels signes ? Vrai ou faux ?
 + La constipation est fréquente ⇄ La diarrhée est fréquente
 x Le QT s’allonge ⇄ Le QT se raccourcit
+~ Hypercalcémie, le retentissement clinique : vrai ou faux ?
+~ Calcémie élevée, signes et risques : vrai ou faux ?
 
 @ r61-hca-urgence
 = Hypercalcémie à 3,8 mmol/L avec confusion : vrai ou faux ? ⇒ Urgence, ECG, hospitalisation
@@ -6159,6 +6187,8 @@ x Le QT s’allonge ⇄ Le QT se raccourcit
 ~ Hypercalcémie et fonction des reins : vrai ou faux ?
 + Elle peut donner une insuffisance rénale ⇄ Elle épargne la fonction rénale
 x Boire peu est conseillé ⇄ Boire beaucoup est conseillé
+~ L’hypercalcémie et ses effets rénaux : vrai ou faux ?
+~ Une hypercalcémie et la diurèse : vrai ou faux ?
 
 @ r61-hca-x-si1
 = Range chaque signe de l’hypercalcémie selon l’appareil concerné. ⇒ Constipation
@@ -6187,6 +6217,8 @@ x Boire peu est conseillé ⇄ Boire beaucoup est conseillé
 ~ Calcium dangereux : que faire ? Vrai ou faux ?
 + On commence par perfuser du sérum salé ⇄ On commence par restreindre l’eau
 x La vitamine D est utile ⇄ La vitamine D est arrêtée
+~ Hypercalcémie maligne, les traitements : vrai ou faux ?
+~ Faire baisser une calcémie, comment ? Vrai ou faux ?
 
 @ r61-hca-y-tt2
 = Hypercalcémie par intoxication à la vitamine D : traitement spécifique ? ⇒ Corticoïdes
@@ -6863,6 +6895,8 @@ x La vitamine D est utile ⇄ La vitamine D est arrêtée
 ~ Lipase et pancréas : vrai ou faux ?
 + Le seuil est de 3 fois la normale ⇄ Le seuil est de 30 fois la normale
 x La lipase se redose chaque jour ⇄ Redoser la lipase est inutile
+~ Pancréatite aiguë, quels examens ? Vrai ou faux ?
+~ Lipase, amylase et scanner d’une pancréatite : vrai ou faux ?
 
 @ r61-dab-y-bi2
 = Associez la situation à l’examen biologique ajouté. ⇒ Suspicion d’ischémie : lactates
@@ -6903,6 +6937,8 @@ x Un ictère l’accompagne d’ordinaire ⇄ Un ictère signale une complicatio
 ~ Bébé qui a mal au ventre : vrai ou faux ?
 + Des vomissements verts sont une urgence ⇄ Des vomissements verts sont banals
 x Un bébé trop calme a rarement mal ⇄ Un bébé trop calme peut avoir très mal
+~ Reconnaître une douleur abdominale chez un bébé : vrai ou faux ?
+~ Le ventre douloureux du tout-petit : vrai ou faux ?
 
 @ r61-dab-y-en2
 = Associez l’outil d’évaluation de la douleur à l’âge. ⇒ EVENDOL : naissance à 7 ans
@@ -7703,6 +7739,8 @@ x Un bébé trop calme a rarement mal ⇄ Un bébé trop calme peut avoir très 
 ~ Que dit l’interrogatoire d’une dysphagie ? Vrai ou faux ?
 + Une gêne d’abord pour les solides évoque un obstacle ⇄ Une gêne d’abord pour les solides évoque un trouble moteur
 x L’endoscopie attend une perte de poids ⇄ L’endoscopie se fait devant toute dysphagie
+~ Interroger un patient dysphagique : vrai ou faux ?
+~ Dysphagie, l’histoire et le terrain : vrai ou faux ?
 
 @ r61-dysph-o-2i1
 = Examen de deuxième intention et apport : appariez. ⇒ Appariement
@@ -7923,6 +7961,8 @@ x L’endoscopie attend une perte de poids ⇄ L’endoscopie se fait devant tou
 ~ Médicaments contre les nausées : vrai ou faux ?
 + L’ondansétron constipe ⇄ L’ondansétron donne la diarrhée
 x La doxylamine est interdite pendant la grossesse ⇄ La doxylamine est possible pendant la grossesse
+~ Métoclopramide et dompéridone : vrai ou faux ?
+~ Antiémétiques, les effets indésirables : vrai ou faux ?
 
 @ r61-vomi-p-enf1
 = Vomissements de l’enfant : signes d’alarme ? ⇒ Vomissements bilieux ; Vomissements matinaux en jet avec céphalées ; Altération de l’état général
@@ -7954,7 +7994,7 @@ x La doxylamine est interdite pendant la grossesse ⇄ La doxylamine est possibl
 
 @ lot-275-02
 = Vrai ou faux sur l’examen clinique d’une splénomégalie ? ⇒ Pôle inférieur mobile à l’inspiration
-~ Palper une rate : que sais-tu ?
+~ Palper une grosse rate : que sais-tu ?
 ~ Grosse rate à l’examen : tri du vrai et du faux.
 + On la cherche patient en décubitus latéral droit ⇄ On la cherche patient assis penché en avant
 
@@ -8630,6 +8670,8 @@ x La doxylamine est interdite pendant la grossesse ⇄ La doxylamine est possibl
 ~ L’ictère bénin des premiers jours : vrai ou faux ?
 + Il débute après 24 heures de vie ⇄ Il débute dès la naissance
 x Les selles sont décolorées ⇄ Les selles sont colorées
+~ L’ictère physiologique du nouveau-né : vrai ou faux ?
+~ Un ictère bénin de la première semaine : vrai ou faux ?
 
 @ r61-ict-nn-physio
 = Ictère apparu à J3 chez un nouveau-né à terme en bonne santé : diagnostic ? ⇒ Ictère physiologique
@@ -8783,6 +8825,8 @@ x Les selles sont décolorées ⇄ Les selles sont colorées
 ~ Repérer un ictère : vrai ou faux ?
 + Il se voit vers 40 à 50 µmol/L de bilirubine ⇄ Il se voit dès 10 µmol/L de bilirubine
 x Des urines foncées signent une bilirubine libre ⇄ Des urines foncées orientent vers une bilirubine conjuguée
+~ L’ictère : où et quand le voir ? Vrai ou faux ?
+~ Ictère de l’adulte, à l’œil et au dosage : vrai ou faux ?
 
 @ r61-ict-v2-complications
 = Complications de l’insuffisance hépatocellulaire grave ? ⇒ Œdème cérébral ; Hypoglycémie ; Infections bactériennes ; Insuffisance rénale aiguë
@@ -8805,6 +8849,8 @@ x Des urines foncées signent une bilirubine libre ⇄ Des urines foncées orien
 ~ Quand le foie lâche : vrai ou faux ?
 + Le TP s’effondre ⇄ Le TP reste normal
 x Un foie qui rétrécit vite rassure ⇄ Un foie qui rétrécit vite inquiète
+~ Signes de gravité d’une insuffisance hépatique : vrai ou faux ?
+~ Insuffisance hépatique sévère, clinique et biologie : vrai ou faux ?
 
 @ r61-ict-v2-ihc-photo
 = Lésion vasculaire étoilée du thorax chez un cirrhotique : nom ? ⇒ Angiome stellaire
@@ -8817,6 +8863,8 @@ x Un foie qui rétrécit vite rassure ⇄ Un foie qui rétrécit vite inquiète
 ~ L’ictère néonatal, banal ou non : vrai ou faux ?
 + Une jaunisse avant 24 h est pathologique ⇄ Une jaunisse avant 24 h est banale
 x La bilirubine en cause est surtout conjuguée ⇄ La bilirubine en cause est surtout libre
+~ L’ictère du premier mois de vie : vrai ou faux ?
+~ Ictère physiologique du nouveau-né : vrai ou faux ?
 
 @ r61-ict-v2-nn-physio
 = Mécanismes de l’ictère physiologique du nouveau-né ? ⇒ Durée de vie courte des hématies fœtales ; Immaturité de la conjugaison ; Cycle entéro-hépatique accru
@@ -8830,15 +8878,19 @@ x La bilirubine en cause est surtout conjuguée ⇄ La bilirubine en cause est s
 
 @ r61-ict-v2-nn-ttt
 = Photothérapie de l’ictère néonatal : vrai ou faux ? ⇒ Lumière bleue, seuils selon l’âge en heures
-~ Lampe bleue du nouveau-né : vrai ou faux ?
+~ La photothérapie du nouveau-né : vrai ou faux ?
 + La peau est exposée au maximum ⇄ Le bébé reste habillé
 x Elle guérit une atrésie des voies biliaires ⇄ Elle est inutile si la bilirubine est conjuguée
+~ La lumière bleue du nouveau-né, une photothérapie : vrai ou faux ?
+~ La photothérapie, action et précautions : vrai ou faux ?
 
 @ r61-ict-v2-nn-urgent
 = Ictère du nouveau-né : vrai ou faux ? ⇒ Avant 24 h ou au-dessus du seuil : urgence
 ~ Nouveau-né jaune : vrai ou faux ?
 + Des selles blanches imposent un avis immédiat ⇄ Des selles blanches sont normales
 x Tout bébé jaune arrête le sein ⇄ L’allaitement se poursuit le plus souvent
+~ Ictère néonatal, les signes d’urgence : vrai ou faux ?
+~ Ictère nucléaire et ictère précoce : vrai ou faux ?
 
 @ r61-ict-v2-tableaux
 = Associe chaque tableau d’ictère à sa cause probable. ⇒ Douleur-fièvre-ictère : angiocholite ; ictère nu : pancréas
@@ -8850,6 +8902,8 @@ x Tout bébé jaune arrête le sein ⇄ L’allaitement se poursuit le plus souv
 ~ Le foie lâche brutalement : vrai ou faux ?
 + L’encéphalopathie signe la forme grave ⇄ L’encéphalopathie est sans valeur
 x Les sédatifs aident le malade agité ⇄ Les sédatifs sont évités
+~ Hépatite fulminante, la conduite : vrai ou faux ?
+~ Insuffisance hépatique aiguë, transplanter ? Vrai ou faux ?
 
 @ r61-ict-v2-urgence-cat
 = Angiocholite : ordonner la prise en charge ? ⇒ Hémocultures, antibiotiques, drainage biliaire
@@ -8920,6 +8974,8 @@ x Les sédatifs aident le malade agité ⇄ Les sédatifs sont évités
 ~ Foie qui fonctionne mal : quels signes sur le corps ? Vrai ou faux ?
 + Les angiomes stellaires en font partie ⇄ Les angiomes stellaires sont un signe d’HTA
 x La pilosité augmente chez l’homme ⇄ La pilosité diminue chez l’homme
+~ Foie défaillant, les signes cliniques : vrai ou faux ?
+~ Examen d’un insuffisant hépatocellulaire : vrai ou faux ?
 
 @ r61-ict-w-gilbert
 = Syndrome de Gilbert : mécanisme ? ⇒ Défaut de glucuronoconjugaison
@@ -8956,6 +9012,8 @@ x La pilosité augmente chez l’homme ⇄ La pilosité diminue chez l’homme
 ~ Bébé jaune : que faire ? Vrai ou faux ?
 + Une incompatibilité Rhésus ou ABO se recherche ⇄ Le groupe sanguin est sans intérêt
 x L’œil suffit pour juger la gravité ⇄ L’œil ne suffit pas : on mesure
+~ Ictère du nouveau-né, la surveillance : vrai ou faux ?
+~ Bilirubine du nouveau-né, mesure et seuils : vrai ou faux ?
 
 @ r61-ict-w-nn-j1
 = Ictère visible à H18 de vie : examen biologique prioritaire ? ⇒ Bilirubine totale sanguine
@@ -9062,6 +9120,8 @@ x L’œil suffit pour juger la gravité ⇄ L’œil ne suffit pas : on mesure
 ~ Jaune, sans douleur, vésicule qu’on sent sous les côtes : vrai ou faux ?
 + La jaunisse s’aggrave peu à peu ⇄ La jaunisse disparaît en deux jours
 x Un calcul de la vésicule en est la cause habituelle ⇄ Un calcul de la vésicule n’en est pas la cause habituelle
+~ Vésicule palpable et ictère : vrai ou faux ?
+~ Une grosse vésicule indolore chez un patient jaune : vrai ou faux ?
 
 @ r61-ict-x-tb2
 = Hépatite virale aiguë : prodromes possibles avant l’ictère ? ⇒ Syndrome pseudo-grippal ; Arthralgies ; Urticaire ; Asthénie
@@ -9865,6 +9925,8 @@ x On ne pique que si le patient a mal ⇄ On pique toute ascite récente ou qui 
 ~ Cirrhose encore silencieuse : vrai ou faux ?
 + Le TP peut être normal ⇄ Un TP normal l’écarte
 x La biopsie est faite d’emblée ⇄ Les tests non invasifs suffisent souvent
+~ Diagnostiquer une cirrhose compensée : vrai ou faux ?
+~ Cirrhose compensée : Fibroscan ou biopsie ? Vrai ou faux ?
 
 @ r61-cir-t-epi1
 = Cirrhose en France : causes principales ? ⇒ Alcool ; Stéatopathie métabolique ; Hépatites virales B et C
@@ -9940,6 +10002,8 @@ x La biopsie est faite d’emblée ⇄ Les tests non invasifs suffisent souvent
 ~ Cirrhotique qui vomit du sang : vrai ou faux ?
 + La ligature traite la varice rompue ⇄ La ligature est interdite en urgence
 x Un bêtabloquant arrête le saignement en cours ⇄ Un bêtabloquant ne traite pas le saignement en cours
+~ Rupture de varices, la prise en charge : vrai ou faux ?
+~ Hémorragie d’un cirrhotique, que faire ? Vrai ou faux ?
 
 @ r61-cir-v-ila-seuil
 = Seuil de polynucléaires dans l’ascite définissant l’infection (/mm³) ? ⇒ 250 /mm³
@@ -9983,12 +10047,16 @@ x Un bêtabloquant arrête le saignement en cours ⇄ Un bêtabloquant ne traite
 ~ Qu’est-ce qu’une cirrhose ? Vrai ou faux ?
 + Des nodules de régénération se forment ⇄ Le foie garde ses lobules normaux
 x Elle guérit sans séquelle en quelques jours ⇄ Elle s’installe sur des années
+~ La cirrhose, définition histologique : vrai ou faux ?
+~ La cirrhose, une fibrose particulière : vrai ou faux ?
 
 @ r61-cir-v2-diag-compensee
 = Diagnostic d’une cirrhose compensée : vrai ou faux ? ⇒ Méthodes non invasives en premier
 ~ Repérer une cirrhose qui ne se voit pas : vrai ou faux ?
 + L’élastométrie mesure la dureté du foie ⇄ L’élastométrie mesure le débit de bile
 x Des transaminases normales l’excluent ⇄ Des transaminases normales ne l’excluent pas
+~ FIB-4, échographie et biopsie : vrai ou faux ?
+~ Cirrhose sans symptôme, le diagnostic : vrai ou faux ?
 
 @ r61-cir-v2-ee-prev
 = Cirrhotique : mesures prévenant l’encéphalopathie hépatique ? ⇒ Lactulose après un épisode ; Antibioprophylaxie si hémorragie digestive ; Éviter les benzodiazépines
@@ -10018,12 +10086,16 @@ x Des transaminases normales l’excluent ⇄ Des transaminases normales ne l’
 ~ Reconnaître une cirrhose en examinant : vrai ou faux ?
 + Des ongles blancs peuvent s’y voir ⇄ Des ongles blancs font chercher une autre cause
 x Une grosse rate l’exclut ⇄ Une grosse rate évoque une hypertension portale
+~ Cirrhose, l’examen physique : vrai ou faux ?
+~ Quels signes physiques trahissent une cirrhose ? Vrai ou faux ?
 
 @ r61-cir-v2-stades-vf
 = Stades évolutifs de la cirrhose : vrai ou faux ? ⇒ Compensée puis décompensée
 ~ La cirrhose avance : vrai ou faux ?
 + Le Child-Pugh estime la gravité ⇄ Le Child-Pugh mesure la graisse du foie
 x Rien ne peut faire régresser la fibrose ⇄ Traiter la cause peut faire régresser la fibrose
+~ Cirrhose compensée et décompensée : vrai ou faux ?
+~ Évolution et pronostic d’une cirrhose : vrai ou faux ?
 
 @ r61-cir-vasoactif
 = Vasoactif à débuter dès la suspicion de rupture de varices œsophagiennes ? ⇒ Terlipressine
@@ -10047,6 +10119,8 @@ x Rien ne peut faire régresser la fibrose ⇄ Traiter la cause peut faire régr
 ~ Surveiller le foie cirrhotique : vrai ou faux ?
 + Une échographie est faite tous les 6 mois ⇄ Une échographie est faite tous les 5 ans
 x Le scanner est l’examen de dépistage ⇄ L’échographie est l’examen de dépistage
+~ Échographie et AFP chez le cirrhotique : vrai ou faux ?
+~ Cirrhose, dépister le CHC : vrai ou faux ?
 
 @ r61-cir-w-comp-ascite
 = Cirrhotique avec ascite et fièvre : examen à faire en premier ? ⇒ Ponction d’ascite exploratrice
@@ -10059,6 +10133,8 @@ x Le scanner est l’examen de dépistage ⇄ L’échographie est l’examen de
 ~ Cirrhose qui s’aggrave : vrai ou faux ?
 + Le syndrome hépatorénal en fait partie ⇄ Le syndrome hépatorénal est sans gravité
 x La rupture de varices est rarement grave ⇄ La rupture de varices met la vie en jeu
+~ Cirrhose, les complications : vrai ou faux ?
+~ Décompensations d’une cirrhose : vrai ou faux ?
 
 @ r61-cir-w-comp-hd
 = Ordonne la prise en charge d’une hémorragie variqueuse. ⇒ Remplissage prudent → vasoactif et antibiotique → endoscopie
@@ -10081,6 +10157,8 @@ x La rupture de varices est rarement grave ⇄ La rupture de varices met la vie 
 ~ Quand la fibrose devient-elle une cirrhose ? Vrai ou faux ?
 + L’architecture du foie est détruite ⇄ L’architecture du foie est conservée
 x Elle s’installe en quelques jours ⇄ Elle s’installe sur des années
+~ La cirrhose, stade et étendue : vrai ou faux ?
+~ De la fibrose F2 à la cirrhose : vrai ou faux ?
 
 @ r61-cir-w-diag-biopsie
 = Suspicion de cirrhose compensée : examen de première intention ? ⇒ Élastométrie impulsionnelle
@@ -10099,12 +10177,16 @@ x Elle s’installe en quelques jours ⇄ Elle s’installe sur des années
 ~ Foie cirrhotique à l’échographie : vrai ou faux ?
 + Une grosse rate oriente vers une hypertension portale ⇄ Une grosse rate exclut une hypertension portale
 x Un foie petit et bosselé l’écarte ⇄ Le foie peut être petit et bosselé
+~ Échographie d’une cirrhose : vrai ou faux ?
+~ Cirrhose et Doppler hépatique : vrai ou faux ?
 
 @ r61-cir-w-ee-prev
 = Prévention de l’encéphalopathie hépatique : vrai ou faux ? ⇒ Éviter sédatifs et constipation
 ~ Éviter la confusion du cirrhotique : vrai ou faux ?
 + Le lactulose est le traitement préventif ⇄ Le lactulose est interdit
 x Une hémorragie digestive ne la provoque pas ⇄ Une hémorragie digestive peut la provoquer
+~ Encéphalopathie hépatique, les facteurs déclenchants : vrai ou faux ?
+~ Prévenir une encéphalopathie du cirrhotique : vrai ou faux ?
 
 @ r61-cir-w-ee-ttt
 = Encéphalopathie hépatique récidivante sous lactulose : traitement à associer ? ⇒ Rifaximine
@@ -10127,6 +10209,8 @@ x Une hémorragie digestive ne la provoque pas ⇄ Une hémorragie digestive peu
 ~ Palper un foie de cirrhose : vrai ou faux ?
 + Sa surface peut être bosselée ⇄ Sa surface est le plus souvent lisse et souple
 x Appuyer sur le foie provoque une vive douleur ⇄ Le foie de cirrhose est indolore à la palpation
+~ Taille et consistance d’un foie cirrhotique : vrai ou faux ?
+~ Hépatomégalie et cirrhose à la palpation : vrai ou faux ?
 
 @ r61-cir-w-htp-signes
 = Cirrhose : signes cliniques d’hypertension portale ? ⇒ Splénomégalie ; Ascite ; Circulation veineuse collatérale
@@ -10154,6 +10238,8 @@ x Appuyer sur le foie provoque une vive douleur ⇄ Le foie de cirrhose est indo
 ~ Syndrome où le rein lâche à cause du foie : vrai ou faux ?
 + Une infection d’ascite peut le déclencher ⇄ Une infection d’ascite en protège
 x Les reins sont petits à l’échographie ⇄ Les reins sont normaux à l’échographie
+~ Le syndrome hépatorénal, diagnostic et conduite : vrai ou faux ?
+~ Insuffisance rénale du cirrhotique : vrai ou faux ?
 
 @ r61-cir-z-co2
 = Cirrhotique avec ascite et insuffisance rénale aiguë, sans fièvre : geste à faire ? ⇒ Ponction d’ascite exploratrice
@@ -10685,6 +10771,8 @@ x Une ascite sanglante est habituelle dans la cirrhose ⇄ Une ascite sanglante 
 ~ Liquide dans le ventre : vrai ou faux ?
 + Il faut plus d’un litre pour le percuter ⇄ Cent millilitres se percutent facilement
 x Une petite ascite se voit à l’œil nu ⇄ Une petite ascite ne se voit qu’à l’échographie
+~ L’épanchement péritonéal, ascite ou non ? Vrai ou faux ?
+~ Ascite, les pièges diagnostiques : vrai ou faux ?
 
 @ r61-asci-v-budd
 = Ascite, échographie-Doppler : veines hépatiques non visibles. Cause ? ⇒ Syndrome de Budd-Chiari
@@ -10703,12 +10791,16 @@ x Une petite ascite se voit à l’œil nu ⇄ Une petite ascite ne se voit qu�
 ~ Qu’appelle-t-on ascite ? Vrai ou faux ?
 + La matité se déplace quand le patient tourne ⇄ La matité reste fixe quand le patient tourne
 x Elle se forme dans la paroi du ventre ⇄ Elle se forme dans la cavité péritonéale
+~ L’ascite, définition et examen : vrai ou faux ?
+~ Matité et épanchement péritonéal : vrai ou faux ?
 
 @ r61-asci-v-echo
 = Imagerie de l’ascite : vrai ou faux ? ⇒ Échographie-Doppler en premier
 ~ Voir l’ascite : vrai ou faux ?
 + L’échographie guide la ponction ⇄ L’échographie n’aide pas à ponctionner
 x Le scanner sans injection étudie bien les veines ⇄ Le Doppler étudie bien les veines
+~ Échographie, Doppler et scanner d’une ascite : vrai ou faux ?
+~ Quel examen montre une ascite ? Vrai ou faux ?
 
 @ r61-asci-v-ila
 = Ponction d’ascite : 400 polynucléaires/mm³ chez un cirrhotique. Diagnostic ? ⇒ Infection d’ascite
@@ -11126,7 +11218,7 @@ x Le scanner sans injection étudie bien les veines ⇄ Le Doppler étudie bien 
 @ lot-284-06
 = Modalités de la coloscopie : vrai ou faux ? ⇒ Préparation colique, anesthésie, consentement éclairé
 ~ Coloscopie : que sais-tu ?
-~ Explorer le côlon par endoscopie : vrai ou faux ?
+~ La coloscopie, quand et comment ? Vrai ou faux ?
 + Un jeûne précède l’anesthésie ⇄ Un repas complet précède l’anesthésie
 
 @ lot-284-07
@@ -11189,6 +11281,8 @@ x Le scanner sans injection étudie bien les veines ⇄ Le Doppler étudie bien 
 ~ Intestin irritable : vrai ou faux ?
 + La douleur est liée à la selle ⇄ La douleur est indépendante de la selle
 x Un amaigrissement en fait partie ⇄ Un amaigrissement fait chercher autre chose
+~ Le SII, symptômes et examen : vrai ou faux ?
+~ Syndrome de l’intestin irritable, la clinique : vrai ou faux ?
 
 @ r61-sii-u-pec1
 = Syndrome de l’intestin irritable : principes de la prise en charge ? ⇒ Explication de la maladie bénigne ; Relation de confiance ; Limiter les examens ; Thérapies cognitivo-comportementales
@@ -12050,6 +12144,8 @@ x Le soda dégazé remplace le soluté ⇄ Le soda dégazé ne remplace pas le s
 ~ Diverticules : quand opérer ? Vrai ou faux ?
 + L’immunodépression peut faire opérer plus tôt ⇄ L’immunodépression interdit toute chirurgie
 x Des diverticules sans symptôme s’opèrent ⇄ Des diverticules sans symptôme ne s’opèrent pas
+~ Diverticulite compliquée, le traitement : vrai ou faux ?
+~ Sigmoïdite, drainer ou opérer ? Vrai ou faux ?
 
 @ r61-div-v-colo
 = Diverticulite traitée : examen à distance pour éliminer un cancer ? ⇒ Coloscopie
@@ -12392,7 +12488,7 @@ x Des diverticules sans symptôme s’opèrent ⇄ Des diverticules sans symptô
 @ lot-289-06
 = Vrai ou faux sur la hernie inguinale non compliquée de l’enfant ? ⇒ Tuméfaction intermittente lors des pleurs
 ~ Hernie de l’aine d’un enfant : que sais-tu ?
-~ Boule à l’aine d’un petit : vrai ou faux ?
+~ La hernie inguinale d’un petit enfant : vrai ou faux ?
 + L’ovaire peut s’y étrangler chez la fille ⇄ Le rein peut s’y étrangler
 
 @ r61-hern-a-pec1
@@ -13249,6 +13345,8 @@ x Il touche dix fois plus de femmes que d’hommes ⇄ Il touche un peu plus d�
 ~ Hasard, famille ou gène ? Vrai ou faux ?
 + La plupart des cancers sont sporadiques ⇄ La plupart des cancers sont héréditaires
 x Porter la mutation conduit à coup sûr au cancer ⇄ Porter la mutation augmente le risque sans certitude
+~ Prédisposition héréditaire au cancer : vrai ou faux ?
+~ Cancers dans une famille, l’origine : vrai ou faux ?
 
 @ r61-cgen-j3-so1
 = Syndrome sein-ovaire : situations justifiant une consultation d’oncogénétique ? ⇒ Cancer de l’ovaire séreux de haut grade quel que soit l’âge ; Cancer du sein triple négatif avant 60 ans ; Mutation BRCA connue dans la famille
@@ -13322,6 +13420,8 @@ x Porter la mutation conduit à coup sûr au cancer ⇄ Porter la mutation augme
 ~ Travail et cancer : vrai ou faux ?
 + L’amiante est la première cause reconnue ⇄ L’amiante n’est plus une cause reconnue
 x L’employeur déclare un cancer professionnel ⇄ Le salarié déclare un cancer professionnel
+~ Cancers d’origine professionnelle : vrai ou faux ?
+~ Exposition au travail et cancer : vrai ou faux ?
 
 @ r61-cgen-r-spo1
 = Cancers sporadiques : vrai ou faux ? ⇒ Évaluer
@@ -13376,6 +13476,8 @@ x L’employeur déclare un cancer professionnel ⇄ Le salarié déclare un can
 ~ Cancers nés du travail : vrai ou faux ?
 + Un retraité peut aussi les déclarer ⇄ Seul un salarié en activité peut les déclarer
 x Arrêter l’exposition annule aussitôt le risque ⇄ Le risque persiste après la fin de l’exposition
+~ Cancer et exposition professionnelle, les caractères : vrai ou faux ?
+~ Reconnaître un cancer professionnel : vrai ou faux ?
 
 @ r61-cgen-v-synd
 = Cancer du sein à 35 ans, mutation BRCA1 identifiée. Catégorie ? ⇒ Syndrome de prédisposition
@@ -14480,7 +14582,7 @@ x L’annonce se fait par courrier ⇄ L’annonce se fait en consultation
 @ lot-296-09
 = Agranulocytose après chimiothérapie : vrai ou faux ? ⇒ Attendue, durée prévisible, risque lié à profondeur et durée
 ~ Neutropénie de chimiothérapie : que sais-tu ?
-~ Neutropénie après une cure : vrai ou faux ?
+~ L’agranulocytose après une cure : vrai ou faux ?
 + Une fièvre impose un antibiotique en urgence ⇄ Une fièvre fait attendre les cultures
 
 @ lot-296-10
@@ -14672,6 +14774,8 @@ x L’annonce se fait par courrier ⇄ L’annonce se fait en consultation
 ~ Carbimazole et globules blancs : vrai ou faux ?
 + Une fièvre impose une NFS en urgence ⇄ Une fièvre se surveille trois jours
 x Le propylthiouracile est sans danger ensuite ⇄ Le changement pour un autre antithyroïdien est exclu
+~ Agranulocytose sous antithyroïdien : vrai ou faux ?
+~ Surveiller la NFS sous carbimazole : vrai ou faux ?
 
 @ r61-agra-y-ci2
 = Associez la classe au médicament pourvoyeur d’agranulocytose. ⇒ Antithyroïdien : carbimazole
@@ -14711,6 +14815,8 @@ x Le propylthiouracile est sans danger ensuite ⇄ Le changement pour un autre a
 ~ Moelle et agranulocytose médicamenteuse : vrai ou faux ?
 + On n’y trouve pas d’excès de blastes ⇄ On y trouve un excès de blastes
 x Le myélogramme passe avant l’hémogramme ⇄ Le myélogramme se discute si le contexte est typique
+~ Agranulocytose, que montre la moelle ? Vrai ou faux ?
+~ Myélogramme et médicament responsable : vrai ou faux ?
 
 @ r61-agra-z-my2
 = Agranulocytose : situations imposant un myélogramme ? ⇒ Autre lignée atteinte ; Cellules anormales au frottis ; Absence de médicament imputable
@@ -15091,6 +15197,8 @@ x Le myélogramme passe avant l’hémogramme ⇄ Le myélogramme se discute si 
 ~ Mal au genou chez un ado : vrai ou faux ?
 + Une radio se fait si la douleur persiste ⇄ On attend un an avant la radio
 x Un traumatisme récent exclut une tumeur ⇄ Un traumatisme peut faire découvrir une tumeur
+~ Tumeur osseuse de l’adolescent, les signes d’appel : vrai ou faux ?
+~ Douleur osseuse persistante d’un jeune : vrai ou faux ?
 
 @ r61-kenf-y-os2
 = Suspicion de tumeur osseuse maligne de l’adolescent : ordre du bilan ? ⇒ Radiographie standard
@@ -15845,6 +15953,8 @@ x Seuls les hommes âgés sont touchés ⇄ Des sujets jeunes sont touchés, don
 ~ Menuisier et cancer de l’ethmoïde : vrai ou faux ?
 + Une déclaration en maladie professionnelle est possible ⇄ La reconnaissance professionnelle est exclue
 x Le tabac en est la cause principale ⇄ Les poussières de bois en sont la cause principale
+~ Travail du bois et cancer de l’ethmoïde : vrai ou faux ?
+~ Adénocarcinome de l’ethmoïde, maladie professionnelle : vrai ou faux ?
 
 # --- item 299 ---
 
@@ -16023,6 +16133,8 @@ x Le tabac en est la cause principale ⇄ Les poussières de bois en sont la cau
 ~ Cancer de l’endomètre : comment le découvre-t-on ? Vrai ou faux ?
 + Saigner après la ménopause est le signe principal ⇄ Saigner après la ménopause est banal
 x Un frottis normal l’exclut ⇄ Un frottis normal ne l’exclut pas
+~ Révélation d’un cancer du corps utérin : vrai ou faux ?
+~ Cancer endométrial, signes et dépistage : vrai ou faux ?
 
 @ r61-colu-hpv-pos
 = Femme de {32-60} ans, test HPV positif : examen suivant ? ⇒ Cytologie réflexe
@@ -16101,6 +16213,8 @@ x Un frottis normal l’exclut ⇄ Un frottis normal ne l’exclut pas
 ~ Col malade : que voit et sent l’examinateur ? Vrai ou faux ?
 + Le toucher rectal explore les paramètres ⇄ Le toucher rectal est inutile
 x Un frottis normal élimine un cancer visible ⇄ Un col suspect se biopsie même si le frottis est normal
+~ Cancer du col, spéculum et toucher : vrai ou faux ?
+~ Col utérin suspect, l’examen : vrai ou faux ?
 
 @ r61-colu-v-col-dec
 = Saignements après les rapports sexuels : cancer à évoquer ? ⇒ Cancer du col utérin
@@ -16113,6 +16227,8 @@ x Un frottis normal élimine un cancer visible ⇄ Un col suspect se biopsie mê
 ~ Cancer du corps de l’utérus : vrai ou faux ?
 + L’obésité en augmente le risque ⇄ L’obésité protège de ce cancer
 x Il touche surtout la femme de 30 ans ⇄ Il touche surtout la femme ménopausée
+~ Cancer de l’endomètre, les premiers examens : vrai ou faux ?
+~ Saignement après la ménopause et cancer utérin : vrai ou faux ?
 
 @ r61-colu-w-col-clin
 = Cancer du col invasif : aspect au spéculum ? ⇒ Lésion bourgeonnante saignant au contact
@@ -16154,6 +16270,8 @@ x Il touche surtout la femme de 30 ans ⇄ Il touche surtout la femme ménopaus�
 ~ Écho de l’utérus après la ménopause : vrai ou faux ?
 + Une muqueuse épaisse se biopsie ⇄ Une muqueuse épaisse se surveille un an
 x Le THM amincit la muqueuse ⇄ Le THM peut épaissir la muqueuse
+~ Saignement après la ménopause, l’échographie : vrai ou faux ?
+~ Épaisseur de l’endomètre ménopausique : vrai ou faux ?
 
 @ r61-colu-y-cl3
 = Cancer de l’endomètre prouvé : examen du bilan locorégional ? ⇒ IRM pelvienne
@@ -16177,6 +16295,8 @@ x Le THM amincit la muqueuse ⇄ Le THM peut épaissir la muqueuse
 ~ Cancer du col : comment le découvre-t-on ? Vrai ou faux ?
 + Des pertes roses malodorantes alertent ⇄ Des pertes roses malodorantes sont en général banales
 x Il fait mal dès le début ⇄ Il est longtemps silencieux
+~ Révélation d’un cancer du col utérin : vrai ou faux ?
+~ Cancer du col, signes et dépistage : vrai ou faux ?
 
 @ r61-v70-300-01
 = Test HPV négatif à 40 ans : quand refaire un dépistage ? ⇒ 5 ans
@@ -16441,8 +16561,8 @@ x Il fait mal dès le début ⇄ Il est longtemps silencieux
 
 @ r61-kepi-w2-sein1
 = Dépistage organisé du cancer du sein : vrai ou faux ? ⇒ Vrai/Faux
-~ Mammographie de dépistage : vrai ou faux ?
-~ Invitation à une mammographie de dépistage : juste ou faux ?
+~ Dépistage par mammographie : vrai ou faux ?
+~ Le dépistage organisé par mammographie : juste ou faux ?
 + Un examen clinique des seins complète les clichés ⇄ L’IRM remplace la mammographie dans le programme
 x Le dépistage organisé débute à 40 ans ⇄ Le dépistage organisé débute à 50 ans
 x Il s’adresse aux femmes déjà traitées d’un cancer du sein ⇄ Une femme déjà traitée relève d’un suivi à part
@@ -16497,8 +16617,8 @@ x Une CRP normale permet de se passer d’examen clinique ⇄ L’examen cliniqu
 
 @ r61-crea-a3-cg1
 = Estimation de la fonction rénale : vrai ou faux ? ⇒ Vrai/Faux
-~ Formules de débit de filtration : vrai ou faux ?
-~ Créatinine et débit estimé : vrai ou faux ?
+~ Formules de fonction rénale : vrai ou faux ?
+~ Formules, créatinine et débit estimé : vrai ou faux ?
 x Elles restent fiables en insuffisance rénale aiguë ⇄ Elles sont fausses en insuffisance rénale aiguë
 x La masse musculaire est sans influence sur la créatinine ⇄ Une amyotrophie fait surestimer le débit
 
@@ -16530,20 +16650,20 @@ x Une pièce fraîche peut attendre la nuit à température ambiante ⇄ Une pi�
 
 @ edn-288-01-v58
 = Hémorroïdes : vrai ou faux ? ⇒ Structures vasculaires normales du canal anal
-~ Coussinets vasculaires du canal anal : vrai ou faux ?
+~ Hémorroïdes, coussinets du canal anal : vrai ou faux ?
 ~ Anatomie et sens du mot hémorroïdes : vrai ou faux ?
 + Une douleur vive évoque une thrombose ⇄ Une douleur vive évoque une hémorroïde interne simple
 
 @ r61-ict-gilbert-def
 = Syndrome de Gilbert : vrai ou faux ? ⇒ Hyperbilirubinémie libre modérée, bilan hépatique normal, bénin
-~ Ictère discret à jeun chez un jeune homme : vrai ou faux ?
-~ Bilirubine un peu haute, bilan normal par ailleurs : vrai ou faux ?
+~ Le Gilbert, ictère discret à jeun : vrai ou faux ?
+~ Gilbert, bilirubine un peu haute et bilan normal : vrai ou faux ?
 + Il s’agit d’un déficit de glucuroconjugaison ⇄ Il s’agit d’une hémolyse chronique
 
 @ lot-293-06
 = Examen extemporané : vrai ou faux ? ⇒ Examen per-opératoire sur tissu congelé
-~ Analyse de la pièce pendant l’opération : vrai ou faux ?
-~ Le chirurgien attend la réponse du pathologiste : vrai ou faux ?
+~ L’extemporané pendant l’opération : vrai ou faux ?
+~ Examen de la pièce pendant l’opération : vrai ou faux ?
 + Il précise si une limite de résection est saine ⇄ Il donne le statut moléculaire de la tumeur
 
 @ lot-288-14
@@ -16602,14 +16722,14 @@ x Le tabac est sans influence ⇄ Arrêter le tabac réduit le risque
 
 @ r61-vads-leucoplasie
 = Leucoplasie de la face interne de joue : vrai ou faux ? ⇒ Plaque blanche fixe, précancéreuse, biopsie
-~ Plaque blanche de la bouche chez un fumeur : vrai ou faux ?
-~ Lésion blanche de la muqueuse jugale : vrai ou faux ?
+~ Leucoplasie de la bouche chez un fumeur : vrai ou faux ?
+~ La leucoplasie jugale : vrai ou faux ?
 + L’arrêt du tabac fait partie du traitement ⇄ Une vitamine A au long cours la guérit
 
 @ r61-splm-x2-def1
 = Splénomégalie : vrai ou faux ? ⇒ Vrai/Faux
-~ Palper une grosse rate : vrai ou faux ?
-~ Masse de l’hypochondre gauche : vrai ou faux ?
+~ Une rate augmentée de volume : vrai ou faux ?
+~ La splénomégalie à la palpation : vrai ou faux ?
 x Elle donne le contact lombaire ⇄ Un gros rein donne le contact lombaire
 x Son bord antérieur est lisse ⇄ Son bord antérieur est crénelé
 
@@ -16941,7 +17061,7 @@ x Des reins de 7 cm orientent ⇄ Des reins de 11 cm orientent
 @ r61-ict-h3-echo1
 = Échographie dans un ictère à bilirubine conjuguée : vrai ou faux ? ⇒ Vrai/Faux
 ~ Jaune avec urines foncées, que cherche l’échographie ? Vrai ou faux ?
-~ Cholestase, première imagerie : vrai ou faux ?
+~ Échographie devant une cholestase : vrai ou faux ?
 + Elle repère un calcul de la vésicule ⇄ Elle dose la bilirubine conjuguée
 + Des voies fines orientent vers une cause hépatocytaire ⇄ Des voies fines orientent vers un cancer du pancréas
 
@@ -17016,8 +17136,8 @@ x Une reprise à petite dose est tentée ⇄ Une carte de patient mentionne le m
 
 @ r61-bili-w2-dou1
 = Colique hépatique : vrai ou faux ? ⇒ Vrai/Faux
-~ Calcul coincé dans le canal cystique, la douleur : vrai ou faux ?
-~ Douleur de l’hypochondre droit après un repas gras : vrai ou faux ?
+~ La colique hépatique, durée et irradiation : vrai ou faux ?
+~ Colique après un repas gras : vrai ou faux ?
 x Elle dure plusieurs jours ⇄ Elle dure moins de 6 heures
 x Elle irradie vers la cuisse ⇄ Elle irradie vers l’épaule droite
 
@@ -17065,8 +17185,8 @@ x Le seuil de 25 s’applique à 5 ans ⇄ Les seuils dépendent de l’âge et 
 
 @ r61-obes-i3-reb1
 = Rebond d’adiposité : vrai ou faux ? ⇒ Vrai/Faux
-~ L’IMC de l’enfant remonte après avoir baissé : vrai ou faux ?
-~ Corpulence qui repart à la hausse avant l’âge scolaire : vrai ou faux ?
+~ Le rebond de l’IMC de l’enfant : vrai ou faux ?
+~ Rebond de corpulence avant l’âge scolaire : vrai ou faux ?
 + Avant 5 ans, il alerte ⇄ Après 7 ans, il alerte
 + Il se repère sur la courbe de corpulence ⇄ Il se repère sur la courbe du périmètre crânien
 
@@ -17080,7 +17200,7 @@ x Le seuil de 25 s’applique à 5 ans ⇄ Les seuils dépendent de l’âge et 
 @ r61-ugd-h3-dlr1
 = Douleur de l’ulcère gastroduodénal : vrai ou faux ? ⇒ Vrai/Faux
 ~ Mal à l’estomac de l’ulcéreux : vrai ou faux ?
-~ Crampe épigastrique à distance des repas : vrai ou faux ?
+~ La douleur ulcéreuse, à distance des repas : vrai ou faux ?
 + Elle évolue par périodes ⇄ Elle évolue sans interruption
 + Elle peut manquer ⇄ Elle est présente chez chaque patient
 
@@ -17275,8 +17395,8 @@ x Un fond d’œil normal écarte la tumeur ⇄ Un fond d’œil normal laisse l
 
 @ r61-hern-s2-ing1
 = Hernie inguinale non compliquée : vrai ou faux ? ⇒ Vrai/Faux
-~ Tuméfaction de l’aine qui sort à l’effort : vrai ou faux ?
-~ Boule de l’aine réductible : vrai ou faux ?
+~ Hernie de l’aine qui sort à l’effort : vrai ou faux ?
+~ La hernie inguinale simple : vrai ou faux ?
 x Une échographie est systématique ⇄ L’imagerie se limite au doute
 x Elle est douloureuse et irréductible ⇄ Elle est indolore et réductible
 
@@ -17332,7 +17452,7 @@ x Une dent douloureuse est sans effet ⇄ Une dent douloureuse réduit les appor
 @ r61-hemr-i-def1
 = Plexus hémorroïdaires : normal ou pathologique, vrai ou faux ? ⇒ Vrai/Faux
 ~ Hémorroïdes, organe ou maladie ? Vrai ou faux ?
-~ Coussinets vasculaires de l’anus : vrai ou faux ?
+~ Hémorroïdes normales ou pathologiques ? Vrai ou faux ?
 x La ligne pectinée est au-dessus des internes ⇄ La ligne pectinée sépare internes et externes
 x Elles apparaissent à 50 ans ⇄ Elles existent dès la naissance
 
@@ -17492,8 +17612,8 @@ x Une invagination passée le permet ⇄ Une invagination passée le contre-indi
 
 @ r61-el-y2-hna1
 = Hyponatrémie hypotonique : vrai ou faux ? ⇒ Vrai/Faux
-~ Osmolalité basse et cellules : vrai ou faux ?
-~ Trop d’eau par rapport au sel : vrai ou faux ?
+~ L’hyponatrémie, trop d’eau pour le sel : vrai ou faux ?
+~ L’hyponatrémie à osmolalité basse : vrai ou faux ?
 x L’œdème cérébral suit une installation lente ⇄ L’œdème cérébral suit une installation rapide
 x Elle s’accompagne de soif intense ⇄ Elle s’accompagne de dégoût de l’eau
 
@@ -17548,7 +17668,7 @@ x La sphinctérotomie est le geste clé ⇄ La cholécystectomie est le geste cl
 
 @ r61-dch-t-def1
 = Diarrhée chronique : vrai ou faux ? ⇒ Évaluer
-~ Selles liquides qui durent, la définition : vrai ou faux ?
+~ Diarrhée qui dure, la définition : vrai ou faux ?
 ~ À partir de quand une diarrhée est-elle chronique ? Vrai ou faux ?
 x Une selle molle par jour suffit ⇄ Elle comprend au moins 3 selles par jour
 x Elle dure 10 jours ⇄ La forme aiguë dure moins de 2 semaines
@@ -17772,7 +17892,7 @@ x Le côlon métastase d’abord à l’os ⇄ Le côlon métastase d’abord au
 
 @ r61-kepi-a-reg1
 = Francim et registres : vrai ou faux ? ⇒ Vrai/Faux
-~ Compter les cancers d’un territoire : vrai ou faux ?
+~ Les registres des cancers : vrai ou faux ?
 ~ Registres du cancer : vrai ou faux ?
 x La déclaration est faite par le patient ⇄ Plusieurs sources sont croisées
 x Ils mesurent la seule mortalité ⇄ Ils mesurent l’incidence et la survie
@@ -17780,7 +17900,7 @@ x Ils mesurent la seule mortalité ⇄ Ils mesurent l’incidence et la survie
 @ r61-agra-y-en1
 = Clozapine et agranulocytose : vrai ou faux ? ⇒ Vrai
 ~ Clozapine, surveiller le sang : vrai ou faux ?
-~ Leponex et neutrophiles : vrai ou faux ?
+~ La clozapine et les neutrophiles : vrai ou faux ?
 x La surveillance cesse à 18 semaines ⇄ La surveillance devient mensuelle ensuite
 x Une fièvre est banale sous ce traitement ⇄ Une fièvre impose un hémogramme
 
@@ -17891,7 +18011,7 @@ x Le mannitol se prend au long cours ⇄ Le mannitol est réservé à l’urgenc
 
 @ r61-obes-i-epi2
 = Obésité : vrai ou faux ? ⇒ Vrai/Faux
-~ Excès de poids en France : vrai ou faux ?
+~ L’obésité en France : vrai ou faux ?
 ~ Obésité, combien et qui ? Vrai ou faux ?
 x Elle touche 5 % des adultes ⇄ Elle touche environ 17 % des adultes
 x Elle recule depuis 1997 ⇄ Elle progresse depuis 1997
@@ -18052,7 +18172,7 @@ x Le dépistage est annuel ⇄ Le dépistage est semestriel
 
 @ r61-hepm-a-kys1
 = Kyste biliaire simple : vrai ou faux ? ⇒ Évaluer
-~ Bulle liquide du foie : vrai ou faux ?
+~ Kyste liquidien du foie : vrai ou faux ?
 ~ Kyste du foie découvert par hasard : vrai ou faux ?
 x Il prend le contraste ⇄ Il reste sans rehaussement
 x Il dégénère souvent ⇄ Il est bénin
@@ -20568,3 +20688,133 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Vrai ou faux sur le métabolisme glucidique pendant la grossesse ? ⇒ Insulinorésistance au 2e et 3e trimestre
 ~ Insuline et grossesse normale : vrai ou faux ?
 ~ Sucre et grossesse : que se passe-t-il ? Vrai ou faux ?
+
+@ r61-ugd-prevalence
+= Épidémiologie de l’ulcère gastroduodénal : vrai ou faux ? ⇒ Fréquence en baisse, AINS désormais cause majeure
+~ Fréquence de l’ulcère de l’estomac et du duodénum : vrai ou faux ?
+~ Ulcère gastroduodénal en France, les tendances : vrai ou faux ?
+
+@ lot-275-06
+= Vrai ou faux sur les examens d’orientation devant une splénomégalie ? ⇒ Échographie abdominale avec Doppler
+~ Grosse rate : quels examens demander ? Vrai ou faux ?
+~ Imagerie d’une splénomégalie : vrai ou faux ?
+
+@ lot-285-02
+= Diagnostic de maladie cœliaque : vrai ou faux ? ⇒ Sans biopsie possible chez l’enfant
+~ Prouver une maladie cœliaque : vrai ou faux ?
+~ Sérologie et biopsie de la maladie cœliaque : vrai ou faux ?
+
+@ edn-265-recidives
+= Épidémiologie de la lithiase urinaire : vrai ou faux ? ⇒ Prévalence environ 10 %, homme plus touché, récidives fréquentes
+~ Calculs urinaires : fréquence et récidive : vrai ou faux ?
+~ Qui fait des calculs urinaires ? Vrai ou faux ?
+
+@ r61-k-b-sym1
+= Hyperkaliémie : vrai ou faux ? ⇒ Vrai/Faux
+~ Une kaliémie trop haute, l’hyperkaliémie : vrai ou faux ?
+~ Hyperkaliémie : que ressent le patient ? Vrai ou faux ?
+
+@ lot-289-02
+= Vrai ou faux sur l’épidémiologie des hernies pariétales ? ⇒ La hernie inguinale prédomine chez l’homme
+~ Fréquence des hernies de l’aine : vrai ou faux ?
+~ Hernies inguinales et crurales : qui touchent-elles ? Vrai ou faux ?
+
+@ lot-294-17
+= Inhibiteurs de points de contrôle immunitaire : vrai ou faux ? ⇒ Réactivent les lymphocytes T, toxicités auto-immunes
+~ Anti-PD-1 et anti-CTLA-4 : vrai ou faux ?
+~ Inhibiteurs de checkpoint, effets et toxicité : vrai ou faux ?
+
+@ lot-282-02
+= Vrai ou faux sur les lésions des MICI ? ⇒ Granulome épithélioïde : Crohn
+~ Crohn ou RCH, les lésions à la biopsie : vrai ou faux ?
+~ Lésions intestinales des MICI : vrai ou faux ?
+
+@ lot-284-03
+= Épidémiologie du syndrome de l’intestin irritable : vrai ou faux ? ⇒ Prévalence ≈ 5 % selon Rome IV
+~ Le SII, fréquence et retentissement : vrai ou faux ?
+~ L’intestin irritable, qui touche-t-il ? Vrai ou faux ?
+
+@ r61-amgr-diagnostic
+= Vrai ou faux sur le diagnostic d’un amaigrissement ? ⇒ Comparer à un poids antérieur documenté
+~ Perte de poids : comment l’affirmer ? Vrai ou faux ?
+~ Confirmer un amaigrissement : vrai ou faux ?
+
+@ edn-263-shiga
+= Vrai ou faux sur le SHU typique de l’enfant ? ⇒ Diarrhée souvent sanglante quelques jours avant
+~ SHU à Escherichia coli producteur de shigatoxines : vrai ou faux ?
+~ SHU de l’enfant après une diarrhée : vrai ou faux ?
+
+@ r61-apsp-nutrition-adulte
+= Vrai ou faux sur les besoins nutritionnels du sportif adulte ? ⇒ Hydratation avant, pendant et après l’effort
+~ Nutrition d’un adulte sportif : vrai ou faux ?
+~ Boire et manger quand on fait du sport : vrai ou faux ?
+
+@ r61-cnst-imagerie
+= Vrai ou faux sur les examens devant une constipation ? ⇒ Coloscopie si signe d’alarme
+~ Explorer une constipation : vrai ou faux ?
+~ Constipation chronique, quels examens ? Vrai ou faux ?
+
+@ lot-294-06
+= Radiothérapie interne vectorisée : vrai ou faux ? ⇒ Iode 131 dans le cancer différencié thyroïdien
+~ La radiothérapie par isotopes injectés : vrai ou faux ?
+~ Radiothérapie interne : iode 131 et lutétium 177 : vrai ou faux ?
+
+@ r61-apsp-nutrition-enfant
+= Vrai ou faux sur l’alimentation de l’enfant sportif ? ⇒ Couvrir croissance et activité
+~ Nourrir un enfant sportif : vrai ou faux ?
+~ Repas et boissons de l’enfant qui fait du sport : vrai ou faux ?
+
+@ r61-dgk-b-pns1
+= Syndrome paranéoplasique : vrai ou faux ? ⇒ Vrai/Faux
+~ Le syndrome paranéoplasique, définition : vrai ou faux ?
+~ Un syndrome à distance d’un cancer : vrai ou faux ?
+
+@ lot-277-02
+= Lithiase biliaire : vrai ou faux ? ⇒ Fréquente, souvent asymptomatique, pas de dépistage ni de traitement si asymptomatique
+~ La lithiase vésiculaire, fréquence et conduite : vrai ou faux ?
+~ La lithiase de la vésicule sans symptôme : vrai ou faux ?
+
+@ lot-271-02
+= Vrai ou faux sur la physiopathologie du RGO ? ⇒ Relaxations transitoires du sphincter inférieur
+~ Mécanismes du reflux gastro-œsophagien : vrai ou faux ?
+~ RGO : pourquoi l’acide remonte-t-il ? Vrai ou faux ?
+
+@ r61-irc-epid
+= Vrai ou faux sur l’insuffisance rénale terminale en France ⇒ Plus de 90 000 patients traités
+~ Dialyse et greffe en France, les chiffres : vrai ou faux ?
+~ Épidémiologie de l’IRC terminale : vrai ou faux ?
+
+@ lot-292-12
+= Rationnel du bilan d’extension : vrai ou faux ? ⇒ Guidé par l’histoire naturelle du cancer
+~ Le bilan d’extension d’un cancer, sa logique : vrai ou faux ?
+~ Bilan d’extension : que demander, pourquoi ? Vrai ou faux ?
+
+@ edn-252-albumine
+= Vrai ou faux sur l’albuminémie dans la dénutrition du sujet âgé ? ⇒ Albumine utilisée pour la sévérité
+~ Que vaut l’albumine d’un sujet âgé ? Vrai ou faux ?
+~ Albuminémie et dénutrition gériatrique : vrai ou faux ?
+
+@ edn-256-02-v58
+= Vrai ou faux sur l’éducation physique et sportive à l’école ? ⇒ Obligatoire, pas de certificat d’aptitude
+~ EPS et certificat d’inaptitude : vrai ou faux ?
+~ Sport à l’école, que dit le médecin ? Vrai ou faux ?
+
+@ lot-299-04
+= Vrai ou faux sur l’épidémiologie des tumeurs cérébrales primitives ? ⇒ Méningiome : tumeur primitive la plus fréquente
+~ Tumeurs du cerveau, fréquence et risques : vrai ou faux ?
+~ Tumeurs cérébrales primitives : qui, pourquoi ? Vrai ou faux ?
+
+@ r61-kepi-registres
+= Vrai ou faux sur les registres des cancers en France ⇒ Couvrent environ un cinquième de la population
+~ Registres du cancer en France : vrai ou faux ?
+~ À quoi servent les registres des cancers ? Vrai ou faux ?
+
+@ r61-nfec-besoins
+= Vrai ou faux sur les besoins nutritionnels de la femme enceinte ? ⇒ Besoins énergétiques peu augmentés
+~ Iode, folates et calories pendant la grossesse : vrai ou faux ?
+~ Alimentation d’une femme enceinte : vrai ou faux ?
+
+@ edn-283-01-v58
+= Vrai ou faux sur la constipation de l’enfant ? ⇒ Fréquente et le plus souvent fonctionnelle
+~ La constipation pédiatrique : vrai ou faux ?
+~ Une constipation de l’enfant, cause et moment : vrai ou faux ?

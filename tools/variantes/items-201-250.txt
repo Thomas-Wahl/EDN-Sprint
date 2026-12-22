@@ -278,6 +278,8 @@
 ~ L’enfant a toussé d’un coup en mangeant : vrai ou faux ?
 + Un cliché en expiration aide ⇄ Seul le cliché en inspiration sert
 x Un enfant qui va mieux peut rentrer sans avis ⇄ Un syndrome de pénétration impose une endoscopie
+~ Corps étranger inhalé, la radiographie : vrai ou faux ?
+~ Radio d’un enfant qui a pu inhaler un objet : vrai ou faux ?
 
 @ r61-dysp-chronique
 = Range chaque cause de dyspnée chronique : cardiaque ou respiratoire ? ⇒ Cardiaque : IC, valvulopathie ; respiratoire : BPCO, PID
@@ -650,6 +652,8 @@ x Un enfant qui va mieux peut rentrer sans avis ⇄ Un syndrome de pénétration
 ~ Essoufflé depuis des mois : vrai ou faux ?
 + Une anémie peut l’expliquer ⇄ Une anémie n’essouffle pas
 x Une spirométrie normale élimine toute maladie ⇄ Une spirométrie normale n’élimine pas une cause cardiaque
+~ Dyspnée chronique, causes et bilan : vrai ou faux ?
+~ Explorer un essoufflement ancien : vrai ou faux ?
 
 @ r61-dysp-v-chron-orient
 = Associe chaque tableau de dyspnée chronique à l’orientation. ⇒ Velcro : PID ; orthopnée : cœur ; tabac, toux : BPCO
@@ -666,6 +670,8 @@ x Une spirométrie normale élimine toute maladie ⇄ Une spirométrie normale n
 ~ Il s’épuise à respirer : vrai ou faux ?
 + Une cyanose est un signe tardif ⇄ Une cyanose apparaît en premier
 x Un silence à l’auscultation rassure ⇄ Un silence à l’auscultation inquiète
+~ Signes d’épuisement respiratoire : vrai ou faux ?
+~ Détresse respiratoire, quand intuber ? Vrai ou faux ?
 
 @ r61-dysp-v-etiol
 = Causes de dyspnée hors cœur et poumon ? ⇒ Anémie ; Acidose métabolique ; Myasthénie
@@ -677,6 +683,8 @@ x Un silence à l’auscultation rassure ⇄ Un silence à l’auscultation inqu
 ~ Essoufflement aigu : est-ce grave ? Vrai ou faux ?
 + Des sueurs et une cyanose inquiètent ⇄ Des sueurs et une cyanose sont banales
 x Parler normalement est un signe de gravité ⇄ Parler normalement est plutôt rassurant
+~ Dyspnée aiguë, les signes de détresse : vrai ou faux ?
+~ Reconnaître une dyspnée grave : vrai ou faux ?
 
 @ r61-dysp-v-gravite-15
 = Classe ces signes de gravité d’une dyspnée aiguë selon leur nature. ⇒ Respiratoires : tirage ; circulatoires : marbrures ; neuro : confusion
@@ -722,6 +730,8 @@ x Parler normalement est un signe de gravité ⇄ Parler normalement est plutôt
 ~ Cacahuète dans une bronche : que montre la radio ? Vrai ou faux ?
 + Un poumon peut paraître trop clair ⇄ Un poumon trop clair écarte le diagnostic
 x La cacahuète se voit blanche ⇄ Un végétal ne se voit pas
+~ Corps étranger bronchique, l’image thoracique : vrai ou faux ?
+~ Radio après inhalation d’une cacahuète : vrai ou faux ?
 
 @ r61-dysp-w-chron-mmrc
 = BPCO : dyspnée obligeant à s’arrêter après 100 mètres. Stade mMRC ? ⇒ 3
@@ -734,6 +744,8 @@ x La cacahuète se voit blanche ⇄ Un végétal ne se voit pas
 ~ Essoufflé depuis des mois : poumon ou cœur ? Vrai ou faux ?
 + Des sibilants orientent vers les bronches ⇄ Des sibilants orientent vers l’anémie
 x Une anémie ralentit la respiration ⇄ Une anémie peut essouffler
+~ Dyspnée chronique, les signes d’orientation : vrai ou faux ?
+~ Crépitants, hippocratisme et orthopnée : vrai ou faux ?
 
 @ r61-dysp-w-chron-valvu
 = Dyspnée d’effort progressive, souffle systolique éjectionnel, syncopes d’effort : cause ? ⇒ Rétrécissement aortique
@@ -744,7 +756,7 @@ x Une anémie ralentit la respiration ⇄ Une anémie peut essouffler
 @ r61-dysp-w-def-subj
 = Définition de la dyspnée : vrai ou faux ? ⇒ Sensation subjective
 ~ Dyspnée : que signifie ce mot ?
-~ Essoufflement et polypnée : tri du vrai et du faux.
+~ Dyspnée et polypnée : tri du vrai et du faux.
 x Une SpO2 normale exclut une dyspnée ⇄ Une SpO2 normale n’exclut pas une dyspnée
 
 @ r61-dysp-w-enfant-echo
@@ -752,6 +764,8 @@ x Une SpO2 normale exclut une dyspnée ⇄ Une SpO2 normale n’exclut pas une d
 ~ Enfant essoufflé : quelle image ? Vrai ou faux ?
 + Une radio se fait si un corps étranger est possible ⇄ Une radio est inutile pour un corps étranger
 x Un enfant instable part au scanner ⇄ On stabilise l’enfant avant tout scanner
+~ Dyspnée de l’enfant, radio ou échographie ? Vrai ou faux ?
+~ Imagerie thoracique de l’enfant en urgence : vrai ou faux ?
 
 @ r61-dysp-w-enfant-pneumo
 = Enfant fébrile, dyspnée, matité de base : examen à ajouter à la radiographie ? ⇒ Échographie pleurale
@@ -770,6 +784,8 @@ x Un enfant instable part au scanner ⇄ On stabilise l’enfant avant tout scan
 ~ Poumon décollé : que trouve-t-on ? Vrai ou faux ?
 + Le murmure vésiculaire disparaît d’un côté ⇄ Le murmure vésiculaire est renforcé
 x Des crépitants bilatéraux sont typiques ⇄ Des crépitants ne font pas partie du tableau
+~ Pneumothorax, l’examen clinique : vrai ou faux ?
+~ Dyspnée brutale par pneumothorax : vrai ou faux ?
 
 @ r61-dysp-w-exam-temps
 = Dyspnée avec freinage expiratoire et sibilants : siège de l’obstacle ? ⇒ Bronches
@@ -782,6 +798,8 @@ x Des crépitants bilatéraux sont typiques ⇄ Des crépitants ne font pas part
 ~ Patient essoufflé : comment l’examiner ? Vrai ou faux ?
 + On cherche des signes de lutte ⇄ Les signes de lutte sont sans intérêt
 x On attend les gaz du sang avant l’oxygène ⇄ L’oxygène n’attend pas les gaz du sang
+~ Dyspnée, les premiers éléments de l’examen : vrai ou faux ?
+~ Examiner un malade qui respire mal : vrai ou faux ?
 
 @ r61-dysp-w-grav-circ
 = Range chaque signe de gravité : circulatoire ou neurologique ? ⇒ Circulatoire : marbrures, PAS < 90 ; neurologique : agitation, somnolence
@@ -793,6 +811,8 @@ x On attend les gaz du sang avant l’oxygène ⇄ L’oxygène n’attend pas l
 ~ Trop de CO₂ dans le sang : vrai ou faux ?
 + La somnolence est un signe d’alerte ⇄ La somnolence rassure
 x La peau devient froide et sèche ⇄ La peau devient chaude et moite
+~ Hypercapnie, les signes cliniques : vrai ou faux ?
+~ Hypoventilation, comment se voit-elle ? Vrai ou faux ?
 
 @ r61-dysp-w-grav-parole
 = Dyspnée aiguë : signes de gravité respiratoires ? ⇒ Tirage intercostal ; Cyanose ; Impossibilité de finir les phrases
@@ -864,7 +884,7 @@ x La peau devient froide et sèche ⇄ La peau devient chaude et moite
 
 @ r61-dysp-z-et3
 = Syndrome d’hyperventilation : vrai ou faux ? ⇒ Vrai
-~ Essoufflement d’angoisse : que sais-tu ?
+~ Le syndrome d’hyperventilation d’angoisse : que sais-tu ?
 ~ Hyperventilation : tri du vrai et du faux.
 + Des paresthésies péribuccales sont fréquentes ⇄ Une cyanose est fréquente
 
@@ -1381,6 +1401,8 @@ x La peau devient froide et sèche ⇄ La peau devient chaude et moite
 ~ Médicaments de la toux : vrai ou faux ?
 + Le miel est possible après 1 an ⇄ Le miel est possible dès la naissance
 x Une toux grasse se bloque ⇄ Une toux grasse ne se bloque pas
+~ Calmer une toux, les médicaments : vrai ou faux ?
+~ Prescrire un antitussif, les règles : vrai ou faux ?
 
 @ r61-toux-r2-sem1
 = Associer le profil de toux à la cause évocatrice. ⇒ Appariement
@@ -1744,12 +1766,16 @@ x Une toux grasse se bloque ⇄ Une toux grasse ne se bloque pas
 ~ La terlipressine quand on crache du sang : vrai ou faux ?
 + Elle se donne en perfusion ou injection veineuse ⇄ Elle se donne en comprimés
 x Elle dilate les bronches ⇄ Elle resserre les vaisseaux
+~ Terlipressine et hémoptysie grave : vrai ou faux ?
+~ Prescrire la terlipressine devant une hémoptysie : vrai ou faux ?
 
 @ r61-hemo-v-decub
 = Hémoptysie de grande abondance : vrai ou faux ? ⇒ Côté saignant, oxygène, embolisation
 ~ Il crache beaucoup de sang : que faire ? Vrai ou faux ?
 + Le scanner injecté montre l’artère en cause ⇄ Le scanner injecté est inutile
 x La chirurgie est le premier geste ⇄ La chirurgie vient en dernier recours
+~ Hémoptysie abondante, position et embolisation : vrai ou faux ?
+~ Hémoptysie grave, les premiers gestes : vrai ou faux ?
 
 @ r61-hemo-v-def
 = Sang rouge vif et aéré, rejeté lors d’un effort de toux ? ⇒ Hémoptysie
@@ -1834,6 +1860,8 @@ x La chirurgie est le premier geste ⇄ La chirurgie vient en dernier recours
 ~ Hémoptysie massive : vrai ou faux ?
 + On protège le poumon sain ⇄ On ne s’occupe que du poumon qui saigne
 x Le choc hémorragique tue avant l’asphyxie ⇄ L’asphyxie tue avant le choc hémorragique
+~ Gravité d’une hémoptysie : vrai ou faux ?
+~ Hémoptysie abondante, risque et origine : vrai ou faux ?
 
 @ r61-hemo-z-gr2
 = Hémoptysie : critère de gravité indépendant du volume ? ⇒ Retentissement respiratoire
@@ -2106,6 +2134,8 @@ x Un glucose pleural très bas rassure ⇄ Un glucose pleural très bas inquièt
 ~ Liquide dans la plèvre : que faire du résultat ? Vrai ou faux ?
 + Plus de 30 g/L de protéines oriente vers un exsudat ⇄ Plus de 30 g/L de protéines oriente vers un transsudat
 x Un liquide purulent se traite sans drainage ⇄ Un liquide purulent doit être évacué
+~ Ponction pleurale faite, comment l’interpréter ? Vrai ou faux ?
+~ Exsudat ou transsudat, la suite du bilan : vrai ou faux ?
 
 @ r61-plr-u-et2
 = Exsudat pleural, exposition à l’amiante, ponctions non contributives : diagnostic à redouter ? ⇒ Mésothéliome pleural
@@ -2130,6 +2160,8 @@ x Un liquide purulent se traite sans drainage ⇄ Un liquide purulent doit être
 ~ Du liquide dans la plèvre : vrai ou faux ?
 + Un souffle pleurétique peut s’entendre ⇄ Des sibilants sont typiques
 x La radiographie voit mieux une petite quantité ⇄ L’échographie voit mieux une petite quantité
+~ Pleurésie, l’examen clinique : vrai ou faux ?
+~ Percuter et ausculter un épanchement pleural : vrai ou faux ?
 
 @ r61-plr-v-light
 = Liquide pleural : protides à 40 g/L, LDH élevées. Nature ? ⇒ Exsudat
@@ -2500,6 +2532,8 @@ x La radiographie voit mieux une petite quantité ⇄ L’échographie voit mieu
 ~ Radio du thorax au lit : vrai ou faux ?
 + Le cœur paraît plus gros ⇄ Le cœur paraît plus petit
 x Un petit pneumothorax s’y voit très bien ⇄ Un petit pneumothorax peut y échapper
+~ Radiographie de thorax d’un patient couché : vrai ou faux ?
+~ Radio de thorax au lit, ses limites : vrai ou faux ?
 
 @ r61-opth-rx-urgence
 = Prescription d’une radiographie thoracique en urgence : vrai ou faux ? ⇒ Face, debout, en inspiration ; couché si état instable
@@ -2533,6 +2567,8 @@ x Un petit pneumothorax s’y voit très bien ⇄ Un petit pneumothorax peut y �
 ~ Air dans la plèvre à l’image : vrai ou faux ?
 + La trame vasculaire disparaît en périphérie ⇄ La trame vasculaire se renforce en périphérie
 x Le côté atteint est plus blanc ⇄ Le côté atteint est plus noir
+~ Le pneumothorax, imagerie et urgence : vrai ou faux ?
+~ Le pneumothorax à l’échographie et à la radio : vrai ou faux ?
 
 @ r61-opth-u2-alv1
 = Syndrome alvéolaire : caractéristiques radiologiques ? ⇒ Opacités de densité hydrique mal limitées ; Bronchogramme aérique ; Verre dépoli au scanner ; Évolution rapide
@@ -2550,6 +2586,8 @@ x Le côté atteint est plus blanc ⇄ Le côté atteint est plus noir
 ~ Chercher un pneumothorax : vrai ou faux ?
 + Le scanner voit les petits décollements ⇄ Le scanner ne voit pas les petits décollements
 x L’échographie ne sert à rien ⇄ L’échographie aide au lit du patient
+~ Pneumothorax à l’échographie et à la radio : vrai ou faux ?
+~ Glissement pleural et liseré : vrai ou faux ?
 
 @ r61-opth-v-rx
 = Radiographie thoracique en urgence chez un patient valide : modalités ? ⇒ Face, debout, inspiration
@@ -2631,6 +2669,8 @@ x L’échographie ne sert à rien ⇄ L’échographie aide au lit du patient
 ~ Voir du liquide dans la plèvre : vrai ou faux ?
 + Le cul-de-sac s’efface en premier ⇄ Le sommet s’efface en premier
 x Le poumon devient noir à cet endroit ⇄ La zone devient blanche
+~ Pleurésie à la radio et à l’échographie : vrai ou faux ?
+~ Imagerie d’un épanchement liquidien pleural : vrai ou faux ?
 
 @ r61-opth-z-vol
 = Radiographie debout de face : volume minimal d’épanchement pleural visible ? ⇒ Environ 200 mL
@@ -3088,6 +3128,8 @@ x Le poumon devient noir à cet endroit ⇄ La zone devient blanche
 ~ BPCO et crachats : antibiotique ? Vrai ou faux ?
 + La couleur des crachats aide à décider ⇄ La couleur des crachats ne compte pas
 x L’ECBC est demandé d’emblée en ville ⇄ L’ECBC n’est pas systématique en ville
+~ Exacerbation de BPCO : quand un antibiotique ? Vrai ou faux ?
+~ Antibiotiques et poussée de BPCO : vrai ou faux ?
 
 @ r61-bpco-b-fdr1
 = Emphysème panlobulaire des bases chez un jeune : cause ? ⇒ Déficit en alpha-1 antitrypsine
@@ -3123,6 +3165,8 @@ x L’ECBC est demandé d’emblée en ville ⇄ L’ECBC n’est pas systémati
 ~ Poussée de BPCO : que faire ? Vrai ou faux ?
 + Les bronchodilatateurs sont renforcés ⇄ Les bronchodilatateurs sont arrêtés
 x Un antibiotique est donné à chaque fois ⇄ Un antibiotique se donne surtout si les crachats sont purulents
+~ Traiter une exacerbation de BPCO à l’hôpital : vrai ou faux ?
+~ Exacerbation de BPCO, oxygène et ventilation : vrai ou faux ?
 
 @ r61-bpco-comorb
 = Comorbidités fréquemment associées à la BPCO ? ⇒ Cardiopathie ischémique ; Cancer bronchique ; Ostéoporose
@@ -3223,6 +3267,8 @@ x Une PaCO₂ haute prouve une décompensation aiguë ⇄ Une PaCO₂ haute peut
 ~ BPCO et images : vrai ou faux ?
 + Le scanner peut montrer un cancer associé ⇄ Le scanner est inutile chez un fumeur
 x Une radiographie normale exclut une BPCO ⇄ Une radiographie normale est possible dans une BPCO
+~ Radio et scanner dans la BPCO : vrai ou faux ?
+~ BPCO : à quoi sert l’imagerie ? Vrai ou faux ?
 
 @ r61-bpco-non-medic
 = Mesures du traitement de fond de la BPCO qui modifient l’évolution ? ⇒ Sevrage tabagique ; Réhabilitation respiratoire ; Vaccination antigrippale
@@ -3351,6 +3397,8 @@ x Une radiographie normale exclut une BPCO ⇄ Une radiographie normale est poss
 ~ Reconnaître une BPCO : vrai ou faux ?
 + Le tabac est la première cause ⇄ Le tabac joue un rôle mineur
 x Un VEMS bas suffit au diagnostic ⇄ Un VEMS bas seul ne suffit pas au diagnostic
+~ Diagnostic de BPCO, EFR et radio : vrai ou faux ?
+~ BPCO ou asthme, comment trancher ? Vrai ou faux ?
 
 @ r61-bpco-v-ph
 = Exacerbation de BPCO : pH définissant une acidose respiratoire ? ⇒ < 7,35
@@ -3482,6 +3530,8 @@ x Un VEMS bas suffit au diagnostic ⇄ Un VEMS bas seul ne suffit pas au diagnos
 ~ BPCO qui s’aggrave : quand parler d’exacerbation ? Vrai ou faux ?
 + Une infection en est la cause la plus fréquente ⇄ Une allergie en est la cause la plus fréquente
 x Un essoufflement d’une heure suffit ⇄ Un essoufflement d’une heure ne suffit pas
+~ L’exacerbation d’une BPCO, définition : vrai ou faux ?
+~ Une exacerbation chez un BPCO, ce que le mot recouvre : vrai ou faux ?
 
 @ r61-bpco-x-ex2
 = Exacerbation de BPCO : signes respiratoires de gravité ? ⇒ FR > 25/min ; Muscles accessoires ; Respiration abdominale paradoxale
@@ -3515,6 +3565,8 @@ x Un essoufflement d’une heure suffit ⇄ Un essoufflement d’une heure ne su
 ~ Oxygène au long cours dans la BPCO : vrai ou faux ?
 + On contrôle deux gaz du sang à distance ⇄ Un seul gaz du sang en crise suffit
 x Quatre heures par jour suffisent ⇄ Il faut au moins 15 heures par jour
+~ Indications de l’oxygène à domicile dans la BPCO : vrai ou faux ?
+~ OLD, les seuils de PaO2 : vrai ou faux ?
 
 @ r61-v69-209-01
 = Emphysème avant 45 ans, tabac modéré : quel dosage ? ⇒ Alpha-1-antitrypsine
@@ -4329,7 +4381,7 @@ x Quatre heures par jour suffisent ⇄ Il faut au moins 15 heures par jour
 @ r61-sarc-z-lo1
 = Syndrome de Löfgren : vrai ou faux ? ⇒ Vrai
 ~ Löfgren : que sais-tu ?
-~ Érythème noueux et ganglions hilaires : tri du vrai et du faux.
+~ Löfgren, érythème noueux et ganglions hilaires : tri du vrai et du faux.
 + Une fièvre est habituelle ⇄ Une insuffisance respiratoire est habituelle
 
 @ r61-sarc-z-lo2
@@ -4489,6 +4541,8 @@ x Quatre heures par jour suffisent ⇄ Il faut au moins 15 heures par jour
 ~ Lire la NFS d’un enfant : vrai ou faux ?
 + Le VGM du nourrisson est plus bas que celui de l’adulte ⇄ Le VGM du nourrisson est plus haut que celui de l’adulte
 x Les normes de l’adulte s’appliquent dès la naissance ⇄ Les normes changent avec l’âge
+~ NFS normale de l’enfant : vrai ou faux ?
+~ Numération du nourrisson : quelles normes ? Vrai ou faux ?
 
 @ r61-nfs-frottis
 = Indications d’un frottis sanguin ? ⇒ Pancytopénie inexpliquée ; Fièvre au retour du Mali ; Suspicion de microangiopathie thrombotique
@@ -4560,6 +4614,8 @@ x Les normes de l’adulte s’appliquent dès la naissance ⇄ Les normes chang
 ~ Globules blancs d’un enfant : vrai ou faux ?
 + Une infection virale peut faire baisser les neutrophiles ⇄ Une infection virale est sans effet sur les neutrophiles
 x Une éosinophilie évoque un pneumocoque ⇄ Une éosinophilie évoque une allergie ou un parasite
+~ Lymphocytes et neutrophiles de l’enfant : vrai ou faux ?
+~ Formule sanguine selon l’âge : vrai ou faux ?
 
 @ r61-nfs-t-val1
 = Hémogramme adulte : valeur normale ? ⇒ Appariement
@@ -4588,12 +4644,16 @@ x Une éosinophilie évoque un pneumocoque ⇄ Une éosinophilie évoque une all
 ~ À quoi sert un frottis sanguin ? Vrai ou faux ?
 + Il permet de voir des blastes ⇄ Il ne permet pas de voir des blastes
 x Il remplace le myélogramme ⇄ Il ne remplace pas le myélogramme
+~ Lire un frottis sanguin : vrai ou faux ?
+~ Le frottis sanguin, ses apports : vrai ou faux ?
 
 @ r61-nfs-v-indications
 = Indications d’un hémogramme : vrai ou faux ? ⇒ Pâleur, infections, saignement, suivi de traitement
 ~ Quand demander une NFS ? Vrai ou faux ?
 + Un ganglion inexpliqué la justifie ⇄ Un ganglion inexpliqué s’en passe
 x On la refait chaque mois chez tout adulte sain ⇄ Elle ne se fait pas en dépistage chez un adulte sain
+~ Prescrire une NFS de surveillance : vrai ou faux ?
+~ NFS, dans quelles situations ? Vrai ou faux ?
 
 @ r61-nfs-v-lignees
 = Classe ces causes selon l’anomalie de l’hémogramme qu’elles donnent. ⇒ Bactérie, corticoïdes ; virus, LLC
@@ -4605,6 +4665,8 @@ x On la refait chaque mois chez tout adulte sain ⇄ Elle ne se fait pas en dép
 ~ Lire une NFS d’adulte : vrai ou faux ?
 + Le VGM normal va de 80 à 100 fL ⇄ Le VGM normal va de 60 à 80 fL
 x Des leucocytes à 8 G/L sont trop hauts ⇄ Des leucocytes à 8 G/L sont normaux
+~ Neutrophiles et plaquettes, les seuils de l’adulte : vrai ou faux ?
+~ Valeurs normales de la NFS : vrai ou faux ?
 
 @ r61-nfs-v-urgence
 = Hémogramme en urgence : vrai ou faux ? ⇒ Fièvre sous chimiothérapie, purpura, hémorragie
@@ -5011,6 +5073,8 @@ x Le chiffre d’hémoglobine suffit à juger ⇄ La tolérance compte autant qu
 ~ Anémie : est-ce grave ? Vrai ou faux ?
 + Un essoufflement au repos inquiète ⇄ Un essoufflement au repos est sans gravité
 x Un sujet âgé supporte mieux une anémie ⇄ Un sujet âgé supporte moins bien une anémie
+~ Chiffre d’hémoglobine et tolérance : vrai ou faux ?
+~ Juger la gravité d’une anémie : vrai ou faux ?
 
 @ r61-an-v-transfusion-seuil
 = Seuil transfusionnel habituel chez un patient coronarien (g/dL) ? ⇒ 8 g/dL
@@ -5038,6 +5102,8 @@ x Un sujet âgé supporte mieux une anémie ⇄ Un sujet âgé supporte moins bi
 ~ Anémie ou pas ? Vrai ou faux ?
 + La grossesse abaisse le seuil ⇄ La grossesse élève le seuil
 x Boire trop d’eau n’y change rien ⇄ Une hémodilution peut faire croire à une anémie
+~ L’anémie, un chiffre et des seuils : vrai ou faux ?
+~ Définir une anémie sur la NFS : vrai ou faux ?
 
 @ r61-an-v2-diag-nfs
 = Associe chaque paramètre de la NFS à son intérêt dans l’anémie. ⇒ VGM : taille ; CCMH : teneur ; réticulocytes : régénération
@@ -5066,6 +5132,8 @@ x Boire trop d’eau n’y change rien ⇄ Une hémodilution peut faire croire �
 ~ Anémie mal supportée : vrai ou faux ?
 + Une tachycardie au repos doit alerter ⇄ Une tachycardie au repos est rassurante
 x Seul le taux d’hémoglobine compte ⇄ Les symptômes comptent autant que le taux
+~ Anémie, les signes de gravité : vrai ou faux ?
+~ Retentissement clinique d’une anémie : vrai ou faux ?
 
 @ r61-an-v2-hemolyse-grave
 = Signes d’une hémolyse aiguë intravasculaire grave ? ⇒ Urines rouge porto ; Douleurs lombaires ; État de choc
@@ -5082,6 +5150,8 @@ x Seul le taux d’hémoglobine compte ⇄ Les symptômes comptent autant que le
 ~ Bien ou mal supporter une anémie : vrai ou faux ?
 + Le cœur accélère pour compenser ⇄ Le cœur ralentit pour compenser
 x L’âge n’y change rien ⇄ Une personne âgée la supporte moins bien
+~ Anémie selon le terrain et la vitesse d’installation : vrai ou faux ?
+~ Anémie aiguë ou chronique, la tolérance : vrai ou faux ?
 
 @ r61-an-v2-types
 = Range chaque anémie : régénérative ou arégénérative ? ⇒ Régénérative : hémolyse, hémorragie aiguë
@@ -5098,6 +5168,8 @@ x L’âge n’y change rien ⇄ Une personne âgée la supporte moins bien
 ~ Transfuser sans attendre : vrai ou faux ?
 + Une hémorragie massive ne laisse pas attendre le groupe ⇄ Une hémorragie massive attend le groupe avant transfusion
 x Le contrôle au lit du malade est facultatif en urgence ⇄ Le contrôle au lit du malade reste obligatoire
+~ Transfusion en urgence vitale : vrai ou faux ?
+~ CGR sans attendre le groupe : vrai ou faux ?
 
 @ r61-an-vgm
 = Associe chaque type d’anémie selon le VGM à sa cause typique. ⇒ Microcytaire : carence en fer ; macrocytaire : carence en B12 ; normocytaire : inflammation ou hémorragie aiguë
@@ -5300,6 +5372,8 @@ x Le contrôle au lit du malade est facultatif en urgence ⇄ Le contrôle au li
 ~ Transfuser un cœur fragile : vrai ou faux ?
 + On surveille la tension et le souffle ⇄ La surveillance se limite à la température
 x Un œdème du poumon n’est pas à craindre ⇄ Un œdème du poumon est à craindre
+~ CGR chez un insuffisant cardiaque âgé : vrai ou faux ?
+~ Transfusion et risque de surcharge : vrai ou faux ?
 
 @ r61-an-x-ur4
 = Anémie aiguë hémorragique mal tolérée : mesures associées à la transfusion ? ⇒ Hémostase endoscopique ; Embolisation radiologique ; Hémostase chirurgicale
@@ -5322,6 +5396,8 @@ x Un œdème du poumon n’est pas à craindre ⇄ Un œdème du poumon est à c
 ~ Enfant aux petits globules : vrai ou faux ?
 + Trop de lait de vache favorise le manque de fer ⇄ Le lait de vache apporte beaucoup de fer
 x L’électrophorèse se fait avant de corriger le fer ⇄ L’électrophorèse se fait une fois le fer corrigé
+~ Petits globules rouges chez l’enfant, quelle cause ? Vrai ou faux ?
+~ Microcytose pédiatrique, fer et thalassémie : vrai ou faux ?
 
 @ r61-an-y-en2
 = Saturnisme infantile : caractéristiques ? ⇒ Déclaration obligatoire ; Peintures au plomb des logements anciens ; Troubles neurologiques
@@ -5333,6 +5409,8 @@ x L’électrophorèse se fait avant de corriger le fer ⇄ L’électrophorèse
 ~ Lait de vache avant 3 ans : vrai ou faux ?
 + Trop de lait expose à la carence en fer ⇄ Beaucoup de lait protège de la carence en fer
 x Il convient dès la naissance ⇄ Il est déconseillé avant 1 an
+~ Quel lait après 1 an ? Vrai ou faux ?
+~ Lait de vache ou lait de croissance : vrai ou faux ?
 
 @ r61-an-y-rg1
 = Réticulocytes définissant une anémie régénérative (G/L) ? ⇒ 150
@@ -5735,6 +5813,8 @@ x Il convient dès la naissance ⇄ Il est déconseillé avant 1 an
 ~ Enfant aux plaquettes basses : vrai ou faux ?
 + Une infection virale précède souvent le PTI ⇄ Un traumatisme précède souvent le PTI
 x Le PTI de l’enfant devient souvent chronique ⇄ Le PTI de l’enfant guérit le plus souvent
+~ Plaquettes basses chez l’enfant, la démarche : vrai ou faux ?
+~ Thrombopénie pédiatrique : quelles causes ? Vrai ou faux ?
 
 @ r61-thr-e-edta1
 = Thrombopénie isolée asymptomatique : vérification première ? ⇒ Contrôle sur tube citraté
@@ -5979,6 +6059,8 @@ x Le score compte la taille de la rate ⇄ Le score compte les saignements et l�
 ~ {30-49} G/L de plaquettes, il va bien : vrai ou faux ?
 + On cherche un médicament en cause ⇄ L’ordonnance n’a pas d’intérêt
 x Une transfusion est faite dès le diagnostic ⇄ On ne transfuse pas sans saignement ni geste
+~ Thrombopénie découverte par hasard, le bilan : vrai ou faux ?
+~ Bilan d’une thrombopénie sans saignement : vrai ou faux ?
 
 @ r61-thr-v-purpura
 = Quel élément oriente vers un purpura thrombopénique plutôt que vasculaire ? ⇒ Bulles hémorragiques buccales
@@ -5991,6 +6073,8 @@ x Une transfusion est faite dès le diagnostic ⇄ On ne transfuse pas sans saig
 ~ Plaquettes basses : quel bilan ? Vrai ou faux ?
 + Le frottis sanguin est systématique ⇄ Le frottis sanguin est réservé aux échecs
 x Un scanner est fait d’emblée ⇄ Le bilan de départ est sanguin
+~ Thrombopénie, sérologies et myélogramme : vrai ou faux ?
+~ Explorer une thrombopénie : vrai ou faux ?
 
 @ r61-thr-v2-bulle
 = Bulles hémorragiques intrabuccales chez un thrombopénique : signification ? ⇒ Risque hémorragique élevé
@@ -6003,11 +6087,13 @@ x Un scanner est fait d’emblée ⇄ Le bilan de départ est sanguin
 ~ Manquer de plaquettes : vrai ou faux ?
 + Des pétéchies apparaissent sur les jambes ⇄ Des pétéchies apparaissent surtout sur le visage
 x Le risque de saigner débute sous 140 G/L ⇄ Entre 100 et 140 G/L, le risque de saigner reste faible
+~ Thrombopénie, les signes hémorragiques : vrai ou faux ?
+~ Plaquettes basses, comment saigne-t-on ? Vrai ou faux ?
 
 @ r61-thr-v2-def-vf
 = Thrombopénie : vrai ou faux ? ⇒ Plaquettes < 150 G/L, à contrôler
-~ Numération plaquettaire trop basse : que sais-tu ?
-~ Numération plaquettaire : tri du vrai et du faux.
+~ Une thrombopénie sur la numération : que sais-tu ?
+~ Thrombopénie, plaquettes basses : tri du vrai et du faux.
 + Le saignement spontané survient surtout sous 20 G/L ⇄ Le saignement spontané survient dès 140 G/L
 
 @ r61-thr-v2-fausse
@@ -6040,9 +6126,11 @@ x Le risque de saigner débute sous 140 G/L ⇄ Entre 100 et 140 G/L, le risque 
 
 @ r61-thr-w-bulle-vf
 = Bulles hémorragiques intrabuccales : vrai ou faux ? ⇒ Signe de gravité
-~ Cloques de sang dans la bouche : vrai ou faux ?
+~ Bulles de sang dans la bouche : vrai ou faux ?
 + Les plaquettes sont souvent sous 20 G/L ⇄ Les plaquettes sont souvent normales
 x Un bain de bouche suffit ⇄ Une prise en charge urgente est nécessaire
+~ Les bulles hémorragiques de la bouche : vrai ou faux ?
+~ Les bulles endobuccales d’un purpura : vrai ou faux ?
 
 @ r61-thr-w-causes-centrale
 = Range chaque cause de thrombopénie : centrale ou périphérique ? ⇒ Centrale : leucémie, aplasie ; périphérique : PTI, CIVD
@@ -6066,6 +6154,8 @@ x Un bain de bouche suffit ⇄ Une prise en charge urgente est nécessaire
 ~ Comment saigne-t-on sans plaquettes ? Vrai ou faux ?
 + Les bulles buccales annoncent un risque grave ⇄ Les bulles buccales sont sans valeur
 x Les saignements touchent surtout les muscles profonds ⇄ Les saignements touchent surtout peau et muqueuses
+~ Saignement par manque de plaquettes, le type : vrai ou faux ?
+~ Thrombopénie ou hémophilie, les saignements : vrai ou faux ?
 
 @ r61-thr-w-def-cytopenie
 = Plaquettes à 120 G/L au 3e trimestre de grossesse, sans antécédent : cause ? ⇒ Thrombopénie gestationnelle
@@ -6090,6 +6180,8 @@ x Les saignements touchent surtout les muscles profonds ⇄ Les saignements touc
 ~ Plaquettes basses : comment raisonner ? Vrai ou faux ?
 + Les médicaments récents sont passés en revue ⇄ Les médicaments n’entrent pas en cause
 x Le myélogramme est fait d’emblée ⇄ Le myélogramme est réservé à certains cas
+~ Thrombopénie, raisonner par étapes : vrai ou faux ?
+~ Orienter une thrombopénie : vrai ou faux ?
 
 @ r61-thr-w-fausse-mecanisme
 = Fausse thrombopénie : mécanisme ? ⇒ Agrégation in vitro
@@ -6105,9 +6197,11 @@ x Le myélogramme est fait d’emblée ⇄ Le myélogramme est réservé à cert
 
 @ r61-thr-w-fausse-vf
 = Fausse thrombopénie : vrai ou faux ? ⇒ Pas de risque hémorragique
-~ Baisse de plaquettes due au tube : vrai ou faux ?
+~ Thrombopénie factice due au tube : vrai ou faux ?
 + Le frottis montre des amas ⇄ Le frottis montre des blastes
 x Elle se traite par corticoïdes ⇄ Elle ne se traite pas
+~ Fausse thrombopénie, que faire ? Vrai ou faux ?
+~ La thrombopénie artéfactuelle à l’EDTA : vrai ou faux ?
 
 @ r61-thr-w-fo
 = Thrombopénie profonde : intérêt du fond d’œil ? ⇒ Hémorragies rétiniennes
@@ -6126,6 +6220,8 @@ x Elle se traite par corticoïdes ⇄ Elle ne se traite pas
 ~ Plaquettes très basses : quelles précautions ? Vrai ou faux ?
 + Les sports de contact sont interdits ⇄ Les sports de contact sont permis
 x Un AINS soulage sans risque ⇄ Un AINS augmente le saignement
+~ Thrombopénie sévère, les gestes à éviter : vrai ou faux ?
+~ Moins de 20 G/L de plaquettes, les précautions : vrai ou faux ?
 
 @ r61-thr-w-myelo
 = PTI présumé chez un sujet de {65-80} ans : examen à réaliser avant traitement ? ⇒ Myélogramme
@@ -6150,6 +6246,8 @@ x Un AINS soulage sans risque ⇄ Un AINS augmente le saignement
 ~ Purpura par manque de plaquettes : vrai ou faux ?
 + Des ecchymoses s’y associent souvent ⇄ Les ecchymoses sont absentes
 x Les taches démangent beaucoup ⇄ Les taches ne démangent pas
+~ Le purpura des thrombopénies, l’aspect : vrai ou faux ?
+~ Un purpura non vasculaire : vrai ou faux ?
 
 @ r61-thr-w2-grv1
 = Thrombopénie profonde : signes de gravité hémorragique ? ⇒ Purpura muqueux (bulles hémorragiques buccales) ; Hémorragies rétiniennes au fond d’œil ; Signes neurologiques ; Épistaxis abondante
@@ -6164,7 +6262,7 @@ x Les taches démangent beaucoup ⇄ Les taches ne démangent pas
 
 @ r61-thr-z-pti
 = PTI de l’enfant : vrai ou faux ? ⇒ Post-viral, résolutif, d’élimination
-~ Enfant aux bleus soudains, plaquettes à {5-15} G/L : que sais-tu ?
+~ PTI d’un enfant à {5-15} G/L de plaquettes : que sais-tu ?
 ~ PTI pédiatrique : vrai ou faux ?
 + Une surveillance simple suffit souvent ⇄ Une splénectomie est le premier traitement
 
@@ -6642,6 +6740,8 @@ x Les taches démangent beaucoup ⇄ Les taches ne démangent pas
 ~ Purpura par manque de plaquettes : quand est-ce grave ? Vrai ou faux ?
 + Un saignement au fond d’œil inquiète ⇄ Un saignement au fond d’œil est banal
 x Des pétéchies des jambes suffisent à hospitaliser ⇄ Des pétéchies isolées des jambes ne suffisent pas
+~ Juger la gravité d’une thrombopénie : vrai ou faux ?
+~ Thrombopénie avec purpura, les signes d’alarme : vrai ou faux ?
 
 @ r61-purp-u-edta1
 = Thrombopénie à 30 G/L sans aucun saignement : vérification à faire ? ⇒ Recontrôle sur tube citraté
@@ -6654,6 +6754,8 @@ x Des pétéchies des jambes suffisent à hospitaliser ⇄ Des pétéchies isol�
 ~ Purpura en urgence : que vaut le laboratoire ? Vrai ou faux ?
 + Un TP et un fibrinogène cherchent une CIVD ⇄ La coagulation n’a pas d’intérêt
 x Une CRP normale exclut un purpura fulminans ⇄ Une CRP normale au début n’exclut rien
+~ Purpura fébrile ou plaquettes basses, la biologie : vrai ou faux ?
+~ NFS d’un purpura aigu : vrai ou faux ?
 
 @ r61-purp-urgence
 = Mesures d’urgence devant un purpura thrombopénique grave ? ⇒ Arrêt des antiagrégants ; Éviter les injections intramusculaires ; Transfusion plaquettaire si thrombopénie centrale hémorragique
@@ -6740,7 +6842,7 @@ x Une CRP normale exclut un purpura fulminans ⇄ Une CRP normale au début n’
 @ r61-purp-x-df1
 = Purpura : vrai ou faux ? ⇒ Vrai
 ~ Purpura : que sais-tu ?
-~ Saignement visible sous la peau : tri du vrai et du faux.
+~ Le purpura, saignement sous la peau : tri du vrai et du faux.
 + Il change de couleur en vieillissant ⇄ Il garde la même couleur jusqu’au bout
 
 @ r61-purp-x-ex1
@@ -6797,6 +6899,8 @@ x Une CRP normale exclut un purpura fulminans ⇄ Une CRP normale au début n’
 ~ Purpura fulminans : prélever ou traiter ? Vrai ou faux ?
 + On note l’heure de l’injection ⇄ L’heure d’injection est sans intérêt
 x On attend la NFS pour injecter ⇄ On injecte avant tout résultat
+~ Purpura fulminans, quoi avant l’antibiotique ? Vrai ou faux ?
+~ Hémocultures et PL dans le purpura fulminans : vrai ou faux ?
 
 @ r61-purp-y-pf3
 = Infection invasive à méningocoque : mesures autour du cas ? ⇒ Déclaration obligatoire ; Antibioprophylaxie des contacts ; Vaccination éventuelle des contacts
@@ -7230,6 +7334,8 @@ x On attend la NFS pour injecter ⇄ On injecte avant tout résultat
 ~ Une thrombopénie due à l’agglutination dans le tube : vrai ou faux ?
 + Le contrôle se fait sur tube citraté ⇄ Le contrôle se refait sur EDTA
 x C’est une contre-indication opératoire ⇄ Elle n’empêche pas d’opérer
+~ La fausse thrombopénie du tube EDTA : vrai ou faux ?
+~ Une pseudo-thrombopénie sur EDTA : vrai ou faux ?
 
 @ r61-hem-vwf
 = Protéine qui permet l’adhésion des plaquettes au sous-endothélium et transporte le facteur VIII ? ⇒ Facteur Willebrand
@@ -7242,6 +7348,8 @@ x C’est une contre-indication opératoire ⇄ Elle n’empêche pas d’opére
 ~ Il saigne : que demander au laboratoire ? Vrai ou faux ?
 + Le tube citraté doit être bien rempli ⇄ Le remplissage du tube citraté importe peu
 x Un bilan standard normal exclut une maladie de Willebrand ⇄ Un bilan standard normal n’exclut pas une maladie de Willebrand
+~ Bilan d’hémostase de première ligne : vrai ou faux ?
+~ Tendance au saignement, les examens : vrai ou faux ?
 
 @ r61-hem-w-bilan2
 = TCA allongé isolé chez un garçon : dosages à demander ? ⇒ Facteurs VIII, IX, XI
@@ -7272,6 +7380,8 @@ x Un bilan standard normal exclut une maladie de Willebrand ⇄ Un bilan standar
 ~ Saigner trop : vrai ou faux ?
 + Des antécédents familiaux orientent vers une cause constitutionnelle ⇄ Les antécédents familiaux n’apportent rien
 x Des bleus sans choc sont en général normaux ⇄ Des bleus sans choc font chercher une cause
+~ Saignement normal ou pathologique : vrai ou faux ?
+~ Interrogatoire d’un syndrome hémorragique : vrai ou faux ?
 
 @ r61-hem-w-fib
 = Fibrinogène normal chez l’adulte ? ⇒ 2 à 4 g/L
@@ -7344,9 +7454,11 @@ x Des bleus sans choc sont en général normaux ⇄ Des bleus sans choc font che
 
 @ r61-hem-x-ty2
 = Hémophilie : vrai ou faux ? ⇒ Vrai
-~ Manque de facteur VIII ou IX : vrai ou faux ?
+~ L’hémophilie A ou B : vrai ou faux ?
 + Un saignement dans une articulation est typique ⇄ Un saignement dans une articulation est exceptionnel
 x Le TP est allongé ⇄ Le TP est normal
+~ Hémophilie : gène, bilan, précautions : vrai ou faux ?
+~ Une hémophilie dans la famille : vrai ou faux ?
 
 @ r61-hem-z2-civd1
 = CIVD : causes obstétricales ? ⇒ Hématome rétroplacentaire ; Embolie amniotique ; Mort fœtale in utero
@@ -7875,8 +7987,8 @@ x Le TP est allongé ⇄ Le TP est normal
 
 @ r61-smn-x-in6
 = Mononucléose infectieuse : vrai ou faux ? ⇒ Vrai
-~ Maladie du baiser : que sais-tu ?
-~ EBV chez l’adolescent : tri du vrai et du faux.
+~ La MNI de l’adolescent : que sais-tu ?
+~ La mononucléose à EBV : tri du vrai et du faux.
 + Une splénomégalie est possible ⇄ Une éosinophilie majeure est habituelle
 
 @ r61-smn-z-et1
@@ -8352,6 +8464,8 @@ x Le TP est allongé ⇄ Le TP est normal
 ~ Manquer de fer : quels signes ? Vrai ou faux ?
 + Les jambes peuvent impatienter la nuit ⇄ Un syndrome des jambes sans repos l’écarte
 x Les ongles deviennent plus durs ⇄ Les ongles deviennent cassants
+~ Carence en fer, les signes à l’examen : vrai ou faux ?
+~ Peau, phanères et cœur d’un patient carencé en fer : vrai ou faux ?
 
 @ r61-fer-s2-sur1
 = Paramètres d’une surcharge en fer : vrai ou faux ? ⇒ Vrai/Faux
@@ -8807,12 +8921,16 @@ x Les ongles deviennent plus durs ⇄ Les ongles deviennent cassants
 ~ Ganglion du cou enflammé : vrai ou faux ?
 + Un foyer dentaire peut en être la cause ⇄ Un foyer dentaire l’exclut
 x Une tuberculose ganglionnaire est très douloureuse ⇄ Une tuberculose ganglionnaire est peu douloureuse
+~ Ganglions cervicaux infectieux ou tumoraux : vrai ou faux ?
+~ Adénite du cou, quelles causes ? Vrai ou faux ?
 
 @ r61-adp-v-decouverte
 = Adénopathie superficielle de l’enfant : vrai ou faux ? ⇒ Souvent palpable, réactionnelle et bénigne
 ~ Ganglion d’un enfant : normal ou pas ? Vrai ou faux ?
 + Un ganglion dur et fixé inquiète ⇄ Un ganglion dur et fixé rassure
 x Tout ganglion palpable se biopsie ⇄ La plupart des ganglions de l’enfant sont bénins
+~ Adénopathies de l’enfant, lesquelles inquiètent ? Vrai ou faux ?
+~ Taille et siège d’un ganglion d’enfant : vrai ou faux ?
 
 @ r61-adp-v-differentiel
 = Masse cervicale médiane, mobile à la protraction de la langue. Diagnostic ? ⇒ Kyste du tractus thyréoglosse
@@ -9156,7 +9274,7 @@ x Tout ganglion palpable se biopsie ⇄ La plupart des ganglions de l’enfant s
 
 @ r61-fdr-agreg
 = Agrégation des facteurs de risque : vrai ou faux ? ⇒ Effet multiplicatif, approche globale du risque
-~ Tabac, tension, cholestérol réunis : vrai ou faux ?
+~ Facteurs de risque réunis, tabac, tension, cholestérol : vrai ou faux ?
 + Baisser un seul facteur réduit déjà le risque ⇄ Un seul facteur corrigé ne change rien
 x Deux facteurs modérés ne comptent pas ⇄ Deux facteurs modérés pèsent lourd ensemble
 ~ Plusieurs facteurs de risque réunis : vrai ou faux ?
@@ -9175,7 +9293,7 @@ x Deux facteurs modérés ne comptent pas ⇄ Deux facteurs modérés pèsent lo
 @ r61-fdr-ap-sed
 = Sédentarité : vrai ou faux ? ⇒ Facteur indépendant de l’activité physique
 ~ Sédentarité au quotidien : que sais-tu ?
-~ Temps assis et santé : tri du vrai et du faux.
+~ La sédentarité et la santé : tri du vrai et du faux.
 + Elle augmente la mortalité ⇄ Elle est sans effet sur la mortalité
 
 @ r61-fdr-f-poids1
@@ -9372,6 +9490,8 @@ x Deux facteurs modérés ne comptent pas ⇄ Deux facteurs modérés pèsent lo
 ~ Ce qui abîme les artères : vrai ou faux ?
 + Arrêter de fumer réduit vite le risque ⇄ Arrêter de fumer ne réduit le risque qu’après 20 ans
 x Un antécédent familial à {80-85} ans compte ⇄ Un antécédent familial compte s’il est précoce
+~ Risque cardiovasculaire, comment s’additionne-t-il ? Vrai ou faux ?
+~ Facteurs qui favorisent l’athérome : vrai ou faux ?
 
 @ r61-fdr-u-sm
 = Syndrome métabolique (NCEP) : seuil de HDL-cholestérol chez l’homme ? ⇒ < 0,40 g/L
@@ -9449,6 +9569,8 @@ x Un antécédent familial à {80-85} ans compte ⇄ Un antécédent familial co
 ~ Rester assis toute la journée : vrai ou faux ?
 + Regarder un écran assis est sédentaire ⇄ Regarder un écran debout est sédentaire
 x Une heure de sport efface tout ⇄ Une heure de sport n’efface pas dix heures assis
+~ Sédentaire ou inactif, la différence : vrai ou faux ?
+~ Temps assis et exercice : vrai ou faux ?
 
 @ r61-fdr-x-ap3
 = Activité physique régulière : effets cardiovasculaires démontrés ? ⇒ Baisse de la PA d’environ 5 mmHg ; Amélioration de la fonction endothéliale ; Meilleure sensibilité à l’insuline
@@ -9465,12 +9587,16 @@ x Une heure de sport efface tout ⇄ Une heure de sport n’efface pas dix heure
 ~ Rééducation après un infarctus : vrai ou faux ?
 + Elle comporte une éducation du patient ⇄ Elle se limite au vélo
 x Elle est réservée aux moins de 60 ans ⇄ Le grand âge ne l’interdit pas
+~ La réadaptation après un syndrome coronarien : vrai ou faux ?
+~ La réadaptation du patient cardiaque : vrai ou faux ?
 
 @ r61-fdr-y-pv1
 = Évaluation du risque cardiovasculaire : vrai ou faux ? ⇒ Vrai
 ~ Calculer un risque cardiovasculaire : vrai ou faux ?
 + Le tabac entre dans le calcul ⇄ Le tabac n’entre pas dans le calcul
 x Le poids est la donnée principale ⇄ Âge, sexe, tabac, pression et cholestérol sont utilisés
+~ SCORE2, à qui l’appliquer ? Vrai ou faux ?
+~ Estimer un risque d’infarctus à dix ans : vrai ou faux ?
 
 @ r61-fdr-y-pv2
 = Situations classant d’emblée à haut ou très haut risque sans SCORE2 ? ⇒ Hypercholestérolémie familiale ; Diabète avec atteinte d’organe ; Maladie athéromateuse avérée
@@ -10081,6 +10207,8 @@ x Le poids est la donnée principale ⇄ Âge, sexe, tabac, pression et cholest�
 ~ Traiter l’HTA après 80 ans : vrai ou faux ?
 + On commence par une faible dose ⇄ On commence par une trithérapie
 x Une chute est sans rapport avec le traitement ⇄ Une chute fait revoir le traitement
+~ Tension haute après 80 ans, faut-il traiter ? Vrai ou faux ?
+~ HTA du grand âge, objectifs et risques : vrai ou faux ?
 
 @ r61-hta-annonce
 = Objectifs de la consultation d’annonce de l’HTA ? ⇒ Expliquer les risques de l’HTA ; Apprendre l’automesure ; Proposer des règles hygiéno-diététiques
@@ -10179,7 +10307,7 @@ x Une chute est sans rapport avec le traitement ⇄ Une chute fait revoir le tra
 @ r61-hta-epid
 = Hypertension artérielle : vrai ou faux ? ⇒ Fréquente (≈ 30 % des adultes), souvent méconnue, premier facteur de risque d’AVC
 ~ HTA en France : que sais-tu ?
-~ Tension élevée : tri du vrai et du faux.
+~ L’hypertension : tri du vrai et du faux.
 + Sa fréquence augmente avec l’âge ⇄ Sa fréquence baisse avec l’âge
 
 @ r61-hta-eval
@@ -10453,6 +10581,8 @@ x Une chute est sans rapport avec le traitement ⇄ Une chute fait revoir le tra
 ~ Tension élevée chez les Français : vrai ou faux ?
 + Beaucoup d’hypertendus l’ignorent ⇄ La plupart des hypertendus le savent
 x L’HTA fait mal en général ⇄ L’HTA est le plus souvent sans symptôme
+~ Hypertension en France, les chiffres : vrai ou faux ?
+~ HTA : fréquence et contrôle : vrai ou faux ?
 
 @ r61-hta-t-res2
 = HTA résistante confirmée : médicament ajouté ? ⇒ Spironolactone
@@ -10506,6 +10636,8 @@ x L’HTA fait mal en général ⇄ L’HTA est le plus souvent sans symptôme
 ~ La consultation d’annonce d’une HTA : vrai ou faux ?
 + Les croyances du patient sont explorées ⇄ Les croyances du patient sont ignorées
 x Le traitement est imposé sans discussion ⇄ Le traitement est choisi avec le patient
+~ Annoncer une hypertension à un patient : vrai ou faux ?
+~ La consultation d’annonce tensionnelle : vrai ou faux ?
 
 @ r61-hta-v-bio
 = Examens de première intention chez un hypertendu ? ⇒ Kaliémie ; Créatininémie et DFG ; ECG de repos
@@ -10528,6 +10660,8 @@ x Le traitement est imposé sans discussion ⇄ Le traitement est choisi avec le
 ~ HTA découverte : quel premier bilan ? Vrai ou faux ?
 + Un ECG est fait ⇄ Un ECG est inutile
 x Un scanner des surrénales est fait d’emblée ⇄ Le scanner des surrénales est réservé à certains
+~ Bilan initial d’une hypertension : vrai ou faux ?
+~ HTA récente, confirmation et retentissement : vrai ou faux ?
 
 @ r61-hta-v-sec
 = Associe chaque signe d’orientation à l’HTA secondaire évoquée. ⇒ Hypokaliémie : hyperaldostéronisme ; triade : phéochromocytome
@@ -10620,7 +10754,7 @@ x Un scanner des surrénales est fait d’emblée ⇄ Le scanner des surrénales
 @ r61-hta-z-ur1
 = Urgence hypertensive : vrai ou faux ? ⇒ Vrai
 ~ Urgence hypertensive : que sais-tu ?
-~ HTA sévère avec souffrance d’organe : tri du vrai et du faux.
+~ Urgence hypertensive et souffrance d’organe : tri du vrai et du faux.
 + Un fond d’œil est utile ⇄ Un traitement oral à domicile suffit
 
 @ r61-hta-z-ur2
@@ -10980,6 +11114,8 @@ x Un scanner des surrénales est fait d’emblée ⇄ Le scanner des surrénales
 ~ Jambe qui ne reçoit plus de sang : vrai ou faux ?
 + L’héparine est commencée sans attendre ⇄ L’héparine attend l’angioscanner
 x Le membre est surélevé et réchauffé activement ⇄ Le membre reste horizontal, protégé du froid
+~ Ischémie aiguë, juger la gravité : vrai ou faux ?
+~ Jambe froide et douloureuse, sauver ou non ? Vrai ou faux ?
 
 @ r61-artm-i-aaa1
 = Anévrisme aortique abdominal : qui dépister et comment ? ⇒ Homme de 65 à 75 ans fumeur ou ex-fumeur ; Homme de 50 à 75 ans avec antécédent familial ; Échographie unique ; Ehlers-Danlos vasculaire
@@ -11067,6 +11203,8 @@ x Le membre est surélevé et réchauffé activement ⇄ Le membre reste horizon
 ~ Dépister et mesurer un anévrisme de l’aorte : vrai ou faux ?
 + Un dépistage par échographie vise l’homme fumeur ⇄ Le dépistage vise la femme jeune
 x Une radio du ventre suffit ⇄ L’échographie mesure le diamètre
+~ Anévrisme de l’aorte abdominale, quelle imagerie ? Vrai ou faux ?
+~ Imagerie d’un AAA stable ou rompu : vrai ou faux ?
 
 @ r61-artm-u-aaa1
 = Douleur abdomino-lombaire brutale, choc, masse battante : diagnostic ? ⇒ Rupture d’anévrisme de l’aorte
@@ -11409,6 +11547,8 @@ x Une radio du ventre suffit ⇄ L’échographie mesure le diamètre
 ~ Doppler des jambes et embolie : vrai ou faux ?
 + Une veine qui ne s’écrase pas est bouchée ⇄ Une veine qui s’écrase est bouchée
 x Il irradie la patiente enceinte ⇄ Il n’irradie pas
+~ Écho-doppler, que vaut-il dans la MTEV ? Vrai ou faux ?
+~ L’écho-doppler d’une phlébite : vrai ou faux ?
 
 @ r61-mtev-haut-risque
 = EP avec choc ou hypotension persistante : quelle catégorie de risque ? ⇒ Haut risque
@@ -11657,12 +11797,16 @@ x Une radiographie normale élimine une EP ⇄ Une radiographie normale n’éli
 ~ Phlébite haute ou basse ? Vrai ou faux ?
 + Une phlébite proximale embolise davantage ⇄ Une phlébite distale embolise davantage
 x La veine iliaque est distale ⇄ La veine iliaque est proximale
+~ Thrombose proximale ou distale : vrai ou faux ?
+~ TVP, les territoires veineux : vrai ou faux ?
 
 @ r61-mtev-v-echodoppler
 = Écho-doppler veineux dans la MTEV : vrai ou faux ? ⇒ Incompressibilité veineuse = TVP
 ~ Doppler veineux : que peut-on en conclure ? Vrai ou faux ?
 + Il se fait au lit du malade ⇄ Il exige un bloc opératoire
 x Il voit le caillot dans le poumon ⇄ Il ne voit pas les artères du poumon
+~ Doppler des jambes devant une EP suspectée : vrai ou faux ?
+~ Limites de l’écho-doppler veineux : vrai ou faux ?
 
 @ r61-mtev-v-fdr-majeurs
 = Facteurs transitoires majeurs de MTEV ? ⇒ Chirurgie sous anesthésie générale ; Plâtre du membre inférieur ; Alitement de plus de 3 jours
@@ -11829,6 +11973,8 @@ x Il voit le caillot dans le poumon ⇄ Il ne voit pas les artères du poumon
 ~ EP possible, patient stable : comment raisonner ? Vrai ou faux ?
 + Le score de Wells ou de Genève aide ⇄ Un score est déconseillé chez le patient stable
 x Les D-dimères positifs prouvent l’EP ⇄ Les D-dimères positifs imposent une imagerie
+~ Embolie pulmonaire suspectée, la démarche : vrai ou faux ?
+~ D-dimères, probabilité clinique et EP : vrai ou faux ?
 
 @ r61-mtev-z-dg2
 = Suspicion de thrombose veineuse profonde du membre inférieur : examen de confirmation ? ⇒ Écho-doppler veineux
@@ -11847,6 +11993,8 @@ x Les D-dimères positifs prouvent l’EP ⇄ Les D-dimères positifs imposent u
 ~ Compression des jambes après une phlébite : vrai ou faux ?
 + Elle se porte le jour ⇄ Elle se porte la nuit
 x Elle se garde à vie ⇄ Elle s’adapte aux symptômes
+~ La compression élastique après une TVP : vrai ou faux ?
+~ Bas de compression et thrombose veineuse : vrai ou faux ?
 
 @ r61-mtev2-def
 = Associe chaque terme de MTEV à sa définition. ⇒ Proximale : poplitée et au-dessus ; distale : jambière ; EP à haut risque : choc
@@ -12128,6 +12276,8 @@ x Elle se garde à vie ⇄ Elle s’adapte aux symptômes
 ~ Varices : quels examens ? Vrai ou faux ?
 + L’écho-Doppler cherche le reflux ⇄ L’écho-Doppler mesure la glycémie de la veine
 x Palper les pouls est inutile ⇄ Les pouls sont palpés aussi
+~ Bilan d’une insuffisance veineuse : vrai ou faux ?
+~ CEAP, IPS et Doppler des varices : vrai ou faux ?
 
 @ r61-ivc-h3-diag1
 = Diagnostic de l’insuffisance veineuse chronique : vrai ou faux ? ⇒ Vrai/Faux
@@ -12969,12 +13119,16 @@ x Palper les pouls est inutile ⇄ Les pouls sont palpés aussi
 ~ Mal dans la poitrine depuis peu : vrai ou faux ?
 + La tension se prend aux deux bras ⇄ La tension se prend à un seul bras
 x Un ECG normal élimine l’infarctus ⇄ Un ECG normal n’élimine pas l’infarctus
+~ Douleur thoracique, les premières minutes : vrai ou faux ?
+~ Douleur thoracique, chercher la gravité : vrai ou faux ?
 
 @ r61-dthx-v-dissection
 = Dissection aortique : vrai ou faux ? ⇒ Douleur déchirante, asymétrie tensionnelle
 ~ Aorte qui se déchire : vrai ou faux ?
 + L’HTA en est la cause principale ⇄ L’hypotension en est la cause principale
 x La douleur monte peu à peu ⇄ La douleur est maximale d’emblée
+~ Dissection de l’aorte, terrain et traitement : vrai ou faux ?
+~ Dissection aortique, les pièges : vrai ou faux ?
 
 @ r61-dthx-v-ecg
 = Sus-décalage ST diffus, concave, sans miroir, sous-décalage de PQ. Diagnostic ? ⇒ Péricardite aiguë
@@ -12995,7 +13149,7 @@ x La douleur monte peu à peu ⇄ La douleur est maximale d’emblée
 
 @ r61-dthx-v-radio
 = Radiographie thoracique et douleur thoracique : vrai ou faux ? ⇒ Souvent normale ; élimine d’autres causes
-~ Mal au thorax : à quoi sert la radio ?
+~ La radio devant une douleur au thorax : que sais-tu ?
 ~ Radiographie et douleur thoracique : tri du vrai et du faux.
 x Une radiographie normale élimine un infarctus ⇄ Une radiographie normale n’élimine pas un infarctus
 
@@ -13975,6 +14129,8 @@ x Une radiographie normale élimine un infarctus ⇄ Une radiographie normale n�
 ~ FA découverte : quel bilan ? Vrai ou faux ?
 + La TSH est dosée ⇄ La thyroïde n’a rien à voir
 x Une coronarographie est faite dès le diagnostic ⇄ La coronarographie n’est pas systématique
+~ FA récente, les premiers examens : vrai ou faux ?
+~ Bilan initial d’une fibrillation atriale : vrai ou faux ?
 
 @ r61-fa-v2-declench-post-op
 = Chirurgie dont les suites exposent le plus à la fibrillation atriale ? ⇒ Chirurgie cardiaque
@@ -13987,12 +14143,16 @@ x Une coronarographie est faite dès le diagnostic ⇄ La coronarographie n’es
 ~ Qu’est-ce qui peut lancer une FA ? Vrai ou faux ?
 + Une forte prise d’alcool peut la lancer ⇄ L’alcool n’a pas d’effet sur le rythme
 x Le repos nocturne est la cause habituelle ⇄ Une chirurgie cardiaque est un déclencheur fréquent
+~ FA, les causes aiguës : vrai ou faux ?
+~ Facteurs favorisant un accès de FA : vrai ou faux ?
 
 @ r61-fa-v2-def-vf
 = Formes de fibrillation atriale : vrai ou faux ? ⇒ Paroxystique : arrêt en moins de 7 jours
 ~ Paroxystique, persistante, permanente : vrai ou faux ?
 + Une FA paroxystique dure au plus 7 jours ⇄ Une FA paroxystique dure plus d’un an
 x Une FA permanente se traite par chocs répétés ⇄ Une FA permanente se traite en ralentissant le cœur
+~ Classer une FA selon sa durée : vrai ou faux ?
+~ FA, les définitions : vrai ou faux ?
 
 @ r61-fa-v2-ecg-diff
 = Classe ces signes ECG : fibrillation atriale ou flutter atrial ? ⇒ FA : RR irréguliers ; flutter : dents de scie
@@ -14009,6 +14169,8 @@ x Une FA permanente se traite par chocs répétés ⇄ Une FA permanente se trai
 ~ FA : que valent les scores ? Vrai ou faux ?
 + Un AVC passé compte double ⇄ Un AVC passé ne compte pas
 x Un HAS-BLED élevé interdit l’anticoagulant ⇄ Un HAS-BLED élevé n’interdit pas l’anticoagulant
+~ CHA2DS2-VA et HAS-BLED : vrai ou faux ?
+~ Risque hémorragique et embolique d’une FA : vrai ou faux ?
 
 @ r61-fa-v2-mal-toleree
 = FA rapide avec hypotension et confusion. Traitement immédiat ? ⇒ Choc électrique externe
@@ -14037,6 +14199,8 @@ x Un HAS-BLED élevé interdit l’anticoagulant ⇄ Un HAS-BLED élevé n’int
 ~ FA : quel anticoagulant ? Vrai ou faux ?
 + Un AOD est préféré à un AVK sauf exception ⇄ Un AVK est préféré en première intention
 x L’anticoagulant s’arrête dès le retour en rythme sinusal ⇄ Le risque d’AVC décide, même en rythme sinusal
+~ Anticoaguler une FA, les règles : vrai ou faux ?
+~ AOD, AVK ou aspirine dans la FA : vrai ou faux ?
 
 @ r61-fa-w-cha-calcul
 = Sujet de {65-74} ans hypertendu, FA non valvulaire : score CHA₂DS₂-VA ? ⇒ 2
@@ -14055,6 +14219,8 @@ x L’anticoagulant s’arrête dès le retour en rythme sinusal ⇄ Le risque d
 ~ FA toute récente : quel déclencheur ? Vrai ou faux ?
 + On dose la TSH ⇄ La TSH est inutile
 x La fièvre protège de la FA ⇄ La fièvre peut déclencher une FA
+~ FA aiguë, chercher une cause : vrai ou faux ?
+~ Causes réversibles d’une FA : vrai ou faux ?
 
 @ r61-fa-w-decl-hyperthy
 = FA récente, amaigrissement, tremblement, TSH effondrée : cause déclenchante ? ⇒ Hyperthyroïdie
@@ -14073,6 +14239,8 @@ x La fièvre protège de la FA ⇄ La fièvre peut déclencher une FA
 ~ L’arythmie des oreillettes qui fibrillent : vrai ou faux ?
 + Un caillot peut se former dans l’auricule ⇄ L’auricule est à l’abri des caillots
 x Les oreillettes battent à 100 par minute ⇄ L’activité des oreillettes dépasse 350 par minute
+~ La fibrillation atriale, définition et fréquence : vrai ou faux ?
+~ Une FA, que se passe-t-il dans l’oreillette ? Vrai ou faux ?
 
 @ r61-fa-w-ecg-flutter
 = ECG : flutter atrial avec conduction 2/1. Fréquence ventriculaire attendue ? ⇒ 150 battements par minute
@@ -14085,6 +14253,8 @@ x Les oreillettes battent à 100 par minute ⇄ L’activité des oreillettes d�
 ~ Reconnaître une FA sur l’ECG : vrai ou faux ?
 + Il n’y a pas d’onde P ⇄ Une onde P précède chaque QRS
 x Des ondes en toit d’usine sont typiques ⇄ Des ondes en toit d’usine évoquent un flutter
+~ Tracé d’une fibrillation atriale : vrai ou faux ?
+~ Affirmer une FA à l’électrocardiogramme : vrai ou faux ?
 
 @ r61-fa-w-ecg-wpw
 = FA très rapide à QRS larges et irréguliers chez un jeune : diagnostic à évoquer ? ⇒ FA pré-excitée
@@ -14103,6 +14273,8 @@ x Des ondes en toit d’usine sont typiques ⇄ Des ondes en toit d’usine évo
 ~ Limiter les récidives de FA : vrai ou faux ?
 + Traiter une apnée du sommeil aide ⇄ Traiter une apnée du sommeil ne change rien
 x Le poids est sans influence ⇄ Perdre du poids est utile
+~ Prévenir la FA par l’hygiène de vie : vrai ou faux ?
+~ FA et facteurs modifiables : vrai ou faux ?
 
 @ r61-fa-w-fdr-saos
 = FA récidivante chez un obèse ronfleur somnolent : examen à proposer ? ⇒ Polygraphie ventilatoire
@@ -14124,9 +14296,11 @@ x Le poids est sans influence ⇄ Perdre du poids est utile
 
 @ r61-fa-w-sympt-ic
 = Symptômes de la fibrillation atriale : vrai ou faux ? ⇒ Peut révéler une insuffisance cardiaque
-~ Comment une FA se manifeste-t-elle ? Vrai ou faux ?
+~ La FA et ses manifestations : vrai ou faux ?
 + Des palpitations sont fréquentes ⇄ Les palpitations excluent le diagnostic
 x Elle fait en général mal dans la poitrine ⇄ Elle peut être totalement silencieuse
+~ Présentation clinique d’une FA : vrai ou faux ?
+~ La FA, découverte et symptômes : vrai ou faux ?
 
 @ r61-fa-w-sympt-polyurie
 = Crise de palpitations suivie d’une émission abondante d’urines : mécanisme ? ⇒ Sécrétion de peptide natriurétique
@@ -14179,6 +14353,8 @@ x Quelques verres par jour protègent ⇄ Quelques verres par jour favorisent le
 ~ FA et symptômes : vrai ou faux ?
 + Elle peut être sans symptôme ⇄ Des palpitations sont nécessaires au diagnostic
 x Une FA silencieuse n’expose pas à l’AVC ⇄ Une FA silencieuse expose à l’AVC
+~ FA : que ressent le patient ? Vrai ou faux ?
+~ Révélation d’une fibrillation atriale : vrai ou faux ?
 
 @ r61-v69-232-01
 = FA découverte pour la première fois : comment la classer ? ⇒ Nouvellement diagnostiquée
@@ -14820,6 +14996,8 @@ x Une FA silencieuse n’expose pas à l’AVC ⇄ Une FA silencieuse expose à 
 ~ Fuite aortique : que faire sans opérer ? Vrai ou faux ?
 + Une échographie de suivi est programmée ⇄ Le suivi se limite à la température
 x Le repos strict au lit est la règle ⇄ Une activité physique adaptée reste possible
+~ Insuffisance aortique, traitement et suivi : vrai ou faux ?
+~ IA chronique, les médicaments : vrai ou faux ?
 
 @ r61-valv-i-phy3
 = Insuffisance mitrale chronique : conséquences ? ⇒ Dilatation de l’oreillette gauche ; Fibrillation atriale ; Hypertension pulmonaire ; Dysfonction ventriculaire gauche
@@ -15052,6 +15230,8 @@ x Le repos strict au lit est la règle ⇄ Une activité physique adaptée reste
 ~ RA serré qui parle : vrai ou faux ?
 + Le TAVI est une option du sujet âgé ⇄ Le TAVI est réservé aux enfants
 x Un médicament rouvre la valve ⇄ Aucun médicament ne rouvre la valve
+~ RA serré, symptômes et décision : vrai ou faux ?
+~ Rétrécissement aortique symptomatique, le pronostic : vrai ou faux ?
 
 @ r61-valv-y-au3
 = Insuffisance aortique volumineuse : signes périphériques ? ⇒ Hyperpulsatilité artérielle ; Danse des artères ; Pression différentielle élargie
@@ -15422,30 +15602,40 @@ x Un médicament rouvre la valve ⇄ Aucun médicament ne rouvre la valve
 ~ OAP : que disent BNP et écho ? Vrai ou faux ?
 + La troponine cherche un infarctus en cause ⇄ La troponine est inutile dans l’OAP
 x Une radio normale au début l’exclut ⇄ Une radio normale au début ne l’exclut pas
+~ BNP et échographie pulmonaire dans l’OAP : vrai ou faux ?
+~ Examens qui aident devant un OAP : vrai ou faux ?
 
 @ r61-ic-v2-bilan-urg
 = Bilan en urgence d’un OAP cardiogénique : vrai ou faux ? ⇒ ECG, radio, BNP, troponine, gaz du sang
 ~ OAP : quels examens tout de suite ? Vrai ou faux ?
 + La radiographie montre des opacités près des hiles ⇄ La radiographie est en général normale
 x Le BNP retarde le traitement ⇄ Le traitement commence sans attendre le BNP
+~ OAP aux urgences, le bilan : vrai ou faux ?
+~ ECG, écho et troponine d’un OAP : vrai ou faux ?
 
 @ r61-ic-v2-choc-def
 = Définition du choc cardiogénique : vrai ou faux ? ⇒ Hypoperfusion par défaillance cardiaque primitive
 ~ Quand le cœur n’éjecte plus assez : vrai ou faux ?
 + La peau est froide et marbrée ⇄ La peau est chaude et rose
 x Un grand remplissage est le traitement de base ⇄ Un grand remplissage aggrave la congestion
+~ Hémodynamique du choc cardiogénique : vrai ou faux ?
+~ Choc cardiogénique ou obstructif : vrai ou faux ?
 
 @ r61-ic-v2-choc-signes
 = Choc cardiogénique : vrai ou faux ? ⇒ Hypotension, hypoperfusion, congestion
 ~ Le cœur ne pompe plus assez : vrai ou faux ?
 + Les extrémités sont froides ⇄ Les extrémités sont chaudes
 x La diurèse augmente ⇄ La diurèse s’effondre
+~ Choc cardiogénique, cause et traitement : vrai ou faux ?
+~ Reconnaître un choc d’origine cardiaque : vrai ou faux ?
 
 @ r61-ic-v2-def-vf
 = Définition de l’insuffisance cardiaque : vrai ou faux ? ⇒ Symptômes + anomalie cardiaque
 ~ Qu’est-ce qu’une insuffisance cardiaque ? Vrai ou faux ?
 + Il faut des symptômes ou des signes ⇄ Une FEVG basse suffit sans symptôme
 x Une radiographie normale exclut le diagnostic ⇄ Une radiographie normale n’exclut pas le diagnostic
+~ IC à FEVG réduite ou préservée : vrai ou faux ?
+~ Définir une insuffisance cardiaque, FEVG et BNP : vrai ou faux ?
 
 @ r61-ic-v2-diff-oap
 = Dyspnée aiguë, crépitants, BNP normal, fièvre, opacité lobaire. Diagnostic probable ? ⇒ Pneumonie
@@ -15458,6 +15648,8 @@ x Une radiographie normale exclut le diagnostic ⇄ Une radiographie normale n�
 ~ Vivre avec un cœur faible : vrai ou faux ?
 + Le patient se pèse régulièrement ⇄ Le patient se pèse une fois par an
 x Le sel est autorisé sans limite ⇄ L’excès de sel est à éviter
+~ Insuffisant cardiaque, les consignes au quotidien : vrai ou faux ?
+~ Poids, médicaments et effort dans l’IC : vrai ou faux ?
 
 @ r61-ic-v2-oap-diag
 = Arguments cliniques d’un OAP cardiogénique ? ⇒ Orthopnée ; Crépitants bilatéraux ; Bruit de galop
@@ -15480,6 +15672,8 @@ x Le sel est autorisé sans limite ⇄ L’excès de sel est à éviter
 ~ Radio d’un OAP : vrai ou faux ?
 + Des lignes de Kerley B se voient aux bases ⇄ Des bases claires sont habituelles
 x Une radio normale exclut toute insuffisance cardiaque ⇄ Une radio normale n’exclut pas l’insuffisance cardiaque
+~ OAP, le cliché thoracique : vrai ou faux ?
+~ Radiographie d’un poumon cardiaque : vrai ou faux ?
 
 @ r61-ic-w-bilan-ecg
 = OAP cardiogénique : examen urgent à la recherche d’un SCA déclencheur ? ⇒ ECG
@@ -15492,6 +15686,8 @@ x Une radio normale exclut toute insuffisance cardiaque ⇄ Une radio normale n�
 ~ Œdème pulmonaire du cœur : premier bilan. Vrai ou faux ?
 + La troponine est interprétée avec l’ECG ⇄ La troponine seule pose le diagnostic
 x Une coronarographie est faite d’emblée ⇄ La coronarographie est réservée au SCA suspecté
+~ OAP, écho, lactates et créatinine : vrai ou faux ?
+~ Bilan d’entrée d’un OAP : vrai ou faux ?
 
 @ r61-ic-w-bnp-obesite
 = Situation abaissant faussement le BNP ? ⇒ Obésité
@@ -15544,6 +15740,8 @@ x Une coronarographie est faite d’emblée ⇄ La coronarographie est réservé
 ~ Cœur faible mais stable : quels conseils ? Vrai ou faux ?
 + Le vaccin du pneumocoque est conseillé ⇄ Le vaccin du pneumocoque est interdit
 x Le repos au lit est la règle ⇄ Bouger régulièrement est la règle
+~ Insuffisant cardiaque stable, hygiène de vie : vrai ou faux ?
+~ Vaccins, sport et AINS dans l’IC : vrai ou faux ?
 
 @ r61-ic-w-etio-decomp
 = Insuffisant cardiaque décompensé après un traitement pour lombalgie : médicament en cause ? ⇒ AINS
@@ -15553,8 +15751,8 @@ x Le repos au lit est la règle ⇄ Bouger régulièrement est la règle
 
 @ r61-ic-w-ett-pression
 = Échocardiographie transthoracique dans l’IC : vrai ou faux ? ⇒ Mesure FEVG et pressions de remplissage
-~ Écho cardiaque dans l’insuffisance cardiaque : que sais-tu ?
-~ Que mesure l’échographie d’un cœur défaillant ?
+~ L’échographie d’un cœur insuffisant : que sais-tu ?
+~ Que mesure l’échographie d’un cœur défaillant ? Vrai ou faux ?
 + Elle mesure la fraction d’éjection ⇄ Elle mesure le BNP
 
 @ r61-ic-w-fep
@@ -15565,9 +15763,11 @@ x Le repos au lit est la règle ⇄ Bouger régulièrement est la règle
 
 @ r61-ic-w-fer-arm
 = Antagonistes des récepteurs minéralocorticoïdes dans l’IC : vrai ou faux ? ⇒ Surveillance de la kaliémie
-~ Spironolactone et éplérénone, cœur faible : vrai ou faux ?
+~ ARM dans l’IC, spironolactone et éplérénone : vrai ou faux ?
 + La créatinine est surveillée ⇄ La créatinine n’est pas surveillée
 x Ils font perdre du potassium ⇄ Ils épargnent le potassium
+~ ARM, bénéfices et effets indésirables : vrai ou faux ?
+~ Médicaments antialdostérone dans l’insuffisance cardiaque : vrai ou faux ?
 
 @ r61-ic-w-fer-isglt2
 = IC à FEVG réduite : classe d’antidiabétiques réduisant la mortalité même sans diabète ? ⇒ Inhibiteurs de SGLT2
@@ -15583,9 +15783,11 @@ x Ils font perdre du potassium ⇄ Ils épargnent le potassium
 
 @ r61-ic-w-oap-def
 = OAP cardiogénique : vrai ou faux ? ⇒ Hausse de la pression capillaire pulmonaire
-~ Œdème du poumon venu du cœur : vrai ou faux ?
+~ L’OAP d’origine cardiaque : vrai ou faux ?
 + L’orthopnée est typique ⇄ L’orthopnée fait écarter le diagnostic
 x Le liquide est riche en protéines ⇄ Le liquide est pauvre en protéines
+~ L’œdème pulmonaire cardiogénique, mécanisme : vrai ou faux ?
+~ L’OAP hydrostatique : vrai ou faux ?
 
 @ r61-ic-w-oap-nitres
 = OAP avec PAS à 190 mmHg : traitement à associer au diurétique ? ⇒ Dérivés nitrés IV
@@ -15598,6 +15800,8 @@ x Le liquide est riche en protéines ⇄ Le liquide est pauvre en protéines
 ~ OAP : quels gestes dans les premières minutes ? Vrai ou faux ?
 + Un diurétique de l’anse se donne par voie veineuse ⇄ Un thiazidique oral suffit
 x On allonge le patient ⇄ Allonger le patient l’aggrave
+~ OAP, position, nitrés et VNI : vrai ou faux ?
+~ Traiter un OAP en urgence : vrai ou faux ?
 
 @ r61-ic-w-radio-kerley
 = Lignes horizontales fines aux bases, en périphérie : nom ? ⇒ Lignes de Kerley B
@@ -15610,6 +15814,8 @@ x On allonge le patient ⇄ Allonger le patient l’aggrave
 ~ Radio d’un OAP : vrai ou faux ?
 + Les lignes de Kerley sont possibles ⇄ Les lignes de Kerley excluent l’OAP
 x Le cœur est souvent petit ⇄ Le cœur est souvent gros
+~ Radiographie d’un poumon d’OAP, les signes : vrai ou faux ?
+~ Redistribution vasculaire et épanchements dans l’OAP : vrai ou faux ?
 
 @ r61-ic-w-rx-cardiom
 = Radiographie : opacités alvéolaires périhilaires bilatérales symétriques. Aspect classique ? ⇒ Ailes de papillon
@@ -15659,6 +15865,8 @@ x Le cœur est souvent petit ⇄ Le cœur est souvent gros
 ~ OAP ou autre chose ? Vrai ou faux ?
 + Une fièvre fait chercher une infection associée ⇄ Une fièvre exclut une infection
 x Des sifflements prouvent un asthme ⇄ Des sifflements ne prouvent pas un asthme
+~ OAP, pneumonie ou asthme : vrai ou faux ?
+~ Diagnostics voisins d’un OAP : vrai ou faux ?
 
 @ r61-ic-z-et1
 = Cause d’insuffisance cardiaque ou facteur de décompensation ? ⇒ Cause : ischémie, HTA, valvulopathie, cardiomyopathie ; décompensation : écart de sel, FA, infection, AINS
@@ -16623,6 +16831,8 @@ x Des sifflements prouvent un asthme ⇄ Des sifflements ne prouvent pas un asth
 ~ Un marathonien au pouls lent : vrai ou faux ?
 + L’accélération à l’effort rassure ⇄ L’accélération à l’effort inquiète
 x Un BAV complet est normal chez lui ⇄ Un BAV complet n’est jamais physiologique
+~ Pouls lent du sportif, normal ou pas ? Vrai ou faux ?
+~ Bradycardie et troubles conductifs du sujet jeune : vrai ou faux ?
 
 @ r61-bav-x-to5
 = Bradycardie aiguë : causes réversibles à rechercher ? ⇒ Hyperkaliémie ; Bêtabloquant ; Infarctus inférieur ; Digoxine
@@ -16877,6 +17087,8 @@ x Des palpitations signent une arythmie ⇄ Des palpitations peuvent exister san
 ~ Une tachycardie d’origine sinusale : vrai ou faux ?
 + Une fièvre ou une anémie peut l’expliquer ⇄ Une cause déclenchante l’écarte
 x Elle dépasse 220/min chez l’adulte âgé ⇄ Sa fréquence reste sous la maximale théorique
+~ La tachycardie sinusale à l’ECG : vrai ou faux ?
+~ Une tachycardie sinusale, début et traitement : vrai ou faux ?
 
 @ r61-palp-w-def
 = Palpitations : définition ? ⇒ Perception anormale des battements cardiaques
@@ -17115,7 +17327,7 @@ x Elle dépasse 220/min chez l’adulte âgé ⇄ Sa fréquence reste sous la ma
 
 @ r61-acro-acrocyanose
 = Vrai ou faux sur l’acrocyanose ⇒ Permanente, indolore, bénigne
-~ Cyanose permanente et moite des mains : vrai ou faux ?
+~ L’acrocyanose des mains : vrai ou faux ?
 + La jeune femme mince est le profil habituel ⇄ L’homme âgé est le profil habituel
 x Un vasodilatateur est indispensable ⇄ Aucun traitement n’est nécessaire
 ~ L’acrocyanose d’une jeune femme : vrai ou faux ?
@@ -17346,6 +17558,8 @@ x Le Raynaud primaire commence après 60 ans ⇄ Le Raynaud primaire commence ch
 ~ Tester les artères de la main : vrai ou faux ?
 + La paume rougit si l’artère relâchée est perméable ⇄ La paume blanchit si l’artère est perméable
 x Il faut un appareil Doppler ⇄ Aucun appareil n’est nécessaire
+~ Le test d’Allen, technique : vrai ou faux ?
+~ Manœuvre d’Allen, artères radiale et ulnaire : vrai ou faux ?
 
 @ r61-acro-u2-eng1
 = Engelures : vrai ou faux ? ⇒ Vrai/Faux
@@ -17387,6 +17601,8 @@ x Il faut un appareil Doppler ⇄ Aucun appareil n’est nécessaire
 ~ Doigt blanc au froid : vrai ou faux ?
 + L’artère se ferme pendant quelques minutes ⇄ L’artère reste grande ouverte
 x Le pouce est touché en premier ⇄ Le pouce est souvent épargné
+~ Raynaud, la phase blanche : vrai ou faux ?
+~ Crise de Raynaud, premier temps : vrai ou faux ?
 
 @ r61-acro-w-allen-ind
 = Situation où la manœuvre d’Allen est réalisée avant le geste ? ⇒ Ponction artérielle radiale
@@ -17926,6 +18142,8 @@ x Le pouce est touché en premier ⇄ Le pouce est souvent épargné
 ~ Coma par manque de sucre : vrai ou faux ?
 + Des sueurs abondantes l’accompagnent souvent ⇄ La peau est en général sèche
 x La récupération prend en général plusieurs jours ⇄ La récupération est rapide après glucose
+~ Le coma par hypoglycémie : vrai ou faux ?
+~ Coma d’un diabétique en hypoglycémie : vrai ou faux ?
 
 @ r61-hypog-x-com2
 = Coma hypoglycémique avec voie veineuse : ordonne la prise en charge. ⇒ Glycémie capillaire
@@ -17970,6 +18188,8 @@ x La récupération prend en général plusieurs jours ⇄ La récupération est
 ~ Exénatide et consorts avec un sulfamide : vrai ou faux ?
 + Le poids baisse sous agoniste du GLP-1 ⇄ Le poids monte sous agoniste du GLP-1
 x L’association est interdite ⇄ L’association est possible sous surveillance
+~ Sulfamide et aGLP-1, le risque d’hypoglycémie : vrai ou faux ?
+~ Ajouter un aGLP-1 à un sulfamide : vrai ou faux ?
 
 @ r61-hypog-x-med3
 = Sulfamide hypoglycémiant : médicaments majorant le risque d’hypoglycémie ? ⇒ Miconazole ; Fluconazole ; Clarithromycine ; Cotrimoxazole
@@ -18046,6 +18266,8 @@ x L’association est interdite ⇄ L’association est possible sous surveillan
 ~ Vraie hypoglycémie chez un non-diabétique : vrai ou faux ?
 + Le sucre fait disparaître les signes ⇄ Les signes persistent après le sucre
 x Un malaise en fin de matinée suffit au diagnostic ⇄ Il faut une glycémie veineuse basse
+~ Hypoglycémie sans diabète, le diagnostic : vrai ou faux ?
+~ Affirmer puis explorer une hypoglycémie spontanée : vrai ou faux ?
 
 @ r61-hypog-z-df2
 = Hypoglycémie du non-diabétique : seuil en mmol/L ? ⇒ 2,8 mmol/L
@@ -18300,12 +18522,16 @@ x Un malaise en fin de matinée suffit au diagnostic ⇄ Il faut une glycémie v
 ~ Vieux goitre à nodules : vrai ou faux ?
 + Il peut devenir hyperfonctionnel avec le temps ⇄ Il finit en général en hypothyroïdie
 x Il régresse avec l’âge ⇄ Il grossit lentement avec l’âge
+~ Goitre ancien, les risques : vrai ou faux ?
+~ Complications d’un goitre multinodulaire : vrai ou faux ?
 
 @ r61-goit-v-def
 = Définition du goitre : vrai ou faux ? ⇒ Augmentation du volume thyroïdien
 ~ Thyroïde trop grosse : vrai ou faux ?
 + La TSH est dosée d’abord ⇄ La thyroglobuline est dosée d’abord
 x Un goitre est le plus souvent douloureux ⇄ Un goitre est le plus souvent indolore
+~ Goitre, volume et fonction : vrai ou faux ?
+~ À partir de quel volume parle-t-on de goitre ? Vrai ou faux ?
 
 @ r61-goit-v-etiol
 = Goitre diffus, exophtalmie, TSH effondrée. Cause ? ⇒ Maladie de Basedow
@@ -18470,6 +18696,8 @@ x Un goitre est le plus souvent douloureux ⇄ Un goitre est le plus souvent ind
 ~ Goitre : que savoir ? Vrai ou faux ?
 + Il peut comprimer la trachée ⇄ Il épargne la trachée
 x Il est le plus souvent cancéreux ⇄ Il est le plus souvent bénin
+~ Gros volume thyroïdien, le goitre : vrai ou faux ?
+~ Un goitre à la palpation : vrai ou faux ?
 
 @ r61-nod-tirads
 = Associe chaque score EU-TIRADS à son risque de malignité. ⇒ 2 bénin, 3 faible, 4 intermédiaire, 5 élevé
@@ -18481,6 +18709,8 @@ x Il est le plus souvent cancéreux ⇄ Il est le plus souvent bénin
 ~ Boule de la thyroïde : cancer ou pas ? Vrai ou faux ?
 + Une voix rauque récente inquiète ⇄ Une voix rauque récente rassure
 x La TSH est en général haute ⇄ La TSH est en général normale
+~ Nodule thyroïdien, l’examen : vrai ou faux ?
+~ Nodule de la thyroïde, les signes suspects : vrai ou faux ?
 
 @ r61-nod-v-def
 = Proportion approximative de cancers parmi les nodules thyroïdiens ? ⇒ Environ 5 %
@@ -18522,6 +18752,8 @@ x La TSH est en général haute ⇄ La TSH est en général normale
 ~ Nodule thyroïdien : quel bilan ? Vrai ou faux ?
 + La TSH est le premier dosage ⇄ La T3 libre est le premier dosage
 x Tout nodule est ponctionné ⇄ La ponction dépend de la taille et de l’échographie
+~ Nodule de la thyroïde, dosages et échographie : vrai ou faux ?
+~ Explorer un nodule thyroïdien : vrai ou faux ?
 
 @ r61-nod-z-ex2
 = Échographie d’un nodule thyroïdien : éléments à décrire ? ⇒ Score EU-TIRADS ; Taille du nodule ; Adénopathies cervicales
@@ -18881,6 +19113,8 @@ x Tout nodule est ponctionné ⇄ La ponction dépend de la taille et de l’éc
 ~ Trop d’hormones thyroïdiennes : vrai ou faux ?
 + Le patient maigrit en mangeant bien ⇄ Le patient grossit en mangeant peu
 x Le cœur ralentit ⇄ Le cœur accélère
+~ Hyperthyroïdie, les signes cliniques : vrai ou faux ?
+~ Thyrotoxicose, muscles, cœur et transit : vrai ou faux ?
 
 @ r61-thyx-g-eti1
 = Nodule unique hyperfixant avec extinction du reste de la thyroïde : cause ? ⇒ Adénome toxique
@@ -19000,6 +19234,8 @@ x Le cœur ralentit ⇄ Le cœur accélère
 ~ Thyroïde qui s’emballe : vrai ou faux ?
 + Le sommeil est perturbé ⇄ Le sommeil est profond et long
 x La peau est froide et sèche ⇄ La peau est chaude et moite
+~ Hyperthyroïdie, que ressent le patient ? Vrai ou faux ?
+~ Thyrotoxicose à l’examen : vrai ou faux ?
 
 @ r61-thyx-v-crise
 = Basedow, chirurgie récente, fièvre à 40 °C, agitation, FA rapide. Diagnostic ? ⇒ Crise aiguë thyrotoxique
@@ -19060,6 +19296,8 @@ x La peau est froide et sèche ⇄ La peau est chaude et moite
 ~ Tempête thyroïdienne : vrai ou faux ?
 + La fièvre est élevée ⇄ La température est basse
 x Un traitement en ville suffit ⇄ La réanimation est nécessaire
+~ La crise thyrotoxique, tableau et déclenchement : vrai ou faux ?
+~ Une crise aiguë d’hyperthyroïdie : vrai ou faux ?
 
 @ r61-thyx-z-cr2
 = Facteurs déclenchants d’une crise aiguë thyrotoxique ? ⇒ Chirurgie récente ; Infection ; Surcharge iodée
@@ -19292,6 +19530,8 @@ x La dose pleine est donnée d’emblée ⇄ La dose est augmentée par paliers
 ~ Lévothyroxine et coronaires malades : vrai ou faux ?
 + Un ECG de contrôle est utile ⇄ L’ECG n’a pas d’intérêt
 x Une douleur du thorax pendant le traitement est banale ⇄ Une douleur du thorax fait revoir la dose
+~ Débuter la lévothyroxine chez un sujet âgé fragile : vrai ou faux ?
+~ Hypothyroïdie et cœur malade : vrai ou faux ?
 
 @ r61-hypot-v-centrale
 = Hypothyroïdie d’origine hypophysaire : profil biologique ? ⇒ T4L basse, TSH inadaptée
@@ -19310,6 +19550,8 @@ x Une douleur du thorax pendant le traitement est banale ⇄ Une douleur du thor
 ~ Thyroïde lente : que disent les dosages ? Vrai ou faux ?
 + La TSH est le premier dosage à demander ⇄ La T3 est le premier dosage à demander
 x Une TSH basse prouve une hypothyroïdie ⇄ Une TSH basse évoque plutôt une hyperthyroïdie
+~ TSH et T4L de l’hypothyroïdie : vrai ou faux ?
+~ Hypothyroïdie fruste, périphérique ou centrale : vrai ou faux ?
 
 @ r61-hypot-v-levo
 = Lévothyroxine : délai de contrôle de la TSH après un changement de dose ? ⇒ 6 à 8 semaines
@@ -19578,6 +19820,8 @@ x Une TSH basse prouve une hypothyroïdie ⇄ Une TSH basse évoque plutôt une 
 ~ Diabète insipide né de l’hypophyse : vrai ou faux ?
 + La desmopressine le traite ⇄ L’insuline le traite
 x Les urines sont très concentrées ⇄ Les urines sont très diluées
+~ Le diabète insipide d’origine hypophysaire : vrai ou faux ?
+~ Adénome, craniopharyngiome et diabète insipide : vrai ou faux ?
 
 @ r61-adhy-f-irm1
 = Macroadénome non sécrétant avec prolactine modérément élevée : mécanisme ? ⇒ Déconnexion de la tige
@@ -19760,7 +20004,7 @@ x Les urines sont très concentrées ⇄ Les urines sont très diluées
 
 @ r61-adhy-x-pr2
 = Hyperprolactinémie : vrai ou faux ? ⇒ Vrai
-~ Prolactine trop élevée : que sais-tu ?
+~ L’hyperprolactinémie et ses effets : que sais-tu ?
 ~ Hyperprolactinémie : tri du vrai et du faux.
 + Un médicament en est souvent la cause ⇄ Un médicament en est une cause exceptionnelle
 
@@ -19781,6 +20025,8 @@ x Les urines sont très concentrées ⇄ Les urines sont très diluées
 ~ Il boit et urine 8 litres par jour : vrai ou faux ?
 + La desmopressine concentre les urines ⇄ La desmopressine ne change rien
 x La natrémie baisse en général ⇄ La natrémie est normale haute ou élevée
+~ Le diabète insipide central, les signes : vrai ou faux ?
+~ Polyurie et soif d’un diabète insipide : vrai ou faux ?
 
 @ r61-adhy-z-bilan
 = Macroadénome au contact du chiasma : bilan ophtalmologique ? ⇒ Champ visuel ; OCT des fibres optiques ; Acuité visuelle
@@ -20475,6 +20721,8 @@ x La natrémie baisse en général ⇄ La natrémie est normale haute ou élevé
 ~ Gliflozines : vrai ou faux ?
 + Elles protègent le rein ⇄ Elles abîment le rein
 x Elles stimulent l’insuline ⇄ Elles font sortir le sucre dans l’urine
+~ Les gliflozines, effets et risques : vrai ou faux ?
+~ Gliflozine dans le diabète de type 2 : vrai ou faux ?
 
 @ r61-dt-q-urg1
 = Acidocétose diabétique : seuil de bicarbonates ? ⇒ < 18 mmol/L
@@ -20587,12 +20835,16 @@ x Elles stimulent l’insuline ⇄ Elles font sortir le sucre dans l’urine
 ~ Diabète de type 1 au quotidien : vrai ou faux ?
 + Le capteur mesure le glucose sous la peau ⇄ Le capteur mesure l’HbA1c
 x Une mesure par semaine suffit ⇄ Plusieurs mesures par jour sont nécessaires
+~ Capteur, cétonémie et temps dans la cible : vrai ou faux ?
+~ Surveiller un DT1 : vrai ou faux ?
 
 @ r61-dt-v2-aigu-vf
 = Complications métaboliques aiguës du diabète : vrai ou faux ? ⇒ Cétose = DT1 ; hyperosmolarité = DT2 âgé
 ~ Comas et diabète : vrai ou faux ?
 + L’acidose lactique est rare mais grave ⇄ L’acidose lactique est fréquente et bénigne
 x L’acidocétose signe un diabète de type 1 ⇄ L’acidocétose peut toucher le type 2
+~ Acidocétose, hyperosmolarité et hypoglycémie : vrai ou faux ?
+~ Urgences métaboliques du diabétique : vrai ou faux ?
 
 @ r61-dt-v2-autosurv-moments
 = DT1 sans capteur : quand mesurer la glycémie capillaire ? ⇒ Avant chaque repas ; Avant de conduire ; Devant un malaise
@@ -20604,6 +20856,8 @@ x L’acidocétose signe un diabète de type 1 ⇄ L’acidocétose peut toucher
 ~ Soigner un diabète de type 2 : vrai ou faux ?
 + Bouger baisse la glycémie ⇄ L’activité physique fait monter l’HbA1c
 x Une HbA1c sous 6 % est visée chez le sujet fragile ⇄ La cible se desserre chez le sujet fragile
+~ DT2, une prise en charge personnalisée : vrai ou faux ?
+~ Objectifs partagés dans le diabète de type 2 : vrai ou faux ?
 
 @ r61-dt-v2-classes-mecanisme
 = Associe chaque antidiabétique à son mécanisme principal. ⇒ Metformine : foie ; sulfamide : sécrétion ; iSGLT2 : rein
@@ -20615,6 +20869,8 @@ x Une HbA1c sous 6 % est visée chez le sujet fragile ⇄ La cible se desserre c
 ~ Dire qu’un patient est diabétique : vrai ou faux ?
 + Deux glycémies à jeun ≥ 1,26 g/L suffisent ⇄ Une seule glycémie à 1,12 g/L suffit
 x Une glycémie capillaire suffit au diagnostic ⇄ Le diagnostic se fait sur du sang veineux
+~ Glycémie et HbA1c, le diagnostic de diabète : vrai ou faux ?
+~ Seuils qui définissent un diabète : vrai ou faux ?
 
 @ r61-dt-v2-depist-rythme
 = Dépistage du DT2 normal chez un sujet à risque : quand le refaire ? ⇒ 1 à 3 ans
@@ -20638,6 +20894,8 @@ x Une glycémie capillaire suffit au diagnostic ⇄ Le diagnostic se fait sur du
 ~ Éviter un malaise chez un diabétique traité : vrai ou faux ?
 + Avoir du sucre sur soi est utile ⇄ Garder du sucre sur soi est inutile
 x Sauter un repas est sans risque sous insuline ⇄ Sauter un repas expose à l’hypoglycémie
+~ Prévenir l’hypoglycémie : vrai ou faux ?
+~ Hypoglycémie, les facteurs de risque : vrai ou faux ?
 
 @ r61-dt-v2-macro-vs-micro
 = Classe ces facteurs selon l’atteinte qu’ils favorisent le plus. ⇒ Macro : tabac, LDL ; micro : hyperglycémie, durée
@@ -20743,6 +21001,8 @@ x Sauter un repas est sans risque sous insuline ⇄ Sauter un repas expose à l�
 ~ Enfant en acidocétose : comment le soigner ? Vrai ou faux ?
 + Le potassium est surveillé de près ⇄ Le potassium ne bouge pas
 x L’insuline commence avant tout remplissage ⇄ L’insuline commence après une heure de remplissage
+~ Insuline et réhydratation de l’acidocétose pédiatrique : vrai ou faux ?
+~ Acidocétose pédiatrique, les règles de perfusion : vrai ou faux ?
 
 @ r61-dt-w-etp
 = DT1 : compétence clé apprise en éducation thérapeutique pour adapter l’insuline ? ⇒ Évaluer les glucides du repas
@@ -20827,6 +21087,8 @@ x L’insuline commence avant tout remplissage ⇄ L’insuline commence après 
 ~ Diabète de type 2 : soigner plus que le sucre. Vrai ou faux ?
 + La tension se contrôle aussi ⇄ La tension n’entre pas dans le suivi
 x L’aspirine est donnée dès le diagnostic ⇄ L’aspirine n’est pas systématique
+~ DT2, lipides, tabac et HbA1c : vrai ou faux ?
+~ Diabète de type 2, les objectifs : vrai ou faux ?
 
 @ r61-dt-w-urg-ecg
 = Acidocétose : examen immédiat à faire au lit pour dépister une dyskaliémie menaçante ? ⇒ ECG
@@ -20855,6 +21117,8 @@ x L’aspirine est donnée dès le diagnostic ⇄ L’aspirine n’est pas syst�
 ~ Acidocétose et cerveau de l’enfant : vrai ou faux ?
 + Un mal de tête pendant le traitement alerte ⇄ Un mal de tête pendant le traitement est banal
 x L’insuline est donnée sous la peau d’emblée ⇄ L’insuline passe d’abord dans la veine
+~ Acidocétose pédiatrique, insuline et œdème cérébral : vrai ou faux ?
+~ Traiter l’acidocétose d’un enfant : vrai ou faux ?
 
 @ r61-dt-y-en3
 = Enfant diabétique scolarisé : document organisant les soins et l’urgence ? ⇒ Projet d’accueil individualisé
@@ -20867,6 +21131,8 @@ x L’insuline est donnée sous la peau d’emblée ⇄ L’insuline passe d’a
 ~ La kaliémie d’un patient en acidocétose : vrai ou faux ?
 + On en apporte dès que la kaliémie n’est plus élevée ⇄ On en apporte après 24 heures d’insuline
 x Une kaliémie basse n’empêche pas l’insuline ⇄ Une kaliémie basse se corrige avant l’insuline
+~ Potassium et acidocétose diabétique : vrai ou faux ?
+~ La kaliémie sous insuline intraveineuse : vrai ou faux ?
 
 @ r61-dt-y-ex2
 = Acidocétose chez un patient sans détresse respiratoire : prélèvement suffisant pour le pH ? ⇒ Gaz du sang veineux
@@ -20889,6 +21155,8 @@ x Une kaliémie basse n’empêche pas l’insuline ⇄ Une kaliémie basse se c
 ~ Quand utiliser le SCORE2-Diabetes ? Vrai ou faux ?
 + Il tient compte de l’HbA1c ⇄ Il ignore l’HbA1c
 x Il s’applique au diabète de type 1 de l’enfant ⇄ Il ne s’applique pas aux enfants
+~ Le SCORE2-Diabetes, à quoi sert-il ? Vrai ou faux ?
+~ Risque cardiovasculaire calculé du diabétique : vrai ou faux ?
 
 @ r61-dt-z-ma1
 = Associez la complication métabolique aiguë du diabète à son seuil. ⇒ Hypoglycémie : glycémie < 0,70 g/L
@@ -20900,6 +21168,8 @@ x Il s’applique au diabète de type 1 de l’enfant ⇄ Il ne s’applique pas
 ~ Diabétique inconscient : vrai ou faux ?
 + On met en position latérale s’il respire ⇄ On le laisse assis
 x On fait boire un jus de fruit ⇄ Rien par la bouche s’il est inconscient
+~ Coma chez un diabétique, les premiers gestes : vrai ou faux ?
+~ Diabétique confus ou inconscient, que faire ? Vrai ou faux ?
 
 @ r61-dt-z-ma3
 = DT2 sous metformine, insuffisant rénal, scanner injecté prévu : risque ? ⇒ Acidose lactique
@@ -21686,6 +21956,8 @@ x On fait boire un jus de fruit ⇄ Rien par la bouche s’il est inconscient
 ~ Que mange vraiment le patient ? Vrai ou faux ?
 + Les repas sautés sont à noter ⇄ Les repas sautés n’ont pas d’intérêt
 x Il faut juger chaque écart ⇄ L’entretien se fait sans jugement
+~ Enquête alimentaire en consultation : vrai ou faux ?
+~ Interroger sur les habitudes alimentaires : vrai ou faux ?
 
 @ r61-mtmv-h-ap1
 = Activité physique dans les maladies chroniques : vrai ou faux ? ⇒ Elle réduit la fatigue liée au cancer
@@ -21823,6 +22095,8 @@ x Il faut juger chaque écart ⇄ L’entretien se fait sans jugement
 ~ La dénutrition et ses effets : vrai ou faux ?
 + Le risque d’infection augmente ⇄ Le risque d’infection diminue
 x La mortalité est inchangée ⇄ La mortalité augmente
+~ La dénutrition à l’hôpital, ses conséquences : vrai ou faux ?
+~ Une dénutrition complique-t-elle les soins ? Vrai ou faux ?
 
 @ r61-dnut-m-crit1
 = Adulte < 70 ans : perte de poids pour la dénutrition ? ⇒ ≥ 5 % en 1 mois
@@ -21862,6 +22136,8 @@ x La mortalité est inchangée ⇄ La mortalité augmente
 ~ Enfant dénutri : quels critères ? Vrai ou faux ?
 + L’IMC se lit selon l’âge ⇄ L’IMC de l’enfant se lit comme chez l’adulte
 x Un surpoids exclut une dénutrition chez l’enfant ⇄ Un enfant en surpoids peut être dénutri
+~ Critères HAS de dénutrition pédiatrique : vrai ou faux ?
+~ Diagnostiquer une dénutrition chez l’enfant : vrai ou faux ?
 
 @ r61-dnut-u-enf2
 = Dénutrition de l’enfant : critère phénotypique de perte de poids ? ⇒ ≥ 5 % en 1 mois
@@ -21874,6 +22150,8 @@ x Un surpoids exclut une dénutrition chez l’enfant ⇄ Un enfant en surpoids 
 ~ Dénutri avant 70 ans ? Vrai ou faux ?
 + Un IMC sous 18,5 est un critère ⇄ Un IMC sous 25 est un critère
 x La faim suffit au diagnostic ⇄ Le poids et les muscles servent au diagnostic
+~ Dénutrition de l’adulte, les critères HAS : vrai ou faux ?
+~ Critères phénotypiques et étiologiques de dénutrition : vrai ou faux ?
 
 @ r61-dnut-v-agee
 = Après 70 ans, albuminémie définissant une dénutrition sévère ? ⇒ < 30 g/L
@@ -22379,7 +22657,7 @@ x Faire du sport efface les effets de la sédentarité ⇄ On peut être actif e
 
 @ r61-thr-x2-pur1
 = Purpura thrombopénique : vrai ou faux ? ⇒ Vrai/Faux
-~ Taches rouges et plaquettes effondrées : vrai ou faux ?
+~ Purpura par plaquettes effondrées : vrai ou faux ?
 ~ Purpura par manque de plaquettes : vrai ou faux ?
 + Des bulles hémorragiques buccales sont un signe de gravité ⇄ Des bulles hémorragiques buccales sont un signe bénin
 x Il est infiltré à la palpation ⇄ Un purpura infiltré évoque une vascularite
@@ -22400,7 +22678,7 @@ x Il est nécrotique au centre ⇄ Un purpura nécrotique évoque un sepsis
 
 @ edn-230-01-v58
 = Douleur thoracique aiguë : vrai ou faux ? ⇒ Douleur récente entre cou et diaphragme ; motif fréquent ; urgence possible
-~ Mal dans la poitrine aux urgences : vrai ou faux ?
+~ Douleur dans la poitrine aux urgences : vrai ou faux ?
 ~ Premier regard sur une douleur thoracique : vrai ou faux ?
 + Un ECG normal laisse un SCA possible ⇄ Un ECG normal élimine un SCA
 
@@ -22447,8 +22725,8 @@ x Un besoin d’oxygène est compatible avec Hestia négative ⇄ Un besoin d’
 
 @ r61-fer-ttt-carence
 = Traitement de la carence martiale : vrai ou faux ? ⇒ Fer oral plusieurs mois jusqu’à recharge ; IV si intolérance ou malabsorption ; traiter la cause
-~ Comprimés de fer, combien de temps ? Vrai ou faux ?
-~ Corriger un manque de fer : vrai ou faux ?
+~ Traitement par comprimés de fer : combien de temps ? Vrai ou faux ?
+~ Le traitement martial oral : vrai ou faux ?
 + La ferritine contrôle la recharge des réserves ⇄ Le VGM contrôle la recharge des réserves
 
 @ edn-245-synacthene
@@ -22479,14 +22757,14 @@ x Un besoin d’oxygène est compatible avec Hestia négative ⇄ Un besoin d’
 
 @ edn-219-01-v58
 = Carence martiale : vrai ou faux ? ⇒ Diminution des réserves en fer ; ferritine basse, précède l’anémie
-~ Manque de fer, les définitions : vrai ou faux ?
-~ Réserves en fer épuisées : vrai ou faux ?
+~ Carence en fer, les définitions : vrai ou faux ?
+~ La carence en fer et l’anémie : vrai ou faux ?
 + La transferrine est augmentée ⇄ La transferrine est diminuée
 
 @ r61-artm-def
 = AOMI : vrai ou faux ? ⇒ IPS < 0,90, souvent asymptomatique, fréquente après 60 ans
 ~ Artères des jambes rétrécies : vrai ou faux ?
-~ Artériopathie des membres inférieurs, notions : vrai ou faux ?
+~ L’AOMI, notions de base : vrai ou faux ?
 + Le tabac en est un facteur majeur ⇄ L’insuffisance veineuse en est un facteur majeur
 
 @ edn-227-01-v58
@@ -22570,7 +22848,7 @@ x L’albumine sert au diagnostic ⇄ L’albumine sert à juger la sévérité
 
 @ r61-fa-j3-epi1
 = Épidémiologie de la fibrillation atriale : vrai ou faux ? ⇒ Vrai/Faux
-~ Arythmie la plus fréquente, quelques chiffres : vrai ou faux ?
+~ Fibrillation atriale, quelques chiffres : vrai ou faux ?
 ~ FA, combien de patients concernés ? Vrai ou faux ?
 + Sa fréquence augmente avec l’âge ⇄ Son pic se situe vers 40 ans
 + Elle cause environ un quart des AVC ischémiques ⇄ Elle protège des AVC lacunaires
@@ -22936,7 +23214,7 @@ x Un écho-doppler retarde la chirurgie sans dommage ⇄ La revascularisation pr
 
 @ r61-dnut-epidemio
 = Épidémiologie de la dénutrition : vrai ou faux ? ⇒ Fréquente à l’hôpital et en EHPAD, sous-diagnostiquée
-~ Mal nourris, combien et où ? Vrai ou faux ?
+~ La dénutrition, combien et où ? Vrai ou faux ?
 ~ Fréquence de la dénutrition : vrai ou faux ?
 + La dépendance en augmente le risque ⇄ Un IMC élevé en protège
 
@@ -23017,8 +23295,8 @@ x Un agoniste dopaminergique est donné d’emblée ⇄ Un agoniste dopaminergiq
 
 @ r61-hemo-x2-tdm1
 = Hémoptysie, angioscanner : vrai ou faux ? ⇒ Vrai/Faux
-~ Cracher du sang, que montre le scanner injecté ? Vrai ou faux ?
-~ Scanner injecté avant embolisation : vrai ou faux ?
+~ Angioscanner d’une hémoptysie : que montre-t-il ? Vrai ou faux ?
+~ Scanner injecté devant une hémoptysie : vrai ou faux ?
 x Il est réservé aux échecs de la fibroscopie ⇄ Il précède souvent la fibroscopie
 x Les artères pulmonaires saignent le plus souvent ⇄ Les artères bronchiques saignent le plus souvent
 
@@ -23186,8 +23464,8 @@ x L’alcool est sans effet sur le foie surchargé ⇄ L’alcool aggrave l’at
 
 @ r61-ekg-o3-flu1
 = Flutter atrial commun : vrai ou faux ? ⇒ Vrai/Faux
-~ Tachycardie régulière à 150/min, ondes F : vrai ou faux ?
-~ Circuit autour de la valve tricuspide : vrai ou faux ?
+~ Le flutter, ondes F et 150/min : vrai ou faux ?
+~ Flutter autour de la valve tricuspide : vrai ou faux ?
 + Le circuit est situé dans l’oreillette droite ⇄ Le circuit est situé dans le ventricule gauche
 + Il s’associe souvent à une FA ⇄ Il protège de la FA
 
@@ -23242,7 +23520,7 @@ x Une anémie arégénérative a des réticulocytes hauts ⇄ Une anémie arég�
 
 @ r61-ic-a-epi1
 = Insuffisance cardiaque en chiffres : vrai ou faux ? ⇒ Évaluer
-~ Cœur défaillant, combien et quel avenir ? Vrai ou faux ?
+~ L’IC en France, combien et quel avenir ? Vrai ou faux ?
 ~ Insuffisance cardiaque, fréquence et pronostic : vrai ou faux ?
 x Sa fréquence diminue avec l’âge de la population ⇄ Sa fréquence augmente avec l’âge de la population
 x La réhospitalisation est rare ⇄ La réhospitalisation est fréquente
@@ -23424,8 +23702,8 @@ x La génétique explique tout ⇄ L’environnement intervient aussi
 
 @ r61-dnut-w2-sri1
 = Syndrome de renutrition inappropriée : vrai ou faux ? ⇒ Vrai/Faux
-~ Renourrir un patient très dénutri : vrai ou faux ?
-~ Reprise alimentaire après un long jeûne : vrai ou faux ?
+~ Le syndrome de renutrition : vrai ou faux ?
+~ Syndrome de reprise alimentaire après un long jeûne : vrai ou faux ?
 x Il survient après un mois ⇄ Il survient dans les premiers jours
 x Le potassium augmente ⇄ Le potassium diminue
 
@@ -23522,7 +23800,7 @@ x Le sport reprend en une semaine ⇄ Le sport est arrêté jusqu’à guérison
 
 @ r61-mtmv-t-etp1
 = Objectifs d’ETP : vrai ou faux ? ⇒ Évaluer
-~ Fixer des buts en éducation thérapeutique : vrai ou faux ?
+~ Les objectifs d’une éducation thérapeutique : vrai ou faux ?
 ~ Que viser en ETP ? Vrai ou faux ?
 x Ils sont identiques pour chaque patient ⇄ Ils sont personnalisés
 x Ils sont fixés une fois pour toutes ⇄ Ils sont réévalués
@@ -23683,7 +23961,7 @@ x Le sel est limité à 12 g par jour ⇄ Le sel est limité à 5 g par jour
 
 @ r61-fa-t-epi2
 = Fibrillation atriale : vrai ou faux ? ⇒ Évaluer
-~ Arythmie complète, combien et pourquoi s’en soucier ? Vrai ou faux ?
+~ Fibrillation atriale, combien et pourquoi s’en soucier ? Vrai ou faux ?
 ~ FA, quelques repères : vrai ou faux ?
 x Elle touche 0,1 % des plus de 80 ans ⇄ Elle touche plus de 10 % des plus de 80 ans
 x L’alcool la prévient ⇄ L’alcool la favorise
@@ -23732,7 +24010,7 @@ x Le dépistage se fait à 2 ans ⇄ Le dépistage est néonatal
 
 @ r61-ivc-r2-spt1
 = Syndrome post-thrombotique : vrai ou faux ? ⇒ Vrai/Faux
-~ Phlébite guérie, jambe encore gonflée : vrai ou faux ?
+~ Le SPT après une phlébite : vrai ou faux ?
 ~ SPT : vrai ou faux ?
 x Il traduit une atteinte artérielle ⇄ Il traduit un reflux ou une obstruction
 x Il survient dans les 3 jours ⇄ Il survient dans les 2 ans
@@ -23774,8 +24052,8 @@ x Le diurétique est facultatif ⇄ Un diurétique fait partie des trois
 
 @ r61-pnut-l-sed1
 = Sédentarité et santé : vrai ou faux ? ⇒ Évaluer
-~ Rester assis trop longtemps : vrai ou faux ?
-~ Assis toute la journée : vrai ou faux ?
+~ Sédentarité, rester assis trop longtemps : vrai ou faux ?
+~ La sédentarité au quotidien : vrai ou faux ?
 x Elle équivaut au manque de sport ⇄ Elle se distingue de l’inactivité physique
 x Le sommeil en fait partie ⇄ Le sommeil en est exclu
 
@@ -23907,8 +24185,8 @@ x Le goitre toxique est la première cause ⇄ Basedow est la première cause
 
 @ r61-athr-c-epi1
 = Maladies cardiovasculaires en France : vrai ou faux ? ⇒ Vrai/Faux
-~ Cœur et artères, chiffres français : vrai ou faux ?
-~ Combien meurent du cœur en France ? Vrai ou faux ?
+~ Maladies du cœur et des artères en France : vrai ou faux ?
+~ Les maladies cardiovasculaires tuent-elles ? Vrai ou faux ?
 x Elles sont la première cause de mort des hommes ⇄ Elles sont la première cause de mort des femmes
 x La mortalité est plus élevée au sud qu’au nord ⇄ La mortalité est plus élevée au nord qu’au sud
 
@@ -23977,7 +24255,7 @@ x Une grossesse évite l’immunisation ⇄ Une grossesse peut immuniser
 
 @ r61-gyma-a-idi1
 = Gynécomastie idiopathique : vrai ou faux ? ⇒ Évaluer
-~ Gros sein masculin sans cause : vrai ou faux ?
+~ Gynécomastie sans cause retrouvée : vrai ou faux ?
 ~ Gynécomastie inexpliquée : vrai ou faux ?
 x Elle est rare ⇄ Elle est l’une des formes les plus fréquentes
 x Une fibrose ancienne régresse ⇄ Une fibrose ancienne s’opère
@@ -25921,3 +26199,48 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Syndrome hyperéosinophilique : vrai ou faux ? ⇒ HE > 1,5 G/L avec atteinte d’organe
 ~ SHE : seuil, durée, organes. Vrai ou faux ?
 ~ Éosinophiles très élevés depuis des mois : vrai ou faux ?
+
+@ r61-pnut-enfant
+= Vrai ou faux sur les conseils alimentaires aux parents ? ⇒ Eau comme seule boisson indispensable
+~ Alimentation du petit enfant, que conseiller ? Vrai ou faux ?
+~ Conseils de repas aux jeunes parents : vrai ou faux ?
+
+@ r61-bpco-epid
+= Épidémiologie de la BPCO : vrai ou faux ? ⇒ Fréquente (≈ 3,5 millions en France), sous-diagnostiquée, cause majeure de mortalité
+~ La BPCO en France : vrai ou faux ?
+~ Fréquence de la BPCO : vrai ou faux ?
+
+@ r61-athr-prevalence
+= Prévalence de l’athérome : vrai ou faux ? ⇒ Lésions infracliniques très fréquentes après 50 ans
+~ Athérome, à quel âge et où ? Vrai ou faux ?
+~ Fréquence des plaques d’athérome : vrai ou faux ?
+
+@ r61-bioth-allogreffe
+= Allogreffe de cellules souches hématopoïétiques : vrai ou faux ? ⇒ Effet du greffon contre la leucémie
+~ L’allogreffe de moelle, principes et risques : vrai ou faux ?
+~ L’allogreffe de CSH et la GVH : vrai ou faux ?
+
+@ r61-trpl-me-particularites
+= Vrai ou faux sur le diagnostic de mort encéphalique et le donneur à cœur arrêté ? ⇒ Éliminer sédation et hypothermie
+~ Mort encéphalique, conditions du diagnostic : vrai ou faux ?
+~ Diagnostic de la mort et prélèvement d’organes : vrai ou faux ?
+
+@ r61-ircr-r-o2h1
+= Oxygénothérapie du BPCO hypercapnique : vrai ou faux ? ⇒ Évaluer
+~ Donner de l’oxygène à un BPCO en acidose : vrai ou faux ?
+~ Hypercapnie et oxygène, les règles : vrai ou faux ?
+
+@ r61-pnut-entretien
+= Vrai ou faux sur l’évaluation de l’activité physique en consultation ? ⇒ Explorer déplacements, travail, loisirs et sédentarité
+~ Évaluer l’activité physique d’un patient : vrai ou faux ?
+~ Interroger sur l’activité et les écrans : vrai ou faux ?
+
+@ r61-fa-valvulaire
+= FA : dans quelles situations les AOD sont-ils contre-indiqués ? ⇒ Valve mécanique et rétrécissement mitral serré
+~ FA et contre-indications des AOD : vrai ou faux ?
+~ Valve, rétrécissement mitral et AOD : vrai ou faux ?
+
+@ r61-trpl-epidemio
+= Vrai ou faux sur la transplantation en France ? ⇒ Environ 6 000 greffes d’organes par an
+~ Greffe d’organes en France, les chiffres : vrai ou faux ?
+~ Greffe rénale ou dialyse : vrai ou faux ?

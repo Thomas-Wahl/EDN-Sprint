@@ -151,6 +151,8 @@ x Elle guérit avec des corticoïdes ⇄ Son traitement est celui de sa cause
 ~ Paralysie faciale droite vue de face : vrai ou faux ?
 + La commissure droite est tombante ⇄ La commissure gauche est tombante
 x Les paupières gauches ne se ferment plus ⇄ Les paupières gauches se ferment normalement
+~ Visage d’une PFP droite : vrai ou faux ?
+~ Regarder une paralysie faciale périphérique droite : vrai ou faux ?
 
 @ r61-pf-n-fct2
 = Glandes salivaires innervées par le VII ? ⇒ Sub-mandibulaire et sublinguale
@@ -290,6 +292,8 @@ x Les paupières gauches ne se ferment plus ⇄ Les paupières gauches se fermen
 ~ Bouche tombante et bras faible : vrai ou faux ?
 + La lésion est du côté opposé ⇄ La lésion est du même côté
 x Le goût est en général perdu ⇄ Le goût est en général conservé
+~ Paralysie faciale d’origine centrale : vrai ou faux ?
+~ PF centrale, le reste de l’examen : vrai ou faux ?
 
 @ r61-pf-v-frigore
 = Arguments en faveur d’une paralysie faciale a frigore ? ⇒ Installation en moins de 72 heures ; Otoscopie normale ; Paralysie isolée
@@ -307,12 +311,16 @@ x Le goût est en général perdu ⇄ Le goût est en général conservé
 ~ Soigner et suivre un visage paralysé : vrai ou faux ?
 + La plupart des patients récupèrent ⇄ La plupart des patients gardent des séquelles
 x Un œil qui ferme mal se protège seul ⇄ Un œil qui ferme mal demande des larmes artificielles
+~ Paralysie de Bell, traitement et séquelles : vrai ou faux ?
+~ Prise en charge d’une PFP a frigore : vrai ou faux ?
 
 @ r61-pf-v-peri-vf
 = Paralysie faciale périphérique : vrai ou faux ? ⇒ Atteinte du territoire supérieur et inférieur
 ~ Atteinte périphérique du nerf facial : vrai ou faux ?
 + Haut et bas du visage sont touchés ⇄ Seul le bas du visage est touché
 x L’œil se ferme normalement ⇄ L’occlusion de l’œil est incomplète
+~ Paralysie faciale périphérique, l’inspection : vrai ou faux ?
+~ PFP, œil, bouche et front : vrai ou faux ?
 
 @ r61-pf-v-unilat
 = Photographie : yeux fermés, œil gauche reste ouvert, globe qui monte. Signe ? ⇒ Signe de Charles Bell
@@ -325,6 +333,8 @@ x L’œil se ferme normalement ⇄ L’occlusion de l’œil est incomplète
 ~ Zona du ganglion géniculé : vrai ou faux ?
 + Des vésicules siègent dans la conque ⇄ Des vésicules siègent sur la cornée
 x L’otalgie est absente ⇄ L’otalgie est souvent intense
+~ Zona de l’oreille et paralysie faciale : vrai ou faux ?
+~ Ramsay Hunt, traitement et évolution : vrai ou faux ?
 
 @ r61-pf-w-anat
 = Nerf facial : branche dont l’atteinte donne une hyperacousie ? ⇒ Nerf du muscle stapédien
@@ -343,6 +353,8 @@ x L’otalgie est absente ⇄ L’otalgie est souvent intense
 ~ Reconnaître une paralysie faciale venue du cerveau : vrai ou faux ?
 + Le bas du visage est le plus touché ⇄ Le haut du visage est le plus touché
 x Le signe de Charles Bell est présent ⇄ Le signe de Charles Bell est absent
+~ La paralysie faciale centrale, signes associés : vrai ou faux ?
+~ Une paralysie faciale due à un AVC : vrai ou faux ?
 
 @ r61-pf-w-evol
 = Paralysie faciale a frigore : évolution la plus fréquente ? ⇒ Récupération complète
@@ -367,6 +379,8 @@ x Le signe de Charles Bell est présent ⇄ Le signe de Charles Bell est absent
 ~ Visage paralysé : quand demander des images ? Vrai ou faux ?
 + Une paralysie de Bell typique se passe de scanner ⇄ Toute paralysie de Bell exige un scanner
 x Une paralysie qui s’aggrave après 3 semaines rassure ⇄ Une aggravation prolongée fait chercher une tumeur
+~ PFP ou PF centrale, quelle imagerie ? Vrai ou faux ?
+~ Scanner et IRM d’une paralysie faciale : vrai ou faux ?
 
 @ r61-pf-w-parot
 = PFP progressive sur plusieurs semaines avec masse prétragienne dure : examen ? ⇒ IRM parotidienne
@@ -379,6 +393,8 @@ x Une paralysie qui s’aggrave après 3 semaines rassure ⇄ Une aggravation pr
 ~ Paralysie faciale banale : quel traitement ? Vrai ou faux ?
 + La prednisone se donne environ une semaine ⇄ La prednisone se donne trois mois
 x Un antibiotique est donné d’emblée ⇄ Aucun antibiotique n’est nécessaire
+~ Corticoïdes, antiviral et œil dans la PFP : vrai ou faux ?
+~ Traiter une paralysie a frigore : vrai ou faux ?
 
 @ r61-pf-w-pec-kerat
 = Paralysie faciale, œil rouge douloureux, baisse visuelle : complication ? ⇒ Kératite d’exposition
@@ -409,12 +425,16 @@ x Un antibiotique est donné d’emblée ⇄ Aucun antibiotique n’est nécessa
 ~ Visage d’une PFP : vrai ou faux ?
 + Les rides du front s’effacent du côté paralysé ⇄ Les rides du front persistent du côté paralysé
 x Le sourire spontané est conservé ⇄ Le sourire spontané est asymétrique
+~ PFP complète, l’aspect du visage : vrai ou faux ?
+~ Sillon, joue et bouche dans la PFP : vrai ou faux ?
 
 @ r61-pf-w-peri-vf
 = Diagnostic d’une paralysie faciale : vrai ou faux ? ⇒ Examen otoscopique systématique
 ~ Examiner un visage paralysé : vrai ou faux ?
 + On teste la fermeture de l’œil ⇄ La fermeture de l’œil n’a pas d’intérêt
 x Des vésicules du conduit sont banales ⇄ Des vésicules du conduit évoquent un zona
+~ Paralysie faciale, l’examen complet : vrai ou faux ?
+~ Chercher la cause d’une PFP à l’examen : vrai ou faux ?
 
 @ r61-pf-w-unilat-photo
 = Photographie, sourire forcé : commissure droite tombante, gauche relevée. Côté paralysé ? ⇒ Droit
@@ -427,6 +447,8 @@ x Des vésicules du conduit sont banales ⇄ Des vésicules du conduit évoquent
 ~ Paralysie faciale gauche vue de face : vrai ou faux ?
 + Le sillon nasogénien gauche est effacé ⇄ Le sillon nasogénien droit est effacé
 x L’œil droit ne se ferme pas ⇄ L’œil gauche ne se ferme pas
+~ Visage d’une PFP gauche : vrai ou faux ?
+~ PFP gauche, œil, sourcil et bouche : vrai ou faux ?
 
 @ r61-pf-w-zona-ttt
 = Paralysie faciale avec vésicules de la conque : traitement antiviral ? ⇒ Valaciclovir
@@ -439,6 +461,8 @@ x L’œil droit ne se ferme pas ⇄ L’œil gauche ne se ferme pas
 ~ Ramsay Hunt, signes et pronostic : vrai ou faux ?
 + Le virus en cause est le VZV ⇄ Le virus en cause est l’EBV
 x Les corticoïdes sont contre-indiqués ⇄ Les corticoïdes sont associés à l’antiviral
+~ Vésicules, surdité et paralysie faciale : vrai ou faux ?
+~ Le syndrome de Ramsay Hunt, présentation : vrai ou faux ?
 
 @ r61-pf-x2-fon1
 = Fonctions portées par le nerf facial ? ⇒ Sécrétion lacrymale ; Goût des 2/3 antérieurs de la langue ; Muscle de l’étrier
@@ -450,6 +474,8 @@ x Les corticoïdes sont contre-indiqués ⇄ Les corticoïdes sont associés à 
 ~ Visage paralysé des deux côtés : vrai ou faux ?
 + Un Guillain-Barré peut l’expliquer ⇄ Un Guillain-Barré respecte le visage
 x Une primo-infection par le VIH est hors de cause ⇄ Une primo-infection par le VIH peut être en cause
+~ Diplégie faciale, les causes : vrai ou faux ?
+~ Paralysie des deux nerfs faciaux : vrai ou faux ?
 
 @ r61-pf-zona
 = PFP avec vésicules dans la conque, otalgie et vertiges ? ⇒ Zona auriculaire
@@ -1150,6 +1176,8 @@ x Elle vient surtout de la cataracte ⇄ Elle vient surtout des nerfs ou des mus
 ~ Paupière qui tombe et œil dévié d’un coup : vrai ou faux ?
 + Une douleur associée fait craindre un anévrisme ⇄ Une douleur associée rassure
 x Le diabète protège du III ⇄ Le diabète peut léser le III en épargnant la pupille
+~ Atteinte du nerf oculomoteur commun : vrai ou faux ?
+~ III paralysé, la pupille et l’imagerie : vrai ou faux ?
 
 @ r61-v70-102-01
 = III complet : position de l’œil au repos ? ⇒ En dehors et en bas
@@ -1850,6 +1878,8 @@ x Le diabète protège du III ⇄ Le diabète peut léser le III en épargnant l
 ~ Vertige : oreille ou cerveau ? Vrai ou faux ?
 + Une diplopie associée oriente vers l’AVC ⇄ Une diplopie associée oriente vers l’oreille
 x Un vertige isolé écarte un AVC du cervelet ⇄ Un vertige isolé peut révéler un AVC du cervelet
+~ Vertige aigu, périphérique ou central : vrai ou faux ?
+~ Head impulse, nystagmus et ataxie : vrai ou faux ?
 
 @ r61-vert-v-ddx
 = Sensation d’évanouissement imminent en se levant, sans rotation ? ⇒ Hypotension orthostatique
@@ -1888,6 +1918,8 @@ x Un vertige isolé écarte un AVC du cervelet ⇄ Un vertige isolé peut révé
 ~ Test de Dix-Hallpike positif : vrai ou faux ?
 + Le vertige accompagne le nystagmus ⇄ Le nystagmus survient sans vertige
 x Le nystagmus est vertical pur et permanent ⇄ Le nystagmus est torsionnel et bref
+~ Nystagmus du VPPB postérieur : vrai ou faux ?
+~ VPPB : que montre la manœuvre diagnostique ? Vrai ou faux ?
 
 @ r61-vert-w-avc-hints
 = Syndrome vestibulaire aigu avec head impulse test normal : interprétation ? ⇒ Suspicion d’AVC
@@ -1969,9 +2001,11 @@ x Le nystagmus est vertical pur et permanent ⇄ Le nystagmus est torsionnel et 
 
 @ r61-vert-w-vppb-vf
 = Vertige positionnel paroxystique bénin : vrai ou faux ? ⇒ Vertige bref déclenché par la position
-~ VPPB : vrai ou faux ?
+~ Le VPPB : vrai ou faux ?
 + Une manœuvre libératoire le guérit ⇄ Il se traite par sédatifs vestibulaires au long cours
 x Il s’accompagne d’acouphènes ⇄ Il ne s’accompagne pas d’acouphènes
+~ VPPB, durée, audition et test : vrai ou faux ?
+~ Le vertige bénin de position : vrai ou faux ?
 
 @ r61-vert-z-et1
 = Vertige après traumatisme crânien : causes à évoquer ? ⇒ VPPB post-traumatique ; Fracture du rocher ; Commotion labyrinthique
@@ -1994,6 +2028,8 @@ x Il s’accompagne d’acouphènes ⇄ Il ne s’accompagne pas d’acouphènes
 ~ La maladie de Ménière et ses crises : vrai ou faux ?
 + Une baisse des graves accompagne la crise ⇄ La surdité touche d’abord les aigus
 x La maladie touche d’emblée les deux oreilles ⇄ Une seule oreille est atteinte au début
+~ La maladie des vertiges avec surdité et acouphènes : vrai ou faux ?
+~ La maladie de Ménière, mécanisme et évolution : vrai ou faux ?
 
 @ r61-vert-z-up1
 = Grand vertige prolongé : test clinique au lit pour distinguer névrite et AVC ? ⇒ HINTS
@@ -2006,6 +2042,8 @@ x La maladie touche d’emblée les deux oreilles ⇄ Une seule oreille est atte
 ~ Nerf vestibulaire enflammé : vrai ou faux ?
 + L’audition reste normale ⇄ L’audition baisse nettement
 x Une faiblesse d’un bras est habituelle ⇄ Une faiblesse d’un bras fait craindre un AVC
+~ La névrite vestibulaire, durée et traitement : vrai ou faux ?
+~ Névrite vestibulaire, bouger ou se reposer ? Vrai ou faux ?
 
 @ r61-vert-z2-dd1
 = Sujet âgé « vertigineux » sans rotation : causes fréquentes ? ⇒ Hypotension orthostatique ; Neuropathie périphérique ; Troubles visuels
@@ -2077,7 +2115,7 @@ x Une faiblesse d’un bras est habituelle ⇄ Une faiblesse d’un bras fait cr
 @ r61-sep-epid
 = Épidémiologie de la sclérose en plaques : vrai ou faux ? ⇒ Femme jeune, gradient nord-sud, première cause de handicap non traumatique du jeune
 ~ SEP : qui touche-t-elle ? Vrai ou faux ?
-~ Fréquence de la SEP : que sais-tu ?
+~ La SEP en France : que sais-tu ?
 + Un taux bas de vitamine D y expose ⇄ Un taux élevé de vitamine D y expose
 
 @ r61-sep-fond
@@ -2220,6 +2258,8 @@ x Une faiblesse d’un bras est habituelle ⇄ Une faiblesse d’un bras fait cr
 ~ La névrite optique du sujet jeune : vrai ou faux ?
 + La vision baisse en quelques jours ⇄ La vision baisse en quelques secondes
 x La baisse de vision est en général définitive ⇄ La vision remonte le plus souvent en quelques semaines
+~ La NORB, examen des yeux : vrai ou faux ?
+~ Névrite optique : que montre l’examen ? Vrai ou faux ?
 
 @ r61-sep-norb-urgence
 = Délai de prise en charge d’une baisse visuelle évoquant une NORB ? ⇒ En urgence
@@ -2419,6 +2459,8 @@ x Les corticoïdes sont donnés en collyre ⇄ Les corticoïdes sont donnés en 
 ~ Affirmer une SEP : vrai ou faux ?
 + Les lésions sont dispersées dans le temps et l’espace ⇄ Les lésions touchent un seul endroit, une seule fois
 x Une prise de sang suffit ⇄ Aucune prise de sang ne prouve une SEP
+~ Critères diagnostiques de SEP : vrai ou faux ?
+~ IRM, LCS et diagnostics différentiels de la SEP : vrai ou faux ?
 
 @ r61-sep-v2-norb-signes
 = Classe ces éléments : typiques ou atypiques d’une NORB de SEP ? ⇒ Typique : douleur, unilatérale ; atypique : bilatérale, sans douleur
@@ -2430,12 +2472,16 @@ x Une prise de sang suffit ⇄ Aucune prise de sang ne prouve une SEP
 ~ Névrite optique : que faire ? Vrai ou faux ?
 + Une IRM cérébrale est demandée ⇄ Un scanner des sinus est demandé
 x Les bolus améliorent la vision finale ⇄ Les bolus ne changent pas la vision finale
+~ NORB, bilan et corticoïdes : vrai ou faux ?
+~ Traiter une névrite optique : vrai ou faux ?
 
 @ r61-sep-v2-oin
 = Ophtalmoplégie internucléaire : vrai ou faux ? ⇒ Défaut d’adduction, convergence conservée
 ~ Un œil ne rentre pas, l’autre bat vers l’extérieur : vrai ou faux ?
 + La lésion siège dans le tronc cérébral ⇄ La lésion siège dans le nerf optique
 x L’œil atteint ne peut plus s’abaisser ⇄ L’œil atteint ne peut plus aller en dedans
+~ L’OIN, clinique et cause : vrai ou faux ?
+~ Une ophtalmoplégie internucléaire chez un jeune : vrai ou faux ?
 
 @ r61-sep-v2-oph
 = Associe chaque signe ophtalmologique de la SEP à sa lésion. ⇒ NORB : nerf optique ; OIN : faisceau longitudinal médian
@@ -2489,6 +2535,8 @@ x L’œil atteint ne peut plus s’abaisser ⇄ L’œil atteint ne peut plus a
 ~ Images d’une SEP : vrai ou faux ?
 + Les plaques sont blanches en T2 ⇄ Les plaques sont noires en T2
 x Une IRM normale est habituelle ⇄ Une IRM normale est rare
+~ Séquences et injection de l’IRM dans la SEP : vrai ou faux ?
+~ IRM ou scanner devant une SEP suspectée : vrai ou faux ?
 
 @ r61-sep-w-norb-dyschr
 = Trouble de la vision des couleurs typique d’une NORB ? ⇒ Dyschromatopsie d’axe rouge-vert
@@ -2519,6 +2567,8 @@ x Une IRM normale est habituelle ⇄ Une IRM normale est rare
 ~ Une baisse de vision avec un fond d’œil normal : vrai ou faux ?
 + Le champ visuel aide au diagnostic ⇄ Le champ visuel n’apporte rien
 x Un fond d’œil normal rassure ⇄ Un fond d’œil normal n’exclut pas une atteinte du nerf
+~ La baisse visuelle aiguë sans lésion du fond d’œil : vrai ou faux ?
+~ Une baisse d’acuité rapide, œil normal à l’examen : vrai ou faux ?
 
 @ r61-sep-w-oin-lesion
 = Ophtalmoplégie internucléaire : structure lésée ? ⇒ Faisceau longitudinal médian
@@ -2531,6 +2581,8 @@ x Un fond d’œil normal rassure ⇄ Un fond d’œil normal n’exclut pas une
 ~ SEP et yeux : vrai ou faux ?
 + Une diplopie peut être la première plainte ⇄ La diplopie écarte une SEP
 x La cataracte est une atteinte typique ⇄ La névrite optique est une atteinte typique
+~ Troubles oculomoteurs de la SEP : vrai ou faux ?
+~ Yeux et tronc cérébral dans la SEP : vrai ou faux ?
 
 @ r61-sep-w-pev
 = Examen montrant un allongement de latence de l’onde P100 ? ⇒ Potentiels évoqués visuels
@@ -2548,6 +2600,8 @@ x La cataracte est une atteinte typique ⇄ La névrite optique est une atteinte
 ~ Une poussée de SEP ou non ? Vrai ou faux ?
 + Deux poussées sont séparées d’au moins 30 jours ⇄ Deux poussées peuvent se suivre à 24 heures
 x Toute fatigue passagère est une poussée ⇄ La fatigue isolée ne suffit pas à définir une poussée
+~ La poussée de SEP, définition : vrai ou faux ?
+~ Une vraie poussée ou un phénomène d’Uhthoff ? Vrai ou faux ?
 
 @ r61-sep-w-sympt-multi
 = Symptômes révélateurs possibles d’une SEP ? ⇒ Troubles sensitifs ; Diplopie ; Troubles urinaires
@@ -2571,6 +2625,8 @@ x Toute fatigue passagère est une poussée ⇄ La fatigue isolée ne suffit pas
 ~ Premiers signes d’une SEP : vrai ou faux ?
 + Des fourmillements durables peuvent la révéler ⇄ Des fourmillements écartent une SEP
 x La maladie débute surtout après 70 ans ⇄ La maladie débute surtout entre 20 et 40 ans
+~ SEP, les symptômes fréquents ou non : vrai ou faux ?
+~ Plaintes d’un patient atteint de SEP : vrai ou faux ?
 
 @ r61-sep-z2-mcd1
 = Associer chaque notion IRM de SEP à sa définition. ⇒ Appariement
@@ -3073,6 +3129,8 @@ x L’arrêt du traitement est libre après 1 mois sans crise ⇄ L’arrêt se 
 ~ La grande crise convulsive : vrai ou faux ?
 + La phase tonique précède la phase clonique ⇄ La phase clonique ouvre la crise
 x Le patient se rappelle la crise ⇄ Le patient ne garde aucun souvenir de la crise
+~ La crise tonico-clonique, déroulement : vrai ou faux ?
+~ Une crise généralisée tonico-clonique, les signes : vrai ou faux ?
 
 @ r61-epi-h3-abs1
 = Épilepsie absence de l’enfant : caractéristiques ? ⇒ Ruptures de contact de 5-15 s ; Pluriquotidiennes ; Développement normal
@@ -3089,6 +3147,8 @@ x Le patient se rappelle la crise ⇄ Le patient ne garde aucun souvenir de la c
 ~ Focale ou généralisée : vrai ou faux ?
 + Une crise focale peut garder la conscience intacte ⇄ Une crise focale abolit d’emblée la conscience
 x Une crise myoclonique est focale par définition ⇄ Une crise myoclonique est généralisée
+~ Crises focales et généralisées, les différences : vrai ou faux ?
+~ Classer une crise épileptique : vrai ou faux ?
 
 @ r61-epi-k3-cau1
 = Associer chaque âge à une cause fréquente d’épilepsie ⇒ Appariement
@@ -3121,6 +3181,8 @@ x Une crise myoclonique est focale par définition ⇄ Une crise myoclonique est
 ~ Épilepsies d’origine génétique : vrai ou faux ?
 + Elles débutent souvent dans l’enfance ou l’adolescence ⇄ Elles débutent surtout après 60 ans
 x L’un des parents est en général épileptique ⇄ Les parents sont souvent indemnes
+~ Épilepsies généralisées d’origine génétique : vrai ou faux ?
+~ Classer une épilepsie selon sa cause : vrai ou faux ?
 
 @ r61-epi-s3-sys1
 = État de mal tonico-clonique : complications générales ? ⇒ Hypoxie ; Acidose lactique ; Hyperthermie
@@ -3182,12 +3244,16 @@ x L’un des parents est en général épileptique ⇄ Les parents sont souvent 
 ~ D’où vient une épilepsie ? Vrai ou faux ?
 + Une tumeur peut se révéler par une crise ⇄ Une première crise écarte une tumeur
 x La cause est trouvée dans presque tous les cas ⇄ La cause reste parfois inconnue
+~ Épilepsies selon l’âge, les causes : vrai ou faux ?
+~ Étiologies d’une épilepsie : vrai ou faux ?
 
 @ r61-epi-v-cf
 = Convulsion fébrile simple : vrai ou faux ? ⇒ 6 mois-5 ans, généralisée, < 15 min
 ~ Convulsion banale de la fièvre : vrai ou faux ?
 + Elle dure moins de 15 minutes ⇄ Elle dure plus de 15 minutes
 x Une imagerie cérébrale est faite d’emblée ⇄ Aucune imagerie n’est nécessaire
+~ Convulsion hyperthermique simple, le bilan : vrai ou faux ?
+~ Convulsion fébrile du nourrisson, que faire ? Vrai ou faux ?
 
 @ r61-epi-v-diff
 = Associe chaque malaise à l’argument qui l’oriente. ⇒ Syncope : récupération rapide ; CNEP : yeux fermés
@@ -3228,6 +3294,8 @@ x Une imagerie cérébrale est faite d’emblée ⇄ Aucune imagerie n’est né
 ~ Assister à une crise d’épilepsie : vrai ou faux ?
 + On note l’heure de début de la crise ⇄ Il est inutile de chronométrer la crise
 x On glisse un objet entre les dents ⇄ On ne met rien dans la bouche
+~ Secourir une personne qui convulse : vrai ou faux ?
+~ Crise convulsive devant vous, les gestes : vrai ou faux ?
 
 @ r61-epi-w-causes-age
 = Première crise focale chez un sujet âgé : cause la plus fréquente ? ⇒ Vasculaire
@@ -3240,6 +3308,8 @@ x On glisse un objet entre les dents ⇄ On ne met rien dans la bouche
 ~ Une convulsion avec fièvre, et après ? Vrai ou faux ?
 + Les parents apprennent la conduite à tenir ⇄ La conduite à tenir est réservée aux soignants
 x Un traitement de fond est commencé ⇄ Aucun traitement de fond n’est commencé
+~ Pronostic d’une convulsion fébrile simple : vrai ou faux ?
+~ Convulsion fébrile, récidive et épilepsie : vrai ou faux ?
 
 @ r61-epi-w-classif
 = Crise débutant par une sensation épigastrique ascendante puis rupture de contact : type ? ⇒ Focale temporale
@@ -3868,6 +3938,8 @@ x Un traitement de fond est commencé ⇄ Aucun traitement de fond n’est comme
 ~ Premiers signes du Parkinson : vrai ou faux ?
 + Un sommeil agité peut précéder de plusieurs années ⇄ Le sommeil reste normal avant le diagnostic
 x Le tremblement est nécessaire au diagnostic ⇄ Le tremblement peut manquer
+~ Parkinson débutant, les signes : vrai ou faux ?
+~ Signes moteurs et non moteurs précoces du Parkinson : vrai ou faux ?
 
 @ r61-pk-v-psp
 = Syndrome parkinsonien, chutes précoces, paralysie de la verticalité du regard ? ⇒ Paralysie supranucléaire
@@ -4260,12 +4332,16 @@ x Le tremblement est nécessaire au diagnostic ⇄ Le tremblement peut manquer
 ~ Fausse maladie d’Alzheimer : vrai ou faux ?
 + Des médicaments peuvent troubler la mémoire ⇄ La mémoire résiste bien aux médicaments
 x Des hallucinations visuelles précoces sont typiques d’Alzheimer ⇄ Des hallucinations visuelles précoces évoquent les corps de Lewy
+~ Lewy, frontotemporale ou Alzheimer : vrai ou faux ?
+~ Distinguer un Alzheimer d’autres causes : vrai ou faux ?
 
 @ r61-alz-v2-memoire-vf
 = Troubles de mémoire de la maladie d’Alzheimer : vrai ou faux ? ⇒ Mémoire épisodique, faits récents d’abord
 ~ Mémoire et Alzheimer, tests compris : vrai ou faux ?
 + L’atteinte des hippocampes explique l’oubli ⇄ L’atteinte du cervelet explique l’oubli
 x Le patient se plaint plus que son entourage ⇄ L’entourage se plaint plus que le patient
+~ Rappel, indiçage et Alzheimer : vrai ou faux ?
+~ Test mnésique dans l’Alzheimer : vrai ou faux ?
 
 @ r61-alz-v2-non-med-vf
 = Prise en charge non médicamenteuse de la maladie d’Alzheimer : vrai ou faux ? ⇒ Stimulation, activité physique, soutien de l’aidant
@@ -4284,6 +4360,8 @@ x Le malade doit rester isolé ⇄ Le lien social est encouragé
 ~ Déprimé ou dément ? Vrai ou faux ?
 + Le début est souvent plus rapide dans la dépression ⇄ Le début est souvent plus lent dans la dépression
 x Un antidépresseur aggrave la mémoire à vie ⇄ La mémoire s’améliore souvent quand la dépression guérit
+~ Dépression qui imite une démence : vrai ou faux ?
+~ Troubles cognitifs du sujet déprimé : vrai ou faux ?
 
 @ r61-alz-w-diff-dft
 = Sujet de {50-64} ans, désinhibition, apathie, boulimie, mémoire relativement préservée : diagnostic ? ⇒ Démence frontotemporale
@@ -4301,6 +4379,8 @@ x Un antidépresseur aggrave la mémoire à vie ⇄ La mémoire s’améliore so
 ~ Aider un malade d’Alzheimer à la maison : vrai ou faux ?
 + Les objets dangereux se rangent hors d’accès ⇄ Le logement n’a pas à être adapté
 x Il faut corriger chaque erreur du malade ⇄ On rassure sans confronter
+~ ESA, APA et activité physique dans l’Alzheimer : vrai ou faux ?
+~ Alzheimer sans médicament, l’accompagnement : vrai ou faux ?
 
 @ r61-alz-w-memoire-anosog
 = Maladie d’Alzheimer : qui rapporte habituellement les troubles de mémoire ? ⇒ L’entourage
@@ -4313,6 +4393,8 @@ x Il faut corriger chaque erreur du malade ⇄ On rassure sans confronter
 ~ Qu’oublie-t-on dans l’Alzheimer ? Vrai ou faux ?
 + Le patient repose plusieurs fois la même question ⇄ Le patient garde le fil des conversations récentes
 x Les souvenirs d’enfance disparaissent en premier ⇄ Les souvenirs d’enfance sont longtemps préservés
+~ Mémoires touchées par l’Alzheimer : vrai ou faux ?
+~ Alzheimer, souvenirs récents et anciens : vrai ou faux ?
 
 @ r61-alz-w-memoire-indice
 = Test des 5 mots : rappel libre faible, indiçage inefficace. Type d’atteinte ? ⇒ Hippocampique
@@ -4342,6 +4424,8 @@ x Les souvenirs d’enfance disparaissent en premier ⇄ Les souvenirs d’enfan
 ~ Alzheimer très avancé : vrai ou faux ?
 + Le malade dépend des autres pour tout ⇄ Le malade reste autonome
 x La sonde d’alimentation prolonge la vie ⇄ La sonde d’alimentation n’améliore pas la survie
+~ Alzheimer sévère, les complications : vrai ou faux ?
+~ Dernier stade d’Alzheimer : vrai ou faux ?
 
 @ r61-alz-y-ph1
 = Maladie d’Alzheimer : ordre habituel d’apparition des troubles ? ⇒ Oubli des faits récents
@@ -4353,6 +4437,8 @@ x La sonde d’alimentation prolonge la vie ⇄ La sonde d’alimentation n’am
 ~ IRM quand on craint un Alzheimer : vrai ou faux ?
 + Elle est faite au moins une fois ⇄ Elle est inutile
 x Une atrophie prouve la maladie ⇄ Une atrophie peut avoir d’autres causes
+~ Alzheimer suspecté, à quoi sert l’IRM ? Vrai ou faux ?
+~ IRM et maladie d’Alzheimer : vrai ou faux ?
 
 @ r61-alz-y-ph3
 = MMSE : intérêt dans la maladie d’Alzheimer ? ⇒ Évaluer globalement la cognition
@@ -4525,6 +4611,8 @@ x Une atrophie prouve la maladie ⇄ Une atrophie peut avoir d’autres causes
 ~ Confusion, démence : ce qui les sépare. Vrai ou faux ?
 + La confusion fluctue dans la journée ⇄ La confusion est stable dans la journée
 x La démence débute en quelques heures ⇄ La démence débute en plusieurs mois
+~ Confusion et démence, les différences : vrai ou faux ?
+~ Distinguer confusion et trouble neurocognitif : vrai ou faux ?
 
 @ r61-conf-ttt
 = Quelles mesures non médicamenteuses dans la confusion du sujet âgé ? ⇒ Repères temporels ; Lunettes et appareils auditifs ; Présence des proches
@@ -4541,6 +4629,8 @@ x La démence débute en quelques heures ⇄ La démence débute en plusieurs mo
 ~ Confusion : quels examens ? Vrai ou faux ?
 + L’ionogramme est systématique ⇄ L’ionogramme est inutile
 x L’EEG est peu utile devant une confusion inexpliquée ⇄ L’EEG cherche un état de mal non convulsif
+~ Confusion, la recherche de la cause : vrai ou faux ?
+~ Examens devant un syndrome confusionnel : vrai ou faux ?
 
 @ r61-conf-v-iatro
 = Confusion chez un sujet âgé : causes fréquentes à rechercher ? ⇒ Médicament anticholinergique ; Infection urinaire ; Hyponatrémie
@@ -4568,6 +4658,8 @@ x L’EEG est peu utile devant une confusion inexpliquée ⇄ L’EEG cherche un
 ~ Pourquoi un sujet âgé devient-il confus ? Vrai ou faux ?
 + Un fécalome peut suffire ⇄ Un fécalome est trop banal pour rendre confus
 x Les médicaments sont rarement en cause ⇄ Les médicaments sont souvent en cause
+~ Facteurs qui déclenchent une confusion : vrai ou faux ?
+~ Causes d’un syndrome confusionnel gériatrique : vrai ou faux ?
 
 @ r61-conf-v2-hsd-tdm
 = Scanner sans injection d’un hématome sous-dural chronique : aspect typique ? ⇒ Croissant hypodense
@@ -4586,18 +4678,24 @@ x Les médicaments sont rarement en cause ⇄ Les médicaments sont souvent en c
 ~ Cerveau malade, patient confus : vrai ou faux ?
 + Un hématome sous-dural peut en être la cause ⇄ Un hématome sous-dural donne une céphalée sans confusion
 x Une méningite laisse la conscience intacte ⇄ Une méningite peut rendre confus
+~ Confusion et maladies du cerveau : vrai ou faux ?
+~ Confusion, quelle cause neurologique ? Vrai ou faux ?
 
 @ r61-conf-v2-ttt-vf
 = Prise en charge d’une confusion du sujet âgé : vrai ou faux ? ⇒ Traiter la cause, mesures non médicamenteuses
 ~ Soigner un vieillard confus : vrai ou faux ?
 + Lunettes et appareils auditifs sont remis ⇄ Lunettes et appareils auditifs sont retirés
 x La chambre est maintenue dans l’obscurité ⇄ La chambre est éclairée le jour
+~ Traiter une confusion à l’hôpital : vrai ou faux ?
+~ Confusion du sujet âgé, les mesures utiles : vrai ou faux ?
 
 @ r61-conf-w-bilan-ecg
 = Bilan initial d’une confusion du sujet âgé : vrai ou faux ? ⇒ Glycémie capillaire immédiate
 ~ Sujet âgé confus : par quoi commencer ? Vrai ou faux ?
 + On cherche un globe urinaire ⇄ Un globe urinaire n’a pas de rapport
 x La ponction lombaire se fait dès l’arrivée ⇄ La ponction lombaire se discute selon le contexte
+~ Confusion d’un aîné, les premiers examens : vrai ou faux ?
+~ Bilan de base d’un état confusionnel : vrai ou faux ?
 
 @ r61-conf-w-bilan-examen
 = Patient âgé confus : éléments de l’examen à rechercher ? ⇒ Globe vésical ; Fécalome ; Déficit neurologique focal
@@ -4625,6 +4723,8 @@ x La ponction lombaire se fait dès l’arrivée ⇄ La ponction lombaire se dis
 ~ Confus ou dément : vrai ou faux ?
 + L’attention est touchée dans la confusion ⇄ L’attention est normale dans la confusion
 x Une confusion est une démence débutante ⇄ Une confusion n’est pas une démence débutante
+~ Démence ou confusion, comment trancher ? Vrai ou faux ?
+~ Installation et retentissement : confusion ou démence ? Vrai ou faux ?
 
 @ r61-conf-w-hpn-evans
 = Hydrocéphalie chronique : signe d’imagerie évocateur ? ⇒ Index d’Evans supérieur à 0,3
@@ -4640,7 +4740,7 @@ x Une confusion est une démence débutante ⇄ Une confusion n’est pas une d�
 @ r61-conf-w-hsd-chr-sem
 = Sémiologie scanner de l’hématome sous-dural chronique : vrai ou faux ? ⇒ Croissant hypodense péri-cérébral
 ~ Hématome sous-dural chronique au scanner : que voit-on ?
-~ Vieux sang sous la dure-mère : tri du vrai et du faux.
+~ Hématome sous-dural ancien au scanner : tri du vrai et du faux.
 + Il a une forme de croissant ⇄ Il a une forme de lentille
 
 @ r61-conf-w-hsd-effet
@@ -4648,6 +4748,8 @@ x Une confusion est une démence débutante ⇄ Une confusion n’est pas une d�
 ~ Hématome sous-dural vieilli au scanner : vrai ou faux ?
 + Il apparaît hypodense ⇄ Il apparaît spontanément hyperdense
 x Il a une forme biconvexe ⇄ Il a une forme de croissant
+~ Image d’un hématome sous-dural : vrai ou faux ?
+~ Sous-dural ou extradural au scanner : vrai ou faux ?
 
 @ r61-conf-w-iatro-anticho
 = Confusion du sujet âgé : classe de médicaments à rechercher en priorité ? ⇒ Anticholinergiques
@@ -4666,6 +4768,8 @@ x Il a une forme biconvexe ⇄ Il a une forme de croissant
 ~ Il est confus : que chercher dans le cerveau ? Vrai ou faux ?
 + Un déficit focal fait demander une imagerie ⇄ Un déficit focal dispense d’imagerie
 x Une confusion après une crise dure en général un mois ⇄ Une confusion après une crise cède en général en quelques heures
+~ Confusion, EEG et PL : vrai ou faux ?
+~ Cerveau et confusion aiguë : vrai ou faux ?
 
 @ r61-conf-w-neuro-hsd
 = Sujet âgé sous AVK, chutes répétées, confusion progressive : cause à évoquer ? ⇒ Hématome sous-dural chronique
@@ -4684,6 +4788,8 @@ x Une confusion après une crise dure en général un mois ⇄ Une confusion apr
 ~ Agitation confuse à l’hôpital : vrai ou faux ?
 + On cherche une rétention d’urine et un fécalome ⇄ Le toucher rectal est inutile
 x Une benzodiazépine est donnée en première intention ⇄ Les benzodiazépines sont évitées hors sevrage
+~ Contention et confusion : vrai ou faux ?
+~ Attacher un patient confus ? Vrai ou faux ?
 
 @ r61-conf-w-ttt-mesures
 = Confusion du sujet âgé : mesures environnementales utiles ? ⇒ Remettre lunettes et appareils auditifs ; Horloge et calendrier visibles ; Présence des proches
@@ -6047,6 +6153,8 @@ x La plupart des nourrissons font leurs nuits à 1 mois ⇄ Les nuits complètes
 ~ Boutons d’acné : vrai ou faux ?
 + L’acné touche surtout les zones grasses ⇄ L’acné touche surtout les mains
 x Percer les boutons accélère la guérison ⇄ Percer les boutons laisse des cicatrices
+~ Lésions élémentaires de l’acné : vrai ou faux ?
+~ Acné, comédons et nodules : vrai ou faux ?
 
 @ r61-dfac-i-ctr1
 = Isotrétinoïne chez une femme : obligations ? ⇒ Programme de prévention des grossesses ; Test de grossesse dans les 3 jours avant prescription ; Prescription limitée à 30 jours ; Contraception efficace
@@ -6937,6 +7045,8 @@ x Les lésions sont fixes pendant 7 jours ⇄ Les lésions sont fugaces, moins d
 ~ Gonflement ou choc après un médicament : vrai ou faux ?
 + Une tryptase se dose après un choc ⇄ Une tryptase se dose avant tout traitement
 x Un choc impose d’attendre l’allergologue pour traiter ⇄ Un choc se traite tout de suite
+~ IEC, bradykinine et adrénaline : vrai ou faux ?
+~ Angioœdème ou anaphylaxie médicamenteuse : vrai ou faux ?
 
 @ r61-toxi-v-dress
 = Fièvre, éruption, œdème facial, éosinophilie, 4 semaines après allopurinol ? ⇒ DRESS
@@ -6949,6 +7059,8 @@ x Un choc impose d’attendre l’allergologue pour traiter ⇄ Un choc se trait
 ~ Quel médicament accuser devant une éruption ? Vrai ou faux ?
 + On date le début de chaque médicament ⇄ Les dates de prise n’ont pas d’importance
 x L’automédication ne compte pas ⇄ L’automédication est recherchée
+~ Imputabilité d’une toxidermie : vrai ou faux ?
+~ Chronologie et réintroduction du médicament suspect : vrai ou faux ?
 
 @ r61-toxi-v-lyell
 = Fièvre, érosions buccales, décollement de 40 % de la peau sous lamotrigine ? ⇒ Syndrome de Lyell
@@ -7034,7 +7146,7 @@ x L’automédication ne compte pas ⇄ L’automédication est recherchée
 @ r61-toxi-y-ne2
 = Nécrolyse épidermique toxique : vrai ou faux ? ⇒ Vrai
 ~ Nécrolyse de Lyell : que sais-tu ?
-~ Peau qui se décolle après un médicament : tri du vrai et du faux.
+~ Nécrolyse, peau qui se décolle après un médicament : tri du vrai et du faux.
 + Le médicament est arrêté définitivement ⇄ Le médicament est repris à demi-dose
 
 @ r61-toxi-y-ne3
@@ -7371,6 +7483,8 @@ x L’automédication ne compte pas ⇄ L’automédication est recherchée
 ~ Un rhumatisme lié au psoriasis : vrai ou faux ?
 + Un doigt entier peut gonfler en saucisse ⇄ Un doigt en saucisse écarte ce diagnostic
 x Les ongles sont en général épargnés ⇄ L’atteinte des ongles est fréquente
+~ Le rhumatisme psoriasique, présentation : vrai ou faux ?
+~ Un rhumatisme psoriasique, peau et biologie : vrai ou faux ?
 
 @ r61-psor-i3-enf1
 = Plaques squameuses chez un enfant : ce qui diffère de l’adulte ? ⇒ Atteinte du visage plus fréquente ; Nappe rouge vif du siège ; Gouttes après angine streptococcique
@@ -7429,6 +7543,8 @@ x Les ongles sont en général épargnés ⇄ L’atteinte des ongles est fréqu
 ~ Psoriasis : la peau seulement ? Vrai ou faux ?
 + La dépression est plus fréquente ⇄ Le moral est en général épargné
 x La maigreur est plus fréquente ⇄ L’obésité est plus fréquente
+~ Maladies associées au psoriasis : vrai ou faux ?
+~ Psoriasis, cœur, intestin et articulations : vrai ou faux ?
 
 @ r61-psor-v-plaque
 = Plaques rouges bien limitées couvertes de squames épaisses aux coudes et genoux : diagnostic ? ⇒ Psoriasis en plaques
@@ -7483,6 +7599,8 @@ x La maigreur est plus fréquente ⇄ L’obésité est plus fréquente
 ~ Reconnaître un psoriasis : vrai ou faux ?
 + Les coudes et les genoux sont typiques ⇄ Le visage seul est typique
 x La maladie est contagieuse ⇄ La maladie n’est pas contagieuse
+~ Le psoriasis en plaques, comment l’affirmer ? Vrai ou faux ?
+~ Psoriasis, l’examen clinique : vrai ou faux ?
 
 @ r61-psor-y-dg2
 = Psoriasis du cuir chevelu : aspect typique ? ⇒ Casque engainant les cheveux
@@ -7820,6 +7938,8 @@ x La maladie est contagieuse ⇄ La maladie n’est pas contagieuse
 ~ Alité longtemps : comment éviter les dégâts ? Vrai ou faux ?
 + Les talons se déchargent ⇄ Les talons doivent appuyer sur le matelas
 x Il faut masser les rougeurs ⇄ Masser une rougeur aggrave la peau
+~ Prévenir les escarres et les raideurs d’un alité : vrai ou faux ?
+~ Patient alité, les mesures de prévention : vrai ou faux ?
 
 @ r61-imob-v-retro
 = Sujet âgé, ne tient plus debout, tronc projeté en arrière : syndrome ? ⇒ Désadaptation psychomotrice
@@ -8670,6 +8790,8 @@ x Il faut masser les rougeurs ⇄ Masser une rougeur aggrave la peau
 ~ Traiter une ostéoporose ou pas ? Vrai ou faux ?
 + Une fracture du fémur de fragilité se traite toujours ⇄ Une fracture du fémur de fragilité se surveille
 x Le calcium seul remplace le traitement de fond ⇄ Calcium et vitamine D ne sont qu’un appoint
+~ Ostéoporose : qui traiter ? Vrai ou faux ?
+~ Décider d’un traitement de l’ostéoporose : vrai ou faux ?
 
 @ r61-osp-irm
 = IRM d’une fracture vertébrale ostéoporotique récente : vrai ou faux ? ⇒ Hyposignal T1 en bande, hypersignal STIR, graisse partiellement conservée, pas de masse épidurale
@@ -9964,7 +10086,7 @@ x Elle se limite aux maladies ⇄ Elle inclut l’autonomie et l’entourage
 
 @ r61-tnc-c-pec1
 = Anticholinestérasiques : statut de remboursement, vrai ou faux ? ⇒ Vrai/Faux
-~ Donépézil et Sécurité sociale : que sais-tu ?
+~ Donépézil et autres anticholinestérasiques : que sais-tu ?
 ~ Rembourser les médicaments de l’Alzheimer ? Vrai ou faux ?
 + Leur prescription reste possible ⇄ Leur vente est interdite
 
@@ -10118,6 +10240,8 @@ x Elle se limite aux maladies ⇄ Elle inclut l’autonomie et l’entourage
 ~ Le mot « démence » a changé : vrai ou faux ?
 + Le trouble léger respecte l’autonomie ⇄ Le trouble léger supprime l’autonomie
 x Seule la mémoire compte ⇄ Le langage et l’attention comptent aussi
+~ TNC majeur ou léger, définitions : vrai ou faux ?
+~ Trouble neurocognitif majeur, ce que le terme recouvre : vrai ou faux ?
 
 @ r61-tnc-r-irm1
 = Associer aspect IRM et cause de trouble neurocognitif ⇒ Associer
@@ -10205,6 +10329,8 @@ x Seule la mémoire compte ⇄ Le langage et l’attention comptent aussi
 ~ Qu’est-ce qu’un trouble neurocognitif ? Vrai ou faux ?
 + Il ne s’explique pas par une confusion ⇄ Une confusion suffit à le définir
 x Il est normal après 80 ans ⇄ Il n’est pas dû à l’âge seul
+~ Trouble neurocognitif léger ou majeur : vrai ou faux ?
+~ Déclin cognitif et autonomie : vrai ou faux ?
 
 @ r61-tnc-v-lewy
 = Troubles cognitifs fluctuants, hallucinations visuelles, syndrome parkinsonien ? ⇒ Maladie à corps de Lewy
@@ -10346,7 +10472,7 @@ x Il est normal après 80 ans ⇄ Il n’est pas dû à l’âge seul
 @ r61-tnc-y-az1
 = Syndrome amnésique hippocampique : vrai ou faux ? ⇒ Vrai
 ~ Syndrome de type hippocampique : que sais-tu ?
-~ Mémoire dans l’Alzheimer : tri du vrai et du faux.
+~ Le trouble de mémoire de l’Alzheimer : tri du vrai et du faux.
 + Des intrusions sont fréquentes ⇄ Les intrusions sont absentes
 
 @ r61-tnc-y-az2
@@ -10376,12 +10502,16 @@ x Elle est inutile après 80 ans ⇄ Elle reste utile après 80 ans
 ~ Est-ce bien un Alzheimer ? Vrai ou faux ?
 + Une hypothyroïdie se recherche par la TSH ⇄ Le bilan sanguin est inutile
 x Une confusion aiguë suffit à parler d’Alzheimer ⇄ Une confusion est aiguë et fluctuante
+~ Troubles qui imitent un Alzheimer : vrai ou faux ?
+~ Devant un déclin cognitif, à quoi penser d’autre ? Vrai ou faux ?
 
 @ r61-tnc-z-rp1
 = Outils de repérage cognitif : vrai ou faux ? ⇒ Vrai
 ~ Tests de mémoire courts : vrai ou faux ?
 + Une mauvaise audition fausse le résultat ⇄ L’audition n’a pas d’influence
 x Un MMSE bas suffit à affirmer un Alzheimer ⇄ Un MMSE bas appelle un bilan complet
+~ MMSE et MoCA, leurs limites : vrai ou faux ?
+~ Repérer un trouble cognitif en consultation : vrai ou faux ?
 
 @ r61-tnc-z-rp2
 = Test de l’horloge : fonctions explorées ? ⇒ Exécutives et visuo-constructives
@@ -10722,6 +10852,8 @@ x Un MMSE bas suffit à affirmer un Alzheimer ⇄ Un MMSE bas appelle un bilan c
 ~ Une douleur devenue chronique : vrai ou faux ?
 + Elle dure plus de 3 mois ⇄ Elle dure plus de 3 jours
 x Une image normale prouve qu’elle est inventée ⇄ Une image normale n’exclut pas une vraie douleur
+~ La douleur chronique, définition HAS : vrai ou faux ?
+~ Une douleur chronique et ses effets : vrai ou faux ?
 
 @ r61-dlr-b-noc1
 = Douleur mécanique aggravée par le mouvement : mécanisme ? ⇒ Excès de nociception
@@ -11012,7 +11144,7 @@ x Une image normale prouve qu’elle est inventée ⇄ Une image normale n’exc
 @ r61-alg-n-gab2
 = Gabapentinoïdes antalgiques : vrai ou faux ? ⇒ Vrai/Faux
 ~ Prégabaline, gabapentine : que sais-tu ?
-~ Antiépileptiques contre la douleur : vrai ou faux ?
+~ Gabapentinoïdes contre la douleur : vrai ou faux ?
 + Une somnolence est fréquente ⇄ Une insomnie est fréquente
 
 @ r61-alg-n-nm1
@@ -11172,6 +11304,8 @@ x Une image normale prouve qu’elle est inventée ⇄ Une image normale n’exc
 ~ Le traitement antidouleur marche-t-il ? Vrai ou faux ?
 + Les effets indésirables sont recherchés aussi ⇄ Seule l’intensité compte
 x Le soignant estime mieux que le patient ⇄ Le patient estime mieux sa douleur que le soignant
+~ Mesurer l’effet d’un antalgique : vrai ou faux ?
+~ Réévaluer une douleur traitée : vrai ou faux ?
 
 @ r61-alg-u-ev2
 = Patient âgé non communicant, douleur aiguë : échelle d’évaluation ? ⇒ Algoplus
@@ -11252,7 +11386,7 @@ x Le soignant estime mieux que le patient ⇄ Le patient estime mieux sa douleur
 
 @ r61-alg-x-ne1
 = Néfopam : vrai ou faux ? ⇒ Vrai
-~ Acupan : que sais-tu ?
+~ Le néfopam contre la douleur : que sais-tu ?
 ~ Un antalgique central à part : le néfopam, vrai ou faux ?
 + Une rétention d’urine est possible ⇄ Une dépression respiratoire est habituelle
 
@@ -11268,8 +11402,8 @@ x Le soignant estime mieux que le patient ⇄ Le patient estime mieux sa douleur
 
 @ r61-alg-x-pa3
 = Paracétamol : vrai ou faux ? ⇒ Vrai
-~ Doliprane : que sais-tu ?
-~ L’antalgique le plus prescrit : vrai ou faux ?
+~ Le paracétamol au quotidien : que sais-tu ?
+~ Paracétamol, l’antalgique le plus prescrit : vrai ou faux ?
 + Il est utilisable pendant la grossesse ⇄ Il est interdit pendant la grossesse
 
 @ r61-alg-x-pa4
@@ -11815,6 +11949,8 @@ x Le soignant estime mieux que le patient ⇄ Le patient estime mieux sa douleur
 ~ Maladie psychique et douleur : vrai ou faux ?
 + Un changement de comportement peut être le seul signe ⇄ Le patient décrit en général bien sa douleur
 x Une plainte délirante écarte une maladie physique ⇄ Une plainte délirante peut cacher une vraie maladie
+~ Repérer la douleur d’un patient psychotique : vrai ou faux ?
+~ Trouble psychiatrique et expression douloureuse : vrai ou faux ?
 
 @ r61-dvul-r-bor1
 = Douleur chez un patient borderline : vrai ou faux ? ⇒ Évaluer
@@ -11845,6 +11981,8 @@ x Une plainte délirante écarte une maladie physique ⇄ Une plainte délirante
 ~ La douleur d’un malade psychiatrique : vrai ou faux ?
 + L’examen physique est complet ⇄ L’examen physique est superflu
 x Les antalgiques lui sont interdits ⇄ Les antalgiques lui sont permis
+~ La douleur en psychiatrie, l’évaluer : vrai ou faux ?
+~ La douleur d’un patient hospitalisé en psychiatrie : vrai ou faux ?
 
 @ r61-dvul-tss
 = Douleur chez un patient avec trouble à symptomatologie somatique : que faire ? ⇒ Examiner toute douleur de caractère nouveau ; Prescrire des examens ciblés si signe d’alarme ; Garder la même alliance de soin
@@ -12015,6 +12153,8 @@ x Les antalgiques lui sont interdits ⇄ Les antalgiques lui sont permis
 ~ Quand débutent les soins palliatifs ? Vrai ou faux ?
 + Les proches sont aussi soutenus ⇄ Seul le malade est concerné
 x Ils ne servent qu’aux derniers jours ⇄ Ils peuvent commencer tôt
+~ Les soins palliatifs, quand et par qui ? Vrai ou faux ?
+~ Démarche palliative, les principes : vrai ou faux ?
 
 @ r61-pall-q-id1
 = Outil en 10 questions repérant le besoin d’une démarche palliative ? ⇒ PALLIA 10
@@ -12522,6 +12662,8 @@ x Arrêter un traitement, c’est abandonner le malade ⇄ Les soins et la prés
 ~ Aider un endeuillé : vrai ou faux ?
 + Pleurer un disparu n’est pas une maladie ⇄ Tout deuil se soigne par antidépresseur
 x Les somnifères se donnent pendant un an ⇄ Un somnifère ne se donne que quelques jours ou semaines
+~ Deuil normal ou prolongé, la conduite : vrai ou faux ?
+~ Prescrire à un endeuillé : vrai ou faux ?
 
 @ r61-deui-u2-pat1
 = Associer chaque élément au deuil normal ou au deuil prolongé. ⇒ Appariement
@@ -13066,6 +13208,8 @@ x Le vaccin ROR provoque l’autisme ⇄ Le vaccin ROR ne provoque pas l’autis
 ~ Vaccins en France : vrai ou faux ?
 + La grippe se vaccine chaque année chez les plus de 65 ans ⇄ La grippe se vaccine une fois après 65 ans
 x Le BCG figure au calendrier de chaque nourrisson ⇄ Le BCG se réserve aux enfants exposés
+~ Calendrier vaccinal, les règles actuelles : vrai ou faux ?
+~ Vaccination en France, qui et quand ? Vrai ou faux ?
 
 @ r61-vacc-rattrapage
 = Rattrapage vaccinal : vrai ou faux ? ⇒ Toute dose reçue compte ; on ne recommence pas un schéma interrompu
@@ -13124,6 +13268,8 @@ x Le BCG figure au calendrier de chaque nourrisson ⇄ Le BCG se réserve aux en
 ~ Organiser les vaccins : vrai ou faux ?
 + Un retard se rattrape sans tout recommencer ⇄ Un retard oblige à tout recommencer
 x Un rhume impose de reporter l’injection ⇄ Un rhume n’impose pas de reporter l’injection
+~ Vaccins le même jour, les règles : vrai ou faux ?
+~ Calendrier et contre-indications des injections vaccinales : vrai ou faux ?
 
 @ r61-vacc-voies
 = Associe chaque vaccin à sa voie d’administration. ⇒ Intramusculaire le plus souvent ; BCG intradermique ; rotavirus oral
@@ -13212,6 +13358,8 @@ x Un rhume impose de reporter l’injection ⇄ Un rhume n’impose pas de repor
 ~ Injecter un vaccin : vrai ou faux ?
 + Le deltoïde est le site habituel de l’adulte ⇄ La fesse est le site habituel de l’adulte
 x Deux vaccins du même jour se mélangent dans la seringue ⇄ Deux vaccins du même jour se font en des sites différents
+~ Gestes de la vaccination : vrai ou faux ?
+~ Injection vaccinale, aspirer ou non ? Vrai ou faux ?
 
 @ r61-vacc-w-voie-im
 = Nourrisson : site d’injection intramusculaire recommandé ? ⇒ Face antérolatérale de cuisse
@@ -13224,6 +13372,8 @@ x Deux vaccins du même jour se mélangent dans la seringue ⇄ Deux vaccins du 
 ~ Enceinte : quels vaccins ? Vrai ou faux ?
 + La coqueluche se vaccine à chaque grossesse ⇄ La coqueluche se vaccine une fois dans la vie
 x La rubéole se vaccine pendant la grossesse ⇄ La rubéole se vaccine après l’accouchement
+~ Vacciner une femme enceinte : vrai ou faux ?
+~ Grossesse et vaccins, permis ou non ? Vrai ou faux ?
 
 @ r61-vacc-x-gr2
 = Protection du nourrisson contre le VRS : alternative au vaccin maternel ? ⇒ Nirsévimab chez le nourrisson
@@ -13236,6 +13386,8 @@ x La rubéole se vaccine pendant la grossesse ⇄ La rubéole se vaccine après 
 ~ Vacciner un soignant : vrai ou faux ?
 + La grippe est recommandée chaque année ⇄ La grippe se vaccine tous les 10 ans
 x La rougeole ne concerne pas les soignants ⇄ Un soignant non immunisé se vaccine contre la rougeole
+~ Vaccins obligatoires des soignants : vrai ou faux ?
+~ Soignants, BCG et hépatite B : vrai ou faux ?
 
 @ r61-vacc-x-zo1
 = Vaccin contre le zona : associe chaque caractéristique à sa valeur. ⇒ Type : recombinant adjuvé
@@ -13252,6 +13404,8 @@ x La rougeole ne concerne pas les soignants ⇄ Un soignant non immunisé se vac
 ~ Comment protège un vaccin ? Vrai ou faux ?
 + Un rappel réveille la mémoire immunitaire ⇄ Un rappel efface la mémoire immunitaire
 x Un vaccin inactivé peut donner la maladie ⇄ Un vaccin inactivé ne donne pas la maladie
+~ Vaccins vivants, inertes et anticorps monoclonaux : vrai ou faux ?
+~ Mécanisme et délai de protection vaccinale : vrai ou faux ?
 
 @ r61-vacc-z-ty3
 = Objectifs de la vaccination ? ⇒ Protection individuelle ; Immunité de groupe ; Élimination d’une maladie
@@ -13512,6 +13666,8 @@ x Un vaccin inactivé peut donner la maladie ⇄ Un vaccin inactivé ne donne pa
 ~ Fièvre sans cause : antibiotique ou pas ? Vrai ou faux ?
 + Une neutropénie fébrile se traite dans l’heure ⇄ Une neutropénie fébrile attend les cultures
 x Toute fièvre de 24 heures mérite un antibiotique ⇄ La plupart des fièvres brèves sont virales
+~ Fièvre nue, quand traiter sans attendre ? Vrai ou faux ?
+~ Antibiotique probabiliste devant une fièvre : vrai ou faux ?
 
 @ r61-fiev-y-at3
 = Fièvre sans diagnostic : antibiothérapie immédiate ou différée ? ⇒ Immédiate : purpura, choc, neutropénie, asplénie, méningite ; différée : fièvre isolée bien tolérée
@@ -13650,6 +13806,8 @@ x Toute fièvre de 24 heures mérite un antibiotique ⇄ La plupart des fièvres
 ~ Antibiotique ou pas pour cette sinusite ? Vrai ou faux ?
 + Une sinusite maxillaire se traite souvent par antalgiques seuls ⇄ Toute sinusite maxillaire reçoit un antibiotique
 x Une radiographie des sinus est nécessaire au diagnostic ⇄ Le diagnostic de sinusite maxillaire est clinique
+~ Sinusite aiguë, quand traiter par antibiotique ? Vrai ou faux ?
+~ Sinusites frontale, maxillaire et sphénoïdale de l’adulte : vrai ou faux ?
 
 @ r61-sin-c3-img1
 = Sinusites imposant une imagerie (scanner) ? ⇒ Sphénoïdale ; Frontale ; Ethmoïdale
@@ -13935,6 +14093,8 @@ x Une radiographie des sinus est nécessaire au diagnostic ⇄ Le diagnostic de 
 ~ Sinusite de la joue chez l’adulte : vrai ou faux ?
 + La douleur bat avec le pouls ⇄ La douleur est à type de décharge électrique
 x Un antibiotique est donné dès le premier jour ⇄ On commence par un traitement symptomatique
+~ Sinusite maxillaire, le diagnostic : vrai ou faux ?
+~ Reconnaître une sinusite maxillaire aiguë : vrai ou faux ?
 
 @ r61-sin-u-et1
 = Sinusite maxillaire unilatérale, rhinorrhée fétide : cause à rechercher ? ⇒ Cause dentaire
@@ -13970,6 +14130,8 @@ x Un antibiotique est donné dès le premier jour ⇄ On commence par un traitem
 ~ Paupière gonflée et fièvre chez un petit : vrai ou faux ?
 + Un scanner cherche un abcès ⇄ Une radiographie du crâne cherche un abcès
 x Des gouttes nasales suffisent ⇄ Un antibiotique est nécessaire
+~ Ethmoïdite, œdème et âge : vrai ou faux ?
+~ Œdème palpébral fébrile de l’enfant : vrai ou faux ?
 
 @ r61-sin-v-ethmo-scan
 = Ethmoïdite avec ophtalmoplégie et baisse d’acuité. Examen urgent ? ⇒ Scanner injecté orbitaire
@@ -14006,6 +14168,8 @@ x Des gouttes nasales suffisent ⇄ Un antibiotique est nécessaire
 ~ Sinusite qui se complique : vrai ou faux ?
 + Un trouble de conscience est une urgence ⇄ Un trouble de conscience est banal
 x Un mal de dents signe une complication ⇄ Un mal de dents évoque une cause dentaire
+~ Sinusite, les signes d’alarme : vrai ou faux ?
+~ Complications d’une sinusite : vrai ou faux ?
 
 @ r61-sin-w-def
 = Inflammation de la muqueuse nasale et du cavum, virale, de l’enfant : nom ? ⇒ Rhinopharyngite
@@ -14024,6 +14188,8 @@ x Un mal de dents signe une complication ⇄ Un mal de dents évoque une cause d
 ~ Affirmer une sinusite chez l’adulte : vrai ou faux ?
 + Le diagnostic est clinique ⇄ Le diagnostic demande un scanner
 x Un nez qui coule clair suffit au diagnostic ⇄ Un nez qui coule clair ne suffit pas au diagnostic
+~ Sinusite aiguë, les critères cliniques : vrai ou faux ?
+~ Diagnostiquer une sinusite, clinique ou radio ? Vrai ou faux ?
 
 @ r61-sin-w-eth-diag
 = Nourrisson fébrile, œdème inflammatoire de l’angle interne de l’œil : diagnostic ? ⇒ Ethmoïdite aiguë
@@ -14051,9 +14217,11 @@ x Un nez qui coule clair suffit au diagnostic ⇄ Un nez qui coule clair ne suff
 
 @ r61-sin-w-eth-vf
 = Ethmoïdite aiguë de l’enfant : vrai ou faux ? ⇒ Œdème palpébral fébrile
-~ Infection du sinus près de l’œil : vrai ou faux ?
+~ L’ethmoïdite, sinusite près de l’œil : vrai ou faux ?
 + L’enfant est hospitalisé si la forme est sévère ⇄ Une forme sévère se soigne à domicile
 x L’œil est à l’abri ⇄ L’œil peut être menacé
+~ L’ethmoïdite de l’enfant, gravité : vrai ou faux ?
+~ Une ethmoïdite, âge et signes d’alarme : vrai ou faux ?
 
 @ r61-sin-w-etio-virus
 = Agents les plus fréquents des rhinopharyngites aiguës ? ⇒ Virus
@@ -14526,6 +14694,8 @@ x L’œil est à l’abri ⇄ L’œil peut être menacé
 ~ Une angine d’un seul côté avec ulcère mou : vrai ou faux ?
 + Des anaérobies sont en cause ⇄ Un virus est en cause
 x Elle touche surtout l’enfant de 3 ans ⇄ Elle touche surtout l’adolescent et l’adulte jeune
+~ L’angine ulcéronécrotique : vrai ou faux ?
+~ Angine de Vincent, terrain et signes : vrai ou faux ?
 
 @ r61-ang-g-ves1
 = Jeune enfant, fièvre, vésicules des gencives et des lèvres : virus ? ⇒ HSV-1
@@ -14720,6 +14890,8 @@ x Elle touche surtout l’enfant de 3 ans ⇄ Elle touche surtout l’adolescent
 ~ Fausses membranes sur les amygdales : vrai ou faux ?
 + Une splénomégalie oriente vers la mononucléose ⇄ Une splénomégalie oriente vers la diphtérie
 x Les membranes de la diphtérie se décollent facilement ⇄ Les membranes de la diphtérie sont adhérentes
+~ Angine à fausses membranes : vrai ou faux ?
+~ MNI ou diphtérie devant une angine : vrai ou faux ?
 
 @ r61-ang-v-sympt
 = Traitement symptomatique d’une angine : vrai ou faux ? ⇒ Paracétamol, pas d’AINS ni corticoïdes
@@ -15127,7 +15299,7 @@ x Les membranes de la diphtérie se décollent facilement ⇄ Les membranes de l
 @ r61-oto-osm-diag
 = Otite séromuqueuse : vrai ou faux ? ⇒ Épanchement sans inflammation, surdité de transmission
 ~ Otite à liquide collant derrière le tympan : que sais-tu ?
-~ OSM : vrai ou faux ?
+~ L’otite séreuse de l’enfant : vrai ou faux ?
 + Elle peut retarder le langage ⇄ Elle détruit la cochlée
 
 @ r61-oto-osm-ttt
@@ -15408,7 +15580,7 @@ x Une radiographie de thorax est faite même sans signe respiratoire ⇄ Une rad
 
 @ r61-pk-iatro-diag
 = Syndrome parkinsonien médicamenteux : vrai ou faux ? ⇒ Symétrique, réversible en quelques mois
-~ Raideur sous neuroleptique : vrai ou faux ?
+~ Syndrome parkinsonien sous neuroleptique : vrai ou faux ?
 ~ Parkinson ou médicament ? Vrai ou faux ?
 + Le métoclopramide peut en être la cause ⇄ La dompéridone passe largement la barrière hémato-encéphalique
 
@@ -15515,7 +15687,7 @@ x La douleur se traite une fois le diagnostic posé ⇄ La douleur se traite san
 @ r61-alg-codeine
 = Prescription de codéine : vrai ou faux ? ⇒ Prodrogue, CYP2D6, interdite avant 12 ans
 ~ Prescrire de la codéine, à qui ? Vrai ou faux ?
-~ Antalgique de palier 2 dérivé de l’opium : vrai ou faux ?
+~ La codéine, antalgique de palier 2 : vrai ou faux ?
 + Elle est contre-indiquée après amygdalectomie chez l’enfant ⇄ Elle est le choix de référence après amygdalectomie chez l’enfant
 
 @ r61-alg-droit
@@ -15526,7 +15698,7 @@ x La douleur se traite une fois le diagnostic posé ⇄ La douleur se traite san
 
 @ r61-alg-emla
 = Crème lidocaïne-prilocaïne : vrai ou faux ? ⇒ 60 minutes sous pansement occlusif
-~ Anesthésier la peau avant une ponction : vrai ou faux ?
+~ Crème anesthésiante avant une ponction : vrai ou faux ?
 ~ Crème ou patch anesthésiant chez l’enfant : vrai ou faux ?
 + Une vasoconstriction locale peut pâlir la peau ⇄ Une dépigmentation définitive est attendue
 
@@ -15587,8 +15759,8 @@ x Un scanner corps entier est fait à J1 ⇄ Un patient fragile est réévalué 
 
 @ lot-126-05
 = Vrai ou faux sur le priapisme ? ⇒ Érection prolongée de plus de 4 heures
-~ Érection prolongée et involontaire : vrai ou faux ?
-~ Érection de plus de 4 heures : vrai ou faux ?
+~ Le priapisme, érection involontaire prolongée : vrai ou faux ?
+~ Priapisme de plus de 4 heures : vrai ou faux ?
 + La drépanocytose en est une cause ⇄ L’hypertrophie de prostate en est une cause
 
 @ r61-arth-imagerie-indic
@@ -15600,7 +15772,7 @@ x Un scanner corps entier est fait à J1 ⇄ Un patient fragile est réévalué 
 @ r61-dlr-definition
 = Définition de la douleur : vrai ou faux ? ⇒ Expérience sensorielle et émotionnelle désagréable
 ~ Qu’est-ce que la douleur selon l’IASP ? Vrai ou faux ?
-~ Avoir mal, que recouvre ce mot ? Vrai ou faux ?
+~ La douleur, que recouvre ce mot ? Vrai ou faux ?
 + L’autoévaluation est préférée quand elle est possible ⇄ L’avis du soignant prime sur celui du patient
 
 @ r61-alg-morphine
@@ -15611,7 +15783,7 @@ x Un scanner corps entier est fait à J1 ⇄ Un patient fragile est réévalué 
 
 @ r61-pall-principes
 = Principes des soins palliatifs : vrai ou faux ? ⇒ Soins actifs, globaux, interdisciplinaires, sans hâter ni retarder la mort
-~ Soigner sans guérir : vrai ou faux ?
+~ Soins palliatifs, soigner sans guérir : vrai ou faux ?
 ~ Philosophie des soins palliatifs : vrai ou faux ?
 + Ils peuvent débuter avec un traitement spécifique ⇄ Ils commencent dans les derniers jours de vie
 
@@ -15631,8 +15803,8 @@ x Un scanner corps entier est fait à J1 ⇄ Un patient fragile est réévalué 
 
 @ r61-erd-w2-exa1
 = Exanthème : vrai ou faux ? ⇒ Vrai/Faux
-~ Éruption rouge diffuse et brutale : vrai ou faux ?
-~ Boutons étendus d’apparition aiguë, sémiologie : vrai ou faux ?
+~ L’exanthème, éruption rouge diffuse : vrai ou faux ?
+~ Exanthème d’apparition aiguë, sémiologie : vrai ou faux ?
 x Il infiltre l’hypoderme ⇄ Il s’efface à la vitropression
 x Une biopsie est requise ⇄ La clinique suffit le plus souvent
 
@@ -15725,7 +15897,7 @@ x Un antitussif opiacé calme l’angine ⇄ Une boisson fraîche peut calmer la
 @ r61-pk-kine
 = Kinésithérapie dans la maladie de Parkinson : vrai ou faux ? ⇒ Dès le diagnostic, au long cours, chutes et posture
 ~ Rééducation d’un parkinsonien : vrai ou faux ?
-~ Marche bloquée, séances et chirurgie : vrai ou faux ?
+~ Kinésithérapie du parkinsonien : vrai ou faux ?
 + L’orthophonie travaille la voix ⇄ L’orthophonie traite le tremblement
 
 @ r61-dbai-x2-pb1
@@ -16095,8 +16267,8 @@ x La gale est écartée si l’entourage va bien ⇄ L’entourage est interrog�
 
 @ r61-alg-x2-pla1
 = Effet placebo en douleur : vrai ou faux ? ⇒ Vrai/Faux
-~ Quand croire au traitement soulage : vrai ou faux ?
-~ Attentes du patient et antalgie : vrai ou faux ?
+~ Effet placebo, quand croire soulage : vrai ou faux ?
+~ L’effet placebo sur la douleur : vrai ou faux ?
 x Il prouve que la douleur est feinte ⇄ Il existe pour une douleur organique
 x Il touche les seuls patients anxieux ⇄ Il est médié par les opioïdes endogènes
 
@@ -16109,15 +16281,15 @@ x La gabapentine est le premier choix ⇄ Le paracétamol est un premier choix
 
 @ r61-pag-h3-poly1
 = Polypathologie : vrai ou faux ? ⇒ Vrai/Faux
-~ Plusieurs maladies chez un même patient âgé : vrai ou faux ?
-~ Vieillir avec plusieurs affections : vrai ou faux ?
+~ La polypathologie d’un sujet âgé : vrai ou faux ?
+~ Polypathologie, plusieurs maladies à la fois : vrai ou faux ?
 + Elle expose à la polymédication ⇄ Elle réduit le risque d’effet indésirable
 + Au moins deux maladies chroniques la définissent ⇄ Au moins cinq maladies chroniques la définissent
 
 @ r61-pag-s2-fra1
 = Fragilité du sujet âgé : vrai ou faux ? ⇒ Vrai/Faux
-~ Sujet âgé qui bascule facilement : vrai ou faux ?
-~ Critères de Fried : vrai ou faux ?
+~ La fragilité d’un sujet âgé qui bascule : vrai ou faux ?
+~ Fragilité selon Fried : vrai ou faux ?
 x Elle équivaut à la dépendance ⇄ Elle précède la dépendance
 x Une hospitalisation la corrige ⇄ L’activité physique la fait reculer
 
@@ -16173,7 +16345,7 @@ x Un traumatisme violent est requis ⇄ Un traumatisme minime suffit
 @ r61-depa-o3-soc1
 = Allocation personnalisée d’autonomie : vrai ou faux ? ⇒ Vrai/Faux
 ~ Aide financière pour une personne âgée dépendante : vrai ou faux ?
-~ Demander l’APA : vrai ou faux ?
+~ L’APA à domicile : vrai ou faux ?
 + Le département la verse ⇄ L’Assurance maladie la verse
 + Elle finance une aide à domicile ⇄ Elle finance une prothèse dentaire
 
@@ -16328,7 +16500,7 @@ x La ponction lombaire est facultative ⇄ La ponction lombaire fait partie du b
 
 @ r61-dfac-b3-ros1
 = Rosacée : formes et traitements, vrai ou faux ? ⇒ Vrai/Faux
-~ Joues rouges et gros nez : vrai ou faux ?
+~ La rosacée, joues rouges et gros nez : vrai ou faux ?
 ~ Rosacée, aspects et déclencheurs : vrai ou faux ?
 x Elle touche surtout l’adolescent ⇄ Elle touche surtout l’adulte de 30 à 50 ans
 x L’eau chaude la calme ⇄ L’eau chaude la déclenche
@@ -16734,7 +16906,7 @@ x Le grade 5 correspond à une peau saine ⇄ Le grade 5 correspond à une acné
 
 @ r61-psor-o-epi1
 = Psoriasis : vrai ou faux ? ⇒ Évaluer
-~ Plaques squameuses, qui et quand ? Vrai ou faux ?
+~ Psoriasis, qui et quand ? Vrai ou faux ?
 ~ Fréquence du psoriasis : vrai ou faux ?
 x Il touche 0,1 % de la population ⇄ Il touche environ 2 à 3 % de la population
 x Un rhumatisme est rare ⇄ Un rhumatisme touche environ 20 à 30 % des patients
@@ -16748,8 +16920,8 @@ x Un rhumatisme est rare ⇄ Un rhumatisme touche environ 20 à 30 % des patient
 
 @ r61-meno-o-bdc2
 = Bouffée de chaleur de la ménopause : vrai ou faux ? ⇒ Évaluer
-~ Avoir subitement chaud à 52 ans : vrai ou faux ?
-~ Flush climatérique : vrai ou faux ?
+~ Une bouffée de chaleur à 52 ans : vrai ou faux ?
+~ Bouffée climatérique : vrai ou faux ?
 x La température monte à 39 °C ⇄ La température reste normale
 x Elle débute par les pieds ⇄ Des sueurs la suivent
 
@@ -16776,8 +16948,8 @@ x Un AINS oral précède le gel ⇄ Un AINS en gel est un premier choix
 
 @ r61-prur-l-lic1
 = Lichénification : vrai ou faux ? ⇒ Évaluer
-~ Peau épaissie par le grattage : vrai ou faux ?
-~ Plaque épaisse quadrillée : vrai ou faux ?
+~ La lichénification par grattage : vrai ou faux ?
+~ Lichénification, plaque épaisse quadrillée : vrai ou faux ?
 x Elle apparaît en 24 heures ⇄ Elle signe un prurit ancien
 x Le quadrillage cutané disparaît ⇄ Le quadrillage cutané est accentué
 
@@ -16805,7 +16977,7 @@ x Chaque homme de 70 ans est carencé ⇄ Une minorité d’hommes âgés est ca
 @ r61-reed-l-mpr1
 = Médecin de médecine physique et réadaptation : vrai ou faux ? ⇒ Évaluer
 ~ Rôle du médecin de rééducation : vrai ou faux ?
-~ MPR : vrai ou faux ?
+~ Le médecin de MPR : vrai ou faux ?
 x Il pose les plâtres de routine ⇄ Il prescrit l’appareillage
 x Il exerce le massage quotidien ⇄ Il évalue les incapacités
 
@@ -16888,8 +17060,8 @@ x L’explication au patient est nuisible ⇄ L’explication au patient aide
 
 @ r61-phan-l-neg1
 = Négligence spatiale unilatérale : vrai ou faux ? ⇒ Évaluer
-~ Ignorer la moitié gauche du monde : vrai ou faux ?
-~ Héminégligence : vrai ou faux ?
+~ Négligence de la moitié gauche du monde : vrai ou faux ?
+~ L’héminégligence : vrai ou faux ?
 x Le patient en a conscience ⇄ Le patient en a peu conscience
 x Elle équivaut à une hémianopsie ⇄ Elle se distingue d’une hémianopsie
 
@@ -16909,7 +17081,7 @@ x Percer les boutons aide ⇄ Percer les boutons laisse des cicatrices
 
 @ r61-sedx-i-rec3
 = Équipe mobile de soins palliatifs : vrai ou faux ? ⇒ Vrai/Faux
-~ EMSP : vrai ou faux ?
+~ Une équipe mobile palliative à l’hôpital : vrai ou faux ?
 ~ Soins palliatifs à l’hôpital, l’équipe qui se déplace : vrai ou faux ?
 + Elle conseille le service ⇄ Elle dispose de ses propres lits
 + Elle intervient à la demande ⇄ Elle intervient sur décision du juge
@@ -16937,7 +17109,7 @@ x Le pic de masse osseuse est à 45 ans ⇄ Le pic de masse osseuse est vers 20-
 
 @ r61-arth-t-cdr1
 = Coxarthrose destructrice rapide : vrai ou faux ? ⇒ Évaluer
-~ Hanche détruite en quelques mois : vrai ou faux ?
+~ Coxarthrose qui détruit la hanche en quelques mois : vrai ou faux ?
 ~ Arthrose de hanche à marche rapide : vrai ou faux ?
 x La CRP est très élevée ⇄ La CRP est normale ou peu élevée
 x Elle touche l’homme de 30 ans ⇄ Elle touche la femme âgée
@@ -16952,7 +17124,7 @@ x La face d’extension des coudes est touchée ⇄ Les sillons nasogéniens son
 @ r61-depa-i-apa2
 = APA : vrai ou faux ? ⇒ Vrai/Faux
 ~ Aide à l’autonomie après 60 ans : vrai ou faux ?
-~ Payer l’aide à domicile d’un aîné : vrai ou faux ?
+~ L’APA, financer l’aide à domicile d’un aîné : vrai ou faux ?
 + Elle concerne les GIR 1 à 4 ⇄ Elle concerne les GIR 5 et 6
 + Une participation dépend des revenus ⇄ Une récupération sur succession existe
 
@@ -16966,7 +17138,7 @@ x Il traite la voix par chirurgie ⇄ Il rééduque la déglutition
 @ r61-erd-i-ebv2
 = Rash à l’amoxicilline sous EBV : vrai ou faux ? ⇒ Vrai/Faux
 ~ Éruption d’une angine traitée par amoxicilline : vrai ou faux ?
-~ MNI et antibiotique : vrai ou faux ?
+~ Éruption, MNI et antibiotique : vrai ou faux ?
 + Elle est maculopapuleuse ⇄ Elle est vésiculeuse
 + Un test cutané tranche ⇄ Une biopsie tranche
 
@@ -17078,14 +17250,14 @@ x La pilule la retarde ⇄ La pilule est sans effet sur l’âge
 @ r61-hpsy-a-def2
 = Handicap psychique : vrai ou faux ? ⇒ Évaluer
 ~ Handicap lié à une maladie mentale : vrai ou faux ?
-~ Schizophrénie et vie quotidienne : vrai ou faux ?
+~ Le handicap psychique dans la vie quotidienne : vrai ou faux ?
 x Il équivaut au handicap mental ⇄ Il se distingue du handicap mental
 x Il est visible au premier regard ⇄ Il est souvent invisible
 
 @ r61-mvta-c-dys2
 = Dyskinésies tardives aux neuroleptiques : vrai ou faux ? ⇒ Vrai/Faux
 ~ Mouvements de la bouche sous neuroleptique : vrai ou faux ?
-~ Mâchonnements après des années d’halopéridol : vrai ou faux ?
+~ Dyskinésies après des années d’halopéridol : vrai ou faux ?
 x Un anticholinergique les corrige ⇄ Un anticholinergique les aggrave
 x Elles surviennent au premier jour ⇄ Elles surviennent après des mois
 
@@ -17175,7 +17347,7 @@ x La RQTH est donnée par la CPAM ⇄ La RQTH est donnée par la CDAPH
 
 @ r61-reed-a-arr3
 = Arrêt de la rééducation : vrai ou faux ? ⇒ Évaluer
-~ Quand cesser les séances de kiné ? Vrai ou faux ?
+~ La rééducation, quand cesser ? Vrai ou faux ?
 ~ Finir une rééducation : vrai ou faux ?
 x Elle dure à vie ⇄ Des objectifs atteints y mettent fin
 x Un bilan final est inutile ⇄ Un bilan final est rédigé
@@ -17203,8 +17375,8 @@ x Le gène est sur le chromosome 21 ⇄ Le gène est sur le chromosome 4
 
 @ r61-hpsy-a-reh1
 = Réhabilitation psychosociale : vrai ou faux ? ⇒ Évaluer
-~ Rétablissement en psychiatrie : vrai ou faux ?
-~ Vivre avec une schizophrénie : vrai ou faux ?
+~ Réhabilitation et rétablissement en psychiatrie : vrai ou faux ?
+~ La réhabilitation d’une personne schizophrène : vrai ou faux ?
 x Elle attend la guérison ⇄ Elle débute tôt
 x Elle se limite au médicament ⇄ Elle inclut logement et emploi
 
@@ -17217,8 +17389,8 @@ x La soif augmente ⇄ La soif diminue
 
 @ r61-hgio-c-mav1
 = Malformation artério-veineuse cutanée : vrai ou faux ? ⇒ Vrai/Faux
-~ MAV de la peau : vrai ou faux ?
-~ Masse chaude, battante et soufflante : vrai ou faux ?
+~ La MAV, malformation de la peau : vrai ou faux ?
+~ Malformation chaude, battante et soufflante : vrai ou faux ?
 x Elle régresse à la puberté ⇄ Elle s’aggrave à la puberté
 x Elle est froide ⇄ Elle est chaude et pulsatile
 
@@ -19724,3 +19896,98 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = SAHOS avec somnolence chez un chauffeur routier : vrai ou faux ? ⇒ Conduite incompatible jusqu’au traitement efficace ; avis d’un médecin agréé
 ~ Apnées et conduite professionnelle : vrai ou faux ?
 ~ Chauffeur qui s’endort au volant : vrai ou faux ?
+
+@ r61-ang-epid
+= Vrai ou faux sur l’épidémiologie des angines ⇒ Surtout virales ; streptocoque A fréquent de 5 à 15 ans
+~ Angines : quels germes, quel âge ? Vrai ou faux ?
+~ Fréquence des angines virales et streptococciques : vrai ou faux ?
+
+@ edn-128-hanche
+= Épidémiologie des fractures ostéoporotiques : vrai ou faux ? ⇒ Environ 400 000 par an en France ; mortalité d’environ 20 % à un an après fracture de hanche
+~ Fractures par fragilité osseuse en France : vrai ou faux ?
+~ Ostéoporose fracturaire : fréquence et gravité : vrai ou faux ?
+
+@ r61-tme-b-spc1
+= Syndrome post-chute : vrai ou faux ? ⇒ Vrai/Faux
+~ Un syndrome post-chute après 80 ans : vrai ou faux ?
+~ Le syndrome d’un aîné qui n’ose plus marcher : vrai ou faux ?
+
+@ r61-vieil-i-def1
+= Vieillissement : vrai ou faux ? ⇒ Vrai/Faux
+~ Le vieillissement normal, définition : vrai ou faux ?
+~ Vieillir sans maladie : vrai ou faux ?
+
+@ r61-somm-sjsr-ttt
+= Syndrome des jambes sans repos : vrai ou faux ? ⇒ Supplémenter si ferritine < 75 µg/L ; agonistes dopaminergiques ou gabapentinoïdes
+~ Impatiences des jambes le soir, le traitement : vrai ou faux ?
+~ Jambes sans repos : fer et médicaments : vrai ou faux ?
+
+@ r61-dvul-b-def1
+= Douleur de la personne non communicante : vrai ou faux ? ⇒ Vrai/Faux
+~ Reconnaître la douleur sans la parole : vrai ou faux ?
+~ Douleur d’un patient qui ne communique pas : vrai ou faux ?
+
+@ r61-marc-fonctionnel
+= Trouble neurologique fonctionnel de la marche : vrai ou faux ? ⇒ Diagnostic sur signes positifs
+~ Le trouble fonctionnel de la marche : vrai ou faux ?
+~ Trouble de la marche sans lésion, positif à l’examen : vrai ou faux ?
+
+@ edn-145-11-v58
+= Vrai ou faux sur les centres nationaux de référence ? ⇒ Laboratoires experts nommés par le ministère
+~ CNR, à quoi servent-ils ? Vrai ou faux ?
+~ Les centres nationaux de référence, missions : vrai ou faux ?
+
+@ r61-prur-mecanismes
+= Mécanismes du prurit : vrai ou faux ? ⇒ Histamine en cause surtout dans l’urticaire
+~ Pourquoi ça gratte ? Vrai ou faux ?
+~ Physiologie du prurit : vrai ou faux ?
+
+@ r61-dlr-epidemio
+= Épidémiologie de la douleur : vrai ou faux ? ⇒ Douleur chronique : environ 30 % des adultes
+~ Fréquence de la douleur en France : vrai ou faux ?
+~ Douleur aiguë et chronique en chiffres : vrai ou faux ?
+
+@ r61-somm-sas-epid
+= Épidémiologie du SAHOS : vrai ou faux ? ⇒ Fréquent, sous-diagnostiqué, augmente avec l’âge et l’obésité
+~ Le SAHOS : qui en souffre ? Vrai ou faux ?
+~ Le SAHOS, fréquence et terrain : vrai ou faux ?
+
+@ r61-arth-physio
+= Physiopathologie de l’arthrose : vrai ou faux ? ⇒ Déséquilibre synthèse-dégradation du cartilage, métalloprotéases, cytokines, contraintes mécaniques
+~ Cartilage et arthrose, les mécanismes : vrai ou faux ?
+~ Comment naît une arthrose ? Vrai ou faux ?
+
+@ r61-mvta-o-tic1
+= Tics : vrai ou faux ? ⇒ Évaluer
+~ Tics de l’enfant, les caractères : vrai ou faux ?
+~ Reconnaître un tic : vrai ou faux ?
+
+@ r61-vieil-sociologie
+= Vrai ou faux sur les aspects sociologiques du vieillissement ? ⇒ La vieillesse est aussi une construction sociale
+~ Vieillir en société : vrai ou faux ?
+~ Vieillesse et représentations sociales : vrai ou faux ?
+
+@ r61-phan-loi
+= Vrai ou faux sur la loi du 11 février 2005 ? ⇒ Création des MDPH
+~ La loi handicap de 2005 : vrai ou faux ?
+~ La loi de 2005, MDPH et droits : vrai ou faux ?
+
+@ r61-reed-entretien
+= Vrai ou faux sur la rééducation d’entretien ? ⇒ Maintenir les acquis dans une affection évolutive
+~ La rééducation d’entretien, ses buts : vrai ou faux ?
+~ Kinésithérapie d’entretien, pour qui ? Vrai ou faux ?
+
+@ r61-phan-conduite
+= Vrai ou faux sur la conduite automobile après une atteinte handicapante ? ⇒ Avis du médecin agréé par la préfecture
+~ Handicap et permis de conduire : vrai ou faux ?
+~ Conduire avec un handicap : vrai ou faux ?
+
+@ r61-tme-epidemio
+= Épidémiologie des chutes du sujet âgé : vrai ou faux ? ⇒ Un tiers des plus de 65 ans chute chaque année
+~ Chutes après 65 ans, les chiffres : vrai ou faux ?
+~ Chute du sujet âgé, fréquence et gravité : vrai ou faux ?
+
+@ r61-phan-logement
+= Vrai ou faux sur l’adaptation du logement d’une personne handicapée ? ⇒ Visite à domicile par un ergothérapeute
+~ Aménager un domicile en cas de handicap : vrai ou faux ?
+~ Ergothérapeute, PCH et logement : vrai ou faux ?

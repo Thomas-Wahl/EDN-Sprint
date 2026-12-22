@@ -266,6 +266,8 @@ x Un strabisme à 1 an est normal ⇄ Un strabisme à 1 an justifie un bilan
 ~ Pourquoi un œil devient-il paresseux ? Vrai ou faux ?
 + Un strabisme peut en être la cause ⇄ Un strabisme protège l’œil dévié
 x Une lunette suffit à la guérir après 15 ans ⇄ Le traitement est surtout efficace dans l’enfance
+~ Amblyopie, les causes et l’occlusion : vrai ou faux ?
+~ Œil amblyope, pourquoi et que faire ? Vrai ou faux ?
 
 @ r61-strab-v-cause
 = Ésotropie apparue vers {2-3} ans, corrigée par les lunettes : type ? ⇒ Strabisme accommodatif
@@ -284,6 +286,8 @@ x Une lunette suffit à la guérir après 15 ans ⇄ Le traitement est surtout e
 ~ Bébé louche-t-il vraiment ? Vrai ou faux ?
 + Un nez large peut faire croire à un strabisme ⇄ Un nez large provoque un strabisme
 x Loucher par moments à 1 mois est grave ⇄ Loucher par moments à 1 mois est fréquent
+~ Reflets cornéens et strabisme du bébé : vrai ou faux ?
+~ Dépister un strabisme avant 1 an : vrai ou faux ?
 
 @ r61-strab-v-lueur
 = Lueur pupillaire blanche chez un enfant strabique : diagnostic à éliminer ? ⇒ Rétinoblastome
@@ -349,6 +353,8 @@ x Loucher par moments à 1 mois est grave ⇄ Loucher par moments à 1 mois est 
 ~ Œil qui louche et cerveau : vrai ou faux ?
 + Cacher le bon œil fait travailler l’autre ⇄ Il faut cacher l’œil faible pour le reposer
 x L’amblyopie se traite mieux à l’adolescence ⇄ L’amblyopie se traite mieux avant 6 ans
+~ Strabisme de l’enfant et vision : vrai ou faux ?
+~ Amblyopie d’un œil dévié : vrai ou faux ?
 
 @ r61-strab-x-dp3
 = Strabisme récent de l’enfant : examen recherchant une cause organique ? ⇒ Fond d’œil
@@ -625,6 +631,8 @@ x L’amblyopie se traite mieux à l’adolescence ⇄ L’amblyopie se traite m
 ~ Combien un enfant grandit-il ? Vrai ou faux ?
 + Un pic de croissance survient à la puberté ⇄ La croissance ralentit à la puberté
 x Un enfant double sa taille de naissance à 1 an ⇄ Un enfant double sa taille de naissance vers 4 ans
+~ Vitesse de croissance selon l’âge : vrai ou faux ?
+~ Taille de l’enfant, les repères : vrai ou faux ?
 
 @ r61-rcsp-w-diag1
 = Petite taille : seuil en déviations standard ? ⇒ < −2 DS
@@ -655,6 +663,8 @@ x Un enfant double sa taille de naissance à 1 an ⇄ Un enfant double sa taille
 ~ Enfant trop petit : comment l’affirmer ? Vrai ou faux ?
 + Une taille sous −2 DS est anormale ⇄ Seule une taille sous −5 DS est anormale
 x L’âge osseux se lit sur la radio du genou droit ⇄ L’âge osseux se lit sur la main gauche
+~ Lire une courbe de taille : vrai ou faux ?
+~ Retard statural, les critères : vrai ou faux ?
 
 @ r61-rcsp-x-dg2
 = Range chaque cause selon la cinétique poids-taille habituelle. ⇒ Maladie cœliaque
@@ -923,6 +933,8 @@ x L’âge osseux se lit sur la radio du genou droit ⇄ L’âge osseux se lit 
 ~ Hanche infectée d’un enfant : vrai ou faux ?
 + La ponction confirme le diagnostic ⇄ La ponction est dangereuse et inutile
 x On attend 48 heures avant d’agir ⇄ C’est une urgence chirurgicale
+~ Coxite septique pédiatrique : vrai ou faux ?
+~ Hanche fébrile de l’enfant, arthrite ou non ? Vrai ou faux ?
 
 @ r61-boit-w-arbre
 = Adolescent obèse, boiterie, rotation externe à la flexion de hanche : diagnostic ? ⇒ Épiphysiolyse fémorale supérieure
@@ -1427,6 +1439,8 @@ x Jouer à le faire sauter sur les genoux suffit ⇄ Le jeu habituel ne provoque
 ~ Bébé secoué : que voit-on ou non ? Vrai ou faux ?
 + Un fond d’œil est fait sans tarder ⇄ Le fond d’œil est inutile
 x Un saignement au fond d’œil est banal à cet âge ⇄ Un saignement au fond d’œil est très suspect
+~ Secouement, les lésions : vrai ou faux ?
+~ HSD et rétine du nourrisson secoué : vrai ou faux ?
 
 @ r61-bbs-w-def
 = Mécanisme lésionnel du syndrome du bébé secoué ? ⇒ Secouement violent de la tête
@@ -1451,6 +1465,8 @@ x Un saignement au fond d’œil est banal à cet âge ⇄ Un saignement au fond
 ~ Bilan d’un bébé secoué : vrai ou faux ?
 + Le scanner cérébral se fait en urgence ⇄ Le scanner cérébral peut attendre une semaine
 x Les hémorragies sont souvent d’un seul côté ⇄ Les hémorragies sont souvent des deux côtés
+~ Bébé secoué, les signes associés : vrai ou faux ?
+~ Hématome sous-dural du nourrisson secoué : vrai ou faux ?
 
 @ r61-bbs-w-imag
 = Suspicion de bébé secoué : imagerie cérébrale de première intention en urgence ? ⇒ Scanner cérébral sans injection
@@ -1475,6 +1491,8 @@ x Les hémorragies sont souvent d’un seul côté ⇄ Les hémorragies sont sou
 ~ Bleus d’un enfant : jeu ou coups ? Vrai ou faux ?
 + Un bleu en forme de main est suspect ⇄ Un bleu en forme de main est banal
 x La couleur date un bleu au jour près ⇄ La couleur ne date pas un bleu avec précision
+~ Ecchymoses d’un enfant, lesquelles inquiètent ? Vrai ou faux ?
+~ Une ecchymose chez un nourrisson : vrai ou faux ?
 
 @ r61-hospitalisation
 = Suspicion de maltraitance d’un nourrisson : quelle mesure immédiate de protection ? ⇒ Hospitalisation
@@ -1735,6 +1753,8 @@ x La couleur date un bleu au jour près ⇄ La couleur ne date pas un bleu avec 
 ~ Écrire pour un enfant frappé : vrai ou faux ?
 + Les lésions sont décrites avec leur taille ⇄ Les lésions sont résumées en un mot
 x Garder un double est interdit ⇄ Un double est gardé dans le dossier
+~ Certificat d’un mineur frappé, la rédaction : vrai ou faux ?
+~ Enfant victime, que doit écrire le médecin ? Vrai ou faux ?
 
 @ r61-mal-v-crip
 = Associe chaque démarche à sa définition. ⇒ Signalement : procureur ; IP : CRIP
@@ -1752,6 +1772,8 @@ x Garder un double est interdit ⇄ Un double est gardé dans le dossier
 ~ Écouter un enfant peut-être battu : vrai ou faux ?
 + L’enfant est vu seul un moment ⇄ L’enfant est vu avec ses parents du début à la fin
 x On promet à l’enfant de garder le secret ⇄ On explique à l’enfant qu’il faudra en parler
+~ Parler avec un enfant victime : vrai ou faux ?
+~ Recueillir la parole d’un mineur : vrai ou faux ?
 
 @ r61-mal-v-lesions-cut
 = Lésions cutanées évocatrices de violences chez l’enfant ? ⇒ Ecchymoses du pavillon de l’oreille ; Brûlure circulaire de 8 mm ; Trace de morsure ; Ecchymose chez un nourrisson de 3 mois
@@ -1774,12 +1796,16 @@ x On promet à l’enfant de garder le secret ⇄ On explique à l’enfant qu�
 ~ Que fait la PMI ? Vrai ou faux ?
 + Ses consultations sont gratuites ⇄ Ses consultations sont payantes
 x Elle ne voit pas les femmes enceintes ⇄ Elle suit aussi des femmes enceintes
+~ La PMI, missions et âge : vrai ou faux ?
+~ PMI et protection de l’enfance : vrai ou faux ?
 
 @ r61-mal-v-reconnaitre
 = Enfant vu aux urgences pour une lésion : éléments d’alerte de maltraitance ? ⇒ Discordance entre récit et lésions
 ~ Enfant blessé aux urgences : quels détails inquiètent ? Vrai ou faux ?
 + Une lésion inexpliquée avant la marche inquiète ⇄ Des bleus sont banals avant la marche
 x Le carnet de santé n’apporte rien ⇄ Le carnet de santé se lit avec attention
+~ Repérer une maltraitance aux urgences : vrai ou faux ?
+~ Lésion de l’enfant, les signes d’alerte : vrai ou faux ?
 
 @ r61-mal-w-abus
 = Abus sexuel révélé 2 mois après chez un enfant : examen génital habituel ? ⇒ Normal
@@ -1792,6 +1818,8 @@ x Le carnet de santé n’apporte rien ⇄ Le carnet de santé se lit avec atten
 ~ Enfant peut-être battu à l’hôpital : que faire ? Vrai ou faux ?
 + Une hospitalisation peut le protéger ⇄ Un retour à la maison est imposé
 x Un seul médecin gère tout ⇄ La décision se prend à plusieurs
+~ Bilan d’une maltraitance physique : vrai ou faux ?
+~ Hospitaliser un enfant suspect de maltraitance : vrai ou faux ?
 
 @ r61-mal-w-brul
 = Brûlure en chaussette des deux pieds, limites nettes, sans éclaboussures : mécanisme ? ⇒ Immersion forcée
@@ -1804,6 +1832,8 @@ x Un seul médecin gère tout ⇄ La décision se prend à plusieurs
 ~ Chercher des preuves de maltraitance : vrai ou faux ?
 + Les explications des parents sont comparées ⇄ Une seule version suffit
 x Les dents et la bouche ne s’examinent pas ⇄ La bouche s’examine aussi
+~ Carnet de santé, antécédents et maltraitance : vrai ou faux ?
+~ Reconstituer l’histoire d’un enfant maltraité : vrai ou faux ?
 
 @ r61-mal-w-cert
 = Certificat pour enfant victime de violences : ce qu’on ne doit pas écrire ? ⇒ Le nom de l’auteur présumé
@@ -1816,6 +1846,8 @@ x Les dents et la bouche ne s’examinent pas ⇄ La bouche s’examine aussi
 ~ Repérer un enfant battu : vrai ou faux ?
 + Des bleus sur les joues ou le dos alertent ⇄ Seuls les bleus des genoux alertent
 x Un enfant battu se plaint en général ⇄ Un enfant battu peut se taire
+~ Comportement et lésions d’un enfant maltraité : vrai ou faux ?
+~ Suspecter des mauvais traitements : vrai ou faux ?
 
 @ r61-mal-w-crip
 = Qui recueille et évalue les informations préoccupantes ? ⇒ CRIP
@@ -1927,6 +1959,8 @@ x Un enfant battu se plaint en général ⇄ Un enfant battu peut se taire
 ~ Alerter pour un enfant battu : vrai ou faux ?
 + Le doute suffit pour alerter ⇄ Il faut des preuves pour alerter
 x Les parents doivent donner leur accord ⇄ L’accord des parents n’est pas exigé
+~ Signaler un enfant maltraité : vrai ou faux ?
+~ Médecin et signalement, protections et aides : vrai ou faux ?
 
 @ r61-mal-z2-silv1
 = Syndrome de Silverman : lésions radiologiques ? ⇒ Décollements périostés ; Arrachements métaphysaires ; Fractures de côtes postérieures
@@ -1935,7 +1969,7 @@ x Les parents doivent donner leur accord ⇄ L’accord des parents n’est pas 
 
 @ r61-mal2-abus-sexuel
 = Abus sexuel chez l’enfant : vrai ou faux ? ⇒ Révélation, comportement sexualisé, IST, grossesse ; examen souvent normal
-~ Enfant peut-être abusé : vrai ou faux ?
+~ Paroles d’un enfant peut-être abusé : vrai ou faux ?
 + Ses paroles sont notées telles quelles ⇄ Ses paroles sont résumées par le médecin
 x Un enfant qui se rétracte a menti ⇄ Une rétractation ne prouve pas un mensonge
 ~ Violences sexuelles sur mineur : vrai ou faux ?
@@ -1955,8 +1989,8 @@ x Un enfant qui se rétracte a menti ⇄ Une rétractation ne prouve pas un mens
 
 @ r61-mal2-opp
 = Ordonnance de placement provisoire : vrai ou faux ? ⇒ Décision judiciaire urgente confiant l’enfant à un tiers
-~ OPP : que sais-tu ?
-~ Décision de placer en urgence un enfant en danger : vrai ou faux ?
+~ L’OPP : que sais-tu ?
+~ Une OPP pour un enfant en danger : vrai ou faux ?
 + Elle permet de garder l’enfant à l’hôpital ⇄ Elle retire l’autorité parentale
 
 @ r61-mal2-pmi
@@ -2035,6 +2069,8 @@ x Un enfant qui se rétracte a menti ⇄ Une rétractation ne prouve pas un mens
 ~ Protéger un enfant en danger : vrai ou faux ?
 + Le procureur est saisi si le danger est grave ⇄ Le maire est saisi si le danger est grave
 x Le secret médical interdit de signaler ⇄ La loi délie du secret pour signaler
+~ Information préoccupante et signalement : vrai ou faux ?
+~ Mineur en danger, les obligations du médecin : vrai ou faux ?
 
 @ r61-malt-m-tdm1
 = Nourrisson, HSD bilatéral et interhémisphérique sans traumatisme rapporté : évoquer ? ⇒ Bébé secoué
@@ -2080,7 +2116,7 @@ x Le secret médical interdit de signaler ⇄ La loi délie du secret pour signa
 @ r61-silv-s-def2
 = Syndrome de Silverman : vrai ou faux ? ⇒ Fractures d’âges différents, violences répétées
 ~ Silverman : que sais-tu de ce syndrome ?
-~ Tableau radiologique de l’enfant battu : vrai ou faux ?
+~ Le tableau radiologique de Silverman : vrai ou faux ?
 + Des arrachements métaphysaires sont évocateurs ⇄ Une fracture en cheveu du tibia est la plus évocatrice
 
 @ r61-silv-v-conduite
@@ -2105,6 +2141,8 @@ x Le secret médical interdit de signaler ⇄ La loi délie du secret pour signa
 ~ Radiographies du nourrisson maltraité : vrai ou faux ?
 + Des arrachements métaphysaires sont évocateurs ⇄ Des arrachements métaphysaires sont banals
 x Un cliché du seul membre douloureux suffit ⇄ Un bilan du squelette entier est nécessaire
+~ Bilan radiologique d’un nourrisson maltraité : vrai ou faux ?
+~ Fractures et cals d’âges différents : vrai ou faux ?
 
 @ r61-silv-w-age
 = Fracture de jambe chez un nourrisson qui ne marche pas : orientation ? ⇒ Maltraitance jusqu’à preuve du contraire
@@ -2864,6 +2902,8 @@ x Une fracture avant l’âge de la marche est banale ⇄ Une fracture avant l�
 ~ Soigner sans trahir le secret d’un sans-abri : vrai ou faux ?
 + La police n’a pas accès à son dossier ⇄ La police lit son dossier sur demande
 x Son nom peut être donné à un centre d’hébergement ⇄ Son nom ne se donne pas sans son accord
+~ Secret médical et patient précaire : vrai ou faux ?
+~ Obligations envers une personne précaire : vrai ou faux ?
 
 @ r61-prc-j-pass1
 = Personne sans abri avec troubles psychiques, hors de tout soin : dispositif ? ⇒ Équipe mobile psychiatrie-précarité
@@ -2928,6 +2968,8 @@ x Son nom peut être donné à un centre d’hébergement ⇄ Son nom ne se donn
 ~ La précarité vue par Wresinski : vrai ou faux ?
 + Elle est l’absence d’une ou plusieurs sécurités ⇄ Elle se réduit au manque d’argent
 x Elle mène vite à la grande pauvreté ⇄ Elle ne mène à la pauvreté que si elle dure et s’étend
+~ Définition de la précarité : vrai ou faux ?
+~ Précarité, comment y entre-t-on ? Vrai ou faux ?
 
 @ r61-prc-obligation
 = Vrai ou faux : devoirs du médecin envers une personne précaire ⇒ Soigner sans discrimination
@@ -3039,6 +3081,8 @@ x Elle mène vite à la grande pauvreté ⇄ Elle ne mène à la pauvreté que s
 ~ EPICES : que mesure ce score ? Vrai ou faux ?
 + Plus le score est haut, plus la précarité est forte ⇄ Plus le score est bas, plus la précarité est forte
 x Il demande le montant du salaire ⇄ Il explore aussi les loisirs et les liens sociaux
+~ Le score EPICES, contenu et cotation : vrai ou faux ?
+~ Un score de précarité, EPICES : vrai ou faux ?
 
 @ r61-prc-q-rep2
 = Patient précaire : signe d’alerte fréquent à repérer en consultation ? ⇒ Renoncement aux soins
@@ -3158,6 +3202,8 @@ x La C2S impose une avance de frais ⇄ La C2S dispense d’avancer les frais
 ~ Santé des plus précaires : vrai ou faux ?
 + Ils consultent souvent plus tard ⇄ Ils consultent plus tôt que les autres
 x Le tabac les touche moins ⇄ Le tabac les touche davantage
+~ Inégalités sociales et santé : vrai ou faux ?
+~ EPICES et risques liés à la précarité : vrai ou faux ?
 
 @ r61-prc-v-dispositifs
 = Personne sans abri, malade, ne nécessitant pas d’hospitalisation mais des soins. Structure ? ⇒ LHSS
@@ -3180,6 +3226,8 @@ x Le tabac les touche moins ⇄ Le tabac les touche davantage
 ~ De quoi souffrent les plus pauvres ? Vrai ou faux ?
 + Les troubles psychiques sont plus fréquents ⇄ Les troubles psychiques sont plus rares
 x L’espérance de vie à la rue est la même qu’ailleurs ⇄ L’espérance de vie à la rue est très réduite
+~ Précarité et maladies : vrai ou faux ?
+~ Santé des personnes en précarité : vrai ou faux ?
 
 @ r61-prc-v-pluripro
 = Prise en charge d’une personne précaire : vrai ou faux ? ⇒ Coordination médico-sociale indispensable
@@ -3221,6 +3269,8 @@ x L’espérance de vie à la rue est la même qu’ailleurs ⇄ L’espérance 
 ~ Pauvre, précaire, exclu : vrai ou faux ?
 + On peut travailler et être pauvre ⇄ Avoir un emploi exclut la pauvreté
 x La précarité est irréversible ⇄ On peut sortir de la précarité
+~ Seuil de pauvreté, précarité et exclusion : vrai ou faux ?
+~ Trois mots de l’inégalité sociale : vrai ou faux ?
 
 @ r61-prc-w-epices
 = Score EPICES : seuil définissant une situation de précarité ? ⇒ 30
@@ -3268,6 +3318,8 @@ x La précarité est irréversible ⇄ On peut sortir de la précarité
 ~ Qui peut devenir précaire ? Vrai ou faux ?
 + Un divorce peut y conduire ⇄ Un divorce n’y change rien
 x Un salarié ne peut pas être précaire ⇄ Un salarié peut être précaire
+~ Entrer et sortir de la précarité : vrai ou faux ?
+~ Précarité, les situations à risque : vrai ou faux ?
 
 @ r61-prc-z-gr1
 = Recours aux soins gratuits : vrai ou faux ? ⇒ Vrai
@@ -3701,6 +3753,8 @@ x La plupart débutent avant 10 ans ⇄ La plupart débutent entre 15 et 35 ans
 ~ Schizophrénie : combien de temps pour l’affirmer ? Vrai ou faux ?
 + Avant 6 mois, le DSM-5 parle de trouble schizophréniforme ⇄ Avant 6 mois, le DSM-5 parle déjà de schizophrénie
 x Une journée de délire suffit ⇄ Une journée de délire ne suffit pas
+~ Durée des troubles et diagnostic de schizophrénie : vrai ou faux ?
+~ DSM-5 et CIM-11 devant une schizophrénie : vrai ou faux ?
 
 @ r61-scz-defs
 = Associe chaque terme à sa définition ⇒ Hallucination : perception sans objet
@@ -3779,6 +3833,8 @@ x Une journée de délire suffit ⇄ Une journée de délire ne suffit pas
 ~ Traiter un premier épisode psychotique : vrai ou faux ?
 + Un antipsychotique atypique est choisi d’abord ⇄ Un antipsychotique classique est choisi d’abord
 x On arrête dès que les voix cessent ⇄ Le traitement se poursuit au moins un an
+~ Débuter un antipsychotique : vrai ou faux ?
+~ Premier épisode psychotique, le traitement : vrai ou faux ?
 
 @ r61-scz-h3-neg2
 = Symptôme négatif et définition : appariez. ⇒ Appariement
@@ -3972,6 +4028,8 @@ x On arrête dès que les voix cessent ⇄ Le traitement se poursuit au moins un
 ~ Schizophrénie qui flambe : que donner ? Vrai ou faux ?
 + Poids, glycémie et lipides sont surveillés ⇄ Le suivi se limite au poids
 x Deux antipsychotiques valent mieux qu’un ⇄ Un seul antipsychotique est donné d’abord
+~ Épisode aigu de schizophrénie, les médicaments : vrai ou faux ?
+~ Antipsychotiques en phase aiguë : vrai ou faux ?
 
 @ r61-scz-v-debut
 = Jeune adulte : repli, chute scolaire, bizarreries progressives sur des mois. Mode de début ? ⇒ Insidieux
@@ -3989,6 +4047,8 @@ x Deux antipsychotiques valent mieux qu’un ⇄ Un seul antipsychotique est don
 ~ Illusion, hallucination, délire : vrai ou faux ?
 + Une hallucination est une perception sans objet ⇄ Une hallucination déforme un objet réel
 x Une idée obsédante est vécue comme étrangère à soi ⇄ Une idée obsédante est reconnue comme venant de soi
+~ Vocabulaire de la psychose : vrai ou faux ?
+~ Trouble de la perception ou de la croyance ? Vrai ou faux ?
 
 @ r61-scz-v-delire-analyse
 = Associe chaque axe d’analyse d’un délire à un exemple. ⇒ Thème : persécution ; mécanisme : hallucination
@@ -4034,6 +4094,8 @@ x Une idée obsédante est vécue comme étrangère à soi ⇄ Une idée obséda
 ~ Entrée dans la schizophrénie : vrai ou faux ?
 + Des signes discrets précèdent souvent les premiers délires ⇄ Les premiers délires surgissent en général sans signe avant-coureur
 x Le début est plus précoce chez la femme ⇄ Le début est plus précoce chez l’homme
+~ Schizophrénie, l’âge et le mode de début : vrai ou faux ?
+~ Débuts d’une schizophrénie : vrai ou faux ?
 
 @ r61-scz-w-delire-theme
 = Délire : « on m’espionne, on veut m’empoisonner ». Thème ? ⇒ Persécution
@@ -4352,6 +4414,8 @@ x Ils traitent l’accès maniaque ⇄ Ils sont arrêtés en cas d’accès mani
 ~ Un épisode d’hypomanie : vrai ou faux ?
 + L’entourage remarque le changement ⇄ Personne ne remarque le changement
 x Le retentissement est majeur ⇄ Le retentissement reste limité
+~ L’épisode hypomaniaque, durée et critères : vrai ou faux ?
+~ Hypomanie ou manie : vrai ou faux ?
 
 @ r61-bip-k3-hypo1
 = Épisode hypomaniaque : vrai ou faux ? ⇒ Vrai/Faux
@@ -4453,6 +4517,8 @@ x Le retentissement est majeur ⇄ Le retentissement reste limité
 ~ Critères DSM-5 d’un épisode dépressif caractérisé : vrai ou faux ?
 + Tristesse ou anhédonie est obligatoire ⇄ Une insomnie est obligatoire
 x Un deuil exclut le diagnostic ⇄ Un deuil n’exclut pas le diagnostic
+~ Diagnostic d’un épisode dépressif : vrai ou faux ?
+~ Critères d’un EDC : vrai ou faux ?
 
 @ r61-bip-t-def1
 = Trouble bipolaire : type ? ⇒ Appariement
@@ -4474,6 +4540,8 @@ x Un deuil exclut le diagnostic ⇄ Un deuil n’exclut pas le diagnostic
 ~ Dépression chez un bipolaire : vrai ou faux ?
 + Un antidépresseur seul peut faire virer l’humeur ⇄ Un antidépresseur seul est le bon traitement
 x Le risque de suicide y est faible ⇄ Le risque de suicide y est élevé
+~ L’épisode dépressif bipolaire, les critères : vrai ou faux ?
+~ Un épisode dépressif, unipolaire ou bipolaire ? Vrai ou faux ?
 
 @ r61-bip-v-duree
 = Durée minimale d’un épisode maniaque non hospitalisé selon le DSM-5 ? ⇒ 7 jours
@@ -4486,6 +4554,8 @@ x Le risque de suicide y est faible ⇄ Le risque de suicide y est élevé
 ~ Reconnaître une dépression : vrai ou faux ?
 + Un ralentissement psychomoteur est possible ⇄ Un ralentissement psychomoteur exclut le diagnostic
 x Un appétit augmenté écarte le diagnostic ⇄ L’appétit peut être augmenté
+~ Dépression, les symptômes : vrai ou faux ?
+~ Syndrome dépressif, signes et durée : vrai ou faux ?
 
 @ r61-bip-v-valpro
 = Trouble bipolaire, femme en âge de procréer : thymorégulateur à éviter ? ⇒ Valproate
@@ -4562,6 +4632,8 @@ x Un appétit augmenté écarte le diagnostic ⇄ L’appétit peut être augmen
 ~ Patient en pleine manie : vrai ou faux ?
 + Le patient dort peu sans être fatigué ⇄ Le patient dort beaucoup
 x Il se sait malade et consulte ⇄ Il se croit en pleine forme
+~ Le syndrome maniaque, sémiologie : vrai ou faux ?
+~ Un patient maniaque à l’examen : vrai ou faux ?
 
 @ r61-bip-y-ma2
 = Associez l’épisode à sa caractéristique (DSM-5). ⇒ Hypomanie : ≥ 4 jours, sans altération marquée
@@ -4570,9 +4642,11 @@ x Il se sait malade et consulte ⇄ Il se croit en pleine forme
 
 @ r61-bip-y-ma3
 = Caractéristiques mixtes : vrai ou faux ? ⇒ Vrai
-~ Triste et agité à la fois : vrai ou faux ?
+~ Triste et agité à la fois, les caractéristiques mixtes : vrai ou faux ?
 + Le patient a de l’énergie pour passer à l’acte ⇄ Le patient est trop ralenti pour agir
 x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
+~ Épisode avec caractéristiques mixtes : vrai ou faux ?
+~ Bipolarité, les symptômes mixtes : vrai ou faux ?
 
 @ r61-bip-y-pc1
 = Trouble bipolaire : composantes de la prise en charge ? ⇒ Évaluation du risque suicidaire ; Thymorégulateur au long cours ; Psychoéducation ; Prise en charge des addictions
@@ -6239,6 +6313,8 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 ~ Trouble de l’attention : vrai ou faux ?
 + Les garçons sont plus souvent diagnostiqués ⇄ Les filles sont plus souvent diagnostiquées
 x Une IRM confirme le trouble ⇄ Le trouble se reconnaît à l’entretien
+~ Le TDAH, critères et évolution : vrai ou faux ?
+~ Un TDAH à l’école et à la maison : vrai ou faux ?
 
 @ r61-tnd-v-tsa
 = Enfant de 18 mois : pas de pointage, pas de réponse au prénom. Conduite ? ⇒ Orientation rapide
@@ -6372,11 +6448,13 @@ x Un EEG est nécessaire au diagnostic ⇄ L’EEG n’est pas systématique
 ~ Autisme : vrai ou faux ?
 + Les intérêts restreints font partie des critères ⇄ Les intérêts restreints excluent le diagnostic
 x Un défaut d’éducation parentale en est la cause ⇄ L’éducation parentale n’en est pas la cause
+~ Le TSA, critères et origine : vrai ou faux ?
+~ Autisme : que retenir du TSA ? Vrai ou faux ?
 
 @ r61-tnd-z-tt1
 = Méthylphénidate en France : vrai ou faux ? ⇒ Vrai
 ~ Prescrire du méthylphénidate : quelles règles françaises ?
-~ Traitement du TDAH et loi : que sais-tu ?
+~ Méthylphénidate, TDAH et loi : que sais-tu ?
 + La durée maximale est de 28 jours ⇄ La durée maximale est de 6 mois
 
 @ r61-tnd-z-tt2
@@ -8242,6 +8320,8 @@ x Une benzodiazépine se poursuit au long cours ⇄ Une benzodiazépine est à �
 ~ Lutte contre le tabac : vrai ou faux ?
 + La hausse du prix fait baisser le tabagisme ⇄ La hausse du prix ne change rien au tabagisme
 x Un simple conseil du médecin est inutile ⇄ Un simple conseil du médecin augmente les arrêts
+~ Mesures contre le tabac en France : vrai ou faux ?
+~ Repérer et aider un fumeur : vrai ou faux ?
 
 @ r61-taba-i-aig2
 = Après infarctus : mesure de prévention secondaire la plus efficace chez le fumeur ? ⇒ Arrêt complet du tabac
@@ -8858,6 +8938,8 @@ x Réduire sa consommation est inutile ⇄ Réduire sa consommation peut être u
 ~ L’alcool en France en chiffres : vrai ou faux ?
 + Il est une cause majeure d’hospitalisation ⇄ Il mène rarement à l’hôpital
 x Il ne donne pas de cancer du sein ⇄ Il favorise aussi le cancer du sein
+~ Poids de l’alcool en santé publique : vrai ou faux ?
+~ Alcool en France, décès et consommation : vrai ou faux ?
 
 @ r61-alc-m3-cim1
 = Dépendance (CIM-11) et trouble de l’usage (DSM-5) : vrai ou faux ? ⇒ Vrai/Faux
@@ -8880,6 +8962,8 @@ x Il ne donne pas de cancer du sein ⇄ Il favorise aussi le cancer du sein
 ~ L’entretien motivationnel aide un patient à changer : vrai ou faux ?
 + Le soignant reformule ce que dit le patient ⇄ Le soignant parle, le patient écoute
 x Il fait peur pour convaincre ⇄ L’empathie remplace la menace
+~ Entretien motivationnel et mésusage d’alcool : vrai ou faux ?
+~ L’entretien motivationnel, l’esprit de la méthode : vrai ou faux ?
 
 @ r61-alc-n-rpib1
 = Intervention brève : durée ? ⇒ 5 à 20 minutes
@@ -8965,6 +9049,8 @@ x Il fait peur pour convaincre ⇄ L’empathie remplace la menace
 ~ L’entretien motivationnel et ses techniques : vrai ou faux ?
 + Il valorise les efforts du patient ⇄ Il souligne les échecs du patient
 x Il argumente contre le patient ⇄ Il évite l’argumentation
+~ Conduire un entretien motivationnel : vrai ou faux ?
+~ Outils de l’entretien motivationnel : vrai ou faux ?
 
 @ r61-alc-reperes
 = Nombre maximal de verres standard par semaine pour une consommation à moindre risque ? ⇒ 10 verres
@@ -8998,6 +9084,8 @@ x Il argumente contre le patient ⇄ Il évite l’argumentation
 ~ Soigner un trouble de l’usage d’alcool : vrai ou faux ?
 + Une rechute fait partie du parcours ⇄ Une rechute signe l’échec définitif
 x Le sevrage impose une hospitalisation ⇄ Le sevrage peut se faire en ambulatoire
+~ Alcool, réduire ou arrêter ? Vrai ou faux ?
+~ Alcoolodépendance, les objectifs du traitement : vrai ou faux ?
 
 @ r61-alc-v-cim
 = Critères de dépendance à l’alcool selon la CIM-11 ? ⇒ Perte de contrôle ; Consommation prioritaire malgré les dommages ; Syndrome de sevrage
@@ -9015,6 +9103,8 @@ x Le sevrage impose une hospitalisation ⇄ Le sevrage peut se faire en ambulato
 ~ Alcool et psychiatrie : vrai ou faux ?
 + Un trouble anxieux est souvent associé ⇄ Un trouble anxieux associé est exceptionnel
 x La dépression induite s’aggrave en général après sevrage ⇄ La dépression induite régresse souvent après sevrage
+~ Dépression, suicide et alcool : vrai ou faux ?
+~ Troubles psychiatriques associés à l’alcool : vrai ou faux ?
 
 @ r61-alc-v-compl
 = Associe chaque complication de l’alcool à l’organe atteint. ⇒ Cirrhose : foie ; neuropathie : nerf ; cardiomyopathie : cœur
@@ -9026,6 +9116,8 @@ x La dépression induite s’aggrave en général après sevrage ⇄ La dépress
 ~ CDT, VGM, GGT : vrai ou faux ?
 + Les GGT montent aussi hors de l’alcool ⇄ Les GGT ne montent que chez le buveur
 x La CDT se normalise en 24 heures ⇄ La CDT se normalise en quelques semaines
+~ Biologie de l’alcoolisme chronique : vrai ou faux ?
+~ Interpréter CDT, VGM et GGT : vrai ou faux ?
 
 @ r61-alc-v-motivationnel
 = Entretien motivationnel : attitude à adopter face à l’ambivalence ? ⇒ La faire exprimer
@@ -9106,6 +9198,8 @@ x La CDT se normalise en 24 heures ⇄ La CDT se normalise en quelques semaines
 ~ Faire parler un patient de son envie de changer : vrai ou faux ?
 + Demander la permission avant d’informer est utile ⇄ Informer d’emblée, sans demander, est la règle
 x Le soignant fixe seul l’objectif ⇄ L’objectif se choisit ensemble
+~ Posture de l’entretien motivationnel : vrai ou faux ?
+~ Écoute réflexive et autonomie du patient : vrai ou faux ?
 
 @ r61-alc-w-pec-baclo
 = Maintien de l’abstinence après sevrage : médicament de première intention ? ⇒ Acamprosate ou naltrexone
@@ -9762,6 +9856,8 @@ x Le flumazénil se donne d’emblée devant un coma ⇄ Le flumazénil se rése
 ~ Drogue et maladie psychique ensemble : vrai ou faux ?
 + Le risque de suicide est plus élevé ⇄ Le risque de suicide est plus faible
 x On attend le sevrage pour soigner la dépression ⇄ On soigne la dépression sans attendre
+~ Addiction et trouble psychiatrique associés : vrai ou faux ?
+~ Cannabis, psychose et comorbidités : vrai ou faux ?
 
 @ r61-adrog-m-voi1
 = Associer pratique et voie ⇒ Associer
@@ -10340,6 +10436,8 @@ x On attend le sevrage pour soigner la dépression ⇄ On soigne la dépression 
 ~ Un cristallin qui s’opacifie : que savoir de la cataracte ? Vrai ou faux ?
 + Elle gêne surtout en pleine lumière ⇄ Elle gêne surtout la nuit
 x Elle rend l’œil rouge et douloureux ⇄ Elle laisse l’œil blanc et indolore
+~ La cataracte du sujet âgé, signes et terrain : vrai ou faux ?
+~ Une cataracte, les causes et la vision : vrai ou faux ?
 
 @ r61-vis-j-dmla1
 = DMLA : âge à partir duquel on parle de dégénérescence liée à l’âge ? ⇒ 50 ans
@@ -10476,6 +10574,8 @@ x On attend que le cristallin soit blanc ⇄ On opère quand la gêne le justifi
 ~ Que fait la cataracte à la vision ? Vrai ou faux ?
 + Les corticoïdes peuvent la provoquer ⇄ Les corticoïdes protègent de la cataracte
 x L’opération attend la cécité ⇄ L’opération se décide selon la gêne
+~ La cataracte, vision et traitement : vrai ou faux ?
+~ Opacité du cristallin, symptômes et facteurs : vrai ou faux ?
 
 @ r61-vis-v2-dmla-def
 = Associe chaque forme de DMLA à sa caractéristique. ⇒ Exsudative : néovaisseaux ; atrophique : lente
@@ -10487,6 +10587,8 @@ x L’opération attend la cécité ⇄ L’opération se décide selon la gêne
 ~ OCT, échographie, champ visuel, angiographie : vrai ou faux ?
 + L’OCT mesure l’épaisseur de la rétine ⇄ L’OCT mesure la pression intraoculaire
 x L’angiographie se fait sans injection ⇄ L’angiographie nécessite une injection intraveineuse
+~ Examens de l’œil, à quoi servent-ils ? Vrai ou faux ?
+~ OCT, échographie B et champ visuel : vrai ou faux ?
 
 @ r61-vis-v2-macula-amsler
 = Outil simple d’autosurveillance d’un syndrome maculaire ? ⇒ Grille d’Amsler
@@ -10511,6 +10613,8 @@ x L’angiographie se fait sans injection ⇄ L’angiographie nécessite une in
 ~ III droit paralysé : que donne l’éclairement des pupilles ?
 + La pupille droite reste dilatée quel que soit l’œil éclairé ⇄ La pupille droite se contracte si on éclaire l’œil gauche
 x La vision de l’œil droit est perdue ⇄ La vision de l’œil droit est conservée
+~ Atteinte du III droit, les pupilles : vrai ou faux ?
+~ Lésion efférente droite, réflexes pupillaires : vrai ou faux ?
 
 @ r61-vis-v2-rpm-interpret
 = Classe ces constats selon la voie atteinte. ⇒ Afférente : pupilles égales ; efférente : anisocorie
@@ -10539,6 +10643,8 @@ x La vision de l’œil droit est perdue ⇄ La vision de l’œil droit est con
 ~ DMLA humide : vrai ou faux ?
 + Les anti-VEGF s’injectent dans l’œil ⇄ Les anti-VEGF se prennent en comprimés
 x La vision périphérique disparaît d’abord ⇄ La vision centrale est touchée
+~ La DMLA néovasculaire : vrai ou faux ?
+~ La DMLA, formes et urgence : vrai ou faux ?
 
 @ r61-vis-w-macula-oct
 = Syndrome maculaire : examen d’imagerie de référence ? ⇒ OCT maculaire
@@ -10581,12 +10687,16 @@ x La vision périphérique disparaît d’abord ⇄ La vision centrale est touch
 ~ Neuropathie optique droite : que font les pupilles ?
 + Éclairer l’œil droit contracte peu les deux pupilles ⇄ Éclairer l’œil droit contracte normalement les deux pupilles
 x La pupille droite est en mydriase permanente ⇄ La pupille droite a la même taille que la gauche
+~ Lésion afférente droite, réflexes pupillaires : vrai ou faux ?
+~ Nerf optique droit lésé, les pupilles : vrai ou faux ?
 
 @ r61-vis-w-rpm-vf
 = Réflexe photomoteur : vrai ou faux ? ⇒ Afférence : nerf optique ; efférence : III
 ~ Pupille et lumière : vrai ou faux ?
 + La voie afférente emprunte le nerf optique ⇄ La voie afférente emprunte le nerf III
 x Une lésion du nerf optique donne une anisocorie ⇄ Une lésion du nerf optique ne donne pas d’anisocorie
+~ Le trajet du réflexe photomoteur : vrai ou faux ?
+~ Éclairer une pupille, qu’explore-t-on ? Vrai ou faux ?
 
 @ r61-vis-y-et1
 = Causes fréquentes de baisse visuelle chronique ? ⇒ Cataracte ; DMLA ; Glaucome chronique
@@ -10604,6 +10714,8 @@ x Une lésion du nerf optique donne une anisocorie ⇄ Une lésion du nerf optiq
 ~ Œil qui vieillit et nerf qui souffre : vrai ou faux ?
 + Le glaucome chronique reste longtemps muet ⇄ Le glaucome chronique fait mal dès le début
 x La presbytie rend aveugle ⇄ La presbytie se corrige par des verres
+~ Vision de près et tension de l’œil : vrai ou faux ?
+~ Presbytie, glaucome et pression oculaire : vrai ou faux ?
 
 @ r61-vis-z2-ref1
 = Baisse visuelle chronique : vrai ou faux ? ⇒ Vrai/Faux
@@ -11616,12 +11728,16 @@ x On arrête les gouttes quand la vue est bonne ⇄ On garde les gouttes même s
 ~ Qui fait un glaucome chronique : vrai ou faux ?
 + La myopie forte est un facteur de risque ⇄ La myopie forte est protectrice
 x Il donne tôt une baisse de vision centrale ⇄ Il reste longtemps sans symptôme
+~ Glaucome chronique, les facteurs de risque : vrai ou faux ?
+~ Glaucome à angle ouvert, qui dépister ? Vrai ou faux ?
 
 @ r61-glc-v-gafa
 = Crise de glaucome aigu par fermeture de l’angle : vrai ou faux ? ⇒ Œil rouge, dur, douloureux, mydriase
 ~ Glaucome aigu aux urgences : vrai ou faux ?
 + Des vomissements peuvent l’accompagner ⇄ Des vomissements écartent le diagnostic
 x La vision reste normale ⇄ La vision chute
+~ Fermeture aiguë de l’angle, les signes : vrai ou faux ?
+~ Œil rouge douloureux et pupille figée : vrai ou faux ?
 
 @ r61-glc-v-ttt
 = Glaucome primitif à angle ouvert découvert : traitement de première intention ? ⇒ Collyre prostaglandine
@@ -12843,6 +12959,8 @@ x La vision reste normale ⇄ La vision chute
 ~ Tumeur bénigne de la parotide : vrai ou faux ?
 + Laissée en place, elle peut devenir maligne ⇄ Laissée en place, elle disparaît en général
 x Elle paralyse souvent le visage ⇄ Elle ne paralyse pas le visage
+~ L’adénome pléomorphe, diagnostic et chirurgie : vrai ou faux ?
+~ Tumeur mixte de la parotide : vrai ou faux ?
 
 @ r61-sal-r3-her1
 = Lithiase submandibulaire : symptôme typique déclenché par les repas ? ⇒ Hernie salivaire
@@ -12917,12 +13035,16 @@ x Elle paralyse souvent le visage ⇄ Elle ne paralyse pas le visage
 ~ Calcul dans une glande salivaire : comment traiter ? Vrai ou faux ?
 + Boire et masser la glande aident ⇄ Boire et masser la glande sont interdits
 x Une glande infectée contre-indique l’antibiotique ⇄ Une glande infectée se traite par antibiotique
+~ Sialendoscopie et chirurgie des calculs salivaires : vrai ou faux ?
+~ Traiter une lithiase submandibulaire : vrai ou faux ?
 
 @ r61-sal-v2-lith-vf
 = Lithiase salivaire : vrai ou faux ? ⇒ Hernie et colique salivaires au repas
 ~ Calcul dans une glande salivaire : vrai ou faux ?
 + La colique salivaire survient en mangeant ⇄ La colique salivaire survient la nuit
 x La radiographie montre mieux le calcul ⇄ L’échographie ou le scanner montre mieux le calcul
+~ Lithiase submandibulaire, l’examen : vrai ou faux ?
+~ Calculs salivaires, siège et symptômes : vrai ou faux ?
 
 @ r61-sal-v2-oreillons
 = Enfant non vacciné, parotidite bilatérale fébrile, ostium du Sténon inflammatoire sans pus. Cause ? ⇒ Oreillons
@@ -12935,12 +13057,16 @@ x La radiographie montre mieux le calcul ⇄ L’échographie ou le scanner mont
 ~ Où se trouve la parotide ? Vrai ou faux ?
 + Le nerf facial traverse la parotide ⇄ Le nerf hypoglosse traverse la parotide
 x La parotide se draine par le canal de Wharton ⇄ La parotide se draine par le canal de Sténon
+~ Loge parotidienne, les repères : vrai ou faux ?
+~ Parotide gonflée, l’inspection : vrai ou faux ?
 
 @ r61-sal-v2-sjogren
 = Syndrome de Gougerot-Sjögren et glandes salivaires : vrai ou faux ? ⇒ Syndrome sec, parotidomégalie possible
 ~ Syndrome sec auto-immun : vrai ou faux ?
 + Il touche surtout des femmes ⇄ Il touche surtout des hommes
 x Une hypogammaglobulinémie est habituelle ⇄ Une hypergammaglobulinémie est habituelle
+~ Gougerot-Sjögren et parotides : vrai ou faux ?
+~ Syndrome sec, anticorps et complications : vrai ou faux ?
 
 @ r61-sal-v2-trois-types
 = Classe ces tuméfactions salivaires : inflammatoire aiguë ou tumorale ? ⇒ Aiguë : douloureuse, fébrile ; tumeur : indolore, progressive
@@ -12963,6 +13089,8 @@ x Une hypogammaglobulinémie est habituelle ⇄ Une hypergammaglobulinémie est 
 ~ Gougerot-Sjögren, risque et atteintes : vrai ou faux ?
 + La biopsie des glandes accessoires aide au diagnostic ⇄ La biopsie des glandes accessoires est inutile
 x Le risque de lymphome est celui de la population générale ⇄ Le risque de lymphome est augmenté
+~ Gougerot-Sjögren, le risque de lymphome : vrai ou faux ?
+~ Surveiller un Gougerot-Sjögren : vrai ou faux ?
 
 @ r61-sal-w-etio-match
 = Associe chaque tableau salivaire à sa cause. ⇒ Repas : lithiase ; nodule indolore : tumeur ; bouche sèche : Sjögren
@@ -12992,6 +13120,8 @@ x Le risque de lymphome est celui de la population générale ⇄ Le risque de l
 ~ Une boule sous la mâchoire à chaque repas : vrai ou faux ?
 + Le gonflement régresse après le repas ⇄ Le gonflement reste fixe des mois
 x Les antibiotiques dissolvent le calcul ⇄ Les antibiotiques ne traitent que la surinfection
+~ Colique salivaire, l’histoire : vrai ou faux ?
+~ Calcul du canal salivaire : vrai ou faux ?
 
 @ r61-sal-w-lith-imag
 = Lithiase submandibulaire suspectée : imagerie de première intention ? ⇒ Échographie
@@ -13016,6 +13146,8 @@ x Les antibiotiques dissolvent le calcul ⇄ Les antibiotiques ne traitent que l
 ~ Reconnaître une grosse parotide à l’inspection : vrai ou faux ?
 + Elle peut refouler le lobule de l’oreille ⇄ Elle respecte le lobule de l’oreille
 x Elle respecte l’angle de la mâchoire ⇄ Elle comble l’angle de la mâchoire
+~ Une parotidomégalie à l’inspection : vrai ou faux ?
+~ Une tuméfaction de la parotide, le siège : vrai ou faux ?
 
 @ r61-sal-w-photo-parot
 = Photographie : tuméfaction bilatérale des deux loges parotidiennes chez un enfant fébrile. Diagnostic ? ⇒ Oreillons
@@ -13052,12 +13184,16 @@ x Elle respecte l’angle de la mâchoire ⇄ Elle comble l’angle de la mâcho
 ~ Glande salivaire gonflée : vrai ou faux ?
 + Le syndrome de Sjögren donne une bouche sèche ⇄ Le syndrome de Sjögren donne trop de salive
 x Un gonflement aux repas évoque un cancer ⇄ Un gonflement aux repas évoque un calcul
+~ Infections et inflammations salivaires : vrai ou faux ?
+~ Sialite virale, bactérienne ou inflammatoire : vrai ou faux ?
 
 @ r61-sal-w-tumeur-ttt
 = Tumeur parotidienne : vrai ou faux ? ⇒ Parotidectomie avec examen histologique
 ~ Opérer une tumeur de la parotide : vrai ou faux ?
 + L’IRM est l’imagerie de référence ⇄ La radiographie est l’imagerie de référence
 x Une paralysie faciale est un signe de bénignité ⇄ Une paralysie faciale évoque un cancer
+~ Parotidectomie et nerf facial : vrai ou faux ?
+~ Chirurgie d’une tumeur parotidienne : vrai ou faux ?
 
 @ r61-sal-w-types-malin
 = Tumeur parotidienne avec paralysie faciale périphérique : orientation ? ⇒ Malignité
@@ -13076,6 +13212,8 @@ x Une paralysie faciale est un signe de bénignité ⇄ Une paralysie faciale é
 ~ Reconnaître les maladies salivaires : vrai ou faux ?
 + Une paralysie faciale évoque une tumeur maligne parotidienne ⇄ Une paralysie faciale évoque un calcul parotidien
 x Une lithiase siège surtout dans la parotide ⇄ Une lithiase siège surtout dans la glande submandibulaire
+~ Tumeur, sialite ou lithiase salivaire : vrai ou faux ?
+~ Gonflement d’une glande salivaire, l’orientation : vrai ou faux ?
 
 @ r61-sal-z2-lit1
 = Ordonner la prise en charge d’une sous-maxillite lithiasique. ⇒ Ordre
@@ -13606,6 +13744,8 @@ x Une lithiase siège surtout dans la parotide ⇄ Une lithiase siège surtout d
 ~ Une faiblesse récente : cerveau, moelle ou nerf ? Vrai ou faux ?
 + Une hyperréflexie oriente vers une voie centrale ⇄ Une hyperréflexie oriente vers le nerf
 x Un Babinski oriente vers le nerf périphérique ⇄ Un Babinski oriente vers la voie pyramidale
+~ Faiblesse centrale ou périphérique, l’examen : vrai ou faux ?
+~ Localiser un déficit moteur récent : vrai ou faux ?
 
 @ r61-defn-k3-cen1
 = Déficit neurologique central récent : causes ? ⇒ Thrombose veineuse cérébrale ; Migraine avec aura ; Hypoglycémie
@@ -13646,6 +13786,8 @@ x Un Babinski oriente vers le nerf périphérique ⇄ Un Babinski oriente vers l
 ~ Déficit soudain : que faire du temps ? Vrai ou faux ?
 + L’imagerie se fait avant de traiter ⇄ On traite avant l’imagerie
 x On attend que le déficit régresse ⇄ On appelle le 15 aussitôt
+~ AVC et délais de traitement : vrai ou faux ?
+~ Déficit brutal, thrombolyse et thrombectomie : vrai ou faux ?
 
 @ r61-defn-r-tr1
 = Associer présentation et cause de déficit transitoire ⇒ Associer
@@ -14074,6 +14216,8 @@ x On attend que le déficit régresse ⇄ On appelle le 15 aussitôt
 ~ Un membre faiblit : comment raisonner ? Vrai ou faux ?
 + Un début brutal oriente vers le vaisseau ⇄ Un début brutal oriente vers une tumeur lente
 x L’ENMG se demande avant l’examen ⇄ L’ENMG suit l’examen clinique
+~ Déficit d’un membre, clinique puis imagerie : vrai ou faux ?
+~ Localiser la lésion devant un membre faible : vrai ou faux ?
 
 @ r61-dms-u-ex2
 = Déficit d’un membre de topographie tronculaire : examen de référence ? ⇒ Électroneuromyogramme
@@ -14346,6 +14490,8 @@ x L’ENMG se demande avant l’examen ⇄ L’ENMG suit l’examen clinique
 ~ Moelle peut-être comprimée : quelle image ? Vrai ou faux ?
 + Toute la colonne est explorée ⇄ Seule la zone douloureuse est explorée
 x Un EMG suffit ⇄ L’EMG ne montre pas la moelle
+~ Imagerie d’une compression médullaire : vrai ou faux ?
+~ IRM ou autre examen devant une moelle comprimée ? Vrai ou faux ?
 
 @ r61-cm-h3-qc2
 = Queue de cheval : causes visibles à l’IRM ? ⇒ Hernie médiane comblant le canal ; Abcès épidural ; Hématome
@@ -14454,6 +14600,8 @@ x Une seule vertèbre est à explorer ⇄ Il faut explorer aussi les autres vert
 ~ Racines du bas du dos écrasées : vrai ou faux ?
 + Le périnée devient insensible ⇄ Le périnée reste sensible
 x Un Babinski est attendu ⇄ Le Babinski est absent
+~ Queue de cheval comprimée, les signes : vrai ou faux ?
+~ Examen d’un syndrome de la queue de cheval : vrai ou faux ?
 
 @ r61-cm-u2-hier1
 = Suspicion de compression médullaire : hiérarchiser l’imagerie. ⇒ Ordre
@@ -14471,6 +14619,8 @@ x Un Babinski est attendu ⇄ Le Babinski est absent
 ~ Moelle comprimée : vrai ou faux ?
 + Des troubles urinaires signent la gravité ⇄ Les troubles urinaires sont sans importance
 x Une douleur du dos exclut une compression ⇄ Une douleur du dos précède souvent le déficit
+~ Compression de la moelle, signes et urgence : vrai ou faux ?
+~ Urgence d’une compression médullaire : vrai ou faux ?
 
 @ r61-cm-v2-diff
 = Paraparésie aiguë, niveau sensitif, IRM sans compression : diagnostic à évoquer ? ⇒ Myélite
@@ -14498,6 +14648,8 @@ x Une douleur du dos exclut une compression ⇄ Une douleur du dos précède sou
 ~ Compression de la moelle en urgence : vrai ou faux ?
 + Le pronostic dépend du déficit avant traitement ⇄ Le pronostic ne dépend pas du déficit initial
 x Une ponction lombaire est faite en premier ⇄ L’IRM est faite en premier
+~ Compression médullaire métastatique, la conduite : vrai ou faux ?
+~ IRM et corticoïdes d’une compression médullaire : vrai ou faux ?
 
 @ r61-cm-v2-physio
 = Associe chaque lésion à son mécanisme de souffrance. ⇒ Moelle : centrale ; racines : périphérique
@@ -14509,12 +14661,16 @@ x Une ponction lombaire est faite en premier ⇄ L’IRM est faite en premier
 ~ Racines de la queue de cheval comprimées : vrai ou faux ?
 + Le périnée est endormi ⇄ La sensibilité du périnée est normale
 x Les jambes deviennent raides et vives ⇄ Les jambes deviennent molles, sans réflexes
+~ Queue de cheval : quels signes attendre ? Vrai ou faux ?
+~ Sémiologie de la queue de cheval : vrai ou faux ?
 
 @ r61-cm-v2-qdc-diff
 = Diagnostic différentiel d’une queue de cheval : vrai ou faux ? ⇒ Cône terminal : signes centraux possibles
 ~ Queue de cheval ou imitation ? Vrai ou faux ?
 + L’anesthésie en selle oriente vers la queue de cheval ⇄ L’anesthésie en selle oriente vers un AVC
 x Un niveau sensitif au thorax évoque la queue de cheval ⇄ Un niveau thoracique évoque la moelle
+~ Cône, queue de cheval ou nerfs : vrai ou faux ?
+~ Diagnostics voisins d’une queue de cheval : vrai ou faux ?
 
 @ r61-cm-v2-qdc-incomplet
 = Sciatique bilatérale, hypoesthésie périnéale, miction encore volontaire : quelle situation ? ⇒ Queue de cheval incomplète
@@ -14532,18 +14688,24 @@ x Un niveau sensitif au thorax évoque la queue de cheval ⇄ Un niveau thoraciq
 ~ Conduite devant une queue de cheval suspecte : vrai ou faux ?
 + Le toucher rectal évalue le tonus anal ⇄ Le toucher rectal est contre-indiqué
 x On attend un EMG avant d’opérer ⇄ On n’attend pas d’EMG avant d’opérer
+~ Queue de cheval, imagerie et gestes : vrai ou faux ?
+~ Prise en charge d’une queue de cheval : vrai ou faux ?
 
 @ r61-cm-v2-qdc-urgence
 = Syndrome de la queue de cheval : vrai ou faux ? ⇒ Troubles sphinctériens = urgence chirurgicale
 ~ Queue de cheval, signes et délai : vrai ou faux ?
 + Les réflexes achilléens peuvent être abolis ⇄ Les réflexes achilléens sont vifs
 x Un signe de Babinski est attendu ⇄ Le signe de Babinski est absent
+~ Queue de cheval, une urgence chirurgicale : vrai ou faux ?
+~ Périnée, sphincters et queue de cheval : vrai ou faux ?
 
 @ r61-cm-v2-urgence-vf
 = Compression médullaire : vrai ou faux ? ⇒ Déficit moteur ou sphinctérien = IRM en urgence
 ~ Moelle comprimée : que devient le patient ? Vrai ou faux ?
 + Opéré tôt, on récupère mieux ⇄ Le délai opératoire ne change rien
 x Un patient qui marche encore peut attendre ⇄ Un patient qui marche encore est aussi une urgence
+~ Compression médullaire, le pronostic : vrai ou faux ?
+~ Délai d’action devant une moelle comprimée : vrai ou faux ?
 
 @ r61-cm-w-autosond
 = Paraplégique, vessie neurologique rétentionnelle : mode de vidange de référence ? ⇒ Autosondages propres intermittents
@@ -14644,6 +14806,8 @@ x Un patient qui marche encore peut attendre ⇄ Un patient qui marche encore es
 ~ Poussée de tension du blessé de la moelle : vrai ou faux ?
 + Une vessie pleine en est une cause fréquente ⇄ Une vessie pleine le soulage souvent
 x Il faut allonger le patient à plat ⇄ Il faut asseoir le patient
+~ L’hyperréflexie autonome, cause et traitement : vrai ou faux ?
+~ Une hyperréflexie autonome chez un tétraplégique : vrai ou faux ?
 
 @ r61-cm-x-sg1
 = Associe chaque cotation musculaire à sa définition. ⇒ 1 : contraction sans mouvement
@@ -14655,6 +14819,8 @@ x Il faut allonger le patient à plat ⇄ Il faut asseoir le patient
 ~ Une moelle est comprimée : vrai ou faux ?
 + Des troubles urinaires signent la gravité ⇄ Les troubles urinaires n’ont pas de valeur
 x La douleur du dos élimine une compression ⇄ Une rachialgie peut précéder le déficit
+~ Compression médullaire, l’examen neurologique : vrai ou faux ?
+~ Niveau, déficit et réflexes d’une moelle comprimée : vrai ou faux ?
 
 @ r61-cm-x-sg3
 = Compression médullaire : élément le plus précis pour localiser la hauteur ? ⇒ Syndrome lésionnel radiculaire
@@ -14677,6 +14843,8 @@ x La douleur du dos élimine une compression ⇄ Une rachialgie peut précéder 
 ~ Où finit la moelle ? Vrai ou faux ?
 + La ponction lombaire se fait sous L2 ⇄ La ponction lombaire se fait en D10
 x La moelle descend jusqu’au sacrum ⇄ La moelle finit bien au-dessus du sacrum
+~ Moelle et queue de cheval, l’anatomie : vrai ou faux ?
+~ Niveau vertébral et niveau médullaire : vrai ou faux ?
 
 @ r61-complications
 = Quelles complications guettent un patient paraplégique ? ⇒ Escarres ; Vessie neurologique ; Thrombose veineuse profonde ; Spasticité
@@ -14744,6 +14912,8 @@ x La moelle descend jusqu’au sacrum ⇄ La moelle finit bien au-dessus du sacr
 ~ IRM quand la moelle est comprimée : vrai ou faux ?
 + Elle guide le chirurgien ⇄ Elle n’aide pas le chirurgien
 x Un déficit discret permet d’attendre ⇄ Un déficit même discret la rend urgente
+~ L’IRM du rachis en urgence : vrai ou faux ?
+~ L’IRM médullaire, étendue et délai : vrai ou faux ?
 
 @ r61-irm-qdc
 = Syndrome de la queue de cheval suspecté : quel examen en urgence ? ⇒ IRM lombaire
@@ -14820,6 +14990,8 @@ x Un déficit discret permet d’attendre ⇄ Un déficit même discret la rend 
 ~ Reconnaître une queue de cheval : vrai ou faux ?
 + C’est une urgence chirurgicale ⇄ La chirurgie peut attendre un mois
 x Une ponction lombaire est le premier examen ⇄ L’IRM est le premier examen
+~ Queue de cheval, sensibilité et réflexes : vrai ou faux ?
+~ Diagnostic d’un syndrome de la queue de cheval : vrai ou faux ?
 
 @ r61-qdc-u-exam
 = Suspicion de syndrome de la queue de cheval : examen à réaliser ? ⇒ Sensibilité périnéale ; Tonus anal ; Résidu post-mictionnel
@@ -15793,6 +15965,8 @@ x Une ponction lombaire est le premier examen ⇄ L’IRM est le premier examen
 ~ Mal de dos : quels signes changent tout ? Vrai ou faux ?
 + Un cancer passé est un drapeau rouge ⇄ Un cancer passé ne change rien
 x Une douleur qui cède au repos est un drapeau rouge ⇄ Une douleur nocturne qui persiste est un drapeau rouge
+~ Lombalgie, quand demander une imagerie ? Vrai ou faux ?
+~ Rachialgie, les signaux d’alerte : vrai ou faux ?
 
 @ r61-rch-x-ex1
 = Lombalgie : éléments de l’examen physique ? ⇒ Distance doigts-sol ; Attitude antalgique ; Aires ganglionnaires ; Pouls fémoraux
@@ -16421,6 +16595,8 @@ x Une douleur qui cède au repos est un drapeau rouge ⇄ Une douleur nocturne q
 ~ Sciatique ordinaire : vrai ou faux ?
 + Rester actif aide à guérir ⇄ Rester couché aide à guérir
 x Une IRM est faite dès le premier jour ⇄ Sans signe de gravité, l’imagerie attend plusieurs semaines
+~ Lombosciatique, repos ou mouvement ? Vrai ou faux ?
+~ Traiter une sciatique commune : vrai ou faux ?
 
 @ r61-rad-v-urg-vf
 = Radiculalgie : situations d’urgence, vrai ou faux ? ⇒ Queue de cheval, déficit moteur, hyperalgie
@@ -16668,6 +16844,8 @@ x Une IRM est faite dès le premier jour ⇄ Sans signe de gravité, l’imageri
 ~ Nerfs des membres malades : vrai ou faux ?
 + Les réflexes diminuent ⇄ Les réflexes s’exagèrent
 x Le cerveau est atteint en premier ⇄ Le cerveau est épargné
+~ Polyneuropathie, multinévrite et ENMG : vrai ou faux ?
+~ Classer une neuropathie périphérique : vrai ou faux ?
 
 @ r61-npp-i-gan1
 = Neuronopathie sensitive : signes ? ⇒ Ataxie proprioceptive ; Pseudo-athétose ; Atteinte non longueur-dépendante ; Aréflexie diffuse
@@ -16831,6 +17009,8 @@ x Le cerveau est atteint en premier ⇄ Le cerveau est épargné
 ~ Le LCS du Guillain-Barré : vrai ou faux ?
 + La protéinorachie monte souvent après une semaine ⇄ La protéinorachie est maximale au premier jour
 x Le LCS est purulent ⇄ Le LCS est clair
+~ Dissociation albuminocytologique, délai et limites : vrai ou faux ?
+~ PL dans une polyradiculonévrite : vrai ou faux ?
 
 @ r61-pra-l-gb1
 = Guillain-Barré : délai et indication des immunoglobulines, vrai ou faux ? ⇒ Évaluer
@@ -17092,6 +17272,8 @@ x Le LCS est purulent ⇄ Le LCS est clair
 ~ Crises de douleur autour d’un œil : vrai ou faux ?
 + L’œil pleure et rougit du même côté ⇄ L’œil reste sec
 x Le repos dans le noir soulage ⇄ Le patient ne tient pas en place
+~ L’AVF, comportement et horaire : vrai ou faux ?
+~ Interrogatoire d’une algie vasculaire : vrai ou faux ?
 
 @ r61-avf-ttt
 = Associe chaque traitement de l’AVF à son usage. ⇒ Crise : oxygène, sumatriptan SC ; fond : vérapamil
@@ -17848,6 +18030,8 @@ x L’aura est sans lien avec l’AVC ⇄ L’aura augmente le risque d’AVC
 ~ Traitement de fond des maux de tête : vrai ou faux ?
 + Un bêtabloquant est une option dans la migraine ⇄ Un bêtabloquant provoque la migraine
 x On juge l’effet au bout de 3 jours ⇄ On juge l’effet après 2 à 3 mois
+~ Le traitement de fond de la migraine : vrai ou faux ?
+~ Prévenir les crises de céphalée par un traitement quotidien : vrai ou faux ?
 
 @ r61-ceph-u-trip
 = Migraine avec aura : moment de prise du triptan ? ⇒ Au début de la céphalée
@@ -17865,6 +18049,8 @@ x On juge l’effet au bout de 3 jours ⇄ On juge l’effet après 2 à 3 mois
 ~ Mal de tête : scanner ou pas ? Vrai ou faux ?
 + Une céphalée brutale impose une imagerie ⇄ Une céphalée brutale se surveille à domicile
 x Un examen normal dispense d’imagerie malgré un début brutal ⇄ Un début brutal impose l’imagerie même si l’examen est normal
+~ Imagerie d’une céphalée, pour qui ? Vrai ou faux ?
+~ Migraine typique ou céphalée inhabituelle : vrai ou faux ?
 
 @ r61-ceph-v-pl
 = Céphalée en coup de tonnerre, scanner normal à 10 h du début. Examen suivant ? ⇒ Ponction lombaire
@@ -18302,8 +18488,8 @@ x L’IRM est faite dès le premier jour d’une sciatique simple ⇄ L’IRM at
 
 @ r61-tnd-tsa-ttt
 = Prise en charge du TSA : vrai ou faux ? ⇒ Précoce, éducative et comportementale, pluridisciplinaire
-~ Accompagner un enfant autiste : vrai ou faux ?
-~ Autisme, quelles interventions ? Vrai ou faux ?
+~ Prise en charge d’un enfant autiste : vrai ou faux ?
+~ Prise en charge de l’autisme, quelles interventions ? Vrai ou faux ?
 + Les interventions sont développementales et comportementales ⇄ Un régime sans gluten est recommandé
 
 @ r61-p66-edc-etio
@@ -18327,8 +18513,8 @@ x Les repères diffèrent selon le sexe ⇄ Les repères sont les mêmes pour le
 
 @ r61-mict-enuresie
 = Vrai ou faux sur l’énurésie primaire de l’enfant ? ⇒ Diagnostic retenu après 5 ans
-~ Pipi au lit à 7 ans : vrai ou faux ?
-~ Enfant jamais propre la nuit : vrai ou faux ?
+~ L’énurésie à 7 ans : vrai ou faux ?
+~ Énurésie d’un enfant jamais propre la nuit : vrai ou faux ?
 + Un antécédent familial est fréquent ⇄ Une cause psychique est habituelle
 
 @ lot-075-19
@@ -18339,14 +18525,14 @@ x Les repères diffèrent selon le sexe ⇄ Les repères sont les mêmes pour le
 
 @ r61-paup-orgelet-ttt
 = Traitement de l’orgelet : vrai ou faux ? ⇒ Soins locaux et pommade antibiotique ; ne pas presser
-~ Furoncle du bord de la paupière : vrai ou faux ?
-~ Bouton douloureux à la racine d’un cil, que faire ? Vrai ou faux ?
+~ L’orgelet, furoncle du bord de la paupière : vrai ou faux ?
+~ Orgelet douloureux à la racine d’un cil, que faire ? Vrai ou faux ?
 + Le cil en cause peut être retiré ⇄ Un collyre corticoïde est le premier choix
 
 @ r61-refr-presbytie
 = Vrai ou faux sur la presbytie ? ⇒ Perte d’accommodation liée à l’âge
-~ Lire de près devient difficile à 47 ans : vrai ou faux ?
-~ Tendre les bras pour lire : vrai ou faux ?
+~ La presbytie à 47 ans : vrai ou faux ?
+~ Presbytie, tendre les bras pour lire : vrai ou faux ?
 + Le pouvoir d’accommodation diminue ⇄ La cornée se bombe avec l’âge
 
 @ r61-mict-examens
@@ -18455,8 +18641,8 @@ x Un réveil nocturne par la douleur rassure ⇄ Un réveil nocturne par la doul
 
 @ lot-075-17
 = Tabagisme passif chez l’adulte : vrai ou faux ? ⇒ Sur-risque d’environ 25 % de cancer du poumon et de maladie coronarienne
-~ Vivre avec un fumeur : vrai ou faux ?
-~ Respirer la fumée des autres : vrai ou faux ?
+~ Le tabagisme passif en couple : vrai ou faux ?
+~ Tabagisme passif, la fumée des autres : vrai ou faux ?
 + Il augmente le risque d’AVC ⇄ Ouvrir la fenêtre en supprime le risque
 
 @ r61-cm-l3-ves1
@@ -18481,7 +18667,7 @@ x Un réveil nocturne par la douleur rassure ⇄ Un réveil nocturne par la doul
 
 @ r61-mig-triptan
 = Règles de prise d’un triptan : vrai ou faux ? ⇒ Tôt dans la céphalée, pas pendant l’aura, 2 prises par jour
-~ Sumatriptan, mode d’emploi : vrai ou faux ?
+~ Le sumatriptan, mode d’emploi : vrai ou faux ?
 ~ Prendre un triptan contre la migraine : vrai ou faux ?
 + Au-delà de 10 jours par mois, il entretient les céphalées ⇄ Son usage quotidien prévient les crises
 
@@ -18761,14 +18947,14 @@ x Un scanner sans injection montre un petit schwannome ⇄ L’IRM injectée mon
 
 @ edn-075-03-v58
 = Cigarette électronique : vrai ou faux ? ⇒ Aérosol d’un liquide chauffé, sans combustion, avec ou sans nicotine
-~ Vapoter : vrai ou faux ?
-~ Vapotage et sevrage tabagique : vrai ou faux ?
+~ La e-cigarette : vrai ou faux ?
+~ Cigarette électronique et sevrage : vrai ou faux ?
 + Elle est déconseillée au non-fumeur ⇄ Elle est conseillée aux adolescents
 
 @ r61-alc-x2-rpib1
 = Repérage précoce et intervention brève (RPIB) : vrai ou faux ? ⇒ Vrai/Faux
-~ Cinq minutes pour parler d’alcool : vrai ou faux ?
-~ AUDIT puis conseil bref : vrai ou faux ?
+~ Le RPIB, cinq minutes pour parler d’alcool : vrai ou faux ?
+~ RPIB, AUDIT puis conseil bref : vrai ou faux ?
 x Il vise les patients dépendants sévères ⇄ Il vise les buveurs à risque
 x Un ton moralisateur est plus efficace ⇄ Le choix est laissé au patient
 
@@ -18809,8 +18995,8 @@ x Le trouble épargne les hommes ⇄ Le trouble touche aussi les hommes
 
 @ r61-refr-u2-pre1
 = Presbytie : âge de début et correction, vrai ou faux ? ⇒ Vrai/Faux
-~ Bras trop courts pour lire : vrai ou faux ?
-~ Vision de près après 45 ans : vrai ou faux ?
+~ Presbytie, bras trop courts pour lire : vrai ou faux ?
+~ La presbytie et la vision de près : vrai ou faux ?
 x Elle se stabilise à 45 ans ⇄ Elle progresse jusque vers 60-65 ans
 x La vision de loin est floue ⇄ La vision de loin est conservée
 
@@ -19264,8 +19450,8 @@ x L’œil est rouge et dur ⇄ L’œil est blanc
 
 @ r61-refr-o-mes2
 = Acuité visuelle : ce qu’elle explore, vrai ou faux ? ⇒ Évaluer
-~ Lire une échelle de Monoyer : vrai ou faux ?
-~ Vision de loin et de près : vrai ou faux ?
+~ L’acuité visuelle et l’échelle de Monoyer : vrai ou faux ?
+~ Acuité de loin et de près : vrai ou faux ?
 x La lecture se teste à 5 mètres ⇄ La vision de loin se teste à 5 mètres
 x Elle se mesure sans correction seulement ⇄ Elle se mesure avec la correction
 
@@ -19412,7 +19598,7 @@ x Le fond d’œil est superflu ⇄ Le fond d’œil cherche des hémorragies
 @ r61-dpm-x2-tdi1
 = Trouble du développement intellectuel : vrai ou faux ? ⇒ Vrai/Faux
 ~ Déficience intellectuelle : vrai ou faux ?
-~ Enfant au QI bas : vrai ou faux ?
+~ Le TDI d’un enfant : vrai ou faux ?
 x Il débute à l’âge adulte ⇄ Il débute pendant le développement
 x Le QI seul définit la sévérité ⇄ Le fonctionnement adaptatif définit la sévérité
 
@@ -19461,7 +19647,7 @@ x Le caryotype concerne le garçon ⇄ Le caryotype concerne la fille
 @ r61-p66-c-sem3
 = Trouble de la personnalité : vrai ou faux ? ⇒ Vrai/Faux
 ~ Personnalité pathologique : vrai ou faux ?
-~ Caractère rigide et souffrance durable : vrai ou faux ?
+~ Trouble de personnalité, caractère rigide et souffrance durable : vrai ou faux ?
 x Il débute après 50 ans ⇄ Il débute au plus tard au début de l’âge adulte
 x Un épisode dépressif le définit ⇄ Un mode durable de relation le définit
 
@@ -19530,7 +19716,7 @@ x Le TAG porte sur un seul sujet ⇄ Le TAG porte sur plusieurs sujets
 
 @ r61-prpsy-o-def2
 = Santé mentale selon l’OMS : vrai ou faux ? ⇒ Évaluer
-~ Aller bien psychiquement : vrai ou faux ?
+~ La santé psychique : vrai ou faux ?
 ~ OMS et bien-être mental : vrai ou faux ?
 x Elle dépend de la seule génétique ⇄ Elle dépend aussi des conditions de vie
 x Elle est réservée aux psychiatres ⇄ Elle concerne la population entière
@@ -19649,8 +19835,8 @@ x Le secret est levé en entier ⇄ La réponse se limite à la mission
 
 @ r61-tca-q-hbc2
 = Hyperphagie boulimique : vrai ou faux ? ⇒ Comorbidités fréquentes
-~ Manger sans contrôle, sans compenser : vrai ou faux ?
-~ Crises alimentaires et surpoids : vrai ou faux ?
+~ Hyperphagie sans vomissement ni jeûne : vrai ou faux ?
+~ L’hyperphagie, crises alimentaires et surpoids : vrai ou faux ?
 + L’obésité est fréquente ⇄ La maigreur est fréquente
 + Les crises sont hebdomadaires depuis 3 mois ⇄ Les crises sont annuelles
 
@@ -19698,7 +19884,7 @@ x La dépression y est rare ⇄ La dépression y est fréquente
 
 @ r61-p66-a-anx1
 = Troubles anxieux : vrai ou faux ? ⇒ Évaluer
-~ Anxiété pathologique, combien et qui ? Vrai ou faux ?
+~ Troubles anxieux, combien et qui ? Vrai ou faux ?
 ~ Fréquence des troubles anxieux : vrai ou faux ?
 x La phobie débute après 50 ans ⇄ La phobie débute dans l’enfance
 x Ils guérissent seuls en règle ⇄ Ils sont souvent chroniques sans traitement
@@ -19720,7 +19906,7 @@ x Obsession et compulsion sont exigées ensemble ⇄ Une obsession ou une compul
 @ r61-dpm-k3-prev1
 = Prévalence du trouble du développement intellectuel : vrai ou faux ? ⇒ Vrai/Faux
 ~ Déficience intellectuelle, combien et pourquoi ? Vrai ou faux ?
-~ TDI en chiffres : vrai ou faux ?
+~ La déficience intellectuelle en chiffres : vrai ou faux ?
 + Elle touche 1 à 2 % de la population ⇄ Elle touche 10 % de la population
 + La trisomie 21 est la première cause génétique ⇄ La trisomie 18 est la première cause génétique
 
@@ -19873,15 +20059,15 @@ x Une benzodiazépine est la base ⇄ Une TCC est la base
 
 @ r61-alc-v-dt
 = Delirium tremens : vrai ou faux ? ⇒ Confusion, hallucinations, fièvre, 2-4 jours après l’arrêt
-~ DT : vrai ou faux ?
-~ Sevrage alcoolique grave : vrai ou faux ?
+~ Le DT après l’arrêt de l’alcool : vrai ou faux ?
+~ Delirium du sevrage alcoolique : vrai ou faux ?
 + La sueur et la fièvre sont fréquentes ⇄ La bradycardie est fréquente
 + Le délai est de 48 à 72 heures ⇄ Le délai est de 2 semaines
 
 @ r61-ppsy-i-pp1
 = Psychose puerpérale : vrai ou faux ? ⇒ Évaluer
-~ Délire après un accouchement : vrai ou faux ?
-~ Mère confuse et délirante à J10 : vrai ou faux ?
+~ Psychose après un accouchement : vrai ou faux ?
+~ La psychose d’une mère, à J10 : vrai ou faux ?
 x Elle touche 1 mère sur 10 ⇄ Elle touche 1 à 2 mères sur 1 000
 x Un trouble bipolaire est rare ensuite ⇄ Un trouble bipolaire est souvent en cause
 
@@ -19964,7 +20150,7 @@ x Le masquage gêne le résultat ⇄ Le masquage isole l’oreille testée
 
 @ r61-pthe-l-def2
 = Psychothérapie : vrai ou faux ? ⇒ Évaluer
-~ Soigner par la parole : vrai ou faux ?
+~ La psychothérapie, soigner par la parole : vrai ou faux ?
 ~ Thérapies psychologiques : vrai ou faux ?
 x Une seule méthode existe ⇄ Plusieurs courants existent
 x Elle exclut les médicaments ⇄ Elle s’associe aux médicaments
@@ -20076,8 +20262,8 @@ x La consommation baisse avec l’âge ⇄ La consommation augmente avec l’âg
 
 @ r61-pthe-a-sou1
 = Psychothérapie de soutien : vrai ou faux ? ⇒ Évaluer
-~ Soutenir un patient par la parole : vrai ou faux ?
-~ Écoute et réassurance structurées : vrai ou faux ?
+~ La thérapie de soutien par la parole : vrai ou faux ?
+~ Psychothérapie d’écoute et de réassurance : vrai ou faux ?
 x Elle interprète l’inconscient ⇄ Elle valorise les ressources
 x Elle exige un divan ⇄ Elle se fait en face à face
 
@@ -20125,7 +20311,7 @@ x Le thérapeute reste silencieux ⇄ Le thérapeute est actif
 
 @ r61-pthe-a-rem1
 = Remédiation cognitive : vrai ou faux ? ⇒ Évaluer
-~ Entraîner mémoire et attention : vrai ou faux ?
+~ La remédiation, entraîner mémoire et attention : vrai ou faux ?
 ~ Rééduquer la cognition dans la schizophrénie : vrai ou faux ?
 x Elle remplace l’antipsychotique ⇄ Elle s’ajoute à l’antipsychotique
 x Elle traite les hallucinations ⇄ Elle traite les déficits cognitifs
@@ -20168,7 +20354,7 @@ x La tristesse est au premier plan ⇄ La perte d’intérêt est au premier pla
 @ r61-psag-c-spc1
 = Symptômes psycho-comportementaux des démences : vrai ou faux ? ⇒ Vrai/Faux
 ~ Démence et comportement : vrai ou faux ?
-~ SPCD : vrai ou faux ?
+~ Les SPCD : vrai ou faux ?
 x Ils sont rares ⇄ La plupart des patients en ont
 x Une douleur en est exclue ⇄ Une douleur est à rechercher
 
@@ -22942,3 +23128,93 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Vrai ou faux sur le trouble schizo-affectif (DSM-5) ⇒ Épisode thymique avec symptômes schizophréniques
 ~ Schizophrénie ou trouble de l’humeur : le schizo-affectif. Vrai ou faux ?
 ~ Trouble schizo-affectif : critères. Vrai ou faux ?
+
+@ r61-scz-long
+= Vrai ou faux sur le traitement au long cours de la schizophrénie ⇒ Clozapine en cas de résistance
+~ Schizophrénie : traiter dans la durée : vrai ou faux ?
+~ Antipsychotiques au long cours : vrai ou faux ?
+
+@ r61-taba-tendances
+= Évolution du tabagisme en France : vrai ou faux ? ⇒ Baisse nette depuis 2016 ; environ un quart des adultes fument encore
+~ Fumeurs en France, la tendance : vrai ou faux ?
+~ Tabagisme français depuis dix ans : vrai ou faux ?
+
+@ r61-p66-tspt-prev
+= Épidémiologie du TSPT : vrai ou faux ? ⇒ Minorité des exposés ; risque maximal après violence intentionnelle
+~ Stress post-traumatique : qui est touché ? Vrai ou faux ?
+~ Fréquence du TSPT après un traumatisme : vrai ou faux ?
+
+@ r61-tdpe-o-dsm1
+= Trouble délirant (DSM-5) : vrai ou faux ? ⇒ Évaluer
+~ Trouble délirant persistant, les critères : vrai ou faux ?
+~ Critères du trouble délirant : vrai ou faux ?
+
+@ r61-myas-formes
+= Vrai ou faux sur les formes de myasthénie ? ⇒ La forme oculaire peut se généraliser
+~ Myasthénie oculaire et généralisée : vrai ou faux ?
+~ Formes cliniques de la myasthénie : vrai ou faux ?
+
+@ edn-072-04-v58
+= Prévalence des troubles à symptomatologie somatique : vrai ou faux ? ⇒ Troubles fonctionnels fréquents en consultation de neurologie
+~ Fréquence des troubles somatiques fonctionnels : vrai ou faux ?
+~ Troubles somatoformes et factices, combien ? Vrai ou faux ?
+
+@ r61-ppsy-antenatal
+= Vrai ou faux sur les troubles psychiques pendant la grossesse ? ⇒ Symptômes souvent attribués à la grossesse
+~ Santé psychique de la femme enceinte : vrai ou faux ?
+~ Dépression et anxiété pendant la grossesse : vrai ou faux ?
+
+@ lot-089-13
+= Vrai ou faux sur l’imagerie d’une surdité de perception de l’enfant ? ⇒ Scanner et IRM avant implant cochléaire
+~ Imagerie d’un enfant sourd : vrai ou faux ?
+~ Surdité de perception : faut-il une imagerie ? Vrai ou faux ?
+
+@ r61-paup-lacrymal
+= Imperforation des voies lacrymales du nourrisson : vrai ou faux ? ⇒ Larmoiement clair et sécrétions, guérison spontanée fréquente
+~ L’imperforation lacrymale du bébé : vrai ou faux ?
+~ Imperforation lacrymale et œil qui coule : vrai ou faux ?
+
+@ r61-abzd-epidemio
+= Consommation de benzodiazépines en France : vrai ou faux ? ⇒ Forte consommation, surtout femmes âgées
+~ Benzodiazépines : qui en consomme en France ? Vrai ou faux ?
+~ Usage des anxiolytiques et hypnotiques français : vrai ou faux ?
+
+@ r61-voix-imagerie
+= Vrai ou faux sur l’imagerie devant une dysphonie ? ⇒ Paralysie inexpliquée : scanner de la base du crâne au médiastin
+~ Voix enrouée : quelle imagerie ? Vrai ou faux ?
+~ Paralysie laryngée et imagerie : vrai ou faux ?
+
+@ lot-089-04
+= Vrai ou faux sur l’audiométrie tonale et vocale ? ⇒ La vocale teste l’intelligibilité de mots
+~ Audiométrie, sons purs et parole : vrai ou faux ?
+~ L’audiométrie vocale et la tonale, principes : vrai ou faux ?
+
+@ lot-089-06
+= Vrai ou faux sur les potentiels évoqués auditifs ? ⇒ Examen objectif sans coopération
+~ PEA, à qui et pour quoi ? Vrai ou faux ?
+~ Les potentiels auditifs du tronc cérébral : vrai ou faux ?
+
+@ r61-npp-i-gan2
+= Neuronopathie sensitive : vrai ou faux ? ⇒ Vrai/Faux
+~ Ganglionopathie sensitive, le tableau : vrai ou faux ?
+~ Atteinte du corps des neurones sensitifs : vrai ou faux ?
+
+@ r61-prpsy-handicap
+= Vrai ou faux sur l’impact des troubles psychiatriques ? ⇒ Première cause d’années vécues avec incapacité
+~ Handicap et mortalité des troubles psychiques : vrai ou faux ?
+~ Troubles psychiatriques, le poids en santé publique : vrai ou faux ?
+
+@ r61-am-epid
+= Anorexie mentale : vrai ou faux ? ⇒ Femme jeune, début à l’adolescence, mortalité la plus élevée des troubles psychiatriques
+~ L’anorexie mentale, qui et quel pronostic ? Vrai ou faux ?
+~ Une anorexie mentale, âge et mortalité : vrai ou faux ?
+
+@ r61-ppsy-prevalence
+= Vrai ou faux sur l’épidémiologie des troubles psychiques périnatals ? ⇒ Suicide : une des premières causes de mort maternelle
+~ Fréquence des troubles psychiques du post-partum : vrai ou faux ?
+~ Baby blues, dépression et psychose puerpérale en chiffres : vrai ou faux ?
+
+@ edn-070-02-v58
+= Vrai ou faux sur l’épidémiologie des troubles psychiques du sujet âgé ? ⇒ Taux de suicide le plus élevé chez l’homme âgé
+~ Dépression et suicide du sujet âgé en chiffres : vrai ou faux ?
+~ Troubles psychiques après 65 ans, la fréquence : vrai ou faux ?
