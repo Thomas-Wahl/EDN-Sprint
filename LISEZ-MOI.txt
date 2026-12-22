@@ -1,4 +1,4 @@
-EDN Sprint v70
+EDN Sprint v71
 
 Décompresse l’archive et ouvre index.html dans un navigateur récent.
 Le jeu fonctionne hors ligne. Les liens des corrections restent en ligne.
@@ -7,7 +7,7 @@ L’historique est stocké dans le navigateur. Utilise Exporter puis Importer
 pour le déplacer vers une autre installation. La démo a son propre historique.
 
 État de la banque (décembre 2026)
-  34 226 cartes révisées jouables (22 décembre 2026).
+  34 330 cartes révisées jouables (22 décembre 2026).
   Les 367 items et la LCA ont chacun leur module dans tools/revisions/
   (itemNNN.py, itemlca.py) : les 4 879 objectifs officiels sont couverts
   (2 717 de rang A, 2 155 de rang B, 7 de LCA), au moins une carte par
@@ -65,6 +65,18 @@ Nouveautés v61
     rafale vrai/faux (3 à 6 affirmations). Voir tools/revisions/outils.py.
   Menu de progression : onglets Fiches, Programme, À revoir ; les 14 cases
     sont des tuiles avec anneau de maîtrise.
+
+Nouveautés v71 (moins de répétitions)
+  104 questions nouvelles, préfixe « v71- » (items 152, 161, 188, 209, 213,
+    226, 232, 279, 312, 330 et 340) : posologies, seuils et durées, chacune
+    avec sa source exacte, deux reformulations et trois pièges de rechange.
+  1 030 questions existantes déclinées pour la première fois, les plus tirées
+    d'abord : deux reformulations chacune, plus 1 164 affirmations vrai/faux
+    et 301 pièges de rechange. Aucune question n'a changé d'identifiant.
+  Pourquoi celles-là : le simulateur montre que presque toutes les questions
+    revues à l'identique n'avaient aucune déclinaison, et que deux sur trois
+    étaient des vrai/faux à trois affirmations.
+  tools/decliner.py liste ces questions et ajoute les déclinaisons en série.
 
 Nouveautés v70 (beaucoup plus de questions)
   8 506 questions nouvelles, préfixe « v70- » (tous les items), chacune sur un

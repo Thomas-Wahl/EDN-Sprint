@@ -17,10 +17,10 @@ EDN Sprint est un jeu de révision pour les épreuves dématérialisées nationa
 
 | Repère | Valeur |
 | --- | --- |
-| Questions | 34 226, dont 8 506 ajoutées en v70 |
+| Questions | 34 330, dont 8 506 ajoutées en v70 et 104 en v71 |
 | Objectifs officiels couverts | 4 879 sur 4 879, au moins 2 questions chacun |
 | Rang des objectifs | A 2 717, B 2 155, LCA 7 |
-| Questions avec reformulations | 25 133, les plus souvent tirées |
+| Questions avec reformulations | 26 267, les plus souvent tirées |
 | Formats | choix unique, choix multiple, vrai/faux, appariement, tri, ordre, saisie, curseur, intervalle |
 
 `python3 -B tools/build_content.py` affiche le nombre de questions et d'objectifs à jour.
@@ -86,6 +86,7 @@ python3 -m http.server                # essai local sur http://localhost:8000
 
 - `precisions` passe toujours en dernier, sinon les questions bonus des items réappliqués disparaissent.
 - Tous les modules à la fois : environ 35 secondes. La reconstruction complète depuis les modules a été vérifiée le 22 décembre 2026 sur les 34 226 cartes : aucune manquante, aucune modifiée. Seul l'ordre des cartes dans les fichiers change.
+- `tools/decliner.py` liste les questions sans déclinaison, les plus tirées d'abord, et ajoute des reformulations en série.
 - `tools/ajouter.py` automatise l'ajout d'un lot de questions : voir [tools/ATELIER.md](tools/ATELIER.md).
 
 ### Code du jeu
@@ -119,15 +120,17 @@ Scripts classiques avec `defer`, sans modules ES. **L'ordre des balises dans `in
 - **Quand une question revient**, le jeu tire jusqu'à dix fois pour trouver un affichage jamais montré, et peut changer sa forme (choix unique en saisie, choix multiple en vrai/faux, etc.).
 - **Temps de réponse** : calculé sur la longueur du texte et le geste demandé (`roundSeconds` dans `src/game.js`).
 
-Repères du simulateur, version 70, 100 questions par jour pendant 10 jours, un seul tirage par profil :
+Repères du simulateur, 100 questions par jour pendant 10 jours, moyenne de trois tirages (graines 1, 2 et 3). Entre parenthèses, la version 70 mesurée de la même façon :
 
 | Réussite du joueur | Affichage identique | Même énoncé | Même question, toutes formes |
 | --- | --- | --- | --- |
-| 10 % | 0,5 % | 9,7 % | 40,6 % |
-| 30 % | 1,0 % | 11,6 % | 44,6 % |
-| 50 % | 0,2 % | 6,8 % | 41,7 % |
-| 70 % | 0,3 % | 6,3 % | 38,1 % |
-| 90 % | 0,1 % | 2,9 % | 31,8 % |
+| 10 % | 0,4 % (0,8) | 10,4 % (12,1) | 40,8 % (38,9) |
+| 30 % | 0,7 % (0,4) | 11,8 % (10,9) | 46,7 % (45,5) |
+| 50 % | 0,1 % (0,4) | 5,9 % (7,7) | 41,5 % (41,8) |
+| 70 % | 0,3 % (0,4) | 4,9 % (4,9) | 37,8 % (36,1) |
+| 90 % | 0,1 % (0,2) | 2,4 % (2,9) | 29,9 % (30,2) |
+
+Un écart de quelques dixièmes sur une ligne reste dans le bruit. Presque toutes les répétitions à l'identique viennent des questions sans déclinaison, surtout des vrai/faux à trois affirmations : le jeu n'a alors rien à changer. C'est là qu'écrire en premier (`tools/decliner.py liste vraifaux 0 100`).
 
 ## 5. Écrire une question
 

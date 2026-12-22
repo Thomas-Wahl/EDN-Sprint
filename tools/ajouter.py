@@ -5,6 +5,9 @@ Une question par ligne, 13 champs séparés par « | » :
     objectif | case | étiquette | difficulté | énoncé | réponse | piège / piège / piège |
     signe ; signe | discriminant | correction | reformulation A | reformulation B | rechange / rechange / rechange
 
+Un 14e champ facultatif donne la source exacte : « Libellé, année @ https://… ». Sans lui, la question
+reprend la source la plus fréquente de son objectif.
+
 Usage, depuis le dossier du jeu :
     python3 -B tools/ajouter.py nouvelles.txt             contrôle seul, n'écrit rien
     python3 -B tools/ajouter.py nouvelles.txt --ecrire    ajoute les cartes, puis reconstruit le jeu
@@ -70,9 +73,11 @@ def lire(fichier):
             continue
         protegee = re.sub(r"\{[^{}]*\}", lambda m: m.group(0).replace("|", "¦"), ligne)
         champs = [c.strip().replace("¦", "|") for c in protegee.split("|")]
+        source = champs.pop() if len(champs) == len(CHAMPS) + 1 else ""
         if len(champs) != len(CHAMPS):
             sys.exit(f"ligne {numero} : {len(champs)} champs au lieu de {len(CHAMPS)}\n{ligne[:120]}")
         question = dict(zip(CHAMPS, champs))
+        question["source"] = tuple(s.strip() for s in source.split(" @ ")) if source else None
         for champ in ("pieges", "rechanges"):
             question[champ] = [p.strip() for p in question[champ].split(" / ")]
         question["signes"] = [s.strip() for s in question["signes"].split(" ; ")]
@@ -87,6 +92,8 @@ def controler(q, objectifs):
         erreurs.append("champ vide : " + ", ".join(vides))
     if q["objectif"] not in objectifs:
         erreurs.append(f"objectif inconnu : {q['objectif']}")
+    if q["source"] and (len(q["source"]) != 2 or not q["source"][1].startswith("https://")):
+        erreurs.append("source : écrire « Libellé, année @ https://… »")
     if q["case"] not in CASES:
         erreurs.append(f"case inconnue : {q['case']}")
     if not (q["difficulte"].isdigit() and 1 <= int(q["difficulte"]) <= 12):
@@ -206,7 +213,7 @@ def ecrire(questions, banque):
         item = q["objectif"].split("-")[0]
         numeros[item] += 1
         ident = f"{PREFIXE}-{item}-{numeros[item]:02d}"
-        source = (sources[q["objectif"]] or sources_item[item]).most_common(1)[0][0]
+        source = q["source"] or (sources[q["objectif"]] or sources_item[item]).most_common(1)[0][0]
         module, tranche = "itemlca", "lca"
         if item != "lca":
             debut = (int(item) - 1) // 50 * 50 + 1

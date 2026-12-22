@@ -26,6 +26,8 @@ Tout se lance depuis le dossier du jeu, avec Python 3.10 ou plus, sans module à
    331-14|P|Arrêt cardiaque de l’enfant|7|Adrénaline de l’enfant en arrêt : quelle dose par kilo ?|10 µg/kg|1 mg/kg / 100 µg/kg / 1 µg/kg|Toutes les 3 à 5 minutes ; IV ou intra-osseuse|Dose|Soit 0,1 mL/kg de la solution à 0,1 mg/mL.|Combien de microgrammes par kilo injecter ?|5 ans, 20 kg, asystolie, voie tibiale posée : quelle dose par kilo ?|50 µg/kg / 5 mg/kg / 500 µg/kg
    ```
 
+   Un 14e champ facultatif donne la source exacte : `Libellé, année @ https://…`. Le remplir dès que la question porte une dose, un seuil ou une durée. Sans lui, la question reprend la source la plus fréquente de son objectif.
+
    Lettres de la case : `M` maladies, `E` étiologies, `C` complications, `S` signes, `R` scores, `B` biologie, `I` imagerie, `T` médicaments, `P` prises en charge, `G` germes, `U` seuils, `K` mécanismes, `H` santé publique, `L` méthodologie.
 
 3. `python3 -B tools/ajouter.py nouvelles.txt` contrôle sans rien écrire. Corriger les lignes « REFUSÉE » et relire les lignes « à relire » : si la question voisine demande le même fait, supprimer la nouvelle.
@@ -33,6 +35,22 @@ Tout se lance depuis le dossier du jeu, avec Python 3.10 ou plus, sans module à
 5. Ouvrir `index.html` et jouer quelques manches.
 
 Les identifiants créés sont `v71-<item>-<numéro>`. Un identifiant publié ne doit plus jamais changer : les sauvegardes des joueurs s'en servent.
+
+## Décliner des questions en série
+
+Une question sans déclinaison revient mot pour mot. Pour en traiter beaucoup d'un coup :
+
+1. `python3 -B tools/decliner.py liste vraifaux 0 100` affiche les questions sans déclinaison, les plus tirées d'abord. Formats : `vraifaux`, `unique`, `multiple`, `paires`, `tri`, `ordre`, `saisie`, `curseur`, `intervalle`.
+2. Écrire un fichier texte, une ligne par question (l'identifiant s'écrit sans `r61-`, `:VF` vaut « : vrai ou faux ? ») :
+
+   ```
+   dysp-k3-def1 | « Je manque d’air », définition :VF | Mots justes autour de l’essoufflement :VF | + L’orthopnée survient en position couchée ⇄ L’orthopnée survient en position debout
+   ```
+
+   Vrai/faux : deux reformulations et une ou deux affirmations, chacune avec sa version inverse. Choix unique : deux reformulations et trois pièges de rechange (`- piège / piège / piège`). Autres formats : deux reformulations.
+3. `python3 -B tools/decliner.py lignes.txt` contrôle, `--ecrire` ajoute les blocs, puis `python3 -B tools/build_variantes.py` reconstruit.
+
+Une affirmation ajoutée doit être vraie ou fausse sans discussion, porter sur un autre point que celles de la carte, et sa version inverse doit être vraiment l'inverse.
 
 ## Règles d'écriture
 
