@@ -20818,3 +20818,1336 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Vrai ou faux sur la constipation de l’enfant ? ⇒ Fréquente et le plus souvent fonctionnelle
 ~ La constipation pédiatrique : vrai ou faux ?
 ~ Une constipation de l’enfant, cause et moment : vrai ou faux ?
+
+@ r61-el-l3-hna1
+= Associer chaque hyponatrémie à son repère ⇒ Appariement
+~ Hyponatrémie : relie chaque degré à son repère.
+~ Sodium bas : quel chiffre ou quelle conduite pour chaque stade ?
+
+@ r61-el-o3-na1
+= Associer chaque situation d’hyponatrémie à sa sévérité ou sa conduite ⇒ Appariement
+~ Natrémie basse : relie chaque cas à son degré ou à sa conduite.
+~ Quelle gravité pour quelle natrémie ?
+
+@ lot-272-18
+= Associe chaque gastrite à son traitement. ⇒ H. pylori : éradication ; auto-immune : vitamine B12 ; chimique : arrêt de l’AINS
+~ Gastrites : quelle prise en charge pour chacune ?
+~ Relie chaque type de gastrite à ce qui la soigne.
+
+@ r61-dgk-j3-bil1
+= Associer chaque élément à son objectif ⇒ Appariement
+~ Avant de traiter un cancer : à quoi sert chaque bilan ?
+~ Bilans en cancérologie : relie chacun à son but.
+
+@ r61-kepi-f3-gen1
+= Syndrome héréditaire et cancers : appariez. ⇒ Appariement
+~ Gènes et cancers : relie chaque prédisposition à ses tumeurs.
+~ Quelle tumeur pour quelle mutation héréditaire ?
+
+@ edn-289-01-v58
+= Associez chaque terme à sa définition. ⇒ Éventration → hernie sur cicatrice
+~ Hernie, éventration, éviscération : par où sort le contenu ?
+~ Relie chaque défaut de paroi abdominale à sa définition.
+
+@ r61-ugd-m3-cpl1
+= Associer chaque complication de l’ulcère à son élément clé ⇒ Appariement
+~ Ulcère compliqué : quel repère pour chaque complication ?
+~ Relie chaque accident évolutif de l’ulcère à son élément clé.
+
+@ r61-ugd-o3-cpl1
+= Associer chaque complication d’ulcère gastroduodénal à son élément clé ⇒ Appariement
+~ Ulcère gastroduodénal : quelle complication ou situation derrière chaque indice ?
+~ Relie chaque indice à la complication ulcéreuse concernée.
+
+@ r61-tcan-d3-rt1
+= Type de radiothérapie et exemple : appariez. ⇒ Appariement
+~ Rayons contre le cancer : quel exemple pour chaque technique ?
+~ Relie chaque modalité de radiothérapie à son usage.
+
+@ r61-agra-f3-med1
+= Médicament et contexte d’agranulocytose : appariez. ⇒ Appariement
+~ Agranulocytose : quel médicament dans chaque contexte ?
+~ Relie chaque patient au produit suspect d’agranulocytose.
+
+@ r61-lomb-l3-urg1
+= Associer chaque douleur lombaire à l’urgence évoquée ⇒ Appariement
+~ Lombalgie urgente : quel danger derrière chaque tableau ?
+~ Relie chaque mal de dos aigu au diagnostic à ne pas manquer.
+
+@ r61-lomb-o3-urg1
+= Associer chaque lombalgie urgente à son diagnostic ⇒ Appariement
+~ Mal de dos et urgence : quel diagnostic pour chaque patient ?
+~ Relie chaque lombalgie alarmante à sa cause.
+
+@ r61-kepi-f3-inf1
+= Agent infectieux et cancer associé : appariez. ⇒ Appariement
+~ Infections et cancers : quelle tumeur pour chaque germe ?
+~ Relie chaque agent infectieux au cancer qu’il favorise.
+
+@ r61-kepi-l3-att1
+= Associer chaque facteur à sa part de cancers attribuables en France ⇒ Appariement
+~ Cancers évitables : quelle part pour chaque facteur ?
+~ Relie chaque facteur de risque à son pourcentage de cancers.
+
+@ edn-260-terminale
+= Associe chaque type d’hématurie macroscopique à l’origine évoquée. ⇒ Initiale : urètre-prostate ; terminale : vessie ; totale : non localisatrice
+~ Sang dans les urines : d’où vient-il selon le moment ?
+~ Relie chaque hématurie visible à son origine.
+
+@ edn-261-lupus
+= Associez chaque glomérulopathie à une cause secondaire classique. ⇒ GEM → cancer solide
+~ Glomérulopathies secondaires : quelle maladie derrière chacune ?
+~ Relie chaque atteinte glomérulaire à sa cause classique.
+
+@ lot-293-04
+= Associez chaque technique morphologique à son apport. ⇒ Immunohistochimie → expression de protéines (HER2, RH)
+~ Anatomopathologie : que montre chaque technique ?
+~ Relie chaque coloration ou marquage à son intérêt.
+
+@ r61-acp-n3-tech1
+= Associer chaque technique d’anatomie pathologique à son usage ⇒ Appariement
+~ Au laboratoire d’anapath : quelle technique pour quelle question ?
+~ Relie chaque recherche tissulaire à sa technique.
+
+@ r61-acp-p3-reg1
+= Relier chaque étape du prélèvement tissulaire à la règle à respecter ⇒ Appariement
+~ Prélèvement tissulaire : quelle consigne à chaque étape ?
+~ Du bloc au laboratoire : relie chaque étape à sa règle.
+
+@ r61-irc-stades
+= Associe chaque DFG au stade de MRC ⇒ DFG 30-44 : stade 3b
+~ Maladie rénale chronique : quel stade pour chaque DFG ?
+~ Relie chaque débit de filtration à son stade.
+
+@ r61-irc-u2-sta1
+= Associer chaque stade de MRC à son DFG (mL/min/1,73 m²). ⇒ Appariement
+~ MRC : quelle fourchette de DFG pour chaque stade ?
+~ Stades G2 à G5 : relie chacun à son DFG.
+
+@ edn-274-02-v58
+= Associez chaque cause de vomissements à son âge ou contexte typique. ⇒ Sténose du pylore → nourrisson de 3 à 6 semaines
+~ Vomissements : à quel âge ou contexte chaque cause ?
+~ Relie chaque cause de vomissements à son tableau typique.
+
+@ lot-297-02
+= Associe chaque prédisposition au cancer qu’elle favorise. ⇒ Trisomie 21 : leucémie ; NF1 : gliome des voies optiques ; Beckwith-Wiedemann : néphroblastome
+~ Maladies génétiques de l’enfant : quel cancer pour chacune ?
+~ Relie chaque syndrome à la tumeur qu’il favorise.
+
+@ edn-259-lesions-minimes
+= Associe chaque terrain à la cause de syndrome néphrotique la plus probable. ⇒ Enfant : LGM ; adulte : glomérulonéphrite extramembraneuse ; diabète : néphropathie diabétique
+~ Syndrome néphrotique : quelle cause selon le terrain ?
+~ Relie chaque patient néphrotique à sa maladie probable.
+
+@ r61-hemr-d3-gol1
+= Stade de Goligher et description : appariez. ⇒ Appariement
+~ Hémorroïdes : que décrit chaque stade de Goligher ?
+~ Prolapsus hémorroïdaire : relie chaque stade à son comportement.
+
+@ r61-hemr-w2-gol1
+= Associer chaque stade de Goligher à sa description. ⇒ Appariement
+~ Goligher I à IV : que voit-on à chaque stade ?
+~ Relie chaque stade d’hémorroïdes internes à son prolapsus.
+
+@ r61-vomi-l3-ori1
+= Associer chaque situation de vomissements à l’orientation ⇒ Appariement
+~ Vomissements : quelle piste pour chaque situation ?
+~ Relie chaque vomisseur à la cause à évoquer.
+
+@ r61-hern-p3-tab1
+= Relier chaque tableau clinique de l’aine au diagnostic ⇒ Appariement
+~ Grosseur de l’aine : quelle hernie dans chaque cas ?
+~ Relie chaque patient à sa hernie de l’aine.
+
+@ edn-292-02-v58
+= Associez chaque manifestation à son mécanisme tumoral. ⇒ Ictère → compression de la voie biliaire
+~ Cancer : comment s’explique chaque signe ?
+~ Relie chaque symptôme tumoral à son mécanisme.
+
+@ r61-cgen-e3-gen1
+= Altération moléculaire et thérapie ciblée : appariez. ⇒ Appariement
+~ Oncologie : quel traitement ciblé pour quelle altération ?
+~ Relie chaque anomalie moléculaire à son médicament.
+
+@ r61-dgk-e3-tum1
+= Compression tumorale et manifestation : appariez. ⇒ Appariement
+~ Tumeur qui comprime : quel signe pour chaque structure ?
+~ Relie chaque organe comprimé à sa conséquence.
+
+@ r61-hemu-n3-exa1
+= Associer chaque situation d’hématurie à l’examen adapté ⇒ Appariement
+~ Hématurie : quel examen dans chaque situation ?
+~ Sang dans les urines : relie chaque contexte à son examen.
+
+@ r61-nvas-d3-dfm1
+= Cause de sténose artérielle rénale et terrain : appariez. ⇒ Appariement
+~ Sténose de l’artère rénale : quel terrain pour quelle cause ?
+~ Relie chaque aspect de sténose rénale à son profil.
+
+@ r61-tcan-m3-cpl1
+= Associer chaque complication de traitement anticancéreux à sa conduite ou son repère ⇒ Appariement
+~ Chimiothérapie : quel repère ou geste pour chaque complication ?
+~ Relie chaque incident de traitement anticancéreux à sa réponse.
+
+@ r61-tcan-o3-cpl1
+= Associer chaque complication d’un traitement anticancéreux à sa conduite ⇒ Appariement
+~ Incident sous traitement anticancéreux : que faire ?
+~ Relie chaque effet grave d’un anticancéreux au geste adapté.
+
+@ r61-tcan-q3-cpl2
+= Anticancéreux : relier chaque classe à sa complication caractéristique ⇒ Appariement
+~ Anticancéreux : quelle toxicité pour quelle classe ?
+~ Relie chaque famille d’anticancéreux à son risque propre.
+
+@ r61-dch-d3-exp1
+= Mécanisme de diarrhée chronique et indice : appariez. ⇒ Appariement
+~ Diarrhée chronique : quel mécanisme pour chaque indice ?
+~ Relie chaque type de diarrhée chronique à son signe.
+
+@ r61-tcan-medicaments
+= Associez chaque médicament à sa famille thérapeutique. ⇒ Pembrolizumab → immunothérapie
+~ Anticancéreux : à quelle famille appartient chacun ?
+~ Relie chaque médicament du cancer à son type.
+
+@ edn-282-06-v58
+= Associez chaque complication à sa MICI ou sa situation typique. ⇒ Colectasie → colite aiguë grave
+~ MICI : à quelle forme rattacher chaque complication ?
+~ Relie chaque complication digestive à la MICI concernée.
+
+@ r61-mici-n3-cpl1
+= Associer chaque complication de MICI à son élément clé ⇒ Appariement
+~ Complications des MICI : quel repère pour chacune ?
+~ Crohn et RCH : relie chaque alerte à son sens.
+
+@ r61-mici-o3-rev1
+= Associer chaque présentation à la MICI évoquée ⇒ Appariement
+~ Crohn ou RCH : laquelle pour chaque tableau ?
+~ Relie chaque patient à sa maladie inflammatoire intestinale.
+
+@ r61-dgk-j3-ps1
+= Associer chaque grade de performance status à sa définition ⇒ Appariement
+~ Performance status : que décrit chaque grade ?
+~ État général en cancérologie : relie chaque grade OMS à son sens.
+
+@ lot-291-05
+= Associe chaque notion à sa définition. ⇒ Oncogène : gain de fonction, un allèle suffit ; suppresseur : perte de fonction des deux allèles
+~ Gènes du cancer : que désigne chaque notion ?
+~ Oncogène, gène suppresseur, Knudson : relie chacun à son sens.
+
+@ r61-vomi-ttt-etio
+= Associez chaque cause au traitement étiologique. ⇒ Invagination intestinale → réduction par lavement
+~ Enfant qui vomit : quel traitement selon la cause ?
+~ Relie chaque cause de vomissements à son traitement.
+
+@ r61-vomi-m3-enf1
+= Associer chaque cause de vomissements de l’enfant à son trait ⇒ Appariement
+~ Vomissements du petit : quel trait pour chaque maladie ?
+~ Relie chaque maladie qui fait vomir l’enfant à son repère.
+
+@ r61-vomi-o3-cau1
+= Associer chaque contexte de vomissements à sa cause ⇒ Appariement
+~ Pourquoi vomit-il ? Une cause pour chaque contexte.
+~ Relie chaque histoire de vomissements à son origine.
+
+@ r61-el-e3-hna1
+= Mécanisme d’hypernatrémie et exemple : appariez. ⇒ Appariement
+~ Sodium trop haut : quel mécanisme pour chaque exemple ?
+~ Relie chaque cause d’hypernatrémie à son mécanisme.
+
+@ r61-dch-x2-mec1
+= Associer chaque mécanisme de diarrhée chronique à son exemple. ⇒ Appariement
+~ Diarrhée chronique : quelle cause pour chaque mécanisme ?
+~ Relie chaque mécanisme de diarrhée à une cause.
+
+@ r61-kepi-n2-prof1
+= Exposition professionnelle et cancer : appariez. ⇒ Appariement
+~ Cancers du travail : quelle tumeur pour quelle exposition ?
+~ Relie chaque produit professionnel à son cancer.
+
+@ r61-dysph-w2-pha1
+= Associer chaque dysphagie haute à sa cause évoquée. ⇒ Appariement
+~ Dysphagie haute : quelle cause selon le signe associé ?
+~ Relie chaque gêne à avaler à la cause évoquée.
+
+@ lot-294-13
+= Associez chaque cytotoxique à sa toxicité spécifique. ⇒ Anthracyclines → cardiotoxicité
+~ Chimiothérapies : quel organe souffre avec chacune ?
+~ Relie chaque cytotoxique à son effet propre.
+
+@ lot-294-16
+= Associez chaque hormonothérapie à son mécanisme d’action. ⇒ Tamoxifène → modulateur sélectif du récepteur aux estrogènes
+~ Hormonothérapies : comment agit chacune ?
+~ Relie chaque traitement hormonal du cancer à son mécanisme.
+
+@ r61-tcan-f3-hor1
+= Hormonothérapie et cancer : appariez. ⇒ Appariement
+~ Hormonothérapie : quel cancer pour quel médicament ?
+~ Relie chaque traitement hormonal au cancer traité.
+
+@ r61-tcan-m3-cib1
+= Associer chaque thérapie ciblée à sa cible ⇒ Appariement
+~ Thérapies ciblées : que vise chaque médicament ?
+~ Relie chaque anticancéreux ciblé à son récepteur ou ligand.
+
+@ r61-tcan-o3-cib1
+= Associer chaque traitement anticancéreux à sa cible ou sa toxicité ⇒ Appariement
+~ Anticancéreux ciblés : quelle cible ou quelle toxicité ?
+~ Relie chaque traitement moderne du cancer à son repère.
+
+@ edn-252-besoins
+= Associez chaque besoin du sujet âgé à sa valeur. ⇒ Protéines → 1 à 1,2 g/kg/j
+~ Personne âgée : combien par jour pour chaque besoin ?
+~ Relie chaque apport nutritionnel du sujet âgé à sa quantité.
+
+@ r61-ugd-n2-cpl1
+= Complication de l’ulcère et signe : appariez. ⇒ Appariement
+~ Ulcère compliqué : comment se révèle chaque complication ?
+~ Relie hémorragie, perforation et sténose à leur signe.
+
+@ r61-hemr-photo-ext
+= Associez chaque aspect à la lésion hémorroïdaire. ⇒ Muqueuse rouge prolabée → hémorroïdes internes
+~ Lésions de l’anus : quel nom pour chaque aspect ?
+~ Relie chaque image anale à sa lésion.
+
+@ r61-cnst-o3-bri1
+= Associer chaque type de l’échelle de Bristol à sa signification ⇒ Appariement
+~ Échelle de Bristol : que signifie chaque type ?
+~ Relie chaque aspect de selles à son sens.
+
+@ r61-el-y2-hca1
+= Associer chaque cause d’hypocalcémie à son mécanisme. ⇒ Appariement
+~ Calcium bas : quel mécanisme pour chaque cause ?
+~ Relie chaque cause d’hypocalcémie à son explication.
+
+@ r61-asci-c-dem2
+= Signe clinique et orientation de l’ascite : appariez. ⇒ Appariement
+~ Ascite : quelle origine pour chaque signe d’examen ?
+~ Relie chaque signe associé à l’ascite à sa cause.
+
+@ r61-nglo-j3-eti1
+= Associer chaque glomérulopathie à sa cause ou son contexte ⇒ Appariement
+~ Glomérulopathies : quel contexte pour chacune ?
+~ Relie chaque tableau rénal à sa maladie ou à sa cause.
+
+@ r61-snep-i3-cau1
+= Associer chaque syndrome néphrotique à son contexte ⇒ Appariement
+~ Syndrome néphrotique : quel contexte pour chaque cause ?
+~ Relie chaque amylose ou néphropathie à son terrain.
+
+@ r61-snep-s2-eti1
+= Associer chaque glomérulopathie à un contexte évocateur. ⇒ Appariement
+~ Protéinurie massive : quelle glomérulopathie selon l’indice ?
+~ Relie chaque glomérulopathie à ce qui la fait évoquer.
+
+@ r61-vomi-p-ori1
+= Contexte et cause extradigestive de vomissements : appariez. ⇒ Appariement
+~ Il vomit, mais ce n’est pas digestif : quelle cause ?
+~ Relie chaque vomissement non digestif à sa cause.
+
+@ edn-265-oxalate
+= Associe chaque type de calcul à sa fréquence ou son contexte. ⇒ Oxalate de calcium : 70 % ; acide urique : 10 % ; struvite : infection ; cystine : génétique
+~ Calculs urinaires : quel trait pour chaque type ?
+~ Relie chaque composition de calcul à sa particularité.
+
+@ r61-tcan-q2-cpl1
+= Traitement anticancéreux et complication : appariez. ⇒ Appariement
+~ Cancer traité : quel organe surveiller avec chaque médicament ?
+~ Relie cisplatine, anthracyclines et anti-PD-1 à leur toxicité.
+
+@ r61-dch-w2-str1
+= Associer chaque mécanisme de diarrhée chronique à l’examen orientant. ⇒ Appariement
+~ Diarrhée chronique : quel test éclaire chaque mécanisme ?
+~ Relie chaque diarrhée chronique à l’examen révélateur.
+
+@ r61-tcan-e3-chim1
+= Cytotoxique et toxicité spécifique : appariez. ⇒ Appariement
+~ Quelle toxicité propre à chaque chimiothérapie ?
+~ Relie chaque molécule de chimiothérapie à son danger spécifique.
+
+@ r61-dgk-w2-pnp1
+= Associer chaque anomalie paranéoplasique à son tableau. ⇒ Appariement
+~ Paranéoplasique : quel tableau pour chaque anticorps ou hormone ?
+~ Relie chaque marqueur paranéoplasique à son syndrome.
+
+@ r61-mici-y2-ex1
+= Associer chaque examen MICI à son objectif. ⇒ Appariement
+~ Crohn ou RCH : à quoi sert chaque examen ?
+~ Relie chaque examen des MICI à ce qu’il précise.
+
+@ lot-272-15
+= Associe chaque gastrite à sa caractéristique. ⇒ H. pylori : antrale ; auto-immune : fundique ; chimique : AINS ; granulomateuse : Crohn
+~ Gastrites : quel trait pour chacune ?
+~ Relie chaque type de gastrite à sa particularité.
+
+@ r61-oedm-generalise
+= Associe chaque cause d’œdèmes généralisés à son mécanisme principal. ⇒ Insuffisance cardiaque : baisse du débit, système rénine-angiotensine ; néphrotique : hypoalbuminémie et rétention ; cirrhose : vasodilatation splanchnique
+~ Œdèmes diffus : quel mécanisme pour chaque maladie ?
+~ Relie cœur, foie, rein à leur mécanisme d’œdème.
+
+@ r61-kepi-pro
+= Associe chaque exposition professionnelle au cancer ⇒ Amiante : mésothéliome
+~ Travail et cancer : quelle tumeur pour chaque exposition ?
+~ Amiante, bois, silice : quel cancer pour chacun ?
+
+@ r61-cnst-e3-lax1
+= Laxatif et mécanisme : appariez. ⇒ Appariement
+~ Laxatifs : comment agit chacun ?
+~ Relie chaque laxatif à son mode d’action.
+
+@ lot-277-21
+= Associe chaque examen à sa place dans la recherche d’un calcul de la VBP. ⇒ Échographie : première intention ; bili-IRM : non invasive ; écho-endoscopie : la plus sensible ; CPRE : thérapeutique
+~ Calcul de la voie biliaire principale : quelle place pour chaque examen ?
+~ Relie chaque exploration des voies biliaires à son intérêt.
+
+@ r61-bili-l-vbp1
+= Examen et caractéristique : appariez. ⇒ Appariement
+~ Voies biliaires : quel trait pour chaque examen ?
+~ Bili-IRM, écho-endoscopie, CPRE : que distingue chacune ?
+
+@ r61-nfec-poids
+= Associez l’IMC de départ à la prise de poids recommandée. ⇒ IMC normal → 11,5 à 16 kg
+~ Femme enceinte : combien de kilos prendre selon l’IMC ?
+~ Relie chaque corpulence à la prise de poids conseillée.
+
+@ r61-vomi-r2-enf1
+= Associer le tableau de l’enfant à la cause de vomissements. ⇒ Appariement
+~ Enfant qui vomit : quelle cause pour chaque tableau ?
+~ Relie chaque petit patient vomisseur à son diagnostic.
+
+@ r61-nvas-l-vas1
+= Néphropathie vasculaire et indice diagnostique : appariez. ⇒ Appariement
+~ Rein et vaisseaux : quel indice pour chaque néphropathie ?
+~ Relie chaque néphropathie vasculaire à ce qui l’évoque.
+
+@ edn-263-adamts13
+= Associez chaque forme de MAT à sa cause. ⇒ PTT → déficit en ADAMTS13
+~ Microangiopathies thrombotiques : quelle cause pour chacune ?
+~ Relie chaque MAT à son origine.
+
+@ edn-261-croissants
+= Associez chaque lésion glomérulaire élémentaire à sa définition. ⇒ Croissant → prolifération extracapillaire
+~ Biopsie rénale : que désigne chaque lésion ?
+~ Relie chaque lésion du glomérule à sa définition.
+
+@ edn-261-depots
+= Associez chaque glomérulopathie à son aspect histologique. ⇒ Lésions minimes → fusion des pédicelles
+~ Glomérulopathies : que voit-on à la biopsie ?
+~ Relie chaque maladie glomérulaire à son histologie.
+
+@ r61-nglo-a-his1
+= Néphropathie et histologie : appariez. ⇒ Appariement
+~ Histologie du rein : quel aspect pour chaque néphropathie ?
+~ Relie chaque syndrome glomérulaire à son image de biopsie.
+
+@ r61-nglo-a-les1
+= Lésion et exemple : appariez. ⇒ Appariement
+~ Lésions du glomérule : quel exemple pour chacune ?
+~ Relie chaque anomalie histologique à une néphropathie.
+
+@ lot-277-04
+= Associe chaque complication de la lithiase vésiculaire à son mécanisme. ⇒ Cholécystite : calcul enclavé dans le cystique ; migration : passage dans la VBP ; iléus biliaire : fistule
+~ Calculs biliaires : comment naît chaque complication ?
+~ Relie chaque complication lithiasique à l’obstacle.
+
+@ r61-dch-j3-mec1
+= Associer chaque mécanisme de diarrhée à son indice ⇒ Appariement
+~ Diarrhée chronique : quel indice pour chaque mécanisme ?
+~ Osmotique, sécrétoire, motrice, malabsorption : quel signe pour chacune ?
+
+@ r61-vomi-examens
+= Associez chaque suspicion à l’examen de première intention. ⇒ Sténose du pylore → échographie abdominale
+~ Vomissements : quel examen demander d’abord ?
+~ Relie chaque cause suspectée de vomissements à son examen.
+
+@ r61-vomi-l-exa1
+= Cause et signe d’imagerie : appariez. ⇒ Appariement
+~ Imagerie des vomissements : que voit-on dans chaque cause ?
+~ Relie chaque maladie qui fait vomir à son image.
+
+@ r61-kenf-l-pre1
+= Prédisposition et risque associé : appariez. ⇒ Appariement
+~ Enfant prédisposé au cancer : quel risque pour chaque syndrome ?
+~ Relie chaque syndrome pédiatrique à son risque tumoral.
+
+@ r61-hemr-e3-dd1
+= Indice proctologique et diagnostic : appariez. ⇒ Appariement
+~ Anus douloureux ou extériorisé : quel diagnostic ?
+~ Relie chaque indice à l’anus à sa maladie.
+
+@ r61-tcan-l-tox1
+= Toxicité et caractéristique : appariez. ⇒ Appariement
+~ Toxicité de la radiothérapie : aiguë, tardive ou cancer ?
+~ Relie chaque effet des rayons à sa description.
+
+@ lot-288-08
+= Associez chaque diagnostic à son élément distinctif. ⇒ Abcès anal → induration rouge fébrile
+~ Douleur anale : qu’est-ce qui distingue chaque lésion ?
+~ Relie chaque diagnostic proctologique à son trait.
+
+@ r61-hemr-l-dif1
+= Diagnostic et signe : appariez. ⇒ Appariement
+~ Que voit-on dans chaque lésion anale ?
+~ Fissure, abcès, marisque, thrombose : quel aspect pour chacun ?
+
+@ r61-tcan-c-cib1
+= Traitement anticancéreux et cible : appariez. ⇒ Appariement
+~ Anticancéreux : sur quelle cible agit chacun ?
+~ Relie trastuzumab, osimertinib, pembrolizumab, ipilimumab à leur cible.
+
+@ r61-div-a-epi1
+= Âge et fréquence de la diverticulose : appariez. ⇒ Appariement
+~ Diverticules du côlon : quelle fréquence pour chaque situation ?
+~ Relie chaque âge ou événement à sa fréquence.
+
+@ r61-amgr-e3-sig1
+= Carence de malabsorption et signe : appariez. ⇒ Appariement
+~ Malabsorption : quel signe pour chaque vitamine manquante ?
+~ Relie chaque carence vitaminique à son expression.
+
+@ r61-lith-l-fac1
+= Facteur et calcul favorisé : appariez. ⇒ Appariement
+~ Urines et calculs : que favorise chaque anomalie ?
+~ Relie chaque facteur lithogène à sa conséquence.
+
+@ r61-apsp-i-ben1
+= Effet du sport et catégorie : appariez. ⇒ Appariement
+~ Sport : bénéfice ou risque ?
+~ Relie chaque effet de l’activité physique à sa catégorie.
+
+@ lot-292-05
+= Associez chaque syndrome paranéoplasique au cancer typique. ⇒ Lambert-Eaton → cancer bronchique à petites cellules
+~ Paranéoplasique : quel cancer derrière chaque syndrome ?
+~ Relie chaque signe à distance à sa tumeur.
+
+@ r61-dgk-l-pnp1
+= Syndrome paranéoplasique et cancer classique : appariez. ⇒ Appariement
+~ Quel cancer donne quel syndrome paranéoplasique ?
+~ Relie hypercalcémie, Cushing, polyglobulie et hippocratisme à leur cancer.
+
+@ r61-hemu-a-mec1
+= Hématurie et mécanisme : appariez. ⇒ Appariement
+~ Hématurie : quel exemple pour chaque niveau ?
+~ Du glomérule à la vessie : quel mécanisme d’hématurie ?
+
+@ r61-irc-a-cau1
+= Cause et part des IRC terminales : appariez. ⇒ Appariement
+~ Dialyse : quelle part pour chaque maladie rénale ?
+~ Relie chaque cause d’IRC terminale à sa place.
+
+@ r61-hemr-i-pho1
+= Aspect et type d’hémorroïde : appariez. ⇒ Appariement
+~ Hémorroïde externe, interne ou marisque : quel aspect ?
+~ Relie chaque image proctologique à son nom.
+
+@ r61-oedm-i-phy1
+= Cause d’œdèmes et mécanisme : appariez. ⇒ Appariement
+~ Œdèmes : que se passe-t-il dans chaque maladie ?
+~ Relie chaque cause d’œdème à son mécanisme.
+
+@ r61-tcan-y2-dos1
+= Associer chaque notion de dose à sa définition. ⇒ Appariement
+~ Radiothérapie : que désigne chaque terme de dose ?
+~ Gray, sievert, fractionnement : relie chacun à son sens.
+
+@ r61-kepi-methodes
+= Associe chaque indicateur à sa source principale en France ⇒ Mortalité : certificats de décès (CépiDc)
+~ Statistiques du cancer : d’où vient chaque chiffre ?
+~ Relie mortalité, incidence et prévalence à leur source.
+
+@ r61-vomi-i-tre1
+= Cause de vomissements et traitement : appariez. ⇒ Appariement
+~ Enfant qui vomit : que faire pour chaque cause ?
+~ Relie chaque diagnostic de vomissements à sa prise en charge.
+
+@ r61-hepm-t-exa1
+= Hépatomégalie : signe associé évocateur ? ⇒ Appariement
+~ Gros foie : quelle cause selon le signe associé ?
+~ Relie chaque signe accompagnant l’hépatomégalie à son origine.
+
+@ r61-el-o-k2
+= Facteur et effet sur la kaliémie : appariez. ⇒ Appariement
+~ Potassium : que provoque chaque facteur ?
+~ Relie chaque situation à son effet sur le potassium.
+
+@ r61-nglo-t-iga2
+= Hématurie après une angine : délai ? ⇒ Appariement
+~ Hématurie post-infectieuse : quelle néphropathie selon le délai ?
+~ Relie chaque délai après infection à la glomérulopathie.
+
+@ r61-lith-a-typ1
+= Calcul et contexte : appariez. ⇒ Appariement
+~ Calculs rénaux : quel contexte pour chaque type ?
+~ Relie chaque nature de calcul à son terrain.
+
+@ r61-bili-c-cal1
+= Type de calcul et caractéristique : appariez. ⇒ Appariement
+~ Calculs biliaires : quel trait pour chaque type ?
+~ Cholestérolique, noir ou brun : que distingue chaque calcul ?
+
+@ r61-amgr-causes
+= Associez chaque mécanisme d’amaigrissement à une cause typique. ⇒ Hypercatabolisme → hyperthyroïdie
+~ Perte de poids : quelle cause pour chaque mécanisme ?
+~ Relie chaque façon de maigrir à une maladie.
+
+@ r61-pkad-n3-cli1
+= Associer chaque circonstance à son rôle dans le diagnostic de polykystose rénale ⇒ Appariement
+~ Polykystose : que signifie chaque circonstance ?
+~ Relie chaque constat à sa place dans la polykystose.
+
+@ lot-294-11
+= Associez chaque famille de chimiothérapie à son mécanisme. ⇒ Taxanes → stabilisation des microtubules
+~ Chimiothérapie : comment agit chaque famille ?
+~ Relie chaque classe de cytotoxiques à son action sur la cellule.
+
+@ r61-tcan-i-tci1
+= Thérapie ciblée et cible : appariez. ⇒ Appariement
+~ Thérapies ciblées : quelle cible pour chaque nom ?
+~ Relie trastuzumab, cétuximab, bévacizumab et imatinib à leur cible.
+
+@ r61-tcan-k3-chimio1
+= Associer chaque famille de chimiothérapie à son mécanisme ⇒ Appariement
+~ Cytotoxiques : que bloque chacun ?
+~ Relie gemcitabine, vincristine, cisplatine et étoposide à leur mécanisme.
+
+@ r61-el-e3-ab1
+= Trouble acide-base primaire et compensation : appariez. ⇒ Appariement
+~ Acide-base : comment l’organisme compense-t-il ?
+~ Relie chaque trouble acide-base à sa compensation.
+
+@ r61-dgest-m-pec1
+= Diabète gestationnel : associer mesure et cible ⇒ Associer
+~ Diabète gestationnel : quelle cible pour chaque mesure ?
+~ Relie glycémies, calories et activité à leur objectif.
+
+@ r61-ugd-a-gas3
+= Gastrite et caractéristique : appariez. ⇒ Appariement
+~ Gastrites chroniques : quel trait pour chacune ?
+~ Relie chaque gastrite à son évolution ou marqueur.
+
+@ lot-299-03
+= Associez chaque tumeur à sa caractéristique moléculaire. ⇒ Glioblastome → IDH non muté
+~ Gliomes : quelle signature moléculaire pour chacun ?
+~ Relie chaque tumeur cérébrale à son anomalie génétique.
+
+@ r61-kepi-a-hpv1
+= Génotype HPV et pathologie : appariez. ⇒ Appariement
+~ HPV : que provoque ou couvre chaque élément ?
+~ Relie chaque génotype ou vaccin HPV à son sens.
+
+@ r61-cnst-a-exa1
+= Examen et indication dans la constipation : appariez. ⇒ Appariement
+~ Constipation : quand demander chaque examen ?
+~ Relie chaque exploration de la constipation à son indication.
+
+@ r61-tcan-l-hor1
+= Hormonothérapie et caractéristique : appariez. ⇒ Appariement
+~ Hormonothérapies : quel trait pour chacune ?
+~ Relie chaque hormonothérapie anticancéreuse à son usage ou risque.
+
+@ r61-bili-i-vbp1
+= Technique et moment : appariez. ⇒ Appariement
+~ Calcul du cholédoque : quand intervient chaque technique ?
+~ Relie chaque geste biliaire à son moment opératoire.
+
+@ r61-nfec-a-pds1
+= IMC avant grossesse et prise de poids recommandée : appariez. ⇒ Appariement
+~ Grossesse : quelle prise de poids pour quel IMC ?
+~ Relie chaque IMC de départ au nombre de kilos conseillé.
+
+@ r61-nglo-i-evo1
+= Évolution du SNLGM et fréquence : appariez. ⇒ Appariement
+~ Néphrose de l’enfant : quelle évolution pour chaque profil ?
+~ Relie chaque réponse aux corticoïdes à sa signification.
+
+@ r61-apsp-a-nut1
+= Objectif sportif et apport : appariez. ⇒ Appariement
+~ Sportif : que manger selon l’objectif ?
+~ Relie chaque but sportif à l’apport conseillé.
+
+@ lot-292-10
+= Associez chaque terme anatomopathologique à sa définition. ⇒ In situ → sans franchissement de la membrane basale
+~ Compte rendu d’anapath : que désigne chaque terme ?
+~ Relie chaque mot de la cancérologie à son sens.
+
+@ r61-dgk-a-voc1
+= Terme et définition : appariez. ⇒ Appariement
+~ Tumeur au microscope : que veut dire chaque mot ?
+~ Embole, différenciation, engainement : quelle définition pour chacun ?
+
+@ r61-dgk-n-ps1
+= Associer score OMS et état ⇒ Associer
+~ Score OMS : quel état pour chaque chiffre ?
+~ OMS 0, 2 ou 4 : que fait encore le patient ?
+
+@ r61-el-o-hca1
+= Cause d’hypocalcémie et mécanisme : appariez. ⇒ Appariement
+~ Hypocalcémie : que se passe-t-il dans chaque maladie ?
+~ Relie chaque calcium bas à son mécanisme.
+
+@ r61-dch-r-osm1
+= Associer valeur et interprétation ⇒ Associer
+~ Trou osmotique fécal : comment l’interpréter ?
+~ Relie chaque résultat fécal au type de diarrhée.
+
+@ r61-bili-a-cpl2
+= Complication et mécanisme : appariez. ⇒ Appariement
+~ Vésicule lithiasique : que se passe-t-il dans chaque accident ?
+~ Relie colique, cholécystite et iléus à leur mécanisme.
+
+@ r61-dnsa-l-pec1
+= Situation et voie de renutrition : appariez. ⇒ Appariement
+~ Renutrition : quelle voie choisir ?
+~ Relie chaque patient dénutri à la voie d’apport.
+
+@ edn-261-diabete
+= Associez chaque situation à la glomérulopathie la plus fréquente. ⇒ Enfant néphrotique → lésions glomérulaires minimes
+~ Quelle glomérulopathie domine dans chaque situation ?
+~ Relie chaque patient rénal à la maladie glomérulaire la plus fréquente.
+
+@ r61-nglo-a-epi1
+= Glomérulopathie et terrain : appariez. ⇒ Appariement
+~ Glomérulopathies : quel terrain pour chacune ?
+~ Relie chaque atteinte glomérulaire à son épidémiologie.
+
+@ r61-nvas-i-sar1
+= Cause de sténose de l’artère rénale et caractéristique : appariez. ⇒ Appariement
+~ Artère rénale rétrécie : que distingue chaque cause ?
+~ Athérome ou fibrodysplasie : relie chaque élément à son trait.
+
+@ r61-amgr-c-mec1
+= Mécanisme d’amaigrissement et exemple : appariez. ⇒ Appariement
+~ Maigrir : quel exemple pour chaque mécanisme ?
+~ Apports, pertes, hypercatabolisme, malabsorption : quelle cause pour chacun ?
+
+@ r61-cnst-l-enf1
+= Indice et origine : appariez. ⇒ Appariement
+~ Enfant constipé : quelle origine pour chaque indice ?
+~ Relie chaque histoire de constipation infantile à sa cause.
+
+@ r61-tcan-i-chi1
+= Famille de chimiothérapie et mécanisme : appariez. ⇒ Appariement
+~ Chimiothérapies : quel mécanisme pour chaque molécule ?
+~ Relie cyclophosphamide, méthotrexate, vincristine et irinotécan à leur action.
+
+@ r61-dch-m-mec1
+= Associer mécanisme de diarrhée et argument ⇒ Associer
+~ Diarrhée chronique : quel argument pour quel mécanisme ?
+~ Relie les cinq mécanismes de diarrhée à leur signe.
+
+@ r61-bili-i-cho2
+= Situation et mécanisme lithogène : appariez. ⇒ Appariement
+~ Pourquoi des calculs biliaires dans chaque situation ?
+~ Relie chaque circonstance à son mécanisme lithogène.
+
+@ r61-ticr-a-his1
+= Tumeur cérébrale et trait : appariez. ⇒ Appariement
+~ Tumeurs cérébrales : quel trait pour chacune ?
+~ Glioblastome, médulloblastome, lymphome, astrocytome : que caractérise chacun ?
+
+@ r61-tcan-i-tox1
+= Chimiothérapie et toxicité spécifique : appariez. ⇒ Appariement
+~ Chimiothérapie : quel dégât pour chaque molécule ?
+~ Doxorubicine, cisplatine, capécitabine, bléomycine, oxaliplatine : quelle toxicité ?
+
+@ r61-apsp-enfant-pathologies
+= Associez chaque pathologie de l’enfant sportif à sa localisation. ⇒ Maladie d’Osgood-Schlatter → tubérosité tibiale antérieure
+~ Enfant sportif : où siège chaque maladie de croissance ?
+~ Relie chaque ostéochondrose ou lésion à son os.
+
+@ r61-hepm-a-exa1
+= Orientation et examen : appariez. ⇒ Appariement
+~ Gros foie : quel examen pour chaque hypothèse ?
+~ Relie chaque piste hépatique à son exploration.
+
+@ r61-ca-n-ecg1
+= Associer trouble ionique et signe ECG ⇒ Associer
+~ ECG et ions : quel signe pour chaque trouble ?
+~ Calcium et potassium : que montre l’ECG ?
+
+@ r61-dch-i-enf1
+= Contexte de diarrhée chronique et hypothèse : appariez. ⇒ Appariement
+~ Diarrhée qui dure chez l’enfant : quelle cause évoquer ?
+~ Relie chaque profil d’enfant diarrhéique à une hypothèse.
+
+@ edn-266-echo
+= Associez chaque âge au critère échographique (antécédent familial connu). ⇒ 15-39 ans → ≥ 3 kystes au total
+~ Polykystose familiale : combien de kystes selon l’âge ?
+~ Relie chaque âge au critère échographique de polykystose.
+
+@ r61-hern-a-ana2
+= Type de hernie et trait : appariez. ⇒ Appariement
+~ Hernies de l’aine : par où passe chacune ?
+~ Oblique externe, directe, crurale : quel trait pour chacune ?
+
+@ r61-nfec-c-bes1
+= Trimestre et supplément énergétique : appariez. ⇒ Appariement
+~ Femme enceinte : combien de calories en plus par trimestre ?
+~ Relie chaque trimestre à son surplus d’énergie.
+
+@ r61-amgr-i-mal2
+= Cause et mécanisme : appariez. ⇒ Appariement
+~ Maldigestion, malabsorption, grêle court : quelle cause pour chacun ?
+~ Relie chaque maladie digestive à son mécanisme d’amaigrissement.
+
+@ r61-hern-a-fdr1
+= Hernie et facteur favorisant : appariez. ⇒ Appariement
+~ Hernies : que favorise chaque terrain ?
+~ Relie inguinale, éventration et ombilicale à leur facteur.
+
+@ r61-dch-l-med1
+= Médicament et mécanisme de diarrhée : appariez. ⇒ Appariement
+~ Diarrhée médicamenteuse : comment agit chaque produit ?
+~ Relie chaque médicament à son atteinte digestive.
+
+@ edn-281-06-v58
+= Associez chaque complication à sa manifestation. ⇒ Sténose biliaire → ictère, cholestase
+~ Pancréatite chronique : que provoque chaque complication ?
+~ Relie sténose, thrombose et fistule pancréatiques à leur signe.
+
+@ r61-ugd-i-gas2
+= Localisation d’ulcère et suivi : appariez. ⇒ Appariement
+~ Ulcère gastrique ou duodénal : quel suivi ?
+~ Relie chaque ulcère ou contrôle à sa surveillance.
+
+@ r61-apsp-a-enf1
+= Pathologie et mécanisme : appariez. ⇒ Appariement
+~ Enfant sportif : quel mécanisme pour chaque lésion ?
+~ Relie chaque blessure du jeune sportif à sa cause.
+
+@ r61-dnsa-a-fdr1
+= Facteur de risque et catégorie : appariez. ⇒ Appariement
+~ Dénutrition du sujet âgé : dans quelle catégorie ranger chaque facteur ?
+~ Relie chaque facteur nutritionnel à son type.
+
+@ r61-pchr-a-eti1
+= Pancréatite auto-immune : type et association ? ⇒ Appariement
+~ Pancréatite : à quoi s’associe chaque type ?
+~ Auto-immune type 1, type 2 ou hypercalcémie : quelle maladie ?
+
+@ r61-hepm-a-cau1
+= Hépatomégalie et cause : appariez. ⇒ Appariement
+~ Gros foie : quelle cause pour chaque aspect ?
+~ Relie chaque constat à la palpation à sa maladie.
+
+@ r61-hepm-masse-siege
+= Associez chaque siège de masse à sa cause typique. ⇒ Fosse iliaque droite → cancer du cæcum
+~ Masse abdominale : quel organe selon le siège ?
+~ Relie chaque zone de l’abdomen à la masse typique.
+
+@ r61-tcan-i-rx1
+= Situation et dose de radiothérapie : appariez. ⇒ Appariement
+~ Radiothérapie : combien de grays dans chaque cas ?
+~ Relie chaque situation à la dose de rayons.
+
+@ r61-pkad-a-ad2
+= Gène et évolution : appariez. ⇒ Appariement
+~ PKD1, PKD2, PKHD1 : quelle évolution pour chaque gène ?
+~ Relie chaque mutation à sa polykystose.
+
+@ r61-nfec-a-fol2
+= Situation et dose d’acide folique : appariez. ⇒ Appariement
+~ Acide folique : quelle dose pour quelle femme ?
+~ Relie chaque situation périconceptionnelle à la supplémentation.
+
+@ r61-oedm-j3-loc1
+= Associer chaque œdème localisé à son mécanisme ⇒ Appariement
+~ Œdème d’une seule jambe : quel mécanisme pour chaque cause ?
+~ Thrombose, érysipèle, lymphœdème : comment naît chaque œdème ?
+
+@ r61-oedm-starling
+= Associe chaque œdème localisé à son mécanisme. ⇒ TVP : pression veineuse ; lymphœdème : défaut de drainage ; érysipèle : perméabilité capillaire
+~ Phlébite, curage, érysipèle : pourquoi l’œdème ?
+~ Relie chaque gonflement localisé à sa physiopathologie.
+
+@ edn-284-01-v58
+= Associez chaque sous-type de SII à sa définition. ⇒ SII-C → selles dures prédominantes
+~ Intestin irritable : que désigne chaque sous-type ?
+~ SII-C, SII-D, SII-M, SII-NC : quelles selles pour chacun ?
+
+@ r61-sii-h3-sous1
+= Associer chaque sous-type de SII à sa définition ⇒ Appariement
+~ SII : quel type de selles définit chaque forme ?
+~ Côlon irritable : relie chaque sous-type à son profil de Bristol.
+
+@ r61-sii-n3-sty1
+= Associer chaque profil de selles au sous-type de SII ⇒ Appariement
+~ Selles dures ou molles : quel sous-type de SII ?
+~ Relie chaque répartition des selles à la forme d’intestin irritable.
+
+@ r61-colu-q3-mec1
+= Cancer de l’endomètre : relier chaque facteur de risque à son mécanisme ⇒ Appariement
+~ Endomètre et cancer : comment agit chaque facteur de risque ?
+~ Relie chaque facteur de cancer de l’endomètre à son mécanisme.
+
+@ edn-258-hypovolemie
+= Index urinaire en faveur d’une IR fonctionnelle ou d’une nécrose tubulaire aiguë ? ⇒ Fonctionnelle : Na urinaire < 20, FENa < 1 % ; NTA : FENa > 2 %
+~ Indices urinaires : rein fonctionnel ou nécrose tubulaire ?
+~ IRA : que suggère chaque index, cause fonctionnelle ou tubulaire ?
+
+@ lot-287-08
+= Range chaque situation : scanner ou coloscopie ? ⇒ Scanner injecté : diagnostic de diverticulite ; coloscopie : à distance après une forme compliquée ou atypique
+~ Diverticules du côlon : scanner ou coloscopie ?
+~ Quel examen choisir dans chaque cas : scanner ou coloscopie ?
+
+@ lot-292-11
+= Bilan d’extension ou bilan préthérapeutique ? ⇒ FEVG avant anthracyclines : préthérapeutique
+~ Cancer : examen d’extension ou bilan avant traitement ?
+~ À quel bilan appartient chaque examen : extension ou préthérapeutique ?
+
+@ lot-288-04
+= Hémorroïdes internes ou externes ? ⇒ Sous la ligne pectinée : externes
+~ Hémorroïdes : le trait est-il celui des internes ou des externes ?
+~ Trie ces caractères : hémorroïdes internes ou externes.
+
+@ edn-263-arteres
+= Atteinte des gros vaisseaux ou des petits vaisseaux rénaux ? ⇒ Sténose de l’artère rénale : gros
+~ Néphropathie vasculaire : gros ou petits vaisseaux ?
+~ Quel calibre de vaisseau rénal touche chaque maladie ?
+
+@ edn-282-01-v58
+= Maladie de Crohn ou rectocolite hémorragique ? ⇒ Atteinte continue débutant au rectum : RCH
+~ MICI : trait de Crohn ou de rectocolite hémorragique ?
+~ Crohn ou RCH : à laquelle rattacher chaque élément ?
+
+@ edn-260-albuminurie
+= Range chaque argument : origine néphrologique ou urologique ? ⇒ Néphrologique : protéinurie, cylindres, HTA, insuffisance rénale ; urologique : caillots, douleur lombaire, terrain tabagique
+~ Hématurie : l’argument est-il néphrologique ou urologique ?
+~ Sang dans les urines : cause rénale ou urologique ?
+
+@ lot-277-18
+= Imagerie indiquée ou non ? ⇒ Indiquée : douleur biliaire, complication ; non : dépistage chez un asymptomatique
+~ Calculs biliaires : faut-il une imagerie ?
+~ Suspicion de lithiase biliaire : l’imagerie est-elle indiquée ou non ?
+
+@ lot-272-06
+= Test invasif ou non invasif ? ⇒ Invasif : biopsies ; non invasif : test respiratoire, antigène fécal, sérologie
+~ Helicobacter pylori : ce test est-il invasif ou non ?
+~ Recherche de H. pylori : trie les tests, invasifs ou non.
+
+@ lot-286-04
+= Range chaque élément : diarrhée toxinique ou invasive ? ⇒ Toxinique : aqueuse, abondante, sans fièvre ; invasive : fièvre, sang, glaires, douleurs
+~ Diarrhée aiguë : mécanisme toxinique ou invasif ?
+~ Que suggère chaque élément : diarrhée toxinique ou invasive ?
+
+@ rgo-diagnostic
+= Symptôme typique de RGO ou signe d’alarme ? ⇒ Dysphagie : signe d’alarme
+~ Reflux : signe typique ou signe d’alarme ?
+~ Brûlures d’estomac : le signe est-il typique ou inquiétant ?
+
+@ edn-265-scanner
+= Quelle imagerie en première intention ? ⇒ Scanner sans injection en général ; échographie chez l’enceinte et l’enfant
+~ Colique néphrétique : scanner ou échographie d’abord ?
+~ Suspicion de calcul urinaire : quelle imagerie pour chaque patient ?
+
+@ r61-lith-ancien
+= Lithiase urinaire : ancienne règle ou règle actuelle ? ⇒ Ancienne : restriction calcique, hyperhydratation en crise ; actuelle : calcium normal, scanner
+~ Calculs urinaires : conseil dépassé ou actuel ?
+~ Trie ces énoncés sur la lithiase : anciens ou actuels.
+
+@ r61-kepi-col-dep
+= Dépistage du col : ancienne règle ou règle actuelle ? ⇒ Actuelle : test HPV tous les 5 ans de 30 à 65 ans
+~ Cancer du col : dépistage d’hier ou d’aujourd’hui ?
+~ Trie ces règles de dépistage du col : anciennes ou actuelles.
+
+@ r61-kepi-fdr2
+= Range chaque facteur : comportemental ou environnemental et professionnel ? ⇒ Comportemental : tabac, alcool ; professionnel : amiante
+~ Facteur de cancer : comportement ou environnement ?
+~ Cancer : ce facteur est-il comportemental, ou environnemental et professionnel ?
+
+@ edn-270-02-qc
+= Argument pour une lombalgie commune ou secondaire ? ⇒ Douleur nocturne et fièvre : secondaire
+~ Mal de dos : lombalgie commune ou secondaire ?
+~ L’élément plaide-t-il pour une lombalgie commune ou secondaire ?
+
+@ r61-apsp-benefices
+= Bénéfice ou risque de la pratique sportive ? ⇒ Mort subite à l’effort : risque
+~ Sport : l’effet est-il un bénéfice ou un risque ?
+~ Trie ces conséquences du sport : bénéfiques ou risquées.
+
+@ lot-299-02
+= Tumeur primitive du système nerveux central ou de ses annexes ? ⇒ Méningiome : annexes
+~ Tumeur du système nerveux : cerveau et moelle, ou annexes ?
+~ Trie ces tumeurs : système nerveux central ou ses annexes.
+
+@ lot-294-15
+= Classez chaque thérapie ciblée : anticorps monoclonal ou inhibiteur de tyrosine kinase ? ⇒ Suffixe -mab → anticorps monoclonal
+~ Anticancéreux ciblé : anticorps ou inhibiteur de tyrosine kinase ?
+~ À quelle catégorie appartient chaque thérapie ciblée ?
+
+@ r61-vomi-causes-adulte
+= Cause digestive ou extradigestive de vomissements ? ⇒ Hypercalcémie : extradigestive
+~ Adulte qui vomit : cause digestive ou non ?
+~ Trie ces causes de vomissements : digestives ou extradigestives.
+
+@ r61-vomi-aigu-chronique
+= Vomissements : orientation aiguë ou chronique ? ⇒ Gastroparésie diabétique : chronique
+~ Vomissements : tableau aigu ou chronique ?
+~ Trie ces causes de vomissements : aiguës ou chroniques.
+
+@ dg-macrosomie
+= Complication maternelle ou fœtale et néonatale ? ⇒ Macrosomie : fœtale
+~ Diabète gestationnel : risque pour la mère ou pour l’enfant ?
+~ Trie ces complications : maternelles, ou fœtales et néonatales.
+
+@ lot-295-09
+= Médecine complémentaire ou alternative ? ⇒ Complémentaire : associée aux traitements ; alternative : les remplace
+~ Cancer : pratique complémentaire ou alternative ?
+~ Le recours est-il complémentaire ou alternatif au traitement ?
+
+@ r61-agra-postchimio-vs
+= Agranulocytose post-chimiothérapie ou médicamenteuse accidentelle ? ⇒ Chimiothérapie : attendue, prévisible ; accidentelle : imprévisible, médicament contre-indiqué
+~ Neutrophiles effondrés : chimiothérapie ou accident médicamenteux ?
+~ À quelle agranulocytose se rattache chaque trait ?
+
+@ edn-261-hemorragie
+= Classez chaque situation : indication ou contre-indication à la biopsie rénale ? ⇒ Rein unique → contre-indication
+~ Biopsie rénale : faut-il la faire ou s’en abstenir ?
+~ Trie ces situations : biopsie rénale indiquée ou contre-indiquée.
+
+@ lot-294-07
+= Classez chaque toxicité : aiguë ou tardive ? ⇒ Radiodermite érythémateuse → aiguë
+~ Toxicité d’un traitement anticancéreux : aiguë ou tardive ?
+~ Trie ces toxicités du cancer traité : aiguës ou tardives.
+
+@ lot-300-11
+= Cancer de l’endomètre de type 1 ou de type 2 ? ⇒ Type 1 : endométrioïde, hormonodépendant, bon pronostic ; type 2 : séreux, cellules claires, agressif
+~ Endomètre : cancer de type 1 ou 2 ?
+~ À quel type de cancer de l’endomètre appartient chaque trait ?
+
+@ edn-259-biopsie
+= Range chaque situation : biopsie rénale indiquée ou non d’emblée ? ⇒ Adulte : biopsie quasi constante ; diabète typique et enfant pur : pas d’emblée
+~ Syndrome néphrotique : faut-il biopsier le rein d’emblée ?
+~ Biopsie rénale : indiquée d’emblée ou non ?
+
+@ edn-260-cylindres
+= Range chaque mécanisme : hématurie glomérulaire ou urologique ? ⇒ Glomérulaire : lésion de la membrane basale ; urologique : saignement de la voie excrétrice
+~ Hématurie : mécanisme du glomérule ou des voies urinaires ?
+~ Trie ces mécanismes d’hématurie : glomérulaires ou urologiques.
+
+@ edn-263-dysplasie
+= Sténose athéromateuse ou fibrodysplasique ? ⇒ Femme jeune : fibrodysplasie
+~ Sténose de l’artère rénale : athérome ou fibrodysplasie ?
+~ Trie ces éléments : sténose rénale athéromateuse ou fibrodysplasique.
+
+@ lot-277-03
+= Calcul cholestérolique ou pigmentaire ? ⇒ Cholestérolique : jaune, 80-90 %, radiotransparent ; pigmentaire : noir ou brun, hémolyse, infection
+~ Lithiase biliaire : cholestérol ou pigment ?
+~ À quel type de calcul biliaire se rattache chaque trait ?
+
+@ r61-dnsa-obesite-consequences
+= Conséquence négative ou effet protecteur de l’obésité chez le sujet âgé ? ⇒ Moins de fractures du col fémoral : protecteur
+~ Obésité du sujet âgé : cet effet est-il néfaste ou protecteur ?
+~ Trie ces effets de l’obésité après 70 ans : négatifs ou protecteurs.
+
+@ lot-296-02
+= Mécanisme immunoallergique ou toxique ? ⇒ Immunoallergique : brutal, dose-indépendant ; toxique : progressif, dose-dépendant
+~ Agranulocytose médicamenteuse : immunoallergique ou toxique ?
+~ À quel mécanisme d’agranulocytose appartient chaque trait ?
+
+@ r61-apsp-endurance-force
+= Particularité nutritionnelle des sports d’endurance ou du développement musculaire ? ⇒ Recharge glucidique avant l’épreuve : endurance
+~ Nutrition du sportif : pour l’endurance ou pour le muscle ?
+~ Trie ces repères nutritionnels : endurance ou prise de muscle.
+
+@ r61-irc-z-ag1
+= MRC : cause d’aggravation aiguë réversible ou évolution propre ? ⇒ Aiguë : déshydratation, AINS, iode, obstacle, IEC si hypovolémie ; propre : poussée de la néphropathie
+~ Rein chronique qui s’aggrave : cause réversible ou évolution de la maladie ?
+~ Baisse du DFG : facteur aigu réversible ou évolution propre ?
+
+@ r61-cnst-causes
+= Constipation fonctionnelle ou cause organique ? ⇒ Hypothyroïdie : organique
+~ Constipation : fonctionnelle ou organique ?
+~ Trie ces causes de constipation : fonctionnelles ou organiques.
+
+@ lot-272-12
+= Ulcère à biopsier et contrôler, ou non ? ⇒ Gastrique : biopsies et contrôle ; duodénal : pas de risque de cancer
+~ Ulcère gastroduodénal : biopsie et contrôle, ou non ?
+~ Selon le siège, cet ulcère impose-t-il des biopsies ?
+
+@ lot-289-04
+= Hernie inguinale indirecte (oblique externe) ou directe ? ⇒ Enfant : indirecte
+~ Hernie de l’aine : indirecte ou directe ?
+~ À quelle hernie inguinale appartient chaque trait ?
+
+@ edn-276-02-v58
+= Classez chaque cause : hépatomégalie diffuse ou focale (tumorale) ? ⇒ Diffuse : foie cardiaque
+~ Gros foie : atteinte diffuse ou focale ?
+~ Trie ces causes d’hépatomégalie : diffuses ou focales.
+
+@ edn-266-anevrisme
+= Classez chaque complication : rénale ou extrarénale ? ⇒ Rénale : infection de kyste
+~ Polykystose : complication du rein ou d’ailleurs ?
+~ Trie ces complications de la polykystose : rénales ou extrarénales.
+
+@ lot-277-11
+= Classe les signes de la triade de Charcot dans leur ordre d’apparition. ⇒ Douleur, fièvre, ictère
+~ Angiocholite : quel signe apparaît d’abord, puis lesquels ?
+~ Remets la triade de Charcot dans sa chronologie.
+
+@ r61-cgen-h3-hist1
+= Histoire naturelle d’un carcinome : ordre des étapes. ⇒ Ordre
+~ De la cellule anormale aux métastases : quelles étapes ?
+~ Ordonne l’évolution naturelle d’un cancer épithélial.
+
+@ r61-canc-n3-gen1
+= Parcours en cancérologie : remettre les étapes dans l’ordre ⇒ Ordre
+~ Patient atteint d’un cancer : quelles étapes jusqu’au traitement ?
+~ Du diagnostic au soin : ordonne le parcours en cancérologie.
+
+@ edn-292-03-v58
+= Ordonnez la démarche diagnostique d’un cancer. ⇒ Suspicion, preuve histologique, bilans, RCP, annonce
+~ Cancer suspecté : quelles étapes jusqu’au traitement ?
+~ De la suspicion à la décision : ordonne la démarche en cancérologie.
+
+@ r61-dgk-d3-dem1
+= Démarche diagnostique d’un cancer : dans l’ordre ? ⇒ Ordre
+~ Suspicion de tumeur maligne : quelle étape, puis lesquelles ?
+~ Ordonne les grandes étapes du diagnostic de cancer.
+
+@ r61-nglo-o3-urg1
+= Suspicion de GNRP : remettre la prise en charge dans l’ordre ⇒ Ordre
+~ Glomérulonéphrite rapidement progressive : que faire, dans quel ordre ?
+~ Ordonne la conduite urgente devant une GNRP suspectée.
+
+@ r61-bili-m3-ang1
+= Triade de Charcot : remettre les signes dans l’ordre d’apparition ⇒ Ordre
+~ Infection des voies biliaires : quel signe d’abord, puis lesquels ?
+~ Douleur, fièvre, ictère : quel est leur ordre d’apparition ?
+
+@ r61-kepi-fdr
+= Ordonne les facteurs selon la part des cancers attribuables en France ⇒ Tabac, alcool, alimentation et surpoids
+~ Causes évitables de cancer : de la plus à la moins importante ?
+~ Range ces facteurs selon leur part dans les cancers français.
+
+@ lot-280-04
+= Classe les étapes de la démarche devant une ascite récente. ⇒ Examen clinique, échographie, ponction exploratrice, analyses, bilan étiologique orienté
+~ Ascite récente : que faire d’abord, puis ensuite ?
+~ Ordonne le bilan d’un premier épanchement péritonéal.
+
+@ dg-insuline
+= Ordonnez la prise en charge d’un diabète gestationnel. ⇒ Mesures hygiéno-diététiques d’abord
+~ Diabète gestationnel découvert : que faire d’abord, puis ensuite ?
+~ Ordonne la prise en charge d’un diabète de grossesse.
+
+@ r61-acp-a3-chn1
+= Examen anatomopathologique : ordonnez la chaîne technique. ⇒ Ordre
+~ Prélèvement au laboratoire d’anapath : quelles étapes jusqu’à la lame ?
+~ Ordonne le traitement d’une pièce anatomopathologique.
+
+@ r61-bili-n3-ang1
+= Suspicion d’angiocholite lithiasique : remettre les examens dans l’ordre ⇒ Ordre
+~ Fièvre, douleur, ictère : quel examen, puis lequel ?
+~ Ordonne les examens d’une angiocholite supposée.
+
+@ r61-amgr-raisonnement
+= Ordonnez la démarche devant un amaigrissement involontaire de l’adulte. ⇒ Confirmer et quantifier la perte de poids
+~ Adulte qui maigrit sans le vouloir : quelle démarche ?
+~ Ordonne l’enquête devant une perte de poids involontaire.
+
+@ lot-285-09
+= Ordonnez la stratégie d’exploration d’une diarrhée chronique. ⇒ Interrogatoire, biologie, endoscopies, examens spécialisés
+~ Diarrhée qui dure : quelles étapes d’exploration ?
+~ Ordonne le bilan d’une diarrhée chronique.
+
+@ r61-dgk-u2-dem1
+= Ordonner la démarche diagnostique d’un cancer. ⇒ Ordre
+~ Cancer : après la suspicion, quelles étapes ?
+~ Ordonne le chemin entre biopsie et traitement.
+
+@ r61-hemu-c-arb3
+= Hématurie : premières étapes ? ⇒ Confirmer par ECBU
+~ Sang dans les urines : que faire d’abord ?
+~ Ordonne le début du bilan d’une hématurie.
+
+@ r61-canc-c-sym2
+= Compression médullaire métastatique : séquence ? ⇒ Corticoïdes à forte dose
+~ Métastase qui comprime la moelle : que faire, dans quel ordre ?
+~ Ordonne l’urgence d’une compression médullaire cancéreuse.
+
+@ r61-cgen-p-his1
+= Cancérogenèse : ordonnez les étapes. ⇒ Initiation
+~ Naissance d’un cancer : quelles étapes biologiques ?
+~ Ordonne les phases de la cancérogenèse.
+
+@ r61-dch-p3-ord1
+= Diarrhée chronique : ordre de la démarche d’exploration ⇒ Ordre
+~ Diarrhée chronique : quel examen d’abord, puis lesquels ?
+~ Ordonne les explorations d’une diarrhée prolongée.
+
+@ r61-obes-k3-evo1
+= Évolution naturelle de l’obésité : remettre les phases dans l’ordre ⇒ Ordre
+~ Obésité : comment évolue le poids au fil des ans ?
+~ Ordonne les phases d’installation de l’obésité.
+
+@ r61-bili-i3-choc1
+= Fièvre, ictère et hypotension : classer les gestes dans le temps ⇒ Ordre
+~ Angiocholite en choc : que faire d’abord, puis ensuite ?
+~ Ordonne les gestes devant une infection biliaire grave.
+
+@ lot-299-06
+= Ordonnez l’exploration d’une suspicion de tumeur intracrânienne de l’adulte. ⇒ IRM cérébrale avec injection
+~ Tumeur du cerveau suspectée : quels examens, dans quel ordre ?
+~ Ordonne le bilan d’une tumeur intracrânienne.
+
+@ r61-kepi-n2-att1
+= Cancers attribuables en France : classez du plus au moins fréquent. ⇒ Ordre
+~ Cancers évitables : quel facteur en cause le plus, puis lesquels ?
+~ Range ces facteurs par part de cancers attribuables.
+
+@ edn-260-lavage
+= Classe la prise en charge d’une hématurie caillotante avec rétention. ⇒ Sonde double courant, décaillotage, lavage continu, éclaircissement, bilan étiologique
+~ Rétention sur caillots : que faire, dans quel ordre ?
+~ Ordonne les gestes devant une vessie pleine de caillots.
+
+@ r61-asci-c-dem1
+= Ascite : démarche diagnostique ? ⇒ Examen clinique
+~ Ventre plein de liquide : quelle démarche ?
+~ Ascite : que faire d’abord, puis ensuite ?
+
+@ r61-cnst-traitement
+= Ordonnez la prise en charge d’une constipation chronique fonctionnelle de l’adulte. ⇒ Règles hygiéno-diététiques d’abord
+~ Constipation de l’adulte : quel traitement d’abord, puis lesquels ?
+~ Ordonne l’escalade contre une constipation fonctionnelle.
+
+@ r61-bili-r2-mig1
+= Ordre d’apparition des anomalies biologiques lors d’une migration ? ⇒ Ordre
+~ Calcul qui migre : quelle anomalie d’abord, puis lesquelles ?
+~ Ordonne les signes d’une migration lithiasique.
+
+@ edn-263-doppler
+= Ordonnez la démarche diagnostique d’une sténose de l’artère rénale. ⇒ Écho-Doppler des artères rénales d’abord
+~ Artère rénale rétrécie : quels examens, dans quel ordre ?
+~ Ordonne la recherche d’une sténose artérielle rénale.
+
+@ edn-252-orale
+= Ordonnez la stratégie de renutrition du sujet âgé dénutri. ⇒ Conseils diététiques et enrichissement
+~ Sujet âgé dénutri : quel moyen de renutrition d’abord ?
+~ Ordonne l’escalade de renutrition chez une personne âgée.
+
+@ r61-pchr-l-def2
+= Pancréatite chronique alcoolique : chronologie habituelle ? ⇒ Poussées aiguës douloureuses
+~ Pancréatite chronique : qu’observe-t-on d’abord, puis au fil des ans ?
+~ Ordonne l’histoire d’une pancréatite alcoolique.
+
+@ r61-obes-evolution
+= Ordonne les phases de l’évolution naturelle de l’obésité. ⇒ Constitution, entretien, fluctuations, chronicisation
+~ Histoire de l’obésité : quelles phases se succèdent ?
+~ De la prédisposition à la résistance : ordonne l’obésité.
+
+@ r61-irc-causes
+= Ordonne les causes d’IRC terminale de la plus à la moins fréquente ⇒ Vasculaire et hypertensive, diabète, glomérulopathies, polykystose
+~ Dialyse : quelle maladie rénale y mène le plus, puis lesquelles ?
+~ Range ces causes d’IRC terminale par fréquence décroissante.
+
+@ r61-colu-n-endo1
+= Cancer de l’endomètre : ordre de l’imagerie ⇒ Ordre
+~ Endomètre suspect : quelle imagerie d’abord, puis lesquelles ?
+~ Ordonne les images du bilan d’un cancer du corps utérin.
+
+@ r61-vomi-i-tre2
+= Sténose hypertrophique du pylore : séquence ? ⇒ Correction de la déshydratation et de l’alcalose
+~ Olive pylorique découverte : que faire d’abord, puis ensuite ?
+~ Ordonne le traitement d’une sténose du pylore.
+
+@ r61-ugd-a-gas4
+= Cascade de Correa : étapes ? ⇒ Gastrite chronique
+~ Helicobacter et cancer : quelles lésions se succèdent ?
+~ De l’inflammation au cancer gastrique : ordonne les lésions.
+
+@ r61-cnst-o-trt1
+= Constipation chronique de l’adulte : étapes du traitement ? ⇒ Mesures hygiéno-diététiques
+~ Constipé chronique : quelle mesure d’abord, puis lesquelles ?
+~ Range les traitements de la constipation par ordre d’utilisation.
+
+@ r61-obes-i-evo1
+= Obésité : phases évolutives ? ⇒ Prise de poids par bilan énergétique positif
+~ Prise de poids chronique : quelles phases se succèdent ?
+~ Du bilan positif à la résistance : ordonne l’obésité.
+
+@ r61-bili-o-cpre1
+= CPRE pour calcul cholédocien : étapes ? ⇒ Cathétérisme de la papille
+~ Retirer un calcul par endoscopie : quels gestes ?
+~ Ordonne le déroulement d’une CPRE.
+
+@ r61-el-o-ab2
+= Régulation acide-base : du plus rapide au plus lent ? ⇒ Tampons
+~ Équilibre acide-base : qui réagit en premier, puis ensuite ?
+~ Range ces systèmes tampons par rapidité d’action.
+
+@ lot-281-09
+= Ordonnez l’évolution typique de la pancréatite chronique alcoolique. ⇒ Poussées douloureuses et aiguës
+~ Pancréas et alcool : comment évolue la maladie ?
+~ Ordonne les signes d’une pancréatite chronique au fil des ans.
+
+@ r61-pchr-a-evo1
+= Pancréatite chronique alcoolique : chronologie ? ⇒ Douleurs et poussées
+~ Pancréatite de l’alcoolique : quels événements se succèdent ?
+~ De la douleur à l’insuffisance : ordonne la pancréatite chronique.
+
+@ r61-hepm-a-dem1
+= Masse de l’abdomen palpée : ordre de la démarche ? ⇒ Confirmer la masse
+~ Tu palpes une masse du ventre : quelle démarche ?
+~ Ordonne le raisonnement devant une masse abdominale palpée.
+
+@ r61-hepm-demarche
+= Ordonnez la démarche devant une masse abdominale. ⇒ Interrogatoire et examen clinique
+~ Masse de l’abdomen : quels examens successifs ?
+~ De l’interrogatoire au scanner : ordonne le bilan d’une masse.
+
+@ r61-amgr-i-exa1
+= Suspicion de maladie cœliaque : examens ? ⇒ Sérologie anti-transglutaminase IgA
+~ Maladie cœliaque : quel test d’abord, puis quelle suite ?
+~ Ordonne le diagnostic d’une maladie cœliaque.
+
+@ r61-pchr-a-pec2
+= Douleur de pancréatite chronique : escalade ? ⇒ Sevrage alcool et tabac
+~ Pancréatite chronique douloureuse : que proposer d’abord ?
+~ Ordonne le traitement de la douleur pancréatique chronique.
+
+@ r61-dab-lipase
+= Seuil de lipasémie (multiple de la normale) pour retenir une pancréatite aiguë ? ⇒ 3
+~ Pancréatite aiguë : à partir de combien de fois la normale la lipase ?
+~ Lipasémie et pancréatite aiguë : quel multiple de la normale ?
+~ Lipase élevée à combien de fois la normale pour parler de pancréatite ?
+
+@ edn-259-physiologique
+= Protéinurie physiologique maximale chez l’adulte, en mg par 24 heures ? ⇒ 150 mg/24 h
+~ Protéines urinaires de l’adulte : jusqu’à combien par 24 heures est-ce normal ?
+~ Protéinurie normale : quel maximum, en mg par jour ?
+~ Au-delà de combien de mg par 24 heures la protéinurie est-elle anormale ?
+
+@ edn-260-definition
+= Seuil d’hématurie microscopique, en hématies par millilitre ? ⇒ 10 000/mL
+~ Hématurie microscopique : à partir de combien d’hématies par mL ?
+~ ECBU : quel nombre d’hématies par mL définit l’hématurie ?
+~ Combien de globules rouges par mL d’urine pour une hématurie ?
+
+@ r61-obes-rebond-age
+= Âge habituel du rebond d’adiposité ? ⇒ 6 ans
+~ Courbe d’IMC : à quel âge remonte-t-elle normalement ?
+~ Rebond d’adiposité : vers quel âge ?
+~ À quel âge l’IMC de l’enfant recommence-t-il à monter ?
+
+@ r61-irc-protid
+= Apport protidique recommandé dans la MRC non dialysée ? ⇒ 0,8 g/kg/j
+~ Rein chronique non dialysé : combien de protéines par kg et par jour ?
+~ MRC avant dialyse : quel apport en protéines conseiller ?
+~ Insuffisant rénal chronique : ration protéique quotidienne (g/kg) ?
+
+@ r61-hepm-fleche
+= Flèche hépatique au-delà de laquelle on parle d’hépatomégalie ? ⇒ 12 cm
+~ Foie : au-delà de quelle flèche est-il trop gros (cm) ?
+~ Hépatomégalie : combien de centimètres sur la ligne médioclaviculaire ?
+~ Flèche hépatique normale : quel maximum, en cm ?
+
+@ r61-obes-epid
+= Prévalence de l’obésité chez l’adulte en France ? ⇒ 17 %
+~ Adultes français : quel pourcentage est obèse ?
+~ Obésité en France : combien d’adultes sur cent ?
+~ Quelle part des adultes a un IMC ≥ 30 en France ?
+
+@ r61-hca-norme
+= Valeurs normales de la calcémie totale ? ⇒ 2,20 à 2,60 mmol/L
+~ Calcium sanguin total : entre quelles valeurs est-il normal ?
+~ Calcémie : quelle fourchette normale, en mmol/L ?
+~ Bornes normales de la calcémie totale ?

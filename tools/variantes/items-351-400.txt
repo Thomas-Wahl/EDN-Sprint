@@ -9667,3 +9667,284 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 = Vrai ou faux sur l’impact de la pollution de l’air en France ? ⇒ Environ 40 000 décès par an liés aux PM2,5
 ~ Air pollué et santé en France : vrai ou faux ?
 ~ Particules fines et radon : vrai ou faux ?
+
+@ r61-prot-n3-comp1
+= Associer chaque complication de prothèse articulaire à son délai ou signe ⇒ Appariement
+~ Prothèse articulaire : quel signe pour chaque complication ?
+~ Relie chaque incident sur prothèse à son indice.
+
+@ r61-prot-q3-del1
+= Prothèse articulaire : relier chaque tableau à la complication ⇒ Appariement
+~ Prothèse douloureuse : quelle complication dans chaque cas ?
+~ Relie chaque histoire de prothèse à son diagnostic.
+
+@ r61-pa-d3-coif1
+= Manœuvre et tendon testé : appariez. ⇒ Appariement
+~ Épaule : quel tendon teste chaque manœuvre ?
+~ Relie chaque test de la coiffe à son muscle.
+
+@ lot-364-02
+= Associe chaque âge à la fracture ou au mécanisme typique. ⇒ Avant la marche : maltraitance ; premiers pas : fracture spiroïde du tibia ; adolescent : sport
+~ Fractures de l’enfant : laquelle à quel âge ?
+~ Relie chaque âge à sa fracture typique.
+
+@ r61-prot-x2-con1
+= Associer chaque anomalie de consolidation à sa définition. ⇒ Appariement
+~ Os mal consolidé : que désigne chaque terme ?
+~ Relie chaque défaut de consolidation à son sens.
+
+@ r61-aes-d3-ppe1
+= Paramètre de la prophylaxie post-exposition VIH et valeur : appariez. ⇒ Appariement
+~ Après un risque VIH : quel délai ou quelle durée ?
+~ Relie chaque repère du traitement post-exposition à son chiffre.
+
+@ r61-aes-ppe-delai
+= Associe chaque paramètre du traitement post-exposition à sa valeur. ⇒ Idéal : 4 h ; maximum : 48 h ; durée : 28 jours
+~ Traitement post-exposition au VIH : à chaque repère son chiffre.
+~ Risque VIH récent : quels délais pour traiter ?
+
+@ lot-363-13
+= Associe chaque mécanisme à la fracture de l’extrémité inférieure du radius. ⇒ Chute paume en extension : Pouteau-Colles ; poignet en flexion : Goyrand-Smith
+~ Poignet cassé : quelle fracture selon la chute ?
+~ Relie chaque mécanisme à la fracture du radius distal.
+
+@ r61-occ-d3-img1
+= Suspicion chez l’enfant et imagerie : appariez. ⇒ Appariement
+~ Ventre aigu de l’enfant : quelle imagerie pour chaque suspicion ?
+~ Relie chaque urgence digestive de l’enfant à son examen.
+
+@ lot-363-06
+= Associe chaque stade de Garden à sa description. ⇒ I : engrenée en valgus ; II : non déplacée ; III : déplacée, travées en varus ; IV : déplacement complet, travées parallèles
+~ Col du fémur : que décrit chaque stade de Garden ?
+~ Relie chaque stade de Garden à son déplacement.
+
+@ lot-363-19
+= Associe chaque complication à sa période. ⇒ Immédiate : ouverture, médian ; secondaire : déplacement, SDRC ; tardive : cal vicieux, rupture du long extenseur du pouce
+~ Fractures : quand survient chaque complication ?
+~ Relie chaque complication de fracture à son délai.
+
+@ r61-envi-m3-exp1
+= Associer chaque polluant environnemental à sa source ou son effet ⇒ Appariement
+~ Polluants : quelle origine ou quel effet pour chacun ?
+~ Relie chaque polluant à ce qui le caractérise.
+
+@ r61-envi-o3-src1
+= Pollution de l’environnement : relier chaque substance à son origine habituelle ⇒ Appariement
+~ D’où vient chaque polluant ?
+~ Radon, CO, plomb, particules : quelle source pour chacun ?
+
+@ r61-envi-r2-src1
+= Associer chaque polluant à sa source principale. ⇒ Appariement
+~ Quelle source émet surtout chaque polluant ?
+~ Relie chaque polluant de l’air à ce qui l’émet.
+
+@ lot-358-13
+= Associe chaque situation de pancréatite biliaire au traitement. ⇒ Angiocholite : CPRE urgente ; forme bénigne : cholécystectomie au même séjour
+~ Pancréatite biliaire : quel geste dans chaque situation ?
+~ Relie chaque forme de pancréatite biliaire à son traitement.
+
+@ lot-363-01
+= Associe chaque fracture à son profil épidémiologique. ⇒ Fémur proximal : femme vers 80 ans, mortalité 20-25 % à 1 an ; EIR : femme ménopausée, fracture sentinelle
+~ Fractures de fragilité ou accident : quel profil pour chacune ?
+~ Relie chaque fracture au patient typique.
+
+@ r61-pa-coiffe-diag
+= Associe chaque manœuvre au tendon testé ⇒ Jobe : supra-épineux
+~ Jobe, Patte, lift-off, palm-up : quel tendon pour chacun ?
+~ Relie chaque manœuvre d’épaule au tendon exploré.
+
+@ r61-pa-epaule-4
+= Associe chaque présentation de l’épaule à sa cause ⇒ Épaule gelée : capsulite rétractile
+~ Épaule douloureuse, bloquée ou gelée : quelle lésion ?
+~ Relie chaque tableau d’épaule à sa lésion.
+
+@ lot-367-03
+= Associez chaque maladie respiratoire professionnelle à son exposition typique. ⇒ Mésothéliome → amiante
+~ Poumon et travail : quelle exposition pour chaque maladie ?
+~ Relie chaque maladie respiratoire du travail à sa source.
+
+@ r61-envi-e3-pneu1
+= Pneumoconiose et exposition : appariez. ⇒ Appariement
+~ Quelle poussière pour quelle pneumoconiose ?
+~ Silicose, asbestose, bérylliose, sidérose : quel minéral pour chacune ?
+
+@ r61-envi-y2-cat1
+= Associer chaque exposition à sa pathologie respiratoire. ⇒ Appariement
+~ Expositions au travail : quelle maladie respiratoire pour chacune ?
+~ Relie chaque poussière inhalée à la maladie qu’elle cause.
+
+@ r61-frac-a-rad2
+= Fracture de l’EIR et déplacement : appariez. ⇒ Appariement
+~ Fracture du radius distal : que se passe-t-il dans chacune ?
+~ Pouteau-Colles, Goyrand-Smith : relie chaque élément à son trait.
+
+@ r61-occ-u2-img1
+= Associer chaque tableau occlusif de l’enfant à l’imagerie adaptée. ⇒ Appariement
+~ Occlusion de l’enfant : quel examen pour chaque tableau ?
+~ Relie chaque enfant occlus à son imagerie.
+
+@ lot-357-02
+= Associe chaque catégorie de péritonite à son exemple. ⇒ Primaire : ILA du cirrhotique ; secondaire : perforation ; tertiaire : persistante après traitement
+~ Péritonites : quel exemple pour chaque catégorie ?
+~ Primitive, secondaire, tertiaire : relie chaque péritonite à un cas.
+
+@ r61-dra-y2-sdra1
+= Associer chaque gravité de SDRA à son rapport PaO2/FiO2. ⇒ Appariement
+~ SDRA : quel rapport PaO2/FiO2 pour chaque gravité ?
+~ Relie chaque degré de SDRA à son chiffre.
+
+@ r61-pnx-l-phy1
+= Type de pneumothorax et mécanisme : appariez. ⇒ Appariement
+~ Pneumothorax : quel mécanisme pour chaque type ?
+~ Relie chaque pneumothorax à ce qui le provoque.
+
+@ r61-frenf-i-age1
+= Âge de l’enfant et traumatisme typique : appariez. ⇒ Appariement
+~ Traumatismes de l’enfant : lequel à quel âge ?
+~ Relie chaque âge à son accident typique.
+
+@ r61-prot-m-cons1
+= Associer situation et délai ⇒ Associer
+~ Fracture : combien de temps pour consolider ?
+~ Relie chaque situation osseuse à son délai.
+
+@ r61-panq-l-epi2
+= Phénomène et prévalence vie entière : appariez. ⇒ Appariement
+~ Panique : quel chiffre pour chaque donnée ?
+~ Relie chaque repère du trouble panique à sa valeur.
+
+@ r61-dra-moyens
+= Associe chaque support ventilatoire à son indication principale ⇒ Appariement supports ventilatoires
+~ Détresse respiratoire : quel support pour chaque patient ?
+~ Relie chaque situation à l’assistance respiratoire.
+
+@ lot-358-15
+= Associe chaque forme de pancréatite à sa mortalité approximative. ⇒ Bénigne : < 1-2 % ; sévère avec défaillance persistante : 20-30 %
+~ Pancréatite aiguë : quel pronostic selon la forme ?
+~ Relie chaque forme de pancréatite à sa mortalité ou cause de décès.
+
+@ r61-frac-a-typ1
+= Fracture du fémur proximal et caractéristique : appariez. ⇒ Appariement
+~ Hanche fracturée : que retenir de chaque situation ?
+~ Relie chaque fracture ou prothèse de hanche à son trait.
+
+@ r61-occ-i-mec1
+= Mécanisme d’occlusion et caractéristique : appariez. ⇒ Appariement
+~ Occlusion : que distingue chaque mécanisme ?
+~ Relie strangulation, obstruction et iléus à leur trait.
+
+@ r61-occ-n-ped3
+= Enfant : associer suspicion et imagerie ⇒ Associer
+~ Occlusion de l’enfant : quel examen pour chaque suspicion ?
+~ Relie invagination, malrotation et sténose à leur imagerie.
+
+@ r61-envi-t-sbe2
+= Surveillance des expositions : mesure ? ⇒ Appariement
+~ Risque chimique au travail : que désigne chaque mesure ?
+~ Air, urines, inventaire : quel type de surveillance ?
+
+@ r61-frac-i-mec1
+= Terrain et mécanisme de fracture : appariez. ⇒ Appariement
+~ Fractures : quel mécanisme sur chaque terrain ?
+~ Sujet âgé, jeune, coureur : comment se fracture chacun ?
+
+@ r61-envi-a-epi1
+= Risque environnemental et donnée : appariez. ⇒ Appariement
+~ Environnement : quel chiffre ou statut pour chaque risque ?
+~ Relie chaque polluant à son poids sanitaire.
+
+@ r61-app-i-age1
+= Âge et appendicite : appariez. ⇒ Appariement
+~ Appendicite : que retenir à chaque âge ?
+~ Relie chaque tranche d’âge à sa forme d’appendicite.
+
+@ r61-peri-i-cat1
+= Catégorie de péritonite et exemple : appariez. ⇒ Appariement
+~ Péritonite : quel exemple pour chaque type ?
+~ Primaire, secondaire, tertiaire, postopératoire : quel cas pour chacune ?
+
+@ r61-agit-delire-causes
+= Cause de délire aigu psychiatrique ou non psychiatrique ? ⇒ Psychiatrique : BDA, manie, schizophrénie ; non psychiatrique : cannabis, corticoïdes, encéphalite
+~ Délire aigu : la cause est-elle psychiatrique ou non ?
+~ Trie ces causes de délire aigu : psychiatriques ou non.
+
+@ lot-362-03
+= Complication précoce ou tardive d’une ostéosynthèse ? ⇒ Précoces : infection, hématome, syndrome des loges ; tardives : pseudarthrose, cal vicieux, rupture
+~ Ostéosynthèse : la complication est-elle précoce ou tardive ?
+~ Os opéré : trie ces complications, précoces ou tardives.
+
+@ r61-agit-orientation
+= Élément orientant vers une cause psychiatrique ou non psychiatrique ? ⇒ Organique : âge > 40 ans, confusion, hallucinations visuelles, signes neurologiques, fièvre
+~ Agitation : piste psychiatrique ou non ?
+~ Patient agité : l’indice oriente-t-il vers la psychiatrie ou ailleurs ?
+
+@ lot-366-06
+= Traitement post-exposition au VIH recommandé ou non ? ⇒ Recommandé : source VIH+ avec charge virale détectable, exposition significative ; non : source indétectable
+~ Exposition au VIH : faut-il un traitement préventif ?
+~ Risque VIH : traitement post-exposition indiqué ou non ?
+
+@ edn-360-blebs
+= Pneumothorax spontané primaire ou secondaire ? ⇒ Primaire : poumon sain, homme jeune longiligne fumeur ; secondaire : poumon pathologique
+~ Air dans la plèvre sans traumatisme : forme primaire ou secondaire ?
+~ Que suggère chaque élément : pneumothorax primaire ou secondaire ?
+
+@ lot-364-08
+= Traitement orthopédique ou chirurgical en première intention ? ⇒ Orthopédique : la majorité ; chirurgical : fractures articulaires déplacées, ouvertes, instables
+~ Fracture de l’enfant : plâtre ou chirurgie ?
+~ Quel traitement d’abord : orthopédique ou chirurgical ?
+
+@ edn-367-01-v58
+= Source d’exposition de l’air intérieur ou de l’air extérieur ? ⇒ Radon : intérieur
+~ Pollution : air intérieur ou extérieur ?
+~ Trie ces polluants selon l’air où on les respire surtout.
+
+@ lot-363-07
+= Fracture du col ou fracture trochantérienne ? ⇒ Col : intracapsulaire, ostéonécrose ; trochantérienne : extracapsulaire, saignement, consolide bien
+~ Hanche cassée : col du fémur ou massif trochantérien ?
+~ À quelle fracture du fémur proximal appartient chaque trait ?
+
+@ r61-occ-meca
+= Range chaque cause : occlusion par strangulation ou par obstruction ? ⇒ Strangulation : bride, volvulus, hernie étranglée ; obstruction : tumeur, iléus biliaire
+~ Occlusion : strangulation ou obstruction ?
+~ Trie ces causes d’occlusion selon leur mécanisme.
+
+@ lot-363-11
+= Complication propre au col ou commune aux fractures du fémur proximal ? ⇒ Col : ostéonécrose, pseudarthrose ; communes : infection, luxation de prothèse, perte d’autonomie
+~ Fémur proximal : complication du col seul ou de toute fracture ?
+~ Trie ces complications : propres au col ou communes.
+
+@ lot-362-02
+= Classe les étapes de la consolidation osseuse secondaire. ⇒ Hématome inflammatoire, cal mou, cal dur, remodelage
+~ Os cassé qui se répare : quelles étapes ?
+~ Ordonne la formation du cal osseux.
+
+@ r61-plat-d3-isch1
+= Ischémie de membre sous plâtre : conduite dans l’ordre ? ⇒ Ordre
+~ Plâtre trop serré, doigts froids : que faire, dans quel ordre ?
+~ Ordonne les gestes devant une ischémie sous plâtre.
+
+@ r61-plat-w2-isc1
+= Ischémie de membre sous plâtre : ordonner la prise en charge. ⇒ Ordre
+~ Membre plâtré qui blanchit : quelles mesures successives ?
+~ Ischémie sous plâtre : quel geste d’abord, puis lesquels ?
+
+@ r61-frenf-p-ini1
+= Traumatisme du membre chez l’enfant : ordonnez la prise en charge. ⇒ Antalgie adaptée
+~ Enfant avec un bras cassé : que faire d’abord ?
+~ Ordonne la prise en charge d’une fracture d’enfant.
+
+@ r61-panq-d3-mec2
+= Attaque de panique : enchaînement cognitif dans l’ordre ? ⇒ Ordre
+~ Panique : comment s’emballe la crise, étape par étape ?
+~ Ordonne le cercle vicieux cognitif de la panique.
+
+@ r61-plat-m-isc1
+= Ischémie sous contention : ordonner la conduite ⇒ Ordonner
+~ Contention qui étrangle le membre : que faire, dans quel ordre ?
+~ Ordonne la conduite devant un plâtre trop serré.
+
+@ r61-app-ages
+= Âge médian de survenue de l’appendicite chez l’enfant ? ⇒ 10 ans
+~ Appendicite de l’enfant : à quel âge en moyenne ?
+~ Quel est l’âge médian d’une appendicite pédiatrique ?
+~ Vers quel âge l’enfant fait-il surtout une appendicite ?

@@ -23218,3 +23218,1328 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Vrai ou faux sur l’épidémiologie des troubles psychiques du sujet âgé ? ⇒ Taux de suicide le plus élevé chez l’homme âgé
 ~ Dépression et suicide du sujet âgé en chiffres : vrai ou faux ?
 ~ Troubles psychiques après 65 ans, la fréquence : vrai ou faux ?
+
+@ r61-mict-o3-enu1
+= Associer chaque situation mictionnelle à sa signification ⇒ Appariement
+~ Fuites d’urine de l’enfant : relie chaque histoire à sa signification.
+~ Enfant qui se mouille : quel terme ou quelle cause ?
+
+@ r61-oeil-uveite
+= Associe chaque forme d’uvéite à ses signes. ⇒ Antérieure : œil rouge, douleur, myosis, Tyndall ; postérieure : myodésopsies, BAV, œil blanc
+~ Uvéites : quel siège pour quels signes ?
+~ Relie chaque tableau oculaire au type d’uvéite.
+
+@ r61-tsom-m3-sem1
+= Associer chaque trouble à sa caractéristique ⇒ Appariement
+~ Troubles somatoformes : quel trait pour chacun ?
+~ Relie chaque trouble psychique à symptômes physiques à son trait.
+
+@ r61-tsom-o3-sem1
+= Associer chaque signe au trouble somatoforme évoqué ⇒ Appariement
+~ Plaintes somatiques : quel trouble derrière chaque signe ?
+~ Relie chaque comportement au trouble somatoforme qu’il évoque.
+
+@ r61-npp-classification
+= Associez chaque type de neuropathie à sa définition. ⇒ Polyneuropathie → distale, symétrique, longueur-dépendante
+~ Neuropathies : quelle topographie pour chaque type ?
+~ Relie chaque atteinte nerveuse à sa répartition.
+
+@ r61-p66-f3-spec1
+= Spécification d’EDC et signe : appariez. ⇒ Appariement
+~ Épisode dépressif : quelle spécification pour chaque signe ?
+~ Relie chaque présentation de dépression à son qualificatif DSM-5.
+
+@ r61-p66-i3-tspt1
+= Associer chaque symptôme au groupe du TSPT ⇒ Appariement
+~ Stress post-traumatique : à quel groupe appartient chaque symptôme ?
+~ Relie chaque réaction au traumatisme à sa catégorie.
+
+@ r61-p66-perso-clusters
+= Associe chaque personnalité à son groupe DSM-5. ⇒ A bizarres, B émotionnels, C anxieux
+~ Personnalités pathologiques : quel groupe pour chacune ?
+~ Groupes A, B ou C : range chaque personnalité.
+
+@ lot-078-02
+= Associez chaque drogue à son principe actif. ⇒ Cannabis → THC
+~ Drogues : quelle molécule derrière chaque nom ?
+~ Relie chaque produit à la substance qu’il contient.
+
+@ r61-rch-e3-rare1
+= Indice et cause de rachialgie secondaire : appariez. ⇒ Appariement
+~ Mal de dos secondaire : quelle cause pour chaque indice ?
+~ Relie chaque signe rachidien à sa cause rare.
+
+@ r61-refr-m3-emm1
+= Associer chaque état réfractif à sa définition ⇒ Appariement
+~ Défauts de réfraction : que se passe-t-il dans chaque œil ?
+~ Relie chaque trouble de la réfraction à son mécanisme.
+
+@ r61-refr-r2-ame1
+= Amétropie et mécanisme : appariez. ⇒ Appariement
+~ Où se forme l’image dans chaque amétropie ?
+~ Myopie, hypermétropie, astigmatisme, presbytie : relie chacune à son mécanisme.
+
+@ r61-avis-champ-visuel
+= Associe chaque déficit du champ visuel au siège de la lésion. ⇒ Bitemporale : chiasma ; homonyme : rétrochiasmatique controlatéral
+~ Champ visuel amputé : où est la lésion dans chaque cas ?
+~ Relie chaque perte de champ visuel à son siège.
+
+@ r61-glc-n3-gpao1
+= Associer chaque profil à la forme de glaucome ou d’hypertonie ⇒ Appariement
+~ Pression de l’œil et papille : quel diagnostic pour chaque profil ?
+~ Relie chaque couple PIO et nerf optique à sa catégorie.
+
+@ r61-dpm-w2-ac1
+= Associer chaque acquisition à son âge habituel. ⇒ Appariement
+~ Développement de l’enfant : à quel âge chaque étape ?
+~ Relie chaque progrès du nourrisson à son âge.
+
+@ r61-psyt-e3-thy1
+= Thymorégulateur et classe : appariez. ⇒ Appariement
+~ Thymorégulateurs : de quelle classe vient chacun ?
+~ Relie chaque régulateur de l’humeur à sa famille.
+
+@ r61-npp-p3-mnm1
+= Mononeuropathie multiple : relier chaque contexte à la cause ⇒ Appariement
+~ Plusieurs nerfs atteints : quelle cause pour chaque contexte ?
+~ Relie chaque patient à la cause de ses mononeuropathies.
+
+@ r61-rad-e3-dd1
+= Indice et diagnostic différentiel d’une sciatique : appariez. ⇒ Appariement
+~ Fausse sciatique : quelle autre cause pour chaque indice ?
+~ Relie chaque douleur de jambe à son vrai diagnostic.
+
+@ lot-091-10
+= Associe chaque examen à la situation où il est prioritaire. ⇒ Glycémie : tout déficit ; PL : Guillain-Barré ; ENMG : périphérique ; CK : muscle
+~ Déficit neurologique : quel examen en priorité ?
+~ Relie chaque suspicion neurologique à son premier examen.
+
+@ r61-sexn-definitions
+= Associez chaque notion à sa définition. ⇒ Identité de genre → genre ressenti
+~ Identité, orientation, sexe assigné : que désigne chacun ?
+~ Relie chaque terme de la sexualité à son sens.
+
+@ r61-scz-d3-bref1
+= Durée des symptômes psychotiques et diagnostic : appariez. ⇒ Appariement
+~ Symptômes psychotiques : quel diagnostic selon la durée ?
+~ Relie chaque durée de psychose à son diagnostic.
+
+@ r61-tsom-k3-nm1
+= Associer chaque trouble à l’intervention non médicamenteuse ⇒ Appariement
+~ Troubles somatoformes : quelle prise en charge sans médicament ?
+~ Relie chaque situation somatoforme à son intervention.
+
+@ r61-p66-anx-tcc
+= Associe chaque trouble anxieux à sa technique de TCC. ⇒ Exposition, restructuration cognitive, affirmation de soi
+~ Troubles anxieux : quelle technique de TCC pour chacun ?
+~ Relie chaque anxiété à sa méthode de thérapie.
+
+@ r61-p66-e3-tcc1
+= Technique de TCC et trouble cible : appariez. ⇒ Appariement
+~ Thérapie comportementale : quel trouble pour chaque technique ?
+~ Relie chaque exercice de TCC au trouble visé.
+
+@ r61-mict-i3-orient1
+= Associer chaque situation à son orientation ⇒ Appariement
+~ Troubles mictionnels de l’enfant : quelle cause évoquer ?
+~ Relie chaque signe urinaire de l’enfant à une piste.
+
+@ r61-mict-orientation
+= Associez chaque tableau à son orientation diagnostique. ⇒ Fuites nocturnes isolées → énurésie
+~ Enfant et miction : quel diagnostic pour chaque tableau ?
+~ Fuites, urgenturie, jet faible : relie chacun à sa cause.
+
+@ r61-tdpe-i3-del1
+= Associer chaque critère d’analyse d’un délire à son contenu ⇒ Appariement
+~ Analyser un délire : que recouvre chaque critère ?
+~ Relie chaque dimension du délire à ce qu’elle décrit.
+
+@ r61-tdpe-semiologie
+= Associez chaque dimension de l’analyse d’un délire à un exemple. ⇒ Mécanisme → interprétatif
+~ Délire : quel exemple pour chaque dimension ?
+~ Relie chaque caractéristique d’un délire à un exemple.
+
+@ r61-tdpe-w2-sem1
+= Associer chaque axe d’analyse d’un délire à son exemple. ⇒ Appariement
+~ Thème, mécanisme, structure : quel exemple pour chacun ?
+~ Idées délirantes : relie chaque axe à son illustration.
+
+@ r61-am-m3-sev1
+= Associer chaque sévérité de boulimie au nombre de comportements compensatoires ⇒ Appariement
+~ Boulimie : quelle fréquence pour chaque gravité ?
+~ Combien de compensations par semaine pour chaque stade de boulimie ?
+
+@ r61-face-video
+= Associe chaque plainte du patient à son diagnostic. ⇒ Migraine, algie vasculaire, névralgie du trijumeau
+~ Douleur du visage ou céphalée : quel diagnostic pour chaque phrase ?
+~ Relie chaque phrase de patient à sa maladie.
+
+@ r61-adro-p3-sev1
+= Relier chaque produit aux signes de son sevrage ⇒ Appariement
+~ Sevrage : quels signes pour chaque produit ?
+~ Relie chaque arrêt de substance à son tableau.
+
+@ r61-p66-e3-dsm1
+= Délai et diagnostic après un traumatisme : appariez. ⇒ Appariement
+~ Après un traumatisme : quel diagnostic selon le délai ?
+~ Relie chaque délai post-traumatique à son diagnostic DSM-5.
+
+@ r61-p66-tspt-dsm
+= Associe chaque symptôme à sa dimension du TSPT. ⇒ Intrusion, évitement, altérations cognitives, hyperactivation
+~ TSPT : à quelle dimension appartient chaque symptôme ?
+~ Relie chaque signe de stress post-traumatique à son groupe.
+
+@ r61-mal-e3-dd1
+= Lésion évocatrice et diagnostic différentiel : appariez. ⇒ Appariement
+~ Suspicion de maltraitance : quelle maladie imite chaque lésion ?
+~ Relie chaque lésion de l’enfant à son diagnostic différentiel.
+
+@ r61-paup-i3-org1
+= Associer chaque lésion palpébrale à sa description ⇒ Appariement
+~ Orgelet ou chalazion : quel trait pour chacun ?
+~ Relie chaque lésion de la paupière à son repère.
+
+@ lot-078-03
+= Associez chaque drogue à son effet psychique principal recherché. ⇒ Cocaïne → euphorie, stimulation
+~ Drogues : quel effet cherche le consommateur ?
+~ Relie chaque produit à l’effet psychique recherché.
+
+@ r61-adro-i3-mod1
+= Associer chaque substance à son effet recherché ⇒ Appariement
+~ Pourquoi consommer chaque substance ?
+~ Relie chaque usage de drogue à l’effet attendu.
+
+@ lot-082-09
+= Associe chaque affection vasculaire rétinienne à son fond d’œil. ⇒ OACR : tache rouge cerise ; OVCR : hémorragies en flammèches
+~ Fond d’œil : quel aspect pour chaque occlusion ?
+~ Relie chaque occlusion rétinienne à son image.
+
+@ lot-082-12
+= Associe chaque diagnostic différentiel à l’élément qui le distingue de l’aura. ⇒ AIT : déficit d’emblée maximal ; crise occipitale : quelques secondes, colorée
+~ Aura ou autre chose : quel indice pour chaque diagnostic ?
+~ Relie chaque trouble visuel transitoire à son trait distinctif.
+
+@ r61-avis-e3-aur1
+= Trouble neurologique transitoire et diagnostic : appariez. ⇒ Appariement
+~ Trouble bref de la vue ou de la force : quelle cause ?
+~ Relie chaque déficit transitoire à son diagnostic.
+
+@ r61-alc-e3-med1
+= Médicament et objectif dans la dépendance à l’alcool : appariez. ⇒ Appariement
+~ Alcool : à quoi sert chaque médicament ?
+~ Dépendance à l’alcool : relie chaque traitement à son but.
+
+@ r61-alc-x2-med1
+= Associer chaque médicament à son objectif. ⇒ Appariement
+~ Acamprosate, disulfirame, nalméfène : quel but pour chacun ?
+~ Relie ces trois traitements de l’alcoolodépendance à leur objectif.
+
+@ lot-074-11
+= Associe chaque antidépresseur à son effet indésirable caractéristique. ⇒ ISRS : hyponatrémie, syndrome sérotoninergique ; tricycliques : anticholinergique, cardiotoxique
+~ Antidépresseurs : quel effet indésirable pour chaque situation ?
+~ Relie chaque prescription d’antidépresseur à son risque.
+
+@ r61-psyt-o3-ad1
+= Associer chaque antidépresseur à un effet indésirable caractéristique ⇒ Appariement
+~ Quel effet indésirable pour quel antidépresseur ?
+~ Relie chaque antidépresseur à ce qu’il faut surveiller.
+
+@ r61-refr-e3-av1
+= Âge et acuité visuelle attendue : appariez. ⇒ Appariement
+~ Vision de l’enfant : quelle acuité à chaque âge ?
+~ Relie chaque âge à l’acuité visuelle normale.
+
+@ r61-p66-edc-nonpharma
+= Associe chaque situation à son traitement non médicamenteux. ⇒ Psychothérapie, électroconvulsivothérapie, rTMS
+~ Dépression : quel traitement non médicamenteux dans chaque cas ?
+~ Relie chaque épisode dépressif à sa prise en charge.
+
+@ r61-bip-n3-ddx1
+= Associer chaque contexte à la cause d’état maniaque secondaire ou différentiel ⇒ Appariement
+~ État maniaque : quelle autre cause selon le contexte ?
+~ Relie chaque manie atypique à son explication.
+
+@ r61-p66-adapt-dsm
+= Associe chaque critère du trouble de l’adaptation à son délai. ⇒ 3 mois après le stresseur ; résolution en 6 mois
+~ Trouble de l’adaptation : quel délai pour chaque critère ?
+~ DSM-5 : relie chaque critère temporel à sa durée.
+
+@ r61-rch-compliquee
+= Associe chaque complication à sa cause habituelle. ⇒ Sciatique : hernie discale ; claudication : canal lombaire étroit
+~ Rachis et nerfs : quelle cause pour chaque complication ?
+~ Relie chaque signe neurologique à son atteinte rachidienne.
+
+@ edn-088-03-v58
+= Associez chaque trouble aigu de la parole à son mécanisme. ⇒ Aphasie → trouble du langage
+~ Aphasie, dysarthrie, dysphonie : quelle différence ?
+~ Il parle mal soudainement : relie chaque trouble à son mécanisme.
+
+@ r61-surd-e3-tra1
+= Contexte et cause de surdité de transmission : appariez. ⇒ Appariement
+~ Surdité de transmission : quelle cause pour chaque patient ?
+~ Oreille externe ou moyenne : relie chaque histoire à sa cause.
+
+@ r61-avis-i3-no1
+= Baisse visuelle par atteinte du nerf optique : relier cause et terrain ⇒ Appariement
+~ Nerf optique : quel terrain pour chaque atteinte ?
+~ Relie chaque neuropathie optique à la maladie en cause.
+
+@ r61-avis-u2-no1
+= Associer chaque neuropathie optique à son contexte. ⇒ Appariement
+~ Neuropathies optiques : quel contexte pour chacune ?
+~ Vision qui baisse : relie chaque atteinte du nerf à son contexte.
+
+@ r61-tdpe-x2-dd1
+= Associer chaque situation au diagnostic évoqué. ⇒ Appariement
+~ Idées délirantes : quel diagnostic pour chaque profil ?
+~ Relie chaque délire à la maladie qui l’explique.
+
+@ r61-p66-c-sem2
+= Personnalité du cluster C et trait central : appariez. ⇒ Appariement
+~ Cluster C : quel trait domine dans chaque personnalité ?
+~ Relie chaque personnalité anxieuse à son trait central.
+
+@ r61-adro-n3-coc1
+= Associer chaque complication de la cocaïne à son mécanisme ou sa conduite ⇒ Appariement
+~ Cocaïne : que retenir de chaque complication ?
+~ Relie chaque accident de la cocaïne à sa réponse.
+
+@ r61-rch-etio-autres
+= Associe chaque cause rare de rachialgie à son argument. ⇒ Paget, myélome, ostéome ostéoïde, hyperparathyroïdie
+~ Mal de dos : quel argument pour chaque cause rare ?
+~ Relie chaque maladie rachidienne rare à son indice.
+
+@ r61-adro-n2-tso1
+= TSO et règle de primo-prescription : appariez. ⇒ Appariement
+~ Opioïdes : quelle règle pour chaque traitement ?
+~ Relie buprénorphine, méthadone et naloxone à leur règle ou usage.
+
+@ r61-epis-e3-cau1
+= Contexte d’épistaxis et cause : appariez. ⇒ Appariement
+~ Saignement de nez : quelle cause selon le contexte ?
+~ Relie chaque patient qui saigne du nez à sa cause.
+
+@ lot-074-06
+= Associe chaque effet indésirable de l’antipsychotique à sa conduite. ⇒ Syndrome malin : arrêt et réanimation ; dystonie aiguë : anticholinergique
+~ Antipsychotique mal toléré : que faire dans chaque cas ?
+~ Relie chaque effet indésirable neuroleptique à sa réponse.
+
+@ r61-adro-j3-aig1
+= Associer chaque produit à un signe d’intoxication aiguë ⇒ Appariement
+~ Intoxication aiguë : quel signe pour chaque drogue ?
+~ Relie chaque produit au signe d’une prise excessive.
+
+@ r61-adro-w2-aig1
+= Associer chaque intoxication aiguë à son signe typique. ⇒ Appariement
+~ Pupilles, yeux, cœur : que montre chaque drogue ?
+~ Relie chaque intoxication récente à son signe visible.
+
+@ r61-oeil-n3-sec1
+= Associer chaque traitement de sécheresse oculaire à son indication ⇒ Appariement
+~ Œil sec : quel traitement pour chaque situation ?
+~ Relie chaque forme de sécheresse oculaire à sa prise en charge.
+
+@ lot-074-25
+= Associe chaque psychostimulant à son indication. ⇒ Méthylphénidate : TDAH ; modafinil : narcolepsie
+~ Psychostimulants : dans quelle maladie prescrire chacun ?
+~ Relie méthylphénidate, modafinil et atomoxétine à leur indication.
+
+@ r61-ehan-e3-str1
+= Structure et public : appariez. ⇒ Appariement
+~ Enfant handicapé : que fait chaque structure ?
+~ SESSAD, IME, ULIS, plateforme TND : relie chacun à son public.
+
+@ r61-sexn-e3-comp1
+= Composante de la sexualité et exemple : appariez. ⇒ Appariement
+~ Sexualité : quel exemple pour chaque composante ?
+~ Relie chaque dimension de la sexualité à un élément.
+
+@ r61-paup-j3-pto1
+= Associer chaque ptosis à sa cause ⇒ Appariement
+~ Paupière tombante : quelle cause pour chaque contexte ?
+~ Relie chaque ptosis à la maladie en cause.
+
+@ r61-paup-w2-pto1
+= Associer chaque mécanisme de ptosis à son exemple. ⇒ Appariement
+~ Ptosis : quel exemple pour chaque mécanisme ?
+~ Relie chaque type de ptosis à un cas.
+
+@ r61-ehan-e3-aide1
+= Dispositif et rôle pour l’enfant handicapé : appariez. ⇒ Appariement
+~ Handicap de l’enfant : à quoi sert chaque dispositif ?
+~ AEEH, PPS, AESH, CAMSP : quel rôle pour chacun ?
+
+@ r61-rad-j3-can1
+= Associer chaque syndrome canalaire à son nerf ⇒ Appariement
+~ Syndromes canalaires : quel nerf est comprimé ?
+~ Relie chaque compression à son nerf.
+
+@ r61-rad-w2-dd1
+= Associer chaque diagnostic différentiel d’une sciatique à son indice. ⇒ Appariement
+~ Sciatique ou pas : quel indice pour chaque diagnostic ?
+~ Relie chaque fausse sciatique à son signe.
+
+@ lot-075-04
+= Associe chaque composant de la fumée à sa toxicité principale. ⇒ Nicotine : dépendance ; goudrons : cancers ; CO : hypoxie ; irritants : BPCO
+~ Fumée de tabac : que provoque chaque composant ?
+~ Relie chaque constituant de la cigarette à son effet.
+
+@ r61-sexn-l-gen1
+= Notion et définition : appariez. ⇒ Appariement
+~ Genre et orientation : que désigne chaque notion ?
+~ Relie identité, expression de genre et orientation à leur sens.
+
+@ r61-pra-formes
+= Associez chaque forme de polyradiculonévrite à sa caractéristique. ⇒ PIDC → aggravation au-delà de 8 semaines
+~ Polyradiculonévrites : quel trait pour chaque forme ?
+~ Relie chaque atteinte des racines nerveuses à sa particularité.
+
+@ r61-scz-diffp
+= Associe chaque tableau au diagnostic psychiatrique ⇒ Psychose de moins d’un mois : trouble psychotique bref
+~ Délire : quelle maladie psychiatrique pour chaque tableau ?
+~ Relie chaque patient délirant à son diagnostic.
+
+@ r61-scz-j3-dd1
+= Associer chaque tableau au diagnostic différentiel ⇒ Appariement
+~ Psychose sans schizophrénie : quel diagnostic dans chaque cas ?
+~ Relie chaque profil psychotique à sa maladie.
+
+@ edn-060-06-v58
+= Associez chaque notion à sa définition. ⇒ Facteur de stress → événement déclenchant
+~ Psychiatrie : facteur de risque, vulnérabilité ou stress ?
+~ Relie chaque type de facteur à ce qu’il décrit.
+
+@ r61-ehan-typologie
+= Associez chaque type de handicap de l’enfant à un exemple. ⇒ Polyhandicap → déficience motrice et intellectuelle sévères
+~ Handicaps de l’enfant : quel exemple pour chaque type ?
+~ Relie chaque catégorie de handicap à une maladie.
+
+@ r61-tdpe-i3-form1
+= Associer chaque forme de trouble délirant à sa caractéristique ⇒ Appariement
+~ Trouble délirant : quel trait pour chaque forme ?
+~ Relie chaque délire chronique à ce qui le marque.
+
+@ r61-tdpe-u2-for1
+= Associer chaque forme de trouble délirant persistant à son thème. ⇒ Appariement
+~ De quoi parle chaque délire persistant ?
+~ Relie érotomanie, quérulence, jalousie et sensitif à leur thème.
+
+@ r61-voix-n3-lar1
+= Associer chaque immobilité laryngée à son risque principal ⇒ Appariement
+~ Cordes vocales immobiles : quel danger ou quelle cause ?
+~ Relie chaque paralysie laryngée à ce qu’il faut craindre.
+
+@ r61-sexn-i3-org1
+= Associer chaque cause organique de dysfonction sexuelle à sa catégorie ⇒ Appariement
+~ Trouble sexuel d’origine organique : quelle catégorie ?
+~ Relie chaque cause de dysfonction sexuelle à son type.
+
+@ r61-mig-k3-cep1
+= Associer chaque comportement pendant la crise à la céphalée ⇒ Appariement
+~ Pendant la crise : comment se comporte chaque patient ?
+~ Relie chaque céphalée ou névralgie à l’attitude du patient.
+
+@ r61-am-s2-pic1
+= Associer chaque trouble alimentaire à sa définition. ⇒ Appariement
+~ Pica, mérycisme, boulimie : quelle différence ?
+~ Relie chaque trouble alimentaire à son comportement.
+
+@ r61-adro-r2-sev1
+= Opioïdes et signe : appariez. ⇒ Appariement
+~ Sevrage ou intoxication : quel signe pour chacun ?
+~ Relie chaque état lié aux produits à son signe.
+
+@ r61-p66-n3-npt1
+= Associer chaque psychothérapie à son indication principale ⇒ Appariement
+~ Psychothérapies : quelle technique pour quel trouble ?
+~ Relie chaque problème psychique à sa technique.
+
+@ r61-mict-n3-ass1
+= Associer chaque trouble associé à son lien avec les troubles mictionnels ⇒ Appariement
+~ Enfant qui se mouille : que signifie chaque trouble associé ?
+~ Relie chaque signe associé à son lien avec la vessie.
+
+@ r61-opsy-e3-off1
+= Structure et mission : appariez. ⇒ Appariement
+~ Santé mentale et addictions : que fait chaque structure ?
+~ CMP, CAARUD, ELSA, CJC : quelle mission ?
+
+@ r61-rad-n3-irm1
+= Associer chaque hernie discale à la racine comprimée ⇒ Appariement
+~ IRM lombaire : quelle racine touche chaque hernie ?
+~ Relie chaque niveau de hernie à son nerf.
+
+@ r61-oeil-w2-or1
+= Associer chaque œil rouge douloureux à son argument. ⇒ Appariement
+~ Œil rouge et douloureux : quel indice pour chaque cause ?
+~ Relie chaque urgence de l’œil rouge à son signe.
+
+@ r61-avis-a-cv1
+= Atteinte du champ visuel et lésion : appariez. ⇒ Appariement
+~ Champ visuel : où siège la lésion ?
+~ Relie chaque déficit du champ visuel à la voie touchée.
+
+@ r61-psyt-n2-ad1
+= Classe d’antidépresseur et effet indésirable typique : appariez. ⇒ Appariement
+~ Antidépresseurs : quel effet gênant pour chaque classe ?
+~ Relie chaque famille d’antidépresseurs à son effet indésirable.
+
+@ r61-pthe-courants
+= Associez chaque courant à son principe. ⇒ Systémique → famille comme système
+~ Psychothérapies : sur quoi repose chaque courant ?
+~ Relie chaque école de psychothérapie à son principe.
+
+@ r61-surd-o-ton2
+= Mode de conduction et structures explorées : appariez. ⇒ Appariement
+~ Audiométrie : que teste chaque mode ?
+~ Conduction aérienne, osseuse, vocale : qu’explore chacune ?
+
+@ r61-scz-epid
+= Associe chaque donnée épidémiologique à sa valeur ⇒ Prévalence : environ 0,7 à 1 %
+~ Schizophrénie : quel chiffre pour chaque donnée ?
+~ Relie chaque repère épidémiologique de la schizophrénie à sa valeur.
+
+@ r61-refr-ametropies
+= Associez chaque amétropie à sa définition optique. ⇒ Myopie → image en avant de la rétine
+~ Myopie, hypermétropie, astigmatisme : que fait l’œil ?
+~ Relie chaque amétropie à la position de l’image.
+
+@ r61-refr-e3-amet1
+= Amétropie et verre correcteur : appariez. ⇒ Appariement
+~ Lunettes : quel verre pour chaque défaut ?
+~ Relie chaque trouble de la réfraction à sa correction.
+
+@ r61-am-e3-hosp1
+= Critère somatique d’hospitalisation d’une anorexie et seuil adulte : appariez. ⇒ Appariement
+~ Anorexie : à partir de quel chiffre hospitaliser l’adulte ?
+~ Relie chaque paramètre à son seuil d’hospitalisation.
+
+@ r61-prpsy-t-prev1
+= Prévention en santé mentale : niveau ? ⇒ Appariement
+~ Prévention psychiatrique : primaire, secondaire ou tertiaire ?
+~ Relie chaque action en santé mentale à son niveau.
+
+@ lot-074-23
+= Associe chaque situation sous thymorégulateur à sa complication. ⇒ Lithium + AINS : surdosage ; lithium au long cours : hypothyroïdie ; valproate : tératogène
+~ Thymorégulateurs : quelle complication dans chaque situation ?
+~ Relie chaque prescription de thymorégulateur à son accident.
+
+@ r61-rch-j3-cpl1
+= Associer chaque complication à sa cause typique ⇒ Appariement
+~ Rachialgie compliquée : quelle cause pour chaque signe ?
+~ Relie chaque atteinte nerveuse rachidienne à son origine.
+
+@ r61-rch-u2-cpl1
+= Associer chaque rachialgie compliquée à son mécanisme. ⇒ Appariement
+~ Nerf comprimé au rachis : par quoi ?
+~ Relie queue de cheval, cruralgie et névralgie à leur mécanisme.
+
+@ r61-voix-l-def1
+= Trouble et mécanisme : appariez. ⇒ Appariement
+~ Parole troublée : d’où vient chaque trouble ?
+~ Langage, articulation ou voix : relie chaque trouble à son niveau.
+
+@ r61-mig-epid
+= Associe chaque céphalée à son profil épidémiologique. ⇒ Migraine : femme ; AVF : homme jeune ; NT : après 50 ans
+~ Céphalées : quel patient typique pour chacune ?
+~ Relie chaque mal de tête à son terrain.
+
+@ r61-surd-t-tr1
+= Surdité de transmission : cause typique ? ⇒ Appariement
+~ Surdité de transmission : quelle cause pour quel patient ?
+~ Enfant, femme jeune, traumatisé : quelle surdité pour chacun ?
+
+@ r61-rad-autres
+= Associe chaque syndrome canalaire à son signe ⇒ Méralgie : face latérale de cuisse
+~ Nerf comprimé : quel signe pour chaque syndrome ?
+~ Relie chaque plainte au syndrome canalaire.
+
+@ r61-mig-o-int1
+= Comportement pendant la douleur et diagnostic : appariez. ⇒ Appariement
+~ Attitude pendant la douleur : quel diagnostic ?
+~ Allongé, agité ou figé : quelle céphalée pour chacun ?
+
+@ r61-epis-y2-eti1
+= Associer chaque contexte à la cause d’épistaxis évoquée. ⇒ Appariement
+~ Épistaxis : quelle maladie derrière chaque contexte ?
+~ Relie chaque saigneur du nez au diagnostic.
+
+@ r61-psyt-l-ei1
+= Effet indésirable et surveillance : appariez. ⇒ Appariement
+~ Psychotropes : quel examen pour surveiller chaque risque ?
+~ Relie chaque effet grave d’un psychotrope à son contrôle.
+
+@ r61-adro-t-mod3
+= Mode de consommation : définition ? ⇒ Appariement
+~ Festif, autothérapeutique, chemsex : que désigne chacun ?
+~ Relie chaque usage de drogue à son contexte.
+
+@ r61-opsy-structures
+= Associez chaque structure à sa fonction. ⇒ CMP → pivot ambulatoire du secteur
+~ Psychiatrie publique : que propose chaque structure ?
+~ CMP, CATTP, hôpital de jour : quelle fonction pour chacun ?
+
+@ r61-p66-edc-recid
+= Associe le nombre d’EDC antérieurs au risque de récidive. ⇒ 50 %, 70 %, 90 %
+~ Dépression : quel risque de rechute selon les antécédents ?
+~ Relie chaque nombre d’épisodes dépressifs au risque de récidive.
+
+@ r61-am-i-phy1
+= Facteur et rôle dans les TCA : appariez. ⇒ Appariement
+~ TCA : quel rôle joue chaque facteur ?
+~ Prédisposer, déclencher, entretenir : relie chaque facteur des TCA à son rôle.
+
+@ r61-p66-k3-ddedc1
+= Associer chaque tableau au diagnostic différentiel d’un épisode dépressif ⇒ Appariement
+~ Fausse dépression : quelle cause pour chaque tableau ?
+~ Relie chaque tristesse atypique à son explication.
+
+@ r61-refr-k3-amet1
+= Associer chaque trouble de la réfraction à sa description ⇒ Appariement
+~ Troubles de la réfraction : que décrit chacun ?
+~ Relie myopie, hypermétropie, astigmatisme, presbytie à leur description.
+
+@ r61-tsom-a-fac1
+= Facteur et type : appariez. ⇒ Appariement
+~ Troubles somatoformes : prédisposer, précipiter ou maintenir ?
+~ Relie chaque facteur de plainte somatique à son rôle.
+
+@ r61-voix-o-cau1
+= Dysphonie : exemple et grande cause, appariez. ⇒ Appariement
+~ Voix enrouée : à quelle catégorie appartient chaque cause ?
+~ Relie chaque exemple de dysphonie à sa famille.
+
+@ r61-taba-a-tox1
+= Composant et toxicité : appariez. ⇒ Appariement
+~ Cigarette : quel danger pour chaque composant ?
+~ Nicotine, goudrons, CO : quelle toxicité pour chacun ?
+
+@ r61-prpsy-a-fdr1
+= Notion et définition : appariez. ⇒ Appariement
+~ Santé mentale : que désigne chaque type de facteur ?
+~ Risque, vulnérabilité, stress, protection : à chacun son sens.
+
+@ r61-ehan-a-typ1
+= Type de handicap et exemple : appariez. ⇒ Appariement
+~ Enfant handicapé : quel exemple pour chaque catégorie ?
+~ Relie moteur, intellectuel, apprentissages et polyhandicap à un exemple.
+
+@ r61-clsm-semio
+= Associez chaque terme à sa définition. ⇒ Syndrome → ensemble cohérent de signes
+~ Symptôme, signe, syndrome, trouble : quelle différence ?
+~ Sémiologie : relie chaque mot à sa définition.
+
+@ r61-opsy-addicto
+= Associez chaque structure d’addictologie à sa mission. ⇒ CAARUD → réduction des risques
+~ Addictions : que fait chaque structure ?
+~ CSAPA, CAARUD, ELSA, CJC : quelle mission pour chacune ?
+
+@ r61-npp-y2-neu1
+= Associer chaque neuronopathie à sa cause. ⇒ Appariement
+~ Neuronopathies : quelle cause pour chacune ?
+~ Relie chaque atteinte du neurone à sa maladie.
+
+@ r61-ehan-l-sco1
+= Situation et dispositif scolaire : appariez. ⇒ Appariement
+~ École et santé : quel dispositif pour quel enfant ?
+~ PPS, PAI, PAP : à qui s’adresse chacun ?
+
+@ r61-ceph-i-chr1
+= Céphalée et caractéristique : appariez. ⇒ Appariement
+~ Céphalées chroniques : quel trait pour chacune ?
+~ Relie chaque céphalée ou névralgie à son caractère.
+
+@ lot-089-09
+= Associez chaque tympanogramme à l’affection évocatrice. ⇒ Courbe plate → otite séromuqueuse
+~ Tympanogramme : quelle affection pour chaque courbe ?
+~ Relie chaque courbe d’impédancemétrie à sa cause.
+
+@ r61-surd-a-pea1
+= Examen objectif et principe : appariez. ⇒ Appariement
+~ Audition sans réponse du patient : que mesure chaque test ?
+~ PEA, otoémissions, tympanométrie : quel principe ?
+
+@ r61-surd-a-tym1
+= Courbe de tympanométrie et cause : appariez. ⇒ Appariement
+~ Tympanométrie : que révèle chaque tracé ?
+~ Relie chaque courbe du tympan à la lésion.
+
+@ r61-pthe-a-cou1
+= Courant et principe : appariez. ⇒ Appariement
+~ Psychothérapies : quel principe pour chaque courant ?
+~ Psychodynamique, TCC, systémique : sur quoi repose chacune ?
+
+@ r61-pthe-a-def1
+= Pratique et statut : appariez. ⇒ Appariement
+~ Psychothérapie ou non : quel statut pour chaque pratique ?
+~ Relie chaque pratique de soin psychique à son statut.
+
+@ r61-sexn-i-rep2
+= Auteur et apport : appariez. ⇒ Appariement
+~ Réponse sexuelle : qu’a apporté chaque auteur ?
+~ Masters et Johnson, Kaplan, Basson : quel modèle ?
+
+@ r61-p66-r-dd1
+= Associer situation et diagnostic ⇒ Associer
+~ Tristesse ou angoisse : quel diagnostic dans chaque cas ?
+~ Relie chaque réaction psychique à son diagnostic.
+
+@ r61-p66-t-toct1
+= TOC de l’enfant : AMM dès ? ⇒ Appariement
+~ Enfant avec TOC : quel traitement, à partir de quel âge ?
+~ Relie chaque traitement du TOC pédiatrique à sa place.
+
+@ r61-ehan-o-str1
+= Structure et rôle : appariez. ⇒ Appariement
+~ Handicap de l’enfant : que propose chaque structure ?
+~ CAMSP, CMPP, SESSAD : quel rôle pour chacun ?
+
+@ r61-p66-t-anxc1
+= DSM-5 : critère propre ? ⇒ Appariement
+~ Trouble anxieux : quel critère propre à chacun ?
+~ Relie panique, anxiété généralisée et phobie à leur critère.
+
+@ r61-npp-l-exa1
+= Examen et place dans le bilan : appariez. ⇒ Appariement
+~ Polyneuropathie : à quel moment demander chaque examen ?
+~ Relie chaque test neuropathique à sa place dans le bilan.
+
+@ r61-mig-a-avf2
+= Céphalée et sex-ratio : appariez. ⇒ Appariement
+~ Céphalées : plutôt femme, homme ou tout le monde ?
+~ Relie chaque céphalée à sa répartition.
+
+@ r61-surd-l-acou1
+= Surdité et résultat du Weber : appariez. ⇒ Appariement
+~ Diapason sur le front : où entend-on ?
+~ Épreuve de Weber : relie chaque surdité à son résultat.
+
+@ r61-opsy-y2-ms1
+= Associer chaque structure médico-sociale à son public. ⇒ Appariement
+~ IME, ESAT, MAS : qui accueille qui ?
+~ Relie chaque établissement médico-social à ses usagers.
+
+@ r61-opsy-a-mod1
+= Structure et fonction : appariez. ⇒ Appariement
+~ CATTP, CAMSP, CMPP, maison des adolescents : que font-ils ?
+~ Relie chaque lieu de soin psychique à sa fonction.
+
+@ r61-rad-o-her1
+= Hernie discale L4-L5 et racine comprimée : appariez. ⇒ Appariement
+~ Hernie discale : quelle racine selon sa position ?
+~ Postéro-latérale ou foraminale : quel nerf comprimé ?
+
+@ r61-refr-l-ame1
+= Amétropie et signe : appariez. ⇒ Appariement
+~ Myope, hypermétrope, astigmate : de quoi se plaint chacun ?
+~ Relie chaque défaut optique à son symptôme.
+
+@ r61-npp-e3-rare1
+= Indice et cause rare de polyneuropathie axonale : appariez. ⇒ Appariement
+~ Polyneuropathie rare : quel indice pour quelle cause ?
+~ Relie chaque signe associé à la neuropathie en cause.
+
+@ r61-voix-l-dys1
+= Examen et objectif : appariez. ⇒ Appariement
+~ Voix : à quoi sert chaque examen du larynx ?
+~ Relie nasofibroscopie, stroboscopie et laryngoscopie à leur but.
+
+@ r61-p66-l-per1
+= Population et prévalence : appariez. ⇒ Appariement
+~ Personnalités pathologiques : quelle fréquence selon la population ?
+~ Relie chaque population à la part de troubles de personnalité.
+
+@ r61-rad-i-can2
+= Stade de compression et traduction : appariez. ⇒ Appariement
+~ Nerf comprimé : que traduit chaque stade ?
+~ Ischémie, démyélinisation, perte axonale : quel signe pour chacune ?
+
+@ r61-scz-o-dop1
+= Voie dopaminergique et perturbation : appariez. ⇒ Appariement
+~ Dopamine et schizophrénie : que perturbe chaque voie ?
+~ Relie chaque voie dopaminergique à sa manifestation.
+
+@ r61-clsm-a-sym1
+= Notion et exemple : appariez. ⇒ Appariement
+~ Dépression : quel exemple de symptôme, signe, syndrome ?
+~ Relie chaque niveau sémiologique à un exemple.
+
+@ r61-addc-e3-prev1
+= Mesure de prévention et niveau : appariez. ⇒ Appariement
+~ Jeux d’argent : prévention primaire, secondaire ou tertiaire ?
+~ Relie chaque mesure contre l’addiction au jeu à son niveau.
+
+@ r61-dpm-l-tdi1
+= Trouble et prévalence : appariez. ⇒ Appariement
+~ Neurodéveloppement : quelle fréquence pour chaque trouble ?
+~ TDI, TDAH, troubles DYS : quel pourcentage pour chacun ?
+
+@ r61-prpsy-c-fdr1
+= Type de facteur et exemple : appariez. ⇒ Appariement
+~ Facteurs de risque psychiatriques : quel exemple pour chaque type ?
+~ Biologique, environnemental, toxique, génétique : relie chacun à un exemple.
+
+@ edn-080-01-v58
+= Associez chaque terme à sa définition. ⇒ Dopage → produit interdit en compétition sportive
+~ Dopage, conduite dopante, AUT : quelle différence ?
+~ Sport : relie chaque terme à son sens.
+
+@ r61-pra-i-frm1
+= Forme de polyradiculonévrite et caractéristique : appariez. ⇒ Appariement
+~ PRN : quel trait pour chaque forme ?
+~ Relie chaque variante de polyradiculonévrite à sa caractéristique.
+
+@ r61-myas-a-phy2
+= Anticorps et fréquence : appariez. ⇒ Appariement
+~ Myasthénie : quelle fréquence pour chaque anticorps ?
+~ Relie chaque anticorps myasthénique à sa part.
+
+@ r61-voix-paralysie-orientation
+= Associez chaque contexte de paralysie récurrentielle à sa cause. ⇒ Après thyroïdectomie → lésion chirurgicale
+~ Corde vocale paralysée : quelle cause selon le contexte ?
+~ Relie chaque paralysie récurrentielle à son origine.
+
+@ r61-voix-r-imm1
+= Associer immobilité laryngée et risque ⇒ Associer
+~ Cordes immobiles : que risque le patient ?
+~ Fermées, ouvertes ou d’un seul côté : quel danger ?
+
+@ r61-opsy-a-pen1
+= Dispositif et rôle : appariez. ⇒ Appariement
+~ Psychiatrie en prison : que propose chaque dispositif ?
+~ USMP, SMPR, UHSA : quels soins pour les détenus ?
+
+@ r61-npp-i-dem1
+= Neuropathie démyélinisante et indice : appariez. ⇒ Appariement
+~ Neuropathies démyélinisantes : quel indice pour chacune ?
+~ Relie chaque maladie de la myéline périphérique à son trait.
+
+@ r61-voix-a-par3
+= Dysarthrie et cause : appariez. ⇒ Appariement
+~ Dysarthrie : quelle atteinte selon le timbre ?
+~ Voix faible, scandée ou nasonnée : quel syndrome ?
+
+@ r61-addc-l-def1
+= Classification et trouble : appariez. ⇒ Appariement
+~ Addictions au jeu : que reconnaît chaque classification ?
+~ DSM-5 ou CIM-11 : où figure chaque trouble du jeu ?
+
+@ r61-pthe-c-ind1
+= Trouble et psychothérapie de référence : appariez. ⇒ Appariement
+~ Insomnie, TSPT, schizophrénie : quelle psychothérapie ?
+~ Relie chaque trouble à sa thérapie de choix.
+
+@ r61-pthe-indications
+= Associez chaque trouble à la psychothérapie de référence. ⇒ TSPT → TCC centrée trauma ou EMDR
+~ Quelle psychothérapie proposer pour chaque trouble ?
+~ TOC, TSPT, borderline, insomnie, anorexie : quelle thérapie ?
+
+@ r61-opsy-a-ms1
+= Structure médico-sociale et public : appariez. ⇒ Appariement
+~ Médico-social : à qui s’adresse chaque structure ?
+~ MAS, ESAT, IME : quel public pour chacun ?
+
+@ r61-dopg-a-def1
+= Notion et définition : appariez. ⇒ Appariement
+~ Dopage ou conduite dopante : que désigne chaque notion ?
+~ Relie chaque terme de la lutte antidopage à son sens.
+
+@ r61-pthe-a-tcc2
+= Indication et technique de TCC : appariez. ⇒ Appariement
+~ TCC : quelle technique pour chaque trouble ?
+~ Phobie, TOC, dépression : que propose la TCC ?
+
+@ r61-ehan-a-ori1
+= Handicap et structure : appariez. ⇒ Appariement
+~ Enfant handicapé : vers quelle structure l’orienter ?
+~ Relie chaque type de handicap à l’établissement spécialisé.
+
+@ r61-ehan-orientation
+= Associez chaque structure à la population d’enfants accueillie. ⇒ IME → déficience intellectuelle
+~ IME, IEM, ITEP, SESSAD : pour quels enfants ?
+~ Relie chaque établissement pour enfants à son public.
+
+@ r61-clsm-c-nos1
+= Classification et caractéristique : appariez. ⇒ Appariement
+~ CIM ou DSM : que caractérise chaque classification ?
+~ Relie chaque classification psychiatrique à son trait.
+
+@ r61-clsm-systemes
+= Associez chaque classification à son origine. ⇒ CIM-11 → OMS
+~ Qui a rédigé chaque classification psychiatrique ?
+~ CIM-11, DSM-5-TR, CFTMEA : quelle origine ?
+
+@ r61-dopg-e3-form1
+= Substance ou méthode dopante et effet recherché : appariez. ⇒ Appariement
+~ Dopage : que cherche le sportif avec chaque produit ?
+~ EPO, stéroïdes, bêtabloquants, diurétiques : pour quel effet ?
+
+@ r61-dopg-c-org1
+= Organisme et rôle : appariez. ⇒ Appariement
+~ Lutte antidopage : que fait chaque acteur ?
+~ AMA, AFLD, médecin : quel rôle pour chacun ?
+
+@ r61-dopg-organisation
+= Associez chaque organisme à son rôle. ⇒ AMA → liste des interdictions
+~ AMA, AFLD, AMPD : à quoi sert chacune ?
+~ Relie chaque structure antidopage à sa mission.
+
+@ r61-dopg-c-ris1
+= Produit dopant et risque : appariez. ⇒ Appariement
+~ Anabolisants, EPO, hormone de croissance : quel danger ?
+~ Relie chaque dopant à sa complication.
+
+@ r61-dopg-risques
+= Associez chaque produit à son risque principal. ⇒ EPO → thromboses
+~ Produits dopants : quel risque principal pour chacun ?
+~ Relie EPO, stéroïdes, amphétamines et diurétiques à leur danger.
+
+@ r61-addc-a-fdr1
+= Facteur de risque et catégorie : appariez. ⇒ Appariement
+~ Jeu pathologique : le facteur vient-il du sujet, du jeu ou d’un médicament ?
+~ Relie chaque facteur de jeu excessif à son origine.
+
+@ r61-bip-e3-li1
+= Paramètre et fréquence de surveillance sous lithium : appariez. ⇒ Appariement
+~ Patient sous lithium : à quel rythme doser chaque paramètre ?
+~ Lithium : relie chaque prise de sang à sa fréquence.
+
+@ r61-mig-aura-ait
+= Range chaque trait : aura migraineuse ou AIT ? ⇒ Aura : progressive, positive ; AIT : brutal, négatif
+~ Trouble neurologique bref : plutôt aura de migraine ou AIT ?
+~ Aura ou AIT : à qui appartient chaque trait ?
+
+@ r61-rad-etio
+= Range chaque cause : radiculalgie commune ou symptomatique ? ⇒ Commune : hernie discale ; symptomatique : métastase
+~ Radiculalgie : la cause est-elle commune ou symptomatique ?
+~ Trie ces causes de radiculalgie : communes ou symptomatiques.
+
+@ lot-074-03
+= Range chaque antipsychotique : première ou deuxième génération ? ⇒ Halopéridol, chlorpromazine : 1re génération ; rispéridone, olanzapine, aripiprazole, clozapine : 2e
+~ Antipsychotiques : lesquels sont de première, de deuxième génération ?
+~ Neuroleptique classique ou atypique : où ranger chaque molécule ?
+
+@ r61-oeil-sans-bav
+= Œil rouge avec ou sans baisse d’acuité visuelle ? ⇒ Sans : conjonctivite, hémorragie sous-conjonctivale, épisclérite ; avec : kératite, uvéite, glaucome aigu
+~ Œil rouge : la vision baisse-t-elle ?
+~ Trie ces yeux rouges selon l’acuité visuelle, baissée ou non.
+
+@ lot-074-09
+= Range chaque situation : antidépresseur indiqué ou non ? ⇒ Indiqué : EDC modéré à sévère, TOC, anxiété généralisée ; non : deuil normal, EDC léger
+~ Faut-il un antidépresseur dans chaque situation ?
+~ Prescrire un antidépresseur : indiqué ou non ?
+
+@ lot-082-10
+= Signe évocateur de NOIA ou de NORB ? ⇒ NOIA : sujet âgé, œdème papillaire ; NORB : femme jeune, douleur oculaire
+~ Neuropathie optique : ischémique (NOIA) ou inflammatoire (NORB) ?
+~ NOIA ou NORB : à laquelle appartient chaque signe ?
+
+@ lot-078-11
+= Classez chaque critère : usage nocif ou dépendance ? ⇒ Craving → dépendance
+~ Addiction : usage nocif ou dépendance ?
+~ À quel diagnostic se rattache chaque critère : usage nocif ou dépendance ?
+
+@ r61-p66-tspt-fdr
+= Range ces facteurs de risque de TSPT. ⇒ Pré, péri et post-traumatiques
+~ TSPT : le facteur de risque agit-il avant, pendant ou après ?
+~ À quel moment intervient chaque facteur de risque de TSPT ?
+
+@ r61-tcea-adolescence
+= Comportement habituel de l’adolescence ou signe d’alerte ? ⇒ Repli total et déscolarisation : alerte
+~ Adolescent : comportement banal ou inquiétant ?
+~ Trie ces conduites d’adolescent : habituelles ou signes d’alerte.
+
+@ edn-070-01-v58
+= Trouble psychiatrique à début tardif ou vieilli ? ⇒ Schizophrénie débutée à 25 ans : vieilli
+~ Trouble psychiatrique du sujet âgé : débuté tard ou ancien ?
+~ Trouble à début tardif ou trouble vieilli : trie ces situations.
+
+@ r61-npp-sla
+= Neuropathie périphérique ou SLA ? ⇒ Fasciculations et réflexes vifs : SLA
+~ Nerf périphérique ou SLA : que suggère chaque signe ?
+~ Trie ces signes : neuropathie périphérique ou SLA.
+
+@ edn-054-01-v58
+= Boiterie d’esquive ou d’équilibration ? ⇒ Appui raccourci douloureux : esquive
+~ Boiterie de l’enfant : esquive ou équilibration ?
+~ À quelle boiterie se rattache chaque élément : esquive ou équilibration ?
+
+@ lot-075-01
+= Range ces risques : tabagisme in utero ou tabagisme passif de l’enfant ? ⇒ In utero : RCIU, prématurité ; passif : asthme, otites, mort subite
+~ Tabac et enfant : risque in utero ou par tabagisme passif ?
+~ Ce risque vient-il du tabac pendant la grossesse ou après la naissance ?
+
+@ r61-p66-trauma-def
+= Range ces situations : trouble stress aigu ou TSPT ? ⇒ Seuil de 1 mois après le traumatisme
+~ Après un traumatisme psychique : stress aigu ou TSPT ?
+~ Selon la durée, trouble stress aigu ou TSPT ?
+
+@ r61-npp-formes
+= Polyneuropathie ou polyradiculonévrite ? ⇒ Aréflexie globale avec atteinte proximale : polyradiculonévrite
+~ Nerfs périphériques : polyneuropathie ou polyradiculonévrite ?
+~ Que suggère chaque signe : polyneuropathie ou polyradiculonévrite ?
+
+@ r61-tca-def
+= Range chaque trouble : avec restriction ou avec crises de boulimie ? ⇒ Restriction : anorexie mentale ; crises : boulimie, hyperphagie boulimique
+~ TCA : restriction ou crises de boulimie ?
+~ Troubles alimentaires : trie-les, restrictifs ou avec crises.
+
+@ r61-sexn-dysfonctions
+= Dysfonction sexuelle masculine ou féminine ? ⇒ Vaginisme : féminine
+~ Trouble sexuel : chez l’homme ou chez la femme ?
+~ Trie ces dysfonctions sexuelles : masculines ou féminines.
+
+@ r61-hb-ddx
+= Range chaque tableau : hyperphagie boulimique ou boulimie ? ⇒ Hyperphagie : pas de compensation, obésité ; boulimie : purges, poids normal
+~ Crises alimentaires : hyperphagie boulimique ou boulimie ?
+~ À quel trouble appartient chaque trait : hyperphagie boulimique ou boulimie ?
+
+@ r61-psag-scpd
+= Symptôme psycho-comportemental productif ou déficitaire ? ⇒ Apathie : déficitaire
+~ Démence : symptôme productif ou déficitaire ?
+~ Trie ces troubles du comportement : productifs ou déficitaires.
+
+@ r61-bip-diff
+= Diagnostic différentiel psychiatrique ou non psychiatrique d’un état maniaque ? ⇒ Psychiatrique : schizophrénie, borderline, toxiques ; non psychiatrique : hyperthyroïdie, corticoïdes, tumeur frontale
+~ État maniaque : l’autre diagnostic est-il psychiatrique ou non ?
+~ Trie ces diagnostics proches de la manie : psychiatriques ou non.
+
+@ r61-glc-gafa-fdr
+= Range chaque élément : terrain prédisposant ou facteur déclenchant ? ⇒ Terrain : hypermétropie ; déclenchant : mydriase
+~ Fermeture de l’angle : terrain ou déclencheur ?
+~ Glaucome aigu : l’élément prédispose-t-il ou déclenche-t-il la crise ?
+
+@ lot-078-18
+= Classez chaque modalité : buprénorphine ou méthadone ? ⇒ Initiation en CSAPA → méthadone
+~ Traitement de substitution : buprénorphine ou méthadone ?
+~ À quel traitement s’applique chaque règle : buprénorphine ou méthadone ?
+
+@ r61-rch-medicaments
+= Range ces traitements de la lombalgie commune : possibles ou non recommandés ? ⇒ AINS courts possibles ; myorelaxants, opioïdes forts, corticoïdes non recommandés
+~ Lombalgie commune : quels traitements sont possibles ?
+~ Mal de dos banal : traitement possible ou non recommandé ?
+
+@ r61-p66-edc-dd
+= Range ces diagnostics différentiels de l’EDC. ⇒ Psychiatriques et non psychiatriques
+~ Ce n’est pas une dépression : cause psychiatrique ou non ?
+~ Trie ces diagnostics proches de l’épisode dépressif : psychiatriques ou non.
+
+@ lot-078-17
+= Existe-t-il un traitement médicamenteux de la dépendance validé ? ⇒ Opioïdes → oui (TSO)
+~ Addiction : dispose-t-on d’un médicament validé ?
+~ Trie ces dépendances : avec ou sans traitement médicamenteux validé.
+
+@ r61-scz-fdr
+= Range chaque élément : pronostic favorable ou défavorable ? ⇒ Défavorable : début insidieux, signes négatifs
+~ Schizophrénie : cet élément améliore-t-il le pronostic ?
+~ Trie ces éléments : bon ou mauvais pronostic de la schizophrénie.
+
+@ r61-myas-traitement
+= Traitement symptomatique ou de fond ? ⇒ Pyridostigmine : symptomatique
+~ Myasthénie : traitement des symptômes ou de fond ?
+~ Trie ces traitements de la myasthénie : symptomatiques ou de fond.
+
+@ lot-089-03
+= Résultat évocateur d’une surdité de transmission ou de perception ? ⇒ Weber latéralisé du côté sourd : transmission
+~ Weber et Rinne : surdité de transmission ou de perception ?
+~ Que suggère chaque résultat d’acoumétrie : transmission ou perception ?
+
+@ r61-tsom-facteurs
+= Facteur prédisposant ou de maintien ? ⇒ Examens répétés : maintien
+~ Troubles somatoformes : le facteur prédispose-t-il ou entretient-il ?
+~ Trie ces facteurs de plaintes somatiques : prédisposants ou de maintien.
+
+@ r61-npp-demyelinisante
+= Neuropathie démyélinisante acquise ou héréditaire ? ⇒ Charcot-Marie-Tooth 1 : héréditaire
+~ Myéline périphérique : maladie acquise ou héréditaire ?
+~ Trie ces neuropathies démyélinisantes : acquises ou héréditaires.
+
+@ r61-pthe-limites
+= Classez : psychothérapie ou approche qui n’en est pas une ? ⇒ Psychothérapie : TCC
+~ Est-ce une psychothérapie ?
+~ Trie ces pratiques : psychothérapies ou non.
+
+@ r61-clsm-categories
+= Classez chaque trouble : neurodéveloppemental ou débutant surtout à l’âge adulte ? ⇒ Neurodéveloppemental : TDAH
+~ Trouble psychique : de l’enfance ou plutôt de l’âge adulte ?
+~ Trie ces troubles : neurodéveloppementaux ou à début plutôt adulte.
+
+@ r61-prpsy-types-fdr
+= Facteur de risque environnemental ou biologique ? ⇒ Consommation de cannabis : environnemental
+~ Santé mentale : facteur environnemental ou biologique ?
+~ Trie ces facteurs de risque psychiatriques : environnement ou biologie.
+
+@ r61-voix-paralysie
+= Signe de paralysie laryngée unilatérale ou bilatérale ? ⇒ Dyspnée laryngée : bilatérale
+~ Corde vocale paralysée : un côté ou les deux ?
+~ Que traduit chaque signe : paralysie laryngée unilatérale ou bilatérale ?
+
+@ r61-addc-prevention
+= Classez chaque mesure : prévention primaire ou secondaire ? ⇒ Primaire : interdiction de vente aux mineurs
+~ Jeu pathologique : prévention primaire ou secondaire ?
+~ Trie ces mesures contre l’addiction : primaires ou secondaires.
+
+@ r61-clsm-categoriel
+= Classez chaque caractéristique : approche catégorielle ou dimensionnelle ? ⇒ Catégorielle : présence ou absence
+~ Psychiatrie : approche par catégories ou par dimensions ?
+~ À quelle approche diagnostique appartient chaque trait ?
+
+@ r61-dopg-substances
+= Classez chaque produit : interdit en permanence ou seulement en compétition ? ⇒ Permanence : EPO
+~ Dopage : interdit toujours ou en compétition seulement ?
+~ Trie ces produits selon la période d’interdiction.
+
+@ r61-alc2-rpib
+= Ordonne les étapes du RPIB. ⇒ Repérage AUDIT-C, restitution, information, objectif, suivi
+~ Alcool et intervention brève : quelles étapes, dans quel ordre ?
+~ Repérage précoce de l’alcool : ordonne la consultation.
+
+@ r61-pra-phases
+= Classez les trois phases d’évolution du syndrome de Guillain-Barré. ⇒ Extension, plateau, récupération
+~ Guillain-Barré : comment évolue la maladie ?
+~ Polyradiculonévrite aiguë : ordonne ses trois phases.
+
+@ r61-psyt-b3-pan1
+= Crise d’angoisse aiguë aux urgences : ordonnez la prise en charge. ⇒ Ordre
+~ Attaque de panique aux urgences : que faire, étape par étape ?
+~ Ordonne la prise en charge d’une crise d’angoisse.
+
+@ lot-074-07
+= Classe les étapes de la prise en charge d’une agitation psychotique. ⇒ Mesures relationnelles, traitement oral proposé, puis voie IM, contention en dernier recours
+~ Patient psychotique agité : que faire d’abord, puis ensuite ?
+~ Ordonne la conduite face à une agitation psychotique.
+
+@ r61-psyt-i3-agi1
+= Agitation aiguë : ordonner la prise en charge ⇒ Ordre
+~ Agitation aux urgences : quels gestes, dans quel ordre ?
+~ Calmer un patient agité : ordonne les mesures.
+
+@ r61-defn-o3-bio1
+= Déficit neurologique brutal : hiérarchiser les examens non radiologiques ⇒ Ordre
+~ Déficit brutal : quel examen au lit, puis lesquels ?
+~ Hors imagerie, ordonne les examens d’un déficit neurologique soudain.
+
+@ r61-pra-t3-ph1
+= Guillain-Barré : remets les phases d’évolution dans l’ordre. ⇒ Ordre
+~ Paralysie ascendante aiguë : quelles phases se succèdent ?
+~ Ordonne l’évolution d’un syndrome de Guillain-Barré.
+
+@ r61-sexn-phases
+= Ordonnez les quatre phases de la réponse sexuelle (Masters et Johnson). ⇒ Excitation
+~ Masters et Johnson : quelles phases se succèdent ?
+~ Ordonne la réponse sexuelle selon Masters et Johnson.
+
+@ r61-glc-gafa-ttt
+= Ordonne la prise en charge d’une crise de glaucome aigu ⇒ Hypotonisants généraux et locaux, myotique, iridotomie bilatérale
+~ Glaucome aigu : quel traitement, puis lequel ?
+~ Ordonne les mesures devant une fermeture de l’angle.
+
+@ r61-epis-p-cli2
+= Épistaxis antérieure : ordonnez la conduite. ⇒ Mouchage des caillots
+~ Saignement de nez : quels gestes, dans quel ordre ?
+~ Ordonne le traitement d’une épistaxis antérieure.
+
+@ r61-p66-anx-age
+= Classe ces troubles anxieux du plus précoce au plus tardif. ⇒ Phobie spécifique, anxiété sociale, trouble panique, TAG
+~ Troubles anxieux : lequel débute le plus tôt, puis lesquels ?
+~ Range ces troubles anxieux par âge de début croissant.
+
+@ r61-paup-chalazion-ttt
+= Classe l’escalade thérapeutique d’un chalazion. ⇒ Soins chauds et massages, pommade corticoïde-antibiotique, incision-curetage
+~ Chalazion : quel traitement d’abord, puis lesquels ?
+~ Range les traitements du chalazion, du plus simple au plus invasif.
+
+@ r61-paup-y2-cha1
+= Chalazion : ordonner la prise en charge. ⇒ Ordre
+~ Nodule de paupière indolore : quelle conduite, étape par étape ?
+~ Ordonne la prise en charge d’un chalazion.
+
+@ lot-078-05
+= Classez ces drogues illicites de la plus expérimentée à la moins expérimentée en France. ⇒ Cannabis, cocaïne, MDMA, héroïne
+~ Drogues illicites : laquelle a été la plus essayée, puis lesquelles ?
+~ Range ces drogues par expérimentation décroissante en France.
+
+@ r61-epis-l-tap1
+= Sonde à double ballonnet : étapes ? ⇒ Introduction par la narine
+~ Épistaxis grave : comment poser une sonde à double ballonnet ?
+~ Ordonne la mise en place d’un double ballonnet nasal.
+
+@ r61-pra-c-pha1
+= Syndrome de Guillain-Barré : phases ? ⇒ Extension
+~ Guillain-Barré : aggravation, stabilité ou amélioration, dans quel ordre ?
+~ Ordonne les phases d’une polyradiculonévrite aiguë.
+
+@ r61-p66-i-dep1
+= Épisode dépressif traité : étapes du traitement ? ⇒ Phase d’attaque
+~ Dépression sous antidépresseur : quelles phases de traitement ?
+~ Ordonne les temps du traitement d’un épisode dépressif.
+
+@ r61-taba-o-mor2
+= Décès liés au tabac : causes de la plus à la moins fréquente ? ⇒ Cancers
+~ Tabac : par quelle maladie tue-t-il le plus, puis lesquelles ?
+~ Range ces causes de décès liés au tabac par fréquence.
+
+@ r61-sexn-i-rep1
+= Réponse sexuelle (Masters et Johnson, Kaplan) : phases ? ⇒ Désir
+~ Réponse sexuelle : quelles phases, du désir à la fin ?
+~ Ordonne le cycle sexuel décrit par les auteurs américains.
+
+@ r61-avis-i-oed2
+= Œdème papillaire bilatéral, acuité conservée : examens dans l’ordre ? ⇒ Imagerie cérébrale en urgence
+~ Œdème des deux papilles : quel examen d’abord, puis lesquels ?
+~ Ordonne la démarche devant un œdème papillaire bilatéral.
+
+@ r61-paup-o-cha1
+= Chalazion : traitement par étapes ? ⇒ Hygiène et massages des paupières
+~ Chalazion : quelles mesures successives ?
+~ Ordonne les soins d’un chalazion qui persiste.
+
+@ r61-adro-i-pre1
+= Drogues illicites expérimentées par les adultes : de la plus à la moins fréquente ? ⇒ Cannabis
+~ Adultes et drogues illicites : laquelle est la plus essayée, puis lesquelles ?
+~ Range ces drogues, de la plus à la moins expérimentée.
+
+@ edn-055-08-v58
+= Classez ces troubles du neurodéveloppement du plus au moins fréquent chez l’enfant. ⇒ Troubles DYS, TDAH, TSA, TDI
+~ DYS, TDAH, autisme : lequel est le plus fréquent, puis lesquels ?
+~ Range ces troubles de l’enfant par fréquence décroissante.
+
+@ r61-refr-o-av1
+= Acuité visuelle : de la plus basse à la plus haute ? ⇒ Nourrisson de 3 mois
+~ Qui voit le moins bien, puis de mieux en mieux ?
+~ Range ces âges par acuité visuelle croissante.
+
+@ r61-opsy-o-urg1
+= Patient agité aux urgences : étapes dans l’ordre ? ⇒ Éliminer une cause organique
+~ Agitation à l’accueil : quelles étapes jusqu’à l’orientation ?
+~ Ordonne l’évaluation d’un patient agité.
+
+@ r61-rad-k3-phy1
+= Syndrome canalaire : remettre les étapes dans l’ordre ⇒ Ordre
+~ Nerf comprimé dans un canal : quelles lésions se succèdent ?
+~ De la gêne vasculaire à la perte axonale : ordonne.
+
+@ r61-adro-i-od1
+= Overdose aux opioïdes : prise en charge ? ⇒ Libérer les voies aériennes
+~ Surdose d’héroïne : que faire d’abord, puis ensuite ?
+~ Ordonne les gestes devant une overdose aux opioïdes.
+
+@ r61-myas-n-dia2
+= Myasthénie : ordre de recherche des anticorps ? ⇒ Anti-RACh
+~ Myasthénie suspectée : quel anticorps doser d’abord ?
+~ Range les anticorps de la myasthénie par ordre de recherche.
+
+@ r61-avis-t-dr2
+= Décollement de rétine : chronologie habituelle ? ⇒ Myodésopsies et phosphènes
+~ Rétine qui se décolle : quels signes d’abord, puis lesquels ?
+~ Ordonne les symptômes d’un décollement de rétine.
+
+@ r61-rad-i-can1
+= Compression nerveuse canalaire : évolution des lésions ? ⇒ Ischémie du nerf
+~ Nerf coincé longtemps : que subit-il d’abord, puis ensuite ?
+~ Range les lésions du nerf comprimé, de la plus précoce à la plus tardive.
+
+@ r61-rad-physio
+= Ordonne les étapes lésionnelles d’une compression nerveuse chronique ⇒ Ischémie, démyélinisation, perte axonale
+~ Compression chronique d’un nerf : quel enchaînement de lésions ?
+~ Ordonne la souffrance d’un nerf comprimé.
+
+@ r61-voix-c-son1
+= Émission d’un son : étapes ? ⇒ Fermeture glottique par les adducteurs
+~ Parler : que se passe-t-il dans le larynx, puis au-dessus ?
+~ De la glotte à la bouche : ordonne la phonation.
+
+@ r61-voix-son
+= Ordonnez les étapes de la production de la voix. ⇒ Fermeture des cordes vocales
+~ De l’air à la voix : quelles étapes ?
+~ Ordonne la mécanique de la voix.
+
+@ lot-074-19
+= Durée maximale de prescription d’un hypnotique, en semaines ? ⇒ 4 semaines
+~ Hypnotique : combien de semaines au plus sur l’ordonnance ?
+~ Somnifère : durée maximale de prescription (semaines) ?
+~ Pendant combien de semaines au maximum prescrire un hypnotique ?
+
+@ lot-055-02
+= Âge au-delà duquel l’absence de marche autonome impose un bilan, en mois ? ⇒ 18
+~ Enfant qui ne marche pas : à partir de quel âge s’inquiéter (mois) ?
+~ Marche non acquise : à combien de mois faut-il un bilan ?
+~ Âge limite normal de la marche autonome, en mois ?
+
+@ lot-074-14
+= Durée maximale de prescription d’une benzodiazépine anxiolytique, en semaines ? ⇒ 12 semaines
+~ Benzodiazépine anxiolytique : combien de semaines au plus ?
+~ Anxiolytique : durée maximale d’ordonnance, en semaines ?
+~ Pendant combien de semaines au maximum prescrire une benzodiazépine contre l’anxiété ?
+
+@ r61-edc-duree
+= Durée minimale des symptômes pour un épisode dépressif caractérisé (DSM-5) ? ⇒ 2 semaines
+~ Dépression : depuis combien de semaines au minimum ?
+~ DSM-5 : durée minimale d’un épisode dépressif (semaines) ?
+~ Combien de semaines de symptômes pour parler d’épisode dépressif ?
+
+@ r61-bip-prevalence
+= Prévalence vie entière des troubles bipolaires de type I et II ? ⇒ 2 %
+~ Troubles bipolaires I et II : quelle proportion de la population ?
+~ Combien de personnes sur cent ont un trouble bipolaire dans leur vie ?
+~ Bipolarité de type I ou II : prévalence sur la vie (%) ?
+
+@ r61-p66-toc-dsm
+= Temps quotidien au-delà duquel les obsessions et compulsions sont pathologiques ? ⇒ 1 heure par jour
+~ TOC : à partir de combien de temps par jour ?
+~ Obsessions et compulsions : quelle durée quotidienne pour un TOC ?
+~ DSM-5 : temps par jour qui rend les rituels pathologiques ?
+
+@ r61-p66-tag-dsm
+= Durée minimale des soucis pour un trouble anxieux généralisé ? ⇒ 6 mois
+~ Anxiété généralisée : depuis combien de mois au minimum ?
+~ TAG : quelle durée minimale des soucis ?
+~ Combien de mois d’inquiétude excessive pour un TAG ?
+
+@ r61-refr-acuite-age
+= Âge (en ans) où l’acuité visuelle atteint habituellement 10/10 ? ⇒ 5 ans
+~ À quel âge un enfant voit-il normalement 10/10 ?
+~ Vision de l’enfant : 10/10 atteints à combien d’années ?
+~ Quel âge pour une acuité visuelle de 10/10 ?
+
+@ r61-prpsy-prevalence
+= Proportion de personnes touchées par un trouble psychique au cours de leur vie (en %) ? ⇒ 20 %
+~ Trouble psychique : combien de personnes sur cent au cours de la vie ?
+~ Santé mentale : quelle part de la population sera touchée (%) ?
+~ Quelle proportion d’entre nous aura un trouble psychique ?
+
+@ r61-mig-duree
+= Durée d’une crise de migraine sans traitement ? ⇒ 4 à 72 heures
+~ Migraine non traitée : combien de temps dure une crise ?
+~ Entre combien et combien d’heures dure une migraine sans médicament ?
+~ Crise de migraine de l’adulte : quelle fourchette de durée ?
+
+@ r61-taba-cancers
+= Nombre annuel de nouveaux cancers attribuables au tabac en France ? ⇒ Environ 68 000, soit un cancer sur cinq
+~ Tabac en France : combien de nouveaux cancers par an ?
+~ Nombre de cancers dus au tabac chaque année en France ?
+~ Combien de cancers le tabac provoque-t-il par an en France ?
+
+@ r61-p66-edc-prev
+= Prévalence vie entière de l’épisode dépressif caractérisé en France ? ⇒ Environ 15 à 20 %
+~ Dépression : quelle proportion des Français au cours de la vie ?
+~ Combien de Français sur cent feront un épisode dépressif ?
+~ France : fourchette de prévalence vie entière de la dépression ?
+
+@ r61-taba-part-deces
+= Part des décès attribuables au tabac en France ? ⇒ Environ 13 %
+~ France : quelle part des décès est due au tabac ?
+~ Combien de décès français sur cent sont liés au tabac ?
+~ Tabac : pourcentage de la mortalité en France ?
+
+@ r61-p66-perso-prev
+= Prévalence des troubles de la personnalité en population générale ? ⇒ Environ 10 %
+~ Troubles de la personnalité : quelle proportion de la population ?
+~ Combien de personnes sur cent ont un trouble de la personnalité ?
+~ Population générale : pourcentage de personnalités pathologiques ?
+
+@ r61-p66-toc-prev
+= Prévalence vie entière du trouble obsessionnel compulsif ? ⇒ Environ 2 %
+~ TOC : quelle proportion de la population au cours de la vie ?
+~ Combien de personnes sur cent auront un TOC ?
+~ Trouble obsessionnel compulsif : prévalence sur la vie (%) ?

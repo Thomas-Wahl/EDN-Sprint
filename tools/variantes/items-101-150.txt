@@ -19991,3 +19991,1291 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Vrai ou faux sur l’adaptation du logement d’une personne handicapée ? ⇒ Visite à domicile par un ergothérapeute
 ~ Aménager un domicile en cas de handicap : vrai ou faux ?
 ~ Ergothérapeute, PCH et logement : vrai ou faux ?
+
+@ r61-dfac-ds-diff
+= Associez chaque dermatose faciale à son signe distinctif. ⇒ Lupus aigu → vespertilio épargnant les sillons
+~ Visage rouge : relie chaque maladie au signe qui la trahit.
+~ Quelle dermatose du visage pour quel aspect ?
+
+@ r61-dfac-e3-dd1
+= Dermatose du visage et signe distinctif : appariez. ⇒ Appariement
+~ Rougeur du visage : quel indice pour quelle maladie ?
+~ Relie chaque éruption du visage à son aspect.
+
+@ r61-dbai-z2-bul1
+= Associer chaque lésion élémentaire à sa définition. ⇒ Appariement
+~ Vocabulaire cutané : relie chaque lésion à sa description.
+~ Bulle, vésicule, pustule, érosion : que désigne chaque mot ?
+
+@ r61-smit-d3-def1
+= Terme épidémiologique et définition : appariez. ⇒ Appariement
+~ Endémie, épidémie, pandémie, cas sporadique : que veut dire chaque mot ?
+~ Relie chaque terme d’épidémiologie à son sens.
+
+@ r61-smit-epidemie
+= Associez chaque terme à sa définition. ⇒ Pandémie → épidémie sur plusieurs continents
+~ Mots de l’épidémie : associe chacun à son sens.
+~ Endémie, épidémie, pandémie : quelle différence ?
+
+@ r61-sep-e3-form1
+= Forme de SEP et définition : appariez. ⇒ Appariement
+~ Formes évolutives de la SEP : quelle description pour chacune ?
+~ Relie chaque type de SEP à son évolution.
+
+@ r61-depa-m3-soc1
+= Associer chaque dispositif à la personne âgée concernée ⇒ Appariement
+~ Aides du grand âge : à qui s’adresse chacune ?
+~ Relie chaque situation de dépendance à l’aide ou à la protection.
+
+@ r61-pk-fluct
+= Associe chaque complication motrice à sa description. ⇒ Fin de dose, on-off, dyskinésies de milieu de dose, dystonie matinale
+~ Parkinson traité depuis longtemps : relie chaque trouble à sa description.
+~ Fluctuations sous L-dopa : à quoi ressemble chacune ?
+
+@ r61-pk-l3-cm1
+= Associer chaque complication motrice de Parkinson à son trait ⇒ Appariement
+~ Complications motrices du Parkinson : quel trait pour chacune ?
+~ Relie chaque trouble moteur tardif à ce qui le caractérise.
+
+@ r61-sep-n3-ddx1
+= Associer chaque tableau à la maladie à évoquer devant une suspicion de SEP ⇒ Appariement
+~ Pas une SEP : quelle autre maladie derrière chaque tableau ?
+~ Relie chaque atypie au diagnostic différentiel de la SEP.
+
+@ r61-pag-egs-outils
+= Associe chaque outil de l’évaluation gériatrique au domaine évalué. ⇒ ADL : autonomie de base ; IADL : activités instrumentales ; MMSE : cognition ; MNA : nutrition
+~ Échelles gériatriques : qu’évalue chacune ?
+~ Relie chaque test du sujet âgé à ce qu’il mesure.
+
+@ r61-anst-m3-alr1
+= Associer chaque complication d’anesthésie locale ou locorégionale à son trait ⇒ Appariement
+~ Anesthésie locale ou régionale : quel indice pour chaque complication ?
+~ Relie chaque incident d’ALR à sa cause ou à son terrain.
+
+@ r61-somm-l3-cau1
+= Associer chaque cause de trouble du sommeil à son trait ⇒ Appariement
+~ Mal dormir : quel trait pour chaque cause ?
+~ Relie chaque trouble du sommeil à ce qui le caractérise.
+
+@ r61-somm-o3-eti1
+= Associer chaque plainte de sommeil à son étiologie ⇒ Appariement
+~ Plaintes de sommeil : quelle cause derrière chacune ?
+~ Relie chaque histoire de mauvais sommeil à son diagnostic.
+
+@ r61-alg-o3-neu1
+= Associer chaque traitement de la douleur neuropathique à sa place ⇒ Appariement
+~ Douleur neuropathique : quelle ligne pour chaque traitement ?
+~ Relie chaque antalgique du nerf à son usage.
+
+@ r61-smit-structures
+= Associez chaque structure à son rôle. ⇒ ARS → reçoit les signalements
+~ Alerte sanitaire : qui fait quoi ?
+~ Relie chaque acteur de la veille sanitaire à sa mission.
+
+@ r61-marc-imagerie
+= Associez chaque tableau à l’examen d’imagerie indiqué. ⇒ Paraparésie spastique → IRM médullaire
+~ Trouble de la marche : quel examen pour chaque tableau ?
+~ Relie chaque marche anormale à l’imagerie utile.
+
+@ r61-dlr-g3-ev1
+= Échelle de la douleur et caractéristique : appariez. ⇒ Appariement
+~ Mesurer la douleur : à quoi sert chaque échelle ?
+~ Relie chaque outil de la douleur à son patient ou à son format.
+
+@ r61-dlr-m3-int1
+= Associer chaque échelle de douleur à sa caractéristique ⇒ Appariement
+~ Échelles de la douleur : comment fonctionne chacune ?
+~ Relie chaque échelle à sa façon de coter la douleur.
+
+@ r61-dlr-p3-rub1
+= Douleur : relier chaque donnée recueillie à la rubrique de l’interrogatoire ⇒ Appariement
+~ Interrogatoire d’une douleur : à quelle rubrique va chaque réponse ?
+~ Relie chaque réponse du patient à la question posée.
+
+@ r61-marc-x2-cli1
+= Associer chaque signe à la marche évoquée. ⇒ Appariement
+~ Marche anormale : quel type derrière chaque signe ?
+~ Relie chaque indice d’examen au trouble de la marche.
+
+@ r61-alg-e3-nmed1
+= Moyen non médicamenteux et catégorie : appariez. ⇒ Appariement
+~ Soulager sans médicament : quelle catégorie pour chaque moyen ?
+~ Relie chaque technique antalgique à sa famille.
+
+@ r61-dipl-innerv
+= Associe chaque nerf crânien aux muscles qu’il innerve. ⇒ III : droits médial, supérieur, inférieur, oblique inférieur ; IV : oblique supérieur ; VI : droit latéral
+~ Nerfs de l’œil : quels muscles pour chacun ?
+~ Relie les nerfs III, IV et VI à leurs muscles.
+
+@ r61-somm-e3-court1
+= Profil de sommeil et diagnostic : appariez. ⇒ Appariement
+~ Rythmes de sommeil : quel diagnostic pour chaque dormeur ?
+~ Relie chaque profil de dormeur à son trouble.
+
+@ r61-incu-w2-ipss1
+= Associer chaque total du score IPSS à sa sévérité. ⇒ Appariement
+~ IPSS : quelle gravité pour chaque total ?
+~ Troubles urinaires de l’homme : relie chaque score à sa sévérité.
+
+@ r61-tme-e3-hcau1
+= Cause d’hypotension orthostatique et exemple : appariez. ⇒ Appariement
+~ Chute de tension debout : quel exemple pour chaque cause ?
+~ Relie chaque type d’hypotension orthostatique à un exemple.
+
+@ r61-hbpr-traitement
+= Associez chaque traitement de l’HBP à sa caractéristique. ⇒ Finastéride → réduit le volume prostatique
+~ HBP : quel trait pour chaque traitement ?
+~ Prostate augmentée : relie chaque traitement à sa particularité.
+
+@ r61-dfac-n3-ros1
+= Associer chaque forme de rosacée à son aspect ⇒ Appariement
+~ Rosacée : quelle forme pour chaque aspect ?
+~ Relie chaque tableau de rosacée à son nom.
+
+@ r61-dipl-tropies
+= Associe chaque tropie à la déviation de l’œil. ⇒ Ésotropie : en dedans ; exotropie : en dehors ; hypertropie : en haut
+~ Strabismes : dans quel sens dévie l’œil ?
+~ Relie chaque terme en « tropie » à sa déviation.
+
+@ r61-palc-ethique
+= Associez chaque dispositif de la loi Claeys-Leonetti à sa définition. ⇒ Directives anticipées → volontés écrites du patient
+~ Fin de vie : que désigne chaque dispositif légal ?
+~ Loi Claeys-Leonetti : relie chaque terme à son sens.
+
+@ r61-phan-sensoriel
+= Associez chaque déficience sensorielle à son évaluation clinique. ⇒ Vision → acuité visuelle et champ visuel
+~ Handicap sensoriel : comment évaluer chaque fonction ?
+~ Relie chaque sens à l’examen qui l’explore.
+
+@ r61-vert-d3-men1
+= Vertiges récurrents et diagnostic : appariez. ⇒ Appariement
+~ Vertiges à répétition : quel diagnostic selon la durée ?
+~ Relie chaque profil de crises vertigineuses à sa maladie.
+
+@ r61-vert-j3-rec1
+= Associer chaque vertige récurrent à sa durée typique ⇒ Appariement
+~ Combien de temps dure chaque vertige ?
+~ VPPB, Menière, névrite : à chacun sa durée.
+
+@ r61-dfac-e3-gea1
+= Forme d’acné et lésions : appariez. ⇒ Appariement
+~ Acné : quelles lésions pour chaque forme ?
+~ Relie chaque type d’acné à ce que l’on voit.
+
+@ r61-smit-u2-epi1
+= Associer chaque terme épidémiologique à sa définition. ⇒ Appariement
+~ Épidémie, pandémie, endémie, R0 : que veut dire chacun ?
+~ Relie chaque mot de l’épidémiologie à sa définition.
+
+@ r61-anst-n3-ag1
+= Associer chaque complication d’anesthésie générale à son terrain ou moment ⇒ Appariement
+~ Anesthésie générale : quel contexte pour chaque complication ?
+~ Relie chaque patient opéré à la complication redoutée.
+
+@ r61-anst-z2-cag1
+= Associer chaque complication anesthésique à sa description. ⇒ Appariement
+~ Complications de l’anesthésie : que retenir de chacune ?
+~ Relie chaque accident anesthésique à sa cause ou à son terrain.
+
+@ r61-depa-n3-def1
+= Associer chaque notion gériatrique à sa définition ⇒ Appariement
+~ Autonomie, indépendance, dépendance : que veut dire chacune ?
+~ Vocabulaire gériatrique : relie chaque situation à son terme.
+
+@ r61-depa-w2-aut1
+= Associer chaque notion à sa définition. ⇒ Appariement
+~ Vieillissement : quel sens pour chacun de ces termes ?
+~ Relie autonomie, indépendance et dépendance à leur définition.
+
+@ r61-smit-n3-prev1
+= Associer chaque mode de transmission à la mesure de prévention ⇒ Appariement
+~ Précautions d’hygiène : quelle mesure pour chaque transmission ?
+~ Relie chaque voie de contagion à sa protection.
+
+@ r61-smit-r2-prv1
+= Associer chaque mesure de prévention au maillon de transmission visé. ⇒ Appariement
+~ Chaîne de transmission : quel maillon vise chaque mesure ?
+~ Relie chaque action de prévention à sa cible.
+
+@ r61-arth-n3-fdr1
+= Associer chaque facteur de risque à l’arthrose qu’il favorise surtout ⇒ Appariement
+~ Arthrose : quelle articulation selon le facteur de risque ?
+~ Relie chaque facteur de risque à la localisation d’arthrose.
+
+@ r61-pk-classes
+= Associe chaque molécule à sa classe. ⇒ Lévodopa, agoniste, IMAO-B, ICOMT, amantadine
+~ Antiparkinsoniens : à quelle classe appartient chacun ?
+~ Relie chaque médicament du Parkinson à sa famille.
+
+@ r61-dipl-noyaux
+= Associe chaque structure à sa localisation dans le tronc cérébral. ⇒ III et IV : mésencéphale ; VI : pont ; FLM : relie VI et III controlatéral
+~ Oculomotricité : où se trouve chaque structure ?
+~ Tronc cérébral : relie chaque noyau ou faisceau à sa place.
+
+@ r61-erd-j3-scar2
+= Associer chaque cause d’exanthème scarlatiniforme à son indice ⇒ Appariement
+~ Éruption d’allure scarlatineuse : quel indice pour chaque cause ?
+~ Relie chaque exanthème scarlatiniforme à son signe.
+
+@ r61-sedx-distinction
+= Associez chaque pratique à son intention. ⇒ Euthanasie → provoquer délibérément la mort
+~ Fin de vie : quelle intention derrière chaque pratique ?
+~ Sédation, euthanasie, suicide assisté : quelle différence ?
+
+@ r61-pag-x2-fri2
+= Associer chaque nombre de critères de Fried au statut. ⇒ Appariement
+~ Fried : que conclure selon le nombre de critères ?
+~ Fragilité : relie chaque score de Fried à son statut.
+
+@ r61-dbai-c-bul3
+= Dermatose bulleuse auto-immune et aspect : appariez. ⇒ Appariement
+~ Bulles auto-immunes : quel aspect pour chaque maladie ?
+~ Relie chaque dermatose bulleuse à ce que l’on voit.
+
+@ r61-oto-w2-img1
+= Associer chaque situation d’otite à l’imagerie adaptée. ⇒ Appariement
+~ Otites : quand faut-il quelle imagerie ?
+~ Relie chaque infection de l’oreille à son examen.
+
+@ r61-toxi-e3-mec1
+= Toxidermie et délai d’apparition typique : appariez. ⇒ Appariement
+~ Toxidermies : combien de temps après la prise ?
+~ Relie chaque réaction cutanée au médicament à son délai.
+
+@ r61-somm-s2-sas1
+= Associer chaque IAH à la sévérité du SAHOS. ⇒ Appariement
+~ Apnées du sommeil : quelle sévérité pour chaque IAH ?
+~ Relie chaque index d’apnées-hypopnées à sa gravité.
+
+@ r61-depa-n2-aid1
+= Aide et organisme ou principe : appariez. ⇒ Appariement
+~ Dépendance : à quoi se rattache chaque aide ?
+~ Relie chaque aide aux aînés à son cadre.
+
+@ r61-erd-o3-exa1
+= Associer chaque exanthème de l’enfant à son agent ⇒ Appariement
+~ Éruptions de l’enfant : quel agent pour quel signe ?
+~ Relie chaque tableau éruptif au microbe.
+
+@ r61-epi-e3-em1
+= Médicament de l’état de mal convulsif et posologie : appariez. ⇒ Appariement
+~ État de mal : quelle dose pour chaque médicament ?
+~ Relie chaque antiépileptique d’urgence à sa posologie.
+
+@ r61-sep-g3-mog1
+= Maladie et anticorps ou marqueur : appariez. ⇒ Appariement
+~ Maladies qui imitent la SEP : quel marqueur pour chacune ?
+~ Relie chaque maladie neurologique à son dosage.
+
+@ r61-anst-p-alr1
+= Complication et mécanisme ou traitement : appariez. ⇒ Appariement
+~ ALR : quel mécanisme ou remède pour chaque complication ?
+~ Relie chaque incident de rachianesthésie ou péridurale à sa clé.
+
+@ r61-reed-auxiliaires
+= Associez chaque professionnel à son domaine principal. ⇒ Ergothérapeute → autonomie dans les activités quotidiennes
+~ Rééducation : que travaille chaque professionnel ?
+~ Relie chaque rééducateur à ce qu’il améliore.
+
+@ edn-113-02-v58
+= Associez chaque forme d’hémangiome à son aspect. ⇒ Superficiel → rouge vif « fraise »
+~ Hémangiomes : à quoi ressemble chaque forme ?
+~ Relie chaque type d’hémangiome infantile à son aspect.
+
+@ r61-smit-l-sur1
+= Structure et rôle : appariez. ⇒ Appariement
+~ Surveillance des infections : quel rôle pour chaque structure ?
+~ ARS, CNR, CPias, ECDC : que fait chacun ?
+
+@ r61-imob-physio
+= Associez chaque complication à son mécanisme principal. ⇒ Escarre → ischémie par compression
+~ Alitement prolongé : comment naît chaque complication ?
+~ Relie chaque complication de l’immobilité à son mécanisme.
+
+@ edn-125-03-qc
+= Associez chaque type d’incontinence à sa description. ⇒ IUE → fuite à la toux sans besoin
+~ Fuites urinaires : comment se présente chaque type ?
+~ Relie chaque incontinence à sa façon de fuir.
+
+@ r61-depa-hebergement
+= Associez chaque structure à son public. ⇒ USLD → dépendance avec besoins médicaux lourds
+~ Grand âge : quel lieu de vie pour quel besoin ?
+~ Relie chaque hébergement aux personnes qu’il accueille.
+
+@ r61-prur-i3-les1
+= Associer chaque prurit à sa dermatose ⇒ Appariement
+~ Prurit : quel signe pour chaque dermatose ?
+~ Relie chaque maladie qui gratte à son indice.
+
+@ r61-prur-n3-dif1
+= Associer chaque aspect de prurit diffus avec lésions à sa cause ⇒ Appariement
+~ Démangeaisons diffuses : quelle maladie pour chaque aspect ?
+~ Relie chaque patient qui se gratte à sa dermatose.
+
+@ r61-sedx-ressources
+= Associez chaque ressource palliative à son rôle. ⇒ EMSP → conseil aux équipes hospitalières
+~ Soins palliatifs : que propose chaque structure ?
+~ EMSP, USP, LISP, HAD : quel rôle pour chacune ?
+
+@ r61-arth-e3-sec1
+= Arthrose secondaire et cause : appariez. ⇒ Appariement
+~ Arthrose secondaire : quelle cause pour chaque localisation ?
+~ Relie chaque arthrose inhabituelle à son origine.
+
+@ r61-vieil-e3-ger1
+= Terme et définition : appariez. ⇒ Appariement
+~ Gérontologie, gériatrie, sénescence : quelle différence ?
+~ Relie chaque mot du vieillissement à son sens.
+
+@ r61-vieil-bouchon
+= Associez chaque élément du modèle 1+2+3 de Bouchon à sa signification. ⇒ 1 → vieillissement de l’organe
+~ Bouchon 1+2+3 : que représente chaque chiffre ?
+~ Relie chaque étage du modèle de Bouchon à son sens.
+
+@ r61-erd-e3-ros2
+= Indice et cause d’exanthème roséoliforme : appariez. ⇒ Appariement
+~ Éruption rosée : quelle cause pour chaque indice ?
+~ Relie chaque signe à la maladie roséoliforme.
+
+@ r61-pag-123
+= Associe chaque terme du modèle 1 + 2 + 3 de Bouchon à son contenu. ⇒ 1 : vieillissement ; 2 : maladies chroniques ; 3 : facteur précipitant
+~ Décompensation du sujet âgé : que signifient 1, 2 et 3 ?
+~ Modèle de Bouchon : à chaque chiffre son contenu.
+
+@ r61-dipl-associes
+= Associe chaque signe associé à la diplopie à sa cause. ⇒ Exophtalmie : Basedow ; céphalée temporale : Horton ; chémosis : sinus caverneux
+~ Vision double : quelle cause selon le signe associé ?
+~ Relie chaque diplopie accompagnée à sa maladie.
+
+@ r61-phan-l-dom1
+= Moyen et nature : appariez. ⇒ Appariement
+~ Handicap : technique, financière ou humaine, quelle aide ?
+~ Relie chaque moyen de compensation à sa nature.
+
+@ r61-smit-indicateurs
+= Associez chaque indicateur à sa définition. ⇒ Létalité → décès parmi les malades
+~ Incidence, prévalence, létalité, R0 : que mesure chacun ?
+~ Relie chaque indicateur épidémiologique à son sens.
+
+@ edn-125-12-qc
+= Associez chaque cause de dysurie à son traitement. ⇒ Vessie neurologique hypoactive → autosondages
+~ Il urine mal : quel traitement selon la cause ?
+~ Relie chaque obstacle à la miction à sa solution.
+
+@ r61-incu-k3-dys1
+= Associer chaque cause de dysurie à son traitement ⇒ Appariement
+~ Dysurie : que faire selon l’origine ?
+~ Relie chaque dysurie à la mesure qui la soigne.
+
+@ r61-pf-d3-croc1
+= Séquelle de paralysie faciale et mécanisme : appariez. ⇒ Appariement
+~ Après une paralysie faciale : quel mécanisme pour chaque séquelle ?
+~ Relie chaque séquelle du nerf facial à son explication.
+
+@ r61-pf-s2-syn1
+= Associer chaque séquelle de paralysie faciale à son mécanisme. ⇒ Appariement
+~ Séquelles faciales : quel nom pour chaque phénomène ?
+~ Relie chaque signe tardif de paralysie faciale à son nom.
+
+@ r61-marc-j3-bio1
+= Associer chaque examen à ce qu’il explore ⇒ Appariement
+~ Trouble de la marche : que recherche chaque examen ?
+~ Relie chaque exploration de la marche à son but.
+
+@ r61-marc-u2-ex1
+= Associer chaque examen hors imagerie à son indication. ⇒ Appariement
+~ Il marche mal : quand demander chaque examen ?
+~ IPS, ENMG, ponction lombaire : quelle indication pour chacun ?
+
+@ r61-meno-e3-eff1
+= Délai après la ménopause et effet : appariez. ⇒ Appariement
+~ Ménopause : quel effet à chaque échéance ?
+~ Relie chaque délai après la ménopause à sa conséquence.
+
+@ r61-meno-effets
+= Associe chaque délai à l’effet de la carence œstrogénique. ⇒ Court terme : syndrome climatérique ; moyen terme : atrophie génito-urinaire ; long terme : ostéoporose, risque cardiovasculaire
+~ Manque d’œstrogènes : que se passe-t-il avec le temps ?
+~ Court, moyen, long terme : quel effet de la ménopause ?
+
+@ r61-anst-c-ag3
+= Situation et contrôle des voies aériennes : appariez. ⇒ Appariement
+~ Voies aériennes : quelle technique pour chaque situation ?
+~ Relie chaque anesthésie au contrôle des voies aériennes adapté.
+
+@ r61-marc-j3-boit1
+= Associer chaque boiterie à son mécanisme ⇒ Appariement
+~ Boiteries : quel mécanisme pour chacune ?
+~ Relie chaque façon de boiter à sa cause.
+
+@ r61-marc-u2-cla1
+= Associer chaque caractéristique au type de claudication. ⇒ Appariement
+~ Claudication : artère, canal lombaire ou articulation ?
+~ Relie chaque trait de boiterie à son type.
+
+@ r61-tme-tests
+= Associez chaque test à son seuil péjoratif. ⇒ Appui unipodal → < 5 secondes
+~ Risque de chute : quel résultat inquiète pour chaque test ?
+~ Relie chaque test de marche ou d’équilibre à son seuil.
+
+@ r61-prur-u2-cau1
+= Associer chaque dermatose prurigineuse à son argument. ⇒ Appariement
+~ Ça gratte : quel argument pour chaque dermatose ?
+~ Relie chaque maladie prurigineuse à ce qui la trahit.
+
+@ r61-hbpr-a-exp1
+= Contexte et examen : appariez. ⇒ Appariement
+~ Prostate : quel examen dans quel contexte ?
+~ Relie chaque anomalie urinaire de l’homme à l’exploration.
+
+@ r61-hbpr-contexte
+= Associez chaque situation à l’examen complémentaire indiqué. ⇒ Hématurie → cystoscopie et uroscanner
+~ HBP : quand demander un examen de plus ?
+~ Prostate et miction : relie chaque situation à son examen.
+
+@ r61-tnc-physio
+= Associe chaque lésion de la maladie d’Alzheimer à son support ⇒ Plaques amyloïdes : peptide Aβ extracellulaire
+~ Alzheimer : de quoi est faite chaque lésion ?
+~ Relie chaque lésion d’Alzheimer à sa protéine ou à son siège.
+
+@ r61-vieil-y2-dec1
+= Associer chaque échelle à ce qu’elle évalue. ⇒ Appariement
+~ ADL, IADL, Fried : que mesure chacun ?
+~ Relie chaque outil du vieillissement à ce qu’il explore.
+
+@ r61-vieil-y2-ger1
+= Associer chaque terme à sa définition. ⇒ Appariement
+~ Trois mots du vieillissement : que désigne chacun ?
+~ Gérontologie, gériatrie, démographie : relie chacune à son objet.
+
+@ r61-palc-y2-mec1
+= Associer chaque mécanisme psycho-adaptatif à sa description. ⇒ Appariement
+~ Face à la maladie grave : que décrit chaque mécanisme ?
+~ Déni, isolation, régression, projection : comment se montre chacun ?
+
+@ r61-dipl-a-nc1
+= Nerf et muscle : appariez. ⇒ Appariement
+~ Oculomotricité : que commande chaque nerf ?
+~ Relie chaque nerf ou faisceau à son action oculaire.
+
+@ r61-tme-k3-fdr1
+= Associer chaque facteur de chute à sa catégorie ⇒ Appariement
+~ Chute : prédisposant, précipitant, environnemental ou iatrogène ?
+~ Relie chaque facteur de chute à son type.
+
+@ r61-tme-t-fdr1
+= Facteur de risque de chute : type ? ⇒ Appariement
+~ Chute : à quelle catégorie appartient chaque facteur ?
+~ Terrain, environnement ou élément précipitant : où ranger chaque facteur ?
+
+@ r61-depa-o-heb1
+= Structure et public : appariez. ⇒ Appariement
+~ Résidence, EHPAD, USLD, PASA : pour qui ?
+~ Relie chaque lieu d’accueil au profil de résident.
+
+@ r61-smit-a-tra1
+= Maladie et mode de transmission : appariez. ⇒ Appariement
+~ Comment se transmet chaque maladie ?
+~ Grippe, Lyme, légionellose, leptospirose : quelle source pour chacune ?
+
+@ r61-reed-i-erg2
+= Besoin et professionnel : appariez. ⇒ Appariement
+~ Rééducation : à qui adresser chaque patient ?
+~ Relie chaque besoin au bon rééducateur.
+
+@ r61-reed-i-ind2
+= Pathologie et domaine de rééducation : appariez. ⇒ Appariement
+~ Quelle rééducation pour quelle maladie ?
+~ Relie chaque pathologie au type de rééducation.
+
+@ r61-erd-e3-meg1
+= Terrain et complication du parvovirus B19 : appariez. ⇒ Appariement
+~ Parvovirus B19 : que redouter chez chacun ?
+~ Relie chaque terrain à son atteinte par le parvovirus B19.
+
+@ r61-mvta-semio
+= Associez chaque mouvement anormal à sa description. ⇒ Chorée → brusque, irrégulier, imprévisible
+~ Mouvements anormaux : que décrit chaque terme ?
+~ Tremblement, chorée, myoclonie, dystonie, tic : à quoi ressemble chacun ?
+
+@ r61-ang-compl-gen
+= Associe chaque complication générale à son mécanisme ⇒ RAA : immunologique, post-streptococcique
+~ Angine à streptocoque : comment naît chaque complication ?
+~ Relie chaque suite d’angine à son mécanisme.
+
+@ r61-erd-o-meg1
+= Terrain et complication du parvovirus B19 : appariez. ⇒ Appariement
+~ Mégalérythème : quelle complication sur chaque terrain ?
+~ Parvovirus B19 : relie chaque patient à son risque.
+
+@ r61-toxi-a-mec1
+= Toxidermie et mécanisme : appariez. ⇒ Appariement
+~ Allergie ou toxicité : quel mécanisme pour chaque toxidermie ?
+~ Relie chaque réaction cutanée médicamenteuse à son mécanisme.
+
+@ r61-toxi-a-pho1
+= Type de photosensibilité et caractéristique : appariez. ⇒ Appariement
+~ Soleil et médicament : que distingue chaque réaction ?
+~ Phototoxicité ou photoallergie : quel trait pour chacune ?
+
+@ r61-toxi-meca
+= Associe chaque toxidermie à son mécanisme immunologique principal. ⇒ Urticaire, anaphylaxie : IgE ; exanthème, DRESS, nécrolyse : lymphocytes T
+~ Toxidermies : que se passe-t-il dans chacune ?
+~ Relie chaque accident cutané médicamenteux à sa physiopathologie.
+
+@ r61-toxi-photo
+= Associe chaque type de photosensibilité médicamenteuse à ses caractéristiques. ⇒ Phototoxicité : dose-dépendante, coup de soleil ; photoallergie : immunologique, eczéma débordant
+~ Photosensibilité médicamenteuse : quel tableau pour chaque type ?
+~ Relie chaque réaction au soleil à son aspect.
+
+@ r61-incu-l-trt1
+= Cause de dysurie et traitement : appariez. ⇒ Appariement
+~ Dysurie : quel traitement pour chaque cause ?
+~ Relie chaque gêne à uriner à ce qui la traite.
+
+@ r61-hgio-l-cli1
+= Forme d’hémangiome et aspect : appariez. ⇒ Appariement
+~ Hémangiome du nourrisson : quel aspect selon la profondeur ?
+~ Superficiel, profond, mixte : à quoi ressemble chaque hémangiome ?
+
+@ r61-derec-x2-pri1
+= Associer chaque priapisme à sa cause. ⇒ Appariement
+~ Priapisme : quelle cause pour chaque contexte ?
+~ Relie chaque érection prolongée à son origine.
+
+@ r61-imob-l-phy1
+= Complication et mécanisme : appariez. ⇒ Appariement
+~ Patient alité : quel mécanisme pour chaque complication ?
+~ Relie escarre, thrombose et atélectasie à leur cause.
+
+@ r61-phan-e3-mem1
+= Profil au test des 5 mots et trouble : appariez. ⇒ Appariement
+~ Test des 5 mots : que signifie chaque profil ?
+~ Relie chaque résultat aux 5 mots à la mémoire atteinte.
+
+@ r61-arth-secondaire-causes
+= Associe chaque cause d’arthrose secondaire à sa localisation évocatrice. ⇒ Hémochromatose : MCP 2 et 3 ; chondrocalcinose : poignet, genou ; dysplasie : hanche ; acromégalie
+~ Arthroses secondaires : quelle articulation pour quelle cause ?
+~ Relie chaque maladie à la localisation d’arthrose.
+
+@ r61-marc-echelles
+= Associez chaque test à son seuil pathologique. ⇒ Station unipodale → moins de 5 secondes
+~ Tests de marche : à partir de quand est-ce anormal ?
+~ Relie chaque test de marche à son seuil.
+
+@ r61-phan-l-lan1
+= Aphasie et caractéristique : appariez. ⇒ Appariement
+~ Broca, Wernicke, dysarthrie : quelle différence ?
+~ Relie chaque trouble de la parole à son trait.
+
+@ r61-pag-i-fri2
+= Nombre de critères de Fried et statut : appariez. ⇒ Appariement
+~ Critères de Fried : quel statut pour chaque total ?
+~ Robuste, pré-fragile ou fragile : combien de critères ?
+
+@ r61-marc-e3-vid1
+= Aspect de la marche et diagnostic : appariez. ⇒ Appariement
+~ Regarder marcher : quel diagnostic pour chaque allure ?
+~ Relie chaque démarche à sa maladie.
+
+@ r61-erd-x2-ros1
+= Associer chaque exanthème roséoliforme à son indice. ⇒ Appariement
+~ Éruption roséoliforme : quel indice pour chaque cause ?
+~ Relie roséole, rubéole, primo-infection et toxidermie à leur indice.
+
+@ r61-pag-l-bou1
+= Composante du modèle 1 + 2 + 3 : appariez. ⇒ Appariement
+~ Modèle de Bouchon : à quoi renvoie chaque numéro ?
+~ 1 + 2 + 3 du sujet âgé : relie chaque chiffre à son facteur.
+
+@ r61-dfac-l-phy1
+= Mécanisme et conséquence : appariez. ⇒ Appariement
+~ Acné : que provoque chaque mécanisme ?
+~ Relie chaque étape de l’acné à sa conséquence.
+
+@ r61-dipl-j3-hort1
+= Associer chaque contexte de diplopie à sa conduite ⇒ Appariement
+~ Diplopie : que faire dans chaque contexte ?
+~ Relie chaque vision double à la conduite urgente.
+
+@ r61-tnc-o-alz1
+= Lésion d’Alzheimer et caractéristique : appariez. ⇒ Appariement
+~ Alzheimer : que caractérise chaque lésion ?
+~ Relie chaque anomalie cérébrale d’Alzheimer à son trait.
+
+@ r61-sedx-i-rec1
+= Ressource palliative et rôle : appariez. ⇒ Appariement
+~ Fin de vie : que fait chaque ressource ?
+~ EMSP, LISP, USP, bénévoles : quel rôle pour chacun ?
+
+@ r61-vieil-i-age1
+= Contexte et seuil d’âge : appariez. ⇒ Appariement
+~ Personne âgée : à partir de quel âge selon le contexte ?
+~ Relie chaque définition de la vieillesse à son seuil.
+
+@ r61-aut-m-def1
+= Associer terme et définition ⇒ Associer
+~ Perte d’autonomie : que désigne chaque terme ?
+~ Autonomie, indépendance, dépendance : quelle différence ?
+
+@ r61-smit-l-ind1
+= Indicateur et définition : appariez. ⇒ Appariement
+~ Indicateurs d’épidémie : comment se calcule chacun ?
+~ R0, attaque, mortalité, létalité : quelle définition ?
+
+@ r61-pk-n2-cla1
+= Classe d’antiparkinsonien et caractéristique : appariez. ⇒ Appariement
+~ Antiparkinsoniens : quel trait pour chaque classe ?
+~ Relie chaque famille du Parkinson à son usage ou effet.
+
+@ r61-reed-i-obj1
+= Démarche et objectif : appariez. ⇒ Appariement
+~ Rééducation, réadaptation, réinsertion : quelle différence ?
+~ Relie chaque étape du parcours de rééducation à son but.
+
+@ r61-reed-a-aux1
+= Auxiliaire médical et rôle : appariez. ⇒ Appariement
+~ Qui rééduque quoi ?
+~ Relie chaque auxiliaire médical à son domaine.
+
+@ r61-tme-l-tst1
+= Test et principe : appariez. ⇒ Appariement
+~ Équilibre et marche : en quoi consiste chaque test ?
+~ Relie chaque test de chute à ce que fait le patient.
+
+@ r61-mchr-e3-disp1
+= Dispositif et fonction : appariez. ⇒ Appariement
+~ Maladie chronique : à quoi sert chaque dispositif ?
+~ MDPH, RQTH, DAC, ALD : quelle fonction pour chacun ?
+
+@ r61-mvta-a-tre1
+= Type de tremblement et cause : appariez. ⇒ Appariement
+~ Tremblements : quelle cause pour chaque profil ?
+~ Relie chaque tremblement à sa maladie.
+
+@ r61-incu-a-typ1
+= Type d’incontinence et mécanisme : appariez. ⇒ Appariement
+~ Incontinence : quel mécanisme pour chaque type ?
+~ Effort, urgenterie, mixte : que se passe-t-il ?
+
+@ r61-anst-a-acc1
+= Phase du travail et origine de la douleur : appariez. ⇒ Appariement
+~ Accouchement : quelles racines nerveuses pour chaque phase ?
+~ Relie chaque temps du travail aux métamères douloureux.
+
+@ r61-anst-douleur-travail
+= Associez chaque phase du travail à ses voies douloureuses. ⇒ Dilatation → T10-L1
+~ Douleur du travail : par où passe-t-elle ?
+~ Relie chaque phase de l’accouchement à sa voie nerveuse.
+
+@ r61-phan-i-iad3
+= Échelle et activité : appariez. ⇒ Appariement
+~ ADL ou IADL : où ranger chaque activité ?
+~ Relie chaque geste quotidien à son échelle.
+
+@ edn-118-08-v56
+= Associez chaque fonction cognitive à sa définition. ⇒ Praxie → réaliser un geste appris
+~ Praxie, gnosie, fonctions exécutives : à quoi servent-elles ?
+~ Relie chaque fonction du cerveau à ce qu’elle permet.
+
+@ r61-phan-definitions
+= Associez chaque niveau de la CIF à un exemple après un AVC. ⇒ Déficience → hémiparésie
+~ CIF : quel exemple pour chaque niveau de handicap ?
+~ Après un AVC : déficience, limitation ou restriction ?
+
+@ r61-prur-a-loc1
+= Localisation du prurit et cause : appariez. ⇒ Appariement
+~ Où ça gratte : quelle cause pour chaque zone ?
+~ Relie chaque région qui démange à sa cause.
+
+@ r61-prur-localise
+= Associez chaque prurit localisé à une cause. ⇒ Prurit anal de l’enfant → oxyurose
+~ Prurit localisé : quelle maladie selon le siège ?
+~ Anus, vulve, dos, bras : pourquoi ça gratte ?
+
+@ r61-mvta-l-tr1
+= Tremblement et circonstance : appariez. ⇒ Appariement
+~ Tremblement : quand apparaît chaque type ?
+~ Repos, posture, intention : relie chaque tremblement à sa situation.
+
+@ r61-incu-a-mec1
+= Incontinence et mécanisme : appariez. ⇒ Appariement
+~ Fuites d’urine : que provoque chaque mécanisme ?
+~ Relie chaque anomalie vésicale ou urétrale à sa conséquence.
+
+@ r61-fiev-l-the1
+= Situation et mécanisme : appariez. ⇒ Appariement
+~ Thermorégulation : que se passe-t-il dans chaque situation ?
+~ Relie fièvre, coup de chaleur et frissons à leur mécanisme.
+
+@ r61-arth-c-epi1
+= Localisation d’arthrose et caractéristique : appariez. ⇒ Appariement
+~ Genou, hanche, doigts : quel trait pour chaque arthrose ?
+~ Relie chaque localisation d’arthrose à son facteur.
+
+@ r61-arth-localisations
+= Associe chaque localisation arthrosique à sa caractéristique épidémiologique. ⇒ Mains : la plus fréquente radiologiquement, femme ; genou : plus fréquent que la hanche, femme obèse ; hanche : sex-ratio proche de 1
+~ Arthrose : quelle particularité épidémiologique selon l’articulation ?
+~ Relie doigts, genou, hanche et épaule à leur trait.
+
+@ r61-smit-c-pre1
+= Mode de transmission et précautions : appariez. ⇒ Appariement
+~ À l’hôpital : quelles précautions pour chaque infection ?
+~ Relie tuberculose, grippe et Clostridioides à leurs précautions.
+
+@ r61-mvta-medicaments
+= Associez chaque médicament au mouvement anormal qu’il induit. ⇒ Lithium → tremblement d’action
+~ Mouvements anormaux médicamenteux : lequel pour chaque produit ?
+~ Relie chaque médicament au trouble moteur provoqué.
+
+@ r61-smit-i-se1
+= Indicateur et définition : appariez. ⇒ Appariement
+~ Sensibilité, spécificité, VPP, VPN : que mesure chacune ?
+~ Test diagnostique : relie chaque indicateur à son sens.
+
+@ r61-dfac-r-dd1
+= Associer lésion et diagnostic ⇒ Associer
+~ Boutons du visage : quel diagnostic pour chaque lésion ?
+~ Relie chaque aspect facial à sa dermatose.
+
+@ r61-dlr-e3-neur1
+= Structure nociceptive et rôle : appariez. ⇒ Appariement
+~ Nociception : que fait chaque fibre ?
+~ Relie fibres Aδ, C, Aβ et faisceau spinothalamique à leur rôle.
+
+@ r61-dlr-neurophysio
+= Associez chaque structure à son rôle dans la nociception. ⇒ Fibres C → douleur lente, diffuse, brûlure
+~ Voies de la douleur : à quoi sert chaque structure ?
+~ Relie chaque élément des voies douloureuses à sa fonction.
+
+@ r61-meno-l-epi2
+= Âge de survenue et terme : appariez. ⇒ Appariement
+~ Arrêt des règles : quel terme selon l’âge ?
+~ Relie chaque âge de ménopause à son nom.
+
+@ r61-hpsy-a-def1
+= Type de handicap et caractéristique : appariez. ⇒ Appariement
+~ Handicap psychique ou intellectuel : que distingue chacun ?
+~ Relie chaque notion de handicap mental à son trait.
+
+@ r61-palc-i-ada2
+= Notion et caractéristique : appariez. ⇒ Appariement
+~ Défense, coping, Kübler-Ross : que désigne chacun ?
+~ Relie chaque notion d’adaptation à la maladie à son sens.
+
+@ r61-phan-i-mot1
+= Élément évalué et outil : appariez. ⇒ Appariement
+~ Bilan moteur : quel outil pour chaque élément ?
+~ Force, spasticité, amplitude, indépendance : comment les mesurer ?
+
+@ r61-vieil-e3-org1
+= Mot-clé du vieillissement et organe : appariez. ⇒ Appariement
+~ Vieillir : quel organe derrière chaque mot ?
+~ Presbyacousie, sarcopénie, presbytie : que touche chacune ?
+
+@ r61-hgio-risque
+= Associez chaque localisation d’hémangiome à son risque. ⇒ Périoculaire → amblyopie
+~ Hémangiome : quel danger selon l’endroit ?
+~ Relie chaque siège d’hémangiome à sa complication.
+
+@ r61-mchr-droits
+= Associez chaque dispositif à sa fonction. ⇒ MDPH → guichet unique du handicap
+~ Droits du malade chronique : à quoi sert chaque sigle ?
+~ MDPH, PCH, RQTH, ALD, APA : que permet chacun ?
+
+@ r61-mvta-c-dys1
+= Dyskinésie et contexte : appariez. ⇒ Appariement
+~ Dyskinésies : quand et comment surviennent-elles ?
+~ Relie chaque type de dyskinésie à sa description.
+
+@ r61-mvta-i-dsc1
+= Mouvement anormal et définition : appariez. ⇒ Appariement
+~ Quel mouvement anormal pour quelle description ?
+~ Relie tremblement, dystonie, tic, hémiballisme et myoclonie à leur sens.
+
+@ r61-reed-c-kin1
+= Technique et définition : appariez. ⇒ Appariement
+~ Kinésithérapie : que désigne chaque technique ?
+~ Passive, active, proprioceptive : quelle définition pour chacune ?
+
+@ r61-phan-a-cog1
+= Fonction cognitive et définition : appariez. ⇒ Appariement
+~ Cognition : que désigne chaque fonction ?
+~ Gnosies, mémoires, cognition sociale : à chacune son sens.
+
+@ r61-tme-systemes
+= Associez chaque système de l’équilibre à sa fonction. ⇒ Otolithes → accélérations linéaires et gravité
+~ Équilibre : que détecte ou fait chaque système ?
+~ Relie oreille interne, fuseaux et muscles à leur rôle.
+
+@ r61-anst-r-al1
+= Associer anesthésique local et durée d’action ⇒ Associer
+~ Lidocaïne, bupivacaïne : quelle durée ? Et en cas de surdosage ?
+~ Relie chaque élément de l’anesthésie locale à sa réponse.
+
+@ r61-vieil-esperance
+= Associez chaque indicateur à sa valeur approximative en France. ⇒ Espérance de vie des femmes → environ 85 ans
+~ Espérance de vie en France : quel chiffre pour chacune ?
+~ Femmes, hommes, sans incapacité : combien d’années ?
+
+@ r61-phan-c-heb1
+= Structure et public : appariez. ⇒ Appariement
+~ MAS, EHPAD, CDAPH : quel rôle pour chacun ?
+~ Relie chaque structure du handicap ou de l’âge à sa fonction.
+
+@ r61-phan-hebergement
+= Associez chaque structure à la population accueillie. ⇒ MAS → adultes lourdement handicapés dépendants
+~ Handicap : qui accueille chaque structure ?
+~ Relie MAS, IME et foyer de vie à leurs résidents.
+
+@ r61-prur-i-gro1
+= Dermatose de la grossesse et indice : appariez. ⇒ Appariement
+~ Femme enceinte qui se gratte : quel indice pour chaque dermatose ?
+~ Relie chaque prurit de grossesse à son signe.
+
+@ r61-mvta-i-med1
+= Médicament et mouvement anormal : appariez. ⇒ Appariement
+~ Médicaments : quel mouvement anormal pour chacun ?
+~ Relie lévodopa, métoclopramide, valproate et antipsychotiques à leur effet moteur.
+
+@ r61-vieil-a-cv1
+= Modification liée à l’âge et conséquence : appariez. ⇒ Appariement
+~ Cœur et artères qui vieillissent : quelle conséquence ?
+~ Relie chaque changement cardiovasculaire de l’âge à son effet.
+
+@ r61-vieil-c-org1
+= Organe et modification liée à l’âge : appariez. ⇒ Appariement
+~ Vieillissement normal : que change chaque organe ?
+~ Rein, cerveau, soif, poumon : quel effet de l’âge ?
+
+@ r61-vieil-organes-mots
+= Associez chaque mot-clé au vieillissement d’organe concerné. ⇒ Presbyacousie → audition
+~ Mots du vieillissement : quel organe derrière chacun ?
+~ Relie presbyacousie, presbytie, sarcopénie et immunosénescence à leur organe.
+
+@ r61-hgio-a-ap2
+= Angiome plan et examen à prévoir : appariez. ⇒ Appariement
+~ Tache rouge du nouveau-né : quel bilan selon le siège ?
+~ Relie chaque angiome plan à ce qu’il faut prévoir.
+
+@ r61-phan-a-lim1
+= Outil et domaine : appariez. ⇒ Appariement
+~ Barthel, Lawton, participation : que mesure chaque outil ?
+~ Relie chaque questionnaire de handicap à son domaine.
+
+@ r61-phan-participation
+= Associez chaque outil à ce qu’il évalue. ⇒ Mesure d’indépendance fonctionnelle → dépendance
+~ MIF, Rankin, AGGIR, GEVA : que mesure chacun ?
+~ Relie chaque échelle de dépendance à son usage.
+
+@ r61-hgio-a-dd1
+= Lésion vasculaire et caractéristique : appariez. ⇒ Appariement
+~ Tumeurs vasculaires du nourrisson : que distingue chacune ?
+~ Relie chaque hémangiome ou tumeur proche à son trait.
+
+@ edn-121-05-v58
+= Associez chaque mesure à son principe. ⇒ Tutelle → représentation pour les actes de la vie civile
+~ Protection juridique : en quoi consiste chaque mesure ?
+~ Sauvegarde, curatelle, tutelle, habilitation : quelle différence ?
+
+@ r61-hpsy-c-jur1
+= Mesure de protection et fonctionnement : appariez. ⇒ Appariement
+~ Majeur protégé : comment fonctionne chaque mesure ?
+~ Relie chaque protection juridique à son principe.
+
+@ r61-vert-m3-vppb1
+= Associer chaque élément du VPPB à sa description ⇒ Appariement
+~ VPPB : à quoi correspond chaque élément ?
+~ Vertige positionnel bénin : relie chaque terme à sa signification.
+
+@ r61-incu-e3-dys1
+= Terrain et cause de dysurie : appariez. ⇒ Appariement
+~ Dysurie : quelle cause pour chaque patient ?
+~ Relie chaque terrain à l’obstacle ou au trouble vésical.
+
+@ r61-pk-iatro-cat
+= Range chaque médicament : utilisable ou à éviter chez un parkinsonien ? ⇒ Utilisables : dompéridone, clozapine ; à éviter : métoclopramide, halopéridol
+~ Parkinsonien : quels médicaments sont utilisables, lesquels éviter ?
+~ Quel médicament donner, lequel éviter en cas de maladie de Parkinson ?
+
+@ edn-130-05-v58
+= Cascade gériatrique ou cercle vicieux ? ⇒ Cascade : décompensations successives d’organes ; cercle vicieux : boucle qui s’auto-entretient
+~ Sujet âgé : l’enchaînement est-il une cascade ou un cercle vicieux ?
+~ Classe chaque suite d’événements : cascade ou cercle vicieux.
+
+@ r61-dlre-paliers
+= Antalgique de palier 1 ou de palier 2-3 chez l’enfant ? ⇒ Tramadol : palier 2
+~ Douleur de l’enfant : palier 1 ou palier 2-3 ?
+~ À quel palier appartient chaque antalgique pédiatrique ?
+
+@ r61-dfac-acne-lesions
+= Classez chaque lésion : rétentionnelle ou inflammatoire ? ⇒ Comédon ouvert → rétentionnelle
+~ Acné : lésion rétentionnelle ou inflammatoire ?
+~ Boutons d’acné : trie-les en rétentionnels ou inflammatoires.
+
+@ r61-deui-normal
+= Caractéristique d’un deuil normal ou d’un deuil compliqué ? ⇒ Culpabilité centrée sur le défunt : normal
+~ Deuil : trait normal ou complication ?
+~ Après un décès : ce trait évoque-t-il un deuil normal ou compliqué ?
+
+@ r61-depa-aides
+= Aide humaine ou aide technique ? ⇒ Téléassistance : technique
+~ Perte d’autonomie : l’aide est-elle humaine ou technique ?
+~ Trie ces aides aux personnes âgées : humaines ou techniques.
+
+@ r61-tme-imagerie-objectif
+= Classez chaque examen d’imagerie : objectif traumatique ou étiologique ? ⇒ Radiographie de hanche → traumatique
+~ Imagerie après une chute : chercher une lésion ou une cause ?
+~ Chute : l’examen vise-t-il le traumatisme ou son origine ?
+
+@ edn-128-corticoides
+= Ostéoporose primitive ou secondaire ? ⇒ Primitive : post-ménopausique, sénile ; secondaire : corticoïdes, hypogonadisme, hyperthyroïdie, myélome
+~ Ostéoporose : le contexte la rend-il primitive ou secondaire ?
+~ Trie ces contextes d’ostéoporose : primitive ou secondaire.
+
+@ r61-arth-differentiels
+= Range chaque élément : en faveur d’une arthrose ou d’une arthrite ? ⇒ Arthrose : douleur mécanique, dérouillage bref, CRP normale ; arthrite : douleur nocturne, raideur longue, inflammation
+~ Articulation douloureuse : arthrose ou arthrite ?
+~ Que suggère chaque élément : arthrose ou arthrite ?
+
+@ r61-anst-types
+= Classez ces techniques : anesthésie générale ou locorégionale ? ⇒ Rachianesthésie : locorégionale
+~ Anesthésie : générale ou locorégionale ?
+~ À quel type d’anesthésie appartient chaque technique ?
+
+@ r61-alg-opio-ei
+= Range chaque effet des opioïdes : persistant ou transitoire ? ⇒ Constipation persistante ; nausées et somnolence transitoires
+~ Opioïdes : l’effet persiste-t-il ou s’estompe-t-il ?
+~ Effets indésirables de la morphine : durables ou transitoires ?
+
+@ edn-125-01-qc
+= Symptôme de la phase de remplissage ou de la phase mictionnelle ? ⇒ Jet faible : phase mictionnelle
+~ Troubles urinaires : remplissage ou miction ?
+~ À quelle phase appartient chaque symptôme : remplissage ou mictionnelle ?
+
+@ r61-meno-balance
+= Effet du THM : bénéfice ou risque ? ⇒ Bénéfices : bouffées de chaleur, os ; risques : cancer du sein, thromboses, AVC
+~ Traitement hormonal de la ménopause : avantage ou danger ?
+~ THM : trie ces effets, bénéfices ou risques.
+
+@ edn-126-01-v58
+= Cause organique ou psychogène de dysfonction érectile ? ⇒ Érections matinales conservées : psychogène
+~ Trouble de l’érection : organique ou psychogène ?
+~ Dysfonction érectile : que suggère chaque élément, organe ou psychisme ?
+
+@ edn-125-11-qc
+= Cause de dysurie plutôt masculine ou féminine ? ⇒ Cystocèle : féminine
+~ Il ou elle urine mal : cause plutôt masculine ou féminine ?
+~ Trie ces causes de dysurie : chez l’homme ou chez la femme.
+
+@ r61-somm-sas-ttt
+= SAHOS : PPC ou orthèse d’avancée mandibulaire en première intention ? ⇒ PPC si IAH ≥ 30 ; orthèse si 15-30 sans comorbidité cardiovasculaire grave
+~ Apnées du sommeil : PPC ou orthèse d’abord ?
+~ Quel premier traitement du SAHOS pour chaque patient ?
+
+@ r61-somm-ttt-principes
+= Insomnie chronique : à privilégier ou à éviter ? ⇒ Privilégier TCC-I ; éviter hypnotiques au long cours
+~ Insomnie qui dure : que privilégier, qu’éviter ?
+~ Trie ces mesures contre l’insomnie chronique : bonnes ou à éviter.
+
+@ r61-alg-nonmed
+= Range chaque moyen non médicamenteux : physique ou psychocorporel ? ⇒ Physique : froid, TENS ; psychocorporel : hypnose, relaxation
+~ Antalgie sans médicament : moyen physique ou psychocorporel ?
+~ À quelle catégorie appartient chaque méthode antalgique ?
+
+@ r61-tme-facteurs
+= Classez chaque facteur de chute : prédisposant ou précipitant ? ⇒ Hypotension orthostatique → précipitant
+~ Chute : le facteur prédispose-t-il ou précipite-t-il ?
+~ Trie ces facteurs de chute : prédisposants ou précipitants.
+
+@ r61-marc-boiterie
+= Claudication artérielle ou neurogène ? ⇒ Soulagée en se penchant en avant : neurogène
+~ Boiterie à l’effort : cause artérielle ou neurogène ?
+~ Artère ou nerf : quelle claudication suggère chaque trait ?
+
+@ r61-meno-bdc
+= Bouffée de chaleur typique de la ménopause ou atypique à explorer ? ⇒ Atypique : palpitations, hypotension, diarrhée, flush prolongé
+~ Bouffée de chaleur : banale ou à explorer ?
+~ Le trait évoque-t-il la ménopause ou impose-t-il un bilan ?
+
+@ r61-depa-consequences
+= Conséquence pour le patient ou pour l’aidant ? ⇒ Épuisement : aidant
+~ Dépendance : qui en souffre, le patient ou l’aidant ?
+~ Trie ces conséquences : pour le patient ou pour l’aidant.
+
+@ r61-dfac-acne-ttt
+= Classez chaque traitement : local ou systémique ? ⇒ Adapalène → local
+~ Acné : traitement sur la peau ou par voie générale ?
+~ Trie ces traitements de l’acné : locaux ou systémiques.
+
+@ edn-145-07-v58
+= Maladie à réservoir humain ou zoonose ? ⇒ Rage : zoonose
+~ Réservoir : l’être humain ou l’animal ?
+~ Trie ces maladies : à réservoir humain ou zoonoses.
+
+@ r61-reed-objectifs
+= Objectif de rééducation ou de réadaptation ? ⇒ Renforcement musculaire : rééducation
+~ Rééducation ou réadaptation : quel est l’objectif ?
+~ Trie ces objectifs : rééduquer ou réadapter.
+
+@ r61-somm-sas-type
+= Apnée obstructive ou centrale ? ⇒ Obstructive : efforts respiratoires persistants ; centrale : absence d’effort
+~ Apnée du sommeil : obstructive ou centrale ?
+~ À quel type d’apnée appartient chaque trait ?
+
+@ r61-alg-neuro-ligne
+= Range chaque traitement de la douleur neuropathique selon la SFETD 2020. ⇒ Première : duloxétine, gabapentine ; ultérieure : opioïdes forts
+~ Douleur neuropathique : première ligne ou plus tard ?
+~ SFETD 2020 : à quelle ligne placer chaque traitement du nerf ?
+
+@ r61-imob-tardives
+= Classez chaque complication du décubitus : précoce ou tardive ? ⇒ Rétractions tendineuses → tardive
+~ Alitement prolongé : complication précoce ou tardive ?
+~ Trie ces complications du décubitus selon leur délai.
+
+@ r61-somm-diff-insomnie
+= Insomnie chronique ou autre diagnostic ? ⇒ Court dormeur et retard de phase : pas d’insomnie si sommeil adapté
+~ Mauvais sommeil : insomnie chronique ou autre chose ?
+~ Ce dormeur souffre-t-il d’insomnie chronique ?
+
+@ r61-mvta-tremblement
+= Classez chaque cause selon le tremblement qu’elle donne. ⇒ Repos : maladie de Parkinson
+~ Tremblement de repos ou d’action ?
+~ Trie ces causes de tremblement : au repos ou à l’action.
+
+@ r61-arth-ancien
+= Ancienne règle ou règle actuelle dans le traitement de l’arthrose ? ⇒ Actuel : AINS topiques, exercice ; ancien : anti-arthrosiques lents et acide hyaluronique remboursés, paracétamol en première ligne systématique
+~ Arthrose : traitement d’hier ou d’aujourd’hui ?
+~ Trie ces règles sur l’arthrose : anciennes ou actuelles.
+
+@ r61-sedx-ancien
+= Ancienne règle ou règle actuelle ? ⇒ Actuelle : directives anticipées contraignantes
+~ Fin de vie : loi d’hier ou d’aujourd’hui ?
+~ Trie ces règles sur les directives et la sédation : anciennes ou actuelles.
+
+@ r61-smit-classement
+= Précautions complémentaires air ou gouttelettes ? ⇒ Rougeole : air
+~ Isolement : précautions air ou gouttelettes ?
+~ Trie ces infections : précautions air ou gouttelettes.
+
+@ edn-113-01-v56
+= Classez chaque caractéristique : hémangiome ou malformation vasculaire ? ⇒ Hémangiome : prolifération puis involution
+~ Lésion vasculaire de l’enfant : hémangiome ou malformation ?
+~ À quoi se rattache chaque trait : hémangiome ou malformation vasculaire ?
+
+@ edn-121-01-v58
+= Classez chaque caractéristique : handicap psychique ou intellectuel ? ⇒ Psychique : capacités intellectuelles préservées
+~ Handicap : psychique ou intellectuel ?
+~ À quel handicap appartient chaque trait : psychique ou intellectuel ?
+
+@ r61-vieil-organes
+= Modification physiologique du vieillissement ou signe pathologique ? ⇒ Baisse du débit de filtration glomérulaire : physiologique
+~ Sujet âgé : effet de l’âge ou maladie ?
+~ Trie ces constats : vieillissement physiologique ou signe pathologique.
+
+@ edn-125-06-qc
+= Mécanisme d’incontinence d’effort ou par urgenturie ? ⇒ Hyperactivité détrusorienne : urgenturie
+~ Incontinence : mécanisme d’effort ou par urgenturie ?
+~ À quelle incontinence conduit chaque mécanisme ?
+
+@ edn-125-05-qc
+= Facteur de risque d’incontinence plutôt féminin ou masculin ? ⇒ Prostatectomie : masculin
+~ Incontinence : facteur de risque de la femme ou de l’homme ?
+~ Trie ces facteurs d’incontinence : féminins ou masculins.
+
+@ r61-mvta-dyskinesies
+= Classez chaque dyskinésie selon sa cause. ⇒ L-dopa : dyskinésies de milieu de dose
+~ Dyskinésie : due à la L-dopa ou à un neuroleptique ?
+~ Quel médicament est en cause : L-dopa ou neuroleptique ?
+
+@ r61-reed-kine-techniques
+= Technique active ou passive de kinésithérapie ? ⇒ Renforcement musculaire : active
+~ Kinésithérapie : le patient travaille-t-il ou se laisse-t-il faire ?
+~ Trie ces techniques de kinésithérapie : actives ou passives.
+
+@ r61-meno-i3-metr1
+= Métrorragie post-ménopausique : ordonner l’exploration ⇒ Ordre
+~ Saignement après la ménopause : quel examen, puis lequel ?
+~ Femme ménopausée qui saigne : ordonne les explorations.
+
+@ r61-prur-arbre
+= Ordonnez la démarche étiologique devant un prurit. ⇒ Lésions spécifiques, localisation, bilan, réévaluation
+~ Patient qui se gratte : quelle démarche, étape par étape ?
+~ Ordonne l’enquête devant des démangeaisons.
+
+@ r61-smit-mdo
+= Ordonnez les étapes de la déclaration obligatoire. ⇒ Signalement sans délai à l’ARS
+~ Maladie à déclaration obligatoire : quelles étapes ?
+~ Ordonne le signalement d’une maladie infectieuse.
+
+@ r61-pk-phases
+= Ordonne les phases évolutives de la maladie de Parkinson. ⇒ Lune de miel, complications motrices, déclin moteur et cognitif
+~ Parkinson : comment évolue la maladie au fil des ans ?
+~ Ordonne les grandes périodes de la maladie de Parkinson.
+
+@ r61-oto-physio
+= Classe les étapes de la constitution d’une OMA purulente. ⇒ Rhinopharyngite virale, dysfonction tubaire, épanchement, surinfection bactérienne
+~ Du rhume à l’otite purulente : quelles étapes ?
+~ Ordonne la formation d’une otite moyenne aiguë.
+
+@ r61-palc-deliberation
+= Ordonnez la procédure collégiale de limitation des traitements chez un patient qui ne peut s’exprimer. ⇒ Recueillir la volonté du patient
+~ Limiter les traitements d’un patient inconscient : quelles étapes ?
+~ Procédure collégiale : que faire d’abord, puis ensuite ?
+
+@ r61-tnc-w2-agi1
+= Agitation d’un patient avec trouble neurocognitif : ordonner la démarche. ⇒ Ordre
+~ Patient dément agité : que faire d’abord, puis ensuite ?
+~ Ordonne la conduite face à l’agitation d’un patient Alzheimer.
+
+@ r61-meno-p-met1
+= Métrorragies après la ménopause : ordonnez la démarche. ⇒ Examen clinique
+~ Femme ménopausée qui saigne : quelle démarche ?
+~ Saignement post-ménopausique : quel examen d’abord, puis lesquels ?
+
+@ r61-alg-c-p3a
+= Morphine orale : schéma d’instauration ? ⇒ Titration en libération immédiate
+~ Débuter la morphine orale : comment procéder ?
+~ Ordonne l’instauration d’un traitement par morphine.
+
+@ r61-epi-eme-ttt
+= Ordonne la prise en charge médicamenteuse d’un état de mal convulsif ⇒ Benzodiazépine, puis 2e ligne, puis anesthésie
+~ Convulsions qui persistent : quel médicament, puis lequel ?
+~ Ordonne les traitements d’un état de mal épileptique.
+
+@ r61-palc-l-col1
+= Patient hors d’état d’exprimer sa volonté : ordre de recherche ? ⇒ Directives anticipées
+~ Connaître la volonté d’un patient inconscient : par quoi commencer ?
+~ Range les sources de la volonté du patient par priorité.
+
+@ r61-pk-p-dec1
+= Parkinson avec hallucinations : ordonnez la conduite. ⇒ Rechercher une cause intercurrente
+~ Parkinsonien halluciné : que faire d’abord, puis ensuite ?
+~ Ordonne la conduite devant des hallucinations sous dopamine.
+
+@ r61-anst-e3-al1
+= Toxicité systémique des anesthésiques locaux : signes dans l’ordre ? ⇒ Ordre
+~ Surdosage d’anesthésique local : quel signe d’abord, puis lesquels ?
+~ Ordonne les signes d’une intoxication à la lidocaïne.
+
+@ r61-prur-n-arb1
+= Démarche devant un prurit : ordre ? ⇒ Lésions spécifiques ?
+~ Prurit : que chercher d’abord, puis ensuite ?
+~ Démangeaisons : ordonne les étapes du raisonnement.
+
+@ r61-somm-i-eva1
+= Suspicion de SAOS : démarche ? ⇒ Questionnaire de dépistage
+~ Apnées du sommeil suspectées : quels examens, dans quel ordre ?
+~ Ordonne la recherche d’un SAOS.
+
+@ lot-147-07
+= Classe les étapes de la genèse de la fièvre. ⇒ Agent pyrogène, cytokines, PGE2 hypothalamique, élévation du point d’équilibre, frissons
+~ De l’agent pyrogène à la fièvre : quelles étapes ?
+~ Ordonne le mécanisme de la montée de température.
+
+@ r61-phan-langage
+= Ordonnez les temps de l’évaluation clinique du langage. ⇒ Langage spontané d’abord
+~ Tester le langage : que faire d’abord, puis ensuite ?
+~ Ordonne l’examen d’un patient aphasique.
+
+@ r61-hgio-histoire
+= Ordonnez l’histoire naturelle de l’hémangiome infantile. ⇒ Apparition dans les premières semaines
+~ Hémangiome du nourrisson : comment évolue-t-il ?
+~ De l’apparition à la régression : ordonne l’hémangiome.
+
+@ r61-sedx-i-rec2
+= Soins palliatifs : niveaux de recours ? ⇒ Service sans lit dédié
+~ Offre palliative : du recours le plus simple au plus spécialisé ?
+~ Range ces niveaux de soins palliatifs par spécialisation croissante.
+
+@ r61-anst-o-al2
+= Bloc différentiel : fibres bloquées de la première à la dernière ? ⇒ Sympathiques
+~ Anesthésique local : quelles fibres cèdent d’abord, puis lesquelles ?
+~ Ordonne les fibres nerveuses selon leur sensibilité au bloc.
+
+@ r61-sedx-demande
+= Ordonnez la démarche devant une demande de SPCMJD. ⇒ Vérifier les conditions légales
+~ Sédation profonde demandée : quelles étapes suivre ?
+~ Ordonne la réponse à une demande de sédation jusqu’au décès.
+
+@ r61-erd-l-lan1
+= Langue de la scarlatine : évolution ? ⇒ Enduit blanchâtre
+~ Scarlatine : comment change la langue au fil des jours ?
+~ Ordonne les aspects de la langue dans la scarlatine.
+
+@ r61-exan-m-rou1
+= Rougeole : ordre des phases ⇒ Ordre
+~ Rougeole : comment se déroule la maladie ?
+~ De l’incubation à l’éruption : ordonne la rougeole.
+
+@ r61-marc-i-ech1
+= Timed Up and Go : étapes ? ⇒ Se lever d’une chaise
+~ Test du lever et de la marche : quels gestes se suivent ?
+~ Ordonne ce que fait le patient pendant le Timed Up and Go.
+
+@ r61-phan-a-def1
+= Définitions du handicap : chronologie ? ⇒ Modèle biomédical
+~ Handicap : comment sa définition a-t-elle évolué ?
+~ Range ces modèles du handicap, du plus ancien au plus récent.
+
+@ r61-anst-r-al2
+= Surdosage en anesthésique local : ordonner les signes ⇒ Ordonner
+~ Trop de lidocaïne : quels signes se succèdent ?
+~ Range les signes de toxicité des anesthésiques locaux par gravité.
+
+@ r61-derec-l-mec1
+= Érection : séquence ? ⇒ Libération de NO
+~ Mécanisme de l’érection : quelles étapes biochimiques ?
+~ Du NO à la rigidité : ordonne.
+
+@ r61-dlr-a-neu1
+= Message douloureux : trajet ? ⇒ Terminaisons libres
+~ Douleur : par où passe le message jusqu’au cerveau ?
+~ De la peau au cortex : ordonne la voie de la douleur.
+
+@ lot-147-01
+= Seuil de fièvre au repos, en degrés Celsius ? ⇒ 38 °C
+~ À partir de quelle température au repos parle-t-on de fièvre ?
+~ Fièvre : quel chiffre, en degrés, chez un patient au repos ?
+~ Température centrale au repos définissant la fièvre (°C) ?
+
+@ edn-128-tscore
+= T-score définissant l’ostéoporose densitométrique ? ⇒ -2,5
+~ Densitométrie : à partir de quel T-score parle-t-on d’ostéoporose ?
+~ Ostéoporose : quelle valeur de T-score ?
+~ DXA d’une femme ménopausée : T-score seuil de l’ostéoporose ?
+
+@ r61-epi-eme
+= Durée d’une crise tonico-clonique définissant l’état de mal épileptique ? ⇒ 5 minutes
+~ Crise tonico-clonique : au bout de combien de minutes est-ce un état de mal ?
+~ État de mal convulsif : quelle durée de crise le définit ?
+~ Combien de minutes de convulsions généralisées avant l’état de mal ?
+
+@ r61-osp-cortico
+= Dose quotidienne de prednisone à risque si prolongée plus de 3 mois ? ⇒ 7,5 mg
+~ Corticothérapie longue : à partir de quelle dose l’os est-il menacé ?
+~ Prednisone au long cours : dose quotidienne à risque d’ostéoporose ?
+~ Ostéoporose cortisonique : quelle dose de prednisone par jour ?
+
+@ r61-alg-dn4
+= Score DN4 évocateur d’une douleur neuropathique ? ⇒ 4 sur 10
+~ DN4 : à partir de quel score penser à une douleur neuropathique ?
+~ Questionnaire DN4 : quel seuil sur 10 ?
+~ Combien de points au DN4 pour une douleur neuropathique ?
+
+@ r61-somm-hypnotiques
+= Durée maximale de prescription du zolpidem, sevrage compris ? ⇒ 4 semaines
+~ Zolpidem : combien de semaines au plus, arrêt progressif compris ?
+~ Durée maximale d’une ordonnance de zolpidem ?
+~ Pendant combien de semaines au maximum prescrire du zolpidem ?
+
+@ r61-somm-epworth
+= Score d’Epworth au-delà duquel on parle de somnolence diurne excessive ? ⇒ 10
+~ Epworth : au-delà de quel score la somnolence est-elle excessive ?
+~ Somnolence diurne : quel seuil au questionnaire d’Epworth ?
+~ Échelle d’Epworth : score maximal normal ?
+
+@ r61-somm-sas-def
+= Intervalle d’IAH définissant un SAHOS modéré ? ⇒ 15 à 30 par heure
+~ SAHOS modéré : entre quels IAH ?
+~ Apnées du sommeil : quel intervalle d’IAH pour une forme modérée ?
+~ Combien d’événements par heure dans un SAHOS modéré ?

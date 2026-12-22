@@ -26244,3 +26244,1210 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Vrai ou faux sur la transplantation en France ? ⇒ Environ 6 000 greffes d’organes par an
 ~ Greffe d’organes en France, les chiffres : vrai ou faux ?
 ~ Greffe rénale ou dialyse : vrai ou faux ?
+
+@ r61-fer-ttt-surcharge
+= Associe chaque surcharge à son traitement. ⇒ Hémochromatose : saignées ; surcharge transfusionnelle : chélateurs
+~ Trop de fer : quelle conduite dans chaque situation ?
+~ Surcharge en fer : relie chaque patient à sa prise en charge.
+
+@ r61-ic-d3-comp1
+= Complication de l’IC et prise en charge : appariez. ⇒ Appariement
+~ Insuffisance cardiaque : quel traitement pour chaque complication ?
+~ Relie chaque problème d’un insuffisant cardiaque à sa solution.
+
+@ r61-ic2-cx
+= Associe chaque complication de l’IC à sa prise en charge. ⇒ Mort subite : DAI ; FA : anticoagulation ; carence martiale : fer IV
+~ Cœur défaillant : à chaque complication, sa réponse.
+~ IC compliquée : relie chaque situation à la mesure adaptée.
+
+@ r61-hta-def
+= Associe chaque méthode de mesure à son seuil d’HTA ⇒ Appariement méthodes et seuils d’HTA
+~ À partir de quel chiffre parle-t-on d’HTA selon la mesure ?
+~ Cabinet, automesure, MAPA : à chacun son seuil.
+
+@ r61-hta-o3-bb1
+= Associer chaque profil tensionnel à son diagnostic ⇒ Appariement
+~ Tension au cabinet et ailleurs : quel diagnostic pour chaque profil ?
+~ Relie chaque couple de mesures tensionnelles à son interprétation.
+
+@ r61-ekg-bav
+= Associe chaque aspect au degré de BAV ⇒ PR > 200 ms fixe : BAV 1
+~ Troubles de conduction : quel degré pour chaque tracé ?
+~ Relie chaque ECG à son type de bloc auriculoventriculaire.
+
+@ r61-ekg-h3-bav1
+= Associer chaque BAV à son aspect ECG ⇒ Appariement
+~ BAV : à quoi ressemble chaque degré sur l’ECG ?
+~ Relie chaque bloc auriculoventriculaire à son tracé.
+
+@ edn-244-igf1
+= Associe chaque axe hypophysaire à son bilan statique. ⇒ Corticotrope : cortisol 8 h ; thyréotrope : T4L et TSH ; gonadotrope : testostérone ou œstradiol, LH, FSH ; somatotrope : IGF-1
+~ Hypophyse : que doser pour explorer chaque axe ?
+~ Relie chaque axe hormonal à ses dosages de base.
+
+@ r61-adhy-m3-bil1
+= Associer chaque axe hypophysaire à son bilan statique ⇒ Appariement
+~ Bilan hypophysaire : quel dosage pour quel axe ?
+~ Axe par axe, relie l’hypophyse à sa prise de sang.
+
+@ r61-bioth-i3-cib1
+= Associer chaque famille de thérapie ciblée à sa caractéristique ⇒ Appariement
+~ Thérapies ciblées : que révèle chaque nom ou famille ?
+~ Relie chaque classe de biothérapie à ce qui la définit.
+
+@ edn-208-emphyseme
+= Associez chaque examen d’imagerie à son indication dans l’IRC. ⇒ Scintigraphie V/Q → maladie thromboembolique chronique
+~ IRC : que cherche chaque examen d’imagerie ?
+~ Relie chaque image à la question posée dans l’IRC.
+
+@ r61-fa-m3-for1
+= Associer chaque forme de FA à sa définition ⇒ Appariement
+~ FA : quelle durée pour chaque forme ?
+~ Relie chaque type de fibrillation atriale à sa définition.
+
+@ r61-fa-o3-cls1
+= Associer chaque FA à sa forme clinique ⇒ Appariement
+~ FA : quelle forme ou quel traitement pour chaque situation ?
+~ Relie chaque histoire de FA à sa catégorie.
+
+@ r61-hem-d3-mel1
+= Test de mélange : résultat et cause du TCA allongé, appariez. ⇒ Appariement
+~ TCA long : que déduire du test de mélange ?
+~ Relie chaque résultat du mélange avec un plasma témoin à sa cause.
+
+@ edn-211-coeur
+= Associe chaque atteinte extrarespiratoire de la sarcoïdose à son expression. ⇒ Œil : uvéite ; cœur : BAV, troubles du rythme ; peau : lupus pernio ; rein : hypercalciurie
+~ Sarcoïdose hors du poumon : quel signe pour chaque organe ?
+~ Relie chaque organe touché par la sarcoïdose à son expression.
+
+@ r61-pid-b3-pnc1
+= Pneumoconiose et population exposée : appariez. ⇒ Appariement
+~ Poussières et poumon : quel métier pour chaque maladie ?
+~ Relie chaque pneumoconiose aux travailleurs exposés.
+
+@ r61-artm-h3-aomi2
+= Associer chaque claudication à son origine ⇒ Appariement
+~ Douleur à la marche : d’où vient-elle dans chaque cas ?
+~ Relie chaque claudication au niveau de la lésion.
+
+@ edn-228-15-qc
+= Associe chaque complication de l’ulcère à son signe d’alerte. ⇒ Eczéma de contact : prurit et vésicules ; infection : dermohypodermite ; cancer : bourgeon exubérant
+~ Ulcère de jambe : quel signe pour chaque complication ?
+~ Relie chaque incident d’un ulcère à ce qui alerte.
+
+@ r61-ulj-d3-comp1
+= Complication d’ulcère et signe d’alerte : appariez. ⇒ Appariement
+~ Ulcère qui se complique : quel indice pour quelle complication ?
+~ Relie chaque complication d’une plaie de jambe à son signe.
+
+@ r61-thr-x2-mec1
+= Associer chaque situation au mécanisme de thrombopénie. ⇒ Appariement
+~ Plaquettes basses : quel mécanisme dans chaque situation ?
+~ Relie chaque cause de thrombopénie à sa physiopathologie.
+
+@ r61-ulj-f3-pans1
+= Phase de cicatrisation et pansement : appariez. ⇒ Appariement
+~ Plaie chronique : quel pansement à chaque phase ?
+~ Relie chaque état de la plaie au pansement utile.
+
+@ r61-ulj-z2-pan1
+= Associer chaque phase de cicatrisation au pansement adapté. ⇒ Appariement
+~ Quel pansement pour chaque type de plaie ?
+~ Cicatrisation d’un ulcère : relie chaque stade à son pansement.
+
+@ edn-206-light
+= Associe chaque résultat de ponction pleurale à l’orientation. ⇒ Protides > 30 g/L : exsudat ; lymphocytes : tuberculose ou cancer ; pH < 7,2 : drainage
+~ Liquide pleural : que signifie chaque résultat ?
+~ Relie chaque analyse de pleurésie à son orientation.
+
+@ edn-205-bronchectasies
+= Associe chaque tableau à la cause d’hémoptysie évoquée. ⇒ Fumeur de 60 ans : cancer ; migrant fébrile : tuberculose ; bronchorrhée : DDB ; postopératoire : embolie
+~ Crachats de sang : quelle cause pour chaque patient ?
+~ Relie chaque histoire d’hémoptysie à son origine.
+
+@ r61-dt-o3-npro1
+= Associer chaque mesure néphroprotectrice à son intérêt ⇒ Appariement
+~ Rein du diabétique : quel intérêt ou risque pour chaque mesure ?
+~ Relie chaque moyen de protéger le rein à son repère.
+
+@ r61-ekg-normal
+= Associe chaque mesure à sa valeur normale chez l’adulte ⇒ PR 120-200 ms, QRS < 120 ms
+~ ECG normal : quelle valeur pour chaque mesure ?
+~ Relie chaque paramètre du tracé à sa norme.
+
+@ r61-ekg-o3-nl1
+= Associer chaque paramètre de l’ECG à sa valeur normale ⇒ Appariement
+~ Lire un ECG : quelle norme pour chaque intervalle ?
+~ PR, QRS, QTc, axe : à chacun sa valeur normale.
+
+@ r61-hypog-x2-sig1
+= Associer chaque signe d’hypoglycémie à son mécanisme. ⇒ Appariement
+~ Hypoglycémie : d’où vient chaque signe ?
+~ Relie chaque symptôme d’hypoglycémie au système responsable.
+
+@ r61-nfs-l3-fro1
+= Associer chaque anomalie du frottis à sa signification ⇒ Appariement
+~ Frottis : que révèle chaque anomalie ?
+~ Relie chaque cellule anormale du frottis à sa cause.
+
+@ r61-nfs-o3-qual1
+= Frottis sanguin : relier chaque anomalie morphologique à ce qu’elle évoque ⇒ Appariement
+~ Au microscope : quelle maladie derrière chaque cellule ?
+~ Relie chaque image du frottis au diagnostic.
+
+@ r61-nfs-qualitatif
+= Associe chaque anomalie morphologique du frottis à sa signification. ⇒ Schizocytes : MAT ; blastes : leucémie aiguë ; corps de Jolly : asplénie
+~ Que signale chaque anomalie vue sur le frottis ?
+~ Relie chaque forme cellulaire anormale à ce qu’elle évoque.
+
+@ r61-purp-bio-orientation
+= Associe chaque orientation au bilan de première intention. ⇒ Vasculaire : BU, créatinine ; PTI : sérologies ; MAT : schizocytes
+~ Purpura : quel bilan selon l’orientation ?
+~ Relie chaque type de purpura à ses examens.
+
+@ r61-bioth-fond
+= Associez chaque traitement de fond à sa catégorie. ⇒ Baricitinib → synthétique ciblé
+~ Rhumatismes inflammatoires : à quelle famille appartient chaque traitement ?
+~ Relie chaque traitement de fond à sa classe.
+
+@ edn-204-asthme
+= Associe chaque cause de toux chronique à sa prise en charge. ⇒ IEC : arrêt ; asthme : corticoïde inhalé ; tabac : sevrage
+~ Toux qui dure : quel traitement selon la cause ?
+~ Relie chaque toux chronique à sa solution.
+
+@ r61-dnut-w2-voi1
+= Associer chaque situation à la voie de nutrition adaptée. ⇒ Appariement
+~ Nourrir un patient : quelle voie dans chaque cas ?
+~ Relie chaque situation nutritionnelle au support adapté.
+
+@ r61-athr-o3-ldl1
+= Associer chaque référentiel à sa cible de LDL-c chez le polyathéromateux ⇒ Appariement
+~ Polyathéromateux : quelle cible de LDL ou quel ajout ?
+~ Relie chaque situation lipidique à son objectif ou traitement.
+
+@ r61-ekg-x2-hyp1
+= Associer chaque hypertrophie à son signe ECG. ⇒ Appariement
+~ Hypertrophies : que voit-on sur l’ECG ?
+~ Relie chaque cavité hypertrophiée à son signe électrique.
+
+@ r61-dt-o3-mac1
+= Associer chaque complication macrovasculaire du diabétique à son examen ⇒ Appariement
+~ Diabète et grosses artères : quel examen pour chaque atteinte ?
+~ Relie chaque risque du diabétique à son dépistage.
+
+@ r61-fa-o3-atyp1
+= Associer chaque forme particulière de FA à sa conduite ⇒ Appariement
+~ FA particulières : quelle conduite pour chacune ?
+~ Relie chaque situation rare de FA à sa prise en charge.
+
+@ r61-dthx-p3-fon1
+= Angor sans sténose coronaire : relier chaque tableau à sa cause ⇒ Appariement
+~ Angor à coronaires saines : quelle cause pour chaque tableau ?
+~ Relie chaque patient angineux à sa cause extracoronaire ou spastique.
+
+@ edn-245-stress
+= Associe chaque situation à l’adaptation de l’hydrocortisone. ⇒ Fièvre : doubler ou tripler ; vomissements : 100 mg IM ; chirurgie lourde : 100 mg IV puis 200 mg/24 h
+~ Insuffisant surrénal : comment adapter l’hydrocortisone ?
+~ Relie chaque stress à la dose d’hydrocortisone.
+
+@ r61-dnut-e3-enf1
+= Mécanisme de dénutrition de l’enfant et exemple : appariez. ⇒ Appariement
+~ Enfant dénutri : quel exemple pour chaque mécanisme ?
+~ Relie chaque mécanisme de dénutrition infantile à une situation.
+
+@ r61-dnut-k3-fdr1
+= Associer chaque facteur de dénutrition à son mécanisme ⇒ Appariement
+~ Comment chaque situation fait-elle maigrir ?
+~ Dénutrition : relie chaque cause à son mécanisme.
+
+@ r61-bioth-l3-ps1
+= Associer chaque biothérapie à sa cible ⇒ Appariement
+~ Biothérapies : quelle molécule bloque quelle cible ?
+~ Relie chaque biothérapie à la molécule qu’elle vise.
+
+@ r61-bioth-o3-tdf1
+= Associer chaque traitement de fond à sa cible ou sa classe ⇒ Appariement
+~ Traitements de fond : que vise chacun ?
+~ Relie chaque médicament en rhumatologie à sa cible.
+
+@ edn-241-papillaire
+= Associe chaque cancer thyroïdien à sa caractéristique. ⇒ Papillaire : lymphatique ; vésiculaire : hématogène ; médullaire : calcitonine ; anaplasique : grave
+~ Cancers de la thyroïde : quel trait pour chacun ?
+~ Relie chaque type de cancer thyroïdien à sa particularité.
+
+@ edn-248-01-v58
+= Associez chaque notion à sa définition. ⇒ Sédentarité → position assise ou allongée éveillée
+~ Sport et santé : que désigne chaque terme ?
+~ Sédentarité, inactivité, condition physique : quelle différence ?
+
+@ r61-ic-l-phy2
+= Système activé et traitement ciblé : appariez. ⇒ Appariement
+~ Insuffisance cardiaque : quel médicament bloque chaque système ?
+~ Relie chaque voie neurohormonale à son traitement.
+
+@ lot-233-02
+= Associe chaque valvulopathie à sa conséquence sur le ventricule gauche. ⇒ RA : surcharge de pression, HVG concentrique ; IA : volume et pression, dilatation ; IM : volume, OG dilatée
+~ Valvulopathies : que devient le ventricule gauche ?
+~ Relie chaque atteinte valvulaire à l’effet sur le cœur gauche.
+
+@ r61-ekg-r2-bav1
+= Associer chaque type de BAV à son aspect ECG. ⇒ Appariement
+~ BAV 1, Mobitz 1, Mobitz 2, BAV 3 : quel tracé ?
+~ Relie chaque bloc à ce que montre l’ECG.
+
+@ edn-242-optique
+= Associe chaque complication de l’orbitopathie à ses signes. ⇒ Neuropathie optique : baisse d’acuité, dyschromatopsie ; kératite : occlusion palpébrale incomplète
+~ Orbitopathie : quel signe ou traitement pour chaque complication ?
+~ Basedow et œil : relie chaque situation à son élément clé.
+
+@ r61-fa-r2-frm1
+= Associer chaque forme de fibrillation atriale à sa définition. ⇒ Appariement
+~ Paroxystique, persistante, permanente : quelle durée pour chaque FA ?
+~ Relie chaque terme de FA à son évolution.
+
+@ r61-isur-i3-type1
+= Mélanodermie ou pâleur : relier chaque signe au niveau de l’atteinte ⇒ Appariement
+~ Surrénale ou hypophyse : que révèle chaque signe ?
+~ Relie chaque signe à la cause d’insuffisance surrénale.
+
+@ r61-isur-s2-cen1
+= Associer chaque signe au type d’insuffisance surrénale. ⇒ Appariement
+~ Insuffisance surrénale : périphérique ou centrale selon le signe ?
+~ Relie chaque indice au mécanisme de l’insuffisance surrénale.
+
+@ r61-sarc-s2-ext1
+= Associer chaque atteinte de sarcoïdose à sa manifestation. ⇒ Appariement
+~ Sarcoïdose : comment se manifeste chaque atteinte ?
+~ Relie chaque organe ou trouble à son expression sarcoïdosique.
+
+@ r61-pid-h3-pnc2
+= Associer chaque pneumoconiose à son aspect scanographique ⇒ Appariement
+~ Pneumoconioses au scanner : quel aspect pour chacune ?
+~ Relie chaque maladie des poussières à son image.
+
+@ r61-pid-s2-pnc1
+= Associer chaque pneumoconiose à son exposition. ⇒ Appariement
+~ Maladie professionnelle du poumon : quelle exposition pour chacune ?
+~ Relie silicose, asbestose et bérylliose à leur source.
+
+@ r61-abve-traitement
+= Associez chaque complication de cathéter à sa conduite à tenir. ⇒ Bactériémie à S. aureus → retrait du cathéter
+~ Cathéter veineux compliqué : que faire dans chaque cas ?
+~ Relie chaque incident de voie veineuse au bon geste.
+
+@ r61-artm-h3-aomi1
+= Associer chaque stade de Leriche-Fontaine à sa clinique ⇒ Appariement
+~ Leriche-Fontaine : que ressent le patient à chaque stade ?
+~ AOMI : relie chaque stade à ses signes.
+
+@ r61-artm-s2-cla1
+= Associer chaque claudication à son mécanisme. ⇒ Appariement
+~ Douleur de jambe : quel mécanisme pour chaque profil ?
+~ Relie chaque type de claudication à sa cause.
+
+@ r61-fdr-l-epi1
+= Facteur de risque et prévalence : appariez. ⇒ Appariement
+~ Facteurs de risque en France : quelle fréquence pour chacun ?
+~ Tabac, HTA, diabète : quelle part de la population ?
+
+@ r61-palp-u2-exa1
+= Associer chaque situation de palpitations à l’examen adapté. ⇒ Appariement
+~ Palpitations : quel enregistrement selon la situation ?
+~ Relie chaque rythme de crises à l’examen utile.
+
+@ r61-mtmv-alimentation
+= Associez chaque maladie chronique à la mesure alimentaire prioritaire. ⇒ HTA → réduction du sel
+~ Maladies chroniques : quelle priorité dans l’assiette ?
+~ Relie chaque maladie chronique à son conseil alimentaire clé.
+
+@ r61-mtmv-k3-ali1
+= Associer chaque maladie chronique à son conseil alimentaire ⇒ Appariement
+~ Que conseiller à table pour chaque maladie ?
+~ Relie chaque patient chronique à son régime.
+
+@ r61-nfs-c-fro1
+= Anomalie du frottis et cause : appariez. ⇒ Appariement
+~ Globules rouges anormaux : quelle cause pour chaque aspect ?
+~ Relie chaque anomalie des hématies à sa maladie.
+
+@ r61-purp-w2-bio1
+= Associer chaque orientation de purpura thrombopénique au bilan de première intention. ⇒ Appariement
+~ Purpura et plaquettes basses : quel examen pour chaque piste ?
+~ Relie chaque suspicion de thrombopénie au bilan utile.
+
+@ r61-eos-g3-hel1
+= Helminthose et mode de contamination : appariez. ⇒ Appariement
+~ Helminthoses : comment se contamine-t-on ?
+~ Relie chaque ver à la situation qui l’a transmis.
+
+@ r61-isur-e3-cort1
+= Contexte et cause d’insuffisance corticotrope : appariez. ⇒ Appariement
+~ Déficit en ACTH : quelle cause pour chaque contexte ?
+~ Relie chaque histoire à l’atteinte hypophysaire.
+
+@ edn-245-equivalence
+= Associe chaque corticoïde à la dose équivalente à 20 mg d’hydrocortisone. ⇒ Prednisone 5 mg ; méthylprednisolone 4 mg ; dexaméthasone 0,75 mg
+~ Corticoïdes : quelle dose équivaut à 20 mg d’hydrocortisone ?
+~ Relie chaque corticoïde à sa dose équivalente.
+
+@ r61-artm-aaa-etio
+= Associe chaque contexte à l’étiologie de l’anévrisme aortique. ⇒ Homme âgé fumeur : dégénératif ; fièvre, hémocultures positives : infectieux ; sujet jeune grand : Marfan
+~ Anévrisme de l’aorte : quelle origine pour chaque patient ?
+~ Relie chaque terrain à la cause de l’anévrisme.
+
+@ r61-dysp-w2-rar1
+= Associer chaque cause extrapulmonaire de dyspnée aiguë à son mécanisme. ⇒ Appariement
+~ Essoufflé sans maladie pulmonaire : quel mécanisme ?
+~ Relie chaque dyspnée extrapulmonaire à son explication.
+
+@ r61-isur-c3-pyl1
+= Nourrisson qui vomit : ionogramme et diagnostic : appariez. ⇒ Appariement
+~ Nourrisson vomisseur : que révèle chaque ionogramme ?
+~ Relie chaque profil de sodium et potassium au diagnostic.
+
+@ r61-isur-i3-enf1
+= Associer chaque tableau néonatal à son diagnostic ⇒ Appariement
+~ Nouveau-né : quelle maladie derrière chaque tableau ?
+~ Relie chaque signe du nouveau-né à son diagnostic.
+
+@ r61-peric-e3-cau1
+= Contexte et cause de péricardite : appariez. ⇒ Appariement
+~ Péricardite : quelle cause pour chaque contexte ?
+~ Relie chaque patient à l’origine de sa péricardite.
+
+@ r61-bioth-mecanismes
+= Associez chaque molécule à son mécanisme d’action. ⇒ Abatacept → blocage de la costimulation
+~ Biothérapies : comment agit chacune ?
+~ Relie chaque traitement immunologique à son mode d’action.
+
+@ r61-fa2-formes
+= Associe chaque forme inhabituelle de FA à son mode de révélation. ⇒ AVC, insuffisance cardiaque, bradycardie-tachycardie, pré-excitation
+~ FA inhabituelle : comment se révèle chacune ?
+~ Relie chaque révélation de FA à son diagnostic.
+
+@ r61-opth-u2-med1
+= Associer chaque compartiment médiastinal à sa masse typique. ⇒ Appariement
+~ Médiastin : quelle tumeur dans quel compartiment ?
+~ Antérieur, moyen, postérieur : quelle masse pour chacun ?
+
+@ r61-pnut-l-mod1
+= Intensité et dépense en MET : appariez. ⇒ Appariement
+~ Activité physique : combien de MET pour chaque intensité ?
+~ Faible, modérée, élevée : quelle dépense en MET ?
+
+@ r61-peric-j3-comp1
+= Associer chaque complication à sa définition ou son contexte ⇒ Appariement
+~ Péricardites : que désigne chaque évolution ?
+~ Relie chaque complication péricardique à ce qui la définit.
+
+@ r61-isur-j3-ip1
+= Associer chaque signe à son mécanisme ⇒ Appariement
+~ Insuffisance surrénale : comment s’explique chaque signe ?
+~ Relie chaque signe d’Addison à son hormone.
+
+@ r61-isur-l-str1
+= Situation et adaptation : appariez. ⇒ Appariement
+~ Addisonien malade : que faire du traitement ?
+~ Relie chaque événement à l’adaptation de l’hormonothérapie surrénalienne.
+
+@ r61-adp-w2-enf1
+= Associer chaque adénopathie de l’enfant à la conduite de première intention. ⇒ Appariement
+~ Ganglion chez l’enfant : que faire d’abord ?
+~ Relie chaque adénopathie pédiatrique au premier geste.
+
+@ r61-bioth-r2-tdf1
+= Léflunomide, adalimumab, tofacitinib : quelle catégorie ? ⇒ Appariement
+~ Trois traitements de fond : à quelle catégorie appartient chacun ?
+~ Relie chaque traitement de fond à son type.
+
+@ r61-eos-autres-metro
+= Associez chaque helminthose autochtone à sa contamination. ⇒ Anisakiase → poisson cru
+~ Vers attrapés en France : quelle contamination pour chacun ?
+~ Relie chaque helminthose de métropole à sa source.
+
+@ r61-fa-formes
+= Associe chaque forme de FA à sa définition. ⇒ Paroxystique : < 7 jours ; persistante : > 7 jours ; permanente : acceptée
+~ Fibrillation atriale : que désigne chaque forme ?
+~ Relie chaque durée de FA à son nom.
+
+@ r61-hem-q2-mel1
+= TCA allongé et résultat du test de mélange : appariez. ⇒ Appariement
+~ Mélange de plasmas : que conclure de chaque résultat ?
+~ TCA allongé : relie chaque résultat à sa cause.
+
+@ r61-mtev-l-vir1
+= Composante de la triade et exemple : appariez. ⇒ Appariement
+~ Triade de Virchow : quel exemple pour chaque élément ?
+~ Relie chaque facteur de thrombose à un exemple.
+
+@ r61-nod-l-his1
+= Cancer thyroïdien et caractéristique : appariez. ⇒ Appariement
+~ Cancer de la thyroïde : que retenir de chaque type ?
+~ Papillaire, médullaire, anaplasique : quel trait pour chacun ?
+
+@ r61-mtev-u2-dur1
+= Associer chaque contexte de TVP proximale ou d’EP à la durée d’anticoagulation. ⇒ Appariement
+~ Phlébite ou embolie : combien de temps anticoaguler ?
+~ Relie chaque contexte de thrombose à la durée du traitement.
+
+@ r61-fer-l-abs1
+= Site et rôle : appariez. ⇒ Appariement
+~ Absorption du fer : que se passe-t-il à chaque site ?
+~ Relie estomac, duodénum et maladie cœliaque à leur effet sur le fer.
+
+@ r61-mtev-t-ltc1
+= Complication tardive : caractéristique ? ⇒ Appariement
+~ Après une thrombose : que retenir de chaque séquelle ?
+~ Relie chaque suite tardive de MTEV à son trait.
+
+@ r61-ivc-g3-ceap1
+= Classe clinique CEAP et signe : appariez. ⇒ Appariement
+~ CEAP : quel signe pour chaque classe ?
+~ Insuffisance veineuse : relie chaque stade à son signe.
+
+@ r61-ivc-i-eti1
+= Type de varices et cause : appariez. ⇒ Appariement
+~ Varices : d’où vient chaque type ?
+~ Relie chaque forme de varices à son origine.
+
+@ edn-228-03-qc
+= Associe chaque type d’ulcère à son mécanisme. ⇒ Veineux : hypertension veineuse ambulatoire ; artériel : ischémie ; angiodermite : occlusion artériolaire
+~ Ulcère de jambe : quel mécanisme pour chaque type ?
+~ Relie chaque ulcère à ce qui l’entretient.
+
+@ r61-ulj-a-mec1
+= Ulcère et mécanisme : appariez. ⇒ Appariement
+~ Veineux, artériel ou mixte : quel mécanisme pour chaque ulcère ?
+~ Plaie de jambe : relie chaque type à son mécanisme.
+
+@ r61-artm-l-aaa1
+= Option et caractéristique : appariez. ⇒ Appariement
+~ Anévrisme aortique : que retenir de chaque option ?
+~ Relie chaque prise en charge d’anévrisme à son trait.
+
+@ r61-trpl-e3-is1
+= Immunosuppresseur et effet indésirable typique : appariez. ⇒ Appariement
+~ Greffe : quel effet indésirable pour chaque immunosuppresseur ?
+~ Relie chaque antirejet à sa toxicité.
+
+@ r61-trpl-immunosuppresseurs
+= Associez chaque immunosuppresseur à sa classe. ⇒ Tacrolimus → anticalcineurine
+~ Antirejet : à quelle classe appartient chaque médicament ?
+~ Relie chaque immunosuppresseur à sa famille.
+
+@ r61-ekg-hoa
+= Associe chaque aspect de l’onde P à l’hypertrophie ⇒ P > 2,5 mm en DII : atrium droit
+~ Onde P anormale : quel atrium est en cause ?
+~ Relie chaque forme d’onde P à la cavité.
+
+@ r61-ekg-t-hya1
+= ECG : hypertrophie atriale ? ⇒ Appariement
+~ Onde P : droite, gauche ou les deux ?
+~ Relie chaque onde P à son hypertrophie atriale.
+
+@ r61-abve-a-cpl1
+= Complication et conduite : appariez. ⇒ Appariement
+~ Cathéter : que faire devant chaque complication ?
+~ Relie chaque problème d’abord veineux à sa conduite.
+
+@ r61-bioth-l-mec1
+= Biomédicament et mécanisme : appariez. ⇒ Appariement
+~ Biomédicaments : comment agit chacun ?
+~ Relie rituximab, étanercept, abatacept et adalimumab à leur action.
+
+@ r61-pnut-ap-reco
+= Associez chaque population à sa recommandation d’activité physique. ⇒ Enfant et adolescent → 60 minutes par jour
+~ Bouger : combien, selon l’âge ?
+~ Relie chaque population à l’activité physique conseillée.
+
+@ r61-isur-a-eti1
+= Cause d’insuffisance surrénale et indice : appariez. ⇒ Appariement
+~ Maladie d’Addison : quel indice pour chaque cause ?
+~ Relie chaque cause d’insuffisance surrénale à son signe.
+
+@ r61-mtmv-o-reg1
+= Maladie chronique et conseil alimentaire : appariez. ⇒ Appariement
+~ Régime : quel conseil pour quelle maladie ?
+~ HTA, diabète, cholestérol, cœur : quoi changer dans l’assiette ?
+
+@ r61-athr-t-img1
+= Maladie athéromateuse : examen de dépistage ? ⇒ Appariement
+~ Athérome : quel examen dépiste chaque atteinte ?
+~ Relie chaque lésion artérielle à son test.
+
+@ r61-pnut-a-def1
+= Notion et définition : appariez. ⇒ Appariement
+~ Bouger ou non : que désigne chaque notion ?
+~ Activité, inactivité, sédentarité, condition physique : à chacune son sens.
+
+@ r61-nfs-u-frottis1
+= Associe chaque anomalie du frottis à sa cause évocatrice. ⇒ Larmes : myélofibrose ; Jolly : asplénie
+~ Frottis sanguin : quelle cause pour chaque anomalie ?
+~ Relie chaque cellule déformée à la maladie évoquée.
+
+@ r61-nod-i-fdr1
+= Facteur et pathologie thyroïdienne : appariez. ⇒ Appariement
+~ Thyroïde : que favorise chaque facteur ?
+~ Relie chaque facteur à sa maladie thyroïdienne.
+
+@ r61-peric-l-idm1
+= Forme de péricardite post-infarctus et caractéristique : appariez. ⇒ Appariement
+~ Péricarde après infarctus : que distingue chaque forme ?
+~ Relie chaque atteinte péricardique post-infarctus à son trait.
+
+@ r61-isur-i-acth2
+= Profil hormonal à 8 h et niveau d’atteinte : appariez. ⇒ Appariement
+~ Cortisol et ACTH de 8 h : quel niveau est atteint ?
+~ Relie chaque couple cortisol-ACTH à son interprétation.
+
+@ r61-dt-r-pied1
+= Associer grade du risque podologique et définition ⇒ Associer
+~ Pied diabétique : que signifie chaque grade ?
+~ Grades 0 à 3 : quel pied derrière chacun ?
+
+@ r61-eos-i-she2
+= Variant de SHE et mécanisme : appariez. ⇒ Appariement
+~ Hyperéosinophilie : quel mécanisme pour chaque variant ?
+~ Relie chaque forme de SHE à son origine.
+
+@ r61-pnut-l-ali1
+= Aliment et effet : appariez. ⇒ Appariement
+~ Aliments et santé : quel effet pour chacun ?
+~ Relie chaque aliment à son lien avec le risque.
+
+@ r61-athr-l-pla2
+= Cellule et rôle dans la plaque : appariez. ⇒ Appariement
+~ Plaque d’athérome : que fait chaque cellule ?
+~ Relie macrophage, cellule musculaire et endothélium à leur rôle.
+
+@ r61-isur-o-eq1
+= Corticoïde et équivalent de 5 mg de prednisone : appariez. ⇒ Appariement
+~ Équivalences : combien pour 5 mg de prednisone ?
+~ Relie chaque corticoïde à la dose qui vaut 5 mg de prednisone.
+
+@ r61-eos-i-met1
+= Helminthose autochtone et indice : appariez. ⇒ Appariement
+~ Vers de métropole : quel indice pour chacun ?
+~ Relie chaque helminthose à son aliment ou signe.
+
+@ r61-eos-k3-trop1
+= Associer chaque parasite à son élément clé ⇒ Appariement
+~ Vers tropicaux : que retenir de chacun ?
+~ Relie anguillule, bilharziose et larva migrans à leur trait.
+
+@ r61-gyma-l-def1
+= Situation et diagnostic : appariez. ⇒ Appariement
+~ Sein gonflé chez l’homme : quel diagnostic pour quel aspect ?
+~ Gynécomastie, adipomastie, cancer : comment les distinguer ?
+
+@ r61-fer-i-mel1
+= Contexte de mélanodermie et cause : appariez. ⇒ Appariement
+~ Peau foncée : quelle maladie selon le contexte ?
+~ Relie chaque mélanodermie à son origine.
+
+@ r61-gyma-i-cli2
+= Aspect palpatoire et diagnostic : appariez. ⇒ Appariement
+~ Palper le sein masculin : que révèle chaque consistance ?
+~ Relie chaque sensation au doigt à son diagnostic.
+
+@ r61-pnut-reperes
+= Associez chaque catégorie d’aliments à son repère de consommation (PNNS 4). ⇒ Fruits et légumes → au moins 5 par jour
+~ PNNS 4 : combien pour chaque aliment ?
+~ Relie chaque groupe d’aliments à sa quantité conseillée.
+
+@ r61-valv-i-phy1
+= Valvulopathie et conséquence : appariez. ⇒ Appariement
+~ Valve malade : que subit la cavité cardiaque ?
+~ Relie chaque valvulopathie à son retentissement.
+
+@ r61-gyma-a-exp1
+= Résultat et orientation : appariez. ⇒ Appariement
+~ Gynécomastie : que suggère chaque dosage ?
+~ Relie chaque résultat hormonal à la cause de gynécomastie.
+
+@ r61-trpl-l-me2
+= Examen de confirmation et modalité : appariez. ⇒ Appariement
+~ Mort encéphalique : comment faire chaque examen ?
+~ Relie EEG, angioscanner et hypercapnie à leur modalité.
+
+@ r61-pnut-a-pre1
+= Niveau d’action et exemple : appariez. ⇒ Appariement
+~ Mieux manger : qui agit, et comment ?
+~ Relie chaque acteur de la nutrition à son action.
+
+@ r61-pnut-c-ap1
+= Âge et recommandation d’activité physique : appariez. ⇒ Appariement
+~ Activité physique : quelle durée à chaque âge ?
+~ Du tout-petit à l’adulte : combien bouger ?
+
+@ r61-soue-a-exa1
+= Examen et apport : appariez. ⇒ Appariement
+~ Souffle de l’enfant : qu’apporte chaque examen ?
+~ Relie ECG, radiographie et échocardiographie à leur information.
+
+@ r61-pnut-a-pnns1
+= Aliment et repère PNNS : appariez. ⇒ Appariement
+~ Repères du PNNS : quelle quantité pour chacun ?
+~ Fruits à coque, laitages, alcool, légumes secs : combien ?
+
+@ r61-pnut-a-eva3
+= Test et capacité évaluée : appariez. ⇒ Appariement
+~ Condition physique : que mesure chaque test ?
+~ Marche, chaise, préhension, appui unipodal : quelle capacité ?
+
+@ edn-246-klinefelter
+= Associez chaque cause endocrinienne à son profil hormonal. ⇒ Tumeur à hCG → hCG élevée, LH basse
+~ Gynécomastie : quel profil hormonal pour chaque cause ?
+~ Relie chaque maladie endocrinienne à ses dosages.
+
+@ r61-soue-c-eti1
+= Souffle de l’enfant et cardiopathie : appariez. ⇒ Appariement
+~ Souffle cardiaque de l’enfant : quel obstacle pour chaque signe ?
+~ Relie chaque foyer ou pouls à la cardiopathie.
+
+@ r61-soue-etiologies
+= Associez chaque souffle à sa cardiopathie. ⇒ Holosystolique 4e espace gauche → CIV
+~ Cardiopathies congénitales : quel signe pour chacune ?
+~ Relie CIV, CIA, canal artériel et coarctation à leur signe.
+
+@ r61-artm-i-fdr1
+= Cause d’artériopathie et indice : appariez. ⇒ Appariement
+~ Artériopathie des jambes : quel profil pour chaque cause ?
+~ Relie Buerger, artère poplitée piégée, endofibrose et athérome à leur indice.
+
+@ r61-gyma-a-gen1
+= Maladie et mécanisme de la gynécomastie : appariez. ⇒ Appariement
+~ Gynécomastie : comment l’explique chaque maladie ?
+~ Relie chaque cause de gynécomastie à son mécanisme hormonal.
+
+@ r61-gyma-c-eti1
+= Cause endocrinienne et indice : appariez. ⇒ Appariement
+~ Gynécomastie endocrinienne : quel indice pour chaque cause ?
+~ Relie Klinefelter, tumeur et hypogonadisme central à leur signe.
+
+@ r61-gyma-c-phy2
+= Âge et gynécomastie physiologique : appariez. ⇒ Appariement
+~ Seins gonflés sans maladie : que retenir à chaque âge ?
+~ Nouveau-né, puberté, sujet âgé : pourquoi une gynécomastie ?
+
+@ r61-mtev2-long-terme
+= Associe chaque complication tardive à sa présentation. ⇒ Syndrome post-thrombotique ; HTAP thromboembolique chronique
+~ Des mois après une thrombose : que signifie chaque situation ?
+~ Relie chaque séquelle ou examen tardif à son nom.
+
+@ r61-hta-urgence
+= Range chaque situation : urgence hypertensive ou HTA sévère sans atteinte aiguë ? ⇒ Urgence : HTA sévère + atteinte aiguë d’organe ; sinon simple poussée
+~ Chiffres tensionnels très élevés : urgence hypertensive ou non ?
+~ Quelles situations sont de vraies urgences hypertensives ?
+
+@ r61-fdr-ap-intensite
+= Range chaque activité : intensité modérée ou élevée ? ⇒ Modérée : marche rapide ; élevée : course
+~ Effort modéré ou intense : où classer chaque activité ?
+~ Activité physique : quelle intensité pour chacune ?
+
+@ hyperthyro-marquage
+= Range chaque anomalie : spécifique ou non spécifique d’une maladie de Basedow ? ⇒ Spécifique : anticorps anti-récepteur de la TSH ; non spécifiques : leucopénie, hypercalcémie, cholestérol bas
+~ Basedow : quelle anomalie est spécifique, laquelle ne l’est pas ?
+~ Hyperthyroïdie : signe propre au Basedow ou non spécifique ?
+
+@ r61-ekg-kali
+= Range chaque signe ECG : hyperkaliémie ou hypokaliémie ? ⇒ Hyper : T amples, QRS larges ; hypo : U, T plates
+~ Potassium haut ou bas : que montre chaque signe ECG ?
+~ Trie ces signes ECG : hyperkaliémie ou hypokaliémie.
+
+@ r61-smn-frottis
+= Classez chaque aspect de frottis : syndrome mononucléosique ou leucémie aiguë ? ⇒ Cellules polymorphes hyperbasophiles → mononucléose
+~ Frottis : mononucléose ou leucémie aiguë ?
+~ Cellules anormales du sang : syndrome mononucléosique ou leucémie aiguë ?
+
+@ edn-245-pigmentation
+= Signe d’insuffisance surrénale primaire ou corticotrope ? ⇒ Primaire : mélanodermie, hyperkaliémie ; corticotrope : pâleur, autres déficits
+~ Insuffisance surrénale : signe primaire ou corticotrope ?
+~ Surrénale ou hypophyse : d’où vient chaque signe ?
+
+@ edn-210-interstitium
+= Classez chaque PID : cause identifiée ou PID idiopathique ? ⇒ Fibrose pulmonaire idiopathique → idiopathique
+~ Pneumopathie interstitielle : cause connue ou idiopathique ?
+~ PID : trie-les selon que la cause est identifiée ou non.
+
+@ r61-fdr-alcool-ancien
+= Ancienne règle ou règle actuelle ? Range chaque énoncé sur l’alcool. ⇒ Ancien : courbe en J protectrice ; actuel : pas de dose bénéfique
+~ Alcool : idée dépassée ou recommandation actuelle ?
+~ Trie ces énoncés sur l’alcool : anciens ou actuels.
+
+@ r61-valv-protheses
+= Caractéristique d’une prothèse mécanique ou d’une bioprothèse ? ⇒ Mécanique : durable, AVK à vie ; bioprothèse : sans anticoagulation au long cours, dégénère
+~ Prothèse valvulaire : mécanique ou biologique ?
+~ À quelle valve appartient chaque trait : mécanique ou bioprothèse ?
+
+@ r61-ic2-oap-lesion
+= Range chaque élément : OAP cardiogénique ou lésionnel ? ⇒ Cardiogénique : pression capillaire haute, BNP élevé ; lésionnel : sepsis, BNP normal
+~ Œdème pulmonaire : cardiogénique ou lésionnel ?
+~ Que suggère chaque élément : OAP du cœur ou lésion pulmonaire ?
+
+@ r61-ic2-physio
+= Range chaque signe : insuffisance cardiaque gauche ou droite ? ⇒ Gauche : congestion pulmonaire ; droite : congestion systémique
+~ Cœur défaillant : signe gauche ou signe droit ?
+~ Trie ces signes : insuffisance cardiaque gauche ou droite.
+
+@ r61-artm-revasc
+= Revascularisation indiquée ou non ? ⇒ Indiquée : ischémie menaçante, claudication invalidante réfractaire ; non : AOMI asymptomatique
+~ Artériopathie des jambes : faut-il revasculariser ?
+~ AOMI : la revascularisation est-elle indiquée dans chaque cas ?
+
+@ r61-artm-diff
+= Claudication artérielle ou neurogène ? ⇒ Neurogène : paresthésies, soulagée penché ou assis, pouls présents
+~ Douleur à la marche : artères ou canal lombaire ?
+~ Que suggère chaque trait : claudication artérielle ou neurogène ?
+
+@ edn-240-03-v58
+= Signe neurogène ou neuroglucopénique ? ⇒ Neurogènes : tremblements, sueurs, palpitations, faim ; neuroglucopéniques : confusion, déficit
+~ Hypoglycémie : signe neurogène ou neuroglucopénique ?
+~ Glycémie basse : alerte neurogène ou souffrance du cerveau ?
+
+@ r61-opth-interstitiel
+= Signe de syndrome alvéolaire ou interstitiel ? ⇒ Alvéolaire : confluence, bronchogramme ; interstitiel : réticulations, micronodules, Kerley
+~ Radio du thorax : syndrome alvéolaire ou interstitiel ?
+~ À quel syndrome radiologique appartient chaque signe ?
+
+@ edn-238-02-v58
+= Classez chaque caractéristique : souffle fonctionnel ou organique ? ⇒ Fonctionnel : varie avec la position
+~ Souffle de l’enfant : innocent ou organique ?
+~ Le trait évoque-t-il un souffle fonctionnel ou organique ?
+
+@ r61-abve-types
+= Abord veineux périphérique ou central ? ⇒ PICC line : central
+~ Voie veineuse : périphérique ou centrale ?
+~ Trie ces cathéters : abord périphérique ou central.
+
+@ r61-ekg-esv
+= Range chaque aspect : extrasystole atriale ou ventriculaire ? ⇒ ESA : P prématurée, QRS fin ; ESV : QRS large
+~ Extrasystole : atriale ou ventriculaire ?
+~ ECG : à quelle extrasystole correspond chaque aspect ?
+
+@ r61-pnut-modalites
+= Activité d’intensité modérée ou élevée ? ⇒ Course à pied : élevée
+~ Sport et loisirs : intensité modérée ou élevée ?
+~ Trie ces activités physiques selon leur intensité.
+
+@ r61-mtev2-physio
+= Range ces facteurs : thrombophilie héréditaire ou acquise ? ⇒ Virchow : stase, lésion pariétale, hypercoagulabilité
+~ Thrombophilie : héréditaire ou acquise ?
+~ Trie ces facteurs de thrombose : héréditaires ou acquis.
+
+@ edn-225-embolie
+= Ischémie aiguë par embolie ou par thrombose ? ⇒ Embolie : FA, début très brutal, pouls controlatéraux présents ; thrombose : AOMI connue
+~ Jambe froide et douloureuse : embolie ou thrombose ?
+~ Ischémie aiguë : que suggère chaque élément, embolie ou thrombose ?
+
+@ edn-201-02-v58
+= Organe ou tissu transplanté ? ⇒ Cornée : tissu
+~ Greffe : organe ou tissu ?
+~ Trie ces greffons : organes ou tissus.
+
+@ r61-fer-absorption
+= Malabsorption du fer d’origine gastrique ou du grêle proximal ? ⇒ Estomac : achlorhydrie, gastrectomie ; grêle proximal : maladie cœliaque, bypass
+~ Fer mal absorbé : à cause de l’estomac ou du grêle ?
+~ Trie ces malabsorptions du fer : gastriques ou du grêle proximal.
+
+@ edn-235-dressler
+= Classez chaque caractéristique : péricardite précoce ou syndrome de Dressler ? ⇒ Premiers jours de l’infarctus → précoce
+~ Péricardite après infarctus : précoce ou Dressler ?
+~ À quelle péricardite post-infarctus appartient chaque trait ?
+
+@ edn-208-rapport
+= Classez chaque résultat : restriction parenchymateuse ou neuromusculaire ? ⇒ DLCO effondrée → parenchymateuse
+~ Syndrome restrictif : poumon ou muscles en cause ?
+~ Que suggère chaque résultat d’EFR : parenchyme ou neuromusculaire ?
+
+@ r61-thr-meca
+= Range chaque cause : thrombopénie centrale ou périphérique ? ⇒ Centrale : leucémie, aplasie ; périphérique : PTI, CIVD, hypersplénisme
+~ Plaquettes basses : origine centrale ou périphérique ?
+~ Trie ces causes de thrombopénie : centrales ou périphériques.
+
+@ r61-ircr-htp-ancien
+= Ancienne règle ou règle actuelle ? ⇒ PAPm > 20 mmHg → actuelle
+~ Hypertension pulmonaire : définition ancienne ou actuelle ?
+~ HTP : ce seuil est-il dépassé ou en vigueur ?
+
+@ r61-purp-myelo-ancien
+= PTI : ancienne règle ou règle actuelle ? ⇒ Actuel : pas de myélogramme systématique si tableau typique
+~ PTI et myélogramme : consigne ancienne ou actuelle ?
+~ Purpura thrombopénique immunologique : trie ces règles, anciennes ou actuelles.
+
+@ lot-227-04
+= Varices : primitives ou secondaires ? ⇒ Séquelle de TVP : secondaire
+~ Insuffisance veineuse : varices primitives ou secondaires ?
+~ Que suggère chaque élément : varices primitives ou secondaires ?
+
+@ edn-208-hypercapnie
+= Classez chaque mécanisme : donne-t-il une hypercapnie ? ⇒ Hypoventilation alvéolaire → hypercapnie
+~ Hypoxémie : la capnie monte-t-elle aussi ?
+~ Trie ces mécanismes respiratoires : avec ou sans hypercapnie.
+
+@ r61-pnut-effets-alimentation
+= Facteur alimentaire protecteur ou facteur de risque ? ⇒ Charcuterie : risque
+~ Alimentation : ce facteur protège-t-il ou nuit-il ?
+~ Trie ces éléments de l’assiette : protecteurs ou à risque.
+
+@ r61-hem-const-acq
+= Range chaque situation : déficit constitutionnel ou acquis ? ⇒ Constitutionnel : hémophilie, Willebrand ; acquis : AVK, insuffisance hépatique, CIVD
+~ Trouble de la coagulation : de naissance ou acquis ?
+~ Trie ces déficits de l’hémostase : constitutionnels ou acquis.
+
+@ edn-241-iode
+= Facteur favorisant un goitre ou un cancer de la thyroïde ? ⇒ Goitre : carence iodée, femme, grossesse, tabac ; cancer : irradiation cervicale, NEM2
+~ Thyroïde : ce facteur favorise-t-il le goitre ou le cancer ?
+~ Goitre ou cancer thyroïdien : que favorise chaque facteur ?
+
+@ r61-ekg-dsa-meca
+= Range chaque cause : dysfonction sinusale intrinsèque ou extrinsèque ? ⇒ Intrinsèque : dégénérative ; extrinsèque : médicaments, vagal
+~ Sinus défaillant : cause intrinsèque ou extrinsèque ?
+~ Trie ces causes de dysfonction sinusale : intrinsèques ou extrinsèques.
+
+@ r61-athr-particularites
+= Caractéristique d’une plaque stable ou instable ? ⇒ Chape fine : plaque instable
+~ Plaque d’athérome : stable ou instable ?
+~ Trie ces traits de la plaque : stabilité ou instabilité.
+
+@ r61-eos-tropique
+= Helminthose : contractée en France ou en zone tropicale ? ⇒ Anguillulose : zone tropicale
+~ Ver parasite : attrapé en France ou sous les tropiques ?
+~ Trie ces helminthoses : autochtones ou tropicales.
+
+@ edn-228-13-qc
+= Classe les trois phases de la cicatrisation d’un ulcère. ⇒ Détersion, bourgeonnement, épithélialisation
+~ Plaie chronique qui guérit : quelles phases, dans quel ordre ?
+~ Ulcère de jambe : ordonne les trois temps de la cicatrisation.
+
+@ r61-fer-c3-stad1
+= Carence martiale qui s’installe : ordre des anomalies ? ⇒ Ordre
+~ Manque de fer : quelle anomalie apparaît en premier, puis ensuite ?
+~ Ordonne l’installation biologique d’une carence en fer.
+
+@ lot-227-07
+= Classez les stades cliniques CEAP du moins au plus sévère. ⇒ C1, C2, C3, C4, C5, C6
+~ CEAP : range les signes veineux par sévérité croissante.
+~ Insuffisance veineuse : du stade le plus léger au plus grave ?
+
+@ r61-ekg-m3-tj1
+= Tachycardie jonctionnelle bien tolérée : remettre la réduction dans l’ordre ⇒ Ordre
+~ Crise de Bouveret bien supportée : que tenter d’abord, puis ensuite ?
+~ Ordonne la réduction d’une tachycardie jonctionnelle stable.
+
+@ edn-245-hydrocortisone
+= Classe les étapes du traitement d’une insuffisance surrénale aiguë. ⇒ Prélever cortisol et ACTH, hydrocortisone 100 mg, remplissage, traiter la cause
+~ Insuffisance surrénale aiguë : quels gestes, dans quel ordre ?
+~ Ordonne la prise en charge d’une crise surrénalienne.
+
+@ r61-adhy-prl-ordre
+= Classe les étapes devant une hyperprolactinémie. ⇒ Contrôle, βhCG et médicaments, TSH et créatinine, IRM
+~ Prolactine élevée : que vérifier d’abord, puis ensuite ?
+~ Ordonne le bilan d’une hyperprolactinémie.
+
+@ r61-abve-pose
+= Ordonnez les étapes de la pose d’une voie veineuse périphérique. ⇒ Hygiène des mains
+~ Poser un cathéter périphérique : quels gestes se suivent ?
+~ Perfusion au bras : ordonne les étapes de la pose.
+
+@ edn-223-ldl
+= Classe les étapes de la formation de la plaque d’athérome. ⇒ Entrée du LDL, oxydation, macrophages spumeux, strie lipidique, plaque fibrolipidique
+~ Du LDL à la plaque : quelles étapes se succèdent ?
+~ Ordonne la naissance d’une plaque d’athérome.
+
+@ r61-ulj-m3-cic1
+= Cicatrisation d’un ulcère : remettre les phases dans l’ordre ⇒ Ordre
+~ Ulcère qui guérit : quelle phase vient d’abord, puis lesquelles ?
+~ De la plaie sale à la peau refermée : ordonne la guérison.
+
+@ r61-ulj-n2-cic1
+= Cicatrisation d’un ulcère : remettez les phases dans l’ordre. ⇒ Ordre
+~ Comment se referme un ulcère, phase après phase ?
+~ Ordonne les phases de guérison d’un ulcère.
+
+@ r61-ulj-o3-cic1
+= Ulcère de jambe : ordre des étapes de cicatrisation de la plaie ⇒ Ordre
+~ Plaie de jambe : par quelles étapes passe-t-elle avant de guérir ?
+~ Ordonne la réparation d’un ulcère de jambe.
+
+@ r61-ekg-lecture
+= Ordonne la lecture systématique d’un ECG ⇒ Rythme, fréquence, axe, P, PR, QRS, ST-T, QT
+~ Lire un ECG : que regarder d’abord, puis ensuite ?
+~ Ordonne les étapes de lecture d’un électrocardiogramme.
+
+@ r61-dt-m3-nep2
+= Néphropathie diabétique : remettre l’évolution classique dans l’ordre ⇒ Ordre
+~ Rein et diabète : comment évolue l’atteinte ?
+~ Ordonne la progression de l’atteinte rénale du diabétique.
+
+@ r61-dt-o3-nep1
+= Néphropathie diabétique : remettre les stades dans l’ordre ⇒ Ordre
+~ Du rein hyperfiltrant à l’IRC : quels stades chez le diabétique ?
+~ Ordonne les stades du rein diabétique.
+
+@ edn-210-exposition
+= Classez les étapes de la stratégie diagnostique devant une PID. ⇒ Interrogatoire, scanner, biologie, LBA, DMD
+~ Pneumopathie interstitielle : quelle démarche, étape par étape ?
+~ Ordonne l’exploration d’une PID.
+
+@ edn-211-ebus
+= Classe les prélèvements du moins au plus invasif. ⇒ Peau ou glandes salivaires accessoires, fibroscopie avec biopsies bronchiques et LBA, EBUS, médiastinoscopie
+~ Sarcoïdose : quel prélèvement tenter d’abord, du plus simple au plus invasif ?
+~ Range les biopsies de sarcoïdose par invasivité croissante.
+
+@ r61-dnut-ttt
+= Classe les modes de renutrition du moins au plus invasif. ⇒ Conseils et enrichissement, compléments oraux, nutrition entérale, nutrition parentérale
+~ Renutrition : de la mesure la plus simple à la plus invasive ?
+~ Range les moyens de renutrition par invasivité croissante.
+
+@ r61-athr-a3-pcsk1
+= Polyathéromateux, LDL hors cible : ordonnez l’escalade hypolipémiante. ⇒ Ordre
+~ LDL trop haut malgré tout : quel traitement ajouter, puis lequel ?
+~ Ordonne l’intensification du traitement hypolipémiant.
+
+@ r61-bav-h3-atr1
+= BAV mal toléré : séquence thérapeutique à ordonner ⇒ Ordre
+~ Bloc auriculoventriculaire mal toléré : quel traitement, puis lequel ?
+~ Ordonne les traitements d’urgence d’un BAV symptomatique.
+
+@ r61-bav-s2-urg1
+= Bradycardie mal tolérée : ordonner la prise en charge. ⇒ Ordre
+~ Pouls très lent et malaise : quelles mesures successives ?
+~ Ordonne le traitement d’une bradycardie grave.
+
+@ r61-ekg-p-jon1
+= Maladie de Bouveret : ordonnez la réduction. ⇒ Manœuvre de Valsalva modifiée
+~ Tachycardie de Bouveret : que faire d’abord, puis ensuite ?
+~ Ordonne le traitement d’une crise de Bouveret.
+
+@ r61-dt-h3-hos1
+= Syndrome hyperosmolaire : ordonner le traitement ⇒ Ordre
+~ Coma hyperosmolaire : quel traitement d’abord, puis lesquels ?
+~ Ordonne la prise en charge d’un état hyperosmolaire diabétique.
+
+@ r61-ic-l-phy1
+= Insuffisance cardiaque : enchaînement ? ⇒ Baisse du débit cardiaque
+~ Cœur défaillant : quel cercle vicieux, étape par étape ?
+~ Ordonne la physiopathologie de l’insuffisance cardiaque.
+
+@ r61-an-erythropoiese
+= Ordonne les étapes de l’érythropoïèse. ⇒ Cellule souche, progéniteurs, érythroblastes, réticulocytes, hématies
+~ Fabrication des globules rouges : quelles étapes ?
+~ De la cellule souche à l’hématie : ordonne.
+
+@ r61-an-j3-ery1
+= Érythropoïèse : remettre les étapes dans l’ordre ⇒ Ordre
+~ Moelle osseuse : quelle cellule devient globule rouge, étape par étape ?
+~ Ordonne la maturation de la lignée rouge.
+
+@ r61-ekg-p-fv2
+= Fibrillation ventriculaire : ordonnez les gestes. ⇒ Appel et massage cardiaque
+~ Arrêt cardiaque en FV : quels gestes, dans quel ordre ?
+~ Ordonne la réanimation d’une fibrillation ventriculaire.
+
+@ r61-ekg-d3-peri1
+= Péricardite aiguë : stades ECG dans l’ordre ? ⇒ Ordre
+~ ECG de péricardite : quelle anomalie d’abord, puis lesquelles ?
+~ Ordonne l’évolution électrique d’une péricardite aiguë.
+
+@ r61-ekg-j3-peri1
+= Péricardite aiguë : remettre les stades ECG dans l’ordre ⇒ Ordre
+~ Péricardite : comment change l’ECG au fil des jours ?
+~ Ordonne les tracés successifs d’une péricardite.
+
+@ r61-ekg-n3-peri1
+= Classer les 4 stades ECG successifs de la péricardite ⇒ Ordre
+~ Du sus-décalage à la normalisation : ordonne l’ECG de péricardite.
+~ Péricardite : quels sont les quatre stades électriques ?
+
+@ r61-pid-b3-str1
+= PID : ordonner la démarche diagnostique initiale. ⇒ Ordre
+~ PID : quels examens d’abord, puis lesquels ?
+~ Ordonne les premiers pas du diagnostic d’une PID.
+
+@ r61-pid-i3-strat1
+= Pneumopathie interstitielle diffuse : ordonner la démarche initiale ⇒ Ordre
+~ Poumon interstitiel : quelle démarche au début ?
+~ Ordonne le bilan initial d’une pneumopathie interstitielle.
+
+@ edn-204-vague
+= Classe les phases mécaniques d’un effort de toux. ⇒ Inspiration, fermeture glottique, compression, ouverture et expulsion
+~ Tousser : quels mouvements se succèdent ?
+~ Ordonne la mécanique d’une toux.
+
+@ r61-toux-e3-ref1
+= Réflexe de toux : trajet de l’influx dans l’ordre ? ⇒ Ordre
+~ De l’irritation à la toux : quel trajet nerveux ?
+~ Ordonne le chemin du réflexe de toux.
+
+@ r61-adhy-n2-prl1
+= Hyperprolactinémie sous antipsychotique : ordonnez la démarche. ⇒ Ordre
+~ Prolactine haute sous neuroleptique : quelle démarche ?
+~ Ordonne la conduite face à une hyperprolactinémie médicamenteuse.
+
+@ r61-hta-w2-hap1
+= Hyperaldostéronisme primaire suspecté : ordonner la démarche. ⇒ Ordre
+~ Aldostérone trop haute : quels examens, dans quel ordre ?
+~ Ordonne le bilan d’un hyperaldostéronisme primaire.
+
+@ r61-hem-physio
+= Ordonne les étapes de l’hémostase ⇒ Temps vasculaire et plaquettaire, coagulation, fibrinolyse
+~ Vaisseau qui saigne : quelles étapes jusqu’au caillot dissous ?
+~ Ordonne la réponse à une brèche vasculaire.
+
+@ r61-hem-w2-eta1
+= Ordonner les étapes de l’hémostase. ⇒ Ordre
+~ Hémostase : que se passe-t-il d’abord, puis ensuite ?
+~ De la vasoconstriction à la fibrinolyse : ordonne.
+
+@ r61-mtev-w2-htp1
+= Dyspnée persistante après une EP : ordonner le dépistage d’HTP-TEC. ⇒ Ordre
+~ Essoufflé des mois après une embolie : quels examens successifs ?
+~ Ordonne la recherche d’une HTP post-embolique.
+
+@ edn-211-macrophages
+= Classe les étapes de la formation du granulome sarcoïdien. ⇒ Antigène persistant, présentation aux lymphocytes CD4 Th1, cytokines (IFN-γ, TNF-α), différenciation des macrophages en cellules épithélioïdes
+~ Granulome de sarcoïdose : comment se forme-t-il ?
+~ Ordonne la réaction immunitaire de la sarcoïdose.
+
+@ r61-dt-r2-nep1
+= Ordonner les stades évolutifs de la néphropathie diabétique. ⇒ Ordre
+~ Atteinte rénale du diabète : quel stade d’abord, puis lesquels ?
+~ Range les stades du rein diabétique, du plus précoce au plus tardif.
+
+@ r61-athr-formation
+= Ordonnez les étapes de la formation de la plaque d’athérome. ⇒ Dysfonction endothéliale, LDL oxydées, cellules spumeuses, chape
+~ Athérome : par quelles étapes se construit la plaque ?
+~ De l’endothélium lésé à la plaque : ordonne.
+
+@ r61-an-u2-ery1
+= Ordonner les étapes de l’érythropoïèse. ⇒ Ordre
+~ Du progéniteur à l’hématie : quelles cellules se suivent ?
+~ Ordonne les cellules de la lignée érythroïde.
+
+@ edn-245-androgenes
+= Classe les étapes physiopathologiques du déficit en 21-hydroxylase. ⇒ Défaut de cortisol, hausse de l’ACTH, hyperplasie, excès d’androgènes
+~ Bloc en 21-hydroxylase : que se passe-t-il, étape par étape ?
+~ Ordonne la physiopathologie de l’hyperplasie congénitale des surrénales.
+
+@ r61-bioth-autogreffe
+= Ordonnez les étapes d’une autogreffe de cellules souches. ⇒ Mobilisation, recueil, chimiothérapie intensive, réinjection
+~ Autogreffe : quelles étapes se succèdent ?
+~ Ordonne une greffe autologue de cellules souches.
+
+@ r61-toux-l-ref1
+= Réflexe de toux : trajet ? ⇒ Récepteurs de l’épithélium
+~ Tousser par réflexe : par où passe le message ?
+~ De la muqueuse au muscle : ordonne le réflexe de toux.
+
+@ r61-peric-n-ecg1
+= Péricardite : ordre des stades ECG de Holzmann ⇒ Ordre
+~ Holzmann : quels stades électriques, dans quel ordre ?
+~ Ordonne les quatre stades de Holzmann.
+
+@ r61-hta-n-dem1
+= Hyperaldostéronisme : ordre de la démarche ⇒ Ordre
+~ Aldostérone suspecte : que faire d’abord, puis ensuite ?
+~ Ordonne l’exploration d’une HTA avec hyperaldostéronisme.
+
+@ r61-athr-l-pla1
+= Athérogenèse : étapes ? ⇒ Dysfonction endothéliale
+~ Artère qui s’encrasse : quelles étapes ?
+~ Ordonne le développement de l’athérome.
+
+@ r61-dt-r-dt1
+= Diabète de type 1 : ordonner l’histoire naturelle ⇒ Ordonner
+~ Diabète auto-immun : que se passe-t-il avant l’hyperglycémie ?
+~ Du terrain génétique au diabète : ordonne le type 1.
+
+@ r61-isur-a-phy1
+= Déficit en 21-hydroxylase : séquence physiopathologique ? ⇒ Défaut de synthèse du cortisol
+~ Hyperplasie congénitale des surrénales : quel enchaînement ?
+~ Du cortisol manquant aux androgènes : ordonne.
+
+@ r61-ekg-m-per1
+= Péricardite : ordonner les stades ECG ⇒ Ordonner
+~ Péricardite : quel aspect électrique d’abord, puis lesquels ?
+~ Du segment ST à l’onde T : ordonne la péricardite.
+
+@ r61-fa-ordre
+= Ordonne la stratégie de prise en charge d’une FA. ⇒ Tolérance → facteurs déclenchants → anticoagulation selon le score → fréquence ou rythme
+~ FA découverte : que faire d’abord, puis ensuite ?
+~ Ordonne la prise en charge d’une fibrillation atriale.
+
+@ r61-pnut-e3-frein1
+= Modèle de Prochaska : stades du changement dans l’ordre ? ⇒ Ordre
+~ Changer d’alimentation : quels stades selon Prochaska ?
+~ Ordonne la motivation d’un patient selon Prochaska.
+
+@ r61-hypog-sources
+= Quantité de glucides rapides pour resucrer un adulte conscient (g) ? ⇒ 15 g
+~ Hypoglycémie, patient conscient : combien de grammes de sucre donner ?
+~ Resucrage oral de l’adulte : quelle quantité de glucides rapides (g) ?
+~ Combien de grammes de glucides pour corriger une hypoglycémie modérée ?
+
+@ r61-thr-def
+= Seuil de plaquettes définissant la thrombopénie ? ⇒ 150 G/L
+~ En dessous de combien de plaquettes parle-t-on de thrombopénie ?
+~ Thrombopénie : quel seuil, en G/L ?
+~ Taux de plaquettes minimal normal, en G/L ?
+
+@ edn-225-diametre
+= Diamètre définissant un anévrisme de l’aorte abdominale (mm) ? ⇒ 30 mm
+~ Aorte abdominale : à partir de combien de millimètres parle-t-on d’anévrisme ?
+~ Anévrisme de l’aorte abdominale : quel diamètre seuil (mm) ?
+~ Quel diamètre aortique abdominal est anévrismal, en mm ?
+
+@ edn-208-hypoxemie
+= Seuil de PaO2 de repos définissant l’insuffisance respiratoire chronique, en mmHg ? ⇒ 70
+~ Insuffisance respiratoire chronique : en dessous de quelle PaO2 au repos ?
+~ Quelle PaO2 de repos, en mmHg, définit l’IRC respiratoire ?
+~ Gaz du sang stables : PaO2 seuil de l’insuffisance respiratoire chronique ?
+
+@ edn-218-01-v58
+= Seuil définissant une éosinophilie sanguine (G/L) ? ⇒ 0.5
+~ Éosinophiles : à partir de combien de G/L parle-t-on d’éosinophilie ?
+~ Éosinophilie : quel seuil à la numération (G/L) ?
+~ NFS : taux d’éosinophiles anormalement élevé, en G/L ?
+
+@ r61-ekg-hvg
+= Seuil de l’indice de Sokolow-Lyon d’hypertrophie ventriculaire gauche ? ⇒ 35 mm
+~ ECG : à partir de quel Sokolow parle-t-on d’HVG ?
+~ Hypertrophie ventriculaire gauche : quel indice de Sokolow (mm) ?
+~ Sokolow-Lyon : combien de millimètres pour une HVG ?
+
+@ edn-208-pression
+= Seuil de pression artérielle pulmonaire moyenne définissant l’HTP (ESC 2022), en mmHg ? ⇒ 20
+~ HTP : au-dessus de quelle pression pulmonaire moyenne (mmHg) ?
+~ ESC 2022 : PAPm seuil de l’hypertension pulmonaire ?
+~ Cathétérisme droit : à partir de quelle PAPm parler d’HTP ?
+
+@ edn-225-endoprothese
+= Diamètre d’indication opératoire d’un anévrisme aortique chez l’homme (mm) ? ⇒ 55 mm
+~ Homme avec anévrisme aortique : opérer à partir de quel diamètre (mm) ?
+~ AAA de l’homme : quel diamètre fait opérer ?
+~ À partir de combien de mm opérer un anévrisme aortique masculin ?
+
+@ r61-fdr-prevalence
+= Prévalence de l’HTA chez l’adulte en France ? ⇒ Environ 30 %
+~ HTA : quelle proportion des adultes en France ?
+~ Combien d’adultes français sur cent sont hypertendus ?
+~ France : pourcentage d’adultes atteints d’hypertension ?
+
+@ r61-ekg-qt
+= Seuil de QTc pathologique chez l’homme ? ⇒ 440 ms
+~ Homme : au-dessus de quel QTc est-ce anormal (ms) ?
+~ QT corrigé masculin : quelle limite supérieure ?
+~ ECG d’un homme : à partir de combien de ms le QTc est-il long ?
+
+@ r61-mtev-duree
+= Durée minimale d’anticoagulation d’une EP ou TVP proximale ? ⇒ 3 mois
+~ Embolie pulmonaire : combien de mois d’anticoagulant au minimum ?
+~ Phlébite proximale : durée minimale du traitement (mois) ?
+~ Thrombose proximale ou EP : pendant combien de mois au moins anticoaguler ?
+
+@ r61-fdr-ap-dose
+= Durée hebdomadaire d’activité d’intensité modérée recommandée chez l’adulte ? ⇒ 150 à 300 minutes par semaine
+~ Adulte : combien de minutes d’activité modérée par semaine ?
+~ Activité physique modérée : quelle fourchette hebdomadaire conseiller ?
+~ Combien de minutes de marche rapide par semaine recommander ?

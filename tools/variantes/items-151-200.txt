@@ -28184,3 +28184,1309 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Vrai ou faux sur Santé publique France et les centres nationaux de référence ? ⇒ Les CNR sont désignés sur proposition de Santé publique France
 ~ Agences et laboratoires de veille sanitaire : vrai ou faux ?
 ~ Santé publique France et CNR, les rôles : vrai ou faux ?
+
+@ r61-radp-u2-uni1
+= Associer chaque unité à la grandeur mesurée. ⇒ Appariement
+~ Rayonnements : que mesure chaque unité ?
+~ Unités de radioprotection : relie chacune à sa grandeur.
+
+@ r61-epan-g3-ag1
+= Liquide articulaire et orientation : appariez. ⇒ Appariement
+~ Ponction d’un genou : que signifie chaque résultat ?
+~ Relie chaque liquide articulaire à ce qu’il évoque.
+
+@ r61-exan-l3-ori1
+= Associer chaque exanthème fébrile de l’enfant à son élément clé ⇒ Appariement
+~ Éruption fébrile de l’enfant : quel élément clé pour chaque maladie ?
+~ Relie chaque maladie éruptive à ce qui l’identifie.
+
+@ r61-exan-recap
+= Associe chaque signe évocateur à la maladie éruptive. ⇒ Köplik : rougeole ; joues souffletées : parvovirus ; éruption à la défervescence : HHV-6 ; langue framboisée et angine : scarlatine
+~ Quel signe pour quelle maladie éruptive ?
+~ Enfant fébrile et boutons : relie chaque indice à la maladie.
+
+@ lot-177-26
+= Associe chaque mycose superficielle au traitement adapté. ⇒ Onychomycose à dermatophyte : terbinafine ; muguet : amphotéricine B locale ; pityriasis versicolor : azolé local
+~ Mycoses de la peau : quel traitement pour chacune ?
+~ Relie chaque champignon superficiel à son antifongique.
+
+@ r61-ainf-o3-af1
+= Associer chaque antifongique à son indication ou sa précaution ⇒ Appariement
+~ Antifongiques : quelle place pour chacun ?
+~ Relie chaque situation à l’antifongique concerné.
+
+@ r61-epan-d3-liq1
+= Liquide articulaire et cause : appariez. ⇒ Appariement
+~ Ponction articulaire : quelle cause pour quel liquide ?
+~ Relie chaque liquide de ponction à la maladie évoquée.
+
+@ r61-hep-m3-ext1
+= Associer chaque hépatite chronique à sa manifestation extrahépatique ⇒ Appariement
+~ Hépatites chroniques : quelle atteinte hors du foie pour chacune ?
+~ Relie chaque virus à son signe extrahépatique.
+
+@ r61-hep-o3-ext1
+= Associer chaque manifestation extrahépatique à son virus ⇒ Appariement
+~ Signes hors du foie : quel virus derrière chacun ?
+~ Relie chaque atteinte extrahépatique au virus en cause.
+
+@ r61-ainf-m3-av1
+= Associer chaque virus à son antiviral ⇒ Appariement
+~ Antiviraux : quelle molécule contre chaque virus ?
+~ Relie chaque virus au médicament qui le combat.
+
+@ r61-ainf-o3-av1
+= Relier chaque infection virale au traitement antiviral de référence ⇒ Appariement
+~ Infections virales : quel antiviral pour chacune ?
+~ Relie chaque maladie virale à son médicament.
+
+@ r61-pdig-clinique
+= Associez chaque parasitose à sa manifestation typique. ⇒ Oxyurose → prurit anal vespéral
+~ Parasites digestifs : quel signe pour chacun ?
+~ Relie chaque ver ou protozoaire à sa manifestation.
+
+@ r61-herp-transmission
+= Associe chaque situation au mode de transmission. ⇒ HSV : contact cutanéomuqueux ; varicelle : aérienne et vésicules ; zona : contact avec les vésicules
+~ Herpès et varicelle : comment se transmet chaque infection ?
+~ Relie chaque herpèsvirose à sa voie de contagion.
+
+@ r61-epan-d3-rec1
+= Tableau d’arthrite récente et cause : appariez. ⇒ Appariement
+~ Articulation gonflée depuis peu : quelle cause pour chaque contexte ?
+~ Relie chaque arthrite aiguë à son diagnostic.
+
+@ r61-ist-i3-vag1
+= Associer chaque infection génitale basse à son signe ⇒ Appariement
+~ Infections génitales : quel indice pour chacune ?
+~ Relie chaque infection vaginale ou cervicale à son signe.
+
+@ r61-ist-n2-leu1
+= Aspect des leucorrhées et cause : appariez. ⇒ Appariement
+~ Pertes vaginales : quel germe pour quel aspect ?
+~ Relie chaque type de leucorrhées à l’infection.
+
+@ r61-tbc-d3-rx1
+= Image radiographique et forme de tuberculose : appariez. ⇒ Appariement
+~ Tuberculose à la radio : quelle forme pour chaque image ?
+~ Relie chaque cliché thoracique à la forme de tuberculose.
+
+@ r61-allg-o3-ali1
+= Associer chaque allergène alimentaire à sa particularité ⇒ Appariement
+~ Allergies alimentaires : quel aliment ou repère pour chaque indice ?
+~ Relie chaque particularité à l’allergène alimentaire.
+
+@ r61-allg-z2-age1
+= Associer chaque âge à son allergène alimentaire principal. ⇒ Appariement
+~ Quel aliment en cause à chaque âge ?
+~ Allergie alimentaire : relie chaque patient à son allergène.
+
+@ r61-sep3-c3-foy1
+= Signe d’orientation et site infectieux : appariez. ⇒ Appariement
+~ Sepsis : quel foyer derrière chaque signe ?
+~ Relie chaque indice clinique à la porte d’entrée du sepsis.
+
+@ r61-sep3-r2-sit1
+= Associer le signe d’orientation au site infectieux probable. ⇒ Appariement
+~ D’où part l’infection selon chaque signe ?
+~ Fièvre et sepsis : relie chaque signe à l’organe infecté.
+
+@ lot-177-27
+= Associe chaque parasitose à son traitement. ⇒ Gale : ivermectine ; oxyurose : flubendazole ; bilharziose : praziquantel ; giardiose : métronidazole
+~ Parasites : quel médicament pour chacun ?
+~ Relie chaque maladie parasitaire au traitement qui la guérit.
+
+@ r61-tbc-h3-tox1
+= Associer chaque antituberculeux à sa toxicité ⇒ Appariement
+~ Quadrithérapie antituberculeuse : que surveiller avec chaque molécule ?
+~ Relie chaque antituberculeux à son risque.
+
+@ r61-tbc-m3-atb1
+= Associer chaque antituberculeux à son effet indésirable ⇒ Appariement
+~ Antituberculeux : quel effet indésirable pour chacun ?
+~ Tuberculose : relie chaque médicament à son effet gênant.
+
+@ r61-tbc-o3-atb1
+= Tuberculose traitée : relier chaque molécule à sa toxicité à surveiller ⇒ Appariement
+~ Sous antituberculeux : quelle molécule derrière quelle toxicité ?
+~ Éthambutol, isoniazide, rifampicine, pyrazinamide : à chacun son effet.
+
+@ r61-ist-basse-causes
+= Associe chaque leucorrhée à sa cause ⇒ Spumeuses verdâtres : Trichomonas
+~ Quelle cause pour chaque type de pertes vaginales ?
+~ Relie chaque aspect de leucorrhées à son agent.
+
+@ r61-ist-causes
+= Associe chaque présentation aux agents en cause ⇒ Urétrite : gonocoque, Chlamydia
+~ IST : quel germe derrière chaque lésion ?
+~ Relie chaque signe génital à l’agent responsable.
+
+@ r61-ist-w2-igb1
+= Associer chaque infection génitale basse à sa cause. ⇒ Appariement
+~ Vaginose, candidose, trichomonose, cervicite : quel germe ?
+~ Relie chaque infection génitale basse à son germe.
+
+@ r61-voy-d3-fie1
+= Maladie d’importation et incubation : appariez. ⇒ Appariement
+~ Fièvre au retour : quelle incubation pour chaque maladie ?
+~ Relie chaque maladie du voyageur à son délai.
+
+@ lot-181-03
+= Associez chaque notion à sa définition. ⇒ Vigilance → surveillance des effets indésirables d’un produit
+~ Veille, vigilance, alerte : que veut dire chaque mot ?
+~ Sécurité sanitaire : relie chaque terme à son sens.
+
+@ r61-men2-germes-clin
+= Associe chaque contexte au germe de méningite purulente évoqué. ⇒ Pneumocoque, méningocoque, Listeria, Haemophilus
+~ Méningite purulente : quel germe selon le contexte ?
+~ Relie chaque indice clinique au germe de la méningite.
+
+@ lot-155-28
+= Associe chaque forme d’impétigo à sa présentation. ⇒ Croûteux : croûtes mélicériques péri-orificielles ; bulleux : bulles flasques ; ecthyma : ulcéré
+~ Impétigo : quel aspect pour chaque forme ?
+~ Relie chaque lésion croûteuse ou bulleuse à sa forme d’impétigo.
+
+@ lot-177-03
+= Associe chaque molécule à sa classe. ⇒ Amoxicilline bêta-lactamine, gentamicine aminoside, ciprofloxacine fluoroquinolone, vancomycine glycopeptide
+~ Antibiotiques : à quelle famille appartient chacun ?
+~ Relie chaque antibiotique à sa classe.
+
+@ edn-196-das28
+= Associe chaque valeur de DAS28 au niveau d’activité. ⇒ < 2,6 : rémission ; ≤ 3,2 : faible ; 3,2-5,1 : modérée ; > 5,1 : forte
+~ Polyarthrite : quelle activité pour chaque DAS28 ?
+~ Relie chaque score DAS28 à son niveau.
+
+@ r61-infl-m3-mar1
+= Associer chaque marqueur à sa caractéristique ⇒ Appariement
+~ CRP, VS, procalcitonine, électrophorèse : quel trait pour chacun ?
+~ Relie chaque marqueur de l’inflammation à son profil.
+
+@ r61-infl-o3-mrq1
+= Associer chaque marqueur inflammatoire à sa cinétique ou son intérêt ⇒ Appariement
+~ Marqueurs de l’inflammation : cinétique ou intérêt de chacun ?
+~ Relie chaque examen inflammatoire à ce qu’il apporte.
+
+@ r61-radp-d3-lim1
+= Population et limite de dose efficace annuelle : appariez. ⇒ Appariement
+~ Radioprotection : quelle limite annuelle pour chaque population ?
+~ Public, travailleur, patient : à chacun sa dose limite.
+
+@ r61-radp-j3-pr1
+= Associer chaque principe à sa mise en œuvre ⇒ Appariement
+~ Radioprotection : comment s’applique chaque principe ?
+~ Relie justification, optimisation et limitation à leur outil.
+
+@ r61-radp-u2-pri1
+= Associer chaque principe de radioprotection à sa définition. ⇒ Appariement
+~ Que signifie chaque principe de radioprotection ?
+~ Justification, optimisation, limitation : à chacun son sens.
+
+@ r61-iu-d3-2e1
+= Situation d’infection urinaire et examen : appariez. ⇒ Appariement
+~ Infection urinaire : quel examen dans chaque cas ?
+~ Relie chaque infection urinaire au bilan demandé.
+
+@ r61-grip-o3-ddx1
+= Associer chaque contexte de syndrome pseudo-grippal au diagnostic à évoquer ⇒ Appariement
+~ Fausse grippe : quelle maladie selon le contexte ?
+~ Relie chaque syndrome grippal au diagnostic à ne pas manquer.
+
+@ r61-zoo-toxo-id-fe
+= Associez chaque situation de toxoplasmose à l’élément diagnostique clé. ⇒ Abcès cérébral VIH → IRM en cocarde
+~ Toxoplasmose : quel examen dans chaque situation ?
+~ Relie chaque patient exposé au toxoplasme à son test clé.
+
+@ r61-voy-parasitoses-dx
+= Associez chaque parasitose intestinale à son tableau évocateur. ⇒ Giardiase → diarrhée chronique, ballonnements, malabsorption
+~ Parasitoses intestinales : quel tableau pour chacune ?
+~ Relie chaque parasite intestinal à son signe évocateur.
+
+@ r61-voy-fragiles
+= Associez chaque voyageur fragile à la précaution principale. ⇒ Femme enceinte → pas de vaccin vivant
+~ Voyage et terrain fragile : quelle précaution pour chacun ?
+~ Relie chaque voyageur à risque au conseil principal.
+
+@ edn-191-02-v58
+= Associe chaque infection fongique à son principal facteur de risque. ⇒ Aspergillose : neutropénie profonde prolongée ; candidose invasive : cathéter central ; pneumocystose : lymphopénie CD4
+~ Infections fongiques graves : quel terrain pour chacune ?
+~ Relie chaque mycose invasive à son facteur de risque.
+
+@ r61-sep3-p3-ger1
+= Purpura fulminans : relier chaque situation au germe ou à la mesure ⇒ Appariement
+~ Purpura fulminans : quel germe ou quelle mesure ?
+~ Relie chaque contexte de purpura fulminans à sa réponse.
+
+@ edn-197-uveite
+= Associe chaque atteinte extra-articulaire à son organe. ⇒ Œil : uvéite antérieure aiguë ; peau : psoriasis ; intestin : MICI ; cœur : insuffisance aortique, BAV
+~ Spondyloarthrite : que touche-t-elle hors des articulations ?
+~ Relie chaque organe à son atteinte dans la spondyloarthrite.
+
+@ r61-spa-d3-ext1
+= Atteinte extra-articulaire de spondyloarthrite et organe : appariez. ⇒ Appariement
+~ Spondyloarthrite : quelle maladie pour chaque organe ?
+~ Relie œil, peau, intestin et cœur à leur atteinte.
+
+@ r61-spa-n3-ext1
+= Associer chaque manifestation extra-articulaire de spondyloarthrite à son organe ⇒ Appariement
+~ Signes hors articulations : que révèlent-ils dans la spondyloarthrite ?
+~ Relie chaque signe associé à la spondyloarthrite à sa cause.
+
+@ r61-pdig-x2-tae1
+= Associer chaque parasite à son aspect macroscopique. ⇒ Appariement
+~ Vers dans les selles : à quoi ressemble chacun ?
+~ Relie chaque ver intestinal à son aspect.
+
+@ r61-vasc-types
+= Associez chaque vascularite à la taille des vaisseaux atteints. ⇒ Artérite à cellules géantes → gros vaisseaux
+~ Vascularites : quel calibre de vaisseau pour chacune ?
+~ Relie chaque vascularite aux vaisseaux qu’elle atteint.
+
+@ r61-ainf-f3-cla1
+= Classe d’antibiotique et cible bactérienne : appariez. ⇒ Appariement
+~ Où agit chaque antibiotique dans la bactérie ?
+~ Relie chaque antibiotique à la structure qu’il attaque.
+
+@ r61-ainf-l3-cls1
+= Associer chaque classe d’antibiotiques à sa cible ⇒ Appariement
+~ Antibiotiques : quelle cible pour chaque famille ?
+~ Relie chaque classe à son point d’action bactérien.
+
+@ r61-ainf-o3-cls1
+= Associer chaque classe d’antibiotique à sa cible ⇒ Appariement
+~ Amoxicilline, ciprofloxacine, cotrimoxazole, clarithromycine : que bloque chacune ?
+~ Relie chaque antibiotique à son mécanisme.
+
+@ r61-ainf-r2-cls1
+= Associer chaque molécule à sa classe d’antibiotiques. ⇒ Appariement
+~ De quelle famille vient chaque antibiotique ?
+~ Relie chaque antibactérien à sa classe.
+
+@ r61-fimd-deficit
+= Associe chaque type de déficit immunitaire aux agents typiques. ⇒ Neutropénie : bacilles Gram négatif et Aspergillus ; asplénie : bactéries encapsulées ; déficit T : intracellulaires
+~ Immunodéprimé : quel germe selon le déficit ?
+~ Relie chaque déficit immunitaire à ses infections.
+
+@ r61-pdig-j3-trans1
+= Parasites digestifs : relier chacun à sa voie de contamination ⇒ Appariement
+~ Comment attrape-t-on chaque parasite digestif ?
+~ Relie chaque ver à son mode de contamination.
+
+@ r61-pdig-w2-tra1
+= Associer chaque parasite à son mode de transmission. ⇒ Appariement
+~ Anguillule, ténia, giardia : quelle contamination pour chacun ?
+~ Parasites intestinaux : relie chacun à sa source.
+
+@ r61-ioa-meca
+= Associe chaque situation à son mode de contamination. ⇒ Hématogène, inoculation, contiguïté
+~ Infection d’os ou d’articulation : comment arrive le germe ?
+~ Relie chaque infection ostéoarticulaire à sa voie d’entrée.
+
+@ lot-177-08
+= Associe chaque C3G injectable à sa caractéristique. ⇒ Ceftriaxone : 1 fois par jour, méningite ; céfotaxime : 3 fois par jour ; ceftazidime : Pseudomonas
+~ C3G injectables : qu’est-ce qui distingue chacune ?
+~ Relie chaque céphalosporine injectable à son atout.
+
+@ r61-exan-c-or1
+= Exanthème fébrile et signe d’orientation : appariez. ⇒ Appariement
+~ Fièvre et éruption : quel signe oriente vers chaque maladie ?
+~ Relie rubéole, rougeole, Kawasaki et scarlatine à leur signe.
+
+@ lot-155-21
+= Associe chaque lésion à sa définition. ⇒ Furoncle : folliculite profonde nécrosante ; anthrax : agglomérat de furoncles ; folliculite : superficielle
+~ Follicule infecté : que désigne chaque terme ?
+~ Folliculite, furoncle, anthrax : quelle différence ?
+
+@ r61-herp-q2-gen1
+= Ulcération génitale et cause : appariez. ⇒ Appariement
+~ Ulcération génitale : quelle cause pour quel aspect ?
+~ Relie chaque lésion génitale à son infection.
+
+@ r61-hep-f3-ext1
+= Virus hépatique et atteinte rénale : appariez. ⇒ Appariement
+~ Virus des hépatites : quelle atteinte associée pour chacun ?
+~ Relie chaque hépatite à sa manifestation hors du foie.
+
+@ r61-vihi-cycle
+= Associe chaque étape du cycle du VIH à la classe qui la bloque. ⇒ Transcription inverse : INTI, INNTI ; intégration : anti-intégrase ; maturation : antiprotéase
+~ VIH : quel antirétroviral bloque chaque étape ?
+~ Relie chaque étape du cycle viral à sa classe.
+
+@ r61-ainf-q2-av1
+= Virus et antiviral : appariez. ⇒ Appariement
+~ Quel médicament contre quel virus ?
+~ Herpès, grippe, CMV, hépatite C : quel traitement pour chacun ?
+
+@ r61-palu-w2-sur1
+= Associer chaque jour de surveillance au contrôle attendu. ⇒ Appariement
+~ Paludisme traité : que contrôler à J3, J7 et J28 ?
+~ Relie chaque contrôle du paludisme au résultat attendu.
+
+@ r61-sep3-u2-src1
+= Associer chaque foyer à son geste de contrôle de la source. ⇒ Appariement
+~ Sepsis : quel geste pour chaque foyer ?
+~ Relie chaque source d’infection à son traitement local.
+
+@ r61-tbc-u2-rx1
+= Associer chaque image radiographique à sa forme de tuberculose. ⇒ Appariement
+~ Radio de tuberculose : quelle forme pour quelle image ?
+~ Caverne, micronodules, adénopathie : à quelle tuberculose penser ?
+
+@ r61-allg-f3-lait1
+= Forme d’allergie au lait de vache et caractéristique : appariez. ⇒ Appariement
+~ Lait de vache : quelle réaction derrière chaque tableau ?
+~ Relie chaque forme d’allergie au lait à ses signes.
+
+@ r61-sep3-site
+= Associe chaque signe à son site infectieux probable ⇒ Appariement signes et site infectieux
+~ Fièvre grave : quel organe infecté derrière chaque signe ?
+~ Relie chaque signe local au foyer du sepsis.
+
+@ r61-gale-n3-les1
+= Associer chaque lésion spécifique de gale à sa topographie typique ⇒ Appariement
+~ Gale : où chercher chaque lésion ?
+~ Relie chaque lésion de gale à la zone du corps.
+
+@ r61-fpro-m3-cli1
+= Associer chaque signe d’une fièvre prolongée à l’orientation ⇒ Appariement
+~ Fièvre qui dure : que suggère chaque signe ?
+~ Relie chaque signe d’une fièvre au long cours à sa cause.
+
+@ r61-fpro-o3-cli1
+= Associer chaque signe clinique à l’étiologie de fièvre prolongée évoquée ⇒ Appariement
+~ Fièvre prolongée : quelle maladie derrière chaque indice ?
+~ Souffle, éruption, artère temporale, ganglions : quelle fièvre pour chacun ?
+
+@ r61-voy-parasitoses-prev
+= Associez chaque mesure préventive au parasite qu’elle évite. ⇒ Ne pas se baigner en eau douce → schistosomes
+~ Voyage : quel parasite évite chaque précaution ?
+~ Relie chaque geste de prévention au parasite visé.
+
+@ r61-voy-y2-prv1
+= Associer chaque conseil au risque prévenu. ⇒ Appariement
+~ Conseils au voyageur : quelle maladie prévient chacun ?
+~ Relie chaque habitude de voyage à l’infection évitée.
+
+@ r61-vasc-n3-dd1
+= Associer chaque tableau à son diagnostic différentiel de vascularite ⇒ Appariement
+~ Fausses vascularites : quel diagnostic pour chaque tableau ?
+~ Relie chaque tableau vasculaire à la maladie en cause.
+
+@ r61-eaux-d3-pop1
+= Population à risque et aliment à éviter : appariez. ⇒ Appariement
+~ Aliments interdits : lequel pour chaque personne fragile ?
+~ Relie chaque personne à l’aliment déconseillé.
+
+@ r61-icut-n3-fol1
+= Associer chaque folliculite à son contexte ⇒ Appariement
+~ Folliculites : quel germe ou quel nom selon le contexte ?
+~ Relie chaque atteinte du follicule à ce qui l’explique.
+
+@ r61-voy-dermatoses
+= Associez chaque dermatose d’importation à son aspect typique. ⇒ Larva migrans → sillon serpigineux prurigineux
+~ Peau au retour de voyage : quel aspect pour quelle maladie ?
+~ Relie chaque dermatose tropicale à sa lésion.
+
+@ lot-177-24
+= Associe chaque résistance à son mécanisme. ⇒ BLSE : enzyme ; SARM : PLP modifiée ; perte de porine : imperméabilité ; pompe : efflux
+~ Résistance aux antibiotiques : quel mécanisme pour chacune ?
+~ Relie chaque bactérie ou système résistant à son mode d’action.
+
+@ r61-icut-l-pan1
+= Stade du panaris et traitement : appariez. ⇒ Appariement
+~ Panaris : que faire à chaque stade ?
+~ Relie chaque stade de panaris à sa prise en charge.
+
+@ r61-mai-g3-anti1
+= Anticorps et maladie auto-immune : appariez. ⇒ Appariement
+~ Auto-anticorps : quelle maladie pour chacun ?
+~ Relie chaque anticorps à sa connectivite.
+
+@ r61-zoo-l-zoo1
+= Zoonose et type d’agent : appariez. ⇒ Appariement
+~ Zoonoses : quel type de microbe pour chacune ?
+~ Bactérie, virus ou champignon : relie chaque zoonose à son agent.
+
+@ r61-gale-atypiques
+= Associez chaque forme atypique à sa présentation. ⇒ Gale hyperkératosique → croûtes épaisses, prurit modéré
+~ Gale et poux : quel aspect pour chaque forme inhabituelle ?
+~ Relie chaque ectoparasitose atypique à ses lésions.
+
+@ r61-gale-l-aty1
+= Forme et caractéristique : appariez. ⇒ Appariement
+~ Formes de gale et phtiriase : quel trait pour chacune ?
+~ Relie chaque variante à sa particularité cutanée.
+
+@ r61-fimd-d3-esc1
+= Situation de neutropénie fébrile et antibiotique ajouté : appariez. ⇒ Appariement
+~ Neutropénie fébrile : quel anti-infectieux ajouter dans chaque cas ?
+~ Relie chaque situation d’aplasie fébrile au traitement complémentaire.
+
+@ r61-fimd-u2-atb1
+= Neutropénie fébrile : associer chaque situation à l’antibiotique ajouté. ⇒ Appariement
+~ Fièvre et aplasie : quel antibiotique selon la situation ?
+~ Relie chaque neutropénique fébrile à son antibiotique.
+
+@ r61-ist-e3-uret1
+= Type d’urétrite et clinique : appariez. ⇒ Appariement
+~ Urétrites : quel germe pour quel profil ?
+~ Relie chaque écoulement ou résistance à la bactérie.
+
+@ r61-radp-s2-eff1
+= Associer chaque type d’effet des rayonnements à sa caractéristique. ⇒ Appariement
+~ Effets des rayons : quel trait pour chacun ?
+~ Déterministe ou stochastique : que caractérise chaque effet ?
+
+@ r61-ist-extra
+= Associe chaque manifestation extragénitale à l’agent ⇒ Arthrite et pustules : gonococcémie
+~ IST hors des organes génitaux : quel agent pour chaque signe ?
+~ Relie chaque atteinte à distance à l’IST en cause.
+
+@ r61-sep3-j3-cau1
+= Associer chaque terrain à l’infection redoutée ⇒ Appariement
+~ Sepsis : quelle infection redouter sur chaque terrain ?
+~ Relie chaque patient au germe ou foyer craint.
+
+@ r61-sep3-w2-inf1
+= Associer chaque terrain à l’infection responsable de sepsis. ⇒ Appariement
+~ Quelle infection derrière le sepsis selon le terrain ?
+~ Relie chaque patient septique à son infection typique.
+
+@ r61-grip-virus
+= Associe chaque phénomène viral à sa conséquence épidémiologique. ⇒ Glissement : épidémies annuelles ; cassure : pandémie (virus A)
+~ Virus grippal : que provoque chaque variation ?
+~ Relie chaque particularité du virus à son effet épidémique.
+
+@ r61-tbc-r2-tox1
+= Associer chaque antituberculeux à sa toxicité caractéristique. ⇒ Appariement
+~ Traitement de la tuberculose : quelle toxicité pour chacun ?
+~ Relie chaque antituberculeux à l’effet qui le caractérise.
+
+@ r61-ist-j3-exp1
+= Associer chaque présentation à l’IST en cause ⇒ Appariement
+~ Lésions génitales : quelle IST pour chacune ?
+~ Relie chaque tableau vénérien à son infection.
+
+@ r61-ist-u2-cau1
+= Associer chaque présentation d’IST à son germe. ⇒ Appariement
+~ Chancre, vaginite, gros ganglion : quel germe pour chacun ?
+~ Relie chaque présentation d’IST à la bactérie ou au parasite.
+
+@ r61-gale-u2-sig1
+= Associer chaque signe à la parasitose cutanée évoquée. ⇒ Appariement
+~ Parasites de la peau : lequel derrière chaque signe ?
+~ Relie chaque lésion ou parasite vu à son infestation.
+
+@ r61-secs-l-vei1
+= Notion et définition : appariez. ⇒ Appariement
+~ Sécurité sanitaire : que surveille chaque dispositif ?
+~ Veille, pharmacovigilance, matériovigilance : quelle mission ?
+
+@ r61-men-u2-pur1
+= Associer chaque contexte de méningite au germe évoqué. ⇒ Appariement
+~ Méningite bactérienne : quel germe pour chaque contexte ?
+~ Relie chaque patient méningitique à sa bactérie.
+
+@ r61-icut-w2-imp1
+= Associer chaque forme d’impétigo à sa caractéristique. ⇒ Appariement
+~ Formes d’impétigo : quel trait pour chacune ?
+~ Relie croûteux, bulleux, ecthyma et impétiginisation à leur signe.
+
+@ lot-177-05
+= Associe chaque pénicilline à son indication typique. ⇒ Péni G : syphilis ; péni M : staphylocoque méti-S ; amoxicilline : pneumocoque ; pipéracilline : Pseudomonas
+~ Pénicillines : dans quelle infection utiliser chacune ?
+~ Relie chaque pénicilline à son usage de choix.
+
+@ r61-irb-k3-phy1
+= Associer chaque voie de contamination à son exemple ⇒ Appariement
+~ Pneumonies : quel germe pour chaque voie d’entrée ?
+~ Relie chaque mode de contamination du poumon à un germe.
+
+@ r61-voy-u2-dia1
+= Associer chaque agent de diarrhée du voyageur à son type. ⇒ Appariement
+~ Turista et diarrhées de voyage : quel aspect pour quel germe ?
+~ Relie chaque germe du voyageur à sa diarrhée.
+
+@ r61-icut-a-can1
+= Facteur et type : appariez. ⇒ Appariement
+~ Candidose : quel type de facteur favorisant ?
+~ Relie chaque facteur de candidose à sa catégorie.
+
+@ r61-eaux-parasites-aliments
+= Associez chaque parasitose à l’aliment en cause. ⇒ Trichinellose → viande de cheval ou sanglier
+~ Parasites alimentaires : quel aliment pour chacun ?
+~ Relie chaque parasite à ce que le patient a mangé.
+
+@ r61-infl-n2-mq1
+= Marqueur et caractéristique : appariez. ⇒ Appariement
+~ Bilan inflammatoire : quel trait pour chaque marqueur ?
+~ Relie CRP, VS, PCT et électrophorèse à leur caractéristique.
+
+@ r61-migr-acces
+= Associez chaque situation administrative au dispositif d’accès aux soins. ⇒ Situation irrégulière plus de 3 mois → AME
+~ Migrants : quel dispositif de soins pour chaque situation ?
+~ Relie chaque statut administratif à sa couverture santé.
+
+@ r61-irb-w2-doc1
+= Associer chaque situation de pneumonie au niveau de documentation. ⇒ Appariement
+~ PAC : quels prélèvements selon la gravité ?
+~ Relie chaque lieu de prise en charge aux prélèvements.
+
+@ r61-iu-w2-2nd1
+= Associer chaque situation d’infection urinaire à l’examen de 2e intention. ⇒ Appariement
+~ Infection urinaire compliquée : quel examen ensuite ?
+~ Relie chaque évolution d’infection urinaire à l’examen suivant.
+
+@ r61-pdig-i3-par1
+= Vers intestinaux : relier chaque parasite à son signe d’appel ⇒ Appariement
+~ Ver ou protozoaire : quel signe trahit chacun ?
+~ Relie chaque parasite intestinal à son indice.
+
+@ r61-pdig-u2-par1
+= Associer chaque parasitose intestinale à sa manifestation. ⇒ Appariement
+~ Oxyure, ascaris, ténia, giardia : que voit-on ?
+~ Relie chaque infestation digestive à son expression.
+
+@ r61-voy-l-par1
+= Mode de transmission et conseil : appariez. ⇒ Appariement
+~ Parasites en voyage : quel conseil contre chacun ?
+~ Relie chaque parasitose à la précaution utile.
+
+@ r61-as-j3-ctrl1
+= Associer chaque facteur à ce qu’il favorise ⇒ Appariement
+~ Asthme : quel danger annonce chaque facteur ?
+~ Relie chaque facteur d’asthme à sa conséquence.
+
+@ r61-eaux-w2-tia1
+= Associer chaque tableau de TIAC à son agent probable. ⇒ Appariement
+~ Intoxication alimentaire : quel agent pour quels signes ?
+~ Relie chaque tableau après repas à son germe.
+
+@ r61-vihi-io-ttt
+= Associe chaque infection opportuniste à son traitement. ⇒ Pneumocystose : cotrimoxazole ; toxoplasmose : pyriméthamine-sulfadiazine ; cryptococcose : amphotéricine B-flucytosine
+~ Infections opportunistes : quel traitement pour chacune ?
+~ Sida : relie chaque infection au médicament qui la soigne.
+
+@ r61-vihi-j3-io1
+= Associer chaque infection opportuniste à un élément de prise en charge ⇒ Appariement
+~ VIH avancé : que faire pour chaque infection ?
+~ Relie chaque infection opportuniste à sa prise en charge.
+
+@ r61-vihi-u2-io1
+= Associer chaque prophylaxie à son seuil ou sa règle dans le VIH. ⇒ Appariement
+~ Prophylaxies du patient VIH : quelle règle pour chacune ?
+~ Relie chaque prévention à son seuil de CD4.
+
+@ r61-ist-j3-par1
+= Associer chaque parasite à son expression ou son traitement ⇒ Appariement
+~ Parasites sexuellement transmis : quel trait pour chacun ?
+~ Relie chaque parasite génital à ce qu’il provoque.
+
+@ r61-voy-courbe
+= Associez chaque courbe thermique à l’infection qu’elle évoque. ⇒ Plateau à 40 °C, pouls dissocié → typhoïde
+~ Courbe de fièvre : quelle infection derrière chacune ?
+~ Relie chaque profil de température à sa maladie tropicale.
+
+@ r61-fimd-a-fdr1
+= Infection fongique et facteur de risque : appariez. ⇒ Appariement
+~ Champignons invasifs : quel terrain pour chacun ?
+~ Relie chaque infection fongique profonde à son terrain.
+
+@ r61-infl-j3-dis1
+= Associer chaque dissociation à sa cause ⇒ Appariement
+~ VS et CRP discordantes : quelle explication ?
+~ Relie chaque dissociation inflammatoire à sa cause.
+
+@ r61-ist-diag-agents
+= Associe chaque agent à son examen diagnostique ⇒ Chlamydia : TAAN
+~ IST : quel examen pour chaque germe ?
+~ Relie chaque agent d’IST au test qui le trouve.
+
+@ r61-ist-t-gon1
+= IST : traitement de référence ? ⇒ Appariement
+~ Quel antibiotique pour chaque IST ?
+~ Gonocoque, Chlamydia, Trichomonas : quel traitement pour chacun ?
+
+@ r61-pdig-t-tae1
+= Ver intestinal : aspect ? ⇒ Appariement
+~ Quel ver pour quel aspect ?
+~ Relie chaque description de ver à son nom.
+
+@ r61-herp-a-vir2
+= Virus et site de latence : appariez. ⇒ Appariement
+~ Herpèsvirus : où se cache chacun ?
+~ Relie chaque virus herpès à son site de latence.
+
+@ r61-ioa-l-mec1
+= Mécanisme et situation : appariez. ⇒ Appariement
+~ Os infecté : quelle voie d’entrée pour chaque cas ?
+~ Hématogène, inoculation, contiguïté : quel exemple pour chacune ?
+
+@ r61-allg-alim-epid
+= Associe chaque âge aux allergènes alimentaires dominants. ⇒ Nourrisson : lait, œuf ; enfant : arachide, fruits à coque ; adulte : fruits et légumes croisant avec les pollens, crustacés
+~ Allergie alimentaire : quel aliment domine à chaque âge ?
+~ Relie chaque tranche d’âge à ses allergènes alimentaires.
+
+@ edn-165-05-v58
+= Associez chaque complication des oreillons à son signe. ⇒ Orchite → testicule douloureux, homme pubère
+~ Oreillons compliqués : quel signe pour chaque atteinte ?
+~ Relie chaque organe touché par les oreillons à son signe.
+
+@ r61-vihi-a-cyc2
+= Étape du cycle et classe d’antirétroviral : appariez. ⇒ Appariement
+~ VIH : quelle molécule à quelle étape ?
+~ Relie chaque étape virale au médicament qui la bloque.
+
+@ r61-allg-a-hs1
+= Réaction et mécanisme : appariez. ⇒ Appariement
+~ Hypersensibilités : quel mécanisme pour chaque réaction ?
+~ Relie chaque réaction au médicament à ce qui la déclenche.
+
+@ r61-secs-l-def2
+= Agence et champ : appariez. ⇒ Appariement
+~ Agences sanitaires : quel domaine pour chacune ?
+~ ANSM, Santé publique France, ABM, Anses : que surveille chacune ?
+
+@ r61-ainf-l-res1
+= Mécanisme et exemple : appariez. ⇒ Appariement
+~ Bactéries résistantes : quel exemple pour chaque mécanisme ?
+~ Relie chaque stratégie de résistance à son exemple.
+
+@ r61-zoo-l-ech1
+= Échinococcose et localisation : appariez. ⇒ Appariement
+~ Échinococcose : où se loge chaque forme ?
+~ Relie chaque forme d’échinococcose à son siège ou sa fréquence.
+
+@ r61-grip-l-vir1
+= Phénomène et conséquence : appariez. ⇒ Appariement
+~ Grippe : que provoque chaque particularité virale ?
+~ Relie chaque variation du virus grippal à sa conséquence.
+
+@ r61-eaux-t-tiac2
+= TIAC : présentation ? ⇒ Appariement
+~ Malade après un repas : quel agent pour quels signes ?
+~ Relie chaque tableau de TIAC au responsable.
+
+@ r61-voy-a-par1
+= Parasitose et examen : appariez. ⇒ Appariement
+~ Parasite soupçonné : quel examen demander ?
+~ Relie chaque parasitose tropicale à sa recherche.
+
+@ r61-voy-parasito-presc
+= Associez chaque parasite à l’examen le plus adapté pour le rechercher. ⇒ Schistosoma haematobium → urines de midi après effort
+~ Trouver le parasite : quel prélèvement pour chacun ?
+~ Relie chaque parasite à l’examen qui le détecte.
+
+@ r61-infl-t-dis1
+= Dissociation VS-CRP : cause ? ⇒ Appariement
+~ VS et CRP ne concordent pas : pourquoi ?
+~ Relie chaque discordance VS-CRP à son explication.
+
+@ r61-infl-t-prot1
+= Protéine : comportement dans l’inflammation ? ⇒ Appariement
+~ Protéines et inflammation : que fait chacune ?
+~ Relie chaque protéine sanguine à son évolution inflammatoire.
+
+@ r61-eaux-a-pal1
+= Aliment et parasite : appariez. ⇒ Appariement
+~ Quel parasite dans quel aliment ?
+~ Bœuf, porc, baies, cresson : quel parasite pour chacun ?
+
+@ r61-eaux-l-par1
+= Parasitose et mode de contamination : appariez. ⇒ Appariement
+~ Parasites et eau : comment se contamine-t-on ?
+~ Relie chaque parasitose à sa source.
+
+@ r61-ist-t-dia1
+= IST : examen diagnostique ? ⇒ Appariement
+~ Confirmer une IST : quel examen pour chaque agent ?
+~ Relie Chlamydia, gonocoque et Trichomonas à leur test.
+
+@ r61-zoo-lyme-phases
+= Associez chaque manifestation de Lyme à sa phase évolutive. ⇒ Érythème migrant → phase primaire localisée
+~ Lyme : à quelle phase survient chaque signe ?
+~ Relie chaque signe de borréliose à son stade.
+
+@ r61-icut-a-myc1
+= Mycose et traitement : appariez. ⇒ Appariement
+~ Mycoses : quel traitement pour chaque localisation ?
+~ Relie chaque mycose cutanée ou muqueuse à sa prise en charge.
+
+@ r61-icut-l-imp1
+= Forme d’impétigo et traitement : appariez. ⇒ Appariement
+~ Impétigo : quel antibiotique selon l’étendue et l’âge ?
+~ Relie chaque impétigo à son traitement.
+
+@ r61-vasc-i-typ1
+= Vascularite et calibre : appariez. ⇒ Appariement
+~ Horton, périartérite noueuse, GPA : quels vaisseaux ?
+~ Relie chaque vascularite au calibre atteint.
+
+@ r61-ist-i-age1
+= Situation et risque d’IST : appariez. ⇒ Appariement
+~ IST : quel risque dans chaque situation ?
+~ Relie chaque contexte d’IST à sa conséquence.
+
+@ r61-ist-i-ext1
+= IST et manifestation extragénitale : appariez. ⇒ Appariement
+~ Hors des organes génitaux : que donne chaque IST ?
+~ Relie chaque IST à son atteinte à distance.
+
+@ r61-fimd-i-pat1
+= Type de déficit et pathogènes : appariez. ⇒ Appariement
+~ Immunodépression : quels microbes selon le déficit ?
+~ Neutropénie, humoral, cellulaire, complément : quels germes ?
+
+@ r61-pdig-a-ami1
+= Forme d’amoebose et examen : appariez. ⇒ Appariement
+~ Amibiase : quel examen selon la forme ?
+~ Relie chaque atteinte amibienne à ce que montre l’examen.
+
+@ r61-pdig-amoebose-diag
+= Associez chaque forme d’amoebose à son examen diagnostique clé. ⇒ Abcès hépatique → sérologie et échographie
+~ Amibes : comment confirmer chaque situation ?
+~ Relie chaque question sur l’amoebose à son test.
+
+@ r61-zoo-i-ech1
+= Espèce d’Echinococcus et contexte : appariez. ⇒ Appariement
+~ Echinococcus : quel cycle ou quelle région ?
+~ Relie chaque espèce ou forme d’Echinococcus à son contexte.
+
+@ r61-voy-a-der1
+= Dermatose et aspect : appariez. ⇒ Appariement
+~ Peau et tropiques : quel aspect pour chaque dermatose ?
+~ Relie tungose, larva migrans, leishmaniose et rickettsiose à leur lésion.
+
+@ r61-gale-transmission
+= Associez chaque ectoparasitose à son mode de transmission principal. ⇒ Phtiriase pubienne → rapports sexuels
+~ Poux et gale : comment se transmet chacun ?
+~ Relie chaque ectoparasite à son mode de contagion.
+
+@ r61-as-i-epi1
+= Population et prévalence : appariez. ⇒ Appariement
+~ Asthme et rhinite : quelle fréquence en France ?
+~ Relie chaque population allergique ou asthmatique à son pourcentage.
+
+@ r61-migr-l-def1
+= Terme et définition : appariez. ⇒ Appariement
+~ Immigré, étranger, migrant : quelle différence ?
+~ Relie chaque terme de la migration à son sens.
+
+@ r61-secs-i-inf2
+= Acteur et rôle en infectiovigilance : appariez. ⇒ Appariement
+~ Infection liée aux soins : qui fait quoi ?
+~ EOH, ARS, CPias, Santé publique France : quel rôle ?
+
+@ r61-ist-t-hpv1
+= Lésion HPV : traitement ? ⇒ Appariement
+~ HPV : que faire de chaque lésion ?
+~ Relie condylomes et lésions du col à leur prise en charge.
+
+@ r61-infl-y2-med1
+= Associer chaque médiateur à sa famille. ⇒ Appariement
+~ Médiateurs de l’inflammation : à quelle famille appartient chacun ?
+~ Relie histamine, prostaglandines, leucotriènes et TNF à leur nature.
+
+@ r61-crist-k3-rx1
+= Associer chaque image à son arthropathie microcristalline ⇒ Appariement
+~ Goutte ou chondrocalcinose : à laquelle appartient chaque image ?
+~ Relie chaque image articulaire à son cristal.
+
+@ r61-voy-o-cut1
+= Lésion cutanée au retour et diagnostic : appariez. ⇒ Appariement
+~ Au retour de voyage : quel diagnostic pour chaque lésion ?
+~ Sillon, escarre, furoncle, ulcère : quelle maladie tropicale ?
+
+@ r61-eaux-r-ris1
+= Associer risque alimentaire et exemple ⇒ Associer
+~ Risques de l’assiette : de quel type est chacun ?
+~ Relie chaque substance alimentaire à sa catégorie de risque.
+
+@ r61-orei-a-cpl1
+= Complication et caractéristique : appariez. ⇒ Appariement
+~ Oreillons : que retenir de chaque complication ?
+~ Relie orchite, surdité et grossesse à leur particularité.
+
+@ r61-voy-i-fie1
+= Profil thermique et cause : appariez. ⇒ Appariement
+~ Accès fébriles : quel agent pour chaque rythme ?
+~ Relie chaque allure de fièvre au microbe.
+
+@ r61-crist-a-dec2
+= Élément et catégorie : appariez. ⇒ Appariement
+~ Goutte et chondrocalcinose : terrain, comorbidité ou déclencheur ?
+~ Relie chaque élément à son rôle dans la crise.
+
+@ r61-grip-r-ose1
+= Associer indication de l’oseltamivir et posologie adulte ⇒ Associer
+~ Oseltamivir : quelle dose dans quelle situation ?
+~ Grippe : relie chaque indication à la posologie d’oseltamivir.
+
+@ r61-migr-i-acc1
+= Situation et dispositif : appariez. ⇒ Appariement
+~ Étranger en France : quel accès aux soins selon sa situation ?
+~ PUMa, AME, PASS : pour qui chacun ?
+
+@ r61-zoo-o-q1
+= Sérologie de la fièvre Q et forme : appariez. ⇒ Appariement
+~ Fièvre Q : que signifie chaque résultat ?
+~ Relie chaque test de Coxiella à la forme de maladie.
+
+@ r61-eaux-a-pol1
+= Pollution de l’eau et origine : appariez. ⇒ Appariement
+~ Eau polluée : d’où vient chaque polluant ?
+~ Relie nitrates, plomb, légionelles et fluor à leur origine.
+
+@ r61-infl-i-cin1
+= Marqueur et cinétique : appariez. ⇒ Appariement
+~ Après une agression : à quelle vitesse bouge chaque marqueur ?
+~ Relie PCT, CRP, fibrinogène et VS à leur cinétique.
+
+@ r61-gale-agents-poux
+= Associez chaque pédiculose à son agent. ⇒ Phtiriase → Phthirus pubis
+~ Poux : quel parasite pour quelle localisation ?
+~ Tête, corps, pubis : quel pou pour chacun ?
+
+@ r61-voy-i-inc1
+= Durée d’incubation et cause : appariez. ⇒ Appariement
+~ Retour de voyage : quelle maladie selon le délai ?
+~ Relie chaque incubation à une infection.
+
+@ r61-icut-a-imp1
+= Complication de l’impétigo et mécanisme : appariez. ⇒ Appariement
+~ Impétigo : d’où vient chaque complication ?
+~ Relie chaque suite d’impétigo à son origine.
+
+@ r61-zoo-a-lym2
+= Phase de Lyme et manifestation : appariez. ⇒ Appariement
+~ Borréliose de Lyme : quel signe à chaque phase ?
+~ Primaire, secondaire, tertiaire : que voit-on ?
+
+@ r61-ainf-i-pen1
+= Pénicilline et spectre : appariez. ⇒ Appariement
+~ Pénicillines : quel germe vise chacune ?
+~ Relie chaque pénicilline à la bactérie couverte.
+
+@ r61-gale-c-tr1
+= Ectoparasite et donnée épidémiologique : appariez. ⇒ Appariement
+~ Gale et poux : quelle transmission ou quel risque ?
+~ Relie chaque ectoparasite à son trait épidémiologique.
+
+@ r61-secs-i-add2
+= Vigilance et structure régionale : appariez. ⇒ Appariement
+~ Vigilances : quel centre régional pour chacune ?
+~ Relie pharmaco-, addicto- et toxicovigilance à leur structure.
+
+@ r61-pdig-i-sol2
+= Forme ingérée de T. solium et maladie : appariez. ⇒ Appariement
+~ Taenia solium : quelle maladie selon la contamination ?
+~ Viande ou œufs : relie chaque ingestion à sa conséquence.
+
+@ r61-infl-k3-med1
+= Associer chaque médiateur à son origine ou sa cible ⇒ Appariement
+~ Inflammation : que retenir de chaque médiateur ?
+~ Relie COX, phospholipase, leucotriènes et IL-6 à leur trait.
+
+@ r61-infl-l-med1
+= Phase et événement : appariez. ⇒ Appariement
+~ Inflammation aiguë : que se passe-t-il à chaque étape ?
+~ Relie phase vasculaire, phase cellulaire et IL-6 à leur effet.
+
+@ r61-secs-a-anses2
+= Produit et agence d’autorisation : appariez. ⇒ Appariement
+~ Qui autorise chaque produit ?
+~ Médicament, pesticide, greffe : quelle agence donne l’accord ?
+
+@ r61-migr-strategie
+= Associez chaque infection à son examen de dépistage chez le migrant. ⇒ Anguillulose → sérologie strongyloïdes
+~ Bilan du migrant : quel test pour chaque infection ?
+~ Relie chaque infection à dépister à son examen.
+
+@ r61-crist-i-cca2
+= Aspect échographique et cristal : appariez. ⇒ Appariement
+~ Échographie articulaire : quel cristal pour quel aspect ?
+~ Relie chaque dépôt visible à son arthropathie.
+
+@ r61-gale-a-pou1
+= Pou et localisation : appariez. ⇒ Appariement
+~ Où vit chaque pou ?
+~ Relie chaque espèce de pou à sa localisation.
+
+@ r61-pdig-i-cry2
+= Terrain et évolution de la cryptosporidiose : appariez. ⇒ Appariement
+~ Cryptosporidiose : que devient-elle selon l’immunité ?
+~ Relie chaque terrain à l’évolution de la cryptosporidiose.
+
+@ r61-secs-a-pre2
+= Principe et risque visé : appariez. ⇒ Appariement
+~ Précaution ou prévention : quel type de risque ?
+~ Relie chaque principe à ce qu’il vise.
+
+@ r61-secs-a-rea3
+= Vigilance et produit : appariez. ⇒ Appariement
+~ Vigilances : quels produits surveille chacune ?
+~ Réactovigilance, matériovigilance, hémovigilance, biovigilance : que surveillent-elles ?
+
+@ r61-remg-c-eme1
+= Agent émergent et événement : appariez. ⇒ Appariement
+~ Infections émergentes : quel événement pour chacune ?
+~ Ebola, mpox, MERS-CoV, moustique tigre : que s’est-il passé ?
+
+@ r61-remg-a-bio1
+= Agent et forme du bioterrorisme : appariez. ⇒ Appariement
+~ Bioterrorisme : que retenir de chaque agent ?
+~ Charbon, toxine botulique, Ebola, variole : quel trait ?
+
+@ r61-icut-e3-fol1
+= Forme de folliculite et agent : appariez. ⇒ Appariement
+~ Folliculites : quel microbe pour chaque forme ?
+~ Relie chaque infection du follicule pileux à son germe.
+
+@ edn-185-03-v58
+= Signe local ou systémique d’inflammation ? ⇒ Fièvre : systémique
+~ Inflammation : classe chaque signe en local ou systémique.
+~ Signes de l’inflammation : au foyer ou dans tout l’organisme ?
+
+@ r61-epan-liquide
+= Caractère d’un liquide articulaire mécanique ou inflammatoire ? ⇒ Mécanique : < 2 000 éléments, visqueux ; inflammatoire : > 2 000, polynucléaires
+~ Ponction articulaire : liquide mécanique ou inflammatoire ?
+~ À quel type de liquide articulaire appartient chaque caractère ?
+
+@ r61-fimd-vaccins
+= Chez l’immunodéprimé sévère : vaccin recommandé ou contre-indiqué ? ⇒ Recommandés : grippe, pneumocoque, Covid, zona inactivé ; contre-indiqués : vaccins vivants
+~ Déficit immunitaire sévère : quels vaccins sont permis ?
+~ Immunodépression sévère : vaccin à faire ou à proscrire ?
+
+@ r61-herp-vaccins
+= Indication du vaccin varicelle ou du vaccin zona ? ⇒ Varicelle : non immuns exposés ; zona (Shingrix) : à partir de 65 ans et immunodéprimés
+~ Vaccin contre la varicelle ou contre le zona ?
+~ Quel vaccin pour chaque personne : varicelle ou zona ?
+
+@ r61-pdig-amoebose
+= Amoebose intestinale ou hépatique ? ⇒ Fièvre et hépatomégalie douloureuse : hépatique
+~ Amibes : atteinte du côlon ou du foie ?
+~ À quelle amoebose appartient chaque signe, intestinale ou hépatique ?
+
+@ r61-herp-varicelle-zona
+= Primo-infection ou réactivation ? ⇒ Primo-infection : varicelle, gingivostomatite ; réactivation : zona, herpès labial récurrent
+~ Herpèsvirus : première infection ou réactivation ?
+~ Le tableau traduit-il une primo-infection ou une réactivation ?
+
+@ r61-ioa-om-ttt
+= Range chaque mesure : ostéomyélite aiguë de l’enfant ou ostéite chronique de l’adulte ? ⇒ Enfant : antibiotique seul court ; adulte : chirurgie et biopsie
+~ Infection osseuse : mesure pour l’enfant aigu ou l’adulte chronique ?
+~ Ostéomyélite aiguë ou ostéite chronique : à laquelle s’applique chaque mesure ?
+
+@ edn-159-03-v58
+= Facteur d’exposition ou facteur de progression vers la maladie ? ⇒ Exposition : pays d’endémie, précarité, prison ; progression : VIH, anti-TNF, diabète, âge < 5 ans
+~ Tuberculose : facteur d’exposition ou de progression ?
+~ Ce facteur expose-t-il au bacille ou fait-il progresser la maladie ?
+
+@ r61-pdig-frequentes
+= Parasite intestinal : protozoaire ou helminthe ? ⇒ Giardia : protozoaire
+~ Protozoaire ou ver : où classer chaque parasite ?
+~ Trie ces parasites intestinaux : protozoaires ou helminthes.
+
+@ r61-ist-uretrite
+= Range chaque signe : plutôt gonocoque ou plutôt Chlamydia ? ⇒ Gonocoque : écoulement purulent, incubation courte
+~ Urétrite : gonocoque ou Chlamydia ?
+~ Écoulement urétral : à quel germe se rattache chaque signe ?
+
+@ lot-155-18
+= Érysipèle typique : examen utile ou inutile ? ⇒ Inutile : ASLO, prélèvement de porte d’entrée ; utile si doute : écho-doppler veineux
+~ Érysipèle sans gravité : cet examen sert-il ?
+~ Trie ces examens dans l’érysipèle typique : utiles ou inutiles.
+
+@ lot-155-10
+= Panaris phlegmasique ou collecté : conduite ? ⇒ Phlegmasique : antiseptiques, réévaluation ; collecté : excision chirurgicale en urgence
+~ Panaris : que faire au stade phlegmasique, que faire au stade collecté ?
+~ À quel stade du panaris correspond chaque mesure ?
+
+@ r61-eaux-risques-eau
+= Risque infectieux ou chimique lié à l’eau ? ⇒ Saturnisme : chimique
+~ Eau de boisson : danger infectieux ou chimique ?
+~ Trie ces risques liés à l’eau : infectieux ou chimiques.
+
+@ r61-zoo-etiologies
+= Classez chaque agent de zoonose : bactérie ou virus/parasite ? ⇒ Pasteurella multocida → bactérie
+~ Zoonoses : l’agent est-il une bactérie, ou un virus ou parasite ?
+~ Trie ces agents transmis par l’animal : bactéries ou non.
+
+@ r61-fimd-abx
+= Neutropénie fébrile à bas risque ou à haut risque ? ⇒ Bas risque : courte, ambulatoire, oral ; haut risque : profonde prolongée, IV antipyocyanique
+~ Aplasie fébrile : risque bas ou élevé ?
+~ Neutropénie fébrile : que suggère chaque élément, bas ou haut risque ?
+
+@ r61-radp-risques
+= Effet déterministe ou effet stochastique ? ⇒ Cancer radio-induit : stochastique
+~ Rayonnements : effet déterministe ou stochastique ?
+~ Trie ces effets des rayons : à seuil ou probabilistes.
+
+@ r61-ist-ulc-causes
+= Range chaque cause d’ulcération génitale : infectieuse ou non ? ⇒ Infectieuses : herpès, syphilis ; non : aphtose, toxidermie
+~ Ulcère génital : infection ou autre cause ?
+~ Trie ces causes d’ulcération génitale : infectieuses ou non.
+
+@ lot-155-05
+= Prélèvement mycologique indispensable ou non nécessaire ? ⇒ Indispensable : onychomycose avant traitement oral, teigne, lésion atypique
+~ Mycose : faut-il un prélèvement ?
+~ Trie ces situations : prélèvement mycologique indispensable ou non.
+
+@ lot-155-03
+= Facteur favorisant local ou général d’une candidose ? ⇒ Local : macération, prothèse dentaire ; général : diabète, antibiotiques, immunodépression
+~ Candidose : facteur local ou général ?
+~ Trie ces facteurs favorisant la candidose : locaux ou généraux.
+
+@ r61-infl-proteines
+= Protéine augmentée ou diminuée lors de l’inflammation ? ⇒ Albumine : diminuée
+~ Inflammation : la protéine monte-t-elle ou baisse-t-elle ?
+~ Trie ces protéines : augmentées ou diminuées par l’inflammation.
+
+@ r61-zoo-echino-especes
+= Classez chaque caractéristique : Echinococcus granulosus ou multilocularis ? ⇒ Renard → E. multilocularis
+~ Échinocoque : granulosus ou multilocularis ?
+~ À quelle espèce d’Echinococcus se rattache chaque trait ?
+
+@ r61-allg-physio
+= Range chaque réaction : hypersensibilité allergique ou non allergique ? ⇒ Allergique : mécanisme immunologique (IgE ou lymphocytes T) ; non allergique : sans mécanisme immunologique spécifique
+~ Hypersensibilité : allergique ou non ?
+~ Trie ces réactions selon qu’elles sont allergiques ou non.
+
+@ r61-voy-incubation
+= Incubation : moins de 7 jours, ou parfois plus d’un mois ? ⇒ Dengue → moins de 7 jours
+~ Maladie du voyageur : incubation courte ou parfois longue ?
+~ Retour de voyage : cette infection peut-elle se déclarer après un mois ?
+
+@ r61-coq-complications
+= Complication du nourrisson ou de l’adulte ? ⇒ Nourrisson : apnées, maligne ; adulte : fractures de côtes, incontinence
+~ Coqueluche : complication du nourrisson ou de l’adulte ?
+~ Toux quinteuse : à quel âge survient chaque complication ?
+
+@ lot-155-30
+= Impétigo : traitement local seul ou antibiotique oral ? ⇒ Local (mupirocine) si peu étendu ; oral si étendu, bulleux ou ecthyma
+~ Impétigo : crème antibiotique seule ou traitement par la bouche ?
+~ Quel traitement pour chaque impétigo : local ou oral ?
+
+@ r61-hep-extra
+= Range chaque manifestation extrahépatique : VHC ou VHB ? ⇒ VHC : cryoglobulinémie, porphyrie ; VHB : périartérite noueuse
+~ Signe hors du foie : hépatite B ou hépatite C ?
+~ À quel virus se rattache chaque manifestation : VHB ou VHC ?
+
+@ r61-infl-dissocie
+= Cause de VS élevée avec CRP normale, ou de CRP élevée avec VS normale ? ⇒ Myélome : VS élevée, CRP normale
+~ VS et CRP discordantes : laquelle est élevée seule ?
+~ Discordance inflammatoire : la cause élève-t-elle la VS ou la CRP seule ?
+
+@ edn-198-diuretiques
+= Range chaque élément : terrain favorisant ou facteur déclenchant d’une crise ? ⇒ Terrain : homme, syndrome métabolique, IRC ; déclenchants : excès alimentaire, alcool, diurétique, début d’hypouricémiant
+~ Goutte : terrain ou déclencheur ?
+~ Crise de goutte : l’élément prédispose-t-il ou déclenche-t-il ?
+
+@ r61-hep-v-prevalence
+= Classe ces virus selon leur mode de transmission principal. ⇒ Oro-fécal : A, E ; sang et sexuel : B, C
+~ Virus des hépatites : par la bouche ou par le sang ?
+~ Trie VHA, VHB, VHC, VHD et VHE selon leur transmission.
+
+@ r61-ainf-fq-ancien
+= Fluoroquinolones : usage abandonné ou indication actuelle ? ⇒ Abandonné : cystite simple, bronchite ; actuel : infection urinaire masculine, PNA
+~ Fluoroquinolones : usage encore admis ou abandonné ?
+~ Trie ces usages des fluoroquinolones : abandonnés ou actuels.
+
+@ r61-remg-classes
+= Classez chaque agent dans la catégorie CDC. ⇒ Catégorie A : charbon
+~ Bioterrorisme : catégorie A ou B ?
+~ Classification CDC : agent de catégorie A ou B ?
+
+@ r61-teta-meca
+= Classe les étapes physiopathologiques du tétanos. ⇒ Spores dans la plaie, germination, tétanospasmine, migration nerveuse, blocage des inhibitions
+~ Tétanos : de la plaie aux contractures, quelles étapes ?
+~ Ordonne le trajet de la toxine tétanique depuis la plaie.
+
+@ r61-herp-phases
+= Classe les phases de l’infection à herpèsvirus. ⇒ Primo-infection, latence, réactivation
+~ Herpès dans l’organisme : quelles phases se succèdent ?
+~ Ordonne la vie d’un herpèsvirus chez son hôte.
+
+@ edn-175-09-v58
+= Classez les étapes de la démarche devant une fièvre au retour d’Afrique. ⇒ Gravité, frottis-goutte épaisse urgent, bilan, traitement
+~ Fièvre après un séjour en Afrique : que faire d’abord, puis ensuite ?
+~ Ordonne la démarche face à un voyageur fébrile.
+
+@ r61-tbc-h3-trt1
+= Tuberculose pulmonaire : ordonner les phases du traitement ⇒ Ordre
+~ Tuberculose du poumon : que faire, et dans quel ordre ?
+~ Ordonne le traitement d’une tuberculose pulmonaire.
+
+@ r61-tbc-u2-trt1
+= Ordonner les phases du traitement standard de la tuberculose maladie. ⇒ Ordre
+~ Traiter une tuberculose maladie : quelles étapes se suivent ?
+~ Du bilan à la fin du traitement antituberculeux : ordonne.
+
+@ lot-155-22
+= Ordonne l’évolution d’un furoncle. ⇒ Nodule inflammatoire, pustule, élimination du bourbillon, cicatrice
+~ Furoncle : comment évolue-t-il, étape par étape ?
+~ Du nodule à la cicatrice : ordonne la vie d’un furoncle.
+
+@ r61-as-x2-ige1
+= Asthme allergique : ordonner la séquence. ⇒ Ordre
+~ Asthme allergique : que se passe-t-il, étape par étape ?
+~ De l’allergène à la crise d’asthme : ordonne.
+
+@ r61-infl-e3-prot1
+= Inflammation aiguë : protéines par cinétique croissante d’élévation ? ⇒ Ordre
+~ Inflammation : quelle protéine monte en premier, puis lesquelles ?
+~ Range ces marqueurs, du plus rapide au plus lent à s’élever.
+
+@ r61-ur2-contact-physio
+= Ordonne les étapes de l’eczéma de contact allergique. ⇒ Sensibilisation, puis révélation 24 à 48 h après réexposition
+~ De l’haptène à l’eczéma : quelles étapes ?
+~ Ordonne la naissance d’un eczéma de contact.
+
+@ r61-zoo-rage-pec
+= Classez les étapes de la prise en charge d’une morsure à risque rabique. ⇒ Lavage, centre antirabique, vaccination, immunoglobulines
+~ Morsure et risque de rage : que faire, dans quel ordre ?
+~ Ordonne les mesures après une morsure suspecte de rage.
+
+@ r61-palu-surv
+= Ordonne les contrôles de parasitémie après traitement d’un accès simple ⇒ J3, J7, J28
+~ Paludisme simple traité : quels jours refaire le frottis ?
+~ Ordonne les contrôles sanguins après un accès palustre.
+
+@ r61-pdig-y2-am1
+= Ordonner le traitement d’une amœbose hépatique. ⇒ Ordre
+~ Abcès amibien du foie : quel traitement, puis lequel ?
+~ Ordonne la prise en charge d’une amibiase hépatique.
+
+@ r61-fpro-imagerie
+= Ordonnez l’imagerie devant une fièvre prolongée inexpliquée. ⇒ Radiographie thoracique et échographie d’abord
+~ Fièvre prolongée : quelle imagerie d’abord, puis lesquelles ?
+~ Range l’imagerie d’une fièvre inexpliquée, de la première à la dernière.
+
+@ r61-ur-o-ecz1
+= Eczéma de contact allergique : étapes physiopathologiques ? ⇒ Pénétration de l’haptène
+~ Eczéma allergique : que se passe-t-il dans la peau, étape par étape ?
+~ De la sensibilisation aux lésions : ordonne l’eczéma de contact.
+
+@ r61-infl-cinetique
+= Classez ces marqueurs du plus rapide au plus lent à se normaliser. ⇒ Procalcitonine, CRP, fibrinogène, VS
+~ Fin de l’inflammation : quel marqueur redescend d’abord, puis lesquels ?
+~ Range ces marqueurs par vitesse de normalisation décroissante.
+
+@ r61-voy-infections
+= Classez ces problèmes de santé du voyageur du plus fréquent au moins fréquent. ⇒ Diarrhée, infection respiratoire, dermatose, paludisme
+~ Voyageurs malades : quel problème est le plus fréquent, puis lesquels ?
+~ Range ces maladies de voyage par fréquence décroissante.
+
+@ r61-vihi-a-cyc1
+= Cycle de réplication du VIH : étapes ? ⇒ Attachement gp120-CD4
+~ VIH : comment infecte-t-il une cellule, étape par étape ?
+~ Ordonne le cycle du virus du sida.
+
+@ r61-eaux-k3-tiac1
+= Investigation d’une TIAC : remettre les étapes dans l’ordre ⇒ Ordre
+~ Repas contaminé : comment enquêter, étape par étape ?
+~ Ordonne l’enquête sur une toxi-infection alimentaire collective.
+
+@ r61-palu-m-sur1
+= Accès palustre simple traité : ordre des contrôles de frottis ⇒ Ordre
+~ Après le traitement du paludisme : quand refaire un frottis ?
+~ Range les frottis de contrôle, du premier au dernier.
+
+@ edn-172-16-v58
+= Ordonnez le traitement d’une amoebose intestinale symptomatique. ⇒ Métronidazole, puis amœbicide de contact
+~ Dysenterie amibienne : quel traitement, étape par étape ?
+~ Ordonne la prise en charge d’une amibiase du côlon.
+
+@ r61-gale-epidemie
+= Ordonnez la gestion d’une épidémie de gale en EHPAD. ⇒ Signalement, recensement, traitement simultané, surveillance
+~ Gale dans un EHPAD : que faire d’abord, puis ensuite ?
+~ Ordonne les mesures contre une épidémie de gale.
+
+@ r61-gale-l-epi1
+= Épidémie de gale en EHPAD : étapes ? ⇒ Confirmer le cas index
+~ Plusieurs cas de gale en collectivité : quelle conduite ?
+~ Du premier cas au traitement collectif : ordonne.
+
+@ r61-sep3-n-inf1
+= Adulte : classer les foyers de sepsis du plus fréquent ⇒ Ordre
+~ Sepsis de l’adulte : quel foyer domine, puis lesquels ?
+~ Range ces foyers infectieux par fréquence décroissante.
+
+@ edn-198-il1
+= Classe les étapes de la crise microcristalline. ⇒ Sursaturation, cristallisation, phagocytose, inflammasome NLRP3, IL-1β, afflux de polynucléaires
+~ Goutte : de l’excès d’urate à l’inflammation, quelles étapes ?
+~ Ordonne le mécanisme d’une crise à microcristaux.
+
+@ r61-crist-a-phy1
+= Crise de goutte : séquence ? ⇒ Urate au-delà du seuil de solubilité
+~ Articulation goutteuse : que se passe-t-il d’abord, puis ensuite ?
+~ Ordonne la naissance d’un accès goutteux.
+
+@ r61-alim-m-ara1
+= Allergie à l’arachide : ordre de la démarche ⇒ Ordre
+~ Arachide suspecte : quel bilan, étape par étape ?
+~ Ordonne le diagnostic d’une allergie à l’arachide.
+
+@ r61-pr-m-phy1
+= Polyarthrite rhumatoïde : ordre de la cascade ⇒ Ordre
+~ Polyarthrite : du terrain à la synovite, quelles étapes ?
+~ Ordonne la naissance d’une polyarthrite rhumatoïde.
+
+@ r61-zoo-o-rag1
+= Morsure à risque rabique : étapes dans l’ordre ? ⇒ Lavage abondant à l’eau et au savon
+~ Chien suspect de rage : quels soins après la morsure ?
+~ Ordonne les premiers soins d’une morsure à risque.
+
+@ r61-eaux-tiac-investigation
+= Ordonnez les étapes de l’investigation d’une TIAC. ⇒ Confirmer l’épidémie et le diagnostic
+~ Plusieurs malades après un repas : quelles étapes d’enquête ?
+~ Ordonne les investigations d’une TIAC.
+
+@ lot-155-37
+= Ordonne la constitution d’une cellulite faciale d’origine dentaire. ⇒ Carie, pulpite, nécrose pulpaire, infection apicale, diffusion aux espaces celluleux
+~ De la carie à la cellulite : quel chemin ?
+~ Ordonne la progression d’une infection dentaire.
+
+@ r61-icut-a-cel1
+= Cellulite d’origine dentaire : séquence ? ⇒ Carie
+~ Infection de la dent à la face : quelles étapes ?
+~ Ordonne la naissance d’une cellulite dentaire.
+
+@ r61-remg-suspect
+= Ordonnez la conduite devant un patient suspect de fièvre Ebola. ⇒ Isoler le patient
+~ Ebola suspecté : que faire d’abord, puis ensuite ?
+~ Ordonne les mesures devant une fièvre hémorragique suspecte.
+
+@ r61-dia-def
+= Nombre minimal de selles molles ou liquides par jour définissant une diarrhée ? ⇒ 3
+~ À partir de combien de selles liquides par jour parle-t-on de diarrhée ?
+~ Diarrhée : combien de selles molles par jour au minimum ?
+~ Nombre quotidien de selles qui définit la diarrhée ?
+
+@ edn-198-seuil
+= Seuil d’hyperuricémie, en µmol/L ? ⇒ 360 µmol/L
+~ Uricémie : au-delà de combien de µmol/L est-elle trop haute ?
+~ Hyperuricémie : quel seuil, en µmol/L ?
+~ Quel taux d’acide urique sanguin définit l’hyperuricémie ?
+
+@ r61-tbc-ttt
+= Durée totale du traitement d’une tuberculose pulmonaire sensible ? ⇒ 6 mois
+~ Tuberculose pulmonaire sensible : combien de mois de traitement ?
+~ Durée standard des antituberculeux pour un poumon atteint ?
+~ Antituberculeux : combien de mois au total pour une forme pulmonaire ?
+
+@ r61-fpro-definition
+= Durée minimale d’une fièvre pour la dire prolongée (en semaines) ? ⇒ 3 semaines
+~ Fièvre prolongée : au bout de combien de semaines ?
+~ À partir de combien de semaines une fièvre est-elle dite prolongée ?
+~ Combien de semaines de fièvre pour la dire au long cours ?
+
+@ r61-sep3-pronostic
+= Mortalité hospitalière approximative du choc septique ? ⇒ 40 %
+~ Choc septique : combien de patients sur cent meurent à l’hôpital ?
+~ Quelle mortalité hospitalière pour un choc septique (%) ?
+~ Choc septique : pourcentage approximatif de décès ?
+
+@ lot-152-02
+= Incidence annuelle de l’endocardite infectieuse en France, par million d’habitants ? ⇒ 35 cas par million
+~ Endocardite : combien de cas par million d’habitants et par an ?
+~ Incidence annuelle française de l’endocardite, par million ?
+~ France : nombre annuel d’endocardites par million d’habitants ?
