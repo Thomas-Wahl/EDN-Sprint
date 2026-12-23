@@ -368,6 +368,7 @@ x Un enfant qui va mieux peut rentrer sans avis ⇄ Un syndrome de pénétration
 = Associe chaque tableau à sa cause de dyspnée aiguë ⇒ Appariement des causes de dyspnée aiguë
 ~ Soudain essoufflé : quel signe pour quelle cause ?
 ~ Relie chaque examen à la cause de la dyspnée.
+~ Crépitants, silence d’un côté ou sibilants : quelle cause d’essoufflement ?
 
 @ r61-dysp-examen
 = Ordonne l’évaluation initiale d’un patient dyspnéique ⇒ Gravité, puis temps respiratoire, puis contexte, puis auscultation
@@ -426,6 +427,7 @@ x Un enfant qui va mieux peut rentrer sans avis ⇄ Un syndrome de pénétration
 = Associer chaque dyspnée laryngée de l’enfant à son indice ⇒ Appariement
 ~ Enfant au larynx rétréci : quel indice pour quelle cause ?
 ~ Relie chaque dyspnée du larynx à son indice.
+~ Toux aboyante, bave ou début brutal en mangeant : quelle cause laryngée ?
 
 @ r61-dysp-hypercapnie
 = Sueurs, flapping tremor, céphalées et somnolence chez un BPCO : quel trouble ? ⇒ Hypercapnie
@@ -4712,6 +4714,7 @@ x Les normes de l’adulte s’appliquent dès la naissance ⇄ Les normes chang
 = Associe chaque anomalie de l’hémogramme à une cause fréquente. ⇒ Anémie microcytaire : carence martiale ; neutropénie : médicament ; hyperéosinophilie : parasitose ; thrombocytose : carence martiale ou inflammation
 ~ NFS anormale : quelle cause d’abord ?
 ~ Relie chaque anomalie sanguine à sa cause habituelle.
+~ VGM bas, neutrophiles ou lymphocytes anormaux : quelle cause habituelle ?
 
 @ r61-nfs-n2-urg1
 = Situations justifiant une NFS en urgence ? ⇒ Fièvre sous antithyroïdien de synthèse ; Purpura cutanéomuqueux ; Fièvre sous chimiothérapie ; Pâleur avec dyspnée
@@ -7552,6 +7555,7 @@ x On attend la NFS pour injecter ⇄ On injecte avant tout résultat
 = Associe chaque profil TP-TCA à sa cause typique ⇒ Appariement TP-TCA
 ~ TP et TCA : quel couple pour quelle cause ?
 ~ Relie chaque bilan de coagulation à son explication.
+~ TP bas ou TCA long, seuls ou ensemble : quel facteur ?
 
 @ r61-hem-tca-mix
 = Test qui distingue un déficit en facteur d’un anticoagulant circulant devant un TCA allongé ? ⇒ Test de correction par plasma témoin
@@ -11403,6 +11407,7 @@ x Un scanner des surrénales est fait d’emblée ⇄ Le scanner des surrénales
 = Ischémie intestinale aiguë ou chronique ? ⇒ Aiguë : interruption brutale, nécrose ; chronique : angor mésentérique
 ~ Intestin privé de sang : d’un coup ou peu à peu ? Trie.
 ~ Embolie ou angor mésentérique : à qui ce trait ?
+~ Douleur brutale ou peur de manger : quelle ischémie intestinale ?
 
 @ edn-225-postprandiale
 = Signes évocateurs d’une ischémie mésentérique aiguë ? ⇒ Douleur intense avec abdomen souple ; Diarrhée sanglante secondaire ; Angioscanner en urgence
@@ -11555,6 +11560,7 @@ x Le membre est surélevé et réchauffé activement ⇄ Le membre reste horizon
 ~ AAA rompu : que faire ? Vrai ou faux ?
 ~ Ventre douloureux et choc chez un vieux fumeur : AAA rompu, vrai ou faux ?
 + Une hypotension modérée est tolérée ⇄ Une tension à 160 est l’objectif
+~ Choc et lombalgie brutale d’un fumeur de 75 ans : vrai ou faux ?
 
 @ r61-artm-m3-ex1
 = Artériopathie des membres inférieurs : examens de première intention ? ⇒ Index de pression systolique ; Écho-doppler artériel ; Test de marche sur tapis
@@ -13278,6 +13284,7 @@ x Palper les pouls est inutile ⇄ Les pouls sont palpés aussi
 = Associe chaque examen biologique à son intérêt. ⇒ Troponine, D-dimères, gaz du sang, BNP
 ~ Douleur thoracique : à quoi sert chaque dosage ?
 ~ Relie chaque prise de sang à son but.
+~ Troponine, D-dimères, BNP : que cherche chaque dosage ?
 
 @ r61-dthx-c-bio1
 = D-dimères et embolie pulmonaire : vrai ou faux ? ⇒ Vrai/Faux
@@ -13325,6 +13332,7 @@ x Palper les pouls est inutile ⇄ Les pouls sont palpés aussi
 = Associe chaque tableau de douleur thoracique à sa cause. ⇒ Pneumothorax, pneumonie, Boerhaave, Tietze, zona
 ~ Quelle douleur du thorax pour quelle maladie ?
 ~ Relie le récit de la douleur à sa cause.
+~ Brûlure en ceinture, vomissements, murmure aboli : quelle maladie du thorax ?
 
 @ r61-dthx-d-4u1
 = Douleur thoracique avec choc : examen d’orientation au lit ? ⇒ Échographie cardiaque
@@ -13709,6 +13717,7 @@ x Une radiographie normale élimine un infarctus ⇄ Une radiographie normale n�
 = Associer chaque examen à son apport dans la douleur thoracique. ⇒ Appariement
 ~ Douleur thoracique : que montre chaque examen ?
 ~ Relie chaque image à ce qu’elle apporte.
+~ Coroscanner, échographie, radio : que cherche-t-on dans ce thorax douloureux ?
 
 @ r61-v70-230-01
 = Dissection aortique type A : que concerne-t-elle ? ⇒ L’aorte ascendante
@@ -16971,6 +16980,7 @@ x Des sifflements prouvent un asthme ⇄ Des sifflements ne prouvent pas un asth
 ~ Péricardite : quelles prises de sang ? Vrai ou faux ?
 ~ Bilan d’une péricardite : que sais-tu ?
 + Une NFS est demandée ⇄ Un groupe sanguin est demandé
+~ CRP, troponine, créatinine : le sang d’une péricardite, vrai ou faux ?
 
 @ r61-peric-c3-amb1
 = Péricardite aiguë sans critère de gravité : prise en charge ? ⇒ Traitement en ambulatoire ; Réévaluation à 1 semaine ; AINS et colchicine
@@ -23694,6 +23704,7 @@ x L’albumine sert au diagnostic ⇄ L’albumine sert à juger la sévérité
 ~ Médicaments en -mab et en -nib : vrai ou faux ?
 ~ Cibler une molécule de la tumeur : vrai ou faux ?
 + Un test moléculaire guide souvent la prescription ⇄ L’âge guide seul la prescription
+~ Trastuzumab, imatinib : viser une cible tumorale, vrai ou faux ?
 
 @ r61-dysl-c3-hdl1
 = Dyslipidémies : vrai ou faux ? ⇒ Vrai/Faux
@@ -23701,6 +23712,7 @@ x L’albumine sert au diagnostic ⇄ L’albumine sert à juger la sévérité
 ~ Bilan de cholestérol et de triglycérides anormal : vrai ou faux ?
 + Le LDL est la cible du traitement ⇄ Les triglycérides sont la cible principale du traitement
 + Un xanthome tendineux évoque une forme familiale ⇄ Un xanthome tendineux évoque un excès d’alcool
+~ Prise de sang à jeun trop grasse : vrai ou faux ?
 
 @ r61-fa-j3-epi1
 = Épidémiologie de la fibrillation atriale : vrai ou faux ? ⇒ Vrai/Faux
@@ -24089,6 +24101,7 @@ x Un écho-doppler retarde la chirurgie sans dommage ⇄ La revascularisation pr
 = Associe chaque caractéristique de la toux à l’hypothèse qu’elle évoque. ⇒ Quinteuse : coqueluche ; aboyante : laryngite ; décubitus : RGO ou insuffisance cardiaque
 ~ Écouter la toux : quel timbre, quelle maladie ?
 ~ Relie chaque type de toux à sa cause.
+~ Quintes, toux aboyante ou crachats du matin : quelle maladie ?
 
 @ edn-244-central
 = Associe chaque déficit hypophysaire à son tableau. ⇒ Corticotrope : asthénie, hypoglycémie, hyponatrémie ; thyréotrope : hypothyroïdie ; gonadotrope : aménorrhée, baisse de libido
@@ -24176,12 +24189,14 @@ x Ondes F en toit d’usine ⇄ Ligne de base sans onde F
 ~ Embolie sans facteur déclenchant, quel bilan ? Vrai ou faux ?
 + Une radiographie de thorax est faite ⇄ Une endoscopie haute est faite
 + NFS, calcémie et bilan hépatique ⇄ Caryotype et immunophénotypage
+~ Phlébite sans cause : jusqu’où chercher un cancer ? Vrai ou faux ?
 
 @ r61-mtev2-cancer
 = MTEV non provoquée : recherche de cancer, vrai ou faux ? ⇒ Examen clinique, biologie simple, radiographie thoracique, dépistages
 ~ Thrombose inexpliquée et tumeur cachée : vrai ou faux ?
 ~ Quel bilan tumoral après une phlébite spontanée ? Vrai ou faux ?
 + Une perte de poids fait élargir le bilan ⇄ Une récidive sous anticoagulant est sans valeur d’alerte
+~ Thrombose spontanée à 62 ans : TEP, marqueurs ou simple examen ? Vrai ou faux ?
 
 @ r61-peric-m3-tam2
 = Diagnostic de tamponnade : vrai ou faux ? ⇒ Vrai/Faux
@@ -24189,6 +24204,7 @@ x Ondes F en toit d’usine ⇄ Ligne de base sans onde F
 ~ Épanchement péricardique menaçant, l’écho : vrai ou faux ?
 + Un pouls paradoxal est évocateur ⇄ Un souffle diastolique est évocateur
 + L’ECG peut montrer une alternance électrique ⇄ L’ECG montre une onde delta
+~ Cœur comprimé : que voit l’échographie, que donner ? Vrai ou faux ?
 
 @ r61-peric-z2-tam1
 = Tamponnade : vrai ou faux ? ⇒ Vrai/Faux
@@ -24196,6 +24212,7 @@ x Ondes F en toit d’usine ⇄ Ligne de base sans onde F
 ~ Tamponnade, les gestes : vrai ou faux ?
 x Un diurétique soulage le cœur ⇄ Les diurétiques sont à éviter
 x La ventilation en pression positive aide ⇄ La ventilation en pression positive aggrave
+~ Remplir, drainer, regarder la veine cave : le cœur comprimé, vrai ou faux ?
 
 @ r61-peric-i3-et1
 = Étiologies de la péricardite aiguë : vrai ou faux ? ⇒ Vrai/Faux
@@ -24203,6 +24220,7 @@ x La ventilation en pression positive aide ⇄ La ventilation en pression positi
 ~ D’où vient une péricardite ? Vrai ou faux ?
 + Un lupus peut en être la cause ⇄ Une arthrose peut en être la cause
 + Un cancer du poumon peut en être la cause ⇄ Un cancer de la peau en est la première cause
+~ Virus, cancer, tuberculose : l’origine d’une péricardite, vrai ou faux ?
 
 @ r61-bav-l3-pace1
 = Indications du stimulateur cardiaque définitif : vrai ou faux ? ⇒ Vrai/Faux
@@ -24210,6 +24228,7 @@ x La ventilation en pression positive aide ⇄ La ventilation en pression positi
 ~ Stimuler un cœur trop lent : vrai ou faux ?
 + Bloc alternant ⇄ Bloc de branche droit isolé
 + BAV du 2e degré Mobitz 2 ⇄ BAV du 1er degré asymptomatique
+~ Syncopes, pauses, bloc complet : à qui poser un stimulateur ? Vrai ou faux ?
 
 @ r61-adhy-a3-psy1
 = Hyperprolactinémie sous antipsychotique : vrai ou faux ? ⇒ Vrai/Faux
@@ -24217,6 +24236,7 @@ x La ventilation en pression positive aide ⇄ La ventilation en pression positi
 ~ Galactorrhée sous rispéridone : vrai ou faux ?
 x Le traitement est arrêté sans avis ⇄ L’aripiprazole est une alternative
 x Un agoniste dopaminergique est donné d’emblée ⇄ Un agoniste dopaminergique expose à une rechute psychotique
+~ Rispéridone et règles disparues : arrêter le traitement ? Vrai ou faux ?
 
 @ r61-hemo-x2-tdm1
 = Hémoptysie, angioscanner : vrai ou faux ? ⇒ Vrai/Faux
@@ -24231,6 +24251,7 @@ x Les artères pulmonaires saignent le plus souvent ⇄ Les artères bronchiques
 ~ Hypothyroïdie, combien et chez qui ? Vrai ou faux ?
 x La carence en iode en est la première cause en France ⇄ La thyroïdite auto-immune en est la première cause en France
 x Le dépistage général est recommandé ⇄ Un antécédent de radiothérapie cervicale en augmente le risque
+~ Sexe, âge, traitement substitutif : qui est hypothyroïdien ? Vrai ou faux ?
 
 @ r61-dt-a3-dech1
 = Plaie du pied diabétique : vrai ou faux ? ⇒ Vrai/Faux
@@ -24246,6 +24267,7 @@ x Une plaie propre reçoit un antibiotique ⇄ Une plaie propre se passe d’ant
 ~ Soigner les yeux d’un diabétique : vrai ou faux ?
 + Une vitrectomie traite une hémorragie persistante ⇄ Un collyre mydriatique traite une hémorragie persistante
 + L’équilibre tensionnel compte ⇄ L’aspirine est contre-indiquée
+~ Laser, anti-VEGF, équilibre glycémique : sauver la rétine, vrai ou faux ?
 
 @ r61-artm-h3-aaa1
 = Anévrisme de l’aorte abdominale : vrai ou faux ? ⇒ Vrai/Faux
@@ -24253,6 +24275,7 @@ x Une plaie propre reçoit un antibiotique ⇄ Une plaie propre se passe d’ant
 ~ Dilatation de l’aorte sous-rénale : vrai ou faux ?
 + Le tabac en est le premier facteur de risque ⇄ Le diabète en est le premier facteur de risque
 + Une chirurgie se discute dès 55 mm chez l’homme ⇄ Une chirurgie se discute dès 35 mm chez l’homme
+~ 45 mm sous les artères rénales : quelles affirmations sont justes ?
 
 @ r61-eos-w2-def1
 = Éosinophilie : vrai ou faux ? ⇒ Vrai/Faux
@@ -24260,6 +24283,7 @@ x Une plaie propre reçoit un antibiotique ⇄ Une plaie propre se passe d’ant
 ~ Lire un taux d’éosinophiles : vrai ou faux ?
 x Le pourcentage suffit à conclure ⇄ Le pourcentage seul est trompeur
 x Elle est attendue dans une infection bactérienne aiguë ⇄ Une helminthiase en est une cause
+~ 0,8 G/L d’éosinophiles : que faut-il penser ? Vrai ou faux ?
 
 @ r61-fer-x2-ttt1
 = Traitement de la surcharge en fer : vrai ou faux ? ⇒ Vrai/Faux
@@ -24267,6 +24291,7 @@ x Elle est attendue dans une infection bactérienne aiguë ⇄ Une helminthiase 
 ~ Hémochromatose et transfusions répétées, les soins : vrai ou faux ?
 x L’objectif de ferritine est supérieur à 300 µg/L ⇄ L’objectif de ferritine est inférieur à 50 µg/L au début
 x L’alcool est sans effet sur le foie surchargé ⇄ L’alcool aggrave l’atteinte du foie
+~ Hémochromatose, vitamine C, anémie : quel soin ? Vrai ou faux ?
 
 @ r61-hta-n3-def1
 = Définition de l’HTA : seuils de mesure, vrai ou faux ? ⇒ Vrai/Faux
@@ -24274,6 +24299,7 @@ x L’alcool est sans effet sur le foie surchargé ⇄ L’alcool aggrave l’at
 ~ Tension, les seuils selon l’appareil et le lieu : vrai ou faux ?
 + MAPA de nuit : seuil 120/70 mmHg ⇄ MAPA de nuit : seuil 140/90 mmHg
 + Règle des 3 en automesure ⇄ Règle des 10 en automesure
+~ Brassard à la maison ou chez le médecin : mêmes seuils ? Vrai ou faux ?
 
 @ r61-ekg-m3-hvg1
 = Hypertrophie ventriculaire gauche à l’ECG : vrai ou faux ? ⇒ Vrai/Faux
@@ -24281,6 +24307,7 @@ x L’alcool est sans effet sur le foie surchargé ⇄ L’alcool aggrave l’at
 ~ HTA ancienne, que montre l’ECG ? Vrai ou faux ?
 + L’axe peut être dévié à gauche ⇄ L’axe est dévié à droite
 + L’échographie est plus sensible ⇄ L’ECG est plus sensible que l’échographie
+~ Cœur musclé par des années de tension haute : quel tracé ? Vrai ou faux ?
 
 @ r61-ekg-n3-tv1
 = Tachycardie ventriculaire : critères ECG, vrai ou faux ? ⇒ Vrai/Faux
@@ -24288,6 +24315,7 @@ x L’alcool est sans effet sur le foie surchargé ⇄ L’alcool aggrave l’at
 ~ TV ou pas ? Vrai ou faux ?
 + Un complexe de capture ou de fusion la signe ⇄ Un retard gauche typique la signe
 + Un antécédent d’infarctus la rend probable ⇄ Un cœur sain la rend probable
+~ Rythme large à 180/min après un vieil infarctus : vrai ou faux ?
 
 @ r61-peric-d3-ttt1
 = Colchicine dans la péricardite aiguë : vrai ou faux ? ⇒ Vrai/Faux
@@ -24304,6 +24332,7 @@ x L’alcool est sans effet sur le foie surchargé ⇄ L’alcool aggrave l’at
 ~ Soigner un péricarde enflammé : vrai ou faux ?
 + Aspirine à forte dose possible ⇄ Aspirine à dose antiagrégante suffisante
 + Le repos dure au moins le temps des symptômes ⇄ Le sport reprend dès le premier jour sans douleur
+~ Footballeur guéri d’une péricardite : quand rejoue-t-il ? Vrai ou faux ?
 
 @ r61-artm-m3-trt1
 = Traitement de l’artériopathie des membres inférieurs : vrai ou faux ? ⇒ Vrai/Faux
@@ -24318,6 +24347,7 @@ x L’alcool est sans effet sur le foie surchargé ⇄ L’alcool aggrave l’at
 ~ ECG et douleur soulagée assis penché en avant : vrai ou faux ?
 + Le sus-décalage est diffus et concave ⇄ Le sus-décalage a un miroir
 + L’ECG peut être normal ⇄ L’ECG est anormal chez chaque patient
+~ Péricardite : comment l’ECG change-t-il au fil des jours ? Vrai ou faux ?
 
 @ r61-thyx-g3-ats1
 = Antithyroïdiens de synthèse : vrai ou faux ? ⇒ Vrai/Faux
@@ -24333,6 +24363,7 @@ x L’alcool est sans effet sur le foie surchargé ⇄ L’alcool aggrave l’at
 ~ Affirmer et suivre un Basedow : vrai ou faux ?
 + La TSH reste basse plusieurs mois ⇄ La TSH se normalise en 48 heures
 + Une orbitopathie suffit à orienter ⇄ Une douleur cervicale suffit à orienter
+~ Goitre, tremblements, gros yeux : comment confirmer et suivre ? Vrai ou faux ?
 
 @ r61-thyx-o3-bas1
 = Maladie de Basedow : critères diagnostiques, vrai ou faux ? ⇒ Vrai/Faux
@@ -24340,6 +24371,7 @@ x L’alcool est sans effet sur le foie surchargé ⇄ L’alcool aggrave l’at
 ~ TRAK, scintigraphie et suivi : vrai ou faux ?
 + Le goitre est vasculaire ⇄ Le goitre est pierreux
 + La fixation est diffuse et élevée ⇄ La fixation est limitée à un nodule
+~ Femme de 30 ans amaigrie, goitre soufflant : comment trancher ? Vrai ou faux ?
 
 @ r61-fa-o3-sport1
 = Fibrillation atriale et facteurs modifiables : vrai ou faux ? ⇒ Vrai/Faux
@@ -24347,6 +24379,7 @@ x L’alcool est sans effet sur le foie surchargé ⇄ L’alcool aggrave l’at
 ~ Réduire le risque de rechute d’une FA : vrai ou faux ?
 + L’apnée du sommeil est à traiter ⇄ L’apnée du sommeil est sans lien
 + Le sport d’endurance intense en augmente le risque ⇄ Le sport d’endurance intense en protège
+~ Comment éviter que l’arythmie revienne sans médicament ? Vrai ou faux ?
 
 @ r61-peric-l3-tam1
 = Péricardite grave et tamponnade : vrai ou faux ? ⇒ Vrai/Faux
@@ -24354,6 +24387,7 @@ x L’alcool est sans effet sur le foie surchargé ⇄ L’alcool aggrave l’at
 ~ Compression aiguë du cœur, reconnaître et agir : vrai ou faux ?
 + Une fièvre au-delà de 38 °C est un critère de gravité ⇄ Un frottement est un critère de gravité
 + Les bruits du cœur sont assourdis ⇄ Les bruits du cœur sont claqués
+~ Jugulaires gonflées et tension effondrée après une péricardite : vrai ou faux ?
 
 @ r61-smn-i3-frot1
 = Frottis d’un syndrome mononucléosique : vrai ou faux ? ⇒ Vrai/Faux
@@ -27059,6 +27093,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Associe chaque durée de toux à sa qualification. ⇒ Aiguë : moins de 3 semaines ; chronique : plus de 8 semaines chez l’adulte
 ~ Toux : quel nom selon la durée ?
 ~ Aiguë, subaiguë, chronique : à quelle durée de toux ?
+~ Il tousse depuis dix jours, un mois ou un an : quel adjectif ?
 
 @ r61-toux-c3-def1
 = Durée de toux de l’adulte et qualification : appariez. ⇒ Appariement
@@ -27106,6 +27141,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Associer chaque dyslipidémie à sa description ⇒ Appariement
 ~ Dyslipidémies : qu’est-ce qui caractérise chacune ?
 ~ Reliez le type de dyslipidémie à ses traits.
+~ LDL seul, triglycérides seuls, les deux : quel type de dyslipidémie ?
 
 @ r61-dysl-n3-typ1
 = Associer chaque bilan lipidique au type de dyslipidémie ⇒ Appariement
@@ -27159,21 +27195,25 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Associer chaque examen de l’artériopathie à son intérêt ⇒ Appariement
 ~ AOMI : à quoi sert chaque examen ?
 ~ Artères des jambes : quel examen pour quoi ?
+~ IPS, doppler, pression d’orteil : à quoi sert chaque mesure ?
 
 @ r61-ekg-e3-sin1
 = Forme de dysfonction sinusale et ECG : appariez. ⇒ Appariement
 ~ Sinus défaillant : quel tracé pour quelle forme ?
 ~ Dysfonction sinusale : que montre l’ECG ?
+~ Pause, bradycardie ou bloc sino-atrial : quel tracé ?
 
 @ r61-ekg-j3-pace1
 = Associer chaque stimulation à son aspect ECG ⇒ Appariement
 ~ Pacemaker : quel aspect selon le mode ?
 ~ Stimulation atriale ou ventriculaire : que voit-on ?
+~ Spike devant P ou devant QRS : quelle chambre est stimulée ?
 
 @ r61-ulj-i3-pho1
 = Associer chaque aspect d’ulcère à son type ⇒ Appariement
 ~ Ulcère de jambe : quel type selon l’aspect ?
 ~ Regardez l’ulcère : veineux, artériel ou autre ?
+~ Bords en pente, à l’emporte-pièce ou nécrose très douloureuse : quel ulcère ?
 
 @ edn-208-ald
 = Implications médico-sociales de l’insuffisance respiratoire chronique : vrai ou faux ? ⇒ ALD 14 si IRC grave
@@ -27185,31 +27225,37 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Imagerie d’une péricardite aiguë : vrai ou faux ? ⇒ Échographie systématique ; normale n’élimine pas
 ~ Échographie et péricardite : vrai ou faux ?
 ~ Péricardite : quels examens d’image ? Vrai ou faux ?
+~ Écho, radio, IRM : que valent-elles dans la péricardite ? Vrai ou faux ?
 
 @ edn-228-14-qc
 = Soins locaux d’un ulcère de jambe : vrai ou faux ? ⇒ Lavage à l’eau ou au sérum, pas d’antiseptique, détersion mécanique, pansement selon l’exsudat
 ~ Panser un ulcère de jambe : vrai ou faux ?
 ~ Ulcère de jambe : que mettre sur la plaie ? Vrai ou faux ?
+~ Eau, antiseptique, alginate, prélèvement : la plaie de jambe, vrai ou faux ?
 
 @ edn-243-frequence
 = Prévalence de l’hypothyroïdie : vrai ou faux ? ⇒ Fréquente, surtout chez la femme et avec l’âge ; forme fruste plus fréquente
 ~ Hypothyroïdie : qui est touché ? Vrai ou faux ?
 ~ L’hypothyroïdie en population générale : vrai ou faux ?
+~ Femmes, âge, forme fruste : la thyroïde paresseuse, vrai ou faux ?
 
 @ r61-abve-retrait
 = Vrai ou faux sur le retrait d’un cathéter veineux ? ⇒ Retrait dès qu’il n’est plus utile
 ~ Quand enlever une voie veineuse ? Vrai ou faux ?
 ~ Ôter un cathéter : vrai ou faux ?
+~ Cathéter devenu inutile : comment l’enlever ? Vrai ou faux ?
 
 @ r61-abve-surveillance
 = Vrai ou faux sur la surveillance d’un cathéter veineux ? ⇒ Évaluer chaque jour l’utilité du cathéter
 ~ Patient perfusé : que vérifier ? Vrai ou faux ?
 ~ Voie veineuse en place : quels soins ? Vrai ou faux ?
+~ Cathéter posé depuis trois jours : que surveiller ? Vrai ou faux ?
 
 @ r61-mtmv-apa
 = Vrai ou faux sur l’activité physique adaptée (APA) ? ⇒ Prescriptible par tout médecin
 ~ L’APA sur ordonnance : vrai ou faux ?
 ~ Activité physique prescrite à un malade : vrai ou faux ?
+~ Du sport sur ordonnance pour un diabétique : vrai ou faux ?
 
 @ r61-ic2-epid
 = Épidémiologie de l’insuffisance cardiaque : vrai ou faux ? ⇒ Fréquente, âgée, 1re cause d’hospitalisation après 65 ans, pronostic sévère
@@ -27300,26 +27346,31 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Associe chaque surcharge à son traitement. ⇒ Hémochromatose : saignées ; surcharge transfusionnelle : chélateurs
 ~ Trop de fer : quelle conduite dans chaque situation ?
 ~ Surcharge en fer : relie chaque patient à sa prise en charge.
+~ HFE, transfusions répétées ou simple apparenté : quelle conduite ?
 
 @ r61-ic-d3-comp1
 = Complication de l’IC et prise en charge : appariez. ⇒ Appariement
 ~ Insuffisance cardiaque : quel traitement pour chaque complication ?
 ~ Relie chaque problème d’un insuffisant cardiaque à sa solution.
+~ Mort subite, fer bas, bloc de branche : que proposer à l’insuffisant cardiaque ?
 
 @ r61-ic2-cx
 = Associe chaque complication de l’IC à sa prise en charge. ⇒ Mort subite : DAI ; FA : anticoagulation ; carence martiale : fer IV
 ~ Cœur défaillant : à chaque complication, sa réponse.
 ~ IC compliquée : relie chaque situation à la mesure adaptée.
+~ FE à 30 %, FA, QRS à 160 ms : quelle mesure ?
 
 @ r61-hta-def
 = Associe chaque méthode de mesure à son seuil d’HTA ⇒ Appariement méthodes et seuils d’HTA
 ~ À partir de quel chiffre parle-t-on d’HTA selon la mesure ?
 ~ Cabinet, automesure, MAPA : à chacun son seuil.
+~ Cabinet, maison, nuit : dès quel chiffre l’HTA ?
 
 @ r61-hta-o3-bb1
 = Associer chaque profil tensionnel à son diagnostic ⇒ Appariement
 ~ Tension au cabinet et ailleurs : quel diagnostic pour chaque profil ?
 ~ Relie chaque couple de mesures tensionnelles à son interprétation.
+~ Haute au cabinet, normale ailleurs, ou l’inverse : quel diagnostic ?
 
 @ r61-ekg-bav
 = Associe chaque aspect au degré de BAV ⇒ PR > 200 ms fixe : BAV 1
@@ -27335,11 +27386,13 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Associe chaque axe hypophysaire à son bilan statique. ⇒ Corticotrope : cortisol 8 h ; thyréotrope : T4L et TSH ; gonadotrope : testostérone ou œstradiol, LH, FSH ; somatotrope : IGF-1
 ~ Hypophyse : que doser pour explorer chaque axe ?
 ~ Relie chaque axe hormonal à ses dosages de base.
+~ Cortisol, T4, IGF-1 : quel axe hypophysaire évalue chacun ?
 
 @ r61-adhy-m3-bil1
 = Associer chaque axe hypophysaire à son bilan statique ⇒ Appariement
 ~ Bilan hypophysaire : quel dosage pour quel axe ?
 ~ Axe par axe, relie l’hypophyse à sa prise de sang.
+~ Thyroïde, surrénale, gonades : que doser pour tester l’hypophyse ?
 
 @ r61-bioth-i3-cib1
 = Associer chaque famille de thérapie ciblée à sa caractéristique ⇒ Appariement
@@ -27350,26 +27403,31 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Associez chaque examen d’imagerie à son indication dans l’IRC. ⇒ Scintigraphie V/Q → maladie thromboembolique chronique
 ~ IRC : que cherche chaque examen d’imagerie ?
 ~ Relie chaque image à la question posée dans l’IRC.
+~ Scanner, échocardiographie, scintigraphie : que cherche-t-on chez l’insuffisant respiratoire ?
 
 @ r61-fa-m3-for1
 = Associer chaque forme de FA à sa définition ⇒ Appariement
 ~ FA : quelle durée pour chaque forme ?
 ~ Relie chaque type de fibrillation atriale à sa définition.
+~ Deux jours, un mois ou pour toujours : quelle FA ?
 
 @ r61-fa-o3-cls1
 = Associer chaque FA à sa forme clinique ⇒ Appariement
 ~ FA : quelle forme ou quel traitement pour chaque situation ?
 ~ Relie chaque histoire de FA à sa catégorie.
+~ Arrêt spontané, cardioversion au dixième jour, valve mécanique : quelle étiquette ?
 
 @ r61-hem-d3-mel1
 = Test de mélange : résultat et cause du TCA allongé, appariez. ⇒ Appariement
 ~ TCA long : que déduire du test de mélange ?
 ~ Relie chaque résultat du mélange avec un plasma témoin à sa cause.
+~ TCA corrigé ou non par un plasma normal : quelle cause ?
 
 @ edn-211-coeur
 = Associe chaque atteinte extrarespiratoire de la sarcoïdose à son expression. ⇒ Œil : uvéite ; cœur : BAV, troubles du rythme ; peau : lupus pernio ; rein : hypercalciurie
 ~ Sarcoïdose hors du poumon : quel signe pour chaque organe ?
 ~ Relie chaque organe touché par la sarcoïdose à son expression.
+~ Cœur, œil, peau, rein : comment s’y montre la sarcoïdose ?
 
 @ r61-pid-b3-pnc1
 = Pneumoconiose et population exposée : appariez. ⇒ Appariement
@@ -27994,6 +28052,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Range chaque situation : urgence hypertensive ou HTA sévère sans atteinte aiguë ? ⇒ Urgence : HTA sévère + atteinte aiguë d’organe ; sinon simple poussée
 ~ Chiffres tensionnels très élevés : urgence hypertensive ou non ?
 ~ Quelles situations sont de vraies urgences hypertensives ?
+~ OAP, céphalée simple ou AVC à 220/120 : vraie urgence ?
 
 @ r61-fdr-ap-intensite
 = Range chaque activité : intensité modérée ou élevée ? ⇒ Modérée : marche rapide ; élevée : course
@@ -28048,11 +28107,13 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Range chaque élément : OAP cardiogénique ou lésionnel ? ⇒ Cardiogénique : pression capillaire haute, BNP élevé ; lésionnel : sepsis, BNP normal
 ~ Œdème pulmonaire : cardiogénique ou lésionnel ?
 ~ Que suggère chaque élément : OAP du cœur ou lésion pulmonaire ?
+~ BNP à 3 000 ou pneumonie grave : quelle origine à cet œdème pulmonaire ?
 
 @ r61-ic2-physio
 = Range chaque signe : insuffisance cardiaque gauche ou droite ? ⇒ Gauche : congestion pulmonaire ; droite : congestion systémique
 ~ Cœur défaillant : signe gauche ou signe droit ?
 ~ Trie ces signes : insuffisance cardiaque gauche ou droite.
+~ Crépitants, grosses jambes, foie douloureux : quel ventricule lâche ?
 
 @ r61-artm-revasc
 = Revascularisation indiquée ou non ? ⇒ Indiquée : ischémie menaçante, claudication invalidante réfractaire ; non : AOMI asymptomatique
@@ -28211,6 +28272,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Classe les étapes du traitement d’une insuffisance surrénale aiguë. ⇒ Prélever cortisol et ACTH, hydrocortisone 100 mg, remplissage, traiter la cause
 ~ Insuffisance surrénale aiguë : quels gestes, dans quel ordre ?
 ~ Ordonne la prise en charge d’une crise surrénalienne.
+~ Addisonien en choc : quels gestes l’un après l’autre ?
 
 @ r61-adhy-prl-ordre
 = Classe les étapes devant une hyperprolactinémie. ⇒ Contrôle, βhCG et médicaments, TSH et créatinine, IRM
@@ -28227,6 +28289,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Classe les étapes de la formation de la plaque d’athérome. ⇒ Entrée du LDL, oxydation, macrophages spumeux, strie lipidique, plaque fibrolipidique
 ~ Du LDL à la plaque : quelles étapes se succèdent ?
 ~ Ordonne la naissance d’une plaque d’athérome.
+~ Comment une artère saine se bouche-t-elle, étape par étape ?
 
 @ r61-ulj-m3-cic1
 = Cicatrisation d’un ulcère : remettre les phases dans l’ordre ⇒ Ordre
@@ -32412,6 +32475,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Qu’est-ce qui explique un purpura de Bateman ?
 ~ 85 ans, prednisone, ecchymoses du dos des mains au moindre choc : quelle cause ?
 - Hémophilie / Cirrhose / Maltraitance certaine
+~ Peau fine, soleil et corticoïdes : pourquoi ces ecchymoses de l’aîné ?
 
 @ r61-v71-215-11
 = Purpura autour des poils et gencives gonflées : quel manque ? ⇒ Vitamine C
@@ -32461,6 +32525,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Pourquoi faire boire le patient pendant la palpation du cou ?
 ~ Cou bombé en avant, patiente qui avale une gorgée : que fait le nodule ?
 - Il pâlit / Il se vide / Il tourne
+~ Le patient avale : quel mouvement prouve que la masse est thyroïdienne ?
 
 @ r61-v71-215-13
 = Purpura des jambes : quel caractère oriente vers une vascularite ? ⇒ Relief palpable
@@ -32558,6 +32623,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel virus de la salive provoque la maladie du baiser ?
 ~ 17 ans, angine à fausses membranes, rate palpable : quel virus ?
 - Influenza / Rhinovirus / Varicelle-zona
+~ Monospot positif chez un lycéen : quel virus en est responsable ?
 
 @ r61-v71-244-16
 = Quel siège de céphalée fait penser à une masse de la selle turcique ? ⇒ Rétro-orbitaire ou frontale
@@ -32660,6 +32726,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quelle urgence expliquer par un méléna sous AINS ?
 ~ Ibuprofène depuis dix jours, vertiges debout, selles goudron : quelle cause ?
 - Saignement du psoas / Drépanocytose / Hématurie macroscopique
+~ Selles noires et Hb qui s’effondre en deux jours : quelle cause ?
 
 @ r61-v71-213-40
 = Blastes sur la NFS : dans quel délai appeler l’hématologue ? ⇒ Le jour même
@@ -32894,6 +32961,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ TSH demandée devant toute FA : quelle maladie cherche-t-on ?
 ~ FA à 48 ans, a maigri, tremble, ne supporte plus la chaleur : quelle cause ?
 - Hypothyroïdie / Diabète / Acromégalie
+~ Quel excès hormonal fait fibriller l’oreillette ?
 
 @ r61-v71-203-10
 = Le ventre rentre quand le thorax se gonfle : quel est ce signe ? ⇒ Respiration paradoxale
@@ -33200,6 +33268,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel concentré manque à l’hémophile A ?
 ~ Hémophile A, coup à la tête à l’instant : quel concentré avant le scanner ?
 - Facteur X / Facteur XII / Facteur V
+~ Quel concentré garde-t-il chez lui, l’hémophile de type A ?
 
 @ r61-v71-237-10
 = Extrasystoles ventriculaires, échographie normale : quelle attitude ? ⇒ Rassurer

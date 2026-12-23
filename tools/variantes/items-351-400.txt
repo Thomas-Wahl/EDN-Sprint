@@ -203,6 +203,7 @@ x Le délire est bien organisé ⇄ Le délire est mal organisé
 = Associe chaque situation au mode d’hospitalisation adapté. ⇒ Tiers présent : SDT ; aucun tiers et péril imminent : péril imminent ; ordre public : SDRE
 ~ Psychiatrie : quel mode d’admission pour quel patient ?
 ~ Relie la situation au type d’hospitalisation.
+~ Sœur présente, personne pour signer, trouble public : quelle admission ?
 
 @ r61-agit-sedation
 = Associe chaque situation au traitement sédatif privilégié. ⇒ Sevrage alcoolique : benzodiazépine ; délire aigu : antipsychotique ; insuffisance respiratoire : pas de BZD
@@ -326,6 +327,7 @@ x Le délire est bien organisé ⇄ Le délire est mal organisé
 = Associer chaque élément à l’orientation évoquée devant une agitation. ⇒ Appariement
 ~ Agitation : organique ou psychiatrique ?
 ~ Relie chaque signe à l’origine de l’agitation.
+~ Vigilance qui varie ou délire structuré : quelle origine à l’agitation ?
 
 @ r61-agit-y-ag1
 = Patient agité aux urgences : ordre de la démarche ? ⇒ Sécurité
@@ -4540,6 +4542,7 @@ x Le ventre respire normalement ⇄ Le ventre ne suit plus la respiration
 ~ Soigner une pancréatite : que sais-tu ?
 ~ Pancréatite, quels traitements ? Vrai ou faux ?
 + Une hydratation IV est la base ⇄ Une restriction hydrique est la base
+~ Pancréatite aux urgences : comment soulager et nourrir ? Vrai ou faux ?
 
 @ lot-358-14
 = Classe la stratégie step-up devant une nécrose infectée. ⇒ Antibiotiques, attente de l’enkystement, drainage percutané ou endoscopique, nécrosectomie si échec
@@ -9378,6 +9381,7 @@ x Le lever attend la consolidation ⇄ Le lever est précoce
 ~ Trouver l’origine d’une pancréatite aiguë : vrai ou faux ?
 + Alcool : homme jeune ou d’âge moyen ⇄ Alcool : femme de plus de 70 ans
 + La triglycéridémie est dosée ⇄ La triglycéridémie est inutile
+~ Femme de 55 ans, cytolyse brève : calcul ou bouteille ? Vrai ou faux ?
 
 @ r61-panc-q3-cau1
 = Pancréatite aiguë : mécanismes des deux causes principales, vrai ou faux ? ⇒ Vrai/Faux
@@ -9385,6 +9389,7 @@ x Le lever attend la consolidation ⇄ Le lever est précoce
 ~ Calcul, alcool et pancréas : vrai ou faux ?
 x Une hypocalcémie en est une cause ⇄ Une hypercalcémie en est une cause
 x Un verre isolé en est la cause habituelle ⇄ Une CPRE peut en être la cause
+~ Calcul qui migre, boisson, autres causes : la pancréatite, vrai ou faux ?
 
 @ r61-panq-h3-def1
 = Attaque de panique et trouble panique, durées : vrai ou faux ? ⇒ Vrai/Faux
@@ -9392,6 +9397,7 @@ x Un verre isolé en est la cause habituelle ⇄ Une CPRE peut en être la cause
 ~ Crises d’angoisse répétées, les délais : vrai ou faux ?
 + Le pic arrive en moins de 10 minutes ⇄ Le pic arrive après 2 heures
 + Des évitements apparaissent souvent ⇄ Des hallucinations apparaissent souvent
+~ Cœur qui s’emballe, peur de mourir : combien de temps ? Vrai ou faux ?
 
 @ r61-panq-n3-def1
 = Attaque de panique : définition, vrai ou faux ? ⇒ Vrai/Faux
@@ -9399,6 +9405,7 @@ x Un verre isolé en est la cause habituelle ⇄ Une CPRE peut en être la cause
 ~ Qu’appelle-t-on une attaque de panique ? Vrai ou faux ?
 + Au moins 4 symptômes sur 13 ⇄ Au moins 8 symptômes sur 13
 + Elle peut réveiller le patient la nuit ⇄ Elle épargne le sommeil
+~ Sueurs, souffle court, peur de mourir soudaine : vrai ou faux ?
 
 @ r61-panq-o3-tp1
 = Trouble panique : définition, vrai ou faux ? ⇒ Vrai/Faux
@@ -9406,6 +9413,7 @@ x Un verre isolé en est la cause habituelle ⇄ Une CPRE peut en être la cause
 ~ Quand la panique devient un trouble : vrai ou faux ?
 + Un changement de comportement peut en faire partie ⇄ Une amnésie en fait partie
 + La cause toxique est écartée ⇄ Le café en est la cause requise
+~ Il évite le métro depuis sa troisième crise : vrai ou faux ?
 
 @ r61-panq-r2-def1
 = Trouble panique : durée et anticipation, vrai ou faux ? ⇒ Vrai/Faux
@@ -9413,6 +9421,7 @@ x Un verre isolé en est la cause habituelle ⇄ Une CPRE peut en être la cause
 ~ Peur d’avoir peur : vrai ou faux ?
 x Une crise prouve un trouble chronique ⇄ Une crise peut rester sans suite
 x Un déclencheur est requis ⇄ Une crise peut survenir sans déclencheur
+~ Une crise en juin, la peur en juillet : vrai ou faux ?
 
 @ r61-app-w2-age1
 = Appendicite du sujet âgé : vrai ou faux ? ⇒ Vrai/Faux
@@ -9420,6 +9429,7 @@ x Un déclencheur est requis ⇄ Une crise peut survenir sans déclencheur
 ~ Appendice infecté chez une personne âgée : vrai ou faux ?
 x La perforation est rare ⇄ La perforation est plus fréquente
 x Un cancer du cæcum est hors de cause ⇄ Un cancer du cæcum est recherché
+~ Vieille dame au ventre douloureux, peu chaude : vrai ou faux ?
 
 @ r61-prot-o3-inf1
 = Infection de prothèse articulaire : vrai ou faux ? ⇒ Vrai/Faux
@@ -10065,11 +10075,13 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 = Associer chaque élément à la cause de pancréatite aiguë évoquée ⇒ Appariement
 ~ Pancréatite aiguë : quelle cause derrière chaque élément ?
 ~ Indice étiologique : à quelle pancréatite pense-t-on ?
+~ ALAT à 5 N, triglycérides à 15 g/L ou alcool : quelle pancréatite ?
 
 @ r61-hdig-endoscopie
 = Endoscopie dans les hémorragies digestives : vrai ou faux ? ⇒ Haute dans les 24 h, diagnostique et thérapeutique ; coloscopie préparée si basse
 ~ Endoscopie pour saignement digestif : quand et comment ? Vrai ou faux ?
 ~ Fibroscopie en urgence pour hématémèse : vrai ou faux ?
+~ L’endoscopie d’un patient qui vomit du sang : vrai ou faux ?
 
 @ r61-app-epid
 = Épidémiologie de l’appendicite : vrai ou faux ? ⇒ Pic entre 10 et 20 ans, rare avant 3 ans, mortalité très faible sauf sujet âgé
@@ -10301,11 +10313,13 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 = Complication précoce ou tardive d’une ostéosynthèse ? ⇒ Précoces : infection, hématome, syndrome des loges ; tardives : pseudarthrose, cal vicieux, rupture
 ~ Ostéosynthèse : la complication est-elle précoce ou tardive ?
 ~ Os opéré : trie ces complications, précoces ou tardives.
+~ Trois jours ou un an après la plaque : quand survient cette complication ?
 
 @ r61-agit-orientation
 = Élément orientant vers une cause psychiatrique ou non psychiatrique ? ⇒ Organique : âge > 40 ans, confusion, hallucinations visuelles, signes neurologiques, fièvre
 ~ Agitation : piste psychiatrique ou non ?
 ~ Patient agité : l’indice oriente-t-il vers la psychiatrie ou ailleurs ?
+~ Voix, visions, désorientation : psychiatrie ou médecine ?
 
 @ lot-366-06
 = Traitement post-exposition au VIH recommandé ou non ? ⇒ Recommandé : source VIH+ avec charge virale détectable, exposition significative ; non : source indétectable
@@ -11408,6 +11422,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Que dire au patient sur la durée de sa crise d’angoisse aiguë ?
 ~ Palpitations et peur de mourir depuis un quart d’heure : quand cela finira-t-il ?
 - 12 à 24 heures / 3 à 4 heures / 1 semaine
+~ Attaque de panique : en combien de temps s’éteint-elle d’habitude ?
 
 @ r61-v71-354-13
 = Occlusion sur bride : quel produit avaler pour prédire la levée ? ⇒ Gastrografine
@@ -11462,6 +11477,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Où siège l’obstacle quand le temps inspiratoire est long et bruyant ?
 ~ 2 ans, 23 h, toux rauque, bruit en inspirant : quel étage ?
 - Bronches segmentaires / Diaphragme / Œsophage
+~ Bruit rauque quand il inspire, voix changée : quel étage obstrué ?
 
 @ r61-v71-359-22
 = Fièvre et essoufflement quelques heures après l’étable : quelle maladie ? ⇒ Pneumopathie d’hypersensibilité

@@ -1448,6 +1448,7 @@ x Les œdèmes apparaissent avant toute prise de poids ⇄ Le poids augmente ava
 = Associe chaque méthode à sa caractéristique. ⇒ Cockcroft : clairance en mL/min selon le poids ; CKD-EPI : DFG indexé ; urines de 24 h : clairance mesurée
 ~ Estimer le DFG : que sais-tu de chaque méthode ?
 ~ Relie chaque méthode de mesure rénale à sa particularité.
+~ Poids, indexation, urines de 24 heures : quelle méthode utilise quoi ?
 
 @ edn-258-echo
 = Insuffisance rénale suspecte d’obstacle : premier examen ? ⇒ Échographie rénale
@@ -2955,6 +2956,7 @@ x Un anticoagulant suffit à expliquer une hématurie ⇄ Sous anticoagulant, on
 = Associez chaque néphropathie vasculaire à son contexte typique. ⇒ Emboles de cholestérol → après artériographie
 ~ Quel patient pour quelle maladie des vaisseaux du rein ?
 ~ Relie chaque atteinte vasculaire rénale à son terrain.
+~ HTA ancienne, FA, coronarographie récente : quel rein malade ?
 
 @ edn-263-schizocytes
 = Critères biologiques d’une microangiopathie thrombotique ? ⇒ Schizocytes ; Haptoglobine effondrée ; Thrombopénie ; Test de Coombs négatif
@@ -3970,6 +3972,7 @@ x Le sel protège des calculs ⇄ Trop de sel favorise les calculs
 = Associer chaque type de calcul à sa caractéristique. ⇒ Appariement
 ~ Calculs : lequel a quel trait ?
 ~ Relie chaque calcul à ce qui le distingue.
+~ Oxalate, acide urique, struvite, cystine : quel signe particulier ?
 
 @ r61-lith-v-pec
 = Colique néphrétique simple, calcul urétéral de 4 mm : conduite ? ⇒ AINS et filtration des urines
@@ -4556,6 +4559,7 @@ x Le sel protège des calculs ⇄ Trop de sel favorise les calculs
 = Cause d’hypoventilation et mécanisme : appariez. ⇒ Appariement
 ~ Il ne respire pas assez : quelle partie de la commande est en cause ?
 ~ Relie la cause d’hypoventilation à son mécanisme.
+~ Opiacés, myasthénie, cyphoscoliose : pourquoi respire-t-il trop peu ?
 
 @ r61-el-d3-hk1
 = Hypokaliémie avec kaliurie basse : causes ? ⇒ Diarrhée chronique ; Abus de laxatifs ; Fistule digestive basse
@@ -6762,6 +6766,7 @@ x La vitamine D est utile ⇄ La vitamine D est arrêtée
 = Associe chaque échelle à l’âge d’utilisation. ⇒ EVENDOL avant 7 ans, visages dès 4 ans, EVA dès 6 ans
 ~ Douleur de l’enfant : quelle échelle à quel âge ?
 ~ Relie chaque enfant à son échelle.
+~ EVENDOL, visages ou règle graduée : pour quel âge ?
 
 @ r61-dab-enfant-medical
 = Causes médicales de douleur abdominale aiguë de l’enfant ? ⇒ Pneumopathie de la base ; Acidocétose diabétique ; Pyélonéphrite ; Vascularite à IgA
@@ -7412,6 +7417,7 @@ x Un bébé trop calme a rarement mal ⇄ Un bébé trop calme peut avoir très 
 ~ Lumbago : faut-il une image ?
 ~ Mal de dos récent et imagerie : tri du vrai et du faux.
 + Un scanner est possible si l’IRM est contre-indiquée ⇄ Une échographie remplace l’IRM contre-indiquée
+~ Dos bloqué depuis trois jours : quelles images demander ? Vrai ou faux ?
 
 @ edn-270-06-qc
 = Bilan biologique devant une lombalgie avec drapeaux rouges ? ⇒ Électrophorèse des protéines sériques ; CRP ; Calcémie ; Hémocultures si fièvre
@@ -12806,6 +12812,7 @@ x Des diverticules sans symptôme s’opèrent ⇄ Des diverticules sans symptô
 ~ Hémorroïdes : que sais-tu de leur siège ?
 ~ Internes ou externes, quelles hémorroïdes ? Vrai ou faux ?
 + Internes : rectorragies indolores ⇄ Internes : rectorragies douloureuses
+~ Hémorroïdes : laquelle saigne, laquelle fait mal ? Vrai ou faux ?
 
 @ r61-hemr-m-ie1
 = Associer type d’hémorroïdes et caractéristique ⇒ Associer
@@ -12834,6 +12841,7 @@ x Des diverticules sans symptôme s’opèrent ⇄ Des diverticules sans symptô
 ~ Avant d’accuser des hémorroïdes : que sais-tu ?
 ~ Sang rouge à l’anus : vrai ou faux ?
 + Un toucher rectal est fait ⇄ Un toucher rectal est inutile
+~ 58 ans, sang sur le papier : hémorroïdes sans autre examen ? Vrai ou faux ?
 
 @ r61-hemr-w2-trt1
 = Traitement de la thrombose hémorroïdaire externe : vrai ou faux ? ⇒ Vrai/Faux
@@ -12846,6 +12854,7 @@ x Des diverticules sans symptôme s’opèrent ⇄ Des diverticules sans symptô
 ~ Hémorroïdes : que sais-tu des soins ?
 ~ Soigner des hémorroïdes : vrai ou faux ?
 + La chirurgie vient après échec des autres moyens ⇄ La chirurgie vient en première intention
+~ Fibres, ligature, codéine : soulager les hémorroïdes, vrai ou faux ?
 
 @ r61-v70-288-01
 = Hémorroïdes internes gênantes malgré le transit : quel geste au cabinet ? ⇒ Ligature élastique
@@ -12908,6 +12917,7 @@ x Des diverticules sans symptôme s’opèrent ⇄ Des diverticules sans symptô
 ~ Hernie de l’aine d’un enfant : que sais-tu ?
 ~ La hernie inguinale d’un petit enfant : vrai ou faux ?
 + L’ovaire peut s’y étrangler chez la fille ⇄ Le rein peut s’y étrangler
+~ Bosse de l’aine quand il pleure : quelles affirmations sont justes ?
 
 @ r61-hern-a-pec1
 = Hernie ombilicale du nourrisson : évolution habituelle ? ⇒ Fermeture avant 4-5 ans
@@ -13137,6 +13147,7 @@ x Elle se ferme seule comme une hernie ombilicale ⇄ Elle ne se ferme pas seule
 = Associe chaque situation au niveau de risque colorectal ⇒ Lynch : très élevé
 ~ Quel risque de cancer du côlon a cette personne ?
 ~ Relie chaque personne à son niveau de risque.
+~ Père opéré, rectocolite, mutation MLH1 : quel risque colique ?
 
 @ r61-kepi-col-prev
 = Mesures de prévention primaire du cancer du col ? ⇒ Vaccination HPV ; Préservatif ; Arrêt du tabac
@@ -13183,6 +13194,7 @@ x Elle se ferme seule comme une hernie ombilicale ⇄ Elle ne se ferme pas seule
 ~ Dépister un cancer : que sais-tu ?
 ~ Dépistage des cancers : tri du vrai et du faux.
 + Un test négatif n’écarte pas tout risque ⇄ Un test négatif écarte tout risque
+~ Test positif, risques, surdiagnostic : dépister un cancer, vrai ou faux ?
 
 @ r61-kepi-e-brca1
 = Porteuse d’une mutation BRCA1 : examen de surveillance mammaire dès 30 ans ? ⇒ IRM mammaire
@@ -16362,6 +16374,7 @@ x Le tabac en est la cause principale ⇄ Les poussières de bois en sont la cau
 = Range chaque ulcération linguale : bénigne probable ou cancer suspect ? ⇒ Cancer : induré, persistant ; aphte : douloureux, bref
 ~ Plaie de la langue : rassurante ou suspecte ?
 ~ Classe chaque ulcère de langue : bénin ou cancer.
+~ Halo rouge, base dure, saignement : cet ulcère de langue inquiète-t-il ?
 
 @ r61-vads-larynx
 = Cancer du larynx : vrai ou faux ? ⇒ Dysphonie précoce si glottique, dyspnée laryngée tardive
@@ -16529,6 +16542,7 @@ x Le tabac en est la cause principale ⇄ Les poussières de bois en sont la cau
 ~ Tumeur cérébrale et pression : que sais-tu ?
 ~ HTIC tumorale : vrai ou faux ?
 + Les céphalées prédominent le matin ⇄ Les céphalées prédominent le soir
+~ Céphalées matinales et tumeur cérébrale : vrai ou faux ?
 
 @ r61-ticr-b-tab1
 = Hypertension intracrânienne tumorale : signes ? ⇒ Céphalées matinales ; Vomissements ; Œdème papillaire
@@ -17397,6 +17411,7 @@ x Un poids de selles à 100 g/j la définit ⇄ Un poids de selles à 300 g/j la
 ~ Reconnaître une maladie rénale au long cours : vrai ou faux ?
 + Une anémie normocytaire oriente ⇄ Une anémie microcytaire oriente
 + Une hypocalcémie oriente ⇄ Une hypercalcémie oriente
+~ Ancienneté, taille des reins, poussée aiguë : la maladie rénale chronique, vrai ou faux ?
 
 @ r61-crea-o3-irc1
 = Arguments de chronicité d’une insuffisance rénale : vrai ou faux ? ⇒ Vrai/Faux
@@ -17404,6 +17419,7 @@ x Un poids de selles à 100 g/j la définit ⇄ Un poids de selles à 300 g/j la
 ~ Rein malade depuis longtemps, les indices : vrai ou faux ?
 + Des créatinines antérieures élevées tranchent ⇄ Une hyperkaliémie tranche
 + Une différenciation corticomédullaire perdue oriente ⇄ Une dilatation pyélocalicielle oriente
+~ Que dit la taille des reins de l’ancienneté ? Vrai ou faux ?
 
 @ r61-crea-q3-ira2
 = Insuffisance rénale aiguë : créatinine, taille des reins, contexte, vrai ou faux ? ⇒ Vrai/Faux
@@ -17419,6 +17435,7 @@ x Des reins de 7 cm orientent ⇄ Des reins de 11 cm orientent
 ~ IRC, comment l’affirmer ? Vrai ou faux ?
 + Une HTA ancienne oriente ⇄ Un choc récent oriente
 + Une durée d’au moins 3 mois la définit ⇄ Une durée d’au moins 3 ans la définit
+~ Reins de 8 cm, créatinine qui flambe : quelles affirmations sont justes ?
 
 @ r61-dab-iia-echo
 = Examen de référence pour diagnostiquer une invagination intestinale aiguë ? ⇒ Échographie abdominale
@@ -17783,6 +17800,7 @@ x Une bandelette négative élimine un calcul ⇄ Une bandelette négative laiss
 ~ Patient qui se tord de douleur au flanc : vrai ou faux ?
 x Le patient reste immobile ⇄ Le patient cherche une position
 x Une contracture abdominale est habituelle ⇄ L’abdomen est souple
+~ Agitation, nausées, ventre souple : examiner une colique néphrétique, vrai ou faux ?
 
 @ r61-lith-m3-def1
 = Colique néphrétique : définition et causes, vrai ou faux ? ⇒ Vrai/Faux
@@ -17790,6 +17808,7 @@ x Une contracture abdominale est habituelle ⇄ L’abdomen est souple
 ~ Pourquoi une colique néphrétique fait-elle mal ? Vrai ou faux ?
 + Un caillot peut en être la cause ⇄ Une cystite simple peut en être la cause
 + Un rein unique en fait une forme compliquée ⇄ Un antécédent de calcul en fait une forme compliquée
+~ Mécanisme, causes rares, fièvre : la colique néphrétique, vrai ou faux ?
 
 @ r61-lith-n2-cli1
 = Colique néphrétique simple : vrai ou faux ? ⇒ Vrai/Faux
@@ -17797,6 +17816,7 @@ x Une contracture abdominale est habituelle ⇄ L’abdomen est souple
 ~ Calcul qui migre, le tableau : vrai ou faux ?
 x La fièvre est attendue ⇄ La température est normale
 x La douleur est bilatérale d’emblée ⇄ La douleur est unilatérale
+~ Position, irradiation, transit : la colique néphrétique, vrai ou faux ?
 
 @ r61-lith-o3-def1
 = Colique néphrétique : définition, vrai ou faux ? ⇒ Vrai/Faux
@@ -17804,6 +17824,7 @@ x La douleur est bilatérale d’emblée ⇄ La douleur est unilatérale
 ~ Voie excrétrice sous tension : vrai ou faux ?
 + Le kétoprofène agit sur la pression des cavités ⇄ Le phloroglucinol est le traitement de référence
 + Un scanner sans injection confirme le calcul ⇄ Une urographie confirme le calcul
+~ Mécanisme, compression, morphine : l’uretère bouché, vrai ou faux ?
 
 @ r61-agra-q3-mec1
 = Agranulocytose médicamenteuse : mécanismes, molécules et reprise, vrai ou faux ? ⇒ Vrai/Faux
@@ -17811,6 +17832,7 @@ x La douleur est bilatérale d’emblée ⇄ La douleur est unilatérale
 ~ Neutrophiles à zéro, quel mécanisme ? Vrai ou faux ?
 x Le paracétamol est la molécule la plus en cause ⇄ La clozapine est une molécule en cause
 x Une reprise à petite dose est tentée ⇄ Une carte de patient mentionne le médicament
+~ Bêtalactamines, toxicité, réintroduction : l’agranulocytose, vrai ou faux ?
 
 @ r61-bili-w2-dou1
 = Colique hépatique : vrai ou faux ? ⇒ Vrai/Faux
@@ -17818,6 +17840,7 @@ x Une reprise à petite dose est tentée ⇄ Une carte de patient mentionne le m
 ~ Colique après un repas gras : vrai ou faux ?
 x Elle dure plusieurs jours ⇄ Elle dure moins de 6 heures
 x Elle irradie vers la cuisse ⇄ Elle irradie vers l’épaule droite
+~ Continue ou non, gênant l’inspiration : la crise vésiculaire, vrai ou faux ?
 
 @ r61-bili-m3-ang2
 = Évolution et traitement d’une angiocholite : vrai ou faux ? ⇒ Vrai/Faux
@@ -17825,6 +17848,7 @@ x Elle irradie vers la cuisse ⇄ Elle irradie vers l’épaule droite
 ~ Voie biliaire infectée, évoluer et traiter : vrai ou faux ?
 + Des hémocultures sont prélevées ⇄ Une ponction du foie est réalisée
 + La CPRE permet la désobstruction ⇄ La lithotritie urinaire permet la désobstruction
+~ Canal bouché et frissons : quand s’inquiéter ? Vrai ou faux ?
 
 @ r61-crea-b3-cr1
 = Créatinine : production et élimination, vrai ou faux ? ⇒ Vrai/Faux
@@ -17840,6 +17864,7 @@ x Elle provient du foie ⇄ Elle provient du muscle
 ~ Créatinine normale, rein normal ? Vrai ou faux ?
 + Une amputation la fait baisser ⇄ Une amputation la fait monter
 + Une valeur stable permet d’estimer le DFG ⇄ Une valeur instable permet d’estimer le DFG
+~ Muscle, médicaments, DFG : que vaut une créatinine ? Vrai ou faux ?
 
 @ r61-ugd-m3-gas1
 = Traitement des gastrites : vrai ou faux ? ⇒ Vrai/Faux
@@ -17847,6 +17872,7 @@ x Elle provient du foie ⇄ Elle provient du muscle
 ~ Helicobacter et gastrite, soigner et contrôler : vrai ou faux ?
 + Test respiratoire à l’urée pour le contrôle ⇄ Sérologie pour le contrôle
 + Une métaplasie étendue se surveille par endoscopie ⇄ Une métaplasie étendue se surveille par échographie
+~ Gastrite confirmée par biopsies : et ensuite ? Vrai ou faux ?
 
 @ r61-kepi-l3-fdr1
 = Facteurs de risque de cancer : vrai ou faux ? ⇒ Vrai/Faux
@@ -17854,6 +17880,7 @@ x Elle provient du foie ⇄ Elle provient du muscle
 ~ Causes évitables des cancers : vrai ou faux ?
 + Environ 40 % des cancers sont évitables ⇄ Environ 5 % des cancers sont évitables
 + L’obésité est un facteur reconnu ⇄ Les édulcorants sont le premier facteur alimentaire
+~ D’où viennent les cancers ? Vrai ou faux ?
 
 @ r61-obes-b3-rebd1
 = Courbe d’IMC de l’enfant : vrai ou faux ? ⇒ Vrai/Faux
@@ -17861,6 +17888,7 @@ x Elle provient du foie ⇄ Elle provient du muscle
 ~ Carnet de santé et IMC : vrai ou faux ?
 x L’IMC monte de 1 à 6 ans ⇄ L’IMC baisse de 1 à 6 ans
 x Le seuil de 25 s’applique à 5 ans ⇄ Les seuils dépendent de l’âge et du sexe
+~ Courbe d’IMC de 0 à 6 ans : normale ou inquiétante ? Vrai ou faux ?
 
 @ r61-obes-i3-reb1
 = Rebond d’adiposité : vrai ou faux ? ⇒ Vrai/Faux
@@ -17868,6 +17896,7 @@ x Le seuil de 25 s’applique à 5 ans ⇄ Les seuils dépendent de l’âge et 
 ~ Rebond de corpulence avant l’âge scolaire : vrai ou faux ?
 + Avant 5 ans, il alerte ⇄ Après 7 ans, il alerte
 + Il se repère sur la courbe de corpulence ⇄ Il se repère sur la courbe du périmètre crânien
+~ La courbe d’IMC remonte : trop tôt, trop tard ? Vrai ou faux ?
 
 @ r61-acp-m3-mol1
 = Biologie moléculaire sur prélèvement tissulaire : vrai ou faux ? ⇒ Vrai/Faux
@@ -17875,6 +17904,7 @@ x Le seuil de 25 s’applique à 5 ans ⇄ Les seuils dépendent de l’âge et 
 ~ Prélèvement et biologie moléculaire : vrai ou faux ?
 + Un fixateur acide de Bouin altère l’ADN ⇄ Le fixateur de Bouin améliore l’ADN
 + Une biopsie liquide peut s’y substituer parfois ⇄ Une urine colorée peut s’y substituer
+~ Séquencer un fragment de tumeur : vrai ou faux ?
 
 @ r61-ugd-h3-dlr1
 = Douleur de l’ulcère gastroduodénal : vrai ou faux ? ⇒ Vrai/Faux
@@ -17882,6 +17912,7 @@ x Le seuil de 25 s’applique à 5 ans ⇄ Les seuils dépendent de l’âge et 
 ~ La douleur ulcéreuse, à distance des repas : vrai ou faux ?
 + Elle évolue par périodes ⇄ Elle évolue sans interruption
 + Elle peut manquer ⇄ Elle est présente chez chaque patient
+~ Crampe au creux de l’estomac qui rythme les journées : vrai ou faux ?
 
 @ r61-ugd-m3-dul1
 = Douleur ulcéreuse et gravité : vrai ou faux ? ⇒ Vrai/Faux
@@ -17889,6 +17920,7 @@ x Le seuil de 25 s’applique à 5 ans ⇄ Les seuils dépendent de l’âge et 
 ~ Crampes d’estomac, ce qui doit inquiéter : vrai ou faux ?
 + Une douleur transfixiante est une alerte ⇄ Une douleur calmée par un repas est une alerte
 + La sténose donne des vomissements tardifs ⇄ La sténose donne une diarrhée
+~ Ulcéreux qui souffre autrement depuis ce matin : vrai ou faux ?
 
 @ r61-ugd-m3-perf1
 = Ulcère perforé : vrai ou faux ? ⇒ Vrai/Faux
@@ -17910,6 +17942,7 @@ x Le seuil de 25 s’applique à 5 ans ⇄ Les seuils dépendent de l’âge et 
 ~ Évaluer l’avenir d’un patient cancéreux : vrai ou faux ?
 + Le type histologique compte ⇄ Le groupe sanguin compte
 + Les comorbidités comptent ⇄ La taille du patient compte
+~ TNM, poids, autonomie : que prédisent-ils ? Vrai ou faux ?
 
 @ r61-vomi-m3-dem1
 = Démarche devant des vomissements de l’enfant : vrai ou faux ? ⇒ Vrai/Faux
@@ -21423,46 +21456,55 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Polynucléaires neutrophiles et interprétation : appariez. ⇒ Appariement
 ~ Neutrophiles : comment lire chaque chiffre ?
 ~ PNN : normal, neutropénie ou agranulocytose ?
+~ 3, 1 ou 0,2 G/L de neutrophiles : quel mot ?
 
 @ r61-agra-o3-def1
 = Associer chaque taux de neutrophiles à sa signification ⇒ Appariement
 ~ Que signifie chaque taux de neutrophiles ?
 ~ Nombre de PNN : quel niveau de gravité ?
+~ 0,3 ou 1,2 G/L de PNN : quel mot emploie-t-on ?
 
 @ r61-agra-seuils
 = Associe chaque taux de neutrophiles à sa définition. ⇒ < 1,5 G/L : neutropénie ; < 0,5 G/L : agranulocytose
 ~ Neutropénie : quel seuil pour quelle définition ?
 ~ Reliez les seuils de PNN à leur nom.
+~ 3, 1 ou 0,3 G/L : comment nommer ce taux ?
 
 @ r61-kepi-d3-col1
 = Âge et test de dépistage du col : appariez. ⇒ Appariement
 ~ Dépister le col : que faire à chaque âge ?
 ~ Quel examen du col selon l’âge ?
+~ 27 ans, 45 ans ou test positif : cytologie ou HPV ?
 
 @ r61-kepi-d3-prev1
 = Type de prévention (Gordon) et exemple : appariez. ⇒ Appariement
 ~ Prévention de Gordon : quel exemple pour chaque type ?
 ~ Universelle, sélective, ciblée : quelle action ?
+~ Campagne pour tous, vaccin après 65 ans, apparenté Lynch : quelle prévention ?
 
 @ r61-kepi-u2-dpo1
 = Associer chaque dépistage organisé à sa modalité. ⇒ Appariement
 ~ Dépistages organisés : comment se fait chacun ?
 ~ Sein, côlon, col : quelle modalité ?
+~ Mammographie, test immunologique, HPV : quel organe, quelles femmes, quels hommes ?
 
 @ lot-300-09
 = Cancer de l’endomètre en France : vrai ou faux ? ⇒ Premier cancer gynécologique pelvien, environ 8 000 cas par an, femme ménopausée
 ~ Cancer du corps utérin : chiffres français : vrai ou faux ?
 ~ Qui a un cancer de l’endomètre ? Vrai ou faux ?
+~ Rang, âge, stade, dépistage : le cancer du corps utérin, vrai ou faux ?
 
 @ lot-292-08
 = Marqueurs tumoraux : vrai ou faux ? ⇒ Utiles au suivi, pas au diagnostic
 ~ Marqueurs tumoraux : quand les doser ? Vrai ou faux ?
 ~ À quoi servent les marqueurs tumoraux ? Vrai ou faux ?
+~ AFP, ACE, CA 125 : dépister ou suivre ? Vrai ou faux ?
 
 @ lot-286-06
 = Diarrhée nosocomiale : vrai ou faux ? ⇒ Après 72 h d’hospitalisation ; C. difficile au premier plan ; précautions contact, lavage des mains à l’eau et au savon
 ~ Diarrhée apparue à l’hôpital : vrai ou faux ?
 ~ Diarrhée d’un patient hospitalisé depuis une semaine : vrai ou faux ?
+~ Selles liquides au cinquième jour d’hospitalisation : vrai ou faux ?
 
 @ lot-294-08
 = Chimiothérapie anticancéreuse : vrai ou faux ? ⇒ Index thérapeutique étroit, dose selon surface corporelle
@@ -21654,46 +21696,55 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Associer chaque hyponatrémie à son repère ⇒ Appariement
 ~ Hyponatrémie : relie chaque degré à son repère.
 ~ Sodium bas : quel chiffre ou quelle conduite pour chaque stade ?
+~ 132, 127 ou 118 mmol/L : quel degré d’hyponatrémie ?
 
 @ r61-el-o3-na1
 = Associer chaque situation d’hyponatrémie à sa sévérité ou sa conduite ⇒ Appariement
 ~ Natrémie basse : relie chaque cas à son degré ou à sa conduite.
 ~ Quelle gravité pour quelle natrémie ?
+~ 122 mmol/L avec ou sans convulsion : quelle sévérité, quelle conduite ?
 
 @ lot-272-18
 = Associe chaque gastrite à son traitement. ⇒ H. pylori : éradication ; auto-immune : vitamine B12 ; chimique : arrêt de l’AINS
 ~ Gastrites : quelle prise en charge pour chacune ?
 ~ Relie chaque type de gastrite à ce qui la soigne.
+~ H. pylori, auto-immune, médicamenteuse : comment soigner chaque gastrite ?
 
 @ r61-dgk-j3-bil1
 = Associer chaque élément à son objectif ⇒ Appariement
 ~ Avant de traiter un cancer : à quoi sert chaque bilan ?
 ~ Bilans en cancérologie : relie chacun à son but.
+~ Bilan d’extension, fonction rénale, échographie cardiaque : quel but avant de traiter ?
 
 @ r61-kepi-f3-gen1
 = Syndrome héréditaire et cancers : appariez. ⇒ Appariement
 ~ Gènes et cancers : relie chaque prédisposition à ses tumeurs.
 ~ Quelle tumeur pour quelle mutation héréditaire ?
+~ BRCA1, Lynch, APC : quel organe menacé ?
 
 @ edn-289-01-v58
 = Associez chaque terme à sa définition. ⇒ Éventration → hernie sur cicatrice
 ~ Hernie, éventration, éviscération : par où sort le contenu ?
 ~ Relie chaque défaut de paroi abdominale à sa définition.
+~ Nombril, cicatrice ou plaie rouverte : comment nommer cette sortie ?
 
 @ r61-ugd-m3-cpl1
 = Associer chaque complication de l’ulcère à son élément clé ⇒ Appariement
 ~ Ulcère compliqué : quel repère pour chaque complication ?
 ~ Relie chaque accident évolutif de l’ulcère à son élément clé.
+~ Sang, perforation, sténose : quel signe pour chaque accident de l’ulcère ?
 
 @ r61-ugd-o3-cpl1
 = Associer chaque complication d’ulcère gastroduodénal à son élément clé ⇒ Appariement
 ~ Ulcère gastroduodénal : quelle complication ou situation derrière chaque indice ?
 ~ Relie chaque indice à la complication ulcéreuse concernée.
+~ Méléna, contracture, vomissements tardifs : quel ulcère compliqué ?
 
 @ r61-tcan-d3-rt1
 = Type de radiothérapie et exemple : appariez. ⇒ Appariement
 ~ Rayons contre le cancer : quel exemple pour chaque technique ?
 ~ Relie chaque modalité de radiothérapie à son usage.
+~ Curiethérapie, métabolique, stéréotaxie : quel usage pour chacune ?
 
 @ r61-agra-f3-med1
 = Médicament et contexte d’agranulocytose : appariez. ⇒ Appariement
@@ -22581,16 +22632,19 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Symptôme typique de RGO ou signe d’alarme ? ⇒ Dysphagie : signe d’alarme
 ~ Reflux : signe typique ou signe d’alarme ?
 ~ Brûlures d’estomac : le signe est-il typique ou inquiétant ?
+~ Pyrosis après un café, ou amaigrissement et dysphagie : typique ou alarmant ?
 
 @ edn-265-scanner
 = Quelle imagerie en première intention ? ⇒ Scanner sans injection en général ; échographie chez l’enceinte et l’enfant
 ~ Colique néphrétique : scanner ou échographie d’abord ?
 ~ Suspicion de calcul urinaire : quelle imagerie pour chaque patient ?
+~ Enceinte, enfant ou homme de 40 ans avec un calcul : quelle imagerie ?
 
 @ r61-lith-ancien
 = Lithiase urinaire : ancienne règle ou règle actuelle ? ⇒ Ancienne : restriction calcique, hyperhydratation en crise ; actuelle : calcium normal, scanner
 ~ Calculs urinaires : conseil dépassé ou actuel ?
 ~ Trie ces énoncés sur la lithiase : anciens ou actuels.
+~ Moins de calcium contre les calculs : est-ce encore valable ?
 
 @ r61-kepi-col-dep
 = Dépistage du col : ancienne règle ou règle actuelle ? ⇒ Actuelle : test HPV tous les 5 ans de 30 à 65 ans
@@ -22602,6 +22656,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Range chaque facteur : comportemental ou environnemental et professionnel ? ⇒ Comportemental : tabac, alcool ; professionnel : amiante
 ~ Facteur de cancer : comportement ou environnement ?
 ~ Cancer : ce facteur est-il comportemental, ou environnemental et professionnel ?
+~ Tabac, soleil, amiante, radon : habitude personnelle ou environnement ?
 
 @ edn-270-02-qc
 = Argument pour une lombalgie commune ou secondaire ? ⇒ Douleur nocturne et fièvre : secondaire
@@ -22745,16 +22800,19 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Parcours en cancérologie : remettre les étapes dans l’ordre ⇒ Ordre
 ~ Patient atteint d’un cancer : quelles étapes jusqu’au traitement ?
 ~ Du diagnostic au soin : ordonne le parcours en cancérologie.
+~ Cancer confirmé lundi : que se passe-t-il ensuite, dans quel ordre ?
 
 @ edn-292-03-v58
 = Ordonnez la démarche diagnostique d’un cancer. ⇒ Suspicion, preuve histologique, bilans, RCP, annonce
 ~ Cancer suspecté : quelles étapes jusqu’au traitement ?
 ~ De la suspicion à la décision : ordonne la démarche en cancérologie.
+~ Boule suspecte : comment arrive-t-on au traitement, pas à pas ?
 
 @ r61-dgk-d3-dem1
 = Démarche diagnostique d’un cancer : dans l’ordre ? ⇒ Ordre
 ~ Suspicion de tumeur maligne : quelle étape, puis lesquelles ?
 ~ Ordonne les grandes étapes du diagnostic de cancer.
+~ Opacité pulmonaire suspecte : par quelles étapes passe le diagnostic ?
 
 @ r61-nglo-o3-urg1
 = Suspicion de GNRP : remettre la prise en charge dans l’ordre ⇒ Ordre
@@ -27126,6 +27184,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Hématies urinaires en excès : comment définir ce signe ?
 ~ Bandelette à deux croix, l’ECBU compte 80 000 hématies par mL : qu’est-ce que cela définit ?
 - Passage de bile dans les urines / Élimination de cristaux / Débit urinaire augmenté
+~ Un patient demande ce que veut dire hématurie : que répondre ?
 
 @ r61-v71-260-06
 = Quel antibiotique colore urines, larmes et lentilles en orangé ? ⇒ Rifampicine
@@ -27144,12 +27203,14 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quelle tranche d’âge vise la vaccination HPV au collège ?
 ~ Mère d’un garçon entrant en cinquième, elle hésite : à quel âge vacciner ?
 - 0 à 1 an / 30 à 34 ans / 16 à 18 ans
+~ Protéger garçons et filles avant les premiers rapports : à quel âge ?
 
 @ r61-v71-298-19
 = Carcinome de la langue ou du larynx : quelles expositions en sont responsables ? ⇒ Tabac et alcool
 ~ Quelles sont les deux grandes expositions en cause dans les tumeurs ORL ?
 ~ Sommelier, voix rauque, cordes vocales suspectes : quelles expositions chercher ?
 - Sel et nitrites / Virus et stress / Aliments chauds et café
+~ Quelles habitudes demander à un patient porteur d’un ulcère de langue ?
 
 @ r61-v71-298-20
 = Malade guéri d’un carcinome ORL : que surveiller pendant des années ? ⇒ Second cancer
@@ -27162,6 +27223,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quelle durée de symptôme pharyngolaryngé doit alerter chez un fumeur ?
 ~ Commentateur sportif, fumeur, enroué « depuis le match du mois dernier » : quelle limite retenir ?
 - Plus de 2 mois / Plus de 4 mois / Plus de 2 ans
+~ Mal de gorge d’un seul côté chez un fumeur : quelle durée est suspecte ?
 
 @ r61-v71-298-22
 = Papillomavirus 16 : quel siège ORL touche-t-il surtout ? ⇒ Oropharynx

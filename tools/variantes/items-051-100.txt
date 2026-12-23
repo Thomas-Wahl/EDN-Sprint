@@ -882,6 +882,7 @@ x L’âge osseux se lit sur la radio du genou droit ⇄ L’âge osseux se lit 
 = Associez chaque cause de boiterie non fébrile à l’âge typique. ⇒ Épiphysiolyse → adolescent pubère obèse
 ~ Boiterie sans fièvre : quel âge pour quelle cause ?
 ~ Relie chaque maladie de hanche à son âge.
+~ À 6 ans ou en pleine puberté : quelle hanche fait boiter ?
 
 @ r61-boit-b-ioa2
 = Arthrite septique de l’enfant suspectée : moment de la ponction ? ⇒ Avant antibiothérapie
@@ -1112,6 +1113,7 @@ x On attend 48 heures avant d’agir ⇄ C’est une urgence chirurgicale
 = Associez chaque acquisition à son âge habituel. ⇒ Copier un rond → 3 ans
 ~ Dessiner un rond, une croix, un carré : à quel âge ?
 ~ Relie chaque dessin ou geste à son âge.
+~ Rond, croix, triangle, deux mots : à quel âge en est-on capable ?
 
 @ lot-055-04
 = Quels signes doivent alerter chez un enfant de 3 ans ? ⇒ Absence de phrase ; Langage inintelligible pour l’entourage ; Absence de jeu avec les autres enfants ; Perte d’acquisitions
@@ -4489,6 +4491,7 @@ x Les hallucinations en font partie ⇄ Les hallucinations relèvent du syndrome
 ~ Patient bipolaire déprimé : que sais-tu de cet épisode ?
 ~ Phase dépressive du trouble bipolaire : tri du vrai et du faux.
 x L’antidépresseur seul est recommandé ⇄ L’antidépresseur seul est à éviter
+~ Creux dépressif après une manie : critères, durée, fréquence, vrai ou faux ?
 
 @ r61-bip-aigu
 = Traitement adapté à un épisode maniaque ou dépressif bipolaire ? ⇒ Manie : antipsychotique atypique, lithium ; dépression : quétiapine, lithium, lamotrigine
@@ -5247,6 +5250,7 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 ~ Trouble de l’adaptation : quelle place pour les médicaments ? Vrai ou faux ?
 ~ Calmer un trouble de l’adaptation : que sais-tu ?
 + Le soutien psychologique est le premier soin ⇄ Un neuroleptique est le premier soin
+~ Anxiolytique après un licenciement : pour qui, combien de temps ? Vrai ou faux ?
 
 @ r61-p66-adapt-prev
 = Épidémiologie du trouble de l’adaptation : vrai ou faux ? ⇒ Très fréquent en médecine générale et en psychiatrie de liaison
@@ -5689,6 +5693,7 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 ~ Soigner un trouble de la personnalité : que sais-tu ?
 ~ Personnalité pathologique : quels soins ? Vrai ou faux ?
 + Le cadre de soins est fixé avec le patient ⇄ Une hospitalisation longue est recommandée
+~ Psychothérapie ou comprimés pour une personnalité pathologique ? Vrai ou faux ?
 
 @ r61-p66-q-anx1
 = Attaques de panique récurrentes avec crainte d’en refaire une : trouble ? ⇒ Trouble panique
@@ -5740,6 +5745,7 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 = Trouble anxieux et caractéristique : appariez. ⇒ Appariement
 ~ Quel trouble anxieux derrière chaque peur ?
 ~ Relie chaque trouble anxieux à sa marque.
+~ Honte, panique ou soucis permanents : quel trouble anxieux ?
 
 @ r61-p66-q2-psy1
 = Troubles anxieux ou dépressifs : situations justifiant un avis psychiatrique ? ⇒ Trouble bipolaire suspecté ; Caractéristiques mélancoliques ; Risque suicidaire élevé ; Échec du traitement de première ligne
@@ -5883,6 +5889,7 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 = Associe chaque obsession à la compulsion qui la neutralise. ⇒ Contamination-lavage, doute-vérification, symétrie-rangement
 ~ Quelle compulsion pour quelle obsession ?
 ~ Relie chaque pensée obsédante à son rituel.
+~ Saleté, doute, symétrie : quel rituel pour chacun ?
 
 @ r61-p66-trauma-ancien
 = Ancienne règle ou règle actuelle ? ⇒ Débriefing, deuil et classification ont changé
@@ -5900,6 +5907,7 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 ~ TSPT : quels médicaments ? Vrai ou faux ?
 ~ Prescrire dans un stress post-traumatique : que sais-tu ?
 + La psychothérapie passe en premier ⇄ Le médicament passe en premier
+~ Sertraline, benzodiazépine, venlafaxine après un attentat : vrai ou faux ?
 
 @ r61-p66-tspt-pec
 = Principes de prise en charge d’un TSPT ? ⇒ Psychothérapie centrée sur le traumatisme ; Recherche d’une addiction ; Évaluation du risque suicidaire ; Aide aux démarches de victime
@@ -6020,6 +6028,7 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 = Associer chaque notion du TOC à sa définition. ⇒ Appariement
 ~ Obsession, compulsion et autres : que signifie chaque mot ?
 ~ TOC : relie chaque terme à sa définition.
+~ Idée intrusive, geste répété, une heure par jour : quel terme ?
 
 @ r61-p66-y2-rtms1
 = Dépression : traitements non médicamenteux ? ⇒ Électroconvulsivothérapie ; rTMS ; Thérapie interpersonnelle
@@ -7990,6 +7999,7 @@ x Une benzodiazépine se poursuit au long cours ⇄ Une benzodiazépine est à �
 = Psychotrope indiqué ou à éviter ? ⇒ Antidépresseur si dépression associée : indiqué
 ~ Trouble somatique : prescrire ou éviter ce psychotrope ?
 ~ Trie les psychotropes selon leur place.
+~ Benzodiazépine au long cours ou duloxétine pour des douleurs sans lésion ?
 
 @ r61-tsom-q-pec1
 = Trouble à symptomatologie somatique : cadre d’explication des symptômes ? ⇒ Modèle biopsychosocial
@@ -9859,6 +9869,7 @@ x Le soignant fixe seul l’objectif ⇄ L’objectif se choisit ensemble
 ~ Dépendre de ses comprimés pour dormir : que sais-tu ?
 ~ Benzodiazépines et addiction : vrai ou faux ?
 + Un arrêt brutal expose à des convulsions ⇄ Un arrêt brutal est sans danger
+~ Zolpidem chaque soir depuis cinq ans : est-ce une addiction ? Vrai ou faux ?
 
 @ r61-abzd-c-pre1
 = Benzodiazépines : mesures de prévention de la dépendance ? ⇒ Annoncer l’arrêt dès le début ; Durée la plus courte ; Indication validée
@@ -9890,6 +9901,7 @@ x Le soignant fixe seul l’objectif ⇄ L’objectif se choisit ensemble
 = Mésusage des benzodiazépines et exemple : appariez. ⇒ Appariement
 ~ Somnifères mal pris : quel mot pour quelle situation ?
 ~ Usage à risque, nocif, dépendance : relie à un exemple.
+~ Conduire, chuter, chercher l’euphorie : quel mésusage ?
 
 @ r61-abzd-c3-prev1
 = Prescription de benzodiazépine : mesures préventives de la dépendance ? ⇒ Annoncer l’arrêt dès le début ; Réévaluer régulièrement ; Privilégier les alternatives
@@ -9919,6 +9931,7 @@ x La tolérance n’apparaît qu’après plusieurs années ⇄ La tolérance ap
 = Associez chaque mode d’usage à son exemple. ⇒ Usage à risque → hypnotique avec alcool
 ~ Relie chaque usage d’un médicament à la bonne situation.
 ~ Benzodiazépine : à risque, nocive ou dépendance ?
+~ Alcool, chutes, fausses ordonnances : quel type d’usage d’un hypnotique ?
 
 @ r61-abzd-q-pre1
 = Durée maximale de prescription d’une benzodiazépine hypnotique ? ⇒ 4 semaines
@@ -13151,6 +13164,7 @@ x La vision reste normale ⇄ La vision chute
 ~ Surdité de l’oreille moyenne : que sais-tu ?
 ~ Surdité par atteinte de l’oreille externe ou moyenne : vrai ou faux ?
 + Le Rinne est négatif ⇄ Le Rinne est positif
+~ Tympan percé ou otospongiose : quelle surdité ? Vrai ou faux ?
 
 @ lot-089-14
 = Associez chaque surdité de perception à sa cause typique. ⇒ Presbyacousie → vieillissement cochléaire
@@ -14157,11 +14171,13 @@ x Une lithiase siège surtout dans la parotide ⇄ Une lithiase siège surtout d
 = Associe chaque déficit transitoire à sa cause. ⇒ AIT : négatif brutal ; aura : positif avec marche ; Todd : après une crise
 ~ Déficit qui disparaît : relie chaque récit à sa cause.
 ~ AIT, aura, crise : quel récit pour quel diagnostic ?
+~ Bras faible, fourmillements qui s’étendent, crise : quelle cause au déficit passager ?
 
 @ r61-defn-ait-aura
 = Argument pour un AIT ou pour une aura migraineuse ? ⇒ AIT : négatif, brutal ; aura : positif, marche migraineuse, céphalée
 ~ AIT ou migraine : de quel côté penche chaque signe ?
 ~ Déficit transitoire : trie les arguments.
+~ D’emblée maximal ou en tache d’huile : AIT ou migraine ?
 
 @ r61-defn-b3-diff1
 = Signes d’un trouble cérébral diffus ? ⇒ Confusion ; Troubles de la vigilance ; Crises généralisées
@@ -16823,6 +16839,7 @@ x Une douleur qui cède au repos est un drapeau rouge ⇄ Une douleur nocturne q
 = Associe chaque terme à sa définition ⇒ Syndrome canalaire : compression d’un nerf dans un défilé
 ~ Nerf ou racine : quel mot pour quelle atteinte ?
 ~ Relie chaque lésion nerveuse à son nom.
+~ Coincé au poignet ou au trou de conjugaison : quel nom d’atteinte ?
 
 @ r61-rad-diff
 = Diagnostics différentiels d’une sciatique ? ⇒ Coxarthrose ; Artériopathie des membres inférieurs ; Méralgie paresthésique ; Tendinopathie du moyen fessier
@@ -16911,6 +16928,7 @@ x Une douleur qui cède au repos est un drapeau rouge ⇄ Une douleur nocturne q
 = Associer chaque atteinte à sa définition ⇒ Appariement
 ~ Syndrome canalaire ou radiculopathie : quelle différence ?
 ~ Relie chaque atteinte à l’endroit où le nerf souffre.
+~ Défilé, foramen ou plexus : quel nom pour cette compression ?
 
 @ r61-rad-m3-can1
 = Syndrome du canal carpien : signes de gravité ? ⇒ Amyotrophie thénarienne latérale ; Déficit sensitif permanent ; Dénervation à l’ENMG
@@ -17053,6 +17071,7 @@ x Une douleur qui cède au repos est un drapeau rouge ⇄ Une douleur nocturne q
 = Terme et définition : appariez. ⇒ Appariement
 ~ Où le nerf est-il touché ?
 ~ Relie chaque atteinte à son territoire.
+~ Tronc, racine ou plexus comprimé : quel terme ?
 
 @ r61-rad-r2-ple1
 = Plexopathie : clinique et causes, vrai ou faux ? ⇒ Vrai/Faux
@@ -19191,6 +19210,7 @@ x Les repères diffèrent selon le sexe ⇄ Les repères sont les mêmes pour le
 ~ L’énurésie à 7 ans : vrai ou faux ?
 ~ Énurésie d’un enfant jamais propre la nuit : vrai ou faux ?
 + Un antécédent familial est fréquent ⇄ Une cause psychique est habituelle
+~ Âge du diagnostic, traitements, examens : le lit mouillé, vrai ou faux ?
 
 @ lot-075-19
 = Dépistage du tabagisme : vrai ou faux ? ⇒ Demander systématiquement à chaque patient s’il fume, et le noter
@@ -19711,6 +19731,7 @@ x Un ton moralisateur est plus efficace ⇄ Le choix est laissé au patient
 ~ Tremblements et sueurs après arrêt de l’alcool : vrai ou faux ?
 + Une crise convulsive survient dans les 48 heures ⇄ Une crise convulsive survient après 15 jours
 + Une hydratation est prescrite ⇄ Une restriction hydrique est prescrite
+~ Thiamine, benzodiazépine, delirium : le sevrage d’alcool, vrai ou faux ?
 
 @ r61-taba-h3-sev1
 = Sevrage nicotinique : vrai ou faux ? ⇒ Vrai/Faux
@@ -19772,6 +19793,7 @@ x Multiplier les examens rassure la famille ⇄ Répéter les examens entretient
 ~ Épistaxis, questions et gestes d’examen : vrai ou faux ?
 + Les traitements anticoagulants sont recherchés ⇄ La radiographie du nez est demandée
 + La gorge est inspectée ⇄ La gorge reste sèche en cas de forme postérieure
+~ Il saigne d’une narine depuis une heure : que vérifier ? Vrai ou faux ?
 
 @ r61-glc-d3-cv1
 = Atteinte glaucomateuse du champ visuel : vrai ou faux ? ⇒ Vrai/Faux
@@ -19786,6 +19808,7 @@ x Multiplier les examens rassure la famille ⇄ Répéter les examens entretient
 ~ Conseils alimentaires dans la boulimie : vrai ou faux ?
 x Sauter un repas compense une crise ⇄ Sauter un repas favorise une crise
 x Un régime hypocalorique est la base ⇄ Un carnet alimentaire est utile
+~ Sauter un repas après une crise : bonne idée ? Vrai ou faux ?
 
 @ r61-abzd-k3-rdr1
 = Réduction des risques et des dommages : vrai ou faux ? ⇒ Vrai/Faux
@@ -19800,6 +19823,7 @@ x Un régime hypocalorique est la base ⇄ Un carnet alimentaire est utile
 ~ Rapport perturbé à la nourriture : vrai ou faux ?
 + Les adolescentes sont les plus touchées ⇄ Les hommes de 50 ans sont les plus touchés
 + Un retentissement physique est possible ⇄ Le retentissement est limité au poids
+~ Causes, poids, durée : les troubles des conduites alimentaires, vrai ou faux ?
 
 @ r61-paup-a3-cha1
 = Chalazion : vrai ou faux ? ⇒ Vrai/Faux
@@ -19807,6 +19831,7 @@ x Un régime hypocalorique est la base ⇄ Un carnet alimentaire est utile
 ~ Glande de Meibomius bouchée : vrai ou faux ?
 x Un cil est à son sommet ⇄ La peau glisse sur le nodule
 x La douleur vive persiste des mois ⇄ La phase tardive est indolore
+~ Siège, durée, inflammation : le chalazion, vrai ou faux ?
 
 @ r61-paup-l3-org1
 = Orgelet : vrai ou faux ? ⇒ Vrai/Faux
@@ -19821,6 +19846,7 @@ x La douleur vive persiste des mois ⇄ La phase tardive est indolore
 ~ Masse de paupière sans atteinte des cils : vrai ou faux ?
 + Une incision se discute s’il persiste ⇄ Une radiothérapie se discute s’il persiste
 + Massages et chaleur locale ⇄ Glace et occlusion de l’œil
+~ Bosse ferme dans la paupière, cils intacts : quelles affirmations sont justes ?
 
 @ r61-paup-m3-ect1
 = Ectropion : vrai ou faux ? ⇒ Vrai/Faux
@@ -19828,6 +19854,7 @@ x La douleur vive persiste des mois ⇄ La phase tardive est indolore
 ~ Paupière qui tombe en dehors chez un sujet âgé : vrai ou faux ?
 + Une paralysie faciale peut le provoquer ⇄ Une paralysie du III peut le provoquer
 + Une exposition de la conjonctive est visible ⇄ Une exophtalmie est visible
+~ Bord libre, larmes, cils : l’ectropion, vrai ou faux ?
 
 @ r61-paup-m3-ent1
 = Entropion : vrai ou faux ? ⇒ Vrai/Faux
@@ -19835,6 +19862,7 @@ x La douleur vive persiste des mois ⇄ La phase tardive est indolore
 ~ Cils qui grattent l’œil : vrai ou faux ?
 + Le trachome en est une cause ⇄ Le glaucome en est une cause
 + Le traitement est chirurgical ⇄ Un collyre mydriatique le traite
+~ Cils contre la cornée chez un octogénaire : quelles affirmations sont justes ?
 
 @ r61-paup-r2-pto1
 = Ptosis : vrai ou faux ? ⇒ Vrai/Faux
@@ -19842,6 +19870,7 @@ x La douleur vive persiste des mois ⇄ La phase tardive est indolore
 ~ Œil à demi fermé, que rechercher ? Vrai ou faux ?
 x Ptosis et mydriase évoquent un Horner ⇄ Ptosis et mydriase évoquent une atteinte du III
 x Une variabilité dans la journée évoque un AVC ⇄ Une variabilité dans la journée évoque une myasthénie
+~ Pupille petite, paupière basse, enfant : le ptosis, vrai ou faux ?
 
 @ r61-oeil-g3-hsc1
 = Hémorragie sous-conjonctivale isolée : vrai ou faux ? ⇒ Vrai/Faux
@@ -19849,6 +19878,7 @@ x Une variabilité dans la journée évoque un AVC ⇄ Une variabilité dans la 
 ~ Œil rouge en nappe sans douleur : vrai ou faux ?
 + La résorption prend 2 à 3 semaines ⇄ La résorption prend 24 heures
 + Un traumatisme fait chercher un corps étranger ⇄ Un traumatisme rend l’examen inutile
+~ Œil rouge sang au réveil, sans gêne : quelles affirmations sont justes ?
 
 @ r61-oeil-m3-rsb1
 = Œil rouge douloureux sans baisse d’acuité : vrai ou faux ? ⇒ Vrai/Faux
@@ -19856,6 +19886,7 @@ x Une variabilité dans la journée évoque un AVC ⇄ Une variabilité dans la 
 ~ Œil rouge et vue normale, quelles causes ? Vrai ou faux ?
 + Épisclérite : rougeur en secteur ⇄ Épisclérite : pus abondant
 + Conjonctivite allergique : prurit ⇄ Conjonctivite allergique : douleur profonde
+~ Œil rouge qui voit bien et souffre peu : vrai ou faux ?
 
 @ r61-dpm-o3-som1
 = Développement de l’enfant : situations anormales à repérer (sommeil, repas, propreté), vrai ou faux ? ⇒ Vrai/Faux
@@ -19863,6 +19894,7 @@ x Une variabilité dans la journée évoque un AVC ⇄ Une variabilité dans la 
 ~ Dormir, manger, devenir propre : normal ou pas ? Vrai ou faux ?
 + Une perte d’acquisition est une alerte ⇄ Une opposition à 2 ans est une alerte
 + La propreté de jour est acquise vers 3 ans ⇄ La propreté de jour est acquise vers 1 an
+~ Nuits agitées, courbe cassée, pipi au lit : inquiétant ? Vrai ou faux ?
 
 @ r61-mal-j3-req1
 = Médecin requis par un officier de police judiciaire : vrai ou faux ? ⇒ Vrai/Faux
@@ -19870,6 +19902,7 @@ x Une variabilité dans la journée évoque un AVC ⇄ Une variabilité dans la 
 ~ La police demande un certificat au médecin : vrai ou faux ?
 + Un lien de parenté avec la personne autorise à refuser ⇄ Une surcharge de travail autorise à refuser
 + Le médecin répond aux seules questions posées ⇄ Le médecin livre le dossier complet
+~ Un officier de police vous réclame un certificat : obligé ? Vrai ou faux ?
 
 @ r61-p66-x2-ado1
 = Dépression de l’enfant et de l’adolescent : vrai ou faux ? ⇒ Vrai/Faux
@@ -19885,6 +19918,7 @@ x La parole des parents suffit ⇄ Un temps seul avec le jeune est proposé
 ~ Patient très anxieux, que donner ? Vrai ou faux ?
 + La voie orale est privilégiée ⇄ La voie IM est privilégiée
 + L’hydroxyzine est une alternative ⇄ La paroxétine est une alternative d’action immédiate
+~ Demi-vie, terrain, dialogue : le calmant d’urgence, vrai ou faux ?
 
 @ r61-psyt-j3-hyp1
 = Hypnotiques : vrai ou faux ? ⇒ Vrai/Faux
@@ -19908,6 +19942,7 @@ x La parole des parents suffit ⇄ Un temps seul avec le jeune est proposé
 ~ Boulimie nerveuse, quelles options ? Vrai ou faux ?
 + Le risque suicidaire est évalué ⇄ Le risque suicidaire est absent
 + Le suivi est surtout ambulatoire ⇄ L’hospitalisation est la règle
+~ TCC, fluoxétine, régime : quel soin pour une boulimique ? Vrai ou faux ?
 
 @ r61-npp-h3-mnm1
 = Mononeuropathie multiple rapide : vrai ou faux ? ⇒ Vrai/Faux
@@ -19915,6 +19950,7 @@ x La parole des parents suffit ⇄ Un temps seul avec le jeune est proposé
 ~ Main tombante puis pied tombant en 10 jours : vrai ou faux ?
 + Une vascularite est suspectée ⇄ Une carence en B12 est suspectée
 + Les ANCA sont dosés ⇄ Les anti-récepteurs de l’acétylcholine sont dosés
+~ Releveurs du pied puis nerf ulnaire en une semaine : vrai ou faux ?
 
 @ r61-npp-n3-urg1
 = Mononeuropathie multiple aiguë : urgence, vrai ou faux ? ⇒ Vrai/Faux
@@ -19922,6 +19958,7 @@ x La parole des parents suffit ⇄ Un temps seul avec le jeune est proposé
 ~ Nerfs périphériques touchés en série, que faire ? Vrai ou faux ?
 + Un purpura est recherché ⇄ Un nystagmus est recherché
 + Une corticothérapie se débute vite ⇄ Une décompression chirurgicale se fait vite
+~ Vascularite et nerfs touchés tour à tour : quelles affirmations sont justes ?
 
 @ r61-rcsp-l3-pon1
 = Retard pondéral de l’enfant : vrai ou faux ? ⇒ Vrai/Faux
@@ -19937,6 +19974,7 @@ x La parole des parents suffit ⇄ Un temps seul avec le jeune est proposé
 ~ Œil rouge, photophobie et petite pupille : vrai ou faux ?
 + Un effet Tyndall se voit à la lampe à fente ⇄ Des drusen se voient à la lampe à fente
 + Un collyre corticoïde est prescrit par l’ophtalmologiste ⇄ Un collyre à l’aciclovir est la règle
+~ Œil rouge chez un homme au dos raide : vrai ou faux ?
 
 @ r61-p66-i3-toc1
 = Sémiologie du TOC : vrai ou faux ? ⇒ Vrai/Faux
@@ -19944,6 +19982,7 @@ x La parole des parents suffit ⇄ Un temps seul avec le jeune est proposé
 ~ Vérifier dix fois la porte : vrai ou faux ?
 + Plus d’une heure par jour y est consacrée ⇄ Quelques secondes par jour y sont consacrées
 + Le sujet lutte contre ses obsessions ⇄ Le sujet adhère avec plaisir à ses obsessions
+~ Il se lave les mains vingt fois par jour : vrai ou faux ?
 
 @ r61-p66-m3-crit1
 = Critères DSM-5 des troubles dépressifs : vrai ou faux ? ⇒ Vrai/Faux
@@ -19951,6 +19990,7 @@ x La parole des parents suffit ⇄ Un temps seul avec le jeune est proposé
 ~ Classer un trouble dépressif selon le DSM-5 : vrai ou faux ?
 + EDC : symptômes pendant au moins 2 semaines ⇄ EDC : symptômes pendant au moins 2 mois
 + Un antécédent maniaque change le diagnostic ⇄ Un antécédent maniaque confirme la dépression unipolaire
+~ Tristesse qui dure : à partir de quand un diagnostic ? Vrai ou faux ?
 
 @ r61-am-o3-hdx1
 = Hyperphagie boulimique : épidémiologie et comorbidités, vrai ou faux ? ⇒ Vrai/Faux
@@ -19958,6 +19998,7 @@ x La parole des parents suffit ⇄ Un temps seul avec le jeune est proposé
 ~ Crises alimentaires sans purge, terrain associé : vrai ou faux ?
 + Une dépression associée est fréquente ⇄ Une dépression associée est rare
 + Les hommes sont plus représentés que dans l’anorexie ⇄ Les hommes sont épargnés
+~ Manger vite, beaucoup, sans vomir ensuite : qui est touché ? Vrai ou faux ?
 
 @ r61-rch-x2-chr1
 = Lombalgie, risque de chronicité : vrai ou faux ? ⇒ Vrai/Faux
@@ -19965,6 +20006,7 @@ x La parole des parents suffit ⇄ Un temps seul avec le jeune est proposé
 ~ Drapeaux jaunes : vrai ou faux ?
 x Le repos prolongé en protège ⇄ La peur du mouvement en est un facteur
 x L’âge jeune en est le premier facteur ⇄ L’insatisfaction au travail en est un facteur
+~ Peur de bouger, arrêt prolongé : quel lumbago durera ? Vrai ou faux ?
 
 @ r61-tcea-j3-ado1
 = Adolescence normale : vrai ou faux ? ⇒ Vrai/Faux
@@ -19972,6 +20014,7 @@ x L’âge jeune en est le premier facteur ⇄ L’insatisfaction au travail en 
 ~ Mon ado change, dois-je m’inquiéter ? Vrai ou faux ?
 + Un repli total inquiète ⇄ Des conflits ponctuels inquiètent
 + Le groupe d’amis prend de l’importance ⇄ Le groupe d’amis perd de l’importance
+~ À 14 ans il s’oppose et s’isole : crise banale ? Vrai ou faux ?
 
 @ r61-adro-m3-tso1
 = Traitement de substitution aux opioïdes : vrai ou faux ? ⇒ Vrai/Faux
@@ -19979,6 +20022,7 @@ x L’âge jeune en est le premier facteur ⇄ L’insatisfaction au travail en 
 ~ Méthadone et buprénorphine : vrai ou faux ?
 + La méthadone peut allonger le QT ⇄ La buprénorphine donne plus de surdoses
 + Un analgésique opioïde s’évite sous buprénorphine ⇄ La naltrexone s’associe à la méthadone
+~ Remplacer l’héroïne par un médicament : selon quelles règles ? Vrai ou faux ?
 
 @ r61-p66-n3-edc1
 = Épisode dépressif caractérisé et trouble récurrent : vrai ou faux ? ⇒ Vrai/Faux
@@ -23769,6 +23813,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Associer chaque accident du sevrage alcoolique à sa prévention ou son signe ⇒ Appariement
 ~ Sevrage d’alcool : quel signe ou quelle prévention pour chaque accident ?
 ~ Accidents du sevrage : que retenir de chacun ?
+~ Gayet-Wernicke, sevrage, Korsakoff : comment les prévenir ou les repérer ?
 
 @ r61-am-f3-dd1
 = Indice et diagnostic différentiel de l’anorexie mentale : appariez. ⇒ Appariement
@@ -23798,21 +23843,25 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Associer chaque signe de gravité du Guillain-Barré à sa conséquence ⇒ Appariement
 ~ Guillain-Barré : que fait craindre chaque signe ?
 ~ PRN : reliez signe d’alarme et danger.
+~ Souffle court, fausses routes, pouls instable : que redouter dans le Guillain-Barré ?
 
 @ r61-rch-l3-sec1
 = Associer chaque rachialgie secondaire à son élément d’orientation ⇒ Appariement
 ~ Mal de dos secondaire : quel indice pour chaque cause ?
 ~ Rachialgies symptomatiques : reliez cause et indice.
+~ Vertèbre infectée, tumorale ou ulcère : quel indice trahit cette douleur de dos ?
 
 @ r61-rch-o3-sec1
 = Associer chaque contexte de rachialgie à sa cause secondaire ⇒ Appariement
 ~ Mal de dos : quelle cause selon le contexte ?
 ~ Rachialgie non banale : reliez terrain et maladie.
+~ Bactériémie, cancer ancien, réveil nocturne : pourquoi ce dos fait-il mal ?
 
 @ r61-psyt-d3-anx1
 = Molécule à visée anxiolytique et classe : appariez. ⇒ Appariement
 ~ Anxiolytiques : de quelle classe est chacun ?
 ~ Molécule contre l’anxiété : quelle famille ?
+~ Alprazolam, hydroxyzine, escitalopram : quelle famille de médicaments ?
 
 @ r61-npp-e3-topo1
 = Type de neuropathie et topographie : appariez. ⇒ Appariement
@@ -23828,11 +23877,13 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Associer chaque lésion palpébrale à ses caractéristiques ⇒ Appariement
 ~ Orgelet ou chalazion : à quoi renvoie chaque élément ?
 ~ Boule de la paupière : reliez chaque description à sa réponse.
+~ Pustule au bord du cil ou nodule du tarse : quelle lésion ?
 
 @ r61-paup-q2-ect1
 = Anomalie palpébrale et conséquence : appariez. ⇒ Appariement
 ~ Entropion, ectropion, ptosis : que provoquent-ils ?
 ~ Paupière mal placée : quelle conséquence ?
+~ Larmoyer, frotter la cornée ou cacher la pupille : quelle paupière en cause ?
 
 @ r61-paup-q2-org1
 = Lésion palpébrale et caractéristique : appariez. ⇒ Appariement
@@ -23843,26 +23894,31 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Associe chaque céphalée primaire à ses caractéristiques. ⇒ Migraine : pulsatile, unilatérale, 4-72 h ; tension : en étau, bilatérale ; AVF : orbitaire, 15-180 min, larmoiement
 ~ Migraine, tension, algie vasculaire : quel profil ?
 ~ Céphalées primaires : quels traits pour chacune ?
+~ Pulsatile, en étau ou orbitaire atroce : quel mal de tête primaire ?
 
 @ r61-oeil-z2-epi1
 = Associer chaque œil rouge sans baisse d’acuité à sa conduite. ⇒ Appariement
 ~ Œil rouge à vision normale : que faire ?
 ~ Conjonctivite, épisclérite, hémorragie : quelle conduite ?
+~ Hémorragie, sclérite ou conjonctivite virale : que faire dans chaque cas ?
 
 @ r61-dpm-f3-lang1
 = Âge et signe d’alerte du langage : appariez. ⇒ Appariement
 ~ Langage : quel signe inquiète à quel âge ?
 ~ Retard de parole : reliez âge et alerte.
+~ Pas un mot, pas de phrase : à quel âge est-ce anormal ?
 
 @ r61-dpm-l3-rep1
 = Associer chaque trouble de l’enfant à sa caractéristique ⇒ Appariement
 ~ Sommeil et propreté de l’enfant : quel trait pour chaque trouble ?
 ~ Enfant : à quoi reconnaît-on chaque trouble ?
+~ Lit mouillé, culotte souillée, cris nocturnes : quel trait pour quel trouble ?
 
 @ r61-dpm-o3-dev1
 = Associer chaque absence d’acquisition à l’âge où elle doit alerter ⇒ Appariement
 ~ Acquisition absente : à quel âge s’inquiéter ?
 ~ Développement : quel âge limite pour chaque acquis ?
+~ Ne sourit pas, ne tient pas sa tête, ne marche pas : quel âge limite ?
 
 @ r61-tdpe-formes
 = Associez chaque forme de trouble délirant à sa conviction. ⇒ Érotomanie → être aimé d’une personne
@@ -23883,6 +23939,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Arrêt du tabac à long terme : vrai ou faux ? ⇒ Rechutes fréquentes, plusieurs tentatives souvent nécessaires, reproposer l’aide
 ~ Dix ans sans fumer : quels bénéfices ? Vrai ou faux ?
 ~ Ancien fumeur : que devient son risque ? Vrai ou faux ?
+~ Il refume après deux ans d’arrêt : quelles affirmations sont justes ?
 
 @ r61-p66-anx-enfant-ttt
 = Trouble anxieux de l’enfant : vrai ou faux ? ⇒ TCC en première intention, ISRS si sévère, guidance parentale
@@ -23912,16 +23969,19 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Réquisition judiciaire d’un médecin : vrai ou faux ? ⇒ Demande écrite d’une autorité judiciaire ; obligation d’y répondre
 ~ Médecin requis par la justice : vrai ou faux ?
 ~ Peut-on refuser une réquisition ? Vrai ou faux ?
+~ Papier signé d’un officier de police : obligation ou non ? Vrai ou faux ?
 
 @ r61-p66-anx-age-sujet
 = Trouble anxieux chez le sujet âgé : vrai ou faux ? ⇒ Début tardif : chercher dépression ou cause organique
 ~ Aîné anxieux : vrai ou faux ?
 ~ Anxiété après 65 ans : vrai ou faux ?
+~ Première angoisse à 70 ans : quelles affirmations sont justes ?
 
 @ r61-p66-edc-age
 = Dépression du sujet âgé : vrai ou faux ? ⇒ Plaintes somatiques, troubles cognitifs, tristesse moins exprimée
 ~ Dépression après 65 ans : vrai ou faux ?
 ~ Aîné déprimé : particularités ? Vrai ou faux ?
+~ 78 ans, se plaint de tout sauf de tristesse : vrai ou faux ?
 
 @ r61-ppsy-pec
 = Vrai ou faux sur la prise en charge des troubles psychiques périnatals ? ⇒ Hospitalisation mère-bébé si possible
@@ -23932,6 +23992,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Vrai ou faux sur la surdité de perception ? ⇒ Conductions aérienne et osseuse abaissées
 ~ Surdité d’oreille interne : vrai ou faux ?
 ~ Atteinte de la cochlée ou du nerf auditif : vrai ou faux ?
+~ Surdité liée à l’âge ou au bruit : vrai ou faux ?
 
 @ edn-056-06-v58
 = Vrai ou faux sur la MDPH ? ⇒ Guichet unique créé par la loi de 2005
@@ -24145,31 +24206,37 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Associer chaque situation mictionnelle à sa signification ⇒ Appariement
 ~ Fuites d’urine de l’enfant : relie chaque histoire à sa signification.
 ~ Enfant qui se mouille : quel terme ou quelle cause ?
+~ Nuit ou jour, jamais propre ou rechute : que signifie chaque fuite ?
 
 @ r61-oeil-uveite
 = Associe chaque forme d’uvéite à ses signes. ⇒ Antérieure : œil rouge, douleur, myosis, Tyndall ; postérieure : myodésopsies, BAV, œil blanc
 ~ Uvéites : quel siège pour quels signes ?
 ~ Relie chaque tableau oculaire au type d’uvéite.
+~ Devant, derrière ou partout : où siège chaque uvéite ?
 
 @ r61-tsom-m3-sem1
 = Associer chaque trouble à sa caractéristique ⇒ Appariement
 ~ Troubles somatoformes : quel trait pour chacun ?
 ~ Relie chaque trouble psychique à symptômes physiques à son trait.
+~ Signe de Hoover, rôle de malade, peur d’une maladie : quel trouble ?
 
 @ r61-tsom-o3-sem1
 = Associer chaque signe au trouble somatoforme évoqué ⇒ Appariement
 ~ Plaintes somatiques : quel trouble derrière chaque signe ?
 ~ Relie chaque comportement au trouble somatoforme qu’il évoque.
+~ Hoover, yeux fermés en crise, peur du cancer : quel trouble ?
 
 @ r61-npp-classification
 = Associez chaque type de neuropathie à sa définition. ⇒ Polyneuropathie → distale, symétrique, longueur-dépendante
 ~ Neuropathies : quelle topographie pour chaque type ?
 ~ Relie chaque atteinte nerveuse à sa répartition.
+~ Un seul tronc, plusieurs, ou les extrémités : quelle neuropathie ?
 
 @ r61-p66-f3-spec1
 = Spécification d’EDC et signe : appariez. ⇒ Appariement
 ~ Épisode dépressif : quelle spécification pour chaque signe ?
 ~ Relie chaque présentation de dépression à son qualificatif DSM-5.
+~ Mélancolique, atypique, psychotique : quelle dépression derrière chaque signe ?
 
 @ r61-p66-i3-tspt1
 = Associer chaque symptôme au groupe du TSPT ⇒ Appariement
@@ -24180,41 +24247,49 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Associe chaque personnalité à son groupe DSM-5. ⇒ A bizarres, B émotionnels, C anxieux
 ~ Personnalités pathologiques : quel groupe pour chacune ?
 ~ Groupes A, B ou C : range chaque personnalité.
+~ Méfiant, théâtral ou anxieux : quel groupe de personnalités ?
 
 @ lot-078-02
 = Associez chaque drogue à son principe actif. ⇒ Cannabis → THC
 ~ Drogues : quelle molécule derrière chaque nom ?
 ~ Relie chaque produit à la substance qu’il contient.
+~ Joint, ecstasy, héroïne : quelle molécule y trouve-t-on ?
 
 @ r61-rch-e3-rare1
 = Indice et cause de rachialgie secondaire : appariez. ⇒ Appariement
 ~ Mal de dos secondaire : quelle cause pour chaque indice ?
 ~ Relie chaque signe rachidien à sa cause rare.
+~ Aspirine efficace, pic monoclonal, masse battante : quelle cause au mal de dos ?
 
 @ r61-refr-m3-emm1
 = Associer chaque état réfractif à sa définition ⇒ Appariement
 ~ Défauts de réfraction : que se passe-t-il dans chaque œil ?
 ~ Relie chaque trouble de la réfraction à son mécanisme.
+~ Avant, arrière ou sur la rétine : où tombe l’image ?
 
 @ r61-refr-r2-ame1
 = Amétropie et mécanisme : appariez. ⇒ Appariement
 ~ Où se forme l’image dans chaque amétropie ?
 ~ Myopie, hypermétropie, astigmatisme, presbytie : relie chacune à son mécanisme.
+~ Voir flou de loin ou de près : quel mécanisme pour chaque amétropie ?
 
 @ r61-avis-champ-visuel
 = Associe chaque déficit du champ visuel au siège de la lésion. ⇒ Bitemporale : chiasma ; homonyme : rétrochiasmatique controlatéral
 ~ Champ visuel amputé : où est la lésion dans chaque cas ?
 ~ Relie chaque perte de champ visuel à son siège.
+~ Nerf optique, chiasma, lobe temporal : que perd-on du champ visuel ?
 
 @ r61-glc-n3-gpao1
 = Associer chaque profil à la forme de glaucome ou d’hypertonie ⇒ Appariement
 ~ Pression de l’œil et papille : quel diagnostic pour chaque profil ?
 ~ Relie chaque couple PIO et nerf optique à sa catégorie.
+~ 28 mmHg ou 15 mmHg, papille creusée ou non : quel diagnostic ?
 
 @ r61-dpm-w2-ac1
 = Associer chaque acquisition à son âge habituel. ⇒ Appariement
 ~ Développement de l’enfant : à quel âge chaque étape ?
 ~ Relie chaque progrès du nourrisson à son âge.
+~ Tenir sa tête, s’asseoir, associer deux mots : à quel âge ?
 
 @ r61-psyt-e3-thy1
 = Thymorégulateur et classe : appariez. ⇒ Appariement
@@ -25111,11 +25186,13 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Range ces risques : tabagisme in utero ou tabagisme passif de l’enfant ? ⇒ In utero : RCIU, prématurité ; passif : asthme, otites, mort subite
 ~ Tabac et enfant : risque in utero ou par tabagisme passif ?
 ~ Ce risque vient-il du tabac pendant la grossesse ou après la naissance ?
+~ Prématurité, otites, asthme : la fumée d’avant ou d’après la naissance ?
 
 @ r61-p66-trauma-def
 = Range ces situations : trouble stress aigu ou TSPT ? ⇒ Seuil de 1 mois après le traumatisme
 ~ Après un traumatisme psychique : stress aigu ou TSPT ?
 ~ Selon la durée, trouble stress aigu ou TSPT ?
+~ Cinq jours ou deux mois après l’agression : quel diagnostic ?
 
 @ r61-npp-formes
 = Polyneuropathie ou polyradiculonévrite ? ⇒ Aréflexie globale avec atteinte proximale : polyradiculonévrite
@@ -25242,21 +25319,25 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Classez les trois phases d’évolution du syndrome de Guillain-Barré. ⇒ Extension, plateau, récupération
 ~ Guillain-Barré : comment évolue la maladie ?
 ~ Polyradiculonévrite aiguë : ordonne ses trois phases.
+~ Aggravation, stabilité, retour des forces : dans quel sens évolue un Guillain-Barré ?
 
 @ r61-psyt-b3-pan1
 = Crise d’angoisse aiguë aux urgences : ordonnez la prise en charge. ⇒ Ordre
 ~ Attaque de panique aux urgences : que faire, étape par étape ?
 ~ Ordonne la prise en charge d’une crise d’angoisse.
+~ Elle croit mourir, ECG normal : quel soin avant quel autre ?
 
 @ lot-074-07
 = Classe les étapes de la prise en charge d’une agitation psychotique. ⇒ Mesures relationnelles, traitement oral proposé, puis voie IM, contention en dernier recours
 ~ Patient psychotique agité : que faire d’abord, puis ensuite ?
 ~ Ordonne la conduite face à une agitation psychotique.
+~ Il crie et menace, halluciné : que fait l’équipe, étape par étape ?
 
 @ r61-psyt-i3-agi1
 = Agitation aiguë : ordonner la prise en charge ⇒ Ordre
 ~ Agitation aux urgences : quels gestes, dans quel ordre ?
 ~ Calmer un patient agité : ordonne les mesures.
+~ Un homme hurle aux urgences : par quoi commencer, par quoi finir ?
 
 @ r61-defn-o3-bio1
 = Déficit neurologique brutal : hiérarchiser les examens non radiologiques ⇒ Ordre
@@ -29068,6 +29149,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Que dire à celui qui veut s’allonger une semaine pour un lumbago ?
 ~ Caissière de 40 ans, dos bloqué hier, examen normal : quel conseil ?
 - Changer de matelas / Dormir assis / Éviter l’escalier
+~ Repos au lit ou pas : que conseiller devant un lumbago récent ?
 
 @ r61-v71-054-08
 = Fessier trop faible : quel nom donne-t-on à la marche ? ⇒ Dandinante

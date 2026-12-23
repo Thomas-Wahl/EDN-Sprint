@@ -5761,6 +5761,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Un trait sur le palier, sans chute de la courbe : que s’est-il passé ?
 ~ Essai clos en juin, un malade vu en forme en mai : que représente son trait ?
 - Patient changé de bras / Patient guéri / Patient non éligible
+~ Kaplan-Meier : à quoi correspondent les petites barres verticales ?
 
 @ r61-v71-lca-375
 = « NR » dans la colonne « médiane de survie » : que faut-il lire ? ⇒ Non atteinte
@@ -5774,6 +5775,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Sans aucun effet réel, un écart pareil dans 3 % des cas : de quoi parle-t-on ?
 ~ « p = 0,03 donc 97 % de chances que ça marche » : que mesure vraiment p ?
 - Risque individuel / Précision du dosage / Nombre de perdus de vue
+~ Résultat « significatif, p = 0,03 » : que dit ce chiffre ?
 
 @ r61-v71-lca-377
 = Base de données de santé : comment s’approcher d’une randomisation ? ⇒ Score de propension
@@ -5799,12 +5801,14 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Quelle grille note la rigueur et l’indépendance d’un texte de société savante ?
 ~ Deux guides de l’HTA se contredisent, lequel est le mieux construit : quelle grille ?
 - CARE / STROBE / Newcastle-Ottawa
+~ Recommandations françaises ou américaines : quel outil juge leur méthode ?
 
 @ r61-v71-lca-381
 = Au nom de quelles règles refuser une signature de complaisance ? ⇒ Critères ICMJE
 ~ Quelles règles disent qui a le droit de signer un article ?
 ~ Collègue qui a fourni trois tubes et réclame son nom : quelles règles lui opposer ?
 - Critères de Duke / Critères de Rome / Critères de Budapest
+~ Signature d’un article : quel texte fixe qui est auteur ?
 
 @ r61-v71-lca-382
 = Quelle revue accepte tout contre paiement, sans vraie relecture ? ⇒ Revue prédatrice

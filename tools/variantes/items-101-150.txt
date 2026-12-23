@@ -1768,6 +1768,7 @@ x Le diabète protège du III ⇄ Le diabète peut léser le III en épargnant l
 = Associer chaque vertige à sa cause ⇒ Appariement
 ~ Relie la durée du vertige à sa cause.
 ~ Secondes, heures, jours : quelle maladie de l’oreille ?
+~ Trente secondes, trois heures ou trois jours de rotation : quelle cause ?
 
 @ r61-vert-hints
 = Éléments du test HINTS qui orientent vers un AVC devant un syndrome vestibulaire aigu ? ⇒ Head impulse test normal ; Nystagmus changeant de sens ; Skew deviation au test de l’écran
@@ -6126,6 +6127,7 @@ x La plupart des nourrissons font leurs nuits à 1 mois ⇄ Les nuits complètes
 = Associe chaque stade à sa caractéristique. ⇒ N2 fuseaux, N3 ondes lentes, paradoxal atonie et mouvements oculaires
 ~ Stades du sommeil : à quoi reconnaît-on chacun ?
 ~ Relie chaque stade du sommeil à son tracé.
+~ Fuseaux, ondes lentes, rêves : quel stade du sommeil ?
 
 @ r61-somm-w-adeno
 = Hypertrophie des végétations adénoïdes obstructive : signe typique ? ⇒ Respiration buccale
@@ -8961,6 +8963,7 @@ x Il faut masser les rougeurs ⇄ Masser une rougeur aggrave la peau
 = Associe chaque traitement à sa caractéristique. ⇒ Bisphosphonates : première ligne ; dénosumab : rebond à l’arrêt ; tériparatide : anabolique
 ~ Ostéoporose : quel médicament, quelle particularité ?
 ~ Relie chaque traitement de l’os à ce qui le caractérise.
+~ Prise hebdomadaire, rebond à l’arrêt, thrombose : quel médicament de l’ostéoporose ?
 
 @ edn-128-calcemie
 = Bilan biologique de première intention d’une ostéoporose ? ⇒ Calcémie ; Créatininémie ; 25-OH vitamine D
@@ -8978,6 +8981,7 @@ x Il faut masser les rougeurs ⇄ Masser une rougeur aggrave la peau
 = Argument radiologique pour une fracture vertébrale ostéoporotique ou maligne ? ⇒ Ostéoporotique : mur postérieur respecté, pédicules visibles, sous T5 ; maligne : pédicule borgne, mur bombant
 ~ Vertèbre tassée : bénigne ou cancéreuse ?
 ~ Trie les signes radiologiques d’un tassement vertébral.
+~ Mur postérieur, pédicules, T3 ou T12 : fracture bénigne ou maligne ?
 
 @ edn-128-oestrogenes
 = Physiopathologie de l’ostéoporose post-ménopausique ? ⇒ Résorption supérieure à la formation ; Carence œstrogénique ; Activation ostéoclastique via RANKL
@@ -9586,6 +9590,7 @@ x Le calcium seul remplace le traitement de fond ⇄ Calcium et vitamine D ne so
 = Associer chaque arthrose à son signe typique ⇒ Appariement
 ~ Arthrose : quel signe pour quelle articulation ?
 ~ Relie chaque arthrose à sa douleur ou à sa déformation.
+~ Aine, escaliers, nodosités : quelle arthrose ?
 
 @ r61-arth-i-ero1
 = Arthrose digitale érosive : caractéristiques ? ⇒ Interphalangiennes proximales ; Aspect en ailes de mouette ; Poussées inflammatoires ; Facteur rhumatoïde négatif
@@ -9849,6 +9854,7 @@ x Le calcium seul remplace le traitement de fond ⇄ Calcium et vitamine D ne so
 = Associe chaque mode de vieillissement à sa définition. ⇒ Réussi : sans maladie ni perte de réserve ; usuel : réserves réduites ; pathologique : maladies et dépendance
 ~ Relie chaque façon de vieillir à sa définition.
 ~ Vieillir bien, normalement ou mal : que dit chaque terme ?
+~ 90 ans et marathon, ou lit et dépendance : quel vieillissement ?
 
 @ r61-pag-b-pp2
 = Polypathologie après 75 ans : fréquence ? ⇒ Majorité
@@ -9907,6 +9913,7 @@ x Le calcium seul remplace le traitement de fond ⇄ Calcium et vitamine D ne so
 ~ EGS : que sais-tu ?
 ~ Évaluation complète d’un sujet âgé : vrai ou faux ?
 + Le risque de chute y est évalué ⇄ Le risque professionnel y est évalué
+~ Pour qui, par qui, dans quel but une EGS ? Vrai ou faux ?
 
 @ r61-pag-exemples
 = Associe chaque affection à sa présentation fréquente chez le sujet âgé. ⇒ Hyperthyroïdie : forme apathique ; infection urinaire : confusion ; hypothyroïdie : syndrome dépressif
@@ -10369,6 +10376,7 @@ x Elle se limite aux maladies ⇄ Elle inclut l’autonomie et l’entourage
 ~ Démence à corps de Lewy : que prescrire, qu’éviter ? Vrai ou faux ?
 ~ Traiter une maladie à corps de Lewy : que sais-tu ?
 + La lévodopa se manie avec prudence ⇄ La lévodopa est donnée à forte dose
+~ Hallucinations et marche raide : quels médicaments ? Vrai ou faux ?
 
 @ r61-tnc-a3-vas1
 = Leucopathie à l’IRM d’un sujet âgé : suffit-elle pour un TNC vasculaire ? ⇒ Non, un lien plausible est requis
@@ -10426,6 +10434,7 @@ x Elle se limite aux maladies ⇄ Elle inclut l’autonomie et l’entourage
 = Range chaque cause : neurodégénérative ou non dégénérative ? ⇒ Dégénératives : Alzheimer, Lewy, DLFT
 ~ Trouble cognitif : maladie dégénérative ou non ?
 ~ Trie les causes de démence.
+~ Lewy, neurosyphilis, hydrocéphalie : dégénératif ou non ?
 
 @ r61-tnc-d-agit1
 = Agitation d’un patient atteint de trouble neurocognitif : causes à rechercher d’abord ? ⇒ Douleur ; Infection ; Iatrogénie ; Fécalome
@@ -11123,6 +11132,7 @@ x Un MMSE bas suffit à affirmer un Alzheimer ⇄ Un MMSE bas appelle un bilan c
 = Associer chaque difficulté à l’aide technique adaptée. ⇒ Appariement
 ~ Quelle aide technique pour quel geste difficile ?
 ~ Perte d’autonomie : relie chaque difficulté à un équipement.
+~ Toilettes, marche instable, transfert impossible : quelle aide technique ?
 
 @ r61-depa-social
 = Éléments de la prise en charge sociale d’un sujet âgé dépendant ? ⇒ Allocation personnalisée d’autonomie ; Mesure de protection juridique si besoin ; Soutien des aidants
@@ -11277,6 +11287,7 @@ x Une image normale prouve qu’elle est inventée ⇄ Une image normale n’exc
 = Associer chaque outil d’évaluation de la douleur à son usage. ⇒ Appariement
 ~ Mesurer la douleur : quelle échelle pour qui ?
 ~ Relie chaque échelle de douleur à son usage.
+~ EVA, Algoplus, DN4 : pour quel patient ou quelle douleur ?
 
 @ r61-dlr-w-age
 = Sujet âgé non communicant, douleur aiguë : échelle d’hétéro-évaluation ? ⇒ Algoplus
@@ -12713,6 +12724,7 @@ x Ils ne servent qu’aux derniers jours ⇄ Ils peuvent commencer tôt
 = Associer chaque niveau de soins palliatifs à son rôle. ⇒ Appariement
 ~ USP, EMSP, LISP, HAD : quel rôle ?
 ~ Du service à l’unité spécialisée : relie structure et mission.
+~ USP, EMSP, LISP : laquelle pour quel besoin ?
 
 @ r61-v70-139-01
 = Soins palliatifs : à partir de quel moment les introduire ? ⇒ Dès le diagnostic grave
@@ -13733,6 +13745,7 @@ x Un rhume impose de reporter l’injection ⇄ Un rhume n’impose pas de repor
 = Associe chaque destination ou situation au vaccin du voyageur. ⇒ Fièvre jaune : Guyane, Afrique intertropicale ; hépatite A : pays à hygiène précaire
 ~ Avant de partir : quel vaccin pour quel voyage ?
 ~ Relie chaque voyage à son vaccin.
+~ Guyane, La Mecque, Asie rurale : quel vaccin avant le départ ?
 
 @ r61-vacc-w-cal-dtp
 = Rappels dTcaP de l’adulte avant 65 ans : âges ? ⇒ 25 et 45 ans
@@ -14312,6 +14325,7 @@ x Une radiographie des sinus est nécessaire au diagnostic ⇄ Le diagnostic de 
 = Associe chaque infection à sa définition ⇒ Appariement infections naso-sinusiennes
 ~ Nez, gorge, oreille : comment nommer chaque infection ?
 ~ Relie chaque infection ORL à sa définition.
+~ Cavum, amygdales, sinus, caisse du tympan : quel nom d’infection ?
 
 @ r61-sin-dentaire
 = Rhinorrhée purulente fétide unilatérale avec cacosmie chez l’adulte : diagnostic ? ⇒ Sinusite d’origine dentaire
@@ -16296,6 +16310,7 @@ x L’âge à lui seul motive le refus ⇄ L’autonomie antérieure pèse dans 
 ~ Infection des sinus de l’adulte : vrai ou faux ?
 + La douleur augmente tête penchée en avant ⇄ La douleur diminue tête penchée en avant
 + Le diagnostic de la forme maxillaire est clinique ⇄ Le scanner confirme chaque forme maxillaire
+~ Siège, horaire, complications : la sinusite de l’adulte, vrai ou faux ?
 
 @ r61-fiev-q3-iso1
 = Fièvre aiguë isolée de l’adulte : bandelette, voyage et surveillance, vrai ou faux ? ⇒ Vrai/Faux
@@ -16422,6 +16437,7 @@ x Une biopsie est requise ⇄ La clinique suffit le plus souvent
 ~ Adénome de prostate : vrai ou faux ?
 ~ Prostate qui grossit avec l’âge : vrai ou faux ?
 + Le volume est mal corrélé aux symptômes ⇄ Le volume prédit l’intensité des symptômes
+~ Zone, âge, cancer : l’adénome prostatique, vrai ou faux ?
 
 @ r61-arth-liquide
 = Biologie de l’arthrose : vrai ou faux ? ⇒ VS et CRP normales ; liquide mécanique < 2 000 éléments, sans cristaux, stérile
@@ -16904,6 +16920,7 @@ x Le pronostic est sans lien avec le délai ⇄ La rééducation est urgente
 ~ Chercher la cause d’un prurit : vrai ou faux ?
 x Une biopsie du foie est faite d’emblée ⇄ NFS, créatinine et bilan hépatique sont demandés
 x La gale est écartée si l’entourage va bien ⇄ L’entourage est interrogé sur un prurit
+~ Il se gratte sans lésion, examens normaux : quelles affirmations sont justes ?
 
 @ r61-ang-m3-def1
 = Définition et diagnostic d’une angine : vrai ou faux ? ⇒ Vrai/Faux
@@ -16911,6 +16928,7 @@ x La gale est écartée si l’entourage va bien ⇄ L’entourage est interrog�
 ~ Amygdales rouges et fièvre : vrai ou faux ?
 + Le streptocoque A est la première bactérie en cause ⇄ Haemophilus est la première bactérie en cause
 + Chez l’adulte, le score de McIsaac précède le TDR ⇄ Chez l’adulte, l’ASLO précède le TDR
+~ Virus, TDR, amoxicilline : les amygdales infectées, vrai ou faux ?
 
 @ r61-alg-x2-pla1
 = Effet placebo en douleur : vrai ou faux ? ⇒ Vrai/Faux
@@ -16918,6 +16936,7 @@ x La gale est écartée si l’entourage va bien ⇄ L’entourage est interrog�
 ~ L’effet placebo sur la douleur : vrai ou faux ?
 x Il prouve que la douleur est feinte ⇄ Il existe pour une douleur organique
 x Il touche les seuls patients anxieux ⇄ Il est médié par les opioïdes endogènes
+~ Mots rassurants ou inquiétants avant une piqûre : quel effet ? Vrai ou faux ?
 
 @ r61-dlr-w2-noc1
 = Douleur par excès de nociception : vrai ou faux ? ⇒ Vrai/Faux
@@ -16925,6 +16944,7 @@ x Il touche les seuls patients anxieux ⇄ Il est médié par les opioïdes endo
 ~ Nocicepteurs trop stimulés : vrai ou faux ?
 x Des décharges électriques la caractérisent ⇄ Un DN4 inférieur à 4 est attendu
 x La gabapentine est le premier choix ⇄ Le paracétamol est un premier choix
+~ Entorse, brûlure, arthrite : la douleur nociceptive, vrai ou faux ?
 
 @ r61-pag-h3-poly1
 = Polypathologie : vrai ou faux ? ⇒ Vrai/Faux
@@ -16932,6 +16952,7 @@ x La gabapentine est le premier choix ⇄ Le paracétamol est un premier choix
 ~ Polypathologie, plusieurs maladies à la fois : vrai ou faux ?
 + Elle expose à la polymédication ⇄ Elle réduit le risque d’effet indésirable
 + Au moins deux maladies chroniques la définissent ⇄ Au moins cinq maladies chroniques la définissent
+~ Cumuler les maladies en vieillissant : quelles affirmations sont justes ?
 
 @ r61-pag-s2-fra1
 = Fragilité du sujet âgé : vrai ou faux ? ⇒ Vrai/Faux
@@ -16939,6 +16960,7 @@ x La gabapentine est le premier choix ⇄ Le paracétamol est un premier choix
 ~ Fragilité selon Fried : vrai ou faux ?
 x Elle équivaut à la dépendance ⇄ Elle précède la dépendance
 x Une hospitalisation la corrige ⇄ L’activité physique la fait reculer
+~ Réserve, prévention, retour en arrière : le syndrome de fragilité, vrai ou faux ?
 
 @ r61-psor-n3-enf1
 = Psoriasis de l’enfant : particularités, vrai ou faux ? ⇒ Vrai/Faux
@@ -16946,6 +16968,7 @@ x Une hospitalisation la corrige ⇄ L’activité physique la fait reculer
 ~ Psoriasis avant 12 ans : vrai ou faux ?
 + Le visage est plus souvent atteint que chez l’adulte ⇄ Le rhumatisme psoriasique est présent dans la moitié des cas
 + Les couches peuvent masquer un psoriasis du siège ⇄ Le siège est épargné chez le nourrisson
+~ Psoriasis à 8 ans : aspect, siège, traitement, vrai ou faux ?
 
 @ r61-hbpr-b3-cat1
 = Rétention aiguë d’urine : vrai ou faux ? ⇒ Vrai/Faux
@@ -16953,6 +16976,7 @@ x Une hospitalisation la corrige ⇄ L’activité physique la fait reculer
 ~ Vessie bloquée, sonde ou cathéter ? Vrai ou faux ?
 x Un caillotage relève d’un cathéter sus-pubien ⇄ Un caillotage relève d’une sonde à double courant
 x La diurèse après drainage est sans intérêt ⇄ La diurèse après drainage est surveillée
+~ Prostatite ou anticoagulant : par où vider cette vessie ? Vrai ou faux ?
 
 @ r61-tnc-x2-hsd1
 = Hématome sous-dural chronique : vrai ou faux ? ⇒ Vrai/Faux
@@ -16960,6 +16984,7 @@ x La diurèse après drainage est sans intérêt ⇄ La diurèse après drainage
 ~ Sang ancien entre dure-mère et cerveau : vrai ou faux ?
 x Le scanner montre une lentille biconvexe ⇄ Le scanner montre une collection hypodense
 x Un traumatisme violent est requis ⇄ Un traumatisme minime suffit
+~ Croissant au scanner chez un aîné sous aspirine : vrai ou faux ?
 
 @ r61-erd-d3-ery1
 = Érythrodermie : vrai ou faux ? ⇒ Vrai/Faux
@@ -16975,6 +17000,7 @@ x Un traumatisme violent est requis ⇄ Un traumatisme minime suffit
 ~ Cloque de la peau, reconnaître le clivage : vrai ou faux ?
 + Vésicule : moins de 5 mm ⇄ Vésicule : plus de 1 cm
 + Sous-épidermique : toit épais et tendu ⇄ Sous-épidermique : toit mince et flasque
+~ Où se décolle la peau d’un patient bulleux ? Vrai ou faux ?
 
 @ r61-somm-i3-brod1
 = Hypertrophie amygdalienne obstructive : vrai ou faux ? ⇒ Vrai/Faux
@@ -16982,6 +17008,7 @@ x Un traumatisme violent est requis ⇄ Un traumatisme minime suffit
 ~ Enfant qui ronfle bouche ouverte : vrai ou faux ?
 + Une adéno-amygdalectomie est proposée ⇄ Une ventilation nocturne est proposée d’emblée
 + Un trouble de l’attention peut en résulter ⇄ Une surdité de perception peut en résulter
+~ Deux grosses boules au fond de la gorge d’un petit ronfleur : vrai ou faux ?
 
 @ r61-somm-j3-saos1
 = Syndrome d’apnées du sommeil : vrai ou faux ? ⇒ Vrai/Faux
@@ -16989,6 +17016,7 @@ x Un traumatisme violent est requis ⇄ Un traumatisme minime suffit
 ~ Apnée centrale ou obstructive ? Vrai ou faux ?
 + L’obésité favorise la forme obstructive ⇄ L’obésité favorise la forme centrale
 + L’insuffisance cardiaque peut donner des apnées centrales ⇄ L’asthme donne des apnées centrales
+~ Il s’arrête de respirer en dormant : vrai ou faux ?
 
 @ r61-depa-o3-soc1
 = Allocation personnalisée d’autonomie : vrai ou faux ? ⇒ Vrai/Faux
@@ -16996,6 +17024,7 @@ x Un traumatisme violent est requis ⇄ Un traumatisme minime suffit
 ~ L’APA à domicile : vrai ou faux ?
 + Le département la verse ⇄ L’Assurance maladie la verse
 + Elle finance une aide à domicile ⇄ Elle finance une prothèse dentaire
+~ Argent public pour rester chez soi à 80 ans : vrai ou faux ?
 
 @ r61-toxi-a-frq1
 = Réactions cutanées médicamenteuses en chiffres : vrai ou faux ? ⇒ Évaluer
@@ -17003,6 +17032,7 @@ x Un traumatisme violent est requis ⇄ Un traumatisme minime suffit
 ~ Toxidermies, fréquence et formes : vrai ou faux ?
 x Le syndrome de Lyell est fréquent ⇄ Le syndrome de Lyell est exceptionnel
 x Les antibiotiques sont rarement en cause ⇄ Les antibiotiques sont souvent en cause
+~ Boutons après un antibiotique : fréquent, grave ? Vrai ou faux ?
 
 @ r61-incu-u2-def1
 = Incontinence urinaire (ICS 2002) : vrai ou faux ? ⇒ Vrai/Faux
@@ -17011,6 +17041,7 @@ x Les antibiotiques sont rarement en cause ⇄ Les antibiotiques sont souvent en
 x La fuite doit dépasser 50 mL ⇄ Quelques gouttes suffisent
 x La fuite est volontaire ⇄ La fuite est involontaire
 + L’hyperactivité vésicale peut exister sans fuite ⇄ L’hyperactivité vésicale suppose une fuite
+~ Fuites d’urine : à partir de quand le mot incontinence ? Vrai ou faux ?
 
 @ r61-alg-l3-neu1
 = DN4 et traitement de première ligne de la douleur neuropathique : vrai ou faux ? ⇒ Vrai/Faux
@@ -17018,6 +17049,7 @@ x La fuite est volontaire ⇄ La fuite est involontaire
 ~ Douleur du nerf, score et ordonnance : vrai ou faux ?
 + La gabapentine est une option ⇄ Le tramadol est la première option
 + Un patch de lidocaïne vise une douleur localisée ⇄ Un patch de lidocaïne vise une douleur diffuse
+~ Picotements, froid douloureux, hypoesthésie : quel score, quel médicament ? Vrai ou faux ?
 
 @ r61-dvul-u2-def1
 = Définition et expression de la douleur : vrai ou faux ? ⇒ Vrai/Faux
@@ -17025,6 +17057,7 @@ x La fuite est volontaire ⇄ La fuite est involontaire
 ~ Douleur, définition et outils d’observation : vrai ou faux ?
 x La mesure se fait une seule fois ⇄ La mesure est répétée après traitement
 x Le visage impassible écarte une douleur ⇄ Une grimace peut traduire une douleur
+~ Souffrir sans pouvoir le dire : vrai ou faux ?
 
 @ r61-derec-q2-def1
 = Dysfonction érectile : vrai ou faux ? ⇒ Vrai/Faux
@@ -20485,16 +20518,19 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Associer chaque toxidermie à son trait ⇒ Appariement
 ~ Toxidermies : quel trait pour chacune ?
 ~ Éruption médicamenteuse : reliez forme et caractéristique.
+~ Récidive au même endroit, pustules, décollement : quelle toxidermie ?
 
 @ r61-toxi-o3-typ1
 = Associer chaque toxidermie à son délai d’apparition typique ⇒ Appariement
 ~ Toxidermies : après combien de jours ?
 ~ Quel délai entre médicament et chaque toxidermie ?
+~ Urticaire, DRESS, exanthème : combien de temps après la première prise ?
 
 @ r61-toxi-types
 = Associe chaque toxidermie à son aspect. ⇒ EMP : morbilliforme ; PEAG : pustules ; érythème pigmenté fixe : plaque récidivant au même site
 ~ Toxidermies : que voit-on dans chacune ?
 ~ Reliez la toxidermie à ses lésions.
+~ Pustules, bulles, plaques : quelle toxidermie derrière chaque aspect ?
 
 @ r61-alg-conversion
 = Associe chaque voie à la dose équivalente à 60 mg de morphine orale. ⇒ IV : 20 mg ; SC : 30 mg
@@ -20524,31 +20560,37 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Forme de psoriasis de l’enfant et particularité : appariez. ⇒ Appariement
 ~ Psoriasis pédiatrique : quelle particularité par forme ?
 ~ Enfant psoriasique : reliez forme et trait.
+~ Langes, angine récente ou cuir chevelu : quel psoriasis de l’enfant ?
 
 @ r61-psor-i3-grav1
 = Associer chaque forme grave de psoriasis à sa description ⇒ Appariement
 ~ Psoriasis graves : à quoi ressemble chacun ?
 ~ Érythrodermique, pustuleux, arthropathique : quelle description ?
+~ Rouge de la tête aux pieds, pustules ou doigts en saucisse : quelle forme ?
 
 @ r61-oto-epidemio
 = Épidémiologie de l’OMA : vrai ou faux ? ⇒ Pic entre 6 et 24 mois, pneumocoque et H. influenzae
 ~ OMA : âge, fréquence, facteurs : vrai ou faux ?
 ~ Qui fait des otites moyennes aiguës ? Vrai ou faux ?
+~ Crèche, tabac, âge, germes : l’OMA en chiffres, vrai ou faux ?
 
 @ r61-alg-ad
 = Amitriptyline à visée antalgique : vrai ou faux ? ⇒ Faible dose, le soir, titration lente
 ~ L’amitriptyline contre la douleur : vrai ou faux ?
 ~ Douleur neuropathique et amitriptyline : vrai ou faux ?
+~ Laroxyl prescrit pour des brûlures des pieds : quelles affirmations sont justes ?
 
 @ r61-dlr-cancer
 = Douleur du cancer : vrai ou faux ? ⇒ Souvent mixte, accès paroxystiques fréquents
 ~ La douleur d’un patient cancéreux : vrai ou faux ?
 ~ Douleur et cancer : que faut-il savoir ? Vrai ou faux ?
+~ Mécanisme, accès brefs, réévaluation : la douleur du cancer, vrai ou faux ?
 
 @ r61-erd-rougeole
 = Rougeole : vrai ou faux ? ⇒ Catarrhe oculonasal, toux, Köplik, éruption descendante derrière les oreilles ; déclaration obligatoire
 ~ Que savoir de la rougeole ? Vrai ou faux ?
 ~ Virus morbilleux : contagion, signes, déclaration. Vrai ou faux ?
+~ Köplik, premier siège des taches, contagion : la rougeole, vrai ou faux ?
 
 @ r61-dfac-acne-contra
 = Isotrétinoïne orale chez une femme en âge de procréer : vrai ou faux ? ⇒ Contraception efficace et tests de grossesse
@@ -20559,16 +20601,19 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Vrai ou faux sur la fragilité du sujet âgé ? ⇒ Réversible avec une intervention précoce
 ~ La fragilité après 75 ans : vrai ou faux ?
 ~ Fragilité : est-elle réversible ? Vrai ou faux ?
+~ Chutes, dépendance, retour en arrière : la fragilité, vrai ou faux ?
 
 @ r61-palc-refus
 = Vrai ou faux sur le refus de traitement par un patient ? ⇒ Le médecin respecte la volonté du patient informé
 ~ Patient qui refuse un soin : vrai ou faux ?
 ~ Refus de soins : que doit faire le médecin ? Vrai ou faux ?
+~ Il refuse la chimiothérapie : que doit faire le médecin ? Vrai ou faux ?
 
 @ edn-115-03-v58
 = Épidémiologie des toxidermies : vrai ou faux ? ⇒ Fréquentes, exanthème maculopapuleux le plus fréquent, le plus souvent bénignes
 ~ Toxidermies : fréquence et gravité. Vrai ou faux ?
 ~ Éruptions médicamenteuses en chiffres : vrai ou faux ?
+~ Peau et médicaments : quelle fréquence, quelle mortalité ? Vrai ou faux ?
 
 @ edn-133-01-v58
 = Autonomie et dépendance : vrai ou faux ? ⇒ On peut être dépendant mais autonome
@@ -20773,26 +20818,31 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Associez chaque dermatose faciale à son signe distinctif. ⇒ Lupus aigu → vespertilio épargnant les sillons
 ~ Visage rouge : relie chaque maladie au signe qui la trahit.
 ~ Quelle dermatose du visage pour quel aspect ?
+~ Squames grasses, vespertilio ou flushs : quelle maladie du visage ?
 
 @ r61-dfac-e3-dd1
 = Dermatose du visage et signe distinctif : appariez. ⇒ Appariement
 ~ Rougeur du visage : quel indice pour quelle maladie ?
 ~ Relie chaque éruption du visage à son aspect.
+~ Sillons épargnés, paupières lilas ou squames : quelle rougeur du visage ?
 
 @ r61-dbai-z2-bul1
 = Associer chaque lésion élémentaire à sa définition. ⇒ Appariement
 ~ Vocabulaire cutané : relie chaque lésion à sa description.
 ~ Bulle, vésicule, pustule, érosion : que désigne chaque mot ?
+~ Eau claire, pus ou perte de peau : quelle lésion élémentaire ?
 
 @ r61-smit-d3-def1
 = Terme épidémiologique et définition : appariez. ⇒ Appariement
 ~ Endémie, épidémie, pandémie, cas sporadique : que veut dire chaque mot ?
 ~ Relie chaque terme d’épidémiologie à son sens.
+~ Habituelle, inhabituelle ou mondiale : quel terme pour chaque maladie ?
 
 @ r61-smit-epidemie
 = Associez chaque terme à sa définition. ⇒ Pandémie → épidémie sur plusieurs continents
 ~ Mots de l’épidémie : associe chacun à son sens.
 ~ Endémie, épidémie, pandémie : quelle différence ?
+~ Du cas isolé à la planète entière : quel mot ?
 
 @ r61-sep-e3-form1
 = Forme de SEP et définition : appariez. ⇒ Appariement
@@ -20803,6 +20853,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Associer chaque dispositif à la personne âgée concernée ⇒ Appariement
 ~ Aides du grand âge : à qui s’adresse chacune ?
 ~ Relie chaque situation de dépendance à l’aide ou à la protection.
+~ APA, caisse de retraite, habilitation familiale : pour quelle personne âgée ?
 
 @ r61-pk-fluct
 = Associe chaque complication motrice à sa description. ⇒ Fin de dose, on-off, dyskinésies de milieu de dose, dystonie matinale
@@ -20818,36 +20869,43 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Associer chaque tableau à la maladie à évoquer devant une suspicion de SEP ⇒ Appariement
 ~ Pas une SEP : quelle autre maladie derrière chaque tableau ?
 ~ Relie chaque atypie au diagnostic différentiel de la SEP.
+~ Myélite étendue, bouche sèche, adénopathies : quelle maladie imite la SEP ?
 
 @ r61-pag-egs-outils
 = Associe chaque outil de l’évaluation gériatrique au domaine évalué. ⇒ ADL : autonomie de base ; IADL : activités instrumentales ; MMSE : cognition ; MNA : nutrition
 ~ Échelles gériatriques : qu’évalue chacune ?
 ~ Relie chaque test du sujet âgé à ce qu’il mesure.
+~ Katz, MMSE, MNA : que mesure chaque échelle ?
 
 @ r61-anst-m3-alr1
 = Associer chaque complication d’anesthésie locale ou locorégionale à son trait ⇒ Appariement
 ~ Anesthésie locale ou régionale : quel indice pour chaque complication ?
 ~ Relie chaque incident d’ALR à sa cause ou à son terrain.
+~ Céphalée, fourmis autour des lèvres, lésion nerveuse : quel accident d’anesthésie régionale ?
 
 @ r61-somm-l3-cau1
 = Associer chaque cause de trouble du sommeil à son trait ⇒ Appariement
 ~ Mal dormir : quel trait pour chaque cause ?
 ~ Relie chaque trouble du sommeil à ce qui le caractérise.
+~ Jambes agitées, amygdales, maladie psychique : quelle cause au mauvais sommeil ?
 
 @ r61-somm-o3-eti1
 = Associer chaque plainte de sommeil à son étiologie ⇒ Appariement
 ~ Plaintes de sommeil : quelle cause derrière chacune ?
 ~ Relie chaque histoire de mauvais sommeil à son diagnostic.
+~ Impatiences, somnolence, réveil précoce : quel trouble du sommeil ?
 
 @ r61-alg-o3-neu1
 = Associer chaque traitement de la douleur neuropathique à sa place ⇒ Appariement
 ~ Douleur neuropathique : quelle ligne pour chaque traitement ?
 ~ Relie chaque antalgique du nerf à son usage.
+~ Duloxétine, capsaïcine, opioïde : à quelle place contre la douleur neuropathique ?
 
 @ r61-smit-structures
 = Associez chaque structure à son rôle. ⇒ ARS → reçoit les signalements
 ~ Alerte sanitaire : qui fait quoi ?
 ~ Relie chaque acteur de la veille sanitaire à sa mission.
+~ Qui reçoit le signal sanitaire, qui l’étudie ?
 
 @ r61-marc-imagerie
 = Associez chaque tableau à l’examen d’imagerie indiqué. ⇒ Paraparésie spastique → IRM médullaire
@@ -21744,6 +21802,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Symptôme de la phase de remplissage ou de la phase mictionnelle ? ⇒ Jet faible : phase mictionnelle
 ~ Troubles urinaires : remplissage ou miction ?
 ~ À quelle phase appartient chaque symptôme : remplissage ou mictionnelle ?
+~ Courir aux toilettes ou pousser pour uriner : quelle phase est touchée ?
 
 @ r61-meno-balance
 = Effet du THM : bénéfice ou risque ? ⇒ Bénéfices : bouffées de chaleur, os ; risques : cancer du sein, thromboses, AVC
@@ -21899,11 +21958,13 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Ordonnez la démarche étiologique devant un prurit. ⇒ Lésions spécifiques, localisation, bilan, réévaluation
 ~ Patient qui se gratte : quelle démarche, étape par étape ?
 ~ Ordonne l’enquête devant des démangeaisons.
+~ Lésions, étendue, xérose, prise de sang : comment s’enchaîne le bilan d’un prurit ?
 
 @ r61-smit-mdo
 = Ordonnez les étapes de la déclaration obligatoire. ⇒ Signalement sans délai à l’ARS
 ~ Maladie à déclaration obligatoire : quelles étapes ?
 ~ Ordonne le signalement d’une maladie infectieuse.
+~ Cas de méningocoque confirmé : comment l’alerte remonte-t-elle ?
 
 @ r61-pk-phases
 = Ordonne les phases évolutives de la maladie de Parkinson. ⇒ Lune de miel, complications motrices, déclin moteur et cognitif

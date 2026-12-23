@@ -299,6 +299,7 @@
 ~ Détersion de la peau : que sais-tu ?
 ~ Détersion d’une peau souillée : tri du vrai et du faux.
 + Elle retire les salissures visibles ⇄ Elle tue les spores
+~ La détersion avant un pansement : vrai ou faux ?
 
 @ r61-qs-dpc
 = Périodicité de l’obligation de DPC des professionnels de santé ? ⇒ Tous les 3 ans
@@ -323,12 +324,14 @@
 = Associe chaque notion de gestion des risques à sa définition. ⇒ EIAS, EIG, évitable, événement porteur de risque
 ~ EIAS, EIG et notions voisines : quelle définition pour chacune ?
 ~ Gestion des risques en santé : relie chaque terme à son sens.
+~ Quel mot pour quelle situation à risque à l’hôpital ?
 
 @ r61-qs-eigs
 = Événements indésirables graves associés aux soins : vrai ou faux ? ⇒ Déclaration obligatoire à l’ARS
 ~ EIGS : que faut-il déclarer ? Vrai ou faux ?
 ~ Déclaration d’un événement grave : que sais-tu ?
 + La déclaration sert à apprendre des erreurs ⇄ La déclaration sert à sanctionner l’équipe
+~ Un soin a mis une vie en danger : et après ? Vrai ou faux ?
 
 @ r61-qs-epp
 = Associe chaque approche d’EPP à une méthode. ⇒ Référentiel, processus, problème, indicateurs
@@ -735,6 +738,7 @@ x Les gants dispensent de se frotter les mains ⇄ On se frotte les mains après
 = Associez chaque notion à sa définition. ⇒ Affection iatrogène → dommage causé par un soin
 ~ Accident, faute, affection iatrogène : que veut dire chaque mot ?
 ~ Relie chaque notion juridique à sa définition.
+~ Dommage imprévu, faute, effet d’un traitement : quel mot juridique ?
 
 @ lot-005-10
 = Infection nosocomiale : vrais énoncés ? ⇒ Absente à l’admission ; Délai classique de 48 heures ; Jusqu’à 1 an après pose de prothèse
@@ -887,6 +891,7 @@ x Une complication prouve une faute ⇄ Une complication peut survenir sans faut
 = Range chaque situation : refus de soins légitime ou illégal ? ⇒ Le patient peut refuser ; le médecin ne peut refuser pour un motif discriminatoire
 ~ Refuser un soin : la situation est-elle permise ou interdite au médecin ?
 ~ Trie ces refus de soins selon leur légalité.
+~ « Je ne vous soigne pas » : dans quel cas est-ce permis ?
 
 @ lot-007-01
 = Droits individuels du patient reconnus par la loi du 4 mars 2002 ? ⇒ Accès direct au dossier médical ; Soulagement de la douleur ; Libre choix du praticien ; Respect du secret
@@ -4924,6 +4929,7 @@ x Financement par les seules mutuelles ⇄ Financement par cotisations et CSG
 = Associe chaque étude à son point de départ. ⇒ Cohorte : exposition ; cas-témoins : maladie ; transversale : un instant donné
 ~ D’où part chaque type d’étude ?
 ~ Relie chaque étude à la façon dont on choisit les sujets.
+~ Cohorte ou cas-témoins : de qui part-on ?
 
 @ lot-020-24
 = Ce changement augmente-t-il ou diminue-t-il la puissance ? ⇒ Augmentent : effectif, différence attendue, alpha ; diminuent : variabilité, perdus de vue
@@ -7376,6 +7382,7 @@ x Une échographie normale élimine la GEU ⇄ Une échographie normale n’éli
 = Associez chaque tableau douloureux de fin de grossesse à son diagnostic. ⇒ Utérus de bois, métrorragies noirâtres → HRP
 ~ Fin de grossesse douloureuse : quel diagnostic ?
 ~ Relie chaque tableau du 3e trimestre à sa cause.
+~ Ventre dur, sang noir, brûlures urinaires ou cicatrice utérine : quel diagnostic ?
 
 @ r61-dage-b3-app1
 = Appendicite au 3e trimestre : siège habituel de la douleur ? ⇒ Flanc droit, plus haut
@@ -10507,6 +10514,7 @@ x Le patch convient à une fumeuse de {38-45} ans ⇄ Le patch est déconseillé
 ~ Une mineure veut une contraception : que sais-tu ?
 ~ Contraception avant 18 ans : vrai ou faux ?
 + La consultation est confidentielle ⇄ La consultation est signalée aux parents
+~ Lycéenne de 15 ans sans ses parents : quelles affirmations sont justes ?
 
 @ r61-ctr-n-cop1
 = Contraception estroprogestative de 1re intention : progestatif ? ⇒ Lévonorgestrel
@@ -11541,6 +11549,7 @@ x Le mari doit donner son accord ⇄ La femme décide seule
 ~ Mal au bas-ventre chez une femme : que sais-tu ?
 ~ Douleurs du pelvis féminin : vrai ou faux ?
 + Une torsion d’annexe est une urgence ⇄ Une torsion d’annexe se surveille à domicile
+~ Aiguë ou chronique, gynécologique ou non : le bas-ventre, vrai ou faux ?
 
 @ r61-algp-r2-dpa1
 = Douleur pelvienne aiguë de la femme jeune : causes gynécologiques ? ⇒ GEU ; Torsion d’annexe ; Infection génitale haute ; Corps jaune hémorragique
@@ -14955,6 +14964,7 @@ x Le garçon atteint a un petit volume testiculaire ⇄ Le garçon atteint a de 
 = Associe chaque âge au test visuel adapté ⇒ Dès 2 ans et demi : acuité visuelle
 ~ Tester la vue selon l’âge : relie.
 ~ Bébé ou enfant : quel test de vision à quel âge ?
+~ Lueur, poursuite, relief, images : quel âge pour ce test visuel ?
 
 @ r61-suiv-vision-risque
 = Situations à risque de troubles visuels justifiant un examen ophtalmologique ? ⇒ Prématurité ; Strabisme chez un parent ; Trisomie 21 ; Toxoplasmose congénitale
@@ -17174,6 +17184,7 @@ x La prescription court dès l’acte pour une mineure ⇄ La prescription court
 ~ Fertile, fécond, fécondable : vrai ou faux ?
 + Fertilité : capacité à concevoir ⇄ Fertilité : nombre d’enfants nés
 + La fécondabilité baisse avec l’âge de la femme ⇄ La fécondabilité est stable jusqu’à 45 ans
+~ Chance par cycle, délai avant bilan : la reproduction, vrai ou faux ?
 
 @ r61-resp-d3-err1
 = Erreur médicale, faute et aléa : vrai ou faux ? ⇒ Vrai/Faux
@@ -17181,6 +17192,7 @@ x La prescription court dès l’acte pour une mineure ⇄ La prescription court
 ~ Se tromper, fauter ou jouer de malchance : vrai ou faux ?
 + L’ONIAM peut indemniser un aléa grave ⇄ L’assureur du médecin indemnise l’aléa
 + La faute engage la responsabilité ⇄ L’erreur sans dommage donne droit à réparation
+~ Mauvaise dose donnée ou complication imprévisible : quelles affirmations sont justes ?
 
 @ r61-resp-x2-pen1
 = Responsabilité pénale du médecin : vrai ou faux ? ⇒ Vrai/Faux
@@ -17188,6 +17200,7 @@ x La prescription court dès l’acte pour une mineure ⇄ La prescription court
 ~ Infraction commise par un médecin : vrai ou faux ?
 x L’assurance paie l’amende ⇄ L’amende est à la charge du médecin
 x Le but est d’indemniser la victime ⇄ Le but est de sanctionner
+~ Tribunal, suspension, responsabilité d’équipe : le médecin au pénal, vrai ou faux ?
 
 @ r61-ethi-h3-obs1
 = Obstination déraisonnable et limitation : vrai ou faux ? ⇒ Vrai/Faux
@@ -17195,6 +17208,7 @@ x Le but est d’indemniser la victime ⇄ Le but est de sanctionner
 ~ Loi Claeys-Leonetti, limiter les soins : vrai ou faux ?
 + La nutrition artificielle est un traitement ⇄ La nutrition artificielle est un soin de base intouchable
 + La personne de confiance est consultée ⇄ La personne de confiance tranche
+~ Patient inconscient, soins disproportionnés : quelles affirmations sont justes ?
 
 @ r61-ethi-d3-conf1
 = Principes de Beauchamp et Childress : vrai ou faux ? ⇒ Vrai/Faux
@@ -17202,6 +17216,7 @@ x Le but est d’indemniser la victime ⇄ Le but est de sanctionner
 ~ Principes classiques, bienfaisance, autonomie, justice… : vrai ou faux ?
 + L’autonomie en fait partie ⇄ La rentabilité en fait partie
 + La justice en fait partie ⇄ La confidentialité en fait partie
+~ Autonomie contre bienfaisance : que faire quand deux principes s’opposent ? Vrai ou faux ?
 
 @ r61-ethi-w2-don1
 = Don d’organes en France : vrai ou faux ? ⇒ Vrai/Faux
@@ -17209,6 +17224,7 @@ x Le but est d’indemniser la victime ⇄ Le but est de sanctionner
 ~ Refuser ou accepter le prélèvement de ses organes : vrai ou faux ?
 x Le don est rémunéré ⇄ Le don est gratuit
 x Une carte de donneur est requise ⇄ Le registre national recueille les refus
+~ Donner ses organes après la mort : quelles règles ? Vrai ou faux ?
 
 @ r61-gn-l3-med1
 = Médicaments pendant la grossesse : vrai ou faux ? ⇒ Vrai/Faux
@@ -17232,6 +17248,7 @@ x Une carte de donneur est requise ⇄ Le registre national recueille les refus
 ~ Kyste ovarien, bénin ou inquiétant ? Vrai ou faux ?
 + Un kyste fonctionnel régresse en 3 mois ⇄ Un kyste fonctionnel grossit pendant des années
 + Une paroi épaisse vascularisée alerte ⇄ Un contenu liquidien pur alerte
+~ Kyste annexiel à 30 ans : banal ou suspect ? Vrai ou faux ?
 
 @ r61-iug-n3-bio1
 = Cystite gravidique : critères de l’ECBU, vrai ou faux ? ⇒ Vrai/Faux
@@ -17239,6 +17256,7 @@ x Une carte de donneur est requise ⇄ Le registre national recueille les refus
 ~ Cystite pendant la grossesse, quels seuils ? Vrai ou faux ?
 + Entérobactéries hors E. coli : seuil 10^4 UFC/mL chez la femme ⇄ Entérobactéries hors E. coli : seuil 10^2 UFC/mL chez la femme
 + Un ECBU de contrôle est fait après traitement ⇄ Un ECBU de contrôle est inutile après traitement
+~ Germes comptés dans les urines d’une femme enceinte : quels seuils ? Vrai ou faux ?
 
 @ r61-iug-o3-col1
 = Colonisation urinaire pendant la grossesse : vrai ou faux ? ⇒ Vrai/Faux
@@ -17254,6 +17272,7 @@ x Une carte de donneur est requise ⇄ Le registre national recueille les refus
 ~ Prévenir les caries : vrai ou faux ?
 + Le fluor protège l’émail ⇄ Le fluor remplace le brossage
 + Le biberon sucré au lit en est une cause ⇄ Le grignotage salé en est la cause principale
+~ Taches brunes sur les dents de lait : vrai ou faux ?
 
 @ r61-scrot-j3-hyd1
 = Hydrocèle et échographie : vrai ou faux ? ⇒ Vrai/Faux
@@ -17261,6 +17280,7 @@ x Une carte de donneur est requise ⇄ Le registre national recueille les refus
 ~ Grosse bourse indolore : vrai ou faux ?
 + Chez l’enfant, la régression avant 2 ans est fréquente ⇄ Chez l’enfant, une chirurgie est faite avant 6 mois
 + Une ponction est à éviter ⇄ Une ponction est le traitement de référence
+~ Bourse gonflée d’un nourrisson : comment affirmer l’hydrocèle ? Vrai ou faux ?
 
 @ r61-sdc-z2-spi1
 = Soins sur décision du représentant de l’État : vrai ou faux ? ⇒ Vrai/Faux
@@ -17268,6 +17288,7 @@ x Une carte de donneur est requise ⇄ Le registre national recueille les refus
 ~ SDRE, conditions et contrôles : vrai ou faux ?
 x La demande d’un proche est requise ⇄ Un certificat médical circonstancié est requis
 x Le maire peut la décider sans suite ⇄ Le maire peut prendre une mesure provisoire
+~ Arrêté préfectoral et hospitalisation sous contrainte : vrai ou faux ?
 
 @ r61-gu-m3-bil1
 = Bilan d’une grossesse extra-utérine : vrai ou faux ? ⇒ Vrai/Faux
@@ -17283,6 +17304,7 @@ x Le maire peut la décider sans suite ⇄ Le maire peut prendre une mesure prov
 ~ Transfert, émotions et entourage : vrai ou faux ?
 x Le transfert désigne un changement d’hôpital ⇄ Le transfert désigne les affects du patient envers le soignant
 x L’empathie impose de partager la souffrance ⇄ L’empathie permet de comprendre la souffrance
+~ Quand la consultation réveille des émotions : vrai ou faux ?
 
 @ r61-iug-x2-sgb1
 = Bactériurie gravidique : vrai ou faux ? ⇒ Vrai/Faux
@@ -17290,6 +17312,7 @@ x L’empathie impose de partager la souffrance ⇄ L’empathie permet de compr
 ~ Streptocoque B dans les urines d’une femme enceinte : vrai ou faux ?
 x La césarienne est requise si streptocoque B ⇄ La voie basse reste possible si streptocoque B
 x Le traitement attend des symptômes ⇄ Le traitement se fait sans symptôme
+~ Des germes sans aucun symptôme pendant la grossesse : vrai ou faux ?
 
 @ r61-cg-j3-map1
 = Menace d’accouchement prématuré : vrai ou faux ? ⇒ Vrai/Faux
@@ -17297,6 +17320,7 @@ x Le traitement attend des symptômes ⇄ Le traitement se fait sans symptôme
 ~ MAP, définition et bilan : vrai ou faux ?
 + La MAP survient avant 37 SA ⇄ La MAP survient avant 41 SA
 + Un col court augmente le risque ⇄ Un col court rassure
+~ Elle a mal au ventre toutes les cinq minutes à 28 SA : vrai ou faux ?
 
 @ r61-ctr-n3-vasc1
 = Femme à risque vasculaire : méthodes contraceptives permises, vrai ou faux ? ⇒ Vrai/Faux
@@ -21389,26 +21413,31 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Associez chaque terme à sa définition. ⇒ Fécondabilité → probabilité de concevoir par cycle
 ~ Fertilité, fécondité, fécondabilité : quelle différence ?
 ~ Reproduction : que veut dire chaque mot ?
+~ Pouvoir concevoir ou avoir conçu : quel mot ?
 
 @ r61-ifer-o3-def1
 = Associer chaque terme de reproduction à sa définition ⇒ Appariement
 ~ Vocabulaire de la fertilité : quel sens ?
 ~ Concevoir : reliez terme et définition.
+~ Couple jamais enceint, ou déjà parent : quel terme employer ?
 
 @ r61-t21-z2-cf1
 = Associer chaque prélèvement fœtal à son terme habituel. ⇒ Appariement
 ~ Trophoblaste, amnios, sang fœtal : à quel terme ?
 ~ Diagnostic prénatal : quand faire chaque prélèvement ?
+~ Aiguille dans le placenta ou dans l’utérus : à partir de quelle semaine ?
 
 @ r61-pub-x2-cour1
 = Associer chaque courbe à son orientation. ⇒ Appariement
 ~ Courbe de croissance : à quoi fait-elle penser ?
 ~ Puberté et croissance : reliez courbe et diagnostic.
+~ Poids ou taille qui casse en premier : quelle origine ?
 
 @ r61-rfoet-vih
 = Dépistage et prévention du VIH pendant la grossesse : vrai ou faux ? ⇒ Sérologie proposée à toutes, traitement antirétroviral efficace
 ~ Enceinte et VIH : vrai ou faux ?
 ~ Éviter la transmission mère-enfant du VIH : vrai ou faux ?
+~ Bilan, traitement, accouchement : le VIH de la future mère, vrai ou faux ?
 
 @ lot-009-06
 = Information du patient : vrai ou faux ? ⇒ Preuve à la charge du médecin, par tout moyen ; respecter le refus de savoir
@@ -21420,26 +21449,31 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Hypothèses d’une étude : vrai ou faux ? ⇒ H0 : pas de différence ; posée a priori ; critère principal unique
 ~ Poser une hypothèse de recherche : vrai ou faux ?
 ~ Hypothèse nulle et alternative d’une étude : vrai ou faux ?
+~ H0 et H1 : quand et comment les formuler ? Vrai ou faux ?
 
 @ lot-020-08
 = Recueil des données d’une étude : vrai ou faux ? ⇒ Standardisé, cahier d’observation, prospectif plus fiable
 ~ Recueillir des données de recherche : vrai ou faux ?
 ~ Questionnaire, dossier, mesure : quelle qualité ? Vrai ou faux ?
+~ Définitions, aveugle, prospectif : bien recueillir ses données, vrai ou faux ?
 
 @ edn-039-02-v58
 = Vrai ou faux sur la préservation de la fertilité ? ⇒ Conserver gamètes ou tissus germinaux avant un traitement
 ~ La préservation de la fertilité avant un traitement : vrai ou faux ?
 ~ Préservation de la fertilité et chimiothérapie : vrai ou faux ?
+~ La préservation des gamètes d’un jeune cancéreux : vrai ou faux ?
 
 @ edn-006-03-v58
 = Vrai ou faux sur le parcours de soins ? ⇒ Coordonné par le médecin traitant
 ~ Médecin traitant et accès au spécialiste : vrai ou faux ?
 ~ Consulter sans passer par son médecin traitant : vrai ou faux ?
+~ Quel chemin suit l’assuré qui veut consulter ? Vrai ou faux ?
 
 @ lot-028-07
 = Diagnostic biologique de la cystite gravidique : vrai ou faux ? ⇒ ECBU systématique, BU insuffisante
 ~ ECBU chez une femme enceinte : vrai ou faux ?
 ~ Cystite de la grossesse : quel examen ? Vrai ou faux ?
+~ Elle urine souvent à cinq mois de grossesse : quel examen ? Vrai ou faux ?
 
 @ r61-rfoet-toxo-csq
 = Toxoplasmose et grossesse : vrai ou faux ? ⇒ Transmission croît avec le terme, gravité décroît
@@ -21451,11 +21485,13 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Vrai ou faux sur la relation médecin-malade ? ⇒ Relation asymétrique fondée sur la confiance
 ~ Relation de soin : vrai ou faux ?
 ~ Relation entre médecin et malade : sur quoi repose-t-elle ? Vrai ou faux ?
+~ La relation avec un malade en consultation : vrai ou faux ?
 
 @ lot-001-10
 = Vrai ou faux sur l’alliance thérapeutique ? ⇒ Collaboration autour d’objectifs communs
 ~ Alliance entre patient et soignant : vrai ou faux ?
 ~ Alliance avec le patient : que faut-il savoir ? Vrai ou faux ?
+~ Une alliance solide avec le malade : d’où vient-elle ? Vrai ou faux ?
 
 @ lot-017-05
 = Vrai ou faux sur la mise en œuvre d’une téléconsultation ? ⇒ Vidéotransmission obligatoire
@@ -21731,21 +21767,25 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Maladies rares, notions clés : appariez. ⇒ Appariement
 ~ Errance, impasse et filière dans les maladies rares : appariez.
 ~ À chaque terme des maladies rares, son sens
+~ Diagnostic qui traîne ou qui n’existe pas encore : quel terme ?
 
 @ r61-mrar-s2-err1
 = Associer chaque notion à sa définition dans les maladies rares. ⇒ Appariement
 ~ Parcours d’un patient atteint de maladie rare : associe chaque mot à son sens.
 ~ Errance, impasse, centre de référence : que désignent-ils ?
+~ Des années de consultations sans réponse : quel mot de la maladie rare ?
 
 @ r61-rech-pico
 = Associe chaque élément PICO à sa définition. ⇒ P : population ; I : intervention ; C : comparateur ; O : critère de jugement
 ~ PICO, lettre par lettre : que désigne chacune ?
 ~ Question de recherche : relie chaque lettre à son contenu.
+~ Patients, traitement, groupe témoin, résultat : quelle lettre pour chacun ?
 
 @ r61-algp-n3-eti1
 = Associer chaque tableau de douleur pelvienne aiguë à sa cause ⇒ Appariement
 ~ Femme qui a mal au bas-ventre : relie chaque tableau à sa cause.
 ~ Douleur pelvienne aiguë : quel diagnostic pour quel indice ?
+~ Test de grossesse positif, fièvre ou douleur brutale : quelle cause pelvienne ?
 
 @ r61-gn-maux-ttt
 = Associe chaque petit mal au traitement de première intention. ⇒ Alginate, macrogol, doxylamine-pyridoxine, contention
@@ -21756,31 +21796,37 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Associez chaque acte de télémédecine à sa définition. ⇒ Téléexpertise → avis d’un confrère à distance
 ~ Médecine à distance : que désigne chaque acte ?
 ~ Relie chaque mot en « télé » à la situation qu’il décrit.
+~ Consulter, surveiller, assister à distance : quel terme en « télé » ?
 
 @ r61-rech-c3-has1
 = Type d’étude et niveau de preuve HAS : appariez. ⇒ Appariement
 ~ Niveaux de preuve de la HAS : quel rang pour chaque étude ?
 ~ Relie chaque plan d’étude à la force de sa preuve.
+~ Méta-analyse, cohorte, série de cas : quel niveau HAS ?
 
 @ r61-rech-niveau-preuve
 = Associe chaque type d’étude à son niveau de preuve HAS. ⇒ ECR puissants : 1 ; ECR peu puissants et cohortes : 2 ; cas-témoins : 3 ; séries de cas : 4
 ~ HAS : de 1 à 4, quel niveau pour quelle étude ?
 ~ Force de la preuve : relie chaque étude à son niveau.
+~ Quelle étude vaut un niveau 1, laquelle un niveau 4 ?
 
 @ r61-rech-rv
 = Associe chaque valeur de rapport de vraisemblance à son apport décisionnel. ⇒ RV+ > 10 : fort pour confirmer ; RV− < 0,1 : fort pour exclure ; RV ≈ 1 : inutile
 ~ Rapports de vraisemblance : que vaut chaque chiffre ?
 ~ Relie chaque RV à ce qu’il change au diagnostic.
+~ RV à 15, à 1, à 0,1 : que changent-ils au diagnostic ?
 
 @ r61-rech-w2-typ1
 = Associer chaque type d’étude à son principe. ⇒ Appariement
 ~ Cas-témoins, cohorte, essai : comment procède chacun ?
 ~ Relie chaque étude à sa façon de constituer les groupes.
+~ Quelle étude suit, laquelle remonte le temps, laquelle tire au sort ?
 
 @ lot-038-08
 = Associez chaque anomalie du sperme à sa définition. ⇒ Azoospermie → absence de spermatozoïdes
 ~ Spermogramme : que signifie chaque terme ?
 ~ Relie chaque anomalie des spermatozoïdes à sa définition.
+~ Trop peu, immobiles ou mal formés : quel mot du spermogramme ?
 
 @ r61-suiv-e3-aud1
 = Âge et test de repérage auditif : appariez. ⇒ Appariement
@@ -22689,16 +22735,19 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Technique médicamenteuse ou instrumentale ? ⇒ Mifépristone puis misoprostol : médicamenteuse
 ~ IVG : méthode médicamenteuse ou instrumentale ?
 ~ À quelle technique d’IVG se rattache chaque élément ?
+~ Comprimés ou aspiration : à quelle IVG appartient chaque élément ?
 
 @ r61-sdc-certificats
 = Combien de certificats médicaux faut-il à l’admission ? ⇒ SDT classique → deux certificats
 ~ Soins sans consentement : un ou deux certificats ?
 ~ Nombre de certificats à l’admission : quelle procédure en exige combien ?
+~ SDT, péril imminent, représentant de l’État : combien d’avis écrits pour chacun ?
 
 @ r61-pub-echo-radio
 = Classez chaque objectif : échographie pelvienne ou radiographie de main et poignet ? ⇒ Imprégnation estrogénique de l’utérus → échographie
 ~ Puberté : échographie pelvienne ou radio de la main ?
 ~ Quel examen répond à chaque question pubertaire ?
+~ Utérus, ovaires ou âge osseux : échographie ou radiographie ?
 
 @ lot-044-02
 = Origine gynécologique ou extragynécologique ? ⇒ Globe vésical : extragynécologique
@@ -22709,6 +22758,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Classez chaque situation : allaitement possible ou contre-indiqué ? ⇒ Hépatite B avec enfant sérovacciné → possible
 ~ Peut-elle allaiter dans chaque situation ?
 ~ Allaitement : possible ou contre-indiqué ?
+~ Hépatite, chimiothérapie, amoxicilline : quelle mère peut donner le sein ?
 
 @ r61-scrot-photo-nontrans
 = Transilluminable ou non transilluminable ? ⇒ Transilluminable : hydrocèle, kyste du cordon, spermatocèle
@@ -22904,11 +22954,13 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Classe la prise en charge d’une ménorragie abondante mal tolérée. ⇒ Évaluer la tolérance, voie veineuse et bilan, β-hCG, traitement hémostatique, traitement de la cause
 ~ Règles hémorragiques mal supportées : quels gestes, dans quel ordre ?
 ~ Ordonne la prise en charge d’un saignement menstruel grave.
+~ Règles torrentielles et malaise : quelle suite de gestes ?
 
 @ lot-009-07
 = Classe la conduite face au refus d’un traitement vital. ⇒ Informer des conséquences, délai de réflexion, réitération, tracer au dossier, poursuivre les soins
 ~ Patient qui refuse un soin vital : quelles étapes suivre ?
 ~ Refus de traitement vital : ordonne la conduite du médecin.
+~ « Laissez-moi mourir » : que fait le médecin avant de respecter ce refus ?
 
 @ lot-041-06
 = Ordonnez la stratégie d’imagerie devant une suspicion d’endométriose. ⇒ Échographie pelvienne endovaginale d’abord
@@ -26330,6 +26382,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quel document protège médecin et patient après un refus ?
 ~ Sortie contre avis à minuit, risques expliqués : où l’écrire ?
 - Ordonnancier / Agenda du service / Courriel privé
+~ Refus de transfusion après explications : quel support en garde la trace ?
 
 @ r61-v71-008-01
 = Douleur thoracique d’une femme mise sur le compte du stress : quel biais ? ⇒ Biais de genre

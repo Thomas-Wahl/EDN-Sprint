@@ -94,6 +94,7 @@
 = Tumeur colorectale et caractère : appariez. ⇒ Appariement
 ~ Côlon : quelle tumeur, quel trait ?
 ~ Relie chaque tumeur colorectale à son trait.
+~ Villeux, lieberkühnien, épidermoïde : quel trait pour quelle tumeur ?
 
 @ r61-ccr-d3-ris1
 = Lésions coliques à risque de cancer ultérieur ? ⇒ Adénome de plus de 10 mm ; Lésion festonnée sessile ; RCH ancienne et étendue
@@ -507,6 +508,7 @@ x Un ventre souple exclut le cancer ⇄ Un examen normal n’exclut pas le cance
 = Carcinome basocellulaire ou épidermoïde ? ⇒ CBC : perle, pas de métastase ; CE : précurseur, muqueuses, métastases
 ~ Cancer de peau : basocellulaire ou épidermoïde ?
 ~ Trie les traits de deux carcinomes cutanés.
+~ Perle, croûte, ganglion : quel carcinome de la peau ?
 
 @ r61-tcut-ce
 = Caractéristiques du carcinome épidermoïde cutané ? ⇒ Base indurée ; Kératose actinique préalable ; Possibles métastases ganglionnaires ; Atteinte possible des muqueuses
@@ -1188,6 +1190,7 @@ x Les cabines UV préparent la peau sans risque ⇄ Les cabines UV augmentent le
 = Associe chaque situation à l’imagerie adaptée. ⇒ Dépistage : échographie ; caractérisation : IRM ou scanner multiphasique ; extension : scanner thoracique
 ~ Tumeur du foie : quelle image pour quelle question ?
 ~ Relie chaque situation hépatique à son imagerie.
+~ Cirrhose à surveiller, tumeur bénigne, CHC connu : quelle image demander ?
 
 @ lot-304-07
 = Circonstances de découverte d’un carcinome hépatocellulaire ? ⇒ Décompensation de cirrhose ; Thrombose portale ; Hémopéritoine ; Polyglobulie
@@ -4480,6 +4483,7 @@ x Elle dissémine fréquemment la tumeur ⇄ Elle dissémine très rarement la t
 = Associe chaque syndrome paranéoplasique à son mécanisme. ⇒ Polyglobulie, hypercalcémie, HTA, Stauffer
 ~ Cancer du rein et anomalie à distance : par quelle substance ?
 ~ Relie chaque signe paranéoplasique du rein à sa cause.
+~ Trop de globules rouges, de calcium, de tension : quelle substance rénale ?
 
 @ r61-rein-s3-crc1
 = Carcinome à cellules rénales : sous-types histologiques ? ⇒ À cellules claires ; Papillaire ; Chromophobe
@@ -5088,6 +5092,7 @@ x Il donne déjà des métastases ⇄ Il ne donne pas de métastases
 = Range chaque recommandation selon son âge de début de dépistage. ⇒ France : 50 ans ; USPSTF 2024 : 40 ans
 ~ À quel âge commencer à dépister le sein ?
 ~ Trie ces femmes selon l’âge du premier dépistage.
+~ 25, 30, 50 ans : pour quelle femme commencer à cet âge ?
 
 @ r61-sein-dep-limites
 = Dépistage du cancer du sein : vrai ou faux ? ⇒ Réduit la mortalité, expose au surdiagnostic et aux faux positifs
@@ -7317,6 +7322,7 @@ x Un prurit à l’eau l’écarte ⇄ Un prurit à l’eau est évocateur
 = Associe chaque agent ou terrain au lymphome qu’il favorise. ⇒ H. pylori : MALT gastrique ; EBV : Burkitt endémique ; HTLV-1 : leucémie-lymphome T
 ~ Quel lymphome pour quel germe ou terrain ?
 ~ Relie chaque agent à son lymphome.
+~ H. pylori, HTLV-1, EBV, VIH : quel lymphome ?
 
 @ lot-319-05
 = Examen d’imagerie de référence du bilan d’extension d’un lymphome de Hodgkin ? ⇒ TEP-TDM au FDG
@@ -7832,6 +7838,7 @@ x Le VIH ne se teste pas ⇄ Le VIH se teste
 ~ Myélome : comment se révèle-t-il ?
 ~ Tableau d’un myélome : tri du vrai et du faux.
 + Une anémie est fréquente ⇄ Une polyglobulie est fréquente
+~ Os, infections, ganglions : comment le myélome se révèle-t-il ? Vrai ou faux ?
 
 @ r61-mye-b-crab1
 = Critères CRAB du myélome ? ⇒ Hypercalcémie ; Insuffisance rénale ; Anémie ; Lésions osseuses
@@ -8681,6 +8688,7 @@ x Les AINS sont permis au 3e trimestre ⇄ Les AINS sont interdits dès 24 SA
 = Associe chaque erreur médicamenteuse à sa catégorie. ⇒ Avérée : atteint le patient ; potentielle : interceptée ; latente : risque identifié
 ~ Erreur avérée, potentielle ou latente : comment classer ?
 ~ Relie chaque erreur de médicament à son type.
+~ Mauvaise dose donnée ou arrêtée à temps : quelle catégorie d’erreur ?
 
 @ r61-iatr-a-oni1
 = Aléa thérapeutique : critères de gravité ouvrant l’ONIAM ? ⇒ DFP > 24 % ; Arrêt d’au moins 6 mois ; Troubles particulièrement graves
@@ -8743,6 +8751,7 @@ x Les AINS sont permis au 3e trimestre ⇄ Les AINS sont interdits dès 24 SA
 = Catégorie d’erreur médicamenteuse et définition : appariez. ⇒ Appariement
 ~ Erreur médicamenteuse : que veut dire chaque catégorie ?
 ~ Relie chaque type d’erreur à sa définition.
+~ L’erreur a touché le patient, ou presque : quel qualificatif ?
 
 @ r61-iatr-e-decl1
 = Effet indésirable médicamenteux : professionnels tenus de le déclarer ? ⇒ Médecins, dentistes, sages-femmes, pharmaciens
@@ -9364,6 +9373,7 @@ x Au-dessus de 10 g/dL on transfuse souvent ⇄ Au-dessus de 10 g/dL on transfus
 = Associe chaque PSL à sa conservation ⇒ Appariement PSL et conservation
 ~ Produit sanguin : où le garder ?
 ~ Relie chaque produit à sa conservation.
+~ 4 °C, 22 °C ou congelé : quel produit sanguin ?
 
 @ r61-tf-q-cgr1
 = Adulte : élévation attendue de l’hémoglobine après un CGR ? ⇒ Environ 1 g/dL
@@ -11946,6 +11956,7 @@ x Un lactate normal est attendu ⇄ Un lactate élevé est attendu
 = Associe chaque choc obstructif à son traitement urgent. ⇒ Embolie pulmonaire : thrombolyse ; tamponnade : drainage péricardique ; pneumothorax compressif : exsufflation
 ~ Obstacle à la circulation : quel geste pour lequel ?
 ~ Relie chaque choc obstructif à son geste.
+~ Embolie, tamponnade, pneumothorax : quel geste rétablit le débit ?
 
 @ r61-choc-orientation
 = Associe chaque tableau de choc à son étiologie. ⇒ Turgescence jugulaire + poumons clairs : obstructif ; crépitants : cardiogénique ; urticaire : anaphylaxie
@@ -14669,6 +14680,7 @@ x Une bouche intacte exclut une brûlure de l’œsophage ⇄ Une bouche intacte
 = Range chaque situation : intoxication typique de l’adulte ou de l’enfant ? ⇒ Adulte : volontaire, psychotropes ; enfant : accidentelle, domestique
 ~ Intoxication : plutôt un adulte ou un enfant ?
 ~ Trie les intoxications selon l’âge typique.
+~ Berlingot de lessive ou boîte d’anxiolytiques : quel âge en est la victime ?
 
 @ r61-nac
 = Antidote de l’intoxication au paracétamol ? ⇒ N-acétylcystéine
@@ -16136,6 +16148,7 @@ x Un œdème du visage isolé suffit au diagnostic ⇄ Il faut une atteinte resp
 = Range ces traitements : première ligne ou complément ? ⇒ Adrénaline, oxygène, remplissage d’abord ; antihistaminiques et corticoïdes en complément
 ~ Anaphylaxie : que donner d’abord, que donner ensuite ?
 ~ Trie les traitements de l’anaphylaxie.
+~ Adrénaline, antihistaminique, corticoïde : d’abord ou après ?
 
 @ lot-338-11
 = Prélèvements dans l’anaphylaxie : vrai ou faux ? ⇒ Tryptase 30 min à 2 h après le début, contrôle à distance ; histamine très précoce
@@ -19649,6 +19662,7 @@ x Le patient ne peut plus travailler ⇄ Seuls certains postes sont interdits
 = Associer chaque terme à sa définition. ⇒ Appariement
 ~ Malaise : que veut dire chaque mot ?
 ~ Relie chaque terme de malaise à sa définition.
+~ Syncope, lipothymie, état de mal : quelle différence ?
 
 @ r61-syn-v-avis
 = Associe chaque élément après un malaise à l’avis urgent. ⇒ BAV : cardiologue ; déficit : neurologue ; choc : réanimateur
@@ -21199,6 +21213,7 @@ x Elle demande un bilan plus léger qu’une confusion agitée ⇄ Elle demande 
 = Associe chaque mesure à la complication qu’elle prévient. ⇒ MgSO₄, antihypertenseur, corticoïdes, restriction des apports
 ~ Pré-éclampsie : quel médicament évite quel accident ?
 ~ Relie chaque mesure au danger qu’elle prévient.
+~ Magnésium, corticoïdes, antihypertenseur : contre quel danger de la pré-éclampsie ?
 
 @ r61-pe-r3-hg1
 = Hypertension gravidique : définition ? ⇒ HTA isolée apparue après 20 SA
@@ -24694,6 +24709,7 @@ x Une syncope à l’effort en est la forme habituelle ⇄ Une syncope à l’ef
 x Un cliché du crâne de profil suffit ⇄ Un panoramique dentaire est demandé
 + Une anesthésie du menton atteint le nerf V3 ⇄ Une anesthésie du menton atteint le nerf V1
 x Une fracture ouverte en bouche se passe d’antibiotique ⇄ Une fracture ouverte en bouche reçoit un antibiotique
+~ Coup de poing, dents qui ne s’emboîtent plus : vrai ou faux ?
 
 @ r61-smdy-n3-hgr1
 = Syndromes myélodysplasiques : hémogramme et frottis, vrai ou faux ? ⇒ Vrai/Faux
@@ -24800,6 +24816,7 @@ x Un patient ne peut pas déclarer ⇄ Un patient peut déclarer
 x Le pronostic est le plus sombre des leucémies aiguës ⇄ Le pronostic est bon après la phase initiale
 x Le gène BCR::ABL1 est en cause ⇄ Le gène PML::RARA est en cause
 x L’ATRA attend le caryotype ⇄ L’ATRA est débuté dès la suspicion
+~ Translocation, coagulation, ATRA : la LAM3, vrai ou faux ?
 
 @ r61-kbp-m3-scan1
 = Signes scanographiques de malignité d’un nodule pulmonaire : vrai ou faux ? ⇒ Vrai/Faux
@@ -25053,6 +25070,7 @@ x Une réduction relative suffit à juger ⇄ La réduction absolue complète la
 = Caractéristique d’un générique ou d’un biosimilaire ? ⇒ Bioéquivalence démontrée : générique
 ~ Copie chimique ou copie biologique : où ranger chaque trait ?
 ~ Trie : médicament générique ou biosimilaire ?
+~ Même molécule ou protéine voisine : quelle sorte de copie ?
 
 @ r61-choc-etiologies
 = Range chaque cause selon le type de choc. ⇒ Hypovolémique, cardiogénique, distributif, obstructif
@@ -25244,6 +25262,7 @@ x Le constat reste oral ⇄ Le constat est écrit dans le dossier
 ~ Injecter de la naloxone : vrai ou faux ?
 + Un syndrome de sevrage peut survenir ⇄ Une convulsion fébrile peut survenir
 + L’objectif est une respiration suffisante ⇄ L’objectif est un réveil complet
+~ Pupilles en tête d’épingle, 6 cycles par minute : que faire ? Vrai ou faux ?
 
 @ r61-tox-n3-morp1
 = Antidote des opioïdes : modalités et surveillance, vrai ou faux ? ⇒ Vrai/Faux
@@ -25251,6 +25270,7 @@ x Le constat reste oral ⇄ Le constat est écrit dans le dossier
 ~ Surdose de méthadone, l’antidote : vrai ou faux ?
 + Une perfusion continue peut être nécessaire ⇄ Une prise orale est préférée
 + La ventilation au masque passe d’abord ⇄ Le charbon activé passe d’abord
+~ Surdose d’opioïde réveillée par l’antidote : partir aussitôt ? Vrai ou faux ?
 
 @ r61-dtp-w2-enf1
 = Médicaments chez l’enfant : vrai ou faux ? ⇒ Vrai/Faux
@@ -25274,6 +25294,7 @@ x La cuillère à café est une unité fiable ⇄ La pipette du flacon est propr
 ~ Se tromper dans le circuit du médicament : vrai ou faux ?
 x Elle suppose une intention de nuire ⇄ Une omission de dose en fait partie
 x L’infirmier en porte la faute ⇄ L’organisation du service est analysée
+~ Flacons ressemblants, dose décuplée : l’erreur, vrai ou faux ?
 
 @ r61-iatr-r2-pv1
 = Pharmacovigilance : pourquoi après l’AMM, vrai ou faux ? ⇒ Vrai/Faux
@@ -25281,6 +25302,7 @@ x L’infirmier en porte la faute ⇄ L’organisation du service est analysée
 ~ Effets indésirables, qui veille en France et en Europe ? Vrai ou faux ?
 x Les essais de phase III suffisent à tout détecter ⇄ Les essais incluent trop peu de patients pour les effets rares
 x La HAS retire les AMM ⇄ L’ANSM peut suspendre une AMM
+~ Que découvre-t-on une fois le comprimé vendu à tous ? Vrai ou faux ?
 
 @ r61-choc-x2-sep1
 = Choc septique : vrai ou faux ? ⇒ Vrai/Faux
@@ -25289,6 +25311,7 @@ x La HAS retire les AMM ⇄ L’ANSM peut suspendre une AMM
 x La dobutamine est le premier vasopresseur ⇄ La noradrénaline est le premier vasopresseur
 x Les hémocultures attendent la réponse au remplissage ⇄ Les hémocultures précèdent l’antibiotique
 + Cristalloïdes 30 mL/kg au début ⇄ Hydroxyéthylamidon 30 mL/kg au début
+~ Noradrénaline, lactates à 4, pneumonie : quelles affirmations sont justes ?
 
 @ r61-ira-d3-card1
 = IRA fonctionnelle sur insuffisance cardiaque congestive : vrai ou faux ? ⇒ Vrai/Faux
@@ -25296,6 +25319,7 @@ x Les hémocultures attendent la réponse au remplissage ⇄ Les hémocultures p
 ~ Syndrome cardiorénal aigu congestif : vrai ou faux ?
 + La natriurèse est souvent basse ⇄ La natriurèse est souvent élevée
 + La décongestion améliore la fonction rénale ⇄ La décongestion est contre-indiquée
+~ Congestion, diurétique, créatinine à 180 : vrai ou faux ?
 
 @ r61-llcx-i3-def1
 = Seuil, durée et phénotype de la lymphocytose de LLC : vrai ou faux ? ⇒ Vrai/Faux
@@ -25317,6 +25341,7 @@ x Des adénopathies unilatérales douloureuses sont typiques ⇄ Des adénopathi
 ~ Coma hypoglycémique, les gestes : vrai ou faux ?
 + Glucagon 1 mg IM ou SC possible sans voie veineuse ⇄ Glucose oral à la cuillère sans voie veineuse
 + Relais par perfusion de glucosé à 10 % ⇄ Relais par sérum salé seul
+~ Glucosé, glucagon, sulfamides : le diabétique inconscient, vrai ou faux ?
 
 @ r61-rau-o3-grv1
 = Rétention aiguë d’urine : complications après drainage, vrai ou faux ? ⇒ Vrai/Faux
@@ -25332,6 +25357,7 @@ x Des adénopathies unilatérales douloureuses sont typiques ⇄ Des adénopathi
 ~ FAST écho, que cherche-t-on ? Vrai ou faux ?
 + Le péricarde est examiné ⇄ Le pancréas est l’organe le mieux vu
 + Stable : scanner injecté ⇄ Stable : laparotomie exploratrice
+~ Sonde posée sur un ventre accidenté : que montre-t-elle ? Vrai ou faux ?
 
 @ r61-mb-m3-tc1
 = Traumatisme crânien et hématomes : vrai ou faux ? ⇒ Vrai/Faux
@@ -25339,6 +25365,7 @@ x Des adénopathies unilatérales douloureuses sont typiques ⇄ Des adénopathi
 ~ Coup sur la tempe puis coma, lecture des images : vrai ou faux ?
 + Sous-dural aigu : croissant hyperdense ⇄ Sous-dural aigu : lentille hypodense
 + Extradural : artère méningée moyenne ⇄ Extradural : veines ponts
+~ Motard inconscient, sang dans le crâne : lequel, où ? Vrai ou faux ?
 
 @ r61-mb-m3-thx1
 = Traumatisme thoracique grave : vrai ou faux ? ⇒ Vrai/Faux
@@ -25346,6 +25373,7 @@ x Des adénopathies unilatérales douloureuses sont typiques ⇄ Des adénopathi
 ~ Blessures graves du thorax : vrai ou faux ?
 + Hémothorax : drainage ⇄ Hémothorax : diurétiques
 + Tamponnade : turgescence jugulaire ⇄ Tamponnade : jugulaires plates en règle
+~ Choc du volant sur la poitrine, détresse respiratoire : vrai ou faux ?
 
 @ r61-tf-m3-cgr1
 = Volume et débit d’une transfusion de globules rouges en pédiatrie : vrai ou faux ? ⇒ Vrai/Faux
@@ -25353,6 +25381,7 @@ x Des adénopathies unilatérales douloureuses sont typiques ⇄ Des adénopathi
 ~ Culots globulaires en pédiatrie, dose et débit : vrai ou faux ?
 + Durée habituelle de 3 à 4 heures ⇄ Durée habituelle de 8 à 10 heures
 + Un débit lent prévient la surcharge ⇄ Un débit rapide prévient la surcharge
+~ Enfant de 10 kg anémique : quelle poche, en combien d’heures ? Vrai ou faux ?
 
 @ r61-tf-o3-cgr1
 = Transfusion de globules rouges chez l’enfant : vrai ou faux ? ⇒ Vrai/Faux
@@ -25360,6 +25389,7 @@ x Des adénopathies unilatérales douloureuses sont typiques ⇄ Des adénopathi
 ~ Poser un culot chez un petit : vrai ou faux ?
 + Une RAI de moins de 3 jours est requise ⇄ Une RAI de moins d’un an suffit
 + L’accord des parents est recherché ⇄ L’accord de l’enfant seul suffit
+~ Enfant drépanocytaire à transfuser : vrai ou faux ?
 
 @ r61-tf-z2-enf1
 = Transfusion de CGR chez l’enfant : vrai ou faux ? ⇒ Vrai/Faux
@@ -25367,6 +25397,7 @@ x Des adénopathies unilatérales douloureuses sont typiques ⇄ Des adénopathi
 ~ Ordonnance de globules rouges en pédiatrie : vrai ou faux ?
 x La prescription se fait en nombre d’unités adultes ⇄ Le volume prescrit est ajusté au poids
 x La carte de groupe est facultative ⇄ Deux déterminations de groupe sont requises
+~ Calculer la dose de sang d’un nourrisson : vrai ou faux ?
 
 @ r61-acr-n3-nch1
 = Arrêt cardiaque en asystolie : adrénaline, vrai ou faux ? ⇒ Vrai/Faux
@@ -25374,6 +25405,7 @@ x La carte de groupe est facultative ⇄ Deux déterminations de groupe sont req
 ~ Rythme non choquable en RCP : vrai ou faux ?
 + Les compressions sont poursuivies ⇄ Un choc électrique est délivré
 + Une cause réversible est cherchée ⇄ L’atropine est donnée en première ligne
+~ Asystolie au scope : quels médicaments, quand ? Vrai ou faux ?
 
 @ r61-cfs-o3-cam1
 = Échelle CAM : critères requis pour retenir une confusion, vrai ou faux ? ⇒ Vrai/Faux
@@ -25389,6 +25421,7 @@ x La carte de groupe est facultative ⇄ Deux déterminations de groupe sont req
 ~ La confusion en gériatrie : vrai ou faux ?
 x Elle est sans lien avec la mortalité ⇄ Elle augmente la mortalité
 x Le trouble cognitif antérieur en protège ⇄ Le trouble cognitif antérieur la favorise
+~ Vieillard confus à l’hôpital : fréquent, grave ? Vrai ou faux ?
 
 @ r61-avc-m3-prev1
 = Prévention de l’infarctus cérébral : vrai ou faux ? ⇒ Vrai/Faux
@@ -25396,6 +25429,7 @@ x Le trouble cognitif antérieur en protège ⇄ Le trouble cognitif antérieur 
 ~ Après un AIT, quel traitement ? Vrai ou faux ?
 + Un antiagrégant si cause athéromateuse ⇄ Un AVK si cause athéromateuse
 + Une statine est prescrite ⇄ Un bêtabloquant est prescrit d’office
+~ Déficit régressif hier : comment éviter l’AVC demain ? Vrai ou faux ?
 
 @ r61-mb-m3-med1
 = Suspicion de lésion médullaire chez un traumatisé : vrai ou faux ? ⇒ Vrai/Faux
@@ -25411,6 +25445,7 @@ x Le trouble cognitif antérieur en protège ⇄ Le trouble cognitif antérieur 
 x La gastrinémie confirme le diagnostic ⇄ La biopsie confirme le diagnostic
 x L’alpha-fœtoprotéine est le marqueur de choix ⇄ L’état nutritionnel est évalué
 + Un marqueur normal laisse le cancer possible ⇄ Un marqueur normal écarte le cancer
+~ Cancer gastrique : que peut apporter le laboratoire ? Vrai ou faux ?
 
 @ r61-mye-w2-mgu2
 = Gammapathie de signification indéterminée : vrai ou faux ? ⇒ Vrai/Faux
@@ -25419,6 +25454,7 @@ x L’alpha-fœtoprotéine est le marqueur de choix ⇄ L’état nutritionnel e
 x Une chimiothérapie est débutée ⇄ Une surveillance est proposée
 x Le pic dépasse 30 g/L ⇄ Le pic est inférieur à 30 g/L
 x Le risque de myélome est de 20 % par an ⇄ Le risque de myélome est de 1 % par an
+~ Petit pic en gammaglobulines, patient en forme : vrai ou faux ?
 
 @ r61-tpan-l3-cli1
 = Adénocarcinome du pancréas : vrai ou faux ? ⇒ Vrai/Faux
@@ -28737,16 +28773,19 @@ x La dilution est faible ⇄ La dilution est extrême
 = Enjeux du risque iatrogène : vrai ou faux ? ⇒ Cause fréquente d’hospitalisation, surtout chez le sujet âgé, souvent évitable
 ~ Accidents dus aux médicaments en France : vrai ou faux ?
 ~ Pourquoi s’intéresser à la iatrogénie ? Vrai ou faux ?
+~ Hospitalisations, âge, évitables ou non : la iatrogénie, vrai ou faux ?
 
 @ lot-324-11
 = Vrai ou faux sur les comportements de non-observance ? ⇒ Un patient peut avoir plusieurs comportements
 ~ Patients qui ne prennent pas leur traitement : vrai ou faux ?
 ~ Non-observance : qui, comment ? Vrai ou faux ?
+~ Oubli ou choix, un jour oui, un jour non : vrai ou faux ?
 
 @ lot-302-12
 = Pronostic du mélanome : vrai ou faux ? ⇒ Breslow principal facteur, ulcération, ganglion sentinelle si > 0,8 mm
 ~ Mélanome : qu’est-ce qui prédit l’évolution ? Vrai ou faux ?
 ~ Breslow, ulcération et survie : vrai ou faux ?
+~ Mélanome retiré : quel avenir annoncer ? Vrai ou faux ?
 
 @ r61-acr-dae
 = Vrai ou faux sur l’utilisation d’un défibrillateur ⇒ Ne pas toucher la victime pendant l’analyse
@@ -28863,16 +28902,19 @@ x La dilution est faible ⇄ La dilution est extrême
 = Associez chaque hémogramme au syndrome myéloprolifératif évoqué. ⇒ Myélémie, basophilie → LMC
 ~ Quelle NFS pour quel syndrome myéloprolifératif ?
 ~ Trop de cellules dans le sang : relie chaque NFS à sa maladie.
+~ Hématocrite, plaquettes ou myélémie : quelle prolifération suspecter ?
 
 @ r61-smp-d3-bio1
 = Hémogramme et syndrome myéloprolifératif : appariez. ⇒ Appariement
 ~ Relie chaque anomalie de la NFS au syndrome myéloprolifératif.
 ~ LMC, Vaquez, thrombocytémie : à chacun sa numération.
+~ Myélocytes, Hb à 19, plaquettes à 900 : quel syndrome ?
 
 @ lot-336-05
 = Associe chaque élément d’orientation au diagnostic évoqué. ⇒ Myosis serré : opiacés ; hémiplégie : lésion focale ; purpura fébrile : méningocoque
 ~ Coma : relie chaque signe à la cause qu’il évoque.
 ~ Patient inconscient : quel indice pour quel diagnostic ?
+~ Myosis, haleine, morsure de langue : pourquoi est-il dans le coma ?
 
 @ r61-rau-n3-cau1
 = Associer chaque contexte à la cause de rétention aiguë d’urine ⇒ Appariement
@@ -28883,6 +28925,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Associe chaque cardiotrope à son antidote ou traitement spécifique. ⇒ Bêtabloquant, inhibiteur calcique, digoxine, stabilisant de membrane
 ~ Surdosage en cardiotrope : quel antidote pour chacun ?
 ~ Relie chaque médicament du cœur au traitement de son intoxication.
+~ Digoxine, bêtabloquant, inhibiteur calcique : quel antidote pour chacun ?
 
 @ r61-coma-tdm-hemorragie
 = Associe chaque aspect scanographique à l’hémorragie correspondante. ⇒ Lentille biconvexe : extradural ; croissant : sous-dural ; citernes : sous-arachnoïdien
@@ -28894,6 +28937,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Associe chaque cause d’infarctus cérébral à sa prévention secondaire. ⇒ FA : anticoagulant ; athérome : antiagrégant et statine ; sténose : endartériectomie
 ~ Éviter un second AVC : quel traitement selon la cause ?
 ~ Relie chaque cause d’AVC à la mesure qui évite la récidive.
+~ FA, sténose carotide, petits vaisseaux : quelle prévention après l’AVC ?
 
 @ r61-mb-q2-tcg1
 = Score de Glasgow et gravité du traumatisme crânien : appariez. ⇒ Appariement
@@ -28905,16 +28949,19 @@ x La dilution est faible ⇄ La dilution est extrême
 = Associe chaque tableau au mécanisme d’IRA ⇒ Appariement des mécanismes d’IRA
 ~ IRA : fonctionnelle, organique ou obstructive selon le tableau ?
 ~ Relie chaque situation au type d’insuffisance rénale aiguë.
+~ Déshydratation, cavités dilatées, choc prolongé : quel type d’IRA ?
 
 @ lot-325-03
 = Associe chaque type de prescription inappropriée à sa définition. ⇒ Excès : sans indication ; insuffisance : traitement utile omis ; mauvaise utilisation : rapport bénéfice/risque défavorable
 ~ Prescrire trop, trop peu ou mal : que désigne chaque terme ?
 ~ Relie chaque défaut de prescription à son sens.
+~ Trop, pas assez ou mal choisi : quel terme pour cette ordonnance ?
 
 @ r61-iatr-i3-pmi1
 = Associer chaque type de prescription inappropriée à son exemple ⇒ Appariement
 ~ Overuse, misuse, underuse : quel exemple pour chacun ?
 ~ Relie chaque défaut de prescription à un cas concret.
+~ Statine oubliée, IPP au long cours, mauvaise molécule : quel défaut ?
 
 @ r61-iatr-n3-pmi1
 = Associer chaque type de prescription médicamenteuse inappropriée à son exemple ⇒ Appariement
@@ -28926,11 +28973,13 @@ x La dilution est faible ⇄ La dilution est extrême
 = Associer chaque durée à sa définition ⇒ Appariement
 ~ Arrêt cardiaque : que mesure chaque délai ?
 ~ No-flow et low-flow : relie chaque durée à ses bornes.
+~ Sans massage, puis avec massage : comment nommer ces durées ?
 
 @ r61-mye-w2-crab1
 = Associer chaque lettre CRAB à son seuil. ⇒ Appariement
 ~ Myélome : quel seuil pour chaque lettre de CRAB ?
 ~ CRAB : que signifie chaque lettre, avec son chiffre ?
+~ C, R, A, B : quel chiffre derrière chaque lettre ?
 
 @ r61-tpan-o3-cli1
 = Associer chaque signe à la tumeur pancréatique évoquée ⇒ Appariement
@@ -29627,6 +29676,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Range chaque tumeur colorectale : bénigne ou maligne ? ⇒ Adénocarcinome majoritaire parmi les malignes ; adénome, polype hyperplasique bénins
 ~ Tumeurs du côlon : bénigne ou maligne ?
 ~ Trie ces lésions colorectales selon leur malignité.
+~ Lipome, adénome, lymphome du côlon : dangereux ou non ?
 
 @ r61-acr-causes
 = Range chaque cause réversible : « 4 H » ou « 4 T » ? ⇒ 4 H : hypoxie, hypovolémie, kaliémie, hypothermie
@@ -29667,11 +29717,13 @@ x La dilution est faible ⇄ La dilution est extrême
 = Cause de coma plutôt toxique ou métabolique, ou plutôt neurologique lésionnelle ? ⇒ Toxique ou métabolique : sans signe focal ; lésionnelle : signes de localisation
 ~ Coma : cause toxique ou métabolique, ou lésion du cerveau ?
 ~ Trie ces causes de coma : toxique-métabolique ou lésionnelle.
+~ Hypoglycémie, hématome, monoxyde : cerveau lésé ou empoisonné ?
 
 @ lot-322-05
 = Classez chaque médicament : adaptation à la fonction rénale ou non nécessaire ? ⇒ Aminosides → adaptation
 ~ Rein malade : faut-il adapter la dose de chaque médicament ?
 ~ Insuffisance rénale : médicament à adapter ou non ?
+~ Clairance à 25 mL/min : quelle dose faut-il réduire ?
 
 @ edn-308-03-v58
 = Tumeur de la tête ou du corps et de la queue du pancréas ? ⇒ Ictère cholestatique : tête
@@ -29795,16 +29847,19 @@ x La dilution est faible ⇄ La dilution est extrême
 = Classe les examens d’un coma sans cause évidente par ordre de réalisation. ⇒ Glycémie capillaire, bilan sanguin et gaz du sang, scanner cérébral, ponction lombaire
 ~ Coma inexpliqué : quel examen d’abord, puis lesquels ?
 ~ Ordonne les examens devant un coma sans cause connue.
+~ Glycémie, scanner, ponction : quel ordre devant ce coma ?
 
 @ r61-mb-f3-frac1
 = Fracture de membre déplacée : ordre des premiers gestes. ⇒ Ordre
 ~ Membre cassé et déformé : que faire d’abord ?
 ~ Ordonne les gestes devant une fracture déplacée.
+~ Cheville à angle droit après une chute : quel geste avant quel autre ?
 
 @ r61-mb-j3-brl1
 = Brûlure : remettre les soins locaux dans l’ordre ⇒ Ordre
 ~ Brûlure récente : quels soins, dans quel ordre ?
 ~ Ordonne les gestes locaux sur une brûlure.
+~ Café bouillant sur l’avant-bras : que faire d’abord, puis ensuite ?
 
 @ r61-cfs-l3-cam1
 = Confusion Assessment Method : remettre les critères dans l’ordre ⇒ Ordre
@@ -29816,16 +29871,19 @@ x La dilution est faible ⇄ La dilution est extrême
 = Ordonnez la stratégie d’exploration d’une tumeur de l’œsophage. ⇒ Endoscopie et biopsies, scanner, TEP, écho-endoscopie
 ~ Cancer de l’œsophage : quel examen, puis lesquels ?
 ~ Ordonne le bilan d’une tumeur œsophagienne.
+~ Œsophage suspect : du premier examen au dernier, quel ordre ?
 
 @ r61-oeso-d3-bil1
 = Tumeur de l’œsophage : examens dans l’ordre ? ⇒ Ordre
 ~ Dysphagie tumorale : dans quel ordre demander les examens ?
 ~ Bilan d’un cancer œsophagien : que faire d’abord ?
+~ Il avale mal la viande depuis un mois : quels examens successifs ?
 
 @ edn-324-01-v58
 = Ordonnez les quatre étapes d’un programme d’éducation thérapeutique. ⇒ Diagnostic éducatif d’abord
 ~ Éducation thérapeutique : quelles sont les étapes d’un programme ?
 ~ Ordonne un programme d’éducation du patient.
+~ Diabétique qui entre en ETP : que se passe-t-il, étape par étape ?
 
 @ r61-iatr-g3-dec1
 = Circuit du médicament à l’hôpital : ordre des étapes. ⇒ Ordre
@@ -33837,6 +33895,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel vaccin protège aussi d’un cancer du foie ?
 ~ Nouveau-né d’une mère porteuse chronique à l’AgHBs : quel vaccin dès J0 ?
 - Vaccin contre le rotavirus / Vaccin contre la grippe / Vaccin contre le zona
+~ Prévenir un CHC dès la maternité : par quelle injection ?
 
 @ r61-v71-347-04
 = Rétention d’urine d’une femme de 30 ans : quelle origine craindre d’abord ? ⇒ Neurologique
@@ -33867,6 +33926,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Qu’est-ce qui met fin à la maladie placentaire ?
 ~ Pré-éclampsie à 37 SA, tension à 170 : quel traitement définitif ?
 - Régime sans sel / Cerclage / Ponction amniotique
+~ Éclampsie menaçante : quel est le seul traitement de la cause ?
 
 @ r61-v71-310-01
 = Que supprime une castration chimique dans le cancer prostatique ? ⇒ Testostérone
@@ -33922,6 +33982,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Comment le coronarien montre-t-il où il a mal ?
 ~ Il ne trouve pas ses mots et mime un étau : quel geste fait-il ?
 - Main sur l’aine / Doigt dans l’oreille / Bras écartés
+~ Signe de Levine : que fait la main du patient ?
 
 @ r61-v71-339-21
 = Serrement toujours au même effort, inchangé depuis des mois : quel diagnostic ? ⇒ Angor stable
@@ -34145,6 +34206,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quelle anomalie définitive laisse une nécrose de toute la paroi ?
 ~ ECG de routine, DII, DIII, aVF creusés, jamais de douleur : quel signe ?
 - Onde epsilon / Onde F / Onde R géante
+~ Quelle cicatrice un infarctus transmural laisse-t-il sur le tracé ?
 
 @ r61-v71-339-30
 = Douleur depuis une heure, troponine normale : quelle suite ? ⇒ Nouveau dosage à 1 h
@@ -34411,6 +34473,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quelle tumeur bénigne du sein roule sous les doigts ?
 ~ 22 ans, petite bille qui fuit sous la main, sans douleur : quel diagnostic ?
 - Galactocèle / Adénose sclérosante / Cytostéatonécrose
+~ Nodule ferme, lisse, très mobile à 20 ans : quelle lésion ?
 
 @ r61-v71-312-19
 = Combien de cancers du sein surexpriment HER2 ? ⇒ 10 à 15 %
@@ -34513,6 +34576,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quelle altération générale accompagne les métastases prostatiques ?
 ~ Mal aux côtes, ne quitte plus son fauteuil, flotte dans ses vêtements : que noter ?
 - Insomnie et euphorie / Boulimie et somnolence / Polyurie et polydipsie
+~ PSA à 800, fatigue extrême, ceinture resserrée : quels signes généraux ?
 
 @ r61-v71-310-21
 = Prostatite aiguë : comment est la glande au toucher rectal ? ⇒ Chaude et douloureuse

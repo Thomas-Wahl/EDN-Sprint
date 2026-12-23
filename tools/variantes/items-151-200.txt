@@ -1192,6 +1192,7 @@ x Le méningocoque en est une cause rare ⇄ Le méningocoque en est la premièr
 = Suspicion d’endocardite : séquence d’examens ? ⇒ Hémocultures
 ~ Endocardite suspectée : quel examen d’abord, lequel ensuite ?
 ~ Fièvre et souffle : ordonne les examens.
+~ Fièvre sur valve mécanique : dans quel ordre explorer ?
 
 @ r61-ei-c-exa2
 = Imagerie de l’endocardite sur prothèse : vrai ou faux ? ⇒ Vrai/Faux
@@ -1302,6 +1303,7 @@ x L’échographie devient inutile ⇄ L’échographie reste le premier examen
 = Germe d’endocardite et terrain typique : appariez. ⇒ Appariement
 ~ Endocardite : quel germe chez qui ?
 ~ Relie chaque germe d’endocardite à son terrain.
+~ Injecteur, dents soignées, côlon tumoral : quel germe sur la valve ?
 
 @ r61-ei-f3-hcn1
 = Endocardite à hémocultures négatives : bactéries à croissance difficile ? ⇒ Coxiella burnetii ; Bartonella ; Tropheryma whipplei
@@ -3479,6 +3481,7 @@ x Un antibiotique est utile en général ⇄ Aucun antibiotique n’est utile en
 = Associe chaque candidose à sa présentation. ⇒ Muguet, vulvovaginite, intertrigo des grands plis, périonyxis
 ~ Candidose : quel aspect pour quel siège ?
 ~ Relie chaque candidose à ce que l’on voit.
+~ Langue, doigt, pli, vulve : quelle candidose ?
 
 @ lot-155-11
 = Dermohypodermite non nécrosante ou nécrosante ? ⇒ Non nécrosante : érysipèle, streptocoque ; nécrosante : nécrose de l’hypoderme et du fascia
@@ -3512,6 +3515,7 @@ x Un antibiotique est utile en général ⇄ Aucun antibiotique n’est utile en
 = Cellulite faciale séreuse ou collectée ? ⇒ Séreuse : tuméfaction diffuse non fluctuante ; collectée : fluctuation, trismus, douleur pulsatile, fièvre
 ~ Joue enflée d’origine dentaire : séreuse ou collectée ?
 ~ Trie les signes d’une cellulite de la face.
+~ Fluctuation, trismus, peau tendue : stade séreux ou collecté ?
 
 @ r61-icut-b-pe1
 = Dermohypodermite de jambe : porte d’entrée la plus fréquente ? ⇒ Intertrigo inter-orteils
@@ -3546,6 +3550,7 @@ x Un antibiotique est utile en général ⇄ Aucun antibiotique n’est utile en
 = Associe chaque dermatophytie à sa présentation. ⇒ Intertrigo interorteils, lésion annulaire de la peau glabre, onychomycose distale, teigne
 ~ Dermatophytes : quel aspect pour quelle atteinte ?
 ~ Relie chaque mycose de la peau à sa présentation.
+~ Orteils, ongle, cheveux cassés : quelle dermatophytie ?
 
 @ r61-icut-dhb-enfant
 = Particularités de la dermohypodermite bactérienne chez l’enfant ? ⇒ Complication de varicelle ; Atteinte de la face fréquente ; Streptocoque A
@@ -4008,6 +4013,7 @@ x Un antibiotique est utile en général ⇄ Aucun antibiotique n’est utile en
 = Associe chaque complication de spondylodiscite à son signe. ⇒ Épidurite, abcès du psoas, endocardite
 ~ Spondylodiscite : quel signe pour quelle complication ?
 ~ Relie chaque complication d’une infection vertébrale à son signe.
+~ Jambes faibles, psoïtis ou souffle : quelle complication du disque infecté ?
 
 @ r61-ioa-sd-exam
 = Examens à réaliser devant une suspicion de spondylodiscite ? ⇒ Hémocultures ; IRM du rachis entier ; Biopsie discovertébrale si hémocultures négatives
@@ -5961,6 +5967,7 @@ x On se passe de prélèvements ⇄ On prélève sans retarder l’antibiotique
 ~ Porter le BK sans être malade : que sais-tu ?
 ~ ITL : vrai ou faux ?
 + Un test IGRA peut la révéler ⇄ Une hémoculture peut la révéler
+~ Quantiféron positif et radio normale : vrai ou faux ?
 
 @ r61-tbc-contacts
 = Enquête autour d’un cas de tuberculose : vrai ou faux ? ⇒ Organisée par le CLAT ; IGRA 8 semaines après le dernier contact ; enfant < 5 ans traité d’emblée
@@ -5985,6 +5992,7 @@ x On se passe de prélèvements ⇄ On prélève sans retarder l’antibiotique
 = Ordonne les étapes de l’histoire naturelle de la tuberculose. ⇒ Contamination, primo-infection, infection latente, tuberculose maladie (10 %)
 ~ Tuberculose : comment évolue-t-elle dans le temps ?
 ~ Remets en ordre l’histoire naturelle de la tuberculose.
+~ Du premier contact à la maladie : quelle suite pour le BK ?
 
 @ r61-tbc-extrapulm
 = Associe chaque localisation extrapulmonaire à sa présentation. ⇒ Ganglionnaire cervicale, pleurale lymphocytaire, mal de Pott, méningite basilaire, miliaire
@@ -6047,6 +6055,7 @@ x On se passe de prélèvements ⇄ On prélève sans retarder l’antibiotique
 = Infection tuberculeuse latente ou tuberculose maladie ? ⇒ Latente : asymptomatique, non contagieuse, radio normale ; maladie : symptômes, lésions, contagieuse
 ~ Tuberculose : infection dormante ou maladie ?
 ~ Trie les caractères selon le stade de la tuberculose.
+~ Radio, toux, contagion : BK endormi ou actif ?
 
 @ r61-tbc-j-ext1
 = Tuberculose extrapulmonaire : vrai ou faux ? ⇒ Adénopathie cervicale froide pouvant fistuliser
@@ -6190,6 +6199,7 @@ x Elle est très contagieuse ⇄ Elle n’est en général pas contagieuse
 = Associer chaque stade de la tuberculose à sa définition. ⇒ Appariement
 ~ Latente ou maladie : quelle définition pour quel stade ?
 ~ Relie chaque stade de la tuberculose à ce qu’on trouve.
+~ Primo-infection, latence, maladie : que fait le bacille à chaque stade ?
 
 @ r61-tbc-u3-res1
 = Tuberculose multirésistante : définition ? ⇒ Résistance à l’isoniazide et à la rifampicine
@@ -11207,6 +11217,7 @@ x Il n’est pas contagieux ⇄ Il est contagieux tant qu’il suinte
 = Classe les marqueurs du VIH par ordre d’apparition après la contamination. ⇒ ARN viral, antigène p24, anticorps ELISA, Western blot complet
 ~ VIH : quel marqueur apparaît en premier, en dernier ?
 ~ Range ce que le sang montre après la contamination.
+~ ARN, antigène p24, anticorps : quelle succession dans le sang ?
 
 @ r61-vihi-depistage
 = Associe chaque test de dépistage du VIH à sa caractéristique. ⇒ ELISA combiné : Ag p24 et Ac, 6 semaines ; TROD et autotest : Ac, 3 mois ; Western blot : confirmation
@@ -11239,6 +11250,7 @@ x Le patient peut être testé sans le savoir ⇄ Le patient est informé et d�
 ~ VIH en France : que disent les chiffres ?
 ~ Épidémie de VIH : tri du vrai et du faux.
 + Les rapports sexuels sont la première voie de contamination ⇄ La transfusion est la première voie de contamination
+~ Nouveaux diagnostics, retard, populations touchées : le VIH ici, vrai ou faux ?
 
 @ r61-vihi-g-arv1
 = Traitement antirétroviral : objectif virologique à 6 mois ? ⇒ Charge virale indétectable
@@ -12450,6 +12462,7 @@ x Falciparum dort aussi dans le foie ⇄ Falciparum ne donne pas de rechute hép
 = Associez chaque parasitose à son examen diagnostique. ⇒ Oxyurose → scotch-test anal
 ~ Quel examen trouve quel parasite ?
 ~ Relie chaque parasitose digestive à son examen.
+~ Scotch-test, selles, sérologie : quel examen pour quel parasite ?
 
 @ r61-pdig-hepatique
 = Parasites pouvant donner une atteinte hépatique ? ⇒ Entamoeba histolytica ; Fasciola hepatica ; Echinococcus granulosus
@@ -13800,6 +13813,7 @@ x L’eau pure suffit ⇄ L’eau pure ne suffit pas
 = Associe chaque infection de l’enfant à la bactérie la plus fréquente. ⇒ OMA : pneumocoque, Haemophilus ; angine : streptocoque A ; IU : E. coli ; ostéoarthrite < 4 ans : Kingella
 ~ Enfant infecté : quel germe pour quelle maladie ?
 ~ Relie chaque infection de l’enfant à sa bactérie.
+~ Otite, angine, arthrite : quelle bactérie chez l’enfant ?
 
 @ lot-177-29
 = Règles de prescription d’un antibiotique chez l’enfant ? ⇒ Posologie en mg/kg ; Pas plus que la dose adulte ; Suspension buvable
@@ -13851,6 +13865,7 @@ x L’eau pure suffit ⇄ L’eau pure ne suffit pas
 = Infection et durée d’antibiothérapie : appariez. ⇒ Appariement
 ~ Combien de temps traiter quelle infection ?
 ~ Relie chaque infection à sa durée d’antibiotique.
+~ Dose unique, cinq jours ou six semaines : pour quelle infection ?
 
 @ r61-ainf-durees
 = Associe chaque infection à la durée d’antibiothérapie recommandée. ⇒ Cystite simple : dose unique ou 3-5 j ; PAC stable : 3 j ; PNA simple : 7 j
@@ -18198,6 +18213,7 @@ x On arrête le traitement dès que tout va bien ⇄ Le traitement de fond se po
 ~ Asthme et nez allergique : quels tests, que sais-tu ?
 ~ Chercher l’allergène respiratoire : tri du vrai et du faux.
 + L’interrogatoire précède les tests ⇄ Les tests précèdent l’interrogatoire
+~ Peau, sang, antihistaminiques : tester un asthmatique, vrai ou faux ?
 
 @ r61-v69-188-01
 = Rhinite allergique persistante (ARIA) : combien de temps de suite au moins ? ⇒ 4 semaines
@@ -19807,6 +19823,7 @@ x Des antinucléaires à 1/80 prouvent un lupus ⇄ Des antinucléaires à 1/80 
 = Associez chaque vascularite à l’examen qui en apporte la preuve. ⇒ Horton → biopsie d’artère temporale
 ~ Relie chaque vascularite à sa preuve.
 ~ Artérite : quel examen pour quel diagnostic ?
+~ Biopsie, ANCA, angioscanner : comment prouver cette vascularite ?
 
 @ r61-vasc-pronostic
 = Quels éléments du Five Factor Score sont de mauvais pronostic ? ⇒ Âge supérieur à 65 ans ; Insuffisance cardiaque ; Créatininémie supérieure à 150 µmol/L ; Atteinte digestive grave
@@ -20445,6 +20462,7 @@ x Il est bénin et sans lien avec les vaisseaux ⇄ Il peut révéler une maladi
 ~ Lupus : quand biopsier le rein ? Vrai ou faux ?
 ~ Rein lupique et biopsie : que sais-tu ?
 + Une hématurie avec protéinurie la fait discuter ⇄ Une fatigue isolée la fait discuter
+~ La biopsie d’un rein lupique : pour quoi faire ? Vrai ou faux ?
 
 @ r61-lup2-reperage
 = Examens de repérage systématique des atteintes du lupus ? ⇒ Bandelette urinaire ; Créatininémie ; Pression artérielle
@@ -22900,6 +22918,7 @@ x Fumer calme l’inflammation ⇄ L’arrêt du tabac est conseillé
 = Associer chaque valeur d’uricémie à sa signification. ⇒ Appariement
 ~ Uricémie : que veut dire ce chiffre ?
 ~ Relie chaque uricémie à son interprétation.
+~ 300, 360 ou 420 µmol/L : que conclure ?
 
 @ r61-v70-198-01
 = Colchicine : quel antibiotique interdit son association ? ⇒ Pristinamycine
@@ -23800,6 +23819,7 @@ x Un liquide clair prouve l’infection ⇄ Un liquide trouble fait craindre l�
 = Associer chaque caractéristique au liquide articulaire mécanique ou inflammatoire. ⇒ Appariement
 ~ Liquide articulaire : mécanique ou inflammatoire ?
 ~ Relie chaque trait à son type de liquide.
+~ 500 ou 15 000 cellules par mm³ : quel type de liquide ?
 
 @ r61-epan-u3-rad1
 = Arthrite récente : imagerie de première intention ? ⇒ Radiographies standard
@@ -24304,6 +24324,7 @@ x La contagion commence avec l’éruption ⇄ La contagion précède l’érupt
 ~ Un cas de tuberculose, les démarches : vrai ou faux ?
 + Isolement respiratoire avec masque FFP2 des soignants ⇄ Isolement de contact avec surblouse
 + La déclaration à l’ARS est obligatoire ⇄ La déclaration à l’ARS est facultative
+~ CLAT, déclaration, issue du traitement : la tuberculose, vrai ou faux ?
 
 @ r61-irb-b3-leg1
 = Légionellose : vrai ou faux ? ⇒ Vrai/Faux
@@ -24343,6 +24364,7 @@ x L’amoxicilline est active ⇄ Une fluoroquinolone est active
 ~ Bouton de fièvre, le tableau : vrai ou faux ?
 x HSV-2 est le virus habituel ⇄ HSV-1 est le virus habituel
 x Une PCR est requise pour le diagnostic ⇄ Le diagnostic est clinique
+~ Toujours au coin de la bouche, chaque été : vrai ou faux ?
 
 @ r61-as2-efr
 = Interprétation des EFR dans l’asthme : vrai ou faux ? ⇒ VEMS/CVF < 0,7, réversibilité ≥ 200 mL et 12 %
@@ -24573,6 +24595,7 @@ x L’éruption survient en moins d’une heure ⇄ L’éruption survient aprè
 ~ Toux depuis 2 mois, quels prélèvements ? Vrai ou faux ?
 + Une PCR donne un résultat rapide ⇄ Une sérologie donne un résultat rapide
 + Un tubage gastrique aide si pas de crachat ⇄ Une hémoculture standard aide si pas de crachat
+~ Crachats, délai de culture, coloration : prouver la tuberculose, vrai ou faux ?
 
 @ r61-allg-z2-cnj1
 = Kératoconjonctivite vernale et corticoïdes : vrai ou faux ? ⇒ Vrai/Faux
@@ -24827,6 +24850,7 @@ x La forme vernale touche surtout la femme âgée ⇄ La forme vernale touche su
 = Range chaque signe : phase chaude ou phase froide ? ⇒ Chaude : œdème, rougeur, chaleur ; froide : pâleur, rétraction
 ~ Algodystrophie : signe précoce ou tardif ?
 ~ SDRC : trie les signes selon la phase.
+~ Main chaude et gonflée, ou froide et raide : quelle phase ?
 
 @ r61-prov-types
 = Classez chaque caractéristique : prothèse mécanique ou bioprothèse ? ⇒ Anticoagulation à vie → mécanique
@@ -24856,6 +24880,7 @@ x La forme vernale touche surtout la femme âgée ⇄ La forme vernale touche su
 = Caractère de douleur mécanique ou inflammatoire ? ⇒ Mécanique : effort, calmée au repos ; inflammatoire : nocturne, dérouillage long
 ~ Douleur articulaire : quel horaire pour chaque trait ?
 ~ Trie : usure ou inflammation ?
+~ Réveil nocturne ou douleur à la marche : quel mécanisme articulaire ?
 
 @ r61-ioa-as-urgence
 = Ordonne la prise en charge d’une monoarthrite aiguë fébrile. ⇒ Ponction, hémocultures, antibiotiques IV, lavage
@@ -24915,6 +24940,7 @@ x La forme vernale touche surtout la femme âgée ⇄ La forme vernale touche su
 = Associe chaque infection opportuniste au seuil de CD4 habituel. ⇒ Tuberculose : tout seuil ; pneumocystose : < 200 ; toxoplasmose, cryptococcose : < 100 ; CMV : < 50
 ~ VIH : à partir de combien de CD4 craindre chaque infection ?
 ~ Relie chaque infection opportuniste à son seuil.
+~ Pneumocystose, toxoplasmose, CMV : à partir de combien de CD4 ?
 
 @ r61-dia-c3-chr1
 = Durée de diarrhée et qualification : appariez. ⇒ Appariement
@@ -25007,6 +25033,7 @@ x La VS est la première à s’élever ⇄ La CRP s’élève en quelques heure
 ~ Antibiothérapie pédiatrique, dose et précautions : vrai ou faux ?
 + Fluoroquinolones évitées en première intention ⇄ Fluoroquinolones choisies pour une otite
 + Une allergie rapportée est à vérifier ⇄ Une diarrhée sous traitement signe une allergie
+~ Poids, pipette, âge : l’antibiotique du petit, vrai ou faux ?
 
 @ r61-crist-m3-ppc1
 = Traitement d’un accès aigu de chondrocalcinose : vrai ou faux ? ⇒ Vrai/Faux
@@ -25014,6 +25041,7 @@ x La VS est la première à s’élever ⇄ La CRP s’élève en quelques heure
 ~ Crise à cristaux de pyrophosphate : vrai ou faux ?
 + Glace et repos soulagent ⇄ Un régime sans purine prévient les crises
 + Une colchicine à faible dose est possible ⇄ Un uricosurique est possible
+~ Genou gonflé à 82 ans, pyrophosphate : quels soins ? Vrai ou faux ?
 
 @ r61-allg-d3-pai1
 = Adrénaline auto-injectable (allergie alimentaire) : vrai ou faux ? ⇒ Vrai/Faux
@@ -25037,6 +25065,7 @@ x La VS est la première à s’élever ⇄ La CRP s’élève en quelques heure
 ~ Sixième maladie : vrai ou faux ?
 + Le pic se situe entre 6 mois et 2 ans ⇄ Le pic se situe entre 8 et 12 ans
 + Une crise fébrile peut survenir ⇄ Une orchite peut survenir
+~ Fièvre qui tombe, peau qui rosit : quelles affirmations sont justes ?
 
 @ r61-exan-o3-sub1
 = Roséole infantile : vrai ou faux ? ⇒ Vrai/Faux
@@ -25044,6 +25073,7 @@ x La VS est la première à s’élever ⇄ La CRP s’élève en quelques heure
 ~ Exanthème subit, que sais-tu ? Vrai ou faux ?
 + L’éruption dure 1 à 2 jours ⇄ L’éruption dure 3 semaines
 + Le traitement est symptomatique ⇄ L’aciclovir est indiqué
+~ Virus, tolérance, moment de l’éruption : la roséole, vrai ou faux ?
 
 @ r61-irb-x2-eco1
 = Échographie pleuro-pulmonaire : vrai ou faux ? ⇒ Vrai/Faux
@@ -25060,6 +25090,7 @@ x L’opérateur est sans influence ⇄ Le résultat dépend de l’opérateur
 ~ L’atopie, eczéma, asthme et rhinite : vrai ou faux ?
 x Des IgE élevées suffisent au diagnostic d’allergie ⇄ Des IgE peuvent être présentes sans allergie
 x Elle débute à l’âge adulte ⇄ Elle débute souvent dans l’enfance
+~ Parents allergiques, barrière cutanée fragile : le terrain atopique, vrai ou faux ?
 
 @ r61-ist-c3-neur1
 = Syphilis précoce et atteintes neurologiques ou oculaires : vrai ou faux ? ⇒ Vrai/Faux
@@ -25067,6 +25098,7 @@ x Elle débute à l’âge adulte ⇄ Elle débute souvent dans l’enfance
 ~ Syphilitique qui voit flou : vrai ou faux ?
 + Une ponction lombaire est faite si signes neurologiques ⇄ Une ponction lombaire est faite à tout patient
 + Pénicilline G IV pendant 10 à 14 jours ⇄ Doxycycline orale pendant 14 jours
+~ Uvéite, atteinte neurologique, benzathine : la syphilis récente, vrai ou faux ?
 
 @ r61-lup-b3-pbr1
 = Lupus et biopsie rénale : vrai ou faux ? ⇒ Vrai/Faux
@@ -25074,6 +25106,7 @@ x Elle débute à l’âge adulte ⇄ Elle débute souvent dans l’enfance
 ~ Néphropathie lupique et ponction du rein : vrai ou faux ?
 x La créatinine normale dispense de biopsie ⇄ Une biopsie se discute malgré une créatinine normale
 x La classe histologique est sans lien avec le traitement ⇄ Les classes III et IV sont traitées par immunosuppresseur
+~ Quand et pourquoi prélever le rein d’une lupique ? Vrai ou faux ?
 
 @ r61-dia-x2-eps1
 = Examen parasitologique des selles : vrai ou faux ? ⇒ Vrai/Faux
@@ -25081,6 +25114,7 @@ x La classe histologique est sans lien avec le traitement ⇄ Les classes III et
 ~ EPS, mode d’emploi : vrai ou faux ?
 x Un examen négatif écarte une parasitose ⇄ Un examen négatif laisse possible une parasitose
 x La demande est systématique devant une gastroentérite ⇄ Un voyage en zone tropicale la justifie
+~ Nombre de prélèvements, indications : l’EPS, vrai ou faux ?
 
 @ r61-ioa-x2-mes1
 = Infections ostéoarticulaires, mesures associées : vrai ou faux ? ⇒ Vrai/Faux
@@ -25096,6 +25130,7 @@ x Un matériel infecté reste en place en règle ⇄ Le retrait d’un matériel
 ~ Enfant fébrile, douleur près du genou : vrai ou faux ?
 x La radiographie du premier jour confirme ⇄ L’IRM confirme
 x L’antibiotique IV dure 6 semaines ⇄ L’antibiotique dure environ 3 semaines
+~ Germe, chirurgie, relais oral : l’os infecté de l’enfant, vrai ou faux ?
 
 @ r61-acg-n3-tt1
 = Pseudo-polyarthrite rhizomélique : traitement, vrai ou faux ? ⇒ Vrai/Faux
@@ -25110,6 +25145,7 @@ x L’antibiotique IV dure 6 semaines ⇄ L’antibiotique dure environ 3 semain
 ~ PR, que montrent les clichés ? Vrai ou faux ?
 x Une ostéocondensation est typique ⇄ Une déminéralisation périarticulaire est typique
 x Les clichés initiaux sont anormaux ⇄ Les clichés initiaux sont souvent normaux
+~ Pieds, mains, carpe : les clichés d’une PR, vrai ou faux ?
 
 @ r61-iu-l3-hom1
 = Traitement de l’infection urinaire masculine : vrai ou faux ? ⇒ Vrai/Faux
@@ -25132,6 +25168,7 @@ x Les clichés initiaux sont anormaux ⇄ Les clichés initiaux sont souvent nor
 ~ Podagre : vrai ou faux ?
 x L’uricémie est élevée pendant toute crise ⇄ L’uricémie peut être normale pendant la crise
 x L’atteinte initiale est polyarticulaire ⇄ L’atteinte initiale est monoarticulaire
+~ Deux heures du matin, gros orteil brûlant : quelles affirmations sont justes ?
 
 @ r61-tbc-h3-trt2
 = Traitement de la tuberculose : vrai ou faux ? ⇒ Vrai/Faux
@@ -25139,6 +25176,7 @@ x L’atteinte initiale est polyarticulaire ⇄ L’atteinte initiale est monoar
 ~ Antituberculeux, règles de traitement : vrai ou faux ?
 + Quatre antibiotiques les 2 premiers mois ⇄ Deux antibiotiques les 2 premiers mois
 + Isoniazide : vitamine B6 si terrain à risque ⇄ Isoniazide : vitamine K si terrain à risque
+~ Combien de mois, combien de molécules contre le BK ? Vrai ou faux ?
 
 @ r61-infl-m3-eti1
 = Étiologies d’un syndrome inflammatoire : vrai ou faux ? ⇒ Vrai/Faux
@@ -25146,6 +25184,7 @@ x L’atteinte initiale est polyarticulaire ⇄ L’atteinte initiale est monoar
 ~ Chercher la cause d’une inflammation prolongée : vrai ou faux ?
 + Une endocardite est recherchée ⇄ Une hypothyroïdie est recherchée
 + Une maladie de Crohn peut en être la cause ⇄ Un syndrome de l’intestin irritable peut en être la cause
+~ Horton, cancer, scanner : d’où vient cette CRP haute ? Vrai ou faux ?
 
 @ r61-radp-j3-def1
 = Radioprotection : vrai ou faux ? ⇒ Vrai/Faux
@@ -25160,6 +25199,7 @@ x L’atteinte initiale est polyarticulaire ⇄ L’atteinte initiale est monoar
 ~ Fièvre chez un patient aux défenses affaiblies : vrai ou faux ?
 + Haut risque : bêtalactamine IV active sur Pseudomonas ⇄ Haut risque : amoxicilline orale
 + Des hémocultures sont faites avant traitement ⇄ Le foyer est trouvé dans presque tous les cas
+~ 38,5 °C dix jours après une chimiothérapie : vrai ou faux ?
 
 @ r61-men-b3-hsv1
 = Encéphalite herpétique suspectée : vrai ou faux ? ⇒ Vrai/Faux
@@ -25168,6 +25208,7 @@ x L’atteinte initiale est polyarticulaire ⇄ L’atteinte initiale est monoar
 x Le traitement attend l’IRM ⇄ Le traitement précède l’IRM
 x La voie orale convient ⇄ La voie veineuse est requise
 x Une PCR négative précoce arrête le traitement ⇄ Une PCR négative précoce est à refaire
+~ Confusion fébrile et lobe temporal : traiter quand, comment ? Vrai ou faux ?
 
 @ r61-epan-b3-sept2
 = Monoarthrite aiguë ponctionnée : cristaux et suite, vrai ou faux ? ⇒ Vrai/Faux
@@ -25175,6 +25216,7 @@ x Une PCR négative précoce arrête le traitement ⇄ Une PCR négative précoc
 ~ Liquide articulaire trouble, comment conclure ? Vrai ou faux ?
 x Une culture stérile à 24 heures suffit ⇄ Une culture est gardée plusieurs jours
 x Un liquide à 80 000 éléments est mécanique ⇄ Un liquide à 80 000 éléments est inflammatoire
+~ Genou rouge ponctionné, le microscope a parlé : s’arrêter là ? Vrai ou faux ?
 
 @ r61-acg-h3-dd1
 = Suspicion d’artérite à cellules géantes : vrai ou faux ? ⇒ Vrai/Faux
@@ -25182,6 +25224,7 @@ x Un liquide à 80 000 éléments est mécanique ⇄ Un liquide à 80 000 élém
 ~ Céphalée récente après 70 ans et CRP haute : vrai ou faux ?
 + L’écho-doppler peut montrer un halo ⇄ L’écho-doppler est inutile
 + Une hyperesthésie du cuir chevelu est évocatrice ⇄ Une otalgie isolée est évocatrice
+~ Elle a mal aux tempes et mâche avec peine à 75 ans : vrai ou faux ?
 
 @ r61-polyr-j3-img1
 = Imagerie d’une PR suspectée : vrai ou faux ? ⇒ Vrai/Faux
@@ -25196,6 +25239,7 @@ x Un liquide à 80 000 éléments est mécanique ⇄ Un liquide à 80 000 élém
 ~ Ulcérations vulvaires fébriles à 20 ans : vrai ou faux ?
 + Fièvre et adénopathies fréquentes ⇄ Guérison en 24 heures habituelle
 + Une rétention urinaire est possible ⇄ Une orchite est la complication principale
+~ Brûlures vulvaires atroces et fièvre après un rapport : vrai ou faux ?
 
 @ r61-herp-o3-gen1
 = Herpès génital, premier épisode : clinique et complications, vrai ou faux ? ⇒ Vrai/Faux
@@ -25203,6 +25247,7 @@ x Un liquide à 80 000 éléments est mécanique ⇄ Un liquide à 80 000 élém
 ~ Vésicules génitales inaugurales, que savoir ? Vrai ou faux ?
 + Une excrétion virale existe sans lésion ⇄ La guérison élimine le virus
 + La césarienne se discute si primo-infection en fin de grossesse ⇄ La césarienne est faite pour tout antécédent d’herpès
+~ Rapport non protégé, puis lésions en bouquet du gland : vrai ou faux ?
 
 @ r61-ist-j3-chan1
 = Ulcération génitale de la syphilis primaire, délai et évolution : vrai ou faux ? ⇒ Vrai/Faux
@@ -25210,6 +25255,7 @@ x Un liquide à 80 000 éléments est mécanique ⇄ Un liquide à 80 000 élém
 ~ Chancre dur, quand et comment évolue-t-il ? Vrai ou faux ?
 + Une adénopathie satellite l’accompagne ⇄ Un écoulement purulent l’accompagne
 + Il est très contagieux ⇄ Il est non contagieux
+~ Petite plaie indurée du gland : vrai ou faux ?
 
 @ r61-icut-j3-dhb1
 = Dermohypodermite bactérienne : vrai ou faux ? ⇒ Vrai/Faux
@@ -25217,6 +25263,7 @@ x Un liquide à 80 000 éléments est mécanique ⇄ Un liquide à 80 000 élém
 ~ Jambe rouge et chaude avec frissons : vrai ou faux ?
 + Le streptocoque est le germe principal ⇄ Pseudomonas est le germe principal
 + Une insuffisance veineuse la favorise ⇄ Une anémie la favorise
+~ Plaque rouge de la joue et 39 °C : vrai ou faux ?
 
 @ r61-icut-w2-dhb1
 = Dermohypodermite bactérienne non nécrosante (érysipèle) : vrai ou faux ? ⇒ Vrai/Faux
@@ -25224,6 +25271,7 @@ x Un liquide à 80 000 éléments est mécanique ⇄ Un liquide à 80 000 élém
 ~ Reconnaître un érysipèle : vrai ou faux ?
 x Une nécrose est habituelle ⇄ Une nécrose fait craindre une fasciite
 x Les hémocultures sont positives en règle ⇄ Le diagnostic est clinique
+~ Orteil macéré puis mollet rouge et chaud : vrai ou faux ?
 
 @ r61-ainf-l3-af1
 = Antifongiques : vrai ou faux ? ⇒ Vrai/Faux
@@ -25231,6 +25279,7 @@ x Les hémocultures sont positives en règle ⇄ Le diagnostic est clinique
 ~ Traiter une candidose profonde : vrai ou faux ?
 + Une échinocandine débute le traitement d’une candidémie ⇄ La terbinafine débute le traitement d’une candidémie
 + L’amphotéricine B est néphrotoxique ⇄ L’amphotéricine B est ototoxique surtout
+~ Levure dans l’hémoculture : quel médicament, combien de temps ? Vrai ou faux ?
 
 @ r61-hep-a3-pan1
 = Manifestations extrahépatiques des hépatites : vrai ou faux ? ⇒ Vrai/Faux
@@ -25238,6 +25287,7 @@ x Les hémocultures sont positives en règle ⇄ Le diagnostic est clinique
 ~ VHB, VHC et vaisseaux : vrai ou faux ?
 x VHA : périartérite noueuse ⇄ VHA : guérison sans atteinte chronique
 x La cryoglobulinémie épargne la peau ⇄ La cryoglobulinémie donne un purpura
+~ Purpura, reins, vaisseaux : ce que font les virus du foie, vrai ou faux ?
 
 @ r61-hep-q3-ext2
 = Hépatites virales : périartérite noueuse, Guillain-Barré et arthralgies, vrai ou faux ? ⇒ Vrai/Faux
@@ -25245,6 +25295,7 @@ x La cryoglobulinémie épargne la peau ⇄ La cryoglobulinémie donne un purpur
 ~ Vaisseaux, nerfs, articulations et hépatites : vrai ou faux ?
 x La PAN est liée au VHA ⇄ Le VHC est lié au lymphome B
 x Une urticaire écarte le VHB ⇄ Une urticaire peut précéder l’ictère
+~ Jambes faibles ou articulations douloureuses après un ictère : vrai ou faux ?
 
 @ r61-ist-l3-syp1
 = Traitement et suivi de la syphilis primaire : vrai ou faux ? ⇒ Vrai/Faux
@@ -25252,6 +25303,7 @@ x Une urticaire écarte le VHB ⇄ Une urticaire peut précéder l’ictère
 ~ Chancre traité, le suivi biologique : vrai ou faux ?
 + Une injection unique de benzathine pénicilline ⇄ Un traitement de 28 jours par amoxicilline
 + Une réaction fébrile peut suivre l’injection ⇄ Une surdité peut suivre l’injection
+~ Après la piqûre de pénicilline : quel test répéter ? Vrai ou faux ?
 
 @ r61-ist-m3-pro1
 = Traitement probabiliste d’une urétrite : vrai ou faux ? ⇒ Vrai/Faux
@@ -25259,6 +25311,7 @@ x Une urticaire écarte le VHB ⇄ Une urticaire peut précéder l’ictère
 ~ Homme avec brûlures et écoulement : vrai ou faux ?
 + Une PCR gonocoque et Chlamydia est prélevée avant ⇄ Une sérologie Chlamydia est prélevée avant
 + Le partenaire est traité ⇄ Le partenaire est traité s’il a des signes
+~ Pus au bout de la verge depuis hier : quelle ordonnance ? Vrai ou faux ?
 
 @ r61-ist-o3-prob1
 = Urétrite ou cervicite : traitement probabiliste, vrai ou faux ? ⇒ Vrai/Faux
@@ -25266,6 +25319,7 @@ x Une urticaire écarte le VHB ⇄ Une urticaire peut précéder l’ictère
 ~ Gonocoque ou Chlamydia ? Traiter tout de suite : vrai ou faux ?
 + Rapports protégés pendant 7 jours ⇄ Rapports protégés pendant 1 an
 + Les autres IST sont dépistées ⇄ La fluoroquinolone est le premier choix
+~ Col inflammatoire après un nouveau partenaire : que donner ? Vrai ou faux ?
 
 @ r61-crist-i3-gout1
 = Diagnostic biologique de la goutte : vrai ou faux ? ⇒ Vrai/Faux
@@ -25273,6 +25327,7 @@ x Une urticaire écarte le VHB ⇄ Une urticaire peut précéder l’ictère
 ~ Cristaux et acide urique : vrai ou faux ?
 + Les cristaux sont en aiguille ⇄ Les cristaux sont en parallélépipède
 + L’uricémie se dose à distance de la crise ⇄ L’uricurie se dose pendant la crise
+~ Gros orteil ponctionné : que lit-on au microscope ? Vrai ou faux ?
 
 @ r61-sep3-m3-atb1
 = Antibiothérapie d’un sepsis : vrai ou faux ? ⇒ Vrai/Faux
@@ -25280,6 +25335,7 @@ x Une urticaire écarte le VHB ⇄ Une urticaire peut précéder l’ictère
 ~ Sepsis, commencer puis adapter : vrai ou faux ?
 + Les hémocultures sont prélevées avant ⇄ Les hémocultures sont prélevées après 48 heures
 + Le foyer est contrôlé rapidement ⇄ Le foyer est traité après la fin de l’antibiotique
+~ Choc septique : quelles molécules, pour combien de temps ? Vrai ou faux ?
 
 @ r61-gale-n3-ist1
 = Gale de l’adulte et phtiriase pubienne : bilan IST, vrai ou faux ? ⇒ Vrai/Faux
@@ -29024,6 +29080,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Associez chaque situation à son traitement. ⇒ Gale commune de l’adulte → ivermectine J1 et J7
 ~ Gale et poux : quel traitement selon le cas ?
 ~ Ectoparasitoses : que prescrire à chacun ?
+~ Femme enceinte, adulte, cuir chevelu infesté : quel antiparasitaire ?
 
 @ r61-hep-m3-tra1
 = Associer chaque hépatite virale à son mode de transmission principal ⇒ Appariement
@@ -29050,16 +29107,19 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Associe chaque antituberculeux à son effet indésirable caractéristique. ⇒ Isoniazide : neuropathie ; rifampicine : inducteur, urines orange ; pyrazinamide : hyperuricémie ; éthambutol : névrite optique
 ~ Antituberculeux : quel effet indésirable pour chacun ?
 ~ Rifampicine, isoniazide, éthambutol : que surveiller ?
+~ Nerfs, œil, urines orange, uricémie : quel antituberculeux est en cause ?
 
 @ edn-196-differentiel
 = Associe chaque tableau au diagnostic différentiel de la PR. ⇒ Parvovirus : polyarthrite aiguë transitoire ; IPD : rhumatisme psoriasique ; ceintures après 65 ans : PPR
 ~ Polyarthrite : quelle autre maladie que la PR ?
 ~ Mimes de la PR : reliez tableau et diagnostic.
+~ Parvovirus, psoriasis, goutte, lupus : qui imite cette polyarthrite ?
 
 @ r61-ainf-n3-enf1
 = Associer chaque antibiotique à sa précaution chez l’enfant ⇒ Appariement
 ~ Antibiotiques pédiatriques : quelle précaution pour chacun ?
 ~ Enfant : à quoi penser avec chaque antibiotique ?
+~ Dents, cartilage, ictère : quel antibiotique surveiller chez l’enfant ?
 
 @ r61-epan-hemarthrose
 = Associe chaque situation d’hémarthrose à sa cause. ⇒ Traumatisme : rupture du LCA ; spontanée : trouble de l’hémostase
@@ -29070,51 +29130,61 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Profil sérologique toxoplasmique et interprétation : appariez. ⇒ Appariement
 ~ Toxoplasmose : que dit chaque sérologie ?
 ~ IgG et IgM de toxoplasmose : comment lire ?
+~ IgG et IgM, positives ou négatives : immunisée ou infectée récemment ?
 
 @ r61-ist-syph-prec
 = Associe chaque stade de syphilis précoce à sa manifestation ⇒ Primaire : chancre
 ~ Syphilis primaire, secondaire, latente : que voit-on ?
 ~ Reliez le stade de syphilis à ses signes.
+~ Ulcère propre, paumes tachetées ou rien du tout : quel stade ?
 
 @ r61-ioa-as-atb
 = Associe chaque situation à l’antibiothérapie probabiliste adaptée. ⇒ Céfazoline, ceftriaxone, amoxicilline-acide clavulanique
 ~ Arthrite septique : quel antibiotique selon le terrain ?
 ~ Articulation infectée : quelle antibiothérapie d’attente ?
+~ Cocci au direct, sexualité à risque ou enfant : quel antibiotique articulaire ?
 
 @ edn-168-15-v58
 = Associe chaque situation à son traitement. ⇒ Primo génitale : valaciclovir 10 j ; zona après 50 ans : valaciclovir 7 j ; encéphalite : aciclovir IV ; varicelle de l’enfant : symptomatique
 ~ Herpès, zona, varicelle : que prescrire ?
 ~ Infection à herpèsvirus : quel traitement selon le cas ?
+~ Premier herpès, zona à 65 ans, encéphalite : quel traitement ?
 
 @ r61-mai-d3-org1
 = Maladie auto-immune et anticorps : appariez. ⇒ Appariement
 ~ Quel anticorps pour quelle maladie auto-immune ?
 ~ Auto-immunité d’organe : reliez maladie et anticorps.
+~ Anti-GAD, antitransglutaminase, anti-TPO : quelle maladie auto-immune ?
 
 @ r61-mai-organe
 = Associe chaque MAI spécifique d’organe à son autoanticorps et son mécanisme. ⇒ Basedow : anti-récepteur de la TSH stimulant ; myasthénie : anti-récepteur de l’acétylcholine bloquant
 ~ Maladies auto-immunes d’organe : quel anticorps, quel effet ?
 ~ Basedow, myasthénie, Biermer : quel autoanticorps ?
+~ Anticorps qui stimule, bloque ou détruit : quelle maladie d’organe ?
 
 @ lot-181-09
 = Vrai ou faux sur la pharmacovigilance ? ⇒ Tout professionnel peut déclarer un effet indésirable
 ~ Déclarer un effet indésirable de médicament : vrai ou faux ?
 ~ Surveillance des médicaments après l’AMM : vrai ou faux ?
+~ Qui déclare, quoi, et pourquoi après l’AMM ? Vrai ou faux ?
 
 @ lot-181-11
 = Vrai ou faux sur l’hémovigilance ? ⇒ De la collecte jusqu’au suivi du receveur
 ~ Hémovigilance et transfusion : vrai ou faux ?
 ~ À quoi sert l’hémovigilance ? Vrai ou faux ?
+~ Donneur, traçabilité, déclaration : surveiller le sang, vrai ou faux ?
 
 @ r61-atmp-organisation
 = Branche accidents du travail et maladies professionnelles : vrai ou faux ? ⇒ Financée par les employeurs, réparation forfaitaire, soins à 100 % sans avance de frais
 ~ Qui gère les AT-MP ? Vrai ou faux ?
 ~ Financement des accidents du travail : vrai ou faux ?
+~ Qui paie, qui avance, qui indemnise un accident du travail ? Vrai ou faux ?
 
 @ r61-ur2-physio
 = Physiopathologie de l’urticaire : vrai ou faux ? ⇒ Dégranulation des mastocytes, histamine, œdème dermique
 ~ Comment naît une papule d’urticaire ? Vrai ou faux ?
 ~ Mastocyte, histamine et urticaire : vrai ou faux ?
+~ IgE, histamine, œdème du derme : l’urticaire, vrai ou faux ?
 
 @ r61-acg2-epid
 = Épidémiologie de l’ACG et de la PPR : vrai ou faux ? ⇒ Après 50 ans, femmes, Europe du Nord ; association fréquente
@@ -29261,46 +29331,55 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Associer chaque unité à la grandeur mesurée. ⇒ Appariement
 ~ Rayonnements : que mesure chaque unité ?
 ~ Unités de radioprotection : relie chacune à sa grandeur.
+~ Becquerel, gray, sievert : que compte chacun ?
 
 @ r61-epan-g3-ag1
 = Liquide articulaire et orientation : appariez. ⇒ Appariement
 ~ Ponction d’un genou : que signifie chaque résultat ?
 ~ Relie chaque liquide articulaire à ce qu’il évoque.
+~ Cellules, sang ou germes : que dit le liquide du genou ?
 
 @ r61-exan-l3-ori1
 = Associer chaque exanthème fébrile de l’enfant à son élément clé ⇒ Appariement
 ~ Éruption fébrile de l’enfant : quel élément clé pour chaque maladie ?
 ~ Relie chaque maladie éruptive à ce qui l’identifie.
+~ Rougeole, Kawasaki, mononucléose : quel détail les trahit ?
 
 @ r61-exan-recap
 = Associe chaque signe évocateur à la maladie éruptive. ⇒ Köplik : rougeole ; joues souffletées : parvovirus ; éruption à la défervescence : HHV-6 ; langue framboisée et angine : scarlatine
 ~ Quel signe pour quelle maladie éruptive ?
 ~ Enfant fébrile et boutons : relie chaque indice à la maladie.
+~ Köplik, joues rouges, langue framboisée : quelle maladie ?
 
 @ lot-177-26
 = Associe chaque mycose superficielle au traitement adapté. ⇒ Onychomycose à dermatophyte : terbinafine ; muguet : amphotéricine B locale ; pityriasis versicolor : azolé local
 ~ Mycoses de la peau : quel traitement pour chacune ?
 ~ Relie chaque champignon superficiel à son antifongique.
+~ Ongle, muguet, teigne : quel antifongique ?
 
 @ r61-ainf-o3-af1
 = Associer chaque antifongique à son indication ou sa précaution ⇒ Appariement
 ~ Antifongiques : quelle place pour chacun ?
 ~ Relie chaque situation à l’antifongique concerné.
+~ Candidémie instable, aspergillose, teigne : quel antifongique ?
 
 @ r61-epan-d3-liq1
 = Liquide articulaire et cause : appariez. ⇒ Appariement
 ~ Ponction articulaire : quelle cause pour quel liquide ?
 ~ Relie chaque liquide de ponction à la maladie évoquée.
+~ Clair, trouble ou sanglant : quelle cause au liquide du genou ?
 
 @ r61-hep-m3-ext1
 = Associer chaque hépatite chronique à sa manifestation extrahépatique ⇒ Appariement
 ~ Hépatites chroniques : quelle atteinte hors du foie pour chacune ?
 ~ Relie chaque virus à son signe extrahépatique.
+~ VHB ou VHC : à qui la cryoglobulinémie, à qui la vascularite ?
 
 @ r61-hep-o3-ext1
 = Associer chaque manifestation extrahépatique à son virus ⇒ Appariement
 ~ Signes hors du foie : quel virus derrière chacun ?
 ~ Relie chaque atteinte extrahépatique au virus en cause.
+~ Vaisseaux, nerfs, sang : quel virus hépatique est coupable ?
 
 @ r61-ainf-m3-av1
 = Associer chaque virus à son antiviral ⇒ Appariement
@@ -29316,11 +29395,13 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Associez chaque parasitose à sa manifestation typique. ⇒ Oxyurose → prurit anal vespéral
 ~ Parasites digestifs : quel signe pour chacun ?
 ~ Relie chaque ver ou protozoaire à sa manifestation.
+~ Démangeaison anale, anneaux, diarrhée : quel parasite digestif ?
 
 @ r61-herp-transmission
 = Associe chaque situation au mode de transmission. ⇒ HSV : contact cutanéomuqueux ; varicelle : aérienne et vésicules ; zona : contact avec les vésicules
 ~ Herpès et varicelle : comment se transmet chaque infection ?
 ~ Relie chaque herpèsvirose à sa voie de contagion.
+~ Baiser, rapport sexuel, air, accouchement : comment passe chaque virus ?
 
 @ r61-epan-d3-rec1
 = Tableau d’arthrite récente et cause : appariez. ⇒ Appariement
@@ -30255,6 +30336,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Range chaque mesure : ostéomyélite aiguë de l’enfant ou ostéite chronique de l’adulte ? ⇒ Enfant : antibiotique seul court ; adulte : chirurgie et biopsie
 ~ Infection osseuse : mesure pour l’enfant aigu ou l’adulte chronique ?
 ~ Ostéomyélite aiguë ou ostéite chronique : à laquelle s’applique chaque mesure ?
+~ Relais oral rapide ou matériel à retirer : enfant ou adulte ?
 
 @ edn-159-03-v58
 = Facteur d’exposition ou facteur de progression vers la maladie ? ⇒ Exposition : pays d’endémie, précarité, prison ; progression : VIH, anti-TNF, diabète, âge < 5 ans
@@ -30265,6 +30347,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Parasite intestinal : protozoaire ou helminthe ? ⇒ Giardia : protozoaire
 ~ Protozoaire ou ver : où classer chaque parasite ?
 ~ Trie ces parasites intestinaux : protozoaires ou helminthes.
+~ Giardia, ascaris, ténia, amibe : une cellule ou un ver ?
 
 @ r61-ist-uretrite
 = Range chaque signe : plutôt gonocoque ou plutôt Chlamydia ? ⇒ Gonocoque : écoulement purulent, incubation courte
@@ -30393,16 +30476,19 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Classez les étapes de la démarche devant une fièvre au retour d’Afrique. ⇒ Gravité, frottis-goutte épaisse urgent, bilan, traitement
 ~ Fièvre après un séjour en Afrique : que faire d’abord, puis ensuite ?
 ~ Ordonne la démarche face à un voyageur fébrile.
+~ 39 °C une semaine après le Mali : quelle succession d’actions ?
 
 @ r61-tbc-h3-trt1
 = Tuberculose pulmonaire : ordonner les phases du traitement ⇒ Ordre
 ~ Tuberculose du poumon : que faire, et dans quel ordre ?
 ~ Ordonne le traitement d’une tuberculose pulmonaire.
+~ Isoler, quatre médicaments, puis deux : quelle chronologie contre le BK ?
 
 @ r61-tbc-u2-trt1
 = Ordonner les phases du traitement standard de la tuberculose maladie. ⇒ Ordre
 ~ Traiter une tuberculose maladie : quelles étapes se suivent ?
 ~ Du bilan à la fin du traitement antituberculeux : ordonne.
+~ Bilan, quadrithérapie, bithérapie, contrôle : comment s’enchaîne le traitement ?
 
 @ lot-155-22
 = Ordonne l’évolution d’un furoncle. ⇒ Nodule inflammatoire, pustule, élimination du bourbillon, cicatrice
@@ -34673,6 +34759,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quel processus unit maladie de Horton, périartérite noueuse et purpura rhumatoïde ?
 ~ Biopsie : leucocytes et fibrine autour d’une artériole. Quelle lésion ?
 - Calcification / Tumeur / Malformation
+~ Que désigne le mot « angéite » ?
 
 @ r61-v71-193-07
 = Quelle vascularite peut rendre aveugle après 50 ans ? ⇒ Artérite à cellules géantes
@@ -34850,6 +34937,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quel geste du matin la PPR rend-elle impossible ?
 ~ 73 ans, demande de l’aide pour enfiler son pull le matin : quel mouvement manque ?
 - Tourner la clé / Mordre / Écrire
+~ Épaules raides au réveil dans la PPR : quel geste est bloqué ?
 
 @ r61-v71-184-01
 = Généraliste et médecin du travail : que faut-il pour échanger ? ⇒ Accord du patient
