@@ -922,3 +922,17 @@ C(Carte("v71-091-08", "091-08", "maladies", "Paralysie qui monte", "unique", 3,
     "Diagnostic",
     "Mesurer la capacité vitale : réanimation si elle chute.",
     ("Collège des enseignants de neurologie · Référentiel, item 91", "https://www.cen-neurologie.fr"), saisie=unique("+Guillain-Barré", "Myasthénie", "Sclérose en plaques", "Poliomyélite")))
+C(Carte("v71-091-09", "091-01", "signes", "Signe de Hoover positif", "unique", 4,
+    "Faiblesse qui varie avec l’attention, signe de Hoover : quelle origine ?",
+    ["Fonctionnelle"],
+    ["Signes positifs, non simulation", "Kinésithérapie"],
+    "Origine",
+    "On explique le diagnostic au patient avec ses signes.",
+    ("Collège des enseignants de neurologie · Référentiel, item 91", "https://www.cen-neurologie.fr"), saisie=unique("+Fonctionnelle", "Vasculaire", "Médullaire", "Musculaire")))
+C(Carte("v71-091-10", "091-01", "signes", "Rien de focal", "unique", 3,
+    "Vigilance fluctuante sans déficit focal : de quel type est l’atteinte ?",
+    ["Trouble cérébral diffus"],
+    ["Cause métabolique ou toxique", "EEG ralenti"],
+    "Type",
+    "Un signe focal impose l’imagerie.",
+    ("Collège des enseignants de neurologie · Référentiel, item 91", "https://www.cen-neurologie.fr"), saisie=unique("+Trouble cérébral diffus", "Lésion focale de l’hémisphère", "Atteinte du nerf périphérique", "Section médullaire")))

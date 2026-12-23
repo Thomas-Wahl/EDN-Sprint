@@ -1057,3 +1057,24 @@ C(Carte("v71-311-36", "311-02", "complications", "Rénine de la tumeur", "unique
     "Trouble",
     "Le lien va dans les deux sens : elle favorise aussi ce cancer.",
     ("CCAFU · Recommandations cancer du rein (2022-2024)", "https://www.urofrance.org"), saisie=unique("+Hypertension artérielle", "Hypotension orthostatique", "Syndrome de Raynaud", "Phlébite des bras")))
+C(Carte("v71-311-37", "311-03", "imagerie", "Moins de zéro au scanner", "unique", 4,
+    "Que mesure-t-on au scanner dans la masse rénale bénigne à contenu adipeux ?",
+    ["Densité graisseuse négative"],
+    ["Inférieure à −20 UH", "Sans injection"],
+    "Mesure",
+    "Cet aspect dispense de biopsie.",
+    ("Collège français des urologues · Référentiel", "https://www.urofrance.org"), saisie=unique("+Densité graisseuse négative", "Densité calcique supérieure à 200", "Densité liquidienne proche de zéro", "Densité hémorragique vers 60")))
+C(Carte("v71-311-38", "311-03", "etiologies", "Reins, peau, cerveau", "unique", 5,
+    "Quelle maladie génétique associe angiomyolipomes, angiofibromes du visage et épilepsie ?",
+    ["Sclérose tubéreuse de Bourneville"],
+    ["TSC1 ou TSC2", "Transmission dominante"],
+    "Maladie",
+    "Les inhibiteurs de mTOR réduisent ces tumeurs.",
+    ("Collège français des urologues · Référentiel", "https://www.urofrance.org"), saisie=unique("+Sclérose tubéreuse de Bourneville", "Maladie de von Hippel-Lindau", "Neurofibromatose de type 1", "Polykystose rénale autosomique dominante")))
+C(Carte("v71-311-39", "311-03", "imagerie", "Une tache blanche dans le rein", "unique", 4,
+    "Échographie : comment apparaît une tumeur rénale riche en graisse ?",
+    ["Très hyperéchogène"],
+    ["Bien limitée", "Scanner pour confirmer"],
+    "Aspect",
+    "Un petit carcinome peut avoir le même aspect.",
+    ("Collège français des urologues · Référentiel", "https://www.urofrance.org"), saisie=unique("+Très hyperéchogène", "Anéchogène à parois fines", "Hypoéchogène et cloisonnée", "Isoéchogène au cortex")))

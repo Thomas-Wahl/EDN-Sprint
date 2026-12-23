@@ -395,3 +395,31 @@ C(Carte("v71-127-05", "127-01", "medicaments", "Cible du finastéride", "unique"
     "Enzyme",
     "La dihydrotestostérone n’est plus produite dans la prostate.",
     ("Collège français des urologues · Référentiel, item 127 Hypertrophie bénigne de la prostate", "https://www.urofrance.org"), saisie=unique("+5-alpha-réductase", "Aromatase", "17-alpha-hydroxylase", "Phosphodiestérase 5")))
+C(Carte("v71-127-06", "127-06", "biologie", "Un chiffre à corriger", "unique", 4,
+    "Homme traité par inhibiteur de la 5-alpha-réductase : comment lire son PSA ?",
+    ["Multiplier par deux"],
+    ["Après six mois", "Toute hausse est suspecte"],
+    "Lecture",
+    "Le dutastéride impose la même règle.",
+    ("AFU · Recommandations du CTMH sur la prise en charge de l’HBP (2023)", "https://www.urofrance.org"), saisie=unique("+Multiplier par deux", "Diviser par deux", "Ajouter 4 ng/mL", "Lire sans correction")))
+C(Carte("v71-127-07", "127-06", "seuils", "Un jet qui traîne", "unique", 4,
+    "Prostate gênante : au-dessous de quel débit urinaire parle-t-on d’obstruction ?",
+    ["< 10 mL/s"],
+    ["Volume uriné d’au moins 150 mL", "Courbe aplatie"],
+    "Débit",
+    "Une vessie faible donne le même résultat.",
+    ("AFU · Recommandations du CTMH sur la prise en charge de l’HBP (2023)", "https://www.urofrance.org"), saisie=unique("+< 10 mL/s", "< 25 mL/s", "< 40 mL/s", "< 60 mL/s")))
+C(Carte("v71-127-08", "127-06", "mecanismes", "Le comprimé qui masque", "unique", 4,
+    "Quel effet un traitement par finastéride a-t-il sur le marqueur sanguin prostatique ?",
+    ["PSA divisé par deux"],
+    ["En six à douze mois", "Volume prostatique réduit aussi"],
+    "Effet",
+    "L’alfa-bloquant ne modifie pas le dosage.",
+    ("AFU · Recommandations du CTMH sur la prise en charge de l’HBP (2023)", "https://www.urofrance.org"), saisie=unique("+PSA divisé par deux", "PSA multiplié par trois", "PSA inchangé", "PSA indétectable")))
+C(Carte("v71-127-09", "127-06", "seuils", "Un bon jet", "unique", 4,
+    "Débitmétrie masculine : au-dessus de quelle valeur l’écoulement est-il satisfaisant ?",
+    ["Plus de 15 mL/s"],
+    ["Courbe en cloche", "Zone douteuse au-dessus de 10"],
+    "Débit",
+    "L’âge abaisse un peu cette valeur.",
+    ("AFU · Recommandations du CTMH sur la prise en charge de l’HBP (2023)", "https://www.urofrance.org"), saisie=unique("+Plus de 15 mL/s", "Plus de 2 mL/s", "Plus de 5 mL/s", "Plus de 50 mL/s")))

@@ -820,3 +820,17 @@ C(Carte("v71-244-15", "244-03", "biologie", "Deux axes, un test", "unique", 7,
     "Test",
     "Le stress provoqué réveille les deux axes en une demi-heure.",
     ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques · Référentiel, item 244", "https://www.sfendocrino.org"), saisie=unique("+Hypoglycémie insulinique", "Test au Synacthène", "Freinage minute", "Charge orale en glucose")))
+C(Carte("v71-244-16", "244-01", "signes", "Mal de tête d’origine sellaire", "unique", 4,
+    "Quel siège de céphalée fait penser à une masse de la selle turcique ?",
+    ["Rétro-orbitaire ou frontale"],
+    ["Permanente", "Champ visuel à tester"],
+    "Siège",
+    "Une céphalée brutale fait craindre une apoplexie.",
+    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques · Référentiel, item 244", "https://www.sfendocrino.org"), saisie=unique("+Rétro-orbitaire ou frontale", "Occipitale et cervicale", "Temporale pulsatile", "En casque, du vertex à la nuque")))
+C(Carte("v71-244-17", "244-01", "signes", "Extension vers le sinus caverneux", "unique", 5,
+    "Sinus caverneux envahi par un adénome : quel oculomoteur est paralysé en premier ?",
+    ["Nerf III"],
+    ["Diplopie", "Ptosis possible"],
+    "Nerf",
+    "L’atteinte visuelle chiasmatique est bien plus fréquente.",
+    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques · Référentiel, item 244", "https://www.sfendocrino.org"), saisie=unique("+Nerf III", "Nerf IV", "Nerf VI", "Nerf V1")))

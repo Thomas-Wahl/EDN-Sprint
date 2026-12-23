@@ -1053,3 +1053,17 @@ C(Carte("v71-135-05", "135-02", "seuils", "Baisse qui compte", "unique", 5,
     "Baisse",
     "Une baisse de moitié est un bon résultat dans la douleur chronique.",
     ("Collège des enseignants de la douleur (CNEUD) · Référentiel", "https://www.sfetd-douleur.org"), saisie=unique("+30 %", "3 %", "8 %", "95 %")))
+C(Carte("v71-135-06", "135-02", "seuils", "Quand traiter vite", "unique", 3,
+    "Douleur en fin de vie : à partir de quelle note agir sans attendre ?",
+    ["> 3/10"],
+    ["Échelle numérique", "Réévaluer après 30 à 60 minutes"],
+    "Note",
+    "On vise une douleur acceptable pour le patient.",
+    ("Collège des enseignants de la douleur (CNEUD) · Référentiel", "https://www.sfetd-douleur.org"), saisie=unique("+> 3/10", "> 1/10", "> 6/10", "> 8/10")))
+C(Carte("v71-135-07", "135-02", "signes", "Pas de chiffre, une phrase", "unique", 2,
+    "Comment répond un malade à l’EVS pour décrire sa douleur ?",
+    ["Il choisit un mot"],
+    ["Absente, faible, modérée, intense", "Alternative à l’EN"],
+    "Réponse",
+    "Elle convient aux patients gênés par les chiffres.",
+    ("Collège des enseignants de la douleur (CNEUD) · Référentiel", "https://www.sfetd-douleur.org"), saisie=unique("+Il choisit un mot", "Il déplace un curseur", "Il donne une note sur dix", "Il montre un visage dessiné")))

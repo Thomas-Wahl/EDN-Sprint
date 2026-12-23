@@ -1344,3 +1344,24 @@ C(Carte("v71-226-20", "226-11", "complications", "Pied qui ne sent rien", "uniqu
     "Risque",
     "Il faut inspecter la peau chaque jour.",
     ("HAS 2010 · Dispositifs de compression médicale", "https://www.has-sante.fr/jcms/c_1056657/fr/la-compression-medicale-dans-les-affections-veineuses-chroniques"), saisie=unique("+Plaie indolore", "Crampe nocturne", "Phlébite", "Prurit")))
+C(Carte("v71-226-21", "226-12", "medicaments", "Quels progestatifs après une phlébite", "unique", 5,
+    "Quelle famille de progestatifs double le risque veineux après une thrombose ?",
+    ["Macroprogestatifs"],
+    ["Acétates et norprégnanes", "Dose antigonadotrope"],
+    "Famille",
+    "Le microdosé et le DIU restent permis.",
+    ("HAS 2010 · Dispositifs de compression médicale", "https://www.has-sante.fr/jcms/c_1056657/fr/la-compression-medicale-dans-les-affections-veineuses-chroniques"), saisie=unique("+Macroprogestatifs", "Microprogestatifs", "Progestérone naturelle", "Lévonorgestrel intra-utérin")))
+C(Carte("v71-226-22", "226-12", "medicaments", "Une histoire familiale qui compte", "unique", 3,
+    "Embolie chez un parent avant 50 ans : quel type de pilule écarter ?",
+    ["Œstroprogestative"],
+    ["Premier degré", "Thrombophilie à discuter"],
+    "Type",
+    "DIU et implant restent possibles.",
+    ("HAS 2010 · Dispositifs de compression médicale", "https://www.has-sante.fr/jcms/c_1056657/fr/la-compression-medicale-dans-les-affections-veineuses-chroniques"), saisie=unique("+Œstroprogestative", "Microprogestative", "D’urgence au lévonorgestrel", "À base de désogestrel")))
+C(Carte("v71-226-23", "226-12", "medicaments", "Piqûre tous les trois mois", "unique", 4,
+    "Quel progestatif retard trimestriel augmente le risque de thrombose ?",
+    ["Médroxyprogestérone"],
+    ["Intramusculaire", "Réversibilité lente"],
+    "Molécule",
+    "L’implant ne partage pas ce risque.",
+    ("HAS 2010 · Dispositifs de compression médicale", "https://www.has-sante.fr/jcms/c_1056657/fr/la-compression-medicale-dans-les-affections-veineuses-chroniques"), saisie=unique("+Médroxyprogestérone", "Étonogestrel", "Lévonorgestrel", "Norgestimate")))

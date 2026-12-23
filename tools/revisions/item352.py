@@ -429,3 +429,17 @@ C(Carte("v71-352-02", "352-01", "signes", "Pic rapide", "unique", 2,
     "Durée",
     "Savoir que cela passe tout seul aide déjà.",
     ("American Psychiatric Association · DSM-5-TR (2022), attaque de panique et trouble panique", "https://www.psychiatry.org/psychiatrists/practice/dsm"), saisie=unique("+20 à 30 minutes", "2 à 3 jours", "6 à 8 heures", "5 à 10 secondes")))
+C(Carte("v71-352-03", "352-03", "mecanismes", "Trop souffler", "unique", 4,
+    "Doigts qui picotent en pleine attaque de panique : quel gaz varie ?",
+    ["Hypocapnie"],
+    ["Hyperventilation", "Spasme des mains"],
+    "Trouble",
+    "Respirer lentement corrige la crise.",
+    ("CNUP · Référentiel de psychiatrie et addictologie, item 352 Crise d’angoisse aiguë et attaque de panique", "https://www.asso-aesp.fr"), saisie=unique("+Hypocapnie", "Hypoxémie", "Hypercapnie", "Carboxyhémoglobine")))
+C(Carte("v71-352-04", "352-03", "biologie", "Un gaz du sang inutile mais typique", "unique", 4,
+    "Attaque de panique : quel résultat donneraient les gaz du sang ?",
+    ["Alcalose respiratoire"],
+    ["PaCO₂ basse, PaO₂ normale", "Calcium ionisé abaissé"],
+    "Résultat",
+    "Le gradient alvéolo-artériel est normal.",
+    ("CNUP · Référentiel de psychiatrie et addictologie, item 352 Crise d’angoisse aiguë et attaque de panique", "https://www.asso-aesp.fr"), saisie=unique("+Alcalose respiratoire", "Acidose respiratoire", "Acidose métabolique", "Alcalose métabolique")))

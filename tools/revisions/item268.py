@@ -925,3 +925,38 @@ C(Carte("v71-268-05", "268-02", "mecanismes", "Granulomes et vitamine D", "uniqu
     "Hormone",
     "Les corticoïdes freinent cette production.",
     ("Collège universitaire des enseignants de néphrologie · Référentiel", "https://www.cuen.fr"), saisie=unique("+Calcitriol", "Parathormone", "Calcitonine", "Aldostérone")))
+C(Carte("v71-268-06", "268-03", "mecanismes", "Le cercle vicieux", "unique", 5,
+    "Comment une diurèse excessive fait-elle grimper encore le calcium ?",
+    ["Moins d’excrétion rénale"],
+    ["Réabsorption proximale accrue", "Sérum salé d’abord"],
+    "Mécanisme",
+    "Le remplissage restaure la calciurie.",
+    ("Collège des enseignants d’endocrinologie (CEEDMM) · Référentiel", "https://www.sfendocrino.org"), saisie=unique("+Moins d’excrétion rénale", "Davantage d’absorption osseuse", "Hausse de la vitamine D", "Fuite digestive de phosphore")))
+C(Carte("v71-268-07", "268-03", "mecanismes", "Le granulome fabrique une hormone", "unique", 5,
+    "Pourquoi une sarcoïdose peut-elle élever le calcium ?",
+    ["Calcitriol produit par les granulomes"],
+    ["1α-hydroxylase macrophagique", "Soleil et vitamine D à éviter"],
+    "Mécanisme",
+    "Les corticoïdes freinent cette production.",
+    ("Collège des enseignants d’endocrinologie (CEEDMM) · Référentiel", "https://www.sfendocrino.org"), saisie=unique("+Calcitriol produit par les granulomes", "PTH sécrétée par les ganglions", "Ostéolyse par les macrophages", "PTHrp libérée par le poumon")))
+C(Carte("v71-268-08", "268-03", "mecanismes", "L’os rongé", "unique", 4,
+    "Plasmocytes malins : comment font-ils monter le calcium ?",
+    ["Ostéolyse par ostéoclastes"],
+    ["Lacunes sans réaction", "Bisphosphonates utiles"],
+    "Mécanisme",
+    "RANK-L est au centre de cette activation.",
+    ("Collège des enseignants d’endocrinologie (CEEDMM) · Référentiel", "https://www.sfendocrino.org"), saisie=unique("+Ostéolyse par ostéoclastes", "Production de vitamine D active", "Sécrétion ectopique de PTH", "Rétention rénale par thiazidique")))
+C(Carte("v71-268-09", "268-03", "etiologies", "Une tumeur qui copie la PTH", "unique", 4,
+    "PTHrp sécrétée par un carcinome épidermoïde : comment qualifier cette hypercalcémie ?",
+    ["Paranéoplasique"],
+    ["Pas forcément de métastase osseuse", "PTH freinée"],
+    "Origine",
+    "Le pronostic du cancer est alors réservé.",
+    ("Collège des enseignants d’endocrinologie (CEEDMM) · Référentiel", "https://www.sfendocrino.org"), saisie=unique("+Paranéoplasique", "Granulomateuse", "Iatrogène", "Familiale bénigne")))
+C(Carte("v71-268-10", "268-07", "etiologies", "La PTH n’y est pour rien", "unique", 3,
+    "PTH inférieure à la normale et calcium à 3,1 mmol/L : quelle cause domine ?",
+    ["Cancer"],
+    ["Métastases, myélome ou PTHrp", "Électrophorèse"],
+    "Cause",
+    "On écarte aussi vitamine D et granulomatose.",
+    ("Collège des enseignants d’endocrinologie (CEEDMM) · Référentiel", "https://www.sfendocrino.org"), saisie=unique("+Cancer", "Adénome parathyroïdien", "Insuffisance rénale chronique", "Pseudo-hypoparathyroïdie")))

@@ -1247,3 +1247,17 @@ C(Carte("v71-103-15", "103-15", "signes", "Oreille ou cerveau", "unique", 4,
     "Origine",
     "Il s’accentue quand on regarde vers la phase rapide.",
     ("Collège français d’ORL · Vertiges", "https://www.orlfrance.org"), saisie=unique("+Nystagmus vestibulaire périphérique", "Nystagmus central", "Nystagmus congénital", "Nystagmus toxique")))
+C(Carte("v71-103-16", "103-12", "imagerie", "Un diagnostic de cabinet", "unique", 2,
+    "Dix et Hallpike positif, pas de signe associé : quelle image demander ?",
+    ["Pas d’imagerie"],
+    ["Manœuvre libératoire", "Récidive possible"],
+    "Décision",
+    "Un nystagmus vertical change tout.",
+    ("Collège français d’ORL · Vertiges", "https://www.orlfrance.org"), saisie=unique("+Pas d’imagerie", "IRM des angles", "Scanner cérébral", "Scanner des rochers")))
+C(Carte("v71-103-17", "103-12", "imagerie", "Oreille éteinte et vertige", "unique", 4,
+    "Vertige et perte d’audition d’un côté : quelle image cherche un schwannome ?",
+    ["IRM des angles"],
+    ["Neurinome vestibulaire", "Injection de gadolinium"],
+    "Image",
+    "La surdité brusque se traite par corticoïdes sans attendre.",
+    ("Collège français d’ORL · Vertiges", "https://www.orlfrance.org"), saisie=unique("+IRM des angles", "IRM lombaire", "Scanner des sinus", "Échographie du cou")))

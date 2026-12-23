@@ -736,3 +736,17 @@ C(Carte("v71-260-04", "260-07", "etiologies", "Fumeur et sang", "unique", 3,
     "Cancer",
     "Une seule hématurie macroscopique suffit, même sous anticoagulant.",
     ("Collège français des urologues (CFU) · Item 260, hématurie", "https://www.urofrance.org"), saisie=unique("+Tumeur de vessie", "Tumeur du testicule", "Tumeur de la verge", "Tumeur de la surrénale")))
+C(Carte("v71-260-05", "260-01", "signes", "Rouge ou invisible", "unique", 2,
+    "Que signifie le mot hématurie ?",
+    ["Présence anormale de sang dans l’urine"],
+    ["Plus de 10 hématies par mm³", "Macroscopique ou microscopique"],
+    "Définition",
+    "La bandelette doit être confirmée par un examen direct.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Item 260, hématurie", "https://www.cuen.fr"), saisie=unique("+Présence anormale de sang dans l’urine", "Émission de pus par l’urètre", "Coloration rouge due aux aliments", "Fuite de protéines par le rein")))
+C(Carte("v71-260-06", "260-01", "etiologies", "Larmes et urines orange", "unique", 3,
+    "Quel antibiotique colore urines, larmes et lentilles en orangé ?",
+    ["Rifampicine"],
+    ["Prévenir le patient", "Bandelette négative"],
+    "Médicament",
+    "Il est aussi un puissant inducteur enzymatique.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Item 260, hématurie", "https://www.cuen.fr"), saisie=unique("+Rifampicine", "Isoniazide", "Pyrazinamide", "Éthambutol")))

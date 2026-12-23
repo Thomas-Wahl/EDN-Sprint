@@ -391,3 +391,10 @@ C(Carte("v71-041-09", "041-05", "complications", "Uretère serré sans bruit", "
     "Risque",
     "Toute endométriose profonde impose de regarder les reins.",
     ("HAS-CNGOF · Prise en charge de l’endométriose, recommandations de bonne pratique (2017)", "https://www.has-sante.fr"), saisie=unique("+Destruction rénale", "Glomérulonéphrite", "Lithiase", "Kyste simple")))
+C(Carte("v71-041-10", "041-05", "complications", "Un kyste qui dégénère", "unique", 6,
+    "Endométriome ancien qui se cancérise : quel sous-type attend-on, avec l’endométrioïde ?",
+    ["À cellules claires"],
+    ["Risque absolu faible", "Nodule mural en IRM"],
+    "Sous-type",
+    "Ce risque ne justifie pas de dépistage.",
+    ("HAS-CNGOF · Prise en charge de l’endométriose, recommandations de bonne pratique (2017)", "https://www.has-sante.fr"), saisie=unique("+À cellules claires", "Séreux de haut grade", "Mucineux intestinal", "À cellules germinales")))

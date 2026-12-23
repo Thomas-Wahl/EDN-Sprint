@@ -740,3 +740,17 @@ C(Carte("v71-237-09", "237-05", "imagerie", "Un sur deux", "unique", 3,
     "Nom",
     "L’oxymètre affiche alors la moitié de la fréquence réelle.",
     ("Collège national des enseignants de cardiologie (CNEC) · Référentiel de cardiologie, item 237", "https://www.sfcardio.fr"), saisie=unique("+Bigéminisme", "Trigéminisme", "Doublet", "Salve")))
+C(Carte("v71-237-10", "237-05", "prises-en-charge", "Des ratés sans gravité", "unique", 2,
+    "Extrasystoles ventriculaires, échographie normale : quelle attitude ?",
+    ["Rassurer"],
+    ["Moins de café, plus de sommeil", "Bêtabloquant si gêne"],
+    "Attitude",
+    "On traite si elles sont très nombreuses ou mal tolérées.",
+    ("Collège national des enseignants de cardiologie (CNEC) · Référentiel de cardiologie, item 237", "https://www.sfcardio.fr"), saisie=unique("+Rassurer", "Implanter un défibrillateur", "Prescrire de l’amiodarone", "Interdire le sport")))
+C(Carte("v71-237-11", "237-05", "biologie", "Un ion à regarder", "unique", 3,
+    "Extrasystoles sous diurétique : quel résultat du ionogramme redouter ?",
+    ["Hypokaliémie"],
+    ["Magnésium aussi", "Torsades"],
+    "Résultat",
+    "On vise plus de 4 mmol/L chez le cardiaque.",
+    ("Collège national des enseignants de cardiologie (CNEC) · Référentiel de cardiologie, item 237", "https://www.sfcardio.fr"), saisie=unique("+Hypokaliémie", "Hypernatrémie", "Hypercalcémie", "Hyperchlorémie")))

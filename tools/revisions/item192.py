@@ -617,3 +617,17 @@ C(Carte("v71-192-10", "192-10", "medicaments", "Deux temps", "unique", 4,
     "Phase",
     "On éteint d’abord la maladie, puis on empêche qu’elle reparte.",
     ("Collège de médecine interne (SNFMI) · Référentiel, maladies auto-immunes systémiques", "https://www.snfmi.org"), saisie=unique("+Entretien", "Sevrage", "Prémédication", "Consolidation chirurgicale")))
+C(Carte("v71-192-11", "192-10", "prises-en-charge", "Avant la première perfusion", "unique", 3,
+    "Rituximab prévu : que contrôler dans le carnet du patient ?",
+    ["Statut vaccinal"],
+    ["Vivants interdits ensuite", "Pneumocoque, grippe, hépatite B"],
+    "Point",
+    "Un vaccin vivant se fait au moins un mois avant.",
+    ("Collège de médecine interne (SNFMI) · Référentiel, maladies auto-immunes systémiques", "https://www.snfmi.org"), saisie=unique("+Statut vaccinal", "Groupe sanguin", "Date de naissance des enfants", "Antécédent de fracture")))
+C(Carte("v71-192-12", "192-10", "prises-en-charge", "Une fenêtre à saisir", "unique", 3,
+    "Biothérapie programmée dans deux mois : que compléter avant de commencer ?",
+    ["Vaccins"],
+    ["Vivants d’abord", "Pneumocoque et grippe"],
+    "Prévention",
+    "Sous traitement, la réponse est moins bonne.",
+    ("Collège de médecine interne (SNFMI) · Référentiel, maladies auto-immunes systémiques", "https://www.snfmi.org"), saisie=unique("+Vaccins", "Soins esthétiques", "Examens d’allergie", "Bilans sportifs")))

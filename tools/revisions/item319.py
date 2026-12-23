@@ -688,3 +688,24 @@ C(Carte("v71-319-03", "319-05", "maladies", "Granulomes sans nécrose", "unique"
     "Maladie",
     "Elle peut simuler un lymphome à l’imagerie métabolique.",
     ("Cheson et al. · Classification de Lugano, J Clin Oncol 2014", "https://doi.org/10.1200/JCO.2013.54.8800"), saisie=unique("+Sarcoïdose", "Tuberculose", "Maladie de Crohn", "Bérylliose")))
+C(Carte("v71-319-04", "319-03", "sante-publique", "Le premier des lymphomes", "unique", 3,
+    "Un lymphome agressif sur trois chez l’adulte : lequel arrive en tête ?",
+    ["Lymphome B diffus à grandes cellules"],
+    ["CD20 positif", "R-CHOP"],
+    "Type",
+    "Plus d’un patient sur deux guérit.",
+    ("OMS · Classification des hémopathies lymphoïdes, 5e édition 2022", "https://doi.org/10.1038/s41375-022-01620-2"), saisie=unique("+Lymphome B diffus à grandes cellules", "Lymphome folliculaire de bas grade", "Lymphome T périphérique sans spécificité", "Lymphome du manteau disséminé")))
+C(Carte("v71-319-05", "319-03", "signes", "Des ganglions capricieux", "unique", 4,
+    "Quelle évolution spontanée des ganglions fait penser à un lymphome folliculaire ?",
+    ["Ils grossissent et régressent"],
+    ["Évolution sur des années", "Transformation possible"],
+    "Évolution",
+    "Une croissance brutale fait craindre une transformation.",
+    ("OMS · Classification des hémopathies lymphoïdes, 5e édition 2022", "https://doi.org/10.1038/s41375-022-01620-2"), saisie=unique("+Ils grossissent et régressent", "Ils doublent chaque semaine", "Ils suppurent puis cicatrisent", "Ils durcissent et se fixent")))
+C(Carte("v71-319-06", "319-03", "biologie", "BCL2 au mauvais endroit", "unique", 5,
+    "BCL2 surexprimé par réarrangement : quelle anomalie chromosomique le cause ?",
+    ["t(14;18)"],
+    ["Lymphome folliculaire", "Blocage de l’apoptose"],
+    "Anomalie",
+    "Elle ne suffit pas à elle seule à créer le lymphome.",
+    ("OMS · Classification des hémopathies lymphoïdes, 5e édition 2022", "https://doi.org/10.1038/s41375-022-01620-2"), saisie=unique("+t(14;18)", "t(8;14)", "t(9;22)", "t(11;14)")))

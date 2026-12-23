@@ -1061,3 +1061,17 @@ C(Carte("v71-355-16", "355-15", "etiologies", "Sang avalé", "unique", 4,
     "Origine",
     "Soigner le mamelon règle le problème.",
     ("Collège national des pédiatres universitaires · Référentiel de pédiatrie", "https://www.cnpu.fr"), saisie=unique("+Crevasse du sein", "Ulcère gastrique", "Varices œsophagiennes", "Hémophilie")))
+C(Carte("v71-355-17", "355-13", "medicaments", "Cœur contre estomac", "unique", 5,
+    "Ulcère hémorragique d’un coronarien traité : que faire de l’aspirine ?",
+    ["Précoce, avec IPP"],
+    ["Risque d’infarctus à l’arrêt", "Avis du cardiologue"],
+    "Reprise",
+    "En prévention primaire, on l’arrête.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 355", "https://www.snfge.org/content/referentiel-cdu-hge"), saisie=unique("+Précoce, avec IPP", "Tardive, après trois mois", "Définitivement arrêtée", "Remplacée par un AINS")))
+C(Carte("v71-355-18", "355-13", "medicaments", "Le compte des jours sans aspirine", "unique", 5,
+    "Endoscopie faite, saignement contrôlé : sous combien de jours redonner l’aspirine secondaire ?",
+    ["Dans les 3 jours"],
+    ["IPP au long cours", "Mortalité augmentée si arrêt long"],
+    "Délai",
+    "Chercher et traiter Helicobacter pylori.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 355", "https://www.snfge.org/content/referentiel-cdu-hge"), saisie=unique("+Dans les 3 jours", "Après 15 jours", "Après 6 semaines", "Après 6 mois")))

@@ -2786,3 +2786,17 @@ C(Carte("v71-066-39", "066-25", "maladies", "Inquiet de tout", "unique", 2,
     "Trouble",
     "Le patient consulte souvent pour fatigue ou maux de tête.",
     ("HAS · Épisode dépressif caractérisé de l’adulte", "https://www.has-sante.fr/jcms/c_1739917/fr/depression-de-l-adulte-reperage-et-prise-en-charge-initiale"), saisie=unique("+Trouble anxieux généralisé", "Trouble panique", "Agoraphobie", "Trouble de stress post-traumatique")))
+C(Carte("v71-066-40", "066-26", "etiologies", "Avant de parler de panique", "unique", 3,
+    "Palpitations, tremblements, amaigrissement, anxiété : quelle endocrinopathie écarter ?",
+    ["Hyperthyroïdie"],
+    ["TSH", "Thermophobie"],
+    "Maladie",
+    "Le phéochromocytome est plus rare.",
+    ("HAS · Épisode dépressif caractérisé de l’adulte", "https://www.has-sante.fr/jcms/c_1739917/fr/depression-de-l-adulte-reperage-et-prise-en-charge-initiale"), saisie=unique("+Hyperthyroïdie", "Insuffisance surrénale", "Hypothyroïdie", "Acromégalie")))
+C(Carte("v71-066-41", "066-26", "etiologies", "Boîte vide depuis deux jours", "unique", 3,
+    "Quelle famille de médicaments, arrêtée d’un coup, provoque anxiété et tremblements ?",
+    ["Benzodiazépines"],
+    ["Convulsions possibles", "Décroissance progressive"],
+    "Famille",
+    "Plus la demi-vie est courte, plus le sevrage est précoce.",
+    ("HAS · Épisode dépressif caractérisé de l’adulte", "https://www.has-sante.fr/jcms/c_1739917/fr/depression-de-l-adulte-reperage-et-prise-en-charge-initiale"), saisie=unique("+Benzodiazépines", "Inhibiteurs de la pompe", "Statines", "Inhibiteurs calciques")))

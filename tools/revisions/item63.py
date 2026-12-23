@@ -1131,3 +1131,31 @@ C(Carte("v71-063-08", "063-18", "prises-en-charge", "Entraîner la mémoire", "u
     "Soin",
     "Son effet est plus grand s’il est couplé à une réinsertion.",
     ("HAS · Réhabilitation psychosociale et parcours (2023)", "https://www.has-sante.fr"), saisie=unique("+Remédiation cognitive", "Psychanalyse", "Hypnose", "Relaxation")))
+C(Carte("v71-063-09", "063-18", "prises-en-charge", "Voix atténuées mais présentes", "unique", 4,
+    "Psychose stabilisée : sur quoi agissent les thérapies cognitivo-comportementales ?",
+    ["Symptômes résiduels"],
+    ["En complément des antipsychotiques", "Distance avec les voix"],
+    "Cible",
+    "Elles ne remplacent pas le traitement médicamenteux.",
+    ("HAS · Réhabilitation psychosociale et parcours (2023)", "https://www.has-sante.fr"), saisie=unique("+Symptômes résiduels", "Troubles métaboliques", "Dyskinésies tardives", "Apragmatisme de la phase aiguë")))
+C(Carte("v71-063-10", "063-18", "prises-en-charge", "Exercices de mémoire et d’attention", "unique", 4,
+    "Quand débuter les exercices de remédiation chez un patient schizophrène ?",
+    ["Phase stable"],
+    ["Attention, mémoire", "Projet de travail"],
+    "Moment",
+    "Un bilan neuropsychologique la précède.",
+    ("HAS · Réhabilitation psychosociale et parcours (2023)", "https://www.has-sante.fr"), saisie=unique("+Phase stable", "Phase aiguë", "Phase prodromique", "Phase de sevrage")))
+C(Carte("v71-063-11", "063-18", "prises-en-charge", "Bobine sur la région temporale", "unique", 5,
+    "Voix persistantes malgré la clozapine : quel traitement physique non convulsif ?",
+    ["Stimulation magnétique transcrânienne"],
+    ["Cortex temporopariétal gauche", "Sans anesthésie"],
+    "Technique",
+    "L’électroconvulsivothérapie reste une option des formes résistantes.",
+    ("HAS · Réhabilitation psychosociale et parcours (2023)", "https://www.has-sante.fr"), saisie=unique("+Stimulation magnétique transcrânienne", "Luminothérapie matinale quotidienne", "Stimulation du nerf vague", "Privation partielle de sommeil")))
+C(Carte("v71-063-12", "063-18", "sante-publique", "L’expérience comme compétence", "unique", 3,
+    "Quel parcours définit un pair-aidant dans une équipe de soins psychiques ?",
+    ["Un patient rétabli"],
+    ["Formation dédiée", "Redonne espoir"],
+    "Statut",
+    "Il ne remplace pas les soignants.",
+    ("HAS · Réhabilitation psychosociale et parcours (2023)", "https://www.has-sante.fr"), saisie=unique("+Un patient rétabli", "Un infirmier spécialisé", "Un proche de malade", "Un éducateur diplômé")))

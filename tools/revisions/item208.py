@@ -635,3 +635,10 @@ C(Carte("v71-208-09", "208-10", "mecanismes", "Perfusé mais non ventilé", "uni
     "Mécanisme",
     "La PEP rouvre des alvéoles et le réduit.",
     ("Collège des enseignants de pneumologie (CEP) · Référentiel de pneumologie, item 208 Insuffisance respiratoire chronique", "https://cep.splf.fr"), saisie=unique("+Shunt vrai", "Hypoventilation", "Espace mort", "Trouble de diffusion")))
+C(Carte("v71-208-10", "208-04", "signes", "Au foyer pulmonaire", "unique", 3,
+    "Quel bruit du cœur devient éclatant quand la pression pulmonaire monte ?",
+    ["Le deuxième"],
+    ["Foyer pulmonaire", "Souffle d’insuffisance tricuspide"],
+    "Bruit",
+    "Son dédoublement peut aussi se voir.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel de pneumologie, item 208 Insuffisance respiratoire chronique", "https://cep.splf.fr"), saisie=unique("+Le deuxième", "Le premier", "Le troisième", "Le quatrième")))

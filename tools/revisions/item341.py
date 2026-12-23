@@ -847,3 +847,31 @@ C(Carte("v71-341-14", "341-09", "prises-en-charge", "Ventricules bloqués", "uni
     "Geste",
     "L’état peut s’améliorer en quelques heures.",
     ("SFAR, SFNR, ANARLF · Prise en charge de l’hémorragie sous-arachnoïdienne anévrysmale grave, Anaesth Crit Care Pain Med 2023", "https://sfar.org"), saisie=unique("+Dérivation ventriculaire externe", "Ponction lombaire répétée", "Craniectomie", "Trou de trépan pariétal")))
+C(Carte("v71-341-15", "341-10", "medicaments", "Comprimés pendant trois semaines", "unique", 4,
+    "Pourquoi donner de la nimodipine après une rupture d’anévrisme ?",
+    ["Prévenir l’ischémie liée au vasospasme"],
+    ["Voie orale de préférence", "21 jours"],
+    "Objectif",
+    "Elle améliore le pronostic fonctionnel sans agir sur l’HTA.",
+    ("SFAR, SFNR, ANARLF · Prise en charge de l’hémorragie sous-arachnoïdienne anévrysmale grave, Anaesth Crit Care Pain Med 2023", "https://sfar.org"), saisie=unique("+Prévenir l’ischémie liée au vasospasme", "Éviter le resaignement précoce", "Traiter une hydrocéphalie débutante", "Prévenir les crises d’épilepsie")))
+C(Carte("v71-341-16", "341-10", "prises-en-charge", "Fermer avant que ça ressaigne", "unique", 4,
+    "HSA : sous quel délai l’embolisation ou le clip doit-il avoir lieu ?",
+    ["24 à 72 heures"],
+    ["Risque de resaignement maximal au début", "Avant la phase de vasospasme"],
+    "Délai",
+    "La décision est prise avec neurochirurgien et neuroradiologue.",
+    ("SFAR, SFNR, ANARLF · Prise en charge de l’hémorragie sous-arachnoïdienne anévrysmale grave, Anaesth Crit Care Pain Med 2023", "https://sfar.org"), saisie=unique("+24 à 72 heures", "6 à 8 jours", "10 à 15 jours", "3 à 4 semaines")))
+C(Carte("v71-341-17", "341-10", "biologie", "Ionogramme quotidien", "unique", 4,
+    "Quelle anomalie du ionogramme guette-t-on après une rupture d’anévrisme ?",
+    ["Hyponatrémie"],
+    ["Perte rénale de sel ou SIADH", "Aggrave l’œdème cérébral"],
+    "Ion",
+    "On évite la restriction hydrique, qui favorise l’ischémie.",
+    ("SFAR, SFNR, ANARLF · Prise en charge de l’hémorragie sous-arachnoïdienne anévrysmale grave, Anaesth Crit Care Pain Med 2023", "https://sfar.org"), saisie=unique("+Hyponatrémie", "Hypernatrémie", "Hyperkaliémie", "Hypercalcémie")))
+C(Carte("v71-341-18", "341-10", "medicaments", "Céphalée à soulager sans risque", "unique", 3,
+    "Quel comprimé contre le mal de tête est proscrit en cas d’HSA ?",
+    ["Aspirine"],
+    ["Effet sur les plaquettes", "Sac non sécurisé"],
+    "Produit",
+    "On soulage avec du paracétamol, puis un opioïde si besoin.",
+    ("SFAR, SFNR, ANARLF · Prise en charge de l’hémorragie sous-arachnoïdienne anévrysmale grave, Anaesth Crit Care Pain Med 2023", "https://sfar.org"), saisie=unique("+Aspirine", "Paracétamol", "Tramadol", "Morphine")))

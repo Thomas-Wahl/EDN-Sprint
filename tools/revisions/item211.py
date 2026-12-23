@@ -787,3 +787,17 @@ C(Carte("v71-211-17", "211-10", "biologie", "Électrophorèse", "unique", 6,
     "Anomalie",
     "L’activité cutanée faible à la tuberculine complète le tableau.",
     ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 211, sarcoïdose", "https://cep.splf.fr"), saisie=unique("+Hypergammaglobulinémie polyclonale", "Pic monoclonal", "Hypogammaglobulinémie", "Hypoalbuminémie profonde")))
+C(Carte("v71-211-18", "211-05", "imagerie", "D’un seul côté", "unique", 4,
+    "Quel aspect des ganglions du médiastin remet en cause une sarcoïdose ?",
+    ["Adénopathie unilatérale compressive"],
+    ["Lymphome ou tuberculose à éliminer", "Biopsie"],
+    "Aspect",
+    "Les formes typiques ne compriment pas.",
+    ("HAS · PNDS sarcoïdose, 2019", "https://www.has-sante.fr"), saisie=unique("+Adénopathie unilatérale compressive", "Adénopathies hilaires bilatérales symétriques", "Calcifications en coquille d’œuf", "Ganglions médiastinaux non compressifs")))
+C(Carte("v71-211-19", "211-05", "complications", "Syncope et granulomes", "unique", 5,
+    "Quel organe touché par la sarcoïdose expose à la mort subite ?",
+    ["Cardiaque"],
+    ["BAV du sujet jeune", "IRM et TEP"],
+    "Atteinte",
+    "Un ECG est fait chez tout patient au diagnostic.",
+    ("HAS · PNDS sarcoïdose, 2019", "https://www.has-sante.fr"), saisie=unique("+Cardiaque", "Cutanée", "Hépatique", "Ganglionnaire")))

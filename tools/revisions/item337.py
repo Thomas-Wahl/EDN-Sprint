@@ -2363,3 +2363,31 @@ C(Carte("v71-337-35", "337-20", "prises-en-charge", "Retirer ses vêtements", "u
     "Bénéfice",
     "Le geste se fait en quelques minutes.",
     ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+Environ 80 % du toxique retiré", "Baisse de la fièvre", "Antidote mieux absorbé", "Environ 5 % du toxique retiré")))
+C(Carte("v71-337-36", "337-04", "prises-en-charge", "Fièvre, tremblements, sueurs sous antidépresseur", "unique", 4,
+    "Excès de sérotonine : par quoi commence la prise en charge ?",
+    ["Arrêt des médicaments en cause"],
+    ["ISRS plus tramadol", "Benzodiazépine ensuite"],
+    "Première mesure",
+    "La cyproheptadine se discute dans les formes marquées.",
+    ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+Arrêt des médicaments en cause", "Lavage gastrique au charbon", "Injection intraveineuse de flumazénil", "Dialyse en urgence")))
+C(Carte("v71-337-37", "337-04", "seuils", "Réveiller à moitié seulement", "unique", 5,
+    "Naloxone titrée : quelle quantité IV injecter d’emblée ?",
+    ["0,04 à 0,4 mg"],
+    ["But : respirer, pas se réveiller", "Demi-vie courte"],
+    "Dose",
+    "Une dose forte provoque un sevrage brutal.",
+    ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+0,04 à 0,4 mg", "1 à 2 mg", "4 à 5 mg", "10 à 20 mg")))
+C(Carte("v71-337-38", "337-04", "signes", "Omelette de champignons", "unique", 4,
+    "Intoxication phalloïdienne : après quel temps de latence vomit-on ?",
+    ["Plus de 6 heures"],
+    ["Incubation longue : pronostic hépatique", "Centre antipoison"],
+    "Latence",
+    "Des signes précoces n’excluent pas un mélange de champignons.",
+    ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+Plus de 6 heures", "Moins de 30 minutes", "Une à deux heures", "Plus de trois jours")))
+C(Carte("v71-337-39", "337-04", "medicaments", "L’antidote qui ne dure pas", "unique", 4,
+    "Quelle modalité d’injection de naloxone évite un sevrage brutal ?",
+    ["Petites doses titrées"],
+    ["Fréquence respiratoire > 12", "Relais en perfusion"],
+    "Modalité",
+    "Sa demi-vie est plus courte que celle des morphiniques.",
+    ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+Petites doses titrées", "Bolus unique de 2 mg", "Perfusion continue d’emblée", "Voie orale fractionnée")))

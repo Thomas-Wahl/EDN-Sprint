@@ -974,3 +974,17 @@ C(Carte("v71-159-06", "159-16", "prises-en-charge", "Masque du malade", "unique"
     "Masque",
     "Il retient les gouttelettes à la source.",
     ("HCSP · Enquête autour d’un cas de tuberculose, recommandations pratiques, 2013", "https://www.hcsp.fr"), saisie=unique("+Masque chirurgical", "Masque FFP2", "Masque à oxygène", "Aucun")))
+C(Carte("v71-159-07", "159-10", "imagerie", "Les sommets troués", "unique", 3,
+    "Infiltrats et cavités des lobes supérieurs : quel diagnostic évoquer en premier ?",
+    ["Tuberculose pulmonaire"],
+    ["Isolement", "BK crachats trois jours"],
+    "Diagnostic",
+    "On isole dès la suspicion.",
+    ("CMIT · ECN.Pilly, Maladies infectieuses et tropicales, item 159", "https://www.infectiologie.com"), saisie=unique("+Tuberculose pulmonaire", "Pneumonie à pneumocoque", "Œdème cardiogénique", "Embolie septique")))
+C(Carte("v71-159-08", "159-10", "imagerie", "Un trou dans le sommet", "unique", 3,
+    "Nécrose évacuée par une bronche au sommet : quel nom porte cette lésion ?",
+    ["Caverne"],
+    ["Riche en bacilles", "Contagiosité forte"],
+    "Nom",
+    "Elle peut persister après guérison.",
+    ("CMIT · ECN.Pilly, Maladies infectieuses et tropicales, item 159", "https://www.infectiologie.com"), saisie=unique("+Caverne", "Bulle d’emphysème", "Granulome calcifié", "Bronchocèle")))

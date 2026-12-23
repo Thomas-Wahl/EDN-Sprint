@@ -662,3 +662,24 @@ C(Carte("v71-205-09", "205-04", "prises-en-charge", "Grelot qui saigne", "unique
     "Traitement",
     "La lobectomie supprime la cavité et le champignon.",
     ("SPLF · Prise en charge des hémoptysies, recommandations et revue Rev Mal Respir", "https://splf.fr"), saisie=unique("+Chirurgie d’exérèse", "Radiothérapie", "Corticothérapie", "Antibiothérapie")))
+C(Carte("v71-205-10", "205-06", "imagerie", "Trouver le saignement", "unique", 3,
+    "Crachats sanglants d’un patient stable : quel scanner localise la source ?",
+    ["Angioscanner thoracique"],
+    ["Artères bronchiques visibles", "Avant l’embolisation"],
+    "Examen",
+    "Il guide le radiologue interventionnel.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 205, hémoptysie", "https://cep.splf.fr"), saisie=unique("+Angioscanner thoracique", "Scanner sans injection", "TEP-scanner corps entier", "Scanner haute résolution expiratoire")))
+C(Carte("v71-205-11", "205-06", "imagerie", "Des plages denses trompeuses", "unique", 5,
+    "Hémoptysie : que contiennent les alvéoles opaques loin du saignement ?",
+    ["Sang inhalé"],
+    ["Localisation trompeuse", "Régression en quelques jours"],
+    "Contenu",
+    "Elles ne désignent pas forcément le côté qui saigne.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 205, hémoptysie", "https://cep.splf.fr"), saisie=unique("+Sang inhalé", "Pus épais", "Liquide de transsudat", "Cellules tumorales")))
+C(Carte("v71-205-12", "205-06", "imagerie", "Une boule dans une cavité", "unique", 4,
+    "Ancienne caverne tuberculeuse et hémoptysie : quelle masse mobile y loge ?",
+    ["Truffe aspergillaire"],
+    ["Croissant gazeux", "Change avec la position"],
+    "Masse",
+    "L’embolisation est souvent un traitement d’attente.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 205, hémoptysie", "https://cep.splf.fr"), saisie=unique("+Truffe aspergillaire", "Kyste hydatique", "Caillot calcifié", "Métastase nécrosée")))

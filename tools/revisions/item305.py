@@ -397,3 +397,17 @@ C(Carte("v71-305-03", "305-02", "maladies", "Barrett", "unique", 4,
     "Cancer",
     "Le carcinome épidermoïde dépend surtout du tabac et de l’alcool.",
     ("TNCD · Thésaurus national de cancérologie digestive, cancer de l’œsophage", "https://www.snfge.org/tncd"), saisie=unique("+Adénocarcinome de l’œsophage", "Carcinome épidermoïde", "Lymphome du MALT", "Tumeur stromale")))
+C(Carte("v71-305-04", "305-06", "imagerie", "Ça ne passe plus", "unique", 2,
+    "Gêne à avaler récente chez un alcoolotabagique : quelle exploration en premier ?",
+    ["Endoscopie œsogastroduodénale"],
+    ["Biopsies", "Avant la manométrie"],
+    "Exploration",
+    "Elle doit avoir lieu sans traitement d’épreuve.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 305 Tumeurs de l’œsophage", "https://www.snfge.org"), saisie=unique("+Endoscopie œsogastroduodénale", "Manométrie de l’œsophage", "Transit baryté du grêle", "pHmétrie de 24 heures")))
+C(Carte("v71-305-05", "305-06", "signes", "La viande avant la soupe", "unique", 2,
+    "Sténose tumorale de l’œsophage : quels aliments bloquent en premier ?",
+    ["Solides"],
+    ["Progression ensuite vers la soupe", "Amaigrissement"],
+    "Texture",
+    "Un trouble moteur gêne d’emblée liquides et solides.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 305 Tumeurs de l’œsophage", "https://www.snfge.org"), saisie=unique("+Solides", "Liquides", "Mixés", "Gazeux")))

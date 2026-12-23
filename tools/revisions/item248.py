@@ -362,3 +362,31 @@ C(Carte("v71-248-06", "248-02", "methodologie", "Prescription d’activité", "u
     "Rubrique",
     "Une ordonnance précise ces quatre points : par exemple, marche modérée, 30 minutes, cinq jours par semaine.",
     ("OMS · Lignes directrices sur l’activité physique et la sédentarité (2020)", "https://www.who.int"), saisie=unique("+Type", "Tarif", "Terrain", "Traumatisme")))
+C(Carte("v71-248-07", "248-02", "signes", "L’unité de base de l’effort", "unique", 3,
+    "3,5 mL d’O₂ par kg et par minute : quelle situation pour l’organisme ?",
+    ["Repos assis"],
+    ["Équivalent métabolique", "1 kcal/kg/h environ"],
+    "Situation",
+    "Marcher vite coûte quatre à cinq fois plus.",
+    ("OMS · Lignes directrices sur l’activité physique et la sédentarité (2020)", "https://www.who.int"), saisie=unique("+Repos assis", "Marche lente", "Sommeil profond", "Station debout active")))
+C(Carte("v71-248-08", "248-02", "signes", "Le test de la conversation", "unique", 2,
+    "Effort modéré : quel test simple utilise la voix ?",
+    ["Parler"],
+    ["Essoufflement léger", "3 à 6 MET"],
+    "Capacité",
+    "À intensité élevée, on ne dit que quelques mots.",
+    ("OMS · Lignes directrices sur l’activité physique et la sédentarité (2020)", "https://www.who.int"), saisie=unique("+Parler", "Chanter à pleine voix", "Siffler longtemps", "Rester en apnée")))
+C(Carte("v71-248-09", "248-02", "prises-en-charge", "Éviter la prochaine chute", "unique", 3,
+    "Quelle capacité entraînent la gymnastique douce chinoise et le yoga chez l’aîné ?",
+    ["Équilibre"],
+    ["Deux à trois fois par semaine", "Prévention des chutes"],
+    "Qualité",
+    "Elle s’ajoute à l’endurance et au renforcement.",
+    ("OMS · Lignes directrices sur l’activité physique et la sédentarité (2020)", "https://www.who.int"), saisie=unique("+Équilibre", "Force maximale", "Vitesse", "Puissance explosive")))
+C(Carte("v71-248-10", "248-02", "prises-en-charge", "Une ordonnance en quatre lettres", "unique", 3,
+    "Marche, natation ou vélo : quelle lettre de FITT cela précise-t-il ?",
+    ["Type"],
+    ["Quatre rubriques", "Prescription d’activité physique"],
+    "Rubrique",
+    "On y ajoute parfois volume et progression.",
+    ("OMS · Lignes directrices sur l’activité physique et la sédentarité (2020)", "https://www.who.int"), saisie=unique("+Type", "Temps", "Tension", "Technique")))

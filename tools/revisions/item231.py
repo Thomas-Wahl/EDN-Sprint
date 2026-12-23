@@ -1551,3 +1551,10 @@ C(Carte("v71-231-12", "231-20", "maladies", "Coronaire bouchée", "unique", 2,
     "Maladie",
     "Elle déclenche la plupart des morts subites de l’adulte.",
     ("ESC 2022 · Arythmies ventriculaires et mort subite", "https://doi.org/10.1093/eurheartj/ehac262"), saisie=unique("+Infarctus", "Myocardite", "Péricardite", "Amylose")))
+C(Carte("v71-231-13", "231-24", "etiologies", "Un tracé partout pareil", "unique", 3,
+    "Quelle maladie élève le segment ST dans presque toutes les dérivations ?",
+    ["Péricardite aiguë"],
+    ["Sous-décalage du PQ", "Pas d’onde Q"],
+    "Diagnostic",
+    "Les stades de Holzmann décrivent l’évolution.",
+    ("ESC 2015 · Maladies du péricarde", "https://doi.org/10.1093/eurheartj/ehv318"), saisie=unique("+Péricardite aiguë", "Infarctus antérieur", "Embolie pulmonaire", "Hypertrophie ventriculaire gauche")))

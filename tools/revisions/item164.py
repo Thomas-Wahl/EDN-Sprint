@@ -762,3 +762,10 @@ C(Carte("v71-164-06", "164-01", "germes", "Voile du palais vésiculeux", "unique
     "Virus",
     "Il cause aussi le syndrome pieds-mains-bouche.",
     ("Société française de pédiatrie · Référentiel de pédiatrie, item 164", "https://www.sfpediatrie.com"), saisie=unique("+Coxsackie", "Parvovirus", "Rotavirus", "Papillomavirus")))
+C(Carte("v71-164-07", "164-10", "signes", "Un nourrisson fébrile sans tableau net", "unique", 5,
+    "Fièvre de sept jours, peu de signes : à quel âge craindre un Kawasaki incomplet ?",
+    ["Avant 6 mois"],
+    ["Anévrismes plus fréquents", "Échographie cardiaque large"],
+    "Âge",
+    "La CRP et les plaquettes aident au diagnostic.",
+    ("AHA · Diagnosis, treatment and long-term management of Kawasaki disease, Circulation 2017", "https://doi.org/10.1161/CIR.0000000000000484"), saisie=unique("+Avant 6 mois", "Entre 5 et 8 ans", "Entre 9 et 12 ans", "Après 15 ans")))

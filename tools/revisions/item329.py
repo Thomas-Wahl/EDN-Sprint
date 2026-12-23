@@ -1286,3 +1286,17 @@ C(Carte("v71-329-04", "329-03", "medicaments", "Rayons sur la poche", "unique", 
     "Réaction",
     "L’irradiation élève le potassium de la poche.",
     ("Établissement français du sang", "https://www.efs.sante.fr"), saisie=unique("+Greffon contre l’hôte", "Hémolyse ABO", "Surcharge en fer", "Hypocalcémie")))
+C(Carte("v71-329-05", "329-07", "prises-en-charge", "Équilibrer les poches", "unique", 5,
+    "Transfusion massive : combien de plasma pour combien de concentrés de globules rouges ?",
+    ["1/1 à 1/2"],
+    ["Plaquettes et fibrinogène associés", "Protocole local"],
+    "Proportion",
+    "Le calcium ionisé doit être surveillé.",
+    ("HAS · Transfusion de globules rouges homologues (2014)", "https://www.has-sante.fr"), saisie=unique("+1/1 à 1/2", "1/5 à 1/6", "1/8 à 1/10", "3/1 à 4/1")))
+C(Carte("v71-329-06", "329-07", "medicaments", "Neutraliser sans attendre le scanner suivant", "unique", 3,
+    "Hémorragie cérébrale sous warfarine : quelle association corrige l’INR en minutes ?",
+    ["CCP et vitamine K"],
+    ["25 UI/kg environ", "INR contrôlé à 30 minutes"],
+    "Association",
+    "La vitamine seule agit en plusieurs heures.",
+    ("HAS · Transfusion de globules rouges homologues (2014)", "https://www.has-sante.fr"), saisie=unique("+CCP et vitamine K", "Plasma et aspirine", "Protamine et héparine", "Idarucizumab et fer")))

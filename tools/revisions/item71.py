@@ -1668,3 +1668,10 @@ C(Carte("v71-071-09", "071-17", "scores", "Critère de fréquence", "unique", 6,
     "Fréquence",
     "Sans vomissement ni compensation : hyperphagie boulimique.",
     ("HAS · Boulimie et hyperphagie boulimique (2019)", "https://www.has-sante.fr"), saisie=unique("+1 par semaine", "1 par mois", "20 par semaine", "2 par an")))
+C(Carte("v71-071-10", "071-17", "signes", "Rien ne se voit", "unique", 3,
+    "Pourquoi l’entourage ignore-t-il si souvent une boulimie ?",
+    ["Poids habituellement normal"],
+    ["Honte", "Vomissements cachés"],
+    "Raison",
+    "Le signe de Russell ou des caries peuvent alerter.",
+    ("HAS · Boulimie et hyperphagie boulimique (2019)", "https://www.has-sante.fr"), saisie=unique("+Poids habituellement normal", "Maigreur toujours extrême", "Obésité souvent massive", "Règles toujours absentes")))

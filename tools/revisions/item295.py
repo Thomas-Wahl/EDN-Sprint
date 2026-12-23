@@ -599,3 +599,24 @@ C(Carte("v71-295-02", "295-03", "prises-en-charge", "Fin du traitement", "unique
     "Document",
     "Il décrit le suivi alterné, les séquelles à surveiller et les ressources sociales.",
     ("INCa · Dispositif d’annonce, programme personnalisé de soins et soins de support (Plans cancer, instruction DGOS 2017)", "https://www.e-cancer.fr"), saisie=unique("+PPAC", "PPS", "PAI", "PMSI")))
+C(Carte("v71-295-03", "295-05", "prises-en-charge", "Dos douloureux et jambes faibles", "unique", 4,
+    "Moelle comprimée par une métastase : quel médicament injecter avant même l’IRM ?",
+    ["Corticothérapie à forte dose"],
+    ["Avant l’avis chirurgical", "Réduit l’œdème"],
+    "Médicament",
+    "On discute ensuite chirurgie ou radiothérapie en urgence.",
+    ("AFSOS · Référentiels interrégionaux en soins oncologiques de support", "https://www.afsos.org"), saisie=unique("+Corticothérapie à forte dose", "Anticoagulation à dose curative", "Morphine à dose croissante", "Immunoglobulines polyvalentes intraveineuses")))
+C(Carte("v71-295-04", "295-05", "prises-en-charge", "Calcium très élevé", "unique", 4,
+    "Hypercalcémie maligne sévère : quelle séquence de perfusions ?",
+    ["Hydratation puis bisphosphonate"],
+    ["Sérum salé d’abord", "ECG de surveillance"],
+    "Séquence",
+    "Le second produit agit en deux à quatre jours.",
+    ("AFSOS · Référentiels interrégionaux en soins oncologiques de support", "https://www.afsos.org"), saisie=unique("+Hydratation puis bisphosphonate", "Furosémide puis restriction hydrique", "Calcitonine puis vitamine D", "Thiazidique puis chimiothérapie")))
+C(Carte("v71-295-05", "295-05", "complications", "Remarchera-t-il ?", "unique", 4,
+    "Moelle comprimée par un cancer : qu’est-ce qui prédit la reprise de la marche ?",
+    ["État neurologique au traitement"],
+    ["Un patient encore debout le reste souvent", "D’où l’urgence"],
+    "Pronostic",
+    "Un déficit complet depuis 48 heures récupère rarement.",
+    ("AFSOS · Référentiels interrégionaux en soins oncologiques de support", "https://www.afsos.org"), saisie=unique("+État neurologique au traitement", "Type histologique de la tumeur", "Nombre de vertèbres atteintes", "Âge du patient au diagnostic")))

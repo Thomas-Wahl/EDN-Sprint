@@ -1586,3 +1586,24 @@ C(Carte("v71-342-21", "342-04", "medicaments", "Lever sous alpha-bloquant", "uni
     "Malaise",
     "Le sang reste dans les jambes au passage debout.",
     ("ESC 2018 · Syncope", "https://doi.org/10.1093/eurheartj/ehy037"), saisie=unique("+Hypotension orthostatique", "Hypoglycémie", "Crise d’épilepsie", "Vertige positionnel")))
+C(Carte("v71-342-22", "342-14", "prises-en-charge", "Le bras reste mort", "unique", 3,
+    "Malaise puis hémiplégie qui dure : quel spécialiste appeler sans délai ?",
+    ["Neurologique"],
+    ["Alerte AVC", "Imagerie immédiate"],
+    "Avis",
+    "Le déficit post-critique régresse, mais reste un diagnostic d’élimination.",
+    ("ESC 2018 · Syncope", "https://doi.org/10.1093/eurheartj/ehy037"), saisie=unique("+Neurologique", "Cardiologique", "Psychiatrique", "Endocrinologique")))
+C(Carte("v71-342-23", "342-14", "signes", "Pas même debout", "unique", 4,
+    "Dans quelle posture une syncope évoque-t-elle le plus un trouble du rythme ?",
+    ["Allongé"],
+    ["Sans prodrome", "Traumatisme possible"],
+    "Posture",
+    "La syncope vagale survient surtout debout.",
+    ("ESC 2018 · Syncope", "https://doi.org/10.1093/eurheartj/ehy037"), saisie=unique("+Allongé", "Debout immobile", "Penché en avant", "Accroupi")))
+C(Carte("v71-342-24", "342-14", "etiologies", "Lit et malaise", "unique", 4,
+    "Quel contexte postural oriente une syncope vers une arythmie ?",
+    ["Position allongée"],
+    ["Effort également suspect", "Monitorage"],
+    "Contexte",
+    "Le lever brutal évoque l’hypotension orthostatique.",
+    ("ESC 2018 · Syncope", "https://doi.org/10.1093/eurheartj/ehy037"), saisie=unique("+Position allongée", "Lever brutal du lit", "Station debout prolongée", "Rotation de la tête")))
