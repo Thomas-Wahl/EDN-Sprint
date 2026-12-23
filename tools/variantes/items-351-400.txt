@@ -101,6 +101,7 @@
 = Examens devant un premier épisode d’agitation délirante ? ⇒ Glycémie ; Recherche de toxiques ; ECG ; βhCG chez la femme
 ~ Première agitation délirante : que demander au laboratoire et au lit ?
 ~ Délire inaugural d’une jeune femme : quels examens ?
+~ Bouffée délirante avec agitation : quel bilan paraclinique initial ?
 
 @ r61-agit-f3-cause1
 = Agitation aiguë : causes organiques à rechercher d’abord ? ⇒ Hypoglycémie ; Rétention urinaire ; Sevrage alcoolique
@@ -176,12 +177,14 @@ x Le délire est bien organisé ⇄ Le délire est mal organisé
 ~ Agitation qui fluctue sans cause : quel tracé demander ?
 ~ Confusion prolongée : quel examen cherche des crises invisibles ?
 - Doppler transcrânien / Fond d’œil
+~ Confusion agitée sans explication biologique ni scanner anormal : quel examen neurophysiologique ?
 
 @ r61-agit-s3-po1
 = Patient agité, sédation nécessaire : voie d’administration à proposer d’abord ? ⇒ Voie orale
 ~ Calmer un patient agité qui accepte un médicament : par quelle voie ?
 ~ Sédation d’une agitation : que proposer en premier ?
 - Voie sous-cutanée / Masque de gaz
+~ Agitation, patient coopérant : comment administrer le sédatif ?
 
 @ r61-agit-s3-spdt1
 = Soins psychiatriques à la demande d’un tiers : conditions requises ? ⇒ Consentement impossible du fait des troubles ; Soins immédiats avec surveillance constante
@@ -663,6 +666,7 @@ x Le délire est bien organisé ⇄ Le délire est mal organisé
 = Diagnostics différentiels somatiques d’une attaque de panique ? ⇒ Syndrome coronarien ; Hypoglycémie ; Hyperthyroïdie ; Embolie pulmonaire
 ~ Il croit mourir : quelles maladies du corps éliminer ?
 ~ Attaque de panique : quels faux amis ?
+~ Angoisse aiguë avec palpitations : quelles affections somatiques exclure ?
 
 @ r61-panq-t3-dd1
 = Attaque de panique : diagnostics somatiques à éliminer selon le contexte ? ⇒ Embolie pulmonaire ; Syndrome coronarien aigu ; Hypoglycémie
@@ -1142,6 +1146,7 @@ x Une promesse de ne rien faire suffit ⇄ Une promesse ne suffit pas à la prot
 = Signes d’une crise suicidaire ? ⇒ Idées suicidaires envahissantes ; Scénario élaboré ; Repli sur soi ; Calme soudain après une période d’agitation
 ~ À quoi reconnaît-on une crise suicidaire ?
 ~ Quels changements chez un proche font craindre un suicide ?
+~ Patient qui parle de mourir : quels éléments signent la crise suicidaire ?
 
 @ r61-sui2-epid
 = Épidémiologie du suicide en France : vrai ou faux ? ⇒ Environ 9 000 décès/an, hommes 3 fois plus ; TS surtout chez les femmes
@@ -1647,6 +1652,7 @@ x Seuls les dépressifs se suicident ⇄ On peut se suicider sans dépression
 = Quatre signes cardinaux du syndrome occlusif ? ⇒ Douleur abdominale ; Vomissements ; Arrêt des matières et des gaz ; Météorisme
 ~ Comment reconnaître une occlusion ?
 ~ Occlusion : quels quatre signes ?
+~ Transit bloqué : quel quatuor de signes évoque l’occlusion ?
 
 @ r61-occ-causes
 = Associe chaque terrain à la cause d’occlusion la plus probable ⇒ Appariement causes d’occlusion
@@ -1705,6 +1711,7 @@ x Une bouillie barytée orale est l’examen d’entrée ⇄ L’échographie es
 = Occlusion intestinale : anomalies biologiques de gravité ? ⇒ Lactates élevés ; Insuffisance rénale fonctionnelle ; Hypokaliémie
 ~ Occlusion : quels résultats sanguins inquiètent ?
 ~ Ventre bloqué : que montre un bilan sévère ?
+~ Bilan sanguin d’un syndrome occlusif : quels résultats péjoratifs ?
 
 @ r61-occ-g-bio1
 = Occlusion du grêle : marqueur biologique évocateur d’ischémie intestinale ? ⇒ Hyperlactatémie
@@ -1752,6 +1759,7 @@ x Une bouillie barytée orale est l’examen d’entrée ⇄ L’échographie es
 = Éléments d’interrogatoire utiles devant une occlusion ? ⇒ Antécédents de chirurgie abdominale ; Mode d’installation ; Troubles du transit récents ; Traitements opioïdes
 ~ Ventre bloqué : que demander au patient ?
 ~ Occlusion : quelles questions orientent vers la cause ?
+~ Syndrome occlusif : quels renseignements recueillir ?
 
 @ r61-occ-l3-bio1
 = Signes biologiques de gravité d’une occlusion : vrai ou faux ? ⇒ Vrai/Faux
@@ -1769,6 +1777,7 @@ x Une bouillie barytée orale est l’examen d’entrée ⇄ L’échographie es
 = Mesures médicales initiales de toute occlusion ? ⇒ Sonde nasogastrique en aspiration ; Réhydratation IV ; Correction de la kaliémie ; Mise à jeun
 ~ Toute occlusion : que faire avant de savoir si on opère ?
 ~ Ventre bloqué : quelles premières mesures ?
+~ Syndrome occlusif confirmé : quel conditionnement médical ?
 
 @ r61-occ-r-tdm1
 = Associer signe tomodensitométrique et signification ⇒ Associer
@@ -1779,12 +1788,14 @@ x Une bouillie barytée orale est l’examen d’entrée ⇄ L’échographie es
 = Occlusion intestinale de l’enfant : mesures initiales ? ⇒ À jeun ; Sonde nasogastrique ; Réhydratation IV adaptée au poids
 ~ Enfant occlus : que faire en premier ?
 ~ Avant le bloc, quels gestes chez un enfant en occlusion ?
+~ Volvulus suspecté à 3 ans : quelles mesures de conditionnement ?
 
 @ r61-occ-r3-ren1
 = Occlusion intestinale : retentissement rénal habituel ? ⇒ Insuffisance rénale fonctionnelle
 ~ Occlusion : pourquoi la créatinine monte-t-elle ?
 ~ Le liquide reste dans l’intestin : quel effet sur le rein ?
 - Syndrome hépatorénal / Obstacle prostatique
+~ Troisième secteur digestif : quelle conséquence sur la fonction rénale ?
 
 @ r61-occ-s-bio1
 = Occlusion : association biologique évoquant une ischémie intestinale ? ⇒ Lactates élevés et acidose métabolique
@@ -2482,6 +2493,7 @@ x Elle lève une strangulation ⇄ Elle ne lève pas une strangulation
 = Examens biologiques en urgence devant une hémorragie digestive ? ⇒ Groupe sanguin et RAI ; NFS-plaquettes ; TP et TCA ; Urée et créatinine
 ~ Hémorragie digestive : quelle prise de sang en urgence ?
 ~ Patient qui saigne du tube digestif : quel bilan ?
+~ Hématémèse abondante : quel bilan sanguin prélever ?
 
 @ lot-355-10
 = Associe chaque examen à son indication dans une hémorragie digestive. ⇒ Angioscanner, artériographie, vidéocapsule, scintigraphie
@@ -2492,6 +2504,7 @@ x Elle lève une strangulation ⇄ Elle ne lève pas une strangulation
 = Signes de gravité d’une hémorragie digestive chez l’adulte ? ⇒ Pression artérielle systolique inférieure à 90 mmHg ; Fréquence cardiaque supérieure à 100/min ; Syncope ; Cirrhose
 ~ Hémorragie digestive : quelles données alertent d’emblée ?
 ~ Hémorragie digestive de l’adulte : qu’est-ce qui la rend grave ?
+~ Hématémèse ou méléna : quels paramètres imposent la réanimation ?
 
 @ lot-355-12
 = Invagination intestinale aiguë et diverticule de Meckel : vrai ou faux ? ⇒ IIA : douleur, gelée de groseille, échographie ; Meckel : rectorragie indolore
@@ -2717,6 +2730,7 @@ x Un ulcère est impossible avant 10 ans ⇄ Un ulcère est possible avant 10 an
 ~ Bébé qui hurle par accès : que sent-on dans le ventre ?
 ~ Masse allongée sous la main d’un nourrisson qui pleure par crises : laquelle ?
 - Rein polykystique / Fécalome
+~ Palpation de l’hypochondre droit à 9 mois, invagination possible : que sentir ?
 
 @ r61-hdig-t-enf1
 = Hémorragie basse de l’enfant : traitement ? ⇒ Appariement
@@ -2745,6 +2759,7 @@ x Un ulcère est impossible avant 10 ans ⇄ Un ulcère est possible avant 10 an
 ~ Selles noires et collantes : d’où vient le sang ?
 ~ Méléna : au-dessus ou au-dessous de l’angle de Treitz ?
 - Vessie / Marge anale
+~ Patient aux selles goudron : quel niveau digestif saigne en général ?
 
 @ r61-hdig-t3-tro1
 = Hémorragie digestive chez un coronarien : dosage à ajouter au bilan ? ⇒ Troponine
@@ -3155,6 +3170,7 @@ x Une réévaluation est prévue à un mois ⇄ Une réévaluation est prévue �
 = Douleur de fosse iliaque droite : arguments pour une adénolymphite mésentérique ? ⇒ Rhinopharyngite récente ; Gros ganglions à l’échographie ; Fièvre élevée d’emblée
 ~ Faux appendice : quels indices de ganglions du mésentère ?
 ~ Enfant enrhumé et douleur à droite : quoi évoque des ganglions ?
+~ Syndrome pseudo-appendiculaire viral : quels arguments réunir ?
 
 @ r61-app-bio
 = Biologie de l’appendicite : vrai ou faux ? ⇒ Hyperleucocytose et CRP élevée fréquentes mais une biologie normale n’élimine pas
@@ -3256,6 +3272,7 @@ x Une diarrhée l’exclut ⇄ Une diarrhée est possible
 ~ Appendicite probable chez un adulte de {20-40} ans : quelle image ?
 ~ Douleur à droite de l’adulte : quel examen tranche ?
 - Transit baryté / IRM du bassin
+~ Homme de 28 ans, défense iliaque droite : quel examen morphologique ?
 
 @ r61-app-grossesse
 = Appendicite chez la femme enceinte : vrai ou faux ? ⇒ Douleur plus haute ; échographie puis IRM ; appendicectomie possible à tout terme
@@ -3289,6 +3306,7 @@ x Une diarrhée l’exclut ⇄ Une diarrhée est possible
 = Douleur de fosse iliaque droite : éléments en défaveur d’une appendicite ? ⇒ Adénopathies mésentériques et appendice normal ; Douleur diffuse sans défense ; Biologie normale après 24 h
 ~ Mal à droite : qu’est-ce qui éloigne l’appendicite ?
 ~ Fosse iliaque droite : quels éléments rassurent ?
+~ Douleur iliaque droite : quels éléments orientent vers un autre diagnostic ?
 
 @ r61-app-m-nour1
 = Appendicite du nourrisson : signes ? ⇒ Refus alimentaire ; Irritabilité ; Ballonnement ; Diarrhée
@@ -3362,6 +3380,7 @@ x Une diarrhée l’exclut ⇄ Une diarrhée est possible
 ~ Mal en bas à droite : pourquoi tremper une bandelette ?
 ~ Bandelette urinaire devant une appendicite possible : que cherche-t-on ?
 - Doser la créatinine / Mesurer la glycémie
+~ Défense iliaque droite : que peut apporter une bandelette réactive ?
 
 @ r61-app-s3-dif1
 = Plastron appendiculaire refroidi : délai habituel de l’appendicectomie différée ? ⇒ 2 à 3 mois
@@ -3373,6 +3392,7 @@ x Une diarrhée l’exclut ⇄ Une diarrhée est possible
 = Appendicite : signes échographiques évocateurs ? ⇒ Appendice non compressible ; Diamètre > 6 mm ; Douleur au passage de la sonde
 ~ Appendicite : que voit la sonde d’échographie ?
 ~ Échographie : à quoi reconnaît-on un appendice malade ?
+~ Échographie d’une fosse iliaque droite inflammatoire : quels critères appendiculaires ?
 
 @ r61-app-s3-pso1
 = Appendicite rétro-cæcale : signe d’examen évocateur ? ⇒ Psoïtis
@@ -3988,6 +4008,7 @@ x Le patient a très faim ⇄ Le patient n’a pas faim
 = Signes cliniques d’une péritonite généralisée de l’adulte ? ⇒ Contracture abdominale invincible ; Toucher rectal douloureux ; Fièvre et tachycardie ; Vomissements
 ~ Péritonite : quels signes ?
 ~ Ventre de bois : quels signes associés ?
+~ Perforation digestive étendue : quels signes à l’examen ?
 
 @ lot-357-05
 = Péritonite de l’enfant : vrai ou faux ? ⇒ Tableau souvent trompeur : diarrhée, fièvre, altération ; défense plus que contracture
@@ -4006,11 +4027,13 @@ x Un enfant qui ne bouge plus va mieux ⇄ Un enfant figé dans son lit inquièt
 = Critères de gravité d’une péritonite ? ⇒ Hypotension malgré le remplissage ; Lactates à 5 mmol/L ; Péritonite postopératoire ; Péritonite stercorale
 ~ Péritonite : qu’est-ce qui la rend grave ?
 ~ Quels éléments assombrissent une péritonite ?
+~ Infection péritonéale : quels éléments sont de mauvais pronostic ?
 
 @ lot-357-09
 = Examens biologiques devant une suspicion de péritonite ? ⇒ Lactates ; Hémocultures ; Lipasémie ; β-hCG chez une femme jeune
 ~ Péritonite possible : que doser ?
 ~ Ventre de bois : quelles prises de sang ?
+~ Contracture abdominale : quel bilan sanguin prélever ?
 
 @ lot-357-12
 = Trois signes scanographiques principaux de péritonite ? ⇒ Pneumopéritoine ; Épanchement liquidien intrapéritonéal ; Épaississement et rehaussement du péritoine
@@ -4438,6 +4461,7 @@ x Le ventre respire normalement ⇄ Le ventre ne suit plus la respiration
 = Signes de gravité immédiate d’une pancréatite aiguë ? ⇒ Hypotension artérielle ; Désaturation en oxygène ; Oligurie ; Confusion
 ~ Pancréatite : quels signes inquiètent dès l’arrivée ?
 ~ Pancréatite : quelles défaillances repérer ?
+~ Pancréatite aiguë à l’accueil : quels signes orientent vers la réanimation ?
 
 @ lot-358-04
 = Diagnostics différentiels à éliminer devant une douleur épigastrique aiguë ? ⇒ Ulcère gastroduodénal perforé ; Infarctus du myocarde inférieur ; Ischémie mésentérique ; Fissuration d’anévrisme de l’aorte
@@ -4923,11 +4947,13 @@ x L’IRM ne voit pas les calculs du cholédoque ⇄ La bili-IRM voit les calcul
 = Détresse respiratoire : signes d’épuisement ? ⇒ Respiration abdominale paradoxale ; Bradypnée secondaire ; Pauses respiratoires
 ~ Il lutte pour respirer puis s’épuise : que voit-on ?
 ~ Détresse respiratoire : quels signes annoncent l’arrêt ?
+~ Tirage intense qui diminue sans amélioration : quels signes d’épuisement ?
 
 @ r61-dra-causes-adulte
 = Causes les plus fréquentes d’insuffisance respiratoire aiguë de l’adulte ? ⇒ Pneumonie ; OAP cardiogénique ; Exacerbation de BPCO ; Embolie pulmonaire
 ~ Adulte qui étouffe : quelles causes en premier ?
 ~ Insuffisance respiratoire aiguë : à quoi penser d’abord ?
+~ Détresse respiratoire de l’adulte : quelles étiologies dominent ?
 
 @ r61-dra-causes-enfant
 = Associe chaque tableau pédiatrique à sa cause ⇒ Appariement causes pédiatriques
@@ -4956,6 +4982,7 @@ x L’IRM ne voit pas les calculs du cholédoque ⇄ La bili-IRM voit les calcul
 = PaO2 en air ambiant définissant l’hypoxémie de l’insuffisance respiratoire aiguë ? ⇒ 60 mmHg
 ~ Sous quelle PaO2 l’air ambiant ne suffit-il plus ?
 ~ Place le seuil d’hypoxémie de l’insuffisance respiratoire aiguë.
+~ Gaz du sang en air ambiant : quelle PaO2 définit l’hypoxémie sévère ?
 
 @ r61-dra-e-rcp1
 = Victime d’obstruction des voies aériennes qui perd connaissance : action ? ⇒ Débuter la RCP
@@ -4986,6 +5013,7 @@ x L’IRM ne voit pas les calculs du cholédoque ⇄ La bili-IRM voit les calcul
 = Détresse respiratoire : signes d’épuisement imminent ? ⇒ Bradypnée ; Respiration abdominale paradoxale ; Somnolence
 ~ Il va s’arrêter de respirer : quels signes ?
 ~ Détresse respiratoire : comment voit-on l’épuisement ?
+~ Muscles respiratoires à bout : quels signes cliniques ?
 
 @ r61-dra-fr-age
 = Associe chaque âge à la fréquence respiratoire anormale (polypnée) ⇒ Appariement âge et polypnée
@@ -5021,6 +5049,7 @@ x On balaye la bouche au doigt à l’aveugle ⇄ On ne retire que ce qu’on vo
 = Signes de gravité d’une détresse respiratoire aiguë ? ⇒ Balancement thoraco-abdominal ; Cyanose ; Troubles de la conscience ; Battement des ailes du nez
 ~ Il respire mal : quels signes sont graves ?
 ~ Détresse respiratoire : que regarder pour juger la gravité ?
+~ Patient polypnéique : quels éléments traduisent une détresse sévère ?
 
 @ r61-dra-h3-oap1
 = OAP sur radiographie du thorax : vrai ou faux ? ⇒ Vrai/Faux
@@ -5062,6 +5091,7 @@ x On balaye la bouche au doigt à l’aveugle ⇄ On ne retire que ce qu’on vo
 = Détresse respiratoire aiguë : signes de gravité ? ⇒ Respiration abdominale paradoxale ; Astérixis ; pH < 7,35 avec PaCO2 > 45 mmHg
 ~ Poumon qui lâche : quels signes cliniques et gazeux de gravité ?
 ~ Détresse respiratoire : quels éléments mènent à la réanimation ?
+~ Insuffisance respiratoire aiguë : quels critères cliniques et gazométriques inquiètent ?
 
 @ r61-dra-mmh
 = Prématuré de 30 SA, détresse respiratoire dès la naissance, aspect en verre dépoli ? ⇒ Maladie des membranes hyalines
@@ -5254,6 +5284,7 @@ x On balaye la bouche au doigt à l’aveugle ⇄ On ne retire que ce qu’on vo
 ~ Vieux patient qui étouffe : qu’ont de particulier les causes ?
 ~ Dyspnée aiguë après 80 ans : que savoir des causes ?
 - Cause le plus souvent neurologique / Cause rarement infectieuse
+~ Détresse respiratoire à 85 ans : comment se présentent les étiologies ?
 
 @ r61-dra-t3-hib1
 = Épiglottite de l’enfant : raison de sa rareté actuelle ? ⇒ Vaccination anti-Haemophilus b
@@ -5266,6 +5297,7 @@ x On balaye la bouche au doigt à l’aveugle ⇄ On ne retire que ce qu’on vo
 = Pneumonie grave de l’adulte : prélèvements microbiologiques ? ⇒ Hémocultures ; Antigénuries légionelle et pneumocoque ; Prélèvement respiratoire
 ~ Pneumonie en réanimation : que prélever ?
 ~ Pneumonie grave : comment trouver le germe ?
+~ Pneumonie admise en réanimation : quel bilan infectieux ?
 
 @ r61-dra-v-age-signes
 = Signes de lutte respiratoire chez le nourrisson ? ⇒ Battement des ailes du nez ; Geignement expiratoire ; Balancement thoraco-abdominal
@@ -5821,11 +5853,13 @@ x On pique au milieu du sternum ⇄ On ne pique jamais le sternum
 = Signes de gravité d’un pneumothorax ? ⇒ Hypotension artérielle ; Turgescence jugulaire ; Polypnée supérieure à 30 ; Déviation médiastinale controlatérale
 ~ Pneumothorax : qu’est-ce qui est grave ?
 ~ Poumon décollé : quels signes de compression ?
+~ Épanchement gazeux compressif : quels signes vitaux alarment ?
 
 @ pneumothorax-diagnostic
 = Signes d’un pneumothorax ? ⇒ Douleur thoracique brutale latérale ; Abolition du murmure vésiculaire ; Tympanisme ; Abolition des vibrations vocales
 ~ Pneumothorax : quels signes ?
 ~ Poumon décollé : que trouve l’examen ?
+~ Sujet grand et maigre, dyspnée soudaine : quels signes d’épanchement gazeux ?
 
 @ r61-pnx-b3-scan1
 = Pneumothorax : examen dans les cas difficiles (bulles, emphysème) ? ⇒ Scanner thoracique
@@ -5843,6 +5877,7 @@ x On pique au milieu du sternum ⇄ On ne pique jamais le sternum
 = Pneumothorax : triade de Galliard ? ⇒ Tympanisme ; Abolition des vibrations vocales ; Abolition du murmure vésiculaire
 ~ Pneumothorax : que donne la main, le doigt, le stéthoscope ?
 ~ Air dans la plèvre : quelle triade à l’examen ?
+~ Épanchement gazeux pleural : quel trio de signes physiques ?
 
 @ r61-pnx-complet
 = Radiographie d’un pneumothorax complet : signes ? ⇒ Poumon rétracté en moignon au hile ; Hémithorax hyperclair ; Déviation médiastinale controlatérale si compressif
@@ -5859,6 +5894,7 @@ x On pique au milieu du sternum ⇄ On ne pique jamais le sternum
 = Diagnostics différentiels d’un pneumothorax ? ⇒ Embolie pulmonaire ; Syndrome coronaire aigu ; Péricardite ; Bulle d’emphysème géante
 ~ Douleur du thorax et essoufflement : à quoi penser hors pneumothorax ?
 ~ Quels diagnostics ressemblent à un pneumothorax ?
+~ Douleur thoracique avec dyspnée, radio à venir : quels autres diagnostics ?
 
 @ r61-pnx-e-amb1
 = Pneumothorax primaire exsufflé, radio de contrôle satisfaisante : suite ? ⇒ Prise en charge ambulatoire
@@ -5952,6 +5988,7 @@ x Le murmure est renforcé ⇄ Le murmure a disparu
 = Pneumothorax : symptômes fonctionnels typiques ? ⇒ Douleur thoracique brutale ; Dyspnée ; Toux sèche
 ~ Pneumothorax : de quoi se plaint le patient ?
 ~ Le poumon se décolle : que ressent-on ?
+~ Jeune fumeur longiligne : quels symptômes d’un épanchement gazeux pleural ?
 
 @ r61-pnx-t-def1
 = Pneumothorax : type ? ⇒ Appariement
@@ -6427,6 +6464,7 @@ x Le tabac n’a pas d’influence ⇄ Le tabac augmente les récidives
 = Signes d’une lésion méniscale ? ⇒ Douleur de l’interligne ; Blocage du genou ; Manœuvre de McMurray positive ; Épanchement
 ~ Ménisque abîmé : que trouve-t-on ?
 ~ Genou qui se bloque : quels signes d’un ménisque lésé ?
+~ Torsion en pivot chez un sportif : quels signes de lésion méniscale ?
 
 @ r61-pa-n2-ten1
 = Signe d’examen de l’épaule et diagnostic : appariez. ⇒ Appariement
@@ -6577,6 +6615,7 @@ x L’IRM se fait d’emblée ⇄ L’IRM se discute après les radios et l’é
 = Signes cliniques d’une tendinopathie ? ⇒ Douleur à l’étirement passif ; Douleur à la contraction contrariée ; Douleur à la palpation
 ~ Tendon malade : quels signes à l’examen ?
 ~ Tendinopathie : quelles manœuvres font mal ?
+~ Examen d’un tendon douloureux : quels trois éléments rechercher ?
 
 @ r61-pa-u-lca1
 = Entorse du genou, ressaut rotatoire positif : lésion ligamentaire ? ⇒ Rupture du LCA
@@ -6951,6 +6990,7 @@ x Le patient dort bien ⇄ La douleur empêche de dormir
 = Quels éléments font suspecter une infection précoce d’ostéosynthèse ? ⇒ Écoulement de la cicatrice ; Douleur croissante ; Fièvre ; CRP qui réaugmente
 ~ Os opéré récemment : quels signes d’infection ?
 ~ Plaque posée il y a dix jours : quand craindre une infection ?
+~ Fracture ostéosynthésée il y a deux semaines : quels signes de sepsis local ?
 
 @ r61-prot-b3-ost1
 = Syndrome des loges après ostéosynthèse : vrai ou faux ? ⇒ Vrai/Faux
@@ -7225,6 +7265,7 @@ x On traite sans reprendre au bloc ⇄ Une reprise au bloc est en général néc
 = Signes d’une fracture déplacée du fémur proximal ? ⇒ Impotence fonctionnelle totale ; Raccourcissement du membre ; Rotation externe ; Douleur inguinale
 ~ Col du fémur cassé et déplacé : que voit-on ?
 ~ Chute et hanche douloureuse : quels signes de fracture déplacée ?
+~ Personne âgée tombée, col fémoral déplacé : quel tableau clinique ?
 
 @ lot-363-04
 = Imagerie devant une suspicion de fracture du fémur proximal ? ⇒ Radiographie du bassin de face ; Radiographie de la hanche de face et profil ; IRM si radiographies normales et doute
@@ -7240,6 +7281,7 @@ x On traite sans reprendre au bloc ⇄ Une reprise au bloc est en général néc
 = Signes de gravité immédiate d’une fracture du poignet ? ⇒ Ouverture cutanée ; Paresthésies des trois premiers doigts ; Abolition du pouls radial ; Syndrome des loges
 ~ Poignet cassé : qu’est-ce qui est grave tout de suite ?
 ~ Fracture du poignet : quelles urgences chercher ?
+~ Traumatisme du poignet déformé : quels signes imposent le bloc rapidement ?
 
 @ lot-363-18
 = Associe chaque forme à sa caractéristique. ⇒ Pouteau-Colles : postérieure ; Goyrand-Smith : antérieure ; marginale antérieure : instable ; enfant : motte de beurre
@@ -7282,6 +7324,7 @@ x On traite sans reprendre au bloc ⇄ Une reprise au bloc est en général néc
 = Signes radiographiques d’une fracture de Pouteau-Colles ? ⇒ Trait métaphysaire transversal ; Bascule postérieure de l’épiphyse ; Ascension du radius ; Fracture de la styloïde ulnaire
 ~ Poignet en dos de fourchette : que montre la radio ?
 ~ Pouteau-Colles : quels signes sur les clichés ?
+~ Fracture du radius distal en compression-extension : quels signes radiologiques ?
 
 @ r61-frac-f-col1
 = Radiographie : fracture du col fémoral avec bascule de la tête en varus : type ? ⇒ Fracture déplacée
@@ -7312,6 +7355,7 @@ x On traite sans reprendre au bloc ⇄ Une reprise au bloc est en général néc
 = Fracture du fémur proximal du sujet âgé : complications du décubitus ? ⇒ Escarres ; Thrombose veineuse ; Pneumopathie
 ~ Vieillard au lit après une fracture de hanche : que craindre ?
 ~ Hanche cassée et alitement : quelles complications ?
+~ Alitement après fracture de hanche : quels risques prévenir ?
 
 @ r61-frac-g3-rad1
 = Chute sur la paume, radiographies normales, douleur de la tabatière : diagnostic à éliminer ? ⇒ Fracture du scaphoïde
@@ -7687,6 +7731,7 @@ x On attend une semaine pour opérer ⇄ On opère si possible dans les 48 heure
 = Quels signes de gravité rechercher dans une fracture supracondylienne ? ⇒ Pouls radial absent ; Impossibilité de faire le signe OK ; Menace cutanée ; Douleur à l’extension passive des doigts
 ~ Coude cassé d’un enfant : quels signes sont graves ?
 ~ Fracture supracondylienne : que vérifier sans attendre ?
+~ Fracture du coude après une chute de toboggan : quelles complications immédiates chercher ?
 
 @ lot-364-10
 = Fracture du condyle latéral du coude : vrai ou faux ? ⇒ Articulaire, peu visible, incidences obliques, risque de pseudarthrose
@@ -7772,6 +7817,7 @@ x Elle se surveille sans radiographie ⇄ Elle peut se déplacer sous plâtre
 ~ Cartilage de croissance : quelle fracture traverse tout ?
 ~ Trait de la métaphyse à l’articulation : quel Salter ?
 - Type 0 / Type VI
+~ Trait articulaire remontant dans la métaphyse chez un enfant : quel type ?
 
 @ r61-frenf-t-che2
 = Fracture de cheville : complications à surveiller ? ⇒ Déplacement secondaire sous plâtre ; Arthrose post-traumatique ; Épiphysiodèse chez l’enfant
@@ -8090,6 +8136,7 @@ x Un plâtre serré soulage la douleur ⇄ Une douleur sous plâtre fait ouvrir 
 = Quels principes respecter lors de la confection d’un plâtre ? ⇒ Immobiliser les articulations sus et sous-jacentes ; Matelasser les saillies osseuses ; Position de fonction ; Plâtre fendu si œdème important
 ~ Poser un plâtre : quelles règles ?
 ~ Plâtre bien fait : quels principes ?
+~ Contention plâtrée : quelles précautions techniques ?
 
 @ lot-365-04
 = Associe chaque contention à son étendue. ⇒ BABP : bras à main ; manchette : avant-bras à main ; botte : jambe et pied ; cruropédieux : cuisse à pied
@@ -8100,6 +8147,7 @@ x Un plâtre serré soulage la douleur ⇄ Une douleur sous plâtre fait ouvrir 
 = Comment examiner un patient plâtré qui consulte pour douleur ? ⇒ Temps de recoloration capillaire ; Douleur à l’étirement passif des doigts ; Sensibilité des extrémités ; Recherche d’une douleur du mollet
 ~ Mal sous le plâtre : que chercher à l’examen ?
 ~ Plâtré douloureux : quels points contrôler ?
+~ Douleur sous plâtre : quels points examiner aussitôt ?
 
 @ lot-365-10
 = Douleur du mollet sous botte plâtrée avec fébricule : conduite ? ⇒ Écho-Doppler, anticoagulation si TVP
@@ -8395,6 +8443,7 @@ x La peau abîmée se plâtre sans regarder ⇄ La peau est inspectée avant
 = Examens à prescrire chez la personne source d’un AES ? ⇒ Sérologie VIH en urgence ; Sérologie VHC ; AgHBs si victime non immunisée ; Charge virale si source connue infectée
 ~ AES : que tester chez le patient source ?
 ~ Piqûre accidentelle : quels examens pour la source ?
+~ Soignant piqué : quels tests demander au patient d’origine ?
 
 @ lot-366-08
 = Victime d’AES : sérovaccination VHB nécessaire ou non ? ⇒ Nécessaire si victime non immunisée et source AgHBs+ ou inconnue
@@ -8405,6 +8454,7 @@ x La peau abîmée se plâtre sans regarder ⇄ La peau est inspectée avant
 = Mesures de prévention des AES en milieu de soins ? ⇒ Ne jamais recapuchonner les aiguilles ; Collecteur à portée de main ; Port de gants ; Vaccination contre l’hépatite B
 ~ Éviter une piqûre accidentelle au travail : comment ?
 ~ AES : quelles précautions pour les soignants ?
+~ Gestes invasifs à l’hôpital : comment protéger le personnel des piqûres ?
 
 @ r61-aes-b-def1
 = AES : définition ? ⇒ Contact avec du sang
@@ -8439,6 +8489,7 @@ x La peau abîmée se plâtre sans regarder ⇄ La peau est inspectée avant
 = Prévention des accidents d’exposition au sang : mesures efficaces ? ⇒ Ne pas recapuchonner ; Collecteur à proximité ; Matériel sécurisé
 ~ Comment ne pas se piquer avec une aiguille souillée ?
 ~ Accident d’exposition au sang : quels gestes l’évitent ?
+~ Réduire les piqûres accidentelles dans un service : quelles mesures ?
 
 @ r61-aes-g-fdr1
 = Piqûre percutanée avec sang d’un patient VIH non traité : risque moyen de transmission ? ⇒ 0,3 %
@@ -8450,6 +8501,7 @@ x La peau abîmée se plâtre sans regarder ⇄ La peau est inspectée avant
 = AES : facteurs augmentant le risque de transmission ? ⇒ Sang visible sur le matériel ; Charge virale élevée de la source ; Aiguille creuse de prélèvement
 ~ Piqûre accidentelle : qu’est-ce qui la rend plus dangereuse ?
 ~ Quels éléments aggravent le risque d’un AES ?
+~ Piqûre d’un infirmier : quelles circonstances augmentent la probabilité d’infection ?
 
 @ r61-aes-j-ag1
 = Piqûre avec source VIH virémique : risque de transmission ? ⇒ Environ 0,3 %
@@ -8536,6 +8588,7 @@ x Une source inconnue interdit le traitement ⇄ Un traitement reste possible si
 = Prévention des AES : précautions standard efficaces ? ⇒ Gants si contact avec du sang ; Collecteur à portée de main ; Matériel sécurisé
 ~ Prise de sang : quelles protections contre un AES ?
 ~ Précautions standard : lesquelles protègent du sang ?
+~ Infirmière avant une ponction veineuse : quelles mesures de sécurité ?
 
 @ r61-aes-suivi
 = Suivi d’un AES chez un soignant : vrai ou faux ? ⇒ Déclaration en accident du travail, suivi sérologique, protection des rapports
@@ -9028,12 +9081,14 @@ x Le lever attend la consolidation ⇄ Le lever est précoce
 ~ Air dans la plèvre sur la radio : quel liseré voit-on ?
 ~ Quel feuillet dessine la ligne fine d’un pneumothorax ?
 - Le hile pulmonaire / Le médiastin antérieur / La coupole diaphragmatique
+~ Radio de pneumothorax : quelle structure borde le moignon pulmonaire ?
 
 @ r61-frac-col-rx
 = Radiographie de hanche : trait entre tête et massif trochantérien, déplacé. Diagnostic ? ⇒ Fracture du col fémoral déplacée
 ~ Vieille dame tombée, trait sous la tête fémorale : quelle lésion ?
 ~ Trait cervical sur la hanche, fragments décalés : que lis-tu ?
 - Fracture du cotyle / Fracture sous-trochantérienne / Fracture du cadre obturateur
+~ Chute à 80 ans, membre raccourci en rotation externe, trait cervical : diagnostic ?
 
 @ r61-pnx-compressif
 = Pneumothorax suffocant avec hypotension : premier geste ? ⇒ Exsufflation à l’aiguille immédiate
@@ -9095,16 +9150,19 @@ x Le lever attend la consolidation ⇄ Le lever est précoce
 = Facteurs augmentant le risque de transmission après un AES ? ⇒ Blessure profonde ; Aiguille creuse ayant servi en intraveineux ; Charge virale élevée de la source ; Absence de gants
 ~ Piqûre accidentelle : quels éléments font craindre une contamination ?
 ~ AES : qu’est-ce qui rend l’accident plus dangereux ?
+~ Accident d’exposition au sang : quels éléments augmentent le danger ?
 
 @ lot-363-08
 = Pourquoi opérer rapidement une fracture du fémur proximal du sujet âgé ? ⇒ Réduire la mortalité ; Limiter les escarres ; Limiter la confusion ; Permettre un lever précoce
 ~ Hanche cassée à 85 ans : pourquoi ne pas attendre ?
 ~ Chirurgie sous 48 heures du col fémoral : quels bénéfices ?
+~ Fracture de hanche à 88 ans : quels bénéfices d’un bloc rapide ?
 
 @ r61-pa-ottawa
 = Critères d’Ottawa imposant une radiographie de cheville ? ⇒ Appui impossible sur quatre pas ; Douleur à la pointe de la malléole latérale ; Douleur de la base du 5e métatarsien ; Douleur du naviculaire
 ~ Entorse de cheville : quand demander une radio ?
 ~ Quels points douloureux ou signes justifient un cliché de cheville ?
+~ Traumatisme de cheville : quels critères décident du cliché ?
 
 @ lot-357-04
 = Trois principales causes de péritonite secondaire chez l’adulte ? ⇒ Appendicite perforée ; Ulcère gastroduodénal perforé ; Sigmoïdite diverticulaire perforée
@@ -9115,16 +9173,19 @@ x Le lever attend la consolidation ⇄ Le lever est précoce
 = Prise en charge aiguë d’une attaque de panique ? ⇒ Isoler dans un endroit calme ; Rassurer et expliquer ; Contrôle de la respiration ; Anxiolytique oral si besoin
 ~ Crise de panique aux urgences : quels gestes ?
 ~ Aider un patient en pleine crise d’angoisse : que faire ?
+~ Attaque de panique typique : quelles mesures immédiates ?
 
 @ edn-366-01-v58
 = Situations constituant un accident d’exposition au sang ? ⇒ Piqûre avec une aiguille souillée ; Coupure par un bistouri souillé ; Projection de sang dans l’œil ; Contact sur une plaie cutanée
 ~ Soignant exposé à du sang : quels accidents comptent ?
 ~ Quels événements déclarer comme AES ?
+~ Accident d’exposition au sang : quelles situations entrent dans la définition ?
 
 @ edn-363-12-v58
 = Prise en charge des pathologies associées à la fracture du fémur proximal ? ⇒ Recherche de la cause de la chute ; Dépistage de la dénutrition ; Traitement de l’ostéoporose ; Prévention des chutes
 ~ Fracture de hanche du sujet âgé : que gérer en plus de l’os ?
 ~ Après une fracture du col : quelles mesures gériatriques ?
+~ Sujet âgé opéré de la hanche : quelle prise en charge globale ?
 
 @ edn-362-01-v58
 = Ostéosynthèse ou prothèse ? ⇒ Ostéosynthèse : fixer une fracture ; prothèse : remplacer une articulation
@@ -9639,36 +9700,43 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 = Quelles mesures initiales devant une fracture déplacée de l’avant-bras chez l’enfant ? ⇒ Évaluer la douleur avec une échelle adaptée ; Immobiliser dans une attelle ; Examen vasculonerveux en aval ; Laisser l’enfant à jeun
 ~ Avant-bras déformé chez un enfant : que faire en premier ?
 ~ Fracture déplacée de l’enfant aux urgences : quels gestes initiaux ?
+~ Enfant de 8 ans, avant-bras angulé : quelle prise en charge aux urgences ?
 
 @ lot-363-14
 = Signes cliniques d’une fracture de Pouteau-Colles ? ⇒ Déformation en dos de fourchette ; Main en baïonnette ; Horizontalisation de la ligne bistyloïdienne ; Examen du nerf médian
 ~ Poignet cassé après une chute sur la main : quelles déformations ?
 ~ Pouteau-Colles : que montre et que vérifie l’examen ?
+~ Fracture du radius distal à déplacement postérieur : quel aspect clinique ?
 
 @ r61-pa-luxation
 = Signes d’une luxation antéro-interne de l’épaule ? ⇒ Signe de l’épaulette ; Bras en abduction et rotation externe ; Comblement du sillon delto-pectoral
 ~ Épaule luxée en avant : à quoi la reconnaît-on ?
 ~ Quels signes d’inspection et d’attitude trahissent une épaule luxée ?
+~ Chute sur le bras, épaule bloquée : quels signes de luxation antérieure ?
 
 @ r61-panq-diagnostic
 = Démarche diagnostique devant une première attaque de panique ? ⇒ ECG ; Glycémie capillaire ; Examen clinique complet ; Recherche de consommation de toxiques
 ~ Première crise de panique : que vérifier avant de conclure ?
 ~ Attaque de panique inaugurale : quel bilan minimal ?
+~ Première attaque de panique aux urgences : quels examens somatiques ?
 
 @ lot-365-05
 = Quels signes doivent faire consulter en urgence un patient plâtré ? ⇒ Douleur croissante ; Fourmillements des doigts ; Doigts froids et bleutés ; Douleur du mollet
 ~ Patient sous plâtre : pour quels signes doit-il revenir vite ?
 ~ Surveillance d’un plâtre : quelles alertes expliquer au patient ?
+~ Retour à domicile avec un plâtre : quels signes d’alarme enseigner ?
 
 @ r61-agit-organique
 = Causes organiques d’agitation à éliminer en urgence ? ⇒ Hypoglycémie ; Hypoxie ; Hématome sous-dural ; Méningo-encéphalite
 ~ Patient agité : quelles causes somatiques vérifier tout de suite ?
 ~ Agitation aiguë : quelles urgences médicales exclure ?
+~ Agitation brutale aux urgences : quels diagnostics somatiques graves écarter ?
 
 @ pa-causes
 = Deux principales causes de pancréatite aiguë en France ? ⇒ Lithiase biliaire ; Alcool
 ~ En France, quelles sont les deux grandes causes de pancréatite aiguë ?
 ~ Pancréatite aiguë : quel duo de causes domine ?
+~ Pancréatite aiguë : quelles étiologies expliquent la majorité des cas français ?
 
 @ r61-panc-f3-cause1
 = Pancréatite aiguë : deux causes les plus fréquentes ? ⇒ Lithiase biliaire ; Alcool

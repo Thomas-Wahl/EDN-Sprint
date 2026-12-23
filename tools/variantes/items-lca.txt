@@ -302,6 +302,7 @@ x Les témoins sains suffisent ⇄ Des témoins sains surestiment les performanc
 = Essai chirurgie contre médicament, aveugle impossible : comment limiter les biais ? ⇒ Évaluation du critère en aveugle ; Critère objectif ; Comité d’adjudication indépendant
 ~ Impossible de masquer une opération aux patients : que faire pour rester rigoureux ?
 ~ Essai sans aveugle possible : quelles protections contre les biais ?
+~ Essai ouvert de rééducation : comment rester impartial ?
 
 @ r61-lca-aveugle-niveaux
 = Associe chaque niveau d’aveugle aux personnes qui ignorent le traitement. ⇒ Simple, double, triple aveugle, évaluation en aveugle
@@ -378,6 +379,7 @@ x L’indication du traitement y est en général notée ⇄ L’indication du t
 = Situations donnant une donnée censurée dans une analyse de survie ? ⇒ Perdu de vue ; Fin de l’étude sans événement ; Retrait de consentement
 ~ Dans une analyse de survie, quand un patient est-il censuré ?
 ~ Quels patients sortent de la courbe sans avoir eu l’événement ?
+~ Courbe de Kaplan-Meier : que signalent les petites encoches ?
 
 @ r61-lca-choix-test
 = Associe chaque comparaison au test statistique adapté. ⇒ Chi-2, Student, log-rank, corrélation
@@ -880,6 +882,7 @@ x Elle demande la même durée de suivi pour chacun ⇄ Elle accepte des durées
 = Éléments attendus dans la discussion d’un article ? ⇒ Limites et biais possibles ; Comparaison aux autres études ; Implications pratiques ; Généralisabilité
 ~ Que doit contenir la discussion d’un article ?
 ~ Lire la discussion : quels éléments doit-on y trouver ?
+~ Après les résultats, quels points les auteurs doivent-ils discuter ?
 
 @ r61-lca-marge-ni
 = Marge de non-infériorité : vrai ou faux ? ⇒ Fixée a priori, inférieure à l’effet du traitement de référence contre placebo
@@ -1059,6 +1062,7 @@ x Il se devine après lecture des résultats ⇄ Il est écrit à la fin de l’
 = Cas : 40 exposés, 60 non exposés ; témoins : 20 et 80. Odds ratio ? ⇒ 2,67
 ~ 40 cas sur 100 et 20 témoins sur 100 exposés : quel odds ratio ?
 ~ (40 × 80) / (60 × 20) : quelle valeur d’OR ?
+~ Tableau croisé : a = 40, b = 20, c = 60, d = 80. Odds ratio ?
 
 @ r61-lca-or-rr
 = Odds ratio et risque relatif : vrai ou faux ? ⇒ OR proche du RR si l’événement est rare ; sinon OR plus éloigné de 1
@@ -1157,6 +1161,7 @@ x Il ne peut plus être publié ensuite ⇄ Il peut être publié ensuite
 = Caractéristiques d’un critère rapporté par le patient (PRO) ? ⇒ Questionnaire validé ; Aveugle nécessaire ; Différence minimale cliniquement importante
 ~ Douleur ou qualité de vie jugée par le patient : quelles exigences ?
 ~ PRO : que faut-il pour qu’il soit fiable ?
+~ Critère déclaré par le patient dans un essai : quelles précautions ?
 
 @ r61-lca-protocole-revue
 = Revue systématique : vrai ou faux ? ⇒ Protocole enregistré (PROSPERO), recherche exhaustive, deux lecteurs
@@ -1223,6 +1228,7 @@ x L’échantillon doit être représentatif ⇄ L’échantillon doit être div
 = Critères de qualité d’une recommandation de bonne pratique (AGREE II) ? ⇒ Revue systématique de la littérature ; Gradation explicite ; Gestion des liens d’intérêts ; Groupe pluridisciplinaire
 ~ À quoi reconnaît-on une recommandation sérieuse ?
 ~ AGREE II : que regarder dans une recommandation ?
+~ Évaluer une recommandation professionnelle : quels critères vérifier ?
 
 @ r61-lca-regle-trois
 = Aucun effet grave chez 300 patients : borne supérieure de l’IC 95 % du risque ? ⇒ 1 %
@@ -1275,6 +1281,7 @@ x L’échantillon doit être représentatif ⇄ L’échantillon doit être div
 = Signes d’une revue prédatrice ? ⇒ Relecture par les pairs absente ou fictive ; Sollicitations par courriel ; Délai de publication de quelques jours ; Indicateurs inventés
 ~ Comment repérer une revue qui publie n’importe quoi contre paiement ?
 ~ Revue prédatrice : quels indices ?
+~ Éditeur inconnu et insistant : à quoi reconnaître une revue douteuse ?
 
 @ r61-lca-riph
 = Associe chaque catégorie de recherche impliquant la personne humaine à son consentement. ⇒ RIPH 1 : écrit ; RIPH 2 : exprès ; RIPH 3 : non-opposition
@@ -1524,6 +1531,7 @@ x Un grand effectif supprime ce problème ⇄ Un grand effectif ne supprime pas 
 = Se 90 %, Sp 90 %, prévalence 1 % : VPP approximative ? ⇒ Environ 8 %
 ~ Bon test mais maladie à 1 % : quelle valeur d’un résultat positif ?
 ~ Sur 1 000 personnes dont 10 malades, Se et Sp à 90 % : quelle VPP ?
+~ Dépistage d’une maladie rare (1 %), Se et Sp de 90 % : VPP ?
 
 @ r61-niveaux-preuve
 = Classe ces études du plus haut au plus faible niveau de preuve. ⇒ Méta-analyse d’essais → essai randomisé → cohorte → cas-témoins → série de cas
@@ -1755,6 +1763,7 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 ~ Méta-analyse bien menée : par qui les articles sont-ils triés ?
 ~ Comment limiter la subjectivité du tri des articles ?
 - Le laboratoire / Dix experts votants / Le premier auteur
+~ Revue de la littérature rigoureuse : qui trie les titres et résumés ?
 
 @ r61-v69-lca-29
 = Où chercher une recommandation médicale française ? ⇒ Site de la HAS
@@ -1826,6 +1835,7 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 ~ Intervalle de confiance entièrement au-dessous de 1 : que dire ?
 ~ IC de 0,70 à 0,95 pour un rapport de risques : quel résultat annoncer ?
 - Équivalence prouvée / Résultat inutilisable / Risque doublé
+~ Essai : HR à 0,82, borne supérieure à 0,95. Quelle interprétation ?
 
 @ r61-v69-lca-39
 = Risque alpha : quelle valeur choisit-on d’habitude ? ⇒ 5 %
@@ -2445,6 +2455,7 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 ~ Diagramme de flux : quelle information principale ?
 ~ Quel est l’objet du diagramme de flux ?
 - Quelle dose choisir ? / Quel test statistique ? / Quelle revue ?
+~ Un flowchart suit les participants d’un essai : que dit-il d’eux ?
 
 @ r61-v70-lca-150
 = Indice de Youden : quel est son calcul ? ⇒ Se + Sp − 1
@@ -2650,6 +2661,7 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 ~ Puissance fixée à 80 % : combien vaut bêta ?
 ~ Quel risque de deuxième espèce accepte-t-on avec 80 % de puissance ?
 - 2 % / 40 % / 8 %
+~ Essai puissant à 80 % : quelle probabilité de faux négatif ?
 
 @ r61-v70-lca-35
 = Variabilité du critère plus grande : que devient l’effectif nécessaire ? ⇒ Il augmente
@@ -2663,6 +2675,7 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 ~ Vouloir moins de faux négatifs : que faire du nombre de sujets ?
 ~ Quel prix paie-t-on pour une puissance plus élevée ?
 - Aucun effet / Il devient nul / Il baisse d’un tiers
+~ Protocole visant une puissance de 90 % : que devient le nombre de patients ?
 
 @ r61-v70-lca-37
 = Comparer deux pourcentages : quel test usuel ? ⇒ Chi-2
@@ -2676,6 +2689,7 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 ~ Pression artérielle moyenne de deux bras : quel test ?
 ~ Quel test compare deux moyennes normales ?
 - Fisher / Cox / Kappa
+~ Cholestérol moyen de deux groupes distincts : quel test paramétrique ?
 
 @ r61-v70-lca-39
 = Deux groupes, variable quantitative non normale : quel test ? ⇒ Mann-Whitney
@@ -2703,6 +2717,7 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 ~ Marge fixée à 20 % de décès : quelle conséquence ?
 ~ Quel risque clinique d’une marge trop permissive ?
 - Allonger le suivi / Réduire la tolérance / Exiger un placebo
+~ Non-infériorité avec une marge généreuse : que risque-t-on de valider ?
 
 @ r61-v70-lca-43
 = Critère secondaire testé alors que le principal est négatif : quelle valeur ? ⇒ Exploratoire
@@ -3251,6 +3266,7 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 = Qu’est-ce qui fixe qui peut participer à un essai ? ⇒ Critères d’inclusion ; Critères d’exclusion
 ~ Qui peut entrer dans l’étude : quels critères le disent ?
 ~ Quels critères décrivent la population d’un essai ?
+~ Âge, maladie, contre-indications : quelles listes définissent les participants d’un essai ?
 
 @ v60-prediction
 = Intervalle donnant l’effet plausible dans une nouvelle étude, en méta-analyse ? ⇒ Intervalle de prédiction
@@ -3431,6 +3447,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Que sait-on dans un essai sans insu ?
 ~ « Étude randomisée en ouvert » dans le titre : que faut-il comprendre ?
 - Participation sans critère / Résultats déjà publiés / Hôpital accessible à tous
+~ Quelle particularité a un essai dit « en ouvert » ?
 
 @ r61-v71-lca-12
 = Même radiologue, deux lectures des mêmes clichés : quelle reproductibilité ? ⇒ Intra-observateur
@@ -3749,12 +3766,14 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Quelle qualité exiger d’un test qui ne doit manquer aucun malade ?
 ~ Sur 100 malades, 98 tests positifs : quelle qualité est remarquable ?
 - Bonne précision / Bon kappa / Bon rendement
+~ Test positif chez presque tous les malades : quelle qualité ?
 
 @ r61-v71-lca-65
 = Peu de faux positifs : quelle qualité possède le test ? ⇒ Bonne spécificité
 ~ Quelle qualité exiger d’un test qui précède une chirurgie lourde ?
 ~ Sur 200 personnes saines, 199 tests négatifs : quelle qualité est remarquable ?
 - Bonne précision / Bonne prévalence / Bon rendement
+~ Test négatif chez presque toutes les personnes saines : quelle qualité ?
 
 @ r61-v71-lca-66
 = Dosage comparé à la biopsie : quel rôle joue la biopsie ? ⇒ Test de référence
@@ -3905,12 +3924,14 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Que suppose un test avant même de regarder les données ?
 ~ Protocole : « on admet que la mortalité est identique dans les deux bras » : quel nom ?
 - Hypothèse de recherche / Hypothèse bilatérale / Hypothèse ad hoc
+~ Un p < 0,05 conduit à rejeter quoi ?
 
 @ r61-v71-lca-91
 = Risque bêta fixé à 20 % : quelle puissance ? ⇒ 80 %
 ~ Un essai accepte de rater un effet réel une fois sur cinq : quelle puissance ?
 ~ Protocole « alpha 5 %, bêta 0,20 » : quelle est la puissance de l’essai ?
 - 50 % / 60 % / 90 %
+~ Bêta de 0,20 dans un protocole : que vaut 1 − bêta ?
 
 @ r61-v71-lca-92
 = Pour quel produit cherche-t-on un effet ni meilleur ni pire que l’original ? ⇒ Biosimilaire
@@ -3929,6 +3950,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Pourquoi un essai de 30 patients conclut-il rarement ?
 ~ Bénéfice de 5 points, p = 0,30, 40 patients par bras : que manque-t-il ?
 - Le placebo / La médiane / Le consentement
+~ Effet cliniquement net mais non significatif, petit effectif : que manque-t-il ?
 
 @ r61-v71-lca-95
 = Alpha global de 5 % réparti sur cinq tests : quel seuil pour chacun ? ⇒ 0,01
@@ -3959,6 +3981,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Que traduit un intervalle de confiance très étendu ?
 ~ « OR 5, IC de 0,6 à 40 », 25 patients : quelle faiblesse ?
 - Manque de recul / Manque de rigueur / Manque de témoins
+~ Risque relatif de 2, IC 95 % de 0,4 à 10 : quel défaut ?
 
 @ r61-v71-lca-100
 = HR à 0,70, IC 95 % de 0,55 à 0,90 : que conclure ? ⇒ Risque réduit, significatif
@@ -3971,6 +3994,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Quel taux de fausses alertes statistiques est admis par convention ?
 ~ 100 essais de pilules sans effet : quelle part ressortira « significative » par hasard ?
 - 10 % / 15 % / 30 %
+~ Seuil alpha usuel : quelle part de faux positifs accepte-t-on ?
 
 @ r61-v71-lca-102
 = Quel modèle fournit des odds ratios ajustés ? ⇒ Régression logistique
@@ -3989,18 +4013,21 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Pourquoi le protocole ajoute-t-il 10 % au nombre de sujets ?
 ~ « 10 % de sorties d’étude attendues » dans le protocole : que compense l’effectif majoré ?
 - Les refus de publication / Les doublons / Les visites en retard
+~ Effectif théorique majoré de quelques inclusions : pour compenser qui ?
 
 @ r61-v71-lca-105
 = Fréquence des infections dans deux grands services : quel test ? ⇒ Chi-2
 ~ Quel test relie deux variables qualitatives ?
 ~ 12 % contre 7 % de complications chez 900 opérés : quel test ?
 - Log-rank / Spearman / Wilcoxon
+~ Proportions de guérison dans deux grands groupes : quel test ?
 
 @ r61-v71-lca-106
 = Pression moyenne de deux bras, distribution normale : quel test ? ⇒ Student
 ~ Quel test compare la taille moyenne de deux classes ?
 ~ Glycémie moyenne de deux bras, 80 patients chacun : quel test ?
 - McNemar / Kappa / Kruskal-Wallis
+~ Poids moyen de deux groupes indépendants, loi normale : quel test ?
 
 @ r61-v71-lca-107
 = Quel test compare les rangs de deux groupes indépendants ? ⇒ Mann-Whitney
@@ -4115,6 +4142,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Quel biais naît du refus des résultats décevants par les revues ?
 ~ Laboratoire publiant trois essais favorables sur huit réalisés : quel biais ?
 - Biais d’attrition / Biais de survie / Biais d’avance
+~ Méta-analyse sans aucun essai négatif : quel biais suspecter ?
 
 @ r61-v71-lca-126
 = Coronarographie réservée aux tests d’effort positifs : quel biais ? ⇒ Biais de vérification
@@ -4181,6 +4209,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Doigts jaunis et cancer bronchique : quel facteur commun ?
 ~ Buveurs de café plus touchés par le cancer de la vessie : quel facteur vérifier d’abord ?
 - Amiante / Radon / Obésité
+~ Alcool et cancer bronchique associés : quel facteur de confusion chercher ?
 
 @ r61-v71-lca-137
 = L’effet d’un médicament dépend du génotype : quel phénomène ? ⇒ Interaction
@@ -4283,6 +4312,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Quel cadre décompose une question clinique en quatre éléments ?
 ~ Interne préparant sa recherche sur PubMed, question floue : quel cadre appliquer ?
 - SPIKES / AMDEC / STROBE
+~ Avant une recherche bibliographique, quel acronyme structure la question ?
 
 @ r61-v71-lca-154
 = Premier événement parmi décès, infarctus ou AVC : comment qualifier ce critère ? ⇒ Composite
@@ -4325,12 +4355,14 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Combien de questions un essai peut-il trancher solidement ?
 ~ « Nos objectifs principaux sont A, B et C », relecteur mécontent : combien en faut-il ?
 - Quatre / Six / Dix
+~ Pour contrôler le risque alpha, combien d’objectifs principaux un essai garde-t-il ?
 
 @ r61-v71-lca-161
 = « Quelle part des étudiants dort mal ? » Quel type de question ? ⇒ Descriptive
 ~ Mesurer une fréquence sans chercher de cause : quel type de question ?
 ~ Compter les seniors sous somnifère dans une ville : quel type de question ?
 - Thérapeutique / Médico-économique / Éthique
+~ « Combien de lycéens fument ? » : quel type de question ?
 
 @ r61-v71-lca-162
 = « Quel risque de récidive après une embolie ? » Quel type de question ? ⇒ Pronostique
@@ -4343,6 +4375,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Que reprocher à un essai arrêté avant l’effet attendu ?
 ~ Traitement de l’ostéoporose, fractures comptées pendant trois mois : quel défaut ?
 - Prix trop élevé / Critère trop dur / Placebo inadapté
+~ Statine évaluée sur les infarctus en deux semaines : quel défaut ?
 
 @ r61-v71-lca-164
 = « Ce médicament vaut-il son prix ? » Quel type de question ? ⇒ Médico-économique
@@ -4355,6 +4388,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Dans PICO, où place-t-on les critères d’inclusion ?
 ~ « Enfants asthmatiques de 6 à 12 ans » dans un titre : quel élément de PICO ?
 - Objectif / Temps / Outil
+~ « Patients hypertendus de plus de 75 ans » : quelle lettre de PICO ?
 
 @ r61-v71-lca-166
 = Pourquoi préférer l’hospitalisation au décès comme critère principal ? ⇒ Moins de sujets nécessaires
@@ -4463,6 +4497,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Quelle grille demande un diagramme des articles retenus et exclus ?
 ~ « 2 340 références, 41 textes lus, 12 inclus » en figure 1 : quelle grille ?
 - CARE / COREQ / TRIPOD
+~ Rédiger une revue systématique : quelle recommandation de rédaction suivre ?
 
 @ r61-v71-lca-184
 = Effet indésirable rare à publier chez un seul patient : quelle grille ? ⇒ CARE
@@ -4493,36 +4528,42 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Que fait une revue qui découvre des données fabriquées dans un article ?
 ~ Article barré en rouge sur le site de la revue : que s’est-il passé ?
 - Publication anticipée / Correction de coquille / Embargo
+~ Fraude prouvée après parution : quelle sanction pour l’article ?
 
 @ r61-v71-lca-189
 = Auteur payant 2 000 € pour que tous le lisent gratuitement : quel modèle ? ⇒ Libre accès
 ~ Quel modèle remplace l’abonnement du lecteur par des frais pour l’auteur ?
 ~ PLOS Medicine lisible depuis chez soi sans compte : quel modèle ?
 - Prêt entre bibliothèques / Paiement à la page / Archive confidentielle
+~ Article consultable par tous sans payer : quel mode de diffusion ?
 
 @ r61-v71-lca-190
 = Critères d’inclusion et tests statistiques : quelle partie de l’article ? ⇒ Méthodes
 ~ Quelle section permet de refaire l’étude à l’identique ?
 ~ Lecteur cherchant comment les patients ont été tirés au sort : quelle section ?
 - Résumé / Références / Remerciements
+~ Critère de jugement et calcul d’effectif : dans quelle section les trouver ?
 
 @ r61-v71-lca-191
 = Équation lancée trop vite, 40 000 résultats : quelle étape a été sautée ? ⇒ Formuler la question
 ~ Que faire avant de taper le premier mot dans PubMed ?
 ~ Interne noyé sous les articles sur « diabète » : par quoi recommencer ?
 - Changer d’ordinateur / Payer un accès / Traduire le titre
+~ Recherche bibliographique : quel est le tout premier travail ?
 
 @ r61-v71-lca-192
 = « hypertens* » dans PubMed : que récupère l’astérisque ? ⇒ Toutes les terminaisons
 ~ À quoi sert un symbole placé à la fin d’une racine ?
 ~ Chercher diabetes, diabetic et diabetics en un seul mot : que fait l’étoile ?
 - Les synonymes / Les images / Les langues étrangères
+~ Troncature d’un terme dans PubMed : que retrouve-t-on ?
 
 @ r61-v71-lca-193
 = Article déposé sur medRxiv : quelle étape n’a-t-il pas franchie ? ⇒ Relecture par les pairs
 ~ Quel contrôle distingue un article publié d’un préprint ?
 ~ Journaliste citant une étude « pas encore validée » : que lui manque-t-il ?
 - Traduction en anglais / Signature du directeur / Impression papier
+~ Manuscrit mis en ligne avant tout avis d’expert : qu’est-ce qui manque ?
 
 @ r61-v71-lca-194
 = Vérifier que le hasard a bien réparti les patients : où regarder dans l’article ? ⇒ Tableau 1
@@ -4535,6 +4576,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Où apprendre qu’un auteur est rémunéré par le fabricant ?
 ~ Trois auteurs salariés du laboratoire : où est-ce écrit ?
 - Figures / Plan statistique / Titre courant
+~ Soupçon d’influence industrielle sur un article : quelle rubrique vérifier ?
 
 @ r61-v71-lca-196
 = Expert citant surtout ses propres travaux dans une synthèse : quel défaut ? ⇒ Choix subjectif des articles
@@ -4649,12 +4691,14 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Un risque doublé par l’exposition : quel risque relatif ?
 ~ Asthme : 60 pour mille près de l’usine, 30 pour mille ailleurs : quel RR ?
 - 3 / 1,2 / 30
+~ Incidence de 10 % chez les fumeurs, 5 % chez les autres : risque relatif ?
 
 @ r61-v71-lca-215
 = Mortalité de 8 % contre 5 % : quelle réduction absolue ? ⇒ 3 %
 ~ Que donne la différence entre deux risques, sans division ?
 ~ Infections de 11 % ramenées à 8 % : quelle réduction absolue ?
 - 63 % / 40 % / 0,3 %
+~ Récidives de 12 % sous placebo, 9 % sous traitement : quelle réduction absolue ?
 
 @ r61-v71-lca-216
 = Hazard ratio à 0,70 : quelle réduction relative du risque ? ⇒ 30 %
@@ -4685,6 +4729,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Un malade sur cinq échappe au test : quelle sensibilité ?
 ~ 25 appendicites opérées, échographie positive chez 20 : quelle sensibilité ?
 - 50 % / 60 % / 75 %
+~ 200 malades, 160 tests positifs parmi eux : quelle sensibilité ?
 
 @ r61-v71-lca-221
 = Sensibilité 90 %, spécificité 91 % : quel rapport de vraisemblance positif ? ⇒ 10
@@ -4781,12 +4826,14 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Que vaut 1 − RR quand le rapport est de 0,8 ?
 ~ 30 AVC contre 24 dans deux bras de même taille : quelle réduction relative ?
 - 1 % / 40 % / 125 %
+~ 10 % de récidives sous placebo, 8 % sous traitement : quelle réduction relative ?
 
 @ r61-v71-lca-237
 = Risque passant de 7 à 5 pour cent : quelle réduction absolue ? ⇒ 2 points
 ~ Quel écart sépare un risque de 7 % et un risque de 5 % ?
 ~ Décès : 32 pour cent sous placebo, 30 sous traitement : quelle réduction absolue ?
 - 6 points / 15 points / 62 points
+~ Rechutes : 14 % contre 12 %. Quelle réduction absolue ?
 
 @ r61-v71-lca-238
 = Dix mille patients, gain de 0,1 kg, p < 0,001 : que dire de l’effet ? ⇒ Cliniquement négligeable
@@ -5117,12 +5164,14 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Quel plan d’étude garder pour juger l’efficacité d’un médicament ?
 ~ « Colchicine et péricardite » donne 900 résultats : quel filtre ?
 - Lettres à l’éditeur / Études transversales / Thèses
+~ Filtre PubMed pour une question thérapeutique : quel type d’étude choisir ?
 
 @ r61-v71-lca-293
 = Douze articles seulement : que faire de l’équation ? ⇒ Ajouter des synonymes avec OU
 ~ Comment récupérer plus d’articles sur le même sujet ?
 ~ « Kidney stone » donne peu, « nephrolithiasis » oublié : que faire ?
 - Changer de police / Mettre le titre entre guillemets / Ajouter une date limite
+~ Recherche trop étroite sur PubMed : comment l’élargir ?
 
 @ r61-v71-lca-294
 = Patient cherchant un essai ouvert pour sa maladie : quel site consulter ? ⇒ ClinicalTrials.gov
@@ -5135,12 +5184,14 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Quel organisme public publie les recommandations de bonne pratique ?
 ~ Interne de garde, conduite officielle à vérifier : où chercher ?
 - Site du laboratoire / Forum de patients / Site de l’INSEE
+~ Où télécharger une recommandation française de bonne pratique ?
 
 @ r61-v71-lca-296
 = 120 randomisés, 8 perdus de vue, 112 analysés : quel élément le montre ? ⇒ Diagramme de flux
 ~ Quelle figure suit les patients de l’inclusion à l’analyse ?
 ~ Lecteur qui compte les sorties d’étude par bras : quelle figure ouvrir ?
 - Courbe ROC / Nuage de points / Arbre de décision
+~ Selon CONSORT, quel schéma montre le parcours des participants ?
 
 @ r61-v71-lca-297
 = Équipe rédigeant le protocole avant le premier patient : quelle grille ? ⇒ SPIRIT
@@ -5153,6 +5204,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Quelle revue vit des frais d’auteurs sans relire les articles ?
 ~ Comité éditorial inventé, délai d’acceptation de 48 heures : quel type de revue ?
 - Revue à comité de lecture / Revue de vulgarisation / Revue indexée
+~ Éditeur qui accepte tout moyennant paiement : comment appelle-t-on sa revue ?
 
 @ r61-v71-lca-299
 = Une recommandation est-elle rigoureuse ? Quelle grille l’évalue ? ⇒ AGREE II
@@ -5165,6 +5217,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Que risque-t-on de croire quand on s’arrête au résumé ?
 ~ Lecture dans le métro, résumé seul, traitement adopté : quel piège ?
 - Erreur de traduction / Article rétracté / Perte de puissance
+~ Abstract plus optimiste que les résultats : quel nom donner à ce piège ?
 
 @ r61-v71-lca-301
 = Chef de service ajouté sans avoir contribué : quelles règles sont violées ? ⇒ Critères ICMJE
@@ -5177,6 +5230,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Où signe en général celui qui dirige le laboratoire ?
 ~ Doctorante premier auteur : où figure son directeur ?
 - La quatrième / L’avant-première / Celle du correcteur
+~ Liste des auteurs d’un article biomédical : quelle place pour le responsable ?
 
 @ r61-v71-lca-303
 = Critère principal p = 0,30, critère secondaire p = 0,02 : que conclure ? ⇒ Essai négatif, hypothèse à confirmer
@@ -5201,6 +5255,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Qu’est-ce qui montre l’évolution sans le traitement ?
 ~ Rhume guéri en sept jours sous tisane chez cent patients : que manque-t-il ?
 - Un cofinancement / Un titre anglais / Un critère secondaire
+~ Série de malades traités, tous améliorés : quel élément fait défaut ?
 
 @ r61-v71-lca-307
 = Assurance, déclaration des événements graves, financement : qui en répond dans un essai ? ⇒ Le promoteur
@@ -5225,6 +5280,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Quel document prouve l’accord écrit du participant ?
 ~ Patient recruté par téléphone, premier tube prélevé sans rien signer : que manquait-il ?
 - Contrat de travail / Certificat médical / Attestation d’assurance
+~ Avant l’inclusion, quel papier le volontaire doit-il parapher ?
 
 @ r61-v71-lca-311
 = Dossiers d’infarctus relus sans connaître le bras : par quel comité ? ⇒ Comité d’adjudication
@@ -5255,6 +5311,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Que signifie « randomisé » ?
 ~ Résumé en anglais, « allocated at random » : que comprendre ?
 - Un accord écrit / Un placebo / Une analyse en sous-groupes
+~ Essai « randomisé » : comment les traitements sont-ils répartis ?
 
 @ r61-v71-lca-316
 = Quinze analyses « exploratoires » dans un protocole : que valent leurs résultats ? ⇒ Des hypothèses
@@ -5285,6 +5342,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Que vaut le risque bêta quand la puissance est de 90 % ?
 ~ Essai conçu pour détecter l’effet neuf fois sur dix : quel risque de le manquer ?
 - 1 % / 50 % / 100 %
+~ Puissance fixée à 0,90 : à combien s’élève l’erreur de deuxième espèce ?
 
 @ r61-v71-lca-321
 = Courbe de survie encore à 62 % à la fin : que dire de la médiane ? ⇒ Non atteinte

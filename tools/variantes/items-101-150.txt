@@ -48,6 +48,7 @@ x Elle guérit avec des corticoïdes ⇄ Son traitement est celui de sa cause
 = Causes de paralysie faciale périphérique à rechercher ? ⇒ Zona auriculaire ; Tumeur parotidienne ; Maladie de Lyme
 ~ Devant une PFP, quelles causes éliminer avant de dire « a frigore » ?
 ~ Nerf facial paralysé : quelles maladies peuvent en être responsables ?
+~ Paralysie faciale périphérique secondaire : quelles étiologies ?
 
 @ r61-pf-cortico
 = Traitement de la PF a frigore débuté dans les 72 heures ? ⇒ Corticothérapie
@@ -268,6 +269,7 @@ x Les paupières gauches ne se ferment plus ⇄ Les paupières gauches se fermen
 ~ Paralysie faciale d’un AVC : quelle partie du visage bouge encore ?
 ~ Bouche tombante, mais que peut encore plisser le patient ?
 - Le nez / La lèvre inférieure
+~ Lésion du faisceau corticonucléaire : quelle zone faciale reste mobile ?
 
 @ r61-pf-t-evo1
 = Paralysie faciale a frigore sévère : séquelles ? ⇒ Syncinésies ; Contractures ; Larmes de crocodile
@@ -283,6 +285,7 @@ x Les paupières gauches ne se ferment plus ⇄ Les paupières gauches se fermen
 = Paralysie faciale périphérique : examens normaux requis pour retenir le diagnostic a frigore ? ⇒ Examen otoscopique ; Examen parotidien ; Examen neurologique
 ~ Pour parler de PFP a frigore, quels examens doivent être normaux ?
 ~ PFP : que faut-il avoir examiné avant de conclure à un frigore ?
+~ Diagnostic d’élimination de la PFP idiopathique : quels temps d’examen sans anomalie ?
 
 @ r61-pf-trauma
 = PFP immédiate après un traumatisme crânien : quelle imagerie ? ⇒ Scanner des rochers
@@ -1047,11 +1050,13 @@ x Une primo-infection par le VIH est hors de cause ⇄ Une primo-infection par l
 = Arguments cliniques pour une myasthénie devant une diplopie ? ⇒ Diplopie variable dans la journée ; Aggravation en fin de journée ; Ptosis à bascule
 ~ Vision double : quels éléments évoquent la myasthénie ?
 ~ Diplopie fluctuante : que chercher pour une myasthénie ?
+~ Diplopie sans douleur ni mydriase : quels indices de bloc neuromusculaire ?
 
 @ r61-dipl-myasth-tests
 = Examens pour confirmer une myasthénie oculaire ? ⇒ Anticorps anti-récepteurs de l’acétylcholine ; Électromyogramme avec stimulation répétitive ; Test au glaçon
 ~ Ptosis variable avec la fatigue : quels tests demander ?
 ~ Myasthénie limitée aux yeux : comment la prouver ?
+~ Diplopie fatigable : quels examens confirment le bloc postsynaptique ?
 
 @ r61-dipl-o-mya2
 = Myasthénie oculaire pure : anticorps anti-RACh ? ⇒ Parfois négatifs
@@ -1068,6 +1073,7 @@ x Une primo-infection par le VIH est hors de cause ⇄ Une primo-infection par l
 = Paralysie complète du III : muscles oculomoteurs dont l’action est conservée ? ⇒ Droit latéral ; Oblique supérieur
 ~ III complètement paralysé : quels muscles de l’œil marchent encore ?
 ~ Quels muscles oculomoteurs ne dépendent pas du III ?
+~ Œil dévié en dehors avec ptosis complet : quels muscles agissent encore ?
 
 @ r61-dipl-tete
 = Associe chaque paralysie à la position compensatrice de la tête. ⇒ VI : tête tournée côté atteint ; IV : inclinée côté sain
@@ -1742,6 +1748,7 @@ x Le diabète protège du III ⇄ Le diabète peut léser le III en épargnant l
 = Vertige aigu : signes en faveur d’une origine centrale ? ⇒ Nystagmus vertical ; Skew deviation ; Head impulse test normal
 ~ Vertige aigu : quels signes font craindre un AVC ?
 ~ HINTS : quels résultats inquiètent ?
+~ Grand vertige aux urgences : quels signes oculaires imposent une IRM ?
 
 @ r61-vert-g3-lip1
 = Plainte et terme sémiologique : appariez. ⇒ Appariement
@@ -1876,6 +1883,7 @@ x Le diabète protège du III ⇄ Le diabète peut léser le III en épargnant l
 = Maladie de Ménière : symptômes de la crise ? ⇒ Vertige rotatoire de quelques heures ; Acouphènes ; Surdité fluctuante
 ~ Maladie de Ménière : que ressent-on pendant une crise ?
 ~ Quels symptômes reviennent ensemble dans la maladie de Ménière ?
+~ Hydrops endolymphatique : quelle association de symptômes pendant l’accès ?
 
 @ r61-vert-semont
 = Traitement d’un VPPB du canal postérieur ? ⇒ Manœuvre libératoire
@@ -1898,6 +1906,7 @@ x Le diabète protège du III ⇄ Le diabète peut léser le III en épargnant l
 ~ Névrite vestibulaire : combien de temps tout tourne-t-il ?
 ~ Vertige d’un nerf vestibulaire enflammé : quelle durée ?
 - Une trentaine de secondes / Trois à six mois
+~ Déficit vestibulaire brutal unilatéral : combien de temps dure la phase aiguë ?
 
 @ r61-vert-t3-ter1
 = Vertige : éléments du terrain à préciser à l’interrogatoire ? ⇒ Médicaments ; Antécédent de migraine ; Facteurs de risque vasculaire
@@ -2092,11 +2101,13 @@ x Une faiblesse d’un bras est habituelle ⇄ Une faiblesse d’un bras fait cr
 = Sujet âgé « vertigineux » sans rotation : causes fréquentes ? ⇒ Hypotension orthostatique ; Neuropathie périphérique ; Troubles visuels
 ~ Personne âgée « qui a la tête qui tourne » sans tourner : pourquoi ?
 ~ Instabilité du sujet âgé sans vrai vertige : quelles causes ?
+~ Patient de 82 ans qui tangue sans tournis : quelles étiologies ?
 
 @ r61-vert-z2-ps1
 = Plaintes correspondant à des pseudo-vertiges ? ⇒ Tête vide ; Instabilité à la marche ; Lipothymie
 ~ « J’ai des vertiges » : quelles plaintes n’en sont pas ?
 ~ Faux vertiges : que décrit alors le patient ?
+~ Motif « vertiges » sans sensation rotatoire : que rapporte le patient ?
 
 # --- item 104 ---
 
@@ -2232,6 +2243,7 @@ x Une faiblesse d’un bras est habituelle ⇄ Une faiblesse d’un bras fait cr
 = NORB : signes cliniques ? ⇒ Douleur aux mouvements oculaires ; Dyschromatopsie rouge-vert ; Baisse visuelle subaiguë unilatérale
 ~ Nerf optique enflammé : que décrit le patient ?
 ~ Jeune femme, œil qui voit moins bien en quelques jours : quels signes de NORB ?
+~ Névrite optique rétrobulbaire : quels symptômes et quel examen ?
 
 @ r61-sep-l-epi1
 = SEP : chiffres français, vrai ou faux ? ⇒ Évaluer
@@ -2399,6 +2411,7 @@ x La baisse de vision est en général définitive ⇄ La vision remonte le plus
 = Durée minimale de symptômes neurologiques définissant une poussée de SEP ? ⇒ 24 heures
 ~ SEP : combien de temps doit durer un symptôme pour être une poussée ?
 ~ Place la durée minimale d’une poussée de SEP.
+~ Nouveau symptôme dans une SEP : persistance d’au moins combien d’heures ?
 
 @ r61-sep-poussee-tt
 = Traitement d’une poussée invalidante de SEP ? ⇒ Bolus de méthylprednisolone
@@ -2473,11 +2486,13 @@ x Les corticoïdes sont donnés en collyre ⇄ Les corticoïdes sont donnés en 
 ~ Fièvre et ancienne faiblesse qui revient dans une SEP : que faire ?
 ~ Pseudo-poussée : quel traitement ?
 - Hospitaliser pour immunoglobulines / Faire une ponction lombaire
+~ Aggravation d’une SEP pendant une infection : quelle attitude ?
 
 @ r61-sep-symptomes
 = Symptômes révélateurs fréquents d’une SEP ? ⇒ Névrite optique rétrobulbaire ; Paresthésies d’un membre ; Diplopie
 ~ SEP : par quels signes commence-t-elle souvent ?
 ~ Première poussée de SEP : de quoi se plaint le malade ?
+~ Femme de 30 ans : quels symptômes neurologiques révèlent souvent une SEP ?
 
 @ r61-sep-t-irm1
 = IRM de SEP : localisations typiques ? ⇒ Périventriculaires ; Juxtacorticales ; Sous-tentorielles ; Médullaires
@@ -3205,6 +3220,7 @@ x Le patient se rappelle la crise ⇄ Le patient ne garde aucun souvenir de la c
 = Épilepsie absence de l’enfant : caractéristiques ? ⇒ Ruptures de contact de 5-15 s ; Pluriquotidiennes ; Développement normal
 ~ Enfant qui « bugue » quelques secondes : quels traits évoquent des absences ?
 ~ Absences de l’enfant : comment se présentent-elles ?
+~ Écolier « dans la lune » : quels traits d’épilepsie absence ?
 
 @ r61-epi-i-fdr1
 = Épileptique connu : facteurs favorisant une crise ? ⇒ Privation de sommeil ; Sevrage alcoolique ; Bupropion ; Stimulation lumineuse intermittente
@@ -3841,6 +3857,7 @@ x Un traitement de fond est commencé ⇄ Aucun traitement de fond n’est comme
 = Symptômes pouvant révéler une maladie de Parkinson ? ⇒ Tremblement de repos d’une main ; Micrographie ; Trouble du comportement en sommeil paradoxal
 ~ Par quoi une maladie de Parkinson peut-elle commencer ?
 ~ Parkinson débutant : quels premiers signes ?
+~ Maladie de Parkinson : quels motifs de première consultation ?
 
 @ r61-pk-f-cm1
 = Parkinson : durée habituelle de la phase de lune de miel ? ⇒ 3 à 8 ans
@@ -3858,6 +3875,7 @@ x Un traitement de fond est commencé ⇄ Aucun traitement de fond n’est comme
 = Médicaments antidopaminergiques « cachés » induisant un parkinsonisme ? ⇒ Métoclopramide ; Flunarizine ; Alimémazine
 ~ Quels médicaments bloquent la dopamine sans être vendus comme neuroleptiques ?
 ~ Parkinsonisme sans antipsychotique : quels médicaments suspecter ?
+~ Antiémétique, antivertigineux ou sirop sédatif : lesquels donnent un parkinsonisme ?
 
 @ r61-pk-g3-dysk1
 = Parkinson avec fluctuations de fin de dose : options ? ⇒ Fractionner la lévodopa ; Ajouter un ICOMT ; Stimulation cérébrale profonde si sévère
@@ -3891,6 +3909,7 @@ x Un traitement de fond est commencé ⇄ Aucun traitement de fond n’est comme
 = Médicaments pourvoyeurs de syndrome parkinsonien ? ⇒ Métoclopramide ; Flunarizine ; Halopéridol
 ~ Quels médicaments peuvent donner un syndrome parkinsonien ?
 ~ Patient devenu raide et lent : quels traitements suspecter ?
+~ Tremblement et rigidité après une nouvelle ordonnance : quelles molécules en cause ?
 
 @ r61-pk-o-phy1
 = Parkinson : perte neuronale à l’apparition des signes moteurs ? ⇒ ≈ 50 à 60 %
@@ -3968,12 +3987,14 @@ x Un traitement de fond est commencé ⇄ Aucun traitement de fond n’est comme
 = Signes non moteurs précédant les troubles moteurs ? ⇒ Hyposmie ; Constipation chronique ; Gestes violents pendant les rêves
 ~ Parkinson : quels signes viennent des années avant le tremblement ?
 ~ Nez, intestin, sommeil : quels signes annoncent un Parkinson ?
+~ Phase prodromique de la maladie de Parkinson : quels symptômes ?
 
 @ r61-pk-r3-akr1
 = Syndrome parkinsonien iatrogène : présentation clinique typique ? ⇒ Akinéto-rigide symétrique
 ~ À quoi ressemble un parkinsonisme causé par un médicament ?
 ~ Parkinsonisme sous neuroleptique : quel aspect ?
 - Chorée des quatre membres / Tremblement d’action isolé
+~ Neuroleptiques et syndrome extrapyramidal : quelle forme clinique domine ?
 
 @ r61-pk-r3-epa1
 = Maladie de Parkinson : symptôme inaugural trompeur d’allure rhumatologique ? ⇒ Douleur d’épaule
@@ -4557,6 +4578,7 @@ x Une atrophie prouve la maladie ⇄ Une atrophie peut avoir d’autres causes
 ~ Hydrocéphalie du sujet âgé : quel test dit si une valve aidera ?
 ~ Retirer du LCS et revoir la marche : quel test ?
 - Potentiels évoqués auditifs / Épreuve de marche de 6 minutes
+~ Triade de Hakim et Adams : quel geste prédit l’effet de la dérivation ?
 
 @ r61-conf-c3-datscan1
 = Démence à corps de Lewy suspectée : résultat attendu au DaTscan ? ⇒ Hypofixation striatale
@@ -4677,12 +4699,14 @@ x Une atrophie prouve la maladie ⇄ Une atrophie peut avoir d’autres causes
 ~ Alzheimer débutant : qu’oublie-t-on d’abord ?
 ~ Il oublie ce qu’il a fait hier : quelle mémoire flanche ?
 - Mémoire sensorielle / Mémoire des gestes appris
+~ Test des cinq mots échoué malgré l’indiçage : quelle mémoire est touchée ?
 
 @ r61-conf-r3-esa1
 = Équipe spécialisée Alzheimer (ESA) : stade de la maladie concerné ? ⇒ Léger à modéré
 ~ Séances à domicile d’une ESA : à quel stade d’Alzheimer ?
 ~ À quel moment de la maladie prescrire une équipe spécialisée ?
 - Modéré à sévère / Dès la plainte de mémoire
+~ Réhabilitation cognitive par une ESA : pour quelle sévérité de maladie ?
 
 @ r61-conf-s-neu1
 = Confusion après une crise convulsive généralisée : explication ? ⇒ État post-critique
@@ -4920,12 +4944,14 @@ x Une benzodiazépine est donnée en première intention ⇄ Les benzodiazépine
 = Imagerie d’une hydrocéphalie chronique de l’adulte ? ⇒ Dilatation ventriculaire disproportionnée ; Sillons serrés de la convexité ; Hypersignaux périventriculaires
 ~ Hydrocéphalie à pression normale : que montre l’IRM ?
 ~ Gros ventricules du sujet âgé : quels signes d’hydrocéphalie chronique ?
+~ Marche, urines, mémoire altérées : quels signes IRM d’hydrocéphalie ?
 
 @ r61-conf2-hsd
 = Aspect scanner typique d’un hématome sous-dural chronique ? ⇒ Croissant hypodense de la convexité
 ~ Hématome sous-dural ancien au scanner : quel aspect ?
 ~ Scanner d’un vieil homme tombé il y a un mois : quelle image d’hématome sous-dural ?
 - Cavité ronde du cervelet / Sang dans les citernes
+~ Chute oubliée, confusion progressive : quelle image péricérébrale au scanner ?
 
 @ r61-conf2-imagerie
 = Imagerie cérébrale devant un trouble cognitif : vrai ou faux ? ⇒ IRM systématique devant une démence ; scanner orienté dans la confusion
@@ -4938,6 +4964,7 @@ x Une benzodiazépine est donnée en première intention ⇄ Les benzodiazépine
 = Causes neurologiques de confusion ? ⇒ Hématome sous-dural ; État de mal non convulsif ; Méningo-encéphalite herpétique
 ~ Confusion : quelles maladies du cerveau chercher ?
 ~ Quelles urgences neurologiques se cachent derrière une confusion ?
+~ Syndrome confusionnel d’origine cérébrale : quelles étiologies ?
 
 @ r61-conf2-nucleaire
 = Associe chaque examen de médecine nucléaire à son indication. ⇒ TEP-FDG, DaTscan, scintigraphie MIBG
@@ -5839,6 +5866,7 @@ x La plupart des nourrissons font leurs nuits à 1 mois ⇄ Les nuits complètes
 = Prévention de la mort inattendue du nourrisson : couchage ? ⇒ Sur le dos ; Lit à part dans la chambre des parents ; Sans oreiller ni couette
 ~ Coucher un nourrisson sans danger : comment ?
 ~ Mort inattendue du nourrisson : quelles règles de couchage ?
+~ Sortie de maternité : quelles consignes de literie et de position ?
 
 @ r61-somm-i-enf1
 = Enfant ronfleur : quels signes orientent vers un SAOS ? ⇒ Respiration buccale ; Troubles de l’attention ; Hyperextension du cou pendant le sommeil ; Énurésie secondaire
@@ -5900,6 +5928,7 @@ x La plupart des nourrissons font leurs nuits à 1 mois ⇄ Les nuits complètes
 = Sommeil du nourrisson : conseils de prévention ? ⇒ Couchage sur le dos ; Matelas ferme sans oreiller ; Lit à part dans la chambre des parents ; Coucher somnolent mais éveillé
 ~ Sommeil du bébé : que conseiller aux parents ?
 ~ Bébé au lit : quels bons conseils ?
+~ Installer un nourrisson pour la nuit : quelles recommandations ?
 
 @ r61-somm-o-def1
 = Trouble du sommeil et exemple : appariez. ⇒ Appariement
@@ -5931,6 +5960,7 @@ x La plupart des nourrissons font leurs nuits à 1 mois ⇄ Les nuits complètes
 = Mesures de prévention des troubles du sommeil chez l’enfant ? ⇒ Rituel du coucher régulier ; Pas d’écran dans la chambre ; Couchage sur le dos
 ~ Aider un enfant à bien dormir : quelles habitudes ?
 ~ Sommeil de l’enfant : que conseiller ?
+~ Enfant qui refuse de dormir : quelles règles d’hygiène du sommeil ?
 
 @ r61-somm-q-amyg1
 = SAOS de l’enfant par hypertrophie adéno-amygdalienne : traitement ? ⇒ Adénoamygdalectomie
@@ -5995,6 +6025,7 @@ x La plupart des nourrissons font leurs nuits à 1 mois ⇄ Les nuits complètes
 = Règles comportementales contre l’insomnie chronique ? ⇒ Se lever si l’endormissement tarde ; Lit réservé au sommeil ; Heure de lever fixe
 ~ Mal dormir : quelles habitudes adopter ?
 ~ Insomnie : quels conseils de comportement ?
+~ Thérapie comportementale de l’insomnie : quelles consignes donner ?
 
 @ r61-somm-s-adeno1
 = Hypertrophie adénoïdienne : complication otologique classique ? ⇒ Otites séromuqueuses récidivantes
@@ -6472,6 +6503,7 @@ x Percer les boutons accélère la guérison ⇄ Percer les boutons laisse des c
 ~ Bulles : où prélever la peau pour l’immunofluorescence ?
 ~ Quel endroit biopsier pour chercher les dépôts d’anticorps ?
 - Toit de la bulle seul / Croûte
+~ Suspicion de pemphigoïde : quelle zone cutanée pour l’IFD ?
 
 @ r61-dbai-argumenter
 = Argument en faveur d’une pemphigoïde bulleuse ou d’un pemphigus vulgaire ? ⇒ Pemphigoïde : sujet âgé, prurit, bulles tendues ; pemphigus : érosions buccales, Nikolsky positif
@@ -6545,6 +6577,7 @@ x Percer les boutons accélère la guérison ⇄ Percer les boutons laisse des c
 = Biopsies d’une dermatose bulleuse : modalités correctes ? ⇒ Biopsie avant immunosuppresseur si possible ; Fragment d’IFD non fixé dans le formol ; IFD sur peau péri-bulleuse
 ~ Biopsier une maladie bulleuse : quelles règles ?
 ~ Bulles : comment bien faire les prélèvements ?
+~ Prélèvements cutanés d’une bulle auto-immune : quelles précautions ?
 
 @ r61-dbai-o3-bio1
 = Associer chaque biopsie de dermatose bulleuse à son site et son transport ⇒ Appariement
@@ -6591,12 +6624,14 @@ x Percer les boutons accélère la guérison ⇄ Percer les boutons laisse des c
 = Pemphigoïde bulleuse : maladies associées fréquentes ? ⇒ Démence ; Maladie de Parkinson ; Antécédent d’AVC
 ~ Patient avec pemphigoïde : quelles maladies a-t-il souvent aussi ?
 ~ Sur quel terrain neurologique survient la pemphigoïde ?
+~ Pemphigoïde du sujet âgé : quelles comorbidités rechercher ?
 
 @ r61-dbai-s3-ifd1
 = Biopsie pour immunofluorescence directe : milieu de transport ? ⇒ Liquide de Michel ou congélation
 ~ Biopsie pour immunofluorescence : dans quel milieu l’envoyer ?
 ~ Comment transporter une biopsie destinée à l’IFD ?
 - Eau distillée / Bouillon d’hémoculture
+~ Fragment cutané pour IFD : comment l’acheminer au laboratoire ?
 
 @ r61-dbai-u-bul1
 = Érosion arrondie bordée d’une collerette épidermique : lésion initiale ? ⇒ Bulle rompue
@@ -7049,6 +7084,7 @@ x Percer les boutons accélère la guérison ⇄ Percer les boutons laisse des c
 = Nécrolyse épidermique toxique : mesures de prise en charge ? ⇒ Arrêt des médicaments suspects ; Transfert en centre spécialisé ; Déclaration de pharmacovigilance
 ~ Peau qui se décolle après un médicament : quelles mesures ?
 ~ Lyell : que faire dès le diagnostic ?
+~ Décollement cutané de 35 % : quelle prise en charge immédiate ?
 
 @ r61-toxi-c-typ1
 = Délai après la prise et type de réaction : appariez. ⇒ Appariement
@@ -7120,6 +7156,7 @@ x Percer les boutons accélère la guérison ⇄ Percer les boutons laisse des c
 = Signes de nécrolyse épidermique (Stevens-Johnson, Lyell) ? ⇒ Signe de Nikolsky ; Décollement épidermique ; Fièvre
 ~ Lyell débutant : quels signes ?
 ~ Peau qui se détache après un médicament : que trouve-t-on ?
+~ Toxidermie grave : quels signes d’atteinte épidermique extensive ?
 
 @ r61-toxi-q2-urt1
 = Urticaire médicamenteuse : délais et gravité, vrai ou faux ? ⇒ Vrai/Faux
@@ -7144,12 +7181,14 @@ x Les lésions sont fixes pendant 7 jours ⇄ Les lésions sont fugaces, moins d
 ~ Gorge gonflée sous ramipril, pas de plaques : quel traitement ?
 ~ Quel antagoniste de la bradykinine traite cet œdème ?
 - Montélukast / Omalizumab
+~ Œdème bradykinique des voies aériennes : quelle molécule injecter ?
 
 @ r61-toxi-s3-mor1
 = Syndrome de Lyell : mortalité approximative ? ⇒ Environ 20 à 25 %
 ~ Combien de patients meurent d’un Lyell ?
 ~ Nécrolyse étendue : quel taux de décès ?
 - Environ 50 % / Environ 1 pour 1 000
+~ Pronostic vital d’une nécrolyse épidermique toxique : quelle létalité ?
 
 @ r61-toxi-t3-ci1
 = Urticaire médicamenteuse confirmée par le bilan allergologique : conséquence ? ⇒ Contre-indication définitive
@@ -7533,17 +7572,20 @@ x L’automédication ne compte pas ⇄ L’automédication est recherchée
 = Quelles caractéristiques décrivent le psoriasis en plaques classique ? ⇒ Plaques érythématosquameuses bien limitées ; Faces d’extension des coudes et genoux ; Région lombosacrée ; Atteinte du cuir chevelu sans alopécie
 ~ Psoriasis banal : à quoi ressemble-t-il et où siège-t-il ?
 ~ Psoriasis vulgaire : quels traits de peau et quels sièges ?
+~ Dermatose squameuse chronique : quels caractères et quelles localisations pour un psoriasis ?
 
 @ r61-psor-a3-koe1
 = Psoriasis en plaques typique : place de la biopsie cutanée ? ⇒ En cas de doute diagnostique
 ~ Psoriasis : quand faut-il biopsier ?
 ~ Plaques de psoriasis : dans quel cas prélever ?
 - À chaque poussée / Dès que les coudes sont atteints
+~ Lésions squameuses des coudes : quand recourir à l’histologie ?
 
 @ r61-psor-associations
 = Quelles pathologies sont associées au psoriasis ? ⇒ Syndrome métabolique ; Maladie cardiovasculaire ; Maladie de Crohn ; Dépression ; Consommation excessive d’alcool
 ~ Psoriasique : quelles autres maladies chercher ?
 ~ Quelles comorbidités accompagnent le psoriasis ?
+~ Suivi d’un patient psoriasique : quelles comorbidités dépister ?
 
 @ r61-psor-c3-grav1
 = Érythrodermie psoriasique : risques ? ⇒ Troubles hydroélectrolytiques ; Surinfection ; Hypothermie
@@ -8043,6 +8085,7 @@ x La maladie est contagieuse ⇄ La maladie n’est pas contagieuse
 = Quelles mesures préviennent les complications précoces du décubitus ? ⇒ Verticalisation précoce ; Changements de position réguliers ; Matelas adapté au risque d’escarre ; Prévention thromboembolique selon le risque
 ~ Patient couché : comment éviter les premières complications ?
 ~ Alitement récent : quelles mesures prendre tout de suite ?
+~ Premiers jours d’alitement : quelles mesures instaurer ?
 
 @ r61-imob-s-fdr1
 = Escarre : facteur extrinsèque majeur ? ⇒ Pression prolongée
@@ -8215,6 +8258,7 @@ x Il faut masser les rougeurs ⇄ Masser une rougeur aggrave la peau
 = Quels symptômes composent le syndrome climatérique ? ⇒ Bouffées de chaleur ; Sueurs nocturnes ; Troubles du sommeil ; Sécheresse vaginale
 ~ Ménopause : de quoi les femmes se plaignent-elles ?
 ~ Carence œstrogénique : quels symptômes ?
+~ Femme de 51 ans aménorrhéique : quels symptômes de carence hormonale ?
 
 @ r61-meno-a-iop1
 = Ménopause précoce : causes et traitement, vrai ou faux ? ⇒ Évaluer
@@ -8241,6 +8285,7 @@ x Il faut masser les rougeurs ⇄ Masser une rougeur aggrave la peau
 = Quelles sont les contre-indications du THM ? ⇒ Antécédent de cancer du sein ; Antécédent d’AVC ischémique ; Saignement génital inexpliqué ; Hépatopathie sévère
 ~ THM : à qui l’interdire ?
 ~ Quelles femmes ne doivent pas recevoir de THM ?
+~ Prescrire un traitement hormonal de la ménopause : quels antécédents l’excluent ?
 
 @ r61-meno-d3-and1
 = Hypogonadisme de l’homme âgé : diagnostic, vrai ou faux ? ⇒ Vrai/Faux
@@ -8282,6 +8327,7 @@ x Il faut masser les rougeurs ⇄ Masser une rougeur aggrave la peau
 = Quels conseils donner à une femme ménopausée ? ⇒ Activité physique régulière ; Apports calciques suffisants ; Arrêt du tabac ; Mammographie de dépistage
 ~ Ménopause : quelles habitudes recommander ?
 ~ Femme ménopausée : quelle hygiène de vie, quel dépistage ?
+~ Consultation de ménopause : quelles mesures de prévention proposer ?
 
 @ r61-meno-i-thm1
 = Traitement hormonal de la ménopause : principes ? ⇒ 17-bêta-estradiol ; Voie transdermique préférée ; Progestérone naturelle micronisée ; Dose minimale efficace
@@ -8742,6 +8788,7 @@ x Il faut masser les rougeurs ⇄ Masser une rougeur aggrave la peau
 = Hypertrophie bénigne de prostate : situations justifiant un avis urologique ? ⇒ Toucher rectal suspect ; Intolérance du traitement médical ; Diverticule vésical
 ~ HBP : quand envoyer chez l’urologue ?
 ~ Prostate bénigne suivie en ville : quels éléments font demander un avis ?
+~ Troubles mictionnels bénins : quelles situations dépassent le généraliste ?
 
 @ r61-hbpr-l-trt1
 = Traitement et caractéristique : appariez. ⇒ Appariement
@@ -8825,6 +8872,7 @@ x Il faut masser les rougeurs ⇄ Masser une rougeur aggrave la peau
 = Bilan biologique de première intention d’une ostéoporose ? ⇒ Calcémie ; Créatininémie ; 25-OH vitamine D
 ~ Ostéoporose : quelles prises de sang d’abord ?
 ~ Os fragile : que doser avant de traiter ?
+~ Fracture vertébrale ostéoporotique : quel bilan sanguin initial ?
 
 @ edn-128-chutes
 = Mesures hygiéno-diététiques dans l’ostéoporose ? ⇒ Apports calciques alimentaires suffisants ; Prévention des chutes ; Arrêt du tabac
@@ -8846,11 +8894,13 @@ x Il faut masser les rougeurs ⇄ Masser une rougeur aggrave la peau
 = Signes évocateurs d’ostéomalacie ? ⇒ Stries de Looser-Milkman ; Hypophosphatémie ; Faiblesse musculaire proximale
 ~ Os mous par manque de vitamine D : quels signes ?
 ~ Ostéomalacie : que montrent la radio et le sang ?
+~ Défaut de minéralisation osseuse : quels signes cliniques, biologiques et radiologiques ?
 
 @ r61-osp-a3-bil1
 = Ostéoporose : dosages pour éliminer une cause maligne ou secondaire ? ⇒ Électrophorèse des protéines ; Calciurie des 24 heures ; 25-OH vitamine D
 ~ Os fragile : que doser pour ne pas rater un myélome ?
 ~ Ostéoporose : quel bilan pour une cause cachée ?
+~ Fracture de fragilité : quels dosages écartent une ostéopathie maligne ou carentielle ?
 
 @ r61-osp-a3-mhd1
 = Ostéoporose, poids, vision et alcool : vrai ou faux ? ⇒ Vrai/Faux
@@ -10692,6 +10742,7 @@ x Un MMSE bas suffit à affirmer un Alzheimer ⇄ Un MMSE bas appelle un bilan c
 = Trouble neurocognitif : médicaments à réduire en priorité ? ⇒ Hydroxyzine ; Oxybutynine ; Benzodiazépines
 ~ Mémoire fragile : quels médicaments arrêter d’abord ?
 ~ Trouble neurocognitif : quelles prescriptions aggravent la cognition ?
+~ Plainte mnésique et polymédication : quelles molécules déprescrire en premier ?
 
 @ r61-v69-132-01
 = Fille salariée qui aide son père dément : quel congé demander ? ⇒ Congé de proche aidant
@@ -11190,6 +11241,7 @@ x Une image normale prouve qu’elle est inventée ⇄ Une image normale n’exc
 = Modalités de prescription de la gabapentine et de la prégabaline ? ⇒ Titration progressive ; Adaptation à la fonction rénale ; Risque de somnolence
 ~ Gabapentine ou prégabaline : comment les prescrire ?
 ~ Gabapentinoïdes : quelles précautions ?
+~ Antiépileptique dans la douleur neuropathique : quelles règles de prescription ?
 
 @ r61-alg-al
 = Signes précoces d’une toxicité systémique des anesthésiques locaux ? ⇒ Paresthésies péribuccales ; Goût métallique ; Acouphènes
@@ -11245,11 +11297,13 @@ x Une image normale prouve qu’elle est inventée ⇄ Une image normale n’exc
 = Patient sous opioïde fort : messages éducatifs ? ⇒ Laxatif associé ; Signaler une somnolence ; Interdose en cas d’accès douloureux
 ~ Morphine à la maison : que dire au patient ?
 ~ Opioïde fort prescrit : quels conseils donner ?
+~ Sortie sous morphine LP : quelles consignes au patient ?
 
 @ r61-alg-etp
 = Messages d’éducation pour un patient sous opioïde fort ? ⇒ Distinguer traitement de fond et interdoses ; Prendre le laxatif chaque jour ; Signaler une somnolence inhabituelle
 ~ Patient sous morphine : que doit-il avoir compris ?
 ~ Opioïde fort : quels points vérifier en éducation du patient ?
+~ Éducation thérapeutique et opioïdes : quelles compétences attendre du patient ?
 
 @ r61-alg-f-mm1
 = Analgésie multimodale postopératoire : technique à associer aux antalgiques ? ⇒ Anesthésie locorégionale
@@ -11761,6 +11815,7 @@ x Le soignant estime mieux que le patient ⇄ Le patient estime mieux sa douleur
 = Obligations du décret anesthésie de 1994 ? ⇒ Consultation plusieurs jours avant l’acte programmé ; Visite pré-anesthésique avant l’acte ; Surveillance en SSPI
 ~ Décret de 1994 : qu’impose-t-il ?
 ~ Sécurité anesthésique : que rend obligatoire la loi ?
+~ Anesthésie programmée : quelles garanties réglementaires depuis 1994 ?
 
 @ r61-anst-g3-al1
 = Toxicité systémique des anesthésiques locaux : prise en charge ? ⇒ Émulsion lipidique IV ; Benzodiazépine si convulsions ; Arrêt de l’injection
@@ -13348,6 +13403,7 @@ x Les somnifères se donnent pendant un an ⇄ Un somnifère ne se donne que que
 = Moyens de réduire la douleur de l’injection chez le nourrisson ? ⇒ Allaitement pendant l’injection ; Crème lidocaïne-prilocaïne ; Vaccin le plus douloureux en dernier
 ~ Vacciner un bébé en lui faisant moins mal : comment ?
 ~ Injection du nourrisson : quelles mesures antalgiques ?
+~ Séance de vaccination à 2 mois : comment atténuer la douleur ?
 
 @ r61-vacc-ei
 = Effets indésirables des vaccins : vrai ou faux ? ⇒ Surtout locaux et fièvre ; ROR : fièvre et éruption à J5-J12 ; anaphylaxie rare
@@ -13646,11 +13702,13 @@ x Un vaccin inactivé peut donner la maladie ⇄ Un vaccin inactivé ne donne pa
 = Fièvre sans diagnostic : situations justifiant une antibiothérapie immédiate ? ⇒ Purpura fulminans ; Choc septique ; Neutropénie fébrile
 ~ Fièvre sans cause trouvée : quand donner un antibiotique tout de suite ?
 ~ Quelles fièvres imposent un antibiotique dans l’heure ?
+~ Fièvre aiguë : devant quels tableaux traiter sans attendre les résultats ?
 
 @ lot-147-04
 = Examens de première intention devant une fièvre aiguë sans point d’appel de l’adulte ? ⇒ Hémocultures ; Hémogramme ; Frottis et goutte épaisse si retour de zone palustre
 ~ Fièvre nue de l’adulte : quel premier bilan ?
 ~ Fièvre sans foyer : quels examens d’abord ?
+~ Adulte fébrile sans foyer clinique : quels examens prescrire initialement ?
 
 @ lot-147-08
 = Nouveau-né de 15 jours fébrile à 38,4 °C : conduite ? ⇒ Hospitalisation ; Hémocultures ; Antibiothérapie intraveineuse probabiliste
@@ -13686,6 +13744,7 @@ x Un vaccin inactivé peut donner la maladie ⇄ Un vaccin inactivé ne donne pa
 ~ Fièvre : quand prélever les hémocultures ?
 ~ Hémocultures et traitement : dans quel ordre ?
 - Une heure après l’antibiotique / À la sortie de l’hôpital
+~ Suspicion de bactériémie : à quel moment piquer pour les cultures ?
 
 @ r61-fiev-f3-ter1
 = Fièvre aiguë : terrains imposant une évaluation urgente ? ⇒ Asplénie ; Neutropénie ; Nourrisson de moins de 3 mois
@@ -13911,6 +13970,7 @@ x Toute fièvre de 24 heures mérite un antibiotique ⇄ La plupart des fièvres
 ~ Petit de {12-24} mois fiévreux, bien portant par ailleurs : que tester ?
 ~ Fièvre isolée à {12-24} mois : quel test simple ?
 - Radiographie de l’abdomen / Ionogramme complet
+~ Fièvre nue entre 1 et 2 ans : quel examen simple au cabinet ?
 
 @ r61-fiev-z2-pal1
 = Fièvre au retour d’une zone d’endémie : délai du résultat du frottis-goutte épaisse ? ⇒ Dans les 2 heures
@@ -14290,6 +14350,7 @@ x Une radiographie des sinus est nécessaire au diagnostic ⇄ Le diagnostic de 
 ~ Allergique à la pénicilline mais tolérant les céphalosporines : que donner pour une sinusite ?
 ~ Sinusite maxillaire : céphalosporine orale de remplacement ?
 - Céfixime / Cotrimoxazole en première intention
+~ Sinusite et allergie aux pénicillines : quelle molécule orale choisir ?
 
 @ r61-sin-s3-eth1
 = Ethmoïdite aiguë de l’enfant : localisation de l’œdème palpébral ? ⇒ Angle interne de l’œil
@@ -14302,6 +14363,7 @@ x Une radiographie des sinus est nécessaire au diagnostic ⇄ Le diagnostic de 
 ~ Rhume du bébé : quel sirop ne jamais donner ?
 ~ Avant 2 ans, quels fluidifiants bronchiques sont interdits ?
 - Vitamine D / Solution hypertonique nasale
+~ Nourrisson encombré : quelle classe médicamenteuse est proscrite ?
 
 @ r61-sin-t3-asp1
 = Ethmoïdite compliquée de l’enfant : collection à rechercher au scanner ? ⇒ Abcès sous-périosté
@@ -14865,6 +14927,7 @@ x L’œil est à l’abri ⇄ L’œil peut être menacé
 ~ Vésicules des paumes, des plantes et des gencives : quelle maladie ?
 ~ Coxsackie chez un petit enfant : quel tableau touche aussi les extrémités ?
 - Scarlatine / Maladie de Kawasaki
+~ Crèche, entérovirus, lésions buccales et palmoplantaires : quelle maladie ?
 
 @ r61-ang-c3-supp1
 = Angine : complications suppurées locorégionales ? ⇒ Abcès rétropharyngé ; Cellulite cervicale ; Syndrome de Lemierre
@@ -15479,6 +15542,7 @@ x Les membranes de la diphtérie se décollent facilement ⇄ Les membranes de l
 = Quels signes otoscopiques définissent l’OMA purulente ? ⇒ Tympan bombant ; Tympan opaque avec effacement des reliefs ; Otorrhée purulente ; Otoscopie bilatérale
 ~ OMA purulente : que voit-on au tympan ?
 ~ Regarder les tympans d’un enfant fébrile : quels éléments pour une OMA purulente ?
+~ Otoscopie d’un nourrisson fébrile : quels aspects font retenir l’OMA purulente ?
 
 @ r61-oto-abx-strategie
 = Antibiotique d’emblée ou pas d’antibiotique d’emblée ? ⇒ Antibiotique : OMA purulente avant 2 ans ou bruyante ; pas : OMA congestive, séromuqueuse
@@ -15507,6 +15571,7 @@ x Les membranes de la diphtérie se décollent facilement ⇄ Les membranes de l
 = Otite externe aiguë : signes ? ⇒ Douleur à la traction du pavillon ; Douleur à la pression du tragus ; Conduit auditif œdématié
 ~ Otite du baigneur : que trouve-t-on ?
 ~ Conduit de l’oreille infecté : quels signes à l’examen ?
+~ Oreille douloureuse après la piscine : quels signes d’otite externe ?
 
 @ r61-oto-c-ab1
 = Situation d’OMA de l’enfant et traitement : appariez. ⇒ Appariement
@@ -15565,6 +15630,7 @@ x Les membranes de la diphtérie se décollent facilement ⇄ Les membranes de l
 ~ Enfant malentendant à 35 dB, liquide derrière les tympans depuis 4 mois : que proposer ?
 ~ Otite séreuse qui dure et gêne l’audition : quel traitement ?
 - Appareillage auditif définitif / Lavages d’oreille
+~ Otite séreuse chronique avec hypoacousie bilatérale : quelle intervention ?
 
 @ r61-oto-otalgie
 = Otalgie avec otoscopie normale chez un fumeur : à quoi penser ? ⇒ Cancer du pharyngolarynx
@@ -15625,6 +15691,7 @@ x Les membranes de la diphtérie se décollent facilement ⇄ Les membranes de l
 ~ Quand poser des yoyos à un enfant ?
 ~ Otite séromuqueuse : quel critère fait poser des aérateurs ?
 - Otite aiguë unique / Rhume prolongé
+~ Yoyos : quel retentissement auditif en justifie la pose ?
 
 @ r61-oto-t-cmp1
 = Mastoïdite aiguë : signes ? ⇒ Décollement du pavillon ; Comblement du sillon rétroauriculaire ; Tuméfaction inflammatoire
@@ -16215,18 +16282,21 @@ x Un corticoïde oral à vie est la base ⇄ Un dermocorticoïde très fort est 
 ~ Tympan bombé et purulent à {8-20} mois : que prescrire ?
 ~ Otite moyenne aiguë avant 2 ans : quel antibiotique et combien de temps ?
 - Azithromycine, 3 jours / Gouttes auriculaires antibiotiques, 7 jours / Cotrimoxazole, 5 jours
+~ Nourrisson avec OMA purulente : quelle ordonnance antibiotique ?
 
 @ r61-meno-andro-def
 = Comment définit-on le déficit androgénique lié à l’âge ? ⇒ Symptômes évocateurs et testostérone basse confirmée
 ~ Que faut-il pour parler d’andropause ?
 ~ Homme de 65 ans fatigué, libido basse : quels critères d’hypogonadisme ?
 - Prolactine élevée et gynécomastie / FSH basse avec testicules normaux / Libido basse sans dosage
+~ Hypogonadisme de l’homme âgé : sur quoi repose le diagnostic ?
 
 @ r61-dipl-mono-q
 = Diplopie persistant à l’occlusion de l’œil gauche : quel type ? ⇒ Monoculaire droite
 ~ Œil gauche caché, le patient voit toujours double : quel type ?
 ~ Vision double alors que seul l’œil droit regarde : comment la nommer ?
 - Binoculaire verticale / Binoculaire horizontale / Alternante
+~ Diplopie supprimée seulement par l’occlusion de l’œil droit : comment la nommer ?
 
 @ edn-115-01-v58
 = Définition d’une toxidermie ? ⇒ Atteinte cutanée due à un médicament
@@ -16288,26 +16358,31 @@ x Un corticoïde oral à vie est la base ⇄ Un dermocorticoïde très fort est 
 = Situations d’urgence devant une fièvre aiguë de l’adulte ? ⇒ Purpura extensif ; Fièvre sous chimiothérapie ; Confusion et polypnée
 ~ Adulte fébrile : quand agir sans délai ?
 ~ Fièvre récente : quels contextes imposent une prise en charge immédiate ?
+~ Adulte à 39,5 °C : quels éléments imposent des soins immédiats ?
 
 @ r61-fiev-urgence-enfant
 = Signes de gravité d’une fièvre chez l’enfant ? ⇒ Nourrisson de 3 semaines ; Purpura ; Enfant geignard et hypotonique
 ~ Enfant fébrile : qu’est-ce qui impose l’hôpital ?
 ~ 39 °C chez un petit : quels éléments t’alarment ?
+~ Fièvre du jeune enfant : quels critères inquiètent aux urgences ?
 
 @ r61-oto-externe-ttt
 = Quel traitement pour une otite externe non compliquée ? ⇒ Gouttes auriculaires antibiotiques ; Antalgiques ; Éviter l’eau dans l’oreille ; Nettoyage du conduit
 ~ Otite du baigneur : que prescrire et conseiller ?
 ~ Conduit auditif infecté, tympan normal : quelles mesures ?
+~ Douleur à la traction du pavillon après la piscine : quelle ordonnance ?
 
 @ r61-pk-video
 = Éléments observés orientant vers une maladie de Parkinson ? ⇒ Tremblement de repos d’une main ; Amimie ; Décrément d’amplitude au tapotement des doigts
 ~ Vidéo d’un patient lent et figé : quels signes repérer ?
 ~ Quels gestes ou postures font penser à un Parkinson ?
+~ En observant marcher et bouger ce patient, quels signes extrapyramidaux noter ?
 
 @ r61-pk-iatro
 = Médicaments pouvant induire un syndrome parkinsonien ? ⇒ Halopéridol ; Métoclopramide ; Flunarizine
 ~ Raideur et lenteur récentes : quels médicaments suspecter ?
 ~ Quels produits bloquent la dopamine et miment un Parkinson ?
+~ Syndrome parkinsonien symétrique : quels traitements rechercher sur l’ordonnance ?
 
 @ r61-dipl-iii
 = Signes d’une paralysie complète du III droit ? ⇒ Ptosis droit ; Œil droit dévié en bas et en dehors ; Mydriase droite aréactive
@@ -16325,6 +16400,7 @@ x Un corticoïde oral à vie est la base ⇄ Un dermocorticoïde très fort est 
 = Couchage du nourrisson : mesures préventives ? ⇒ Couchage sur le dos ; Turbulette sans couette ; Pièce à 18-20 °C
 ~ Faire dormir un bébé en sécurité : que conseiller ?
 ~ Prévenir la mort inattendue du nourrisson : quelles consignes de nuit ?
+~ Mort inattendue du nourrisson : quels conseils de couchage en maternité ?
 
 @ r61-somm-hygiene
 = Conseils d’hygiène du sommeil ? ⇒ Lever à heure fixe ; Pas d’écran avant le coucher ; Éviter la caféine l’après-midi
@@ -16346,21 +16422,25 @@ x Un corticoïde oral à vie est la base ⇄ Un dermocorticoïde très fort est 
 = Quels examens confirment une dermatose bulleuse auto-immune ? ⇒ Histologie d’une bulle récente ; Immunofluorescence directe sur peau périlésionnelle ; ELISA anti-BP180 ; Immunofluorescence indirecte sur sérum
 ~ Bulles d’origine auto-immune : comment le prouver ?
 ~ Pemphigoïde suspectée : quels prélèvements et dosages ?
+~ Bulles tendues chez un sujet âgé : quels examens prescrire ?
 
 @ r61-hbpr-avis
 = Situations justifiant un avis urologique dans l’HBP ? ⇒ Rétention urinaire ; Toucher rectal suspect ; Échec du traitement médical
 ~ Adénome de prostate : quand passer la main à l’urologue ?
 ~ Troubles urinaires de l’homme : quels éléments imposent le spécialiste ?
+~ Hypertrophie bénigne de prostate : quels motifs d’adressage au spécialiste ?
 
 @ edn-120-08-v56
 = Quels facteurs augmentent le risque d’escarre ? ⇒ Immobilité ; Dénutrition ; Incontinence ; Troubles de la sensibilité
 ~ Patient alité : qu’est-ce qui expose à une plaie de pression ?
 ~ Escarre : quels terrains à risque ?
+~ Échelle de Norton ou de Braden : quels facteurs de risque sont pesés ?
 
 @ r61-dipl-mono-causes
 = Causes de diplopie monoculaire ? ⇒ Cataracte ; Astigmatisme fort ; Kératocône
 ~ Voir double d’un seul œil : quelles origines ?
 ~ Quelles anomalies de l’œil dédoublent l’image ?
+~ Dédoublement d’image persistant un œil fermé : quelles causes ophtalmologiques ?
 
 @ sas-diagnostic
 = Signes évocateurs d’un SAHOS chez l’adulte ? ⇒ Ronflement quotidien ; Apnées constatées par le conjoint ; Céphalées matinales
@@ -16371,11 +16451,13 @@ x Un corticoïde oral à vie est la base ⇄ Un dermocorticoïde très fort est 
 = Quels signes caractérisent la phase agonique ? ⇒ Respiration de Cheyne-Stokes ; Râles agoniques ; Marbrures des genoux ; Extrémités froides ; Altération de la conscience
 ~ Derniers instants de vie : que constate-t-on ?
 ~ Quels signes annoncent un décès proche ?
+~ Heures précédant le décès : quels signes cliniques ?
 
 @ r61-dlre-d3-nn1
 = Nouveau-né, prélèvement au talon : moyens antalgiques ? ⇒ Solution sucrée orale ; Succion non nutritive ; Allaitement pendant le soin
 ~ Piquer le talon d’un nouveau-né : comment limiter la douleur ?
 ~ Test de Guthrie : quels moyens apaisent le bébé ?
+~ Prélèvement capillaire en maternité : comment soulager le nouveau-né ?
 
 @ r61-dlre-modalites
 = Principes de prise en charge de la douleur de l’enfant ? ⇒ Antalgiques à horaires fixes ; Réévaluation après traitement ; Présence des parents
@@ -16386,11 +16468,13 @@ x Un corticoïde oral à vie est la base ⇄ Un dermocorticoïde très fort est 
 = Moyens de prévenir la douleur d’un soin chez l’enfant ? ⇒ Crème lidocaïne-prilocaïne avant ponction ; MEOPA ; Distraction
 ~ Ponction veineuse chez un enfant : comment éviter qu’il ait mal ?
 ~ Geste douloureux en pédiatrie : quels moyens utiliser ?
+~ Prise de sang à 5 ans : quelles mesures antalgiques ?
 
 @ r61-ang-phlegmon
 = Signes d’un phlegmon péri-amygdalien ? ⇒ Trismus ; Voussure du pilier antérieur ; Luette déviée ; Voix étouffée
 ~ Angine qui se complique : quels signes d’un seul côté ?
 ~ Collection près de l’amygdale : que montre l’examen ?
+~ Odynophagie unilatérale fébrile : quels signes de collection ?
 
 @ r61-dipl-mono-bino
 = Diplopie monoculaire ou binoculaire ? ⇒ Binoculaire : disparaît à l’occlusion d’un œil ; monoculaire : persiste
@@ -17780,12 +17864,14 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quelle zone est enflammée dans une angine ?
 ~ Où siège l’inflammation d’une angine ?
 - Trachée et bronches / Conduit auditif et tympan / Langue et gencives
+~ Mal de gorge fébrile : quelle structure est atteinte dans l’angine ?
 
 @ r61-ang-def
 = Définition d’une angine ? ⇒ Inflammation amygdalo-pharyngée
 ~ Qu’appelle-t-on une angine ?
 ~ Angine : quelle est sa définition ?
 - Infection de la trachée / Infection de la parotide / Inflammation des végétations seules
+~ Que recouvre exactement le mot « angine » ?
 
 @ r61-pag-fragilite
 = Comment définit-on la fragilité en gériatrie ? ⇒ Réserves diminuées, état réversible
@@ -18518,76 +18604,91 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Contre-indications des AINS ? ⇒ Ulcère gastroduodénal évolutif ; Insuffisance rénale sévère ; Insuffisance cardiaque sévère
 ~ Quand ne pas prescrire d’AINS ?
 ~ Quels terrains interdisent un anti-inflammatoire non stéroïdien ?
+~ Avant de prescrire de l’ibuprofène, quelles situations éliminer ?
 
 @ r61-marc-examen
 = Examen d’un patient avec trouble de la marche ? ⇒ Manœuvre de Romberg ; Observer le demi-tour ; Recherche d’hypotension orthostatique
 ~ Patient qui marche mal : que tester à l’examen ?
 ~ Trouble de la marche : quelles épreuves cliniques réaliser ?
+~ Sujet âgé qui chute : quels tests de marche et d’équilibre ?
 
 @ r61-erd-complications
 = Complications systémiques d’une érythrodermie ? ⇒ Déshydratation ; Hypothermie ; Sepsis à staphylocoque
 ~ Érythrodermie : que risque l’organisme entier ?
 ~ Peau rouge généralisée : quelles conséquences générales surveiller ?
+~ Érythème squameux de tout le corps : quelles complications générales craindre ?
 
 @ r61-pall-symptomes
 = Quels symptômes sont les plus fréquents en phase palliative ? ⇒ Douleur ; Dyspnée ; Constipation ; Confusion ; Anxiété
 ~ Fin de vie : de quoi souffrent le plus les patients ?
 ~ Soins palliatifs : quels symptômes anticiper ?
+~ Équipe mobile de soins palliatifs : quels symptômes rencontre-t-elle surtout ?
 
 @ r61-arth-d3-rx1
 = Radiographie : signes élémentaires de l’arthrose ? ⇒ Ostéophytes ; Géodes sous-chondrales ; Ostéocondensation sous-chondrale
 ~ Que montre la radio d’une articulation arthrosique ?
 ~ Arthrose : quelles anomalies osseuses à la radiographie ?
+~ Coxarthrose sur un cliché : quelles anomalies élémentaires ?
 
 @ r61-arth-radio
 = Quatre signes radiographiques de l’arthrose ? ⇒ Ostéophytes ; Condensation sous-chondrale ; Géodes sous-chondrales
 ~ Quels signes radiologiques cherche-t-on dans l’arthrose ?
 ~ Radio d’arthrose : quelles images retenir ?
+~ Cartilage usé : quelles modifications sur les clichés standard ?
 
 @ r61-meno-andro-diag
 = Quels éléments permettent de poser le diagnostic de déficit androgénique lié à l’âge ? ⇒ Baisse de la libido ; Diminution des érections matinales ; Testostérone matinale basse à deux reprises ; Dosage de la LH
 ~ Homme de 65 ans : sur quoi repose le diagnostic d’hypogonadisme ?
 ~ DALA : quels symptômes et quels dosages ?
+~ Andropause supposée : quels arguments cliniques et biologiques ?
 
 @ r61-alg-surdosage
 = Signes de surdosage en morphine ? ⇒ Somnolence ; Bradypnée ; Myosis
 ~ Trop de morphine : quels signes l’annoncent ?
 ~ Quels signes doivent faire réduire un morphinique ?
+~ Opioïdes : quels signes imposent d’espacer ou de diminuer les doses ?
 
 @ r61-pag-semio
 = Quelles particularités sémiologiques chez le sujet âgé ? ⇒ Infection sans fièvre ; Infarctus sans douleur thoracique ; Pneumonie révélée par une confusion ; Affection aiguë révélée par une chute
 ~ Chez l’aîné, quels tableaux trompeurs connaître ?
 ~ En quoi les maladies se présentent-elles autrement après 75 ans ?
+~ Gériatrie : quelles présentations atypiques des maladies aiguës ?
 
 @ r61-dfac-rosacee-dx
 = Quels éléments évoquent une rosacée ? ⇒ Flushs déclenchés par la chaleur ou l’alcool ; Érythème centrofacial avec télangiectasies ; Papulopustules sans comédons ; Atteinte oculaire
 ~ Visage rouge : qu’est-ce qui plaide pour une rosacée ?
 ~ Rosacée : quels signes cutanés et oculaires ?
+~ Femme de 45 ans aux joues rouges : quels signes de rosacée ?
 
 @ edn-125-08-qc
 = Bilan de première ligne d’une incontinence urinaire ? ⇒ Calendrier mictionnel ; Bandelette urinaire ; Résidu post-mictionnel
 ~ Fuites urinaires : quels examens simples d’abord ?
 ~ Incontinence : par quel bilan commencer ?
+~ Femme de 70 ans qui perd ses urines : quels examens de débrouillage ?
 
 @ r61-anst-cpa
 = Objectifs de la consultation pré-anesthésique ? ⇒ Classe ASA ; Critères d’intubation difficile ; Information et consentement
 ~ À quoi sert la consultation d’anesthésie avant une opération ?
 ~ Que fait l’anesthésiste lors de la consultation préopératoire ?
+~ Rencontre avec l’anesthésiste avant le bloc : que doit-elle établir ?
 
 @ r61-anst-obstetrique
 = Péridurale obstétricale : vrais énoncés ? ⇒ Consultation d’anesthésie au troisième trimestre ; Hypotension maternelle possible ; Rachianesthésie préférée pour la césarienne
 ~ Accouchement sous péridurale : que peut-on affirmer ?
 ~ Péridurale et travail : quelles propositions sont exactes ?
+~ Analgésie péridurale en salle de naissance : quelles notions retenir ?
 
 @ r61-hbpr-clinique
 = Toucher rectal typique d’une HBP ? ⇒ Prostate augmentée de volume ; Surface régulière ; Toucher rectal indolore
 ~ Que sent le doigt dans une hypertrophie bénigne de la prostate ?
 ~ HBP : quelles caractéristiques au toucher rectal ?
+~ Adénome prostatique au doigt : quelle description ?
 
 @ r61-imob-desadaptation
 = Quels signes dépistent un syndrome de désadaptation psychomotrice ? ⇒ Rétropulsion en position assise ; Marche à petits pas avec appui talonnier ; Hypertonie d’opposition ; Peur de tomber
 ~ Désadaptation psychomotrice : comment la reconnaître chez l’aîné ?
 ~ Sujet âgé longtemps alité qui se relève : quels signes de désadaptation ?
+~ Peur de la verticalisation après un alitement : quels signes associés ?
 
 @ r61-prur-sine-materia
 = Causes de prurit diffus sine materia ? ⇒ Cholangite biliaire primitive ; Insuffisance rénale chronique ; Lymphome de Hodgkin

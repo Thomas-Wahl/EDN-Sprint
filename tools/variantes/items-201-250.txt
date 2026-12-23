@@ -207,6 +207,7 @@
 ~ Dyspnée : sous quel BNP écarte-t-on le cœur ?
 ~ Quel BNP rend une insuffisance cardiaque peu probable ?
 - < 50 ng/mL / < 600 pg/mL
+~ Peptide natriurétique dosé aux urgences : quelle valeur écarte l’origine cardiaque ?
 
 @ r61-dysp-a3-hyv1
 = Syndrome d’hyperventilation : gaz du sang typiques ? ⇒ Hypocapnie, PaO2 normale
@@ -261,6 +262,7 @@
 = Examens de première intention devant toute dyspnée aiguë ? ⇒ Gaz du sang artériel ; Radiographie thoracique ; ECG
 ~ Patient essoufflé aux urgences : quels examens d’emblée ?
 ~ Dyspnée aiguë : quel bilan de départ ?
+~ Dyspnée récente : quel trio d’examens réaliser à l’accueil ?
 
 @ r61-dysp-bnp
 = Dosage qui écarte une origine cardiaque d’une dyspnée aiguë s’il est normal ? ⇒ BNP
@@ -272,6 +274,7 @@
 = Laryngite sous-glottique de l’enfant : traitement ? ⇒ Dexaméthasone ; Aérosol d’adrénaline si sévère ; Surveillance
 ~ Toux de chien et inspiration bruyante la nuit : que donner ?
 ~ Laryngite de l’enfant : quel traitement ?
+~ Toux rauque et stridor à 2 ans : quel traitement ?
 
 @ r61-dysp-cetb-radio
 = Signe radiologique indirect d’un corps étranger bronchique sur un cliché en expiration ? ⇒ Piégeage
@@ -386,6 +389,7 @@ x Un enfant qui va mieux peut rentrer sans avis ⇄ Un syndrome de pénétration
 ~ Dyspnée, embolie peu probable : quel examen sanguin ?
 ~ Probabilité clinique faible d’embolie : par quoi commencer ?
 - IRM cardiaque / Échographie transœsophagienne
+~ Score de Genève bas chez un dyspnéique : quel dosage ?
 
 @ r61-dysp-g-chr1
 = Causes de dyspnée chronique hors cœur et poumon ? ⇒ Anémie ; Obésité ; Déconditionnement
@@ -403,11 +407,13 @@ x Un enfant qui va mieux peut rentrer sans avis ⇄ Un syndrome de pénétration
 ~ Rapport VEMS/CVF sous 0,7 sans réversibilité : quelle maladie ?
 ~ Fumeur essoufflé, obstruction fixe à la spirométrie : diagnostic ?
 - Pneumothorax chronique / Hypertension pulmonaire isolée
+~ Trouble obstructif persistant après salbutamol : quelle affection ?
 
 @ r61-dysp-gravite
 = Quels signes imposent une prise en charge immédiate devant une dyspnée aiguë ? ⇒ Respiration abdominale paradoxale ; Troubles de la vigilance ; Impossibilité de parler
 ~ Essoufflé : quels signes font appeler le réanimateur ?
 ~ Dyspnée : quand le patient s’épuise-t-il ?
+~ Dyspnée aiguë à l’accueil : quels signes de détresse ?
 
 @ r61-dysp-h3-img1
 = Associer chaque situation de dyspnée à l’imagerie adaptée ⇒ Appariement
@@ -576,11 +582,13 @@ x Un enfant qui va mieux peut rentrer sans avis ⇄ Un syndrome de pénétration
 ~ L’inspiration est difficile et bruyante : quelle partie de l’arbre aérien examiner ?
 ~ Cornage et inspiration longue : quel siège de sténose ?
 - Petites voies aériennes / Capillaires pulmonaires
+~ Bradypnée inspiratoire bruyante : à quel étage siège l’obstruction ?
 
 @ r61-dysp-r3-neu1
 = Dyspnée aiguë : signes neurologiques de gravité ? ⇒ Agitation ; Confusion ; Somnolence ; Astérixis
 ~ Essoufflé et comportement qui change : quels signes graves ?
 ~ Dyspnée : quels signes montrent que le cerveau manque d’air ?
+~ Hypoxie ou hypercapnie : quels signes neurologiques les traduisent ?
 
 @ r61-dysp-rares
 = Causes moins fréquentes de dyspnée aiguë à évoquer ? ⇒ Tamponnade ; Angio-œdème ; Syndrome de Guillain-Barré
@@ -592,6 +600,7 @@ x Un enfant qui va mieux peut rentrer sans avis ⇄ Un syndrome de pénétration
 ~ Il a peut-être avalé de travers : quel second cliché thoracique demander ?
 ~ Piégeage d’air : quel temps respiratoire radiographier ?
 - Cliché en position ventrale / Cliché des sinus
+~ Emphysème localisé d’origine obstructive : quelle incidence complète la radio standard ?
 
 @ r61-dysp-s3-pid1
 = Dyspnée chronique, crépitants secs bilatéraux, hippocratisme digital : cause ? ⇒ Pneumopathie interstitielle diffuse
@@ -603,6 +612,7 @@ x Un enfant qui va mieux peut rentrer sans avis ⇄ Un syndrome de pénétration
 = SpO2 en dessous de laquelle une dyspnée aiguë est grave (hors BPCO) ? ⇒ 90 %
 ~ Essoufflé : sous quelle saturation est-ce grave ?
 ~ Place la SpO₂ qui signe une détresse, hors BPCO.
+~ Oxymètre au doigt d’un dyspnéique sans BPCO : quel chiffre alarme ?
 
 @ r61-dysp-second
 = Examen qui distingue cause cardiaque, respiratoire ou déconditionnement d’une dyspnée chronique inexpliquée ? ⇒ Épreuve d’effort cardiorespiratoire
@@ -1325,6 +1335,7 @@ x La peau devient froide et sèche ⇄ La peau devient chaude et moite
 = Quelles sont les principales causes de toux aiguë ? ⇒ Bronchite aiguë virale ; Corps étranger inhalé ; Coqueluche ; Œdème aigu pulmonaire
 ~ Il tousse depuis moins de 3 semaines : quelles causes ?
 ~ Toux récente : à quoi penser ?
+~ Toux de quelques jours : quelles étiologies envisager ?
 
 @ edn-204-radio
 = Imagerie devant une toux : vrai ou faux ? ⇒ Radiographie pour toute toux chronique, pas pour une bronchite simple
@@ -1336,6 +1347,7 @@ x La peau devient froide et sèche ⇄ La peau devient chaude et moite
 = Analyse sémiologique d’une toux : éléments à préciser ? ⇒ Mode de début ; Aspect de l’expectoration ; Facteurs déclenchants
 ~ Il tousse : que lui demander sur sa toux ?
 ~ Toux : quels traits décrire ?
+~ Consultation pour toux : quelles caractéristiques noter dans le dossier ?
 
 @ r61-toux-ancien
 = Toux de l’enfant : ancienne règle ou règle actuelle ? ⇒ Ancienne : mucolytiques du nourrisson ; actuelle : contre-indiqués avant 2 ans
@@ -1347,11 +1359,13 @@ x La peau devient froide et sèche ⇄ La peau devient chaude et moite
 = Toux chez un nourrisson : signes de gravité ? ⇒ Apnées ; Difficultés alimentaires ; Quintes cyanosantes
 ~ Bébé qui tousse : quand s’inquiéter ?
 ~ Quels signes rendent la toux d’un bébé dangereuse ?
+~ Bronchiolite ou coqueluche à 2 mois : quels signes font hospitaliser ?
 
 @ r61-toux-chronique-enfant
 = Quelles causes évoquer devant une toux chronique de l’enfant ? ⇒ Asthme ; Corps étranger méconnu ; Mucoviscidose ; Coqueluche ; Exposition au tabagisme passif
 ~ Enfant qui tousse depuis des semaines : quelles causes ?
 ~ Toux qui dure chez l’enfant : que rechercher ?
+~ Toux de plus de 4 semaines à 5 ans : quelles étiologies ?
 
 @ r61-toux-d-def1
 = Toux chronique de l’adulte : durée minimale ? ⇒ 8 semaines
@@ -1382,6 +1396,7 @@ x La peau devient froide et sèche ⇄ La peau devient chaude et moite
 = Analyse sémiologique d’une toux : éléments à préciser ? ⇒ Ancienneté ; Caractère sec ou productif ; Hémoptysie associée
 ~ Décrire une toux : quels éléments ?
 ~ Interrogatoire d’un patient qui tousse : que préciser ?
+~ Toux persistante : quelles précisions orientent le diagnostic ?
 
 @ r61-toux-h3-sem2
 = Associer chaque toux à son orientation ⇒ Appariement
@@ -1452,6 +1467,7 @@ x Une toux grasse se bloque ⇄ Une toux grasse ne se bloque pas
 = Toux aiguë de l’adulte : causes possibles hors infection virale ? ⇒ Inhalation de toxiques ; Pneumonie ; Insuffisance cardiaque gauche
 ~ Toux récente : quoi d’autre qu’un virus ?
 ~ Il tousse depuis peu, sans rhume : quelles causes ?
+~ Toux récente sans contexte viral : quelles étiologies discuter ?
 
 @ r61-toux-t3-enc1
 = Antitussif dans une toux productive : risque principal ? ⇒ Encombrement bronchique
@@ -1465,6 +1481,7 @@ x Une toux grasse se bloque ⇄ Une toux grasse ne se bloque pas
 ~ Cacahuète avalée de travers, enfant redevenu calme : que faire ?
 ~ Étouffement brutal d’un enfant, puis examen normal : quelle suite ?
 - Kinésithérapie respiratoire / Lavage gastrique
+~ Suspicion d’inhalation d’un corps étranger, enfant asymptomatique : quelle exploration ?
 
 @ r61-toux-t3-ipp1
 = Toux chronique, reflux suspecté sans signe d’alarme : démarche ? ⇒ Traitement d’épreuve par IPP
@@ -1678,6 +1695,7 @@ x Une toux grasse se bloque ⇄ Une toux grasse ne se bloque pas
 ~ Que sent le patient juste avant de cracher du sang ?
 ~ Hémoptysie : quel picotement l’annonce ?
 - Goût acide et brûlure rétrosternale / Fourmillement des lèvres
+~ Avant l’hémoptysie : quel prodrome est rapporté ?
 
 @ r61-hemo-a3-int1
 = Hémoptysie massive asphyxiante : geste de protection du poumon sain ? ⇒ Intubation sélective
@@ -1729,6 +1747,7 @@ x Une toux grasse se bloque ⇄ Une toux grasse ne se bloque pas
 = Volume définissant une hémoptysie de grande abondance chez un sujet sain, en mL ? ⇒ 200 mL
 ~ Combien de sang craché, en mL, pour parler d’hémoptysie abondante ?
 ~ Hémoptysie menaçante chez un poumon sain : volume seuil ?
+~ Hémoptysie sans maladie pulmonaire : à partir de combien de mL est-ce grave ?
 
 @ r61-hemo-j3-cau1
 = Associer chaque contexte à la cause d’hémoptysie ⇒ Appariement
@@ -1796,6 +1815,7 @@ x Une toux grasse se bloque ⇄ Une toux grasse ne se bloque pas
 ~ Il crache du sang : à quoi sert la fibroscopie ?
 ~ Regarder les bronches qui saignent : dans quel but d’abord ?
 - Mesurer le volume perdu / Traiter une embolie
+~ Endoscopie d’un hémoptysique : quel renseignement cherche-t-on en premier ?
 
 @ r61-hemo-terlipressine
 = Terlipressine dans l’hémoptysie : vrai ou faux ? ⇒ Vasoconstricteur systémique, contre-indiqué en cas de coronaropathie
@@ -2070,11 +2090,13 @@ x Le choc hémorragique tue avant l’asphyxie ⇄ L’asphyxie tue avant le cho
 = Signes d’examen d’un épanchement pleural liquidien ? ⇒ Matité ; Abolition des vibrations vocales ; Abolition du murmure vésiculaire
 ~ Liquide dans la plèvre : que trouve l’examen ?
 ~ Pleurésie : quels signes à la percussion, à la palpation, à l’auscultation ?
+~ Dyspnée et silence auscultatoire d’une base : quels signes pour un liquide ?
 
 @ edn-206-parapneumonique
 = Éléments faisant suspecter une pleurésie au cours d’une pneumonie ? ⇒ Fièvre persistante après 72 heures d’antibiotiques ; Douleur thoracique inspiratoire ; Matité nouvelle de la base
 ~ Pneumonie qui traîne : quels signes font chercher du liquide ?
 ~ Pneumonie : quand soupçonner une pleurésie associée ?
+~ Pneumonie traitée : quels éléments orientent vers un épanchement parapneumonique ?
 
 @ edn-206-pus
 = Critères diagnostiques d’une pleurésie purulente ? ⇒ Liquide macroscopiquement purulent ; Germe à l’examen direct ; Culture positive du liquide
@@ -2086,6 +2108,7 @@ x Le choc hémorragique tue avant l’asphyxie ⇄ L’asphyxie tue avant le cho
 ~ Pourquoi ne pas vider d’un coup une grosse pleurésie ?
 ~ Évacuer trop vite un épanchement : quel accident ?
 - Hypoglycémie / Choc anaphylactique
+~ Toux et dyspnée après évacuation de 2 litres de liquide pleural : quelle complication ?
 
 @ r61-plr-c3-dam1
 = Radiographie de face : signes d’épanchement pleural libre ? ⇒ Ligne de Damoiseau ; Comblement du cul-de-sac ; Opacité homogène déclive
@@ -2121,6 +2144,7 @@ x Le choc hémorragique tue avant l’asphyxie ⇄ L’asphyxie tue avant le cho
 ~ Un peu de liquide autour du poumon : quel examen au lit le voit le mieux ?
 ~ Patient couché, petit épanchement : comment le repérer avant de piquer ?
 - Radiographie de face couché / Percussion seule
+~ Suspicion d’épanchement minime : quelle imagerie le détecte sans déplacer le patient ?
 
 @ r61-plr-g-pur1
 = Épanchement pleural infecté : glycopleurie évocatrice d’empyème ? ⇒ < 0,4 g/L
@@ -2132,6 +2156,7 @@ x Le choc hémorragique tue avant l’asphyxie ⇄ L’asphyxie tue avant le cho
 = Signes radiologiques de gravité d’un épanchement pleural ? ⇒ Opacité complète de l’hémithorax ; Médiastin refoulé du côté opposé ; Épanchement bilatéral
 ~ Radio d’une pleurésie : quels signes inquiètent ?
 ~ Épanchement pleural : quelles images signent la gravité ?
+~ Pleurésie abondante sur le cliché de face : quels signes de compression ?
 
 @ r61-plr-i3-pur1
 = Liquide pleural trouble avec germes au direct, conduite : vrai ou faux ? ⇒ Vrai/Faux
@@ -2165,12 +2190,14 @@ x Un glucose pleural très bas rassure ⇄ Un glucose pleural très bas inquièt
 ~ Poumon blanc mais médiastin en place : que suspecter en plus du liquide ?
 ~ Pleurésie massive sans refoulement : qu’est-ce qui l’explique ?
 - Emphysème controlatéral / Ascite
+~ Hémithorax opaque, trachée centrée : quel phénomène s’ajoute à la pleurésie ?
 
 @ r61-plr-r3-rx1
 = Épanchement pleural : volume minimal visible sur la radiographie de face ? ⇒ Environ 200 mL
 ~ Plèvre : à partir de quel volume la radio de face le voit-elle ?
 ~ Radio de face normale : jusqu’à combien de liquide peut-elle rater ?
 - Environ 25 mL / Environ 1 L
+~ Émoussement du cul-de-sac costodiaphragmatique : à partir de quel volume ?
 
 @ r61-plr-u-et1
 = Épanchement pleural : vrai ou faux ? ⇒ Ponction, scanner, biopsie si besoin
@@ -2571,11 +2598,13 @@ x La radiographie voit mieux une petite quantité ⇄ L’échographie voit mieu
 = Quels signes radiologiques évoquent un épanchement pleural liquidien ? ⇒ Comblement du cul-de-sac costodiaphragmatique ; Opacité dense et déclive ; Ligne de Damoiseau ; Refoulement du médiastin vers le côté opposé si abondant
 ~ Liquide dans la plèvre : que montre la radio ?
 ~ Radio d’une pleurésie : quels signes ?
+~ Cliché thoracique de face : quels signes de liquide pleural ?
 
 @ r61-opth-pneumothorax
 = Quels signes radiologiques ou échographiques font le diagnostic de pneumothorax ? ⇒ Hyperclarté périphérique avasculaire ; Ligne pleurale viscérale visible ; Abolition du glissement pleural à l’échographie ; Point poumon à l’échographie
 ~ Air dans la plèvre : que montrent radio et échographie ?
 ~ Pneumothorax : quels signes à l’image ?
+~ Douleur thoracique brutale du sujet longiligne : que rechercher à l’imagerie ?
 
 @ r61-opth-r-rx1
 = Cliché thoracique au lit en décubitus : vrai ou faux ? ⇒ Évaluer
@@ -2601,6 +2630,7 @@ x Un petit pneumothorax s’y voit très bien ⇄ Un petit pneumothorax peut y �
 = Pneumothorax compressif : signes radiographiques de compression ? ⇒ Déviation médiastinale controlatérale ; Abaissement de la coupole ; Élargissement des espaces intercostaux
 ~ Pneumothorax qui comprime : que voit-on sur la radio ?
 ~ Radio d’un pneumothorax : quels signes de pression ?
+~ Pneumothorax sous tension : quels signes sur le cliché de face ?
 
 @ r61-opth-thymus
 = Quels caractères évoquent un thymus normal sur la radiographie du nourrisson ? ⇒ Opacité médiastinale antérieure et supérieure ; Aspect en voile de bateau ; Bords ondulés par les côtes ; Absence de compression trachéale
@@ -3271,6 +3301,7 @@ x Un antibiotique est donné à chaque fois ⇄ Un antibiotique se donne surtout
 = Éléments du diagnostic de BPCO ? ⇒ Dyspnée d’effort ; Toux et expectoration chroniques ; Spirométrie obstructive
 ~ Sur quoi repose le diagnostic de BPCO ?
 ~ BPCO : sur quels éléments poser le diagnostic ?
+~ Fumeur de 60 ans : quels éléments confirment une BPCO ?
 
 @ r61-bpco-exacerb
 = BPCO connue, majoration de la dyspnée et de l’expectoration purulente depuis 3 jours ? ⇒ Exacerbation de BPCO
@@ -3307,6 +3338,7 @@ x Une PaCO₂ haute prouve une décompensation aiguë ⇄ Une PaCO₂ haute peut
 = Signes de gravité d’une exacerbation de BPCO ? ⇒ Respiration abdominale paradoxale ; Astérixis ; Troubles de conscience
 ~ BPCO qui décompense : quels signes font craindre le pire ?
 ~ Exacerbation de BPCO : quand appeler la réanimation ?
+~ BPCO décompensée : quels signes cliniques d’épuisement ou d’hypercapnie ?
 
 @ r61-bpco-i-epi1
 = BPCO en France : données épidémiologiques ? ⇒ Environ 6 à 8 % des adultes ; Environ deux tiers non diagnostiqués ; Tabac en cause principale ; Parmi les premières causes de mortalité mondiale
@@ -3416,6 +3448,7 @@ x Une radiographie normale exclut une BPCO ⇄ Une radiographie normale est poss
 = Exacerbation de BPCO hospitalisée : examens à réaliser ? ⇒ Gaz du sang artériel ; Radiographie thoracique ; ECG
 ~ BPCO admise pour exacerbation : quel bilan ?
 ~ À l’arrivée d’un BPCO aggravé, quels examens ?
+~ BPCO décompensée aux urgences : quels examens complémentaires ?
 
 @ r61-bpco-r3-oxy1
 = Exacerbation de BPCO : oxygène, VNI et antibiotique, vrai ou faux ? ⇒ Vrai/Faux
@@ -3433,16 +3466,19 @@ x Une radiographie normale exclut une BPCO ⇄ Une radiographie normale est poss
 = Exacerbation de BPCO : diagnostics différentiels à éliminer ? ⇒ Embolie pulmonaire ; Pneumothorax ; Insuffisance cardiaque gauche
 ~ BPCO qui s’aggrave : quelles autres maladies éliminer ?
 ~ Est-ce vraiment une exacerbation de BPCO ? Que chercher d’autre ?
+~ Dyspnée majorée chez un BPCO : quels diagnostics exclure ?
 
 @ r61-bpco-tabac
 = Facteurs de risque de BPCO ? ⇒ Tabagisme ; Exposition professionnelle aux poussières ; Déficit en alpha-1 antitrypsine
 ~ Qui risque une BPCO ?
 ~ BPCO : quelles causes ?
+~ Trouble ventilatoire obstructif fixé : quelles origines rechercher ?
 
 @ r61-bpco-urgence
 = Traitement initial d’une exacerbation hospitalisée ? ⇒ Nébulisations de bronchodilatateurs ; Oxygène pour SpO2 88-92 % ; Prévention de la MTEV
 ~ BPCO qui s’aggrave, hospitalisée : que mettre en route ?
 ~ Exacerbation de BPCO : quels soins à l’entrée ?
+~ Exacerbation sévère de BPCO : quelles mesures thérapeutiques à l’hôpital ?
 
 @ r61-bpco-v-ast
 = Exacerbation de BPCO : signe neurologique de gravité lié à l’hypercapnie ? ⇒ Astérixis
@@ -4214,6 +4250,7 @@ x Quatre heures par jour suffisent ⇄ Il faut au moins 15 heures par jour
 = Trois éléments nécessaires au diagnostic de sarcoïdose ? ⇒ Tableau clinico-radiologique compatible ; Granulome sans nécrose caséeuse ; Exclusion des autres granulomatoses
 ~ Sarcoïdose : quels trois arguments réunir ?
 ~ Sur quoi repose le diagnostic de sarcoïdose ?
+~ Avant de retenir une sarcoïdose, que faut-il réunir ?
 
 @ edn-211-lofgren
 = Éléments du syndrome de Löfgren ? ⇒ Érythème noueux ; Adénopathies hilaires bilatérales ; Périarthrite des chevilles
@@ -4235,6 +4272,7 @@ x Quatre heures par jour suffisent ⇄ Il faut au moins 15 heures par jour
 ~ Granulome avec caséum : quelle maladie ?
 ~ Biopsie : granulome et nécrose « en fromage blanc ». Que suspecter ?
 - Maladie de Crohn / Silicose
+~ Ganglion biopsié : granulomes nécrotiques. Quelle infection suspecter ?
 
 @ r61-sarc-c3-ecg1
 = Sarcoïdose : examens de dépistage des atteintes extra-respiratoires ? ⇒ ECG ; Examen ophtalmologique ; Calciurie des 24 heures
@@ -4275,11 +4313,13 @@ x Quatre heures par jour suffisent ⇄ Il faut au moins 15 heures par jour
 = Aspect typique d’un érythème noueux ? ⇒ Nouures douloureuses ; Évolution contusiforme ; Disparition sans cicatrice
 ~ Érythème noueux : à quoi ressemble-t-il ?
 ~ Boules rouges des jambes : quels traits typiques ?
+~ Hypodermite des jambes chez une femme jeune : quels caractères sont typiques ?
 
 @ r61-sarc-g3-lof1
 = Syndrome de Löfgren : éléments ? ⇒ Érythème noueux ; Adénopathies hilaires bilatérales ; Arthralgies des chevilles
 ~ Löfgren : que comporte ce syndrome ?
 ~ Nouures des jambes et gros hiles : quels éléments réunit ce syndrome ?
+~ Sarcoïdose aiguë fébrile de la femme jeune : quelle triade ?
 
 @ r61-sarc-h-en1
 = Érythème noueux : évolution d’une nouure ? ⇒ Teintes successives d’une ecchymose
@@ -4341,6 +4381,7 @@ x Quatre heures par jour suffisent ⇄ Il faut au moins 15 heures par jour
 ~ Sarcoïdose : que voit-on au microscope ?
 ~ Biopsie d’une sarcoïdose : quelle lésion ?
 - Prolifération lymphoïde monoclonale / Infiltrat à éosinophiles
+~ Anatomopathologie d’une sarcoïdose : quel aspect typique ?
 
 @ r61-sarc-n3-ddx1
 = Sarcoïdose suspectée : éléments imposant de chercher un autre diagnostic ? ⇒ Fièvre élevée hors Löfgren ; Altération marquée de l’état général ; Granulome nécrotique ; Traitement par immunothérapie
@@ -4624,6 +4665,7 @@ x Les normes de l’adulte s’appliquent dès la naissance ⇄ Les normes chang
 = Indications d’un frottis sanguin ? ⇒ Pancytopénie inexpliquée ; Fièvre au retour du Mali ; Suspicion de microangiopathie thrombotique
 ~ Quand faut-il regarder les cellules sanguines au microscope ?
 ~ Quelles situations justifient un frottis sanguin ?
+~ Hémogramme anormal ou fièvre tropicale : quand demander un frottis ?
 
 @ r61-nfs-g-enf1
 = Enfant de {6-11} ans : seuil d’hémoglobine définissant l’anémie ? ⇒ 11,5 g/dL
@@ -4679,12 +4721,14 @@ x Les normes de l’adulte s’appliquent dès la naissance ⇄ Les normes chang
 ~ Anémie, plaquettes basses et confusion : que demander au microscope ?
 ~ MAT possible : quel examen simple cherche des hématies cassées ?
 - Goutte épaisse / Test de Coombs seul
+~ Anémie hémolytique et thrombopénie : quel examen urgent demander au laboratoire ?
 
 @ r61-nfs-s3-preop1
 = Hémogramme préopératoire : prescription ? ⇒ Selon le contexte clinique
 ~ Avant une opération : faut-il une NFS chez tout le monde ?
 ~ NFS avant chirurgie : quand la demander ?
 - Obligatoire avant toute anesthésie locale / Seulement chez la femme
+~ Consultation d’anesthésie : l’hémogramme est-il automatique ?
 
 @ r61-nfs-t-enf1
 = Formule leucocytaire de l’enfant : vrai ou faux ? ⇒ Évaluer
@@ -4994,6 +5038,7 @@ x Des leucocytes à 8 G/L sont trop hauts ⇄ Des leucocytes à 8 G/L sont norma
 = Anémie : signes cliniques de mauvaise tolérance ? ⇒ Angor ; Dyspnée de repos ; Confusion
 ~ Anémie mal supportée : quels signes ?
 ~ Anémie : qu’est-ce qui fait transfuser vite ?
+~ Hémoglobine basse : quels symptômes imposent une transfusion rapide ?
 
 @ r61-an-gravite
 = Quels signes témoignent d’une anémie mal tolérée ? ⇒ Angor ; Dyspnée de repos ; Syncope
@@ -5101,6 +5146,7 @@ x Le chiffre d’hémoglobine suffit à juger ⇄ La tolérance compte autant qu
 = Anémie : terrains diminuant la tolérance clinique ? ⇒ Coronaropathie ; Insuffisance cardiaque ; Grand âge ; Insuffisance respiratoire
 ~ Chez qui une anémie est-elle mal supportée ?
 ~ Quels patients tolèrent mal une hémoglobine basse ?
+~ Avant de décider d’une transfusion, quels terrains fragiles repérer ?
 
 @ r61-an-reticulocytes
 = Anémie normocytaire : quel dosage distingue origine centrale et périphérique ? ⇒ Réticulocytes
@@ -5118,6 +5164,7 @@ x Le chiffre d’hémoglobine suffit à juger ⇄ La tolérance compte autant qu
 = Seuil d’hémoglobine définissant l’anémie chez la femme adulte ? ⇒ 12 g/dL
 ~ Femme adulte : sous quelle hémoglobine parler d’anémie ?
 ~ Place le seuil d’anémie chez la femme.
+~ Femme non enceinte fatiguée : hémoglobine inférieure à combien pour une anémie ?
 
 @ r61-an-transfusion
 = Anémie aiguë mal tolérée : quel traitement en urgence ? ⇒ Transfusion
@@ -5888,6 +5935,7 @@ x Il convient dès la naissance ⇄ Il est déconseillé avant 1 an
 = Examens de première intention devant une thrombopénie ? ⇒ Frottis sanguin ; TP, TCA et fibrinogène ; Sérologie VIH
 ~ Plaquettes basses confirmées : quels examens d’abord ?
 ~ Thrombopénie : que demander au laboratoire ?
+~ Plaquettes à 40 G/L sur tube citraté : quel bilan ensuite ?
 
 @ r61-thr-bulle
 = Photographie : bulles hémorragiques sur la muqueuse jugale d’un patient thrombopénique ? ⇒ Purpura muqueux
@@ -5904,6 +5952,7 @@ x Il convient dès la naissance ⇄ Il est déconseillé avant 1 an
 = Manifestations hémorragiques typiques d’une thrombopénie ? ⇒ Purpura pétéchial ; Épistaxis ; Ménorragies
 ~ Plaquettes très basses : quels saignements observe-t-on ?
 ~ Quels signes cutanés et muqueux accompagnent une thrombopénie ?
+~ Plaquettes à 10 G/L : quels saignements attendre ?
 
 @ r61-thr-demarche
 = Ordonne la démarche devant une thrombopénie ⇒ Éliminer la fausse, évaluer la gravité, NFS-frottis, central ou périphérique
@@ -6094,6 +6143,7 @@ x Le PTI de l’enfant devient souvent chronique ⇄ Le PTI de l’enfant guéri
 = Caractéristiques d’un purpura thrombopénique ? ⇒ Ne s’efface pas à la vitropression ; Plan, non infiltré ; Pétéchies et ecchymoses
 ~ Purpura par manque de plaquettes : à quoi ressemble-t-il ?
 ~ Quels caractères cutanés font penser à une thrombopénie ?
+~ Taches cutanées par défaut plaquettaire : quels caractères sémiologiques ?
 
 @ r61-thr-q2-bul1
 = Purpura muqueux et score de Khellaf : vrai ou faux ? ⇒ Vrai/Faux
@@ -6125,6 +6175,7 @@ x Le score compte la taille de la rate ⇄ Le score compte les saignements et l�
 ~ Plaquettes basses et globules rouges en fragments : à quoi penser ?
 ~ Schizocytes : quelle urgence hématologique ?
 - Leucémie lymphoïde chronique / Carence en folates
+~ Hématies fragmentées et plaquettes effondrées : quel syndrome suspecter ?
 
 @ r61-thr-s2-myl1
 = Thrombopénie : indications du myélogramme ? ⇒ Autre lignée atteinte ; Âge > 60 ans ; Organomégalie ; Absence de réponse au traitement
@@ -6136,12 +6187,14 @@ x Le score compte la taille de la rate ⇄ Le score compte les saignements et l�
 ~ Plaquettes un peu basses en fin de grossesse : jusqu’où descendent-elles ?
 ~ Thrombopénie banale de la grossesse : quel niveau ?
 - Autour de 30 G/L / Au-dessus de 500 G/L
+~ Grossesse à terme et plaquettes modérément basses : quelle valeur est habituelle ?
 
 @ r61-thr-s3-khe1
 = PTI de l’adulte : score hémorragique justifiant IgIV et corticoïdes ? ⇒ Score > 8
 ~ PTI qui saigne : à partir de quel score ajouter des IgIV ?
 ~ Score hémorragique du PTI : quel seuil fait renforcer le traitement ?
 - Score > 3 / Score > 15
+~ Thrombopénie immunologique : quel score hémorragique fait associer deux traitements ?
 
 @ r61-thr-s3-tih1
 = Thrombopénie induite par l’héparine (type 2) : délai habituel après le début du traitement ? ⇒ 5 à 10 jours
@@ -6702,16 +6755,19 @@ x Les taches démangent beaucoup ⇄ Les taches ne démangent pas
 = PTI de l’enfant : mesures générales ? ⇒ Pas d’injection intramusculaire ; Pas d’aspirine ni d’AINS ; Éviter les sports de contact
 ~ Enfant avec PTI : que lui interdire ?
 ~ Plaquettes basses chez l’enfant : quelles précautions ?
+~ Thrombopénie immunologique d’un écolier : quelles consignes de vie et de soins ?
 
 @ r61-purp-b3-iga1
 = Purpura vasculaire de l’enfant : atteintes extracutanées à rechercher ? ⇒ Atteinte rénale ; Douleurs abdominales ; Arthralgies
 ~ Purpura rhumatoïde d’un enfant : que surveiller à part la peau ?
 ~ Purpura des jambes d’un enfant : quels autres organes ?
+~ Vascularite à IgA à 6 ans : quelles atteintes surveiller hors de la peau ?
 
 @ r61-purp-b3-will1
 = Purpura avec saignements muqueux et plaquettes normales : causes à évoquer ? ⇒ Maladie de Willebrand ; Prise d’antiagrégants ; Insuffisance rénale
 ~ Saignements de muqueuses, plaquettes normales : quelles causes ?
 ~ Bleus et saignements de nez, NFS normale : à quoi penser ?
+~ Hémostase primaire anormale malgré des plaquettes normales : quelles étiologies ?
 
 @ r61-purp-bio-urgence
 = Examens biologiques urgents devant un purpura ? ⇒ NFS-plaquettes ; Frottis sanguin ; TP, TCA, fibrinogène
@@ -6728,11 +6784,13 @@ x Les taches démangent beaucoup ⇄ Les taches ne démangent pas
 = Caractéristiques sémiologiques d’un purpura ? ⇒ Ne s’efface pas à la vitropression ; Évolution vers le vert puis le jaune ; Pétéchies, ecchymoses ou vibices
 ~ Taches rouges : à quoi reconnaît-on un purpura ?
 ~ Purpura : quels caractères de la peau ?
+~ Extravasation de sang dans le derme : quels caractères cliniques ?
 
 @ r61-purp-examen
 = Éléments à rechercher à l’examen d’un purpura ? ⇒ Examen de la cavité buccale ; Recherche d’une splénomégalie ; Température et pression artérielle
 ~ Examiner un patient avec purpura : que chercher ?
 ~ Purpura : quels gestes à l’examen clinique ?
+~ Purpura des membres inférieurs : quels éléments cliniques compléter ?
 
 @ r61-purp-f-def1
 = Ecchymose qui passe du violet au vert puis au jaune : mécanisme ? ⇒ Biligénie locale
@@ -6765,6 +6823,7 @@ x Les taches démangent beaucoup ⇄ Les taches ne démangent pas
 = Signes de gravité devant un purpura ? ⇒ Fièvre avec purpura extensif ; Bulles hémorragiques endobuccales ; Signes de choc
 ~ Purpura : quels signes font agir en urgence ?
 ~ Taches purpuriques : quand s’alarmer ?
+~ Purpura aux urgences : quels éléments font craindre le pire ?
 
 @ r61-purp-i3-bio1
 = Purpura thrombopénique de l’enfant : bilan de première intention ? ⇒ NFS avec frottis ; Myélogramme si atypie ; Recherche d’un purpura fulminans si fièvre
@@ -6776,21 +6835,25 @@ x Les taches démangent beaucoup ⇄ Les taches ne démangent pas
 ~ Boutons violets aux jambes, mal au ventre et aux genoux : diagnostic ?
 ~ Enfant avec purpura des jambes et plaquettes normales : quelle maladie ?
 - Syndrome hémolytique et urémique / Maladie de Kawasaki
+~ Garçon de 6 ans, purpura infiltré des chevilles et colique : quelle maladie ?
 
 @ r61-purp-infections
 = Infections pouvant donner un purpura ? ⇒ Méningocoque ; Endocardite infectieuse ; Paludisme
 ~ Quelles infections donnent un purpura ?
 ~ Purpura fébrile : quels microbes envisager ?
+~ Fièvre et taches purpuriques : quelles maladies infectieuses évoquer ?
 
 @ r61-purp-interrog
 = Éléments d’interrogatoire utiles devant un purpura ? ⇒ Prise d’héparine ; Infection virale récente ; Antécédents familiaux de saignement
 ~ Purpura : quelles questions poser ?
 ~ Que demander à un patient couvert de purpura ?
+~ Purpura récent : quelles informations recueillir auprès du patient ?
 
 @ r61-purp-plaquettes
 = Seuil plaquettaire en dessous duquel apparaît habituellement un purpura thrombopénique ? ⇒ 30 G/L
 ~ Sous combien de plaquettes un purpura apparaît-il ?
 ~ Purpura par manque de plaquettes : quel seuil habituel ?
+~ Thrombopénie : au-dessous de quel chiffre la peau saigne-t-elle spontanément ?
 
 @ r61-purp-pseudo
 = Thrombopénie sans aucun saignement, amas plaquettaires au frottis : à faire ? ⇒ Contrôler sur tube citraté
@@ -6825,12 +6888,14 @@ x Les taches démangent beaucoup ⇄ Les taches ne démangent pas
 ~ PTI : qu’est-ce qui décide de traiter ou de surveiller ?
 ~ Devant un PTI, que regarder avant de prescrire ?
 - Ancienneté du diagnostic / Taux d’anticorps antiplaquettes
+~ PTI : outre le chiffre de plaquettes, qu’est-ce qui guide le traitement ?
 
 @ r61-purp-r3-hor1
 = PTI avec ménorragies : mesure associée ? ⇒ Traitement hormonal
 ~ PTI et règles très abondantes : que prescrire en plus ?
 ~ Saignement des règles avec plaquettes basses : comment le réduire ?
 - Anticoagulant à faible dose / Vitamine K
+~ Femme jeune avec PTI et règles hémorragiques : quel traitement adjuvant ?
 
 @ r61-purp-s-urg1
 = PTI aigu de l’enfant : évolution habituelle ? ⇒ Guérison spontanée en quelques semaines
@@ -6848,12 +6913,14 @@ x Les taches démangent beaucoup ⇄ Les taches ne démangent pas
 = Purpura : examens biologiques à prescrire en urgence ? ⇒ NFS-plaquettes ; Frottis sanguin ; TP, TCA, fibrinogène ; Hémocultures si fièvre
 ~ Purpura aux urgences : quel bilan immédiat ?
 ~ Taches qui ne s’effacent pas : quels examens sans attendre ?
+~ Purpura fébrile à l’accueil : quelles analyses prélever aussitôt ?
 
 @ r61-purp-s3-pti1
 = Enfant, purpura avec thrombopénie isolée trois semaines après une virose : diagnostic ? ⇒ Thrombopénie immunologique
 ~ Après un rhume, un enfant couvert de bleus, NFS normale par ailleurs : diagnostic ?
 ~ Bleus soudains, plaquettes basses isolées chez l’enfant : quelle maladie ?
 - Aplasie médullaire / Hémophilie A
+~ Enfant en bon état, pétéchies, plaquettes à 12 G/L seules anormales : diagnostic ?
 
 @ r61-purp-scores
 = Gravité d’un purpura thrombopénique : vrai ou faux ? ⇒ Le score hémorragique clinique guide le traitement plus que le chiffre seul
@@ -6881,6 +6948,7 @@ x Une CRP normale exclut un purpura fulminans ⇄ Une CRP normale au début n’
 = Mesures d’urgence devant un purpura thrombopénique grave ? ⇒ Arrêt des antiagrégants ; Éviter les injections intramusculaires ; Transfusion plaquettaire si thrombopénie centrale hémorragique
 ~ Purpura avec plaquettes très basses et saignements : que faire vite ?
 ~ Il saigne, peu de plaquettes : quels gestes d’urgence ?
+~ Thrombopénie sévère avec hémorragie : quelles mesures immédiates ?
 
 @ r61-purp-v-fulm
 = Enfant fébrile, purpura avec un élément nécrotique de 4 mm : premier geste ? ⇒ Ceftriaxone immédiate
@@ -7272,6 +7340,7 @@ x On attend la NFS pour injecter ⇄ On injecte avant tout résultat
 = Examens de première intention devant un syndrome hémorragique ? ⇒ Numération plaquettaire ; TP ; Fibrinogène
 ~ Il saigne anormalement : quels premiers tests ?
 ~ Bilan de départ d’un saignement inexpliqué : que demander ?
+~ Avant un avis d’hémostase, quel bilan sanguin de débrouillage ?
 
 @ r61-hem-citrate
 = Thrombopénie à 40 G/L sans aucun saignement : premier réflexe ? ⇒ Contrôle sur tube citraté
@@ -7353,6 +7422,7 @@ x On attend la NFS pour injecter ⇄ On injecte avant tout résultat
 = Éléments d’interrogatoire devant un syndrome hémorragique ? ⇒ Saignements lors d’extractions dentaires ; Ménorragies ; Antécédents familiaux
 ~ Il saigne facilement : que demander ?
 ~ Quelles questions poser devant une tendance à saigner ?
+~ Tendance hémorragique : quels renseignements tirer de l’interrogatoire ?
 
 @ r61-hem-n-bio1
 = Bilan d’hémostase : tube de prélèvement ? ⇒ Citrate
@@ -8399,6 +8469,7 @@ x Le TP est allongé ⇄ Le TP est normal
 = Examens de première intention d’une carence martiale chez l’enfant ? ⇒ Hémogramme ; Ferritine ; Enquête alimentaire
 ~ Enfant pâle : quel bilan de départ pour le fer ?
 ~ Carence en fer de l’enfant : que demander d’abord ?
+~ Suspicion de carence martiale à 18 mois : quelle démarche initiale ?
 
 @ r61-fer-bilan-surcharge
 = Bilan d’une suspicion d’hémochromatose ? ⇒ Coefficient de saturation de la transferrine ; IRM hépatique ; Évaluation de la fibrose si ferritine très élevée
@@ -8908,6 +8979,7 @@ x Les ongles deviennent plus durs ⇄ Les ongles deviennent cassants
 ~ Ganglions inexpliqués : que reproche-t-on aux corticoïdes avant la biopsie ?
 ~ Pourquoi les corticoïdes gênent-ils le diagnostic d’un ganglion ?
 - Ils rendent la peau fragile à la ponction / Ils augmentent la taille du ganglion
+~ Polyadénopathie en attente de biopsie : quel risque avec la prednisone ?
 
 @ r61-adp-c3-ing1
 = Tuméfaction inguinale : diagnostics différentiels d’une adénopathie ? ⇒ Hernie inguinale ; Ectopie testiculaire ; Anévrisme fémoral
@@ -8924,6 +8996,7 @@ x Les ongles deviennent plus durs ⇄ Les ongles deviennent cassants
 = Adénopathie superficielle : éléments à décrire ? ⇒ Taille ; Consistance ; Mobilité
 ~ Ganglion palpé : que noter ?
 ~ Comment décrire un ganglion ?
+~ Compte rendu d’examen d’un ganglion : quels caractères y inscrire ?
 
 @ r61-adp-cervicales
 = Associe chaque adénite cervicale à sa cause typique. ⇒ Aiguë : pyogène ; subaiguë : griffes du chat ; chronique : mycobactérie
@@ -9000,6 +9073,7 @@ x Les ongles deviennent plus durs ⇄ Les ongles deviennent cassants
 = Éléments d’interrogatoire utiles devant une adénopathie ? ⇒ Griffure de chat récente ; Rapport sexuel non protégé ; Prurit et sueurs nocturnes
 ~ Ganglion gonflé : quelles questions poser ?
 ~ Que demander à un patient avec une adénopathie ?
+~ Adénopathie isolée : quels éléments d’anamnèse orientent l’étiologie ?
 
 @ r61-adp-j-enf1
 = Enfant, adénopathie cervicale unilatérale > 1,5 cm, inflammatoire, fébrile : cause ? ⇒ Adénite à pyogène
@@ -9027,11 +9101,13 @@ x Les ongles deviennent plus durs ⇄ Les ongles deviennent cassants
 = Que faut-il examiner devant une adénopathie superficielle ? ⇒ Palpation de la rate ; Examen de l’anneau de Waldeyer ; Palpation de toutes les aires ganglionnaires
 ~ Ganglion au cou : que palper ou regarder d’autre ?
 ~ Adénopathie : que comporte l’examen clinique complet ?
+~ Adénopathie découverte : quels autres organes lymphoïdes explorer ?
 
 @ r61-adp-orientation-enfant
 = Signes d’alerte devant une adénopathie de l’enfant ? ⇒ Siège sus-claviculaire ; Sueurs nocturnes et amaigrissement ; Splénomégalie
 ~ Ganglion d’un enfant : qu’est-ce qui inquiète ?
 ~ Enfant au ganglion persistant : quels signes de gravité ?
+~ Adénopathie à 6 ans : quels éléments font craindre une hémopathie ?
 
 @ r61-adp-ponction-biopsie
 = Cytoponction et biopsie ganglionnaire : vrai ou faux ? ⇒ Lymphome suspecté : exérèse chirurgicale complète, pas de cytoponction seule
@@ -9437,6 +9513,7 @@ x Tout ganglion palpable se biopsie ⇄ La plupart des ganglions de l’enfant s
 ~ Combien de patients arrêtent leur statine ?
 ~ Statine à vie : quelle part l’abandonne ?
 - Un patient sur mille / Tous avant un mois
+~ Persistance sous statine à un an ou deux : combien abandonnent ?
 
 @ r61-fdr-a3-ps1
 = Statine chez un patient avec plaque carotidienne asymptomatique : type de prévention ? ⇒ Primo-secondaire
@@ -9468,6 +9545,7 @@ x Deux facteurs modérés ne comptent pas ⇄ Deux facteurs modérés pèsent lo
 = Bénéfices de l’activité physique régulière sur le risque cardiovasculaire ? ⇒ Baisse de la PA ; Baisse de la mortalité ; Meilleure sensibilité à l’insuline
 ~ Bouger régulièrement : quels bénéfices pour les artères ?
 ~ Sport et cœur : quels effets favorables ?
+~ Prescrire du sport à un hypertendu : quels effets attendre ?
 
 @ r61-fdr-ap-sed
 = Sédentarité : vrai ou faux ? ⇒ Facteur indépendant de l’activité physique
@@ -9498,6 +9576,7 @@ x Deux facteurs modérés ne comptent pas ⇄ Deux facteurs modérés pèsent lo
 = Prévention cardiovasculaire en soins primaires : outils efficaces ? ⇒ Estimation du risque global ; Entretien motivationnel ; Suivi régulier
 ~ Quels outils aident le généraliste à protéger le cœur ?
 ~ Prévention du cœur en cabinet : que faire en pratique ?
+~ Médecin traitant et risque cardiovasculaire : quelles méthodes ont fait leurs preuves ?
 
 @ r61-fdr-g-prev1
 = Statine chez un hypertendu fumeur sans maladie athéromateuse connue : type de prévention ? ⇒ Primaire
@@ -9560,6 +9639,7 @@ x Deux facteurs modérés ne comptent pas ⇄ Deux facteurs modérés pèsent lo
 = Mesures hygiéno-diététiques de prévention cardiovasculaire ? ⇒ Arrêt du tabac ; Alimentation méditerranéenne ; Activité physique régulière
 ~ Protéger ses artères : quelles habitudes ?
 ~ Prévention cardiovasculaire : quels conseils de vie ?
+~ Patient à haut risque vasculaire : quelles mesures non médicamenteuses ?
 
 @ r61-fdr-n-alc2
 = Biais expliquant le faux effet protecteur de l’alcool ? ⇒ Anciens buveurs abstinents
@@ -9628,6 +9708,7 @@ x Deux facteurs modérés ne comptent pas ⇄ Deux facteurs modérés pèsent lo
 ~ Statine prescrite mais peu d’effet dans la vraie vie : pourquoi ?
 ~ Qu’est-ce qui fait échouer une statine le plus souvent ?
 - Mauvaise absorption / Âge
+~ LDL inchangé malgré l’ordonnance de statine : quelle explication d’abord ?
 
 @ r61-fdr-score2
 = Associe chaque situation à l’outil d’évaluation du risque. ⇒ SCORE2, SCORE2-OP, très haut risque d’emblée
@@ -9649,6 +9730,7 @@ x Deux facteurs modérés ne comptent pas ⇄ Deux facteurs modérés pèsent lo
 = Éléments d’une prévention cardiovasculaire efficace en soins primaires ? ⇒ Décision partagée ; Entretien motivationnel ; Travail en équipe pluriprofessionnelle
 ~ Prévention du cœur : quelle façon de travailler marche au cabinet ?
 ~ Convaincre et suivre un patient à risque : quels leviers ?
+~ Maison de santé et prévention cardiovasculaire : quelles pratiques sont efficaces ?
 
 @ r61-fdr-t-maj1
 = Facteur de risque cardiovasculaire : type ? ⇒ Appariement
@@ -10067,6 +10149,7 @@ x Le poids est la donnée principale ⇄ Âge, sexe, tabac, pression et cholest�
 = Quand prescrire un bilan lipidique ? ⇒ Homme de 42 ans sans facteur de risque ; Patient hypertendu ; Avant une contraception œstroprogestative ; Enfant d’un parent avec hypercholestérolémie familiale
 ~ Chez qui doser le cholestérol ?
 ~ EAL : dans quelles situations le demander ?
+~ Dépister une dyslipidémie : dans quelles situations ?
 
 @ edn-223-tsh
 = Quel bilan pour rechercher une dyslipidémie secondaire ? ⇒ TSH ; Glycémie à jeun ; Créatininémie ; Protéinurie ; Phosphatases alcalines et GGT
@@ -10434,6 +10517,7 @@ x Une chute est sans rapport avec le traitement ⇄ Une chute fait revoir le tra
 = Examens de première intention chez un hypertendu ? ⇒ Kaliémie ; Créatininémie et DFG ; ECG
 ~ HTA : quels examens pour tous ?
 ~ Bilan de départ d’une HTA : que prescrire ?
+~ HTA confirmée : quel bilan minimal de base ?
 
 @ r61-hta-c3-ci1
 = Antihypertenseur et contre-indication : appariez. ⇒ Appariement
@@ -10450,6 +10534,7 @@ x Une chute est sans rapport avec le traitement ⇄ Une chute fait revoir le tra
 ~ HTA à {82-90} ans, patient fragile : comment commencer ?
 ~ Sujet âgé fragile et hypertendu : combien de médicaments au départ ?
 - Deux associations fixes / Diurétique de l’anse à forte dose
+~ Hypertendu de 85 ans dépendant : quelle stratégie médicamenteuse initiale ?
 
 @ r61-hta-cible
 = Objectif de PA systolique selon l’ESC 2024, chez l’adulte traité, si toléré ? ⇒ 120 à 129 mmHg
@@ -10746,6 +10831,7 @@ x Une chute est sans rapport avec le traitement ⇄ Une chute fait revoir le tra
 = HTA : examens complémentaires de première intention ? ⇒ Kaliémie sans garrot prolongé ; Créatininémie et DFG ; Albuminurie ; ECG 12 dérivations
 ~ Nouvel hypertendu : quels examens de sang, d’urines et quel tracé ?
 ~ Bilan simple d’une HTA : quels examens ?
+~ Premier bilan d’un hypertendu : que prescrire au laboratoire et au cabinet ?
 
 @ r61-hta-sec-causes
 = Associe chaque tableau à sa cause d’HTA secondaire ⇒ Appariement causes d’HTA secondaire
@@ -10767,6 +10853,7 @@ x Une chute est sans rapport avec le traitement ⇄ Une chute fait revoir le tra
 = Éléments qui font rechercher une HTA secondaire ? ⇒ HTA découverte à 28 ans ; Hypokaliémie spontanée ; Céphalées, sueurs, palpitations
 ~ Quand suspecter une cause cachée à l’HTA ?
 ~ Hypertendu atypique : quels indices ?
+~ HTA résistante ou précoce : quels éléments évoquent une étiologie ?
 
 @ r61-hta-sec-tt
 = Associe chaque HTA secondaire à son traitement ⇒ Appariement HTA secondaire et traitement
@@ -10802,12 +10889,14 @@ x L’HTA fait mal en général ⇄ L’HTA est le plus souvent sans symptôme
 ~ À partir de quel âge prendre la tension d’un enfant ?
 ~ Tension de l’enfant : dès quel anniversaire, chaque année ?
 - 6 mois / 14 ans
+~ Dépistage tensionnel pédiatrique : dès quel âge ?
 
 @ r61-hta-t3-dmp1
 = Consultation d’annonce de l’HTA : principe du choix thérapeutique ? ⇒ Décision médicale partagée
 ~ Choisir un antihypertenseur avec le patient : quel principe ?
 ~ HTA découverte : comment le traitement est-il choisi ?
 - Tirage au sort / Choix par l’assurance maladie
+~ Débuter un antihypertenseur : quelle place donner au patient ?
 
 @ r61-hta-t3-ecl1
 = Grossesse, HTA sévère et convulsions généralisées : diagnostic ? ⇒ Éclampsie
@@ -11212,6 +11301,7 @@ x Un scanner des surrénales est fait d’emblée ⇄ Le scanner des surrénales
 = Signes d’une ischémie aiguë de membre ? ⇒ Douleur brutale ; Pâleur ; Froideur ; Abolition des pouls ; Paresthésies
 ~ Artère de jambe bouchée d’un coup : quels signes ?
 ~ Jambe brutalement froide et blanche : que chercher ?
+~ Règle des 5 P : que retrouve-t-on dans une ischémie aiguë ?
 
 @ edn-225-mesenterique
 = Ischémie intestinale aiguë ou chronique ? ⇒ Aiguë : interruption brutale, nécrose ; chronique : angor mésentérique
@@ -11673,6 +11763,7 @@ x Une radio du ventre suffit ⇄ L’échographie mesure le diamètre
 = Antécédent de MTEV : contraceptions contre-indiquées ? ⇒ Patch transdermique ; Anneau vaginal ; Acétate de cyprotérone
 ~ Elle a déjà fait une phlébite : quelles contraceptions éviter ?
 ~ Œstrogène ou progestatif à risque : que bannir après une embolie ?
+~ Femme ayant eu une embolie pulmonaire : quelles contraceptions proscrire ?
 
 @ r61-mtev-a3-dab1
 = MTEV : AOD nécessitant 5 jours d’héparine au préalable ? ⇒ Dabigatran ; Édoxaban
@@ -11702,6 +11793,7 @@ x Une radio du ventre suffit ⇄ L’échographie mesure le diamètre
 = Thrombose veineuse profonde du mollet : signes cliniques ? ⇒ Œdème unilatéral ; Douleur du mollet ; Dilatation veineuse superficielle
 ~ Mollet gonflé d’un seul côté : quels autres signes de phlébite ?
 ~ Phlébite du mollet : que voit-on et que sent-on ?
+~ Suspicion de TVP distale : quels signes à l’examen des jambes ?
 
 @ r61-mtev-contraception
 = Contraception après MTEV : vrai ou faux ? ⇒ Œstroprogestatifs contre-indiqués ; DIU et progestatifs possibles
@@ -11886,6 +11978,7 @@ x Il irradie la patiente enceinte ⇄ Il n’irradie pas
 = Scores de probabilité clinique pré-test de l’EP ? ⇒ Score de Wells ; Score de Genève révisé
 ~ Embolie pulmonaire : quels scores avant les examens ?
 ~ Quels outils chiffrent la probabilité d’une EP ?
+~ Avant les D-dimères, quels scores appliquer pour l’EP ?
 
 @ r61-mtev-q-amb1
 = EP traitée en ambulatoire : vrai ou faux ? ⇒ Faible risque et entourage
@@ -11973,6 +12066,7 @@ x Une radiographie normale élimine une EP ⇄ Une radiographie normale n’éli
 ~ Phlébite à l’écho-Doppler : quel signe la prouve ?
 ~ On appuie sur une veine pleine de caillot : que se passe-t-il ?
 - Battement synchrone du pouls / Paroi artérielle épaissie
+~ Compression échographique d’une veine thrombosée : quel résultat ?
 
 @ r61-mtev-s3-pesi1
 = Embolie pulmonaire : score clinique pronostique ? ⇒ sPESI
@@ -11991,6 +12085,7 @@ x Une radiographie normale élimine une EP ⇄ Une radiographie normale n’éli
 = Quels signes cliniques évoquent une embolie pulmonaire ? ⇒ Dyspnée brutale ; Douleur thoracique ; Tachycardie
 ~ Embolie pulmonaire : de quoi se plaint-on ?
 ~ Quels signes font penser à une EP ?
+~ Embolie pulmonaire : quels symptômes et signes d’appel ?
 
 @ r61-mtev-v-ambulatoire
 = EP traitée en ambulatoire : vrai ou faux ? ⇒ sPESI à 0 ou Hestia négatif
@@ -12243,6 +12338,7 @@ x Elle se garde à vie ⇄ Elle s’adapte aux symptômes
 = Situations justifiant une thromboprophylaxie ? ⇒ Prothèse totale de hanche ; Chirurgie pelvienne carcinologique ; Fracture du col fémoral
 ~ Après quelle opération ou fracture prévenir la phlébite ?
 ~ Quelles situations chirurgicales demandent une HBPM préventive ?
+~ Risque thrombotique postopératoire : après quelles interventions prescrire une HBPM ?
 
 @ r61-mtev2-tvs
 = Associe chaque thrombose veineuse superficielle à son traitement. ⇒ Fondaparinux 45 jours ; jonction proche : dose curative
@@ -12651,6 +12747,7 @@ x Palper les pouls est inutile ⇄ Les pouls sont palpés aussi
 = Ulcère veineux : caractéristiques ? ⇒ Bords en pente douce ; Atrophie blanche ; Fond fibrineux
 ~ Ulcère d’origine veineuse : à quoi ressemble-t-il ?
 ~ Plaie de jambe et varices : quels traits d’un ulcère veineux ?
+~ Ulcère péri-malléolaire peu douloureux : quels caractères veineux ?
 
 @ r61-ulj-b3-hemo1
 = Ulcère veineux : aspect de la peau périlésionnelle ? ⇒ Dermite ocre ; Atrophie blanche ; Varices
@@ -13075,6 +13172,7 @@ x Palper les pouls est inutile ⇄ Les pouls sont palpés aussi
 = Douleur thoracique aiguë : quatre urgences cardiovasculaires à éliminer ? ⇒ Syndrome coronarien aigu ; Dissection aortique ; Embolie pulmonaire
 ~ Mal au thorax : quelles urgences vasculaires d’abord ?
 ~ Douleur de poitrine : quelles causes cardiovasculaires peuvent tuer ?
+~ Oppression thoracique au SAMU : quels diagnostics cardiovasculaires écarter en priorité ?
 
 @ r61-dthx-c3-boer1
 = Syndrome de Boerhaave : caractéristiques ? ⇒ Épanchement pleural gauche ; Emphysème sous-cutané ; Urgence chirurgicale
@@ -13133,6 +13231,7 @@ x Palper les pouls est inutile ⇄ Les pouls sont palpés aussi
 = Signes de détresse vitale à rechercher d’emblée ? ⇒ Hypotension avec marbrures ; Polypnée avec désaturation ; Confusion
 ~ Mal au thorax : quels signes font agir dans la minute ?
 ~ Quels signes d’alarme chercher à l’arrivée d’une douleur thoracique ?
+~ Constantes et inspection d’un patient au thorax douloureux : quoi d’alarmant ?
 
 @ r61-dthx-dissection
 = Signes évocateurs de dissection aortique ? ⇒ Douleur déchirante migrant dans le dos ; Souffle d’insuffisance aortique ; Déficit neurologique
@@ -14598,6 +14697,7 @@ x Quelques verres par jour protègent ⇄ Quelques verres par jour favorisent le
 = Symptômes usuels de la fibrillation atriale ? ⇒ Palpitations ; Dyspnée d’effort ; Asthénie ; Lipothymie
 ~ FA : que ressent le patient ?
 ~ Cœur irrégulier : quels symptômes ?
+~ Arythmie complète symptomatique : de quoi le patient se plaint-il ?
 
 @ r61-fa2-v-fdr
 = Fibrillation atriale : facteurs à corriger pour réduire les récidives ? ⇒ Hypertension artérielle ; Obésité ; Consommation d’alcool ; Apnées du sommeil
@@ -15266,6 +15366,7 @@ x Une FA silencieuse n’expose pas à l’AVC ⇄ Une FA silencieuse expose à 
 = Échocardiographie : signes d’endocardite ? ⇒ Végétation ; Abcès péri-valvulaire ; Désinsertion de prothèse
 ~ Endocardite : que voit l’échographie ?
 ~ Valve infectée à l’écho : quels signes ?
+~ ETO devant une bactériémie : quelles images confirment l’atteinte valvulaire ?
 
 @ r61-valv-h-ia1
 = Traitement médical de l’insuffisance aortique : vrai ou faux ? ⇒ Ne retarde pas la chirurgie indiquée
@@ -15319,6 +15420,7 @@ x Le repos strict au lit est la règle ⇄ Une activité physique adaptée reste
 = Échocardiographie dans les valvulopathies : apports ? ⇒ Surface de l’orifice régurgitant ; Diamètres et FEVG ; ETO avant plastie mitrale
 ~ Valvulopathie : que mesure l’échocardiographie ?
 ~ Écho cardiaque d’une valve : que peut-elle apporter ?
+~ Fuite mitrale opérable : que précise l’échocardiographie avant la chirurgie ?
 
 @ r61-valv-n-per1
 = IM primaire sévère, patient inopérable : option ? ⇒ Bord à bord percutané
@@ -15336,6 +15438,7 @@ x Le repos strict au lit est la règle ⇄ Une activité physique adaptée reste
 = Valvulopathie : informations apportées par l’échocardiographie ? ⇒ Mécanisme de la fuite ; Surface valvulaire aortique ; Fraction d’éjection du VG ; Pression artérielle pulmonaire
 ~ Que dit l’échographie d’une valve malade ?
 ~ Valvulopathie : quels renseignements attendre de l’écho ?
+~ Souffle systolique exploré par ETT : quelles données figurent au compte rendu ?
 
 @ r61-valv-r-ex1
 = Associer examen et apport dans les valvulopathies ⇒ Associer
@@ -15356,6 +15459,7 @@ x Le repos strict au lit est la règle ⇄ Une activité physique adaptée reste
 = Symptômes d’un rétrécissement aortique serré ? ⇒ Dyspnée d’effort ; Angor d’effort ; Syncope d’effort ; Abolition de B2
 ~ RA serré : que ressent le patient, qu’entend-on ?
 ~ Quels signes cliniques trahissent un RA serré ?
+~ Sténose aortique devenue sévère : quels signes fonctionnels et auscultatoires ?
 
 @ r61-valv-s-def1
 = Insuffisance mitrale : mécanisme du reflux ? ⇒ Défaut de coaptation mitrale
@@ -15374,6 +15478,7 @@ x Le repos strict au lit est la règle ⇄ Une activité physique adaptée reste
 ~ RA serré à {48-60} ans : quelle anomalie de naissance ?
 ~ Pourquoi la valve aortique se calcifie-t-elle si tôt chez certains ?
 - Syndrome carcinoïde / Maladie de Marfan
+~ Sténose aortique du sujet de 55 ans : quelle malformation chercher ?
 
 @ r61-valv-u2-perc1
 = Associer chaque traitement percutané à son principe. ⇒ Appariement
@@ -15812,12 +15917,14 @@ x Un médicament rouvre la valve ⇄ Aucun médicament ne rouvre la valve
 = Introduction d’un IEC dans l’insuffisance cardiaque : surveillance biologique ? ⇒ Kaliémie ; Créatininémie
 ~ IEC commencé pour le cœur : que doser après 1 à 2 semaines ?
 ~ Débuter le ramipril : quelle prise de sang de contrôle ?
+~ Contrôle sanguin après une première dose d’énalapril : quels paramètres ?
 
 @ r61-ic-r3-o21
 = OAP cardiogénique : indication de l’oxygénothérapie ? ⇒ SpO2 < 90 %
 ~ OAP : à partir de quand donner de l’oxygène ?
 ~ Insuffisance cardiaque aiguë : quelle saturation fait mettre l’oxygène ?
 - SpO2 < 98 % / Fréquence cardiaque > 100/min
+~ Œdème aigu pulmonaire : en dessous de quelle SpO2 oxygéner ?
 
 @ r61-ic-r3-sel1
 = Insuffisance cardiaque chronique : apport en sel conseillé ? ⇒ Environ 5 à 6 g/j
@@ -15839,6 +15946,7 @@ x Un médicament rouvre la valve ⇄ Aucun médicament ne rouvre la valve
 = Insuffisance cardiaque chronique : facteurs déclenchants d’une décompensation ? ⇒ Mauvaise observance ; Poussée hypertensive ; Fibrillation atriale rapide
 ~ Pourquoi un insuffisant cardiaque se décompense-t-il ?
 ~ IC stable qui s’aggrave : quels déclencheurs ?
+~ Poussée d’insuffisance cardiaque : quels facteurs rechercher ?
 
 @ r61-ic-s3-ett1
 = Insuffisance cardiaque aiguë : examen d’imagerie cardiaque clé en urgence ? ⇒ Échocardiographie transthoracique
@@ -15869,6 +15977,7 @@ x Un médicament rouvre la valve ⇄ Aucun médicament ne rouvre la valve
 ~ Choc cardiogénique : à partir de quels lactates parler d’hypoperfusion ?
 ~ Quel taux de lactates confirme la souffrance tissulaire d’un choc cardiaque ?
 - > 7 mmol/L / > 0,1 mmol/L
+~ Infarctus avec bas débit : quelle lactatémie signe la souffrance tissulaire ?
 
 @ r61-ic-urgence-bilan
 = Quels examens en urgence devant une insuffisance cardiaque aiguë ? ⇒ ECG ; Troponine ; Peptides natriurétiques ; Ionogramme et créatinine
@@ -16182,6 +16291,7 @@ x Des sifflements prouvent un asthme ⇄ Des sifflements ne prouvent pas un asth
 = Critères du choc cardiogénique ? ⇒ PAS < 90 mmHg prolongée ; Lactates élevés ; Marbrures ; Oligurie
 ~ Le cœur ne débite plus : quels signes de choc ?
 ~ Choc cardiogénique : que trouve-t-on ?
+~ Infarctus étendu, patient froid et confus : quels éléments signent le choc cardiogénique ?
 
 @ r61-ic2-choc-ttt
 = Principes du traitement du choc cardiogénique ? ⇒ Dobutamine ; Noradrénaline si hypotension persistante ; Angioplastie si SCA ; Assistance circulatoire si échec
@@ -16198,6 +16308,7 @@ x Des sifflements prouvent un asthme ⇄ Des sifflements ne prouvent pas un asth
 = Informations apportées par l’échocardiographie dans l’insuffisance cardiaque ? ⇒ FEVG ; Troubles de cinétique segmentaire ; Valvulopathie ; Pression artérielle pulmonaire systolique
 ~ Écho d’un cœur défaillant : que mesure-t-on ?
 ~ Que cherche l’ETT dans une insuffisance cardiaque ?
+~ Insuffisance cardiaque récente : quels renseignements attendre de l’ETT ?
 
 @ r61-ic2-oap-diag
 = Arguments du diagnostic d’un OAP cardiogénique ? ⇒ Orthopnée ; Crépitants bilatéraux ; Expectoration mousseuse rosée ; Lignes B en échographie pulmonaire
@@ -16209,6 +16320,7 @@ x Des sifflements prouvent un asthme ⇄ Des sifflements ne prouvent pas un asth
 = Signes radiographiques d’un OAP cardiogénique ? ⇒ Opacités alvéolaires périhilaires bilatérales ; Lignes de Kerley B ; Épanchements pleuraux bilatéraux ; Cardiomégalie
 ~ Radio d’un OAP : que voit-on ?
 ~ Poumons pleins d’eau à la radio : quels signes ?
+~ Cliché thoracique d’une détresse cardiaque : quelles images chercher ?
 
 @ r61-v69-234-01
 = FEVG passée de 30 à 48 % sous traitement : quelle catégorie ? ⇒ FEVG améliorée
@@ -16675,6 +16787,7 @@ x Des sifflements prouvent un asthme ⇄ Des sifflements ne prouvent pas un asth
 = Quels critères diagnostiques de péricardite aiguë retient l’ESC (au moins 2) ? ⇒ Douleur thoracique typique ; Frottement péricardique ; Sus-décalage ST diffus ; Épanchement péricardique
 ~ Péricardite : quels critères de l’ESC ?
 ~ Deux critères sur quatre pour une péricardite : lesquels compte-t-on ?
+~ Douleur calmée penché en avant : quels critères de péricardite réunir ?
 
 @ edn-235-liquide
 = Quand une ponction péricardique diagnostique est-elle indiquée ? ⇒ Suspicion de péricardite purulente ; Suspicion de péricardite tuberculeuse ; Suspicion de péricardite néoplasique ; Tamponnade
@@ -16892,6 +17005,7 @@ x Des sifflements prouvent un asthme ⇄ Des sifflements ne prouvent pas un asth
 = Signes de mauvaise tolérance d’une bradycardie ? ⇒ Syncope ; Hypotension avec marbrures ; Œdème pulmonaire ; Torsades de pointes
 ~ Cœur trop lent : quand est-ce grave ?
 ~ Bradycardie mal supportée : à quoi le voit-on ?
+~ Fréquence à 32/min : quels signes imposent un traitement immédiat ?
 
 @ lot-236-07
 = Indications d’un stimulateur cardiaque définitif ? ⇒ BAV complet permanent ; Bloc de branche alternant ; BAV Mobitz II ; Dysfonction sinusale avec syncopes corrélées
@@ -16902,6 +17016,7 @@ x Des sifflements prouvent un asthme ⇄ Des sifflements ne prouvent pas un asth
 = Symptômes évoquant une bradycardie par trouble conductif ? ⇒ Syncope brutale sans prodrome ; Dyspnée d’effort avec bradycardie ; Chutes répétées du sujet âgé ; Lipothymies
 ~ Cœur trop lent : que ressent le patient ?
 ~ Quels symptômes font penser à un bloc cardiaque ?
+~ Bloc auriculoventriculaire : quels symptômes le révèlent ?
 
 @ r61-bav-d3-eti1
 = Trouble de conduction : causes réversibles ? ⇒ Hyperkaliémie ; Surdosage en bêtabloquants ; Maladie de Lyme
@@ -17353,11 +17468,13 @@ x Des palpitations signent une arythmie ⇄ Des palpitations peuvent exister san
 = Palpitations : éléments imposant un bilan cardiologique rapide ? ⇒ Survenue à l’effort ; Syncope associée ; Cardiopathie connue ; Mort subite familiale
 ~ Palpitations : quand voir vite un cardiologue ?
 ~ Quels éléments rendent des palpitations inquiétantes ?
+~ Cœur qui s’emballe : quels éléments font craindre une cause grave ?
 
 @ r61-palp-sinusale
 = Causes de tachycardie sinusale à rechercher ? ⇒ Hyperthyroïdie ; Anémie ; Embolie pulmonaire ; Hypovolémie
 ~ Tachycardie sinusale : que cache-t-elle ?
 ~ Rythme sinusal rapide : quelles maladies chercher ?
+~ Pouls régulier à 120/min, ondes P normales : quelles causes chercher ?
 
 @ r61-palp-t3-ce1
 = Tachycardie jonctionnelle mal tolérée : traitement ? ⇒ Choc électrique externe
@@ -17702,6 +17819,7 @@ x Il laisse des ulcères de pulpe ⇄ Les ulcères de pulpe orientent vers une m
 = Caractéristiques des engelures ? ⇒ Lésions violacées des orteils ; Froid humide ; Prurit ou douleur ; Saison froide
 ~ Orteils violets chaque hiver : quels traits d’engelures ?
 ~ Engelures : comment les reconnaître ?
+~ Adolescente aux orteils gonflés l’hiver : quels caractères d’engelures ?
 
 @ r61-acro-erythermalgie
 = Caractéristiques de l’érythermalgie ? ⇒ Douleur à type de brûlure ; Soulagée par l’eau froide ; Déclenchée par la chaleur ; Rechercher une thrombocytémie
@@ -17814,6 +17932,7 @@ x Il laisse des ulcères de pulpe ⇄ Les ulcères de pulpe orientent vers une m
 = Aspect d’un doigt en phase syncopale de Raynaud ? ⇒ Doigt blanc exsangue ; Limite nette ; Froid et hypoesthésique
 ~ Crise de Raynaud : à quoi ressemble le doigt au début ?
 ~ Doigt privé de sang par le froid : que voit-on ?
+~ Phénomène de Raynaud, premier temps : quel aspect des doigts ?
 
 @ r61-acro-photo2
 = Doigt blanc par crises de 10 minutes au froid, recoloration complète ensuite ? ⇒ Phénomène de Raynaud
@@ -17843,6 +17962,7 @@ x Le Raynaud primaire commence après 60 ans ⇄ Le Raynaud primaire commence ch
 = Phénomène de Raynaud primitif : caractéristiques habituelles ? ⇒ Femme jeune ; Bilatéral et symétrique ; Capillaroscopie normale
 ~ Raynaud sans maladie : quel est le profil ?
 ~ À quoi reconnaître une maladie de Raynaud bénigne ?
+~ Maladie de Raynaud : quel terrain et quels examens ?
 
 @ r61-acro-raynaud
 = Ordonne les phases du phénomène de Raynaud ⇒ Syncopale, asphyxique, hyperhémique
@@ -17864,6 +17984,7 @@ x Le Raynaud primaire commence après 60 ans ⇄ Le Raynaud primaire commence ch
 = Causes de phénomène de Raynaud secondaire ? ⇒ Sclérodermie systémique ; Bêtabloquant ; Usage d’un marteau-piqueur ; Lupus
 ~ Raynaud : quelles maladies ou habitudes peuvent le provoquer ?
 ~ Raynaud apparu à {42-55} ans : quelles causes chercher ?
+~ Raynaud tardif et asymétrique : quelles étiologies explorer ?
 
 @ r61-acro-t3-dif1
 = Sclérodermie systémique : extension cutanée définissant la forme diffuse ? ⇒ Au-delà des coudes et genoux
@@ -18032,6 +18153,7 @@ x Le pouce est touché en premier ⇄ Le pouce est souvent épargné
 = Phénomène de Raynaud secondaire : causes professionnelles ou mécaniques ? ⇒ Engins vibrants ; Défilé thoraco-brachial ; Dérivés de l’ergot
 ~ Doigts blancs : quel métier ou quelle compression ?
 ~ Raynaud sans connectivite : quelles autres causes ?
+~ Raynaud unilatéral chez un ouvrier : quelles origines envisager ?
 
 @ r61-acro-z2-scl1
 = Associer chaque signe cutané à la forme de sclérodermie. ⇒ Appariement
@@ -18304,32 +18426,38 @@ x Le pouce est touché en premier ⇄ Le pouce est souvent épargné
 = Causes d’hypoglycémie chez un non-diabétique malade ? ⇒ Intoxication alcoolique ; Insuffisance hépatocellulaire ; Insuffisance surrénale ; Sepsis sévère ; Anorexie mentale
 ~ Sucre trop bas sans diabète : quelles maladies ?
 ~ Malade hospitalisé en hypoglycémie : quelles causes ?
+~ Hypoglycémie en réanimation sans antidiabétique : quelles étiologies ?
 
 @ lot-240-01
 = Éléments de la triade de Whipple ? ⇒ Symptômes compatibles ; Glycémie veineuse basse au moment des symptômes ; Disparition des symptômes après resucrage
 ~ Whipple : que comporte sa triade ?
 ~ Affirmer une hypoglycémie vraie : quels trois éléments ?
+~ Prouver une hypoglycémie chez un non-diabétique : quels trois critères ?
 
 @ lot-240-04
 = Caractéristiques du coma hypoglycémique ? ⇒ Agitation ; Sueurs profuses ; Signe de Babinski bilatéral ; Convulsions
 ~ Coma par hypoglycémie : à quoi ressemble-t-il ?
 ~ Diabétique inconscient : quels signes évoquent une hypoglycémie ?
+~ Coma chez un patient sous insuline : quels traits orientent vers l’hypoglycémie ?
 
 @ lot-240-05
 = Antidiabétiques pouvant provoquer une hypoglycémie ? ⇒ Insuline ; Gliclazide ; Répaglinide
 ~ Diabète : quels médicaments font chuter la glycémie trop bas ?
 ~ Quels traitements exposent un diabétique aux malaises hypoglycémiques ?
+~ Sujet âgé diabétique : quels traitements surveiller pour le risque hypoglycémique ?
 
 @ lot-240-07
 = Diabétique conscient à 0,55 g/L : conduite à tenir ? ⇒ 15 g de glucides rapides ; Glycémie de contrôle à 15 minutes ; Collation si repas éloigné
 ~ Diabétique à 0,55 g/L, bien réveillé : que faire ?
 ~ Hypoglycémie d’un patient conscient : quelles étapes ?
+~ Sueurs et tremblements sous insuline, patient lucide : comment le resucrer ?
 
 @ r61-hypog-avc
 = Hémiplégie brutale chez un diabétique sous insuline : premier geste ? ⇒ Glycémie capillaire
 ~ Diabétique traité, moitié du corps paralysée : que faire en premier ?
 ~ Déficit brutal sous insuline : quel test tient en une minute ?
 - Doppler carotidien / Bandelette urinaire
+~ Suspicion d’AVC chez un diabétique : quelle vérification passe avant l’imagerie ?
 
 @ r61-hypog-cascade
 = Classe les réponses à une glycémie qui baisse. ⇒ Baisse insuline, glucagon et adrénaline, symptômes, troubles cognitifs
@@ -18363,6 +18491,7 @@ x Le pouce est touché en premier ⇄ Le pouce est souvent épargné
 = Seuil d’hypoglycémie chez un diabétique traité (g/L) ? ⇒ 0,70 g/L
 ~ Diabétique sous insuline : sous quelle glycémie parle-t-on d’hypoglycémie ?
 ~ Hypoglycémie du diabétique traité : quelle limite en g/L ?
+~ Patient sous sulfamide : en dessous de combien de g/L se resucrer ?
 
 @ r61-hypog-dosage
 = Hypoglycémie inexpliquée chez un non-diabétique : que faire avant de resucrer ? ⇒ Prélever glycémie, insuline, peptide C
@@ -18391,12 +18520,14 @@ x Le pouce est touché en premier ⇄ Le pouce est souvent épargné
 = Hypoglycémie avec trouble de conscience : traitements possibles ? ⇒ Glucagon 1 mg en IM ou SC ; Glucagon nasal 3 mg ; Glucosé 30 % IV puis glucosé 10 %
 ~ Diabétique inconscient par hypoglycémie : que donner ?
 ~ Coma hypoglycémique : quels traitements au choix ?
+~ Diabétique qui ne peut plus avaler : comment remonter sa glycémie ?
 
 @ r61-hypog-insulinome
 = Examen de référence pour diagnostiquer un insulinome ? ⇒ Épreuve de jeûne de 72 heures
 ~ Malaises à jeun calmés par le sucre : quel test prouve l’insulinome ?
 ~ Insulinome suspecté : quel test à l’hôpital, sous surveillance ?
 - Peptide C urinaire de nuit / Test à la métopirone
+~ Suspicion de tumeur insulinosécrétante : quelle exploration fonctionnelle ?
 
 @ r61-hypog-masque
 = Qu’est-ce qui fait perdre la perception des hypoglycémies ? ⇒ Hypoglycémies répétées ; Diabète ancien ; Neuropathie autonome ; Bêtabloquants
@@ -18450,6 +18581,7 @@ x Le pouce est touché en premier ⇄ Le pouce est souvent épargné
 = Facteurs favorisant une hypoglycémie sous sulfamide ? ⇒ Insuffisance rénale ; Repas sauté ; Miconazole associé ; Consommation d’alcool
 ~ Sulfamide hypoglycémiant : qu’est-ce qui fait chuter le sucre ?
 ~ Pourquoi un patient sous gliclazide fait-il un malaise ?
+~ Glibenclamide chez un sujet âgé : quelles situations font craindre l’hypoglycémie ?
 
 @ r61-hypog-su-surv
 = Hypoglycémie sévère sous gliclazide, corrigée : conduite ? ⇒ Hospitalisation prolongée
@@ -18802,6 +18934,7 @@ x Un malaise en fin de matinée suffit au diagnostic ⇄ Il faut une glycémie v
 = Deux questions à résoudre devant un nodule thyroïdien ? ⇒ Risque de malignité ; Caractère hyperfonctionnel
 ~ Nodule thyroïdien : que cherche-t-on à savoir ?
 ~ Devant un nodule de la thyroïde, quelles questions se poser ?
+~ Explorer un nodule thyroïdien : quel double objectif ?
 
 @ edn-241-etiologie
 = Associe chaque type de goitre à sa cause. ⇒ Goitre simple ou multinodulaire, Basedow, Hashimoto
@@ -18823,6 +18956,7 @@ x Un malaise en fin de matinée suffit au diagnostic ⇄ Il faut une glycémie v
 = Examens de première intention devant un nodule thyroïdien ? ⇒ TSH ; Échographie cervicale ; Score EU-TIRADS ; Exploration des aires ganglionnaires
 ~ Nodule de la thyroïde : quel bilan ?
 ~ Nodule palpé au cou, mobile à la déglutition : que demander ?
+~ Nodule thyroïdien découvert à la palpation : par quoi commencer le bilan ?
 
 @ edn-241-surveillance
 = Associe chaque situation à la prise en charge habituelle. ⇒ Bénin asymptomatique : surveillance ; nodule toxique : iode 131 ou chirurgie ; goitre compressif : thyroïdectomie
@@ -18833,6 +18967,7 @@ x Un malaise en fin de matinée suffit au diagnostic ⇄ Il faut une glycémie v
 = Examens de première intention devant un goitre ? ⇒ TSH ; Échographie cervicale ; Anticorps anti-TPO si TSH élevée ; Anti-récepteur de la TSH si TSH basse
 ~ Grosse thyroïde : quels examens d’abord ?
 ~ Goitre : comment débuter le bilan ?
+~ Augmentation diffuse du volume thyroïdien : quels examens prescrire ?
 
 @ r61-goit-j-bil1
 = Goitre plongeant : imagerie à demander ? ⇒ Scanner cervicothoracique sans iode
@@ -18920,6 +19055,7 @@ x Un goitre est le plus souvent douloureux ⇄ Un goitre est le plus souvent ind
 = Goitre volumineux : évaluation de la compression ? ⇒ Scanner cervicothoracique sans iode ; Explorations fonctionnelles respiratoires ; Examen laryngé
 ~ Goitre qui gêne la respiration : que demander ?
 ~ Goitre plongeant : comment juger la compression ?
+~ Goitre avec dyspnée positionnelle : quels examens de retentissement ?
 
 @ r61-nod-ancien
 = Nodule thyroïdien : ancienne pratique ou recommandation actuelle ? ⇒ Actuel : pas de lévothyroxine frénatrice, scintigraphie si TSH basse
@@ -18946,12 +19082,14 @@ x Un goitre est le plus souvent douloureux ⇄ Un goitre est le plus souvent ind
 = Signes échographiques de forte suspicion d’un nodule thyroïdien ? ⇒ Très hypoéchogène ; Plus épais que large ; Microcalcifications ; Contours irréguliers
 ~ Nodule de la thyroïde : quelles images font craindre un cancer ?
 ~ Échographie : quels signes classent un nodule EU-TIRADS 5 ?
+~ Nodule thyroïdien à ponctionner : quels aspects échographiques sont suspects ?
 
 @ r61-nod-g3-cyt1
 = Nodule thyroïdien : classification orientant la cytoponction ? ⇒ EU-TIRADS
 ~ Nodule de la thyroïde : quel score échographique décide de la ponction ?
 ~ Échographie d’un nodule thyroïdien : quelle classification ?
 - BI-RADS / PI-RADS
+~ Compte rendu d’échographie cervicale : quel système cote le risque nodulaire ?
 
 @ r61-nod-i-fdr2
 = Cancer thyroïdien : facteurs de risque ? ⇒ Irradiation cervicale dans l’enfance ; Accident nucléaire ; NEM de type 2 ; Antécédent familial
@@ -18968,17 +19106,20 @@ x Un goitre est le plus souvent douloureux ⇄ Un goitre est le plus souvent ind
 = Goitre : examens de première intention ? ⇒ TSH en premier ; Échographie avec EU-TIRADS ; EFR si goitre volumineux compressif
 ~ Goitre : par quoi commencer ?
 ~ Thyroïde augmentée de volume : quel bilan ?
+~ Cou augmenté de volume chez un euthyroïdien : quels premiers examens ?
 
 @ r61-nod-o3-goi1
 = Goitre : bilan de première intention ? ⇒ TSH ; Échographie thyroïdienne ; Cytoponction guidée par EU-TIRADS
 ~ Goitre découvert : que faire ?
 ~ Goitre avec nodules : quelles étapes du bilan ?
+~ Goitre multinodulaire : comment organiser l’exploration ?
 
 @ r61-nod-q3-tg1
 = Goitre : place du dosage de la thyroglobuline au diagnostic ? ⇒ Aucune
 ~ Goitre : quelle utilité diagnostique a la thyroglobuline ?
 ~ Doser la thyroglobuline devant un goitre : quel intérêt ?
 - Distinguer bénin et malin / Mesurer la compression
+~ Exploration d’un goitre : quelle valeur diagnostique pour la thyroglobuline ?
 
 @ r61-nod-r-bet1
 = Associer catégorie de Bethesda et signification ⇒ Associer
@@ -18995,6 +19136,7 @@ x Un goitre est le plus souvent douloureux ⇄ Un goitre est le plus souvent ind
 ~ Nodule de la thyroïde : que doser d’abord ?
 ~ Quelle prise de sang en premier devant un nodule thyroïdien ?
 - Anticorps anti-TPO / ACE
+~ Tuméfaction thyroïdienne isolée : quelle hormone mesurer en premier ?
 
 @ r61-nod-s-cli1
 = Nodule thyroïdien : antécédent à rechercher à l’interrogatoire ? ⇒ Cancer thyroïdien familial
@@ -19386,11 +19528,13 @@ x Tout nodule est ponctionné ⇄ La ponction dépend de la taille et de l’éc
 ~ Un seul nodule fixe l’iode, le reste s’éteint : de quoi s’agit-il ?
 ~ Nodule autonome sécrétant : quelle image à la scintigraphie ?
 - Nodule froid isolé / Fixation du médiastin
+~ Scintigraphie thyroïdienne : quel aspect pour un adénome autonome ?
 
 @ edn-242-crise
 = Signes évocateurs d’une crise aiguë thyrotoxique ? ⇒ Hyperthermie ; Confusion ou agitation ; Fibrillation atriale rapide ; Déshydratation
 ~ Hyperthyroïdie qui devient mortelle : quels signes ?
 ~ Crise thyrotoxique : comment la reconnaître ?
+~ Basedow non traité et infection : quels signes de décompensation grave ?
 
 @ edn-242-definition
 = Associe chaque terme à sa définition. ⇒ Thyrotoxicose : excès d’hormones et ses effets ; hyperthyroïdie : hyperfonctionnement de la glande
@@ -19427,12 +19571,14 @@ x Tout nodule est ponctionné ⇄ La ponction dépend de la taille et de l’éc
 = Tempête thyroïdienne : circonstances déclenchantes ? ⇒ Arrêt brutal des antithyroïdiens ; Iode radioactif ; Infection
 ~ Qu’est-ce qui déclenche une crise thyrotoxique ?
 ~ Basedow : quels événements peuvent provoquer une crise ?
+~ Hyperthyroïdien stable qui s’aggrave brutalement : quels facteurs en cause ?
 
 @ r61-thyx-c3-cyto1
 = Nodule hyperfixant à la scintigraphie : cytoponction ? ⇒ Non nécessaire
 ~ Nodule « chaud » de la thyroïde : faut-il le ponctionner ?
 ~ Le nodule capte l’iode : quelle place pour la cytoponction ?
 - Indispensable avant 40 ans / À répéter chaque année
+~ TSH basse et nodule captant : la ponction à l’aiguille est-elle utile ?
 
 @ r61-thyx-c3-defin1
 = Thyrotoxicose sans hyperthyroïdie : causes ? ⇒ Thyroïdite subaiguë ; Prise excessive de lévothyroxine ; Thyroïdite du post-partum
@@ -19487,6 +19633,7 @@ x Le cœur ralentit ⇄ Le cœur accélère
 ~ Quelle image donne un nodule toxique ?
 ~ Nodule thyroïdien qui sécrète trop : que montre la scintigraphie ?
 - Nodule froid avec parenchyme actif / Fixation intense des os
+~ Hyperthyroïdie nodulaire : quel aspect à l’iode 123 ?
 
 @ r61-thyx-h3-tsh1
 = Interprétation des dosages thyroïdiens : vrai ou faux ? ⇒ Vrai/Faux
@@ -19562,6 +19709,7 @@ x Le cœur ralentit ⇄ Le cœur accélère
 ~ Toute la thyroïde fixe fortement, TSH à zéro : quel diagnostic ?
 ~ TSH effondrée et glande uniformément active : que suspecter ?
 - Hashimoto évolué / Prise cachée d’hormones
+~ Hyperthyroïdie avec goitre fixant de façon homogène : quelle maladie ?
 
 @ r61-thyx-t3-cut1
 = Thyrotoxicose : signes cutanés et gynécologiques ? ⇒ Mains chaudes et moites ; Troubles des règles
@@ -19768,6 +19916,7 @@ x Un traitement en ville suffit ⇄ La réanimation est nécessaire
 = Précautions de traitement chez un coronarien hypothyroïdien ? ⇒ Dose initiale de 12,5 à 25 µg par jour ; Augmentation très progressive ; Surveillance ECG ; Surveillance de l’angor
 ~ Lévothyroxine chez un cardiaque : quelles précautions ?
 ~ Angor et hypothyroïdie : comment commencer le traitement ?
+~ Substitution thyroïdienne et cœur fragile : quelles règles suivre ?
 
 @ edn-243-hashimoto
 = Caractéristiques de la thyroïdite de Hashimoto ? ⇒ Anticorps anti-TPO élevés ; Infiltrat lymphocytaire ; Goitre ferme et indolore ; Association à d’autres maladies auto-immunes
@@ -19778,6 +19927,7 @@ x Un traitement en ville suffit ⇄ La réanimation est nécessaire
 = Signes cliniques d’hypothyroïdie ? ⇒ Frilosité ; Constipation ; Bradycardie ; Peau sèche
 ~ Thyroïde trop lente : quels signes ?
 ~ Hypothyroïdie : que décrit et montre le patient ?
+~ Ralentissement général d’origine thyroïdienne : quels symptômes et signes ?
 
 @ r61-hypot-b-cau1
 = Causes d’hypothyroïdie primaire ? ⇒ Thyroïdite de Hashimoto ; Iode radioactif ; Thyroïdectomie ; Carence iodée
@@ -20146,11 +20296,13 @@ x Une TSH basse prouve une hypothyroïdie ⇄ Une TSH basse évoque plutôt une 
 = Signes du syndrome tumoral d’un macroadénome hypophysaire ? ⇒ Céphalées ; Hémianopsie bitemporale ; Paralysie oculomotrice ; Baisse d’acuité visuelle
 ~ Gros adénome hypophysaire : quels signes de compression ?
 ~ Macroadénome : que ressent le patient, que perd-il ?
+~ Masse sellaire de 25 mm : quels signes de compression locale ?
 
 @ edn-244-diabete-insipide
 = Signes d’un diabète insipide central ? ⇒ Polyurie hypotonique ; Soif intense ; Nycturie ; Préférence pour l’eau froide
 ~ Manque de vasopressine : quels signes ?
 ~ DIC : de quoi se plaint le patient ?
+~ Déficit en ADH : quels symptômes le patient décrit-il ?
 
 @ edn-244-irm
 = Indications de l’IRM hypophysaire ? ⇒ Hyperprolactinémie confirmée sans cause médicamenteuse ; Acromégalie confirmée ; Insuffisance antéhypophysaire ; Hémianopsie bitemporale
@@ -20275,6 +20427,7 @@ x Les urines sont très concentrées ⇄ Les urines sont très diluées
 = Diabète insipide central : causes à rechercher ? ⇒ Craniopharyngiome ; Histiocytose langerhansienne ; Germinome
 ~ Il boit et urine 8 litres par jour, hypophyse en cause : quelles lésions ?
 ~ Diabète insipide central : quelles tumeurs ou maladies chercher ?
+~ Polyurie hypotonique d’origine hypothalamo-hypophysaire : quelles étiologies ?
 
 @ r61-adhy-urgence-hc
 = Déficits corticotrope et thyréotrope : quelle substitution en premier ? ⇒ Hydrocortisone avant lévothyroxine
@@ -20773,6 +20926,7 @@ x La natrémie baisse en général ⇄ La natrémie est normale haute ou élevé
 = Seuil de glycémie veineuse à jeun définissant le diabète ? ⇒ 1,26 g/L
 ~ À jeun : à partir de quelle glycémie parler de diabète ?
 ~ Place le seuil de glycémie à jeun du diabète.
+~ Prise de sang à jeun répétée : quelle glycémie confirme un diabète ?
 
 @ hypo-sucre
 = Adulte conscient en hypoglycémie : quantité de sucre rapide à prendre ? ⇒ 15 g
@@ -20851,6 +21005,7 @@ x La natrémie baisse en général ⇄ La natrémie est normale haute ou élevé
 = Critères diagnostiques du diabète chez l’adulte et l’enfant ? ⇒ Glycémie à jeun ≥ 1,26 g/L à deux reprises ; Glycémie ≥ 2 g/L avec polyuro-polydipsie ; Glycémie ≥ 2 g/L à 2 h d’une HGPO
 ~ Diabète : quels chiffres le définissent ?
 ~ À partir de quelles glycémies parle-t-on de diabète ?
+~ Dépistage glycémique : quels résultats permettent d’affirmer un diabète ?
 
 @ r61-db-dt1-mhd
 = Éléments de l’accompagnement d’un patient diabétique de type 1 ? ⇒ Comptage des glucides ; Mesure continue du glucose ; Glucagon pour l’entourage ; Activité physique avec adaptation des doses
@@ -20951,12 +21106,14 @@ x La natrémie baisse en général ⇄ La natrémie est normale haute ou élevé
 ~ HbA1c : à partir de quel chiffre l’OMS parle-t-elle de diabète ?
 ~ Quel taux d’HbA1c fait suspecter un diabète ?
 - 6 % / 7 %
+~ Hémoglobine glyquée : quelle limite l’OMS retient-elle pour le diabète ?
 
 @ r61-dt-g3-hypo1
 = Hypoglycémie chez un diabétique conscient : resucrage ? ⇒ 15 g de sucre rapide per os
 ~ Diabétique en hypoglycémie mais conscient : comment le resucrer ?
 ~ Hypoglycémie à 0,55 g/L, patient éveillé : que donner ?
 - Boisson sans sucre / 60 g de pain complet
+~ Glycémie capillaire à 0,50 g/L, patient lucide : quel apport immédiat ?
 
 @ r61-dt-g3-mac1
 = Diabétique à très haut risque cardiovasculaire : cible de LDL-cholestérol ? ⇒ < 0,55 g/L
@@ -20969,6 +21126,7 @@ x La natrémie baisse en général ⇄ La natrémie est normale haute ou élevé
 ~ DT2 sans lésion de la rétine : tous les combien contrôler ?
 ~ Fond d’œil normal chez un diabétique de type 2 : quand le refaire ?
 - Tous les 10 ans / Tous les 6 mois
+~ DT2 équilibré, rétine saine : quel intervalle entre deux dépistages rétiniens ?
 
 @ r61-dt-g3-ret1
 = Atteinte rétinienne diabétique et traitement : appariez. ⇒ Appariement
@@ -21028,8 +21186,9 @@ x La natrémie baisse en général ⇄ La natrémie est normale haute ou élevé
 
 @ r61-dt-n2-dep1
 = Dépistage du diabète de type 2 : populations ciblées ? ⇒ Antécédent de diabète gestationnel ; Mère d’un enfant de plus de 4 kg ; Diabète chez un apparenté ; Surpoids
-~ Chez qui dépister un diabète de type 2 ?
+~ Quels terrains justifient une glycémie à jeun systématique ?
 ~ Quels adultes doivent avoir une glycémie de dépistage ?
+~ Glycémie à jeun de dépistage : quels profils sont concernés ?
 
 @ r61-dt-o3-fdr1
 = Macroangiopathie diabétique : facteurs de risque, vrai ou faux ? ⇒ Vrai/Faux
@@ -21148,12 +21307,14 @@ x Elles stimulent l’insuline ⇄ Elles font sortir le sucre dans l’urine
 = Acidose lactique sous metformine : facteurs favorisants ? ⇒ Insuffisance rénale ; Produit de contraste iodé ; État de choc ; Insuffisance hépatique
 ~ Metformine : quand craindre une acidose lactique ?
 ~ Quelles situations rendent la metformine dangereuse ?
+~ Patient sous metformine : quelles circonstances imposent de l’arrêter ?
 
 @ r61-dt-r3-oed1
 = Acidocétose de l’enfant : complication favorisée par une réhydratation trop rapide ? ⇒ Œdème cérébral
 ~ Enfant en acidocétose perfusé trop vite : que craindre ?
 ~ Acidocétose de l’enfant : quel accident neurologique guetter ?
 - Hématome sous-dural / Méningite
+~ Céphalées puis coma sous perfusion chez un enfant acidocétosique : quelle cause ?
 
 @ r61-dt-r3-sc2d1
 = SCORE2-Diabetes : horizon de l’estimation du risque cardiovasculaire ? ⇒ 10 ans
@@ -21167,24 +21328,28 @@ x Elles stimulent l’insuline ⇄ Elles font sortir le sucre dans l’urine
 ~ 2 h après 75 g de glucose : {8-10,8} mmol/L. Comment dit-on ?
 ~ Entre normal et diabète à 2 h d’une HGPO : quel terme ?
 - Hypoglycémie réactionnelle / Résistance au glucagon
+~ Glycémie à 9 mmol/L deux heures après la charge orale : quel état ?
 
 @ r61-dt-t3-alb1
 = Diabète : rythme du dosage de l’albuminurie et de la créatinine ? ⇒ Annuel
 ~ Rein du diabétique : à quel rythme le surveiller ?
 ~ Diabète : tous les combien doser l’albumine urinaire ?
 - Tous les 3 ans / À chaque consultation
+~ Dépistage de la néphropathie diabétique : quelle périodicité ?
 
 @ r61-dt-t3-glp1
 = Diabète de type 2 avec maladie cardiovasculaire avérée : classes à privilégier ? ⇒ aGLP-1 ou iSGLT2
 ~ DT2 et infarctus passé : quel type de médicament choisir ?
 ~ Diabétique de type 2 au cœur malade : que préférer après la metformine ?
 - Acarbose / Inhibiteur de la DPP-4
+~ Diabétique de type 2 coronarien : quelles familles ont un bénéfice cardiovasculaire ?
 
 @ r61-dt-t3-hbpm1
 = Syndrome hyperglycémique hyperosmolaire : mesure préventive associée à la réhydratation ? ⇒ HBPM préventive
 ~ Coma hyperosmolaire : que prévenir en plus de réhydrater ?
 ~ Hyperosmolarité et risque de thrombose : que donner ?
 - Insuline retard à forte dose / Corticoïdes
+~ Sujet âgé très déshydraté et hyperglycémique : quelle prévention associer ?
 
 @ r61-dt-u-ado1
 = Associe chaque classe d’antidiabétique à son mécanisme. ⇒ Metformine : foie ; iSGLT2 : glycosurie
@@ -21563,6 +21728,7 @@ x On fait boire un jus de fruit ⇄ Rien par la bouche s’il est inconscient
 ~ Enfant : comment découvre-t-on souvent un diabète de type 1 ?
 ~ Enfant qui maigrit, boit et respire vite : quelle complication révèle le diabète ?
 - Pied diabétique / Hypoglycémie sévère
+~ Diabète pédiatrique inaugural : quelle urgence métabolique le révèle souvent ?
 
 @ r61-dt1-d-hd1
 = DT1 : resucrage d’une hypoglycémie consciente ? ⇒ 15 g de sucre
@@ -22469,6 +22635,7 @@ x Il faut juger chaque écart ⇄ L’entretien se fait sans jugement
 = Quelles sont les conséquences de la dénutrition ? ⇒ Infections ; Escarres ; Chutes ; Surmortalité ; Retard de croissance chez l’enfant
 ~ Mal nourri : que risque-t-on ?
 ~ Dénutrition : quels effets sur le corps ?
+~ Apports insuffisants prolongés : quelles complications attendre ?
 
 @ r61-dnut-d-ren2
 = Patient à haut risque de renutrition : apport initial ? ⇒ 10-15 kcal/kg/j
@@ -23337,36 +23504,42 @@ x Un écho-doppler retarde la chirurgie sans dommage ⇄ La revascularisation pr
 ~ Tumeur hypophysaire qui comprime les voies optiques : quel déficit visuel ?
 ~ Macroadénome et campimétrie : quel résultat attendre ?
 - Hémianopsie binasale / Cécité monoculaire isolée / Rétrécissement concentrique d’un œil
+~ Compression du chiasma optique : quel trouble du champ visuel ?
 
 @ r61-db-aigu-identif
 = Premier examen devant un diabétique confus ? ⇒ Glycémie capillaire
 ~ Patient sous insuline qui tient des propos incohérents : que mesurer d’abord ?
 ~ Diabète et trouble de conscience : quel geste immédiat au lit ?
 - Gaz du sang / Créatininémie / Ponction lombaire
+~ Confusion chez un patient diabétique : quel contrôle ne prend que quelques secondes ?
 
 @ r61-adp-frequentes-enfant
 = Cause la plus fréquente d’adénopathie cervicale chez l’enfant ? ⇒ Infection virale ORL
 ~ Ganglion du cou à 5 ans : quelle origine la plus courante ?
 ~ Petits ganglions cervicaux mobiles chez l’enfant : quelle cause habituelle ?
 - Maladie de Kawasaki / Maladie des griffes du chat / Neuroblastome
+~ Polyadénopathie cervicale banale de l’enfant : à quoi est-elle due le plus souvent ?
 
 @ r61-toux-b3-cei1
 = Enfant, toux brutale avec suffocation pendant un repas : diagnostic ? ⇒ Corps étranger inhalé
 ~ Accès de toux et cyanose en mangeant des cacahuètes : que suspecter ?
 ~ Syndrome de pénétration à 2 ans : quelle cause ?
 - Bronchiolite à VRS / Reflux gastro-œsophagien / Pneumothorax spontané
+~ Enfant de 2 ans, toux soudaine en jouant : quelle cause redouter ?
 
 @ edn-217-01-v58
 = Comment définit-on un syndrome mononucléosique ? ⇒ Lymphocytes hyperbasophiles > 10 %
 ~ Quel aspect sanguin fait parler de syndrome mononucléosique ?
 ~ Hémogramme d’un ado fatigué : quelle anomalie définit ce syndrome ?
 - Éosinophiles supérieurs à 0,5 G/L / Neutrophiles supérieurs à 7,5 G/L / Ombres de Gumprecht nombreuses
+~ Frottis sanguin d’une primo-infection à EBV : quel critère définit le syndrome ?
 
 @ edn-211-definition
 = Lésion histologique caractéristique de la sarcoïdose ? ⇒ Granulome épithélioïde sans nécrose
 ~ Que montre la biopsie d’une sarcoïdose ?
 ~ Bronche ou ganglion d’un patient sarcoïdosique : quelle image au microscope ?
 - Follicules lymphoïdes monoclonaux / Dépôts amyloïdes au rouge Congo / Cellules de Reed-Sternberg
+~ Biopsie bronchique étagée dans la sarcoïdose : quel résultat attendre ?
 
 @ r61-purp-fulminans-ttt
 = Premier geste devant un purpura fulminans au domicile ? ⇒ Ceftriaxone IV ou IM immédiate
@@ -23455,16 +23628,19 @@ x Un écho-doppler retarde la chirurgie sans dommage ⇄ La revascularisation pr
 = Situations imposant un hémogramme en urgence ? ⇒ Fièvre sous carbimazole ; Purpura pétéchial extensif ; Anémie mal tolérée
 ~ Quand demander une NFS sans attendre ?
 ~ Quels tableaux justifient une numération dans l’heure ?
+~ Hémogramme le jour même : pour quels motifs ?
 
 @ edn-204-iec
 = Adulte non fumeur, radiographie normale, sans IEC : causes principales de toux chronique ? ⇒ Asthme ; Reflux gastro-œsophagien ; Rhinosinusite chronique
 ~ Tousser depuis 3 mois sans fumer : quelles causes chercher d’abord ?
 ~ Toux qui dure, poumon normal : quelles explications fréquentes ?
+~ Toux chronique isolée de l’adulte : quel trio de causes domine ?
 
 @ edn-204-saturation
 = Quels signes de gravité rechercher devant une toux ? ⇒ Hémoptysie ; Cyanose ; Amaigrissement ; Apnées après les quintes chez un nourrisson
 ~ Patient qui tousse : quels éléments doivent inquiéter ?
 ~ Toux : quels signes d’alarme chercher ?
+~ Toux en consultation : quels signes font hospitaliser ou explorer vite ?
 
 @ r61-plr-radio
 = Aspect radiographique de face d’un épanchement pleural libre ? ⇒ Opacité homogène déclive ; Limite supérieure concave ; Effacement de la coupole
@@ -23481,11 +23657,13 @@ x Un écho-doppler retarde la chirurgie sans dommage ⇄ La revascularisation pr
 = Signes cliniques de gravité d’un épanchement pleural ? ⇒ Fréquence respiratoire à 35/min ; Hypotension artérielle ; Désaturation à 86 %
 ~ Pleurésie : quels signes imposent une évacuation rapide ?
 ~ Épanchement abondant : que chercher pour juger la tolérance ?
+~ Pleurésie abondante : quels signes de mauvaise tolérance ?
 
 @ lot-233-06
 = Apports de l’échocardiographie dans une valvulopathie ? ⇒ Quantifier la sévérité ; Évaluer la fraction d’éjection ; Préciser le mécanisme ; Estimer la pression pulmonaire
 ~ Souffle cardiaque : que précise l’écho ?
 ~ Valve malade : quelles réponses attendre de l’ETT ?
+~ Valvulopathie connue : quels renseignements l’ETT apporte-t-elle ?
 
 @ r61-smn-interrogatoire
 = Quels éléments rechercher à l’interrogatoire devant un syndrome mononucléosique ? ⇒ Prise de risque sexuel récente ; Introduction récente d’un anticonvulsivant ; Grossesse en cours ; Contact avec un chat
@@ -23497,26 +23675,31 @@ x Un écho-doppler retarde la chirurgie sans dommage ⇄ La revascularisation pr
 = Quels éléments évoquent une primo-infection VIH devant un syndrome mononucléosique ? ⇒ Éruption maculo-papuleuse du tronc ; Ulcérations buccales ou génitales ; Rapport sexuel non protégé 3 semaines avant ; Dépistage par test combiné et charge virale
 ~ Fièvre et ganglions : qu’est-ce qui fait suspecter le VIH ?
 ~ Quels indices orientent vers une contamination récente par le VIH ?
+~ Syndrome mononucléosique : quels signes font proposer un test VIH ?
 
 @ edn-223-graisses
 = Quelles mesures diététiques recommander dans une hypercholestérolémie ? ⇒ Réduire les acides gras saturés ; Augmenter les fibres ; Privilégier les poissons gras ; Activité physique régulière
 ~ Cholestérol élevé : quels conseils d’alimentation et de vie ?
 ~ Faire baisser le LDL sans médicament : que proposer ?
+~ LDL élevé sans atteinte artérielle : quelles règles alimentaires prescrire ?
 
 @ r61-dthx-quatre
 = Les quatre urgences cardiovasculaires devant une douleur thoracique ? ⇒ Syndrome coronarien aigu ; Embolie pulmonaire ; Dissection aortique
 ~ Mal dans la poitrine : quelles causes peuvent tuer rapidement ?
 ~ PIED : quelles maladies cache ce sigle ?
+~ Devant une douleur thoracique, que recouvre le moyen mnémotechnique PIED ?
 
 @ r61-bioth-infection
 = Infection sous biothérapie ou thérapie ciblée : vrais énoncés ? ⇒ Suspendre le traitement de fond ; CRP faussement normale sous tocilizumab ; Risque de tuberculose sous anti-TNF
 ~ Patient sous anti-TNF ou tocilizumab infecté : que savoir ?
 ~ Biothérapie et fièvre : quelles affirmations sont exactes ?
+~ Fièvre chez un patient traité par biothérapie : quelles règles retenir ?
 
 @ edn-242-causes
 = Trois causes les plus fréquentes d’hyperthyroïdie ? ⇒ Maladie de Basedow ; Goitre multinodulaire toxique ; Adénome toxique
 ~ TSH effondrée : quelles maladies de la thyroïde dominent ?
 ~ Thyrotoxicose : quelles origines sont les plus courantes ?
+~ Hyperthyroïdie : quel trio d’étiologies domine ?
 
 @ edn-225-rupture
 = Rupture d’anévrisme aortique avec choc : conduite à tenir ? ⇒ Transfert au bloc sans délai ; Commande de culots globulaires ; Deux voies veineuses
@@ -24743,6 +24926,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ À partir de quelle taille un adénome hypophysaire est-il « macro » ?
 ~ Adénome de l’hypophyse : quelle limite entre micro et macro ?
 - 15 mm / 3 mm / 8 mm
+~ IRM hypophysaire : à partir de combien de millimètres parle-t-on de macroadénome ?
 
 @ edn-235-tamponnade
 = Quel examen confirme le diagnostic de tamponnade au lit du patient ? ⇒ Échocardiographie
@@ -25617,26 +25801,31 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Signes ECG de fibrillation atriale ? ⇒ Absence d’onde P ; RR irréguliers ; Trémulation de la ligne de base
 ~ Comment reconnaître une FA sur un tracé ?
 ~ FA : quels critères à l’ECG ?
+~ Lire l’ECG d’une fibrillation atriale : que repérer ?
 
 @ lot-227-05
 = Facteurs favorisant l’insuffisance veineuse chronique ? ⇒ Antécédents familiaux ; Station debout prolongée ; Obésité
 ~ Qui risque des varices et une insuffisance veineuse ?
 ~ Insuffisance veineuse : quels facteurs l’aggravent ou la favorisent ?
+~ Varices des jambes : quels terrains et habitudes y prédisposent ?
 
 @ r61-ivc-d3-fdr1
 = Insuffisance veineuse chronique : facteurs favorisants ? ⇒ Grossesses multiples ; Antécédent de thrombose veineuse profonde ; Station debout prolongée
 ~ Quels antécédents et habitudes mènent à une maladie veineuse chronique ?
 ~ Jambes lourdes et varices : quels facteurs de risque retrouver ?
+~ Maladie veineuse chronique : quels éléments d’interrogatoire la favorisent ?
 
 @ r61-athr-localisations
 = Localisations préférentielles de l’athérome ? ⇒ Bifurcation carotidienne ; Aorte abdominale sous-rénale ; Artères coronaires
 ~ Où se forment surtout les plaques d’athérome ?
 ~ Quelles artères sont les plus touchées par l’athérome ?
+~ Athérosclérose : quels sites vasculaires sont le plus souvent atteints ?
 
 @ edn-223-hypothyroidie
 = Quelles causes donnent une hyperlipidémie secondaire ? ⇒ Hypothyroïdie ; Syndrome néphrotique ; Cholestase ; Corticothérapie ; Consommation d’alcool
 ~ Cholestérol ou triglycérides élevés : quelles causes secondaires chercher ?
 ~ Quelles maladies ou substances font monter les lipides ?
+~ Dyslipidémie récente : quelles étiologies non génétiques éliminer ?
 
 @ edn-235-fievre
 = Quels éléments imposent d’hospitaliser une péricardite aiguë ? ⇒ Fièvre supérieure à 38 °C ; Épanchement de plus de 20 mm ; Élévation de la troponine ; Traitement anticoagulant
@@ -25647,16 +25836,19 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Mesures urgentes devant une ischémie aiguë de membre ? ⇒ Héparine non fractionnée IV ; Antalgiques morphiniques ; Revascularisation en urgence
 ~ Jambe froide et blanche : que faire sans attendre ?
 ~ Ischémie aiguë : quels traitements immédiats ?
+~ Embolie artérielle d’un membre : quelle prise en charge immédiate ?
 
 @ r61-mtmv-benefices
 = Effets bénéfiques de l’activité physique régulière dans les maladies chroniques ? ⇒ Amélioration de l’insulinosensibilité ; Baisse de la pression artérielle ; Réduction de la mortalité ; Amélioration de l’humeur
 ~ Pourquoi bouger quand on a une maladie chronique ?
 ~ Sport adapté : quels bénéfices attendre ?
+~ Prescription d’activité physique adaptée : quels effets sur la santé ?
 
 @ r61-mtmv-d3-ap1
 = Activité physique régulière : effets dans les maladies chroniques ? ⇒ Baisse de la pression artérielle ; Hausse du HDL-cholestérol ; Moins de fatigue liée au cancer
 ~ Que gagne un malade chronique à marcher régulièrement ?
 ~ Activité physique : quels effets mesurables sur la santé ?
+~ Trente minutes de marche quotidienne : quels changements biologiques et cliniques ?
 
 @ edn-225-ips
 = Examens de première intention devant une claudication suspecte d’AOMI ? ⇒ Index de pression systolique ; Écho-doppler artériel ; Bilan lipidique et glycémique

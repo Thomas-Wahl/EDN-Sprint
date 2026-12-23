@@ -693,11 +693,13 @@ x Les gants dispensent de se frotter les mains ⇄ On se frotte les mains après
 = Responsabilité administrative : vrais énoncés ? ⇒ L’établissement public indemnise la faute de service ; Le tribunal administratif est compétent ; La faute détachable engage le praticien
 ~ Faute à l’hôpital public : que dit le droit administratif ?
 ~ Hôpital public et réparation : quels énoncés sont vrais ?
+~ Dommage subi dans un hôpital public : quelles règles de responsabilité ?
 
 @ lot-005-06
 = Situations d’indemnisation sans faute ? ⇒ Aléa thérapeutique grave ; Infection nosocomiale en établissement ; Dommage lié à une vaccination obligatoire ; Produit de santé défectueux
 ~ Quand un patient est-il indemnisé alors que personne n’a commis de faute ?
 ~ Solidarité nationale : quels dommages couvre-t-elle ?
+~ Dommage médical sans erreur : quels cas ouvrent droit à réparation ?
 
 @ lot-005-07
 = Qu’est-ce qu’une faute médicale ? ⇒ Défaut d’information du patient ; Prescription non conforme aux données acquises ; Défaut de surveillance
@@ -713,6 +715,7 @@ x Les gants dispensent de se frotter les mains ⇄ On se frotte les mains après
 = Infection nosocomiale : vrais énoncés ? ⇒ Absente à l’admission ; Délai classique de 48 heures ; Jusqu’à 1 an après pose de prothèse
 ~ Nosocomial : quels critères de définition ?
 ~ Quand dit-on qu’une infection vient de l’hôpital ?
+~ Infection apparue pendant un séjour hospitalier : à quelles conditions est-elle associée aux soins ?
 
 @ r61-resp-l-civ1
 = Responsabilité civile : fondement et périmètre, vrai ou faux ? ⇒ Évaluer
@@ -863,6 +866,7 @@ x Une complication prouve une faute ⇄ Une complication peut survenir sans faut
 = Droits individuels du patient reconnus par la loi du 4 mars 2002 ? ⇒ Accès direct au dossier médical ; Soulagement de la douleur ; Libre choix du praticien ; Respect du secret
 ~ Loi Kouchner de 2002 : quels droits pour chaque patient ?
 ~ Quels droits personnels la loi de 2002 reconnaît-elle au malade ?
+~ Loi du 4 mars 2002 : que peut exiger un patient pour lui-même ?
 
 @ lot-007-02
 = Droits collectifs des usagers du système de santé ? ⇒ Commission des usagers dans chaque établissement ; Associations d’usagers agréées ; Action de groupe en santé ; Représentants des usagers au conseil de surveillance
@@ -873,6 +877,7 @@ x Une complication prouve une faute ⇄ Une complication peut survenir sans faut
 = Caractéristiques de l’information due au patient ? ⇒ Loyale ; Claire ; Appropriée ; Délivrée au cours d’un entretien individuel
 ~ Informer un patient : quelles qualités exige la loi ?
 ~ À quoi reconnaît-on une information conforme à la loi ?
+~ Annoncer une maladie : quels adjectifs légaux pour l’information délivrée ?
 
 @ lot-007-05
 = Consentement aux soins du mineur : vrai ou faux ? ⇒ Titulaires de l’autorité parentale consentent ; avis du mineur recherché ; secret possible
@@ -895,6 +900,7 @@ x Une complication prouve une faute ⇄ Une complication peut survenir sans faut
 = Conditions de validité des directives anticipées ? ⇒ Document écrit, daté et signé ; Identité complète de l’auteur ; Deux témoins si la personne ne peut écrire ; Consultées si le patient ne peut s’exprimer
 ~ Directives anticipées : à quelles conditions comptent-elles ?
 ~ Écrire ses volontés de fin de vie : quelles règles de forme ?
+~ Rédiger des directives anticipées valables : que faut-il respecter ?
 
 @ r61-droi-c-da1
 = Directives anticipées d’un majeur sous tutelle : vrai ou faux ? ⇒ Vrai/Faux
@@ -911,23 +917,27 @@ x Une complication prouve une faute ⇄ Une complication peut survenir sans faut
 = Directives anticipées : lieux de conservation possibles ? ⇒ Mon espace santé ; Dossier médical ; Personne de confiance
 ~ Directives anticipées : où les ranger ?
 ~ À qui ou à quoi confier ses directives anticipées ?
+~ Retrouver les volontés d’un patient inconscient : où chercher ?
 
 @ r61-droi-c3-delai1
 = Demande d’accès au dossier médical : délai minimal avant communication ? ⇒ 48 heures
 ~ Un patient veut son dossier : combien d’heures de réflexion au minimum ?
 ~ Dossier médical demandé : avant quel délai ne peut-il être remis ?
 - 72 heures / 1 mois
+~ Copie du dossier réclamée ce jour : quel temps doit s’écouler d’abord ?
 
 @ r61-droi-c3-mort1
 = Dossier médical d’un patient décédé : durée de conservation ? ⇒ 10 ans après le décès
 ~ Patient mort : combien de temps garder son dossier ?
 ~ Dossier d’un défunt : jusqu’à quand le conserver ?
 - 5 ans après le décès / 20 ans après le décès
+~ Archives hospitalières après la mort d’un patient : quelle durée légale ?
 
 @ r61-droi-d3-pc1
 = Pronostic grave : qui peut recevoir les informations nécessaires ? ⇒ Famille ; Proches ; Personne de confiance
 ~ Diagnostic grave : à qui le médecin peut-il aussi parler ?
 ~ Maladie grave, patient non opposé : quelles personnes informer pour le soutenir ?
+~ Patient atteint d’un cancer avancé : avec qui le secret peut-il être assoupli ?
 
 @ r61-droi-e-min1
 = Mineur refusant l’information de ses parents pour un soin nécessaire : condition ? ⇒ Accompagné d’un majeur
@@ -1029,6 +1039,7 @@ x La perte d’indépendance supprime le droit de refuser un soin ⇄ Le droit d
 = Consentement aux soins : qualités de l’information délivrée au patient ? ⇒ Loyale ; Claire ; Appropriée
 ~ Comment doit être l’information donnée au patient ?
 ~ La loi veut une information… : complète avec ses qualités.
+~ Code de la santé publique : quels adjectifs qualifient l’information médicale ?
 
 @ r61-droi-t-col1
 = Droits collectifs des usagers : dispositifs ? ⇒ Représentants des usagers ; Action de groupe ; France Assos Santé
@@ -1259,17 +1270,20 @@ x La famille peut imposer le soin à un majeur capable ⇄ La famille ne peut pa
 ~ Quand parle-t-on de discrimination devant la loi ?
 ~ Discrimination : quelle définition juridique ?
 - Opinion exprimée en privé / Refus motivé par la compétence
+~ Que faut-il pour qu’une inégalité soit une discrimination légalement ?
 
 @ lot-008-02
 = Quels effets des discriminations sur la santé sont démontrés ? ⇒ Stress psychosocial chronique ; Renoncement aux soins ; Retard diagnostique ; Altération de la santé mentale
 ~ Être discriminé rend-il malade ? Par quels effets ?
 ~ Discriminations : que constate-t-on sur la santé ?
+~ Vécu discriminatoire répété : quelles conséquences sanitaires ?
 
 @ r61-discr-a3-sm1
 = « Syndrome méditerranéen » : de quoi s’agit-il ? ⇒ Préjugé : douleur jugée exagérée
 ~ Une patiente du Sud « exagère toujours » : que désigne ce cliché ?
 ~ Que cache l’expression « syndrome méditerranéen » ?
 - Thalassémie mineure / Fièvre boutonneuse
+~ Quelle représentation erronée porte le terme « syndrome méditerranéen » ?
 
 @ r61-discr-chaine
 = Associe chaque notion à sa nature. ⇒ Stéréotype : croyance ; préjugé : attitude ; discrimination : acte
@@ -1281,12 +1295,14 @@ x La famille peut imposer le soin à un majeur capable ⇄ La famille ne peut pa
 = Lesquels sont des critères de discrimination prohibés en France ? ⇒ Origine ; État de santé ; Lieu de résidence ; Vulnérabilité économique ; Handicap
 ~ Motifs de discrimination interdits par la loi française ?
 ~ Sur quels critères est-il illégal de traiter différemment une personne ?
+~ Refuser un patient : pour quels motifs est-ce puni par la loi ?
 
 @ r61-discr-cumul
 = Comment nomme-t-on le cumul de plusieurs critères de discrimination ? ⇒ Intersectionnalité
 ~ Femme, noire et handicapée : quel concept décrit ses discriminations croisées ?
 ~ Plusieurs critères qui se cumulent : quel terme ?
 - Multimorbidité / Ségrégation
+~ Sexisme et racisme subis à la fois : quel mot désigne ce croisement ?
 
 @ r61-discr-directe
 = Directe ou indirecte ? ⇒ Directe : critère explicite ; indirecte : règle neutre aux effets défavorables
@@ -1297,6 +1313,7 @@ x La famille peut imposer le soin à un majeur capable ⇄ La famille ne peut pa
 = Quelles formes prennent les discriminations dans le système de santé ? ⇒ Refus de soins déguisé par des délais ; Douleur moins prise en charge selon l’origine perçue ; Propos stigmatisants ; Absence d’accessibilité pour le handicap
 ~ Au cabinet ou à l’hôpital : comment discrimine-t-on sans le dire ?
 ~ Inégalité de traitement dans le soin : sous quelles formes ?
+~ Soins inégaux selon le patient : quels comportements sont discriminatoires ?
 
 @ r61-discr-n2-eff1
 = Notion et définition : appariez. ⇒ Appariement
@@ -1308,6 +1325,7 @@ x La famille peut imposer le soin à un majeur capable ⇄ La famille ne peut pa
 ~ Un faux patient à l’AME appelle des cabinets : que montre l’enquête ?
 ~ Que subissent souvent les patients à l’AME quand ils demandent un rendez-vous ?
 - Tarifs réduits / Hospitalisation d’office
+~ Enquêtes par appels téléphoniques sur l’AME : quelle pratique révèlent-elles ?
 
 @ r61-discr-v-indir
 = Règle en apparence neutre qui désavantage un groupe protégé ? ⇒ Discrimination indirecte
@@ -2372,6 +2390,7 @@ x Le CCNE vote les lois ⇄ Le Parlement vote les lois
 = Signes devant faire évoquer des violences ? ⇒ Ecchymoses d’âges différents ; Accompagnant qui répond à sa place ; Consultations répétées pour plaintes vagues ; Phobie scolaire
 ~ Consultation : quels indices font penser à une maltraitance ?
 ~ Quels détails font soupçonner qu’un patient est battu ?
+~ Blessures peu expliquées : quels indices orientent vers des violences ?
 
 @ r61-vio-depist3
 = Ordonne la conduite du médecin face à une victime de violences ⇒ Écouter, évaluer le danger, soigner, certificat, orienter
@@ -2393,6 +2412,7 @@ x Le CCNE vote les lois ⇄ Le Parlement vote les lois
 = Exemples de violences institutionnelles ou systémiques ? ⇒ Coucher imposé à 18 heures par organisation ; Refus de soins à un bénéficiaire de l’AME ; Douleur sous-estimée selon l’origine ; Remarques sur le poids
 ~ Quelles situations relèvent d’une violence institutionnelle ou systémique ?
 ~ Dans quelles situations l’organisation elle-même fait-elle violence au patient ?
+~ Règlement d’un service maltraitant : quelles situations en témoignent ?
 
 @ r61-vio-instit2
 = Leviers contre les violences institutionnelles ? ⇒ Formation à la bientraitance ; Commission des usagers ; Saisine du Défenseur des droits ; Signalement à l’ARS
@@ -2503,6 +2523,7 @@ x Les violences se limitent aux coups ⇄ Les violences peuvent être psychologi
 = Situations de soin pouvant constituer des violences ? ⇒ Examen gynécologique sans consentement ; Douleur induite non prévenue ; Propos humiliants ; Contention sans prescription
 ~ Quelles pratiques de soin relèvent d’une violence envers le patient ?
 ~ Parmi ces situations de soin, lesquelles sont violentes ?
+~ Violences dans le soin : quels exemples concrets ?
 
 @ r61-vio-soin2
 = Vrai ou faux sur la prévention des violences liées aux soins ⇒ Consentement à chaque geste, possibilité d’arrêter
@@ -3235,6 +3256,7 @@ x Se laver avant l’examen facilite les prélèvements ⇄ Mieux vaut ne pas se
 ~ Quand examiner une victime d’agression sexuelle récente ?
 ~ Agression sexuelle : à quel moment faire l’examen médico-légal ?
 - À la fin de l’enquête / Au prochain cycle menstruel
+~ Réquisition après un viol récent : quel délai pour examiner la victime ?
 
 @ r61-vsx-risque
 = Risques médicaux à prévenir en urgence après un viol ? ⇒ Grossesse ; Infection par le VIH ; Hépatite B ; Risque suicidaire
@@ -3497,6 +3519,7 @@ x Le certificat qualifie les faits de viol ⇄ Le certificat décrit sans qualif
 = Règles de rédaction du certificat de décès ? ⇒ Examen du corps préalable ; Volet médical anonyme ; Case d’obstacle médico-légal
 ~ Remplir un certificat de décès : quelles règles ?
 ~ Certificat de décès : que doit respecter le médecin ?
+~ Constater un décès par écrit : quelles obligations ?
 
 @ r61-cert-diag-mort
 = Signes positifs de la mort ? ⇒ Lividités cadavériques ; Rigidité cadavérique ; Refroidissement du corps
@@ -3677,6 +3700,7 @@ x La grossesse protège des coups ⇄ La grossesse est une période à risque
 = Règles de rédaction d’un certificat médical ? ⇒ Rédigé après examen ; Remis en main propre ; Daté et signé
 ~ Un certificat médical valable : quelles règles ?
 ~ Comment rédiger un certificat médical ?
+~ Un patient réclame un certificat : quelles précautions de rédaction ?
 
 @ r61-cert-retentissement
 = Retentissement psychologique des violences conjugales ? ⇒ Trouble de stress post-traumatique ; Dépression ; Risque suicidaire
@@ -3746,6 +3770,7 @@ x Le mari peut servir d’interprète ⇄ Un interprète neutre est préférable
 = Signes devant faire rechercher des violences conjugales ? ⇒ Lésions d’âges différents ; Conjoint répondant à la place de la patiente ; Troubles anxio-dépressifs
 ~ Femme peut-être battue : quels indices ?
 ~ Qu’est-ce qui fait suspecter des violences dans le couple ?
+~ Consultations répétées pour chutes : quels éléments évoquent des violences conjugales ?
 
 @ r61-cert-w-deces
 = Certificat de décès : partie anonymisée transmise à l’Inserm ? ⇒ Volet médical
@@ -4066,11 +4091,13 @@ x Mieux vaut interroger la femme devant son conjoint ⇄ La femme se reçoit seu
 = Accompagner un patient face à l’horizon de la mort ? ⇒ Écoute active ; Exploration d’une demande de mort ; Proposer de rédiger des directives anticipées
 ~ Un patient parle de sa mort prochaine : que lui apporter ?
 ~ Fin de vie : comment accompagner la parole du patient ?
+~ Angoisse de mort chez un patient : quelles attitudes du soignant ?
 
 @ r61-mort-kubler-ross
 = Étapes décrites par Kübler-Ross face à la mort annoncée ? ⇒ Déni ; Colère ; Acceptation
 ~ Selon Kübler-Ross, par quoi passe celui qui se sait mourir ?
 ~ Quelles réactions décrit Kübler-Ross devant sa propre mort ?
+~ Modèle de Kübler-Ross : quels états successifs ?
 
 @ r61-mort-n-rep2
 = Mort « apprivoisée » puis « interdite » : auteur ? ⇒ Philippe Ariès
@@ -4261,6 +4288,7 @@ x Nutrition artificielle : un soin de confort à maintenir ⇄ Nutrition artific
 = Quelles conditions cumulatives justifient des soins à la demande d’un tiers ? ⇒ Troubles mentaux rendant le consentement impossible ; État imposant des soins immédiats ; Surveillance médicale constante ou régulière
 ~ Hospitaliser sur demande d’un proche : à quelles conditions ?
 ~ SPDT : quels critères réunir ?
+~ Soins psychiatriques sans consentement avec tiers : que doit-on constater ?
 
 @ r61-sdc-b-opp1
 = Ordonnance de placement provisoire : autorité parentale ? ⇒ Conservée, sauf décision contraire
@@ -4329,6 +4357,7 @@ x Nutrition artificielle : un soin de confort à maintenir ⇄ Nutrition artific
 = Quelles situations peuvent justifier une OPP en psychiatrie chez un mineur ? ⇒ Anorexie mentale sévère, parents refusant l’hospitalisation ; Crise suicidaire, parents injoignables ; Décompensation psychotique, parents maltraitants
 ~ Quand demander une protection judiciaire pour soigner un mineur en psychiatrie ?
 ~ Mineur en danger psychique : dans quels cas saisir le procureur ?
+~ Ordonnance de placement provisoire en pédopsychiatrie : pour quelles situations ?
 
 @ r61-sdc-opp-indic
 = Adolescente suicidaire, parents refusant l’hospitalisation : quelle procédure ? ⇒ Signalement pour OPP
@@ -5447,6 +5476,7 @@ x Les accidents tuent plus que les cancers ⇄ Les cancers tuent plus que les ac
 = Examens obligatoires de la 1re consultation prénatale ? ⇒ Groupe et Rhésus ; Sérologie de la toxoplasmose ; Sérologie de la syphilis
 ~ Première consultation de grossesse : quels examens sont imposés ?
 ~ Femme enceinte vue pour la première fois : quel bilan sanguin obligatoire ?
+~ Déclaration de grossesse : quelles analyses la loi impose-t-elle ?
 
 @ r61-gn-bio-suivi
 = Associe chaque examen à son terme de réalisation. ⇒ NFS 6e mois, HGPO 24-28 SA, streptocoque B en fin de grossesse
@@ -5989,6 +6019,7 @@ x Une échographie normale exclut toute malformation ⇄ Une échographie normal
 = Prévention de la prématurité : mesures ? ⇒ Arrêt du tabac ; Progestérone vaginale si col ≤ 25 mm ; Cerclage selon les antécédents
 ~ Comment éviter un accouchement trop précoce ?
 ~ Prématurité : quelles mesures de prévention ?
+~ Femme ayant déjà accouché à 30 SA : que proposer pour la suivante ?
 
 @ r61-cg-htag-pp
 = HTA gravidique après l’accouchement : vrai ou faux ? ⇒ Surveillance, adaptation du traitement, contrôle à 6-12 semaines
@@ -6454,6 +6485,7 @@ x Une échographie normale exclut toute malformation ⇄ Une échographie normal
 = Triade évocatrice de GEU ? ⇒ Retard de règles ; Douleur pelvienne latéralisée ; Métrorragies peu abondantes noirâtres
 ~ GEU : quels trois signes doivent y faire penser ?
 ~ Quel trio clinique évoque une grossesse dans la trompe ?
+~ Grossesse extra-utérine non rompue : quel tableau clinique typique ?
 
 @ r61-gu-def
 = Localisation la plus fréquente d’une grossesse extra-utérine ? ⇒ Trompe
@@ -6512,11 +6544,13 @@ x Un stérilet exclut une GEU ⇄ Une GEU peut survenir malgré un stérilet
 = Examens clés devant une suspicion de GEU stable ? ⇒ hCG plasmatique quantitative ; Échographie endovaginale ; Groupe Rhésus
 ~ GEU possible chez une femme stable : que demander ?
 ~ Douleur, retard de règles, tension normale : quels examens ?
+~ Grossesse débutante douloureuse, femme stable : quels examens prescrire ?
 
 @ r61-gu-fdr
 = Facteurs de risque de grossesse extra-utérine ? ⇒ Antécédent de GEU ; Infection à Chlamydia ; Tabagisme ; Chirurgie tubaire
 ~ Qui risque une GEU ?
 ~ GEU : quels antécédents ou habitudes l’expliquent ?
+~ Embryon implanté hors de l’utérus : quels terrains y prédisposent ?
 
 @ r61-gu-g-chi1
 = Après salpingotomie pour GEU : surveillance ? ⇒ hCG jusqu’à négativation
@@ -6566,6 +6600,7 @@ x Un foie malade ne gêne pas ⇄ Une maladie du foie contre-indique l’injecti
 = Conditions d’un traitement par méthotrexate de la GEU ? ⇒ Hémodynamique stable ; hCG inférieure à 5 000 UI/L ; Pas d’activité cardiaque ; Suivi possible
 ~ GEU : quand peut-on éviter la chirurgie ?
 ~ Quelles conditions pour traiter une GEU par injection ?
+~ Traitement médical d’une GEU : quels critères doivent être remplis ?
 
 @ r61-gu-mtx2
 = Vrai ou faux sur le méthotrexate dans la GEU ⇒ hCG jusqu’à négativation
@@ -6702,6 +6737,7 @@ x On l’utilise si la trompe est rompue ⇄ Une rupture impose la chirurgie
 ~ Douleur du bas-ventre chez une femme de {17-44} ans : quel dosage d’abord ?
 ~ Quel test ne jamais oublier devant une douleur pelvienne ?
 - D-dimères / Procalcitonine
+~ Pelvialgie brutale à 26 ans : quelle analyse sanguine passe avant tout ?
 
 @ r61-gu-r3-mtx1
 = Après méthotrexate pour GEU : délai conseillé avant une nouvelle grossesse ? ⇒ Quelques mois (environ 3)
@@ -6725,6 +6761,7 @@ x On l’utilise si la trompe est rompue ⇄ Une rupture impose la chirurgie
 = Signes de rupture de GEU imposant une chirurgie urgente ? ⇒ Douleur de l’épaule ; Tachycardie et hypotension ; Défense abdominale ; Cri du Douglas
 ~ GEU : quels signes envoient au bloc ?
 ~ À quoi reconnaît-on une GEU rompue ?
+~ Hémopéritoine sur GEU : quels signes cliniques l’annoncent ?
 
 @ r61-gu-urg2
 = Ordonne la prise en charge d’une GEU rompue avec choc ⇒ Voies veineuses, groupe Rh, chirurgie
@@ -7255,6 +7292,7 @@ x Une échographie normale élimine la GEU ⇄ Une échographie normale n’éli
 = Quelle prise en charge en urgence d’un hématome rétroplacentaire avec fœtus vivant ? ⇒ Extraction fœtale en urgence ; Bilan de coagulation pour une CIVD ; Commande de produits sanguins ; Prévention anti-D si rhésus négatif
 ~ HRP, le cœur fœtal bat encore : que faire ?
 ~ Hématome rétroplacentaire et enfant vivant : quelles mesures immédiates ?
+~ Utérus de bois et bradycardie fœtale : quelle conduite obstétricale et biologique ?
 
 @ r61-dage-imagerie
 = Imagerie chez la femme enceinte : vrai ou faux ? ⇒ Échographie puis IRM sans gadolinium
@@ -7272,6 +7310,7 @@ x Une échographie normale élimine la GEU ⇄ Une échographie normale n’éli
 = Quels éléments définissent une menace d’accouchement prématuré ? ⇒ Contractions utérines régulières et douloureuses ; Col raccourci à l’échographie ; Terme entre 22 et 37 SA ; Recherche d’une infection urinaire
 ~ MAP : sur quels éléments pose-t-on ce diagnostic ?
 ~ Qu’est-ce qui définit une MAP ?
+~ Menace d’accouchement prématuré : quels critères réunir ?
 
 @ r61-dage-pna-pec
 = Pyélonéphrite aiguë chez une femme enceinte : vrai ou faux ? ⇒ Hospitalisation, C3G, échographie rénale
@@ -8682,11 +8721,13 @@ x Une manipulatrice radio est licenciée ⇄ Une manipulatrice radio change de p
 = Durée d’allaitement maternel exclusif recommandée par l’OMS ? ⇒ 6 mois
 ~ OMS : combien de temps allaiter exclusivement ?
 ~ Allaitement exclusif : quelle durée conseille l’OMS ?
+~ Lait maternel seul : jusqu’à quel âge selon l’OMS ?
 
 @ r61-nn-apgar
 = Critères du score d’Apgar ? ⇒ Fréquence cardiaque ; Respiration ; Tonus ; Coloration
 ~ Apgar : que regarde-t-on chez le nouveau-né ?
 ~ Quels paramètres donnent le score d’Apgar ?
+~ À une minute de vie, quels éléments coter ?
 
 @ r61-nn-autres
 = Associe chaque anomalie à sa méthode de dépistage ⇒ Luxation de hanche : Barlow et Ortolani
@@ -8710,6 +8751,7 @@ x Une manipulatrice radio est licenciée ⇄ Une manipulatrice radio change de p
 ~ Un nouveau-né maigrit puis reprend : à quel âge retrouve-t-il son poids ?
 ~ Poids de naissance : quand est-il rattrapé ?
 - J4-J5 / J90
+~ Perte de poids physiologique du nouveau-né : quand est-elle compensée ?
 
 @ r61-nn-couchage
 = Vrai ou faux : conseils de couchage du nourrisson ⇒ Sur le dos, lit à soi, turbulette
@@ -8722,11 +8764,13 @@ x Une manipulatrice radio est licenciée ⇄ Une manipulatrice radio change de p
 = Maladies dépistées sur le buvard néonatal ? ⇒ Phénylcétonurie ; Hypothyroïdie congénitale ; Mucoviscidose ; Hyperplasie congénitale des surrénales
 ~ Quelques gouttes de sang au talon : quelles maladies cherche-t-on ?
 ~ Que dépiste le prélèvement du 3e jour ?
+~ Programme national de dépistage néonatal : quelles maladies recherchées ?
 
 @ r61-nn-examen
 = Éléments indispensables de l’examen du nouveau-né ? ⇒ Palpation des pouls fémoraux ; Examen des hanches ; Inspection du palais ; Perméabilité anale
 ~ Nouveau-né : que vérifier de la tête aux pieds ?
 ~ Premier examen : quels points ne pas oublier ?
+~ Examen pédiatrique avant la sortie de maternité : quels temps sont incontournables ?
 
 @ r61-nn-f-sdn1
 = Nouveau-né vigoureux en salle de naissance : geste favorisant l’allaitement ? ⇒ Mise au sein précoce
@@ -8739,6 +8783,7 @@ x Une manipulatrice radio est licenciée ⇄ Une manipulatrice radio change de p
 ~ Sucre bas chez un nouveau-né fragile : quel chiffre alerte ?
 ~ En dessous de combien le nouveau-né est-il en hypoglycémie ?
 - Inférieure à 0,90 g/L / Inférieure à 0,25 g/L
+~ Bébé macrosome de mère diabétique : quelle glycémie est trop basse ?
 
 @ r61-nn-fente
 = Fréquence approximative des fentes labio-palatines, une naissance sur… ? ⇒ 1 sur 700
@@ -8788,6 +8833,7 @@ x La vitamine K se donne en cas de saignement ⇄ La vitamine K se donne à tous
 = Nouveau-né : situations imposant un avis pédiatrique ? ⇒ Perte de poids > 10 % ; Méconium non émis à 48 h ; Glycémie < 2,5 mmol/L
 ~ Maternité : quels constats font examiner le bébé par un pédiatre ?
 ~ Poids, selles, sucre : quelles anomalies chez un nouveau-né ?
+~ Avant la sortie de maternité : quelles anomalies retardent le départ ?
 
 @ r61-nn-l3-dep1
 = Dépistages cliniques du nouveau-né : vrai ou faux ? ⇒ Vrai/Faux
@@ -8800,6 +8846,7 @@ x La vitamine K se donne en cas de saignement ⇄ La vitamine K se donne à tous
 = Mesures favorisant l’attachement en maternité ? ⇒ Peau à peau précoce ; Cohabitation jour et nuit ; Allaitement à la demande ; Repérage de la dépression maternelle
 ~ Comment favoriser l’attachement mère-enfant à la maternité ?
 ~ Quelles pratiques de maternité renforcent le lien parents-bébé ?
+~ Séjour en suites de couches : comment soutenir le lien mère-bébé ?
 
 @ r61-nn-matur
 = Range chaque signe : nouveau-né à terme ou prématuré ? ⇒ Terme : flexion des 4 membres, plis plantaires complets
@@ -8826,6 +8873,7 @@ x La vitamine K se donne en cas de saignement ⇄ La vitamine K se donne à tous
 ~ Ongles d’un bébé né à terme : comment sont-ils ?
 ~ Quelle longueur d’ongles à 40 semaines ?
 - En cuillère / Épais et striés
+~ Signes de maturité à la naissance : que note-t-on aux mains ?
 
 @ r61-nn-reflexes
 = Réflexes archaïques présents chez le nouveau-né à terme ? ⇒ Réflexe de Moro ; Grasping ; Marche automatique ; Succion
@@ -9083,6 +9131,7 @@ x La prise en charge est réservée au chirurgien seul ⇄ La prise en charge es
 = Nouveau-né en maternité : signes imposant un avis pédiatrique ? ⇒ Vomissements bilieux ; Refus de boire ; Hypothermie
 ~ Bébé de maternité : quels comportements doivent alerter ?
 ~ Nouveau-né : quand l’infirmière appelle-t-elle le pédiatre ?
+~ Sage-femme au 2e jour de vie : quels signes appellent un médecin ?
 
 @ r61-v69-032-01
 = Quel psychiatre a décrit la théorie de l’attachement ? ⇒ John Bowlby
@@ -9518,6 +9567,7 @@ x Une tétée douloureuse est normale ⇄ Une douleur persistante fait revoir la
 = Quels conseils donner pour un allaitement efficace ? ⇒ Première tétée dans l’heure ; Tétées à la demande ; Bouche grande ouverte englobant l’aréole ; Supplémentation en vitamines K et D
 ~ Bien démarrer l’allaitement : quels conseils ?
 ~ Mère qui allaite : que lui apprendre ?
+~ Sortie de maternité : quelles consignes pour réussir l’allaitement ?
 
 @ r61-allm-q2-ben1
 = Bénéfices de l’allaitement pour la mère ? ⇒ Meilleure involution utérine ; Moins de cancer du sein ; Perte de poids facilitée
@@ -11777,6 +11827,7 @@ x Le mari doit donner son accord ⇄ La femme décide seule
 ~ Au bout de combien de temps sans règles parle-t-on d’aménorrhée secondaire ?
 ~ Femme réglée régulièrement : absence de règles anormale à partir de quand ?
 - 6 semaines / 2 ans
+~ Cycles auparavant réguliers : après quel délai explorer l’absence de règles ?
 
 @ r61-amen-t-axe2
 = Freinent la pulsatilité de la GnRH ? ⇒ Hyperprolactinémie ; Déficit énergétique ; Stress
@@ -12008,6 +12059,7 @@ x Il faut attendre un an sans règles pour explorer ⇄ Trois mois sans règles 
 = Hémorragie génitale abondante : premiers examens biologiques ? ⇒ βhCG ; NFS ; Groupe-rhésus-RAI
 ~ Femme qui saigne beaucoup : que demander au laboratoire en urgence ?
 ~ Hémorragie génitale importante : quel bilan sanguin ?
+~ Métrorragies profuses à 30 ans : quelles analyses de sang prescrire ?
 
 @ r61-hgen-c-eti1
 = Terrain et cause d’hémorragie génitale à évoquer : appariez. ⇒ Appariement
@@ -12068,6 +12120,7 @@ x Il faut attendre un an sans règles pour explorer ⇄ Trois mois sans règles 
 ~ Quel score estime le sang perdu pendant les règles ?
 ~ Compter tampons et serviettes : quel score utilise-t-on ?
 - Score de Wells / Score d’Apgar
+~ Règles abondantes : quel outil d’autoévaluation proposer ?
 
 @ r61-hgen-r-figo1
 = Saignements utérins anormaux : associer lettre PALM-COEIN et cause ⇒ Associer
@@ -12097,6 +12150,7 @@ x Il faut attendre un an sans règles pour explorer ⇄ Trois mois sans règles 
 ~ Femme jeune qui saigne : quel dosage dans tous les cas ?
 ~ Saignement génital en âge de procréer : que doser sans exception ?
 - CA 125 / FSH
+~ Femme de 25 ans, métrorragies : quel test biologique ne jamais omettre ?
 
 @ r61-hgen-t3-spe1
 = Saignement génital : examen clinique indispensable pour en préciser l’origine ? ⇒ Examen au spéculum
@@ -13000,6 +13054,7 @@ x Le souhait des parents suffit pour tester l’enfant ⇄ Le souhait des parent
 = Diagnostic d’une maladie génétique : retentissements familiaux ? ⇒ Tensions dans le couple ; Culpabilité parentale ; Information de la parentèle
 ~ Annonce d’une maladie génétique : quels effets sur la famille ?
 ~ Maladie génétique d’un enfant : que vit la famille ?
+~ Enfant atteint d’une maladie héréditaire : quelles répercussions chez les siens ?
 
 @ r61-t21-c3-muco1
 = Mucoviscidose : éléments de la prise en charge ? ⇒ Suivi en CRCM ; Vitamines liposolubles ; Antibiothérapie des exacerbations
@@ -13043,6 +13098,7 @@ x Le souhait des parents suffit pour tester l’enfant ⇄ Le souhait des parent
 = Dépistage combiné du premier trimestre de la trisomie 21 : éléments ? ⇒ Clarté nucale ; PAPP-A ; Âge maternel
 ~ Trisomie 21 : que combine le dépistage du 1er trimestre ?
 ~ Calcul du risque de T21 au 1er trimestre : sur quels éléments ?
+~ Trisomie 21 entre 11 et 13 SA : quels paramètres de dépistage ?
 
 @ r61-t21-h-vie1
 = Trisomie 21 à l’âge adulte : éléments du suivi ? ⇒ Fonction thyroïdienne ; Audition et vision ; Dépistage d’un déclin cognitif
@@ -13132,6 +13188,7 @@ x Le souhait des parents suffit pour tester l’enfant ⇄ Le souhait des parent
 ~ Un iléus méconial révèle quelle part des mucoviscidoses ?
 ~ Fréquence de l’iléus méconial inaugural dans la mucoviscidose ?
 - Environ 95 % / Environ 65 %
+~ Occlusion néonatale et mucoviscidose : quel pourcentage de formes révélées ainsi ?
 
 @ r61-t21-r3-xfr1
 = X fragile : pourquoi le diagnostic clinique est difficile chez le jeune enfant ? ⇒ La dysmorphie peut manquer
@@ -13161,6 +13218,7 @@ x Le souhait des parents suffit pour tester l’enfant ⇄ Le souhait des parent
 ~ Bébé trisomique : quel organe explorer d’emblée ?
 ~ Trisomie 21 à la naissance : quel examen pour tous ?
 - Radio des mains / Scanner thoracique
+~ Trisomie 21 confirmée en maternité : quelle malformation dépister, par quel examen ?
 
 @ r61-t21-t3-mac1
 = Syndrome de l’X fragile du garçon pubère : signe physique classique ? ⇒ Macro-orchidie
@@ -14433,6 +14491,7 @@ x Le garçon atteint a un petit volume testiculaire ⇄ Le garçon atteint a de 
 = Mesures de prévention de la carie chez l’enfant ? ⇒ Brossage deux fois par jour ; Dentifrice fluoré dès la première dent ; Pas de biberon sucré au coucher ; Examen M’T dents
 ~ Éviter les caries d’un enfant : quels conseils ?
 ~ Dents de l’enfant : comment les protéger ?
+~ Prévention bucco-dentaire du jeune enfant : quelles mesures ?
 
 @ r61-suiv-carnet
 = Vrai ou faux sur le carnet de santé ⇒ Document confidentiel couvert par le secret
@@ -14470,6 +14529,7 @@ x Le garçon atteint a un petit volume testiculaire ⇄ Le garçon atteint a de 
 = Éléments systématiques d’un examen de suivi de l’enfant ? ⇒ Report sur les courbes de croissance ; Développement psychomoteur ; Vérification des vaccinations ; Pression artérielle annuelle dès 3 ans
 ~ Visite de suivi d’un enfant : que faire à chaque fois ?
 ~ Suivre un enfant en bonne santé : que vérifier ?
+~ Consultation obligatoire de l’enfant : quelles étapes répéter chaque fois ?
 
 @ r61-suiv-f-lch1
 = Examen de hanche anormal à la naissance : imagerie et âge ? ⇒ Échographie à 1 mois
@@ -15066,22 +15126,26 @@ x Les allergènes s’introduisent après 1 an ⇄ Les allergènes s’introduis
 = Contre-indications à l’allaitement maternel ? ⇒ Galactosémie congénitale ; Infection maternelle à HTLV-1 ; Chimiothérapie maternelle
 ~ Quand une mère ne doit-elle pas allaiter ?
 ~ Quelles situations interdisent l’allaitement au sein ?
+~ Quelles pathologies de la mère ou du bébé excluent le lait maternel ?
 
 @ r61-nour-diversif-age
 = À quel âge débuter la diversification ? ⇒ Entre 4 et 6 mois
 ~ Quand donner les premières purées ?
 ~ Premier aliment autre que le lait : à quel âge ?
 - Dès 6 semaines / Entre 18 et 24 mois
+~ Nourrisson nourri au lait seul : quand proposer d’autres aliments ?
 
 @ r61-nour-diversif-pourquoi
 = Pourquoi diversifier l’alimentation vers 4 à 6 mois ? ⇒ Couvrir les besoins en fer ; Couvrir les besoins énergétiques ; Apprendre goûts et textures ; Favoriser la tolérance alimentaire
 ~ Pourquoi le lait ne suffit-il plus après 6 mois ?
 ~ À quoi sert la diversification ?
+~ Aliments solides en plus du lait : quels objectifs ?
 
 @ r61-nour-eau
 = Eaux utilisables pour préparer un biberon ? ⇒ Eau du robinet potable, prélevée froide ; Eau en bouteille adaptée aux nourrissons
 ~ Quelle eau verser dans le biberon ?
 ~ Biberon : quelles eaux conviennent à un nourrisson ?
+~ Reconstituer un lait infantile : avec quelle eau ?
 
 @ r61-nour-k3-div1
 = Textures, miel et lait de vache chez le nourrisson : vrai ou faux ? ⇒ Vrai/Faux
@@ -15094,12 +15158,14 @@ x Le gluten est introduit après 1 an ⇄ Le gluten est introduit entre 4 et 12 
 = Pourquoi pas de lait de vache avant 1 an ? ⇒ Pauvre en fer ; Trop riche en protéines ; Trop riche en sodium ; Risque d’anémie ferriprive
 ~ Que reproche-t-on au lait de vache avant 1 an ?
 ~ Lait de vache chez le nourrisson : quels inconvénients ?
+~ Lait de vache donné à 8 mois : quels défauts nutritionnels ?
 
 @ r61-nour-miel
 = Pourquoi pas de miel avant 1 an ? ⇒ Botulisme infantile
 ~ Du miel à un bébé : quel danger ?
 ~ Avant 1 an, pourquoi interdire le miel ?
 - Risque d’obésité / Intoxication au plomb
+~ Quelle toxi-infection fait proscrire le miel au nourrisson ?
 
 @ r61-nour-ov1-vitd
 = Nourrisson, quel que soit le lait reçu : supplémentation recommandée ? ⇒ Vitamine D
@@ -15111,6 +15177,7 @@ x Le gluten est introduit après 1 an ⇄ Le gluten est introduit entre 4 et 12 
 = Introduction des viandes, poissons et œufs : bonnes pratiques ? ⇒ Petites quantités ; Poisson deux fois par semaine ; Viande et œuf bien cuits
 ~ Protéines animales chez le nourrisson : comment les introduire ?
 ~ Diversification : règles pour viande, poisson et œuf ?
+~ Viande, poisson, œuf à 6 mois : quelles règles donner aux parents ?
 
 @ r61-nour-r3-mie1
 = Miel avant l’âge de 1 an : risque infectieux ? ⇒ Botulisme infantile
@@ -15156,6 +15223,7 @@ x On diversifie dès 2 mois ⇄ On diversifie entre 4 et 6 mois
 = Règle d’Appert : lait quotidien d’un nourrisson de 4 kg (mL) ? ⇒ 650 mL
 ~ Bébé de 4 kg : combien de lait par jour selon Appert ?
 ~ Règle « poids divisé par dix plus 250 » : combien pour 4 kg ?
+~ Nourrisson de 4 kg : quel volume quotidien donne la formule d’Appert ?
 
 @ r61-nour-w-allerg
 = Nourrisson à risque atopique : quand introduire l’arachide ? ⇒ Entre 4 et 6 mois
@@ -15939,6 +16007,7 @@ x La vitamine C se donne chaque jour en gouttes ⇄ Seules les vitamines K et D 
 = Urgences chirurgicales génitales chez l’homme ? ⇒ Torsion du cordon spermatique ; Gangrène de Fournier ; Paraphimosis
 ~ Verge, bourses, périnée : quelles urgences pour le chirurgien ?
 ~ Organes génitaux masculins : quelles urgences opératoires ?
+~ Garde d’urologie : quelles affections génitales masculines opérer sans délai ?
 
 @ r61-scrot-w-crypto
 = Testicule non palpable dans la bourse, abaissable et restant en place : diagnostic ? ⇒ Testicule oscillant
@@ -16552,6 +16621,7 @@ x Une infection apparue 6 heures après l’entrée est nosocomiale ⇄ Une infe
 ~ Jus végétal à la place du lait infantile avant 1 an : que craindre ?
 ~ Nourrisson nourri au « lait » de riz ou d’amande : complication ?
 - Constipation simple / Surcharge en protéines / Maladie cœliaque
+~ Remplacer le lait infantile par une boisson végétale : quelle conséquence nutritionnelle ?
 
 @ r61-nour-reconstitution
 = Règle de reconstitution d’une préparation infantile en poudre ? ⇒ Une mesure rase pour 30 mL d’eau
@@ -16565,12 +16635,14 @@ x Une infection apparue 6 heures après l’entrée est nosocomiale ⇄ Une infe
 ~ Quelle dose de vitamine D chez l’enfant bien portant ?
 ~ Prévenir le rachitisme d’un enfant sans risque : quelle prescription ?
 - 100 UI/j jusqu’à 6 mois / 5 000 UI/j jusqu’à 3 ans / 200 000 UI une fois par an
+~ Enfant de 3 ans en bonne santé : quel apport quotidien de vitamine D ?
 
 @ r61-hgen-g3-ferr1
 = Ménorragies chroniques : dosage évaluant les réserves en fer ? ⇒ Ferritine
 ~ Règles abondantes depuis des mois : que doser pour les réserves martiales ?
 ~ Fatigue et règles hémorragiques : quel marqueur du stock de fer ?
 - Vitamine B12 / Transaminases / Réticulocytes
+~ Quelle analyse sanguine reflète les réserves martiales d’une femme ménorragique ?
 
 @ lot-044-12
 = Prolapsus génital : définition ? ⇒ Saillie des organes pelviens dans le vagin
@@ -16618,6 +16690,7 @@ x Une infection apparue 6 heures après l’entrée est nosocomiale ⇄ Une infe
 = Premiers examens biologiques devant une hémorragie génitale abondante ? ⇒ β-hCG ; Hémogramme ; Ferritine ; Groupe sanguin et RAI
 ~ Saignement utérin massif : quelle prise de sang ?
 ~ Métrorragies importantes aux urgences : que demander au laboratoire ?
+~ Femme pâle qui saigne abondamment : quel bilan sanguin initial ?
 
 @ r61-ctr-ci-op
 = Contre-indications des estroprogestatifs ? ⇒ Antécédent de thrombose veineuse ; Migraine avec aura ; Tabagisme après 35 ans ; Cancer du sein
@@ -16629,36 +16702,43 @@ x Une infection apparue 6 heures après l’entrée est nosocomiale ⇄ Une infe
 = Signes d’infection bactérienne néonatale précoce ? ⇒ Hypothermie ; Teint gris ; Refus de boire ; Temps de recoloration supérieur à 3 secondes
 ~ Nouveau-né de 24 heures : quels signes font craindre un sepsis ?
 ~ Infection materno-fœtale : que chercher à l’examen du bébé ?
+~ Bébé né hier qui va mal : quels signes infectieux relever ?
 
 @ lot-030-04
 = Prématurité : vrais énoncés ? ⇒ Naissance avant 37 semaines d’aménorrhée ; L’antécédent d’accouchement prématuré est le principal facteur ; Le col court est un facteur de risque ; La corticothérapie anténatale réduit les complications
 ~ Que peut-on dire de la naissance avant terme ?
 ~ Bébé prématuré : quelles affirmations sont exactes ?
+~ Accouchement prématuré : quelles notions générales retenir ?
 
 @ lot-019-11
 = Parcours de soins coordonnés : vrais énoncés ? ⇒ Déclaration d’un médecin traitant ; Remboursement réduit hors parcours ; Accès direct au gynécologue
 ~ Médecin traitant et remboursement : quelles règles ?
 ~ Que prévoit le parcours de soins coordonnés ?
+~ Consulter un spécialiste sans adressage : que dit l’Assurance maladie ?
 
 @ r61-qs-sha
 = Prérequis et règles de la friction hydro-alcoolique ? ⇒ Ongles courts sans vernis ; Pas de bijoux ; Mains non visiblement souillées ; Frictionner jusqu’au séchage
 ~ Se frictionner les mains : quelles conditions respecter ?
 ~ Solution hydro-alcoolique : comment bien l’utiliser ?
+~ Avant de se frictionner les mains, que faut-il vérifier ?
 
 @ r61-cert-mort-suspecte
 = Situations imposant de cocher l’obstacle médico-légal ? ⇒ Suicide ; Décès en garde à vue ; Cause inconnue chez un adulte jeune
 ~ Certificat de décès : quand bloquer l’inhumation ?
 ~ Quels décès doivent être signalés à la justice ?
+~ Obstacle médico-légal : devant quels décès cocher la case ?
 
 @ r61-scrot-torsion-clinique
 = Signes évocateurs d’une torsion du cordon spermatique ? ⇒ Début brutal ; Testicule ascensionné ; Réflexe crémastérien aboli ; Vomissements
 ~ Bourse douloureuse à 14 ans : quels signes imposent le bloc ?
 ~ Testicule tordu : que trouve l’examen ?
+~ Adolescent réveillé par une douleur scrotale : quels signes font opérer sans attendre ?
 
 @ r61-cg-fievre-bilan
 = Bilan d’une fièvre isolée à 28 SA ? ⇒ Hémocultures avec recherche de Listeria ; ECBU ; Rythme cardiaque fœtal ; CRP
 ~ Enceinte de 6 mois et fébrile : quels examens ?
 ~ Fièvre nue au 3e trimestre : que demander ?
+~ Femme à 28 SA, 38,5 °C sans point d’appel : quel bilan ?
 
 @ r61-cg-t1-bilan
 = Examens devant des métrorragies du premier trimestre ? ⇒ Échographie endovaginale ; β-hCG plasmatique ; Groupe et Rhésus ; Examen au spéculum
@@ -16670,16 +16750,19 @@ x Une infection apparue 6 heures après l’entrée est nosocomiale ⇄ Une infe
 = Signes devant faire consulter en urgence à la maternité ? ⇒ Métrorragies ; Diminution des mouvements fœtaux ; Fièvre
 ~ Femme enceinte : quand doit-elle venir aux urgences ?
 ~ Quels signes apprendre à une future mère pour qu’elle consulte vite ?
+~ Fin de grossesse à domicile : quels symptômes imposent un avis immédiat ?
 
 @ r61-gn-diag
 = Éléments du diagnostic de grossesse ? ⇒ Dosage plasmatique de l’hCG ; Échographie endovaginale
 ~ Affirmer une grossesse débutante : par quels moyens ?
 ~ Retard de règles : quels examens confirment ?
+~ Test urinaire positif : quels examens objectivent la grossesse ?
 
 @ r61-cyme-urgence
 = Quelles situations de saignement utérin sont des urgences ? ⇒ Saignement abondant avec tachycardie et hypotension ; Métrorragies avec β-hCG positives et douleur ; Anémie à 6 g/dL mal tolérée ; Saignement au 3e trimestre de grossesse
 ~ Saignement gynécologique : quand agir sans attendre ?
 ~ Métrorragies : quels contextes imposent les urgences ?
+~ Femme qui saigne par voie vaginale : quelles situations hospitaliser vite ?
 
 @ r61-cyme-amen-secondaire
 = Quelles sont les principales causes d’aménorrhée secondaire ? ⇒ Grossesse ; Syndrome des ovaires polykystiques ; Hyperprolactinémie sous neuroleptiques ; Synéchies utérines après curetage
@@ -19341,26 +19424,31 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Quelles causes de douleur pelvienne aiguë sont des urgences chirurgicales ? ⇒ Grossesse extra-utérine rompue ; Torsion d’annexe ; Appendicite aiguë ; Abcès tubo-ovarien rompu
 ~ Mal au bas-ventre chez une femme : quelles causes faut-il opérer vite ?
 ~ Douleur pelvienne brutale : quels diagnostics mènent au bloc ?
+~ Algie pelvienne aiguë : quelles étiologies relèvent d’une cœlioscopie rapide ?
 
 @ lot-009-05
 = Conditions d’un consentement valable aux soins ? ⇒ Libre ; Éclairé par une information préalable ; Révocable à tout moment
 ~ Quelles qualités doit avoir le consentement d’un patient ?
 ~ Accord du patient aux soins : à quelles conditions vaut-il ?
+~ Avant une opération, comment doit être l’accord du patient ?
 
 @ lot-009-17
 = Droits du patient en fin de vie selon la loi Claeys-Leonetti ? ⇒ Refuser l’obstination déraisonnable ; Être soulagé même au risque d’abréger la vie ; Sédation profonde et continue dans certains cas ; Rédiger des directives anticipées
 ~ Loi Claeys-Leonetti : que peut demander un patient en fin de vie ?
 ~ Quels droits la loi de 2016 donne-t-elle en fin de vie ?
+~ Patient atteint d’une maladie incurable : que lui garantit la loi de 2016 ?
 
 @ lot-030-02
 = Signes de détresse respiratoire du nouveau-né ? ⇒ Polypnée supérieure à 60 par minute ; Geignement expiratoire ; Battement des ailes du nez ; Balancement thoraco-abdominal
 ~ Nouveau-né qui respire mal : quels signes regarder ?
 ~ Comment repérer une détresse respiratoire à la naissance ?
+~ Score de Silverman : quels signes de lutte chez le nouveau-né ?
 
 @ r61-cg-map-fdr
 = Facteurs de risque d’accouchement prématuré ? ⇒ Antécédent d’accouchement prématuré ; Grossesse gémellaire ; Infection urinaire ; Conisation
 ~ Quelles femmes risquent d’accoucher trop tôt ?
 ~ Prématurité : quels antécédents et situations y exposent ?
+~ Consultation de début de grossesse : quels éléments prédisent une prématurité ?
 
 @ r61-gn-consult
 = Éléments de chaque consultation prénatale mensuelle ? ⇒ Pression artérielle ; Hauteur utérine ; Bandelette urinaire
@@ -19371,16 +19459,19 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Quels éléments composent la procédure collégiale de limitation des traitements ? ⇒ Concertation avec l’équipe de soins ; Avis d’un médecin consultant sans lien hiérarchique ; Recherche des directives anticipées ; Inscription motivée dans le dossier
 ~ Limiter les traitements : quelles étapes pour une décision collégiale ?
 ~ Arrêt de traitement d’un patient inconscient : que comporte la procédure ?
+~ Limitation de soins chez un patient dans le coma : quelles obligations ?
 
 @ r61-cg-aspirine
 = Prévention de la prééclampsie lors d’une grossesse ultérieure ? ⇒ Aspirine faible dose ; Début avant 16 SA ; Prise le soir
 ~ Antécédent de prééclampsie sévère : que prescrire, quand et comment ?
 ~ Nouvelle grossesse après une prééclampsie : quelle prévention ?
+~ Femme enceinte ayant fait une prééclampsie sévère : quel traitement préventif ?
 
 @ r61-qs-iu-prev
 = Mesures de prévention des infections urinaires sur sonde ? ⇒ Système clos ; Réévaluation quotidienne de l’indication ; Pose aseptique
 ~ Sonde urinaire : comment éviter l’infection ?
 ~ Quelles règles de pose et de suivi protègent un patient sondé ?
+~ Patient sondé à l’hôpital : quelles précautions contre l’infection urinaire ?
 
 @ lot-037-05
 = Conditions légales de l’IVG en France ? ⇒ Possible jusqu’à 16 SA ; Entretien psychosocial obligatoire pour une mineure ; Prise en charge à 100 % ; Mineure accompagnée d’un majeur de son choix
@@ -19392,6 +19483,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Paramètres du calcul du nombre de sujets nécessaire ? ⇒ Risque alpha ; Puissance souhaitée ; Différence attendue
 ~ De quoi a-t-on besoin pour calculer la taille d’un essai ?
 ~ Nombre de patients à inclure : quels éléments le déterminent ?
+~ Dimensionner un essai clinique : quelles données faut-il fixer ?
 
 @ r61-cg-map-bilan
 = Bilan d’une menace d’accouchement prématuré ? ⇒ Échographie du col ; ECBU ; Prélèvement vaginal ; Rythme cardiaque fœtal
@@ -19403,11 +19495,13 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Quelles caractéristiques ont les recommandations de bonne pratique ? ⇒ Élaborées selon une méthode explicite ; Gradées selon le niveau de preuve ; À adapter au patient ; À actualiser régulièrement
 ~ Recommandations de la HAS : comment les décrire ?
 ~ Que faut-il savoir sur la valeur des recommandations professionnelles ?
+~ HAS et sociétés savantes : que valent leurs recommandations pour le médecin ?
 
 @ r61-rais-e3-ebm1
 = Médecine fondée sur les preuves : composantes ? ⇒ Données de la recherche ; Expertise du clinicien ; Préférences du patient
 ~ Quels éléments l’EBM associe-t-elle ?
 ~ Décision médicale fondée sur les preuves : quels ingrédients ?
+~ Quel triptyque fonde la médecine factuelle ?
 
 @ r61-rfoet-listeria-prev
 = Quels aliments éviter pendant la grossesse pour prévenir la listériose ? ⇒ Fromages au lait cru ; Rillettes et pâtés ; Saumon fumé ; Coquillages crus
@@ -19419,11 +19513,13 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Causes de grossesses non désirées ? ⇒ Oubli de pilule ; Accident de préservatif ; Méconnaissance de la contraception d’urgence ; Violences sexuelles
 ~ Pourquoi survient une grossesse non désirée ?
 ~ Grossesse non prévue : quelles causes retrouve-t-on ?
+~ Consultation pour IVG : quelles circonstances expliquent la grossesse ?
 
 @ r61-cyme-bilan-sua
 = Quels examens réaliser devant des ménométrorragies ? ⇒ Dosage des β-hCG ; NFS et ferritine ; Échographie pelvienne endovaginale ; Frottis ou test HPV à jour
 ~ Saignements utérins abondants et irréguliers : que demander ?
 ~ Ménométrorragies : quel bilan faire ?
+~ Règles anarchiques et abondantes : quels examens de première ligne ?
 
 @ edn-005-02-v58
 = Responsabilité pénale du médecin : vrais énoncés ? ⇒ Elle sanctionne une infraction du Code pénal ; Elle est personnelle ; Elle n’est pas assurable ; La prescription des délits est de 6 ans

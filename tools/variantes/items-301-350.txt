@@ -6,6 +6,7 @@
 = Circonstances de découverte d’un cancer colorectal ? ⇒ Anémie ferriprive ; Test immunologique fécal positif ; Syndrome rectal ; Occlusion colique ; Endocardite à Streptococcus gallolyticus
 ~ Cancer du côlon : par quoi se révèle-t-il ?
 ~ Cancer colorectal : quels modes de découverte ?
+~ Tumeur colique maligne : quels éléments conduisent à la coloscopie ?
 
 @ lot-301-02
 = Lésions coliques augmentant le risque de cancer ultérieur ? ⇒ Adénome de 15 mm à contingent villeux ; Lésion festonnée sessile ; Rectocolite hémorragique pancolique depuis 12 ans
@@ -21,6 +22,7 @@
 = Gestes de l’examen clinique devant une suspicion de cancer colorectal ? ⇒ Toucher rectal ; Palpation du foie ; Recherche d’un ganglion de Troisier ; Recherche d’une ascite
 ~ Cancer du côlon suspecté : que chercher à l’examen ?
 ~ Suspicion de cancer colorectal : quels gestes cliniques ?
+~ Rectorragies à 62 ans : quels temps d’examen physique ?
 
 @ lot-301-14
 = Associe chaque examen à son indication dans le cancer colorectal. ⇒ Coloscopie : diagnostic ; scanner TAP : extension ; IRM pelvienne : rectum
@@ -32,6 +34,7 @@
 = Toucher rectal dans un cancer du rectum : informations apportées ? ⇒ Distance à la marge anale ; Mobilité de la tumeur ; Nodules de carcinose
 ~ Que sent le doigt dans un cancer du rectum ?
 ~ Cancer du bas rectum : que note-t-on au toucher ?
+~ Tumeur rectale palpable : quels éléments consigner après l’examen au doigt ?
 
 @ r61-ccr-c-exa1
 = Situation et examen de première intention : appariez. ⇒ Appariement
@@ -439,6 +442,7 @@ x Un ventre souple exclut le cancer ⇄ Un examen normal n’exclut pas le cance
 = Principes de la prise en charge d’une tumeur cutanée suspecte ? ⇒ Examen histologique ; Examen cutané complet ; Photoprotection ; Surveillance dermatologique
 ~ Tache ou bouton suspect : que faire ?
 ~ Tumeur de la peau : quelles grandes règles ?
+~ Lésion cutanée douteuse : quelles étapes de prise en charge ?
 
 @ lot-302-02
 = Associe chaque lésion à HPV à sa présentation. ⇒ Vulgaire : kératosique des mains ; myrmécie : plantaire douloureuse ; plane : visage ; condylome : génital
@@ -454,6 +458,7 @@ x Un ventre souple exclut le cancer ⇄ Un examen normal n’exclut pas le cance
 = Mesures de prévention des carcinomes cutanés ? ⇒ Éviter le soleil entre 12 et 16 h ; Vêtements couvrants ; Traitement des kératoses actiniques ; Suivi des transplantés
 ~ Comment éviter un cancer de la peau ?
 ~ Prévention des carcinomes de la peau : que conseiller et surveiller ?
+~ Patient à peau claire déjà traité pour un baso-cellulaire : quels conseils ?
 
 @ lot-302-08
 = Nævus : vrai pour quels éléments ? ⇒ Prolifération bénigne de mélanocytes ; Favorisé par les UV dans l’enfance ; Plus fréquent chez le phototype clair ; Marqueur de risque de mélanome si nombreux
@@ -469,6 +474,7 @@ x Un ventre souple exclut le cancer ⇄ Un examen normal n’exclut pas le cance
 = Mesures de prévention du mélanome ? ⇒ Éviter les coups de soleil de l’enfant ; Proscrire les cabines UV ; Suivi des sujets à risque ; Autoexamen cutané
 ~ Comment éviter un mélanome ?
 ~ Soleil, UV, surveillance : quels conseils contre le mélanome ?
+~ Sujet à nombreux nævus : quelles mesures préventives ?
 
 @ r61-tcut-a3-bcc1
 = Carcinome basocellulaire : risque métastatique ? ⇒ Quasi nul, extension locale
@@ -610,12 +616,14 @@ x Un ventre souple exclut le cancer ⇄ Un examen normal n’exclut pas le cance
 ~ Mélanome : qu’est-ce qui décide de la largeur à retirer ?
 ~ Reprise d’un mélanome : quelle mesure du microscope guide le chirurgien ?
 - Ancienneté du nævus / Phototype
+~ Exérèse élargie d’un mélanome : quel paramètre histologique la guide ?
 
 @ r61-tcut-s3-ptd1
 = Kératoses actiniques multiples : traitement de champ préventif ? ⇒ Photothérapie dynamique
 ~ Crâne couvert de kératoses actiniques : quel traitement de toute la zone ?
 ~ Quel traitement associe crème photosensibilisante et lumière contre les kératoses ?
 - Antibiotique local / Cryothérapie du corps entier
+~ Champ de cancérisation du cuir chevelu : quel traitement physique et topique ?
 
 @ r61-tcut-t-nev1
 = Lésion pigmentée : indice ? ⇒ Appariement
@@ -1145,6 +1153,7 @@ x Les cabines UV préparent la peau sans risque ⇄ Les cabines UV augmentent le
 = Hépatopathies exposant au carcinome hépatocellulaire ? ⇒ Cirrhose alcoolique ; Hépatite B chronique sans cirrhose ; Hémochromatose au stade de cirrhose ; Stéatohépatite métabolique avancée
 ~ Quelles maladies du foie mènent au CHC ?
 ~ CHC : quels terrains surveiller ?
+~ Échographie hépatique semestrielle : pour quelles hépatopathies ?
 
 @ lot-304-04
 = Ordonne la démarche devant un nodule hépatique découvert à l’échographie. ⇒ Contexte, bilan hépatique et marqueurs, imagerie injectée, biopsie si atypique
@@ -1161,6 +1170,7 @@ x Les cabines UV préparent la peau sans risque ⇄ Les cabines UV augmentent le
 = Circonstances de découverte d’un carcinome hépatocellulaire ? ⇒ Décompensation de cirrhose ; Thrombose portale ; Hémopéritoine ; Polyglobulie
 ~ Comment découvre-t-on un CHC ?
 ~ Cancer du foie : quels événements le révèlent ?
+~ Tumeur maligne primitive du foie : quelles circonstances de diagnostic ?
 
 @ lot-304-09
 = Facteur de risque du cholangiocarcinome ou du cancer de la vésicule ? ⇒ Cholangiocarcinome : CSP, Caroli, douves ; vésicule : lithiase, porcelaine, polype > 1 cm
@@ -1242,6 +1252,7 @@ x Un scanner sans injection suffit ⇄ Il faut une image injectée
 ~ Comment surveiller le foie d’un cirrhotique ?
 ~ Dépister un CHC chez un cirrhotique : selon quelles modalités ?
 - Biopsie hépatique annuelle / Échographie tous les 3 ans
+~ Patient cirrhotique stable : quel examen de surveillance, à quel rythme ?
 
 @ r61-tfoie-h-met1
 = Métastases hépatiques : vrai ou faux ? ⇒ La biopsie précise l’origine
@@ -1727,6 +1738,7 @@ x Le dépistage s’arrête après guérison d’une hépatite C ⇄ Le dépista
 = Circonstances de découverte d’un cancer de l’œsophage ? ⇒ Dysphagie progressive aux solides ; Amaigrissement ; Odynophagie ; Surveillance d’un endobrachyœsophage
 ~ Cancer de l’œsophage : comment se révèle-t-il ?
 ~ Quelles plaintes ou quels suivis découvrent un cancer de l’œsophage ?
+~ Tumeur maligne œsophagienne : quelles circonstances de diagnostic ?
 
 @ r61-oeso-c3-fogd1
 = Reflux gastro-œsophagien : indications de l’endoscopie ? ⇒ Début après 50 ans ; Amaigrissement ; Dysphagie
@@ -2091,6 +2103,7 @@ x Une tumeur de l’os se biopsie n’importe où ⇄ La biopsie se fait en cent
 = Adolescent : principales tumeurs osseuses malignes primitives ? ⇒ Ostéosarcome ; Sarcome d’Ewing
 ~ Adolescent et cancer de l’os : lesquels ?
 ~ Os douloureux et gonflé à {12-18} ans : quels cancers primitifs ?
+~ Tumeur maligne primitive du squelette avant 20 ans : quels types histologiques ?
 
 @ r61-tos-s-rx1
 = Radiographie : lésion osseuse bien limitée avec liseré de condensation : orientation ? ⇒ Lésion bénigne
@@ -2464,6 +2477,7 @@ x Une tumeur de l’os se biopsie n’importe où ⇄ La biopsie se fait en cent
 = Signes qui doivent faire évoquer un cancer bronchique chez un fumeur ? ⇒ Hémoptysie ; Toux modifiée ; Pneumopathie récidivante au même endroit ; Dysphonie
 ~ Fumeur : qu’est-ce qui fait craindre un cancer du poumon ?
 ~ Quels symptômes imposent un scanner chez un fumeur ?
+~ Patient à 40 paquets-années : quels symptômes respiratoires alarment ?
 
 @ r61-kbp-cpc
 = Cancer bronchique à petites cellules : vrai ou faux ? ⇒ Très évolutif, chimiosensible, non opéré, métastases précoces
@@ -2609,6 +2623,7 @@ x Le traitement est le même quelle que soit l’histologie ⇄ L’histologie g
 = Expositions professionnelles reconnues pour le cancer bronchique ? ⇒ Amiante ; Silice cristalline ; Radon ; Gaz d’échappement diesel
 ~ Quelles expositions au travail peuvent donner un cancer du poumon ?
 ~ Cancer bronchique : quels toxiques professionnels chercher ?
+~ Cancer du poumon chez un ouvrier : quelles expositions donnent droit à réparation ?
 
 @ r61-kbp-q-img1
 = Adénopathie médiastinale fixante en TEP chez un opérable : conduite ? ⇒ Preuve histologique
@@ -2638,6 +2653,7 @@ x Le traitement est le même quelle que soit l’histologie ⇄ L’histologie g
 = Syndrome cave supérieur : signes cliniques ? ⇒ Œdème en pèlerine ; Turgescence jugulaire ; Circulation veineuse collatérale thoracique
 ~ Veine cave comprimée : que voit-on sur le visage et le thorax ?
 ~ Le sang du haut du corps ne redescend plus : quels signes ?
+~ Compression de la veine cave supérieure par une tumeur : quels signes ?
 
 @ r61-kbp-radio
 = Radiographie : opacité ronde périphérique à contours spiculés chez un fumeur ? ⇒ Adénocarcinome
@@ -3376,6 +3392,7 @@ x Le cannabis fumé est sans effet ⇄ Le cannabis fumé augmente le risque
 = Facteurs de risque reconnus du cancer de la prostate ? ⇒ Âge ; Origine afro-antillaise ; Antécédents familiaux ; Mutation BRCA2
 ~ Qui risque le plus un cancer de la prostate ?
 ~ Quels éléments augmentent le risque de cancer prostatique ?
+~ Adénocarcinome prostatique : quels terrains sont les plus exposés ?
 
 @ r61-pros-fdr-chlordecone
 = Pesticide utilisé aux Antilles reconnu en maladie professionnelle pour le cancer de la prostate ? ⇒ Chlordécone
@@ -3515,6 +3532,7 @@ x Un PSA normal exclut tout cancer ⇄ Un cancer est possible malgré un PSA nor
 = Cancer de la prostate : circonstances de découverte possibles ? ⇒ PSA élevé ; Douleurs osseuses ; Insuffisance rénale obstructive ; Compression médullaire
 ~ Comment peut-on découvrir un cancer de la prostate ?
 ~ Cancer prostatique : quels symptômes ou bilans y conduisent ?
+~ Adénocarcinome prostatique : quels éléments mènent au diagnostic ?
 
 @ r61-pros-s2-ext1
 = Cancer de la prostate : ordre habituel d’extension. ⇒ Ordre
@@ -4340,6 +4358,7 @@ x Elle dissémine fréquemment la tumeur ⇄ Elle dissémine très rarement la t
 = Indications de l’IRM devant une tumeur du rein ? ⇒ Allergie au produit de contraste iodé ; Extension d’un thrombus cave ; Kyste indéterminé au scanner
 ~ Tumeur du rein : quand préférer l’IRM ?
 ~ Rein : dans quels cas l’IRM complète-t-elle le scanner ?
+~ Masse rénale : quelles situations justifient une IRM ?
 
 @ r61-rein-kyste-bosniak
 = Range chaque kyste rénal : surveillance inutile ou chirurgie à discuter ? ⇒ Bosniak I-II : rien ; III-IV : chirurgie
@@ -4350,6 +4369,7 @@ x Elle dissémine fréquemment la tumeur ⇄ Elle dissémine très rarement la t
 = Critères échographiques d’un kyste rénal simple ? ⇒ Contenu anéchogène ; Renforcement postérieur ; Paroi fine et régulière
 ~ Kyste du rein : quels critères le disent simple ?
 ~ Kyste rénal bénin : quels traits à l’échographie ?
+~ Lésion rénale liquidienne en échographie : quels signes rassurent ?
 
 @ r61-rein-meta
 = Sites métastatiques principaux du cancer du rein ? ⇒ Poumon ; Os ; Cerveau ; Surrénale
@@ -4426,6 +4446,7 @@ x Elle dissémine fréquemment la tumeur ⇄ Elle dissémine très rarement la t
 ~ Masse du rein : quel examen la décrit le mieux ?
 ~ Caractériser une masse rénale : par quelle imagerie ?
 - Radiographie de l’abdomen / Cystoscopie
+~ Tumeur rénale vue en échographie : quel examen demander ensuite ?
 
 @ r61-rein-thrombus
 = Extension veineuse du cancer du rein : vrai ou faux ? ⇒ Thrombus de la veine rénale puis cave
@@ -4882,6 +4903,7 @@ x Il donne déjà des métastases ⇄ Il ne donne pas de métastases
 ~ On garde le sein : quel traitement ensuite, toujours ?
 ~ Tumorectomie pour un cancer infiltrant : que faire après ?
 - Chimiothérapie chez toutes / Reconstruction mammaire
+~ Chirurgie mammaire partielle, carcinome infiltrant : quel complément systématique ?
 
 @ r61-depistage-age
 = Tranche d’âge du dépistage organisé du cancer du sein ? ⇒ 50 à 74 ans
@@ -4892,6 +4914,7 @@ x Il donne déjà des métastases ⇄ Il ne donne pas de métastases
 = Modalités du dépistage organisé du cancer du sein en France ? ⇒ Femmes de 50 à 74 ans ; Mammographie tous les 2 ans ; Double lecture des clichés normaux ; Examen clinique des seins
 ~ Dépistage organisé du sein : comment se passe-t-il ?
 ~ Sein : qui, quel examen, quel rythme ?
+~ Invitation au dépistage mammaire : à qui, comment et à quelle fréquence ?
 
 @ r61-dissemination
 = Associe chaque voie de dissémination à son site. ⇒ Locale, lymphatique axillaire, hématogène osseuse
@@ -4909,6 +4932,7 @@ x Il donne déjà des métastases ⇄ Il ne donne pas de métastases
 = Surveillance après traitement d’un cancer du sein ? ⇒ Examen clinique tous les 6 mois ; Mammographie annuelle ; Ostéodensitométrie sous anti-aromatase
 ~ Après un cancer du sein, quel suivi organiser ?
 ~ Femme traitée pour cancer du sein : que surveiller ?
+~ Cancer du sein en rémission sous hormonothérapie : quels examens réguliers ?
 
 @ r61-epidemio
 = Épidémiologie du cancer du sein en France : vrai ou faux ? ⇒ 1er cancer féminin, 1re cause de décès par cancer chez la femme
@@ -4921,11 +4945,13 @@ x Il donne déjà des métastases ⇄ Il ne donne pas de métastases
 = Facteurs de risque de cancer du sein ? ⇒ Ménopause tardive ; Nulliparité ; Consommation d’alcool ; Irradiation thoracique dans l’enfance
 ~ Qu’est-ce qui augmente le risque de cancer du sein ?
 ~ Hormones, mode de vie, rayons : quels risques pour le sein ?
+~ Évaluer le risque mammaire d’une patiente : quels éléments l’augmentent ?
 
 @ r61-ganglion
 = Sites métastatiques principaux du cancer du sein ? ⇒ Os ; Poumon ; Foie ; Cerveau
 ~ Cancer du sein : où vont les métastases ?
 ~ Quels organes un cancer du sein envahit-il à distance ?
+~ Bilan d’extension mammaire : quels organes sont les plus souvent atteints ?
 
 @ r61-hormonotherapie
 = Associe chaque hormonothérapie à son indication ou son risque. ⇒ Tamoxifène : toute femme ; anti-aromatase : ménopausée
@@ -4942,12 +4968,14 @@ x Il donne déjà des métastases ⇄ Il ne donne pas de métastases
 = Indications de la mammographie ? ⇒ Nodule chez une femme de 45 ans ; Surveillance après cancer du sein ; Dépistage à 60 ans ; Écoulement sanglant à 50 ans
 ~ Dans quels cas demander une mammographie ?
 ~ Mammographie : pour quelles patientes ?
+~ Prescrire une mammographie : dans quelles situations ?
 
 @ r61-paget
 = Lésion eczématiforme unilatérale et chronique du mamelon : diagnostic à évoquer ? ⇒ Maladie de Paget
 ~ Eczéma d’un seul mamelon qui dure : à quoi penser ?
 ~ Mamelon croûteux ulcéré, aréole ensuite : quel diagnostic ?
 - Dermatite atopique / Gale
+~ Placard érythémato-croûteux du mamelon résistant aux dermocorticoïdes : quelle maladie ?
 
 @ r61-sein-a3-surv1
 = Cancer du sein, imagerie d’extension : vrai ou faux ? ⇒ Vrai/Faux
@@ -5076,12 +5104,14 @@ x Une seule lecture suffit ⇄ Une seconde lecture est prévue
 = Indications de l’IRM mammaire dans le bilan d’un cancer ? ⇒ Carcinome lobulaire infiltrant ; Chimiothérapie néoadjuvante ; Mutation BRCA ; Adénopathie sans tumeur visible
 ~ Quand ajouter une IRM au bilan d’un cancer du sein ?
 ~ IRM du sein : dans quelles situations apporte-t-elle quelque chose ?
+~ Cancer mammaire prouvé : quelles situations font ajouter une IRM ?
 
 @ r61-sein-jeune
 = Premier examen devant un nodule du sein à 24 ans ? ⇒ Échographie mammaire
 ~ Boule du sein à {20-28} ans : quel premier examen ?
 ~ Femme jeune, sein dense, nodule : quelle image d’abord ?
 - Thermographie / Galactographie
+~ Nodule palpé avant 30 ans : par quelle imagerie débuter ?
 
 @ r61-sein-m-ins1
 = Associer signe cutané du sein et signification ⇒ Associer
@@ -5097,6 +5127,7 @@ x Une seule lecture suffit ⇄ Une seconde lecture est prévue
 = Situations justifiant une consultation d’oncogénétique ? ⇒ Cancer du sein à 34 ans ; Cancer du sein chez l’homme ; Cancer de l’ovaire ; Mère et sœur atteintes avant 50 ans
 ~ Cancer du sein : quand envoyer chez le généticien ?
 ~ Sein : quelles histoires familiales alertent ?
+~ Antécédents familiaux ou personnels : lesquels font rechercher une mutation BRCA ?
 
 @ r61-sein-ov3-brca1
 = IRM et mammographie chaque année dès 30 ans : pour quelles femmes ? ⇒ Porteuses d’une mutation BRCA
@@ -5155,6 +5186,7 @@ x Une seule lecture suffit ⇄ Une seconde lecture est prévue
 = Circonstances de découverte d’un cancer du sein ? ⇒ Mammographie de dépistage ; Écoulement unipore sanglant ; Rétraction du mamelon ; Adénopathie axillaire
 ~ Comment découvre-t-on un cancer du sein ?
 ~ Sein : quels signes ou examens révèlent un cancer ?
+~ Cancer mammaire : quels motifs de consultation ou de découverte ?
 
 @ r61-sein-q2-ben1
 = Lésion mammaire et terrain typique : appariez. ⇒ Appariement
@@ -5173,6 +5205,7 @@ x Une seule lecture suffit ⇄ Une seconde lecture est prévue
 ~ Score familial sein-ovaire : à partir de combien de points consulter ?
 ~ Eisinger : quel total mène à l’oncogénétique ?
 - ≥ 50 / ≥ 7
+~ Arbre généalogique coté par Eisinger : quel total impose l’avis génétique ?
 
 @ r61-sein-tnm
 = Associe chaque taille tumorale à sa catégorie T (TNM 8). ⇒ T1 ≤ 20 mm, T2 20-50 mm, T3 > 50 mm, T4 peau ou paroi
@@ -5520,11 +5553,13 @@ x Une contraception hormonale est conseillée ensuite ⇄ Une contraception horm
 = Caractères d’un nodule mammaire suspect de malignité ? ⇒ Contours irréguliers ; Adhérence à la peau ; Consistance dure ; Adénopathie axillaire dure
 ~ Boule du sein : qu’est-ce qui inquiète à la palpation ?
 ~ Nodule du sein : quels caractères font craindre un cancer ?
+~ Palpation mammaire : quels éléments sont péjoratifs ?
 
 @ r61-theranostic
 = Facteurs pronostiques et prédictifs d’un carcinome mammaire ? ⇒ Envahissement ganglionnaire ; Grade SBR ; Statut HER2 ; Récepteurs hormonaux
 ~ Cancer du sein : quels critères guident le pronostic et le traitement ?
 ~ Lire un compte rendu de cancer du sein : que regarder ?
+~ Anatomopathologie mammaire : quels éléments orientent pronostic et traitement ?
 
 @ r61-trastuzumab
 = Traitements systémiques du cancer du sein : vrai ou faux ? ⇒ Anti-HER2 si surexpression, FEVG surveillée, chimiothérapie selon le risque
@@ -6447,11 +6482,13 @@ x Le tamoxifène protège de la phlébite ⇄ Le tamoxifène augmente le risque 
 = Quels facteurs favorisent la survenue d’une leucémie aiguë ? ⇒ Chimiothérapie antérieure par alkylants ; Exposition professionnelle au benzène ; Trisomie 21 ; Syndrome myélodysplasique
 ~ Leucémie aiguë : qu’est-ce qui y expose ?
 ~ Qui risque une leucémie aiguë ?
+~ Leucémie aiguë secondaire : quels antécédents ou expositions en cause ?
 
 @ lot-315-06
 = Quels éléments de l’hémogramme évoquent une leucémie aiguë ? ⇒ Anémie arégénérative ; Thrombopénie ; Blastes au frottis sanguin ; Neutropénie
 ~ NFS : qu’est-ce qui fait craindre une leucémie aiguë ?
 ~ Leucémie aiguë : quelles anomalies sanguines ?
+~ Fatigue, infections et saignements récents : quelles anomalies de la NFS attendre ?
 
 @ r61-lam-c-enf1
 = Leucémie de l’enfant : signes cliniques d’appel ? ⇒ Douleurs osseuses ; Pâleur ; Hépatosplénomégalie
@@ -6815,6 +6852,7 @@ x Les réticulocytes sont très élevés ⇄ Les réticulocytes sont bas
 = Quels signes cliniques évoquent une polyglobulie de Vaquez ? ⇒ Prurit après la douche ; Érythrose faciale ; Splénomégalie ; Thrombose des veines sus-hépatiques
 ~ Trop de globules rouges : quels signes de Vaquez ?
 ~ Polyglobulie primitive : que voit-on chez le patient ?
+~ Hématocrite élevé avec mutation JAK2 : quels signes cliniques ?
 
 @ lot-317-05
 = Pronostic et traitement des syndromes myéloprolifératifs : vrai ou faux ? ⇒ Imatinib : survie proche de la normale
@@ -7190,11 +7228,13 @@ x Un prurit à l’eau l’écarte ⇄ Un prurit à l’eau est évocateur
 = Caractéristiques d’une adénopathie évocatrice de lymphome ? ⇒ Indolore ; Persistante plus d’un mois ; Non inflammatoire ; Sus-claviculaire
 ~ Ganglion de lymphome : quels caractères ?
 ~ Quel ganglion fait craindre un lymphome ?
+~ Adénopathie d’allure lymphomateuse : comment la décrire ?
 
 @ lot-319-02
 = Situations d’urgence au cours d’un lymphome ? ⇒ Syndrome cave supérieur ; Compression médullaire ; Syndrome de lyse tumorale ; Neutropénie fébrile
 ~ Lymphome : quelles urgences ?
 ~ Au cours d’un lymphome, quels accidents imposent d’agir vite ?
+~ Lymphome agressif au diagnostic : quelles complications traiter sans délai ?
 
 @ lot-319-04
 = Associe chaque agent ou terrain au lymphome qu’il favorise. ⇒ H. pylori : MALT gastrique ; EBV : Burkitt endémique ; HTLV-1 : leucémie-lymphome T
@@ -7223,6 +7263,7 @@ x Un prurit à l’eau l’écarte ⇄ Un prurit à l’eau est évocateur
 = Examens du bilan initial d’un lymphome diffus à grandes cellules B ? ⇒ LDH ; Sérologie VHB ; Fraction d’éjection ventriculaire gauche ; Conservation des gamètes
 ~ Lymphome à grandes cellules découvert : quel bilan avant de traiter ?
 ~ Avant la première cure d’un lymphome agressif : que vérifier ?
+~ Lymphome B agressif avant R-CHOP : quels examens et consultations ?
 
 @ r61-lymph-c-his1
 = Suspicion de lymphome : règles de la biopsie ganglionnaire ? ⇒ Exérèse ganglionnaire entière ; Envoi rapide au laboratoire
@@ -7244,6 +7285,7 @@ x Un prurit à l’eau l’écarte ⇄ Un prurit à l’eau est évocateur
 = Signes d’un syndrome cave supérieur ? ⇒ Œdème en pèlerine ; Turgescence jugulaire ; Circulation collatérale thoracique ; Céphalées
 ~ Veine cave comprimée : que voit-on ?
 ~ Comment se présente une compression de la veine cave supérieure ?
+~ Tumeur médiastinale compressive : quels signes à l’inspection ?
 
 @ r61-lymph-compression
 = Ordonne la prise en charge d’une compression médullaire révélant un lymphome. ⇒ IRM en urgence, corticoïdes, biopsie, traitement spécifique
@@ -7277,6 +7319,7 @@ x Un prurit à l’eau l’écarte ⇄ Un prurit à l’eau est évocateur
 = Localisations extraganglionnaires possibles d’un lymphome non hodgkinien ? ⇒ Estomac ; Amygdales ; Système nerveux central ; Peau
 ~ Hors des ganglions, où un lymphome peut-il se loger ?
 ~ Lymphome non hodgkinien : quels organes peut-il atteindre ?
+~ Lymphome sans adénopathie : quels sites peuvent être touchés ?
 
 @ r61-lymph-frequent
 = Lymphome non hodgkinien le plus fréquent de l’adulte ? ⇒ Lymphome B diffus à grandes cellules
@@ -7310,6 +7353,7 @@ x Un prurit à l’eau l’écarte ⇄ Un prurit à l’eau est évocateur
 = Prévention du syndrome de lyse au début du traitement d’un Burkitt ? ⇒ Hyperhydratation ; Rasburicase ; Surveillance de la kaliémie ; Préphase de corticoïdes
 ~ Burkitt qui fond trop vite : comment protéger le rein ?
 ~ Avant de traiter un lymphome très proliférant : quelles mesures ?
+~ Forte masse tumorale avant chimiothérapie : comment éviter la lyse ?
 
 @ r61-lymph-o-cls1
 = Lymphome et caractéristique : appariez. ⇒ Appariement
@@ -7321,6 +7365,7 @@ x Un prurit à l’eau l’écarte ⇄ Un prurit à l’eau est évocateur
 ~ Adénopathie suspecte de lymphome : comment la prélever ?
 ~ Lymphome suspecté, ponction à l’aiguille insuffisante : quel prélèvement ?
 - Prise de sang avec frottis / Écouvillon
+~ Quel prélèvement permet de classer un lymphome ?
 
 @ r61-lymph-s-histo1
 = Suspicion de lymphome avec seule une masse profonde : prélèvement ? ⇒ Microbiopsies guidées par l’imagerie
@@ -7338,6 +7383,7 @@ x Un prurit à l’eau l’écarte ⇄ Un prurit à l’eau est évocateur
 = Quels sont les signes généraux B des lymphomes ? ⇒ Fièvre inexpliquée prolongée ; Sueurs nocturnes profuses ; Amaigrissement de plus de 10 % en 6 mois
 ~ Lymphome : que sont les signes B ?
 ~ Signes généraux d’un lymphome : lesquels compter ?
+~ Stade « B » d’un lymphome : quels symptômes le définissent ?
 
 @ r61-lymph-translocations
 = Associe chaque lymphome à son anomalie cytogénétique caractéristique. ⇒ Folliculaire t(14;18) BCL2, manteau t(11;14) cycline D1, Burkitt t(8;14) MYC
@@ -8632,6 +8678,7 @@ x Les AINS sont permis au 3e trimestre ⇄ Les AINS sont interdits dès 24 SA
 = Critères de gravité d’un effet indésirable ? ⇒ Décès ; Mise en jeu du pronostic vital ; Hospitalisation ou prolongation ; Anomalie congénitale
 ~ Effet indésirable : quand le dit-on grave ?
 ~ Pharmacovigilance : quels faits rendent un effet « grave » ?
+~ Déclaration de pharmacovigilance : quels critères définissent la gravité ?
 
 @ r61-iatr-i-imp1
 = Méthode française d’imputabilité : critères ? ⇒ Délai de survenue ; Évolution à l’arrêt ; Réadministration ; Examen spécifique comme un dosage
@@ -8867,6 +8914,7 @@ x L’alcool est son champ principal ⇄ Les substances psychoactives, hors alco
 = Rapport bénéfice/risque et bénéfice net : vrais énoncés ? ⇒ Il dépend du risque de base du patient ; Le risque absolu est plus informatif ; Le NNT mesure le bénéfice ; La pharmacovigilance complète les essais
 ~ Balance bénéfice/risque : quels énoncés sont vrais ?
 ~ Que faut-il savoir du bénéfice net d’un traitement ?
+~ Décider d’un traitement : quelles notions sur le bénéfice net ?
 
 @ lot-326-07
 = Éléments à prendre en compte pour ajuster une prescription ? ⇒ Clairance de la créatinine ; Grossesse ; Interactions médicamenteuses ; Préférences du patient
@@ -9055,6 +9103,7 @@ x Au-dessus de 10 g/dL on transfuse souvent ⇄ Au-dessus de 10 g/dL on transfus
 = Seuil d’hémoglobine de transfusion en l’absence de comorbidité ni de signe de mauvaise tolérance ? ⇒ 7 g/dL
 ~ Patient jeune, sans maladie, bien : sous quelle hémoglobine transfuser ?
 ~ Place le seuil transfusionnel d’un patient sans comorbidité.
+~ Anémie bien tolérée à 30 ans : à partir de quel taux transfuser ?
 
 @ r61-tf-d3-allo1
 = Allo-immunisation anti-érythrocytaire : prévention ? ⇒ RAI avant transfusion ; Culots phénotypés Rh-Kell ; Limiter les transfusions inutiles
@@ -9070,6 +9119,7 @@ x Au-dessus de 10 g/dL on transfuse souvent ⇄ Au-dessus de 10 g/dL on transfus
 = Mesures d’épargne transfusionnelle autour d’une chirurgie programmée ? ⇒ Fer IV si carence martiale préopératoire ; Acide tranexamique ; Récupération de sang peropératoire ; Seuil transfusionnel restrictif
 ~ Opérer en évitant le sang des autres : comment ?
 ~ Chirurgie prévue : que faire pour ne pas transfuser ?
+~ Prothèse de hanche prévue : comment réduire le recours aux culots ?
 
 @ r61-tf-epargne-carence
 = Anémie ferriprive à 3 semaines d’une prothèse de hanche : quel traitement ? ⇒ Fer injectable
@@ -9207,6 +9257,7 @@ x Au-dessus de 10 g/dL on transfuse souvent ⇄ Au-dessus de 10 g/dL on transfus
 = Examens immunohématologiques obligatoires avant une transfusion de CGR ? ⇒ Deux déterminations du groupe sanguin ; Recherche d’agglutinines irrégulières ; Phénotype RH-Kell
 ~ Avant de transfuser des globules rouges : quels examens de sang ?
 ~ Quels résultats faut-il avoir pour délivrer des CGR ?
+~ Commande de CGR pour un patient jamais transfusé : quelles analyses préalables ?
 
 @ r61-tf-psl
 = Associe chaque PSL à sa conservation ⇒ Appariement PSL et conservation
@@ -9279,6 +9330,7 @@ x Au-dessus de 10 g/dL on transfuse souvent ⇄ Au-dessus de 10 g/dL on transfus
 = RAI : antécédents empêchant d’étendre leur validité à 21 jours ? ⇒ Transfusion dans les 6 mois ; Grossesse dans les 6 mois ; Greffe dans les 6 mois
 ~ RAI de 3 jours et non de 21 : dans quels cas ?
 ~ Quels événements récents raccourcissent la validité des RAI ?
+~ Validité prolongée des RAI refusée : quels antécédents l’expliquent ?
 
 @ r61-tf-rai
 = Durée de validité habituelle d’une RAI avant transfusion ? ⇒ 72 heures
@@ -9308,6 +9360,7 @@ x Au-dessus de 10 g/dL on transfuse souvent ⇄ Au-dessus de 10 g/dL on transfus
 ~ Il est A : quels globules rouges lui donner ?
 ~ Sang de groupe A : qui peut être donneur de globules ?
 - AB ou B / AB seulement
+~ Transfuser un patient A : quels concentrés érythrocytaires commander ?
 
 @ r61-tf-s3-cp1
 = Concentré plaquettaire : durée de conservation ? ⇒ 7 jours
@@ -9326,6 +9379,7 @@ x Au-dessus de 10 g/dL on transfuse souvent ⇄ Au-dessus de 10 g/dL on transfus
 ~ Transfusion qui tourne mal : que fait-on de la poche ?
 ~ Après une réaction grave : où vont la poche et sa ligne ?
 - Rincées et recyclées / Données à la famille
+~ Accident transfusionnel : que faire du matériel utilisé ?
 
 @ r61-tf-taco
 = Range chaque signe : surcharge (TACO) ou TRALI ? ⇒ TACO : HTA, réponse aux diurétiques ; TRALI : hypotension, fièvre, OAP lésionnel
@@ -9558,6 +9612,7 @@ x On transfuse d’emblée une anémie bien tolérée ⇄ On traite d’abord la
 = Réaction transfusionnelle immédiate : actions ? ⇒ Renvoyer la poche pour culture ; Concordance patient-poche-carte ; Garder la voie veineuse
 ~ Réaction dès les premiers millilitres : quels gestes ?
 ~ Frissons sous transfusion : quelle conduite ?
+~ Fièvre pendant une transfusion arrêtée : quelles vérifications ensuite ?
 
 @ r61-v70-329-01
 = Receveur O : quel CGR peut-il recevoir ? ⇒ O uniquement
@@ -9884,6 +9939,7 @@ x On transfuse d’emblée une anémie bien tolérée ⇄ On traite d’abord la
 = Dose quotidienne d’aspirine en prévention cardiovasculaire secondaire ? ⇒ 75 à 160 mg
 ~ Après un infarctus : combien d’aspirine par jour, au plus ?
 ~ Aspirine pour protéger le cœur : quelle dose, en mg/j ?
+~ Coronarien stable : quelle posologie quotidienne d’acide acétylsalicylique ?
 
 @ r61-med-adoclasses
 = Associe chaque antidiabétique à son effet indésirable caractéristique ⇒ Appariement des antidiabétiques
@@ -10233,6 +10289,7 @@ x Elles soignent la dépression ⇄ Elles ne traitent pas la dépression
 ~ Aspirine arrêtée ce matin : combien de temps agit-elle encore ?
 ~ Une dose d’aspirine bloque les plaquettes : pendant combien de temps ?
 - 2 jours / 1 mois
+~ Aspirine et chirurgie : combien de temps persiste l’inhibition plaquettaire ?
 
 @ r61-med-s3-bbp1
 = Bêtabloquants : effets indésirables vasculaires périphériques ? ⇒ Extrémités froides ; Aggravation d’un syndrome de Raynaud
@@ -10244,12 +10301,14 @@ x Elles soignent la dépression ⇄ Elles ne traitent pas la dépression
 ~ Rein très malade : combien d’heures entre deux paracétamols ?
 ~ DFG effondré : tous les combien donner le paracétamol ?
 - 1 heure / 48 heures
+~ Paracétamol et clairance inférieure à 10 mL/min : quel espacement ?
 
 @ r61-med-s3-sel1
 = Œdèmes résistants au diurétique de l’anse : cause fréquente à rechercher ? ⇒ Apport sodé excessif
 ~ Le furosémide ne fait plus dégonfler les jambes : que chercher d’abord ?
 ~ Œdèmes malgré le diurétique : quelle question poser sur l’assiette ?
 - Prise de fer / Manque de protéines végétales
+~ Diurétique de l’anse apparemment inefficace : quel écart de régime suspecter ?
 
 @ r61-med-statine
 = Dosage devant des myalgies sous statine ? ⇒ CPK
@@ -10946,6 +11005,7 @@ x Le sport augmente le besoin d’insuline ⇄ Le sport diminue le besoin d’in
 = Critères de reconnaissance d’un arrêt cardiaque par un témoin ? ⇒ Absence de réponse ; Absence de respiration normale ; Gasps
 ~ Comment un témoin reconnaît-il un arrêt cardiaque ?
 ~ Personne à terre : quels signes doivent faire masser ?
+~ Personne inanimée dans la rue : quels éléments font débuter le massage ?
 
 @ r61-acr-e-adr1
 = RCP : intervalle entre deux injections d’adrénaline 1 mg ? ⇒ 3 à 5 minutes
@@ -12971,6 +13031,7 @@ x On assoit le blessé pour l’examiner ⇄ On garde le blessé allongé, tête
 = Score de Glasgow d’un patient en coma grave justifiant l’intubation ? ⇒ 8
 ~ Traumatisé crânien : à partir de quel Glasgow intuber ?
 ~ Place le score de Glasgow du coma grave.
+~ Traumatisme crânien grave : quel score impose la protection des voies aériennes ?
 
 @ r61-tc-pecarn
 = Règle décisionnelle du scanner cérébral chez l’enfant après traumatisme crânien ? ⇒ PECARN
@@ -12990,18 +13051,21 @@ x On assoit le blessé pour l’examiner ⇄ On garde le blessé allongé, tête
 ~ Mandibule cassée en son corps : quel nerf menacé ?
 ~ Menton endormi après une fracture de la mandibule : quel nerf ?
 - Nerf hypoglosse / Nerf maxillaire
+~ Fracture du corps mandibulaire : quelle structure nerveuse contrôler ?
 
 @ r61-tf-b3-fac1
 = Fracture de la mandibule avec hypoesthésie labio-mentonnière : nerf ? ⇒ Alvéolaire inférieur
 ~ Mâchoire cassée, lèvre du bas endormie : quel nerf ?
 ~ Menton insensible après un coup : quel nerf passe dans la mandibule ?
 - Lingual / Hypoglosse
+~ Anesthésie du menton après fracture mandibulaire : quelle branche du V3 ?
 
 @ r61-tf-b3-rhin1
 = Traumatisme facial avec rhinorrhée claire : complication à évoquer ? ⇒ Brèche ostéoméningée
 ~ Eau claire qui coule du nez après un choc : que craindre ?
 ~ Nez qui goutte comme de l’eau après un accident : quelle fuite ?
 - Rhume des foins / Polype nasal
+~ Écoulement nasal limpide après un traumatisme crânio-facial : quelle lésion ?
 
 @ r61-tf-c3-zyg1
 = Fracture du zygoma : éléments à évaluer ? ⇒ Plancher orbitaire ; Oculomotricité ; Sensibilité du V2
@@ -13077,12 +13141,14 @@ x On assoit le blessé pour l’examiner ⇄ On garde le blessé allongé, tête
 = Fracture orbitaire : éléments de l’examen ophtalmologique urgent ? ⇒ Acuité visuelle ; Réflexes pupillaires ; Motilité oculaire
 ~ Orbite fracturée : que vérifier pour l’œil ?
 ~ Avant le chirurgien, que tester sur un œil traumatisé ?
+~ Trauma orbitaire : que noter avant que l’œdème ne ferme l’œil ?
 
 @ r61-tf-g3-scan1
 = Traumatisme du massif facial : examen d’imagerie de référence ? ⇒ Scanner du massif facial
 ~ Visage fracturé : quelle image demander ?
 ~ Traumatisme facial : quel examen montre tous les os ?
 - Cone beam dentaire seul / Scintigraphie
+~ Suspicion de fractures faciales multiples : quelle imagerie ?
 
 @ r61-tf-g3-zyg1
 = Fracture du zygoma : signes cliniques ? ⇒ Effacement de la pommette ; Hypoesthésie infra-orbitaire ; Limitation de l’ouverture buccale
@@ -13283,6 +13349,7 @@ x Tout enfant a un scanner ⇄ Le scanner se réserve aux enfants à risque
 ~ Du liquide cérébral coule par le nez : que craindre surtout ?
 ~ Brèche de la base du crâne : quel danger dans les semaines suivantes ?
 - Hydrocéphalie / Surdité
+~ Fuite de LCS après fracture de l’étage antérieur : quelle infection prévenir ?
 
 @ r61-tf-s3-cer1
 = Traumatisme facial grave : imagerie souvent couplée au scanner facial ? ⇒ Scanner cérébral et du rachis cervical
@@ -13295,18 +13362,21 @@ x Tout enfant a un scanner ⇄ Le scanner se réserve aux enfants à risque
 ~ Dent de lait tombée après une chute : faut-il la remettre ?
 ~ Enfant de {2-4} ans, incisive expulsée : que faire de la dent ?
 - Remise en place après collage / Remise en place sous antibiotique
+~ Luxation totale d’une incisive temporaire : quelle attitude ?
 
 @ r61-tf-s3-lan1
 = Fracture du plancher de l’orbite : examen objectivant la diplopie ? ⇒ Test de Lancaster (Hess)
 ~ Il voit double depuis un choc : comment l’enregistrer ?
 ~ Diplopie après fracture du plancher : quel tracé demander ?
 - Tonométrie / Potentiels évoqués visuels
+~ Limitation oculomotrice post-traumatique : quel examen la chiffre ?
 
 @ r61-tf-s3-mand1
 = Traumatisé facial : fracture exposant à une détresse respiratoire par glossoptose ? ⇒ Fracture bilatérale de la mandibule
 ~ Quelle fracture du visage fait tomber la langue en arrière ?
 ~ Visage fracassé et respiration bloquée couché : quel os ?
 - Fracture d’une dent / Fracture de l’os frontal
+~ Accidenté qui s’asphyxie sur le dos : quelle lésion faciale suspecter ?
 
 @ r61-tf-s3-mec1
 = Fracture du plancher de l’orbite : mécanisme typique ? ⇒ Choc direct sur le globe
@@ -13320,6 +13390,7 @@ x Tout enfant a un scanner ⇄ Le scanner se réserve aux enfants à risque
 ~ Nez cassé : faut-il une radio ?
 ~ Fracture du nez : quelle imagerie est indispensable ?
 - Radiographie des os du nez / Échographie nasale
+~ Traumatisme nasal simple avec déviation : quelle radiographie demander ?
 
 @ r61-tf-s3-tce1
 = Traumatisme crânien de l’enfant : signes d’aggravation secondaire à surveiller ? ⇒ Céphalées croissantes ; Somnolence ; Vomissements répétés ; Convulsions
@@ -13332,6 +13403,7 @@ x Tout enfant a un scanner ⇄ Le scanner se réserve aux enfants à risque
 ~ Os souple qui se referme sur le muscle de l’œil : chez qui ?
 ~ Œil blanc mais bloqué vers le haut après un choc : quel âge ?
 - Homme de 60 ans / Femme ménopausée
+~ Incarcération du muscle droit inférieur sans ecchymose : quel âge typique ?
 
 @ r61-tf-scanner
 = Examen d’imagerie de référence d’un traumatisme facial ? ⇒ Scanner
@@ -13637,6 +13709,7 @@ x La vision est perdue d’emblée ⇄ La vision est en général conservée
 ~ Plancher de l’orbite : quelle image le montre bien ?
 ~ Muscle coincé sous l’œil : quel examen ?
 - Radiographie de profil / Doppler orbitaire
+~ Suspicion de fracture orbitaire inférieure : quel examen demander ?
 
 @ r61-tf-z2-tce1
 = Associer chaque lésion crânienne de l’enfant à sa définition. ⇒ Appariement
@@ -13647,11 +13720,13 @@ x La vision est perdue d’emblée ⇄ La vision est en général conservée
 = Éléments indispensables de l’examen d’un traumatisé facial ? ⇒ Articulé dentaire ; Sensibilité sous-orbitaire ; Motricité faciale ; Acuité visuelle
 ~ Visage blessé : que tester absolument ?
 ~ Examiner un traumatisé de la face : quels points ?
+~ Traumatisé de la face stabilisé : quels éléments cliniques consigner ?
 
 @ r61-tf2-gravite
 = Critères de gravité d’un traumatisme facial ? ⇒ Glossoptose ; Épistaxis abondante ; Baisse d’acuité visuelle ; Rhinorrhée claire
 ~ Blessé au visage : quels signes inquiètent ?
 ~ Traumatisme facial : quand parler de gravité ?
+~ Traumatisé de la face : quels éléments menacent le pronostic vital ou visuel ?
 
 @ r61-tf2-lefort-def
 = Associe chaque fracture de Le Fort à son trait. ⇒ I horizontale basse, II pyramidale, III disjonction craniofaciale
@@ -14673,6 +14748,7 @@ x Les médicaments sont rarement en cause ⇄ Les médicaments sont souvent en c
 = Intoxication de l’enfant : toxiques dangereux à faible dose ? ⇒ Buprénorphine ; Sulfamide hypoglycémiant ; Antidépresseur tricyclique
 ~ Enfant qui a goûté un médicament : lesquels font courir ?
 ~ Quels comprimés de grand-parent menacent un enfant ?
+~ Ingestion accidentelle à 2 ans : quels médicaments imposent l’hôpital ?
 
 @ r61-tox-l3-sym1
 = Intoxication grave : remettre la prise en charge initiale dans l’ordre ⇒ Ordre
@@ -14713,6 +14789,7 @@ x Les médicaments sont rarement en cause ⇄ Les médicaments sont souvent en c
 = Jeune enfant : toxiques dangereux dès une unité ingérée ? ⇒ Méthadone ; Sulfamide hypoglycémiant ; Antidépresseur tricyclique ; Inhibiteur calcique
 ~ Dès un comprimé, danger : quels médicaments chez le petit enfant ?
 ~ Armoire à pharmacie : que mettre sous clé en priorité ?
+~ Quels médicaments d’adulte tuent un tout-petit en très petite quantité ?
 
 @ r61-tox-o3-sym1
 = Intoxication aiguë grave : traitement symptomatique initial, vrai ou faux ? ⇒ Vrai/Faux
@@ -14849,6 +14926,7 @@ x Les médicaments sont rarement en cause ⇄ Les médicaments sont souvent en c
 = VigilanS après tentative de suicide : éléments du dispositif ? ⇒ Carte ressource ; Appel téléphonique entre J10 et J21 ; Information du médecin traitant
 ~ Après une tentative de suicide, que fait VigilanS ?
 ~ Dispositif de rappel des suicidants : que comporte-t-il ?
+~ Prévenir la récidive suicidaire par VigilanS : quels outils ?
 
 @ r61-tox-s3-car1
 = Intoxication par cardiotropes : évolution et surveillance, vrai ou faux ? ⇒ Vrai/Faux
@@ -15853,6 +15931,7 @@ x Parler du suicide donne l’idée ⇄ Parler du suicide ne donne pas l’idée
 = Caractéristiques d’un angiœdème histaminique ? ⇒ Urticaire superficielle associée ; Atteinte des lèvres et paupières ; Régression en moins de 48 h ; Efficacité des antihistaminiques
 ~ Gonflement avec urticaire : quels traits de l’angiœdème histaminique ?
 ~ Lèvres gonflées après une cacahuète : que retenir de cette forme ?
+~ Œdème allergique du visage : quels éléments signent le mécanisme histaminique ?
 
 @ lot-338-03
 = Diagnostic d’anaphylaxie : vrai ou faux ? ⇒ Début brutal ; atteinte cutanée avec respiratoire, hémodynamique ou digestive ; ou hypotension après allergène connu
@@ -15877,6 +15956,7 @@ x Un œdème du visage isolé suffit au diagnostic ⇄ Il faut une atteinte resp
 = Gestes d’arrêt de l’exposition à l’allergène ? ⇒ Arrêter la perfusion du médicament suspect ; Retirer le dard d’abeille ; Retirer les gants en latex ; Jambes surélevées si hypotension
 ~ Choc allergique : comment couper le contact avec l’allergène ?
 ~ Que retirer ou arrêter avant même l’adrénaline ?
+~ Anaphylaxie débutante : quels gestes d’éviction immédiats ?
 
 @ lot-338-08
 = Range ces traitements : première ligne ou complément ? ⇒ Adrénaline, oxygène, remplissage d’abord ; antihistaminiques et corticoïdes en complément
@@ -15898,6 +15978,7 @@ x Un œdème du visage isolé suffit au diagnostic ⇄ Il faut une atteinte resp
 = Signes d’atteinte laryngée au cours d’un angiœdème ? ⇒ Dysphonie ; Hypersialorrhée ; Stridor ; Dysphagie
 ~ Gonflement : quels signes montrent que le larynx est pris ?
 ~ Angiœdème : quand la gorge se ferme-t-elle ?
+~ Œdème de Quincke : quels signes imposent de surveiller les voies aériennes ?
 
 @ r61-anaph-ao-ttt
 = Angiœdème laryngé sous IEC, sans urticaire, résistant à l’adrénaline : traitement ? ⇒ Icatibant ou C1-inhibiteur
@@ -15921,6 +16002,7 @@ x Un œdème du visage isolé suffit au diagnostic ⇄ Il faut une atteinte resp
 = Angiœdème histaminique : aspect et évolution ? ⇒ Zones de peau lâche ; Plus douloureux que prurigineux ; Régressif en moins de 48 heures
 ~ Paupières gonflées par allergie : que retenir de l’aspect et de la durée ?
 ~ Œdème de Quincke : quels traits de la forme histaminique ?
+~ Angiœdème allergique : où siège-t-il et comment évolue-t-il ?
 
 @ r61-anaph-d3-brad1
 = Angiœdème bradykinique : caractéristiques ? ⇒ Absence d’urticaire ; Durée de 2 à 5 jours ; Crises abdominales
@@ -16552,6 +16634,7 @@ x Une diarrhée exclut le diagnostic ⇄ Une diarrhée peut en faire partie
 ~ ECG : D2, D3 et aVF s’élèvent. Où est l’infarctus ?
 ~ Quelle paroi souffre si D2, D3 et aVF sont sus-décalés ?
 - Apical / Septal profond
+~ Occlusion coronaire droite : quelle paroi ventriculaire est touchée ?
 
 @ r61-sca-f3-rev1
 = SCA ST+ : délai maximal diagnostic-ponction pour préférer l’angioplastie ? ⇒ 120 minutes
@@ -17349,6 +17432,7 @@ x Le tabac ne joue pas avant 50 ans ⇄ Le tabac est la première cause avant 50
 = Quels signes d’alerte doivent faire appeler le 15 pour suspicion d’AVC ? ⇒ Déformation de la bouche ; Faiblesse d’un bras ; Trouble de la parole
 ~ Quels signes doivent faire appeler le 15 pour un AVC ?
 ~ AVC : que doit reconnaître le grand public ?
+~ Campagne grand public sur l’AVC : quels trois signes enseigner ?
 
 @ r61-avc-filiere
 = Ordonne la prise en charge d’une suspicion d’AVC. ⇒ Appel du 15 → imagerie cérébrale → revascularisation → unité neurovasculaire
@@ -17519,6 +17603,7 @@ x Le tabac ne joue pas avant 50 ans ⇄ Le tabac est la première cause avant 50
 = Hématome intracérébral : éléments de gravité ? ⇒ Volume important ; Inondation ventriculaire ; Troubles de vigilance ; Hydrocéphalie
 ~ Sang dans le cerveau : qu’est-ce qui rend le pronostic mauvais ?
 ~ Hémorragie cérébrale : quels éléments inquiètent ?
+~ AVC hémorragique : quels facteurs assombrissent le pronostic ?
 
 @ r61-avc-r3-toa1
 = AVC ischémique : trois grandes causes ? ⇒ Athérosclérose des grosses artères ; Cardiopathie emboligène ; Maladie des petites artères
@@ -17561,6 +17646,7 @@ x On attend de voir si cela passe ⇄ On appelle même si cela passe
 = Proportion des AVC qui sont ischémiques ? ⇒ 80 %
 ~ Sur 100 AVC, combien sont des infarctus ?
 ~ AVC : quelle part vient d’une artère bouchée ?
+~ Accidents vasculaires cérébraux : quelle fréquence pour le mécanisme ischémique ?
 
 @ r61-avc-u-ait
 = AIT : vrai ou faux ? ⇒ Bref, sans lésion, bilan urgent
@@ -18409,16 +18495,19 @@ x Elle ne montre pas le sang ⇄ La séquence T2* montre le sang
 = Signes d’hémorragie méningée au scanner sans injection ? ⇒ Hyperdensité des citernes de la base ; Hyperdensité des vallées sylviennes ; Sang intraventriculaire ; Dilatation ventriculaire
 ~ Hémorragie méningée : que voit-on au scanner ?
 ~ Scanner cérébral : quelles images de sang sous-arachnoïdien ?
+~ Céphalée brutale, scanner fait à 2 heures : quelles images rechercher ?
 
 @ hsa-tableau
 = Signes typiques d’une hémorragie méningée anévrismale ? ⇒ Céphalée maximale en moins d’une minute ; Vomissements ; Raideur de nuque ; Perte de connaissance initiale
 ~ Hémorragie méningée : quels signes ?
 ~ Coup de tonnerre dans la tête : quels signes associés ?
+~ Anévrisme cérébral rompu : quel tableau clinique ?
 
 @ lot-341-10
 = Traitement symptomatique initial d’une hémorragie méningée anévrismale ? ⇒ Nimodipine ; Paracétamol et morphiniques ; Antiémétiques ; Antagonisation des anticoagulants
 ~ Hémorragie méningée : que donner en attendant l’embolisation ?
 ~ Anévrisme rompu : quels médicaments au début ?
+~ HSA en attente du traitement de l’anévrisme : quelle ordonnance ?
 
 @ r61-hmen-b-anv1
 = Anévrisme rompu : délai d’exclusion ? ⇒ 24 à 72 heures
@@ -18450,6 +18539,7 @@ x Elle ne montre pas le sang ⇄ La séquence T2* montre le sang
 ~ Score WFNS : que faut-il pour le calculer ?
 ~ Grader une hémorragie méningée au lit : quels éléments ?
 - Taille des pupilles et fièvre / Résultat de la ponction lombaire
+~ Sur quoi se fonde le grade WFNS ?
 
 @ r61-hmen-d3-tdm1
 = Scanner sans injection et HSA : vrai ou faux ? ⇒ Vrai/Faux
@@ -18577,6 +18667,7 @@ x Le sucre est effondré comme dans une méningite ⇄ Le sucre est normal en g�
 ~ Sang surtout entre les deux hémisphères : d’où vient-il ?
 ~ Hémorragie méningée interhémisphérique : quelle artère porte l’anévrisme ?
 - Cérébelleuse supérieure / Ophtalmique
+~ HSA frontale interne prédominante : quel siège anévrismal ?
 
 @ r61-hmen-t3-dve1
 = Hémorragie méningée avec hydrocéphalie aiguë : traitement ? ⇒ Dérivation ventriculaire externe
@@ -18651,6 +18742,7 @@ x Le sang apparaît noir ⇄ Le sang apparaît blanc
 ~ Hémorragie méningée : quel score au lit du malade ?
 ~ Conscience et déficit après rupture d’anévrisme : quelle échelle ?
 - Échelle de Hachinski / Score de Child
+~ HSA confirmée : quelle échelle clinique de pronostic ?
 
 @ r61-hmen-xantho
 = Délai minimal d’apparition de la xanthochromie (heures) ? ⇒ 12 heures
@@ -18884,6 +18976,7 @@ x Elle remplace le traitement de l’anévrisme ⇄ L’anévrisme doit être tr
 = Syncope : bilan initial de première intention ? ⇒ ECG ; Pression artérielle couché-debout ; Glycémie capillaire
 ~ Syncope : que faire chez tous les patients ?
 ~ Après une syncope : quels examens simples d’abord ?
+~ Malaise avec perte de connaissance : quel bilan minimal pour tous ?
 
 @ r61-syn-c-dia1
 = Syncope : éléments orientant vers une cause cardiaque ? ⇒ Précédée de palpitations ; Survenue à l’effort ; Souffle de rétrécissement aortique
@@ -19066,6 +19159,7 @@ x Elle remplace le traitement de l’anévrisme ⇄ L’anévrisme doit être tr
 ~ Debout, la tension chute : à partir de quels chiffres ?
 ~ Test couché-debout : quelle baisse est anormale ?
 - PAS ≥ 5 ou PAD ≥ 2 mmHg / PAD ≥ 30 mmHg seule
+~ Passage en position debout : quelle chute tensionnelle est pathologique ?
 
 @ r61-syn-hypoglyc
 = Glycémie capillaire définissant l’hypoglycémie chez le diabétique traité ? ⇒ 0,70 g/L
@@ -19078,6 +19172,7 @@ x Elle remplace le traitement de l’anévrisme ⇄ L’anévrisme doit être tr
 = Éléments d’interrogatoire à recueillir après une perte de connaissance ? ⇒ Position et circonstances de survenue ; Description par un témoin ; Qualité de la récupération ; Traitements en cours
 ~ Après un malaise, quelles questions poser ?
 ~ Perte de connaissance : que demander au patient et à l’entourage ?
+~ Syncope chez un adulte : quels renseignements rechercher ?
 
 @ r61-syn-m-ac1
 = État de mal convulsif : ordonner la prise en charge ⇒ Ordonner
@@ -19258,17 +19353,20 @@ x Le patient ne peut plus travailler ⇄ Seuls certains postes sont interdits
 = Syncope : anomalies ECG de haut risque ? ⇒ Bloc de branche alternant ; BAV de haut degré ; QT long ; Aspect de Brugada
 ~ Après une syncope, quels ECG gardent le patient à l’hôpital ?
 ~ Syncope : quels tracés sont dangereux ?
+~ Perte de connaissance brève : quels aspects ECG font hospitaliser ?
 
 @ r61-syn-s3-epi1
 = Après une crise épileptique : activités à éviter ? ⇒ Bain seul ; Baignade seul ; Travail en hauteur
 ~ Première crise d’épilepsie : que déconseiller ?
 ~ Après une crise, quelles activités sont dangereuses ?
+~ Sortie des urgences après une crise convulsive : quelles situations proscrire ?
 
 @ r61-syn-s3-tac1
 = Hypotension orthostatique avec accélération nette du pouls : orientation ? ⇒ Hypovolémie
 ~ Tension qui chute debout, pouls qui s’accélère : quelle cause ?
 ~ Se lever fait bondir le pouls et baisser la tension : que manque-t-il ?
 - Amylose avec atteinte nerveuse / Bloc auriculoventriculaire
+~ Hypotension debout, fréquence passant de 70 à 110/min : quel mécanisme ?
 
 @ r61-syn-s3-vag1
 = Malaise vasovagal simple : traitement médicamenteux ? ⇒ Aucun en règle générale
@@ -19281,6 +19379,7 @@ x Le patient ne peut plus travailler ⇄ Seuls certains postes sont interdits
 ~ Crises sans épilepsie, peut-être psychiques : quel examen tranche ?
 ~ Enregistrer et filmer une crise : comment s’appelle l’examen ?
 - Holter ECG / Potentiels évoqués
+~ Pseudo-crises d’allure convulsive : quel enregistrement demander ?
 
 @ r61-syn-suivi-hto
 = Première mesure devant une hypotension orthostatique symptomatique d’un sujet âgé ? ⇒ Réviser les traitements
@@ -19914,6 +20013,7 @@ x Un scanner cérébral est souvent utile ⇄ Le scanner cérébral est rarement
 = Bilan biologique de première intention d’une confusion ? ⇒ Glycémie ; Natrémie ; Calcémie ; Bandelette urinaire
 ~ Patient confus : que doser d’abord ?
 ~ Quelles analyses simples cherchent la cause d’une confusion ?
+~ Syndrome confusionnel : quels examens de première ligne ?
 
 @ r61-cfs-cam
 = Outil clinique de dépistage du syndrome confusionnel ? ⇒ CAM
@@ -19930,6 +20030,7 @@ x Un scanner cérébral est souvent utile ⇄ Le scanner cérébral est rarement
 = Signes cliniques d’un syndrome confusionnel ? ⇒ Inattention ; Désorientation temporo-spatiale ; Hallucinations visuelles ; Inversion du rythme veille-sommeil
 ~ Confus ou non : que voit-on chez le patient ?
 ~ Il ne suit plus, voit des choses, dort le jour : de quels signes s’agit-il ?
+~ Trouble aigu fluctuant de la conscience : quels signes de confusion ?
 
 @ r61-cfs-d-cam1
 = Confusion Assessment Method : combinaison diagnostique ? ⇒ 1 + 2 + (3 ou 4)
@@ -19991,11 +20092,13 @@ x On attend le lendemain ⇄ C’est une urgence
 = Sujet âgé confus : médicaments anticholinergiques en cause ? ⇒ Amitriptyline ; Hydroxyzine ; Oxybutynine
 ~ Quels médicaments rendent confus en bloquant l’acétylcholine ?
 ~ Personne âgée confuse : quels anticholinergiques dans l’ordonnance ?
+~ Confusion iatrogène à 82 ans : quelles molécules atropiniques retirer ?
 
 @ r61-cfs-glasgow
 = Score de Glasgow au-dessous duquel les voies aériennes sont menacées ? ⇒ 8
 ~ Sous quel Glasgow protéger les voies aériennes ?
 ~ Score de Glasgow : à partir de quelle valeur parle-t-on de coma grave ?
+~ Trouble de conscience : quel score de Glasgow fait discuter l’intubation ?
 
 @ r61-cfs-imagerie
 = Indications d’une imagerie cérébrale devant une confusion ? ⇒ Déficit focal ; Chute sous anticoagulant ; Aucune cause retrouvée au bilan ; Crise convulsive
@@ -20012,6 +20115,7 @@ x On attend le lendemain ⇄ C’est une urgence
 = Confusion du sujet âgé : causes curables à rechercher ? ⇒ Globe vésical ; Fécalome ; Anticholinergiques
 ~ Âgé et confus : quelles causes simples se corrigent au lit ?
 ~ Vessie, rectum, ordonnance : que vérifier devant une confusion ?
+~ Patient âgé agité depuis hier : quelles causes facilement réversibles ?
 
 @ r61-cfs-medic
 = Médicaments dans la confusion du sujet âgé : vrai ou faux ? ⇒ Traiter la cause ; sédatif seulement si agitation dangereuse, faible dose, courte durée
@@ -20084,6 +20188,7 @@ x Un anticholinergique calme sans risque ⇄ Un anticholinergique aggrave la con
 = Mesures non médicamenteuses de la confusion du sujet âgé ? ⇒ Port des lunettes et des appareils auditifs ; Présence des proches ; Réorientation répétée ; Hydratation
 ~ Calmer un patient âgé confus sans médicament : comment ?
 ~ Confusion : quelles mesures d’environnement aident ?
+~ Patient âgé agité à l’hôpital : comment l’apaiser sans sédatif ?
 
 @ r61-cfs-q-def1
 = Syndrome confusionnel : vrai ou faux ? ⇒ Cause à rechercher
@@ -20103,6 +20208,7 @@ x L’attention est intacte ⇄ L’attention est troublée
 = Confusion du sujet âgé : causes à rechercher ? ⇒ Fécalome ; Rétention urinaire ; Médicaments anticholinergiques ; Infection
 ~ Personne âgée soudain confuse : que chercher ?
 ~ Quelles causes banales rendent confus après 75 ans ?
+~ Syndrome confusionnel à 84 ans : quels facteurs déclenchants ?
 
 @ r61-cfs-r3-hyp1
 = Syndrome confusionnel : forme la plus souvent méconnue ? ⇒ Hypoactive
@@ -20746,22 +20852,26 @@ x Elle demande un bilan plus léger qu’une confusion agitée ⇄ Elle demande 
 = Éléments du bilan clinique d’une pré-éclampsie ? ⇒ Recherche de phosphènes ; Réflexes ostéotendineux ; Hauteur utérine ; Diurèse
 ~ Pré-éclampsie : que demander, qu’examiner ?
 ~ Femme pré-éclamptique : quels éléments cliniques relever ?
+~ Examen d’une patiente pré-éclamptique : quels points explorer ?
 
 @ r61-pe-cx-foetal
 = Complications fœtales de la pré-éclampsie ? ⇒ Retard de croissance intra-utérin ; Mort fœtale in utero ; Prématurité induite
 ~ Pré-éclampsie : que risque le bébé ?
 ~ Placenta malade : quelles conséquences pour le fœtus ?
+~ HTA gravidique avec protéinurie : quelles conséquences pour l’enfant à naître ?
 
 @ r61-pe-def
 = Critères de pré-éclampsie ? ⇒ HTA apparue après 20 SA ; Protéinurie ≥ 0,3 g/24 h
 ~ Pré-éclampsie : comment la définit-on ?
 ~ Femme enceinte hypertendue : quand parler de pré-éclampsie ?
+~ Grossesse de 32 SA : quels critères font retenir une pré-éclampsie ?
 
 @ r61-pe-def-surajoutee
 = HTA chronique avec protéinurie apparue à 28 SA : diagnostic ? ⇒ Pré-éclampsie surajoutée
 ~ Hypertendue avant la grossesse, protéinurie à {26-32} SA : que dire ?
 ~ HTA ancienne et protéines nouvelles enceinte : quel diagnostic ?
 - Pyélonéphrite / Syndrome néphrotique du diabète
+~ Hypertendue chronique enceinte de 30 SA, protéinurie récente : quelle complication ?
 
 @ r61-pe-e-asp1
 = Prévention de la pré-éclampsie : dose et moment de prise de l’aspirine ? ⇒ 100 à 160 mg le soir
@@ -20791,6 +20901,7 @@ x Elle demande un bilan plus léger qu’une confusion agitée ⇄ Elle demande 
 = Éléments de l’anamnèse évoquant un retentissement fœtal ? ⇒ Diminution des mouvements actifs fœtaux ; Hauteur utérine inférieure au terme ; Retard de croissance sur l’échographie précédente
 ~ Le fœtus souffre-t-il ? Que faut-il demander et relire ?
 ~ HTA de la grossesse : quels signes montrent que le bébé en pâtit ?
+~ Pré-éclampsie : quels éléments font craindre une souffrance du fœtus ?
 
 @ r61-pe-foetus-exam
 = Associe chaque examen fœtal à ce qu’il recherche. ⇒ Biométrie, Doppler ombilical, RCF, liquide amniotique
@@ -20887,11 +20998,13 @@ x Elle demande un bilan plus léger qu’une confusion agitée ⇄ Elle demande 
 ~ HTA de la grossesse : comment la définir ?
 ~ Tension haute à {24-34} SA, urines propres : que retenir comme définition ?
 - HTA dès la 8e SA / HTA avec convulsions
+~ Que désigne l’expression « hypertension gravidique » ?
 
 @ r61-pe-r3-sf1
 = Pré-éclampsie : signes fonctionnels de sévérité à rechercher ? ⇒ Céphalées rebelles ; Phosphènes ; Barre épigastrique ; Oligurie
 ~ Pré-éclampsie : de quoi la femme se plaint-elle quand c’est grave ?
 ~ Tension haute pendant la grossesse : quels signes demander ?
+~ HTA gravidique avec protéinurie : quels symptômes annoncent l’éclampsie ?
 
 @ r61-pe-s2-prv1
 = Prévention des complications de la prééclampsie : vrai ou faux ? ⇒ Vrai/Faux
@@ -20910,6 +21023,7 @@ x Le repos strict guérit la maladie ⇄ Seule la naissance guérit la maladie
 = Traitement antihypertenseur d’une pré-éclampsie sévère ? ⇒ Nicardipine IV ; Labétalol IV ; Baisse progressive de la PA
 ~ Pré-éclampsie à {165-178}/{112-120} mmHg : comment faire baisser la tension ?
 ~ Tension très haute chez une femme enceinte : quel traitement ?
+~ HTA gravidique sévère : quels médicaments et quel objectif de descente ?
 
 @ r61-pe-v-eclampsie
 = Pré-éclampsie : signes annonçant une éclampsie ? ⇒ Céphalées et phosphènes
@@ -21540,6 +21654,7 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 ~ Bébé qui se plie en salves et ne sourit plus : quel syndrome ?
 ~ Hypsarythmie à l’EEG : quelle épilepsie du bébé ?
 - Syndrome de Down / Épilepsie-absence
+~ Spasmes en flexion et arrêt des acquisitions à 6 mois : quelle épilepsie ?
 
 @ r61-conv-x-gr1
 = Crise convulsive fébrile de l’enfant : signes de gravité ? ⇒ Âge inférieur à 6 mois ; Déficit post-critique ; Signes d’hypertension intracrânienne ; Crise de plus de 5 minutes
@@ -21989,6 +22104,7 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 = Diurèse quotidienne définissant l’anurie ? ⇒ 100 mL/24 h
 ~ Anurie : sous combien de mL par jour ?
 ~ Presque plus d’urines : quel volume définit l’anurie ?
+~ Diurèse des 24 heures : en dessous de quel volume parle-t-on d’anurie ?
 
 @ r61-ira-avis
 = Situations d’IRA justifiant un avis néphrologique rapide ? ⇒ Hématurie et protéinurie ; Purpura et hémoptysie ; Hyperkaliémie menaçante ; Cause inexpliquée
@@ -22079,6 +22195,7 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 ~ Créatinine : quelle montée en deux jours signe une IRA ?
 ~ KDIGO : quel saut de créatinine en 48 heures ?
 - Hausse ≥ 5 µmol/L en 48 h / Hausse ≥ 100 µmol/L en 48 h
+~ Créatininémie contrôlée à 48 heures : quelle augmentation définit l’IRA ?
 
 @ r61-ira-dehydrat
 = IRA fonctionnelle par déshydratation extracellulaire : quel traitement ? ⇒ Sérum salé isotonique
@@ -22273,6 +22390,7 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 ~ Rein qui lâche : quelle image d’abord ?
 ~ Créatinine qui grimpe : comment éliminer un obstacle ?
 - IRM rénale / Radiographie de l’abdomen
+~ IRA de cause inconnue : quelle imagerie demander ?
 
 @ r61-ira-shu
 = Enfant, diarrhée sanglante puis anémie, thrombopénie et IRA : quel diagnostic ? ⇒ Syndrome hémolytique et urémique
@@ -22893,6 +23011,7 @@ x L’iode est formellement interdit ⇄ L’iode reste possible si l’examen e
 = Complications d’un panaris négligé ? ⇒ Ostéite de la phalange ; Arthrite septique ; Phlegmon des gaines ; Raideur séquellaire
 ~ Panaris mal soigné : que craindre ?
 ~ Doigt infecté depuis des jours : quelles complications ?
+~ Retard de traitement d’un panaris : quelles extensions possibles ?
 
 @ lot-349-09
 = Associe chaque panaris à sa localisation. ⇒ Péri-unguéal (tourniole) : autour de l’ongle ; pulpaire : pulpe ; sous-unguéal : sous l’ongle
@@ -22903,6 +23022,7 @@ x L’iode est formellement interdit ⇄ L’iode reste possible si l’examen e
 = Signes d’un phlegmon de la gaine d’un fléchisseur ? ⇒ Doigt en crochet ; Douleur à l’extension passive ; Tuméfaction fusiforme du doigt ; Douleur du cul-de-sac proximal palmaire
 ~ Doigt plié, gonflé, douloureux à l’extension : quels signes de phlegmon ?
 ~ Gaine d’un fléchisseur infectée : que trouve-t-on ?
+~ Main infectée après une piqûre : quels signes d’un phlegmon de la gaine ?
 
 @ lot-349-11
 = Critères de gravité ou d’hospitalisation d’une infection des parties molles ? ⇒ Signes de sepsis ; Nécrose cutanée ; Crépitation sous-cutanée ; Phlegmon des gaines
@@ -22920,6 +23040,7 @@ x L’iode est formellement interdit ⇄ L’iode reste possible si l’examen e
 = Phlegmon des gaines des fléchisseurs : gestes chirurgicaux ? ⇒ Excision de la porte d’entrée ; Lavage de la gaine ; Prélèvements bactériologiques
 ~ Gaine des fléchisseurs infectée : que fait le chirurgien ?
 ~ Phlegmon de la gaine : quels temps au bloc ?
+~ Chirurgie d’une gaine digitale suppurée : quelles étapes opératoires ?
 
 @ r61-pmol-c3-bur1
 = Bursite septique : localisations classiques ? ⇒ Olécrânienne et prépatellaire
@@ -23034,12 +23155,14 @@ x L’iode est formellement interdit ⇄ L’iode reste possible si l’examen e
 ~ Gaine d’un doigt infectée : quand opérer ?
 ~ Doigt en crochet, douloureux et fébrile : sous quel délai opérer ?
 - Au bout de 72 heures / À froid après guérison
+~ Signes de Kanavel réunis : quand programmer le bloc ?
 
 @ r61-pmol-s3-vat1
 = Panaris : vérification systématique à ne pas oublier ? ⇒ Vaccination antitétanique
 ~ Doigt infecté : quelle protection contrôler ?
 ~ Panaris vu en consultation : que vérifier sur le carnet de santé ?
 - Groupe sanguin / Vaccin contre la grippe
+~ Panaris incisé ce matin : quel statut contrôler avant la sortie ?
 
 @ r61-pmol-t-bac1
 = Infection cutanée : germe ? ⇒ Appariement
@@ -23370,11 +23493,13 @@ x Tout abcès simple est hospitalisé ⇄ Un abcès simple se soigne en ambulato
 = Grosse jambe rouge : diagnostics non infectieux ? ⇒ Eczéma de contact ; Dermite de stase ; Rupture de kyste poplité
 ~ Jambe rouge sans infection : quelles causes ?
 ~ Grosse jambe rouge, pas de fièvre : à quoi penser d’autre ?
+~ Membre inférieur rouge et œdémateux, bactériologie négative : quels diagnostics ?
 
 @ r61-gjr-b3-bil1
 = Grosses jambes rouges bilatérales non fébriles : causes ? ⇒ Inhibiteurs calciques ; Insuffisance cardiaque ; Dermite de stase
 ~ Deux jambes rouges sans fièvre : à quoi penser ?
 ~ Rougeur des deux jambes : quelles causes non infectieuses ?
+~ Rougeur chronique des deux jambes, patient apyrétique : quelles origines ?
 
 @ r61-gjr-c-alg1
 = Tableau de grosse jambe et diagnostic évoqué : appariez. ⇒ Appariement
@@ -23402,6 +23527,7 @@ x Tout abcès simple est hospitalisé ⇄ Un abcès simple se soigne en ambulato
 = Éléments définissant une grosse jambe rouge aiguë ? ⇒ Augmentation de volume du membre ; Érythème ; Installation en quelques heures ou jours
 ~ Grosse jambe rouge aiguë : comment la définir ?
 ~ Quels éléments font parler de grosse jambe rouge aiguë ?
+~ Que recouvre le terme de grosse jambe rouge aiguë ?
 
 @ r61-gjr-def2
 = Vrai ou faux sur la grosse jambe rouge aiguë ⇒ Le plus souvent unilatérale
@@ -23422,6 +23548,7 @@ x Tout abcès simple est hospitalisé ⇄ Un abcès simple se soigne en ambulato
 = Principales causes de grosse jambe rouge aiguë ? ⇒ Érysipèle ; Thrombose veineuse profonde ; Eczéma de contact ; Fasciite nécrosante
 ~ Jambe rouge et gonflée depuis hier : quelles causes ?
 ~ Grosse jambe rouge : à quoi penser ?
+~ Jambe inflammatoire d’apparition récente : quel diagnostic différentiel ?
 
 @ r61-gjr-etio2
 = Associe chaque indice au diagnostic ⇒ Prurit et vésicules : eczéma de contact
@@ -23444,11 +23571,13 @@ x Tout abcès simple est hospitalisé ⇄ Un abcès simple se soigne en ambulato
 = Facteurs de risque d’érysipèle de jambe ? ⇒ Intertrigo inter-orteils ; Lymphœdème ; Obésité ; Ulcère de jambe
 ~ Qui risque un érysipèle ?
 ~ Jambe et poids : quels facteurs favorisent l’érysipèle ?
+~ Dermohypodermite streptococcique : quels terrains y exposent ?
 
 @ r61-gjr-fn
 = Signes faisant craindre une fasciite nécrosante ? ⇒ Douleur intense disproportionnée ; Hypoesthésie cutanée ; Crépitation ; Bulles hémorragiques
 ~ Peau infectée : quels signes font craindre une nécrose profonde ?
 ~ Quand penser à une fasciite nécrosante ?
+~ Dermohypodermite aux urgences : quels signes imposent le chirurgien ?
 
 @ r61-gjr-fn2
 = Ordonne la prise en charge d’une fasciite nécrosante de jambe ⇒ Réanimation, antibiotiques, chirurgie en urgence
@@ -23530,6 +23659,7 @@ x Tout abcès simple est hospitalisé ⇄ Un abcès simple se soigne en ambulato
 = Aspect clinique typique d’un érysipèle de jambe ? ⇒ Placard rouge et chaud ; Fièvre et frissons ; Adénopathie inguinale
 ~ Érysipèle de la jambe : à quoi ressemble-t-il ?
 ~ Jambe rouge d’un coup avec fièvre : quels traits ?
+~ Dermohypodermite streptococcique de jambe : quelle présentation ?
 
 @ r61-gjr-photo2
 = Vrai ou faux sur l’examen d’un érysipèle ⇒ Bulles superficielles possibles
@@ -23557,11 +23687,13 @@ x Une crépitation est attendue ⇄ Une crépitation alarme
 ~ Jambe rouge, douleur atroce pour si peu : que craindre ?
 ~ Jambe rouge et zones insensibles ou grises : quel diagnostic ?
 - Zona / Thrombose superficielle
+~ Érysipèle apparent avec crépitation et douleur extrême : quelle infection redouter ?
 
 @ r61-gjr-ttt
 = Traitement d’un érysipèle de jambe sans gravité ? ⇒ Amoxicilline ; Durée de 7 jours ; Traitement de l’intertrigo ; Vérifier la vaccination antitétanique
 ~ Érysipèle simple : quelle prise en charge ?
 ~ Érysipèle soigné chez soi : que prescrire, que vérifier ?
+~ Érysipèle ambulatoire : quelle ordonnance et quelles mesures associées ?
 
 @ r61-gjr-u2-aut1
 = Grosse jambe rouge aiguë : causes autres que l’érysipèle ? ⇒ Ostéoarthropathie neuropathique du diabétique ; Dermohypodermite à staphylocoque ; Piqûre d’insecte ; Eczéma de contact
@@ -24496,24 +24628,28 @@ x Une réduction relative suffit à juger ⇄ La réduction absolue complète la
 ~ Suspicion de tumeur osseuse maligne à 15 ans : premier réflexe ?
 ~ Radiographie inquiétante au-dessus du genou chez un ado : que faire d’abord ?
 - Ponction à l’aiguille en ville / Résection chirurgicale large / Radiothérapie antalgique
+~ Lyse osseuse et réaction en feu d’herbe à 14 ans : quelle orientation ?
 
 @ edn-341-01-v58
 = Où se situe le sang dans une hémorragie méningée ? ⇒ Espace sous-arachnoïdien
 ~ HSA : dans quel compartiment le sang s’accumule-t-il ?
 ~ Rupture d’un anévrisme cérébral : où va le sang ?
 - Sinus caverneux / Espace épidural rachidien / Substance blanche profonde
+~ Où siège le saignement dans une hémorragie méningée ?
 
 @ r61-hmen-tdm-lecture
 = Scanner sans injection : hyperdensité en étoile des citernes de la base. Diagnostic ? ⇒ Hémorragie méningée
 ~ Céphalée brutale, scanner avec citernes blanches : quel diagnostic ?
 ~ Blanc spontané dans les citernes et les sillons : que conclure ?
 - Thrombose veineuse cérébrale / Infarctus cérébelleux / Hématome intraparenchymateux profond
+~ Hyperdensité spontanée des vallées sylviennes : quel saignement ?
 
 @ r61-conv-ttt
 = Crise convulsive de plus de 5 minutes chez un enfant de 15 kg : traitement ? ⇒ Midazolam buccal 0,3 mg/kg
 ~ Enfant de 4 ans qui convulse depuis 6 minutes : que donner ?
 ~ Convulsion prolongée hors hôpital chez l’enfant : quel médicament et quelle dose ?
 - Lévétiracétam oral 10 mg/kg / Clonazépam IV 1 mg/kg / Valproate oral 20 mg/kg
+~ État de mal débutant à domicile chez un enfant : quel traitement, quelle dose ?
 
 @ r61-conv-gravite-cas
 = Enfant, crise fébrile et purpura extensif : premier geste ? ⇒ Ceftriaxone immédiate
@@ -24582,11 +24718,13 @@ x Une réduction relative suffit à juger ⇄ La réduction absolue complète la
 = Pourquoi l’hémorragie méningée est-elle une urgence vitale ? ⇒ Resaignement surtout dans les premières 24 heures ; Hydrocéphalie aiguë ; Mortalité élevée ; Transfert en centre neurochirurgical
 ~ Que redouter dans les heures qui suivent une rupture d’anévrisme cérébral ?
 ~ HSA confirmée : quelles raisons de faire vite ?
+~ Rupture d’anévrisme : quelles complications précoces menacent le pronostic ?
 
 @ lot-320-09
 = Hypercalcémie à 3,5 mmol/L sur myélome : quel traitement en urgence ? ⇒ Réhydratation par sérum salé isotonique ; Bisphosphonate IV ; Corticoïdes ; Arrêt des thiazidiques
 ~ Myélome et calcium très haut : que faire tout de suite ?
 ~ Calcémie menaçante chez un patient myélomateux : quelles mesures ?
+~ Patient myélomateux confus et déshydraté, calcium très élevé : quel traitement ?
 
 @ r61-conv-gravite
 = Quels signes de gravité rechercher après une crise convulsive de l’enfant ? ⇒ Troubles de conscience persistants ; Purpura ; Fontanelle bombée ; Déficit d’un hémicorps ; Crise de plus de 5 minutes
@@ -24598,16 +24736,19 @@ x Une réduction relative suffit à juger ⇄ La réduction absolue complète la
 = Prise en charge d’un phlegmon des gaines ? ⇒ Chirurgie en urgence ; Lavage de la gaine ; Antibiothérapie intraveineuse ; Rééducation
 ~ Gaine d’un fléchisseur infectée : que faire ?
 ~ Doigt en crochet, douloureux jusqu’à la paume : quel traitement ?
+~ Phlegmon de la gaine digitale confirmé : quelles mesures thérapeutiques ?
 
 @ r61-conv-c3-par1
 = Convulsion fébrile : conseils aux parents ? ⇒ Position latérale de sécurité ; Ne rien mettre dans la bouche ; Midazolam buccal si crise prolongée
 ~ Que dire à des parents dont l’enfant a convulsé ?
 ~ Récidive de crise fébrile à la maison : quels gestes enseigner ?
+~ Retour à domicile après une convulsion fébrile : quelles consignes ?
 
 @ lot-349-01
 = Infections aiguës des parties molles ? ⇒ Abcès cutané ; Panaris ; Phlegmon des gaines ; Dermohypodermite bactérienne
 ~ Quelles infections touchent la peau et les tissus sous-jacents ?
 ~ Parties molles infectées : quels diagnostics en font partie ?
+~ Quelles pathologies regroupe-t-on sous « infections aiguës des parties molles » ?
 
 @ r61-avc2-fdr
 = Facteurs de risque d’AVC ? ⇒ HTA ; Fibrillation atriale ; Tabagisme ; Diabète
@@ -24618,16 +24759,19 @@ x Une réduction relative suffit à juger ⇄ La réduction absolue complète la
 = Quelles causes rechercher devant une première crise convulsive d’un nourrisson ? ⇒ Méningite ; Hypoglycémie ; Hyponatrémie ; Hématome sous-dural du bébé secoué ; Intoxication au monoxyde de carbone
 ~ Bébé qui convulse sans antécédent : quelles origines traquer ?
 ~ Convulsion inaugurale avant 1 an : à quoi penser ?
+~ Première crise d’un nourrisson : quelles étiologies urgentes écarter ?
 
 @ r61-pmol-abces
 = Signes d’un abcès cutané collecté ? ⇒ Tuméfaction fluctuante ; Douleur ; Rougeur et chaleur ; Échographie si doute
 ~ Furoncle devenu collection : quels signes ?
 ~ Comment savoir qu’un abcès est mûr ?
+~ Abcès sous-cutané : quels éléments indiquent l’incision ?
 
 @ lot-319-06
 = Modalités du diagnostic histologique d’un lymphome ? ⇒ Ganglion entier ; Prélèvement adressé frais ; Immunohistochimie ; Relecture par un expert
 ~ Biopsier un ganglion suspect de lymphome : quelles règles ?
 ~ Lymphome : comment obtenir un diagnostic fiable au microscope ?
+~ Suspicion de lymphome : quelles exigences pour le prélèvement et sa lecture ?
 
 @ r61-rau-urgence
 = Quelles mesures composent la prise en charge en urgence d’une RAU ? ⇒ Drainage vésical immédiat ; Surveillance de la diurèse ; Arrêt des médicaments anticholinergiques ; Alpha-bloquant avant l’essai sans sonde
@@ -24638,6 +24782,7 @@ x Une réduction relative suffit à juger ⇄ La réduction absolue complète la
 = Signes cliniques d’hypoperfusion tissulaire ? ⇒ Marbrures ; Temps de recoloration cutanée de 5 secondes ; Oligurie ; Confusion
 ~ Organes mal irrigués : que voit-on au lit du malade ?
 ~ État de choc : quels signes de souffrance périphérique ?
+~ Patient hypotendu : quels signes traduisent la souffrance des organes ?
 
 @ lot-341-06
 = Hémorragie méningée ou ponction traumatique ? ⇒ Méningée : uniformément rouge, incoagulable, xanthochromie ; traumatique : s’éclaircit
@@ -26034,6 +26179,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Glasgow : Y2 V2 M4, quel total ?
 ~ Patient Y2, V2, M4 : quel score de Glasgow ?
 - 7 / 5 / 11
+~ Coma : Y2, V2, M4. Quel score total ?
 
 @ edn-318-01-v58
 = Seuil de lymphocytose B monoclonale définissant une LLC ? ⇒ ≥ 5 G/L
@@ -26871,6 +27017,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Anomalies de l’hémogramme évocatrices d’un SMD ? ⇒ Anémie macrocytaire ; Réticulocytes bas ; Polynucléaires dégranulés ; Thrombopénie possible
 ~ Hémogramme d’un syndrome myélodysplasique : que voit-on ?
 ~ Quels résultats de NFS font suspecter un SMD ?
+~ Myélodysplasie du sujet âgé : quelles anomalies sanguines ?
 
 @ r61-mye-decouverte
 = Quelles circonstances doivent faire évoquer un myélome ? ⇒ Tassement vertébral sans traumatisme ; VS très élevée avec CRP normale ; Insuffisance rénale inexpliquée ; Hypercalcémie
@@ -26882,11 +27029,13 @@ x La dilution est faible ⇄ La dilution est extrême
 = Quels signes cliniques caractérisent une RAU typique ? ⇒ Envie impérieuse et douloureuse d’uriner ; Matité hypogastrique convexe vers le haut ; Agitation
 ~ RAU : que trouve-t-on en examinant le patient ?
 ~ Quels éléments cliniques font reconnaître une rétention aiguë d’urine ?
+~ Homme qui n’urine plus depuis ce matin : quels signes de RAU ?
 
 @ r61-rau-d3-cli1
 = Rétention aiguë d’urine : signes cliniques ? ⇒ Masse hypogastrique mate ; Envie pressante d’uriner ; Douleur hypogastrique
 ~ Vessie bloquée depuis ce matin : quels signes attendre ?
 ~ Globe vésical : comment se manifeste-t-il ?
+~ RAU sur adénome : quel tableau à l’examen ?
 
 @ lot-325-10
 = Déclaration d’un effet indésirable médicamenteux : quelles règles ? ⇒ Obligatoire pour le médecin ; Possible par le patient ; Au CRPV ou sur le portail de signalement ; Une suspicion suffit
@@ -26904,21 +27053,25 @@ x La dilution est faible ⇄ La dilution est extrême
 = Bilan pour éliminer une autre cause de cytopénie macrocytaire ? ⇒ Dosage de la vitamine B12 et des folates ; TSH ; Recherche d’une consommation d’alcool ; Réticulocytes
 ~ Anémie macrocytaire : que doser avant de parler de SMD ?
 ~ Macrocytose et cytopénie : quelles causes courantes écarter ?
+~ Avant le myélogramme d’une macrocytose avec cytopénie : quels examens ?
 
 @ lot-323-01
 = Quelles composantes intègre la médecine fondée sur les preuves (EBM) ? ⇒ Meilleures données de la recherche ; Expertise clinique du médecin ; Préférences du patient
 ~ EBM : sur quels trois piliers repose-t-elle ?
 ~ Décision fondée sur les preuves : que combine-t-elle ?
+~ Evidence-based medicine : quelles trois sources guident la décision ?
 
 @ r61-mb-suspect
 = Signes cliniques évocateurs d’une fracture d’un membre ? ⇒ Impotence fonctionnelle ; Déformation ; Douleur exquise à la palpation
 ~ Membre peut-être cassé : que voit-on et que sent-on ?
 ~ Quels signes cliniques font demander une radio après un choc ?
+~ Traumatisme d’un membre : quels signes orientent vers une fracture ?
 
 @ lot-336-04
 = Quels éléments recueillir à l’examen neurologique d’un patient comateux ? ⇒ Taille et réactivité des pupilles ; Réflexe cornéen ; Asymétrie motrice ; Raideur de nuque ; Rythme respiratoire
 ~ Coma : que recueille l’examen neurologique ?
 ~ Patient inconscient : quels signes neurologiques chercher ?
+~ Coma sans traumatisme : quels éléments neurologiques noter ?
 
 @ r61-pe-bio
 = Examens biologiques de première intention dans une pré-éclampsie ? ⇒ Plaquettes ; ASAT et ALAT ; LDH ; Créatinine
@@ -26929,6 +27082,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Cancers les plus souvent responsables de métastases osseuses ? ⇒ Sein ; Prostate ; Poumon ; Rein ; Thyroïde
 ~ Quels cancers métastasent dans l’os ?
 ~ Métastase osseuse révélatrice : quels primitifs chercher ?
+~ Fracture pathologique révélant un cancer : quels organes explorer ?
 
 @ r61-rein-fdr
 = Facteurs de risque du cancer du rein ? ⇒ Tabac ; Obésité ; Hémodialyse au long cours ; Maladie de von Hippel-Lindau

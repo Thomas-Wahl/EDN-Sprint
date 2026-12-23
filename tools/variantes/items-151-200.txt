@@ -7,6 +7,7 @@
 ~ Pas de ceftriaxone dans la trousse : que piquer devant un purpura fulminans ?
 ~ Purpura fulminans : quel autre antibiotique injectable convient ?
 - Gentamicine / Azithromycine
+~ Purpura fulminans, ceftriaxone indisponible : quel antibiotique injecter à la place ?
 
 @ r61-men-a3-pf1
 = Purpura fulminans à domicile : ordonnez la conduite. ⇒ Ordre
@@ -269,12 +270,14 @@
 = Méningite suspectée : indications d’une imagerie cérébrale avant la PL ? ⇒ Signes de localisation ; Crises épileptiques récentes ; Glasgow ≤ 11
 ~ Imagerie avant PL : dans quels cas ?
 ~ Quels patients imager avant la ponction lombaire ?
+~ Suspicion de méningite : quelles situations font différer la ponction lombaire ?
 
 @ r61-men-r3-pfm1
 = Purpura fulminans : bactérie le plus souvent en cause ? ⇒ Méningocoque
 ~ Taches violettes et choc en quelques heures : quelle bactérie ?
 ~ Purpura fulminans : quel germe d’abord ?
 - Haemophilus influenzae / Listeria
+~ Purpura nécrotique fébrile du sujet jeune : quel agent suspecter ?
 
 @ r61-men-s-nn1
 = Méningite néonatale : germe le plus fréquent ? ⇒ Streptocoque du groupe B
@@ -319,6 +322,7 @@ x Un bébé somnolent est rassurant ⇄ Un bébé trop somnolent inquiète
 ~ Purpura fulminans, tension basse, le SAMU arrive : que perfuser ?
 ~ En attendant le SAMU, comment soutenir la tension ?
 - Restriction hydrique / Bêtabloquant
+~ Méningococcémie avec collapsus : quelle mesure après l’antibiotique ?
 
 @ r61-men-scanner
 = Quelles situations imposent une imagerie cérébrale avant la ponction lombaire ? ⇒ Signe de localisation neurologique ; Crise convulsive récente ; Glasgow ≤ 11
@@ -352,6 +356,7 @@ x Un bébé somnolent est rassurant ⇄ Un bébé trop somnolent inquiète
 ~ Comment la bactérie arrive-t-elle aux méninges ?
 ~ Méningite communautaire : par quel chemin ?
 - Remontée le long des nerfs / Passage par le tube digestif
+~ Du portage pharyngé à la méningite : quelle étape intermédiaire ?
 
 @ r61-men-v-fulminans
 = Fièvre et purpura chez un enfant : quel critère impose la ceftriaxone immédiate ? ⇒ Ecchymose ≥ 3 mm
@@ -629,6 +634,7 @@ x Le méningocoque en est une cause rare ⇄ Le méningocoque en est la premièr
 = Signes de gravité d’une méningite ? ⇒ Purpura extensif ; Coma ; État de choc
 ~ Méningite : quels signes font appeler la réanimation ?
 ~ Quand une méningite est-elle grave d’emblée ?
+~ Syndrome méningé fébrile : quels éléments de très mauvais pronostic ?
 
 @ r61-men2-herpes
 = Conduite immédiate devant une suspicion de méningo-encéphalite herpétique ? ⇒ Aciclovir IV en urgence ; PCR HSV dans le LCS ; IRM cérébrale
@@ -645,6 +651,7 @@ x Le méningocoque en est une cause rare ⇄ Le méningocoque en est la premièr
 = Particularités de la méningite du nourrisson ? ⇒ Fontanelle bombée ; Refus du biberon ; Convulsion fébrile
 ~ Méningite d’un bébé : qu’a-t-elle de différent ?
 ~ Quels signes de méningite avant 1 an ?
+~ Bébé de 5 mois fébrile et geignard : quels signes méningés chercher ?
 
 @ r61-men2-physio
 = Physiopathologie des méningites bactériennes : vrai ou faux ? ⇒ Colonisation, bactériémie, passage de la barrière, inflammation
@@ -1298,6 +1305,7 @@ x L’échographie devient inutile ⇄ L’échographie reste le premier examen
 = Cardiopathie à haut risque d’endocardite : mesures de prévention ? ⇒ Hygiène bucco-dentaire ; Suivi dentaire biannuel ; Éviter piercing et tatouage
 ~ Porteur de prothèse valvulaire : quels conseils contre l’endocardite ?
 ~ Comment éviter une endocardite chez un cardiaque à haut risque ?
+~ Antécédent d’endocardite : quelles règles de vie pour éviter la récidive ?
 
 @ r61-ei-g-hier1
 = Suspicion d’endocardite, patient stable : nombre de paires d’hémocultures avant antibiotique ? ⇒ 3 paires
@@ -1499,6 +1507,7 @@ x Une fièvre bien tolérée impose de traiter à l’aveugle ⇄ Une fièvre bi
 = Suspicion d’endocardite, ETT négative : situations imposant une ETO ? ⇒ Prothèse valvulaire ; Sonde de stimulateur ; Forte suspicion clinique
 ~ Échographie du thorax négative : quand passer par l’œsophage ?
 ~ Endocardite possible, ETT normale : chez qui compléter ?
+~ ETT normale mais doute persistant : quelles situations justifient l’ETO ?
 
 @ r61-ei-r3-eto2
 = Endocardite fortement suspectée, ETT négative : examen suivant ? ⇒ ETO
@@ -1511,6 +1520,7 @@ x Une fièvre bien tolérée impose de traiter à l’aveugle ⇄ Une fièvre bi
 = Endocardite à hémocultures négatives : causes ? ⇒ Antibiothérapie préalable ; Coxiella burnetii ; Bartonella
 ~ Endocardite et cultures stériles : quelles causes chercher ?
 ~ Aucune bactérie ne pousse malgré les végétations : pourquoi ?
+~ Végétations à l’échographie, hémocultures stériles : quelles explications ?
 
 @ r61-ei-r3-ris1
 = Antécédent d’endocardite infectieuse : niveau de risque de nouvelle endocardite ? ⇒ Haut risque
@@ -2359,6 +2369,7 @@ x Dix jours suffisent sur prothèse ⇄ Six semaines sont nécessaires sur proth
 = Quelles mesures préviennent l’endocardite chez un porteur de prothèse valvulaire ? ⇒ Hygiène bucco-dentaire rigoureuse ; Suivi dentaire régulier ; Amoxicilline avant un détartrage ; Asepsie stricte des gestes invasifs
 ~ Valve artificielle : comment éviter l’infection ?
 ~ Porteur de prothèse valvulaire : quelles précautions au quotidien et chez le dentiste ?
+~ Prothèse valvulaire : quels conseils pour éviter une greffe bactérienne ?
 
 @ r61-prov-g-inr1
 = Prothèse mécanique aortique peu thrombogène, FA associée : INR cible ? ⇒ 3
@@ -2774,6 +2785,7 @@ x Une ETT normale rassure ⇄ Une ETO est souvent nécessaire
 = Critères de gravité imposant l’hospitalisation d’une pneumonie ? ⇒ Confusion ; Fréquence respiratoire > 30/min ; PAS < 90 mmHg
 ~ Pneumonie : quand l’envoyer à l’hôpital ?
 ~ Pneumonie : quels chiffres et signes inquiètent ?
+~ Score CRB65 : quels éléments font hospitaliser une pneumonie ?
 
 @ r61-irb-h-atb1
 = Pneumonie de l’enfant : posologie d’amoxicilline ? ⇒ 80-100 mg/kg/j
@@ -2790,6 +2802,7 @@ x Une ETT normale rassure ⇄ Une ETO est souvent nécessaire
 = Mesures d’hygiène pour limiter la transmission des infections respiratoires en collectivité ? ⇒ Lavage des mains ; Port du masque par la personne malade ; Tousser dans le coude
 ~ Grippe à l’école ou au bureau : quels gestes limitent la contagion ?
 ~ Comment éviter de transmettre son rhume ?
+~ Épidémie hivernale en crèche : quelles mesures barrières ?
 
 @ r61-irb-j-bro1
 = Bronchite aiguë de l’adulte sain : place des AINS ? ⇒ Non recommandés
@@ -3733,6 +3746,7 @@ x Un antibiotique est utile en général ⇄ Aucun antibiotique n’est utile en
 = Signes cliniques d’une arthrite septique aiguë ? ⇒ Douleur intense ; Épanchement articulaire ; Fièvre
 ~ Articulation infectée : quels signes ?
 ~ Genou infecté : que trouve-t-on à l’examen ?
+~ Monoarthrite aiguë : quels signes cliniques orientent vers une infection ?
 
 @ r61-ioa-b-as1
 = Arthrite septique de l’adulte, germe inconnu : antibiothérapie ? ⇒ Céfazoline
@@ -3813,6 +3827,7 @@ x Un antibiotique est utile en général ⇄ Aucun antibiotique n’est utile en
 = Arthrite septique suspectée : analyses du liquide articulaire ? ⇒ Cytologie ; Culture ; Recherche de microcristaux
 ~ Genou gonflé et fébrile : que demander au laboratoire ?
 ~ Liquide articulaire trouble : quelles analyses ?
+~ Ponction d’une articulation inflammatoire : que demander au biologiste ?
 
 @ r61-ioa-germes
 = Associe chaque terrain au germe à évoquer. ⇒ Kingella, gonocoque, Pasteurella, Salmonella, staphylocoque à coagulase négative
@@ -3927,12 +3942,14 @@ x Un antibiotique est utile en général ⇄ Aucun antibiotique n’est utile en
 ~ Ponction d’un genou infecté : combien de cellules ?
 ~ Liquide purulent d’une articulation : quel compte attendre ?
 - Plus de 500/mm³, lymphocytes / Plus de 5 000/mm³, éosinophiles
+~ Liquide articulaire infecté : quel nombre et quel type de cellules ?
 
 @ r61-ioa-s3-epi1
 = Spondylodiscite : complication neurologique urgente ? ⇒ Épidurite avec compression médullaire
 ~ Disque infecté puis jambes faibles : que craindre ?
 ~ Infection d’une vertèbre : quelle urgence neurologique ?
 - Syndrome du canal carpien / AVC lacunaire
+~ Spondylodiscite avec paraparésie récente : quelle cause suspecter ?
 
 @ r61-ioa-s3-met1
 = Ostéomyélite aiguë de l’enfant : localisation la plus fréquente ? ⇒ Métaphyse du fémur distal
@@ -3970,6 +3987,7 @@ x Un antibiotique est utile en général ⇄ Aucun antibiotique n’est utile en
 = Entités cliniques d’infections ostéo-articulaires ? ⇒ Arthrite septique ; Spondylodiscite ; Infection sur prothèse ; Ostéite après fracture ouverte
 ~ Infection d’un os ou d’une articulation : quelles formes ?
 ~ Quelles maladies regroupe-t-on sous « IOA » ?
+~ Infections ostéo-articulaires : quelles grandes formes connaître ?
 
 @ r61-ioa-u3-pie1
 = Pied diabétique, plaie d’orteil : examen de première intention pour une ostéite ? ⇒ Radiographie standard
@@ -4365,6 +4383,7 @@ x Une seule prise d’antibiotique suffit ⇄ Le traitement dure plusieurs semai
 = Mesures de traitement de la porte d’entrée ? ⇒ Retrait du cathéter infecté ; Drainage d’un abcès ; Levée d’un obstacle urinaire
 ~ Comment tarir la source d’une bactériémie ?
 ~ Bactériémie : quels gestes traitent le foyer de départ ?
+~ Sepsis avec foyer identifié : quels gestes contrôlent la source ?
 
 @ r61-bcm-aureus
 = Particularités d’une bactériémie à Staphylococcus aureus ? ⇒ Jamais considéré comme contaminant ; Échocardiographie systématique ; Avis infectiologique
@@ -4452,6 +4471,7 @@ x Une CRP élevée prouve une origine bactérienne ⇄ Une CRP élevée n’est 
 = Hémocultures chez l’adulte : bonnes pratiques de prélèvement ? ⇒ Avant l’antibiothérapie ; Volume de sang suffisant ; Flacons aérobie et anaérobie
 ~ Bien prélever des hémocultures : comment ?
 ~ Hémocultures : quelles règles ?
+~ Prélever du sang pour culture : quelles conditions de qualité ?
 
 @ r61-bcm-hemocultures
 = Bonnes pratiques de prélèvement des hémocultures chez l’adulte ? ⇒ 40 à 60 mL de sang ; Asepsie cutanée rigoureuse ; Avant l’antibiothérapie
@@ -5096,6 +5116,7 @@ x Un anaérobie évoque les poumons d’abord ⇄ Un anaérobie évoque le tube 
 = Pression artérielle moyenne cible initiale du choc septique ? ⇒ 65 mmHg
 ~ Choc septique : quelle pression moyenne viser ?
 ~ Noradrénaline en route : à quelle PAM s’arrêter ?
+~ Remplissage puis vasopresseur : quel objectif de pression moyenne ?
 
 @ r61-sep3-e-pneu1
 = Pneumonie communautaire grave en réanimation : antibiothérapie probabiliste ? ⇒ C3G + macrolide
@@ -5131,6 +5152,7 @@ x Un anaérobie évoque les poumons d’abord ⇄ Un anaérobie évoque le tube 
 = Choc septique : rôle des lactates ? ⇒ Témoignent de l’hypoperfusion tissulaire ; Leur décroissance guide le remplissage
 ~ Lactates : que disent-ils dans un choc ?
 ~ Pourquoi doser et redoser les lactates ?
+~ Sepsis grave : que nous apprend la lactatémie ?
 
 @ r61-sep3-h3-qsofa1
 = Score qSOFA : vrai ou faux ? ⇒ Vrai/Faux
@@ -5255,6 +5277,7 @@ x La PCT donne le nom du germe ⇄ La PCT ne donne pas le nom du germe
 = Critères du qSOFA, score de repérage au lit ? ⇒ Fréquence respiratoire ≥ 22/min ; PAS ≤ 100 mmHg ; Altération de la conscience
 ~ Au lit du malade infecté : quels trois signes compter ?
 ~ qSOFA : que regarde-t-on ?
+~ Score rapide de sepsis hors réanimation : quels critères ?
 
 @ r61-sep3-r-pro1
 = Survivants d’un choc septique : séquelles fréquentes ? ⇒ Faiblesse musculaire ; Troubles cognitifs ; Troubles psychiques
@@ -5274,6 +5297,7 @@ x La PCT donne le nom du germe ⇄ La PCT ne donne pas le nom du germe
 ~ Sans rate et fébrile : quelle bactérie craindre avant tout ?
 ~ Quel germe menace le plus un patient splénectomisé ?
 - Colibacille / Entérocoque
+~ Drépanocytaire fébrile sans rate fonctionnelle : quel germe viser d’abord ?
 
 @ r61-sep3-r3-src1
 = Choc septique : mesures de contrôle de la source ? ⇒ Drainage d’un abcès ; Ablation de matériel infecté ; Levée d’un obstacle urinaire
@@ -5289,12 +5313,14 @@ x La PCT donne le nom du germe ⇄ La PCT ne donne pas le nom du germe
 = Terrains à risque de sepsis grave ? ⇒ Splénectomie ; Neutropénie post-chimiothérapie ; Cirrhose
 ~ Quels patients font des sepsis graves ?
 ~ Sepsis : quels terrains fragiles ?
+~ Infection banale devenue sepsis : quels patients sont les plus exposés ?
 
 @ r61-sep3-s3-lac1
 = Choc septique (Sepsis-3) : critère biologique de la définition ? ⇒ Lactates > 2 mmol/L malgré remplissage
 ~ Quel dosage distingue un choc septique d’un sepsis ?
 ~ Sepsis-3 : quel résultat sanguin fait parler de choc ?
 - Créatinine > 80 µmol/L / Hémoglobine < 12 g/dL
+~ Sepsis sous vasopresseurs : quelle anomalie sanguine complète la définition du choc ?
 
 @ r61-sep3-s3-pct1
 = Procalcitonine en réanimation : usage le mieux validé ? ⇒ Aider à arrêter l’antibiothérapie
@@ -5307,11 +5333,13 @@ x La PCT donne le nom du germe ⇄ La PCT ne donne pas le nom du germe
 ~ Purpura fulminans : à quel moment injecter ?
 ~ Purpura fulminans au cabinet : que faire du délai d’ambulance ?
 - À l’arrivée en réanimation / Une fois le germe connu
+~ Purpura extensif fébrile au domicile : quand administrer la ceftriaxone ?
 
 @ r61-sep3-signes
 = Signes cliniques d’hypoperfusion d’un choc septique ? ⇒ Marbrures ; Temps de recoloration allongé ; Confusion
 ~ Choc infectieux : quels signes montrent que les organes manquent de sang ?
 ~ Peau, cerveau, reins : comment se voit l’hypoperfusion ?
+~ Choc septique débutant : quels signes périphériques et neurologiques ?
 
 @ r61-sep3-source
 = Gestes de contrôle de la source infectieuse ? ⇒ Dérivation d’une pyélonéphrite obstructive ; Ablation d’un cathéter infecté ; Drainage d’un abcès
@@ -5334,6 +5362,7 @@ x La PCT donne le nom du germe ⇄ La PCT ne donne pas le nom du germe
 ~ Purpura fulminans, veine introuvable : que faire ?
 ~ Purpura fulminans chez soi : comment donner l’antibiotique sans perfusion ?
 - Ceftriaxone intrarectale / Pose d’une voie centrale d’abord
+~ Purpura fébrile extensif au domicile, abord veineux impossible : que faire ?
 
 @ r61-sep3-v-asplen
 = Splénectomisé, fièvre à 39 °C depuis 2 heures. Conduite ? ⇒ Antibiothérapie en urgence
@@ -5942,6 +5971,7 @@ x On se passe de prélèvements ⇄ On prélève sans retarder l’antibiotique
 = Mesures d’isolement d’un patient bacillifère hospitalisé ? ⇒ Masque FFP2 pour les soignants ; Masque chirurgical pour le patient qui sort ; Levée après plusieurs semaines de traitement efficace
 ~ Tuberculeux contagieux à l’hôpital : quelles précautions ?
 ~ Isolement « air » d’un bacillifère : que faire ?
+~ Tuberculose bacillifère en service : quelles précautions complémentaires ?
 
 @ r61-tbc-itl-maladie
 = Infection tuberculeuse latente ou tuberculose maladie ? ⇒ Latente : asymptomatique, non contagieuse, radio normale ; maladie : symptômes, lésions, contagieuse
@@ -6307,6 +6337,7 @@ x Elle est très contagieuse ⇄ Elle n’est en général pas contagieuse
 ~ Tétanos : par quoi commence-t-il ?
 ~ Quel signe ouvre le tableau du tétanos ?
 - Aphonie / Diplopie
+~ Toxine de Clostridium tetani : par quel signe se manifeste-t-elle d’abord ?
 
 @ r61-teta-calendrier
 = Associe chaque âge à la vaccination antitétanique prévue. ⇒ Primovaccination 2 et 4 mois, rappel 11 mois ; 6 ans, 11-13 ans ; 25, 45, 65 ans puis tous les 10 ans
@@ -6350,6 +6381,7 @@ x Une forte fièvre ouvre le tableau ⇄ Une mâchoire bloquée ouvre le tableau
 ~ Qui fait encore un tétanos en France ?
 ~ Tétanos : portrait du patient français habituel ?
 - Voyageur vacciné revenant d’Asie / Enfant scolarisé à jour
+~ Déclaration obligatoire du tétanos : quel est le cas français classique ?
 
 @ r61-teta-plaie
 = Associe chaque situation à la prophylaxie antitétanique. ⇒ À jour : rien ; plaie mineure non à jour : rappel ; plaie majeure non à jour : rappel + immunoglobulines
@@ -6381,11 +6413,13 @@ x Une forte fièvre ouvre le tableau ⇄ Une mâchoire bloquée ouvre le tableau
 = Signes devant faire suspecter un tétanos ? ⇒ Trismus ; Rire sardonique ; Opisthotonos ; Spasmes déclenchés par le bruit ; Conscience conservée
 ~ Plaie souillée non vaccinée : quels signes de tétanos ?
 ~ Contractures après une plaie : que chercher pour le tétanos ?
+~ Tétanos généralisé : quel tableau musculaire ?
 
 @ r61-teta-ttt
 = Prise en charge d’un tétanos généralisé ? ⇒ Réanimation ; Parage de la porte d’entrée ; Immunoglobulines antitétaniques ; Benzodiazépines ; Vaccination à la guérison
 ~ Tétanos déclaré : quelles mesures ?
 ~ Que comporte le traitement d’un tétanos généralisé ?
+~ Spasmes généralisés après une plaie : quel traitement antitétanique complet ?
 
 @ r61-teta-v-opist
 = Trismus, rire sardonique, contractures douloureuses, conscience normale ? ⇒ Tétanos
@@ -6745,6 +6779,7 @@ x La maladie immunise pour la vie ⇄ La maladie n’immunise pas
 ~ Pyélonéphrite sans risque : dans quel cas faire quand même une échographie rapide ?
 ~ PNA simple : quel symptôme fait demander une image le jour même ?
 - Pollakiurie associée / Vomissement unique
+~ Pyélonéphrite aiguë simple : quelle présentation justifie une imagerie rapide ?
 
 @ r61-iu-bu
 = Examen de première intention devant des signes de cystite simple ? ⇒ Bandelette urinaire
@@ -6766,12 +6801,14 @@ x La maladie immunise pour la vie ⇄ La maladie n’immunise pas
 = IU à risque de complication ou associée aux soins : germes plus fréquents ? ⇒ Entérocoques ; Pseudomonas aeruginosa ; Entérobactéries BLSE
 ~ Infection urinaire à l’hôpital ou compliquée : quels germes de plus ?
 ~ IU sur terrain à risque : quelles bactéries craindre ?
+~ Infection urinaire sur sonde : quelles bactéries voit-on davantage ?
 
 @ r61-iu-c3-fq1
 = E. coli urinaire communautaire sans exposition récente : résistance aux fluoroquinolones ? ⇒ Moins de 10 %
 ~ E. coli des urines : quelle part résiste aux fluoroquinolones ?
 ~ Fluoroquinolones et colibacille communautaire : quel taux de résistance ?
 - Environ 20 % / Plus de 90 %
+~ Antibiogramme de colibacilles en ville : quelle proportion résiste à la ciprofloxacine ?
 
 @ r61-iu-classification
 = Range chaque situation : infection urinaire simple ou à risque de complication ? ⇒ Risque de complication : homme, grossesse, uropathie, âge > 65 ans fragile, DFG < 30, immunodépression
@@ -6920,6 +6957,7 @@ x La maladie immunise pour la vie ⇄ La maladie n’immunise pas
 = Cystite : terrains qui la classent à risque de complication ? ⇒ Anomalie de l’arbre urinaire ; Sexe masculin ; Insuffisance rénale sévère
 ~ Cystite : chez qui risque-t-elle de se compliquer ?
 ~ Infection urinaire basse : quels terrains fragiles ?
+~ Brûlures mictionnelles : quels éléments font classer l’infection « à risque » ?
 
 @ r61-iu-k3-col1
 = Bactériurie sans symptôme, quand traiter : vrai ou faux ? ⇒ Vrai/Faux
@@ -6945,6 +6983,7 @@ x La maladie immunise pour la vie ⇄ La maladie n’immunise pas
 ~ Poche à urine positive chez un bébé : comment être sûr ?
 ~ Bandelette sur poche positive : que faire avant l’antibiotique ?
 - Scintigraphie / Nouvelle poche demain
+~ Leucocytes et nitrites sur collecteur chez un bébé : comment confirmer ?
 
 @ r61-iu-o-rec1
 = Cystites récidivantes, femme jeune, examen normal : exploration ? ⇒ Pas d’exploration systématique
@@ -7085,6 +7124,7 @@ x La maladie immunise pour la vie ⇄ La maladie n’immunise pas
 ~ Femme de {66-74} ans en forme, première cystite : quelle catégorie ?
 ~ Cystite chez une femme de {66-74} ans robuste : quelle catégorie ?
 - Infection urinaire masculine / Colonisation urinaire
+~ Brûlures mictionnelles à 70 ans, patiente autonome et robuste : quel diagnostic ?
 
 @ r61-iu-s3-c3g1
 = PNA simple traitée par C3G parentérale : modalités, vrai ou faux ? ⇒ Vrai/Faux
@@ -7098,6 +7138,7 @@ x La maladie immunise pour la vie ⇄ La maladie n’immunise pas
 ~ Pyélonéphrite : quel examen demander à chaque fois ?
 ~ Fièvre et douleur lombaire : quel prélèvement pour toute patiente ?
 - Débitmétrie / Dosage du PSA
+~ PNA à traiter ce soir : quel examen lancer avant l’antibiotique ?
 
 @ r61-iu-s3-gro1
 = Cystite de la femme enceinte : antibiothérapie probabiliste de première intention ? ⇒ Fosfomycine monodose
@@ -7110,6 +7151,7 @@ x La maladie immunise pour la vie ⇄ La maladie n’immunise pas
 ~ Enfant perfusé pour pyélonéphrite : quand passer aux comprimés ?
 ~ PNA de l’enfant : à quel moment arrêter les injections ?
 - Au bout de 8 jours pleins / Quand l’échographie est normale
+~ Pyélonéphrite pédiatrique traitée par injections : à quand la voie orale ?
 
 @ r61-iu-s3-smx1
 = Prostatite aiguë, fluoroquinolone contre-indiquée, germe sensible : relais oral ? ⇒ Cotrimoxazole
@@ -7122,12 +7164,14 @@ x La maladie immunise pour la vie ⇄ La maladie n’immunise pas
 ~ Cystite simple, bandelette positive : faut-il un ECBU ?
 ~ Brûlures urinaires d’une femme saine : que vaut l’ECBU ?
 - Obligatoire si elle a plus de 30 ans / Utile avant chaque comprimé
+~ Femme de 30 ans, cystite typique : faut-il envoyer les urines en culture ?
 
 @ r61-iu-t3-c4c1
 = ECBU dont l’analyse est différée : conservation ? ⇒ À 4 °C, 24 heures au plus
 ~ Flacon d’urine à garder jusqu’à demain : où le mettre ?
 ~ Urine non portée tout de suite au laboratoire : comment la garder ?
 - Au soleil, bouchon ouvert / Avec du sel, à 20 °C
+~ Transport différé d’un ECBU : quelle température et quelle durée ?
 
 @ r61-iu-t3-kt1
 = IU masculine fébrile avec rétention aiguë d’urine : drainage préféré ? ⇒ Cathéter sus-pubien
@@ -7140,6 +7184,7 @@ x La maladie immunise pour la vie ⇄ La maladie n’immunise pas
 ~ Bandelette normale sur une poche, chez un bébé : que vaut ce résultat ?
 ~ À quoi sert une bandelette faite sur une poche ?
 - Mesure du débit urinaire / Localisation de l’infection
+~ Collecteur d’urine à 6 mois, bandelette sans anomalie : quelle valeur donner au résultat ?
 
 @ r61-iu-u-age1
 = Infection urinaire du sujet âgé : vrai ou faux ? ⇒ BU négative utile, positive peu fiable
@@ -7363,6 +7408,7 @@ x Un traitement de 3 jours suffit ⇄ Un traitement d’au moins 7 jours est né
 = Particularités de l’infection urinaire chez la personne âgée ? ⇒ Confusion ; Chute ; Rechercher une rétention
 ~ Infection urinaire à {80-92} ans : que peut-on voir ?
 ~ Infection urinaire du grand âge : quels pièges ?
+~ Infection urinaire en EHPAD : quelles présentations et quel réflexe ?
 
 @ r61-iu2-cystite-diag
 = Cystite aiguë : vrai ou faux ? ⇒ Brûlures, pollakiurie, impériosités, sans fièvre ; BU positive
@@ -8284,12 +8330,14 @@ x Une couche pressée suffit ⇄ Une couche pressée ne suffit pas
 ~ Coqueluche sous azithromycine : quand retourner en collectivité ?
 ~ Combien de jours d’éviction sous azithromycine pour une coqueluche ?
 - 14 jours après le début / Dès la première prise
+~ Enfant coquelucheux débutant l’azithromycine : quand retourne-t-il en crèche ?
 
 @ r61-coq-adulte
 = Adulte, toux quinteuse nocturne depuis 2 semaines, apyrétique, enfant tousseur : diagnostic ? ⇒ Coqueluche
 ~ Quintes la nuit depuis {15-25} jours, sans fièvre, enfant tousseur : quelle infection ?
 ~ Adulte qui tousse à en vomir, sans fièvre : quelle infection ?
 - Tuberculose / Reflux
+~ Toux paroxystique d’un parent non rappelé, enfant malade : quelle infection ?
 
 @ r61-coq-atb
 = Antibiothérapie de première intention d’une coqueluche ? ⇒ Azithromycine 3 jours
@@ -8320,6 +8368,7 @@ x Une couche pressée suffit ⇄ Une couche pressée ne suffit pas
 = Mesures autour d’un cas de coqueluche ? ⇒ Antibioprophylaxie des contacts proches ; Surveillance d’une toux ; Protection des nourrissons
 ~ Coqueluche confirmée : que faire autour du malade ?
 ~ Entourage d’un coquelucheux : quelles mesures ?
+~ Coqueluche dans une famille : que proposer aux proches ?
 
 @ r61-coq-contagiosite
 = Durée de contagiosité sans traitement après le début de la toux ? ⇒ 21 jours
@@ -8384,6 +8433,7 @@ x Une seule grossesse vaccinée protège les suivantes ⇄ Chaque grossesse dema
 = Signes de coqueluche chez un nourrisson de 6 semaines ? ⇒ Quintes cyanosantes ; Apnées ; Bradycardies
 ~ Bébé de 6 semaines, coqueluche : quels signes ?
 ~ Coqueluche du tout-petit : que craindre pendant les quintes ?
+~ Nourrisson non vacciné qui tousse : quels signes de coqueluche grave ?
 
 @ r61-coq-pcr
 = Associe chaque situation à la méthode diagnostique adaptée. ⇒ Toux < 21 jours : PCR nasopharyngée ; > 21 jours : diagnostic clinique ou cas secondaire
@@ -8411,18 +8461,21 @@ x Une seule grossesse vaccinée protège les suivantes ⇄ Chaque grossesse dema
 ~ Plusieurs coqueluches dans une école : que fait l’ARS ?
 ~ Coqueluche groupée : à quoi sert le signalement à l’ARS ?
 - Vacciner elle-même chaque élève / Indemniser les familles
+~ Trois coqueluches en crèche déclarées : que fait ensuite l’autorité sanitaire ?
 
 @ r61-coq-r3-dis1
 = Coqueluche : contacts proches dispensés d’antibioprophylaxie ? ⇒ Vaccinés depuis moins de 5 ans
 ~ Contact d’une coqueluche : qui n’a pas besoin d’antibiotique ?
 ~ Coqueluche dans l’entourage : quel contact peut s’en passer ?
 - Insuffisants respiratoires / Nourrissons non vaccinés
+~ Prophylaxie autour d’un cas de coqueluche : qui en est exempté ?
 
 @ r61-coq-r3-pcr1
 = Coqueluche avec toux depuis moins de 3 semaines : examen diagnostique ? ⇒ PCR nasopharyngée
 ~ Toux depuis {8-18} jours : quel test pour la coqueluche ?
 ~ Coqueluche récente : quel prélèvement la prouve ?
 - Test tuberculinique / Crachat au microscope
+~ Suspicion de coqueluche au 10e jour de toux : quel test ?
 
 @ r61-coq-serologie-ancien
 = Diagnostic de coqueluche : ancienne pratique ou pratique actuelle ? ⇒ Actuel : PCR ; sérologie abandonnée
@@ -9065,6 +9118,7 @@ x Toute la classe est renvoyée ⇄ Les enfants sans toux restent à l’école
 = Scarlatine : caractéristiques ? ⇒ Langue framboisée ; Exanthème des plis sans peau saine ; Angine
 ~ Scarlatine : quels traits la composent ?
 ~ À quoi reconnaît-on une scarlatine ?
+~ Streptocoque A toxinogène : quelle éruption, quelle bouche ?
 
 @ r61-exan-u-ros1
 = Exanthème subit du nourrisson : virus responsable ? ⇒ HHV-6
@@ -9288,6 +9342,7 @@ x Toute la classe est renvoyée ⇄ Les enfants sans toux restent à l’école
 = Grippe : terrains justifiant la vaccination annuelle ? ⇒ Obésité morbide ; Entourage d’un nourrisson fragile ; Résidents d’EHPAD
 ~ Qui vacciner chaque année contre la grippe ?
 ~ Vaccin antigrippal : quelles personnes en priorité ?
+~ Campagne d’automne contre la grippe : à qui offrir le vaccin ?
 
 @ r61-grip-d-sym1
 = Grippe de l’enfant : antipyrétique contre-indiqué ? ⇒ Aspirine
@@ -9497,6 +9552,7 @@ x Toute la classe est renvoyée ⇄ Les enfants sans toux restent à l’école
 = Sérologies de première intention devant une hépatite aiguë ? ⇒ IgM anti-VHA ; IgM anti-HBc ; IgM anti-VHE
 ~ Hépatite aiguë : quelles IgM demander ?
 ~ Cytolyse aiguë, cause virale suspectée : quelles sérologies ?
+~ Transaminases à 2 000 UI/L : quels anticorps rechercher d’abord ?
 
 @ r61-hep-bilan-chronique
 = Examens de première intention d’une hépatite B chronique ? ⇒ Charge virale ADN VHB ; Sérologie VHD ; Sérologie VIH
@@ -9525,6 +9581,7 @@ x Toute la classe est renvoyée ⇄ Les enfants sans toux restent à l’école
 = Causes non virales d’élévation des transaminases ? ⇒ Paracétamol ; Stéatopathie métabolique ; Hépatite auto-immune
 ~ Transaminases hautes sans virus : quelles causes ?
 ~ Hépatite sans virus trouvé : à quoi penser ?
+~ Cytolyse hépatique, sérologies virales négatives : quelles étiologies ?
 
 @ r61-hep-chc-b
 = Complications des hépatites virales : vrai ou faux ? ⇒ Le VHB peut donner un CHC sans cirrhose ; le VHA ne devient jamais chronique
@@ -9586,6 +9643,7 @@ x Le VHA laisse un portage chronique ⇄ Le VHA guérit sans portage chronique
 = Hépatite aiguë : causes non virales ? ⇒ Paracétamol ; Hépatite auto-immune ; Foie de choc
 ~ Transaminases très hautes, virus négatifs : que chercher ?
 ~ Hépatite aiguë sans virus : quelles causes ?
+~ Cytolyse à 40 fois la normale, sérologies négatives : quelles étiologies ?
 
 @ r61-hep-g-def1
 = Profil biologique dominant d’une hépatite aiguë ? ⇒ Cytolyse
@@ -9609,6 +9667,7 @@ x Le VHA laisse un portage chronique ⇄ Le VHA guérit sans portage chronique
 = Seuil de TP définissant une hépatite aiguë grave ? ⇒ 50 %
 ~ Sous quel TP une hépatite aiguë devient-elle grave ?
 ~ Hépatite aiguë : valeur du TP qui alerte ?
+~ Hépatite aiguë sans encéphalopathie : quel TP définit la sévérité ?
 
 @ r61-hep-grave-cat
 = Mesures devant une hépatite aiguë grave ? ⇒ Contact avec un centre de transplantation ; Arrêt des médicaments hépatotoxiques ; Surveillance de la glycémie
@@ -9619,6 +9678,7 @@ x Le VHA laisse un portage chronique ⇄ Le VHA guérit sans portage chronique
 = Manifestations possibles d’une hépatite virale aiguë ? ⇒ Asthénie ; Ictère ; Urines foncées
 ~ Hépatite virale : que ressent le malade ?
 ~ Fatigue, couleur, urines : que donne une hépatite aiguë ?
+~ Hépatite A symptomatique : quels signes attendre ?
 
 @ r61-hep-ischemique
 = Transaminases à 50 N après un état de choc, normalisation rapide en quelques jours ? ⇒ Hépatite ischémique
@@ -9707,6 +9767,7 @@ x Le VHA laisse un portage chronique ⇄ Le VHA guérit sans portage chronique
 ~ Quel antibiotique courant abîme parfois le foie ?
 ~ Ictère trois semaines après un antibiotique : lequel soupçonner ?
 - Fosfomycine-trométamol / Pristinamycine
+~ Cholestase après traitement d’une sinusite : quelle molécule incriminer ?
 
 @ r61-hep-r3-pbh1
 = Hépatite virale chronique : place actuelle de la biopsie hépatique ? ⇒ Cas discordants
@@ -9726,6 +9787,7 @@ x Le VHA laisse un portage chronique ⇄ Le VHA guérit sans portage chronique
 ~ Sanglier peu cuit, puis ictère : quel virus ?
 ~ Hépatite après foie de porc cru : agent ?
 - VHB / CMV
+~ Figatelle crue puis cytolyse : quel agent infectieux ?
 
 @ r61-hep-s-ext1
 = Bulles et fragilité cutanée des mains au soleil, hépatite C : diagnostic ? ⇒ Porphyrie cutanée tardive
@@ -10577,6 +10639,7 @@ x Il n’est pas contagieux ⇄ Il est contagieux tant qu’il suinte
 = Caractéristiques cliniques de la varicelle ? ⇒ Éléments d’âges différents ; Atteinte du cuir chevelu ; Prurit
 ~ Varicelle : à quoi la reconnaît-on ?
 ~ Éruption de varicelle : quels traits ?
+~ Primo-infection à VZV chez l’enfant : quel aspect clinique ?
 
 @ r61-herp-varicelle-complic
 = Associe chaque complication de la varicelle à son terrain ou contexte. ⇒ Surinfection : enfant, AINS ; pneumopathie : adulte, grossesse ; cérébellite : enfant ; Reye : aspirine
@@ -10988,6 +11051,7 @@ x Il n’est pas contagieux ⇄ Il est contagieux tant qu’il suinte
 = Examens avant de débuter un traitement antirétroviral ? ⇒ Génotypage de résistance ; Sérologie de l’hépatite B ; Charge virale et CD4
 ~ VIH découvert : quel bilan avant les comprimés ?
 ~ Avant une trithérapie : que doser, que chercher ?
+~ Séropositivité récente : quels examens précèdent les antirétroviraux ?
 
 @ r61-vihi-b3-hla1
 = Recherche de HLA-B*57:01 positive : antirétroviral contre-indiqué ? ⇒ Abacavir
@@ -11001,6 +11065,7 @@ x Il n’est pas contagieux ⇄ Il est contagieux tant qu’il suinte
 ~ VIH : de quoi se compose un premier traitement ?
 ~ Trithérapie de départ : quelles familles ?
 - Interféron et ribavirine / 1 inhibiteur de fusion seul
+~ Patient VIH naïf de traitement : quelle association classique ?
 
 @ r61-vihi-bcg
 = Personne vivant avec le VIH, CD4 à 600 : BCG possible ? ⇒ Non, contre-indiqué chez le VIH+
@@ -11343,6 +11408,7 @@ x Un seul comprimé protège tout le séjour ⇄ La prise est régulière pendan
 = Signes cliniques et biologiques évocateurs d’un accès palustre ? ⇒ Fièvre ; Céphalées ; Troubles digestifs
 ~ Retour d’Afrique : quels signes peuvent être un paludisme ?
 ~ Paludisme débutant : de quoi se plaint-on ?
+~ Fébrile trois semaines après un séjour au Mali : quels symptômes de paludisme ?
 
 @ r61-palu-d3-surv1
 = Accès palustre simple traité : critères d’échec ? ⇒ Parasitémie à J3 > 25 % de J0 ; Parasitémie positive à J7 ; Réapparition des parasites à J28
@@ -11399,6 +11465,7 @@ x Avoir vécu là-bas protège à vie ⇄ L’immunité se perd après le dépar
 = Critères de gravité d’un accès palustre à falciparum ? ⇒ Troubles de la conscience ; Parasitémie à 6 % ; Acidose métabolique
 ~ Paludisme : quels éléments en font une forme grave ?
 ~ Quels critères envoient un paludéen en réanimation ?
+~ Accès à falciparum au retour d’Afrique : quels critères imposent l’artésunate ?
 
 @ r61-palu-h-grv1
 = Paludisme grave : vrai ou faux ? ⇒ Relais oral par ACT
@@ -13075,6 +13142,7 @@ x La viande cuite les transmet mieux ⇄ Une cuisson suffisante réduit le risqu
 = Diarrhée aiguë de l’adulte : indications d’une réhydratation intraveineuse ? ⇒ Vomissements incoercibles ; Troubles de conscience ; Choc hypovolémique
 ~ Diarrhée de l’adulte : quand faut-il perfuser ?
 ~ Quand la réhydratation par la bouche ne suffit-elle pas ?
+~ Déshydratation par diarrhée : quelles situations imposent la voie veineuse ?
 
 @ r61-dia-shu
 = Triade du syndrome hémolytique et urémique post-diarrhéique ? ⇒ Anémie hémolytique avec schizocytes ; Thrombopénie ; Insuffisance rénale aiguë
@@ -13572,6 +13640,7 @@ x L’eau pure suffit ⇄ L’eau pure ne suffit pas
 = Règles de bon usage des antibiotiques chez l’adulte ? ⇒ Réévaluation à 48-72 heures ; Spectre le plus étroit possible ; Prélèvements avant traitement
 ~ Bien prescrire un antibiotique : comment ?
 ~ Antibiotique chez l’adulte : quels réflexes ?
+~ Limiter l’antibiorésistance : quelles règles de prescription ?
 
 @ lot-177-28
 = Associe chaque infection de l’enfant à la bactérie la plus fréquente. ⇒ OMA : pneumocoque, Haemophilus ; angine : streptocoque A ; IU : E. coli ; ostéoarthrite < 4 ans : Kingella
@@ -14317,16 +14386,19 @@ x Une bronchite de l’adulte sain en demande un ⇄ Une bronchite de l’adulte
 = Reconnaissance de la qualité de travailleur handicapé : intérêts ? ⇒ Aides de l’Agefiph ; Obligation d’emploi de l’employeur
 ~ À quoi sert une RQTH ?
 ~ Salarié reconnu travailleur handicapé : quels avantages ?
+~ Dossier RQTH déposé à la MDPH : quels bénéfices professionnels ?
 
 @ r61-hst-cursus
 = Quels éléments de l’interrogatoire orientent vers une origine professionnelle ? ⇒ Reconstitution du cursus laboris complet ; Amélioration pendant les congés ; Collègues présentant les mêmes symptômes ; Produits manipulés au poste
 ~ Maladie due au travail : quelles questions le montrent ?
 ~ Quels éléments font penser que le métier est en cause ?
+~ Reconnaître une maladie professionnelle : quels éléments d’anamnèse ?
 
 @ r61-hst-maintien
 = Quelles mesures favorisent le maintien dans l’emploi d’un salarié malade ? ⇒ Aménagement du poste de travail ; Temps partiel thérapeutique ; Reconnaissance de la qualité de travailleur handicapé ; Essai encadré pendant l’arrêt
 ~ Salarié malade : comment éviter qu’il perde son emploi ?
 ~ Reprise difficile du travail : quelles solutions ?
+~ Prévenir la désinsertion professionnelle : quels dispositifs mobiliser ?
 
 @ r61-hst-o-at1
 = Inaptitude d’origine professionnelle : vrai ou faux ? ⇒ Évaluer
@@ -14370,6 +14442,7 @@ x Le médecin traitant prononce l’inaptitude ⇄ Le médecin du travail pronon
 = Durée d’arrêt pour maladie non professionnelle imposant une visite de reprise, en jours ? ⇒ 60
 ~ Maladie ordinaire : combien de jours d’arrêt rendent la visite de reprise obligatoire ?
 ~ Après quelle durée d’arrêt maladie simple faut-il revoir le médecin du travail ?
+~ Arrêt pour grippe ou opération : dès combien de jours prévoir la reprise médicale ?
 
 @ r61-hst-s-me1
 = Service de santé au travail : structure dédiée au risque de perte d’emploi ? ⇒ Cellule de prévention de la désinsertion
@@ -15153,6 +15226,7 @@ x Le salarié avance ses frais une fois reconnu ⇄ Les soins sont pris en charg
 ~ « Consolidé » : que veut dire le médecin-conseil ?
 ~ Accident du travail : à quel moment parle-t-on de consolidation ?
 - Retour à l’état d’avant l’accident / Cicatrisation de la peau
+~ Certificat final d’accident du travail : que traduit la date de consolidation ?
 
 @ r61-atmp-s3-tra1
 = Accident de trajet : limites de la protection, vrai ou faux ? ⇒ Vrai/Faux
@@ -15735,6 +15809,7 @@ x Il transmet le dossier à la direction ⇄ Il garde le dossier secret
 = Allergie respiratoire : arguments d’interrogatoire ? ⇒ Amélioration en vacances ; Rythme saisonnier ; Symptômes au contact d’un animal
 ~ Allergie respiratoire : que faire raconter au patient ?
 ~ Nez ou bronches allergiques : quels indices dans l’histoire ?
+~ Rhinite ou asthme : quels éléments d’anamnèse suggèrent un mécanisme allergique ?
 
 @ r61-allg-conj-diag
 = Signes évocateurs d’une conjonctivite allergique ? ⇒ Prurit oculaire ; Atteinte bilatérale ; Rhinite associée
@@ -16484,6 +16559,7 @@ x Ils explorent une allergie immédiate ⇄ Ils explorent une allergie retardée
 = Angio-œdème bradykinique : caractéristiques ? ⇒ Absence d’urticaire ; Résistance aux antihistaminiques ; Favorisé par les IEC
 ~ Visage gonflé sous IEC : quels traits ?
 ~ Angio-œdème à bradykinine : comment le reconnaître ?
+~ Œdème récidivant de la face et du ventre : quels traits bradykiniques ?
 
 @ r61-ur-r3-ecz1
 = Eczéma aigu : remettre les phases évolutives dans l’ordre ⇒ Ordre
@@ -16671,6 +16747,7 @@ x Des tests allergologiques sont faits à chaque fois ⇄ Les tests se font si u
 = Aspect typique d’une urticaire superficielle ? ⇒ Papules œdémateuses ; Prurit ; Lésions fugaces
 ~ Plaques d’ortie : à quoi ressemblent-elles ?
 ~ Urticaire : quels caractères ont les lésions ?
+~ Poussée d’urticaire : comment décrire les éléments cutanés ?
 
 @ r61-v69-187-01
 = Photo : anneaux rouges et gonflés, disparus le lendemain. Quel diagnostic ? ⇒ Urticaire
@@ -17165,6 +17242,7 @@ x Des tests allergologiques sont faits à chaque fois ⇄ Les tests se font si u
 = Asthme aigu grave : signes de gravité extrême ? ⇒ Troubles de conscience ; Silence auscultatoire ; Capnie normale ou élevée
 ~ Crise d’asthme : quels signes annoncent l’arrêt respiratoire ?
 ~ Asthme : quand la réanimation est-elle urgente ?
+~ Asthme aigu : quels signes font intuber sans tarder ?
 
 @ r61-as-ancien
 = Asthme léger : ancienne règle ou règle actuelle ? ⇒ Actuelle : CSI-formotérol à la demande
@@ -17289,6 +17367,7 @@ x Des tests allergologiques sont faits à chaque fois ⇄ Les tests se font si u
 ~ Crise d’asthme : sous quel débit de pointe est-ce sévère ?
 ~ Débit de pointe effondré : à partir de quel pourcentage ?
 - Inférieur à 70 % / Inférieur à 25 %
+~ Mesure du DEP pendant une crise d’asthme : quelle valeur est alarmante ?
 
 @ r61-as-g-etp1
 = Asthme mal contrôlé sous traitement : vérification à faire avant d’augmenter le palier ? ⇒ Technique d’inhalation
@@ -17433,6 +17512,7 @@ x Ils exigent d’arrêter le corticoïde inhalé ⇄ Le corticoïde inhalé peu
 ~ Asthme : quand parle-t-on d’exacerbation et non de crise ?
 ~ Exacerbation d’asthme : que recouvre ce mot ?
 - Gêne à l’effort depuis l’enfance / Baisse du DEP d’une matinée
+~ Que désigne le mot « exacerbation » chez un asthmatique ?
 
 @ r61-as-r3-obj1
 = Asthme : objectif principal du traitement de fond ? ⇒ Contrôle de l’asthme
@@ -17488,6 +17568,7 @@ x Un bêta-2 longue durée se donne seul ⇄ Un bêta-2 longue durée s’associ
 ~ Enfant en crise d’asthme grave à la maison : comment l’amener à l’hôpital ?
 ~ Asthme grave de l’enfant : comment organiser le trajet avec le 15 ?
 - Taxi conventionné / Voiture des pompiers sans médecin
+~ Enfant asthmatique en détresse au domicile : quel moyen de transport ?
 
 @ r61-as-tvo
 = Rapport VEMS/CVF définissant un trouble ventilatoire obstructif chez l’adulte ? ⇒ 0,7
@@ -18494,6 +18575,7 @@ x On arrête le traitement dès que tout va bien ⇄ Le traitement de fond se po
 = Quels signes doivent faire évoquer un déficit immunitaire chez l’enfant ? ⇒ Deux pneumonies dans l’année ; Infection à germe opportuniste ; BCGite après vaccination ; Cassure de la courbe staturo-pondérale
 ~ Enfant souvent infecté : quels signes font chercher un déficit immunitaire ?
 ~ Déficit immunitaire de l’enfant : quelles alertes ?
+~ Infections à répétition à 3 ans : lesquelles évoquent un déficit immunitaire ?
 
 @ r61-dimm-f-ev1
 = Infection grave après un BCG chez un nourrisson : diagnostic à évoquer ? ⇒ Déficit immunitaire
@@ -18891,6 +18973,7 @@ x Le pus aide à trouver le foyer ⇄ Le pus manque, le foyer se cache
 = Neutropénique fébrile : signes de sepsis à rechercher à l’examen ? ⇒ Marbrures ; Troubles de conscience ; Hypotension artérielle
 ~ Neutropénique fébrile : quels signes font craindre le choc ?
 ~ Aplasie et fièvre : quels signes de gravité à l’examen ?
+~ Fièvre après chimiothérapie : quels signes d’hypoperfusion guetter ?
 
 @ r61-fimd-s3-urg1
 = Terrains imposant une antibiothérapie urgente au moindre épisode fébrile ? ⇒ Neutropénie < 0,5 G/L ; Asplénie ; Immunosuppresseurs puissants
@@ -19122,6 +19205,7 @@ x Le pus aide à trouver le foyer ⇄ Le pus manque, le foyer se cache
 = Quelles anomalies de l’hémogramme et de l’électrophorèse évoquent une MAI systémique ? ⇒ Lymphopénie ; Anémie hémolytique à Coombs positif ; Thrombopénie ; Hypergammaglobulinémie polyclonale
 ~ NFS et protéines du sang : qu’est-ce qui évoque une maladie auto-immune ?
 ~ Quels résultats simples font penser à une connectivite ?
+~ Bilan d’une maladie auto-immune : quelles perturbations sur les examens simples ?
 
 @ r61-mai-r-def1
 = Autoanticorps physiologiques ou pathologiques : vrai ou faux ? ⇒ Évaluer
@@ -19632,11 +19716,13 @@ x Elle laisse des cicatrices ⇄ Elle régresse sans cicatrice
 = Lupus : mesures associées au traitement ? ⇒ Photoprotection ; Arrêt du tabac ; Prévention cardiovasculaire
 ~ Lupus : que conseiller en plus des médicaments ?
 ~ Patient lupique : quelles précautions de vie ?
+~ Lupus systémique : quelles mesures hygiéniques associer ?
 
 @ r61-lup-c3-hcq1
 = Hydroxychloroquine dans le lupus : bénéfices ? ⇒ Moins de poussées ; Meilleure survie ; Effet antithrombotique
 ~ Pourquoi donner de l’hydroxychloroquine à presque tous les lupiques ?
 ~ Plaquenil dans le lupus : que gagne le patient ?
+~ Antipaludéen de synthèse au long cours dans le lupus : quels effets favorables ?
 
 @ r61-lup-c3-sapl1
 = SAPL thrombotique artériel à haut risque : traitement possible ? ⇒ AVK associé à l’aspirine
@@ -19850,6 +19936,7 @@ x Elle laisse des cicatrices ⇄ Elle régresse sans cicatrice
 ~ Lupus actif : que font C3 et C4 ?
 ~ Poussée de lupus : dans quel sens va le complément ?
 - Élevé comme la CRP / Normal sauf en cas de grossesse
+~ Néphrite lupique active : comment évolue le taux de C3 et C4 ?
 
 @ r61-lup-r3-ser1
 = Lupus systémique : atteintes séreuses possibles ? ⇒ Péricardite ; Pleurésie
@@ -20103,6 +20190,7 @@ x Il est fait de pustules ⇄ Il ne comporte pas de pustules
 ~ Antinucléaires : par quelle méthode les chercher d’abord ?
 ~ Cellules HEp-2 et fluorescence : quel est ce test ?
 - PCR quantitative / Néphélométrie
+~ Suspicion de lupus : quelle technique dépiste les antinucléaires ?
 
 @ r61-lup2-autoac
 = Associe chaque anomalie biologique à sa signification dans le lupus. ⇒ Anti-ADN natif, anti-Sm, anti-SSA, complément bas
@@ -20167,6 +20255,7 @@ x Il est bénin et sans lien avec les vaisseaux ⇄ Il peut révéler une maladi
 = Aspect d’un vespertilio ? ⇒ Érythème en ailes de papillon ; Photosensible ; Respect des sillons nasogéniens
 ~ Vespertilio : à quoi ressemble-t-il ?
 ~ Rougeur du visage dans le lupus : quels traits ?
+~ Atteinte malaire du lupus : comment la décrire ?
 
 @ r61-sapl
 = Thromboses veineuses ou artérielles et fausses couches répétées : quel syndrome ? ⇒ SAPL
@@ -20545,6 +20634,7 @@ x Des plaquettes basses l’excluent ⇄ Des plaquettes basses sont possibles
 = ACG : anomalies biologiques autres que la CRP ? ⇒ Fibrinogène élevé ; Thrombocytose ; Phosphatases alcalines élevées
 ~ Prise de sang d’un Horton : que voit-on en plus de la CRP ?
 ~ Artérite temporale : quelles anomalies biologiques ?
+~ Syndrome inflammatoire d’un Horton : quels marqueurs outre la CRP ?
 
 @ r61-acg-b3-ppr1
 = Pseudo-polyarthrite rhizomélique : éléments du pronostic ? ⇒ Rechutes fréquentes ; Traitement de 1 à 2 ans ; Horton associé possible
@@ -20702,6 +20792,7 @@ x Elle débute après 60 ans ⇄ Elle débute en général avant 40 ans
 ~ Prouver un Horton au microscope : que prélever ?
 ~ Artérite après 50 ans : quel tissu montre les cellules géantes ?
 - Ponction lombaire / Biopsie de rein
+~ Céphalée récente et CRP élevée à 75 ans : quel prélèvement ?
 
 @ r61-acg-r3-ppr1
 = Pseudo-polyarthrite rhizomélique : fréquence d’une ACG associée ? ⇒ Environ 15-20 %
@@ -20745,6 +20836,7 @@ x Elle débute après 60 ans ⇄ Elle débute en général avant 40 ans
 ~ Épaules et hanches raides : quand biopsier l’artère temporale ?
 ~ PPR : quel élément fait craindre une artérite temporale associée ?
 - Dès que la CRP dépasse 30 mg/L / En cas de fatigue isolée
+~ Pseudo-polyarthrite rhizomélique : quels symptômes font explorer les artères temporales ?
 
 @ r61-acg-signes
 = Quels signes céphaliques évoquent une artérite à cellules géantes ? ⇒ Céphalées récentes ; Claudication de la mâchoire ; Artère temporale indurée
@@ -21350,11 +21442,13 @@ x Le facteur rhumatoïde est très élevé ⇄ Le facteur rhumatoïde est absent
 = Examens biologiques devant une suspicion de polyarthrite rhumatoïde ? ⇒ Anticorps anti-CCP ; Facteur rhumatoïde ; CRP
 ~ PR possible : quelles prises de sang ?
 ~ Petites mains gonflées le matin : que doser ?
+~ Polyarthrite débutante des mains : quel bilan immunologique et inflammatoire ?
 
 @ edn-196-mcp
 = Signes évocateurs d’une polyarthrite rhumatoïde débutante ? ⇒ Atteinte des métacarpophalangiennes ; Atteinte bilatérale et symétrique ; Squeeze test douloureux
 ~ Polyarthrite rhumatoïde récente : que trouve-t-on aux mains ?
 ~ PR débutante : quels signes d’examen ?
+~ Rhumatisme débutant des mains : quels signes orientent vers une PR ?
 
 @ edn-196-radiographies
 = Imagerie initiale devant une polyarthrite rhumatoïde suspectée ? ⇒ Radiographies des mains et poignets ; Radiographies des pieds ; Échographie si doute sur une synovite
@@ -21404,6 +21498,7 @@ x Le facteur rhumatoïde est très élevé ⇄ Le facteur rhumatoïde est absent
 = Bilan avant une biothérapie dans la PR ? ⇒ Recherche de tuberculose latente ; Sérologie de l’hépatite B ; Mise à jour des vaccinations
 ~ Avant un anti-TNF dans la PR : que vérifier ?
 ~ Débuter une biothérapie pour une PR : quel bilan ?
+~ PR résistante au méthotrexate : quelles vérifications avant l’anti-TNF ?
 
 @ r61-polyr-criteres
 = Domaines des critères de classification ACR/EULAR 2010 ? ⇒ Nombre et type d’articulations atteintes ; Facteur rhumatoïde et ACPA ; CRP ou VS
@@ -21464,6 +21559,7 @@ x Le facteur rhumatoïde est très élevé ⇄ Le facteur rhumatoïde est absent
 = Déformations de la main rhumatoïde à la phase d’état ? ⇒ Déviation cubitale en coup de vent ; Doigt en col de cygne ; Pouce en Z
 ~ PR ancienne : comment la main se déforme-t-elle ?
 ~ Main d’une PR évoluée : quelles déformations ?
+~ Polyarthrite rhumatoïde évoluée : que voit-on à l’inspection des mains ?
 
 @ r61-polyr-mtx-pratique
 = Méthotrexate dans la PR : vrai ou faux ? ⇒ Hebdomadaire, acide folique, contraception, surveillance NFS, ALAT, créatinine
@@ -21935,6 +22031,7 @@ x Une radiographie normale exclut la PR ⇄ Une radiographie normale est fréque
 = Traitement de première intention d’une spondyloarthrite axiale ? ⇒ AINS à dose efficace ; Activité physique régulière ; Kinésithérapie
 ~ Spondyloarthrite axiale : par quoi commencer ?
 ~ Dos inflammatoire confirmé : quel premier traitement ?
+~ Sacro-iliite douloureuse : quelles mesures thérapeutiques initiales ?
 
 @ edn-197-irm
 = Classe la démarche d’examens devant une rachialgie inflammatoire suspecte. ⇒ CRP, radiographie du bassin, IRM sacro-iliaque si normale, HLA-B27 si doute
@@ -21955,6 +22052,7 @@ x Une radiographie normale exclut la PR ⇄ Une radiographie normale est fréque
 = Spondyloarthrites : maladies apparentées autres que la spondylarthrite ? ⇒ Rhumatisme psoriasique ; Arthrite réactionnelle ; Rhumatisme des MICI
 ~ Quels rhumatismes ressemblent à la spondylarthrite ankylosante ?
 ~ Spondyloarthrites : cite les cousines de la spondylarthrite.
+~ Spondyloarthrites : outre la forme ankylosante, quelles entités ?
 
 @ r61-spa-biotherapie
 = Traitement adapté à la forme axiale ou périphérique ? ⇒ Axiale : anti-TNF, anti-IL-17 ; périphérique : aussi méthotrexate, sulfasalazine, infiltrations
@@ -22008,12 +22106,14 @@ x Une radiographie normale exclut la PR ⇄ Une radiographie normale est fréque
 = Spondyloarthrite : enthésites périphériques typiques ? ⇒ Talalgie achilléenne ; Talalgie plantaire inférieure ; Tubérosité tibiale antérieure
 ~ Enthésites : où a-t-on mal ?
 ~ Insertions tendineuses enflammées : quels sites typiques ?
+~ Enthésopathie inflammatoire des membres inférieurs : où presser pour la trouver ?
 
 @ r61-spa-f3-sac1
 = Spondyloarthrite débutante, radiographie normale : examen de la sacro-iliite ? ⇒ IRM des sacro-iliaques
 ~ Fesse douloureuse la nuit, radio normale : quelle image ?
 ~ Sacro-iliite précoce : quel examen la voit ?
 - Scanner abdominal / Radiographie du crâne
+~ Douleur fessière à bascule à 25 ans, clichés normaux : quel examen ensuite ?
 
 @ r61-spa-g-rx1
 = Syndesmophyte : aspect radiographique ? ⇒ Pont osseux fin et vertical
@@ -22060,6 +22160,7 @@ x Une radiographie normale exclut la PR ⇄ Une radiographie normale est fréque
 = Dactylite (« orteil en saucisse ») : maladies évocatrices ? ⇒ Rhumatisme psoriasique ; Arthrite réactionnelle ; Spondyloarthrite
 ~ Orteil en saucisse : quelles maladies ?
 ~ Dactylite : à quoi penser ?
+~ Orteil globalement gonflé et inflammatoire : quels rhumatismes évoquer ?
 
 @ r61-spa-n2-trt1
 = Spondyloarthrite axiale : ordonnez les étapes thérapeutiques. ⇒ Ordre
@@ -22080,6 +22181,7 @@ x Une radiographie normale exclut la PR ⇄ Une radiographie normale est fréque
 = Maladies du groupe des spondyloarthrites ? ⇒ Spondylarthrite ankylosante ; Rhumatisme psoriasique ; Arthrite réactionnelle ; Rhumatisme des MICI
 ~ Quels rhumatismes appartiennent aux spondyloarthrites ?
 ~ Spondyloarthrites : quelles maladies dans le groupe ?
+~ Terrain HLA-B27 : quels rhumatismes partagent ce groupe ?
 
 @ r61-spa-radio-bassin
 = Signes de sacro-iliite sur la radiographie du bassin ? ⇒ Pseudo-élargissement de l’interligne ; Érosions des berges ; Condensation
@@ -22214,6 +22316,7 @@ x Fumer calme l’inflammation ⇄ L’arrêt du tabac est conseillé
 ~ Doigt en saucisse : quelle structure est enflammée ?
 ~ Dactylite : que montre surtout l’échographie ?
 - Synovite isolée de l’IPD / Œdème lymphatique
+~ Échographie d’un doigt boudiné : quelle anomalie domine ?
 
 @ r61-spa-z2-img1
 = Spondyloarthrite : imagerie, vrai ou faux ? ⇒ Vrai/Faux
@@ -22672,6 +22775,7 @@ x Fumer calme l’inflammation ⇄ L’arrêt du tabac est conseillé
 = Diagnostics à éliminer devant un SDRC du pied ? ⇒ Arthrite septique ; Thrombose veineuse profonde ; Arthrite goutteuse
 ~ Pied gonflé, chaud et douloureux : que faut-il écarter avant de parler de SDRC ?
 ~ Suspicion d’algodystrophie du pied : quels autres diagnostics discuter ?
+~ Cheville inflammatoire après un traumatisme : quels diagnostics exclure avant le SDRC ?
 
 @ r61-sdrc-def
 = Éléments de la définition du SDRC ? ⇒ Douleur disproportionnée à l’événement initial ; Troubles vasomoteurs ; Aucun autre diagnostic plus probable
@@ -22708,6 +22812,7 @@ x Fumer calme l’inflammation ⇄ L’arrêt du tabac est conseillé
 = Facteurs déclenchants d’un SDRC ? ⇒ Fracture du poignet ; Chirurgie du canal carpien ; Hémiplégie après AVC
 ~ Après quoi survient un SDRC ?
 ~ Algodystrophie : quels événements la déclenchent ?
+~ Syndrome douloureux régional complexe : dans quels contextes apparaît-il ?
 
 @ r61-sdrc-formes
 = Associe chaque forme de SDRC à son contexte. ⇒ Épaule-main, hanche de la grossesse, enfant
@@ -23258,6 +23363,7 @@ x Le SDRC n’arrive qu’après une chirurgie ⇄ Le SDRC peut survenir sans ch
 = Douleur articulaire mécanique : caractéristiques ? ⇒ Augmentée par l’effort ; Calmée par le repos ; Maximale en fin de journée
 ~ Mal à l’articulation, type usure : quel rythme ?
 ~ Quels traits signent un horaire mécanique ?
+~ Gonalgie d’arthrose : quel rythme de douleur ?
 
 @ r61-epan-c3-diff1
 = Genou gonflé : diagnostics différentiels d’un épanchement ? ⇒ Kyste poplité rompu ; Bursite ; Dermohypodermite
@@ -23316,6 +23422,7 @@ x Le SDRC n’arrive qu’après une chirurgie ⇄ Le SDRC peut survenir sans ch
 = Quels signes cliniques mettent en évidence un épanchement du genou ? ⇒ Choc rotulien ; Signe du flot ; Comblement des culs-de-sac ; Ponction articulaire confirmant le liquide
 ~ Genou gonflé : comment prouver qu’il y a du liquide ?
 ~ Épanchement du genou : quels signes à l’examen ?
+~ Hydarthrose du genou : comment l’affirmer ?
 
 @ r61-epan-f-hem1
 = Hémarthrose du genou après torsion avec déboîtement latéral de la rotule : lésion ? ⇒ Luxation de la rotule
@@ -24204,6 +24311,7 @@ x La forme vernale touche surtout la femme âgée ⇄ La forme vernale touche su
 ~ Quel DMARD débuter dans une PR récente sans contre-indication ?
 ~ PR confirmée : quel traitement prescrire en premier au long cours ?
 - Tocilizumab / Azathioprine / Colchicine
+~ Quelle molécule est l’ancre du traitement de la polyarthrite rhumatoïde ?
 
 @ r61-spa-dactylite
 = Photographie : orteil entier tuméfié, rouge, en saucisse. Diagnostic sémiologique ? ⇒ Dactylite
@@ -24313,36 +24421,43 @@ x La forme vernale touche surtout la femme âgée ⇄ La forme vernale touche su
 = Atteintes caractéristiques des spondyloarthrites ? ⇒ Sacro-iliite ; Oligoarthrite des membres inférieurs ; Uvéite antérieure aiguë
 ~ Quelles localisations orientent vers une spondyloarthrite ?
 ~ SpA : quels territoires sont typiquement touchés ?
+~ Spondyloarthrite : quelles manifestations, articulaires ou non, sont typiques ?
 
 @ r61-spa-radio-rachis
 = Signes radiographiques rachidiens de spondyloarthrite ? ⇒ Syndesmophytes ; Mise au carré des vertèbres ; Colonne bambou
 ~ Clichés du rachis d’une SpA évoluée : que voit-on ?
 ~ Quelles images vertébrales orientent vers une spondylarthrite ankylosante ?
+~ Spondylarthrite ancienne : quelles lésions sur les clichés du dos ?
 
 @ edn-166-08-v58
 = Quels éléments justifient l’hospitalisation d’un patient grippé ? ⇒ SpO2 à 88 % ; Confusion ; Décompensation d’une BPCO ; Isolement social sans surveillance possible
 ~ Grippe : qui faut-il garder à l’hôpital ?
 ~ Patient grippé aux urgences : quels motifs d’admission ?
+~ Syndrome grippal : quels éléments s’opposent au retour à domicile ?
 
 @ r61-grip-terrain
 = Quels terrains exposent à une grippe compliquée ? ⇒ Âge de 70 ans ; Grossesse ; Diabète ; Obésité avec IMC à 42 ; Insuffisance cardiaque
 ~ Grippe : qui risque une forme grave ?
 ~ Quels patients vacciner en priorité contre la grippe ?
+~ Épidémie de grippe : quelles personnes sont les plus fragiles ?
 
 @ r61-herp-zona
 = Caractéristiques cliniques d’un zona ? ⇒ Douleur précédant l’éruption ; Topographie unilatérale ; Territoire d’un dermatome
 ~ Réactivation du VZV : quels traits cliniques ?
 ~ Comment reconnaître un zona ?
+~ Vésicules du thorax : quels arguments pour un zona ?
 
 @ r61-exan-kawasaki
 = Critères de la maladie de Kawasaki ? ⇒ Fièvre d’au moins 5 jours ; Conjonctivite bilatérale non purulente ; Chéilite ; Œdème des extrémités ; Adénopathie cervicale
 ~ Enfant fébrile et irritable : quels signes évoquent une vascularite coronarienne ?
 ~ Kawasaki : quels éléments cliniques compter ?
+~ Suspicion de Kawasaki à 3 ans : quels signes chercher ?
 
 @ r61-exan-rougeole
 = Caractéristiques de la rougeole ? ⇒ Signe de Köplik ; Conjonctivite et rhinite ; Fièvre élevée
 ~ Éruption morbilliforme : quels signes l’accompagnent si c’est la rougeole ?
 ~ Rougeole : que trouve-t-on à l’examen ?
+~ Enfant non vacciné, éruption descendante : quels signes de rougeole ?
 
 @ r61-vasc-purpura
 = Quelles caractéristiques distinguent un purpura vasculaire d’un purpura thrombopénique ? ⇒ Infiltré à la palpation ; Prédominant aux membres inférieurs ; Polymorphe avec éléments nécrotiques ; Évoluant par poussées
@@ -24354,16 +24469,19 @@ x La forme vernale touche surtout la femme âgée ⇄ La forme vernale touche su
 = Quels signes doivent faire évoquer une vascularite systémique ? ⇒ Purpura vasculaire ; Mononévrite multiple ; Hématurie avec protéinurie ; Hémorragie intra-alvéolaire
 ~ Altération de l’état général : quels signes font penser à une vascularite ?
 ~ Quels tableaux orientent vers une maladie des petits vaisseaux ?
+~ Fièvre au long cours et amaigrissement : quels signes évoquent une angéite ?
 
 @ edn-197-lombalgie
 = Caractéristiques d’une rachialgie inflammatoire ? ⇒ Réveils en fin de nuit ; Raideur matinale prolongée ; Amélioration par l’activité
 ~ Mal de dos à 28 ans : quels traits évoquent une spondylarthrite ?
 ~ Douleur du rachis : qu’est-ce qui la rend inflammatoire ?
+~ Lombalgie chronique du sujet jeune : quels arguments pour une origine inflammatoire ?
 
 @ r61-dia-prev
 = Mesures de prévention des diarrhées infectieuses ? ⇒ Lavage des mains ; Cuisson à cœur des steaks hachés pour l’enfant ; Vaccination rotavirus du nourrisson
 ~ Éviter les gastro-entérites : quelles mesures ?
 ~ Que conseiller à une famille pour prévenir une diarrhée infectieuse ?
+~ Diarrhée en collectivité : comment limiter la contamination ?
 
 @ r61-tbc-mdo
 = Tuberculose et déclaration obligatoire : quels éléments ? ⇒ Tuberculose maladie ; Infection latente de l’enfant de moins de 18 ans ; Issue du traitement
@@ -24374,6 +24492,7 @@ x La forme vernale touche surtout la femme âgée ⇄ La forme vernale touche su
 = Traitement des sujets contacts d’une gale ? ⇒ Traiter les contacts le même jour ; Traiter même sans symptôme ; Inclure le partenaire sexuel
 ~ Gale dans un foyer : que faire pour l’entourage ?
 ~ Sarcopte : qui traiter en plus du malade, et quand ?
+~ Gale confirmée chez un enfant : quelles consignes pour la famille ?
 
 @ r61-ioa-om-enfant
 = Signes d’une ostéomyélite aiguë de l’enfant ? ⇒ Fièvre élevée ; Douleur métaphysaire ; Refus d’appui
@@ -25932,6 +26051,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Éruption vésiculeuse d’âges différents touchant le cuir chevelu : diagnostic ?
 ~ Quelle maladie mêle macules, vésicules et croûtes au même moment ?
 - Syndrome pieds-mains-bouche / Herpès circiné / Prurigo strophulus
+~ Enfant couvert de lésions prurigineuses à plusieurs stades : quelle maladie ?
 
 @ r61-exan-subit
 = Nourrisson, fièvre de 3 jours puis éruption à la défervescence : diagnostic ? ⇒ Exanthème subit
@@ -26952,11 +27072,13 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Portes d’entrée à rechercher devant une dermohypodermite de jambe ? ⇒ Intertrigo interorteils ; Ulcère de jambe ; Plaie
 ~ Érysipèle de jambe : par où le germe est-il entré ?
 ~ Grosse jambe rouge aiguë : quelles brèches cutanées chercher ?
+~ Érysipèle du membre inférieur : quelles lésions cutanées inspecter ?
 
 @ r61-zoo-toxo-recherche
 = Dans quelles circonstances faut-il rechercher une toxoplasmose ? ⇒ Début de grossesse ; Découverte d’une infection par le VIH ; Choriorétinite ; Adénopathies cervicales fébriles
 ~ Quand demander une sérologie de toxoplasmose ?
 ~ Quels contextes justifient de chercher une toxoplasmose ?
+~ Toxoplasmose : dans quels contextes la dépister ?
 
 @ r61-palu-b3-pas1
 = Conseils avant un voyage en zone d’endémie : sources fiables ? ⇒ Centres de vaccinations internationales ; Institut Pasteur ; Recommandations annuelles du HCSP
@@ -26968,6 +27090,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Mononucléose infectieuse : caractéristiques ? ⇒ Angine ; Splénomégalie ; Syndrome mononucléosique
 ~ MNI : quels signes et quelle biologie ?
 ~ Adolescent épuisé avec angine : quels éléments évoquent la mononucléose ?
+~ Primo-infection à EBV : quel tableau clinique et hématologique ?
 
 @ r61-tbc-examens
 = Examens devant une suspicion de tuberculose pulmonaire ? ⇒ Trois prélèvements respiratoires ; Culture avec antibiogramme ; Sérologie VIH
@@ -26978,11 +27101,13 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Arthrite aiguë : signes cliniques ? ⇒ Réveils nocturnes ; Dérouillage matinal prolongé ; Épanchement articulaire
 ~ Articulation enflammée : quels signes cliniques ?
 ~ Comment reconnaître une arthrite à l’interrogatoire et à l’examen ?
+~ Douleur articulaire inflammatoire : quels éléments la caractérisent ?
 
 @ r61-fpro-categories
 = Trois grandes catégories de causes de fièvre prolongée ? ⇒ Infections ; Cancers et hémopathies ; Maladies inflammatoires
 ~ Fièvre qui dure : dans quelles familles de causes chercher ?
 ~ Fièvre prolongée : quels grands groupes d’étiologies ?
+~ Fièvre de plus de 3 semaines : quel trio de causes ?
 
 @ r61-fpro-infections
 = Infections classiques de fièvre prolongée ? ⇒ Tuberculose ; Endocardite infectieuse ; Abcès profond ; Primo-infection VIH
@@ -26994,16 +27119,19 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Quels diagnostics différentiels d’un épanchement articulaire ? ⇒ Bursite prérotulienne ; Ténosynovite ; Dermohypodermite
 ~ Genou gonflé : que faut-il distinguer d’un vrai épanchement ?
 ~ Quelles atteintes des parties molles imitent un épanchement articulaire ?
+~ Tuméfaction du genou sans liquide articulaire : quels diagnostics ?
 
 @ tuberculose-pulmonaire
 = Signes de tuberculose pulmonaire maladie ? ⇒ Toux de plus de trois semaines ; Sueurs nocturnes ; Amaigrissement
 ~ Tuberculose du poumon : quels symptômes ?
 ~ Quels signes traînants évoquent une tuberculose pulmonaire ?
+~ Patient né en pays d’endémie : quels signes de tuberculose pulmonaire ?
 
 @ r61-dia-urg
 = Signes de gravité d’une diarrhée aiguë ? ⇒ Perte de poids de 10 % ; Hypotension ; Oligurie ; Immunodépression
 ~ Diarrhée aiguë : quand s’inquiéter ?
 ~ Quels éléments font hospitaliser une diarrhée aiguë ?
+~ Gastro-entérite de l’adulte : quels éléments sont préoccupants ?
 
 @ r61-allg-pai
 = Indications d’une adrénaline auto-injectable dans l’allergie alimentaire ? ⇒ Antécédent d’anaphylaxie alimentaire ; Allergie alimentaire avec asthme non contrôlé ; Adolescent allergique
