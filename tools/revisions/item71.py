@@ -1689,3 +1689,17 @@ C(Carte("v71-071-12", "071-03", "sante-publique", "Dix ans plus tard", "unique",
     "Proportion",
     "Une prise en charge précoce améliore ce chiffre.",
     ("HAS · Anorexie mentale : prise en charge (2010)", "https://www.has-sante.fr"), saisie=unique("+≈ 50 à 60 %", "≈ 5 à 10 %", "≈ 20 à 25 %", "≈ 90 à 95 %")))
+C(Carte("v71-071-13", "071-29", "complications", "Le corps à long terme", "unique", 1,
+    "Hyperphagie sans purge : que surveiller sur le plan physique ?",
+    ["Obésité et ses complications"],
+    ["Diabète, HTA, apnées", "Pas de vomissements"],
+    "Surveillance",
+    "Un diabète de type 2 est à dépister.",
+    ("APA · DSM-5-TR", "https://www.psychiatry.org/psychiatrists/practice/dsm"), saisie=unique("+Obésité et ses complications", "Hypokaliémie et ses arythmies", "Érosions dentaires", "Aménorrhée")))
+C(Carte("v71-071-14", "071-29", "maladies", "Sans compensation", "unique", 1,
+    "Accès alimentaires hebdomadaires, honte, aucune purge : quel trouble ?",
+    ["Hyperphagie boulimique"],
+    ["Perte de contrôle", "Surpoids fréquent"],
+    "Trouble",
+    "C’est le trouble alimentaire le plus fréquent.",
+    ("APA · DSM-5-TR", "https://www.psychiatry.org/psychiatrists/practice/dsm"), saisie=unique("+Hyperphagie boulimique", "Anorexie de type purgatif", "Boulimie nerveuse", "Mérycisme")))

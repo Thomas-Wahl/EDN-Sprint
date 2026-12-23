@@ -693,3 +693,31 @@ C(Carte("v71-043-11", "043-07", "prises-en-charge", "Une découverte sans consé
     "Conduite",
     "Aucun traitement n’est justifié sans symptôme.",
     ("CNGOF · Ménométrorragies, recommandations 2008 ; prise en charge des myomes 2011, actualisation 2022", "https://www.cngof.fr"), saisie=unique("+Surveillance simple", "Hystérectomie", "Embolisation", "Analogue de la GnRH")))
+C(Carte("v71-043-12", "043-04", "biologie", "Des règles depuis toujours abondantes", "unique", 2,
+    "Règles hémorragiques dès la ménarche : quel bilan demander avec la NFS ?",
+    ["Bilan d’hémostase"],
+    ["TCA, TP, facteur VIII", "Antécédents familiaux"],
+    "Bilan",
+    "Il comprend le dosage du facteur VIII.",
+    ("CNGOF · Ménométrorragies, recommandations 2008 ; prise en charge des myomes 2011, actualisation 2022", "https://www.cngof.fr"), saisie=unique("+Bilan d’hémostase", "Bilan thyroïdien complet", "Bilan lipidique", "Bilan hépatique")))
+C(Carte("v71-043-13", "043-04", "maladies", "Une affaire de famille", "unique", 1,
+    "Règles abondantes, ecchymoses faciles, mère atteinte : quelle maladie de l’hémostase ?",
+    ["Maladie de Willebrand"],
+    ["Transmission dominante", "Desmopressine"],
+    "Maladie",
+    "La desmopressine est souvent efficace.",
+    ("CNGOF · Ménométrorragies, recommandations 2008 ; prise en charge des myomes 2011, actualisation 2022", "https://www.cngof.fr"), saisie=unique("+Maladie de Willebrand", "Déficit en protéine C", "Hémophilie A", "Maladie de Rendu-Osler")))
+C(Carte("v71-043-14", "043-04", "biologie", "Les réserves d’abord", "unique", 1,
+    "Règles abondantes : quel dosage s’effondre avant l’hémoglobine ?",
+    ["Ferritine"],
+    ["Reflet des stocks", "Faussée par l’inflammation"],
+    "Dosage",
+    "L’inflammation l’élève faussement.",
+    ("CNGOF · Ménométrorragies, recommandations 2008 ; prise en charge des myomes 2011, actualisation 2022", "https://www.cngof.fr"), saisie=unique("+Ferritine", "Vitamine B12", "Haptoglobine", "Transferrine")))
+C(Carte("v71-043-15", "043-04", "biologie", "Avant que la NFS ne bouge", "unique", 2,
+    "Ferritine basse, NFS normale chez une femme réglée : quelle situation ?",
+    ["Carence sans anémie"],
+    ["Fatigue", "Fer oral utile"],
+    "Situation",
+    "Un traitement par fer améliore la fatigue.",
+    ("CNGOF · Ménométrorragies, recommandations 2008 ; prise en charge des myomes 2011, actualisation 2022", "https://www.cngof.fr"), saisie=unique("+Carence sans anémie", "Thalassémie mineure", "Surcharge martiale", "Inflammation chronique")))

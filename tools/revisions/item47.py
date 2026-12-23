@@ -1589,3 +1589,10 @@ C(Carte("v71-047-13", "047-03", "signes", "Un dos asymétrique", "unique", 1,
     "Signe",
     "Une attitude scoliotique n’en donne pas.",
     ("HAS · Suivi médical de l’enfant et de l’adolescent", "https://www.has-sante.fr"), saisie=unique("+Gibbosité", "Lordose effacée", "Cyphose souple", "Pli fessier double")))
+C(Carte("v71-047-14", "047-07", "prises-en-charge", "Un regard qui n’accroche pas", "unique", 1,
+    "Yeux errants ou nystagmus à 3 mois : quelle orientation ?",
+    ["Avis ophtalmologique rapide"],
+    ["Cataracte, rétinoblastome à écarter", "Cécité possible"],
+    "Orientation",
+    "Une cataracte congénitale se traite tôt.",
+    ("Société française d’ophtalmologie · Dépistage des troubles visuels de l’enfant", "https://www.sfo-online.fr"), saisie=unique("+Avis ophtalmologique rapide", "Réévaluation à l’entrée en maternelle", "Bilan auditif", "Collyre antiseptique")))

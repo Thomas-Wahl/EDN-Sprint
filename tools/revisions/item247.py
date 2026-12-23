@@ -2609,3 +2609,24 @@ C(Carte("v71-247-47", "247-24", "biologie", "Fourmis et gros globules", "unique"
     "Dosage",
     "Dix ans de traitement, forte dose : le risque augmente.",
     ("HAS · Parcours de soins du diabète de type 2 (2025)", "https://www.has-sante.fr/upload/docs/application/pdf/2025-07/parcours_de_soins_du_patient_adulte_vivant_avec_un_diabete_de_type_2_-_guide_2025-07-15_16-42-8_797.pdf"), saisie=unique("+Vitamine B12", "Vitamine C", "Vitamine D", "Acide urique")))
+C(Carte("v71-247-48", "247-27", "prises-en-charge", "Avant le laser", "unique", 1,
+    "Rétinopathie diabétique minime : sur quoi agir sans laser ni injection ?",
+    ["Équilibre glycémique et tensionnel"],
+    ["HbA1c", "Pression artérielle"],
+    "Mesure",
+    "Elle ralentit l’évolution à tous les stades.",
+    ("SFD · Référentiel et prises de position", "https://www.sfdiabete.org"), saisie=unique("+Équilibre glycémique et tensionnel", "Vitamines antioxydantes et lutéine", "Verres teintés", "Repos visuel")))
+C(Carte("v71-247-49", "247-27", "seuils", "Un rendez-vous régulier", "unique", 1,
+    "DT2 équilibré sans lésion rétinienne : quand refaire les rétinographies ?",
+    ["Tous les 1 à 2 ans"],
+    ["HbA1c et PA à l’objectif", "Sans insuline"],
+    "Rythme",
+    "Le rythme devient annuel sous insuline.",
+    ("SFD · Référentiel et prises de position", "https://www.sfdiabete.org"), saisie=unique("+Tous les 1 à 2 ans", "Tous les 5 à 10 ans", "Tous les mois", "Dès la première gêne")))
+C(Carte("v71-247-50", "247-27", "complications", "Trop vite, trop bien", "unique", 2,
+    "Pompe à insuline et HbA1c qui chute de moitié : que surveiller au fond d’œil ?",
+    ["Aggravation de la rétinopathie"],
+    ["Fond d’œil avant intensification", "Transitoire en général"],
+    "Risque",
+    "Un fond d’œil s’impose avant d’intensifier.",
+    ("SFD · Référentiel et prises de position", "https://www.sfdiabete.org"), saisie=unique("+Aggravation de la rétinopathie", "Décollement du corps vitré", "Cataracte brunescente", "Fermeture de l’angle")))

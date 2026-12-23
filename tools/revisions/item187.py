@@ -1606,3 +1606,38 @@ C(Carte("v71-187-27", "187-14", "etiologies", "L’allergène flotte dans l’ai
     "Mode",
     "Les conservateurs des peintures à l’eau sont souvent en cause.",
     ("CEDEF · Référentiel de dermatologie", "https://www.sfdermato.org/page-54-referentiel-de-dermatologie"), saisie=unique("+Aéroporté", "Manuporté par les ongles", "Systémique", "Photoallergique")))
+C(Carte("v71-187-28", "187-03", "signes", "Profond et pâle", "unique", 1,
+    "Gonflement blanc et tendu d’une lèvre, sans démangeaison : quelle lésion ?",
+    ["Angio-œdème"],
+    ["Hypoderme", "Moins de 72 heures"],
+    "Lésion",
+    "Il siège dans l’hypoderme.",
+    ("Recommandation internationale · Urticaire (2026)", "https://pubmed.ncbi.nlm.nih.gov/41649409/"), saisie=unique("+Angio-œdème", "Urticaire superficielle", "Érysipèle", "Chéilite")))
+C(Carte("v71-187-29", "187-03", "complications", "La voix d’abord", "unique", 1,
+    "Voix modifiée et langue gonflée : quelle région l’œdème menace-t-il ?",
+    ["Larynx"],
+    ["Asphyxie", "Adrénaline IM"],
+    "Région",
+    "L’obstruction y est asphyxiante.",
+    ("Recommandation internationale · Urticaire (2026)", "https://pubmed.ncbi.nlm.nih.gov/41649409/"), saisie=unique("+Larynx", "Trachée distale", "Œsophage", "Sinus")))
+C(Carte("v71-187-30", "187-03", "biologie", "Même entre les crises", "unique", 2,
+    "Déficit en C1-inhibiteur : comment est la fraction C4 ?",
+    ["Basse"],
+    ["Œdèmes sans urticaire", "Antihistaminique inefficace"],
+    "Résultat",
+    "Elle l’est aussi en dehors des accès.",
+    ("Recommandation internationale · Urticaire (2026)", "https://pubmed.ncbi.nlm.nih.gov/41649409/"), saisie=unique("+Basse", "Élevée", "Normale entre les accès", "Doublée")))
+C(Carte("v71-187-31", "187-03", "signes", "Écrire sur la peau", "unique", 1,
+    "Trait de stylo qui gonfle sur le dos : quel phénomène ?",
+    ["Dermographisme"],
+    ["Urticaire inductible", "Dix minutes"],
+    "Phénomène",
+    "Il disparaît en moins d’une heure.",
+    ("Recommandation internationale · Urticaire (2026)", "https://pubmed.ncbi.nlm.nih.gov/41649409/"), saisie=unique("+Dermographisme", "Phénomène de Koebner", "Signe de Nikolsky", "Purpura mécanique")))
+C(Carte("v71-187-32", "187-03", "maladies", "Une trace qui reste", "unique", 3,
+    "Plaques gonflées douloureuses laissant une pigmentation : quel diagnostic la biopsie confirme-t-elle ?",
+    ["Vascularite urticarienne"],
+    ["Complément à doser", "Lupus associé"],
+    "Diagnostic",
+    "Un lupus est à rechercher.",
+    ("Recommandation internationale · Urticaire (2026)", "https://pubmed.ncbi.nlm.nih.gov/41649409/"), saisie=unique("+Vascularite urticarienne", "Érythème noueux", "Dermatite atopique", "Érythème polymorphe")))

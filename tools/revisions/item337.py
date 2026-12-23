@@ -2692,3 +2692,10 @@ C(Carte("v71-337-82", "337-21", "seuils", "Un verre noir", "unique", 2,
     "Quantité",
     "Chez l’enfant, on compte 1 g/kg.",
     ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+50 g", "1 g", "5 g", "500 g")))
+C(Carte("v71-337-83", "337-08", "imagerie", "Regarder le tracé", "unique", 2,
+    "Flécaïnide ou tricyclique en surdose : quelle anomalie du tracé surveiller ?",
+    ["Élargissement des QRS"],
+    ["Canaux sodiques bloqués", "Sels de sodium molaires"],
+    "Anomalie",
+    "Les sels de sodium molaires la corrigent.",
+    ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+Élargissement des QRS", "Raccourcissement de l’espace PR", "Ondes U isolées", "Sus-décalage diffus")))

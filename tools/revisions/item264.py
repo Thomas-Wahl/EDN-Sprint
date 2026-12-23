@@ -1418,3 +1418,17 @@ C(Carte("v71-264-29", "264-15", "prises-en-charge", "Une petite hausse attendue"
     "Conduite",
     "Au-delà de 30 %, on cherche une sténose artérielle.",
     ("KDIGO 2024 · Évaluation et prise en charge de la maladie rénale chronique", "https://doi.org/10.1016/j.kint.2023.10.018"), saisie=unique("+Poursuivre", "Arrêter définitivement", "Ajouter un AINS", "Réduire l’eau")))
+C(Carte("v71-264-30", "264-01", "imagerie", "Une mesure de face", "unique", 1,
+    "Créatinine élevée sans antériorité : quelle longueur rénale signe la chronicité ?",
+    ["Moins de 10 cm"],
+    ["Cortex aminci", "Diabète et amylose exceptés"],
+    "Mesure",
+    "Le diabète et l’amylose font exception.",
+    ("KDIGO 2024 · Évaluation et prise en charge de la maladie rénale chronique", "https://doi.org/10.1016/j.kint.2023.10.018"), saisie=unique("+Moins de 10 cm", "Moins de 14 cm", "Moins de 4 cm", "Plus de 12 cm")))
+C(Carte("v71-264-31", "264-01", "biologie", "Un manque d’EPO", "unique", 1,
+    "Rein malade depuis des années : quelle anomalie de la NFS y conduit ?",
+    ["Anémie normocytaire"],
+    ["Arégénérative", "Déficit en EPO"],
+    "Anomalie",
+    "Le déficit en EPO l’explique.",
+    ("KDIGO 2024 · Évaluation et prise en charge de la maladie rénale chronique", "https://doi.org/10.1016/j.kint.2023.10.018"), saisie=unique("+Anémie normocytaire", "Thrombopénie périphérique isolée", "Polyglobulie", "Hyperéosinophilie")))

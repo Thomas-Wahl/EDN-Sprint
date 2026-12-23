@@ -1037,3 +1037,31 @@ C(Carte("v71-159-15", "159-17", "sante-publique", "Après la maternité", "uniqu
     "Âge",
     "On attend le résultat du dépistage du déficit immunitaire sévère.",
     ("Ministère de la Santé · Calendrier des vaccinations, BCG", "https://sante.gouv.fr/prevention-en-sante/preserver-sa-sante/vaccination/calendrier-vaccinal"), saisie=unique("+1 mois", "2 ans", "6 mois", "12 mois")))
+C(Carte("v71-159-16", "159-06", "imagerie", "Un duo sur le cliché", "unique", 2,
+    "Complexe de Ghon : quels deux éléments voit-on à la radiographie ?",
+    ["Nodule et adénopathie hilaire homolatérale"],
+    ["Foyer d’inoculation", "Calcifications tardives"],
+    "Éléments",
+    "Tous deux peuvent se calcifier avec le temps.",
+    ("CMIT · ECN.Pilly, Maladies infectieuses et tropicales, item 159", "https://www.infectiologie.com"), saisie=unique("+Nodule et adénopathie hilaire homolatérale", "Caverne et épanchement pleural bilatéral", "Miliaire et ostéolyse", "Bulle et fracture")))
+C(Carte("v71-159-17", "159-06", "signes", "Rien à signaler", "unique", 1,
+    "Premier contact avec le bacille de Koch : dans quel état est l’immense majorité ?",
+    ["Asymptomatique"],
+    ["Environ 9 sujets sur 10", "Seul l’IGRA change"],
+    "État",
+    "Seul le test immunologique devient positif.",
+    ("CMIT · ECN.Pilly, Maladies infectieuses et tropicales, item 159", "https://www.infectiologie.com"), saisie=unique("+Asymptomatique", "Fébrile et amaigrie", "Dyspnéique", "Tousseuse chronique")))
+C(Carte("v71-159-18", "159-06", "seuils", "Le temps de réagir", "unique", 2,
+    "Contage récent, IGRA négatif : quel intervalle laisse-t-on à l’immunité pour réagir ?",
+    ["4 à 12 semaines"],
+    ["Test à refaire", "Phase antéallergique"],
+    "Intervalle",
+    "Le test est donc refait au terme de ce temps.",
+    ("CMIT · ECN.Pilly, Maladies infectieuses et tropicales, item 159", "https://www.infectiologie.com"), saisie=unique("+4 à 12 semaines", "4 à 12 jours", "24 à 48 heures", "4 à 12 mois")))
+C(Carte("v71-159-19", "159-06", "sante-publique", "Un risque pour la classe ?", "unique", 2,
+    "Primo-infection ganglionnaire à 4 ans : quelle transmission craindre à l’école ?",
+    ["Quasi nulle"],
+    ["Lésions fermées", "Peu de bacilles"],
+    "Transmission",
+    "Les lésions sont fermées et pauvres en bacilles.",
+    ("CMIT · ECN.Pilly, Maladies infectieuses et tropicales, item 159", "https://www.infectiologie.com"), saisie=unique("+Quasi nulle", "Majeure pendant trois semaines", "Modérée", "Égale à celle de l’adulte")))

@@ -2926,3 +2926,10 @@ C(Carte("v71-066-59", "066-16", "medicaments", "Quand le soleil manque", "unique
     "Traitement",
     "On s’expose trente minutes le matin.",
     ("HAS · Épisode dépressif caractérisé de l’adulte", "https://www.has-sante.fr/jcms/c_1739917/fr/depression-de-l-adulte-reperage-et-prise-en-charge-initiale"), saisie=unique("+Luminothérapie", "Acupuncture", "Musicothérapie", "Cryothérapie")))
+C(Carte("v71-066-60", "066-73", "maladies", "Seul par goût", "unique", 1,
+    "Vivre isolé sans en souffrir ni idées bizarres : quelle personnalité ?",
+    ["Schizoïde"],
+    ["Froideur affective", "Peu de plaisir"],
+    "Personnalité",
+    "L’évitant, lui, souffre de son isolement.",
+    ("AESP · Référentiel de psychiatrie et addictologie (4e éd.)", "https://www.asso-aesp.fr/wp-content/uploads/2024/04/EDN-Psychiatrie-et-addictologie-4ed-bd.pdf"), saisie=unique("+Schizoïde", "Schizotypique", "Évitante", "Paranoïaque")))

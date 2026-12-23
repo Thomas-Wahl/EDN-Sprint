@@ -2338,3 +2338,31 @@ C(Carte("v71-057-62", "057-28", "sante-publique", "Décrire comme un peintre", "
     "Description",
     "On joint un schéma ou des photographies.",
     ("Code pénal, art. 226-14 · Levée du secret", "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047595466"), saisie=unique("+Siège, taille, couleur, forme", "Auteur, mobile, arme", "Âge exact au jour près", "Gravité morale")))
+C(Carte("v71-057-63", "057-11", "maladies", "Des examens toujours normaux", "unique", 2,
+    "Mère omniprésente, hospitalisations répétées, bilans normaux : quel diagnostic de sévices ?",
+    ["Syndrome de Münchhausen par procuration"],
+    ["Connaissances médicales du parent", "Nomadisme"],
+    "Diagnostic",
+    "Le parent a souvent des connaissances médicales.",
+    ("HAS · Maltraitance chez l’enfant", "https://www.has-sante.fr/jcms/c_1760393/"), saisie=unique("+Syndrome de Münchhausen par procuration", "Syndrome de Silverman", "Dépression maternelle", "Syndrome du bébé secoué")))
+C(Carte("v71-057-64", "057-11", "imagerie", "Du crâne aux pieds", "unique", 1,
+    "Avant deux ans, ecchymoses suspectes : quelle imagerie osseuse est systématique ?",
+    ["Radiographies du squelette entier"],
+    ["Clichés à refaire à J15", "Fond d’œil associé"],
+    "Imagerie",
+    "De nouveaux clichés sont faits deux semaines après.",
+    ("HAS · Maltraitance chez l’enfant", "https://www.has-sante.fr/jcms/c_1760393/"), saisie=unique("+Radiographies du squelette entier", "Radiographie du seul membre douloureux", "Ostéodensitométrie", "Échographie des hanches")))
+C(Carte("v71-057-65", "057-11", "signes", "Loin du parent", "unique", 2,
+    "Que deviennent-ils avant la rechute au retour du parent ?",
+    ["Ils cèdent"],
+    ["Test diagnostique", "Équipe hospitalière"],
+    "Évolution",
+    "La rechute au retour du parent est évocatrice.",
+    ("HAS · Maltraitance chez l’enfant", "https://www.has-sante.fr/jcms/c_1760393/"), saisie=unique("+Ils cèdent", "Ils persistent plusieurs mois", "Ils s’aggravent", "Ils se déplacent")))
+C(Carte("v71-057-66", "057-11", "imagerie", "Plusieurs dates", "unique", 2,
+    "Cals d’âges variés et arrachements métaphysaires : quel éponyme ?",
+    ["Syndrome de Silverman"],
+    ["Nourrisson", "Ostéogenèse imparfaite à écarter"],
+    "Éponyme",
+    "L’ostéogenèse imparfaite est à écarter.",
+    ("HAS · Maltraitance chez l’enfant", "https://www.has-sante.fr/jcms/c_1760393/"), saisie=unique("+Syndrome de Silverman", "Syndrome de Münchhausen", "Maladie de Lobstein", "Maladie de Scheuermann")))

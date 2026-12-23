@@ -752,3 +752,24 @@ C(Carte("v71-280-27", "280-02", "etiologies", "Amylase dans le liquide", "unique
     "Cause",
     "Une prothèse canalaire peut la tarir.",
     ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 280, ascite", "https://www.snfge.org"), saisie=unique("+Fistule pancréatique", "Rupture de varice", "Thrombose porte isolée", "Infection spontanée du liquide")))
+C(Carte("v71-280-28", "280-04", "biologie", "Ne pas attendre le laboratoire", "unique", 2,
+    "Quel contenant double presque le rendement de la culture ?",
+    ["Flacons d’hémoculture au lit"],
+    ["Rendement doublé", "Aérobie et anaérobie"],
+    "Contenant",
+    "Le rendement de la culture double presque.",
+    ("EASL Clinical Practice Guidelines for the management of patients with decompensated cirrhosis. J Hepatol 2018;69:406-60", "https://doi.org/10.1016/j.jhep.2018.03.024"), saisie=unique("+Flacons d’hémoculture au lit", "Pot stérile au réfrigérateur", "Tube citraté", "Écouvillon sec")))
+C(Carte("v71-280-29", "280-04", "maladies", "Des veines bouchées", "unique", 3,
+    "Veines hépatiques thrombosées : quel syndrome ?",
+    ["Syndrome de Budd-Chiari"],
+    ["Syndrome myéloprolifératif", "Lobe caudé gros"],
+    "Syndrome",
+    "La mutation JAK2 est à chercher.",
+    ("EASL Clinical Practice Guidelines for the management of patients with decompensated cirrhosis. J Hepatol 2018;69:406-60", "https://doi.org/10.1016/j.jhep.2018.03.024"), saisie=unique("+Syndrome de Budd-Chiari", "Syndrome de Cruveilhier-Baumgarten", "Syndrome hépatorénal", "Syndrome de Zieve")))
+C(Carte("v71-280-30", "280-04", "seuils", "Compter les neutrophiles", "unique", 1,
+    "Cirrhose : à combien de neutrophiles dans l’ascite débuter le céfotaxime ?",
+    ["> 250/mm³"],
+    ["Sans attendre la culture", "Albumine associée"],
+    "Seuil",
+    "On n’attend pas le résultat de la culture.",
+    ("EASL Clinical Practice Guidelines for the management of patients with decompensated cirrhosis. J Hepatol 2018;69:406-60", "https://doi.org/10.1016/j.jhep.2018.03.024"), saisie=unique("+> 250/mm³", "> 25/mm³", "> 100/mm³", "> 1 000/mm³")))

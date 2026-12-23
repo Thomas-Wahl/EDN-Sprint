@@ -835,3 +835,10 @@ C(Carte("v71-078-17", "078-14", "sante-publique", "Première ordonnance encadré
     "Prescripteur",
     "Le relais en ville est possible après stabilisation.",
     ("HAS · Stratégies thérapeutiques pour les personnes dépendantes des opiacés : place des traitements de substitution (2004)", "https://www.has-sante.fr"), saisie=unique("+Médecin de CSAPA ou hospitalier", "Généraliste installé", "Pharmacien", "Infirmier libéral")))
+C(Carte("v71-078-18", "078-12", "medicaments", "Un spasme de plus", "unique", 2,
+    "Douleur thoracique après cocaïne : quels médicaments aggraveraient le spasme coronaire ?",
+    ["Bêtabloquants"],
+    ["Effet alpha non opposé", "HTA paradoxale"],
+    "Classe",
+    "L’effet alpha de la drogue n’est plus opposé.",
+    ("Collège universitaire national des enseignants d’addictologie (CUNEA) · Référentiel d’addictologie, item 78", "https://www.cunea.fr"), saisie=unique("+Bêtabloquants", "Inhibiteurs calciques", "Dérivés nitrés", "Benzodiazépines")))

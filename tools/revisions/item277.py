@@ -1144,3 +1144,10 @@ C(Carte("v71-277-07", "277-07", "maladies", "En barre, vers le dos", "unique", 1
     "Maladie",
     "Calcul et alcool en sont les deux grandes causes.",
     ("Collégiale des universitaires en hépato-gastro-entérologie (CDU-HGE) · Référentiel, item 277", "https://www.snfge.org"), saisie=unique("+Pancréatite aiguë", "Colique hépatique simple", "Infarctus inférieur", "Ulcère duodénal")))
+C(Carte("v71-277-08", "277-17", "imagerie", "Un chiffre à lire", "unique", 2,
+    "Cholédoque à 12 mm à l’échographie : comment nommer cette anomalie ?",
+    ["Dilatation de la voie biliaire principale"],
+    ["Plus de 7 mm", "Obstacle en aval"],
+    "Anomalie",
+    "Au-delà de 7 mm, un obstacle est à chercher.",
+    ("Collégiale des universitaires en hépato-gastro-entérologie (CDU-HGE) · Référentiel, item 277", "https://www.snfge.org"), saisie=unique("+Dilatation de la voie biliaire principale", "Épaississement de la paroi vésiculaire simple", "Kyste du foie", "Calibre normal")))

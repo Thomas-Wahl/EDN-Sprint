@@ -1126,3 +1126,24 @@ C(Carte("v71-050-24", "050-06", "medicaments", "Frissons et bourse rouge", "uniq
     "Antibiotique",
     "Un aminoside s’y ajoute en cas de sepsis.",
     ("SPILF · Infections sexuellement transmissibles et orchi-épididymites", "https://www.infectiologie.com"), saisie=unique("+C3G parentérale", "Cotrimoxazole oral", "Doxycycline", "Pénicilline V")))
+C(Carte("v71-050-25", "050-15", "seuils", "La montre en main", "unique", 1,
+    "Testicule tordu : au-delà de quel délai ses chances s’effondrent-elles ?",
+    ["6 heures"],
+    ["Exploration sans imagerie", "Heure de début à noter"],
+    "Délai",
+    "L’heure du début se note dès l’accueil.",
+    ("Collège français des urologues · Référentiel d’urologie, item 50", "https://www.urofrance.org"), saisie=unique("+6 heures", "24 heures", "48 heures", "12 jours")))
+C(Carte("v71-050-26", "050-15", "prises-en-charge", "Rien à détordre", "unique", 2,
+    "Point bleuté du pôle supérieur, doppler normal : quel type de traitement ?",
+    ["Symptomatique"],
+    ["Repos et AINS", "Hydatide de Morgagni"],
+    "Traitement",
+    "Le repos et un AINS suffisent quelques jours.",
+    ("Collège français des urologues · Référentiel d’urologie, item 50", "https://www.urofrance.org"), saisie=unique("+Symptomatique", "Chirurgical en urgence", "Antibiotique", "Hormonal")))
+C(Carte("v71-050-27", "050-15", "mecanismes", "Une fixation trop haute", "unique", 2,
+    "Vaginale insérée trop haut : quelle anomalie prédispose à la torsion ?",
+    ["Testicule en battant de cloche"],
+    ["Souvent des deux côtés", "Fixation controlatérale"],
+    "Anomalie",
+    "Elle justifie de fixer aussi l’autre côté.",
+    ("Collège français des urologues · Référentiel d’urologie, item 50", "https://www.urofrance.org"), saisie=unique("+Testicule en battant de cloche", "Varicocèle gauche ancienne", "Canal péritonéovaginal", "Ectopie crurale")))

@@ -1146,3 +1146,31 @@ C(Carte("v71-157-30", "157-01", "complications", "Une levure dans l’œil", "un
     "Motif",
     "Elle peut rester muette et prolonge le traitement.",
     ("CMIT · Pilly étudiant, bactériémies et fongémies", "https://www.infectiologie.com/fr/pilly-etudiant.html"), saisie=unique("+Dépister une choriorétinite", "Mesurer la réfraction", "Chercher un glaucome", "Prescrire des larmes")))
+C(Carte("v71-157-31", "157-09", "seuils", "Remplir les flacons", "unique", 2,
+    "Suspicion de bactériémie de l’adulte : combien de sang ensemencer au total ?",
+    ["40 à 60 mL"],
+    ["Quatre à six flacons", "Aérobies et anaérobies"],
+    "Quantité",
+    "Cela remplit quatre à six flacons.",
+    ("CMIT · Pilly étudiant, bactériémies et fongémies", "https://www.infectiologie.com/fr/pilly-etudiant.html"), saisie=unique("+40 à 60 mL", "5 à 10 mL", "10 à 15 mL", "150 à 200 mL")))
+C(Carte("v71-157-32", "157-09", "biologie", "Un germe de la peau", "unique", 2,
+    "S. epidermidis dans un seul flacon : que faut-il pour y croire ?",
+    ["Au moins deux hémocultures positives"],
+    ["Contamination fréquente", "Même antibiogramme"],
+    "Condition",
+    "Les souches doivent avoir le même antibiogramme.",
+    ("CMIT · Pilly étudiant, bactériémies et fongémies", "https://www.infectiologie.com/fr/pilly-etudiant.html"), saisie=unique("+Au moins deux hémocultures positives", "Une CRP supérieure à 100 mg/L", "Une fièvre à 40 °C", "Un germe multisensible")))
+C(Carte("v71-157-33", "157-09", "biologie", "Un flacon à moitié vide", "unique", 1,
+    "Hémocultures mal remplies : quel facteur clé de positivité est négligé ?",
+    ["Volume de sang prélevé"],
+    ["Chaque millilitre compte", "Dix par flacon"],
+    "Facteur",
+    "Chaque millilitre ajouté augmente la sensibilité.",
+    ("CMIT · Pilly étudiant, bactériémies et fongémies", "https://www.infectiologie.com/fr/pilly-etudiant.html"), saisie=unique("+Volume de sang prélevé", "Moment du pic fébrile", "Température du flacon", "Côté de la ponction")))
+C(Carte("v71-157-34", "157-09", "biologie", "Prendre son temps", "unique", 3,
+    "Endocardite subaiguë : comment organiser les trois paires de flacons ?",
+    ["Prélèvements espacés"],
+    ["Bactériémie continue à prouver", "Avant antibiotique"],
+    "Organisation",
+    "On prouve ainsi une bactériémie continue.",
+    ("CMIT · Pilly étudiant, bactériémies et fongémies", "https://www.infectiologie.com/fr/pilly-etudiant.html"), saisie=unique("+Prélèvements espacés", "Tout sur le cathéter en place", "Une seule ponction", "Après la première dose")))

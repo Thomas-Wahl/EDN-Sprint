@@ -1354,3 +1354,31 @@ C(Carte("v71-176-34", "176-02", "mecanismes", "Un robinet bloqué ouvert", "uniq
     "Mécanisme",
     "La muqueuse reste intacte et sans inflammation.",
     ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Hausse d’AMP cyclique", "Baisse du GMP", "Entrée massive de calcium", "Blocage de l’ADN")))
+C(Carte("v71-176-35", "176-09", "biologie", "Crampes et ondes U", "unique", 1,
+    "Diarrhée abondante : quel trouble explique crampes et ondes U ?",
+    ["Hypokaliémie"],
+    ["Pertes digestives", "ECG"],
+    "Trouble",
+    "Les diurétiques l’aggravent.",
+    ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Hypokaliémie", "Hypercalcémie", "Hyperkaliémie", "Hypophosphorémie")))
+C(Carte("v71-176-36", "176-09", "biologie", "Du sang trop épais", "unique", 2,
+    "Diarrhée : que traduisent un hématocrite et des protides élevés ?",
+    ["Hémoconcentration"],
+    ["Perte d’eau et de sel", "Pli cutané"],
+    "Phénomène",
+    "Elle disparaît avec le sérum salé.",
+    ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Hémoconcentration", "Hémolyse intravasculaire aiguë", "Dilution", "Inflammation")))
+C(Carte("v71-176-37", "176-09", "germes", "Une toxine à chercher", "unique", 2,
+    "E. coli O157:H7 : quel facteur de virulence chercher par PCR dans les selles ?",
+    ["Shigatoxine"],
+    ["SHU", "Steak haché mal cuit"],
+    "Cible",
+    "Elle lèse l’endothélium des glomérules.",
+    ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Shigatoxine", "Entérotoxine staphylococcique", "Toxine cholérique", "Toxine botulique")))
+C(Carte("v71-176-38", "176-09", "biologie", "Des bicarbonates perdus", "unique", 2,
+    "Selles profuses, chlore élevé, bicarbonates bas : quel trouble ?",
+    ["Acidose à trou anionique normal"],
+    ["Pertes digestives basses", "Potassium bas"],
+    "Trouble",
+    "Le potassium est bas lui aussi.",
+    ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Acidose à trou anionique normal", "Alcalose métabolique hypochlorémique", "Acidose à trou anionique élevé", "Acidose respiratoire")))

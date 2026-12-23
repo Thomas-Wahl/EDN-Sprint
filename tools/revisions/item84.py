@@ -1320,3 +1320,10 @@ C(Carte("v71-084-37", "084-02", "mecanismes", "Un rythme sur vingt-quatre heures
     "Moment",
     "Une mesure normale l’après-midi peut tromper.",
     ("Collège des ophtalmologistes universitaires de France · Référentiel", "https://www.sfo-online.fr"), saisie=unique("+Le matin", "À midi", "À seize heures", "Au coucher")))
+C(Carte("v71-084-38", "084-11", "prises-en-charge", "Une fuite voulue", "unique", 2,
+    "Chirurgie du glaucome chronique : quel écoulement crée la trabéculectomie ?",
+    ["Filtration sous-conjonctivale"],
+    ["Volet scléral", "Bulle visible"],
+    "Écoulement",
+    "Une petite bulle en témoigne sous la paupière.",
+    ("European Glaucoma Society · Terminology and Guidelines (5e éd., 2020)", "https://doi.org/10.1136/bjophthalmol-2021-egsguidelines"), saisie=unique("+Filtration sous-conjonctivale", "Drainage par les voies lacrymales", "Fuite par la pupille", "Résorption vitréenne")))

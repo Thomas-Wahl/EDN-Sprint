@@ -1142,3 +1142,38 @@ C(Carte("v71-099-17", "099-07", "signes", "Monter l’escalier sans crainte", "u
     "Effet",
     "La migraine, elle, s’aggrave à la marche ou aux escaliers.",
     ("IHS · ICHD-3, classification internationale des céphalées (2018)", "https://doi.org/10.1177/0333102417738202"), saisie=unique("+Aucune aggravation", "Douleur devenant pulsatile", "Vomissements en jet", "Douleur doublée en intensité")))
+C(Carte("v71-099-18", "099-14", "seuils", "Laisser agir", "unique", 1,
+    "Métoprolol contre la migraine : quand juger de son effet ?",
+    ["3 mois"],
+    ["Dose efficace atteinte", "Baisse de moitié des crises"],
+    "Délai",
+    "On espère moitié moins de crises.",
+    ("SFEMC · Recommandations migraine de l’adulte (2021)", "https://doi.org/10.1016/j.neurol.2021.07.006"), saisie=unique("+3 mois", "3 jours", "2 semaines", "2 ans")))
+C(Carte("v71-099-19", "099-14", "medicaments", "Une piqûre par mois", "unique", 2,
+    "Migraine : quelle injection mensuelle prévient les crises après deux échecs ?",
+    ["Anticorps anti-CGRP"],
+    ["Prescription par un neurologue", "Érénumab"],
+    "Classe",
+    "L’érénumab en fait partie.",
+    ("SFEMC · Recommandations migraine de l’adulte (2021)", "https://doi.org/10.1016/j.neurol.2021.07.006"), saisie=unique("+Anticorps anti-CGRP", "Anticorps anti-TNF alpha", "Interféron bêta", "Corticoïde retard")))
+C(Carte("v71-099-20", "099-14", "seuils", "Le remède qui entretient", "unique", 2,
+    "Céphalée quotidienne par surconsommation : quel seuil pour les triptans ?",
+    ["Au moins 10 jours par mois"],
+    ["Depuis plus de trois mois", "Sevrage"],
+    "Seuil",
+    "Le sevrage est le traitement.",
+    ("SFEMC · Recommandations migraine de l’adulte (2021)", "https://doi.org/10.1016/j.neurol.2021.07.006"), saisie=unique("+Au moins 10 jours par mois", "Au moins 2 jours par mois", "Au moins 5", "Au moins 25")))
+C(Carte("v71-099-21", "099-14", "medicaments", "Un comprimé sans effet", "unique", 2,
+    "Triptan inefficace à deux heures : une seconde prise est-elle utile ?",
+    ["Pas pour la même crise"],
+    ["Utile si récidive", "Tester trois crises"],
+    "Réponse",
+    "Elle est utile si la douleur revient après succès.",
+    ("SFEMC · Recommandations migraine de l’adulte (2021)", "https://doi.org/10.1016/j.neurol.2021.07.006"), saisie=unique("+Pas pour la même crise", "Oui, à dose double", "Oui, toutes les heures", "Seulement par voie nasale")))
+C(Carte("v71-099-22", "099-14", "medicaments", "Chaque jour, au long cours", "unique", 1,
+    "Propranolol quotidien contre la migraine : dans quelle situation ?",
+    ["Crises fréquentes ou invalidantes"],
+    ["Agenda tenu trois mois", "Qualité de vie"],
+    "Situation",
+    "L’agenda des crises aide à le décider.",
+    ("SFEMC · Recommandations migraine de l’adulte (2021)", "https://doi.org/10.1016/j.neurol.2021.07.006"), saisie=unique("+Crises fréquentes ou invalidantes", "Première crise de la vie", "Aura visuelle isolée", "Céphalée fébrile")))

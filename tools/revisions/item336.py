@@ -808,3 +808,10 @@ C(Carte("v71-336-10", "336-05", "etiologies", "Des pupilles en tête d’épingl
     "Cause",
     "La naloxone lève le coma en quelques minutes.",
     ("Collège des enseignants de neurologie · Référentiel, item 336 Coma non traumatique", "https://www.cen-neurologie.fr"), saisie=unique("+Intoxication aux opiacés", "Intoxication à la cocaïne", "Intoxication aux amphétamines", "Intoxication à l’atropine")))
+C(Carte("v71-336-11", "336-09", "prises-en-charge", "Quelques minutes comptent", "unique", 1,
+    "Purpura fulminans vu au domicile : que faire avant l’arrivée du SMUR ?",
+    ["Antibiothérapie immédiate"],
+    ["Ceftriaxone IV ou IM", "Appel du 15"],
+    "Geste",
+    "Une C3G injectable convient, même en IM.",
+    ("Collège des enseignants de neurologie · Référentiel, item 336 Coma non traumatique", "https://www.cen-neurologie.fr"), saisie=unique("+Antibiothérapie immédiate", "Ponction lombaire au cabinet", "Corticoïde oral", "Surveillance horaire")))

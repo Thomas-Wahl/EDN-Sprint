@@ -405,3 +405,10 @@ C(Carte("v71-282-14", "282-03", "etiologies", "Antalgiques et MICI", "unique", 6
     "Facteur déclenchant",
     "Les AINS peuvent déclencher ou aggraver une poussée : préférer le paracétamol.",
     ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 282 MICI", "https://www.snfge.org"), saisie=unique("+AINS", "Paracétamol", "Morphiniques", "Néfopam")))
+C(Carte("v71-282-15", "282-04", "imagerie", "Une image pour le chirurgien", "unique", 2,
+    "Rectocolite hémorragique grave : quelle image fait appeler le chirurgien ?",
+    ["Colectasie"],
+    ["Transverse de plus de 6 cm", "Risque de perforation"],
+    "Image",
+    "Le côlon transverse dépasse alors 6 cm.",
+    ("ECCO · Consensus guidelines on Crohn’s disease and ulcerative colitis", "https://www.ecco-ibd.eu"), saisie=unique("+Colectasie", "Niveaux hydroaériques du grêle", "Coprostase", "Aérobilie")))

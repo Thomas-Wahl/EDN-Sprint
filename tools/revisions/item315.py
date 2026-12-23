@@ -661,3 +661,17 @@ C(Carte("v71-315-11", "315-04", "mecanismes", "Le corps n’a pas le temps", "un
     "Explication",
     "Une baisse sur des années serait mieux supportée.",
     ("Société française d’hématologie · Référentiel d’hématologie, item 315 Leucémies aiguës", "https://sfh.hematologie.net"), saisie=unique("+Installation rapide", "Hémolyse cachée", "Carence en fer", "Excès de plasma")))
+C(Carte("v71-315-12", "315-05", "complications", "Des vaisseaux encombrés", "unique", 3,
+    "Plus de 100 G/L de blastes : quelle complication atteint poumons et cerveau ?",
+    ["Leucostase"],
+    ["Hydroxyurée en urgence", "Transfusion à éviter"],
+    "Complication",
+    "Transfuser des globules rouges l’aggrave.",
+    ("Société française d’hématologie · Référentiel d’hématologie, item 315 Leucémies aiguës", "https://sfh.hematologie.net"), saisie=unique("+Leucostase", "Syndrome de lyse tumorale", "Thrombose porte", "Hémolyse")))
+C(Carte("v71-315-13", "315-05", "medicaments", "Faire mûrir", "unique", 2,
+    "Fusion PML-RARA : quelle molécule fait mûrir les cellules leucémiques ?",
+    ["Acide tout-trans-rétinoïque"],
+    ["Associé à l’arsenic", "Sans attendre la génétique"],
+    "Molécule",
+    "Un trioxyde d’arsenic lui est associé.",
+    ("Société française d’hématologie · Référentiel d’hématologie, item 315 Leucémies aiguës", "https://sfh.hematologie.net"), saisie=unique("+Acide tout-trans-rétinoïque", "Acide folinique à forte dose", "Imatinib", "Cytarabine")))
