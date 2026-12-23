@@ -433,3 +433,10 @@ C(Carte("v71-077-05", "077-01", "prises-en-charge", "Éviter les convulsions", "
     "Méthode",
     "On réduit d’environ un quart à la fois, ou moins.",
     ("CUNEA · Référentiel d’addictologie, item 77 Addiction aux benzodiazépines et apparentés", "https://www.cunea.fr"), saisie=unique("+Par paliers progressifs", "Par arrêt brutal hospitalier", "Par relais aux neuroleptiques", "Par une cure de sommeil")))
+C(Carte("v71-077-06", "077-04", "complications", "Le cerveau désinhibé", "unique", 1,
+    "Boîte entière d’alprazolam par jour, stoppée net il y a deux jours : que redouter ?",
+    ["Crise convulsive"],
+    ["Demi-vie courte", "Décroissance lente"],
+    "Complication",
+    "Une décroissance lente la prévient.",
+    ("HAS · Arrêt des benzodiazépines et médicaments apparentés : démarche du médecin traitant en ambulatoire (2015)", "https://www.has-sante.fr"), saisie=unique("+Crise convulsive", "Hémorragie digestive", "Coma hypothyroïdien", "Pancréatite")))

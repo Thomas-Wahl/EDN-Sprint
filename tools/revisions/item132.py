@@ -1303,3 +1303,17 @@ C(Carte("v71-132-33", "132-07", "scores", "Des lunettes oubliées", "unique", 1,
     "Handicap",
     "On fait porter les appareils le jour du test.",
     ("HAS · Maladie d’Alzheimer et maladies apparentées : diagnostic et prise en charge (2011)", "https://www.has-sante.fr"), saisie=unique("+Surdité ou mauvaise vue", "Vertige ou acouphène", "Perte d’odorat", "Douleur du genou")))
+C(Carte("v71-132-34", "132-13", "mecanismes", "Un transporteur du cholestérol", "unique", 3,
+    "Forme tardive d’Alzheimer : quel allèle fréquent accroît le risque ?",
+    ["APOE4"],
+    ["Chromosome 19", "Non dosé en routine"],
+    "Allèle",
+    "Son dépistage n’est pas proposé en routine.",
+    ("HAS · Maladie d’Alzheimer et maladies apparentées : diagnostic et prise en charge (2011)", "https://www.has-sante.fr"), saisie=unique("+APOE4", "PSEN1", "HTT", "HLA-B27")))
+C(Carte("v71-132-35", "132-13", "mecanismes", "Là où naissent les souvenirs", "unique", 2,
+    "Protéine tau dans l’Alzheimer débutant : quelle zone du cerveau envahit-elle d’abord ?",
+    ["Région hippocampique"],
+    ["Mémoire épisodique", "Lobe temporal interne"],
+    "Zone",
+    "Sa perte de volume se voit à l’IRM coronale.",
+    ("HAS · Maladie d’Alzheimer et maladies apparentées : diagnostic et prise en charge (2011)", "https://www.has-sante.fr"), saisie=unique("+Région hippocampique", "Cortex occipital", "Tronc cérébral bas", "Cortex moteur")))

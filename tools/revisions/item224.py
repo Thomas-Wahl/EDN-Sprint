@@ -1483,3 +1483,31 @@ C(Carte("v71-224-39", "224-07", "imagerie", "L’artère écrase la veine", "uni
     "Lésion",
     "Il traduit l’artériosclérose, pas l’urgence.",
     ("ESC 2024 · Hypertension artérielle", "https://doi.org/10.1093/eurheartj/ehae178"), saisie=unique("+Signe du croisement", "Néovaisseaux de la papille", "Nodules cotonneux", "Microanévrismes")))
+C(Carte("v71-224-40", "224-06", "biologie", "Trois réactifs en une minute", "unique", 1,
+    "HTA découverte au cabinet : quel test d’urine immédiat pratiquer ?",
+    ["Bandelette urinaire"],
+    ["Sang et protéines", "Avec la créatinine"],
+    "Test",
+    "Il cherche du sang et des protéines.",
+    ("HAS · Prise en charge de l’HTA de l’adulte (2016)", "https://www.has-sante.fr"), saisie=unique("+Bandelette urinaire", "ECBU", "Protéinurie de 24 heures", "Cytologie")))
+C(Carte("v71-224-41", "224-06", "imagerie", "Des QRS trop amples", "unique", 2,
+    "Ventricule gauche épaissi par l’HTA : quel indice ECG le chiffre ?",
+    ["Sokolow > 35 mm"],
+    ["S en V1 et R en V5", "Échocardiographie plus sensible"],
+    "Indice",
+    "Il additionne S en V1 et R en V5.",
+    ("HAS · Prise en charge de l’HTA de l’adulte (2016)", "https://www.has-sante.fr"), saisie=unique("+Sokolow > 35 mm", "PR > 200 ms", "QT > 440 ms", "Axe à + 90°")))
+C(Carte("v71-224-42", "224-06", "biologie", "Bien avant la créatinine", "unique", 1,
+    "Rein d’un hypertendu encore normal à la créatinine : quel marqueur s’élève en premier ?",
+    ["Albuminurie"],
+    ["Rapport à la créatininurie", "Risque vasculaire"],
+    "Marqueur",
+    "Il se rapporte à la créatininurie.",
+    ("HAS · Prise en charge de l’HTA de l’adulte (2016)", "https://www.has-sante.fr"), saisie=unique("+Albuminurie", "Leucocyturie", "Glycosurie", "Hyperkaliémie")))
+C(Carte("v71-224-43", "224-06", "biologie", "Compléter le risque global", "unique", 1,
+    "Hypertendu de 50 ans : quel dosage sanguin ajouter à la glycémie et à la créatinine ?",
+    ["Bilan lipidique complet"],
+    ["LDL calculé", "SCORE2"],
+    "Dosage",
+    "Il sert au calcul du SCORE2.",
+    ("HAS · Prise en charge de l’HTA de l’adulte (2016)", "https://www.has-sante.fr"), saisie=unique("+Bilan lipidique complet", "Bilan hépatique et coagulation", "Dosage de la TSH", "Troponine")))

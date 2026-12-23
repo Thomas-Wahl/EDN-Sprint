@@ -1140,3 +1140,38 @@ C(Carte("v71-222-35", "222-10", "mecanismes", "Le muscle prend le sucre", "uniqu
     "Effet",
     "L’effet dure 24 à 48 heures après la séance.",
     ("ESC 2021 · Prévention des maladies cardiovasculaires", "https://doi.org/10.1093/eurheartj/ehab484"), saisie=unique("+Augmentée", "Abolie", "Inchangée", "Retardée")))
+C(Carte("v71-222-36", "222-07", "seuils", "Autant qu’un facteur classique", "unique", 3,
+    "Souffrance psychosociale et infarctus : quel risque relatif retenir ?",
+    ["1,5 à 2"],
+    ["Dépression, isolement, stress", "Observance altérée"],
+    "Risque relatif",
+    "Une moins bonne observance y contribue.",
+    ("Yusuf S et al. · INTERHEART (Lancet 2004)", "https://doi.org/10.1016/S0140-6736(04)17018-9"), saisie=unique("+1,5 à 2", "0,5 à 0,8", "1 à 1,1", "5 à 6")))
+C(Carte("v71-222-37", "222-07", "sante-publique", "Le chef de projet épuisé", "unique", 2,
+    "Durée de travail et AVC : à partir de quel volume le risque monte-t-il ?",
+    ["Plus de 55 heures par semaine"],
+    ["Données OMS et OIT", "Infarctus aussi"],
+    "Seuil",
+    "L’OMS et l’OIT ont retenu ce seuil.",
+    ("Yusuf S et al. · INTERHEART (Lancet 2004)", "https://doi.org/10.1016/S0140-6736(04)17018-9"), saisie=unique("+Plus de 55 heures par semaine", "Plus de 35 heures par semaine", "Plus de 25 heures par semaine", "Plus de 80 heures par semaine")))
+C(Carte("v71-222-38", "222-07", "complications", "Le moral après le stent", "unique", 1,
+    "Coronarien récent : quel trouble de l’humeur dépister à chaque visite ?",
+    ["Dépression"],
+    ["Mortalité doublée", "PHQ-9"],
+    "Trouble",
+    "La mortalité est alors doublée.",
+    ("Yusuf S et al. · INTERHEART (Lancet 2004)", "https://doi.org/10.1016/S0140-6736(04)17018-9"), saisie=unique("+Dépression", "Hypomanie", "Trouble obsessionnel", "Trouble schizotypique")))
+C(Carte("v71-222-39", "222-07", "seuils", "Des nuits trop courtes", "unique", 2,
+    "Sommeil habituel et infarctus : en dessous de quelle durée le risque s’élève-t-il ?",
+    ["Moins de 6 heures"],
+    ["Courbe en U", "HTA associée"],
+    "Durée",
+    "La courbe du risque a une forme de U.",
+    ("Yusuf S et al. · INTERHEART (Lancet 2004)", "https://doi.org/10.1016/S0140-6736(04)17018-9"), saisie=unique("+Moins de 6 heures", "Moins de 8 heures", "Moins de 9 heures", "Moins de 3 heures")))
+C(Carte("v71-222-40", "222-06", "methodologie", "Ils ont arrêté parce que malades", "unique", 3,
+    "Un verre par jour semble protecteur : quels témoins mal choisis l’expliquent ?",
+    ["Anciens buveurs abstinents"],
+    ["Arrêt pour raison de santé", "Courbe en J"],
+    "Biais",
+    "Ils ont souvent arrêté pour raison de santé.",
+    ("Santé publique France · Repères alcool et activité physique", "https://www.santepubliquefrance.fr"), saisie=unique("+Anciens buveurs abstinents", "Buveurs perdus de vue", "Buveurs occasionnels du week-end", "Mesure de la tension")))

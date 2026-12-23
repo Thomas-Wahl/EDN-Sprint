@@ -1052,3 +1052,17 @@ C(Carte("v71-011-25", "011-05", "complications", "Le jour de la naissance", "uni
     "Complication",
     "Le tissu cicatriciel ne se distend pas.",
     ("HAS · Prise en charge des mutilations sexuelles féminines (2020)", "https://www.has-sante.fr"), saisie=unique("+Déchirure périnéale", "Procidence du cordon ombilical", "Embolie amniotique", "Prématurité")))
+C(Carte("v71-011-26", "011-02", "sante-publique", "Une écrasante majorité", "unique", 2,
+    "Meurtres au sein du couple en France : quelle proportion tue une femme ?",
+    ["Plus de 80 %"],
+    ["Bilan annuel de l’Intérieur", "Séparation fréquente"],
+    "Proportion",
+    "La séparation est une circonstance fréquente.",
+    ("MIPROF · Violences faites aux femmes, chiffres clés", "https://arretonslesviolences.gouv.fr"), saisie=unique("+Plus de 80 %", "Environ 50 %", "Moins de 30 %", "Environ 65 %")))
+C(Carte("v71-011-27", "011-02", "sante-publique", "Écouter jour et nuit", "unique", 1,
+    "Patiente battue qui n’ose pas porter plainte : quel numéro anonyme lui donner ?",
+    ["3919"],
+    ["Gratuit, 24 heures sur 24", "Pas un numéro d’urgence"],
+    "Numéro",
+    "Il ne remplace pas la police en cas de danger immédiat.",
+    ("MIPROF · Violences faites aux femmes, chiffres clés", "https://arretonslesviolences.gouv.fr"), saisie=unique("+3919", "119", "3977", "3114")))

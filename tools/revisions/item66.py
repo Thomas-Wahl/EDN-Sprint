@@ -2933,3 +2933,10 @@ C(Carte("v71-066-60", "066-73", "maladies", "Seul par goût", "unique", 1,
     "Personnalité",
     "L’évitant, lui, souffre de son isolement.",
     ("AESP · Référentiel de psychiatrie et addictologie (4e éd.)", "https://www.asso-aesp.fr/wp-content/uploads/2024/04/EDN-Psychiatrie-et-addictologie-4ed-bd.pdf"), saisie=unique("+Schizoïde", "Schizotypique", "Évitante", "Paranoïaque")))
+C(Carte("v71-066-61", "066-52", "seuils", "Au-delà du stress aigu", "unique", 1,
+    "Cauchemars et évitement depuis un accident : à partir de quand parler de TSPT ?",
+    ["Plus d’un mois"],
+    ["Avant : état de stress aigu", "Retentissement"],
+    "Durée",
+    "En deçà, on parle d’état de stress aigu.",
+    ("AESP · Référentiel de psychiatrie et addictologie (4e éd.)", "https://www.asso-aesp.fr/wp-content/uploads/2024/04/EDN-Psychiatrie-et-addictologie-4ed-bd.pdf"), saisie=unique("+Plus d’un mois", "Plus de deux jours", "Plus d’une semaine", "Plus d’un an")))

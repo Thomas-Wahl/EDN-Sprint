@@ -1408,3 +1408,10 @@ C(Carte("v71-155-15", "155-15", "signes", "Une marche au bord de la joue", "uniq
     "Signe",
     "L’eczéma est prurigineux et sans fièvre.",
     ("CEDEF · Collège des enseignants en dermatologie de France, item 155", "https://www.sfdermato.org"), saisie=unique("+Bourrelet périphérique", "Vésicules suintantes groupées", "Desquamation fine", "Comédons")))
+C(Carte("v71-155-16", "155-32", "maladies", "Autour des poils du menton", "unique", 2,
+    "Pustules centrées par les poils, entretenues par le rasage : quel est ce nom ?",
+    ["Sycosis"],
+    ["Staphylocoque doré", "Lèvre supérieure"],
+    "Diagnostic",
+    "Le rasage l’étend et l’entretient.",
+    ("CEDEF · Collège des enseignants en dermatologie de France, item 155", "https://www.sfdermato.org"), saisie=unique("+Sycosis", "Érysipèle", "Intertrigo", "Impétigo bulleux")))

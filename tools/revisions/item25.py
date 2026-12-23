@@ -1181,3 +1181,10 @@ C(Carte("v71-025-21", "025-10", "sante-publique", "Aussi une grossesse perdue", 
     "Soutien",
     "La perte est souvent sous-estimée par l’entourage.",
     ("CNGOF · Recommandations Grossesse extra-utérine (2016)", "https://www.cngof.fr"), saisie=unique("+Accompagnement psychologique", "Cure thermale", "Reprise du travail à J1", "Contraception définitive")))
+C(Carte("v71-025-22", "025-02", "signes", "Avant d’atteindre l’utérus", "unique", 1,
+    "Œuf implanté hors de l’utérus : dans quelle partie de la trompe le plus souvent ?",
+    ["Ampoule tubaire"],
+    ["Trois cas sur quatre", "Rupture possible"],
+    "Siège",
+    "Trois cas sur quatre s’y trouvent.",
+    ("CNGOF · Recommandations Grossesse extra-utérine (2016)", "https://www.cngof.fr"), saisie=unique("+Ampoule tubaire", "Pavillon", "Isthme", "Portion interstitielle")))

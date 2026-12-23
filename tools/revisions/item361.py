@@ -1304,3 +1304,24 @@ C(Carte("v71-361-25", "361-05", "maladies", "Le pouce des jeunes mères", "uniqu
     "Éponyme",
     "Le test de Finkelstein la réveille.",
     ("COFER · Collège français des enseignants en rhumatologie, référentiel", "https://www.rhumatologie.asso.fr"), saisie=unique("+De Quervain", "Dupuytren", "Doigt à ressaut", "Kienböck")))
+C(Carte("v71-361-26", "361-18", "imagerie", "Une empreinte dans l’os", "unique", 2,
+    "Tête humérale enfoncée par le rebord de la glène : quel nom a l’encoche ?",
+    ["Malgaigne"],
+    ["Bord postéro-supérieur", "Facteur de récidive"],
+    "Éponyme",
+    "On la nomme aussi Hill-Sachs.",
+    ("SOFCOT · Société française de chirurgie orthopédique et traumatologique", "https://www.sofcot.fr"), saisie=unique("+Malgaigne", "Bankart", "Monteggia", "Pouteau")))
+C(Carte("v71-361-27", "361-18", "imagerie", "Vue par la tranche", "unique", 1,
+    "Épaule déformée après une chute à ski : quel cliché ajouter à celui de face ?",
+    ["Profil de Lamy"],
+    ["Recherche une fracture associée", "Avant réduction"],
+    "Incidence",
+    "Elle montre si la tête est en avant ou en arrière.",
+    ("SOFCOT · Société française de chirurgie orthopédique et traumatologique", "https://www.sofcot.fr"), saisie=unique("+Profil de Lamy", "Incidence de Schuss", "Cliché panoramique", "Profil du coude")))
+C(Carte("v71-361-28", "361-18", "imagerie", "Compter l’os perdu", "unique", 3,
+    "Épaule instable à opérer : comment mesurer la perte osseuse de la cavité ?",
+    ["Scanner de la glène"],
+    ["Avec ou sans arthrographie", "Butée de Latarjet"],
+    "Examen",
+    "Il oriente vers une butée ou une réparation du bourrelet.",
+    ("SOFCOT · Société française de chirurgie orthopédique et traumatologique", "https://www.sofcot.fr"), saisie=unique("+Scanner de la glène", "Échographie de la coiffe", "Scintigraphie osseuse", "Cliché du rachis")))

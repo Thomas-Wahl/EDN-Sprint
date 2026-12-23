@@ -1797,3 +1797,31 @@ C(Carte("v71-348-48", "348-17", "seuils", "Deux nombres à diviser", "unique", 2
     "Valeur",
     "L’urée est réabsorbée avec l’eau et le sodium.",
     ("Collège universitaire des enseignants de néphrologie", "https://cuen.fr"), saisie=unique("+> 100", "< 10", "< 50", "Entre 20 et 40")))
+C(Carte("v71-348-49", "348-13", "germes", "Un steak haché saignant", "unique", 1,
+    "Diarrhée sanglante puis anurie à 2 ans : quelle bactérie rechercher ?",
+    ["E. coli producteur de shigatoxine"],
+    ["Viande peu cuite, lait cru", "O157:H7"],
+    "Germe",
+    "Le lait cru peut le transmettre.",
+    ("Santé publique France · Syndrome hémolytique et urémique", "https://www.santepubliquefrance.fr"), saisie=unique("+E. coli producteur de shigatoxine", "Salmonella Typhi", "Klebsiella oxytoca productrice de toxine", "Streptocoque B")))
+C(Carte("v71-348-50", "348-13", "sante-publique", "Prévenir pour enquêter", "unique", 2,
+    "Cas de SHU chez un enfant de 3 ans : quelle démarche collective ?",
+    ["Signalement à Santé publique France"],
+    ["Réseau pédiatrique volontaire", "Enquête alimentaire"],
+    "Démarche",
+    "Elle repose sur un réseau de néphrologues pédiatres.",
+    ("Santé publique France · Syndrome hémolytique et urémique", "https://www.santepubliquefrance.fr"), saisie=unique("+Signalement à Santé publique France", "Déclaration obligatoire nominative", "Éviction de la fratrie", "Vaccination du quartier")))
+C(Carte("v71-348-51", "348-13", "seuils", "Une suppléance fréquente", "unique", 2,
+    "SHU post-diarrhéique : sur dix enfants malades, combien passeront par l’épuration extrarénale ?",
+    ["Environ la moitié"],
+    ["Temporaire le plus souvent", "Diurèse à suivre"],
+    "Proportion",
+    "Elle est le plus souvent temporaire.",
+    ("Santé publique France · Syndrome hémolytique et urémique", "https://www.santepubliquefrance.fr"), saisie=unique("+Environ la moitié", "Presque aucun", "Environ un sur dix", "La quasi-totalité")))
+C(Carte("v71-348-52", "348-13", "medicaments", "Ne pas nourrir la toxine", "unique", 2,
+    "Colite à germe producteur de shigatoxine : quelle classe risque d’aggraver l’évolution ?",
+    ["Antibiotique"],
+    ["Libération de toxine", "Ralentisseurs aussi"],
+    "Classe",
+    "Il peut augmenter la libération de toxine.",
+    ("Santé publique France · Syndrome hémolytique et urémique", "https://www.santepubliquefrance.fr"), saisie=unique("+Antibiotique", "Paracétamol", "Soluté de réhydratation", "Vitamine D")))

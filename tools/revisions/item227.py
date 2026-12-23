@@ -497,3 +497,31 @@ C(Carte("v71-227-01", "227-10", "maladies", "Une bulle qui passe à gauche", "un
     "Anomalie",
     "Des troubles visuels ou un AVC ont été décrits.",
     ("HAS · Prise en charge de l’ulcère de jambe à prédominance veineuse hors pansement (2006)", "https://www.has-sante.fr"), saisie=unique("+Foramen ovale perméable", "Rétrécissement mitral", "Sinus coronaire dilaté", "Prolapsus de la valve tricuspide")))
+C(Carte("v71-227-02", "227-07", "etiologies", "Des métiers à risque", "unique", 1,
+    "Coiffeuse, serveur, chirurgien : quel facteur commun aggrave leurs varices ?",
+    ["Station debout prolongée"],
+    ["Pompe du mollet au repos", "Chaleur aussi"],
+    "Facteur",
+    "La pompe du mollet y est au repos.",
+    ("Lurie F et al. The 2020 update of the CEAP classification system. J Vasc Surg Venous Lymphat Disord 2020;8:342-52", "https://doi.org/10.1016/j.jvsv.2019.12.075"), saisie=unique("+Station debout prolongée", "Marche quotidienne", "Port de charges légères", "Travail au froid")))
+C(Carte("v71-227-03", "227-07", "scores", "Un éventail à la cheville", "unique", 3,
+    "Éventail de petites veines sous la malléole interne : quel stade CEAP ?",
+    ["C4c"],
+    ["Révision de 2020", "Risque d’ulcère"],
+    "Stade",
+    "La révision de 2020 l’a ajouté.",
+    ("Lurie F et al. The 2020 update of the CEAP classification system. J Vasc Surg Venous Lymphat Disord 2020;8:342-52", "https://doi.org/10.1016/j.jvsv.2019.12.075"), saisie=unique("+C4c", "C1", "C2", "C6")))
+C(Carte("v71-227-04", "227-07", "seuils", "Mesurée à l’écho-Doppler", "unique", 2,
+    "À partir de quel calibre une veine superficielle tortueuse devient-elle une varice ?",
+    ["Veine dilatée ≥ 3 mm debout"],
+    ["Reflux associé", "Stade C2"],
+    "Définition",
+    "Elle correspond au stade C2.",
+    ("Lurie F et al. The 2020 update of the CEAP classification system. J Vasc Surg Venous Lymphat Disord 2020;8:342-52", "https://doi.org/10.1016/j.jvsv.2019.12.075"), saisie=unique("+Veine dilatée ≥ 3 mm debout", "Veine dilatée ≥ 1 mm couché", "Veine dilatée ≥ 10 mm debout", "Veine profonde de 5 mm")))
+C(Carte("v71-227-05", "227-07", "signes", "Quand la journée finit", "unique", 1,
+    "Varices depuis dix ans : de quoi se plaint typiquement cette vendeuse ?",
+    ["Lourdeur des jambes le soir"],
+    ["Soulagée pieds surélevés", "Aggravée par la chaleur"],
+    "Symptôme",
+    "Elle cède en surélevant les membres.",
+    ("Lurie F et al. The 2020 update of the CEAP classification system. J Vasc Surg Venous Lymphat Disord 2020;8:342-52", "https://doi.org/10.1016/j.jvsv.2019.12.075"), saisie=unique("+Lourdeur des jambes le soir", "Crampe du mollet à la marche", "Douleur du matin au réveil", "Pied froid la nuit")))

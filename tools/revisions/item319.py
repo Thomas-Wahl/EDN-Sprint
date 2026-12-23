@@ -828,3 +828,38 @@ C(Carte("v71-319-23", "319-02", "seuils", "Le seuil de l’urgence", "unique", 1
     "Seuil",
     "L’antibiotique se donne dans l’heure.",
     ("Collège français des enseignants d’hématologie · Référentiel, item 319", "https://www.sfh.hematologie.net"), saisie=unique("+< 0,5 G/L", "< 5 G/L", "< 10 G/L", "< 4 G/L")))
+C(Carte("v71-319-24", "319-06", "imagerie", "L’aiguille guidée", "unique", 2,
+    "Masse rétropéritonéale isolée sans ganglion palpable : comment obtenir du tissu ?",
+    ["Microbiopsies guidées par l’imagerie"],
+    ["Scanner ou échographie", "Plusieurs carottes"],
+    "Prélèvement",
+    "Plusieurs carottes sont nécessaires pour l’analyse.",
+    ("INCa · Lymphomes, informations pour les professionnels", "https://www.e-cancer.fr"), saisie=unique("+Microbiopsies guidées par l’imagerie", "Cytoponction à l’aveugle au lit du malade", "Laparotomie d’emblée", "Prise de sang")))
+C(Carte("v71-319-25", "319-06", "signes", "Souvent simplement réactionnel", "unique", 2,
+    "Plusieurs adénopathies accessibles : quel siège le chirurgien évite-t-il de prélever ?",
+    ["Inguinal"],
+    ["Remaniements inflammatoires fréquents", "Lymphœdème"],
+    "Siège",
+    "Les ganglions y sont souvent réactionnels.",
+    ("INCa · Lymphomes, informations pour les professionnels", "https://www.e-cancer.fr"), saisie=unique("+Inguinal", "Cervical", "Sus-claviculaire", "Axillaire")))
+C(Carte("v71-319-26", "319-06", "prises-en-charge", "Pas de fixateur au bloc", "unique", 2,
+    "Ganglion retiré pour suspicion de lymphome : dans quelles conditions part-il au laboratoire ?",
+    ["À l’état frais, rapidement"],
+    ["Compresse humide", "Phénotype et génétique"],
+    "Acheminement",
+    "La cytométrie en flux exige des cellules vivantes.",
+    ("INCa · Lymphomes, informations pour les professionnels", "https://www.e-cancer.fr"), saisie=unique("+À l’état frais, rapidement", "Au formol, en fin de semaine", "Congelé à la maison", "Dans l’alcool à 90°")))
+C(Carte("v71-319-27", "319-06", "prises-en-charge", "Le flacon à éviter", "unique", 1,
+    "Quel fixateur empêche l’immunophénotypage si on y plonge tout le ganglion ?",
+    ["Formol"],
+    ["Cellules tuées", "Pour l’histologie seulement"],
+    "Fixateur",
+    "Il tue les cellules et abîme l’ADN.",
+    ("INCa · Lymphomes, informations pour les professionnels", "https://www.e-cancer.fr"), saisie=unique("+Formol", "Sérum physiologique", "Héparine", "Citrate")))
+C(Carte("v71-319-28", "319-06", "mecanismes", "BCL2 sous un autre moteur", "unique", 2,
+    "BCL2 surexprimé par échange entre chromosomes 14 et 18 : quel lymphome indolent ?",
+    ["Folliculaire"],
+    ["Nodules de centrocytes", "Adulte de 60 ans"],
+    "Type",
+    "Il évolue lentement, par poussées.",
+    ("INCa · Lymphomes, informations pour les professionnels", "https://www.e-cancer.fr"), saisie=unique("+Folliculaire", "Burkitt", "Manteau", "Lymphocytique")))

@@ -1613,3 +1613,10 @@ C(Carte("v71-359-42", "359-06", "seuils", "Compter sur une minute", "unique", 1,
     "Fréquence",
     "Au-dessous de 10, le danger est aussi grand.",
     ("SRLF · Insuffisance respiratoire aiguë", "https://www.srlf.org"), saisie=unique("+30/min", "16/min", "20/min", "60/min")))
+C(Carte("v71-359-43", "359-05", "maladies", "Un poumon sans tensioactif", "unique", 1,
+    "Né à 29 SA, geignement immédiat, poumons opaques : quelle maladie traiter par surfactant ?",
+    ["Maladie des membranes hyalines"],
+    ["Corticoïdes anténataux préventifs", "Bronchogramme aérien"],
+    "Maladie",
+    "Des corticoïdes donnés à la mère la préviennent.",
+    ("Définition de Berlin du SDRA", "https://doi.org/10.1001/jama.2012.5669"), saisie=unique("+Maladie des membranes hyalines", "Tachypnée transitoire du nouveau-né", "Inhalation méconiale", "Hernie diaphragmatique")))

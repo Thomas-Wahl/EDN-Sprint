@@ -725,3 +725,17 @@ C(Carte("v71-166-06", "166-05", "complications", "Il ne veut plus se lever", "un
     "Complication",
     "Elle guérit seule en quelques jours.",
     ("CMIT · ECN.Pilly, item 166 Grippe", "https://www.infectiologie.com"), saisie=unique("+Myosite", "Arthrite septique", "Guillain-Barré", "Phlébite")))
+C(Carte("v71-166-07", "166-10", "biologie", "Un long écouvillon souple", "unique", 1,
+    "Quel prélèvement doit ramener des cellules plutôt que du mucus ?",
+    ["Écouvillonnage nasopharyngé profond"],
+    ["Cellules épithéliales", "Isolement à la clé"],
+    "Prélèvement",
+    "Il doit ramener des cellules, pas du mucus.",
+    ("CMIT · ECN.Pilly, item 166 Grippe", "https://www.infectiologie.com"), saisie=unique("+Écouvillonnage nasopharyngé profond", "Crachat du matin", "Prélèvement superficiel de la gorge", "Prise de sang")))
+C(Carte("v71-166-08", "166-10", "seuils", "Le pic du virus", "unique", 2,
+    "Influenza : jusqu’à quand la PCR nasale est-elle la plus rentable ?",
+    ["3 à 4 premiers jours"],
+    ["Excrétion virale maximale", "Plus long si immunodéprimé"],
+    "Délai",
+    "L’excrétion virale décroît ensuite.",
+    ("CMIT · ECN.Pilly, item 166 Grippe", "https://www.infectiologie.com"), saisie=unique("+3 à 4 premiers jours", "10 à 14 jours", "Après la fièvre", "Au bout de trois semaines")))

@@ -416,3 +416,10 @@ C(Carte("v71-072-02", "072-08", "maladies", "Plaintes répétées", "unique", 5,
     "Trouble",
     "À cet âge, l’irritabilité remplace souvent la tristesse. On pose la question du suicide.",
     ("CNUP · Référentiel de psychiatrie et addictologie, item 72 Troubles à symptomatologie somatique et apparentés", "https://www.asso-aesp.fr"), saisie=unique("+Dépression", "Schizophrénie", "Migraine", "Épilepsie")))
+C(Carte("v71-072-03", "072-09", "maladies", "Rassuré une heure", "unique", 2,
+    "Dixième consultation, examens normaux, certitude anxieuse d’un cancer : quel diagnostic DSM-5 ?",
+    ["Crainte excessive d’avoir une maladie"],
+    ["Six mois au moins", "Symptômes absents ou légers"],
+    "Diagnostic",
+    "Elle dure au moins six mois malgré les examens normaux.",
+    ("CNUP · Référentiel de psychiatrie et addictologie, item 72 Troubles à symptomatologie somatique et apparentés", "https://www.asso-aesp.fr"), saisie=unique("+Crainte excessive d’avoir une maladie", "Trouble à symptomatologie somatique", "Trouble factice", "Trouble de conversion avec anxiété associée")))

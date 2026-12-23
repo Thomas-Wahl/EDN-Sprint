@@ -363,3 +363,17 @@ C(Carte("v71-345-05", "345-06", "etiologies", "Lésion évocatrice", "unique", 4
     "Hypothèse",
     "Un bébé qui ne se déplace pas ne se fait pas de bleus. On hospitalise pour bilan et protection.",
     ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, item 345", "https://www.sfpediatrie.com"), saisie=unique("+Maltraitance", "Hémangiome", "Purpura fulminans", "Reflux")))
+C(Carte("v71-345-06", "345-08", "prises-en-charge", "Un lit nu", "unique", 1,
+    "Couchage d’un bébé de 3 mois : quel accessoire décoratif faut-il supprimer ?",
+    ["Tour de lit"],
+    ["Risque d’enfouissement", "Couette aussi"],
+    "Accessoire",
+    "Il expose à l’enfouissement du visage.",
+    ("HAS · Prise en charge en cas de mort inattendue du nourrisson (moins de 2 ans), recommandations (2007)", "https://www.has-sante.fr"), saisie=unique("+Tour de lit", "Turbulette", "Matelas ferme", "Thermomètre de chambre")))
+C(Carte("v71-345-07", "345-08", "prises-en-charge", "Un petit bouchon utile", "unique", 2,
+    "Allaitement bien installé : quel objet, au coucher, réduit la mort inattendue ?",
+    ["La sucette"],
+    ["Après la mise en place du sein", "Sans la remettre"],
+    "Objet",
+    "Il est inutile de la remettre pendant la nuit.",
+    ("HAS · Prise en charge en cas de mort inattendue du nourrisson (moins de 2 ans), recommandations (2007)", "https://www.has-sante.fr"), saisie=unique("+La sucette", "La couverture", "Le doudou volumineux", "Le biberon d’eau")))

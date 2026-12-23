@@ -476,3 +476,10 @@ C(Carte("v71-289-10", "289-01", "etiologies", "L’abcès de paroi d’il y a un
     "Facteur",
     "Obésité, toux et tabac s’y ajoutent.",
     ("Collège français de chirurgie digestive · Référentiel, item 289 Hernie pariétale", "https://www.snfcp.org"), saisie=unique("+Infection du site opératoire", "Allergie au fil", "Transfusion", "Anesthésie locale")))
+C(Carte("v71-289-11", "289-02", "sante-publique", "Petite et sous le pli", "unique", 1,
+    "Tuméfaction sous l’arcade crurale : chez quel patient la rencontre-t-on surtout ?",
+    ["Femme âgée"],
+    ["Étranglement fréquent", "Oubliée en cas d’occlusion"],
+    "Terrain",
+    "L’étranglement en est souvent le mode de découverte.",
+    ("Collège français de chirurgie digestive · Référentiel, item 289 Hernie pariétale", "https://www.snfcp.org"), saisie=unique("+Femme âgée", "Nourrisson garçon", "Homme jeune sportif", "Adolescente")))

@@ -839,3 +839,38 @@ C(Carte("v71-366-18", "366-01", "sante-publique", "Une goutte sur la main", "uni
     "Réponse",
     "La peau intacte est une barrière suffisante.",
     ("CMIT · E. Pilly, ECN Pilly, item 366", "https://www.infectiologie.com"), saisie=unique("+Non, pas d’effraction ni de lésion", "Oui, quel que soit l’état de la peau", "Oui, si le sang est frais", "Oui, chez l’infirmier")))
+C(Carte("v71-366-19", "366-07", "medicaments", "Un comprimé sans attendre", "unique", 1,
+    "Agression sexuelle la nuit dernière, sans contraception : quels comprimés proposer ?",
+    ["Lévonorgestrel ou ulipristal"],
+    ["Jusqu’à 3 ou 5 jours", "hCG avant"],
+    "Médicaments",
+    "L’un agit jusqu’à 3 jours, l’autre jusqu’à 5.",
+    ("CMIT · E. Pilly, ECN Pilly, item 366", "https://www.infectiologie.com"), saisie=unique("+Lévonorgestrel ou ulipristal", "Clomifène ou létrozole", "Mifépristone seule", "Pilule microdosée au long cours")))
+C(Carte("v71-366-20", "366-07", "prises-en-charge", "Deux injections, deux sites", "unique", 2,
+    "Rapport imposé, agresseur AgHBs positif, victime jamais vaccinée : que faire ?",
+    ["Sérovaccination"],
+    ["Immunoglobulines et vaccin", "Dans les 72 heures"],
+    "Prévention",
+    "Elle associe immunoglobulines et vaccin en deux sites.",
+    ("CMIT · E. Pilly, ECN Pilly, item 366", "https://www.infectiologie.com"), saisie=unique("+Sérovaccination", "Vaccin contre l’hépatite A", "Lamivudine un an", "Contrôle à six mois seul")))
+C(Carte("v71-366-21", "366-07", "prises-en-charge", "Jusqu’au cinquième jour", "unique", 3,
+    "Rapport imposé il y a quatre jours : quelle méthode évite le mieux une grossesse ?",
+    ["DIU au cuivre"],
+    ["Antibioprophylaxie avant la pose", "Moins de 1 % d’échec"],
+    "Méthode",
+    "Il laisse moins de 1 % d’échecs.",
+    ("CMIT · E. Pilly, ECN Pilly, item 366", "https://www.infectiologie.com"), saisie=unique("+DIU au cuivre", "Lévonorgestrel", "Diaphragme", "Préservatif interne")))
+C(Carte("v71-366-22", "366-07", "seuils", "Deux jours, pas un de plus", "unique", 1,
+    "Rapport à risque avec une source inconnue : jusqu’à quand commencer les antirétroviraux préventifs ?",
+    ["48 heures"],
+    ["Idéalement avant 4 heures", "28 jours"],
+    "Délai",
+    "L’efficacité est meilleure avant la quatrième heure.",
+    ("CMIT · E. Pilly, ECN Pilly, item 366", "https://www.infectiologie.com"), saisie=unique("+48 heures", "12 heures", "5 jours", "10 jours")))
+C(Carte("v71-366-23", "366-07", "prises-en-charge", "Pour l’enquête", "unique", 1,
+    "Viol datant de 36 heures : quels gestes conservent des preuves d’ADN ?",
+    ["Prélèvements médico-légaux"],
+    ["Écouvillons secs", "Avant toute toilette"],
+    "Gestes",
+    "On les réalise idéalement avant toute toilette.",
+    ("CMIT · E. Pilly, ECN Pilly, item 366", "https://www.infectiologie.com"), saisie=unique("+Prélèvements médico-légaux", "Coproculture, ECBU et hémocultures", "Biopsies cutanées larges", "Photographies seules")))

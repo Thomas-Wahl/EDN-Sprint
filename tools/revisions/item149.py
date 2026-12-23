@@ -1238,3 +1238,10 @@ C(Carte("v71-149-16", "149-19", "mecanismes", "Le point de départ", "unique", 3
     "Origine",
     "Un cordon douloureux longe le sterno-mastoïdien.",
     ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Veine jugulaire interne", "Artère carotide externe droite", "Veine porte", "Sinus sagittal")))
+C(Carte("v71-149-17", "149-02", "sante-publique", "Le virus reste majoritaire", "unique", 1,
+    "Gorge rouge après 3 ans : dans quelle proportion un streptocoque A est-il en cause ?",
+    ["25 à 40 %"],
+    ["Pic de 5 à 15 ans", "Test rapide utile"],
+    "Proportion",
+    "Le test rapide sert à les repérer.",
+    ("SPILF-SFP-GPIP 2021 · Antibiothérapie des infections ORL", "https://www.infectiologie.com"), saisie=unique("+25 à 40 %", "5 à 10 %", "60 à 75 %", "Plus de 80 %")))

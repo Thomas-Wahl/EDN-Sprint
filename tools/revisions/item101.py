@@ -1664,3 +1664,17 @@ C(Carte("v71-101-62", "101-05", "signes", "Regarder dans la coquille", "unique",
     "Zone",
     "Elle correspond au petit territoire sensitif du VII.",
     ("Collège français d’ORL · Paralysie faciale", "https://www.orlfrance.org"), saisie=unique("+Conque de l’oreille", "Lobule", "Sillon rétro-auriculaire", "Hélix")))
+C(Carte("v71-101-63", "101-01", "mecanismes", "Sous la langue et la mâchoire", "unique", 2,
+    "Corde du tympan sectionnée : quelles glandes ne salivent plus ?",
+    ["Sub-mandibulaire et sublinguale"],
+    ["Nerf VII bis", "Goût antérieur perdu aussi"],
+    "Glandes",
+    "Le goût des deux tiers antérieurs se perd aussi.",
+    ("Collège français d’ORL · Paralysie faciale", "https://www.orlfrance.org"), saisie=unique("+Sub-mandibulaire et sublinguale", "Parotide seule", "Glande lacrymale et parotide", "Thymus et thyroïde")))
+C(Carte("v71-101-64", "101-01", "signes", "Un ruban sur la paupière", "unique", 1,
+    "Nerf facial paralysé : quel test chiffre les larmes sur un papier buvard ?",
+    ["Test de Schirmer"],
+    ["Nerf grand pétreux", "Comparer les côtés"],
+    "Test",
+    "Il explore le nerf grand pétreux superficiel.",
+    ("Collège français d’ORL · Paralysie faciale", "https://www.orlfrance.org"), saisie=unique("+Test de Schirmer", "Test de Weber", "Test de Lang", "Épreuve de Rinne")))

@@ -399,3 +399,17 @@ C(Carte("v71-021-06", "021-07", "sante-publique", "Vie des femmes", "unique", 3,
     "Durée",
     "Les Françaises sont parmi les premières d’Europe.",
     ("CUESP · Santé publique, référentiel du Collège universitaire des enseignants de santé publique, item 21", "https://www.cuesp.fr"), saisie=unique("+85 à 86 ans", "70 à 72 ans", "78 à 80 ans", "95 à 97 ans")))
+C(Carte("v71-021-07", "021-03", "sante-publique", "À population comparable", "unique", 2,
+    "Deux régions, l’une plus vieille que l’autre : à quoi sert le taux standardisé de décès ?",
+    ["Comparer à structure d’âge égale"],
+    ["Méthode directe ou indirecte", "Âge : facteur de confusion"],
+    "But",
+    "L’âge ne fausse plus la comparaison.",
+    ("INSEE · Bilan démographique 2024", "https://www.insee.fr"), saisie=unique("+Comparer à structure d’âge égale", "Compter les décès réels", "Mesurer l’espérance de vie à la naissance", "Prévoir les naissances")))
+C(Carte("v71-021-08", "021-03", "sante-publique", "Au-dessus de un", "unique", 3,
+    "Ouvriers d’une usine, ratio standardisé de mortalité à 1,3 : qu’annoncer ?",
+    ["Surmortalité de 30 %, âge égal"],
+    ["Décès observés sur attendus", "Référence : 1"],
+    "Lecture",
+    "Il compare les décès observés aux décès attendus.",
+    ("INSEE · Bilan démographique 2024", "https://www.insee.fr"), saisie=unique("+Surmortalité de 30 %, âge égal", "Mortalité de 13 pour mille", "Mortalité identique à la référence", "Un décès sur trois évitable")))

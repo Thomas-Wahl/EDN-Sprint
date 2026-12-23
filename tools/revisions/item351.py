@@ -914,3 +914,17 @@ C(Carte("v71-351-14", "351-05", "seuils", "Avant la fin du premier mois", "uniqu
     "Période",
     "Elle révèle souvent un trouble bipolaire.",
     ("Collège national des universitaires de psychiatrie · Référentiel, item 351", "https://www.asso-aesp.fr"), saisie=unique("+Premières semaines du post-partum", "Dernier trimestre de la grossesse", "Un an après", "Pendant le travail")))
+C(Carte("v71-351-15", "351-07", "prises-en-charge", "Sans tiers ni préfet", "unique", 2,
+    "Délire dangereux pour lui-même, famille introuvable : quel mode d’hospitalisation ?",
+    ["Soins pour péril imminent"],
+    ["Un certificat d’un médecin extérieur", "Directeur décide"],
+    "Mesure",
+    "Un médecin extérieur à l’établissement le certifie.",
+    ("Collège national des universitaires de psychiatrie · Référentiel, item 351", "https://www.asso-aesp.fr"), saisie=unique("+Soins pour péril imminent", "Soins libres", "Tutelle prononcée en urgence", "Garde à vue")))
+C(Carte("v71-351-16", "351-07", "signes", "Cinq façons de délirer", "unique", 2,
+    "« Mon voisin tousse, c’est un code » : dans quelle liste ce mécanisme figure-t-il ?",
+    ["Hallucination, interprétation, intuition, illusion, imagination"],
+    ["Cinq éléments", "Thèmes à part"],
+    "Liste",
+    "Les thèmes en sont distincts.",
+    ("Collège national des universitaires de psychiatrie · Référentiel, item 351", "https://www.asso-aesp.fr"), saisie=unique("+Hallucination, interprétation, intuition, illusion, imagination", "Persécution, grandeur, jalousie, mystique, hypocondrie", "Refoulement, déni, projection, clivage, régression", "Paranoïde, paranoïaque, aigu, chronique, induit")))

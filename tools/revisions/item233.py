@@ -951,3 +951,17 @@ C(Carte("v71-233-22", "233-05", "imagerie", "Mesurer le calcaire", "unique", 3,
     "Mesure",
     "Le seuil est plus bas chez la femme.",
     ("ESC/EACTS · Guidelines for the management of valvular heart disease, Eur Heart J 2021", "https://doi.org/10.1093/eurheartj/ehab395"), saisie=unique("+Score calcique", "Fraction d’éjection", "Diamètre de l’anneau", "Épaisseur du septum")))
+C(Carte("v71-233-23", "233-09", "prises-en-charge", "Une valve par l’aine", "unique", 1,
+    "Aorte calcifiée serrée, 86 ans, dyspnée d’effort : quelle intervention préférer ?",
+    ["TAVI"],
+    ["Dès 70-75 ans selon l’avis", "Heart Team"],
+    "Intervention",
+    "L’équipe cardiaque la choisit selon l’âge et l’anatomie.",
+    ("ESC/EACTS · Guidelines for the management of valvular heart disease, Eur Heart J 2021", "https://doi.org/10.1093/eurheartj/ehab395"), saisie=unique("+TAVI", "Commissurotomie", "Plastie mitrale", "Pontage seul")))
+C(Carte("v71-233-24", "233-09", "complications", "Le faisceau de His voisin", "unique", 2,
+    "Prothèse aortique posée par cathéter hier, pouls à 32 : quel trouble ?",
+    ["Bloc auriculoventriculaire"],
+    ["Stimulateur parfois définitif", "Scope 48 heures"],
+    "Trouble",
+    "Il peut imposer un stimulateur définitif.",
+    ("ESC/EACTS · Guidelines for the management of valvular heart disease, Eur Heart J 2021", "https://doi.org/10.1093/eurheartj/ehab395"), saisie=unique("+Bloc auriculoventriculaire", "Fibrillation ventriculaire", "Dysfonction sinusale", "Flutter")))

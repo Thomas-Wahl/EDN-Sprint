@@ -2546,3 +2546,10 @@ C(Carte("v71-334-29", "334-14", "signes", "Grosse tête, petites jambes", "uniqu
     "Outil",
     "La tête compte plus, les jambes moins.",
     ("SFB · Société française d’étude et de traitement des brûlures", "https://www.sfb-brulure.com"), saisie=unique("+Table de Lund et Browder", "Échelle de Glasgow", "Courbe de Fenton", "Score de Baux")))
+C(Carte("v71-334-30", "334-05", "prises-en-charge", "Pas l’hôpital le plus proche", "unique", 1,
+    "Motard, 14 de Glasgow, bassin instable, 85/50 : vers quel type d’établissement le régulateur l’envoie-t-il ?",
+    ["Trauma center"],
+    ["Bloc et radiologie interventionnelle", "Réseau régional"],
+    "Destination",
+    "Chirurgie et radiologie interventionnelle y sont disponibles jour et nuit.",
+    ("SFAR-SFMU · Prise en charge du traumatisé sévère", "https://sfar.org"), saisie=unique("+Trauma center", "Clinique de proximité", "Maison médicale", "Hôpital psychiatrique")))

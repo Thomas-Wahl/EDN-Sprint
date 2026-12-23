@@ -536,3 +536,17 @@ C(Carte("v71-031-02", "031-14", "seuils", "Le rendez-vous d’après", "unique",
     "Échéance",
     "On y aborde contraception, périnée et moral.",
     ("CNGOF · Gynécologie obstétrique, référentiel du Collège, item 31 Accouchement, délivrance et suites de couches ; RPC prévention de la protraction du travail (2020)", "https://www.cngof.fr"), saisie=unique("+6 à 8 semaines", "2 à 3 semaines", "4 à 5 mois", "9 à 10 jours")))
+C(Carte("v71-031-03", "031-02", "signes", "Le menton contre le sternum", "unique", 2,
+    "Présentation du sommet bien fléchie : quel diamètre franchit le détroit supérieur ?",
+    ["Sous-occipito-bregmatique"],
+    ["Environ 9,5 cm", "Repère : petite fontanelle"],
+    "Diamètre",
+    "Il mesure environ 9,5 cm, le plus petit.",
+    ("CNGOF · Gynécologie obstétrique, référentiel du Collège, item 31 Accouchement, délivrance et suites de couches ; RPC prévention de la protraction du travail (2020)", "https://www.cngof.fr"), saisie=unique("+Sous-occipito-bregmatique", "Occipito-mentonnier maximal", "Fronto-occipital", "Bipariétal seul")))
+C(Carte("v71-031-04", "031-02", "signes", "Celle qui ne passe pas", "unique", 2,
+    "Racine du nez au centre du toucher vaginal : quelle présentation dystocique ?",
+    ["Front"],
+    ["Césarienne", "Diamètre de 13 cm"],
+    "Présentation",
+    "Elle impose une césarienne.",
+    ("CNGOF · Gynécologie obstétrique, référentiel du Collège, item 31 Accouchement, délivrance et suites de couches ; RPC prévention de la protraction du travail (2020)", "https://www.cngof.fr"), saisie=unique("+Front", "Sommet", "Siège décomplété", "Face mento-antérieure")))

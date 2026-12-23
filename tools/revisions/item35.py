@@ -715,3 +715,17 @@ C(Carte("v71-035-13", "035-01", "signes", "Un intervalle libre", "unique", 2,
     "Phase",
     "Une gêne à ce moment fait chercher une autre cause.",
     ("CNGOF · Référentiel de gynécologie, item 35 Anomalies du cycle menstruel, métrorragies", "https://cngof.fr"), saisie=unique("+Folliculaire", "Lutéale tardive", "Ovulatoire et lutéale", "Sécrétoire")))
+C(Carte("v71-035-14", "035-13", "prises-en-charge", "D’abord remplir", "unique", 1,
+    "Règles hémorragiques avec 78/40 et marbrures : que faire avant de chercher la cause ?",
+    ["Réanimation hémodynamique"],
+    ["Deux voies veineuses", "Groupe et RAI"],
+    "Priorité",
+    "Elle précède tout examen étiologique.",
+    ("CNGOF · Recommandations pour la pratique clinique, ménométrorragies (2008) et saignements utérins anormaux", "https://cngof.fr"), saisie=unique("+Réanimation hémodynamique", "Hystéroscopie", "Pose d’un stérilet", "Échographie pelvienne détaillée")))
+C(Carte("v71-035-15", "035-13", "maladies", "Le test avant tout", "unique", 1,
+    "Saignement et douleur latérale à 30 ans : quelle urgence vitale chercher d’abord ?",
+    ["Grossesse extra-utérine"],
+    ["hCG systématique", "Échographie"],
+    "Urgence",
+    "Un dosage d’hCG systématique y conduit.",
+    ("CNGOF · Recommandations pour la pratique clinique, ménométrorragies (2008) et saignements utérins anormaux", "https://cngof.fr"), saisie=unique("+Grossesse extra-utérine", "Polype du col hémorragique", "Endométriose", "Vaginite")))

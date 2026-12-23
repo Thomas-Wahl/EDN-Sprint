@@ -1327,3 +1327,10 @@ C(Carte("v71-084-38", "084-11", "prises-en-charge", "Une fuite voulue", "unique"
     "Écoulement",
     "Une petite bulle en témoigne sous la paupière.",
     ("European Glaucoma Society · Terminology and Guidelines (5e éd., 2020)", "https://doi.org/10.1136/bjophthalmol-2021-egsguidelines"), saisie=unique("+Filtration sous-conjonctivale", "Drainage par les voies lacrymales", "Fuite par la pupille", "Résorption vitréenne")))
+C(Carte("v71-084-39", "084-04", "sante-publique", "Voleur silencieux de la vue", "unique", 1,
+    "Cent Français atteints de glaucome chronique : combien ne le savent pas ?",
+    ["Environ la moitié"],
+    ["Aucun symptôme au début", "Dépistage après 40 ans"],
+    "Proportion",
+    "L’absence de symptôme au début l’explique.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel", "https://www.sfo-online.fr"), saisie=unique("+Environ la moitié", "Environ un sur vingt", "Presque aucun", "Environ neuf sur dix")))

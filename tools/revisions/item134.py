@@ -598,3 +598,10 @@ C(Carte("v71-134-12", "134-11", "mecanismes", "Une alarme déréglée", "unique"
     "Mécanisme",
     "L’IASP a ajouté cette catégorie en 2017.",
     ("Collège des enseignants de la douleur (SFETD) · Référentiel, item 134 Douleur aiguë et chronique", "https://www.sfetd-douleur.org"), saisie=unique("+Altération de la nociception sans lésion", "Compression d’une racine nerveuse", "Inflammation d’un tissu lésé", "Section d’un nerf périphérique")))
+C(Carte("v71-134-13", "134-05", "sante-publique", "Presque un adulte sur trois", "unique", 1,
+    "Douleur de plus de trois mois : combien de Français adultes sont touchés ?",
+    ["Environ 30 %"],
+    ["Enquête STOPNEP", "Femmes davantage"],
+    "Proportion",
+    "Les femmes sont davantage touchées.",
+    ("Collège des enseignants de la douleur (SFETD) · Référentiel, item 134 Douleur aiguë et chronique", "https://www.sfetd-douleur.org"), saisie=unique("+Environ 30 %", "Environ 5 %", "Environ 60 %", "Environ 80 %")))

@@ -466,3 +466,17 @@ C(Carte("v70-273-11", "273-05", "imagerie", "Dysphagie", "unique", 7,
     "Imagerie",
     "Achalasie : pas de relaxation.",
     ("Collégiale des universitaires en hépato-gastro-entérologie (CDU-HGE) · Référentiel, item 273 Dysphagie", "https://www.snfge.org"), saisie=unique("+Apéristaltisme, sphincter hypotonique", "Sphincter hypertonique", "Contractions géantes", "Aspect normal")))
+C(Carte("v71-273-01", "273-06", "imagerie", "Des prélèvements même sans lésion", "unique", 2,
+    "Jeune atopique, aliments bloqués : quel geste endoscopique confirme l’éosinophilie ?",
+    ["Biopsies œsophagiennes étagées"],
+    ["Plus de 15 éosinophiles par champ", "Muqueuse parfois saine"],
+    "Examen",
+    "Elles se font même si la muqueuse paraît saine.",
+    ("Collégiale des universitaires en hépato-gastro-entérologie (CDU-HGE) · Référentiel, item 273 Dysphagie", "https://www.snfge.org"), saisie=unique("+Biopsies œsophagiennes étagées", "Manométrie seule", "pH-métrie", "Biopsies duodénales et coliques")))
+C(Carte("v71-273-02", "273-06", "maladies", "Un vaisseau mal placé", "unique", 3,
+    "Anomalie des troncs aortiques et gêne à avaler : quel nom latin ?",
+    ["Dysphagia lusoria"],
+    ["Compression extrinsèque", "Angioscanner"],
+    "Nom",
+    "L’angioscanner montre l’artère derrière l’œsophage.",
+    ("Collégiale des universitaires en hépato-gastro-entérologie (CDU-HGE) · Référentiel, item 273 Dysphagie", "https://www.snfge.org"), saisie=unique("+Dysphagia lusoria", "Globus hystericus", "Pyrosis", "Odynophagie")))

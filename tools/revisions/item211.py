@@ -801,3 +801,24 @@ C(Carte("v71-211-19", "211-05", "complications", "Syncope et granulomes", "uniqu
     "Atteinte",
     "Un ECG est fait chez tout patient au diagnostic.",
     ("HAS · PNDS sarcoïdose, 2019", "https://www.has-sante.fr"), saisie=unique("+Cardiaque", "Cutanée", "Hépatique", "Ganglionnaire")))
+C(Carte("v71-211-20", "211-07", "maladies", "Un ganglion ramolli", "unique", 1,
+    "Ganglion cervical, cellules géantes et caséum : quelle maladie traiter ?",
+    ["Tuberculose"],
+    ["Culture sur milieu spécial", "Déclaration"],
+    "Maladie",
+    "Elle est à déclarer à l’ARS.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 211, sarcoïdose", "https://cep.splf.fr"), saisie=unique("+Tuberculose", "Sarcoïdose", "Lymphome", "Maladie des griffes du chat")))
+C(Carte("v71-211-21", "211-07", "signes", "Un centre comme du fromage", "unique", 2,
+    "Sarcoïdose ou tuberculose : quel détail du granulome oriente vers le bacille ?",
+    ["Nécrose caséeuse"],
+    ["Centre blanchâtre", "Cellules épithélioïdes"],
+    "Aspect",
+    "Elle est absente d’un granulome de sarcoïdose.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 211, sarcoïdose", "https://cep.splf.fr"), saisie=unique("+Nécrose caséeuse", "Fibrose périphérique", "Éosinophiles nombreux", "Calcium intracellulaire")))
+C(Carte("v71-211-22", "211-01", "signes", "Hiles et poumons", "unique", 1,
+    "Sarcoïdose : quel territoire est touché dans neuf cas sur dix ?",
+    ["Médiastinopulmonaire"],
+    ["Adénopathies hilaires", "Souvent asymptomatique"],
+    "Territoire",
+    "Il est atteint chez neuf patients sur dix.",
+    ("HAS · PNDS sarcoïdose, 2019", "https://www.has-sante.fr"), saisie=unique("+Médiastinopulmonaire", "Cutané isolé", "Neurologique", "Rénal")))

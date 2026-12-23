@@ -620,3 +620,17 @@ C(Carte("v71-044-02", "044-02", "etiologies", "Utérus gravide", "unique", 3,
     "Cause",
     "Tout examen irradiant ou geste attend le résultat des β-hCG chez une femme en âge de procréer.",
     ("CNGOF · Gynécologie obstétrique, référentiel du Collège, item 44 Tuméfaction pelvienne ; RPC tumeurs ovariennes présumées bénignes (2013) et fibromes (2011)", "https://www.cngof.fr"), saisie=unique("+Grossesse", "Fibrome", "Cancer du col", "Adénomyose")))
+C(Carte("v71-044-03", "044-10", "imagerie", "Les vaisseaux s’enroulent", "unique", 3,
+    "Ovaire gros et douloureux : quel aspect du pédicule est évocateur à l’échographie ?",
+    ["Signe du tourbillon"],
+    ["Doppler couleur", "Un flux conservé ne rassure pas"],
+    "Signe",
+    "Un flux conservé n’exclut pas la maladie.",
+    ("CNGOF · Gynécologie obstétrique, référentiel du Collège, item 44 Tuméfaction pelvienne ; RPC tumeurs ovariennes présumées bénignes (2013) et fibromes (2011)", "https://www.cngof.fr"), saisie=unique("+Signe du tourbillon", "Image en cocarde digestive", "Signe du croissant", "Double bulle")))
+C(Carte("v71-044-04", "044-10", "maladies", "Tout s’est noué d’un coup", "unique", 1,
+    "Vomissements, douleur de fosse iliaque, Doppler de l’ovaire sans flux : quel diagnostic ?",
+    ["Torsion d’annexe"],
+    ["Cœlioscopie en urgence", "Kyste dermoïde"],
+    "Diagnostic",
+    "Une cœlioscopie en urgence sauve l’ovaire.",
+    ("CNGOF · Gynécologie obstétrique, référentiel du Collège, item 44 Tuméfaction pelvienne ; RPC tumeurs ovariennes présumées bénignes (2013) et fibromes (2011)", "https://www.cngof.fr"), saisie=unique("+Torsion d’annexe", "Colique néphrétique", "Ovulation douloureuse", "Cystite")))

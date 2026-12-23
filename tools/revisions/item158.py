@@ -1614,3 +1614,17 @@ C(Carte("v71-158-46", "158-10", "biologie", "Un marqueur muet", "unique", 2,
     "Origine",
     "L’antibiotique peut souvent être évité.",
     ("Surviving Sepsis Campaign 2021", "https://doi.org/10.1007/s00134-021-06506-y"), saisie=unique("+Virale", "Bactérienne", "Fongique", "Parasitaire")))
+C(Carte("v71-158-47", "158-08", "biologie", "Un flacon d’urine en réanimation", "unique", 2,
+    "Pneumopathie hypoxémiante intubée : quelle recherche urinaire ajouter aux hémocultures ?",
+    ["Antigénuries"],
+    ["Résultat en quinze minutes", "Reste positive sous antibiotique"],
+    "Examen",
+    "Elles restent positives malgré l’antibiotique.",
+    ("Surviving Sepsis Campaign 2021", "https://doi.org/10.1007/s00134-021-06506-y"), saisie=unique("+Antigénuries", "Protéinurie de 24 heures", "Cytologie urinaire", "Myoglobinurie")))
+C(Carte("v71-158-48", "158-08", "germes", "Deux recherches jumelles", "unique", 2,
+    "Poumon infecté en soins intensifs : quels germes dépiste un test urinaire ?",
+    ["Légionelle et pneumocoque"],
+    ["Résultat rapide", "Sérogroupe 1 surtout"],
+    "Germes",
+    "Pour l’un d’eux, le sérogroupe 1 est surtout détecté.",
+    ("Surviving Sepsis Campaign 2021", "https://doi.org/10.1007/s00134-021-06506-y"), saisie=unique("+Légionelle et pneumocoque", "Mycoplasme et Chlamydia", "Staphylocoque et Klebsiella", "Grippe et VRS")))

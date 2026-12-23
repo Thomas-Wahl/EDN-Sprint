@@ -1596,3 +1596,10 @@ C(Carte("v71-047-14", "047-07", "prises-en-charge", "Un regard qui n’accroche 
     "Orientation",
     "Une cataracte congénitale se traite tôt.",
     ("Société française d’ophtalmologie · Dépistage des troubles visuels de l’enfant", "https://www.sfo-online.fr"), saisie=unique("+Avis ophtalmologique rapide", "Réévaluation à l’entrée en maternelle", "Bilan auditif", "Collyre antiseptique")))
+C(Carte("v71-047-15", "047-34", "sante-publique", "En grande section", "unique", 1,
+    "Consultation obligatoire à 6 ans : que vise-t-elle avant l’entrée au CP ?",
+    ["Dépister les troubles des apprentissages"],
+    ["Vue, audition, langage", "Infirmière scolaire"],
+    "But",
+    "Vision, audition et langage y sont testés.",
+    ("Éducation nationale · Santé des élèves", "https://www.education.gouv.fr"), saisie=unique("+Dépister les troubles des apprentissages", "Mesurer l’âge osseux et le périmètre crânien", "Faire un caryotype", "Doser la ferritine")))

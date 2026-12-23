@@ -551,3 +551,17 @@ C(Carte("v71-185-10", "185-06", "biologie", "Une bosse près de l’albumine", "
     "Profil",
     "Le bloc bêta-gamma évoque la cirrhose.",
     ("Collège français des enseignants en rhumatologie (COFER) et en médecine interne · Référentiel, item 185 Réaction inflammatoire", "https://www.lecofer.org"), saisie=unique("+Hyper-alpha-2", "Hypogammaglobulinémie globale", "Bloc bêta-gamma", "Pic monoclonal")))
+C(Carte("v71-185-11", "185-08", "etiologies", "Au contact de l’anastomose", "unique", 1,
+    "Colectomie il y a douze jours, CRP qui remonte à 180 : que chercher au scanner ?",
+    ["Abcès profond"],
+    ["Drainage radioguidé", "Fièvre oscillante"],
+    "Cause",
+    "Il se draine sous contrôle radiologique.",
+    ("Collège français des enseignants en rhumatologie (COFER) et en médecine interne · Référentiel, item 185 Réaction inflammatoire", "https://www.lecofer.org"), saisie=unique("+Abcès profond", "Œdème de paroi", "Hernie interne", "Lipome mésentérique")))
+C(Carte("v71-185-12", "185-08", "etiologies", "La tempe et la mâchoire", "unique", 1,
+    "VS à 95 chez une femme de 74 ans, cuir chevelu douloureux : quelle vascularite ?",
+    ["Artérite à cellules géantes"],
+    ["Échographie des tempes", "Risque de cécité"],
+    "Vascularite",
+    "Elle peut rendre aveugle en quelques heures.",
+    ("Collège français des enseignants en rhumatologie (COFER) et en médecine interne · Référentiel, item 185 Réaction inflammatoire", "https://www.lecofer.org"), saisie=unique("+Artérite à cellules géantes", "Périartérite noueuse", "Vascularite associée aux IgA", "Maladie de Behçet")))

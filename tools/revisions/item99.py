@@ -1177,3 +1177,17 @@ C(Carte("v71-099-22", "099-14", "medicaments", "Chaque jour, au long cours", "un
     "Situation",
     "L’agenda des crises aide à le décider.",
     ("SFEMC · Recommandations migraine de l’adulte (2021)", "https://doi.org/10.1016/j.neurol.2021.07.006"), saisie=unique("+Crises fréquentes ou invalidantes", "Première crise de la vie", "Aura visuelle isolée", "Céphalée fébrile")))
+C(Carte("v71-099-23", "099-15", "medicaments", "Attendre que la tête fasse mal", "unique", 2,
+    "Zigzags lumineux puis migraine : à quel moment avaler le triptan ?",
+    ["Dès le début de la céphalée"],
+    ["Inefficace pendant l’aura", "Pas plus de 8 jours par mois"],
+    "Moment",
+    "Pris pendant l’aura, il est inefficace.",
+    ("SFEMC · Recommandations migraine de l’adulte (2021)", "https://doi.org/10.1016/j.neurol.2021.07.006"), saisie=unique("+Dès le début de la céphalée", "Dès les premiers zigzags", "Le lendemain", "Avant de dormir chaque soir")))
+C(Carte("v71-099-24", "099-15", "medicaments", "Ne pas renoncer trop vite", "unique", 2,
+    "Sumatriptan décevant une fois : sur combien d’essais juger avant d’en changer ?",
+    ["3 crises"],
+    ["Même dose", "Autre triptan ensuite"],
+    "Nombre",
+    "Un autre triptan peut ensuite réussir.",
+    ("SFEMC · Recommandations migraine de l’adulte (2021)", "https://doi.org/10.1016/j.neurol.2021.07.006"), saisie=unique("+3 crises", "1 crise", "10 crises", "20 crises")))

@@ -757,3 +757,17 @@ C(Carte("v71-082-06", "082-06", "prises-en-charge", "Il confond le rouge et le v
     "Décision",
     "La récupération est lente, parfois incomplète.",
     ("Collège des enseignants de neurologie · Référentiel, troubles visuels d’origine neurologique", "https://www.cen-neurologie.fr"), saisie=unique("+Arrêt de l’éthambutol", "Arrêt de la rifampicine", "Baisse de l’isoniazide", "Ajout de vitamine A")))
+C(Carte("v71-082-07", "082-09", "signes", "Une tache sur fond blanc", "unique", 1,
+    "Rétine pâle et œdémateuse après un embole : comment apparaît la fovéa ?",
+    ["Rouge cerise"],
+    ["Choroïde visible par transparence", "Baisse brutale"],
+    "Aspect",
+    "La choroïde s’y voit par transparence.",
+    ("Collège des ophtalmologistes universitaires de France (COUF) · Ophtalmologie, item 82", "https://www.sfo-online.fr"), saisie=unique("+Rouge cerise", "Noire d’encre", "Jaune citron", "Grise")))
+C(Carte("v71-082-08", "082-12", "seuils", "Moins d’une heure", "unique", 2,
+    "Zigzags lumineux qui s’étendent avant une migraine : quelle durée attendre ?",
+    ["5 à 60 minutes"],
+    ["Extension progressive", "Bilatéral"],
+    "Durée",
+    "Au-delà, un avis neurologique s’impose.",
+    ("Collège des enseignants de neurologie · Référentiel, troubles visuels d’origine neurologique", "https://www.cen-neurologie.fr"), saisie=unique("+5 à 60 minutes", "2 à 10 secondes", "6 à 12 heures", "2 à 3 jours")))

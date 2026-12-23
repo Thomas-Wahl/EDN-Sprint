@@ -861,3 +861,24 @@ C(Carte("v71-042-29", "042-06", "medicaments", "Jusqu’à 51 ans environ", "uni
     "Durée",
     "Il protège l’os et le cœur jusque vers 51 ans.",
     ("ESHRE 2024 · Guideline on premature ovarian insufficiency ; Endocrine Society 2017, functional hypothalamic amenorrhea", "https://www.eshre.eu"), saisie=unique("+Jusqu’à l’âge de la ménopause", "Pendant six mois", "Jusqu’à 70 ans", "Jusqu’à la prochaine grossesse")))
+C(Carte("v71-042-30", "042-08", "etiologies", "La voix qui mue", "unique", 2,
+    "Voix grave, golfes dégarnis, règles disparues en trois mois : quelle origine redouter ?",
+    ["Tumeur virilisante"],
+    ["Ovaire ou surrénale", "SDHA"],
+    "Origine",
+    "Elle siège à l’ovaire ou à la surrénale.",
+    ("Collège des enseignants d’endocrinologie (CEEDMM) · Aménorrhée et hyperprolactinémie", "https://www.sfendocrino.org"), saisie=unique("+Tumeur virilisante", "Anorexie mentale", "Hyperprolactinémie fonctionnelle", "Ménopause précoce")))
+C(Carte("v71-042-31", "042-08", "maladies", "Un bloc enzymatique discret", "unique", 3,
+    "Femme de 22 ans velue, cycles absents, test au Synacthène positif : quel diagnostic ?",
+    ["HCS non classique"],
+    ["Déficit en 21-hydroxylase", "Forme à révélation tardive"],
+    "Diagnostic",
+    "Un déficit partiel en 21-hydroxylase l’explique.",
+    ("Collège des enseignants d’endocrinologie (CEEDMM) · Aménorrhée et hyperprolactinémie", "https://www.sfendocrino.org"), saisie=unique("+HCS non classique", "SOPK", "Syndrome de Turner", "Prolactinome")))
+C(Carte("v71-042-32", "042-08", "imagerie", "Localiser la source", "unique", 2,
+    "Hyperandrogénie majeure d’une femme en aménorrhée : quelle exploration programmer ?",
+    ["Imagerie des ovaires et surrénales"],
+    ["Échographie puis scanner", "Lésion parfois petite"],
+    "Exploration",
+    "Elle associe échographie pelvienne et scanner abdominal.",
+    ("Collège des enseignants d’endocrinologie (CEEDMM) · Aménorrhée et hyperprolactinémie", "https://www.sfendocrino.org"), saisie=unique("+Imagerie des ovaires et surrénales", "IRM cérébrale seule", "Hystérosalpingographie", "Scintigraphie thyroïdienne")))

@@ -771,3 +771,24 @@ C(Carte("v71-260-09", "260-12", "prises-en-charge", "Avant d’ouvrir le robinet
     "Geste",
     "Sinon le liquide s’accumule et la vessie se rompt.",
     ("Collège français des urologues (CFU) · Item 260, hématurie", "https://www.urofrance.org"), saisie=unique("+Décaillotage à la seringue", "Clampage de la sonde", "Massage sus-pubien", "Injection d’héparine")))
+C(Carte("v71-260-10", "260-11", "signes", "Rouge ne veut pas dire sang", "unique", 1,
+    "Bandelette positive pour le sang : que faire avant tout bilan d’hématurie ?",
+    ["Confirmer la présence d’hématies"],
+    ["Examen cytologique", "Seuil 10 par mm³"],
+    "Étape",
+    "Un ECBU la chiffre par mm³.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Item 260, hématurie", "https://www.cuen.fr"), saisie=unique("+Confirmer la présence d’hématies", "Demander d’emblée une cystoscopie", "Doser le PSA", "Programmer un scanner")))
+C(Carte("v71-260-11", "260-11", "etiologies", "La betterave d’hier soir", "unique", 1,
+    "Urines roses, aucun sang au test : quelle cause évoquer ?",
+    ["Coloration alimentaire ou médicamenteuse"],
+    ["Betterave", "Rifampicine"],
+    "Cause",
+    "La rifampicine en est un exemple.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Item 260, hématurie", "https://www.cuen.fr"), saisie=unique("+Coloration alimentaire ou médicamenteuse", "Tumeur de vessie", "Cystite hémorragique", "Glomérulonéphrite")))
+C(Carte("v71-260-12", "260-11", "seuils", "Au-delà, penser au glomérule", "unique", 3,
+    "Hématurie microscopique : quel rapport protéinurique fait appeler le néphrologue ?",
+    ["> 0,5 g/g de créatinine"],
+    ["Cylindres hématiques", "Sans caillots"],
+    "Seuil",
+    "Des cylindres hématiques vont dans le même sens.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Item 260, hématurie", "https://www.cuen.fr"), saisie=unique("+> 0,5 g/g de créatinine", "> 0,05 g/g de créatinine", "> 5 g/g de créatinine", "< 0,15 g/g de créatinine")))

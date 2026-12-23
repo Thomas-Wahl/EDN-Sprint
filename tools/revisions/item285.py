@@ -789,3 +789,10 @@ C(Carte("v71-285-16", "285-06", "biologie", "La couleur au chronomètre", "uniqu
     "Délai",
     "Le ralentisseur du transit est alors efficace.",
     ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 285 Diarrhée chronique", "https://www.snfge.org"), saisie=unique("+Moins de 8 heures", "Plus de 48 heures", "Plus de 24 heures", "Trois jours")))
+C(Carte("v71-285-17", "285-09", "biologie", "Une protéine qui ne se digère pas", "unique", 3,
+    "Œdèmes et albumine basse sans protéinurie : comment prouver la perte dans les selles ?",
+    ["Clairance de l’alpha-1-antitrypsine"],
+    ["Selles des 24 heures et sang", "Maladie de Waldmann"],
+    "Test",
+    "Il compare le taux des selles à celui du sang.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 285 Diarrhée chronique", "https://www.snfge.org"), saisie=unique("+Clairance de l’alpha-1-antitrypsine", "Dosage de l’élastase fécale", "Test au D-xylose", "Calprotectine fécale")))

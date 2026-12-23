@@ -800,3 +800,17 @@ C(Carte("v71-261-18", "261-08", "signes", "Des yeux bouffis", "unique", 1,
     "Siège",
     "On le confond souvent avec une allergie.",
     ("Collège universitaire des enseignants de néphrologie (CUEN) · Néphrologie, item 261 Néphropathies glomérulaires", "https://cuen.fr"), saisie=unique("+Paupières au réveil", "Mains le soir", "Lèvres après le repas", "Cou")))
+C(Carte("v71-261-19", "261-17", "biologie", "Il doit remonter", "unique", 2,
+    "Enfant bouffi, urines brunes après une angine : quel profil du complément attendre ?",
+    ["C3 bas, normalisé avant 8 semaines"],
+    ["Voie alterne", "Contrôle programmé"],
+    "Profil",
+    "Un contrôle à deux mois vérifie son retour à la norme.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Néphrologie, item 261 Néphropathies glomérulaires", "https://cuen.fr"), saisie=unique("+C3 bas, normalisé avant 8 semaines", "C3 bas pendant toute la vie, C4 effondré", "C4 bas isolé", "Complément élevé")))
+C(Carte("v71-261-20", "261-17", "maladies", "Un complément qui reste effondré", "unique", 3,
+    "Néphrite « post-angine » dont le complément ne remonte pas à trois mois : que suspecter ?",
+    ["Glomérulonéphrite membranoproliférative"],
+    ["Biopsie indiquée", "Double contour"],
+    "Diagnostic",
+    "La biopsie montre des doubles contours.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Néphrologie, item 261 Néphropathies glomérulaires", "https://cuen.fr"), saisie=unique("+Glomérulonéphrite membranoproliférative", "Néphrose lipoïdique", "Néphropathie diabétique", "Syndrome d’Alport")))

@@ -779,3 +779,24 @@ C(Carte("v71-130-17", "130-06", "mecanismes", "Plus lent, pas moins savant", "un
     "Fonction",
     "Le vocabulaire et les connaissances restent stables.",
     ("Collège national des enseignants de gériatrie (CNEG) · Référentiel de gériatrie, item 130", "https://www.sfgg.org"), saisie=unique("+Vitesse de traitement", "Connaissances générales", "Compréhension du langage", "Reconnaissance des visages")))
+C(Carte("v71-130-18", "130-07", "maladies", "Aucune au premier rang", "unique", 2,
+    "Diabète, BPCO et arthrose chez un même homme : que signifie « polypathologie » ?",
+    ["Coexistence de plusieurs maladies chroniques"],
+    ["Aucune maladie index", "Fréquente après 75 ans"],
+    "Définition",
+    "Aucune des affections n’y est au centre.",
+    ("HAS 2014 · Prendre en charge une personne âgée polypathologique en soins primaires ; OMS, polymédication", "https://www.has-sante.fr"), saisie=unique("+Coexistence de plusieurs maladies chroniques", "Complications multiples d’une seule maladie", "Prise de cinq médicaments", "Perte d’autonomie")))
+C(Carte("v71-130-19", "130-07", "seuils", "Le seuil le plus bas", "unique", 1,
+    "À partir de combien d’affections parle-t-on de polypathologie ?",
+    ["Au moins deux maladies chroniques"],
+    ["Définition de l’OMS", "Durée prolongée"],
+    "Seuil",
+    "L’OMS retient ce seuil.",
+    ("HAS 2014 · Prendre en charge une personne âgée polypathologique en soins primaires ; OMS, polymédication", "https://www.has-sante.fr"), saisie=unique("+Au moins deux maladies chroniques", "Au moins cinq maladies chroniques", "Une maladie chronique grave", "Dix symptômes")))
+C(Carte("v71-130-20", "130-07", "prises-en-charge", "Une page pour toute l’équipe", "unique", 2,
+    "Femme de 85 ans suivie par six soignants : quel écrit commun rédiger ?",
+    ["Plan personnalisé de santé"],
+    ["PPS", "Rédigé en équipe de ville"],
+    "Document",
+    "Le médecin traitant le rédige avec l’équipe de ville.",
+    ("HAS 2014 · Prendre en charge une personne âgée polypathologique en soins primaires ; OMS, polymédication", "https://www.has-sante.fr"), saisie=unique("+Plan personnalisé de santé", "Certificat médical initial", "Projet d’accueil individualisé", "Protocole de soins infirmiers")))

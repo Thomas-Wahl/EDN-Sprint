@@ -1260,3 +1260,31 @@ C(Carte("v71-105-40", "105-02", "maladies", "Un tracé pour comprendre", "unique
     "Diagnostic",
     "Une benzodiazépine améliore le tracé et le patient.",
     ("ILAE 2015 · Définition et classification de l’état de mal épileptique", "https://doi.org/10.1111/epi.13121"), saisie=unique("+État de mal non convulsif", "Ictus amnésique", "Démence débutante", "Syncope convulsive")))
+C(Carte("v71-105-41", "105-06", "etiologies", "Une cicatrice cérébrale", "unique", 2,
+    "Première crise partielle à 75 ans : quelle origine est la plus probable ?",
+    ["Vasculaire"],
+    ["AVC ancien", "Tumeur ensuite"],
+    "Origine",
+    "Un AVC ancien en est la source habituelle.",
+    ("ILAE 2017 · Classification des crises et des épilepsies", "https://doi.org/10.1111/epi.13709"), saisie=unique("+Vasculaire", "Génétique", "Infectieuse", "Malformative")))
+C(Carte("v71-105-42", "105-06", "imagerie", "Une hyperpnée révélatrice", "unique", 2,
+    "Écolière qui décroche dix secondes, vingt fois par jour : que montre le tracé ?",
+    ["Pointes-ondes à 3 Hz"],
+    ["Généralisées", "Déclenchées par l’hyperpnée"],
+    "Tracé",
+    "L’hyperpnée les déclenche facilement.",
+    ("ILAE 2017 · Classification des crises et des épilepsies", "https://doi.org/10.1111/epi.13709"), saisie=unique("+Pointes-ondes à 3 Hz", "Ondes lentes focales", "Hypsarythmie", "Tracé plat")))
+C(Carte("v71-105-43", "105-06", "germes", "Le ver du porc", "unique", 2,
+    "Crises d’un adulte venant d’Amérique latine, kystes cérébraux calcifiés : quelle parasitose ?",
+    ["Neurocysticercose"],
+    ["Œufs de Taenia solium", "Eau et mains souillées"],
+    "Parasitose",
+    "Elle vient des œufs de Taenia solium.",
+    ("ILAE 2017 · Classification des crises et des épilepsies", "https://doi.org/10.1111/epi.13709"), saisie=unique("+Neurocysticercose", "Échinococcose alvéolaire", "Trichinose", "Anguillulose")))
+C(Carte("v71-105-44", "105-06", "biologie", "Le doigt avant le scanner", "unique", 1,
+    "Convulsion chez un diabétique sous insuline : quelle cause corriger dans la minute ?",
+    ["Hypoglycémie"],
+    ["Glucose capillaire", "Récupération sous G30"],
+    "Cause",
+    "Elle se corrige par du glucosé intraveineux.",
+    ("ILAE 2017 · Classification des crises et des épilepsies", "https://doi.org/10.1111/epi.13709"), saisie=unique("+Hypoglycémie", "Hypercalcémie", "Hypokaliémie", "Alcalose")))
