@@ -2165,6 +2165,7 @@ x Une tumeur de l’os se biopsie n’importe où ⇄ La biopsie se fait en cent
 = Suspicion de tumeur osseuse maligne : bilan biologique ? ⇒ Calcémie ; Électrophorèse des protéines ; PSA chez l’homme ; Phosphatases alcalines
 ~ Os tumoral : que doser ?
 ~ Lésion osseuse suspecte : quelles prises de sang ?
+~ Fémur rongé sur la radiographie : quels tubes orientent vers l’origine ?
 
 @ r61-tos-q3-res1
 = Tumeur osseuse suspecte de sarcome : réseau national vers lequel orienter ? ⇒ RESOS / NETSARC
@@ -2827,6 +2828,7 @@ x L’âge seul interdit l’opération ⇄ L’état général compte plus que 
 ~ Nodule au bord du poumon, fibroscopie impossible : comment le prélever ?
 ~ Tumeur collée à la paroi thoracique : quel geste pour l’histologie ?
 - Biopsie hépatique / Expectoration unique
+~ Nodule de 2 cm sous la plèvre : par quelle voie obtenir l’histologie ?
 
 @ r61-kbp-v-radio2
 = Radiographie de face évocatrice d’un cancer bronchique : signes ? ⇒ Opacité spiculée ; Atélectasie lobaire ; Élargissement médiastinal
@@ -3032,6 +3034,7 @@ x Un hippocratisme récent est banal ⇄ Un hippocratisme récent fait faire une
 = Associez la cible à la technique de prélèvement. ⇒ Ganglion médiastinal : EBUS
 ~ Où piquer, avec quoi, dans un cancer du poumon ?
 ~ Relie chaque cible à la bonne technique de biopsie.
+~ Ganglion du médiastin, tumeur périphérique, échec endoscopique : quelle technique de prélèvement ?
 
 @ r61-kbp-y-di2
 = Carcinome non à petites cellules non épidermoïde avancé : vrai ou faux ? ⇒ Vrai
@@ -3225,12 +3228,14 @@ x Le cannabis fumé est sans effet ⇄ Le cannabis fumé augmente le risque
 ~ À quoi sert le profil moléculaire d’un cancer bronchique ?
 ~ Biopsie de poumon : quel but au séquençage tumoral ?
 - Prévoir la transfusion / Identifier la bactérie / Calculer le TNM
+~ Adénocarcinome bronchique métastatique : pourquoi analyser l’ADN de la tumeur ?
 
 @ r61-v70-309-25
 = ADN tumoral circulant : sur quel prélèvement le cherche-t-on ? ⇒ Sang
 ~ Biopsie liquide : quel échantillon prélever ?
 ~ Tumeur inaccessible à la biopsie : où chercher la mutation EGFR ?
 - Urines du soir / Cheveux / Larmes
+~ Recherche d’une mutation sans nouvelle biopsie : quel échantillon envoyer ?
 
 @ r61-v70-309-26
 = Pleurésie chez un cancéreux du poumon : quel examen prouve le stade IV ? ⇒ Cytologie pleurale
@@ -3244,18 +3249,21 @@ x Le cannabis fumé est sans effet ⇄ Le cannabis fumé augmente le risque
 ~ Biopsie sous scanner du poumon : quel risque de décollement pleural ?
 ~ Combien de ponctions pulmonaires se compliquent de pneumothorax ?
 - Environ 0,1 % / Moins de 0,01 % / Environ 100 %
+~ Radiographie systématique après une ponction de nodule : quel taux de pneumothorax ?
 
 @ r61-v70-309-28
 = Tumeur visible seulement en périphérie : quel guidage de biopsie ? ⇒ Scanner
 ~ Nodule sous-pleural : par quelle imagerie guider l’aiguille ?
 ~ Quel examen guide la ponction d’un nodule à distance des bronches ?
 - Lampe de Wood / Radiographie standard / Scintigraphie
+~ Aiguille à travers la paroi jusqu’au nodule : sous quel contrôle d’imagerie ?
 
 @ r61-v70-309-29
 = Cancer bronchique : quel marqueur neuroendocrine à petites cellules ? ⇒ NSE
 ~ Quel marqueur sanguin s’élève dans le carcinome à petites cellules ?
 ~ Énolase neuronale : quelle abréviation de marqueur ?
 - CA 125 / HCG / CA 15-3
+~ Hile énorme et hyponatrémie : quel marqueur tumoral pourrait être élevé ?
 
 @ r61-v70-309-30
 = Cancer à petites cellules : quel traitement principal ? ⇒ Chimiothérapie
@@ -5932,6 +5940,7 @@ x Le tamoxifène protège de la phlébite ⇄ Le tamoxifène augmente le risque 
 ~ Tumeur du sein : dans quelle région chercher le premier ganglion ?
 ~ Où draine principalement la glande mammaire ?
 - Poplité / Médiastinal postérieur / Occipital
+~ Curage ou ganglion sentinelle dans le cancer du sein : dans quel territoire ?
 
 @ r61-v70-312-04
 = Cancer du sein HER2 positif : quel organe est touché par des métastases plus fréquentes ? ⇒ Cerveau
@@ -5956,6 +5965,7 @@ x Le tamoxifène protège de la phlébite ⇄ Le tamoxifène augmente le risque 
 ~ Sein conservé et irradié : quelle zone surveiller surtout ?
 ~ Où se situe d’ordinaire la récidive mammaire homolatérale ?
 - Pli sous-mammaire opposé / Dos
+~ Suivi après chirurgie conservatrice du sein : où la rechute locale siège-t-elle d’abord ?
 
 @ r61-v70-312-08
 = Métastase pleurale du sein : comment se révèle-t-elle ? ⇒ Dyspnée progressive
@@ -6687,6 +6697,7 @@ x Le tamoxifène protège de la phlébite ⇄ Le tamoxifène augmente le risque 
 = Leucémie de l’enfant : signes cliniques d’appel ? ⇒ Douleurs osseuses ; Pâleur ; Hépatosplénomégalie
 ~ Enfant leucémique : quels signes au début ?
 ~ Quels signes d’examen font craindre une leucémie chez l’enfant ?
+~ Fatigue, fièvre et jambes douloureuses à 5 ans : quels signes d’une hémopathie ?
 
 @ r61-lam-c-gra2
 = Leucémie aiguë avec CIVD sévère : type à évoquer ? ⇒ LAM3 promyélocytaire
@@ -8113,6 +8124,7 @@ x Le VIH ne se teste pas ⇄ Le VIH se teste
 ~ Myélome : à quoi ressemble l’anémie ?
 ~ Plasmocytes dans la moelle : que dit la NFS ?
 - Régénérative avec sphérocytes / Absente dans tous les cas
+~ Hémoglobine à 9 g/dL au diagnostic d’un myélome : comment caractériser l’anémie ?
 
 @ r61-mye-q2-hca1
 = Hypercalcémie sévère : ordonnez le traitement. ⇒ Ordre
@@ -8985,6 +8997,7 @@ x L’alcool est son champ principal ⇄ Les substances psychoactives, hors alco
 = Médicament contrefait : caractéristiques possibles ? ⇒ Absence de principe actif ; Mauvais dosage ; Substances toxiques ; Faux historique de distribution
 ~ Faux médicament : que peut-il contenir ou cacher ?
 ~ Médicament acheté sur un site douteux : quelles anomalies ?
+~ Comprimés achetés sans ordonnance sur internet : quels défauts redouter ?
 
 @ r61-iatr-p-age1
 = Effets indésirables médicamenteux du sujet âgé : vrai ? ⇒ Présentation souvent atypique ; Risque croissant avec le nombre de médicaments ; Doses adaptées au Cockcroft-Gault
@@ -9420,6 +9433,7 @@ x Au-dessus de 10 g/dL on transfuse souvent ⇄ Au-dessus de 10 g/dL on transfus
 = Plasma frais congelé : indications ? ⇒ Hémorragie massive ; CIVD avec saignement ; Échanges plasmatiques du PTT
 ~ Quand transfuser du plasma ?
 ~ Plasma frais congelé : dans quelles situations ?
+~ Facteurs de coagulation à remplacer : quels motifs pour du plasma ?
 
 @ r61-tf-h-cgr1
 = Indications de CGR irradiés ? ⇒ Greffe de cellules souches ; Fludarabine ; Déficit immunitaire cellulaire
@@ -9577,6 +9591,7 @@ x Au-dessus de 10 g/dL on transfuse souvent ⇄ Au-dessus de 10 g/dL on transfus
 ~ Groupe O : quels anticorps dans le plasma ?
 ~ Pourquoi un sujet O ne reçoit-il que du sang O ?
 - Aucun / Anti-AB seulement après transfusion
+~ Donneur dit universel de globules : que contient pourtant son plasma ?
 
 @ r61-tf-q-gr2
 = Femme en âge de procréer transfusée : compatibilité à respecter en plus de l’ABO ? ⇒ Phénotype RH-Kell
@@ -10960,6 +10975,7 @@ x Le sport augmente le besoin d’insuline ⇄ Le sport diminue le besoin d’in
 ~ Coronarien qui cesse son bisoprolol d’un coup : que risque-t-il ?
 ~ Pourquoi diminuer progressivement un bêtabloquant ?
 - Hypotension / Chute des plaquettes / Goutte
+~ Ordonnance de bisoprolol oubliée en vacances par un coronarien : quel danger ?
 
 @ r61-v70-330-07
 = Quel bêtabloquant utiliser dans l’hyperthyroïdie ? ⇒ Propranolol
@@ -14711,6 +14727,7 @@ x La vision est perdue d’emblée ⇄ La vision est en général conservée
 = Coma fébrile : séquence des examens en urgence ? ⇒ Antibiothérapie avant imagerie si ponction différée ; EEG si état de mal non convulsif suspecté ; Ponction lombaire après imagerie si HTIC
 ~ Coma avec fièvre : que faire, dans quel ordre ?
 ~ Comateux fébrile : comment enchaîner examens et antibiotique ?
+~ Glasgow à 8 et 39,5 °C : quel enchaînement entre examens et traitement ?
 
 @ r61-coma-i-cpl2
 = Coma découvert au sol après plusieurs heures : complications à rechercher ? ⇒ Rhabdomyolyse ; Syndrome des loges ; Hypothermie ; Pneumopathie d’inhalation
@@ -14745,6 +14762,7 @@ x La vision est perdue d’emblée ⇄ La vision est en général conservée
 = Coma : urgences extrêmes à identifier d’emblée ? ⇒ Hypoglycémie ; Engagement cérébral ; Détresse respiratoire
 ~ Coma : que faut-il traiter dans la minute ?
 ~ Comateux : quelles urgences vitales chercher tout de suite ?
+~ Glasgow à 6 à l’arrivée : quelles causes corriger dans les premières minutes ?
 
 @ r61-coma-q-hy1
 = Coma hypoglycémique de l’enfant : dose de glucosé à 10 % IV ? ⇒ 2 à 3 mL/kg
@@ -15050,6 +15068,7 @@ x Une bouche intacte exclut une brûlure de l’œsophage ⇄ Une bouche intacte
 = Intoxication digitalique : indications des fragments Fab ? ⇒ Kaliémie > 5 mmol/L ; Arythmie ventriculaire ; Bradycardie résistante à l’atropine
 ~ Trop de digoxine : quand donner l’antidote ?
 ~ Quels signes imposent les anticorps antidigoxine ?
+~ Digoxinémie très haute, pouls à 35/min : quels critères pour les fragments Fab ?
 
 @ r61-tox-b3-esm1
 = Effet stabilisant de membrane : molécules en cause hors tricycliques ? ⇒ Carbamazépine ; Chloroquine ; Propranolol
@@ -15204,6 +15223,7 @@ x Les médicaments sont rarement en cause ⇄ Les médicaments sont souvent en c
 = Associer chaque intoxication cardiotrope à son traitement spécifique ⇒ Appariement
 ~ Relie chaque toxique du cœur à son traitement.
 ~ Intoxication grave par un cardiotrope : quel remède précis ?
+~ Digitalique, bêtabloquant ou inhibiteur calcique en excès : quel antidote pour chacun ?
 
 @ r61-tox-l3-enf1
 = Intoxication de l’enfant : toxiques dangereux à faible dose ? ⇒ Buprénorphine ; Sulfamide hypoglycémiant ; Antidépresseur tricyclique
@@ -17610,6 +17630,7 @@ x Le tabac ne joue pas avant 50 ans ⇄ Le tabac est la première cause avant 50
 ~ Quel ordre de grandeur annuel pour les infarctus français ?
 ~ Épidémiologie : quel nombre annuel de crises cardiaques en France ?
 - Environ 500 / Environ 5 millions / Environ 20 000
+~ Syndromes coronariens et SAMU : combien d’infarctus chaque année dans le pays ?
 
 @ r61-v70-339-04
 = Infarctus chez la femme jeune : quel facteur de risque évitable domine ? ⇒ Tabac
@@ -26403,6 +26424,7 @@ x Les phosphatases alcalines sont élevées en règle ⇄ Les phosphatases alcal
 ~ Œdème de Quincke sans histamine : vrai ou faux ?
 x L’adrénaline est très efficace ⇄ L’adrénaline est inefficace
 x Il disparaît en une heure ⇄ Il dure 24 à 72 heures
+~ Gonflement du visage résistant à l’adrénaline : quelles affirmations sont exactes ?
 
 @ r61-avc-x2-irm1
 = IRM de l’AVC ischémique aigu : vrai ou faux ? ⇒ Vrai/Faux
@@ -27137,6 +27159,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ IRA : à partir de quelle kaliémie dialyser sans attendre ?
 ~ Quelle hyperkaliémie impose une dialyse en urgence ?
 - Supérieure à 5,5 mmol/L sans traitement préalable / Supérieure à 4 mmol/L / Inférieure à 2,5 mmol/L
+~ Anurie et potassium résistant au traitement médical : quel chiffre fait dialyser ?
 
 @ r61-llcx-n3-def1
 = Leucémie lymphoïde chronique : seuil de lymphocytose B clonale ? ⇒ ≥ 5 G/L
@@ -27631,6 +27654,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Comateux fébrile couvert de purpura : quel premier geste ?
 ~ Méningococcémie probable et coma : que faire avant tout examen ?
 - Fond d’œil d’abord / Attente de l’hémoculture / EEG en urgence
+~ Coma, 40 °C, taches nécrotiques des jambes : que faire avant le scanner ?
 
 @ r61-ccr-e3-acp1
 = Compte rendu ACP : signification de R1 ? ⇒ Reliquat tumoral microscopique
@@ -27810,12 +27834,14 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quelle voie rend la vincristine mortelle ?
 ~ Vincristine : quelle confusion de voie faut-il empêcher ?
 - Injection sous-cutanée / Perfusion diluée / Injection par chambre implantable
+~ Seringue de vincristine et ponction lombaire le même jour : quel drame prévenir ?
 
 @ r61-lam-c-enf2
 = Enfant qui refuse de marcher avec cytopénies : diagnostic à évoquer ? ⇒ Leucémie aiguë
 ~ Enfant qui boite, pâle avec des bleus : que craindre ?
 ~ Douleurs osseuses et plaquettes basses chez un enfant : quel diagnostic ?
 - Rachitisme / Purpura rhumatoïde / Maladie de Legg-Calvé-Perthes
+~ Boiterie à 4 ans, pâleur, plaquettes à 30 G/L : quel diagnostic ?
 
 @ r61-trau-e-tc1
 = Traumatisé sévère : orientation ? ⇒ Trauma center
@@ -28712,6 +28738,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Mesures de prévention des dysfonctionnements du circuit du médicament ? ⇒ Prescription informatisée ; Conciliation médicamenteuse ; Règle des 5 B ; Double vérification des médicaments à haut risque
 ~ Comment sécuriser le circuit du médicament ?
 ~ Éviter les erreurs entre prescription et prise : quelles mesures ?
+~ De l’ordonnance au lit du malade : quelles barrières contre l’erreur ?
 
 @ lot-303-05
 = Indications de la recherche d’Helicobacter pylori ? ⇒ Ulcère gastroduodénal ; Lymphome du MALT ; Apparenté au premier degré d’un cancer gastrique ; Anémie ferriprive inexpliquée
@@ -29923,21 +29950,25 @@ x La dilution est faible ⇄ La dilution est extrême
 = Associer chaque image radiographique à la lésion thoracique. ⇒ Appariement
 ~ Radio du thorax traumatisé : quelle lésion pour quelle image ?
 ~ Relie chaque signe radiologique à l’épanchement.
+~ Hyperclarté, ligne de Damoiseau, médiastin dévié : quelle lésion après un choc ?
 
 @ lot-341-12
 = Associe chaque complication à sa période de survenue habituelle. ⇒ Resaignement : premières heures ; hydrocéphalie aiguë : précoce ; vasospasme : J4-J14
 ~ Après une hémorragie méningée : quand survient chaque complication ?
 ~ Relie chaque complication de rupture d’anévrisme à son délai.
+~ Resaignement, vasospasme, hydrocéphalie : à quel moment les attendre ?
 
 @ r61-hmen-x2-cpl1
 = Associer chaque complication de l’hémorragie méningée à son mécanisme. ⇒ Appariement
 ~ Hémorragie méningée : comment naît chaque complication ?
 ~ Relie chaque suite d’hémorragie méningée à son mécanisme.
+~ Anévrisme rompu, complications en série : quelle explication pour chacune ?
 
 @ r61-ira-u2-dia1
 = Associer chaque principe d’épuration à sa définition. ⇒ Appariement
 ~ Dialyse : que désigne chaque principe ?
 ~ Diffusion, ultrafiltration, dialyse péritonéale : relie chacune à son mécanisme.
+~ Solutés, eau, péritoine : quel phénomène physique pour chaque épuration ?
 
 @ r61-ira-d3-gnrp1
 = Type de GNRP et marqueur : appariez. ⇒ Appariement
@@ -30657,6 +30688,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Anaphylaxie avec détresse respiratoire : ordonner la prise en charge. ⇒ Ordre
 ~ Choc allergique avec gêne respiratoire : quel traitement d’abord ?
 ~ Ordonne les traitements d’une anaphylaxie respiratoire.
+~ Sibilants et collapsus après une piqûre de guêpe : quel soin en tête, lequel ensuite ?
 
 @ lot-338-01
 = Ordonne les étapes d’une anaphylaxie IgE-dépendante. ⇒ Sensibilisation, IgE sur mastocytes, réexposition, dégranulation
@@ -33268,6 +33300,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Témoin redressant tout de suite une personne évanouie : quelle position fallait-il ?
 ~ Mariage en plein soleil, invité évanoui, pouls présent : quelle position ?
 - Tête en bas / Accroupie / Assise sur une chaise
+~ Syncope vagale au soleil : comment placer le corps pour un retour rapide ?
 
 @ r61-v71-340-20
 = Quel facteur traiter en priorité pour prévenir un premier AVC ? ⇒ HTA
@@ -33584,6 +33617,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Comment prévenir une seconde chute après un malaise vagal ?
 ~ Donneur de sang pâle, voile noir, sueurs : quelle position immédiate ?
 - Accroupie, bras levés / Assise au bord du lit / Sur la pointe des pieds
+~ Malaise à la vue du sang, pouls lent : dans quelle position le laisser ?
 
 @ r61-v71-315-01
 = Quel examen distingue blastes lymphoïdes et myéloïdes ? ⇒ Cytométrie en flux
@@ -34081,6 +34115,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quels organes relie la sonde double J ?
 ~ Radio d’abdomen, long fil avec une boucle à chaque bout : où sont-elles ?
 - Foie et duodénum / Uretère et péritoine / Rein et côlon
+~ Sonde JJ bien placée sur le cliché : où voit-on chaque extrémité ?
 
 @ r61-v71-350-01
 = À quel délai juge-t-on l’antibiotique d’un érysipèle ? ⇒ 72 heures
@@ -34581,6 +34616,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Que montre une radiographie quand les ostéoclastes sont suractivés ?
 ~ Cancer du sein, fémur douloureux, trou à l’emporte-pièce : quel aspect ?
 - Condensation / Pincement / Chondrocalcinose
+~ Hypercalcémie et vertèbres trouées : quel type d’image osseuse ?
 
 @ r61-v71-305-03
 = Quel cancer naît d’une muqueuse de Barrett ? ⇒ Adénocarcinome de l’œsophage
@@ -34607,6 +34643,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quelle région du cou palpe-t-on pour un cancer abdominal ou mammaire diffusé ?
 ~ Cancer gastrique, nodule dur à la base du cou à gauche : quel territoire ?
 - Creux poplité / Région occipitale / Creux épigastrique
+~ Nodule juste au-dessus du premier arc costal, à gauche : quelle région du cou ?
 
 @ r61-v71-301-08
 = Quelle anomalie plane du côlon droit mène au cancer par méthylation ? ⇒ Lésion festonnée sessile
@@ -35059,6 +35096,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Où traiter une infection de la main chez un diabétique très déséquilibré ?
 ~ HbA1c à 12 %, abcès du pouce, acétone positive : quelle orientation ?
 - Retour avec antalgiques / Soins de pédicure / Hôpital de jour dans un mois
+~ Phlegmon digital et glycémies à 4 g/L : dans quel cadre le soigner ?
 
 @ r61-v71-349-05
 = Dermohypodermite sous antibiotique oral : quel délai d’échec fait adresser aux urgences ? ⇒ 48 à 72 heures
@@ -35662,12 +35700,14 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Pyonéphrose : quel geste urologique ne peut attendre ?
 ~ Anurie depuis hier, un seul rein, calcul de 9 mm : quel geste urgent ?
 - Dialyse isolée / Urétéroscopie programmée / Pose d’une sonde vésicale
+~ Obstacle urétéral et sepsis : que faire en urgence, avant toute lithotritie ?
 
 @ r61-v71-348-34
 = Diurèse massive après sondage d’une rétention : que craindre ? ⇒ Déshydratation et troubles ioniques
 ~ Polyurie osmotique après obstruction : quelles conséquences surveiller ?
 ~ Sondé hier, 9 litres d’urines depuis, pouls à 110 : que craindre ?
 - Hémorragie et anémie / Acidose respiratoire et coma / Hyperglycémie et cétose
+~ Levée d’obstacle, 400 mL d’urines par heure : quelles conséquences prévenir ?
 
 @ r61-v71-302-05
 = Tache noire asymétrique et polychrome du dos : que faire d’emblée ? ⇒ Exérèse complète
@@ -35885,12 +35925,14 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel délai limite la perfusion d’un plasma dégelé ?
 ~ Hémorragie de la délivrance, plasmas dégelés trop tôt : combien de temps restent-ils valables ?
 - 3 semaines / 2 mois / 6 semaines
+~ Plasma décongelé conservé au froid : quelle durée de validité ?
 
 @ r61-v71-329-08
 = Culots, plaquettes, plasma : à quel moment retire-t-on les leucocytes en France ? ⇒ Toujours, dès le don
 ~ Faut-il demander la déleucocytation sur l’ordonnance de sang ?
 ~ L’interne hésite à cocher « déleucocyté » : quand cela se fait-il ?
 - Après trois transfusions / Chez l’enfant seulement / En cas de fièvre
+~ Leucocytes des produits sanguins : quand l’EFS les enlève-t-il ?
 
 @ r61-v71-304-05
 = Image hépatique vue par l’échographiste : comment la caractériser ? ⇒ Imagerie en coupe injectée
@@ -36238,6 +36280,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel os touche-t-on quand l’infection de la pulpe diffuse en profondeur ?
 ~ Index suintant depuis un mois, radiographie rongée au bout : quel os ?
 - Pisiforme / Ulna / Capitatum
+~ Panaris négligé avec ostéite : quel os de l’index est atteint ?
 
 @ r61-v71-349-17
 = Doigt collecté opéré chez un adulte sain : quelle place pour les antibiotiques ? ⇒ Aucune
@@ -36251,6 +36294,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel antibiotique oral réduit les échecs après drainage d’une grosse collection ?
 ~ Fesse incisée, cavité de 6 cm, SARM possible : quel comprimé ?
 - Amoxicilline seule / Nitrofurantoïne / Doxycycline topique
+~ Abcès cutané volumineux incisé : quel lincosamide associer ?
 
 @ r61-v71-318-09
 = Lymphocytose à 7 G/L depuis un an, 70 ans : quel examen ? ⇒ Immunophénotypage sanguin
@@ -36742,6 +36786,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel opioïde faible provoque des convulsions même à dose usuelle ?
 ~ Première crise à 30 ans, douleur dentaire traitée depuis trois jours : quel comprimé ?
 - Ibuprofène / Phloroglucinol / Oxycodone
+~ Seuil épileptogène abaissé : quel antidouleur opioïde éviter ?
 
 @ r61-v71-350-24
 = Placard rouge fébrile, 85/50 mmHg, marbrures : quel motif d’hospitalisation ? ⇒ Signes de sepsis
@@ -37437,6 +37482,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel contrôle à l’urée marquée fait-on après le traitement ?
 ~ Antibiotiques terminés pour un ulcère duodénal, plus de douleur : quel contrôle ?
 - Aucun contrôle / Frottis / Sérologie à un an
+~ Ulcère à Helicobacter traité : comment vérifier la guérison, sans fibroscopie ?
 
 @ r61-v71-317-06
 = Transcrit BCR-ABL dans le sang : quelle hémopathie ? ⇒ Leucémie myéloïde chronique

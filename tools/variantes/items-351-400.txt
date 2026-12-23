@@ -14,11 +14,13 @@
 ~ Les parents font hospitaliser leur ado en psychiatrie : quel statut ?
 ~ Mineur en psychiatrie avec l’accord des parents : quel régime ?
 - Rétention de sûreté / Placement judiciaire
+~ Adolescent admis en pédopsychiatrie, père et mère d’accord : quel cadre légal ?
 
 @ r61-agit-b3-pi1
 = Soins psychiatriques en péril imminent : conditions ? ⇒ Absence de tiers joignable ; Certificat d’un médecin extérieur ; Consentement impossible
 ~ Aucun proche à joindre et danger pour lui : quelles conditions d’hospitalisation ?
 ~ Péril imminent : que faut-il réunir ?
+~ Homme délirant, seul au monde, refusant l’hôpital : quelles conditions pour l’admettre ?
 
 @ r61-agit-bda
 = Caractéristiques d’un épisode délirant aigu (trouble psychotique bref) ? ⇒ Début brutal ; Délire polymorphe ; Durée inférieure à un mois ; Fluctuations
@@ -2799,6 +2801,7 @@ x Un ulcère est impossible avant 10 ans ⇄ Un ulcère est possible avant 10 an
 ~ Hématémèse stabilisée : quand passer la caméra ?
 ~ Ulcère qui a saigné, tension correcte : délai de l’endoscopie ?
 - Dans l’heure, sans réanimation / Après 5 jours d’IPP
+~ Méléna, pouls et tension corrigés : combien de temps avant la fibroscopie ?
 
 @ r61-hdig-q-ulc2
 = Hématémèse après vomissements répétés, alcoolisation : diagnostic ? ⇒ Syndrome de Mallory-Weiss
@@ -3811,6 +3814,7 @@ x Le patient a très faim ⇄ Le patient n’a pas faim
 ~ Appendice perforé : quelle flore doit couvrir le traitement ?
 ~ Quel spectre antibiotique pour une péritonite d’origine colique ?
 - Mycoplasmes et Chlamydia / Pseudomonas seul / Listeria seule
+~ Pus appendiculaire dans le ventre : contre quelles bactéries prescrire ?
 
 @ r61-v70-356-06
 = Péritonite appendiculaire opérée : quelle durée d’antibiotique ? ⇒ Environ 5 jours
@@ -3829,6 +3833,7 @@ x Le patient a très faim ⇄ Le patient n’a pas faim
 ~ Appendicite simple au bloc : combien d’injections antibiotiques ?
 ~ Quel moment pour l’antibioprophylaxie d’une appendicectomie ?
 - Le lendemain / À la fermeture / Une semaine en relais
+~ Ablation d’un appendice non perforé : combien de céfoxitine, et quand ?
 
 @ r61-v70-356-09
 = Nourrisson fébrile, vomissements, cuisse droite fléchie : que suspecter ? ⇒ Appendicite
@@ -4326,6 +4331,7 @@ x Un enfant qui ne bouge plus va mieux ⇄ Un enfant figé dans son lit inquièt
 = Associer chaque type de péritonite à sa définition. ⇒ Appariement
 ~ Péritonite primaire, secondaire, tertiaire : que veut dire chacune ?
 ~ Relie chaque péritonite à son origine.
+~ Ascite, perforation ou infection qui persiste : à quel type de péritonite chacune correspond-elle ?
 
 @ r61-peri-t3-age1
 = Péritonite chez le sujet âgé : présentation trompeuse habituelle ? ⇒ Simple défense sans contracture
@@ -5096,6 +5102,7 @@ x L’IRM ne voit pas les calculs du cholédoque ⇄ La bili-IRM voit les calcul
 = Épiglottite de l’enfant : signes ? ⇒ Position assise penchée en avant ; Hypersialorrhée ; Fièvre élevée
 ~ Enfant très fébrile qui bave et refuse de s’allonger : quels signes chercher ?
 ~ Épiglottite : à quoi la reconnaître ?
+~ Enfant non vacciné, voix étouffée, détresse rapide : quels signes imposent de ne pas l’allonger ?
 
 @ r61-dra-c3-epui1
 = Détresse respiratoire : signes d’épuisement ? ⇒ Respiration abdominale paradoxale ; Bradypnée secondaire ; Pauses respiratoires
@@ -5786,6 +5793,7 @@ x L’âge typique est 10 ans ⇄ L’âge typique est de 1 à 3 ans
 ~ Condensation du poumon : que dessinent les bronches encore perméables ?
 ~ Quel aspect dans l’opacité affirme son origine alvéolaire ?
 - Lyse d’un arc costal / Double contour / Croissant gazeux
+~ Bronchogramme : à quoi ressemble-t-il au sein d’une condensation ?
 
 @ r61-v70-359-15
 = Opacité qui efface le bord droit du cœur : quel lobe ? ⇒ Lobe moyen
@@ -7510,6 +7518,7 @@ x On traite sans reprendre au bloc ⇄ Une reprise au bloc est en général néc
 = Associe chaque forme à sa caractéristique. ⇒ Pouteau-Colles : postérieure ; Goyrand-Smith : antérieure ; marginale antérieure : instable ; enfant : motte de beurre
 ~ Relie chaque fracture du poignet à son déplacement.
 ~ Colles, Smith, marginale : quel trait pour chacune ?
+~ Radius distal cassé vers l’arrière ou vers l’avant : quel éponyme pour quel trait ?
 
 @ lot-363-20
 = Traitement orthopédique ou chirurgical ? ⇒ Orthopédique : non déplacée, stable ; chirurgical : déplacée, instable, articulaire
@@ -7695,6 +7704,7 @@ x On traite sans reprendre au bloc ⇄ Une reprise au bloc est en général néc
 ~ Personne âgée au sol, jambe courte et pied tourné en dehors : quel diagnostic ?
 ~ Chute de sa hauteur, impossible de se lever, pied en dehors : que suspecter ?
 - Fracture du tibia / Entorse du genou
+~ Raccourcissement et rotation externe du membre à 87 ans : quel diagnostic ?
 
 @ r61-frac-u-fp2
 = Fracture du fémur proximal : vrai ou faux ? ⇒ Marche possible si engrenée
@@ -7819,6 +7829,7 @@ x On attend une semaine pour opérer ⇄ On opère si possible dans les 48 heure
 ~ Chute, douleur inguinale et radiographie normale : que demander ?
 ~ Quel examen trouve une fracture occulte du col ?
 - EMG / Densitométrie / Artériographie
+~ Aînée qui ne peut plus appuyer, cliché normal : quel examen avant de conclure ?
 
 @ r61-v70-363-04
 = Classification de Garden : que décrit le stade I ? ⇒ Fracture engrenée en valgus
@@ -8221,12 +8232,14 @@ x Un plâtre serré soulage la douleur ⇄ Une douleur sous plâtre fait ouvrir 
 ~ Coude douloureux à 7 ans : clichés comparatifs systématiques ?
 ~ L’imagerie bilatérale est-elle utile à chaque fracture pédiatrique ?
 - Oui, toujours / Non, sauf la nuit / Oui, pour l’assurance
+~ Avant-bras cassé à 8 ans : clichés de l’autre bras utiles ?
 
 @ r61-v70-364-05
 = Maltraitance suspectée avant 2 ans : quels clichés ? ⇒ Squelette entier
 ~ Nourrisson aux ecchymoses multiples : quelle étendue radiographique ?
 ~ Quelle exploration osseuse chez un bébé suspect de sévices ?
 - Thorax seul / Colonne seule / Bassin
+~ Fractures d’âges différents redoutées à 9 mois : que radiographier ?
 
 @ r61-v70-364-06
 = Enfant boiteux, tibia normal à la radiographie : quelle fracture en spirale possible ? ⇒ Sous-périostée
@@ -8239,6 +8252,7 @@ x Un plâtre serré soulage la douleur ⇄ Une douleur sous plâtre fait ouvrir 
 ~ Coude déformé de l’enfant : quel pouls noter avant le bloc ?
 ~ Quel pouls distal explore l’artère brachiale ?
 - Temporal / Poplité / Axillaire
+~ Main pâle après une fracture du coude à 6 ans : quel pouls chercher au poignet ?
 
 @ r61-v70-364-08
 = Enfant incapable de former un « O » pouce-index : quel nerf ? ⇒ Interosseux antérieur
@@ -8435,6 +8449,7 @@ x Un plâtre serré soulage la douleur ⇄ Une douleur sous plâtre fait ouvrir 
 = Contention et segment immobilisé : appariez. ⇒ Appariement
 ~ Plâtre : que bloque chaque modèle ?
 ~ Relie chaque plâtre à la mobilité du coude ou du poignet.
+~ Plâtre long ou manchette : que laisse bouger chaque modèle ?
 
 @ r61-plat-m-tvp1
 = Thrombose veineuse sous plâtre : vrai ou faux ? ⇒ Évaluer
@@ -8467,6 +8482,7 @@ x On rappelle le patient dans une semaine ⇄ On voit le patient le jour même
 = Syndrome des loges suspecté sous plâtre : ordonnez la conduite. ⇒ Fendre le plâtre et le matelassage
 ~ Douleur atroce sous plâtre : dans quel ordre agir ?
 ~ Remets en ordre la conduite devant un syndrome des loges sous plâtre.
+~ Doigts gonflés et insensibles sous plâtre : que faire d’abord, et si rien ne change ?
 
 @ r61-plat-p-urg2
 = Immobilisation plâtrée du membre inférieur : prévention à discuter ? ⇒ Anticoagulation préventive
@@ -9965,18 +9981,21 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Maison riche en radon : quel cancer craindre ?
 ~ Quelle maladie provoque le radon inhalé ?
 - Cancer de la vessie / Mélanome / Mésothéliome pleural
+~ Gaz radioactif des sous-sols bretons : quelle maladie favorise-t-il ?
 
 @ r61-envi-q3-rad1
 = Radon : rang parmi les causes de cancer du poumon ? ⇒ 2e après le tabac
 ~ Cancer du poumon : quelle place pour le radon ?
 ~ Où se classe le radon parmi les causes de cancer bronchique ?
 - 4e / 10e / 8e
+~ Cancer bronchique d’un non-fumeur : quel rang pour le radon ?
 
 @ r61-envi-t3-co1
 = Appareils à combustion défectueux au domicile : polluant en cause ? ⇒ Monoxyde de carbone
 ~ Chaudière mal réglée et maux de tête familiaux : quel gaz ?
 ~ Quel polluant tue en silence près d’un poêle mal ventilé ?
 - Formaldéhyde / Ozone / Dioxyde d’azote
+~ Toute une famille nauséeuse un soir d’hiver, poêle allumé : quel gaz ?
 
 @ r61-pa-achille
 = Test confirmant cliniquement une rupture du tendon d’Achille ? ⇒ Test de Thompson
@@ -10144,6 +10163,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 = Polluants principaux de l’air extérieur ? ⇒ Particules fines ; Dioxyde d’azote ; Ozone
 ~ Air de la ville : quels polluants ?
 ~ Pollution atmosphérique : quels composants principaux ?
+~ Pic de pollution annoncé en ville : quelles substances mesure-t-on ?
 
 @ r61-pa-cheville
 = Signes de gravité d’une entorse latérale de cheville ? ⇒ Craquement ; Œdème immédiat en œuf de pigeon ; Ecchymose ; Appui impossible
@@ -10362,16 +10382,19 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 = Associer chaque polluant environnemental à sa source ou son effet ⇒ Appariement
 ~ Polluants : quelle origine ou quel effet pour chacun ?
 ~ Relie chaque polluant à ce qui le caractérise.
+~ Monoxyde de carbone, radon et autres polluants : quel effet ou quelle source ?
 
 @ r61-envi-o3-src1
 = Pollution de l’environnement : relier chaque substance à son origine habituelle ⇒ Appariement
 ~ D’où vient chaque polluant ?
 ~ Radon, CO, plomb, particules : quelle source pour chacun ?
+~ Chaudière, sol, trafic, vieilles peintures : quel polluant vient d’où ?
 
 @ r61-envi-r2-src1
 = Associer chaque polluant à sa source principale. ⇒ Appariement
 ~ Quelle source émet surtout chaque polluant ?
 ~ Relie chaque polluant de l’air à ce qui l’émet.
+~ Peintures, sous-sol, moteurs : quel polluant chacun émet-il ?
 
 @ lot-358-13
 = Associe chaque situation de pancréatite biliaire au traitement. ⇒ Angiocholite : CPRE urgente ; forme bénigne : cholécystectomie au même séjour
@@ -10539,6 +10562,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 = Source d’exposition de l’air intérieur ou de l’air extérieur ? ⇒ Radon : intérieur
 ~ Pollution : air intérieur ou extérieur ?
 ~ Trie ces polluants selon l’air où on les respire surtout.
+~ Ozone, radon, moisissures : à la maison ou dans la rue ?
 
 @ lot-363-07
 = Fracture du col ou fracture trochantérienne ? ⇒ Col : intracapsulaire, ostéonécrose ; trochantérienne : extracapsulaire, saignement, consolide bien
@@ -10961,6 +10985,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quelle tumeur bouche le côlon du sujet âgé ?
 ~ Homme de 78 ans, constipation croissante, ventre ballonné, plus de gaz : quelle cause ?
 - Iléus biliaire / Invagination / Diverticule de Meckel
+~ Alternance diarrhée et constipation, puis occlusion à 80 ans : quelle cause en premier ?
 
 @ r61-v71-354-02
 = Occlusion et tuméfaction dure de l’aine, irréductible : quelle cause ? ⇒ Hernie étranglée
@@ -11173,12 +11198,14 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quel examen dit où et pourquoi un intestin est bouché ?
 ~ Opéré de l’appendice il y a dix ans, vomit, ventre tendu : quelle imagerie ?
 - Transit du grêle / Colposcopie / Scintigraphie
+~ Occlusion suspectée : quel examen situe la zone de transition ?
 
 @ r61-v71-354-08
 = Que vaut encore l’ASP pour une occlusion de l’adulte ? ⇒ Plus indiqué
 ~ Faut-il encore demander un abdomen sans préparation aux urgences ?
 ~ Arrêt des matières et des gaz, interne cochant « ASP » : que lui dire ?
 - Indispensable au chirurgien / Meilleur que l’IRM / Recommandé chaque jour
+~ Cliché d’abdomen debout devant une occlusion : quelle place aujourd’hui ?
 
 @ r61-v71-354-09
 = Au scanner d’une occlusion, quel aspect de la paroi alerte sur l’ischémie ? ⇒ Défaut de rehaussement
@@ -11347,6 +11374,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quel mécanisme explique la plupart des péritonites secondaires ?
 ~ Croissant d’air sous le diaphragme, ventre dur : quel mécanisme ?
 - Thrombose veineuse / Infection urinaire / Invagination
+~ Ventre de bois après un ulcère négligé : quel mécanisme derrière l’infection ?
 
 @ r61-v71-357-20
 = Quelle bactérie de la peau donne la péritonite du dialysé à domicile ? ⇒ Staphylocoque à coagulase négative
@@ -11377,6 +11405,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Qui signe l’arrêté d’admission en SDRE ?
 ~ Certificat prêt, patient dangereux pour autrui : à quelle autorité l’adresser ?
 - Ministre / Procureur / Médecin-chef
+~ Trouble grave à l’ordre public chez un délirant : de qui émane l’arrêté ?
 
 @ r61-v71-351-03
 = Que vérifie-t-on chez le signataire d’une demande de soins sous contrainte ? ⇒ Relations antérieures
@@ -11968,6 +11997,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quelles pièces la procédure ordinaire exige-t-elle à l’admission sans consentement ?
 ~ Mélancolique qui refuse l’hôpital, son frère est présent : quelles pièces ?
 - Accord du maire + 1 expertise / Plainte + 3 attestations / Décision de justice + 1 avis
+~ Frère prêt à signer, malade délirant qui refuse : que joindre au dossier d’admission ?
 
 @ r61-v71-353-10
 = Il songe chaque soir à se pendre sans rien avoir tenté : quel adjectif ? ⇒ Suicidaire
@@ -12231,6 +12261,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quelle cause métabolique fait respirer un enfant fort et vite sans toux ?
 ~ Fillette amaigrie, vomissements, FR à 45, poumons clairs : quelle cause ?
 - Méningite / Gastro-entérite simple / Coqueluche
+~ Polypnée ample sans anomalie pulmonaire, amaigrissement récent : quelle urgence métabolique ?
 
 @ r61-v71-359-27
 = Hyperventilation inexpliquée d’un écolier amaigri : quel test au bout du doigt réaliser ? ⇒ Glycémie et cétonémie capillaires
@@ -12480,6 +12511,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quel germe encapsulé cause des péritonites sans perforation ?
 ~ Syndrome néphrotique, ascite trouble, 39,5 °C : quel germe ?
 - Entérocoque / Staphylocoque blanc / Listeria
+~ Ponction d’ascite trouble chez une enfant néphrotique : quelle bactérie capsulée attendre ?
 
 @ r61-v71-360-10
 = Percuter un poumon décollé par l’air : quel son ? ⇒ Tympanisme
@@ -12633,6 +12665,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quel recours retire mécaniquement un caillot de l’artère pulmonaire ?
 ~ Opéré du cerveau il y a six jours, choc, artères obstruées : quel recours ?
 - Héparine à double dose / Pontage / Aspirine
+~ Thrombolyse interdite, choc par obstruction pulmonaire : quelle option chirurgicale ?
 
 @ r61-v71-359-33
 = Perle inhalée, enfant stable : vers quel plateau technique ? ⇒ Centre avec endoscopie bronchique

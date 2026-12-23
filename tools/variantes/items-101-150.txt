@@ -1387,6 +1387,7 @@ x Le diabète protège du III ⇄ Le diabète peut léser le III en épargnant l
 ~ Pourquoi se retourner au lit déclenche-t-il un vertige bref ?
 ~ Canalolithiase : que trouve-t-on au mauvais endroit ?
 - Tumeur du nerf VIII / Rupture du tympan / Spasme musculaire
+~ Petits cristaux déplacés dans l’oreille interne : que se passe-t-il dans un VPPB ?
 
 @ r61-v70-103-01
 = Sensation de tangage sur un bateau, sans rotation : quel terme ? ⇒ Instabilité
@@ -1448,12 +1449,14 @@ x Le diabète protège du III ⇄ Le diabète peut léser le III en épargnant l
 ~ Acétylleucine prolongée dans un VPPB : utile ?
 ~ VPPB : quelle indication d’un médicament au long cours ?
 - Six mois / À vie / Associée à l’aspirine
+~ Vertige positionnel bénin, ordonnance de Tanganil : quelle utilité à long terme ?
 
 @ r61-v70-103-11
 = VPPB guéri par manœuvre : risque de récidive à un an ? ⇒ Environ 15-30 %
 ~ Après une manœuvre réussie, le VPPB peut-il revenir et à quelle fréquence ?
 ~ Récidive d’un VPPB dans l’année : quelle probabilité ?
 - Moins de 1 % / Environ 60 % / Environ 95 %
+~ « Mon vertige reviendra-t-il ? », après une manœuvre de Semont : quel risque annoncer ?
 
 @ r61-v70-103-12
 = Vertige au lit avec nystagmus horizontal en tournant la tête : quel canal ? ⇒ Latéral
@@ -1937,6 +1940,7 @@ x Le diabète protège du III ⇄ Le diabète peut léser le III en épargnant l
 = Signes d’examen d’un syndrome vestibulaire périphérique droit ? ⇒ Nystagmus battant vers la gauche ; Déviation des index vers la droite ; Romberg latéralisé à droite
 ~ Vestibule droit détruit : quels signes à l’examen ?
 ~ Déficit vestibulaire droit : dans quel sens vont nystagmus et déviations ?
+~ Destruction du vestibule droit : quels signes, et de quel côté ?
 
 @ r61-vert-t3-dur1
 = Névrite vestibulaire : durée du grand vertige ? ⇒ Plusieurs jours
@@ -2282,6 +2286,7 @@ x Une faiblesse d’un bras est habituelle ⇄ Une faiblesse d’un bras fait cr
 ~ McDonald : que sais-tu ?
 ~ Affirmer une SEP avec l’IRM : vrai ou faux ?
 + La moelle épinière est une zone comptée ⇄ Les noyaux gris sont une zone comptée
+~ Dissémination dans le temps et dans l’espace : quelles affirmations sont exactes ?
 
 @ r61-sep-k3-norb1
 = NORB : signes cliniques ? ⇒ Douleur aux mouvements oculaires ; Dyschromatopsie rouge-vert ; Baisse visuelle subaiguë unilatérale
@@ -4764,6 +4769,7 @@ x Une atrophie prouve la maladie ⇄ Une atrophie peut avoir d’autres causes
 = Confusion : facteurs de vulnérabilité cérébrale ? ⇒ Âge avancé ; Troubles cognitifs préexistants ; Déficits sensoriels
 ~ Qui devient confus facilement ?
 ~ Cerveau fragile : quels terrains exposent à la confusion ?
+~ Deux aînés, même infection, un seul confus : quels terrains l’expliquent ?
 
 @ r61-conf-ov3-def1
 = Inattention et propos incohérents apparus en {12-48} h, fluctuants : diagnostic ? ⇒ Syndrome confusionnel
@@ -6488,6 +6494,7 @@ x Percer les boutons accélère la guérison ⇄ Percer les boutons laisse des c
 = Dermatite séborrhéique de l’adulte : zones atteintes ? ⇒ Sillons nasogéniens ; Conduits auditifs ; Région présternale ; Cuir chevelu
 ~ Dermatite séborrhéique : où regarder ?
 ~ Rougeurs et squames grasses : quelles régions du corps ?
+~ Squames grasses et rougeurs : quelles zones riches en sébum examiner ?
 
 @ r61-dfac-q-ros1
 = Rosacée : terrain typique ? ⇒ Adulte de 30 à 50 ans
@@ -7094,6 +7101,7 @@ x Percer les boutons accélère la guérison ⇄ Percer les boutons laisse des c
 = Types sémiologiques d’exanthème ? ⇒ Morbilliforme ; Scarlatiniforme ; Roséoliforme
 ~ Une éruption rouge peut prendre quels aspects ?
 ~ Exanthème : quels types décrit-on ?
+~ Exanthème fébrile de l’enfant : entre quels types classer ses lésions ?
 
 @ r61-erd-n-exa2
 = Énanthème : définition ? ⇒ Éruption des muqueuses
@@ -7139,6 +7147,7 @@ x Percer les boutons accélère la guérison ⇄ Percer les boutons laisse des c
 = Associer chaque type d’exanthème à son aspect. ⇒ Appariement
 ~ Rougeole, roséole, scarlatine : quel aspect pour chacune ?
 ~ Relie chaque type d’éruption à sa description.
+~ Taches pâles, papules ou peau granitée : quel type d’exanthème pour chaque aspect ?
 
 @ r61-erd-sssss
 = Éléments du diagnostic d’une épidermolyse staphylococcique aiguë ? ⇒ Signe de Nikolsky positif ; Muqueuses épargnées ; Prélèvement du foyer infectieux initial
@@ -7898,6 +7907,7 @@ x Les ongles sont en général épargnés ⇄ L’atteinte des ongles est fréqu
 = Associer chaque diagnostic différentiel du psoriasis à son indice. ⇒ Appariement
 ~ Psoriasis ou autre plaque rouge : quel indice ?
 ~ Relie chaque maladie qui ressemble au psoriasis à son indice.
+~ Pityriasis rosé, eczéma, dermatophytie : quel indice écarte chacun du psoriasis ?
 
 @ r61-psor-u2-enf1
 = Psoriasis de l’enfant : particularités ? ⇒ Nappe rouge vif bien limitée du siège chez le nourrisson ; Psoriasis en gouttes après une angine ; Atteinte des plis ; Traitement surtout local
@@ -8902,6 +8912,7 @@ x Il faut masser les rougeurs ⇄ Masser une rougeur aggrave la peau
 ~ Verge en érection depuis des heures, sans envie : quel diagnostic ?
 ~ Comment nomme-t-on une érection qui ne cède pas ?
 - Phimosis / Orchite
+~ Drépanocytaire en érection douloureuse depuis cinq heures : quel diagnostic ?
 
 @ r61-derec-d-pri2
 = Priapisme ischémique : aspect du sang aspiré ? ⇒ Sang noir
@@ -9242,6 +9253,7 @@ x Le calcium seul remplace le traitement de fond ⇄ Calcium et vitamine D ne so
 = Signe IRM et nature de la fracture vertébrale : appariez. ⇒ Appariement
 ~ IRM d’une vertèbre tassée : bénin ou malin ?
 ~ Relie chaque image IRM à la nature de la fracture.
+~ Œdème en bande ou mur postérieur bombé : quelle nature de tassement ?
 
 @ r61-osp-ov1-dmo
 = Femme ménopausée, fracture du poignet après chute de sa hauteur : examen à prescrire ? ⇒ Densitométrie osseuse
@@ -9659,6 +9671,7 @@ x Le calcium seul remplace le traitement de fond ⇄ Calcium et vitamine D ne so
 = Éléments de diagnostic d’une coxarthrose destructrice rapide ? ⇒ Douleur intense d’apparition rapide ; Ponction pour éliminer une arthrite septique ; Sujet âgé
 ~ Hanche détruite en moins d’un an : quels éléments du diagnostic ?
 ~ Coxarthrose qui évolue en quelques mois : que retenir ?
+~ Interligne de hanche fondu en six mois : quels arguments retenir pour le diagnostic ?
 
 @ r61-arth-b-def2
 = Arthrose des mains : localisations typiques ? ⇒ Interphalangiennes distales ; Interphalangiennes proximales ; Trapézométacarpienne
@@ -10472,6 +10485,7 @@ x Elle se limite aux maladies ⇄ Elle inclut l’autonomie et l’entourage
 = Chute du sujet âgé : conséquences urgentes à rechercher ? ⇒ Fracture de l’extrémité supérieure du fémur ; Hématome intracrânien sous anticoagulant ; Rhabdomyolyse après station au sol prolongée ; Hypothermie
 ~ Vieillard tombé : quelles lésions graves chercher sans attendre ?
 ~ Chute à {80-92} ans : quelles conséquences immédiates redouter ?
+~ Aîné sous apixaban tombé de sa hauteur : quelles lésions écarter d’abord ?
 
 @ r61-tme-x2-hto1
 = Causes d’hypotension orthostatique ? ⇒ Dérivés nitrés ; Atrophie multisystématisée ; Insuffisance surrénale
@@ -10677,6 +10691,7 @@ x Elle se limite aux maladies ⇄ Elle inclut l’autonomie et l’entourage
 = Associe chaque aspect IRM à la cause évoquée ⇒ Atrophie hippocampique : Alzheimer
 ~ Quelle démence derrière chaque image d’IRM ?
 ~ Relie chaque anomalie d’IRM à une cause de démence.
+~ Hippocampes petits ou lésions vasculaires : quelle cause de démence à chaque image ?
 
 @ r61-tnc-lewy
 = Critères cardinaux de la maladie à corps de Lewy ? ⇒ Fluctuations cognitives ; Hallucinations visuelles ; Troubles du comportement en sommeil paradoxal
@@ -11600,11 +11615,13 @@ x Une image normale prouve qu’elle est inventée ⇄ Une image normale n’exc
 ~ Morphine : quelle dose pour un accès de douleur ?
 ~ Patient sous {60-120} mg de morphine par jour : quelle fraction en interdose ?
 - 1/3 / 1/20
+~ Accès douloureux sous morphine LP : quelle part de la dose du jour donner ?
 
 @ r61-alg-c-p3d
 = Forme de morphine et durée maximale de prescription : appariez. ⇒ Appariement
 ~ Morphine : combien de jours selon la forme ?
 ~ Relie chaque forme de morphine à sa durée de prescription.
+~ Ordonnance sécurisée de morphine : combien de jours pour chaque forme ?
 
 @ r61-alg-d3-edu1
 = Patient sous opioïde fort : messages éducatifs ? ⇒ Laxatif associé ; Signaler une somnolence ; Interdose en cas d’accès douloureux
@@ -12523,6 +12540,7 @@ x Le soignant estime mieux que le patient ⇄ Le patient estime mieux sa douleur
 = Situation et échelle de douleur : appariez. ⇒ Appariement
 ~ Relie chaque patient à l’échelle de douleur adaptée.
 ~ Qui mesure-t-on avec BPS, Doloplus, Algoplus ?
+~ Patient ventilé, sujet âgé, patient communicant : quelle échelle pour chacun ?
 
 @ r61-dvul-personnalite
 = Douleur chez un patient avec trouble de la personnalité ? ⇒ Évaluation objective et répétée ; Cadre de soins cohérent en équipe ; Prudence avec les opioïdes
@@ -12713,6 +12731,7 @@ x Les antalgiques lui sont interdits ⇄ Les antalgiques lui sont permis
 = Signes de la phase agonique ? ⇒ Pouls filant ; Marbrures ; Râles agoniques
 ~ Les dernières heures : quels signes les annoncent ?
 ~ Agonie : que voit-on, qu’entend-on ?
+~ Infirmière appelée au chevet : quels signes montrent que la mort est proche ?
 
 @ r61-pall-d-ago2
 = Phase agonique : mesures prioritaires ? ⇒ Soins de bouche ; Arrêt des examens biologiques ; Arrêt des traitements inutiles
@@ -12787,6 +12806,7 @@ x Ils ne servent qu’aux derniers jours ⇄ Ils peuvent commencer tôt
 = Phase palliative : éléments de la démarche de soins ? ⇒ Priorités du patient ; Prescriptions anticipées personnalisées ; Alimentation plaisir ; Transmission aux intervenants
 ~ Soins palliatifs : que comporte la démarche ?
 ~ Patient en phase palliative à domicile : que prévoir ?
+~ Sortie d’hôpital en phase palliative : sur quoi bâtir les soins ?
 
 @ r61-pall-r-spe1
 = Associer maladie et trajectoire palliative ⇒ Associer
@@ -12816,6 +12836,7 @@ x Ils ne servent qu’aux derniers jours ⇄ Ils peuvent commencer tôt
 ~ Accompagner un mourant et ses proches : que sais-tu ?
 ~ Fin de vie : tri du vrai et du faux.
 + Le bénévole a sa place auprès du patient ⇄ Le bénévole réalise les soins infirmiers
+~ Famille au chevet d’un mourant : quelles affirmations sont exactes ?
 
 @ r61-pall-traitement
 = Décisions thérapeutiques en phase palliative : vrai ou faux ? ⇒ Proportionnalité, procédure collégiale si le patient ne peut s’exprimer
@@ -12951,6 +12972,7 @@ x Ils ne servent qu’aux derniers jours ⇄ Ils peuvent commencer tôt
 ~ Comment apaiser la soif d’un mourant ?
 ~ Patient en phase terminale qui a soif : que faire en priorité ?
 - Sonde gastrique / Diurétique / Jeûne strict
+~ Lèvres sèches d’un mourant : quel geste préférer à la perfusion ?
 
 @ r61-v70-139-06
 = Congé de solidarité familiale : durée maximale initiale ? ⇒ 3 mois
@@ -14571,6 +14593,7 @@ x Une radiographie des sinus est nécessaire au diagnostic ⇄ Le diagnostic de 
 ~ Ethmoïdite : que montre la photo ?
 ~ Paupière d’un enfant fébrile : tri du vrai et du faux.
 + La paupière supérieure gonfle ⇄ La paupière de l’autre œil gonfle d’abord
+~ Enfant fébrile, paupière rouge gonflée : quelles affirmations sur la photo sont exactes ?
 
 @ r61-sin-etio
 = Bactéries responsables des sinusites aiguës purulentes ? ⇒ Streptococcus pneumoniae ; Haemophilus influenzae ; Moraxella catarrhalis
@@ -14766,6 +14789,7 @@ x Une radiographie des sinus est nécessaire au diagnostic ⇄ Le diagnostic de 
 ~ Ethmoïdite : où gonfle l’œil, quand s’inquiéter ?
 ~ Signes d’ethmoïdite : tri du vrai et du faux.
 + Une ophtalmoplégie est un signe de gravité ⇄ Une rhinorrhée est un signe de gravité
+~ Ethmoïdite de l’enfant : quelles affirmations sur l’œil sont exactes ?
 
 @ r61-sin-s3-cef1
 = Sinusite maxillaire aiguë, allergie à la pénicilline sans CI aux céphalosporines : antibiotique ? ⇒ Céfuroxime-axétil
@@ -14837,6 +14861,7 @@ x Un antibiotique est donné dès le premier jour ⇄ On commence par un traitem
 ~ Enfant au nez qui coule : en combien de temps guérit-il ?
 ~ Rhume de l’enfant : quelle est la suite normale ?
 - Guérison en 24 heures / Guérison sous antibiotique seulement
+~ Nez bouché et fébricule à 3 ans : quelle évolution annoncer aux parents ?
 
 @ r61-sin-u-rp2
 = Rhinopharyngite de l’enfant : éléments de la prise en charge ? ⇒ Examen des tympans ; Lavages de nez ; Reconsulter si fièvre > 3 jours
@@ -15516,6 +15541,7 @@ x Elle touche surtout l’enfant de 3 ans ⇄ Elle touche surtout l’adolescent
 = Mononucléose infectieuse : complications ? ⇒ Obstruction des voies aériennes ; Anémie hémolytique ; Rupture splénique ; Thrombopénie
 ~ Mononucléose : quels accidents possibles ?
 ~ EBV aigu : quelles complications surveiller ?
+~ Étudiant à grosses amygdales et grosse rate : quelles suites graves connaître ?
 
 @ r61-ang-o-ebv2
 = Angine de mononucléose avec dyspnée obstructive : traitement ? ⇒ Corticothérapie
@@ -17654,6 +17680,7 @@ x L’âge de 70 ans l’interdit ⇄ L’âge de 70 ans reste compatible
 ~ Patient somnolent sous morphinique : vrai ou faux ?
 x Les pupilles sont dilatées ⇄ Les pupilles sont serrées
 x La naloxone agit plus longtemps que la morphine ⇄ La morphine agit plus longtemps que la naloxone
+~ Respiration à 8/min sous morphine : quelles affirmations sont exactes ?
 
 @ r61-pk-i3-dec1
 = Phase de déclin de la maladie de Parkinson : vrai ou faux ? ⇒ Vrai/Faux
@@ -17692,6 +17719,7 @@ x Une hématurie se surveille ⇄ Une hématurie impose une cystoscopie
 ~ Paralysie de la face et glande parotide : vrai ou faux ?
 + Une IRM explore la parotide ⇄ Un EEG explore la parotide
 + Le nerf VII traverse la parotide ⇄ Le nerf V moteur traverse la parotide
+~ Paralysie faciale installée en deux mois et parotide dure : quelles affirmations sont exactes ?
 
 @ r61-pf-u2-par1
 = Paralysie faciale et tumeur parotidienne : vrai ou faux ? ⇒ Vrai/Faux
@@ -17699,6 +17727,7 @@ x Une hématurie se surveille ⇄ Une hématurie impose une cystoscopie
 ~ Parotide tumorale et nerf facial : vrai ou faux ?
 x Un adénome pléomorphe paralyse la face ⇄ Un adénome pléomorphe respecte le nerf facial
 x Une biopsie chirurgicale directe est la règle ⇄ Une IRM précède la chirurgie
+~ Nodule parotidien et bouche qui se dévie : quelles affirmations sont exactes ?
 
 @ r61-ang-j3-lem1
 = Fièvre et tuméfaction cervicale après une angine : Lemierre, vrai ou faux ? ⇒ Vrai/Faux
@@ -17768,6 +17797,7 @@ x L’acné fulminans est bénigne ⇄ L’acné fulminans est fébrile
 ~ Patient expert et associations : vrai ou faux ?
 + Un patient expert peut intervenir en ETP ⇄ Un patient expert peut prescrire
 + Une association agréée siège à l’hôpital ⇄ Une association agréée nomme le directeur
+~ Associations de malades et hôpital : quelles affirmations sont exactes ?
 
 @ r61-dlr-n2-neu1
 = Douleur neuropathique : vrai ou faux ? ⇒ Vrai/Faux
@@ -17775,6 +17805,7 @@ x L’acné fulminans est bénigne ⇄ L’acné fulminans est fébrile
 ~ Brûlures et décharges électriques : vrai ou faux ?
 x Le DN4 est positif dès 2 ⇄ Le DN4 est positif dès 4
 x Un AINS est le premier choix ⇄ Un antiépileptique est un premier choix
+~ Zona guéri mais douleur persistante : quelles affirmations sur ce type de douleur ?
 
 @ r61-dlr-q2-age1
 = Évaluer la douleur du sujet âgé : vrai ou faux ? ⇒ Vrai/Faux
@@ -19115,30 +19146,35 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ USLD : de quoi dépend cette structure ?
 ~ À quoi sont adossées les unités de soins de longue durée ?
 - À une association sportive / À une pharmacie / À un établissement scolaire spécialisé
+~ Lits d’USLD : à quel établissement sont-ils rattachés ?
 
 @ r61-arth-ov1-dig
 = Nodosités dures des interphalangiennes distales, douleurs mécaniques des doigts : diagnostic ? ⇒ Arthrose digitale
 ~ Doigts déformés par des nodules durs d’Heberden : quelle maladie ?
 ~ Nodosités des dernières phalanges d’une femme mûre : diagnostic ?
 - Lupus / Sclérodermie / Chondrocalcinose
+~ Doigts noueux et raides quelques minutes au réveil : quelle maladie ?
 
 @ r61-tme-q3-spc1
 = Chute du sujet âgé : que désigne le syndrome post-chute ? ⇒ Peur de rechuter limitant la marche
 ~ Après une chute, l’aîné n’ose plus marcher : quel syndrome ?
 ~ Qu’est-ce que le syndrome post-chute ?
 - Vertige positionnel après trauma / Dépression réactionnelle isolée / Entorse du genou
+~ Refus de se lever après une chute, sans lésion : qu’est-ce qui l’explique ?
 
 @ r61-arth-u3-pre1
 = Arthrose : place parmi les maladies articulaires ? ⇒ La plus fréquente
 ~ Arthrose : est-ce une maladie fréquente ?
 ~ Quel rang occupe l’arthrose chez les maladies des articulations ?
 - Après la polyarthrite rhumatoïde / Moins fréquente que les spondyloarthrites / Quasi absente chez la femme
+~ Rhumatismes en France : comment situer l’arthrose par rapport aux autres ?
 
 @ r61-dfac-p-ds2
 = Dermatite séborrhéique étendue et résistante : infection à rechercher ? ⇒ VIH
 ~ Dermatite séborrhéique profuse d’un homme jeune : quel test ?
 ~ Squames grasses très étendues : quelle sérologie demander ?
 - Rubéole / Lyme / Toxoplasmose
+~ Dermatite séborrhéique explosive à 30 ans : quelle infection dépister ?
 
 @ r61-vieil-agisme
 = Définition de l’âgisme ? ⇒ Discrimination fondée sur l’âge
@@ -20080,31 +20116,37 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Patiente retrouvée au sol depuis la nuit : quels examens biologiques de gravité ? ⇒ CPK ; Créatinine et kaliémie ; Glycémie ; ECG
 ~ Restée au sol toute la nuit : que doser ?
 ~ Chute avec nuit passée au sol : quelle biologie ?
+~ Muscles comprimés huit heures sur le carrelage : quels dosages et quel tracé ?
 
 @ r61-tme-j3-bil1
 = Station au sol prolongée : examens à demander ? ⇒ CPK ; Créatininémie ; ECG
 ~ Aîné resté des heures par terre : que demander ?
 ~ Longue immobilisation au sol : quels examens ?
+~ Voisine découverte au sol le matin, marbrée : quels examens en priorité ?
 
 @ r61-tme-n3-grav1
 = Chute du sujet âgé avec station au sol prolongée : complications à rechercher ? ⇒ Rhabdomyolyse ; Hypothermie ; Escarre ; Pneumopathie d’inhalation
 ~ Aîné resté longtemps au sol : quelles complications ?
 ~ Des heures par terre après une chute : que craindre ?
+~ Nuit entière sur le carrelage à 85 ans : quelles complications passer en revue ?
 
 @ r61-tme-p3-grav1
 = Chute du sujet âgé : éléments à évaluer pour la gravité ? ⇒ Recherche de fracture ; ECG ; Recherche d’hypotension orthostatique ; Durée de la station au sol
 ~ Aîné tombé : comment juger de la gravité ?
 ~ Chute gériatrique : quels points de gravité examiner ?
+~ Chute à 86 ans, patient relevé : que vérifier avant de le laisser rentrer ?
 
 @ r61-tme-x2-bil1
 = Chute avec station au sol prolongée : bilan ? ⇒ CPK ; Créatininémie ; ECG
 ~ Retrouvé au sol après plusieurs heures : quelles explorations ?
 ~ Quel bilan après une longue station au sol ?
+~ Douze heures par terre dans la salle de bains : quel bilan prescrire ?
 
 @ r61-arth-secondaire-diag
 = Éléments orientant vers une coxarthrose ou une gonarthrose secondaire ? ⇒ Coxarthrose à 38 ans ; Défaut de couverture de la tête fémorale ; Antécédent de fracture du plateau tibial
 ~ Hanche ou genou arthrosique : quand chercher une autre cause ?
 ~ Arthrose secondaire : quels indices ?
+~ Arthrose précoce ou de siège inhabituel : quels indices d’une cause sous-jacente ?
 
 @ r61-hbpr-premiere
 = Examens de première intention d’une HBP symptomatique ? ⇒ Bandelette urinaire ; Résidu post-mictionnel échographique ; PSA après information
@@ -20115,11 +20157,13 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Critères du phénotype de fragilité de Fried ? ⇒ Perte de poids involontaire ; Épuisement ; Vitesse de marche lente ; Faible force de préhension
 ~ Fried : quels sont ses critères ?
 ~ Phénotype fragile : sur quels signes ?
+~ Aîné amaigri qui peine à ouvrir un bocal : quels critères de fragilité compter ?
 
 @ r61-phan-negligence
 = Signes d’une négligence spatiale unilatérale gauche ? ⇒ Ignore les stimulations à gauche ; Mange la moitié droite de l’assiette ; Échec au test de barrage à gauche ; Anosognosie de l’hémiplégie
 ~ Patient qui ignore son côté gauche : quels signes ?
 ~ Héminégligence gauche : comment se voit-elle ?
+~ AVC de l’hémisphère mineur : quels comportements trahissent un espace oublié ?
 
 @ r61-erd-j3-morb2
 = Exanthème morbilliforme : principales causes ? ⇒ Rougeole ; Toxidermie maculopapuleuse ; Dengue
@@ -20910,6 +20954,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Examen d’imagerie après chute et objectif : appariez. ⇒ Appariement
 ~ Aîné tombé : quel examen pour chercher quoi ?
 ~ Imagerie après chute : que cherche chaque examen ?
+~ Hanche, cerveau, moelle cervicale après une chute : quel examen, dans quel but ?
 
 @ r61-incu-d3-type1
 = Type d’incontinence et mécanisme : appariez. ⇒ Appariement
@@ -21148,16 +21193,19 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Prévalence de l’arthrose : vrai ou faux ? ⇒ Maladie articulaire la plus fréquente, millions de Français, augmente avec l’âge
 ~ Arthrose : qui, combien ? Vrai ou faux ?
 ~ Fréquence de l’arthrose selon l’âge : vrai ou faux ?
+~ L’arthrose dans la population : quelles affirmations sont exactes ?
 
 @ r61-vert-tt
 = Traitement symptomatique d’un grand vertige : vrai ou faux ? ⇒ Antiémétique et antivertigineux courts ; mobilisation et rééducation précoces
 ~ Grand vertige : que donner ? Vrai ou faux ?
 ~ Névrite vestibulaire : traiter les symptômes. Vrai ou faux ?
+~ Crise de vertige avec vomissements : quelles affirmations sur les traitements ?
 
 @ r61-arth-erosive
 = Arthrose digitale érosive : vrai ou faux ? ⇒ Poussées inflammatoires des IPD et IPP, érosions centrales, femme périménopausique
 ~ Arthrose inflammatoire des doigts : vrai ou faux ?
 ~ Arthrose des doigts destructrice : vrai ou faux ?
+~ Arthrose digitale à poussées inflammatoires : quelles affirmations sont exactes ?
 
 @ r61-somm-sas-pro
 = SAHOS avec somnolence chez un chauffeur routier : vrai ou faux ? ⇒ Conduite incompatible jusqu’au traitement efficace ; avis d’un médecin agréé
@@ -21622,11 +21670,13 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Associez chaque type d’incontinence à sa description. ⇒ IUE → fuite à la toux sans besoin
 ~ Fuites urinaires : comment se présente chaque type ?
 ~ Relie chaque incontinence à sa façon de fuir.
+~ Fuite au rire, sur le chemin des toilettes ou vessie pleine : quel type ?
 
 @ r61-depa-hebergement
 = Associez chaque structure à son public. ⇒ USLD → dépendance avec besoins médicaux lourds
 ~ Grand âge : quel lieu de vie pour quel besoin ?
 ~ Relie chaque hébergement aux personnes qu’il accueille.
+~ EHPAD, USLD, résidence autonomie : quel public pour chaque structure ?
 
 @ r61-prur-i3-les1
 = Associer chaque prurit à sa dermatose ⇒ Appariement
@@ -21650,11 +21700,13 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Arthrose secondaire et cause : appariez. ⇒ Appariement
 ~ Arthrose secondaire : quelle cause pour chaque localisation ?
 ~ Relie chaque arthrose inhabituelle à son origine.
+~ Métacarpophalangiennes, hanche jeune : quelle cause sous chaque arthrose atypique ?
 
 @ r61-vieil-e3-ger1
 = Terme et définition : appariez. ⇒ Appariement
 ~ Gérontologie, gériatrie, sénescence : quelle différence ?
 ~ Relie chaque mot du vieillissement à son sens.
+~ Trois mots autour du grand âge : quelle définition pour chacun ?
 
 @ r61-vieil-bouchon
 = Associez chaque élément du modèle 1+2+3 de Bouchon à sa signification. ⇒ 1 → vieillissement de l’organe
@@ -22243,6 +22295,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Antalgique de palier 1 ou de palier 2-3 chez l’enfant ? ⇒ Tramadol : palier 2
 ~ Douleur de l’enfant : palier 1 ou palier 2-3 ?
 ~ À quel palier appartient chaque antalgique pédiatrique ?
+~ Pédiatrie, paracétamol ou morphine : quel palier pour chaque antalgique ?
 
 @ r61-dfac-acne-lesions
 = Classez chaque lésion : rétentionnelle ou inflammatoire ? ⇒ Comédon ouvert → rétentionnelle
@@ -22266,6 +22319,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Classez chaque examen d’imagerie : objectif traumatique ou étiologique ? ⇒ Radiographie de hanche → traumatique
 ~ Imagerie après une chute : chercher une lésion ou une cause ?
 ~ Chute : l’examen vise-t-il le traumatisme ou son origine ?
+~ Bilan d’une chute : ce cliché vise-t-il la lésion ou la raison de tomber ?
 
 @ edn-128-corticoides
 = Ostéoporose primitive ou secondaire ? ⇒ Primitive : post-ménopausique, sénile ; secondaire : corticoïdes, hypogonadisme, hyperthyroïdie, myélome
@@ -22502,6 +22556,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Morphine orale : schéma d’instauration ? ⇒ Titration en libération immédiate
 ~ Débuter la morphine orale : comment procéder ?
 ~ Ordonne l’instauration d’un traitement par morphine.
+~ Premier jour sous morphine orale : par quelle étape commencer, et ensuite ?
 
 @ r61-epi-eme-ttt
 = Ordonne la prise en charge médicamenteuse d’un état de mal convulsif ⇒ Benzodiazépine, puis 2e ligne, puis anesthésie
@@ -24912,6 +24967,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quel sigle désigne l’hospitalisation à domicile ?
 ~ Pompe à morphine, plaies complexes, souhaite mourir chez lui : quelle structure ?
 - MDPH / CMP / CCAS
+~ Soins techniques quotidiens à domicile, équipe hospitalière : quel sigle ?
 
 @ r61-v71-139-02
 = Qui signe les ordonnances quand l’équipe mobile de soins palliatifs conseille ? ⇒ Médecin référent
@@ -25196,6 +25252,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Combien de paracétamol donner à un enfant fiévreux, au kilo ?
 ~ Dix kilos, 39 °C, 150 mg proposés : quelle dose au kilo ?
 - 3 mg/kg / 35 mg/kg / 75 mg/kg
+~ Paracétamol pédiatrique toutes les six heures : quelle quantité par kilo à chaque fois ?
 
 @ r61-v71-137-10
 = Quelle maladie fait éviter l’ibuprofène chez l’enfant ? ⇒ Varicelle
@@ -25798,6 +25855,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Que produit un fécalome autour de lui ?
 ~ 89 ans, souillures depuis trois jours, rectum plein : quel nom ?
 - Diarrhée osmotique / Polype villeux / Colite aiguë
+~ Aîné alité, selles molles et bouchon rectal : quel terme pour ces pertes ?
 
 @ r61-v71-132-09
 = Cerveau d’un hypertendu qui ralentit : que montre l’IRM ? ⇒ Leucopathie et lacunes
@@ -25834,6 +25892,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Que cherche-t-on d’abord sur l’IRM d’un trouble cognitif débutant ?
 ~ Mémoire qui baisse depuis quatre mois, chute récente : à quoi sert l’image ?
 - Doser l’acétylcholine / Prédire l’hérédité / Tester l’audition
+~ Trouble cognitif récent : quel est le premier but de l’imagerie cérébrale ?
 
 @ r61-v71-132-15
 = Petits hippocampes et oublis des faits récents : quelle maladie ? ⇒ Maladie d’Alzheimer
@@ -25878,6 +25937,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Que met-on sur le nez du patient pour voir battre ses yeux ?
 ~ Névrite vestibulaire, œil stable à la lumière : quel instrument révèle le battement ?
 - Lunettes prismatiques / Trou sténopéique / Ophtalmoscope
+~ Verres grossissants et éclairés portés pendant un vertige : quel nom ?
 
 @ r61-v71-104-09
 = Vision qui baisse en trois jours, papille normale : quel diagnostic ? ⇒ Névrite optique rétrobulbaire
@@ -26073,6 +26133,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quel score de douleur fait renforcer les antalgiques ?
 ~ Soins palliatifs à domicile, il cote sa douleur ce matin : quel seuil fait agir ?
 - > 5/10 / > 7/10 / > 9/10
+~ Échelle numérique en soins palliatifs : à partir de quelle note adapter le traitement ?
 
 @ r61-v71-135-07
 = Comment répond un malade à l’EVS pour décrire sa douleur ? ⇒ Il choisit un mot
@@ -26195,6 +26256,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Alpha-synucléine corticale et troubles visuo-spatiaux : quelle maladie ?
 ~ Il voit des animaux chez lui, marche à petits pas, somnole par moments : quelle maladie ?
 - Hydrocéphalie à pression normale / Maladie de Creutzfeldt-Jakob / Maladie de Huntington
+~ Chutes, visions de petits personnages, neuroleptique mal toléré : quelle démence ?
 
 @ r61-v71-106-12
 = Marche à petits pas, bras épargnés, lacunes à l’IRM : quelle origine ? ⇒ Vasculaire
@@ -26251,12 +26313,14 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quelle éruption prurigineuse contre-indique l’ibuprofène ?
 ~ Vésicules d’âges différents, 39 °C, la mère propose l’ibuprofène : quelle maladie l’interdit ?
 - Syndrome pieds-mains-bouche / Urticaire / Gale
+~ Boutons à tous les stades, enfant fébrile : quelle maladie fait bannir les AINS ?
 
 @ r61-v71-137-14
 = Sirop codéiné : à partir de quel âge peut-on l’envisager ? ⇒ 12 ans
 ~ Alerte européenne de 2013 : quel âge minimal pour la codéine ?
 ~ Fracture à 9 ans, codéine dans l’armoire familiale : quel âge minimal ?
 - 2 ans / 5 ans / 16 ans
+~ Codéine en pédiatrie, après l’alerte sur les décès : quel âge plancher ?
 
 @ r61-v71-148-14
 = Éosinophiles dans le mucus et prick-tests négatifs : quelle rhinite ? ⇒ NARES
@@ -26405,6 +26469,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quel résultat d’un test en cinq mots justifie d’aller plus loin ?
 ~ Au cabinet, il retrouve neuf points sur dix aux cinq mots : quel seuil d’alerte ?
 - < 3/10 / < 6/10 / < 4/10
+~ Test de Dubois au cabinet : quel score total impose un bilan ?
 
 @ r61-v71-108-38
 = Retenir un numéro le temps de le composer : quelle mémoire ? ⇒ De travail
@@ -26431,12 +26496,14 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Combien de temps faire patienter avant le second rappel des cinq mots ?
 ~ Il dessine une horloge entre deux rappels : combien de temps doit s’écouler ?
 - 10 secondes / 2 heures / 30 à 40 minutes
+~ Entre rappel immédiat et rappel différé des cinq mots : quel délai respecter ?
 
 @ r61-v71-108-42
 = Quel test français fait apprendre une liste avec des indices de catégorie ? ⇒ RL/RI-16
 ~ Quel sigle désigne la version française du test de Grober et Buschke ?
 ~ Neuropsychologue, fiches de quatre mots, trois rappels : quel test ?
 - TMT / MoCA / NPI
+~ Seize mots appris, rappel libre puis indicé : quel test de mémoire ?
 
 @ r61-v71-108-43
 = Connaître le sens d’un mot ou une capitale : quel système de mémoire ? ⇒ Sémantique
@@ -26456,12 +26523,14 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Que libère le staphylocoque pour cliver la couche granuleuse ?
 ~ 3 mois, narines croûteuses, peau qui pèle au frottement : quel agent du clivage ?
 - Allergie au lait / Coup de soleil / Autoanticorps maternels
+~ Desmogléine 1 clivée à distance d’un foyer cutané : par quel agent ?
 
 @ r61-v71-114-04
 = SSSS du nourrisson : quelle prescription hospitalière ? ⇒ Antibiotique antistaphylococcique intraveineux
 ~ Quel médicament stoppe la production de la toxine exfoliante ?
 ~ 2 mois, fièvre, décollements au pli du cou, muqueuses intactes : que perfuser ?
 - Antihistaminique en sirop / Méthotrexate / Antifongique local
+~ Épidermolyse staphylococcique d’un nouveau-né : quel traitement par voie veineuse ?
 
 @ r61-v71-114-05
 = Rougeole avant l’éruption : que voit-on en face des molaires ? ⇒ Taches blanches jugales
@@ -27608,6 +27677,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quel accident interdit d’associer sacubitril et IEC ?
 ~ Ramipril depuis deux ans, sitagliptine depuis juin, lèvre énorme au réveil : quel accident ?
 - Érythème polymorphe / Cellulite / Zona
+~ Bradykinine accumulée sous IEC : quel gonflement redouter ?
 
 @ r61-v71-115-16
 = Chaleur et picotements des paumes pendant une perfusion d’antibiotique : que redouter ? ⇒ Anaphylaxie débutante

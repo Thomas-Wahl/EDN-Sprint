@@ -234,6 +234,7 @@
 ~ BPCO qui retient le CO2 : quelle SpO2 viser ?
 ~ Oxygène chez un insuffisant respiratoire hypercapnique : quelle saturation ?
 - 75-80 % / 94-98 %
+~ Bronchiteux chronique somnolent sous oxygène à fort débit : quelle SpO2 viser ?
 
 @ r61-dysp-b-grv2
 = Dyspnée aiguë avec astérixis : signe de ? ⇒ Hypercapnie
@@ -301,6 +302,7 @@ x Un enfant qui va mieux peut rentrer sans avis ⇄ Un syndrome de pénétration
 = Dyspnée aiguë : signes de gravité respiratoire ? ⇒ Polypnée > 30/min ; Balancement thoraco-abdominal ; Tirage
 ~ Quels signes de lutte rendent une dyspnée aiguë inquiétante ?
 ~ Patient dyspnéique : que chercher pour juger la gravité respiratoire ?
+~ Il respire vite et contracte son cou : quels signes de lutte relever ?
 
 @ r61-dysp-d-grav2
 = Dyspnée aiguë : fréquence cardiaque définissant la gravité ? ⇒ > 120/min
@@ -893,6 +895,7 @@ x La peau devient froide et sèche ⇄ La peau devient chaude et moite
 = Associez la donnée d’examen à la cause de dyspnée aiguë. ⇒ Crépitants bilatéraux : OAP
 ~ Quel bruit à l’auscultation pour quelle maladie ?
 ~ Relie chaque trouvaille à la cause de la dyspnée aiguë.
+~ Foyer, crépitants, tympanisme ou matité : quelle cause de dyspnée ?
 
 @ r61-dysp-y-or3
 = Suspicion d’œdème aigu du poumon : examen confirmant l’origine cardiaque ? ⇒ Échocardiographie
@@ -905,6 +908,7 @@ x La peau devient froide et sèche ⇄ La peau devient chaude et moite
 ~ Essoufflement brutal : que sais-tu des indices ?
 ~ Dyspnée aiguë : tri du vrai et du faux.
 + Des sibilants peuvent révéler un OAP ⇄ Des sibilants excluent un OAP
+~ Essoufflé depuis une heure : quelles affirmations sur l’orientation sont exactes ?
 
 @ r61-dysp-z-et1
 = Associez le tableau à la cause extra-cardiopulmonaire de dyspnée. ⇒ Polypnée ample : acidose métabolique
@@ -1099,6 +1103,7 @@ x La peau devient froide et sèche ⇄ La peau devient chaude et moite
 ~ Crise d’asthme dont les sifflements disparaissent, patient épuisé : que signifie l’auscultation ?
 ~ Quelle auscultation annonce l’arrêt respiratoire dans l’asthme ?
 - Sibilants expiratoires / Frottement pleural / Ronchi
+~ Asthmatique épuisé, murmure presque inaudible : quel constat alarmant au stéthoscope ?
 
 @ r61-v70-203-26
 = Marbrures chez un patient dyspnéique : où apparaissent-elles d’abord ? ⇒ Genoux
@@ -1733,6 +1738,7 @@ x Une toux grasse se bloque ⇄ Une toux grasse ne se bloque pas
 ~ Sang craché : quelle imagerie montre l’origine ?
 ~ Hémoptysie : par quelle image commencer ?
 - IRM thoracique / Bronchographie
+~ Crachats rouges depuis ce matin : quel examen localise le saignement et les artères ?
 
 @ r61-hemo-b-bil2
 = Hémoptysie : apports de la fibroscopie bronchique ? ⇒ Localiser le saignement ; Voir une tumeur endobronchique ; Gestes hémostatiques locaux
@@ -1780,6 +1786,7 @@ x Une toux grasse se bloque ⇄ Une toux grasse ne se bloque pas
 = Associer chaque contexte à la cause d’hémoptysie ⇒ Appariement
 ~ Il crache du sang : quel contexte, quelle cause ?
 ~ Relie chaque contexte à la cause du saignement bronchique.
+~ Ancienne caverne, douleur pleurale ou souffle diastolique : quelle origine au sang craché ?
 
 @ r61-hemo-m-pec1
 = Hémoptysie grave : ordre de la prise en charge ⇒ Ordre
@@ -4319,6 +4326,7 @@ x Quatre heures par jour suffisent ⇄ Il faut au moins 15 heures par jour
 ~ Sarcoïdose : que valent les prises de sang ? Vrai ou faux ?
 ~ ECA, calcium et sarcoïdose : que sais-tu ?
 + Une lymphopénie est fréquente ⇄ Une hyperlymphocytose est fréquente
+~ Bilan sanguin d’une sarcoïdose : quelles affirmations sont exactes ?
 
 @ edn-211-histologie
 = Trois éléments nécessaires au diagnostic de sarcoïdose ? ⇒ Tableau clinico-radiologique compatible ; Granulome sans nécrose caséeuse ; Exclusion des autres granulomatoses
@@ -4435,6 +4443,7 @@ x Quatre heures par jour suffisent ⇄ Il faut au moins 15 heures par jour
 ~ Sarcoïdose : quel organe est touché le plus souvent ?
 ~ Où siègent d’abord les granulomes de la sarcoïdose ?
 - Intestinale / Osseuse
+~ Sarcoïdose : quelle atteinte retrouve-t-on chez neuf patients sur dix ?
 
 @ r61-sarc-j3-gra1
 = Avant de retenir une sarcoïdose : granulomatoses à éliminer ? ⇒ Maladie des griffes du chat ; Inhibiteurs de points de contrôle immunitaire ; Déficit immunitaire commun variable
@@ -4495,6 +4504,7 @@ x Quatre heures par jour suffisent ⇄ Il faut au moins 15 heures par jour
 = Associer stade radiologique et aspect ⇒ Associer
 ~ Relie chaque stade de sarcoïdose à sa radio.
 ~ Du stade 0 au stade IV : que voit-on ?
+~ Adénopathies seules, parenchyme atteint ou fibrose : à quel stade de sarcoïdose ?
 
 @ r61-sarc-s3-lof1
 = Syndrome de Löfgren : évolution habituelle ? ⇒ Guérison spontanée en quelques mois
@@ -6949,6 +6959,7 @@ x Les taches démangent beaucoup ⇄ Les taches ne démangent pas
 = Purpura thrombopénique de l’enfant : bilan de première intention ? ⇒ NFS avec frottis ; Myélogramme si atypie ; Recherche d’un purpura fulminans si fièvre
 ~ Enfant aux pétéchies et plaquettes basses : quel bilan ?
 ~ Purpura d’un enfant par manque de plaquettes : que demander ?
+~ Bleus et pétéchies à 4 ans, plaquettes à 12 G/L : quels examens d’abord ?
 
 @ r61-purp-iga
 = Enfant, purpura des jambes, arthralgies, douleurs abdominales, plaquettes normales : diagnostic ? ⇒ Vascularite à IgA
@@ -8230,6 +8241,7 @@ x Le TP est allongé ⇄ Le TP est normal
 ~ Lymphocytes bizarres au frottis : qu’est-ce qui rassure ?
 ~ Mononucléose ou leucémie : quel aspect du frottis rassure ?
 - Absence de plaquettes / Blastes à 30 %
+~ Globules blancs bleutés de tailles variées, angine : quel aspect écarte une leucémie ?
 
 @ r61-smn-f-def1
 = Syndrome mononucléosique : nature des lymphocytes hyperbasophiles ? ⇒ Lymphocytes T activés
@@ -13091,6 +13103,7 @@ x Palper les pouls est inutile ⇄ Les pouls sont palpés aussi
 = Pyoderma gangrenosum : caractéristiques ? ⇒ Bordure violacée décollée ; Phénomène de pathergie ; Association aux MICI
 ~ Ulcère à bord violet qui s’étend après un choc : que sais-tu ?
 ~ Pyoderma gangrenosum : à quoi le reconnaître ?
+~ Ulcère très douloureux aggravé par la chirurgie : quels caractères orientent ?
 
 @ r61-ulj-f-comp1
 = Ulcère veineux : pression de compression recommandée à la cheville ? ⇒ 30 à 40 mmHg
@@ -18978,6 +18991,7 @@ x Le pouce est touché en premier ⇄ Le pouce est souvent épargné
 = Qu’est-ce qui fait perdre la perception des hypoglycémies ? ⇒ Hypoglycémies répétées ; Diabète ancien ; Neuropathie autonome ; Bêtabloquants
 ~ Pourquoi un diabétique ne sent-il plus l’hypoglycémie ?
 ~ Hypoglycémies muettes : quelles causes ?
+~ 0,45 g/L sans aucun symptôme : quelles raisons à ce silence ?
 
 @ r61-hypog-miconazole
 = Association contre-indiquée avec les sulfamides hypoglycémiants ? ⇒ Miconazole
@@ -20150,6 +20164,7 @@ x Le cœur ralentit ⇄ Le cœur accélère
 ~ Hyperthyroïdie sans TRAK : quelle image de la thyroïde ?
 ~ TSH basse, TRAK négatifs : quel examen montre le fonctionnement de la glande ?
 - Radiographie du cou / Écho-doppler des carotides
+~ Thyrotoxicose sans signe oculaire ni anticorps : quel examen départage nodule et thyroïdite ?
 
 @ r61-thyx-q2-cau1
 = Cause d’hyperthyroïdie et caractéristique : appariez. ⇒ Appariement
@@ -21304,6 +21319,7 @@ x La natrémie baisse en général ⇄ La natrémie est normale haute ou élevé
 ~ Surrénales en panne brutale : que faire tout de suite ?
 ~ Choc et hyponatrémie chez un patient sous corticoïdes arrêtés : quel geste ?
 - Hémodialyse / Dexaméthasone orale à domicile
+~ Vomissements, PA à 75 mmHg, plis bruns : que faire avant les résultats ?
 
 @ r61-isur-n-urg2
 = Insuffisance surrénale aiguë : ionogramme typique ? ⇒ Hyponatrémie ; Hyperkaliémie ; Hypoglycémie
@@ -21560,6 +21576,7 @@ x La natrémie baisse en général ⇄ La natrémie est normale haute ou élevé
 = Forme de neuropathie diabétique et présentation : appariez. ⇒ Appariement
 ~ Nerfs du diabétique : quelle forme pour quel signe ?
 ~ Relie chaque neuropathie diabétique à son tableau.
+~ Pieds en feu, paralysie du III, hypotension debout : quelle neuropathie du diabétique ?
 
 @ r61-dt-d3-pre1
 = Situation glycémique en grossesse et diagnostic : appariez. ⇒ Appariement
@@ -21590,6 +21607,7 @@ x La natrémie baisse en général ⇄ La natrémie est normale haute ou élevé
 ~ Pied du diabétique : avec quoi tester la sensibilité ?
 ~ Quel petit instrument repère un pied à risque ?
 - Marteau à réflexes / Thermomètre cutané
+~ Fil de nylon appuyé sous la plante : quel nom porte cet outil ?
 
 @ r61-dt-f-hyp1
 = Syndrome d’hyperglycémie hyperosmolaire : seuil d’osmolalité ? ⇒ > 320 mOsm/kg
@@ -21653,6 +21671,7 @@ x La natrémie baisse en général ⇄ La natrémie est normale haute ou élevé
 = Inhibiteurs de SGLT2 : effets indésirables ? ⇒ Mycoses génitales ; Acidocétose euglycémique ; Déshydratation
 ~ Dapagliflozine : quels effets gênants ?
 ~ Gliflozines : que craindre ?
+~ Glycosurie provoquée par un médicament : quels accidents en découlent ?
 
 @ r61-dt-h3-hos2
 = Syndrome hyperosmolaire : mesures associées ? ⇒ Anticoagulation préventive ; Traitement de la cause ; Surveillance glycémique accrue lors d’une infection
@@ -21792,6 +21811,7 @@ x Elles stimulent l’insuline ⇄ Elles font sortir le sucre dans l’urine
 = Diabète de type 2 avec albuminurie : traitements néphroprotecteurs ? ⇒ IEC ou ARA II à dose maximale tolérée ; Inhibiteur de SGLT2 ; Finérénone ; PA < 130/80 mmHg
 ~ Diabétique de type 2 avec albumine urinaire : que prescrire ?
 ~ Rein du diabétique : quels traitements le protègent, avec quelle cible ?
+~ Microalbuminurie confirmée chez un DT2 : quelles classes ralentissent l’atteinte rénale ?
 
 @ r61-dt-q2-pied1
 = Plaie du pied diabétique : principes de prise en charge ? ⇒ Décharge stricte ; Recherche d’une ischémie ; Prélèvements profonds si infection ; Équilibre glycémique
@@ -23945,6 +23965,7 @@ x Un PR allongé et fixe la signe ⇄ Un PR allongé et fixe signe un BAV 1
 ~ Explorations respiratoires d’une sarcoïdose : vrai ou faux ?
 + Un trouble restrictif est évocateur ⇄ Une distension est évocatrice
 + Les EFR servent au suivi ⇄ Les EFR sont inutiles au suivi
+~ Spirométrie et diffusion chez un patient à granulomes : quelles affirmations sont exactes ?
 
 @ r61-trpl-a-eth1
 = Don d’organes post-mortem en France : vrai ou faux ? ⇒ Évaluer
@@ -24813,6 +24834,7 @@ x Une dermite ocre l’entoure ⇄ La peau autour est froide et dépilée
 ~ Risque de plaie du pied et grades : vrai ou faux ?
 x Le grade 1 correspond à une amputation ⇄ Le grade 1 correspond à une neuropathie isolée
 x Le monofilament teste les artères ⇄ Le monofilament teste la sensibilité
+~ Classer un pied diabétique et l’orienter : quelles affirmations sont exactes ?
 
 @ r61-eos-j3-bil1
 = Éosinophilie : examens de première intention, vrai ou faux ? ⇒ Vrai/Faux
@@ -25112,6 +25134,7 @@ x Le groupe 1 suit une BPCO ⇄ Le groupe 3 suit une BPCO
 ~ Lobe affaissé : vrai ou faux ?
 x L’hémidiaphragme est abaissé ⇄ L’hémidiaphragme est surélevé
 x Les côtes s’écartent ⇄ Les espaces intercostaux sont pincés
+~ Médiastin attiré vers une opacité : quelles affirmations sont exactes ?
 
 @ r61-ekg-n3-bav1
 = BAV associé à une fibrillation ou un flutter atrial : vrai ou faux ? ⇒ Vrai/Faux
@@ -25119,6 +25142,7 @@ x Les côtes s’écartent ⇄ Les espaces intercostaux sont pincés
 ~ FA à 38/min régulière : vrai ou faux ?
 + Un surdosage en bêtabloquant est possible ⇄ Un surdosage en salbutamol est possible
 + Les QRS peuvent être larges ⇄ Les ondes P sont sinusales
+~ Flutter ou FA avec cadence très lente : quelles affirmations sont exactes ?
 
 @ r61-ekg-x2-wpw1
 = Wolff-Parkinson-White : vrai ou faux ? ⇒ Vrai/Faux
@@ -25126,6 +25150,7 @@ x Les côtes s’écartent ⇄ Les espaces intercostaux sont pincés
 ~ Onde delta : vrai ou faux ?
 x Le QRS est affiné ⇄ Le QRS est élargi
 x La digoxine est le premier choix en FA ⇄ La digoxine est dangereuse en FA
+~ Tachycardies d’un jeune sportif et empâtement du QRS : quelles affirmations sont exactes ?
 
 @ r61-eos-q2-hel1
 = Éosinophilie et parasitoses : vrai ou faux ? ⇒ Vrai/Faux
@@ -25140,6 +25165,7 @@ x L’oxyurose en donne une majeure ⇄ La distomatose en donne une majeure
 ~ Pieds qui brûlent chez un diabétique : vrai ou faux ?
 x Les réflexes achilléens sont vifs ⇄ Les réflexes achilléens sont abolis
 x Les mains sont touchées en premier ⇄ Les pieds sont touchés en premier
+~ Diabète ancien et réflexes achilléens absents : quelles affirmations sont exactes ?
 
 @ r61-ulj-k3-mart2
 = Aspect d’une angiodermite nécrotique : vrai ou faux ? ⇒ Vrai/Faux
@@ -25618,6 +25644,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ EFR d’une sarcoïdose : quel paramètre s’altère en premier ?
 ~ Quel paramètre respiratoire détecte le mieux une sarcoïdose pulmonaire ?
 - Baisse du débit de pointe / Augmentation du volume résiduel / Baisse du rapport VEMS/CV
+~ Volumes normaux mais échanges gazeux déjà atteints : quelle anomalie dans la sarcoïdose ?
 
 @ r61-ircr-b3-def1
 = Insuffisance respiratoire chronique hypercapnique : seuil de PaCO2 ? ⇒ > 45 mmHg
@@ -26140,12 +26167,14 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Pied diabétique : avec quoi teste-t-on la sensibilité ?
 ~ Neuropathie du diabétique : quel test simple au cabinet ?
 - Marteau à réflexes au genou / Électromyogramme annuel / Mesure de l’IPS
+~ Trois points testés sous chaque plante : avec quel instrument calibré ?
 
 @ r61-dt-q3-gr01
 = Diabétique, monofilament perçu, pas de déformation ni d’artériopathie : grade podologique ? ⇒ Grade 0
 ~ Diabétique qui sent le monofilament : quel grade de risque ?
 ~ Pied diabétique sans neuropathie : quel grade ?
 - Grade 4 / Grade 5 / Grade 2 bis
+~ Consultation annuelle, pieds chauds, sensibilité intacte : quel grade noter ?
 
 @ r61-eos-e3-bil1
 = Hyperéosinophilie : seuil sanguin ? ⇒ Supérieure à 1,5 G/L
@@ -26386,6 +26415,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ QRS négatif en DII, axe à −60° : quel bloc ?
 ~ Axe hypergauche : quel trouble de conduction ?
 - Bloc sino-atrial / Préexcitation droite / Hypertrophie atriale droite
+~ DI positif, DII et aVF négatifs, QRS fins : quel bloc ?
 
 @ r61-ekg-f3-fv1
 = FV réfractaire après 3 chocs : antiarythmique ? ⇒ Amiodarone 300 mg
@@ -26404,18 +26434,21 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Lignes de Kerley et fines mailles : quel syndrome ?
 ~ Radio du thorax avec petites lignes et réseau : quel compartiment atteint ?
 - Syndrome cavitaire / Syndrome médiastinal / Syndrome nodulaire
+~ Lignes de Kerley B aux bases : quel syndrome sur la radiographie ?
 
 @ r61-nfs-c-fro3
 = Corps de Howell-Jolly au frottis : signification ? ⇒ Asplénie
 ~ Petites boules violettes dans les hématies : que signifient-elles ?
 ~ Frottis avec corps de Jolly : quel organe manque ?
 - Paludisme / Déficit en G6PD / Carence en vitamine C
+~ Résidus nucléaires dans les globules rouges : quelle situation révèlent-ils ?
 
 @ r61-ekg-d3-faba1
 = FA à rythme ventriculaire lent et régulier : mécanisme ? ⇒ BAV complet avec échappement
 ~ FA sous digoxine, pouls régulier à 40 : que se passe-t-il ?
 ~ Pas d’onde P, QRS réguliers et lents : quel mécanisme ?
 - Bigéminisme ventriculaire / Dysfonction du pacemaker / Bloc de branche isolé
+~ Fibrillation ancienne, malaise, QRS espacés et réguliers : quel mécanisme ?
 
 @ r61-eos-b3-prot1
 = Protozoaire faisant exception en donnant une éosinophilie ? ⇒ Cystoisospora belli
@@ -26429,6 +26462,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Maladie d’Addison de l’adulte : quelle cause d’abord ?
 ~ Pourquoi les surrénales s’arrêtent-elles le plus souvent en France ?
 - Amylose / Hémochromatose / Surrénalectomie
+~ Addison en France aujourd’hui : quelle origine devance la tuberculose ?
 
 @ r61-ulj-angiodermite-photo
 = Plaque nécrotique à bordure purpurique, face antéroexterne de jambe, pouls perçus : diagnostic ? ⇒ Angiodermite nécrotique
@@ -26873,11 +26907,13 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Examens de dépistage macrovasculaire chez un diabétique de type 2 ? ⇒ ECG de repos annuel ; Index de pression systolique ; Bilan lipidique ; Rapport albuminurie/créatininurie
 ~ DT2 : comment chercher une atteinte des grosses artères ?
 ~ Quels examens dépistent l’athérome d’un diabétique ?
+~ Diabétique de 60 ans sans plainte : que prescrire pour ses artères ?
 
 @ r61-dt-l3-mac1
 = Diabète : bilan des complications macrovasculaires ? ⇒ ECG de repos annuel ; Index de pression d’orteil si artères incompressibles ; Ischémie silencieuse si très haut risque
 ~ Diabétique : que contrôler côté cœur et artères ?
 ~ Macroangiopathie : quel bilan chez un diabétique ?
+~ Diabétique vu au cabinet, sans angor : quels examens pour les gros vaisseaux ?
 
 @ r61-eos-bilan
 = Bilan de première intention d’une éosinophilie ? ⇒ Examen parasitologique des selles répété ; Frottis sanguin ; Troponine si hyperéosinophilie
@@ -27111,21 +27147,25 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Quelles sont des causes d’insuffisance surrénale primaire de l’adulte ? ⇒ Rétraction corticale auto-immune ; Tuberculose surrénalienne ; Hémorragie bilatérale sous anticoagulant ; Métastases bilatérales
 ~ Surrénales détruites chez l’adulte : par quoi ?
 ~ Maladie d’Addison de l’adulte : quelles étiologies ?
+~ Mélanodermie et ACTH élevée : quelles maladies ont pu détruire les glandes ?
 
 @ edn-245-sheehan
 = Quelles autres causes peuvent donner une insuffisance corticotrope ? ⇒ Apoplexie hypophysaire ; Syndrome de Sheehan ; Hypophysite sous immunothérapie ; Traumatisme crânien grave
 ~ Déficit en ACTH : quelles autres origines ?
 ~ Insuffisance surrénale d’origine hypophysaire : quelles autres causes ?
+~ Cortisol et ACTH bas, sans corticothérapie : quelles causes évoquer ?
 
 @ r61-hypot-y2-fdr1
 = Hypothyroïdie : terrains justifiant une TSH ? ⇒ Traitement par lithium ; Antécédent de thyroïdectomie ; Diabète de type 1
 ~ Chez qui rechercher une hypothyroïdie ?
 ~ Quels terrains font doser la TSH ?
+~ Dosage de TSH sans symptôme : quelles situations le justifient ?
 
 @ r61-pnut-effets-ap
 = Effets de l’activité physique régulière en prévention primaire ? ⇒ Réduction de la mortalité ; Moins de cancers du côlon ; Moins de diabète de type 2 ; Moins de dépression
 ~ Bouger régulièrement : quels bénéfices prouvés ?
 ~ Activité physique : que prévient-elle ?
+~ Trente minutes de marche rapide par jour : quels risques diminuent ?
 
 @ r61-eos-e3-ext1
 = Éosinophilie non parasitaire : causes allergiques ou systémiques ? ⇒ Granulomatose éosinophilique avec polyangéite ; Lymphome de Hodgkin ; Asthme
@@ -27728,6 +27768,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Vrai ou faux sur l’inactivité physique et la sédentarité ? ⇒ La sédentarité est un facteur de risque indépendant
 ~ Rester assis, ne pas bouger : vrai ou faux ?
 ~ Sédentaire ou inactif : quelle différence ? Vrai ou faux ?
+~ Employé de bureau, huit heures sur sa chaise : quelles affirmations sont exactes ?
 
 @ r61-eos-she
 = Syndrome hyperéosinophilique : vrai ou faux ? ⇒ HE > 1,5 G/L avec atteinte d’organe
@@ -28141,6 +28182,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Associer chaque situation de palpitations à l’examen adapté. ⇒ Appariement
 ~ Palpitations : quel enregistrement selon la situation ?
 ~ Relie chaque rythme de crises à l’examen utile.
+~ Crises quotidiennes, rares ou à l’effort : quel enregistrement choisir ?
 
 @ r61-mtmv-alimentation
 = Associez chaque maladie chronique à la mesure alimentaire prioritaire. ⇒ HTA → réduction du sel
@@ -28158,11 +28200,13 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Anomalie du frottis et cause : appariez. ⇒ Appariement
 ~ Globules rouges anormaux : quelle cause pour chaque aspect ?
 ~ Relie chaque anomalie des hématies à sa maladie.
+~ Sphérocytes, schizocytes, corps de Jolly : quelle maladie derrière chacun ?
 
 @ r61-purp-w2-bio1
 = Associer chaque orientation de purpura thrombopénique au bilan de première intention. ⇒ Appariement
 ~ Purpura et plaquettes basses : quel examen pour chaque piste ?
 ~ Relie chaque suspicion de thrombopénie au bilan utile.
+~ MAT, PTI ou autre lignée touchée : quel examen pour chaque piste ?
 
 @ r61-eos-g3-hel1
 = Helminthose et mode de contamination : appariez. ⇒ Appariement
@@ -28173,6 +28217,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Contexte et cause d’insuffisance corticotrope : appariez. ⇒ Appariement
 ~ Déficit en ACTH : quelle cause pour chaque contexte ?
 ~ Relie chaque histoire à l’atteinte hypophysaire.
+~ Délivrance hémorragique, adénome ou anti-CTLA-4 : quelle atteinte de l’hypophyse ?
 
 @ edn-245-equivalence
 = Associe chaque corticoïde à la dose équivalente à 20 mg d’hydrocortisone. ⇒ Prednisone 5 mg ; méthylprednisolone 4 mg ; dexaméthasone 0,75 mg
@@ -28679,6 +28724,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Range chaque cause : thrombopénie centrale ou périphérique ? ⇒ Centrale : leucémie, aplasie ; périphérique : PTI, CIVD, hypersplénisme
 ~ Plaquettes basses : origine centrale ou périphérique ?
 ~ Trie ces causes de thrombopénie : centrales ou périphériques.
+~ Moelle pauvre ou destruction dans le sang : où classer chaque thrombopénie ?
 
 @ r61-ircr-htp-ancien
 = Ancienne règle ou règle actuelle ? ⇒ PAPm > 20 mmHg → actuelle
@@ -28689,6 +28735,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = PTI : ancienne règle ou règle actuelle ? ⇒ Actuel : pas de myélogramme systématique si tableau typique
 ~ PTI et myélogramme : consigne ancienne ou actuelle ?
 ~ Purpura thrombopénique immunologique : trie ces règles, anciennes ou actuelles.
+~ Ponction de moelle dans le PTI : quelle consigne a disparu, laquelle demeure ?
 
 @ lot-227-04
 = Varices : primitives ou secondaires ? ⇒ Séquelle de TVP : secondaire
@@ -30968,6 +31015,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ À quelle saison redoubler de vigilance devant un purpura fébrile ?
 ~ Courbe des infections à méningocoque d’un département : quand est le pic ?
 - Septembre / Août / Vacances de Pâques
+~ Purpura fulminans : à quelle saison les cas sont-ils les plus nombreux ?
 
 @ r61-v71-215-07
 = Deux méningites à méningocoque chez un même adolescent : quel déficit chercher ? ⇒ Complément terminal
@@ -31451,6 +31499,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Comment vérifier une hypoglycémie que le capteur ne montre pas ?
 ~ Lycéen pâle, capteur à 1,0 g/L, mains qui tremblent : quel geste ?
 - Cétonurie / Repas complet / Tension
+~ Discordance entre le capteur et des sueurs : quelle mesure de contrôle ?
 
 @ r61-v71-247-07
 = Quelle glycémie viser avant le repas dans un diabète de type 1 ? ⇒ 0,8 à 1,3 g/L
@@ -31463,18 +31512,21 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Où prélever une goutte de sang en ménageant le toucher ?
 ~ Pianiste diabétique, pulpes douloureuses : où piquer plutôt ?
 - Paume / Pli du poignet / Base du pouce
+~ Autopiqueur en main, pulpe à éviter : sur quelle zone du doigt piquer ?
 
 @ r61-v71-247-09
 = Capteur de glucose : comment lire une flèche dirigée vers le bas ? ⇒ Baisse rapide en cours
 ~ Que prévient la tendance descendante du capteur ?
 ~ 0,95 g/L avec flèche plongeante avant de conduire : que comprendre ?
 - Batterie faible / Signal perdu / Dose oubliée
+~ Deux flèches vers le bas sur le lecteur : quelle évolution du glucose est annoncée ?
 
 @ r61-v71-247-10
 = Que conseiller devant une boule graisseuse à l’endroit des injections d’insuline ? ⇒ Changer de zone
 ~ Comment éviter les lipodystrophies sous insuline ?
 ~ Ventre bosselé de chaque côté de l’ombilic, glycémies en dents de scie : quel conseil ?
 - Garder le même point / Appliquer du froid / Changer de marque
+~ Insuline mal absorbée dans une zone bosselée : quel conseil pratique ?
 
 @ r61-v71-206-01
 = À partir de combien de liquide le cul-de-sac costodiaphragmatique s’émousse-t-il ? ⇒ 200 mL
@@ -32298,6 +32350,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quelle complication neurologique redoute-t-on dans la prééclampsie ?
 ~ 37 SA, 170/115, crise tonico-clonique dans la salle d’attente : quelle urgence ?
 - Méningite / Embolie amniotique / Hystérie
+~ HTA gravidique, céphalées puis crise généralisée : quel diagnostic ?
 
 @ r61-v71-230-20
 = Quelle différence de tension entre les bras évoque une dissection ? ⇒ Plus de 20 mmHg
@@ -32413,6 +32466,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel suivi bucco-dentaire propose-t-on dans le diabète ?
 ~ Diabétique, gencives qui saignent, dernier dentiste en 2019 : quel rythme lui conseiller ?
 - Une fois tous les trois ans / Avant une opération / À la retraite
+~ Parodontite et diabète : à quelle fréquence contrôler les gencives ?
 
 @ r61-v71-247-19
 = Quelle HbA1c vise-t-on chez un diabétique âgé fragile ? ⇒ 8 % ou moins
@@ -32638,12 +32692,14 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel examen distingue une panne de pompe d’un épanchement compressif ?
 ~ Infarctus d’hier, souffle nouveau, PA à 75 : quel examen immédiat ?
 - Holter / Cathétérisme droit / Scanner cérébral
+~ Choc sans fièvre ni saignement : quel examen au lit évalue le cœur ?
 
 @ r61-v71-234-18
 = Quel signe cervical partagent tamponnade et embolie pulmonaire grave ? ⇒ Jugulaires turgescentes
 ~ Que voit-on au cou quand le cœur droit se remplit mal ?
 ~ Tension à 70, bruits du cœur assourdis : que chercher au cou ?
 - Ganglions / Emphysème sous-cutané / Souffle carotidien
+~ Choc avec foie sensible : quel signe au cou plaide pour une cause cardiaque ?
 
 @ r61-v71-202-06
 = Imatinib : par quelle voie le prend-on ? ⇒ Orale
@@ -32748,6 +32804,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quelle crise respiratoire s’aggrave au contact d’un animal ?
 ~ Jeune de 19 ans, trente bouffées de salbutamol cette nuit : quelle urgence ?
 - Hyperventilation / Croup / Embolie
+~ Salbutamol sans effet, phrases impossibles, pouls à 130/min : quelle urgence respiratoire ?
 
 @ r61-v71-208-09
 = Alvéoles pleines mais perfusées : quel mécanisme d’hypoxémie ? ⇒ Shunt vrai
@@ -32881,6 +32938,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel trouble associe thrombose des petits vaisseaux et saignements diffus ?
 ~ Leucémie promyélocytaire, ecchymoses, TP à 35 %, fibrinogène à 0,8 : quel syndrome ?
 - Carence en vitamine K / Insuffisance hépatique / Surdosage en AVK
+~ D-dimères très élevés, plaquettes et fibrinogène en chute : quel syndrome ?
 
 @ r61-v71-214-16
 = Quel test sanguin proposer à tout adulte au moins une fois ? ⇒ Sérologie VIH
@@ -33504,6 +33562,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Balancement thoraco-abdominal : quel autre nom ?
 ~ BPCO en sueur, ventre qui se creuse à chaque inspiration : quel signe ?
 - Respiration stertoreuse / Orthopnée / Trépopnée
+~ Fatigue du diaphragme : quel signe d’inspection de l’abdomen ?
 
 @ r61-v71-203-11
 = Creusement abdominal à l’inspiration : quelle défaillance traduit-il ? ⇒ Fatigue diaphragmatique
@@ -33516,12 +33575,14 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Combien de cycles par minute signent une détresse chez l’adulte ?
 ~ Il parle par mots isolés, vous comptez ses cycles : quel chiffre inquiète ?
 - > 8/min / > 14/min / > 18/min
+~ Compter les cycles pendant une minute : à partir de quel chiffre s’alarmer ?
 
 @ r61-v71-203-13
 = Quel muscle inspirateur principal lâche dans la BPCO décompensée ? ⇒ Diaphragme
 ~ Respiration abdominale paradoxale : quel muscle n’assure plus son rôle ?
 ~ BPCO, ventre rentrant à l’inspiration, PaCO2 à 70 : quel muscle ?
 - Grand dorsal / Droit de l’abdomen / Scalène moyen
+~ Distension majeure du thorax : quel muscle inspiratoire est aplati et inefficace ?
 
 @ r61-v71-203-14
 = Quel signe cutané accompagne la rétention de CO₂ ? ⇒ Sueurs
@@ -33540,6 +33601,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Par où commencent les marbrures d’un choc ?
 ~ Pneumonie, 34 cycles par minute, vous soulevez le drap : quelle zone regarder ?
 - Lèvres / Épaules / Dos des mains
+~ Score de marbrures : autour de quelle articulation commence-t-il ?
 
 @ r61-v71-203-17
 = Asthme aigu grave : quelle pression chute de plus de 20 mmHg en inspirant ? ⇒ Pression systolique
@@ -33552,6 +33614,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel pH montre que le rein ne compense plus l’hypercapnie ?
 ~ BPCO, PaCO2 à 68 : quel pH fait poser le masque ?
 - < 7,50 / < 6,80 / < 7,42
+~ Gaz du sang d’une BPCO en exacerbation : quel pH justifie une ventilation au masque ?
 
 @ r61-v71-215-14
 = Fièvre et purpura extensif au cabinet : quel produit injecter avant le SAMU ? ⇒ Ceftriaxone
@@ -33609,6 +33672,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Asthmatique qui ne lutte plus : que craindre ?
 ~ Il luttait à 38 par minute, il est à 10, yeux fermés : que comprendre ?
 - Guérison spontanée / Endormissement normal / Simulation
+~ PaCO2 qui se normalise pendant une crise d’asthme grave : que redouter ?
 
 @ r61-v71-203-20
 = S’arrêter pour souffler en marchant à son pas sur terrain plat : quel stade ? ⇒ 2
@@ -34135,6 +34199,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel cancer dépiste l’échographie semestrielle d’une cirrhose métabolique ?
 ~ DT2, stéatohépatite et nodule de 25 mm rehaussé au temps artériel : quelle tumeur ?
 - Adénome / Hyperplasie nodulaire focale / Tumeur neuroendocrine
+~ Foie gras inflammatoire chez un DT2 : quel cancer peut survenir, même sans cirrhose ?
 
 @ r61-v71-247-26
 = Quel score combine âge, ASAT, ALAT et plaquettes ? ⇒ FIB-4
@@ -34704,12 +34769,14 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quelle toxidermie systémique mime une mononucléose ?
 ~ Lamotrigine depuis un mois, 39 °C, œdème facial, ALAT à 10 N : quel diagnostic ?
 - Vascularite à IgA / PEAG / Urticaire
+~ Six semaines de carbamazépine, exanthème, ganglions, hépatite : quel diagnostic ?
 
 @ r61-v71-217-09
 = Allopurinol débuté le 1er du mois : quand un DRESS apparaît-il ? ⇒ 2 à 8 semaines
 ~ Quelle latence sépare la prise et la toxidermie avec éosinophilie ?
 ~ Minocycline pour l’acné, fièvre et œdème du visage : depuis quand en général ?
 - 4 à 6 jours / 1 à 3 ans / 30 minutes à une heure
+~ Toxidermie avec éosinophilie et hépatite : quel délai après le début du médicament ?
 
 @ r61-v71-217-10
 = Que voit-on au microscope devant une fatigue due à l’EBV ? ⇒ Lymphocytes activés hyperbasophiles
@@ -34730,6 +34797,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quelle parasitose bénigne donne des adénopathies occipitales durables ?
 ~ Jeune adulte, ganglions du cou depuis un mois, EBV négatif, litière : quelle infection ?
 - Leishmaniose / Bartonellose / Trichinose
+~ Polyadénopathie d’un propriétaire de chaton, monotest négatif : quelle maladie ?
 
 @ r61-v71-217-13
 = Quelle prescription inutile déclenche une éruption chez neuf malades sur dix avec EBV ? ⇒ Amoxicilline
@@ -35117,6 +35185,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quels troubles sexuels révèlent une hyperprolactinémie masculine ?
 ~ 45 ans, plus de désir depuis deux ans, prolactine à 900 : quel était le motif ?
 - Énurésie / Dysurie / Hématospermie
+~ Adénome à prolactine chez un homme : de quoi se plaint-il en premier ?
 
 @ r61-v71-244-24
 = Pointure passée de 41 à 44, traits épaissis : quelle hormone est en excès ? ⇒ Hormone de croissance
@@ -35143,6 +35212,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel facteur hépatique stable dose-t-on en cas de traits épaissis ?
 ~ Voix grave, ronflements, pieds élargis : quelle première prise de sang ?
 - Glucagon / Somatostatine / TSH
+~ Suspicion d’acromégalie : quel dosage unique, stable dans la journée ?
 
 @ r61-v71-244-28
 = IGF-1 élevée : que montre l’épreuve qui confirme l’acromégalie ? ⇒ HGPO sans freinage de GH
@@ -35549,12 +35619,14 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel groupe de complications réduit une statine chez le diabétique ?
 ~ DT2, infarctus et artérite des jambes à 58 ans : quelle famille de complications ?
 - Rétinopathie / Néphropathie / Cardiopathie infiltrative
+~ Coronaires, carotides, artères des jambes : quel terme les regroupe chez le diabétique ?
 
 @ r61-v71-247-36
 = HbA1c à 6,5 %, tension équilibrée, rétine saine : quel espacement des photographies ? ⇒ Tous les 1 à 2 ans
 ~ Quel espacement convient à un diabétique non insuliné sans lésion rétinienne ?
 ~ Rétinographie normale ce mois chez un DT2 équilibré : quand la refaire ?
 - Tous les 4 à 5 ans / Tous les 3 mois / Tous les 6 mois
+~ Fond d’œil normal chez un DT2 bien équilibré : à quel rythme le contrôler ?
 
 @ r61-v71-247-37
 = DT2 sans atteinte rénale : quelle périodicité pour DFG et microalbuminurie ? ⇒ Annuel
@@ -35942,6 +36014,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel syndrome unit surdité congénitale et défaut d’organification de l’iode ?
 ~ Sourd de naissance, goitre à 13 ans, sœur atteinte : quel syndrome ?
 - Alport / Treacher Collins / DiGeorge
+~ Surdité et thyroïde augmentée de volume dans une fratrie : quel éponyme ?
 
 @ r61-v71-241-07
 = Quel thymorégulateur peut donner goitre et hypothyroïdie ? ⇒ Lithium
@@ -35955,6 +36028,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel mode génétique explique deux enfants atteints de parents sains cousins ?
 ~ Deux sœurs goitreuses et sourdes, parents cousins indemnes : quelle transmission ?
 - Liée à l’X dominante / Polygénique / Par empreinte parentale
+~ Trouble héréditaire de l’organification de l’iode : quel mode de transmission ?
 
 @ r61-v71-241-09
 = Cou dur et sensible, VS à 80, scintigraphie blanche : quel diagnostic ? ⇒ Thyroïdite de De Quervain

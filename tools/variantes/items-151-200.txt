@@ -121,12 +121,14 @@
 ~ Cuisse pliée, le genou ne peut plus se tendre : quel signe ?
 ~ Raideur méningée testée à la jambe : quel nom ?
 - Lhermitte / Gowers
+~ Hanche à angle droit, l’extension du genou fait mal : quel signe méningé ?
 
 @ r61-men-e-nour1
 = Nourrisson fébrile : signe trompeur évoquant une méningite ? ⇒ Refus du biberon
 ~ Bébé fébrile : quel signe banal peut cacher une méningite ?
 ~ Que fait un nourrisson atteint de méningite aux repas ?
 - Constipation / Toux nocturne
+~ Nourrisson grognon à 39 °C : quel changement alimentaire doit alerter ?
 
 @ r61-men-encephalite
 = Fièvre, confusion, troubles du comportement et crises : quelle encéphalite traiter d’emblée ? ⇒ Encéphalite herpétique
@@ -3554,6 +3556,7 @@ x Un antibiotique est utile en général ⇄ Aucun antibiotique n’est utile en
 ~ Érysipèle de jambe : par où entre le germe ?
 ~ Jambe rouge fébrile : quelle porte d’entrée chercher en premier ?
 - Piqûre de tique / Varice rompue
+~ Espaces du pied macérés, jambe rouge et fébrile : quelle lésion en cause ?
 
 @ r61-icut-b-pe2
 = Érysipèle : part des cas sans porte d’entrée retrouvée ? ⇒ Environ un tiers
@@ -3661,6 +3664,7 @@ x Un antibiotique est utile en général ⇄ Aucun antibiotique n’est utile en
 ~ Infection du derme et de l’hypoderme : que sais-tu ?
 ~ Érysipèle et fasciite : tri du vrai et du faux.
 + Une crépitation évoque une nécrose ⇄ Une adénopathie évoque une nécrose
+~ Peau rouge, chaude, fébrile, avec ou sans nécrose : quelles affirmations sont exactes ?
 
 @ r61-icut-t-fol1
 = Folliculite : facteurs favorisants ? ⇒ Épilation ; Macération ; Corticoïdes ; Bains bouillonnants
@@ -3690,11 +3694,13 @@ x Un antibiotique est utile en général ⇄ Aucun antibiotique n’est utile en
 ~ Soigner un érysipèle : que sais-tu ?
 ~ Érysipèle : quelle ordonnance ? Vrai ou faux ?
 + La plupart se soignent à domicile ⇄ La plupart se soignent en réanimation
+~ Jambe rouge et fièvre, sans nécrose : quelles affirmations sur le traitement ?
 
 @ r61-icut-t-ttt2
 = Fasciite nécrosante : traitement ? ⇒ Débridement chirurgical urgent ; Antibiothérapie large IV ; Réanimation
 ~ Fasciite nécrosante : que faire en urgence ?
 ~ Tissus nécrosés et sepsis : quels traitements ?
+~ Jambe crépitante, choc, taches noires : quelles mesures lancer ensemble ?
 
 @ r61-icut-u2-gjr1
 = Grosse jambe rouge aiguë : associer chaque tableau à son diagnostic. ⇒ Appariement
@@ -6951,11 +6957,13 @@ x La maladie immunise pour la vie ⇄ La maladie n’immunise pas
 = Prostatite aiguë : molécules à bonne diffusion prostatique ? ⇒ Fluoroquinolone ; Cotrimoxazole
 ~ Prostate infectée : quels antibiotiques y pénètrent bien ?
 ~ Prostatite : quelles molécules atteignent la glande ?
+~ Prostatite documentée, relais oral à choisir : quelles molécules pénètrent la glande ?
 
 @ r61-iu-c-hom2
 = Infection urinaire de l’homme et durée d’antibiotique : appariez. ⇒ Appariement
 ~ Homme infecté : combien de jours d’antibiotique selon l’organe ?
 ~ Relie chaque infection urinaire masculine à sa durée de traitement.
+~ Vessie, prostate ou testicule infecté : quelle durée de traitement pour chacun ?
 
 @ r61-iu-c3-ent1
 = IU à risque de complication ou associée aux soins : germes plus fréquents ? ⇒ Entérocoques ; Pseudomonas aeruginosa ; Entérobactéries BLSE
@@ -7004,6 +7012,7 @@ x La maladie immunise pour la vie ⇄ La maladie n’immunise pas
 = Cystite à risque de complication : facteurs ? ⇒ Grossesse ; Insuffisance rénale sévère ; Immunodépression grave
 ~ Quand une cystite est-elle à risque de complication ?
 ~ Quel terrain fait sortir une cystite de la forme simple ?
+~ Brûlures mictionnelles sans fièvre : quels terrains modifient la prise en charge ?
 
 @ r61-iu-d-cys2
 = Cystite aiguë : symptôme qui la fait sortir du cadre simple ? ⇒ Fièvre
@@ -7741,6 +7750,7 @@ x Une couche pressée suffit ⇄ Une couche pressée ne suffit pas
 ~ Femme de 68 ans en pleine forme : quel élément changerait la catégorie ?
 ~ Quel état change la catégorie d’une cystite entre 65 et 75 ans ?
 - Veuvage récent / Surpoids / Diabète équilibré
+~ Cystite à 71 ans : quel état général la ferait changer de catégorie ?
 
 @ r61-v70-161-17
 = Pyélonéphrite simple : quelle imagerie systématique ? ⇒ Aucune
@@ -8126,6 +8136,7 @@ x Une couche pressée suffit ⇄ Une couche pressée ne suffit pas
 = Traitement d’une infection génitale haute non compliquée ? ⇒ Ceftriaxone ; Doxycycline ; Métronidazole ; Drainage en cas d’abcès
 ~ Salpingite simple : que prescrire, que faire du pus ?
 ~ IGH : quels traitements associer ?
+~ Salpingite traitée en ambulatoire : quelles molécules, et quel geste si collection ?
 
 @ r61-ist-l-syp1
 = Syphilis secondaire : quelles lésions muqueuses et cutanées ? ⇒ Macules rosées du tronc ; Plaques muqueuses ; Papules palmo-plantaires
@@ -9888,6 +9899,7 @@ x Le VHA laisse un portage chronique ⇄ Le VHA guérit sans portage chronique
 = Virus et risque de passage à la chronicité : appariez. ⇒ Appariement
 ~ Quel virus de l’hépatite reste dans le foie ?
 ~ Relie chaque virus à son risque de chronicité.
+~ VHA, VHB, VHC, VHE : lequel persiste, lequel guérit ?
 
 @ r61-hep-grave
 = Seuil de TP définissant une hépatite aiguë grave ? ⇒ 50 %
@@ -11453,6 +11465,7 @@ x Le patient peut être testé sans le savoir ⇄ Le patient est informé et d�
 = Vaccins recommandés chez une personne vivant avec le VIH ? ⇒ Pneumocoque ; Grippe ; Hépatite B
 ~ Personne séropositive pour le VIH : quels vaccins proposer ?
 ~ VIH suivi en consultation : quelles vaccinations prévoir ?
+~ Carnet de vaccination d’un patient séropositif stable : quels vaccins ajouter ?
 
 @ r61-vihi-q2-arv1
 = Antirétroviraux : HLA-B*5701 et ténofovir, vrai ou faux ? ⇒ Vrai/Faux
@@ -12485,6 +12498,7 @@ x Falciparum dort aussi dans le foie ⇄ Falciparum ne donne pas de rechute hép
 = Cas de gale dans une famille : qui traiter et comment ? ⇒ Personnes vivant sous le même toit ; Traitement simultané ; Décontamination du linge ; Information des contacts éloignés
 ~ La gale entre dans une maison : que faire ?
 ~ Un enfant a la gale : que faire pour toute la famille ?
+~ Grattage nocturne chez un père et ses deux filles : quelles mesures pour le foyer ?
 
 @ r61-gale-i-cont2
 = Gale profuse en EHPAD : cercle des contacts traités ? ⇒ Résidents, soignants et visiteurs
@@ -12526,6 +12540,7 @@ x Falciparum dort aussi dans le foie ⇄ Falciparum ne donne pas de rechute hép
 ~ Quel produit non insecticide utiliser contre les poux ?
 ~ Enfant porteur de poux : quelle lotion choisir ?
 - Benzoate de benzyle / Alcool à 90° / Soufre
+~ Lentes derrière les oreilles d’une écolière : quel produit étouffe les parasites ?
 
 @ r61-v70-171-02
 = Gale du nourrisson : quelle région, épargnée chez l’adulte, est atteinte ? ⇒ Paumes, plantes et visage
@@ -12570,6 +12585,7 @@ x Falciparum dort aussi dans le foie ⇄ Falciparum ne donne pas de rechute hép
 ~ Abcès du foie à amibes : quels trois signes ?
 ~ Fontan : quelle triade dans l’amibiase du foie ?
 - Toux, sueurs, amaigrissement / Vomissements, constipation, ballonnement
+~ Retour du Mali, amibes et foie sensible à l’ébranlement : quelle triade chercher ?
 
 @ r61-pdig-b-am2
 = Abcès amibien : délai après le séjour ? ⇒ Parfois plusieurs mois
@@ -12849,6 +12865,7 @@ x Un seul examen négatif suffit ⇄ Un seul examen négatif ne suffit pas
 = Sérologie de toxoplasmose : indications ? ⇒ Femme enceinte non immunisée chaque mois ; Abcès cérébral chez un immunodéprimé ; Avant greffe chez le donneur et le receveur ; Syndrome mononucléosique
 ~ À qui demander une sérologie de toxoplasmose ?
 ~ Toxoplasmose : dans quels cas doser les anticorps ?
+~ Toxoplasmose : pour quels patients le dosage des anticorps change-t-il la conduite ?
 
 @ r61-zoo-i-toxt1
 = Toxoplasmose : modes de transmission ? ⇒ Kystes dans la viande peu cuite ; Oocystes des selles de chat ; Crudités mal lavées ; Voie transplacentaire
@@ -12891,6 +12908,7 @@ x La viande cuite les transmet mieux ⇄ Une cuisson suffisante réduit le risqu
 ~ Visage paralysé un mois après une tique : que doser ?
 ~ PFP et morsure de tique : quel test sanguin ?
 - Sérologie Bartonella / Troponine
+~ Rougeur en anneau négligée, puis visage asymétrique : quel dosage prescrire ?
 
 @ r61-zoo-s2-tox1
 = Toxoplasmose acquise de l’immunocompétent : vrai ou faux ? ⇒ Vrai/Faux
@@ -13427,6 +13445,7 @@ x La viande cuite les transmet mieux ⇄ Une cuisson suffisante réduit le risqu
 = Associe chaque parasite à son contexte ⇒ Giardia : diarrhée prolongée, crèche
 ~ Quel parasite derrière chaque histoire ?
 ~ Relie chaque parasite à son contexte.
+~ Crèche, voyage, immunodépression : quel parasite digestif dans chaque cas ?
 
 @ r61-dia-q2-cd1
 = Diarrhée à Clostridioides difficile : mesures adaptées ? ⇒ Lavage des mains au savon ; Isolement contact ; Arrêt de l’antibiotique inducteur ; Désinfection à l’eau de Javel
@@ -14502,6 +14521,7 @@ x Une bronchite de l’adulte sain en demande un ⇄ Une bronchite de l’adulte
 ~ Quel germe donne le plus de TIAC prouvées ?
 ~ Œufs crus au banquet : quelle bactérie d’abord ?
 - Hépatite A / Vibrio cholerae
+~ Mayonnaise maison et vingt convives fébriles : quelle bactérie en tête des statistiques ?
 
 @ r61-eaux-t-eau1
 = Risque lié à l’eau : voie ? ⇒ Appariement
@@ -16276,6 +16296,7 @@ x Le chat est un allergène exceptionnel ⇄ Le chat est une source d’allergè
 = Allergie alimentaire IgE-dépendante : aliments pourvoyeurs d’anaphylaxie ? ⇒ Arachide ; Noix de cajou ; Pistache ; Noisette
 ~ Quels aliments provoquent les chocs allergiques les plus graves ?
 ~ Anaphylaxie alimentaire : quels aliments accuser ?
+~ Repas suivi d’un collapsus à 20 ans : quels aliments suspecter ?
 
 @ r61-allg-q2-dia1
 = Allergie respiratoire : ordonnez la démarche diagnostique. ⇒ Ordre
@@ -17365,6 +17386,7 @@ x Des tests allergologiques sont faits à chaque fois ⇄ Les tests se font si u
 ~ Hypotension 5 minutes après une piqûre de guêpe : quel mécanisme ?
 ~ Quel mécanisme vasculaire explique l’hypotension allergique ?
 - Bloc auriculoventriculaire / Embolie gazeuse / Déshydratation
+~ Remplissage et adrénaline dans l’anaphylaxie : quel trouble des vaisseaux corrigent-ils ?
 
 @ r61-v70-187-31
 = Eczéma aigu : quel aspect des bords de la plaque ? ⇒ Émiettés, mal limités
@@ -17899,6 +17921,7 @@ x Des tests allergologiques sont faits à chaque fois ⇄ Les tests se font si u
 ~ VEMS après salbutamol : quel gain est significatif ?
 ~ À partir de quel gain parle-t-on de réversibilité ?
 - ≥ 12 % ou ≥ 50 mL / ≥ 8 % et ≥ 100 mL
+~ Spirométrie avant et après bronchodilatateur : quelle hausse du VEMS compte ?
 
 @ r61-as-r-phy1
 = Asthme allergique : acteurs immunologiques ? ⇒ Lymphocytes Th2 ; IL-4 ; IgE ; Éosinophiles
@@ -18009,6 +18032,7 @@ x Laver le chat supprime l’allergène ⇄ Laver le chat ne suffit pas
 = Associer chaque situation au dispositif d’inhalation adapté. ⇒ Appariement
 ~ Inhalation : quel appareil pour quel patient ?
 ~ Relie chaque patient à son dispositif d’inhalation.
+~ Enfant de 2 ans, adulte maladroit ou crise sévère : quel dispositif pour inhaler ?
 
 @ r61-as-urgence
 = Ordonne le traitement initial d’une exacerbation d’asthme sévère. ⇒ Oxygène → bêta-2 agoniste nébulisé → corticoïde systémique → réévaluation
@@ -19073,6 +19097,7 @@ x On arrête le traitement dès que tout va bien ⇄ Le traitement de fond se po
 = Hypogammaglobulinémie : examens de première intention ? ⇒ Protéinurie et albuminémie ; Électrophorèse et immunofixation des protéines ; Anticorps vaccinaux (tétanos, pneumocoque) ; Dosage pondéral des IgG, IgA et IgM
 ~ Gammaglobulines basses : quel premier bilan ?
 ~ Hypogammaglobulinémie découverte : que demander d’abord ?
+~ IgG à 4 g/L de découverte fortuite : quels examens demander avant l’avis spécialisé ?
 
 @ r61-dimm-v-acq
 = Cause la plus fréquente de déficit immunitaire chez l’adulte ? ⇒ Déficit acquis secondaire
@@ -20066,6 +20091,7 @@ x Des antinucléaires à 1/80 prouvent un lupus ⇄ Des antinucléaires à 1/80 
 = Vascularite : examen immunologique ? ⇒ Appariement
 ~ Quel ANCA pour quelle vascularite ?
 ~ Relie chaque auto-anticorps à sa vascularite.
+~ PR3 ou MPO : quelle vascularite derrière chaque anticorps ?
 
 @ r61-vasc-t3-leu1
 = Purpura vasculaire : lésion histologique typique ? ⇒ Vascularite leucocytoclasique
@@ -21162,6 +21188,7 @@ x Des plaquettes basses l’excluent ⇄ Des plaquettes basses sont possibles
 = Associe chaque examen à ce qu’il montre dans l’ACG. ⇒ Biopsie : panartérite granulomateuse ; écho-doppler : signe du halo ; TEP : aortite
 ~ Relie chaque examen à l’image de Horton qu’il donne.
 ~ Biopsie, doppler, TEP : que voit chacun dans l’ACG ?
+~ Artère temporale douloureuse à 75 ans : quel examen donne quelle image ?
 
 @ r61-acg-d-ex2
 = Pseudo-polyarthrite rhizomélique : signe échographique de l’épaule ? ⇒ Ténosynovite du long biceps
@@ -21210,6 +21237,7 @@ x Des plaquettes basses l’excluent ⇄ Des plaquettes basses sont possibles
 ~ PPR : impossible de baisser la cortisone. Que proposer ?
 ~ PPR qui rechute à chaque baisse de prednisone : quel médicament ajouter ?
 - Sels d’or / Ciclosporine
+~ PPR depuis deux ans, toujours 12 mg de prednisone : quel traitement d’épargne ?
 
 @ r61-acg-g3-pprdd1
 = Tableau de pseudo-polyarthrite rhizomélique : bilan initial ? ⇒ CPK ; Anti-CCP ; Électrophorèse des protéines
@@ -21658,6 +21686,7 @@ x Le facteur rhumatoïde est très élevé ⇄ Le facteur rhumatoïde est absent
 ~ Femme jeune sans pouls au bras : quel examen confirme Takayasu ?
 ~ Takayasu : quelle imagerie montre l’inflammation des gros vaisseaux ?
 - Biopsie de la glande salivaire / Capillaroscopie
+~ Asymétrie tensionnelle et souffle sous-clavier à 25 ans : quelle imagerie ?
 
 @ r61-taka-def
 = Vascularite des gros vaisseaux de la femme jeune, avec abolition des pouls ? ⇒ Artérite de Takayasu
@@ -22973,6 +23002,7 @@ x Fumer calme l’inflammation ⇄ L’arrêt du tabac est conseillé
 = Microcristaux de la pathologie articulaire ? ⇒ Urate de sodium ; Pyrophosphate de calcium ; Phosphates de calcium basiques
 ~ Quels cristaux font gonfler une articulation ?
 ~ Goutte, chondrocalcinose, calcifications : quels cristaux ?
+~ Arthropathies microcristallines : quelles substances se déposent ?
 
 @ r61-crist-b-def2
 = Périarthrite aiguë calcifiante de l’épaule : cristal ? ⇒ Phosphates de calcium basiques
@@ -23133,6 +23163,7 @@ x Fumer calme l’inflammation ⇄ L’arrêt du tabac est conseillé
 = Arthropathie microcristalline : terrain ? ⇒ Appariement
 ~ Quel terrain pour quelle maladie à cristaux ?
 ~ Relie chaque patient à son arthropathie microcristalline.
+~ Homme de 50 ans, aîné ou femme jeune : quelle arthropathie à microcristaux ?
 
 @ r61-crist-w-acces
 = Accès aigu microcristallin : mode d’installation ? ⇒ Brutal, maximal en quelques heures
@@ -24063,11 +24094,13 @@ x Un liquide clair prouve l’infection ⇄ Un liquide trouble fait craindre l�
 = Associer chaque cristal à son aspect en lumière polarisée. ⇒ Appariement
 ~ Quel cristal ressemble à quoi ?
 ~ Relie chaque cristal à son image au microscope.
+~ Aiguilles ou bâtonnets en lumière polarisée : quel cristal ?
 
 @ r61-epan-s2-hem1
 = Causes d’hémarthrose ? ⇒ Traumatisme ; Hémophilie ; Anticoagulants ; Synovite villonodulaire
 ~ Sang dans une articulation : quelles causes ?
 ~ Hémarthrose : que chercher ?
+~ Ponction de genou rouge sang : quelles origines passer en revue ?
 
 @ r61-epan-s2-mec1
 = Causes d’épanchement articulaire mécanique ? ⇒ Arthrose ; Lésion méniscale ; Ostéonécrose ; Lésion ligamentaire
@@ -25933,6 +25966,7 @@ x L’uricémie fait le diagnostic ⇄ La culture du liquide fait le diagnostic
 ~ PPR : vrai ou faux ?
 x La force musculaire est effondrée ⇄ La force musculaire est conservée
 x La CRP est normale en règle ⇄ La CRP est élevée en règle
+~ Ceintures douloureuses et CRP haute à 72 ans : quelles affirmations sont exactes ?
 
 @ r61-herp-c-var1
 = Varicelle de l’enfant sain : vrai ou faux ? ⇒ Vrai/Faux
@@ -26043,6 +26077,7 @@ x Ils se transforment en cancer en règle ⇄ Ils sont bénins
 ~ Opacité du ligament triangulaire du carpe : vrai ou faux ?
 x Il s’agit d’urate de sodium ⇄ Il s’agit de pyrophosphate de calcium déposé
 x Le genou est épargné ⇄ Les ménisques sont souvent touchés
+~ Fine ligne calcifiée sous le cubitus : quelles affirmations sont exactes ?
 
 @ r61-spa-l-pro1
 = Spondyloarthrite : espérance de vie et risques, vrai ou faux ? ⇒ Évaluer
@@ -26058,6 +26093,7 @@ x La fracture vertébrale est exclue ⇄ La fracture vertébrale est plus fréqu
 ~ Petites pustules de rasage, que faire ? Vrai ou faux ?
 x Des vêtements serrés aident ⇄ Des vêtements amples aident
 x L’alcool à 90° est conseillé ⇄ Un antiseptique doux est conseillé
+~ Homme aux pustules de la barbe : quelles affirmations sur les soins sont exactes ?
 
 @ r61-gale-w2-trt1
 = Traitement de la gale et de la pédiculose : vrai ou faux ? ⇒ Vrai/Faux
@@ -27721,18 +27757,21 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Bouche qui gratte avec les pommes, allergie au bouleau : quel nom ?
 ~ Allergie croisée pollen-fruit limitée à la bouche : comment l’appeler ?
 - Aphtose / Asthme d’effort / Œsophagite à éosinophiles
+~ Lèvres qui picotent avec une pêche crue, pas avec la compote : quel nom ?
 
 @ r61-vihi-ov1-tmf
 = VIH maternel, charge virale indétectable à l’accouchement : risque de transmission à l’enfant ? ⇒ Moins de 1 %
 ~ Mère VIH bien traitée : quel risque pour le bébé ?
 ~ VIH et accouchement avec charge virale indétectable : quelle probabilité de transmission ?
 - Environ 10 % / Environ 40 % / Environ 3 %
+~ « Vais-je contaminer mon bébé ? », virus contrôlé sous traitement : quel chiffre donner ?
 
 @ r61-ist-ttt-agents
 = Traitement d’une trichomonose vaginale ? ⇒ Métronidazole
 ~ Leucorrhées à Trichomonas : quel médicament ?
 ~ Que prescrire contre Trichomonas vaginalis ?
 - Azithromycine / Clindamycine / Amoxicilline
+~ Leucorrhées vertes et mousseuses, parasite mobile au microscope : que prescrire ?
 
 @ r61-ainf-u3-pkd1
 = Aminosides : modalité d’administration découlant de leur activité concentration-dépendante ? ⇒ Dose unique journalière
@@ -28716,26 +28755,31 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Condylomes anogénitaux : traitements possibles ? ⇒ Cryothérapie ; Imiquimod ; Électrocoagulation
 ~ Comment traiter des condylomes ?
 ~ Verrues génitales : quels traitements ?
+~ Crêtes de coq sur le gland : quelles options proposer ?
 
 @ r61-ist-d3-par1
 = IST d’origine parasitaire ? ⇒ Trichomonase ; Phtiriase pubienne ; Gale
 ~ Quelles IST sont dues à un parasite ?
 ~ Parasites transmis par voie sexuelle : quelles maladies ?
+~ Démangeaisons après une nouvelle relation : quels parasites évoquer ?
 
 @ r61-ist-e3-igh1
 = Infection génitale haute : signes à l’examen gynécologique ? ⇒ Douleur à la mobilisation utérine ; Douleur annexielle provoquée ; Leucorrhées
 ~ Salpingite : que montrent spéculum et toucher vaginal ?
 ~ IGH : quels signes gynécologiques ?
+~ Fièvre et pesanteur pelvienne sous DIU : que rechercher au spéculum et au toucher ?
 
 @ r61-ist-haute
 = Signes d’une infection génitale haute (salpingite) ? ⇒ Douleur à la mobilisation utérine ; Douleur annexielle ; Leucorrhées ; Fièvre inconstante
 ~ Salpingite : quels signes ?
 ~ Infection pelvienne : à quoi la reconnaît-on ?
+~ Pelvis douloureux et partenaire récent : quel tableau oriente vers une salpingite ?
 
 @ r61-ist-x2-tar1
 = Syphilis tardive : atteintes ? ⇒ Aortite ; Gommes ; Tabès
 ~ Syphilis ancienne non traitée : quelles lésions ?
 ~ Syphilis tertiaire : quels organes touche-t-elle ?
+~ Dix ans après un chancre négligé : quelles lésions redouter ?
 
 @ r61-ist-e3-igh2
 = Infection génitale haute : circonstances favorisantes ? ⇒ Pose récente de DIU ; Post-partum ; IVG récente
@@ -30214,11 +30258,13 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Forme d’allergie au lait de vache et caractéristique : appariez. ⇒ Appariement
 ~ Lait de vache : quelle réaction derrière chaque tableau ?
 ~ Relie chaque forme d’allergie au lait à ses signes.
+~ Lait de vache : urticaire, vomissements ou rectorragies, quelle allergie derrière ?
 
 @ r61-sep3-site
 = Associe chaque signe à son site infectieux probable ⇒ Appariement signes et site infectieux
 ~ Fièvre grave : quel organe infecté derrière chaque signe ?
 ~ Relie chaque signe local au foyer du sepsis.
+~ Sepsis sans origine connue : quel signe oriente vers quel foyer ?
 
 @ r61-gale-n3-les1
 = Associer chaque lésion spécifique de gale à sa topographie typique ⇒ Appariement
@@ -30272,16 +30318,19 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Associez chaque dermatose d’importation à son aspect typique. ⇒ Larva migrans → sillon serpigineux prurigineux
 ~ Peau au retour de voyage : quel aspect pour quelle maladie ?
 ~ Relie chaque dermatose tropicale à sa lésion.
+~ Lésion rampante, ulcère ou nodule au retour des tropiques : quelle maladie ?
 
 @ lot-177-24
 = Associe chaque résistance à son mécanisme. ⇒ BLSE : enzyme ; SARM : PLP modifiée ; perte de porine : imperméabilité ; pompe : efflux
 ~ Résistance aux antibiotiques : quel mécanisme pour chacune ?
 ~ Relie chaque bactérie ou système résistant à son mode d’action.
+~ Enzyme, cible modifiée ou pompe : par quel mécanisme chaque bactérie résiste-t-elle ?
 
 @ r61-icut-l-pan1
 = Stade du panaris et traitement : appariez. ⇒ Appariement
 ~ Panaris : que faire à chaque stade ?
 ~ Relie chaque stade de panaris à sa prise en charge.
+~ Panaris phlegmasique ou collecté : que faire pour chacun ?
 
 @ r61-mai-g3-anti1
 = Anticorps et maladie auto-immune : appariez. ⇒ Appariement
@@ -30297,21 +30346,25 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Associez chaque forme atypique à sa présentation. ⇒ Gale hyperkératosique → croûtes épaisses, prurit modéré
 ~ Gale et poux : quel aspect pour chaque forme inhabituelle ?
 ~ Relie chaque ectoparasitose atypique à ses lésions.
+~ Nourrisson, immunodéprimé, cils ou nuque : quelle ectoparasitose pour quel aspect ?
 
 @ r61-gale-l-aty1
 = Forme et caractéristique : appariez. ⇒ Appariement
 ~ Formes de gale et phtiriase : quel trait pour chacune ?
 ~ Relie chaque variante à sa particularité cutanée.
+~ Peu de lésions, nodules axillaires ou taches bleues : quelle forme pour chaque trait ?
 
 @ r61-fimd-d3-esc1
 = Situation de neutropénie fébrile et antibiotique ajouté : appariez. ⇒ Appariement
 ~ Neutropénie fébrile : quel anti-infectieux ajouter dans chaque cas ?
 ~ Relie chaque situation d’aplasie fébrile au traitement complémentaire.
+~ Aplasie fébrile avec choc, cathéter infecté ou BLSE : quel ajout à la bêtalactamine ?
 
 @ r61-fimd-u2-atb1
 = Neutropénie fébrile : associer chaque situation à l’antibiotique ajouté. ⇒ Appariement
 ~ Fièvre et aplasie : quel antibiotique selon la situation ?
 ~ Relie chaque neutropénique fébrile à son antibiotique.
+~ Neutropénique à 39 °C : quel antibiotique dans quel contexte ?
 
 @ r61-ist-e3-uret1
 = Type d’urétrite et clinique : appariez. ⇒ Appariement
@@ -34807,6 +34860,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quelle poussière de travail fait éternuer puis siffler l’artisan ?
 ~ Apprenti en boulangerie, nez qui coule au fournil, essoufflé le soir : quel allergène ?
 - Fumée du four / Œuf / Beurre
+~ Rhinite puis asthme au pétrin : à quelle substance s’est-il sensibilisé ?
 
 @ r61-v71-182-05
 = Quel métal contenu dans le ciment provoque un eczéma ? ⇒ Chrome
@@ -35849,18 +35903,21 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Nouveau-né fébrile : quel examen des urines demander directement ?
 ~ Il a 18 jours, 38,6 °C, tète mal : quel examen urinaire ?
 - Compte d’Addis / Cytologie urinaire / Ionogramme urinaire
+~ Bandelette trompeuse chez le nouveau-né fébrile : quel examen prescrire à la place ?
 
 @ r61-v71-161-30
 = Bandelette urinaire de l’enfant : quel âge minimal pour s’y fier ? ⇒ 1 mois
 ~ Avant quel âge la bandelette urinaire manque-t-elle de sensibilité ?
 ~ Trois fièvres, 10 jours, 3 mois et 2 ans : dès quel âge la bandelette ?
 - 6 ans / 12 ans / 3 ans
+~ Leucocytes et nitrites chez un nourrisson fébrile : à partir de quand le test est-il fiable ?
 
 @ r61-v71-161-31
 = Pyélonéphrite inaugurale chez l’enfant : quel examen dépiste une dilatation ? ⇒ Échographie rénale
 ~ Quelle imagerie sans irradiation cherche une uropathie de l’enfant ?
 ~ Fillette de 2 ans, 39,5 °C, E. coli dans les urines : quelle imagerie ?
 - Urographie intraveineuse / Radiographie d’abdomen / Uro-IRM systématique
+~ Première infection urinaire fébrile à 14 mois : quel examen des voies urinaires ?
 
 @ r61-v71-161-32
 = Enfant propre : quelle technique de recueil des urines ? ⇒ Jet intermédiaire
@@ -36345,6 +36402,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Tableau 42 : quel type de surdité ?
 ~ Chaudronnier, encoche à 4 000 Hz : quels sont les caractères de sa surdité ?
 - Transmission, bilatérale, curable / Centrale, avec acouphènes / Rétrocochléaire, asymétrique
+~ Surdité due au bruit professionnel : comment la décrire à l’audiogramme ?
 
 @ r61-v71-182-17
 = Quel rythme des symptômes fait penser à une affection liée au poste ? ⇒ Pendant les congés
@@ -36399,6 +36457,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Maladie professionnelle inscrite : quelle démonstration incombe à la victime ?
 ~ Tendinopathie, travaux de la liste, délai respecté : que lui reste-t-il à démontrer ?
 - Un taux d’incapacité de 25 % / L’absence d’antécédents / Une exposition de dix ans
+~ Critères du tableau remplis : quelle preuve du lien avec le travail apporter ?
 
 @ r61-v71-189-07
 = Bronchectasies et otites sans fin : quel maillon des défenses fait défaut ? ⇒ Déficit de l’immunité humorale
@@ -37564,6 +37623,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quelle maladie détruit les cellules pariétales du fundus ?
 ~ Langue lisse, paresthésies, anémie macrocytaire, vitiligo : quelle maladie ?
 - Gastrite à H. pylori / Maladie de Whipple / Syndrome de Zollinger
+~ Vitamine B12 effondrée et gastrite atrophique auto-immune : quelle maladie ?
 
 @ r61-v71-192-19
 = Plaques dépigmentées des mains et de la bouche : quelle cellule a disparu ? ⇒ Mélanocyte
@@ -37577,6 +37637,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quelle maladie supprime cortisol et aldostérone par auto-immunité ?
 ~ Hypothyroïdie de Hashimoto, plis des mains bruns, Na à 128 : quelle maladie ajouter ?
 - Hémochromatose / Phéochromocytome / Maladie de Wilson
+~ Fatigue, hypotension, envie de sel, plis pigmentés : quelle maladie auto-immune ?
 
 @ r61-v71-161-62
 = Cystite à 30 ans, leucocytes et nitrites présents : que penser d’un prélèvement au laboratoire ? ⇒ Inutile

@@ -1753,6 +1753,7 @@ x Refuser à cause de l’origine est permis en libéral ⇄ Refuser à cause de
 = Directives anticipées : cas où le médecin peut les écarter ? ⇒ Urgence vitale, le temps d’évaluer ; Manifestement inappropriées
 ~ Quand le médecin peut-il ne pas suivre des directives anticipées ?
 ~ Directives anticipées non appliquées : dans quelles situations ?
+~ Écrit d’un patient refusant la réanimation : quand peut-on légalement passer outre ?
 
 @ r61-ethi-a-dpn1
 = Diagnostic prénatal : moyens ? ⇒ Échographie ; Marqueurs sériques ; Caryotype fœtal
@@ -1777,6 +1778,7 @@ x Refuser à cause de l’origine est permis en libéral ⇄ Refuser à cause de
 ~ Quand la sédation profonde jusqu’au décès est-elle entrée dans la loi ?
 ~ Directives anticipées contraignantes : depuis quelle date ?
 - 17 janvier 1975 (loi Veil) / 13 août 2004 (assurance maladie)
+~ Fin de vie, droit à dormir jusqu’au bout : de quand date ce texte ?
 
 @ r61-ethi-b-fdv2
 = Loi Claeys-Leonetti : vrai ou faux ? ⇒ Sédation jusqu’au décès, pas d’euthanasie
@@ -1861,6 +1863,7 @@ x Refuser à cause de l’origine est permis en libéral ⇄ Refuser à cause de
 ~ Accepter un soin : que dit la loi ?
 ~ Consentement du patient : tri du vrai et du faux.
 + Le mineur est associé à la décision ⇄ Le mineur est tenu à l’écart de la décision
+~ Un patient dit oui à une opération : quelles affirmations sont exactes ?
 
 @ r61-ethi-n-aut2
 = Consentement écrit exigé par la loi : exemple ? ⇒ Recherche impliquant la personne
@@ -1879,6 +1882,7 @@ x Refuser à cause de l’origine est permis en libéral ⇄ Refuser à cause de
 = Texte de référence : apport ? ⇒ Appariement
 ~ Éthique médicale : relie chaque texte fondateur à son contexte.
 ~ Associe chaque texte historique d’éthique à ce qu’il apporte.
+~ Nuremberg, Helsinki et les autres : quel apport pour chaque texte ?
 
 @ r61-ethi-r-ivg1
 = IVG, mineure et clause de conscience : vrai ou faux ? ⇒ Évaluer
@@ -4263,6 +4267,7 @@ x Mieux vaut interroger la femme devant son conjoint ⇄ La femme se reçoit seu
 ~ À quoi servent les rites autour d’un mort ?
 ~ Obsèques, veillée, prières : quel rôle pour les proches ?
 - Éviter une autopsie / Prouver le décès
+~ Se réunir autour d’un cercueil : quel bénéfice psychique pour l’entourage ?
 
 @ r61-mort-pratiques
 = Représentations et pratiques sociales autour de la mort : vrai ou faux ? ⇒ La mort s’est médicalisée et institutionnalisée
@@ -4411,6 +4416,7 @@ x Nutrition artificielle : un soin de confort à maintenir ⇄ Nutrition artific
 ~ Comment appelle-t-on l’embaumement moderne ?
 ~ Quel soin retarde la décomposition avant les obsèques ?
 - Mise en bière / Exhumation / Levée de corps
+~ Veillée funèbre au domicile pendant cinq jours : quel soin permet de présenter le défunt ?
 
 @ r61-v70-014-10
 = « Sublimation » face à une maladie grave : que désigne-t-elle ? ⇒ Créer ou aider les autres
@@ -4450,6 +4456,7 @@ x Nutrition artificielle : un soin de confort à maintenir ⇄ Nutrition artific
 ~ Enfant placé en urgence : les parents gardent-ils leurs droits ?
 ~ OPP : que devient l’autorité parentale ?
 - Suspendue jusqu’à la majorité / Transférée au procureur
+~ Enfant retiré ce soir par le procureur : que devient l’autorité des parents ?
 
 @ r61-sdc-b-opp2
 = OPP en urgence : autorité qui la prononce ? ⇒ Procureur de la République
@@ -5376,6 +5383,7 @@ x Financement par les seules mutuelles ⇄ Financement par cotisations et CSG
 ~ Combien d’années vit en moyenne une femme en France ?
 ~ Espérance de vie féminine en France : quel chiffre récent ?
 - ≈ 82,1 ans / ≈ 88,9 ans
+~ Fille née en France aujourd’hui : à quel âge moyen la statistique la mène-t-elle ?
 
 @ r61-msp-b-ind2
 = France 2024 : indicateur conjoncturel de fécondité ? ⇒ ≈ 1,6 enfant par femme
@@ -5823,6 +5831,7 @@ x Le VIH est dépisté sans en parler ⇄ Le VIH est proposé avec accord
 ~ Dépistage de la trisomie 21 positif : que sais-tu de la suite ?
 ~ Risque élevé de T21 : prélèvement, risques et choix, que sais-tu ?
 + Amniocentèse dès 15 SA ⇄ Amniocentèse dès 8 SA
+~ Après un dépistage défavorable de la trisomie 21 : quelles affirmations sont exactes ?
 
 @ r61-gn-ov1-gs1
 = Première consultation prénatale, aucune carte valide : examen immuno-hématologique obligatoire ? ⇒ Groupe sanguin
@@ -5891,6 +5900,7 @@ x Le VIH est dépisté sans en parler ⇄ Le VIH est proposé avec accord
 = Orientation : type de maternité ? ⇒ Appariement
 ~ Où accoucher selon le risque ?
 ~ Relie chaque grossesse à la maternité qui convient.
+~ Trois grossesses, trois niveaux de risque : dans quelle maternité chacune ?
 
 @ r61-gn-t-proj1
 = Projet de naissance : moment d’élaboration et souplesse ? ⇒ Évaluer
@@ -6028,6 +6038,7 @@ x Une échographie normale exclut toute malformation ⇄ Une échographie normal
 ~ Néonatologie sur place, pas de réanimation du nouveau-né : type de maternité ?
 ~ Quel niveau de maternité a une néonatologie mais pas de réanimation néonatale ?
 - Type 4 / Hôpital de proximité / Centre périnatal de proximité
+~ Prématuré de 33 SA stable, sans besoin de réanimation : quel niveau de maternité suffit ?
 
 @ r61-v70-023-02
 = Femme enceinte RhD négatif : quel examen sanguin évite une injection inutile d’anti-D ? ⇒ Génotypage RHD fœtal
@@ -8630,6 +8641,7 @@ x Une manipulatrice radio est licenciée ⇄ Une manipulatrice radio change de p
 = Nouveau-né en détresse respiratoire : causes à évoquer ? ⇒ Infection néonatale ; Pneumothorax ; Hernie diaphragmatique ; Retard de résorption après césarienne
 ~ Nouveau-né qui respire mal : quelles causes ?
 ~ Bébé essoufflé dès la naissance : à quoi penser ?
+~ Tirage et geignement à une heure de vie : quelles causes passer en revue ?
 
 @ r61-prem-p-pre1
 = Accouchement imminent avant 32 SA : traitement neuroprotecteur ? ⇒ Sulfate de magnésium
@@ -10691,6 +10703,7 @@ x Le patch convient à une fumeuse de {38-45} ans ⇄ Le patch est déconseillé
 = Associer chaque contraception à une caractéristique ⇒ Appariement
 ~ Quelle particularité pour quelle contraception ?
 ~ Relie chaque méthode à un effet associé.
+~ Œstroprogestatif, DIU, implant : quel effet propre à chaque contraception ?
 
 @ r61-ctr-m3-ci1
 = Contre-indications contraceptives : vrai ou faux ? ⇒ Vrai/Faux
@@ -10731,6 +10744,7 @@ x Le patch convient à une fumeuse de {38-45} ans ⇄ Le patch est déconseillé
 ~ Début immédiat d’une contraception : quel jour choisir ?
 ~ Quick start : à quel moment du cycle commence-t-on ?
 - Le 14e jour du cycle / Au retour de couches seulement
+~ Ordonnance de pilule remise ce matin : quand avaler le premier comprimé ?
 
 @ r61-ctr-n-qs2
 = Pilule progestative débutée en quick start : protection complémentaire ? ⇒ 2 jours
@@ -10744,6 +10758,7 @@ x Le patch convient à une fumeuse de {38-45} ans ⇄ Le patch est déconseillé
 ~ Rapport non protégé : quelle méthode d’urgence protège le mieux ?
 ~ Quelle contraception d’urgence échoue le moins ?
 - DIU hormonal retiré aussitôt / Spermicide
+~ Préservatif rompu il y a trois jours : quelle méthode échoue le moins ?
 
 @ r61-ctr-o-mec1
 = Contraceptif et mécanisme principal : appariez. ⇒ Appariement
@@ -10890,6 +10905,7 @@ x Contre-indiquées pendant l’allaitement ⇄ Possibles pendant l’allaitemen
 ~ {36-45} ans, tabac et HTA : quelle contraception ?
 ~ Fumeuse hypertendue de {36-45} ans : que proposer ?
 - Pilule combinée de 3e génération / Pilule combinée à 20 µg
+~ Œstrogènes interdits par le tabac et la tension : quelle méthode sans hormone ?
 
 @ r61-ctr-s-eff1
 = Méthodes contraceptives les plus efficaces en usage courant ? ⇒ Indépendantes de l’observance
@@ -11860,6 +11876,7 @@ x Le mari doit donner son accord ⇄ La femme décide seule
 ~ Femme en âge de procréer avec douleur pelvienne : que doser avant tout ?
 ~ Algie pelvienne aiguë : quel dosage ne jamais oublier ?
 - CA 125 / Progestérone plasmatique
+~ Douleur pelvienne à 25 ans, règles incertaines : quel prélèvement passe avant l’échographie ?
 
 @ r61-algp-z-kyste
 = Kyste ovarien connu, douleur brutale, choc, épanchement abondant, hCG négatives : diagnostic ? ⇒ Rupture hémorragique de kyste
@@ -12391,6 +12408,7 @@ x Il faut attendre un an sans règles pour explorer ⇄ Trois mois sans règles 
 ~ Vers quel âge surviennent en moyenne les premières menstruations ?
 ~ Mère inquiète d’une fille non réglée à 11 ans : quel âge moyen lui citer ?
 - ≈ 8 ans / ≈ 16 ans / ≈ 18 ans
+~ Ménarche des Françaises : quel âge en moyenne ?
 
 @ r61-v70-042-10
 = Sportive, aménorrhée, os fragile, apports insuffisants : quel sigle ? ⇒ RED-S
@@ -12466,6 +12484,7 @@ x Il faut attendre un an sans règles pour explorer ⇄ Trois mois sans règles 
 = Traitements de l’adénomyose symptomatique ? ⇒ DIU au lévonorgestrel ; Progestatif ; Analogue de la GnRH ; Hystérectomie
 ~ Adénomyose : quelles options pour soigner ?
 ~ Comment soulage-t-on une adénomyose ?
+~ Utérus globuleux et règles douloureuses à 44 ans : quels traitements envisager ?
 
 @ r61-hgen-a3-hem1
 = Hémorragie génitale abondante : premiers examens biologiques ? ⇒ βhCG ; NFS ; Groupe-rhésus-RAI
@@ -12514,6 +12533,7 @@ x Il faut attendre un an sans règles pour explorer ⇄ Trois mois sans règles 
 = Adénomyose symptomatique : traitements possibles ? ⇒ DIU au lévonorgestrel ; Acide tranexamique ; Œstroprogestatif en continu
 ~ Règles abondantes par adénomyose : que prescrire ?
 ~ Adénomyose gênante : quels médicaments ou dispositifs ?
+~ Ménorragies d’une adénomyose à 40 ans : par quels moyens les réduire ?
 
 @ r61-hgen-d3-grave1
 = Hémorragie génitale abondante fonctionnelle : prise en charge ? ⇒ Acide tranexamique ; Évaluation de la tolérance ; Transfusion si mal tolérée
@@ -14894,6 +14914,7 @@ x Le garçon atteint a un petit volume testiculaire ⇄ Le garçon atteint a de 
 = Moyens de repérage d’un trouble auditif par le médecin traitant ? ⇒ Écouter l’inquiétude des parents ; Otoscopie ; Voix chuchotée ; Vérifier le langage
 ~ Enfant sourd : comment le médecin traitant peut-il le repérer ?
 ~ Tester l’audition au cabinet : quels moyens ?
+~ Enfant de 2 ans qui ne se retourne pas à l’appel : que faire au cabinet ?
 
 @ r61-suiv-audio
 = Associe chaque examen à ce qu’il explore ⇒ OEA : cellules ciliées externes
@@ -15213,6 +15234,7 @@ x Le garçon atteint a un petit volume testiculaire ⇄ Le garçon atteint a de 
 = Associe chaque perte auditive moyenne au degré (BIAP) ⇒ Plus de 90 dB : profonde
 ~ Perte auditive : quel degré pour quel chiffre ?
 ~ Relie chaque perte en décibels à son degré.
+~ Audiogramme d’un enfant : quel degré donner à chaque perte ?
 
 @ r61-suiv-t-axe2
 = Genu varum : signes d’alerte ? ⇒ Asymétrie ; Petite taille ; Aggravation après 2 ans
@@ -16120,6 +16142,7 @@ x La vitamine C se donne chaque jour en gouttes ⇄ Seules les vitamines K et D 
 = Puberté précoce : pourquoi traiter ? ⇒ Petite taille adulte ; Difficultés psychologiques
 ~ Quel intérêt à freiner une puberté précoce ?
 ~ Puberté précoce non traitée : quelles conséquences ?
+~ Fille de 6 ans déjà formée, sans traitement : quelles conséquences à long terme ?
 
 @ r61-pub-u3-age1
 = Puberté normale : associer chaque événement à son âge moyen. ⇒ Appariement
@@ -16144,6 +16167,7 @@ x La vitamine C se donne chaque jour en gouttes ⇄ Seules les vitamines K et D 
 ~ Combien de temps après le début des seins surviennent les règles ?
 ~ Quel intervalle sépare thélarche et ménarche ?
 - ≈ 1 mois / ≈ 4 ans / ≈ 7 ans
+~ Seins apparus au CM1 : dans combien de temps attendre les règles ?
 
 @ r61-v70-049-03
 = Première émission de sperme : quel terme ? ⇒ Spermarche
@@ -16677,6 +16701,7 @@ x Elle s’opère avant 3 mois ⇄ Elle s’opère seulement si elle persiste ap
 ~ Bourse aiguë typique, flux présent : quelle conduite ?
 ~ Quelle décision devant une clinique évocatrice et une imagerie rassurante ?
 - IRM à une semaine / Surveillance à domicile / Ponction
+~ Testicule rétracté et brutalement douloureux, échographie rassurante : quelle décision ?
 
 @ r61-v70-050-08
 = Traumatisme du testicule, albuginée rompue en échographie : quelle conduite ? ⇒ Exploration chirurgicale
@@ -18247,6 +18272,7 @@ x Elle allonge beaucoup la consultation ⇄ Elle améliore l’adhésion aux soi
 ~ Taux et durée d’allaitement : vrai ou faux ?
 x L’OMS conseille 2 mois exclusifs ⇄ L’OMS conseille 6 mois exclusifs
 x La première tétée attend 24 heures ⇄ La première tétée se fait dans l’heure
+~ La France et l’allaitement, comparée à ses voisins : quelles affirmations sont exactes ?
 
 @ r61-hgen-u2-adm1
 = Adénomyose et son traitement : vrai ou faux ? ⇒ Vrai/Faux
@@ -18254,6 +18280,7 @@ x La première tétée attend 24 heures ⇄ La première tétée se fait dans l�
 ~ Règles abondantes et utérus globuleux : vrai ou faux ?
 x L’hystérectomie est la première étape ⇄ L’hystérectomie est le dernier recours
 x La femme de 20 ans est typique ⇄ La femme de 40 ans est typique
+~ Ménorragies d’une adénomyose : quelles affirmations sur sa prise en charge ?
 
 @ r61-rfoet-k3-allo1
 = RAI positive en cours de grossesse, dépistage et suivi fœtal : vrai ou faux ? ⇒ Vrai/Faux
@@ -18261,6 +18288,7 @@ x La femme de 20 ans est typique ⇄ La femme de 40 ans est typique
 ~ Femme enceinte à RAI positive : vrai ou faux ?
 + Le génotype RHD fœtal se lit dans le sang maternel ⇄ Le génotype RHD fœtal se lit dans l’urine
 + Une transfusion in utero est possible ⇄ Une dialyse in utero est possible
+~ Anti-D découvert au troisième mois : quelles affirmations sur la suite ?
 
 @ r61-rfoet-x2-rai1
 = Allo-immunisation antiérythrocytaire : vrai ou faux ? ⇒ Vrai/Faux
@@ -18268,6 +18296,7 @@ x La femme de 20 ans est typique ⇄ La femme de 40 ans est typique
 ~ Mère RhD négatif, fœtus RhD positif : vrai ou faux ?
 x La première grossesse est la plus à risque ⇄ Les grossesses suivantes sont plus à risque
 x L’injection d’anti-D se fait à 12 SA ⇄ L’injection d’anti-D se fait à 28 SA
+~ Anticorps maternels contre les hématies du bébé : quelles affirmations sont exactes ?
 
 @ r61-suiv-t-org1
 = Suivi obligatoire de l’enfant : vrai ou faux ? ⇒ Évaluer
@@ -18275,6 +18304,7 @@ x L’injection d’anti-D se fait à 12 SA ⇄ L’injection d’anti-D se fait
 ~ Rendez-vous de santé des enfants : vrai ou faux ?
 x Un pédiatre est imposé ⇄ Un généraliste convient
 x Le suivi s’arrête à 6 ans ⇄ Le suivi va jusqu’à 16 ans
+~ Vingt rendez-vous de santé avant 16 ans : quelles affirmations sont exactes ?
 
 @ r61-cg-k3-htag1
 = Surveillance d’une HTA gravidique non sévère : vrai ou faux ? ⇒ Vrai/Faux
@@ -18282,6 +18312,7 @@ x Le suivi s’arrête à 6 ans ⇄ Le suivi va jusqu’à 16 ans
 ~ 146/94 à 33 SA, quel suivi ? Vrai ou faux ?
 + Une biologie est répétée ⇄ Un scanner est répété
 + Une échographie de croissance est faite ⇄ Une amniocentèse est faite
+~ Enceinte à 148/95 mmHg sans autre anomalie : quelles affirmations sur son suivi ?
 
 @ r61-cyme-k3-spa1
 = Spanioménorrhée : vrai ou faux ? ⇒ Vrai/Faux
@@ -18289,6 +18320,7 @@ x Le suivi s’arrête à 6 ans ⇄ Le suivi va jusqu’à 16 ans
 ~ Cycles de 50 jours : vrai ou faux ?
 + Une grossesse est éliminée ⇄ Une appendicite est éliminée
 + La prolactine est dosée ⇄ La calcitonine est dosée
+~ Femme réglée cinq fois par an : quelles affirmations sur ses cycles ?
 
 @ r61-valp-a-deo2
 = Code de déontologie médicale : vrai ou faux ? ⇒ Évaluer
@@ -18296,6 +18328,7 @@ x Le suivi s’arrête à 6 ans ⇄ Le suivi va jusqu’à 16 ans
 ~ Déontologie du médecin : vrai ou faux ?
 x Il autorise la publicité commerciale ⇄ Il impose le secret professionnel
 x La HAS en juge les manquements ⇄ L’Ordre en juge les manquements
+~ Texte qui règle la conduite des médecins français : vrai ou faux ?
 
 @ r61-ethi-a-don1
 = Prélèvement sur donneur vivant : vrai ou faux ? ⇒ Évaluer
@@ -18303,6 +18336,7 @@ x La HAS en juge les manquements ⇄ L’Ordre en juge les manquements
 ~ Greffe entre vivants, règles : vrai ou faux ?
 x Le consentement est irrévocable ⇄ Le consentement est révocable à tout moment
 x Le frère en est exclu ⇄ Un ami de longue date peut donner
+~ Un rein offert par un conjoint : quelles règles sont exactes ?
 
 @ r61-suiv-w2-sou1
 = Surdité permanente néonatale : vrai ou faux ? ⇒ Vrai/Faux
@@ -18310,6 +18344,7 @@ x Le frère en est exclu ⇄ Un ami de longue date peut donner
 ~ Nourrisson malentendant : vrai ou faux ?
 x L’implant attend 10 ans ⇄ L’implant est posé vers 1 an
 x L’orthophonie débute à l’école ⇄ L’orthophonie débute avant 1 an
+~ Surdité confirmée à deux mois de vie : quelles affirmations sur la suite ?
 
 @ r61-mrar-a-epi1
 = Maladies rares en chiffres : vrai ou faux ? ⇒ Évaluer
@@ -19967,6 +20002,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ À quels âges remplit-on les certificats obligatoires ?
 ~ Certificats de santé de l’enfant : quels trois examens ?
 - 15e jour, 3e mois, 12e mois / 2e mois, 11e mois, 16e mois / 2 ans, 4 ans, 6 ans
+~ Trois consultations de l’enfant donnent lieu à un document envoyé à la PMI : lesquelles ?
 
 @ edn-002-02-v58
 = Définition de l’éthique en médecine ? ⇒ Réflexion sur les valeurs guidant l’action
@@ -19980,12 +20016,14 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quel site montre les cadeaux reçus par un médecin ?
 ~ Rendre publics les liens avec l’industrie : quelle base ?
 - Santé.fr / Thériaque / Répertoire Finess
+~ Repas offert par un laboratoire : sur quel site le citoyen peut-il le vérifier ?
 
 @ r61-ssan-definition
 = Définition OMS d’un système de santé ? ⇒ Organisations visant à améliorer la santé
 ~ OMS : qu’est-ce qu’un système de santé ?
 ~ Que comprend un système de santé ?
 - Budget voté par le Parlement / Réseau des pharmacies / Ministère de la Santé seul
+~ Hôpitaux, cabinets, assurance, prévention : comment l’OMS définit-elle cet ensemble ?
 
 @ r61-cyme-l-ame1
 = Aménorrhée primaire : définition ? ⇒ Pas de règles à 15 ans
@@ -20292,6 +20330,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Missions de l’assurance maladie du régime général ? ⇒ Rembourser les soins ; Verser les indemnités journalières ; Financer des actions de prévention
 ~ Régime général : que fait l’assurance maladie ?
 ~ Quel est le rôle de la branche maladie de la Sécurité sociale ?
+~ Consultation, arrêt de travail, campagnes : que fait la caisse du régime général ?
 
 @ lot-009-23
 = Principes du don d’organes en France ? ⇒ Consentement présumé ; Gratuité ; Anonymat ; Registre national des refus
@@ -20983,56 +21022,67 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Quels facteurs sont associés à un allaitement plus fréquent et plus long ? ⇒ Niveau d’études élevé ; Soutien du conjoint ; Peau à peau précoce ; Mère née à l’étranger
 ~ Quelles mères allaitent le plus et le plus longtemps ?
 ~ Allaitement prolongé : qu’est-ce qui le favorise ?
+~ Allaitement encore en cours à six mois : quels facteurs l’ont aidé ?
 
 @ r61-rfoet-j3-ter1
 = Grossesse : médicaments tératogènes majeurs ? ⇒ Isotrétinoïne ; Méthotrexate ; Thalidomide
 ~ Quels médicaments causent les malformations les plus graves ?
 ~ Femme enceinte : quels médicaments fortement tératogènes ?
+~ Ordonnance à revoir avant une grossesse : quels médicaments exposent aux malformations ?
 
 @ r61-rfoet-n3-med1
 = Médicaments tératogènes majeurs pendant la grossesse ? ⇒ Acide valproïque ; Isotrétinoïne ; Mycophénolate ; Méthotrexate
 ~ Quels médicaments proscrire pour le risque malformatif ?
 ~ Embryon en danger : quels traitements maternels en cause ?
+~ Désir d’enfant et traitement au long cours : lesquels arrêter pour éviter une malformation ?
 
 @ r61-cg-htag-surv
 = Éléments de surveillance d’une HTA gravidique ? ⇒ Protéinurie à la bandelette ; Céphalées et troubles visuels ; Croissance fœtale
 ~ HTA de la grossesse : que surveiller ?
 ~ Enceinte hypertendue : quel suivi ?
+~ Enceinte de 30 SA, PA à 145/92 mmHg : que contrôler à chaque visite ?
 
 @ r61-mrar-e3-ville1
 = Maladie rare : ressources pour le médecin généraliste ? ⇒ Orphanet ; Centres de référence ; PNDS de la HAS
 ~ Généraliste face à une maladie rare : où s’adresser ?
 ~ Maladie rare : quels appuis en ville ?
+~ Diagnostic rare annoncé à un patient de ville : où son médecin trouve-t-il de l’aide ?
 
 @ r61-mrar-ville
 = Rôle du médecin généraliste dans les maladies rares ? ⇒ Orienter vers un centre de référence ; Demander l’ALD ; Coordonner avec l’équipe experte ; Orienter vers les associations de patients
 ~ Maladie rare : que fait le généraliste ?
 ~ Médecin traitant et maladie rare : quelles missions ?
+~ Suivi partagé d’une maladie rare : quel est le rôle du médecin de famille ?
 
 @ r61-suiv-d3-surd1
 = Surdité de l’enfant : facteurs de risque ? ⇒ CMV congénital ; Hyperbilirubinémie sévère ; Méningite bactérienne
 ~ Quels enfants risquent d’être sourds ?
 ~ Surdité infantile : quels antécédents l’annoncent ?
+~ Carnet de santé d’un nourrisson : quels antécédents imposent un contrôle de l’audition ?
 
 @ r61-suiv-j3-aud1
 = Enfant : situations à risque de surdité ? ⇒ Séjour en réanimation néonatale ; Médicaments ototoxiques ; Otites séromuqueuses récidivantes
 ~ Quand surveiller de près l’audition d’un enfant ?
 ~ Audition de l’enfant : quels contextes à risque ?
+~ Quels événements de la petite enfance menacent l’audition ?
 
 @ r61-suiv-n3-aud1
 = Enfant : situations à risque de trouble auditif ? ⇒ Infection congénitale à CMV ; Méningite bactérienne ; Antécédent familial de surdité ; Traitement par aminosides
 ~ Trouble auditif de l’enfant : quels terrains ?
 ~ Quels enfants adresser pour un contrôle de l’audition ?
+~ Audiométrie à prévoir même sans plainte : pour quels enfants ?
 
 @ r61-ssan-a-inc1
 = Installation en zone sous-dense : leviers incitatifs ? ⇒ Contrat d’engagement de service public ; Aides conventionnelles ; Exonérations fiscales
 ~ Désert médical : comment attirer des médecins ?
 ~ Zone sous-dense : quelles aides à l’installation ?
+~ Interne prêt à exercer à la campagne : que lui propose-t-on pour l’attirer ?
 
 @ r61-ssan-incitations
 = Mesures incitatives à l’installation en zone sous-dense ? ⇒ Contrat d’engagement de service public ; Aides conventionnelles à l’installation ; Maisons de santé pluriprofessionnelles ; Assistants médicaux
 ~ Quelles aides pour s’installer là où les médecins manquent ?
 ~ Zones sous-dotées : quels dispositifs encouragent l’installation ?
+~ Maire d’un village sans médecin : sur quels dispositifs nationaux compter ?
 
 @ lot-006-02
 = Dispositifs favorisant le travail en équipe pluriprofessionnelle en ville ? ⇒ Maison de santé pluriprofessionnelle ; CPTS ; Dispositif d’appui à la coordination ; Messagerie sécurisée de santé
@@ -22672,16 +22722,19 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Grossesse : relier chaque médicament à son niveau de risque ⇒ Appariement
 ~ Femme enceinte : quel danger pour chaque médicament ?
 ~ Relie chaque traitement à son risque fœtal.
+~ AINS, valproate et autres : quel niveau de danger pendant la grossesse ?
 
 @ r61-cyme-consequences
 = Associez chaque trouble du cycle à sa conséquence clinique. ⇒ Ménorragies → anémie ferriprive
 ~ Troubles des règles : que risque la patiente ?
 ~ Relie chaque trouble menstruel à sa complication.
+~ Règles abondantes, anovulation : quelle suite pour chaque trouble ?
 
 @ lot-002-06
 = Associez chaque notion à sa définition. ⇒ Conflit d’intérêts → intérêt secondaire influençant le jugement
 ~ Conflits et déontologie : que désigne chaque terme ?
 ~ Relie conflit d’intérêts, conflit de valeurs et déontologie à leur sens.
+~ Un médecin et ses obligations morales : quelle définition pour chaque terme ?
 
 @ r61-ssan-e3-niv1
 = Acteur du système de santé et rôle : appariez. ⇒ Appariement
@@ -23429,6 +23482,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Range chaque argument : avantage du DIU au cuivre ou de l’implant ? ⇒ DIU cuivre : sans hormone ; implant : 3 ans
 ~ Contraception : atout du DIU au cuivre ou de l’implant ?
 ~ DIU au cuivre ou implant : à qui appartient chaque avantage ?
+~ Hésiter entre cuivre et implant : quel argument plaide pour lequel ?
 
 @ lot-020-07
 = Échantillonnage probabiliste ou non probabiliste ? ⇒ Probabiliste : tirage au sort ; non probabiliste : convenance, quotas
@@ -26821,18 +26875,21 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quand un agent tératogène fait-il le plus de dégâts ?
 ~ Peintre au solvant, projet de grossesse : quelle période protéger surtout ?
 - Allaitement / Neuvième mois / Post-partum
+~ Cœur, tube neural et membres se forment : à quel moment de la grossesse ?
 
 @ r61-v71-029-08
 = Que crée un agent tératogène pendant l’organogenèse ? ⇒ Malformation
 ~ Quel risque domine pour l’embryon exposé au plomb ou aux solvants ?
 ~ Laborantine, manipule un solvant reprotoxique, 7 SA : quel risque pour l’embryon ?
 - Ictère / Post-maturité / Diabète
+~ Produit tératogène respiré à six semaines de grossesse : que redouter à l’échographie ?
 
 @ r61-v71-029-09
 = Quel effet du tabac maternel sur le fœtus est le plus constant ? ⇒ Retard de croissance
 ~ Quelle conséquence a une exposition toxique au deuxième trimestre ?
 ~ Vingt cigarettes par jour, ventre trop petit à 32 SA : quel effet ?
 - Hydramnios / Grossesse prolongée / Polyglobulie
+~ Tabac et grossesse : que montre la biométrie fœtale ?
 
 @ r61-v71-041-08
 = Quelle plainte donnent des nodules des ligaments utérosacrés ? ⇒ Dyspareunie profonde
@@ -27541,12 +27598,14 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Fille au stade S1 de Tanner : quel âge fait débuter le bilan ?
 ~ Ses camarades sont formées, elle n’a aucun signe pubertaire : quel âge retenir ?
 - 10 ans / 12 ans / 17 ans
+~ Absence de tout bourgeon mammaire : à quel âge faut-il s’en inquiéter ?
 
 @ r61-v71-042-07
 = Règles toutes les trois semaines ou moins : quel nom ? ⇒ Polyménorrhée
 ~ Quel terme décrit des cycles trop courts ?
 ~ Elle note ses règles tous les 18 jours sur son agenda : quel nom ?
 - Dysménorrhée / Ménorragies / Oligoménorrhée
+~ Saignements menstruels tous les 20 jours : quel terme médical ?
 
 @ r61-v71-042-08
 = Environ deux ans après le premier bourgeon mammaire : à quel âge la ménarche ? ⇒ ≈ 12,5 ans
@@ -27560,6 +27619,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quelle malformation provoque un hématocolpos à la puberté ?
 ~ 14 ans, douleurs mensuelles, masse pelvienne, jamais réglée : que voir à la vulve ?
 - Prolapsus urétral / Vagin double / Utérus bicorne
+~ Sang des règles retenu derrière une fine membrane : quelle anomalie vulvaire ?
 
 @ r61-v71-042-10
 = Carence en œstrogènes prolongée d’une danseuse maigre : quelle maladie du squelette ? ⇒ Ostéoporose

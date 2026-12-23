@@ -222,6 +222,7 @@
 ~ Enfant obèse : quand chercher une maladie ?
 ~ Obésité de l’enfant et cause rare : tri du vrai et du faux.
 + Une petite taille fait chercher une cause ⇄ Une grande taille fait chercher une cause
+~ Courbe d’IMC qui monte à 3 ans : quelles affirmations sur les causes rares ?
 
 @ r61-obes-k3-pec1
 = Prise en charge de l’obésité : vrai ou faux ? ⇒ Vrai/Faux
@@ -315,6 +316,7 @@
 = Signes orientant vers une obésité secondaire ? ⇒ Ralentissement de la croissance staturale ; Vergetures pourpres et amyotrophie ; Obésité sévère avant 6 ans ; Déficit intellectuel associé
 ~ Obésité : quels signes font chercher une autre maladie ?
 ~ Quand une obésité n’est-elle pas « commune » ?
+~ Prise de poids inhabituelle : quels indices d’une cause endocrinienne ou génétique ?
 
 @ r61-obes-t3-soh1
 = Syndrome obésité-hypoventilation : critères diagnostiques ? ⇒ IMC ≥ 30 kg/m² ; PaCO2 diurne ≥ 45 mmHg
@@ -2638,6 +2640,7 @@ x Un anticoagulant suffit à expliquer une hématurie ⇄ Sous anticoagulant, on
 ~ GEM : que sais-tu ?
 ~ Glomérulopathie à dépôts extramembraneux : vrai ou faux ?
 + Un syndrome néphrotique est le tableau habituel ⇄ Une hématurie macroscopique est le tableau habituel
+~ GEM chez un adulte néphrotique : quelles affirmations sont exactes ?
 
 @ r61-nglo-t-gna1
 = GNA post-infectieuse : vrai ou faux ? ⇒ Évaluer
@@ -3020,12 +3023,14 @@ x Un anticoagulant suffit à expliquer une hématurie ⇄ Sous anticoagulant, on
 = Néphropathie vasculaire et exemple : appariez. ⇒ Appariement
 ~ Vaisseaux du rein : gros ou petits, quel exemple ?
 ~ Relie le calibre atteint à la maladie.
+~ Fibrodysplasie, crise sclérodermique : quel calibre de vaisseaux rénaux pour chacune ?
 
 @ r61-nvas-i-typ2
 = Néphropathies vasculaires : vrai ou faux ? ⇒ Vrai/Faux
 ~ Rein et petits vaisseaux : que sais-tu ?
 ~ Néphroangiosclérose et sténose rénale : vrai ou faux ?
 + Le rein peut être réduit de taille ⇄ Le rein est augmenté de taille
+~ HTA ancienne et créatinine qui monte : quelles affirmations sont exactes ?
 
 @ r61-nvas-t-mat1
 = MAT : définition biologique ? ⇒ Anémie hémolytique mécanique ; Schizocytes ; Thrombopénie ; Bilirubine libre augmentée
@@ -4318,6 +4323,7 @@ x Le sel protège des calculs ⇄ Trop de sel favorise les calculs
 = Quels signes cliniques évoquent une hypokaliémie ? ⇒ Faiblesse musculaire ; Iléus paralytique ; Polyurie
 ~ Potassium trop bas : que ressent le patient ?
 ~ Hypokaliémie : quels signes à l’examen ?
+~ Laxatifs en excès, kaliémie à 2,4 mmol/L : quels troubles rechercher ?
 
 @ edn-267-opioides-hypoventilation
 = pH bas et PaCO₂ élevée : quel trouble acido-basique primitif ? ⇒ Acidose respiratoire
@@ -4954,6 +4960,7 @@ x Le sel protège des calculs ⇄ Trop de sel favorise les calculs
 = Associer chaque traitement de l’hyperkaliémie à son mécanisme. ⇒ Appariement
 ~ Faire baisser le danger du potassium : quel produit agit comment ?
 ~ Relie chaque traitement à son action.
+~ Gluconate de calcium, insuline-glucose, épuration : que fait chacun contre l’hyperkaliémie ?
 
 @ r61-el-s2-nah1
 = Hypernatrémie : vrai ou faux ? ⇒ Vrai/Faux
@@ -5040,6 +5047,7 @@ x Le sel protège des calculs ⇄ Trop de sel favorise les calculs
 ~ Pourquoi une hypernatrémie apparaît-elle ?
 ~ Sodium qui monte : que manque-t-il toujours au patient ?
 - Reins détruits / Alimentation très salée seule
+~ Nourrisson, dément, patient intubé : quel point commun mène à l’hypernatrémie ?
 
 @ r61-el-t3-tet1
 = Alcalose sévère : mécanisme des signes de tétanie ? ⇒ Baisse du calcium ionisé
@@ -7805,6 +7813,7 @@ x Un bébé trop calme a rarement mal ⇄ Un bébé trop calme peut avoir très 
 = Douleur épigastrique : signes d’alarme imposant une endoscopie ? ⇒ Amaigrissement ; Anémie ; Dysphagie
 ~ Mal à l’estomac : quand faire vite une fibroscopie ?
 ~ Épigastralgie : quels signes font craindre un cancer ?
+~ Brûlures d’estomac à 58 ans : quels éléments font programmer une fibroscopie sans tarder ?
 
 @ r61-ugd-d-endo2
 = Ulcère gastrique traité : examen de contrôle ? ⇒ Endoscopie avec biopsies
@@ -8563,6 +8572,7 @@ x La doxylamine est interdite pendant la grossesse ⇄ La doxylamine est possibl
 = Facteurs de risque des calculs pigmentaires ? ⇒ Drépanocytose ; Cirrhose ; Sténose biliaire infectée ; Résection iléale
 ~ Calculs pigmentaires : chez qui ?
 ~ Calculs noirs ou bruns : quelles causes ?
+~ Calculs noirs faits de bilirubine : quelles maladies y prédisposent ?
 
 @ lot-277-20
 = Migration lithiasique suspectée, échographie sans calcul de la VBP : examen suivant ? ⇒ Bili-IRM ou écho-endoscopie
@@ -8581,6 +8591,7 @@ x La doxylamine est interdite pendant la grossesse ⇄ La doxylamine est possibl
 ~ Vésicule enflammée qui écrase le cholédoque : quel nom ?
 ~ Calcul du collet et ictère par compression : quel syndrome ?
 - Syndrome de Zollinger-Ellison / Syndrome de Mallory-Weiss
+~ Calcul enclavé dans l’infundibulum et voie biliaire comprimée : quel éponyme ?
 
 @ r61-bili-b-ang3
 = Angiocholite : bilan biologique initial ? ⇒ Hémocultures ; Bilan hépatique ; Lipase ; NFS et CRP
@@ -8722,6 +8733,7 @@ x La doxylamine est interdite pendant la grossesse ⇄ La doxylamine est possibl
 = Lithiase vésiculaire : complications ? ⇒ Cholécystite aiguë ; Angiocholite ; Pancréatite aiguë ; Iléus biliaire
 ~ Calculs de la vésicule : que peut-il arriver ?
 ~ Quelles urgences un calcul biliaire peut-il provoquer ?
+~ Vésicule lithiasique non opérée : quels accidents aigus peuvent survenir ?
 
 @ r61-bili-ov2-dd1
 = Douleur épigastrique transfixiante, lipasémie à 5 fois la normale : diagnostic ? ⇒ Pancréatite aiguë
@@ -8740,6 +8752,7 @@ x La doxylamine est interdite pendant la grossesse ⇄ La doxylamine est possibl
 = Angiocholite : évolutions graves possibles ? ⇒ Choc septique ; Angiocholite urémigène ; Troubles de conscience
 ~ Angiocholite : que craindre ?
 ~ Infection des voies biliaires : quelles formes graves ?
+~ Douleur, fièvre, ictère non traités : vers quelles défaillances évolue-t-on ?
 
 @ r61-bili-s2-ddx1
 = Diagnostics différentiels à évoquer devant une colique hépatique ? ⇒ Infarctus inférieur ; Ulcère perforé ; Pneumopathie de la base droite
@@ -10499,6 +10512,7 @@ x La biopsie est faite d’emblée ⇄ Les tests non invasifs suffisent souvent
 = Signes échographiques de cirrhose et d’hypertension portale ? ⇒ Contours bosselés ; Hypertrophie du segment I ; Splénomégalie ; Dérivations portosystémiques
 ~ Foie cirrhotique à l’échographie : que décrit-on ?
 ~ Échographie hépatique : quels signes de cirrhose et de shunts ?
+~ Alcoolique chronique : quelles anomalies l’échographiste décrit-il sur le foie et ses veines ?
 
 @ r61-cir-v-hd-vf
 = Hémorragie digestive chez un cirrhotique : vrai ou faux ? ⇒ Vasoactif, antibioprophylaxie, endoscopie sous 12 h
@@ -10833,6 +10847,7 @@ x Les reins sont petits à l’échographie ⇄ Les reins sont normaux à l’é
 ~ Combien de critères faut-il coter pour le Child-Pugh ?
 ~ Bilirubine, albumine, TP, ascite, encéphalopathie : nombre d’items d’un score ?
 - 4 / 8 / 12
+~ Child-Pugh A, B ou C : combien d’éléments additionne-t-on ?
 
 @ r61-v70-279-07
 = Score de MELD : quel dosage rénal contient-il ? ⇒ Créatinine
@@ -10900,6 +10915,7 @@ x Les reins sont petits à l’échographie ⇄ Les reins sont normaux à l’é
 ~ Buveur asymptomatique : quelle anomalie de l’hémogramme fait évoquer une cirrhose ?
 ~ Quelle cytopénie précède souvent les autres dans la cirrhose ?
 - Hyperéosinophilie / Hyperleucocytose / Microcytose
+~ Hypersplénisme débutant : quelle cytopénie ouvre la marche ?
 
 @ r61-v70-279-18
 = Insuffisance hépatocellulaire : quel effet sur le cholestérol total ? ⇒ Il baisse
@@ -10912,6 +10928,7 @@ x Les reins sont petits à l’échographie ⇄ Les reins sont normaux à l’é
 ~ Dysmorphie hépatique : quel côté diminue ?
 ~ Cirrhose à l’échographie : quelle partie du foie rétrécit ?
 - Lobe de Riedel / Segment I / Segment II
+~ Dysmorphie cirrhotique : quel lobe hépatique perd du volume ?
 
 @ r61-v70-279-20
 = Doppler d’hypertension portale : diamètre du tronc porte évocateur ? ⇒ > 13 mm
@@ -10924,6 +10941,7 @@ x Les reins sont petits à l’échographie ⇄ Les reins sont normaux à l’é
 ~ Surface hépatique vue à la sonde : quel aspect évoque la cirrhose ?
 ~ Comment les nodules modifient-ils le bord du foie ?
 - Doublés / Dentelés de gaz / Rétractés en étoile
+~ Nodules de régénération : quel aspect donnent-ils au bord du foie ?
 
 @ r61-v70-279-22
 = Cirrhose alcoolique : quel rapport ASAT sur ALAT ? ⇒ Supérieur à 1
@@ -12409,6 +12427,7 @@ x Le soda dégazé remplace le soluté ⇄ Le soda dégazé ne remplace pas le s
 = Syndrome dysentérique : caractéristiques ? ⇒ Selles glairo-sanglantes ; Épreintes (douleurs coliques précédant l’exonération) ; Ténesme ; Atteinte colique invasive
 ~ Dysenterie : quels traits ?
 ~ Selles avec sang et glaires : quels autres éléments du syndrome ?
+~ Côlon envahi par un germe : quelles plaintes composent la dysenterie ?
 
 @ r61-diar-w2-int1
 = Associer chaque élément d’interrogatoire au germe évoqué. ⇒ Appariement
@@ -12623,12 +12642,14 @@ x Le soda dégazé remplace le soluté ⇄ Le soda dégazé ne remplace pas le s
 ~ Diverticulite : scanner, coloscopie, quand ? Vrai ou faux ?
 ~ Voir une diverticulite : que sais-tu ?
 + Le scanner montre un épaississement de la paroi ⇄ Le scanner montre une vésicule lithiasique
+~ Fosse iliaque gauche douloureuse et fébrile : quelles affirmations sur les examens ?
 
 @ r61-div-m-im2
 = Délai de la coloscopie après une diverticulite ? ⇒ 6 à 8 semaines
 ~ Diverticulite guérie : quand regarder le côlon ?
 ~ Coloscopie après une diverticulite : combien de temps attendre ?
 - 24 heures / 10 ans
+~ Diverticulite compliquée refroidie : dans quel délai programmer l’endoscopie ?
 
 @ r61-div-n2-abs1
 = Diverticulite non compliquée : vrai ou faux ? ⇒ Vrai/Faux
@@ -12684,11 +12705,13 @@ x Le soda dégazé remplace le soluté ⇄ Le soda dégazé ne remplace pas le s
 = Diverticulite au scanner : signes ? ⇒ Épaississement pariétal sigmoïdien ; Infiltration de la graisse ; Diverticules
 ~ Sigmoïde enflammé : que montre le scanner ?
 ~ Diverticulite : quels signes à l’image ?
+~ Compte rendu d’un scanner pour diverticulite simple : quelles anomalies lire ?
 
 @ r61-div-t-img2
 = Signe scanographique : complication ? ⇒ Appariement
 ~ Scanner du sigmoïde : air ou collection, que conclure ?
 ~ Relie l’image à la complication.
+~ Air hors du côlon, collection ou anses dilatées : quelle complication pour chaque image ?
 
 @ r61-div-t-ttt1
 = Diverticulite compliquée : vrai ou faux ? ⇒ Évaluer
@@ -17014,6 +17037,7 @@ x Un frottis normal l’exclut ⇄ Un frottis normal ne l’exclut pas
 = Associer type histologique et caractéristique ⇒ Associer
 ~ Col de l’utérus : épidermoïde ou glandulaire ?
 ~ Relie le type de cancer du col à son trait.
+~ Cancers du col : quel type domine, quel type naît du canal ?
 
 @ r61-colu-s3-adk1
 = Cancer du col utérin : part des adénocarcinomes ? ⇒ Environ 15 à 20 %
@@ -18583,6 +18607,7 @@ x La soif est un bon repère ⇄ La sensation de soif est émoussée
 ~ Médicament suspect d’agranulocytose : vrai ou faux ?
 x Le paracétamol en est la première cause ⇄ Les antithyroïdiens en sont une cause classique
 x Une déclaration est inutile ⇄ Une déclaration de pharmacovigilance est faite
+~ Enquête après une chute des neutrophiles : quelles affirmations sont exactes ?
 
 @ r61-splm-w2-inf1
 = Infarctus splénique : vrai ou faux ? ⇒ Vrai/Faux
@@ -18611,6 +18636,7 @@ x La grossesse est conseillée dans les 3 mois ⇄ La grossesse est déconseill�
 ~ Adulte néphrotique, quels examens ? Vrai ou faux ?
 x La biopsie est inutile chez l’adulte ⇄ La biopsie est la règle chez l’adulte
 x Les sérologies virales sont inutiles ⇄ Les sérologies VIH et hépatites sont faites
+~ Œdèmes et albumine à 18 g/L à 50 ans : quelles affirmations sur le bilan ?
 
 @ r61-diar-l-rot1
 = Rotavirus et diarrhée du nourrisson : vrai ou faux ? ⇒ Évaluer
@@ -18618,6 +18644,7 @@ x Les sérologies virales sont inutiles ⇄ Les sérologies VIH et hépatites so
 ~ Prévenir une gastro-entérite sévère du bébé : vrai ou faux ?
 x La première dose se fait à 1 an ⇄ Le schéma est terminé avant 8 mois
 x Une invagination passée le permet ⇄ Une invagination passée le contre-indique
+~ Vacciner un bébé contre la gastro-entérite virale : quelles affirmations sont exactes ?
 
 @ r61-el-y2-hna1
 = Hyponatrémie hypotonique : vrai ou faux ? ⇒ Vrai/Faux
@@ -18625,6 +18652,7 @@ x Une invagination passée le permet ⇄ Une invagination passée le contre-indi
 ~ L’hyponatrémie à osmolalité basse : vrai ou faux ?
 x L’œdème cérébral suit une installation lente ⇄ L’œdème cérébral suit une installation rapide
 x Elle s’accompagne de soif intense ⇄ Elle s’accompagne de dégoût de l’eau
+~ Natrémie à 118 et confusion : quelles affirmations sont exactes ?
 
 @ r61-irc-i3-prot1
 = Restriction protidique dans l’IRC : vrai ou faux ? ⇒ Vrai/Faux
@@ -18640,6 +18668,7 @@ x Elle s’accompagne de soif intense ⇄ Elle s’accompagne de dégoût de l�
 ~ SII, classer selon les selles : vrai ou faux ?
 x La calprotectine est très élevée ⇄ La calprotectine est normale
 x Il évolue vers une MICI ⇄ Il laisse normal le risque de cancer
+~ Ventre douloureux et transit capricieux sans lésion : quelles affirmations sont exactes ?
 
 @ r61-snep-r2-sym1
 = Traitement symptomatique du syndrome néphrotique : vrai ou faux ? ⇒ Vrai/Faux
@@ -19884,6 +19913,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Gros foie sensible et jugulaires qui gonflent à la pression : quelle cause ?
 ~ Foie cardiaque : quelle maladie en est responsable ?
 - Hépatite A débutante / Hémochromatose / Abcès amibien
+~ Foie sensible, œdèmes des chevilles, jugulaires visibles : quelle maladie ?
 
 @ r61-vomi-q3-cho1
 = Vomissements, fièvre et douleur de l’hypochondre droit : cause ? ⇒ Cholécystite aiguë
@@ -20110,18 +20140,21 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Carbimazole : quand contrôler les neutrophiles ?
 ~ Antithyroïdien de synthèse : à quel rythme faire l’hémogramme ?
 - Chaque jour pendant 6 mois / Tous les 6 mois / Une seule fois à l’arrêt
+~ Basedow, traitement débuté ce jour : quel calendrier de prises de sang ?
 
 @ r61-bili-g3-mig1
 = Calcul de la voie biliaire principale : traitement le plus fréquent ? ⇒ Sphinctérotomie endoscopique
 ~ Cholédoque obstrué par un calcul : quel geste ?
 ~ Comment retire-t-on habituellement un calcul du cholédoque ?
 - Dilatation au ballon du pylore / Cholécystostomie seule / Anastomose bilio-digestive
+~ Empierrement cholédocien et ictère : quelle technique par voie basse ?
 
 @ r61-bili-e3-echo1
 = Douleur maximale au passage de la sonde sur la vésicule : nom ? ⇒ Signe de Murphy échographique
 ~ L’échographiste appuie sur la vésicule et fait mal : quel signe ?
 ~ Quel signe échographique plaide pour une cholécystite ?
 - Signe de la queue de comète / Signe de McBurney / Signe de Blumberg
+~ Inspiration bloquée quand la sonde appuie sur la vésicule : comment nommer ce constat ?
 
 @ r61-bili-irm
 = Bili-IRM : multiples images en hyposignal dans une VBP dilatée. Diagnostic ? ⇒ Empierrement cholédocien
@@ -21000,11 +21033,13 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Éléments de l’examen orientant une hépatomégalie ? ⇒ Consistance et bord inférieur ; Reflux hépatojugulaire ; Circulation veineuse collatérale
 ~ Gros foie : que chercher à l’examen ?
 ~ Hépatomégalie palpée : quels signes orientent la cause ?
+~ Bord du foie perçu loin sous les côtes : que préciser à la main ?
 
 @ r61-hepm-interrogatoire
 = Éléments d’interrogatoire utiles devant une hépatomégalie ? ⇒ Consommation d’alcool ; Antécédent de cancer ; Contact avec des chiens en zone rurale
 ~ Gros foie : quelles questions poser ?
 ~ Hépatomégalie : quels antécédents et expositions demander ?
+~ Gros foie découvert à la palpation : que demander au patient ?
 
 @ r61-vomi-a3-cau1
 = Vomissements de l’enfant : causes digestives ? ⇒ Sténose du pylore ; Invagination intestinale ; Gastro-entérite
@@ -21197,11 +21232,13 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Signes échographiques de cholécystite aiguë ? ⇒ Paroi épaissie de plus de 4 mm ; Double contour pariétal ; Calcul enclavé dans le collet ; Murphy échographique
 ~ Cholécystite : que montre l’échographie ?
 ~ Vésicule infectée : quels aspects échographiques ?
+~ Hypochondre droit fébrile : quels arguments l’échographie apporte-t-elle ?
 
 @ r61-bili-k3-chol1
 = Échographie de cholécystite aiguë : signes ? ⇒ Paroi épaissie feuilletée ; Calcul enclavé dans le collet ; Douleur au passage de la sonde
 ~ Vésicule inflammatoire : que voit l’échographiste ?
 ~ Quels signes d’échographie confirment une cholécystite ?
+~ Compte rendu d’une vésicule douloureuse : quelles images confirment l’inflammation ?
 
 @ r61-dnsa-j3-comp1
 = Dénutrition du sujet âgé : complications ? ⇒ Infections urinaires ; Allongement des hospitalisations ; Escarres
@@ -22230,11 +22267,13 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Associez chaque technique morphologique à son apport. ⇒ Immunohistochimie → expression de protéines (HER2, RH)
 ~ Anatomopathologie : que montre chaque technique ?
 ~ Relie chaque coloration ou marquage à son intérêt.
+~ HES, anticorps marqués, sonde fluorescente : que révèle chaque technique ?
 
 @ r61-acp-n3-tech1
 = Associer chaque technique d’anatomie pathologique à son usage ⇒ Appariement
 ~ Au laboratoire d’anapath : quelle technique pour quelle question ?
 ~ Relie chaque recherche tissulaire à sa technique.
+~ Rouge Congo, immunohistochimie, autres colorations : quelle recherche pour chacun ?
 
 @ r61-acp-p3-reg1
 = Relier chaque étape du prélèvement tissulaire à la règle à respecter ⇒ Appariement
@@ -22483,6 +22522,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Associer chaque cause d’hypocalcémie à son mécanisme. ⇒ Appariement
 ~ Calcium bas : quel mécanisme pour chaque cause ?
 ~ Relie chaque cause d’hypocalcémie à son explication.
+~ Thyroïdectomie, rein défaillant, magnésium bas : comment le calcium baisse-t-il ?
 
 @ r61-asci-c-dem2
 = Signe clinique et orientation de l’ascite : appariez. ⇒ Appariement
@@ -23218,6 +23258,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Range chaque situation : biopsie rénale indiquée ou non d’emblée ? ⇒ Adulte : biopsie quasi constante ; diabète typique et enfant pur : pas d’emblée
 ~ Syndrome néphrotique : faut-il biopsier le rein d’emblée ?
 ~ Biopsie rénale : indiquée d’emblée ou non ?
+~ Protéinurie abondante chez l’enfant, l’adulte ou le diabétique : ponctionner le rein tout de suite ?
 
 @ edn-260-cylindres
 = Range chaque mécanisme : hématurie glomérulaire ou urologique ? ⇒ Glomérulaire : lésion de la membrane basale ; urologique : saignement de la voie excrétrice
@@ -23343,6 +23384,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Examen anatomopathologique : ordonnez la chaîne technique. ⇒ Ordre
 ~ Prélèvement au laboratoire d’anapath : quelles étapes jusqu’à la lame ?
 ~ Ordonne le traitement d’une pièce anatomopathologique.
+~ Du bloc opératoire au microscope : quel chemin suit la pièce ?
 
 @ r61-bili-n3-ang1
 = Suspicion d’angiocholite lithiasique : remettre les examens dans l’ordre ⇒ Ordre
@@ -23418,6 +23460,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Classe la prise en charge d’une hématurie caillotante avec rétention. ⇒ Sonde double courant, décaillotage, lavage continu, éclaircissement, bilan étiologique
 ~ Rétention sur caillots : que faire, dans quel ordre ?
 ~ Ordonne les gestes devant une vessie pleine de caillots.
+~ Hématurie avec globe vésical : par quoi commencer, par quoi terminer ?
 
 @ r61-asci-c-dem1
 = Ascite : démarche diagnostique ? ⇒ Examen clinique
@@ -25841,6 +25884,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Où siègent les cordes vocales ?
 ~ Professeur fumeur, voix cassée depuis deux mois, pas de ganglion : quel étage ?
 - Margelle / Sinus piriforme / Vallécule
+~ Enrouement précoce d’un cancer laryngé : quelle partie est touchée ?
 
 @ r61-v71-298-09
 = Cancer de l’amygdale du non-fumeur, de meilleur pronostic : quel virus ? ⇒ HPV 16
@@ -27654,6 +27698,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quelle hormone associe-t-on au sérum glucosé hypertonique contre le potassium ?
 ~ Kaliémie à 7,2, QRS larges, calcium déjà injecté : quelle perfusion ensuite ?
 - Hydrocortisone / Ocytocine / Somatostatine
+~ Faire entrer le potassium dans les cellules : quelle hormone injecter ?
 
 @ r61-v71-267-47
 = Une fois le calcium IV injecté, comment évolue le potassium sanguin ? ⇒ Aucun effet sur la kaliémie
@@ -27672,12 +27717,14 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Que craint-on en oubliant le glucosé dans ce traitement ?
 ~ Dialysé traité pour kaliémie, sueurs et tremblements deux heures après : qu’a-t-on oublié ?
 - Prévenir l’acidocétose / Nourrir le myocarde / Éviter une hyponatrémie
+~ Traitement d’une hyperkaliémie par insuline : pourquoi y ajouter du G30 ?
 
 @ r61-v71-267-50
 = Quel médicament de l’asthme sert aussi à baisser une kaliémie menaçante ? ⇒ Salbutamol
 ~ Hyperkaliémie : quel aérosol prescrire ?
 ~ Kaliémie à 7, pas de voie veineuse : que nébuliser en attendant ?
 - Tiotropium / Adrénaline / Fluticasone
+~ Nébuliser un bêta-2 mimétique devant une kaliémie menaçante : quelle molécule ?
 
 @ r61-v71-267-51
 = Hyperkaliémie sous digoxine en surdosage : qu’est-ce qui interdit l’ampoule de calcium ? ⇒ Intoxication digitalique
@@ -28525,18 +28572,21 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel mode de révélation habituel pour une chute isolée des neutrophiles ?
 ~ Sulfasalazine débutée le mois dernier : quel signal doit le faire consulter ?
 - Jaunisse / Prurit généralisé / Douleur osseuse
+~ Agranulocytose médicamenteuse : par quel tableau se révèle-t-elle le plus souvent ?
 
 @ r61-v71-296-08
 = Antipsychotique à risque hématologique : quel rythme de NFS les 18 premières semaines ? ⇒ Chaque semaine
 ~ Schizophrénie résistante, nouveau traitement : à quel rythme piquer au début ?
 ~ Pharmacien qui délivre la clozapine : quel rythme de prise de sang vérifie-t-il ?
 - Tous les 15 jours / Tous les 2 mois / Tous les 6 mois
+~ Clozapine, quatre premiers mois : à quelle fréquence contrôler l’hémogramme ?
 
 @ r61-v71-296-09
 = Neutrophiles à 100/mm³ sous antithyroïdien : que devient l’ordonnance ? ⇒ Arrêt définitif
 ~ Quel sort réserver au médicament responsable d’une agranulocytose ?
 ~ Neutrophiles remontés, elle propose de le reprendre : quelle position tenir ?
 - Pause d’une semaine / Dose de test / Poursuite sous G-CSF
+~ Agranulocytose guérie : que décider pour le produit en cause ?
 
 @ r61-v71-296-10
 = Agranulocytose et médicament : quelle fenêtre d’exposition est la plus dangereuse ? ⇒ Moins de 3 mois
@@ -28601,12 +28651,14 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quelles endocrinopathies imitent une sécrétion inappropriée d’ADH ?
 ~ Natrémie à 122, volémie normale : que veut-on écarter avec deux prises de sang ?
 - Phéochromocytome et Conn / Hypogonadisme et ménopause / Obésité et goitre
+~ Avant de retenir un SIADH : quelles deux maladies hormonales faut-il écarter ?
 
 @ r61-v71-267-62
 = Pli cutané, natrémie à 126, sodium urinaire à 8 mmol/L : quelle origine ? ⇒ Pertes digestives
 ~ Quelle origine extrarénale quand la natriurèse est effondrée et le volume bas ?
 ~ Gastro-entérite depuis cinq jours, tension à 95, natrémie à 128 : quelle origine ?
 - Polydipsie / Tubulopathie / Excès d’ADH
+~ Natriurèse effondrée et déshydratation extracellulaire : d’où vient la fuite de sel ?
 
 @ r61-v71-267-63
 = Myélome, protides à 130 g/L, natrémie à 124, osmolalité à 290 : que penser ? ⇒ Fausse hyponatrémie
@@ -29068,6 +29120,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel récepteur de la mélanocortine est muté dans des obésités familiales ?
 ~ Obésité avant trois ans, grande taille, faim constante : quel récepteur séquencer ?
 - HTR2C / CRH-R / V2R
+~ Obésité monogénique la plus fréquente : quel gène ou récepteur en cause ?
 
 @ r61-v71-253-11
 = Craniopharyngiome opéré, faim constante : quel mécanisme ? ⇒ Lésion hypothalamique
@@ -29392,6 +29445,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel organisme interministériel reçoit les signalements d’emprise ?
 ~ Sa sœur a quitté l’oncologue pour un guérisseur payant : quel organisme saisir ?
 - ANSM / Assurance maladie / Ligue
+~ Jeûne contre le cancer vendu par un gourou : à quelle mission de l’État le signaler ?
 
 @ r61-v71-295-07
 = Statine, ciclosporine, ibrutinib : quel agrume éviter ? ⇒ Pamplemousse
@@ -29496,6 +29550,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel syndrome naît d’une perte du « gardien du génome » ?
 ~ Corticosurrénalome chez un enfant de 4 ans : quel syndrome chercher ?
 - Lynch / Gorlin / NEM1
+~ Mutation germinale de TP53 : quel syndrome de prédisposition aux cancers ?
 
 @ r61-v71-291-04
 = Arbre généalogique et cancers : quel élément alerte le plus ? ⇒ Cancers à un âge jeune
