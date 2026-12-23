@@ -772,6 +772,7 @@ x Le délire est bien organisé ⇄ Le délire est mal organisé
 ~ Palpitations et peur de mourir : combien de temps dure la crise ?
 ~ Quelle durée distingue une panique d’une anxiété généralisée ?
 - Une semaine / Six mois
+~ Angoisse aiguë qui monte en dix minutes : au bout de combien de temps s’éteint-elle ?
 
 @ r61-v70-352-02
 = Crises d’angoisse avec HTA et sueurs : quelle tumeur évoquer ? ⇒ Phéochromocytome
@@ -2181,6 +2182,7 @@ x Elle lève une strangulation ⇄ Elle ne lève pas une strangulation
 ~ Occlusion et protides à 90 g/L : quel mécanisme ?
 ~ Quel mécanisme élève protides et hématocrite en même temps ?
 - Inflammation / Dilution / Carence
+~ Grêle plein de liquide, hématocrite à 54 % : quel phénomène sanguin ?
 
 @ r61-v70-354-09
 = Occlusion colique : quel marqueur tumoral ne pas doser en urgence ? ⇒ ACE
@@ -2798,6 +2800,7 @@ x Un ulcère est impossible avant 10 ans ⇄ Un ulcère est possible avant 10 an
 = Associer présentation et définition ⇒ Associer
 ~ Sang par la bouche ou par le bas : quel mot ?
 ~ Relie chaque saignement digestif à sa définition.
+~ Rouge ou noir, par le haut ou par le bas : quel terme médical employer ?
 
 @ r61-hdig-s3-bou1
 = Nourrisson, crises de pleurs, refus du biberon : masse palpable évocatrice d’invagination ? ⇒ Boudin d’invagination
@@ -2985,12 +2988,14 @@ x Une hématémèse vient du côlon ⇄ Une hématémèse vient d’au-dessus du
 ~ Selles goudronneuses : quel volume minimal de sang ?
 ~ Quelle petite quantité de sang haut donne un méléna ?
 - 5 mL / 2 L / 750 mL
+~ Selles couleur goudron : à partir de quelle quantité de sang perdue ?
 
 @ r61-v70-355-02
 = Selles noires sans saignement : quel autre médicament que le fer ? ⇒ Bismuth
 ~ Selles noires sous traitement d’Helicobacter : quel composant ?
 ~ Quel composé d’une quadrithérapie colore les selles ?
 - Tétracycline / Oméprazole / Métronidazole
+~ Selles noires, hémoglobine stable, Helicobacter en cours d’éradication : quel produit ?
 
 @ r61-v70-355-03
 = Nourrisson de 2 mois, filets de sang, bon état : quelle allergie ? ⇒ Protéines du lait de vache
@@ -3328,6 +3333,7 @@ x Une réévaluation est prévue à un mois ⇄ Une réévaluation est prévue �
 = Associe chaque forme d’appendicite de l’enfant à sa présentation ⇒ Appariement formes de l’enfant
 ~ Appendicite de l’enfant : quel visage pour quelle forme ?
 ~ Relie chaque forme d’appendicite à ses signes.
+~ Douleur lombaire, diarrhée ou arrêt du transit : quelle forme d’appendicite ?
 
 @ r61-app-enfant-complic
 = Complication la plus fréquente de l’appendicite du jeune enfant ? ⇒ Péritonite
@@ -3426,6 +3432,7 @@ x Une diarrhée l’exclut ⇄ Une diarrhée est possible
 = Enfant avec douleur de fosse iliaque droite, examen douteux, biologie normale : conduite ? ⇒ Surveillance et réexamen
 ~ Ventre d’enfant douteux et bilan normal : que faire ?
 ~ Douleur à droite chez un enfant, rien de net : quelle attitude ?
+~ Fillette de 9 ans, droite sensible, CRP basse, échographie peu claire : quelle décision ?
 
 @ r61-app-peritonite
 = Douleur de fosse iliaque droite puis généralisée, contracture, fièvre à 39,5 °C ? ⇒ Péritonite appendiculaire
@@ -5106,6 +5113,7 @@ x L’IRM ne voit pas les calculs du cholédoque ⇄ La bili-IRM voit les calcul
 ~ Il s’étouffe puis s’effondre : que faire ?
 ~ Corps étranger bloqué, la victime ne répond plus : quelle suite ?
 - Faire boire de l’eau / Relever les jambes
+~ Heimlich inefficace, la personne tombe inconsciente : quelle manœuvre commencer ?
 
 @ r61-dra-enfant-imag
 = Imagerie de la détresse respiratoire de l’enfant : vrai ou faux ? ⇒ Pas de radiographie dans la bronchiolite typique ; oui si pneumonie ou corps étranger suspectés
@@ -5300,6 +5308,7 @@ x On balaye la bouche au doigt à l’aveugle ⇄ On ne retire que ce qu’on vo
 = Associe chaque tableau à sa cause d’IRA de l’adulte ⇒ Appariement tableaux et causes d’IRA
 ~ Adulte en détresse respiratoire : quelle cause ?
 ~ Relie chaque tableau respiratoire à son origine.
+~ Adulte qui cherche son souffle : que suggèrent sibilants, orthopnée ou fièvre ?
 
 @ r61-dra-orient-urg
 = Associe chaque situation au geste spécialisé urgent ⇒ Appariement gestes spécialisés
@@ -7481,6 +7490,7 @@ x On traite sans reprendre au bloc ⇄ Une reprise au bloc est en général néc
 ~ Poignet cassé, main partie vers l’avant : quel nom ?
 ~ Fracture du radius « en ventre de fourchette » : comment s’appelle-t-elle ?
 - Bennett / Maisonneuve
+~ Chute sur le poignet fléchi, bascule palmaire du radius : quel nom propre ?
 
 @ r61-frac-b-pc3
 = Pouteau-Colles : mécanisme ? ⇒ Chute sur la paume
@@ -7961,6 +7971,7 @@ x On attend une semaine pour opérer ⇄ On opère si possible dans les 48 heure
 ~ Cartilage de croissance cassé : quelle classification ?
 ~ Fracture passant par la plaque de croissance : comment la classer ?
 - Gustilo / Schatzker
+~ Cinq types de lésions du cartilage de conjugaison : quels auteurs ?
 
 @ r61-frenf-m3-typ1
 = Associer chaque fracture de l’enfant à son trait ⇒ Appariement
@@ -9116,6 +9127,7 @@ x On attend la sérologie à 3 mois pour agir ⇄ On agit dans les 48 à 72 heur
 = Pathologie liée à l’environnement : structures ressources ? ⇒ Consultations hospitalières spécialisées ; Conseiller en environnement intérieur ; Réseau RNV3PE ; Santé publique France
 ~ Maladie due à l’environnement : quels organismes ressources ?
 ~ Vers qui se tourner pour une exposition à un polluant ?
+~ Moisissures, plomb ou pesticides au domicile : quels organismes solliciter ?
 
 @ r61-envi-u2-met1
 = Associer chaque méthode de métrologie à ce qu’elle mesure. ⇒ Appariement
@@ -9635,6 +9647,7 @@ x Se laver les mains est sans effet ⇄ Se laver les mains limite l’ingestion
 ~ Pneumothorax, exsuffler ou drainer ? Vrai ou faux ?
 + Le 4e espace axillaire est un abord ⇄ Le 10e espace dorsal est un abord
 + Un contrôle radiographique suit ⇄ Une fibroscopie suit
+~ Décollement complet du poumon : quelle technique et quel siège ? Vrai ou faux ?
 
 @ r61-panc-w2-cpr1
 = Pancréatite aiguë biliaire : vrai ou faux ? ⇒ Vrai/Faux
@@ -9889,12 +9902,14 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Poser un drain pleural : au ras de quel bord de côte ?
 ~ Éviter le paquet intercostal : où passer le drain ?
 - Bord inférieur du sternum / Sous la clavicule au contact de la 1re côte / Bord inférieur de la côte inférieure
+~ Nerf et vaisseaux intercostaux à épargner : quel trajet pour le trocart ?
 
 @ r61-hdig-u3-epi1
 = Hémorragie digestive haute : cause la plus fréquente ? ⇒ Ulcère gastroduodénal
 ~ Hématémèse : quelle cause est la plus courante ?
 ~ Vomir du sang : quelle origine vient en tête ?
 - Syndrome de Mallory-Weiss / Œsophagite caustique / Fistule aorto-digestive
+~ Endoscopie pour sang rouge vomi : quelle lésion trouve-t-on le plus ?
 
 @ r61-envi-c3-rad1
 = Radon : principal risque sanitaire ? ⇒ Cancer du poumon
@@ -10055,21 +10070,25 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 = Indications du drainage pleural dans le pneumothorax ? ⇒ Échec de l’exsufflation ; Hémopneumothorax ; Pneumothorax sous ventilation mécanique ; Pneumothorax bilatéral
 ~ Pneumothorax : quand poser un drain ?
 ~ Quels pneumothorax faut-il drainer ?
+~ Air dans la plèvre : quelles situations dépassent la simple aspiration ?
 
 @ r61-pnx-d3-dra1
 = Drainage pleural : règles de pose ? ⇒ Triangle de sécurité axillaire ; Bord supérieur de la côte inférieure ; Radiographie de contrôle
 ~ Poser un drain thoracique : quelles règles ?
 ~ Drain pleural : où et comment l’insérer ?
+~ Tube dans la plèvre : quel siège, quel repère costal, quelle vérification ?
 
 @ r61-pnx-w2-dra2
 = Indications d’un drainage pleural ? ⇒ Après décompression d’un pneumothorax compressif ; Pleurésie purulente ; Hémothorax
 ~ Plèvre : quand faut-il drainer ?
 ~ Épanchement ou pneumothorax : quels cas imposent un drain ?
+~ Pus, sang ou air sous tension dans la plèvre : quand laisser un tube ?
 
 @ r61-occ-e3-strg1
 = Occlusion : signes orientant vers une strangulation ? ⇒ Début brutal ; Douleur continue intense ; Lactates élevés
 ~ Occlusion : qu’est-ce qui fait craindre une anse étranglée ?
 ~ Strangulation digestive : quels signes ?
+~ Ventre bloqué, chirurgien appelé en urgence : quels éléments évoquent la souffrance d’anse ?
 
 @ r61-envi-g3-pol1
 = Polluants principaux de l’air extérieur ? ⇒ Particules fines ; Dioxyde d’azote ; Ozone
@@ -10207,6 +10226,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 = Épidémiologie des hémorragies digestives : vrai ou faux ? ⇒ Haute plus fréquente ; mortalité 5 à 10 % ; AINS, anticoagulants, cirrhose
 ~ Saigner du tube digestif : fréquence et gravité. Vrai ou faux ?
 ~ Hémorragies digestives : qui, d’où ? Vrai ou faux ?
+~ Sang digestif : origine, terrain, mortalité, quelles affirmations sont justes ?
 
 @ r61-pa-capsulite
 = Vrai ou faux sur la capsulite rétractile ⇒ Diagnostic clinique ; radiographies normales
@@ -10502,6 +10522,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 = Traumatisme du membre chez l’enfant : ordonnez la prise en charge. ⇒ Antalgie adaptée
 ~ Enfant avec un bras cassé : que faire d’abord ?
 ~ Ordonne la prise en charge d’une fracture d’enfant.
+~ Avant-bras déformé d’un écolier : quelle suite de gestes aux urgences ?
 
 @ r61-panq-d3-mec2
 = Attaque de panique : enchaînement cognitif dans l’ordre ? ⇒ Ordre
@@ -11501,6 +11522,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Que demander à un écolier pour chercher une défense sans le palper ?
 ~ 8 ans, fosse iliaque droite sensible, craint la palpation : quel test ?
 - Toucher ses pieds / Marcher en arrière / Tousser assis
+~ Enfant crispé dès qu’on approche la main : quel exercice lui proposer debout ?
 
 @ r61-v71-356-12
 = Appendice placé derrière le cæcum : où l’enfant a-t-il mal ? ⇒ Région lombaire droite
@@ -11626,6 +11648,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quel diagnostic chercher quand rien n’explique une hypoxémie récente ?
 ~ Opérée du genou il y a 12 jours, 115/min, radio normale : que craindre ?
 - Bronchite / Pneumothorax / Asthme
+~ Hypoxémie récente avec cliché thoracique normal : quelle urgence vasculaire ?
 
 @ r61-v71-362-01
 = Quelle opération supprime définitivement le mouvement d’une articulation ? ⇒ Arthrodèse
@@ -11898,6 +11921,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Combien de tentatives compte-t-on en regard d’un décès ?
 ~ 9 000 décès, près de 200 000 gestes chaque année : quel rapport approximatif ?
 - Environ 5 / Environ 100 / Environ 300
+~ Gestes suicidaires et morts par suicide : quel rapport entre les deux chiffres ?
 
 @ r61-v71-353-12
 = Recherche sur le suicide : quelle méthode interroge famille et médecins après le décès ? ⇒ Autopsie psychologique
@@ -11917,6 +11941,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Que cherche à éviter le programme Papageno ?
 ~ Série télévisée sur une lycéenne disparue, hausse des décès : quel phénomène ?
 - Suicides altruistes / Suicides masqués / Suicides pour dette
+~ Effet Werther : que désigne cette expression ?
 
 @ r61-v71-354-36
 = Ventre silencieux au troisième jour d’une chirurgie : quel type d’occlusion ? ⇒ Iléus réflexe
@@ -12041,6 +12066,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Scarification ou tentative de suicide : quel critère les sépare ?
 ~ « Je voulais que ça s’arrête, peut-être en finir », trois comprimés : quel critère compte ?
 - Durée du coma / Appel au secours / Antécédent familial
+~ Trois comprimés ou une corde : quel élément commun définit la tentative ?
 
 @ r61-v71-353-16
 = Que recouvre le mot « idéation » chez un déprimé ? ⇒ Pensées de mort par suicide
@@ -12068,6 +12094,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ À quel âge un enfant peut-il coter seul sa douleur sur une réglette ?
 ~ Fracture du poignet au CP : a-t-il l’âge de la réglette ?
 - 3 ans / 8 ans / 12 ans
+~ EVA auto-évaluée : à partir de quel anniversaire s’y fier ?
 
 @ r61-v71-364-10
 = Fracture qui traverse le cartilage de croissance : quelle classification utiliser ? ⇒ Salter et Harris
@@ -12484,6 +12511,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quel médicament a réduit la mortalité après une fracture de hanche ?
 ~ Col fémoral à 81 ans, oublie ses comprimés : quel antiostéoporotique ?
 - Raloxifène / Tériparatide / Calcitonine
+~ Ostéoporose fracturaire, une perfusion annuelle : quelle molécule ?
 
 @ r61-v71-353-23
 = Mots sur les réseaux, isolement à la cantine : quelle violence dépister ? ⇒ Harcèlement

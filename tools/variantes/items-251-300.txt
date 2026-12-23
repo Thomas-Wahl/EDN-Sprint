@@ -351,6 +351,7 @@
 ~ Repas d’un patient obèse : que faut-il évaluer ?
 ~ Enquête alimentaire dans l’obésité : tri du vrai et du faux.
 + Le grignotage est recherché ⇄ Le grignotage est exclu de l’évaluation
+~ Interroger un patient obèse sur ses repas : quelles affirmations sont justes ?
 
 @ r61-obes-w-alim
 = Évaluation alimentaire : outil simple de recueil ? ⇒ Carnet alimentaire
@@ -489,6 +490,7 @@ x Un régime strict est prescrit ⇄ Un régime strict est déconseillé
 ~ Où placer le mètre pour le tour de taille ?
 ~ Tour de taille : quel niveau exact ?
 - Au niveau du nombril assis / À la pointe du sternum
+~ Obésité abdominale : à quelle hauteur passer le ruban ?
 
 @ r61-obes-x-tt2
 = Obésité abdominale : vrai ou faux ? ⇒ Vrai
@@ -1093,6 +1095,7 @@ x Une ponction du lymphœdème est conseillée ⇄ Une ponction du lymphœdème 
 ~ Œdème par excès de sel et d’eau : que sais-tu ?
 ~ Un œdème qui garde la marque du doigt : tri du vrai et du faux.
 + Il est blanc, mou et indolore ⇄ Il est dur, rouge et douloureux
+~ Chevilles gonflées d’un insuffisant cardiaque : quels caractères ? Vrai ou faux ?
 
 @ r61-oedm-p-god2
 = Pli cutané du 2e orteil impossible à pincer : diagnostic ? ⇒ Lymphœdème
@@ -1574,6 +1577,7 @@ x Les œdèmes apparaissent avant toute prise de poids ⇄ Le poids augmente ava
 = Arguments en faveur d’une insuffisance rénale chronique ? ⇒ Dosages antérieurs élevés ; Petits reins ; Anémie normocytaire ; Hypocalcémie
 ~ Créatinine haute : qu’est-ce qui dit que c’est ancien ?
 ~ Rein malade depuis longtemps : quels indices ?
+~ Créatinine à 250 découverte ce matin : quels éléments prouvent l’ancienneté ?
 
 @ r61-crea-r-for1
 = Associer méthode et caractéristique ⇒ Associer
@@ -1833,6 +1837,7 @@ x Une bandelette négative exclut un myélome ⇄ Une bandelette négative n’e
 ~ Protéines dans les urines : jusqu’où est-ce normal ?
 ~ Combien de protéines un adulte sain perd-il par jour ?
 - < 15 mg/24 h / < 2 g/24 h
+~ Recueil urinaire d’un jour entier : sous quelle quantité de protéines rassurer ?
 
 @ r61-snep-quanti
 = Associe chaque examen à ce qu’il apporte. ⇒ RPC sur échantillon : quantité ; électrophorèse : type ; immunofixation : chaîne légère
@@ -2250,6 +2255,7 @@ x Elle distingue hématies et hémoglobine à coup sûr ⇄ Elle ne sépare pas 
 = Image et diagnostic : appariez. ⇒ Appariement
 ~ Hématurie : que signifie chaque image ?
 ~ Relie l’image de l’uroscanner à la tumeur.
+~ Uroscanner pour urines rouges : quelle maladie derrière chaque aspect ?
 
 @ r61-hemu-m-ex1
 = Hématurie macroscopique non glomérulaire : bilan urologique ? ⇒ Uroscanner ; Cystoscopie ; Cytologie urinaire
@@ -2930,6 +2936,7 @@ x Un anticoagulant suffit à expliquer une hématurie ⇄ Sous anticoagulant, on
 ~ Cure amincissante aux plantes puis insuffisance rénale : quelle plante ?
 ~ Quelle plante cause fibrose interstitielle et tumeur urothéliale ?
 - Ginkgo / Valériane / Thé vert
+~ Néphropathie « des herbes chinoises » : quel végétal en est responsable ?
 
 @ r61-v70-262-04
 = MRC et mictions nocturnes d’un psychiatrisé de longue date : quel médicament ? ⇒ Lithium
@@ -4401,6 +4408,7 @@ x Le sel protège des calculs ⇄ Trop de sel favorise les calculs
 = Quels symptômes signent une hyponatrémie sévère ? ⇒ Vomissements ; Convulsions ; Coma
 ~ Natrémie basse : quels signes montrent que le cerveau souffre ?
 ~ Hyponatrémie : quand est-ce une urgence ?
+~ Na+ à 112 mmol/L : quels signes font perfuser du salé hypertonique ?
 
 @ r61-ab-b-chr1
 = IRC avec bicarbonates à 18 mmol/L : traitement ? ⇒ Bicarbonate de sodium oral
@@ -4822,6 +4830,7 @@ x Le sel protège des calculs ⇄ Trop de sel favorise les calculs
 ~ Potassium à {3,0-3,4} sous indapamide, ECG normal : comment corriger ?
 ~ Petite hypokaliémie sans signe : quel traitement ?
 - Résine échangeuse d’ions / Furosémide
+~ K+ à 3,2 mmol/L chez un hypertendu sans symptôme : quelle supplémentation ?
 
 @ r61-el-ov3-hyn1
 = Nourrisson, natrémie {164-178} mmol/L installée en {un jour|quelques heures}, convulsions : lésion cérébrale à craindre ? ⇒ Hémorragie intracérébrale
@@ -4851,6 +4860,7 @@ x Le sel protège des calculs ⇄ Trop de sel favorise les calculs
 = Mécanisme et cause d’acidose respiratoire : appariez. ⇒ Appariement
 ~ Pourquoi garde-t-on du CO₂ ? Relie le mécanisme à la cause.
 ~ Hypoventilation : quel étage pour quelle cause ?
+~ Bronches, paroi, cerveau : quel exemple d’hypercapnie pour chaque étage ?
 
 @ r61-el-p-hk1
 = Hypokaliémie : manifestations ? ⇒ Faiblesse musculaire ; Constipation ; Polyurie ; Troubles du rythme
@@ -4874,6 +4884,7 @@ x Le sel protège des calculs ⇄ Trop de sel favorise les calculs
 ~ Sodium qui chute en quelques heures : pourquoi le cerveau gonfle-t-il ?
 ~ Même natrémie, mais rapide : qu’est-ce qui la rend grave ?
 - Rein déjà malade / Excès de potassium
+~ Marathonienne à 122 mmol/L en quatre heures : pourquoi le danger est-il plus grand ?
 
 @ r61-el-q2-ab1
 = Gaz du sang et trouble : appariez. ⇒ Appariement
@@ -6180,6 +6191,7 @@ x L’ECG est inutile ⇄ L’ECG est fait même sans symptôme
 = Associe chaque piste à l’examen étiologique. ⇒ PTHrP, électrophorèse, 1,25-OH D, scanner
 ~ Hypercalcémie : quel examen pour quelle piste ?
 ~ Relie chaque cause d’hypercalcémie à son examen.
+~ Myélome, granulome, cancer, surdosage vitaminique : par quel examen prouver chaque cause ?
 
 @ r61-hca-furosemide
 = Hypercalcémie sévère : vrai ou faux ? ⇒ Réhydrater d’abord, furosémide seulement si surcharge
@@ -6257,6 +6269,7 @@ x L’albumine n’a pas d’influence ⇄ L’albumine modifie le calcium total
 ~ Hyperparathyroïdie prouvée : pourquoi une échographie du cou ?
 ~ Adénome parathyroïdien : à quoi sert l’imagerie ?
 - Remplacer le dosage de la PTH / Évaluer la perte osseuse
+~ Adénome du cou à opérer : que cherche l’échographie que la biologie ignore ?
 
 @ r61-hca-ov4-bisph1
 = Métastases osseuses, calcémie à {3,3-3,8} mmol/L, réhydratée : traitement ? ⇒ Bisphosphonate intraveineux
@@ -6317,6 +6330,7 @@ x L’albumine n’a pas d’influence ⇄ L’albumine modifie le calcium total
 ~ Calcémie haute de famille, calciurie basse : quel mécanisme ?
 ~ Hypercalcémie familiale bénigne : quelle anomalie ?
 - Mutation du récepteur de la vitamine D / Tumeur de plusieurs glandes
+~ Bilan phosphocalcique anormal de père en fils, sans gravité : quel défaut ?
 
 @ r61-hca-q-norm1
 = Hypoalbuminémie : calcul de la calcémie corrigée ? ⇒ Ca + 0,02 × (40 − albumine)
@@ -6513,6 +6527,7 @@ x Boire peu est conseillé ⇄ Boire beaucoup est conseillé
 ~ Calcium élevé : comment le confirmer ?
 ~ Hypercalcémie : que sais-tu du premier bilan ?
 + Un garrot prolongé fausse la calcémie ⇄ Un garrot prolongé rend la calcémie plus juste
+~ Calcium à 2,80 mmol/L : quelles analyses associer d’abord ? Vrai ou faux ?
 
 @ r61-hca-y-bi2
 = Hypercalcémie à PTH basse, douleurs osseuses : examens orientant vers un myélome ? ⇒ Électrophorèse des protéines ; Immunofixation ; Chaînes légères libres
@@ -6633,6 +6648,7 @@ x La vitamine D est utile ⇄ La vitamine D est arrêtée
 ~ Excès de PTH : que devient le phosphore sanguin ?
 ~ Calcium haut et PTH haute : quelle phosphatémie attendre ?
 - Doublée / Fluctuante / Haute
+~ Adénome parathyroïdien : dans quel sens varie le phosphore du sang ?
 
 @ r61-v70-268-12
 = Hypercalcémie maligne résistante aux bisphosphonates : quel traitement ? ⇒ Dénosumab
@@ -8140,6 +8156,7 @@ x L’endoscopie attend une perte de poids ⇄ L’endoscopie se fait devant tou
 ~ Boule dans la gorge, mais il avale bien : quel mot ?
 ~ Gêne de la gorge qui disparaît en mangeant : comment dit-on ?
 - Aphagie / Hoquet
+~ Gorge serrée au repos, repas normaux : quel terme médical ?
 
 @ r61-dysph-q-def2
 = Dysphagie avec fausses routes et toux à la déglutition : niveau ? ⇒ Oropharyngée
@@ -10417,6 +10434,7 @@ x La biopsie est faite d’emblée ⇄ Les tests non invasifs suffisent souvent
 ~ Ascite et cirrhose : quels apports en protéines ?
 ~ Cirrhotique avec ascite : à quel niveau fixer les apports protéiques ?
 - Limités aux protéines végétales crues / Réduits de moitié
+~ Ventre plein d’eau et muscles fondus : quel régime protéique pour un cirrhotique ?
 
 @ r61-cir-t3-sed1
 = Cirrhotique avec encéphalopathie hépatique : médicaments à éviter ? ⇒ Sédatifs (benzodiazépines)
@@ -13427,6 +13445,7 @@ x Elle se ferme seule comme une hernie ombilicale ⇄ Elle ne se ferme pas seule
 = Associer chaque situation à son niveau de risque colorectal ⇒ Appariement
 ~ À quel risque de cancer colorectal chaque personne appartient-elle ?
 ~ Relie chaque histoire personnelle au risque colorectal.
+~ Côlon : âge, famille ou syndrome génétique, quel niveau de risque en déduire ?
 
 @ r61-kepi-i3-gyn1
 = Associer chaque facteur de risque au cancer gynécologique ⇒ Appariement
@@ -13549,6 +13568,7 @@ x Il touche dix fois plus de femmes que d’hommes ⇄ Il touche un peu plus d�
 = Associe chaque action au type de prévention selon la population ⇒ Toute la population : universelle
 ~ Prévention : universelle, sélective ou indiquée ?
 ~ Relie chaque action de santé à son type de prévention.
+~ Toute la population, un groupe exposé ou un sujet repéré : quelle prévention est-ce ?
 
 @ r61-kepi-prost-fdr
 = Facteurs de risque du cancer de la prostate ? ⇒ Âge ; Origine antillaise ; Antécédents familiaux ; Mutation BRCA2
@@ -13567,6 +13587,7 @@ x Il touche dix fois plus de femmes que d’hommes ⇄ Il touche un peu plus d�
 = Niveau de risque de cancer colorectal et dépistage : appariez. ⇒ Appariement
 ~ Cancer colorectal : quel dépistage selon le risque ?
 ~ Relie chaque niveau de risque à son test.
+~ Test à domicile, une coloscopie ou plusieurs : à quel risque chacun convient-il ?
 
 @ r61-kepi-q2-mod1
 = Facteur de risque et cancer associé : appariez. ⇒ Appariement
@@ -18275,6 +18296,7 @@ x La gastroscopie confirme la perforation ⇄ La gastroscopie est à éviter si 
 ~ Calcul de l’uretère, bases : vrai ou faux ?
 x Tout calcul relève d’une chirurgie ⇄ Un calcul de moins de 6 mm s’élimine souvent seul
 x Un opioïde est le premier antalgique ⇄ Un AINS est le premier antalgique
+~ Patient agité qui se tient le flanc : quelles affirmations sont justes ?
 
 @ r61-ticr-w2-his1
 = Métastase cérébrale révélatrice : vrai ou faux ? ⇒ Vrai/Faux
@@ -18361,6 +18383,7 @@ x Une dent douloureuse est sans effet ⇄ Une dent douloureuse réduit les appor
 ~ Selles liquides et laxatifs : vrai ou faux ?
 + Le lactose peut en être la cause ⇄ Une tumeur sécrétante en est la cause
 + Le magnésium peut en être la cause ⇄ Le fer en est la cause
+~ Diarrhée par appel d’eau : causes et critères, vrai ou faux ?
 
 @ r61-cnst-i3-dd1
 = Constipation chronique : vrai ou faux ? ⇒ Vrai/Faux
@@ -18446,6 +18469,7 @@ x Le scanner convient à la femme enceinte ⇄ L’échographie convient à la f
 ~ Lyse d’une hémopathie sous chimiothérapie : vrai ou faux ?
 + La phosphorémie augmente ⇄ La phosphorémie diminue
 + Une hyperhydratation la prévient ⇄ Un diurétique thiazidique la prévient
+~ Chimiothérapie très efficace, reins menacés : quelles affirmations sont justes ?
 
 @ r61-el-q2-hna1
 = Hyponatrémie : vrai ou faux ? ⇒ Vrai/Faux
@@ -18453,6 +18477,7 @@ x Le scanner convient à la femme enceinte ⇄ L’échographie convient à la f
 ~ Natrémie à 121 : vrai ou faux ?
 x La correction dépasse 15 mmol/L par jour ⇄ La correction reste sous 10 mmol/L par jour
 x Des convulsions sont absentes ⇄ Des convulsions sont possibles
+~ Na+ à 118 mmol/L : chiffre, signes, rapidité, qu’est-ce qui compte ?
 
 @ r61-hern-n2-etr1
 = Hernie étranglée de l’adulte : vrai ou faux ? ⇒ Vrai/Faux
@@ -18468,6 +18493,7 @@ x La crurale s’étrangle rarement ⇄ La crurale s’étrangle souvent
 ~ Mal au ventre d’un pancréatite chronique : vrai ou faux ?
 x La douleur est lancinante au bas-ventre ⇄ La douleur est épigastrique
 x L’alcool la soulage durablement ⇄ L’alcool la déclenche
+~ Buveur plié en deux après le repas : quelles affirmations sont justes ?
 
 @ r61-obes-r2-reb1
 = Courbe d’IMC et rebond d’adiposité : vrai ou faux ? ⇒ Vrai/Faux
@@ -18475,6 +18501,7 @@ x L’alcool la soulage durablement ⇄ L’alcool la déclenche
 ~ Enfant qui grossit trop tôt : vrai ou faux ?
 x L’IMC est stable de la naissance à 10 ans ⇄ L’IMC augmente jusqu’à 1 an
 x Un seuil d’IMC de 25 s’applique à 5 ans ⇄ Des courbes selon l’âge s’appliquent à 5 ans
+~ Carnet de santé et IMC à 4 ans : quelles affirmations sont justes ?
 
 @ r61-el-x2-atr1
 = Acidose tubulaire distale (type 1) : vrai ou faux ? ⇒ Vrai/Faux
@@ -19809,6 +19836,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Vomissements avec signe de Murphy et fièvre : quel diagnostic ?
 ~ Patiente fébrile qui vomit et souffre sous les côtes droites : que penser ?
 - Ulcère gastrique / Appendicite pelvienne / Occlusion du grêle
+~ 38,7 °C, vomissements, inspiration bloquée à la palpation sous-costale : quelle urgence ?
 
 @ r61-splm-q3-htp1
 = Splénomégalie avec signes d’hépatopathie : mécanisme évoqué ? ⇒ Hypertension portale
@@ -19828,18 +19856,21 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Dépister le col : à partir de quand le test HPV ?
 ~ À quel âge remplace-t-on le frottis par le test HPV ?
 - Âge de 35 ans / Âge de 20 ans / Âge de 45 ans
+~ Dépistage du col : à quel anniversaire la recherche virale devient-elle le premier test ?
 
 @ r61-ugd-g3-hp1
 = Éradication de H. pylori sans antibiogramme : schéma de première intention ? ⇒ Quadrithérapie bismuthée 10 jours
 ~ H. pylori sans résistance connue : quel traitement en première ligne ?
 ~ Quel schéma probabiliste contre H. pylori ?
 - Métronidazole seul pendant 10 jours / Bismuth seul pendant 1 mois / Doxycycline et IPP pendant 7 jours
+~ Test respiratoire positif, sensibilité inconnue : quelle ordonnance ?
 
 @ r61-kepi-j-fdr1
 = France : premier facteur de risque évitable de cancer ? ⇒ Tabac
 ~ Quel facteur évitable cause le plus de cancers en France ?
 ~ Prévenir les cancers : sur quel facteur agir en premier ?
 - Alimentation pauvre en fibres / Exposition solaire / Infections
+~ Cancers français attribuables au mode de vie : quelle cause arrive en tête ?
 
 @ r61-crea-y2-pbr1
 = Atteinte parenchymateuse : PBR en urgence si ? ⇒ Glomérulonéphrite rapidement progressive
@@ -20839,11 +20870,13 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Diarrhée osmotique : vrais énoncés ? ⇒ Elle cède au jeûne ; Le sorbitol peut la provoquer ; Le trou osmotique fécal est augmenté
 ~ Diarrhée osmotique : que peut-on en dire ?
 ~ Que sait-on des diarrhées par appel d’eau ?
+~ Appel d’eau dans l’intestin : qu’est-ce qui caractérise ce type de diarrhée ?
 
 @ r61-dch-x2-osm1
 = Causes de diarrhée osmotique ? ⇒ Sels de magnésium ; Sorbitol ; Déficit en lactase
 ~ Quelles substances ou maladies donnent une diarrhée osmotique ?
 ~ Diarrhée qui cède à jeun : quelles causes ?
+~ Laxatif, chewing-gum ou lait : quelles molécules retiennent l’eau dans l’intestin ?
 
 @ r61-hemr-e3-thr1
 = Thrombose hémorroïdaire externe douloureuse : traitement ? ⇒ AINS de courte durée ; Laxatifs ; Excision sous anesthésie locale
@@ -20899,6 +20932,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Vomissements de l’enfant : causes digestives ? ⇒ Sténose du pylore ; Invagination intestinale ; Gastro-entérite
 ~ Enfant qui vomit : quelles maladies du tube digestif ?
 ~ Vomissements pédiatriques : quelles origines digestives ?
+~ Nourrisson ou enfant qui vomit : quelles pathologies abdominales évoquer ?
 
 @ r61-vomi-b3-enf1
 = Vomissements du nourrisson : causes extradigestives graves ? ⇒ Hématome sous-dural ; Insuffisance surrénale ; Méningite
@@ -20916,11 +20950,13 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Médicaments fréquemment responsables de vomissements ? ⇒ Opioïdes ; Digoxine en surdosage ; Agonistes du GLP-1
 ~ Quels médicaments font vomir ?
 ~ Vomissements iatrogènes : quels traitements suspecter ?
+~ Nausées depuis la nouvelle ordonnance : quelles molécules accuser ?
 
 @ r61-vomi-m3-cau1
 = Vomissements : causes extradigestives ? ⇒ Hypercalcémie ; Infarctus inférieur ; Hypertension intracrânienne
 ~ Vomir sans maladie digestive : pourquoi ?
 ~ Quelles causes de vomissements chercher en dehors du ventre ?
+~ Abdomen souple et vomissements : quelles urgences métaboliques, cardiaques, cérébrales ?
 
 @ r61-vomi-p3-met1
 = Enfant qui vomit : causes métaboliques ou endocriniennes à évoquer ? ⇒ Acidocétose diabétique ; Erreur innée du métabolisme ; Insuffisance surrénale aiguë
@@ -20932,6 +20968,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Vomissements : causes hors du tube digestif ? ⇒ Hypertension intracrânienne ; Insuffisance surrénale ; Glaucome aigu ; Colique néphrétique
 ~ Vomissements : quelles causes neurologiques, hormonales, oculaires ou rénales ?
 ~ Vomissements et ventre normal : à quoi penser ?
+~ Œil rouge, céphalée ou hypotension avec vomissements : à quels diagnostics penser ?
 
 @ lot-294-10
 = Quelles mesures précèdent la première cure de chimiothérapie ? ⇒ Décision en RCP ; Échographie cardiaque avant anthracyclines ; Préservation de la fertilité ; Pose d’une chambre implantable
@@ -20999,21 +21036,25 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Syndrome de lyse tumorale : prévention ? ⇒ Hyperhydratation ; Rasburicase si haut risque ; Surveillance biologique rapprochée
 ~ Éviter un syndrome de lyse : que faire avant la chimiothérapie ?
 ~ Lyse tumorale prévisible : quelles mesures ?
+~ Lymphome à grosse masse, première cure demain : comment protéger les reins ?
 
 @ lot-277-15
 = Facteurs de risque des calculs cholestéroliques ? ⇒ Sexe féminin ; Grossesse ; Obésité ; Perte de poids rapide ; Âge
 ~ Qui fait des calculs de cholestérol ?
 ~ Lithiase vésiculaire cholestérolique : quels facteurs ?
+~ Calculs biliaires de cholestérol : quel terrain y expose ?
 
 @ lot-281-05
 = Caractéristiques de la douleur de pancréatite chronique ? ⇒ Irradiation dorsale transfixiante ; Déclenchée par les repas ; Soulagée par l’antéflexion
 ~ Pancréatite chronique : comment est la douleur ?
 ~ Douleur pancréatique chronique : quels caractères ?
+~ Pancréas abîmé par l’alcool : quels traits de la douleur sont typiques ?
 
 @ r61-dch-d3-bio1
 = Diarrhée chronique : biologie systématique de première intention ? ⇒ TSH ; Anti-transglutaminase IgA ; Albuminémie
 ~ Quelles analyses faire d’emblée dans une diarrhée chronique ?
 ~ Diarrhée qui dure : que doser à chaque fois ?
+~ Selles molles depuis deux mois : que cocher sur la prise de sang initiale ?
 
 @ r61-dch-i3-bil1
 = Diarrhée depuis 2 mois : dosages et tests de selles à prescrire ? ⇒ Ferritine et vitamine B12 ; Anticorps anti-transglutaminase ; Calprotectine fécale
@@ -22267,6 +22308,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Associer chaque contexte de vomissements à sa cause ⇒ Appariement
 ~ Pourquoi vomit-il ? Une cause pour chaque contexte.
 ~ Relie chaque histoire de vomissements à son origine.
+~ Haleine, vision, maux de tête, douches : que révèle chaque détail d’un vomisseur ?
 
 @ r61-el-e3-hna1
 = Mécanisme d’hypernatrémie et exemple : appariez. ⇒ Appariement
@@ -22278,11 +22320,13 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Associer chaque mécanisme de diarrhée chronique à son exemple. ⇒ Appariement
 ~ Diarrhée chronique : quelle cause pour chaque mécanisme ?
 ~ Relie chaque mécanisme de diarrhée à une cause.
+~ Lactulose, tumeur, atrophie villositaire : quel type de diarrhée pour chacun ?
 
 @ r61-kepi-n2-prof1
 = Exposition professionnelle et cancer : appariez. ⇒ Appariement
 ~ Cancers du travail : quelle tumeur pour quelle exposition ?
 ~ Relie chaque produit professionnel à son cancer.
+~ Calorifugeur, menuisier, teinturier, chimiste : quelle tumeur professionnelle pour chacun ?
 
 @ r61-dysph-w2-pha1
 = Associer chaque dysphagie haute à sa cause évoquée. ⇒ Appariement
@@ -23004,6 +23048,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Argument pour une lombalgie commune ou secondaire ? ⇒ Douleur nocturne et fièvre : secondaire
 ~ Mal de dos : lombalgie commune ou secondaire ?
 ~ L’élément plaide-t-il pour une lombalgie commune ou secondaire ?
+~ Repos, fièvre, âge, effort : dans quel camp ranger chaque douleur de dos ?
 
 @ r61-apsp-benefices
 = Bénéfice ou risque de la pratique sportive ? ⇒ Mort subite à l’effort : risque
@@ -23038,6 +23083,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Complication maternelle ou fœtale et néonatale ? ⇒ Macrosomie : fœtale
 ~ Diabète gestationnel : risque pour la mère ou pour l’enfant ?
 ~ Trie ces complications : maternelles, ou fœtales et néonatales.
+~ Mère, fœtus ou nouveau-né : qui subit chaque effet du diabète gestationnel ?
 
 @ lot-295-09
 = Médecine complémentaire ou alternative ? ⇒ Complémentaire : associée aux traitements ; alternative : les remplace
@@ -23055,6 +23101,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Classez chaque situation : indication ou contre-indication à la biopsie rénale ? ⇒ Rein unique → contre-indication
 ~ Biopsie rénale : faut-il la faire ou s’en abstenir ?
 ~ Trie ces situations : biopsie rénale indiquée ou contre-indiquée.
+~ Ponction du rein : quelles situations la justifient ou l’interdisent ?
 
 @ lot-294-07
 = Classez chaque toxicité : aiguë ou tardive ? ⇒ Radiodermite érythémateuse → aiguë
@@ -26139,6 +26186,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ À quel endroit de la jambe cherche-t-on le godet ?
 ~ Femme debout toute la journée, chevilles gonflées : où poser le pouce ?
 - Mollet / Face dorsale du poignet / Rotule
+~ Pouce appuyé dix secondes pour un œdème : contre quel relief osseux ?
 
 @ r61-v71-257-02
 = Combien de temps presser la peau avant de conclure à l’absence de godet ? ⇒ 10 secondes
@@ -26158,6 +26206,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel trouble du sel explique les œdèmes du cardiaque ?
 ~ Homme cirrhotique, chevilles gonflées, 5 kg de plus en dix jours : quel mécanisme ?
 - Allergie / Myxœdème / Lipœdème
+~ Chevilles molles des deux côtés et poids qui grimpe : quel mécanisme rénal ?
 
 @ r61-v71-264-08
 = Quel symptôme des mains et des pieds ouvre la maladie de Fabry chez l’enfant ? ⇒ Acroparesthésies
@@ -26472,6 +26521,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel déséquilibre résulte d’un CO2 qui s’accumule ?
 ~ Overdose d’héroïne, 6 cycles par minute, pH à 7,18 : quel trouble ?
 - Acidose lactique / Alcalose mixte / Acidose tubulaire
+~ PaCO2 à 65 mmHg et pH bas : comment nommer ce déséquilibre ?
 
 @ r61-v71-267-22
 = Que retient le rein pour compenser une hypercapnie chronique ? ⇒ Bicarbonates
@@ -27051,6 +27101,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ De quelle protéine le plasma s’appauvrit-il quand le glomérule laisse passer ?
 ~ Enfant aux paupières gonflées, urines mousseuses : quelle protéine perd-il surtout ?
 - Ferritine / Insuline / Troponine
+~ Pression oncotique effondrée par fuite glomérulaire : quelle protéine manque ?
 
 @ r61-v71-265-09
 = Quelle substance forme les calculs radiotransparents ? ⇒ Acide urique
@@ -27075,6 +27126,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Dépistage organisé du cancer du sein : quel rythme de mammographie ?
 ~ Femme de 57 ans sans antécédent, dernière mammographie normale : à quel rythme revenir ?
 - Tous les 5 ans / Tous les 10 ans / Une fois dans la vie
+~ Seins sans anomalie ni antécédent après 50 ans : quel intervalle entre deux clichés ?
 
 @ r61-v71-265-12
 = Quelle maladie métabolique acidifie les urines par insulinorésistance ? ⇒ Diabète de type 2
@@ -27571,6 +27623,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Hypercalcémie d’un hospitalisé, parathyroïdes freinées : quelle cause en premier ?
 ~ Confus, amaigri, calcium à 3,4, PTH à 3 pg/mL : quelle cause ?
 - Lithium / Thiazidiques / Hyperplasie parathyroïdienne
+~ Calcémie à 3,2 mmol/L, PTH freinée, malade hospitalisé : quelle origine domine ?
 
 @ r61-v71-298-18
 = HPV : à quel âge le vaccin est-il proposé aux filles et aux garçons ? ⇒ 11 à 14 ans
@@ -27765,12 +27818,14 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel mécanisme commun relie cirrhose et syndrome de Budd-Chiari ?
 ~ Sérum à 32 g/L d’albumine, ascite à 12 g/L : quel mécanisme ?
 - Fuite lymphatique / Perte urinaire de protéines / Infection à pyogènes
+~ Gradient d’albumine sérum-ascite à 20 g/L : quel phénomène vasculaire ?
 
 @ r61-v71-280-20
 = Œdèmes blancs, ascite pauvre en protides, foie normal : quelle cause ? ⇒ Syndrome néphrotique
 ~ Quelle cause rénale donne une ascite pauvre en protides ?
 ~ Enfant bouffi, ventre tendu, bandelette à quatre croix de protéines : quelle cause ?
 - Carcinose péritonéale / Pancréatite chronique / Hépatite alcoolique
+~ Transsudat péritonéal et urines mousseuses : quelle origine ?
 
 @ r61-v71-280-21
 = Carcinose péritonéale et CA 125 élevé : quel organe en cause ? ⇒ Ovaire
@@ -27833,6 +27888,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quelle cause donne foie congestif, reflux hépatojugulaire et ascite ?
 ~ Jambes gonflées, foie sensible, pression sur le foie qui gonfle le cou : quelle cause ?
 - Thrombose portale / Tuberculose péritonéale / Lymphome digestif
+~ Jugulaires saillantes, gros foie douloureux, ascite à 35 g/L de protides : quelle origine ?
 
 @ r61-v71-280-27
 = Rupture du canal de Wirsung dans le péritoine : quel nom ? ⇒ Fistule pancréatique
@@ -28088,6 +28144,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Comment éliminer une infection du liquide péritonéal à l’admission ?
 ~ Foie cirrhotique, ventre tendu, confusion : quel geste à l’entrée ?
 - Laparotomie / Drainage permanent / Lavage péritonéal
+~ Cirrhotique confus au ventre distendu : par quel prélèvement commencer ?
 
 @ r61-v71-257-23
 = Paupières et chevilles gonflées : quel test au bout du couloir ? ⇒ Bandelette urinaire
@@ -28235,6 +28292,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel type de diarrhée s’arrête au jeûne ?
 ~ Deux paquets de bonbons « sans sucre » par jour, selles liquides : quel mécanisme ?
 - Tumorale / Infectieuse invasive / Par hypermotricité
+~ Sucre non absorbé qui attire l’eau dans la lumière : quel type de diarrhée ?
 
 @ r61-v71-286-10
 = Selles liquides au cinquième jour d’un séjour : pourquoi ne pas chercher Salmonella ? ⇒ Inutile sauf exception
@@ -28323,6 +28381,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Sur cinq malades du poumon, combien sont en vie cinq ans plus tard ?
 ~ Carcinome bronchique annoncé : quelle fréquence de survie à cinq ans, tous stades réunis ?
 - Environ 5 % / Environ 35 % / Environ 65 %
+~ Cancer bronchique : quelle proportion de survivants au bout de cinq ans ?
 
 @ r61-v71-296-06
 = Noramidopyrine rapportée d’Espagne, puis angine nécrosante : quel est l’autre nom ? ⇒ Métamizole
@@ -28728,12 +28787,14 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quelle vitamine éviter de perdre après des semaines d’intolérance alimentaire ?
 ~ Opérée de l’obésité, elle vomit tout, marche instable : quelle vitamine donner ?
 - Vitamine A / Vitamine E / Vitamine B9
+~ Vomissements répétés après chirurgie bariatrique, yeux qui oscillent : que perfuser ?
 
 @ r61-v71-253-08
 = Résection verticale des deux tiers de l’estomac : quelle intervention de l’obésité ? ⇒ Sleeve
 ~ Quelle intervention de l’obésité enlève la grande courbure gastrique ?
 ~ IMC à 42, aucun reflux, pas de montage intestinal souhaité : quelle technique ?
 - Ballon intragastrique / Fundoplicature / Gastrectomie totale
+~ Estomac transformé en tube, sans dérivation intestinale : quelle opération ?
 
 @ r61-v71-253-09
 = Vingt minutes après une pâtisserie, sueurs et diarrhée chez une opérée : quel syndrome ? ⇒ Dumping syndrome
@@ -29022,12 +29083,14 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quelle cellule sanguine réapparaît d’abord sur la formule après chimiothérapie ?
 ~ J13 de chimiothérapie, formule : 0,3 G/L d’un seul type de leucocyte. Lequel ?
 - Basophile / Lymphoblaste / Éosinophile
+~ Fin de cure, premiers globules blancs revenus : de quelle lignée sont-ils ?
 
 @ r61-v71-296-16
 = Myélogramme d’une agranulocytose qui repart : quel aspect ? ⇒ Blocage au promyélocyte
 ~ Quel aspect médullaire simule une leucémie aiguë 3 ?
 ~ Trois jours après l’arrêt du médicament, moelle riche sans granuleux mûrs : quel aspect ?
 - Hyperplasie érythroïde / Désert médullaire / Mégaloblastose
+~ Agranulocytose médicamenteuse en voie de guérison : que montre la moelle ?
 
 @ r61-v71-296-17
 = Vers quoi mène une pancytopénie centrale ? ⇒ Hémopathie ou aplasie
@@ -29047,6 +29110,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel diagnostic autorise à se passer de radiographie ?
 ~ Déménageur de 34 ans, dos bloqué depuis trois jours, examen normal : quel diagnostic ?
 - Hernie paralysante / Anévrisme fissuré / Colique néphrétique
+~ Lumbago après un effort, aucun drapeau rouge : quelle étiquette poser ?
 
 @ r61-v71-270-08
 = Brûlure en ceinture d’un seul côté, peau normale : que guetter ? ⇒ Zona débutant

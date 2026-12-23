@@ -568,16 +568,19 @@ x L’amblyopie se traite mieux à l’adolescence ⇄ L’amblyopie se traite m
 = Le poids fléchit avant la taille : causes à évoquer ? ⇒ Maladie cœliaque ; Mucoviscidose ; Apports insuffisants
 ~ Courbe de poids qui s’infléchit en premier : quelles causes ?
 ~ L’enfant grossit mal puis grandit mal : que chercher ?
+~ Cassure pondérale isolée au début : que peut-on suspecter ?
 
 @ r61-rcsp-c-sta1
 = Petite taille : examens biologiques initiaux ? ⇒ IgA anti-transglutaminase ; TSH et T4 libre ; IGF-1 ; Caryotype chez la fille
 ~ Enfant trop petit : quel premier bilan sanguin ?
 ~ Petite taille inexpliquée : que doser ?
+~ Ralentissement de la croissance en taille : quelles analyses de sang prescrire ?
 
 @ r61-rcsp-c-sta4
 = Retard statural à poids conservé : causes endocriniennes ? ⇒ Déficit en GH ; Hypothyroïdie ; Hypercorticisme
 ~ Enfant petit mais rond : quelles hormones accuser ?
 ~ Taille qui casse, poids conservé : quelles endocrinopathies ?
+~ Poids normal, taille qui ralentit : quelles hormones explorer ?
 
 @ r61-rcsp-cible
 = Taille cible d’une fille : père 180 cm, mère 166 cm ? ⇒ 166,5 cm
@@ -1149,22 +1152,26 @@ x On attend 48 heures avant d’agir ⇄ C’est une urgence chirurgicale
 ~ Bébé déjà gaucher ou droitier à 9 mois : que craindre ?
 ~ Avant 1 an, une main toujours préférée : que faut-il en penser ?
 - Bilinguisme / Hyperlaxité
+~ Hochet toujours pris de la main droite à 8 mois : que suspecter à gauche ?
 
 @ r61-dpm-c-pm2
 = Nourrisson : signes d’alerte du développement psychomoteur ? ⇒ Absence de contact visuel ; Anomalie du périmètre crânien ; Préférence manuelle avant 1 an
 ~ Bébé : quels signes font craindre un trouble du développement ?
 ~ Développement d’un nourrisson : qu’est-ce qui doit alerter ?
+~ Bébé vu à 9 mois : quels constats font adresser à un neuropédiatre ?
 
 @ r61-dpm-c-som1
 = Trouble alimentaire, du sommeil ou sphinctérien : signes d’alerte ? ⇒ Cassure staturo-pondérale ; Trouble du neurodéveloppement ; Dysfonctionnement parent-enfant
 ~ Repas, sommeil, propreté : quels signes imposent un bilan ?
 ~ Trouble du sommeil ou de l’alimentation d’un petit : quand s’inquiéter ?
+~ Coliques et nuits agitées du tout-petit : quand chercher plus qu’un simple caprice ?
 
 @ r61-dpm-c-som2
 = Énurésie réapparue après 6 mois de propreté : à rechercher d’abord ? ⇒ Cause organique
 ~ Propre depuis 6 mois, il refait pipi au lit : que chercher d’abord ?
 ~ Énurésie secondaire : quelle cause écarter en premier ?
 - Mauvaise volonté / Trouble du langage
+~ Retour des pipis au lit chez un écolier : que faut-il éliminer avant le psychologique ?
 
 @ r61-dpm-c3-alert1
 = Enfant de 4 ans : signes d’alerte moteurs ? ⇒ Incapacité à monter les escaliers ; Maladresse importante ; Ne copie pas une croix
@@ -2924,6 +2931,7 @@ x Une fracture avant l’âge de la marche est banale ⇄ Une fracture avant l�
 = Associe chaque aide à son public ⇒ RSA : ressources minimales
 ~ AAH, RSA, ASPA : à qui va chaque aide ?
 ~ Relie chaque aide sociale à la personne concernée.
+~ Handicap, chômage sans droits, grand âge : quelle prestation pour chacun ?
 
 @ r61-prc-b3-deo1
 = Refus de soins discriminatoire par un médecin : recours du patient ? ⇒ Plainte auprès de l’Ordre
@@ -2994,6 +3002,7 @@ x Une fracture avant l’âge de la marche est banale ⇄ Une fracture avant l�
 ~ Pauvreté en France : que disent les chiffres ?
 ~ Vivre sous le seuil de pauvreté : vrai ou faux ?
 + Les enfants sont plus touchés que la moyenne ⇄ Les enfants sont moins touchés que la moyenne
+~ Vivre avec moins de 60 % du revenu médian : fréquence et conséquences, vrai ou faux ?
 
 @ r61-prc-f-cum1
 = Écart d’espérance de vie entre hommes les plus aisés et les plus modestes en France ? ⇒ Environ 13 ans
@@ -3092,11 +3101,13 @@ x Son nom peut être donné à un centre d’hébergement ⇄ Son nom ne se donn
 = Aide financière et bénéficiaires : appariez. ⇒ Appariement
 ~ Qui touche quoi ? Relie aide et bénéficiaire.
 ~ Aides financières : quelle condition pour chacune ?
+~ Prestation demandée au guichet : quel critère faut-il remplir ?
 
 @ r61-prc-o-sit1
 = Situations exposant à la précarité ? ⇒ Personne âgée isolée ; Jeune sans soutien familial ; Séparation conjugale ; Sortie d’institution
 ~ Qui risque de basculer dans la précarité ?
 ~ Quels événements de vie fragilisent socialement ?
+~ Rupture, solitude, perte d’emploi : quelles situations fragilisent ?
 
 @ r61-prc-o-sit2
 = Précarité selon Wresinski : vrai ou faux ? ⇒ Évaluer
@@ -3239,6 +3250,7 @@ x Il demande le montant du salaire ⇄ Il explore aussi les loisirs et les liens
 = Domaines de pathologies fréquents en situation de précarité ? ⇒ Santé mentale ; Addictions ; Infections ; Dénutrition
 ~ De quoi souffrent le plus souvent les personnes précaires ?
 ~ Précarité : quels problèmes de santé sont surreprésentés ?
+~ Consultation d’une PASS : quels types de maladies y voit-on surtout ?
 
 @ r61-prc-r-ren1
 = Précarité : causes de renoncement aux soins ? ⇒ Restes à charge ; Barrière de la langue ; Complexité administrative ; Méconnaissance des droits
@@ -3514,6 +3526,7 @@ x Un salarié ne peut pas être précaire ⇄ Un salarié peut être précaire
 ~ Vie à la rue : quelle pathologie mentale sévère y est très fréquente ?
 ~ Santé mentale des personnes sans domicile : quel trouble domine parmi les plus graves ?
 - Trouble de la personnalité histrionique / Tics / Démence d’Alzheimer
+~ Équipe mobile auprès des sans-abri : quels troubles mentaux sévères rencontre-t-elle souvent ?
 
 @ r61-v70-059-04
 = Étranger irrégulier sans AME, urgence vitale : qui finance l’hôpital ? ⇒ Fonds des soins urgents
@@ -3526,6 +3539,7 @@ x Un salarié ne peut pas être précaire ⇄ Un salarié peut être précaire
 ~ Prurit nocturne collectif en foyer : quelle dermatose ?
 ~ Quelle parasitose cutanée est fréquente en hébergement collectif ?
 - Urticaire / Lichen plan / Impétigo
+~ Plusieurs résidents d’un foyer se grattent la nuit : quel parasite chercher ?
 
 @ r61-v70-059-06
 = Personne qui ne demande pas une aide à laquelle elle a droit : quel nom ? ⇒ Non-recours
@@ -4211,6 +4225,7 @@ x On arrête dès que les voix cessent ⇄ Le traitement se poursuit au moins un
 = Schizophrénie : durée minimale ? ⇒ Appariement
 ~ Schizophrénie : quelle durée de symptômes selon chaque classification ?
 ~ Relie chaque classification à la durée exigée pour une schizophrénie.
+~ DSM-5 ou CIM-10 : pendant combien de temps les symptômes doivent-ils durer ?
 
 @ r61-scz-v-aigu-vf
 = Phase aiguë d’une schizophrénie : vrai ou faux ? ⇒ Antipsychotique de 2e génération en monothérapie
@@ -4345,18 +4360,21 @@ x Les hallucinations en font partie ⇄ Les hallucinations relèvent du syndrome
 ~ Plaque de voiture vue comme un message : quel mécanisme ?
 ~ Quel mécanisme part d’une perception exacte mal comprise ?
 - Onirique / Confabulant / Dissociatif
+~ Donner un sens délirant à un fait réel : quel mécanisme ?
 
 @ r61-v70-063-02
 = Combien de personnes ont une schizophrénie au cours de la vie ? ⇒ 1 %
 ~ Schizophrénie : quelle prévalence vie entière ?
 ~ Quelle fréquence a la schizophrénie dans la population ?
 - 0,1 % / 10 % / 15 %
+~ Schizophrénie : combien de personnes sur cent au cours d’une vie ?
 
 @ r61-v70-063-03
 = Schizophrénie : combien de temps doivent durer les troubles selon le DSM-5 ? ⇒ 6 mois
 ~ Délire depuis 3 mois : quelle durée manque encore pour le DSM-5 ?
 ~ Quel recul exige la classification américaine ?
 - 1 semaine / 3 ans / 5 ans
+~ Trouble schizophréniforme qui se prolonge : à partir de quand change-t-il de nom ?
 
 @ r61-v70-063-04
 = Entre quels âges débutent la plupart des schizophrénies ? ⇒ 15 à 35 ans
@@ -4702,6 +4720,7 @@ x Le retentissement est majeur ⇄ Le retentissement reste limité
 ~ Patient bipolaire : quelle situation peut déclencher une manie ?
 ~ Qu’est-ce qui peut faire basculer un patient bipolaire en manie ?
 - Sieste quotidienne / Arrêt du sucre
+~ Voyage avec décalage horaire chez un bipolaire : quel déclencheur de manie craindre ?
 
 @ r61-bip-principes
 = Principes généraux de la prise en charge d’un trouble bipolaire ? ⇒ Hospitalisation d’un épisode maniaque ; Arrêt de l’antidépresseur en cas de manie ; Psychoéducation ; Suivi somatique
@@ -4936,6 +4955,7 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 ~ Humeur pire au lever, insomnie terminale, perte de poids : quelle forme de dépression ?
 ~ Quelle dépression donne un réveil matinal précoce et une culpabilité délirante ?
 - Masquée / Légère / Post-traumatique
+~ Ralentissement majeur, culpabilité, réveil à l’aube : quel sous-type de dépression ?
 
 @ r61-v70-064-08
 = Dépressif immobile, mutique, cireux : quelle forme rechercher ? ⇒ Catatonie
@@ -4992,12 +5012,14 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 ~ Quel thème délirant accompagne le plus souvent la manie ?
 ~ Patient exalté persuadé d’être élu de Dieu : quel thème délirant ?
 - Culpabilité / Hypocondrie / Incurabilité
+~ Patient euphorique et délirant : quelle est la tonalité habituelle de ses idées ?
 
 @ r61-v70-064-17
 = Dépression mélancolique : quel est le pire moment de la journée ? ⇒ Le matin
 ~ À quelle heure l’humeur du mélancolique est-elle la plus basse ?
 ~ Quand la douleur morale est-elle maximale dans la mélancolie ?
 - Après le repas de midi / Vers 20 heures / À l’heure du coucher
+~ Souffrance du mélancolique : à quel moment de la journée culmine-t-elle ?
 
 @ r61-v70-064-18
 = Dépressions à répétition : dès combien d’épisodes évoquer une bipolarité ? ⇒ 3
@@ -5499,6 +5521,7 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 = Dépression du sujet âgé : particularités ? ⇒ Plaintes douloureuses ; Irritabilité ; Dénutrition ; Suicide abouti fréquent chez l’homme
 ~ Dépression à {75-85} ans : qu’a-t-elle de trompeur ?
 ~ Quels signes prend la dépression chez une personne âgée ?
+~ Aîné qui mange peu et s’agace de tout : comment la dépression se présente-t-elle ?
 
 @ r61-p66-i-age2
 = Trouble anxieux débutant après 65 ans : rechercher ? ⇒ Dépression ; Trouble neurocognitif débutant ; Cause cardiaque ou respiratoire ; Cause endocrinienne
@@ -5914,6 +5937,7 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 = Range ces éléments : TOC ou personnalité obsessionnelle-compulsive ? ⇒ Égodystonie et lutte anxieuse dans le TOC
 ~ TOC ou caractère obsessionnel : où ranger chaque élément ?
 ~ Distinguer le TOC de la personnalité obsessionnelle.
+~ Rituels ou perfectionnisme : de quel trouble relève ce trait ?
 
 @ r61-p66-toc-isrs
 = ISRS dans le TOC de l’adulte : vrai ou faux ? ⇒ Doses plus élevées et délai plus long que dans la dépression
@@ -8385,6 +8409,7 @@ x Une benzodiazépine se poursuit au long cours ⇄ Une benzodiazépine est à �
 ~ Anxiolytiques de type benzodiazépine : que sais-tu ?
 ~ Prescrire une benzodiazépine : vrai ou faux ?
 + Le risque de chute est accru chez l’âgé ⇄ La vigilance est améliorée chez l’âgé
+~ Alprazolam, oxazépam et autres : quelles règles d’usage ? Vrai ou faux ?
 
 @ r61-psyt-w-ad-ci
 = Antidépresseur tricyclique : contre-indication absolue ? ⇒ Glaucome à angle fermé
@@ -10945,6 +10970,7 @@ x Elle rend l’œil rouge et douloureux ⇄ Elle laisse l’œil blanc et indol
 ~ À partir de quel âge une maculopathie peut-elle être une DMLA ?
 ~ DMLA : quelle est la limite d’âge inférieure de la définition ?
 - 20 ans / 65 ans
+~ Drusen chez un patient de 45 ans : quel âge manque pour parler de DMLA ?
 
 @ r61-vis-k3-cat1
 = Associer chaque élément de la cataracte à sa description ⇒ Appariement
@@ -11623,11 +11649,13 @@ x La presbytie rend aveugle ⇄ La presbytie se corrige par des verres
 = Uvéite antérieure aiguë : signes ? ⇒ Cercle périkératique ; Pupille irrégulière ; Baisse d’acuité modérée
 ~ Iritis : quels signes ?
 ~ Uvéite antérieure : que montre l’œil ?
+~ Œil rouge, douloureux, avec Tyndall : quels autres signes d’iritis ?
 
 @ r61-oeil-c-uve3
 = Uvéite antérieure aiguë : traitement local ? ⇒ Corticoïdes locaux ; Mydriatiques
 ~ Iritis : quelles gouttes ?
 ~ Quels collyres pour une uvéite antérieure ?
+~ Iritis aiguë : quelles deux familles de gouttes associer ?
 
 @ r61-oeil-c3-lent1
 = Porteur de lentilles, œil rouge douloureux, photophobie : diagnostic à évoquer ? ⇒ Kératite infectieuse
@@ -13201,6 +13229,7 @@ x La vision reste normale ⇄ La vision chute
 ~ Sang dans la gorge malgré une mèche antérieure : quelle étape ?
 ~ Quelle étape suit l’échec d’un méchage antérieur ?
 - Lavage au sérum / Surveillance à domicile / Paracétamol
+~ Épistaxis qui persiste derrière la mèche : que mettre en place ?
 
 @ r61-v70-087-02
 = Bilan d’une épistaxis : quelle constante mesurer en premier ? ⇒ Pression artérielle
@@ -13306,6 +13335,7 @@ x La vision reste normale ⇄ La vision chute
 = Associez chaque surdité de perception à sa cause typique. ⇒ Presbyacousie → vieillissement cochléaire
 ~ Quelle cause pour quelle surdité de perception ?
 ~ Relie chaque surdité de l’oreille interne à son origine.
+~ Audition perdue avec Rinne positif : quelle origine selon le tableau ?
 
 @ r61-surd-o-sp1
 = Surdité de perception endocochléaire : caractéristiques ? ⇒ Weber latéralisé côté sain ; Intelligibilité très altérée ; Gêne aux sons forts
@@ -14425,6 +14455,7 @@ x Un Babinski oriente vers le nerf périphérique ⇄ Un Babinski oriente vers l
 ~ Hémiplégie brutale : quel test au doigt faire avant tout ?
 ~ Quelle cause métabolique vérifier tout de suite devant un déficit brutal ?
 - Température tympanique / Saturation au repos
+~ Déficit neurologique soudain : quel contrôle en dix secondes avant l’imagerie ?
 
 @ r61-defn-q2-avc1
 = Déficit neurologique brutal : vrai ou faux ? ⇒ Vrai/Faux
@@ -14647,12 +14678,14 @@ x On attend que le déficit régresse ⇄ On appelle le 15 aussitôt
 ~ AVC découvert au réveil : quel horaire demander à la famille ?
 ~ Quel repère horaire décide de la reperfusion ?
 - Dernière prise de tension / Dernier traitement pris / Heure du réveil
+~ Hémiplégie constatée au lever : quelle information horaire obtenir des proches ?
 
 @ r61-v70-091-09
 = Déficit moteur ascendant avec gêne à avaler : quel danger ? ⇒ Détresse respiratoire
 ~ Faiblesse montante, voix nasonnée : quelle complication surveiller ?
 ~ Quelle complication menace un syndrome de Guillain-Barré avec atteinte bulbaire ?
 - Fracture / Pancréatite / Hypothermie
+~ Polyradiculonévrite avec fausses routes : quelle défaillance anticiper ?
 
 @ r61-v70-091-10
 = Déficit bref avec marche migraineuse : comment s’étend une aura ? ⇒ Progressivement, en minutes
@@ -15098,18 +15131,21 @@ x L’ENMG se demande avant l’examen ⇄ L’ENMG suit l’examen clinique
 = Syndrome médullaire et déficit : appariez. ⇒ Appariement
 ~ Moelle : quel déficit pour quel syndrome ?
 ~ Relie chaque lésion de la moelle à ce qui manque.
+~ Lésion partielle de la moelle : que perd-on, que garde-t-on ?
 
 @ r61-cm-c-top2
 = Hémisection médullaire : vrai ou faux ? ⇒ Vrai/Faux
 ~ Syndrome de Brown-Séquard : que sais-tu ?
 ~ Moitié de moelle lésée : vrai ou faux ?
 + Un traumatisme pénétrant peut en être la cause ⇄ Une carence en B12 en est la cause habituelle
+~ Plaie de moelle d’un seul côté : que perd chaque hémicorps ? Vrai ou faux ?
 
 @ r61-cm-c-top3
 = Anesthésie thermoalgique suspendue en pèlerine, tact conservé : diagnostic ? ⇒ Syringomyélie
 ~ Mains insensibles au chaud mais pas au toucher : quelle maladie de la moelle ?
 ~ Brûlures indolores aux épaules et aux mains : quel diagnostic ?
 - Hernie L5-S1 / Maladie de Biermer
+~ Cavité au centre de la moelle cervicale : quelle maladie ?
 
 @ r61-cm-c3-intra1
 = Siège de la compression médullaire et cause : appariez. ⇒ Appariement
@@ -17815,6 +17851,7 @@ x Le LCS est purulent ⇄ Le LCS est clair
 = Polyradiculonévrite aiguë : signes imposant la réanimation ? ⇒ Toux inefficace ; Troubles de déglutition ; Capacité vitale effondrée ; Dysautonomie
 ~ Guillain-Barré : quand appeler le réanimateur ?
 ~ Polyradiculonévrite aiguë : quels signes sont menaçants ?
+~ Fourmillements puis faiblesse ascendante : quels constats font appeler le réanimateur ?
 
 @ r61-pra-pl
 = Quel résultat de ponction lombaire est typique d’un syndrome de Guillain-Barré ? ⇒ Protéinorachie élevée avec cellularité normale
@@ -17919,6 +17956,7 @@ x Le LCS est purulent ⇄ Le LCS est clair
 ~ Guillain-Barré : à partir de quelle perte de capacité vitale transférer ?
 ~ Capacité vitale qui baisse : quel seuil alarme ?
 - Chute de 10 % / Chute de 15 %
+~ Spirométrie répétée au lit d’un Guillain-Barré : quelle perte fait transférer ?
 
 @ r61-v70-097-01
 = Protéinorachie élevée et > 50 cellules dans un tableau de Guillain-Barré : que chercher ? ⇒ VIH ou Lyme
@@ -18216,6 +18254,7 @@ x Le repos dans le noir soulage ⇄ Le patient ne tient pas en place
 ~ Trop d’antalgiques contre les maux de tête : depuis combien de temps ?
 ~ Mal de tête par excès d’antalgiques : quel recul exiger ?
 - Plus de 3 semaines / Plus de 6 mois
+~ Antalgiques pris presque chaque jour : quelle ancienneté pour incriminer l’abus ?
 
 @ r61-mig-e-abus2
 = Céphalée par abus médicamenteux : sevrage plutôt hospitalier si ? ⇒ Abus d’opioïdes
@@ -18572,6 +18611,7 @@ x L’aura est sans lien avec l’AVC ⇄ L’aura augmente le risque d’AVC
 ~ Comment évaluer l’efficacité d’un traitement de fond de la migraine ?
 ~ Migraineux : quel document tenir entre deux consultations ?
 - Tensiomètre / Dynamomètre / Échelle de Parinaud
+~ Compter les jours de crise et de comprimés : sur quel support ?
 
 @ r61-v70-099-06
 = Douleur en décharge à la joue déclenchée par le rasage : quel diagnostic ? ⇒ Névralgie du trijumeau
@@ -18610,6 +18650,7 @@ x L’aura est sans lien avec l’AVC ⇄ L’aura augmente le risque d’AVC
 ~ Quel facteur explique des migraines surtout le samedi matin ?
 ~ Quel changement de rythme déclenche la migraine de fin de semaine ?
 - Manque de sucre / Froid sec / Lecture prolongée
+~ Migraines du dimanche, jamais en semaine : quelle habitude du matin revoir ?
 
 @ r61-v70-099-12
 = Quel outil permet de repérer l’abus d’antalgiques chez un migraineux ? ⇒ Agenda des crises
@@ -19975,6 +20016,7 @@ x Le trouble épargne les hommes ⇄ Le trouble touche aussi les hommes
 ~ La presbytie et la vision de près : vrai ou faux ?
 x Elle se stabilise à 45 ans ⇄ Elle progresse jusque vers 60-65 ans
 x La vision de loin est floue ⇄ La vision de loin est conservée
+~ Lire en tendant les bras : âge, mécanisme, verres, vrai ou faux ?
 
 @ r61-tsom-x2-jeu1
 = Plaintes somatiques de l’enfant : vrai ou faux ? ⇒ Vrai/Faux
@@ -20650,6 +20692,7 @@ x Une dépression légère l’impose ⇄ Une dépression légère relève d’a
 ~ Traumatisme crânien infligé : vrai ou faux ?
 x La fontanelle est creuse ⇄ La fontanelle peut être bombante
 x Le fond d’œil est superflu ⇄ Le fond d’œil cherche des hémorragies
+~ Bébé inconscient au récit flou : que sait-on des secousses ? Vrai ou faux ?
 
 @ r61-dpm-x2-tdi1
 = Trouble du développement intellectuel : vrai ou faux ? ⇒ Vrai/Faux
@@ -20664,6 +20707,7 @@ x Le QI seul définit la sévérité ⇄ Le fonctionnement adaptatif définit la
 ~ Faiblesse d’un aîné, plusieurs causes : vrai ou faux ?
 + Une sarcopénie y participe ⇄ Une ménopause y participe
 + Un médicament peut en être la cause ⇄ Une vaccination en est la cause habituelle
+~ Perte de force chez un aîné : d’où vient-elle ? Vrai ou faux ?
 
 @ r61-psyt-q2-urg1
 = Crise d’angoisse aiguë aux urgences : vrai ou faux ? ⇒ Vrai/Faux
@@ -20671,6 +20715,7 @@ x Le QI seul définit la sévérité ⇄ Le fonctionnement adaptatif définit la
 ~ Angoisse aiguë, quel geste ? Vrai ou faux ?
 x Le diazépam IM agit plus vite ⇄ Le diazépam oral agit plus vite
 x Un neuroleptique est le premier choix ⇄ Une benzodiazépine est le premier choix
+~ Attaque de panique aux urgences : quel traitement, par quelle voie ? Vrai ou faux ?
 
 @ r61-adro-i-tox1
 = Dosages urinaires de toxiques : vrai ou faux ? ⇒ Évaluer
@@ -20678,6 +20723,7 @@ x Un neuroleptique est le premier choix ⇄ Une benzodiazépine est le premier c
 ~ Test urinaire de cannabis et d’opiacés : vrai ou faux ?
 x La buprénorphine est vue par le test des opiacés ⇄ La buprénorphine demande un test spécifique
 x La cocaïne est détectée un mois ⇄ La cocaïne est détectée 2 à 4 jours
+~ Test urinaire positif aux stupéfiants : que peut-on en conclure ? Vrai ou faux ?
 
 @ r61-npp-r2-mnm1
 = Mononeuropathie multiple subaiguë : vrai ou faux ? ⇒ Vrai/Faux
@@ -20692,6 +20738,7 @@ x Le début est indolore ⇄ Le début est douloureux
 ~ Taille à −2,5 DS : vrai ou faux ?
 x L’âge osseux est avancé dans le déficit en GH ⇄ L’âge osseux est retardé dans le déficit en GH
 x Le caryotype concerne le garçon ⇄ Le caryotype concerne la fille
+~ Courbe de taille qui décroche : quelles causes, quels signes ? Vrai ou faux ?
 
 @ r61-taba-n3-mor1
 = Tabac et mortalité en France : vrai ou faux ? ⇒ Vrai/Faux
@@ -20699,6 +20746,7 @@ x Le caryotype concerne le garçon ⇄ Le caryotype concerne la fille
 ~ Tabagisme, un tueur évitable : vrai ou faux ?
 + Environ 75 000 décès par an ⇄ Environ 20 000 décès par an
 + Un fumeur régulier sur deux en meurt ⇄ Un fumeur régulier sur vingt en meurt
+~ Morts dues à la cigarette en France : que sait-on ? Vrai ou faux ?
 
 @ r61-p66-c-sem3
 = Trouble de la personnalité : vrai ou faux ? ⇒ Vrai/Faux
@@ -22309,36 +22357,42 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Face droite et corps gauche insensibles à la douleur : où est la lésion ?
 ~ Hypoesthésie alterne, visage à droite : quel siège ?
 - Thalamus droit / Cervelet gauche / Capsule interne gauche
+~ Syndrome alterne sensitif, visage atteint à droite : où siège la lésion ?
 
 @ r61-am-p-bou2
 = Boulimie : rythme alimentaire recommandé ? ⇒ 3 repas et 2 collations
 ~ Boulimie : comment répartir les repas ?
 ~ Combien de prises alimentaires conseiller à une patiente boulimique ?
 - 2 repas sans collation / 6 repas liquides / Repas libres selon la faim
+~ Réduire les crises de boulimie : quel découpage de la journée alimentaire ?
 
 @ r61-rcsp-c-pon2
 = Cassure pondérale et infections respiratoires récidivantes : diagnostic à évoquer ? ⇒ Mucoviscidose
 ~ Nourrisson qui ne grossit plus et tousse sans cesse : que chercher ?
 ~ Infections bronchiques à répétition et maigreur : quelle maladie génétique ?
 - Maladie de Hirschsprung / Intolérance au lactose / Drépanocytose
+~ Selles grasses, bronchites, courbe de poids cassée : quel diagnostic génétique ?
 
 @ r61-rcsp-c-sta2
 = Fille, petite taille inexpliquée sans dysmorphie : examen ? ⇒ Caryotype
 ~ Fillette anormalement petite sans autre signe : quel examen génétique ?
 ~ Petite taille d’une fille : que faut-il demander systématiquement ?
 - IRM rachidienne / Électrophorèse de l’hémoglobine / Test de la sueur
+~ Fillette de 8 ans à − 2,5 DS, bilan sanguin normal : quelle analyse manque ?
 
 @ r61-taba-ov2-mor1
 = Fumeurs réguliers : proportion qui mourra d’une maladie liée au tabac ? ⇒ Environ un sur deux
 ~ Combien de fumeurs meurent de leur tabac ?
 ~ Fumeur au long cours : quelle probabilité d’en mourir ?
 - Environ un sur vingt / Environ un sur trois / Environ un sur cent
+~ Continuer à fumer toute sa vie : quel risque d’en mourir prématurément ?
 
 @ r61-oeil-c-uve2
 = Uvéite antérieure aiguë unilatérale récidivante : maladie à évoquer ? ⇒ Spondyloarthrite
 ~ Uvéites aiguës à répétition d’un œil à l’autre : quelle maladie articulaire ?
 ~ HLA-B27 et uvéite antérieure : quel rhumatisme ?
 - Goutte / Arthrose / Polyarthrite rhumatoïde
+~ Iritis récidivante chez un homme de 28 ans au dos raide le matin : quel rhumatisme ?
 
 @ r61-tsom-g3-hoov1
 = Signe de Hoover : trouble évoqué ? ⇒ Déficit moteur fonctionnel
@@ -23194,11 +23248,13 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Sujet âgé, faiblesse de plusieurs membres : causes souvent intriquées ? ⇒ État lacunaire ; Myélopathie cervicarthrosique ; Carence en B12
 ~ Aîné aux membres faibles : quelles causes se cumulent ?
 ~ Faiblesse globale à 85 ans : quelles origines mêlées ?
+~ Quatre membres affaiblis à 82 ans : quelles lésions se superposent souvent ?
 
 @ r61-dms-x2-age1
 = Déficit moteur du sujet âgé : facteurs souvent associés ? ⇒ État lacunaire ; Troubles hydroélectrolytiques ; Myélopathie cervicarthrosique
 ~ Sujet âgé et déficit moteur : que chercher en plus ?
 ~ Déficit moteur de l’aîné : quels facteurs s’additionnent ?
+~ Aîné qui ne se lève plus : quels éléments cumulés expliquent sa faiblesse ?
 
 @ r61-sexn-organiques
 = Causes organiques de dysfonctions sexuelles ? ⇒ Diabète ; Antidépresseurs ISRS ; Hyperprolactinémie ; Atrophie vulvo-vaginale de la ménopause
@@ -23209,11 +23265,13 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Rachialgie compliquée : complications neurologiques ? ⇒ Syndrome de la queue de cheval ; Myélopathie cervicale ; Radiculopathie déficitaire
 ~ Mal de dos : quelles atteintes nerveuses redouter ?
 ~ Rachis malade : quels syndromes neurologiques en complication ?
+~ Mal de dos ou de cou avec faiblesse d’un membre : quelles complications rechercher ?
 
 @ r61-glc-depist
 = Modalités du dépistage du GPAO ? ⇒ Mesure de la PIO ; Examen de la papille ; À partir de 40 ans
 ~ GPAO : comment et chez qui dépister ?
 ~ Dépister un glaucome chronique : quels examens, quel âge ?
+~ Repérer un glaucome avant toute perte de champ visuel : que faire, à quel âge ?
 
 @ r61-adro-i3-coc1
 = Cocaïne : complications cardiovasculaires et psychiatriques ? ⇒ Syndrome coronarien aigu ; AVC ischémique ; Dépression avec risque suicidaire à l’arrêt
@@ -24856,11 +24914,13 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Associe chaque complication à sa cause habituelle. ⇒ Sciatique : hernie discale ; claudication : canal lombaire étroit
 ~ Rachis et nerfs : quelle cause pour chaque complication ?
 ~ Relie chaque signe neurologique à son atteinte rachidienne.
+~ Rachis et signe neurologique : quelle lésion suspecter dans chaque cas ?
 
 @ edn-088-03-v58
 = Associez chaque trouble aigu de la parole à son mécanisme. ⇒ Aphasie → trouble du langage
 ~ Aphasie, dysarthrie, dysphonie : quelle différence ?
 ~ Il parle mal soudainement : relie chaque trouble à son mécanisme.
+~ Mots, articulation ou voix : de quel trouble s’agit-il ?
 
 @ r61-surd-e3-tra1
 = Contexte et cause de surdité de transmission : appariez. ⇒ Appariement
@@ -28299,6 +28359,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quand la presbytie commence-t-elle à gêner ?
 ~ Couturière qui n’enfile plus son aiguille : à quel âge est-ce banal ?
 - 5 à 10 ans / 30 à 35 ans / 75 à 80 ans
+~ Accommodation insuffisante pour lire : vers quel âge attend-on la gêne ?
 
 @ r61-v71-085-09
 = Myope de − 3 dioptries à 55 ans : pourquoi lit-il sans lunettes ? ⇒ Sa myopie compense
@@ -28311,6 +28372,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quel trouble donne « les bras trop courts pour lire » ?
 ~ Enseignante de 46 ans, copies floues le soir, tableau net : quel trouble ?
 - Amblyopie / Kératocône / Diplopie
+~ Vision de loin parfaite, menus illisibles à 48 ans : quel trouble ?
 
 @ r61-v71-066-18
 = Quel dosage thyroïdien fait partie du bilan d’une dépression ? ⇒ TSH
@@ -28851,6 +28913,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quel questionnaire court repère un mésusage d’alcool ?
 ~ Trois minutes à l’embauche pour situer sa consommation d’alcool : quel test ?
 - DETA / FACE / Fagerström
+~ Trois questions pour repérer un buveur à risque : quel sigle ?
 
 @ r61-v71-076-08
 = Quel marqueur sanguin suit l’abstinence d’alcool avec le moins de faux positifs ? ⇒ CDT
@@ -29385,6 +29448,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Comment s’appelle la perte d’accommodation liée à l’âge ?
 ~ Femme de 47 ans, lit mieux en tendant les bras : quel trouble ?
 - Hypermétropie latente / Strabisme / Amblyopie
+~ Cristallin qui perd sa souplesse : quelle gêne en résulte pour lire ?
 
 @ r61-v71-057-23
 = Où une victime d’agression est-elle examinée sur réquisition ? ⇒ Unité médico-judiciaire
@@ -29451,6 +29515,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Que redouter chez un patient dont le voile est paralysé ?
 ~ Guillain-Barré, voix nasonnée, toux en buvant, 38,9 °C : quelle infection ?
 - Laryngite / Abcès cérébral / Endocardite
+~ Toux en mangeant avec un voile paralysé : quelle complication pulmonaire ?
 
 @ r61-v71-099-02
 = Quelle inflammation suit une carie profonde ? ⇒ Pulpite
@@ -30197,6 +30262,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Désorientation sans déficit : que dit-elle de l’étendue de l’atteinte ?
 ~ Insuffisance hépatique, désorienté, examen moteur normal : quel type d’atteinte ?
 - Compression radiculaire / Infarctus lacunaire / Tumeur frontale
+~ Confusion : l’atteinte du cerveau est-elle localisée ou non ?
 
 @ r61-v71-092-15
 = Quadriparésie d’installation récente et mal de nuque : quelle image en urgence ? ⇒ IRM cervicale
@@ -30294,6 +30360,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quelle bactérie cible-t-on dans une parotidite suppurée ?
 ~ 88 ans, alité, joue gauche rouge et tendue, pus au Sténon : quelle bactérie ?
 - Haemophilus influenzae / Pseudomonas / Listeria
+~ Infection purulente de la glande parotide : quel microbe est en cause ?
 
 @ r61-v71-090-34
 = Langue insensible après ablation d’une glande submandibulaire : quel nerf ? ⇒ Lingual
@@ -30607,18 +30674,21 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quelle situation familiale lève la limite des 25 ans pour le RSA ?
 ~ 21 ans, sans emploi, papa depuis mardi : à quel titre toucher le RSA ?
 - Permis de conduire / Service militaire / Domicile à l’étranger
+~ RSA avant 25 ans : quelle situation de famille y donne droit ?
 
 @ r61-v71-059-25
 = Hommes, 5 % les plus riches contre 5 % les plus pauvres : quelle différence de longévité ? ⇒ ≈ 13 ans
 ~ Combien d’années de vie séparent les deux extrêmes du revenu masculin ?
 ~ Un ouvrier pauvre et un cadre très aisé naissent le même jour : quel écart attendu ?
 - ≈ 1 an / ≈ 8 ans / ≈ 30 ans
+~ Homme très riche ou très pauvre : combien d’années de vie d’écart ?
 
 @ r61-v71-059-26
 = Gradient social de santé : quels éléments mesurent la position sociale ? ⇒ Niveau de vie et diplôme
 ~ Quels déterminants sociaux expliquent le mieux les écarts de mortalité ?
 ~ Même quartier, deux voisins, dix ans d’écart de longévité : que comparer entre eux ?
 - Âge et sexe / Langue et religion / Climat et altitude
+~ Mesurer les inégalités sociales de mortalité : quels deux indicateurs croiser ?
 
 @ r61-v71-066-42
 = Stress terminé, symptômes persistants : après combien de temps récuser un trouble de l’adaptation ? ⇒ 6 mois
@@ -31137,6 +31207,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quelle conséquence corticale suit une image jamais formée sur la rétine ?
 ~ Leucocorie bilatérale à 6 semaines : que redoute-t-on si l’on attend ?
 - Amblyopie par anisométropie / Glaucome aigu / Kératocône
+~ Cataracte congénitale opérée trop tard : quel déficit visuel persiste ?
 
 @ r61-v71-066-51
 = Douleur morale intense, ralentissement, éveil à 4 heures, dégoût de tout : quelle spécification ? ⇒ Caractéristiques mélancoliques
@@ -31222,6 +31293,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quelle proportion d’enfants présente une baisse d’acuité fonctionnelle d’un œil ?
 ~ École de 200 élèves, 4 ou 5 portent un cache : quel ordre de grandeur ?
 - 10 à 12 % / 50 % / 0,01 %
+~ Œil paresseux : quelle est sa fréquence chez l’enfant ?
 
 @ r61-v71-084-32
 = Latanoprost prescrit ce matin : quel rythme écrire sur l’ordonnance ? ⇒ Une le soir
@@ -31235,6 +31307,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quel âge marque la fin de la plasticité visuelle ?
 ~ Collégien, œil gauche très faible depuis toujours : quelle limite est passée ?
 - Après 6 mois / Après 18 mois / Après 25 ans
+~ Œil paresseux méconnu : à partir de quand la rééducation échoue-t-elle le plus souvent ?
 
 @ r61-v71-081-15
 = Dermocorticoïdes appliqués longtemps sur les paupières : quels risques pour l’œil ? ⇒ Cataracte et glaucome

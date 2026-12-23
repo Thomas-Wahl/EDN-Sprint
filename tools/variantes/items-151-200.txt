@@ -36,6 +36,7 @@
 = Antibiothérapie probabiliste d’une méningite à examen direct négatif chez l’adulte jeune ? ⇒ Céfotaxime
 ~ Méningite purulente sans germe vu au direct : quel antibiotique ?
 ~ Adulte jeune, méningite bactérienne : quelle molécule d’emblée ?
+~ Liquide trouble, examen direct muet, 25 ans : quelle molécule injecter ?
 
 @ r61-men-d-abc1
 = Abcès cérébral : portes d’entrée ? ⇒ Foyer dentaire ; Endocardite ; Neurochirurgie récente
@@ -53,6 +54,7 @@
 ~ Quel virus donne le plus d’encéphalites graves de l’adulte ?
 ~ Encéphalite nécrosante temporale : agent ?
 - CMV / West Nile
+~ Fièvre, aphasie, lésion temporale à l’IRM : quel virus en premier ?
 
 @ r61-men-d-et2
 = LCS : seuil de lactates évoquant une méningite bactérienne ? ⇒ > 3,2 mmol/L
@@ -170,6 +172,7 @@
 = Ordonne la prise en charge d’une méningite sans contre-indication à la PL. ⇒ Hémocultures → ponction lombaire → dexaméthasone → C3G IV
 ~ Suspicion de méningite, PL possible : ordre des gestes ?
 ~ Remets dans l’ordre : hémocultures, PL, corticoïde, antibiotique.
+~ Méningite probable, aucun obstacle à la ponction : quelle chronologie des gestes ?
 
 @ r61-men-ov3-cip1
 = {Colocataire|Partenaire} d’un cas de méningococcémie : mesure ? ⇒ Ciprofloxacine dose unique
@@ -230,11 +233,13 @@
 ~ Méningite à 1 ou 2 mois : quelle bactérie d’abord ?
 ~ Quel germe redouter chez un bébé de {4-10} semaines avec méningite ?
 - Pseudomonas / Mycobacterium tuberculosis
+~ Fièvre et fontanelle bombée à 5 semaines : quelle bactérie est la plus probable ?
 
 @ r61-men-p-lcs1
 = Profil du LCS et orientation : appariez. ⇒ Appariement
 ~ Relie chaque ponction lombaire à la cause probable.
 ~ LCS : quelles cellules, quel sucre, quel germe ?
+~ Cellules et glucose de la ponction lombaire : à quelle cause rattacher chaque profil ?
 
 @ r61-men-pl
 = Examen clé devant une suspicion de méningite, sans contre-indication ? ⇒ Ponction lombaire
@@ -778,6 +783,7 @@ x Le méningocoque en est une cause rare ⇄ Le méningocoque en est la premièr
 ~ Syndrome méningé fébrile sans signe de gravité : quelle séquence ?
 ~ Dans quel ordre prélever et traiter une méningite ?
 - EEG, PL, repos / PL, IRM, antibiotique / Antibiotique oral, puis bilan
+~ Raideur de nuque fébrile, conscience normale : quel enchaînement choisir ?
 
 @ r61-v70-151-14
 = Méningite probabiliste : dose quotidienne de céfotaxime ? ⇒ 300 mg/kg
@@ -820,6 +826,7 @@ x Le méningocoque en est une cause rare ⇄ Le méningocoque en est la premièr
 ~ Purpura nécrotique vu en visite : à quel moment injecter ?
 ~ Quel moment pour la première dose devant un purpura extensif fébrile ?
 - Après l’antibiogramme / Au réveil / Après la NFS
+~ Taches nécrotiques fébriles au domicile : quand faire l’injection antibiotique ?
 
 @ r61-v70-151-21
 = Fièvre, paralysie des nerfs crâniens et ataxie, femme enceinte : quelle bactérie ? ⇒ Listeria monocytogenes
@@ -844,6 +851,7 @@ x Le méningocoque en est une cause rare ⇄ Le méningocoque en est la premièr
 ~ Quel dosage sanguin accompagne toujours une ponction lombaire ?
 ~ Pour interpréter le glucose du LCS, que faut-il doser ?
 - Calcémie / Ammoniémie / TSH
+~ Glucose du LCS à 2 mmol/L : à quel chiffre sanguin le comparer ?
 
 @ r61-v70-151-25
 = Méningite à Listeria : durée de l’antibiothérapie ? ⇒ 21 jours
@@ -2844,6 +2852,7 @@ x Une ETT normale rassure ⇄ Une ETO est souvent nécessaire
 = Pneumonie : indications du scanner thoracique ? ⇒ Radiographie douteuse ; Évolution défavorable sous traitement ; Immunodépression
 ~ Pneumonie : quand passer au scanner ?
 ~ Quand demander un TDM pour une pneumopathie ?
+~ Toux fébrile et cliché thoracique : dans quels cas compléter par un TDM ?
 
 @ r61-irb-hygiene
 = Mesures d’hygiène pour limiter la transmission des infections respiratoires en collectivité ? ⇒ Lavage des mains ; Port du masque par la personne malade ; Tousser dans le coude
@@ -2867,6 +2876,7 @@ x Une ETT normale rassure ⇄ Une ETO est souvent nécessaire
 = Infection respiratoire basse : indications du scanner thoracique ? ⇒ Radiographie normale avec forte suspicion ; Évolution défavorable sous traitement ; Immunodépression ; Suspicion d’épanchement compliqué
 ~ Infection pulmonaire : quand la radio ne suffit-elle plus ?
 ~ Quelles situations font passer au scanner dans une infection basse ?
+~ Pneumonie : quand demander des coupes plutôt qu’un simple cliché ?
 
 @ r61-irb-ov1-amox
 = Pneumonie communautaire, adulte sain, sans signe de gravité : antibiotique ? ⇒ Amoxicilline orale
@@ -3895,6 +3905,7 @@ x Un antibiotique est utile en général ⇄ Aucun antibiotique n’est utile en
 ~ Pied diabétique peut-être infecté jusqu’à l’os, radio normale : que faire ?
 ~ Ostéite débutante du pied : quel examen la montre ?
 - Doppler artériel / Dosage de l’acide urique
+~ Plaie du pied au contact osseux, cliché muet : quelle imagerie ensuite ?
 
 @ r61-ioa-g3-pon1
 = Arthrite septique suspectée : analyses du liquide articulaire ? ⇒ Cytologie ; Culture ; Recherche de microcristaux
@@ -3956,6 +3967,7 @@ x Un antibiotique est utile en général ⇄ Aucun antibiotique n’est utile en
 ~ Disque et vertèbres infectés : que sais-tu ?
 ~ Spondylodiscite : tri du vrai et du faux.
 + Le staphylocoque doré est le premier germe ⇄ Le pneumocoque est le premier germe
+~ Mal de dos fébrile et disque pincé : quelles affirmations sont justes ?
 
 @ r61-ioa-n3-as1
 = Arthrite septique aiguë : complications ? ⇒ Destruction cartilagineuse ; Ostéite de contiguïté ; Troubles de croissance chez l’enfant ; Endocardite
@@ -4256,6 +4268,7 @@ x Une seule prise d’antibiotique suffit ⇄ Le traitement dure plusieurs semai
 ~ Hanche douloureuse et fébrile : quel guidage pour l’aiguille ?
 ~ Ponctionner une articulation profonde : quel examen aide le geste ?
 - Densitométrie / Radiographie du bassin / Scintigraphie
+~ Aiguille dans une hanche peut-être infectée : que garder sous les yeux ?
 
 @ r61-v70-156-01
 = Infection de l’os après fracture ouverte : quel terme ? ⇒ Ostéite
@@ -6129,6 +6142,7 @@ x Une tuberculose rénale donne des urines stériles sans leucocytes ⇄ Une tub
 = Tuberculose pulmonaire suspectée : examens microbiologiques ? ⇒ Examen direct des crachats ; Culture ; PCR avec résistance à la rifampicine
 ~ Tuberculose du poumon : comment trouver le bacille ?
 ~ Crachats d’un tuberculeux possible : quelles analyses ?
+~ Caverne du sommet et toux : quelles recherches de laboratoire demander ?
 
 @ r61-tbc-o-con1
 = Tuberculose pulmonaire contagieuse : vrai ou faux ? ⇒ Évaluer
@@ -11583,6 +11597,7 @@ x Les ultrasons éloignent les moustiques ⇄ Les ultrasons sont inefficaces
 = Critères OMS de paludisme grave ? ⇒ Hyperlactatémie ; Anémie profonde ; Hyperbilirubinémie ; Saignement
 ~ Quels signes classent un paludisme en forme grave selon l’OMS ?
 ~ Paludisme : quels critères cliniques et biologiques conduisent en réanimation ?
+~ Accès palustre à falciparum : quels chiffres ou signes en font une urgence vitale ?
 
 @ r61-palu-b-pav1
 = Anophèle : horaire de piqûre ? ⇒ Du coucher au lever du soleil
@@ -15517,6 +15532,7 @@ x Le salarié avance ses frais une fois reconnu ⇄ Les soins sont pris en charg
 = Accident du travail : remettez les étapes dans l’ordre. ⇒ Ordre
 ~ Accident du travail : que se passe-t-il d’abord, puis ensuite ?
 ~ De l’arrêt à la rente : range les étapes.
+~ Salarié accidenté : du premier jour au versement final, quelles étapes se succèdent ?
 
 @ r61-atmp-s-inc1
 = Accident du travail : indemnités journalières les 28 premiers jours ? ⇒ 60 % du salaire journalier
@@ -15690,6 +15706,7 @@ x Il transmet le dossier à la direction ⇄ Il garde le dossier secret
 ~ Blessé au travail : que note le médecin sur le formulaire ?
 ~ Quel contenu essentiel pour le certificat d’un accident du travail ?
 - Antécédents du patient / Montant du salaire / Avis sur le contrat
+~ Chute sur un chantier : que doit détailler le premier certificat ?
 
 @ r61-v70-184-01
 = Malaise au bureau sans témoin externe : qui doit prouver l’absence de lien avec le travail ? ⇒ La caisse ou l’employeur
@@ -16160,6 +16177,7 @@ x Il transmet le dossier à la direction ⇄ Il garde le dossier secret
 ~ Prick-test prévu : que faire du comprimé contre l’allergie ?
 ~ Antihistaminique et test cutané : quelle consigne ?
 - Prise doublée la veille / Injection avant le test
+~ Cétirizine quotidienne et tests cutanés la semaine prochaine : quelle consigne ?
 
 @ r61-allg-e-sais1
 = Rhinite allergique chaque printemps : allergène suspecté ? ⇒ Pollens
@@ -17107,6 +17125,7 @@ x Des tests allergologiques sont faits à chaque fois ⇄ Les tests se font si u
 ~ Que dire aux parents sur l’avenir d’un eczéma du nourrisson ?
 ~ Eczéma atopique : que devient-il chez la plupart des enfants ?
 - Cicatrices du visage / Vitiligo / Pemphigus
+~ Eczéma apparu à 4 mois : quel avenir annoncer à la famille ?
 
 @ r61-v69-187-04
 = Eczéma des paupières, ongles vernis : comment l’allergène arrive-t-il là ? ⇒ Transporté par les mains
@@ -17925,6 +17944,7 @@ x Un bêta-2 longue durée se donne seul ⇄ Un bêta-2 longue durée s’associ
 = Rapport VEMS/CVF définissant un trouble ventilatoire obstructif chez l’adulte ? ⇒ 0,7
 ~ Bronches obstruées : sous quel rapport VEMS/CVF ?
 ~ Quel seuil du rapport de Tiffeneau signe une obstruction ?
+~ Spirométrie d’adulte : sous quelle valeur de Tiffeneau parle-t-on d’obstruction ?
 
 @ r61-as-u-evic1
 = Éviction allergénique dans l’asthme : vrai ou faux ? ⇒ Ciblée, tabac à arrêter
@@ -18232,6 +18252,7 @@ x Les corticoïdes oraux sont le premier traitement de fond ⇄ Les corticoïdes
 ~ Nez allergique : que sais-tu ?
 ~ Rhinite allergique : tri du vrai et du faux.
 + Les éternuements se font en salves ⇄ Les éternuements sont rares
+~ Éternuements et nez qui coule au printemps : quelles affirmations sont justes ?
 
 @ r61-as-x-rh2
 = Rhinite : signes imposant une endoscopie nasale ? ⇒ Atteinte unilatérale ; Anosmie isolée ; Rhinorrhée purulente unilatérale
@@ -19268,6 +19289,7 @@ x On arrête le traitement dès que tout va bien ⇄ Le traitement de fond se po
 = Asplénie : bactéries responsables d’infections fulminantes ? ⇒ Pneumocoque ; Méningocoque ; Haemophilus influenzae b
 ~ Sans rate : quelles bactéries tuent vite ?
 ~ Splénectomisé fébrile : quels germes craindre ?
+~ Rate retirée il y a dix ans, frissons : quelles bactéries encapsulées redouter ?
 
 @ r61-fimd-examens
 = Quels examens chez un neutropénique fébrile ? ⇒ Hémocultures périphériques et sur cathéter ; ECBU ; Scanner thoracique si fièvre persistante ; Antigène galactomannane
@@ -21107,6 +21129,7 @@ x Des plaquettes basses l’excluent ⇄ Des plaquettes basses sont possibles
 = Dose initiale de prednisone dans l’ACG non compliquée ? ⇒ 0,7 mg/kg/j
 ~ Artérite à cellules géantes sans atteinte visuelle : combien de prednisone par kilo ?
 ~ ACG simple : quelle posologie de corticoïde au départ ?
+~ Horton, vision intacte : quelle dose journalière de cortisone débuter ?
 
 @ r61-acg-f3-bio1
 = ACG suspectée : apports de l’imagerie ? ⇒ Signe du halo à l’écho-doppler ; Aortite au TEP-scanner ; Guidage de la biopsie
@@ -22928,6 +22951,7 @@ x Fumer calme l’inflammation ⇄ L’arrêt du tabac est conseillé
 = Goutte : apports de l’imagerie ? ⇒ Double contour échographique ; Scanner double énergie ; Tophus visible
 ~ Goutte : que montrent les images ?
 ~ Échographie et scanner dans la goutte : que cherche-t-on ?
+~ Urate dans les tissus : comment l’imagerie et l’œil nu le montrent-ils ?
 
 @ r61-crist-c3-sept1
 = Monoarthrite aiguë : éléments qui ne permettent pas d’exclure un sepsis ? ⇒ Présence de cristaux ; Examen direct négatif ; Apyrexie
@@ -22952,6 +22976,7 @@ x Fumer calme l’inflammation ⇄ L’arrêt du tabac est conseillé
 ~ Qu’est-ce qui prouve une goutte ?
 ~ Goutte : quel résultat ne laisse aucun doute ?
 - Guérison sous colchicine / Antécédents familiaux
+~ Ponction d’un gros orteil enflammé : quelle découverte affirme la maladie ?
 
 @ r61-crist-e-dc1
 = Goutte : signe échographique évocateur ? ⇒ Double contour
@@ -25836,6 +25861,7 @@ x La sérologie est inutile ⇄ La sérologie aide au diagnostic
 ~ Genou rouge, chaud et fébrile : vrai ou faux ?
 x Un corticoïde local soulage ⇄ Un lavage articulaire est fait
 x L’uricémie fait le diagnostic ⇄ La culture du liquide fait le diagnostic
+~ Genou septique de l’adulte : gestes et traitement, qu’est-ce qui est juste ?
 
 @ r61-acg-r2-ppr1
 = Pseudo-polyarthrite rhizomélique : vrai ou faux ? ⇒ Vrai/Faux
@@ -25857,6 +25883,7 @@ x L’aspirine est l’antipyrétique ⇄ Le paracétamol est l’antipyrétique
 ~ Prouver une goutte : vrai ou faux ?
 x Une uricémie normale l’exclut ⇄ Une uricémie normale est possible en crise
 x La radiographie est typique dès la première crise ⇄ La radiographie est normale à la première crise
+~ Accès nocturne du gros orteil : comment porter le diagnostic ? Vrai ou faux ?
 
 @ r61-fimd-c-neu1
 = Neutropénie fébrile : délai et lieu de traitement, vrai ou faux ? ⇒ Vrai/Faux
@@ -25864,6 +25891,7 @@ x La radiographie est typique dès la première crise ⇄ La radiographie est no
 ~ Fièvre à 300 neutrophiles : vrai ou faux ?
 x Le score MASCC élevé signe un haut risque ⇄ Le score MASCC élevé signe un faible risque
 x Les hémocultures attendent la défervescence ⇄ Les hémocultures précèdent l’antibiotique
+~ Fièvre après chimiothérapie : urgence, domicile possible, molécule, vrai ou faux ?
 
 @ r61-epan-n2-sep1
 = Arthrite septique suspectée : vrai ou faux ? ⇒ Vrai/Faux
@@ -25871,6 +25899,7 @@ x Les hémocultures attendent la défervescence ⇄ Les hémocultures précèden
 ~ Articulation peut-être infectée : vrai ou faux ?
 x Un liquide clair est typique ⇄ Un liquide trouble est typique
 x Le seuil est de 200 leucocytes/mm³ ⇄ Le seuil inflammatoire est de 2 000 leucocytes/mm³
+~ Genou chaud avec cristaux et 38 °C : que retenir ? Vrai ou faux ?
 
 @ r61-prov-n3-des1
 = Désinsertion de prothèse valvulaire : vrai ou faux ? ⇒ Vrai/Faux
@@ -25878,6 +25907,7 @@ x Le seuil est de 200 leucocytes/mm³ ⇄ Le seuil inflammatoire est de 2 000 le
 ~ Fuite autour d’une prothèse valvulaire : vrai ou faux ?
 + Une endocardite est à rechercher ⇄ Une thyroïdite est à rechercher
 + Des schizocytes sont présents ⇄ Des blastes sont présents
+~ Prothèse valvulaire descellée : quels signes l’accompagnent ? Vrai ou faux ?
 
 @ r61-acg-q2-dd1
 = Suspicion d’artérite à cellules géantes : vrai ou faux ? ⇒ Vrai/Faux
@@ -27490,12 +27520,14 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Doxycycline : avant quel âge l’éviter ?
 ~ Dents tachées par un antibiotique : quel âge est concerné ?
 - Enfant de moins de 15 ans / Adulte de moins de 25 ans / Enfant de plus de 10 ans
+~ Doxycycline et coloration dentaire définitive : à quels patients l’éviter ?
 
 @ r61-ainf-r3-fq1
 = Fluoroquinolones : cible bactérienne ? ⇒ ADN gyrase et topo-isomérase IV
 ~ Que bloque la ciprofloxacine dans la bactérie ?
 ~ Quelle est la cible des quinolones ?
 - ARN polymérase / Dihydrofolate réductase / Ribosome 50S
+~ Lévofloxacine : quelles enzymes bactériennes inhibe-t-elle ?
 
 @ r61-herp-c-var2
 = Varicelle traitée par AINS : risque principal ? ⇒ Fasciite à streptocoque A
@@ -27521,18 +27553,21 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Greffé fébrile : que faire ?
 ~ Patient très immunodéprimé avec 38,5 °C : quelle conduite ?
 - Antipyrétique et appel si persistance / Consultation programmée à 48 heures / Vaccin antigrippal
+~ Rituximab et corticoïdes, 38,7 °C ce soir : que proposer au téléphone ?
 
 @ lot-177-22
 = Antiviral de référence de la grippe en France ? ⇒ Oseltamivir
 ~ Quel antiviral traite la grippe ?
 ~ Grippe grave : quel médicament spécifique ?
 - Ganciclovir / Sofosbuvir / Remdésivir
+~ Syndrome grippal d’une femme enceinte : quel antiviral prescrire ?
 
 @ r61-ainf-y2-mac2
 = Toxoplasmose maternelle : macrolide utilisé ? ⇒ Spiramycine
 ~ Séroconversion toxoplasmique : quel macrolide limite le passage au fœtus ?
 ~ Toxoplasmose en début de grossesse : quel macrolide prescrire ?
 - Josamycine / Roxithromycine / Télithromycine
+~ Toxoplasmose contractée enceinte : quel antibiotique en attendant l’amniocentèse ?
 
 @ r61-icut-e3-anth1
 = Agglomérat de furoncles en placard : nom ? ⇒ Anthrax
@@ -28339,6 +28374,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Quels diagnostics éliminer avant de retenir une vascularite primitive ? ⇒ Endocardite infectieuse ; Emboles de cholestérol ; Syndrome des antiphospholipides ; Myxome de l’oreillette
 ~ Vascularite suspectée : que faut-il écarter ?
 ~ Quelles maladies imitent une vascularite ?
+~ Purpura, fièvre, ischémie des doigts : quelles autres maladies exclure ?
 
 @ r61-grip-d3-hop1
 = Patient grippal hospitalisé : mesures ? ⇒ Chambre individuelle ; Précautions gouttelettes ; Masque chirurgical pour le patient
@@ -28521,51 +28557,61 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Chondrocalcinose : localisations radiographiques typiques ? ⇒ Ménisques du genou ; Symphyse pubienne ; Ligament triangulaire du carpe
 ~ Chondrocalcinose : où voit-on les liserés ?
 ~ Quels cartilages se calcifient dans la chondrocalcinose ?
+~ Pyrophosphate de calcium : sur quelles articulations radiographier les dépôts ?
 
 @ r61-pdig-anguillulose
 = Quand évoquer une anguillulose ? ⇒ Séjour tropical datant de 20 ans ; Éosinophilie inexpliquée ; Corticothérapie prévue
 ~ Anguillulose : dans quels contextes la chercher ?
 ~ Strongyloides : quand y penser ?
+~ Ancien résident d’Afrique : quels éléments font chercher Strongyloides ?
 
 @ lot-155-09
 = Traitement d’un abcès cutané ? ⇒ Incision et drainage ; Antibiotique si signes systémiques ; Antibiotique si immunodépression
 ~ Abcès de la peau : quelle conduite ?
 ~ Collection cutanée purulente : quels soins ?
+~ Tuméfaction cutanée fluctuante et douloureuse : que faire, avec ou sans fièvre ?
 
 @ r61-icut-cellulite-ttt
 = Principes du traitement d’une cellulite faciale collectée ? ⇒ Drainage de la collection ; Traitement de la dent causale ; Antibiothérapie par amoxicilline
 ~ Cellulite faciale avec pus : comment la traiter ?
 ~ Joue abcédée d’origine dentaire : quels principes ?
+~ Joue chaude et fluctuante, molaire cariée : que comporte le traitement ?
 
 @ lot-177-09
 = Aminosides : vrai pour quels éléments ? ⇒ Néphrotoxicité ; Ototoxicité ; Dose unique journalière
 ~ Aminosides : quelles affirmations sont justes ?
 ~ Gentamicine : que faut-il savoir ?
+~ Amikacine et gentamicine : toxicité et rythme, qu’est-ce qui est juste ?
 
 @ lot-177-12
 = Macrolides : vrai pour quels éléments ? ⇒ Légionellose ; Allongement du QT ; Interaction avec la colchicine
 ~ Macrolides : quelles affirmations sont justes ?
 ~ Clarithromycine et apparentés : que faut-il savoir ?
+~ Azithromycine ou clarithromycine : quels usages et quels risques sont exacts ?
 
 @ r61-ainf-e3-grip1
 = Médicaments actifs sur les virus grippaux ? ⇒ Oseltamivir ; Zanamivir ; Baloxavir
 ~ Quels médicaments combattent le virus de la grippe ?
 ~ Antigrippaux : lesquels citer ?
+~ Neuraminidase ou endonucléase bloquée : quels antigrippaux ?
 
 @ r61-ainf-y2-mac1
 = Clarithromycine : interactions à risque ? ⇒ Simvastatine ; Colchicine ; Dérivés de l’ergot
 ~ Clarithromycine : avec quoi ne pas l’associer ?
 ~ Quels médicaments deviennent dangereux avec la clarithromycine ?
+~ Macrolide inhibiteur du CYP3A4 : quels traitements suspendre ou surveiller ?
 
 @ r61-prov-d3-hem1
 = Désinsertion de prothèse : signes d’hémolyse ? ⇒ Schizocytes ; Haptoglobine effondrée ; LDH élevées
 ~ Prothèse valvulaire qui fuit : quels signes d’hémolyse ?
 ~ Hémolyse mécanique sur valve : que montre la biologie ?
+~ Globules rouges brisés par une valve mécanique : quelles anomalies sanguines ?
 
 @ r61-prov-desinsertion
 = Quels éléments évoquent une désinsertion de prothèse valvulaire ? ⇒ Nouveau souffle de régurgitation ; Haptoglobine effondrée ; Schizocytes au frottis ; LDH élevées
 ~ Valve qui se détache : quels indices ?
 ~ Prothèse valvulaire désinsérée : comment s’en apercevoir ?
+~ Prothèse valvulaire qui se décroche : que trouve-t-on au stéthoscope et au laboratoire ?
 
 @ r61-as2-epid
 = Facteurs de risque d’asthme ? ⇒ Atopie familiale ; Tabagisme passif ; Obésité
@@ -29602,6 +29648,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Vancomycine : vrai ou faux ? ⇒ Gram positif dont SARM, IV ; per os pour C. difficile ; néphrotoxique, red man
 ~ Que savoir de la vancomycine ? Vrai ou faux ?
 ~ La vancomycine intraveineuse : vrai ou faux ?
+~ Vancomycine : spectre, dosage, toxicité, vrai ou faux ?
 
 @ lot-155-24
 = Traitement d’un furoncle isolé : vrai ou faux ? ⇒ Soins locaux antiseptiques, pas de manipulation, pas d’antibiotique sauf gravité
@@ -29973,46 +30020,55 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Classe d’antibiotique et cible bactérienne : appariez. ⇒ Appariement
 ~ Où agit chaque antibiotique dans la bactérie ?
 ~ Relie chaque antibiotique à la structure qu’il attaque.
+~ Paroi, ribosome, ADN : que vise chacun de ces antibiotiques ?
 
 @ r61-ainf-l3-cls1
 = Associer chaque classe d’antibiotiques à sa cible ⇒ Appariement
 ~ Antibiotiques : quelle cible pour chaque famille ?
 ~ Relie chaque classe à son point d’action bactérien.
+~ Cinq familles d’antibiotiques : sur quelle structure bactérienne agissent-elles ?
 
 @ r61-ainf-o3-cls1
 = Associer chaque classe d’antibiotique à sa cible ⇒ Appariement
 ~ Amoxicilline, ciprofloxacine, cotrimoxazole, clarithromycine : que bloque chacune ?
 ~ Relie chaque antibiotique à son mécanisme.
+~ Que bloque dans la bactérie chacun de ces antibiotiques courants ?
 
 @ r61-ainf-r2-cls1
 = Associer chaque molécule à sa classe d’antibiotiques. ⇒ Appariement
 ~ De quelle famille vient chaque antibiotique ?
 ~ Relie chaque antibactérien à sa classe.
+~ Noms de molécules et familles d’antibiotiques : comment les rapprocher ?
 
 @ r61-fimd-deficit
 = Associe chaque type de déficit immunitaire aux agents typiques. ⇒ Neutropénie : bacilles Gram négatif et Aspergillus ; asplénie : bactéries encapsulées ; déficit T : intracellulaires
 ~ Immunodéprimé : quel germe selon le déficit ?
 ~ Relie chaque déficit immunitaire à ses infections.
+~ Neutrophiles, rate, lymphocytes, anticorps : quel germe profite de chaque manque ?
 
 @ r61-pdig-j3-trans1
 = Parasites digestifs : relier chacun à sa voie de contamination ⇒ Appariement
 ~ Comment attrape-t-on chaque parasite digestif ?
 ~ Relie chaque ver à son mode de contamination.
+~ Viande, crudités, sol ou doigts : comment chaque parasite intestinal entre-t-il ?
 
 @ r61-pdig-w2-tra1
 = Associer chaque parasite à son mode de transmission. ⇒ Appariement
 ~ Anguillule, ténia, giardia : quelle contamination pour chacun ?
 ~ Parasites intestinaux : relie chacun à sa source.
+~ Par quoi se contamine-t-on avec chacun de ces parasites intestinaux ?
 
 @ r61-ioa-meca
 = Associe chaque situation à son mode de contamination. ⇒ Hématogène, inoculation, contiguïté
 ~ Infection d’os ou d’articulation : comment arrive le germe ?
 ~ Relie chaque infection ostéoarticulaire à sa voie d’entrée.
+~ Germe venu du sang, d’une plaie ou d’une opération : quelle voie pour chaque infection ?
 
 @ lot-177-08
 = Associe chaque C3G injectable à sa caractéristique. ⇒ Ceftriaxone : 1 fois par jour, méningite ; céfotaxime : 3 fois par jour ; ceftazidime : Pseudomonas
 ~ C3G injectables : qu’est-ce qui distingue chacune ?
 ~ Relie chaque céphalosporine injectable à son atout.
+~ Quelle particularité distingue chaque céphalosporine de troisième génération injectable ?
 
 @ r61-exan-c-or1
 = Exanthème fébrile et signe d’orientation : appariez. ⇒ Appariement
@@ -30104,6 +30160,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Associer chaque tableau à son diagnostic différentiel de vascularite ⇒ Appariement
 ~ Fausses vascularites : quel diagnostic pour chaque tableau ?
 ~ Relie chaque tableau vasculaire à la maladie en cause.
+~ Tableaux trompeurs qui miment une vascularite : quelle vraie cause ?
 
 @ r61-eaux-d3-pop1
 = Population à risque et aliment à éviter : appariez. ⇒ Appariement
@@ -30801,6 +30858,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Classez chaque caractéristique : Echinococcus granulosus ou multilocularis ? ⇒ Renard → E. multilocularis
 ~ Échinocoque : granulosus ou multilocularis ?
 ~ À quelle espèce d’Echinococcus se rattache chaque trait ?
+~ Chien, renard, kyste ou masse infiltrante : quelle espèce d’échinocoque ?
 
 @ r61-allg-physio
 = Range chaque réaction : hypersensibilité allergique ou non allergique ? ⇒ Allergique : mécanisme immunologique (IgE ou lymphocytes T) ; non allergique : sans mécanisme immunologique spécifique
@@ -30911,6 +30969,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Classez les étapes de la prise en charge d’une morsure à risque rabique. ⇒ Lavage, centre antirabique, vaccination, immunoglobulines
 ~ Morsure et risque de rage : que faire, dans quel ordre ?
 ~ Ordonne les mesures après une morsure suspecte de rage.
+~ Mordu par un chien errant à l’étranger : quelle suite de gestes ?
 
 @ r61-palu-surv
 = Ordonne les contrôles de parasitémie après traitement d’un accès simple ⇒ J3, J7, J28
@@ -34617,6 +34676,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ À quelle agence signale-t-on un cas de tuberculose maladie ?
 ~ BK positifs, traitement débuté ce matin, formulaire à envoyer : où ?
 - INCa / ANSES / CPAM
+~ Tuberculose confirmée : à quelle administration adresser le signalement ?
 
 @ r61-v71-159-06
 = Quel masque porte le patient tuberculeux qui sort de sa chambre ? ⇒ Masque chirurgical
@@ -34696,6 +34756,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quel étage vertébral est atteint dans la moitié des spondylodiscites ?
 ~ Fièvre et rachialgie après une infection urinaire : quel étage est le plus probable ?
 - Occipitale / Dorsale haute / Atlas
+~ Disque infecté : à quelle hauteur de la colonne le trouve-t-on le plus ?
 
 @ r61-v71-156-14
 = Quel retard a la radiographie sur l’infection du disque ? ⇒ Après 3 à 4 semaines
@@ -35395,6 +35456,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quelle infection complique un ulcère plantaire profond ?
 ~ Mal perforant de six semaines, orteil en saucisse : quelle atteinte ?
 - Névrome / Bursite / Arthrose
+~ Ulcère du pied chez un diabétique, contact dur à la sonde : quelle complication ?
 
 @ r61-v71-156-18
 = Enfant fébrile qui boite, radio normale : quand l’os sera-t-il visiblement atteint ? ⇒ 10 à 15 jours
@@ -35407,6 +35469,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Où l’infection osseuse hématogène s’installe-t-elle chez l’enfant ?
 ~ 5 ans, 39 °C, refuse l’appui, genou souple : quel siège suspecter ?
 - Rotule / Calcanéus / Côte
+~ Garçon fébrile qui boite, douleur osseuse au-dessus du genou : quelle zone est infectée ?
 
 @ r61-v71-157-15
 = Hémoculture : quel germe n’est pas un contaminant, même isolé une fois ? ⇒ Staphylococcus aureus
@@ -35443,12 +35506,14 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quel signe d’auscultation change la conduite devant une fièvre prolongée ?
 ~ Valvulaire fébrile depuis dix jours, après un détartrage : que guetter au stéthoscope ?
 - Frottement systolique / Sibilant expiratoire / Clic mésosystolique ancien
+~ Fièvre depuis deux semaines : quelle découverte au stéthoscope inquiète pour une valve ?
 
 @ r61-v71-152-23
 = Hémocultures, échographie, fièvre, terrain : quel score combine ces éléments ? ⇒ Critères de Duke
 ~ Quel outil classe une infection valvulaire en certaine ou possible ?
 ~ Végétation vue, une seule hémoculture positive : quel outil pour conclure ?
 - Critères de Rome / Score de Geneva / Critères de Ranson
+~ Endocardite certaine, possible ou exclue : à quelle grille se référer ?
 
 @ r61-v71-152-24
 = Comment distinguer des taches de Janeway de nodules d’Osler ? ⇒ Indolores, palmoplantaires
@@ -35461,6 +35526,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Fièvre et régurgitation valvulaire récente : quelle infection redouter ?
 ~ Bicuspidie, extraction dentaire, fièvre depuis un mois, pression pulsée large : quel diagnostic ?
 - Myocardite aiguë / Lupus systémique / Dissection aortique
+~ Fièvre traînante et fuite aortique apparue ce mois-ci : quelle maladie ?
 
 @ r61-v71-152-26
 = Splénomégalie d’une infection valvulaire : quelle durée d’évolution suppose-t-elle ? ⇒ Formes prolongées
@@ -35497,6 +35563,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Où un patient atteint d’endocardite a-t-il souvent mal ?
 ~ Fébricule, amaigri, vu trois fois pour son dos, souffle découvert : quel signe révélateur ?
 - Sciatalgie / Métatarsalgie / Douleur de la mâchoire
+~ Valve infectée à bas bruit : quelle plainte du dos peut l’annoncer ?
 
 @ r61-v71-160-01
 = Contracture du tétanos : quels neurotransmetteurs ne sont plus libérés ? ⇒ Inhibiteurs (glycine, GABA)
@@ -37171,6 +37238,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Que traduit une hausse du SOFA de deux points chez un infecté ?
 ~ Pyélonéphrite, créatinine doublée, plaquettes à 90 G/L : que démontre ce bilan ?
 - Allergie / Immunodépression / Résistance bactérienne
+~ Infecté dont le score SOFA grimpe de 3 : que faut-il en déduire ?
 
 @ r61-v71-158-14
 = Vasoplégie débutante d’origine infectieuse : que sent-on en touchant les mains ? ⇒ Mains chaudes
@@ -37488,6 +37556,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quelle maladie à anti-histones guérit après l’arrêt d’un comprimé ?
 ~ Minocycline contre l’acné, douleurs articulaires, anti-histones : quel diagnostic ?
 - Lupus néonatal / Lupus discoïde / Maladie de Still
+~ Douleurs articulaires et FAN apparus sous traitement prolongé : quelle maladie ?
 
 @ r61-v71-157-21
 = Choc septique, accès veineux difficile, flacons non prélevés : quelle règle prime ? ⇒ Ne pas retarder le traitement
@@ -37753,6 +37822,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quel délai vise-t-on entre la fièvre d’aplasie et la première perfusion ?
 ~ Frissons aux urgences, chimiothérapie récente : quand perfuser ?
 - Après le scanner / Après 12 heures / Après avis du laboratoire
+~ Aplasie et 39 °C à l’accueil : sous quel délai débuter la bêta-lactamine ?
 
 @ r61-v71-156-27
 = Ostéomyélite chronique : que retire le chirurgien au centre de l’abcès ? ⇒ Fragment d’os mort
@@ -37960,6 +38030,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quelle mesure veineuse centrale doit dépasser 70 % ?
 ~ Lactate haut, voie centrale en place, débit incertain : quelle mesure demander ?
 - PvCO2 / FiO2 / EtCO2
+~ Oxygène restant dans le sang au retour vers le cœur : quel sigle le désigne ?
 
 @ r61-v71-163-05
 = Piégeage de l’air d’un seul côté : quels clichés le démontrent ? ⇒ Inspiration et expiration

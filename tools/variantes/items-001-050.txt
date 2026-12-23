@@ -4725,6 +4725,7 @@ x Un oncle peut signer seul ⇄ Il faut un titulaire de l’autorité parentale
 = Conseil départemental : missions sanitaires ? ⇒ Protection maternelle et infantile ; Agrément des assistantes maternelles ; Prestation de compensation du handicap
 ~ Que fait le département pour la santé ?
 ~ Santé et social : quelles missions pour le conseil départemental ?
+~ Département et région : quelles tâches de santé reviennent au premier ?
 
 @ r61-v70-016-01
 = Qui dirige l’ARS ? ⇒ Un directeur général nommé par l’État
@@ -4920,6 +4921,7 @@ x Un oncle peut signer seul ⇄ Il faut un titulaire de l’autorité parentale
 = Protection sociale : notion ? ⇒ Appariement
 ~ Bismarck, Beveridge : qui a pensé quoi ?
 ~ Relie chaque modèle de protection sociale à son principe.
+~ Cotiser pour être couvert, ou être couvert parce qu’on est citoyen : qui défend quoi ?
 
 @ r61-secu-o-rg1
 = Régime général : population et financement, vrai ou faux ? ⇒ Évaluer
@@ -5009,6 +5011,7 @@ x Financement par les seules mutuelles ⇄ Financement par cotisations et CSG
 = Recueil des données : qualités recherchées ? ⇒ Instruments validés ; Enquêteurs formés ; Données manquantes limitées
 ~ Recueillir de bonnes données : à quelles conditions ?
 ~ Étude clinique : comment garantir la qualité du recueil ?
+~ Cahier d’observation d’une étude : que faut-il pour s’y fier ?
 
 @ r61-rech-b-apd1
 = Valeurs prédictives d’un test : de quoi dépendent-elles ? ⇒ Prévalence
@@ -5258,6 +5261,7 @@ x Financement par les seules mutuelles ⇄ Financement par cotisations et CSG
 ~ Critère survenant chez 1 patient sur 1 000 : que devient la puissance ?
 ~ Quel effet a la rareté du critère sur la capacité à conclure ?
 - Elle double / Elle devient négative / Elle ne change pas
+~ Trop peu d’événements dans une étude : que devient sa puissance statistique ?
 
 @ r61-v70-020-07
 = Erreur due au hasard du tirage des sujets : quel nom ? ⇒ Fluctuation d’échantillonnage
@@ -5374,6 +5378,7 @@ x Financement par les seules mutuelles ⇄ Financement par cotisations et CSG
 ~ Handicap : par rapport à quoi la loi de 2005 le définit-elle ?
 ~ Selon la loi de 2005, où la limitation d’activité est-elle subie ?
 - Son lieu de naissance / Son hôpital
+~ Fauteuil roulant devant un escalier : qu’est-ce qui, selon la loi de 2005, crée le handicap ?
 
 @ r61-msp-handicap
 = Associez chaque dimension de la CIF à son exemple. ⇒ Déficience → paralysie d’un membre
@@ -5410,6 +5415,7 @@ x Financement par les seules mutuelles ⇄ Financement par cotisations et CSG
 ~ Sur 100 malades, combien meurent de la maladie : quel nom ?
 ~ Ébola tue la moitié des malades : de quel indicateur parle-t-on ?
 - Incidence cumulée / Natalité
+~ Décès parmi les seules personnes atteintes : comment s’appelle ce rapport ?
 
 @ r61-msp-q-ind3
 = Traitement prolongeant la survie sans guérir : effet sur la prévalence ? ⇒ Augmentation
@@ -5515,6 +5521,7 @@ x Les accidents tuent plus que les cancers ⇄ Les cancers tuent plus que les ac
 ~ AAH : quel taux d’incapacité suffit à lui seul ?
 ~ Dès quel taux d’incapacité l’AAH ne dépend-elle plus de l’accès à l’emploi ?
 - 20 % / 40 % / 100 %
+~ Allocation adulte handicapé : quel pourcentage d’incapacité ouvre le droit d’emblée ?
 
 @ r61-v70-021-04
 = Combien d’enfants par femme pour remplacer les générations ? ⇒ 2,1
@@ -6666,6 +6673,7 @@ x Une échographie normale exclut toute malformation ⇄ Une échographie normal
 ~ Rupture tubaire avec état de choc : que faire ?
 ~ Grossesse extra-utérine et collapsus : quelle prise en charge ?
 - Culdocentèse et observation / Scanner injecté avant toute décision
+~ Hémopéritoine, hCG positives, 70/40 : quelle décision thérapeutique ?
 
 @ r61-gu-b-geu2
 = GEU : scapulalgie, signification ? ⇒ Hémopéritoine
@@ -6718,6 +6726,7 @@ x Un stérilet exclut une GEU ⇄ Une GEU peut survenir malgré un stérilet
 ~ Stérilet et grossesse extra-utérine : que sais-tu ?
 ~ DIU, tabac, AMP : quel lien avec la GEU ? Vrai ou faux ?
 + Une salpingite passée est un facteur de risque ⇄ Une pilule passée est un facteur de risque
+~ Dispositif intra-utérin et grossesse mal placée : quels liens ? Vrai ou faux ?
 
 @ r61-gu-e-mtx1
 = GEU traitée par méthotrexate : bilan biologique ajouté ? ⇒ Fonctions rénale et hépatique
@@ -7287,6 +7296,7 @@ x Une échographie normale élimine la GEU ⇄ Une échographie normale n’éli
 ~ Malaise et ventre douloureux chez une femme de 28 ans : quel test d’abord ?
 ~ Quel test ne jamais oublier devant une douleur pelvienne aiguë ?
 - Troponine / Sérologie Chlamydia / CA 125
+~ Douleur du bas-ventre à 20 ans, sous pilule : quelle analyse demander malgré tout ?
 
 @ r61-v70-025-22
 = Au-delà de quel taux d’hCG un utérus vide à l’échographie inquiète-t-il ? ⇒ 1 500 UI/L
@@ -12612,6 +12622,7 @@ x Un cancer de l’endomètre est une cause fonctionnelle ⇄ Un cancer de l’e
 ~ Saignement génital d’une femme jeune : que sais-tu ?
 ~ Métrorragies avant 40 ans : quelles règles ?
 + Un examen au spéculum précise l’origine ⇄ Le spéculum est contre-indiqué
+~ Saignement hors des règles à 25 ans : quels réflexes ? Vrai ou faux ?
 
 @ r61-hgen-x-hi1
 = Score de Higham > 100 : volume de pertes correspondant par cycle ? ⇒ > 80 mL
@@ -12634,6 +12645,7 @@ x Un cancer de l’endomètre est une cause fonctionnelle ⇄ Un cancer de l’e
 = Associe chaque terme à sa définition. ⇒ Métrorragies : en dehors des règles
 ~ Règles, saignements : quel mot pour quoi ?
 ~ Relie chaque terme de saignement à son sens.
+~ Trop long, trop rapproché, hors des règles : quel terme employer ?
 
 @ r61-v69-043-01
 = Vers 48 ans, cycles longs puis règles abondantes, utérus normal : quelle cause ? ⇒ Anovulation
@@ -12683,6 +12695,7 @@ x Un cancer de l’endomètre est une cause fonctionnelle ⇄ Un cancer de l’e
 ~ Ménorragies avec caillots : quel siège anatomique ?
 ~ Quel étage génital saigne dans les ménorragies ?
 - Vulve / Trompe / Vagin
+~ Règles hémorragiques : de quelle partie de l’appareil génital vient le sang ?
 
 @ r61-v70-043-08
 = Saignement après la ménopause, endomètre à 2 mm : quelle cause probable ? ⇒ Atrophie
@@ -15858,18 +15871,21 @@ x La vitamine C se donne chaque jour en gouttes ⇄ Seules les vitamines K et D 
 ~ Viande pour un nourrisson de 7 mois : combien de grammes par jour ?
 ~ Quelle ration quotidienne de viande au début de la diversification ?
 - 1 g / 30 g / 75 g
+~ Poisson, œuf ou viande vers 7 mois : quel poids quotidien ne pas dépasser ?
 
 @ r61-v70-048-14
 = Boisson à proposer pendant les repas d’un nourrisson diversifié ? ⇒ Eau pure
 ~ Que donner à boire à un enfant de 8 mois en dehors du lait ?
 ~ Diversification : quelle boisson accompagne la purée ?
 - Lait de vache écrémé / Sirop dilué / Boisson végétale
+~ Diversification à 9 mois : que verser dans le gobelet à table ?
 
 @ r61-v70-048-15
 = Aliment rond et dur à éviter avant 5 ans : quel accident prévenir ? ⇒ Inhalation
 ~ Pourquoi couper les grains de raisin d’un enfant de 2 ans ?
 ~ Cacahuète entière avant 5 ans : quel danger ?
 - Allergie / Brûlure œsophagienne / Botulisme
+~ Petits aliments ronds chez un enfant de 3 ans : que redoute-t-on ?
 
 @ r61-v70-048-16
 = Fromage au lait cru ou steak mal cuit avant 5 ans : quelle complication craindre ? ⇒ Syndrome hémolytique et urémique
@@ -16290,6 +16306,7 @@ x La vitamine C se donne chaque jour en gouttes ⇄ Seules les vitamines K et D 
 ~ Boule de l’aine d’un garçon, claire à la lampe, distincte du testicule : diagnostic ?
 ~ Canal péritonéo-vaginal fermé aux deux bouts : quelle masse au milieu ?
 - Torsion d’annexe / Adénopathie inguinale
+~ Tuméfaction liquidienne inguinale isolée d’un petit garçon : comment la nommer ?
 
 @ r61-scrot-l3-hyd1
 = Torsion d’hydatide et torsion du cordon : vrai ou faux ? ⇒ Vrai/Faux
@@ -18006,6 +18023,7 @@ x La cacher protège le patient ⇄ Le patient en est informé
 ~ Dommage sans responsable, qui paie ? Vrai ou faux ?
 + La CCI peut être saisie ⇄ Le conseil de l’Ordre indemnise
 + Un arrêt de travail de 6 mois suffit ⇄ Un arrêt de travail d’un mois suffit
+~ Accident non fautif et réparation : quelles conditions ? Vrai ou faux ?
 
 @ r61-ssan-l-ine1
 = Inégalités sociales de santé : vrai ou faux ? ⇒ Évaluer
@@ -18013,6 +18031,7 @@ x La cacher protège le patient ⇄ Le patient en est informé
 ~ Vivre moins longtemps quand on est pauvre : vrai ou faux ?
 x Le système de soins explique l’essentiel ⇄ Les conditions de vie expliquent l’essentiel
 x L’écart d’espérance de vie est de 1 an ⇄ L’écart d’espérance de vie est de 13 ans chez l’homme
+~ Du manœuvre au cadre : que sait-on des écarts de santé ? Vrai ou faux ?
 
 @ r61-rech-l-jus1
 = Question de recherche : vrai ou faux ? ⇒ Évaluer
@@ -18020,6 +18039,7 @@ x L’écart d’espérance de vie est de 1 an ⇄ L’écart d’espérance de 
 ~ Question de recherche, de l’idée au protocole : vrai ou faux ?
 x Elle se rédige après les résultats ⇄ Elle se rédige avant le recueil
 x Le C de PICO désigne le coût ⇄ Le C de PICO désigne le comparateur
+~ Formuler ce que l’on cherche avant de recruter : quelles règles ? Vrai ou faux ?
 
 @ r61-algp-g3-tor1
 = Torsion d’annexe et échographie doppler : vrai ou faux ? ⇒ Vrai/Faux
@@ -18027,6 +18047,7 @@ x Le C de PICO désigne le coût ⇄ Le C de PICO désigne le comparateur
 ~ Douleur pelvienne aiguë, image et décision : vrai ou faux ?
 + Un kyste est souvent présent ⇄ Un stérilet est souvent présent
 + Des vomissements l’accompagnent ⇄ Des métrorragies abondantes l’accompagnent
+~ Pédicule ovarien enroulé : que valent image et Doppler ? Vrai ou faux ?
 
 @ r61-iug-w2-col1
 = Colonisation urinaire gravidique : vrai ou faux ? ⇒ Vrai/Faux
@@ -18034,6 +18055,7 @@ x Le C de PICO désigne le coût ⇄ Le C de PICO désigne le comparateur
 ~ ECBU positif et grossesse sans symptôme : vrai ou faux ?
 x Le seuil est de 10³ UFC/mL ⇄ Le seuil est de 10⁵ UFC/mL
 x Le dépistage débute au 8e mois ⇄ Le dépistage débute au 4e mois
+~ Bactériurie sans brûlure chez une future mère : que faire ? Vrai ou faux ?
 
 @ r61-rfoet-l-rou1
 = Rougeole pendant la grossesse : vrai ou faux ? ⇒ Évaluer
@@ -19755,12 +19777,14 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Malade qui court de médecin en médecin sans examen adapté : quel terme ?
 ~ Maladie rare non reconnue car mal explorée : comment dit-on ?
 - Refus de soins / Perte de chance / Faux négatif
+~ Dix ans de consultations sans nom sur la maladie : comment qualifie-t-on ce parcours ?
 
 @ r61-qs-d3-pdca1
 = Roue de Deming : contenu de l’étape « vérifier » ? ⇒ Mesurer les résultats
 ~ PDCA : que fait-on à l’étape Check ?
 ~ Roue de Deming, lettre C : quelle action ?
 - Former les équipes / Constituer le groupe de travail / Publier le protocole
+~ Cycle d’amélioration continue : après avoir agi, que doit faire l’équipe ?
 
 @ r61-gn-p-mx2
 = Acide folique en prévention : jusqu’à quel terme ? ⇒ 12 SA
@@ -20815,26 +20839,31 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Procédure amiable en CCI : caractéristiques ? ⇒ Gratuite ; Expertise prise en charge ; Avocat non obligatoire
 ~ CCI : comment se déroule la voie amiable ?
 ~ Saisir une CCI : quelles particularités ?
+~ Victime d’un accident médical qui évite le tribunal : qu’offre la commission ?
 
 @ r61-resp-x2-ale1
 = Aléa thérapeutique : caractéristiques ? ⇒ Accident médical sans faute ; Indemnisé par l’ONIAM ; Loi du 4 mars 2002
 ~ Qu’est-ce qu’un aléa thérapeutique et qui paie ?
 ~ Accident médical non fautif : que faut-il savoir ?
+~ Dommage lié au soin sans qu’on puisse accuser le médecin : quelles règles ?
 
 @ r61-cyme-e3-bil1
 = Aménorrhée secondaire, β-hCG négatifs : dosages de première intention ? ⇒ Prolactine ; FSH ; TSH
 ~ Plus de règles et test négatif : que doser ?
 ~ Aménorrhée secondaire hors grossesse : quels dosages d’abord ?
+~ Cycles interrompus, pas de grossesse : quelles hormones mesurer en premier ?
 
 @ r61-cyme-x2-bil1
 = Aménorrhée secondaire : bilan de première étape ? ⇒ β-hCG ; Prolactine ; FSH et œstradiol
 ~ Règles arrêtées depuis des mois : par quels examens commencer ?
 ~ Aménorrhée secondaire : quels premiers examens ?
+~ Quatre mois sans règles : que cocher sur la première ordonnance ?
 
 @ r61-ethi-vulnerable
 = Situations de vulnérabilité au sens éthique ? ⇒ Altération des facultés mentales ; Détenu ; Grande précarité sociale ; Mineur
 ~ Qui est vulnérable aux yeux de l’éthique ?
 ~ Personnes à protéger particulièrement : lesquelles ?
+~ Démence, prison, misère : quelles situations réclament une vigilance éthique ?
 
 @ r61-dage-pec-generale
 = Quels éléments évaluer d’emblée chez une femme enceinte de 30 SA douloureuse ? ⇒ Pression artérielle ; Rythme cardiaque fœtal ; Bandelette urinaire ; Palpation de l’utérus
@@ -22010,6 +22039,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Examen des caractéristiques génétiques : vrai ou faux ? ⇒ Consentement écrit, information de la parentèle, interdiction de discrimination
 ~ Test génétique d’un patient : vrai ou faux ?
 ~ Génétique : consentement et famille. Vrai ou faux ?
+~ Recherche d’une mutation familiale : quelles obligations ? Vrai ou faux ?
 
 @ lot-001-03
 = Vrai ou faux sur les effets de la relation médecin-malade ? ⇒ Elle influence l’observance
@@ -22464,16 +22494,19 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Associez chaque structure maladies rares à son rôle. ⇒ Centre de référence → expertise nationale
 ~ Réseau maladies rares : que fait chaque structure ?
 ~ CRMR, filière, PNDS : relie chacun à sa fonction.
+~ Maladie rare : à quelle structure s’adresser pour quel besoin ?
 
 @ lot-020-09
 = Associe chaque qualité d’une mesure à sa définition. ⇒ Validité : mesure ce qu’elle doit ; fiabilité : reproductible ; pertinence : utile à l’objectif
 ~ Mesure en recherche : que désigne chaque qualité ?
 ~ Validité, reproductibilité, minimisation : à chacune son sens.
+~ Mesurer juste, mesurer pareil, mesurer peu : quel terme pour quelle idée ?
 
 @ r61-rech-biais-avances
 = Associe chaque biais à sa situation typique. ⇒ Mémorisation : cas-témoins ; travailleur sain : cohorte professionnelle ; avance au diagnostic : dépistage
 ~ Biais : dans quelle situation survient chacun ?
 ~ Relie chaque biais à l’étude qui y expose.
+~ Étude faussée : quel nom de biais selon le contexte ?
 
 @ r61-gn-p-mx1
 = Petits maux de grossesse et mesure : appariez. ⇒ Appariement
@@ -23558,11 +23591,13 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Classez les étapes du bilan d’une aménorrhée secondaire. ⇒ β-hCG, puis prolactine, FSH, estradiol, TSH
 ~ Règles disparues : quel examen d’abord, puis lesquels ?
 ~ Ordonne les explorations d’une aménorrhée secondaire.
+~ Femme réglée jusque-là, plus rien depuis quatre mois : dans quel ordre explorer ?
 
 @ r61-cyme-j3-bil1
 = Aménorrhée secondaire : remettre la démarche dans l’ordre ⇒ Ordre
 ~ Femme qui n’a plus ses règles : quelle démarche ?
 ~ Aménorrhée secondaire : que faire d’abord, puis ensuite ?
+~ Disparition des règles à 30 ans : quelles étapes, de la première à la dernière ?
 
 @ r61-ivg-p-eta1
 = IVG : ordonnez les étapes. ⇒ Consultation d’information
@@ -26886,6 +26921,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quel décollement brutal du placenta tue le fœtus et menace la mère ?
 ~ 33 SA, tension à 160, douleur en coup de poignard : quel accident ?
 - Chorioamniotite / Cholestase / Placenta accreta
+~ Prééclampsie et utérus de bois : quelle complication placentaire ?
 
 @ r61-v71-026-10
 = HELLP et douleur de l’épaule droite : quelle complication du foie ? ⇒ Hématome sous-capsulaire
@@ -26898,12 +26934,14 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Rupture utérine pendant le travail : quel antécédent y a-t-il presque toujours ?
 ~ Deuxième accouchement, césarienne en 2022, douleur puis col vide : quel antécédent en cause ?
 - Fibrome isthmique / Prééclampsie / Hydramnios
+~ Déhiscence utérine en cours de travail : quel terrain opératoire la favorise ?
 
 @ r61-v71-026-12
 = Enceinte de 26 SA, fièvre et défense à droite : quelle urgence chirurgicale ? ⇒ Appendicite aiguë
 ~ Quelle urgence digestive opère-t-on le plus pendant la grossesse ?
 ~ 24 SA, 38,3 °C, vomit, douleur au-dessus de la fosse iliaque : que craindre ?
 - Mastite / Hernie hiatale / Diverticulite
+~ Douleur abdominale fébrile au deuxième trimestre : quelle cause chirurgicale est en tête ?
 
 @ r61-v71-013-10
 = Réanimation, cœur battant sous respirateur : comment affirmer le décès ? ⇒ Critères de mort encéphalique
@@ -27050,6 +27088,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Cauchemars, évitement et hypervigilance six semaines après une agression : quel trouble ?
 ~ Agressée en mai, elle évite la rue et sursaute en juillet : quel diagnostic ?
 - Trouble panique / Deuil pathologique / Trouble dépressif persistant
+~ Reviviscences plus d’un mois après un viol : comment nommer ce tableau ?
 
 @ r61-v71-012-27
 = Quel mécanisme psychique explique l’impression de sortir de son corps pendant l’agression ? ⇒ Dissociation
@@ -27074,6 +27113,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Sidération, honte et insomnie après un viol : quel danger vital évaluer ?
 ~ « Je n’ai plus envie d’être là », dit-elle au médecin : quel risque coter ?
 - Risque hémorragique / Risque allergique / Risque de dénutrition
+~ Victime d’agression sexuelle qui rentre seule ce soir : que coter avant de la laisser partir ?
 
 @ r61-v71-012-31
 = Prélèvements génétiques cervicaux : quel délai maximal après un rapport imposé ? ⇒ 5 jours
@@ -27220,12 +27260,14 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Qui instruit la réclamation d’un malade écarté pour sa couverture sociale ?
 ~ Refusée au téléphone à cause de l’AME : quel organisme saisir ?
 - Tribunal de commerce / Conseil régional / Ministère de l’Intérieur
+~ Discrimination par un cabinet envers un bénéficiaire de la C2S : qui prévenir ?
 
 @ r61-v71-011-03
 = Toilettes à 5 heures pour tous, sans discuter : quel principe caractérise cette violence ? ⇒ Règle placée avant la personne
 ~ Que se passe-t-il quand l’organisation prime sur le résident ?
 ~ Coucher à 18 heures pour arranger le planning : quel principe est à l’œuvre ?
 - Vengeance d’un soignant / Pénurie de médicaments / Erreur de diagnostic
+~ Violence dite institutionnelle en EHPAD : sur quelle inversion repose-t-elle ?
 
 @ r61-v71-011-04
 = Étudiants au bloc : que faut-il avant un examen gynécologique pédagogique ? ⇒ Accord de la patiente avant
@@ -27239,6 +27281,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quelle instance a succédé à la CRUQPC ?
 ~ Une fille se plaint de l’accueil de son père hospitalisé : quelle instance interne saisir ?
 - Comité de lutte contre la douleur / CLIN / Conseil de l’Ordre
+~ Réclamation contre un service hospitalier : quelle instance l’examine avec des représentants ?
 
 @ r61-v71-011-06
 = Nuit entière sans lit aux urgences après 75 ans : quel effet montré en 2023 ? ⇒ Mortalité accrue
@@ -27277,6 +27320,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Où débattre des repas et des animations d’un EHPAD ?
 ~ La fille d’une résidente veut peser sur l’organisation des repas : quelle instance ?
 - Conseil municipal / Conseil de quartier / Comité social et économique
+~ Établissement pour aînés dépendants : par quelle assemblée résidents et familles s’expriment-ils ?
 
 @ r61-v71-017-01
 = Parmi les cinq actes de télémédecine, lequel se pratique au 15 ? ⇒ Régulation médicale
@@ -27776,6 +27820,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quelle lésion liquidienne reste isolée sur le trajet inguinal d’un garçon ?
 ~ Tuméfaction ronde, indolore, distincte de la gonade, lumineuse à la lampe : quelle lésion ?
 - Varicocèle / Adénopathie / Lipome de l’aine
+~ Reliquat du canal péritonéo-vaginal entre l’aine et la bourse : de quoi s’agit-il ?
 
 @ r61-v71-008-05
 = Douleur moins traitée chez certains patients, sans intention : quel mécanisme cognitif ? ⇒ Biais implicite
@@ -28257,6 +28302,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quand revoir une accouchée pour l’examen gynécologique et la contraception ?
 ~ Accouchement simple fin octobre, demande quand revoir la sage-femme : quelle échéance ?
 - 3 à 4 jours / 5 à 6 mois / 12 à 14 semaines
+~ Suites de couches normales : dans quel délai programmer la consultation de contrôle ?
 
 @ r61-v71-035-07
 = Ménorragies et épistaxis chez une adolescente : quel bilan ? ⇒ Bilan d’hémostase
@@ -28319,6 +28365,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quel syndrome fait demander « sentez-vous le café ? » devant un retard pubertaire ?
 ~ 17 ans, aucun caractère sexuel, ne sent pas le gaz : quel syndrome ?
 - Syndrome de Sheehan / Syndrome de Turner / Syndrome de Morris
+~ Impubérisme et anosmie : quelle association syndromique ?
 
 @ r61-v71-042-16
 = Marathonienne, IMC à 17, règles absentes : quelle cause ? ⇒ Aménorrhée hypothalamique fonctionnelle
@@ -28332,6 +28379,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quel profil distingue une panne centrale d’une panne de l’ovaire ?
 ~ Règles absentes depuis un an, prise de sang d’allure basse partout : quel profil ?
 - Androgènes hauts / LH doublée / Inhibine haute
+~ Panne hypothalamo-hypophysaire d’une femme sans règles : à quoi ressemble le bilan ?
 
 @ r61-v71-043-05
 = Quel examen retire un polype de l’endomètre sous contrôle de la vue ? ⇒ Hystéroscopie

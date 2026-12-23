@@ -330,6 +330,7 @@ x Un ventre souple exclut le cancer ⇄ Un examen normal n’exclut pas le cance
 ~ Tumeur digestive : quel creux palper à la recherche d’un ganglion ?
 ~ Où chercher l’adénopathie d’un cancer digestif avancé ?
 - Occipitale / Sous-mentale / Rétro-auriculaire
+~ Ganglion de Troisier : à quel endroit le palpe-t-on ?
 
 @ r61-v70-301-05
 = Toucher rectal : tumeur palpable à quelle distance maximale de la marge ? ⇒ 7 à 8 cm
@@ -590,6 +591,7 @@ x Un ventre souple exclut le cancer ⇄ Un examen normal n’exclut pas le cance
 = Associe l’épaisseur du mélanome à la marge d’exérèse recommandée. ⇒ In situ 0,5 cm ; ≤ 1 mm : 1 cm ; 1 à 2 mm : 1 à 2 cm ; > 2 mm : 2 cm
 ~ Mélanome : combien de centimètres retirer selon l’épaisseur ?
 ~ Relie le Breslow à la marge.
+~ Reprise chirurgicale d’un mélanome : quelle largeur selon la profondeur ?
 
 @ r61-tcut-o-ka1
 = Kératoses actiniques : caractéristiques ? ⇒ Petites plaques érythémateuses rugueuses ; Mieux perçues à la palpation ; Zones photo-exposées
@@ -1328,6 +1330,7 @@ x Le CHC naît surtout sur foie sain ⇄ Le CHC naît surtout sur cirrhose
 = Situations à risque de carcinome hépatocellulaire justifiant une surveillance ? ⇒ Cirrhose ; Hépatite B chronique sans cirrhose d’origine africaine ; Hémochromatose C282Y avec fibrose sévère ; Stéatohépatite avec fibrose avancée
 ~ Qui doit passer une échographie du foie tous les six mois ?
 ~ Quels patients risquent un cancer du foie ?
+~ Échographie hépatique semestrielle : quels malades du foie y soumettre ?
 
 @ r61-tfoie-s-chc1
 = Nodule sur cirrhose avec wash-in artériel et wash-out portal : diagnostic ? ⇒ Carcinome hépatocellulaire
@@ -1568,6 +1571,7 @@ x Le dépistage s’arrête après guérison d’une hépatite C ⇄ Le dépista
 ~ CHC superficiel et collapsus : que s’est-il passé ?
 ~ Quelle urgence hémorragique complique un CHC ?
 - Colique hépatique / Pancréatite / Encéphalopathie
+~ Tumeur du foie sous la capsule, ventre dur et hypotension : quel accident ?
 
 @ r61-v70-304-12
 = Greffe pour CHC : critères de Milan pour un nodule unique ? ⇒ 5 cm au plus
@@ -2518,11 +2522,13 @@ x Une tumeur de l’os se biopsie n’importe où ⇄ La biopsie se fait en cent
 ~ Adénocarcinome du poumon : que voit-on sur la radio ?
 ~ Quelle image donne le plus souvent un adénocarcinome bronchique ?
 - Miliaire diffuse / Niveau hydroaérique
+~ Cancer bronchique du non-fumeur : quel aspect et quel siège sur le cliché ?
 
 @ r61-kbp-b-rp3
 = Signes radiographiques d’extension d’un cancer bronchique ? ⇒ Épanchement pleural ; Lyse costale ; Élargissement médiastinal
 ~ Radio d’un cancer du poumon : quels signes montrent qu’il s’étend ?
 ~ Tumeur bronchique étendue : que voit-on au-delà du nodule ?
+~ Cliché d’un cancer bronchique : quelles anomalies à distance de la tumeur ?
 
 @ r61-kbp-c3-verre1
 = Nodule pulmonaire solide spiculé de 25 mm : conduite ? ⇒ TEP-scanner et preuve histologique
@@ -3049,6 +3055,7 @@ x Le cannabis fumé est sans effet ⇄ Le cannabis fumé augmente le risque
 ~ Nodule ou masse pulmonaire : quelle limite de diamètre ?
 ~ À partir de quel diamètre un nodule du poumon change-t-il de nom ?
 - 8 mm / 6 cm / 15 mm
+~ Lésion pulmonaire arrondie : au-delà de quel diamètre le mot nodule ne convient plus ?
 
 @ r61-v69-309-04
 = Biopsie pulmonaire à travers la paroi : quelle complication la plus fréquente ? ⇒ Pneumothorax
@@ -3174,12 +3181,14 @@ x Le cannabis fumé est sans effet ⇄ Le cannabis fumé augmente le risque
 ~ Nodule à contours en étoile : quelle nature craindre ?
 ~ Que traduit un bord spiculé sur un nodule pulmonaire ?
 - Kyste simple / Hamartome / Infection guérie
+~ Prolongements fins autour d’un nodule du poumon : que faut-il redouter ?
 
 @ r61-v70-309-20
 = Tumeur excavée du poumon chez un fumeur : quel type histologique ? ⇒ Épidermoïde
 ~ Cavité à paroi épaisse et irrégulière : quel cancer ?
 ~ Quel cancer bronchique mime un abcès ?
 - Lépidique / Mésothélial / Grandes cellules bénignes
+~ Caverne tumorale proximale chez un grand fumeur : quelle histologie ?
 
 @ r61-v70-309-21
 = Radiographie : quel signe de paroi suggère un envahissement ? ⇒ Lyse costale
@@ -3198,6 +3207,7 @@ x Le cannabis fumé est sans effet ⇄ Le cannabis fumé augmente le risque
 ~ Tumeur opérable de 3 cm : quel bilan d’extension corps entier ?
 ~ Quel examen métabolique stadifie le cancer du poumon ?
 - Radiographie du bassin / IRM cardiaque / Mammographie
+~ Avant d’opérer un cancer bronchique : quel examen au glucose marqué ?
 
 @ r61-v70-309-24
 = Pièce tumorale bronchique : pourquoi chercher ALK ou EGFR ? ⇒ Choisir une thérapie ciblée
@@ -3883,6 +3893,7 @@ x Une scintigraphie est faite d’emblée ⇄ Le bilan dépend du niveau de risq
 ~ Vers quel âge découvre-t-on le plus souvent un cancer prostatique ?
 ~ Quel est l’âge typique d’un homme chez qui l’on trouve un cancer de la prostate ?
 - Environ 35 ans / Environ 50 ans / Environ 90 ans
+~ Annonce d’un cancer prostatique : quel âge a le patient moyen ?
 
 @ r61-v69-310-05
 = Quelle hormone stimule la croissance du cancer de la prostate ? ⇒ Testostérone
@@ -3944,18 +3955,21 @@ x Une scintigraphie est faite d’emblée ⇄ Le bilan dépend du niveau de risq
 ~ Père atteint d’un cancer prostatique : de combien le risque augmente-t-il ?
 ~ Quel facteur multiplie le risque quand un seul parent proche est atteint ?
 - 15 / 50 / 8
+~ Un seul parent du premier degré touché : par combien multiplier le risque prostatique ?
 
 @ r61-v70-310-05
 = Hypertrophie bénigne : augmente-t-elle le risque de cancer de la prostate ? ⇒ Non, sans lien démontré
 ~ Adénome de prostate connu : le risque de cancer est-il accru ?
 ~ L’adénome se transforme-t-il en cancer ?
 - Oui, sous alphabloquant / Oui, dans un cas sur deux
+~ Grosse prostate bénigne : faut-il craindre davantage un cancer ?
 
 @ r61-v70-310-06
 = Avant quel âge le cancer de la prostate est-il exceptionnel ? ⇒ 40 ans
 ~ Cancer de la prostate : quel âge en dessous duquel on n’y pense guère ?
 ~ Quel seuil d’âge marque le début du risque de cancer prostatique ?
 - 55 ans / 75 ans / 65 ans
+~ Homme jeune : jusqu’à quel âge un cancer prostatique est-il rarissime ?
 
 @ r61-v70-310-07
 = Quel syndrome du côlon peut aussi augmenter le risque de cancer de la prostate ? ⇒ Syndrome de Lynch
@@ -3987,6 +4001,7 @@ x Une scintigraphie est faite d’emblée ⇄ Le bilan dépend du niveau de risq
 ~ Un homme de 60 ans sera-t-il invité par courrier au dosage du PSA ?
 ~ Le PSA fait-il l’objet d’un programme national ?
 - Oui, avec un colis / Non, réservé aux hôpitaux / Oui, après 75 ans
+~ PSA et campagne nationale d’invitations : la France en a-t-elle une ?
 
 @ r61-v70-310-12
 = Après quel âge la détection du cancer de la prostate n’est-elle plus utile ? ⇒ 75 ans
@@ -5102,6 +5117,7 @@ x Il donne déjà des métastases ⇄ Il ne donne pas de métastases
 ~ Tumeur du sein de plus de 5 cm avec ganglion : quel bilan ?
 ~ Cancer du sein localement avancé : comment chercher des métastases ?
 - Marqueurs tumoraux seuls / Coloscopie
+~ Tumeur mammaire de 6 cm, ganglion axillaire : quels examens du corps entier ?
 
 @ r61-sein-b-ext2
 = Cancer du sein : indication de l’IRM mammaire ? ⇒ Seins denses, doute sur l’étendue
@@ -5114,6 +5130,7 @@ x Il donne déjà des métastases ⇄ Il ne donne pas de métastases
 ~ Cancer du sein : que veut dire T4 ?
 ~ Quel envahissement classe un cancer du sein en T4 ?
 - Métastase hépatique / Tumeur > 5 cm
+~ Peau d’orange ou côte envahie : à quoi correspond le stade T4 du sein ?
 
 @ r61-sein-biopsie-tech
 = Associe chaque anomalie à la technique de prélèvement. ⇒ Masse : microbiopsie échoguidée ; calcifications : macrobiopsie stéréotaxique
@@ -5166,6 +5183,7 @@ x Une seule lecture suffit ⇄ Une seconde lecture est prévue
 ~ Sur 100 cancers du sein, combien viennent d’un gène hérité ?
 ~ Cancer du sein : quelle part est due à une mutation familiale ?
 - Plus de 80 % / Environ 95 %
+~ BRCA et gènes apparentés : quelle part des cancers du sein expliquent-ils ?
 
 @ r61-sein-e-rec1
 = Cancer du sein traité : délai de survenue possible d’une récidive ? ⇒ Plus de 10 ans
@@ -5797,6 +5815,7 @@ x Le tamoxifène protège de la phlébite ⇄ Le tamoxifène augmente le risque 
 ~ Quand programmer une mammographie chez une femme réglée ?
 ~ Seins douloureux avant les règles : à quel moment du cycle faire la mammographie ?
 - N’importe quel jour douloureux / Deuxième moitié / Au 28e jour
+~ Règles le 1er du mois : dans quelle partie du cycle prévoir ce cliché des seins ?
 
 @ r61-v69-312-18
 = Mammographie classée ACR 0 : que signifie-t-elle ? ⇒ Examen incomplet
@@ -5816,6 +5835,7 @@ x Le tamoxifène protège de la phlébite ⇄ Le tamoxifène augmente le risque 
 ~ Porteuse d’implants mammaires de 55 ans : que faire pour le dépistage ?
 ~ Implants et dépistage du sein : quelle réponse donner ?
 - Non, IRM chaque mois / Oui, sous anesthésie / Non, palpation seule
+~ Implants en silicone à 52 ans : peut-on participer au dépistage organisé ?
 
 @ r61-v69-312-21
 = Mammographie ACR 5 : quelle probabilité de cancer ? ⇒ Au moins 95 %
@@ -6140,6 +6160,7 @@ x Le tamoxifène protège de la phlébite ⇄ Le tamoxifène augmente le risque 
 ~ Que demander à la patiente avant une mammographie ?
 ~ Quel produit cosmétique peut simuler des microcalcifications ?
 - Jeûne strict / Vernis à ongles / Maquillage
+~ Rendez-vous de mammographie ce matin : quelle consigne de toilette donner ?
 
 @ r61-v70-312-37
 = Mammographie : quelles microcalcifications sont suspectes ? ⇒ Fines, irrégulières, groupées
@@ -6152,18 +6173,21 @@ x Le tamoxifène protège de la phlébite ⇄ Le tamoxifène augmente le risque 
 ~ Masse aux bords en étoile sur la mammographie : que décrire ?
 ~ Quel type de contour signe la malignité mammaire ?
 - Image en halo clair / Lobulation douce / Niveau liquide
+~ ACR 5 : quel aspect du sein justifie ce classement ?
 
 @ r61-v70-312-39
 = ACR 1 : que signifie ce classement ? ⇒ Mammographie normale
 ~ Compte rendu ACR 1 : que dire à la patiente ?
 ~ Que conclut un compte rendu classé ACR 1 ?
 - Lésion très suspecte / Surveillance à 6 mois / Densité extrême
+~ Lettre de résultat avec le chiffre 1 de la classification ACR : que retenir ?
 
 @ r61-v70-312-40
 = Allaitement et nodule du sein : quelle imagerie d’abord ? ⇒ Échographie
 ~ Femme qui allaite et palpe une masse : quel examen ?
 ~ Quelle imagerie privilégier dans un sein lactant ?
 - Radiographie du thorax / Thermographie
+~ Masse du sein pendant l’allaitement : par quelle imagerie débuter ?
 
 @ r61-v70-312-41
 = Mammographie : dose de rayons comparable à combien d’exposition naturelle ? ⇒ Quelques semaines
@@ -6188,6 +6212,7 @@ x Le tamoxifène protège de la phlébite ⇄ Le tamoxifène augmente le risque 
 ~ Nodule palpé avant 30 ans : quelle imagerie en premier ?
 ~ Quelle imagerie sans rayons convient à un sein dense ?
 - Galactographie / TEP / Scintigraphie
+~ Boule mobile du sein à 24 ans : par quelle imagerie commencer ?
 
 @ r61-v70-312-45
 = Microbiopsie du sein : sous quelle anesthésie ? ⇒ Locale
@@ -6224,6 +6249,7 @@ x Le tamoxifène protège de la phlébite ⇄ Le tamoxifène augmente le risque 
 ~ Petite tumeur du sein, aisselle libre : quels examens à distance ?
 ~ Que prescrire pour chercher des métastases d’une tumeur de 12 mm ?
 - Coloscopie / Fibroscopie
+~ Nodule malin du sein de 9 mm, ganglions indemnes : quelles images à distance ?
 
 @ r61-v70-312-51
 = TNM du sein : quelle taille correspond à T2 ? ⇒ Plus de 2 à 5 cm
@@ -7033,6 +7059,7 @@ x Les réticulocytes sont très élevés ⇄ Les réticulocytes sont bas
 = Thrombocytose : causes réactionnelles à éliminer avant la TE ? ⇒ Carence martiale ; Syndrome inflammatoire ; Asplénie
 ~ Plaquettes hautes : que chercher avant une maladie de la moelle ?
 ~ Quelles causes banales font monter les plaquettes ?
+~ 650 G/L de plaquettes : quelles explications non clonales écarter ?
 
 @ r61-smp-classif
 = Associez chaque syndrome myéloprolifératif à sa lignée principalement augmentée. ⇒ Polyglobulie de Vaquez → globules rouges
@@ -7967,6 +7994,7 @@ x Le VIH ne se teste pas ⇄ Le VIH se teste
 ~ Rein du myélome : comment les tubes se bouchent-ils ?
 ~ Chaînes légères dans le tubule : que se passe-t-il ?
 - Cristaux d’acide urique / Infiltration par les plasmocytes
+~ Chaînes légères filtrées en excès : comment forment-elles des bouchons ?
 
 @ r61-mye-d-rx1
 = Lacune de myélome : aspect radiographique ? ⇒ Lyse à l’emporte-pièce sans liseré
@@ -7996,6 +8024,7 @@ x Le VIH ne se teste pas ⇄ Le VIH se teste
 = Associer chaque atteinte rénale du myélome à son mécanisme ⇒ Appariement
 ~ Relie chaque atteinte du rein à son mécanisme dans le myélome.
 ~ Myélome : quel dégât du rein, par quel moyen ?
+~ Cylindres, amylose, dépôts : comment chacun abîme-t-il le rein d’un myélome ?
 
 @ r61-mye-j-ren1
 = Néphropathie à cylindres myélomateux : vrai ou faux ? ⇒ Favorisée par la déshydratation
@@ -8379,6 +8408,7 @@ x Les AINS sont permis au 3e trimestre ⇄ Les AINS sont interdits dès 24 SA
 ~ Patient hésitant entre deux traitements : quel support lui donner ?
 - Fiche de liaison / Notice du scanner / Ordonnance type
 ~ Dépistage du cancer de la prostate à discuter : quel document partager avec le patient ?
+~ Choisir avec le patient, preuves à l’appui : quel type de document utiliser ?
 
 @ r61-v70-322-04
 = Obésité : quel volume de distribution pour un médicament lipophile ? ⇒ Augmenté
@@ -8742,6 +8772,7 @@ x Les AINS sont permis au 3e trimestre ⇄ Les AINS sont interdits dès 24 SA
 = Non-observance : comportements possibles chez un même patient ? ⇒ Arrêt par crainte des effets indésirables ; Observance de façade avant consultation ; Vacances thérapeutiques ; Erreurs de compréhension
 ~ Mal prendre son traitement : sous quelles formes ?
 ~ Non-observance : quels visages ?
+~ Traitement mal suivi : quelles attitudes différentes un malade peut-il avoir ?
 
 @ r61-v70-324-01
 = Quel outil compte les prises à la semaine pour aider l’observance ? ⇒ Pilulier
@@ -10276,6 +10307,7 @@ x Elles améliorent la mémoire ⇄ Elles peuvent troubler la mémoire
 ~ Spironolactone : quel trouble ionique surveiller ?
 ~ Antagoniste de l’aldostérone : quelle anomalie biologique craindre ?
 - Hypomagnésémie / Hypophosphatémie
+~ Spironolactone chez un insuffisant rénal : quel résultat sanguin redouter ?
 
 @ r61-med-d-diu2
 = Thiazidiques : effets indésirables ? ⇒ Hyponatrémie ; Hypokaliémie ; Hyperuricémie
@@ -10304,6 +10336,7 @@ x Elles améliorent la mémoire ⇄ Elles peuvent troubler la mémoire
 = Amlodipine : effets indésirables ? ⇒ Œdèmes des membres inférieurs ; Céphalées ; Tachycardie réflexe
 ~ Amlodipine : de quoi les patients se plaignent-ils ?
 ~ Inhibiteur calcique vasodilatateur : quels effets gênants ?
+~ Comprimé antihypertenseur vasodilatateur : quels désagréments le patient signale-t-il ?
 
 @ r61-med-d-icc2
 = Vérapamil : contre-indication cardiaque ? ⇒ IC à FEVG réduite
@@ -10328,6 +10361,7 @@ x Elles améliorent la mémoire ⇄ Elles peuvent troubler la mémoire
 ~ Simvastatine : quel antibiotique ne pas ajouter ?
 ~ Statine et muscles détruits : quelle interaction ?
 - Fosfomycine / Pénicilline V
+~ Urines foncées et crampes sous simvastatine : quel macrolide a été ajouté ?
 
 @ r61-med-d-stat2
 = Myalgies sous statine : seuil de CPK imposant l’arrêt ? ⇒ > 5 N
@@ -10888,12 +10922,14 @@ x Le sport augmente le besoin d’insuline ⇄ Le sport diminue le besoin d’in
 ~ Quel segment rénal est la cible des diurétiques les plus puissants ?
 ~ NKCC2 bloqué : dans quelle partie du néphron ?
 - Glomérule / Uretère
+~ Diurétique puissant de l’œdème pulmonaire : où dans le tubule ?
 
 @ r61-v70-330-05
 = Furosémide IV : délai d’action ? ⇒ Quelques minutes
 ~ OAP : en combien de temps agit un diurétique de l’anse IV ?
 ~ Quel délai avant la diurèse après injection de furosémide ?
 - 12 heures / 2 jours / 1 semaine
+~ Furosémide injecté à l’instant : quand les urines arrivent-elles ?
 
 @ r61-v70-330-06
 = Bêtabloquant : quel danger à l’arrêt brutal chez un coronarien ? ⇒ Rebond angineux
@@ -10918,12 +10954,14 @@ x Le sport augmente le besoin d’insuline ⇄ Le sport diminue le besoin d’in
 ~ Créatinine qui monte sous ramipril : jusqu’à quel pourcentage poursuivre ?
 ~ Quel seuil de hausse de créatinine fait arrêter un IEC ?
 - 5 % / 150 % / 75 %
+~ Ramipril débuté il y a dix jours : quelle hausse de créatinine accepter ?
 
 @ r61-v70-330-10
 = Amlodipine : à quelle classe appartient-elle ? ⇒ Dihydropyridine
 ~ Quelle famille d’inhibiteurs calciques est vasosélective ?
 ~ Nifédipine, lercanidipine, amlodipine : quelle famille ?
 - Dérivé nitré / Xanthine / Thiazidique
+~ Amlodipine et nicardipine : quel nom de famille chimique partagent-elles ?
 
 @ r61-v70-330-11
 = Quel inhibiteur calcique donne une constipation marquée ? ⇒ Vérapamil
@@ -13453,6 +13491,7 @@ x On assoit le blessé pour l’examiner ⇄ On garde le blessé allongé, tête
 ~ Œil dur et poussé en avant après un coup : quel geste sans attendre ?
 ~ L’hématome derrière l’œil écrase le nerf : comment le libérer ?
 - Ponction du vitré / Scanner puis avis à 24 heures
+~ Orbite sous tension, pupille qui ne réagit plus : quelle incision immédiate ?
 
 @ r61-tf-g3-mand1
 = Fracture parasymphysaire bilatérale de la mandibule : risque vital ? ⇒ Glossoptose avec obstruction
@@ -13776,6 +13815,7 @@ x Tout enfant a un scanner ⇄ Le scanner se réserve aux enfants à risque
 = Quelles urgences vitales rechercher d’emblée chez un traumatisé facial ? ⇒ Obstruction des voies aériennes ; Hémorragie abondante ; Lésion du rachis cervical
 ~ Visage écrasé : quelles urgences chercher en premier ?
 ~ Traumatisé de la face : qu’est-ce qui peut tuer tout de suite ?
+~ Face fracassée : quels dangers mortels écarter avant de soigner le visage ?
 
 @ r61-tf-v-breche
 = Brèche ostéoméningée après traumatisme facial : vrai ou faux ? ⇒ Rhinorrhée claire, risque de méningite
@@ -14043,6 +14083,7 @@ x La vision est perdue d’emblée ⇄ La vision est en général conservée
 ~ Hématome derrière l’œil : pourquoi peut-on devenir aveugle ?
 ~ Sang dans l’orbite et vision qui baisse : par quel mécanisme ?
 - Hémorragie du vitré / Cataracte traumatique
+~ Orbite pleine de sang : comment la vue se perd-elle ?
 
 @ r61-tf-z2-orb1
 = Fracture du plancher de l’orbite : imagerie ? ⇒ Scanner en coupes coronales
@@ -14354,12 +14395,14 @@ x La vision est perdue d’emblée ⇄ La vision est en général conservée
 ~ Nez qui coule clair après un choc : quelle manœuvre le révèle ?
 ~ Quelle posture provoque l’écoulement d’une brèche antérieure ?
 - Bras levés / Debout, immobile
+~ Liquide clair par une narine après un choc : quelle attitude le fait couler ?
 
 @ r61-v70-335-29
 = Brèche ostéoméningée persistante : quel vaccin ? ⇒ Pneumocoque
 ~ Fuite de LCR : contre quel germe vacciner ?
 ~ Quelle vaccination protège un porteur de brèche de la base du crâne ?
 - Typhoïde / BCG / Zona
+~ Écoulement clair persistant du nez : quelle bactérie cibler par la vaccination ?
 
 @ r61-v70-335-30
 = Que montre le scanner d’une brèche ostéoméningée récente ? ⇒ Pneumencéphalie
@@ -14378,12 +14421,14 @@ x La vision est perdue d’emblée ⇄ La vision est en général conservée
 ~ Bosse du cuir chevelu avant 2 ans : quelle localisation est à risque ?
 ~ Quel hématome du scalp fait craindre une fracture chez le bébé ?
 - Palpébral / Labial
+~ Bébé tombé de la table à langer : quelle bosse impose un scanner ?
 
 @ r61-v70-335-33
 = Enfant à risque intermédiaire : combien de temps surveiller après le choc ? ⇒ 4 à 6 heures
 ~ PECARN intermédiaire sans scanner : quelle durée d’observation ?
 ~ Quelle durée d’observation peut remplacer le scanner chez l’enfant ?
 - 1 semaine / 1 mois / 5 jours
+~ Choc léger chez un enfant de 5 ans : jusqu’à quand le garder sous surveillance ?
 
 @ r61-v70-335-34
 = Hématome sous-dural et hémorragies rétiniennes d’un nourrisson : que suspecter ? ⇒ Bébé secoué
@@ -14397,6 +14442,7 @@ x La vision est perdue d’emblée ⇄ La vision est en général conservée
 ~ Choc temporal, lucidité puis coma : quel hématome ?
 ~ Quel saignement artériel suit une fracture de l’écaille temporale ?
 - Céphalhématome / Pétéchial / Orbitaire
+~ Artère méningée moyenne déchirée : quel type de saignement ?
 
 @ r61-v70-335-36
 = Écoulement nasal clair après un choc facial : quel dosage l’identifie ? ⇒ Bêta-2-transferrine
@@ -14616,6 +14662,7 @@ x La vision est perdue d’emblée ⇄ La vision est en général conservée
 = Hypoglycémie aux sulfamides : particularités de prise en charge ? ⇒ Surveillance prolongée ; Perfusion glucosée continue ; Éviter le glucagon
 ~ Sulfamide et hypoglycémie : quelles précautions ?
 ~ Hypoglycémie sous gliclazide : que faire de particulier ?
+~ Malaise hypoglycémique sous glimépiride : en quoi la conduite diffère-t-elle ?
 
 @ r61-coma-h3-ex1
 = Coma fébrile : séquence des examens en urgence ? ⇒ Antibiothérapie avant imagerie si ponction différée ; EEG si état de mal non convulsif suspecté ; Ponction lombaire après imagerie si HTIC
@@ -14823,6 +14870,7 @@ x Une bouche intacte exclut une brûlure de l’œsophage ⇄ Une bouche intacte
 = Intoxication alcoolique aiguë : que rechercher ou prévenir ? ⇒ Hypoglycémie ; Traumatisme crânien associé ; Vitamine B1 si alcoolodépendance
 ~ Patient ivre aux urgences : à quoi faire attention ?
 ~ Ivresse aiguë : quels pièges et préventions ?
+~ Alcoolémie à 2,8 g/L aux urgences : quels dangers ne pas manquer ?
 
 @ r61-flumazenil
 = Antidote des benzodiazépines ? ⇒ Flumazénil
@@ -14993,6 +15041,7 @@ x Une bouche intacte exclut une brûlure de l’œsophage ⇄ Une bouche intacte
 ~ Patient ivre qui ne se réveille pas alors que l’alcool baisse : que penser ?
 ~ Coma attribué à l’alcool mais trop long : que faire ?
 - Attendre le lendemain matin / Injecter du flumazénil et observer
+~ Toujours inconscient alors que son alcoolémie est redescendue : quelle décision ?
 
 @ r61-tox-d-alc2
 = Ivresse aiguë avec plaie du scalp : examen ? ⇒ Scanner cérébral
@@ -15962,6 +16011,7 @@ x Parler du suicide donne l’idée ⇄ Parler du suicide ne donne pas l’idée
 ~ Patient ivre agressif : que faire avant d’injecter un sédatif ?
 ~ Quel réflexe diagnostique précède la sédation d’une ivresse ?
 - Appeler un avocat / Faire marcher
+~ Ivresse violente à calmer : quelle démarche précède le neuroleptique ?
 
 @ r61-v70-337-33
 = Vitesse d’élimination de l’alcool sanguin chez l’adulte ? ⇒ 0,10 à 0,15 g/L par heure
@@ -15975,6 +16025,7 @@ x Parler du suicide donne l’idée ⇄ Parler du suicide ne donne pas l’idée
 ~ Patient dégrisé aux urgences : quel critère de sortie ?
 ~ Quelle condition permet le retour après une ivresse ?
 - À l’aube / Après signature seule / Quand il le demande
+~ Après une nuit de dégrisement : que faut-il constater avant le départ ?
 
 @ r61-v70-337-35
 = Nuage toxique : comment se placer par rapport au vent ? ⇒ Dos au vent
@@ -16706,12 +16757,14 @@ x Une diarrhée exclut le diagnostic ⇄ Une diarrhée peut en faire partie
 ~ Bébé qui devient mou après son premier biberon de lait de vache : quel signe ?
 ~ Quel signe non verbal évoque une anaphylaxie chez un nourrisson ?
 - Hyperactivité / Fou rire
+~ Nourrisson qui vient de goûter l’arachide : quel comportement fait injecter ?
 
 @ r61-v70-338-03
 = Anaphylaxie de l’enfant : quelle cause domine ? ⇒ Aliments
 ~ Enfant en choc allergique : quel type de déclencheur est le plus probable ?
 ~ Quelle famille d’allergènes provoque le plus d’anaphylaxies avant 15 ans ?
 - Acariens / Pollens / Poils de chat
+~ Choc allergique avant 15 ans : quelle origine arrive en tête ?
 
 @ r61-v70-338-04
 = Tryptase : à quel moment le premier prélèvement ? ⇒ 30 min à 2 heures
@@ -16969,12 +17022,14 @@ x Une diarrhée exclut le diagnostic ⇄ Une diarrhée peut en faire partie
 = SCA sans sus-ST : niveau de risque et délai de coronarographie. ⇒ Appariement
 ~ SCA sans sus-ST : quel risque, quel délai ?
 ~ Relie chaque niveau de risque au délai de la coronarographie.
+~ Troponine positive sans sus-décalage : sous combien d’heures explorer les coronaires ?
 
 @ r61-sca-c-rev2
 = Lésions pluritronculaires complexes : revascularisation discutée ? ⇒ Pontage en Heart Team
 ~ Trois artères très malades : quelle solution discuter en équipe ?
 ~ Lésions coronaires complexes et diffuses : quelle solution discuter ?
 - Greffe cardiaque / Thrombectomie seule
+~ Tronc commun et trois vaisseaux chez un diabétique : quelle option chirurgicale ?
 
 @ r61-sca-complications
 = Associe chaque complication de l’infarctus à sa période typique. ⇒ Arythmie ventriculaire : premières heures ; péricardite tardive : semaines
@@ -17815,6 +17870,7 @@ x Le tabac ne joue pas avant 50 ans ⇄ Le tabac est la première cause avant 50
 = Associe chaque cause d’infarctus cérébral à son examen clé. ⇒ Athérome : écho-doppler ; cardiopathie emboligène : ECG et Holter ; dissection : angio-IRM
 ~ AVC ischémique : quel examen trouve quelle cause ?
 ~ Relie chaque cause d’infarctus cérébral à l’examen qui la montre.
+~ Carotide, oreillette, dissection : comment prouver chaque origine d’un infarctus cérébral ?
 
 @ r61-avc-f3-fdr1
 = Facteur de risque modifiable le plus important de l’AVC ? ⇒ Hypertension artérielle
@@ -17838,6 +17894,7 @@ x Le tabac ne joue pas avant 50 ans ⇄ Le tabac est la première cause avant 50
 = Ordonne la prise en charge d’une suspicion d’AVC. ⇒ Appel du 15 → imagerie cérébrale → revascularisation → unité neurovasculaire
 ~ Suspicion d’AVC : que se passe-t-il, dans l’ordre ?
 ~ De l’appel au lit d’UNV : remets les étapes en ordre.
+~ Hémiplégie il y a une heure : quel parcours de soins, étape par étape ?
 
 @ r61-avc-g-bil1
 = Hématome cérébral lobaire chez un patient jeune normotendu : examen étiologique ? ⇒ Angio-IRM ou angioscanner
@@ -18299,6 +18356,7 @@ x On fait baisser la tension sous 120 ⇄ La tension est respectée au début
 = Message d’alerte VITE : associe chaque lettre à sa signification. ⇒ V : visage paralysé
 ~ VITE : que veut dire chaque lettre ?
 ~ Relie chaque lettre de VITE à son sens.
+~ Affiche grand public sur l’AVC : que rappelle chacune des lettres ?
 
 @ r61-avc-x-pre3
 = Régulation d’une suspicion d’AVC : informations à recueillir ? ⇒ Heure de début des symptômes ; Dernière heure vu normal ; Traitements anticoagulants ; Glycémie capillaire
@@ -18637,18 +18695,21 @@ x Elle ne montre pas le sang ⇄ La séquence T2* montre le sang
 ~ Grand public : quels trois signes simples font appeler pour un AVC ?
 ~ Que tester chez un proche suspect d’AVC ?
 - Jambes, dos, cou / Mémoire, humeur, sommeil / Goût, odorat, toucher
+~ Test préhospitalier de l’AVC : quels trois éléments examine-t-on ?
 
 @ r61-v70-340-28
 = AVC probable à domicile : comment installer le patient ? ⇒ Allongé
 ~ En attendant le SMUR d’un AVC : quelle position ?
 ~ Quelle position maintient le débit cérébral avant l’hôpital ?
 - À genoux / Penché en avant / Au fauteuil
+~ Hémiplégie brutale au salon : assis ou autrement, en attendant les secours ?
 
 @ r61-v70-340-29
 = AVC avant l’hôpital : quel traitement ne pas donner sans imagerie ? ⇒ Aspirine
 ~ Hémiplégie à domicile : quel médicament s’abstenir de donner ?
 ~ Quel antithrombotique attend l’imagerie cérébrale ?
 - Sérum salé / Antiémétique / Insuline
+~ Hémiplégie récente, scanner pas encore fait : quel comprimé laisser dans la boîte ?
 
 @ r61-v70-340-30
 = PA à 190/100 mmHg pendant le transport d’un AVC : que faire ? ⇒ Respecter
@@ -18661,6 +18722,7 @@ x Elle ne montre pas le sang ⇄ La séquence T2* montre le sang
 ~ Bouche déviée et soif : un verre d’eau est-il permis ?
 ~ Faut-il laisser boire une victime d’AVC consciente ?
 - Oui, avec une paille / Non, sauf les médicaments / Oui, si elle avale
+~ Aphasie brutale : que dire à l’épouse qui veut lui faire avaler un café ?
 
 @ r61-v70-340-32
 = Hémorragie sous thrombolyse : quel délai pour débuter l’aspirine après altéplase ? ⇒ 24 heures
@@ -19501,6 +19563,7 @@ x Elle remplace le traitement de l’anévrisme ⇄ L’anévrisme doit être tr
 ~ Épileptique qui veut conduire : qui donne l’avis ?
 ~ Permis et épilepsie : quel médecin se prononce ?
 - Assureur / Moniteur d’auto-école
+~ Reprendre le volant après des crises : par quel professionnel faut-il passer ?
 
 @ r61-syn-e-sev1
 = Crise épileptique de sevrage alcoolique : délai après l’arrêt ? ⇒ Dans les 48 heures
@@ -19616,6 +19679,7 @@ x Elle remplace le traitement de l’anévrisme ⇄ L’anévrisme doit être tr
 = Crise convulsive généralisée : gestes immédiats ? ⇒ Protéger la tête ; Ne pas contenir les mouvements ; PLS après la crise ; Chronométrer
 ~ Quelqu’un convulse devant vous : que faire ?
 ~ Crise d’épilepsie dans la rue : quels bons gestes ?
+~ Secousses des quatre membres au supermarché : que faire en attendant ?
 
 @ r61-syn-m-int1
 = Perte de connaissance brève : éléments cliniques à rechercher ? ⇒ Pression couché et debout ; Auscultation cardiaque ; Morsure latérale de langue ; Circonstances
@@ -20213,6 +20277,7 @@ x Un scanner cérébral est souvent utile ⇄ Le scanner cérébral est rarement
 ~ Mâchoire serrée pendant une convulsion : faut-il l’ouvrir pour protéger la langue ?
 ~ Protéger la langue pendant une convulsion : un objet est-il utile ?
 - Oui, un crayon / Non, sauf chez l’enfant / Oui, un portefeuille
+~ Témoin d’une crise tonico-clonique : une cuillère dans la bouche, bonne idée ?
 
 @ r61-v70-342-13
 = Crise tonicoclonique : après combien de minutes parle-t-on d’état de mal ? ⇒ 5 minutes
@@ -20225,6 +20290,7 @@ x Un scanner cérébral est souvent utile ⇄ Le scanner cérébral est rarement
 ~ État de mal avec voie veineuse : combien de clonazépam ?
 ~ Quelle posologie de clonazépam arrête une crise prolongée ?
 - 0,01 mg / 20 mg / 5 g
+~ Cinq minutes de convulsions, 70 kg, perfusion posée : combien de clonazépam ?
 
 @ r61-v70-342-15
 = Hypoglycémie consciente : quelle quantité de sucre ? ⇒ 15 g
@@ -20249,6 +20315,7 @@ x Un scanner cérébral est souvent utile ⇄ Le scanner cérébral est rarement
 ~ Convulsion par hyponatrémie corrigée : un antiépileptique s’impose-t-il ?
 ~ Crise provoquée isolée : faut-il un traitement au long cours ?
 - Oui, en bithérapie / Non, sauf après 20 ans / Oui, dès la sortie
+~ Crise unique liée à une hypoglycémie : ordonnance au long cours ?
 
 @ r61-v70-342-19
 = État de mal résistant à deux benzodiazépines : quelle classe ensuite ? ⇒ Antiépileptique IV
@@ -20267,6 +20334,7 @@ x Un scanner cérébral est souvent utile ⇄ Le scanner cérébral est rarement
 ~ Épileptique équilibré : quel délai libre avant le permis B ?
 ~ Quel délai sans crise exige le permis de voiture ?
 - 1 semaine / 3 ans / 15 ans
+~ Conducteur épileptique de voiture : quel recul sans crise lui demande-t-on ?
 
 @ r61-v70-342-22
 = Test d’inclinaison : quelle syncope confirme-t-il ? ⇒ Vasovagale
@@ -22208,6 +22276,7 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 ~ Bébé en train de convulser : que sais-tu des bons gestes ?
 ~ Convulsion devant toi chez un nourrisson : tri du vrai et du faux.
 + Une benzodiazépine est donnée après 5 minutes ⇄ Une benzodiazépine est donnée après 30 minutes
+~ Secousses d’un bébé fébrile dans vos bras : quelles affirmations sont justes ?
 
 @ r61-conv-z-max
 = Diazépam intrarectal chez l’enfant : dose maximale par administration ? ⇒ 10 mg
@@ -22219,6 +22288,7 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 ~ Fièvre après une crise fébrile : pourquoi donner du paracétamol ?
 ~ Crise fébrile passée : quel est le vrai rôle du paracétamol ?
 - Raccourcit la crise en cours / Protège du risque d’épilepsie
+~ Mère qui veut éviter une nouvelle crise : qu’apporte réellement le paracétamol ?
 
 @ r61-conv-z-renouv
 = Crise persistante 5 minutes après une première benzodiazépine : conduite ? ⇒ Seconde dose de benzodiazépine
@@ -22249,12 +22319,14 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 ~ Parents inquiets après la première crise fébrile : quel risque annoncer ?
 ~ Quelle proportion d’enfants refait une crise lors d’une fièvre ?
 - Environ 5 % / Environ 60 % / 1 sur 1 000
+~ Crise fébrile à 18 mois : combien d’enfants sur cent en referont une ?
 
 @ r61-v70-346-04
 = Convulsion fébrile simple après un an : quel examen systématique ? ⇒ Aucun
 ~ Enfant de 2 ans, crise fébrile brève, examen normal : que prescrire ?
 ~ Quels examens après une crise fébrile typique ?
 - IRM / Fond d’œil / Dosage de vitamine D
+~ Crise fébrile de deux minutes à 3 ans, otite trouvée : quels examens ajouter ?
 
 @ r61-v70-346-05
 = Spasmes infantiles en flexion : quel antiépileptique donner en première intention ? ⇒ Vigabatrine
@@ -23214,6 +23286,7 @@ x L’iode est formellement interdit ⇄ L’iode reste possible si l’examen e
 ~ Créatinine haute sans antériorité : que mesurer à l’échographie ?
 ~ Quelle mesure sépare atteinte rénale récente et ancienne ?
 - Diamètre aortique / Échostructure du foie / Nombre de calices
+~ Échographie devant une créatinine à 400 : que regarder pour dater l’atteinte ?
 
 @ r61-v70-348-05
 = Femme anurique avec col utérin tumoral : quel mécanisme ? ⇒ Compression des deux uretères
@@ -24455,6 +24528,7 @@ x Un écho-Doppler est fait d’emblée ⇄ Un écho-Doppler se fait si une phl�
 ~ Rougeur de jambe depuis deux ans : quel critère manque pour ce syndrome ?
 ~ Quel critère temporel définit la grosse jambe rouge ?
 - Âge supérieur à 80 ans / Varices
+~ Dermohypodermite ou insuffisance veineuse : quel élément chronologique tranche ?
 
 @ r61-v70-350-02
 = Dermatoporose et jambe : quel hématome mime un érysipèle ? ⇒ Hématome disséquant
@@ -24467,6 +24541,7 @@ x Un écho-Doppler est fait d’emblée ⇄ Un écho-Doppler se fait si une phl�
 ~ Œdème unilatéral : quelle mesure noter à l’examen ?
 ~ Quelle mesure objective suit l’œdème d’une jambe rouge ?
 - Largeur du genou / Arche plantaire / Couleur des ongles
+~ Jambe rouge et gonflée : que mesurer au mètre ruban des deux côtés ?
 
 @ r61-v70-350-04
 = Jambe rouge et lipodermatosclérose : quelle maladie sous-jacente ? ⇒ Insuffisance veineuse chronique
@@ -24527,12 +24602,14 @@ x Un écho-Doppler est fait d’emblée ⇄ Un écho-Doppler se fait si une phl�
 ~ Placard de jambe sans bourrelet : est-ce typique de ce siège ?
 ~ Quelle fréquence a le bourrelet d’un érysipèle du membre inférieur ?
 - Signe de malignité / Obligatoire au diagnostic / Toujours purpurique
+~ Placard rouge de jambe : voit-on souvent un bord surélevé ?
 
 @ r61-v70-350-14
 = Photo d’érysipèle : quelle adénopathie chercher ? ⇒ Inguinale homolatérale
 ~ Placard de jambe : quel ganglion palper ?
 ~ Quel relais lymphatique gonfle dans une infection de la jambe ?
 - Cervicale / Mésentérique
+~ Dermohypodermite d’un membre inférieur : où chercher un ganglion sensible ?
 
 @ r61-v70-350-15
 = Photo de jambe : lésions vésiculeuses, suintantes, prurigineuses, bords émiettés : quel diagnostic ? ⇒ Eczéma de contact
@@ -26128,6 +26205,7 @@ x Le score de Matutes compte 10 points ⇄ Le score de Matutes compte 5 points
 ~ Corriger une hypoglycémie profonde : vrai ou faux ?
 x Un jus de fruit est donné ⇄ Du glucosé à 30 % est injecté
 x Le glucagon marche sous alcool ⇄ L’alcool gêne l’action du glucagon
+~ Ampoules de G30 pour un diabétique dans le coma : quelles règles ? Vrai ou faux ?
 
 @ r61-lam-m3-def1
 = Critères définissant une leucémie aiguë : vrai ou faux ? ⇒ Vrai/Faux
@@ -26149,6 +26227,7 @@ x Le glucagon marche sous alcool ⇄ L’alcool gêne l’action du glucagon
 ~ L’observance d’un traitement : vrai ou faux ?
 x Elle dépasse 90 % dans les maladies chroniques ⇄ Elle est d’environ 50 % dans les maladies chroniques
 x Multiplier les prises l’améliore ⇄ Réduire les prises l’améliore
+~ Prise régulière des médicaments : est-ce une qualité stable ? Vrai ou faux ?
 
 @ r61-avc-h3-pron1
 = Pronostic des AVC : vrai ou faux ? ⇒ Vrai/Faux
@@ -27453,6 +27532,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ R1 sur un compte rendu : que reste-t-il ?
 ~ Marges R1 : que comprendre ?
 - Ganglions envahis / Tumeur mal différenciée / Pièce non analysable
+~ Pièce opératoire colique notée R1 : que veut dire ce chiffre ?
 
 @ r61-llcx-c3-mbl1
 = Clone B < 5 G/L sans adénopathie ni cytopénie : diagnostic ? ⇒ Lymphocytose B monoclonale
@@ -27465,18 +27545,21 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Hypoglycémie sous gliclazide : pourquoi pas de glucagon ?
 ~ Glucagon et sulfamide : quel effet paradoxal ?
 - Il bloque l’absorption du sucre / Il dure plus de 24 heures / Il fait chuter la tension
+~ Glibenclamide et malaise à 0,35 g/L : pourquoi l’injection de glucagon est-elle déconseillée ?
 
 @ r61-smp-c-bio2
 = Hyperleucocytose à neutrophiles avec myélémie équilibrée : diagnostic ? ⇒ Leucémie myéloïde chronique
 ~ Globules blancs à 90 G/L avec myélémie et basophilie : que penser ?
 ~ Quelle hémopathie donne une myélémie harmonieuse et une grosse rate ?
 - Leucémie lymphoïde chronique / Thrombocytémie essentielle / Myélodysplasie
+~ Rate énorme, tous les stades granuleux dans le sang : quelle hémopathie ?
 
 @ r61-smp-c-bio4
 = Polyglobulie chez l’homme (OMS) : seuil d’hématocrite ? ⇒ > 49 %
 ~ À partir de quel hématocrite un homme est-il polyglobulique ?
 ~ Hématocrite masculin trop haut : quelle limite OMS ?
 - > 43 % / > 55 % / > 45 %
+~ Teint rouge et sang épais chez un homme : au-delà de quel hématocrite est-ce anormal ?
 
 @ r61-lam-g3-type1
 = Leucémie aiguë : examen déterminant la lignée myéloïde ou lymphoïde ? ⇒ Immunophénotypage en cytométrie de flux
@@ -28448,11 +28531,13 @@ x La dilution est faible ⇄ La dilution est extrême
 = Acteurs et facteurs influençant l’automédication ? ⇒ Le pharmacien ; L’entourage ; La publicité grand public ; Internet
 ~ Automédication : qui et quoi l’influencent ?
 ~ Se soigner seul : quelles influences ?
+~ Acheter un médicament sans ordonnance : qui ou quoi pousse à le faire ?
 
 @ r61-etpo-y2-aut1
 = Automédication : acteurs impliqués ? ⇒ Pharmacien d’officine ; Entourage familial ; Industriels
 ~ Qui intervient dans l’automédication ?
 ~ Automédication : quelles personnes et quels supports jouent un rôle ?
+~ Médicaments pris de sa propre initiative : quels intervenants autour du patient ?
 
 @ r61-avc-e3-pro1
 = AVC à la phase aiguë : complications générales ? ⇒ Pneumopathie d’inhalation ; Thrombose veineuse profonde ; Dépression
@@ -29299,6 +29384,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Vrai ou faux sur le traitement de la LLC ? ⇒ Pas de traitement au stade A
 ~ LLC : quand et comment traiter ? Vrai ou faux ?
 ~ Leucémie lymphoïde chronique : traiter ou surveiller ? Vrai ou faux ?
+~ Lymphocytose chronique découverte par hasard : que proposer ? Vrai ou faux ?
 
 @ lot-313-11
 = Vrai ou faux sur la prise en charge andrologique d’une tumeur du testicule ? ⇒ Cryoconservation de sperme avant traitement
@@ -29485,6 +29571,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Marqueur tumoral et tumeur testiculaire : appariez. ⇒ Appariement
 ~ Tumeur du testicule : que suggère chaque marqueur ?
 ~ Relie chaque marqueur sanguin à la tumeur testiculaire.
+~ AFP, hCG, LDH : que laisse supposer chacun devant un testicule dur ?
 
 @ r61-ccr-n3-img1
 = Associer chaque localisation de cancer colorectal à son bilan d’imagerie ⇒ Appariement
@@ -29614,16 +29701,19 @@ x La dilution est faible ⇄ La dilution est extrême
 = Associer chaque stade T à l’atteinte pariétale. ⇒ Appariement
 ~ Cancer colique : quelle couche atteinte à chaque stade T ?
 ~ T1 à T4 : relie chacun à la couche envahie.
+~ Profondeur d’une tumeur du côlon : quelle tunique pour chaque chiffre du T ?
 
 @ r61-smp-c-bio1
 = Syndrome myéloprolifératif et anomalie : appariez. ⇒ Appariement
 ~ Syndromes myéloprolifératifs : quelle anomalie pour chacun ?
 ~ Relie LMC, Vaquez et thrombocytémie à leur marqueur.
+~ Trop de globules d’une lignée : quelle signature biologique pour chaque maladie ?
 
 @ r61-smp-i3-bio1
 = Associer chaque anomalie biologique à la néoplasie myéloproliférative ⇒ Appariement
 ~ Quelle néoplasie myéloproliférative pour quelle prise de sang ?
 ~ Relie chaque anomalie sanguine à son hémopathie chronique.
+~ Myélémie, hématocrite haut, plaquettes hautes : quelle maladie de moelle à chaque fois ?
 
 @ r61-avc-x2-pro1
 = Associer chaque échelle à son usage dans l’AVC. ⇒ Appariement
@@ -29634,6 +29724,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Associe chaque catégorie d’allergène à un exemple typique. ⇒ Médicaments, aliments, venins, latex
 ~ Anaphylaxie : quel exemple pour chaque famille d’allergènes ?
 ~ Relie chaque source d’anaphylaxie à un allergène.
+~ Bloc, cuisine, jardin, gants : quel déclencheur d’anaphylaxie pour chacun ?
 
 @ lot-336-15
 = Associe chaque complication du coma à sa mesure. ⇒ Inhalation : protection des voies aériennes ; rhabdomyolyse : hydratation ; HTIC : osmothérapie
@@ -30395,6 +30486,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Ordonnez la démarche diagnostique devant une masse testiculaire. ⇒ Examen clinique puis échographie scrotale
 ~ Masse d’un testicule : que faire d’abord, puis ensuite ?
 ~ Ordonne le diagnostic d’un cancer du testicule.
+~ Homme de 28 ans, testicule dur : dans quel ordre agir ?
 
 @ lot-323-11
 = Classez ces études du niveau de preuve le plus élevé au plus faible. ⇒ Méta-analyse d’essais, essai randomisé, cohorte, cas-témoins
@@ -33100,12 +33192,14 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Maux de tête de toute la famille, chat compris, en hiver : quelle cause ?
 ~ Brasero allumé dans le salon, trois personnes nauséeuses : quelle intoxication ?
 - Radon / Méthane / Chlore
+~ Chauffe-eau mal réglé, plusieurs malades à la maison : quel toxique ?
 
 @ r61-v71-337-11
 = Quels trois symptômes ouvrent une intoxication au monoxyde de carbone ? ⇒ Céphalées, vertiges, nausées
 ~ Par quels signes banals commence une intoxication par une chaudière ?
 ~ Étudiante mal chaque soir dans son studio, bien en cours : quels trois signes ?
 - Myosis, sueurs, salive / Toux, crachats, douleur / Tremblement, diarrhée, perte de poids
+~ Chaudière défectueuse : quelles plaintes banales décrivent les occupants ?
 
 @ r61-v71-337-12
 = Quel syndrome neurologique apparaît des semaines après une intoxication au CO ? ⇒ Syndrome postintervallaire
@@ -34427,6 +34521,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Que donner à la mère pour accélérer la maturation pulmonaire ?
 ~ HELLP à 29 SA, extraction dans 48 h : que faire pour l’enfant ?
 - Tocolyse prolongée / Insuline / Anti-D
+~ Prééclampsie sévère à 28 SA : quelle injection prépare le futur nouveau-né ?
 
 @ r61-v71-344-17
 = Sous sulfate de magnésium, quel signe chercher chaque heure ? ⇒ Abolition des réflexes
@@ -34459,12 +34554,14 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Détection du cancer prostatique : à quel âge ne plus la proposer ?
 ~ Homme de 79 ans, cardiaque, demande un PSA « comme avant » : quelle limite ?
 - 40 ans / 45 ans / 55 ans
+~ PSA de dépistage : passé quel anniversaire cesser d’en parler ?
 
 @ r61-v71-310-04
 = Afro-Antillais et Européens : quel rapport de fréquence pour la prostate ? ⇒ 2 à 3 fois
 ~ Origine antillaise : combien de fois plus de cancers prostatiques ?
 ~ Martiniquais de 47 ans : son risque dépasse de combien celui d’un Breton ?
 - 50 fois / 8 à 9 fois / 100 fois
+~ Ascendance antillaise : de combien le risque prostatique est-il multiplié ?
 
 @ r61-v71-310-05
 = Sous finastéride depuis un an, un PSA à 3 : qu’a fait le traitement ? ⇒ PSA divisé par deux
@@ -34477,6 +34574,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Homme à haut risque familial : quelle démarche dès 45 ans ?
 ~ Père et oncle opérés de la prostate, lui a 46 ans : que faire ?
 - Biopsier d’emblée / Faire un scanner / Donner un régime
+~ Deux cancers prostatiques dans la fratrie : quelle conduite envers le troisième frère ?
 
 @ r61-v71-339-18
 = Infarctus inférieur, poumons clairs, tension basse : quelle cavité est touchée ? ⇒ Ventricule droit
@@ -35394,12 +35492,14 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ THM depuis deux ans : que devient le sein à la radiographie ?
 ~ Sous THM, le radiologue compare deux clichés : quel changement voit-il ?
 - Kystes calcifiés / Mamelon rétracté / Volume réduit de moitié
+~ Traitement hormonal de ménopause : pourquoi le cliché devient-il moins lisible ?
 
 @ r61-v71-312-29
 = Foyer de calcifications au dépistage : quel cliché demander en complément ? ⇒ Agrandissement
 ~ Quelle technique détaille la forme des calcifications du sein ?
 ~ Rappel après dépistage pour calcifications : quel cliché va-t-on ajouter ?
 - Incidence tangentielle / Incidence axillaire / Cliché sans compression
+~ Calcifications groupées à caractériser : quelle incidence mammographique ajouter ?
 
 @ r61-v71-312-30
 = Avant une chimiothérapie néoadjuvante, pourquoi poser un clip dans le sein ? ⇒ Repérer la lésion
@@ -36642,6 +36742,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Que penser d’une culture d’urines si la languette est muette ?
 ~ Désorientation en EHPAD, bandelette négative, l’infirmière tend un pot : quelle réponse ?
 - Obligatoire en EHPAD / Recommandé d’emblée / Utile si sondée jeune
+~ Aînée désorientée, languette urinaire muette : l’ECBU est-il utile ?
 
 @ r61-v71-343-10
 = 9 L/min au masque chez un bronchiteux chronique devenu somnolent : que prélever ? ⇒ Gaz du sang
@@ -36655,6 +36756,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel rang occupe le dosage thyroïdien dans l’exploration d’un état confusionnel ?
 ~ Ionogramme, calcium et CRP normaux, toujours désorientée : quand vient la TSH ?
 - En 1re intention / Chaque matin / En dernier recours chirurgical
+~ Confusion du sujet âgé : TSH d’emblée ou plus tard ?
 
 @ r61-v71-343-12
 = Désorienté sous apixaban, bosse au front : quel motif justifie l’imagerie du cerveau ? ⇒ Signe focal ou chute
@@ -36897,6 +36999,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Que montre le scanner quand le regard vers le haut est bloqué ?
 ~ Balle de squash, œil qui ne monte plus, trappe au plancher : que voit-on ?
 - Paupière incarcérée / Cristallin luxé / Muscle temporal rompu
+~ Plancher de l’orbite cassé en clapet : quelle structure s’y trouve prise ?
 
 @ r61-v71-335-31
 = Quelle imagerie montre le mieux une fracture du plancher de l’orbite ? ⇒ Scanner du massif facial
@@ -36917,6 +37020,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quelle complication explique nausées et bradycardie après un choc orbitaire ?
 ~ 9 ans, coup de coude, vomit en regardant en haut, pouls à 48 : quelle urgence ?
 - Commotion simple / Luxation du cristallin / Emphysème orbitaire
+~ Enfant nauséeux, regard vertical bloqué après un coup : que craindre pour l’œil ?
 
 @ r61-v71-343-17
 = Confusion ou Alzheimer : quel mode de survenue oriente vers la première ? ⇒ Début aigu
@@ -37006,6 +37110,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quelle lésion digestive ouvre la voie à certaines septicémies ?
 ~ Hémoculture à germe digestif rare chez un homme de 70 ans : que chercher ?
 - Foyer urinaire / Escarre / Sinusite
+~ Septicémie à Streptococcus gallolyticus : quelle lésion la coloscopie cherche-t-elle ?
 
 @ r61-v71-340-46
 = Sang dans les ventricules : quelle complication impose une dérivation ? ⇒ Hydrocéphalie
