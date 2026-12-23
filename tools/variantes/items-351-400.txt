@@ -55,11 +55,13 @@
 ~ Qu’est-ce qu’une idée délirante ?
 ~ « On me surveille par la télévision » : quelle définition pour cette conviction ?
 - Erreur corrigée par le raisonnement / Croyance religieuse partagée
+~ Quelle différence entre une simple erreur et une idée délirante ?
 
 @ r61-agit-d-ex1
 = Agitation : examens orientés pour éliminer une cause organique ? ⇒ Glycémie capillaire ; Calcémie ; Alcoolémie
 ~ Patient agité : quels dosages écartent une cause organique ?
 ~ Avant de parler de psychiatrie devant une agitation, que mesurer ?
+~ Agitation inexpliquée aux urgences : quelles mesures biologiques faire d’abord ?
 
 @ r61-agit-d-ex2
 = Agitation fébrile sans cause évidente : examen à discuter ? ⇒ Ponction lombaire
@@ -159,6 +161,7 @@ x Un antécédent psychiatrique dispense de chercher une cause organique ⇄ Une
 = Agitation : grandes familles de causes ? ⇒ Organiques ; Toxiques ; Psychiatriques
 ~ Patient agité : dans quelles directions chercher la cause ?
 ~ Agitation aux urgences : quels types de causes envisager ?
+~ Quels trois grands groupes de causes peuvent rendre un patient agité ?
 
 @ r61-agit-n2-del1
 = Caractéristique d’un délire et exemple : appariez. ⇒ Appariement
@@ -436,6 +439,7 @@ x Le délire est bien organisé ⇄ Le délire est mal organisé
 ~ Il prend le portemanteau pour un intrus : quel trouble de la perception ?
 ~ Comment nomme-t-on la perception fausse d’un objet présent ?
 - Interprétation / Déjà-vu / Dépersonnalisation
+~ Un manteau pris pour un homme dans la pénombre : quel phénomène ?
 
 @ r61-v70-351-01
 = Agitation brève avec amnésie et violence sous alcool : quel nom ? ⇒ Ivresse pathologique
@@ -456,6 +460,7 @@ x Le délire est bien organisé ⇄ Le délire est mal organisé
 ~ « Le facteur a toussé, c’est un signal » : quel mécanisme ?
 ~ Quel mécanisme délirant part d’une perception exacte ?
 - Onirisme / Confabulation / Dissociation
+~ Il voit un message personnel dans chaque plaque d’immatriculation : quel mécanisme ?
 
 @ r61-v70-351-04
 = Pensées perçues comme imposées par autrui : quel syndrome ? ⇒ Automatisme mental
@@ -493,6 +498,7 @@ x Le délire est bien organisé ⇄ Le délire est mal organisé
 ~ Patient dément soudain agité : que palper ?
 ~ Quelle cause pelvienne simple d’agitation chez le patient non communicant ?
 - Kyste rénal / Arthrose / Cicatrice
+~ Résident d’EHPAD agité depuis midi, bas-ventre tendu : quelle cause ?
 
 @ r61-v70-351-10
 = Benzodiazépine et agitation : quel risque en cas de BPCO ? ⇒ Dépression respiratoire
@@ -2824,6 +2830,7 @@ x Un ulcère est impossible avant 10 ans ⇄ Un ulcère est possible avant 10 an
 ~ Trouver d’où vient un saignement digestif : que sais-tu ?
 ~ Explorer une hémorragie digestive : tri du vrai et du faux.
 + Endoscopie haute dans les 24 heures ⇄ Endoscopie haute au bout d’une semaine
+~ Saignement digestif : quelles affirmations sur les explorations tiennent ?
 
 @ r61-hdig-t3-cor1
 = Hémorragie digestive chez un coronarien : seuil d’hémoglobine pour transfuser ? ⇒ 9 à 10 g/dL
@@ -4174,6 +4181,7 @@ x Un enfant qui ne bouge plus va mieux ⇄ Un enfant figé dans son lit inquièt
 ~ Ventre de bois et tension qui s’effondre : que faire ?
 ~ Péritonite certaine chez un patient en choc : quelle étape suivante ?
 - Fibroscopie gastrique / IRM abdominale
+~ Contracture généralisée et choc : passe-t-on par le scanner ?
 
 @ r61-peri-c3-gross1
 = Suspicion de péritonite chez la femme enceinte : imagerie ? ⇒ Échographie ou IRM
@@ -4638,6 +4646,7 @@ x Le ventre respire normalement ⇄ Le ventre ne suit plus la respiration
 ~ Pancréatite : combien de fois la normale pour la lipase ?
 ~ Lipase : quelle élévation fait parler de pancréatite ?
 - > 30 fois la normale / > 1,1 fois la normale
+~ Douleur épigastrique typique : quelle lipasémie confirme le diagnostic ?
 
 @ r61-panc-j-def2
 = Pancréatite aiguë certaine : délai du scanner pour la gravité ? ⇒ 72 à 96 heures
@@ -4727,6 +4736,7 @@ x Le ventre respire normalement ⇄ Le ventre ne suit plus la respiration
 ~ Pancréatite : que sais-tu ?
 ~ Pancréas enflammé : vrai ou faux ?
 + Une lipase > 3 N est un critère ⇄ Une lipase > 1,5 N est un critère
+~ Formes et scanner de la pancréatite aiguë : quelles affirmations tiennent ?
 
 @ r61-panc-q3-lip1
 = Lipase élevée sans pancréatite aiguë : causes possibles ? ⇒ Insuffisance rénale ; Acidocétose diabétique ; Perforation ou occlusion digestive
@@ -6044,12 +6054,14 @@ x On pique au milieu du sternum ⇄ On ne pique jamais le sternum
 ~ Poumon regonflé après exsufflation : que faire du patient ?
 ~ Pneumothorax primaire guéri par aiguille : où poursuivre ?
 - Transfert en chirurgie / Repos allongé une semaine à l’hôpital
+~ Exsufflation réussie, patient confortable : où organiser la suite ?
 
 @ r61-pnx-e-cote1
 = Ponction pleurale : où passer l’aiguille par rapport aux côtes ? ⇒ Bord supérieur de la côte inférieure
 ~ Ponctionner la plèvre sans blesser l’artère intercostale : où piquer ?
 ~ Vaisseaux sous la côte du haut : où faire glisser l’aiguille ?
 - À travers la côte / Sous le mamelon
+~ Drain thoracique : à quel endroit de l’espace intercostal entrer ?
 
 @ r61-pnx-f3-cause1
 = Pneumothorax secondaire : pathologies sous-jacentes ? ⇒ BPCO emphysémateuse ; Mucoviscidose ; Pneumocystose
@@ -6100,6 +6112,7 @@ x On pique au milieu du sternum ⇄ On ne pique jamais le sternum
 ~ Pneumothorax : qu’est-ce qui fait drainer ou attendre ?
 ~ Décoller le geste de l’image : quel critère guide le traitement ?
 - Heure de survenue / Tabagisme
+~ Air dans la plèvre : que regarde-t-on d’abord pour choisir le traitement ?
 
 @ r61-pnx-o3-eti1
 = Associer chaque situation au type de pneumothorax ⇒ Appariement
@@ -6327,6 +6340,7 @@ x Le tabac n’a pas d’influence ⇄ Le tabac augmente les récidives
 ~ Décollement apical minime sans dyspnée : que faire ?
 ~ Quelle prise en charge si le décollement est inférieur à 2 cm ?
 - Intubation / Pleurodèse / Antibiotique
+~ Fine lame d’air au sommet, aucun essoufflement : quel traitement ?
 
 @ r61-v70-360-09
 = Exsufflation : quel risque si l’aiguille passe sous une côte ? ⇒ Hémothorax
@@ -6340,12 +6354,14 @@ x Le tabac n’a pas d’influence ⇄ Le tabac augmente les récidives
 ~ Sportif guéri d’un pneumothorax spontané : quel loisir interdire ?
 ~ Quel sport expose à un pneumothorax mortel ?
 - Yoga / Marche
+~ Guéri d’un pneumothorax, il prépare ses vacances à la mer : quel loisir proscrire ?
 
 @ r61-v70-360-11
 = Premier pneumothorax spontané primaire : quel risque de récidive ? ⇒ Environ 30 %
 ~ Patient guéri qui demande s’il peut refaire un épisode : quel taux ?
 ~ Quelle proportion récidive après le premier épisode ?
 - Environ 3 % / Environ 75 % / Moins de 5 %
+~ Un an après un premier pneumothorax : quelle probabilité d’en refaire un ?
 
 @ r61-v70-360-12
 = Femme jeune, pneumothorax à répétition, kystes pulmonaires diffus : quelle maladie ? ⇒ Lymphangioléiomyomatose
@@ -8535,12 +8551,14 @@ x La peau abîmée se plâtre sans regarder ⇄ La peau est inspectée avant
 ~ Confection d’un plâtre : quelle eau choisir ?
 ~ Quelle eau évite une brûlure pendant la prise du plâtre ?
 - À 80 °C / Avec glaçons / Vapeur
+~ Préparer une bande plâtrée : comment doit être l’eau du seau ?
 
 @ r61-v70-365-02
 = Fracture récente avec œdème : quel plâtre au début ? ⇒ Fendu ou attelle postérieure
 ~ Jambe très gonflée au premier jour : quelle immobilisation ?
 ~ Quelle contention laisse place à l’œdème initial ?
 - Botte fermée étanche / Bandage adhésif serré / Plâtre pelvipédieux
+~ Cheville cassée et déjà gonflée : quel type d’immobilisation poser ce soir ?
 
 @ r61-v70-365-03
 = Fourmillements du 5e orteil sous plâtre de jambe : quelle zone est comprimée ? ⇒ Col de la fibula
@@ -8560,6 +8578,7 @@ x La peau abîmée se plâtre sans regarder ⇄ La peau est inspectée avant
 ~ Avant-bras plâtré : quelle position de la main réduit l’œdème ?
 ~ Quelle hauteur de la main conseiller après un plâtre ?
 - Le long du corps / Entre les genoux / Dans le dos
+~ Poignet plâtré hier, doigts gonflés : où placer la main ?
 
 @ r61-v70-365-06
 = Déplacement secondaire sous plâtre : quand faire les contrôles radiographiques ? ⇒ J7 et J15
@@ -8585,6 +8604,7 @@ x La peau abîmée se plâtre sans regarder ⇄ La peau est inspectée avant
 ~ Quel atout la résine a-t-elle sur le plâtre ?
 ~ Enfant actif, fracture stable à une semaine : pourquoi passer à la résine ?
 - Plus absorbante / Plus souple / Moins irritante
+~ Pourquoi préférer une résine quand l’œdème a disparu ?
 
 @ r61-v70-365-10
 = Corset plâtré et vomissements : quel vaisseau comprime le duodénum ? ⇒ Artère mésentérique supérieure
@@ -8974,6 +8994,7 @@ x On attend la sérologie à 3 mois pour agir ⇄ On agit dans les 48 à 72 heur
 ~ Patient source hospitalisé : quelles sérologies demander ?
 ~ Quelles infections chroniques rechercher chez la personne source ?
 - Syphilis, Lyme, toxoplasmose / HPV, HTLV, dengue / VZV, rubéole, oreillons
+~ Accident d’exposition au sang : que rechercher chez le patient concerné ?
 
 @ r61-v70-366-05
 = Source traitée pour le VIH et indétectable : traitement postexposition de la victime ? ⇒ Aucun médicament nécessaire
@@ -8986,6 +9007,7 @@ x On attend la sérologie à 3 mois pour agir ⇄ On agit dans les 48 à 72 heur
 ~ Intérimaire jamais immunisé contre l’hépatite B, piqûre à risque : quelle conduite ?
 ~ Quelle prévention associe protection immédiate et durable ?
 - Interféron / Entécavir 1 an / Immunoglobulines seules
+~ Piqûre avec le sang d’un porteur du VHB, soignant jamais vacciné : que donner ?
 
 @ r61-v70-366-07
 = Accident d’exposition au sang : quel matériel transmet le plus ? ⇒ Aiguille creuse
@@ -10109,6 +10131,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 = Quels sont les rôles du périoste épais de l’enfant ? ⇒ Limiter le déplacement ; Servir de charnière à la réduction ; Accélérer la consolidation ; Permettre le remodelage
 ~ À quoi sert le périoste chez l’enfant fracturé ?
 ~ Os d’enfant : quels avantages donne un périoste épais ?
+~ Fracture de l’enfant : en quoi l’enveloppe de l’os aide-t-elle ?
 
 @ lot-363-10
 = Complications précoces d’une fracture du fémur proximal du sujet âgé ? ⇒ Confusion ; Escarres ; Thrombose veineuse ; Anémie ; Rétention urinaire
@@ -10323,6 +10346,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 = Associe chaque situation de pancréatite biliaire au traitement. ⇒ Angiocholite : CPRE urgente ; forme bénigne : cholécystectomie au même séjour
 ~ Pancréatite biliaire : quel geste dans chaque situation ?
 ~ Relie chaque forme de pancréatite biliaire à son traitement.
+~ Pancréatite due à un calcul : quel traitement selon la gravité ?
 
 @ lot-363-01
 = Associe chaque fracture à son profil épidémiologique. ⇒ Fémur proximal : femme vers 80 ans, mortalité 20-25 % à 1 an ; EIR : femme ménopausée, fracture sentinelle
@@ -12014,6 +12038,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ À quelle fréquence le scanner du troisième jour montre-t-il une glande dévitalisée ?
 ~ Famille inquiète, forme œdémateuse au départ : quelle probabilité de nécrose annoncer ?
 - Environ 95 % / Environ 50 % / Environ 70 %
+~ Sur cent pancréatites aiguës, combien deviennent nécrosantes ?
 
 @ r61-v71-360-01
 = Drain ou surveillance : sur quoi repose la décision devant une plèvre pleine d’air ? ⇒ Tolérance clinique
@@ -12033,6 +12058,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quelle prise en charge évite drain et lit d’hôpital ?
 ~ 20 ans, décollement apical, SpO2 à 99 %, vit à dix minutes : quelle option ?
 - Hospitalisation en réanimation / Double drainage / Oxygène hyperbare
+~ Petit pneumothorax d’un jeune homme non essoufflé : comment le suivre ?
 
 @ r61-v71-363-04
 = Tabatière sensible, pouce douloureux à la pression axiale : quelle lésion ? ⇒ Fracture du scaphoïde

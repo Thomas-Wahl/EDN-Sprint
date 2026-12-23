@@ -805,6 +805,7 @@ x Les cabines UV préparent la peau sans risque ⇄ Les cabines UV augmentent le
 ~ Croûte rêche du front chez un sujet âgé : quelle lésion précancéreuse ?
 ~ Quelle lésion solaire faut-il traiter pour prévenir un carcinome ?
 - Dermatofibrome / Lentigo simple / Lipome
+~ Plaques rugueuses du crâne chauve : quelle lésion à risque de cancer ?
 
 @ r61-v70-302-05
 = Greffé d’organe : quel cancer de la peau est le plus augmenté ? ⇒ Carcinome épidermoïde
@@ -818,12 +819,14 @@ x Les cabines UV préparent la peau sans risque ⇄ Les cabines UV augmentent le
 ~ Fitzpatrick : quel type de peau brûle sans bronzer ?
 ~ Quelle peau impose la photoprotection la plus stricte ?
 - Phototype V / Phototype mat / Phototype II foncé
+~ Roux à peau laiteuse : à quelle catégorie de peau appartient-il ?
 
 @ r61-v70-302-07
 = Nævus : quelles cellules prolifèrent ? ⇒ Mélanocytes
 ~ De quoi est fait un grain de beauté ?
 ~ Quelle cellule pigmentaire forme un nævus ?
 - Adipocytes / Cellules de Merkel / Mastocytes
+~ Grain de beauté au microscope : quel type cellulaire voit-on ?
 
 @ r61-v70-302-08
 = Nævus congénital géant : à partir de quelle taille chez l’adulte ? ⇒ 20 cm
@@ -848,12 +851,14 @@ x Les cabines UV préparent la peau sans risque ⇄ Les cabines UV augmentent le
 ~ Que recommander avant toute crème solaire ?
 ~ Quelle protection solaire est la plus fiable chez l’enfant ?
 - Autobronzant / Douche froide / Monoï
+~ Journée à la plage avec un enfant : quelle protection vient en premier ?
 
 @ r61-v70-302-12
 = Crème solaire de l’enfant : quel indice conseiller ? ⇒ 50 ou plus
 ~ Quel indice de protection choisir pour une peau claire ?
 ~ Protection solaire à la plage : quel SPF minimal pour un enfant ?
 - 6 / 20 / 4
+~ Écran solaire d’un enfant blond : quel chiffre lire sur le tube ?
 
 @ r61-v70-302-13
 = Autoexamen de la peau : à quelle fréquence le conseiller à un sujet à risque ? ⇒ Tous les 3 mois
@@ -6219,6 +6224,7 @@ x Le tamoxifène protège de la phlébite ⇄ Le tamoxifène augmente le risque 
 ~ Prélever un nodule mammaire en consultation : quelle anesthésie ?
 ~ Quelle anesthésie pour une biopsie échoguidée du sein ?
 - Péridurale / Gaz hilarant obligatoire / Bloc plexique
+~ Biopsie mammaire au cabinet de radiologie : comment endort-on la zone ?
 
 @ r61-v70-312-46
 = Sein : lésion invisible en échographie et en mammographie, comment la biopsier ? ⇒ Sous IRM
@@ -6937,6 +6943,7 @@ x Les réticulocytes sont très élevés ⇄ Les réticulocytes sont bas
 ~ Moelle d’un SMD : que sais-tu ?
 ~ Étudier la moelle d’un sujet âgé anémique : vrai ou faux ?
 + Des sidéroblastes en couronne sont possibles ⇄ Des cellules de Reed-Sternberg sont typiques
+~ Ponction sternale dans une myélodysplasie : quelles affirmations tiennent ?
 
 @ r61-smdy-v-ddx
 = Cytopénie macrocytaire, bilan avant d’évoquer un SMD : vrai ou faux ? ⇒ B12, folates, TSH, foie, alcool
@@ -7223,12 +7230,14 @@ x Un prurit à l’eau l’écarte ⇄ Un prurit à l’eau est évocateur
 ~ Hématocrite à 60 % : quel danger immédiat ?
 ~ Quel accident vasculaire prévenir dans la maladie de Vaquez ?
 - Hémolyse / Hypocalcémie / Insuffisance surrénale
+~ Sang trop épais dans la maladie de Vaquez : quel accident craindre ?
 
 @ r61-v70-317-06
 = Polyglobulie de Vaquez : quel hématocrite viser ? ⇒ < 45 %
 ~ Saignées répétées : quelle cible d’hématocrite ?
 ~ Quel hématocrite réduit le risque thrombotique dans Vaquez ?
 - < 20 % / < 50 % / < 65 %
+~ Maladie de Vaquez traitée : sous quel hématocrite rester ?
 
 @ r61-v70-317-07
 = Thrombose des veines du foie chez une jeune femme : quelle hémopathie chercher ? ⇒ Syndrome myéloprolifératif
@@ -7247,6 +7256,7 @@ x Un prurit à l’eau l’écarte ⇄ Un prurit à l’eau est évocateur
 ~ NFS à 90 G/L de tous les stades granuleux : quel profil ?
 ~ Quel aspect de formule fait chercher BCR::ABL1 ?
 - Neutropénie profonde / Monocytopénie / Blastes à 90 %
+~ Grosse rate et numération très anormale : quel profil évoque une LMC ?
 
 @ r61-v70-317-10
 = LMC non traitée : quelle phase terminale ? ⇒ Acutisation
@@ -9954,6 +9964,7 @@ x On transfuse d’emblée une anémie bien tolérée ⇄ On traite d’abord la
 ~ Carton de contrôle ABO : par qui et où le faire ?
 ~ Quel soignant vérifie la compatibilité juste avant la pose ?
 - Le brancardier / L’EFS la veille
+~ Dernière vérification ABO avant de brancher la poche : qui s’en charge ?
 
 @ r61-v70-329-13
 = Patient qui refuse la transfusion hors urgence vitale : que faire ? ⇒ Respecter et tracer
@@ -11471,6 +11482,7 @@ x On masse dix minutes avant d’insuffler ⇄ On associe insufflations et massa
 = Associe chaque traitement pédiatrique à sa dose ⇒ Adrénaline 10 µg/kg, choc 4 J/kg
 ~ Arrêt de l’enfant : combien par kilo ?
 ~ Relie chaque traitement de l’arrêt pédiatrique à sa dose.
+~ Réanimer un enfant de 15 kg : quelle posologie pour chaque traitement ?
 
 @ r61-acr-ped-min
 = Gestes des premières minutes d’un arrêt pédiatrique ? ⇒ Cinq insufflations initiales ; Ventilation au masque en oxygène pur ; DAE avec électrodes pédiatriques ; Voie intra-osseuse si pas de veine
@@ -11768,6 +11780,7 @@ x On masse avec les deux mains chez le nourrisson ⇄ On masse avec les doigts o
 ~ Asystolie au scope : à quel moment donner l’adrénaline ?
 ~ Activité sans pouls : quel délai avant la première adrénaline ?
 - Après l’amiodarone / Après 5 chocs / Une fois intubé seulement
+~ Tracé plat, massage en cours, voie posée : quel moment pour l’adrénaline ?
 
 @ r61-v70-331-08
 = Fibrillation ventriculaire réfractaire : quelle dose d’amiodarone après 3 chocs ? ⇒ 300 mg
@@ -11792,6 +11805,7 @@ x On masse avec les deux mains chez le nourrisson ⇄ On masse avec les doigts o
 ~ Bébé inconscient : quel pouls un soignant palpe-t-il ?
 ~ Avant l’âge d’un an, quelle artère palper ?
 - Radial / Poplité / Facial
+~ Bébé de 6 mois sans réaction : à quel endroit du bras ou du cou palper ?
 
 @ r61-v70-331-12
 = Massage du nourrisson : quelle profondeur ? ⇒ 4 cm
@@ -12329,12 +12343,14 @@ x Une diurèse normale est la règle ⇄ Une oligurie est fréquente
 ~ Définition Sepsis-3 : quel seuil de lactate pour parler de choc septique ?
 ~ Quel taux de lactate accompagne la définition du choc septique ?
 - > 5 mmol/L / > 1 mmol/L / > 15 mmol/L
+~ Sepsis sous noradrénaline : au-dessus de quel lactate parle-t-on de choc ?
 
 @ r61-v70-332-02
 = Marbrures d’un choc : où débutent-elles ? ⇒ Aux genoux
 ~ Choc débutant : quelle région cutanée inspecter pour les marbrures ?
 ~ Quelle partie du corps se marbre en premier ?
 - Aux oreilles / Au cuir chevelu / Au thorax
+~ Patient en choc : où regarder pour voir les premières marbrures ?
 
 @ r61-v70-332-03
 = Choc avec bradycardie après traumatisme du rachis : quel type ? ⇒ Neurogénique
@@ -12565,6 +12581,7 @@ x Une diurèse normale est la règle ⇄ Une oligurie est fréquente
 = Range chaque signe : brûlure superficielle ou profonde ? ⇒ Superficielle : rouge, douloureuse ; profonde : blanche, insensible
 ~ Brûlure : superficielle ou profonde ?
 ~ Trie les signes selon la profondeur de la brûlure.
+~ Couleur, douleur, recoloration : que disent-elles de la profondeur d’une brûlure ?
 
 @ r61-brul-n-va2
 = Brûlé avec dysphonie et stridor : conduite ? ⇒ Intubation précoce
@@ -12865,6 +12882,7 @@ x On assoit le blessé pour l’examiner ⇄ On garde le blessé allongé, tête
 = Signes de fracture de la base du crâne ? ⇒ Ecchymose périorbitaire ; Ecchymose rétromastoïdienne ; Rhinorrhée claire ; Otorragie
 ~ Base du crâne cassée : quels signes ?
 ~ Traumatisé crânien : que chercher autour des yeux, du nez, des oreilles ?
+~ Choc violent à la tête : quels indices externes trahissent une fracture de la base ?
 
 @ r61-mb-t-fo1
 = Fracture ouverte : prise en charge ? ⇒ Antibiothérapie précoce ; Prévention du tétanos ; Parage-lavage au bloc ; Stabilisation
@@ -13036,6 +13054,7 @@ x On assoit le blessé pour l’examiner ⇄ On garde le blessé allongé, tête
 = Imagerie d’un traumatisme crânien à la phase aiguë ? ⇒ Scanner cérébral sans injection
 ~ Traumatisme crânien récent : quelle image ?
 ~ Choc sur la tête et Glasgow bas : quel examen d’imagerie ?
+~ Chute, vomissements et somnolence : quelle imagerie sans attendre ?
 
 @ r61-tc-j-spec1
 = Traumatisme crânien léger : âge avec perte de connaissance imposant un scanner ? ⇒ Plus de 65 ans
@@ -14231,12 +14250,14 @@ x La vision est perdue d’emblée ⇄ La vision est en général conservée
 ~ Perte d’odorat après un choc frontal : quelle structure osseuse atteinte ?
 ~ Quelle zone de la base du crâne lèse les filets olfactifs ?
 - Atteinte du larynx / Fracture de l’hyoïde / Plaie du palais
+~ Il ne sent plus le café depuis son accident : quelle atteinte osseuse suspecter ?
 
 @ r61-v70-335-02
 = Traumatisme facial : quel trouble visuel chercher en priorité ? ⇒ Baisse d’acuité
 ~ Paupières gonflées après un choc : quelle fonction mesurer d’emblée ?
 ~ Quel examen de l’œil ne pas différer après un choc facial ?
 - Myopie / Presbytie / Sécheresse
+~ Fracture de l’orbite : quel symptôme fait appeler l’ophtalmologiste sur-le-champ ?
 
 @ r61-v70-335-03
 = Traumatisme facial : une injection est-elle nécessaire au scanner osseux ? ⇒ Non, fenêtre osseuse suffisante
@@ -14346,6 +14367,7 @@ x La vision est perdue d’emblée ⇄ La vision est en général conservée
 ~ Choc de l’œil : quelle zone de peau perd sa sensibilité ?
 ~ Quel territoire cutané dépend du nerf infra-orbitaire ?
 - Tempe / Lèvre inférieure
+~ Coup de poing sur l’œil : où la peau devient-elle insensible ?
 
 @ r61-v70-335-21
 = Œil enfoncé quelques jours après un choc orbitaire : quel terme ? ⇒ Énophtalmie
@@ -14358,6 +14380,7 @@ x La vision est perdue d’emblée ⇄ La vision est en général conservée
 ~ Paupière qui crépite après un coup : que contient-elle ?
 ~ Quel signe palpable prouve une fracture communiquant avec un sinus ?
 - Cellulite / Allergie / Chalazion
+~ Air sous la paupière après un choc : comment nommer ce signe ?
 
 @ r61-v70-335-23
 = Enfant, fracture orbitaire en trappe : pourquoi l’appelle-t-on « œil blanc » ? ⇒ Peu d’ecchymose
@@ -14995,6 +15018,7 @@ x Une bouche intacte exclut une brûlure de l’œsophage ⇄ Une bouche intacte
 = Prévenir les intoxications domestiques de l’enfant ? ⇒ Médicaments hors de portée ; Bouchons de sécurité ; Pas de transvasement en bouteille alimentaire
 ~ Comment éviter qu’un petit s’empoisonne à la maison ?
 ~ Produits et médicaments à la maison : quels conseils de sécurité ?
+~ Un enfant commence à marcher : comment ranger les produits dangereux ?
 
 @ r61-tox-b-prv2
 = Intoxication médicamenteuse du jeune enfant : situation à risque classique ? ⇒ Visite chez les grands-parents
@@ -15183,6 +15207,7 @@ x Les médicaments sont rarement en cause ⇄ Les médicaments sont souvent en c
 ~ Overdose d’opioïde : que sais-tu de l’antidote ?
 ~ Titrer la naloxone : vrai ou faux ?
 + Un sevrage brutal est possible si dose forte ⇄ Une addiction est possible si dose forte
+~ Antidote des morphiniques : quelles affirmations sont exactes ?
 
 @ r61-tox-n2-tri1
 = Tricycliques : élargissement des QRS. Traitement ? ⇒ Bicarbonate de sodium molaire
@@ -16062,12 +16087,14 @@ x Parler du suicide donne l’idée ⇄ Parler du suicide ne donne pas l’idée
 ~ Bébé explorateur : la prise concerne-t-elle un ou plusieurs toxiques ?
 ~ Combien de toxiques avale en général un enfant de 2 ans ?
 - Deux ou plus / Quatre / Une association médicamenteuse
+~ Intoxication accidentelle à 2 ans : combien de substances sont en cause d’habitude ?
 
 @ r61-v70-337-41
 = Intoxication du jeune enfant : quels produits viennent en tête ? ⇒ Médicaments
 ~ Enfant de 2 ans intoxiqué à la maison : catégorie de produit la plus fréquente ?
 ~ Quelle catégorie de toxique est la plus avalée par l’enfant ?
 - Peintures / Alcools forts / Engrais
+~ Armoire, sac de grand-mère, évier : que trouve et avale surtout un petit ?
 
 @ r61-v70-337-42
 = Pile bouton avalée, bloquée dans l’œsophage : dans quel délai la retirer ? ⇒ 2 heures
@@ -16130,12 +16157,14 @@ x Parler du suicide donne l’idée ⇄ Parler du suicide ne donne pas l’idée
 ~ Chauffage au gaz avec un bébé : quelle précaution prendre chaque automne ?
 ~ Quelle mesure à domicile évite un drame hivernal au CO ?
 - Fermer les grilles / Peinture neuve
+~ Maux de tête de toute la famille en hiver : quelle mesure l’aurait évité ?
 
 @ r61-v70-337-52
 = À partir de quel âge rappeler aux parents la sécurité des produits ménagers ? ⇒ Avant la marche
 ~ Bébé de 8 mois qui rampe : quand parler de rangement des toxiques ?
 ~ Quel moment pour les conseils de prévention des intoxications ?
 - À 4 ans / À l’adolescence / À l’entrée au CP
+~ Conseils sur les toxiques domestiques : à quelle étape du développement les donner ?
 
 @ r61-v70-337-53
 = Intoxication grave aux inhibiteurs calciques : quel traitement métabolique ? ⇒ Insuline à forte dose
@@ -16506,6 +16535,7 @@ x Une urticaire est obligatoire ⇄ Une urticaire n’est pas obligatoire
 ~ Quel dosage de stylo d’adrénaline pour un enfant de 20 kg ?
 ~ Enfant allergique de {16-24} kg : quel auto-injecteur prescrire ?
 - 15 µg / 3 mg
+~ Allergique à l’arachide, 20 kg : quelle dose dans son stylo ?
 
 @ r61-anaph-n-im2
 = Deux injections IM d’adrénaline inefficaces : suite ? ⇒ Adrénaline IV titrée
@@ -16795,12 +16825,14 @@ x Une diarrhée exclut le diagnostic ⇄ Une diarrhée peut en faire partie
 ~ Stylo d’adrénaline d’adulte : quelle quantité délivre-t-il ?
 ~ Quelle dosette prescrire après une anaphylaxie de l’adulte ?
 - 15 µg / 10 mg / 100 µg
+~ Choc allergique chez un adulte : combien d’adrénaline dans le muscle ?
 
 @ r61-v70-338-09
 = Stylo d’adrénaline : peut-on piquer à travers un vêtement ? ⇒ Oui, si l’urgence l’impose
 ~ Anaphylaxie en pantalon : l’injection à travers le tissu est-elle permise ?
 ~ Auto-injecteur et vêtement : peut-on gagner du temps en piquant par-dessus ?
 - Non, risque d’infection grave / Oui, en laine uniquement / Non, l’aiguille casse
+~ Choc allergique, jambe habillée : peut-on injecter le stylo sans déshabiller ?
 
 @ r61-v70-338-10
 = Quelle voie d’adrénaline éviter hors réanimation dans l’anaphylaxie ? ⇒ Intraveineuse directe
@@ -17294,6 +17326,7 @@ x Les femmes ne font pas d’infarctus ⇄ Les femmes consultent plus tard
 = Associe chaque territoire à ses dérivations ECG. ⇒ Antérieur : V1-V4 ; latéral : D1, aVL, V5-V6 ; inférieur : D2, D3, aVF
 ~ Relie chaque paroi du cœur à ses dérivations.
 ~ Quelles dérivations regardent quel territoire ?
+~ ECG d’infarctus : où lire chaque paroi ?
 
 @ r61-sca-troponine
 = Dosage qui distingue infarctus non ST+ et angor instable ? ⇒ Troponine
@@ -19122,6 +19155,7 @@ x Une piqûre traumatique donne une couleur égale dans les tubes ⇄ Une piqûr
 ~ Hémorragie méningée : quels soins en attendant l’anévrisme ?
 ~ Soigner une hémorragie méningée : tri du vrai et du faux.
 + Antalgiques et repos au calme ⇄ Aspirine pour la céphalée
+~ Sang sous-arachnoïdien : quelles affirmations sur les soins tiennent ?
 
 @ r61-hmen-s2-lcr1
 = LCS dans l’hémorragie méningée : vrai ou faux ? ⇒ Vrai/Faux
@@ -19295,6 +19329,7 @@ x Elle remplace le traitement de l’anévrisme ⇄ L’anévrisme doit être tr
 ~ Ptosis, mydriase et céphalée brutale : quel nerf comprimé ?
 ~ Quel nerf crânien longe l’artère communicante postérieure ?
 - Paralysie du V / Paralysie du X / Paralysie du I
+~ Céphalée soudaine et pupille dilatée : quelle atteinte oculomotrice reconnaître ?
 
 @ r61-v70-341-02
 = Hémorragie méningée sans anévrisme à l’angioscanner : examen suivant ? ⇒ Artériographie cérébrale
@@ -19472,6 +19507,7 @@ x Elle remplace le traitement de l’anévrisme ⇄ L’anévrisme doit être tr
 ~ Voile noir devant les yeux, sans perdre conscience : quel nom ?
 ~ Jambes molles, vision trouble, il reste éveillé : quel mot ?
 - Amaurose / Hypersomnie
+~ Il a cru s’évanouir mais a tout entendu : quel terme employer ?
 
 @ r61-syn-c3-co1
 = Intoxication au monoxyde de carbone : arguments ? ⇒ Plusieurs personnes du même logement ; Saison de chauffage ; Céphalées
@@ -19576,6 +19612,7 @@ x Elle remplace le traitement de l’anévrisme ⇄ L’anévrisme doit être tr
 ~ Il sent venir le malaise : quel geste l’évite ?
 ~ Croiser les jambes et serrer les poings : quel nom pour cette manœuvre ?
 - Valsalva / Heimlich
+~ Malaise vagal annoncé par des sueurs : quelles manœuvres musculaires apprendre ?
 
 @ r61-syn-ecg
 = Examen complémentaire systématique devant toute syncope ? ⇒ ECG
@@ -19685,6 +19722,7 @@ x Elle remplace le traitement de l’anévrisme ⇄ L’anévrisme doit être tr
 = Perte de connaissance brève : éléments cliniques à rechercher ? ⇒ Pression couché et debout ; Auscultation cardiaque ; Morsure latérale de langue ; Circonstances
 ~ Après un malaise, que cherche-t-on à l’examen ?
 ~ Patient qui a perdu connaissance : quels gestes et signes cliniques ?
+~ Il a repris conscience : que faut-il examiner et mesurer ?
 
 @ r61-syn-m-mal1
 = Prodromes de malaise vasovagal : conduite ? ⇒ S’allonger jambes surélevées ; Contre-pression musculaire ; Éviter les situations déclenchantes
@@ -19914,11 +19952,13 @@ x Le patient ne peut plus travailler ⇄ Seuls certains postes sont interdits
 ~ Tension qui chute debout : que faire ? Vrai ou faux ?
 ~ Traiter une hypotension orthostatique : que sais-tu ?
 + Une contention des jambes peut aider ⇄ Un diurétique peut aider
+~ Vertiges au lever : quelles affirmations sur le traitement sont exactes ?
 
 @ r61-syn-t-hto2
 = Hypotension orthostatique : classes à réévaluer ? ⇒ Diurétiques ; Psychotropes ; Alpha-bloquants ; Antihypertenseurs
 ~ Tension qui chute debout : quels médicaments revoir ?
 ~ Hypotension orthostatique : quelles classes en cause ?
+~ Chute de tension au lever : quelles familles de médicaments réduire ?
 
 @ r61-syn-t3-irm1
 = Première crise épileptique de l’adulte : imagerie de référence ? ⇒ IRM cérébrale
@@ -20210,12 +20250,14 @@ x Un scanner cérébral est souvent utile ⇄ Le scanner cérébral est rarement
 ~ Combien de temps dure en général une syncope ?
 ~ Malaise résolu sans confusion : quelle durée typique d’inconscience ?
 - 20 minutes / Un jour / 5 à 10 minutes
+~ Syncope typique : combien de temps le patient reste-t-il inconscient ?
 
 @ r61-v70-342-02
 = Malaise d’un patient âgé : quel examen écrit rapporter à la consultation ? ⇒ Ordonnance
 ~ Syncope à 80 ans : quel document lire en premier ?
 ~ Quel document révèle une cause iatrogène de malaise ?
 - Carte de donneur / Carnet de vaccination / Testament
+~ Chutes et malaises depuis un mois : quel papier demander à la famille ?
 
 @ r61-v70-342-03
 = Syncope au rasage ou en tournant la tête : quelle manœuvre d’examen ? ⇒ Massage du sinus carotidien
@@ -20228,6 +20270,7 @@ x Un scanner cérébral est souvent utile ⇄ Le scanner cérébral est rarement
 ~ Syncope brutale : quel passé coronaire inquiète ?
 ~ Quel antécédent fait craindre une arythmie ventriculaire ?
 - Varices / Acrosyndrome / Hypotension de jeunesse
+~ Perte de connaissance à l’effort : quel passé cardiaque rend le cas grave ?
 
 @ r61-v70-342-05
 = Hypotension orthostatique : combien de temps debout pour la mesurer ? ⇒ 3 minutes
@@ -20584,6 +20627,7 @@ x On attend le lendemain ⇄ C’est une urgence
 = Confusion Assessment Method : critères obligatoires ? ⇒ Début brutal et fluctuant ; Trouble de l’attention
 ~ CAM : quels critères faut-il toujours ?
 ~ Affirmer une confusion avec la CAM : lesquels sont indispensables ?
+~ Repérer une confusion au lit du malade : quels deux critères exiger d’abord ?
 
 @ r61-cfs-f3-diag1
 = Confusion mentale et démence : vrai ou faux ? ⇒ Vrai/Faux
@@ -21452,6 +21496,7 @@ x Elle demande un bilan plus léger qu’une confusion agitée ⇄ Elle demande 
 = Prééclampsie : facteurs de risque ? ⇒ Maladie rénale chronique ; Long intervalle entre les grossesses ; Âge supérieur à 40 ans
 ~ Quelles femmes risquent plus une pré-éclampsie ?
 ~ Âge, rein, écart entre deux grossesses : quels risques de pré-éclampsie ?
+~ Consultation préconceptionnelle : quels éléments annoncent un risque de prééclampsie ?
 
 @ r61-pe-n-pec1
 = Prééclampsie sévère : traitements ? ⇒ Antihypertenseur IV ; Sulfate de magnésium ; Corticoïdes si prématurité
@@ -22064,6 +22109,7 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 ~ Après une simple convulsion fébrile : quel risque d’épilepsie ?
 ~ Rassurer les parents après une crise fébrile : quel risque d’épilepsie ?
 - Épilepsie certaine si récidive / Une chance sur trois
+~ « Deviendra-t-il épileptique ? » : à combien estimer ce risque après une crise fébrile ?
 
 @ r61-conv-b-prn2
 = Convulsion fébrile : facteur de récidive principal ? ⇒ Premier épisode avant 18 mois
@@ -22076,6 +22122,7 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 ~ Il a convulsé avec la fièvre : que donner aux parents en cas de nouvelle crise ?
 ~ Crise fébrile de plus de 5 minutes : quel médicament à la maison ?
 - Diazépam en sirop quotidien / Ibuprofène en suppositoire
+~ Quel traitement de secours laisser à la maison contre une crise fébrile prolongée ?
 
 @ r61-conv-dose
 = Dose de diazépam intrarectal (mg/kg) dans une crise convulsive de l’enfant ? ⇒ 0,5
@@ -22301,18 +22348,21 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 ~ Enfant de 2 ans, seconde convulsion fébrile en 12 heures : comment la classer ?
 ~ Récidive le jour même d’une convulsion hyperthermique : quelle catégorie ?
 - Syncope fébrile / Spasme du sanglot / Frissons
+~ Convulsions fébriles répétées en moins de 24 heures : simple ou non ?
 
 @ r61-v70-346-01
 = Crise fébrile simple : à quel âge ? ⇒ 6 mois à 5 ans
 ~ Quel âge est compatible avec une crise fébrile banale ?
 ~ Fièvre et convulsion : quelle tranche d’âge rassure ?
 - 1 à 3 mois / Après 8 ans / 7 à 12 ans
+~ Convulsion fébrile banale : entre quels âges l’accepte-t-on ?
 
 @ r61-v70-346-02
 = Convulsion fébrile : quel signe après la crise rend la forme complexe ? ⇒ Déficit focal
 ~ Enfant fébrile qui ne bouge plus un bras après la crise : quelle signification ?
 ~ Quel signe neurologique postcritique modifie le classement ?
 - Rougeur / Vomissement unique / Soif
+~ Après la convulsion, un côté bouge moins : quel élément de gravité ?
 
 @ r61-v70-346-03
 = Convulsion fébrile simple : quel risque de récidive ? ⇒ Environ 30 %
@@ -23668,6 +23718,7 @@ x L’iode est formellement interdit ⇄ L’iode reste possible si l’examen e
 ~ Coude gonflé, rouge et mou à la pointe après une écorchure : quel diagnostic ?
 ~ Boule chaude derrière le coude, articulation libre : que penser ?
 - Fracture de l’olécrâne / Lipome
+~ Sac liquidien chaud à la pointe du coude, fièvre à 38,5 °C : quelle infection ?
 
 @ r61-pmol-n2-pan1
 = Panaris en bouton de chemise : définition ? ⇒ Collection superficielle et profonde communicantes
@@ -24153,6 +24204,7 @@ x Tout abcès simple est hospitalisé ⇄ Un abcès simple se soigne en ambulato
 = Associe chaque situation à l’examen pertinent ⇒ Doute TVP : écho-Doppler veineux
 ~ Jambe rouge : quel examen pour quel doute ?
 ~ Relie chaque situation à l’examen utile.
+~ Jambe rouge aiguë : quand demander un prélèvement ou une image, et lequel ?
 
 @ r61-gjr-fdr
 = Facteurs de risque d’érysipèle de jambe ? ⇒ Intertrigo inter-orteils ; Lymphœdème ; Obésité ; Ulcère de jambe
@@ -24488,6 +24540,7 @@ x L’absence de fièvre exclut une forme nécrosante ⇄ Une forme nécrosante 
 ~ Quel antibiotique traite un érysipèle simple ?
 ~ Streptocoque de la jambe rouge : que prescrire en premier ?
 - Vancomycine / Nitrofurantoïne
+~ Grosse jambe rouge aiguë, pas d’allergie : quelle molécule en première ligne ?
 
 @ r61-gjr-y-ca4
 = Grosse jambe rouge aiguë fébrile : vrai ou faux ? ⇒ Vrai
@@ -24560,18 +24613,21 @@ x Un écho-Doppler est fait d’emblée ⇄ Un écho-Doppler se fait si une phl�
 ~ Troisième érysipèle après curage inguinal : quel terrain ?
 ~ Quel œdème chronique favorise l’érysipèle récidivant ?
 - Hallux valgus / Mélanose / Kératose
+~ Jambe déjà grosse avant l’infection : quel terrain fait revenir l’érysipèle ?
 
 @ r61-v70-350-07
 = Érysipèle : quel siège le plus fréquent ? ⇒ Jambe
 ~ Dermohypodermite streptococcique : quelle localisation domine ?
 ~ Où siège l’érysipèle quatre fois sur cinq ?
 - Visage / Fesse / Paupière
+~ Quelle partie du corps l’érysipèle touche-t-il presque toujours ?
 
 @ r61-v70-350-08
 = Érysipèle : quelle durée d’amoxicilline ? ⇒ 7 jours
 ~ Érysipèle non compliqué : combien de temps traiter ?
 ~ Quelle durée d’antibiotique pour une dermohypodermite non nécrosante ?
 - 1 jour / 28 jours / 10 semaines
+~ Jambe rouge traitée par amoxicilline depuis lundi : quand arrêter ?
 
 @ r61-v70-350-09
 = Érysipèle : que montre la CRP habituellement ? ⇒ Élevée
@@ -26242,6 +26298,7 @@ x Multiplier les prises l’améliore ⇄ Réduire les prises l’améliore
 ~ Sang et cerveau au scanner : vrai ou faux ?
 x L’HTA donne un hématome occipital ⇄ L’HTA donne un hématome profond
 x L’ischémie est hyperdense ⇄ L’ischémie est hypodense
+~ Hémorragies cérébrales au scanner : quelles affirmations sont exactes ?
 
 @ r61-tf-n3-nez1
 = Fracture des os nasaux : critères de gravité, vrai ou faux ? ⇒ Vrai/Faux
@@ -26249,6 +26306,7 @@ x L’ischémie est hyperdense ⇄ L’ischémie est hypodense
 ~ Choc sur le nez : vrai ou faux ?
 + Le diagnostic est clinique ⇄ L’IRM est nécessaire
 + Un écoulement clair évoque une brèche ⇄ Un écoulement clair est banal après le choc
+~ Nez dévié après un choc : quelles affirmations sur la conduite tiennent ?
 
 @ r61-tox-p-par2
 = Intoxication au paracétamol : vrai ou faux ? ⇒ Vrai/Faux
@@ -26263,6 +26321,7 @@ x Le rein est le premier organe atteint ⇄ Le foie est le premier organe attein
 ~ Arrêt cardiaque sans choc possible : vrai ou faux ?
 x L’amiodarone est le premier médicament ⇄ L’adrénaline est le premier médicament
 x Un choc électrique est délivré ⇄ Le massage est repris aussitôt
+~ Tracé plat ou activité sans pouls : quelles affirmations sur l’adrénaline tiennent ?
 
 @ r61-avc-q2-sec1
 = Prévention secondaire après AIT ou AVC ischémique : vrai ou faux ? ⇒ Vrai/Faux
@@ -27584,48 +27643,56 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Rétention d’urine levée après plusieurs jours : quelle complication ?
 ~ Globe vidé, diurèse massive : quel syndrome redouter ?
 - Hyperréflexie vésicale / Colique hépatique / Embolie gazeuse
+~ Un litre et demi évacué, urines abondantes ensuite : que redouter ?
 
 @ r61-rau-n2-gra1
 = Rétention aiguë d’urine fébrile chez l’homme : drainage préféré ? ⇒ Cathéter sus-pubien
 ~ Prostatite et rétention : comment vider la vessie ?
 ~ Homme fébrile en rétention : quelle voie de drainage ?
 - Autosondage / Cystectomie / Sonde JJ
+~ Prostatite fébrile et vessie pleine : par où drainer ?
 
 @ r61-tf-w2-nez1
 = Fracture des os nasaux : complication à drainer en urgence ? ⇒ Hématome de cloison
 ~ Nez cassé et cloison bombée : que craindre ?
 ~ Nez fracturé : quelle collection peut détruire le cartilage ?
 - Sinusite / Rhinorrhée allergique / Ecchymose en lunettes
+~ Nez bouché et douloureux le lendemain d’un choc : quelle collection chercher ?
 
 @ r61-tf2-nez-gravite
 = Hématome de cloison après fracture du nez : conduite ? ⇒ Drainage en urgence
 ~ Cloison nasale gonflée de sang : que faire ?
 ~ Hématome septal : quel geste ?
 - Application de glace / Lavages de nez / Attente de la résorption
+~ Cloison bombée et molle des deux côtés : que fait l’ORL ?
 
 @ r61-mb-c3-asia1
 = ASIA C : définition ? ⇒ Motricité < 3 pour plus de la moitié des muscles clés
 ~ ASIA C : que peut encore faire le blessé ?
 ~ Paraplégie incomplète, muscles sous 3 en majorité : comment décrire ce grade ?
 - Motricité ≥ 3 pour tous les muscles clés / Sensibilité absente et motricité normale / Déficit d’un seul doigt
+~ Blessé médullaire incomplet : quel niveau de force correspond au grade C ?
 
 @ r61-mb-g3-volet1
 = Mouvement paradoxal d’une partie de la paroi thoracique : lésion ? ⇒ Volet costal
 ~ Un segment du thorax rentre à l’inspiration : quelle lésion ?
 ~ Côtes cassées en deux endroits : quel nom ?
 - Hernie diaphragmatique / Emphysème sous-cutané / Fracture du sternum
+~ Accident de voiture, une zone du thorax bouge à l’envers : quel diagnostic ?
 
 @ r61-tf-g3-pedcgr1
 = Nourrisson stable : durée habituelle de passage d’un CGR ? ⇒ 3 à 4 heures
 ~ Transfuser un nourrisson stable : en combien d’heures ?
 ~ CGR de l’enfant sans urgence : quelle durée de perfusion ?
 - 8 à 10 heures / 1 heure / 12 heures
+~ Culot pour un bébé sans urgence : sur combien de temps régler la pompe ?
 
 @ r61-tf-n2-cgr1
 = Transfusion de CGR chez l’enfant : prescription exprimée en ? ⇒ mL selon le poids
 ~ Ordonnance de globules rouges pour un enfant : quelle unité ?
 ~ Pédiatrie : comment exprimer la quantité de CGR à transfuser ?
 - Grammes d’hémoglobine par poche / Gouttes par minute seulement / Litres par jour
+~ Culot chez un enfant de 12 kg : comment libeller la quantité ?
 
 @ r61-tox-p-par1
 = Intoxication au paracétamol : délai d’efficacité maximale de la NAC ? ⇒ 8 premières heures
@@ -27638,18 +27705,21 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ FV persistante : après combien de chocs donner l’adrénaline ?
 ~ Arrêt avec FV : quand injecter la première adrénaline ?
 - Après le 5e choc / Avant l’intubation seulement / Après le 2e choc
+~ Fibrillation ventriculaire qui persiste : à quel moment ajouter l’adrénaline ?
 
 @ r61-acr-g3-amio1
 = FV réfractaire : dose d’amiodarone après le troisième choc ? ⇒ 300 mg IV
 ~ FV qui résiste à trois chocs : combien d’amiodarone ?
 ~ Amiodarone pendant un arrêt cardiaque : quelle première dose ?
 - 600 mg per os / 5 mg IV / 2 g IV
+~ Arrêt cardiaque, trois chocs sans succès : quelle quantité d’amiodarone injecter ?
 
 @ r61-mb-ov2-gcs1
 = Traumatisé crânien : yeux à la demande, propos confus, localise la douleur : Glasgow ? ⇒ 12, modéré
 ~ Y3, V4, M5 : quel score et quelle gravité ?
 ~ Yeux à la voix, confus, repousse la douleur : quel Glasgow ?
 - 14, léger / 8, grave / 10, modéré
+~ Il ouvre les yeux quand on lui parle, se trompe de jour, localise : quel total ?
 
 @ r61-pmol-phase-insomniante
 = Signe marquant le passage à la phase de collection d’un panaris ? ⇒ Douleur pulsatile insomniante
@@ -28548,21 +28618,25 @@ x La dilution est faible ⇄ La dilution est extrême
 = Coup de poing sur le nez : signes imposant un geste urgent ? ⇒ Hématome de cloison ; Rhinorrhée cérébrospinale ; Épistaxis abondante
 ~ Nez cassé : quels signes font agir vite ?
 ~ Traumatisme nasal : quelles urgences reconnaître ?
+~ Balle reçue sur le nez : que faut-il repérer avant de rentrer chez soi ?
 
 @ lot-326-06
 = Sources d’information fiables sur le médicament ? ⇒ Recommandations de la HAS ; Informations de sécurité de l’ANSM ; Revues à comité de lecture ; Vérification des liens d’intérêts
 ~ Où s’informer correctement sur un médicament ?
 ~ Médicament : quelles bases et revues consulter ?
+~ Doute sur une prescription : vers quelles sources sûres se tourner ?
 
 @ r61-presc-e3-dpc1
 = Information sur le médicament : sources indépendantes de l’industrie ? ⇒ Avis de la Commission de la transparence ; Base de données publique des médicaments ; Revues indépendantes
 ~ Médicament : quelles sources sans lien avec les laboratoires ?
 ~ S’informer sans influence industrielle : par quelles sources ?
+~ Se former sur un médicament loin des visiteurs médicaux : quelles sources choisir ?
 
 @ r61-mb-e3-fum1
 = Inhalation de fumées : intoxications à rechercher ? ⇒ Monoxyde de carbone ; Cyanures ; Lactates élevés
 ~ Victime d’incendie : quels toxiques chercher ?
 ~ Fumées inhalées : que doser ou suspecter ?
+~ Suie dans les narines après un feu : quels poisons évoquer ?
 
 @ r61-coma-e3-cpl1
 = Patient comateux : mesures préventives ? ⇒ Protection oculaire ; Prévention des escarres ; Prophylaxie thromboembolique
@@ -29735,6 +29809,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Traumatisme crânien grave et cible de réanimation : appariez. ⇒ Appariement
 ~ Traumatisé crânien en réanimation : quelle cible pour chaque paramètre ?
 ~ Relie chaque constante du traumatisé crânien à son objectif.
+~ Protéger un cerveau traumatisé : quels chiffres viser ?
 
 @ r61-ira-t-typ1
 = Insuffisance rénale aiguë : mécanisme ? ⇒ Appariement
@@ -33404,6 +33479,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Comment appelle-t-on la sensation d’évanouissement imminent ?
 ~ File d’attente au soleil, oreilles qui bourdonnent, s’assied à temps : quel terme ?
 - Vertige rotatoire / Drop attack / Narcolepsie
+~ Presque évanoui, jamais inconscient : quel mot médical convient ?
 
 @ r61-v71-342-12
 = Quelle chute de la diastolique au lever est anormale ? ⇒ 10 mmHg
@@ -33959,6 +34035,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quelle classe d’antalgiques peut cacher une fasciite débutante ?
 ~ Jambe rouge fébrile, réclame de l’ibuprofène : quelle classe refuser ?
 - Laxatifs / Antihistaminiques / Antitussifs
+~ Jambe rouge et douloureuse : quel type d’antalgique refuser ?
 
 @ r61-v71-350-03
 = Que cherche l’échographie d’un érysipèle qui ne guérit pas ? ⇒ Abcès
@@ -34031,6 +34108,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Que fait la palpation du thorax à une douleur coronaire ?
 ~ Oppression depuis dix minutes, médecin qui appuie sur les côtes : quel effet attendre ?
 - Elle irradie au pied / Elle devient pulsatile / Elle dure plus longtemps
+~ Douleur thoracique coronaire : que devient-elle quand on appuie sur le sternum ?
 
 @ r61-v71-339-17
 = Quelle classe CCS a un angor en marchant 100 mètres à plat ? ⇒ Classe III
@@ -34278,12 +34356,14 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Comment s’appelle un traitement à quatre injections par jour ?
 ~ DT1 découvert, glargine le soir, asparte à chaque repas : quel schéma ?
 - Insulinothérapie d’appoint / Schéma à deux injections / Pompe seule
+~ Quel schéma d’insuline imite le mieux la sécrétion du pancréas ?
 
 @ r61-v71-330-26
 = Hypoglycémie d’un patient conscient : quel traitement ? ⇒ Resucrage oral
 ~ Que faire devant 0,55 g/L quand le malade parle et avale ?
 ~ Marche en forêt, tremblements, faim, glucomètre à 0,5 : que faire ?
 - Repos simple / Injection rapide / Perfusion salée
+~ Malaise avec faim et sueurs, glycémie à 0,6 g/L, patient éveillé : quel geste ?
 
 @ r61-v71-318-05
 = Quel artéfact du frottis oriente vers une hémopathie B du sujet âgé ? ⇒ Ombres de Gumprecht
@@ -34352,6 +34432,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Que palpe-t-on sous le rebord costal gauche dans une LMC ?
 ~ LMC découverte, ventre lourd à gauche, vite rassasié : quel signe chercher ?
 - Ascite / Hépatalgie / Hernie
+~ Syndromes myéloprolifératifs : quel organe abdominal grossit ?
 
 @ r61-v71-317-04
 = Quel groupe de maladies évoque une mutation JAK2 ? ⇒ Syndrome myéloprolifératif
@@ -34364,6 +34445,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Pourquoi donner de l’aspirine dans un syndrome myéloprolifératif ?
 ~ Femme de 68 ans, 1 300 G/L de plaquettes, aucun traitement : quel accident redouter ?
 - Perforation / Convulsion / Hypoglycémie
+~ Clone produisant trop de plaquettes : quelle complication vasculaire prévenir ?
 
 @ r61-v71-334-16
 = Quel examen montre l’absence de glissement pleural au lit du blessé ? ⇒ Échographie thoracique
@@ -34587,6 +34669,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quels signes digestifs vont avec une occlusion de la coronaire droite ?
 ~ Homme de 60 ans, épigastre serré, sueurs, bradycardie : quels autres symptômes ?
 - Selles grasses et gaz / Dysphagie et éructations / Diarrhée et ténesme
+~ Occlusion de la coronaire droite : quels signes digestifs l’accompagnent ?
 
 @ r61-v71-339-20
 = Quel geste du patient évoque aussitôt une douleur coronarienne ? ⇒ Poing serré sur le sternum
@@ -34600,6 +34683,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel diagnostic décrit une douleur reproductible, calmée par l’arrêt ?
 ~ Il s’arrête au deuxième étage depuis six mois, repart après trois minutes : quel diagnostic ?
 - Péricardite / Embolie / Dissection
+~ Oppression à la marche rapide, toujours identique : comment la qualifier ?
 
 @ r61-v71-344-19
 = Placenta mal perfusé : quelle conséquence sur la taille du fœtus ? ⇒ Restriction de croissance
@@ -34802,12 +34886,14 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Tracé normal malgré la douleur : quelle surveillance électrique ?
 ~ Deux crises en une heure aux urgences, tracé d’entrée normal : que faire ?
 - Scanner cérébral / Test d’effort demain / Gastroscopie
+~ Douleur thoracique persistante, tracé initial rassurant : que faut-il refaire ?
 
 @ r61-v71-339-27
 = ST surélevé en V2, V3 et V4 : quelle artère est bouchée ? ⇒ Interventriculaire antérieure
 ~ Quelle artère irrigue la pointe et la paroi avant du cœur ?
 ~ ST en dôme de V1 à V4, 58 ans, sueurs : quelle artère ?
 - Sinus coronaire / Artère du nœud sinusal / Diagonale droite
+~ Infarctus de V1 à V4 : quelle coronaire déboucher ?
 
 @ r61-v71-339-28
 = ST abaissé et grande onde R en V1, V2 : quel infarctus chercher ? ⇒ Infarctus postérieur
@@ -34889,6 +34975,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Sang méningé au scanner : quel médicament de l’armoire familiale interdire ?
 ~ Coup de tonnerre, HSA confirmée, il réclame son comprimé habituel : lequel refuser ?
 - Néfopam / Codéine / Oxycodone
+~ Céphalée d’une hémorragie méningée : quel antalgique courant ferait saigner davantage ?
 
 @ r61-v71-349-01
 = Dermohypodermite avec gaz sous-cutané et choc débutant : quelle prise en charge ? ⇒ Chirurgie et réanimation
@@ -35254,18 +35341,21 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Comment est la CRP d’un érysipèle franc ?
 ~ Grosse jambe rouge aiguë, frissons, 39 °C, bilan envoyé : quelle CRP ?
 - Stable / Diminuée / Nulle
+~ Bilan sanguin d’une grosse jambe rouge infectée : que devient l’inflammation ?
 
 @ r61-v71-350-16
 = Quelle classe antalgique retarde le diagnostic de fasciite ? ⇒ AINS
 ~ Quels médicaments proscrire devant un placard rouge fébrile de jambe ?
 ~ Jambe rouge, 39 °C, il réclame le comprimé pris pour son dos : lequel refuser ?
 - Opioïdes / Triptans / Diurétiques
+~ Placard inflammatoire fébrile : quelle famille de comprimés risque de masquer l’aggravation ?
 
 @ r61-v71-350-17
 = Dermohypodermite bactérienne : quelle famille antalgique aggrave le risque de nécrose ? ⇒ Anti-inflammatoires
 ~ Que faire arrêter à un patient qui se soigne seul pour une jambe rouge ?
 ~ Ibuprofène depuis trois jours sur un mollet rouge et chaud : quelle famille arrêter ?
 - Anticoagulants / Myorelaxants / Antihistaminiques
+~ Infection cutanée profonde débutante : quelle automédication faut-il interrompre ?
 
 @ r61-v71-307-04
 = Ostéome ostéoïde : quelle image caractéristique donne le scanner ? ⇒ Nidus avec ostéocondensation
@@ -35590,12 +35680,14 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel syndrome l’association IMAO et ISRS peut-elle provoquer ?
 ~ Linézolide ajouté à la paroxétine, agitation et clonus : quel syndrome ?
 - Syndrome extrapyramidal / Syndrome de Korsakoff / Syndrome cholinergique
+~ Tramadol ajouté à un ISRS, tremblements et fièvre : quel syndrome toxique ?
 
 @ r61-v71-330-28
 = Sertraline et aspirine ensemble : quel risque augmente ? ⇒ Hémorragique
 ~ ISRS : quel risque découle de la perte de sérotonine des plaquettes ?
 ~ Coronarien sous clopidogrel, on ajoute de l’escitalopram : quel risque ?
 - Hypoglycémique / Osseux aigu / Allergique
+~ ISRS et AINS pris ensemble : quel type d’accident redouter ?
 
 @ r61-v71-330-29
 = Antidépresseur avant 25 ans : que surveiller les premières semaines ? ⇒ Passage à l’acte suicidaire
@@ -35609,6 +35701,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Paroxétine et venlafaxine : quel syndrome à l’arrêt ?
 ~ Plus de comprimés depuis trois jours, vertiges, « secousses électriques » : quel syndrome ?
 - Syndrome de Gilles de la Tourette / Syndrome confusionnel / Syndrome akinétique
+~ Antidépresseur stoppé net, vertiges et irritabilité : quel nom pour ce tableau ?
 
 @ r61-v71-330-31
 = Quel ISRS a une dose plafonnée à 20 mg après 65 ans pour raison cardiaque ? ⇒ Citalopram
@@ -36258,12 +36351,14 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel outil décide de la N-acétylcystéine selon la concentration et l’heure ?
 ~ 12 g avalés à midi, dosage à 18 heures : quel graphique consulter ?
 - Score de Maddrey / Courbe de Vaughan / Diagramme de Davenport
+~ Paracétamolémie connue, heure de prise connue : sur quoi se fonder pour traiter ?
 
 @ r61-v71-337-43
 = Surdose de paracétamol vue à J3 : quelle défaillance menace ? ⇒ Insuffisance hépatique
 ~ Quelle défaillance d’organe fait discuter une greffe après du paracétamol ?
 ~ Confuse au 3e jour, TP à 15 %, ALAT à 9 000 : quelle défaillance ?
 - Pancréatite / Œdème pulmonaire / Cardiomyopathie
+~ Trois jours après 20 g de paracétamol : quel organe est en péril ?
 
 @ r61-v71-337-44
 = Antidote du paracétamol : dans quelle fenêtre protège-t-il presque totalement ? ⇒ 8 premières heures
@@ -36474,6 +36569,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quelle élévation tensionnelle de fin de grossesse reste sans atteinte d’organe ?
 ~ 35 SA, automesure à 145/92, bandelette négative, plaquettes normales : quel diagnostic ?
 - Éclampsie / HELLP / HTA rénovasculaire
+~ Tension haute apparue à 30 SA, pas de protéinurie : quel diagnostic ?
 
 @ r61-v71-344-33
 = Antécédent de forme sévère avant 34 SA : quel médicament dès 12 SA ? ⇒ Aspirine
@@ -36967,6 +37063,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel mécanisme explique l’urticaire du receveur ?
 ~ Plaques et démangeaisons au milieu du culot, tension stable : quel mécanisme ?
 - Contamination virale de la poche / Lyse par le froid / Incompatibilité rhésus
+~ Urticaire pendant une transfusion : contre quoi le receveur réagit-il ?
 
 @ r61-v71-329-19
 = Paresthésies péribuccales après dix culots : quel ion s’effondre ? ⇒ Calcium
@@ -36980,6 +37077,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quelle complication explique une transfusion inefficace au dixième jour ?
 ~ Drépanocytaire, Hb revenue sous le chiffre initial à J8, ictère : quelle complication ?
 - Anémie carentielle / Thrombopénie / Hémodilution
+~ Hémoglobine qui rechute une semaine après un culot, avec jaunisse : que s’est-il passé ?
 
 @ r61-v71-329-21
 = Incompatibilité ABO : quel pigment colore les urines ? ⇒ Hémoglobine
@@ -36993,6 +37091,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel purpura survient une semaine après un culot chez une multipare ?
 ~ Quatre enfants, plaquettes à 4 G/L huit jours après un culot : quel diagnostic ?
 - Maladie de Moschcowitz / Purpura mécanique / Thrombopénie à l’héparine
+~ Plaquettes effondrées sept jours après un culot : quel diagnostic rare ?
 
 @ r61-v71-335-30
 = Image en goutte sous l’orbite : que contient-elle dans une trappe osseuse ? ⇒ Muscle droit inférieur hernié

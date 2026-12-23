@@ -1765,11 +1765,13 @@ x Une bandelette négative exclut un myélome ⇄ Une bandelette négative n’e
 ~ Néphrose de l’enfant : que sais-tu ?
 ~ Enfant gonflé à protéinurie massive : vrai ou faux ?
 + Les corticoïdes sont efficaces dans la plupart des cas ⇄ Les corticoïdes échouent dans la plupart des cas
+~ Syndrome néphrotique pédiatrique : quelles affirmations sont exactes ?
 
 @ r61-snep-c-eva3
 = Syndrome néphrotique de l’adulte : examens d’orientation étiologique ? ⇒ Électrophorèse des protéines ; Anticorps anti-PLA2R ; Biopsie rénale
 ~ Adulte néphrotique : comment trouver la cause ?
 ~ Syndrome néphrotique de l’adulte : quels examens ensuite ?
+~ Œdèmes et urines mousseuses à 50 ans : que prescrire pour comprendre ?
 
 @ r61-snep-complic-chroniques
 = Complications chroniques d’un syndrome néphrotique prolongé ? ⇒ Athérome accéléré ; Dénutrition protidique ; Insuffisance rénale chronique ; Carence en vitamine D
@@ -1824,6 +1826,7 @@ x Une bandelette négative exclut un myélome ⇄ Une bandelette négative n’e
 ~ Mesurer une protéinurie sans recueil de 24 h : comment ?
 ~ Quel dosage urinaire simple remplace le recueil des 24 heures ?
 - Densité urinaire / Clairance de l’urée
+~ Bandelette à trois croix : quelle mesure faire sur un simple flacon ?
 
 @ r61-snep-m3-sn1
 = Définition du syndrome néphrotique : vrai ou faux ? ⇒ Vrai/Faux
@@ -2431,6 +2434,7 @@ x Un anticoagulant suffit à expliquer une hématurie ⇄ Sous anticoagulant, on
 ~ Crachats de sang et créatinine qui flambe : quel syndrome ?
 ~ Quel syndrome associe hémorragie alvéolaire et glomérulonéphrite ?
 - Néphritique bénin / Hémolytique et urémique / De lyse
+~ Poumons et reins atteints ensemble avec saignement : quel nom porte ce syndrome ?
 
 @ r61-v70-260-08
 = Caillots vésicaux : pourquoi pas une sonde à simple courant ? ⇒ Lavage continu impossible
@@ -4077,6 +4081,7 @@ x Le sel protège des calculs ⇄ Trop de sel favorise les calculs
 ~ Fièvre et douleur lombaire lithiasique : quelle imagerie demander ?
 ~ Quel examen localise le calcul et la dilatation en urgence ?
 - Radiographie du thorax / Cystographie / Urographie intraveineuse
+~ Frissons et colique néphrétique : quelle image demander sans attendre ?
 
 @ r61-v70-265-02
 = Colique néphrétique : que conseiller sur les boissons pendant la crise ? ⇒ Boire selon la soif
@@ -4375,6 +4380,7 @@ x Le sel protège des calculs ⇄ Trop de sel favorise les calculs
 = Quels signes cliniques évoquent une hypocalcémie ? ⇒ Paresthésies péribuccales ; Signe de Chvostek ; Signe de Trousseau
 ~ Calcium bas : que ressent ou montre le patient ?
 ~ Quels signes d’examen font penser à un manque de calcium ?
+~ Fourmillements et crampes après une chirurgie du cou : quels signes chercher ?
 
 @ edn-267-transfert-potassium
 = Hyperkaliémie sévère : quelle hormone IV fait entrer le potassium dans les cellules ? ⇒ Insuline
@@ -4426,6 +4432,7 @@ x Le sel protège des calculs ⇄ Trop de sel favorise les calculs
 = Valeur normale moyenne des bicarbonates plasmatiques ? ⇒ 24 mmol/L
 ~ Bicarbonates du sang : quelle valeur chez un sujet sain ?
 ~ Place la bicarbonatémie normale.
+~ Ionogramme normal : quel taux de bicarbonates attendre ?
 
 @ r61-ab-causes-respi
 = Quelles causes d’hypoventilation alvéolaire donnent une acidose respiratoire ? ⇒ BPCO décompensée ; Surdosage en opioïdes ; Myasthénie en crise
@@ -4436,6 +4443,7 @@ x Le sel protège des calculs ⇄ Trop de sel favorise les calculs
 = Limite inférieure du pH artériel normal ? ⇒ 7,38
 ~ Sous quel pH parle-t-on d’acidémie ?
 ~ Place la borne basse du pH artériel.
+~ Gaz du sang : à partir de quelle valeur le sang devient-il trop acide ?
 
 @ r61-ab-s-def1
 = Acidose métabolique : réponse compensatrice attendue ? ⇒ Baisse de la PaCO₂
@@ -4538,6 +4546,7 @@ x Le sel protège des calculs ⇄ Trop de sel favorise les calculs
 ~ Calcium bas : où fourmille-t-on ?
 ~ Fourmillements par hypocalcémie : quelle zone du corps ?
 - Cuir chevelu et nuque / Face interne des cuisses
+~ Après une thyroïdectomie, où le patient sent-il des picotements ?
 
 @ r61-el-a3-hca1
 = Hypocalcémie avec phosphatémie élevée : causes ? ⇒ Hypoparathyroïdie ; Insuffisance rénale
@@ -5001,6 +5010,7 @@ x Le sel protège des calculs ⇄ Trop de sel favorise les calculs
 = Hypernatrémie : osmolalité urinaire ? ⇒ Appariement
 ~ Sodium haut : que disent les urines ?
 ~ Relie chaque hypernatrémie au profil des urines.
+~ Natrémie à 152 : que déduire de la concentration des urines ?
 
 @ r61-el-t-hna2
 = Hypernatrémie : terrain le plus fréquent ? ⇒ Sujet âgé dépendant
@@ -5478,6 +5488,7 @@ x L’ECG se fait après le traitement ⇄ L’ECG se fait tout de suite
 = Situations justifiant un dosage de la kaliémie ? ⇒ Vomissements répétés ; Insuffisance rénale ; Traitement par IEC
 ~ Digestif, rein, ordonnance : qu’est-ce qui fait doser le potassium ?
 ~ Chez qui vérifie-t-on le potassium ?
+~ Dans quelles situations contrôler le potassium sanguin ?
 
 @ r61-k-normale
 = Au-delà de quelle kaliémie parle-t-on d’hyperkaliémie ? ⇒ 5 mmol/L
@@ -5636,6 +5647,7 @@ x L’ECG est inutile ⇄ L’ECG est fait même sans symptôme
 ~ Cystite traitée chez un patient sous IEC, kaliémie 6,3 : quel antibiotique ?
 ~ Quel antibiotique bloque la sécrétion distale de potassium ?
 - Nitrofurantoïne / Ceftriaxone / Fosfomycine
+~ Cotrimoxazole et potassium haut : laquelle de ses molécules est responsable ?
 
 @ r61-v70-267-04
 = Hyperkaliémie : ordre d’apparition des signes ECG, lequel vient après l’onde T ? ⇒ Aplatissement de l’onde P
@@ -7380,12 +7392,14 @@ x Un bébé trop calme a rarement mal ⇄ Un bébé trop calme peut avoir très 
 ~ Suspicion de diverticulite sigmoïdienne : quel examen demander ?
 ~ Quel examen confirme une sigmoïdite et ses complications ?
 - IRM pelvienne / Échoendoscopie / Transit du grêle
+~ Fièvre et défense en fosse iliaque gauche : quelle image confirme ?
 
 @ r61-v70-269-09
 = Suspicion d’occlusion intestinale : quel examen a remplacé l’ASP ? ⇒ Scanner abdominal
 ~ Arrêt des gaz et vomissements : quel examen d’imagerie ?
 ~ Quel examen montre la zone de transition d’une occlusion ?
 - IRM hépatique / pH-métrie / Transit baryté
+~ Ventre météorisé, plus de gaz depuis hier : quelle imagerie demander ?
 
 @ r61-v70-269-10
 = Appendicite de l’adulte jeune et mince : quel examen peut suffire ? ⇒ Échographie
@@ -7398,6 +7412,7 @@ x Un bébé trop calme a rarement mal ⇄ Un bébé trop calme peut avoir très 
 ~ Douleur atroce, ventre souple, FA : quelle imagerie ?
 ~ Quel examen visualise une occlusion artérielle digestive ?
 - IRM à distance / Transit baryté / ASP
+~ Douleur abdominale brutale chez un patient en arythmie : quelle image des vaisseaux ?
 
 @ r61-v70-269-12
 = Douleur pancréatique : quelle position la soulage ? ⇒ Penché en avant
@@ -8250,6 +8265,7 @@ x L’endoscopie attend une perte de poids ⇄ L’endoscopie se fait devant tou
 ~ Blocage aux solides depuis deux mois : quel signe général alerte ?
 ~ Quel élément de l’état général aggrave le sens d’une dysphagie ?
 - Insomnie / Frilosité / Prise de poids
+~ Gêne à avaler récente : quelle évolution du poids inquiète ?
 
 @ r61-v70-273-02
 = Fausses routes et toux dès le début de la déglutition : quel type de dysphagie ? ⇒ Oropharyngée
@@ -11841,6 +11857,7 @@ x Un amaigrissement en fait partie ⇄ Un amaigrissement fait chercher autre cho
 ~ Quel signe d’alarme impose une coloscopie chez un colopathe ?
 ~ Trouble fonctionnel présumé : quel saignement remet tout en cause ?
 - Gargouillis / Gaz abondants / Stress
+~ Intestin irritable connu : quel symptôme n’appartient jamais au tableau ?
 
 @ r61-v70-284-04
 = Intestin irritable : quel âge de début rend le diagnostic suspect ? ⇒ Après 50 ans
@@ -12393,6 +12410,7 @@ x Le soda dégazé remplace le soluté ⇄ Le soda dégazé ne remplace pas le s
 ~ Selles molles sous amoxicilline, sans fièvre : quelle première mesure ?
 ~ Diarrhée bénigne induite par un antibiotique : quelle conduite ?
 - Doubler la dose / Donner du lopéramide fort / Prescrire de la vancomycine
+~ Antibiotique depuis trois jours, selles molles, bon état général : que décider ?
 
 @ r61-v70-286-02
 = SRO : comment préparer le sachet ? ⇒ Dans 200 mL d’eau
@@ -12509,6 +12527,7 @@ x Le soda dégazé remplace le soluté ⇄ Le soda dégazé ne remplace pas le s
 = Facteurs de risque de diverticulite compliquée ? ⇒ Corticothérapie au long cours ; Transplantation rénale ; Prise d’AINS ; Insuffisance rénale chronique
 ~ Diverticulite : chez qui tourne-t-elle mal ?
 ~ Quels patients risquent une diverticulite compliquée ?
+~ Terrain et médicaments : qu’est-ce qui expose à une diverticulite grave ?
 
 @ lot-287-09
 = Associe chaque image scanographique à sa signification. ⇒ Épaississement et infiltration de la graisse : diverticulite ; collection : abcès ; air libre : perforation ; air vésical : fistule
@@ -12605,6 +12624,7 @@ x Le soda dégazé remplace le soluté ⇄ Le soda dégazé ne remplace pas le s
 ~ Diverticulite simple : comment la soigner ?
 ~ Diverticulite sans complication : tri du vrai et du faux.
 + Un antalgique comme le paracétamol convient ⇄ Un AINS convient
+~ Diverticulite au scanner, pas d’abcès : quelles affirmations sur le traitement tiennent ?
 
 @ r61-div-q2-dd1
 = Diverticulite sigmoïdienne : vrai ou faux ? ⇒ Vrai/Faux
@@ -12798,6 +12818,7 @@ x Des diverticules sans symptôme s’opèrent ⇄ Des diverticules sans symptô
 ~ Deux poussées de diverticulite simple : faut-il opérer d’office ?
 ~ Sigmoïdectomie prophylactique après poussées simples : est-elle obligatoire ?
 - Oui, après 60 ans / Oui, chez tout diabétique / Non, sauf régime mal suivi
+~ Troisième poussée simple de diverticulite : retire-t-on forcément le sigmoïde ?
 
 @ r61-v70-287-04
 = Immunodéprimé guéri d’une diverticulite : quelle proposition chirurgicale ? ⇒ Sigmoïdectomie prophylactique
@@ -13543,6 +13564,7 @@ x Il touche dix fois plus de femmes que d’hommes ⇄ Il touche un peu plus d�
 = Syndrome génétique et cancers associés : appariez. ⇒ Appariement
 ~ Prédisposition familiale : quels cancers ?
 ~ BRCA, Lynch, PAF : relie aux organes.
+~ Mutation héréditaire : quels organes surveiller pour chaque syndrome ?
 
 @ r61-kepi-p-niv1
 = Niveau de risque et situation (cancer colorectal) : appariez. ⇒ Appariement
@@ -14563,6 +14585,7 @@ x Un bilan sanguin normal élimine un cancer ⇄ Un bilan sanguin normal n’él
 = Prélèvements à adresser frais (non fixés) au pathologiste ? ⇒ Suspicion de lymphome ; Tumeur de l’enfant ; Sarcome ; Biopsie rénale
 ~ Quels tissus envoyer sans formol ?
 ~ Prélèvement à garder frais : dans quels cas ?
+~ Quand appeler le pathologiste avant de plonger le prélèvement dans le fixateur ?
 
 @ r61-acp-r2-mol1
 = Biologie moléculaire sur tissu tumoral : bonnes pratiques ? ⇒ Fixation de 6 à 48 h ; Plateformes INCa ; Séquençage de nouvelle génération
@@ -16896,6 +16919,7 @@ x Le tabac en est la cause principale ⇄ Les poussières de bois en sont la cau
 ~ Quelle classification donne le stade d’un cancer du col ?
 ~ Tumeur du col étendue au paramètre : selon quelle classification la coter ?
 - BI-RADS / Clark
+~ Quel système international classe l’extension d’un cancer cervical ?
 
 @ r61-colu-e-histo1
 = Cancer du col utérin : type histologique le plus fréquent ? ⇒ Carcinome épidermoïde
@@ -17059,6 +17083,7 @@ x Il touche surtout la femme de 30 ans ⇄ Il touche surtout la femme ménopaus�
 ~ Ménopausée : quel symptôme impose d’explorer l’utérus ?
 ~ Quel signe après la ménopause est un cancer de l’endomètre jusqu’à preuve du contraire ?
 - Prurit vulvaire / Cystalgies
+~ Dix ans après ses dernières règles : quel signe mène à l’échographie pelvienne ?
 
 @ r61-colu-y-cl2
 = Échographie endovaginale en post-ménopause : vrai ou faux ? ⇒ Vrai
@@ -18265,6 +18290,7 @@ x L’objectif à jeun est de 1,20 g/L ⇄ L’objectif à jeun est inférieur �
 ~ Manquer d’eau pendant une gastroentérite : vrai ou faux ?
 x L’eau pure en grande quantité est idéale ⇄ L’eau pure expose à l’hyponatrémie
 x Une perte de poids de 3 % est sévère ⇄ Une perte de poids de 10 % est sévère
+~ Diarrhée aiguë et pertes d’eau : quelles affirmations sur la réhydratation tiennent ?
 
 @ r61-acp-l3-pre1
 = Prélèvement pour l’anatomopathologie : vrai ou faux ? ⇒ Vrai/Faux
@@ -18336,6 +18362,7 @@ x Un fond d’œil normal écarte la tumeur ⇄ Un fond d’œil normal laisse l
 ~ La hernie inguinale simple : vrai ou faux ?
 x Une échographie est systématique ⇄ L’imagerie se limite au doute
 x Elle est douloureuse et irréductible ⇄ Elle est indolore et réductible
+~ Bosse de l’aine qui rentre couché : quelles affirmations sont exactes ?
 
 @ r61-cgen-w2-paf1
 = Polypose adénomateuse familiale : vrai ou faux ? ⇒ Vrai/Faux
@@ -18516,6 +18543,7 @@ x Le pH urinaire est inférieur à 5 ⇄ Le pH urinaire est supérieur à 5,5
 ~ Tissu frais au laboratoire : vrai ou faux ?
 + L’examen extemporané se fait sur tissu frais ⇄ L’examen extemporané se fait après 24 h de formol
 + La congélation préserve l’ARN ⇄ Le formol préserve mieux l’ARN
+~ Pièce opératoire sans fixateur : quelles affirmations sont exactes ?
 
 @ r61-dnsa-y2-reg1
 = Nutrition du sujet âgé : vrai ou faux ? ⇒ Vrai/Faux
@@ -19783,6 +19811,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Femme âgée, tuméfaction sous le pli de l’aine : quelle hernie ?
 ~ Hernie passant sous l’arcade crurale : quel nom ?
 - Hernie inguinale indirecte / Hernie de Spiegel / Hernie lombaire
+~ Petite boule sous l’arcade, cuisse d’une femme mince de 80 ans : quel type ?
 
 @ lot-291-10
 = Définition de la polypose adénomateuse familiale ? ⇒ APC, centaines d’adénomes
@@ -19877,54 +19906,63 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quand biopsier un rein sans attendre ?
 ~ Quelle situation impose une PBR urgente ?
 - Colique néphrétique hyperalgique / Polykystose familiale / HTA essentielle
+~ Créatinine doublée en dix jours, hématurie : quel tableau justifie une biopsie immédiate ?
 
 @ r61-tcan-u3-irv1
 = Radiothérapie interne vectorisée : indication historique de l’iode 131 ? ⇒ Cancer différencié de la thyroïde
 ~ Iode 131 : quel cancer traite-t-il ?
 ~ Quel cancer capte l’iode radioactif ?
 - Cancer du sein / Lymphome cérébral / Cancer anaplasique de la thyroïde
+~ Quelle tumeur soigne-t-on depuis longtemps avec de l’iode 131 ?
 
 @ r61-bili-vbp-ttt
 = Deux traitements pour désobstruer la VBP hors urgence septique ? ⇒ Sphinctérotomie endoscopique
 ~ Calcul du cholédoque sans infection : quels moyens de l’enlever ?
 ~ Lithiase de la VBP : que proposer hors urgence ?
 - Colectomie ou coloscopie / Ponction hépatique ou antispasmodique / Gastrectomie ou régime
+~ Calcul bloqué dans le canal principal, patient apyrétique : comment l’extraire ?
 
 @ r61-crea-o-fon2
 = IRA fonctionnelle : ce qui confirme le diagnostic ? ⇒ Correction rapide après remplissage
 ~ IRA fonctionnelle : quelle réponse au traitement la prouve ?
 ~ Comment vérifier qu’une IRA était fonctionnelle ?
 - Persistance malgré le remplissage / Reins de grande taille / Sodium urinaire élevé
+~ Créatinine haute par déshydratation : quelle évolution confirme l’origine ?
 
 @ r61-tcan-a3-cyt1
 = Chimiothérapie cytotoxique : cellules ciblées ? ⇒ Les cellules en division
 ~ Que visent les cytotoxiques ?
 ~ Pourquoi la chimiothérapie touche-t-elle aussi cheveux et moelle ?
 - Les cellules quiescentes / Les vaisseaux de la tumeur seuls / Les globules rouges circulants
+~ Alopécie et aplasie sous chimiothérapie : quelles cellules sont atteintes ?
 
 @ r61-tcan-q3-tra1
 = Trastuzumab : surveillance spécifique au cours du traitement ? ⇒ FEVG en échocardiographie
 ~ Anti-HER2 : quel organe contrôler régulièrement ?
 ~ Patiente sous trastuzumab : quel examen répéter ?
 - Densitométrie osseuse / Myélogramme / Échographie thyroïdienne
+~ Cancer du sein HER2 : quelle mesure cardiaque répéter pendant le traitement ?
 
 @ r61-tcan-r3-ai1
 = Inhibiteurs de l’aromatase : indication principale ? ⇒ Cancer du sein RH+ ménopausée
 ~ À qui prescrit-on un anti-aromatase ?
 ~ Létrozole : dans quel cancer ?
 - Cancer du sein triple négatif / Cancer de l’ovaire séreux / Cancer du col de l’utérus
+~ Anastrozole : quelle patiente en bénéficie surtout ?
 
 @ r61-acp-a3-bouin1
 = Analyse moléculaire tumorale : fixateur à éviter ? ⇒ Liquide de Bouin
 ~ Quel fixateur abîme l’ADN tumoral ?
 ~ Biologie moléculaire prévue : quel liquide ne pas utiliser ?
 - Azote liquide / Milieu de culture / Solution de Ringer
+~ Tumeur à séquencer : quel fixateur coloré faut-il proscrire ?
 
 @ r61-acp-g3-mol1
 = Analyses moléculaires ultérieures : conservation recommandée d’un fragment tumoral frais ? ⇒ Congélation à -80 °C
 ~ Garder une tumeur fraîche pour l’ADN et l’ARN : comment ?
 ~ Tumorothèque : dans quelles conditions conserver le fragment ?
 - Réfrigération à +4 °C pendant un mois / Inclusion dans la résine / Séchage à l’air
+~ Comment stocker un morceau de tumeur pour préserver ses acides nucléiques ?
 
 @ r61-ugd-b3-dou1
 = Douleur épigastrique déclenchée par le décubitus, soulagée assis : orientation ? ⇒ Péricardite
@@ -19937,6 +19975,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel type de cancer trouve-t-on surtout dans l’endomètre ?
 ~ Cancer du corps utérin : quelle histologie domine ?
 - Léiomyosarcome / Choriocarcinome / Adénocarcinome à cellules claires
+~ Curetage positif chez une femme de 65 ans : quel type histologique attendre ?
 
 @ edn-281-01-v58
 = Définition d’une pancréatite chronique ? ⇒ Inflammation chronique et fibrose
@@ -20233,6 +20272,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Modalités du dépistage organisé du cancer colorectal ? ⇒ Test immunologique fécal ; Tous les 2 ans ; De 50 à 74 ans ; Coloscopie si test positif
 ~ Dépistage organisé du côlon : quel test, quel âge, quel rythme ?
 ~ Comment se déroule le dépistage du cancer colorectal en France ?
+~ Kit de dépistage reçu à la maison : pour qui, tous les combien, et ensuite ?
 
 @ r61-nfec-d3-pop1
 = Grossesse : populations à risque nutritionnel ? ⇒ Antécédent de chirurgie bariatrique ; Régime végétalien ; Grossesses rapprochées
@@ -20790,6 +20830,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Hernie étranglée : signes ? ⇒ Irréductible ; Non impulsive à la toux ; Douloureuse
 ~ Hernie coincée : que trouve-t-on ?
 ~ Tuméfaction de l’aine douloureuse et dure : quels signes d’étranglement ?
+~ Grosseur de l’aine bloquée depuis ce matin : quels signes d’étranglement noter ?
 
 @ edn-260-confirmation
 = Bilan d’une hématurie macroscopique sans caillots chez un fumeur ? ⇒ ECBU ; Uroscanner ; Cystoscopie ; Cytologie urinaire
@@ -21060,26 +21101,31 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Diarrhée depuis 2 mois : dosages et tests de selles à prescrire ? ⇒ Ferritine et vitamine B12 ; Anticorps anti-transglutaminase ; Calprotectine fécale
 ~ Diarrhée de deux mois : que prescrire au laboratoire ?
 ~ Selles liquides depuis huit semaines : quels tests ?
+~ Selles liquides depuis dix semaines : quels prélèvements demander ?
 
 @ r61-dch-n3-exa1
 = Diarrhée depuis plus de 4 semaines : bilan sanguin initial ? ⇒ Anticorps anti-transglutaminase IgA ; TSH ; Hémogramme et CRP ; Ferritine
 ~ Diarrhée au-delà d’un mois : quelle prise de sang ?
 ~ Bilan sanguin de base d’une diarrhée persistante : lequel ?
+~ Six semaines de selles molles : quels dosages sanguins en premier ?
 
 @ r61-dch-w2-ex1
 = Diarrhée chronique : examens de première intention ? ⇒ NFS, CRP, ionogramme, albumine ; Anticorps anti-transglutaminase IgA ; TSH ; Calprotectine fécale
 ~ Diarrhée chronique : par quels examens débuter ?
 ~ Explorer une diarrhée chronique : quelle première étape ?
+~ Diarrhée qui dure : que demande-t-on avant toute endoscopie ?
 
 @ edn-258-sediment
 = Quels examens devant une insuffisance rénale présumée parenchymateuse ? ⇒ Rapport protéinurie sur créatininurie ; Cytologie urinaire quantitative ; Recherche d’ANCA ; Recherche de schizocytes ; Biopsie rénale selon le contexte
 ~ IRA organique probable : que demander ?
 ~ Rein lésé et non obstrué : quels examens ?
+~ Filtration qui s’effondre, voies excrétrices libres : quels examens du rein prescrire ?
 
 @ r61-crea-e3-obs1
 = Insuffisance rénale aiguë : apports de l’échographie ? ⇒ Dilatation des cavités pyélocalicielles ; Taille des reins ; Différenciation corticomédullaire
 ~ Que renseigne l’échographie rénale dans une IRA ?
 ~ IRA : que regarde-t-on à l’échographie ?
+~ Insuffisance rénale aiguë : quelles informations la sonde apporte-t-elle ?
 
 @ edn-256-05-v58
 = Contre-indications à la pratique sportive intense ? ⇒ Cardiomyopathie hypertrophique ; Myocardite récente ; Syndrome du QT long ; Fièvre aiguë
@@ -21895,6 +21941,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Diverticulose : vrai ou faux ? ⇒ Fréquente après 60 ans, asymptomatique en majorité, une minorité fait une diverticulite
 ~ Diverticulose du côlon : vrai ou faux ?
 ~ Diverticulose : quelle surveillance ? Vrai ou faux ?
+~ Diverticulose découverte par hasard : quelles affirmations sont exactes ?
 
 @ edn-263-infarctus
 = Vrai ou faux sur le diagnostic des néphropathies vasculaires ? ⇒ Emboles de cholestérol : orteils pourpres et éosinophilie
@@ -22203,6 +22250,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Relier chaque tableau clinique de l’aine au diagnostic ⇒ Appariement
 ~ Grosseur de l’aine : quelle hernie dans chaque cas ?
 ~ Relie chaque patient à sa hernie de l’aine.
+~ Quatre patients, une bosse à l’aine : quelle hernie chez chacun ?
 
 @ edn-292-02-v58
 = Associez chaque manifestation à son mécanisme tumoral. ⇒ Ictère → compression de la voie biliaire
@@ -22332,6 +22380,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Associer chaque dysphagie haute à sa cause évoquée. ⇒ Appariement
 ~ Dysphagie haute : quelle cause selon le signe associé ?
 ~ Relie chaque gêne à avaler à la cause évoquée.
+~ Difficulté à avaler au niveau du cou : quel diagnostic pour chaque signe ?
 
 @ lot-294-13
 = Associez chaque cytotoxique à sa toxicité spécifique. ⇒ Anthracyclines → cardiotoxicité
@@ -22348,16 +22397,19 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Hormonothérapie et cancer : appariez. ⇒ Appariement
 ~ Hormonothérapie : quel cancer pour quel médicament ?
 ~ Relie chaque traitement hormonal au cancer traité.
+~ Bloquer une hormone pour traiter une tumeur : quel médicament pour quel organe ?
 
 @ r61-tcan-m3-cib1
 = Associer chaque thérapie ciblée à sa cible ⇒ Appariement
 ~ Thérapies ciblées : que vise chaque médicament ?
 ~ Relie chaque anticancéreux ciblé à son récepteur ou ligand.
+~ Anticorps et inhibiteurs anticancéreux : sur quoi agit chacun ?
 
 @ r61-tcan-o3-cib1
 = Associer chaque traitement anticancéreux à sa cible ou sa toxicité ⇒ Appariement
 ~ Anticancéreux ciblés : quelle cible ou quelle toxicité ?
 ~ Relie chaque traitement moderne du cancer à son repère.
+~ Que faut-il retenir de chaque traitement ciblé du cancer ?
 
 @ edn-252-besoins
 = Associez chaque besoin du sujet âgé à sa valeur. ⇒ Protéines → 1 à 1,2 g/kg/j
@@ -23107,11 +23159,13 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Classez chaque toxicité : aiguë ou tardive ? ⇒ Radiodermite érythémateuse → aiguë
 ~ Toxicité d’un traitement anticancéreux : aiguë ou tardive ?
 ~ Trie ces toxicités du cancer traité : aiguës ou tardives.
+~ Effet indésirable d’une irradiation ou d’une chimiothérapie : précoce ou retardé ?
 
 @ lot-300-11
 = Cancer de l’endomètre de type 1 ou de type 2 ? ⇒ Type 1 : endométrioïde, hormonodépendant, bon pronostic ; type 2 : séreux, cellules claires, agressif
 ~ Endomètre : cancer de type 1 ou 2 ?
 ~ À quel type de cancer de l’endomètre appartient chaque trait ?
+~ Cancer du corps utérin : comment distinguer ses deux types ?
 
 @ edn-259-biopsie
 = Range chaque situation : biopsie rénale indiquée ou non d’emblée ? ⇒ Adulte : biopsie quasi constante ; diabète typique et enfant pur : pas d’emblée
@@ -23288,6 +23342,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Diarrhée chronique : ordre de la démarche d’exploration ⇒ Ordre
 ~ Diarrhée chronique : quel examen d’abord, puis lesquels ?
 ~ Ordonne les explorations d’une diarrhée prolongée.
+~ Diarrhée prolongée inexpliquée : du plus simple au plus spécialisé, quel ordre ?
 
 @ r61-obes-k3-evo1
 = Évolution naturelle de l’obésité : remettre les phases dans l’ordre ⇒ Ordre
@@ -26090,6 +26145,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel sachet dilué dans 200 mL évite les hospitalisations pour diarrhée ?
 ~ Bébé de 7 kg, six selles liquides depuis ce matin, vif : que donner à boire ?
 - Lait de vache / Jus de pomme / Tisane
+~ Diarrhée du nourrisson : que proposer au biberon pour éviter la déshydratation ?
 
 @ r61-v71-286-08
 = Diarrhée banale : quels patients se déshydratent le plus vite ? ⇒ Âges extrêmes
@@ -26303,6 +26359,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quelle région explore-t-on pour écarter une torsion chez un garçon ?
 ~ 12 ans, douleur pelvienne et vomissements depuis deux heures, gêné : qu’examiner ?
 - Cuir chevelu / Aisselles / Voûte plantaire
+~ Adolescent plié en deux par une douleur du bas-ventre : que faut-il palper ?
 
 @ r61-v71-269-04
 = Quelle échelle cote la douleur d’un nourrisson sur cinq comportements ? ⇒ FLACC
@@ -26576,6 +26633,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quelle ulcération de la bouche revient par poussées sans gravité ?
 ~ Noix et gruyère, ulcère à fond jaune de la joue, très douloureux : quel diagnostic ?
 - Leucoplasie / Herpangine / Épulis
+~ Petite plaie ronde et douloureuse de la bouche qui revient : quelle lésion ?
 
 @ r61-v71-298-12
 = Quel examen sous anesthésie explore toute la gorge d’un fumeur atteint de cancer ? ⇒ Panendoscopie
@@ -27617,6 +27675,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel médicament contre le BK donne de fausses hématuries ?
 ~ Quadrithérapie débutée lundi, toilettes orangées, bandelette négative : quel comprimé ?
 - Streptomycine / Bédaquiline / Lévofloxacine
+~ Quel antituberculeux teinte les urines sans faire saigner ?
 
 @ r61-v71-268-10
 = PTH inférieure à la normale et calcium à 3,1 mmol/L : quelle cause domine ? ⇒ Cancer
@@ -27709,6 +27768,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Que faire à la main avant de poser un cathéter radial ?
 ~ Gaz du sang prescrits, main froide : quelle manœuvre avant de piquer ?
 - Test de Finkelstein / Test de Romberg / Manœuvre de Valsalva
+~ Avant une ponction artérielle au poignet : comment contrôler la circulation de la main ?
 
 @ r61-v71-298-29
 = Radiothérapie cervicale : quelle gêne chronique décrivent les patients à table ? ⇒ Bouche sèche
@@ -27863,6 +27923,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Diverticulite à traiter en ville : quelle association orale choisir ?
 ~ Greffé rénal, fosse iliaque gauche douloureuse, scanner sans abcès : quel antibiotique ?
 - Nitrofurantoïne / Pristinamycine / Doxycycline
+~ Diverticulite chez un patient immunodéprimé : quelle association prescrire par la bouche ?
 
 @ r61-v71-287-02
 = Diverticulite et antécédent d’anaphylaxie à la pénicilline : quelle association ? ⇒ Fluoroquinolone + métronidazole
@@ -27875,6 +27936,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Combien de temps attendre avant de revoir une diverticulite simple ?
 ~ Diverticulite confirmée lundi, retour à domicile : quand le revoir ?
 - Après 1 mois / Après 10 jours / Après 1 an
+~ Diverticulite sans antibiotique à domicile : quand reprendre rendez-vous ?
 
 @ r61-v71-287-04
 = Quels médicaments augmentent le risque de perforation d’un diverticule ? ⇒ AINS
@@ -28274,6 +28336,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel aspect trahit une stéatorrhée ?
 ~ Dix kilos perdus, bon appétit, cuvette difficile à nettoyer : quel aspect des selles ?
 - Liquides et sanglantes / Fines comme un crayon / Vertes et mousseuses après antibiotique
+~ Pancréas épuisé : comment le patient décrit-il ses selles ?
 
 @ r61-v71-285-09
 = Diabète et stéatorrhée chez un alcoolique : quel dosage simple explore le pancréas ? ⇒ Élastase fécale
@@ -28601,12 +28664,14 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quelle cause d’ictère varie d’un jour à l’autre ?
 ~ 68 ans, vésicule pleine de calculs, conjonctives jaunes un jour sur trois : quelle cause ?
 - Ampullome / Cholangiocarcinome / Pancréatite chronique
+~ Ictère qui va et vient avec des coliques : quel obstacle probable ?
 
 @ r61-v71-278-46
 = Buveur jaune et fébrile, foie gros et sensible, ASAT à 5 N : quel diagnostic ? ⇒ Hépatite alcoolique aiguë
 ~ Quel diagnostic évoque un rapport ASAT/ALAT supérieur à 2 avec ictère récent ?
 ~ Dix verres par jour, 38,3 °C, jaune depuis une semaine : quel diagnostic ?
 - Hémochromatose / Hépatite C / Cholécystite
+~ Ictère, fièvre et gros foie après des semaines d’excès de boisson : quel diagnostic ?
 
 @ r61-v71-278-47
 = TP et bilirubine d’un buveur ictérique : quel résultat fait proposer la prednisolone ? ⇒ Score de Maddrey ≥ 32
@@ -28619,30 +28684,35 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quelle loi oppose le cancer du pancréas à la lithiase devant une jaunisse ?
 ~ 70 ans, jaune, amaigri, on palpe une poire indolore : quel signe ?
 - McBurney / Cullen / Kehr
+~ Grosse vésicule indolore et jaunisse : quel signe porte deux noms propres ?
 
 @ r61-v71-278-49
 = Femme de 50 ans, PAL à 4 N, anti-mitochondries positifs : quelle maladie ? ⇒ Cholangite biliaire primitive
 ~ Quelle maladie des petits canaux touche surtout les femmes mûres ?
 ~ Prurit, fatigue, bouche sèche, gamma-GT hautes : quelle maladie chercher ?
 - Maladie de Wilson / Cholécystite / Maladie de Caroli
+~ Fatigue et démangeaisons, M2 positifs : quelle maladie du foie ?
 
 @ r61-v71-278-50
 = Compte rendu d’un ictère dit « nu » : que sait-on déjà ? ⇒ Sans fièvre ni douleur
 ~ Quels symptômes manquent quand l’ictère est dit « nu » ?
 ~ 75 ans, jaune depuis dix jours, rien d’autre : pourquoi parler d’ictère nu ?
 - Sans urines foncées / Sans cirrhose / Sans traitement
+~ Ictère isolé du sujet âgé : que signifie l’adjectif « nu » ?
 
 @ r61-v71-278-51
 = Cholestase de plusieurs années : quel lipide sanguin s’élève ? ⇒ Hypercholestérolémie
 ~ Quelle anomalie lipidique accompagne une maladie des canaux biliaires ?
 ~ Elle se gratte, dépôts jaunes au coin des yeux, PAL hautes : quelle anomalie ?
 - Hyperuricémie / Hypoglycémie / Hyperferritinémie
+~ Obstacle biliaire prolongé : quel trouble lipidique s’installe ?
 
 @ r61-v71-278-52
 = Myalgies des mollets, conjonctives rouges et jaunes, créatinine à 300 : quelle infection ? ⇒ Leptospirose
 ~ Quelle zoonose associe foie, rein et contact avec l’eau douce ?
 ~ Triathlon en rivière il y a dix jours, 40 °C, oligurie et jaunisse : quelle infection ?
 - Brucellose / Dengue / Tularémie
+~ Égoutier, fièvre, jaunisse et insuffisance rénale : quelle infection ?
 
 @ r61-v71-278-53
 = Jaunisse à répétition, rate palpable, père splénectomisé : quelle maladie ? ⇒ Sphérocytose héréditaire
@@ -28706,6 +28776,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel facteur reste normal quand la vitamine K manque ?
 ~ Ictère à selles décolorées, TP à 40 % : quel dosage rassure sur le foie ?
 - Facteur II / Facteur VIII / Protéine C
+~ TP bas : quel dosage renseigne sur la synthèse du foie seul ?
 
 @ r61-v71-278-57
 = TP à 15 % et plaquettes à 40 G/L dans une cirrhose : quel danger vital ? ⇒ Hémorragies
@@ -28719,12 +28790,14 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quelle mesure répéter toutes les heures quand le foie s’arrête ?
 ~ Hépatite au paracétamol, sueurs et confusion : quelle cause réversible chercher ?
 - Température / Pupillométrie / Bandelette urinaire
+~ Insuffisance hépatique aiguë et confusion : quel contrôle simple faire aussitôt ?
 
 @ r61-v71-278-59
 = Ascite réfractaire, créatinine à 250, pas de protéinurie, échec de l’albumine : quel syndrome ? ⇒ Syndrome hépatorénal
 ~ Quel syndrome fait défaillir un rein sain dans une cirrhose avancée ?
 ~ Cirrhose, natriurèse à 5 mmol/L, sédiment normal, aucun choc : quel diagnostic ?
 - Nécrose tubulaire / Néphropathie à IgA / Pyélonéphrite
+~ Cirrhose, oligurie sans lésion du rein malgré le remplissage : quel syndrome ?
 
 @ r61-v71-278-60
 = Vasodilatation splanchnique d’une cirrhose : quel effet sur le rein ? ⇒ Vasoconstriction rénale fonctionnelle
@@ -28737,6 +28810,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quelle complication neurologique mortelle accompagne l’hyperammoniémie aiguë ?
 ~ Attente de greffe en urgence, 190/100, pouls à 45 : que se passe-t-il ?
 - Accident lacunaire / Méningite / Hématome sous-dural
+~ Hépatite fulminante : quelle complication intracrânienne peut tuer ?
 
 @ r61-v71-278-62
 = Réanimation pour hépatite grave : quel soluté laisser couler jour et nuit ? ⇒ Glucose
@@ -28763,6 +28837,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quelle classe de sédatifs précipite une encéphalopathie hépatique ?
 ~ Cirrhotique insomniaque, réclame du lorazépam : quelle classe refuser ?
 - Bêtabloquant / Vasopresseur / Statine
+~ Cirrhose et troubles du sommeil : quelle famille de médicaments peut provoquer un coma ?
 
 @ r61-v71-278-66
 = Réanimation prolongée pour foie défaillant, fièvre sous antibiotiques : quelle mycose ? ⇒ Candidose invasive
