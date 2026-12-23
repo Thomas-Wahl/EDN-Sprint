@@ -2743,6 +2743,7 @@ x Un ulcère est impossible avant 10 ans ⇄ Un ulcère est possible avant 10 an
 ~ Meckel qui saigne : que sais-tu ?
 ~ Diverticule de Meckel : tri du vrai et du faux.
 + Traitement par résection chirurgicale ⇄ Traitement par antibiotiques seuls
+~ Meckel compliqué chez l’enfant : origine et exploration, vrai ou faux ?
 
 @ r61-hdig-p-def1
 = Hémorragies digestives : vrai ou faux ? ⇒ Vrai/Faux
@@ -3373,6 +3374,7 @@ x Une diarrhée l’exclut ⇄ Une diarrhée est possible
 ~ Appendicite : que valent les examens ? Vrai ou faux ?
 ~ Explorer une appendicite : que sais-tu ?
 + Une CRP normale au début est possible ⇄ Une CRP normale au début élimine le diagnostic
+~ Douleur de fosse iliaque droite : quelle confiance accorder aux examens ? Vrai ou faux ?
 
 @ r61-app-l3-def1
 = Douleur de fosse iliaque droite : éléments en défaveur d’une appendicite ? ⇒ Adénopathies mésentériques et appendice normal ; Douleur diffuse sans défense ; Biologie normale après 24 h
@@ -5233,6 +5235,7 @@ x On balaye la bouche au doigt à l’aveugle ⇄ On ne retire que ce qu’on vo
 = Signe et cause de détresse respiratoire : appariez. ⇒ Appariement
 ~ Il respire mal : que dit l’auscultation ?
 ~ Relie le signe d’examen à la cause de l’essoufflement.
+~ Détresse respiratoire : quelle cause derrière chaque son du thorax ?
 
 @ r61-dra-n2-epi1
 = Suspicion d’épiglottite chez l’enfant : vrai ou faux ? ⇒ Vrai/Faux
@@ -6469,6 +6472,7 @@ x Le tabac n’a pas d’influence ⇄ Le tabac augmente les récidives
 = Ordonne la prise en charge d’une bursite septique ⇒ Ponction, antibiothérapie antistaphylococcique, chirurgie si échec
 ~ Bourse infectée : que faire, dans l’ordre ?
 ~ Range les étapes du traitement d’une bursite septique.
+~ Coude rouge et bourse purulente : par quoi commence-t-on, que fait-on ensuite ?
 
 @ r61-pa-coiffe-img
 = Imagerie de première intention d’une épaule douloureuse chronique ? ⇒ Radiographies de face en trois rotations ; Échographie ; IRM si chirurgie envisagée
@@ -6675,12 +6679,14 @@ x Le tabac n’a pas d’influence ⇄ Le tabac augmente les récidives
 = Luxation gléno-humérale antérieure : complications à rechercher ? ⇒ Atteinte du nerf axillaire ; Lésion vasculaire ; Fracture associée ; Lésion de Bankart
 ~ Épaule luxée en avant : que faut-il chercher en plus ?
 ~ Luxation antérieure de l’épaule : quels dégâts associés ?
+~ Épaule en épaulette après une chute : quels dégâts dépister ?
 
 @ r61-pa-p-lux2
 = Chute sur le moignon, saillie de l’extrémité latérale de la clavicule : diagnostic ? ⇒ Disjonction acromio-claviculaire
 ~ Chute sur l’épaule et clavicule qui remonte : quelle lésion ?
 ~ Bosse au bout de la clavicule après un choc : que suspecter ?
 - Fracture de la scapula / Luxation sterno-claviculaire
+~ Touche de piano sur l’épaule d’un rugbyman : quel diagnostic ?
 
 @ r61-pa-q2-img1
 = Épaule douloureuse : imagerie de première intention, vrai ou faux ? ⇒ Vrai/Faux
@@ -9100,6 +9106,7 @@ x On attend la sérologie à 3 mois pour agir ⇄ On agit dans les 48 à 72 heur
 = Associer chaque méthode de métrologie à ce qu’elle mesure. ⇒ Appariement
 ~ Air, sang, urines : que mesure chaque méthode ?
 ~ Relie la mesure d’un polluant à ce qu’elle dit.
+~ Polluant dans l’air ou dans le corps : quelle méthode mesure quoi ?
 
 @ r61-envi-w-metro
 = Mesure d’un toxique dans le sang ou les urines d’un travailleur : nom ? ⇒ Biométrologie
@@ -9604,6 +9611,7 @@ x Se laver les mains est sans effet ⇄ Se laver les mains limite l’ingestion
 ~ Classer une pancréatite aiguë : vrai ou faux ?
 + Le SRIS à 48 heures a une valeur pronostique ⇄ Le taux de lipase a une valeur pronostique
 + La CRP à 48 heures est utile ⇄ L’amylase à 48 heures est utile
+~ Défaillance d’organe et pancréatite : comment classer ? Vrai ou faux ?
 
 @ r61-pnx-j3-dr1
 = Drainage pleural du pneumothorax : vrai ou faux ? ⇒ Vrai/Faux
@@ -10024,6 +10032,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 = Éléments prédictifs d’une pancréatite aiguë grave ? ⇒ Défaillance d’organe persistant plus de 48 heures ; CRP supérieure à 150 mg/L à 48 heures ; Obésité ; Nécrose étendue au scanner
 ~ Pancréatite aiguë : qu’est-ce qui annonce une forme sévère ?
 ~ Quels éléments prédisent la gravité d’une pancréatite ?
+~ Pancréatite au troisième jour : quels critères font craindre une évolution sévère ?
 
 @ edn-360-drain
 = Indications du drainage pleural dans le pneumothorax ? ⇒ Échec de l’exsufflation ; Hémopneumothorax ; Pneumothorax sous ventilation mécanique ; Pneumothorax bilatéral
@@ -11558,6 +11567,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quel dosage sépare œdème pulmonaire et exacerbation de BPCO ?
 ~ 76 ans, sibilants, jambes gonflées, FEVG inconnue : quel dosage ?
 - CRP / Lactates / Troponine seule
+~ Dyspnée aiguë d’origine incertaine, cœur ou bronches : quel marqueur sanguin ?
 
 @ r61-v71-359-18
 = Sonde sur le thorax, traînées verticales des deux côtés : que traduisent-elles ? ⇒ Œdème interstitiel
@@ -11570,6 +11580,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quel test naso-pharyngé fait débuter l’oseltamivir ?
 ~ SDRA à 45 ans, collègues malades, semaine 3 de l’année : quel test ?
 - PCR norovirus / Sérologie EBV / PCR parvovirus
+~ Pneumonie hypoxémiante en pleine épidémie hivernale : quelle recherche virale lancer ?
 
 @ r61-v71-359-20
 = Geignement expiratoire du nourrisson : quel étage est malade ? ⇒ Alvéoles
@@ -11601,6 +11612,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Que proposer pour une cheville détruite chez un travailleur de force ?
 ~ Cheville arthrosique, douleur à chaque pas, 45 ans, maçon : quelle opération ?
 - Ténotomie / Ligamentoplastie / Capsulotomie
+~ Bloquer une articulation pour supprimer la douleur : comment s’appelle ce geste ?
 
 @ r61-v71-362-02
 = Genu varum douloureux à 45 ans : quelle opération décharge le compartiment usé ? ⇒ Ostéotomie
@@ -12190,6 +12202,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quel objet brûle l’œsophage d’un enfant en moins de deux heures ?
 ~ Télécommande ouverte, enfant de 18 mois qui bave : quel objet craindre ?
 - Bille de verre / Capuchon de stylo / Aimant unique
+~ Enfant qui bave, image ronde à double contour : qu’a-t-il avalé ?
 
 @ r61-v71-356-16
 = Péritonite d’un enfant de deux ans : quelle cause chercher en premier ? ⇒ Appendicite

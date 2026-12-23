@@ -3116,12 +3116,14 @@ x Le poumon devient noir à cet endroit ⇄ La zone devient blanche
 = Signe clinique et orientation : appariez. ⇒ Appariement
 ~ Insuffisant respiratoire : quel signe pour quelle maladie ?
 ~ Relie chaque signe à la maladie respiratoire.
+~ Essoufflé chronique : que suggère chaque anomalie de l’examen ?
 
 @ r61-ircr-p-ori2
 = Insuffisance respiratoire chronique obstructive : cause la plus fréquente ? ⇒ BPCO
 ~ Insuffisance respiratoire chronique avec obstruction : quelle cause domine ?
 ~ Quelle maladie bronchique mène le plus à l’insuffisance respiratoire ?
 - Asthme / Emphysème congénital
+~ Oxygène à domicile pour trouble obstructif : quelle maladie en est la première cause ?
 
 @ r61-ircr-q-cl1
 = Insuffisance respiratoire restrictive neuromusculaire : signe clinique évocateur ? ⇒ Respiration paradoxale abdominale
@@ -3299,6 +3301,7 @@ x Un antibiotique est donné à chaque fois ⇄ Un antibiotique se donne surtout
 = Comorbidités fréquemment associées à la BPCO ? ⇒ Cardiopathie ischémique ; Cancer bronchique ; Ostéoporose
 ~ Tabac et inflammation : quelles maladies s’associent à la BPCO ?
 ~ Quelles comorbidités rechercher chez un patient BPCO ?
+~ Gros fumeur atteint de BPCO : quelles autres maladies dépister ?
 
 @ r61-bpco-d-diag1
 = BPCO : paramètre classant la sévérité de l’obstruction (GOLD 1 à 4) ? ⇒ VEMS en % de la théorique
@@ -4143,6 +4146,7 @@ x Quatre heures par jour suffisent ⇄ Il faut au moins 15 heures par jour
 = Pneumopathies interstitielles médicamenteuses : molécules en cause ? ⇒ Amiodarone ; Méthotrexate ; Nitrofurantoïne
 ~ Quels médicaments abîment l’interstitium du poumon ?
 ~ PID d’origine médicamenteuse : quels suspects ?
+~ Toux et opacités sous traitement au long cours : quels médicaments accuser ?
 
 @ r61-pid-h3-pnc1
 = Pneumoconiose : éléments du diagnostic ? ⇒ Cursus laboris détaillé ; Corps asbestosiques au LBA si besoin ; Déclaration en maladie professionnelle
@@ -4181,6 +4185,7 @@ x Quatre heures par jour suffisent ⇄ Il faut au moins 15 heures par jour
 = Grandes catégories de pneumopathies interstitielles diffuses ? ⇒ Sarcoïdose ; Fibrose pulmonaire idiopathique ; PID des connectivites ; Pneumopathie d’hypersensibilité
 ~ Poumon interstitiel : quelles grandes familles de maladies ?
 ~ PID : quelles causes principales ?
+~ Opacités interstitielles diffuses : à quelles grandes causes penser ?
 
 @ r61-pid-pic
 = Quels aspects scanographiques caractérisent la pneumopathie interstitielle commune ? ⇒ Rayon de miel sous-pleural ; Prédominance basale ; Bronchectasies de traction ; Peu de verre dépoli
@@ -5092,6 +5097,7 @@ x Des leucocytes à 8 G/L sont trop hauts ⇄ Des leucocytes à 8 G/L sont norma
 ~ Adulte jeune sans maladie cardiaque : sous quelle hémoglobine transfuser ?
 ~ Quelle hémoglobine fait transfuser un patient sans antécédent ?
 - 9 g/dL / 11 g/dL
+~ Transfuser un patient stable de 30 ans : au-dessous de quel chiffre ?
 
 @ r61-an-enfant
 = Jeune enfant buvant 1 L de lait de vache par jour : cause d’anémie ? ⇒ Carence martiale
@@ -6071,6 +6077,7 @@ x Le PTI de l’enfant devient souvent chronique ⇄ Le PTI de l’enfant guéri
 ~ Thrombopénie par agglutination dans le tube : que sais-tu ?
 ~ Fausse baisse des plaquettes : tri du vrai et du faux.
 + Le patient ne saigne pas ⇄ Le patient saigne des gencives
+~ Fausse thrombopénie : comment la reconnaître et que risque-t-on ? Vrai ou faux ?
 
 @ r61-thr-fo
 = Examen ophtalmologique utile devant une thrombopénie profonde avec céphalées ? ⇒ Fond d’œil
@@ -7605,6 +7612,7 @@ x On attend la NFS pour injecter ⇄ On injecte avant tout résultat
 = Test qui distingue un déficit en facteur d’un anticoagulant circulant devant un TCA allongé ? ⇒ Test de correction par plasma témoin
 ~ TCA allongé : manque de facteur ou inhibiteur, quel test tranche ?
 ~ TCA allongé : quel test sépare un déficit d’un anticorps ?
+~ TCA long sans saignement : quel test tranche entre manque et inhibiteur ?
 
 @ r61-hem-thrombopathie
 = Éléments orientant vers une thrombopathie ? ⇒ Saignements cutanéomuqueux ; Plaquettes normales ; Insuffisance rénale chronique
@@ -8149,17 +8157,20 @@ x Le TP est allongé ⇄ Le TP est normal
 = Agent et diagnostic du syndrome mononucléosique : appariez. ⇒ Appariement
 ~ Syndrome mononucléosique : quel tableau pour quel agent ?
 ~ Relie chaque agent à la maladie qu’il donne.
+~ Grands lymphocytes bleus : quelle infection selon le tableau ?
 
 @ r61-smn-c-eti2
 = MNI traitée par amoxicilline, éruption : interprétation ? ⇒ Pas une vraie allergie
 ~ Boutons sous amoxicilline pendant une mononucléose : est-ce une allergie ?
 ~ Mononucléose et éruption après antibiotique : que dire au patient ?
 - Rougeole surajoutée / Allergie à tous les antibiotiques
+~ Rash au cinquième jour d’amoxicilline chez un adolescent à EBV : quelle conclusion ?
 
 @ r61-smn-c-eti3
 = Syndrome mononucléosique : démarche diagnostique ? ⇒ MNI-test
 ~ Syndrome mononucléosique : quels tests, dans quel ordre ?
 ~ Remets en ordre l’enquête d’un syndrome mononucléosique.
+~ Lymphocytes hyperbasophiles au frottis : quels tests demander l’un après l’autre ?
 
 @ r61-smn-c3-def1
 = Syndrome mononucléosique : diagnostic à éliminer au frottis ? ⇒ Leucémie aiguë
@@ -8210,6 +8221,7 @@ x Le TP est allongé ⇄ Le TP est normal
 ~ Ado épuisé, angine, ganglions partout, lymphocytes activés : quel agent ?
 ~ Angine et polyadénopathie de l’adolescent : quel germe suspecter ?
 - VIH au stade sida / Parvovirus B19
+~ Maladie du baiser : quel est l’agent responsable ?
 
 @ r61-smn-s2-fro1
 = Frottis d’un syndrome mononucléosique : vrai ou faux ? ⇒ Vrai/Faux
@@ -8773,6 +8785,7 @@ x Le TP est allongé ⇄ Le TP est normal
 = Terrain et cause principale de carence martiale : appariez. ⇒ Appariement
 ~ Manque de fer : quelle cause selon le patient ?
 ~ Relie âge et sexe à la cause probable.
+~ Ferritine effondrée : d’où vient la perte selon l’âge et le sexe ?
 
 @ r61-fer-r-dd1
 = Associer profil biologique et diagnostic ⇒ Associer
@@ -9709,6 +9722,7 @@ x Deux facteurs modérés ne comptent pas ⇄ Deux facteurs modérés pèsent lo
 ~ Éviter les examens et traitements inutiles : quel niveau de prévention ?
 ~ Protéger le patient de la médecine elle-même : quelle prévention ?
 - Primordiale / Collective
+~ Déprescrire et refuser un dépistage inutile : à quel niveau de prévention est-ce ?
 
 @ r61-fdr-f3-sp1
 = Prévention cardiovasculaire en soins primaires : outils efficaces ? ⇒ Estimation du risque global ; Entretien motivationnel ; Suivi régulier
@@ -10932,6 +10946,7 @@ x Une chute est sans rapport avec le traitement ⇄ Une chute fait revoir le tra
 = Cause d’HTA secondaire et indice : appariez. ⇒ Appariement
 ~ Relie chaque cause d’HTA à son indice.
 ~ Potassium, sueurs, pouls : quelle cause d’HTA ?
+~ HTA inhabituelle : quel détail oriente vers quelle maladie causale ?
 
 @ r61-hta-q2-mes1
 = Mesure de la PA et diagnostic d’HTA : vrai ou faux ? ⇒ Vrai/Faux
@@ -11006,6 +11021,7 @@ x Une chute est sans rapport avec le traitement ⇄ Une chute fait revoir le tra
 = Associe chaque tableau à sa cause d’HTA secondaire ⇒ Appariement causes d’HTA secondaire
 ~ Relie chaque tableau d’HTA à la glande ou l’artère en cause.
 ~ HTA secondaire : quel indice pour quelle maladie ?
+~ Hypertendu jeune ou résistant : que révèle chaque indice clinique ou biologique ?
 
 @ r61-hta-sec-demarche
 = Dosage de dépistage de l’hyperaldostéronisme primaire ? ⇒ Rapport aldostérone/rénine
@@ -11017,6 +11033,7 @@ x Une chute est sans rapport avec le traitement ⇄ Une chute fait revoir le tra
 = Médicaments et substances pouvant élever la pression artérielle ? ⇒ AINS ; Vasoconstricteurs nasaux ; Réglisse
 ~ Qu’est-ce qui, dans l’armoire à pharmacie, fait monter la tension ?
 ~ HTA : quels produits interroger ?
+~ Tension déséquilibrée sans raison : quelles prises chercher à l’interrogatoire ?
 
 @ r61-hta-sec-orient
 = Éléments qui font rechercher une HTA secondaire ? ⇒ HTA découverte à 28 ans ; Hypokaliémie spontanée ; Céphalées, sueurs, palpitations
@@ -11989,6 +12006,7 @@ x Une radio du ventre suffit ⇄ L’échographie mesure le diamètre
 ~ Femme ayant fait une phlébite : quelle contraception ?
 ~ Contraception après une embolie : tri du vrai et du faux.
 + Une micropilule progestative est possible ⇄ Une micropilule progestative est interdite
+~ Antécédent de phlébite : quelles méthodes contraceptives restent permises ? Vrai ou faux ?
 
 @ r61-mtev-cteph
 = Complication à rechercher devant une dyspnée persistante à 3 mois d’une EP ? ⇒ HTP thromboembolique chronique
@@ -12768,6 +12786,7 @@ x Elle se garde à vie ⇄ Elle s’adapte aux symptômes
 = Classe clinique CEAP et signe : appariez. ⇒ Appariement
 ~ CEAP : quel signe pour quel stade ?
 ~ Relie chaque stade veineux à son signe.
+~ De la télangiectasie à l’ulcère : quel signe pour quelle classe veineuse ?
 
 @ r61-ivc-c-ceap2
 = CEAP 2020 : classe de la corona phlebectatica ? ⇒ C4c
@@ -13977,6 +13996,7 @@ x Une radiographie normale élimine un infarctus ⇄ Une radiographie normale n�
 = Range chaque signe : bloc de branche droit ou gauche ? ⇒ BBD : rSR’ en V1 ; BBG : R exclusif en V6
 ~ ECG : bloc droit ou bloc gauche ?
 ~ Trie les signes entre les deux blocs de branche.
+~ QRS à 140 ms : quel signe pour la branche droite, lequel pour la gauche ?
 
 @ r61-ekg-c3-ado1
 = Adénosine dans une tachycardie régulière : mécanisme d’action ? ⇒ Bloc transitoire du nœud AV
@@ -14049,6 +14069,7 @@ x Une radiographie normale élimine un infarctus ⇄ Une radiographie normale n�
 = Aspects ECG de dysfonction sinusale ? ⇒ Pause sinusale ; Bloc sino-atrial ; Alternance bradycardie et FA
 ~ Nœud sinusal malade : que montre l’ECG ?
 ~ Dysfonction sinusale : quels tracés ?
+~ Malaises chez un patient âgé au nœud sinusal usé : quels tracés ?
 
 @ r61-ekg-f3-wpw1
 = Pré-excitation ventriculaire (WPW) : signes ECG en rythme sinusal ? ⇒ PR court ; Onde delta ; QRS élargi
@@ -14113,6 +14134,7 @@ x Une radiographie normale élimine un infarctus ⇄ Une radiographie normale n�
 = Associer chaque trouble de conduction intraventriculaire à son aspect ⇒ Appariement
 ~ Bloc droit ou gauche : à quoi le voit-on ?
 ~ QRS large : relie l’aspect en V1 ou V6 au bloc.
+~ Conduction intraventriculaire ralentie : quel aspect pour quel bloc ?
 
 @ r61-ekg-h3-fa1
 = Fibrillation atriale : aspect ECG ? ⇒ Arythmie complète ; Trémulation d’aspect variable ; QRS larges très rapides si pré-excitation
@@ -14318,6 +14340,7 @@ x Une radiographie normale élimine un infarctus ⇄ Une radiographie normale n�
 = Associer chaque trouble de conduction à son critère ECG. ⇒ Appariement
 ~ Hémibloc, BAV, bloc : quel critère à l’ECG ?
 ~ Relie chaque bloc à sa mesure sur le tracé.
+~ Axe, largeur, intervalle : quelle mesure définit quel trouble conductif ?
 
 @ r61-ekg-sca
 = Sus-décalage ST minimal en V2-V3 chez l’homme de plus de 40 ans ? ⇒ 2 mm
@@ -15771,6 +15794,7 @@ x Le repos strict au lit est la règle ⇄ Une activité physique adaptée reste
 = Associer chaque prothèse valvulaire à ses caractéristiques. ⇒ Appariement
 ~ Prothèses de valve : que sais-tu de chacune ?
 ~ Relie chaque prothèse valvulaire à ses contraintes.
+~ Valve remplacée : quelle contrainte pour quel type de prothèse ?
 
 @ r61-valv-v-echo
 = Souffle systolique éjectionnel chez un sujet âgé : examen de référence ? ⇒ Échocardiographie transthoracique
@@ -20792,6 +20816,7 @@ x Les urines sont très concentrées ⇄ Les urines sont très diluées
 ~ IRM de l’hypophyse : que sais-tu ?
 ~ Image de l’hypophyse : tri du vrai et du faux.
 + Un microadénome mesure moins de 10 mm ⇄ Un microadénome mesure plus de 10 mm
+~ Adénome hypophysaire : quand et comment l’imager ? Vrai ou faux ?
 
 @ r61-adhy-r3-cau1
 = Diabète insipide central : causes à rechercher ? ⇒ Craniopharyngiome ; Histiocytose langerhansienne ; Germinome
@@ -23005,6 +23030,7 @@ x Il faut juger chaque écart ⇄ L’entretien se fait sans jugement
 = Population et prévalence de la dénutrition : appariez. ⇒ Appariement
 ~ Dénutrition : quelle fréquence selon le lieu ?
 ~ Relie chaque population à sa fréquence de dénutrition.
+~ Domicile, EHPAD, hôpital : quelle part de patients dénutris dans chacun ?
 
 @ r61-dnut-b-voi1
 = Nutrition entérale prévue plus de 6 semaines : voie ? ⇒ Gastrostomie
@@ -24552,6 +24578,7 @@ x L’alcool est sans effet sur le foie surchargé ⇄ L’alcool aggrave l’at
 ~ Rythme choquable en RCP : vrai ou faux ?
 + Choc électrique au plus vite ⇄ Atropine au plus vite
 + Amiodarone 300 mg après le 3e choc ⇄ Amiodarone 300 mg avant le 1er choc
+~ FV : tracé et réanimation, que faut-il savoir ? Vrai ou faux ?
 
 @ r61-ekg-m3-flu1
 = Flutter atrial : vrai ou faux ? ⇒ Vrai/Faux
@@ -24583,6 +24610,7 @@ x L’alcool est sans effet sur le foie surchargé ⇄ L’alcool aggrave l’at
 ~ Arrêt cardiaque avec tracé chaotique : vrai ou faux ?
 + Une occlusion coronaire est une cause fréquente ⇄ Une péricardite est une cause fréquente
 + Le défibrillateur automatique la reconnaît ⇄ Le défibrillateur automatique choque une asystolie
+~ Oscillations anarchiques au scope : que faire et quand choquer ? Vrai ou faux ?
 
 @ r61-ekg-q3-ind1
 = ECG : dyskaliémie, bilan préopératoire et médicaments allongeant le QT, vrai ou faux ? ⇒ Vrai/Faux
@@ -24817,6 +24845,7 @@ x Une hypotension évoque un surdosage ⇄ Une hypotension évoque un sous-dosag
 ~ Stades de l’insuffisance veineuse : vrai ou faux ?
 x C6 correspond à un œdème ⇄ C6 correspond à un ulcère actif
 x C2 correspond à des troubles trophiques ⇄ C4 correspond à des troubles trophiques
+~ Varices et insuffisance veineuse : définitions et stades, vrai ou faux ?
 
 @ r61-dt-x2-phy1
 = Diabète de type 1 : vrai ou faux ? ⇒ Vrai/Faux
@@ -24824,6 +24853,7 @@ x C2 correspond à des troubles trophiques ⇄ C4 correspond à des troubles tro
 ~ Naissance d’un DT1 : vrai ou faux ?
 x Les anticorps apparaissent après le diagnostic ⇄ Les anticorps précèdent le diagnostic
 x La génétique explique tout ⇄ L’environnement intervient aussi
+~ Diabète auto-immun : que se passe-t-il avant les symptômes ? Vrai ou faux ?
 
 @ r61-peric-l3-cli1
 = Clinique d’une péricardite aiguë : vrai ou faux ? ⇒ Vrai/Faux
@@ -24831,6 +24861,7 @@ x La génétique explique tout ⇄ L’environnement intervient aussi
 ~ Douleur thoracique soulagée penché en avant : vrai ou faux ?
 + Un épisode viral la précède souvent ⇄ Un effort la précède souvent
 + L’inspiration augmente la douleur ⇄ La trinitrine calme la douleur
+~ Douleur, position, auscultation dans la péricardite : vrai ou faux ?
 
 @ r61-dnut-w2-sri1
 = Syndrome de renutrition inappropriée : vrai ou faux ? ⇒ Vrai/Faux
@@ -25879,6 +25910,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Choc délivré pour une FV : quel geste suit aussitôt ?
 ~ Juste après la défibrillation : que faire ?
 - Intuber le patient / Délivrer trois chocs de suite / Injecter du bicarbonate
+~ Défibrillateur : « choc délivré ». Que font les secouristes à cet instant ?
 
 @ r61-opth-mediastin-enfant
 = Opacité médiastinale avec compression trachéale chez un enfant : examen ? ⇒ Scanner thoracique injecté
@@ -26066,30 +26098,35 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Ganglion du cou douloureux chez un enfant après une angine : que faire ?
 ~ Adénite cervicale simple de l’enfant : quelle prise en charge ?
 - Exérèse du ganglion / Scanner cervical d’emblée / Corticoïdes oraux
+~ Enfant, ganglion sensible du cou, gorge rouge, en forme : quel traitement et quel suivi ?
 
 @ r61-peric-b3-ecg1
 = Péricardite aiguë : aspect typique du segment ST ? ⇒ Sus-décalage diffus concave
 ~ ST d’une péricardite : quel dessin ?
 ~ ECG de péricardite aiguë : que fait le segment ST ?
 - ST isoélectrique avec onde J / Sus-décalage limité à V1-V2 en dôme / Sous-décalage diffus descendant
+~ Péricardite débutante : comment se présente la repolarisation ?
 
 @ r61-peric-q3-hos1
 = Péricardite aiguë, premier épisode : durée de la colchicine ? ⇒ 3 mois
 ~ Colchicine pour une première péricardite : combien de temps ?
 ~ Premier épisode de péricardite : quand arrêter la colchicine ?
 - 15 jours / 24 mois / 5 semaines
+~ Prévenir la récidive d’une péricardite : quelle durée de colchicine ?
 
 @ r61-peric-r3-pos1
 = Péricardite aiguë : position qui soulage la douleur ? ⇒ Antéflexion du tronc
 ~ Comment se place un patient atteint de péricardite pour moins souffrir ?
 ~ Quelle position calme la douleur péricardique ?
 - Extension du cou / Bras levés / Jambes surélevées
+~ Douleur péricardique la nuit : quelle posture adopte spontanément le patient ?
 
 @ r61-bioth-b3-il17
 = Sécukinumab : cible thérapeutique ? ⇒ IL-17
 ~ Que bloque le sécukinumab ?
 ~ Sécukinumab : quelle cytokine neutralise-t-il ?
 - IL-23 / IL-5 / IL-1
+~ Psoriasis traité par sécukinumab : quelle interleukine est neutralisée ?
 
 @ edn-245-acth
 = Cortisol de 8 h effondré, ACTH très élevée : interprétation ? ⇒ Insuffisance surrénale primaire
@@ -26829,51 +26866,61 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Dénutrition de l’adulte : causes iatrogènes ? ⇒ Régime restrictif prolongé ; Chimiothérapie ; Polymédication
 ~ Quels soins ou médicaments peuvent dénutrir un adulte ?
 ~ Dénutrition iatrogène : par quels mécanismes ?
+~ Perte de poids due aux soins eux-mêmes : quelles en sont les sources ?
 
 @ r61-dnut-fdr-adulte
 = Quels facteurs favorisent la dénutrition chez l’adulte ? ⇒ Cancer évolutif ; Isolement social ; Mauvais état dentaire ; Dépression ; Régime sans sel strict
 ~ Adulte : qu’est-ce qui expose à la dénutrition ?
 ~ Pourquoi un adulte se dénutrit-il ?
+~ Adulte à risque nutritionnel : quelles situations repérer ?
 
 @ r61-dnut-fdr-enfant
 = Quels facteurs favorisent la dénutrition chez l’enfant ? ⇒ Mucoviscidose ; Maladie cœliaque ; Négligence parentale ; Anorexie mentale à l’adolescence
 ~ Enfant : qu’est-ce qui expose à la dénutrition ?
 ~ Pourquoi un enfant se dénutrit-il ?
+~ Enfant à risque nutritionnel : quelles situations surveiller ?
 
 @ r61-adp-d3-bio1
 = Adénopathie de l’enfant sans cause évidente : examens de première intention ? ⇒ NFS avec frottis ; Échographie ganglionnaire ; Radiographie thoracique
 ~ Ganglion d’un enfant, cause inconnue : que demander ?
 ~ Adénopathie infantile inexpliquée : quel premier bilan ?
+~ Nodule du cou persistant à six ans : quels examens de débrouillage ?
 
 @ edn-243-autoimmunite
 = Facteurs de risque justifiant un dosage de TSH ? ⇒ Traitement par amiodarone ; Traitement par lithium ; Irradiation cervicale ; Diabète de type 1
 ~ Chez qui doser la TSH ?
 ~ Quels antécédents font contrôler la thyroïde ?
+~ Fatigue banale : quels éléments du dossier justifient un bilan thyroïdien ?
 
 @ r61-peric-g3-trt1
 = Péricardite aiguë idiopathique : traitement de référence ? ⇒ Colchicine ; AINS ou aspirine ; Repos sportif
 ~ Péricardite aiguë bénigne : quelle ordonnance de référence ?
 ~ Quels médicaments traitent une péricardite idiopathique ?
+~ Première poussée de péricardite virale : que contient l’ordonnance ?
 
 @ r61-peric-o3-cli1
 = Péricardite aiguë : signes cliniques évocateurs ? ⇒ Douleur soulagée en antéflexion ; Douleur majorée à l’inspiration ; Frottement péricardique ; Syndrome grippal récent
 ~ Péricardite aiguë : comment la reconnaître ?
 ~ Douleur thoracique : quels signes pointent le péricarde ?
+~ Virose puis gêne thoracique à 25 ans : quels éléments plaident pour le péricarde ?
 
 @ r61-peric-s2-cli1
 = Signes cliniques d’une péricardite aiguë ? ⇒ Douleur augmentée à l’inspiration ; Soulagement penché en avant ; Frottement péricardique ; Fièvre modérée
 ~ Quels signes d’examen et d’interrogatoire évoquent une péricardite ?
 ~ Péricarde enflammé : quel tableau clinique ?
+~ Interroger et ausculter une péricardite : que recueille-t-on de typique ?
 
 @ r61-bioth-b3-csc1
 = Traitements de fond synthétiques conventionnels ? ⇒ Sulfasalazine ; Hydroxychloroquine ; Méthotrexate
 ~ Quels csDMARD connaître ?
 ~ PR : quels traitements de fond classiques, non biologiques ?
+~ Polyarthrite débutante : quels traitements de fond oraux anciens ?
 
 @ r61-bioth-g3-tnf1
 = Avant un anti-TNF : dépistages indispensables ? ⇒ Tuberculose latente ; Sérologie VHB ; Mise à jour des vaccinations
 ~ Infliximab prévu : que dépister et mettre à jour ?
 ~ Quels contrôles infectieux avant un anti-TNF ?
+~ Adalimumab envisagé : quel bilan préalable contre le risque infectieux ?
 
 @ r61-ekg-d3-tdp1
 = Torsades de pointes : traitement ? ⇒ Sulfate de magnésium IV ; Correction de l’hypokaliémie ; Isoprénaline
@@ -27818,21 +27865,25 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Mécanisme de dénutrition de l’enfant et exemple : appariez. ⇒ Appariement
 ~ Enfant dénutri : quel exemple pour chaque mécanisme ?
 ~ Relie chaque mécanisme de dénutrition infantile à une situation.
+~ Courbe de poids qui casse : quel mécanisme pour quelle maladie ?
 
 @ r61-dnut-k3-fdr1
 = Associer chaque facteur de dénutrition à son mécanisme ⇒ Appariement
 ~ Comment chaque situation fait-elle maigrir ?
 ~ Dénutrition : relie chaque cause à son mécanisme.
+~ Manger moins ou dépenser plus : quel mécanisme derrière chaque situation ?
 
 @ r61-bioth-l3-ps1
 = Associer chaque biothérapie à sa cible ⇒ Appariement
 ~ Biothérapies : quelle molécule bloque quelle cible ?
 ~ Relie chaque biothérapie à la molécule qu’elle vise.
+~ Psoriasis sévère : quelle cible pour chaque médicament ciblé ?
 
 @ r61-bioth-o3-tdf1
 = Associer chaque traitement de fond à sa cible ou sa classe ⇒ Appariement
 ~ Traitements de fond : que vise chacun ?
 ~ Relie chaque médicament en rhumatologie à sa cible.
+~ Rhumatismes inflammatoires : quelle molécule agit sur quoi ?
 
 @ edn-241-papillaire
 = Associe chaque cancer thyroïdien à sa caractéristique. ⇒ Papillaire : lymphatique ; vésiculaire : hématogène ; médullaire : calcitonine ; anaplasique : grave
@@ -28427,11 +28478,13 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Ischémie aiguë par embolie ou par thrombose ? ⇒ Embolie : FA, début très brutal, pouls controlatéraux présents ; thrombose : AOMI connue
 ~ Jambe froide et douloureuse : embolie ou thrombose ?
 ~ Ischémie aiguë : que suggère chaque élément, embolie ou thrombose ?
+~ Membre froid et blanc : quel indice trahit un caillot venu du cœur ?
 
 @ edn-201-02-v58
 = Organe ou tissu transplanté ? ⇒ Cornée : tissu
 ~ Greffe : organe ou tissu ?
 ~ Trie ces greffons : organes ou tissus.
+~ Prélèvements sur donneur : ce greffon est-il un organe ou un tissu ?
 
 @ r61-fer-absorption
 = Malabsorption du fer d’origine gastrique ou du grêle proximal ? ⇒ Estomac : achlorhydrie, gastrectomie ; grêle proximal : maladie cœliaque, bypass
@@ -28624,6 +28677,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Maladie de Bouveret : ordonnez la réduction. ⇒ Manœuvre de Valsalva modifiée
 ~ Tachycardie de Bouveret : que faire d’abord, puis ensuite ?
 ~ Ordonne le traitement d’une crise de Bouveret.
+~ Crise de tachycardie jonctionnelle : quelles étapes, de la plus simple à la définitive ?
 
 @ r61-dt-h3-hos1
 = Syndrome hyperosmolaire : ordonner le traitement ⇒ Ordre
@@ -31982,6 +32036,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ À quel niveau de prévention appartient la rééducation après une maladie ?
 ~ Vélo encadré trois fois par semaine après un pontage : quelle prévention ?
 - Initiale / Secondaire précoce / Générale
+~ Réadaptation après un infarctus : de quel niveau de prévention s’agit-il ?
 
 @ r61-v71-222-04
 = Quel exemple relève de la prévention primaire ? ⇒ Vaccination
@@ -32554,12 +32609,14 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quelle situation impose massage et défibrillateur sans attendre ?
 ~ Homme effondré au marché, inconscient, respiration agonique : quel état ?
 - Choc anaphylactique / Hypoglycémie / Malaise vagal
+~ Inconscient aux gasps, aucun pouls : quel diagnostic poser en dix secondes ?
 
 @ r61-v71-231-12
 = Quelle maladie nécrose le myocarde par occlusion coronaire ? ⇒ Infarctus
 ~ Quelle urgence traite-t-on par angioplastie en moins de deux heures ?
 ~ Douleur en étau, sueurs, sus-ST en V1-V4 : quelle maladie ?
 - Dissection / Embolie / Myxome
+~ Artère coronaire bouchée par un thrombus : quelle maladie en résulte ?
 
 @ r61-v71-234-23
 = Quelle complication d’un infarctus étendu inonde les alvéoles ? ⇒ Œdème aigu pulmonaire
@@ -32853,6 +32910,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel bruit superficiel compare-t-on à des pas dans la neige ?
 ~ 22 ans, douleur calmée penché en avant, apnée demandée : quel bruit chercher ?
 - Souffle holosystolique / Sibilants / Bruit de pop
+~ Virose récente et douleur aggravée allongé : que cherche le stéthoscope ?
 
 @ r61-v71-236-10
 = Quelle anomalie dévie l’axe au-delà de -30° avec des QRS presque fins ? ⇒ Hémibloc antérieur gauche
@@ -32950,6 +33008,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quelle pilule ne pas prescrire à la fille d’une femme thrombosée jeune ?
 ~ 18 ans, son père a fait une phlébite à 40 ans : que lui déconseiller ?
 - Au drospirénone seul / D’urgence à l’ulipristal / Au lévonorgestrel seul
+~ Thrombophilie possible dans la famille : quelle contraception hormonale éviter ?
 
 @ r61-v71-226-23
 = Quel progestatif retard trimestriel augmente le risque de thrombose ? ⇒ Médroxyprogestérone
@@ -33872,24 +33931,28 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quelle topographie de Raynaud est suspecte ?
 ~ 46 ans, tous les doigts blanchissent, même les premiers : quel signe d’alerte ?
 - Atteinte bilatérale / Atteinte hivernale / Atteinte brève des majeurs
+~ Doigts blancs au froid : quelle localisation oriente vers une forme secondaire ?
 
 @ r61-v71-239-19
 = Quelle maladie professionnelle donne des doigts blancs du côté de l’outil ? ⇒ Maladie des vibrations
 ~ Tronçonneuse vingt ans durant : quelle cause aux doigts blancs ?
 ~ Bûcheron, trois doigts blancs de la main droite l’hiver : quelle cause ?
 - Artérite de Takayasu / Intoxication au mercure / Algodystrophie
+~ Marteau-piqueur et doigts blancs : quelle est l’origine professionnelle ?
 
 @ r61-v71-239-20
 = Migraine et doigts blancs : quelle classe de fond éviter ? ⇒ Bêtabloquant
 ~ Quel traitement de l’HTA aggrave un acrosyndrome ?
 ~ Aténolol débuté en octobre, doigts blancs en novembre : quelle classe incriminer ?
 - IEC / Sartan / Statine
+~ Raynaud apparu sous traitement : quel antihypertenseur remplacer ?
 
 @ r61-v71-239-21
 = Acrosyndrome bilatéral ancien, capillaroscopie et anticorps normaux : quelle conclusion ? ⇒ Raynaud primitif probable
 ~ Que conclure de crises typiques depuis dix ans sans lésion trophique ?
 ~ 19 ans, crises depuis trois hivers, sœur atteinte, bilan normal : que conclure ?
 - Artériopathie athéromateuse / Lupus latent / Cryoglobulinémie
+~ Doigts blancs depuis l’adolescence, bilan normal : quel est le diagnostic ?
 
 @ r61-v71-239-22
 = Doigts blancs, purpura et neuropathie : quel dosage à 37 °C jusqu’au laboratoire ? ⇒ Recherche de cryoglobulinémie
@@ -33902,18 +33965,21 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Capillaroscopie : quel aspect rend un Raynaud suspect ?
 ~ Raynaud à 48 ans, reflux, capillaroscopie anormale : quel aspect ?
 - Lignes de Beau / Onycholyse / Cristaux d’urate
+~ Raynaud tardif : quelle image à la loupe des ongles inquiète ?
 
 @ r61-v71-239-24
 = Quel épaississement cutané des doigts oriente vers une connectivite ? ⇒ Sclérodactylie
 ~ Comment nomme-t-on des doigts à la peau dure, effilés, qui ne plient plus ?
 ~ Bagues impossibles à ôter, peau des doigts figée, reflux : quel signe ?
 - Camptodactylie / Arachnodactylie / Paronychie
+~ Peau tendue et collée aux phalanges : quel est le terme médical ?
 
 @ r61-v71-239-25
 = Raynaud : quel âge de début plaide pour une forme primitive ? ⇒ Avant 35 ans
 ~ Âge de début et Raynaud : quand s’inquiéter moins ?
 ~ Crises apparues au lycée, 27 ans ce jour : quel âge de début rassure ?
 - Après 50 ans / Après 70 ans / Après 55 ans
+~ Acrosyndrome bénin : à quel âge débute-t-il d’ordinaire ?
 
 @ r61-v71-239-26
 = Testicule ou Hodgkin guéri, doigts blancs au froid : quelle molécule en cause ? ⇒ Bléomycine
@@ -34945,6 +35011,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quelles zones déclives se couvrent de taches quand les plaquettes manquent ?
 ~ Plaquettes à 12 G/L, patient alité depuis hier : où regarder ?
 - Mains et avant-bras / Dos et nuque / Joues et oreilles
+~ Pétéchies d’une thrombopénie : où l’examen les trouve-t-il d’abord ?
 
 @ r61-v71-214-37
 = Petits points rouges qui persistent à la vitropression : quel nom ? ⇒ Pétéchies
@@ -34970,18 +35037,21 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quelle complication rare fait la mortalité des thrombopénies profondes ?
 ~ Épistaxis bilatérale, vomissements, somnolence, plaquettes à 3 G/L : quelle complication ?
 - Embolie pulmonaire / Hémothorax / Ischémie digestive
+~ Thrombopénie majeure et mal de tête : quel accident mortel redouter ?
 
 @ r61-v71-214-41
 = Purpura thrombopénique idiopathique : sous quel taux de plaquettes discuter un traitement d’emblée ? ⇒ 20 à 30 G/L
 ~ Quel seuil de plaquettes fait traiter même un patient sans saignement ?
 ~ PTI découvert par hasard, aucun saignement : sous quel chiffre débuter la prednisone ?
 - 50 à 60 G/L / 120 à 130 G/L / 200 G/L
+~ PTI de l’adulte sans saignement : quel nombre de plaquettes justifie les corticoïdes ?
 
 @ r61-v71-240-09
 = Glibenclamide et DFG à 25 mL/min : quel mécanisme prolonge l’hypoglycémie ? ⇒ Accumulation du médicament
 ~ Pourquoi une hypoglycémie sous sulfamide récidive-t-elle après resucrage ?
 ~ 82 ans, créatinine doublée, troisième malaise sous glimépiride : quel mécanisme ?
 - Excès de glucagon / Interaction avec le café / Malabsorption
+~ Sulfamide hypoglycémiant et rein défaillant : pourquoi le malaise dure-t-il ?
 
 @ r61-v71-240-10
 = Jeûne du ramadan et diabète de type 2 : quel comprimé garder sans crainte ? ⇒ Metformine
@@ -35516,12 +35586,14 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quelle maladie du cœur gauche floute les hiles sur la radiographie ?
 ~ Orthopnée, gros cœur, opacités autour des hiles : quelle cause ?
 - Fibrose apicale / Miliaire / Embolie périphérique
+~ Opacités péri-hilaires en ailes de papillon : à quelle cause penser ?
 
 @ r61-v71-207-07
 = Bronchogramme aérien : que traduit-il ? ⇒ Condensation
 ~ Quel mot décrit un poumon dont les alvéoles sont remplies de pus ?
 ~ Bronches visibles dans une opacité triangulaire fébrile : quelle lésion ?
 - Distension / Épanchement / Calcification
+~ Opacité systématisée avec bronches claires : quel syndrome radiologique ?
 
 @ r61-v71-225-13
 = Palper un AAA à deux mains : quel mouvement écarte les doigts ? ⇒ Expansion latérale
@@ -35698,6 +35770,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ À partir de quel volume une radiographie de face montre-t-elle une pleurésie ?
 ~ Échographie positive mais radiographie normale : quel volume n’est pas atteint ?
 - Environ 1,5 litre / Environ 10 mL / Environ 5 litres
+~ Cul-de-sac émoussé sur le cliché debout : combien de liquide pleural au minimum ?
 
 @ r61-v71-206-08
 = Point de côté pleural : quel mouvement le réveille ? ⇒ Inspiration profonde

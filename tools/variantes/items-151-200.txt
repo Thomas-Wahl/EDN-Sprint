@@ -1087,6 +1087,7 @@ x Le méningocoque en est une cause rare ⇄ Le méningocoque en est la premièr
 = Endocardite suspectée, patient stable : combien de paires d’hémocultures sur 24 h ? ⇒ 3 paires
 ~ Combien de séries d’hémocultures prélever quand on suspecte une endocardite ?
 ~ Endocardite possible sans sepsis : nombre d’hémocultures avant antibiotique ?
+~ Souffle fébrile bien toléré : combien de prélèvements sanguins avant traitement ?
 
 @ ei-hemocultures
 = Endocardite suspectée : quel examen microbiologique faire avant tout antibiotique ? ⇒ Hémocultures
@@ -5413,6 +5414,7 @@ x La PCT donne le nom du germe ⇄ La PCT ne donne pas le nom du germe
 = Volume de cristalloïdes recommandé dans les 3 premières heures du choc septique de l’adulte ? ⇒ 30 mL/kg
 ~ Choc septique : combien de liquide par kilo les trois premières heures ?
 ~ Place le volume de remplissage initial du choc septique.
+~ Choc septique débutant : quel volume de cristalloïdes perfuser selon le poids ?
 
 @ r61-sep3-risque
 = Terrains à risque de sepsis grave ? ⇒ Splénectomie ; Neutropénie post-chimiothérapie ; Cirrhose
@@ -8339,6 +8341,7 @@ x Une couche pressée suffit ⇄ Une couche pressée ne suffit pas
 = Associer chaque IST à l’examen diagnostique adapté. ⇒ Appariement
 ~ IST : quel examen pour quel germe ?
 ~ Relie chaque infection sexuelle à son test.
+~ Suspicion d’IST : quelle technique de laboratoire dans chaque cas ?
 
 @ r61-ist-w2-ulc1
 = Causes d’ulcération génitale ? ⇒ Herpès ; Syphilis ; Lymphogranulomatose vénérienne ; Maladie de Behçet
@@ -9881,6 +9884,7 @@ x Le VHA laisse un portage chronique ⇄ Le VHA guérit sans portage chronique
 = Associe chaque profil sérologique VHB à son interprétation ⇒ Appariement des profils VHB
 ~ AgHBs, anti-HBs, anti-HBc : que signifie chaque profil ?
 ~ Relie marqueurs de l’hépatite B et situation.
+~ Sérologie de l’hépatite B : quelle conclusion pour chaque résultat ?
 
 @ r61-hep-ov1-vha
 = Hépatite aiguë au retour du Maroc, transmission féco-orale, jamais chronique : diagnostic ? ⇒ Hépatite A
@@ -11527,6 +11531,7 @@ x Le patient peut être testé sans le savoir ⇄ Le patient est informé et d�
 = Associer chaque image cérébrale du sida à son diagnostic. ⇒ Appariement
 ~ Sida et cerveau : quelle image pour quelle maladie ?
 ~ Relie chaque image cérébrale à sa cause au stade sida.
+~ Moins de 100 CD4, signes neurologiques : quelle image évoque quelle infection ?
 
 @ r61-vihi-y-io1
 = Pneumocystose au cours du VIH : vrai ou faux ? ⇒ Vrai
@@ -13146,22 +13151,26 @@ x La viande cuite les transmet mieux ⇄ Une cuisson suffisante réduit le risqu
 = Syndrome hémolytique et urémique typique : caractéristiques ? ⇒ E. coli producteur de Shiga-toxine ; Diarrhée sanglante préalable ; Viande hachée mal cuite
 ~ SHU de l’enfant : que sais-tu de son origine ?
 ~ Shiga-toxine et rein : que retenir ?
+~ Insuffisance rénale aiguë après une gastro-entérite infantile : quels éléments typiques ?
 
 @ r61-dia-c-shu2
 = Diarrhée fébrile glairo-sanglante : médicament à éviter ? ⇒ Lopéramide
 ~ Selles avec sang et fièvre : quel antidiarrhéique interdire ?
 ~ Dysenterie : quel médicament peut aggraver ?
 - Zinc / Paracétamol oral
+~ Diarrhée sanglante à 39 °C : quel ralentisseur du transit proscrire ?
 
 @ r61-dia-c-urg1
 = Diarrhée aiguë : situations à prendre en charge en urgence ? ⇒ Nourrisson de moins de 3 mois ; Vomissements empêchant la réhydratation ; Retour de zone tropicale avec fièvre
 ~ Diarrhée : quand consulter en urgence ?
 ~ Quelles diarrhées ne peuvent pas attendre demain ?
+~ Diarrhée au téléphone : quels éléments font venir aux urgences ?
 
 @ r61-dia-c-urg2
 = Nourrisson diarrhéique : signes de déshydratation sévère ? ⇒ Yeux creux ; Troubles de conscience ; Temps de recoloration allongé
 ~ Bébé et diarrhée : quels signes montrent qu’il manque trop d’eau ?
 ~ Déshydratation du bébé : quand est-ce grave ?
+~ Bébé de huit mois, dix selles liquides : quels signes imposent la perfusion ?
 
 @ r61-dia-c3-dec1
 = Déshydratation extracellulaire pure : signe biologique ? ⇒ Hémoconcentration
@@ -13392,6 +13401,7 @@ x La viande cuite les transmet mieux ⇄ Une cuisson suffisante réduit le risqu
 = Triade du syndrome hémolytique et urémique post-diarrhéique ? ⇒ Anémie hémolytique avec schizocytes ; Thrombopénie ; Insuffisance rénale aiguë
 ~ SHU : quelles trois anomalies ?
 ~ Diarrhée sanglante puis pâleur et oligurie : quelle triade ?
+~ Enfant pâle après une diarrhée sanglante : quelles anomalies au bilan ?
 
 @ r61-dia-sympt
 = Vrai ou faux sur les traitements symptomatiques de la diarrhée ⇒ Lopéramide contre-indiqué si dysenterie
@@ -14136,6 +14146,7 @@ x Une bronchite de l’adulte sain en demande un ⇄ Une bronchite de l’adulte
 = Infection bactérienne néonatale précoce : antibiothérapie probabiliste ? ⇒ Amoxicilline ; Gentamicine
 ~ Nouveau-né infecté dès la naissance : quels antibiotiques ?
 ~ Infection néonatale précoce : quelle association de départ ?
+~ Détresse d’un bébé de six heures, mère fébrile : quel duo d’antibiotiques ?
 
 @ r61-ainf-w-afong
 = Candidémie chez un patient instable : antifongique de première intention ? ⇒ Échinocandine
@@ -15428,6 +15439,7 @@ x Elle a lieu après trois ans de travail ⇄ Elle a lieu dans les 3 mois après
 = Ancienne règle ou règle actuelle (loi du 2 août 2021, applicable en 2022) ? ⇒ Pré-reprise dès 30 jours d’arrêt, reprise après 60 jours de maladie : règles actuelles
 ~ Santé au travail : avant ou après la loi de 2021 ?
 ~ Trie : règle d’hier ou règle issue de la loi santé au travail.
+~ Visites de reprise et de pré-reprise : règle ancienne ou en vigueur ?
 
 @ r61-atmp-communication
 = Communication avec le médecin du travail : vrai ou faux ? ⇒ Avec l’accord du patient ; pré-reprise possible dès 30 jours d’arrêt ; reprise obligatoire
@@ -17055,6 +17067,7 @@ x Des tests allergologiques sont faits à chaque fois ⇄ Les tests se font si u
 ~ Patchs collés dans le dos : que sais-tu ?
 ~ Tests qui cherchent l’allergène d’un eczéma : vrai ou faux ?
 + Une corticothérapie locale est évitée sur le dos ⇄ Un antihistaminique fausse la lecture
+~ Eczéma de contact : comment se déroulent les tests cutanés ? Vrai ou faux ?
 
 @ r61-ur2-photo
 = Aspect typique d’une urticaire superficielle ? ⇒ Papules œdémateuses ; Prurit ; Lésions fugaces
@@ -25719,6 +25732,7 @@ x Un seul œil est touché ⇄ Les deux yeux sont touchés
 ~ Bronches et allergène : vrai ou faux ?
 + Les IgE fixées aux mastocytes sont activées ⇄ Les IgG fixées aux plaquettes sont activées
 + Les éosinophiles entretiennent l’inflammation ⇄ Les plasmocytes entretiennent la contraction
+~ Asthme allergique, cellules et phases : vrai ou faux ?
 
 @ r61-vihi-x2-pcp1
 = Pneumocystose, imagerie : vrai ou faux ? ⇒ Vrai/Faux
@@ -25726,6 +25740,7 @@ x Un seul œil est touché ⇄ Les deux yeux sont touchés
 ~ Images d’une pneumopathie du VIH : vrai ou faux ?
 x Une condensation lobaire est typique ⇄ Les images sont diffuses et symétriques
 x Le lobe inférieur seul est atteint ⇄ L’atteinte prédomine près des hiles
+~ Pneumocystose débutante : que montrent cliché et scanner ? Vrai ou faux ?
 
 @ r61-voy-h3-vfr1
 = Migrants voyageant voir leurs proches (VFR) : vrai ou faux ? ⇒ Vrai/Faux
@@ -25733,6 +25748,7 @@ x Le lobe inférieur seul est atteint ⇄ L’atteinte prédomine près des hile
 ~ Rendre visite à la famille en Afrique : vrai ou faux ?
 + Le séjour est souvent plus long ⇄ Le séjour est souvent plus court
 + Les enfants sont à risque ⇄ Les enfants nés en France sont immunisés
+~ Voyageurs rendant visite à leurs proches : quel risque et pourquoi ? Vrai ou faux ?
 
 @ r61-spa-c-epi1
 = Spondyloarthrites : âge, sexe, prévalence, vrai ou faux ? ⇒ Vrai/Faux
@@ -25740,6 +25756,7 @@ x Le lobe inférieur seul est atteint ⇄ L’atteinte prédomine près des hile
 ~ Rhumatisme axial du jeune, repères : vrai ou faux ?
 x HLA-B27 est absent en règle ⇄ HLA-B27 est fréquent
 x Le début après 60 ans est typique ⇄ Le début se fait avant 45 ans
+~ Spondyloarthrite axiale : quel profil de patient ? Vrai ou faux ?
 
 @ r61-crist-q2-ppc1
 = Accès aigu à pyrophosphate de calcium : vrai ou faux ? ⇒ Vrai/Faux
@@ -27036,6 +27053,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Pertes grises à odeur de poisson : quelle cause ?
 ~ Sniff test positif : quelle infection vaginale ?
 - Mycose à Candida glabrata / Vaginite atrophique / Gonococcie
+~ Clue cells au frais et pH élevé : quel est le diagnostic ?
 
 @ r61-eaux-tiac-definition
 = Définition d’une toxi-infection alimentaire collective ? ⇒ Au moins 2 cas, même aliment
@@ -27049,18 +27067,21 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Poche de pus dans la peau : quel nom ?
 ~ Quelle lésion cutanée est fluctuante et contient du pus ?
 - Érysipèle / Lymphangite / Lipome
+~ Tuméfaction chaude devenue molle au centre : quel nom donner à cette lésion ?
 
 @ r61-icut-d3-abc1
 = Abcès cutané : traitement principal ? ⇒ Incision-drainage
 ~ Abcès mûr de la cuisse : que faire ?
 ~ Comment soigner un abcès collecté de la peau ?
 - Corticoïde local / Pansement alcoolisé seul / Cryothérapie
+~ Collection cutanée fluctuante : quel geste la guérit ?
 
 @ r61-icut-x2-abc1
 = Abcès cutané : définition ? ⇒ Pus dans une cavité néoformée
 ~ Qu’est-ce qu’un abcès de la peau ?
 ~ Abcès : quelle est sa structure ?
 - Infection des vaisseaux lymphatiques / Kyste rempli de kératine / Infection superficielle de l’épiderme
+~ Définir un abcès : que contient-il et où se forme-t-il ?
 
 @ r61-crist-radio-poignet
 = Liseré calcique sous la styloïde ulnaire sur la radiographie de poignet : diagnostic ? ⇒ Chondrocalcinose
@@ -27357,24 +27378,28 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Pneumocystose : que montre le scanner ?
 ~ Quel aspect scanographique évoque Pneumocystis ?
 - Miliaire à grains fins / Masse hilaire spiculée / Bronchectasies des bases
+~ Dyspnée croissante chez un patient séropositif non traité : quelles opacités au scanner ?
 
 @ r61-voy-c3-vfr1
 = Migrants retournant au pays voir leurs proches : particularité ? ⇒ Peu de chimioprophylaxie
 ~ Voyageurs visitant leur famille en Afrique : pourquoi plus de paludisme ?
 ~ Quelle négligence expose les migrants de retour au pays ?
 - Allergie aux répulsifs / Vaccin moins efficace / Séjour en hôtel climatisé
+~ Séjour familial au pays natal : quel comportement augmente le risque palustre ?
 
 @ r61-grip-e3-osel1
 = Oseltamivir curatif de l’adulte : schéma ? ⇒ 75 mg deux fois par jour, 5 jours
 ~ Traiter une grippe par oseltamivir : quelle posologie adulte ?
 ~ Oseltamivir à but curatif : combien et combien de temps ?
 - 30 mg une fois par jour, 5 jours / 150 mg trois fois par jour, 10 jours / 75 mg un jour sur deux, 5 jours
+~ Adulte grippé hospitalisé : comment rédiger l’ordonnance d’oseltamivir ?
 
 @ r61-ist-e3-tric1
 = Trichomonas vaginalis : examen diagnostique de référence ? ⇒ Examen direct à l’état frais ou TAAN
 ~ Pertes mousseuses et verdâtres : quel examen trouve le parasite ?
 ~ Comment identifier un Trichomonas ?
 - Prélèvement de gorge / Coloration de Ziehl / Frottis sanguin
+~ Parasite flagellé vaginal : par quelle technique le mettre en évidence ?
 
 @ r61-sep3-n3-pf1
 = Purpura fulminans : germe le plus fréquent ? ⇒ Neisseria meningitidis
@@ -28036,11 +28061,13 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Signes d’une cervicite chez la femme ? ⇒ Métrorragies post-coïtales ; Leucorrhées anormales ; Col saignant au contact ; Forme asymptomatique fréquente
 ~ Col de l’utérus infecté : quels signes ?
 ~ Cervicite : que ressent et que montre la patiente ?
+~ Inflammation du col : quels tableaux recouvre une cervicite ?
 
 @ r61-ist-c3-cerv1
 = Cervicite à chlamydia : signes possibles ? ⇒ Col saignant au contact ; Brûlures mictionnelles ; Forme asymptomatique
 ~ Chlamydia au col : comment se manifeste-t-elle ?
 ~ Femme infectée par Chlamydia : quels signes peut-elle avoir ?
+~ Partenaire d’un homme infecté par Chlamydia : quelles manifestations chercher ?
 
 @ r61-as2-noncontrole
 = Facteurs de non-contrôle de l’asthme à rechercher ? ⇒ Mauvaise technique d’inhalation ; Tabagisme ; Rhinosinusite chronique
@@ -28354,11 +28381,13 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Mécanismes de l’asthme ? ⇒ Inflammation bronchique chronique ; Hyperréactivité bronchique ; Remodelage bronchique
 ~ Que se passe-t-il dans les bronches d’un asthmatique ?
 ~ Asthme : quels phénomènes physiopathologiques ?
+~ Sifflements et gêne variable : quels phénomènes expliquent l’asthme ?
 
 @ r61-voy-c3-imd1
 = Voyageur immunodéprimé : précautions ? ⇒ Pas de vaccin vivant ; Hygiène alimentaire ; Consultation avant le départ
 ~ Partir en voyage immunodéprimé : que prévoir ?
 ~ Voyage et immunodépression : quelles règles ?
+~ Greffé rénal qui part aux tropiques : quels conseils lui donner ?
 
 @ r61-voy-u2-vfr1
 = Voyageurs à risque particulier ? ⇒ Migrants rendant visite à leur famille (VFR) ; Femme enceinte ; Immunodéprimé ; Splénectomisé
@@ -28370,16 +28399,19 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Quelles sont les indications de l’oséltamivir en curatif ? ⇒ Patient hospitalisé pour grippe ; Femme enceinte grippée ; Patient insuffisant cardiaque grippé ; Forme grave au-delà de 48 heures
 ~ À quels malades grippés donner de l’oséltamivir ?
 ~ Grippe : quand traiter par antiviral ?
+~ Oseltamivir en période d’épidémie : qui en tire bénéfice ?
 
 @ r61-grip-x2-ose1
 = Oseltamivir : caractéristiques ? ⇒ Inhibiteur de la neuraminidase ; Adapté à la fonction rénale ; Prophylaxie post-exposition possible
 ~ Oseltamivir : que faut-il savoir ?
 ~ Quel mécanisme et quelles règles d’emploi pour l’oseltamivir ?
+~ Antiviral de la grippe : action et précautions d’emploi ?
 
 @ r61-ist-e3-syph2
 = Syphilis secondaire : manifestations cutanéo-muqueuses ? ⇒ Roséole ; Syphilides palmoplantaires ; Alopécie en clairières
 ~ Syphilis secondaire : que voit-on sur la peau et les muqueuses ?
 ~ Deuxième stade de syphilis : quelles lésions ?
+~ Treponema deux mois après le chancre : quels signes cutanés ?
 
 @ r61-sep3-c3-pf1
 = Purpura fulminans à méningocoque : mesures autour du cas ? ⇒ Déclaration obligatoire ; Antibioprophylaxie des contacts ; Vaccination selon le sérogroupe
@@ -29514,6 +29546,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Infection urinaire de l’enfant : vrai ou faux ? ⇒ Fréquente ; garçons avant 1 an, filles après ; E. coli
 ~ Infection urinaire pédiatrique : qui, combien ? Vrai ou faux ?
 ~ Infection urinaire de l’enfant : fréquence et sexe. Vrai ou faux ?
+~ Infection urinaire avant 16 ans : que disent les chiffres ? Vrai ou faux ?
 
 @ r61-bcm-epid
 = Épidémiologie des bactériémies : vrai ou faux ? ⇒ E. coli en tête, puis S. aureus ; mortalité 15 à 30 %
@@ -29648,11 +29681,13 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Associer chaque virus à son antiviral ⇒ Appariement
 ~ Antiviraux : quelle molécule contre chaque virus ?
 ~ Relie chaque virus au médicament qui le combat.
+~ Quatre virus, quatre médicaments : quelles sont les bonnes paires ?
 
 @ r61-ainf-o3-av1
 = Relier chaque infection virale au traitement antiviral de référence ⇒ Appariement
 ~ Infections virales : quel antiviral pour chacune ?
 ~ Relie chaque maladie virale à son médicament.
+~ Zona, grippe, CMV, hépatite : que prescrit-on contre chacun ?
 
 @ r61-pdig-clinique
 = Associez chaque parasitose à sa manifestation typique. ⇒ Oxyurose → prurit anal vespéral
@@ -29676,11 +29711,13 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Associer chaque infection génitale basse à son signe ⇒ Appariement
 ~ Infections génitales : quel indice pour chacune ?
 ~ Relie chaque infection vaginale ou cervicale à son signe.
+~ Pertes, brûlures ou odeur : quel signe trahit quelle infection ?
 
 @ r61-ist-n2-leu1
 = Aspect des leucorrhées et cause : appariez. ⇒ Appariement
 ~ Pertes vaginales : quel germe pour quel aspect ?
 ~ Relie chaque type de leucorrhées à l’infection.
+~ Couleur et texture des pertes : à quelle infection correspondent-elles ?
 
 @ r61-tbc-d3-rx1
 = Image radiographique et forme de tuberculose : appariez. ⇒ Appariement
@@ -29843,11 +29880,13 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Associez chaque voyageur fragile à la précaution principale. ⇒ Femme enceinte → pas de vaccin vivant
 ~ Voyage et terrain fragile : quelle précaution pour chacun ?
 ~ Relie chaque voyageur à risque au conseil principal.
+~ Consultation du voyageur : quel conseil prime selon le terrain ?
 
 @ edn-191-02-v58
 = Associe chaque infection fongique à son principal facteur de risque. ⇒ Aspergillose : neutropénie profonde prolongée ; candidose invasive : cathéter central ; pneumocystose : lymphopénie CD4
 ~ Infections fongiques graves : quel terrain pour chacune ?
 ~ Relie chaque mycose invasive à son facteur de risque.
+~ Mycoses invasives : quelle fragilité ouvre la porte à chacune ?
 
 @ r61-sep3-p3-ger1
 = Purpura fulminans : relier chaque situation au germe ou à la mesure ⇒ Appariement
@@ -30703,6 +30742,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Protéine augmentée ou diminuée lors de l’inflammation ? ⇒ Albumine : diminuée
 ~ Inflammation : la protéine monte-t-elle ou baisse-t-elle ?
 ~ Trie ces protéines : augmentées ou diminuées par l’inflammation.
+~ Protéines du sang en pleine inflammation : à la hausse ou à la baisse ?
 
 @ r61-zoo-echino-especes
 = Classez chaque caractéristique : Echinococcus granulosus ou multilocularis ? ⇒ Renard → E. multilocularis
@@ -30800,11 +30840,13 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Asthme allergique : ordonner la séquence. ⇒ Ordre
 ~ Asthme allergique : que se passe-t-il, étape par étape ?
 ~ De l’allergène à la crise d’asthme : ordonne.
+~ Premier contact puis réexposition : comment naît une crise d’asthme ?
 
 @ r61-infl-e3-prot1
 = Inflammation aiguë : protéines par cinétique croissante d’élévation ? ⇒ Ordre
 ~ Inflammation : quelle protéine monte en premier, puis lesquelles ?
 ~ Range ces marqueurs, du plus rapide au plus lent à s’élever.
+~ Début d’une infection : dans quel ordre les marqueurs sanguins s’élèvent-ils ?
 
 @ r61-ur2-contact-physio
 = Ordonne les étapes de l’eczéma de contact allergique. ⇒ Sensibilisation, puis révélation 24 à 48 h après réexposition
@@ -33563,6 +33605,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Éternuements au réveil toute l’année, literie ancienne : quel allergène ?
 ~ Enfant asthmatique mieux à la montagne qu’à la mer : quel allergène ?
 - Arachide / Ambroisie / Œuf
+~ Rhinite de toute l’année, pire au lit : quel allergène domestique ?
 
 @ r61-v71-186-03
 = Nez qui coule en avril dans l’est de la France : quel arbre ? ⇒ Bouleau
@@ -33828,6 +33871,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quels vêtements gênent le mieux l’anophèle ?
 ~ Terrasse au crépuscule à Dakar, valise ouverte : quels vêtements choisir ?
 - Noirs et courts / Mouillés / En dentelle
+~ Se protéger des moustiques à la tombée du jour : quel type d’habits ?
 
 @ r61-v71-170-08
 = Dès quel âge peut-on utiliser le DEET chez un enfant en zone à risque ? ⇒ 6 mois
@@ -34154,6 +34198,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quelles articulations des doigts la polyarthrite rhumatoïde respecte-t-elle ?
 ~ Nodosités près des ongles, raideur de dix minutes : quelles articulations sont en cause ?
 - Genoux / Coudes / Chevilles
+~ Mains déformées près des ongles : quelle rangée d’articulations la PR épargne-t-elle ?
 
 @ r61-v71-196-08
 = Combien de points valent plus de dix articulations dans le score ACR/EULAR ? ⇒ 5
@@ -34166,6 +34211,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quelle durée de raideur matinale évoque un rhumatisme inflammatoire ?
 ~ « Je ne peux fermer les mains avant 10 heures » : quel seuil est dépassé ?
 - Plus de 3 minutes / Plus de 12 minutes / Moins de 2 minutes
+~ Mains raides au lever : au bout de combien de temps suspecter une inflammation ?
 
 @ r61-v71-196-10
 = Quel virus d’enfant mime une polyarthrite rhumatoïde débutante ? ⇒ Parvovirus B19
@@ -34474,6 +34520,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Combien de millilitres par kilo de cristalloïdes dans un sepsis avec hypotension ?
 ~ 70 kg, PA à 78/40, lactate à 5 : quel volume par kilo ?
 - 1 mL/kg / 5 mL/kg / 150 mL/kg
+~ Sepsis hypotendu : quelle dose de cristalloïdes rapportée au poids ?
 
 @ r61-v71-158-03
 = Quel soluté abîme le rein dans le choc septique ? ⇒ Amidon
@@ -34835,6 +34882,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Comment une infection virale se manifeste-t-elle parfois chez un résident très âgé ?
 ~ Femme de 90 ans désorientée depuis hier, voisin de chambre grippé : quel signe domine ?
 - Surdité / Hémianopsie / Tremblement
+~ Grippe d’un nonagénaire sans fièvre : quel trouble peut la révéler ?
 
 @ r61-v71-200-02
 = Quelle manœuvre serre l’avant-pied ou les têtes métacarpiennes ? ⇒ Squeeze test
@@ -34890,12 +34938,14 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quel médicament détruit le foie en trois jours quand on dépasse la dose ?
 ~ Rage de dents, douze comprimés par jour, ALAT à 6 000 : quelle molécule ?
 - Phloroglucinol / Morphine / Triptan
+~ Surdosage involontaire pour douleur dentaire : quel médicament tue le foie ?
 
 @ r61-v71-167-21
 = Quel métal s’accumule dans la maladie de Wilson ? ⇒ Cuivre
 ~ Quel métal la D-pénicillamine chélate-t-elle ?
 ~ Étudiant de 20 ans, tremblement, transaminases hautes, anneau cornéen : quel métal ?
 - Mercure / Aluminium / Cobalt
+~ Dégénérescence hépatolenticulaire : quel métal surcharge foie et cerveau ?
 
 @ r61-v71-152-14
 = Quelle infection associe souffle, fièvre et taches de Janeway ? ⇒ Endocardite infectieuse
@@ -35079,6 +35129,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quelle infection cérébrale se traite avant tout résultat ?
 ~ Fébrile, tient des propos étranges, crise partielle : quelle maladie craindre ?
 - Rage / Toxoplasmose / Abcès amibien
+~ Fièvre, aphasie et lésions temporales à l’IRM : quelle infection ?
 
 @ r61-v71-151-12
 = Rhombencéphalite : quel germe alimentaire faut-il couvrir ? ⇒ Listeria monocytogenes
@@ -35097,6 +35148,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Patient en aplasie à 38,5 °C : sous quel délai traiter ?
 ~ Douze jours après une chimiothérapie, frissons à 39 °C, attente aux urgences : quel délai ?
 - 6 heures / 8 heures / 48 heures
+~ Moins de 500 polynucléaires et fièvre : en combien de temps l’antibiotique doit-il couler ?
 
 @ r61-v71-188-26
 = Sifflements de semaine qui cessent en congé : quel diagnostic ? ⇒ Asthme professionnel
@@ -35202,12 +35254,14 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quelle association antibiotique chercher devant un ictère sans calcul ?
 ~ 68 ans, sinusite traitée il y a trois semaines, prurit et ictère : quelle molécule ?
 - Céfixime / Nitrofurantoïne / Pénicilline V
+~ Cholestase quelques semaines après un antibiotique : lequel suspecter en premier ?
 
 @ r61-v71-167-29
 = Hépatite virale : à quoi ressemble la phase avant la jaunisse ? ⇒ Syndrome pseudo-grippal
 ~ Quel tableau banal précède l’ictère d’une hépatite A ?
 ~ Fièvre et courbatures il y a huit jours, urines foncées ce matin : quel tableau initial ?
 - Syndrome sec / Syndrome cave / Syndrome occlusif
+~ Avant les yeux jaunes : par quels signes débute une hépatite virale ?
 
 @ r61-v71-169-20
 = Que faut-il observer pour parler de sida et non de simple séropositivité ? ⇒ Infection opportuniste ou tumeur classante
@@ -35258,6 +35312,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Que suit obligatoirement un avis d’inaptitude ?
 ~ Couvreur devenu vertigineux, inapte au travail en hauteur : que lui doit l’entreprise ?
 - Une prime / Une retraite d’office / Un déménagement
+~ Inaptitude prononcée par le médecin du travail : quelle obligation pour l’entreprise ?
 
 @ r61-v71-184-03
 = Salarié en désaccord avec son inaptitude : qui saisir ? ⇒ Conseil de prud’hommes
@@ -36241,6 +36296,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quelle prise de sang de base explore l’immunité d’un enfant toujours malade ?
 ~ 3 ans, huit otites et deux pneumonies cet hiver : quel premier bilan ?
 - Biopsie ganglionnaire et CRP / Sérologies vaccinales isolées / Typage HLA et IgE totales
+~ Infections ORL sans fin chez un enfant : par quelles analyses commencer ?
 
 @ r61-v71-189-15
 = Hyperleucocytose majeure mais aucun pus dans les plaies : quelle fonction manque ? ⇒ Adhésion leucocytaire
@@ -37635,12 +37691,14 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Que contient la cavité d’une ostéite qui fistulise depuis des années ?
 ~ Fistule du tibia dix ans après une fracture ouverte : que montre le scanner ?
 - Kyste synovial / Greffon vivant / Hématome calcifié
+~ Séquestre : que désigne ce terme dans une ostéite chronique ?
 
 @ r61-v71-156-28
 = Os infecté en séquence STIR : quel aspect ? ⇒ Hypersignal
 ~ Comment apparaît l’œdème médullaire en T2 avec suppression de graisse ?
 ~ Pied diabétique, ulcère creusant, IRM du calcanéus : quel aspect de l’os infecté ?
 - Aspect calcique / Aspect gazeux / Aspect graisseux
+~ Ostéite à l’IRM, séquence sensible à l’eau : quel signal ?
 
 @ r61-v71-199-22
 = Algodystrophie : qu’a la douleur de si particulier ? ⇒ Disproportionnée au traumatisme
@@ -37889,6 +37947,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quel mode d’exposition atteint paupières et cou sans contact direct ?
 ~ Appartement repeint, paupières et cou rouges chaque soir : quel mode ?
 - Alimentaire / Par procuration / Percutané
+~ Eczéma des paupières dû à des vapeurs : comment l’allergène atteint-il la peau ?
 
 @ r61-v71-160-15
 = Plaie souillée de terre, rappels oubliés depuis trente ans : quelle infection craindre ? ⇒ Tétanos
@@ -37958,6 +38017,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quel flacon tolère l’air contenu dans la tubulure du prélèvement ?
 ~ Ailette posée, la tubulure est pleine d’air : quel flacon d’abord ?
 - Pédiatrique / Neutralisé / Citraté
+~ Pyocyanique : a-t-il besoin d’air dans le flacon, et lequel ensemencer ?
 
 @ r61-v71-158-24
 = Quel dosage entre dans la définition du choc septique, avec les vasopresseurs ? ⇒ Lactate artériel

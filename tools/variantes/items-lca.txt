@@ -3435,6 +3435,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ À quoi sert un petit essai préparatoire ?
 ~ Trente patients recrutés avant un essai de 2 000 : que veut-on savoir ?
 - Fixer le prix du traitement / Remplacer la phase III / Recenser les malades
+~ Petit essai mené avant le grand : que vérifie-t-il ?
 
 @ r61-v71-lca-06
 = Série temporelle interrompue : que compare-t-on ? ⇒ La tendance avant et après
@@ -3478,6 +3479,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Un lecteur comparé à lui-même un mois plus tard : quel type d’accord ?
 ~ Le docteur A relit ses cent radiographies à un mois d’intervalle : que mesure-t-on ?
 - Croisée / Diagnostique / Écologique
+~ Relecture en aveugle par la même personne : quelle concordance teste-t-on ?
 
 @ r61-v71-lca-13
 = Deux juges, une mesure continue : quel coefficient d’accord ? ⇒ Coefficient de corrélation intraclasse
@@ -3521,6 +3523,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Quelle activité résume le PMSI ?
 ~ Compter les poses de prothèse de hanche en France : que contient le PMSI ?
 - Les ventes en pharmacie / Les vaccinations scolaires / Les accidents du travail
+~ Base médico-administrative de l’ATIH : quelle activité y trouve-t-on ?
 
 @ r61-v71-lca-20
 = Recherche interventionnelle : quelle garantie le promoteur doit-il souscrire ? ⇒ Une assurance
@@ -3545,6 +3548,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Pourquoi pas de volontaires sains pour un cytotoxique : qui le reçoit d’abord ?
 ~ Nouvelle molécule anticancéreuse, première administration à l’homme : chez qui ?
 - Donneurs de sang / Étudiants rémunérés / Proches des malades
+~ Cytotoxique jamais testé chez l’homme : quels sujets l’essaient en premier ?
 
 @ r61-v71-lca-24
 = Phase II en cancérologie : quel critère est souvent choisi ? ⇒ Taux de réponse tumorale
@@ -3557,6 +3561,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Rapport d’incidences : quelle étude observationnelle permet de le calculer ?
 ~ Fumeurs et non-fumeurs suivis dix ans, cancers comptés : quel plan permet le risque relatif ?
 - Cas clinique / Étude transversale / Entretiens de groupe
+~ Exposés et non exposés suivis dans le temps : quel est ce schéma d’étude ?
 
 @ r61-v71-lca-26
 = Méthode de Zelen : quand demande-t-on le consentement ? ⇒ Après la randomisation
@@ -3775,18 +3780,21 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ À quoi sert un serveur central de randomisation, au moment d’inclure ?
 ~ Médecin tenant l’enveloppe à contre-jour avant d’inclure son patient : que viole-t-il ?
 - Levée d’insu / Intention de traiter / Calcul d’effectif
+~ Personne ne connaît le prochain bras avant d’inclure : quel principe est respecté ?
 
 @ r61-v71-lca-62
 = Quelle analyse préserve la comparabilité créée par le tirage au sort ? ⇒ Intention de traiter
 ~ Que devient un patient qui a changé de bras dans l’analyse principale : quel principe ?
 ~ Dix patients du bras chirurgie ont refusé l’opération et y restent comptés : quelle analyse ?
 - Analyse intermédiaire / Méta-régression / Analyse de sensibilité
+~ Chaque patient reste compté dans son groupe d’origine : quel est ce principe d’analyse ?
 
 @ r61-v71-lca-63
 = Comparer une formation entre vingt EHPAD tirés au sort : quel plan ? ⇒ Essai randomisé en grappes
 ~ Quel plan choisir quand l’intervention vise toute une équipe ?
 ~ Affiches d’hygiène dans dix écoles, dix autres sans affiche, au hasard : quel plan ?
 - Cohorte fermée / Essai N-of-1 / Étude transversale
+~ Services entiers tirés au sort au lieu des patients : quel plan d’étude ?
 
 @ r61-v71-lca-64
 = Peu de faux négatifs : quelle qualité possède le test ? ⇒ Bonne sensibilité
@@ -3826,6 +3834,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Quelle approche explique un résultat chiffré par la parole des patients ?
 ~ Observance à 40 %, puis quinze patients interrogés pour comprendre : quelle approche ?
 - Méthode d’Egger / Méthode de Zelen / Méthode des moindres carrés
+~ Chiffres et entretiens dans un seul protocole : comment nomme-t-on cette recherche ?
 
 @ r61-v71-lca-70
 = Accord brut de 90 %, dont 85 % par chance : quel indice le révèle ? ⇒ Coefficient kappa
@@ -3857,12 +3866,14 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Pourquoi une photographie à un instant ne prouve-t-elle rien sur la cause ?
 ~ Enquête d’un jour, obésité liée au soda light : quel argument causal manque ?
 - L’échantillon / L’anonymat / La moyenne
+~ Étude transversale : quel critère de causalité lui échappe ?
 
 @ r61-v71-lca-75
 = Cent malades et cent témoins recrutés : quelle fréquence est impossible à estimer ? ⇒ L’incidence
 ~ Pourquoi pas de risque relatif direct ici : quelle mesure manque ?
 ~ 80 cancers, 160 témoins, exposition à l’amiante recueillie : que ne peut-on calculer ?
 - Le poids moyen / La durée d’exposition / Le taux de réponse
+~ Étude cas-témoins : quelle mesure de fréquence lui est inaccessible ?
 
 @ r61-v71-lca-76
 = Première administration à l’homme d’un antihypertenseur : chez qui ? ⇒ Volontaires sains
@@ -3883,6 +3894,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Que cherche-t-on en comparant 5, 10 et 20 mg chez 200 malades ?
 ~ Trois posologies contre placebo, 180 patients, critère biologique : quel but ?
 - Obtenir le remboursement / Rédiger la notice / Dépister les sujets sains
+~ Essai de phase II à plusieurs posologies : que cherche-t-on à fixer ?
 
 @ r61-v71-lca-79
 = Règle « SpPin » : à quoi sert un résultat positif ? ⇒ Confirmer la maladie
@@ -3907,6 +3919,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ La constance d’un même examinateur : de quelle reproductibilité s’agit-il ?
 ~ Cardiologue mesurant deux fois la même fraction d’éjection : quelle variabilité ?
 - Inter-centre / Interspécifique / Géographique
+~ Même main, même appareil, deux mesures : quelle reproductibilité est testée ?
 
 @ r61-v71-lca-83
 = Score validé par rééchantillonnage de ses propres patients : que manque-t-il ? ⇒ Validation externe
@@ -3926,12 +3939,14 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Que résume un « résumé de sortie » transmis à l’ATIH ?
 ~ Étudier les réadmissions après infarctus : que contient la base utilisée ?
 - Les arrêts maladie / Les dossiers scolaires / Les laboratoires de ville
+~ PMSI : quels événements de soins y sont enregistrés ?
 
 @ r61-v71-lca-86
 = Participant blessé par un protocole : qui indemnise ? ⇒ L’assurance du promoteur
 ~ Sur quelle garantie compte un patient lésé pendant un essai ?
 ~ Hémorragie due au produit testé, handicap séquellaire : qui paie en premier ?
 - La mutuelle du patient / La commune / L’Ordre des médecins
+~ Dommage lié à une recherche biomédicale : quel contrat couvre la victime ?
 
 @ r61-v71-lca-87
 = Phase I d’un cytotoxique : pourquoi exclure les volontaires sains ? ⇒ Produit toxique
@@ -5214,6 +5229,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Quel ratio double la chance de recevoir le nouveau traitement ?
 ~ Essai de 600 patients, 400 dans le bras actif : quel ratio ?
 - 4:1 / 3:2 / 1:3
+~ Deux tiers des patients dans le bras traité : comment écrit-on ce ratio ?
 
 @ r61-v71-lca-277
 = Experts interrogés à distance, en plusieurs tours, sans se connaître : quelle méthode ? ⇒ Méthode Delphi
@@ -5238,6 +5254,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Quelle petite étude prépare un grand essai ?
 ~ Mesurer combien de patients acceptent avant de lancer l’essai national : quelle étude ?
 - Étude de registre / Étude confirmatoire / Étude de prévalence
+~ Tester recrutement et questionnaires à petite échelle : comment nomme-t-on cela ?
 
 @ r61-v71-lca-281
 = Passages aux urgences chaque mois avant et après une loi : quelle analyse ? ⇒ Série temporelle interrompue
@@ -5648,12 +5665,14 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Comment recueillir des avis de spécialistes sans qu’ils s’influencent ?
 ~ Vingt rhumatologues notent par courriel les mêmes phrases, trois fois : quelle technique ?
 - Entretien dirigé / Sondage téléphonique / Audit croisé
+~ Questionnaires successifs et anonymes à des experts : quel est le nom du procédé ?
 
 @ r61-v71-lca-341
 = Pourquoi faire voter à distance vingt spécialistes, tour après tour ? ⇒ Obtenir un consensus d’experts
 ~ Peu de preuves publiées : à quoi sert un questionnaire envoyé en plusieurs tours ?
 ~ Trois tours, 80 % d’accord exigé sur chaque phrase : que cherche l’équipe ?
 - Tester un médicament / Mesurer une incidence / Valider un dosage
+~ Plusieurs tours de vote entre spécialistes : quel résultat attend-on ?
 
 @ r61-v71-lca-342
 = Intervention donnée à toute une école : que randomise-t-on ? ⇒ Des groupes de personnes
@@ -5695,6 +5714,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Molécule anticancéreuse très toxique : qui participe au tout premier essai ?
 ~ Cancer du côlon après trois lignes de chimiothérapie, essai de phase I proposé : quel profil ?
 - Donneurs de sang / Patients guéris / Enfants en bonne santé
+~ Essai de tolérance d’un anticancéreux : quels malades y entrent ?
 
 @ r61-v71-lca-348
 = Que craindre d’un score jamais validé sur d’autres patients ? ⇒ Performances surestimées

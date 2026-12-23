@@ -114,6 +114,7 @@ x Elle guérit avec des corticoïdes ⇄ Son traitement est celui de sa cause
 = Range chaque situation : imagerie nécessaire ou non ? ⇒ Pas d’imagerie si a frigore typique ; IRM si atypique ou traumatique
 ~ Paralysie faciale : faut-il une image ?
 ~ Trie : visage paralysé à imager, ou non.
+~ Visage paralysé : dans quelles situations demander une IRM ou un scanner ?
 
 @ r61-pf-lyme
 = PFP en été chez un randonneur, après un érythème migrant : quel germe ? ⇒ Borrelia
@@ -1044,6 +1045,7 @@ x Une primo-infection par le VIH est hors de cause ⇄ Une primo-infection par l
 ~ Lancaster : que sais-tu ?
 ~ Test d’une vision double avec des lunettes colorées : vrai ou faux ?
 + Le cadre de l’œil sain est agrandi ⇄ Les deux cadres sont réduits
+~ Lancaster : que montre ce test d’une diplopie ? Vrai ou faux ?
 
 @ r61-dipl-m-img1
 = Paralysie du III douloureuse avec mydriase : examen urgent ? ⇒ Angio-IRM
@@ -2535,6 +2537,7 @@ x Les corticoïdes sont donnés en collyre ⇄ Les corticoïdes sont donnés en 
 = Associer chaque traitement à sa place dans la SEP. ⇒ Appariement
 ~ SEP : quel traitement à quel moment ?
 ~ Poussée ou fond : relie chaque traitement de la SEP.
+~ Traitements de la SEP : lequel pour la crise, lequel au long cours ?
 
 @ r61-sep-uhthoff
 = Aggravation transitoire des symptômes à la chaleur ou à l’effort chez une patiente SEP ? ⇒ Phénomène d’Uhthoff
@@ -4037,6 +4040,7 @@ x Un traitement de fond est commencé ⇄ Aucun traitement de fond n’est comme
 ~ Parkinsonien qui se met à jouer son argent : quel traitement suspecter ?
 ~ Quel antiparkinsonien provoque achats et jeux compulsifs ?
 - Inhibiteur de la COMT / Amantadine
+~ Dépenses incontrôlées sous traitement antiparkinsonien : quelle classe accuser ?
 
 @ r61-pk-premoteur
 = Signes non moteurs précédant les troubles moteurs ? ⇒ Hyposmie ; Constipation chronique ; Gestes violents pendant les rêves
@@ -4679,6 +4683,7 @@ x Une atrophie prouve la maladie ⇄ Une atrophie peut avoir d’autres causes
 = Quels médicaments sont des causes fréquentes de confusion ? ⇒ Benzodiazépines ; Anticholinergiques ; Opioïdes
 ~ Quels médicaments peuvent rendre confus ?
 ~ Ordonnance d’un patient confus : quelles classes suspecter ?
+~ Patient âgé désorienté depuis un changement d’ordonnance : quelles classes accuser ?
 
 @ r61-conf-k3-neu1
 = Associer chaque tableau confusionnel à sa cause neurologique ⇒ Appariement
@@ -5155,6 +5160,7 @@ x Une benzodiazépine est donnée en première intention ⇄ Les benzodiazépine
 ~ Quels dosages sanguins demander à tout patient confus ?
 ~ Confusion sans cause évidente : que vérifier d’abord au laboratoire ?
 - Vitamine D et PTH / Lipides / Hormones sexuelles
+~ Désorientation récente, glycémie normale : quelles analyses de base ensuite ?
 
 @ r61-v70-108-10
 = Confusion : dans quel cas faire une ponction lombaire ? ⇒ Fièvre sans foyer
@@ -6164,6 +6170,7 @@ x La plupart des nourrissons font leurs nuits à 1 mois ⇄ Les nuits complètes
 = Critères du syndrome des jambes sans repos ? ⇒ Besoin impérieux de bouger ; Soulagé par le mouvement ; Prédominance vespérale
 ~ Jambes agitées le soir : quels critères ?
 ~ Sur quoi affirme-t-on un syndrome des jambes sans repos ?
+~ Impatiences dans les jambes au coucher : quels éléments font le diagnostic ?
 
 @ r61-somm-stades
 = Associe chaque stade à sa caractéristique. ⇒ N2 fuseaux, N3 ondes lentes, paradoxal atonie et mouvements oculaires
@@ -6385,6 +6392,7 @@ x La plupart des nourrissons font leurs nuits à 1 mois ⇄ Les nuits complètes
 = Lésion d’acné et description : appariez. ⇒ Appariement
 ~ Relie chaque lésion d’acné à ce qu’on voit.
 ~ Bouton, kyste, comédon : à quoi ressemble chacun ?
+~ Examen d’un visage acnéique : quelle description pour quelle lésion ?
 
 @ r61-dfac-d-ds1
 = Dermatite séborrhéique : terrains classiques ? ⇒ Maladie de Parkinson ; Infection par le VIH ; Éthylisme chronique
@@ -7271,6 +7279,7 @@ x Percer les boutons accélère la guérison ⇄ Percer les boutons laisse des c
 = Toxidermie grave : démarches après la phase aiguë ? ⇒ Déclaration en pharmacovigilance ; Carte d’allergie remise au patient
 ~ Il a guéri d’un Lyell : que faire ensuite ?
 ~ Allergie grave à un médicament : quelles suites administratives ?
+~ Réaction cutanée sévère guérie : quelles formalités et quels documents ?
 
 @ r61-toxi-nec
 = Signes de nécrolyse épidermique (Stevens-Johnson, Lyell) ? ⇒ Signe de Nikolsky ; Décollement épidermique ; Fièvre
@@ -7803,6 +7812,7 @@ x Les ongles sont en général épargnés ⇄ L’atteinte des ongles est fréqu
 ~ Quand choisir un dermocorticoïde en lotion ou shampoing ?
 ~ Psoriasis : pour quelle zone une crème grasse est-elle inadaptée ?
 - Psoriasis des genoux / Psoriasis génital
+~ Dermocorticoïde en mousse ou lotion : pour quel psoriasis ?
 
 @ r61-psor-r-phy1
 = Psoriasis, physiopathologie : vrai ou faux ? ⇒ Évaluer
@@ -8431,6 +8441,7 @@ x Il faut masser les rougeurs ⇄ Masser une rougeur aggrave la peau
 = Ménopause : situations où un dosage hormonal est utile ? ⇒ Hystérectomie ; DIU hormonal masquant les règles ; Aménorrhée avant 40 ans
 ~ Ménopause : quand une prise de sang sert-elle ?
 ~ Doser les hormones de la ménopause : dans quels cas ?
+~ Aucun saignement pour dater la ménopause : quand la FSH aide-t-elle ?
 
 @ r61-meno-ci
 = Quelles sont les contre-indications du THM ? ⇒ Antécédent de cancer du sein ; Antécédent d’AVC ischémique ; Saignement génital inexpliqué ; Hépatopathie sévère
@@ -8473,6 +8484,7 @@ x Il faut masser les rougeurs ⇄ Masser une rougeur aggrave la peau
 = Suspicion d’andropause : bilan hormonal ? ⇒ Testostérone totale le matin à jeun ; Dosage à 2 reprises ; LH pour situer l’origine
 ~ Andropause possible : comment doser les hormones ?
 ~ Baisse de testostérone suspectée : quels dosages ?
+~ Libido en baisse à 65 ans : quelles hormones doser et quand ?
 
 @ r61-meno-hygiene
 = Quels conseils donner à une femme ménopausée ? ⇒ Activité physique régulière ; Apports calciques suffisants ; Arrêt du tabac ; Mammographie de dépistage
@@ -8494,6 +8506,7 @@ x Il faut masser les rougeurs ⇄ Masser une rougeur aggrave la peau
 = Associer chaque signe à l’état œstrogénique correspondant ⇒ Appariement
 ~ Trop ou pas assez d’œstrogènes ? Relie les signes.
 ~ Autour de la ménopause, à quoi correspond chaque plainte ?
+~ Seins tendus ou muqueuse sèche : excès ou manque d’œstrogènes ?
 
 @ r61-meno-m-and1
 = Déficit androgénique lié à l’âge : vrai ou faux ? ⇒ Vrai/Faux
@@ -8533,6 +8546,7 @@ x Il faut masser les rougeurs ⇄ Masser une rougeur aggrave la peau
 ~ Saignement après la ménopause : quel cancer craindre ?
 ~ Une femme de {60-75} ans resaigne : quelle tumeur chercher d’abord ?
 - Cancer de la trompe / Sarcome du vagin
+~ Sang dix ans après les dernières règles : quelle tumeur éliminer ?
 
 @ r61-meno-q-and1
 = Testostérone basse : dosage distinguant origine testiculaire et centrale ? ⇒ LH
@@ -8561,6 +8575,7 @@ x Il faut masser les rougeurs ⇄ Masser une rougeur aggrave la peau
 = Associer chaque signe à l’hypo- ou à l’hyperœstrogénie relative. ⇒ Appariement
 ~ Œstrogènes en baisse ou en excès : quel signe ?
 ~ Relie chaque signe à la quantité d’œstrogènes.
+~ Périménopause : quel symptôme va avec quel niveau d’œstrogènes ?
 
 @ r61-meno-t-hyg1
 = Ménopause : conseils hygiéno-diététiques ? ⇒ Activité physique ; Limitation de l’alcool ; Contrôle du poids ; Apports calciques suffisants
@@ -9073,6 +9088,7 @@ x Il faut masser les rougeurs ⇄ Masser une rougeur aggrave la peau
 = Ostéodensitométrie remboursée : indications ? ⇒ Fracture du col chez un parent ; Ménopause avant 40 ans ; Corticothérapie prolongée
 ~ Quand l’Assurance maladie paie-t-elle une densitométrie osseuse ?
 ~ DMO prise en charge : pour qui ?
+~ Mesure de la densité osseuse : quelles femmes sont remboursées ?
 
 @ r61-osp-b3-omal1
 = Ostéomalacie : siège typique des stries de Looser-Milkman ? ⇒ Branches pubiennes
@@ -9159,6 +9175,7 @@ x Le calcium seul remplace le traitement de fond ⇄ Calcium et vitamine D ne so
 = Ostéodensitométrie : indications remboursées ? ⇒ Corticothérapie ≥ 7,5 mg/j pendant au moins 3 mois ; Fracture du col fémoral chez un parent ; Traitement inducteur d’ostéoporose
 ~ Densité osseuse : quels patients ont droit au remboursement ?
 ~ DMO remboursée : quels facteurs de risque la justifient ?
+~ Densitométrie prise en charge : quelles situations la justifient ?
 
 @ r61-osp-l-irm1
 = Signe IRM et nature de la fracture vertébrale : appariez. ⇒ Appariement
@@ -9211,6 +9228,7 @@ x Le calcium seul remplace le traitement de fond ⇄ Calcium et vitamine D ne so
 ~ Os mous de l’adulte : que sais-tu ?
 ~ Ostéomalacie : tri du vrai et du faux.
 + Une carence en vitamine D en est la première cause ⇄ Un excès de vitamine D en est la première cause
+~ Os mal minéralisé de l’adulte : causes et mécanisme, vrai ou faux ?
 
 @ r61-osp-s3-chu1
 = Ostéoporose du sujet âgé : mesures de prévention des chutes ? ⇒ Aménagement du domicile ; Révision des psychotropes ; Correction de la vision
@@ -9704,6 +9722,7 @@ x Le calcium seul remplace le traitement de fond ⇄ Calcium et vitamine D ne so
 = Signes radiographiques d’une arthrose des interphalangiennes distales ? ⇒ Pincement des IPD ; Ostéophytes marginaux ; Condensation sous-chondrale
 ~ Nodules d’Heberden : que montre la radio des doigts ?
 ~ Radio des dernières phalanges arthrosiques : que voit-on ?
+~ Doigts noueux d’une femme de 65 ans : quelles images sur le cliché ?
 
 @ r61-arth-radio-particuliers
 = Associe chaque aspect radiographique à la forme d’arthrose. ⇒ Ailes de mouette : arthrose digitale érosive ; pincement fémorotibial latéral : genu valgum ; pincement global de hanche : coxarthrose concentrique
@@ -11351,6 +11370,7 @@ x Une image normale prouve qu’elle est inventée ⇄ Une image normale n’exc
 ~ Qu’est-ce que la douleur pour l’IASP ? Vrai ou faux ?
 ~ Définition moderne de la douleur : que sais-tu ?
 + Elle est toujours une expérience personnelle ⇄ Elle se mesure par un dosage sanguin
+~ Douleur : que change la définition de 2020 ? Vrai ou faux ?
 
 @ r61-dlr-o-def2
 = IASP 2020 : apport par rapport à 1979 ? ⇒ Douleur même sans verbalisation
@@ -11552,6 +11572,7 @@ x Une image normale prouve qu’elle est inventée ⇄ Une image normale n’exc
 ~ Codéine : chez qui devient-elle dangereuse ?
 ~ Codéine transformée trop vite en morphine : chez quels patients ?
 - Donneurs de sang / Patients au groupe O
+~ Codéine et dépression respiratoire : quel profil génétique est exposé ?
 
 @ r61-alg-h-p2
 = Antalgiques de palier 2 : vrai ou faux ? ⇒ Prescription limitée à 12 semaines
@@ -12063,6 +12084,7 @@ x Le soignant estime mieux que le patient ⇄ Le patient estime mieux sa douleur
 ~ Mal de tête debout qui persiste après une péridurale : quel geste ?
 ~ Brèche de la dure-mère, céphalée rebelle : que proposer ?
 - Ponction lombaire évacuatrice / Dérivation ventriculaire
+~ Accouchée qui ne peut plus s’asseoir tant sa tête fait mal : quel geste ?
 
 @ r61-anst-h-alr1
 = Contre-indications à une rachianesthésie ? ⇒ Troubles de l’hémostase ; Infection au point de ponction ; Refus du patient
@@ -14519,6 +14541,7 @@ x Une radiographie des sinus est nécessaire au diagnostic ⇄ Le diagnostic de 
 ~ Enfant fébrile, œil exorbité après un rhume : que faire ?
 ~ Ethmoïdite compliquée : quelles mesures immédiates ?
 - Antibiotique oral et rendez-vous dans la semaine / Lavages de nez pendant 15 jours
+~ Paupière gonflée et œil poussé en avant chez un enfant enrhumé : quelle conduite ?
 
 @ r61-sin-h-eth2
 = Ethmoïdite aiguë sévère de l’enfant : antibiothérapie IV ? ⇒ C3G et métronidazole
@@ -17457,6 +17480,7 @@ x L’âge habituel est 12 ans ⇄ L’âge habituel est inférieur à 5 ans
 ~ Hypogonadisme du sujet âgé : vrai ou faux ?
 + Le dosage se fait le matin ⇄ Le dosage se fait le soir
 + Un cancer de prostate contre-indique le traitement ⇄ Une calvitie contre-indique le traitement
+~ Hypogonadisme lié à l’âge : comment le reconnaître ? Vrai ou faux ?
 
 @ r61-vieil-a-dem1
 = Pyramide des âges française : vrai ou faux ? ⇒ Évaluer
@@ -17472,6 +17496,7 @@ x Les plus de 85 ans diminuent ⇄ Les plus de 85 ans augmentent
 ~ Que veut dire dépendre d’autrui ? Vrai ou faux ?
 x L’APA concerne la perte de vue ⇄ L’APA concerne la perte d’autonomie
 x Le GIR 6 est le plus dépendant ⇄ Le GIR 1 est le plus dépendant
+~ Autonomie n’est pas indépendance : que faut-il retenir ? Vrai ou faux ?
 
 @ r61-depa-i3-def1
 = Gouverner sa vie ou faire seul ses gestes : vrai ou faux ? ⇒ Vrai/Faux
@@ -17479,6 +17504,7 @@ x Le GIR 6 est le plus dépendant ⇄ Le GIR 1 est le plus dépendant
 ~ Vocabulaire de la dépendance : vrai ou faux ?
 + Un tétraplégique peut être autonome ⇄ Un tétraplégique perd son autonomie
 + Un dément débutant peut être indépendant ⇄ Un dément débutant est dépendant pour manger
+~ Choisir sa vie ou s’habiller seul : quel mot pour quoi ? Vrai ou faux ?
 
 @ r61-arth-p3-loc1
 = Arthrose : traumatismes, sport intensif et inflammation, vrai ou faux ? ⇒ Vrai/Faux
@@ -17501,6 +17527,7 @@ x Une méniscectomie protège le genou ⇄ Une méniscectomie favorise la gonart
 ~ Endormir une zone par injection : vrai ou faux ?
 x L’adrénaline raccourcit leur effet ⇄ L’adrénaline prolonge leur effet
 x La toxicité est surtout rénale ⇄ La toxicité est neurologique et cardiaque
+~ Lidocaïne injectée : action, ordre des fibres, limites, vrai ou faux ?
 
 @ r61-anst-y2-amb1
 = Chirurgie ambulatoire et réhabilitation améliorée : vrai ou faux ? ⇒ Vrai/Faux
@@ -17508,6 +17535,7 @@ x La toxicité est surtout rénale ⇄ La toxicité est neurologique et cardiaqu
 ~ Opération à la journée : vrai ou faux ?
 x Le jeûne solide est de 12 heures ⇄ Le jeûne solide est de 6 heures
 x L’âge de 70 ans l’interdit ⇄ L’âge de 70 ans reste compatible
+~ Sortie le soir même du bloc : quelles règles ? Vrai ou faux ?
 
 @ r61-erd-n3-sca1
 = Exanthème scarlatiniforme : vrai ou faux ? ⇒ Vrai/Faux
@@ -17515,6 +17543,7 @@ x L’âge de 70 ans l’interdit ⇄ L’âge de 70 ans reste compatible
 ~ Enfant à la langue rouge et à la peau rêche : vrai ou faux ?
 + Une desquamation suit ⇄ Des croûtes suivent
 + L’amoxicilline dure 6 jours ⇄ L’aciclovir dure 6 jours
+~ Éruption granitée d’un écolier : que faut-il savoir ? Vrai ou faux ?
 
 @ r61-alg-c-p3c
 = Surdosage en morphine : vrai ou faux ? ⇒ Vrai/Faux
@@ -17529,6 +17558,7 @@ x La naloxone agit plus longtemps que la morphine ⇄ La morphine agit plus long
 ~ Dernières phases d’un Parkinson : vrai ou faux ?
 + Des chutes surviennent ⇄ Une fièvre survient
 + Des hallucinations sont possibles ⇄ Une cécité est possible
+~ Parkinson après dix ans d’évolution : que voit-on apparaître ? Vrai ou faux ?
 
 @ r61-anst-p-obs1
 = Analgésie et anesthésie obstétricales : vrai ou faux ? ⇒ Vrai/Faux
@@ -17536,6 +17566,7 @@ x La naloxone agit plus longtemps que la morphine ⇄ La morphine agit plus long
 ~ Anesthésie et grossesse à terme : vrai ou faux ?
 x La rachianesthésie est contre-indiquée pour une césarienne ⇄ La rachianesthésie est habituelle pour une césarienne
 x Le décubitus dorsal est préféré ⇄ Le décubitus latéral gauche est préféré
+~ Péridurale et césarienne : quelles notions retenir ? Vrai ou faux ?
 
 @ r61-arth-w2-dig1
 = Arthrose digitale à la radiographie : vrai ou faux ? ⇒ Vrai/Faux
@@ -18849,18 +18880,21 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ À force de se gratter, la peau s’épaissit : quel nom ?
 ~ Peau quadrillée et épaisse d’un prurit ancien : quelle lésion ?
 - Sclérose / Atrophie / Acanthosis nigricans
+~ Grattage de plusieurs mois : comment s’appelle l’épaississement de la peau ?
 
 @ edn-123-01-v58
 = Définition du vieillissement ? ⇒ Modifications progressives liées au temps
 ~ Qu’est-ce que vieillir, au sens biologique ?
 ~ Comment définit-on le vieillissement ?
 - Fait d’avoir plus de 65 ans / Accumulation de médicaments / Entrée en institution
+~ Avancer en âge : comment décrire ce processus biologique ?
 
 @ r61-vieil-age
 = Âge retenu par l’OMS pour définir une personne âgée ? ⇒ 65 ans
 ~ À partir de quel âge l’OMS parle-t-elle de personne âgée ?
 ~ Personne âgée selon l’OMS : quel âge ?
 - 55 ans / 70 ans / 80 ans
+~ Seuil d’âge de l’OMS pour parler de sujet âgé : lequel ?
 
 @ r61-pk-sevrage
 = Risque d’un arrêt brutal de la lévodopa ? ⇒ Syndrome malin
@@ -18873,12 +18907,14 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Comment la lidocaïne endort-elle un nerf ?
 ~ Quel canal ionique bloque un anesthésique local ?
 - Ouverture des canaux potassiques / Inhibition de l’acétylcholinestérase / Blocage des récepteurs nicotiniques
+~ Lidocaïne : par quelle action l’influx nerveux est-il arrêté ?
 
 @ r61-erd-q3-def1
 = Érythrodermie : surface cutanée atteinte retenue dans la définition ? ⇒ Plus de 90 %
 ~ Érythrodermie : quelle proportion de peau rouge faut-il ?
 ~ À partir de quelle surface parle-t-on d’érythrodermie ?
 - Plus de 70 % / Plus de 60 % / Plus de 20 %
+~ Rougeur et squames étendues : quel pourcentage du corps définit l’érythrodermie ?
 
 @ r61-smit-sentinelles
 = Définition d’un réseau sentinelle ? ⇒ Médecins volontaires déclarants
@@ -19418,6 +19454,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Effets indésirables des agonistes dopaminergiques ? ⇒ Accès de sommeil soudains ; Jeu pathologique ; Hallucinations
 ~ Agoniste dopaminergique : de quoi prévenir le patient ?
 ~ Ropinirole ou pramipexole : quels effets gênants ?
+~ Ropinirole débuté chez un conducteur : quels risques signaler ?
 
 @ r61-alg-meopa
 = Contre-indications du MEOPA ? ⇒ Pneumothorax ; Occlusion intestinale ; Traumatisme crânien avec troubles de conscience
@@ -19637,16 +19674,19 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Quelles conséquences d’un déficit androgénique non traité ? ⇒ Ostéoporose ; Sarcopénie ; Anémie modérée ; Augmentation de la masse grasse
 ~ Testostérone basse pendant des années : quels effets ?
 ~ Hypogonadisme masculin négligé : que craindre ?
+~ Homme privé d’androgènes : que deviennent os, muscles et sang ?
 
 @ r61-smit-b3-ps1
 = Précautions standard : mesures ? ⇒ Lunettes si risque de projection ; Gestion des excreta ; Friction hydroalcoolique
 ~ Précautions standard : que comprennent-elles ?
 ~ Soigner tout patient : quelles précautions de base ?
+~ Hygiène de base au lit de chaque malade : quelles mesures ?
 
 @ r61-smit-h3-prev1
 = Mesures agissant sur la chaîne de transmission des infections ? ⇒ Lutte antivectorielle ; Contrôle de l’environnement ; Prophylaxie des sujets contacts
 ~ Rompre la chaîne d’une infection : par quelles actions ?
 ~ Quelles mesures coupent la transmission d’un germe ?
+~ Réservoir, transmission, hôte : quelles actions arrêtent une épidémie ?
 
 @ r61-arth-c3-fdr1
 = Arthrose secondaire : facteurs locaux ? ⇒ Rupture ligamentaire ; Méniscectomie ; Fracture articulaire
@@ -19667,81 +19707,97 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Mesures de réhabilitation améliorée après chirurgie (RAAC) ? ⇒ Boisson sucrée jusqu’à 2 h avant ; Analgésie multimodale épargnant la morphine ; Réalimentation précoce
 ~ RAAC : quelles mesures la composent ?
 ~ Récupérer plus vite après une opération : par quels moyens ?
+~ Chirurgie colique et retour rapide à domicile : quelles mesures y contribuent ?
 
 @ r61-dipl-oin
 = Signes d’une ophtalmoplégie internucléaire gauche ? ⇒ Défaut d’adduction de l’œil gauche ; Nystagmus de l’œil droit en abduction ; Convergence conservée
 ~ OIN gauche : que font les deux yeux ?
 ~ Faisceau longitudinal médial gauche lésé : quels signes ?
+~ Bandelette longitudinale gauche interrompue : que montrent les mouvements des yeux ?
 
 @ r61-erd-adulte-trois
 = Causes à évoquer systématiquement devant un exanthème de l’adulte ? ⇒ Toxidermie ; Primo-infection VIH ; Syphilis secondaire
 ~ Adulte couvert de taches rouges : quelles causes ne pas oublier ?
 ~ Éruption de l’adulte : quelles trois pistes systématiques ?
+~ Taches rouges diffuses à 35 ans : quel trio de causes vérifier ?
 
 @ r61-erd-e3-adu1
 = Exanthème fébrile de l’adulte : examens à ne pas oublier ? ⇒ Sérologie VIH ; Sérologie syphilitique ; Chronologie des médicaments
 ~ Adulte avec fièvre et éruption : que demander ou vérifier ?
 ~ Exanthème de l’adulte : quelle enquête minimale ?
+~ Éruption fébrile à l’âge adulte : quels éléments réunir avant de conclure ?
 
 @ r61-erd-scarlatiniforme
 = Causes d’exanthème scarlatiniforme ? ⇒ Scarlatine ; Toxidermie ; Syndrome de choc toxique staphylococcique
 ~ Peau rouge granitée : quelles causes ?
 ~ Éruption en nappes sans peau saine : quels diagnostics ?
+~ Rougeur en nappe, rugueuse au toucher : à quelles maladies penser ?
 
 @ r61-erd-x2-adu1
 = Exanthème de l’adulte : causes à évoquer d’emblée ? ⇒ Toxidermie ; Primo-infection VIH ; Syphilis secondaire
 ~ Éruption diffuse d’un adulte : à quoi penser immédiatement ?
 ~ Adulte, exanthème récent : quels diagnostics prioritaires ?
+~ Éruption maculeuse d’un adulte jeune : quelles hypothèses en priorité ?
 
 @ r61-erd-a3-mes1
 = Érythrodermie : mesures de prise en charge ? ⇒ Chambre chauffée ; Apports nutritionnels ; Prévention de la thrombose
 ~ Érythrodermie : comment soigner le patient ?
 ~ Adulte rouge de la tête aux pieds : quelles mesures ?
+~ Rougeur de presque tout le corps, hospitalisation : quels soins de support ?
 
 @ r61-erd-g3-ery1
 = Érythrodermie : principales causes ? ⇒ Psoriasis ; Toxidermie ; Syndrome de Sézary
 ~ Qu’est-ce qui rend toute la peau rouge ?
 ~ Érythrodermie : quelles étiologies dominent ?
+~ Peau rouge sur plus de 90 % du corps : quelles maladies en sont responsables ?
 
 @ r61-erd-m3-ery1
 = Érythrodermie aux urgences : que faire d’emblée ? ⇒ Arrêt des médicaments récents non indispensables ; Maintien au chaud ; Bilan hépatique
 ~ Érythrodermie qui arrive aux urgences : quels premiers gestes ?
 ~ Toute la peau est rouge et le patient frissonne : que faire ?
+~ Érythrodermie, premier soir à l’hôpital : quelles priorités ?
 
 @ r61-erd-o3-ery1
 = Érythrodermie : complications à redouter ? ⇒ Déshydratation ; Hypothermie ; Sepsis ; Décompensation cardiaque
 ~ Érythrodermie prolongée : que craindre ?
 ~ Quelles complications menacent un patient érythrodermique ?
+~ Peau qui ne protège plus chez un patient tout rouge : quels accidents ?
 
 @ r61-erd-r3-bio1
 = Érythrodermie : bilan biologique initial ? ⇒ Ionogramme et fonction rénale ; Albuminémie ; NFS avec éosinophiles ; Hémocultures si fièvre
 ~ Érythrodermie : que prélever à l’arrivée ?
 ~ Peau rouge diffuse : quelles analyses initiales ?
+~ Érythrodermie fébrile : quelles analyses de sang demander en premier ?
 
 @ r61-erd-urgence
 = Mesures immédiates devant une érythrodermie ? ⇒ Réhydratation ; Arrêt des médicaments suspects ; Biopsie cutanée
 ~ Érythrodermie : que mettre en route tout de suite ?
 ~ Rougeur généralisée : quelles priorités de prise en charge ?
+~ Érythème confluent de tout le corps : que faire dès l’admission ?
 
 @ r61-depa-e3-aid1
 = Aidant d’une personne dépendante : signes d’épuisement ? ⇒ Troubles du sommeil ; Renoncement à ses propres soins ; Irritabilité
 ~ Aidant familial : à quoi voit-on qu’il s’épuise ?
 ~ Épuisement de l’aidant : quels signaux ?
+~ Fille qui s’occupe seule de sa mère démente : quels signes doivent alerter ?
 
 @ edn-122-02-v58
 = Rôle du médecin de médecine physique et de réadaptation ? ⇒ Évaluation globale du handicap ; Coordination de l’équipe pluridisciplinaire ; Prescription d’appareillages ; Traitement de la spasticité par toxine botulique
 ~ Que fait un médecin de MPR ?
 ~ Médecine de rééducation : quelles missions ?
+~ Service de MPR : à quoi se consacre son médecin ?
 
 @ r61-tme-autres-examens
 = Quels autres examens réaliser chez un patient âgé chuteur ? ⇒ ECG ; Natrémie ; 25-OH vitamine D ; Ostéodensitométrie si risque d’ostéoporose
 ~ Aîné qui tombe : que demander en plus de l’examen ?
 ~ Chute du sujet âgé : quels examens complémentaires utiles ?
+~ Chute inexpliquée d’une femme de 84 ans : quels examens prescrire ?
 
 @ r61-tme-y2-fdr1
 = Facteurs de risque de chute du sujet âgé ? ⇒ Psychotropes ; Déficit visuel ; Maladie de Parkinson
 ~ Qui risque de tomber après 75 ans ?
 ~ Chutes : quels facteurs de risque chercher ?
+~ Trois chutes en six mois à 82 ans : quels facteurs rechercher ?
 
 @ r61-depa-apa
 = Conditions pour bénéficier de l’APA ? ⇒ Âge de 60 ans ou plus ; Classement en GIR 1 à 4 ; Demande au conseil départemental
@@ -20892,21 +20948,25 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Évolution de la fonction testiculaire avec l’âge : vrai ou faux ? ⇒ Baisse progressive de la testostérone, hausse de la SHBG
 ~ Testostérone et vieillissement : vrai ou faux ?
 ~ Testicule de l’homme âgé : vrai ou faux ?
+~ Homme de 75 ans : que deviennent hormones et spermatozoïdes ? Vrai ou faux ?
 
 @ r61-vieil-demographie
 = Vrai ou faux sur le vieillissement démographique ? ⇒ Augmentation de la part des personnes âgées
 ~ Vieillissement de la population française : vrai ou faux ?
 ~ Vieillissement démographique : d’où vient-il ? Vrai ou faux ?
+~ Vieillissement d’une population : que signifie-t-il ? Vrai ou faux ?
 
 @ r61-pf-evol
 = Évolution d’une paralysie faciale a frigore : vrai ou faux ? ⇒ Récupération complète dans ≈ 70-85 % ; séquelles : syncinésies, hémispasme, larmes de crocodile
 ~ Paralysie de Bell : récupère-t-on ? Vrai ou faux ?
 ~ Que devient une paralysie faciale idiopathique ? Vrai ou faux ?
+~ Paralysie faciale idiopathique : quel avenir pour le visage ? Vrai ou faux ?
 
 @ edn-122-01-v58
 = Vrai ou faux sur le rôle du médecin prescripteur de rééducation ? ⇒ Pose l’indication et coordonne
 ~ Que doit faire le médecin qui prescrit de la rééducation ? Vrai ou faux ?
 ~ Rééducation : rôle du prescripteur. Vrai ou faux ?
+~ Ordonnance de kinésithérapie : que revient-il au médecin ? Vrai ou faux ?
 
 @ r61-sedx-legal
 = Vrai ou faux sur le droit français de la fin de vie ? ⇒ La SPCMJD est un droit encadré
@@ -21273,21 +21333,25 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Associer chaque notion gériatrique à sa définition ⇒ Appariement
 ~ Autonomie, indépendance, dépendance : que veut dire chacune ?
 ~ Vocabulaire gériatrique : relie chaque situation à son terme.
+~ Choisir, agir, être aidé : quel terme gériatrique pour chaque situation ?
 
 @ r61-depa-w2-aut1
 = Associer chaque notion à sa définition. ⇒ Appariement
 ~ Vieillissement : quel sens pour chacun de ces termes ?
 ~ Relie autonomie, indépendance et dépendance à leur définition.
+~ Trois mots souvent confondus en gériatrie : que signifie chacun ?
 
 @ r61-smit-n3-prev1
 = Associer chaque mode de transmission à la mesure de prévention ⇒ Appariement
 ~ Précautions d’hygiène : quelle mesure pour chaque transmission ?
 ~ Relie chaque voie de contagion à sa protection.
+~ Air, gouttelettes, contact : quelle protection pour quel mode ?
 
 @ r61-smit-r2-prv1
 = Associer chaque mesure de prévention au maillon de transmission visé. ⇒ Appariement
 ~ Chaîne de transmission : quel maillon vise chaque mesure ?
 ~ Relie chaque action de prévention à sa cible.
+~ Sur quel maillon de la chaîne infectieuse agit chaque mesure ?
 
 @ r61-arth-n3-fdr1
 = Associer chaque facteur de risque à l’arthrose qu’il favorise surtout ⇒ Appariement
@@ -21303,11 +21367,13 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Associe chaque structure à sa localisation dans le tronc cérébral. ⇒ III et IV : mésencéphale ; VI : pont ; FLM : relie VI et III controlatéral
 ~ Oculomotricité : où se trouve chaque structure ?
 ~ Tronc cérébral : relie chaque noyau ou faisceau à sa place.
+~ Mouvements des yeux : à quel étage du tronc siège chaque structure ?
 
 @ r61-erd-j3-scar2
 = Associer chaque cause d’exanthème scarlatiniforme à son indice ⇒ Appariement
 ~ Éruption d’allure scarlatineuse : quel indice pour chaque cause ?
 ~ Relie chaque exanthème scarlatiniforme à son signe.
+~ Peau rouge et granitée : quel détail distingue chaque maladie ?
 
 @ r61-sedx-distinction
 = Associez chaque pratique à son intention. ⇒ Euthanasie → provoquer délibérément la mort
@@ -22122,6 +22188,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Conséquence pour le patient ou pour l’aidant ? ⇒ Épuisement : aidant
 ~ Dépendance : qui en souffre, le patient ou l’aidant ?
 ~ Trie ces conséquences : pour le patient ou pour l’aidant.
+~ Perte d’indépendance : cette conséquence touche-t-elle l’aidé ou son proche ?
 
 @ r61-dfac-acne-ttt
 = Classez chaque traitement : local ou systémique ? ⇒ Adapalène → local
@@ -22258,6 +22325,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Métrorragies après la ménopause : ordonnez la démarche. ⇒ Examen clinique
 ~ Femme ménopausée qui saigne : quelle démarche ?
 ~ Saignement post-ménopausique : quel examen d’abord, puis lesquels ?
+~ Saignement chez une femme de 65 ans : quelles étapes d’exploration ?
 
 @ r61-alg-c-p3a
 = Morphine orale : schéma d’instauration ? ⇒ Titration en libération immédiate
@@ -24269,6 +24337,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Comment nomme-t-on une atteinte de la peau due à un médicament ?
 ~ Boutons au huitième jour d’amoxicilline : quel mot désigne cette réaction ?
 - Dermite d’irritation / Urticaire au froid / Intertrigo
+~ Exanthème après la prise d’un antibiotique : quel est le terme général ?
 
 @ r61-v71-130-02
 = Bronchite, puis confusion, puis chute, puis escarre : quel concept ? ⇒ Cascade gériatrique
@@ -24560,6 +24629,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quels nodules déforment les dernières articulations des doigts ?
 ~ Femme de 66 ans, mère aux mêmes mains, bosses près des ongles : quel nom ?
 - Nodules d’Osler / Kystes synoviaux / Nodules de Dupuytren
+~ Arthrose des interphalangiennes distales : quel éponyme pour ces nodosités ?
 
 @ r61-v71-129-03
 = Arthrose des 2ᵉ et 3ᵉ métacarpophalangiennes : quelle maladie chercher ? ⇒ Hémochromatose
@@ -25361,6 +25431,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quelle maladie inflammatoire touche nerf optique, moelle et tronc cérébral ?
 ~ Névrite optique il y a un an, fourmillements des jambes aujourd’hui : quelle maladie ?
 - Myasthénie / Neurosarcoïdose / Leucodystrophie
+~ Lésions démyélinisantes disséminées dans le temps et l’espace : quelle maladie ?
 
 @ r61-v71-104-04
 = Quelle vision double donne une atteinte du nerf abducens ? ⇒ Diplopie horizontale
@@ -25530,6 +25601,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Femme voilée, douleurs diffuses, phosphatases hautes : quel manque ?
 ~ Résident d’EHPAD jamais dehors, bassin douloureux, calcium bas : quelle cause ?
 - Carence en fer / Carence en iode / Carence en cuivre
+~ Ostéomalacie : quelle en est la première cause ?
 
 @ r61-v71-128-14
 = Quelle molécule anti-VIH fait fuir le phosphate par le rein ? ⇒ Ténofovir disoproxil
@@ -25731,6 +25803,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Infarctus cérébraux multiples et déclin par marches : quelle démence ?
 ~ Hypertendu, deux AVC, perd un cran à chaque épisode : quel diagnostic ?
 - Hydrocéphalie chronique / Aphasie progressive / Maladie de Huntington
+~ Lacunes multiples au scanner et déclin en marches d’escalier : quelle maladie ?
 
 @ r61-v71-108-19
 = Marche magnétique, incontinence, troubles cognitifs : quelle cause potentiellement curable ? ⇒ Hydrocéphalie chronique de l’adulte
@@ -26305,6 +26378,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Que propose une plateforme d’accompagnement à un conjoint usé ?
 ~ « Je n’ai pas dormi depuis un mois », dit sa femme : quelle solution ?
 - Divorce / Internat scolaire / Chambre d’isolement
+~ Soulager un aidant quelques semaines : quel mode d’accueil proposer ?
 
 @ r61-v71-134-01
 = Lombalgie de deux ans : quel outil mesure l’effet sur le sommeil, l’humeur et le travail ? ⇒ Questionnaire concis sur les douleurs
@@ -26396,12 +26470,14 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Combien d’injections de ROR faut-il avoir reçu quand on est né après 1980 ?
 ~ Soignant de 30 ans, une seule injection de ROR retrouvée : quel total viser ?
 - 4 doses / Une tous les 10 ans / Une demi-dose
+~ Adulte né après 1980 : à combien d’injections de ROR est-il à jour ?
 
 @ r61-v71-146-19
 = Deux injections de DTP il y a six ans, puis plus rien : faut-il tout reprendre ? ⇒ Non, compléter
 ~ Un schéma interrompu perd-il sa valeur ?
 ~ Bébé vacciné une seule fois, revu à deux ans : faut-il repartir à zéro ?
 - Oui, avec double dose / Oui, sauf rougeole / Non, abandonner
+~ Vaccination interrompue plusieurs années : recommence-t-on depuis le début ?
 
 @ r61-v71-146-20
 = Migrant sans carnet : quel dosage, un mois après une injection, révèle un ancien schéma ? ⇒ Anticorps après une dose
@@ -27020,6 +27096,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quelle cloison cède souvent dans une fracture de la paroi interne de l’orbite ?
 ~ Coup de poing, œil gonflé d’air au mouchage : quelle paroi est rompue ?
 - Lame quadrangulaire / Os zygomatique / Lame horizontale du palatin
+~ Sinusite ethmoïdale et orbite : quelle fine paroi osseuse les sépare ?
 
 @ r61-v71-148-40
 = Enfant fébrile, paupière interne gonflée : quel prélèvement avant la perfusion ? ⇒ Hémocultures
