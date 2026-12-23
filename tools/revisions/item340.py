@@ -1700,3 +1700,10 @@ C(Carte("v71-340-19", "340-02", "sante-publique", "Âge et risque", "unique", 5,
     "Rapport",
     "L’âge est le facteur le plus puissant, mais on n’agit que sur les autres.",
     ("HAS · Parcours AVC", "https://www.has-sante.fr/upload/docs/application/pdf/2025-10/dir2/avc_-_guide_du_parcours_de_sante.pdf"), saisie=unique("+Il a doublé", "Il est identique", "Il a diminué", "Il est dix fois plus grand")))
+C(Carte("v71-340-20", "340-02", "etiologies", "Risque numéro un", "unique", 2,
+    "Quel facteur traiter en priorité pour prévenir un premier AVC ?",
+    ["HTA"],
+    ["Près d’un AVC sur deux", "Ischémique et hémorragique"],
+    "Facteur",
+    "Baisser la pression de 10 mmHg réduit d’environ un quart le risque.",
+    ("HAS · Parcours AVC", "https://www.has-sante.fr/upload/docs/application/pdf/2025-10/dir2/avc_-_guide_du_parcours_de_sante.pdf"), saisie=unique("+HTA", "Surpoids modéré", "Hyperuricémie", "Migraine sans aura")))

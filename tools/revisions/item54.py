@@ -381,3 +381,24 @@ C(Carte("v71-054-01", "054-04", "imagerie", "Ostéochondrite de hanche", "unique
     "Signe",
     "Cette ligne claire sous-chondrale précède la condensation puis la fragmentation de l’épiphyse. L’IRM est positive plus tôt.",
     ("SOFOP · Collège de chirurgie orthopédique pédiatrique, item 54 Boiterie chez l’enfant", "https://www.sofop.org"), saisie=unique("+Fracture sous-chondrale en coup d’ongle", "Tête fémorale fragmentée", "Cotyle dysplasique", "Fermeture du cartilage de croissance")))
+C(Carte("v71-054-02", "054-06", "germes", "Os de l’écolier", "unique", 3,
+    "Quelle bactérie infecte le plus souvent l’os après 4 ans ?",
+    ["Staphylococcus aureus"],
+    ["Métaphyse", "Céfazoline"],
+    "Bactérie",
+    "Avant 4 ans, c’est Kingella kingae. Salmonelle chez le drépanocytaire.",
+    ("GPIP-SFP · Infections ostéoarticulaires de l’enfant, propositions 2023", "https://gpip.sfpediatrie.com"), saisie=unique("+Staphylococcus aureus", "Kingella kingae", "Pneumocoque", "Salmonelle")))
+C(Carte("v71-054-03", "054-06", "imagerie", "Eau dans la hanche", "unique", 3,
+    "Quel examen trouve un épanchement de hanche chez l’enfant boiteux ?",
+    ["Échographie"],
+    ["Rapide, sans irradiation", "Ne dit pas s’il est infecté"],
+    "Examen",
+    "Un épanchement fébrile se ponctionne.",
+    ("GPIP-SFP · Infections ostéoarticulaires de l’enfant, propositions 2023", "https://gpip.sfpediatrie.com"), saisie=unique("+Échographie", "Radiographie", "Scintigraphie", "Arthroscopie")))
+C(Carte("v71-054-04", "054-06", "medicaments", "Antibiotique de la hanche", "unique", 7,
+    "Quelle céphalosporine vise staphylocoque et Kingella ?",
+    ["Céfazoline"],
+    ["Staphylocoque et Kingella", "Relais oral précoce"],
+    "Antibiotique",
+    "Relais oral vers trois jours si l’évolution est bonne, dix jours en tout.",
+    ("GPIP-SFP · Infections ostéoarticulaires de l’enfant, propositions 2023", "https://gpip.sfpediatrie.com"), saisie=unique("+Céfazoline", "Gentamicine seule", "Fosfomycine", "Doxycycline")))

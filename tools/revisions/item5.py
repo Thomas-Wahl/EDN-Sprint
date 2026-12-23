@@ -454,3 +454,17 @@ C(Carte("v70-005-04", "005-09", "maladies", "Responsabilité médicale", "unique
     "Diagnostic",
     "CCI : règlement amiable, expertise gratuite, avis en 6 mois.",
     ("Collège des enseignants de médecine légale · Référentiel, item 5 Responsabilités médicales", "https://www.legifrance.gouv.fr"), saisie=unique("+Commission de conciliation", "Conseil national de l’Ordre", "Tribunal correctionnel", "Conseil d’administration")))
+C(Carte("v71-005-01", "005-07", "sante-publique", "Tribunal de l’Ordre", "unique", 5,
+    "Devant quelle juridiction de l’Ordre répond un médecin qui a manqué à la déontologie ?",
+    ["Disciplinaire"],
+    ["Avertissement à radiation", "Appel national"],
+    "Juridiction",
+    "Elle punit mais n’indemnise pas la victime.",
+    ("Collège des enseignants de médecine légale · Référentiel, item 5 Responsabilités médicales", "https://www.legifrance.gouv.fr"), saisie=unique("+Disciplinaire", "Civile", "Pénale", "Administrative")))
+C(Carte("v71-005-02", "005-07", "sante-publique", "Erreur et faute", "unique", 5,
+    "Se tromper de diagnostic après des examens bien conduits : est-ce fautif ?",
+    ["Non, erreur sans négligence"],
+    ["Obligation de moyens", "Données acquises de la science"],
+    "Réponse",
+    "La faute serait de ne pas avoir cherché ni pris avis.",
+    ("Collège des enseignants de médecine légale · Référentiel, item 5 Responsabilités médicales", "https://www.legifrance.gouv.fr"), saisie=unique("+Non, erreur sans négligence", "Oui, dans tous les cas", "Oui, si plainte", "Oui, si séquelle")))

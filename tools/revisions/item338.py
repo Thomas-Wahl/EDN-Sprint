@@ -929,3 +929,38 @@ C(Carte("v71-338-05", "338-11", "prises-en-charge", "Prélèvements et adrénali
     "Priorité",
     "L’injection intramusculaire passe avant tout. Le tube se prélève ensuite, idéalement entre 30 minutes et 2 heures.",
     ("SFMU-SRLF 2016 · Prise en charge de l’anaphylaxie en médecine d’urgence", "https://www.sfmu.org/upload/consensus/RFE_anaphylaxie_2016.pdf"), saisie=unique("+Adrénaline", "Tests cutanés", "Consultation d’allergologie", "Compte rendu")))
+C(Carte("v71-338-06", "338-11", "biologie", "Premier tube", "unique", 6,
+    "Combien de temps après le début d’une anaphylaxie prélever la tryptase ?",
+    ["30 minutes à 2 heures"],
+    ["Pic précoce", "Deuxième tube à distance"],
+    "Délai",
+    "Un prélèvement tardif reste possible jusqu’à six heures.",
+    ("SFMU-SRLF 2016 · Prise en charge de l’anaphylaxie en médecine d’urgence", "https://www.sfmu.org/upload/consensus/RFE_anaphylaxie_2016.pdf"), saisie=unique("+30 minutes à 2 heures", "24 à 48 heures", "5 à 7 jours", "2 à 4 semaines")))
+C(Carte("v71-338-07", "338-11", "biologie", "Second tube", "unique", 6,
+    "Pourquoi redoser la tryptase plus d’un jour après une anaphylaxie ?",
+    ["Valeur de base"],
+    ["Comparer au premier tube", "Mastocytose"],
+    "But",
+    "Un pic égal à 1,2 fois cette valeur plus 2 µg/L prouve l’activation mastocytaire.",
+    ("SFMU-SRLF 2016 · Prise en charge de l’anaphylaxie en médecine d’urgence", "https://www.sfmu.org/upload/consensus/RFE_anaphylaxie_2016.pdf"), saisie=unique("+Valeur de base", "Pic maximal", "Gravité du choc", "Dose d’adrénaline")))
+C(Carte("v71-338-08", "338-11", "maladies", "Tryptase haute au repos", "unique", 7,
+    "Quelle maladie garde la tryptase élevée hors de toute réaction ?",
+    ["Mastocytose"],
+    ["Plus de 20 µg/L", "Piqûres d’hyménoptères"],
+    "Maladie",
+    "On cherche des taches brunes qui gonflent au frottement et la mutation KIT D816V.",
+    ("SFMU-SRLF 2016 · Prise en charge de l’anaphylaxie en médecine d’urgence", "https://www.sfmu.org/upload/consensus/RFE_anaphylaxie_2016.pdf"), saisie=unique("+Mastocytose", "Leucémie lymphoïde chronique", "Lupus", "Hémochromatose")))
+C(Carte("v71-338-09", "338-11", "mecanismes", "Cellule de l’allergie", "unique", 3,
+    "De quelle cellule vient la tryptase sanguine ?",
+    ["Mastocyte"],
+    ["Histamine aussi", "Récepteur des IgE"],
+    "Cellule",
+    "Le basophile en contient très peu.",
+    ("SFMU-SRLF 2016 · Prise en charge de l’anaphylaxie en médecine d’urgence", "https://www.sfmu.org/upload/consensus/RFE_anaphylaxie_2016.pdf"), saisie=unique("+Mastocyte", "Plaquette", "Neutrophile", "Lymphocyte B")))
+C(Carte("v71-338-10", "338-11", "medicaments", "Ordre des gestes", "unique", 3,
+    "Choc allergique : quel médicament passe avant toute prise de sang ?",
+    ["Adrénaline"],
+    ["0,5 mg dans la cuisse", "Diagnostic clinique"],
+    "Médicament",
+    "La tryptase se prélève ensuite et ne change rien au traitement initial.",
+    ("SFMU-SRLF 2016 · Prise en charge de l’anaphylaxie en médecine d’urgence", "https://www.sfmu.org/upload/consensus/RFE_anaphylaxie_2016.pdf"), saisie=unique("+Adrénaline", "Corticoïde", "Antihistaminique", "Calcium")))

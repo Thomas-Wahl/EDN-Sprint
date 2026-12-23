@@ -1072,3 +1072,38 @@ C(Carte("v70-132-36", "132-08", "biologie", "Trouble neurocognitif", "unique", 7
     "Exploration",
     "NFS, CRP, natrémie, glycémie aussi.",
     ("HAS · Maladie d’Alzheimer et maladies apparentées : diagnostic et prise en charge (2011)", "https://www.has-sante.fr"), saisie=unique("+Calcium", "Chlore", "Magnésium intracellulaire", "Phosphore osseux")))
+C(Carte("v71-132-01", "132-14", "signes", "Démence du front", "unique", 7,
+    "Quelles fonctions baissent en premier dans une dégénérescence frontotemporale ?",
+    ["Exécutives"],
+    ["Planifier, inhiber", "Mémoire préservée"],
+    "Fonctions",
+    "Dans la maladie d’Alzheimer, la mémoire épisodique cède d’abord.",
+    ("HAS · Maladie d’Alzheimer et maladies apparentées : diagnostic et prise en charge (2011)", "https://www.has-sante.fr"), saisie=unique("+Exécutives", "Mnésiques", "Visuelles", "Gestuelles")))
+C(Carte("v71-132-02", "132-14", "imagerie", "IRM du front", "unique", 6,
+    "Où l’IRM montre-t-elle la perte de volume dans une DLFT ?",
+    ["Frontale et temporale antérieure"],
+    ["En lame de couteau", "Asymétrique"],
+    "Région",
+    "L’atrophie hippocampique isolée oriente plutôt vers la maladie d’Alzheimer.",
+    ("HAS · Maladie d’Alzheimer et maladies apparentées : diagnostic et prise en charge (2011)", "https://www.has-sante.fr"), saisie=unique("+Frontale et temporale antérieure", "Occipitale", "Pariétale postérieure", "Cérébelleuse")))
+C(Carte("v71-132-03", "132-14", "maladies", "Motoneurone et comportement", "unique", 7,
+    "Quelle maladie du motoneurone accompagne certaines démences frontales ?",
+    ["SLA"],
+    ["Fasciculations", "Gène C9orf72"],
+    "Maladie",
+    "Fonte musculaire et fausses routes chez un patient désinhibé : électromyogramme.",
+    ("HAS · Maladie d’Alzheimer et maladies apparentées : diagnostic et prise en charge (2011)", "https://www.has-sante.fr"), saisie=unique("+SLA", "Myasthénie", "SEP", "Guillain-Barré")))
+C(Carte("v71-132-04", "132-06", "signes", "Déclin en marches", "unique", 4,
+    "Quelle allure prend le déclin d’une démence vasculaire ?",
+    ["Par paliers"],
+    ["Suit les AVC", "HTA"],
+    "Allure",
+    "L’Alzheimer progresse sans à-coups, les corps de Lewy fluctuent.",
+    ("Consensus DLB 2017 · McKeith", "https://doi.org/10.1212/WNL.0000000000004058"), saisie=unique("+Par paliers", "Lent et régulier", "Fluctuant dans la journée", "Rapide en trois semaines")))
+C(Carte("v71-132-05", "132-06", "maladies", "Désinhibition précoce", "unique", 5,
+    "Quelle démence change le caractère avant la mémoire ?",
+    ["Fronto-temporale"],
+    ["Avant 65 ans", "Apathie, gloutonnerie"],
+    "Démence",
+    "Une cause génétique est fréquente : C9orf72, tau, progranuline.",
+    ("Consensus DLB 2017 · McKeith", "https://doi.org/10.1212/WNL.0000000000004058"), saisie=unique("+Fronto-temporale", "Alzheimer", "Vasculaire", "À corps de Lewy")))

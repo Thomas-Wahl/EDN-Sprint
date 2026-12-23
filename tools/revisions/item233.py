@@ -797,3 +797,17 @@ C(Carte("v70-233-32", "233-04", "signes", "Valvulopathie", "unique", 7,
     "Sémiologie",
     "Un roulement de débit peut s’y associer.",
     ("Collège national des enseignants de cardiologie · Référentiel, item 233", "https://www.sfcardio.fr"), saisie=unique("+B3", "Clic d’éjection", "Claquement d’ouverture", "B4 isolé")))
+C(Carte("v71-233-01", "233-10", "medicaments", "Prolapsus mitral", "unique", 5,
+    "Valve qui fuit par prolapsus : quelle chirurgie choisir d’abord ?",
+    ["Plastie mitrale"],
+    ["Garder sa valve", "Pas d’anticoagulant à vie"],
+    "Chirurgie",
+    "On répare dès les symptômes, ou plus tôt si le ventricule se dilate.",
+    ("ESC/EACTS · Guidelines for the management of valvular heart disease, Eur Heart J 2021", "https://doi.org/10.1093/eurheartj/ehab395"), saisie=unique("+Plastie mitrale", "Prothèse mécanique", "Homogreffe", "Commissurotomie chirurgicale")))
+C(Carte("v71-233-02", "233-10", "medicaments", "Âge et prothèse", "unique", 5,
+    "À partir de quel âge choisit-on plutôt une bioprothèse aortique ?",
+    ["65 ans"],
+    ["Dégénère en dix à quinze ans", "Pas d’AVK au long cours"],
+    "Âge",
+    "Avant 60 ans, la valve mécanique dure plus mais impose un AVK à vie.",
+    ("ESC/EACTS · Guidelines for the management of valvular heart disease, Eur Heart J 2021", "https://doi.org/10.1093/eurheartj/ehab395"), saisie=unique("+65 ans", "40 ans", "50 ans", "90 ans")))

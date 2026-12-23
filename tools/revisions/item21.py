@@ -385,3 +385,17 @@ C(Carte("v71-021-04", "021-04", "sante-publique", "Nutrition", "unique", 3,
     "Programme",
     "Le programme fixe aussi des repères sur le sel, l’alcool et l’activité physique, et soutient le Nutri-Score.",
     ("CUESP · Santé publique, référentiel du Collège universitaire des enseignants de santé publique, item 21", "https://www.cuesp.fr"), saisie=unique("+PNNS", "PMSI", "ONDAM", "PRADO")))
+C(Carte("v71-021-05", "021-07", "sante-publique", "Vivre sans handicap", "unique", 5,
+    "En France, à quel âge moyen arrive la première incapacité ?",
+    ["65 ans environ"],
+    ["Espérance de vie en bonne santé", "Hommes, femmes proches"],
+    "Âge",
+    "Les femmes vivent plus longtemps mais avec davantage d’années de gêne.",
+    ("CUESP · Santé publique, référentiel du Collège universitaire des enseignants de santé publique, item 21", "https://www.cuesp.fr"), saisie=unique("+65 ans environ", "45 ans environ", "75 ans environ", "85 ans environ")))
+C(Carte("v71-021-06", "021-07", "sante-publique", "Vie des femmes", "unique", 3,
+    "Combien d’années vit en moyenne une Française née aujourd’hui ?",
+    ["85 à 86 ans"],
+    ["Hommes : 80 ans", "Écart qui se réduit"],
+    "Durée",
+    "Les Françaises sont parmi les premières d’Europe.",
+    ("CUESP · Santé publique, référentiel du Collège universitaire des enseignants de santé publique, item 21", "https://www.cuesp.fr"), saisie=unique("+85 à 86 ans", "70 à 72 ans", "78 à 80 ans", "95 à 97 ans")))

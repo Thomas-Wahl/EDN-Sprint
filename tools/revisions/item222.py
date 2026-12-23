@@ -895,3 +895,10 @@ C(Carte("v70-222-43", "222-07", "sante-publique", "Risque cardiovasculaire", "un
     "Repère",
     "Courbe en U.",
     ("Yusuf S et al. · INTERHEART (Lancet 2004)", "https://doi.org/10.1016/S0140-6736(04)17018-9"), saisie=unique("+Moins de 6 heures", "Entre 7 et 8 heures", "7 heures exactement", "Aucune")))
+C(Carte("v71-222-01", "222-09", "prises-en-charge", "Objectif de poids", "unique", 3,
+    "Obèse hypertendu : quelle perte de poids abaisse déjà nettement la pression ?",
+    ["5 à 10 %"],
+    ["Objectif réaliste", "Six mois"],
+    "Perte",
+    "Environ 1 mmHg de moins par kilo perdu. Le diabète et l’apnée s’améliorent aussi.",
+    ("Collège national des enseignants de cardiologie · Référentiel", "https://www.sfcardio.fr"), saisie=unique("+5 à 10 %", "0,5 à 1 %", "40 à 50 %", "60 à 70 %")))

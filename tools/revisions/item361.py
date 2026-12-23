@@ -1129,3 +1129,10 @@ C(Carte("v70-361-36", "361-19", "sante-publique", "Luxation de l’épaule", "un
     "Santé publique",
     "Après 40 ans : coiffe.",
     ("SOFCOT · Société française de chirurgie orthopédique et traumatologique", "https://www.sofcot.fr"), saisie=unique("+Très élevé (> 50 %)", "Nul", "≈ 1 %", "≈ 5 %")))
+C(Carte("v71-361-01", "361-06", "signes", "Bosse de l’épaule", "unique", 4,
+    "Chute sur le moignon : que signifie le signe de la « touche de piano » ?",
+    ["Disjonction acromio-claviculaire"],
+    ["Mobile à la pression", "Cycliste, rugbyman"],
+    "Lésion",
+    "Radiographie des deux côtés, écharpe dans les formes peu déplacées.",
+    ("SOFCOT · Société française de chirurgie orthopédique et traumatologique", "https://www.sofcot.fr"), saisie=unique("+Disjonction acromio-claviculaire", "Luxation de l’épaule", "Fracture de l’humérus", "Rupture de coiffe")))

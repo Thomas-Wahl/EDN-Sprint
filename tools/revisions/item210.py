@@ -541,3 +541,17 @@ C(Carte("v71-210-06", "210-02", "imagerie", "Coquille d’œuf", "unique", 7,
     "Pneumoconiose",
     "Des opacités des sommets confluent en masses. Le risque de tuberculose et de cancer augmente.",
     ("Collège des enseignants de pneumologie (CEP) · Référentiel de pneumologie, item 210 Pneumopathies interstitielles diffuses", "https://cep.splf.fr"), saisie=unique("+Silicose", "Asbestose", "Stannose", "Bérylliose")))
+C(Carte("v71-210-07", "210-02", "imagerie", "Ganglions calcifiés", "unique", 7,
+    "Dans quelle pneumoconiose les ganglions des hiles ont-ils un liseré calcaire ?",
+    ["Silicose"],
+    ["Coquille d’œuf", "Mine, taille de pierre"],
+    "Pneumoconiose",
+    "Nodules des sommets, risque de tuberculose et de cancer. Tableau 25 du régime général.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel de pneumologie, item 210 Pneumopathies interstitielles diffuses", "https://cep.splf.fr"), saisie=unique("+Silicose", "Asbestose", "Bérylliose", "Sidérose")))
+C(Carte("v71-210-08", "210-02", "imagerie", "Aspect des hiles", "unique", 8,
+    "Quel aspect des calcifications ganglionnaires oriente vers la silice ?",
+    ["Coquille d’œuf"],
+    ["Liseré périphérique", "Sarcoïdose rarement"],
+    "Aspect",
+    "Le pop-corn évoque un hamartome, le rail des bronches dilatées.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel de pneumologie, item 210 Pneumopathies interstitielles diffuses", "https://cep.splf.fr"), saisie=unique("+Coquille d’œuf", "Pop-corn", "Rail", "Dendrites")))

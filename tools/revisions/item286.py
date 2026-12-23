@@ -712,7 +712,7 @@ C(Carte("v71-286-05", "286-02", "signes", "Siège de l’atteinte", "unique", 4,
     "Une diarrhée hydrique abondante vient plutôt du grêle.",
     ("CMIT · E. Pilly, ECN Pilly, diarrhées infectieuses et TIAC", "https://www.infectiologie.com"), saisie=unique("+Côlon", "Grêle", "Estomac", "Œsophage")))
 C(Carte("v71-286-06", "286-09", "mecanismes", "Secteur cellulaire", "unique", 5,
-    "Diarrhée, natrémie à 152, langue rôtie : quel secteur manque d’eau ?",
+    "Quel secteur se vide quand la natrémie monte ?",
     ["Intracellulaire"],
     ["Soif", "Hypernatrémie"],
     "Secteur",

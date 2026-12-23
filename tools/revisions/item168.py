@@ -883,3 +883,10 @@ C(Carte("v71-168-07", "168-12", "signes", "Durée d’une poussée", "unique", 3
     "Durée",
     "Les vésicules se rompent, une croûte se forme, la peau guérit sans marque.",
     ("CMIT · E. Pilly, ECN Pilly, item 168", "https://www.infectiologie.com"), saisie=unique("+7 à 10 jours", "24 heures", "3 semaines", "2 mois")))
+C(Carte("v71-168-08", "168-18", "prises-en-charge", "Vacciner après contact", "unique", 6,
+    "Après contact avec une varicelle, quel délai laisse le vaccin utile ?",
+    ["3 jours, au plus 5"],
+    ["Adulte sans antécédent", "Hors grossesse"],
+    "Délai",
+    "Femme enceinte non immunisée : ce sont les immunoglobulines, car le vaccin est vivant.",
+    ("HAS · Recommandation vaccinale contre le zona, place du vaccin Shingrix, 2024", "https://www.has-sante.fr"), saisie=unique("+3 jours, au plus 5", "24 heures au plus", "3 semaines", "2 mois")))

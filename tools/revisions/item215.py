@@ -803,7 +803,7 @@ C(Carte("v71-215-01", "215-04", "medicaments", "Injection avant l’hôpital", "
     "1 à 2 g chez l’adulte, 50 à 100 mg/kg chez l’enfant. On appelle le 15 en même temps.",
     ("DGS · Instruction relative à la prophylaxie des infections invasives à méningocoque, 2018", "https://solidarites.gouv.fr"), saisie=unique("+Ceftriaxone immédiate", "Ponction lombaire", "Scanner", "Corticoïdes oraux")))
 C(Carte("v71-215-02", "215-04", "maladies", "Purpura qui s’étend", "unique", 4,
-    "Tache de purpura de 4 mm grandissant à vue d’œil, 40 °C : quelle urgence ?",
+    "Quelle forme foudroyante d’infection à méningocoque nécrose la peau ?",
     ["Purpura fulminans"],
     ["Choc septique", "Méningocoque"],
     "Urgence",
@@ -817,7 +817,7 @@ C(Carte("v71-215-03", "215-04", "medicaments", "Prophylaxie des proches", "uniqu
     "La ceftriaxone en une injection est l’autre solution, notamment chez la femme enceinte.",
     ("DGS · Instruction relative à la prophylaxie des infections invasives à méningocoque, 2018", "https://solidarites.gouv.fr"), saisie=unique("+Ciprofloxacine", "Amoxicilline", "Azithromycine", "Cotrimoxazole")))
 C(Carte("v71-215-04", "215-04", "complications", "Glandes détruites", "unique", 8,
-    "Purpura fulminans, choc malgré le remplissage et les amines : quelles glandes saignent ?",
+    "Quelles glandes nécrose le syndrome de Waterhouse-Friderichsen ?",
     ["Surrénales"],
     ["Syndrome de Waterhouse-Friderichsen", "Hydrocortisone"],
     "Glandes",
@@ -845,7 +845,7 @@ C(Carte("v71-215-07", "215-04", "mecanismes", "Terrain immunitaire", "unique", 8
     "Sans complexe d’attaque membranaire, Neisseria survit. On vaccine largement ces patients.",
     ("DGS · Instruction relative à la prophylaxie des infections invasives à méningocoque, 2018", "https://solidarites.gouv.fr"), saisie=unique("+Complément terminal", "Déficit en IgE", "Agranulocytose", "Déficit en lymphocytes B isolé")))
 C(Carte("v71-215-08", "215-04", "signes", "Examen de la peau", "unique", 2,
-    "Nourrisson fiévreux en pyjama : quel geste évite de manquer un purpura ?",
+    "Que faire systématiquement avant de rassurer sur une fièvre d’enfant ?",
     ["Déshabiller entièrement"],
     ["Plis, fesses, plantes", "Lumière du jour"],
     "Geste",

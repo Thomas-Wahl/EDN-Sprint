@@ -463,3 +463,10 @@ C(Carte("v71-284-07", "284-02", "signes", "Symptôme obligatoire", "unique", 4,
     "Symptôme",
     "Sans elle, on parle de constipation, de diarrhée ou de ballonnement fonctionnels.",
     ("Lacy BE et al. Bowel disorders (Rome IV). Gastroenterology 2016;150:1393-407", "https://doi.org/10.1053/j.gastro.2016.02.031"), saisie=unique("+Douleur abdominale", "Ballonnement", "Glaires", "Fatigue")))
+C(Carte("v71-284-08", "284-02", "scores", "Familles du SII", "unique", 5,
+    "Combien de formes du SII distingue-t-on selon l’aspect des selles ?",
+    ["4"],
+    ["Constipation, diarrhée, mixte", "Échelle de Bristol"],
+    "Nombre",
+    "La dernière est inclassable. Le sous-type guide le traitement.",
+    ("Lacy BE et al. Bowel disorders (Rome IV). Gastroenterology 2016;150:1393-407", "https://doi.org/10.1053/j.gastro.2016.02.031"), saisie=unique("+4", "2", "6", "8")))

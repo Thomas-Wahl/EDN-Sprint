@@ -1482,3 +1482,17 @@ C(Carte("v71-348-03", "348-20", "prises-en-charge", "Voie d’abord", "unique", 
     "Voie",
     "La jugulaire interne droite est préférée. On évite la sous-clavière, qui expose à une sténose.",
     ("KDIGO · Acute Kidney Injury (2012)", "https://kdigo.org/guidelines/acute-kidney-injury/"), saisie=unique("+Cathéter veineux central", "Fistule artério-veineuse", "Voie périphérique", "Cathéter artériel")))
+C(Carte("v71-348-04", "348-20", "prises-en-charge", "Potassium rebelle", "unique", 5,
+    "Que faire d’une kaliémie à 7 qui résiste au traitement médical, sans urine ?",
+    ["Dialyse en urgence"],
+    ["Anurie", "ECG modifié"],
+    "Traitement",
+    "Gluconate de calcium et insuline-glucose ne font que gagner du temps.",
+    ("KDIGO · Acute Kidney Injury (2012)", "https://kdigo.org/guidelines/acute-kidney-injury/"), saisie=unique("+Dialyse en urgence", "Résine seule", "Sartan", "Restriction hydrique")))
+C(Carte("v71-348-05", "348-20", "seuils", "Seuil d’épuration", "unique", 5,
+    "Quelle kaliémie rebelle au traitement mène à la dialyse ?",
+    ["Plus de 6,5 mmol/L"],
+    ["Signes ECG", "Oligurie"],
+    "Kaliémie",
+    "Un potassium qui baisse sous traitement permet d’attendre.",
+    ("KDIGO · Acute Kidney Injury (2012)", "https://kdigo.org/guidelines/acute-kidney-injury/"), saisie=unique("+Plus de 6,5 mmol/L", "Plus de 4 mmol/L", "Plus de 5 mmol/L", "Plus de 10 mmol/L")))

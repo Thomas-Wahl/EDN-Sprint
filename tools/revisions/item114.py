@@ -886,3 +886,17 @@ C(Carte("v70-114-10", "114-20", "etiologies", "Exanthèmes", "unique", 7,
     "Étiologie",
     "Desquamation à J10.",
     ("Collège des enseignants en dermatologie de France (CEDEF) · Item 114, exanthème et érythrodermie", "https://www.sfdermato.org"), saisie=unique("+Choc toxique staphylococcique", "Rubéole", "Syphilis", "Dengue")))
+C(Carte("v71-114-01", "114-19", "signes", "Rougeurs confluentes", "unique", 5,
+    "Taches rouges qui se rejoignent, peau saine entre elles : quel type d’éruption ?",
+    ["Morbilliforme"],
+    ["Modèle : rougeole", "Médicaments aussi"],
+    "Type",
+    "La forme scarlatiniforme, elle, ne laisse aucun intervalle de peau saine.",
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Item 114, exanthème et érythrodermie", "https://www.sfdermato.org"), saisie=unique("+Morbilliforme", "Scarlatiniforme", "Roséoliforme", "Vésiculeuse")))
+C(Carte("v71-114-02", "114-19", "etiologies", "Virus et pénicilline", "unique", 4,
+    "Quel virus fait apparaître une éruption quand on donne de l’amoxicilline ?",
+    ["EBV"],
+    ["Mononucléose", "Pas une vraie allergie"],
+    "Virus",
+    "L’éruption survient chez une grande partie des patients et n’interdit pas l’antibiotique plus tard.",
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Item 114, exanthème et érythrodermie", "https://www.sfdermato.org"), saisie=unique("+EBV", "CMV", "Rougeole", "Parvovirus B19")))

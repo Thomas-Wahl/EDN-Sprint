@@ -32604,8 +32604,8 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 - 5 jours / 30 jours / 6 mois
 
 @ r61-v71-186-02
-= Éternuements au réveil toute l’année, literie ancienne : quel allergène ? ⇒ Acariens
-~ Quel allergène de poussière vit dans les matelas ?
+= Quel allergène de poussière vit dans les matelas ? ⇒ Acariens
+~ Éternuements au réveil toute l’année, literie ancienne : quel allergène ?
 ~ Enfant asthmatique mieux à la montagne qu’à la mer : quel allergène ?
 - Arachide / Ambroisie / Œuf
 
@@ -32616,14 +32616,14 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 - Platane mort / Palmier / Pin maritime
 
 @ r61-v71-186-04
-= Bouche qui gratte en croquant un fruit cru, printemps difficile : quel fruit ? ⇒ Pomme
-~ Quel fruit partage un allergène avec le pollen de bouleau ?
+= Quel fruit partage un allergène avec le pollen de bouleau ? ⇒ Pomme
+~ Bouche qui gratte en croquant un fruit cru, printemps difficile : quel fruit ?
 ~ Allergique au bouleau, tarte bien tolérée, fruit cru non : quel fruit ?
 - Melon / Ananas / Orange
 
 @ r61-v71-186-05
-= Infirmière allergique aux gants : quel fruit lui déconseiller ? ⇒ Banane
-~ Quel fruit exotique croise avec le latex ?
+= Quel fruit exotique croise avec le latex ? ⇒ Banane
+~ Infirmière allergique aux gants : quel fruit lui déconseiller ?
 ~ Spina bifida opéré dix fois, urticaire au ballon : quel fruit surveiller ?
 - Abricot / Framboise / Prune
 
@@ -32632,3 +32632,447 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quel pollen éclate sous l’orage et déclenche des crises d’asthme ?
 ~ Rhume des foins en juin, orage, première crise d’asthme : quel pollen ?
 - Platane / Olivier / Armoise
+
+@ r61-v71-154-04
+= Dans une pneumonie, qu’est-ce qui mène au scanner après trois jours d’antibiotique ? ⇒ Échec du traitement
+~ Quelle évolution d’une pneumonie justifie une imagerie en coupes ?
+~ Pneumonie à J3, 39 °C, oxygène en hausse : quel motif de scanner ?
+- Radiographie nette / Âge de 40 ans / Première pneumonie
+
+@ r61-v71-154-05
+= Combien de temps attendre avant la radiographie de contrôle d’une pneumonie du fumeur ? ⇒ 6 à 8 semaines
+~ Quand vérifier que l’opacité d’une pneumonie a disparu ?
+~ Homme de 62 ans, 40 paquets-années, guéri de sa pneumonie : contrôle dans combien de temps ?
+- 24 à 48 heures / 5 à 7 jours / 3 à 5 ans
+
+@ r61-v71-195-14
+= Dans quels pays la maladie de Horton est-elle la plus fréquente ? ⇒ Europe du Nord
+~ Où trouve-t-on le plus d’artérites à cellules géantes ?
+~ Congrès sur la maladie de Horton : quels pays apportent le plus de cas ?
+- Moyen-Orient / Japon / Bassin méditerranéen
+
+@ r61-v71-195-15
+= Combien de fois la maladie de Horton est-elle plus fréquente chez la femme ? ⇒ 2 à 3 fois
+~ Quel sex-ratio attendre dans l’artérite à cellules géantes ?
+~ Service de 40 patients atteints de Horton : combien de femmes par homme ?
+- 5 à 8 fois / 15 fois / 30 fois
+
+@ r61-v71-195-16
+= Quelle complication redoute-t-on avant tout dans la maladie de Horton ? ⇒ Cécité
+~ Que prévient la corticothérapie immédiate d’une artérite temporale ?
+~ Céphalée à 75 ans, voile passager devant un œil : que craindre ?
+- Paralysie faciale / Anosmie / Mutisme
+
+@ r61-v71-186-07
+= À quoi sert un test sanguin d’IgE mêlant plusieurs allergènes ? ⇒ Dépister une sensibilisation
+~ Que recherche un test multiallergénique ?
+~ Rhinite chronique, allergologue dans six mois : à quoi sert ce test sanguin ?
+- Mesurer l’histamine / Prédire le choc / Remplacer l’éviction
+
+@ r61-v71-186-08
+= Quel test d’allergie se lit sur l’avant-bras en quinze minutes ? ⇒ Prick-tests
+~ Quel examen reste utile si le dosage sanguin multiallergénique est négatif ?
+~ Rhinite de printemps, Phadiatop négatif : quel test demander ?
+- Test au froid / Test d’effort / Scratch à la craie
+
+@ r61-v71-186-09
+= Quel dosage sanguin identifie l’allergène précis ? ⇒ IgE spécifiques unitaires
+~ Que doser quand le mélange d’allergènes revient positif ?
+~ Mélange alimentaire positif chez un enfant : quel dosage dire s’il s’agit de l’œuf ?
+- Histamine sanguine / Complément / Précipitines
+
+@ r61-v71-168-08
+= Après contact avec une varicelle, quel délai laisse le vaccin utile ? ⇒ 3 jours, au plus 5
+~ Dans quel délai vacciner un adulte jamais malade qui a croisé une varicelle ?
+~ Instituteur sans antécédent, élève couvert de vésicules lundi : vacciner avant combien de jours ?
+- 10 à 15 jours / 1 mois / 6 mois
+
+@ r61-v71-176-04
+= Choléra : par quel mécanisme l’intestin perd-il autant d’eau ? ⇒ Sécrétion toxinique
+~ Comment une entérotoxine provoque-t-elle une diarrhée aqueuse ?
+~ Dix selles comme de l’eau de riz, 36,8 °C, crampes : quel mécanisme ?
+- Osmose par le lactose / Ischémie / Destruction des villosités
+
+@ r61-v71-176-05
+= Quel terme désigne la colique qui annonce une selle dysentérique ? ⇒ Épreintes
+~ Comment nomme-t-on les douleurs coliques qui cessent après la selle ?
+~ Selles glaireuses et sanglantes, douleur du flanc gauche avant chacune : quel mot ?
+- Borborygmes / Ballonnement / Hématémèse
+
+@ r61-v71-176-06
+= Diarrhée par toxine : quelle température attendre ? ⇒ Normale, pas de fièvre
+~ Le syndrome cholériforme s’accompagne-t-il de fièvre ?
+~ Voyageur, quinze selles liquides claires, tension basse : quelle température ?
+- Fièvre ondulante / Fièvre en plateau / Fièvre à 39 °C
+
+@ r61-v71-176-07
+= Quel virus cause la plupart des gastro-entérites hivernales de l’adulte ? ⇒ Norovirus
+~ Quel virus fait vomir tout un EHPAD en janvier ?
+~ Croisière, cent passagers qui vomissent en deux jours : quel virus ?
+- Astrovirus / Coronavirus / Rhinovirus
+
+@ r61-v71-176-08
+= Tension douloureuse du rectum avec envie constante : quel nom ? ⇒ Ténesme
+~ Quel mot traduit « j’ai toujours envie, mais rien ne sort » ?
+~ Rectite hémorragique, vingt passages aux toilettes pour rien : quel terme ?
+- Incontinence / Constipation / Météorisme
+
+@ r61-v71-161-22
+= Combien de sachets de fosfomycine reçoit un homme pour une cystite simple ? ⇒ Trois, à J1, J3, J5
+~ Quel rythme de prise suit la fosfomycine dans une cystite masculine ?
+~ Homme de 34 ans, brûlures mictionnelles, 36,9 °C, E. coli sensible : combien de prises ?
+- Dix, un par jour / Quatre, un par semaine / Six, sur deux jours
+
+@ r61-v71-161-23
+= Abcès prostatique de 3 cm laissé en place : combien de jours d’antibiotique ? ⇒ 21 jours
+~ Quelle durée d’antibiotique impose une collection de la prostate ?
+~ Prostatite, IRM montrant une collection de 32 mm, fièvre tombée : traiter combien de temps ?
+- 5 jours / 45 jours / 6 mois
+
+@ r61-v71-155-05
+= Furoncles en série dans une famille : quelle toxine du staphylocoque suspecter ? ⇒ Panton-Valentine
+~ Quelle leucocidine rend les staphylocoques si nécrosants ?
+~ Trois frères rugbymen, abcès à répétition, S. aureus : quelle toxine rechercher ?
+- Toxine érythrogène / Streptolysine O / Toxine botulique
+
+@ r61-v71-155-06
+= À quel endroit du corps se forme le plus souvent un anthrax ? ⇒ Nuque
+~ Où siègent d’habitude les furoncles groupés en placard ?
+~ Diabétique, placard dur percé de plusieurs points de pus sous le col : quel siège ?
+- Coude / Pubis / Oreille
+
+@ r61-v71-174-06
+= Quel parasite se dissémine quand on donne des corticoïdes à un migrant ? ⇒ Anguillule
+~ Contre quel ver donne-t-on de l’ivermectine avant les corticoïdes ?
+~ Antillais de 60 ans, dexaméthasone, puis choc et pneumonie : quel parasite ?
+- Ascaris / Douve / Filaire
+
+@ r61-v71-174-07
+= Quelle maladie parasitaire latino-américaine abîme le cœur ? ⇒ Chagas
+~ Quelle infection par Trypanosoma cruzi dépister chez un Bolivien ?
+~ Bolivienne de 45 ans, syncopes, bloc de branche droit : quelle maladie ?
+- Fièvre jaune / Dengue / Cysticercose
+
+@ r61-v71-174-08
+= Hématies petites avec ferritine normale chez un migrant : quel examen ? ⇒ Électrophorèse de l’hémoglobine
+~ Quel examen cherche une thalassémie ou une drépanocytose ?
+~ Syrien, VGM à 66 fL, ferritine à 120 : quel examen ?
+- Dosage du G6PD / Cytométrie / Caryotype
+
+@ r61-v71-167-01
+= Quel pourcentage d’enfants infectés par le VHB entre 1 et 5 ans le garde ? ⇒ Environ 30 %
+~ Quel risque de portage chronique après une hépatite B à 3 ans ?
+~ Garçon de 4 ans contaminé par son oncle : quel risque de chronicité ?
+- Environ 0,1 % / Environ 60 % / 100 %
+
+@ r61-v71-167-02
+= Chez quel patient l’hépatite E passe-t-elle à la chronicité ? ⇒ Immunodéprimé
+~ Quel terrain rend durable une infection par le virus E ?
+~ Greffé rénal, figatelle, transaminases hautes depuis six mois : quel terrain explique la durée ?
+- Végétarien / Obèse / Porteur sain
+
+@ r61-v71-167-03
+= Hépatite A : quelle part des malades garde le virus à vie ? ⇒ Aucune
+~ L’infection par le virus A peut-elle laisser un portage ?
+~ Jaunisse après des coquillages, IgM anti-VHA : quel risque de portage durable ?
+- 1 % environ / 20 % environ / 30 % environ
+
+@ r61-v71-167-04
+= Combien d’années sépare une infection C d’une cirrhose ? ⇒ 20 à 30 ans
+~ Quel temps met l’hépatite C pour détruire l’architecture du foie ?
+~ Seringues partagées dans sa jeunesse, sérologie C positive : cirrhose après combien d’années ?
+- 6 mois / 10 semaines / 80 ans
+
+@ r61-v71-167-05
+= Quel virus s’intègre à l’ADN de l’hépatocyte et provoque un cancer précoce ? ⇒ VHB
+~ Quel virus fait surveiller le foie avant même toute cirrhose ?
+~ Sénégalais de 38 ans, carcinome hépatocellulaire, foie non fibreux : quel virus ?
+- EBV / CMV / VIH
+
+@ r61-v71-167-06
+= Quel anticorps apparaît quand on guérit d’une hépatite B ? ⇒ Anti-HBs
+~ Quel marqueur protège après une hépatite B ou un vaccin ?
+~ Hépatite B il y a huit mois, Ag HBs négatif : quel anticorps attendre ?
+- Antigène HBe / Anti-VHC / Anti-LKM1
+
+@ r61-v71-167-07
+= Combien de temps sépare contamination et hépatite C aiguë ? ⇒ 6 à 8 semaines
+~ Quelle est l’incubation de l’hépatite C ?
+~ Partage de seringue le 1er mars : vers quand une hépatite C aiguë ?
+- 12 à 24 heures / 7 à 10 mois / 5 ans
+
+@ r61-v71-167-08
+= Hépatite C : quelle part des infectés élimine le virus sans traitement ? ⇒ 1 sur 4
+~ Quelle proportion guérit spontanément d’une hépatite C ?
+~ Anticorps anti-VHC positifs, ARN indétectable, jamais traité : fréquence de ce cas ?
+- 1 sur 50 / 1 sur 1 000 / 19 sur 20
+
+@ r61-v71-170-02
+= Quel bulletin français publie chaque année les recommandations aux voyageurs ? ⇒ BEH
+~ Quelle revue de Santé publique France guide la consultation du voyageur ?
+~ Départ au Laos dans un mois, vaccins à choisir : quelle publication ouvrir ?
+- Gazette officielle / Bulletin de l’Ordre / Livret thérapeutique
+
+@ r61-v71-170-03
+= Quel organisme international tient à jour les zones de transmission du paludisme ? ⇒ OMS
+~ Quelle agence des Nations unies publie les cartes d’endémie palustre ?
+~ Expatrié au Mozambique, carte internationale du paludisme : quelle source ?
+- FAO / UNESCO / FMI
+
+@ r61-v71-151-01
+= LCS clair, lymphocytes, glucose normal : quel type de méningite ? ⇒ Virale
+~ Quelle méningite laisse le sucre du LCS intact ?
+~ Fille de 20 ans, nuque raide en août, 150 lymphocytes, sucre normal : quel type ?
+- À cryptocoque / À listeria / À pneumocoque
+
+@ r61-v71-151-02
+= Antibiotique pris avant la ponction, LCS lymphocytaire au sucre bas : quelle hypothèse ? ⇒ Méningite bactérienne décapitée
+~ Comment nomme-t-on une méningite à pyogène modifiée par un antibiotique ?
+~ Amoxicilline depuis trois jours pour « angine », céphalées, LCS trouble : quelle hypothèse ?
+- Sclérose en plaques / Méningite chimique / Thrombophlébite
+
+@ r61-v71-151-03
+= Quel germe profite d’une brèche entre nez et méninges ? ⇒ Pneumocoque
+~ Quelle bactérie cause les méningites à répétition après une fracture de la base ?
+~ Accident il y a deux ans, nez qui goutte penché, deuxième méningite : quel germe ?
+- Gonocoque / Klebsiella / Streptocoque B
+
+@ r61-v71-151-04
+= Quelle bactérie des rongeurs donne méningite, ictère et mollets douloureux ? ⇒ Leptospire
+~ Quel agent attrape-t-on dans l’eau souillée par l’urine de rat ?
+~ Triathlète, fièvre, yeux rouges, créatinine à 280, jaunisse : quel agent ?
+- Coxiella / Francisella / Legionella
+
+@ r61-v71-155-07
+= Où gratter l’ongle pour trouver le champignon ? ⇒ Jonction avec l’ongle sain
+~ Quelle zone de l’ongle contient le plus de dermatophytes vivants ?
+~ Gros orteil jaune et épais, prélèvement prévu : où gratter ?
+- Pulpe / Sillon latéral / Dessus de l’ongle poncé
+
+@ r61-v71-170-04
+= À quelles heures l’anophèle pique-t-il ? ⇒ Du coucher au lever du soleil
+~ Pendant quelle partie des 24 heures se protéger du paludisme ?
+~ Safari au Kenya, dîner dehors puis nuit sous tente : quand se protéger ?
+- À midi seulement / En fin de matinée / À l’heure de la sieste
+
+@ r61-v71-170-05
+= Antimoustique et protection contre le soleil : que met-on d’abord ? ⇒ Crème solaire
+~ Quel produit met-on sur la peau avant l’antimoustique ?
+~ Plage le jour, terrasse au crépuscule, deux flacons : lequel d’abord ?
+- Répulsif sous les vêtements / Répulsif au coucher seulement / Un jour chacun
+
+@ r61-v71-170-06
+= Perméthrine et deltaméthrine : à quelle famille appartiennent-elles ? ⇒ Pyréthrinoïdes
+~ Quelle famille d’insecticides traite les toiles de lit antimoustiques ?
+~ Achat d’une moustiquaire avant le Gabon : quels insecticides vérifier ?
+- Néonicotinoïdes / Avermectines / Fongicides
+
+@ r61-v71-170-07
+= Comment s’habiller le soir en zone de paludisme ? ⇒ Longs et amples
+~ Quels vêtements gênent le mieux l’anophèle ?
+~ Terrasse au crépuscule à Dakar, valise ouverte : quels vêtements choisir ?
+- Noirs et courts / Mouillés / En dentelle
+
+@ r61-v71-170-08
+= Dès quel âge peut-on utiliser le DEET chez un enfant en zone à risque ? ⇒ 6 mois
+~ Quel âge minimal a-t-on pour un répulsif cutané ?
+~ Départ au Cameroun, bébé de 4 mois : répulsif à partir de quel âge ?
+- 1 mois / 3 ans / 8 ans
+
+@ r61-v71-170-09
+= Où l’anophèle pond-il ses œufs ? ⇒ Eaux calmes en zone rurale
+~ Quelle eau abrite les larves du vecteur du paludisme ?
+~ Village entouré de rizières, enfants fébriles : où naissent les moustiques ?
+- Vieux pneus / Égouts couverts / Glaciers
+
+@ r61-v71-174-09
+= Dans quel délai voir en bilan de santé un migrant nouvellement arrivé ? ⇒ 4 mois
+~ Quel délai après l’arrivée retient-on pour le premier bilan ?
+~ Famille afghane logée depuis septembre, en bonne santé : bilan avant quand ?
+- 1 semaine / 18 mois / 3 ans
+
+@ r61-v71-159-02
+= Comment chercher le bacille de Koch chez qui ne crache pas ? ⇒ Tubages gastriques à jeun
+~ Quel prélèvement du matin récupère les crachats avalés ?
+~ Enfant de 5 ans, caverne du lobe supérieur, pas de crachat : quel prélèvement ?
+- Coproculture / Biopsie du foie / Prélèvement de gorge
+
+@ r61-v71-159-03
+= Quelle infection guette le tailleur de pierre aux poumons empoussiérés ? ⇒ Tuberculose
+~ Quelle maladie infectieuse complique la silicose ?
+~ Ancien foreur, nodules des sommets, fièvre et sueurs : quelle infection ?
+- Coqueluche / Pneumocystose / Nocardiose
+
+@ r61-v71-159-04
+= Quel travailleur surveille-t-on par un test IGRA à l’embauche ? ⇒ Soignant
+~ Quel métier expose le plus au bacille de Koch en France ?
+~ Brancardier, patient bacillifère transporté sans masque : quel type de métier à risque ?
+- Boulanger / Coiffeur / Facteur
+
+@ r61-v71-180-04
+= Que vaut la dose quand on double la distance à une source ? ⇒ Quatre fois moins
+~ Comment varie la dose de rayons quand on passe de un à deux mètres ?
+~ Radiographie au lit, infirmier qui recule d’un mètre à deux : quel gain ?
+- Trois fois moins / Moitié plus / Cent fois moins
+
+@ r61-v71-180-05
+= Comment appelle-t-on la protection contre les rayonnements ionisants ? ⇒ Radioprotection
+~ Quel domaine repose sur la justification et l’optimisation ?
+~ Formation obligatoire de l’interne avant la scopie au bloc : quel thème ?
+- Photothérapie / Métrologie / Toxicologie
+
+@ r61-v71-192-05
+= Quel médicament prend-on à vie dans le lupus systémique ? ⇒ Hydroxychloroquine
+~ Quel antipaludique protège des poussées de lupus ?
+~ 24 ans, arthrites, érythème en ailes de papillon : quel traitement de fond ?
+- Ciclosporine / Aspirine à forte dose / Sulfasalazine
+
+@ r61-v71-192-06
+= Que met-on à jour avant de débuter un immunosuppresseur ? ⇒ Vaccins
+~ Quel statut contrôler avant une corticothérapie prolongée ?
+~ Rituximab prévu dans un mois : que rattraper avant ?
+- Dents de sagesse seules / Tatouages / Groupe HLA
+
+@ r61-v71-192-07
+= Quel médicament prévient la cystite hémorragique du cyclophosphamide ? ⇒ Mesna
+~ Quel produit associe-t-on au cyclophosphamide pour l’urothélium ?
+~ Perfusion de cyclophosphamide pour une vascularite : que mettre avec ?
+- Amifostine / Dexrazoxane / Glucarpidase
+
+@ r61-v71-192-08
+= Quelles cellules disparaissent du sang après rituximab ? ⇒ Lymphocytes B
+~ Quelles cellules portent le CD20 visé par le rituximab ?
+~ Vascularite à ANCA, deux perfusions d’anti-CD20 : quelles cellules sont détruites ?
+- Monocytes / Hématies / Mastocytes
+
+@ r61-v71-192-09
+= Contre quelle infection donne-t-on du cotrimoxazole avec les immunosuppresseurs ? ⇒ Pneumocystose
+~ Quelle infection fongique du poumon prévenir sous cyclophosphamide ?
+~ Prednisone 60 mg et rituximab, toux sèche sans prophylaxie : quelle infection ?
+- Mucormycose / Cryptosporidiose / Légionellose
+
+@ r61-v71-192-10
+= Comment appelle-t-on la phase qui suit l’induction dans une maladie auto-immune ? ⇒ Entretien
+~ Quel traitement prend le relais du traitement d’attaque ?
+~ Néphropathie lupique en rémission après six mois : quelle phase débute ?
+- Rattrapage / Urgence / Diagnostic
+
+@ r61-v71-194-02
+= Comment un livedo physiologique réagit-il à la chaleur ? ⇒ Il disparaît
+~ Que devient un livedo bénin dans un bain chaud ?
+~ Cuisses marbrées à la piscine, normales sous la douche : quelle réaction attendue ?
+- Il blanchit puis saigne / Il s’infiltre / Il brûle
+
+@ r61-v71-194-03
+= Quel comportement au chaud rend un livedo suspect ? ⇒ Il persiste
+~ Que fait un livedo racemosa quand la peau se réchauffe ?
+~ Marbrures en éclairs du tronc, été comme hiver : que font-elles au chaud ?
+- Il s’efface / Il suinte / Il desquame
+
+@ r61-v71-194-04
+= Quels anticorps chercher devant un livedo aux mailles irrégulières ? ⇒ Antiphospholipides
+~ Quels anticorps relient livedo, AVC jeune et fausses couches ?
+~ 35 ans, deux fausses couches, jambes marbrées en permanence : quels anticorps ?
+- Anti-transglutaminase / Anti-LKM1 / Anti-GBM
+
+@ r61-v71-195-17
+= Quel trouble de la vue annonce parfois une cécité dans la maladie de Horton ? ⇒ Diplopie
+~ Quel symptôme oculomoteur peut révéler une artérite temporale ?
+~ 77 ans, mal en mâchant, voit deux images depuis ce matin : quel signe d’alarme ?
+- Myodésopsies / Larmoiement / Halo coloré
+
+@ r61-v71-195-18
+= Quel aspect a la papille dans la neuropathie ischémique du Horton ? ⇒ Œdème pâle
+~ Que montre le fond d’œil d’une cécité par artérite géante ?
+~ Perte de vision brutale à 81 ans, CRP à 95 : quel aspect de la papille ?
+- Papille violette / Drusen / Papille double
+
+@ r61-v71-195-19
+= Œil aveugle par Horton : quelle réponse directe à la lumière ? ⇒ Abolie
+~ Que fait la pupille d’un œil au nerf optique infarci quand on l’éclaire ?
+~ Cécité droite soudaine, artère temporale dure : réflexe direct à droite ?
+- Lente mais complète / Douloureuse / Alternante
+
+@ r61-v71-195-20
+= Horton : au bout de combien de temps le second œil est-il menacé sans traitement ? ⇒ Quelques jours
+~ En combien de temps la cécité du Horton devient-elle bilatérale ?
+~ Œil gauche perdu hier par artérite, droit intact : quel délai pour agir ?
+- Deux à trois ans / Neuf mois / Dix ans
+
+@ r61-v71-161-24
+= Après un mois de sonde vésicale, quelle part des patients a des urines colonisées ? ⇒ Presque 100 %
+~ Quelle fréquence de colonisation chez un porteur de sonde au long cours ?
+~ Résident sondé depuis six semaines, ECBU positif sans fièvre : fréquence de ce résultat ?
+- Environ 1 % / Environ 10 % / Environ 60 %
+
+@ r61-v71-161-25
+= Quelle part des femmes très âgées en institution a des bactéries dans l’urine ? ⇒ Jusqu’à 50 %
+~ Combien de résidentes d’EHPAD ont une bactériurie asymptomatique ?
+~ Dépistage de cent résidentes de 88 ans : combien d’ECBU positifs ?
+- Environ 2 % / Environ 10 % / 100 %
+
+@ r61-v71-161-26
+= Urines malodorantes sans aucune plainte : que faire ? ⇒ Hydrater, sans ECBU
+~ Quelle conduite devant des urines troubles chez un résident en forme ?
+~ Aide-soignante signalant des urines foncées, résidente souriante, 36,8 °C : que faire ?
+- Antibiotique d’essai / Échographie rénale / Hospitalisation
+
+@ r61-v71-161-27
+= Femme enceinte, nitrites positifs sans symptôme : quel examen ? ⇒ ECBU
+~ Que demander quand la bandelette mensuelle d’une femme enceinte est positive ?
+~ 20 SA, leucocytes et nitrites « + », aucune brûlure : quel examen ?
+- PCR chlamydia / Protéinurie de 24 heures / NFS
+
+@ r61-v71-187-02
+= Quelle surinfection virale couvre l’eczéma de vésicules ombiliquées ? ⇒ Kaposi-Juliusberg
+~ Quel nom porte l’herpès étendu d’un enfant atopique ?
+~ Mère avec un bouton de fièvre, bébé eczémateux fébrile, érosions rondes : quelle complication ?
+- Érysipèle / Gale norvégienne / Pityriasis rosé
+
+@ r61-v71-187-03
+= Quel traitement urgent donner devant un eczéma herpeticum fébrile ? ⇒ Aciclovir IV
+~ Quel antiviral injecte-t-on dans une pustulose varioliforme ?
+~ 14 mois, eczéma couvert d’érosions en emporte-pièce, 39 °C : quel traitement ?
+- Ganciclovir / Ivermectine / Fluconazole
+
+@ r61-v71-187-04
+= Quelle longueur de crème traite la surface de deux mains ? ⇒ Une phalangette
+~ Quelle quantité de dermocorticoïde faut-il pour deux paumes d’adulte ?
+~ Mère qui étale « une pointe » de crème sur tout le bras : quelle mesure lui montrer ?
+- Trois gouttes / Une cuillère à soupe / Un grain de riz
+
+@ r61-v71-187-05
+= Quelle force de corticoïde local reste permise sur les paupières ? ⇒ Faible à modérée
+~ Quel niveau d’activité choisir pour un eczéma du visage de l’enfant ?
+~ Eczéma palpébral, ordonnance de clobétasol : quelle force aurait convenu ?
+- Maximale / Forte à très forte / Force inconnue
+
+@ r61-v71-187-06
+= Combien de fois par jour étale-t-on un dermocorticoïde ? ⇒ Une
+~ Quel rythme quotidien suffit pour un corticoïde local ?
+~ Eczéma des coudes, mère perdue dans les horaires : combien d’applications ?
+- Deux / Cinq / Huit
+
+@ r61-v71-187-07
+= Traiter deux fois par semaine une zone d’eczéma guérie : quel nom ? ⇒ Traitement proactif
+~ Quelle stratégie prévient un eczéma qui récidive aux mêmes endroits ?
+~ Plis des genoux guéris puis rouges chaque mois : quelle stratégie ?
+- Traitement homéopathique / Traitement de secours / Traitement d’épreuve
+
+@ r61-v71-187-08
+= Combien de temps laisse-t-on un enfant atopique dans son bain ? ⇒ 5 à 10 minutes
+~ Quelle durée de bain ménage une peau sèche ?
+~ Petit garçon eczémateux qui adore barboter : combien de temps au plus ?
+- 25 minutes / 1 minute / 40 minutes
+
+@ r61-v71-187-09
+= Quelle cytokine est la première cible du dupilumab ? ⇒ IL-4
+~ Sur le récepteur de quelle interleukine agit le dupilumab ?
+~ Eczéma sévère à 10 ans, injections toutes les deux semaines : quelle voie bloque-t-on ?
+- IL-1 / IL-12 / IL-36
+
+@ r61-v71-187-10
+= Quel effet oculaire suit un traitement par dupilumab ? ⇒ Conjonctivite
+~ Pourquoi demander « vos yeux piquent-ils ? » sous dupilumab ?
+~ Troisième injection de dupilumab, yeux rouges et collants : quel effet ?
+- Kératocône / Névrite / Ptosis

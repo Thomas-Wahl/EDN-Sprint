@@ -1205,3 +1205,17 @@ C(Carte("v71-075-06", "075-28", "prises-en-charge", "Après l’infarctus", "uni
     "Geste",
     "Substituts nicotiniques possibles dès l’unité de soins intensifs.",
     ("HAS 2014 · Arrêt de la consommation de tabac : du dépistage au maintien de l’abstinence", "https://www.has-sante.fr/jcms/c_1718021/fr/arret-de-la-consommation-de-tabac-du-depistage-individuel-au-maintien-de-l-abstinence-en-premier-recours"), saisie=unique("+Arrêt du tabac", "Régime sans sel", "Vitamine E", "Polyoméga-3")))
+C(Carte("v71-075-07", "075-26", "medicaments", "Varénicline", "unique", 5,
+    "À quel moment peut-on proposer la varénicline à un fumeur ?",
+    ["Dès la première intention"],
+    ["Remboursée", "Rêves agités, nausées"],
+    "Moment",
+    "Elle bloque et stimule partiellement les récepteurs nicotiniques. Elle augmente les chances d’arrêt.",
+    ("HAS 2014 · Arrêt de la consommation de tabac : du dépistage au maintien de l’abstinence", "https://www.has-sante.fr/jcms/c_1718021/fr/arret-de-la-consommation-de-tabac-du-depistage-individuel-au-maintien-de-l-abstinence-en-premier-recours"), saisie=unique("+Dès la première intention", "Après deux échecs", "À l’hôpital seulement", "Après 65 ans")))
+C(Carte("v71-075-08", "075-26", "medicaments", "Oreille et tabac", "unique", 4,
+    "Quelle valeur a l’acupuncture de l’oreille pour arrêter de fumer ?",
+    ["Efficacité non démontrée"],
+    ["Laser, hypnose aussi discutés", "Pas de remboursement"],
+    "Valeur",
+    "On n’interdit pas, mais on propose d’abord une aide qui a fait ses preuves.",
+    ("HAS 2014 · Arrêt de la consommation de tabac : du dépistage au maintien de l’abstinence", "https://www.has-sante.fr/jcms/c_1718021/fr/arret-de-la-consommation-de-tabac-du-depistage-individuel-au-maintien-de-l-abstinence-en-premier-recours"), saisie=unique("+Efficacité non démontrée", "Efficacité supérieure au patch", "Efficacité égale à la varénicline", "Efficacité prouvée chez la femme")))

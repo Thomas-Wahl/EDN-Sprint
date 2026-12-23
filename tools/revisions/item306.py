@@ -295,3 +295,17 @@ C(Carte("v71-306-05", "306-02", "maladies", "Tumeur de Krukenberg", "unique", 7,
     "Origine",
     "Métastases ovariennes, souvent bilatérales, d’un adénocarcinome à cellules en bague à chaton, gastrique surtout.",
     ("CNGOF · Référentiel de gynécologie-obstétrique, item 306 Tumeurs de l’ovaire", "https://www.cngof.fr"), saisie=unique("+Estomac", "Thyroïde", "Rein", "Poumon")))
+C(Carte("v71-306-06", "306-06", "prises-en-charge", "Torsion d’annexe", "unique", 4,
+    "Kyste ovarien tordu : quel geste sauve l’ovaire ?",
+    ["Cœlioscopie en urgence"],
+    ["Détorsion", "Avant six heures"],
+    "Geste",
+    "On détord même si l’ovaire est noir : il récupère souvent.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique, item 306 Tumeurs de l’ovaire", "https://www.cngof.fr"), saisie=unique("+Cœlioscopie en urgence", "Ponction sous échographie", "Contraception orale", "Antibiotiques")))
+C(Carte("v71-306-07", "306-06", "prises-en-charge", "But de la chirurgie", "unique", 6,
+    "Chirurgie d’un cancer ovarien avancé : que doit-il rester à la fin ?",
+    ["Aucun résidu macroscopique"],
+    ["Facteur pronostique majeur", "Centre expert"],
+    "Objectif",
+    "Si ce but est hors d’atteinte, on commence par la chimiothérapie.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique, item 306 Tumeurs de l’ovaire", "https://www.cngof.fr"), saisie=unique("+Aucun résidu macroscopique", "Un résidu de moins de 5 cm", "Le grand épiploon", "Un ovaire")))

@@ -1137,3 +1137,38 @@ C(Carte("v71-176-03", "176-16", "maladies", "Intoxication alimentaire", "unique"
     "Maladie",
     "L’antitoxine et la surveillance respiratoire sont urgentes. La déclaration est obligatoire.",
     ("ESPGHAN/ESPID 2014 · Gastro-entérite aiguë de l’enfant", "https://doi.org/10.1097/MPG.0000000000000375"), saisie=unique("+Botulisme", "Listériose", "Salmonellose", "Scombrotoxisme")))
+C(Carte("v71-176-04", "176-05", "mecanismes", "Eau de riz", "unique", 5,
+    "Choléra : par quel mécanisme l’intestin perd-il autant d’eau ?",
+    ["Sécrétion toxinique"],
+    ["Toxine sans lésion", "Eau et sel"],
+    "Mécanisme",
+    "La muqueuse reste intacte : pas de fièvre, pas de sang.",
+    ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Sécrétion toxinique", "Invasion de la muqueuse", "Malabsorption", "Accélération motrice")))
+C(Carte("v71-176-05", "176-05", "signes", "Douleur avant la selle", "unique", 4,
+    "Quel terme désigne la colique qui annonce une selle dysentérique ?",
+    ["Épreintes"],
+    ["Côlon gauche", "Soulagée par la selle"],
+    "Terme",
+    "Le ténesme, lui, est une tension du rectum avec envie permanente.",
+    ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Épreintes", "Ténesme", "Pyrosis", "Rectorragie")))
+C(Carte("v71-176-06", "176-05", "signes", "Température du choléra", "unique", 4,
+    "Diarrhée par toxine : quelle température attendre ?",
+    ["Normale, pas de fièvre"],
+    ["Muqueuse intacte", "Déshydratation"],
+    "Température",
+    "Une fièvre élevée fait penser à un germe invasif ou au paludisme.",
+    ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Normale, pas de fièvre", "Fièvre à 40 °C", "Fébricule du soir", "Fièvre tierce")))
+C(Carte("v71-176-07", "176-05", "etiologies", "Virus de l’hiver", "unique", 3,
+    "Quel virus cause la plupart des gastro-entérites hivernales de l’adulte ?",
+    ["Norovirus"],
+    ["Vomissements", "Collectivités"],
+    "Virus",
+    "Il résiste à la solution hydroalcoolique : on se lave les mains au savon.",
+    ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Norovirus", "Rotavirus", "Adénovirus", "Entérovirus")))
+C(Carte("v71-176-08", "176-05", "signes", "Envie sans selle", "unique", 4,
+    "Tension douloureuse du rectum avec envie constante : quel nom ?",
+    ["Ténesme"],
+    ["Syndrome rectal", "Tumeur du rectum"],
+    "Nom",
+    "Persistant, il fait faire un toucher rectal et une rectoscopie.",
+    ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Ténesme", "Épreintes", "Encoprésie", "Proctalgie fugace")))

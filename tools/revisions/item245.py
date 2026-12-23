@@ -909,3 +909,17 @@ C(Carte("v71-245-01", "245-12", "medicaments", "Hydrocortisone substitutive", "u
     "Dose",
     "15 à 25 mg par jour en 2 à 3 prises, la plus forte au lever ; ajouter la fludrocortisone dans la forme primitive.",
     ("SFE 2017 · Consensus sur l’insuffisance surrénale de l’adulte (Ann Endocrinol 2017)", "https://doi.org/10.1016/j.ando.2017.10.001"), saisie=unique("+15 à 25 mg", "100 à 200 mg", "1 à 2 mg", "60 à 80 mg")))
+C(Carte("v71-245-02", "245-25", "mecanismes", "Hérédité du bloc", "unique", 5,
+    "Deux parents sains, fille au bloc en 21-hydroxylase : quelle hérédité ?",
+    ["Autosomique récessive"],
+    ["Risque de 25 %", "Dépistage néonatal"],
+    "Hérédité",
+    "Une personne sur cinquante environ porte la mutation sans le savoir.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, insuffisance surrénale de l’enfant ; HAS PNDS hyperplasie congénitale des surrénales 2021", "https://www.has-sante.fr"), saisie=unique("+Autosomique récessive", "Autosomique dominante", "Liée à l’X", "Mitochondriale")))
+C(Carte("v71-245-03", "245-25", "etiologies", "Naissance difficile", "unique", 7,
+    "Masse du flanc et ictère après un accouchement traumatique : quel saignement ?",
+    ["Hémorragie surrénalienne"],
+    ["Gros bébé", "Échographie"],
+    "Saignement",
+    "L’échographie la distingue d’un neuroblastome : l’image régresse en quelques semaines.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, insuffisance surrénale de l’enfant ; HAS PNDS hyperplasie congénitale des surrénales 2021", "https://www.has-sante.fr"), saisie=unique("+Hémorragie surrénalienne", "Hémorragie du cordon", "Hématome sous-dural", "Hémorragie gastrique")))

@@ -1045,3 +1045,10 @@ C(Carte("v71-032-10", "032-05", "biologie", "Mère diabétique", "unique", 4,
     "Dosage",
     "L’insuline du bébé reste haute alors que le sucre maternel n’arrive plus.",
     ("HAS · Sortie de maternité après accouchement (2014)", "https://www.has-sante.fr"), saisie=unique("+Glycémie", "Bilirubine", "TSH", "Ammoniémie")))
+C(Carte("v71-032-11", "032-05", "signes", "Palpation du nouveau-né", "unique", 4,
+    "Aux plis de l’aine d’un nouveau-né, que recherche-t-on à chaque examen ?",
+    ["Pouls fémoraux"],
+    ["Coarctation de l’aorte", "Avant la sortie"],
+    "Pouls",
+    "Faibles ou absents alors que les pouls des bras sont forts : échographie cardiaque.",
+    ("HAS · Sortie de maternité après accouchement (2014)", "https://www.has-sante.fr"), saisie=unique("+Pouls fémoraux", "Pouls carotidiens", "Pouls tibiaux", "Pouls temporaux")))

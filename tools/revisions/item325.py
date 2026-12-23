@@ -1036,3 +1036,17 @@ C(Carte("v71-325-09", "325-11", "sante-publique", "Décès toxiques", "unique", 
     "Enquête",
     "La méthadone y figure souvent en tête, d’où la diffusion de la naloxone.",
     ("Code de la santé publique, articles R5121-150 et suivants (pharmacovigilance), R5132-97 et suivants (addictovigilance), R5212-1 et suivants (matériovigilance)", "https://www.legifrance.gouv.fr"), saisie=unique("+DRAMES", "OSIAP", "OPPIDUM", "ASOS")))
+C(Carte("v71-325-10", "325-11", "sante-publique", "Produits surveillés", "unique", 6,
+    "Quel type de substance relève du réseau d’addictovigilance ?",
+    ["Psychoactives"],
+    ["CEIP régionaux", "Abus, pharmacodépendance"],
+    "Type",
+    "Médicaments compris : prégabaline, tramadol, codéine.",
+    ("Code de la santé publique, articles R5121-150 et suivants (pharmacovigilance), R5132-97 et suivants (addictovigilance), R5212-1 et suivants (matériovigilance)", "https://www.legifrance.gouv.fr"), saisie=unique("+Psychoactives", "Anticancéreuses", "Vaccinales", "Cosmétiques")))
+C(Carte("v71-325-11", "325-11", "sante-publique", "Signaler un abus", "unique", 4,
+    "Un abus de médicament aux conséquences graves : quand le signaler ?",
+    ["Sans délai"],
+    ["Tout professionnel de santé", "CEIP"],
+    "Moment",
+    "Le portail national des signalements ou un simple appel suffit.",
+    ("Code de la santé publique, articles R5121-150 et suivants (pharmacovigilance), R5132-97 et suivants (addictovigilance), R5212-1 et suivants (matériovigilance)", "https://www.legifrance.gouv.fr"), saisie=unique("+Sans délai", "Sous 6 mois", "En fin d’année", "Après jugement")))

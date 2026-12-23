@@ -164,3 +164,10 @@ C(Carte("v71-140-02", "140-08", "sante-publique", "Procédure collégiale", "uni
     "Lien",
     "Son avis doit être libre. Le médecin en charge reste celui qui décide.",
     ("Loi n° 2016-87 du 2 février 2016 créant de nouveaux droits en faveur des malades et des personnes en fin de vie (Claeys-Leonetti)", "https://www.legifrance.gouv.fr"), saisie=unique("+Aucun", "Il est le chef de service", "Il est l’interne", "Il est le directeur")))
+C(Carte("v71-140-03", "140-08", "sante-publique", "Juge de l’hôpital", "unique", 7,
+    "Quel juge contrôle une décision d’arrêt des soins prise dans un CHU ?",
+    ["Tribunal administratif"],
+    ["Référé-liberté", "Service public"],
+    "Juge",
+    "En clinique privée, c’est le tribunal judiciaire. Le Conseil d’État juge en appel.",
+    ("Loi n° 2016-87 du 2 février 2016 créant de nouveaux droits en faveur des malades et des personnes en fin de vie (Claeys-Leonetti)", "https://www.legifrance.gouv.fr"), saisie=unique("+Tribunal administratif", "Tribunal de police", "Conseil de prud’hommes", "Cour d’assises")))

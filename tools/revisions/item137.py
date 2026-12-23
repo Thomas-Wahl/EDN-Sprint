@@ -325,3 +325,17 @@ C(Carte("v71-137-04", "137-05", "medicaments", "Voie nasale", "unique", 7,
     "Antalgique",
     "Il agit en quelques minutes et laisse le temps de poser la perfusion sous MEOPA.",
     ("ANSM · Codéine chez l’enfant : contre-indication avant 12 ans (2013)", "https://ansm.sante.fr"), saisie=unique("+Fentanyl", "Paracétamol", "Ibuprofène", "Lidocaïne")))
+C(Carte("v71-137-05", "137-05", "mecanismes", "Codéine et enfant", "unique", 7,
+    "Chez quels enfants la codéine peut-elle tuer après une amygdalectomie ?",
+    ["Métaboliseurs ultrarapides"],
+    ["CYP2D6", "Interdite avant 12 ans"],
+    "Enfants",
+    "Leur foie en fait de la morphine trop vite. Le tramadol passe par la même enzyme.",
+    ("ANSM · Codéine chez l’enfant : contre-indication avant 12 ans (2013)", "https://ansm.sante.fr"), saisie=unique("+Métaboliseurs ultrarapides", "Métaboliseurs lents", "Asthmatiques", "Obèses")))
+C(Carte("v71-137-06", "137-05", "complications", "Trop de morphine", "unique", 4,
+    "Quel accident mortel menace un enfant qui reçoit de la codéine ?",
+    ["Dépression respiratoire"],
+    ["Transformation en morphine", "Naloxone"],
+    "Accident",
+    "Somnolence et pupilles serrées précèdent l’arrêt de la respiration.",
+    ("ANSM · Codéine chez l’enfant : contre-indication avant 12 ans (2013)", "https://ansm.sante.fr"), saisie=unique("+Dépression respiratoire", "Hépatite", "Hémorragie digestive", "Rhabdomyolyse")))

@@ -235,3 +235,10 @@ C(Carte("v71-254-01", "254-03", "medicaments", "Folates avant la conception", "u
     "Dose",
     "Dose portée à 5 mg par jour en cas d’antécédent d’anomalie de fermeture du tube neural ou d’antiépileptique.",
     ("CNGOF · Référentiel de gynécologie-obstétrique, item 254 Besoins nutritionnels de la femme enceinte", "https://www.cngof.fr"), saisie=unique("+400 µg", "40 µg", "5 mg", "50 mg")))
+C(Carte("v71-254-02", "254-04", "complications", "Vitamine avant sucre", "unique", 5,
+    "Quelle encéphalopathie prévient la vitamine B1 chez une femme enceinte qui vomit ?",
+    ["Gayet-Wernicke"],
+    ["Confusion, ataxie, yeux", "Avant le glucose"],
+    "Encéphalopathie",
+    "On donne la vitamine B1 avant toute perfusion de glucose.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique, item 254 Besoins nutritionnels de la femme enceinte", "https://www.cngof.fr"), saisie=unique("+Gayet-Wernicke", "Encéphalopathie hépatique", "Encéphalite herpétique", "Encéphalopathie de Hashimoto")))

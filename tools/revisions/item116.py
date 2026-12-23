@@ -533,3 +533,17 @@ C(Carte("v71-116-01", "116-02", "mecanismes", "Médiateurs du prurit", "unique",
     "Médiateur",
     "Cette cytokine agit directement sur les nerfs sensitifs. Les antihistaminiques n’y peuvent rien.",
     ("CEDEF · Dermatologie, référentiel du Collège des enseignants en dermatologie de France, item 116 Prurit", "https://www.sfdermato.org"), saisie=unique("+IL-31", "IL-6", "IL-17", "IL-1")))
+C(Carte("v71-116-02", "116-02", "medicaments", "Prurit du foie", "unique", 6,
+    "Que valent les antihistaminiques contre le prurit d’une cholestase ?",
+    ["Peu d’efficacité"],
+    ["Colestyramine d’abord", "Histamine non en cause"],
+    "Valeur",
+    "On utilise colestyramine, rifampicine puis bézafibrate.",
+    ("CEDEF · Dermatologie, référentiel du Collège des enseignants en dermatologie de France, item 116 Prurit", "https://www.sfdermato.org"), saisie=unique("+Peu d’efficacité", "Efficacité complète", "Efficacité en une heure", "Efficacité prouvée chez l’enfant")))
+C(Carte("v71-116-03", "116-02", "mecanismes", "Cytokine du grattage", "unique", 9,
+    "Quelle interleukine déclenche le prurit de la dermatite atopique ?",
+    ["IL-31"],
+    ["Lymphocytes Th2", "Némolizumab"],
+    "Interleukine",
+    "Son récepteur est porté par les fibres nerveuses de la peau.",
+    ("CEDEF · Dermatologie, référentiel du Collège des enseignants en dermatologie de France, item 116 Prurit", "https://www.sfdermato.org"), saisie=unique("+IL-31", "IL-1", "IL-6", "IL-23")))

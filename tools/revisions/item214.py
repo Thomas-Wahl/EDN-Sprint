@@ -1126,3 +1126,17 @@ C(Carte("v71-214-05", "214-08", "biologie", "Correction du citrate", "unique", 8
     "Raison",
     "Le tube contient déjà un dixième de liquide.",
     ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+Dilution par l’anticoagulant", "Destruction des plaquettes", "Évaporation", "Erreur de lecture")))
+C(Carte("v71-214-06", "214-13", "signes", "Regarder la rétine", "unique", 5,
+    "Plaquettes à 8 G/L et maux de tête : quel examen ophtalmologique demander ?",
+    ["Fond d’œil"],
+    ["Hémorragies", "Scanner cérébral aussi"],
+    "Examen",
+    "Un saignement de la rétine annonce un risque pour le cerveau.",
+    ("HAS · PNDS purpura thrombopénique immunologique", "https://www.has-sante.fr"), saisie=unique("+Fond d’œil", "Champ visuel", "Lampe à fente", "Réfraction")))
+C(Carte("v71-214-07", "214-13", "complications", "Danger des plaquettes basses", "unique", 4,
+    "De quoi meurt-on dans une thrombopénie immunologique sévère ?",
+    ["Hémorragie intracrânienne"],
+    ["Moins de 10 G/L", "Âgé, anticoagulé"],
+    "Cause",
+    "Elle reste rare, moins d’un cas sur cent.",
+    ("HAS · PNDS purpura thrombopénique immunologique", "https://www.has-sante.fr"), saisie=unique("+Hémorragie intracrânienne", "Hémorragie digestive", "Infarctus", "Hémoptysie")))

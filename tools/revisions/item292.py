@@ -496,3 +496,10 @@ C(Carte("v70-292-13", "292-10", "sante-publique", "Compte rendu anatomopathologi
     "Santé publique",
     "R1 : microscopique.",
     ("Collège national des enseignants de cancérologie · Référentiel, item 292 Diagnostic des cancers", "https://www.e-cancer.fr"), saisie=unique("+Reste tumoral visible", "Marges saines", "Reste microscopique", "Deux ganglions atteints")))
+C(Carte("v71-292-01", "292-01", "signes", "Doigts bombés", "unique", 5,
+    "Des ongles en verre de montre apparus en trois mois évoquent quel cancer ?",
+    ["Bronchique"],
+    ["Syndrome paranéoplasique", "Douleurs des poignets"],
+    "Cancer",
+    "Avec des douleurs osseuses, on parle d’ostéoarthropathie hypertrophiante de Pierre Marie.",
+    ("Collège national des enseignants de cancérologie · Référentiel, item 292 Diagnostic des cancers", "https://www.e-cancer.fr"), saisie=unique("+Bronchique", "Colique", "Thyroïdien", "Prostatique")))

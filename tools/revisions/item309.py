@@ -1156,3 +1156,10 @@ C(Carte("v71-309-06", "309-06", "mecanismes", "Gène du rétinoblastome", "uniqu
     "Gène",
     "Sans ce frein, la cellule passe librement de G1 à S. Le TP53 est presque toujours perdu aussi.",
     ("IFCT · Référentiels cancer bronchique", "https://www.ifct.fr"), saisie=unique("+RB1", "MYCN", "TP63", "WT1")))
+C(Carte("v71-309-07", "309-06", "medicaments", "Petites cellules", "unique", 7,
+    "Poumon, petites cellules, stade étendu : quelle association en première ligne ?",
+    ["Chimio-immunothérapie"],
+    ["Platine, étoposide", "Anti-PD-L1"],
+    "Traitement",
+    "La tumeur fond vite puis rechute. La forme limitée reçoit chimiothérapie et radiothérapie.",
+    ("IFCT · Référentiels cancer bronchique", "https://www.ifct.fr"), saisie=unique("+Chimio-immunothérapie", "Chirurgie", "Radiothérapie seule", "Thérapie ciblée anti-EGFR")))

@@ -1078,3 +1078,10 @@ C(Carte("v71-331-01", "331-12", "prises-en-charge", "Arrêt par noyade", "unique
     "Premier geste",
     "L’arrêt est hypoxique : 5 insufflations initiales, puis compressions et insufflations 30/2. Ne pas chercher à vider l’eau.",
     ("ERC, 2021", "https://doi.org/10.1016/j.resuscitation.2021.02.010"), saisie=unique("+5 insufflations", "Massage seul pendant 5 minutes", "Manœuvre de Heimlich", "Trois chocs électriques")))
+C(Carte("v71-331-02", "331-13", "seuils", "CO2 et espoir", "unique", 7,
+    "Après vingt minutes de RCP, quelle EtCO2 annonce un échec ?",
+    ["Moins de 10 mmHg"],
+    ["Capnographie", "Un argument parmi d’autres"],
+    "EtCO2",
+    "Une remontée brutale signale au contraire la reprise d’une circulation.",
+    ("ERC 2021 · Réanimation avancée de l’adulte", "https://doi.org/10.1016/j.resuscitation.2021.02.010"), saisie=unique("+Moins de 10 mmHg", "Moins de 40 mmHg", "Moins de 60 mmHg", "Plus de 45 mmHg")))

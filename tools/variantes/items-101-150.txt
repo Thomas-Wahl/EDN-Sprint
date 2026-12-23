@@ -771,9 +771,9 @@ x Une primo-infection par le VIH est hors de cause ⇄ Une primo-infection par l
 - Du thalamus au cortex / Du sinus au palais / Du chiasma à l’œil
 
 @ r61-v70-101-43
-= PFP idiopathique : à quel délai imager faute de récupération ? ⇒ Après 6 mois
-~ Quand une absence totale de récupération impose-t-elle une IRM ?
-~ Paralysie a frigore qui n’évolue pas : quel délai maximal avant IRM ?
+= PFP idiopathique sans récupération : à quel délai refaire l’IRM ? ⇒ Après 6 mois
+~ Première IRM normale, visage toujours paralysé : quand répéter l’examen ?
+~ Paralysie a frigore qui n’évolue pas : quand prévoir une seconde IRM ?
 - Après 10 jours / Après 3 ans / Après 10 ans
 
 @ r61-v70-101-44
@@ -23524,8 +23524,8 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 - 0 / 5 / 6
 
 @ r61-v71-107-12
-= Patient sous halopéridol qui piétine et ne tient pas assis : quel effet ? ⇒ Akathisie
-~ Quel effet des neuroleptiques donne une impossibilité de rester en place ?
+= Quel effet des neuroleptiques donne une impossibilité de rester en place ? ⇒ Akathisie
+~ Patient sous halopéridol qui piétine et ne tient pas assis : quel effet ?
 ~ Neuroleptique augmenté lundi, marche incessante mercredi : quel effet indésirable ?
 - Tremblement essentiel / Hypersialorrhée / Syndrome malin
 
@@ -23534,3 +23534,321 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Au bout de combien de temps la plaque de Lapeyronie est-elle stabilisée ?
 ~ Verge coudée et douloureuse depuis quatre mois : quand envisager l’opération ?
 - Environ 2 semaines / Environ 5 ans / Environ 10 ans
+
+@ r61-v71-101-13
+= Dans une paralysie faciale, où part l’œil quand le patient veut le fermer ? ⇒ En haut, globe révulsé
+~ Quel mouvement du globe dévoile une paupière qui ne ferme plus ?
+~ Femme au visage tombant, blanc de l’œil visible paupière mi-close : où est la pupille ?
+- Au centre, immobile / En rotation / En bas et en dehors
+
+@ r61-v71-101-14
+= Une lésion du pont touche le noyau facial : quel oculomoteur est son voisin ? ⇒ VI
+~ Autour du noyau de quel nerf s’enroulent les fibres faciales ?
+~ Paralysie faciale et œil qui ne va plus en dehors, du même côté : quel nerf ?
+- II / IX / XI
+
+@ r61-v71-101-15
+= Entre le nez et la commissure, quel relief s’estompe dans une paralysie faciale ? ⇒ Pli nasogénien
+~ Quel relief de la joue compare-t-on des deux côtés du visage ?
+~ Photo de face, bouche tirée à gauche, joue droite lisse : quel relief manque ?
+- Fossette mentonnière / Pli frontal / Lobule
+
+@ r61-v71-101-16
+= Dans une atteinte du VII, comment est le sillon entre nez et lèvre ? ⇒ Effacé
+~ Que devient le relief nasogénien du côté du facial lésé ?
+~ Coma, visage au repos, joue qui se gonfle à l’expiration : sillon nasogénien comment ?
+- Dévié en haut / Double / Accentué
+
+@ r61-v71-140-03
+= Quel juge contrôle une décision d’arrêt des soins prise dans un CHU ? ⇒ Tribunal administratif
+~ Devant quel tribunal conteste-t-on une décision médicale d’un hôpital public ?
+~ Parents saisissant la justice en urgence contre un service de réanimation : quel juge ?
+- Tribunal de commerce / Conseil constitutionnel / Cour des comptes
+
+@ r61-v71-101-17
+= Paralysie faciale typique au premier jour : quelle imagerie en urgence ? ⇒ Aucune
+~ Quelle imagerie faut-il avant de donner les corticoïdes d’une paralysie a frigore ?
+~ Réveil avec la bouche déviée, front lisse, tympan normal : quelle imagerie aux urgences ?
+- Panoramique dentaire / Échographie parotidienne / Artériographie
+
+@ r61-v71-101-18
+= Quelle maladie infectieuse paralyse parfois les deux nerfs faciaux ? ⇒ Borréliose de Lyme
+~ Quelle infection transmise par les tiques atteint le nerf facial ?
+~ Forestier, tache rouge en août, visage figé des deux côtés en octobre : quelle maladie ?
+- Brucellose / Rage / Leptospirose
+
+@ r61-v71-101-19
+= À l’IRM injectée, à quoi ressemble le nerf dans une paralysie a frigore ? ⇒ Rehaussement linéaire
+~ Quelle prise de contraste du nerf VII rassure à l’IRM ?
+~ IRM à trois semaines d’une paralysie faciale : quel aspect du nerf attendre ?
+- Kyste / Rupture du nerf / Prise de contraste annulaire
+
+@ r61-v71-150-01
+= Quel médicament soulage la douleur d’une otite, avec ou sans antibiotique ? ⇒ Paracétamol
+~ Quel antalgique accompagne le traitement d’une otite de l’enfant ?
+~ Fille de 4 ans, tympan rouge bombé, pleurs la nuit : que donner contre la douleur ?
+- Morphine / Kétoprofène injectable / Tramadol
+
+@ r61-v71-150-02
+= Otite avec yeux collés de pus : quelle bactérie en cause ? ⇒ Haemophilus influenzae
+~ Quelle bactérie associe otite et conjonctivite purulente ?
+~ 18 mois, crèche, paupières collées, tympan bombé : quel germe ?
+- Moraxella / Streptocoque B / Staphylocoque blanc
+
+@ r61-v71-101-20
+= Masse dure de la parotide avec visage paralysé : quel prélèvement sans ouvrir ? ⇒ Cytoponction
+~ Quel geste à l’aiguille analyse une tumeur parotidienne ?
+~ Tuméfaction prétragienne depuis six mois, commissure tombante : quel prélèvement ?
+- Frottis buccal / Lavage canalaire / Biopsie de lèvre
+
+@ r61-v71-114-01
+= Taches rouges qui se rejoignent, peau saine entre elles : quel type d’éruption ? ⇒ Morbilliforme
+~ Quel exanthème laisse des espaces de peau normale entre des plaques rouges ?
+~ Plaques rouges du visage puis du tronc, séparées par de la peau saine : quel type ?
+- Purpurique / Urticarienne / Bulleuse
+
+@ r61-v71-114-02
+= Quel virus fait apparaître une éruption quand on donne de l’amoxicilline ? ⇒ EBV
+~ Quelle infection virale se démasque sous pénicilline A ?
+~ Étudiant, angine et grosse rate, corps rouge au sixième jour d’antibiotique : quel virus ?
+- HSV / VZV / Rotavirus
+
+@ r61-v71-147-07
+= Fièvre après un séjour en Afrique tropicale : quelle maladie écarter le jour même ? ⇒ Paludisme à P. falciparum
+~ Quelle parasitose fébrile est une urgence au retour des tropiques ?
+~ Mission au Bénin terminée il y a deux semaines, 40 °C, vomit : que craindre d’abord ?
+- Bilharziose / Leishmaniose / Amibiase
+
+@ r61-v71-147-08
+= Enfant en forme mais toujours fiévreux : au bout de combien de jours le revoir ? ⇒ 3 jours
+~ Quelle durée de fièvre isolée fait réexaminer un enfant ?
+~ 2 ans, 38,9 °C, joue et boit bien, examen normal : revoir quand ?
+- 6 heures / 10 jours / 1 mois
+
+@ r61-v71-147-09
+= Quel nodule douloureux de la pulpe signe parfois une endocardite ? ⇒ Faux panaris d’Osler
+~ Comment nomme-t-on les nodosités douloureuses des doigts dans l’endocardite ?
+~ Fièvre traînante, souffle mitral, bout du doigt rouge et sensible deux jours : quel signe ?
+- Nodule de Bouchard / Verrue / Kyste mucoïde
+
+@ r61-v71-147-10
+= Enfant fiévreux mais souriant : quel traitement donner ? ⇒ Aucun, s’il est confortable
+~ Que vise-t-on quand on traite la fièvre d’un enfant ?
+~ 4 ans, 38,7 °C, court partout ; mère inquiète du chiffre : que conseiller ?
+- Suppositoire systématique / Enveloppement humide / Ibuprofène à jeun
+
+@ r61-v71-147-11
+= Combien d’heures séparent deux doses de paracétamol chez un enfant ? ⇒ 6 heures
+~ Quel espacement garder entre deux doses de 15 mg/kg de paracétamol ?
+~ Dose donnée à 14 h, fièvre remontée à 17 h : à quel intervalle redonner ?
+- 30 minutes / 3 heures / 12 heures
+
+@ r61-v71-130-04
+= Quelle équipe se déplace auprès d’un vieillard hospitalisé en orthopédie ? ⇒ Équipe mobile de gériatrie
+~ Quelle équipe conseille le chirurgien sur un patient de 88 ans fragile ?
+~ Fracture du col, confusion, huit médicaments, service d’orthopédie : quelle équipe appeler ?
+- Équipe de nuit / Équipe de rééducation cardiaque / Équipe de soins dentaires
+
+@ r61-v71-130-05
+= Quelle mesure simple évite qu’une hospitalisation rende dépendant ? ⇒ Mobilisation précoce
+~ Que faire dès le lendemain pour préserver l’autonomie d’un vieillard hospitalisé ?
+~ Pneumonie à 86 ans, au lit depuis cinq jours : quelle mesure a manqué ?
+- Contention / Couches préventives / Repas mixés
+
+@ r61-v71-130-06
+= Que passe-t-on en revue avec les critères STOPP/START ? ⇒ Ordonnance
+~ Quel document du sujet âgé révise-t-on avec STOPP/START ?
+~ Onze médicaments à 84 ans, deux chutes : que réviser avec l’outil adapté ?
+- Régime alimentaire / Testament / Carnet de vaccination
+
+@ r61-v71-132-01
+= Quelles fonctions baissent en premier dans une dégénérescence frontotemporale ? ⇒ Exécutives
+~ Quel syndrome cognitif ouvre la variante comportementale ?
+~ Notaire de 57 ans, ne sait plus organiser, retient tout : quelles fonctions sont touchées ?
+- Olfactives / Auditives / Arithmétiques seules
+
+@ r61-v71-132-02
+= Où l’IRM montre-t-elle la perte de volume dans une DLFT ? ⇒ Frontale et temporale antérieure
+~ Quels lobes s’atrophient dans la dégénérescence frontotemporale ?
+~ 58 ans, familier, glouton, IRM demandée : quelle atrophie attendre ?
+- Du tronc cérébral / Du corps calleux / Du bulbe
+
+@ r61-v71-132-03
+= Quelle maladie du motoneurone accompagne certaines démences frontales ? ⇒ SLA
+~ Quelle maladie neuromusculaire partage le gène C9orf72 avec la DLFT ?
+~ Homme apathique, langue qui fascicule, mains maigres : quelle maladie associée ?
+- Myopathie de Duchenne / Poliomyélite / Neuropathie diabétique
+
+@ r61-v71-108-01
+= Quel examen d’imagerie explore en premier une plainte de mémoire confirmée ? ⇒ IRM cérébrale
+~ Quelle imagerie du cerveau fait partie du bilan d’une démence ?
+~ Femme de 74 ans, MMSE à 22, oublis depuis un an : quelle imagerie ?
+- Myélographie / Radiographie du crâne / Scintigraphie osseuse
+
+@ r61-v71-108-02
+= La TEP au FDG mesure quelle activité du cerveau ? ⇒ Métabolisme du glucose
+~ Que révèle un traceur sucré dans une démence atypique ?
+~ 58 ans, langage perturbé, IRM normale, TEP demandée : que mesure-t-elle ?
+- Protéine tau / Fer cérébral / Température du cortex
+
+@ r61-v71-108-03
+= Quel score cote de 0 à 4 l’atrophie de l’hippocampe à l’IRM ? ⇒ Scheltens
+~ Avec quelle échelle visuelle juge-t-on le lobe temporal interne ?
+~ Compte rendu d’IRM : « atrophie hippocampique grade 3 ». De quelle échelle ?
+- Fisher / Spetzler / Marshall
+
+@ r61-v71-108-04
+= Quelle région consomme le moins de glucose dans la maladie d’Alzheimer ? ⇒ Temporopariétale
+~ Où la TEP montre-t-elle un hypométabolisme dans l’Alzheimer ?
+~ Troubles de mémoire et de l’orientation, TEP au FDG : quelle région sera pâle ?
+- Du tronc cérébral / Thalamique / Sensitivomotrice
+
+@ r61-v71-108-05
+= Dans quel plan regarde-t-on l’hippocampe à l’IRM ? ⇒ Coronal
+~ Quelle orientation de coupe montre le mieux les hippocampes ?
+~ Demande d’IRM pour suspicion d’Alzheimer : quelle coupe préciser ?
+- Tangentiel / Panoramique / Curviligne
+
+@ r61-v71-108-06
+= Quelle séquence d’IRM révèle de vieux microsaignements ? ⇒ T2*
+~ Sur quelle séquence l’hémosidérine fait-elle des points noirs ?
+~ Hématome lobaire à 80 ans, angiopathie amyloïde suspectée : quelle séquence ?
+- T1 sans injection / Tractographie / Spectroscopie
+
+@ r61-v71-115-02
+= Quel mot désigne une réaction de la peau à un médicament ? ⇒ Toxidermie
+~ Comment appelle-t-on une éruption d’origine médicamenteuse ?
+~ Plaques rouges au neuvième jour d’amoxicilline : quel terme écrire ?
+- Pyodermite / Dermite irritative / Lucite
+
+@ r61-v71-137-05
+= Chez quels enfants la codéine peut-elle tuer après une amygdalectomie ? ⇒ Métaboliseurs ultrarapides
+~ Quel profil génétique du CYP2D6 rend la codéine dangereuse ?
+~ Garçon de 5 ans, sirop codéiné, retrouvé sans souffle la nuit : quel profil ?
+- Hétérozygotes du CFTR / Déficitaires en G6PD / Allergiques au lait
+
+@ r61-v71-137-06
+= Quel accident mortel menace un enfant qui reçoit de la codéine ? ⇒ Dépression respiratoire
+~ De quoi meurt un enfant surdosé en opioïde ?
+~ 4 ans, sirop antitussif opiacé, pupilles en tête d’épingle : que craindre ?
+- Convulsion fébrile / Insuffisance rénale / Choc allergique
+
+@ r61-v71-132-04
+= Quelle allure prend le déclin d’une démence vasculaire ? ⇒ Par paliers
+~ Comment s’aggrave un trouble cognitif lié aux infarctus cérébraux ?
+~ Hypertendu, trois AVC, à chaque fois un cran plus bas : quelle évolution ?
+- En dents de scie / Vers l’amélioration / Par crises d’une heure
+
+@ r61-v71-132-05
+= Quelle démence change le caractère avant la mémoire ? ⇒ Fronto-temporale
+~ Quelle démence du sujet jeune passe d’abord pour une dépression ?
+~ Institutrice de 55 ans, propos crus, indifférente au deuil de sa sœur : quelle démence ?
+- Éthylique / Parkinsonienne / À prions
+
+@ r61-v71-105-10
+= Convulsions prolongées : quelle lésion musculaire menace le rein ? ⇒ Rhabdomyolyse
+~ Quelle destruction musculaire suit des crises qui durent ?
+~ Quarante minutes de crise, urines couleur porto, CPK à 30 000 : quelle complication ?
+- Dystrophie / Tendinite / Syndrome de Volkmann
+
+@ r61-v71-105-11
+= Convulsions qui résistent au clonazépam : après combien de minutes passer à la suite ? ⇒ 10 à 15 minutes
+~ Quel temps laisse-t-on à la benzodiazépine avant un autre antiépileptique ?
+~ Clonazépam injecté à 8 h, crise toujours présente : vers quel délai changer de ligne ?
+- 30 secondes / 45 à 60 minutes / 12 heures
+
+@ r61-v71-105-12
+= Combien d’injections de clonazépam au plus avant de passer à un autre antiépileptique ? ⇒ 2
+~ Combien de fois peut-on injecter une benzodiazépine dans un état de mal ?
+~ Crise persistante après un premier milligramme de clonazépam : combien de doses en tout ?
+- 3 / 5 / 8
+
+@ r61-v71-105-13
+= Que fait-on quand deux antiépileptiques n’arrêtent pas les convulsions ? ⇒ Anesthésie générale
+~ Quel traitement de réanimation stoppe un état de mal réfractaire ?
+~ Clonazépam deux fois, puis lévétiracétam, crise toujours là : quelle étape ?
+- Régime cétogène / Hypothermie seule / Chirurgie de l’épilepsie
+
+@ r61-v71-105-14
+= Quelle benzodiazépine le SAMU injecte-t-il dans un état de mal ? ⇒ Clonazépam
+~ Quelle benzodiazépine intraveineuse arrête une crise qui dure ?
+~ Crise de huit minutes, perfusion posée : que préparer dans la seringue ?
+- Prazépam / Alprazolam / Clorazépate oral
+
+@ r61-v71-105-15
+= Quel barbiturique injecte-t-on quand la benzodiazépine a échoué ? ⇒ Phénobarbital
+~ Quel vieil antiépileptique garde une place en deuxième ligne d’un état de mal ?
+~ Épileptique allergique à la phénytoïne, deux doses de clonazépam : quel barbiturique ?
+- Méthohexital / Butobarbital / Sécobarbital
+
+@ r61-v71-116-02
+= Que valent les antihistaminiques contre le prurit d’une cholestase ? ⇒ Peu d’efficacité
+~ Pourquoi la cétirizine déçoit-elle dans une cirrhose biliaire ?
+~ Cholangite biliaire, se gratte la nuit, demande de la cétirizine : que valent ces comprimés ?
+- Efficacité durable / Efficacité sur l’ictère / Efficacité doublée le soir
+
+@ r61-v71-116-03
+= Quelle interleukine déclenche le prurit de la dermatite atopique ? ⇒ IL-31
+~ Quelle cytokine surnomme-t-on « cytokine du prurit » ?
+~ Prurigo nodulaire traité par némolizumab : quelle interleukine est bloquée ?
+- IL-10 / IL-12 / IL-2
+
+@ r61-v71-129-02
+= Quel nom portent les bosses osseuses au bout des doigts dans l’arthrose ? ⇒ Nodules d’Heberden
+~ Quels nodules déforment les dernières articulations des doigts ?
+~ Femme de 66 ans, mère aux mêmes mains, bosses près des ongles : quel nom ?
+- Nodules d’Osler / Kystes synoviaux / Nodules de Dupuytren
+
+@ r61-v71-129-03
+= Arthrose des 2ᵉ et 3ᵉ métacarpophalangiennes : quelle maladie chercher ? ⇒ Hémochromatose
+~ Quelle surcharge abîme les articulations de la « poignée de main » ?
+~ Homme de 52 ans, poignée de main douloureuse, fatigue, diabète : quelle maladie ?
+- Psoriasis / Acromégalie / Ochronose
+
+@ r61-v71-129-04
+= Quelle image dessine l’arthrose érosive des doigts sur la radiographie ? ⇒ Ailes de mouette
+~ À quoi ressemble une interphalangienne rongée en son centre ?
+~ Doigts rouges et raides, CRP normale, érosions centrales : quelle image ?
+- Oreille de Mickey / Tasse et soucoupe / Verre de montre
+
+@ r61-v71-131-03
+= Trois semaines après une chute, un vieillard ralentit : quel saignement chercher ? ⇒ Hématome sous-dural chronique
+~ Quel saignement cérébral se révèle des semaines après un choc léger ?
+~ 83 ans, sous apixaban, tombé en novembre, confus à Noël : que chercher ?
+- Anévrisme rompu / Cavernome / Hémorragie du cervelet
+
+@ r61-v71-131-04
+= Quelle image attendre devant marche magnétique, fuites et oublis ? ⇒ Gros ventricules
+~ Que montre le scanner d’une hydrocéphalie à pression normale ?
+~ 76 ans, petits pas collés, urines qui échappent, lent : que montre le scanner ?
+- Selle turcique vide / Sillons élargis seulement / Hématome du thalamus
+
+@ r61-v71-135-01
+= Quelle loi oblige à évaluer et à traiter toute douleur ? ⇒ Loi du 4 mars 2002
+~ Droits des malades, soulagement compris : quelle loi les fixe ?
+~ Patient opéré laissé sans antalgique : quelle loi rappeler à l’équipe ?
+- Loi HPST de 2009 / Loi Évin de 1991 / Loi Leonetti
+
+@ r61-v71-135-02
+= Quel comité de l’hôpital organise la lutte contre la douleur ? ⇒ CLUD
+~ Quel sigle désigne le comité de lutte contre la douleur ?
+~ Infirmière proposant un protocole d’antalgie à la clinique : quel comité saisir ?
+- CHSCT / CPP / COMEDIMS
+
+@ r61-v71-110-02
+= Quelle proportion d’hommes d’âge moyen a des apnées au moins modérées ? ⇒ 10 à 20 %
+~ Combien d’hommes de 50 ans sont concernés par un SAOS modéré à sévère ?
+~ Entreprise de cent chauffeurs quinquagénaires : quelle part d’apnéiques attendre ?
+- 1 à 2 % / 30 à 50 % / 95 %
+
+@ r61-v71-110-03
+= Quel score STOP-BANG fait suspecter des apnées ? ⇒ 3
+~ À partir de combien de « oui » au STOP-BANG explore-t-on le sommeil ?
+~ Ronfle, hypertendu, 54 ans, IMC à 31 : quel seuil du questionnaire est dépassé ?
+- 0 / 10 / 15
+
+@ r61-v71-110-04
+= Combien d’apnées et hypopnées par heure définissent une forme sévère ? ⇒ 30
+~ Quel IAH mène à la pression positive continue sans autre critère ?
+~ Polygraphie : 42 événements par heure. Quel seuil de sévérité ?
+- 2 / 10 / 60

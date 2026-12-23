@@ -683,3 +683,38 @@ C(Carte("v71-364-01", "364-09", "complications", "Fracture supracondylienne", "u
     "Artère",
     "Le fragment proximal déplacé en avant peut léser l’artère brachiale et le nerf médian : pouls, coloration et motricité avant et après réduction.",
     ("Société française d’orthopédie pédiatrique (SOFOP) · Référentiel du collège d’orthopédie, item 364", "https://www.sofop.org"), saisie=unique("+Artère brachiale", "Artère axillaire", "Artère ulnaire", "Artère interosseuse")))
+C(Carte("v71-364-02", "364-05", "mecanismes", "Côtes du bébé", "unique", 6,
+    "Quel geste casse les côtes en arrière chez un nourrisson ?",
+    ["Compression du thorax"],
+    ["Mains autour de la cage", "Très évocateur de sévices"],
+    "Geste",
+    "Le massage cardiaque ne casse presque jamais ces arcs postérieurs.",
+    ("HAS 2017 · Maltraitance chez l’enfant : repérage et conduite à suivre ; Syndrome du bébé secoué (2017)", "https://www.has-sante.fr"), saisie=unique("+Compression du thorax", "Chute du canapé", "Toux violente", "Massage cardiaque bien fait")))
+C(Carte("v71-364-03", "364-05", "maladies", "Os de verre", "unique", 6,
+    "Quelle maladie de l’os peut faire croire à tort à des sévices ?",
+    ["Ostéogenèse imparfaite"],
+    ["Sclérotiques bleues", "Collagène I"],
+    "Maladie",
+    "On cherche fragilité familiale, surdité et os wormiens.",
+    ("HAS 2017 · Maltraitance chez l’enfant : repérage et conduite à suivre ; Syndrome du bébé secoué (2017)", "https://www.has-sante.fr"), saisie=unique("+Ostéogenèse imparfaite", "Ostéopétrose", "Achondroplasie", "Maladie de Paget")))
+C(Carte("v71-364-04", "364-05", "signes", "Jambe du petit marcheur", "unique", 5,
+    "Tibia fissuré en spirale à 2 ans, chute bien racontée : que conclure ?",
+    ["Fracture banale"],
+    ["Enfant qui marche", "Récit stable"],
+    "Conclusion",
+    "La même fracture avant la marche ferait hospitaliser.",
+    ("HAS 2017 · Maltraitance chez l’enfant : repérage et conduite à suivre ; Syndrome du bébé secoué (2017)", "https://www.has-sante.fr"), saisie=unique("+Fracture banale", "Sévices certains", "Tumeur osseuse", "Carence en fer")))
+C(Carte("v71-364-05", "364-05", "signes", "Venir trop tard", "unique", 4,
+    "Quel délai de recours aux soins alerte sur des sévices ?",
+    ["Retard de consultation"],
+    ["Récit changeant", "Lésions d’âges différents"],
+    "Signe",
+    "Un récit qui varie d’un parent à l’autre alerte aussi.",
+    ("HAS 2017 · Maltraitance chez l’enfant : repérage et conduite à suivre ; Syndrome du bébé secoué (2017)", "https://www.has-sante.fr"), saisie=unique("+Retard de consultation", "Venue dans l’heure", "Appel du 15", "Venue avec le carnet")))
+C(Carte("v71-364-06", "364-05", "signes", "Récit et lésion", "unique", 4,
+    "Quel désaccord entre récit et blessure évoque la maltraitance ?",
+    ["Récit incompatible"],
+    ["Âge de développement", "Mécanisme insuffisant"],
+    "Désaccord",
+    "Un bébé de deux mois ne roule pas seul de la table à langer.",
+    ("HAS 2017 · Maltraitance chez l’enfant : repérage et conduite à suivre ; Syndrome du bébé secoué (2017)", "https://www.has-sante.fr"), saisie=unique("+Récit incompatible", "Récit détaillé", "Récit confirmé par un témoin", "Récit stable")))

@@ -749,3 +749,31 @@ C(Carte("v70-341-26", "341-12", "complications", "Hémorragie méningée", "uniq
     "Complication",
     "Surveiller l’infection.",
     ("Collège des enseignants de neurologie · Référentiel, item 341", "https://www.cen-neurologie.fr"), saisie=unique("+Dérivation ventriculaire externe", "Ponction lombaire répétée", "Craniectomie", "Embolisation veineuse")))
+C(Carte("v71-341-01", "341-06", "mecanismes", "Jaune du LCS", "unique", 6,
+    "Combien d’heures faut-il pour que le LCS jaunisse après une hémorragie méningée ?",
+    ["12 heures"],
+    ["Dégradation de l’hémoglobine", "Surnageant"],
+    "Délai",
+    "Une ponction trop précoce manque donc les pigments.",
+    ("Collège des enseignants de neurologie · Référentiel, item 341", "https://www.cen-neurologie.fr"), saisie=unique("+12 heures", "30 minutes", "3 jours", "10 jours")))
+C(Carte("v71-341-02", "341-06", "signes", "Tubes de LCS", "unique", 4,
+    "Combien de tubes recueille-t-on pour reconnaître une piqûre traumatique ?",
+    ["Trois"],
+    ["Couleur comparée", "Numérotés"],
+    "Nombre",
+    "Dans la piqûre, le dernier est plus clair ; dans l’hémorragie, tous se ressemblent.",
+    ("Collège des enseignants de neurologie · Référentiel, item 341", "https://www.cen-neurologie.fr"), saisie=unique("+Trois", "Un", "Six", "Dix")))
+C(Carte("v71-341-03", "341-06", "biologie", "Chercher les pigments", "unique", 7,
+    "Quelle technique de laboratoire dose la bilirubine du LCS ?",
+    ["Spectrophotométrie"],
+    ["Surnageant à l’abri de la lumière", "Après douze heures"],
+    "Technique",
+    "L’œil nu passe à côté des faibles quantités.",
+    ("Collège des enseignants de neurologie · Référentiel, item 341", "https://www.cen-neurologie.fr"), saisie=unique("+Spectrophotométrie", "Électrophorèse", "Cytométrie", "PCR")))
+C(Carte("v71-341-04", "341-06", "signes", "Tubes qui s’éclaircissent", "unique", 4,
+    "LCS rouge puis de plus en plus clair au fil des tubes : que conclure ?",
+    ["Ponction traumatique"],
+    ["Vaisseau piqué", "Surnageant incolore"],
+    "Conclusion",
+    "Un caillot dans le tube va dans le même sens.",
+    ("Collège des enseignants de neurologie · Référentiel, item 341", "https://www.cen-neurologie.fr"), saisie=unique("+Ponction traumatique", "Hémorragie méningée", "Méningite", "Hémorragie ancienne")))

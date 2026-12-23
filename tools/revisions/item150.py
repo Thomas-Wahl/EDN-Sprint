@@ -535,3 +535,17 @@ C(Carte("v70-150-14", "150-08", "medicaments", "Otite externe", "unique", 7,
     "Traitement",
     "Les aminosides sont ototoxiques.",
     ("Collège français d’ORL et de chirurgie cervicofaciale · Référentiel, item 150", "https://www.orlfrance.org"), saisie=unique("+Fluoroquinolone", "Aminoside", "Lidocaïne", "Néomycine")))
+C(Carte("v71-150-01", "150-06", "medicaments", "Oreille douloureuse", "unique", 2,
+    "Quel médicament soulage la douleur d’une otite, avec ou sans antibiotique ?",
+    ["Paracétamol"],
+    ["15 mg/kg toutes les six heures", "Fièvre aussi"],
+    "Médicament",
+    "Les gouttes auriculaires antibiotiques n’ont pas de place si le tympan est fermé.",
+    ("HAS-SPILF-GPIP 2016, actualisé 2021 · Choix et durées d’antibiothérapie : otite moyenne aiguë de l’enfant et de l’adulte", "https://www.has-sante.fr"), saisie=unique("+Paracétamol", "Aspirine", "Corticoïde oral", "Codéine")))
+C(Carte("v71-150-02", "150-06", "germes", "Oreille et œil", "unique", 4,
+    "Otite avec yeux collés de pus : quelle bactérie en cause ?",
+    ["Haemophilus influenzae"],
+    ["Bêtalactamase possible", "Amoxicilline-clavulanate"],
+    "Germe",
+    "Fièvre élevée et douleur vive orientent au contraire vers le pneumocoque.",
+    ("HAS-SPILF-GPIP 2016, actualisé 2021 · Choix et durées d’antibiothérapie : otite moyenne aiguë de l’enfant et de l’adulte", "https://www.has-sante.fr"), saisie=unique("+Haemophilus influenzae", "Pneumocoque", "Pseudomonas", "Mycoplasme")))

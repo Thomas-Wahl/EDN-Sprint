@@ -225,3 +225,24 @@ C(Carte("v71-068-02", "068-02", "maladies", "Irritabilité de l’enfant", "uniq
     "Diagnostic",
     "Créé pour éviter le surdiagnostic de trouble bipolaire chez l’enfant. L’irritabilité est continue, sans épisodes.",
     ("Collège national des universitaires de psychiatrie · Référentiel, item 68 Troubles du comportement de l’enfant et de l’adolescent", "https://www.asso-aesp.fr"), saisie=unique("+Dysrégulation d’humeur explosive", "Trouble bipolaire", "Schizophrénie précoce", "Mutisme sélectif")))
+C(Carte("v71-068-03", "068-02", "maladies", "Enfant cruel", "unique", 5,
+    "Quel diagnostic désigne un enfant qui vole, frappe et torture des animaux ?",
+    ["Trouble des conduites"],
+    ["Droits d’autrui bafoués", "Depuis douze mois"],
+    "Trouble",
+    "À l’âge adulte, une partie évolue vers une personnalité antisociale.",
+    ("Collège national des universitaires de psychiatrie · Référentiel, item 68 Troubles du comportement de l’enfant et de l’adolescent", "https://www.asso-aesp.fr"), saisie=unique("+Trouble des conduites", "TDAH", "Autisme", "Trouble oppositionnel")))
+C(Carte("v71-068-04", "068-02", "maladies", "Colères géantes", "unique", 7,
+    "Quel diagnostic du DSM-5 associe grosses colères et irritabilité constante ?",
+    ["Dysrégulation d’humeur explosive"],
+    ["Début avant 10 ans", "Trois colères par semaine"],
+    "Diagnostic",
+    "Ce diagnostic évite d’étiqueter bipolaires trop d’enfants irritables.",
+    ("Collège national des universitaires de psychiatrie · Référentiel, item 68 Troubles du comportement de l’enfant et de l’adolescent", "https://www.asso-aesp.fr"), saisie=unique("+Dysrégulation d’humeur explosive", "Trouble bipolaire de l’humeur", "Trouble des conduites", "Phobie scolaire")))
+C(Carte("v71-068-05", "068-02", "signes", "Normal ou trouble", "unique", 4,
+    "À partir de quand le mauvais comportement d’un enfant devient-il un trouble ?",
+    ["Retentissement durable"],
+    ["École, famille, amis", "Plusieurs lieux"],
+    "Critère",
+    "Opposition à 2 ans et bouderie de l’adolescent sont normales.",
+    ("Collège national des universitaires de psychiatrie · Référentiel, item 68 Troubles du comportement de l’enfant et de l’adolescent", "https://www.asso-aesp.fr"), saisie=unique("+Retentissement durable", "Première colère", "Refus d’un légume", "Pleurs du soir")))

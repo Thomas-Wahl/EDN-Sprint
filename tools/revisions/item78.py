@@ -772,3 +772,17 @@ C(Carte("v71-078-08", "078-16", "imagerie", "Cœur et méthadone", "unique", 6,
     "Intervalle",
     "On répète l’ECG au-delà de 120 mg par jour ou en cas d’association à risque.",
     ("HAS · Stratégies thérapeutiques pour les personnes dépendantes des opiacés : place des traitements de substitution (2004)", "https://www.has-sante.fr"), saisie=unique("+Intervalle QT", "Intervalle PR", "Durée du QRS", "Intervalle RR")))
+C(Carte("v71-078-09", "078-18", "medicaments", "Attendre avant de commencer", "unique", 7,
+    "Combien d’heures sans héroïne avant le premier comprimé de buprénorphine ?",
+    ["6 à 8 heures"],
+    ["Premiers signes de manque", "Agoniste partiel"],
+    "Heures",
+    "Prise trop tôt, elle chasse l’héroïne et déclenche un sevrage brutal.",
+    ("HAS · Stratégies thérapeutiques pour les personnes dépendantes des opiacés : place des traitements de substitution (2004)", "https://www.has-sante.fr"), saisie=unique("+6 à 8 heures", "30 minutes", "3 à 4 jours", "2 semaines")))
+C(Carte("v71-078-10", "078-18", "biologie", "Cœur et méthadone", "unique", 5,
+    "Que surveiller sur le plan cardiaque sous forte dose de méthadone ?",
+    ["ECG"],
+    ["QT long", "Plus de 120 mg"],
+    "Examen",
+    "On le demande aussi avec tout autre médicament allongeant le QT.",
+    ("HAS · Stratégies thérapeutiques pour les personnes dépendantes des opiacés : place des traitements de substitution (2004)", "https://www.has-sante.fr"), saisie=unique("+ECG", "Échographie cardiaque", "Troponine", "Holter tensionnel")))

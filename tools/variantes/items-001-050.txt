@@ -24919,8 +24919,8 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 - Date des nausées / Date donnée par la patiente / Hauteur utérine
 
 @ r61-v71-047-01
-= Photo au flash, une pupille blanche chez un bébé : quelle tumeur craindre ? ⇒ Rétinoblastome
-~ Quel cancer de l’œil touche l’enfant de moins de 5 ans ?
+= Quel cancer de l’œil touche l’enfant de moins de 5 ans ? ⇒ Rétinoblastome
+~ Photo au flash, une pupille blanche chez un bébé : quelle tumeur craindre ?
 ~ Grand-mère montrant une photo, œil gauche « de chat » à 10 mois : quelle tumeur ?
 - Lymphome / Médulloblastome / Angiome
 
@@ -24929,3 +24929,219 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quel document le plan cancer impose-t-il de remettre à chaque patient ?
 ~ Cancer du côlon, chimiothérapie dans dix jours : quel papier recevoir de l’équipe ?
 - Certificat de décès / Déclaration d’ALD seule / Carnet de vaccination
+
+@ r61-v71-032-11
+= Aux plis de l’aine d’un nouveau-né, que recherche-t-on à chaque examen ? ⇒ Pouls fémoraux
+~ Quels pouls s’effacent quand l’isthme aortique est rétréci ?
+~ Sortie de maternité à J3, hanches et bourses vues : quels pouls palper ?
+- Pouls pédieux / Pouls radiaux / Pouls poplités
+
+@ r61-v71-047-02
+= Combien d’examens de santé obligatoires suit un enfant jusqu’à 16 ans ? ⇒ 20
+~ Quel est le total des visites obligatoires de l’enfance ?
+~ Parents demandant combien de visites prévoir de la naissance au lycée : quel nombre ?
+- 3 / 14 / 60
+
+@ r61-v71-047-03
+= À qui envoie-t-on le certificat de santé du huitième jour ? ⇒ Médecin de PMI
+~ Quel médecin du département reçoit les certificats de l’enfant ?
+~ Certificat du neuvième mois rempli au cabinet : où l’adresser ?
+- Pédiatre traitant / Directeur de crèche / Agence du médicament
+
+@ r61-v71-024-14
+= Combien d’unités d’ocytocine préviennent l’hémorragie de la délivrance ? ⇒ 5 à 10 UI
+~ Quelle quantité d’ocytocine injecter à la naissance pour prévenir l’hémorragie ?
+~ Accouchement normal, voie veineuse posée, délivrance dirigée : quelle dose ?
+- 1 à 2 UI / 25 à 30 UI / 500 UI
+
+@ r61-v71-024-15
+= Quel passé obstétrical fait craindre un utérus mou après la naissance ? ⇒ Multiparité
+~ Quel facteur lié aux grossesses passées favorise l’atonie ?
+~ Septième accouchement, utérus mou, 900 mL de saignement : quel facteur ?
+- Nulliparité / Stérilet antérieur / Premier rapport tardif
+
+@ r61-v71-024-16
+= Quel dérivé longue durée de l’ocytocine injecte-t-on lors d’une césarienne ? ⇒ Carbétocine
+~ Quel utérotonique en dose unique prévient l’hémorragie de la césarienne ?
+~ Césarienne de jumeaux, enfants nés, anesthésiste prêt : quelle injection préventive ?
+- Méthylergométrine / Terbutaline / Nifédipine
+
+@ r61-v71-024-17
+= Que doit-on constater sur un placenta juste après sa sortie ? ⇒ Il est complet
+~ Pourquoi examiner les deux faces du placenta ?
+~ Placenta sorti, cotylédon arraché, saignement : quel constat aurait rassuré ?
+- Il est calcifié / Il est froid / Il est rond
+
+@ r61-v71-012-01
+= Quelle pilule du lendemain agit encore quatre jours après un viol ? ⇒ Ulipristal
+~ Quelle molécule de contraception d’urgence reste efficace jusqu’au cinquième jour ?
+~ Agression lundi, plainte déposée vendredi : quel comprimé proposer ?
+- Progestérone / Drospirénone / Misoprostol
+
+@ r61-v71-012-02
+= Quelle drogue du violeur quitte l’urine en moins de douze heures ? ⇒ GHB
+~ Quelle substance liquide et incolore échappe vite à la toxicologie ?
+~ Réveil chez un inconnu, trou noir après un verre : quelle substance fugace ?
+- Amphétamine / Morphine / LSD
+
+@ r61-v71-012-03
+= Où cherche-t-on un sédatif quand l’urine est redevenue négative ? ⇒ Cheveux
+~ Quel prélèvement garde la mémoire d’une soumission chimique ?
+~ Soirée il y a trois jours, amnésie, toxicologie urinaire négative : que prélever dans un mois ?
+- Ongles des pieds seuls / LCS / Larmes
+
+@ r61-v71-012-04
+= Quelle association prévient les IST bactériennes après une agression sexuelle ? ⇒ Ceftriaxone et doxycycline
+~ Quels antibiotiques visent gonocoque et chlamydia ?
+~ Victime vue à 20 heures, prélèvements faits : quels antibiotiques donner ?
+- Fosfomycine et cotrimoxazole / Azithromycine et pénicilline V / Céfixime et linézolide
+
+@ r61-v71-023-05
+= Quel centre renseigne sur les médicaments pris pendant la grossesse ? ⇒ CRAT
+~ Quel site consulter avant de prescrire à une femme enceinte ?
+~ Isotrétinoïne poursuivie jusqu’à 6 SA : quel centre interroger ?
+- ANSES / ARS / INSEE
+
+@ r61-v71-023-06
+= À partir de quel terme un AINS est-il formellement interdit à la mère ? ⇒ 24 SA
+~ Dès quel terme une prise d’ibuprofène met-elle le fœtus en danger ?
+~ Enceinte de 25 SA, lombalgie, ibuprofène dans le sac : quel terme est dépassé ?
+- 4 SA / 30 SA / 37 SA
+
+@ r61-v71-023-07
+= Quel antalgique conseille-t-on à une femme enceinte ? ⇒ Paracétamol
+~ Quel médicament calme la douleur sans danger reconnu pour le fœtus ?
+~ 29 SA, entorse de cheville, demande un comprimé : lequel ?
+- Kétoprofène / Tramadol / Célécoxib
+
+@ r61-v71-023-08
+= À quel moment commence-t-on la vitamine B9 ? ⇒ Dès le projet de grossesse
+~ Quand prescrire les folates à une femme qui souhaite un enfant ?
+~ « J’arrête la pilule en janvier », dit-elle en novembre : quand débuter les folates ?
+- Au deuxième trimestre / À la déclaration / Au premier vomissement
+
+@ r61-v71-021-05
+= En France, à quel âge moyen arrive la première incapacité ? ⇒ 65 ans environ
+~ Combien d’années un nouveau-né français vivra-t-il sans limitation ?
+~ Exposé : « vivre vieux, mais en forme ? » Quel âge citer pour la France ?
+- 35 ans environ / 55 ans environ / 90 ans environ
+
+@ r61-v71-021-06
+= Combien d’années vit en moyenne une Française née aujourd’hui ? ⇒ 85 à 86 ans
+~ Quelle est l’espérance de vie féminine en France ?
+~ Naissance d’une fille à Lyon : quelle durée de vie statistique ?
+- 65 à 68 ans / 74 à 76 ans / 100 ans
+
+@ r61-v71-034-01
+= Quelle séquelle laisse un curetage énergique du post-partum ? ⇒ Synéchies
+~ Que cherche l’hystéroscopie après une aspiration du post-partum ?
+~ Curetage à J15 d’un accouchement, plus de règles depuis : quelle cause utérine ?
+- Polypes / Béance du col / Adénomyose
+
+@ r61-v71-034-02
+= Quel saignement physiologique survient vers le douzième jour après l’accouchement ? ⇒ Petit retour de couches
+~ Comment nomme-t-on la brève reprise des pertes sanglantes vers J12 ?
+~ J12, saigne depuis hier, ventre souple, 37 °C : quelle explication ?
+- Placenta retenu / Endométrite / Fausse couche
+
+@ r61-v71-034-03
+= Fistule artérioveineuse de l’utérus qui saigne après l’accouchement : quel traitement ? ⇒ Embolisation
+~ Quel geste de radiologie ferme une malformation vasculaire utérine ?
+~ J20, saignement abondant, Doppler très coloré du myomètre : quel traitement ?
+- Radiothérapie / Ballonnet vaginal / Antibiotique
+
+@ r61-v71-045-01
+= Deux porteurs sains d’une maladie récessive : quel risque à chaque grossesse ? ⇒ 25 %
+~ Quelle probabilité d’avoir un enfant malade pour un couple d’hétérozygotes ?
+~ Premier enfant atteint de mucoviscidose, nouvelle grossesse : quel risque ?
+- 10 % / 33 % / 66 %
+
+@ r61-v71-045-02
+= Père hémophile, mère non porteuse : que transmet-il à ses filles ? ⇒ Toutes conductrices
+~ Quel statut ont les filles d’un homme atteint d’une maladie de l’X ?
+~ Hémophile A dont la femme attend une fille : que dire de l’enfant ?
+- Un quart malades / Toutes indemnes / Trois quarts malades
+
+@ r61-v71-045-03
+= Quel terme décrit des signes différents avec la même mutation dominante ? ⇒ Expressivité variable
+~ Comment dit-on qu’une maladie familiale est grave chez l’un, légère chez l’autre ?
+~ Neurofibromatose : le fils défiguré, le père quelques taches. Quelle notion ?
+- Codominance / Consanguinité / Pléiotropie
+
+@ r61-v71-045-04
+= Quel terme pour un variant dominant qui ne rend pas malades tous ses porteurs ? ⇒ Pénétrance incomplète
+~ Quelle notion explique qu’une maladie dominante saute une génération ?
+~ Grand-père et petit-fils atteints, père porteur jamais malade : quelle notion ?
+- Hérédité récessive / Néomutation / Liaison à l’X
+
+@ r61-v71-045-05
+= Quelle hérédité passe par la mère à tous ses enfants, garçons et filles ? ⇒ Mitochondriale
+~ Quelle transmission s’arrête chez les hommes atteints ?
+~ Neuropathie optique : mère, tous ses fils, aucun enfant de ces fils. Quelle hérédité ?
+- Autosomique récessive / Multifactorielle / Pseudo-autosomique
+
+@ r61-v71-045-06
+= Comment nomme-t-on l’aggravation d’une maladie à triplets de parent en enfant ? ⇒ Anticipation
+~ Quel phénomène explique des triplets de plus en plus longs dans une famille ?
+~ Steinert : grand-père avec cataracte, mère faible, bébé hypotonique. Quel phénomène ?
+- Dérive génétique / Hérédité mosaïque / Inactivation de l’X
+
+@ r61-v71-045-07
+= Quel phénomène rend un gène muet selon le parent qui le transmet ? ⇒ Empreinte génomique
+~ Pourquoi une même délétion 15q11 donne-t-elle deux maladies ?
+~ Deux enfants, délétion 15q11, l’un rit, l’autre dévore : quel phénomène ?
+- Mosaïcisme / Pénétrance / Duplication
+
+@ r61-v71-045-08
+= Quelle anomalie cachée des gonades explique deux enfants atteints de parents sains ? ⇒ Mosaïque germinale
+~ Pourquoi une mutation dite « de novo » peut-elle revenir dans une fratrie ?
+~ Achondroplasie chez deux sœurs, parents de taille normale : quelle explication ?
+- Double paternité / Chimère du sang / Erreur de caryotype
+
+@ r61-v71-005-01
+= Devant quelle juridiction de l’Ordre répond un médecin qui a manqué à la déontologie ? ⇒ Disciplinaire
+~ Quelle juridiction peut suspendre un médecin d’exercice ?
+~ Certificat mensonger, plainte transmise au conseil départemental : quelle juridiction ?
+- Commerciale / Prud’homale / Constitutionnelle
+
+@ r61-v71-005-02
+= Se tromper de diagnostic après des examens bien conduits : est-ce fautif ? ⇒ Non, erreur sans négligence
+~ Un médecin consciencieux qui se trompe commet-il une faute ?
+~ Embolie manquée malgré dosage, score et avis demandé : faute ?
+- Oui, si décès / Oui, pour l’assureur / Oui, après cinq ans
+
+@ r61-v71-050-03
+= Quel recueil urinaire sert à la PCR des IST chez l’homme ? ⇒ Premier jet
+~ Quelle partie de la miction contient les cellules de l’urètre ?
+~ 24 ans, bourse rouge, partenaire récente : quel recueil pour chlamydia ?
+- Urines du sac / Ponction sus-pubienne / Urines du soir
+
+@ r61-v71-050-04
+= Orchi-épididymite toujours douloureuse après trois jours d’antibiotique : quel examen ? ⇒ Échographie scrotale
+~ Quel examen cherche un abcès du testicule ?
+~ Ofloxacine depuis 72 heures, bourse tendue, 38,8 °C : quel examen ?
+- Spermogramme / Scanner cérébral / Fibroscopie
+
+@ r61-v71-050-05
+= Orchi-épididymite du sujet âgé : quelle anomalie de la vessie la favorise ? ⇒ Résidu post-mictionnel
+~ Que mesure l’échographie d’une vessie qui vient d’uriner ?
+~ 72 ans, jet faible, bourse chaude, E. coli : quelle anomalie chercher ?
+- Calcul du rein / Volume testiculaire / Épaisseur du détrusor seule
+
+@ r61-v71-050-06
+= Un testicule descendu à la main reste dans la bourse, puis remonte : que faire ? ⇒ Surveillance jusqu’à la puberté
+~ Quelle conduite pour un testicule oscillant ?
+~ 4 ans, bourse vide au froid, pleine dans le bain : que proposer ?
+- Bandage / Échographie mensuelle / Intervention à 18 ans
+
+@ r61-v71-050-07
+= Quel cancer guette un homme opéré enfant d’une cryptorchidie ? ⇒ Cancer du testicule
+~ Quelle tumeur maligne est plus fréquente après une bourse vide à la naissance ?
+~ Orchidopexie à 9 ans, adulte de 25 ans : quelle tumeur chercher en se palpant ?
+- Cancer du rein / Cancer de la verge / Cancer du sein
+
+@ r61-v71-050-08
+= Chez quels nouveau-nés trouve-t-on dix fois plus de testicules non descendus ? ⇒ Prématurés
+~ Quel terme de naissance favorise la cryptorchidie ?
+~ Garçon né à 31 SA, bourses vides : quel facteur explique le retard ?
+- Nés par césarienne / Nés l’été / Nés de mère jeune

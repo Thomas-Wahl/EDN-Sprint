@@ -318,3 +318,10 @@ C(Carte("v71-255-04", "255-03", "etiologies", "Terrain hormonal", "unique", 5,
     "Syndrome",
     "Il justifie une vigilance glycémique dès le début de la grossesse.",
     ("CNGOF-SFD · Le diabète gestationnel, recommandations pour la pratique clinique (2010)", "https://www.cngof.fr"), saisie=unique("+SOPK", "Syndrome de Turner", "Syndrome d’Asherman", "Syndrome de Sheehan")))
+C(Carte("v71-255-05", "255-03", "biologie", "Sucre dans les urines", "unique", 4,
+    "Que vaut la glycosurie pour dépister un diabète gestationnel ?",
+    ["Aucune valeur"],
+    ["Seuil rénal abaissé", "Glycémie à jeun"],
+    "Valeur",
+    "Le rein de la femme enceinte laisse passer du glucose à glycémie normale.",
+    ("CNGOF-SFD · Le diabète gestationnel, recommandations pour la pratique clinique (2010)", "https://www.cngof.fr"), saisie=unique("+Aucune valeur", "Bonne sensibilité", "Bonne spécificité", "Valeur après 24 SA")))

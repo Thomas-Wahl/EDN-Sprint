@@ -10680,19 +10680,127 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 - Tempête de neige / Queue de comète / Double bulle
 
 @ r61-v71-359-01
-= Prématuré de 29 SA, geignement dès la naissance, poumons granités : que manque-t-il ? ⇒ Surfactant
-~ Quelle substance instille-t-on dans la maladie des membranes hyalines ?
+= Quelle substance instille-t-on dans la maladie des membranes hyalines ? ⇒ Surfactant
+~ Prématuré de 29 SA, geignement dès la naissance, poumons granités : que manque-t-il ?
 ~ 900 g à la naissance, tirage, radiographie en verre dépoli : que donner dans la trachée ?
 - Caféine / Vitamine K / Adrénaline
 
 @ r61-v71-359-02
-= Ventre plat, bruits du cœur à droite, détresse à la naissance : quel diagnostic ? ⇒ Hernie diaphragmatique
-~ Quelle malformation fait monter l’intestin dans le thorax ?
+= Quelle malformation fait monter l’intestin dans le thorax ? ⇒ Hernie diaphragmatique
+~ Ventre plat, bruits du cœur à droite, détresse à la naissance : quel diagnostic ?
 ~ Cyanose immédiate, murmure absent à gauche, abdomen creux : quel diagnostic ?
 - Laryngomalacie / Atrésie des choanes / Emphysème lobaire
 
 @ r61-v71-359-03
-= Né par césarienne sans travail, essoufflé, guéri en un jour : quel diagnostic ? ⇒ Retard de résorption
-~ Quelle détresse respiratoire bénigne suit une césarienne programmée ?
+= Quelle détresse respiratoire bénigne suit une césarienne programmée ? ⇒ Retard de résorption
+~ Né par césarienne sans travail, essoufflé, guéri en un jour : quel diagnostic ?
 ~ 39 SA, 65 cycles par minute, scissure épaissie, peu d’oxygène : quel diagnostic ?
 - Maladie des membranes hyalines / Pneumothorax / Bronchiolite
+
+@ r61-v71-357-14
+= Quelle perforation digestive explique le plus d’épanchements d’air dans le péritoine ? ⇒ Ulcère gastroduodénal
+~ Quelle maladie de l’estomac perfore et laisse de l’air sous le diaphragme ?
+~ Coup de poignard épigastrique sous ibuprofène, ventre de bois, air libre : quelle cause ?
+- Œsophagite / Hernie hiatale / Cholécystite
+
+@ r61-v71-357-15
+= Quelle collection de la trompe peut se rompre dans le péritoine ? ⇒ Pyosalpinx
+~ Quel abcès de la trompe complique une salpingite négligée ?
+~ Femme de 24 ans, fièvre, leucorrhées, puis ventre en bois : quelle collection rompue ?
+- Fibrome nécrosé / Grossesse môlaire / Kyste dermoïde
+
+@ r61-v71-361-01
+= Chute sur le moignon : que signifie le signe de la « touche de piano » ? ⇒ Disjonction acromio-claviculaire
+~ Quelle lésion fait saillir un os mobile au-dessus de l’épaule ?
+~ Chute à vélo sur le moignon, bosse douloureuse au-dessus de l’épaule : quelle lésion ?
+- Fracture de la scapula / Capsulite / Bursite
+
+@ r61-v71-359-04
+= Opacités floues autour des hiles et gros cœur : quel diagnostic radiologique ? ⇒ Œdème aigu du poumon
+~ Quelle détresse dessine des ailes de papillon sur la radiographie ?
+~ Crépitants, orthopnée, opacités autour des deux hiles : quel diagnostic ?
+- Pleurésie / Tuberculose miliaire / Atélectasie
+
+@ r61-v71-359-05
+= Quel signe de la radiographie plaide pour un œdème cardiaque et contre un SDRA ? ⇒ Cardiomégalie
+~ Quel signe attendre sur le cliché d’un OAP plutôt que d’un SDRA ?
+~ Poumons blancs, pancréatite grave, silhouette cardiaque normale : quel signe d’OAP manque ?
+- Verre dépoli / Atélectasie / Niveau liquide
+
+@ r61-v71-359-06
+= Quel nom portent les fines lignes horizontales près des côtes dans un OAP ? ⇒ Lignes B de Kerley
+~ Quelles lignes traduisent des septa interlobulaires gorgés d’eau ?
+~ Dyspnée d’effort, traits de 1 cm perpendiculaires à la plèvre : quel nom ?
+- Lignes de Langer / Lignes de Blaschko / Lignes de Terry
+
+@ r61-v71-359-07
+= Quel changement des scissures accompagne le début d’un OAP ? ⇒ Épaississement
+~ Que deviennent les scissures quand l’eau gagne l’interstitium ?
+~ Hypertendu essoufflé, petite scissure trop visible sur le cliché : quel changement ?
+- Ascension / Verticalisation / Dédoublement
+
+@ r61-v71-354-07
+= Ventre ballonné, arrêt des gaz et vomissements : quel examen d’imagerie ? ⇒ Scanner abdominopelvien
+~ Quel examen dit où et pourquoi un intestin est bouché ?
+~ Opéré de l’appendice il y a dix ans, vomit, ventre tendu : quelle imagerie ?
+- Transit du grêle / Colposcopie / Scintigraphie
+
+@ r61-v71-354-08
+= Que vaut encore l’ASP pour une occlusion de l’adulte ? ⇒ Plus indiqué
+~ Faut-il encore demander un abdomen sans préparation aux urgences ?
+~ Arrêt des matières et des gaz, interne cochant « ASP » : que lui dire ?
+- Indispensable au chirurgien / Meilleur que l’IRM / Recommandé chaque jour
+
+@ r61-v71-354-09
+= Au scanner d’une occlusion, quel aspect de la paroi alerte sur l’ischémie ? ⇒ Défaut de rehaussement
+~ Quel signe scanographique montre que l’anse n’est plus perfusée ?
+~ Bride, lactates à 5, anse qui ne prend pas le contraste : quel signe ?
+- Paroi feuilletée / Paroi épaissie par l’eau / Paroi calcifiée
+
+@ r61-v71-354-10
+= Occlusion avec ischémie possible et créatinine à 180 : injecte-t-on ? ⇒ Oui
+~ L’insuffisance rénale interdit-elle le contraste quand l’intestin souffre ?
+~ Volvulus suspecté, DFG à 35, lactates élevés : injecter ?
+- Non, attendre le DFG / Non, ASP d’abord / Non, échographie seulement
+
+@ r61-v71-354-11
+= Grêle occlus : quelle forme ont les niveaux hydro-aériques ? ⇒ Plus larges que hauts
+~ Comment reconnaître un niveau hydro-aérique du grêle ?
+~ Images liquidiennes centrales et nombreuses sur un cliché debout : quelle forme ?
+- Carrés / En étoile / En anneau
+
+@ r61-v71-357-16
+= Quand passe-t-on au scanner devant un ventre douloureux d’enfant ? ⇒ Échographie non concluante
+~ Quelle situation justifie d’irradier un enfant qui a mal au ventre ?
+~ 13 ans, obèse, appendice non vu en échographie, CRP à 90 : quand le scanner ?
+- À la demande des parents / Pour rassurer / Avant l’examen clinique
+
+@ r61-v71-364-02
+= Quel geste casse les côtes en arrière chez un nourrisson ? ⇒ Compression du thorax
+~ Comment se produisent des fractures costales postérieures avant un an ?
+~ 3 mois, cals de quatre côtes près de la colonne : quel mécanisme ?
+- Portage en écharpe / Vaccination / Quinte de coqueluche
+
+@ r61-v71-364-03
+= Quelle maladie de l’os peut faire croire à tort à des sévices ? ⇒ Ostéogenèse imparfaite
+~ Quelle maladie du collagène fait casser les os d’un enfant sans violence ?
+~ Cinquième fracture à 4 ans, yeux bleutés, mère de petite taille : quelle maladie ?
+- Rachitisme / Scorbut / Leucémie
+
+@ r61-v71-364-04
+= Tibia fissuré en spirale à 2 ans, chute bien racontée : que conclure ? ⇒ Fracture banale
+~ Que vaut une lésion « en cheveu » du tibia chez un enfant qui marche ?
+~ 26 mois, pied coincé au toboggan, boite, tibia fissuré : que conclure ?
+- Fracture pathologique / Fracture ouverte / Fracture de stress
+
+@ r61-v71-364-05
+= Quel délai de recours aux soins alerte sur des sévices ? ⇒ Retard de consultation
+~ Quel comportement des parents face à une blessure éveille le doute ?
+~ Brûlure vieille de quatre jours, « on pensait que ça passerait » : quel signe ?
+- Venue avec les grands-parents / Demande de certificat / Vaccins à jour
+
+@ r61-v71-364-06
+= Quel désaccord entre récit et blessure évoque la maltraitance ? ⇒ Récit incompatible
+~ Comment l’histoire racontée peut-elle trahir des sévices ?
+~ « Il s’est retourné », fémur cassé à 6 semaines : que dire de l’explication ?
+- Récit bref / Récit écrit / Récit en langue étrangère

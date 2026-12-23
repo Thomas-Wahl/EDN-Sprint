@@ -1018,3 +1018,17 @@ C(Carte("v70-135-19", "135-16", "sante-publique", "Antalgiques", "unique", 7,
     "Santé publique",
     "Pacemaker : prudence.",
     ("Collège des enseignants de la douleur (CNEUD) · Référentiel", "https://www.sfetd-douleur.org"), saisie=unique("+Contrôle de la porte", "Échauffement profond", "Placebo seul", "Paralysie musculaire")))
+C(Carte("v71-135-01", "135-01", "sante-publique", "Loi et douleur", "unique", 5,
+    "Quelle loi oblige à évaluer et à traiter toute douleur ?",
+    ["Loi du 4 mars 2002"],
+    ["Loi Kouchner", "Information, dossier"],
+    "Loi",
+    "Le texte figure dans le Code de la santé publique (article L. 1110-5).",
+    ("Code de la santé publique, art. L1110-5 · Légifrance", "https://www.legifrance.gouv.fr"), saisie=unique("+Loi du 4 mars 2002", "Loi du 22 avril 2005", "Loi du 5 juillet 2011", "Loi du 17 janvier 1975")))
+C(Carte("v71-135-02", "135-01", "sante-publique", "Comité de la douleur", "unique", 4,
+    "Quel comité de l’hôpital organise la lutte contre la douleur ?",
+    ["CLUD"],
+    ["Protocoles, formation", "Tous les métiers"],
+    "Comité",
+    "Le CLIN s’occupe des infections, le CLAN de la nutrition.",
+    ("Code de la santé publique, art. L1110-5 · Légifrance", "https://www.legifrance.gouv.fr"), saisie=unique("+CLUD", "CLIN", "CLAN", "CME")))

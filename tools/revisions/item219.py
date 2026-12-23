@@ -963,3 +963,10 @@ C(Carte("v71-219-11", "219-18", "biologie", "Fin du traitement", "unique", 4,
     "Dosage",
     "On contrôle ensuite trois mois après l’arrêt, surtout si la cause persiste.",
     ("Collège français des enseignants d’hématologie · Référentiel, item 219", "https://www.sfh.hematologie.net"), saisie=unique("+Ferritine", "Hémoglobine", "Transferrine", "Bilirubine")))
+C(Carte("v71-219-12", "219-16", "medicaments", "Saignées d’entretien", "unique", 6,
+    "Hémochromatose désaturée : quel taux de ferritine garder ?",
+    ["50 µg/L ou moins"],
+    ["Saignée tous les deux à quatre mois", "Hémoglobine surveillée"],
+    "Taux",
+    "On contrôle l’hémoglobine avant chaque saignée : au moins 11 g/dL.",
+    ("HAS · Prise en charge de l’hémochromatose liée au gène HFE, 2005", "https://www.has-sante.fr"), saisie=unique("+50 µg/L ou moins", "300 à 500 µg/L", "800 µg/L", "Zéro")))

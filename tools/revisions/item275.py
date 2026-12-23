@@ -439,3 +439,17 @@ C(Carte("v71-275-12", "275-01", "biologie", "Séquestration", "unique", 5,
     "Mécanisme",
     "Les plaquettes sont piégées dans la rate. Une baisse sous 50 G/L fait chercher une autre cause.",
     ("Société française d’hématologie · Référentiel, item 275 Splénomégalie", "https://sfh.hematologie.net"), saisie=unique("+Hypersplénisme", "Coagulation disséminée", "Carence vitaminique", "Aplasie")))
+C(Carte("v71-275-13", "275-01", "imagerie", "Taille de la rate", "unique", 4,
+    "À partir de quelle longueur parle-t-on de grosse rate en échographie ?",
+    ["13 cm"],
+    ["Grand axe", "Palpable sous les côtes"],
+    "Longueur",
+    "Une rate palpable est en principe augmentée de volume.",
+    ("Société française d’hématologie · Référentiel, item 275 Splénomégalie", "https://sfh.hematologie.net"), saisie=unique("+13 cm", "8 cm", "10 cm", "20 cm")))
+C(Carte("v71-275-14", "275-01", "mecanismes", "Rate normale", "unique", 5,
+    "Combien pèse la rate d’un adulte en bonne santé ?",
+    ["150 g environ"],
+    ["Comme un petit poing", "Non palpable"],
+    "Poids",
+    "Le foie en pèse dix fois plus. Une rate de myélofibrose dépasse parfois 3 kg.",
+    ("Société française d’hématologie · Référentiel, item 275 Splénomégalie", "https://sfh.hematologie.net"), saisie=unique("+150 g environ", "20 g environ", "700 g environ", "1,5 kg environ")))

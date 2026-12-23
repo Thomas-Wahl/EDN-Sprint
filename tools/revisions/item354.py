@@ -1229,3 +1229,38 @@ C(Carte("v71-354-06", "354-06", "complications", "Irradiation ancienne", "unique
     "Lésion",
     "Les vaisseaux de la paroi se bouchent lentement. On évite la chirurgie tant que possible.",
     ("SNFGE · Occlusions intestinales", "https://www.snfge.org"), saisie=unique("+Grêle radique", "Maladie de Crohn", "Adhérence infectieuse", "Mégacôlon")))
+C(Carte("v71-354-07", "354-08", "imagerie", "Imagerie d’occlusion", "unique", 3,
+    "Ventre ballonné, arrêt des gaz et vomissements : quel examen d’imagerie ?",
+    ["Scanner abdominopelvien"],
+    ["Injecté", "Siège, cause, gravité"],
+    "Examen",
+    "Il sépare bride, cancer et volvulus, et cherche une ischémie.",
+    ("SFR · Guide du bon usage des examens d’imagerie", "https://gbu.radiologie.fr"), saisie=unique("+Scanner abdominopelvien", "Échographie", "IRM", "Lavement baryté")))
+C(Carte("v71-354-08", "354-08", "imagerie", "Cliché dépassé", "unique", 3,
+    "Que vaut encore l’ASP pour une occlusion de l’adulte ?",
+    ["Plus indiqué"],
+    ["Peu sensible", "Retarde le diagnostic"],
+    "Valeur",
+    "La HAS ne le retient plus que dans quelques situations, comme un corps étranger.",
+    ("SFR · Guide du bon usage des examens d’imagerie", "https://gbu.radiologie.fr"), saisie=unique("+Plus indiqué", "Examen de référence", "Obligatoire avant le scanner", "Utile à l’âge adulte seulement")))
+C(Carte("v71-354-09", "354-08", "imagerie", "Paroi sans sang", "unique", 6,
+    "Au scanner d’une occlusion, quel aspect de la paroi alerte sur l’ischémie ?",
+    ["Défaut de rehaussement"],
+    ["Pneumatose, gaz portal", "Bloc"],
+    "Aspect",
+    "Il annonce la nécrose et conduit au bloc sans délai.",
+    ("SFR · Guide du bon usage des examens d’imagerie", "https://gbu.radiologie.fr"), saisie=unique("+Défaut de rehaussement", "Paroi trop rehaussée", "Paroi graisseuse", "Paroi lisse")))
+C(Carte("v71-354-10", "354-08", "imagerie", "Contraste et rein", "unique", 6,
+    "Occlusion avec ischémie possible et créatinine à 180 : injecte-t-on ?",
+    ["Oui"],
+    ["Vie en jeu", "Hydratation"],
+    "Réponse",
+    "Sans injection, on ne voit pas la souffrance de la paroi.",
+    ("SFR · Guide du bon usage des examens d’imagerie", "https://gbu.radiologie.fr"), saisie=unique("+Oui", "Non, jamais", "Non, sauf dialyse", "Non, IRM à la place")))
+C(Carte("v71-354-11", "354-08", "imagerie", "Niveaux du grêle", "unique", 5,
+    "Grêle occlus : quelle forme ont les niveaux hydro-aériques ?",
+    ["Plus larges que hauts"],
+    ["Centraux, nombreux", "Valvules conniventes"],
+    "Forme",
+    "Dans le côlon, ils sont périphériques, peu nombreux et plus hauts que larges.",
+    ("SFR · Guide du bon usage des examens d’imagerie", "https://gbu.radiologie.fr"), saisie=unique("+Plus larges que hauts", "Plus hauts que larges", "Ronds", "Triangulaires")))

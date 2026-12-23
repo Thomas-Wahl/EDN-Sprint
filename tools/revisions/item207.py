@@ -629,3 +629,17 @@ C(Carte("v70-207-26", "207-11", "maladies", "Masse médiastinale", "unique", 7,
     "Diagnostic",
     "Pas d’effet de masse.",
     ("Société francophone d’imagerie pédiatrique et prénatale · Radiographie thoracique de l’enfant", "https://www.sfip-radiopediatrie.org"), saisie=unique("+Thymus", "Œsophage", "Cœur dilaté", "Hernie")))
+C(Carte("v71-207-01", "207-11", "complications", "Endormir un enfant comprimé", "unique", 7,
+    "Que risque l’enfant au médiastin volumineux si on l’endort ?",
+    ["Arrêt respiratoire"],
+    ["Trachée écrasée couché", "Biopsie sous anesthésie locale"],
+    "Risque",
+    "Le tonus musculaire maintient la trachée ouverte : on évite sédation et décubitus.",
+    ("Société francophone d’imagerie pédiatrique et prénatale · Radiographie thoracique de l’enfant", "https://www.sfip-radiopediatrie.org"), saisie=unique("+Arrêt respiratoire", "Convulsion", "Hypoglycémie", "Hémorragie")))
+C(Carte("v71-207-02", "207-11", "imagerie", "Voile sur la radio", "unique", 4,
+    "Quel organe donne une image en voile de bateau chez le bébé ?",
+    ["Thymus"],
+    ["Normal jusqu’à 2 ou 3 ans", "Pas de compression"],
+    "Organe",
+    "Il fond lors d’un stress ou sous corticoïdes, puis regrossit.",
+    ("Société francophone d’imagerie pédiatrique et prénatale · Radiographie thoracique de l’enfant", "https://www.sfip-radiopediatrie.org"), saisie=unique("+Thymus", "Cœur", "Thyroïde", "Œsophage")))

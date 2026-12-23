@@ -686,3 +686,17 @@ C(Carte("v71-131-02", "131-10", "imagerie", "Hydrocéphalie à pression normale"
     "Aspect",
     "Les ventricules sont trop larges par rapport aux sillons. Une ponction lombaire soustractive peut améliorer la marche.",
     ("Collège national des enseignants de gériatrie (CNEG) · Référentiel, item 131 Troubles de la marche et de l’équilibre", "https://www.sfgg.org"), saisie=unique("+Gros ventricules", "Atrophie du cervelet", "Masse frontale", "Hématome extradural")))
+C(Carte("v71-131-03", "131-10", "complications", "Marche qui ralentit", "unique", 5,
+    "Trois semaines après une chute, un vieillard ralentit : quel saignement chercher ?",
+    ["Hématome sous-dural chronique"],
+    ["Anticoagulant", "Scanner sans injection"],
+    "Saignement",
+    "Confusion, céphalées, déficit discret. L’opération donne souvent une guérison complète.",
+    ("Collège national des enseignants de gériatrie (CNEG) · Référentiel, item 131 Troubles de la marche et de l’équilibre", "https://www.sfgg.org"), saisie=unique("+Hématome sous-dural chronique", "Hématome extradural", "Hémorragie du tronc", "Hémorragie intraventriculaire")))
+C(Carte("v71-131-04", "131-10", "imagerie", "Pieds collés au sol", "unique", 5,
+    "Quelle image attendre devant marche magnétique, fuites et oublis ?",
+    ["Gros ventricules"],
+    ["Hydrocéphalie à pression normale", "Ponction soustractive"],
+    "Image",
+    "Une dérivation améliore surtout la marche.",
+    ("Collège national des enseignants de gériatrie (CNEG) · Référentiel, item 131 Troubles de la marche et de l’équilibre", "https://www.sfgg.org"), saisie=unique("+Gros ventricules", "Hippocampes hypertrophiés", "Calcifications du cervelet", "Méningiome")))

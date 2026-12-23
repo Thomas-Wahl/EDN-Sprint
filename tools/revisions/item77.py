@@ -405,3 +405,10 @@ C(Carte("v71-077-01", "077-08", "sante-publique", "Matériel stérile", "unique"
     "Trousse",
     "Elle contient seringues, eau, filtre, cupule et préservatif. Les CAARUD en distribuent gratuitement.",
     ("CUNEA · Référentiel d’addictologie, item 77 Addiction aux benzodiazépines et apparentés", "https://www.cunea.fr"), saisie=unique("+Stéribox", "Naloxone", "Prenoxad", "Diabox")))
+C(Carte("v71-077-02", "077-08", "sante-publique", "Matériel stérile", "unique", 5,
+    "Que contient la trousse vendue ou donnée aux personnes qui s’injectent des drogues ?",
+    ["Stéribox"],
+    ["Deux seringues, eau, filtres", "Prévention du VIH"],
+    "Trousse",
+    "Elle ne contient pas d’antidote. Les CAARUD en distribuent gratuitement.",
+    ("CUNEA · Référentiel d’addictologie, item 77 Addiction aux benzodiazépines et apparentés", "https://www.cunea.fr"), saisie=unique("+Stéribox", "Naloxone", "Méthadone", "Kit de prélèvement")))

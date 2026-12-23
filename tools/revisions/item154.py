@@ -1245,3 +1245,17 @@ C(Carte("v71-154-03", "154-10", "imagerie", "Pneumonie qui dure", "unique", 5,
     "Examen",
     "On cherche une complication, un obstacle ou un autre diagnostic, et l’on reprend les prélèvements.",
     ("SPILF-SPLF · Pneumonies aiguës communautaires (2025)", "https://www.infectiologie.com"), saisie=unique("+Scanner thoracique", "Échographie rénale", "IRM cardiaque", "Scintigraphie osseuse")))
+C(Carte("v71-154-04", "154-10", "imagerie", "Scanner secondaire", "unique", 5,
+    "Dans une pneumonie, qu’est-ce qui mène au scanner après trois jours d’antibiotique ?",
+    ["Échec du traitement"],
+    ["Complication ou autre diagnostic", "Abcès, embolie"],
+    "Motif",
+    "On cherche un épanchement cloisonné, un abcès, un cancer ou une embolie.",
+    ("SPILF-SPLF · Pneumonies aiguës communautaires (2025)", "https://www.infectiologie.com"), saisie=unique("+Échec du traitement", "Expectoration sale", "Toux persistante", "Fièvre tombée")))
+C(Carte("v71-154-05", "154-10", "imagerie", "Contrôle à distance", "unique", 5,
+    "Combien de temps attendre avant la radiographie de contrôle d’une pneumonie du fumeur ?",
+    ["6 à 8 semaines"],
+    ["Cancer sous-jacent", "Après 50 ans"],
+    "Délai",
+    "Les images disparaissent lentement. Une opacité restante fait demander un scanner.",
+    ("SPILF-SPLF · Pneumonies aiguës communautaires (2025)", "https://www.infectiologie.com"), saisie=unique("+6 à 8 semaines", "2 à 3 jours", "10 à 14 jours", "12 à 18 mois")))

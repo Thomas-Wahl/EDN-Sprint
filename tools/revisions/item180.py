@@ -334,3 +334,17 @@ C(Carte("v71-180-03", "180-04", "sante-publique", "Protéger des rayons", "uniqu
     "Discipline",
     "Elle protège les patients, les travailleurs, le public et l’environnement.",
     ("Autorité de sûreté nucléaire et de radioprotection · Radioprotection des patients", "https://www.asnr.fr"), saisie=unique("+Radioprotection", "Radiothérapie", "Radiosensibilité", "Matériovigilance")))
+C(Carte("v71-180-04", "180-04", "mecanismes", "Distance et dose", "unique", 5,
+    "Que vaut la dose quand on double la distance à une source ?",
+    ["Quatre fois moins"],
+    ["Inverse du carré", "Un pas en arrière"],
+    "Dose",
+    "À trois fois la distance, elle est divisée par neuf.",
+    ("Autorité de sûreté nucléaire et de radioprotection · Radioprotection des patients", "https://www.asnr.fr"), saisie=unique("+Quatre fois moins", "Deux fois moins", "Dix fois moins", "Autant")))
+C(Carte("v71-180-05", "180-04", "sante-publique", "Discipline des rayons", "unique", 3,
+    "Comment appelle-t-on la protection contre les rayonnements ionisants ?",
+    ["Radioprotection"],
+    ["Justifier, optimiser, limiter", "Temps, distance, écran"],
+    "Discipline",
+    "La limitation des doses ne s’applique pas aux patients.",
+    ("Autorité de sûreté nucléaire et de radioprotection · Radioprotection des patients", "https://www.asnr.fr"), saisie=unique("+Radioprotection", "Radiothérapie", "Dosimétrie", "Radiologie")))

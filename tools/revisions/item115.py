@@ -686,3 +686,10 @@ C(Carte("v71-115-01", "115-01", "mecanismes", "Définir", "unique", 3,
     "Mot",
     "Neuf sur dix sont bénignes. Bulles, muqueuses ou fièvre font craindre une forme grave.",
     ("Collège des enseignants en dermatologie de France (CEDEF) · Item 115, toxidermies", "https://www.sfdermato.org"), saisie=unique("+Toxidermie", "Eczéma de contact", "Photosensibilité", "Prurigo")))
+C(Carte("v71-115-02", "115-01", "maladies", "Peau et médicament", "unique", 2,
+    "Quel mot désigne une réaction de la peau à un médicament ?",
+    ["Toxidermie"],
+    ["Bénigne neuf fois sur dix", "Arrêt du suspect"],
+    "Mot",
+    "Fièvre, muqueuses atteintes ou peau qui se décolle : formes graves.",
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Item 115, toxidermies", "https://www.sfdermato.org"), saisie=unique("+Toxidermie", "Dermatophytie", "Génodermatose", "Photodermatose")))

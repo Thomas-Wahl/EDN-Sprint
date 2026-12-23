@@ -423,3 +423,10 @@ C(Carte("v71-088-05", "088-08", "complications", "Lobectomie thyroïdienne", "un
     "Nerf",
     "Le nerf laryngé récurrent longe la face postérieure de la thyroïde. Sa lésion fige la corde en position paramédiane.",
     ("Collège français d’ORL et de chirurgie cervico-faciale · Référentiel, item 88 Dysphonie", "https://www.orlfrance.org"), saisie=unique("+Nerf récurrent", "Nerf hypoglosse", "Nerf phrénique", "Nerf facial")))
+C(Carte("v71-088-06", "088-05", "signes", "Voix perdue, toux sonore", "unique", 7,
+    "Aphonie soudaine mais toux bien timbrée : quelle origine ?",
+    ["Dysphonie fonctionnelle"],
+    ["Cordes mobiles", "Stress"],
+    "Origine",
+    "Les cordes se rapprochent en toussant : le nerf fonctionne. Orthophonie.",
+    ("Collège français d’ORL et de chirurgie cervico-faciale · Référentiel, item 88 Dysphonie", "https://www.orlfrance.org"), saisie=unique("+Dysphonie fonctionnelle", "Cancer du larynx", "Paralysie récurrentielle", "Laryngite")))

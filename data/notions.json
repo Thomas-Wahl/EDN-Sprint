@@ -811,6 +811,10 @@
       "sante-publique",
       "Procédure collégiale"
     ],
+    "r61-v71-140-03": [
+      "sante-publique",
+      "Juge de l’hôpital"
+    ],
     "r61-ceph-demarche": [
       "signes",
       "Démarche devant une céphalée"
@@ -1850,6 +1854,38 @@
     "r61-v71-101-12": [
       "signes",
       "Pli du visage"
+    ],
+    "r61-v71-101-13": [
+      "signes",
+      "Œil qui bascule"
+    ],
+    "r61-v71-101-14": [
+      "mecanismes",
+      "Noyaux voisins"
+    ],
+    "r61-v71-101-15": [
+      "signes",
+      "Ride de la joue"
+    ],
+    "r61-v71-101-16": [
+      "signes",
+      "Joue au repos"
+    ],
+    "r61-v71-101-17": [
+      "imagerie",
+      "Pas de scanner"
+    ],
+    "r61-v71-101-18": [
+      "etiologies",
+      "Tique et visage"
+    ],
+    "r61-v71-101-19": [
+      "imagerie",
+      "Prise de contraste"
+    ],
+    "r61-v71-101-20": [
+      "imagerie",
+      "Nodule de la joue"
     ],
     "r61-dipl-innerv": [
       "mecanismes",
@@ -3403,6 +3439,30 @@
       "etiologies",
       "Cause visible à l’IRM"
     ],
+    "r61-v71-105-10": [
+      "complications",
+      "Muscles en convulsion"
+    ],
+    "r61-v71-105-11": [
+      "medicaments",
+      "Délai de la deuxième ligne"
+    ],
+    "r61-v71-105-12": [
+      "medicaments",
+      "Benzodiazépine répétée"
+    ],
+    "r61-v71-105-13": [
+      "medicaments",
+      "État de mal réfractaire"
+    ],
+    "r61-v71-105-14": [
+      "medicaments",
+      "Ampoule du SAMU"
+    ],
+    "r61-v71-105-15": [
+      "medicaments",
+      "Barbiturique injectable"
+    ],
     "r61-conf-def": [
       "maladies",
       "Confusion vs démence"
@@ -4226,6 +4286,30 @@
     "r61-v70-108-90": [
       "signes",
       "Confusion d’origine neurologique"
+    ],
+    "r61-v71-108-01": [
+      "imagerie",
+      "Image du trouble cognitif"
+    ],
+    "r61-v71-108-02": [
+      "imagerie",
+      "TEP au FDG"
+    ],
+    "r61-v71-108-03": [
+      "imagerie",
+      "Échelle de l’hippocampe"
+    ],
+    "r61-v71-108-04": [
+      "imagerie",
+      "Région froide à la TEP"
+    ],
+    "r61-v71-108-05": [
+      "imagerie",
+      "Coupe utile"
+    ],
+    "r61-v71-108-06": [
+      "imagerie",
+      "Petits saignements"
     ],
     "r61-marc-interrogatoire": [
       "signes",
@@ -5839,6 +5923,14 @@
       "etiologies",
       "Exanthèmes"
     ],
+    "r61-v71-114-01": [
+      "signes",
+      "Rougeurs confluentes"
+    ],
+    "r61-v71-114-02": [
+      "etiologies",
+      "Virus et pénicilline"
+    ],
     "r61-toxi-def": [
       "maladies",
       "Définition d’une toxidermie"
@@ -6183,6 +6275,10 @@
       "mecanismes",
       "Définir"
     ],
+    "r61-v71-115-02": [
+      "maladies",
+      "Peau et médicament"
+    ],
     "r61-prur-definitions": [
       "signes",
       "Définitions du prurit"
@@ -6446,6 +6542,14 @@
     "r61-v71-116-01": [
       "mecanismes",
       "Médiateurs du prurit"
+    ],
+    "r61-v71-116-02": [
+      "medicaments",
+      "Prurit du foie"
+    ],
+    "r61-v71-116-03": [
+      "mecanismes",
+      "Cytokine du grattage"
     ],
     "r61-psor-frequence": [
       "sante-publique",
@@ -7230,6 +7334,22 @@
     "r61-v70-012-43": [
       "biologie",
       "Agression sexuelle"
+    ],
+    "r61-v71-012-01": [
+      "medicaments",
+      "Contraception à J4"
+    ],
+    "r61-v71-012-02": [
+      "biologie",
+      "Drogue fugace"
+    ],
+    "r61-v71-012-03": [
+      "biologie",
+      "Trace tardive"
+    ],
+    "r61-v71-012-04": [
+      "medicaments",
+      "Antibiotiques après viol"
     ],
     "r61-imob-definition": [
       "maladies",
@@ -9071,6 +9191,18 @@
       "scores",
       "Score de Lequesne"
     ],
+    "r61-v71-129-02": [
+      "signes",
+      "Bosses des doigts"
+    ],
+    "r61-v71-129-03": [
+      "etiologies",
+      "Deux jointures suspectes"
+    ],
+    "r61-v71-129-04": [
+      "imagerie",
+      "Aile d’oiseau"
+    ],
     "r61-cert-regles": [
       "methodologie",
       "Rédaction d’un certificat"
@@ -9843,6 +9975,18 @@
       "mecanismes",
       "Modèle de Bouchon"
     ],
+    "r61-v71-130-04": [
+      "prises-en-charge",
+      "Âgé en chirurgie"
+    ],
+    "r61-v71-130-05": [
+      "prises-en-charge",
+      "Marcher vite"
+    ],
+    "r61-v71-130-06": [
+      "medicaments",
+      "Outil d’ordonnance"
+    ],
     "r61-tme-systemes": [
       "mecanismes",
       "Systèmes de l’équilibre"
@@ -10194,6 +10338,14 @@
     "r61-v71-131-02": [
       "imagerie",
       "Hydrocéphalie à pression normale"
+    ],
+    "r61-v71-131-03": [
+      "complications",
+      "Marche qui ralentit"
+    ],
+    "r61-v71-131-04": [
+      "imagerie",
+      "Pieds collés au sol"
     ],
     "r61-tnc-def": [
       "maladies",
@@ -10746,6 +10898,26 @@
     "r61-v70-132-36": [
       "biologie",
       "Trouble neurocognitif"
+    ],
+    "r61-v71-132-01": [
+      "signes",
+      "Démence du front"
+    ],
+    "r61-v71-132-02": [
+      "imagerie",
+      "IRM du front"
+    ],
+    "r61-v71-132-03": [
+      "maladies",
+      "Motoneurone et comportement"
+    ],
+    "r61-v71-132-04": [
+      "signes",
+      "Déclin en marches"
+    ],
+    "r61-v71-132-05": [
+      "maladies",
+      "Désinhibition précoce"
     ],
     "r61-depa-definitions": [
       "maladies",
@@ -11718,6 +11890,14 @@
     "r61-v70-135-19": [
       "sante-publique",
       "Antalgiques"
+    ],
+    "r61-v71-135-01": [
+      "sante-publique",
+      "Loi et douleur"
+    ],
+    "r61-v71-135-02": [
+      "sante-publique",
+      "Comité de la douleur"
     ],
     "r61-dvul-definition": [
       "signes",
@@ -12923,6 +13103,26 @@
       "medicaments",
       "Crises fébriles"
     ],
+    "r61-v71-147-07": [
+      "etiologies",
+      "Fièvre du voyageur"
+    ],
+    "r61-v71-147-08": [
+      "prises-en-charge",
+      "Fièvre isolée"
+    ],
+    "r61-v71-147-09": [
+      "signes",
+      "Doigt douloureux"
+    ],
+    "r61-v71-147-10": [
+      "prises-en-charge",
+      "Fièvre bien vécue"
+    ],
+    "r61-v71-147-11": [
+      "medicaments",
+      "Rythme des prises"
+    ],
     "r61-ang-def": [
       "maladies",
       "Définition de l’angine"
@@ -13987,6 +14187,14 @@
       "medicaments",
       "Otite externe"
     ],
+    "r61-v71-150-01": [
+      "medicaments",
+      "Oreille douloureuse"
+    ],
+    "r61-v71-150-02": [
+      "germes",
+      "Oreille et œil"
+    ],
     "r61-men-syndrome": [
       "signes",
       "Syndrome méningé"
@@ -14730,6 +14938,22 @@
     "r61-v70-151-62": [
       "signes",
       "Méningite"
+    ],
+    "r61-v71-151-01": [
+      "maladies",
+      "Lymphocytes et sucre normal"
+    ],
+    "r61-v71-151-02": [
+      "etiologies",
+      "Méningite masquée"
+    ],
+    "r61-v71-151-03": [
+      "germes",
+      "Brèche ostéoméningée"
+    ],
+    "r61-v71-151-04": [
+      "germes",
+      "Eau douce et foie"
     ],
     "r61-prov-types": [
       "prises-en-charge",
@@ -15626,6 +15850,18 @@
     "r61-v71-155-04": [
       "germes",
       "Germe des abcès de peau"
+    ],
+    "r61-v71-155-05": [
+      "mecanismes",
+      "Toxine des furoncles"
+    ],
+    "r61-v71-155-06": [
+      "signes",
+      "Siège de l’anthrax"
+    ],
+    "r61-v71-155-07": [
+      "biologie",
+      "Prélever un ongle"
     ],
     "r61-ioa-entites": [
       "maladies",
@@ -18539,6 +18775,38 @@
       "biologie",
       "Hépatite chronique"
     ],
+    "r61-v71-167-01": [
+      "complications",
+      "Hépatite B de l’enfant"
+    ],
+    "r61-v71-167-02": [
+      "complications",
+      "Hépatite E qui dure"
+    ],
+    "r61-v71-167-03": [
+      "complications",
+      "Virus de l’eau"
+    ],
+    "r61-v71-167-04": [
+      "complications",
+      "Foie et années"
+    ],
+    "r61-v71-167-05": [
+      "complications",
+      "Cancer sans cirrhose"
+    ],
+    "r61-v71-167-06": [
+      "biologie",
+      "Guérison de l’hépatite B"
+    ],
+    "r61-v71-167-07": [
+      "mecanismes",
+      "Incubation du virus C"
+    ],
+    "r61-v71-167-08": [
+      "sante-publique",
+      "Guérir seul du virus C"
+    ],
     "r61-tlms-actes": [
       "methodologie",
       "Actes de télémédecine"
@@ -19218,6 +19486,38 @@
     "r61-v71-170-01": [
       "sante-publique",
       "Conseil aux voyageurs"
+    ],
+    "r61-v71-170-02": [
+      "sante-publique",
+      "Recommandations de voyage"
+    ],
+    "r61-v71-170-03": [
+      "sante-publique",
+      "Cartes du paludisme"
+    ],
+    "r61-v71-170-04": [
+      "sante-publique",
+      "Heures du moustique"
+    ],
+    "r61-v71-170-05": [
+      "prises-en-charge",
+      "Crème puis spray"
+    ],
+    "r61-v71-170-06": [
+      "mecanismes",
+      "Moustiquaire traitée"
+    ],
+    "r61-v71-170-07": [
+      "prises-en-charge",
+      "Vêtements du soir"
+    ],
+    "r61-v71-170-08": [
+      "prises-en-charge",
+      "Répulsif et enfant"
+    ],
+    "r61-v71-170-09": [
+      "mecanismes",
+      "Lieu de ponte"
     ],
     "r61-pdig-frequentes": [
       "germes",
@@ -20114,6 +20414,26 @@
     "r61-v71-176-03": [
       "maladies",
       "Intoxication alimentaire"
+    ],
+    "r61-v71-176-04": [
+      "mecanismes",
+      "Eau de riz"
+    ],
+    "r61-v71-176-05": [
+      "signes",
+      "Douleur avant la selle"
+    ],
+    "r61-v71-176-06": [
+      "signes",
+      "Température du choléra"
+    ],
+    "r61-v71-176-07": [
+      "etiologies",
+      "Virus de l’hiver"
+    ],
+    "r61-v71-176-08": [
+      "signes",
+      "Envie sans selle"
     ],
     "r61-ainf-def": [
       "medicaments",
@@ -22530,6 +22850,18 @@
     "r61-v71-186-06": [
       "etiologies",
       "Orage et asthme"
+    ],
+    "r61-v71-186-07": [
+      "biologie",
+      "Test de débrouillage"
+    ],
+    "r61-v71-186-08": [
+      "biologie",
+      "Test cutané"
+    ],
+    "r61-v71-186-09": [
+      "biologie",
+      "Allergène par allergène"
     ],
     "r61-fimd-def": [
       "seuils",
@@ -26395,6 +26727,34 @@
       "signes",
       "Hémoptysie"
     ],
+    "r61-v71-205-01": [
+      "prises-en-charge",
+      "Position du malade qui saigne"
+    ],
+    "r61-v71-205-02": [
+      "prises-en-charge",
+      "Un seul poumon"
+    ],
+    "r61-v71-205-03": [
+      "medicaments",
+      "Aérosol qui coagule"
+    ],
+    "r61-v71-205-04": [
+      "complications",
+      "Moelle et embolisation"
+    ],
+    "r61-v71-205-05": [
+      "prises-en-charge",
+      "Premier geste"
+    ],
+    "r61-v71-205-06": [
+      "prises-en-charge",
+      "Lieu de soins"
+    ],
+    "r61-v71-205-07": [
+      "biologie",
+      "pH du sang rejeté"
+    ],
     "r61-plr-syndrome": [
       "signes",
       "Syndrome pleural liquidien"
@@ -27019,6 +27379,14 @@
       "maladies",
       "Masse médiastinale"
     ],
+    "r61-v71-207-01": [
+      "complications",
+      "Endormir un enfant comprimé"
+    ],
+    "r61-v71-207-02": [
+      "imagerie",
+      "Voile sur la radio"
+    ],
     "r61-ircr-definition": [
       "seuils",
       "Définition de l’IRC"
@@ -27303,6 +27671,18 @@
       "signes",
       "Syndrome d’Ortner"
     ],
+    "r61-v71-208-03": [
+      "mecanismes",
+      "Oxygène et CO2"
+    ],
+    "r61-v71-208-04": [
+      "mecanismes",
+      "Œdèmes du BPCO"
+    ],
+    "r61-v71-208-05": [
+      "medicaments",
+      "Oxygène à la maison"
+    ],
     "r61-msp-esperance": [
       "sante-publique",
       "Espérance de vie et indicateurs"
@@ -27490,6 +27870,14 @@
     "r61-v71-021-04": [
       "sante-publique",
       "Nutrition"
+    ],
+    "r61-v71-021-05": [
+      "sante-publique",
+      "Vivre sans handicap"
+    ],
+    "r61-v71-021-06": [
+      "sante-publique",
+      "Vie des femmes"
     ],
     "r61-pid-definition": [
       "maladies",
@@ -27758,6 +28146,14 @@
     "r61-v71-210-06": [
       "imagerie",
       "Coquille d’œuf"
+    ],
+    "r61-v71-210-07": [
+      "imagerie",
+      "Ganglions calcifiés"
+    ],
+    "r61-v71-210-08": [
+      "imagerie",
+      "Aspect des hiles"
     ],
     "r61-sarc-def": [
       "maladies",
@@ -28690,6 +29086,14 @@
     "r61-v71-214-05": [
       "biologie",
       "Correction du citrate"
+    ],
+    "r61-v71-214-06": [
+      "signes",
+      "Regarder la rétine"
+    ],
+    "r61-v71-214-07": [
+      "complications",
+      "Danger des plaquettes basses"
     ],
     "r61-purp-def": [
       "signes",
@@ -30631,6 +31035,10 @@
       "biologie",
       "Fin du traitement"
     ],
+    "r61-v71-219-12": [
+      "medicaments",
+      "Saignées d’entretien"
+    ],
     "r61-mrar-definition": [
       "seuils",
       "Définition d’une maladie rare"
@@ -31062,6 +31470,22 @@
     "r61-v70-220-21": [
       "etiologies",
       "Adénopathies"
+    ],
+    "r61-v71-220-01": [
+      "biologie",
+      "Ganglion qui suppure"
+    ],
+    "r61-v71-220-02": [
+      "prises-en-charge",
+      "Attendre ou prélever"
+    ],
+    "r61-v71-220-03": [
+      "imagerie",
+      "Bilan du lymphome enfant"
+    ],
+    "r61-v71-220-04": [
+      "imagerie",
+      "Aiguille insuffisante"
     ],
     "r61-athr-definition": [
       "maladies",
@@ -31714,6 +32138,10 @@
     "r61-v70-222-43": [
       "sante-publique",
       "Risque cardiovasculaire"
+    ],
+    "r61-v71-222-01": [
+      "prises-en-charge",
+      "Objectif de poids"
     ],
     "r61-dysl-risque": [
       "scores",
@@ -32626,6 +33054,34 @@
     "r61-v70-224-35": [
       "signes",
       "HTA"
+    ],
+    "r61-v71-224-01": [
+      "prises-en-charge",
+      "Mesure hors cabinet"
+    ],
+    "r61-v71-224-02": [
+      "signes",
+      "Bras différents"
+    ],
+    "r61-v71-224-03": [
+      "maladies",
+      "Tension du cabinet"
+    ],
+    "r61-v71-224-04": [
+      "signes",
+      "Taille du brassard"
+    ],
+    "r61-v71-224-05": [
+      "signes",
+      "Hauteur du bras"
+    ],
+    "r61-v71-224-06": [
+      "biologie",
+      "Potassium et tension"
+    ],
+    "r61-v71-224-07": [
+      "imagerie",
+      "Voir la rétine"
     ],
     "r61-artm-ips": [
       "seuils",
@@ -34278,6 +34734,22 @@
     "r61-v71-023-04": [
       "prises-en-charge",
       "Deux dates"
+    ],
+    "r61-v71-023-05": [
+      "sante-publique",
+      "Fiabilité du conseil"
+    ],
+    "r61-v71-023-06": [
+      "medicaments",
+      "Anti-inflammatoires interdits"
+    ],
+    "r61-v71-023-07": [
+      "medicaments",
+      "Mal de tête de grossesse"
+    ],
+    "r61-v71-023-08": [
+      "medicaments",
+      "Début des folates"
     ],
     "r61-dthx-def": [
       "maladies",
@@ -35947,6 +36419,14 @@
       "signes",
       "Valvulopathie"
     ],
+    "r61-v71-233-01": [
+      "medicaments",
+      "Prolapsus mitral"
+    ],
+    "r61-v71-233-02": [
+      "medicaments",
+      "Âge et prothèse"
+    ],
     "r61-ic-fevg": [
       "scores",
       "Classification de l’IC selon la FEVG"
@@ -37127,6 +37607,18 @@
       "signes",
       "Tamponnade"
     ],
+    "r61-v71-235-03": [
+      "prises-en-charge",
+      "Péricardite et anticoagulant"
+    ],
+    "r61-v71-235-04": [
+      "signes",
+      "Pouls paradoxal"
+    ],
+    "r61-v71-235-05": [
+      "prises-en-charge",
+      "Péricardite rebelle"
+    ],
     "r61-acro-def": [
       "maladies",
       "Définitions des acrosyndromes"
@@ -38254,6 +38746,22 @@
     "r61-v71-024-13": [
       "maladies",
       "Retour d’Afrique"
+    ],
+    "r61-v71-024-14": [
+      "medicaments",
+      "Dose d’ocytocine"
+    ],
+    "r61-v71-024-15": [
+      "etiologies",
+      "Utérus fatigué"
+    ],
+    "r61-v71-024-16": [
+      "medicaments",
+      "Utérotonique long"
+    ],
+    "r61-v71-024-17": [
+      "signes",
+      "Regarder le placenta"
     ],
     "r61-goit-def": [
       "seuils",
@@ -41215,6 +41723,10 @@
       "etiologies",
       "Terrain hormonal"
     ],
+    "r61-v71-255-05": [
+      "biologie",
+      "Sucre dans les urines"
+    ],
     "r61-oedm-def": [
       "maladies",
       "Définition de l’œdème"
@@ -41562,6 +42074,50 @@
     "r61-v70-257-28": [
       "biologie",
       "Œdèmes"
+    ],
+    "r61-v71-257-01": [
+      "signes",
+      "Appuyer sur l’os"
+    ],
+    "r61-v71-257-02": [
+      "signes",
+      "Durée d’appui"
+    ],
+    "r61-v71-257-03": [
+      "signes",
+      "Nom du creux"
+    ],
+    "r61-v71-257-04": [
+      "mecanismes",
+      "Sel retenu"
+    ],
+    "r61-v71-257-05": [
+      "signes",
+      "Œdème de l’alité"
+    ],
+    "r61-v71-257-06": [
+      "signes",
+      "Œdème du matin"
+    ],
+    "r61-v71-257-07": [
+      "signes",
+      "Œdème du soir"
+    ],
+    "r61-v71-257-08": [
+      "seuils",
+      "Poids avant œdème"
+    ],
+    "r61-v71-257-09": [
+      "signes",
+      "Cou et chevilles"
+    ],
+    "r61-v71-257-10": [
+      "etiologies",
+      "Antalgique et œdème"
+    ],
+    "r61-v71-257-11": [
+      "mecanismes",
+      "Albumine et œdème"
     ],
     "r61-crea-interpretation": [
       "biologie",
@@ -42799,6 +43355,22 @@
       "signes",
       "Hématurie"
     ],
+    "r61-v71-260-01": [
+      "signes",
+      "Caillots dans l’urine"
+    ],
+    "r61-v71-260-02": [
+      "etiologies",
+      "Rouge sans hématies"
+    ],
+    "r61-v71-260-03": [
+      "signes",
+      "Urines foncées"
+    ],
+    "r61-v71-260-04": [
+      "etiologies",
+      "Fumeur et sang"
+    ],
     "r61-nglo-diagnostic": [
       "signes",
       "Signes d’une atteinte glomérulaire"
@@ -43790,6 +44362,34 @@
     "r61-v71-264-07": [
       "seuils",
       "Créatinine sous IEC"
+    ],
+    "r61-v71-264-08": [
+      "signes",
+      "Mains brûlantes"
+    ],
+    "r61-v71-264-09": [
+      "biologie",
+      "Enzyme absente"
+    ],
+    "r61-v71-264-10": [
+      "maladies",
+      "Cristaux à six côtés"
+    ],
+    "r61-v71-264-11": [
+      "mecanismes",
+      "Membrane basale"
+    ],
+    "r61-v71-264-12": [
+      "mecanismes",
+      "Gène de la goutte"
+    ],
+    "r61-v71-264-13": [
+      "medicaments",
+      "Créatinine et sartan"
+    ],
+    "r61-v71-264-14": [
+      "medicaments",
+      "Hausse banale"
     ],
     "r61-lith-def": [
       "maladies",
@@ -45099,6 +45699,22 @@
       "maladies",
       "Douleur abdominale de l’enfant"
     ],
+    "r61-v71-269-01": [
+      "signes",
+      "Douleur de nuit"
+    ],
+    "r61-v71-269-02": [
+      "signes",
+      "Test du saut"
+    ],
+    "r61-v71-269-03": [
+      "signes",
+      "Examen à ne pas oublier"
+    ],
+    "r61-v71-269-04": [
+      "scores",
+      "Échelle du tout-petit"
+    ],
     "r61-rfoet-imf-def": [
       "maladies",
       "Infection materno-fœtale"
@@ -46234,6 +46850,26 @@
     "r61-v71-272-06": [
       "etiologies",
       "Habitude à corriger"
+    ],
+    "r61-v71-272-07": [
+      "imagerie",
+      "Ulcère qui perfore"
+    ],
+    "r61-v71-272-08": [
+      "imagerie",
+      "Geste interdit"
+    ],
+    "r61-v71-272-09": [
+      "imagerie",
+      "Bulbe cicatrisé"
+    ],
+    "r61-v71-272-10": [
+      "medicaments",
+      "Souche sensible"
+    ],
+    "r61-v71-272-11": [
+      "biologie",
+      "Preuve d’éradication"
     ],
     "r61-dysph-def": [
       "signes",
@@ -47875,6 +48511,26 @@
       "biologie",
       "Ascite laiteuse"
     ],
+    "r61-v71-280-12": [
+      "signes",
+      "Point de ponction"
+    ],
+    "r61-v71-280-13": [
+      "medicaments",
+      "Ponction et coagulation"
+    ],
+    "r61-v71-280-14": [
+      "biologie",
+      "Liquide et créatinine"
+    ],
+    "r61-v71-280-15": [
+      "imagerie",
+      "Gâteau épiploïque"
+    ],
+    "r61-v71-280-16": [
+      "imagerie",
+      "Cœur et ascite"
+    ],
     "r61-sii-sous-types": [
       "maladies",
       "Sous-types du SII"
@@ -48098,6 +48754,10 @@
     "r61-v71-284-07": [
       "signes",
       "Symptôme obligatoire"
+    ],
+    "r61-v71-284-08": [
+      "scores",
+      "Familles du SII"
     ],
     "r61-dch-enfant": [
       "etiologies",
@@ -48446,6 +49106,26 @@
     "r61-v71-285-02": [
       "imagerie",
       "Os et maladie cœliaque"
+    ],
+    "r61-v71-285-03": [
+      "medicaments",
+      "Céréales du régime"
+    ],
+    "r61-v71-285-04": [
+      "prises-en-charge",
+      "Rate paresseuse"
+    ],
+    "r61-v71-285-05": [
+      "complications",
+      "Cancer de l’intestin grêle"
+    ],
+    "r61-v71-285-06": [
+      "medicaments",
+      "Durée du régime"
+    ],
+    "r61-v71-285-07": [
+      "imagerie",
+      "Os du cœliaque"
     ],
     "r61-diar-def": [
       "signes",
@@ -50426,6 +51106,10 @@
     "r61-v70-292-13": [
       "sante-publique",
       "Compte rendu anatomopathologique"
+    ],
+    "r61-v71-292-01": [
+      "signes",
+      "Doigts bombés"
     ],
     "r61-acp-realisation": [
       "methodologie",
@@ -52619,6 +53303,26 @@
       "sante-publique",
       "Cancer colorectal"
     ],
+    "r61-v71-301-01": [
+      "mecanismes",
+      "Temps du polype"
+    ],
+    "r61-v71-301-02": [
+      "seuils",
+      "Gros polype"
+    ],
+    "r61-v71-301-03": [
+      "mecanismes",
+      "Premier gène"
+    ],
+    "r61-v71-301-04": [
+      "mecanismes",
+      "Voie festonnée"
+    ],
+    "r61-v71-301-05": [
+      "mecanismes",
+      "Oncogène précoce"
+    ],
     "r61-tcut-classif": [
       "maladies",
       "Tumeurs cutanées bénignes ou malignes"
@@ -53102,6 +53806,18 @@
     "r61-v71-302-01": [
       "mecanismes",
       "Naissance du mélanome"
+    ],
+    "r61-v71-302-02": [
+      "maladies",
+      "Lèvre du fumeur"
+    ],
+    "r61-v71-302-03": [
+      "medicaments",
+      "Marges contrôlées"
+    ],
+    "r61-v71-302-04": [
+      "complications",
+      "Cancer sans métastase"
     ],
     "r61-tfoie-types": [
       "maladies",
@@ -54599,6 +55315,10 @@
       "mecanismes",
       "Gène du rétinoblastome"
     ],
+    "r61-v71-309-07": [
+      "medicaments",
+      "Petites cellules"
+    ],
     "r61-acch-bassin": [
       "mecanismes",
       "Bassin maternel"
@@ -55879,6 +56599,18 @@
       "biologie",
       "Découverte d’une LLC"
     ],
+    "r61-v71-318-02": [
+      "signes",
+      "Découverte de la LLC"
+    ],
+    "r61-v71-318-03": [
+      "mecanismes",
+      "Infections de la LLC"
+    ],
+    "r61-v71-318-04": [
+      "complications",
+      "LLC qui s’emballe"
+    ],
     "r61-lymph-adp": [
       "signes",
       "Adénopathie suspecte"
@@ -56778,6 +57510,10 @@
     "r61-v71-032-10": [
       "biologie",
       "Mère diabétique"
+    ],
+    "r61-v71-032-11": [
+      "signes",
+      "Palpation du nouveau-né"
     ],
     "r61-mye-definition": [
       "maladies",
@@ -60171,6 +60907,26 @@
       "biologie",
       "Lactates et incendie"
     ],
+    "r61-v71-334-08": [
+      "imagerie",
+      "Délai du scanner"
+    ],
+    "r61-v71-334-09": [
+      "signes",
+      "Fourmillements après un choc"
+    ],
+    "r61-v71-334-10": [
+      "prises-en-charge",
+      "Traumatisé dans le coma"
+    ],
+    "r61-v71-334-11": [
+      "etiologies",
+      "Incendie et lactates"
+    ],
+    "r61-v71-334-12": [
+      "seuils",
+      "Seuil de lactate"
+    ],
     "r61-tf-urgences": [
       "signes",
       "Urgences vitales du traumatisé facial"
@@ -61139,6 +61895,22 @@
       "signes",
       "Œil enfoncé"
     ],
+    "r61-v71-335-11": [
+      "complications",
+      "Fracas du visage"
+    ],
+    "r61-v71-335-12": [
+      "signes",
+      "Fracture en pyramide"
+    ],
+    "r61-v71-335-13": [
+      "signes",
+      "Dents qui se touchent"
+    ],
+    "r61-v71-335-14": [
+      "signes",
+      "Visage enfoncé"
+    ],
     "r61-coma-def": [
       "signes",
       "Définition du coma"
@@ -61735,6 +62507,18 @@
       "imagerie",
       "Post-partum"
     ],
+    "r61-v71-034-01": [
+      "complications",
+      "Utérus collé"
+    ],
+    "r61-v71-034-02": [
+      "signes",
+      "Saignement bénin"
+    ],
+    "r61-v71-034-03": [
+      "medicaments",
+      "Vaisseaux de l’utérus"
+    ],
     "r61-hmen-def": [
       "maladies",
       "Définition de l’hémorragie méningée"
@@ -62110,6 +62894,22 @@
     "r61-v70-341-26": [
       "complications",
       "Hémorragie méningée"
+    ],
+    "r61-v71-341-01": [
+      "mecanismes",
+      "Jaune du LCS"
+    ],
+    "r61-v71-341-02": [
+      "signes",
+      "Tubes de LCS"
+    ],
+    "r61-v71-341-03": [
+      "biologie",
+      "Chercher les pigments"
+    ],
+    "r61-v71-341-04": [
+      "signes",
+      "Tubes qui s’éclaircissent"
     ],
     "r61-syn-def": [
       "signes",
@@ -62890,6 +63690,22 @@
     "r61-v71-342-09": [
       "prises-en-charge",
       "Après la syncope"
+    ],
+    "r61-v71-342-10": [
+      "signes",
+      "Tomber à l’effort"
+    ],
+    "r61-v71-342-11": [
+      "signes",
+      "Presque évanoui"
+    ],
+    "r61-v71-342-12": [
+      "seuils",
+      "Chute de pression"
+    ],
+    "r61-v71-342-13": [
+      "imagerie",
+      "QRS et syncope"
     ],
     "r61-cfs-def": [
       "maladies",
@@ -64978,6 +65794,14 @@
     "r61-v71-348-03": [
       "prises-en-charge",
       "Voie d’abord"
+    ],
+    "r61-v71-348-04": [
+      "prises-en-charge",
+      "Potassium rebelle"
+    ],
+    "r61-v71-348-05": [
+      "seuils",
+      "Seuil d’épuration"
     ],
     "r61-pmol-liste": [
       "maladies",
@@ -67787,6 +68611,26 @@
       "complications",
       "Irradiation ancienne"
     ],
+    "r61-v71-354-07": [
+      "imagerie",
+      "Imagerie d’occlusion"
+    ],
+    "r61-v71-354-08": [
+      "imagerie",
+      "Cliché dépassé"
+    ],
+    "r61-v71-354-09": [
+      "imagerie",
+      "Paroi sans sang"
+    ],
+    "r61-v71-354-10": [
+      "imagerie",
+      "Contraste et rein"
+    ],
+    "r61-v71-354-11": [
+      "imagerie",
+      "Niveaux du grêle"
+    ],
     "r61-hdig-def": [
       "maladies",
       "Hémorragie digestive haute ou basse"
@@ -69335,6 +70179,18 @@
       "imagerie",
       "Image en cible"
     ],
+    "r61-v71-357-14": [
+      "etiologies",
+      "Air sous la coupole"
+    ],
+    "r61-v71-357-15": [
+      "etiologies",
+      "Péritonite d’origine génitale"
+    ],
+    "r61-v71-357-16": [
+      "imagerie",
+      "Scanner de l’enfant"
+    ],
     "r61-panc-def": [
       "maladies",
       "Définition de la pancréatite aiguë"
@@ -70446,6 +71302,22 @@
     "r61-v71-359-03": [
       "maladies",
       "Liquide pulmonaire"
+    ],
+    "r61-v71-359-04": [
+      "imagerie",
+      "Ailes de papillon"
+    ],
+    "r61-v71-359-05": [
+      "imagerie",
+      "Cœur et SDRA"
+    ],
+    "r61-v71-359-06": [
+      "imagerie",
+      "Petites lignes des bases"
+    ],
+    "r61-v71-359-07": [
+      "imagerie",
+      "Scissure visible"
     ],
     "r61-ctr-modal": [
       "medicaments",
@@ -72026,6 +72898,10 @@
     "r61-v70-361-36": [
       "sante-publique",
       "Luxation de l’épaule"
+    ],
+    "r61-v71-361-01": [
+      "signes",
+      "Bosse de l’épaule"
     ],
     "r61-prot-def": [
       "prises-en-charge",
@@ -76171,6 +77047,38 @@
       "sante-publique",
       "Conseil génétique"
     ],
+    "r61-v71-045-01": [
+      "mecanismes",
+      "Récessif à deux"
+    ],
+    "r61-v71-045-02": [
+      "mecanismes",
+      "Père et filles"
+    ],
+    "r61-v71-045-03": [
+      "mecanismes",
+      "Même gène, sévérité variable"
+    ],
+    "r61-v71-045-04": [
+      "mecanismes",
+      "Porteur sans signe"
+    ],
+    "r61-v71-045-05": [
+      "mecanismes",
+      "Transmis par la mère"
+    ],
+    "r61-v71-045-06": [
+      "mecanismes",
+      "Plus tôt, plus grave"
+    ],
+    "r61-v71-045-07": [
+      "mecanismes",
+      "Origine du chromosome"
+    ],
+    "r61-v71-045-08": [
+      "mecanismes",
+      "Parents sains, récidive"
+    ],
     "r61-suiv-ages": [
       "sante-publique",
       "Tranches d’âge pédiatriques"
@@ -76966,6 +77874,14 @@
     "r61-v71-047-01": [
       "maladies",
       "Pupille blanche"
+    ],
+    "r61-v71-047-02": [
+      "sante-publique",
+      "Suivi de l’enfant"
+    ],
+    "r61-v71-047-03": [
+      "sante-publique",
+      "Papier des 24 mois"
     ],
     "r61-nour-lait-choix": [
       "prises-en-charge",
@@ -77951,6 +78867,14 @@
       "maladies",
       "Responsabilité médicale"
     ],
+    "r61-v71-005-01": [
+      "sante-publique",
+      "Tribunal de l’Ordre"
+    ],
+    "r61-v71-005-02": [
+      "sante-publique",
+      "Erreur et faute"
+    ],
     "r61-scrot-orientation": [
       "signes",
       "Orientation devant une grosse bourse"
@@ -78450,6 +79374,30 @@
     "r61-v71-050-02": [
       "imagerie",
       "Orchi-épididymite"
+    ],
+    "r61-v71-050-03": [
+      "biologie",
+      "Urines de l’homme jeune"
+    ],
+    "r61-v71-050-04": [
+      "prises-en-charge",
+      "Bourse qui reste grosse"
+    ],
+    "r61-v71-050-05": [
+      "etiologies",
+      "Vessie mal vidée"
+    ],
+    "r61-v71-050-06": [
+      "signes",
+      "Testicule qui monte et descend"
+    ],
+    "r61-v71-050-07": [
+      "complications",
+      "Avenir de l’enfant opéré"
+    ],
+    "r61-v71-050-08": [
+      "etiologies",
+      "Terrain de cryptorchidie"
     ],
     "r61-strab-binoc": [
       "mecanismes",
@@ -80458,6 +81406,34 @@
     "r61-v71-057-04": [
       "imagerie",
       "Technique radiologique"
+    ],
+    "r61-v71-057-05": [
+      "maladies",
+      "Saignements du nourrisson"
+    ],
+    "r61-v71-057-06": [
+      "sante-publique",
+      "Âge des secouements"
+    ],
+    "r61-v71-057-07": [
+      "signes",
+      "Mesure de la tête"
+    ],
+    "r61-v71-057-08": [
+      "sante-publique",
+      "Répétition des gestes"
+    ],
+    "r61-v71-057-09": [
+      "imagerie",
+      "Cliché unique refusé"
+    ],
+    "r61-v71-057-10": [
+      "imagerie",
+      "Un cliché par os"
+    ],
+    "r61-v71-057-11": [
+      "prises-en-charge",
+      "Bébé qui hurle"
     ],
     "r61-prc-def": [
       "sante-publique",
@@ -83323,6 +84299,18 @@
       "medicaments",
       "Patience et dose"
     ],
+    "r61-v71-066-25": [
+      "medicaments",
+      "Sac en papier"
+    ],
+    "r61-v71-066-26": [
+      "prises-en-charge",
+      "Panique aux urgences"
+    ],
+    "r61-v71-066-27": [
+      "prises-en-charge",
+      "Après la crise"
+    ],
     "r61-tnd-tsa-def": [
       "maladies",
       "Définition du TSA"
@@ -83858,6 +84846,18 @@
     "r61-v71-068-02": [
       "maladies",
       "Irritabilité de l’enfant"
+    ],
+    "r61-v71-068-03": [
+      "maladies",
+      "Enfant cruel"
+    ],
+    "r61-v71-068-04": [
+      "maladies",
+      "Colères géantes"
+    ],
+    "r61-v71-068-05": [
+      "signes",
+      "Normal ou trouble"
     ],
     "r61-tca-def": [
       "maladies",
@@ -85659,6 +86659,14 @@
       "prises-en-charge",
       "Après l’infarctus"
     ],
+    "r61-v71-075-07": [
+      "medicaments",
+      "Varénicline"
+    ],
+    "r61-v71-075-08": [
+      "medicaments",
+      "Oreille et tabac"
+    ],
     "r61-abzd-definition": [
       "maladies",
       "Addiction aux benzodiazépines"
@@ -85852,6 +86860,10 @@
       "Benzodiazépines"
     ],
     "r61-v71-077-01": [
+      "sante-publique",
+      "Matériel stérile"
+    ],
+    "r61-v71-077-02": [
       "sante-publique",
       "Matériel stérile"
     ],
@@ -88994,6 +90006,18 @@
     "r61-v71-090-04": [
       "complications",
       "Séquelle du geste"
+    ],
+    "r61-v71-090-05": [
+      "complications",
+      "Tumeur coupée trop près"
+    ],
+    "r61-v71-090-06": [
+      "maladies",
+      "Cancer salivaire"
+    ],
+    "r61-v71-090-07": [
+      "imagerie",
+      "Tumeur mixte à l’IRM"
     ],
     "r61-defn-focal": [
       "signes",
@@ -98835,6 +99859,22 @@
       "biologie",
       "Microcytose du migrant"
     ],
+    "r61-v71-174-06": [
+      "complications",
+      "Ver et corticoïdes"
+    ],
+    "r61-v71-174-07": [
+      "maladies",
+      "Cœur et punaise"
+    ],
+    "r61-v71-174-08": [
+      "biologie",
+      "Globules petits"
+    ],
+    "r61-v71-174-09": [
+      "sante-publique",
+      "Bilan de l’arrivant"
+    ],
     "r61-nfs-normes": [
       "seuils",
       "Valeurs normales de l’hémogramme adulte"
@@ -99138,6 +100178,22 @@
     "r61-v70-212-20": [
       "biologie",
       "Hémogramme"
+    ],
+    "r61-v71-212-01": [
+      "seuils",
+      "Réticulocytes"
+    ],
+    "r61-v71-212-02": [
+      "seuils",
+      "Grandes hématies"
+    ],
+    "r61-v71-212-03": [
+      "mecanismes",
+      "Calcul du VGM"
+    ],
+    "r61-v71-212-04": [
+      "seuils",
+      "Charge en hémoglobine"
     ],
     "r61-kepi-methodes": [
       "methodologie",
@@ -99758,6 +100814,38 @@
     "r61-v71-290-08": [
       "mecanismes",
       "Seins denses"
+    ],
+    "r61-v71-290-09": [
+      "prises-en-charge",
+      "Lynch et côlon"
+    ],
+    "r61-v71-290-10": [
+      "prises-en-charge",
+      "Parent au premier degré"
+    ],
+    "r61-v71-290-11": [
+      "sante-publique",
+      "Kit sans rendez-vous"
+    ],
+    "r61-v71-290-12": [
+      "biologie",
+      "Sang dans les selles"
+    ],
+    "r61-v71-290-13": [
+      "biologie",
+      "Un seul geste"
+    ],
+    "r61-v71-290-14": [
+      "medicaments",
+      "Vaccin du collégien"
+    ],
+    "r61-v71-290-15": [
+      "sante-publique",
+      "Niveau de prévention"
+    ],
+    "r61-v71-290-16": [
+      "etiologies",
+      "Tabac et col"
     ],
     "r61-agra-def": [
       "seuils",
@@ -105975,6 +107063,10 @@
       "sante-publique",
       "Âge et risque"
     ],
+    "r61-v71-340-20": [
+      "etiologies",
+      "Risque numéro un"
+    ],
     "r61-secs-definition": [
       "sante-publique",
       "Définition de la sécurité sanitaire"
@@ -109831,6 +110923,18 @@
       "seuils",
       "SAOS sévère"
     ],
+    "r61-v71-110-02": [
+      "sante-publique",
+      "Fréquence des apnées"
+    ],
+    "r61-v71-110-03": [
+      "scores",
+      "Questionnaire du ronfleur"
+    ],
+    "r61-v71-110-04": [
+      "scores",
+      "Apnées sévères"
+    ],
     "r61-phan-definitions": [
       "methodologie",
       "Modèles du handicap"
@@ -111023,6 +112127,14 @@
       "medicaments",
       "Voie nasale"
     ],
+    "r61-v71-137-05": [
+      "mecanismes",
+      "Codéine et enfant"
+    ],
+    "r61-v71-137-06": [
+      "complications",
+      "Trop de morphine"
+    ],
     "r61-irb-cadres": [
       "maladies",
       "Cadres des infections respiratoires basses"
@@ -111667,6 +112779,14 @@
       "imagerie",
       "Pneumonie qui dure"
     ],
+    "r61-v71-154-04": [
+      "imagerie",
+      "Scanner secondaire"
+    ],
+    "r61-v71-154-05": [
+      "imagerie",
+      "Contrôle à distance"
+    ],
     "r61-tbc-epid": [
       "sante-publique",
       "Épidémiologie de la tuberculose"
@@ -112142,6 +113262,18 @@
     "r61-v71-159-01": [
       "medicaments",
       "Isoniazide et nerfs"
+    ],
+    "r61-v71-159-02": [
+      "biologie",
+      "Patient sans crachats"
+    ],
+    "r61-v71-159-03": [
+      "etiologies",
+      "Mineur et bacille"
+    ],
+    "r61-v71-159-04": [
+      "sante-publique",
+      "Métier exposé"
     ],
     "r61-iu-ecoli": [
       "germes",
@@ -112970,6 +114102,30 @@
     "r61-v71-161-21": [
       "complications",
       "Usage des antibiotiques"
+    ],
+    "r61-v71-161-22": [
+      "medicaments",
+      "Fosfomycine chez l’homme"
+    ],
+    "r61-v71-161-23": [
+      "medicaments",
+      "Prostate et abcès"
+    ],
+    "r61-v71-161-24": [
+      "sante-publique",
+      "Sonde et bactéries"
+    ],
+    "r61-v71-161-25": [
+      "sante-publique",
+      "Colonisation en EHPAD"
+    ],
+    "r61-v71-161-26": [
+      "prises-en-charge",
+      "Urines qui sentent"
+    ],
+    "r61-v71-161-27": [
+      "biologie",
+      "Bandelette de grossesse"
     ],
     "r61-ist-causes": [
       "germes",
@@ -114734,6 +115890,10 @@
     "r61-v71-168-07": [
       "signes",
       "Durée d’une poussée"
+    ],
+    "r61-v71-168-08": [
+      "prises-en-charge",
+      "Vacciner après contact"
     ],
     "r61-vihi-epid": [
       "sante-publique",
@@ -116591,6 +117751,14 @@
       "sante-publique",
       "Protéger des rayons"
     ],
+    "r61-v71-180-04": [
+      "mecanismes",
+      "Distance et dose"
+    ],
+    "r61-v71-180-05": [
+      "sante-publique",
+      "Discipline des rayons"
+    ],
     "r61-ur-definition": [
       "maladies",
       "Urticaire superficielle"
@@ -117330,6 +118498,42 @@
     "r61-v71-187-01": [
       "medicaments",
       "Unité phalangette"
+    ],
+    "r61-v71-187-02": [
+      "complications",
+      "Herpès sur eczéma"
+    ],
+    "r61-v71-187-03": [
+      "medicaments",
+      "Antiviral de l’eczéma"
+    ],
+    "r61-v71-187-04": [
+      "medicaments",
+      "Bout du doigt"
+    ],
+    "r61-v71-187-05": [
+      "medicaments",
+      "Paupières et corticoïde"
+    ],
+    "r61-v71-187-06": [
+      "medicaments",
+      "Rythme d’application"
+    ],
+    "r61-v71-187-07": [
+      "medicaments",
+      "Prévenir la rechute"
+    ],
+    "r61-v71-187-08": [
+      "prises-en-charge",
+      "Bain de l’atopique"
+    ],
+    "r61-v71-187-09": [
+      "mecanismes",
+      "Cible du dupilumab"
+    ],
+    "r61-v71-187-10": [
+      "complications",
+      "Yeux sous dupilumab"
     ],
     "r61-as-definition": [
       "maladies",
@@ -119207,6 +120411,30 @@
       "complications",
       "Immunosuppresseurs"
     ],
+    "r61-v71-192-05": [
+      "medicaments",
+      "Traitement de tous les lupus"
+    ],
+    "r61-v71-192-06": [
+      "prises-en-charge",
+      "Avant l’immunosuppresseur"
+    ],
+    "r61-v71-192-07": [
+      "medicaments",
+      "Vessie protégée"
+    ],
+    "r61-v71-192-08": [
+      "mecanismes",
+      "Cible du rituximab"
+    ],
+    "r61-v71-192-09": [
+      "medicaments",
+      "Champignon opportuniste"
+    ],
+    "r61-v71-192-10": [
+      "medicaments",
+      "Deux temps"
+    ],
     "r61-vasc-definition": [
       "maladies",
       "Définition d’une vascularite"
@@ -120111,6 +121339,18 @@
       "medicaments",
       "SAPL thrombotique"
     ],
+    "r61-v71-194-02": [
+      "signes",
+      "Livedo banal"
+    ],
+    "r61-v71-194-03": [
+      "signes",
+      "Livedo suspect"
+    ],
+    "r61-v71-194-04": [
+      "biologie",
+      "Mailles et caillots"
+    ],
     "r61-acg-def": [
       "maladies",
       "Artérite à cellules géantes"
@@ -120726,6 +121966,34 @@
     "r61-v71-195-13": [
       "complications",
       "Perdre la vue"
+    ],
+    "r61-v71-195-14": [
+      "sante-publique",
+      "Répartition mondiale"
+    ],
+    "r61-v71-195-15": [
+      "sante-publique",
+      "Femmes et Horton"
+    ],
+    "r61-v71-195-16": [
+      "complications",
+      "Perte de vue"
+    ],
+    "r61-v71-195-17": [
+      "signes",
+      "Vue double du sujet âgé"
+    ],
+    "r61-v71-195-18": [
+      "signes",
+      "Papille sans sang"
+    ],
+    "r61-v71-195-19": [
+      "signes",
+      "Pupille aveugle"
+    ],
+    "r61-v71-195-20": [
+      "complications",
+      "Second œil"
     ],
     "r61-crist-trois": [
       "maladies",
@@ -122234,6 +123502,54 @@
     "r61-v71-213-18": [
       "germes",
       "Estomac et fer"
+    ],
+    "r61-v71-213-19": [
+      "etiologies",
+      "Saignement lent"
+    ],
+    "r61-v71-213-20": [
+      "sante-publique",
+      "Anémie mondiale"
+    ],
+    "r61-v71-213-21": [
+      "biologie",
+      "Anémie qui réagit"
+    ],
+    "r61-v71-213-22": [
+      "biologie",
+      "Anémie de la grossesse"
+    ],
+    "r61-v71-213-23": [
+      "biologie",
+      "Moelle qui ne répond pas"
+    ],
+    "r61-v71-213-24": [
+      "biologie",
+      "Os douloureux et anémie"
+    ],
+    "r61-v71-213-25": [
+      "biologie",
+      "Petits globules"
+    ],
+    "r61-v71-213-26": [
+      "signes",
+      "Pâleur et peau foncée"
+    ],
+    "r61-v71-213-27": [
+      "biologie",
+      "Hématies en larme"
+    ],
+    "r61-v71-213-28": [
+      "biologie",
+      "Automate trompé"
+    ],
+    "r61-v71-213-29": [
+      "biologie",
+      "Hématies inégales"
+    ],
+    "r61-v71-213-30": [
+      "signes",
+      "Souffle d’anémie"
     ],
     "r61-abve-types": [
       "prises-en-charge",
@@ -123923,6 +125239,14 @@
       "medicaments",
       "Hydrocortisone substitutive"
     ],
+    "r61-v71-245-02": [
+      "mecanismes",
+      "Hérédité du bloc"
+    ],
+    "r61-v71-245-03": [
+      "etiologies",
+      "Naissance difficile"
+    ],
     "r61-gyma-definition": [
       "signes",
       "Définition de la gynécomastie"
@@ -125283,6 +126607,38 @@
       "seuils",
       "HbA1c du sujet âgé fragile"
     ],
+    "r61-v71-247-03": [
+      "medicaments",
+      "Temps passé dans la cible"
+    ],
+    "r61-v71-247-04": [
+      "biologie",
+      "Sucre trop haut deux fois"
+    ],
+    "r61-v71-247-05": [
+      "mecanismes",
+      "Retard du capteur"
+    ],
+    "r61-v71-247-06": [
+      "prises-en-charge",
+      "Croire ses symptômes"
+    ],
+    "r61-v71-247-07": [
+      "seuils",
+      "Glycémie d’avant repas"
+    ],
+    "r61-v71-247-08": [
+      "signes",
+      "Où piquer"
+    ],
+    "r61-v71-247-09": [
+      "signes",
+      "Flèche du capteur"
+    ],
+    "r61-v71-247-10": [
+      "signes",
+      "Boule sous la peau"
+    ],
     "r61-dnut-epidemio": [
       "sante-publique",
       "Épidémiologie de la dénutrition"
@@ -125990,6 +127346,10 @@
     "r61-v71-254-01": [
       "medicaments",
       "Folates avant la conception"
+    ],
+    "r61-v71-254-02": [
+      "complications",
+      "Vitamine avant sucre"
     ],
     "r61-apsp-certificat": [
       "sante-publique",
@@ -128103,6 +129463,26 @@
       "mecanismes",
       "Cellule et sodium"
     ],
+    "r61-v71-267-16": [
+      "biologie",
+      "Test au médicament"
+    ],
+    "r61-v71-267-17": [
+      "mecanismes",
+      "Cellule et sel"
+    ],
+    "r61-v71-267-18": [
+      "mecanismes",
+      "Mouvement de l’eau"
+    ],
+    "r61-v71-267-19": [
+      "mecanismes",
+      "Calcium et pancréas"
+    ],
+    "r61-v71-267-20": [
+      "mecanismes",
+      "Conservateur du sang"
+    ],
     "r61-lomb-examen": [
       "signes",
       "Interrogatoire et examen d’une lombalgie aiguë"
@@ -128962,6 +130342,14 @@
     "r61-v71-275-12": [
       "biologie",
       "Séquestration"
+    ],
+    "r61-v71-275-13": [
+      "imagerie",
+      "Taille de la rate"
+    ],
+    "r61-v71-275-14": [
+      "mecanismes",
+      "Rate normale"
     ],
     "r61-hepm-definition": [
       "signes",
@@ -130078,6 +131466,14 @@
     "r61-v71-306-05": [
       "maladies",
       "Tumeur de Krukenberg"
+    ],
+    "r61-v71-306-06": [
+      "prises-en-charge",
+      "Torsion d’annexe"
+    ],
+    "r61-v71-306-07": [
+      "prises-en-charge",
+      "But de la chirurgie"
     ],
     "r61-tpan-types": [
       "maladies",
@@ -132455,6 +133851,14 @@
       "sante-publique",
       "Décès toxiques"
     ],
+    "r61-v71-325-10": [
+      "sante-publique",
+      "Produits surveillés"
+    ],
+    "r61-v71-325-11": [
+      "sante-publique",
+      "Signaler un abus"
+    ],
     "r61-presc-cadres": [
       "methodologie",
       "Cadres juridiques de prescription"
@@ -133923,6 +135327,10 @@
       "prises-en-charge",
       "Arrêt par noyade"
     ],
+    "r61-v71-331-02": [
+      "seuils",
+      "CO2 et espoir"
+    ],
     "r61-ssex-definition": [
       "sante-publique",
       "Définition d’une SSE"
@@ -135179,6 +136587,34 @@
       "medicaments",
       "Amanite phalloïde : traitement"
     ],
+    "r61-v71-337-10": [
+      "maladies",
+      "Famille malade l’hiver"
+    ],
+    "r61-v71-337-11": [
+      "signes",
+      "Premiers signes du CO"
+    ],
+    "r61-v71-337-12": [
+      "complications",
+      "Séquelle retardée du CO"
+    ],
+    "r61-v71-337-13": [
+      "medicaments",
+      "Durée de l’oxygène"
+    ],
+    "r61-v71-337-14": [
+      "imagerie",
+      "Noyau sensible"
+    ],
+    "r61-v71-337-15": [
+      "mecanismes",
+      "Affinité du CO"
+    ],
+    "r61-v71-337-16": [
+      "etiologies",
+      "Fumée de narguilé"
+    ],
     "r61-anaph-phases": [
       "mecanismes",
       "Sensibilisation puis déclenchement"
@@ -135658,6 +137094,26 @@
     "r61-v71-338-05": [
       "prises-en-charge",
       "Prélèvements et adrénaline"
+    ],
+    "r61-v71-338-06": [
+      "biologie",
+      "Premier tube"
+    ],
+    "r61-v71-338-07": [
+      "biologie",
+      "Second tube"
+    ],
+    "r61-v71-338-08": [
+      "maladies",
+      "Tryptase haute au repos"
+    ],
+    "r61-v71-338-09": [
+      "mecanismes",
+      "Cellule de l’allergie"
+    ],
+    "r61-v71-338-10": [
+      "medicaments",
+      "Ordre des gestes"
     ],
     "r61-sca-idm-def": [
       "maladies",
@@ -137307,6 +138763,26 @@
       "complications",
       "Fracture supracondylienne"
     ],
+    "r61-v71-364-02": [
+      "mecanismes",
+      "Côtes du bébé"
+    ],
+    "r61-v71-364-03": [
+      "maladies",
+      "Os de verre"
+    ],
+    "r61-v71-364-04": [
+      "signes",
+      "Jambe du petit marcheur"
+    ],
+    "r61-v71-364-05": [
+      "signes",
+      "Venir trop tard"
+    ],
+    "r61-v71-364-06": [
+      "signes",
+      "Récit et lésion"
+    ],
     "r61-envi-sources": [
       "sante-publique",
       "Sources d’exposition environnementales"
@@ -138779,6 +140255,18 @@
       "imagerie",
       "Ostéochondrite de hanche"
     ],
+    "r61-v71-054-02": [
+      "germes",
+      "Os de l’écolier"
+    ],
+    "r61-v71-054-03": [
+      "imagerie",
+      "Eau dans la hanche"
+    ],
+    "r61-v71-054-04": [
+      "medicaments",
+      "Antibiotique de la hanche"
+    ],
     "r61-sexn-definitions": [
       "methodologie",
       "Genre, sexualité et société"
@@ -140167,6 +141655,38 @@
       "mecanismes",
       "Cible des hypnotiques"
     ],
+    "r61-v71-074-09": [
+      "medicaments",
+      "Vieux et anxieux"
+    ],
+    "r61-v71-074-10": [
+      "medicaments",
+      "Fin de traitement"
+    ],
+    "r61-v71-074-11": [
+      "medicaments",
+      "Foie malade"
+    ],
+    "r61-v71-074-12": [
+      "medicaments",
+      "Anxiolytique et ECG"
+    ],
+    "r61-v71-074-13": [
+      "medicaments",
+      "Somnifère limité"
+    ],
+    "r61-v71-074-14": [
+      "complications",
+      "Calmant qui excite"
+    ],
+    "r61-v71-074-15": [
+      "sante-publique",
+      "Ordonnance spéciale"
+    ],
+    "r61-v71-074-16": [
+      "medicaments",
+      "Hypnotique réglementé"
+    ],
     "r61-alc-verre": [
       "seuils",
       "Verre standard"
@@ -140799,6 +142319,22 @@
       "seuils",
       "Delirium tremens"
     ],
+    "r61-v71-076-02": [
+      "scores",
+      "Critères du DSM-5"
+    ],
+    "r61-v71-076-03": [
+      "scores",
+      "Fenêtre d’observation"
+    ],
+    "r61-v71-076-04": [
+      "scores",
+      "Grille complète"
+    ],
+    "r61-v71-076-05": [
+      "scores",
+      "Usage continu"
+    ],
     "r61-adro-definition": [
       "maladies",
       "Définition de l’addiction"
@@ -141181,6 +142717,14 @@
     ],
     "r61-v71-078-08": [
       "imagerie",
+      "Cœur et méthadone"
+    ],
+    "r61-v71-078-09": [
+      "medicaments",
+      "Attendre avant de commencer"
+    ],
+    "r61-v71-078-10": [
+      "biologie",
       "Cœur et méthadone"
     ],
     "r61-vis-causes": [
@@ -141726,6 +143270,34 @@
     "r61-v71-081-02": [
       "complications",
       "Infection après cataracte"
+    ],
+    "r61-v71-081-03": [
+      "signes",
+      "Lampe alternée"
+    ],
+    "r61-v71-081-04": [
+      "signes",
+      "Pupille dans le noir"
+    ],
+    "r61-v71-081-05": [
+      "signes",
+      "Pupille à la lumière"
+    ],
+    "r61-v71-081-06": [
+      "mecanismes",
+      "Pupille épargnée"
+    ],
+    "r61-v71-081-07": [
+      "complications",
+      "Pupille du comateux"
+    ],
+    "r61-v71-081-08": [
+      "mecanismes",
+      "Relais du réflexe"
+    ],
+    "r61-v71-081-09": [
+      "signes",
+      "Lumière sans effet"
     ],
     "r61-oeil-examen": [
       "signes",
@@ -142522,6 +144094,10 @@
     "r61-v71-088-05": [
       "complications",
       "Lobectomie thyroïdienne"
+    ],
+    "r61-v71-088-06": [
+      "signes",
+      "Voix perdue, toux sonore"
     ],
     "r61-surd-tonal": [
       "methodologie",

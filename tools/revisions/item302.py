@@ -961,3 +961,24 @@ C(Carte("v71-302-01", "302-03", "mecanismes", "Naissance du mélanome", "unique"
     "Origine",
     "Retirer tous les grains de beauté ne protège donc pas. On surveille l’apparition d’une tache.",
     ("INCa · Mélanome cutané, épidémiologie et prévention", "https://www.e-cancer.fr"), saisie=unique("+Peau saine, 70 à 80 %", "Nævus, 90 %", "Cicatrice, 60 %", "Kératose, 70 %")))
+C(Carte("v71-302-02", "302-05", "maladies", "Lèvre du fumeur", "unique", 4,
+    "Quel cancer de la peau atteint surtout la lèvre inférieure ?",
+    ["Carcinome épidermoïde"],
+    ["Soleil et tabac", "Risque ganglionnaire"],
+    "Cancer",
+    "Le carcinome basocellulaire naît rarement sur une muqueuse.",
+    ("CEDEF · Collège des enseignants en dermatologie de France, item 302", "https://www.sfdermato.org"), saisie=unique("+Carcinome épidermoïde", "Carcinome basocellulaire", "Mélanome", "Lymphome cutané")))
+C(Carte("v71-302-03", "302-05", "medicaments", "Marges contrôlées", "unique", 7,
+    "Quelle technique opératoire vérifie toutes les marges au microscope, en direct ?",
+    ["Chirurgie de Mohs"],
+    ["Visage, récidive", "Épargne de peau"],
+    "Technique",
+    "On retire couche par couche jusqu’à ce que les berges soient saines.",
+    ("CEDEF · Collège des enseignants en dermatologie de France, item 302", "https://www.sfdermato.org"), saisie=unique("+Chirurgie de Mohs", "Curetage", "Cryochirurgie", "Laser CO2")))
+C(Carte("v71-302-04", "302-05", "complications", "Cancer sans métastase", "unique", 3,
+    "Quel cancer cutané fréquent ne donne presque jamais de métastase ?",
+    ["Carcinome basocellulaire"],
+    ["Perle translucide", "Extension locale"],
+    "Cancer",
+    "Il tue peu mais détruit sur place : nez, paupière, oreille.",
+    ("CEDEF · Collège des enseignants en dermatologie de France, item 302", "https://www.sfdermato.org"), saisie=unique("+Carcinome basocellulaire", "Mélanome", "Carcinome de Merkel", "Carcinome épidermoïde")))
