@@ -978,3 +978,31 @@ C(Carte("v71-272-17", "272-04", "signes", "Silence sous anti-inflammatoires", "u
     "Présentation",
     "L’hémorragie est parfois le premier signe.",
     ("Collégiale des universitaires en hépato-gastro-entérologie (CDU-HGE) · Référentiel, item 272", "https://www.snfge.org"), saisie=unique("+Peu symptomatique", "Hyperalgique dès le premier jour", "Fébrile", "Avec ictère")))
+C(Carte("v71-272-18", "272-11", "imagerie", "Des coupes sans attendre", "unique", 1,
+    "Ventre de bois chez un patient stable : quel examen demander ?",
+    ["Scanner abdominopelvien"],
+    ["Pneumopéritoine", "Cause visible"],
+    "Examen",
+    "Une instabilité mène directement au bloc.",
+    ("Collégiale des universitaires en hépato-gastro-entérologie (CDU-HGE) · Référentiel, item 272", "https://www.snfge.org"), saisie=unique("+Scanner abdominopelvien", "Échographie pelvienne", "Coloscopie", "Transit baryté")))
+C(Carte("v71-272-19", "272-11", "imagerie", "Adieu l’ASP", "unique", 1,
+    "Pneumopéritoine : pourquoi préférer le scanner à la radiographie ?",
+    ["Plus sensible et étiologique"],
+    ["Air libre minime", "Siège de la perforation"],
+    "Avantage",
+    "Il voit quelques bulles et leur origine.",
+    ("Collégiale des universitaires en hépato-gastro-entérologie (CDU-HGE) · Référentiel, item 272", "https://www.snfge.org"), saisie=unique("+Plus sensible et étiologique", "Moins irradiant", "Moins cher", "Réalisable sans radiologue")))
+C(Carte("v71-272-20", "272-11", "imagerie", "De l’air sous la coupole", "unique", 1,
+    "Cliché de thorax debout, ulcère perforé : quel signe chercher ?",
+    ["Croissant gazeux sous-diaphragmatique"],
+    ["Souvent à droite", "Absent dans un cas sur quatre"],
+    "Signe",
+    "Son absence n’élimine pas une perforation.",
+    ("Collégiale des universitaires en hépato-gastro-entérologie (CDU-HGE) · Référentiel, item 272", "https://www.snfge.org"), saisie=unique("+Croissant gazeux sous-diaphragmatique", "Niveaux liquides centraux", "Ligne bleue pleurale", "Images en cocarde")))
+C(Carte("v71-272-21", "272-11", "prises-en-charge", "Un téléphone, tout de suite", "unique", 1,
+    "Ventre de bois aux urgences : qui appeler avant même l’imagerie ?",
+    ["Chirurgien viscéral"],
+    ["Bloc opératoire", "À jeun"],
+    "Avis",
+    "Le patient reste à jeun, perfusé et antalgisé.",
+    ("Collégiale des universitaires en hépato-gastro-entérologie (CDU-HGE) · Référentiel, item 272", "https://www.snfge.org"), saisie=unique("+Chirurgien viscéral", "Rhumatologue", "Néphrologue", "Endocrinologue")))

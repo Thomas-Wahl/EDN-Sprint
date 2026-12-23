@@ -929,3 +929,17 @@ C(Carte("v71-358-11", "358-01", "seuils", "Une fois sur cinq", "unique", 3,
     "Proportion",
     "La nécrose s’infecte surtout après la première semaine.",
     ("Banks PA et al. Classification of acute pancreatitis 2012: revision of the Atlanta classification. Gut 2013;62:102-11", "https://doi.org/10.1136/gutjnl-2012-302779"), saisie=unique("+Environ 20 %", "Environ 80 %", "Moins de 1 %", "Environ 60 %")))
+C(Carte("v71-358-12", "358-10", "etiologies", "Dix ans d’alcool", "unique", 2,
+    "Première poussée douloureuse chez un grand buveur : quelle maladie est déjà là ?",
+    ["Pancréatite chronique sous-jacente"],
+    ["Calcifications", "Plus de 80 g par jour"],
+    "Terrain",
+    "Les calcifications apparaissent après plusieurs années.",
+    ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 358, pancréatite aiguë", "https://www.snfge.org"), saisie=unique("+Pancréatite chronique sous-jacente", "Cancer du pancréas avancé", "Diabète de type 1", "Lithiase")))
+C(Carte("v71-358-13", "358-10", "imagerie", "Chercher des calculs", "unique", 1,
+    "Lipase très haute : quel examen, dans les 24 heures, cherche la cause biliaire ?",
+    ["Échographie abdominale"],
+    ["Vésicule", "Dans les 24 heures"],
+    "Examen",
+    "Le scanner est plus utile après 72 heures.",
+    ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 358, pancréatite aiguë", "https://www.snfge.org"), saisie=unique("+Échographie abdominale", "Scanner sans injection à J0", "Coloscopie", "Transit baryté")))

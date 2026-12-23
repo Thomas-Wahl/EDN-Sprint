@@ -1016,3 +1016,24 @@ C(Carte("v71-159-12", "159-12", "medicaments", "Une molécule de moins", "unique
     "Résultat",
     "Il prévient seulement le risque de résistance primaire.",
     ("CMIT · ECN.Pilly, Maladies infectieuses et tropicales, item 159", "https://www.infectiologie.com"), saisie=unique("+Sensibilité à l’isoniazide connue", "Négativation du crachat", "Normalisation de la CRP", "Disparition de la fièvre")))
+C(Carte("v71-159-13", "159-17", "medicaments", "Une petite papule blanche", "unique", 1,
+    "BCG : dans quel plan de la peau injecter ?",
+    ["Intradermique"],
+    ["Papule en peau d’orange", "Face externe du bras"],
+    "Voie",
+    "Une injection trop profonde favorise les abcès.",
+    ("Ministère de la Santé · Calendrier des vaccinations, BCG", "https://sante.gouv.fr/prevention-en-sante/preserver-sa-sante/vaccination/calendrier-vaccinal"), saisie=unique("+Intradermique", "Intramusculaire profond", "Sous-cutané", "Transcutané par patch")))
+C(Carte("v71-159-14", "159-17", "complications", "Un ganglion sous le bras", "unique", 2,
+    "Ganglion axillaire qui se ramollit trois mois après un BCG : quelle complication ?",
+    ["Adénite suppurée"],
+    ["Côté vacciné", "Guérison lente"],
+    "Complication",
+    "Elle guérit le plus souvent sans traitement.",
+    ("Ministère de la Santé · Calendrier des vaccinations, BCG", "https://sante.gouv.fr/prevention-en-sante/preserver-sa-sante/vaccination/calendrier-vaccinal"), saisie=unique("+Adénite suppurée", "Lymphome de l’enfant", "Maladie des griffes du chat", "Bécégite généralisée")))
+C(Carte("v71-159-15", "159-17", "sante-publique", "Après la maternité", "unique", 2,
+    "Nourrisson exposé à la tuberculose par sa famille : dès quel âge vacciner ?",
+    ["1 mois"],
+    ["Dépistage néonatal du déficit immunitaire", "Avant 15 ans"],
+    "Âge",
+    "On attend le résultat du dépistage du déficit immunitaire sévère.",
+    ("Ministère de la Santé · Calendrier des vaccinations, BCG", "https://sante.gouv.fr/prevention-en-sante/preserver-sa-sante/vaccination/calendrier-vaccinal"), saisie=unique("+1 mois", "2 ans", "6 mois", "12 mois")))

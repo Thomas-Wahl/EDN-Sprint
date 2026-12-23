@@ -936,3 +936,31 @@ C(Carte("v71-349-22", "349-02", "mecanismes", "D’un bord à l’autre de la ma
     "Gaines",
     "Les autres gaines s’arrêtent au pli palmaire.",
     ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 349", "https://www.sofcot.fr"), saisie=unique("+Pouce et auriculaire", "Index et majeur", "Majeur et annulaire", "Index et annulaire")))
+C(Carte("v71-349-23", "349-13", "prises-en-charge", "Rincer la gaine", "unique", 1,
+    "Doigt en crochet, douleur au cul-de-sac : quel traitement ?",
+    ["Lavage chirurgical urgent"],
+    ["Bloc opératoire", "Incision aux deux extrémités"],
+    "Traitement",
+    "Chaque heure compte pour le tendon.",
+    ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 349", "https://www.sofcot.fr"), saisie=unique("+Lavage chirurgical urgent", "Antibiotique seul dix jours", "Bains antiseptiques", "Attelle simple")))
+C(Carte("v71-349-24", "349-13", "prises-en-charge", "Le poignet levé", "unique", 3,
+    "Main infectée après le bloc : quelle position d’attelle évite les raideurs ?",
+    ["Intrinsèque plus"],
+    ["Métacarpo-phalangiennes fléchies", "Doigts tendus"],
+    "Position",
+    "Les ligaments collatéraux y restent en tension.",
+    ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 349", "https://www.sofcot.fr"), saisie=unique("+Intrinsèque plus", "Poing fermé", "Main plate, poignet fléchi", "Doigts en griffe")))
+C(Carte("v71-349-25", "349-13", "medicaments", "La gueule du chat", "unique", 1,
+    "Gaine infectée après une morsure de chat : quel antibiotique ?",
+    ["Amoxicilline-acide clavulanique"],
+    ["Pasteurella et anaérobies", "Voie veineuse au départ"],
+    "Antibiotique",
+    "Les céphalosporines de première génération échouent sur Pasteurella.",
+    ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 349", "https://www.sofcot.fr"), saisie=unique("+Amoxicilline-acide clavulanique", "Clindamycine seule", "Céfalexine", "Cotrimoxazole")))
+C(Carte("v71-349-26", "349-13", "complications", "Le doigt qui ne plie plus", "unique", 2,
+    "Adhérences du tendon après infection : quelle séquelle ?",
+    ["Raideur du doigt"],
+    ["Kinésithérapie précoce", "Ténolyse possible"],
+    "Séquelle",
+    "La rééducation débute dès les premiers jours.",
+    ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 349", "https://www.sofcot.fr"), saisie=unique("+Raideur du doigt", "Hyperlaxité", "Tremblement", "Gangrène sèche")))

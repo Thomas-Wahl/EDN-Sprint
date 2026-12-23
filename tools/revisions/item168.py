@@ -981,3 +981,31 @@ C(Carte("v71-168-21", "168-09", "complications", "Le virus dans l’artère", "u
     "Complication",
     "Elle se traite par aciclovir IV et corticoïdes.",
     ("CMIT · E. Pilly, ECN Pilly, item 168", "https://www.infectiologie.com"), saisie=unique("+Vascularite cérébrale", "Embolie d’origine cardiaque", "Thrombophlébite", "Hypertension maligne")))
+C(Carte("v71-168-22", "168-10", "maladies", "Un ciel étoilé", "unique", 1,
+    "Vésicules d’âges différents, cuir chevelu compris : quelle maladie ?",
+    ["Varicelle"],
+    ["Prurit", "Poussées successives"],
+    "Maladie",
+    "L’éviction scolaire n’est pas obligatoire.",
+    ("CMIT · E. Pilly, ECN Pilly, item 168", "https://www.infectiologie.com"), saisie=unique("+Varicelle", "Mpox", "Syndrome pieds-mains-bouche", "Gale")))
+C(Carte("v71-168-23", "168-10", "maladies", "Couleur de miel", "unique", 1,
+    "Croûtes jaunes autour de la bouche, contagieuses : quel diagnostic ?",
+    ["Impétigo"],
+    ["Staphylocoque ou streptocoque", "Mupirocine"],
+    "Diagnostic",
+    "Une forme peu étendue se traite localement.",
+    ("CMIT · E. Pilly, ECN Pilly, item 168", "https://www.infectiologie.com"), saisie=unique("+Impétigo", "Herpès labial récidivant", "Eczéma atopique", "Perlèche")))
+C(Carte("v71-168-24", "168-10", "maladies", "Tous au même stade", "unique", 2,
+    "Pustules ombiliquées toutes au même stade, ganglions de l’aine : quelle maladie ?",
+    ["Mpox"],
+    ["Contact intime", "Isolement"],
+    "Maladie",
+    "C’est une maladie à déclaration obligatoire.",
+    ("CMIT · E. Pilly, ECN Pilly, item 168", "https://www.infectiologie.com"), saisie=unique("+Mpox", "Varicelle de l’adulte", "Syphilis secondaire", "Acné")))
+C(Carte("v71-168-25", "168-10", "signes", "Avant la vésicule", "unique", 2,
+    "Varicelle : quelle est la toute première forme d’un bouton ?",
+    ["Macule rose"],
+    ["Vésicule en quelques heures", "Goutte de rosée"],
+    "Lésion",
+    "La vésicule apparaît en moins d’un jour.",
+    ("CMIT · E. Pilly, ECN Pilly, item 168", "https://www.infectiologie.com"), saisie=unique("+Macule rose", "Croûte brune", "Nodule ferme", "Pustule jaune")))

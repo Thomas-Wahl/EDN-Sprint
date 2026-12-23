@@ -773,9 +773,30 @@ C(Carte("v71-261-14", "261-01", "maladies", "Du sang avec le rhume", "unique", 1
     "Elle évolue vers l’insuffisance rénale chez un quart des patients environ.",
     ("Collège universitaire des enseignants de néphrologie (CUEN) · Néphrologie, item 261 Néphropathies glomérulaires", "https://cuen.fr"), saisie=unique("+Maladie de Berger", "Glomérulonéphrite post-infectieuse", "Amylose", "Maladie de Goodpasture")))
 C(Carte("v71-261-15", "261-01", "prises-en-charge", "Traiter sans piquer", "unique", 1,
-    "Syndrome néphrotique avant 10 ans sans HTA ni hématurie : quelle conduite suit-on ?",
+    "Syndrome néphrotique avant 10 ans sans HTA ni hématurie : de quelle situation s’agit-il ?",
     ["SNLGM corticosensible de l’enfant"],
     ["Prednisone d’abord", "Pas de prélèvement initial"],
     "Situation",
     "La réponse aux corticoïdes confirme le diagnostic.",
     ("Collège universitaire des enseignants de néphrologie (CUEN) · Néphrologie, item 261 Néphropathies glomérulaires", "https://cuen.fr"), saisie=unique("+SNLGM corticosensible de l’enfant", "Glomérulonéphrite extracapillaire", "Amylose secondaire", "Lupus")))
+C(Carte("v71-261-16", "261-08", "signes", "Pure ou impure", "unique", 2,
+    "Néphrose pure de l’enfant : que trouve-t-on comme sang urinaire et pression haute ?",
+    ["Absentes le plus souvent"],
+    ["Sinon, biopsie", "Créatinine normale"],
+    "Présence",
+    "Leur présence fait parler de forme impure.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Néphrologie, item 261 Néphropathies glomérulaires", "https://cuen.fr"), saisie=unique("+Absentes le plus souvent", "Constantes et marquées", "Sévères au réveil", "Présentes ensemble")))
+C(Carte("v71-261-17", "261-08", "medicaments", "Un mois avant de conclure", "unique", 2,
+    "Prednisone à 60 mg/m² : quand déclarer la néphrose corticorésistante ?",
+    ["4 semaines"],
+    ["Trois bolus ensuite", "Biopsie rénale"],
+    "Délai",
+    "Trois bolus de méthylprednisolone complètent le test.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Néphrologie, item 261 Néphropathies glomérulaires", "https://cuen.fr"), saisie=unique("+4 semaines", "3 jours", "1 an", "6 mois")))
+C(Carte("v71-261-18", "261-08", "signes", "Des yeux bouffis", "unique", 1,
+    "Fausse conjonctivite matinale : où l’œdème de la néphrose débute-t-il ?",
+    ["Paupières au réveil"],
+    ["Blanc, mou, indolore", "Pris pour une allergie"],
+    "Siège",
+    "On le confond souvent avec une allergie.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Néphrologie, item 261 Néphropathies glomérulaires", "https://cuen.fr"), saisie=unique("+Paupières au réveil", "Mains le soir", "Lèvres après le repas", "Cou")))

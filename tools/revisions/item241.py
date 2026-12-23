@@ -941,3 +941,31 @@ C(Carte("v71-241-10", "241-07", "maladies", "Des grains au microscope", "unique"
     "Type",
     "La survie à dix ans dépasse 90 %.",
     ("SFE-AFCE-SFMN · Consensus sur la prise en charge des nodules thyroïdiens, Ann Endocrinol 2022", "https://doi.org/10.1016/j.ando.2022.10.001"), saisie=unique("+Papillaire", "Anaplasique du sujet âgé", "Médullaire", "Lymphome")))
+C(Carte("v71-241-11", "241-10", "scores", "La case de droite", "unique", 1,
+    "Cytologie Bethesda : que signifie la catégorie la plus élevée ?",
+    ["Malin"],
+    ["Risque proche de 97 à 99 %", "Chirurgie"],
+    "Conclusion",
+    "La chirurgie est alors indiquée.",
+    ("Russ et al. · EU-TIRADS, Eur Thyroid J 2017", "https://doi.org/10.1159/000478927"), saisie=unique("+Malin", "Non diagnostique", "Bénin", "Suspect sans certitude")))
+C(Carte("v71-241-12", "241-10", "biologie", "Un dosage de trop", "unique", 1,
+    "Nodule découvert, TSH à 1,8 : quel intérêt de doser les hormones thyroïdiennes ?",
+    ["Inutile"],
+    ["TSH suffisante", "Échographie ensuite"],
+    "Utilité",
+    "La TSH seule guide la suite.",
+    ("Russ et al. · EU-TIRADS, Eur Thyroid J 2017", "https://doi.org/10.1159/000478927"), saisie=unique("+Inutile", "Utile pour dater le nodule", "Obligatoire avant ponction", "À répéter chaque mois")))
+C(Carte("v71-241-13", "241-10", "seuils", "Le nodule le plus suspect", "unique", 2,
+    "Nodule très hypoéchogène, contours irréguliers : à partir de quelle taille ponctionner ?",
+    ["Plus de 10 mm"],
+    ["EU-TIRADS 5", "Ganglion suspect à part"],
+    "Taille",
+    "En dessous, on peut surveiller s’il n’y a pas de ganglion.",
+    ("Russ et al. · EU-TIRADS, Eur Thyroid J 2017", "https://doi.org/10.1159/000478927"), saisie=unique("+Plus de 10 mm", "Plus de 30 mm", "Plus de 40 mm", "Plus de 25 mm")))
+C(Carte("v71-241-14", "241-10", "signes", "La voix qui change", "unique", 1,
+    "Goitre et voix bitonale : quel symptôme oriente vers une tumeur maligne ?",
+    ["Dysphonie"],
+    ["Nerf récurrent", "Laryngoscopie"],
+    "Signe",
+    "Elle traduit une atteinte du nerf récurrent.",
+    ("Russ et al. · EU-TIRADS, Eur Thyroid J 2017", "https://doi.org/10.1159/000478927"), saisie=unique("+Dysphonie", "Palpitations nocturnes", "Frilosité", "Tremblement")))

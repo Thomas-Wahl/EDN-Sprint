@@ -1367,3 +1367,10 @@ C(Carte("v71-076-20", "076-07", "signes", "Pouls, sueurs, tremblements", "unique
     "Score",
     "Il est répété pour adapter la dose.",
     ("SFA · Mésusage de l’alcool : dépistage, diagnostic et traitement", "https://santepubliquefrance.fr/content/download/103886/1692014?version=2"), saisie=unique("+Score de Cushman", "Score de Child-Pugh", "Score AUDIT-C", "Score de Fagerström")))
+C(Carte("v71-076-21", "076-10", "sante-publique", "Sans exiger l’arrêt", "unique", 1,
+    "Matériel stérile, accueil anonyme, tests rapides : quelle mission remplit un CAARUD ?",
+    ["Réduction des risques"],
+    ["Anonyme et gratuit", "Seringues, pipes"],
+    "Mission",
+    "Les CSAPA assurent le soin et la substitution.",
+    ("HAS · Repérage précoce et intervention brève (2021)", "https://www.has-sante.fr/jcms/c_1795221/fr/outil-d-aide-au-reperage-precoce-et-intervention-breve-alcool-cannabis-tabac-chez-l-adulte"), saisie=unique("+Réduction des risques", "Sevrage hospitalier", "Prescription de méthadone", "Contrôle judiciaire")))

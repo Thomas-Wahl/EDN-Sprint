@@ -791,3 +791,31 @@ C(Carte("v71-100-14", "100-03", "maladies", "Des halos autour des lampes", "uniq
     "Diagnostic",
     "C’est une urgence thérapeutique de quelques heures.",
     ("Collège des enseignants de neurologie · Référentiel, item 100", "https://www.cen-neurologie.fr"), saisie=unique("+Glaucome aigu par fermeture de l’angle", "Uvéite antérieure aiguë", "Kératite herpétique", "Conjonctivite")))
+C(Carte("v71-100-15", "100-01", "maladies", "Le disque optique gonfle", "unique", 1,
+    "Céphalée du matin, vomissements, papilles floues : quel mécanisme ?",
+    ["Hypertension intracrânienne"],
+    ["Éclipses visuelles", "Imagerie avant ponction"],
+    "Mécanisme",
+    "Une imagerie précède toute ponction lombaire.",
+    ("Collège des enseignants de neurologie · Référentiel, item 100", "https://www.cen-neurologie.fr"), saisie=unique("+Hypertension intracrânienne", "Migraine sans aura", "Sinusite chronique", "Névralgie d’Arnold")))
+C(Carte("v71-100-16", "100-01", "maladies", "Mal debout, bien couché", "unique", 1,
+    "Céphalée après une péridurale, disparaissant allongé : quel mécanisme ?",
+    ["Hypotension du LCS"],
+    ["Brèche durale", "Blood-patch"],
+    "Mécanisme",
+    "Un blood-patch la traite si elle dure.",
+    ("Collège des enseignants de neurologie · Référentiel, item 100", "https://www.cen-neurologie.fr"), saisie=unique("+Hypotension du LCS", "Hémorragie sous-durale aiguë", "Vasospasme", "Méningite aseptique")))
+C(Carte("v71-100-17", "100-01", "maladies", "Des éclipses au lever", "unique", 2,
+    "Prise de poids, éclipses visuelles, aucune tumeur ni thrombose : quel diagnostic ?",
+    ["HTIC idiopathique"],
+    ["Acétazolamide", "Perte de poids"],
+    "Diagnostic",
+    "La vue est menacée : l’acétazolamide et la perte de poids la protègent.",
+    ("Collège des enseignants de neurologie · Référentiel, item 100", "https://www.cen-neurologie.fr"), saisie=unique("+HTIC idiopathique", "Méningiome du sillon olfactif", "Hydrocéphalie", "Névrite optique")))
+C(Carte("v71-100-18", "100-01", "seuils", "Un jour sur deux", "unique", 1,
+    "Abus d’antalgiques : à partir de combien de jours mensuels parler de céphalée chronique ?",
+    ["15 jours"],
+    ["Plus de trois mois", "Sevrage"],
+    "Seuil",
+    "Le sevrage des antalgiques est la première étape.",
+    ("Collège des enseignants de neurologie · Référentiel, item 100", "https://www.cen-neurologie.fr"), saisie=unique("+15 jours", "5 jours", "25 jours", "8 jours")))

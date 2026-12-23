@@ -921,3 +921,17 @@ C(Carte("v71-114-05", "114-16", "signes", "Avant même l’éruption", "unique",
     "Aspect",
     "Elles précèdent l’éruption de un à deux jours.",
     ("CMIT · E. Pilly, ECN Pilly, exanthèmes infectieux", "https://www.infectiologie.com"), saisie=unique("+Taches blanches jugales", "Ulcérations profondes", "Langue framboisée", "Vésicules du voile")))
+C(Carte("v71-114-06", "114-03", "signes", "Comme un coup de soleil granuleux", "unique", 1,
+    "Rougeur diffuse sans peau saine, plis plus rouges : quel type d’exanthème ?",
+    ["Scarlatiniforme"],
+    ["Peau râpeuse", "Desquamation en doigt de gant"],
+    "Type",
+    "Les mains pèlent en doigt de gant.",
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Item 114, exanthème et érythrodermie", "https://www.sfdermato.org"), saisie=unique("+Scarlatiniforme", "Morbilliforme", "Roséoliforme", "Vésiculeux")))
+C(Carte("v71-114-07", "114-03", "signes", "Du papier de verre", "unique", 1,
+    "Scarlatine : que sent la main posée sur la peau ?",
+    ["Rugueux, granité"],
+    ["Papier de verre", "Plis rouges"],
+    "Toucher",
+    "On le compare à du papier de verre.",
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Item 114, exanthème et érythrodermie", "https://www.sfdermato.org"), saisie=unique("+Rugueux, granité", "Lisse et froid", "Cartonné, infiltré", "Moite et souple")))

@@ -1305,3 +1305,10 @@ C(Carte("v71-027-08", "027-11", "complications", "Varicelle à terme", "unique",
     "Complication",
     "L’aciclovir IV est alors indiqué.",
     ("Ministère de la santé · Calendrier des vaccinations et recommandations vaccinales 2025", "https://sante.gouv.fr"), saisie=unique("+Pneumopathie", "Colite", "Pancréatite", "Myocardite chronique")))
+C(Carte("v71-027-09", "027-25", "sante-publique", "Deux personnes protégées", "unique", 1,
+    "Femme enceinte vaccinée contre la grippe : que gagne le bébé avant six mois ?",
+    ["Protection par anticorps maternels"],
+    ["IgG transplacentaires", "Trop jeune pour être vacciné"],
+    "Bénéfice",
+    "Le bébé ne peut pas être vacciné avant six mois.",
+    ("Ministère de la santé · Calendrier des vaccinations et recommandations vaccinales 2025", "https://sante.gouv.fr"), saisie=unique("+Protection par anticorps maternels", "Vaccination définitive", "Poids plus élevé", "Immunité cellulaire active")))

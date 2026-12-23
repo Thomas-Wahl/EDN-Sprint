@@ -1199,3 +1199,17 @@ C(Carte("v71-110-17", "110-03", "mecanismes", "Mélatonine retardée", "unique",
     "Objet",
     "Son usage au lit décale l’horloge interne.",
     ("SFRMS · Société française de recherche et médecine du sommeil", "https://www.sfrms-sommeil.org"), saisie=unique("+Écran", "Radio-réveil éteint", "Livre en papier", "Bougie")))
+C(Carte("v71-110-18", "110-23", "scores", "Quand les amygdales se touchent", "unique", 1,
+    "Amygdales de l’enfant qui se touchent presque : quel grade de Friedman ?",
+    ["Grade 4"],
+    ["Plus de 75 %", "Ronflement"],
+    "Grade",
+    "Le grade seul ne suffit pas à opérer.",
+    ("Collège français d’ORL · Référentiel, hypertrophie adéno-amygdalienne", "https://www.orlfrance.org"), saisie=unique("+Grade 4", "Grade 0", "Grade 2", "Grade 1")))
+C(Carte("v71-110-19", "110-23", "signes", "Jamais fatigué, toujours agité", "unique", 1,
+    "Enfant ronfleur : quel trouble du comportement traduit son mauvais sommeil ?",
+    ["Hyperactivité"],
+    ["Attention réduite", "Énurésie"],
+    "Signe",
+    "Chez l’adulte, on observe plutôt une somnolence.",
+    ("Collège français d’ORL · Référentiel, hypertrophie adéno-amygdalienne", "https://www.orlfrance.org"), saisie=unique("+Hyperactivité", "Apathie complète", "Mutisme", "Tics vocaux")))

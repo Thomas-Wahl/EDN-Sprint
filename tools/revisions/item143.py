@@ -389,3 +389,10 @@ C(Carte("v71-143-14", "143-01", "sante-publique", "Deux gestes, une morale", "un
     "Comparaison",
     "Les soignants les vivent pourtant différemment.",
     ("Code de la santé publique, art. L. 1110-5-1, L. 1111-11 et R. 4127-37-2 (procédure collégiale)", "https://www.legifrance.gouv.fr"), saisie=unique("+Aucune différence", "Le retrait équivaut à un homicide", "L’abstention est interdite", "Le retrait exige un juge")))
+C(Carte("v71-143-15", "143-03", "prises-en-charge", "Avant la maladie", "unique", 1,
+    "Admettre un sujet âgé en réanimation : que demande-t-on d’abord aux proches ?",
+    ["Autonomie"],
+    ["Activités du quotidien", "Un mois plus tôt"],
+    "Critère",
+    "L’âge seul ne doit pas décider.",
+    ("SRLF · Limitation et arrêt des traitements en réanimation adulte, actualisation des recommandations (2010) ; loi n° 2016-87 du 2 février 2016", "https://www.srlf.org"), saisie=unique("+Autonomie", "Religion", "Profession passée", "Niveau d’études")))

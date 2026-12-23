@@ -398,3 +398,31 @@ C(Carte("v71-041-10", "041-05", "complications", "Un kyste qui dégénère", "un
     "Sous-type",
     "Ce risque ne justifie pas de dépistage.",
     ("HAS-CNGOF · Prise en charge de l’endométriose, recommandations de bonne pratique (2017)", "https://www.has-sante.fr"), saisie=unique("+À cellules claires", "Séreux de haut grade", "Mucineux intestinal", "À cellules germinales")))
+C(Carte("v71-041-11", "041-01", "mecanismes", "Des glandes dans le muscle", "unique", 2,
+    "Utérus globuleux et douloureux à 42 ans : où sont les glandes en trop ?",
+    ["Dans le myomètre"],
+    ["IRM : zone jonctionnelle épaissie", "Ménorragies"],
+    "Localisation",
+    "La zone jonctionnelle dépasse 12 mm en IRM.",
+    ("HAS-CNGOF · Prise en charge de l’endométriose, recommandations de bonne pratique (2017)", "https://www.has-sante.fr"), saisie=unique("+Dans le myomètre", "Dans la trompe", "Dans le col", "Dans la séreuse")))
+C(Carte("v71-041-12", "041-01", "prises-en-charge", "Trouvée par hasard", "unique", 1,
+    "Nodules bleutés vus pendant une appendicectomie, patiente sans douleur : que faire ?",
+    ["Pas de traitement"],
+    ["Aucun symptôme", "Aucun projet compromis"],
+    "Conduite",
+    "On ne traite que la douleur ou l’infertilité.",
+    ("HAS-CNGOF · Prise en charge de l’endométriose, recommandations de bonne pratique (2017)", "https://www.has-sante.fr"), saisie=unique("+Pas de traitement", "Résection complète immédiate", "Pilule en continu", "Agoniste de la GnRH")))
+C(Carte("v71-041-13", "041-01", "signes", "Derrière le col", "unique", 2,
+    "Dyspareunie profonde : quel siège toucher à l’examen vaginal ?",
+    ["Ligaments utérosacrés"],
+    ["Douleur au cul-de-sac postérieur", "Nodule"],
+    "Siège",
+    "Un nodule y est palpable au toucher vaginal.",
+    ("HAS-CNGOF · Prise en charge de l’endométriose, recommandations de bonne pratique (2017)", "https://www.has-sante.fr"), saisie=unique("+Ligaments utérosacrés", "Paroi antérieure de la vessie", "Ligaments ronds", "Clitoris")))
+C(Carte("v71-041-14", "041-01", "maladies", "Chocolat dans l’ovaire", "unique", 1,
+    "Kyste ovarien à contenu brun et homogène : quel nom ?",
+    ["Endométriome"],
+    ["Verre dépoli", "AMH à surveiller"],
+    "Lésion",
+    "L’opérer peut réduire la réserve ovarienne.",
+    ("HAS-CNGOF · Prise en charge de l’endométriose, recommandations de bonne pratique (2017)", "https://www.has-sante.fr"), saisie=unique("+Endométriome", "Kyste dermoïde", "Corps jaune", "Cystadénome mucineux")))

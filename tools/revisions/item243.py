@@ -764,3 +764,17 @@ C(Carte("v71-243-14", "243-10", "medicaments", "Cœur fragile à substituer", "u
     "Règle",
     "L’hormone augmente la consommation d’oxygène du myocarde.",
     ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques (CEEDMM) · Item 243", "https://www.sfendocrino.org"), saisie=unique("+Faible dose progressive", "Pleine dose d’emblée", "Dose de charge", "Dose unique hebdomadaire")))
+C(Carte("v71-243-15", "243-09", "etiologies", "Une glande mal formée", "unique", 2,
+    "Dépistage du talon positif : quelle anomalie explique la plupart des hypothyroïdies ?",
+    ["Dysgénésie thyroïdienne"],
+    ["Glande ectopique ou absente", "Scintigraphie"],
+    "Cause",
+    "La glande est absente, petite ou mal placée.",
+    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques (CEEDMM) · Item 243", "https://www.sfendocrino.org"), saisie=unique("+Dysgénésie thyroïdienne", "Carence maternelle en iode", "Anticorps bloquants", "Panhypopituitarisme")))
+C(Carte("v71-243-16", "243-09", "maladies", "La commande est en panne", "unique", 2,
+    "T4 basse et TSH normale : où siège la panne ?",
+    ["Atteinte hypothalamo-hypophysaire"],
+    ["IRM", "Axe corticotrope à vérifier"],
+    "Siège",
+    "On vérifie l’axe corticotrope avant de substituer.",
+    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques (CEEDMM) · Item 243", "https://www.sfendocrino.org"), saisie=unique("+Atteinte hypothalamo-hypophysaire", "Destruction auto-immune de la glande", "Carence en iode", "Résistance rénale")))

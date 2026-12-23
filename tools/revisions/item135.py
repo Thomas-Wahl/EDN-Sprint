@@ -1137,3 +1137,10 @@ C(Carte("v71-135-17", "135-03", "mecanismes", "Métaboliseur lent", "unique", 2,
     "Enzyme",
     "Chez les ultrarapides, le risque est le surdosage.",
     ("Collège des enseignants de la douleur (CNEUD) · Référentiel", "https://www.sfetd-douleur.org"), saisie=unique("+CYP2D6", "CYP3A5", "UGT1A1", "TPMT")))
+C(Carte("v71-135-18", "135-10", "sante-publique", "Une ordonnance infalsifiable", "unique", 1,
+    "Prégabaline : pourquoi le pharmacien refuse-t-il une simple feuille à en-tête ?",
+    ["Sécurisée"],
+    ["Six mois au maximum", "Mésusage"],
+    "Ordonnance",
+    "La prescription est limitée à six mois.",
+    ("ANSM · Médicaments antalgiques et sécurité", "https://ansm.sante.fr"), saisie=unique("+Sécurisée", "Bizone", "Renouvelable un an", "Réservée à l’hôpital")))

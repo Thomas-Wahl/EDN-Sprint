@@ -762,3 +762,10 @@ C(Carte("v71-197-01", "197-12", "biologie", "Uvéites à répétition", "unique"
     "Antigène",
     "Il oriente vers une spondyloarthrite sans la prouver.",
     ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 197", "https://www.lecofer.org"), saisie=unique("+HLA-B27", "HLA-DR4", "HLA-DQ8", "HLA-DQ2")))
+C(Carte("v71-197-02", "197-04", "imagerie", "Des ponts entre vertèbres", "unique", 1,
+    "Spondyloarthrite évoluée : quelles ossifications relient les vertèbres ?",
+    ["Syndesmophytes"],
+    ["Colonne bambou", "Verticaux et fins"],
+    "Lésion",
+    "Ils aboutissent à la colonne bambou.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 197", "https://www.lecofer.org"), saisie=unique("+Syndesmophytes", "Ostéophytes en bec de perroquet", "Tassements", "Géodes")))

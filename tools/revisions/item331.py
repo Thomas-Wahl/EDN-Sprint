@@ -1288,3 +1288,38 @@ C(Carte("v71-331-31", "331-01", "etiologies", "Au-delà de quarante ans", "uniqu
     "Origine",
     "Un cathétérisme est souvent fait d’emblée.",
     ("ERC 2021 · Réanimation de base de l’adulte", "https://doi.org/10.1016/j.resuscitation.2021.02.009"), saisie=unique("+Coronaire", "Pulmonaire", "Neurologique", "Toxique")))
+C(Carte("v71-331-32", "331-08", "prises-en-charge", "Écartez-vous", "unique", 1,
+    "DAE qui annonce « analyse en cours » : que font les secouristes ?",
+    ["Ne plus toucher le patient"],
+    ["Artefacts", "Reprise dès le choc"],
+    "Conduite",
+    "Le massage reprend aussitôt après le choc.",
+    ("ERC 2021 · Réanimation de base de l’adulte", "https://doi.org/10.1016/j.resuscitation.2021.02.009"), saisie=unique("+Ne plus toucher le patient", "Poursuivre le massage à deux", "Donner deux insufflations", "Débrancher les électrodes")))
+C(Carte("v71-331-33", "331-08", "prises-en-charge", "Prendre le cœur en sandwich", "unique", 1,
+    "Où coller les deux patchs d’un défibrillateur chez l’adulte ?",
+    ["Sous-claviculaire droite et axillaire gauche"],
+    ["Peau sèche", "Axe du cœur"],
+    "Position",
+    "On sèche et rase si besoin la peau.",
+    ("ERC 2021 · Réanimation de base de l’adulte", "https://doi.org/10.1016/j.resuscitation.2021.02.009"), saisie=unique("+Sous-claviculaire droite et axillaire gauche", "Sur le sternum et le nombril", "Deux clavicules", "Épaule gauche et cou")))
+C(Carte("v71-331-34", "331-08", "medicaments", "La première décharge", "unique", 2,
+    "FV réfractaire vue au bloc, appareil biphasique : quelle énergie choisir d’abord ?",
+    ["150 à 200 J"],
+    ["Monophasique à 360 J", "Choc unique"],
+    "Énergie",
+    "En monophasique, on délivre 360 J.",
+    ("ERC 2021 · Réanimation de base de l’adulte", "https://doi.org/10.1016/j.resuscitation.2021.02.009"), saisie=unique("+150 à 200 J", "20 à 50 J", "500 à 600 J", "5 à 10 J")))
+C(Carte("v71-331-35", "331-08", "signes", "La ligne plate", "unique", 1,
+    "Tracé plat pendant un arrêt cardiaque : quel rythme non choquable ?",
+    ["Asystole"],
+    ["Adrénaline d’emblée", "Massage"],
+    "Rythme",
+    "L’activité électrique sans pouls n’est pas choquable non plus.",
+    ("ERC 2021 · Réanimation de base de l’adulte", "https://doi.org/10.1016/j.resuscitation.2021.02.009"), saisie=unique("+Asystole", "Fibrillation ventriculaire fine", "Torsade de pointes", "Tachycardie ventriculaire")))
+C(Carte("v71-331-36", "331-08", "prises-en-charge", "Un boîtier sous la clavicule", "unique", 2,
+    "Porteur de stimulateur en arrêt cardiaque : quelle distance laisser entre patch et boîtier ?",
+    ["À 8 cm du boîtier"],
+    ["Position antéro-postérieure possible", "Bosse sous-cutanée"],
+    "Distance",
+    "On peut aussi coller les patchs devant et derrière.",
+    ("ERC 2021 · Réanimation de base de l’adulte", "https://doi.org/10.1016/j.resuscitation.2021.02.009"), saisie=unique("+À 8 cm du boîtier", "À 1 cm du boîtier", "Sur le boîtier", "À 40 cm du boîtier")))

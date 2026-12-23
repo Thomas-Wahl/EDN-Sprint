@@ -623,3 +623,38 @@ C(Carte("v71-112-11", "112-03", "imagerie", "Un grillage entre les cellules", "u
     "Dessin",
     "La pemphigoïde donne un dépôt linéaire sur la membrane basale.",
     ("Collège des enseignants en dermatologie de France (CEDEF) · Référentiel, item 112 Dermatoses bulleuses", "https://www.sfdermato.org"), saisie=unique("+Résille", "Bande linéaire", "Amas granuleux", "Cercle unique")))
+C(Carte("v71-112-12", "112-02", "biologie", "La colle entre les cellules", "unique", 2,
+    "Bulles flasques et érosions buccales : quels anticorps doser ?",
+    ["Anti-desmogléines 1 et 3"],
+    ["Acantholyse", "Signe de Nikolsky"],
+    "Anticorps",
+    "Leur taux suit l’activité de la maladie.",
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Référentiel, item 112 Dermatoses bulleuses", "https://www.sfdermato.org"), saisie=unique("+Anti-desmogléines 1 et 3", "Anti-BP180 et BP230", "Anti-transglutaminase", "Anti-Ro et La")))
+C(Carte("v71-112-13", "112-02", "imagerie", "Choisir la bonne lésion", "unique", 2,
+    "Histologie d’une dermatose à bulles : quelle lésion prélever ?",
+    ["Bulle récente"],
+    ["Moins de 48 heures", "Formol"],
+    "Lésion",
+    "Une lésion ancienne est réépithélialisée et trompeuse.",
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Référentiel, item 112 Dermatoses bulleuses", "https://www.sfdermato.org"), saisie=unique("+Bulle récente", "Croûte ancienne", "Érosion surinfectée", "Cicatrice")))
+C(Carte("v71-112-14", "112-02", "etiologies", "Un antidiabétique suspect", "unique", 2,
+    "Diabétique octogénaire, bulles tendues : quelle classe récemment ajoutée suspecter ?",
+    ["Gliptines"],
+    ["Inhibiteur de DPP-4", "Arrêt définitif"],
+    "Classe",
+    "L’arrêt du médicament aide à la rémission.",
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Référentiel, item 112 Dermatoses bulleuses", "https://www.sfdermato.org"), saisie=unique("+Gliptines", "Biguanides", "Sulfamides hypoglycémiants", "Insulines")))
+C(Carte("v71-112-15", "112-02", "signes", "La peau ne glisse pas", "unique", 2,
+    "Bulles tendues du sujet âgé : que donne le frottement de la peau saine ?",
+    ["Négatif"],
+    ["Clivage sous l’épiderme", "Peau urticarienne"],
+    "Résultat",
+    "Le clivage est profond, sous l’épiderme.",
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Référentiel, item 112 Dermatoses bulleuses", "https://www.sfdermato.org"), saisie=unique("+Négatif", "Positif sur le tronc", "Positif sur les muqueuses", "Douteux")))
+C(Carte("v71-112-16", "112-02", "imagerie", "Juste à côté", "unique", 2,
+    "Chercher des dépôts d’IgG et C3 : quel fragment prélever ?",
+    ["Peau péribulleuse"],
+    ["Transport à l’état frais", "Un centimètre du bord"],
+    "Fragment",
+    "Au centre de la lésion, les dépôts sont détruits.",
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Référentiel, item 112 Dermatoses bulleuses", "https://www.sfdermato.org"), saisie=unique("+Peau péribulleuse", "Toit de la bulle", "Peau du pli controlatéral", "Liquide de vésicule")))

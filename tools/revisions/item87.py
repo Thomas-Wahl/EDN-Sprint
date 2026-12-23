@@ -625,3 +625,17 @@ C(Carte("v71-087-07", "087-12", "seuils", "Retirer le tampon", "unique", 4,
     "Durée",
     "Au-delà, la muqueuse risque la nécrose.",
     ("SFORL 2016 · Recommandation pour la pratique clinique : prise en charge des épistaxis de l’adulte", "https://www.orlfrance.org"), saisie=unique("+48 à 72 heures", "2 à 6 heures", "12 à 24 heures", "7 à 10 jours")))
+C(Carte("v71-087-08", "087-01", "mecanismes", "Un petit réseau fragile", "unique", 1,
+    "Saignement antérieur du nez : quelle zone de la cloison saigne ?",
+    ["Tache vasculaire"],
+    ["Zone de Kiesselbach", "Grattage"],
+    "Zone",
+    "Kiesselbach et Little désignent la même zone.",
+    ("SFORL 2016 · Recommandation pour la pratique clinique : prise en charge des épistaxis de l’adulte", "https://www.orlfrance.org"), saisie=unique("+Tache vasculaire", "Artère sphénopalatine en arrière", "Cornet inférieur", "Sinus maxillaire")))
+C(Carte("v71-087-09", "087-01", "prises-en-charge", "Pincer sans relâcher", "unique", 1,
+    "Pincer les ailes du nez, tête en avant : pendant combien de temps ?",
+    ["10 minutes"],
+    ["Sans interruption", "Se moucher avant"],
+    "Durée",
+    "On ne relâche pas pour vérifier.",
+    ("SFORL 2016 · Recommandation pour la pratique clinique : prise en charge des épistaxis de l’adulte", "https://www.orlfrance.org"), saisie=unique("+10 minutes", "2 minutes", "45 minutes", "1 heure")))

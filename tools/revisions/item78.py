@@ -814,3 +814,24 @@ C(Carte("v71-078-14", "078-03", "sante-publique", "Drogues et sexualité", "uniq
     "Pratique",
     "L’injection du produit s’appelle « slam ».",
     ("Collège universitaire national des enseignants d’addictologie (CUNEA) · Référentiel d’addictologie, item 78", "https://www.cunea.fr"), saisie=unique("+Chemsex", "Binge drinking", "Doping", "Slow sex")))
+C(Carte("v71-078-15", "078-14", "medicaments", "Un comprimé sous la langue", "unique", 1,
+    "Dépendance à l’héroïne en médecine générale : quelle substitution prescrire ?",
+    ["Buprénorphine haut dosage"],
+    ["Agoniste partiel", "Plafond de dépression respiratoire"],
+    "Médicament",
+    "Elle peut être débutée en ville.",
+    ("HAS · Stratégies thérapeutiques pour les personnes dépendantes des opiacés : place des traitements de substitution (2004)", "https://www.has-sante.fr"), saisie=unique("+Buprénorphine haut dosage", "Méthadone en sirop", "Naltrexone", "Tramadol")))
+C(Carte("v71-078-16", "078-14", "prises-en-charge", "Ni juge ni sauveur", "unique", 1,
+    "Entretien motivationnel : quelle attitude éviter ?",
+    ["Menace ou culpabilisation"],
+    ["Alliance", "Ambivalence normale"],
+    "Attitude",
+    "Elle augmente la résistance au changement.",
+    ("HAS · Stratégies thérapeutiques pour les personnes dépendantes des opiacés : place des traitements de substitution (2004)", "https://www.has-sante.fr"), saisie=unique("+Menace ou culpabilisation", "Reformulation des propos", "Questions ouvertes", "Valorisation des efforts")))
+C(Carte("v71-078-17", "078-14", "sante-publique", "Première ordonnance encadrée", "unique", 2,
+    "Méthadone : à quel type de prescripteur revient l’initiation ?",
+    ["Médecin de CSAPA ou hospitalier"],
+    ["Relais en ville ensuite", "ECG"],
+    "Prescripteur",
+    "Le relais en ville est possible après stabilisation.",
+    ("HAS · Stratégies thérapeutiques pour les personnes dépendantes des opiacés : place des traitements de substitution (2004)", "https://www.has-sante.fr"), saisie=unique("+Médecin de CSAPA ou hospitalier", "Généraliste installé", "Pharmacien", "Infirmier libéral")))

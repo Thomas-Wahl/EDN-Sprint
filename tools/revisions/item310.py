@@ -1343,3 +1343,31 @@ C(Carte("v71-310-34", "310-02", "sante-publique", "Fréquent mais moins meurtrie
     "Place",
     "La moitié des décès surviennent après 80 ans.",
     ("AFU · Recommandations cancer de la prostate (CCAFU)", "https://www.urofrance.org"), saisie=unique("+Troisième", "Première", "Dixième", "Huitième")))
+C(Carte("v71-310-35", "310-01", "maladies", "Des glandes malignes", "unique", 1,
+    "Biopsies de prostate positives : quel type de cancer dans plus de neuf cas sur dix ?",
+    ["Adénocarcinome"],
+    ["Zone périphérique", "Hormonodépendant"],
+    "Type",
+    "Il naît le plus souvent en zone périphérique.",
+    ("AFU · Recommandations cancer de la prostate (CCAFU)", "https://www.urofrance.org"), saisie=unique("+Adénocarcinome", "Carcinome urothélial", "Sarcome", "Tumeur à petites cellules")))
+C(Carte("v71-310-36", "310-01", "sante-publique", "Un cancer qui dort", "unique", 2,
+    "Quelle proportion d’octogénaires illustre le risque de surdiagnostic ?",
+    ["Plus de la moitié"],
+    ["Cancers indolents", "Surdiagnostic"],
+    "Proportion",
+    "C’est la source du surdiagnostic.",
+    ("AFU · Recommandations cancer de la prostate (CCAFU)", "https://www.urofrance.org"), saisie=unique("+Plus de la moitié", "Moins de 1 %", "Environ 5 %", "Un sur vingt")))
+C(Carte("v71-310-37", "310-01", "maladies", "Pas encore un cancer", "unique", 2,
+    "Biopsies de prostate : quel nom porte la lésion intraépithéliale à surveiller ?",
+    ["PIN de haut grade"],
+    ["Cellules basales conservées", "Rebiopsie discutée"],
+    "Lésion",
+    "L’assise basale est encore présente.",
+    ("AFU · Recommandations cancer de la prostate (CCAFU)", "https://www.urofrance.org"), saisie=unique("+PIN de haut grade", "Adénome", "Prostatite granulomateuse", "Atrophie")))
+C(Carte("v71-310-38", "310-01", "scores", "Des notes de 3 à 5", "unique", 2,
+    "Anatomopathologiste devant une biopsie de prostate : que juge-t-il pour Gleason ?",
+    ["Architecture des glandes"],
+    ["Addition de deux grades", "ISUP"],
+    "Critère",
+    "Les deux aspects dominants sont additionnés.",
+    ("AFU · Recommandations cancer de la prostate (CCAFU)", "https://www.urofrance.org"), saisie=unique("+Architecture des glandes", "Taille de la tumeur", "Taux de PSA", "Nombre de ganglions")))

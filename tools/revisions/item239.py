@@ -1039,3 +1039,31 @@ C(Carte("v71-239-27", "239-03", "mecanismes", "Taper avec la paume", "unique", 5
     "Artère",
     "L’artère est écrasée contre l’hamulus de l’hamatum.",
     ("Collège des enseignants de médecine vasculaire · Référentiel", "https://www.portail-vasculaire.fr"), saisie=unique("+Ulnaire", "Radiale", "Humérale", "Interosseuse antérieure")))
+C(Carte("v71-239-28", "239-04", "signes", "Des points rouges au visage", "unique", 1,
+    "Sclérodermie : quelles taches vasculaires s’effacent à la pression, aux lèvres et aux mains ?",
+    ["Télangiectasies"],
+    ["Lettre T de CREST", "Lèvres et paumes"],
+    "Lésion",
+    "Elles peuvent aussi saigner dans l’estomac.",
+    ("ACR/EULAR 2013 · Critères de classification de la sclérodermie systémique", "https://doi.org/10.1136/annrheumdis-2013-204424"), saisie=unique("+Télangiectasies", "Angiomes stellaires du foie", "Pétéchies", "Livedo")))
+C(Carte("v71-239-29", "239-04", "signes", "Au-dessus des articulations", "unique", 2,
+    "Peau dure des bras, des cuisses et du tronc : quelle limite rend la forme diffuse ?",
+    ["Au-delà des coudes et genoux"],
+    ["Anti-Scl70", "Score de Rodnan"],
+    "Limite",
+    "L’atteinte du rein et du poumon y est plus précoce.",
+    ("ACR/EULAR 2013 · Critères de classification de la sclérodermie systémique", "https://doi.org/10.1136/annrheumdis-2013-204424"), saisie=unique("+Au-delà des coudes et genoux", "Limitée aux doigts", "Au visage seul", "Aux mains et aux pieds")))
+C(Carte("v71-239-30", "239-04", "maladies", "Raynaud depuis dix ans", "unique", 2,
+    "Mégacapillaires, doigts durs, anti-centromère : quelle connectivite ?",
+    ["Sclérodermie systémique cutanée limitée"],
+    ["CREST", "Risque d’HTAP"],
+    "Diagnostic",
+    "L’hypertension pulmonaire se cherche chaque année.",
+    ("ACR/EULAR 2013 · Critères de classification de la sclérodermie systémique", "https://doi.org/10.1136/annrheumdis-2013-204424"), saisie=unique("+Sclérodermie systémique cutanée limitée", "Lupus systémique", "Dermatomyosite", "Syndrome de Sjögren")))
+C(Carte("v71-239-31", "239-04", "signes", "Trois travers de doigt", "unique", 1,
+    "Peau du visage durcie : comment évolue la distance entre les incisives ?",
+    ["Réduite"],
+    ["Microstomie", "Plis autour des lèvres"],
+    "Évolution",
+    "Les soins dentaires deviennent difficiles.",
+    ("ACR/EULAR 2013 · Critères de classification de la sclérodermie systémique", "https://doi.org/10.1136/annrheumdis-2013-204424"), saisie=unique("+Réduite", "Doublée", "Inchangée", "Asymétrique")))

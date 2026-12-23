@@ -2884,3 +2884,24 @@ C(Carte("v71-066-53", "066-57", "mecanismes", "Cœur qui bat, mains moites", "un
     "Hormone",
     "Le cortisol n’arrive que quelques minutes après.",
     ("AESP · Référentiel de psychiatrie et addictologie (4e éd.)", "https://www.asso-aesp.fr/wp-content/uploads/2024/04/EDN-Psychiatrie-et-addictologie-4ed-bd.pdf"), saisie=unique("+Adrénaline", "Insuline", "Mélatonine", "Aldostérone")))
+C(Carte("v71-066-54", "066-28", "prises-en-charge", "Quand passer la main", "unique", 1,
+    "Trouble anxieux suivi en ville : quand adresser au psychiatre ?",
+    ["Échec des traitements de première ligne"],
+    ["Risque suicidaire", "Comorbidités"],
+    "Indication",
+    "Le doute diagnostique et le risque suicidaire comptent aussi.",
+    ("HAS · Épisode dépressif caractérisé de l’adulte", "https://www.has-sante.fr/jcms/c_1739917/fr/depression-de-l-adulte-reperage-et-prise-en-charge-initiale"), saisie=unique("+Échec des traitements de première ligne", "Dès la première attaque de panique", "Demande d’arrêt de travail", "Insomnie d’une semaine")))
+C(Carte("v71-066-55", "066-28", "seuils", "Laisser le temps à l’ISRS", "unique", 2,
+    "ISRS à dose efficace dans l’anxiété : quand juger de son effet ?",
+    ["8 à 12 semaines"],
+    ["Observance vérifiée", "Dose correcte"],
+    "Délai",
+    "Avant de changer, on vérifie dose et observance.",
+    ("HAS · Épisode dépressif caractérisé de l’adulte", "https://www.has-sante.fr/jcms/c_1739917/fr/depression-de-l-adulte-reperage-et-prise-en-charge-initiale"), saisie=unique("+8 à 12 semaines", "2 à 3 jours", "10 mois", "1 à 2 semaines")))
+C(Carte("v71-066-56", "066-28", "prises-en-charge", "Le premier recours", "unique", 1,
+    "Trouble anxieux sans gravité : qui le suit le plus souvent ?",
+    ["Médecin généraliste"],
+    ["Soins primaires", "Alliance thérapeutique"],
+    "Soignant",
+    "Il repère, traite et adresse si besoin.",
+    ("HAS · Épisode dépressif caractérisé de l’adulte", "https://www.has-sante.fr/jcms/c_1739917/fr/depression-de-l-adulte-reperage-et-prise-en-charge-initiale"), saisie=unique("+Médecin généraliste", "Psychiatre hospitalier", "Neurologue", "Infirmier scolaire")))

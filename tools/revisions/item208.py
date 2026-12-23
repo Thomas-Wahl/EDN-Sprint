@@ -642,3 +642,10 @@ C(Carte("v71-208-10", "208-04", "signes", "Au foyer pulmonaire", "unique", 3,
     "Bruit",
     "Son dédoublement peut aussi se voir.",
     ("Collège des enseignants de pneumologie (CEP) · Référentiel de pneumologie, item 208 Insuffisance respiratoire chronique", "https://cep.splf.fr"), saisie=unique("+Le deuxième", "Le premier", "Le troisième", "Le quatrième")))
+C(Carte("v71-208-11", "208-12", "sante-publique", "Une prise en charge à 100 %", "unique", 2,
+    "BPCO : quel niveau de souffle fait obtenir l’ALD 14 ?",
+    ["VEMS < 50 % théorique"],
+    ["Après bronchodilatateur", "Hypoxémie aussi"],
+    "Critère",
+    "Une PaO2 < 60 mmHg l’ouvre aussi.",
+    ("HAS · Guide ALD 14 Insuffisance respiratoire chronique grave et prescription de l’oxygénothérapie à long terme", "https://www.has-sante.fr"), saisie=unique("+VEMS < 50 % théorique", "VEMS < 80 % théorique", "Tiffeneau < 80 %", "DLCO < 80 % théorique")))

@@ -605,3 +605,10 @@ C(Carte("v71-297-13", "297-04", "complications", "Un rein qui se défend", "uniq
     "Effet",
     "Elle se corrige souvent après la néphrectomie.",
     ("Société française de lutte contre les cancers et leucémies de l’enfant et de l’adolescent (SFCE) · Référentiel du collège de pédiatrie, item 297", "https://www.sfce.org"), saisie=unique("+Hypertension", "Hypotension orthostatique", "Tension pincée", "Tension variable selon la fièvre")))
+C(Carte("v71-297-14", "297-02", "sante-publique", "Une piste familiale", "unique", 1,
+    "Cancer pédiatrique : quelle proportion relève d’une mutation constitutionnelle ?",
+    ["≈ 10 %"],
+    ["TP53, RB1", "Consultation d’oncogénétique"],
+    "Proportion",
+    "Elle justifie une consultation d’oncogénétique au moindre doute.",
+    ("Société française de lutte contre les cancers et leucémies de l’enfant et de l’adolescent (SFCE) · Référentiel du collège de pédiatrie, item 297", "https://www.sfce.org"), saisie=unique("+≈ 10 %", "≈ 60 %", "≈ 80 %", "≈ 0,1 %")))

@@ -923,3 +923,17 @@ C(Carte("v71-233-18", "233-01", "mecanismes", "L’anneau est trop large", "uniq
     "Mécanisme",
     "Les feuillets sont normaux : la fuite est fonctionnelle.",
     ("ESC/EACTS · Guidelines for the management of valvular heart disease, Eur Heart J 2021", "https://doi.org/10.1093/eurheartj/ehab395"), saisie=unique("+Défaut de coaptation mitrale", "Perforation infectieuse", "Calcification de l’aorte", "Fusion des commissures")))
+C(Carte("v71-233-19", "233-02", "mecanismes", "Un moteur trop musclé", "unique", 2,
+    "Douleur d’effort, valve aortique calcifiée, coronarographie normale : quel mécanisme ?",
+    ["Réduction de la réserve coronaire"],
+    ["Ventricule hypertrophié", "Pression de perfusion basse"],
+    "Mécanisme",
+    "Le muscle épais demande plus que l’artère ne donne.",
+    ("ESC/EACTS · Guidelines for the management of valvular heart disease, Eur Heart J 2021", "https://doi.org/10.1093/eurheartj/ehab395"), saisie=unique("+Réduction de la réserve coronaire", "Spasme coronaire", "Thrombus", "Dissection")))
+C(Carte("v71-233-20", "233-02", "mecanismes", "Deux contraintes à la fois", "unique", 3,
+    "Fuite aortique ancienne : pourquoi le ventricule se dilate-t-il et s’épaissit-il ?",
+    ["De volume et de pression"],
+    ["Hypertrophie excentrique", "Pression différentielle large"],
+    "Surcharge",
+    "C’est ce qui la distingue d’une fuite mitrale.",
+    ("ESC/EACTS · Guidelines for the management of valvular heart disease, Eur Heart J 2021", "https://doi.org/10.1093/eurheartj/ehab395"), saisie=unique("+De volume et de pression", "De pression seule", "Par ischémie", "De volume droit")))

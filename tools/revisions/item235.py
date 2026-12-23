@@ -701,3 +701,10 @@ C(Carte("v71-235-07", "235-15", "imagerie", "Le cœur baigne", "unique", 1,
     "Examen",
     "Elle guide aussi la ponction.",
     ("Collège national des enseignants de cardiologie (CNEC) · Référentiel de cardiologie, item 235 Péricardite aiguë", "https://www.sfcardio.fr"), saisie=unique("+Échocardiographie", "Radiographie du thorax de profil", "Coroscanner", "Cathétérisme")))
+C(Carte("v71-235-08", "235-10", "medicaments", "L’anti-inflammatoire du coronarien", "unique", 2,
+    "Frottement trois jours après un STEMI : quel anti-inflammatoire garde-t-on ?",
+    ["Aspirine"],
+    ["500 à 1 000 mg", "Cicatrice fragile"],
+    "Médicament",
+    "Les autres AINS gênent la cicatrisation.",
+    ("ESC 2015 · Adler Y et al. Guidelines for the diagnosis and management of pericardial diseases. Eur Heart J 2015;36:2921-64", "https://doi.org/10.1093/eurheartj/ehv318"), saisie=unique("+Aspirine", "Ibuprofène", "Naproxène", "Célécoxib")))

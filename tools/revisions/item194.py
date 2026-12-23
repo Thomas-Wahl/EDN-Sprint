@@ -1367,3 +1367,24 @@ C(Carte("v71-194-21", "194-06", "etiologies", "Le médicament coupable", "unique
     "Diagnostic",
     "Rein et cerveau sont le plus souvent épargnés.",
     ("HAS · PNDS lupus systémique", "https://www.has-sante.fr/jcms/c_2751893/fr/pnds-lupus-systemique"), saisie=unique("+Lupus induit", "Tuberculose articulaire", "Allergie immédiate", "Polyarthrite virale")))
+C(Carte("v71-194-22", "194-12", "imagerie", "Un ruban lumineux", "unique", 2,
+    "Biopsie de peau : quelle technique révèle la bande lupique ?",
+    ["Immunofluorescence directe"],
+    ["IgG, C3", "Prélèvement non formolé"],
+    "Technique",
+    "Le prélèvement ne doit pas être mis dans le formol.",
+    ("CEDEF · Référentiel de dermatologie", "https://www.sfdermato.org/page-54-referentiel-de-dermatologie"), saisie=unique("+Immunofluorescence directe", "Coloration de Ziehl", "Microscopie en contraste", "Coloration de Perls")))
+C(Carte("v71-194-23", "194-12", "imagerie", "Tout est positif", "unique", 3,
+    "IgG, IgA, IgM, C3 et C1q dans le glomérule : quel nom donne-t-on ?",
+    ["Dépôts « full house »"],
+    ["Lupus", "Classe III ou IV"],
+    "Aspect",
+    "Cet aspect est très évocateur d’un lupus.",
+    ("CEDEF · Référentiel de dermatologie", "https://www.sfdermato.org/page-54-referentiel-de-dermatologie"), saisie=unique("+Dépôts « full house »", "Dépôts linéaires d’IgG", "Pauci-immun", "Dépôts en dômes isolés")))
+C(Carte("v71-194-24", "194-12", "maladies", "Même la peau saine parle", "unique", 3,
+    "Dépôts d’immunoglobulines dans une peau d’aspect normal, sous la manche : quelle maladie ?",
+    ["Lupus systémique"],
+    ["Anti-ADN natif", "Atteinte rénale à chercher"],
+    "Maladie",
+    "Une forme purement cutanée n’a pas ces dépôts en peau saine.",
+    ("CEDEF · Référentiel de dermatologie", "https://www.sfdermato.org/page-54-referentiel-de-dermatologie"), saisie=unique("+Lupus systémique", "Lichen plan", "Psoriasis", "Pemphigus superficiel")))

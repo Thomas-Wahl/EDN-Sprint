@@ -535,3 +535,24 @@ C(Carte("v71-134-03", "134-06", "scores", "Tousser, se lever, marcher", "unique"
     "Conditions",
     "Un patient calme au lit peut souffrir en toussant.",
     ("Collège des enseignants de la douleur (SFETD) · Référentiel, item 134 Douleur aiguë et chronique", "https://www.sfetd-douleur.org"), saisie=unique("+Au repos et au mouvement", "Au repas et au coucher", "Avant et après la visite", "Debout et assis en silence")))
+C(Carte("v71-134-04", "134-09", "signes", "Le pic dans la plaine", "unique", 1,
+    "Cancer soulagé par morphine LP, mais pics intenses de trente minutes : quel terme ?",
+    ["Accès douloureux paroxystique"],
+    ["Début en quelques minutes", "Interdose"],
+    "Terme",
+    "Il est prévisible ou spontané.",
+    ("Collège des enseignants de la douleur (SFETD) · Référentiel, item 134 Douleur aiguë et chronique", "https://www.sfetd-douleur.org"), saisie=unique("+Accès douloureux paroxystique", "Douleur de fin de dose", "Tolérance à la morphine", "Douleur psychogène")))
+C(Carte("v71-134-05", "134-09", "signes", "Le socle et les pics", "unique", 2,
+    "Traiter un cancer douloureux : quelles deux composantes séparer à l’interrogatoire ?",
+    ["Fond et accès"],
+    ["Deux ordonnances", "Forme LP et forme rapide"],
+    "Composantes",
+    "Chacune a son médicament.",
+    ("Collège des enseignants de la douleur (SFETD) · Référentiel, item 134 Douleur aiguë et chronique", "https://www.sfetd-douleur.org"), saisie=unique("+Fond et accès", "Matin et soir", "Droite et gauche", "Surface et profondeur")))
+C(Carte("v71-134-06", "134-09", "medicaments", "Sous la langue", "unique", 2,
+    "Pic douloureux cancéreux chez un patient à 60 mg de morphine : quel antalgique agit vite ?",
+    ["Fentanyl transmuqueux"],
+    ["Action en dix minutes", "Titration"],
+    "Antalgique",
+    "Un traitement de fond opioïde est exigé.",
+    ("Collège des enseignants de la douleur (SFETD) · Référentiel, item 134 Douleur aiguë et chronique", "https://www.sfetd-douleur.org"), saisie=unique("+Fentanyl transmuqueux", "Morphine à libération prolongée", "Patch d’opioïde", "Tramadol")))

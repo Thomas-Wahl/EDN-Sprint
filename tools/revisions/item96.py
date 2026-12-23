@@ -558,3 +558,10 @@ C(Carte("v71-096-04", "096-01", "signes", "Les yeux fermés, il tombe", "unique"
     "Trouble",
     "La vue compensait le sens de position perdu.",
     ("Collège des enseignants de neurologie · Référentiel, item 96 Neuropathies périphériques", "https://www.cen-neurologie.fr"), saisie=unique("+Ataxie proprioceptive", "Ataxie cérébelleuse", "Syndrome extrapyramidal", "Paraparésie spastique")))
+C(Carte("v71-096-05", "096-11", "etiologies", "Plusieurs nerfs, l’un après l’autre", "unique", 1,
+    "Pied tombant puis main tombante, fièvre, amaigrissement : quelle cause ?",
+    ["Vascularite"],
+    ["Biopsie neuromusculaire", "ANCA"],
+    "Cause",
+    "Un traitement rapide limite les séquelles.",
+    ("Collège des enseignants de neurologie · Référentiel, item 96 Neuropathies périphériques", "https://www.cen-neurologie.fr"), saisie=unique("+Vascularite", "Carence en vitamine B12", "Compression répétée", "Diabète débutant")))

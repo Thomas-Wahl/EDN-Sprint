@@ -1106,3 +1106,10 @@ C(Carte("v71-325-19", "325-17", "sante-publique", "Deux listes à comparer", "un
     "Démarche",
     "Elle est utile à l’entrée, au transfert et à la sortie.",
     ("HAS · Outils de sécurisation et d’auto-évaluation de l’administration des médicaments ; prévention de la iatrogénie chez le sujet âgé", "https://www.has-sante.fr"), saisie=unique("+Conciliation médicamenteuse", "Revue de morbi-mortalité", "Éducation thérapeutique", "Pharmacovigilance")))
+C(Carte("v71-325-20", "325-08", "sante-publique", "Le relais de la région", "unique", 1,
+    "Effet indésirable suspecté : quel sigle désigne le centre de votre région ?",
+    ["CRPV"],
+    ["Trente et un centres", "Imputabilité"],
+    "Organisme",
+    "Il transmet ensuite à l’ANSM.",
+    ("ANSM · Déclarer un effet indésirable ; guichet erreurs médicamenteuses", "https://ansm.sante.fr"), saisie=unique("+CRPV", "CPAM", "CNIL", "ARS")))

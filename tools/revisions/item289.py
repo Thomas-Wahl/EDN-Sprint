@@ -448,3 +448,31 @@ C(Carte("v71-289-06", "289-10", "prises-en-charge", "Rentrée toute seule, et ap
     "Suite",
     "Une anse abîmée peut se perforer après coup.",
     ("HAS · Hernie inguinale de l’adulte, prise en charge chirurgicale", "https://www.has-sante.fr"), saisie=unique("+Surveillance hospitalière et chirurgie rapide", "Retour au sport immédiat", "Bandage pendant un an", "Contrôle dans six mois")))
+C(Carte("v71-289-07", "289-01", "prises-en-charge", "Les anses dans le pansement", "unique", 1,
+    "Anses visibles au huitième jour d’une laparotomie : que faire ?",
+    ["Réintervention urgente"],
+    ["Champ stérile humide", "À jeun"],
+    "Conduite",
+    "On protège les anses par des champs humides en attendant.",
+    ("Collège français de chirurgie digestive · Référentiel, item 289 Hernie pariétale", "https://www.snfcp.org"), saisie=unique("+Réintervention urgente", "Pansement gras simple", "Ceinture abdominale", "Cicatrisation dirigée")))
+C(Carte("v71-289-08", "289-01", "mecanismes", "Trois mots pour une hernie", "unique", 1,
+    "Décrire une hernie au bloc : quels éléments nommer ?",
+    ["Orifice, sac, contenu"],
+    ["Collet", "Péritoine évaginé"],
+    "Éléments",
+    "Le collet étroit favorise l’étranglement.",
+    ("Collège français de chirurgie digestive · Référentiel, item 289 Hernie pariétale", "https://www.snfcp.org"), saisie=unique("+Orifice, sac, contenu", "Peau, muscle, os", "Artère, veine, nerf", "Pli, crête, aine")))
+C(Carte("v71-289-09", "289-01", "mecanismes", "Le côlon fait la paroi", "unique", 3,
+    "Hernie inguinale par glissement : quel danger en ouvrant le sac ?",
+    ["Un viscère"],
+    ["Côlon, vessie", "Plaie opératoire"],
+    "Structure",
+    "Côlon ou vessie forment une partie de sa paroi.",
+    ("Collège français de chirurgie digestive · Référentiel, item 289 Hernie pariétale", "https://www.snfcp.org"), saisie=unique("+Un viscère", "Un tendon", "Le canal déférent", "Le nerf sciatique")))
+C(Carte("v71-289-10", "289-01", "etiologies", "L’abcès de paroi d’il y a un an", "unique", 1,
+    "Bosse sur une cicatrice ancienne : quelle complication précoce l’explique ?",
+    ["Infection du site opératoire"],
+    ["Obésité, toux aussi", "Paroi fragile"],
+    "Facteur",
+    "Obésité, toux et tabac s’y ajoutent.",
+    ("Collège français de chirurgie digestive · Référentiel, item 289 Hernie pariétale", "https://www.snfcp.org"), saisie=unique("+Infection du site opératoire", "Allergie au fil", "Transfusion", "Anesthésie locale")))

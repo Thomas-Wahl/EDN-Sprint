@@ -1642,3 +1642,24 @@ C(Carte("v71-342-29", "342-08", "medicaments", "Un opioïde convulsivant", "uniq
     "Antalgique",
     "Il expose aussi au syndrome sérotoninergique.",
     ("ILAE · Définition pratique de l’épilepsie (2014)", "https://doi.org/10.1111/epi.12550"), saisie=unique("+Tramadol", "Codéine", "Dihydrocodéine", "Poudre d’opium")))
+C(Carte("v71-342-30", "342-11", "medicaments", "Prêt à choquer", "unique", 2,
+    "Mort subite récupérée sans cause curable : quel appareil proposer ?",
+    ["Défibrillateur implantable"],
+    ["Prévention secondaire", "Boîtier sous la peau"],
+    "Traitement",
+    "Il reconnaît et choque une fibrillation ventriculaire.",
+    ("ESC 2018 · Syncope", "https://doi.org/10.1093/eurheartj/ehy037"), saisie=unique("+Défibrillateur implantable", "Stimulateur simple chambre", "Holter implanté", "Ballon de contre-pulsion")))
+C(Carte("v71-342-31", "342-11", "maladies", "Le réveil qui tue", "unique", 2,
+    "Torsades de pointes à l’émotion chez une adolescente : quel syndrome ?",
+    ["Syndrome du QT long"],
+    ["Canalopathie", "Bêtabloquant"],
+    "Syndrome",
+    "Les médicaments allongeant l’espace QT sont interdits.",
+    ("ESC 2018 · Syncope", "https://doi.org/10.1093/eurheartj/ehy037"), saisie=unique("+Syndrome du QT long", "Syndrome de Brugada", "Préexcitation", "Dysplasie du ventricule droit")))
+C(Carte("v71-342-32", "342-11", "maladies", "Un raccourci électrique", "unique", 1,
+    "Onde delta sur l’ECG d’une jeune femme : quel syndrome ?",
+    ["Wolff-Parkinson-White"],
+    ["Faisceau accessoire", "Ablation"],
+    "Syndrome",
+    "L’ablation du faisceau le guérit.",
+    ("ESC 2018 · Syncope", "https://doi.org/10.1093/eurheartj/ehy037"), saisie=unique("+Wolff-Parkinson-White", "Brugada", "Lown-Ganong", "Romano-Ward")))

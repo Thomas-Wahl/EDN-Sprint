@@ -2342,3 +2342,24 @@ C(Carte("v71-152-86", "152-12", "complications", "Une bombe dans la tête", "uni
     "Accident",
     "On discute l’arrêt des anticoagulants.",
     ("ESC 2023 · Endocardite infectieuse", "https://academic.oup.com/eurheartj/article/44/39/3948/7243107"), saisie=unique("+Hémorragie cérébrale", "Hydrocéphalie congénitale", "Démence rapide", "Thrombose veineuse")))
+C(Carte("v71-152-87", "152-16", "germes", "Un germe du ventre ou de la vessie", "unique", 2,
+    "Entérocoque sur une valve : où chercher sa source ?",
+    ["Urinaire ou digestive"],
+    ["Sonde, sigmoïdite", "Homme âgé"],
+    "Source",
+    "Un sondage récent ou une lésion du côlon sont fréquents.",
+    ("CMIT · Pilly étudiant, item 152", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-152-web.pdf"), saisie=unique("+Urinaire ou digestive", "Dentaire ou sinusienne", "Cutanée ou unguéale", "Pulmonaire")))
+C(Carte("v71-152-88", "152-16", "germes", "La voie de la dialyse", "unique", 2,
+    "Fièvre sur cathéter tunnellisé puis endocardite : quel germe et quel point de départ ?",
+    ["S. aureus, peau"],
+    ["Portage nasal", "Retrait du dispositif"],
+    "Origine",
+    "Une fistule réduit ce risque.",
+    ("CMIT · Pilly étudiant, item 152", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-152-web.pdf"), saisie=unique("+S. aureus, peau", "Entérocoque, urines", "Streptocoque, dents", "Candida, bouche")))
+C(Carte("v71-152-89", "152-16", "prises-en-charge", "Revenir voir le côlon", "unique", 3,
+    "S. gallolyticus et exploration digestive normale : que prévoir les années suivantes ?",
+    ["Coloscopie de contrôle"],
+    ["Tumeur possible plus tard", "Suivi rapproché"],
+    "Suivi",
+    "Une tumeur peut apparaître après l’infection.",
+    ("CMIT · Pilly étudiant, item 152", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-152-web.pdf"), saisie=unique("+Coloscopie de contrôle", "Scanner cérébral annuel", "Antibiotique au long cours", "Échoendoscopie")))

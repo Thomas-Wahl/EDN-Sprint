@@ -339,3 +339,17 @@ C(Carte("v70-030-07", "030-02", "signes", "Détresse respiratoire néonatale", "
     "Évaluation",
     "Un score de 0 est normal.",
     ("Collège national des pédiatres universitaires · Pédiatrie, items 30 et 40", "https://www.sfpediatrie.com"), saisie=unique("+Au-delà de 3", "Au-delà de 0", "Au-delà de 8", "Exactement 10")))
+C(Carte("v71-030-01", "030-01", "medicaments", "Deux antibiotiques à l’aveugle", "unique", 1,
+    "Sepsis des trois premiers jours de vie : quelle association débuter ?",
+    ["Amoxicilline + aminoside"],
+    ["Streptocoque B, E. coli, Listeria", "Voie veineuse"],
+    "Traitement",
+    "Elle couvre streptocoque B, Listeria et la plupart des E. coli.",
+    ("HAS · Prise en charge du nouveau-né à risque d’infection néonatale bactérienne précoce (≥ 34 SA), 2017", "https://www.has-sante.fr"), saisie=unique("+Amoxicilline + aminoside", "Vancomycine + métronidazole", "Macrolide seul", "Ceftriaxone + rifampicine")))
+C(Carte("v71-030-02", "030-01", "prises-en-charge", "Ne pas attendre la CRP", "unique", 1,
+    "Nouveau-né symptomatique avec facteur de risque infectieux : que faire aussitôt ?",
+    ["Prélèvements puis antibiotiques IV"],
+    ["Hémoculture", "Ponction lombaire si stable"],
+    "Conduite",
+    "On arrête à 48 heures si l’hémoculture est stérile.",
+    ("HAS · Prise en charge du nouveau-né à risque d’infection néonatale bactérienne précoce (≥ 34 SA), 2017", "https://www.has-sante.fr"), saisie=unique("+Prélèvements puis antibiotiques IV", "Simple surveillance six heures", "Antibiotique oral", "CRP à J3")))
