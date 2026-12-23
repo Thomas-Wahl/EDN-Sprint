@@ -298,6 +298,7 @@ x Un ventre souple exclut le cancer ⇄ Un examen normal n’exclut pas le cance
 = Associer chaque examen du cancer colorectal à son rôle. ⇒ Appariement
 ~ Cancer colorectal : à quoi sert chaque examen ?
 ~ Relie chaque examen à son rôle dans le cancer colorectal.
+~ IRM, écho-endoscopie, scanner, coloscopie : quelle utilité dans le cancer colorectal ?
 
 @ r61-v70-301-01
 = Quel gène est le plus souvent altéré au début de la filière adénome ? ⇒ APC
@@ -451,6 +452,7 @@ x Un ventre souple exclut le cancer ⇄ Un examen normal n’exclut pas le cance
 = Associe chaque lésion à HPV à sa présentation. ⇒ Vulgaire : kératosique des mains ; myrmécie : plantaire douloureuse ; plane : visage ; condylome : génital
 ~ Verrues et HPV : quel nom pour quelle lésion ?
 ~ Relie chaque lésion due au papillomavirus à son aspect.
+~ Doigt, plante, anus : quelle lésion à papillomavirus ?
 
 @ lot-302-05
 = Caractéristiques du carcinome basocellulaire ? ⇒ Perle translucide ; Télangiectasies ; Visage ; Pas de lésion précancéreuse
@@ -573,6 +575,7 @@ x Un ventre souple exclut le cancer ⇄ Un examen normal n’exclut pas le cance
 = Associer chaque tumeur cutanée à son trait ⇒ Appariement
 ~ Tumeurs de la peau : quel trait pour chacune ?
 ~ Relie chaque tumeur cutanée à sa caractéristique.
+~ Perle, lésion précancéreuse, métastases : quelle tumeur cutanée ?
 
 @ r61-tcut-marges
 = Associe l’épaisseur du mélanome à la marge d’exérèse recommandée. ⇒ In situ 0,5 cm ; ≤ 1 mm : 1 cm ; 1 à 2 mm : 1 à 2 cm ; > 2 mm : 2 cm
@@ -645,6 +648,7 @@ x Un ventre souple exclut le cancer ⇄ Un examen normal n’exclut pas le cance
 ~ Mélanome : d’où naît-il, quand est-il grave ?
 ~ Formes de mélanome : tri du vrai et du faux.
 + L’indice de Breslow guide le pronostic ⇄ La couleur guide le pronostic
+~ Peau saine ou grain de beauté, nodule noir : vrai ou faux ?
 
 @ r61-tcut-v-pec
 = Lésion pigmentée suspecte de mélanome : premier geste ? ⇒ Exérèse complète
@@ -670,6 +674,7 @@ x Les cabines UV sont sans risque ⇄ Les cabines UV sont cancérogènes
 = Argument pour une verrue plantaire ou pour un durillon ? ⇒ Verrue : dermatoglyphes interrompus, points noirs ; durillon : dermatoglyphes conservés, zone d’appui
 ~ Plante du pied : verrue ou corne ?
 ~ Trie chaque signe : verrue ou durillon.
+~ Points noirs, lignes de la peau interrompues ou gardées : verrue ou durillon ?
 
 @ r61-tcut-w-mel-photo
 = Mélanome : critère E de la règle ABCDE ? ⇒ Évolution
@@ -1025,6 +1030,7 @@ x Les cabines UV préparent la peau sans risque ⇄ Les cabines UV augmentent le
 = Tumeur gastrique bénigne ou maligne ? ⇒ GIST : potentiel malin variable
 ~ Estomac : quelle tumeur est bénigne, laquelle est maligne ?
 ~ Trie les tumeurs de l’estomac.
+~ Polype, lipome, linite : cette tumeur de l’estomac est-elle dangereuse ?
 
 @ lot-303-09
 = Étapes de l’examen clinique d’un cancer gastrique suspecté ? ⇒ Pesée et perte de poids ; Palpation sus-claviculaire gauche ; Toucher rectal ; Recherche d’ascite
@@ -1152,11 +1158,13 @@ x Les cabines UV préparent la peau sans risque ⇄ Les cabines UV augmentent le
 = Associe chaque tumeur à sa prise en charge de principe. ⇒ Angiome, HNF : abstention ; adénome : arrêt de la pilule ; petit CHC : curatif ; métastases : résection si possible
 ~ Relie chaque tumeur du foie à sa conduite.
 ~ Hémangiome, adénome, CHC : opérer, arrêter ou laisser ?
+~ Tumeur du foie : pilule à arrêter, chirurgie ou rien ?
 
 @ lot-304-01
 = Tumeur hépatique bénigne ou maligne ? ⇒ Bénignes : angiome, HNF, adénome ; malignes : CHC, cholangiocarcinome, métastases
 ~ Tumeur du foie : rassurante ou maligne ?
 ~ Classe chaque tumeur du foie.
+~ Hémangiome, adénome, CHC : faut-il s’inquiéter de cette masse du foie ?
 
 @ lot-304-02
 = Épidémiologie des tumeurs du foie : vrai ou faux ? ⇒ Métastases plus fréquentes que les cancers primitifs ; CHC sur cirrhose dans 90 %
@@ -1231,6 +1239,7 @@ x Les cabines UV préparent la peau sans risque ⇄ Les cabines UV augmentent le
 = Associe chaque tumeur bénigne à sa caractéristique. ⇒ Angiome : fréquent ; HNF : cicatrice centrale ; adénome : contraception orale, risque hémorragique
 ~ Tumeur bénigne du foie : quel détail à l’imagerie ?
 ~ Relie chaque lésion bénigne du foie à son trait.
+~ Hémangiome, HNF, adénome : quel aspect à l’injection ?
 
 @ r61-tfoie-c-epi1
 = Tumeur du foie et donnée épidémiologique : appariez. ⇒ Appariement
@@ -1767,6 +1776,7 @@ x Le dépistage s’arrête après guérison d’une hépatite C ⇄ Le dépista
 = Associez chaque signe à son mécanisme d’extension. ⇒ Dysphonie → paralysie récurrentielle
 ~ Relie chaque signe à l’endroit envahi par la tumeur.
 ~ Cancer de l’œsophage : que veut dire ce signe ?
+~ Voix cassée, toux en buvant, ganglion : qu’a envahi ce cancer œsophagien ?
 
 @ r61-oeso-h-les1
 = Endobrachyœsophage : surveillance recommandée ? ⇒ Endoscopie avec biopsies étagées
@@ -2015,6 +2025,7 @@ x Elle disparaît toute seule ⇄ Elle s’aggrave peu à peu
 = Associe chaque terrain à la tumeur osseuse la plus probable. ⇒ Adolescent métaphyse du genou : ostéosarcome ; enfant diaphyse : Ewing ; > 50 ans : métastase ou myélome
 ~ Âge et siège : quelle tumeur de l’os ?
 ~ Relie chaque patient à sa tumeur osseuse probable.
+~ Adolescent, enfant, sexagénaire : quelle tumeur dans cet os ?
 
 @ r61-tos-g-meta1
 = Circonstance de découverte la plus fréquente d’une métastase osseuse ? ⇒ Douleur osseuse
@@ -4327,6 +4338,7 @@ x Une scintigraphie est faite d’emblée ⇄ Le bilan dépend du niveau de risq
 = Range chaque tumeur rénale : bénigne ou maligne ? ⇒ Bénignes : oncocytome, angiomyolipome ; malignes : carcinomes
 ~ Rein : quelle tumeur est bénigne, laquelle est maligne ?
 ~ Trie les tumeurs du rein.
+~ Oncocytome, kyste, cellules claires : masse rénale bénigne ou maligne ?
 
 @ r61-rein-biopsie
 = Biopsie percutanée d’une masse rénale : vrai ou faux ? ⇒ Pas systématique, utile si elle change la décision
@@ -4375,6 +4387,7 @@ x Elle dissémine fréquemment la tumeur ⇄ Elle dissémine très rarement la t
 = Ordonne le bilan d’une hématurie macroscopique totale chez un fumeur. ⇒ ECBU, uroscanner, cystoscopie
 ~ Fumeur qui urine rouge : quels examens, dans l’ordre ?
 ~ Range le bilan d’une hématurie totale.
+~ 60 ans, tabac, urines rouges : par quel examen débuter, par lequel finir ?
 
 @ r61-rein-hered
 = Éléments évoquant une forme héréditaire de cancer du rein ? ⇒ Tumeurs rénales bilatérales ; Diagnostic à 35 ans ; Hémangioblastome cérébelleux
@@ -4385,6 +4398,7 @@ x Elle dissémine fréquemment la tumeur ⇄ Elle dissémine très rarement la t
 = Associe chaque tumeur rénale à sa caractéristique. ⇒ Cellules claires, papillaire, chromophobe, oncocytome, angiomyolipome
 ~ Relie chaque tumeur du rein à son trait.
 ~ Cellules claires, papillaire, oncocytome : quel détail ?
+~ Tumeurs du rein : la plus fréquente, la graisseuse, la papillaire, laquelle ?
 
 @ r61-rein-i3-her1
 = Cancer du rein : situations évoquant une forme héréditaire ? ⇒ Diagnostic avant 46 ans ; Hémangioblastomes du système nerveux central ; Sclérose tubéreuse de Bourneville
@@ -4916,11 +4930,13 @@ x Leur retour après chirurgie est sans valeur ⇄ Leur retour après chirurgie 
 = Associe chaque classe ACR à la conduite à tenir. ⇒ ACR 2 : rien ; 3 : contrôle ; 4-5 : biopsie
 ~ Relie chaque classe ACR à ce qu’il faut faire.
 ~ Compte rendu de mammographie : quelle suite selon l’ACR ?
+~ ACR 2, 3, 4 ou 5 : surveiller ou biopsier ?
 
 @ r61-brca
 = Associe chaque gène à sa caractéristique. ⇒ BRCA1, BRCA2, TP53, PALB2
 ~ BRCA1, BRCA2, TP53 : quel trait ?
 ~ Relie le gène du sein à sa particularité.
+~ Quel gène du cancer du sein pour l’ovaire, l’homme ou le sarcome ?
 
 @ r61-brca-suivi
 = Femme porteuse d’une mutation BRCA1 : vrai ou faux ? ⇒ IRM annuelle dès 30 ans, annexectomie vers 40 ans
@@ -4948,6 +4964,7 @@ x Il donne déjà des métastases ⇄ Il ne donne pas de métastases
 = Tranche d’âge du dépistage organisé du cancer du sein ? ⇒ 50 à 74 ans
 ~ Dépistage du cancer du sein : à quels âges ?
 ~ Mammographie du dépistage organisé : quelle tranche d’âge ?
+~ Dépistage organisé du sein : de quel âge à quel âge ?
 
 @ r61-depistage-rythme
 = Modalités du dépistage organisé du cancer du sein en France ? ⇒ Femmes de 50 à 74 ans ; Mammographie tous les 2 ans ; Double lecture des clichés normaux ; Examen clinique des seins
@@ -4959,6 +4976,7 @@ x Il donne déjà des métastases ⇄ Il ne donne pas de métastases
 = Associe chaque voie de dissémination à son site. ⇒ Locale, lymphatique axillaire, hématogène osseuse
 ~ Cancer du sein : où va-t-il selon la voie ?
 ~ Relie chaque chemin de propagation à ses cibles.
+~ Peau, ganglions, os : par quelle voie le cancer du sein y arrive-t-il ?
 
 @ r61-double-lecture
 = Incidences d’une mammographie de dépistage ? ⇒ Face et oblique des deux seins
@@ -4996,6 +5014,7 @@ x Il donne déjà des métastases ⇄ Il ne donne pas de métastases
 = Associe chaque hormonothérapie à son indication ou son risque. ⇒ Tamoxifène : toute femme ; anti-aromatase : ménopausée
 ~ Hormonothérapie du sein : pour qui, quel danger ?
 ~ Relie chaque hormonothérapie à ce qui la caractérise.
+~ Tamoxifène, anti-aromatase : quelle femme, quel effet indésirable ?
 
 @ r61-inflammatoire
 = Arguments pour un cancer inflammatoire du sein ? ⇒ Peau d’orange ; Érythème de plus d’un tiers du sein ; Évolution rapide
@@ -5027,6 +5046,7 @@ x Il donne déjà des métastases ⇄ Il ne donne pas de métastases
 = Range chaque image mammographique : suspecte ou bénigne ? ⇒ Suspectes : opacité spiculée, microcalcifications fines ; bénignes : grossières
 ~ Mammographie : image inquiétante ou banale ?
 ~ Trie ces images du sein.
+~ Spicules, calcifications, contours nets : image du sein maligne ou non ?
 
 @ r61-sein-b-ext1
 = Cancer du sein T3 N1 : bilan d’extension ? ⇒ TEP-scanner ou TDM + scintigraphie
@@ -5050,6 +5070,7 @@ x Il donne déjà des métastases ⇄ Il ne donne pas de métastases
 = Associe chaque anomalie à la technique de prélèvement. ⇒ Masse : microbiopsie échoguidée ; calcifications : macrobiopsie stéréotaxique
 ~ Sein : quelle aiguille pour quelle image ?
 ~ Relie chaque anomalie du sein à son prélèvement.
+~ Nodule, microcalcifications, ganglion : quel prélèvement mammaire choisir ?
 
 @ r61-sein-c3-lob1
 = Carcinome lobulaire infiltrant : particularité d’imagerie ? ⇒ Mal visible en mammographie
@@ -5080,6 +5101,7 @@ x Une seule lecture suffit ⇄ Une seconde lecture est prévue
 = Associe chaque niveau de risque à la modalité de dépistage. ⇒ Moyen : organisé ; élevé : individuel ; très élevé : IRM
 ~ Quel dépistage du sein pour quelle femme ?
 ~ Relie chaque profil à son suivi mammaire.
+~ Risque moyen, élevé ou BRCA : quelle surveillance des seins ?
 
 @ r61-sein-e-brca1
 = Mutation BRCA1 : risque cumulé de cancer du sein à 80 ans ? ⇒ Environ 70 %
@@ -5110,6 +5132,7 @@ x Une seule lecture suffit ⇄ Une seconde lecture est prévue
 = Range chaque écoulement mamelonnaire : suspect ou plutôt bénin ? ⇒ Suspect : unipore, unilatéral, sanglant ; bénin : multipore, bilatéral
 ~ Écoulement du mamelon : inquiétant ou non ?
 ~ Trie ces écoulements du sein.
+~ Sang, lait ou liquide vert au mamelon : faut-il s’inquiéter ?
 
 @ r61-sein-epid-chiffre
 = Proportion de femmes atteintes d’un cancer du sein au cours de la vie ? ⇒ Une sur 8
@@ -5138,6 +5161,7 @@ x Une seule lecture suffit ⇄ Une seconde lecture est prévue
 = Ordonne l’évolution d’un carcinome mammaire. ⇒ Hyperplasie atypique, in situ, infiltrant, ganglions, métastases
 ~ Du canal normal à la métastase : comment un cancer du sein avance-t-il ?
 ~ Range les étapes du cancer du sein.
+~ Atypie, in situ, infiltrant : quelle étape mammaire précède l’autre ?
 
 @ r61-sein-irm
 = Indications de l’IRM mammaire dans le bilan d’un cancer ? ⇒ Carcinome lobulaire infiltrant ; Chimiothérapie néoadjuvante ; Mutation BRCA ; Adénopathie sans tumeur visible
@@ -5161,6 +5185,7 @@ x Une seule lecture suffit ⇄ Une seconde lecture est prévue
 = Associe chaque type de carcinome mammaire à sa caractéristique. ⇒ Infiltrant de type non spécifique, lobulaire, in situ
 ~ Cancers du sein : quel trait pour quel type ?
 ~ Relie chaque carcinome du sein à sa particularité.
+~ Lobulaire, in situ, triple négatif : quelle particularité pour chaque cancer du sein ?
 
 @ r61-sein-oncogen
 = Situations justifiant une consultation d’oncogénétique ? ⇒ Cancer du sein à 34 ans ; Cancer du sein chez l’homme ; Cancer de l’ovaire ; Mère et sœur atteintes avant 50 ans
@@ -5220,6 +5245,7 @@ x Une seule lecture suffit ⇄ Une seconde lecture est prévue
 = Associe chaque anomalie cutanée à son interprétation. ⇒ Peau d’orange, rétraction, ulcération, eczéma du mamelon
 ~ Sein : que dit chaque anomalie visible ?
 ~ Relie chaque changement du sein à son explication.
+~ Peau d’orange, mamelon rétracté, eczéma : qu’est-ce que cela signifie ?
 
 @ r61-sein-presentation
 = Circonstances de découverte d’un cancer du sein ? ⇒ Mammographie de dépistage ; Écoulement unipore sanglant ; Rétraction du mamelon ; Adénopathie axillaire
@@ -5250,6 +5276,7 @@ x Une seule lecture suffit ⇄ Une seconde lecture est prévue
 = Associe chaque taille tumorale à sa catégorie T (TNM 8). ⇒ T1 ≤ 20 mm, T2 20-50 mm, T3 > 50 mm, T4 peau ou paroi
 ~ Tumeur du sein : quelle taille, quel T ?
 ~ Relie chaque taille à sa classe.
+~ 8, 15 ou 35 mm : quel T pour cette tumeur du sein ?
 
 @ r61-sein-ttt-principes
 = Traitement d’un cancer du sein : vrai ou faux ? ⇒ RCP, PPS, traitements adaptés au sous-type, préservation de la fertilité
@@ -5587,6 +5614,7 @@ x Une contraception hormonale est conseillée ensuite ⇄ Une contraception horm
 = Associe chaque situation au geste chirurgical adapté. ⇒ Tumorectomie, mastectomie, ganglion sentinelle, curage
 ~ Sein : quelle opération pour quelle tumeur ?
 ~ Relie chaque situation au geste chirurgical du sein.
+~ Tumeur unique, multiple ou ganglion envahi : quelle chirurgie du sein ?
 
 @ r61-signes
 = Caractères d’un nodule mammaire suspect de malignité ? ⇒ Contours irréguliers ; Adhérence à la peau ; Consistance dure ; Adénopathie axillaire dure
@@ -6903,6 +6931,7 @@ x Les réticulocytes sont très élevés ⇄ Les réticulocytes sont bas
 ~ Syndromes myéloprolifératifs : que devient le patient ?
 ~ Traiter une LMC ou un Vaquez : tri du vrai et du faux.
 + L’aspirine prévient les thromboses du Vaquez ⇄ L’héparine prévient au long cours les thromboses du Vaquez
+~ Imatinib, saignées, aspirine : l’avenir d’un myéloprolifératif, vrai ou faux ?
 
 @ r61-smp-b-phy3
 = Thrombocytémie essentielle : mutations motrices ? ⇒ JAK2 ; CALR ; MPL
@@ -6918,11 +6947,13 @@ x Les réticulocytes sont très élevés ⇄ Les réticulocytes sont bas
 = Associez chaque syndrome myéloprolifératif à sa lignée principalement augmentée. ⇒ Polyglobulie de Vaquez → globules rouges
 ~ Quelle cellule monte dans chaque syndrome myéloprolifératif ?
 ~ Relie chaque syndrome myéloprolifératif à sa lignée.
+~ Vaquez, thrombocytémie, LMC : quelles cellules sont en excès ?
 
 @ r61-smp-cliniques
 = Classez chaque circonstance : plutôt LMC ou thrombocytémie essentielle ? ⇒ Splénomégalie volumineuse → LMC
 ~ LMC ou trop de plaquettes : à qui va ce signe ?
 ~ Classe chaque circonstance entre deux syndromes myéloprolifératifs.
+~ Rate énorme ou plaquettes à 900 : LMC ou thrombocytémie essentielle ?
 
 @ r61-smp-r-itk1
 = Associer syndrome myéloprolifératif et traitement ciblé ⇒ Associer
@@ -7298,6 +7329,7 @@ x Un prurit à l’eau l’écarte ⇄ Un prurit à l’eau est évocateur
 = Associe chaque stade d’Ann Arbor à sa définition. ⇒ I une aire, II même côté du diaphragme, III deux côtés, IV viscéral disséminé
 ~ Relie chaque stade de lymphome à son étendue.
 ~ Ann Arbor : combien d’aires, de quel côté du diaphragme ?
+~ Une aire, deux aires, foie atteint : quel stade de lymphome ?
 
 @ r61-lymph-b3-frais1
 = Biopsie-exérèse pour lymphome : acheminement du ganglion ? ⇒ À l’état frais, rapidement
@@ -7338,12 +7370,14 @@ x Un prurit à l’eau l’écarte ⇄ Un prurit à l’eau est évocateur
 = Ordonne la prise en charge d’une compression médullaire révélant un lymphome. ⇒ IRM en urgence, corticoïdes, biopsie, traitement spécifique
 ~ Lymphome qui écrase la moelle : que faire, dans quel ordre ?
 ~ Range les gestes d’une compression médullaire par lymphome.
+~ Lymphome et jambes faibles : quel geste avant quel autre ?
 
 @ r61-lymph-cytoponction
 = Cytoponction ganglionnaire et lymphome : vrai ou faux ? ⇒ Oriente mais ne pose jamais seule le diagnostic
 ~ Ponction d’un ganglion à l’aiguille fine : que sais-tu ?
 ~ Ponction d’un lymphome possible : vrai ou faux ?
 + La biopsie étudie l’architecture du ganglion ⇄ La cytoponction étudie l’architecture du ganglion
+~ L’aiguille fine suffit-elle pour un lymphome ? Vrai ou faux ?
 
 @ r61-lymph-d-et1
 = VIH avancé : lymphome typiquement associé ? ⇒ Lymphome cérébral primitif
@@ -7397,6 +7431,7 @@ x Un prurit à l’eau l’écarte ⇄ Un prurit à l’eau est évocateur
 = Syndrome de lyse tumorale : paramètre augmenté ou diminué ? ⇒ Kaliémie, phosphatémie, uricémie élevées ; calcémie basse
 ~ La tumeur fond trop vite : qu’est-ce qui monte, qu’est-ce qui baisse ?
 ~ Trie les résultats d’un syndrome de lyse.
+~ Chimiothérapie d’un gros lymphome : quels ions montent, lequel baisse ?
 
 @ r61-lymph-lyse-ttt
 = Prévention du syndrome de lyse au début du traitement d’un Burkitt ? ⇒ Hyperhydratation ; Rasburicase ; Surveillance de la kaliémie ; Préphase de corticoïdes
@@ -7866,6 +7901,7 @@ x Le VIH ne se teste pas ⇄ Le VIH se teste
 = Associer chaque atteinte rénale du myélome à son trait ⇒ Appariement
 ~ Myélome : quel trait pour quelle atteinte rénale ?
 ~ Relie chaque rein du myélome à son signe.
+~ Cylindres, amylose, dépôts : quel signe pour chaque rein myélomateux ?
 
 @ r61-mye-n-mgu1
 = MGUS : critères ? ⇒ Pic < 30 g/L ; Plasmocytes médullaires < 10 % ; Pas d’atteinte d’organe
@@ -8834,6 +8870,7 @@ x L’alcool est son champ principal ⇄ Les substances psychoactives, hors alco
 = Associer chaque produit à sa vigilance. ⇒ Appariement
 ~ Prothèse, sang, médicament : quelle vigilance ?
 ~ Relie le produit au système d’alerte.
+~ Pacemaker, plasma, comprimé, réactif : à quelle vigilance signaler ?
 
 @ r61-v69-325-01
 = Effet indésirable inattendu : absent de quel document ? ⇒ Résumé des caractéristiques du produit
@@ -9123,6 +9160,7 @@ x Les effets indésirables ne comptent pas ⇄ Les effets indésirables se mette
 = Associe chaque groupe ABO à ses anticorps naturels ⇒ Appariement groupes ABO et anticorps
 ~ Groupe sanguin : quels anticorps dans le plasma ?
 ~ Relie chaque groupe ABO à ses anticorps.
+~ A, B, O, AB : quels anticorps anti-ABO circulent ?
 
 @ r61-tf-allo
 = Ictère et chute d’hémoglobine 7 jours après une transfusion, RAI devenue positive ? ⇒ Hémolyse retardée par allo-immunisation
@@ -9150,6 +9188,7 @@ x Les effets indésirables ne comptent pas ⇄ Les effets indésirables se mette
 = Ordonne la conduite devant une réaction transfusionnelle immédiate ⇒ Arrêter, garder la voie veineuse, traiter, prévenir, prélever, déclarer
 ~ Frissons pendant une transfusion : que faire, dans l’ordre ?
 ~ Range les gestes devant une réaction à la transfusion.
+~ Poche en cours, 39 °C et frissons : quel geste avant quel autre ?
 
 @ r61-tf-cgr-indic
 = Transfusion de CGR : vrai ou faux ? ⇒ Selon la tolérance et la cause ; pas pour une carence martiale bien tolérée
@@ -9460,6 +9499,7 @@ x Au-dessus de 10 g/dL on transfuse souvent ⇄ Au-dessus de 10 g/dL on transfus
 = Ordonne le contrôle au lit du patient avant transfusion de CGR ⇒ Identité, concordance documentaire, test de compatibilité ABO
 ~ Au lit du malade, avant la poche : que faire dans l’ordre ?
 ~ Range les gestes du contrôle ultime.
+~ Poche de sang au lit : quelle vérification avant quelle autre ?
 
 @ r61-tf-v2-coro
 = Insuffisance coronaire stable : seuil d’hémoglobine pour transfuser ? ⇒ 8 à 9 g/dL
@@ -11031,6 +11071,7 @@ x Le sport augmente le besoin d’insuline ⇄ Le sport diminue le besoin d’in
 = Ordonne la conduite du témoin face à un adulte inanimé ⇒ Sécurité, conscience, alerte et respiration, RCP, DAE
 ~ Un adulte s’effondre devant toi : dans quel ordre agir ?
 ~ Remets en ordre les gestes du témoin.
+~ Homme à terre dans la rue : que faire d’abord, puis ensuite ?
 
 @ r61-acr-als
 = Range chaque rythme : choquable ou non choquable ? ⇒ Choquables : FV, TV sans pouls
@@ -11211,6 +11252,7 @@ x On masse à 60 par minute ⇄ On masse à 100-120 par minute
 = Ordonne la réanimation de base d’un enfant inanimé par un soignant ⇒ 5 insufflations, puis 15 compressions/2 insufflations
 ~ Enfant inanimé : que fait le soignant, dans l’ordre ?
 ~ Range les premiers gestes chez un enfant qui ne respire plus.
+~ Nourrisson sans respiration : insuffler, masser, alerter, dans quel ordre ?
 
 @ r61-acr-ped-comp
 = Associe chaque paramètre pédiatrique à sa valeur ⇒ Profondeur : un tiers du thorax
@@ -11259,6 +11301,7 @@ x Un gasp prouve que la victime respire bien ⇄ Un gasp n’est pas une respira
 = Associe chaque paramètre des compressions à sa valeur ⇒ 100 à 120 par minute, 5 à 6 cm
 ~ Masser un cœur : quels chiffres ?
 ~ Relie chaque réglage du massage à sa valeur.
+~ Rythme, profondeur, relais : quelles valeurs pour le massage cardiaque ?
 
 @ r61-acr-t3-ins1
 = Enfant inconscient qui ne respire pas normalement : premier geste de RCP ? ⇒ 5 insufflations initiales
@@ -11428,6 +11471,7 @@ x La cause est surtout coronarienne ⇄ La cause est surtout respiratoire
 = Associer chaque population à sa cause dominante d’arrêt cardiaque. ⇒ Appariement
 ~ Arrêt cardiaque : adulte et enfant, même cause ?
 ~ Relie chaque âge à sa cause d’arrêt.
+~ Cinquantenaire, enfant, noyé : pourquoi leur cœur s’arrête-t-il ?
 
 @ r61-acr-y-pe1
 = Enfant inanimé qui ne respire pas normalement : ordre des premiers gestes ? ⇒ Libérer les voies aériennes
@@ -11843,6 +11887,7 @@ x On masse avec les deux mains chez le nourrisson ⇄ On masse avec les doigts o
 = Paramètre et seuil évocateur de choc : appariez. ⇒ Appariement
 ~ Choc : à partir de quels chiffres ?
 ~ Relie chaque mesure à son seuil de choc.
+~ PAS, PAM, recoloration, lactate : quelle limite signe un choc ?
 
 @ r61-choc-hemorragique-bilan
 = Explorations initiales devant un choc hémorragique traumatique ? ⇒ Échographie FAST ; Groupe sanguin et RAI ; Fibrinogène ; Radiographie du bassin
@@ -11906,6 +11951,7 @@ x Un lactate normal est attendu ⇄ Un lactate élevé est attendu
 = Associe chaque tableau de choc à son étiologie. ⇒ Turgescence jugulaire + poumons clairs : obstructif ; crépitants : cardiogénique ; urticaire : anaphylaxie
 ~ Quel choc derrière ce tableau ?
 ~ Relie chaque tableau à la cause du choc.
+~ Jugulaires gonflées, urticaire, fièvre ou crépitants : quelle origine à ce choc ?
 
 @ r61-choc-ov1-ns
 = Choc hémorragique : soluté de remplissage de première intention ? ⇒ Sérum physiologique
@@ -12336,6 +12382,7 @@ x Une diurèse normale est la règle ⇄ Une oligurie est fréquente
 = Associe chaque brûlure à sa profondeur ⇒ Appariement des profondeurs de brûlure
 ~ Brûlure : quel aspect, quelle profondeur ?
 ~ Relie chaque brûlure à son degré.
+~ Rouge, cloquée, blanche et insensible : quel degré de brûlure ?
 
 @ r61-brul-remplissage
 = Formule de remplissage des premières 24 heures du brûlé ? ⇒ Formule de Parkland
@@ -13819,6 +13866,7 @@ x La vision est perdue d’emblée ⇄ La vision est en général conservée
 = Associer chaque lésion crânienne de l’enfant à sa définition. ⇒ Appariement
 ~ Crâne de l’enfant : quel mot pour quelle lésion ?
 ~ Embarrure, fracture évolutive : relie à la définition.
+~ Os enfoncé, brèche qui s’élargit, axones cisaillés : quel terme chez l’enfant ?
 
 @ r61-tf2-examen
 = Éléments indispensables de l’examen d’un traumatisé facial ? ⇒ Articulé dentaire ; Sensibilité sous-orbitaire ; Motricité faciale ; Acuité visuelle
@@ -13836,6 +13884,7 @@ x La vision est perdue d’emblée ⇄ La vision est en général conservée
 = Associe chaque fracture de Le Fort à son trait. ⇒ I horizontale basse, II pyramidale, III disjonction craniofaciale
 ~ Le Fort I, II ou III ?
 ~ Relie chaque type de Le Fort à son trait.
+~ Palais mobile, pyramide nasale ou face entière : quel Le Fort ?
 
 @ r61-tf2-lefort-risques
 = Risques vitaux et fonctionnels d’une fracture de Le Fort ? ⇒ Obstruction des voies aériennes ; Hémorragie massive ; Méningite ; Trouble de l’articulé séquellaire
@@ -13859,12 +13908,14 @@ x La vision est perdue d’emblée ⇄ La vision est en général conservée
 ~ Mandibule cassée : que montre le scanner ? Vrai ou faux ?
 ~ Scanner d’une mâchoire fracturée : que sais-tu ?
 + Le canal dentaire est suivi ⇄ Le canal carpien est suivi
+~ Mâchoire cassée : que cherche-t-on sur les coupes ? Vrai ou faux ?
 
 @ r61-tf2-plaie
 = Plaie de la face par morsure : vrai ou faux ? ⇒ Lavage, parage économe, suture primaire, tétanos, amoxicilline-acide clavulanique
 ~ Morsure au visage : que faire ?
 ~ Visage mordu par un chien : tri du vrai et du faux.
 + Le risque de rage est évalué ⇄ Le risque de rage est nul en Europe
+~ Suture, sourcil, antibiotique : le visage mordu, vrai ou faux ?
 
 @ r61-tf2-plancher-def
 = Fracture du plancher de l’orbite isolée : vrai ou faux ? ⇒ Blow-out : hyperpression orbitaire, rebord intact
@@ -13882,6 +13933,7 @@ x La vision est perdue d’emblée ⇄ La vision est en général conservée
 = Associe chaque lésion au contexte de traumatisme crânien de l’enfant. ⇒ Embarrure, hématome extradural, hématome sous-dural
 ~ Tête cognée : quelle lésion chez quel enfant ?
 ~ Relie la lésion du crâne à la situation.
+~ Nourrisson secoué ou écolier tombé : quelle lésion crânienne ?
 
 @ r61-tf2-zygoma-def
 = Fracture du zygoma : quelles attaches osseuses sont rompues ? ⇒ Suture fronto-zygomatique ; Arcade zygomatique ; Rebord orbitaire inférieur ; Grande aile du sphénoïde
@@ -14866,6 +14918,7 @@ x Les médicaments sont rarement en cause ⇄ Les médicaments sont souvent en c
 = Intoxication grave : remettre la prise en charge initiale dans l’ordre ⇒ Ordre
 ~ Intoxication grave : que fait-on en premier, en dernier ?
 ~ Empoisonné : range la prise en charge.
+~ Intoxiqué grave : antidote, bilan, réanimation, dans quel ordre ?
 
 @ r61-tox-n2-flu1
 = Flumazénil : vrai ou faux ? ⇒ Vrai/Faux
@@ -14916,6 +14969,7 @@ x Les médicaments sont rarement en cause ⇄ Les médicaments sont souvent en c
 = Associer chaque toxidrome à son signe caractéristique ⇒ Appariement
 ~ Quel toxidrome derrière chaque tableau ?
 ~ Relie chaque tableau toxique à la classe en cause.
+~ Petites pupilles, peau sèche ou agitation : quelle classe de toxique ?
 
 @ r61-tox-ov3-alc1
 = Alcoolisme, dénutrition, confusion : à injecter avant tout soluté glucosé ? ⇒ Vitamine B1
@@ -14990,6 +15044,7 @@ x Les médicaments sont rarement en cause ⇄ Les médicaments sont souvent en c
 = Enfant intoxiqué : relier chaque produit au risque principal ⇒ Appariement
 ~ Relie chaque produit avalé par l’enfant à son danger.
 ~ Médicament ou produit ménager avalé : que craindre ?
+~ Buprénorphine, caustique, pétrole : quel danger pour l’enfant ?
 
 @ r61-tox-q3-nal1
 = Intoxication aux opioïdes : dose initiale de naloxone IV, titrée ? ⇒ 0,04 à 0,4 mg
@@ -15055,6 +15110,7 @@ x Un patient éveillé peut rentrer chez lui ⇄ Un patient éveillé peut s’e
 = Prévention des intoxications de l’enfant : associe chaque risque à sa mesure. ⇒ Appariement
 ~ Maison sans poison pour l’enfant : quel danger, quelle parade ?
 ~ Relie chaque risque à sa prévention.
+~ Pilulier, produit ménager, urgence : quelle mesure protège l’enfant ?
 
 @ r61-tox-t-card1
 = Intoxication cardiotrope : traitement spécifique ? ⇒ Appariement
@@ -16220,6 +16276,7 @@ x Une urticaire est obligatoire ⇄ Une urticaire n’est pas obligatoire
 = Associer chaque caractéristique au type d’angiœdème ⇒ Appariement
 ~ Gonflement : histamine ou bradykinine ?
 ~ Relie le trait de l’angiœdème à son mécanisme.
+~ Plaques qui grattent ou IEC en cause : quel médiateur de l’angiœdème ?
 
 @ r61-anaph-r3-cor1
 = Anaphylaxie : place des corticoïdes ? ⇒ Adjuvants d’intérêt incertain
@@ -17201,6 +17258,7 @@ x Le tabac ne joue pas avant 50 ans ⇄ Le tabac est la première cause avant 50
 = Associe chaque situation coronaire à son mécanisme. ⇒ Thrombus occlusif, non occlusif, sténose fixe
 ~ Coronaire : quel mécanisme pour quel tableau ?
 ~ Relie la crise coronaire à ce qui se passe dans l’artère.
+~ Caillot complet, partiel ou plaque stable : quel tableau coronaire ?
 
 @ r61-v70-339-01
 = Infarctus de type 2 : quel mécanisme ? ⇒ Déséquilibre apport-besoin
@@ -18140,6 +18198,7 @@ x Elle ne montre pas le sang ⇄ La séquence T2* montre le sang
 = Associe chaque examen à ce qu’il recherche dans un AVC ischémique. ⇒ Imagerie artérielle, ECG et Holter, ETT, biologie
 ~ AVC ischémique : que cherche chaque examen ?
 ~ Relie chaque examen à la cause d’AVC qu’il trouve.
+~ Holter, écho-cœur, angioscanner : quelle cause d’AVC chacun révèle-t-il ?
 
 @ r61-avc2-dissection
 = Arguments en faveur d’une dissection carotidienne ? ⇒ Cervicalgie unilatérale ; Claude Bernard-Horner douloureux ; Acouphène pulsatile ; Âge de 40 ans
@@ -18792,6 +18851,7 @@ x Le sucre est effondré comme dans une méningite ⇄ Le sucre est normal en g�
 = Hémorragie méningée spontanée ou traumatique ? ⇒ Spontanée : anévrisme ; traumatique : contusion, souvent associée
 ~ Sang autour du cerveau : anévrisme ou choc ?
 ~ Trie les traits d’une hémorragie méningée.
+~ Anévrisme rompu ou chute : quelle hémorragie méningée ?
 
 @ r61-hmen-t3-aco1
 = Hémorragie méningée prédominant dans la scissure interhémisphérique : anévrisme probable ? ⇒ Communicante antérieure
@@ -18811,6 +18871,7 @@ x Le sucre est effondré comme dans une méningite ⇄ Le sucre est normal en g�
 = Associe chaque aspect scanographique à l’hémorragie. ⇒ Citernes : sous-arachnoïdienne ; croissant : sous-dural ; lentille : extradural
 ~ Relie chaque image de sang à son nom.
 ~ Nomme chaque saignement d’après l’image du scanner.
+~ Citernes, lentille, croissant : quel saignement intracrânien au scanner ?
 
 @ r61-hmen-v-resaign
 = Hémorragie méningée anévrismale : complication précoce la plus redoutée ? ⇒ Resaignement
@@ -19148,6 +19209,7 @@ x Elle remplace le traitement de l’anévrisme ⇄ L’anévrisme doit être tr
 = Ordonne les gestes devant une crise tonico-clonique en cours ⇒ Protéger, chronométrer, PLS, glycémie
 ~ Quelqu’un convulse devant toi : que faire, dans l’ordre ?
 ~ Range les gestes pendant une crise convulsive.
+~ Crise tonico-clonique dans un bus : quel geste avant quel autre ?
 
 @ r61-syn-crise-pec
 = Causes à rechercher devant une crise épileptique inaugurale de l’adulte ? ⇒ Hyponatrémie ; Sevrage alcoolique ; Hypoglycémie ; Tumeur cérébrale
@@ -20164,6 +20226,7 @@ x Un scanner cérébral est souvent utile ⇄ Le scanner cérébral est rarement
 = Associe chaque contexte à sa cause de confusion ⇒ Appariement contextes et causes de confusion
 ~ Confus : quelle cause selon le contexte ?
 ~ Relie la circonstance à la cause de la confusion.
+~ Médicament, vessie, sodium : d’où vient cette confusion ?
 
 @ r61-cfs-clinique
 = Signes cliniques d’un syndrome confusionnel ? ⇒ Inattention ; Désorientation temporo-spatiale ; Hallucinations visuelles ; Inversion du rythme veille-sommeil
@@ -20226,6 +20289,7 @@ x On attend le lendemain ⇄ C’est une urgence
 = Associe chaque forme de confusion à sa présentation ⇒ Appariement formes de confusion
 ~ Confusion agitée ou endormie : quel nom ?
 ~ Relie chaque forme de confusion à son allure.
+~ Crie, dort ou alterne : quelle forme de confusion ?
 
 @ r61-cfs-g3-med1
 = Sujet âgé confus : médicaments anticholinergiques en cause ? ⇒ Amitriptyline ; Hydroxyzine ; Oxybutynine
@@ -20430,6 +20494,7 @@ x La forme hypoactive a un meilleur pronostic ⇄ La forme hypoactive a un prono
 = Range chaque caractéristique : confusion ou démence ? ⇒ Confusion : aiguë, fluctuante, inattention ; démence : progressive, vigilance normale
 ~ Confusion ou démence : où va ce trait ?
 ~ Désorienté : aigu ou chronique ? Classe chaque trait.
+~ Quelques heures ou plusieurs années, fluctuant ou stable : confusion ou démence ?
 
 @ r61-cfs-w-bio-bu
 = Bilan de confusion du sujet âgé : examen d’urine de base ? ⇒ Bandelette urinaire
@@ -21048,6 +21113,7 @@ x Elle demande un bilan plus léger qu’une confusion agitée ⇄ Elle demande 
 = Associe chaque examen fœtal à ce qu’il recherche. ⇒ Biométrie, Doppler ombilical, RCF, liquide amniotique
 ~ Pré-éclampsie : quel examen du fœtus pour quoi ?
 ~ Relie chaque examen fœtal à son but.
+~ Biométrie, Doppler, monitoring : que dit chacun du fœtus ?
 
 @ r61-pe-h-prv1
 = Pré-éclampsie sévère à 30 SA, extraction prévue : prévention néonatale ? ⇒ Corticothérapie anténatale
@@ -21159,6 +21225,7 @@ x Le repos strict guérit la maladie ⇄ Seule la naissance guérit la maladie
 = Associe chaque situation à la conduite adaptée. ⇒ Extraction, prolongation, déclenchement
 ~ Prééclampsie : que faire selon le terme et la gravité ?
 ~ Relie chaque situation à sa conduite.
+~ 28, 34 ou 37 SA, prééclampsie sévère ou non : attendre ou faire naître ?
 
 @ r61-pe-ttt-ht
 = Traitement antihypertenseur d’une pré-éclampsie sévère ? ⇒ Nicardipine IV ; Labétalol IV ; Baisse progressive de la PA
@@ -21663,6 +21730,7 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 = Critère de crise fébrile simple ou complexe ? ⇒ Simple : généralisée, moins de 15 min, unique, 6 mois-5 ans ; complexe : sinon
 ~ Crise avec fièvre : simple ou complexe ?
 ~ Trie les critères d’une crise fébrile.
+~ Trois ou vingt minutes, un côté ou deux : crise fébrile simple ?
 
 @ r61-conv-b-prn1
 = Convulsion fébrile simple : risque d’épilepsie ultérieure ? ⇒ À peine supérieur à la normale
@@ -22047,6 +22115,7 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 ~ Prostatite et vessie bloquée : que sais-tu ?
 ~ Choisir comment drainer une RAU : vrai ou faux ?
 + Une sonde urétrale est le geste habituel ⇄ Une néphrostomie est le geste habituel
+~ Vessie bloquée : par où la vider ? Vrai ou faux ?
 
 @ r61-rau-gravite
 = Quels éléments témoignent de la gravité d’une RAU ? ⇒ Fièvre avec frissons ; Insuffisance rénale aiguë avec hyperkaliémie ; Anesthésie en selle ; Hématurie avec caillots
@@ -22433,6 +22502,7 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 = Associe chaque médicament au mécanisme de l’IRA ⇒ Appariement médicaments et mécanisme
 ~ IRA et médicaments : quel mécanisme pour chacun ?
 ~ Relie chaque médicament à son type d’IRA.
+~ AINS, gentamicine, oméprazole : comment abîment-ils le rein ?
 
 @ r61-ira-n3-avis1
 = Insuffisance rénale aiguë : situations imposant un avis néphrologique ? ⇒ Suspicion de GN rapidement progressive ; Microangiopathie thrombotique ; Hyperkaliémie réfractaire
@@ -23171,6 +23241,7 @@ x L’iode est formellement interdit ⇄ L’iode reste possible si l’examen e
 = Associe chaque panaris à sa localisation. ⇒ Péri-unguéal (tourniole) : autour de l’ongle ; pulpaire : pulpe ; sous-unguéal : sous l’ongle
 ~ Panaris : à quel endroit du doigt ?
 ~ Relie chaque description au type de panaris.
+~ Autour de l’ongle, pulpe, dos du doigt : quel panaris ?
 
 @ lot-349-10
 = Signes d’un phlegmon de la gaine d’un fléchisseur ? ⇒ Doigt en crochet ; Douleur à l’extension passive ; Tuméfaction fusiforme du doigt ; Douleur du cul-de-sac proximal palmaire
@@ -23239,6 +23310,7 @@ x L’iode est formellement interdit ⇄ L’iode reste possible si l’examen e
 = Associer chaque infection des parties molles à sa lésion ⇒ Appariement
 ~ Peau infectée : quelle lésion pour quel nom ?
 ~ Relie chaque infection cutanée à ce qu’elle détruit.
+~ Follicule, derme, fascia : quelle infection les atteint ?
 
 @ r61-pmol-i-ter1
 = Dermohypodermite : terrains favorisants ? ⇒ Diabète ; Insuffisance veineuse ; Lymphœdème ; Prise d’AINS
@@ -23277,6 +23349,7 @@ x L’iode est formellement interdit ⇄ L’iode reste possible si l’examen e
 = Panaris phlegmasique ou collecté : quelle prise en charge ? ⇒ Phlegmasique : soins locaux antiseptiques, surveillance ; collecté : excision chirurgicale
 ~ Panaris : attendre ou ouvrir ?
 ~ Trie les conduites : doigt rouge ou doigt plein de pus.
+~ Doigt rouge depuis hier ou pulsatile la nuit : bains ou bistouri ?
 
 @ r61-pmol-q-pan1
 = Panaris : symptôme signant le passage au stade collecté ? ⇒ Douleur pulsatile insomniante
@@ -23355,6 +23428,7 @@ x On attend 48 heures sous antibiotique ⇄ On opère sans attendre
 = Associer chaque infection de la main à sa définition. ⇒ Appariement
 ~ Infection de la main : quel nom pour quel endroit ?
 ~ Relie chaque infection de la main à son siège.
+~ Ongle, pulpe, gaine : quel nom porte cette infection de la main ?
 
 @ r61-pmol-v-dermo
 = Érysipèle avec crépitation et douleur disproportionnée. Conduite ? ⇒ Chirurgie et réanimation
@@ -23639,6 +23713,7 @@ x Tout abcès simple est hospitalisé ⇄ Un abcès simple se soigne en ambulato
 = Ordonne la démarche devant une grosse jambe rouge aiguë ⇒ Gravité, fièvre, contexte, examens ciblés
 ~ Jambe rouge et gonflée : dans quel ordre raisonner ?
 ~ Remets en ordre la démarche devant une grosse jambe rouge.
+~ Jambe rouge aiguë : gravité, phlébite, érysipèle, que vérifier en premier ?
 
 @ r61-gjr-algo2
 = Grosse jambe peu inflammatoire, apyrétique, après un plâtre : premier diagnostic ? ⇒ Thrombose veineuse profonde
@@ -23740,6 +23815,7 @@ x Tout abcès simple est hospitalisé ⇄ Un abcès simple se soigne en ambulato
 = Ordonne la prise en charge d’une fasciite nécrosante de jambe ⇒ Réanimation, antibiotiques, chirurgie en urgence
 ~ Fasciite de jambe : que fais-tu en premier, en dernier ?
 ~ Range la prise en charge d’une fasciite nécrosante.
+~ Crépitation et nécrose de jambe : quelle action avant quelle autre ?
 
 @ r61-gjr-g-et1
 = Grosse jambe rouge fébrile, douleur intense, nécrose et crépitation : diagnostic ? ⇒ Fasciite nécrosante
@@ -24580,6 +24656,7 @@ x Une syncope à l’effort en est la forme habituelle ⇄ Une syncope à l’ef
 ~ Médicament utilisé en dehors de son autorisation : vrai ou faux ?
 ~ Prescrire au-delà de l’AMM : vrai ou faux ?
 + Le médecin engage sa responsabilité ⇄ Le laboratoire endosse la responsabilité
+~ Indication absente du Vidal : le médecin peut-il prescrire ? Vrai ou faux ?
 
 @ r61-pmol-l3-abc1
 = Abcès cutané et panaris : vrai ou faux ? ⇒ Vrai/Faux
@@ -24601,6 +24678,7 @@ x Une syncope à l’effort en est la forme habituelle ⇄ Une syncope à l’ef
 ~ L’ONIAM et l’accident sans faute : vrai ou faux ?
 ~ L’ONIAM, office d’indemnisation : vrai ou faux ?
 + La CCI instruit la demande d’indemnisation ⇄ Le conseil de l’Ordre instruit la demande d’indemnisation
+~ Accident médical grave sans faute : que fait l’ONIAM ? Vrai ou faux ?
 
 @ lot-315-08
 = Leucémies aiguës de l’enfant : vrai ou faux ? ⇒ Premier cancer de l’enfant, LAL majoritaire
@@ -24623,6 +24701,7 @@ x Une fracture ouverte en bouche se passe d’antibiotique ⇄ Une fracture ouve
 ~ Cytopénies du sujet âgé, frottis : vrai ou faux ?
 + Le VGM est souvent élevé ⇄ Le VGM est souvent effondré
 + Les neutrophiles sont dégranulés ⇄ Les neutrophiles sont hypersegmentés
+~ Gros globules, noyaux bilobés, blastes : la myélodysplasie, vrai ou faux ?
 
 @ edn-316-01-v58
 = Syndrome myélodysplasique : vrai ou faux ? ⇒ Hémopathie clonale, hématopoïèse inefficace
@@ -24681,12 +24760,14 @@ x Un patient ne peut pas déclarer ⇄ Un patient peut déclarer
 ~ Fumées toxiques, évaluer et traiter : vrai ou faux ?
 + L’HbCO se mesure sur une prise de sang ⇄ L’HbCO se déduit de la saturation au doigt
 + Oxygène à haut débit au masque ⇄ Oxygène aux lunettes à 2 L/min
+~ Suie dans le nez, SpO₂ à 99 % : quelles affirmations sont justes ?
 
 @ lot-323-09
 = Liens d’intérêts et information médicale : vrai ou faux ? ⇒ Déclaration publique obligatoire, base Transparence
 ~ Industrie et publications médicales : vrai ou faux ?
 ~ Liens d’un auteur avec un laboratoire : vrai ou faux ?
 + Les avantages reçus par un médecin sont publics ⇄ Les avantages reçus par un médecin sont confidentiels
+~ L’expert est payé par la firme : que doit-il dire ? Vrai ou faux ?
 
 @ r61-lam-l3-gr1
 = Leucémie aiguë : signes de gravité, vrai ou faux ? ⇒ Vrai/Faux
@@ -24702,6 +24783,7 @@ x Un patient ne peut pas déclarer ⇄ Un patient peut déclarer
 ~ Vertige, sueurs, fourmillements : vrai ou faux ?
 + L’hyperventilation donne des paresthésies ⇄ L’hyperventilation donne une hypercapnie
 + La glycémie capillaire est mesurée ⇄ Le magnésium est dosé en premier
+~ Angoisse, sucre bas, vertige : malaise sans gravité, vrai ou faux ?
 
 @ r61-sca-h3-coro1
 = Coronarographie et coroscanner : vrai ou faux ? ⇒ Vrai/Faux
@@ -24709,6 +24791,7 @@ x Un patient ne peut pas déclarer ⇄ Un patient peut déclarer
 ~ Scanner ou cathéter pour les coronaires ? Vrai ou faux ?
 + Une allergie à l’iode est recherchée ⇄ Une allergie aux acariens est recherchée
 + Le coroscanner convient au risque faible à intermédiaire ⇄ Le coroscanner convient au ST+
+~ Coroscanner, angioplastie, cathéter : explorer les coronaires, vrai ou faux ?
 
 @ r61-lam-w2-lam3
 = Leucémie aiguë promyélocytaire (LAM3) : vrai ou faux ? ⇒ Vrai/Faux
@@ -24724,6 +24807,7 @@ x L’ATRA attend le caryotype ⇄ L’ATRA est débuté dès la suspicion
 ~ Lire un nodule pulmonaire au scanner : vrai ou faux ?
 + Une croissance entre deux scanners alerte ⇄ Une stabilité de 2 ans alerte
 + Un contenu graisseux oriente vers un hamartome ⇄ Un contenu graisseux oriente vers un adénocarcinome
+~ Contours, densité, calcium : le nodule est-il malin ? Vrai ou faux ?
 
 @ r61-rein-epid
 = Épidémiologie du cancer du rein de l’adulte : vrai ou faux ? ⇒ Homme, 60-70 ans, découverte fortuite majoritaire
@@ -24738,6 +24822,7 @@ x L’ATRA attend le caryotype ⇄ L’ATRA est débuté dès la suspicion
 ~ Tumeurs rénales, qui et comment ? Vrai ou faux ?
 x La femme jeune est la plus touchée ⇄ L’homme de plus de 60 ans est le plus touché
 x Le néphroblastome domine chez l’adulte ⇄ Le carcinome à cellules claires domine chez l’adulte
+~ Tabac, obésité, hasard d’une échographie : les tumeurs du rein, vrai ou faux ?
 
 @ r61-tfoie-j3-met1
 = Scanner des métastases hépatiques : vrai ou faux ? ⇒ Vrai/Faux
@@ -24745,6 +24830,7 @@ x Le néphroblastome domine chez l’adulte ⇄ Le carcinome à cellules claires
 ~ Métastases du foie en imagerie : vrai ou faux ?
 + Les métastases endocrines sont souvent hypervasculaires ⇄ Les métastases coliques sont souvent hypervasculaires
 + L’IRM repère les petites lésions ⇄ La radiographie repère les petites lésions
+~ Côlon ou rein : quel aspect ont leurs métastases du foie ? Vrai ou faux ?
 
 @ r61-pe-evol
 = Évolution de la pré-éclampsie : vrai ou faux ? ⇒ Aggravation imprévisible, guérison par la délivrance
@@ -24759,6 +24845,7 @@ x Le néphroblastome domine chez l’adulte ⇄ Le carcinome à cellules claires
 x Un p < 0,001 garantit l’utilité pour le patient ⇄ Un p < 0,001 ne dit rien de l’utilité clinique
 x Un critère biologique vaut un critère clinique ⇄ Un critère biologique est moins probant qu’un décès
 x Un placebo est préféré malgré un traitement validé ⇄ Un traitement validé sert de comparateur
+~ Critère dur, comparateur, taille d’effet : juger un essai, vrai ou faux ?
 
 @ r61-ebm-x2-tai1
 = Taille de l’effet : vrai ou faux ? ⇒ Vrai/Faux
@@ -24773,12 +24860,14 @@ x Une réduction relative suffit à juger ⇄ La réduction absolue complète la
 ~ Os cassé probable, les premiers gestes : vrai ou faux ?
 + Les articulations voisines sont incluses ⇄ Le foyer seul est radiographié
 + Une ouverture cutanée impose la vérification du tétanos ⇄ Une ouverture cutanée est suturée aux urgences
+~ Pouls, attelle, radio de face : la jambe cassée, vrai ou faux ?
 
 @ lot-341-08
 = Bilan étiologique d’une hémorragie méningée spontanée : vrai ou faux ? ⇒ Angioscanner puis artériographie, à répéter si négative
 ~ Sang dans les méninges, trouver la cause : vrai ou faux ?
 ~ HSA au scanner, et ensuite ? Vrai ou faux ?
 + La rupture d’anévrisme est la première cause ⇄ L’angiopathie amyloïde est la première cause
+~ Coup de tonnerre, sang au scanner : comment trouver l’anévrisme ? Vrai ou faux ?
 
 @ lot-307-05
 = Adolescent, lésion agressive du fémur distal : quelle étape avant toute biopsie ? ⇒ Adresser au centre de référence des sarcomes
@@ -24952,6 +25041,7 @@ x Une réduction relative suffit à juger ⇄ La réduction absolue complète la
 = Range chaque tumeur osseuse : primitive ou secondaire ? ⇒ Primitives : ostéosarcome, Ewing, chondrosarcome, ostéome ostéoïde ; secondaires : métastases
 ~ Tumeur née de l’os ou venue d’ailleurs ?
 ~ Os tumoral : trie primitives et métastases.
+~ Ostéosarcome ou foyer venu du sein : tumeur osseuse primitive ou métastase ?
 
 @ lot-302-01
 = Tumeur cutanée bénigne ou maligne ? ⇒ Bénignes : nævus, kératose séborrhéique, verrue ; malignes : CBC, CE, mélanome
@@ -24986,16 +25076,19 @@ x Une réduction relative suffit à juger ⇄ La réduction absolue complète la
 = Classez chaque caractéristique : leucémie aiguë myéloïde ou lymphoïde ? ⇒ Corps d’Auer → myéloïde
 ~ Blastes : lignée myéloïde ou lymphoïde ?
 ~ Trie les traits des leucémies aiguës.
+~ Corps d’Auer ou gros ganglions : LAM ou LAL ?
 
 @ edn-336-07-v58
 = Signe neuroglucopénique ou adrénergique ? ⇒ Neuroglucopénique : confusion, coma, convulsions ; adrénergique : sueurs, tremblements
 ~ Sucre bas : cerveau privé ou réaction d’alarme ?
 ~ Hypoglycémie : trie les signes selon leur mécanisme.
+~ Sueurs, tremblements, confusion : le cerveau manque-t-il de sucre ou réagit-il ?
 
 @ hsa-scanner
 = Classe les examens devant une céphalée en coup de tonnerre. ⇒ Scanner sans injection, ponction lombaire si normal, angioscanner
 ~ Céphalée maximale d’emblée : quelle suite d’examens ?
 ~ Suspicion d’HSA : remets les examens dans l’ordre.
+~ Coup de tonnerre : scanner, ponction, angioscanner, dans quel ordre ?
 
 @ r61-choc-immediat
 = Classe les premières mesures devant un état de choc. ⇒ Appel à l’aide, scope et oxygène, voies veineuses, remplissage, traitement étiologique
@@ -25007,6 +25100,7 @@ x Une réduction relative suffit à juger ⇄ La réduction absolue complète la
 = Ordonne les maillons de la chaîne de survie ⇒ Alerte, RCP, défibrillation, réanimation spécialisée
 ~ Arrêt cardiaque : quels maillons, dans quel ordre ?
 ~ Survie après un arrêt cardiaque : remets les étapes dans l’ordre.
+~ Alerte, massage, choc, soins : dans quel ordre s’enchaînent les secours ?
 
 @ r61-acr-k3-ch1
 = Chaîne de survie : remettre les maillons dans l’ordre ⇒ Ordre
@@ -25023,6 +25117,7 @@ x Une réduction relative suffit à juger ⇄ La réduction absolue complète la
 = Traumatisé sévère : remettre la prise en charge initiale dans l’ordre ⇒ Ordre
 ~ Accidenté grave au déchocage : quels gestes, dans quel ordre ?
 ~ Polytraumatisé : remets les priorités dans l’ordre.
+~ Chute de dix mètres : hémorragie, voies aériennes, scanner, quelle priorité ?
 
 @ r61-trau-lesions
 = Ordonne l’examen primaire du traumatisé sévère ⇒ Hémorragie, voies aériennes, respiration, circulation, neurologique, exposition
@@ -25040,11 +25135,13 @@ x Une réduction relative suffit à juger ⇄ La réduction absolue complète la
 = Classez les examens dans l’ordre logique pour caractériser une gammapathie monoclonale. ⇒ Électrophorèse, immunofixation, chaînes légères libres
 ~ Suspicion de pic monoclonal : quels examens, dans quel ordre ?
 ~ Du pic à sa caractérisation : remets les analyses dans l’ordre.
+~ Électrophorèse, immunofixation, chaînes légères : quel examen avant quel autre ?
 
 @ r61-pe-cx-mat
 = Associe chaque complication maternelle à son signe. ⇒ Éclampsie, HELLP, HRP, OAP, hématome du foie
 ~ Pré-éclampsie compliquée : quel signe pour quelle complication ?
 ~ Relie chaque accident maternel à sa manifestation.
+~ Convulsion, douleur, plaquettes basses : quelle complication de la pré-éclampsie ?
 
 @ r61-fibroadenome
 = Associe chaque lésion bénigne du sein à son tableau. ⇒ Fibroadénome, kyste, tumeur phyllode, papillome
@@ -25056,16 +25153,19 @@ x Une réduction relative suffit à juger ⇄ La réduction absolue complète la
 = Associe chaque tableau clinique au type de crise. ⇒ Raidissement puis secousses : tonicoclonique ; salves de flexion : spasmes
 ~ Enfant qui convulse : quel aspect, quel type de crise ?
 ~ Relie chaque description à la crise correspondante.
+~ Secousses, spasmes, chute du tonus : quelle crise chez cet enfant ?
 
 @ edn-349-02-v58
 = Associe chaque infection à sa définition. ⇒ Abcès : collection dans une cavité néoformée ; panaris : infection d’un doigt ; phlegmon : gaine des fléchisseurs
 ~ Infections des parties molles : quel nom pour quelle lésion ?
 ~ Relie chaque terme infectieux à son siège.
+~ Abcès, panaris, phlegmon : quelle définition pour chaque infection ?
 
 @ lot-315-04
 = Associez chaque cytopénie à ses signes cliniques. ⇒ Thrombopénie → purpura, ecchymoses
 ~ Moelle défaillante : quelle lignée manque, quels signes ?
 ~ Relie chaque manque de cellules sanguines à ses effets.
+~ Pâleur, infection, saignement : quelle lignée sanguine fait défaut ?
 
 @ r61-acr-f3-io1
 = Arrêt cardiaque, abord vasculaire : vrai ou faux ? ⇒ Vrai/Faux
@@ -25073,6 +25173,7 @@ x Une réduction relative suffit à juger ⇄ La réduction absolue complète la
 ~ Quelle voie pour l’adrénaline d’un arrêt cardiaque ? Vrai ou faux ?
 + Adrénaline 1 mg toutes les 3 à 5 minutes ⇄ Adrénaline 1 mg toutes les 30 secondes
 + Rinçage de 20 mL après l’injection ⇄ Rinçage au glucosé hypertonique après l’injection
+~ Veine introuvable pendant le massage : quelle voie ? Vrai ou faux ?
 
 @ lot-322-09
 = Consultation pré-anesthésique : vrai ou faux ? ⇒ Obligatoire, plusieurs jours avant, par un anesthésiste
@@ -25086,6 +25187,7 @@ x Une réduction relative suffit à juger ⇄ La réduction absolue complète la
 ~ Score de conscience d’un petit de 1 an : vrai ou faux ?
 ~ Glasgow pédiatrique : vrai ou faux ?
 + La réponse motrice est la plus informative ⇄ La réponse verbale est la plus informative
+~ Nourrisson somnolent après une chute : comment le coter ? Vrai ou faux ?
 
 @ r61-coma-n2-hypo1
 = Hypoglycémie chez un patient conscient : vrai ou faux ? ⇒ Vrai/Faux
@@ -25094,6 +25196,7 @@ x Une réduction relative suffit à juger ⇄ La réduction absolue complète la
 x L’insuline du soir est supprimée à vie ⇄ La cause est recherchée
 x Du chocolat est le meilleur sucre d’urgence ⇄ Du jus de fruit convient
 + Collation ensuite si repas éloigné ⇄ Jeûne de 4 heures ensuite
+~ 0,50 g/L, pâle mais éveillé : sucre, dose, contrôle, vrai ou faux ?
 
 @ r61-cfs-h3-img1
 = Imagerie devant un état confusionnel : vrai ou faux ? ⇒ Vrai/Faux
@@ -25101,6 +25204,7 @@ x Du chocolat est le meilleur sucre d’urgence ⇄ Du jus de fruit convient
 ~ Sujet âgé désorienté, quand demander une image ? Vrai ou faux ?
 + Imagerie après un traumatisme crânien ⇄ Imagerie avant la glycémie capillaire
 + Scanner sans injection en urgence ⇄ Scintigraphie cérébrale en urgence
+~ Chute, déficit, cause introuvable : scanner chez ce confus ? Vrai ou faux ?
 
 @ r61-tox-l3-bio1
 = Bilan biologique d’une intoxication : vrai ou faux ? ⇒ Vrai/Faux
@@ -25108,6 +25212,7 @@ x Du chocolat est le meilleur sucre d’urgence ⇄ Du jus de fruit convient
 ~ Laboratoire et intoxication aiguë : vrai ou faux ?
 + Un ECG complète le bilan ⇄ Un EEG complète le bilan
 + Trou anionique élevé : penser au méthanol ⇄ Trou anionique élevé : penser au lithium
+~ Paracétamolémie, trou osmolaire, dépistage urinaire : vrai ou faux ?
 
 @ r61-tos-l3-met1
 = Métastases osseuses : vrai ou faux ? ⇒ Vrai/Faux
@@ -25115,6 +25220,7 @@ x Du chocolat est le meilleur sucre d’urgence ⇄ Du jus de fruit convient
 ~ Images osseuses d’un patient cancéreux : vrai ou faux ?
 + Le sein donne des formes mixtes ⇄ Le côlon est le premier pourvoyeur
 + Une hypercalcémie est à craindre ⇄ Une hypocalcémie sévère est habituelle
+~ Rachis, bassin, prostate : le cancer dans l’os, vrai ou faux ?
 
 @ r61-mb-a3-vn1
 = Fracture, examen vasculonerveux : vrai ou faux ? ⇒ Vrai/Faux
@@ -25122,6 +25228,7 @@ x Du chocolat est le meilleur sucre d’urgence ⇄ Du jus de fruit convient
 ~ Pouls et sensibilité d’un membre fracturé : vrai ou faux ?
 x Un pouls présent écarte un syndrome des loges ⇄ Un pouls présent laisse possible un syndrome des loges
 x Le constat reste oral ⇄ Le constat est écrit dans le dossier
+~ Vérifier les orteils d’une jambe cassée : quand et comment ? Vrai ou faux ?
 
 @ r61-mb-n3-vasc1
 = Fracture supracondylienne de l’enfant : complications, vrai ou faux ? ⇒ Vrai/Faux
@@ -25129,6 +25236,7 @@ x Le constat reste oral ⇄ Le constat est écrit dans le dossier
 ~ Fracture au-dessus du coude, que craindre ? Vrai ou faux ?
 + Un syndrome de Volkmann est à craindre ⇄ Une embolie graisseuse est à craindre
 + Le signe du OK teste le nerf menacé ⇄ La flexion du poignet teste le nerf menacé
+~ Coude d’enfant, pouls radial absent : quelles affirmations sont justes ?
 
 @ r61-tox-h3-nal1
 = Naloxone dans l’intoxication morphinique : vrai ou faux ? ⇒ Vrai/Faux
@@ -25158,6 +25266,7 @@ x La cuillère à café est une unité fiable ⇄ La pipette du flacon est propr
 ~ L’automédication : vrai ou faux ?
 ~ Automédication, sans avis médical : vrai ou faux ?
 + Elle peut masquer un symptôme grave ⇄ Elle est sans risque avec les plantes
+~ Fond de tiroir, internet, pharmacien : se soigner seul, vrai ou faux ?
 
 @ r61-iatr-r2-err1
 = Erreur médicamenteuse : vrai ou faux ? ⇒ Vrai/Faux
@@ -28501,6 +28610,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Associe chaque lettre de la règle ABCDE au critère de mélanome. ⇒ Asymétrie, Bords, Couleur, Diamètre, Évolution
 ~ Mélanome : que signifie chaque lettre d’ABCDE ?
 ~ À quel critère correspond chaque lettre d’ABCDE ?
+~ Asymétrie, bords, couleur : quelle lettre pour quel critère de mélanome ?
 
 @ lot-322-02
 = Associez chaque médicament à sa restriction pédiatrique. ⇒ Codéine → contre-indiquée avant 12 ans
@@ -28527,76 +28637,91 @@ x La dilution est faible ⇄ La dilution est extrême
 = Associer chaque complication de leucémie aiguë à son mécanisme. ⇒ Appariement
 ~ Leucémie aiguë : pourquoi survient chaque complication ?
 ~ Reliez complication leucémique et mécanisme.
+~ Leucostase, CIVD, trachée comprimée : d’où vient chaque danger de la leucémie aiguë ?
 
 @ r61-acr-d3-flow1
 = Période d’arrêt cardiaque et définition : appariez. ⇒ Appariement
 ~ No-flow et low-flow : que mesurent-ils ?
 ~ Arrêt cardiaque : quel nom pour chaque période ?
+~ Sans massage, avec massage, pouls revenu : quel terme pour chaque temps ?
 
 @ r61-sca2-coro
 = Associe chaque situation à l’examen coronaire adapté. ⇒ Coronarographie : diagnostic et traitement ; coroscanner : exclusion
 ~ Suspicion coronaire : quel examen selon la situation ?
 ~ Coronaires : quel examen pour quel patient ?
+~ ST élevé, douleur atypique, angor stable : comment regarder les coronaires ?
 
 @ r61-tos-n3-rad1
 = Associer chaque signe radiologique au caractère de la tumeur osseuse ⇒ Appariement
 ~ Tumeur osseuse : signe bénin ou malin ?
 ~ Radiographie : que dit chaque signe sur la tumeur ?
+~ Liseré net ou triangle de Codman : tumeur osseuse agressive ou non ?
 
 @ lot-320-05
 = Associez chaque lettre de CRAB à son atteinte. ⇒ C → hypercalcémie
 ~ CRAB : que désigne chaque lettre ?
 ~ Myélome : quelle atteinte derrière chaque lettre ?
+~ Os, rein, sang, calcium : quelle initiale de CRAB ?
 
 @ r61-mb-f3-bru1
 = Règle des 9 de Wallace chez l’adulte : appariez. ⇒ Appariement
 ~ Wallace : combien de % pour chaque région ?
 ~ Brûlure de l’adulte : quelle part du corps par région ?
+~ Bras, jambe, périnée brûlés : quel pourcentage chacun ?
 
 @ r61-mb-n3-surf1
 = Associer chaque région à sa part de surface corporelle (adulte) ⇒ Appariement
 ~ Surface brûlée : combien vaut chaque région ?
 ~ Règle des 9 : reliez région et pourcentage.
+~ Tronc devant, bras, paume : quelle fraction de la peau ?
 
 @ r61-mb-o3-vit1
 = Associer chaque élément à sa catégorie dans les critères de gravité ⇒ Appariement
 ~ Critères de Vittel : dans quelle catégorie ranger chaque élément ?
 ~ Traumatisé grave : de quel type est chaque critère ?
+~ PAS effondrée, passager mort, volet costal : quelle catégorie de Vittel ?
 
 @ lot-322-10
 = Associez chaque apport à la durée de jeûne avant une anesthésie programmée. ⇒ Liquides clairs → 2 heures
 ~ Avant une anesthésie : combien d’heures de jeûne ?
 ~ Jeûne préopératoire : quelle durée selon l’apport ?
+~ Eau, lait, repas : combien d’heures avant l’anesthésie ?
 
 @ r61-coma-g3-gcs1
 = Réponse motrice et cotation du Glasgow : appariez. ⇒ Appariement
 ~ Glasgow moteur : quelle note pour chaque réponse ?
 ~ Réponse motrice : combien de points ?
+~ Localise, décortique, décérèbre : quelle note motrice ?
 
 @ r61-coma-m3-neu1
 = Associer chaque signe du coma à sa signification ⇒ Appariement
 ~ Comateux : que signifie chaque signe ?
 ~ Coma : reliez le signe neurologique à son sens.
+~ Pupille large, flexion, extension : que dit ce signe du coma ?
 
 @ r61-coma-s2-gcs1
 = Associer chaque réponse motrice à son score de Glasgow. ⇒ Appariement
 ~ Score moteur de Glasgow : combien pour chaque réponse ?
 ~ Coma : cotez chaque réponse motrice.
+~ Obéir, fléchir, étendre : combien de points au M du Glasgow ?
 
 @ r61-mb-d3-sauv1
 = Situation traumatique et geste de sauvetage : appariez. ⇒ Appariement
 ~ Traumatisé : quel geste sauve dans chaque situation ?
 ~ Lésion menaçante : quel geste immédiat ?
+~ Poumon sous pression, artère qui gicle : quel geste immédiat ?
 
 @ r61-mb-o3-hem1
 = Associer chaque situation de choc hémorragique à la technique d’hémostase ⇒ Appariement
 ~ Hémorragie traumatique : comment arrêter chacune ?
 ~ Saignement : quelle technique selon le siège ?
+~ Ventre, bassin, membre : comment stopper chaque hémorragie ?
 
 @ lot-324-06
 = Associez chaque notion à sa définition. ⇒ Observance → conformité aux prescriptions
 ~ Observance, concordance, alliance : quelle nuance ?
 ~ Suivi du traitement : que signifie chaque mot ?
+~ Obéir, décider ensemble, faire confiance : quel mot du suivi thérapeutique ?
 
 @ lot-338-10
 = Associe chaque atteinte respiratoire à son traitement complémentaire. ⇒ Bronchospasme : salbutamol ; œdème laryngé : adrénaline nébulisée ; asphyxie : intubation
@@ -29507,26 +29632,31 @@ x La dilution est faible ⇄ La dilution est extrême
 = Range chaque cause réversible : « 4 H » ou « 4 T » ? ⇒ 4 H : hypoxie, hypovolémie, kaliémie, hypothermie
 ~ Arrêt cardiaque : la cause est-elle un « H » ou un « T » ?
 ~ Causes réversibles d’arrêt : trie-les en « 4 H » et « 4 T ».
+~ Potassium, froid, tamponnade, embolie : cause en H ou en T ?
 
 @ lot-323-25
 = Classez chaque caractéristique : analyse en intention de traiter ou per protocole ? ⇒ Respecte la randomisation → intention de traiter
 ~ Analyse d’essai : intention de traiter ou per protocole ?
 ~ À quelle analyse appartient chaque trait : ITT ou per protocole ?
+~ Garder ou exclure les patients qui ont dévié : ITT ou per protocole ?
 
 @ lot-323-05
 = Classez chaque observation : effet placebo ou effet nocebo ? ⇒ Nausées sous comprimé inerte → nocebo
 ~ Comprimé inerte : effet placebo ou nocebo ?
 ~ L’observation illustre-t-elle un effet placebo ou nocebo ?
+~ Mieux ou moins bien avec un comprimé vide : quel nom d’effet ?
 
 @ lot-319-03
 = Caractéristique du lymphome de Hodgkin ou des LNH ? ⇒ Hodgkin : Reed-Sternberg, extension de proche en proche ; LNH : B surtout, extranodal
 ~ Lymphome : trait du Hodgkin ou des non hodgkiniens ?
 ~ Hodgkin ou LNH : à qui appartient chaque caractéristique ?
+~ Reed-Sternberg, contiguïté, moelle envahie : Hodgkin ou LNH ?
 
 @ r61-lymph-indolent
 = LNH indolent ou agressif ? ⇒ Indolent : folliculaire, MALT ; agressif : diffus à grandes cellules B, Burkitt, manteau
 ~ Lymphomes non hodgkiniens : évolution lente ou agressive ?
 ~ Trie ces lymphomes : indolents ou agressifs.
+~ Folliculaire, MALT, Burkitt : ce lymphome progresse-t-il vite ?
 
 @ lot-313-01
 = Tumeur germinale séminomateuse ou non séminomateuse ? ⇒ Choriocarcinome : non séminomateuse
@@ -29647,16 +29777,19 @@ x La dilution est faible ⇄ La dilution est extrême
 = Dissection carotidienne : chronologie habituelle ? ⇒ Ordre
 ~ Artère carotide disséquée : dans quel ordre surviennent les signes ?
 ~ Du coup de frein à l’AVC : ordonne la dissection carotidienne.
+~ Cou douloureux, petite pupille, hémiplégie : quelle chronologie de dissection ?
 
 @ r61-smdy-o3-ddx1
 = Anémie macrocytaire arégénérative : remettre le bilan dans l’ordre ⇒ Ordre
 ~ Grosses hématies et réticulocytes bas : quel examen, puis lequel ?
 ~ Macrocytose arégénérative : ordonne les étapes du bilan.
+~ VGM à 112, réticulocytes à 20 : quelle suite d’examens ?
 
 @ r61-hmen-d3-eti1
 = HSA spontanée : bilan étiologique dans l’ordre ? ⇒ Ordre
 ~ Hémorragie méningée : quelles imageries, dans quel ordre ?
 ~ Chercher l’anévrisme : ordonne les examens.
+~ Sang méningé sans traumatisme : quelle image avant quelle autre ?
 
 @ lot-336-09
 = Classe les examens d’un coma sans cause évidente par ordre de réalisation. ⇒ Glycémie capillaire, bilan sanguin et gaz du sang, scanner cérébral, ponction lombaire
@@ -33740,6 +33873,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quelle hormone nourrit la tumeur prostatique ?
 ~ Métastases osseuses, analogue de la LHRH prescrit : quelle hormone fait-on chuter ?
 - Aldostérone / Thyroxine / Mélatonine
+~ Agoniste ou antagoniste de la LHRH : quelle hormone s’effondre ?
 
 @ r61-v71-310-02
 = Qu’est-ce que BRCA2 change au pronostic d’une tumeur prostatique ? ⇒ Plus agressif
@@ -33878,6 +34012,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Que dire à un proche qui serre sa poitrine et transpire ?
 ~ Voisin de 58 ans, étau thoracique, pâle, veut prendre sa voiture : quel conseil ?
 - Appeler son dentiste / Boire un café sucré / Se coucher sans rien dire
+~ Poids sur la poitrine depuis une demi-heure : quel premier geste ?
 
 @ r61-v71-339-23
 = Suspicion d’infarctus : pourquoi le conjoint ne doit-il pas conduire le malade ? ⇒ Risque d’arrêt cardiaque en route
@@ -34034,6 +34169,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel réflexe adopter quand sonne l’alerte aux gaz ?
 ~ Un nuage jaune approche du lotissement : quelle consigne donner ?
 - Monter sur le toit / Rejoindre l’usine / Descendre au bord de la rivière
+~ Usine chimique en feu à deux kilomètres : que doit faire la famille ?
 
 @ r61-v71-337-33
 = Victimes chimiques arrivant par leurs propres moyens : où les recevoir ? ⇒ Hors de l’hôpital, zone dédiée
@@ -34046,6 +34182,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Comment s’appelle l’organisation d’un hôpital face à un afflux de blessés ?
 ~ Carambolage de 60 véhicules, blocs à libérer : quel dispositif ?
 - Plan ORSEC / Plan particulier / Plan social
+~ Attentat dans la ville : que déclenche le directeur du CHU ?
 
 @ r61-v71-337-35
 = Victime exposée à un toxique : quel bénéfice à ôter ses habits ? ⇒ Environ 80 % du toxique retiré

@@ -455,6 +455,7 @@ x Un enfant qui va mieux peut rentrer sans avis ⇄ Un syndrome de pénétration
 = Associer chaque situation à l’examen ou au diagnostic ⇒ Appariement
 ~ Dyspnée : quel examen ou quelle maladie pour chaque situation ?
 ~ Relie chaque situation respiratoire à sa suite.
+~ Essoufflement : angioscanner impossible, BNP bas, radio claire, et ensuite ?
 
 @ r61-dysp-laryngite
 = Toux rauque aboyante nocturne, bradypnée inspiratoire, jeune enfant enrhumé : diagnostic ? ⇒ Laryngite sous-glottique
@@ -1405,11 +1406,13 @@ x La peau devient froide et sèche ⇄ La peau devient chaude et moite
 = Associer chaque toux à son orientation ⇒ Appariement
 ~ Quelle toux pour quelle maladie ?
 ~ Relie chaque bruit de toux à sa cause.
+~ Rauque, en quintes ou brutale : quelle cause pour chaque toux ?
 
 @ r61-toux-i3-rx1
 = Associer chaque image thoracique à son diagnostic ⇒ Appariement
 ~ Radio du thorax : quelle maladie ?
 ~ Relie chaque image à son diagnostic.
+~ Bronchogramme, limite concave, piégeage : quel diagnostic sur ce cliché ?
 
 @ r61-toux-l-img1
 = Toux : quand demander un scanner, vrai ou faux ? ⇒ Évaluer
@@ -1466,6 +1469,7 @@ x Une toux grasse se bloque ⇄ Une toux grasse ne se bloque pas
 = Associe chaque image radiographique au diagnostic évoqué. ⇒ Bronchogramme aérien : pneumonie ; lignes de Kerley : œdème ; opacité hilaire : cancer
 ~ Radio du thorax : que veut dire cette image ?
 ~ Relie chaque aspect radiologique à la maladie évoquée.
+~ Opacité lobaire, lignes de Kerley, masse : quelle maladie du poumon ?
 
 @ r61-toux-t3-ana1
 = Toux aiguë de l’adulte : causes possibles hors infection virale ? ⇒ Inhalation de toxiques ; Pneumonie ; Insuffisance cardiaque gauche
@@ -3259,6 +3263,7 @@ x L’ECBC est demandé d’emblée en ville ⇄ L’ECBC n’est pas systémati
 ~ BPCO et bronchite chronique : que sais-tu ?
 ~ Obstruction bronchique permanente : tri du vrai et du faux.
 + Le rapport VEMS/CVF est inférieur à 0,70 ⇄ Le rapport VEMS/CVF est supérieur à 0,80
+~ Tousser et cracher trois mois par an : quelles affirmations sont justes ?
 
 @ r61-bpco-c-urg1
 = Exacerbation de BPCO : vrai ou faux ? ⇒ Vrai/Faux
@@ -4286,6 +4291,7 @@ x Quatre heures par jour suffisent ⇄ Il faut au moins 15 heures par jour
 = Associe chaque examen d’imagerie à son intérêt dans la sarcoïdose. ⇒ Radiographie : stades ; scanner thoracique : micronodules périlymphatiques ; IRM cardiaque : atteinte cardiaque ; TEP : activité
 ~ Sarcoïdose : à quoi sert chaque imagerie ?
 ~ Relie chaque image à son apport dans la sarcoïdose.
+~ Cliché, scanner, TEP : que cherche chacun chez un patient sarcoïdosique ?
 
 @ edn-211-tuberculose
 = Causes de granulomatose à éliminer avant de retenir une sarcoïdose ? ⇒ Tuberculose ; Bérylliose ; Immunothérapie anti-PD-1
@@ -4716,6 +4722,7 @@ x Les normes de l’adulte s’appliquent dès la naissance ⇄ Les normes chang
 = Associe chaque paramètre de l’hémogramme adulte à sa valeur normale. ⇒ Hb ≥ 13 g/dL (H) ou 12 (F) ; VGM 80-100 fL ; PNN 1,5-7 G/L ; plaquettes 150-400 G/L
 ~ NFS normale : quel chiffre pour quel paramètre ?
 ~ Relie chaque paramètre sanguin à sa norme.
+~ Hémoglobine, VGM, plaquettes : quelles valeurs chez l’adulte sain ?
 
 @ r61-nfs-q-urg1
 = Fièvre et angine sous carbimazole : examen urgent ? ⇒ Hémogramme
@@ -6784,6 +6791,7 @@ x Les taches démangent beaucoup ⇄ Les taches ne démangent pas
 = Cause de purpura vasculaire ou thrombopénique ? ⇒ Vasculaire : IgA, cryoglobulinémie, Bateman ; thrombopénique : PTI, leucémie, CIVD
 ~ Purpura : la cause touche-t-elle le vaisseau ou les plaquettes ?
 ~ Trie les causes de purpura.
+~ Trop peu de plaquettes ou paroi abîmée : quelle origine au purpura ?
 
 @ r61-purp-a3-pti1
 = PTI de l’enfant : mesures générales ? ⇒ Pas d’injection intramusculaire ; Pas d’aspirine ni d’AINS ; Éviter les sports de contact
@@ -6836,6 +6844,7 @@ x Les taches démangent beaucoup ⇄ Les taches ne démangent pas
 = Associe chaque terme à la lésion purpurique correspondante. ⇒ Pétéchie, ecchymose, vibice
 ~ Purpura : quel mot pour quelle tache ?
 ~ Relie chaque lésion à son nom.
+~ Pétéchie, ecchymose, vibice : à quoi ressemble chacune ?
 
 @ r61-purp-fulminans
 = Critères du purpura fulminans en ville ? ⇒ Fièvre ; Élément ecchymotique ou nécrotique ; Purpura ne s’effaçant pas
@@ -7422,6 +7431,7 @@ x On attend la NFS pour injecter ⇄ On injecte avant tout résultat
 = Associe chaque signe d’examen à l’orientation étiologique ⇒ Appariement examen et cause
 ~ Patient qui saigne : que suggère chaque signe ?
 ~ Relie chaque constatation à la cause du saignement.
+~ Genou plein de sang, grosse rate, angiomes : quelle maladie fait saigner ?
 
 @ r61-hem-fibri
 = Fibrinogène au-dessous duquel le risque hémorragique est majeur ? ⇒ 1 g/L
@@ -7536,6 +7546,7 @@ x On attend la NFS pour injecter ⇄ On injecte avant tout résultat
 = Associe chaque paramètre à son seuil de risque d’hémorragie spontanée ⇒ Appariement seuils de risque hémorragique
 ~ Sous quelle valeur saigne-t-on sans choc ?
 ~ Relie chaque paramètre d’hémostase à son seuil dangereux.
+~ Plaquettes, fibrinogène, TP : quel chiffre fait saigner spontanément ?
 
 @ r61-hem-tca
 = Associe chaque profil TP-TCA à sa cause typique ⇒ Appariement TP-TCA
@@ -8469,6 +8480,7 @@ x Le TP est allongé ⇄ Le TP est normal
 ~ Trop de fer : que sais-tu ?
 ~ Fer en excès dans les tissus : tri du vrai et du faux.
 + Le foie est un organe cible ⇄ La rate est le seul organe touché
+~ Ferritine à 900 : le corps contient-il trop de fer ? Vrai ou faux ?
 
 @ r61-fer-b-def1
 = Carence martiale : ordre d’apparition ? ⇒ Ferritine basse
@@ -8520,6 +8532,7 @@ x Le TP est allongé ⇄ Le TP est normal
 = Associe chaque paramètre à son résultat dans une carence martiale. ⇒ Ferritine basse, saturation basse, microcytose, réticulocytes bas
 ~ Carence en fer : quel résultat pour quel dosage ?
 ~ Ferritine, saturation, VGM : relie au résultat attendu.
+~ Femme pâle qui manque de fer : ferritine, transferrine, VGM, que trouve-t-on ?
 
 @ r61-fer-bio-surcharge
 = Hyperferritinémie avec ou sans surcharge en fer ? ⇒ Surcharge : saturation > 45 % ; sans surcharge : inflammation, alcool, syndrome métabolique
@@ -8592,6 +8605,7 @@ x Le TP est allongé ⇄ Le TP est normal
 = Associe chaque terrain à la cause la plus probable de carence. ⇒ Femme réglée : ménorragies ; homme ou femme ménopausée : saignement digestif
 ~ Manque de fer : quelle cause pour quel patient ?
 ~ Relie chaque patient à la cause de sa carence en fer.
+~ Règles abondantes, sexagénaire, bébé au lait de vache : pourquoi manquent-ils de fer ?
 
 @ r61-fer-causes-surcharge
 = Causes de surcharge en fer ? ⇒ Homozygotie C282Y du gène HFE ; Transfusions répétées ; Thalassémie majeure
@@ -8602,6 +8616,7 @@ x Le TP est allongé ⇄ Le TP est normal
 = Associe chaque anémie microcytaire à son profil biologique. ⇒ Carence : ferritine basse ; inflammatoire : ferritine haute, CRP ; thalassémie : ferritine normale, HbA2
 ~ Petits globules rouges : quel profil pour quelle anémie ?
 ~ Relie les dosages du fer à la cause de l’anémie.
+~ VGM à 72 : carence, inflammation ou thalassémie ?
 
 @ r61-fer-e3-hfe1
 = Hémochromatose évoluée : atteintes viscérales ? ⇒ Cirrhose ; Cardiomyopathie ; Diabète
@@ -8649,6 +8664,7 @@ x Le TP est allongé ⇄ Le TP est normal
 = Associer chaque terrain à sa cause principale de carence martiale ⇒ Appariement
 ~ D’où vient la perte de fer selon le terrain ?
 ~ Relie chaque terrain à sa cause de carence martiale.
+~ Femme réglée, homme adulte, nourrisson : par où le fer se perd-il ?
 
 @ r61-fer-j-sur1
 = Ferritine 600 µg/L, saturation 25 %, syndrome métabolique : diagnostic probable ? ⇒ Hépatosidérose dysmétabolique
@@ -9049,6 +9065,7 @@ x Les ongles deviennent plus durs ⇄ Les ongles deviennent cassants
 = Associe chaque adénite cervicale à sa cause typique. ⇒ Aiguë : pyogène ; subaiguë : griffes du chat ; chronique : mycobactérie
 ~ Ganglion du cou inflammatoire : quelle cause ?
 ~ Relie chaque adénite cervicale au germe en cause.
+~ Carie, chat, tuberculose : quelle adénite du cou ?
 
 @ r61-adp-contexte
 = Associe chaque tableau à l’étiologie la plus probable. ⇒ Angine et polyadénopathie : MNI ; prurit, sueurs : Hodgkin ; hyperlymphocytose : LLC
@@ -9107,11 +9124,13 @@ x Les ongles deviennent plus durs ⇄ Les ongles deviennent cassants
 = Associer chaque adénopathie de l’enfant à sa cause ⇒ Appariement
 ~ Ganglion d’un enfant : quel aspect pour quelle cause ?
 ~ Relie chaque cause à la présentation du ganglion.
+~ Fièvre, griffure, évolution lente : quel ganglion chez l’enfant ?
 
 @ r61-adp-i3-dd1
 = Associer chaque tuméfaction à sa région ⇒ Appariement
 ~ Boule du cou : où siège chacune ?
 ~ Relie chaque masse cervicale à sa position.
+~ Kystes, hernie, glande accessoire : à quel endroit les palper ?
 
 @ r61-adp-imagerie
 = Associe chaque examen d’imagerie à son indication. ⇒ Échographie : nature ganglionnaire ; scanner TAP : profondes ; TEP : lymphome
@@ -9483,6 +9502,7 @@ x Tout ganglion palpable se biopsie ⇄ La plupart des ganglions de l’enfant s
 ~ Où siègent les plaques d’athérome ? Vrai ou faux ?
 ~ Athérome et artères touchées : que sais-tu ?
 + Les bifurcations sont exposées ⇄ Les veines sont exposées
+~ Aorte, carotide, bras : où l’athérome se dépose-t-il ? Vrai ou faux ?
 
 @ r61-athr-i3-etp1
 = Patient coronarien en atelier d’ETP : compétences à acquérir ? ⇒ Reconnaître une douleur thoracique d’alerte ; Appeler le 15 ; Marche régulière
@@ -9642,6 +9662,7 @@ x Deux facteurs modérés ne comptent pas ⇄ Deux facteurs modérés pèsent lo
 = Associe chaque apparenté à l’âge limite d’un accident précoce. ⇒ Homme du 1er degré : 55 ans ; femme : 65 ans
 ~ Infarctus dans la famille : avant quel âge est-il précoce ?
 ~ Relie chaque parent à l’âge qui rend l’accident précoce.
+~ Père, mère, frère, sœur : avant quel âge l’infarctus compte-t-il ?
 
 @ r61-fdr-imc
 = Associe chaque seuil à sa signification. ⇒ IMC 25 : surpoids ; 30 : obésité ; tour de taille
@@ -9678,16 +9699,19 @@ x Deux facteurs modérés ne comptent pas ⇄ Deux facteurs modérés pèsent lo
 = Associer chaque situation au niveau de prévention cardiovasculaire ⇒ Appariement
 ~ Relie chaque patient à son niveau de prévention cardiovasculaire.
 ~ Primaire, secondaire : dans quel cas est ce patient ?
+~ Fumeur sain, plaque silencieuse, infarctus ancien : quel niveau de prévention ?
 
 @ r61-fdr-majeurs
 = Range chaque facteur de risque : modifiable ou non modifiable ? ⇒ Modifiables : tabac, HTA, diabète, dyslipidémie ; non : âge, sexe, hérédité
 ~ Risque cardiovasculaire : sur quoi peut-on agir ?
 ~ Trie les facteurs de risque selon qu’on peut les corriger.
+~ Âge, tabac, cholestérol : peut-on corriger ce facteur ?
 
 @ r61-fdr-medic
 = Associe chaque situation au traitement médicamenteux de prévention. ⇒ Statine, antihypertenseur, iSGLT2 ou aGLP1, antiagrégant
 ~ Prévention cardiovasculaire : quel médicament pour qui ?
 ~ Relie chaque situation à son médicament.
+~ LDL haut, diabète, infarctus ancien : quel comprimé en prévention ?
 
 @ r61-fdr-mhd
 = Mesures hygiéno-diététiques de prévention cardiovasculaire ? ⇒ Arrêt du tabac ; Alimentation méditerranéenne ; Activité physique régulière
@@ -9768,6 +9792,7 @@ x Deux facteurs modérés ne comptent pas ⇄ Deux facteurs modérés pèsent lo
 = Associe chaque situation à l’outil d’évaluation du risque. ⇒ SCORE2, SCORE2-OP, très haut risque d’emblée
 ~ Risque cardiovasculaire : quel score pour quel patient ?
 ~ Relie chaque patient à l’outil adapté.
+~ 55 ans, 75 ans, diabétique : quel calculateur de risque utiliser ?
 
 @ r61-fdr-sdm
 = Critères du syndrome métabolique (NCEP-ATP III) ? ⇒ Tour de taille élevé ; Triglycérides ≥ 1,5 g/L ; PA ≥ 130/85 mmHg
@@ -10216,6 +10241,7 @@ x Le poids est la donnée principale ⇄ Âge, sexe, tabac, pression et cholest�
 = Évaluation du risque et cibles de LDL : ancienne règle ou règle actuelle ? ⇒ Ancienne : SCORE mortalité et cible 0,70 ; actuelle : SCORE2 et cible 0,55
 ~ LDL et risque cardiovasculaire : règle ancienne ou actuelle ?
 ~ Dyslipidémie : trie les règles HAS 2017 et ESC.
+~ SCORE ou SCORE2, 0,70 ou 0,55 g/L : est-ce encore à jour ?
 
 @ r61-dysl-b-rcv1
 = SCORE2 : âge d’application ? ⇒ 40 à 69 ans
@@ -10451,6 +10477,7 @@ x Le poids est la donnée principale ⇄ Âge, sexe, tabac, pression et cholest�
 = Associe chaque signe clinique à sa signification. ⇒ Xanthomes tendineux : hypercholestérolémie familiale ; xanthomes éruptifs : hypertriglycéridémie sévère
 ~ Dépôts graisseux de la peau : que signifie chacun ?
 ~ Relie chaque xanthome ou dépôt à sa cause.
+~ Tendon d’Achille épais, plis jaunes, paupières : quelle dyslipidémie ?
 
 @ r61-v70-223-01
 = SCORE2 : quelle issue prédit-il à 10 ans ? ⇒ Événements fatals et non fatals
@@ -10574,6 +10601,7 @@ x Une chute est sans rapport avec le traitement ⇄ Une chute fait revoir le tra
 = Signe d’orientation et HTA secondaire : appariez. ⇒ Appariement
 ~ HTA d’une autre cause : quel signe pour quelle maladie ?
 ~ Relie l’indice clinique à la cause de l’HTA.
+~ Visage rond, pouls fémoraux absents, ronflements : quelle HTA secondaire ?
 
 @ r61-hta-bio
 = Examens de première intention chez un hypertendu ? ⇒ Kaliémie ; Créatininémie et DFG ; ECG
@@ -10585,6 +10613,7 @@ x Une chute est sans rapport avec le traitement ⇄ Une chute fait revoir le tra
 = Antihypertenseur et contre-indication : appariez. ⇒ Appariement
 ~ Antihypertenseurs : quand interdire chacun ?
 ~ Relie chaque antihypertenseur à sa contre-indication.
+~ Asthme, angio-œdème, BAV : quel antihypertenseur éviter ?
 
 @ r61-hta-c3-cog1
 = HTA chronique : complications ? ⇒ Troubles cognitifs ; Insuffisance cardiaque ; Fibrillation atriale
@@ -11362,6 +11391,7 @@ x Un scanner des surrénales est fait d’emblée ⇄ Le scanner des surrénales
 = Associe chaque situation à l’examen adapté. ⇒ Dépistage et suivi : échographie ; bilan préopératoire : angioscanner
 ~ Aorte dilatée : quel examen pour quelle situation ?
 ~ Relie chaque question sur un anévrisme de l’aorte à l’imagerie.
+~ Dépister, mesurer, opérer un anévrisme : quelle imagerie de l’aorte ?
 
 @ edn-225-deficit
 = Signes d’une ischémie aiguë de membre ? ⇒ Douleur brutale ; Pâleur ; Froideur ; Abolition des pouls ; Paresthésies
@@ -11518,6 +11548,7 @@ x Le membre est surélevé et réchauffé activement ⇄ Le membre reste horizon
 = Associe chaque tableau au stade de l’ischémie aiguë. ⇒ Incomplète : pas de déficit ; complète : déficit sensitivomoteur ; dépassée : rigidité, marbrures fixées
 ~ Jambe froide et blanche : complète ou incomplète ?
 ~ Relie chaque tableau à la gravité de l’ischémie aiguë.
+~ Jambe pâle, insensible ou paralysée : quel degré d’ischémie aiguë ?
 
 @ r61-artm-k3-aaa1
 = Rupture d’un anévrisme de l’aorte abdominale : vrai ou faux ? ⇒ Vrai/Faux
@@ -12400,6 +12431,7 @@ x Elle se garde à vie ⇄ Elle s’adapte aux symptômes
 = Associe chaque terme de MTEV à sa définition. ⇒ Proximale : poplitée et au-dessus ; distale : jambière ; EP à haut risque : choc
 ~ Relie chaque mot de la thrombose à son sens.
 ~ Proximale, distale, provoquée : que veut dire chaque terme ?
+~ Veine poplitée, fibulaire, embolie avec choc : quel mot pour chacune ?
 
 @ r61-mtev2-e-pres1
 = Compression veineuse après TVP : classe de pression habituelle ? ⇒ 20 à 36 mmHg
@@ -12423,6 +12455,7 @@ x Elle se garde à vie ⇄ Elle s’adapte aux symptômes
 = Associe chaque thrombose veineuse superficielle à son traitement. ⇒ Fondaparinux 45 jours ; jonction proche : dose curative
 ~ Veine superficielle bouchée : quel traitement ?
 ~ Relie chaque thrombose superficielle à sa prise en charge.
+~ Cordon rouge de 3 ou 8 cm, loin ou près de la jonction : que faire ?
 
 @ r61-v70-226-01
 = Phlébite du confluent sous-clavier après effort chez un sportif : syndrome ? ⇒ Paget-Schrœtter
@@ -12659,6 +12692,7 @@ x Elle se garde à vie ⇄ Elle s’adapte aux symptômes
 = Classe clinique CEAP et signe : appariez. ⇒ Appariement
 ~ CEAP : quel signe pour quelle classe ?
 ~ Relie chaque stade veineux à son signe.
+~ Varice, dermite ocre, ulcère : quel chiffre de la CEAP ?
 
 @ r61-ivc-d3-ulc1
 = Ulcère de jambe d’origine veineuse : caractères ? ⇒ Siège malléolaire interne ; Peu douloureux ; Dermite ocre périlésionnelle
@@ -12691,6 +12725,7 @@ x Palper les pouls est inutile ⇄ Les pouls sont palpés aussi
 ~ Varices : comment les explorer ?
 ~ Bilan d’une insuffisance veineuse : tri du vrai et du faux.
 + L’écho-doppler se fait debout ⇄ L’écho-doppler se fait à jeun
+~ Écho-Doppler, reflux, IPS : le bilan des varices, vrai ou faux ?
 
 @ r61-ivc-i3-fdr1
 = Varices et œdèmes vespéraux : terrains et métiers favorisants ? ⇒ Grande taille ; Exposition à la chaleur ; Syndrome post-thrombotique
@@ -12819,6 +12854,7 @@ x Palper les pouls est inutile ⇄ Les pouls sont palpés aussi
 = Associe chaque valeur d’IPS à la compression possible. ⇒ IPS > 0,9 : compression forte ; 0,6-0,9 : compression adaptée réduite ; < 0,6 : contre-indiquée
 ~ Relie chaque IPS à la compression permise.
 ~ Quelle force de bas selon l’IPS ?
+~ IPS à 1,0, 0,75 ou 0,5 : peut-on serrer la jambe ?
 
 @ edn-228-12-qc
 = Associe chaque résultat de pressions distales à son interprétation. ⇒ IPS < 0,9 : AOMI ; > 1,3 : artères incompressibles, mesurer la pression d’orteil ; TcPO2 < 30 : ischémie
@@ -12966,6 +13002,7 @@ x Palper les pouls est inutile ⇄ Les pouls sont palpés aussi
 = Associer chaque aspect d’ulcère de jambe à sa cause ⇒ Appariement
 ~ Ulcère de jambe : quel aspect pour quelle cause ?
 ~ Relie chaque ulcère à son origine.
+~ Bords en pente douce, creusants ou calleux : quel ulcère de jambe ?
 
 @ r61-ulj-p-ima2
 = Ulcère artériel : quand demander un angioscanner ? ⇒ En vue d’une revascularisation
@@ -13199,6 +13236,7 @@ x Palper les pouls est inutile ⇄ Les pouls sont palpés aussi
 = Associe chaque urgence à l’examen qui la confirme le plus souvent. ⇒ SCA : ECG et troponine ; EP : angioscanner ; dissection : angioscanner aortique ; péricardite : ECG, ETT
 ~ Douleur du thorax : quel examen prouve quoi ?
 ~ Relie l’urgence à son test clé.
+~ Coronaire, embolie, dissection : par quel examen trancher ?
 
 @ r61-dthx-b-rx1
 = Embolie pulmonaire : anomalies radiographiques possibles ? ⇒ Atélectasie en bande ; Ascension de coupole ; Épanchement pleural
@@ -13363,6 +13401,7 @@ x Palper les pouls est inutile ⇄ Les pouls sont palpés aussi
 = Associe chaque signe à la décision thérapeutique immédiate. ⇒ Sus-décalage ST, choc et EP, tamponnade, pneumothorax compressif
 ~ Douleur du thorax : quel signe pour quel geste ?
 ~ Relie le résultat à la décision urgente.
+~ ST élevé, tension effondrée, aorte déchirée : quel geste immédiat ?
 
 @ r61-dthx-h-cau1
 = Douleur thoracique en hémiceinture à type de brûlure, éruption 2 jours après : diagnostic ? ⇒ Zona thoracique
@@ -13415,6 +13454,7 @@ x Palper les pouls est inutile ⇄ Les pouls sont palpés aussi
 = Associer chaque urgence cardiovasculaire à son trait ⇒ Appariement
 ~ Douleur thoracique : quel trait pour quelle urgence ?
 ~ Relie chaque urgence du thorax à son trait.
+~ Dissection, péricardite, embolie : quel trait distingue chaque douleur thoracique ?
 
 @ r61-dthx-n-def1
 = Douleur thoracique aiguë : délai de l’ECG ? ⇒ 10 minutes
@@ -13468,6 +13508,7 @@ x Palper les pouls est inutile ⇄ Les pouls sont palpés aussi
 = Associe chaque radiographie thoracique à l’urgence évoquée. ⇒ Médiastin élargi, cœur en carafe, radiographie souvent normale dans l’EP
 ~ Relie chaque radio du thorax à l’urgence qu’elle évoque.
 ~ Médiastin, cœur, plèvre : que suggère le cliché ?
+~ Médiastin large, hyperclarté, gros cœur : quelle urgence thoracique ?
 
 @ r61-dthx-s-bio1
 = Suspicion d’EP à probabilité clinique forte : place des D-dimères ? ⇒ Inutiles : angioscanner d’emblée
@@ -14796,6 +14837,7 @@ x Elle fait en général mal dans la poitrine ⇄ Elle peut être totalement sil
 = Associe chaque forme de fibrillation atriale à sa durée. ⇒ Paroxystique moins de 7 jours, persistante plus de 7 jours, permanente acceptée
 ~ Moins ou plus de 7 jours : quel type de FA ?
 ~ Relie chaque nom de FA à sa durée.
+~ FA de deux jours, de deux semaines ou acceptée : quel adjectif ?
 
 @ r61-fa2-fdr
 = Prise en charge des facteurs de risque de FA : vrai ou faux ? ⇒ Perte de poids, réduction de l’alcool, activité physique, SAOS, HTA
@@ -15214,6 +15256,7 @@ x Une FA silencieuse n’expose pas à l’AVC ⇄ Une FA silencieuse expose à 
 = Associe chaque terrain à l’étiologie la plus probable. ⇒ RA du sujet âgé : dégénératif ; RA de 50 ans : bicuspidie ; IM : prolapsus ; IA aiguë : endocardite, dissection
 ~ Quelle cause de valvulopathie selon l’âge et l’origine ?
 ~ Relie chaque patient à la cause de sa valvulopathie.
+~ 82 ans, 50 ans ou fébrile : quelle origine à la valvulopathie ?
 
 @ lot-233-05
 = Examens complémentaires non échographiques : vrai ou faux ? ⇒ ECG : HVG, FA ; épreuve d’effort utile si RA serré asymptomatique, contre-indiquée si symptomatique
@@ -15531,6 +15574,7 @@ x Le repos strict au lit est la règle ⇄ Une activité physique adaptée reste
 = Associer chaque valvulopathie à sa définition ⇒ Appariement
 ~ Fuite ou rétrécissement : comment définir chaque valve malade ?
 ~ Relie chaque valvulopathie au trajet du sang.
+~ Sang qui reflue ou qui bute : quel nom pour cette valvulopathie ?
 
 @ r61-valv-m-cpl1
 = Associer valvulopathie et complication typique ⇒ Associer
@@ -15575,6 +15619,7 @@ x Le repos strict au lit est la règle ⇄ Une activité physique adaptée reste
 = Associe chaque paramètre échographique à son seuil de RA serré. ⇒ Surface < 1 cm², gradient moyen > 40 mmHg, vitesse max > 4 m/s
 ~ RA serré : quel chiffre pour quelle mesure ?
 ~ Surface, gradient, vitesse : relie au seuil du RA serré.
+~ 1 cm², 40 mmHg, 4 m/s : quelle mesure d’un rétrécissement aortique ?
 
 @ r61-valv-ra-symptomes
 = Symptômes d’un rétrécissement aortique serré ? ⇒ Dyspnée d’effort ; Angor d’effort ; Syncope d’effort ; Abolition de B2
@@ -17265,6 +17310,7 @@ x Des sifflements prouvent un asthme ⇄ Des sifflements ne prouvent pas un asth
 = Range chaque situation : haut risque ou bénigne ? ⇒ Haut risque : BAV complet à QRS larges, Mobitz II, bloc alternant ; bénigne : BAV1 isolé, Mobitz I nocturne du sportif
 ~ Bradycardie : dangereuse ou bénigne ?
 ~ Classe chaque situation de pouls lent.
+~ Sportif à 45/min ou BAV complet : faut-il s’inquiéter ?
 
 @ r61-bav-v-bradytachy
 = Sujet âgé : bradycardie sinusale alternant avec des accès de FA rapide ? ⇒ Maladie de l’oreillette
@@ -17544,6 +17590,7 @@ x Un BAV complet est normal chez lui ⇄ Un BAV complet n’est jamais physiolog
 = Associe chaque ECG à l’urgence rythmique. ⇒ QRS larges réguliers : TV ; FA pré-excitée ; BAV complet ; QT long
 ~ Palpitations : quel ECG pour quel danger ?
 ~ Relie le tracé à l’urgence rythmique.
+~ QRS larges, irréguliers ou torsades : quel trouble du rythme craindre ?
 
 @ r61-palp-esv
 = Associe chaque extrasystole à son aspect ECG. ⇒ ESA : P prématurée, QRS fin ; ESV : QRS large prématuré, repos compensateur
@@ -17932,6 +17979,7 @@ x Un vasodilatateur est indispensable ⇄ Aucun traitement n’est nécessaire
 = Phénomène de Raynaud : phases ? ⇒ Phase syncopale
 ~ Crise de Raynaud : du blanc au retour à la normale.
 ~ Quelles étapes traverse un doigt en crise de Raynaud ?
+~ Doigts qui changent trois fois de couleur : comment nommer chaque temps ?
 
 @ r61-acro-c-ray2
 = Raynaud primitif : pouce et réchauffement, vrai ou faux ? ⇒ Vrai/Faux
@@ -18093,6 +18141,7 @@ x Il laisse des ulcères de pulpe ⇄ Les ulcères de pulpe orientent vers une m
 = Range chaque élément : en faveur d’un Raynaud primitif ou secondaire ? ⇒ Primitif : jeune femme, pouce épargné, examen normal
 ~ Doigts blancs au froid : simple ou lié à une maladie ?
 ~ Raynaud : classe chaque indice, bénin ou suspect.
+~ Pouces touchés, âge, ulcère : quel Raynaud faut-il explorer ?
 
 @ r61-acro-primsec2
 = Vrai ou faux sur l’orientation d’un phénomène de Raynaud ⇒ Atteinte du pouce : secondaire
@@ -18106,6 +18155,7 @@ x Le Raynaud primaire commence après 60 ans ⇄ Le Raynaud primaire commence ch
 = Phénomène de Raynaud : remettre les phases de la crise dans l’ordre ⇒ Ordre
 ~ Raynaud : quelle couleur d’abord, laquelle ensuite ?
 ~ Doigts au froid : remets les couleurs dans l’ordre.
+~ Blanc, bleu, rouge : quelle succession, et quel mécanisme à chaque temps ?
 
 @ r61-acro-r3-pri1
 = Phénomène de Raynaud primitif : caractéristiques habituelles ? ⇒ Femme jeune ; Bilatéral et symétrique ; Capillaroscopie normale
@@ -18117,6 +18167,7 @@ x Le Raynaud primaire commence après 60 ans ⇄ Le Raynaud primaire commence ch
 = Ordonne les phases du phénomène de Raynaud ⇒ Syncopale, asphyxique, hyperhémique
 ~ Raynaud : quelles couleurs, dans quel ordre ?
 ~ Remets en ordre les phases d’un doigt blanc.
+~ Main sortie du congélateur : quelle suite de couleurs chez un Raynaud ?
 
 @ r61-acro-s2-all1
 = Manœuvre d’Allen : ordonner les étapes. ⇒ Ordre
@@ -18309,6 +18360,7 @@ x Le pouce est touché en premier ⇄ Le pouce est souvent épargné
 = Associer chaque signe cutané à la forme de sclérodermie. ⇒ Appariement
 ~ Sclérodermie : quelle forme pour quelle atteinte de peau ?
 ~ Relie chaque signe cutané à sa forme de sclérodermie.
+~ Doigts seuls ou tronc atteint : quelle forme de sclérodermie ?
 
 @ r61-v70-239-01
 = Orteil bleu et douloureux, pouls présents, après cathétérisme artériel : cause ? ⇒ Emboles de cholestérol
@@ -18618,6 +18670,7 @@ x Le pouce est touché en premier ⇄ Le pouce est souvent épargné
 = Associe chaque coma du diabétique à son signe distinctif. ⇒ Hypoglycémique : sueurs, agitation ; acidocétose : Kussmaul ; hyperosmolaire : déshydratation
 ~ Diabétique dans le coma : quel indice, quelle cause ?
 ~ Relie chaque coma à son signe.
+~ Sueurs, polypnée, déshydratation : quel coma chez ce diabétique ?
 
 @ r61-hypog-d-sig1
 = Hypoglycémies non ressenties : mécanisme ? ⇒ Abaissement du seuil de contre-régulation
@@ -18723,11 +18776,13 @@ x Le pouce est touché en premier ⇄ Le pouce est souvent épargné
 = Hormone hypoglycémiante ou hyperglycémiante ? ⇒ Seule l’insuline est hypoglycémiante
 ~ Quelle hormone baisse ou monte le sucre ?
 ~ Glycémie : trie les hormones selon leur effet.
+~ Insuline, glucagon, cortisol : qui fait descendre la glycémie ?
 
 @ r61-hypog-seuils
 = Associe chaque situation à son seuil d’hypoglycémie. ⇒ Non-diabétique : < 0,50 g/L ; diabétique : < 0,70 g/L, sévère < 0,54 g/L
 ~ Hypoglycémie : quel seuil pour quel patient ?
 ~ Relie chaque patient à son seuil.
+~ 0,50, 0,54 ou 0,70 g/L : à qui s’applique ce seuil ?
 
 @ r61-hypog-su
 = Facteurs favorisant une hypoglycémie sous sulfamide ? ⇒ Insuffisance rénale ; Repas sauté ; Miconazole associé ; Consommation d’alcool
@@ -19082,6 +19137,7 @@ x Un malaise en fin de matinée suffit au diagnostic ⇄ Il faut une glycémie v
 = Associe chaque situation au volume thyroïdien définissant un goitre. ⇒ Femme > 18 mL, homme > 20 mL à l’échographie
 ~ À partir de quel volume la thyroïde est-elle un goitre ?
 ~ Relie chaque patient à son seuil de goitre.
+~ 18, 20 mL ou moins : quel volume thyroïdien fait parler de goitre ?
 
 @ edn-241-enjeux
 = Deux questions à résoudre devant un nodule thyroïdien ? ⇒ Risque de malignité ; Caractère hyperfonctionnel
@@ -19093,6 +19149,7 @@ x Un malaise en fin de matinée suffit au diagnostic ⇄ Il faut une glycémie v
 = Associe chaque type de goitre à sa cause. ⇒ Goitre simple ou multinodulaire, Basedow, Hashimoto
 ~ Goitre : quelle allure, quelle cause ?
 ~ Relie chaque goitre à sa maladie.
+~ Goitre vasculaire, ferme ou nodulaire : quelle maladie de la thyroïde ?
 
 @ edn-241-imagerie
 = Associe chaque situation à l’imagerie indiquée. ⇒ Nodule ou goitre : échographie ; TSH basse : scintigraphie ; goitre plongeant : scanner
@@ -19116,6 +19173,7 @@ x Un malaise en fin de matinée suffit au diagnostic ⇄ Il faut une glycémie v
 = Associe chaque situation à la prise en charge habituelle. ⇒ Bénin asymptomatique : surveillance ; nodule toxique : iode 131 ou chirurgie ; goitre compressif : thyroïdectomie
 ~ Nodule de la thyroïde : que faire dans chaque cas ?
 ~ Relie le type de nodule à la conduite.
+~ Nodule bénin, toxique ou suspect : surveiller, traiter ou opérer ?
 
 @ edn-241-tsh
 = Examens de première intention devant un goitre ? ⇒ TSH ; Échographie cervicale ; Anticorps anti-TPO si TSH élevée ; Anti-récepteur de la TSH si TSH basse
@@ -19352,6 +19410,7 @@ x Il est le plus souvent cancéreux ⇄ Il est le plus souvent bénin
 = Associe chaque score EU-TIRADS à son risque de malignité. ⇒ 2 bénin, 3 faible, 4 intermédiaire, 5 élevé
 ~ EU-TIRADS : quel chiffre, quel risque ?
 ~ Relie chaque score à son risque.
+~ De 2 à 5, l’échographie classe un nodule thyroïdien : quel danger ?
 
 @ r61-nod-v-clinique
 = Nodule thyroïdien suspect de malignité : vrai ou faux ? ⇒ Irradiation, croissance rapide, dysphonie
@@ -19699,11 +19758,13 @@ x Tout nodule est ponctionné ⇄ La ponction dépend de la taille et de l’éc
 = Associe chaque terme à sa définition. ⇒ Thyrotoxicose : excès d’hormones et ses effets ; hyperthyroïdie : hyperfonctionnement de la glande
 ~ Hyperthyroïdie, thyrotoxicose et autres : que signifie chaque mot ?
 ~ Relie chaque terme thyroïdien à sa définition.
+~ Thyroïde : hormones en excès, glande emballée, surdosage, quel mot ?
 
 @ edn-242-hormones
 = Associe chaque profil biologique au diagnostic. ⇒ TSH effondrée, T4L élevée : hyperthyroïdie ; TSH basse, T4L normale : fruste ; TSH normale, T4L élevée : origine hypophysaire
 ~ TSH et T4 : quel duo pour quel diagnostic ?
 ~ Relie le bilan thyroïdien à son interprétation.
+~ TSH basse, T4L et T3L variables : quel diagnostic pour chaque profil ?
 
 @ edn-242-scintigraphie
 = Indications de la scintigraphie thyroïdienne devant une hyperthyroïdie ? ⇒ Nodule thyroïdien palpable ; Goitre multinodulaire ; Suspicion de thyroïdite ; TRAK négatifs
@@ -19844,6 +19905,7 @@ x Le cœur ralentit ⇄ Le cœur accélère
 = Cause d’hyperthyroïdie et caractéristique : appariez. ⇒ Appariement
 ~ Thyroïde qui s’emballe : pourquoi ?
 ~ Relie chaque cause d’hyperthyroïdie à son indice.
+~ Basedow, nodule chaud, thyroïdite, iode : quel indice pour chacun ?
 
 @ r61-thyx-r-iod1
 = Associer type d’hyperthyroïdie à l’amiodarone et caractéristique ⇒ Associer
@@ -20077,6 +20139,7 @@ x Un traitement en ville suffit ⇄ La réanimation est nécessaire
 = Associe chaque tableau à la cause d’hypothyroïdie. ⇒ Goitre ferme, anti-TPO : Hashimoto ; douleur cervicale fébrile : De Quervain ; après accouchement : post-partum
 ~ Hypothyroïdie : quelle cause pour quel tableau ?
 ~ Relie chaque hypothyroïdie à sa cause.
+~ Anti-TPO, cou douloureux, accouchement, irradiation : pourquoi la thyroïde ralentit-elle ?
 
 @ edn-243-coronarien
 = Précautions de traitement chez un coronarien hypothyroïdien ? ⇒ Dose initiale de 12,5 à 25 µg par jour ; Augmentation très progressive ; Surveillance ECG ; Surveillance de l’angor
@@ -21230,6 +21293,7 @@ x La natrémie baisse en général ⇄ La natrémie est normale haute ou élevé
 = Situation glycémique en grossesse et diagnostic : appariez. ⇒ Appariement
 ~ Glycémie d’une femme enceinte : quel diagnostic pour quel chiffre ?
 ~ Relie chaque glycémie de grossesse à son diagnostic.
+~ 1,26, 0,95 ou 1,53 g/L chez une femme enceinte : quel diabète ?
 
 @ r61-dt-d3-shh1
 = Syndrome hyperosmolaire : facteurs favorisants ? ⇒ Infection ; Diurétiques ; Corticothérapie
@@ -21338,6 +21402,7 @@ x La natrémie baisse en général ⇄ La natrémie est normale haute ou élevé
 = Associer chaque urgence métabolique du diabétique à son trait ⇒ Appariement
 ~ Urgences du diabète : quel trait pour chacune ?
 ~ Relie chaque urgence métabolique à sa particularité.
+~ Coma hyperosmolaire, acidocétose, hypoglycémie : quelle particularité pour chaque urgence ?
 
 @ r61-dt-l3-fmac1
 = Macroangiopathie diabétique : vrai ou faux ? ⇒ Vrai/Faux
@@ -21830,6 +21895,7 @@ x L’aspirine est donnée dès le diagnostic ⇄ L’aspirine n’est pas syst�
 = Associer chaque situation au type de diabète pendant la grossesse. ⇒ Appariement
 ~ Quel diabète pendant la grossesse ?
 ~ Relie chaque situation à un type de diabète de la femme enceinte.
+~ Diabète connu, découvert tôt ou à 26 SA : quel nom ?
 
 @ r61-dt-y-en1
 = Enfant diabétique inconscient : conduite de l’entourage ? ⇒ Position latérale de sécurité ; Glucagon ; Rien par la bouche ; Appel du 15
@@ -22837,6 +22903,7 @@ x Il faut juger chaque écart ⇄ L’entretien se fait sans jugement
 ~ Dénutrition : que valent les examens ?
 ~ Albumine, CRP et force de la main : tri du vrai et du faux.
 + Le diagnostic exige un critère phénotypique et un critère étiologique ⇄ Le diagnostic repose sur la seule albuminémie
+~ Albumine basse, CRP, dynamomètre : la dénutrition, vrai ou faux ?
 
 @ r61-dnut-g3-ren1
 = Syndrome de renutrition inappropriée : anomalies biologiques ? ⇒ Hypophosphatémie ; Hypokaliémie ; Hypomagnésémie
@@ -22884,6 +22951,7 @@ x La mortalité est inchangée ⇄ La mortalité augmente
 ~ Dénutrition : quelles causes comptent dans les critères ?
 ~ Critères étiologiques de dénutrition : tri du vrai et du faux.
 + Une malabsorption compte comme critère ⇄ Un régime sans sel compte comme critère
+~ Manger moitié moins, malabsorber, être malade : cause de dénutrition, vrai ou faux ?
 
 @ r61-dnut-u-enf1
 = Dénutrition de l’enfant (HAS 2019) : vrai ou faux ? ⇒ Phénotypique + étiologique
@@ -23485,6 +23553,7 @@ x Un besoin d’oxygène est compatible avec Hestia négative ⇄ Un besoin d’
 ~ Mononucléose et rash médicamenteux : vrai ou faux ?
 + Le rash est maculopapuleux ⇄ Le rash est bulleux
 + L’antibiotique est arrêté ⇄ L’antibiotique est poursuivi à dose double
+~ Rash au huitième jour d’amoxicilline, EBV prouvé : vrai ou faux ?
 
 @ r61-ivc-l3-ulc1
 = Ulcère veineux de jambe : vrai ou faux ? ⇒ Vrai/Faux
@@ -23492,6 +23561,7 @@ x Un besoin d’oxygène est compatible avec Hestia négative ⇄ Un besoin d’
 ~ Ulcère d’origine veineuse, aspect et traitement : vrai ou faux ?
 + Siège habituel autour de la malléole ⇄ Siège habituel sur les orteils
 + La dermite ocre l’accompagne ⇄ L’absence de pouls l’accompagne
+~ Plaie de la malléole et varices : quelles affirmations sont justes ?
 
 @ r61-fer-ttt-carence
 = Traitement de la carence martiale : vrai ou faux ? ⇒ Fer oral plusieurs mois jusqu’à recharge ; IV si intolérance ou malabsorption ; traiter la cause
@@ -23512,6 +23582,7 @@ x Un besoin d’oxygène est compatible avec Hestia négative ⇄ Un besoin d’
 ~ Tachycardie à QRS fins, comment trancher ? Vrai ou faux ?
 + Des ondes F à 300/min signent un flutter ⇄ Des ondes P sinusales signent un flutter
 + Une manœuvre vagale peut arrêter une tachycardie jonctionnelle ⇄ Une manœuvre vagale arrête une tachycardie ventriculaire
+~ 180/min, QRS étroits : que montre l’adénosine ? Vrai ou faux ?
 
 @ r61-ekg-m3-esv1
 = Extrasystoles ventriculaires : vrai ou faux ? ⇒ Vrai/Faux
@@ -23519,6 +23590,7 @@ x Un besoin d’oxygène est compatible avec Hestia négative ⇄ Un besoin d’
 ~ ESV au Holter : vrai ou faux ?
 + Le QRS est large et sans onde P avant ⇄ Le QRS est fin et précédé d’une onde P
 + Rares sur cœur sain, elles sont bénignes ⇄ Rares sur cœur sain, elles imposent un défibrillateur
+~ Cœur qui « saute » un battement : faut-il s’inquiéter ? Vrai ou faux ?
 
 @ edn-245-urgence
 = Insuffisance surrénale aiguë : vrai ou faux ? ⇒ Urgence vitale, traiter avant la confirmation
@@ -23554,12 +23626,14 @@ x Un besoin d’oxygène est compatible avec Hestia négative ⇄ Un besoin d’
 ~ Doser le cortisol du matin : vrai ou faux ?
 ~ Cortisol sanguin, conditions de prélèvement : vrai ou faux ?
 + Une valeur très basse affirme l’insuffisance ⇄ Une valeur très haute affirme l’insuffisance
+~ Cortisol de 8 heures : jeûne, pilule, corticoïdes, vrai ou faux ?
 
 @ edn-221-01-v58
 = Athérome (définition OMS) : vrai ou faux ? ⇒ Remaniement de l’intima des grosses et moyennes artères
 ~ Plaque d’athérome : vrai ou faux ?
 ~ Que devient la paroi artérielle dans l’athérosclérose ? Vrai ou faux ?
 + La rupture de plaque provoque une thrombose ⇄ La rupture de plaque est sans conséquence
+~ Intima, grosses artères, lipides : l’athérome, vrai ou faux ?
 
 @ r61-hta-h3-def1
 = Définition de l’HTA : vrai ou faux ? ⇒ Vrai/Faux
@@ -23567,6 +23641,7 @@ x Un besoin d’oxygène est compatible avec Hestia négative ⇄ Un besoin d’
 ~ Tension élevée, les seuils : vrai ou faux ?
 + Au cabinet : seuil 140/90 ⇄ Au cabinet : seuil 150/80
 + MAPA de jour : seuil 135/85 ⇄ MAPA de nuit : seuil 135/85
+~ Cabinet, maison, MAPA : quel chiffre fait l’hypertendu ? Vrai ou faux ?
 
 @ r61-ekg-s2-fa1
 = FA : RR, ondes P et QRS larges, vrai ou faux ? ⇒ Vrai/Faux
@@ -23574,6 +23649,7 @@ x Un besoin d’oxygène est compatible avec Hestia négative ⇄ Un besoin d’
 ~ Pouls irrégulier, que montre l’ECG ? Vrai ou faux ?
 x Des ondes en dents de scie régulières la signent ⇄ Une trémulation de la ligne de base la signe
 x Un PR allongé et fixe la signe ⇄ Un PR allongé et fixe signe un BAV 1
+~ Intervalles RR inégaux, ligne de base qui tremble : vrai ou faux ?
 
 @ r61-sarc-d3-efr1
 = EFR dans la sarcoïdose : vrai ou faux ? ⇒ Vrai/Faux
@@ -23595,6 +23671,7 @@ x Le receveur choisit son donneur décédé ⇄ L’anonymat entre donneur et re
 ~ Greffe et principes moraux : vrai ou faux ?
 ~ Donner un organe, les règles : vrai ou faux ?
 + Le don est gratuit ⇄ Le don ouvre droit à une réduction d’impôt
+~ Gratuité, anonymat, refus : le don d’organes, vrai ou faux ?
 
 @ r61-ircr-g3-oxy1
 = Oxygénothérapie de longue durée : vrai ou faux ? ⇒ Vrai/Faux
@@ -23602,6 +23679,7 @@ x Le receveur choisit son donneur décédé ⇄ L’anonymat entre donneur et re
 ~ Prescrire une OLD : vrai ou faux ?
 + Deux gaz du sang à distance sont requis ⇄ Une SpO2 à l’effort suffit
 + Seuil : PaO2 ≤ 55 mmHg à l’état stable ⇄ Seuil : PaCO2 ≥ 40 mmHg à l’état stable
+~ Durée quotidienne, tabac, PaO₂ : l’oxygène au domicile, vrai ou faux ?
 
 @ r61-dnut-q3-ref1
 = Dénutrition après 70 ans : poids de référence, sarcopénie et renutrition, vrai ou faux ? ⇒ Vrai/Faux
@@ -23609,6 +23687,7 @@ x Le receveur choisit son donneur décédé ⇄ L’anonymat entre donneur et re
 ~ Personne âgée qui perd du poids : vrai ou faux ?
 x Un IMC à 25 affirme la dénutrition ⇄ Un IMC inférieur à 22 est un critère après 70 ans
 x L’albumine sert au diagnostic ⇄ L’albumine sert à juger la sévérité
+~ Poids habituel, muscles, phosphore : renourrir un aîné, vrai ou faux ?
 
 @ r61-bioth-ciblee
 = Thérapie ciblée : vrai ou faux ? ⇒ Dirigée contre une cible moléculaire précise
@@ -23629,6 +23708,7 @@ x L’albumine sert au diagnostic ⇄ L’albumine sert à juger la sévérité
 ~ FA, combien de patients concernés ? Vrai ou faux ?
 + Sa fréquence augmente avec l’âge ⇄ Son pic se situe vers 40 ans
 + Elle cause environ un quart des AVC ischémiques ⇄ Elle protège des AVC lacunaires
+~ FA : fréquence, âge, part des AVC, vrai ou faux ?
 
 @ r61-athr-c3-poly1
 = Polyathéromateux : définition et pronostic, vrai ou faux ? ⇒ Vrai/Faux
@@ -23636,6 +23716,7 @@ x L’albumine sert au diagnostic ⇄ L’albumine sert à juger la sévérité
 ~ Coronaires, carotides et jambes atteintes : vrai ou faux ?
 + Un IPS se mesure chez le coronarien ⇄ Un IPS est inutile chez le coronarien
 + Le LDL visé est inférieur à 0,55 g/L ⇄ Le LDL visé est inférieur à 1,3 g/L
+~ Athérome étendu à plusieurs artères : définition, avenir, vrai ou faux ?
 
 @ r61-athr-s2-pol1
 = Patient polyathéromateux : vrai ou faux ? ⇒ Vrai/Faux
@@ -23643,6 +23724,7 @@ x L’albumine sert au diagnostic ⇄ L’albumine sert à juger la sévérité
 ~ AOMI chez un coronarien : vrai ou faux ?
 x Un antiagrégant est inutile ⇄ Un antiagrégant est prescrit au long cours
 x Une statine attend un LDL supérieur à 1,9 g/L ⇄ Une statine est prescrite d’emblée
+~ Coronaires et jambes bouchées : que chercher, que traiter ? Vrai ou faux ?
 
 @ r61-ulj-s2-def1
 = Ulcère de jambe : vrai ou faux ? ⇒ Vrai/Faux
@@ -23660,6 +23742,7 @@ x La guérison spontanée est habituelle en 2 semaines ⇄ La récidive est fré
 x L’absence de gêne actuelle rassure ⇄ Un intervalle libre est possible
 x Une fibroscopie au bloc est à éviter ⇄ Une endoscopie retire l’objet
 + Les graines et noix sont souvent en cause ⇄ Les liquides chauds sont souvent en cause
+~ Toux soudaine en mangeant, radio normale : quelles affirmations sont justes ?
 
 @ r61-pid-j3-fpi1
 = Scanner de pneumopathie interstitielle commune : vrai ou faux ? ⇒ Vrai/Faux
@@ -23667,6 +23750,7 @@ x Une fibroscopie au bloc est à éviter ⇄ Une endoscopie retire l’objet
 ~ Poumon en rayon de miel : vrai ou faux ?
 + Des bronchectasies de traction s’y voient ⇄ Des adénopathies calcifiées s’y voient
 + Une image typique évite la biopsie ⇄ Une image typique impose la biopsie
+~ Bases, plèvre, rayon de miel : la FPI au scanner, vrai ou faux ?
 
 @ r61-artm-a3-urg1
 = Ischémie aiguë de membre : vrai ou faux ? ⇒ Vrai/Faux
@@ -23675,6 +23759,7 @@ x Une fibroscopie au bloc est à éviter ⇄ Une endoscopie retire l’objet
 x La jambe est surélevée ⇄ La jambe est laissée légèrement déclive
 x Un écho-doppler retarde la chirurgie sans dommage ⇄ La revascularisation prime sur l’imagerie
 + Un antalgique fort est donné ⇄ Une compression forte est posée
+~ Héparine, bouillotte, chirurgien : la jambe ischémique, vrai ou faux ?
 
 @ r61-artm-k3-isch1
 = Membre froid et douloureux brutal, traitement urgent : vrai ou faux ? ⇒ Vrai/Faux
@@ -23682,6 +23767,7 @@ x Un écho-doppler retarde la chirurgie sans dommage ⇄ La revascularisation pr
 ~ Embole dans une artère fémorale : vrai ou faux ?
 + Un déficit moteur impose un geste immédiat ⇄ Un déficit moteur laisse 48 heures
 + Une aponévrotomie traite un syndrome des loges ⇄ Un diurétique traite un syndrome des loges
+~ Déboucher une artère, puis surveiller la jambe : quelles affirmations sont justes ?
 
 @ r61-adhy-champ
 = Atteinte du champ visuel typique d’une compression chiasmatique ? ⇒ Hémianopsie bitemporale
@@ -23896,41 +23982,49 @@ x Un écho-doppler retarde la chirurgie sans dommage ⇄ La revascularisation pr
 = Range chaque cause d’épanchement : transsudat ou exsudat ? ⇒ Transsudat : insuffisance cardiaque, cirrhose, néphrotique ; exsudat : cancer, infection, tuberculose, embolie
 ~ Pleurésie : liquide pauvre ou riche en protéines ?
 ~ Selon les critères de Light, où placer chaque cause ?
+~ Cœur, foie, cancer, infection : liquide pleural transsudatif ou exsudatif ?
 
 @ edn-228-02-qc
 = Range chaque caractéristique : ulcère veineux ou ulcère artériel ? ⇒ Veineux : malléolaire interne, superficiel, peu douloureux ; artériel : creusant, douloureux, pouls abolis
 ~ Plaie de jambe : origine veineuse ou artérielle ?
 ~ Trie les traits d’un ulcère selon le vaisseau malade.
+~ Jambe surélevée qui soulage ou qui fait mal : quel ulcère ?
 
 @ edn-205-digestive
 = Range chaque argument : hémoptysie ou hématémèse ? ⇒ Hémoptysie : toux, sang rouge aéré ; hématémèse : vomissement, sang noir avec aliments
 ~ Sang par la bouche : poumon ou estomac ?
 ~ Rejet de sang : trie les arguments selon l’origine.
+~ Sang aéré ou sang noir avec aliments : d’où vient-il ?
 
 @ edn-245-definition
 = Insuffisance surrénale primaire ou corticotrope ? ⇒ Primaire : surrénale détruite, ACTH élevée ; corticotrope : déficit en ACTH
 ~ Cortisol bas : surrénale ou hypophyse en cause ?
 ~ Trie les arguments selon l’étage de l’insuffisance surrénale.
+~ Peau bronzée ou peau pâle : quel étage est en panne ?
 
 @ lot-227-08
 = Ulcère de jambe : veineux ou artériel ? ⇒ Malléolaire interne, peu douloureux : veineux
 ~ Plaie de cheville : veine ou artère malade ?
 ~ Trie les caractères des ulcères de jambe.
+~ Dermite ocre ou pied froid : quel vaisseau a créé l’ulcère ?
 
 @ edn-250-06-v58
 = Critère phénotypique ou étiologique de dénutrition (adulte) ? ⇒ Phénotypiques : poids, IMC < 18,5, muscle ; étiologiques : apports, absorption, agression
 ~ Dénutrition : signe physique ou cause ?
 ~ Trie les critères HAS de dénutrition.
+~ Maigre, faible ou malade : quel type de critère HAS de dénutrition ?
 
 @ edn-223-niveau
 = Risque d’emblée très élevé ou à calculer par SCORE2 ? ⇒ Très élevé : maladie cardiovasculaire avérée ; SCORE2 : prévention primaire
 ~ Risque cardiovasculaire : faut-il encore calculer un score ?
 ~ Trie ces patients : score utile ou risque connu d’emblée.
+~ Infarctus ancien ou simple tabagisme : le SCORE2 est-il utile ?
 
 @ edn-208-sibilants
 = Classez chaque cause : IRC obstructive ou restrictive ? ⇒ BPCO → obstructive
 ~ Insuffisance respiratoire : bronches ou poumon et paroi ?
 ~ Trie ces causes selon le profil des EFR.
+~ BPCO, fibrose, cyphoscoliose : quel profil d’insuffisance respiratoire ?
 
 @ edn-223-statines
 = Classe les étapes du traitement d’une hypercholestérolémie à haut risque. ⇒ Règles hygiénodiététiques, statine, ajout d’ézétimibe, anti-PCSK9
@@ -23942,6 +24036,7 @@ x Un écho-doppler retarde la chirurgie sans dommage ⇄ La revascularisation pr
 = Classe la démarche devant une opacité pulmonaire découverte chez un fumeur. ⇒ Comparer aux anciens clichés, scanner injecté, puis preuve histologique
 ~ Tache pulmonaire chez un fumeur : quelle suite d’examens ?
 ~ Du cliché à la biopsie : remets la démarche dans l’ordre.
+~ Vieux clichés, scanner, TEP, biopsie : quelle marche à suivre pour un nodule ?
 
 @ r61-fer-bilan-carence
 = Ordonne le bilan d’une carence martiale chez un homme. ⇒ Ferritine, NFS, endoscopies haute et basse avec biopsies duodénales, vidéocapsule si négatif
@@ -23952,16 +24047,19 @@ x Un écho-doppler retarde la chirurgie sans dommage ⇄ La revascularisation pr
 = Classe le bilan d’une hémoptysie de moyenne abondance, patient stable. ⇒ Biologie, angioscanner thoracique, puis fibroscopie bronchique
 ~ Crachats de sang répétés, patient stable : quelle suite d’examens ?
 ~ Explorer une hémoptysie : remets le bilan dans l’ordre.
+~ Hémoptysie modérée : bilan sanguin, scanner, fibroscopie, quelle succession ?
 
 @ r61-palp-jonctionnelle
 = Classe la prise en charge d’une tachycardie jonctionnelle bien tolérée. ⇒ ECG, manœuvres vagales, adénosine IV, ablation par radiofréquence à distance
 ~ Maladie de Bouveret, patient stable : quelle séquence ?
 ~ Crise de tachycardie à QRS fins : remets les étapes dans l’ordre.
+~ Accès de palpitations à 26 ans, tension normale : quelle suite d’actions ?
 
 @ r61-palp-k3-jonc1
 = Tachycardie jonctionnelle bien tolérée : remettre la conduite dans l’ordre ⇒ Ordre
 ~ Bouveret bien supporté : que faire, dans l’ordre ?
 ~ Arrêter puis prévenir une tachycardie jonctionnelle : quel ordre ?
+~ Valsalva, adénosine, ablation : comment s’enchaîne le traitement d’un Bouveret ?
 
 @ lot-236-06
 = Classe la prise en charge d’un BAV complet mal toléré. ⇒ Scope, voie veineuse, atropine, isoprénaline, stimulation temporaire, pacemaker définitif
@@ -23973,16 +24071,19 @@ x Un écho-doppler retarde la chirurgie sans dommage ⇄ La revascularisation pr
 = Associe chaque ECG au trouble de conduction. ⇒ BAV1 : PR > 200 ms ; Mobitz I : allongement progressif ; Mobitz II : P bloquée brutale ; BAV3 : dissociation
 ~ Troubles de conduction : relie le tracé à son nom.
 ~ PR, P bloquées, QRS : quel bloc pour chaque tracé ?
+~ PR long, P bloquée, QRS large : comment nommer chaque ECG ?
 
 @ r61-db-aigu
 = Associe chaque complication métabolique aiguë à son tableau. ⇒ Hypoglycémie, acidocétose, hyperosmolaire, acidose lactique
 ~ Diabétique en danger : quel tableau, quel diagnostic ?
 ~ Relie chaque tableau à la complication aiguë du diabète.
+~ Sueurs, vomissements, déshydratation : quelle urgence du diabète ?
 
 @ r61-fdr-prev
 = Associe chaque situation au type de prévention cardiovasculaire. ⇒ Primaire, primo-secondaire, secondaire
 ~ Avant ou après l’accident cardiovasculaire : quelle prévention ?
 ~ Relie chaque patient au niveau de prévention.
+~ Hypertendu sain ou patient déjà stenté : quel niveau de prévention ?
 
 @ edn-204-productive
 = Associe chaque caractéristique de la toux à l’hypothèse qu’elle évoque. ⇒ Quinteuse : coqueluche ; aboyante : laryngite ; décubitus : RGO ou insuffisance cardiaque
@@ -23993,31 +24094,37 @@ x Un écho-doppler retarde la chirurgie sans dommage ⇄ La revascularisation pr
 = Associe chaque déficit hypophysaire à son tableau. ⇒ Corticotrope : asthénie, hypoglycémie, hyponatrémie ; thyréotrope : hypothyroïdie ; gonadotrope : aménorrhée, baisse de libido
 ~ Hypophyse déficiente : quelle hormone manque dans chaque tableau ?
 ~ Relie chaque déficit antéhypophysaire à ses conséquences.
+~ Hypoglycémie, frilosité, aménorrhée : quel déficit hypophysaire ?
 
 @ edn-233-01-v58
 = Associe chaque valvulopathie à sa définition. ⇒ IM : reflux systolique VG vers OG ; RA : obstacle à l’éjection ; IA : reflux diastolique aorte vers VG
 ~ Valves malades : quel nom pour quelle anomalie du flux ?
 ~ Relie chaque valvulopathie à son mécanisme.
+~ Fuite ou obstacle, valve mitrale ou aortique : comment définir chaque maladie ?
 
 @ edn-243-definition
 = Associe chaque profil biologique au diagnostic. ⇒ TSH haute, T4L basse : avérée ; TSH haute, T4L normale : fruste ; T4L basse, TSH non élevée : centrale
 ~ TSH et T4L : quel couple, quel diagnostic ?
 ~ Relie chaque bilan thyroïdien à son interprétation.
+~ T4L basse ou normale, TSH haute ou normale : quelle hypothyroïdie ?
 
 @ edn-244-acromegalie
 = Associe chaque adénome sécrétant à son tableau clinique. ⇒ Prolactine : aménorrhée-galactorrhée ; GH : acromégalie ; ACTH : Cushing ; TSH : hyperthyroïdie
 ~ Adénomes hypophysaires : quelle hormone, quels signes ?
 ~ Relie chaque adénome sécrétant à ses effets.
+~ Lait, grosses mains, visage rond : quel adénome hypophysaire ?
 
 @ lot-233-04
 = Associe chaque souffle à la valvulopathie. ⇒ RA : systolique éjectionnel aortique ; IM : holosystolique apexien ; IA : diastolique aspiratif
 ~ À l’auscultation : quel souffle pour quelle valve ?
 ~ Relie chaque bruit anormal à la valve en cause.
+~ Râpeux, doux ou roulement : quelle valve malade derrière le souffle ?
 
 @ r61-smn-etiologies
 = Associez chaque cause de syndrome mononucléosique à son examen diagnostique. ⇒ EBV → MNI-test, sérologie VCA/EBNA
 ~ Grands lymphocytes bleutés : quel test pour quelle infection ?
 ~ Relie chaque agent de MNI à sa preuve biologique.
+~ EBV, CMV, VIH, toxoplasme : quelle preuve biologique pour chacun ?
 
 @ edn-223-mixte
 = Associe chaque bilan lipidique au type de dyslipidémie. ⇒ LDL élevé : hypercholestérolémie pure ; TG élevés : hypertriglycéridémie ; les deux : mixte
@@ -24030,6 +24137,7 @@ x Un écho-doppler retarde la chirurgie sans dommage ⇄ La revascularisation pr
 ~ La dénutrition, combien et où ? Vrai ou faux ?
 ~ Fréquence de la dénutrition : vrai ou faux ?
 + La dépendance en augmente le risque ⇄ Un IMC élevé en protège
+~ Hôpital, domicile, EHPAD : la dénutrition en chiffres, vrai ou faux ?
 
 @ r61-ekg-o3-bt1
 = Syndrome bradycardie-tachycardie : vrai ou faux ? ⇒ Vrai/Faux
@@ -24045,6 +24153,7 @@ x Un écho-doppler retarde la chirurgie sans dommage ⇄ La revascularisation pr
 ~ Crise de tachycardie à début et fin brusques, l’ECG : vrai ou faux ?
 x Fréquence habituelle vers 100/min ⇄ Fréquence habituelle vers 180-200/min
 x Ondes F en toit d’usine ⇄ Ligne de base sans onde F
+~ QRS fins à 180, sans onde P visible : quelles affirmations sont justes ?
 
 @ edn-211-age
 = Épidémiologie de la sarcoïdose : vrai ou faux ? ⇒ Adulte jeune de 25 à 45 ans, plus fréquente et plus sévère chez les Afro-Antillais
@@ -24059,6 +24168,7 @@ x Ondes F en toit d’usine ⇄ Ligne de base sans onde F
 ~ Interstitium pulmonaire malade : vrai ou faux ?
 + La DLCO est abaissée ⇄ Le VEMS/CVF est effondré
 + Des crépitants secs sont audibles ⇄ Des sibilants sont audibles
+~ Sarcoïdose, immunothérapie, étendue : les PID, vrai ou faux ?
 
 @ r61-mtev-d3-kc1
 = Cancer occulte après MTEV non provoquée : bilan, vrai ou faux ? ⇒ Vrai/Faux
@@ -26960,31 +27070,37 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Associez chaque résultat d’EFR au trouble ventilatoire. ⇒ VEMS/CVF < 0,7 → obstructif
 ~ EFR : quel trouble derrière chaque résultat ?
 ~ Reliez les chiffres de spirométrie au trouble.
+~ VEMS/CVF bas ou CPT basse : quel trouble ventilatoire ?
 
 @ edn-225-aomi
 = Associe chaque valeur d’IPS à son interprétation. ⇒ < 0,90 : AOMI ; 0,90-1,40 : normal ; > 1,40 : artères incompressibles
 ~ IPS : que signifie chaque valeur ?
 ~ Reliez l’index de pression systolique à sa lecture.
+~ IPS à 0,70, 1,10 ou 1,60 : que faut-il en conclure ?
 
 @ r61-ic2-fe
 = Associe chaque FEVG à la catégorie d’insuffisance cardiaque. ⇒ FEr ≤ 40 %, FEmr 41-49 %, FEp ≥ 50 %
 ~ FEVG : quelle forme d’insuffisance cardiaque ?
 ~ Préservée, modérée, réduite : à quelle FEVG ?
+~ FEVG à 30, 45 ou 60 % : quelle insuffisance cardiaque ?
 
 @ edn-201-01-v58
 = Associez chaque type de donneur à sa définition. ⇒ Maastricht III → arrêt après limitation des thérapeutiques
 ~ Donneurs d’organes : que recouvre chaque catégorie ?
 ~ Greffe : reliez le type de donneur à son sens.
+~ Mort encéphalique, Maastricht III, donneur vivant : que recouvre chaque terme ?
 
 @ r61-dnut-o3-crit1
 = Après 70 ans : associer chaque critère au degré de dénutrition ⇒ Appariement
 ~ Aîné : dénutrition modérée ou sévère ?
 ~ Sujet âgé : quel critère pour quelle sévérité de dénutrition ?
+~ 75 ans, 6 ou 12 % de poids perdus : dénutrition de quel degré ?
 
 @ edn-208-pompe
 = Associez chaque cause d’IRC à son mécanisme. ⇒ SLA → pompe ventilatoire
 ~ Insuffisance respiratoire chronique : par quel mécanisme ?
 ~ Poumon, paroi ou commande : reliez cause et mécanisme.
+~ Fibrose, SLA, Ondine : qu’est-ce qui lâche dans la respiration ?
 
 @ r61-dysl-k3-typ1
 = Associer chaque dyslipidémie à sa description ⇒ Appariement
@@ -27001,36 +27117,43 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Associer chaque ulcère de jambe à sa présentation ⇒ Appariement
 ~ Ulcères de jambe : quel trait pour chacun ?
 ~ Ulcère de jambe : reliez chaque type à sa particularité.
+~ 70 % des cas, hypertendue âgée, bordure violacée : quel ulcère de jambe ?
 
 @ edn-225-claudication
 = Associe chaque stade de Leriche et Fontaine à sa clinique. ⇒ I : asymptomatique ; II : claudication ; III : douleur de décubitus ; IV : troubles trophiques
 ~ Leriche et Fontaine : que ressent-on à chaque stade ?
 ~ AOMI : reliez stade et symptômes.
+~ Sans signe, crampe, douleur de repos, plaie : quel stade d’AOMI ?
 
 @ r61-hta-n3-cpl1
 = Associer chaque organe à son atteinte par l’HTA ⇒ Appariement
 ~ HTA : que devient chaque organe ?
 ~ Hypertendu : quelle atteinte pour quel organe ?
+~ Cœur, rein, rétine, aorte d’un hypertendu : quelle lésion pour chacun ?
 
 @ r61-hta-organes
 = Associe chaque organe à son atteinte hypertensive ⇒ Appariement organes cibles
 ~ Organes cibles de l’HTA : quelle lésion pour chacun ?
 ~ Reliez l’organe à la lésion hypertensive.
+~ Vingt ans de tension mal soignée : quel dégât dans quel organe ?
 
 @ r61-pid-o3-cat1
 = Associer chaque pneumopathie interstitielle à sa catégorie ⇒ Appariement
 ~ PID : quelle catégorie pour chaque contexte ?
 ~ Pneumopathie interstitielle : reliez contexte et diagnostic.
+~ Amiodarone, pigeons, amiante : quelle catégorie de PID ?
 
 @ r61-ircr-i3-orient1
 = Associer chaque indice clinique à l’insuffisance respiratoire chronique ⇒ Appariement
 ~ IRC : quelle maladie derrière chaque indice ?
 ~ Insuffisant respiratoire : reliez signe et cause.
+~ Hippocratisme, tabac, scoliose, toux faible : quelle insuffisance respiratoire ?
 
 @ r61-valv-chirurgie
 = Associe chaque valvulopathie à la technique chirurgicale privilégiée. ⇒ RA : remplacement valvulaire ; IM primaire : plastie mitrale ; IA : remplacement ± aorte
 ~ Valve malade : réparer ou remplacer ?
 ~ Quelle intervention pour chaque valvulopathie ?
+~ Aortique serrée, prolapsus mitral, aorte dilatée : plastie ou remplacement ?
 
 @ r61-artm-o3-exa1
 = Associer chaque examen de l’artériopathie à son intérêt ⇒ Appariement
@@ -27876,6 +27999,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Range chaque activité : intensité modérée ou élevée ? ⇒ Modérée : marche rapide ; élevée : course
 ~ Effort modéré ou intense : où classer chaque activité ?
 ~ Activité physique : quelle intensité pour chacune ?
+~ Marche rapide, jogging, jardinage : effort modéré ou élevé ?
 
 @ hyperthyro-marquage
 = Range chaque anomalie : spécifique ou non spécifique d’une maladie de Basedow ? ⇒ Spécifique : anticorps anti-récepteur de la TSH ; non spécifiques : leucopénie, hypercalcémie, cholestérol bas
@@ -27888,6 +28012,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Range chaque signe ECG : hyperkaliémie ou hypokaliémie ? ⇒ Hyper : T amples, QRS larges ; hypo : U, T plates
 ~ Potassium haut ou bas : que montre chaque signe ECG ?
 ~ Trie ces signes ECG : hyperkaliémie ou hypokaliémie.
+~ Onde U ou onde T en pic : trop ou pas assez de potassium ?
 
 @ r61-smn-frottis
 = Classez chaque aspect de frottis : syndrome mononucléosique ou leucémie aiguë ? ⇒ Cellules polymorphes hyperbasophiles → mononucléose
@@ -27899,21 +28024,25 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Signe d’insuffisance surrénale primaire ou corticotrope ? ⇒ Primaire : mélanodermie, hyperkaliémie ; corticotrope : pâleur, autres déficits
 ~ Insuffisance surrénale : signe primaire ou corticotrope ?
 ~ Surrénale ou hypophyse : d’où vient chaque signe ?
+~ Plis bruns ou teint pâle, sel recherché : surrénale ou hypophyse ?
 
 @ edn-210-interstitium
 = Classez chaque PID : cause identifiée ou PID idiopathique ? ⇒ Fibrose pulmonaire idiopathique → idiopathique
 ~ Pneumopathie interstitielle : cause connue ou idiopathique ?
 ~ PID : trie-les selon que la cause est identifiée ou non.
+~ Amiante, oiseaux ou origine introuvable : où classer cette PID ?
 
 @ r61-fdr-alcool-ancien
 = Ancienne règle ou règle actuelle ? Range chaque énoncé sur l’alcool. ⇒ Ancien : courbe en J protectrice ; actuel : pas de dose bénéfique
 ~ Alcool : idée dépassée ou recommandation actuelle ?
 ~ Trie ces énoncés sur l’alcool : anciens ou actuels.
+~ « Un verre par jour protège le cœur » : est-ce encore admis ?
 
 @ r61-valv-protheses
 = Caractéristique d’une prothèse mécanique ou d’une bioprothèse ? ⇒ Mécanique : durable, AVK à vie ; bioprothèse : sans anticoagulation au long cours, dégénère
 ~ Prothèse valvulaire : mécanique ou biologique ?
 ~ À quelle valve appartient chaque trait : mécanique ou bioprothèse ?
+~ Longue vie, AVK, usure : quelle prothèse de valve reconnaît-on ?
 
 @ r61-ic2-oap-lesion
 = Range chaque élément : OAP cardiogénique ou lésionnel ? ⇒ Cardiogénique : pression capillaire haute, BNP élevé ; lésionnel : sepsis, BNP normal
@@ -28058,21 +28187,25 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Classe les trois phases de la cicatrisation d’un ulcère. ⇒ Détersion, bourgeonnement, épithélialisation
 ~ Plaie chronique qui guérit : quelles phases, dans quel ordre ?
 ~ Ulcère de jambe : ordonne les trois temps de la cicatrisation.
+~ Nettoyer, combler, recouvrir : quelles phases traverse une plaie de jambe ?
 
 @ r61-fer-c3-stad1
 = Carence martiale qui s’installe : ordre des anomalies ? ⇒ Ordre
 ~ Manque de fer : quelle anomalie apparaît en premier, puis ensuite ?
 ~ Ordonne l’installation biologique d’une carence en fer.
+~ Ferritine, fer, VGM, hémoglobine : lequel baisse en premier ?
 
 @ lot-227-07
 = Classez les stades cliniques CEAP du moins au plus sévère. ⇒ C1, C2, C3, C4, C5, C6
 ~ CEAP : range les signes veineux par sévérité croissante.
 ~ Insuffisance veineuse : du stade le plus léger au plus grave ?
+~ Œdème, varice, ulcère, télangiectasie : lequel vient avant l’autre ?
 
 @ r61-ekg-m3-tj1
 = Tachycardie jonctionnelle bien tolérée : remettre la réduction dans l’ordre ⇒ Ordre
 ~ Crise de Bouveret bien supportée : que tenter d’abord, puis ensuite ?
 ~ Ordonne la réduction d’une tachycardie jonctionnelle stable.
+~ 190/min, QRS fins, patient stable : quelle manœuvre avant quel produit ?
 
 @ edn-245-hydrocortisone
 = Classe les étapes du traitement d’une insuffisance surrénale aiguë. ⇒ Prélever cortisol et ACTH, hydrocortisone 100 mg, remplissage, traiter la cause
@@ -32309,6 +32442,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Que vise la prévention primaire ?
 ~ Statine chez un sujet sans antécédent coronarien : quel but ?
 - Raccourcir l’hospitalisation / Traiter la douleur / Éviter une récidive
+~ Agir chez un sujet encore sain : quel est l’objectif ?
 
 @ r61-v71-241-01
 = Nodule thyroïdien et voix devenue rauque : que craindre ? ⇒ Malignité
@@ -32369,6 +32503,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quelle urgence non cardiaque chercher devant une douleur latérale qui bloque la respiration ?
 ~ Fumeur longiligne de 21 ans, point de côté soudain, silence à droite : quelle urgence ?
 - Zona / Fracture de côte / Abcès du poumon
+~ Silence auscultatoire et tympanisme à droite chez un jeune : quelle urgence ?
 
 @ r61-v71-230-27
 = Douleur thoracique calmée penché en avant : quel bruit d’auscultation la confirme ? ⇒ Frottement péricardique

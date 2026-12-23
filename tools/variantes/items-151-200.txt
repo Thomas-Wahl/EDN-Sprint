@@ -13,6 +13,7 @@
 = Purpura fulminans à domicile : ordonnez la conduite. ⇒ Ordre
 ~ Purpura fébrile à la maison : dans quel ordre agir ?
 ~ Remets en ordre les gestes devant un purpura fulminans.
+~ Fièvre et taches nécrotiques au domicile : quel geste avant quel autre ?
 
 @ r61-men-b-def1
 = Méningite : seuil de cellularité du LCS ? ⇒ Plus de 5 éléments/mm³
@@ -628,6 +629,7 @@ x Le méningocoque en est une cause rare ⇄ Le méningocoque en est la premièr
 = Associe chaque entité à sa définition. ⇒ Inflammation des méninges, atteinte encéphalique associée, collection suppurée
 ~ Méningite, encéphalite et autres : que désigne chaque mot ?
 ~ Relie chaque infection neurologique à sa définition.
+~ Méninges, encéphale, abcès : quel nom pour quelle atteinte ?
 
 @ r61-men2-fulminans
 = Purpura fulminans : vrai ou faux ? ⇒ Ceftriaxone immédiate (1 g adulte, 50 mg/kg enfant), appel du 15
@@ -653,6 +655,7 @@ x Le méningocoque en est une cause rare ⇄ Le méningocoque en est la premièr
 ~ LCR rempli de lymphocytes : que sais-tu ?
 ~ Méningite à liquide clair : vrai ou faux ?
 + Une primo-infection VIH est possible ⇄ Une infection à staphylocoque est la règle
+~ Lymphocytes et glucose du LCS : que conclure ? Vrai ou faux ?
 
 @ r61-men2-nn
 = Particularités de la méningite du nourrisson ? ⇒ Fontanelle bombée ; Refus du biberon ; Convulsion fébrile
@@ -1348,6 +1351,7 @@ x L’échographie devient inutile ⇄ L’échographie reste le premier examen
 = Associer chaque germe d’EI à sa porte d’entrée ⇒ Appariement
 ~ Valve infectée : par où le germe est-il entré ? Relie.
 ~ Quel germe vient d’où dans l’endocardite ?
+~ Dent, peau, côlon, vessie : quel germe d’endocardite en vient ?
 
 @ r61-ei-ic
 = Première cause de décès et d’indication chirurgicale de l’endocardite ? ⇒ Insuffisance cardiaque
@@ -2396,6 +2400,7 @@ x Dix jours suffisent sur prothèse ⇄ Six semaines sont nécessaires sur proth
 = Associez chaque situation à son INR cible (ESC 2021). ⇒ Mécanique aortique, faible thrombogénicité, sans facteur → 2,5
 ~ Quelle valve, quel INR ?
 ~ Relie chaque prothèse à son INR visé.
+~ Valve aortique, mitrale, FA associée : jusqu’où fluidifier le sang ?
 
 @ r61-prov-m-cpl1
 = Prothèses valvulaires : complications ? ⇒ Thrombose de valve ; Endocardite ; Fuite paraprothétique ; Hémorragie sous AVK
@@ -2622,6 +2627,7 @@ x Une ETT normale rassure ⇄ Une ETO est souvent nécessaire
 = Associe chaque situation à l’antibiothérapie de première intention ⇒ Appariement PAC et antibiotique
 ~ Relie chaque patient à l’antibiotique de sa pneumonie.
 ~ Pneumonie : quel antibiotique selon le terrain ?
+~ Sujet sain, comorbide ou en réanimation : quelle molécule pour sa pneumonie ?
 
 @ r61-irb-atb-enfant
 = Antibiotique de première intention d’une pneumonie de l’enfant ? ⇒ Amoxicilline
@@ -2692,6 +2698,7 @@ x Une ETT normale rassure ⇄ Une ETO est souvent nécessaire
 ~ Toux aiguë sans foyer : que sais-tu ?
 ~ Bronches enflammées chez un adulte sain : vrai ou faux ?
 + La cause est virale en règle ⇄ La cause est bactérienne en règle
+~ Toux depuis cinq jours, poumons clairs : quel traitement ? Vrai ou faux ?
 
 @ r61-irb-c-ag1
 = Légionellose : arguments d’orientation ? ⇒ Exposition à des aérosols ; Troubles digestifs ; Fièvre élevée
@@ -2716,6 +2723,7 @@ x Une ETT normale rassure ⇄ Une ETO est souvent nécessaire
 = Associe chaque infection respiratoire basse à sa définition ⇒ Appariement infections respiratoires basses
 ~ Bronche ou poumon : quel mot pour quelle infection ?
 ~ Relie chaque infection basse à sa définition.
+~ Pneumonie, bronchite, bronchiolite : que désigne chaque mot ?
 
 @ r61-irb-complic
 = Complications d’une pneumonie aiguë communautaire ? ⇒ Empyème pleural ; Abcès pulmonaire ; Choc septique
@@ -2800,6 +2808,7 @@ x Une ETT normale rassure ⇄ Une ETO est souvent nécessaire
 = Associe chaque tableau de pneumonie à son germe ⇒ Appariement germes des pneumonies
 ~ Pneumonie : quel germe derrière quel tableau ?
 ~ Relie chaque pneumonie à son germe.
+~ Frissons brutaux, toux traînante, après la grippe : quel germe pulmonaire ?
 
 @ r61-irb-gravite
 = Critères de gravité imposant l’hospitalisation d’une pneumonie ? ⇒ Confusion ; Fréquence respiratoire > 30/min ; PAS < 90 mmHg
@@ -2964,6 +2973,7 @@ x Un rhume la justifie ⇄ Un rhume s’en passe
 = Range chaque signe : en faveur d’une pneumonie ou d’une bronchite ? ⇒ Pneumonie : foyer, polypnée, fièvre élevée ; bronchite : ronchi diffus, pas de foyer
 ~ Poumon ou bronches : à quoi oriente chaque signe ?
 ~ Trie ces signes : pneumonie ou bronchite.
+~ Crépitants ou ronchi : pneumonie ou bronchite ?
 
 @ r61-irb-t3-bro1
 = Bronchite aiguë de l’adulte sain : antibiothérapie ? ⇒ Non indiquée
@@ -3530,6 +3540,7 @@ x Un antibiotique est utile en général ⇄ Aucun antibiotique n’est utile en
 = Forme de dermohypodermite et siège typique : appariez. ⇒ Appariement
 ~ Dermohypodermites : où siège chacune ?
 ~ Relie chaque infection cutanée à sa localisation.
+~ Érysipèle, Fournier, cellulite : jambe, périnée ou cou ?
 
 @ r61-icut-dermatophyties
 = Associe chaque dermatophytie à sa présentation. ⇒ Intertrigo interorteils, lésion annulaire de la peau glabre, onychomycose distale, teigne
@@ -3828,6 +3839,7 @@ x Un antibiotique est utile en général ⇄ Aucun antibiotique n’est utile en
 = Infection ostéo-articulaire et définition : appariez. ⇒ Appariement
 ~ Relie chaque infection d’os ou d’articulation à son siège.
 ~ Quel nom porte l’infection de chaque structure ?
+~ Disque, os long, synoviale : quel nom prend l’infection ?
 
 @ r61-ioa-d3-spo1
 = Spondylodiscite : signes IRM ? ⇒ Hypersignal T2 du disque ; Prise de contraste ; Abcès paravertébral
@@ -4482,6 +4494,7 @@ x Une CRP élevée prouve une origine bactérienne ⇄ Une CRP élevée n’est 
 = Associe chaque germe sensible à son antibiotique de référence. ⇒ SAMS : cloxacilline ; streptocoque : amoxicilline ; SARM : vancomycine
 ~ Antibiogramme connu : quel antibiotique pour quel germe ?
 ~ Relie chaque bactérie à son traitement de choix.
+~ SASM, SARM, streptocoque : quelle molécule après l’antibiogramme ?
 
 @ r61-bcm-e-cut1
 = Bactériémie avec porte d’entrée cutanée : cible de l’antibiothérapie probabiliste ? ⇒ Staphylocoque
@@ -4570,6 +4583,7 @@ x La porte d’entrée importe peu une fois l’antibiotique donné ⇄ La porte
 = Range ces éléments : porte d’entrée ou localisation secondaire ? ⇒ Porte d’entrée : urine, peau, cathéter, dents ; secondaire : valve, rachis, articulation
 ~ Bactérie dans le sang : par où est-elle entrée, où s’est-elle déposée ?
 ~ Trie : source de la bactériémie ou foyer à distance.
+~ Hémoculture positive : point de départ ou point d’arrivée du germe ?
 
 @ r61-bcm-ov4-aspl1
 = Splénectomie ancienne, fièvre, choc septique foudroyant : germe le plus probable ? ⇒ Streptococcus pneumoniae
@@ -4683,6 +4697,7 @@ x La porte d’entrée importe peu une fois l’antibiotique donné ⇄ La porte
 ~ Drainage du foyer d’un choc septique : quand ? Vrai ou faux ?
 ~ Contrôle du foyer d’un choc septique : que sais-tu ?
 + Une péritonite s’opère en urgence ⇄ Une péritonite se traite par antibiotique isolé
+~ Choc septique sur abcès : ouvrir, drainer, attendre, vrai ou faux ?
 
 @ r61-bcm-t-exa1
 = Bactériémie : examen orienté ? ⇒ Appariement
@@ -5125,6 +5140,7 @@ x Un anaérobie évoque les poumons d’abord ⇄ Un anaérobie évoque le tube 
 = Ordonne les mesures de la première heure d’un choc septique ⇒ Lactates, hémocultures, antibiotiques, remplissage, noradrénaline
 ~ Choc septique : que faire dans la première heure, et dans quel ordre ?
 ~ Première heure du choc septique : remets les gestes en ordre.
+~ Lactates, cultures, antibiotique, remplissage : quelle succession devant ce choc ?
 
 @ r61-sep3-causes
 = Premier foyer infectieux responsable de choc septique chez l’adulte ? ⇒ Pulmonaire
@@ -5951,6 +5967,7 @@ x On se passe de prélèvements ⇄ On prélève sans retarder l’antibiotique
 ~ Autour d’un tuberculeux : que sais-tu de l’enquête ?
 ~ Contacts d’une tuberculose : tri du vrai et du faux.
 + Une radiographie du thorax est faite aux contacts ⇄ Une radiographie du thorax est inutile aux contacts
+~ Collègue bacillifère : test, radio, délai, vrai ou faux ?
 
 @ r61-tbc-d3-prog1
 = Progression de l’infection tuberculeuse vers la maladie : facteurs ? ⇒ Infection par le VIH ; Traitement anti-TNF ; Infection récente
@@ -5962,6 +5979,7 @@ x On se passe de prélèvements ⇄ On prélève sans retarder l’antibiotique
 ~ Tuberculose en France : que disent les chiffres ?
 ~ Fréquence et résistance du BK : vrai ou faux ?
 + Les personnes sans domicile sont plus exposées ⇄ Les agriculteurs sont les plus exposés
+~ Combien de tuberculoses, où, avec quelles résistances ? Vrai ou faux ?
 
 @ r61-tbc-evolution
 = Ordonne les étapes de l’histoire naturelle de la tuberculose. ⇒ Contamination, primo-infection, infection latente, tuberculose maladie (10 %)
@@ -5972,6 +5990,7 @@ x On se passe de prélèvements ⇄ On prélève sans retarder l’antibiotique
 = Associe chaque localisation extrapulmonaire à sa présentation. ⇒ Ganglionnaire cervicale, pleurale lymphocytaire, mal de Pott, méningite basilaire, miliaire
 ~ Tuberculose hors du poumon : quel tableau pour quel organe ?
 ~ Relie chaque signe à la localisation de la tuberculose.
+~ Ganglion fistulisé, dos douloureux, méninges : quelle tuberculose ?
 
 @ r61-tbc-g-ev1
 = Tuberculose avec micronodules diffus disséminés sur le scanner : forme ? ⇒ Miliaire tuberculeuse
@@ -6154,6 +6173,7 @@ x Elle est très contagieuse ⇄ Elle n’est en général pas contagieuse
 ~ BCG : que sais-tu ?
 ~ Vaccin contre la tuberculose : tri du vrai et du faux.
 + Il protège surtout des formes graves de l’enfant ⇄ Il protège surtout les adultes âgés
+~ Qui vacciner par le BCG aujourd’hui ? Vrai ou faux ?
 
 @ r61-tbc-s2-igra1
 = IDR à la tuberculine et IGRA : vrai ou faux ? ⇒ Vrai/Faux
@@ -6397,6 +6417,7 @@ x Elle est très contagieuse ⇄ Elle n’est en général pas contagieuse
 = Associe chaque âge à la vaccination antitétanique prévue. ⇒ Primovaccination 2 et 4 mois, rappel 11 mois ; 6 ans, 11-13 ans ; 25, 45, 65 ans puis tous les 10 ans
 ~ Tétanos : quel vaccin à quel âge ?
 ~ Relie chaque âge à son injection antitétanique.
+~ Nourrisson, collégien, retraité : quel rappel antitétanique ?
 
 @ r61-teta-contamination
 = Portes d’entrée du tétanos ? ⇒ Piqûre de rosier en jardinant ; Ulcère de jambe chronique ; Morsure animale
@@ -6441,6 +6462,7 @@ x Une forte fièvre ouvre le tableau ⇄ Une mâchoire bloquée ouvre le tableau
 = Associe chaque situation à la prophylaxie antitétanique. ⇒ À jour : rien ; plaie mineure non à jour : rappel ; plaie majeure non à jour : rappel + immunoglobulines
 ~ Plaie et tétanos : que faire selon la vaccination ?
 ~ Relie chaque plaie à sa prévention antitétanique.
+~ Clou rouillé ou coupure propre : vaccin, immunoglobulines ou rien ?
 
 @ r61-teta-plaie-cas
 = Sujet âgé, plaie souillée, dernier rappel il y a {25-40} ans : conduite ? ⇒ Rappel et immunoglobulines
@@ -7473,6 +7495,7 @@ x Un traitement de 3 jours suffit ⇄ Un traitement d’au moins 7 jours est né
 ~ Cystite d’une femme : que sais-tu ?
 ~ Brûlures urinaires : tri du vrai et du faux.
 + La fosfomycine en prise unique est le premier choix ⇄ La fosfomycine se prend pendant 10 jours
+~ Pollakiurie et brûlures sans fièvre : quelles affirmations sont justes ?
 
 @ r61-iu2-enfant-exam
 = ECBU chez le nourrisson : vrai ou faux ? ⇒ BU d’orientation après 1 mois ; ECBU par sondage ou mi-jet, pas de poche
@@ -7493,6 +7516,7 @@ x Une couche pressée suffit ⇄ Une couche pressée ne suffit pas
 = Associe chaque infection urinaire à ses examens de première intention. ⇒ Cystite simple : BU ; à risque : ECBU ; PNA : ECBU, ± imagerie
 ~ Infection urinaire : quels examens d’emblée selon la forme ?
 ~ Relie chaque infection urinaire à son bilan initial.
+~ Cystite simple, cystite à risque, pyélonéphrite : quels examens prescrire ?
 
 @ r61-iu2-pna-comp
 = PNA à risque de complication sans gravité : vrai ou faux ? ⇒ ECBU, uroscanner, C3G ou fluoroquinolone, 10 à 14 jours
@@ -8122,6 +8146,7 @@ x Une couche pressée suffit ⇄ Une couche pressée ne suffit pas
 ~ Lire une sérologie de syphilis : que sais-tu ?
 ~ VDRL et TPHA : vrai ou faux ?
 + Le VDRL peut être faussement positif ⇄ Le TPHA se négative après traitement
+~ TPHA positif, VDRL négatif : que comprendre ? Vrai ou faux ?
 
 @ r61-ist-syph-ttt2
 = Associe chaque forme de syphilis à son traitement ⇒ Neurosyphilis : pénicilline G IV 14 jours
@@ -8422,6 +8447,7 @@ x Une couche pressée suffit ⇄ Une couche pressée ne suffit pas
 = Ordonne les injections du calendrier vaccinal contre la coqueluche. ⇒ 2 mois, 4 mois, 11 mois, 6 ans, 11-13 ans, 25 ans
 ~ Vaccin coquelucheux : remets les âges dans l’ordre.
 ~ De la première dose au rappel adulte, coqueluche : quel ordre ?
+~ 2, 4, 11 mois puis plus tard : quelle suite d’injections anticoquelucheuses ?
 
 @ r61-coq-cocooning-ancien
 = Protection du nouveau-né : ancienne stratégie ou stratégie actuelle ? ⇒ Actuel : vaccination de la femme enceinte à chaque grossesse ; cocooning en rattrapage
@@ -8457,6 +8483,7 @@ x Une couche pressée suffit ⇄ Une couche pressée ne suffit pas
 = Associe chaque situation à la durée d’éviction de la collectivité. ⇒ Azithromycine : 3 jours ; clarithromycine : 5 jours ; sans traitement : 21 jours
 ~ Coqueluche : combien de jours à la maison selon le traitement ?
 ~ Relie chaque traitement à l’éviction dans la coqueluche.
+~ Coqueluche sous antibiotique ou non : quand revenir en classe ?
 
 @ r61-coq-g-atb1
 = Coqueluche, contre-indication aux macrolides : alternative ? ⇒ Cotrimoxazole
@@ -8506,11 +8533,13 @@ x Une seule grossesse vaccinée protège les suivantes ⇄ Chaque grossesse dema
 = Associe chaque situation à la méthode diagnostique adaptée. ⇒ Toux < 21 jours : PCR nasopharyngée ; > 21 jours : diagnostic clinique ou cas secondaire
 ~ Relie la durée de la toux au bon test.
 ~ Coqueluche : quel test selon l’ancienneté de la toux ?
+~ Tousse depuis dix jours ou cinq semaines : comment prouver la coqueluche ?
 
 @ r61-coq-phases
 = Ordonne les phases de la coqueluche typique de l’enfant. ⇒ Incubation, catarrhale, quintes, convalescence
 ~ Coqueluche : dans quel ordre se succèdent les phases ?
 ~ Remets en ordre les étapes d’une coqueluche.
+~ Du contage à la guérison : quelles périodes traverse la coqueluche ?
 
 @ r61-coq-q2-epi1
 = Coqueluche : vrai ou faux ? ⇒ Vrai/Faux
@@ -9021,6 +9050,7 @@ x Toute la classe est renvoyée ⇄ Les enfants sans toux restent à l’école
 = Signe cutané grave et diagnostic : appariez. ⇒ Appariement
 ~ Peau de l’enfant : quel signe grave pour quelle maladie ?
 ~ Relie chaque lésion alarmante à son diagnostic.
+~ Nécrose, décollement, choc : quelle maladie grave de l’enfant ?
 
 @ r61-exan-f3-roug1
 = Rougeole : signes de la phase d’invasion ? ⇒ Signe de Köplik ; Conjonctivite ; Toux
@@ -9147,6 +9177,7 @@ x Toute la classe est renvoyée ⇄ Les enfants sans toux restent à l’école
 ~ Scarlatine : que sais-tu ?
 ~ Éruption à streptocoque : vrai ou faux ?
 + Le pourtour de la bouche est épargné ⇄ Le pourtour de la bouche est le plus rouge
+~ Angine et peau rugueuse à 6 ans : quelles affirmations sont justes ?
 
 @ r61-exan-rougeole-complic
 = Complications de la rougeole ? ⇒ Pneumonie ; Encéphalite aiguë ; Panencéphalite sclérosante subaiguë
@@ -9309,6 +9340,7 @@ x Toute la classe est renvoyée ⇄ Les enfants sans toux restent à l’école
 = Associer chaque éruption grave de l’enfant à son diagnostic. ⇒ Appariement
 ~ Éruption grave d’un enfant : quel nom ?
 ~ Relie l’aspect de l’éruption à la maladie.
+~ Peau de l’enfant en danger : purpura, bulles ou œdème, quel diagnostic ?
 
 @ r61-v70-164-01
 = Rougeole : comment progresse l’éruption ? ⇒ De la tête aux pieds
@@ -10549,6 +10581,7 @@ x Une seule dose de vaccin suffit ⇄ Plusieurs doses de vaccin sont nécessaire
 = Associe chaque complication du zona à sa présentation. ⇒ Douleurs post-zostériennes : persistantes, sujet âgé ; Ramsay Hunt : paralysie faciale, conque ; neurologiques : myélite, méningite
 ~ Zona compliqué : quel tableau pour quelle complication ?
 ~ Relie chaque complication du zona à ses signes.
+~ Douleur qui dure, face paralysée, œil atteint : quelle suite de zona ?
 
 @ r61-herp-e-imp1
 = Photographie : croûtes jaunâtres mélicériques péri-orificielles chez un enfant. Diagnostic ? ⇒ Impétigo
@@ -10584,6 +10617,7 @@ x Une seule dose de vaccin suffit ⇄ Plusieurs doses de vaccin sont nécessaire
 = Associe chaque tableau herpétique à sa forme. ⇒ Gingivostomatite fébrile : primo-infection orale ; vulvovaginite érosive : primo génitale ; bouquet avec prodromes : récurrence
 ~ Herpès : quelle forme pour quel patient ?
 ~ Relie chaque tableau à la forme d’herpès.
+~ Gencives, vulve, lèvre qui picote : quelle forme d’herpès ?
 
 @ r61-herp-i3-zona1
 = Zona : indications du valaciclovir ? ⇒ Sujet de plus de 50 ans ; Zona ophtalmique ; Immunodépression
@@ -10686,6 +10720,7 @@ x Le zona s’attrape au contact d’un zona ⇄ Le zona vient du virus déjà p
 ~ Zona du torse ou de l’œil : que sais-tu ?
 ~ Où siège un zona, que faire ? Vrai ou faux ?
 + Des douleurs peuvent durer des mois ⇄ Une cécité est habituelle
+~ Bande de vésicules d’un seul côté : quelles affirmations sont justes ?
 
 @ r61-herp-t-dia1
 = Herpès cutanéomuqueux : vrai ou faux ? ⇒ Évaluer
@@ -10732,6 +10767,7 @@ x Il n’est pas contagieux ⇄ Il est contagieux tant qu’il suinte
 = Associe chaque complication de la varicelle à son terrain ou contexte. ⇒ Surinfection : enfant, AINS ; pneumopathie : adulte, grossesse ; cérébellite : enfant ; Reye : aspirine
 ~ Varicelle qui se complique : chez qui, comment ?
 ~ Relie chaque complication de la varicelle à son terrain.
+~ AINS, aspirine, tabac : quelle complication de la varicelle favorisent-ils ?
 
 @ r61-herp-w-dpz
 = Douleurs post-zostériennes : définition ? ⇒ Douleur persistant plus de 3 mois
@@ -11176,6 +11212,7 @@ x Il n’est pas contagieux ⇄ Il est contagieux tant qu’il suinte
 = Associe chaque test de dépistage du VIH à sa caractéristique. ⇒ ELISA combiné : Ag p24 et Ac, 6 semaines ; TROD et autotest : Ac, 3 mois ; Western blot : confirmation
 ~ Tests du VIH : au bout de combien de temps sont-ils fiables ?
 ~ Relie chaque test du VIH à son délai ou à son usage.
+~ Autotest, Western blot, ELISA : quelle particularité pour chaque test du VIH ?
 
 @ r61-vihi-depistage-strat
 = Dépistage du VIH : vrai ou faux ? ⇒ Au moins une fois dans la vie, répété si risque, sans ordonnance au laboratoire
@@ -13267,6 +13304,7 @@ x La viande cuite les transmet mieux ⇄ Une cuisson suffisante réduit le risqu
 = Associe chaque syndrome à sa présentation ⇒ Dysentérique : selles glairo-sanglantes
 ~ Diarrhée : quel syndrome pour quelles selles ?
 ~ Relie chaque type de selles à son syndrome.
+~ Eau de riz, glaires sanglantes ou selles molles : quel syndrome ?
 
 @ r61-dia-t3-ali1
 = Gastro-entérite de l’enfant : moment de la réalimentation ? ⇒ Précoce, dès la réhydratation faite
@@ -13336,6 +13374,7 @@ x La viande cuite les transmet mieux ⇄ Une cuisson suffisante réduit le risqu
 = Associe la perte de poids au degré de déshydratation de l’enfant ⇒ Plus de 10 % : sévère
 ~ Enfant déshydraté : relie le poids perdu à la gravité.
 ~ Poids perdu en % : quelle déshydratation ?
+~ Bébé de 8 kg pesé à 7,5 : comment qualifier sa déshydratation ?
 
 @ r61-dia-v-atb
 = Antibiothérapie d’une diarrhée aiguë : vrai ou faux ? ⇒ Rarement utile, réservée aux formes sévères
@@ -13749,6 +13788,7 @@ x L’eau pure suffit ⇄ L’eau pure ne suffit pas
 = Antibiotique particulièrement générateur de résistance ou non ? ⇒ Générateurs : amoxicilline-clavulanate, C3G, fluoroquinolones
 ~ Quel antibiotique sélectionne le plus de résistances ?
 ~ Trie les antibiotiques selon leur risque de résistance.
+~ Co-amoxiclav, céfixime, amoxicilline : lequel faut-il épargner ?
 
 @ lot-177-25
 = Règles de bon usage des antibiotiques chez l’adulte ? ⇒ Réévaluation à 48-72 heures ; Spectre le plus étroit possible ; Prélèvements avant traitement
@@ -14352,6 +14392,7 @@ x Une bronchite de l’adulte sain en demande un ⇄ Une bronchite de l’adulte
 ~ Dire au patient ce qu’il reçoit comme rayons : que sais-tu ?
 ~ Examens irradiants : quelle information ? Vrai ou faux ?
 + Les bénéfices et les risques sont expliqués ⇄ Les risques sont tus pour rassurer
+~ Scanner prescrit : bénéfice, dose, grossesse, que dire ? Vrai ou faux ?
 
 @ r61-radp-d-pr1
 = Radioprotection des patients : trois principes ? ⇒ Justification ; Optimisation ; Limitation
@@ -14832,6 +14873,7 @@ x Une exposition ancienne est sans intérêt ⇄ Une exposition ancienne peut su
 ~ DUERP : que sais-tu ?
 ~ Évaluer par écrit les risques d’une entreprise : quelles règles ?
 + Les salariés peuvent le consulter ⇄ Il est secret pour les salariés
+~ Qui rédige, qui lit, quand réviser le DUERP ? Vrai ou faux ?
 
 @ r61-smt-e-fiche1
 = Document du service de santé au travail recensant les risques de l’entreprise ? ⇒ Fiche d’entreprise
@@ -14897,6 +14939,7 @@ x Il prescrit les arrêts maladie ⇄ Le médecin traitant prescrit les arrêts 
 = Classez ces principes de prévention dans l’ordre de priorité du Code du travail. ⇒ Éviter, évaluer, combattre à la source…
 ~ Protéger des salariés : quelle mesure passe avant les autres ?
 ~ Du plus efficace au moins efficace : ordonne les principes de prévention.
+~ Éviter, évaluer, protéger, informer : quelle priorité au travail ?
 
 @ r61-smt-r2-out1
 = Outils du médecin du travail ? ⇒ Visites des lieux de travail ; Mesures de bruit ; Prélèvements atmosphériques ; Examens complémentaires
@@ -15329,6 +15372,7 @@ x Le salarié avance ses frais une fois reconnu ⇄ Les soins sont pris en charg
 = Associe chaque élément d’un tableau de maladie professionnelle à son contenu. ⇒ Désignation de la maladie, délai de prise en charge, liste des travaux
 ~ Tableau de maladie professionnelle : que contient chaque colonne ?
 ~ Relie chaque rubrique d’un tableau à sa définition.
+~ Délai, travaux, désignation : que dit chaque colonne du tableau professionnel ?
 
 @ r61-atmp-n2-ipp1
 = Accident du travail : remettez les étapes dans l’ordre. ⇒ Ordre
@@ -16057,6 +16101,7 @@ x Il suffit pour débuter une désensibilisation ⇄ Il ne suffit pas pour débu
 ~ Allergies respiratoires en France : que sais-tu ?
 ~ Rhinite, asthme : que disent les chiffres ? Vrai ou faux ?
 + Rhinite et asthme sont souvent associés ⇄ Rhinite et asthme s’excluent
+~ Rhinite, acariens, asthme en France : quelles affirmations sont justes ?
 
 @ r61-allg-s-diag1
 = Œil rouge présumé allergique : signe imposant de chercher une autre cause ? ⇒ Baisse d’acuité visuelle
@@ -16515,6 +16560,7 @@ x On peut reprendre le produit une fois guéri ⇄ Reprendre le produit fait rec
 ~ Anaphylaxie : comment la traiter ?
 ~ Choc allergique : tri du vrai et du faux.
 + La voie intramusculaire est choisie ⇄ La voie orale est choisie
+~ Adrénaline, corticoïdes, remplissage : traiter un choc allergique, vrai ou faux ?
 
 @ r61-ur-a3-ao1
 = Angio-œdème : localisation menaçant le pronostic vital ? ⇒ Larynx
@@ -16698,6 +16744,7 @@ x Ils explorent une allergie immédiate ⇄ Ils explorent une allergie retardée
 = Eczéma aigu : remettre les phases évolutives dans l’ordre ⇒ Ordre
 ~ Eczéma aigu : de la rougeur à la peau qui pèle.
 ~ Plaque d’eczéma : dans quel ordre change-t-elle ?
+~ Rouge, vésicules, croûtes : quelle succession dans un eczéma aigu ?
 
 @ r61-ur-r3-tac1
 = Tacrolimus topique à 0,1 % : âge minimal d’utilisation ? ⇒ 16 ans
@@ -16870,11 +16917,13 @@ x Des tests allergologiques sont faits à chaque fois ⇄ Les tests se font si u
 = Associe chaque âge à la topographie de la dermatite atopique. ⇒ Convexités chez le nourrisson, plis ensuite
 ~ Eczéma atopique : où, selon l’âge ?
 ~ Relie chaque âge aux zones touchées par l’eczéma.
+~ Joues, plis, visage : à quel âge l’eczéma atopique y siège-t-il ?
 
 @ r61-ur2-eczema-photo
 = Ordonne les phases d’un eczéma aigu. ⇒ Érythème, vésicules, suintement, croûtes, desquamation
 ~ Quelle suite de lésions dans un eczéma aigu ?
 ~ Eczéma aigu : remets les stades dans l’ordre.
+~ Plaque qui gonfle, suinte puis pèle : quelle succession de lésions ?
 
 @ r61-ur2-patch
 = Tests épicutanés (patch-tests) : vrai ou faux ? ⇒ Batterie standard sous occlusion 48 h, lecture à 48-72 h et J4-J7
@@ -17532,11 +17581,13 @@ x Des tests allergologiques sont faits à chaque fois ⇄ Les tests se font si u
 ~ Lire des EFR : que sais-tu ?
 ~ Obstruction, restriction, réversibilité : vrai ou faux ?
 + Obstruction : VEMS/CVF abaissé ⇄ Obstruction : CPT abaissée
+~ VEMS, CPT, test au bronchodilatateur : quelles affirmations sont justes ?
 
 @ r61-as-l3-exa1
 = Associer chaque signe d’exacerbation d’asthme à sa gravité ⇒ Appariement
 ~ Relie chaque signe de crise d’asthme à sa gravité.
 ~ Modérée, sévère, vitale : que montre chaque signe ?
+~ Parle par mots, thorax silencieux : quelle gravité pour cette crise d’asthme ?
 
 @ r61-as-m-cpl2
 = Décès par asthme en France par an ? ⇒ Environ 900
@@ -18129,6 +18180,7 @@ x On arrête le traitement dès que tout va bien ⇄ Le traitement de fond se po
 = Associe chaque signe d’exacerbation à son niveau de gravité. ⇒ Sévère : parole difficile, FR > 30 ; menace : silence auscultatoire
 ~ Exacerbation d’asthme : légère ou sévère selon quels signes ?
 ~ Relie chaque tableau d’asthme à son niveau.
+~ DEP à 70 % ou à 40 % : quelle exacerbation d’asthme ?
 
 @ r61-as2-pro-demarche
 = Ordonne la démarche devant un asthme suspect d’origine professionnelle. ⇒ Rythme professionnel, DEP sériés, tests allergologiques, déclaration
@@ -18784,6 +18836,7 @@ x On arrête le traitement dès que tout va bien ⇄ Le traitement de fond se po
 = Associez chaque type d’infection récidivante au déficit immunitaire évoqué. ⇒ Infections à Neisseria → complément
 ~ Infections à répétition : quel germe, quel déficit ?
 ~ Relie chaque infection au déficit qu’elle évoque.
+~ Méningocoque, pneumocoque, staphylocoque à répétition : quel déficit immunitaire ?
 
 @ r61-dimm-u2-hyp1
 = Hypogammaglobulinémie : examens de première intention ? ⇒ Protéinurie et albuminémie ; Électrophorèse et immunofixation des protéines ; Anticorps vaccinaux (tétanos, pneumocoque) ; Dosage pondéral des IgG, IgA et IgM
@@ -19139,6 +19192,7 @@ x Le pus aide à trouver le foyer ⇄ Le pus manque, le foyer se cache
 = Associe chaque situation à l’infection opportuniste à craindre. ⇒ Anti-TNF : tuberculose ; VIH CD4 < 200 : pneumocystose ; rituximab : réactivation du VHB ; éculizumab : méningocoque
 ~ Défenses affaiblies : quel microbe selon le cas ?
 ~ Relie chaque déficit à l’infection redoutée.
+~ Anti-TNF, CD4 bas, rituximab : quel microbe profite de la faille ?
 
 @ r61-fimd-v-def
 = Neutropénie fébrile : seuil de polynucléaires neutrophiles ? ⇒ < 500/mm³
@@ -19289,6 +19343,7 @@ x Le pus aide à trouver le foyer ⇄ Le pus manque, le foyer se cache
 = Associe chaque autoanticorps à la maladie qu’il évoque. ⇒ Anti-ADN natif : lupus ; anti-centromère : sclérodermie limitée ; anti-CCP : polyarthrite rhumatoïde
 ~ Quel autoanticorps pour quelle maladie ?
 ~ Relie chaque autoanticorps à son diagnostic.
+~ Anti-ADN, anti-centromère, anti-CCP : quelle maladie auto-immune ?
 
 @ r61-mai-b-aan3
 = AAN à 1/80 chez un sujet âgé asymptomatique : interprétation ? ⇒ Non significatif sans clinique
@@ -19381,6 +19436,7 @@ x Des antinucléaires à 1/80 prouvent un lupus ⇄ Des antinucléaires à 1/80 
 = Associer chaque maladie auto-immune à sa cible. ⇒ Appariement
 ~ Quelle maladie auto-immune attaque quel organe ?
 ~ Relie chaque maladie à l’organe visé.
+~ Basedow, pemphigus, myasthénie : quel tissu est attaqué ?
 
 @ r61-mai-ttt
 = Traitement des maladies auto-immunes systémiques : vrai ou faux ? ⇒ Contrôler les poussées, prévenir les séquelles, limiter l’iatrogénie
@@ -19724,6 +19780,7 @@ x Des antinucléaires à 1/80 prouvent un lupus ⇄ Des antinucléaires à 1/80 
 = Associez chaque examen immunologique à la vascularite qu’il oriente. ⇒ Anti-PR3 → granulomatose avec polyangéite
 ~ Quel test oriente vers quelle vascularite ?
 ~ Relie chaque anticorps à sa vascularite.
+~ Anti-PR3, anti-MPO, cryoglobuline : quelle vascularite soupçonner ?
 
 @ r61-vasc-l-trt1
 = Situation et traitement : appariez. ⇒ Appariement
@@ -19972,6 +20029,7 @@ x Elle laisse des cicatrices ⇄ Elle régresse sans cicatrice
 = Associer chaque atteinte du lupus systémique à sa caractéristique ⇒ Appariement
 ~ Relie chaque atteinte du lupus à son trait.
 ~ Peau, articulations, rein du lupus : quel détail pour chacun ?
+~ Vespertilio, Jaccoud, polyarthrite : quelle particularité pour chaque trait du lupus ?
 
 @ r61-lup-m-hist1
 = Lupus cutané : histologie ? ⇒ Dermite d’interface lichénoïde ; Infiltrat périvasculaire et périannexiel ; Bande lupique
@@ -20360,6 +20418,7 @@ x Il est fait de pustules ⇄ Il ne comporte pas de pustules
 = Associe chaque anomalie biologique à sa signification dans le lupus. ⇒ Anti-ADN natif, anti-Sm, anti-SSA, complément bas
 ~ Lupus : que veut dire chaque anomalie du sang ?
 ~ Relie chaque résultat à ce qu’il indique.
+~ Anti-ADN, anti-Sm, C3 bas : quelle signification chez un lupique ?
 
 @ r61-lup2-evol
 = Atteintes qui font le pronostic du lupus ? ⇒ Atteinte rénale ; Atteinte neurologique centrale ; Infections
@@ -21231,6 +21290,7 @@ x Un arrêt brutal est sans danger ⇄ Un arrêt brutal est dangereux
 = Associe chaque examen à ce qu’il montre dans l’ACG ou la PPR. ⇒ Écho-doppler temporal : halo ; TEP : aortite ; échographie d’épaule : bursite
 ~ Horton et PPR : que montre chaque examen ?
 ~ Relie chaque examen à son résultat dans le Horton ou la PPR.
+~ Halo, aortite, bursite : quel examen de Horton ou de PPR ?
 
 @ r61-acg2-histo
 = Biopsie d’artère temporale : vrai ou faux ? ⇒ Panartérite granulomateuse à cellules géantes, segmentaire
@@ -21257,6 +21317,7 @@ x Un arrêt brutal est sans danger ⇄ Un arrêt brutal est dangereux
 ~ Takayasu : que sais-tu ?
 ~ Maladie « sans pouls » : tri du vrai et du faux.
 + Elle touche l’aorte et ses branches ⇄ Elle touche les veines caves
+~ Femme de 28 ans, un pouls absent : quelles affirmations sont justes ?
 
 @ r61-ppr-def
 = Douleurs inflammatoires bilatérales des épaules et du bassin après 50 ans ? ⇒ Pseudo-polyarthrite rhizomélique
@@ -21636,6 +21697,7 @@ x Le facteur rhumatoïde est très élevé ⇄ Le facteur rhumatoïde est absent
 ~ PR : qui touche-t-elle ? Vrai ou faux ?
 ~ La PR en population : que sais-tu ?
 + Elle touche environ 0,5 % des adultes ⇄ Elle touche environ 10 % des adultes
+~ Femme, âge, fréquence : la polyarthrite en chiffres, vrai ou faux ?
 
 @ edn-196-suivi
 = Suivi d’une polyarthrite rhumatoïde : vrai ou faux ? ⇒ DAS28 tous les 1 à 3 mois jusqu’à la cible, radiographies annuelles, tolérance, comorbidités
@@ -21648,6 +21710,7 @@ x Le facteur rhumatoïde est très élevé ⇄ Le facteur rhumatoïde est absent
 = ACPA ou facteur rhumatoïde ? ⇒ ACPA : très spécifiques, précoces, pronostiques ; FR : peu spécifique
 ~ PR : anti-CCP ou facteur rhumatoïde ? Trie.
 ~ À quel anticorps appartient chaque trait ?
+~ Spécifique, précoce, peu spécifique : quel autoanticorps de la PR ?
 
 @ r61-polyr-ancien
 = Ancienne règle ou règle actuelle ? ⇒ Ancienne : critères 1987, escalade lente, anti-JAK sans réserve ; actuelle : précoce, ciblée
@@ -21849,6 +21912,7 @@ x Le facteur rhumatoïde est très élevé ⇄ Le facteur rhumatoïde est absent
 = Classe les étapes de la stratégie de traitement de la PR. ⇒ Méthotrexate ± corticoïdes courts, réévaluation à 3-6 mois, ciblée biologique ou JAK
 ~ PR : dans quel ordre monter le traitement ?
 ~ Remets en ordre les étapes thérapeutiques de la PR.
+~ PR récente : quel traitement d’abord, lequel en cas d’échec ?
 
 @ r61-polyr-u-main
 = Polyarthrite rhumatoïde évoluée : déformations de la main et du pied ? ⇒ Coup de vent ulnaire ; Touche de piano ; Durillons plantaires
@@ -22224,11 +22288,13 @@ x Une radiographie normale exclut la PR ⇄ Une radiographie normale est fréque
 = Classe la démarche d’examens devant une rachialgie inflammatoire suspecte. ⇒ CRP, radiographie du bassin, IRM sacro-iliaque si normale, HLA-B27 si doute
 ~ Rachialgie inflammatoire : dans quel ordre demander les examens ?
 ~ Remets en ordre le bilan d’une rachialgie inflammatoire.
+~ 25 ans, dos raide au réveil : CRP, radio, IRM, dans quel ordre ?
 
 @ edn-197-reactive
 = Associe chaque forme de spondyloarthrite à son contexte. ⇒ Arthrite réactionnelle : après infection digestive ou urogénitale ; rhumatisme psoriasique : psoriasis ; entéropathique : MICI
 ~ Spondyloarthrite : quelle forme dans quel contexte ?
 ~ Relie chaque contexte à sa forme de spondyloarthrite.
+~ Salmonelle, psoriasis, Crohn : quelle spondyloarthrite ?
 
 @ edn-197-sacroiliite
 = Bras d’entrée des critères ASAS de spondyloarthrite axiale ? ⇒ Rachialgie depuis au moins 3 mois ; Sacro-iliite en imagerie ; HLA-B27 avec deux autres signes
@@ -22245,6 +22311,7 @@ x Une radiographie normale exclut la PR ⇄ Une radiographie normale est fréque
 = Traitement adapté à la forme axiale ou périphérique ? ⇒ Axiale : anti-TNF, anti-IL-17 ; périphérique : aussi méthotrexate, sulfasalazine, infiltrations
 ~ Spondyloarthrite : ce traitement vise-t-il le dos ou les membres ?
 ~ Classe chaque traitement : atteinte du dos ou des membres.
+~ Rachis ou genou gonflé : quel traitement d’une spondyloarthrite ?
 
 @ r61-spa-c-exa1
 = HLA-B27 : vrai ou faux ? ⇒ Vrai/Faux
@@ -22520,6 +22587,7 @@ x Fumer calme l’inflammation ⇄ L’arrêt du tabac est conseillé
 = Associer chaque image rachidienne à sa maladie. ⇒ Appariement
 ~ Colonne : quelle image pour quelle maladie ?
 ~ Relie chaque image vertébrale à son diagnostic.
+~ Pont vertical ou bec horizontal entre vertèbres : quelle maladie ?
 
 @ r61-v70-197-01
 = Sacro-iliite radiographique : critères de quelle ville ? ⇒ New York
@@ -22680,6 +22748,7 @@ x Fumer calme l’inflammation ⇄ L’arrêt du tabac est conseillé
 = Cristal et aspect en lumière polarisée : appariez. ⇒ Appariement
 ~ Cristaux au microscope : lesquels ?
 ~ Relie chaque cristal à son aspect.
+~ Fine aiguille ou petit bâtonnet au microscope : quel cristal ?
 
 @ r61-crist-e-cert1
 = Goutte : examen de certitude ? ⇒ Cristaux d’urate dans le liquide
@@ -22968,6 +23037,7 @@ x Fumer calme l’inflammation ⇄ L’arrêt du tabac est conseillé
 = Associe chaque catégorie des critères de Budapest à un signe. ⇒ Sensitive, vasomotrice, sudomotrice, motrice-trophique
 ~ SDRC : quel signe pour quelle catégorie de Budapest ?
 ~ Relie chaque famille de critères à son signe.
+~ Allodynie, sueur, raideur, température : quelle catégorie de Budapest ?
 
 @ r61-sdrc-ddx
 = Diagnostics à éliminer devant un SDRC du pied ? ⇒ Arthrite septique ; Thrombose veineuse profonde ; Arthrite goutteuse
@@ -23017,6 +23087,7 @@ x Fumer calme l’inflammation ⇄ L’arrêt du tabac est conseillé
 = Associe chaque forme de SDRC à son contexte. ⇒ Épaule-main, hanche de la grossesse, enfant
 ~ Relie chaque SDRC à la situation qui le provoque.
 ~ Épaule, hanche, main : quel contexte de SDRC ?
+~ AVC, grossesse, adolescence : quel SDRC en découle ?
 
 @ r61-sdrc-i-epi1
 = SDRC : mécanismes ? ⇒ Inflammation neurogène ; Dysfonction du système nerveux autonome ; Sensibilisation centrale ; Réorganisation corticale
@@ -23033,6 +23104,7 @@ x Fumer calme l’inflammation ⇄ L’arrêt du tabac est conseillé
 = Associe chaque imagerie à son aspect dans le SDRC. ⇒ Radio : déminéralisation ; scintigraphie : hyperfixation ; IRM : œdème
 ~ SDRC : que montre chaque image ?
 ~ Radio, scintigraphie, IRM : relie à l’aspect du SDRC.
+~ Os moucheté, fixation, œdème médullaire : quel examen montre quoi dans le SDRC ?
 
 @ r61-sdrc-m-for1
 = SDRC : formes cliniques ? ⇒ Ostéoporose transitoire de hanche ; Forme pseudo-inflammatoire ; Forme dystrophique ; Douleurs chroniques
@@ -23133,6 +23205,7 @@ x Un membre douloureux doit rester immobile ⇄ Le membre se remue dès que poss
 = Ancienne règle ou règle actuelle ? Range chaque énoncé sur le SDRC. ⇒ Ancien : algodystrophie, calcitonine ; actuel : Budapest, rééducation
 ~ Algodystrophie : cette règle est-elle encore valable ?
 ~ SDRC : classe chaque phrase, avant ou maintenant.
+~ Calcitonine, immobilisation, critères de Budapest : le SDRC d’hier ou d’aujourd’hui ?
 
 @ r61-sdrc-ttt
 = Principes de prise en charge du SDRC ? ⇒ Kinésithérapie sous le seuil de la douleur ; Antalgiques adaptés ; Soutien psychologique
@@ -23152,6 +23225,7 @@ x Les corticoïdes au long cours sont la règle ⇄ Les corticoïdes au long cou
 = Associe chaque type de SDRC à sa définition. ⇒ Type 1 : sans lésion nerveuse ; type 2 : avec
 ~ SDRC : type 1 ou type 2 ?
 ~ Relie chaque type de SDRC à ce qui le définit.
+~ Nerf lésé ou nerf intact : quel type de SDRC ?
 
 @ r61-sdrc-v-budapest
 = Critères diagnostiques cliniques du syndrome douloureux régional complexe ? ⇒ Critères de Budapest
@@ -23659,6 +23733,7 @@ x Un liquide clair prouve l’infection ⇄ Un liquide trouble fait craindre l�
 = Associer chaque tuméfaction à son diagnostic ⇒ Appariement
 ~ Bosse près d’une articulation : laquelle est-ce ?
 ~ Relie chaque localisation à sa lésion.
+~ Gonflement sur une bourse, un tendon ou tout le mollet : quel diagnostic ?
 
 @ r61-epan-i3-infl1
 = Liquide articulaire inflammatoire : grandes causes ? ⇒ Arthrite septique ; Arthrite microcristalline ; Spondyloarthrite
@@ -23719,6 +23794,7 @@ x Un liquide clair prouve l’infection ⇄ Un liquide trouble fait craindre l�
 = Associer chaque diagnostic différentiel d’épanchement à son indice. ⇒ Appariement
 ~ Pas un épanchement : quel indice pour quelle lésion ?
 ~ Relie chaque indice à la lésion périarticulaire.
+~ Genou enflé sans épanchement : bourse, tendon ou peau en cause ?
 
 @ r61-epan-u2-liq1
 = Associer chaque caractéristique au liquide articulaire mécanique ou inflammatoire. ⇒ Appariement
@@ -24236,6 +24312,7 @@ x La contagion commence avec l’éruption ⇄ La contagion précède l’érupt
 x La transmission est interhumaine ⇄ La transmission se fait par aérosols d’eau
 x L’amoxicilline est active ⇄ Une fluoroquinolone est active
 + Déclaration obligatoire ⇄ Déclaration réservée aux cas groupés
+~ Climatisation, sodium bas, macrolide : légionellose, vrai ou faux ?
 
 @ r61-grip-c3-ains1
 = Grippe : paracétamol, aspirine et antibiotiques, vrai ou faux ? ⇒ Vrai/Faux
@@ -24281,6 +24358,7 @@ x Une PCR est requise pour le diagnostic ⇄ Le diagnostic est clinique
 x Ils apparaissent dès la première crise ⇄ Ils apparaissent après des années d’hyperuricémie
 x Ils sont irréversibles sous traitement ⇄ Ils régressent sous traitement hypouricémiant
 + Le pavillon de l’oreille est un siège ⇄ La paume est le siège habituel
+~ Pavillon de l’oreille et coudes bosselés : le tophus, vrai ou faux ?
 
 @ r61-fimd-k3-nf1
 = Seuils de fièvre et de PNN de la neutropénie fébrile : vrai ou faux ? ⇒ Vrai/Faux
@@ -24311,6 +24389,7 @@ x Ils sont irréversibles sous traitement ⇄ Ils régressent sous traitement hy
 ~ Genou gonflé, quelles images ? Vrai ou faux ?
 ~ Articulation enflée depuis peu, l’imagerie : vrai ou faux ?
 + Un liseré calcique oriente vers une chondrocalcinose ⇄ Un liseré calcique oriente vers une arthrite septique
+~ Radio, échographie, IRM d’un genou enflé : vrai ou faux ?
 
 @ r61-ist-c3-coll1
 = Vaccination HPV au collège : vrai ou faux ? ⇒ Vrai/Faux
@@ -24397,6 +24476,7 @@ x La sérologie est négative dans l’abcès du foie ⇄ La sérologie est posi
 ~ Qui vacciner contre les papillomavirus ? Vrai ou faux ?
 ~ Vaccin HPV, les règles en France : vrai ou faux ?
 + La vaccination débute à 11 ans ⇄ La vaccination débute à 16 ans
+~ Sexe, âge, rattrapage : le vaccin HPV, vrai ou faux ?
 
 @ r61-grip-m3-dg1
 = Diagnostic de la grippe : vrai ou faux ? ⇒ Vrai/Faux
@@ -24404,6 +24484,7 @@ x La sérologie est négative dans l’abcès du foie ⇄ La sérologie est posi
 ~ Fièvre brutale et courbatures en janvier : vrai ou faux ?
 + Le début est brutal ⇄ Le début est progressif sur 10 jours
 + En épidémie, le diagnostic est clinique ⇄ En épidémie, une PCR est faite à chaque malade
+~ Test, sujet âgé, toux : affirmer une grippe, vrai ou faux ?
 
 @ r61-vasc-m3-def1
 = Définition des vascularites systémiques : vrai ou faux ? ⇒ Vrai/Faux
@@ -24424,6 +24505,7 @@ x La sérologie est négative dans l’abcès du foie ⇄ La sérologie est posi
 ~ Fièvre chez un porteur de chambre implantable : vrai ou faux ?
 ~ Voie veineuse centrale infectée : vrai ou faux ?
 + Des hémocultures sont prises sur la voie et en périphérie ⇄ Des hémocultures sont prises sur la voie seule
+~ Frissons au branchement de la perfusion : le cathéter, vrai ou faux ?
 
 @ r61-ist-m3-hpv1
 = Infections à HPV : vrai ou faux ? ⇒ Vrai/Faux
@@ -24438,6 +24520,7 @@ x La sérologie est négative dans l’abcès du foie ⇄ La sérologie est posi
 ~ Traiter un DICV : vrai ou faux ?
 ~ Déficit en anticorps de l’adulte, les soins : vrai ou faux ?
 + L’IgG résiduelle guide la dose ⇄ L’IgE totale guide la dose
+~ Immunoglobulines à vie, vaccins, domicile : le DICV, vrai ou faux ?
 
 @ r61-palu-s2-src1
 = Sources d’information sur les zones d’endémie : vrai ou faux ? ⇒ Vrai/Faux
@@ -24453,6 +24536,7 @@ x Le ministère du Tourisme rédige les conseils ⇄ Santé publique France diff
 ~ MNI traitée par erreur par pénicilline A : vrai ou faux ?
 x Un antihistaminique au long cours est requis ⇄ L’éruption régresse seule à l’arrêt
 x L’éruption survient en moins d’une heure ⇄ L’éruption survient après quelques jours
+~ MNI et amoxicilline : que vaut cette éruption ? Vrai ou faux ?
 
 @ r61-exan-k3-mni1
 = Angine à EBV de l’adulte jeune, éruption et rate : vrai ou faux ? ⇒ Vrai/Faux
@@ -24460,6 +24544,7 @@ x L’éruption survient en moins d’une heure ⇄ L’éruption survient aprè
 ~ Fièvre, gros ganglions et angine traînante : vrai ou faux ?
 + Le sport de contact est suspendu ⇄ Le sport de contact est encouragé
 + Une asthénie peut durer des semaines ⇄ La guérison est complète en 3 jours
+~ Rate, éruption, fatigue à 20 ans : la mononucléose, vrai ou faux ?
 
 @ r61-exan-l3-b19
 = Mégalérythème épidémique (parvovirus B19) : vrai ou faux ? ⇒ Vrai/Faux
@@ -24467,6 +24552,7 @@ x L’éruption survient en moins d’une heure ⇄ L’éruption survient aprè
 ~ Cinquième maladie éruptive : vrai ou faux ?
 + La femme enceinte exposée est surveillée ⇄ La femme enceinte exposée est vaccinée
 + L’éruption est en dentelle sur les membres ⇄ L’éruption est vésiculeuse sur le cuir chevelu
+~ Parvovirus B19 : fœtus, globules rouges, école, vrai ou faux ?
 
 @ edn-185-01-v58
 = Réaction inflammatoire : vrai ou faux ? ⇒ Réponse de défense non spécifique à une agression
@@ -24479,6 +24565,7 @@ x L’éruption survient en moins d’une heure ⇄ L’éruption survient aprè
 ~ Bien utiliser son inhalateur : vrai ou faux ?
 ~ Spray, poudre, chambre d’inhalation : vrai ou faux ?
 + Un aérosol doseur s’agite avant usage ⇄ Un inhalateur de poudre se vide par une inspiration lente
+~ Rincer la bouche, agiter, inspirer : l’inhalateur, vrai ou faux ?
 
 @ r61-tbc-m3-ex1
 = Examens d’une tuberculose pulmonaire : vrai ou faux ? ⇒ Vrai/Faux
@@ -24493,12 +24580,14 @@ x L’éruption survient en moins d’une heure ⇄ L’éruption survient aprè
 ~ Allergie oculaire sévère de l’enfant : vrai ou faux ?
 x Un collyre corticoïde s’utilise sans suivi ⇄ Un collyre corticoïde expose au glaucome
 x La forme vernale touche surtout la femme âgée ⇄ La forme vernale touche surtout le garçon
+~ Garçon de 9 ans, printemps, collyre à la cortisone : vrai ou faux ?
 
 @ r61-teta-immunite
 = Tétanos et immunité : vrai ou faux ? ⇒ Maladie non immunisante, vacciner après guérison ; protection par anticorps antitoxine
 ~ Protection contre le tétanos : vrai ou faux ?
 ~ Clostridium tetani et défenses : vrai ou faux ?
 + Un rappel est fait tous les 20 ans chez l’adulte ⇄ Un rappel est fait tous les 5 ans chez l’adulte
+~ Guérir du tétanos protège-t-il ? Vrai ou faux ?
 
 @ r61-crist-i3-sept1
 = Exclusion d’une arthrite septique : vrai ou faux ? ⇒ Vrai/Faux
@@ -24506,12 +24595,14 @@ x La forme vernale touche surtout la femme âgée ⇄ La forme vernale touche su
 ~ Arthrite aiguë, écarter un germe : vrai ou faux ?
 + La culture est demandée même si cristaux ⇄ La culture est inutile si cristaux
 + Un corticoïde local attend la culture ⇄ Un corticoïde local est injecté d’emblée
+~ Cristaux vus : peut-on oublier l’infection ? Vrai ou faux ?
 
 @ r61-eaux-tiac-signalement
 = Vrai ou faux sur le signalement d’une suspicion de TIAC ? ⇒ Déclaration obligatoire à l’ARS sans délai
 ~ Cantine et malades en série, alerter qui et quand ? Vrai ou faux ?
 ~ Prévenir l’ARS d’une intoxication collective : vrai ou faux ?
 + Un médecin de ville peut la signaler ⇄ La victime doit la signaler elle-même
+~ Douze malades après un banquet : prévenir l’ARS, vrai ou faux ?
 
 @ edn-196-methotrexate
 = Traitement de fond de première intention de la polyarthrite rhumatoïde ? ⇒ Méthotrexate
@@ -24718,16 +24809,19 @@ x La forme vernale touche surtout la femme âgée ⇄ La forme vernale touche su
 = Maladie auto-immune spécifique d’organe ou systémique ? ⇒ Organe : thyroïdite, diabète de type 1, Biermer ; systémique : lupus, Sjögren, sclérodermie
 ~ Auto-immunité : un seul organe visé ou plusieurs ?
 ~ Trie ces maladies auto-immunes selon leur étendue.
+~ Hashimoto, lupus, myasthénie : un organe ou tout le corps ?
 
 @ edn-184-03-v58
 = Range chaque situation : accident de trajet ou non ? ⇒ Trajet normal domicile-travail ou travail-restaurant
 ~ Accident sur la route du travail : reconnu ou non ?
 ~ Pour l’Assurance maladie, est-ce un accident de trajet ?
+~ Chute entre maison et bureau : accident de trajet, oui ou non ?
 
 @ lot-177-31
 = Antibiotique indiqué ou non chez l’enfant ? ⇒ Pas d’antibiotique : rhinopharyngite, bronchiolite, OMA congestive, angine TDR négatif
 ~ Enfant infecté : faut-il un antibiotique ?
 ~ Trie ces infections de l’enfant selon le besoin d’antibiotique.
+~ Otite, rhume, angine de l’enfant : prescrire un antibiotique ou s’abstenir ?
 
 @ r61-sdrc-phases
 = Range chaque signe : phase chaude ou phase froide ? ⇒ Chaude : œdème, rougeur, chaleur ; froide : pâleur, rétraction
@@ -24738,6 +24832,7 @@ x La forme vernale touche surtout la femme âgée ⇄ La forme vernale touche su
 = Classez chaque caractéristique : prothèse mécanique ou bioprothèse ? ⇒ Anticoagulation à vie → mécanique
 ~ Valve cardiaque : métal ou tissu animal ?
 ~ Trie les traits des deux types de prothèse valvulaire.
+~ Clic, AVK à vie, usure : quelle prothèse de valve ?
 
 @ r61-dimm-acquis
 = Classez chaque déficit : acquis (secondaire) ou héréditaire (primitif) ? ⇒ Infection par le VIH → acquis
@@ -24749,6 +24844,7 @@ x La forme vernale touche surtout la femme âgée ⇄ La forme vernale touche su
 = Vaccin contre-indiqué ou autorisé si VIH avec CD4 à 150 ? ⇒ Contre-indiqués : vivants (BCG, ROR, varicelle, fièvre jaune) ; autorisés : inactivés
 ~ CD4 très bas : quels vaccins restent possibles ?
 ~ Patient VIH immunodéprimé : trie les vaccins.
+~ VIH avec CD4 à 150 : ce vaccin est-il permis ?
 
 @ r61-grip-examens
 = Examen virologique indiqué ou non ? ⇒ Indiqué : hospitalisé, grave, immunodéprimé, cas groupés ; non : grippe simple
@@ -24777,36 +24873,43 @@ x La forme vernale touche surtout la femme âgée ⇄ La forme vernale touche su
 = Spondyloarthrite axiale : ordre d’apparition des signes radiographiques vertébraux ⇒ Ordre
 ~ Rachis d’une spondylarthrite : quelles images d’abord, puis ensuite ?
 ~ De l’enthésite à l’ankylose : remets les signes vertébraux dans l’ordre.
+~ Coin vertébral qui s’érode puis se soude : quelle chronologie à la radio ?
 
 @ r61-exan-z2-ros1
 = Ordonner les phases de l’exanthème subit. ⇒ Ordre
 ~ Roséole du nourrisson : quelle chronologie des signes ?
 ~ HHV-6 à 10 mois : remets les phases dans l’ordre.
+~ Fièvre à 40 °C puis taches roses : quelle succession chez ce bébé ?
 
 @ r61-ei-m3-hcn1
 = Endocardite à hémocultures négatives : remettre la démarche dans l’ordre ⇒ Ordre
 ~ Végétation mais cultures stériles : quelle suite d’enquête ?
 ~ Endocardite sans germe : remets les étapes dans l’ordre.
+~ Six flacons stériles, valve infectée : que chercher d’abord, puis ensuite ?
 
 @ r61-hst-expositions
 = Associez chaque exposition professionnelle à la maladie qu’elle provoque. ⇒ Amiante → mésothéliome
 ~ Métier et maladie : quel toxique donne quoi ?
 ~ Au travail, relie chaque agent à sa conséquence.
+~ Amiante, bois, benzène : quelle maladie chez le travailleur ?
 
 @ r61-ioa-entites
 = Associe chaque infection ostéo-articulaire à sa définition. ⇒ Arthrite septique, spondylodiscite, ostéomyélite, ostéite
 ~ Os, articulation, disque : quel nom pour quelle infection ?
 ~ Relie chaque infection de l’appareil locomoteur à son siège.
+~ Arthrite, ostéite, spondylodiscite : quel siège pour chaque infection ?
 
 @ r61-smt-niveaux
 = Associez chaque action à son niveau de prévention. ⇒ Capotage d’une machine → primaire
 ~ Santé au travail : primaire, secondaire ou tertiaire ?
 ~ Relie chaque mesure en entreprise à son niveau de prévention.
+~ Retirer un solvant, dépister, réinsérer : quel niveau de prévention au travail ?
 
 @ r61-as2-metiers
 = Associe chaque métier à l’agent responsable d’asthme professionnel. ⇒ Boulanger, coiffeur, nettoyage, peintre, soignant, menuisier
 ~ Asthme au travail : quel produit pour quel métier ?
 ~ Relie chaque professionnel à l’allergène en cause.
+~ Boulanger, coiffeur, peintre : quelle substance les fait siffler ?
 
 @ r61-vihi-io-cd4
 = Associe chaque infection opportuniste au seuil de CD4 habituel. ⇒ Tuberculose : tout seuil ; pneumocystose : < 200 ; toxoplasmose, cryptococcose : < 100 ; CMV : < 50
@@ -24817,11 +24920,13 @@ x La forme vernale touche surtout la femme âgée ⇄ La forme vernale touche su
 = Durée de diarrhée et qualification : appariez. ⇒ Appariement
 ~ Diarrhée : relie l’ancienneté au terme exact.
 ~ Depuis combien de temps ? Quel qualificatif pour cette diarrhée ?
+~ Trois jours, trois semaines, trois mois : comment qualifier la diarrhée ?
 
 @ r61-exan-types
 = Associe chaque type d’exanthème à sa description. ⇒ Morbilliforme : maculopapules avec peau saine ; roséoliforme : macules rosées pâles ; scarlatiniforme : nappe sans peau saine
 ~ Éruptions fébriles : quel aspect, quel nom ?
 ~ Relie chaque adjectif d’exanthème à son aspect.
+~ Peau saine entre les taches ou nappes continues : quel type d’éruption ?
 
 @ r61-eaux-tiac-agents
 = Associez chaque agent de TIAC à son tableau ou aliment typique. ⇒ Staphylocoque doré → vomissements en 2 à 4 h
@@ -24833,11 +24938,13 @@ x La forme vernale touche surtout la femme âgée ⇄ La forme vernale touche su
 = Associe chaque microcristal à la maladie qu’il provoque. ⇒ Urate de sodium : goutte ; pyrophosphate de calcium : chondrocalcinose ; apatite : tendinopathie calcifiante
 ~ Microscope et articulations : quel cristal, quelle maladie ?
 ~ Relie chaque dépôt cristallin à sa conséquence.
+~ Aiguilles ou parallélépipèdes : quelle arthrite pour quel cristal ?
 
 @ edn-189-05-v58
 = Associez chaque traitement au risque infectieux spécifique. ⇒ Anti-TNF → réactivation tuberculeuse
 ~ Immunosuppresseurs : quelle infection craindre avec chacun ?
 ~ Relie chaque traitement à son danger infectieux.
+~ Anti-TNF, rituximab, éculizumab : quel microbe surveiller ?
 
 @ r61-zoo-x2-gri1
 = Maladie des griffes du chat : vrai ou faux ? ⇒ Vrai/Faux
@@ -24853,6 +24960,7 @@ x L’abattage de l’animal est requis ⇄ Le traitement de l’animal contre l
 ~ SpA : à quel âge et chez qui ? Vrai ou faux ?
 ~ Spondyloarthrites, fréquence et terrain : vrai ou faux ?
 + Un antécédent familial est fréquent ⇄ Une consanguinité est fréquente
+~ Âge, sexe, délai avant le diagnostic : la SpA, vrai ou faux ?
 
 @ r61-herp-c3-muq1
 = Éruption de varicelle : vrai ou faux ? ⇒ Vrai/Faux
@@ -24860,6 +24968,7 @@ x L’abattage de l’animal est requis ⇄ Le traitement de l’animal contre l
 ~ Enfant couvert de boutons qui grattent, à différents stades : vrai ou faux ?
 + Le prurit est habituel ⇄ Le prurit écarte ce diagnostic
 + L’incubation dure environ 14 jours ⇄ L’incubation dure 2 jours
+~ Bouche, cuir chevelu, plusieurs âges de lésions : la varicelle, vrai ou faux ?
 
 @ r61-tbc-n3-cli1
 = Tuberculose pulmonaire maladie : présentation, vrai ou faux ? ⇒ Vrai/Faux
@@ -24867,6 +24976,7 @@ x L’abattage de l’animal est requis ⇄ Le traitement de l’animal contre l
 ~ BK pulmonaire, comment se présente-t-il ? Vrai ou faux ?
 + Les lobes supérieurs sont souvent atteints ⇄ Les bases sont souvent atteintes
 + Une hémoptysie est possible ⇄ Une hémoptysie écarte le diagnostic
+~ Sueurs, durée des signes, auscultation : la tuberculose, vrai ou faux ?
 
 @ r61-dia-l3-urg1
 = Diarrhée aiguë et situations urgentes : vrai ou faux ? ⇒ Vrai/Faux
@@ -24882,6 +24992,7 @@ x L’abattage de l’animal est requis ⇄ Le traitement de l’animal contre l
 ~ Inflammation locale et générale : vrai ou faux ?
 x L’albumine augmente ⇄ L’albumine diminue
 x La VS est la première à s’élever ⇄ La CRP s’élève en quelques heures
+~ Signes locaux, globules, CRP : l’organisme en inflammation, vrai ou faux ?
 
 @ r61-zoo-lyme-transmission
 = Transmission de la borréliose de Lyme : vrai ou faux ? ⇒ Tique Ixodes, risque croissant avec durée d’attachement
@@ -28818,11 +28929,13 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Associez chaque parasite à son mode de contamination. ⇒ Taenia saginata → viande de bœuf mal cuite
 ~ Parasites digestifs : comment s’attrape chacun ?
 ~ Reliez le parasite à la façon de le contracter.
+~ Bœuf cru, pieds nus, eau souillée : quel parasite attrape-t-on ?
 
 @ r61-radp-unites
 = Associez chaque grandeur à son unité. ⇒ Dose efficace → sievert
 ~ Gray, sievert, becquerel : pour mesurer quoi ?
 ~ Rayonnements : quelle unité pour chaque grandeur ?
+~ Dose, activité, effet biologique : gray, sievert ou becquerel ?
 
 @ r61-ist-col
 = Associe chaque âge au test de dépistage du col ⇒ 30 à 65 ans : test HPV tous les 5 ans
@@ -28833,56 +28946,67 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Associe chaque microcristal à son terrain typique. ⇒ Urate : homme 40-60 ans, syndrome métabolique ; PPCa : sujet âgé ; apatite : femme 40-60 ans, épaule
 ~ Arthropathies microcristallines : quel patient pour quel cristal ?
 ~ Reliez chaque cristal à son profil de malade.
+~ Quinquagénaire obèse, femme de 80 ans : quel cristal dans l’articulation ?
 
 @ r61-ei-n3-emb1
 = Associer chaque endocardite à sa localisation embolique typique ⇒ Appariement
 ~ Endocardite droite ou gauche : où vont les emboles ?
 ~ Reliez l’endocardite à la cible de ses emboles.
+~ Tricuspide ou mitrale infectée : poumon, cerveau ou rate touché ?
 
 @ r61-ist-hpv
 = Associe chaque type d’HPV à sa manifestation ⇒ HPV 6 et 11 : condylomes
 ~ HPV : quel type pour quelle lésion ?
 ~ Reliez le papillomavirus à ce qu’il provoque.
+~ HPV 6, 11, 16, 18 : verrue génitale ou cancer ?
 
 @ r61-sep3-d3-src1
 = Foyer infectieux et geste de contrôle : appariez. ⇒ Appariement
 ~ Sepsis : quel geste pour quel foyer ?
 ~ Contrôler la source : quel geste selon l’infection ?
+~ Rein bouché, péritonite, fasciite : comment supprimer la source du sepsis ?
 
 @ r61-ist-d3-ure1
 = Tableau d’urétrite et germe probable : appariez. ⇒ Appariement
 ~ Urétrite : quel germe selon le tableau ?
 ~ Écoulement urétral : reliez aspect et germe.
+~ Pus abondant ou goutte claire du matin : quel germe d’urétrite ?
 
 @ lot-177-18
 = Associe chaque situation à l’antiviral adapté. ⇒ Encéphalite herpétique : aciclovir IV ; zona : valaciclovir ; HSV résistant : foscarnet
 ~ Infection virale : quel antiviral ?
 ~ Reliez la situation à l’antiviral à prescrire.
+~ Encéphalite, zona de l’œil, virus résistant : quel antiviral choisir ?
 
 @ r61-dia-m3-inc1
 = Associer chaque tableau de diarrhée aiguë à son orientation ⇒ Appariement
 ~ Diarrhée aiguë : à quoi fait penser chaque tableau ?
 ~ Reliez les circonstances de diarrhée à la cause.
+~ Buffet, voyage, antibiotique récent : à quelle diarrhée penser ?
 
 @ r61-dia-orient
 = Associe chaque contexte à l’agent le plus probable ⇒ Antibiotique récent : C. difficile
 ~ Diarrhée : quel germe dans quel contexte ?
 ~ Reliez le contexte de diarrhée à son agent.
+~ Poulet rosé, mayonnaise, antibiotique ou vomissements en 3 heures : quel agent ?
 
 @ r61-dia-z2-inc1
 = Associer chaque toxi-infection à son incubation. ⇒ Appariement
 ~ Toxi-infection alimentaire : en combien de temps ?
 ~ Quel délai d’incubation pour chaque germe alimentaire ?
+~ Une heure, une nuit, deux jours : quel germe du repas est en cause ?
 
 @ r61-icut-x2-imp1
 = Associer chaque forme d’impétigo à son aspect. ⇒ Appariement
 ~ Impétigo : quel aspect selon la forme ?
 ~ Impétigos : que voit-on dans chacun ?
+~ Croûtes couleur miel, bulles flasques ou eczéma surinfecté : quelle forme d’impétigo ?
 
 @ r61-bcm-c3-ped1
 = Âge et germe de bactériémie typique : appariez. ⇒ Appariement
 ~ Enfant bactériémique : quel germe à quel âge ?
 ~ Reliez l’âge de l’enfant au germe sanguin.
+~ Nouveau-né, nourrisson, toxicomane : quel germe dans son sang ?
 
 @ r61-bcm-germes
 = Associe chaque porte d’entrée au germe le plus probable. ⇒ Urinaire : E. coli ; cutanée : S. aureus ; dentaire : streptocoques oraux
@@ -28894,6 +29018,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Associe chaque outil de prévention du VIH à son principe. ⇒ PrEP : avant exposition ; TPE : dans les 48 h ; TasP : charge virale indétectable
 ~ VIH : comment agit chaque outil de prévention ?
 ~ PrEP, TPE, TasP : quel principe ?
+~ Avant, juste après ou chez le partenaire traité : quel outil contre le VIH ?
 
 @ edn-171-11-v58
 = Associez chaque situation à son traitement. ⇒ Gale commune de l’adulte → ivermectine J1 et J7
@@ -28919,6 +29044,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Associer chaque IST documentée à son traitement ⇒ Appariement
 ~ IST prouvée : quel antibiotique ?
 ~ Gonocoque, Chlamydia, syphilis : quel traitement ?
+~ Ceftriaxone, doxycycline, injections répétées : pour quelle IST ?
 
 @ r61-tbc-toxicite
 = Associe chaque antituberculeux à son effet indésirable caractéristique. ⇒ Isoniazide : neuropathie ; rifampicine : inducteur, urines orange ; pyrazinamide : hyperuricémie ; éthambutol : névrite optique
@@ -30093,16 +30219,19 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Signe local ou systémique d’inflammation ? ⇒ Fièvre : systémique
 ~ Inflammation : classe chaque signe en local ou systémique.
 ~ Signes de l’inflammation : au foyer ou dans tout l’organisme ?
+~ Rougeur, fièvre, CRP : inflammation du foyer ou de tout l’organisme ?
 
 @ r61-epan-liquide
 = Caractère d’un liquide articulaire mécanique ou inflammatoire ? ⇒ Mécanique : < 2 000 éléments, visqueux ; inflammatoire : > 2 000, polynucléaires
 ~ Ponction articulaire : liquide mécanique ou inflammatoire ?
 ~ À quel type de liquide articulaire appartient chaque caractère ?
+~ 600 ou 20 000 éléments, clair ou trouble : quel liquide articulaire ?
 
 @ r61-fimd-vaccins
 = Chez l’immunodéprimé sévère : vaccin recommandé ou contre-indiqué ? ⇒ Recommandés : grippe, pneumocoque, Covid, zona inactivé ; contre-indiqués : vaccins vivants
 ~ Déficit immunitaire sévère : quels vaccins sont permis ?
 ~ Immunodépression sévère : vaccin à faire ou à proscrire ?
+~ Greffé sous traitement lourd : grippe, ROR, pneumocoque, lesquels injecter ?
 
 @ r61-herp-vaccins
 = Indication du vaccin varicelle ou du vaccin zona ? ⇒ Varicelle : non immuns exposés ; zona (Shingrix) : à partir de 65 ans et immunodéprimés
@@ -30114,6 +30243,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Amoebose intestinale ou hépatique ? ⇒ Fièvre et hépatomégalie douloureuse : hépatique
 ~ Amibes : atteinte du côlon ou du foie ?
 ~ À quelle amoebose appartient chaque signe, intestinale ou hépatique ?
+~ Selles sanglantes ou fièvre avec gros foie : quelle amoebose ?
 
 @ r61-herp-varicelle-zona
 = Primo-infection ou réactivation ? ⇒ Primo-infection : varicelle, gingivostomatite ; réactivation : zona, herpès labial récurrent
@@ -30251,6 +30381,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Classe les étapes physiopathologiques du tétanos. ⇒ Spores dans la plaie, germination, tétanospasmine, migration nerveuse, blocage des inhibitions
 ~ Tétanos : de la plaie aux contractures, quelles étapes ?
 ~ Ordonne le trajet de la toxine tétanique depuis la plaie.
+~ Spore, toxine, nerf, moelle : comment progresse le tétanos ?
 
 @ r61-herp-phases
 = Classe les phases de l’infection à herpèsvirus. ⇒ Primo-infection, latence, réactivation
@@ -34578,6 +34709,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quel asthme explorer par un relevé du débit de pointe au travail ?
 ~ Boulanger, nez qui coule puis sifflements, bien au mois d’août : quel diagnostic ?
 - Asthme cardiaque / Asthme allergique aux chats / Trachéomalacie
+~ Peintre au pistolet essoufflé du lundi au vendredi : quel diagnostic ?
 
 @ r61-v71-188-27
 = Carrossier asthmatique : quel agent chimique suspecter ? ⇒ Isocyanates
@@ -34662,12 +34794,14 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quel mot dit la destruction des hépatocytes au laboratoire ?
 ~ ALAT à 2 400, PAL presque normales : quel profil ?
 - Dénutrition / Rétention / Inflammation
+~ ALAT et ASAT très élevées : quel terme décrit ce bilan ?
 
 @ r61-v71-167-27
 = Ictère fébrile, ALAT à 1 800, foie sain auparavant : quel diagnostic ? ⇒ Hépatite aiguë
 ~ Quel diagnostic évoque une cytolyse majeure et récente ?
 ~ Fatigue, dégoût du tabac, urines foncées, retour d’Égypte : quel diagnostic ?
 - Lithiase / Gilbert / Hépatocarcinome
+~ Jaunisse apparue en une semaine chez un voyageur : quelle maladie du foie ?
 
 @ r61-v71-167-28
 = Quel antibiotique courant provoque le plus d’atteintes hépatiques ? ⇒ Amoxicilline-acide clavulanique
@@ -34722,6 +34856,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Écrire au médecin du travail : quelle condition respecter ?
 ~ Caissière épileptique, le généraliste veut prévenir le médecin du travail : que lui faut-il ?
 - Accord de la CPAM / Copie au maire / Décision du juge
+~ Poste à adapter, deux médecins : quelle condition pour se parler ?
 
 @ r61-v71-184-02
 = Salarié déclaré inapte à son poste : que doit chercher l’employeur ? ⇒ Un reclassement

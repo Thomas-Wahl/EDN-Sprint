@@ -934,6 +934,7 @@ x Une primo-infection par le VIH est hors de cause ⇄ Une primo-infection par l
 = Associe chaque test à ce qu’il explore. ⇒ Cover test : déviation ; Lancaster : cartographie ; verre rouge : images
 ~ Strabisme et diplopie : que cherche chaque test ?
 ~ Relie chaque test oculomoteur à son but.
+~ Cover test, Lancaster, verre rouge : à quoi sert chacun ?
 
 @ r61-dipl-anevrisme
 = III droit douloureux brutal avec mydriase : cause à éliminer ? ⇒ Anévrisme carotido-communicant
@@ -1072,6 +1073,7 @@ x Une primo-infection par le VIH est hors de cause ⇄ Une primo-infection par l
 = Atteinte extrinsèque ou intrinsèque du III ? ⇒ Extrinsèque : muscles oculaires, paupière ; intrinsèque : pupille, accommodation
 ~ III : muscles de l’œil ou pupille ? Trie.
 ~ Classe chaque signe du III : dehors ou dedans.
+~ Paupière, muscles ou mydriase : quelle partie du III est touchée ?
 
 @ r61-dipl-t3-iii1
 = Paralysie complète du III : muscles oculomoteurs dont l’action est conservée ? ⇒ Droit latéral ; Oblique supérieur
@@ -1717,6 +1719,7 @@ x Le diabète protège du III ⇄ Le diabète peut léser le III en épargnant l
 = Associe chaque profil de vertige à sa cause typique ⇒ Appariement profils et causes
 ~ Durée et déclencheur du vertige : quelle maladie ?
 ~ Relie chaque type de vertige à son diagnostic.
+~ Secondes, heures ou jours : quelle maladie donne ce vertige ?
 
 @ r61-vert-d3-nys1
 = Nystagmus : caractères évoquant une origine centrale ? ⇒ Vertical pur ; Changeant de sens selon le regard ; Non inhibé par la fixation
@@ -1728,6 +1731,7 @@ x Le diabète protège du III ⇄ Le diabète peut léser le III en épargnant l
 = Range chaque plainte : vertige vrai ou faux vertige ? ⇒ Vrai : rotation, nystagmus ; faux : flou, lipothymie, instabilité
 ~ Tout tourne ou tout flotte ? Trie ces plaintes.
 ~ Vrai ou faux vertige : classe ce que dit le patient.
+~ Nystagmus ou voile noir : le vertige est-il vrai ?
 
 @ r61-vert-def
 = Illusion de mouvement rotatoire de l’environnement ou de soi : quel symptôme ? ⇒ Vertige
@@ -1758,6 +1762,7 @@ x Le diabète protège du III ⇄ Le diabète peut léser le III en épargnant l
 = Plainte et terme sémiologique : appariez. ⇒ Appariement
 ~ « Ça tourne », « je flotte » : quel mot médical ?
 ~ Relie ce que dit le patient au bon terme.
+~ « Voile noir », « tout tourne », « je tangue » : quel terme choisir ?
 
 @ r61-vert-h3-et1
 = Associer chaque vertige à sa cause ⇒ Appariement
@@ -2339,6 +2344,7 @@ x La baisse de vision est en général définitive ⇄ La vision remonte le plus
 = Associer chaque baisse visuelle à fond d’œil initialement normal à sa cause ⇒ Appariement
 ~ On voit mal et le fond d’œil semble normal : quelle cause ?
 ~ Relie chaque baisse visuelle à son diagnostic.
+~ Fond d’œil normal, vue basse : douleur, brutalité, quel diagnostic ?
 
 @ r61-sep-oculaire
 = Défaut d’adduction d’un œil avec nystagmus de l’œil abducteur, convergence normale ? ⇒ Ophtalmoplégie internucléaire
@@ -3087,16 +3093,19 @@ x L’arrêt du traitement est libre après 1 mois sans crise ⇄ L’arrêt se 
 = Associe chaque âge à la cause d’épilepsie la plus fréquente ⇒ Sujet âgé : AVC
 ~ Relie l’âge à la cause d’épilepsie qui domine.
 ~ Selon l’âge, d’où vient l’épilepsie ?
+~ 75 ans, adolescent, sodium bas : quelle origine à la première crise ?
 
 @ r61-epi-cf
 = Range chaque élément : convulsion fébrile simple ou complexe ? ⇒ Complexe : focale, plus de 15 min, récidive dans les 24 h
 ~ Bébé fébrile qui convulse : simple ou complexe ?
 ~ Trie les signes d’une convulsion fébrile.
+~ 3 ou 20 minutes, une ou deux crises : convulsion fébrile simple ?
 
 @ r61-epi-classif
 = Range chaque crise : focale ou généralisée d’emblée ? ⇒ Focale : aura, automatismes ; généralisée : absence, myoclonies
 ~ Début dans une zone ou partout à la fois ?
 ~ Trie les crises d’épilepsie selon leur début.
+~ Mâchonne dans le vide ou convulse des quatre membres : focale ou généralisée ?
 
 @ r61-epi-d-def1
 = Crise convulsive pendant une hypoglycémie : nature ? ⇒ Crise provoquée
@@ -3251,6 +3260,7 @@ x Une crise myoclonique est focale par définition ⇄ Une crise myoclonique est
 = Associer chaque âge à une cause fréquente d’épilepsie ⇒ Appariement
 ~ À chaque âge sa cause d’épilepsie : relie-les.
 ~ Enfant, adulte, âgé : pourquoi convulse-t-on ?
+~ Malformation, traumatisme, AVC : à quel âge donnent-ils une épilepsie ?
 
 @ r61-epi-k3-eme1
 = État de mal épileptique : vrai ou faux ? ⇒ Vrai/Faux
@@ -3916,6 +3926,7 @@ x Un traitement de fond est commencé ⇄ Aucun traitement de fond n’est comme
 = Associe chaque patient au traitement initial le plus adapté. ⇒ Jeune : agoniste ou IMAO-B ; âgé : lévodopa
 ~ Débuter un Parkinson : quel médicament pour quel patient ?
 ~ Jeune ou âgé, gêné ou non : relie au premier traitement.
+~ 55 ans, 78 ans ou peu gêné : agoniste, lévodopa ou autre ?
 
 @ r61-pk-j-ini1
 = Maladie de Parkinson débutante : vrai ou faux ? ⇒ Pas de traitement si gêne minime
@@ -3945,6 +3956,7 @@ x Un traitement de fond est commencé ⇄ Aucun traitement de fond n’est comme
 = Associer chaque médicament à son risque de syndrome parkinsonien ⇒ Appariement
 ~ Quel médicament expose à quel risque parkinsonien ?
 ~ Relie chaque médicament à son effet sur la motricité.
+~ Halopéridol, métoclopramide : quel danger moteur pour chaque molécule ?
 
 @ r61-pk-ov4-dlb1
 = Syndrome parkinsonien, hallucinations visuelles, fluctuations cognitives précoces : diagnostic ? ⇒ Maladie à corps de Lewy
@@ -4937,6 +4949,7 @@ x Une benzodiazépine est donnée en première intention ⇄ Les benzodiazépine
 = Associer chaque structure d’aide Alzheimer à sa mission. ⇒ Appariement
 ~ Aides autour d’un malade d’Alzheimer : qui fait quoi ?
 ~ Relie chaque structure à son rôle auprès du malade.
+~ Séances, parcours, argent, protection : qui s’en charge dans l’Alzheimer ?
 
 @ r61-conf-z2-dft1
 = Démences non Alzheimer : signes distinctifs, vrai ou faux ? ⇒ Vrai/Faux
@@ -5804,12 +5817,14 @@ x La plupart des nourrissons font leurs nuits à 1 mois ⇄ Les nuits complètes
 = Associe chaque âge à son besoin de sommeil approximatif par 24 h. ⇒ Nouveau-né 16-17 h, 4 ans 12 h, 10 ans 10 h, adulte 7-8 h
 ~ Combien d’heures de sommeil selon l’âge ?
 ~ Relie chaque âge à sa durée de sommeil.
+~ Nouveau-né, écolier, adulte : combien d’heures dorment-ils ?
 
 @ r61-somm-bilan-insomnie
 = Bilan d’une insomnie chronique : vrai ou faux ? ⇒ Agenda du sommeil ; pas de polysomnographie systématique
 ~ Il dort mal depuis {4-9} mois : quel bilan ? Vrai ou faux ?
 ~ Explorer une insomnie : que sais-tu ?
 + L’interrogatoire suffit souvent ⇄ L’EEG de jour suffit souvent
+~ Agenda, actimétrie, conjoint, polysomnographie : que retenir chez l’insomniaque ? Vrai ou faux ?
 
 @ r61-somm-c3-psg1
 = Insomnie : indications de la polysomnographie ? ⇒ Suspicion d’apnées ; Mouvements périodiques des jambes ; Insomnie résistante
@@ -5832,6 +5847,7 @@ x La plupart des nourrissons font leurs nuits à 1 mois ⇄ Les nuits complètes
 = Associe chaque trouble à sa famille de la classification ICSD-3. ⇒ Insomnie, hypersomnolence, troubles respiratoires, parasomnies, troubles du rythme
 ~ Sommeil : quel trouble dans quelle famille ?
 ~ Relie chaque trouble du sommeil à sa catégorie.
+~ Somnambule, narcoleptique, apnéique : quelle famille ICSD-3 ?
 
 @ r61-somm-cycles
 = Architecture du sommeil normal de l’adulte ? ⇒ Cycles d’environ 90 minutes ; Sommeil paradoxal en fin de nuit ; Diminution du sommeil profond avec l’âge
@@ -6094,6 +6110,7 @@ x La plupart des nourrissons font leurs nuits à 1 mois ⇄ Les nuits complètes
 ~ Insomnie et enregistrement de nuit : que sais-tu ?
 ~ Insomniaque : quels examens utiles ? Vrai ou faux ?
 + Une insomnie banale s’explore sans machine ⇄ Une insomnie banale impose une nuit à l’hôpital
+~ Faut-il enregistrer la nuit de cet insomniaque ? Vrai ou faux ?
 
 @ r61-somm-sas-enfant
 = Signes évocateurs de SAOS chez l’enfant ? ⇒ Ronflement ; Énurésie secondaire ; Hyperactivité diurne
@@ -6625,6 +6642,7 @@ x Percer les boutons accélère la guérison ⇄ Percer les boutons laisse des c
 = Associer chaque biopsie de dermatose bulleuse à son site et son transport ⇒ Appariement
 ~ Bulles : quel prélèvement à quel endroit ?
 ~ Relie chaque biopsie à son site et à son transport.
+~ Bulle ou peau voisine, formol ou azote : quelle biopsie ?
 
 @ r61-dbai-o3-def1
 = Associer chaque dermatose bulleuse auto-immune à ses caractéristiques ⇒ Appariement
@@ -6953,6 +6971,7 @@ x Percer les boutons accélère la guérison ⇄ Percer les boutons laisse des c
 = Associer chaque type d’exanthème à sa description ⇒ Appariement
 ~ Exanthème : quel aspect pour quel nom ?
 ~ Relie chaque éruption à son aspect.
+~ Macules pâles, nappes granitées, papules : quel adjectif d’éruption ?
 
 @ r61-erd-j3-scar1
 = Exanthème scarlatiniforme : caractéristiques ? ⇒ Nappes rouges sans intervalle de peau saine ; Accentuation aux plis de flexion ; Desquamation en lambeaux des paumes
@@ -7653,6 +7672,7 @@ x L’automédication ne compte pas ⇄ L’automédication est recherchée
 ~ Soigner un psoriasis : que sais-tu ?
 ~ Psoriasis : traitements et pièges, tri du vrai et du faux.
 + Les dermocorticoïdes sont utilisés en première intention ⇄ Les antifongiques sont utilisés en première intention
+~ Cortisone par la bouche, acitrétine, méthotrexate : le psoriasis, vrai ou faux ?
 
 @ r61-psor-d-com1
 = Psoriasis : comorbidités à dépister ? ⇒ Diabète de type 2 ; Stéatose hépatique ; Infarctus du myocarde
@@ -7724,6 +7744,7 @@ x Les ongles sont en général épargnés ⇄ L’atteinte des ongles est fréqu
 = Associe chaque localisation de psoriasis à son aspect. ⇒ Ongles : dépressions en dé à coudre ; plis : psoriasis inversé rouge vernissé ; paumes : kératodermie
 ~ Relie chaque siège du psoriasis à ce qu’on y voit.
 ~ Ongles, plis, cuir chevelu : quel aspect ?
+~ Dé à coudre, plaque lisse, squames : à quel endroit du psoriasis ?
 
 @ r61-psor-ov1-cc
 = Psoriasis : localisation traitée par shampoing ou lotion de dermocorticoïde ? ⇒ Psoriasis du cuir chevelu
@@ -7759,6 +7780,7 @@ x Les ongles sont en général épargnés ⇄ L’atteinte des ongles est fréqu
 = Classe l’escalade thérapeutique d’un psoriasis en plaques. ⇒ Traitement local, photothérapie, traitement systémique classique, biothérapie
 ~ Psoriasis : du plus simple au plus fort, dans quel ordre traiter ?
 ~ Range les traitements du psoriasis en plaques.
+~ Crème, cabine d’UV, méthotrexate, biothérapie : quelle progression ?
 
 @ r61-psor-u2-dd1
 = Associer chaque diagnostic différentiel du psoriasis à son indice. ⇒ Appariement
@@ -8137,6 +8159,7 @@ x La maladie est contagieuse ⇄ La maladie n’est pas contagieuse
 = Associer chaque stade d’escarre à sa description ⇒ Appariement
 ~ Escarre : quel stade pour quel aspect ?
 ~ Relie chaque aspect d’escarre à son stade.
+~ Stades 1 à 4 d’escarre : qu’observe-t-on à chacun ?
 
 @ r61-imob-n3-dec1
 = Alitement : complications des premiers jours ? ⇒ Hypotension orthostatique ; Thrombose veineuse ; Escarre ; Pneumopathie d’inhalation
@@ -9043,6 +9066,7 @@ x Il faut masser les rougeurs ⇄ Masser une rougeur aggrave la peau
 = Fracture ostéoporotique sévère ou non sévère ? ⇒ Sévères : hanche, vertèbre, fémur distal, humérus proximal, bassin, tibia proximal, 3 côtes
 ~ Quel os cassé fait une ostéoporose sévère ? Trie.
 ~ Fracture de fragilité : sévère ou non ?
+~ Col, vertèbre, poignet : la fracture est-elle dite sévère ?
 
 @ r61-osp-h3-ost1
 = Ostéomalacie : signes radiographiques ? ⇒ Déminéralisation floue ; Fissures perpendiculaires à la corticale ; Atteinte des cols fémoraux
@@ -9938,6 +9962,7 @@ x Elle se limite aux maladies ⇄ Elle inclut l’autonomie et l’entourage
 ~ Patient aux maladies multiples : comment raisonner ?
 ~ Plusieurs maladies à la fois : tri du vrai et du faux.
 + Un médicament peut expliquer un symptôme ⇄ Un médicament est rarement en cause après 75 ans
+~ 84 ans, cinq maladies, un symptôme nouveau : vrai ou faux ?
 
 @ r61-pag-q-pec1
 = Sujet âgé : paramètre guidant l’adaptation des posologies ? ⇒ Fonction rénale
@@ -10428,6 +10453,7 @@ x Elle se limite aux maladies ⇄ Elle inclut l’autonomie et l’entourage
 = Associe chaque tableau au diagnostic différentiel ⇒ Début brutal, inattention : confusion
 ~ Troubles de la mémoire : ce n’est pas Alzheimer, alors quoi ?
 ~ Relie chaque tableau à la maladie qui imite une démence.
+~ Dépression, confusion, surdité : qu’est-ce qui imite une démence ?
 
 @ r61-tnc-diff2
 = Causes curables à éliminer devant un trouble cognitif ? ⇒ Hypothyroïdie ; Carence en vitamine B12 ; Hydrocéphalie à pression normale ; Hématome sous-dural chronique
@@ -10449,6 +10475,7 @@ x Elle se limite aux maladies ⇄ Elle inclut l’autonomie et l’entourage
 = Dispositif et objectif dans les troubles neurocognitifs : appariez. ⇒ Appariement
 ~ Alzheimer : quel service pour quel but ?
 ~ Relie chaque aide à son objectif.
+~ Rééduquer, héberger, soulager l’aidant : quel dispositif pour quel objectif ?
 
 @ r61-tnc-g3-bio1
 = Trouble neurocognitif : examens biologiques selon le contexte ? ⇒ Sérologie syphilitique ; Sérologie VIH ; Biomarqueurs du LCR
@@ -10563,6 +10590,7 @@ x Seule la mémoire compte ⇄ Le langage et l’attention comptent aussi
 = Associe chaque outil à ce qu’il évalue ⇒ MMSE : efficience cognitive globale sur 30
 ~ Relie chaque test de mémoire ou de pensée à sa cible.
 ~ MMSE, 5 mots, horloge : que teste chacun ?
+~ Cinq mots, horloge, IADL : quelle fonction chaque test explore-t-il ?
 
 @ r61-tnc-s-pec1
 = TNC majeur : mesure sociale à proposer pour soulager l’aidant ? ⇒ Accueil de jour
@@ -10594,6 +10622,7 @@ x Seule la mémoire compte ⇄ Le langage et l’attention comptent aussi
 = Associe chaque dispositif à son rôle ⇒ APA : financer les aides
 ~ Aide aux malades d’Alzheimer : quel dispositif fait quoi ?
 ~ Relie chaque structure d’aide à son rôle auprès du malade.
+~ Financer, réhabiliter, soulager : quelle aide pour un malade d’Alzheimer ?
 
 @ r61-tnc-social2
 = Démarches à anticiper tôt avec le patient ? ⇒ Désigner une personne de confiance ; Rédiger des directives anticipées ; Mandat de protection future ; Évaluer la conduite automobile
@@ -11351,11 +11380,13 @@ x Une image normale prouve qu’elle est inventée ⇄ Une image normale n’exc
 = Associe chaque situation à la technique d’anesthésie locale adaptée. ⇒ Bloc iliofascial, péridurale, bloc digital, infiltration
 ~ Quel bloc pour quelle situation ?
 ~ Relie chaque douleur à son anesthésie locorégionale.
+~ Hanche cassée, accouchement, doigt coupé : quelle anesthésie locale ?
 
 @ r61-alg-antispasmo
 = Associe chaque antispasmodique à sa caractéristique. ⇒ Phloroglucinol, tiémonium, trimébutine
 ~ Relie chaque antispasmodique à son trait.
 ~ Colique : quel antispasmodique a quelle propriété ?
+~ Phloroglucinol ou anticholinergique : quelle particularité pour chaque antispasmodique ?
 
 @ r61-alg-b-plac1
 = Effet placebo antalgique : molécule qui le bloque en partie ? ⇒ Naloxone
@@ -11532,6 +11563,7 @@ x Une image normale prouve qu’elle est inventée ⇄ Une image normale n’exc
 = Associe chaque antalgique à son palier OMS. ⇒ Palier 1 : paracétamol ; 2 : tramadol ; 3 : morphine
 ~ À quel palier appartient chaque antalgique ?
 ~ Échelle de l’OMS : place chaque médicament.
+~ Tramadol, oxycodone, paracétamol : quel palier OMS ?
 
 @ r61-alg-placebo
 = Mécanismes de l’effet placebo antalgique ? ⇒ Attente du patient ; Conditionnement ; Libération d’opioïdes endogènes
@@ -12189,6 +12221,7 @@ x Le soignant estime mieux que le patient ⇄ Le patient estime mieux sa douleur
 = Associez chaque type de douleur de l’enfant à son exemple. ⇒ Neuropathique → brûlures après lésion nerveuse
 ~ Enfant : quelle douleur pour quel exemple ?
 ~ Relie chaque exemple à son type de douleur chez l’enfant.
+~ Bras cassé, nerf lésé, ventre à répétition : quelle douleur chez l’enfant ?
 
 @ r61-dlre-u2-pal1
 = Antalgiques chez l’enfant : vrai ou faux ? ⇒ Vrai/Faux
@@ -12571,6 +12604,7 @@ x Ils ne servent qu’aux derniers jours ⇄ Ils peuvent commencer tôt
 = Associe chaque contexte à sa spécificité palliative. ⇒ SLA : décisions de ventilation et gastrostomie ; hématologie : transfusions ; réanimation : limitation
 ~ Palliatif selon la maladie : quel problème propre à chacune ?
 ~ Relie chaque maladie à sa question de fin de vie.
+~ SLA, leucémie, insuffisance cardiaque : quelle question de fin de vie ?
 
 @ r61-pall-t-acc1
 = Accompagnement en phase palliative : vrai ou faux ? ⇒ Évaluer
@@ -12872,6 +12906,7 @@ x Ils ne servent qu’aux derniers jours ⇄ Ils peuvent commencer tôt
 = Ordonnez le processus de LAT chez un patient hors d’état de s’exprimer. ⇒ Volonté, collégialité, décision motivée, information
 ~ Patient inconscient : comment décide-t-on d’arrêter les traitements ?
 ~ Limitation de traitement : remets les étapes dans l’ordre.
+~ Collégialité, personne de confiance, décision : quel ordre pour une LAT ?
 
 @ r61-larea-r2-nad1
 = Non-admission en réanimation : motifs et suites, vrai ou faux ? ⇒ Vrai/Faux
@@ -13480,6 +13515,7 @@ x Les somnifères se donnent pendant un an ⇄ Un somnifère ne se donne que que
 = Associe chaque âge à la vaccination recommandée. ⇒ dTcaP à 6 et 11-13 ans, HPV 11-14 ans, rappels à 25, 45, 65 ans
 ~ À chaque âge son vaccin : lequel ?
 ~ Relie chaque âge au vaccin prévu.
+~ 6, 11, 25, 65 ans : quelle injection prévoir ?
 
 @ r61-vacc-asplenie
 = Vaccins recommandés chez un patient splénectomisé ? ⇒ Pneumocoque ; Méningocoque B ; Haemophilus influenzae b
@@ -13519,11 +13555,13 @@ x Les somnifères se donnent pendant un an ⇄ Un somnifère ne se donne que que
 = Range ces situations : vraie ou fausse contre-indication vaccinale ? ⇒ Vraies : anaphylaxie au vaccin, vivant si grossesse ou immunodépression
 ~ Peut-on vacciner malgré cette situation ?
 ~ Trie : vrai obstacle à la vaccination ou fausse excuse ?
+~ Rhume, anaphylaxie, grossesse : faut-il renoncer au vaccin ?
 
 @ r61-vacc-def
 = Associe chaque terme à sa définition. ⇒ Vaccin : immunité active ; sérothérapie : immunité passive
 ~ Vacciner, donner des anticorps : quels mots, quels sens ?
 ~ Relie chaque terme d’immunisation à sa définition.
+~ Vaccin, sérothérapie, immunité de groupe : que désigne chacun ?
 
 @ r61-vacc-douleur
 = Moyens de réduire la douleur de l’injection chez le nourrisson ? ⇒ Allaitement pendant l’injection ; Crème lidocaïne-prilocaïne ; Vaccin le plus douloureux en dernier
@@ -13572,6 +13610,7 @@ x Le vaccin ROR provoque l’autisme ⇄ Le vaccin ROR ne provoque pas l’autis
 = Ordonne ces vaccinations du nourrisson selon l’âge. ⇒ Hexavalent 2 et 4 mois, rappel 11 mois, ROR 12 mois puis 16-18 mois
 ~ Vaccins du bébé : range-les selon l’âge.
 ~ De 2 mois à 18 mois : dans quel ordre vacciner ?
+~ Carnet de santé vide : quelles injections, à quel mois, dans quel ordre ?
 
 @ r61-vacc-o-asp1
 = Splénectomie programmée : prévention infectieuse ? ⇒ Vaccins au moins 2 semaines avant ; Schéma pneumococcique renforcé ; Antibioprophylaxie par pénicilline ; Éducation sur la fièvre
@@ -13599,12 +13638,14 @@ x Le vaccin ROR provoque l’autisme ⇄ Le vaccin ROR ne provoque pas l’autis
 = Associe chaque vaccination à la population concernée. ⇒ Population générale, à risque, particulièrement exposée
 ~ Quel vaccin pour qui ? Relie.
 ~ Vaccins : population générale ou groupe à risque ?
+~ Ce vaccin s’adresse-t-il à tous ou à quelques-uns ?
 
 @ r61-vacc-principes
 = Protection vaccinale : vrai ou faux ? ⇒ Primovaccination puis rappels ; mémoire ; conjugaison efficace avant 2 ans
 ~ Comment un vaccin protège-t-il ? Vrai ou faux ?
 ~ Vaccins conjugués et rappels : que sais-tu ?
 + Un adjuvant renforce la réponse ⇄ Un adjuvant remplace l’antigène
+~ Mémoire, rappel, conjugaison : comment protège un vaccin ? Vrai ou faux ?
 
 @ r61-vacc-pro-sante
 = Vaccinations des professionnels de santé ? ⇒ Hépatite B obligatoire ; Coqueluche recommandée ; ROR si non immun
@@ -13643,6 +13684,7 @@ x Le BCG figure au calendrier de chaque nourrisson ⇄ Le BCG se réserve aux en
 = Range ces vaccins : vivant atténué ou inactivé ? ⇒ Vivants : ROR, varicelle, BCG, fièvre jaune, rotavirus
 ~ Ce vaccin contient-il un germe vivant ?
 ~ Classe chaque vaccin : vivant affaibli ou non.
+~ BCG, ROR, tétanos : vivant ou tué ?
 
 @ r61-vacc-u-pop1
 = Associe chaque vaccination à la population concernée. ⇒ Grippe : 65 ans ; rage : vétérinaire
@@ -13685,6 +13727,7 @@ x Un rhume impose de reporter l’injection ⇄ Un rhume n’impose pas de repor
 = Associe chaque vaccin à sa voie d’administration. ⇒ Intramusculaire le plus souvent ; BCG intradermique ; rotavirus oral
 ~ Vaccins : par quelle voie donner chacun ?
 ~ Relie chaque vaccin à son mode d’administration.
+~ Intradermique, orale, intramusculaire : quel vaccin par quelle voie ?
 
 @ r61-vacc-voyageur
 = Associe chaque destination ou situation au vaccin du voyageur. ⇒ Fièvre jaune : Guyane, Afrique intertropicale ; hépatite A : pays à hygiène précaire
@@ -14410,6 +14453,7 @@ x Une radiographie des sinus est nécessaire au diagnostic ⇄ Le diagnostic de 
 ~ Sinusite : quels germes ? Vrai ou faux ?
 ~ Rhinosinusite aiguë : que sais-tu de ses causes ?
 + Un rhume précède souvent la sinusite ⇄ Une otite précède souvent la sinusite
+~ Virus, pneumocoque, dent malade : causes de sinusite, vrai ou faux ?
 
 @ r61-sin-p-rhi1
 = Obstruction nasale unilatérale persistante : examen indispensable ? ⇒ Endoscopie nasale
@@ -15168,6 +15212,7 @@ x Elle touche surtout l’enfant de 3 ans ⇄ Elle touche surtout l’adolescent
 = Associer chaque angine vésiculeuse à son indice ⇒ Appariement
 ~ Vésicules de la gorge : quel indice pour quelle maladie ?
 ~ Relie chaque angine à vésicules à son signe.
+~ Voile, mains, gencives : quelle angine à vésicules ?
 
 @ r61-ang-j-et1
 = Part des angines à streptocoque A chez l’enfant ? ⇒ 25 à 40 %
@@ -15258,11 +15303,13 @@ x Elle touche surtout l’enfant de 3 ans ⇄ Elle touche surtout l’adolescent
 = Associe chaque aspect d’angine à sa description ⇒ Érythémato-pultacée : enduit blanchâtre
 ~ Angine : quel nom pour quel aspect ?
 ~ Relie chaque aspect de gorge à son type d’angine.
+~ Rouge, blanche, à membranes, à vésicules : quel nom pour cette angine ?
 
 @ r61-ang-pm
 = Range chaque signe : mononucléose ou diphtérie ? ⇒ Diphtérie : membranes adhérentes envahissant la luette
 ~ Fausses membranes : EBV ou diphtérie ?
 ~ Trie les signes de deux angines à fausses membranes.
+~ Fausses membranes qui saignent ou grosse rate : EBV ou diphtérie ?
 
 @ r61-ang-q2-ves1
 = Angine vésiculeuse et cause : appariez. ⇒ Appariement
@@ -15310,6 +15357,7 @@ x Elle touche surtout l’enfant de 3 ans ⇄ Elle touche surtout l’adolescent
 = Associe chaque situation à l’antibiotique de l’angine à streptocoque A ⇒ Première intention : amoxicilline 6 jours
 ~ Angine à streptocoque : quel antibiotique selon l’allergie ?
 ~ Relie le profil allergique au traitement de l’angine.
+~ Allergie absente, bénigne ou grave aux pénicillines : que prescrire à cette angine ?
 
 @ r61-ang-u2-ves1
 = Associer chaque angine vésiculeuse à ses caractéristiques. ⇒ Appariement
@@ -15392,6 +15440,7 @@ x Les membranes de la diphtérie se décollent facilement ⇄ Les membranes de l
 = Associe chaque tableau au virus ⇒ Herpangine : Coxsackie A
 ~ Vésicules en bouche : quel virus ?
 ~ Relie chaque atteinte buccale à son virus.
+~ Coxsackie ou herpès : quel virus derrière ces vésicules de la bouche ?
 
 @ r61-ang-vesic-ttt
 = Prise en charge d’une angine vésiculeuse de l’enfant ? ⇒ Paracétamol ; Hydratation ; Aciclovir si gingivostomatite herpétique sévère précoce
@@ -15698,6 +15747,7 @@ x Les membranes de la diphtérie se décollent facilement ⇄ Les membranes de l
 = Antibiotique d’emblée ou pas d’antibiotique d’emblée ? ⇒ Antibiotique : OMA purulente avant 2 ans ou bruyante ; pas : OMA congestive, séromuqueuse
 ~ OMA : antibiotique tout de suite ou attendre ?
 ~ Trie les otites selon la prescription d’antibiotique.
+~ Otite à 1 an, 4 ans ou séreuse : amoxicilline ou surveillance ?
 
 @ r61-oto-b-img1
 = Otite moyenne aiguë simple : imagerie ? ⇒ Aucune
@@ -16253,6 +16303,7 @@ x L’âge à lui seul motive le refus ⇄ L’autonomie antérieure pèse dans 
 ~ Fièvre nue de l’adulte, que faire ? Vrai ou faux ?
 x Un antibiotique à large spectre est donné d’emblée ⇄ Un antibiotique est inutile sans foyer ni gravité
 x Un scanner corps entier est fait à J1 ⇄ Un patient fragile est réévalué plus tôt
+~ Fièvre sans foyer : urines, voyage, délai, vrai ou faux ?
 
 @ r61-larea-m3-obs1
 = Obstination déraisonnable en réanimation : vrai ou faux ? ⇒ Vrai/Faux
@@ -16260,6 +16311,7 @@ x Un scanner corps entier est fait à J1 ⇄ Un patient fragile est réévalué 
 ~ Quand soigner devient acharnement : vrai ou faux ?
 + Une procédure collégiale est requise ⇄ Une décision du chef de service suffit
 + Les directives anticipées sont recherchées ⇄ Les directives anticipées datant de plus de 3 ans sont écartées
+~ Avis extérieur, famille, collégialité : arrêter une réanimation, vrai ou faux ?
 
 @ r61-sin-g3-rp1
 = Rhinopharyngite aiguë de l’enfant : vrai ou faux ? ⇒ Vrai/Faux
@@ -16318,6 +16370,7 @@ x Un scanner corps entier est fait à J1 ⇄ Un patient fragile est réévalué 
 ~ Accompagner un malade incurable : vrai ou faux ?
 + La volonté du patient guide le projet ⇄ Le protocole du service guide seul le projet
 + Une équipe mobile peut venir en appui ⇄ Le transfert en unité dédiée est obligatoire
+~ Objectifs, anticipation, réévaluation : le projet palliatif, vrai ou faux ?
 
 @ r61-erd-w2-exa1
 = Exanthème : vrai ou faux ? ⇒ Vrai/Faux
@@ -16325,12 +16378,14 @@ x Un scanner corps entier est fait à J1 ⇄ Un patient fragile est réévalué 
 ~ Exanthème d’apparition aiguë, sémiologie : vrai ou faux ?
 x Il infiltre l’hypoderme ⇄ Il s’efface à la vitropression
 x Une biopsie est requise ⇄ La clinique suffit le plus souvent
+~ Éruption rouge et fièvre : types, causes, muqueuses, vrai ou faux ?
 
 @ r61-ang-ebv
 = Vrai ou faux sur la prise en charge d’une angine à EBV ⇒ Traitement symptomatique ; amoxicilline à éviter
 ~ Mononucléose et gorge rouge, que faire ? Vrai ou faux ?
 ~ Soigner une angine de mononucléose : vrai ou faux ?
 + Une rupture de rate est à craindre au sport ⇄ Une pancréatite est à craindre au sport
+~ Angine à EBV : amoxicilline, rugby, cortisone, vrai ou faux ?
 
 @ r61-ang-i3-vtr1
 = Prise en charge d’une angine vésiculeuse : vrai ou faux ? ⇒ Vrai/Faux
@@ -16346,12 +16401,14 @@ x Une biopsie est requise ⇄ La clinique suffit le plus souvent
 ~ Priapisme à bas débit, conduite : vrai ou faux ?
 + Un alphamimétique est injecté dans les corps caverneux ⇄ Un inhibiteur de la PDE5 est donné en urgence
 + Les gaz du sang caverneux précisent le mécanisme ⇄ La testostéronémie précise le mécanisme
+~ Érection de six heures sans désir : quelles affirmations sont justes ?
 
 @ r61-pk-physio
 = Physiopathologie de la maladie de Parkinson : vrai ou faux ? ⇒ Perte dopaminergique nigro-striée, corps de Lewy, alpha-synucléine
 ~ Neurones perdus dans la maladie de Parkinson : vrai ou faux ?
 ~ Substance noire et dopamine : vrai ou faux ?
 + Une perte de l’odorat peut précéder les signes moteurs ⇄ Une perte auditive précède les signes moteurs
+~ Dopamine, corps de Lewy, substance noire : quelles affirmations sont justes ?
 
 @ r61-dvul-definition
 = Douleur chez la personne vulnérable : vrai ou faux ? ⇒ L’absence de plainte n’élimine pas la douleur
@@ -16371,6 +16428,7 @@ x Une biopsie est requise ⇄ La clinique suffit le plus souvent
 ~ Prise de sang et ponction d’un genou usé : vrai ou faux ?
 ~ Épanchement arthrosique, que montre le laboratoire ? Vrai ou faux ?
 + Le liquide est visqueux et clair ⇄ Le liquide est trouble et fluide
+~ CRP, cellules, couleur du liquide : un genou arthrosique, vrai ou faux ?
 
 @ r61-ang-m3-sym1
 = Traitement symptomatique de l’angine : vrai ou faux ? ⇒ Vrai/Faux
@@ -16378,6 +16436,7 @@ x Une biopsie est requise ⇄ La clinique suffit le plus souvent
 ~ Soulager une angine sans antibiotique : vrai ou faux ?
 + Une guérison en 3 à 4 jours est habituelle ⇄ Une guérison en 2 semaines est habituelle
 + L’hydratation est conseillée ⇄ Le jeûne est conseillé
+~ Paracétamol, ibuprofène, cortisone pour une gorge : vrai ou faux ?
 
 @ r61-ang-o3-sym1
 = Angine : traitement symptomatique, vrai ou faux ? ⇒ Vrai/Faux
@@ -16385,6 +16444,7 @@ x Une biopsie est requise ⇄ La clinique suffit le plus souvent
 ~ Que prescrire contre une angine ? Vrai ou faux ?
 + L’amoxicilline dure 6 jours ⇄ L’amoxicilline dure 14 jours
 + La corticothérapie est déconseillée ⇄ La corticothérapie courte est recommandée
+~ Angine confirmée : antalgique, antibiotique, AINS, quelles affirmations sont justes ?
 
 @ r61-ang-z2-sym1
 = Angine : collutoires et alimentation, vrai ou faux ? ⇒ Vrai/Faux
@@ -16400,6 +16460,7 @@ x Un antitussif opiacé calme l’angine ⇄ Une boisson fraîche peut calmer la
 ~ Angine rouge ou blanche, les causes : vrai ou faux ?
 + Le TDR oriente le traitement ⇄ L’aspect blanchâtre affirme le streptocoque
 + La toux et le rhume évoquent un virus ⇄ La toux et le rhume évoquent un streptocoque
+~ Gorge rouge : combien de virus, combien de streptocoques ? Vrai ou faux ?
 
 @ r61-ang-o3-eti1
 = Angine érythémateuse : virus ou streptocoque, vrai ou faux ? ⇒ Vrai/Faux
@@ -16407,6 +16468,7 @@ x Un antitussif opiacé calme l’angine ⇄ Une boisson fraîche peut calmer la
 ~ Streptocoque ou virus chez cet enfant ? Vrai ou faux ?
 + Le pic du streptocoque se situe entre 5 et 15 ans ⇄ Le pic du streptocoque se situe après 45 ans
 + L’examen clinique seul ne tranche pas ⇄ L’examen clinique seul tranche
+~ Angine rouge à 8 ans : l’agent responsable, vrai ou faux ?
 
 @ r61-tnc-g3-sc1
 = Symptômes psycho-comportementaux des démences : vrai ou faux ? ⇒ Vrai/Faux
@@ -16421,6 +16483,7 @@ x Un antitussif opiacé calme l’angine ⇄ Une boisson fraîche peut calmer la
 ~ Rééducation d’un parkinsonien : vrai ou faux ?
 ~ Kinésithérapie du parkinsonien : vrai ou faux ?
 + L’orthophonie travaille la voix ⇄ L’orthophonie traite le tremblement
+~ Enrayage, repères sonores, moment de débuter : la rééducation du parkinsonien, vrai ou faux ?
 
 @ r61-dbai-x2-pb1
 = Pemphigoïde bulleuse : vrai ou faux ? ⇒ Vrai/Faux
@@ -16429,6 +16492,7 @@ x Un antitussif opiacé calme l’angine ⇄ Une boisson fraîche peut calmer la
 x Le signe de Nikolsky est positif ⇄ Le signe de Nikolsky est négatif
 x Le clivage est intraépidermique ⇄ Le clivage est sous-épidermique
 x Un corticoïde oral à vie est la base ⇄ Un dermocorticoïde très fort est la base
+~ Prurit puis décollements chez un octogénaire : vrai ou faux ?
 
 @ r61-oto-abx-enfant
 = OMA purulente chez un enfant de {6-23} mois : traitement ? ⇒ Amoxicilline 80-90 mg/kg/j, 10 jours
@@ -16642,11 +16706,13 @@ x Un corticoïde oral à vie est la base ⇄ Un dermocorticoïde très fort est 
 = Range chaque trait : tremblement parkinsonien ou essentiel ? ⇒ Parkinson : repos, asymétrique ; essentiel : postural, familial
 ~ Mains qui tremblent : Parkinson ou essentiel ?
 ~ Trie les traits de ces deux tremblements.
+~ Tremble au repos ou en tenant un verre : quelle maladie ?
 
 @ edn-112-01-v56
 = Dermatose bulleuse intraépidermique ou sous-épidermique ? ⇒ Intraépidermique : pemphigus ; sous-épidermique : pemphigoïdes, épidermolyse acquise
 ~ Bulles auto-immunes : où se fait le clivage ?
 ~ Trie ces dermatoses selon le niveau du décollement.
+~ Pemphigus ou pemphigoïde : où l’épiderme se décolle-t-il ?
 
 @ r61-dlr-aigue-chronique
 = Classez chaque caractéristique : douleur aiguë ou douleur chronique ? ⇒ Persistance au-delà de 3 mois → chronique
@@ -16659,6 +16725,7 @@ x Un corticoïde oral à vie est la base ⇄ Un dermocorticoïde très fort est 
 = Signe d’hypoœstrogénie ou d’hyperœstrogénie ? ⇒ Hypo : bouffées de chaleur, sécheresse vaginale ; hyper : mastodynies, ménorragies
 ~ Périménopause : trop ou trop peu d’œstrogènes ?
 ~ Trie ces symptômes selon l’imprégnation œstrogénique.
+~ 50 ans, seins tendus ou bouffées : trop ou pas assez d’hormone ?
 
 @ r61-toxi-anaphylaxie
 = Classe la prise en charge d’un choc anaphylactique médicamenteux. ⇒ Arrêt du médicament, adrénaline IM, position, remplissage, surveillance, déclaration
@@ -16670,6 +16737,7 @@ x Un corticoïde oral à vie est la base ⇄ Un dermocorticoïde très fort est 
 = Ordonne la démarche devant une angine érythémato-pultacée de l’enfant de {4-12} ans ⇒ TDR, antibiotique si positif, symptomatique si négatif
 ~ Enfant de {4-12} ans, gorge rouge et blanche : quelle séquence ?
 ~ Angine de l’enfant : remets les étapes dans l’ordre.
+~ Amygdales rouges chez un écolier de {4-12} ans : que faire, étape par étape ?
 
 @ r61-tme-hto-pec
 = Classez les mesures de prise en charge de l’HTO dans l’ordre de mise en œuvre. ⇒ Réviser les médicaments, mesures physiques, puis médicament
@@ -16681,6 +16749,7 @@ x Un corticoïde oral à vie est la base ⇄ Un dermocorticoïde très fort est 
 = Hypotension orthostatique : ordonner la prise en charge. ⇒ Ordre
 ~ Vertiges au lever, chute de 30 mmHg : quelle séquence de soins ?
 ~ HTO invalidante : remets les étapes dans l’ordre.
+~ Malaise au lever sous trois antihypertenseurs : quelle mesure avant quelle autre ?
 
 @ lot-147-03
 = Classe la démarche diagnostique devant une fièvre aiguë. ⇒ Gravité, terrain, anamnèse, examen complet, examens orientés
@@ -16692,66 +16761,79 @@ x Un corticoïde oral à vie est la base ⇄ Un dermocorticoïde très fort est 
 = Fièvre aiguë : remettre la démarche diagnostique dans l’ordre ⇒ Ordre
 ~ 39 °C depuis hier : quelles étapes d’examen, dans quel ordre ?
 ~ Patient fiévreux : remets ta démarche dans l’ordre.
+~ Fièvre récente : gravité, voyage, examen, bilan, dans quel ordre ?
 
 @ r61-pall-soins
 = Classe les étapes de la démarche de soins en phase palliative. ⇒ Évaluer les besoins, définir le projet avec le patient, soins de confort, réévaluer
 ~ Malade en fin de vie : comment organiser les soins, dans l’ordre ?
 ~ Projet palliatif : remets ses étapes dans l’ordre.
+~ Besoins, projet, prescriptions, suivi : comment s’enchaîne la démarche palliative ?
 
 @ r61-tnc-agit
 = Ordonne la démarche devant une agitation chez un patient dément ⇒ Cause somatique, mesures non médicamenteuses, puis traitement bref
 ~ Patient Alzheimer soudain agité : quelle démarche, dans l’ordre ?
 ~ Agitation et démence : remets les étapes dans l’ordre.
+~ Mme D., Alzheimer, crie depuis ce matin : quelle étape avant quelle autre ?
 
 @ r61-pk-redflags
 = Associe chaque drapeau rouge au syndrome parkinsonien atypique évoqué. ⇒ PSP, AMS, démence à corps de Lewy, dégénérescence corticobasale
 ~ Parkinson atypique : quel signe d’alerte pour quelle maladie ?
 ~ Relie chaque particularité au syndrome « Parkinson plus » suspecté.
+~ Chutes précoces, malaises, hallucinations : quel syndrome atypique ?
 
 @ r61-dbai-biopsie
 = Associe chaque biopsie à son site et son examen. ⇒ Bulle récente : histologie ; peau périlésionnelle : immunofluorescence directe
 ~ Dermatose bulleuse : quel prélèvement pour quelle analyse ?
 ~ Relie chaque échantillon de peau ou de sang à son examen.
+~ Formol, congélation, sérum : quel prélèvement pour quelle question sur des bulles ?
 
 @ r61-imob-stades
 = Associez chaque aspect d’escarre à son stade. ⇒ Érythème ne blanchissant pas → stade 1
 ~ Escarre : quel aspect, quel stade ?
 ~ Relie chaque plaie de pression à son degré.
+~ Rougeur, bulle, trou ou os visible : quel stade d’escarre ?
 
 @ r61-oto-def
 = Associe chaque type d’otite à sa définition. ⇒ OMA purulente : épanchement inflammatoire ; OSM : épanchement sans inflammation ; externe : conduit
 ~ Otites : quel aspect du tympan pour quel nom ?
 ~ Relie chaque otite à ce que montre l’otoscope.
+~ Tympan rouge, bombé ou conduit enflé : quelle otite ?
 
 @ r61-pk-triade
 = Associe chaque signe parkinsonien à sa description. ⇒ Tremblement de repos, akinésie, rigidité plastique
 ~ Triade parkinsonienne : quel signe, quelle description ?
 ~ Relie chaque symptôme moteur à son aspect clinique.
+~ Repos, lenteur, roue dentée : quel signe de Parkinson ?
 
 @ r61-alg-eval
 = Associe chaque échelle de douleur à sa population. ⇒ EN, Algoplus, EVENDOL, EDIN
 ~ Mesurer la douleur : quel outil pour quel patient ?
 ~ Relie chaque patient à l’échelle adaptée.
+~ Adulte, enfant, dément : quelle échelle de douleur prendre ?
 
 @ r61-pall-symptomes-ttt
 = Associe chaque symptôme de fin de vie à son traitement. ⇒ Dyspnée : morphine ; râles agoniques : scopolamine ; confusion agitée : halopéridol
 ~ Fin de vie : quel médicament pour quel inconfort ?
 ~ Relie chaque symptôme palliatif à sa prescription.
+~ Dyspnée, râles, agitation en fin de vie : que prescrire ?
 
 @ r61-tme-marches
 = Associez chaque marche pathologique à sa cause. ⇒ Steppage → paralysie des releveurs du pied
 ~ Regarder marcher : quelle démarche, quelle cause ?
 ~ Relie chaque trouble de la marche à son origine.
+~ Steppage, fauchage, petits pas : quelle maladie fait marcher ainsi ?
 
 @ r61-dvul-dyscommunicant
 = Associez chaque situation à l’échelle d’hétéroévaluation adaptée. ⇒ Douleur aiguë du sujet âgé non communicant → Algoplus
 ~ Patient qui ne peut pas dire sa douleur : quelle échelle ?
 ~ Relie chaque situation à l’outil d’observation adapté.
+~ Âgé, sédaté ou polyhandicapé : quelle échelle quand il ne parle pas ?
 
 @ edn-116-01-v58
 = Associez chaque terme à sa définition. ⇒ Prurit aquagénique → déclenché par le contact avec l’eau
 ~ Envie de se gratter : quel mot pour quelle situation ?
 ~ Relie chaque terme lié au prurit à son sens.
+~ Prurit sine materia, prurit aquagénique : quel sens pour chaque terme ?
 
 @ r61-pk-a3-hal1
 = Parkinson avec hallucinations : vrai ou faux ? ⇒ Vrai/Faux
@@ -16759,6 +16841,7 @@ x Un corticoïde oral à vie est la base ⇄ Un dermocorticoïde très fort est 
 ~ Psychose dopaminergique : vrai ou faux ?
 x L’halopéridol est le choix adapté ⇄ L’halopéridol aggrave la maladie
 x La lévodopa est arrêtée d’un coup ⇄ La lévodopa est conservée à dose efficace
+~ Fièvre, dopaminergiques, clozapine : un parkinsonien halluciné, vrai ou faux ?
 
 @ r61-pag-h3-sem1
 = Sémiologie du sujet âgé : vrai ou faux ? ⇒ Vrai/Faux
@@ -16774,6 +16857,7 @@ x La lévodopa est arrêtée d’un coup ⇄ La lévodopa est conservée à dose
 x L’isotrétinoïne est le premier choix ⇄ Le métronidazole local est une option
 x Le soleil l’améliore ⇄ Le soleil l’aggrave
 + Une atteinte oculaire est possible ⇄ Une atteinte pulmonaire est possible
+~ Flush, pustules sans point noir : quelles affirmations sont justes ?
 
 @ r61-erd-j3-morb1
 = Exanthème morbilliforme : vrai ou faux ? ⇒ Vrai/Faux
@@ -16788,6 +16872,7 @@ x Le soleil l’améliore ⇄ Le soleil l’aggrave
 ~ Femme qui perd ses urines, que demander ? Vrai ou faux ?
 + Un calendrier mictionnel est demandé ⇄ Une cystoscopie est demandée d’emblée
 + Le résidu post-mictionnel est mesuré ⇄ La calciurie est mesurée
+~ ECBU, imagerie, urodynamique : explorer des fuites, vrai ou faux ?
 
 @ r61-anst-l3-obs1
 = Anesthésie obstétricale et complications : vrai ou faux ? ⇒ Vrai/Faux
@@ -16795,6 +16880,7 @@ x Le soleil l’améliore ⇄ Le soleil l’aggrave
 ~ Péridurale et céphalées : vrai ou faux ?
 + Une hypotension suit souvent une rachianesthésie ⇄ Une hypertension suit souvent une rachianesthésie
 + Une thrombopénie sévère contre-indique la péridurale ⇄ Un diabète gestationnel contre-indique la péridurale
+~ Brèche, hypotension, blood patch : la péridurale, vrai ou faux ?
 
 @ r61-imob-q3-cir1
 = Désadaptation psychomotrice : circonstances de dépistage et prise en charge, vrai ou faux ? ⇒ Vrai/Faux
@@ -16802,6 +16888,7 @@ x Le soleil l’améliore ⇄ Le soleil l’aggrave
 ~ Personne âgée qui se rejette en arrière : vrai ou faux ?
 x Le repos au lit la prévient ⇄ Un lever précoce la prévient
 x Le pronostic est sans lien avec le délai ⇄ La rééducation est urgente
+~ Aîné qui n’ose plus se lever : dépister, rééduquer, vrai ou faux ?
 
 @ r61-arth-i3-rx1
 = Radiographies de gonarthrose : vrai ou faux ? ⇒ Vrai/Faux
@@ -16809,6 +16896,7 @@ x Le pronostic est sans lien avec le délai ⇄ La rééducation est urgente
 ~ Lire la radio d’une arthrose du genou : vrai ou faux ?
 + Des ostéophytes sont visibles ⇄ Des érosions marginales sont visibles
 + Un cliché fémoropatellaire est ajouté ⇄ Un cliché du bassin est ajouté
+~ Debout ou couché, face ou schuss : radiographier un genou, vrai ou faux ?
 
 @ r61-prur-x2-arb1
 = Prurit, démarche diagnostique : vrai ou faux ? ⇒ Vrai/Faux
@@ -20302,46 +20390,55 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Associe chaque type d’exanthème à sa description. ⇒ Morbilliforme : maculopapules avec peau saine ; roséoliforme : macules rosées pâles ; scarlatiniforme : nappes rouges sans peau saine
 ~ Exanthèmes : quel aspect pour quel type ?
 ~ Reliez chaque éruption à ce que l’on voit.
+~ Morbilliforme, scarlatiniforme, roséoliforme : à quoi ressemble chacun ?
 
 @ r61-pk-nonmed
 = Associe chaque intervenant à son rôle dans la maladie de Parkinson. ⇒ Kinésithérapeute, orthophoniste, ergothérapeute
 ~ Parkinson : quel professionnel pour quel besoin ?
 ~ Autour du parkinsonien : qui fait quoi ?
+~ Marcher, parler, avaler avec un Parkinson : qui appeler ?
 
 @ r61-pall-organisation
 = Associe chaque structure de soins palliatifs à son rôle. ⇒ USP : situations complexes ; EMSP : conseil ; LISP : lits dans un service ; HAD : domicile
 ~ Soins palliatifs : quelle structure fait quoi ?
 ~ Reliez chaque dispositif palliatif à sa mission.
+~ USP, équipe mobile, HAD, lits identifiés : qui intervient quand ?
 
 @ r61-dlr-evaluation
 = Associez chaque outil à son usage. ⇒ DN4 → dépistage d’une douleur neuropathique
 ~ Échelles de douleur : à quoi sert chacune ?
 ~ Quel outil pour évaluer quoi chez un douloureux ?
+~ Algoplus, DN4, HAD : quel usage pour chaque échelle ?
 
 @ r61-dlre-evaluation
 = Associez chaque situation à l’outil d’évaluation adapté. ⇒ Enfant de 2 ans aux urgences → EVENDOL
 ~ Enfant douloureux : quelle échelle selon la situation ?
 ~ Reliez l’enfant à l’outil de mesure de douleur.
+~ 2 ans, 7 ans, nouveau-né : quelle échelle de douleur ?
 
 @ r61-dlre-h3-ech1
 = Associer chaque échelle de douleur pédiatrique à son usage ⇒ Appariement
 ~ Échelles de douleur de l’enfant : laquelle pour quoi ?
 ~ À quoi sert chaque échelle pédiatrique ?
+~ EVA, EVENDOL, visages : que mesure chacune chez l’enfant ?
 
 @ r61-dlre-q2-ech1
 = Âge de l’enfant et échelle de douleur : appariez. ⇒ Appariement
 ~ Douleur : quelle échelle à quel âge ?
 ~ Reliez l’âge à l’outil d’évaluation de la douleur.
+~ Naissance, 3, 6 et 12 ans : avec quoi coter la douleur ?
 
 @ r61-depa-d3-aide1
 = Intervenant au domicile et rôle : appariez. ⇒ Appariement
 ~ Aide à domicile : qui fait quoi ?
 ~ Reliez chaque professionnel du domicile à sa tâche.
+~ Toilette, ménage, repas : quel intervenant sonne à la porte ?
 
 @ edn-124-01-v58
 = Associe chaque terme à sa définition. ⇒ Ménopause : arrêt définitif des règles ; périménopause : transition avec cycles irréguliers
 ~ Ménopause, périménopause, postménopause : quelle différence ?
 ~ Autour de la ménopause : que signifie chaque mot ?
+~ Règles irrégulières, dernières règles, années suivantes : quel mot employer ?
 
 @ r61-tme-e3-img1
 = Examen d’imagerie après chute et objectif : appariez. ⇒ Appariement
@@ -20352,11 +20449,13 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Type d’incontinence et mécanisme : appariez. ⇒ Appariement
 ~ Incontinences : quel mécanisme pour chacune ?
 ~ Effort, urgence, regorgement : pourquoi fuit-on ?
+~ En toussant, avant les toilettes, goutte à goutte : quelle incontinence ?
 
 @ r61-arth-diag-sites
 = Associe chaque tableau à la localisation arthrosique. ⇒ Douleur inguinale et rotation interne limitée : coxarthrose ; nodules d’Heberden : arthrose digitale
 ~ Arthrose : quelle articulation derrière chaque tableau ?
 ~ Reliez la douleur mécanique à son articulation.
+~ Aine, escaliers, base du pouce : quelle arthrose ?
 
 @ r61-depa-echelles
 = Associez chaque échelle à ce qu’elle évalue. ⇒ IADL de Lawton → activités instrumentales
@@ -20368,16 +20467,19 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Associer chaque angine ulcéreuse à son indice ⇒ Appariement
 ~ Angine ulcéreuse : quel indice pour quelle cause ?
 ~ Ulcération de la gorge : reliez cause et signe.
+~ Vincent, syphilis, hémopathie : quel indice dans la gorge ulcérée ?
 
 @ r61-tme-urgences
 = Associez chaque conséquence urgente à son contexte. ⇒ Station au sol prolongée → rhabdomyolyse
 ~ Après une chute : quelle urgence derrière chaque signe ?
 ~ Aîné tombé : reliez le tableau à sa conséquence.
+~ Jambe raccourcie, urines foncées, confusion tardive : quelle suite de chute ?
 
 @ r61-smit-transmission
 = Associez chaque mode de transmission à son exemple type. ⇒ Air → tuberculose
 ~ Modes de transmission : quel exemple pour chacun ?
 ~ Comment se transmet chaque infection citée ?
+~ Tuberculose, grippe, Clostridioides : par quel chemin passent-ils ?
 
 @ r61-toxi-l3-typ1
 = Associer chaque toxidermie à son trait ⇒ Appariement
@@ -20398,11 +20500,13 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Associe chaque voie à la dose équivalente à 60 mg de morphine orale. ⇒ IV : 20 mg ; SC : 30 mg
 ~ 60 mg de morphine orale : quel équivalent par voie ?
 ~ Changer de voie : quelle dose de morphine ?
+~ Oral 60 mg : combien en veineux, en sous-cutané, en oxycodone ?
 
 @ r61-marc-etiologies
 = Associez chaque démarche à son étiologie. ⇒ Steppage → paralysie des releveurs du pied
 ~ Troubles de la marche : quelle cause pour chacun ?
 ~ À quelle maladie correspond chaque démarche ?
+~ Faucher, talonner, stepper : quelle maladie se devine à la marche ?
 
 @ edn-102-04-v58
 = Associe chaque mouvement oculaire à sa définition. ⇒ Duction : un œil ; version : deux yeux même sens ; vergence : sens opposés
@@ -20414,6 +20518,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Associer chaque mouvement oculaire à sa définition ⇒ Appariement
 ~ Oculomotricité : reliez chaque mot à son mouvement.
 ~ Comment nomme-t-on chaque mouvement des yeux ?
+~ Œil en dehors, en dedans, deux yeux ensemble : quel terme ?
 
 @ r61-psor-e3-enf1
 = Forme de psoriasis de l’enfant et particularité : appariez. ⇒ Appariement
@@ -21599,11 +21704,13 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Caractéristique d’un deuil normal ou d’un deuil compliqué ? ⇒ Culpabilité centrée sur le défunt : normal
 ~ Deuil : trait normal ou complication ?
 ~ Après un décès : ce trait évoque-t-il un deuil normal ou compliqué ?
+~ Vagues de tristesse ou culpabilité envahissante : ce deuil est-il compliqué ?
 
 @ r61-depa-aides
 = Aide humaine ou aide technique ? ⇒ Téléassistance : technique
 ~ Perte d’autonomie : l’aide est-elle humaine ou technique ?
 ~ Trie ces aides aux personnes âgées : humaines ou techniques.
+~ Quelqu’un ou quelque chose : quelle aide pour cette personne âgée ?
 
 @ r61-tme-imagerie-objectif
 = Classez chaque examen d’imagerie : objectif traumatique ou étiologique ? ⇒ Radiographie de hanche → traumatique
@@ -21786,6 +21893,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Métrorragie post-ménopausique : ordonner l’exploration ⇒ Ordre
 ~ Saignement après la ménopause : quel examen, puis lequel ?
 ~ Femme ménopausée qui saigne : ordonne les explorations.
+~ Tache de sang à 62 ans : spéculum, échographie, biopsie, quelle succession ?
 
 @ r61-prur-arbre
 = Ordonnez la démarche étiologique devant un prurit. ⇒ Lésions spécifiques, localisation, bilan, réévaluation

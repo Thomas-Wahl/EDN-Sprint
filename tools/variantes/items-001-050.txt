@@ -50,11 +50,13 @@
 ~ Savoir médical et doute : que sais-tu ?
 ~ Le doute en médecine : vrai ou faux ?
 + Partager l’incertitude renforce la confiance ⇄ Partager l’incertitude est une faute déontologique
+~ Le médecin peut-il dire « je ne sais pas » ? Vrai ou faux ?
 
 @ lot-003-04
 = Associez chaque style de raisonnement à sa description. ⇒ Reconnaissance de forme → intuitive, experte
 ~ Raisonnement clinique : relie chaque style à sa description.
 ~ Deux façons de raisonner en médecine : à quoi correspond chacune ?
+~ Intuition rapide ou hypothèses testées : quel nom pour chaque raisonnement ?
 
 @ lot-003-14
 = Comment prendre en compte les représentations et attentes du patient ? ⇒ Questions ouvertes sur ses représentations ; Recherche de ses attentes de consultation ; Prise en compte de ses valeurs ; Reformulation
@@ -241,6 +243,7 @@
 = Associe chaque site à l’antiseptique adapté. ⇒ Peau saine : alcoolique ; muqueuse ou plaie : aqueux
 ~ Quel antiseptique pour quelle partie du corps ?
 ~ Relie chaque site à son antiseptique.
+~ Peau saine, muqueuse, plaie : lequel de ces antiseptiques y appliquer ?
 
 @ r61-qs-antiseptiques-regles
 = Règles d’utilisation des antiseptiques ? ⇒ Respecter le temps de contact ; Dater le flacon à l’ouverture ; Garder la même gamme de produits
@@ -289,6 +292,7 @@
 ~ Nettoyer une surface ou un matériel : que sais-tu de la désinfection ?
 ~ Désinfection à l’hôpital : tri du vrai et du faux.
 + Elle réduit le nombre de micro-organismes ⇄ Elle détruit en une fois les spores et les prions
+~ Désinfecter, nettoyer, stériliser : quelles différences ? Vrai ou faux ?
 
 @ r61-qs-detersion
 = Détersion : vrai ou faux ? ⇒ Élimine les salissures avant l’antisepsie
@@ -313,6 +317,7 @@
 = Méthode d’évaluation des pratiques et exemple : appariez. ⇒ Appariement
 ~ Évaluer ses pratiques : relie chaque méthode à un exemple.
 ~ Audit, RMM et autres : que fait chaque méthode ?
+~ Référentiel, décès discuté, indicateur : quelle méthode d’évaluation des pratiques ?
 
 @ r61-qs-eias
 = Associe chaque notion de gestion des risques à sa définition. ⇒ EIAS, EIG, évitable, événement porteur de risque
@@ -447,6 +452,7 @@ x Un laboratoire choisit les sujets ⇄ Les participants choisissent les sujets
 ~ Groupes de pairs : que sais-tu ?
 ~ Groupes de médecins qui discutent leurs dossiers : tri du vrai et du faux.
 + Ils se réunissent régulièrement ⇄ Ils réunissent médecins et patients
+~ Six généralistes tirent des dossiers au sort chaque mois : vrai ou faux ?
 
 @ r61-qs-pavm
 = Critères d’une pneumopathie acquise sous ventilation mécanique ? ⇒ Nouvel infiltrat radiologique ; Fièvre supérieure à 38 °C ; Sécrétions purulentes ; Prélèvement distal quantitatif positif
@@ -818,6 +824,7 @@ x Une complication prouve une faute ⇄ Une complication peut survenir sans faut
 = Associer chaque situation au délai définissant l’infection nosocomiale. ⇒ Appariement
 ~ Infection nosocomiale : quel délai pour quelle situation ?
 ~ Relie chaque contexte à son délai.
+~ 48 heures, 30 jours, un an : quel délai pour une infection de l’hôpital ?
 
 @ r61-resp-w2-ssf1
 = Associer chaque situation au régime d’indemnisation sans faute. ⇒ Appariement
@@ -910,11 +917,13 @@ x Une complication prouve une faute ⇄ Une complication peut survenir sans faut
 = Associe chaque situation de partage d’informations à la règle applicable. ⇒ Équipe de soins : partage sauf opposition ; hors équipe : consentement préalable ; famille : avec accord
 ~ Partager des informations sur un patient : quelle règle selon le destinataire ?
 ~ À qui transmettre des informations, et avec quel accord ?
+~ Infirmier, employeur, ayants droit : que peut-on leur dire d’un patient ?
 
 @ lot-007-08
 = Associe chaque sens du mot autonomie à sa définition. ⇒ Éthique : se donner sa propre loi ; fonctionnelle : réaliser seul les activités quotidiennes
 ~ Le mot autonomie a plusieurs sens : relie chacun à sa définition.
 ~ Éthique et gériatrie : associe chaque type d’autonomie à son sens.
+~ Autonomie du philosophe, du juriste ou du gériatre : quel sens ?
 
 @ lot-007-10
 = Conditions de validité des directives anticipées ? ⇒ Document écrit, daté et signé ; Identité complète de l’auteur ; Deux témoins si la personne ne peut écrire ; Consultées si le patient ne peut s’exprimer
@@ -1328,6 +1337,7 @@ x La famille peut imposer le soin à un majeur capable ⇄ La famille ne peut pa
 = Directe ou indirecte ? ⇒ Directe : critère explicite ; indirecte : règle neutre aux effets défavorables
 ~ Refuser à cause d’un critère, ou règle neutre qui exclut ?
 ~ Trie les situations : discrimination directe ou indirecte.
+~ Discrimination ouverte ou cachée dans une règle ?
 
 @ r61-discr-formes-sante
 = Quelles formes prennent les discriminations dans le système de santé ? ⇒ Refus de soins déguisé par des délais ; Douleur moins prise en charge selon l’origine perçue ; Propos stigmatisants ; Absence d’accessibilité pour le handicap
@@ -1669,6 +1679,7 @@ x Refuser à cause de l’origine est permis en libéral ⇄ Refuser à cause de
 = Associe chaque texte à son apport en éthique de la recherche. ⇒ Nuremberg : consentement ; Helsinki : comité d’éthique ; Belmont : trois principes
 ~ Quel texte a posé quel principe de la recherche sur l’homme ?
 ~ Relie chaque texte fondateur à ce qu’il a imposé.
+~ Nuremberg, Helsinki, Belmont : quelle avancée dans chaque texte ?
 
 @ lot-009-22
 = Associe chaque catégorie de RIPH (loi Jardé) à son exigence de consentement. ⇒ Catégorie 1 : écrit ; catégorie 2 : exprès ; catégorie 3 : non-opposition
@@ -2403,6 +2414,7 @@ x Le CCNE vote les lois ⇄ Le Parlement vote les lois
 = Ordonne les phases du cycle de la violence conjugale ⇒ Tension, agression, justification, lune de miel
 ~ Cycle de la violence conjugale : dans quel ordre ?
 ~ Violence dans le couple : remets les phases en ordre.
+~ Dispute, coups, excuses, promesses : quelle succession dans un couple violent ?
 
 @ r61-vio-couple2
 = Majeure sous emprise, danger immédiat, refuse le signalement : conduite ? ⇒ Signaler au procureur en l’informant
@@ -2420,6 +2432,7 @@ x Le CCNE vote les lois ⇄ Le Parlement vote les lois
 = Ordonne la conduite du médecin face à une victime de violences ⇒ Écouter, évaluer le danger, soigner, certificat, orienter
 ~ Victime de violences en consultation : range tes actions.
 ~ Violences révélées : par quoi commencer, par quoi finir ?
+~ « Mon mari me frappe » : quelle suite de gestes pour le médecin ?
 
 @ r61-vio-f-con1
 = Patient menaçant malgré la désescalade verbale : étape suivante ? ⇒ Appeler la sécurité
@@ -2530,6 +2543,7 @@ x Les violences se limitent aux coups ⇄ Les violences peuvent être psychologi
 ~ Un patient devient menaçant : que faire ? Vrai ou faux ?
 ~ Gérer l’agressivité au cabinet : que sais-tu ?
 + Parler calmement aide à désamorcer ⇄ Hausser le ton aide à désamorcer
+~ Il hausse le ton et bloque la porte : quelles affirmations sont justes ?
 
 @ r61-vio-r3-ins1
 = Violence institutionnelle : définition ? ⇒ Règle placée avant la personne
@@ -2585,6 +2599,7 @@ x Un homme victime relève d’une autre loi ⇄ Un homme peut aussi être victi
 = Associe chaque situation au type de violence interpersonnelle ⇒ Harcèlement d’un élève : violence scolaire
 ~ Violence : de quel type s’agit-il ?
 ~ Relie chaque scène à une forme de violence.
+~ Moqueries, humiliations, salaire confisqué : quelle violence pour chaque scène ?
 
 @ r61-vio-u-inst1
 = Violences institutionnelles : vrai ou faux ? ⇒ Organisation portant atteinte à la dignité
@@ -3336,6 +3351,7 @@ x Se laver avant l’examen facilite les prélèvements ⇄ Mieux vaut ne pas se
 = Associe chaque risque au traitement d’urgence ⇒ VIH : traitement post-exposition
 ~ Après une agression sexuelle : quel traitement pour quel risque ?
 ~ Relie chaque danger à sa prévention d’urgence.
+~ Grossesse, VIH, hépatite B : que prescrire dans les heures après un viol ?
 
 @ r61-vsx-urg2
 = Éléments du suivi après une agression sexuelle ? ⇒ Sérologies de contrôle ; Test de grossesse ; Suivi psychologique ; Orientation vers une association d’aide
@@ -3656,6 +3672,7 @@ x Une mort suspecte n’impose rien de particulier ⇄ Une mort suspecte impose 
 ~ Évaluer une incapacité totale de travail : que sais-tu ?
 ~ L’ITT au sens pénal, une incapacité : vrai ou faux ?
 + Elle mesure la gêne dans la vie courante ⇄ Elle mesure la perte de salaire
+~ Retraité frappé : une ITT a-t-elle un sens ? Vrai ou faux ?
 
 @ r61-cert-j-mort1
 = Mort encéphalique : critères cliniques ? ⇒ Coma aréactif ; Abolition des réflexes du tronc ; Absence de ventilation spontanée
@@ -3803,6 +3820,7 @@ x Le mari peut servir d’interprète ⇄ Un interprète neutre est préférable
 = Ordonne les phases du cycle de la violence conjugale. ⇒ Tension, agression, justification, lune de miel
 ~ Range les temps du cycle de la violence dans un couple.
 ~ Tension, explosion… : dans quel ordre se suivent les phases ?
+~ Couple violent : quel temps précède la « lune de miel » ? Range le cycle.
 
 @ r61-cert-vc-formes
 = Particularités des violences conjugales ? ⇒ Mécanisme d’emprise ; Aggravation pendant la grossesse ; Violences économiques
@@ -4164,6 +4182,7 @@ x Mieux vaut interroger la femme devant son conjoint ⇄ La femme se reçoit seu
 = Étapes psychiques décrites par Kübler-Ross face à la maladie grave : ordonner ⇒ Ordre
 ~ Annonce d’une mort prochaine : quelle réaction d’abord, laquelle à la fin ?
 ~ Kübler-Ross : range les cinq étapes.
+~ Du refus à la paix : dans quel ordre vit-on l’annonce, selon Kübler-Ross ?
 
 @ r61-mort-v-accomp
 = Accompagner un patient face à la mort : vrai ou faux ? ⇒ Écoute, vérité progressive, non-abandon
@@ -4379,6 +4398,7 @@ x Nutrition artificielle : un soin de confort à maintenir ⇄ Nutrition artific
 = Associez chaque situation au mode de soins le plus adapté. ⇒ Patient dangereux pour autrui → SDRE
 ~ Accord, refus, danger : quel mode d’hospitalisation en psychiatrie ?
 ~ Relie chaque patient au cadre de soins qui lui convient.
+~ Soins libres, à la demande d’un tiers, du préfet : pour quel patient ?
 
 @ r61-sdc-h-loi1
 = Soins sur décision du représentant de l’État : certificat initial ? ⇒ Un médecin extérieur à l’établissement
@@ -4677,6 +4697,7 @@ x Un oncle peut signer seul ⇄ Il faut un titulaire de l’autorité parentale
 ~ Consulter à distance : quelles règles ? Vrai ou faux ?
 ~ Cadre légal d’une téléconsultation : que sais-tu ?
 + Une ordonnance peut être faite à distance ⇄ Une ordonnance exige une consultation en présence
+~ Consultation en vidéo : consentement, données, trace écrite, vrai ou faux ?
 
 @ lot-017-04
 = Outils de communication et de coopération à distance entre professionnels ? ⇒ Messagerie sécurisée de santé ; Dossier médical partagé ; Téléexpertise ; Téléconsultation assistée par un infirmier
@@ -4779,6 +4800,7 @@ x Un oncle peut signer seul ⇄ Il faut un titulaire de l’autorité parentale
 = Associez chaque population à son régime de Sécurité sociale. ⇒ Exploitant agricole → MSA
 ~ Travailleur : à quelle caisse est-il rattaché ?
 ~ Relie chaque métier à son régime de sécurité sociale.
+~ Agriculteur, salarié, artisan : quelle caisse de Sécurité sociale ?
 
 @ r61-ps-m-pcs1
 = Parcours de soins coordonnés : vrai ou faux ? ⇒ Vrai/Faux
@@ -4896,6 +4918,7 @@ x Financement par les seules mutuelles ⇄ Financement par cotisations et CSG
 = Associe chaque notion à sa définition. ⇒ Facteur de risque : associé à la survenue ; étiologique : causal ; pronostique : évolution
 ~ Vocabulaire de la causalité : relie terme et définition.
 ~ Épidémiologie : apparie chaque notion à son sens.
+~ Facteur de risque, étiologique, pronostique : quelle nuance ?
 
 @ lot-020-18
 = Associe chaque étude à son point de départ. ⇒ Cohorte : exposition ; cas-témoins : maladie ; transversale : un instant donné
@@ -4906,6 +4929,7 @@ x Financement par les seules mutuelles ⇄ Financement par cotisations et CSG
 = Ce changement augmente-t-il ou diminue-t-il la puissance ? ⇒ Augmentent : effectif, différence attendue, alpha ; diminuent : variabilité, perdus de vue
 ~ Puissance d’une étude : dans quel sens joue chaque changement ?
 ~ Ce qui fait monter ou baisser la puissance d’un essai.
+~ Mieux détecter un effet réel : quels changements aident, lesquels gênent ?
 
 @ r61-rech-a-rec1
 = Recueil des données : qualités recherchées ? ⇒ Instruments validés ; Enquêteurs formés ; Données manquantes limitées
@@ -4998,6 +5022,7 @@ x Financement par les seules mutuelles ⇄ Financement par cotisations et CSG
 = Type de recherche et objet : appariez. ⇒ Appariement
 ~ Recherche : qu’étudie chaque type ?
 ~ Relie chaque type de recherche à son objet.
+~ Souris, patient, population : à quel type de recherche appartient ce travail ?
 
 @ r61-rech-i-ic1
 = Intervalle de confiance à 95 % : vrai ou faux ? ⇒ Évaluer
@@ -5014,6 +5039,7 @@ x Financement par les seules mutuelles ⇄ Financement par cotisations et CSG
 = Associe chaque catégorie de recherche à son consentement requis. ⇒ RIPH 1 : écrit ; RIPH 2 : exprès ; RIPH 3 : non-opposition
 ~ Loi Jardé : quel consentement pour quelle recherche ?
 ~ Relie chaque catégorie de recherche à sa forme de consentement.
+~ Risque élevé, risque minime, simple observation : écrit, oral ou non-opposition ?
 
 @ r61-rech-jarde-autor
 = Prérequis d’un essai médicamenteux de catégorie 1 ? ⇒ Avis favorable d’un CPP ; Autorisation de l’ANSM ; Consentement écrit
@@ -5092,11 +5118,13 @@ x Financement par les seules mutuelles ⇄ Financement par cotisations et CSG
 ~ p, intervalle de confiance : que disent-ils ? Vrai ou faux ?
 ~ Résultat « significatif » : que sais-tu ?
 + Un IC étroit traduit un effectif suffisant ⇄ Un IC étroit traduit un effet fort
+~ p à 0,03 : que peut-on affirmer ? Vrai ou faux ?
 
 @ r61-rech-types
 = Associe chaque type de recherche à sa définition. ⇒ Fondamentale : mécanismes ; translationnelle : du laboratoire au patient ; clinique : chez l’humain
 ~ Recherche en santé : que veut dire chaque nom ?
 ~ Relie chaque recherche à sa définition.
+~ Fondamentale, translationnelle, clinique : que cherche chacune ?
 
 @ r61-rech-w-fdr
 = Facteur associé à l’évolution d’une maladie déjà présente : définition de ? ⇒ Facteur pronostique
@@ -5314,6 +5342,7 @@ x Financement par les seules mutuelles ⇄ Financement par cotisations et CSG
 = Indicateur et définition : appariez. ⇒ Appariement
 ~ Indicateurs de santé : relie chacun à sa définition.
 ~ Incidence, prévalence et autres : que mesure chacun ?
+~ Quel mot pour les nouveaux cas, quel mot pour les cas présents ?
 
 @ r61-msp-s2-hand1
 = Définition légale du handicap (loi de 2005) : vrai ou faux ? ⇒ Vrai/Faux
@@ -5540,6 +5569,7 @@ x Les accidents tuent plus que les cancers ⇄ Les cancers tuent plus que les ac
 = Associe chaque examen à son terme de réalisation. ⇒ NFS 6e mois, HGPO 24-28 SA, streptocoque B en fin de grossesse
 ~ Grossesse : quel examen, à quel mois ?
 ~ Relie chaque examen de grossesse à son terme.
+~ NFS, HGPO, streptocoque B : à quel moment de la grossesse ?
 
 @ r61-gn-c-sur1
 = Hauteur utérine attendue en fin de grossesse ? ⇒ 30 à 32 cm
@@ -5563,6 +5593,7 @@ x Les accidents tuent plus que les cancers ⇄ Les cancers tuent plus que les ac
 = Associe chaque signe d’alerte à la complication évoquée. ⇒ Cholestase, prééclampsie, rupture des membranes, hyperémèse
 ~ Enceinte : que craindre devant chaque signe ?
 ~ Relie chaque signe d’alerte de grossesse à sa cause.
+~ Paumes qui grattent, vue brouillée, liquide clair : que craindre chez une femme enceinte ?
 
 @ r61-gn-conge
 = Durée du congé maternité pour un premier enfant ? ⇒ 16 semaines
@@ -5630,6 +5661,7 @@ x Le VIH est dépisté sans en parler ⇄ Le VIH est proposé avec accord
 = Associer chaque signe pendant la grossesse à sa complication ⇒ Appariement
 ~ Grossesse : quelle complication derrière quel symptôme ?
 ~ Relie chaque plainte à la complication de grossesse.
+~ Barre épigastrique, prurit, ventre cogné : quelle complication de la grossesse ?
 
 @ r61-gn-j-dg1
 = Échographie endovaginale : terme d’apparition du sac gestationnel intra-utérin ? ⇒ 5 SA
@@ -5653,6 +5685,7 @@ x Le VIH est dépisté sans en parler ⇄ Le VIH est proposé avec accord
 = Associe chaque situation au niveau de maternité adapté. ⇒ Niveau 1 : normal ; 2 : néonatologie ; 3 : réanimation néonatale
 ~ Quel niveau de maternité pour chaque grossesse ?
 ~ Relie chaque situation à la maternité de type 1, 2 ou 3.
+~ 28 SA, 34 SA ou grossesse banale : quel type de maternité ?
 
 @ r61-gn-o-psy1
 = Suivi psychosocial de la grossesse : vrai ou faux ? ⇒ Évaluer
@@ -5687,6 +5720,7 @@ x Le VIH est dépisté sans en parler ⇄ Le VIH est proposé avec accord
 = Associe chaque professionnel à son rôle dans le suivi de grossesse. ⇒ Sage-femme, généraliste, obstétricien, PMI
 ~ Suivi de grossesse : qui fait quoi ?
 ~ Relie chaque professionnel à la grossesse qu’il suit.
+~ Grossesse normale, à haut risque, visite à domicile : quel professionnel ?
 
 @ r61-gn-psy
 = Outils de la dimension psychosociale du suivi de grossesse ? ⇒ Entretien prénatal précoce ; Repérage des violences ; Entretien postnatal précoce
@@ -5741,17 +5775,20 @@ x C’est un contrat signé avec l’hôpital ⇄ C’est un échange sans valeu
 ~ DPNI positif : que faire ? Vrai ou faux ?
 ~ Résultat positif sur l’ADN fœtal : que sais-tu ?
 + Un faux positif est possible ⇄ Un faux positif est exclu par la technique
+~ Dépistage sanguin positif pour la trisomie 21, et maintenant ? Vrai ou faux ?
 
 @ r61-gn-t21-seuils
 = Associe chaque risque combiné à la conduite proposée. ⇒ < 1/1 000 : rien ; 1/1 000-1/51 : ADN libre ; ≥ 1/50 : caryotype
 ~ Trisomie 21 : quel risque calculé, quelle suite ?
 ~ Relie chaque niveau de risque à la conduite.
+~ 1/5 000, 1/500 ou 1/20 : que proposer pour la trisomie 21 ?
 
 @ r61-gn-u2-vob1
 = Violences obstétricales et gynécologiques : vrai ou faux ? ⇒ Vrai/Faux
 ~ Maltraitance en salle d’accouchement : que sais-tu ?
 ~ Respecter la femme pendant les soins : vrai ou faux ?
 + Le consentement se demande à chaque examen ⇄ Le consentement vaut pour toute la grossesse
+~ Examen imposé, douleur ignorée : quelles affirmations sont justes ?
 
 @ r61-gn-v-decl
 = Date limite de déclaration de la grossesse ? ⇒ 14 SA
@@ -6062,11 +6099,13 @@ x Une échographie normale exclut toute malformation ⇄ Une échographie normal
 = Métrorragies du premier trimestre et diagnostic : appariez. ⇒ Appariement
 ~ Saignement du début de grossesse : quel diagnostic ?
 ~ Relie chaque tableau du 1er trimestre à sa cause.
+~ Utérus vide, flocons de neige, hématome : quel diagnostic au premier trimestre ?
 
 @ r61-cg-geu
 = Associe chaque situation de GEU au traitement adapté. ⇒ Rupture : cœlioscopie ; stable : méthotrexate
 ~ GEU : quel traitement pour quelle patiente ?
 ~ Relie chaque situation de GEU à sa prise en charge.
+~ Choc, hCG à 1 800, hCG à 300 : chirurgie, méthotrexate ou attente ?
 
 @ r61-cg-h3-geu1
 = GEU : critères permettant le méthotrexate ? ⇒ β-hCG < 5 000 UI/L ; Hématosalpinx < 4 cm ; Patiente compliante
@@ -6841,6 +6880,7 @@ x On l’utilise si la trompe est rompue ⇄ Une rupture impose la chirurgie
 = Ordonne la prise en charge d’une GEU rompue avec choc ⇒ Voies veineuses, groupe Rh, chirurgie
 ~ Trompe rompue et choc : que fais-tu, dans quel ordre ?
 ~ Range les gestes devant une GEU rompue.
+~ GEU, pouls à 130 et ventre dur : quelle succession de gestes ?
 
 @ r61-gu-v-def
 = Grossesse extra-utérine : vrai ou faux ? ⇒ Nidation hors utérus, surtout tubaire
@@ -7375,6 +7415,7 @@ x Une échographie normale élimine la GEU ⇄ Une échographie normale n’éli
 ~ Radio, scanner, IRM chez une femme enceinte : que sais-tu ?
 ~ Images pendant la grossesse : tri du vrai et du faux.
 + Une radiographie du thorax irradie très peu le fœtus ⇄ Une radiographie du thorax dépasse le seuil malformatif
+~ Enceinte et mal au ventre : quelles images sont permises ? Vrai ou faux ?
 
 @ r61-dage-l3-dou1
 = Associer chaque situation de la femme enceinte à son diagnostic ou traitement ⇒ Appariement
@@ -7607,6 +7648,7 @@ x L’aspirine est donnée en urgence ⇄ L’aspirine est contre-indiquée
 = Prévention de la coqueluche du nourrisson : ancienne règle ou règle actuelle ? ⇒ Ancienne : cocooning seul ; actuelle : vaccin pendant chaque grossesse
 ~ Coqueluche du nourrisson : règle d’hier ou d’aujourd’hui ?
 ~ Trie les règles de prévention de la coqueluche.
+~ Vacciner l’entourage ou la femme enceinte : quelle règle est en vigueur ?
 
 @ r61-rfoet-i-gri1
 = Grippe et grossesse : mesures ? ⇒ Vaccination à tout terme ; Oseltamivir au mieux avant 48 h ; Paracétamol plutôt qu’AINS
@@ -8067,6 +8109,7 @@ x L’aspirine est donnée en urgence ⇄ L’aspirine est contre-indiquée
 = Classe les étapes de la démarche de prévention pour une salariée enceinte exposée. ⇒ Évaluer, supprimer ou substituer, aménager, réaffecter, sinon suspendre le contrat
 ~ Salariée enceinte exposée à un risque : dans quel ordre agir ?
 ~ Poste à risque et grossesse : remets les mesures en ordre.
+~ Laborantine enceinte manipulant un solvant : quelle mesure avant quelle autre ?
 
 @ r61-rpro-effets
 = Quels effets une exposition professionnelle peut-elle avoir sur la grossesse ? ⇒ Fausse couche ; Malformation ; Accouchement prématuré ; Retard de croissance intra-utérin ; Troubles du neurodéveloppement
@@ -8105,6 +8148,7 @@ x Le reclassement réduit le salaire ⇄ Le reclassement garde le salaire
 = Associe chaque exposition professionnelle à son type de risque. ⇒ Rayonnements : physique ; solvants, plomb : chimique ; CMV en crèche : biologique
 ~ Enceinte au travail : quel risque dans quel métier ?
 ~ Relie chaque métier à son danger pour la grossesse.
+~ Radiologie, crèche, champs traités : quel danger pour une salariée enceinte ?
 
 @ r61-rpro-u-g1
 = Expositions professionnelles et grossesse : vrai ou faux ? ⇒ Prévention avant la grossesse
@@ -8940,11 +8984,13 @@ x La vitamine K se donne en cas de saignement ⇄ La vitamine K se donne à tous
 = Intervalle d’âge gestationnel d’une naissance à terme ? ⇒ 37 à 41 SA
 ~ De combien à combien de semaines naît-on à terme ?
 ~ Naissance à terme : place les deux bornes.
+~ Ni prématuré ni post-terme : entre quelles semaines est-il né ?
 
 @ r61-nn-mesures
 = Associe chaque mensuration à sa valeur moyenne à terme ⇒ Poids 3 300 g, taille 50 cm, PC 35 cm
 ~ Bébé à terme : quelles mesures attend-on ?
 ~ Relie chaque mesure à sa valeur habituelle.
+~ Poids, taille, tête d’un nouveau-né : quelles valeurs moyennes ?
 
 @ r61-nn-puer
 = Conseils de puériculture adaptés au retour à domicile ? ⇒ Cordon nettoyé à l’eau et au savon ; Ne jamais secouer le bébé ; Siège auto dos à la route
@@ -9842,6 +9888,7 @@ x Elles imposent le sevrage ⇄ Elles n’imposent pas le sevrage
 = Associez chaque tableau fébrile du post-partum à son diagnostic. ⇒ Lochies fétides, utérus douloureux → endométrite
 ~ Fièvre après l’accouchement : quel diagnostic ?
 ~ Relie chaque tableau fébrile des suites de couches à sa cause.
+~ Lochies fétides, sein rouge, fièvre tenace : quelle cause après l’accouchement ?
 
 @ r61-spp-fievre-ttt
 = Traitement des infections du post-partum : vrai ou faux ? ⇒ Lymphangite : poursuivre l’allaitement
@@ -9872,6 +9919,7 @@ x Elles imposent le sevrage ⇄ Elles n’imposent pas le sevrage
 = Associer chaque situation hémorragique du post-partum à son repère ⇒ Appariement
 ~ Saigner après l’accouchement : relie chaque type à son repère.
 ~ Hémorragie immédiate ou secondaire : quel délai, quel seuil ?
+~ 500 mL, 24 heures, six semaines : quelle hémorragie après l’accouchement ?
 
 @ r61-spp-n-sur1
 = Suites de couches : surveillance quotidienne ? ⇒ Involution utérine ; Lochies ; Tension artérielle ; Mollets
@@ -9908,6 +9956,7 @@ x Un mal de tête persistant est banal ⇄ Un mal de tête persistant fait cherc
 ~ Phlébite chez une mère qui allaite : quels anticoagulants ?
 ~ Allaiter sous anticoagulant : tri du vrai et du faux.
 x La fluindione est l’AVK conseillé ⇄ La fluindione est déconseillée
+~ HBPM, AVK, anticoagulant direct pendant l’allaitement : vrai ou faux ?
 
 @ r61-spp-tvp
 = Quels signes évoquent une thrombose veineuse profonde dans le post-partum ? ⇒ Douleur du mollet ; Fébricule ; Pouls accéléré dissocié de la température ; Dyspnée brutale
@@ -10399,6 +10448,7 @@ x L’accord du conjoint est exigé ⇄ L’accord du conjoint n’est pas oblig
 ~ Pilule combinée oubliée : que sais-tu ?
 ~ Comprimé oublié : que faire ? Vrai ou faux ?
 + La troisième semaine est une période à risque ⇄ Le milieu de plaquette est la période la plus à risque
+~ Pilule combinée prise en retard, quelles règles suivre ? Vrai ou faux ?
 
 @ r61-ctr-i3-vasc1
 = Femme à risque vasculaire : contraception adaptée ? ⇒ DIU au cuivre ; Microprogestatif ; DIU au lévonorgestrel
@@ -10521,6 +10571,7 @@ x Le patch convient à une fumeuse de {38-45} ans ⇄ Le patch est déconseillé
 = Associe chaque forme estroprogestative à son rythme ⇒ Patch : un par semaine
 ~ Contraception œstroprogestative : quel rythme pour chaque présentation ?
 ~ Patch, pilule, anneau : associe la forme et sa fréquence.
+~ Chaque jour, chaque semaine, chaque mois : quelle contraception combinée ?
 
 @ r61-ctr-ov3-diu1
 = IMC {31-40}, rapport non protégé {hier|avant-hier} : contraception d’urgence la plus efficace ? ⇒ DIU au cuivre
@@ -10686,6 +10737,7 @@ x Contre-indiquées pendant l’allaitement ⇄ Possibles pendant l’allaitemen
 = Associe chaque contraception d’urgence à son délai maximal ⇒ Lévonorgestrel : 72 heures
 ~ Oubli de pilule : quelle solution, jusqu’à quand ?
 ~ Relie chaque contraception d’urgence à sa limite.
+~ 72 heures ou 5 jours : quelle contraception de rattrapage ?
 
 @ r61-ctr-urg2
 = Vrai ou faux sur la contraception d’urgence ⇒ Sans ordonnance, gratuite
@@ -11418,6 +11470,7 @@ x Le mari doit donner son accord ⇄ La femme décide seule
 = Associez chaque situation à l’examen d’imagerie de première intention. ⇒ DPA → échographie pelvienne endovaginale
 ~ Douleurs pelviennes : quelle imagerie d’abord selon la situation ?
 ~ Relie chaque algie pelvienne à son examen initial.
+~ Grossesse possible, sigmoïdite, endométriose : quelle imagerie pour ce pelvis douloureux ?
 
 @ r61-algp-c-cli1
 = Douleur pelvienne aiguë : éléments clés de l’interrogatoire ? ⇒ Date des dernières règles ; Facteur déclenchant ; Caractéristiques de la douleur
@@ -11849,6 +11902,7 @@ x Le mari doit donner son accord ⇄ La femme décide seule
 = Associe chaque terme à sa définition. ⇒ Primaire : pas de règles à 15 ans ; secondaire : arrêt ≥ 3 mois ; spanioménorrhée : cycles > 35-45 jours
 ~ Absence de règles : quel terme pour quelle situation ?
 ~ Relie chaque terme d’aménorrhée à sa définition.
+~ Primaire, secondaire et autres : que veut dire chaque aménorrhée ?
 
 @ lot-042-04
 = Associe chaque cause d’absence d’utérus à ses caractéristiques. ⇒ Rokitansky : 46,XX, pilosité normale ; insensibilité aux androgènes : 46,XY, pilosité absente, testicules
@@ -11859,6 +11913,7 @@ x Le mari doit donner son accord ⇄ La femme décide seule
 = Associe chaque tableau d’hyperandrogénie à sa cause. ⇒ SOPK : cause la plus fréquente ; 17-OHP élevée : bloc en 21-hydroxylase ; virilisation rapide : tumeur
 ~ Excès d’androgènes chez une femme : quelle cause ?
 ~ Relie chaque tableau d’hirsutisme à sa cause.
+~ Hirsutisme lent ou virilisation brutale : ovaire ou surrénale en cause ?
 
 @ lot-042-09
 = Éléments du diagnostic d’aménorrhée hypothalamique fonctionnelle ? ⇒ Restriction alimentaire ; Activité physique intensive ; Œstradiol bas avec gonadotrophines basses ; Prolactine normale
@@ -11882,6 +11937,7 @@ x Le mari doit donner son accord ⇄ La femme décide seule
 = Associe chaque situation d’aménorrhée primaire à l’examen clé. ⇒ Utérus absent : caryotype ; FSH élevée : caryotype (Turner) ; FSH basse : IRM et odorat
 ~ Jamais de règles : quelle situation, quel examen ?
 ~ Relie chaque aménorrhée primaire à son examen.
+~ 16 ans, premières règles attendues : quel examen selon le tableau ?
 
 @ r61-amen-e-ica1
 = Insensibilité complète aux androgènes : conduite vis-à-vis des testicules ? ⇒ Gonadectomie discutée
@@ -12144,11 +12200,13 @@ x Il faut attendre un an sans règles pour explorer ⇄ Trois mois sans règles 
 = Range chaque cause de saignement utérin : organique ou fonctionnelle ? ⇒ Organique : polype, adénomyose, myome, cancer ; fonctionnelle : dysovulation, trouble de l’hémostase, iatrogène
 ~ Saignement utérin : lésion ou hormones ?
 ~ Trie les saignements : une lésion existe, ou pas.
+~ Polype, fibrome ou absence d’ovulation : saignement organique ou fonctionnel ?
 
 @ lot-043-05
 = Associe chaque examen d’imagerie à son indication. ⇒ Échographie pelvienne : première intention ; hystérosonographie : lésion endocavitaire ; IRM : cartographie
 ~ Voir l’utérus : quel examen pour quelle question ?
 ~ Relie chaque imagerie de l’utérus à son usage.
+~ Écho, IRM, hystérosonographie : quand choisir chacune pour l’utérus ?
 
 @ lot-043-06
 = Prélèvements devant un saignement utérin : vrai ou faux ? ⇒ Biopsie d’endomètre après 45 ans ou ménopause ; frottis : dépistage, pas diagnostic
@@ -14618,6 +14676,7 @@ x Le garçon atteint a un petit volume testiculaire ⇄ Le garçon atteint a de 
 ~ Carnet de santé de l’enfant : que sais-tu ?
 ~ Qui peut lire le carnet de santé ? Vrai ou faux ?
 + Les vaccins y sont notés ⇄ Les bulletins scolaires y sont notés
+~ Carnet de santé : contenu, accès, garde, vrai ou faux ?
 
 @ r61-suiv-courbes
 = Vrai ou faux sur les courbes de corpulence de l’enfant ⇒ Nommer la courbe utilisée
@@ -15246,6 +15305,7 @@ x Le garçon atteint a un petit volume testiculaire ⇄ Le garçon atteint a de 
 = Associe chaque aliment à l’âge où il est permis. ⇒ Légumes, œuf, arachide en poudre : 4-6 mois ; miel, lait de vache : 1 an
 ~ Diversification : à partir de quand chaque aliment ?
 ~ Relie chaque aliment à son âge d’introduction.
+~ Miel, œuf, fromage : à quel âge les autoriser ?
 
 @ r61-nour-allergenes
 = Aliments allergisants pendant la diversification : vrai ou faux ? ⇒ Introduction entre 4 et 6 mois, y compris chez l’enfant à risque
@@ -15259,6 +15319,7 @@ x Les allergènes s’introduisent après 1 an ⇄ Les allergènes s’introduis
 = Ancienne règle ou règle actuelle ? ⇒ Ancienne : retarder les allergènes, lait HA préventif ; actuelle : introduction précoce
 ~ Alimentation du nourrisson : ce conseil est-il ancien ou actuel ?
 ~ Trie ces conseils de diversification : périmés ou en vigueur ?
+~ Œuf retardé, lait HA, vitamine D : conseil périmé ou actuel ?
 
 @ r61-nour-ci-allait
 = Contre-indications à l’allaitement maternel ? ⇒ Galactosémie congénitale ; Infection maternelle à HTLV-1 ; Chimiothérapie maternelle
@@ -15350,6 +15411,7 @@ x On diversifie dès 2 mois ⇄ On diversifie entre 4 et 6 mois
 = Classe l’évolution des textures pendant la diversification. ⇒ Lisse, moulinée, écrasée, petits morceaux
 ~ De la purée au morceau : dans quel ordre ?
 ~ Range les textures proposées au nourrisson.
+~ Bébé apprend à mâcher : quelle texture après quelle autre ?
 
 @ r61-nour-vitk
 = Schéma de vitamine K chez un nouveau-né allaité exclusivement ? ⇒ Naissance, J4 à J7, puis 1 mois
@@ -15863,6 +15925,7 @@ x La vitamine C se donne chaque jour en gouttes ⇄ Seules les vitamines K et D 
 = Ordonne la prise en charge d’un paraphimosis. ⇒ Antalgie, compression de l’œdème, réduction manuelle, chirurgie si échec
 ~ Gland étranglé : range les étapes du soin.
 ~ Que faire d’abord, que faire ensuite devant un paraphimosis ?
+~ Prépuce coincé derrière le gland : quel soin avant quel autre ?
 
 @ r61-hydr-m-img1
 = Hydrocèle de l’adulte : échographie pour ? ⇒ Cause secondaire
@@ -15912,6 +15975,7 @@ x La vitamine C se donne chaque jour en gouttes ⇄ Seules les vitamines K et D 
 = Paraphimosis : ordonnez la prise en charge. ⇒ Ordre
 ~ Réduire un paraphimosis : dans quel ordre agir ?
 ~ Range les gestes, de l’antidouleur à la chirurgie.
+~ Anneau qui étrangle le gland : antalgie, compression, réduction, quelle succession ?
 
 @ r61-scrot-crypto-bilan
 = Nouveau-né, testicules non palpables des deux côtés : à faire en urgence ? ⇒ Caryotype ; 17-OH-progestérone ; Ionogramme sanguin ; Avis spécialisé rapide
@@ -15975,6 +16039,7 @@ x La vitamine C se donne chaque jour en gouttes ⇄ Seules les vitamines K et D 
 = Associer chaque anomalie préputiale à sa définition ⇒ Appariement
 ~ Prépuce : quel nom pour quelle anomalie ?
 ~ Relie chaque mot du prépuce à sa définition.
+~ Phimosis, paraphimosis, balanoposthite : que signifie chaque terme ?
 
 @ r61-scrot-hydrocele-diag
 = Caractéristiques cliniques d’une hydrocèle vaginale ? ⇒ Indolore ; Transilluminable ; Rénitente ; Testicule difficile à palper
@@ -16042,11 +16107,13 @@ x La vitamine C se donne chaque jour en gouttes ⇄ Seules les vitamines K et D 
 = Associe le terrain au germe le plus probable d’orchi-épididymite. ⇒ Jeune : Chlamydia, gonocoque ; âgé : entérobactéries
 ~ Orchi-épididymite : quel homme, quel germe ?
 ~ Relie chaque patient à son germe.
+~ 25 ans ou 70 ans, bourse infectée : quel germe attendre ?
 
 @ r61-scrot-orientation
 = Grosse bourse : aiguë douloureuse ou chronique indolore ? ⇒ Aiguë : torsion, orchi-épididymite, Fournier ; chronique : hydrocèle, varicocèle, tumeur
 ~ Grosse bourse : que dit la douleur ?
 ~ Trie les grosses bourses selon le tableau.
+~ Bourse gonflée : la douleur est-elle aiguë ou absente ?
 
 @ r61-scrot-p-orc2
 = Orchi-épididymite du sujet jeune, contexte d’IST : traitement ? ⇒ Ceftriaxone et doxycycline
@@ -16071,6 +16138,7 @@ x La vitamine C se donne chaque jour en gouttes ⇄ Seules les vitamines K et D 
 = Associe chaque situation à son traitement de première intention. ⇒ Phimosis : dermocorticoïde ; paraphimosis : réduction ; balanite candidosique : antifongique
 ~ Verge et bourses de l’enfant : quel traitement pour quoi ?
 ~ Relie chaque problème génital à son premier traitement.
+~ Phimosis, paraphimosis, balanite : crème ou geste ?
 
 @ r61-scrot-q2-cry1
 = Testicule oscillant ou cryptorchide : vrai ou faux ? ⇒ Vrai/Faux
@@ -16088,6 +16156,7 @@ x La vitamine C se donne chaque jour en gouttes ⇄ Seules les vitamines K et D 
 = Associer chaque situation préputiale à sa description. ⇒ Appariement
 ~ Prépuce serré : en avant ou en arrière du gland ?
 ~ Relie chaque situation du prépuce à son nom.
+~ Anneau, décalottage, recalottage : quelle anomalie du prépuce ?
 
 @ r61-scrot-t3-hyd1
 = Torsion d’hydatide certaine cliniquement : traitement ? ⇒ Symptomatique
@@ -16107,6 +16176,7 @@ x La vitamine C se donne chaque jour en gouttes ⇄ Seules les vitamines K et D 
 = Torsion du cordon ou orchi-épididymite ? ⇒ Torsion : brutal, apyrétique, crémastérien aboli ; épididymite : progressif, fébrile, Prehn positif
 ~ Bourse douloureuse : torsion ou infection ?
 ~ Trie les signes d’une bourse aiguë.
+~ Crémastérien aboli ou fièvre avec brûlures : torsion ou épididymite ?
 
 @ r61-scrot-torsion-hydatide
 = Garçon prépubère, douleur au pôle supérieur, point bleu sous la peau : diagnostic ? ⇒ Torsion d’hydatide
@@ -16119,6 +16189,7 @@ x La vitamine C se donne chaque jour en gouttes ⇄ Seules les vitamines K et D 
 ~ Bourse douloureuse : que vaut l’échographie ? Vrai ou faux ?
 ~ Écho-doppler du testicule : que sais-tu ?
 + Un flux absent fait opérer ⇄ Un flux absent est normal chez l’adolescent
+~ Faut-il attendre le doppler avant d’opérer une bourse ? Vrai ou faux ?
 
 @ r61-scrot-u-crypt1
 = Testicule oscillant : conduite à tenir ? ⇒ Surveillance jusqu’à la puberté
@@ -16572,6 +16643,7 @@ x Un scanner thoraco-abdominal est fait d’emblée ⇄ Une échographie rénale
 ~ Lait maternel, combien de temps et avec quelle infection ? Vrai ou faux ?
 x L’hépatite C contre-indique l’allaitement ⇄ L’hépatite C autorise l’allaitement hors crevasse
 x L’OMS conseille 3 mois d’allaitement exclusif ⇄ L’OMS conseille 6 mois d’allaitement exclusif
+~ Allaiter avec une hépatite B, et jusqu’à quand ? Vrai ou faux ?
 
 @ r61-vsx-z2-suv1
 = Suivi après agression sexuelle : vrai ou faux ? ⇒ Vrai/Faux
@@ -16579,6 +16651,7 @@ x L’OMS conseille 3 mois d’allaitement exclusif ⇄ L’OMS conseille 6 mois
 ~ Victime d’agression sexuelle, le suivi : vrai ou faux ?
 x Le suivi est réservé aux plaignantes ⇄ Le suivi est proposé même sans plainte
 x Le vaccin contre l’hépatite B est inutile après coup ⇄ La vaccination contre l’hépatite B est vérifiée
+~ Un viol il y a un mois : quel suivi prévoir ? Vrai ou faux ?
 
 @ r61-suiv-j3-scol1
 = Bilans de santé à l’âge scolaire : vrai ou faux ? ⇒ Vrai/Faux
@@ -16593,6 +16666,7 @@ x Le vaccin contre l’hépatite B est inutile après coup ⇄ La vaccination co
 ~ Le médecin de l’école, son rôle : vrai ou faux ?
 ~ La médecine à l’école : vrai ou faux ?
 + Elle repère les troubles des apprentissages ⇄ Elle délivre les ordonnances des traitements chroniques
+~ Infirmière, PAI, visite de 6 ans : l’école et la santé, vrai ou faux ?
 
 @ r61-gn-z2-tu1
 = Diagnostic de grossesse : vrai ou faux ? ⇒ Vrai/Faux
@@ -16600,6 +16674,7 @@ x Le vaccin contre l’hépatite B est inutile après coup ⇄ La vaccination co
 ~ Suis-je enceinte ? Vrai ou faux ?
 x Le dosage d’hCG sanguin date précisément la grossesse ⇄ La mesure craniocaudale date précisément la grossesse
 x La palpation abdominale suffit à 5 SA ⇄ L’utérus devient palpable au-dessus du pubis vers 12 SA
+~ Test urinaire, échographie, utérus : grossesse débutante, vrai ou faux ?
 
 @ r61-geno-prescription
 = Vrai ou faux sur la prescription d’un test génétique constitutionnel ? ⇒ Consentement écrit du patient
@@ -16666,6 +16741,7 @@ x La palpation abdominale suffit à 5 SA ⇄ L’utérus devient palpable au-des
 ~ Règles de la profession médicale : vrai ou faux ?
 + L’Ordre des médecins veille à son respect ⇄ Le conseil régional élu veille à son respect
 + Le secret professionnel y figure ⇄ La grille des honoraires y figure
+~ Déontologie médicale et Code de la santé publique : vrai ou faux ?
 
 @ r61-gn-maux-nonmed
 = Conseils pendant la grossesse : vrai ou faux ? ⇒ Activité physique, zéro alcool, prévention toxoplasmose et listériose
@@ -16695,12 +16771,14 @@ x La palpation abdominale suffit à 5 SA ⇄ L’utérus devient palpable au-des
 ~ Signes de lutte d’un nouveau-né : vrai ou faux ?
 + Le geignement en fait partie ⇄ La fréquence cardiaque en fait partie
 + Le battement des ailes du nez en fait partie ⇄ La cyanose en fait partie
+~ Geignement, tirage, battement des ailes du nez : quelles affirmations sont justes ?
 
 @ edn-035-04-v58
 = Cycle menstruel normal (FIGO) : vrai ou faux ? ⇒ Cycle 24 à 38 jours, règles ≤ 8 jours
 ~ Durées et rythme des règles normales : vrai ou faux ?
 ~ Un cycle normal, quels chiffres ? Vrai ou faux ?
 + La phase folliculaire a une durée variable ⇄ La phase folliculaire a une durée fixe
+~ Rythme, durée, ovulation : les règles sans anomalie, vrai ou faux ?
 
 @ r61-gn-m3-ter1
 = Datation de la grossesse : vrai ou faux ? ⇒ Vrai/Faux
@@ -16715,6 +16793,7 @@ x La palpation abdominale suffit à 5 SA ⇄ L’utérus devient palpable au-des
 ~ Croyances et attentes en consultation : vrai ou faux ?
 x Elles sont corrigées avant d’être écoutées ⇄ Elles sont écoutées avant d’être discutées
 x Elles sont sans influence sur l’observance ⇄ Elles influencent l’observance
+~ Ce que le malade imagine de sa maladie, faut-il le demander ? Vrai ou faux ?
 
 @ r61-cg-f3-prev1
 = Grossesse après prééclampsie : vrai ou faux ? ⇒ Vrai/Faux
@@ -16722,6 +16801,7 @@ x Elles sont sans influence sur l’observance ⇄ Elles influencent l’observa
 ~ Antécédent de pré-éclampsie, que prévoir ? Vrai ou faux ?
 + La dose va de 100 à 160 mg par jour ⇄ La dose est de 500 mg par jour
 + Le risque de récidive est augmenté ⇄ Le risque de récidive est nul
+~ Elle a fait une éclampsie et veut un second enfant : vrai ou faux ?
 
 @ r61-qs-w2-ias1
 = Infections associées aux soins : vrai ou faux ? ⇒ Vrai/Faux
@@ -16729,6 +16809,7 @@ x Elles sont sans influence sur l’observance ⇄ Elles influencent l’observa
 ~ Nosocomial, définition et délais : vrai ou faux ?
 x Une infection en incubation à l’entrée est nosocomiale ⇄ Une infection en incubation à l’entrée est écartée
 x Une infection apparue 6 heures après l’entrée est nosocomiale ⇄ Une infection apparue 4 jours après l’entrée est nosocomiale
+~ Fièvre trois jours après l’admission : quelles affirmations sont justes ?
 
 @ r61-cg-m3-fie1
 = Fièvre pendant la grossesse : vrai ou faux ? ⇒ Vrai/Faux
@@ -16743,6 +16824,7 @@ x Une infection apparue 6 heures après l’entrée est nosocomiale ⇄ Une infe
 ~ HPP, de quoi parle-t-on ? Vrai ou faux ?
 + Forme sévère à partir de 1 000 mL ⇄ Forme sévère à partir de 300 mL
 + Atonie : première cause ⇄ Coagulopathie : première cause
+~ Volume, délai, césarienne : définir l’hémorragie de la délivrance, vrai ou faux ?
 
 @ r61-cg-m3-map1
 = Bilan d’une menace d’accouchement prématuré : vrai ou faux ? ⇒ Vrai/Faux
@@ -16750,6 +16832,7 @@ x Une infection apparue 6 heures après l’entrée est nosocomiale ⇄ Une infe
 ~ Risque d’accouchement avant terme, l’évaluation : vrai ou faux ?
 + L’échographie mesure la longueur du col ⇄ Le pelviscanner mesure la longueur du col
 + Un ECBU est demandé ⇄ Une ponction lombaire est demandée
+~ Col court, col long, infection : évaluer une MAP, vrai ou faux ?
 
 @ r61-suiv-j3-ind1
 = Les 20 examens obligatoires de l’enfant, prise en charge : vrai ou faux ? ⇒ Vrai/Faux
@@ -16757,12 +16840,14 @@ x Une infection apparue 6 heures après l’entrée est nosocomiale ⇄ Une infe
 ~ Visites obligatoires de l’enfant : vrai ou faux ?
 + Trois donnent lieu à un certificat ⇄ Dix donnent lieu à un certificat
 + Le carnet de santé les consigne ⇄ Le dossier scolaire les consigne
+~ Combien d’examens, à quel prix, par qui ? L’enfant suivi, vrai ou faux ?
 
 @ lot-031-03
 = Modifications de l’utérus gravide : vrai ou faux ? ⇒ L’isthme forme le segment inférieur
 ~ Col et isthme en fin de grossesse : vrai ou faux ?
 ~ L’utérus se transforme pendant la grossesse : vrai ou faux ?
 + La hauteur utérine augmente avec le terme ⇄ La hauteur utérine se stabilise à 20 SA
+~ Isthme, col, contractions : l’utérus à terme, vrai ou faux ?
 
 @ r61-nour-vegetal
 = Boisson à l’amande comme lait exclusif chez un nourrisson : risque ? ⇒ Dénutrition sévère et carences
@@ -16921,6 +17006,7 @@ x Une infection apparue 6 heures après l’entrée est nosocomiale ⇄ Une infe
 = Responsabilité de sanction ou d’indemnisation ? ⇒ Pénale : sanction
 ~ Punir ou réparer : à quoi sert chaque responsabilité ?
 ~ Trie les responsabilités du médecin selon leur but.
+~ Procès d’un médecin : veut-on punir ou dédommager ?
 
 @ r61-pub-retard-cadres
 = Classez chaque cause : retard pubertaire hypogonadotrope ou hypergonadotrope ? ⇒ Syndrome de Turner → hypergonadotrope
@@ -16932,36 +17018,43 @@ x Une infection apparue 6 heures après l’entrée est nosocomiale ⇄ Une infe
 = Range chaque méthode : hormonale ou non hormonale ? ⇒ Hormonales : pilule, implant ; non hormonales : DIU cuivre, préservatif
 ~ Contraception : avec ou sans hormone ?
 ~ Trie ces moyens de contraception selon leur contenu.
+~ Cette contraception agit-elle par une hormone ?
 
 @ r61-scrot-phimosis-sort
 = Phimosis ou paraphimosis ? ⇒ Phimosis : décalottage impossible ; paraphimosis : recalottage impossible
 ~ Prépuce serré : quel terme pour chaque situation ?
 ~ Trie chaque trait : phimosis ou paraphimosis.
+~ Prépuce qui refuse de reculer ou de revenir : quel mot ?
 
 @ r61-allm-benefices
 = Classez chaque bénéfice démontré : pour l’enfant ou pour la mère ? ⇒ Moins de cancer du sein → mère
 ~ Allaiter : qui profite de chaque bénéfice ?
 ~ Trie les avantages de l’allaitement : bébé ou mère.
+~ Lait maternel : l’enfant ou sa mère en tire-t-il ce bénéfice ?
 
 @ edn-026-02-v58
 = Classez chaque cause de douleur : obstétricale ou non obstétricale ? ⇒ Menace d’accouchement prématuré → obstétricale
 ~ Ventre douloureux chez une femme enceinte : cause liée à la grossesse ?
 ~ Trie les causes de douleur abdominale pendant la grossesse.
+~ Contractions ou appendice : la grossesse explique-t-elle cette douleur ?
 
 @ r61-pub-precoce-def
 = Classez chaque situation : puberté précoce ou non ? ⇒ Seins à 7 ans → puberté précoce
 ~ Signes pubertaires : trop tôt ou dans les limites ?
 ~ Trie ces enfants : développement normal ou précoce.
+~ Seins à 7 ans, puberté à 12 ans : précoce ou normal ?
 
 @ edn-042-03-v54
 = Classe la démarche devant une aménorrhée secondaire. ⇒ β-hCG, examen clinique, FSH, LH, œstradiol, prolactine, TSH, puis échographie et examens orientés
 ~ Règles absentes depuis 3 mois : dans quel ordre explorer ?
 ~ Aménorrhée secondaire : remets le bilan dans l’ordre.
+~ 25 ans, trois mois sans règles : quelle suite d’examens ?
 
 @ r61-gn-t21
 = Ordonne la démarche de dépistage de la trisomie 21. ⇒ Information, dépistage combiné, ADN libre si risque, caryotype
 ~ Trisomie 21 : quelle suite d’étapes proposer à une femme enceinte ?
 ~ Dépister la trisomie 21 : remets la démarche dans l’ordre.
+~ ADN libre, dépistage combiné, caryotype : quel ordre pour la trisomie 21 ?
 
 @ r61-cyme-c3-urg1
 = Saignement utérin abondant avec instabilité : ordonnez. ⇒ Ordre
@@ -16973,36 +17066,43 @@ x Une infection apparue 6 heures après l’entrée est nosocomiale ⇄ Une infe
 = Classe les étapes d’un projet de recherche. ⇒ Question, hypothèse, protocole, recueil, analyse, publication
 ~ De l’idée à l’article : quelle suite d’étapes ?
 ~ Mener une étude scientifique : remets les étapes dans l’ordre.
+~ Question, protocole, recueil, publication : comment s’enchaîne une étude ?
 
 @ r61-ctr-oubli
 = Oubli de plus de 12 h d’une pilule combinée : ordonne la conduite ⇒ Prendre la pilule oubliée, poursuivre, préservatif 7 jours
 ~ Pilule oubliée depuis 20 heures : que faire, dans l’ordre ?
 ~ Retard de prise d’une pilule œstroprogestative : remets la conduite dans l’ordre.
+~ Comprimé d’hier retrouvé ce soir : quelle action avant quelle autre ?
 
 @ lot-001-15
 = Ordonnez les étapes de l’annonce d’une mauvaise nouvelle (SPIKES). ⇒ Préparer l’entretien et le cadre
 ~ Annoncer un diagnostic grave : quelles étapes, dans quel ordre ?
 ~ Protocole SPIKES : remets ses temps dans l’ordre.
+~ Cadre, questions, annonce, émotions, suite : comment s’enchaîne SPIKES ?
 
 @ r61-nour-lait-choix
 = Associe chaque âge au lait recommandé. ⇒ 0-6 mois : lait maternel ou 1er âge ; 6-12 mois : 2e âge ; 1-3 ans : croissance
 ~ Du nouveau-né à l’enfant : quel lait à quel âge ?
 ~ Relie chaque période au lait qui convient.
+~ Premier âge, deuxième âge, croissance : à quel moment ?
 
 @ lot-020-26
 = Associe chaque situation au type de biais. ⇒ Sélection : population non comparable ; classement : erreur de mesure ; confusion : tiers facteur
 ~ Étude faussée : quel défaut, quel nom ?
 ~ Relie chaque défaut de méthode au biais qu’il crée.
+~ Témoins, questionnaire, âge : quel biais dans quelle étude ?
 
 @ r61-msp-indicateurs
 = Associez chaque indicateur à sa définition. ⇒ Incidence → nouveaux cas sur une période
 ~ Épidémiologie : quel indicateur mesure quoi ?
 ~ Relie chaque terme de santé publique à son sens.
+~ Population malade : que compte chaque chiffre ?
 
 @ edn-033-04-v57
 = Associez chaque complication de l’allaitement à son tableau. ⇒ Lymphangite → placard rouge unilatéral, fièvre
 ~ Mère qui allaite et a mal : quel tableau, quel nom ?
 ~ Relie chaque problème de sein allaitant à ses signes.
+~ Sein douloureux d’une mère : crevasse, engorgement ou abcès ?
 
 @ r61-gn-echo
 = Associe chaque échographie à son objectif principal. ⇒ 11-13 SA datation ; 22 SA morphologie ; 32 SA croissance
@@ -17015,16 +17115,19 @@ x Une infection apparue 6 heures après l’entrée est nosocomiale ⇄ Une infe
 = Associez chaque terme à sa définition. ⇒ Tiers payant → pas d’avance de frais
 ~ Assurance maladie : que veut dire chaque reste à charge ?
 ~ Relie chaque mot du remboursement à son sens.
+~ Forfait, ticket, tiers payant : qui paye quoi ?
 
 @ r61-cg-t3-causes
 = Associe chaque cause d’hémorragie tardive à son tableau. ⇒ Praevia, hématome rétroplacentaire, rupture utérine, Benckiser
 ~ Saignement en fin de grossesse : quel tableau, quelle cause ?
 ~ Relie chaque hémorragie du 3e trimestre à ses signes.
+~ Utérus de bois ou sang indolore : quelle hémorragie du 3e trimestre ?
 
 @ r61-pub-definitions
 = Associez chaque terme à sa définition. ⇒ Thélarche → début du développement mammaire
 ~ Vocabulaire de la puberté : quel mot, quel événement ?
 ~ Relie chaque étape pubertaire à son nom.
+~ Ménarche, pubarche, thélarche : à quoi correspond chacune ?
 
 @ r61-droi-j3-dev1
 = Droits et devoirs du patient : vrai ou faux ? ⇒ Vrai/Faux
@@ -17032,6 +17135,7 @@ x Une infection apparue 6 heures après l’entrée est nosocomiale ⇄ Une infe
 ~ Règles à respecter quand on est soigné : vrai ou faux ?
 + Respecter le règlement intérieur ⇄ Filmer les soignants sans leur accord
 + Régler les frais non remboursés ⇄ Choisir le médicament prescrit
+~ Refuser un soin, donner son identité, payer : vrai ou faux ?
 
 @ r61-rais-x2-dec1
 = Décision médicale : vrai ou faux ? ⇒ Vrai/Faux
@@ -17039,6 +17143,7 @@ x Une infection apparue 6 heures après l’entrée est nosocomiale ⇄ Une infe
 ~ Comment se prend une décision de soin ? Vrai ou faux ?
 x Une certitude diagnostique est requise ⇄ Une part d’incertitude est acceptée
 x Les preuves scientifiques suffisent ⇄ L’expérience clinique compte aussi
+~ Ne rien prescrire, est-ce décider ? Vrai ou faux ?
 
 @ r61-vsx-a3-mut1
 = Mutilations sexuelles féminines, statut pénal : vrai ou faux ? ⇒ Vrai/Faux
@@ -17046,12 +17151,14 @@ x Les preuves scientifiques suffisent ⇄ L’expérience clinique compte aussi
 ~ Femme excisée, droit et réparation : vrai ou faux ?
 x Le secret interdit de signaler une mineure à risque ⇄ Une mineure à risque peut être signalée
 x La prescription court dès l’acte pour une mineure ⇄ La prescription court à la majorité
+~ Fillette menacée d’excision pendant les vacances : quelles affirmations sont justes ?
 
 @ r61-cg-htag-lt
 = Après une prééclampsie : vrai ou faux ? ⇒ Risque cardiovasculaire et rénal augmenté à vie
 ~ Femme qui a fait une toxémie, l’avenir : vrai ou faux ?
 ~ Pré-éclampsie passée, risques à long terme : vrai ou faux ?
 + Le risque d’insuffisance rénale augmente ⇄ La contraception estroprogestative est conseillée si HTA
+~ Tension, AVC, rein dix ans après une prééclampsie : vrai ou faux ?
 
 @ r61-scrot-l3-phi1
 = Phimosis et paraphimosis : vrai ou faux ? ⇒ Vrai/Faux
@@ -17059,6 +17166,7 @@ x La prescription court dès l’acte pour une mineure ⇄ La prescription court
 ~ Gland bloqué et prépuce gonflé : vrai ou faux ?
 + Le phimosis est physiologique chez le petit garçon ⇄ Le phimosis est à opérer dès 1 an
 + La réduction manuelle est tentée d’urgence ⇄ La circoncision est faite d’urgence en premier
+~ Anneau blanc, bourrelet, réduction : le prépuce malade, vrai ou faux ?
 
 @ r61-ifer-m3-def1
 = Fertilité, fécondité, fécondabilité : vrai ou faux ? ⇒ Vrai/Faux
@@ -21162,21 +21270,25 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Associe chaque infection au type de précautions complémentaires. ⇒ Contact, gouttelettes, air
 ~ Air, contact ou gouttelettes : pour quelle infection ?
 ~ Quel isolement pour chaque infection ?
+~ Chambre seule, masque ou surblouse : quel isolement pour quel microbe ?
 
 @ lot-020-20
 = Associe chaque mesure de fréquence à sa définition. ⇒ Prévalence : cas présents ; incidence : nouveaux cas ; taux : par personnes-temps
 ~ Prévalence, risque, taux : que mesure chacun ?
 ~ Reliez chaque indicateur de fréquence à ce qu’il compte.
+~ Nouveaux cas ou cas existants : quelle définition pour quel indicateur ?
 
 @ r61-rech-acteurs
 = Associe chaque acteur de la recherche clinique à son rôle. ⇒ Promoteur : responsable et finance ; investigateur : dirige l’étude sur site ; CPP : avis éthique
 ~ Recherche clinique : qui fait quoi ?
 ~ Quel rôle pour chaque acteur d’un essai ?
+~ Promoteur, investigateur, CPP : quelle mission pour chacun ?
 
 @ r61-cg-fievre-orient
 = Associe chaque tableau fébrile à son diagnostic. ⇒ Pyélonéphrite, chorioamniotite, listériose, grippe
 ~ Enceinte fébrile : quel diagnostic pour chaque tableau ?
 ~ Fièvre et grossesse : reliez signes et cause.
+~ Enceinte à 39 °C : lombes, liquide fétide ou toux, quelle cause ?
 
 @ lot-031-05
 = Associez chaque terme à sa définition. ⇒ Accouchement eutocique → spontané sans difficulté
@@ -21188,11 +21300,13 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Terme d’accouchement et définition : appariez. ⇒ Appariement
 ~ Accouchement : que veut dire chaque mot ?
 ~ Reliez chaque appellation d’accouchement à son sens.
+~ Eutocique, dystocique : quel sens pour chaque terme d’obstétrique ?
 
 @ edn-003-01-v58
 = Associez chaque grade de recommandation HAS à son niveau de preuve. ⇒ Grade A → preuve scientifique établie
 ~ Grades A, B, C de la HAS : quelles preuves ?
 ~ À quel niveau de preuve renvoie chaque grade HAS ?
+~ HAS : quel grade pour quelle solidité scientifique ?
 
 @ lot-003-12
 = Associez chaque modèle de décision à sa description. ⇒ Décision partagée → échange d’informations et choix commun
@@ -21204,31 +21318,37 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Associe chaque tranche d’âge à sa dénomination ⇒ Moins de 28 jours : nouveau-né
 ~ Nouveau-né, nourrisson, enfant : à quels âges ?
 ~ Quel nom pour chaque tranche d’âge ?
+~ 28 jours, 2 ans, 10 ans : quel nom prend l’enfant ?
 
 @ lot-040-08
 = Associez chaque douleur pelvienne chronique à sa cause évocatrice. ⇒ Dysménorrhée secondaire, dyspareunie → endométriose
 ~ Douleur pelvienne chronique : quelle cause derrière chaque description ?
 ~ Reliez le type de douleur pelvienne à son origine.
+~ Règles atroces, pesanteur le soir, brûlure vésicale : quelle origine pelvienne ?
 
 @ lot-009-11
 = Associe chaque mesure de protection à son principe. ⇒ Sauvegarde : temporaire ; curatelle : assistance ; tutelle : représentation
 ~ Tutelle, curatelle, sauvegarde : que permet chacune ?
 ~ Protection juridique : reliez mesure et principe.
+~ Majeur vulnérable : quelle mesure du juge pour quel degré d’aide ?
 
 @ lot-009-04
 = Associe chaque principe de Beauchamp et Childress à sa définition. ⇒ Autonomie, bienfaisance, non-malfaisance, justice
 ~ Quatre principes d’éthique médicale : que signifient-ils ?
 ~ Autonomie, bienfaisance, justice : quel sens pour chaque principe ?
+~ Ne pas nuire, être juste, respecter un choix : quel principe éthique ?
 
 @ lot-020-23
 = Associe chaque étude à la mesure d’association estimable. ⇒ Cohorte : RR ; cas-témoins : OR ; essai : RR, RAR
 ~ Cohorte, cas-témoins : quelle mesure d’association ?
 ~ Reliez le type d’étude à RR ou OR.
+~ Risque relatif, odds ratio, hazard ratio : quelle étude ou quel modèle les fournit ?
 
 @ r61-suiv-accidents
 = Associe chaque accident à sa mesure de prévention ⇒ Noyade : barrière et surveillance
 ~ Accidents domestiques de l’enfant : comment éviter chacun ?
 ~ Reliez le danger domestique à sa prévention.
+~ Piscine, médicaments, casserole : quelle mesure protège l’enfant ?
 
 @ r61-gn-c3-hu1
 = Hauteur utérine et cause à rechercher : appariez. ⇒ Appariement
@@ -21239,26 +21359,31 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Opération d’hygiène et support : appariez. ⇒ Appariement
 ~ Antisepsie, désinfection, stérilisation : sur quoi ?
 ~ Hygiène : quelle opération sur quoi ?
+~ Peau, paillasse, bistouri : quelle opération d’hygiène pour chacun ?
 
 @ edn-041-01-v54
 = Associez chaque terme à sa définition. ⇒ Adénomyose → endomètre dans le myomètre
 ~ Endométriose, adénomyose, dysménorrhée : quel sens ?
 ~ Règles douloureuses : que désigne chaque terme ?
+~ Endomètre dans le muscle ou hors de l’utérus : quel terme ?
 
 @ lot-003-06
 = Associez chaque biais cognitif à sa description. ⇒ Ancrage → rester fixé sur la première hypothèse
 ~ Biais cognitifs : en quoi consiste chacun ?
 ~ Erreur de raisonnement : reliez biais et description.
+~ Première impression tenace, cas récent en tête : quel biais de pensée ?
 
 @ r61-scrot-q2-phi1
 = Aspect du prépuce et diagnostic : appariez. ⇒ Appariement
 ~ Prépuce : quel diagnostic selon l’aspect ?
 ~ Phimosis, paraphimosis, balanite : que voit-on ?
+~ Orifice étroit, bouée, rougeur suintante : que diagnostiquer sur ce prépuce ?
 
 @ r61-cg-htag-def
 = Associe chaque situation tensionnelle à son diagnostic. ⇒ HTA gravidique, prééclampsie, HTA chronique
 ~ Tension chez une femme enceinte : quel diagnostic ?
 ~ HTA et grossesse : nommez chaque situation.
+~ 150/95 avec ou sans protéinurie, avant ou après 20 SA : quel nom ?
 
 @ edn-038-01-v58
 = Associez chaque terme à sa définition. ⇒ Fécondabilité → probabilité de concevoir par cycle
@@ -22546,16 +22671,19 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Vaccin recommandé ou contre-indiqué pendant la grossesse ? ⇒ Recommandés : grippe, coqueluche, VRS, Covid ; contre-indiqués : vaccins vivants
 ~ Femme enceinte : quels vaccins faire, lesquels sont contre-indiqués ?
 ~ Grossesse : trie ces vaccins, conseillés ou contre-indiqués.
+~ Grippe, coqueluche, rougeole : peut-on vacciner une femme enceinte ?
 
 @ edn-040-02-v58
 = Classez chaque cause de douleur pelvienne aiguë : gynécologique ou non gynécologique ? ⇒ GEU → gynécologique
 ~ Douleur pelvienne aiguë : cause gynécologique ou non ?
 ~ Trie ces douleurs du bas-ventre : origine gynécologique ou autre.
+~ Kyste tordu, calcul ou appendice : l’origine est-elle gynécologique ?
 
 @ lot-007-03
 = Range chaque élément : droit ou devoir du patient ? ⇒ Devoirs : respect des personnels, des locaux, du règlement, des autres patients
 ~ Patient : est-ce un droit ou un devoir ?
 ~ Trie ces énoncés : droits ou devoirs du patient.
+~ Lire son dossier, respecter le règlement : droit ou devoir du malade ?
 
 @ lot-037-08
 = Technique médicamenteuse ou instrumentale ? ⇒ Mifépristone puis misoprostol : médicamenteuse
@@ -22758,16 +22886,19 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Hémorragie du post-partum par atonie : ordre des premiers gestes. ⇒ Ordre
 ~ Utérus atone après l’accouchement : quels gestes, dans quel ordre ?
 ~ Ordonne les premières mesures d’une hémorragie de la délivrance.
+~ 900 mL perdus, utérus mou : quel geste avant quel autre ?
 
 @ r61-rais-e3-hyp1
 = Démarche clinique hypothético-déductive : étapes dans l’ordre ? ⇒ Ordre
 ~ Raisonnement hypothético-déductif : quelles étapes se suivent ?
 ~ Du premier indice au diagnostic : ordonne le raisonnement clinique.
+~ Indices, hypothèses, tests, conclusion : comment s’enchaîne la démarche clinique ?
 
 @ lot-037-07
 = Ordonnez les étapes de la prise en charge d’une IVG. ⇒ Demande, information, consentement, IVG, contrôle
 ~ Demande d’IVG : quelles étapes se succèdent ?
 ~ Ordonne le parcours d’une femme qui demande une IVG.
+~ Information, consentement, geste, contrôle : comment s’enchaîne une IVG ?
 
 @ edn-043-09-v58
 = Classe la prise en charge d’une ménorragie abondante mal tolérée. ⇒ Évaluer la tolérance, voie veineuse et bilan, β-hCG, traitement hémostatique, traitement de la cause
@@ -26150,6 +26281,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ À quoi sert de déclarer tôt une grossesse ?
 ~ Première consultation à 9 SA, formulaire signé : qu’y gagne la patiente ?
 - Congé immédiat / Prime de rentrée / Échographie 3D
+~ Déclaration envoyée avant 14 SA : quel avantage en retire la future mère ?
 
 @ r61-v71-023-16
 = Suivi d’une grossesse normale : combien d’examens sont obligatoires ? ⇒ 7

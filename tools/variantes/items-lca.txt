@@ -385,6 +385,7 @@ x L’indication du traitement y est en général notée ⇄ L’indication du t
 = Associe chaque comparaison au test statistique adapté. ⇒ Chi-2, Student, log-rank, corrélation
 ~ Quel test pour quelle comparaison ?
 ~ Relie chaque comparaison au bon test.
+~ Moyennes, pourcentages, survies : par quel test les comparer ?
 
 @ r61-lca-classement-differentiel
 = Erreur de classement non différentielle : vrai ou faux ? ⇒ Même erreur dans les deux groupes ; biais vers l’absence d’effet
@@ -406,6 +407,7 @@ x Elle se corrige en ajoutant des sujets ⇄ Ajouter des sujets ne la corrige pa
 = Range ces caractéristiques de la cohorte : avantage ou limite ? ⇒ Incidence, temporalité, plusieurs maladies ; coût, durée, perdus de vue
 ~ Cohorte : atout ou défaut ?
 ~ Trie ces traits de l’étude de cohorte.
+~ Suivre des milliers de sujets : quels points forts, quels points faibles ?
 
 @ r61-lca-cohorte-types
 = Cohorte historique (rétrospective) : vrai ou faux ? ⇒ Exposition reconstituée dans le passé, suivi jusqu’au présent
@@ -640,6 +642,7 @@ x Il se fait à la publication ⇄ Il se fait avant l’inclusion
 = Associe chaque « -ome » à sa définition. ⇒ Génome, exposome, microbiome, épigénome
 ~ Génome, exposome, microbiome : que veut dire chacun ?
 ~ Relie chaque mot en « -ome » à son sens.
+~ Pollution, bactéries, méthylation : quel mot en « -ome » ?
 
 @ r61-lca-extrapolation
 = Essai chez des hommes de 50-70 ans, conclusion étendue aux femmes âgées : problème ? ⇒ Extrapolation abusive
@@ -1108,6 +1111,7 @@ x Moins de 50 % de pertes est sans importance ⇄ Dès 5 à 20 % de pertes, le b
 = Associe chaque phase d’essai clinique à son objectif. ⇒ I tolérance, II dose et activité, III efficacité comparative, IV pharmacovigilance
 ~ Phases I à IV : quel but ?
 ~ Relie chaque phase d’essai à ce qu’elle cherche.
+~ Tolérance, dose, efficacité : quelle phase d’essai y répond ?
 
 @ r61-lca-pico-cas
 = Essai : statine contre placebo chez diabétiques, critère : infarctus. Associe PICO. ⇒ P diabétiques, I statine, C placebo, O infarctus
@@ -1202,6 +1206,7 @@ x Le traitement est donc inefficace ⇄ On ne peut pas conclure à l’inefficac
 = Associe chaque critère de rigueur qualitative à sa définition. ⇒ Saturation, triangulation, double codage, réflexivité
 ~ Recherche qualitative rigoureuse : quel mot pour quoi ?
 ~ Relie chaque critère de rigueur à son sens.
+~ Saturation, triangulation, réflexivité : que garantit chaque critère qualitatif ?
 
 @ r61-lca-qualitative
 = Recherche qualitative : vrai ou faux ? ⇒ Explore vécus et représentations par entretiens ; échantillon raisonné
@@ -1263,6 +1268,7 @@ x L’échantillon doit être représentatif ⇄ L’échantillon doit être div
 = Associe chaque type d’étude à sa grille de rédaction. ⇒ CONSORT, STROBE, STARD, PRISMA
 ~ CONSORT, STROBE, PRISMA : pour quelle étude ?
 ~ Relie chaque étude à sa liste de contrôle.
+~ Essai, cohorte, méta-analyse : quelle grille de rédaction suivre ?
 
 @ r61-lca-resume-structure
 = Ordonne les rubriques d’un résumé structuré. ⇒ Contexte, objectif, méthodes, résultats, conclusion
@@ -1293,6 +1299,7 @@ x L’échantillon doit être représentatif ⇄ L’échantillon doit être div
 = Associe chaque mesure d’impact à sa définition. ⇒ Différence de risque, fraction attribuable chez les exposés, dans la population
 ~ Effet d’un facteur en population : quelle mesure ?
 ~ Relie chaque mesure d’impact à son sens.
+~ Excès de risque, fraction attribuable : que mesure chacun ?
 
 @ r61-lca-risque-competitif
 = Critère « récidive » chez des sujets âgés dont beaucoup décèdent avant : quel problème ? ⇒ Risque compétitif
@@ -1317,6 +1324,7 @@ x L’échantillon doit être représentatif ⇄ L’échantillon doit être div
 = Associe chaque rapport de vraisemblance à sa formule ou interprétation. ⇒ RV+ = Se/(1−Sp) ; RV− = (1−Se)/Sp
 ~ Rapports de vraisemblance : quelle formule, quel sens ?
 ~ Relie chaque rapport de vraisemblance à ce qui le définit.
+~ Sensibilité et spécificité : quel calcul donne quel rapport de vraisemblance ?
 
 @ r61-lca-se-calcul
 = 100 malades : 90 tests positifs. 200 non-malades : 180 négatifs. Sensibilité ? ⇒ 90 %
@@ -5561,6 +5569,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Quand les effets indésirables rares deviennent-ils visibles ?
 ~ Hépatites déclarées à la pharmacovigilance par des médecins de ville : à quel moment ?
 - Avant le protocole / Pendant la randomisation / Avant la synthèse chimique
+~ Phase IV : à quel moment de la vie du médicament ?
 
 @ r61-v71-lca-344
 = 200 patients sous molécule, 100 sous placebo : que montre cette répartition ? ⇒ Deux fois plus de traités
@@ -5579,6 +5588,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Que vérifie une étude préliminaire de très petite taille ?
 ~ Quinze patients, questionnaires essayés, aucun test statistique : quel but ?
 - Comparer deux doses létales / Fixer un prix / Valider un registre
+~ Étude pilote : que cherche-t-elle avant tout ?
 
 @ r61-v71-lca-347
 = Première dose humaine d’un cytotoxique : quels sujets inclure ? ⇒ Patients en échec thérapeutique
@@ -5621,6 +5631,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Sans aucun insu, que savent le patient et le médecin ?
 ~ Perfusion d’un côté, comprimé de l’autre, aucun placebo : que dire de l’essai ?
 - Résultats provisoires / Médicament générique / Publication sans relecture
+~ Qu’entend-on par essai ouvert ?
 
 @ r61-v71-lca-354
 = Un AVC évité et trois hémorragies graves pour 100 traités : que conclure ? ⇒ Balance défavorable
@@ -5639,12 +5650,14 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Que donne la réunion de vingt essais tous mal menés ?
 ~ Losange très étroit, essais sans insu ni randomisation : que risque-t-on de lire ?
 - Des patients plus jeunes / Des revues plus chères / Des calculs impossibles
+~ Méta-analyse d’essais biaisés : que risque-t-elle de produire ?
 
 @ r61-v71-lca-357
 = Auteurs salariés du fabricant : quelle attitude pour le lecteur ? ⇒ Lire avec prudence
 ~ Que faire d’une étude dont le statisticien travaille pour l’industriel ?
 ~ Essai positif, six auteurs sur huit payés par la firme : quelle attitude ?
 - Demander un remboursement / Attendre dix ans / Signaler à l’Ordre
+~ Article favorable, auteurs rémunérés par la firme : comment le lire ?
 
 @ r61-v71-lca-358
 = Randomisation bien faite, âges moyens de 62 et 65 ans : d’où vient l’écart ? ⇒ Différences dues au hasard
@@ -5693,6 +5706,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Recommandation faible : comment s’en servir en consultation ?
 ~ PSA à 55 ans, bénéfice discuté, patient hésitant : que faire ?
 - Refuser la consultation / Suivre la notice / Tirer au sort
+~ Recommandation de grade faible : comment choisir pour ce patient ?
 
 @ r61-v71-lca-366
 = Qu’est-ce qui relie deux traitements dans une méta-analyse en réseau ? ⇒ Un bras commun
@@ -5753,6 +5767,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Plus de la moitié des patients en vie : comment écrit-on la médiane ?
 ~ Immunothérapie : « médiane NR », témoin 14 mois. Que veut dire NR ?
 - Négligeable / Non reproductible / Non remboursée
+~ Courbe de survie restée au-dessus de 50 % : que dire de la médiane ?
 
 @ r61-v71-lca-376
 = Que quantifie p = 0,03 dans un essai ? ⇒ Probabilité des données sous H0
@@ -5777,6 +5792,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Exiger deux mots-clés à la fois : que devient le nombre d’articles ?
 ~ « asthma OR child » donne 900 000 articles, puis AND : quel effet ?
 - Tri par date / Traduction / Arrêt de la recherche
+~ Ajouter AND et un second terme : que devient la liste d’articles ?
 
 @ r61-v71-lca-380
 = Comparer la qualité de deux guides de pratique : quelle grille ? ⇒ AGREE II
@@ -5795,24 +5811,28 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Comité éditorial inventé, titre pompeux, facture rapide : quel type de revue ?
 ~ Invitation à publier « sous 72 h » dans un domaine étranger au vôtre : quelle revue ?
 - Revue mensuelle / Revue bilingue / Revue en accès libre
+~ Publication acceptée en deux jours contre 900 euros : quelle sorte de revue ?
 
 @ r61-v71-lca-383
 = « Senior author » : qui désigne-t-on ainsi ? ⇒ Responsable de l’équipe
 ~ Quelle fonction a le plus souvent le dernier signataire d’un article ?
 ~ Doctorante en premier, professeur en dernier : quelle fonction a-t-il ?
 - Relecteur anonyme / Financeur / Traducteur
+~ Dernier nom de la liste des auteurs : quelle position dans le laboratoire ?
 
 @ r61-v71-lca-384
 = CONSORT, STROBE, PRISMA : que sont-ils ? ⇒ Grilles de rédaction
 ~ Que propose le réseau EQUATOR aux auteurs d’articles ?
 ~ Revue qui réclame « le formulaire STROBE rempli » : de quoi s’agit-il ?
 - Logiciels de calcul / Revues médicales / Comités d’éthique
+~ CONSORT, STROBE : quel genre d’outil pour rédiger un article ?
 
 @ r61-v71-lca-385
 = Quel adjectif distingue un essai solide d’une simple comparaison avant-après ? ⇒ Randomisé
 ~ Quel mot du titre rassure sur la comparabilité des groupes ?
 ~ Enveloppes opaques, liste créée par ordinateur : quel adjectif pour l’essai ?
 - Écologique / Qualitatif / Monocentrique
+~ Quel mot du titre annonce une comparaison avec tirage au sort ?
 
 @ r61-v71-lca-386
 = Qui tranche si un décès est cardiaque sans connaître le bras ? ⇒ Comité d’adjudication
@@ -5825,6 +5845,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Quel sigle réunit décès cardiovasculaire, infarctus et AVC ?
 ~ Essai d’un hypolipémiant, « three-point » écrit au critère principal : quel sigle ?
 - EVA / BASDAI / VEMS
+~ Mort cardiaque, infarctus, AVC additionnés : quelle abréviation lire ?
 
 @ r61-v71-lca-388
 = Tous gardent leur insuline, la moitié reçoit une gliptine : quel schéma ? ⇒ Essai add-on
@@ -5843,21 +5864,25 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Qu’est-ce qui rend acceptable de ne donner qu’un placebo ?
 ~ Démence rare, toutes les molécules ont échoué : pourquoi accepter un placebo ?
 - Essai privé / Dose trop faible / Maladie contagieuse
+~ Placebo contre médicament : à quelle condition est-ce éthique ?
 
 @ r61-v71-lca-391
 = Que manque-t-il à une étude avant-après pour conclure ? ⇒ Un groupe contrôle
 ~ « Mes patients vont mieux après six séances » : que faut-il ajouter à l’étude ?
 ~ Rhume guéri en sept jours sous homéopathie : que manquait-il pour juger ?
 - Un second hôpital / Un registre national / Un financement public
+~ Tous guérissent en une semaine sous sirop : que faudrait-il ajouter pour conclure ?
 
 @ r61-v71-lca-392
 = Une infection tue la moitié des personnes atteintes : quel indicateur le dit ? ⇒ Létalité
 ~ Rage déclarée : quel indicateur atteint presque 100 % ?
 ~ Épidémie : 400 cas, 200 morts. Quel indicateur vaut 50 % ?
 - Séroprévalence / Morbidité / Contagiosité
+~ 10 décès pour 200 malades : quel indicateur vaut 5 % ?
 
 @ r61-v71-lca-393
 = D-dimères négatifs, probabilité faible : que peut faire le médecin ? ⇒ Écarter la maladie
 ~ Test très sensible au résultat négatif : que permet-il ?
 ~ Rapport de vraisemblance négatif à 0,03 : que permet ce test ?
 - Mesurer la gravité / Suivre le traitement / Dater les lésions
+~ Sensibilité à 99 %, test négatif : quelle décision devient possible ?

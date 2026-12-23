@@ -135,6 +135,7 @@
 = Obésité commune ou cause endocrinienne chez l’enfant ? ⇒ Commune : avance staturale ; endocrinienne : cassure staturale
 ~ Enfant obèse : cause banale ou hormonale ?
 ~ Trie les indices devant une obésité de l’enfant.
+~ Grand et gros, ou petit et gros : quelle origine à cette obésité ?
 
 @ r61-obes-compl-enfant
 = Complications de l’obésité chez l’enfant ? ⇒ Épiphysiolyse fémorale supérieure ; Apnées du sommeil ; Souffrance psychologique ; Stéatose hépatique
@@ -225,6 +226,7 @@
 ~ Traiter une obésité : que sais-tu ?
 ~ Faire maigrir durablement : vrai ou faux ?
 + L’activité physique aide à maintenir le poids ⇄ L’activité physique fait reprendre du poids
+~ Régime strict, sport, médicament, chirurgie : l’obésité, vrai ou faux ?
 
 @ r61-obes-l3-ali1
 = Obésité : points de l’évaluation des habitudes alimentaires ? ⇒ Prises extra-prandiales ; Taille des portions ; Hyperphagie boulimique
@@ -241,6 +243,7 @@
 = Médicament favorisant la prise de poids ou neutre ? ⇒ Obésogènes : olanzapine, valproate, insuline, corticoïdes
 ~ Ce médicament fait-il grossir ?
 ~ Classe chaque médicament selon son effet sur le poids.
+~ Olanzapine, insuline, metformine : la balance va-t-elle monter ?
 
 @ r61-obes-moyens
 = Mesures de première ligne dans l’obésité ? ⇒ Conseils diététiques personnalisés ; Activité physique adaptée ; Réduction de la sédentarité ; Éducation thérapeutique
@@ -264,6 +267,7 @@
 ~ Adulte obèse : que viser ? Vrai ou faux ?
 ~ Fixer un but à un patient obèse : que sais-tu ?
 + Une perte modérée améliore les complications ⇄ Une perte modérée aggrave les complications
+~ Perte modeste ou retour à l’IMC normal : viser quoi ? Vrai ou faux ?
 
 @ r61-obes-p-ali1
 = Obésité : trouble alimentaire à rechercher avant chirurgie bariatrique ? ⇒ Hyperphagie boulimique
@@ -325,6 +329,7 @@
 = Associe chaque situation au seuil de tour de taille (IDF). ⇒ Homme ≥ 94 cm ; femme ≥ 80 cm
 ~ Tour de taille : quel seuil pour qui ?
 ~ Relie chaque patient à son seuil de tour de taille.
+~ Mètre ruban autour du ventre : quelle limite selon le sexe et l’origine ?
 
 @ r61-obes-u2-fac1
 = Associer chaque profil d’obésité de l’enfant à son orientation. ⇒ Appariement
@@ -676,6 +681,7 @@ x La génétique y est étrangère ⇄ La génétique y prédispose
 ~ Carences et grossesse : que sais-tu ?
 ~ Enceinte : quels suppléments, tri du vrai et du faux.
 + L’acide folique débute avant la conception ⇄ L’acide folique débute au troisième trimestre
+~ Fer, folates, vitamine D, iode : la femme enceinte, vrai ou faux ?
 
 @ r61-nfec-n-ali1
 = Poissons et grossesse : vrai ou faux ? ⇒ Vrai/Faux
@@ -808,6 +814,7 @@ x La génétique y est étrangère ⇄ La génétique y prédispose
 ~ Diabète gestationnel terminé : que sais-tu de la suite ?
 ~ Après un diabète gestationnel : tri du vrai et du faux.
 x Il ne récidive pas aux grossesses suivantes ⇄ Il récidive souvent aux grossesses suivantes
+~ Bébé né, glycémie à refaire : jusqu’à quand surveiller ? Vrai ou faux ?
 
 @ r61-dgest-seuils
 = Associez chaque mesure de l’HGPO 75 g à son seuil. ⇒ À jeun → 0,92 g/L
@@ -1020,6 +1027,7 @@ x Une ponction du lymphœdème est conseillée ⇄ Une ponction du lymphœdème 
 = Diurétique indiqué ou non pour cet œdème ? ⇒ Indiqué : rétention hydrosodée ; non : veineux, lymphatique, inhibiteur calcique
 ~ Œdème : faut-il un diurétique ?
 ~ Trie ces œdèmes : diurétique utile ou inutile.
+~ Cœur, veine, amlodipine : le furosémide aidera-t-il cet œdème ?
 
 @ r61-oedm-f-cli1
 = Syndrome néphrotique de l’enfant : localisation des œdèmes au réveil ? ⇒ Visage et paupières
@@ -1043,6 +1051,7 @@ x Une ponction du lymphœdème est conseillée ⇄ Une ponction du lymphœdème 
 = Cause d’œdème localisé ou généralisé ? ⇒ Localisé : veineux, lymphatique, inflammatoire ; généralisé : cardiaque, hépatique, rénal, nutritionnel
 ~ Jambes gonflées : cause locale ou générale ?
 ~ Trie les causes d’œdème.
+~ Phlébite, cirrhose, lymphœdème : une seule jambe ou tout le corps ?
 
 @ r61-oedm-lymph
 = Caractéristiques d’un lymphœdème ? ⇒ Signe de Stemmer ; Atteinte du dos du pied ; Prend peu le godet ; Après curage ganglionnaire
@@ -1511,6 +1520,7 @@ x Les œdèmes apparaissent avant toute prise de poids ⇄ Le poids augmente ava
 = Associer chaque formule à sa caractéristique ⇒ Appariement
 ~ DFG : quelle formule a quel trait ?
 ~ Relie chaque formule à son usage.
+~ MDRD, CKD-EPI, Cockcroft : quelle particularité pour chacune ?
 
 @ r61-crea-j-dfg1
 = Estimation du DFG : vrai ou faux ? ⇒ CKD-EPI sans coefficient ethnique
@@ -1691,6 +1701,7 @@ x Les œdèmes apparaissent avant toute prise de poids ⇄ Le poids augmente ava
 = Associe chaque type de protéinurie à sa définition. ⇒ Pathologique ≥ 150 mg/24 h ; albuminurie modérée 30-300 mg ; néphrotique ≥ 3 g
 ~ Protéines dans l’urine : quelle définition pour quel terme ?
 ~ Relie chaque protéinurie à son chiffre.
+~ 30 mg, 150 mg, 3 g par jour : quel nom pour cette protéinurie ?
 
 @ edn-259-electrophorese
 = Bandelette urinaire et protéinurie : vrai ou faux ? ⇒ Détecte l’albumine, pas les chaînes légères
@@ -1808,6 +1819,7 @@ x Une bandelette négative exclut un myélome ⇄ Une bandelette négative n’e
 = Associe chaque examen à ce qu’il apporte. ⇒ RPC sur échantillon : quantité ; électrophorèse : type ; immunofixation : chaîne légère
 ~ Protéines dans les urines : quel examen répond à quoi ?
 ~ Relie chaque examen urinaire à son apport.
+~ Bandelette, électrophorèse, rapport sur créatinine : à quoi sert chaque examen urinaire ?
 
 @ r61-snep-r-alb1
 = Associer mesure et seuil pathologique ⇒ Associer
@@ -2089,6 +2101,7 @@ x Le risque infectieux est nul sans corticoïdes ⇄ Le risque infectieux existe
 = Associe chaque tableau à la cause néphrologique d’hématurie. ⇒ Hématurie lors d’une angine : IgA ; 2 semaines après angine : GNA post-streptococcique ; surdité : Alport
 ~ Sang urinaire d’origine glomérulaire : quelle histoire, quelle maladie ?
 ~ Relie chaque récit à la maladie rénale.
+~ Hématurie après une angine, familiale ou avec surdité : quelle néphropathie ?
 
 @ edn-260-micro
 = Diagnostic d’une hématurie : vrai ou faux ? ⇒ Bandelette à confirmer par cytologie ; éliminer les fausses hématuries
@@ -2719,6 +2732,7 @@ x Un anticoagulant suffit à expliquer une hématurie ⇄ Sous anticoagulant, on
 = Associez chaque mécanisme de NIC à son exemple. ⇒ Obstruction → hypertrophie bénigne de prostate
 ~ NIC : quel exemple pour quel mécanisme ?
 ~ Relie chaque mécanisme de néphropathie interstitielle à une cause.
+~ Prostate, reflux, médicament : comment le tissu interstitiel du rein souffre-t-il ?
 
 @ r61-nic-b3-fib1
 = Néphropathies interstitielles chroniques : aboutissement histologique commun ? ⇒ Fibrose interstitielle et atrophie tubulaire
@@ -2801,6 +2815,7 @@ x Un anticoagulant suffit à expliquer une hématurie ⇄ Sous anticoagulant, on
 = Néphropathie interstitielle ou glomérulaire ? ⇒ Protéinurie < 1 g/j : interstitielle
 ~ Rein malade : tube et tissu, ou glomérule ?
 ~ Trie les signes selon la partie du rein atteinte.
+~ Leucocytes ou albumine dans les urines : tube ou glomérule ?
 
 @ r61-nic-w-cause
 = Cause métabolique de néphropathie interstitielle chronique ? ⇒ Hypercalcémie chronique
@@ -3137,6 +3152,7 @@ x Un anticoagulant suffit à expliquer une hématurie ⇄ Sous anticoagulant, on
 ~ MRC et cœur : que sais-tu ?
 ~ De quoi meurt un patient MRC ? Vrai ou faux ?
 + Des calcifications vasculaires se forment ⇄ Une HTA est inhabituelle
+~ Cœur du dialysé : mortalité, surcharge, potassium, vrai ou faux ?
 
 @ r61-irc-h3-mrc1
 = Maladie rénale chronique : critères de définition ? ⇒ Durée > 3 mois ; Hématurie d’origine rénale ; Anomalie histologique
@@ -3330,6 +3346,7 @@ x Un anticoagulant suffit à expliquer une hématurie ⇄ Sous anticoagulant, on
 ~ Avenir d’un patient MRC : que sais-tu ?
 ~ MRC qui évolue : vrai ou faux ?
 + Le diabète accélère le déclin ⇄ Le sport accélère le déclin
+~ Albuminurie, DFG, cœur : l’évolution d’une MRC, vrai ou faux ?
 
 @ r61-irc-s-prog1
 = MRC : apports alimentaires favorisant la progression ? ⇒ Protéines et sel en excès
@@ -4502,6 +4519,7 @@ x Le sel protège des calculs ⇄ Trop de sel favorise les calculs
 = Hyperkaliémie croissante : ordonnez les signes ECG. ⇒ Ordre
 ~ Potassium qui grimpe : range les ondes de l’ECG.
 ~ De la grande onde T à l’arrêt : range les tracés.
+~ K⁺ à 6, 7 puis 8 : comment se déforme l’ECG ?
 
 @ r61-el-b3-fom1
 = Intoxication à l’éthylène glycol : antidote ? ⇒ Fomépizole
@@ -4658,6 +4676,7 @@ x Le sel protège des calculs ⇄ Trop de sel favorise les calculs
 = Signe d’hypocalcémie et description : appariez. ⇒ Appariement
 ~ Chvostek, Trousseau : que fait-on ?
 ~ Relie le signe d’hypocalcémie au geste.
+~ Joue percutée, main contractée au brassard : quel signe d’hypocalcémie ?
 
 @ r61-el-h3-hcal1
 = Associer chaque profil d’hypocalcémie à son orientation ⇒ Appariement
@@ -4708,6 +4727,7 @@ x Le sel protège des calculs ⇄ Trop de sel favorise les calculs
 = Associer chaque organe à sa manifestation d’hypokaliémie ⇒ Appariement
 ~ Manque de potassium : quel organe, quel signe ?
 ~ Relie chaque organe à son signe d’hypokaliémie.
+~ Crampes, constipation, polyurie : quel organe manque de potassium ?
 
 @ r61-el-o3-hypk2
 = Hypokaliémie sévère : traitement d’urgence, vrai ou faux ? ⇒ Vrai/Faux
@@ -4805,6 +4825,7 @@ x Le sel protège des calculs ⇄ Trop de sel favorise les calculs
 = Hypocalcémie : relier chaque résultat biologique à son interprétation ⇒ Appariement
 ~ Calcium bas : que conclure du reste du bilan ?
 ~ Relie chaque bilan d’hypocalcémie à sa lecture.
+~ Calcium bas, avec PTH basse ou haute : quelle lecture ?
 
 @ r61-el-q3-hku1
 = Hypokaliémie : kaliurèse évoquant une perte rénale de potassium ? ⇒ Supérieure à 20 mmol/L
@@ -5337,6 +5358,7 @@ x L’eau pure se perfuse dans la veine ⇄ L’eau pure ne se perfuse jamais
 = Associer chaque atteinte de l’hypokaliémie à son expression. ⇒ Appariement
 ~ Hypokaliémie : que devient chaque muscle ?
 ~ Relie chaque muscle à son signe.
+~ Cœur, jambes, intestin : que fait un potassium à 2,3 ?
 
 @ r61-k-b-sym2
 = Hyperkaliémie : ce qui fait sa gravité ? ⇒ Troubles conductifs cardiaques
@@ -6043,6 +6065,7 @@ x L’ECG est inutile ⇄ L’ECG est fait même sans symptôme
 = Paramètre calcique et norme : appariez. ⇒ Appariement
 ~ Calcium total ou ionisé : quelle valeur normale ?
 ~ Relie la mesure du calcium à sa norme.
+~ 2,40 ou 1,20 mmol/L : quel calcium a-t-on mesuré ?
 
 @ r61-hca-c-nor2
 = Calcium ionisé et équilibre acido-basique : vrai ou faux ? ⇒ Vrai/Faux
@@ -6067,6 +6090,7 @@ x L’ECG est inutile ⇄ L’ECG est fait même sans symptôme
 = Associe chaque contexte à l’examen à ajouter. ⇒ Électrophorèse, TSH, 25-OH D, scanner
 ~ Hypercalcémie : relie le contexte à l’examen à demander.
 ~ Calcium haut : quel examen ajouter selon le patient ?
+~ Calcium haut avec anémie, tremblement ou amaigrissement : quel examen ajouter ?
 
 @ r61-hca-correction
 = Formule de la calcémie corrigée par l’albumine ? ⇒ Calcémie + 0,02 × (40 − albumine)
@@ -6085,6 +6109,7 @@ x L’ECG est inutile ⇄ L’ECG est fait même sans symptôme
 = Range chaque trouble : QT court ou QT long ? ⇒ Hypercalcémie : court ; hypocalcémie : long
 ~ Calcium et ECG : QT court ou long ?
 ~ Trie les troubles selon leur effet sur le QT.
+~ Calcium, potassium, digitaliques : le QT raccourcit-il ou s’allonge-t-il ?
 
 @ r61-hca-etio-cancer
 = Associe chaque piste à l’examen étiologique. ⇒ PTHrP, électrophorèse, 1,25-OH D, scanner
@@ -6129,6 +6154,7 @@ x L’albumine n’a pas d’influence ⇄ L’albumine modifie le calcium total
 = Valeurs normales de la calcémie ionisée ? ⇒ 1,15 à 1,30 mmol/L
 ~ Calcium ionisé : entre quelles bornes est-il normal ?
 ~ Quelle fourchette pour le calcium libre du sang ?
+~ Gaz du sang : quel intervalle attendre pour le Ca²⁺ ionisé ?
 
 @ r61-hca-j-id3
 = Calcémie totale élevée, ionisée normale, myélome connu : explication ? ⇒ Paraprotéine liant le calcium
@@ -6293,6 +6319,7 @@ x L’albumine n’a pas d’influence ⇄ L’albumine modifie le calcium total
 = Associe chaque situation au traitement adapté. ⇒ Bisphosphonate, corticoïdes, dialyse, dénosumab
 ~ Relie chaque hypercalcémie à son traitement.
 ~ Cancer, sarcoïdose, adénome : comment faire baisser le calcium ?
+~ Hypercalcémie : bisphosphonate, cortisone ou chirurgie, selon la cause ?
 
 @ r61-hca-u-sig1
 = Signes de l’hypercalcémie : vrai ou faux ? ⇒ Surtout > 3 mmol/L, cercle vicieux
@@ -6705,6 +6732,7 @@ x La vitamine D est utile ⇄ La vitamine D est arrêtée
 = Associe chaque tableau pédiatrique à la cause la plus probable. ⇒ Nourrisson : invagination ; nouveau-né bilieux : volvulus ; enfant : appendicite
 ~ Mal au ventre : quel âge et quel signe pour quelle urgence ?
 ~ Relie le tableau de l’enfant à la cause.
+~ Vomissements verts, cris par accès, fièvre : quelle urgence abdominale de l’enfant ?
 
 @ edn-269-07-qc
 = Bilan biologique d’une douleur abdominale aiguë de l’adulte ? ⇒ Lipasémie ; βhCG chez la femme en âge de procréer ; ECG si douleur épigastrique ; Bandelette urinaire
@@ -6716,16 +6744,19 @@ x La vitamine D est utile ⇄ La vitamine D est arrêtée
 = Associe chaque suspicion à l’imagerie de première intention chez l’adulte. ⇒ Biliaire : échographie ; abdomen aigu non orienté : scanner injecté
 ~ Douleur abdominale : échographie ou scanner d’abord ?
 ~ Relie chaque suspicion au bon premier examen d’imagerie.
+~ Hypochondre, fosse iliaque, flanc : quelle première image chez l’adulte ?
 
 @ edn-269-09-qc
 = Caractéristique de la douleur biliaire ou pancréatique ? ⇒ Biliaire : inhibe l’inspiration, scapula droite ; pancréas : transfixiante, chien de fusil
 ~ Mal en haut du ventre : vésicule ou pancréas ?
 ~ Trie les traits de la douleur biliaire et pancréatique.
+~ Murphy ou douleur en ceinture : vésicule ou pancréas ?
 
 @ r61-dab-asp-ancien
 = Imagerie de l’abdomen aigu : ancienne pratique ou recommandation actuelle ? ⇒ Actuel : scanner, ASP abandonné en première intention
 ~ Abdomen aigu : quel réflexe d’imagerie est dépassé ?
 ~ Trie les pratiques d’imagerie : hier ou aujourd’hui.
+~ Radio de l’abdomen, scanner, échographie : pratique abandonnée ou actuelle ?
 
 @ r61-dab-echelles
 = Associe chaque échelle à l’âge d’utilisation. ⇒ EVENDOL avant 7 ans, visages dès 4 ans, EVA dès 6 ans
@@ -6773,6 +6804,7 @@ x La vitamine D est utile ⇄ La vitamine D est arrêtée
 = Associer chaque situation abdominale de l’enfant à l’examen ⇒ Appariement
 ~ Ventre de l’enfant : quel examen pour quel tableau ?
 ~ Relie chaque mal de ventre de l’enfant à son examen.
+~ Pâleur, soif ou doute persistant : quel examen pour ce ventre d’enfant ?
 
 @ r61-dab-n-img1
 = Associer suspicion et imagerie de première intention ⇒ Associer
@@ -6789,6 +6821,7 @@ x La vitamine D est utile ⇄ La vitamine D est arrêtée
 = Associer chaque suspicion chez l’enfant à l’examen adapté ⇒ Appariement
 ~ Quel examen confirme chaque urgence digestive de l’enfant ?
 ~ Relie chaque suspicion pédiatrique à l’examen utile.
+~ Invagination, pile avalée, traumatisme : quel examen pour cet enfant ?
 
 @ r61-dab-ov1-inv
 = Purpura rhumatoïde, douleurs abdominales intenses : complication chirurgicale à rechercher ? ⇒ Invagination
@@ -6824,6 +6857,7 @@ x La vitamine D est utile ⇄ La vitamine D est arrêtée
 = Associe chaque description à l’origine de la douleur. ⇒ Crampe épigastrique calmée par repas : ulcère ; crampe calmée par selles : côlon
 ~ Crampe : d’où vient-elle selon ce qui la calme ?
 ~ Relie la douleur à l’organe.
+~ Crampe calmée par le repas ou par les gaz : quel organe ?
 
 @ r61-dab-v-echo
 = Enfant, douleur de fosse iliaque droite et fièvre : imagerie de première intention ? ⇒ Échographie abdominale
@@ -7880,11 +7914,13 @@ x Un bébé trop calme a rarement mal ⇄ Un bébé trop calme peut avoir très 
 = Classez chaque cause : dysphagie lésionnelle ou non lésionnelle ? ⇒ Achalasie → non lésionnelle
 ~ Dysphagie : y a-t-il une lésion ?
 ~ Trie les causes de dysphagie.
+~ Cancer, sténose, achalasie : la dysphagie est-elle lésionnelle ?
 
 @ lot-273-03
 = Classez chaque élément : oriente vers une dysphagie lésionnelle ou motrice ? ⇒ Dysphagie paradoxale → motrice
 ~ Ça bloque en avalant : obstacle ou trouble du mouvement ?
 ~ Trie chaque élément d’une dysphagie.
+~ Solides d’abord ou liquides aussi : quelle dysphagie ?
 
 @ lot-273-05
 = Associez chaque examen de seconde intention à son indication. ⇒ Manométrie → endoscopie normale, trouble moteur
@@ -7918,6 +7954,7 @@ x Un bébé trop calme a rarement mal ⇄ Un bébé trop calme peut avoir très 
 = Type de dysphagie et caractéristique : appariez. ⇒ Appariement
 ~ Gêne à avaler : quel trait pour quel type ?
 ~ Relie chaque dysphagie à son trait.
+~ Fausses routes ou blocage derrière le sternum : quelle dysphagie ?
 
 @ r61-dysph-b3-endo1
 = Dysphagie, endoscopie et biopsies normales : examen suivant ? ⇒ Manométrie œsophagienne
@@ -8252,6 +8289,7 @@ x La doxylamine est interdite pendant la grossesse ⇄ La doxylamine est possibl
 ~ Palper une grosse rate : que sais-tu ?
 ~ Grosse rate à l’examen : tri du vrai et du faux.
 + On la cherche patient en décubitus latéral droit ⇄ On la cherche patient assis penché en avant
+~ Bord crénelé, inspiration, décubitus latéral : palper la rate, vrai ou faux ?
 
 @ lot-275-09
 = Hémopathies donnant classiquement une splénomégalie ? ⇒ Leucémie myéloïde chronique ; Myélofibrose primitive ; Leucémie lymphoïde chronique ; Leucémie à tricholeucocytes
@@ -8756,6 +8794,7 @@ x La doxylamine est interdite pendant la grossesse ⇄ La doxylamine est possibl
 = Associe chaque situation à l’examen de deuxième intention. ⇒ Bili-IRM, écho-endoscopie, anticorps anti-mitochondries, biopsie
 ~ Ictère et cholestase : quel examen ensuite ?
 ~ Relie chaque situation biliaire à l’examen suivant.
+~ Bili-IRM, écho-endoscopie, biopsie : quand y recourir devant une cholestase ?
 
 @ r61-ict-a3-ai1
 = Cholestase anictérique, voies biliaires fines : bilan de deuxième intention ? ⇒ Anticorps anti-mitochondries ; Anticorps anti-muscle lisse ; Sérologies virales
@@ -8931,6 +8970,7 @@ x La doxylamine est interdite pendant la grossesse ⇄ La doxylamine est possibl
 = Associer chaque situation de cholestase à l’examen de deuxième intention ⇒ Appariement
 ~ Cholestase : quelle suite selon le contexte ?
 ~ Relie chaque cholestase à son examen de précision.
+~ PAL élevées, échographie peu parlante : quel examen de précision choisir ?
 
 @ r61-ict-l3-ihc1
 = Insuffisance hépatocellulaire grave : complications ? ⇒ Encéphalopathie hépatique ; Insuffisance rénale fonctionnelle ; Hypoglycémie
@@ -9430,6 +9470,7 @@ x Un calcul de la vésicule en est la cause habituelle ⇄ Un calcul de la vési
 = Ordonner la prise en charge d’une angiocholite lithiasique. ⇒ Ordre
 ~ Angiocholite sur calcul : dans quel ordre agir ?
 ~ Remets en ordre le traitement d’une angiocholite.
+~ Fièvre, douleur, ictère sur calcul : quel soin avant quel autre ?
 
 @ r61-ict-z2-hrs1
 = Syndrome hépatorénal : mécanisme ? ⇒ Vasoconstriction rénale fonctionnelle
@@ -11041,6 +11082,7 @@ x Les reins sont petits à l’échographie ⇄ Les reins sont normaux à l’é
 = Associe chaque résultat de ponction d’ascite à l’orientation. ⇒ PNN ≥ 250 : infection ; protides < 25 g/L : cirrhose ; triglycérides élevés : chyleuse
 ~ Ascite ponctionnée : quel résultat, quel sens ?
 ~ Relie chaque résultat à sa signification.
+~ Neutrophiles, protides, triglycérides : que conclure du liquide d’ascite ?
 
 @ lot-280-05
 = Examen d’imagerie de première intention devant une ascite ? ⇒ Échographie abdominale avec Doppler
@@ -11053,6 +11095,7 @@ x Les reins sont petits à l’échographie ⇄ Les reins sont normaux à l’é
 = Range chaque cause d’ascite selon le mécanisme. ⇒ Hypertension portale : cirrhose, Budd-Chiari, cœur droit ; péritonéale : carcinose, tuberculose
 ~ Ascite : la pression ou le péritoine ?
 ~ Trie les causes d’ascite.
+~ Foie, cœur, cancer, tuberculose : comment l’ascite se forme-t-elle ?
 
 @ r61-asci-clinique
 = Signes cliniques d’une ascite de moyenne abondance ? ⇒ Matité déclive des flancs ; Limite supérieure concave vers le haut ; Signe du flot
@@ -11910,6 +11953,7 @@ x Un amaigrissement en fait partie ⇄ Un amaigrissement fait chercher autre cho
 = Associe chaque catégorie de diarrhée des antibiotiques à sa caractéristique. ⇒ Diarrhée simple : bénigne, résolutive à l’arrêt ; colite à C. difficile : toxines, pseudomembranes
 ~ Diarrhée sous antibiotique : laquelle est-ce ?
 ~ Relie chaque diarrhée à ce qui la caractérise.
+~ Selles molles bénignes, C. difficile ou Klebsiella : quelle particularité ?
 
 @ lot-286-07
 = Indications d’une coproculture devant une diarrhée aiguë de l’adulte ? ⇒ Syndrome dysentérique ; Immunodépression ; Cas groupés après un repas ; Diarrhée persistant après 3 jours
@@ -11955,6 +11999,7 @@ x Un amaigrissement en fait partie ⇄ Un amaigrissement fait chercher autre cho
 = Délai après un repas suspect et mécanisme : appariez. ⇒ Appariement
 ~ Repas suspect : quel délai, quel mécanisme ?
 ~ Relie chaque délai à la cause de l’intoxication.
+~ Vomir trois heures après le repas, ou fièvre le lendemain : quel mécanisme ?
 
 @ r61-diar-c3-amc1
 = Diarrhée sous amoxicilline-acide clavulanique : fréquence ? ⇒ 10 à 25 %
@@ -12324,6 +12369,7 @@ x Le soda dégazé remplace le soluté ⇄ Le soda dégazé ne remplace pas le s
 = Associe chaque image scanographique à sa signification. ⇒ Épaississement et infiltration de la graisse : diverticulite ; collection : abcès ; air libre : perforation ; air vésical : fistule
 ~ Scanner d’une diverticulite : que veut dire l’image ?
 ~ Relie chaque aspect au scanner à la lésion.
+~ Graisse dense, bulles d’air, collection : que montre le scanner du sigmoïde ?
 
 @ lot-287-11
 = Associe chaque forme compliquée à sa prise en charge initiale. ⇒ Abcès < 3 cm : antibiotiques ; abcès > 3-5 cm : drainage percutané ; péritonite : chirurgie urgente
@@ -12376,6 +12422,7 @@ x Le soda dégazé remplace le soluté ⇄ Le soda dégazé ne remplace pas le s
 = Forme de diverticulite et définition : appariez. ⇒ Appariement
 ~ Diverticules : quel mot pour quel état ?
 ~ Relie chaque forme à sa définition.
+~ Diverticules silencieux, enflammés, perforés : quel terme ?
 
 @ r61-div-differentiel
 = Diagnostics différentiels d’une diverticulite sigmoïdienne ? ⇒ Cancer du sigmoïde ; Colite ischémique ; Pyélonéphrite gauche ; Salpingite
@@ -13177,6 +13224,7 @@ x Elle se ferme seule comme une hernie ombilicale ⇄ Elle ne se ferme pas seule
 = Associe chaque rang au cancer correspondant ⇒ Homme : prostate ; femme : sein
 ~ Quel cancer arrive en tête, et chez qui ?
 ~ Relie chaque rang à son cancer.
+~ Premier, deuxième, plus meurtrier : quel cancer occupe chaque rang ?
 
 @ r61-kepi-freq2
 = Ordonne ces cancers selon leur nombre de décès annuels ⇒ Poumon, côlon-rectum, sein, prostate
@@ -13221,6 +13269,7 @@ x Elle se ferme seule comme une hernie ombilicale ⇄ Elle ne se ferme pas seule
 = Associer chaque facteur de mode de vie à un cancer lié ⇒ Appariement
 ~ Mode de vie et cancer : quel lien ?
 ~ Relie chaque habitude à son effet sur le cancer.
+~ Alcool, poids, manque de fibres : quel cancer chaque habitude favorise-t-elle ?
 
 @ r61-kepi-i-dep1
 = Type de dépistage et caractéristique : appariez. ⇒ Appariement
@@ -13306,6 +13355,7 @@ x Il touche dix fois plus de femmes que d’hommes ⇄ Il touche un peu plus d�
 = Associe chaque facteur au cancer dont il augmente le risque ⇒ Alcool : voies aérodigestives, sein, foie
 ~ Quel facteur pour quel cancer ?
 ~ Relie chaque facteur au cancer qu’il favorise.
+~ Alcool, obésité, charcuterie, tabac : quel organe risque un cancer ?
 
 @ r61-kepi-n2-pou1
 = Facteurs de risque reconnus du cancer bronchique ? ⇒ Tabac ; Radon ; Amiante ; Gaz d’échappement diesel
@@ -13657,6 +13707,7 @@ x Il touche dix fois plus de femmes que d’hommes ⇄ Il touche un peu plus d�
 = Range chaque caractéristique : analyse constitutionnelle ou analyse tumorale ? ⇒ Constitutionnelle : germinale, sang, héréditaire, consentement écrit ; tumorale : somatique, théranostique
 ~ Gène de naissance ou gène de la tumeur ? Trie.
 ~ Constitutionnel ou tumoral : à qui ce trait ?
+~ Prise de sang ou bloc de tumeur : quelle analyse génétique ?
 
 @ lot-291-04
 = Propriétés acquises des cellules cancéreuses ? ⇒ Résistance à l’apoptose ; Réactivation de la télomérase ; Angiogenèse ; Échappement immunitaire
@@ -13673,6 +13724,7 @@ x Il touche dix fois plus de femmes que d’hommes ⇄ Il touche un peu plus d�
 = Associe chaque type de cancer à sa définition. ⇒ Sporadique : sans contexte ; familial : agrégation sans mutation identifiée ; syndrome : mutation germinale
 ~ Sporadique, familial, héréditaire : quelle différence ?
 ~ Relie chaque mot à sa définition.
+~ Cancer isolé, cas dans la famille, gène transmis : quel terme ?
 
 @ lot-291-08
 = Situations faisant suspecter un syndrome sein-ovaire héréditaire ? ⇒ Cancer de l’ovaire séreux à 55 ans ; Cancer du sein chez un homme ; Cancer du sein triple négatif à 38 ans ; Mutation BRCA2 connue chez une sœur
@@ -13708,6 +13760,7 @@ x Il touche dix fois plus de femmes que d’hommes ⇄ Il touche un peu plus d�
 = Cancérogènes professionnels moins connus : appariez. ⇒ Appariement
 ~ Quel cancer pour quel produit au travail ?
 ~ Relie chaque cancérogène professionnel à sa tumeur.
+~ Chlorure de vinyle, silice, rayonnements : quelle tumeur chez le travailleur ?
 
 @ r61-cgen-c-pro1
 = Agent professionnel et cancer : appariez. ⇒ Appariement
@@ -14643,6 +14696,7 @@ x Un bilan sanguin normal élimine un cancer ⇄ Un bilan sanguin normal n’él
 = Associe chaque outil d’évaluation à ce qu’il mesure. ⇒ Score OMS : état général ; G8 : dépistage oncogériatrique ; DN4 : douleur neuropathique
 ~ OMS, G8, EVA : que mesure chaque outil ?
 ~ Relie le score à ce qu’il évalue.
+~ Douleur, fragilité, autonomie : quelle échelle en cancérologie ?
 
 @ lot-295-08
 = Associe chaque complication des traitements à sa prise en charge. ⇒ Nausées : sétron et aprépitant ; mucite : bains de bouche ; neutropénie fébrile : antibiotiques
@@ -15483,6 +15537,7 @@ x Le myélogramme passe avant l’hémogramme ⇄ Le myélogramme se discute si 
 = Associe chaque tumeur abdominale à son marqueur ou examen clé. ⇒ Neuroblastome : catécholamines urinaires ; hépatoblastome : alphafœtoprotéine
 ~ Ventre d’enfant : quel marqueur pour quelle tumeur ?
 ~ Relie chaque tumeur abdominale de l’enfant à son test.
+~ Catécholamines, alphafœtoprotéine, échographie : quelle tumeur du ventre de l’enfant ?
 
 @ r61-kenf-n2-med1
 = Masse médiastinale : précautions d’anesthésie, vrai ou faux ? ⇒ Vrai/Faux
@@ -16139,6 +16194,7 @@ x Un traumatisme récent exclut une tumeur ⇄ Un traumatisme peut faire découv
 = Associe chaque sous-site à sa région des VADS. ⇒ Cavité buccale, oropharynx, hypopharynx, larynx
 ~ Bouche, gorge, larynx : où classer ce siège de cancer ?
 ~ Relie chaque siège à sa région.
+~ Langue mobile, amygdale, corde vocale : quelle région ORL ?
 
 @ r61-vads-anat-base
 = Range chaque structure : cavité buccale ou oropharynx ? ⇒ Cavité buccale : palais dur ; oropharynx : voile
@@ -16228,6 +16284,7 @@ x Le tabac en est la cause principale ⇄ Les poussières de bois en sont la cau
 ~ Irradier la gorge : que faire avant ? Vrai ou faux ?
 ~ Dents et radiothérapie : que sais-tu ?
 + Un bilan dentaire précède les rayons ⇄ Un bilan dentaire suit les rayons
+~ Dentiste avant les rayons : extractions, fluor, salive, vrai ou faux ?
 
 @ r61-vads-e-bucc1
 = Carcinome de la cavité buccale : intérêt de la palpation ? ⇒ Induration dépassant la lésion
@@ -16262,11 +16319,13 @@ x Le tabac en est la cause principale ⇄ Les poussières de bois en sont la cau
 = Associe chaque localisation à son type histologique principal. ⇒ Épidermoïde, UCNT, adénocarcinome
 ~ ORL : quel cancer à quel endroit ?
 ~ Relie chaque site à son type de cancer.
+~ Larynx, cavum, ethmoïde : quel type microscopique de cancer ?
 
 @ r61-vads-hpv
 = Âges de la vaccination HPV recommandée en primovaccination ? ⇒ 11 à 14 ans
 ~ À quels âges proposer le premier vaccin contre les papillomavirus ?
 ~ Vaccin HPV : quelle tranche d’âge au collège ?
+~ Élève de cinquième : entre quels âges débuter le vaccin anti-HPV ?
 
 @ r61-vads-irm
 = Range chaque indication : scanner ou IRM en priorité ? ⇒ Scanner : thorax, larynx ; IRM : cavum, cavité buccale
@@ -16316,6 +16375,7 @@ x Un cancer des cordes fait vite des métastases ⇄ Un cancer des cordes métas
 = Associe chaque cancer à son signe révélateur typique. ⇒ Larynx : dysphonie ; hypopharynx : dysphagie ; cavum : otite séromuqueuse
 ~ Cancer ORL : quel premier signe pour quel siège ?
 ~ Relie chaque cancer de la gorge ou du nez à son symptôme.
+~ Voix cassée, oreille bouchée, douleur : quel cancer ORL ?
 
 @ r61-vads-lympho
 = Drainage lymphatique des VADS : vrai ou faux ? ⇒ Riche sauf la glotte, aires cervicales I à VI
@@ -16575,6 +16635,7 @@ x Le tabac en est la cause principale ⇄ Les poussières de bois en sont la cau
 = Associe chaque tranche d’âge au test de dépistage recommandé. ⇒ 25-29 ans : cytologie tous les 3 ans ; 30-65 ans : test HPV tous les 5 ans
 ~ Dépistage du col : quel test à quel âge ?
 ~ Relie chaque âge à son examen.
+~ 20, 27 ou 45 ans : quel test du col de l’utérus ?
 
 @ lot-300-06
 = Circonstances de découverte d’un cancer du col ? ⇒ Dépistage ; Métrorragies post-coïtales ; Leucorrhées rosées ; Insuffisance rénale obstructive
@@ -16610,6 +16671,7 @@ x Le tabac en est la cause principale ⇄ Les poussières de bois en sont la cau
 = Ancienne règle ou règle actuelle du dépistage du col ? ⇒ Ancienne : frottis tous les 3 ans de 25 à 65 ans ; actuelle : test HPV dès 30 ans
 ~ Dépistage du col : cette règle est-elle encore valable ?
 ~ Frottis et test HPV : classe avant ou maintenant.
+~ Frottis tous les trois ans pour toutes : est-ce encore la règle ?
 
 @ r61-colu-e-colpo1
 = Colposcopie : produit appliqué pour repérer les zones anormales ? ⇒ Acide acétique
@@ -17160,6 +17222,7 @@ x Une CRP normale permet de se passer d’examen clinique ⇄ L’examen cliniqu
 ~ Formules, créatinine et débit estimé : vrai ou faux ?
 x Elles restent fiables en insuffisance rénale aiguë ⇄ Elles sont fausses en insuffisance rénale aiguë
 x La masse musculaire est sans influence sur la créatinine ⇄ Une amyotrophie fait surestimer le débit
+~ Cockcroft, CKD-EPI, état stable : quelles affirmations sont justes ?
 
 @ r61-crea-m3-dfg1
 = Formules d’estimation du débit de filtration glomérulaire : vrai ou faux ? ⇒ Vrai/Faux
@@ -17167,6 +17230,7 @@ x La masse musculaire est sans influence sur la créatinine ⇄ Une amyotrophie 
 ~ Calculer un DFG à partir de la créatinine : vrai ou faux ?
 + Schwartz chez l’enfant ⇄ Cockcroft-Gault chez l’enfant
 + La cystatine C aide si masse musculaire anormale ⇄ L’urée remplace la créatinine si masse musculaire anormale
+~ Quelle équation pour le rein de l’adulte ? Vrai ou faux ?
 
 @ r61-acp-z2-fic1
 = Fiche de demande d’anatomopathologie : vrai ou faux ? ⇒ Vrai/Faux
@@ -17174,6 +17238,7 @@ x La masse musculaire est sans influence sur la créatinine ⇄ Une amyotrophie 
 ~ Envoyer une pièce au pathologiste : vrai ou faux ?
 x Le site du prélèvement est facultatif ⇄ Le site du prélèvement est indiqué
 x Une pièce fraîche peut attendre la nuit à température ambiante ⇄ Une pièce fraîche est acheminée sans délai
+~ Repères, délai, chimiothérapie : que dit le bon d’anapath ? Vrai ou faux ?
 
 @ lot-286-14
 = Prise en charge d’une diarrhée aiguë du nourrisson : vrai ou faux ? ⇒ SRO dès le début par petites quantités, poursuite de l’allaitement, réalimentation précoce, perfusion si ≥ 10 %
@@ -17215,18 +17280,21 @@ x Une pièce fraîche peut attendre la nuit à température ambiante ⇄ Une pi�
 ~ Quand soigner des hémorroïdes ? Vrai ou faux ?
 ~ Avant de traiter une pathologie hémorroïdaire : vrai ou faux ?
 + Une rectorragie après 45 ans fait discuter une coloscopie ⇄ Une rectorragie est attribuée d’emblée aux hémorroïdes
+~ Hémorroïdes découvertes par hasard : faut-il les traiter ? Vrai ou faux ?
 
 @ edn-258-muscle
 = Interprétation de la créatininémie : vrai ou faux ? ⇒ Dépend de la masse musculaire, relation non linéaire avec le DFG
 ~ Que vaut une créatinine sanguine ? Vrai ou faux ?
 ~ Lire une créatininémie chez une dame de 85 ans : vrai ou faux ?
 + Un repas riche en viande peut l’élever ⇄ Un repas riche en viande peut l’abaisser
+~ Créatinine à 90 chez une vieille dame maigre : vrai ou faux ?
 
 @ lot-295-01
 = Organisation de la prise en charge en cancérologie : vrai ou faux ? ⇒ Tout dossier passe en RCP, avant le traitement
 ~ Parcours d’un patient atteint de cancer : vrai ou faux ?
 ~ Décision collégiale en oncologie : vrai ou faux ?
 + Un plan personnalisé de soins est remis ⇄ Le patient assiste au vote des spécialistes
+~ RCP, annonce, PPS : le parcours en cancérologie, vrai ou faux ?
 
 @ r61-colu-x2-his1
 = Cancer du col, histologie : vrai ou faux ? ⇒ Vrai/Faux
@@ -17234,6 +17302,7 @@ x Une pièce fraîche peut attendre la nuit à température ambiante ⇄ Une pi�
 ~ Lame d’un cancer cervical : vrai ou faux ?
 x L’HPV est étranger à l’adénocarcinome ⇄ L’HPV est en cause dans l’adénocarcinome
 x Le sarcome est le type principal ⇄ Le sarcome est un type rare
+~ Épidermoïde ou glandulaire : le cancer du col au microscope, vrai ou faux ?
 
 @ r61-hemu-l3-def1
 = Définition de l’hématurie : vrai ou faux ? ⇒ Vrai/Faux
@@ -17241,6 +17310,7 @@ x Le sarcome est le type principal ⇄ Le sarcome est un type rare
 ~ Urines rouges ou bandelette positive : vrai ou faux ?
 + Le tabac fait craindre une tumeur de vessie ⇄ Le tabac fait craindre une glomérulonéphrite
 + Des caillots orientent vers l’urologie ⇄ Des caillots orientent vers le glomérule
+~ Seuil, bandelette, betterave : parler d’hématurie, vrai ou faux ?
 
 @ r61-nfec-x2-lis1
 = Prévention de la listériose pendant la grossesse : vrai ou faux ? ⇒ Vrai/Faux
@@ -17249,6 +17319,7 @@ x Le sarcome est le type principal ⇄ Le sarcome est un type rare
 x Le lait cru est conseillé ⇄ Le lait cru est évité
 x La charcuterie à la coupe est préférée ⇄ Les produits préemballés sont préférés
 + Le réfrigérateur est nettoyé souvent ⇄ Le froid du réfrigérateur tue la bactérie
+~ Fromages, rillettes, frigo : Listeria et grossesse, vrai ou faux ?
 
 @ r61-hemu-m3-eti1
 = Étiologies des hématuries urologiques : vrai ou faux ? ⇒ Vrai/Faux
@@ -17256,6 +17327,7 @@ x La charcuterie à la coupe est préférée ⇄ Les produits préemballés sont
 ~ Sang dans les urines sans protéinurie, causes : vrai ou faux ?
 + Un calcul peut en être la cause ⇄ Un syndrome néphrotique en est la cause habituelle
 + Une hématurie terminale évoque la vessie ⇄ Une hématurie terminale évoque l’urètre
+~ Vessie, prostate, calcul, anticoagulant : quelles affirmations sont justes ?
 
 @ r61-kepi-r2-hpv1
 = Prévention primaire du cancer du col : vrai ou faux ? ⇒ Vrai/Faux
@@ -17269,6 +17341,7 @@ x Le tabac est sans influence ⇄ Arrêter le tabac réduit le risque
 ~ Leucoplasie de la bouche chez un fumeur : vrai ou faux ?
 ~ La leucoplasie jugale : vrai ou faux ?
 + L’arrêt du tabac fait partie du traitement ⇄ Une vitamine A au long cours la guérit
+~ Plaque blanche qui ne part pas au grattage : quelles affirmations sont justes ?
 
 @ r61-splm-x2-def1
 = Splénomégalie : vrai ou faux ? ⇒ Vrai/Faux
@@ -17290,6 +17363,7 @@ x Son bord antérieur est lisse ⇄ Son bord antérieur est crénelé
 ~ Trouver l’adénome parathyroïdien : vrai ou faux ?
 ~ Avant d’opérer une parathyroïde : vrai ou faux ?
 + Une échographie cervicale est faite ⇄ Une radiographie du cou est faite
+~ Scintigraphie, TEP, chirurgie : à quoi sert l’imagerie parathyroïdienne ? Vrai ou faux ?
 
 @ r61-dch-w2-cel1
 = Traitement de la maladie cœliaque : vrai ou faux ? ⇒ Vrai/Faux
@@ -17298,6 +17372,7 @@ x Son bord antérieur est lisse ⇄ Son bord antérieur est crénelé
 x Le régime dure 6 mois ⇄ Le régime se poursuit à vie
 x Le riz est exclu ⇄ Le riz est autorisé
 + L’orge et le seigle sont exclus ⇄ Le maïs est exclu
+~ Épeautre, biopsies, remboursement : le régime sans gluten, vrai ou faux ?
 
 @ r61-diar-w2-def1
 = Diarrhée aiguë : vrai ou faux ? ⇒ Vrai/Faux
@@ -17306,6 +17381,7 @@ x Le riz est exclu ⇄ Le riz est autorisé
 x Aiguë jusqu’à 6 semaines ⇄ Aiguë jusqu’à 14 jours
 x Une fausse diarrhée du constipé en fait partie ⇄ Une fausse diarrhée du constipé en est écartée
 x Un poids de selles à 100 g/j la définit ⇄ Un poids de selles à 300 g/j la définit
+~ Combien de selles, combien de jours ? Définir la diarrhée, vrai ou faux ?
 
 @ r61-kepi-h3-fdr1
 = Facteurs de risque du cancer du poumon : vrai ou faux ? ⇒ Vrai/Faux
@@ -17313,6 +17389,7 @@ x Un poids de selles à 100 g/j la définit ⇄ Un poids de selles à 300 g/j la
 ~ Tumeur du poumon, les expositions : vrai ou faux ?
 + L’amiante en est un facteur professionnel ⇄ Le plomb en est le principal facteur professionnel
 + L’arrêt du tabac fait baisser le risque ⇄ Passer aux cigarettes légères fait baisser le risque
+~ Cigarette, gaz du sous-sol, chantier : d’où vient ce cancer ? Vrai ou faux ?
 
 @ r61-crea-m3-irc1
 = Arguments pour une insuffisance rénale chronique : vrai ou faux ? ⇒ Vrai/Faux
@@ -17334,6 +17411,7 @@ x Un poids de selles à 100 g/j la définit ⇄ Un poids de selles à 300 g/j la
 ~ Rein agressé récemment, les arguments : vrai ou faux ?
 x Une hypocalcémie écarte ce diagnostic ⇄ Une hypocalcémie peut s’y voir
 x Des reins de 7 cm orientent ⇄ Des reins de 11 cm orientent
+~ Reins de taille normale, sepsis, 48 heures : vrai ou faux ?
 
 @ r61-crea-q3-irc2
 = Insuffisance rénale chronique : antécédents, décompensation aiguë et taille rénale, vrai ou faux ? ⇒ Vrai/Faux
@@ -17546,11 +17624,13 @@ x Des reins de 7 cm orientent ⇄ Des reins de 11 cm orientent
 = Mesure de prévention de la listériose ou de la toxoplasmose ? ⇒ Éviter les fromages au lait cru : listériose
 ~ Enceinte et prudente : quelle infection chaque mesure évite-t-elle ?
 ~ Trie ces conseils alimentaires selon le germe visé.
+~ Fromage cru, litière, salade : quelle infection évite-t-on chez la femme enceinte ?
 
 @ r61-hca-pth-tri
 = Range chaque cause d’hypercalcémie selon la PTH attendue. ⇒ PTH élevée : hyperparathyroïdie ; basse : cancer, vitamine D
 ~ Calcium haut : parathormone haute ou basse ?
 ~ Trie ces causes selon le dosage de PTH.
+~ Lithium, cancer, vitamine D : que fait la PTH ?
 
 @ r61-hca-ttt
 = Ordonne le traitement d’une hypercalcémie sévère. ⇒ Arrêter, réhydrater, bisphosphonate, cause
@@ -17568,16 +17648,19 @@ x Des reins de 7 cm orientent ⇄ Des reins de 11 cm orientent
 = Classe les étapes de l’histoire naturelle d’un carcinome. ⇒ Initiation, promotion, dysplasie, carcinome in situ, carcinome invasif, métastases
 ~ Comment naît et progresse un carcinome ? Remets dans l’ordre.
 ~ De la cellule normale aux métastases : quelle chronologie ?
+~ Mutation, invasion, métastase : quelle étape du cancer précède l’autre ?
 
 @ r61-hca-arbre
 = Ordonne la démarche étiologique d’une hypercalcémie. ⇒ Confirmer, PTH, puis causes selon la PTH
 ~ Calcium élevé découvert fortuitement : quelle suite de dosages ?
 ~ Trouver la cause d’un calcium haut : remets les étapes dans l’ordre.
+~ Calcémie à 2,80 découverte par hasard : quel dosage avant quel autre ?
 
 @ lot-272-09
 = Classe les étapes de la prise en charge d’une hématémèse ulcéreuse. ⇒ Réanimation, IPP IV, endoscopie sous 24 h avec hémostase, recherche H. pylori
 ~ Ulcère qui saigne : quelles mesures, dans quel ordre ?
 ~ Vomissement de sang sur ulcère : remets la conduite dans l’ordre.
+~ Hématémèse sur ulcère : perfusion, IPP, endoscopie, quelle succession ?
 
 @ r61-agra-o3-pec1
 = Agranulocytose fébrile médicamenteuse : remettre les mesures dans l’ordre ⇒ Ordre
@@ -17589,46 +17672,55 @@ x Des reins de 7 cm orientent ⇄ Des reins de 11 cm orientent
 = Classe les étapes devant une agranulocytose fébrile. ⇒ Arrêt du médicament, hémocultures, antibiotiques IV, déclaration
 ~ Fièvre sous clozapine, neutrophiles effondrés : dans quel ordre agir ?
 ~ Agranulocytose fébrile : quelle séquence de soins ?
+~ Plus un neutrophile, 40 °C, médicament suspect : quel geste avant quel autre ?
 
 @ r61-el-l3-hca1
 = Hypocalcémie : remettre la démarche biologique dans l’ordre ⇒ Ordre
 ~ Calcium bas : quels dosages, dans quel ordre ?
 ~ Tétanie et calcium bas : remets le bilan dans l’ordre.
+~ Fourmillements péribuccaux, calcium à 1,85 : quel dosage avant quel autre ?
 
 @ r61-el-o3-hca1
 = Hypocalcémie : remettre l’enquête biologique dans l’ordre ⇒ Ordre
 ~ Trouver la cause d’un calcium bas : quelle suite de dosages ?
 ~ Calcémie basse : remets l’enquête dans l’ordre.
+~ Albumine, PTH, magnésium, vitamine D : comment progresse l’enquête d’une hypocalcémie ?
 
 @ edn-253-02-v58
 = Associe chaque intervalle d’IMC à sa classe chez l’adulte. ⇒ 25-30 surpoids, 30-35 grade I, 35-40 grade II, ≥ 40 grade III
 ~ Corpulence de l’adulte : quel IMC, quelle classe ?
 ~ Relie chaque tranche d’IMC à son nom.
+~ IMC de 25 à plus de 40 : quel nom pour chaque tranche ?
 
 @ r61-obes-n2-gr1
 = IMC et classe : appariez. ⇒ Appariement
 ~ Relie chaque IMC mesuré à sa catégorie.
 ~ Quatre patients, quatre IMC : quelle classe pour chacun ?
+~ IMC à 27, 32, 37 ou 42 : comment classer ces patients ?
 
 @ lot-287-06
 = Associe chaque urgence diverticulaire à ses signes de gravité. ⇒ Péritonite : contracture, sepsis, pneumopéritoine ; hémorragie : rectorragie abondante, choc
 ~ Diverticules compliqués : quels signes pour quelle urgence ?
 ~ Relie chaque complication grave à son tableau.
+~ Ventre de bois, choc, fièvre : quelle complication diverticulaire ?
 
 @ edn-291-14-v58
 = Associe chaque agent professionnel au cancer qu’il provoque. ⇒ Amiante : mésothéliome ; bois : ethmoïde ; benzène : leucémie ; amines aromatiques : vessie
 ~ Cancers professionnels : quel agent, quel organe ?
 ~ Relie chaque cancérogène du travail à sa tumeur.
+~ Amiante, bois, benzène : quel cancer chez l’ouvrier ?
 
 @ edn-261-nephritique
 = Associez chaque syndrome glomérulaire à sa définition. ⇒ Syndrome néphrotique → protéinurie > 3 g/j, albumine < 30
 ~ Glomérules malades : quel syndrome, quelle définition ?
 ~ Relie chaque tableau glomérulaire à ses critères.
+~ Œdèmes, hématurie, créatinine qui grimpe : quel syndrome glomérulaire ?
 
 @ lot-294-09
 = Associez chaque type de traitement à sa définition. ⇒ Néoadjuvant → avant le traitement local
 ~ Traitement du cancer : quel adjectif, quel moment ?
 ~ Relie chaque terme d’oncologie à son rôle.
+~ Avant, après ou sans chirurgie : quel nom pour ce traitement anticancéreux ?
 
 @ r61-el-d3-aci1
 = Correction de l’acidose métabolique de la MRC : vrai ou faux ? ⇒ Vrai/Faux
@@ -17644,6 +17736,7 @@ x Des reins de 7 cm orientent ⇄ Des reins de 11 cm orientent
 ~ Échographie devant une cholestase : vrai ou faux ?
 + Elle repère un calcul de la vésicule ⇄ Elle dose la bilirubine conjuguée
 + Des voies fines orientent vers une cause hépatocytaire ⇄ Des voies fines orientent vers un cancer du pancréas
+~ Voies dilatées ou fines : que conclure devant cet ictère ? Vrai ou faux ?
 
 @ r61-irc-m3-agg1
 = Causes d’aggravation d’une maladie rénale chronique : vrai ou faux ? ⇒ Vrai/Faux
@@ -17659,6 +17752,7 @@ x Des reins de 7 cm orientent ⇄ Des reins de 11 cm orientent
 ~ Bicarbonates bas, d’où vient la perte ? Vrai ou faux ?
 + Acidose lactique : trou anionique plasmatique augmenté ⇄ Acidose lactique : trou anionique plasmatique normal
 + Diarrhée : hyperchlorémie ⇄ Diarrhée : hypochlorémie
+~ Diarrhée ou tubulopathie : que dit le trou anionique ? Vrai ou faux ?
 
 @ r61-lith-a3-bio1
 = Colique néphrétique, biologie en urgence : vrai ou faux ? ⇒ Vrai/Faux
@@ -17666,12 +17760,14 @@ x Des reins de 7 cm orientent ⇄ Des reins de 11 cm orientent
 ~ Calcul urinaire, quels dosages aux urgences ? Vrai ou faux ?
 x L’uricémie décide de l’hospitalisation ⇄ La fièvre décide de l’hospitalisation
 x Une bandelette négative élimine un calcul ⇄ Une bandelette négative laisse possible un calcul
+~ Créatinine, bilan métabolique, test de grossesse : la colique néphrétique, vrai ou faux ?
 
 @ r61-vads-champ
 = Histoire naturelle des cancers VADS : vrai ou faux ? ⇒ Lésions précancéreuses, second cancer, panendoscopie
 ~ Tabac, bouche et larynx, l’évolution : vrai ou faux ?
 ~ Cancer ORL et autres localisations : vrai ou faux ?
 + La panendoscopie cherche une autre tumeur ⇄ La coloscopie cherche une autre tumeur
+~ Deuxième cancer, poumon, plaque rouge : suivre un patient ORL, vrai ou faux ?
 
 @ r61-bili-m3-trt1
 = Traitement de la lithiase biliaire : vrai ou faux ? ⇒ Vrai/Faux
@@ -17679,6 +17775,7 @@ x Une bandelette négative élimine un calcul ⇄ Une bandelette négative laiss
 ~ Traiter une lithiase vésiculaire : vrai ou faux ?
 + Cholécystite aiguë : chirurgie sous 72 heures ⇄ Cholécystite aiguë : chirurgie après 6 mois
 + La voie cœlioscopique est préférée ⇄ La laparotomie est préférée
+~ Calcul découvert par hasard ou crise typique : opérer ? Vrai ou faux ?
 
 @ r61-lith-b3-cn1
 = Colique néphrétique simple : examen du patient, vrai ou faux ? ⇒ Vrai/Faux
@@ -21260,11 +21357,13 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Associe chaque tableau à l’atteinte parenchymateuse évoquée. ⇒ Protéinurie et hématurie : glomérulaire ; leucocyturie aseptique : interstitielle ; schizocytes : vasculaire
 ~ IRA organique : quel compartiment rénal pour chaque tableau ?
 ~ Rein lésé : reliez chaque tableau à la structure atteinte.
+~ Hématies, leucocytes ou anurie brutale : quelle partie du rein souffre ?
 
 @ lot-295-05
 = Associe chaque situation à sa prise en charge urgente. ⇒ Compression médullaire : corticoïdes et IRM ; hypercalcémie : hydratation et bisphosphonate
 ~ Urgences en cancérologie : quel traitement pour chacune ?
 ~ Patient cancéreux en urgence : reliez situation et conduite.
+~ Moelle comprimée, calcium haut, fièvre sans globules : quelle urgence, quelle réponse ?
 
 @ r61-vads-fdr
 = Associe chaque facteur de risque au cancer correspondant. ⇒ Tabac-alcool, HPV 16, EBV, bois
@@ -21276,41 +21375,49 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Associe chaque terme à sa définition. ⇒ Diverticule : hernie muqueuse ; diverticulose : diverticules multiples ; diverticulite : inflammation ; compliquée : abcès, péritonite, fistule, sténose
 ~ Diverticules du côlon : que signifie chaque mot ?
 ~ Diverticule, diverticulose, diverticulite : quel sens pour chacun ?
+~ Côlon à diverticules : quel terme pour l’anatomie, quel terme pour la crise ?
 
 @ r61-kepi-j3-prev1
 = Associer chaque niveau de prévention à un exemple ⇒ Appariement
 ~ Prévention primaire, secondaire, tertiaire : quel exemple ?
 ~ Cancer : reliez niveau de prévention et action.
+~ Arrêter de fumer, dépister, éviter la rechute : quel niveau de prévention ?
 
 @ r61-kepi-prev
 = Associe chaque action au niveau de prévention ⇒ Vaccination HPV : primaire
 ~ Cette action relève-t-elle du primaire, secondaire ou tertiaire ?
 ~ À quel niveau de prévention appartient chaque action ?
+~ Vaccin HPV, mammographie, rééducation : quel niveau de prévention du cancer ?
 
 @ edn-272-08-v58
 = Associe chaque complication de l’ulcère à son signe révélateur. ⇒ Hémorragie : méléna ; perforation : contracture ; sténose : vomissements ; cancer : ulcère gastrique
 ~ Ulcère compliqué : quel signe pour quelle complication ?
 ~ Hémorragie, perforation, sténose : comment se révèlent-elles ?
+~ Méléna, ventre dur, vomissements tardifs : quelle complication de l’ulcère ?
 
 @ lot-294-02
 = Associez chaque technique de radiothérapie à sa définition. ⇒ Curiethérapie → source radioactive au contact
 ~ Radiothérapies : comment chacune délivre-t-elle la dose ?
 ~ Reliez la technique d’irradiation à son principe.
+~ Accélérateur, source au contact, isotope injecté : quel nom de radiothérapie ?
 
 @ edn-277-01-v58
 = Associe chaque terme à sa définition. ⇒ Cholécystolithiase : calculs vésiculaires ; cholédocolithiase : calcul de la VBP ; cholécystite : inflammation de la vésicule
 ~ Calculs biliaires : que signifie chaque terme ?
 ~ Cholécystite, angiocholite, cholédocolithiase : quelle différence ?
+~ Pierre dans la vésicule ou le cholédoque, infectée ou non : quel terme ?
 
 @ r61-crea-o3-ira1
 = Associer chaque argument au caractère aigu ou chronique de l’insuffisance rénale ⇒ Appariement
 ~ Créatinine élevée : argument pour l’aigu ou le chronique ?
 ~ IRA ou MRC : que suggère chaque élément ?
+~ Petits reins ou hausse en 48 heures : aigu ou chronique ?
 
 @ r61-hemu-d3-loc1
 = Chronologie de l’hématurie et origine : appariez. ⇒ Appariement
 ~ Hématurie initiale, terminale, totale : d’où vient le sang ?
 ~ Moment du saignement urinaire : quelle origine ?
+~ Sang au début, à la fin ou du début à la fin : quel étage urinaire ?
 
 @ r61-agra-n2-def1
 = Polynucléaires neutrophiles et interprétation : appariez. ⇒ Appariement
@@ -22420,46 +22527,55 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Range chaque situation : scanner ou coloscopie ? ⇒ Scanner injecté : diagnostic de diverticulite ; coloscopie : à distance après une forme compliquée ou atypique
 ~ Diverticules du côlon : scanner ou coloscopie ?
 ~ Quel examen choisir dans chaque cas : scanner ou coloscopie ?
+~ Abcès, crise aiguë, doute de cancer : scanner ou coloscopie ?
 
 @ lot-292-11
 = Bilan d’extension ou bilan préthérapeutique ? ⇒ FEVG avant anthracyclines : préthérapeutique
 ~ Cancer : examen d’extension ou bilan avant traitement ?
 ~ À quel bilan appartient chaque examen : extension ou préthérapeutique ?
+~ TEP-scanner ou fonction cardiaque : que cherche-t-on avant une chimiothérapie ?
 
 @ lot-288-04
 = Hémorroïdes internes ou externes ? ⇒ Sous la ligne pectinée : externes
 ~ Hémorroïdes : le trait est-il celui des internes ou des externes ?
 ~ Trie ces caractères : hémorroïdes internes ou externes.
+~ Indolore et saignant, ou bleu et douloureux : hémorroïde interne ou externe ?
 
 @ edn-263-arteres
 = Atteinte des gros vaisseaux ou des petits vaisseaux rénaux ? ⇒ Sténose de l’artère rénale : gros
 ~ Néphropathie vasculaire : gros ou petits vaisseaux ?
 ~ Quel calibre de vaisseau rénal touche chaque maladie ?
+~ Sténose, embolie, microangiopathie : quels vaisseaux du rein ?
 
 @ edn-282-01-v58
 = Maladie de Crohn ou rectocolite hémorragique ? ⇒ Atteinte continue débutant au rectum : RCH
 ~ MICI : trait de Crohn ou de rectocolite hémorragique ?
 ~ Crohn ou RCH : à laquelle rattacher chaque élément ?
+~ Iléon, fistules, rectum constant : quelle MICI reconnaît-on ?
 
 @ edn-260-albuminurie
 = Range chaque argument : origine néphrologique ou urologique ? ⇒ Néphrologique : protéinurie, cylindres, HTA, insuffisance rénale ; urologique : caillots, douleur lombaire, terrain tabagique
 ~ Hématurie : l’argument est-il néphrologique ou urologique ?
 ~ Sang dans les urines : cause rénale ou urologique ?
+~ Cylindres ou caillots : néphrologue ou urologue ?
 
 @ lot-277-18
 = Imagerie indiquée ou non ? ⇒ Indiquée : douleur biliaire, complication ; non : dépistage chez un asymptomatique
 ~ Calculs biliaires : faut-il une imagerie ?
 ~ Suspicion de lithiase biliaire : l’imagerie est-elle indiquée ou non ?
+~ Crise typique, ictère fébrile, simple dépistage : quand imager les voies biliaires ?
 
 @ lot-272-06
 = Test invasif ou non invasif ? ⇒ Invasif : biopsies ; non invasif : test respiratoire, antigène fécal, sérologie
 ~ Helicobacter pylori : ce test est-il invasif ou non ?
 ~ Recherche de H. pylori : trie les tests, invasifs ou non.
+~ Souffle, selles, biopsie : ce test de H. pylori exige-t-il une endoscopie ?
 
 @ lot-286-04
 = Range chaque élément : diarrhée toxinique ou invasive ? ⇒ Toxinique : aqueuse, abondante, sans fièvre ; invasive : fièvre, sang, glaires, douleurs
 ~ Diarrhée aiguë : mécanisme toxinique ou invasif ?
 ~ Que suggère chaque élément : diarrhée toxinique ou invasive ?
+~ Eau claire sans fièvre ou sang et ténesme : quel mécanisme de diarrhée ?
 
 @ rgo-diagnostic
 = Symptôme typique de RGO ou signe d’alarme ? ⇒ Dysphagie : signe d’alarme
@@ -22617,11 +22733,13 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Classe les signes de la triade de Charcot dans leur ordre d’apparition. ⇒ Douleur, fièvre, ictère
 ~ Angiocholite : quel signe apparaît d’abord, puis lesquels ?
 ~ Remets la triade de Charcot dans sa chronologie.
+~ Jaunisse, frissons, mal au ventre : quelle chronologie de Charcot ?
 
 @ r61-cgen-h3-hist1
 = Histoire naturelle d’un carcinome : ordre des étapes. ⇒ Ordre
 ~ De la cellule anormale aux métastases : quelles étapes ?
 ~ Ordonne l’évolution naturelle d’un cancer épithélial.
+~ Dysplasie, in situ, invasion, métastase : dans quel sens va le cancer ?
 
 @ r61-canc-n3-gen1
 = Parcours en cancérologie : remettre les étapes dans l’ordre ⇒ Ordre
@@ -26881,6 +26999,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Comment prouver qu’un angiome est bien stellaire ?
 ~ Cinq étoiles rouges du thorax, doigt appuyé au centre : que voit-on ?
 - Il noircit / Il gonfle / Il pèle
+~ Angiome en étoile : qu’observe-t-on sous une lame de verre ?
 
 @ r61-v71-278-33
 = Quel test écrit cherche une encéphalopathie minime ? ⇒ Test de connexion des nombres
