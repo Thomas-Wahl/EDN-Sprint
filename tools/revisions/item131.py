@@ -700,3 +700,17 @@ C(Carte("v71-131-04", "131-10", "imagerie", "Pieds collés au sol", "unique", 5,
     "Image",
     "Une dérivation améliore surtout la marche.",
     ("Collège national des enseignants de gériatrie (CNEG) · Référentiel, item 131 Troubles de la marche et de l’équilibre", "https://www.sfgg.org"), saisie=unique("+Gros ventricules", "Hippocampes hypertrophiés", "Calcifications du cervelet", "Méningiome")))
+C(Carte("v71-131-05", "131-12", "complications", "Chute sans rééducation", "unique", 6,
+    "Quel état de perte des automatismes suit une chute négligée ?",
+    ["Désadaptation psychomotrice"],
+    ["Rétropulsion, peur", "Grabatisation"],
+    "État",
+    "Il s’installe en quelques jours, d’où l’urgence de remettre debout.",
+    ("Collège national des enseignants de gériatrie (CNEG) · Référentiel, item 131 Troubles de la marche et de l’équilibre", "https://www.sfgg.org"), saisie=unique("+Désadaptation psychomotrice", "Démence", "Dépression", "Paraplégie")))
+C(Carte("v71-131-06", "131-12", "prises-en-charge", "Debout au plus vite", "unique", 3,
+    "Que fait-on dès le lendemain d’une chute sans fracture ?",
+    ["Verticalisation"],
+    ["Kinésithérapeute", "Dès le lendemain"],
+    "Mesure",
+    "On apprend aussi au patient à se relever du sol.",
+    ("Collège national des enseignants de gériatrie (CNEG) · Référentiel, item 131 Troubles de la marche et de l’équilibre", "https://www.sfgg.org"), saisie=unique("+Verticalisation", "Contention", "Repos au lit", "Somnifère")))

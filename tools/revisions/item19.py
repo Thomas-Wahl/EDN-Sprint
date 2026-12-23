@@ -412,3 +412,17 @@ C(Carte("v71-019-09", "019-09", "sante-publique", "Accidents du travail", "uniqu
     "Caisse",
     "Elle gère aussi les retraites en région. Les CPAM indemnisent les victimes.",
     ("Assurance maladie · ameli.fr : participation forfaitaire, franchises, ALD, parcours de soins", "https://www.ameli.fr"), saisie=unique("+CARSAT", "CPAM", "URSSAF", "MDPH")))
+C(Carte("v71-019-10", "019-05", "sante-publique", "Branches de la Sécu", "unique", 4,
+    "Quelle cinquième branche est née pour l’âge et le handicap ?",
+    ["Autonomie"],
+    ["Cinquième, 2021", "CNSA"],
+    "Branche",
+    "Les autres : maladie, accidents du travail, famille, retraite, plus le recouvrement.",
+    ("CUESP · Santé publique, référentiel du Collège universitaire des enseignants de santé publique, item 19", "https://www.cuesp.fr"), saisie=unique("+Autonomie", "Famille", "Retraite", "Recouvrement")))
+C(Carte("v71-019-11", "019-05", "sante-publique", "Trois mois de résidence", "unique", 6,
+    "Combien de temps faut-il résider en France avant la protection universelle maladie ?",
+    ["3 mois"],
+    ["Pas de délai pour un salarié", "Séjour régulier"],
+    "Durée",
+    "Les demandeurs d’asile sont soumis à ce délai, sauf les mineurs.",
+    ("CUESP · Santé publique, référentiel du Collège universitaire des enseignants de santé publique, item 19", "https://www.cuesp.fr"), saisie=unique("+3 mois", "1 semaine", "2 ans", "5 ans")))

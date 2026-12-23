@@ -286,3 +286,10 @@ C(Carte("v71-174-09", "174-05", "sante-publique", "Bilan de l’arrivant", "uniq
     "Délai",
     "Tout contact plus précoce est bon à prendre. Les symptômes se voient tout de suite.",
     ("HAS · Rendez-vous santé des personnes migrantes primo-arrivantes (2024) ; SPILF-HCSP · Bilan de santé des migrants (2015)", "https://www.has-sante.fr"), saisie=unique("+4 mois", "48 heures", "2 ans", "5 ans")))
+C(Carte("v71-174-10", "174-01", "sante-publique", "Étranger ou immigré", "unique", 5,
+    "Quel critère sépare un étranger d’un immigré ?",
+    ["Nationalité"],
+    ["Immigré : lieu de naissance", "Définition fixe"],
+    "Critère",
+    "On cesse d’être étranger en devenant français, pas d’être immigré.",
+    ("CMIT · ECN Pilly, item 174 Pathologie infectieuse chez les migrants", "https://www.infectiologie.com"), saisie=unique("+Nationalité", "Durée du séjour", "Langue parlée", "Métier")))

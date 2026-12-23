@@ -2230,3 +2230,10 @@ C(Carte("v71-337-16", "337-17", "etiologies", "Fumée de narguilé", "unique", 5
     "Source",
     "L’eau ne filtre pas ce gaz. Une séance équivaut à des dizaines de cigarettes.",
     ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+Charbon incandescent", "Eau du vase", "Mélasse aromatisée", "Tuyau en plastique")))
+C(Carte("v71-337-17", "337-22", "medicaments", "Calmer la cocaïne", "unique", 5,
+    "Quelle classe apaise à la fois l’agitation et la tension du cocaïnomane ?",
+    ["Benzodiazépines"],
+    ["Tachycardie, HTA", "Refroidir si besoin"],
+    "Traitement",
+    "Elles abaissent agitation, pression, pouls et risque de convulsions.",
+    ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+Benzodiazépines", "Bêtabloquants", "Naloxone", "Flumazénil")))

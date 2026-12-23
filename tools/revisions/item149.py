@@ -1126,3 +1126,10 @@ C(Carte("v70-149-29", "149-10", "sante-publique", "Angines", "unique", 7,
     "Santé publique",
     "RAA : 2 à 4 semaines.",
     ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Plusieurs mois", "2 jours", "1 heure", "20 ans")))
+C(Carte("v71-149-01", "149-10", "signes", "Mouvements après l’angine", "unique", 7,
+    "Quelle complication neurologique suit une angine à streptocoque ?",
+    ["Chorée de Sydenham"],
+    ["Plusieurs mois après", "Fille de 5 à 15 ans"],
+    "Complication",
+    "Elle fait partie des critères majeurs de Jones.",
+    ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Chorée de Sydenham", "Épilepsie", "Méningite", "Polyradiculonévrite")))

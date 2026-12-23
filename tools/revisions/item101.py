@@ -1370,3 +1370,10 @@ C(Carte("v71-101-20", "101-13", "imagerie", "Nodule de la joue", "unique", 6,
     "Prélèvement",
     "La paralysie d’un nerf facial par une masse signe presque toujours un cancer.",
     ("Collège français d’ORL · Paralysie faciale", "https://www.orlfrance.org"), saisie=unique("+Cytoponction", "Biopsie chirurgicale large", "Brossage", "Curetage")))
+C(Carte("v71-101-21", "101-09", "complications", "Sourire qui ferme l’œil", "unique", 5,
+    "Quel nom porte un mouvement involontaire associé après une paralysie faciale ?",
+    ["Syncinésie"],
+    ["Repousse nerveuse anarchique", "Toxine botulique"],
+    "Nom",
+    "Ne pas stimuler électriquement le visage : cela favorise ces mouvements.",
+    ("Collège français d’ORL · Paralysie faciale", "https://www.orlfrance.org"), saisie=unique("+Syncinésie", "Fasciculation", "Hémispasme essentiel", "Myokymie")))

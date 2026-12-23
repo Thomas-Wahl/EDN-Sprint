@@ -1378,3 +1378,24 @@ C(Carte("v71-177-21", "177-10", "complications", "Aorte et antibiotique", "uniqu
     "Risque",
     "Le risque concerne aussi le syndrome de Marfan. Les tendons souffrent du même mécanisme.",
     ("ANSM · Fluoroquinolones : restrictions d’utilisation, 2019", "https://ansm.sante.fr"), saisie=unique("+Risque de dissection", "Risque de cataracte", "Risque de lithiase", "Risque de surdité")))
+C(Carte("v71-177-22", "177-14", "medicaments", "Bouche de métal", "unique", 3,
+    "Quel antibiotique laisse un goût de métal dans la bouche ?",
+    ["Métronidazole"],
+    ["Alcool déconseillé", "Anaérobies"],
+    "Antibiotique",
+    "Une neuropathie apparaît si le traitement se prolonge.",
+    ("CMIT · ECN.Pilly, Maladies infectieuses et tropicales, item 177", "https://www.infectiologie.com"), saisie=unique("+Métronidazole", "Amoxicilline", "Azithromycine", "Céfixime")))
+C(Carte("v71-177-23", "177-01", "mecanismes", "Tuer ou freiner", "unique", 3,
+    "Que fait un antibiotique bactériostatique ?",
+    ["Freine la multiplication"],
+    ["Macrolides, cyclines", "Défenses nécessaires"],
+    "Effet",
+    "Dans l’endocardite, on choisit un bactéricide.",
+    ("CMIT · ECN.Pilly, Maladies infectieuses et tropicales, item 177", "https://www.infectiologie.com"), saisie=unique("+Freine la multiplication", "Tue les bactéries", "Détruit les spores", "Neutralise les toxines")))
+C(Carte("v71-177-24", "177-01", "mecanismes", "Pic de l’aminoside", "unique", 6,
+    "Pourquoi donne-t-on la gentamicine en une seule injection par jour ?",
+    ["Effet concentration-dépendant"],
+    ["Pic élevé", "Vallée basse"],
+    "Raison",
+    "Le pic fait l’efficacité, la vallée fait la toxicité.",
+    ("CMIT · ECN.Pilly, Maladies infectieuses et tropicales, item 177", "https://www.infectiologie.com"), saisie=unique("+Effet concentration-dépendant", "Effet temps-dépendant", "Prix élevé", "Veines fragiles")))

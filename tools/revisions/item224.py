@@ -1259,3 +1259,10 @@ C(Carte("v71-224-07", "224-05", "imagerie", "Voir la rétine", "unique", 5,
     "Forme",
     "Hémorragies, exsudats ou œdème papillaire signent une HTA maligne.",
     ("ESC 2024 · Hypertension artérielle", "https://doi.org/10.1093/eurheartj/ehae178"), saisie=unique("+HTA sévère", "HTA légère", "HTA blouse blanche", "HTA systolique isolée")))
+C(Carte("v71-224-08", "224-21", "seuils", "Fin des courbes", "unique", 6,
+    "Dès quel âge un adolescent suit-il les seuils de tension de l’adulte ?",
+    ["16 ans"],
+    ["Avant : percentiles", "Selon taille et sexe"],
+    "Âge",
+    "Avant cet âge, une HTA est un chiffre au-dessus du 95ᵉ percentile.",
+    ("AAP · Hypertension de l’enfant (2017)", "https://doi.org/10.1542/peds.2017-1904"), saisie=unique("+16 ans", "6 ans", "10 ans", "21 ans")))

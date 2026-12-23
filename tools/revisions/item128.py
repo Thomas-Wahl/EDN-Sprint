@@ -819,3 +819,31 @@ C(Carte("v71-128-04", "128-05", "prises-en-charge", "Suivi du traitement", "uniq
     "Délai",
     "Plus tôt, l’écart ne dépasse pas l’erreur de mesure. Une fracture sous traitement fait réévaluer.",
     ("HAS · Ostéodensitométrie, indications de remboursement, 2006", "https://www.has-sante.fr"), saisie=unique("+Après 2 à 3 ans", "Après 1 mois", "Après 3 mois", "Après 10 ans")))
+C(Carte("v71-128-05", "128-05", "imagerie", "Âge d’une fracture vertébrale", "unique", 6,
+    "Que montre une vertèbre fraîchement fracturée en séquence STIR ?",
+    ["Œdème médullaire"],
+    ["Hypersignal T2 STIR", "Quelques semaines"],
+    "Signe",
+    "Il disparaît en deux à trois mois environ.",
+    ("HAS · Ostéodensitométrie, indications de remboursement, 2006", "https://www.has-sante.fr"), saisie=unique("+Œdème médullaire", "Condensation des plateaux", "Vide discal", "Spicule osseux")))
+C(Carte("v71-128-06", "128-05", "imagerie", "Sites de la densitométrie", "unique", 3,
+    "Quels os mesure-t-on pour diagnostiquer une ostéoporose ?",
+    ["Rachis lombaire et hanche"],
+    ["Absorptiométrie", "On retient le plus bas"],
+    "Os",
+    "Le radius sert si ces deux sites sont ininterprétables.",
+    ("HAS · Ostéodensitométrie, indications de remboursement, 2006", "https://www.has-sante.fr"), saisie=unique("+Rachis lombaire et hanche", "Crâne et fémur", "Côtes et sternum", "Mains et pieds")))
+C(Carte("v71-128-07", "128-05", "scores", "Densité comparée aux jeunes", "unique", 4,
+    "À qui le T-score compare-t-il la densité osseuse ?",
+    ["Adultes jeunes"],
+    ["Seuil de moins 2,5", "Femme ménopausée"],
+    "Population",
+    "Avant la ménopause, on lit plutôt le Z-score.",
+    ("HAS · Ostéodensitométrie, indications de remboursement, 2006", "https://www.has-sante.fr"), saisie=unique("+Adultes jeunes", "Sujets du même âge", "Enfants", "Patients fracturés")))
+C(Carte("v71-128-08", "128-05", "imagerie", "Arthrose et densité", "unique", 8,
+    "Quel piège fausse vers le haut la densité du rachis lombaire ?",
+    ["Arthrose"],
+    ["Ostéophytes, tassements", "Se fier à la hanche"],
+    "Piège",
+    "Une vertèbre tassée paraît plus dense.",
+    ("HAS · Ostéodensitométrie, indications de remboursement, 2006", "https://www.has-sante.fr"), saisie=unique("+Arthrose", "Scoliose traitée", "Amaigrissement", "Ostéomalacie")))

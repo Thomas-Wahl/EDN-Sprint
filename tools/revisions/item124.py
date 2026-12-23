@@ -645,3 +645,10 @@ C(Carte("v70-124-16", "124-08", "medicaments", "Ménopause", "unique", 7,
     "Repère",
     "Lubrifiant en complément.",
     ("CNGOF-GEMVi 2021 · Recommandations pour la pratique clinique : prise en charge de la femme ménopausée", "https://www.cngof.fr"), saisie=unique("+Œstrogène local", "THM systémique", "Progestérone orale", "Corticoïde local")))
+C(Carte("v71-124-01", "124-18", "biologie", "Deuxième dosage", "unique", 5,
+    "Testostérone basse une fois : que faut-il faire avant de traiter ?",
+    ["Redoser le matin"],
+    ["Pic matinal", "Deux prélèvements"],
+    "Conduite",
+    "Une infection aiguë ou une nuit blanche abaisse le taux.",
+    ("Collège des enseignants d’endocrinologie (CEEDMM) · Référentiel, item 124 ; SFE-AFU, déficit androgénique lié à l’âge", "https://www.sfendocrino.org"), saisie=unique("+Redoser le matin", "Traiter aussitôt", "Doser le soir", "Biopsie du testicule")))

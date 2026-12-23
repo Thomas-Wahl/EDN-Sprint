@@ -1707,3 +1707,17 @@ C(Carte("v71-340-20", "340-02", "etiologies", "Risque numéro un", "unique", 2,
     "Facteur",
     "Baisser la pression de 10 mmHg réduit d’environ un quart le risque.",
     ("HAS · Parcours AVC", "https://www.has-sante.fr/upload/docs/application/pdf/2025-10/dir2/avc_-_guide_du_parcours_de_sante.pdf"), saisie=unique("+HTA", "Surpoids modéré", "Hyperuricémie", "Migraine sans aura")))
+C(Carte("v71-340-21", "340-18", "sante-publique", "Dépression et AVC", "unique", 4,
+    "Combien de patients sont déprimés après un AVC ?",
+    ["Un tiers"],
+    ["Dans l’année", "Gêne la rééducation"],
+    "Proportion",
+    "On la dépiste à chaque visite, surtout chez l’aphasique.",
+    ("HAS · Parcours AVC", "https://www.has-sante.fr/upload/docs/application/pdf/2025-10/dir2/avc_-_guide_du_parcours_de_sante.pdf"), saisie=unique("+Un tiers", "Un sur cent", "Un sur vingt", "Neuf sur dix")))
+C(Carte("v71-340-22", "340-18", "sante-publique", "Rang du handicap", "unique", 2,
+    "Quelle maladie est la première cause de handicap acquis de l’adulte ?",
+    ["AVC"],
+    ["Première aussi des morts de la femme", "Deuxième de démence"],
+    "Maladie",
+    "Environ 150 000 cas par an en France.",
+    ("HAS · Parcours AVC", "https://www.has-sante.fr/upload/docs/application/pdf/2025-10/dir2/avc_-_guide_du_parcours_de_sante.pdf"), saisie=unique("+AVC", "Sclérose en plaques", "Accident de la route", "Polyarthrite")))

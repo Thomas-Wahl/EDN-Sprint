@@ -545,3 +545,10 @@ C(Carte("v70-288-09", "288-08", "prises-en-charge", "Hémorroïdes", "unique", 7
     "Prise en charge",
     "Œdème : AINS et antalgiques.",
     ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 288 Pathologie hémorroïdaire", "https://www.snfge.org"), saisie=unique("+Excision locale", "Ligature élastique", "Anuscopie simple", "Sclérose")))
+C(Carte("v71-288-01", "288-03", "mecanismes", "Boule bleue de l’anus", "unique", 3,
+    "Que contient une hémorroïde externe soudain bleue et douloureuse ?",
+    ["Un caillot"],
+    ["Thrombose", "Incision ou antalgiques"],
+    "Contenu",
+    "Elle guérit seule en une à deux semaines.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 288 Pathologie hémorroïdaire", "https://www.snfge.org"), saisie=unique("+Un caillot", "Du pus", "De l’air", "Une tumeur")))

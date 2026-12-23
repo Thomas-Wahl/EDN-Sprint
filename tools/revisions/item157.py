@@ -978,3 +978,17 @@ C(Carte("v71-157-06", "157-18", "seuils", "Bactériémie à S. aureus", "unique"
     "Point de départ",
     "On compte les jours efficaces, sang stérilisé. Une endocardite ou un matériel en place allonge la durée.",
     ("CMIT · Pilly étudiant, bactériémies et fongémies", "https://www.infectiologie.com/fr/pilly-etudiant.html"), saisie=unique("+Première hémoculture négative", "Premier frisson", "Premier pic de CRP", "Admission à l’hôpital")))
+C(Carte("v71-157-07", "157-10", "complications", "Foie et Klebsiella", "unique", 8,
+    "Quelle localisation profonde donne une Klebsiella hypervirulente ?",
+    ["Abcès du foie"],
+    ["Asie, diabète", "Œil menacé"],
+    "Localisation",
+    "L’endophtalmie associée peut faire perdre la vue.",
+    ("CMIT · Pilly étudiant, bactériémies et fongémies", "https://www.infectiologie.com/fr/pilly-etudiant.html"), saisie=unique("+Abcès du foie", "Arthrite", "Otite", "Endométrite")))
+C(Carte("v71-157-08", "157-10", "signes", "Dos et staphylocoque", "unique", 5,
+    "Mal de dos et S. aureus dans le sang : que craindre ?",
+    ["Spondylodiscite"],
+    ["IRM du rachis", "Déficit moteur à chercher"],
+    "Complication",
+    "Une épidurite comprime la moelle : examen neurologique répété.",
+    ("CMIT · Pilly étudiant, bactériémies et fongémies", "https://www.infectiologie.com/fr/pilly-etudiant.html"), saisie=unique("+Spondylodiscite", "Lumbago", "Arthrose", "Hernie discale")))

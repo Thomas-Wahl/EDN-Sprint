@@ -886,3 +886,17 @@ C(Carte("v71-129-04", "129-13", "imagerie", "Aile d’oiseau", "unique", 7,
     "Image",
     "Le rhumatisme psoriasique érode, lui, les bords de l’articulation.",
     ("Collège français des enseignants en rhumatologie (COFER) · Item 129, arthrose", "https://www.rhumatologie.asso.fr"), saisie=unique("+Ailes de mouette", "Coup de crayon", "Coquille d’œuf", "Cocarde")))
+C(Carte("v71-129-05", "129-05", "etiologies", "Genou et balance", "unique", 2,
+    "Sur quel facteur de risque de gonarthrose peut-on agir ?",
+    ["Surpoids"],
+    ["5 kg en moins", "Douleur réduite"],
+    "Facteur",
+    "Perdre 10 % du poids réduit la douleur de moitié environ.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Item 129, arthrose", "https://www.rhumatologie.asso.fr"), saisie=unique("+Surpoids", "Âge", "Sexe", "Hérédité")))
+C(Carte("v71-129-06", "129-05", "mecanismes", "Graisse et mains", "unique", 7,
+    "Pourquoi l’obésité use-t-elle aussi les doigts, qui ne portent pas ?",
+    ["Syndrome métabolique"],
+    ["Adipokines", "Inflammation de bas grade"],
+    "Explication",
+    "Le tissu adipeux libère des médiateurs qui abîment le cartilage.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Item 129, arthrose", "https://www.rhumatologie.asso.fr"), saisie=unique("+Syndrome métabolique", "Excès de marche", "Carence en calcium", "Manque de soleil")))

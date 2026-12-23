@@ -597,3 +597,24 @@ C(Carte("v71-236-01", "236-06", "medicaments", "Atropine : dose maximale", "uniq
     "Dose",
     "0,5 mg IV répété toutes les 3 à 5 minutes jusqu’à 3 mg. Si échec : isoprénaline ou adrénaline, puis entraînement électrosystolique.",
     ("ERC, 2021", "https://doi.org/10.1016/j.resuscitation.2021.02.010"), saisie=unique("+3 mg", "0,5 mg", "10 mg", "30 mg")))
+C(Carte("v71-236-02", "236-06", "medicaments", "Dose d’atropine", "unique", 5,
+    "Quelle est la première dose d’atropine dans une bradycardie mal tolérée ?",
+    ["0,5 mg IV"],
+    ["À répéter", "Maximum 3 mg"],
+    "Dose",
+    "Une dose trop petite peut ralentir le cœur.",
+    ("ESC 2021 Guidelines on cardiac pacing and cardiac resynchronization therapy. Eur Heart J 2021;42:3427-520", "https://doi.org/10.1093/eurheartj/ehab364"), saisie=unique("+0,5 mg IV", "5 mg IV", "0,01 mg IV", "10 mg IV")))
+C(Carte("v71-236-03", "236-06", "medicaments", "Bloc sourd à l’atropine", "unique", 7,
+    "Pourquoi l’atropine échoue-t-elle dans un bloc infrahissien ?",
+    ["Pas d’action sous le nœud"],
+    ["Effet sur les blocs nodaux", "QRS larges"],
+    "Raison",
+    "On passe à l’isoprénaline ou à l’entraînement électrique.",
+    ("ESC 2021 Guidelines on cardiac pacing and cardiac resynchronization therapy. Eur Heart J 2021;42:3427-520", "https://doi.org/10.1093/eurheartj/ehab364"), saisie=unique("+Pas d’action sous le nœud", "Demi-vie trop courte", "Dose limitée", "Résistance acquise")))
+C(Carte("v71-236-04", "236-06", "medicaments", "Entraînement du cœur", "unique", 5,
+    "Quel geste temporaire relaie l’atropine dans une bradycardie grave ?",
+    ["Stimulation transcutanée"],
+    ["Patchs", "Sédation"],
+    "Geste",
+    "Elle fait attendre la sonde endocavitaire.",
+    ("ESC 2021 Guidelines on cardiac pacing and cardiac resynchronization therapy. Eur Heart J 2021;42:3427-520", "https://doi.org/10.1093/eurheartj/ehab364"), saisie=unique("+Stimulation transcutanée", "Choc électrique", "Massage du sinus", "Manœuvre de Valsalva")))

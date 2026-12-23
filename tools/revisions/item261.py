@@ -681,3 +681,17 @@ C(Carte("v71-261-01", "261-03", "sante-publique", "Néphropathie à IgA", "uniqu
     "Région",
     "Le Japon et la Chine ont les fréquences les plus fortes, l’Afrique subsaharienne les plus basses.",
     ("Collège universitaire des enseignants de néphrologie (CUEN) · Néphrologie, item 261 Néphropathies glomérulaires", "https://cuen.fr"), saisie=unique("+Asie de l’Est", "Afrique centrale", "Amérique du Sud", "Europe du Nord")))
+C(Carte("v71-261-02", "261-03", "sante-publique", "Maladie de Berger", "unique", 4,
+    "Quel est l’autre nom de la maladie de Berger ?",
+    ["Néphropathie à IgA"],
+    ["Hématurie avec l’angine", "La plus fréquente"],
+    "Nom",
+    "Une insuffisance rénale terminale survient chez un patient sur trois environ.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Néphrologie, item 261 Néphropathies glomérulaires", "https://cuen.fr"), saisie=unique("+Néphropathie à IgA", "Glomérulonéphrite extramembraneuse", "Lésions glomérulaires minimes", "Néphropathie lupique")))
+C(Carte("v71-261-03", "261-03", "sante-publique", "Où est l’IgA", "unique", 7,
+    "Dans quelle région du monde la maladie de Berger est-elle la plus fréquente ?",
+    ["Asie de l’Est"],
+    ["Japon, dépistage urinaire", "IgA"],
+    "Région",
+    "Elle est rare en Afrique.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Néphrologie, item 261 Néphropathies glomérulaires", "https://cuen.fr"), saisie=unique("+Asie de l’Est", "Afrique centrale", "Amérique du Sud", "Europe du Nord")))

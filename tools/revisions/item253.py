@@ -936,3 +936,17 @@ C(Carte("v71-253-03", "253-09", "prises-en-charge", "Temps d’écran", "unique"
     "Limite",
     "On conseille aussi une heure d’activité physique par jour et des repas sans écran.",
     ("HAS · Obésité de l’adulte : prise en charge de 2e et 3e niveaux, 2022-2023", "https://www.has-sante.fr"), saisie=unique("+Moins de 2 heures", "Moins de 6 heures", "Aucune limite", "Moins de 5 heures")))
+C(Carte("v71-253-04", "253-09", "etiologies", "Nuits courtes", "unique", 4,
+    "Quelle habitude nocturne favorise l’obésité de l’enfant ?",
+    ["Sommeil insuffisant"],
+    ["Écrans", "Faim augmentée"],
+    "Habitude",
+    "Moins de sommeil : plus de ghréline, moins de leptine.",
+    ("HAS · Obésité de l’adulte : prise en charge de 2e et 3e niveaux, 2022-2023", "https://www.has-sante.fr"), saisie=unique("+Sommeil insuffisant", "Lecture au lit", "Veilleuse", "Chambre fraîche")))
+C(Carte("v71-253-05", "253-09", "etiologies", "Avant de naître", "unique", 5,
+    "Quelle exposition pendant la grossesse favorise l’obésité de l’enfant ?",
+    ["Tabagisme maternel"],
+    ["Diabète gestationnel aussi", "Petit poids puis rattrapage"],
+    "Exposition",
+    "Les 1 000 premiers jours comptent pour toute la vie.",
+    ("HAS · Obésité de l’adulte : prise en charge de 2e et 3e niveaux, 2022-2023", "https://www.has-sante.fr"), saisie=unique("+Tabagisme maternel", "Vaccination", "Échographies", "Marche")))

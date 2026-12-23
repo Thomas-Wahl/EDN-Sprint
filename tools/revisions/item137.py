@@ -339,3 +339,31 @@ C(Carte("v71-137-06", "137-05", "complications", "Trop de morphine", "unique", 4
     "Accident",
     "Somnolence et pupilles serrées précèdent l’arrêt de la respiration.",
     ("ANSM · Codéine chez l’enfant : contre-indication avant 12 ans (2013)", "https://ansm.sante.fr"), saisie=unique("+Dépression respiratoire", "Hépatite", "Hémorragie digestive", "Rhabdomyolyse")))
+C(Carte("v71-137-07", "137-04", "medicaments", "Codéine et enfant", "unique", 5,
+    "Sous quel âge la codéine est-elle interdite ?",
+    ["12 ans"],
+    ["Métaboliseurs ultrarapides", "Dépression respiratoire"],
+    "Âge",
+    "Interdite aussi après amygdalectomie jusqu’à 18 ans et pendant l’allaitement.",
+    ("ANSM · Codéine chez l’enfant : contre-indication avant 12 ans (2013)", "https://ansm.sante.fr"), saisie=unique("+12 ans", "3 ans", "6 ans", "25 ans")))
+C(Carte("v71-137-08", "137-04", "medicaments", "Sirop de morphine", "unique", 7,
+    "Combien de morphine par prise chez un enfant de 5 ans très douloureux ?",
+    ["0,2 mg/kg"],
+    ["Toutes les quatre heures", "Libération immédiate"],
+    "Dose",
+    "Chez le nourrisson de moins d’un an, on réduit de moitié.",
+    ("ANSM · Codéine chez l’enfant : contre-indication avant 12 ans (2013)", "https://ansm.sante.fr"), saisie=unique("+0,2 mg/kg", "0,002 mg/kg", "2 mg/kg", "5 mg/kg")))
+C(Carte("v71-137-09", "137-04", "medicaments", "Paracétamol au kilo", "unique", 2,
+    "Quelle dose de paracétamol par prise chez l’enfant ?",
+    ["15 mg/kg"],
+    ["Quatre fois par jour", "60 par 24 heures"],
+    "Dose",
+    "La pipette graduée en poids évite les calculs.",
+    ("ANSM · Codéine chez l’enfant : contre-indication avant 12 ans (2013)", "https://ansm.sante.fr"), saisie=unique("+15 mg/kg", "1,5 mg/kg", "50 mg/kg", "100 mg/kg")))
+C(Carte("v71-137-10", "137-04", "medicaments", "Ibuprofène au kilo", "unique", 5,
+    "Quelle maladie fait éviter l’ibuprofène chez l’enfant ?",
+    ["Varicelle"],
+    ["Infection des tissus mous", "20 à 30 mg/kg par jour"],
+    "Maladie",
+    "Déshydratation et insuffisance rénale l’interdisent aussi.",
+    ("ANSM · Codéine chez l’enfant : contre-indication avant 12 ans (2013)", "https://ansm.sante.fr"), saisie=unique("+Varicelle", "Eczéma", "Otite séreuse", "Migraine")))

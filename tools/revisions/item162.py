@@ -1494,3 +1494,17 @@ C(Carte("v71-162-07", "162-19", "prises-en-charge", "Vaccinée et dépistée", "
     "Suivi",
     "Le vaccin ne couvre pas tous les types à risque et ne traite pas une infection acquise.",
     ("HAS · Dépistage du cancer du col par test HPV (2019)", "https://www.has-sante.fr"), saisie=unique("+Le même que les autres", "Aucun dépistage", "Un frottis tous les six mois", "Un dépistage à 40 ans")))
+C(Carte("v71-162-08", "162-13", "germes", "Germe de la salpingite", "unique", 3,
+    "Quelle bactérie est la première cause d’infection génitale haute ?",
+    ["Chlamydia trachomatis"],
+    ["Souvent muette", "PCR"],
+    "Bactérie",
+    "Gonocoque et anaérobies viennent ensuite, souvent mêlés.",
+    ("CNGOF-SPILF 2019 · Infections génitales hautes", "https://www.cngof.fr"), saisie=unique("+Chlamydia trachomatis", "Candida albicans", "Treponema pallidum", "Trichomonas vaginalis")))
+C(Carte("v71-162-09", "162-13", "etiologies", "Geste et infection", "unique", 4,
+    "Quel geste gynécologique peut faire monter des germes dans l’utérus ?",
+    ["Pose de DIU"],
+    ["Trois premières semaines", "PCR avant"],
+    "Geste",
+    "Le risque ne dure que les trois premières semaines.",
+    ("CNGOF-SPILF 2019 · Infections génitales hautes", "https://www.cngof.fr"), saisie=unique("+Pose de DIU", "Frottis", "Échographie abdominale", "Pose d’implant")))

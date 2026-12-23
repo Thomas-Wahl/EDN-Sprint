@@ -1053,3 +1053,17 @@ C(Carte("v71-156-10", "156-09", "etiologies", "Porte d’entrée locale", "uniqu
     "Geste",
     "Toute douleur fébrile après une infiltration impose une ponction. Une articulation déjà malade est plus exposée.",
     ("CMIT · ECN Pilly, infections ostéo-articulaires", "https://www.infectiologie.com"), saisie=unique("+Infiltration de corticoïdes", "Radiographie", "Massage", "Prise de sang")))
+C(Carte("v71-156-11", "156-05", "signes", "Orteil boudiné", "unique", 5,
+    "À quoi ressemble l’orteil quand l’os infecté gonfle ?",
+    ["En saucisse"],
+    ["Rouge, gonflé", "Contact osseux"],
+    "Aspect",
+    "Radiographies répétées à deux semaines, puis IRM.",
+    ("GPIP-SFP · Infections ostéo-articulaires de l’enfant", "https://gpip.sfpediatrie.com"), saisie=unique("+En saucisse", "En marteau", "En griffe", "Bleu et fin")))
+C(Carte("v71-156-12", "156-18", "imagerie", "Os sous la plaie", "unique", 4,
+    "Pied diabétique : que cherche la radiographie ?",
+    ["Ostéite"],
+    ["Érosion de la corticale", "Refaite à deux semaines"],
+    "Lésion",
+    "Normale les premiers jours : ne pas s’en contenter.",
+    ("IWGDF-IDSA 2023 · Infections du pied diabétique", "https://iwgdfguidelines.org"), saisie=unique("+Ostéite", "Goutte", "Arthrose", "Ostéoporose")))

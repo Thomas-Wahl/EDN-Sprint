@@ -1174,3 +1174,10 @@ C(Carte("v71-090-07", "090-11", "imagerie", "Tumeur mixte à l’IRM", "unique",
     "Signal",
     "Un hyposignal T2 fait craindre une tumeur maligne.",
     ("Collège français d’ORL · Pathologie des glandes salivaires", "https://www.orlfrance.org"), saisie=unique("+Hypersignal intense", "Hyposignal franc", "Signal nul", "Isosignal graisseux")))
+C(Carte("v71-090-08", "090-10", "scores", "Grade de la biopsie", "unique", 7,
+    "À partir de quel grade de Chisholm la biopsie soutient-elle un Sjögren ?",
+    ["3"],
+    ["Un foyer lymphocytaire au moins", "Échelle de 0 à 4"],
+    "Grade",
+    "Les anti-SSA suffisent parfois sans biopsie.",
+    ("HAS · PNDS syndrome de Gougerot-Sjögren", "https://www.has-sante.fr"), saisie=unique("+3", "0", "1", "2")))

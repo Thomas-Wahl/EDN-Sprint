@@ -1126,3 +1126,17 @@ C(Carte("v71-074-16", "074-17", "medicaments", "Hypnotique réglementé", "uniqu
     "Hypnotique",
     "La zopiclone reste sur ordonnance ordinaire, pour 28 jours aussi.",
     ("ANSM · État des lieux de la consommation des benzodiazépines en France ; valproate et grossesse", "https://ansm.sante.fr"), saisie=unique("+Zolpidem", "Zopiclone", "Doxylamine", "Mélatonine")))
+C(Carte("v71-074-17", "074-10", "medicaments", "Arrêt brutal", "unique", 4,
+    "Quels symptômes suivent l’arrêt sec d’un antidépresseur ?",
+    ["Vertiges et décharges électriques"],
+    ["Syndrome d’arrêt", "Paroxétine, venlafaxine"],
+    "Symptômes",
+    "On réduit par paliers pendant plusieurs semaines.",
+    ("Collège national des universitaires en psychiatrie (CNUP) · Référentiel de psychiatrie, item 74", "https://www.asso-aesp.fr"), saisie=unique("+Vertiges et décharges électriques", "Fièvre et raideur", "Surdité et fièvre", "Ictère et prurit")))
+C(Carte("v71-074-18", "074-10", "medicaments", "Cœur du fœtus", "unique", 6,
+    "Quel antidépresseur est lié à des cardiopathies fœtales au premier trimestre ?",
+    ["Paroxétine"],
+    ["Préférer la sertraline", "Risque faible"],
+    "Antidépresseur",
+    "Ne pas l’arrêter brutalement : relais avec le psychiatre.",
+    ("Collège national des universitaires en psychiatrie (CNUP) · Référentiel de psychiatrie, item 74", "https://www.asso-aesp.fr"), saisie=unique("+Paroxétine", "Sertraline", "Citalopram", "Fluvoxamine")))

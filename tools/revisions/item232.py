@@ -1524,3 +1524,10 @@ C(Carte("v71-232-23", "232-05", "mecanismes", "Isthme", "unique", 8,
     "Valve",
     "Couper cet isthme guérit plus de neuf patients sur dix.",
     ("ESC 2024 · Fibrillation atriale", "https://doi.org/10.1093/eurheartj/ehae176"), saisie=unique("+Tricuspide", "Mitrale", "Aortique", "Pulmonaire")))
+C(Carte("v71-232-24", "232-02", "etiologies", "Valve et fibrillation", "unique", 5,
+    "Quelle valvulopathie associe-t-on à la fibrillation atriale la plus emboligène ?",
+    ["Rétrécissement mitral"],
+    ["AVK, pas d’anticoagulant direct", "Rhumatismal"],
+    "Valvulopathie",
+    "L’oreillette gauche y est énorme et le sang y stagne.",
+    ("ESC 2024 · Fibrillation atriale", "https://doi.org/10.1093/eurheartj/ehae176"), saisie=unique("+Rétrécissement mitral", "Insuffisance aortique", "Insuffisance tricuspide", "Rétrécissement pulmonaire")))

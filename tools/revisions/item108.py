@@ -1604,3 +1604,17 @@ C(Carte("v71-108-06", "108-13", "imagerie", "Petits saignements", "unique", 7,
     "Séquence",
     "En nombre, ils font peser le risque d’un anticoagulant ou d’un anti-amyloïde.",
     ("HAS 2011 · Maladie d’Alzheimer et maladies apparentées : diagnostic", "https://www.has-sante.fr/jcms/c_1148883/fr/maladie-d-alzheimer-et-maladies-apparentees-diagnostic-et-prise-en-charge"), saisie=unique("+T2*", "Diffusion", "T1 injecté", "FLAIR")))
+C(Carte("v71-108-07", "108-07", "mecanismes", "Porte d’entrée", "unique", 4,
+    "Quelle structure de la mémoire s’atrophie tôt dans l’Alzheimer ?",
+    ["Hippocampe"],
+    ["IRM coronale", "Face interne du lobe temporal"],
+    "Structure",
+    "Le rappel libre chute sans être aidé par l’indiçage.",
+    ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Hippocampe", "Cervelet", "Thalamus", "Bulbe")))
+C(Carte("v71-108-08", "108-07", "sante-publique", "Longue préparation", "unique", 5,
+    "Combien de temps avant les premiers oublis commence la maladie d’Alzheimer ?",
+    ["15 à 20 ans"],
+    ["Amyloïde d’abord", "Phase muette"],
+    "Durée",
+    "D’où l’intérêt d’agir sur les facteurs de risque dès 45 ans.",
+    ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+15 à 20 ans", "1 à 2 mois", "1 à 2 ans", "50 à 60 ans")))

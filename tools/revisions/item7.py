@@ -582,3 +582,10 @@ C(Carte("v71-007-01", "007-01", "seuils", "Dossier ancien", "unique", 7,
     "Délai",
     "Le délai est de 8 jours pour un dossier récent et de 2 mois quand les informations datent de plus de cinq ans.",
     ("Code de la santé publique · Loi du 4 mars 2002 relative aux droits des malades ; articles L.1110-1 à L.1111-11", "https://www.legifrance.gouv.fr"), saisie=unique("+2 mois", "8 jours", "6 mois", "1 an")))
+C(Carte("v71-007-02", "007-04", "sante-publique", "Preuve de l’information", "unique", 4,
+    "Devant le juge, qui doit prouver que le patient a été informé ?",
+    ["Médecin"],
+    ["Par tout moyen", "Dossier, courrier"],
+    "Personne",
+    "Un formulaire signé aide mais ne suffit pas à lui seul.",
+    ("Code de la santé publique · Loi du 4 mars 2002 relative aux droits des malades ; articles L.1110-1 à L.1111-11", "https://www.legifrance.gouv.fr"), saisie=unique("+Médecin", "Patient", "Avocat", "Infirmière")))

@@ -1085,3 +1085,17 @@ C(Carte("v71-105-15", "105-13", "medicaments", "Barbiturique injectable", "uniqu
     "Barbiturique",
     "Lévétiracétam, fosphénytoïne et valproate sont les autres choix de cette ligne.",
     ("SRLF-SFMU 2018 · Prise en charge de l’état de mal épileptique", "https://doi.org/10.1007/s13546-018-1428-3"), saisie=unique("+Phénobarbital", "Thiopental", "Primidone", "Pentobarbital")))
+C(Carte("v71-105-16", "105-14", "signes", "Taches blanches", "unique", 6,
+    "Quelle maladie associe spasmes du nourrisson et taches blanches de la peau ?",
+    ["Sclérose tubéreuse de Bourneville"],
+    ["Lampe de Wood", "Rhabdomyomes cardiaques"],
+    "Maladie",
+    "Le vigabatrin y est particulièrement efficace.",
+    ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Sclérose tubéreuse de Bourneville", "Neurofibromatose de type 1", "Maladie de Sturge-Weber", "Albinisme")))
+C(Carte("v71-105-17", "105-14", "medicaments", "Remède et vision", "unique", 7,
+    "Quel antiépileptique du syndrome de West rétrécit le champ visuel ?",
+    ["Vigabatrin"],
+    ["Irréversible", "Surveillance par électrorétinogramme"],
+    "Médicament",
+    "Chez le tout-petit, l’atteinte se dépiste sans champ visuel.",
+    ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Vigabatrin", "Valproate", "Lévétiracétam", "Lamotrigine")))

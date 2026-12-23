@@ -936,3 +936,17 @@ C(Carte("v71-272-11", "272-13", "biologie", "Preuve d’éradication", "unique",
     "Test",
     "La sérologie reste positive des années et ne vérifie rien.",
     ("HAS 2017 · Diagnostic et traitement de l’infection à Helicobacter pylori chez l’adulte", "https://www.has-sante.fr"), saisie=unique("+Test respiratoire à l’urée", "Sérologie", "Coproculture", "Hémoculture")))
+C(Carte("v71-272-12", "272-14", "mecanismes", "Estomac auto-immun", "unique", 6,
+    "Quelle partie de l’estomac détruit la gastrite auto-immune ?",
+    ["Fundus"],
+    ["Cellules pariétales", "Biermer"],
+    "Partie",
+    "Moins d’acide et de facteur intrinsèque : carences en fer puis en B12.",
+    ("Collégiale des universitaires en hépato-gastro-entérologie (CDU-HGE) · Référentiel, item 272", "https://www.snfge.org"), saisie=unique("+Fundus", "Antre", "Pylore", "Cardia seul")))
+C(Carte("v71-272-13", "272-14", "mecanismes", "Avant le cancer gastrique", "unique", 7,
+    "Quelle lésion remplace la muqueuse gastrique avant la dysplasie ?",
+    ["Métaplasie intestinale"],
+    ["Atrophie d’abord", "Cascade de Correa"],
+    "Lésion",
+    "Étendue, elle justifie une surveillance endoscopique tous les trois ans.",
+    ("Collégiale des universitaires en hépato-gastro-entérologie (CDU-HGE) · Référentiel, item 272", "https://www.snfge.org"), saisie=unique("+Métaplasie intestinale", "Hyperplasie lymphoïde", "Ulcération", "Hamartome")))

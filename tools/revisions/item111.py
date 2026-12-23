@@ -742,3 +742,38 @@ C(Carte("v71-111-02", "111-08", "seuils", "Isotrétinoïne : ordonnance", "uniqu
     "Délai",
     "La délivrance se fait dans les 7 jours qui suivent la prescription, pour un mois de traitement, avec un test de grossesse récent.",
     ("SFD · Recommandations de prise en charge de l’acné (2015) et ANSM, programme de prévention des grossesses sous isotrétinoïne", "https://www.sfdermato.org"), saisie=unique("+7 jours", "24 heures", "1 mois", "3 mois")))
+C(Carte("v71-111-03", "111-03", "maladies", "Boutons tous pareils", "unique", 4,
+    "Quelle acné donne des papules toutes au même stade ?",
+    ["Acné médicamenteuse"],
+    ["Corticoïdes, lithium", "Pas de comédon"],
+    "Acné",
+    "Elle cède à l’arrêt du produit.",
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Dermatologie, item 111 Dermatoses faciales", "https://www.sfdermato.org"), saisie=unique("+Acné médicamenteuse", "Acné polymorphe juvénile", "Acné conglobata", "Rosacée")))
+C(Carte("v71-111-04", "111-03", "maladies", "Boutons grattés", "unique", 4,
+    "Quelle acné laisse surtout des croûtes et des cicatrices de grattage ?",
+    ["Acné excoriée"],
+    ["Jeune femme", "Anxiété"],
+    "Acné",
+    "Le soutien psychologique compte autant que la crème.",
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Dermatologie, item 111 Dermatoses faciales", "https://www.sfdermato.org"), saisie=unique("+Acné excoriée", "Acné fulminans", "Acné nodulaire", "Acné rétentionnelle")))
+C(Carte("v71-111-05", "111-03", "complications", "Acné et fièvre", "unique", 6,
+    "Quelle acné impose une hospitalisation pour fièvre et ulcères ?",
+    ["Acné fulminans"],
+    ["Garçon, arthralgies", "Corticoïdes d’abord"],
+    "Acné",
+    "L’isotrétinoïne à forte dose peut la déclencher.",
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Dermatologie, item 111 Dermatoses faciales", "https://www.sfdermato.org"), saisie=unique("+Acné fulminans", "Acné excoriée", "Acné rétentionnelle", "Acné du nourrisson")))
+C(Carte("v71-111-06", "111-09", "medicaments", "Contraception de l’isotrétinoïne", "unique", 4,
+    "Combien de temps poursuit-on la contraception après l’isotrétinoïne ?",
+    ["1 mois"],
+    ["Commencée un mois avant", "Tératogène"],
+    "Durée",
+    "Un dernier test de grossesse se fait un mois après l’arrêt.",
+    ("ANSM · Isotrétinoïne orale : conditions de prescription et de délivrance", "https://ansm.sante.fr"), saisie=unique("+1 mois", "1 jour", "1 semaine", "2 ans")))
+C(Carte("v71-111-07", "111-09", "medicaments", "Ordonnance limitée", "unique", 5,
+    "Quelle durée maximale a une ordonnance d’isotrétinoïne chez une femme ?",
+    ["1 mois"],
+    ["Test mensuel", "Délivrance sous 7 jours"],
+    "Durée",
+    "Le carnet-patiente est présenté au pharmacien.",
+    ("ANSM · Isotrétinoïne orale : conditions de prescription et de délivrance", "https://ansm.sante.fr"), saisie=unique("+1 mois", "3 jours", "6 mois", "1 an")))

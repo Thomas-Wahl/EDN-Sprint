@@ -818,3 +818,17 @@ C(Carte("v71-301-05", "301-05", "mecanismes", "Oncogène précoce", "unique", 7,
     "Oncogène",
     "On le cherche avant de prescrire cétuximab ou panitumumab.",
     ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 301", "https://www.snfge.org"), saisie=unique("+KRAS", "APC", "TP53", "MLH1")))
+C(Carte("v71-301-06", "301-10", "biologie", "MLH1 éteint", "unique", 9,
+    "Quelle mutation tumorale exclut presque un syndrome de Lynch ?",
+    ["BRAF V600E"],
+    ["MLH1 perdu", "Hyperméthylation, forme sporadique"],
+    "Mutation",
+    "La méthylation du promoteur de MLH1 a la même valeur.",
+    ("SNFGE · Thésaurus national de cancérologie digestive, cancer du côlon et du rectum", "https://www.snfge.org/tncd"), saisie=unique("+BRAF V600E", "KRAS G12D", "TP53", "APC")))
+C(Carte("v71-301-07", "301-10", "biologie", "Utérus et Lynch", "unique", 7,
+    "Quel syndrome fait analyser les protéines MMR d’un cancer utérin ?",
+    ["Syndrome de Lynch"],
+    ["Protéines MMR", "Avant 50 ans"],
+    "Syndrome",
+    "Coloscopie tous les deux ans, et surveillance gynécologique.",
+    ("SNFGE · Thésaurus national de cancérologie digestive, cancer du côlon et du rectum", "https://www.snfge.org/tncd"), saisie=unique("+Syndrome de Lynch", "Syndrome de Cowden", "Syndrome de Gardner", "Syndrome de Li-Fraumeni")))

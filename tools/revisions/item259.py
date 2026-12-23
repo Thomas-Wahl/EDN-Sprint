@@ -717,3 +717,17 @@ C(Carte("v70-259-22", "259-08", "signes", "Syndrome néphrotique", "unique", 7,
     "Sémiologie",
     "Régime sans sel.",
     ("Collège universitaire des enseignants de néphrologie (CUEN) · Item 259", "https://www.cuen.fr"), saisie=unique("+Mous, prenant le godet", "Durs, élastiques", "Rouges, chauds", "Bleus, douloureux")))
+C(Carte("v71-259-01", "259-01", "mecanismes", "Protéine normale", "unique", 7,
+    "Quelle protéine compose surtout la petite protéinurie normale ?",
+    ["Uromoduline"],
+    ["Tamm-Horsfall", "Sécrétée par le tubule"],
+    "Protéine",
+    "Moins de 150 mg par jour au total chez l’adulte.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Item 259", "https://www.cuen.fr"), saisie=unique("+Uromoduline", "Albumine", "Hémoglobine", "Myoglobine")))
+C(Carte("v71-259-02", "259-01", "maladies", "Protéinurie du debout", "unique", 5,
+    "Comment appelle-t-on la protéinurie qui disparaît en position couchée ?",
+    ["Orthostatique"],
+    ["Adolescent longiligne", "Bénigne"],
+    "Nom",
+    "Elle s’efface après 20 ans. On compare urines du lever et du soir.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Item 259", "https://www.cuen.fr"), saisie=unique("+Orthostatique", "Glomérulaire", "Tubulaire", "De surcharge")))

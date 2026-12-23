@@ -521,3 +521,17 @@ C(Carte("v70-037-12", "037-11", "sante-publique", "IVG", "unique", 7,
     "Délai",
     "D’où l’urgence contraceptive.",
     ("CNGOF · Recommandations pour la pratique clinique : interruption volontaire de grossesse (2016) ; référentiel du Collège, item 37", "https://www.cngof.fr"), saisie=unique("+Dès le 8e jour", "Après 6 mois", "Après deux règles", "À J45 au plus tôt")))
+C(Carte("v71-037-01", "037-06", "seuils", "Neuf semaines", "unique", 4,
+    "Jusqu’à quel terme l’IVG médicamenteuse est-elle possible ?",
+    ["9 SA"],
+    ["Ville ou hôpital", "7 semaines de grossesse"],
+    "Terme",
+    "La voie instrumentale va jusqu’à 16 SA.",
+    ("Code de la santé publique, art. L. 2212-1 à L. 2212-11 (loi n° 2022-295 du 2 mars 2022)", "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000006171344"), saisie=unique("+9 SA", "5 SA", "16 SA", "22 SA")))
+C(Carte("v71-037-02", "037-06", "medicaments", "Deux comprimés", "unique", 5,
+    "Quelle association provoque l’IVG médicamenteuse ?",
+    ["Mifépristone et misoprostol"],
+    ["24 à 48 heures d’écart", "Antalgique"],
+    "Association",
+    "Contrôle de l’efficacité entre J14 et J21.",
+    ("Code de la santé publique, art. L. 2212-1 à L. 2212-11 (loi n° 2022-295 du 2 mars 2022)", "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000006171344"), saisie=unique("+Mifépristone et misoprostol", "Ocytocine et progestérone", "Ulipristal et œstradiol", "Méthotrexate et fer")))

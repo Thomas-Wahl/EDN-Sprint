@@ -374,3 +374,17 @@ C(Carte("v71-127-02", "127-08", "complications", "Résection au glycocolle", "un
     "Trouble",
     "Le liquide hypotonique passe dans les sinus veineux : confusion, nausées, convulsions. L’irrigation au sérum salé (bipolaire) évite ce risque.",
     ("AFU · Recommandations du CTMH sur la prise en charge de l’HBP (2023)", "https://www.urofrance.org"), saisie=unique("+Hyponatrémie", "Hyperkaliémie", "Hypercalcémie", "Hypophosphatémie")))
+C(Carte("v71-127-03", "127-06", "biologie", "PSA et inhibiteur", "unique", 7,
+    "Pourquoi double-t-on le PSA d’un homme sous finastéride ?",
+    ["PSA divisé par deux"],
+    ["Après six mois", "Dutastéride aussi"],
+    "Raison",
+    "Une remontée sous traitement est suspecte même si le chiffre reste bas.",
+    ("AFU · Recommandations du CTMH sur la prise en charge de l’HBP (2023)", "https://www.urofrance.org"), saisie=unique("+PSA divisé par deux", "PSA augmenté", "Prostate absente", "Dosage impossible")))
+C(Carte("v71-127-04", "127-06", "seuils", "Jet mesuré", "unique", 5,
+    "Quel débit urinaire maximal est normal chez l’homme ?",
+    ["Plus de 15 mL/s"],
+    ["Courbe en cloche", "Volume de 150 mL"],
+    "Débit",
+    "Sous 10 mL/s, un obstacle est probable.",
+    ("AFU · Recommandations du CTMH sur la prise en charge de l’HBP (2023)", "https://www.urofrance.org"), saisie=unique("+Plus de 15 mL/s", "Moins de 5 mL/s", "Plus de 60 mL/s", "Moins de 1 mL/s")))

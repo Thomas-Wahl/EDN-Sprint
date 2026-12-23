@@ -670,3 +670,24 @@ C(Carte("v70-242-15", "242-02", "sante-publique", "Hyperthyroïdie", "unique", 7
     "Risque",
     "Sélénium si forme légère.",
     ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques (CEEDMM) · Item 242", "https://www.sfendocrino.org"), saisie=unique("+Tabac", "Alcool", "Sel", "Sport")))
+C(Carte("v71-242-01", "242-03", "signes", "Paupière en retard", "unique", 6,
+    "Que devient la paupière quand l’hyperthyroïdien regarde vers le bas ?",
+    ["Asynergie oculopalpébrale"],
+    ["Rétraction", "Signe de l’excès d’hormone"],
+    "Signe",
+    "Il existe dans toute thyrotoxicose, contrairement à l’exophtalmie.",
+    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques (CEEDMM) · Item 242", "https://www.sfendocrino.org"), saisie=unique("+Asynergie oculopalpébrale", "Ptosis", "Blépharospasme", "Ectropion")))
+C(Carte("v71-242-02", "242-03", "signes", "Seins de l’homme", "unique", 5,
+    "Quelle augmentation du sein accompagne l’hyperthyroïdie masculine ?",
+    ["Gynécomastie"],
+    ["Hyperthyroïdie, amaigrissement", "SHBG augmentée"],
+    "Signe",
+    "La glande est ferme, centrée sur l’aréole, souvent double.",
+    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques (CEEDMM) · Item 242", "https://www.sfendocrino.org"), saisie=unique("+Gynécomastie", "Galactorrhée sanglante", "Rétraction du mamelon", "Nodule dur")))
+C(Carte("v71-242-03", "242-03", "signes", "Vieillard ralenti", "unique", 6,
+    "Quelle forme d’hyperthyroïdie simule une dépression du sujet âgé ?",
+    ["Forme apathique"],
+    ["Amaigrissement, fibrillation", "TSH"],
+    "Forme",
+    "Le cœur ou l’amaigrissement parle souvent seul.",
+    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques (CEEDMM) · Item 242", "https://www.sfendocrino.org"), saisie=unique("+Forme apathique", "Forme agitée", "Forme goitreuse", "Forme fébrile")))

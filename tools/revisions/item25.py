@@ -1034,3 +1034,38 @@ C(Carte("v70-025-51", "025-05", "biologie", "Grossesse extra-utérine", "unique"
     "Exploration",
     "Anti-D dans les 72 heures.",
     ("CNGOF · Recommandations Grossesse extra-utérine (2016)", "https://www.cngof.fr"), saisie=unique("+Groupe, Rhésus et RAI", "Ferritine et fer", "TSH et cortisol", "Sérologie rubéole")))
+C(Carte("v71-025-01", "025-12", "medicaments", "Rhésus et GEU", "unique", 4,
+    "Quelle injection reçoit une femme Rhésus négatif traitée pour GEU ?",
+    ["Immunoglobulines anti-D"],
+    ["72 heures", "Allo-immunisation"],
+    "Injection",
+    "Elle se fait aussi si la GEU guérit seule.",
+    ("CNGOF · Recommandations Grossesse extra-utérine (2016)", "https://www.cngof.fr"), saisie=unique("+Immunoglobulines anti-D", "Fer", "Progestérone", "Vaccin contre la rubéole")))
+C(Carte("v71-025-02", "025-12", "medicaments", "Trois jours pour l’anti-D", "unique", 4,
+    "Jusqu’à combien d’heures après le saignement l’anti-D reste-t-elle efficace ?",
+    ["72 heures"],
+    ["Rhésus négatif", "Au plus tôt"],
+    "Délai",
+    "Même délai après fausse couche, IVG ou traumatisme de l’abdomen.",
+    ("CNGOF · Recommandations Grossesse extra-utérine (2016)", "https://www.cngof.fr"), saisie=unique("+72 heures", "2 heures", "3 semaines", "3 mois")))
+C(Carte("v71-025-03", "025-12", "prises-en-charge", "Vitamine interdite", "unique", 5,
+    "Quel complément arrête-t-on pendant un traitement de GEU par méthotrexate ?",
+    ["Acide folique"],
+    ["Antagoniste", "Soleil et AINS aussi"],
+    "Complément",
+    "Après la guérison, on le reprend avant une nouvelle grossesse.",
+    ("CNGOF · Recommandations Grossesse extra-utérine (2016)", "https://www.cngof.fr"), saisie=unique("+Acide folique", "Vitamine D", "Magnésium", "Fer")))
+C(Carte("v71-025-04", "025-12", "prises-en-charge", "Stérilet et GEU", "unique", 4,
+    "Que fait-on du stérilet quand on découvre une GEU ?",
+    ["Le retirer"],
+    ["DIU en place", "Contraception suivante à discuter"],
+    "Conduite",
+    "Une grossesse sous DIU est extra-utérine une fois sur vingt environ.",
+    ("CNGOF · Recommandations Grossesse extra-utérine (2016)", "https://www.cngof.fr"), saisie=unique("+Le retirer", "Le laisser cinq ans", "Le raccourcir", "Le remplacer aussitôt")))
+C(Carte("v71-025-05", "025-12", "imagerie", "Grossesse suivante", "unique", 4,
+    "Quel examen programme-t-on tôt lors de la grossesse qui suit une GEU ?",
+    ["Échographie précoce"],
+    ["Vers 6 SA", "Vérifier le siège"],
+    "Examen",
+    "Le risque de récidive est d’environ 10 %.",
+    ("CNGOF · Recommandations Grossesse extra-utérine (2016)", "https://www.cngof.fr"), saisie=unique("+Échographie précoce", "Amniocentèse", "Cœlioscopie", "Hystérographie")))

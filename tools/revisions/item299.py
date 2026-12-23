@@ -359,3 +359,31 @@ C(Carte("v71-299-09", "299-01", "maladies", "Tumeurs de l’enfant", "unique", 6
     "Tumeur",
     "Elle comble le quatrième ventricule et donne une hydrocéphalie. On explore aussi la moelle par IRM.",
     ("Collège des enseignants de neurologie · Référentiel, item 299 Tumeurs intracrâniennes", "https://www.cen-neurologie.fr"), saisie=unique("+Médulloblastome", "Méningiome", "Craniopharyngiome", "Métastase")))
+C(Carte("v71-299-10", "299-01", "sante-publique", "Tumeurs du cerveau", "unique", 4,
+    "D’où viennent la plupart des tumeurs cérébrales de l’adulte ?",
+    ["Métastases"],
+    ["Poumon, sein, mélanome", "Multiples"],
+    "Tumeurs",
+    "Elles sont au bord de la substance blanche, entourées d’un gros œdème.",
+    ("Collège des enseignants de neurologie · Référentiel, item 299 Tumeurs intracrâniennes", "https://www.cen-neurologie.fr"), saisie=unique("+Métastases", "Gliomes", "Méningiomes", "Médulloblastomes")))
+C(Carte("v71-299-11", "299-01", "maladies", "Tumeur du VIII", "unique", 5,
+    "Quelle tumeur occupe le plus souvent l’angle pontocérébelleux ?",
+    ["Schwannome vestibulaire"],
+    ["Surdité d’un seul côté", "IRM injectée"],
+    "Tumeur",
+    "Le méningiome vient en second.",
+    ("Collège des enseignants de neurologie · Référentiel, item 299 Tumeurs intracrâniennes", "https://www.cen-neurologie.fr"), saisie=unique("+Schwannome vestibulaire", "Médulloblastome", "Métastase", "Épendymome")))
+C(Carte("v71-299-12", "299-01", "maladies", "Lymphome du cerveau", "unique", 8,
+    "Quelle zone profonde du cerveau envahit un lymphome primitif ?",
+    ["Autour des ventricules"],
+    ["Corticoïdes à éviter avant biopsie", "VIH, EBV"],
+    "Siège",
+    "Il fond sous corticoïdes, ce qui fait rater le diagnostic.",
+    ("Collège des enseignants de neurologie · Référentiel, item 299 Tumeurs intracrâniennes", "https://www.cen-neurologie.fr"), saisie=unique("+Autour des ventricules", "Dans le cervelet", "Sous le crâne", "Dans l’hypophyse")))
+C(Carte("v71-299-13", "299-01", "maladies", "Cervelet de l’enfant", "unique", 5,
+    "Quelle tumeur du cervelet de l’enfant se dissémine par le LCS ?",
+    ["Médulloblastome"],
+    ["Vomissements du matin", "Métastases dans le LCS"],
+    "Tumeur",
+    "L’astrocytome pilocytique, lui, est bénin et kystique.",
+    ("Collège des enseignants de neurologie · Référentiel, item 299 Tumeurs intracrâniennes", "https://www.cen-neurologie.fr"), saisie=unique("+Médulloblastome", "Astrocytome pilocytique", "Neuroblastome", "Méningiome")))

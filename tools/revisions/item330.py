@@ -1407,3 +1407,24 @@ C(Carte("v71-330-14", "330-15", "medicaments", "Metformine et iode", "unique", 6
     "Délai",
     "Si le DFG est bas (< 30 mL/min en intraveineux) : arrêt le jour même et reprise 48 h après, si la créatinine est stable.",
     ("HAS · Fiches bon usage du médicament", "https://www.has-sante.fr"), saisie=unique("+Après 48 heures", "Après 2 heures", "Après 2 semaines", "Après 3 mois")))
+C(Carte("v71-330-15", "330-14", "mecanismes", "Schéma imité", "unique", 4,
+    "Pourquoi le schéma basal-bolus est-il la référence du diabète de type 1 ?",
+    ["Imite le pancréas"],
+    ["Lente et rapide", "Glucides comptés"],
+    "Raison",
+    "Une lente pour le fond, une rapide à chaque repas.",
+    ("HAS · Fiches bon usage du médicament", "https://www.has-sante.fr"), saisie=unique("+Imite le pancréas", "Coûte moins cher", "Évite l’autosurveillance", "Supprime les repas fixes")))
+C(Carte("v71-330-16", "330-14", "prises-en-charge", "Ventre ou cuisse", "unique", 5,
+    "Où l’insuline passe-t-elle le plus lentement dans le sang ?",
+    ["Cuisse et fesse"],
+    ["Insuline lente", "Repos musculaire"],
+    "Site",
+    "Courir après une injection dans la cuisse accélère son passage.",
+    ("HAS · Fiches bon usage du médicament", "https://www.has-sante.fr"), saisie=unique("+Cuisse et fesse", "Abdomen", "Bras", "Main")))
+C(Carte("v71-330-17", "330-14", "signes", "Boule de la piqûre", "unique", 4,
+    "Quelle anomalie cutanée fausse l’absorption de l’insuline ?",
+    ["Lipodystrophie"],
+    ["Même point de piqûre", "Palper"],
+    "Anomalie",
+    "Changer de site fait baisser la dose nécessaire.",
+    ("HAS · Fiches bon usage du médicament", "https://www.has-sante.fr"), saisie=unique("+Lipodystrophie", "Hématome", "Mélanome", "Urticaire")))

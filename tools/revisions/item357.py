@@ -857,3 +857,10 @@ C(Carte("v71-357-16", "357-11", "imagerie", "Scanner de l’enfant", "unique", 5
     "Moment",
     "L’échographie suffit le plus souvent. On adapte la dose au poids.",
     ("Société française de chirurgie pédiatrique · Référentiel, péritonites et appendicite de l’enfant", "https://www.sfcp.fr"), saisie=unique("+Échographie non concluante", "Dans tous les cas", "Avant l’échographie", "Après l’opération")))
+C(Carte("v71-357-17", "357-11", "imagerie", "Échographie pas claire", "unique", 5,
+    "Quel examen suit une échographie non concluante chez l’enfant suspect d’appendicite ?",
+    ["Scanner ou IRM"],
+    ["Dose réduite", "Réexaminer d’abord"],
+    "Examen",
+    "Une surveillance de quelques heures règle beaucoup de cas.",
+    ("Société française de chirurgie pédiatrique · Référentiel, péritonites et appendicite de l’enfant", "https://www.sfcp.fr"), saisie=unique("+Scanner ou IRM", "Coloscopie", "Transit baryté", "Radiographie du thorax")))

@@ -607,3 +607,10 @@ C(Carte("v71-218-04", "218-05", "medicaments", "Éosinophilie clonale", "unique"
     "Molécule",
     "L’imatinib à faible dose donne des rémissions rapides. Des corticoïdes couvrent le début si le cœur est atteint.",
     ("Valent P et al. Eosinophil disorders and hypereosinophilic syndromes, ICOG-EO consensus. J Allergy Clin Immunol 2012;130:607-12", "https://doi.org/10.1016/j.jaci.2012.02.019"), saisie=unique("+Imatinib", "Mépolizumab", "Rituximab", "Azacitidine")))
+C(Carte("v71-218-05", "218-14", "germes", "Ver qui passe au poumon", "unique", 7,
+    "Quel ver traverse le poumon et donne des infiltrats fugaces ?",
+    ["Ascaris"],
+    ["Syndrome de Löffler", "Éosinophilie"],
+    "Parasite",
+    "L’examen des selles est négatif à ce stade : les œufs viennent deux mois après.",
+    ("ANOFEL · Parasitologie et mycologie médicales, éosinophilies parasitaires", "https://anofel.net"), saisie=unique("+Ascaris", "Oxyure", "Trichine", "Ténia")))

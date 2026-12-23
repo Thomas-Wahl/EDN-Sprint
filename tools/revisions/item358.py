@@ -852,3 +852,38 @@ C(Carte("v70-358-25", "358-15", "sante-publique", "Pancréatite aiguë", "unique
     "Santé publique",
     "Mortalité globale ≈ 5 %.",
     ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 358, pancréatite aiguë", "https://www.snfge.org"), saisie=unique("+≈ 80 %", "≈ 10 %", "≈ 30 %", "≈ 50 %")))
+C(Carte("v71-358-01", "358-07", "imagerie", "Doute au départ", "unique", 5,
+    "Quand scanner d’emblée un patient suspect de pancréatite aiguë ?",
+    ["Doute diagnostique"],
+    ["Éliminer une perforation", "Sinon après 72 heures"],
+    "Situation",
+    "Trop tôt, il sous-estime la nécrose.",
+    ("IAP/APA evidence-based guidelines for the management of acute pancreatitis. Pancreatology 2013;13:e1-15", "https://doi.org/10.1016/j.pan.2013.07.063"), saisie=unique("+Doute diagnostique", "Lipase à dix fois la normale", "Jour férié", "Patient jeune")))
+C(Carte("v71-358-02", "358-07", "imagerie", "Voies biliaires à distance", "unique", 6,
+    "Quel examen cherche un pancréas divisum ou un microcalcul du cholédoque ?",
+    ["Bili-IRM"],
+    ["Pancréatite sans cause", "À distance"],
+    "Examen",
+    "L’écho-endoscopie la complète.",
+    ("IAP/APA evidence-based guidelines for the management of acute pancreatitis. Pancreatology 2013;13:e1-15", "https://doi.org/10.1016/j.pan.2013.07.063"), saisie=unique("+Bili-IRM", "Transit baryté", "Radiographie d’abdomen", "Coloscopie")))
+C(Carte("v71-358-03", "358-07", "scores", "Calcul du CTSI", "unique", 7,
+    "Quel index scanner additionne coulées et nécrose dans la pancréatite ?",
+    ["Balthazar modifié"],
+    ["Sur 10", "Scanner injecté"],
+    "Index",
+    "Au-dessus de 6, la mortalité devient notable.",
+    ("IAP/APA evidence-based guidelines for the management of acute pancreatitis. Pancreatology 2013;13:e1-15", "https://doi.org/10.1016/j.pan.2013.07.063"), saisie=unique("+Balthazar modifié", "Ranson", "Glasgow-Imrie", "APACHE II")))
+C(Carte("v71-358-04", "358-07", "prises-en-charge", "Voie biliaire infectée", "unique", 6,
+    "Quel geste endoscopique débouche la voie biliaire en urgence ?",
+    ["Sphinctérotomie"],
+    ["CPRE", "Angiocholite"],
+    "Geste",
+    "La vésicule s’enlève plus tard, si possible au cours du même séjour.",
+    ("IAP/APA evidence-based guidelines for the management of acute pancreatitis. Pancreatology 2013;13:e1-15", "https://doi.org/10.1016/j.pan.2013.07.063"), saisie=unique("+Sphinctérotomie", "Gastrostomie", "Ligature", "Mucosectomie")))
+C(Carte("v71-358-05", "358-15", "complications", "Nécrose infectée", "unique", 5,
+    "Quelle complication tardive tue dans la pancréatite sévère ?",
+    ["Infection de nécrose"],
+    ["Après la deuxième semaine", "Bulles de gaz"],
+    "Complication",
+    "Drainage d’abord, nécrosectomie ensuite si besoin.",
+    ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 358, pancréatite aiguë", "https://www.snfge.org"), saisie=unique("+Infection de nécrose", "Hypoglycémie", "Ulcère perforé", "Embolie graisseuse")))

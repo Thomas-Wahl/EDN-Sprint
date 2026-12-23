@@ -727,3 +727,31 @@ C(Carte("v71-164-01", "164-09", "prises-en-charge", "Scarlatine et école", "uni
     "Durée",
     "Éviction jusqu’à 48 heures après le début de l’antibiothérapie (amoxicilline 6 jours).",
     ("HCSP, 2012", "https://www.hcsp.fr/"), saisie=unique("+2 jours", "10 jours", "3 semaines", "Aucune")))
+C(Carte("v71-164-02", "164-01", "maladies", "Fièvre puis boutons", "unique", 3,
+    "Quelle éruption du bébé apparaît quand la fièvre tombe ?",
+    ["Exanthème subit"],
+    ["Trois jours à 39-40 °C", "Roséole"],
+    "Éruption",
+    "Elle disparaît en un ou deux jours. Convulsions fébriles possibles avant.",
+    ("Société française de pédiatrie · Référentiel de pédiatrie, item 164", "https://www.sfpediatrie.com"), saisie=unique("+Exanthème subit", "Rougeole", "Scarlatine", "Varicelle")))
+C(Carte("v71-164-03", "164-01", "maladies", "Joues giflées", "unique", 4,
+    "Quelle maladie de l’enfant donne des joues rouges puis une dentelle sur les bras ?",
+    ["Mégalérythème"],
+    ["Parvovirus B19", "Femme enceinte à prévenir"],
+    "Maladie",
+    "Risque d’anasarque fœtale et de crise érythroblastopénique chez le drépanocytaire.",
+    ("Société française de pédiatrie · Référentiel de pédiatrie, item 164", "https://www.sfpediatrie.com"), saisie=unique("+Mégalérythème", "Roséole", "Scarlatine", "Impétigo")))
+C(Carte("v71-164-04", "164-01", "signes", "Peau qui râpe", "unique", 4,
+    "Éruption rouge et râpeuse, sans intervalle de peau saine : quel type ?",
+    ["Scarlatiniforme"],
+    ["Plis de flexion", "Langue framboisée"],
+    "Type",
+    "La peau pèle ensuite aux doigts et aux orteils.",
+    ("Société française de pédiatrie · Référentiel de pédiatrie, item 164", "https://www.sfpediatrie.com"), saisie=unique("+Scarlatiniforme", "Morbilliforme", "Roséoliforme", "Vésiculeuse")))
+C(Carte("v71-164-05", "164-01", "signes", "Trajet de la rougeole", "unique", 4,
+    "Où débute l’éruption de la rougeole avant de descendre ?",
+    ["Derrière les oreilles"],
+    ["Descend en trois jours", "Köplik avant"],
+    "Point de départ",
+    "Elle suit un catarrhe intense : yeux rouges, nez qui coule, toux.",
+    ("Société française de pédiatrie · Référentiel de pédiatrie, item 164", "https://www.sfpediatrie.com"), saisie=unique("+Derrière les oreilles", "Sur les pieds", "Dans le dos", "Aux plis des coudes")))

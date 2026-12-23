@@ -584,3 +584,10 @@ C(Carte("v70-315-08", "315-10", "biologie", "Hémopathies de l’enfant", "uniqu
     "Biologie",
     "Fait si signe atypique.",
     ("Collège national des pédiatres universitaires (CNPU) · Pédiatrie, leucémies de l’enfant", "https://www.cnpu.fr"), saisie=unique("+Inutile", "Obligatoire dans l’heure", "Hebdomadaire", "Avant tout frottis")))
+C(Carte("v71-315-01", "315-02", "biologie", "Reconnaître la lignée", "unique", 5,
+    "Quel examen distingue blastes lymphoïdes et myéloïdes ?",
+    ["Cytométrie en flux"],
+    ["Marqueurs de surface", "Moelle ou sang"],
+    "Examen",
+    "CD19 pour B, CD3 pour T, myéloperoxydase pour myéloïde.",
+    ("Société française d’hématologie · Référentiel d’hématologie, item 315 Leucémies aiguës", "https://sfh.hematologie.net"), saisie=unique("+Cytométrie en flux", "Hémogramme", "Ferritine", "Biopsie du ganglion")))

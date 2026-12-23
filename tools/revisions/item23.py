@@ -1106,3 +1106,10 @@ C(Carte("v71-023-08", "023-14", "medicaments", "Début des folates", "unique", 3
     "Moment",
     "5 mg par jour en cas d’antécédent d’anomalie du tube neural ou d’antiépileptique.",
     ("CRAT · Centre de référence sur les agents tératogènes", "https://www.lecrat.fr"), saisie=unique("+Dès le projet de grossesse", "Au premier retard de règles", "À la première échographie", "À l’accouchement")))
+C(Carte("v71-023-09", "023-03", "imagerie", "Date définitive", "unique", 5,
+    "Le terme fixé au premier trimestre change-t-il à l’échographie de 22 SA ?",
+    ["Non, il reste la référence"],
+    ["Fœtus petit à surveiller", "Pas de nouvelle date"],
+    "Réponse",
+    "Changer la date ferait passer à côté d’un retard de croissance.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique", "https://www.cngof.fr"), saisie=unique("+Non, il reste la référence", "Oui, selon le fémur", "Oui, selon le poids", "Oui, selon la mère")))

@@ -573,3 +573,10 @@ C(Carte("v70-320-08", "320-10", "imagerie", "Myélome", "unique", 7,
     "Repère",
     "Critère : plus d’une lésion focale.",
     ("IMWG · Rajkumar SV et al. Updated criteria for the diagnosis of multiple myeloma. Lancet Oncol 2014;15:e538-48", "https://doi.org/10.1016/S1470-2045(14)70442-5"), saisie=unique("+IRM", "Densitométrie", "Échographie", "Scintigraphie osseuse")))
+C(Carte("v71-320-01", "320-09", "signes", "Calcium et conscience", "unique", 5,
+    "Quels signes imposent la réanimation dans une hypercalcémie ?",
+    ["Coma et troubles du rythme"],
+    ["Au-dessus de 3,5 mmol/L", "Réhydratation"],
+    "Signes",
+    "Sérum salé, puis bisphosphonate IV ; dialyse en cas d’anurie.",
+    ("Société française d’hématologie · Référentiel d’hématologie, item 320 Myélome multiple", "https://sfh.hematologie.net"), saisie=unique("+Coma et troubles du rythme", "Crampes et fourmis", "Prurit et toux", "Fièvre et éruption")))

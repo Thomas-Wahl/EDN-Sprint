@@ -2381,3 +2381,31 @@ C(Carte("v71-045-08", "045-01", "mecanismes", "Parents sains, récidive", "uniqu
     "Anomalie",
     "On propose donc un diagnostic prénatal même si le test sanguin des parents est normal.",
     ("CNEPGM · Polycopié de génétique médicale", "https://archives.uness.fr/sites/campus-unf3s-2015/UNF3Smiroir/campus-numeriques/genetique-medicale/poly-genetique-medicale.pdf"), saisie=unique("+Mosaïque germinale", "Consanguinité", "Non-paternité", "Mutation somatique")))
+C(Carte("v71-045-09", "045-16", "medicaments", "Enzymes à table", "unique", 3,
+    "Que prend un enfant atteint de mucoviscidose avec chaque repas gras ?",
+    ["Extraits pancréatiques"],
+    ["Selles moins grasses", "Vitamines A, D, E, K"],
+    "Traitement",
+    "On adapte la dose à la graisse du repas et à l’aspect des selles.",
+    ("GeneReviews · Mucoviscidose", "https://www.ncbi.nlm.nih.gov/books/NBK1250/"), saisie=unique("+Extraits pancréatiques", "Lactase", "Insuline", "Cholestyramine")))
+C(Carte("v71-045-10", "045-16", "medicaments", "ADN du mucus", "unique", 7,
+    "Quel médicament inhalé découpe l’ADN du mucus dans la mucoviscidose ?",
+    ["Dornase alfa"],
+    ["Rend le mucus plus fluide", "Une fois par jour"],
+    "Médicament",
+    "Cet ADN vient des neutrophiles morts et épaissit les sécrétions.",
+    ("GeneReviews · Mucoviscidose", "https://www.ncbi.nlm.nih.gov/books/NBK1250/"), saisie=unique("+Dornase alfa", "Salbutamol", "Tobramycine", "Budésonide")))
+C(Carte("v71-045-11", "045-16", "medicaments", "Bactérie qui s’installe", "unique", 6,
+    "Quel aminoside s’inhale contre Pseudomonas dans la mucoviscidose ?",
+    ["Tobramycine"],
+    ["Un mois sur deux", "Colistine, aztréonam aussi"],
+    "Antibiotique",
+    "Dès la première culture positive, on tente de l’éradiquer.",
+    ("GeneReviews · Mucoviscidose", "https://www.ncbi.nlm.nih.gov/books/NBK1250/"), saisie=unique("+Tobramycine", "Gentamicine orale", "Streptomycine", "Néomycine")))
+C(Carte("v71-045-12", "045-16", "medicaments", "Vider ses bronches", "unique", 2,
+    "Quel soin quotidien désencombre les bronches dans la mucoviscidose ?",
+    ["Kinésithérapie de drainage"],
+    ["Dès le diagnostic", "Activité physique aussi"],
+    "Soin",
+    "Elle continue même sous modulateurs de CFTR, avec un rythme adapté.",
+    ("GeneReviews · Mucoviscidose", "https://www.ncbi.nlm.nih.gov/books/NBK1250/"), saisie=unique("+Kinésithérapie de drainage", "Oxygène", "Saignée", "Vaccin")))

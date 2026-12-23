@@ -1459,3 +1459,17 @@ C(Carte("v71-151-04", "151-07", "germes", "Eau douce et foie", "unique", 7,
     "Bactérie",
     "Doxycycline ou amoxicilline. La vaccination est proposée aux égoutiers.",
     ("SPILF · Méningites bactériennes aiguës communautaires", "https://recospilf.infectiologie.com/pathologie/neuromeningees/meningites-bacteriennes-aigues-communautaires-a-lexclusion-du-nouveau-ne/"), saisie=unique("+Leptospire", "Borrelia", "Listeria", "Brucella")))
+C(Carte("v71-151-05", "151-16", "medicaments", "Listeria : trois semaines", "unique", 6,
+    "Quel germe de méningite impose 21 jours d’antibiotique ?",
+    ["Listeria"],
+    ["Amoxicilline et gentamicine", "Sujet âgé"],
+    "Germe",
+    "Les céphalosporines n’agissent pas sur lui.",
+    ("SPILF · Méningites bactériennes aiguës communautaires", "https://recospilf.infectiologie.com/pathologie/neuromeningees/meningites-bacteriennes-aigues-communautaires-a-lexclusion-du-nouveau-ne/"), saisie=unique("+Listeria", "Méningocoque", "Haemophilus", "Pneumocoque")))
+C(Carte("v71-151-06", "151-16", "medicaments", "Après le neurochirurgien", "unique", 8,
+    "Quel antibiotique ajoute-t-on au méropénem dans une méningite postopératoire ?",
+    ["Vancomycine"],
+    ["Staphylocoques", "Ponction avant"],
+    "Antibiotique",
+    "Le matériel étranger doit souvent être retiré.",
+    ("SPILF · Méningites bactériennes aiguës communautaires", "https://recospilf.infectiologie.com/pathologie/neuromeningees/meningites-bacteriennes-aigues-communautaires-a-lexclusion-du-nouveau-ne/"), saisie=unique("+Vancomycine", "Amoxicilline", "Azithromycine", "Métronidazole")))

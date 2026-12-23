@@ -702,3 +702,17 @@ C(Carte("v71-130-06", "130-14", "medicaments", "Outil d’ordonnance", "unique",
     "Objet",
     "STOPP repère le superflu et le dangereux, START l’oublié.",
     ("Collège national des enseignants de gériatrie (CNEG) · Référentiel de gériatrie, item 130", "https://www.sfgg.org"), saisie=unique("+Ordonnance", "Mémoire", "Dentition", "Habitat")))
+C(Carte("v71-130-07", "130-05", "mecanismes", "Dominos du vieillard", "unique", 3,
+    "Comment appelle-t-on un accident aigu suivi d’autres chutes d’organes chez l’âgé ?",
+    ["Cascade gériatrique"],
+    ["Organe après organe", "Agir tôt"],
+    "Concept",
+    "On coupe la chaîne : boire, manger, bouger, simplifier les médicaments.",
+    ("Collège national des enseignants de gériatrie (CNEG) · Référentiel de gériatrie, item 130", "https://www.sfgg.org"), saisie=unique("+Cascade gériatrique", "Syndrome de fragilité", "Sarcopénie", "Polypathologie")))
+C(Carte("v71-130-08", "130-05", "mecanismes", "Schéma en trois", "unique", 6,
+    "Dans le modèle de Bouchon, à quoi correspond le chiffre 1 ?",
+    ["Vieillissement physiologique"],
+    ["Pente douce", "Pas de défaillance à lui seul"],
+    "Élément",
+    "Le 2 est la maladie chronique, le 3 l’accident aigu déclenchant.",
+    ("Collège national des enseignants de gériatrie (CNEG) · Référentiel de gériatrie, item 130", "https://www.sfgg.org"), saisie=unique("+Vieillissement physiologique", "Maladie chronique", "Accident aigu", "Iatrogénie")))

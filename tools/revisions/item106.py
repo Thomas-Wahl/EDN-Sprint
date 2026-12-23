@@ -980,3 +980,24 @@ C(Carte("v71-106-01", "106-08", "complications", "Agonistes dopaminergiques", "u
     "Effet",
     "Jeu pathologique, hypersexualité, achats et prises alimentaires compulsifs : prévenir le patient et l’entourage, puis réduire ou arrêter l’agoniste.",
     ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Trouble du contrôle des impulsions", "Trouble obsessionnel de lavage", "Mutisme akinétique", "Phobie sociale")))
+C(Carte("v71-106-02", "106-08", "medicaments", "Tremblement du jeune parkinsonien", "unique", 6,
+    "Quelle classe réserve-t-on au tremblement parkinsonien avant 65 ans ?",
+    ["Anticholinergiques"],
+    ["Confusion, rétention d’urine", "Trihexyphénidyle"],
+    "Classe",
+    "On les évite chez l’âgé à cause de la mémoire.",
+    ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Anticholinergiques", "Neuroleptiques", "Bêtabloquants", "Benzodiazépines")))
+C(Carte("v71-106-03", "106-08", "medicaments", "Opéré à jeun", "unique", 7,
+    "Par quoi remplace-t-on la lévodopa d’un parkinsonien qui ne peut rien avaler ?",
+    ["Apomorphine"],
+    ["Sous-cutanée", "Rotigotine en patch"],
+    "Médicament",
+    "Un arrêt brutal expose à un syndrome malin.",
+    ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Apomorphine", "Halopéridol", "Métoclopramide", "Atropine")))
+C(Carte("v71-106-04", "106-08", "medicaments", "Fin de dose", "unique", 7,
+    "À quoi sert un inhibiteur de la COMT chez le parkinsonien ?",
+    ["Prolonger la lévodopa"],
+    ["Entacapone", "Urines orangées"],
+    "Rôle",
+    "On l’ajoute aux akinésies de fin de dose. L’IMAO-B agit de même.",
+    ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Prolonger la lévodopa", "Remplacer la lévodopa", "Traiter la dépression", "Bloquer le tremblement")))

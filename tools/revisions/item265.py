@@ -715,3 +715,10 @@ C(Carte("v71-265-06", "265-14", "prises-en-charge", "Aliments à oxalate", "uniq
     "Aliments",
     "Supprimer les laitages augmente l’absorption d’oxalate : on garde 800 à 1 000 mg de calcium.",
     ("Comité lithiase de l’AFU 2022 · Recommandations sur la prise en charge des calculs ; SFMU-AFU, colique néphrétique de l’adulte", "https://www.urofrance.org"), saisie=unique("+Épinards, chocolat, rhubarbe", "Lait, yaourt, fromage", "Riz, pâtes, pain", "Pommes, poires, bananes")))
+C(Carte("v71-265-07", "265-02", "etiologies", "Chaleur et calculs", "unique", 3,
+    "Quel état lié à la chaleur concentre les urines et forme des calculs ?",
+    ["Déshydratation"],
+    ["Urines rares et foncées", "Pays chauds"],
+    "Mécanisme",
+    "Cuisiniers, maçons et soudeurs sont exposés toute l’année.",
+    ("Collège français des urologues (CFU) · Référentiel, item 265 Lithiase urinaire", "https://www.urofrance.org"), saisie=unique("+Déshydratation", "Alimentation froide", "Vitamine C", "Baignade")))

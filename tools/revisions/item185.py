@@ -502,3 +502,31 @@ C(Carte("v71-185-03", "185-01", "mecanismes", "Inflammation chronique", "unique"
     "Cellules",
     "Les neutrophiles marquent la phase aiguë. La persistance de l’agent ou l’auto-immunité entretient l’infiltrat.",
     ("Collège français des enseignants en rhumatologie (COFER) et en médecine interne · Référentiel, item 185 Réaction inflammatoire", "https://www.lecofer.org"), saisie=unique("+Macrophages et lymphocytes", "Neutrophiles et plaquettes", "Hématies et mégacaryocytes", "Mastocytes et neurones")))
+C(Carte("v71-185-04", "185-01", "mecanismes", "Premières cellules", "unique", 3,
+    "Quels globules blancs accourent dans les premières heures d’une inflammation ?",
+    ["Neutrophiles"],
+    ["Pus", "Puis les monocytes"],
+    "Cellules",
+    "Les monocytes prennent la relève après un ou deux jours.",
+    ("Collège français des enseignants en rhumatologie (COFER) et en médecine interne · Référentiel, item 185 Réaction inflammatoire", "https://www.lecofer.org"), saisie=unique("+Neutrophiles", "Plasmocytes", "Éosinophiles", "Lymphocytes")))
+C(Carte("v71-185-05", "185-01", "mecanismes", "Sortir du vaisseau", "unique", 5,
+    "Comment se nomme la traversée de la paroi par les leucocytes ?",
+    ["Diapédèse"],
+    ["Après roulement et adhésion", "Entre les cellules"],
+    "Nom",
+    "Sélectines puis intégrines ralentissent et accrochent la cellule.",
+    ("Collège français des enseignants en rhumatologie (COFER) et en médecine interne · Référentiel, item 185 Réaction inflammatoire", "https://www.lecofer.org"), saisie=unique("+Diapédèse", "Phagocytose", "Opsonisation", "Apoptose")))
+C(Carte("v71-185-06", "185-01", "mecanismes", "Inflammation qui dure", "unique", 5,
+    "Quelles cellules trouve-t-on surtout dans une inflammation chronique ?",
+    ["Macrophages et lymphocytes"],
+    ["Fibrose", "Parfois granulome"],
+    "Cellules",
+    "Destruction et réparation avancent en même temps.",
+    ("Collège français des enseignants en rhumatologie (COFER) et en médecine interne · Référentiel, item 185 Réaction inflammatoire", "https://www.lecofer.org"), saisie=unique("+Macrophages et lymphocytes", "Neutrophiles", "Plaquettes", "Basophiles")))
+C(Carte("v71-185-07", "185-01", "mecanismes", "Dérivés de l’acide arachidonique", "unique", 5,
+    "Quels médiateurs fabrique la cyclo-oxygénase ?",
+    ["Prostaglandines"],
+    ["Cible des AINS", "Fièvre, douleur"],
+    "Médiateurs",
+    "La lipo-oxygénase, elle, donne les leucotriènes.",
+    ("Collège français des enseignants en rhumatologie (COFER) et en médecine interne · Référentiel, item 185 Réaction inflammatoire", "https://www.lecofer.org"), saisie=unique("+Prostaglandines", "Cytokines", "Histamine", "Bradykinine")))

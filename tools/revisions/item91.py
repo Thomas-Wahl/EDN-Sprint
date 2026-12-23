@@ -887,3 +887,38 @@ C(Carte("v71-091-03", "091-12", "biologie", "Paralysie périodique", "unique", 1
     "Trouble",
     "Le potassium entre brutalement dans les cellules. La supplémentation est prudente, à cause d’un rebond.",
     ("Collège des enseignants de neurologie · Référentiel, item 91", "https://www.cen-neurologie.fr"), saisie=unique("+Hypokaliémie", "Hyponatrémie", "Hypocalcémie", "Hyperkaliémie")))
+C(Carte("v71-091-04", "091-08", "signes", "Main du samedi soir", "unique", 3,
+    "Main tombante après un sommeil trop lourd : quel nerf ?",
+    ["Radial"],
+    ["Gouttière de l’humérus", "Triceps intact"],
+    "Nerf",
+    "La récupération est complète en quelques semaines.",
+    ("Collège des enseignants de neurologie · Référentiel, item 91", "https://www.cen-neurologie.fr"), saisie=unique("+Radial", "Médian", "Ulnaire", "Axillaire")))
+C(Carte("v71-091-05", "091-08", "maladies", "Ventre, urines et nerfs", "unique", 8,
+    "Douleur du ventre, urines porto, faiblesse des membres : quelle maladie ?",
+    ["Porphyrie aiguë"],
+    ["Médicaments déclenchants", "Hémine"],
+    "Maladie",
+    "On dose porphobilinogène et ALA sur des urines à l’abri de la lumière.",
+    ("Collège des enseignants de neurologie · Référentiel, item 91", "https://www.cen-neurologie.fr"), saisie=unique("+Porphyrie aiguë", "Saturnisme", "Botulisme", "Maladie de Crohn")))
+C(Carte("v71-091-06", "091-08", "maladies", "Épaule puis bras", "unique", 7,
+    "Quelle névralgie du plexus brachial suit parfois un vaccin ou un virus ?",
+    ["Parsonage-Turner"],
+    ["Névralgie amyotrophiante", "Omoplate décollée"],
+    "Syndrome",
+    "La douleur dure deux semaines, l’amyotrophie des mois. Pas de chirurgie.",
+    ("Collège des enseignants de neurologie · Référentiel, item 91", "https://www.cen-neurologie.fr"), saisie=unique("+Parsonage-Turner", "Pancoast-Tobias", "Guillain-Barré", "Brown-Séquard")))
+C(Carte("v71-091-07", "091-08", "maladies", "Paralysie qui descend", "unique", 6,
+    "Diplopie, bouche sèche, mydriase, puis bras faibles : quelle intoxication ?",
+    ["Botulisme"],
+    ["Conserves maison", "Conscience normale"],
+    "Intoxication",
+    "La toxine bloque l’acétylcholine. Antitoxine et réanimation.",
+    ("Collège des enseignants de neurologie · Référentiel, item 91", "https://www.cen-neurologie.fr"), saisie=unique("+Botulisme", "Tétanos", "Organophosphorés", "Saturnisme")))
+C(Carte("v71-091-08", "091-08", "maladies", "Paralysie qui monte", "unique", 3,
+    "Faiblesse qui monte des pieds aux bras, sans réflexes : quel diagnostic ?",
+    ["Guillain-Barré"],
+    ["Diarrhée récente", "Surveiller la respiration"],
+    "Diagnostic",
+    "Mesurer la capacité vitale : réanimation si elle chute.",
+    ("Collège des enseignants de neurologie · Référentiel, item 91", "https://www.cen-neurologie.fr"), saisie=unique("+Guillain-Barré", "Myasthénie", "Sclérose en plaques", "Poliomyélite")))

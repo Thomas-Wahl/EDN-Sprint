@@ -628,3 +628,17 @@ C(Carte("v71-250-07", "250-05", "signes", "Maigreur extrême", "unique", 6,
     "Signe",
     "Le marasme fond muscles et graisse sans œdème : visage de vieillard, peau plissée.",
     ("HAS-FFN 2019 · Diagnostic de la dénutrition de l’enfant et de l’adulte", "https://www.has-sante.fr"), saisie=unique("+Des œdèmes", "Des ulcères", "Des callosités", "Des verrues")))
+C(Carte("v71-250-08", "250-05", "signes", "Bras et tête", "unique", 6,
+    "Quel périmètre divise-t-on par celui du crâne pour dépister la dénutrition ?",
+    ["Brachial"],
+    ["Avant 4 ans", "Alerte sous 0,30"],
+    "Périmètre",
+    "Un simple ruban suffit, sans balance.",
+    ("HAS-FFN 2019 · Diagnostic de la dénutrition de l’enfant et de l’adulte", "https://www.has-sante.fr"), saisie=unique("+Brachial", "Abdominal", "Mollet", "Thoracique")))
+C(Carte("v71-250-09", "250-05", "medicaments", "Enrichir l’assiette", "unique", 3,
+    "Par quoi commence l’aide nutritionnelle d’un enfant dénutri ?",
+    ["Repas enrichis"],
+    ["Beurre, crème, œuf", "Collations"],
+    "Mesure",
+    "Puis compléments oraux, puis sonde si l’objectif n’est pas atteint.",
+    ("HAS-FFN 2019 · Diagnostic de la dénutrition de l’enfant et de l’adulte", "https://www.has-sante.fr"), saisie=unique("+Repas enrichis", "Nutrition parentérale", "Gastrostomie", "Vitamines seules")))

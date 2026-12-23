@@ -991,3 +991,10 @@ C(Carte("v71-355-06", "355-04", "biologie", "Urée haute", "unique", 6,
     "Origine",
     "Les protéines du sang sont absorbées dans le grêle, d’où une urée élevée.",
     ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 355", "https://www.snfge.org/content/referentiel-cdu-hge"), saisie=unique("+Saignement haut", "Saignement anal", "Insuffisance rénale", "Saignement du sigmoïde")))
+C(Carte("v71-355-07", "355-04", "biologie", "Urée qui monte seule", "unique", 5,
+    "Quel rapport sanguin monte quand le saignement digestif vient du haut ?",
+    ["Urée sur créatinine"],
+    ["Sang digéré", "Rein normal"],
+    "Rapport",
+    "Les protéines du sang avalé se transforment en urée.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 355", "https://www.snfge.org/content/referentiel-cdu-hge"), saisie=unique("+Urée sur créatinine", "Sodium sur potassium", "ASAT sur ALAT", "Fer sur ferritine")))
