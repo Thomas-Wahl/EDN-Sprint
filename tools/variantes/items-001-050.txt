@@ -30,11 +30,13 @@
 = Dispositif d’annonce en cancérologie : composantes ? ⇒ Temps médical ; Temps soignant ; Accès aux soins de support ; Lien avec le médecin traitant
 ~ Annonce d’un cancer : quels temps sont prévus par le dispositif ?
 ~ De quoi se compose le dispositif d’annonce d’un cancer ?
+~ Après un diagnostic de cancer, quelles étapes le Plan cancer garantit-il ?
 
 @ r61-rmm-t-emp1
 = Attitude empathique en consultation ? ⇒ Laisser parler sans interrompre ; Repérer les indices émotionnels ; Nommer l’émotion perçue
 ~ Montrer de l’empathie : que fait le médecin ?
 ~ Quels gestes du médecin témoignent de son empathie ?
+~ Patient en larmes face à vous : quelles attitudes sont empathiques ?
 
 # --- item 2 ---
 
@@ -275,6 +277,7 @@
 ~ Du sang visible sur les mains : comment les nettoyer ?
 ~ Mains tachées, le gel ne suffit pas : que faire ?
 - Essuyage au papier sec / Double friction au gel
+~ Gants percés, mains poisseuses de sang : quel geste d’hygiène d’abord ?
 
 @ r61-qs-d-sha2
 = Hygiène des mains : vrai ou faux ? ⇒ Gants : friction avant et après
@@ -344,6 +347,7 @@
 = Associe chaque approche d’EPP à une méthode. ⇒ Référentiel, processus, problème, indicateurs
 ~ Relie chaque façon d’évaluer ses pratiques à sa méthode.
 ~ Audit, chemin clinique… : à quelle démarche correspond chacun ?
+~ Quelle méthode concrète illustre chaque approche d’évaluation des pratiques ?
 
 @ r61-qs-f-ant1
 = Antiseptiques : conditionnement à préférer pour limiter la contamination ? ⇒ Petits flacons datés
@@ -394,12 +398,14 @@
 ~ Peau saine avant une ponction : quel produit choisir ?
 ~ Avant un cathéter, que mettre sur la peau propre ?
 - Dakin dilué au dixième / Crème antiseptique
+~ Pose d’une voie veineuse, peau propre : quel antiseptique ?
 
 @ r61-qs-n-ant2
 = Antisepsie d’une muqueuse : forme d’antiseptique ? ⇒ Aqueuse
 ~ Bouche, vagin, œil : quel type d’antiseptique convient ?
 ~ Pour une muqueuse, dans quelle base l’antiseptique est-il préparé ?
 - En poudre / En aérosol gazeux
+~ Sondage urinaire : quelle formulation d’antiseptique sur la muqueuse ?
 
 @ r61-qs-n-ant3
 = Nouveau-né : antiseptique à éviter ? ⇒ Dérivés iodés
@@ -2127,18 +2133,21 @@ x Le CCNE vote les lois ⇄ Le Parlement vote les lois
 ~ Titre de séjour caché par le mari : quelle forme de violence ?
 ~ Quelle violence prive la victime de ses documents ?
 - Numérique / Verbale / Physique
+~ Passeport et carte Vitale cachés par le conjoint : quel type de maltraitance ?
 
 @ r61-v70-011-03
 = Un seul acte peut-il suffire à un harcèlement ? ⇒ Non, répétition nécessaire
 ~ Une insulte isolée au bureau : est-ce du harcèlement ?
 ~ Le harcèlement moral peut-il tenir en un fait unique ?
 - Oui, s’il est écrit / Non, sauf témoin / Oui, dans tous les cas
+~ Une remarque humiliante, une seule fois : peut-on parler de harcèlement ?
 
 @ r61-v70-011-04
 = Harcèlement scolaire : quel numéro national ? ⇒ 3018
 ~ Élève insulté en ligne : quel numéro donner aux parents ?
 ~ Quelle ligne aide les victimes de harcèlement à l’école ?
 - 3114 / 3977 / 15
+~ Collégien moqué sur les réseaux sociaux : quel numéro composer ?
 
 @ r61-v70-011-05
 = Épuisement émotionnel, cynisme, perte d’accomplissement : quel syndrome professionnel ? ⇒ Burn-out
@@ -3273,23 +3282,27 @@ x Une ancienne relation consentie vaut accord ⇄ Chaque rapport demande un acco
 ~ Viol il y a {3-5} jours : débute-t-on un traitement contre le VIH ?
 ~ Victime vue après 72 heures : que penser du TPE ?
 - Monothérapie 3 mois / Trithérapie à vie
+~ Viol révélé au bout de quatre jours : que vaut encore une trithérapie préventive ?
 
 @ r61-vsx-p-def1
 = Violences sexuelles en droit pénal : vrai ou faux ? ⇒ Vrai/Faux
 ~ Viol et agression sexuelle : que dit le Code pénal ?
 ~ Loi et violences sexuelles : que sais-tu ?
 + Le viol est un crime ⇄ Le viol est un délit
+~ Quelles règles pénales encadrent les violences sexuelles, vrai ou faux ?
 
 @ r61-vsx-p-def2
 = Loi d’avril 2021 : âge sous lequel l’absence de consentement est présumée ? ⇒ 15 ans
 ~ Loi de 2021 sur les crimes sexuels : seuil d’âge du non-consentement automatique ?
 ~ En dessous de quel âge la loi présume-t-elle qu’un mineur ne consent pas ?
 - 12 ans / 21 ans
+~ Adulte et mineur : sous quel âge la contrainte n’a-t-elle plus à être prouvée ?
 
 @ r61-vsx-p-urg1
 = Victime d’un viol il y a 6 heures : mesures prioritaires ? ⇒ Prophylaxie VIH précoce ; Contraception d’urgence ; Prélèvements médico-légaux ; Prévention du stress post-traumatique
 ~ Viol récent : que faire dans les premières heures ?
 ~ Victime d’un viol il y a quelques heures : quels soins ?
+~ Elle consulte quatre heures après un viol : que prévoir ?
 
 @ r61-vsx-p-urg2
 = Prophylaxie post-exposition VIH : délai maximal après l’exposition ? ⇒ 48 heures
@@ -3647,6 +3660,7 @@ x Le certificat qualifie les faits de viol ⇄ Le certificat décrit sans qualif
 ~ Certificat bleu avec obstacle médico-légal : qui a la main ensuite ?
 ~ Mort suspecte signalée : qui ordonne l’autopsie ?
 - Médecin traitant / Directeur des pompes funèbres
+~ Pendu découvert chez lui : quel magistrat autorise l’inhumation ?
 
 @ r61-cert-e3-psy1
 = Victime de violences conjugales : retentissement psychique ? ⇒ Stress post-traumatique ; Conduites addictives ; Risque suicidaire
@@ -3992,18 +4006,21 @@ x Mieux vaut interroger la femme devant son conjoint ⇄ La femme se reçoit seu
 ~ Patiente qui désigne l’auteur : l’affirmer dans le certificat ?
 ~ Le médecin peut-il attribuer les lésions à une personne ?
 - Oui, avec la police / Non, sauf par téléphone / Oui, en gros caractères
+~ Elle accuse son époux des coups : peut-on l’écrire comme un fait ?
 
 @ r61-v70-013-02
 = Certificat de complaisance : quelle conséquence ? ⇒ Sanction pénale et ordinale
 ~ Arrêt de travail rédigé sans examen : que risque le médecin ?
 ~ Quelles suites pour une attestation mensongère ?
 - Suspension du patient / Remboursement seul / Avertissement oral
+~ Un ami réclame un faux arrêt : à quoi s’expose le signataire ?
 
 @ r61-v70-013-03
 = ITT au sens pénal : que mesure-t-elle ? ⇒ Gêne dans la vie courante
 ~ Retraité agressé : que signifie son ITT ?
 ~ Quelle notion évalue l’incapacité totale de travail pénale ?
 - Taux d’invalidité / Perte de salaire / Douleur cotée sur 10
+~ Enfant frappé, sans emploi : que compte-t-on dans son ITT ?
 
 @ r61-v70-013-04
 = Violences volontaires : au-delà de combien de jours d’ITT devient-ce un délit ? ⇒ 8 jours
@@ -4029,12 +4046,14 @@ x Mieux vaut interroger la femme devant son conjoint ⇄ La femme se reçoit seu
 ~ Décès attendu en EHPAD, médecin absent : quel professionnel formé peut signer ?
 ~ Quelle profession paramédicale peut rédiger un certificat de décès ?
 - Kinésithérapeute / Pharmacien / Secrétaire
+~ Fin de vie à domicile, aucun médecin disponible : quel autre professionnel formé signe ?
 
 @ r61-v70-013-08
 = Mort suspecte : quelle case cocher ? ⇒ Obstacle médico-légal
 ~ Suicide par pendaison : quelle mention sur le certificat ?
 ~ Quelle mention suspend l’inhumation et alerte la justice ?
 - Crémation / Transport libre / Contagion
+~ Noyade sans témoin : que coche le médecin sur le certificat de décès ?
 
 @ r61-v70-013-09
 = Avant une crémation : quel dispositif retirer du corps ? ⇒ Stimulateur cardiaque
@@ -4047,6 +4066,7 @@ x Mieux vaut interroger la femme devant son conjoint ⇄ La femme se reçoit seu
 ~ Un patron vous demande l’état de santé de son salarié : quelle réponse ?
 ~ Que faire d’une demande de certificat venant de l’employeur ?
 - Courrier au médecin conseil / Copie du dossier / Attestation d’aptitude
+~ La direction d’une entreprise téléphone pour connaître un diagnostic : que répondre ?
 
 @ r61-v70-013-11
 = Certificat de décès : quel volet est anonyme et confidentiel ? ⇒ Volet médical
@@ -4784,6 +4804,7 @@ x Un oncle peut signer seul ⇄ Il faut un titulaire de l’autorité parentale
 = Outils de communication et de coopération à distance entre professionnels ? ⇒ Messagerie sécurisée de santé ; Dossier médical partagé ; Téléexpertise ; Téléconsultation assistée par un infirmier
 ~ Comment des soignants éloignés échangent-ils sur un patient ?
 ~ Quels outils numériques servent à soigner à plusieurs, à distance ?
+~ Cardiologue à 80 km : quels outils pour suivre ensemble un patient ?
 
 @ r61-tlm-m-def1
 = Actes de télémédecine ? ⇒ Téléconsultation ; Téléexpertise ; Télésurveillance ; Téléassistance
@@ -4941,11 +4962,13 @@ x Financement par les seules mutuelles ⇄ Financement par cotisations et CSG
 = Régime d’assurance maladie ? ⇒ Appariement
 ~ Qui dépend de quelle caisse d’assurance maladie ?
 ~ Relie chaque assuré à son régime.
+~ Selon le métier, quel organisme couvre l’assuré ?
 
 @ r61-secu-t-tm1
 = Reste à charge : définition ? ⇒ Appariement
 ~ Ce que le patient paie : quel nom pour quelle somme ?
 ~ Relie chaque reste à charge à sa définition.
+~ Qu’est-ce que l’assuré paie sous chacun de ces noms ?
 
 @ r61-v70-019-01
 = Quelle branche de la Sécurité sociale a été créée en 2020 ? ⇒ Autonomie
@@ -4970,18 +4993,21 @@ x Financement par les seules mutuelles ⇄ Financement par cotisations et CSG
 ~ Consultation remboursée à 90 % sans mutuelle : quelle région ?
 ~ Quel territoire a un régime complémentaire obligatoire hérité de 1871 ?
 - Normandie / Outre-mer / Pays basque
+~ Où les assurés cotisent-ils davantage pour un ticket modérateur réduit ?
 
 @ r61-v70-019-05
 = Quelle part le patient en ALD continue-t-il de payer ? ⇒ Franchises et forfait hospitalier
 ~ Diabétique pris en charge à 100 % : que lui reste-t-il à charge ?
 ~ Quels frais échappent à l’exonération d’une ALD ?
 - La biologie de suivi / Les médicaments de l’ALD / Les transports prescrits
+~ Même exonéré du ticket modérateur, que verse encore un malade chronique ?
 
 @ r61-v70-019-06
 = Combien d’affections dans la liste officielle des ALD ? ⇒ 30 environ
 ~ Liste réglementaire des maladies exonérées : quel ordre de grandeur ?
 ~ Quel nombre approximatif de maladies ouvre droit à une ALD ?
 - 10 / 60 / 1 000
+~ ALD exonérantes : la liste du décret en compte combien ?
 
 @ r61-v70-019-07
 = France : quelle part du PIB pour les dépenses de santé au sens international ? ⇒ ≈ 11 à 12 %
@@ -5702,6 +5728,7 @@ x Les accidents tuent plus que les cancers ⇄ Les cancers tuent plus que les ac
 ~ Enceinte, mains et pieds qui grattent la nuit : que doser ?
 ~ Cholestase de la grossesse : quel dosage la prouve ?
 - Créatinine / Bandelette urinaire
+~ Grossesse de 34 SA, grattage nocturne sans éruption : quel dosage sanguin ?
 
 @ r61-gn-d-alert2
 = Enceinte, chute sur le ventre sans symptôme : conduite ? ⇒ Évaluation à la maternité
@@ -6246,6 +6273,7 @@ x Une échographie normale exclut toute malformation ⇄ Une échographie normal
 = Hématome rétroplacentaire : éléments du tableau ? ⇒ Douleur brutale ; Sang noirâtre peu abondant ; Contracture utérine ; Mort fœtale possible
 ~ Signes évoquant un hématome rétroplacentaire ?
 ~ Décollement placentaire brutal : qu’observe-t-on ?
+~ Enceinte et prééclamptique, malaise soudain : quels signes évoquent un HRP ?
 
 @ r61-cg-i3-fiev1
 = Fièvre pendant la grossesse : bilan et conduite ? ⇒ Hémocultures à la recherche de Listeria ; Rythme cardiaque fœtal ; Amoxicilline si fièvre sans point d’appel
@@ -6403,6 +6431,7 @@ x Une échographie normale exclut toute malformation ⇄ Une échographie normal
 ~ Métrorragies indolores du 3e trimestre, utérus souple : cause ?
 ~ Sang rouge sans douleur ni souffrance fœtale à {30-36} SA : que suspecter ?
 - Fausse couche tardive / Travail prématuré
+~ Utérus cicatriciel, saignement vif sans contraction à 31 SA : quelle cause ?
 
 @ r61-cg-p-pre1
 = Nouvelle grossesse après une prééclampsie : mesures à prévoir ? ⇒ Consultation préconceptionnelle ; Aspirine à faible dose dès 12 SA ; Surveillance renforcée
@@ -7694,6 +7723,7 @@ x L’aspirine est donnée en urgence ⇄ L’aspirine est contre-indiquée
 ~ Grossesse et embolie pulmonaire suspectée : a-t-on le droit au scanner injecté ?
 ~ Dyspnée brutale à 20 SA : peut-on réaliser un angioscanner ?
 - Oui, avec dose doublée / Non, IRM obligatoire / Non, scintigraphie imposée
+~ Enceinte et essoufflée, Doppler normal : un scanner thoracique est-il envisageable ?
 
 @ r61-v70-026-03
 = Fibrome connu, 20 SA, douleur focalisée et fébricule : quel diagnostic ? ⇒ Nécrobiose aseptique
@@ -9954,6 +9984,7 @@ x Elles imposent le sevrage ⇄ Elles n’imposent pas le sevrage
 ~ Combien de temps garder du lait maternel au réfrigérateur ?
 ~ Lait maternel à 4 °C : à jeter après combien de temps ?
 - 2 heures / 5 jours / 1 mois
+~ Lait tiré lundi matin, gardé au froid : jusqu’à quand l’utiliser ?
 
 @ r61-v70-033-02
 = Faut-il arrêter d’allaiter devant une mastite infectieuse simple ? ⇒ Non, vider le sein
@@ -9966,6 +9997,7 @@ x Elles imposent le sevrage ⇄ Elles n’imposent pas le sevrage
 ~ Seins tendus et douloureux au 3e jour : quel conseil ?
 ~ Quel conseil soulage une montée de lait douloureuse ?
 - Bromocriptine / Antibiotique / Tétées espacées
+~ Jeune accouchée, seins durs sans fièvre : que lui conseiller d’abord ?
 
 @ r61-v70-033-04
 = Lait maternel congelé à -18 °C : durée de conservation ? ⇒ 4 mois
@@ -10127,6 +10159,7 @@ x La fluindione est l’AVK conseillé ⇄ La fluindione est déconseillée
 = Associer chaque cause de fièvre du post-partum à son argument. ⇒ Appariement
 ~ Fièvre après l’accouchement : quel signe pour chaque cause ?
 ~ Relie chaque infection du post-partum à son indice.
+~ Accouchée fébrile : quel indice oriente vers quelle cause ?
 
 @ r61-spp-w-fievre-dg
 = Fièvre à J8, sein rouge, douloureux, induré, en secteur : diagnostic ? ⇒ Lymphangite mammaire
@@ -11472,6 +11505,7 @@ x Le mari doit donner son accord ⇄ La femme décide seule
 ~ Ils veulent un enfant : à quel rythme avoir des rapports ?
 ~ Couple qui débute un projet d’enfant : quel conseil sur les rapports ?
 - 1 tous les 3 mois / Abstinence jusqu’au 14e jour
+~ « Faut-il attendre l’ovulation ? » : quel rythme de rapports conseiller ?
 
 @ r61-ifer-j-def1
 = Aptitude d’un couple à concevoir : terme ? ⇒ Fertilité
@@ -11849,6 +11883,7 @@ x Le mari doit donner son accord ⇄ La femme décide seule
 ~ Suspicion d’endométriose malgré une échographie normale : quelle imagerie ?
 ~ Cartographier une endométriose profonde : quel examen ?
 - Radiographie du bassin / Coloscopie / TEP-scanner
+~ Règles et rapports très douloureux, échographie sans anomalie : quelle imagerie demander ?
 
 @ r61-v70-040-03
 = Douleur pelvienne rythmée par chaque période de règles : quel terme ? ⇒ Dysménorrhée
@@ -12864,6 +12899,7 @@ x Un cancer de l’endomètre est une cause fonctionnelle ⇄ Un cancer de l’e
 ~ Jeune femme sans plainte, kyste liquidien de 4 cm : que suspecter ?
 ~ Kyste ovarien noir et sans cloison à l’échographie : quel type ?
 - Fibrome / Tératome immature
+~ Découverte fortuite à 24 ans, image ovarienne liquidienne pure de 4 cm : quelle nature ?
 
 @ r61-tpel-prolapsus-diff
 = Diagnostics différentiels du prolapsus génital ? ⇒ Fibrome accouché par le col ; Kyste du canal de Gartner ; Allongement hypertrophique du col ; Prolapsus rectal
@@ -12997,6 +13033,7 @@ x Un cancer de l’endomètre est une cause fonctionnelle ⇄ Un cancer de l’e
 = Deux parents hétérozygotes, maladie autosomique récessive : risque pour chaque enfant ? ⇒ 25 %
 ~ Maladie récessive autosomique, père et mère porteurs sains : risque à chaque grossesse ?
 ~ Couple d’hétérozygotes pour la mucoviscidose : risque d’avoir un enfant atteint ?
+~ Cousins germains porteurs de la même mutation récessive : quel risque par enfant ?
 
 @ edn-045-dpni-risque-intermediaire
 = Risque combiné de trisomie 21 entre 1/1000 et 1/51 : quel test proposer ? ⇒ DPNI
@@ -13304,6 +13341,7 @@ x Boire de l’eau pure suffit ⇄ L’eau pure ne remplace pas le sel perdu
 = Parent atteint d’une maladie autosomique dominante : risque de transmission à chaque enfant ? ⇒ 50 %
 ~ Maladie autosomique dominante chez la mère : risque pour l’enfant à naître ?
 ~ Transmission dominante autosomique, un parent atteint : quel risque par enfant ?
+~ Père atteint de maladie de Huntington : quelle probabilité pour son fils ?
 
 @ r61-gen-consentement
 = Examen des caractéristiques génétiques : quelle forme de consentement exiger ? ⇒ Consentement écrit
@@ -15372,6 +15410,7 @@ x Le garçon atteint a un petit volume testiculaire ⇄ Le garçon atteint a de 
 ~ Quelle seule information du carnet la crèche ou l’école peut-elle demander ?
 ~ Directrice qui veut lire tout le carnet : quel document lui remettre ?
 - Comptes rendus / Antécédents familiaux / Résultats sanguins
+~ Inscription en maternelle : quelle page du carnet de santé montrer ?
 
 @ r61-v70-047-09
 = Enfant penché en avant : que cherche-t-on dans le dos ? ⇒ Gibbosité
@@ -16209,6 +16248,7 @@ x La vitamine C se donne chaque jour en gouttes ⇄ Seules les vitamines K et D 
 ~ Homme de {20-35} ans, boule dure et indolore dans une bourse : que craindre ?
 ~ Bourse alourdie sans douleur chez un jeune : quel diagnostic d’abord ?
 - Orchite ourlienne / Lipome du cordon
+~ Nodule dur intrascrotal découvert sous la douche à 27 ans : quel diagnostic ?
 
 @ r61-scrot-b-gen2
 = Orchi-épididymite de l’adulte : examen associé ? ⇒ Toucher rectal
@@ -18131,6 +18171,7 @@ x Un OR à 0,5 signe un facteur de risque ⇄ Un OR à 0,5 signe un facteur prot
 ~ Compter les spermatozoïdes : vrai ou faux ?
 + L’abstinence est de 2 à 7 jours ⇄ L’abstinence est de 3 semaines
 + Une fièvre récente peut l’altérer ⇄ Une fièvre récente l’améliore
+~ Premier bilan masculin d’infertilité : que savez-vous du spermogramme, vrai ou faux ?
 
 @ r61-ifer-w2-bil1
 = Bilan d’infertilité de première intention : vrai ou faux ? ⇒ Vrai/Faux
@@ -18145,6 +18186,7 @@ x L’AMH prédit une grossesse spontanée ⇄ L’AMH évalue la réserve ovari
 ~ Croyances et représentations d’un malade : vrai ou faux ?
 x Elles suivent la définition médicale ⇄ Elles dépendent de la culture et du vécu
 x Elles sont figées dans le temps ⇄ Elles évoluent dans le temps
+~ Idées d’un patient sur l’origine de son mal : vrai ou faux ?
 
 @ r61-allm-u2-med1
 = Allaitement, médicaments et infections maternelles : vrai ou faux ? ⇒ Vrai/Faux
@@ -18189,6 +18231,7 @@ x La codéine est sûre ⇄ La codéine est à éviter
 ~ IgG et IgM négatives chez une femme enceinte : vrai ou faux ?
 x Le risque de transmission baisse avec le terme ⇄ Le risque de transmission augmente avec le terme
 x L’atteinte fœtale est plus grave au 3e trimestre ⇄ L’atteinte fœtale est plus grave au 1er trimestre
+~ Quel suivi pour une femme enceinte jamais infectée par le toxoplasme ? Vrai ou faux ?
 
 @ r61-rmm-t-emp2
 = Empathie : vrai ou faux ? ⇒ Évaluer
@@ -18196,6 +18239,7 @@ x L’atteinte fœtale est plus grave au 3e trimestre ⇄ L’atteinte fœtale e
 ~ Empathie face à l’émotion d’un patient : vrai ou faux ?
 x Elle revient à ressentir la même peine ⇄ Elle revient à comprendre la peine
 x Elle allonge beaucoup la consultation ⇄ Elle améliore l’adhésion aux soins
+~ Elle pleure à l’annonce : quelles attitudes sont empathiques, vrai ou faux ?
 
 @ r61-allm-y2-epi1
 = Allaitement en France : vrai ou faux ? ⇒ Vrai/Faux
@@ -20927,11 +20971,13 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Patient porteur de BHRe : mesures ? ⇒ Précautions complémentaires contact ; Dépistage des patients contacts ; Personnel dédié si possible
 ~ BHRe détectée : que mettre en place ?
 ~ Bactérie hautement résistante dans un service : quelles mesures ?
+~ Entérocoque résistant à la vancomycine chez un hospitalisé : que mettre en place ?
 
 @ r61-qs-germes
 = Trois micro-organismes les plus fréquents dans les IAS ? ⇒ Escherichia coli ; Staphylococcus aureus ; Enterococcus faecalis
 ~ Infections nosocomiales : quels trois germes en tête ?
 ~ IAS : quelles bactéries dominent ?
+~ Quelles trois espèces bactériennes reviennent le plus dans les enquêtes de prévalence hospitalière ?
 
 @ r61-allm-prevalence
 = Quels facteurs sont associés à un allaitement plus fréquent et plus long ? ⇒ Niveau d’études élevé ; Soutien du conjoint ; Peau à peau précoce ; Mère née à l’étranger
@@ -22093,11 +22139,13 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Vrai ou faux sur les effets de la relation médecin-malade ? ⇒ Elle influence l’observance
 ~ Bonne relation médecin-malade : quels effets ? Vrai ou faux ?
 ~ L’écoute change-t-elle les soins ? Vrai ou faux ?
+~ Relation de confiance avec son médecin : vrai ou faux ?
 
 @ r61-qs-certif
 = Certification HAS des établissements de santé : vrai ou faux ? ⇒ Obligatoire, tous les 4 ans, résultats publics
 ~ Certification d’un hôpital : vrai ou faux ?
 ~ Certification : but et rythme. Vrai ou faux ?
+~ Que savez-vous de la visite de certification HAS ? Vrai ou faux ?
 
 @ lot-009-25
 = Don d’organe entre vivants : vrai ou faux ? ⇒ Consentement devant le président du tribunal judiciaire, comité d’experts, dons croisés
@@ -22606,11 +22654,13 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Cause d’infertilité et technique d’AMP : appariez. ⇒ Appariement
 ~ Infertilité : quelle technique pour chaque cause ?
 ~ Relie chaque couple infertile à la technique d’AMP.
+~ Quelle aide à la procréation proposer selon l’anomalie trouvée ?
 
 @ r61-cg-o-map1
 = Prématurité : terme ? ⇒ Appariement
 ~ Prématuré : quel qualificatif selon le terme ?
 ~ Relie chaque terme de naissance à son degré de prématurité.
+~ Naissance trop précoce : quel nom selon l’âge gestationnel ?
 
 @ r61-ssan-information
 = Associez chaque outil à son usage dans l’information hospitalière. ⇒ CIM-10 → codage des diagnostics
@@ -23350,16 +23400,19 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Seuil de spermogramme : OMS 2010 ou OMS 2021 ? ⇒ Concentration 16 M/mL : OMS 2021
 ~ Spermogramme : le seuil date-t-il de 2010 ou de 2021 ?
 ~ Normes du sperme : trie ces seuils, OMS 2010 ou 2021.
+~ Concentration, volume, mobilité : quelle édition de l’OMS fixe ce seuil ?
 
 @ r61-cg-htag-ttt
 = Range chaque antihypertenseur : autorisé ou contre-indiqué pendant la grossesse ? ⇒ Autorisés : labétalol, nicardipine ; interdits : IEC, ARA2
 ~ Femme enceinte hypertendue : quels médicaments sont permis ?
 ~ Antihypertenseur et grossesse : autorisé ou contre-indiqué ?
+~ Enceinte sous traitement pour la tension : que garder, que proscrire ?
 
 @ lot-044-06
 = Kyste ovarien fonctionnel ou organique ? ⇒ Kyste dermoïde : organique
 ~ Ovaire : kyste fonctionnel ou organique ?
 ~ Trie ces kystes de l’ovaire : fonctionnels ou organiques.
+~ Quels kystes de l’ovaire disparaissent seuls, lesquels sont organiques ?
 
 @ r61-qs-apriori
 = Range chaque outil : gestion des risques a priori ou a posteriori ? ⇒ A priori : cartographie, check-list ; a posteriori : RMM, CREX
@@ -23370,6 +23423,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Range chaque bactérie : BMR ou BHRe ? ⇒ BMR : SARM, EBLSE ; BHRe : EPC, ERG
 ~ Bactérie résistante : BMR ou BHRe ?
 ~ Trie ces bactéries : multirésistantes ou hautement résistantes émergentes.
+~ Antibiogramme alarmant : quelles bactéries sont BMR, lesquelles sont BHRe ?
 
 @ r61-ctr-avantages
 = Range chaque argument : avantage du DIU au cuivre ou de l’implant ? ⇒ DIU cuivre : sans hormone ; implant : 3 ans
@@ -26120,6 +26174,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quelle probabilité d’avoir un enfant malade pour un couple d’hétérozygotes ?
 ~ Premier enfant atteint de mucoviscidose, nouvelle grossesse : quel risque ?
 - 10 % / 33 % / 66 %
+~ Nourrisson atteint d’amyotrophie spinale : quelle probabilité pour le prochain bébé ?
 
 @ r61-v71-045-02
 = Père hémophile, mère non porteuse : que transmet-il à ses filles ? ⇒ Toutes conductrices
@@ -26216,6 +26271,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quel traitement remplace les enzymes absentes dans la mucoviscidose ?
 ~ 2 ans, selles huileuses, test de la sueur positif : que donner au repas ?
 - Acide biliaire / Antiacide / Charbon
+~ Stéatorrhée d’une mucoviscidose : que prescrire avant les repas ?
 
 @ r61-v71-045-10
 = Quel médicament inhalé découpe l’ADN du mucus dans la mucoviscidose ? ⇒ Dornase alfa
@@ -26296,12 +26352,14 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quel crime suppose une pénétration, quelle qu’en soit la nature ?
 ~ Pénétration digitale imposée par un collègue : quelle qualification ?
 - Voyeurisme / Outrage / Atteinte à la pudeur
+~ Fellation obtenue sous la menace : quelle infraction ?
 
 @ r61-v71-012-06
 = Quelle infraction désigne un attouchement imposé sans pénétration ? ⇒ Agression sexuelle
 ~ Quelle qualification pour une main aux fesses dans le métro ?
 ~ Baiser forcé par un supérieur : quelle infraction ?
 - Exhibition / Voyeurisme / Diffamation
+~ Poitrine touchée par surprise dans un bus : quelle infraction ?
 
 @ r61-v71-012-07
 = Combien d’agresseurs sexuels sur dix sont connus de la victime ? ⇒ Neuf
@@ -26650,6 +26708,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quel délai maximal pour une prophylaxie du VIH après exposition ?
 ~ Violée samedi soir, consulte lundi matin : quelle limite pour le traitement ?
 - 5 jours / 2 heures / 3 semaines
+~ Rapport imposé hier par un inconnu : jusqu’à quand instaurer une trithérapie préventive ?
 
 @ r61-v71-012-12
 = Quelle hépatite prévient-on après un viol chez une personne non vaccinée ? ⇒ Hépatite B
@@ -26792,6 +26851,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quelle probabilité d’être malade a l’enfant de deux porteurs sains ?
 ~ Premier enfant SS, deuxième grossesse : quel risque ?
 - 1 sur 16 / 3 sur 4 / 1 sur 100
+~ Couple antillais, chacun porteur du trait drépanocytaire : quel risque à chaque grossesse ?
 
 @ r61-v71-034-09
 = Fausse couche incomplète qui saigne beaucoup : quel geste ? ⇒ Aspiration endo-utérine
@@ -26936,6 +26996,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Qu’est-ce qu’un « near miss » ?
 ~ Côté opératoire faux, vu au bloc avant l’incision : comment classer ?
 - Infection nosocomiale / Effet indésirable / Affection iatrogène
+~ Allergie notée vue avant l’injection de pénicilline : quelle catégorie d’événement ?
 
 @ r61-v71-006-02
 = Avant l’incision, à quoi sert l’arrêt de toute l’équipe ? ⇒ Prévenir les erreurs évitables
@@ -27710,6 +27771,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Comment passer outre un refus parental qui met un mineur en danger ?
 ~ 15 ans, pendaison préparée, père qui veut l’emmener : que faire ?
 - Main courante / Médiation familiale / Hospitalisation libre
+~ Adolescent qui veut mourir, famille qui refuse l’hospitalisation : que fait le médecin ?
 
 @ r61-v71-015-02
 = Placement d’un mineur en service de psychiatrie : quel document préalable ? ⇒ Avis médical circonstancié
@@ -27734,12 +27796,14 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ La procédure à la demande d’un tiers concerne-t-elle un collégien ?
 ~ 17 ans, refuse l’hôpital, ses parents signent : est-ce une SDT ?
 - Oui, si le juge valide / Oui, en péril imminent / Non, sauf accord du mineur
+~ Soins psychiatriques à la demande d’un tiers : possibles à 15 ans ?
 
 @ r61-v71-015-06
 = 14 ans, IMC à 12, parents qui refusent l’hôpital : quel critère fait alerter le procureur ? ⇒ Danger vital
 ~ Quel critère permet de se passer de l’accord parental chez une anorexique ?
 ~ Pouls à 38, kaliémie à 2,4, mère qui veut rentrer : quel critère invoquer ?
 - Aménorrhée / Absentéisme / Insomnie
+~ Adolescente anorexique en hypothermie, parents opposés aux soins : quel motif de signalement ?
 
 @ r61-v71-015-07
 = Ordonnance du juge des enfants jugée injuste par la mère : quel recours ? ⇒ Appel
@@ -27752,6 +27816,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quel service départemental accueille les mineurs confiés par la justice ?
 ~ Fratrie retirée du domicile à 22 heures : quel service prend le relais ?
 - MDPH / CMP / Samu social
+~ Nourrisson confié par ordonnance judiciaire : quel service organise son accueil ?
 
 @ r61-v71-015-09
 = Enfant confié en urgence par le procureur : que reste-t-il au père et à la mère ? ⇒ Autorité parentale conservée
@@ -28079,12 +28144,14 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Combien de temps faut-il à l’utérus pour repasser derrière le pubis ?
 ~ Fond utérin à l’ombilic au premier jour : quand le perd-on à la palpation ?
 - ≈ 4 mois / ≈ 6 mois / ≈ 12 heures
+~ Quand l’utérus redevient-il pelvien chez une accouchée ?
 
 @ r61-v71-034-18
 = Hémorragie retardée après césarienne : quelle lésion artérielle embolise-t-on ? ⇒ Faux anévrisme
 ~ Quelle lésion de l’artère utérine contre-indique un curetage à l’aveugle ?
 ~ Césarienne il y a trois semaines, flot de sang, Doppler tourbillonnant : quelle lésion ?
 - Dissection aortique / Hématome du psoas / Thrombose ovarienne
+~ Saignement abondant à J20 d’une césarienne, utérus vide : quelle anomalie vasculaire ?
 
 @ r61-v71-035-03
 = Au-delà de quelle durée parle-t-on de règles prolongées ? ⇒ 8 jours

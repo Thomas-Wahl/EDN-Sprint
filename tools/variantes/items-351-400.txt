@@ -275,6 +275,7 @@ x Le délire est bien organisé ⇄ Le délire est mal organisé
 ~ Il s’agite aux urgences : que mesurer d’abord au doigt ?
 ~ Patient agité : quelle vérification en une minute ?
 - Bandelette urinaire / Alcool dans l’air expiré
+~ Homme de 60 ans agressif et en sueur au triage : quel test immédiat ?
 
 @ r61-agit-w-def
 = Agitation : définition ? ⇒ Excès d’activité motrice et psychique
@@ -385,6 +386,7 @@ x Le délire est bien organisé ⇄ Le délire est mal organisé
 = Hallucinations psychosensorielles : modalités possibles ? ⇒ Auditives ; Visuelles ; Olfactives ; Cénesthésiques
 ~ Hallucinations : quels sens peuvent être touchés ?
 ~ Percevoir sans objet : par quels canaux ?
+~ « J’entends, je vois, je sens des choses » : quelles hallucinations peut-on décrire ?
 
 @ r61-agit-y-ha2
 = Hallucinations visuelles isolées : orientation étiologique principale ? ⇒ Cause organique
@@ -838,6 +840,7 @@ x Les femmes âgées en meurent le plus ⇄ Les hommes âgés en meurent le plus
 ~ Tentative de suicide et personne pour suivre le patient : que décider ?
 ~ Suicidant isolé sans suivi possible : quelle orientation ?
 - Arrêt de travail simple / Numéro de téléphone à appeler
+~ Suicidant vivant seul, aucun rendez-vous possible cette semaine : où le soigner ?
 
 @ r61-sui-e-ret1
 = Dispositif de recontact du suicidant : rapport au suivi psychiatrique ? ⇒ Il le complète
@@ -1263,12 +1266,14 @@ x Seuls les dépressifs se suicident ⇄ On peut se suicider sans dépression
 ~ Évaluer l’urgence suicidaire : que cherche-t-on à estimer ?
 ~ Date et lieu fixés, axe U élevé : qu’est-ce que cela mesure ?
 - Soutien familial / Accès aux soins / Capacité à consentir
+~ Crise suicidaire et score RUD : que cherche-t-on sous le mot « urgence » ?
 
 @ r61-v69-353-07
 = Quel trouble psychiatrique est le plus souvent en cause dans un suicide ? ⇒ Dépression
 ~ Suicide : quelle maladie mentale dépister et traiter d’abord ?
 ~ Autopsies psychologiques : quel trouble retrouve-t-on le plus ?
 - Autisme / Hypochondrie / Anorexie
+~ Idées de mort chez un adulte : quelle maladie psychique rechercher en premier ?
 
 @ r61-v69-353-08
 = Décès par suicide : quel sexe est le plus touché ? ⇒ Hommes, trois sur quatre
@@ -1282,6 +1287,7 @@ x Seuls les dépressifs se suicident ⇄ On peut se suicider sans dépression
 ~ Père décédé par suicide : comment cet antécédent modifie-t-il l’évaluation ?
 ~ Endeuillé par suicide : quel changement pour son propre risque ?
 - Protection durable / Effet sur les femmes seules / Risque reporté après 80 ans
+~ Oncle mort par pendaison : que devient la probabilité de passage à l’acte du neveu ?
 
 @ r61-v69-353-10
 = Risque suicidaire immédiat, refus de soins, aucun proche : quel mode de soins ? ⇒ Péril imminent
@@ -1407,18 +1413,21 @@ x Seuls les dépressifs se suicident ⇄ On peut se suicider sans dépression
 ~ Évaluation d’un suicidaire : quel élément rassure ?
 ~ Quel élément social réduit le risque suicidaire ?
 - Chômage / Divorce / Détention
+~ Entouré, écouté, attendu à la maison : quel élément protecteur noter au dossier ?
 
 @ r61-v70-353-18
 = Dangerosité d’une crise suicidaire : quel élément la rend maximale ? ⇒ Arme au domicile
 ~ Évaluer la dangerosité : quel moyen létal chercher chez lui ?
 ~ Quelle possession rechercher chez un agriculteur ou un policier suicidaire ?
 - Fatigue / Antécédent d’asthme / Déménagement
+~ Chasseur aux idées noires : que faut-il faire retirer ce soir même ?
 
 @ r61-v70-353-19
 = Quel milieu fermé a un taux de suicide très élevé ? ⇒ Prison
 ~ Dans quel lieu de vie les suicides sont-ils surreprésentés ?
 ~ Quel lieu impose un dépistage suicidaire à l’entrée ?
 - Crèche / Bibliothèque / Club de sport
+~ Arrivée d’un prévenu : quel lieu multiplie les suicides ?
 
 @ r61-v70-353-20
 = Après une sortie d’hôpital psychiatrique : quelle période est la plus à risque ? ⇒ Les premières semaines
@@ -1431,12 +1440,14 @@ x Seuls les dépressifs se suicident ⇄ On peut se suicider sans dépression
 ~ Patient honteux de ses idées noires : quel ton choisir ?
 ~ Quelle posture favorise l’alliance avec un suicidaire ?
 - Autoritaire / Ironique
+~ Jeune en larmes qui avoue vouloir mourir : comment se comporter avec lui ?
 
 @ r61-v70-353-22
 = Patient suicidaire qui demande le secret absolu : que lui répondre ? ⇒ Secret levé si danger
 ~ « Jurez de ne rien dire » : quelle réponse honnête ?
 ~ Quelle limite de confidentialité annoncer à un patient suicidaire ?
 - Rien n’est dit même en danger / Compte rendu à l’employeur / Silence écrit
+~ Un suicidaire exige que sa famille ne sache rien : jusqu’où se taire ?
 
 @ r61-v70-353-23
 = Suicidaire à haut risque aux urgences : quelle surveillance ? ⇒ Rapprochée, sans objets dangereux
@@ -1480,6 +1491,7 @@ x Seuls les dépressifs se suicident ⇄ On peut se suicider sans dépression
 ~ Idées suicidaires sans plan, épouse présente : quel lieu de soins ?
 ~ Quelle prise en charge si le danger n’est pas imminent ?
 - Garde à vue / Cure thermale / Attente d’un an
+~ Crise suicidaire sans scénario, proches disponibles : comment organiser les soins ?
 
 @ r61-v70-353-30
 = Suicide de l’adolescent : quelle violence scolaire dépister ? ⇒ Harcèlement
@@ -2097,6 +2109,7 @@ x Des lactates normaux excluent toute souffrance ⇄ Des lactates normaux n’ex
 ~ Patient occlus : quelle zone palper même s’il ne s’en plaint pas ?
 ~ Quel geste clinique découvre une hernie étranglée derrière une occlusion ?
 - Recherche d’un signe de Murphy / Palpation des pouls pédieux
+~ Vomissements et arrêt des gaz : quel temps de l’examen oublie-t-on souvent ?
 
 @ r61-occ-y-pc1
 = Sonde nasogastrique dans l’occlusion : vrai ou faux ? ⇒ Vrai
@@ -2158,12 +2171,14 @@ x Elle lève une strangulation ⇄ Elle ne lève pas une strangulation
 ~ Ventre distendu et tachycardie : quel signe circulatoire inquiète ?
 ~ Quel signe vital traduit le troisième secteur ?
 - HTA / Galop / Pouls lent
+~ Troisième secteur majeur d’une occlusion : que devient la pression artérielle ?
 
 @ r61-v70-354-04
 = Occlusion fébrile avec défense : que signifie la fièvre ? ⇒ Ischémie ou perforation
 ~ Occlusion à 39 °C : quelle évolution suspecter ?
 ~ Quelle complication derrière une fièvre au cours d’une occlusion ?
 - Grippe / Gaz banals / Anxiété
+~ Occlusion du grêle, 38,9 °C, ventre défendu : que s’est-il passé ?
 
 @ r61-v70-354-05
 = Nourrisson, vomissements en jet non bilieux à 5 semaines : que palper ? ⇒ Olive pylorique
@@ -2176,6 +2191,7 @@ x Elle lève une strangulation ⇄ Elle ne lève pas une strangulation
 ~ Bébé de 3 jours, vomissement bilieux : quel délai d’exploration ?
 ~ Quelle urgence de temps pour un volvulus du grêle ?
 - Une semaine / Après 72 heures / À froid
+~ Suspicion de volvulus néonatal : combien de temps peut-on attendre avant le bloc ?
 
 @ r61-v70-354-07
 = Occlusion : quel ion vérifier avant d’incriminer un iléus ? ⇒ Potassium
@@ -2551,6 +2567,7 @@ x Elle lève une strangulation ⇄ Elle ne lève pas une strangulation
 = Associe chaque tableau de rectorragie de l’enfant à sa cause. ⇒ Fissure, allergie aux protéines du lait, invagination, Meckel, polype
 ~ Relie chaque saignement rectal de l’enfant à sa cause.
 ~ Du sang dans la couche ou les selles : pourquoi ?
+~ Enfant qui saigne par l’anus : quelle cause selon le contexte ?
 
 @ lot-355-08
 = Range ces causes : hémorragie digestive haute ou basse ? ⇒ Haute : ulcère, varices, Mallory-Weiss ; basse : diverticules, angiodysplasies, colite ischémique
@@ -2607,6 +2624,7 @@ x Un ulcère est impossible avant 10 ans ⇄ Un ulcère est possible avant 10 an
 = Associe chaque aspect endoscopique d’ulcère à sa classe de Forrest. ⇒ Ia en jet, Ib en nappe, IIa vaisseau visible, III fond propre
 ~ Ulcère qui saigne : quel stade de Forrest ?
 ~ Relie chaque aspect à sa classe.
+~ Compte rendu d’endoscopie d’un ulcère : quel Forrest pour quel aspect ?
 
 @ r61-hdig-anticoag
 = Hémorragie digestive grave sous AVK : antagonisation ? ⇒ CCP et vitamine K
@@ -3823,6 +3841,7 @@ x Le patient a très faim ⇄ Le patient n’a pas faim
 ~ Appendicite aiguë : quelle tranche d’âge est la plus touchée ?
 ~ Quel âge typique des appendicectomies ?
 - 2 à 4 ans / 60 à 80 ans / 50 à 65 ans
+~ Douleur de fosse iliaque droite : à quel âge l’appendicite est-elle la plus fréquente ?
 
 @ r61-v70-356-11
 = Obstruction appendiculaire : quel élément minéral la cause souvent ? ⇒ Stercolithe
@@ -4449,6 +4468,7 @@ x Le ventre respire normalement ⇄ Le ventre ne suit plus la respiration
 ~ Paroi rigide qui ne cède jamais : quel terme ?
 ~ Quel signe pariétal impose le bloc sans imagerie prolongée ?
 - Empâtement / Hyperesthésie / Éventration
+~ Ventre de bois : quel est le terme médical exact ?
 
 @ r61-v70-357-04
 = Ulcère perforé : quel signe à la percussion du foie ? ⇒ Disparition de la matité
@@ -4879,6 +4899,7 @@ x L’IRM ne voit pas les calculs du cholédoque ⇄ La bili-IRM voit les calcul
 = Pancréatite aiguë : défaillances d’organe signant la gravité immédiate ? ⇒ Hypotension persistante ; Créatinine élevée avec oligurie ; Hypoxémie avec polypnée
 ~ Pancréatite : quels signes montrent qu’un organe lâche ?
 ~ Tension, rein, poumon : quels signes d’une pancréatite grave ?
+~ Lipase à dix fois la normale : quels éléments font appeler le réanimateur ?
 
 @ r61-panc-y-ur2
 = Durée d’une défaillance d’organe qui définit une pancréatite aiguë grave ? ⇒ Plus de 48 heures
@@ -5289,6 +5310,7 @@ x On balaye la bouche au doigt à l’aveugle ⇄ On ne retire que ce qu’on vo
 ~ Bronchiolite : faut-il une radio ?
 ~ Bébé qui siffle en hiver : quand demander une radio du thorax ?
 - À la guérison chez tous / Avant chaque séance de kiné
+~ Nourrisson de 4 mois, premier épisode sifflant sans gravité : quelle place pour la radiographie ?
 
 @ r61-dra-o2
 = Associe chaque situation à la cible de SpO2 ⇒ Appariement cible de SpO2
@@ -6989,12 +7011,14 @@ x Le patient dort bien ⇄ La douleur empêche de dormir
 ~ Tendon d’Achille épaissi depuis 3 mois : quels examens d’abord ?
 ~ Quelle imagerie simple explore un tendon superficiel ?
 - Myélographie / Angio-IRM
+~ Coureur au tendon calcanéen douloureux : quel bilan d’imagerie initial ?
 
 @ r61-v70-361-07
 = Ligament croisé antérieur : quel examen confirme la rupture ? ⇒ IRM
 ~ Laxité antérieure du genou : quelle imagerie avant la reconstruction ?
 ~ Quel examen montre ligament et ménisques en même temps ?
 - EMG / Radiographie / Capillaroscopie
+~ Genou qui lâche après un accident de ski : quel examen montre le pivot central ?
 
 @ r61-v70-361-08
 = Radiographie du genou après torsion : quelle avulsion signe une rupture du LCA ? ⇒ Fracture de Segond
@@ -7238,6 +7262,7 @@ x Une plaque dispense l’os de consolider ⇄ L’os doit consolider malgré la
 = Complications tardives d’une prothèse articulaire ? ⇒ Descellement ; Infection hématogène ; Luxation ; Fracture périprothétique
 ~ Prothèse ancienne : que craindre ?
 ~ Des années après une prothèse de hanche : quelles complications ?
+~ Prothèse de genou posée il y a dix ans, douleur récente : quelles causes ?
 
 @ r61-prot-u2-ost1
 = Complications des ostéosynthèses ? ⇒ Infection du site opératoire ; Pseudarthrose ; Syndrome douloureux régional complexe ; Gêne liée au matériel
@@ -7381,6 +7406,7 @@ x On traite sans reprendre au bloc ⇄ Une reprise au bloc est en général néc
 ~ Sortie après prothèse de hanche : quel geste déconseiller ?
 ~ Quel mouvement quotidien luxe une prothèse posée par voie postérieure ?
 - Monter une marche / Tendre le genou / Lever le bras
+~ Prothèse de hanche opérée hier : quelle position assise proscrire ?
 
 @ r61-v70-362-07
 = Bloquer définitivement une articulation : quelle intervention ? ⇒ Arthrodèse
@@ -9692,6 +9718,7 @@ x La CPRE est systématique ⇄ La CPRE a des indications précises
 ~ FOGD d’une hématémèse : vrai ou faux ?
 x L’adrénaline seule suffit ⇄ L’adrénaline seule est insuffisante
 x L’érythromycine gêne la vision ⇄ L’érythromycine vide l’estomac
+~ Que savez-vous de l’endoscopie en urgence d’une hémorragie haute ? Vrai ou faux ?
 
 @ r61-panq-j3-mod1
 = Trouble panique : vrai ou faux ? ⇒ Vrai/Faux
@@ -9968,6 +9995,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quel dosage sanguin suit un salarié exposé au plomb ?
 ~ Exposition au plomb : que mesurer chez le travailleur ?
 - Carboxyhémoglobine / Mercure urinaire / Ferritinémie
+~ Ouvrier d’une fonderie de batteries : quel dosage de surveillance ?
 
 @ r61-frenf-i-age3
 = Jeune enfant, bras pendant après traction par la main : diagnostic ? ⇒ Pronation douloureuse
@@ -10137,11 +10165,13 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 = Complications précoces d’une fracture du fémur proximal du sujet âgé ? ⇒ Confusion ; Escarres ; Thrombose veineuse ; Anémie ; Rétention urinaire
 ~ Hanche cassée d’un aîné : que craindre les premiers jours ?
 ~ Fracture du col à 85 ans : quelles complications précoces ?
+~ Femme de 88 ans, col fémoral cassé hier : quelles complications guetter cette semaine ?
 
 @ r61-frac-e3-cpl1
 = Fracture du fémur proximal du sujet âgé : complications générales ? ⇒ Confusion ; Escarres ; Perte d’autonomie
 ~ Fracture de hanche : quelles complications hors de l’os ?
 ~ Aîné opéré de la hanche : quelles complications générales ?
+~ Séjour hospitalier après une fracture de hanche : quels dangers pour l’état général ?
 
 @ r61-occ-complic
 = Complications d’une occlusion intestinale ? ⇒ Déshydratation extracellulaire ; Ischémie intestinale ; Perforation diastatique du cæcum ; Pneumopathie d’inhalation
@@ -10255,6 +10285,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 = Vrai ou faux sur la capsulite rétractile ⇒ Diagnostic clinique ; radiographies normales
 ~ Épaule gelée : vrai ou faux ?
 ~ Épaule raide dans tous les sens : vrai ou faux ?
+~ Que savez-vous de la capsulite rétractile ? Vrai ou faux ?
 
 @ lot-367-02
 = Vrai ou faux sur l’impact de la pollution de l’air en France ? ⇒ Environ 40 000 décès par an liés aux PM2,5
@@ -11117,6 +11148,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quelle détresse dessine des ailes de papillon sur la radiographie ?
 ~ Crépitants, orthopnée, opacités autour des deux hiles : quel diagnostic ?
 - Pleurésie / Tuberculose miliaire / Atélectasie
+~ Dyspnée nocturne, cardiomégalie, lignes de Kerley : quel diagnostic évoquer ?
 
 @ r61-v71-359-05
 = Quel signe de la radiographie plaide pour un œdème cardiaque et contre un SDRA ? ⇒ Cardiomégalie
@@ -11890,6 +11922,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Où et quand obtenir la bactérie d’une ostéosynthèse infectée ?
 ~ Reprise au bloc d’une plaque suppurée : quels échantillons envoyer ?
 - Frottis nasal / Pus recueilli au lit / Urines
+~ Sepsis sur matériel d’ostéosynthèse : quel examen identifie la bactérie en cause ?
 
 @ r61-v71-362-06
 = Loges de jambe : quel écart entre diastolique et pression musculaire fait inciser ? ⇒ < 30 mmHg
@@ -11902,12 +11935,14 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quelle complication associe poumon, cerveau et conjonctives après une fracture diaphysaire ?
 ~ 22 ans, moto, fémur non fixé, désorienté le lendemain : quelle complication ?
 - Delirium tremens / Hématome sous-dural / Choc hémorragique
+~ Hypoxémie et confusion à 36 heures d’une fracture de jambe : quel diagnostic ?
 
 @ r61-v71-362-08
 = Polytraumatisé au fémur cassé : quelle décision réduit les emboles de moelle osseuse ? ⇒ Fixation précoce
 ~ Comment limiter le passage de graisse dans la circulation ?
 ~ Fracture diaphysaire à minuit, patient stable : que décide l’orthopédiste ?
 - Attente du dixième jour / Repos sans immobilisation / Héparine curative
+~ Prévenir une embolie graisseuse : que faire du fémur cassé ?
 
 @ r61-v71-362-09
 = Plaque stable infectée depuis une semaine : quel sort lui réserver ? ⇒ Le garder
@@ -11920,6 +11955,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ À quel moment un retard de consolidation change-t-il de nom ?
 ~ Fumeur, jambe cassée au printemps, trait toujours visible : quel délai fait conclure ?
 - 10 jours / 5 ans / 2 mois
+~ Pseudarthrose : à partir de quel délai emploie-t-on ce mot ?
 
 @ r61-v71-362-11
 = Syndrome des loges débutant : quelle zone de peau s’endort d’abord ? ⇒ Premier espace interdigital
@@ -12147,24 +12183,28 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quelle forme d’aiguille transporte le plus de sang d’un patient à l’autre ?
 ~ Infirmière piquée par le matériel d’une prise de sang : quel facteur aggrave ?
 - Aiguille émoussée / Agrafeuse / Ciseaux
+~ Accident d’exposition au sang : quel matériel transmet le plus de virus ?
 
 @ r61-v71-366-05
 = Boîte jaune du chariot de soins : à quel niveau la fermer ? ⇒ Trois quarts
 ~ Quel niveau maximal évite de se piquer en jetant une aiguille ?
 ~ L’étudiant force pour glisser un cathéter usagé dans la boîte : quelle limite ?
 - Au tiers / Aux neuf dixièmes / À la moitié
+~ Collecteur à aiguilles : quel remplissage maximal respecter ?
 
 @ r61-v71-366-06
 = Sérologies de contrôle d’une aide-soignante piquée : quel service les organise ? ⇒ Santé au travail
 ~ Quel service recense les accidents sanguins et vérifie les vaccins du personnel ?
 ~ Six semaines après la piqûre, l’infirmier doit refaire un bilan : à qui s’adresser ?
 - Bloc opératoire / Accueil des urgences / Service social
+~ Accident d’exposition au sang d’un soignant : qui assure le suivi à distance ?
 
 @ r61-v71-366-07
 = Projection dans l’œil d’un liquide biologique clair : lequel est sans risque de VIH ? ⇒ Urine
 ~ Quel liquide biologique clair est exclu des situations à risque de VIH ?
 ~ Poche de sonde renversée sur une main écorchée, patient séropositif : quel liquide rassure ?
 - Sperme / Liquide synovial / Pus
+~ Parmi les liquides corporels, lequel ne transmet pas le VIH ?
 
 @ r61-v71-366-08
 = Prise de sang : quel dispositif recouvre la pointe juste après usage ? ⇒ Aiguille à gaine activable

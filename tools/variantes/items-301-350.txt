@@ -41,12 +41,14 @@
 = Situation et examen de première intention : appariez. ⇒ Appariement
 ~ Côlon : quel examen dans quelle situation ?
 ~ Relie le patient au premier examen du côlon.
+~ Dépistage, symptôme ou famille à risque : quel examen colique demander ?
 
 @ r61-ccr-c-exa2
 = Rectorragies et anémie : examen ? ⇒ Coloscopie
 ~ Il saigne par l’anus et il est pâle : quel examen ?
 ~ Sang rouge et anémie : comment regarder le côlon ?
 - Dosage de l’ACE / Scanner cérébral
+~ Hémoglobine à 9 g/dL et sang dans les selles à 62 ans : quelle exploration ?
 
 @ r61-ccr-c-fdr1
 = Niveau de risque de cancer colorectal et dépistage : appariez. ⇒ Appariement
@@ -164,6 +166,7 @@
 = Facteurs diminuant le risque de cancer colorectal ? ⇒ Activité physique ; Fibres alimentaires ; Aspirine au long cours
 ~ Comment réduire son risque de cancer du côlon ?
 ~ Côlon : quels facteurs protègent ?
+~ Prévenir un cancer du côlon : quelles habitudes conseiller ?
 
 @ r61-ccr-q-fdr2
 = Maladie inflammatoire exposant au cancer colorectal ? ⇒ Rectocolite hémorragique
@@ -627,6 +630,7 @@ x Un ventre souple exclut le cancer ⇄ Un examen normal n’exclut pas le cance
 ~ Carcinome de la peau : lequel fait quoi ?
 ~ Basocellulaire et épidermoïde : tri du vrai et du faux.
 + Le soleil favorise les deux ⇄ Le soleil favorise le seul basocellulaire
+~ Que savez-vous des carcinomes de la peau ? Vrai ou faux ?
 
 @ r61-tcut-s2-nae1
 = Nævus et risque de mélanome : vrai ou faux ? ⇒ Vrai/Faux
@@ -1116,6 +1120,7 @@ x Les cabines UV préparent la peau sans risque ⇄ Les cabines UV augmentent le
 = Tumeur gastrique : caractéristique ? ⇒ Appariement
 ~ Tumeur de l’estomac : quel détail, quel type ?
 ~ Relie chaque indice à la tumeur gastrique.
+~ Compte rendu de biopsie gastrique : quel indice pour quelle tumeur ?
 
 @ r61-estm-w-bio
 = Cancer gastrique : bilan biologique avant traitement ? ⇒ NFS, albumine, bilan hépatique
@@ -2417,6 +2422,7 @@ x Une tumeur de l’os se biopsie n’importe où ⇄ La biopsie se fait en cent
 ~ CA 19-9 et cancer du pancréas : à quoi sert-il ?
 ~ Pourquoi doser le CA 19-9 avant de traiter un cancer du pancréas ?
 - Choix du protocole d’anesthésie / Datation de la tumeur
+~ Cancer du pancréas déjà prouvé : que nous apprend encore le CA 19-9 ?
 
 @ r61-tpan-d-bio2
 = CA 19-9 élevé : situation bénigne qui l’élève ? ⇒ Cholestase
@@ -4365,6 +4371,7 @@ x Une scintigraphie est faite d’emblée ⇄ Le bilan dépend du niveau de risq
 = Cancer du rein : arguments pour une forme héréditaire ? ⇒ Sujet jeune ; Tumeurs bilatérales ; Antécédents familiaux
 ~ Cancer du rein : quand penser à l’hérédité ?
 ~ Tumeur rénale : quels éléments mènent au généticien ?
+~ Carcinome rénal : quel profil justifie une consultation d’oncogénétique ?
 
 @ r61-rein-a3-kys1
 = Kyste rénal avec cloison épaisse ou bourgeon : examen suivant ? ⇒ Scanner avec classification de Bosniak
@@ -4458,6 +4465,7 @@ x Elle dissémine fréquemment la tumeur ⇄ Elle dissémine très rarement la t
 = Éléments évoquant une forme héréditaire de cancer du rein ? ⇒ Tumeurs rénales bilatérales ; Diagnostic à 35 ans ; Hémangioblastome cérébelleux
 ~ Tumeur du rein : quels indices d’une maladie génétique ?
 ~ Von Hippel-Lindau ou autre : quels indices devant un cancer rénal ?
+~ Cancer du rein et maladie de von Hippel-Lindau : quels éléments alertent ?
 
 @ r61-rein-histo
 = Associe chaque tumeur rénale à sa caractéristique. ⇒ Cellules claires, papillaire, chromophobe, oncocytome, angiomyolipome
@@ -4895,6 +4903,7 @@ x Leur retour après chirurgie est sans valeur ⇄ Leur retour après chirurgie 
 ~ Échographie : quel artefact suit une image liquidienne pure ?
 ~ Quel signe acoustique confirme un kyste rénal simple ?
 - Miroir / Image en rail
+~ Image rénale anéchogène à paroi fine : quel signe échographique la dit liquidienne ?
 
 @ r61-v70-311-25
 = Cancer du rein aujourd’hui : comment est-il surtout découvert ? ⇒ Par hasard en imagerie
@@ -5916,6 +5925,7 @@ x Le tamoxifène protège de la phlébite ⇄ Le tamoxifène augmente le risque 
 ~ Quel comportement après l’accouchement diminue le risque mammaire ?
 ~ Facteurs hormonaux : lequel réduit le risque de cancer du sein ?
 - Absence de grossesse / Ménopause après 55 ans / Pilule prolongée
+~ Cancer du sein et maternité : quelle pratique diminue le risque ?
 
 @ r61-v70-312-03
 = Cancer du sein : premier relais ganglionnaire ? ⇒ Axillaire
@@ -6820,6 +6830,7 @@ x Des globules blancs normaux écartent le diagnostic ⇄ Les globules blancs pe
 ~ Parents d’un enfant leucémique : quelle chance de guérison annoncer ?
 ~ Quel pronostic pour la leucémie lymphoblastique de l’enfant ?
 - Environ 5 % / Environ 40 % / Environ 20 %
+~ Leucémie lymphoblastique à 5 ans : combien d’enfants sur cent guérissent ?
 
 @ r61-v70-315-05
 = Leucémie aiguë : sous quel taux de plaquettes craindre l’hémorragie grave ? ⇒ Moins de 20 G/L
@@ -8846,6 +8857,7 @@ x Les AINS sont permis au 3e trimestre ⇄ Les AINS sont interdits dès 24 SA
 = Aléa thérapeutique : critères de gravité ouvrant l’ONIAM ? ⇒ DFP > 24 % ; Arrêt d’au moins 6 mois ; Troubles particulièrement graves
 ~ Accident médical sans faute : quand l’ONIAM paie-t-il ?
 ~ Aléa thérapeutique : quels seuils de gravité ?
+~ Paralysie après une opération sans faute : quels seuils ouvrent l’indemnisation nationale ?
 
 @ r61-iatr-b-err1
 = Never events médicamenteux ? ⇒ Méthotrexate oral quotidien ; Chlorure de potassium injectable ; Vincristine intrathécale
@@ -9183,6 +9195,7 @@ x L’alcool est son champ principal ⇄ Les substances psychoactives, hors alco
 = Cadres dérogatoires de prescription hors AMM ? ⇒ Accès précoce ; Accès compassionnel ; Durée limitée
 ~ Médicament pas encore autorisé : quels accès ?
 ~ Prescrire hors AMM : quels cadres officiels ?
+~ Maladie grave sans traitement commercialisé : quelles dérogations permettent de prescrire ?
 
 @ r61-presc-d-cad1
 = Prescription hors AMM : obligation ? ⇒ Motiver dans le dossier, informer
@@ -11375,6 +11388,7 @@ x Le sport augmente le besoin d’insuline ⇄ Le sport diminue le besoin d’in
 = Associe chaque durée à sa définition ⇒ No-flow : arrêt sans RCP
 ~ No-flow et low-flow : que mesurent-ils ?
 ~ Relie chaque durée à son nom.
+~ Effondrement, début du massage, reprise du pouls : comment nomme-t-on chaque intervalle ?
 
 @ r61-acr-g-ven1
 = Arrêt cardiaque de l’enfant : nombre d’insufflations initiales avant les compressions ? ⇒ 5 insufflations
@@ -11402,12 +11416,14 @@ x On masse à 60 par minute ⇄ On masse à 100-120 par minute
 ~ Cœur arrêté, personne ne masse : combien perd-on de chances à chaque minute ?
 ~ Attendre une minute de plus sans masser : quel prix pour la survie ?
 - Environ 30 % / Environ 0,1 %
+~ Pourquoi masser sans attendre : quelle perte de survie par minute écoulée ?
 
 @ r61-acr-j-ch2
 = Chaîne de survie : dernier maillon ? ⇒ Réanimation spécialisée et soins post-arrêt
 ~ Chaîne de survie : que se passe-t-il à l’hôpital, tout à la fin ?
 ~ Le cœur est reparti : quel maillon reste-t-il ?
 - Appel au 15 / Mise en position latérale
+~ Alerte, massage, choc électrique : par quoi se termine la chaîne ?
 
 @ r61-acr-m-eti1
 = Associer situation et cause d’arrêt cardiaque ⇒ Associer
@@ -12046,11 +12062,13 @@ x On masse avec les deux mains chez le nourrisson ⇄ On masse avec les doigts o
 ~ Il saigne, crâne intact : quelle pression moyenne viser ?
 ~ Hypotension permissive : quelle PAM avant de stopper le saignement ?
 - 70 à 80 mmHg / 110 à 120 mmHg
+~ Plaie de l’abdomen avant le bloc, Glasgow 15 : quelle PAM accepter ?
 
 @ r61-choc-b-hem2
 = Triade létale du choc hémorragique ? ⇒ Hypothermie ; Acidose ; Coagulopathie
 ~ Quels trois troubles s’aggravent entre eux quand on saigne beaucoup ?
 ~ Hémorragie massive : que combattre en plus du saignement ?
+~ Polytraumatisé qui saigne : quels trois troubles forment le cercle vicieux ?
 
 @ r61-choc-b-hem3
 = Transfusion massive : ratio plasma/CGR ? ⇒ 1:1 à 1:2
@@ -12363,6 +12381,7 @@ x Une diurèse normale est la règle ⇄ Une oligurie est fréquente
 ~ Débit effondré et OAP : quelle maladie chercher en premier ?
 ~ Quelle atteinte coronaire explique la plupart des chocs cardiogéniques ?
 - Extrasystoles / Bicuspidie / Hypertension artérielle pulmonaire
+~ Marbrures, crépitants, PAS à 80 mmHg : quelle cause la plus fréquente ?
 
 @ r61-v70-332-05
 = Choc hémorragique : pression systolique visée avant le contrôle du saignement ? ⇒ 80 à 90 mmHg
@@ -12388,6 +12407,7 @@ x Une diurèse normale est la règle ⇄ Une oligurie est fréquente
 ~ Anaphylaxie avec collapsus : quel soluté perfuser ?
 ~ Quel type de soluté accompagne l’adrénaline ?
 - Plasma frais / Mannitol / Glucosé à 30 %
+~ Collapsus après une piqûre de guêpe : que perfuser avec l’adrénaline ?
 
 @ r61-v70-332-09
 = Hémorragie massive : quel facteur de coagulation chute en premier ? ⇒ Fibrinogène
@@ -15053,6 +15073,7 @@ x Une bouche intacte exclut une brûlure de l’œsophage ⇄ Une bouche intacte
 = Intoxication à la cocaïne avec agitation et HTA : traitement ? ⇒ Benzodiazépines ; Refroidissement si hyperthermie ; ECG et troponine
 ~ Cocaïne, agitation et tension haute : que faire ?
 ~ Surdose de cocaïne : quels soins immédiats ?
+~ Douleur thoracique et agitation après cocaïne : quelle prise en charge ?
 
 @ r61-tox-c3-mult1
 = Charbon activé à doses répétées : indication ? ⇒ Toxiques à cycle entéro-hépatique
@@ -15163,6 +15184,7 @@ x Les médicaments sont rarement en cause ⇄ Les médicaments sont souvent en c
 = Intoxication à la cocaïne : principes du traitement ? ⇒ Benzodiazépines en première intention ; Éviter les bêtabloquants ; Rechercher une dissection aortique
 ~ Cocaïne en excès : quelles règles de traitement ?
 ~ Intoxication à la cocaïne : que faire, que ne pas faire ?
+~ Sympathomimétique en excès, type cocaïne : quels principes suivre ?
 
 @ r61-tox-h3-esm1
 = Intoxication avec QRS > 100 ms : traitement de première intention ? ⇒ Lactate ou bicarbonate de sodium molaire
@@ -15306,6 +15328,7 @@ x Les médicaments sont rarement en cause ⇄ Les médicaments sont souvent en c
 = Intoxication aux stabilisants de membrane : éléments exacts ? ⇒ QRS > 100 ms est un signe de gravité ; Bicarbonate de sodium molaire ; Surveillance scopée
 ~ Surdosage en tricycliques ou autres stabilisants de membrane : que faut-il savoir ?
 ~ Effet stabilisant de membrane : que retenir ?
+~ Tricycliques en surdosage : que savez-vous de l’ECG et du traitement ?
 
 @ r61-tox-q2-dig1
 = Intoxication digitalique : indications des anticorps antidigoxine ? ⇒ Troubles du rythme ventriculaire ; Hyperkaliémie > 5 mmol/L ; Bradycardie sévère ; Infarctus mésentérique
@@ -15334,6 +15357,7 @@ x Les médicaments sont rarement en cause ⇄ Les médicaments sont souvent en c
 = Associer chaque drogue à une manifestation évocatrice. ⇒ Appariement
 ~ Quel tableau pour quelle drogue ?
 ~ Relie chaque drogue à son signe évocateur.
+~ Jeune adulte aux urgences après une fête : quel signe trahit quelle drogue ?
 
 @ r61-tox-r3-bup1
 = Enfant ayant ingéré un comprimé de buprénorphine : conduite ? ⇒ Hospitalisation et surveillance prolongée
@@ -15797,6 +15821,7 @@ x La SpO2 baisse nettement ⇄ La SpO2 est faussement normale
 ~ Naloxone : à quel moment s’arrêter d’injecter ?
 ~ Overdose : quel but vise la naloxone titrée ?
 - Pupilles normales / Tension à 140
+~ Héroïnomane en apnée ventilé au masque : quel résultat viser avec la naloxone ?
 
 @ r61-tox-z2-sui1
 = Récidive suicidaire et suivi après intoxication : vrai ou faux ? ⇒ Vrai/Faux
@@ -15856,6 +15881,7 @@ x Parler du suicide donne l’idée ⇄ Parler du suicide ne donne pas l’idée
 ~ Antipaludique ingéré en masse : quel ion chute ?
 ~ Quel trouble ionique traduit la gravité d’une prise de chloroquine ?
 - Hyperkaliémie / Hypophosphorémie / Hyponatrémie
+~ Chloroquine avalée en grande quantité : quel électrolyte surveiller de près ?
 
 @ r61-v70-337-04
 = Intoxication à la digoxine : quel signe biologique de gravité ? ⇒ Hyperkaliémie
@@ -15869,6 +15895,7 @@ x Parler du suicide donne l’idée ⇄ Parler du suicide ne donne pas l’idée
 ~ Ecstasy en festival, malade brûlant : quelle température est critique ?
 ~ Quel seuil de température impose un refroidissement immédiat ?
 - 39 °C / 37,5 °C / 36 °C
+~ Danseur confus sous ecstasy : quelle température centrale fait craindre le décès ?
 
 @ r61-v70-337-06
 = Acidose et trou anionique très élevé, cécité : quel toxique ? ⇒ Méthanol
@@ -15887,6 +15914,7 @@ x Parler du suicide donne l’idée ⇄ Parler du suicide ne donne pas l’idée
 ~ Pupilles larges, globe urinaire, délire : quel toxidrome ?
 ~ Quel toxidrome donne datura ou belladone ?
 - Opioïde / Antabuse / Myorelaxant
+~ Baies noires avalées, pupilles dilatées, peau sèche et rouge : quel toxidrome ?
 
 @ r61-v70-337-09
 = Toxique suffocant en milieu industriel : quel gaz jaune-vert ? ⇒ Chlore
@@ -17141,6 +17169,7 @@ x Une diarrhée exclut le diagnostic ⇄ Une diarrhée peut en faire partie
 = Infarctus de type 2 : situations favorisantes ? ⇒ Anémie sévère ; Tachyarythmie rapide ; Hypoxémie
 ~ Infarctus sans artère bouchée : quelles situations ?
 ~ Le cœur manque d’oxygène sans caillot : pourquoi ?
+~ Troponine élevée, coronaires saines : quels états ont pu priver le cœur d’oxygène ?
 
 @ r61-sca-h-ang1
 = Angor stable : traitements de prévention des événements ? ⇒ Aspirine faible dose ; Statine ; Contrôle des facteurs de risque
@@ -17996,6 +18025,7 @@ x Le tabac ne joue pas avant 50 ans ⇄ Le tabac est la première cause avant 50
 = Cascade ischémique : ordre des événements ? ⇒ Défaillance énergétique
 ~ Neurone privé de sang : que se passe-t-il, dans l’ordre ?
 ~ Remets en ordre la cascade ischémique.
+~ De l’artère cérébrale bouchée à la mort neuronale : quelles étapes ?
 
 @ r61-avc-o3-fdr1
 = Associer chaque facteur de risque à l’AVC qu’il favorise ⇒ Appariement
@@ -18110,12 +18140,14 @@ x Le tabac ne joue pas avant 50 ans ⇄ Le tabac est la première cause avant 50
 ~ Thrombolyse d’un AVC : que sais-tu ?
 ~ Dissoudre un caillot cérébral : vrai ou faux ?
 + Chaque minute gagnée améliore le résultat ⇄ Le délai compte peu avant 24 h
+~ Que savez-vous de la thrombolyse cérébrale ? Vrai ou faux ?
 
 @ r61-avc-t-br2
 = Thrombolyse de l’AVC : principal risque ? ⇒ Transformation hémorragique
 ~ Dissoudre le caillot d’un AVC : que craint-on ?
 ~ Alteplase dans l’AVC : quelle complication redoutée ?
 - Surdité / Pancréatite
+~ Aggravation neurologique deux heures après l’alteplase : que craindre au scanner ?
 
 @ r61-avc-t3-fil1
 = AVC : urgence et filière de prise en charge, vrai ou faux ? ⇒ Vrai/Faux
@@ -18599,6 +18631,7 @@ x Elle ne montre pas le sang ⇄ La séquence T2* montre le sang
 ~ Vertige brutal et marche impossible : quel signe cérébelleux ?
 ~ Quel trouble de la coordination traduit un AVC postérieur ?
 - Aphasie / Anosognosie / Agraphie
+~ AVC postérieur : quel trouble fait échouer l’épreuve doigt-nez ?
 
 @ r61-v70-340-07
 = Infarctus du territoire cérébral postérieur : quel déficit visuel ? ⇒ Hémianopsie latérale homonyme
@@ -18611,6 +18644,7 @@ x Elle ne montre pas le sang ⇄ La séquence T2* montre le sang
 ~ Amaurose fugace droite : quelle artère explorer ?
 ~ Rideau noir passager sur un œil : quel vaisseau est en cause ?
 - Basilaire / Cérébelleuse / Faciale
+~ Voile noir de cinq minutes sur l’œil gauche : quelle artère imager ?
 
 @ r61-v70-340-09
 = Négligence de l’hémicorps gauche : quel hémisphère atteint ? ⇒ Droit, non dominant
@@ -18629,6 +18663,7 @@ x Elle ne montre pas le sang ⇄ La séquence T2* montre le sang
 ~ Patient qui comprend mais ne trouve que « oui » : quelle aphasie ?
 ~ Quelle aphasie suit une lésion frontale inférieure gauche ?
 - Amnésique / Transcorticale sensorielle / Progressive
+~ Discours télégraphique, ordres bien exécutés : quelle aphasie ?
 
 @ r61-v70-340-12
 = Infarctus sylvien malin : à quel moment l’œdème culmine-t-il ? ⇒ Entre J2 et J5
@@ -19265,6 +19300,7 @@ x Le sang apparaît noir ⇄ Le sang apparaît blanc
 = Délai minimal d’apparition de la xanthochromie (heures) ? ⇒ 12 heures
 ~ Combien d’heures faut-il pour que le LCR jaunisse après une hémorragie méningée ?
 ~ Ponction lombaire après céphalée explosive : quel délai attendre pour la xanthochromie ?
+~ Scanner normal, suspicion d’hémorragie méningée : combien d’heures avant la ponction lombaire ?
 
 @ r61-hmen-y-tt1
 = Nimodipine dans l’hémorragie méningée anévrismale : vrai ou faux ? ⇒ Vrai
@@ -22006,12 +22042,14 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 ~ Malaise d’un bébé : que sais-tu ?
 ~ BRUE : vrai ou faux ?
 + Un changement de couleur est possible ⇄ Une fièvre est la règle
+~ Que savez-vous des malaises brefs du nourrisson ? Vrai ou faux ?
 
 @ r61-mgn-m-def2
 = Que signifie BRUE ? ⇒ Événement bref résolutif inexpliqué
 ~ BRUE : que cachent ces quatre lettres ?
 ~ Bébé bleu quelques secondes puis normal, sans cause : quel terme ?
 - Bactériémie / Bronchite
+~ « BRUE » écrit au dossier d’un bébé : quel sens donner au sigle ?
 
 @ r61-mgn-malaise-definition
 = Définition du malaise grave du nourrisson ? ⇒ Événement brutal inquiétant pour l’entourage
@@ -22476,6 +22514,7 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 = Cathéter sus-pubien : contre-indications ? ⇒ Troubles de l’hémostase non corrigés ; Tumeur de vessie ; Absence de globe vésical
 ~ Drainer la vessie par le ventre : dans quels cas est-ce interdit ?
 ~ Cathéter sus-pubien : quand s’abstenir ?
+~ Rétention aiguë, sondage impossible : quand renoncer à la voie sus-pubienne ?
 
 @ r61-rau-g-anu1
 = Absence de mictions, échographie : vessie pleine de 900 mL. Diagnostic ? ⇒ Rétention aiguë d’urine
@@ -22559,6 +22598,7 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 ~ Drainer une vessie : que sais-tu ?
 ~ Sonde ou cathéter pour une RAU : vrai ou faux ?
 + Une hématurie interdit le cathéter sus-pubien ⇄ Une prostatite interdit le cathéter sus-pubien
+~ Que savez-vous du drainage d’un globe vésical ? Vrai ou faux ?
 
 @ r61-rau-s-clin1
 = RAU : description du globe vésical à l’examen ? ⇒ Masse hypogastrique tendue mate
@@ -23267,6 +23307,7 @@ x Il s’arrête en bloquant la sonde ⇄ Il cède en quelques jours avec compen
 = Signes ECG d’hyperkaliémie ? ⇒ Ondes T pointues ; Allongement du PR ; QRS élargis ; Bradycardie
 ~ Trop de potassium : que voit-on sur l’ECG ?
 ~ Hyperkaliémie : quelles modifications successives du tracé ?
+~ Kaliémie à 7,2 mmol/L : quelles anomalies attendre sur le tracé ?
 
 @ r61-ira-y-ur3
 = Indications d’épuration extrarénale en urgence au cours d’une IRA : vrai ou faux ? ⇒ Vrai
@@ -23349,6 +23390,7 @@ x L’iode est formellement interdit ⇄ L’iode reste possible si l’examen e
 ~ Ascite réfractaire et IRA sans protéinurie : quel syndrome ?
 ~ Quelle IRA du cirrhotique répond à la terlipressine ?
 - Hémolytique / Néphritique / Tubulaire proximal
+~ Cirrhose sans choc ni néphrotoxique, IRA malgré l’albumine : quel syndrome évoquer ?
 
 @ r61-v70-348-07
 = IRA sous IEC en cas de déshydratation : quelle artériole est dilatée ? ⇒ Efférente
@@ -23375,6 +23417,7 @@ x L’iode est formellement interdit ⇄ L’iode reste possible si l’examen e
 ~ Urée très haute et confusion : quelle complication impose l’épuration ?
 ~ Quelle atteinte du cerveau est une indication de dialyse en urgence ?
 - Lipothymie / Crampe / Insomnie passagère
+~ Urémique devenu confus avec astérixis : quelle indication de dialyse ?
 
 @ r61-v70-348-11
 = Acidose et IRA : sous quel pH discuter la dialyse ? ⇒ 7,15
@@ -23767,6 +23810,7 @@ x L’iode est formellement interdit ⇄ L’iode reste possible si l’examen e
 ~ Nodule rouge percé d’un bourbillon : quel nom ?
 ~ Infection profonde d’un poil : quelle lésion ?
 - Hidradénite / Chancre
+~ Nuque d’un jeune homme : nodule centré par un poil, du pus en sort. Quel diagnostic ?
 
 @ r61-pmol-q2-def1
 = Infection des parties molles et définition : appariez. ⇒ Appariement
@@ -26336,6 +26380,7 @@ x La cible tensionnelle est de 160/90 ⇄ La cible tensionnelle est inférieure 
 ~ L’analyse en ITT : vrai ou faux ?
 x Les perdus de vue sont exclus ⇄ Les perdus de vue sont analysés
 x Elle convient seule à la non-infériorité ⇄ La non-infériorité ajoute une analyse per protocole
+~ Patients perdus de vue ou changés de bras : que devient l’ITT, vrai ou faux ?
 
 @ r61-mye-s2-rx1
 = Imagerie des lésions osseuses du myélome : vrai ou faux ? ⇒ Vrai/Faux
@@ -26350,6 +26395,7 @@ x Les phosphatases alcalines sont élevées en règle ⇄ Les phosphatases alcal
 ~ Opérer un patient sous antiplaquettaire : vrai ou faux ?
 + Un stent récent fait reporter la chirurgie ⇄ Un stent récent fait doubler les doses
 + La neurochirurgie fait arrêter l’aspirine ⇄ La cataracte fait arrêter l’aspirine
+~ Que faire des antiagrégants avant le bloc ? Vrai ou faux ?
 
 @ r61-anaph-s2-brad1
 = Angiœdème bradykinique : vrai ou faux ? ⇒ Vrai/Faux
@@ -27738,6 +27784,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Fin d’un cycle d’ETP : que vérifie-t-on chez le patient ?
 ~ Éducation thérapeutique : sur quoi porte le bilan individuel ?
 - Niveau scolaire du patient / Assiduité des soignants / Revenus du foyer
+~ Dernière séance d’un programme d’ETP : que mesure-t-on chez la personne ?
 
 @ r61-tpan-c-sig3
 = Ictère et grosse vésicule palpable : orientation ? ⇒ Obstacle tumoral bas
@@ -27750,6 +27797,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Aspirine après infarctus : quand l’arrêter avant d’opérer ?
 ~ Coronarien sous aspirine à opérer : quel cas justifie l’arrêt ?
 - Chirurgie sous anesthésie locale / Coloscopie diagnostique / Chirurgie dermatologique
+~ Coronarien stenté depuis trois ans : pour quelle opération suspendre l’aspirine ?
 
 @ lot-314-01
 = Principal type histologique des tumeurs de vessie ? ⇒ Carcinome urothélial
@@ -27936,6 +27984,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Examens biologiques de première intention dans une pré-éclampsie ? ⇒ Plaquettes ; ASAT et ALAT ; LDH ; Créatinine
 ~ Prééclampsie : quelle prise de sang ?
 ~ HTA et protéinurie à 30 SA : que doser sans attendre ?
+~ Enceinte à 160/110 mmHg avec bandelette positive : quel bilan sanguin ?
 
 @ lot-307-06
 = Cancers les plus souvent responsables de métastases osseuses ? ⇒ Sein ; Prostate ; Poumon ; Rein ; Thyroïde
@@ -28657,6 +28706,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Terrains à risque d’infection grave des parties molles ? ⇒ Diabète ; Corticothérapie au long cours ; Toxicomanie intraveineuse ; Artériopathie
 ~ Quels patients font des infections cutanées graves ?
 ~ Infection des parties molles : quels terrains la rendent sévère ?
+~ Fasciite nécrosante : quels antécédents la favorisent ?
 
 @ r61-iatr-prevention-circuit
 = Mesures de prévention des dysfonctionnements du circuit du médicament ? ⇒ Prescription informatisée ; Conciliation médicamenteuse ; Règle des 5 B ; Double vérification des médicaments à haut risque
@@ -29815,11 +29865,13 @@ x La dilution est faible ⇄ La dilution est extrême
 = Insuffisance rénale aiguë : mécanisme ? ⇒ Appariement
 ~ IRA : quel type pour chaque mécanisme ?
 ~ Relie chaque mécanisme au type d’insuffisance rénale aiguë.
+~ Créatinine qui grimpe : quel type d’IRA derrière quel mécanisme ?
 
 @ r61-mb-e3-dia2
 = Déplacement fracturaire et définition : appariez. ⇒ Appariement
 ~ Radio d’une fracture : que désigne chaque déplacement ?
 ~ Relie chaque terme de déplacement osseux à son sens.
+~ Fragments osseux déplacés à la radio : quel mot pour quel déplacement ?
 
 @ r61-mye-d3-crab1
 = Critère CRAB et seuil : appariez. ⇒ Appariement
@@ -30414,11 +30466,13 @@ x La dilution est faible ⇄ La dilution est extrême
 = Classez chaque facteur : risque ou protection vis-à-vis du cancer ovarien ? ⇒ Risque : mutation BRCA1
 ~ Cancer de l’ovaire : ce facteur protège-t-il ou expose-t-il ?
 ~ Trie ces facteurs du cancer ovarien : risque ou protection.
+~ Quels éléments font monter ou baisser la probabilité d’un cancer ovarien ?
 
 @ lot-322-11
 = Classez chaque traitement : habituellement poursuivi ou suspendu avant une chirurgie ? ⇒ Bêtabloquant → poursuivi
 ~ Avant une opération : garder ou arrêter chaque traitement ?
 ~ Traitement chronique et chirurgie : trie ce qui se poursuit et se suspend.
+~ Prothèse de hanche dans dix jours : quels comprimés garder, lesquels suspendre ?
 
 @ r61-mb-complic
 = Range chaque complication : immédiate ou secondaire-tardive ? ⇒ Immédiate : vasculaire, nerveuse, ouverture ; tardive : pseudarthrose, cal vicieux
@@ -30614,6 +30668,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Ordonnez les étapes de la prise en charge médicamenteuse à l’hôpital. ⇒ Prescription médicale
 ~ Prise en charge médicamenteuse : quelles étapes jusqu’au patient ?
 ~ À l’hôpital, ordonne le parcours d’un médicament prescrit.
+~ De l’ordonnance au lit du malade : quelles étapes pour le médicament ?
 
 @ r61-etpo-i-def1
 = Éducation thérapeutique : étapes ? ⇒ Bilan éducatif partagé
@@ -33431,6 +33486,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel carcinome reste local tout en rongeant les tissus ?
 ~ Papule perlée de la tempe avec petits vaisseaux, depuis deux ans : quel cancer ?
 - Angiosarcome / Lymphome B / Sarcome d’Ewing
+~ Retraité, petite lésion perlée de l’aile du nez qui s’étend lentement : quel cancer ?
 
 @ r61-v71-334-11
 = Quel poison des fumées, outre le CO, fait monter les lactates au-dessus de 8 ? ⇒ Cyanure
@@ -33594,6 +33650,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel sexe domine dans le cancer du rein, et de combien ?
 ~ Registre : 60 cancers du rein. Quel rapport hommes-femmes attendre ?
 - Cinq fois / Vingt fois / Cent fois
+~ Cancer du rein : quel est le sex-ratio en France ?
 
 @ r61-v71-311-32
 = Quel stade T a une tumeur rénale de moins de 4 cm limitée au rein ? ⇒ T1a
@@ -33612,6 +33669,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Comment découvre-t-on la plupart des cancers du rein aujourd’hui ?
 ~ Échographie pour calculs biliaires, nodule du rein gauche : quelle circonstance de découverte ?
 - Par le dépistage organisé / Par un dosage / Par une colique
+~ Cancer du rein sans symptôme : comment l’a-t-on trouvé le plus souvent ?
 
 @ r61-v71-311-35
 = Pourquoi l’antécédent lointain de néphrectomie compte-t-il encore ? ⇒ Plus de dix ans
@@ -34535,6 +34593,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quelle maladie bénigne allume les ganglions du médiastin au TEP ?
 ~ TEP très positif du médiastin, biopsie : granulomes sans nécrose. Quelle maladie ?
 - Silicose / Histoplasmose / Maladie de Castleman
+~ Ganglions hilaires symétriques, arthrite des chevilles : quelle affection imite un lymphome ?
 
 @ r61-v71-340-38
 = Quelle zone la thrombectomie cherche-t-elle à sauver ? ⇒ Pénombre
@@ -35779,12 +35838,14 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quelle origine d’arrêt fait chercher tout de suite un défibrillateur ?
 ~ 12 ans, tombe d’un coup pendant un match, sans pouls : quelle origine ?
 - Métabolique / Infectieuse / Allergique
+~ Adolescent sportif en arrêt soudain, sans détresse préalable : quelle cause supposer ?
 
 @ r61-v71-331-18
 = Bébé de 3 mois découvert inanimé dans son berceau : quel cadre diagnostique ? ⇒ Mort inattendue
 ~ Quelle tragédie le couchage sur le dos a-t-elle fait reculer ?
 ~ 10 semaines, retrouvé sans vie sur le ventre au petit matin : quel cadre ?
 - Trouble du sommeil bénin / Malaise vagal / Spasme du sanglot
+~ Nourrisson sans vie au réveil, aucun signe la veille : comment nomme-t-on ce drame ?
 
 @ r61-v71-331-19
 = Quel accident mortel les barrières et alarmes de bassin préviennent-elles ? ⇒ Noyade
@@ -35798,12 +35859,14 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quelle part des arrêts de l’enfant relève d’un défibrillateur ?
 ~ L’équipe pose les électrodes sur un enfant de 4 ans : quelle chance de rythme choquable ?
 - Environ 40 % / Plus de 60 % / Près de 75 %
+~ Enfant en arrêt : quelle part de rythmes choquables sur le premier tracé ?
 
 @ r61-v71-331-21
 = Mort subite du jeune athlète : quel type de cardiomyopathie domine ? ⇒ Hypertrophique
 ~ Septum épais et syncope d’effort : quelle cardiomyopathie ?
 ~ Basketteur de 17 ans, syncope à l’effort, ECG très anormal : quelle cardiomyopathie ?
 - Du péripartum / Rythmique / Toxique
+~ Souffle systolique majoré debout chez un jeune sportif : quelle cardiomyopathie ?
 
 @ r61-v71-331-22
 = Arrêt de l’enfant hors de l’hôpital : quel ordre de grandeur pour la survie ? ⇒ 5 à 10 %
@@ -36066,6 +36129,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel taux déclenche une transfusion préventive de plaquettes en hématologie ?
 ~ Leucémie en induction, apyrétique, 9 G/L ce matin : quel seuil est franchi ?
 - 40 G/L / 60 G/L / 150 G/L
+~ Seuil prophylactique plaquettaire en aplasie : quelle valeur ?
 
 @ r61-v71-329-10
 = Voie centrale échoguidée à poser : quel minimum de plaquettes ? ⇒ 20 G/L
@@ -36078,6 +36142,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel taux viser quand un thrombopénique perd du sang ?
 ~ Épistaxis incoercible sous chimiothérapie, 15 G/L : au-dessus de quel taux remonter ?
 - 2 G/L / 8 G/L / 300 G/L
+~ Hémorragie digestive chez un leucémique : quelle cible plaquettaire ?
 
 @ r61-v71-329-12
 = PTT, 12 G/L de plaquettes, aucun saignement : que penser d’une transfusion plaquettaire ? ⇒ Contre-indiquée sauf hémorragie grave
@@ -36198,6 +36263,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Que prescrire en induction de leucémie quand la numération tombe sous 10 G/L ?
 ~ J10 de chimiothérapie, gencives nettes, 7 G/L au contrôle : que faire ?
 - Perfusion de fer / Plasma frais congelé / Corticoïde seul
+~ Thrombopénie à 5 G/L en cours d’induction, sans saignement : quelle prescription ?
 
 @ r61-v71-336-03
 = Il tremble mais parle et déglutit : que donner contre 0,55 g/L ? ⇒ 15 g de sucre à avaler
@@ -36609,6 +36675,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quelle association corrige un INR en quelques minutes ?
 ~ Coma sous fluindione, hyperdensité temporale, INR à 4,8 : que perfuser ?
 - Fibrinogène et acide folique / Andexanet et zinc / Protamine et fer
+~ Hémorragie cérébrale sous AVK : que perfuser sans attendre ?
 
 @ r61-v71-340-41
 = 82 ans, deuxième saignement lobaire : que chercher sur les séquences T2* ? ⇒ Microsaignements corticaux
@@ -36621,12 +36688,14 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel stupéfiant sympathomimétique fait saigner le cerveau ?
 ~ Trader de 35 ans, 220/120 mmHg, hyperdensité capsulaire : quel toxique rechercher ?
 - Kétamine / GHB / Méthadone
+~ Hématome cérébral du sujet jeune sans malformation : quelle drogue suspecter ?
 
 @ r61-v71-340-43
 = Saignement cérébral vu à deux heures, 190/100 : quelle systolique viser ? ⇒ 140 mmHg
 ~ Quelle cible de systolique limite l’expansion d’un hématome ?
 ~ Nicardipine en route pour une hémorragie du thalamus : quelle systolique atteindre ?
 - 100 mmHg / 160 mmHg / 200 mmHg
+~ Hémorragie intracérébrale récente : quel objectif de pression systolique ?
 
 @ r61-v71-340-44
 = Déviation des yeux et hémiplégie, saignement profond : quel noyau est le plus souvent touché ? ⇒ Putamen
@@ -36714,6 +36783,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel autre terme désigne un saignement entre l’utérus et les cotylédons ?
 ~ Ceinture de sécurité, choc abdominal à 30 SA, douleur vive : quel accident redouter ?
 - Rupture du cordon / Insertion basse / Mort in utero isolée
+~ Hématome rétroplacentaire : quel est son autre nom ?
 
 @ r61-v71-344-38
 = Haptoglobine effondrée, ALAT à 8 N à 34 SA, HTA : quel syndrome ? ⇒ HELLP syndrome
@@ -36727,12 +36797,14 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quelle complication respiratoire guette une prééclamptique trop perfusée ?
 ~ Césarienne pour HTA sévère, orthopnée au réveil, crépitants : quelle complication ?
 - Atélectasie simple / Choc anaphylactique / Asthme
+~ Prééclampsie sévère et remplissage généreux : quel accident pulmonaire ?
 
 @ r61-v71-344-40
 = Deux grossesses avec HTA et protéinurie : quel risque surveiller après 50 ans ? ⇒ Maladie cardiovasculaire
 ~ Quel risque tardif impose un suivi tensionnel à vie après une maladie placentaire ?
 ~ Bilan à 45 ans, deux prématurés pour HTA sévère : quel risque chiffrer ?
 - Asthme tardif / Cancer de l’ovaire / Glaucome
+~ Ancienne prééclamptique : de quoi risque-t-elle davantage de mourir à long terme ?
 
 @ r61-v71-344-41
 = Main posée sur le ventre lors d’un hématome rétroplacentaire : comment est l’utérus ? ⇒ Dur en permanence
@@ -36746,6 +36818,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quels fragments d’hématies traduisent une microangiopathie ?
 ~ Barre épigastrique, plaquettes à 55 G/L, hémoglobine en chute : que chercher au frottis ?
 - Elliptocytes / Blastes / Rouleaux érythrocytaires
+~ HELLP syndrome : quelle anomalie des hématies au microscope ?
 
 @ r61-v71-344-43
 = Éclampsie avec cécité brutale, hypersignaux occipitaux : quel syndrome ? ⇒ PRES
@@ -36758,6 +36831,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quelle période du post-partum reste exposée aux convulsions ?
 ~ Rentrée chez elle à J4, céphalées et mouches volantes : est-ce encore possible ?
 - Plusieurs semaines avant la conception / Seulement au premier trimestre / Uniquement en salle de naissance
+~ Éclampsie et naissance : pendant combien de temps reste-t-elle possible ensuite ?
 
 @ r61-v71-344-45
 = Barre épigastrique à 33 SA : quelles anomalies biologiques associées chercher ? ⇒ Hémolyse, cytolyse, thrombopénie

@@ -971,12 +971,14 @@ x Une primo-infection par le VIH est hors de cause ⇄ Une primo-infection par l
 ~ Nerf abducens droit atteint : dans quel regard voit-on le plus double ?
 ~ Où l’écart entre les images est-il maximal si le VI droit est paralysé ?
 - Regard de près / Regard droit devant
+~ Œil droit qui ne va plus en dehors : où les images s’écartent-elles le plus ?
 
 @ r61-dipl-c-vi4
 = Paralysie du VI : position compensatrice de la tête ? ⇒ Tournée vers le côté atteint
 ~ Nerf abducens atteint : comment le patient place-t-il sa tête ?
 ~ Quelle posture de tête compense une paralysie du VI ?
 - Rejetée en arrière / Penchée vers le côté atteint
+~ Torticolis apparu avec une diplopie horizontale par paralysie du VI : quelle position de tête ?
 
 @ r61-dipl-d-iii1
 = Compression du III : pourquoi la pupille est-elle atteinte tôt ? ⇒ Fibres parasympathiques périphériques
@@ -3145,6 +3147,7 @@ x L’arrêt du traitement est libre après 1 mois sans crise ⇄ L’arrêt se 
 ~ Convulsion à {0,3-0,4} g/L de glycémie : quelle est la nature de la crise ?
 ~ Convulsion causée par un manque de sucre : comment la classer ?
 - Crise psychogène / Syncope convulsivante
+~ Diabétique sous insuline, glycémie à 0,3 g/L, convulsion : comment qualifier cette crise ?
 
 @ r61-epi-d-diff1
 = Syncope : mouvements possibles pendant la perte de connaissance ? ⇒ Quelques secousses brèves
@@ -3169,6 +3172,7 @@ x L’arrêt du traitement est libre après 1 mois sans crise ⇄ L’arrêt se 
 ~ Que se passe-t-il dans le cerveau pendant une crise d’épilepsie ?
 ~ Crise d’épilepsie : que font les neurones ?
 - Ils s’arrêtent de décharger / Ils meurent brutalement
+~ Quel phénomène électrique cortical est à l’origine d’une crise d’épilepsie ?
 
 @ r61-epi-d-ndef2
 = Convulsion pendant une hypoglycémie à 0,3 g/L : qualification ? ⇒ Crise symptomatique aiguë
@@ -3532,6 +3536,7 @@ x Un traitement de fond est commencé ⇄ Aucun traitement de fond n’est comme
 ~ Convulsion fébrile simple : quel retentissement sur la scolarité ?
 ~ Crise fébrile brève et généralisée : quel retard de développement attendre ?
 - Troubles de l’attention / Perte de la marche / Surdité
+~ « Sera-t-il en retard à l’école ? » après une convulsion fébrile simple : quel risque ?
 
 @ r61-v69-105-03
 = Crise tonicoclonique : que mettre dans la bouche ? ⇒ Rien
@@ -3630,6 +3635,7 @@ x Un traitement de fond est commencé ⇄ Aucun traitement de fond n’est comme
 ~ Crise avec fièvre : quelle tranche d’âge typique ?
 ~ Quel âge définit la crise fébrile de l’enfant ?
 - 1 à 4 semaines / 8 à 14 ans / Après 15 ans
+~ Convulsion à 39 °C : à quel âge ce diagnostic reste-t-il plausible ?
 
 @ r61-v70-105-16
 = État de mal : combien de doses de benzodiazépine avant l’étape suivante ? ⇒ 2
@@ -6063,6 +6069,7 @@ x La plupart des nourrissons font leurs nuits à 1 mois ⇄ Les nuits complètes
 = Trouble du sommeil et exemple : appariez. ⇒ Appariement
 ~ Trop peu, trop, ou mal dormir : relie à l’exemple.
 ~ Quel trouble du sommeil derrière chaque plainte ?
+~ Insomnie, hypersomnie, parasomnie : quel exemple pour chacune ?
 
 @ r61-somm-o-def2
 = Insomnie chronique : prévalence chez l’adulte ? ⇒ 15 à 20 %
@@ -6081,6 +6088,7 @@ x La plupart des nourrissons font leurs nuits à 1 mois ⇄ Les nuits complètes
 = Insomnie : maladies somatiques ou psychiatriques en cause ? ⇒ Pathologie psychiatrique ; Insuffisance cardiaque ; Trouble du rythme circadien
 ~ Il dort mal : quelles maladies peuvent l’expliquer ?
 ~ Insomnie : quelles causes médicales ?
+~ Nuits hachées depuis des mois : quelles affections rechercher ?
 
 @ r61-somm-parasomnies
 = Parasomnie du sommeil lent profond ou du sommeil paradoxal ? ⇒ Lent profond : somnambulisme, terreurs ; paradoxal : cauchemars
@@ -6277,6 +6285,7 @@ x La plupart des nourrissons font leurs nuits à 1 mois ⇄ Les nuits complètes
 ~ À quel moment de la nuit dort-on le plus profondément ?
 ~ Terreurs nocturnes : dans quelle partie de la nuit surviennent-elles ?
 - Dernière heure / Toute la nuit / Sieste seule
+~ Somnambulisme : à quel moment du sommeil s’attendre aux épisodes ?
 
 @ r61-v70-110-02
 = Score de sévérité de l’insomnie en 7 questions : lequel ? ⇒ ISI
@@ -6680,6 +6689,7 @@ x Percer les boutons accélère la guérison ⇄ Percer les boutons laisse des c
 = Pemphigoïde bulleuse : aspect typique ? ⇒ Bulles tendues ; Placards urticariens ; Prurit
 ~ Pemphigoïde bulleuse : que voit-on sur la peau ?
 ~ Sujet âgé couvert de cloques : quel aspect pour une pemphigoïde ?
+~ Homme de 82 ans, démangeaisons depuis des semaines puis cloques : que montre la peau ?
 
 @ r61-dbai-f-bio1
 = Dermatose bulleuse : moment idéal des biopsies ? ⇒ Avant tout immunosuppresseur
@@ -6711,6 +6721,7 @@ x Percer les boutons accélère la guérison ⇄ Percer les boutons laisse des c
 = Signe de Nikolsky positif : dermatoses évoquées ? ⇒ Syndrome de Lyell ; Pemphigus vulgaire ; Épidermolyse staphylococcique
 ~ La peau se décolle au frottement : quelles maladies ?
 ~ Nikolsky présent : à quoi penser ?
+~ La peau saine glisse sous le doigt : quels diagnostics discuter ?
 
 @ r61-dbai-l3-ac1
 = Pemphigus : cible des autoanticorps ? ⇒ Desmogléines des desmosomes
@@ -9173,12 +9184,14 @@ x Il faut masser les rougeurs ⇄ Masser une rougeur aggrave la peau
 ~ Os fragile : quel exercice évite de tomber ?
 ~ Tai-chi et ostéoporose : que travaille-t-on ?
 - Cyclisme en salle / Musculation des bras
+~ Ostéoporose et chutes répétées : quelle rééducation prescrire ?
 
 @ r61-osp-e-poids1
 = Ostéoporose : objectif pondéral ? ⇒ Éviter la maigreur
 ~ Os fragile et balance : quel conseil ?
 ~ Ostéoporose : que recommander pour le poids ?
 - Descendre sous 19 kg/m² / Jeûner un jour par semaine
+~ IMC à 18 chez une ostéoporotique : quel conseil lui donner ?
 
 @ r61-osp-f-def1
 = Fracture par fragilité : définition du traumatisme en cause ? ⇒ Faible énergie, chute de sa hauteur
@@ -9471,6 +9484,7 @@ x Le calcium seul remplace le traitement de fond ⇄ Calcium et vitamine D ne so
 ~ Marche ou natation : laquelle renforce l’os ?
 ~ Quel exercice conseiller contre la perte osseuse ?
 - Yoga allongé / Aquagym / Relaxation
+~ Nageuse assidue mais ostéoporotique : quel type d’effort lui ajouter ?
 
 @ r61-v70-128-04
 = Bisphosphonate oral : que faire après la prise pendant 30 minutes ? ⇒ Rester debout ou assis
@@ -9521,6 +9535,7 @@ x Le calcium seul remplace le traitement de fond ⇄ Calcium et vitamine D ne so
 ~ Quel taux de 25-OH vitamine D viser chez l’ostéoporotique ?
 ~ Avant un bisphosphonate, quel seuil de vitamine D atteindre ?
 - > 10 ng/mL / > 15 ng/mL / > 200 ng/mL
+~ Supplémentation avant traitement d’une ostéoporose : quel taux de 25-OH-D attendre ?
 
 @ r61-v70-128-12
 = Romosozumab : quel antécédent le contre-indique ? ⇒ Infarctus ou AVC
@@ -9719,6 +9734,7 @@ x Le calcium seul remplace le traitement de fond ⇄ Calcium et vitamine D ne so
 = Indice et diagnostic différentiel de l’arthrose : appariez. ⇒ Appariement
 ~ Fausse arthrose : que suggère chaque indice ?
 ~ Relie chaque indice à une autre maladie que l’arthrose.
+~ Douleur articulaire du sujet âgé : quel indice écarte l’arthrose, pour quel diagnostic ?
 
 @ r61-arth-h3-diag1
 = Associer chaque arthrose à son signe typique ⇒ Appariement
@@ -9850,6 +9866,7 @@ x Le calcium seul remplace le traitement de fond ⇄ Calcium et vitamine D ne so
 = Associer chaque localisation arthrosique à un diagnostic différentiel. ⇒ Appariement
 ~ Relie chaque arthrose à la maladie qui lui ressemble.
 ~ Hanche, genou, main : quel piège diagnostique ?
+~ Douleur prise à tort pour de l’arthrose : quelle autre cause selon le siège ?
 
 @ r61-v70-129-01
 = Coxarthrose débutante postérieure : quelle incidence la montre ? ⇒ Faux profil de Lequesne
@@ -10443,6 +10460,7 @@ x Elle se limite aux maladies ⇄ Elle inclut l’autonomie et l’entourage
 = Marche : cause ? ⇒ Appariement
 ~ Façon de marcher : quelle lésion derrière ?
 ~ Relie chaque démarche à sa cause.
+~ Regarder un patient marcher : quelle anomalie, quelle atteinte ?
 
 @ r61-tme-troubles-age
 = Quelles causes de trouble de la marche sont fréquentes chez le sujet âgé ? ⇒ Atteinte sous-cortico-frontale vasculaire ; Hydrocéphalie à pression normale ; Syndrome parkinsonien iatrogène ; Myélopathie cervicarthrosique
@@ -10555,11 +10573,13 @@ x Elle se limite aux maladies ⇄ Elle inclut l’autonomie et l’entourage
 = Maladie à corps de Lewy : arguments ? ⇒ Hallucinations visuelles ; Fluctuations cognitives ; Troubles du sommeil paradoxal
 ~ Quels signes font penser aux corps de Lewy ?
 ~ Démence avec Parkinson : quels indices en plus ?
+~ Quels symptômes différencient les corps de Lewy d’une maladie d’Alzheimer ?
 
 @ r61-tnc-c-eti2
 = Classez ces causes de démence par fréquence. ⇒ Maladie d’Alzheimer
 ~ Démences : de la plus à la moins fréquente ?
 ~ Causes de démence : range-les de la plus courante à la plus rare.
+~ Quelles causes de démence rencontre-t-on le plus, puis le moins ?
 
 @ r61-tnc-c-pec1
 = Anticholinestérasiques : statut de remboursement, vrai ou faux ? ⇒ Vrai/Faux
@@ -11621,6 +11641,7 @@ x Une image normale prouve qu’elle est inventée ⇄ Une image normale n’exc
 = Gabapentinoïdes : précautions d’emploi ? ⇒ Adapter à la fonction rénale ; Titration progressive ; Risque de mésusage
 ~ Prégabaline : quelles précautions ?
 ~ Prescrire un gabapentinoïde : à quoi faire attention ?
+~ Prégabaline chez un sujet de 80 ans : quelles mesures de prudence ?
 
 @ r61-alg-g3-p21
 = Codéine : population à risque de toxicité morphinique ? ⇒ Métaboliseurs ultrarapides du CYP2D6
@@ -11688,11 +11709,13 @@ x Une image normale prouve qu’elle est inventée ⇄ Une image normale n’exc
 = Douleur neuropathique : traitements de première ligne ? ⇒ Gabapentine ou prégabaline ; Duloxétine ; Amitriptyline
 ~ Douleur neuropathique : que prescrire d’abord ?
 ~ DN4 à {5-8} : quels médicaments en premier ?
+~ Brûlures et décharges après un zona : quels médicaments proposer en premier ?
 
 @ r61-alg-nefopam
 = Contre-indications du néfopam ? ⇒ Glaucome à angle fermé ; Rétention urinaire sur adénome ; Épilepsie
 ~ À qui ne pas donner de néfopam ?
 ~ Néfopam : quelles situations l’interdisent ?
+~ Néfopam en postopératoire : quels antécédents rechercher avant la perfusion ?
 
 @ r61-alg-nocic
 = Traitement d’une douleur nociceptive : vrai ou faux ? ⇒ Selon l’intensité, horaires fixes, voie orale, interdoses
@@ -13809,6 +13832,7 @@ x Le vaccin ROR provoque l’autisme ⇄ Le vaccin ROR ne provoque pas l’autis
 = Splénectomie programmée : prévention infectieuse ? ⇒ Vaccins au moins 2 semaines avant ; Schéma pneumococcique renforcé ; Antibioprophylaxie par pénicilline ; Éducation sur la fièvre
 ~ Rate à enlever dans un mois : comment prévenir les infections ?
 ~ Quelles précautions autour d’une ablation de la rate ?
+~ Rate à retirer pour une anémie hémolytique : quelles mesures anti-infectieuses ?
 
 @ r61-vacc-o-asp2
 = Asplénie : germes responsables d’infections graves ? ⇒ Pneumocoque ; Méningocoque ; Haemophilus influenzae b
@@ -14806,6 +14830,7 @@ x Un antibiotique est donné dès le premier jour ⇄ On commence par un traitem
 ~ L’enfant a le nez qui coule : quel germe surtout ?
 ~ Rhume banal de l’enfant : quel responsable ?
 - Bordetella pertussis / Virus d’Epstein-Barr
+~ Quel virus domine les rhinopharyngites des crèches ?
 
 @ r61-sin-u-rp1
 = Rhinopharyngite de l’enfant : évolution attendue ? ⇒ Guérison en 7 à 10 jours
@@ -14984,6 +15009,7 @@ x L’œil est à l’abri ⇄ L’œil peut être menacé
 = Associer chaque sinusite chronique à sa cause évoquée. ⇒ Appariement
 ~ Sinusite qui dure : quelle cause derrière ?
 ~ Relie chaque sinusite chronique à son indice.
+~ Nez bouché depuis quatre mois : quel indice pour quelle cause de sinusite ?
 
 @ r61-sin-widal
 = Polypose naso-sinusienne, asthme et intolérance à l’aspirine : quel syndrome ? ⇒ Syndrome de Widal
@@ -15318,6 +15344,7 @@ x L’œil est à l’abri ⇄ L’œil peut être menacé
 ~ Test rapide négatif devant une angine : que prescrire ?
 ~ Angine virale probable après TDR négatif : quelle prise en charge ?
 - Pénicilline V 10 jours / Azithromycine 3 jours
+~ Gorge rouge à 25 ans, streptocoque non retrouvé au test : quel type de traitement ?
 
 @ r61-ang-b3-agr1
 = Angine ulcéro-nécrotique : causes graves à rechercher ? ⇒ Leucémie aiguë ; Agranulocytose ; Chancre syphilitique
@@ -15794,6 +15821,7 @@ x Les membranes de la diphtérie se décollent facilement ⇄ Les membranes de l
 ~ Streptocoque A au TDR : que prescrire et combien de temps ?
 ~ Quel traitement court de l’angine streptococcique ?
 - Amoxicilline 14 jours / Cotrimoxazole 7 jours / Céfixime 1 jour
+~ Adulte sans allergie, angine à SGA confirmée : quelle ordonnance ?
 
 @ r61-v70-149-03
 = Angine streptococcique traitée : retour en collectivité après ? ⇒ 24 heures d’antibiotique
@@ -15830,6 +15858,7 @@ x Les membranes de la diphtérie se décollent facilement ⇄ Les membranes de l
 ~ Quelle est la durée spontanée d’une angine streptococcique ?
 ~ Sans traitement, quand disparaissent les signes d’une angine à SGA ?
 - 1 jour / 3 semaines / 2 mois
+~ Angine streptococcique non traitée : combien de temps dure la fièvre ?
 
 @ r61-v70-149-09
 = Diphtérie suspectée : quel traitement ajouter tout de suite à l’antibiotique ? ⇒ Sérum antitoxine
@@ -17585,6 +17614,7 @@ x Le GIR 6 est le plus dépendant ⇄ Le GIR 1 est le plus dépendant
 ~ Pourquoi une articulation s’use-t-elle ? Vrai ou faux ?
 x La maigreur favorise la gonarthrose ⇄ L’obésité favorise la gonarthrose
 x Une méniscectomie protège le genou ⇄ Une méniscectomie favorise la gonarthrose
+~ Que sait-on des causes locales d’arthrose ? Vrai ou faux ?
 
 @ r61-pk-h3-peri1
 = Traitement antiparkinsonien : vrai ou faux ? ⇒ Vrai/Faux
@@ -17722,6 +17752,7 @@ x Le test à la toux explore l’urgenturie ⇄ Le test à la toux explore l’i
 ~ Reconnaître une éruption fébrile : vrai ou faux ?
 + Une primo-infection VIH est à évoquer ⇄ Une hépatite C aiguë est à évoquer
 + La rubéole donne des adénopathies occipitales ⇄ La scarlatine donne des vésicules
+~ Que penser d’un exanthème fébrile ? Vrai ou faux ?
 
 @ r61-dfac-x2-for1
 = Formes particulières d’acné : vrai ou faux ? ⇒ Vrai/Faux
@@ -17729,6 +17760,7 @@ x Le test à la toux explore l’urgenturie ⇄ Le test à la toux explore l’i
 ~ Boutons du visage dus à une cause externe : vrai ou faux ?
 x La vitamine C en est une cause ⇄ Les corticoïdes en sont une cause
 x L’acné fulminans est bénigne ⇄ L’acné fulminans est fébrile
+~ Que savez-vous des acnés secondaires ou graves ? Vrai ou faux ?
 
 @ r61-phan-k3-usa1
 = Partenariat avec les usagers et patients : vrai ou faux ? ⇒ Vrai/Faux
@@ -19055,24 +19087,28 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quel virus donne la roséole du nourrisson ?
 ~ Trois jours de fièvre puis éruption chez un bébé : quel virus ?
 - EBV / VZV / Virus de la rubéole
+~ Fièvre à 40 °C trois jours, puis éruption rosée chez un nourrisson : quel agent ?
 
 @ r61-erd-q3-rou1
 = Rougeole : durée d’incubation ? ⇒ 10 à 12 jours
 ~ Rougeole : combien de jours entre contage et symptômes ?
 ~ Contage de rougeole : quand attendre les premiers signes ?
 - 5 à 7 jours / 24 à 48 heures / 21 à 28 jours
+~ Frère d’un cas de rougeole : quand guetter le début de sa maladie ?
 
 @ r61-sep-b3-nmo1
 = NMOSD : particularité vis-à-vis des traitements de la SEP ? ⇒ Certains l’aggravent
 ~ Pourquoi distinguer NMOSD et SEP avant de traiter ?
 ~ NMOSD traitée comme une SEP : quel danger ?
 - Ils déclenchent une épilepsie dans les deux / Ils retardent seulement le diagnostic / Ils guérissent la maladie
+~ Interféron bêta, natalizumab : que font-ils à une NMOSD ?
 
 @ r61-palc-a-acc2
 = Patient en soins palliatifs en service de médecine : renfort ? ⇒ Équipe mobile de soins palliatifs
 ~ Fin de vie difficile en médecine : qui appeler en renfort ?
 ~ Quelle équipe aide un service non spécialisé en soins palliatifs ?
 - Service de rééducation / Équipe mobile d’hygiène / Médecine du travail
+~ Lit de médecine, souffrance globale mal contrôlée : à quels spécialistes faire appel ?
 
 @ r61-depa-o-heb2
 = Unités de soins de longue durée : rattachement ? ⇒ À un hôpital
@@ -19780,16 +19816,19 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Arthrose secondaire : facteurs locaux ? ⇒ Rupture ligamentaire ; Méniscectomie ; Fracture articulaire
 ~ Quelles lésions locales usent une articulation ?
 ~ Arthrose secondaire : quels antécédents articulaires ?
+~ Arthrose du genou à 38 ans chez un ancien footballeur : quels antécédents locaux ?
 
 @ r61-arth-h3-fdr1
 = Arthrose : facteurs de risque ? ⇒ Port de charges professionnel ; Sports pivots à haut niveau ; Méniscectomie
 ~ Qu’est-ce qui expose à l’arthrose ?
 ~ Patient arthrosique : quels facteurs retrouver ?
+~ Déménageur de 55 ans, genoux usés : quels facteurs favorisent son arthrose ?
 
 @ r61-arth-u2-fdr1
 = Facteurs de risque de gonarthrose ? ⇒ Obésité ; Genu varum ; Antécédent de méniscectomie ; Sports pivots à haut niveau
 ~ Arthrose du genou : quels facteurs l’expliquent ?
 ~ Pourquoi le genou s’use-t-il ?
+~ Femme de 60 ans, gonarthrose débutante : quels éléments l’ont favorisée ?
 
 @ r61-anst-raac
 = Mesures de réhabilitation améliorée après chirurgie (RAAC) ? ⇒ Boisson sucrée jusqu’à 2 h avant ; Analgésie multimodale épargnant la morphine ; Réalimentation précoce
@@ -19987,6 +20026,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Rougeole : signes ? ⇒ Signe de Köplik ; Éruption descendante ; Catarrhe oculo-nasal
 ~ Rougeole : comment la reconnaître ?
 ~ Quels signes caractérisent la rougeole ?
+~ Enfant non vacciné, toux, fièvre et boutons : que chercher pour une rougeole ?
 
 @ r61-meno-andro-dd
 = Quels diagnostics différentiels évoquer devant un déficit androgénique chez un homme âgé ? ⇒ Hyperprolactinémie ; Hémochromatose ; Traitement par opioïdes ; Dépression ; Hypothyroïdie
@@ -20002,11 +20042,13 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Quels médicaments peuvent induire une éruption acnéiforme ? ⇒ Corticoïdes ; Stéroïdes anabolisants ; Lithium ; Anti-EGFR
 ~ Boutons sous traitement : quels médicaments en cause ?
 ~ Acné iatrogène : quels suspects ?
+~ Papulopustules brutales sans comédon à 45 ans : quels traitements suspecter ?
 
 @ edn-126-06-v58
 = Causes de priapisme ischémique ? ⇒ Drépanocytose ; Injection intracaverneuse d’alprostadil ; Leucémie myéloïde chronique ; Antipsychotiques
 ~ Érection douloureuse prolongée : quelles causes ?
 ~ Priapisme à bas débit : d’où vient-il ?
+~ Érection de huit heures sans désir : quelles causes rechercher ?
 
 @ lot-126-03
 = Éléments du bilan clinique d’une dysfonction érectile ? ⇒ Questionnaire IIEF-5 ; Facteurs de risque cardiovasculaire ; Examen des testicules ; Recherche d’une plaque des corps caverneux
@@ -20032,6 +20074,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Maladie grave : repères d’accompagnement ? ⇒ Soins de confort ; Attention aux besoins spirituels ; Souhaits sur le lieu de décès
 ~ Fin de vie : à quoi veiller auprès du malade ?
 ~ Accompagner une maladie incurable : quelles priorités ?
+~ Cancer dépassé, retour à la maison : quels points aborder avec le malade ?
 
 @ r61-tme-bilan-gravite
 = Patiente retrouvée au sol depuis la nuit : quels examens biologiques de gravité ? ⇒ CPK ; Créatinine et kaliémie ; Glycémie ; ECG
@@ -21093,11 +21136,13 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Vrai ou faux sur l’annonce du passage à une visée palliative ? ⇒ Explorer ce que le patient sait et souhaite
 ~ Annoncer que l’on ne guérira plus : vrai ou faux ?
 ~ Dire le passage en soins palliatifs : vrai ou faux ?
+~ Que faire en annonçant l’arrêt des traitements curatifs ? Vrai ou faux ?
 
 @ r61-smit-organisation
 = Vrai ou faux sur l’organisation de la surveillance des maladies transmissibles ? ⇒ Règlement sanitaire international de l’OMS
 ~ Qui surveille les maladies infectieuses en France ? Vrai ou faux ?
 ~ Surveillance épidémiologique : comment ? Vrai ou faux ?
+~ De l’ARS à l’OMS, qui fait quoi face aux épidémies ? Vrai ou faux ?
 
 @ edn-129-02-v58
 = Prévalence de l’arthrose : vrai ou faux ? ⇒ Maladie articulaire la plus fréquente, millions de Français, augmente avec l’âge
@@ -21465,6 +21510,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Associer chaque facteur de risque à l’arthrose qu’il favorise surtout ⇒ Appariement
 ~ Arthrose : quelle articulation selon le facteur de risque ?
 ~ Relie chaque facteur de risque à la localisation d’arthrose.
+~ Quel cartilage s’use en premier selon le facteur favorisant ?
 
 @ r61-pk-classes
 = Associe chaque molécule à sa classe. ⇒ Lévodopa, agoniste, IMAO-B, ICOMT, amantadine
@@ -21499,6 +21545,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Dermatose bulleuse auto-immune et aspect : appariez. ⇒ Appariement
 ~ Bulles auto-immunes : quel aspect pour chaque maladie ?
 ~ Relie chaque dermatose bulleuse à ce que l’on voit.
+~ Pemphigus ou pemphigoïde : quel aspect clinique ou histologique pour chacun ?
 
 @ r61-oto-w2-img1
 = Associer chaque situation d’otite à l’imagerie adaptée. ⇒ Appariement
@@ -21528,16 +21575,19 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Associer chaque exanthème de l’enfant à son agent ⇒ Appariement
 ~ Éruptions de l’enfant : quel agent pour quel signe ?
 ~ Relie chaque tableau éruptif au microbe.
+~ Enfant couvert de boutons : quel micro-organisme selon l’aspect ?
 
 @ r61-epi-e3-em1
 = Médicament de l’état de mal convulsif et posologie : appariez. ⇒ Appariement
 ~ État de mal : quelle dose pour chaque médicament ?
 ~ Relie chaque antiépileptique d’urgence à sa posologie.
+~ Convulsions prolongées : combien de chaque molécule injecter ?
 
 @ r61-sep-g3-mog1
 = Maladie et anticorps ou marqueur : appariez. ⇒ Appariement
 ~ Maladies qui imitent la SEP : quel marqueur pour chacune ?
 ~ Relie chaque maladie neurologique à son dosage.
+~ Myélite ou névrite optique atypique : quel dosage oriente vers quelle maladie ?
 
 @ r61-anst-p-alr1
 = Complication et mécanisme ou traitement : appariez. ⇒ Appariement
@@ -21554,16 +21604,19 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Associez chaque forme d’hémangiome à son aspect. ⇒ Superficiel → rouge vif « fraise »
 ~ Hémangiomes : à quoi ressemble chaque forme ?
 ~ Relie chaque type d’hémangiome infantile à son aspect.
+~ Tache fraise, masse bleutée : à quelle forme d’hémangiome correspond l’aspect ?
 
 @ r61-smit-l-sur1
 = Structure et rôle : appariez. ⇒ Appariement
 ~ Surveillance des infections : quel rôle pour chaque structure ?
 ~ ARS, CNR, CPias, ECDC : que fait chacun ?
+~ Cas groupés d’infection : quelle structure intervient, et pour quoi faire ?
 
 @ r61-imob-physio
 = Associez chaque complication à son mécanisme principal. ⇒ Escarre → ischémie par compression
 ~ Alitement prolongé : comment naît chaque complication ?
 ~ Relie chaque complication de l’immobilité à son mécanisme.
+~ Rester couché des semaines : par quel mécanisme naît chaque complication ?
 
 @ edn-125-03-qc
 = Associez chaque type d’incontinence à sa description. ⇒ IUE → fuite à la toux sans besoin
@@ -22331,6 +22384,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Range chaque traitement de la douleur neuropathique selon la SFETD 2020. ⇒ Première : duloxétine, gabapentine ; ultérieure : opioïdes forts
 ~ Douleur neuropathique : première ligne ou plus tard ?
 ~ SFETD 2020 : à quelle ligne placer chaque traitement du nerf ?
+~ Recommandations de 2020 : quel médicament du nerf vient en premier, lequel plus tard ?
 
 @ r61-imob-tardives
 = Classez chaque complication du décubitus : précoce ou tardive ? ⇒ Rétractions tendineuses → tardive
@@ -22453,6 +22507,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Ordonne la prise en charge médicamenteuse d’un état de mal convulsif ⇒ Benzodiazépine, puis 2e ligne, puis anesthésie
 ~ Convulsions qui persistent : quel médicament, puis lequel ?
 ~ Ordonne les traitements d’un état de mal épileptique.
+~ Convulsion qui dure depuis cinq minutes : comment s’enchaînent les médicaments ?
 
 @ r61-palc-l-col1
 = Patient hors d’état d’exprimer sa volonté : ordre de recherche ? ⇒ Directives anticipées
@@ -24807,6 +24862,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quel muscle porte l’œil vers la tempe ?
 ~ Voit double en regardant à gauche au loin, œil gauche bloqué : quel muscle ?
 - Droit inférieur / Oblique inférieur / Orbiculaire
+~ Strabisme convergent après un traumatisme crânien, VI lésé : quel muscle ne travaille plus ?
 
 @ r61-v71-102-02
 = Hypertension intracrânienne et paralysie du VI : que dit-elle du siège de la lésion ? ⇒ Rien
@@ -24825,6 +24881,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quel facteur modifiable use le plus les genoux ?
 ~ IMC à 34, genoux douloureux à l’escalier : sur quoi agir en premier ?
 - Ménopause / Taille / Couleur de peau
+~ Prévenir l’aggravation d’une gonarthrose : quelle cible prioritaire ?
 
 @ r61-v71-129-06
 = Pourquoi l’obésité use-t-elle aussi les doigts, qui ne portent pas ? ⇒ Syndrome métabolique
@@ -25667,6 +25724,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quelle maladie grave évoquer devant une gonalgie qui réveille chaque nuit ?
 ~ Garçon de 15 ans, fémur bas gonflé, douleur la nuit depuis deux mois : que craindre ?
 - Entorse / Synoviale / Plica
+~ Douleur nocturne et gonflement au-dessus du genou à 14 ans : quelle hypothèse grave ?
 
 @ r61-v71-104-07
 = Quel examen électrique teste la conduction du nerf optique ? ⇒ Potentiels évoqués visuels
@@ -26717,6 +26775,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Note minimale qui justifie un antalgique sur une échelle visuelle d’enfant ?
 ~ Entorse, 8 ans, il montre un visage triste coté 4 : quel seuil est dépassé ?
 - 2/10 / 6/10 / 9/10
+~ Échelle des visages en pédiatrie : quelle cotation déclenche un traitement ?
 
 @ r61-v71-137-16
 = Enfant de 3 ans, score comportemental à 6 sur 15 : quel seuil est franchi ? ⇒ 4/15
@@ -27005,12 +27064,14 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quelle déformation vertébrale courbe peu à peu le dos des patientes ?
 ~ Dos rond apparu à 70 ans, profil dorsal : quelle forme attendre ?
 - Cunéiforme latéral / Bloc vertébral / Vertèbre en cadre
+~ Fracture ostéoporotique dorsale typique : quel aspect sur le cliché de profil ?
 
 @ r61-v71-128-17
 = Genant grade 1 : quelle réduction minimale de la hauteur vertébrale ? ⇒ 20 %
 ~ Quelle réduction de hauteur d’un corps vertébral signe une fracture ?
 ~ L3 mesure 24 mm devant, 31 mm derrière : quel seuil de perte est franchi ?
 - 10 % / 2 % / 60 %
+~ À partir de quelle perte de hauteur parle-t-on de tassement vertébral ?
 
 @ r61-v71-128-18
 = Corps vertébral réduit de moitié : quel degré dans la classification de Genant ? ⇒ Grade 3
@@ -27201,6 +27262,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quelle posture garder après la prise d’un risédronate ?
 ~ Elle avale son comprimé hebdomadaire puis se recouche, et brûle : quelle consigne ?
 - Boire du café serré / Écraser et diluer / Avaler avec un yaourt
+~ Bisphosphonate oral du lundi matin : quelle position dans la demi-heure suivante ?
 
 @ r61-v71-128-20
 = Quel passé vasculaire fait écarter l’anticorps anti-sclérostine ? ⇒ Infarctus ou AVC
@@ -27415,6 +27477,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quel lest se glisse sous la peau de la paupière supérieure ?
 ~ Six mois d’inocclusion et de kératites malgré les collyres : quel implant ?
 - Fil de nylon / Lentille rigide / Greffe osseuse
+~ Paralysie faciale définitive, œil qui sèche : que pose-t-on dans la paupière ?
 
 @ r61-v71-101-33
 = Quelle présentation initiale justifie un électromyogramme dans la paralysie faciale a frigore ? ⇒ Atteinte complète d’emblée

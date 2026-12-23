@@ -2340,12 +2340,14 @@ x Une fracture avant l’âge de la marche est banale ⇄ Une fracture avant l�
 ~ Bébé peut-être maltraité : quels os radiographier ?
 ~ Fracture suspecte à 8 mois : jusqu’où étendre les radiographies ?
 - Bassin seul / Rachis cervical seul / Aucun cliché
+~ Nourrisson aux ecchymoses inexpliquées : quelle étendue de radiographies demander ?
 
 @ r61-v69-057-03
 = Fracture diaphysaire du fémur : à quel âge suspecter une maltraitance ? ⇒ Avant la marche
 ~ Fémur cassé : chez quel enfant cela doit-il alerter le plus ?
 ~ Quand une fracture de cuisse est-elle très suspecte de violences ?
 - Au cours du ski / Entre 8 et 10 ans / Après un accident de la route
+~ Chez quel enfant une fracture du fémur ne s’explique-t-elle guère par une chute ?
 
 @ r61-v69-057-04
 = Enfant qui révèle un abus : comment l’interroger ? ⇒ Sans question suggestive
@@ -5178,6 +5180,7 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 = Idée délirante : caractéristiques ? ⇒ Croyance fausse ; Inébranlable ; Non partagée par le groupe
 ~ Qu’est-ce qui fait d’une idée un délire ?
 ~ Idée délirante : quels sont ses trois caractères ?
+~ Conviction étrange d’un patient : quels critères la rendent délirante ?
 
 @ r61-del-m-def2
 = Croyance partagée par toute la communauté du patient : délire ? ⇒ Non
@@ -8410,6 +8413,7 @@ x Une benzodiazépine se poursuit au long cours ⇄ Une benzodiazépine est à �
 ~ Patient psychotique très agité : que faire ? Vrai ou faux ?
 ~ Calmer une agitation délirante : que sais-tu ?
 + Une cause organique se cherche ⇄ Une cause organique s’écarte sans examen
+~ Jeune délirant qui hurle aux urgences : que faire, vrai ou faux ?
 
 @ r61-psyt-u2-bu1
 = Règles de bon usage d’une benzodiazépine anxiolytique ? ⇒ Dose minimale efficace ; Durée maximale de 12 semaines, sevrage compris ; Information sur les risques dès la première prescription ; Réévaluation régulière
@@ -11292,6 +11296,7 @@ x La presbytie rend aveugle ⇄ La presbytie se corrige par des verres
 = Associe chaque maculopathie à son traitement. ⇒ Membrane épirétinienne, trou maculaire, œdème maculaire
 ~ Relie chaque maladie de la macula à son traitement.
 ~ Maculopathie : quel geste pour quelle maladie ?
+~ Quelle prise en charge selon la lésion de la macula ?
 
 @ r61-vis2-medic
 = Associe chaque médicament à sa toxicité oculaire. ⇒ Corticoïdes, hydroxychloroquine, éthambutol, vigabatrin
@@ -11636,6 +11641,7 @@ x La presbytie rend aveugle ⇄ La presbytie se corrige par des verres
 = Conjonctivite : signes ? ⇒ Rougeur prédominant aux culs-de-sac ; Sensation de grains de sable ; Pupille normale
 ~ À quoi reconnaît-on une conjonctivite ?
 ~ Œil rouge bénin : quels signes orientent vers une conjonctivite ?
+~ Crèche, paupières collées en série : quels signes retrouver à l’examen ?
 
 @ r61-oeil-b-conj2
 = Œil rouge : condition avant un collyre corticoïde ? ⇒ Examen ophtalmologique
@@ -11940,6 +11946,7 @@ x La presbytie rend aveugle ⇄ La presbytie se corrige par des verres
 ~ Œil larmoyant, adénopathie devant l’oreille, contagion familiale : quel agent ?
 ~ Quel microbe cause la kératoconjonctivite épidémique ?
 - Pneumocoque / Aspergillus / VRS
+~ Yeux rouges en série dans un service hospitalier : quel agent incriminer ?
 
 @ r61-v70-083-03
 = Porteur de lentilles, œil rouge douloureux, infiltrat blanc : complication ? ⇒ Kératite bactérienne
@@ -13078,6 +13085,7 @@ x La vision reste normale ⇄ La vision chute
 ~ Saignements de nez en famille et petites taches rouges : quelle maladie ?
 ~ Télangiectasies des lèvres et épistaxis à répétition : que suspecter ?
 - Scorbut / Purpura à IgA
+~ Père et fils saignent du nez, petites taches rouges aux doigts : quelle affection ?
 
 @ r61-epis-i3-cau1
 = Associer chaque épistaxis à son terrain ⇒ Appariement
@@ -13134,6 +13142,7 @@ x La vision reste normale ⇄ La vision chute
 = Épistaxis : éléments de gravité ? ⇒ Retentissement hémodynamique ; Caractère bilatéral ; Traitement anticoagulant
 ~ Saignement de nez : quand est-il grave ?
 ~ Épistaxis : quels éléments inquiètent ?
+~ Nez qui saigne depuis une heure : que rechercher pour juger la gravité ?
 
 @ r61-epis-r2-tam1
 = Épistaxis : ordonnez les étapes du tamponnement antérieur. ⇒ Ordre
@@ -13360,22 +13369,26 @@ x La vision reste normale ⇄ La vision chute
 = Surdité de perception endocochléaire : caractéristiques ? ⇒ Weber latéralisé côté sain ; Intelligibilité très altérée ; Gêne aux sons forts
 ~ Surdité de la cochlée : comment la reconnaître ?
 ~ Atteinte de l’oreille interne : que trouve-t-on ?
+~ Surdité d’une oreille après traumatisme sonore : quelles caractéristiques retrouver ?
 
 @ r61-surd-o-sp2
 = Surdité gauche, Weber latéralisé à droite : type ? ⇒ Perception gauche
 ~ Oreille gauche sourde, diapason mieux entendu à droite : quel mécanisme ?
 ~ Weber vers la droite et surdité à gauche : comment la classer ?
 - Mixte gauche / Surdité simulée
+~ Il entend moins à gauche, le Weber part à droite : quelle surdité ?
 
 @ r61-surd-o-st1
 = Surdité de transmission : caractéristiques ? ⇒ Écart aéro-osseux ; Rinne négatif ; Weber du côté atteint ; Intelligibilité normale à forte intensité
 ~ Le son passe mal jusqu’à l’oreille interne : que montre l’examen ?
 ~ Bouchon ou otospongiose : quels signes audiométriques ?
+~ Tympan perforé : que montrent audiogramme et acoumétrie ?
 
 @ r61-surd-o-typ1
 = Audiogramme et type de surdité : appariez. ⇒ Appariement
 ~ Lire un audiogramme : quelle courbe pour quelle surdité ?
 ~ Os et air : relie les courbes au type de surdité.
+~ Conduction aérienne et osseuse : quel profil désigne quelle surdité ?
 
 @ r61-surd-r-sp1
 = Associer contexte et surdité de perception ⇒ Associer
@@ -15177,6 +15190,7 @@ x L’ENMG se demande avant l’examen ⇄ L’ENMG suit l’examen clinique
 = Signes IRM d’une compression médullaire métastatique ? ⇒ Épidurite ; Recul du mur postérieur ; Signal médullaire anormal
 ~ Moelle comprimée par une métastase : que voit-on à l’IRM ?
 ~ IRM du rachis : quels signes de compression néoplasique ?
+~ Cancer du sein, jambes faibles depuis hier : que peut montrer l’IRM ?
 
 @ r61-cm-e-dl1
 = Patient cancéreux, douleur dorsale aggravée en décubitus : à craindre ? ⇒ Métastase épidurale
@@ -15700,6 +15714,7 @@ x Un déficit discret permet d’attendre ⇄ Un déficit même discret la rend 
 ~ Fièvre, jambes faibles et rétention d’urine : que cherche l’IRM ?
 ~ Drogué par voie veineuse, fièvre et queue de cheval : quelle lésion ?
 - Hématome du psoas / Kyste arachnoïdien
+~ Lombalgie fébrile, fuites urinaires après une péridurale : quelle lésion rechercher ?
 
 @ r61-qdc-f-cm1
 = Femme, compression médullaire lente, tumeur intradurale extramédullaire : diagnostic fréquent ? ⇒ Méningiome
@@ -15753,12 +15768,14 @@ x Une ponction lombaire est le premier examen ⇄ L’IRM est le premier examen
 = Lombosciatique : signes imposant d’évoquer une queue de cheval ? ⇒ Hypoesthésie en selle ; Rétention urinaire ; Baisse du tonus anal ; Sciatique bilatérale
 ~ Quels signes associés à une sciatique font craindre une queue de cheval ?
 ~ Mal de dos irradiant dans la jambe : quels signes imposent une IRM urgente ?
+~ Radiculalgie aiguë à la garde : quels signes imposent un chirurgien cette nuit ?
 
 @ r61-qdc-w-alerte
 = Lombosciatique : signe d’alerte de queue de cheval à rechercher systématiquement ? ⇒ Hypoesthésie en selle
 ~ Patient lombalgique : quelle zone d’engourdissement est alarmante ?
 ~ Quel trouble sensitif faut-il chercher devant toute sciatique ?
 - Paresthésies d’un orteil / Hyperesthésie de la cuisse
+~ Sciatique banale ou urgence : quelle plainte sensitive fait la différence ?
 
 @ r61-qdc-w-diag-anal
 = Queue de cheval : examen indispensable du périnée ? ⇒ Toucher rectal
@@ -15813,6 +15830,7 @@ x Une ponction lombaire est le premier examen ⇄ L’IRM est le premier examen
 ~ Sciatique et vessie qui se vide mal : comment le vérifier au lit ?
 ~ Quel examen non invasif mesure l’urine restée dans la vessie ?
 - IRM vésicale / Dosage de la créatinine
+~ Sciatique, dernière miction il y a douze heures : quel contrôle au lit ?
 
 @ r61-qdc-w-sonde
 = Queue de cheval avec rétention à 900 mL avant le bloc : geste immédiat ? ⇒ Sondage vésical
@@ -15824,6 +15842,7 @@ x Une ponction lombaire est le premier examen ⇄ L’IRM est le premier examen
 = Quel examen simple objective une rétention urinaire débutante dans la queue de cheval ? ⇒ Résidu post-mictionnel
 ~ Queue de cheval : que mesurer après la miction ?
 ~ Comment prouver au lit que la vessie se vide mal dans une queue de cheval ?
+~ Vessie qui se vide mal, sciatique bilatérale : quelle mesure demander ?
 
 @ r61-selle
 = Hypoesthésie du périnée et des faces internes des cuisses : quel nom ? ⇒ Anesthésie en selle
@@ -15871,6 +15890,7 @@ x Une ponction lombaire est le premier examen ⇄ L’IRM est le premier examen
 ~ Compression médullaire ou queue de cheval : quel tonus dans la seconde ?
 ~ Tonus des jambes dans une atteinte des racines sous L2 ?
 - Avec Babinski / Hypertonique / Alternante
+~ Racines lombo-sacrées comprimées : comment sont les muscles des jambes au repos ?
 
 @ r61-v69-093-06
 = Homme, lombosciatique : quel trouble sexuel récent alerte ? ⇒ Dysfonction érectile
@@ -16078,12 +16098,14 @@ x Une ponction lombaire est le premier examen ⇄ L’IRM est le premier examen
 ~ Lombosciatique et jet urinaire moins fort : peut-on attendre l’incontinence ?
 ~ L’incontinence est-elle indispensable pour évoquer une queue de cheval ?
 - Oui, après 48 h / Oui, si bilatérale / Non, fièvre obligatoire
+~ Il pousse pour uriner depuis sa sciatique : peut-on patienter jusqu’à la fuite ?
 
 @ r61-v70-093-30
 = Manipulation vertébrale devant une sciatique bilatérale : quel risque ? ⇒ Queue de cheval
 ~ Pourquoi interdire une manipulation dans une sciatalgie déficitaire ?
 ~ Sciatique à bascule : que peut provoquer une manipulation lombaire ?
 - Scoliose / Fracture du sacrum / Coxarthrose
+~ Chiropraxie sur une hernie discale volumineuse : quelle complication neurologique redouter ?
 
 @ r61-v70-093-31
 = Queue de cheval suspectée : quelle imagerie et quand ? ⇒ IRM immédiate
@@ -18453,6 +18475,7 @@ x Le repos dans le noir soulage ⇄ Le patient ne tient pas en place
 = Douleur faciale : examen de 1re intention ? ⇒ Appariement
 ~ Douleur du visage ou de la tête : que demander d’abord ?
 ~ Relie chaque tableau douloureux à son premier examen.
+~ Mal de tête ou de visage : quel bilan initial selon le contexte ?
 
 @ r61-mig-t3-abu1
 = Migraine : nombre de jours de triptans par mois exposant à l’abus médicamenteux ? ⇒ Au moins 10 jours par mois
@@ -20797,6 +20820,7 @@ x Le réveil complet est l’objectif ⇄ La ventilation efficace est l’object
 ~ Glaucome sans pression élevée : vrai ou faux ?
 + La papille est creusée ⇄ La papille est gonflée
 + Un collyre à la prostaglandine est un premier choix ⇄ Un collyre corticoïde est un premier choix
+~ Cible de pression et diagnostic du glaucome : vrai ou faux ?
 
 @ r61-glc-i3-pio1
 = Pression intra-oculaire et cornée : vrai ou faux ? ⇒ Vrai/Faux
@@ -20811,6 +20835,7 @@ x Le réveil complet est l’objectif ⇄ La ventilation efficace est l’object
 ~ Quand parler de glaucome ? Vrai ou faux ?
 x La vision centrale baisse au début ⇄ La vision périphérique baisse au début
 x L’angle est fermé ⇄ L’angle est ouvert
+~ 25 mmHg au tonomètre, nerf optique sain : qu’en conclure, vrai ou faux ?
 
 @ r61-avis-k3-oed1
 = Œdème papillaire au fond d’œil : vrai ou faux ? ⇒ Vrai/Faux
@@ -22448,6 +22473,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Cornée courbée inégalement : quel défaut visuel ?
 ~ Ballon de rugby plutôt que ballon rond : quelle amétropie ?
 - Amblyopie / Anisométropie / Kératite
+~ Lignes verticales nettes, horizontales floues : quelle amétropie ?
 
 @ r61-mict-instabilite
 = Signe évocateur d’une instabilité vésicale chez l’enfant ? ⇒ Talon sur le périnée
@@ -22460,6 +22486,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Papilles gonflées des deux côtés, vue conservée : quelle cause ?
 ~ Fond d’œil : œdème papillaire bilatéral. Que craindre ?
 - Presbytie / Neuropathie optique ischémique / Uvéite postérieure
+~ Jeune femme obèse, maux de tête, deux papilles gonflées : que craindre ?
 
 @ r61-sexn-ov2-bio1
 = Baisse du désir sous ISRS : composante de la sexualité concernée ? ⇒ Biologique
@@ -23316,6 +23343,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Comorbidités fréquentes du jeu pathologique ? ⇒ Dépression ; Trouble de l’usage d’alcool ; TDAH
 ~ Joueur pathologique : quels troubles associés ?
 ~ Jeu d’argent excessif : quelles comorbidités ?
+~ Patient accro aux paris sportifs : quelles comorbidités psychiatriques dépister ?
 
 @ r61-addc-types
 = Principales addictions comportementales ? ⇒ Jeu d’argent pathologique ; Jeux vidéo ; Achats compulsifs
@@ -24543,6 +24571,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Vrai ou faux sur les formes de glaucome primitif à angle ouvert ⇒ Forme à pression normale possible
 ~ Glaucome chronique : quelles formes ? Vrai ou faux ?
 ~ GPAO à pression normale ou élevée : vrai ou faux ?
+~ Pression, nerf optique, champ visuel : que savez-vous du GPAO, vrai ou faux ?
 
 @ r61-glc-pio
 = Vrai ou faux sur la mesure de la pression intra-oculaire ⇒ Normale 10 à 21 mmHg ; corrigée par la pachymétrie
@@ -24992,6 +25021,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Associe chaque cause rare de rachialgie à son argument. ⇒ Paget, myélome, ostéome ostéoïde, hyperparathyroïdie
 ~ Mal de dos : quel argument pour chaque cause rare ?
 ~ Relie chaque maladie rachidienne rare à son indice.
+~ Rachialgie inhabituelle : quel indice oriente vers quelle maladie ?
 
 @ r61-adro-n2-tso1
 = TSO et règle de primo-prescription : appariez. ⇒ Appariement
@@ -25857,6 +25887,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Épistaxis antérieure : ordonnez la conduite. ⇒ Mouchage des caillots
 ~ Saignement de nez : quels gestes, dans quel ordre ?
 ~ Ordonne le traitement d’une épistaxis antérieure.
+~ Sang qui coule par la narine : comment s’enchaînent les soins ?
 
 @ r61-p66-anx-age
 = Classe ces troubles anxieux du plus précoce au plus tardif. ⇒ Phobie spécifique, anxiété sociale, trouble panique, TAG
@@ -30798,6 +30829,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quel comportement caché gonfle les parotides et use l’émail ?
 ~ Étudiante aux joues pleines, callosités sur les doigts : quelle cause ?
 - Tabagisme / Grignotage sucré / Respiration buccale
+~ Gonflement indolore des parotides chez une jeune femme hypokaliémique : que cache-t-elle ?
 
 @ r61-v71-090-48
 = Tumeur de la parotide : quelle structure teste-t-on en demandant de sourire ? ⇒ Nerf facial
@@ -30811,6 +30843,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Chez qui la salive raréfiée laisse-t-elle remonter le staphylocoque ?
 ~ Joue rouge et chaude, pus au Sténon : quel est le malade typique ?
 - Adolescent vacciné / Enfant asthmatique / Jeune fumeur
+~ Parotidite bactérienne aiguë : qui en est la victime habituelle ?
 
 @ r61-v71-090-50
 = Quelle glande occupe la loge en avant et au-dessous de l’oreille ? ⇒ Parotide
@@ -30836,6 +30869,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quel vestige embryonnaire laisse un petit trou devant l’hélix ?
 ~ Bébé de 3 mois, pertuis devant le tragus, rien d’autre : qu’est-ce ?
 - Perforation tympanique / Chondrite / Hémangiome
+~ Petit orifice suintant à l’avant de l’oreille depuis la naissance : quel diagnostic ?
 
 @ r61-v71-090-54
 = Hernie salivaire : qu’est-ce qui empêche la salive de sortir pendant le repas ? ⇒ Obstruction du canal
@@ -30849,6 +30883,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Comment faire durcir le masséter pendant la palpation ?
 ~ Joueur de clarinette bruxomane, joues larges : que lui demander pour trancher ?
 - Ouvrir grand / Tourner la tête / Siffler
+~ Hypertrophie du masséter ou parotide : quelle manœuvre les distingue ?
 
 @ r61-v71-091-18
 = Hémiplégie brutale : quel examen immédiat évite de traiter à tort un AVC ? ⇒ Glycémie capillaire
@@ -30881,18 +30916,21 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quel délai maximal entre premiers signes sphinctériens et décompression ?
 ~ Rétention apparue lundi midi : avant quelle échéance faut-il avoir opéré ?
 - 5 jours / 7 jours / 1 mois
+~ Syndrome de la queue de cheval : dans quelle fenêtre décomprimer ?
 
 @ r61-v71-093-20
 = Hernie géante, anesthésie périnéale : quelle place pour les corticoïdes épiduraux ? ⇒ Aucune
 ~ Que vaut une piqûre épidurale quand les sphincters sont touchés ?
 ~ « Une infiltration pourrait-elle m’éviter l’opération ? », périnée insensible : quelle place ?
 - Systématique / En dernier recours / Si IRM impossible
+~ Syndrome de la queue de cheval : quel rôle pour l’infiltration ?
 
 @ r61-v71-093-21
 = Périnée insensible, ambulance en chemin : quelle consigne alimentaire donner ? ⇒ Rester à jeun
 ~ Que demander au patient en vue d’une chirurgie rachidienne possible ce soir ?
 ~ Il a faim, IRM dans une heure, chirurgien prévenu : que lui dire ?
 - Prendre un café / Sucer des bonbons / Finir son plateau
+~ Suspicion de queue de cheval à l’accueil : que dire au sujet du dîner ?
 
 @ r61-v71-093-22
 = Sciatique bilatérale et incontinence récente : quelle imagerie demander ? ⇒ IRM immédiate
@@ -30906,12 +30944,14 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quelle séquelle redoute-t-on le plus quand l’intervention a tardé ?
 ~ Opéré trop tard, il marche mais porte des protections : quelle séquelle ?
 - Cécité / Surdité / Tremblement
+~ Queue de cheval opérée après une semaine : que récupère-t-on le moins ?
 
 @ r61-v71-093-24
 = Tonus anal et heure d’apparition notés au dossier : quel enjeu pour le praticien ? ⇒ Risque médico-légal
 ~ Pourquoi noter noir sur blanc un toucher rectal normal chez un lombalgique ?
 ~ Sciatique renvoyée chez elle sans examen du périnée : à quoi s’expose-t-on ?
 - Risque infectieux / Risque social / Risque radique
+~ Examen périnéal non tracé devant une sciatique : quelle conséquence pour le médecin ?
 
 @ r61-v71-093-25
 = IRM positive à 23 heures, périnée insensible : quel spécialiste prévenir ? ⇒ Neurochirurgien ou chirurgien du rachis
@@ -30925,12 +30965,14 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quel anticoagulant associer à la contention chez un paralysé des jambes ?
 ~ Opéré du dos hier, jambes inertes : quelle injection quotidienne ?
 - Vitamine K / Corticoïde / Érythropoïétine
+~ Syndrome de la queue de cheval, patient alité : quel traitement contre la thrombose ?
 
 @ r61-v71-093-27
 = Après décompression des racines sacrées, fuites persistantes : quelle rééducation ? ⇒ Vésicosphinctérienne
 ~ Quelle rééducation vise la continence après une atteinte radiculaire basse ?
 ~ Marche retrouvée, protections encore nécessaires : quelle rééducation prescrire ?
 - Cognitive / Orthoptique / Linguale
+~ Séquelle de queue de cheval, vessie peu fiable : quelle rééducation demander ?
 
 @ r61-v71-093-28
 = Fragment discal qui remplit le canal : quelle opération ? ⇒ Laminectomie et discectomie
@@ -31154,6 +31196,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quel symptôme négatif réduit la quantité de parole ?
 ~ Entretien d’un jeune psychotique, réponses d’un mot, longs silences : quel symptôme ?
 - Écholalie / Dysarthrie / Verbigération
+~ Schizophrénie : comment nommer un discours pauvre, réduit à quelques mots ?
 
 @ r61-v71-063-20
 = Musique, amis, repas : plus rien ne lui procure de joie. Quel symptôme ? ⇒ Anhédonie
@@ -31284,12 +31327,14 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quelle maladie des bronches interdit une goutte de carteolol ?
 ~ Sifflements nocturnes depuis un nouveau flacon ophtalmique : quelle maladie est réveillée ?
 - Laryngite / Angine / Trachéite
+~ Collyre bêtabloquant envisagé : quelle affection respiratoire le contre-indique ?
 
 @ r61-v71-084-28
 = Salbutamol dans la poche, pression à 27 mmHg : quel collyre ne pas prescrire ? ⇒ Timolol
 ~ Quelle molécule ophtalmique ferme aussi les bronches ?
 ~ BPCO sévère, glaucome découvert, quatre flacons possibles : lequel écarter ?
 - Latanoprost / Acétazolamide / Bimatoprost
+~ Glaucome chez un asthmatique : quelle molécule éviter ?
 
 @ r61-v71-084-29
 = Un seul œil traité, paupière plus foncée et cils plus épais : quelle classe ? ⇒ Analogue des prostaglandines
@@ -31302,12 +31347,14 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quelle molécule augmente la mélanine irienne ?
 ~ Traitement d’un seul côté, yeux désormais dépareillés : quelle molécule ?
 - Carteolol / Apraclonidine / Dorzolamide
+~ Cils allongés, iris plus foncé : quel collyre en est la cause ?
 
 @ r61-v71-084-31
 = Timolol chez un cardiaque âgé : quel geste réduit l’effet sur le pouls ? ⇒ Fermer l’œil et comprimer
 ~ Quel geste empêche une goutte de rejoindre la muqueuse nasale ?
 ~ Pouls à 48 depuis l’instillation quotidienne : quel geste enseigner ?
 - Pencher la tête en avant / Se frotter la paupière / Se moucher
+~ Collyre bêtabloquant : quelle manœuvre limite son passage dans le sang ?
 
 @ r61-v71-095-16
 = Hernie discale L5-S1, douleur et réflexe achilléen aboli : quel terme anatomique ? ⇒ Radiculopathie

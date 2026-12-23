@@ -422,6 +422,7 @@ x Un enfant qui va mieux peut rentrer sans avis ⇄ Un syndrome de pénétration
 = Associer chaque situation de dyspnée à l’imagerie adaptée ⇒ Appariement
 ~ Dyspnée : quelle image pour quelle hypothèse ?
 ~ Relie chaque hypothèse à son examen d’imagerie.
+~ Patient essoufflé : quel examen d’image selon le contexte ?
 
 @ r61-dysp-h3-lar1
 = Associer chaque dyspnée laryngée de l’enfant à son indice ⇒ Appariement
@@ -586,6 +587,7 @@ x Un enfant qui va mieux peut rentrer sans avis ⇄ Un syndrome de pénétration
 = Associer la suspicion à l’examen d’imagerie adapté. ⇒ Appariement
 ~ Essoufflement : quel scanner choisir ?
 ~ Relie chaque maladie au bon examen.
+~ EP, pneumopathie interstitielle, cœur défaillant : quelle imagerie pour chacun ?
 
 @ r61-dysp-r3-ins1
 = Dyspnée inspiratoire avec cornage : siège de l’obstacle ? ⇒ Voies aériennes supérieures
@@ -4832,6 +4834,7 @@ x Une éosinophilie évoque un pneumocoque ⇄ Une éosinophilie évoque une all
 = Hémogramme adulte : valeur normale ? ⇒ Appariement
 ~ NFS d’adulte : quelle valeur pour chaque lignée ?
 ~ Relie chaque cellule du sang à sa fourchette normale.
+~ Compte rendu de NFS : quelle norme en face de chaque ligne ?
 
 @ r61-nfs-t-val2
 = Anémie régénérative : réticulocytes au-delà de ? ⇒ 120-150 G/L
@@ -7616,6 +7619,7 @@ x On attend la NFS pour injecter ⇄ On injecte avant tout résultat
 = Causes acquises de thrombopathie ? ⇒ Aspirine ; Clopidogrel ; Insuffisance rénale
 ~ Qu’est-ce qui rend les plaquettes inefficaces ?
 ~ Plaquettes en nombre normal mais inactives : quelles causes acquises ?
+~ Ecchymoses malgré 250 G/L de plaquettes : quelles causes acquises rechercher ?
 
 @ r61-hem-r2-thp1
 = Saignement cutanéomuqueux, plaquettes normales : examens d’orientation ? ⇒ Dosage du facteur Willebrand ; Étude des fonctions plaquettaires
@@ -7645,6 +7649,7 @@ x On attend la NFS pour injecter ⇄ On injecte avant tout résultat
 = Éléments orientant vers une thrombopathie ? ⇒ Saignements cutanéomuqueux ; Plaquettes normales ; Insuffisance rénale chronique
 ~ Quand soupçonner des plaquettes qui fonctionnent mal ?
 ~ Thrombopathie : quels indices ?
+~ Gingivorragies et NFS rassurante : quels éléments accusent la fonction thrombocytaire ?
 
 @ r61-hem-urgence
 = Hémorragie grave sous AVK : traitement immédiat ? ⇒ CCP et vitamine K
@@ -9314,6 +9319,7 @@ x Les ongles deviennent plus durs ⇄ Les ongles deviennent cassants
 ~ Explorer un ganglion : que sais-tu de l’imagerie ?
 ~ Échographie, TEP et ganglion : tri du vrai et du faux.
 + Le hile graisseux visible est rassurant ⇄ Le hile graisseux visible est inquiétant
+~ Quelle imagerie pour un ganglion suspect ? Vrai ou faux ?
 
 @ r61-adp-t-ori1
 = Adénopathie : contexte évocateur ? ⇒ Appariement
@@ -9711,6 +9717,7 @@ x Tout ganglion palpable se biopsie ⇄ La plupart des ganglions de l’enfant s
 ~ Dès quel âge un homme a-t-il un facteur de risque cardiovasculaire lié à l’âge ?
 ~ Risque cardiovasculaire masculin : à partir de quel âge le compter ?
 - 30 ans / 80 ans
+~ Dépistage cardiovasculaire masculin : quel anniversaire fait entrer l’âge dans les facteurs ?
 
 @ r61-fdr-agreg
 = Agrégation des facteurs de risque : vrai ou faux ? ⇒ Effet multiplicatif, approche globale du risque
@@ -9868,6 +9875,7 @@ x Deux facteurs modérés ne comptent pas ⇄ Deux facteurs modérés pèsent lo
 ~ Combien de fois se muscler par semaine à l’âge adulte ?
 ~ Renforcement musculaire : quel rythme conseiller ?
 - 7 jours par semaine / 1 jour toutes les 2 semaines
+~ Muscler jambes et bras après 40 ans : combien de séances conseiller ?
 
 @ r61-fdr-q-ap2
 = Activité d’intensité élevée : durée hebdomadaire équivalente recommandée ? ⇒ 75 à 150 minutes
@@ -9880,6 +9888,7 @@ x Deux facteurs modérés ne comptent pas ⇄ Deux facteurs modérés pèsent lo
 ~ Comment sentir qu’un effort est « modéré » ?
 ~ Marche rapide : que doit-on pouvoir faire de sa voix ?
 - Chuchoter seulement / Siffler un air entier
+~ Patient en marche soutenue : quel signe vocal traduit une intensité moyenne ?
 
 @ r61-fdr-r3-pri1
 = Prévention primaire : définition ? ⇒ Éviter la survenue de la maladie
@@ -9931,6 +9940,7 @@ x Deux facteurs modérés ne comptent pas ⇄ Deux facteurs modérés pèsent lo
 = Facteur de risque cardiovasculaire : type ? ⇒ Appariement
 ~ Peut-on agir sur ce facteur de risque ?
 ~ Relie chaque facteur de risque cardiovasculaire à sa catégorie.
+~ Tabac, sexe, hérédité : quels facteurs de risque peut-on changer ?
 
 @ r61-fdr-t-tab1
 = Arrêt du tabac : baisse nette du risque coronarien après ? ⇒ Un an
@@ -11583,6 +11593,7 @@ x Un scanner des surrénales est fait d’emblée ⇄ Le scanner des surrénales
 ~ À partir de quel diamètre l’aorte du ventre est-elle un anévrisme ?
 ~ Aorte abdominale : quelle taille est anormale ?
 - Diamètre ≥ 15 mm / Diamètre ≥ 70 mm
+~ Aorte abdominale mesurée à l’échographie : quand parler d’anévrisme ?
 
 @ r61-artm-b-aaa2
 = AAA : vitesse de croissance moyenne ? ⇒ 2 à 3 mm par an
@@ -12148,6 +12159,7 @@ x Il irradie la patiente enceinte ⇄ Il n’irradie pas
 = EP suspectée en état de choc : ordonnez la démarche. ⇒ Ordre
 ~ Embolie et choc : que faire, dans quel ordre ?
 ~ Range les étapes d’une embolie avec tension effondrée.
+~ Marbrures et syncope, EP probable : quel enchaînement d’actions ?
 
 @ r61-mtev-ov1-acc
 = Embolie pulmonaire confirmée à faible risque, sans contre-indication : traitement ? ⇒ Anticoagulation curative
@@ -13310,6 +13322,7 @@ x Palper les pouls est inutile ⇄ Les pouls sont palpés aussi
 = Retrait d’un cathéter veineux central : étapes ? ⇒ Hygiène des mains
 ~ Enlever une voie centrale : dans quel ordre ?
 ~ Remets en ordre le retrait d’un cathéter central.
+~ Cathéter jugulaire devenu inutile : comment s’enchaîne son ablation ?
 
 @ r61-abve-l-sur1
 = Cathéter veineux en place : mesures de surveillance et d’entretien ? ⇒ Recherche d’un cordon veineux ; Compresses imprégnées d’antiseptique alcoolique ; Changement des tubulures selon protocole
@@ -13398,12 +13411,14 @@ x Palper les pouls est inutile ⇄ Les pouls sont palpés aussi
 = Embolie pulmonaire : anomalies radiographiques possibles ? ⇒ Atélectasie en bande ; Ascension de coupole ; Épanchement pleural
 ~ Embolie pulmonaire : que peut montrer la radio du thorax ?
 ~ Radio peu parlante d’une EP : quels petits signes ?
+~ Suspicion d’EP : quelles images discrètes sur le cliché thoracique ?
 
 @ r61-dthx-b-rx2
 = Dissection aortique : signe radiographique ? ⇒ Élargissement médiastinal
 ~ Dissection : que montre la radio du thorax ?
 ~ Aorte déchirée : quelle image sur le cliché de face ?
 - Hyperclarté d’un poumon / Côtes érodées
+~ Douleur déchirante dans le dos : quelle anomalie chercher sur le cliché de face ?
 
 @ r61-dthx-b-rx3
 = SCA : intérêt de la radiographie thoracique ? ⇒ Rechercher un œdème pulmonaire
@@ -13441,6 +13456,7 @@ x Palper les pouls est inutile ⇄ Les pouls sont palpés aussi
 ~ D-dimères : que sais-tu ?
 ~ Doser les D-dimères devant un essoufflement : vrai ou faux ?
 + Ils montent aussi avec l’âge ou la grossesse ⇄ Ils sont spécifiques de la thrombose
+~ Quand et comment utiliser les D-dimères ? Vrai ou faux ?
 
 @ r61-dthx-c-bio2
 = Cinétique de troponine hypersensible et conclusion : appariez. ⇒ Appariement
@@ -13453,6 +13469,7 @@ x Palper les pouls est inutile ⇄ Les pouls sont palpés aussi
 ~ À 70 ans, quel seuil pour les D-dimères ?
 ~ D-dimères ajustés à l’âge : que vaut le seuil à 70 ans ?
 - 1 000 µg/L / 350 µg/L
+~ Probabilité faible d’EP chez une septuagénaire : quelle limite de D-dimères retenir ?
 
 @ r61-dthx-c3-4urg1
 = Douleur thoracique aiguë : quatre urgences cardiovasculaires à éliminer ? ⇒ Syndrome coronarien aigu ; Dissection aortique ; Embolie pulmonaire
@@ -13639,12 +13656,14 @@ x Palper les pouls est inutile ⇄ Les pouls sont palpés aussi
 = Tableau et décision immédiate : appariez. ⇒ Appariement
 ~ Douleur thoracique et choc : quel geste pour quelle cause ?
 ~ Relie chaque tableau à son geste immédiat.
+~ Urgence thoracique vitale : quel geste sans attendre selon la cause ?
 
 @ r61-dthx-p-gra2
 = Tamponnade : traitements proscrits ? ⇒ Vasodilatateurs et diurétiques
 ~ Tamponnade : quels médicaments peuvent tuer ?
 ~ Cœur comprimé par du liquide : que ne pas donner ?
 - Dobutamine à faible dose / Paracétamol IV
+~ Turgescence jugulaire, hypotension, cœur en carafe : quels traitements aggraveraient l’état ?
 
 @ r61-dthx-pericardite
 = Douleur augmentée en décubitus et à l’inspiration, soulagée penché en avant : diagnostic ? ⇒ Péricardite aiguë
@@ -15748,6 +15767,7 @@ x Le repos strict au lit est la règle ⇄ Une activité physique adaptée reste
 = Insuffisance mitrale primaire ou secondaire ? ⇒ Primaire : lésion valvulaire ; secondaire : valve saine, VG dilaté ou ischémique
 ~ Fuite mitrale : la valve est malade, ou le ventricule ?
 ~ Trie les causes de fuite mitrale.
+~ Souffle d’IM : lésion de la valve ou cavité dilatée ?
 
 @ r61-valv-indic-chir
 = Indications d’intervention dans une valvulopathie sévère ? ⇒ RA serré avec angor d’effort ; IM sévère avec FEVG à 55 % ; IA sévère avec FEVG à 45 % ; IM sévère avec fibrillation atriale récente
@@ -16124,6 +16144,7 @@ x Un médicament rouvre la valve ⇄ Aucun médicament ne rouvre la valve
 = Choc cardiogénique : principes du traitement ? ⇒ Remplissage prudent sans congestion ; Assistance circulatoire mécanique en cas d’échec ; Chirurgie d’une complication mécanique
 ~ Choc cardiogénique : que faire ?
 ~ Pompe cardiaque en panne : quels principes de traitement ?
+~ Infarctus étendu, marbrures, PAS à 75 mmHg : quels principes thérapeutiques ?
 
 @ r61-ic-i-ett1
 = ETT dans l’insuffisance cardiaque : apports ? ⇒ FEVG ; Fonction diastolique ; Fonction ventriculaire droite ; Orientation étiologique
@@ -17202,12 +17223,14 @@ x Des sifflements prouvent un asthme ⇄ Des sifflements ne prouvent pas un asth
 = Tamponnade : signes échocardiographiques ? ⇒ Collapsus diastolique des cavités droites ; Veine cave inférieure dilatée ; Épanchement circonférentiel
 ~ Tamponnade : que montre l’écho ?
 ~ Cœur comprimé par du liquide : quels signes à l’ETT ?
+~ Péricarde plein de liquide à l’ETT : quels signes de mauvaise tolérance ?
 
 @ r61-peric-g3-tam1
 = Tamponnade : signe hémodynamique caractéristique à la palpation du pouls ? ⇒ Pouls paradoxal
 ~ Tamponnade : que sent-on au pouls ?
 ~ Pouls d’une tamponnade : quel trait ?
 - Pouls en plateau / Pouls lent et ample
+~ Tamponnade : comment le pouls varie-t-il à l’inspiration ?
 
 @ r61-peric-h-grav1
 = Pouls paradoxal : définition ? ⇒ Baisse de PAS > 10 mmHg à l’inspiration
@@ -17245,6 +17268,7 @@ x Des sifflements prouvent un asthme ⇄ Des sifflements ne prouvent pas un asth
 = Signes cliniques de tamponnade ? ⇒ Turgescence jugulaire ; Pouls paradoxal ; Hypotension ; Tachycardie
 ~ Tamponnade : que trouve-t-on à l’examen ?
 ~ Cœur comprimé par un épanchement : quels signes ?
+~ Cancer du poumon, malaise et bruits du cœur assourdis : quels signes de tamponnade ?
 
 @ r61-peric-o3-tam1
 = Tamponnade : signes cliniques et échographiques ? ⇒ Pouls paradoxal ; Turgescence jugulaire ; Compression diastolique des cavités droites ; Veine cave inférieure dilatée
@@ -17464,6 +17488,7 @@ x Des sifflements prouvent un asthme ⇄ Des sifflements ne prouvent pas un asth
 = BAV découvert : examens de première intention ? ⇒ Kaliémie ; Troponine si contexte ischémique ; Dosage de digoxine si traité ; Échocardiographie
 ~ BAV à l’ECG : quel bilan ?
 ~ Quels examens après la découverte d’un BAV ?
+~ Syncope et BAV complet : que demander aussitôt ?
 
 @ r61-bav-o3-exa1
 = Trouble conductif ou dysfonction sinusale : examens de première intention ? ⇒ Holter ECG ; Kaliémie ; TSH ; Échocardiographie
@@ -18719,6 +18744,7 @@ x Le pouce est touché en premier ⇄ Le pouce est souvent épargné
 ~ Gaz du sang au poignet : quelle artère va-t-on piquer après Allen ?
 ~ Quel geste artériel justifie de tester l’arcade palmaire ?
 - Carotide / Axillaire / Temporale
+~ Test de la perméabilité ulnaire au poignet : quelle artère va être ponctionnée ?
 
 @ r61-v70-239-25
 = Engelures et doigts violets d’un adolescent en 2020 : quel virus discuté ? ⇒ SARS-CoV-2
@@ -20146,6 +20172,7 @@ x Le cœur ralentit ⇄ Le cœur accélère
 = Thyrotoxicose : ce qui signe un Basedow ? ⇒ Orbitopathie ; Anticorps anti-récepteur de la TSH ; Goitre diffus vasculaire ; Hyperfixation diffuse
 ~ Hyperthyroïdie : qu’est-ce qui prouve un Basedow ?
 ~ Basedow plutôt qu’une autre thyrotoxicose : quels arguments ?
+~ TSH effondrée chez une femme de 30 ans : quels éléments affirment un Basedow ?
 
 @ r61-thyx-t-scin1
 = Imagerie de l’hyperthyroïdie : vrai ou faux ? ⇒ Évaluer
@@ -20652,6 +20679,7 @@ x Une TSH basse prouve une hypothyroïdie ⇄ Une TSH basse évoque plutôt une 
 ~ Cholestérol découvert à 3 g/L, fatigue : quelle anomalie lipidique lier à la thyroïde ?
 ~ Quel bilan lipidique perturbé justifie une TSH ?
 - LDL bas / Lp(a) nulle / HDL très élevé
+~ Hypothyroïdie profonde : quel paramètre lipidique est perturbé ?
 
 @ r61-v70-243-09
 = Hypothyroïdie profonde, hypothermie et coma : quel facteur déclenche souvent ce coma ? ⇒ Infection
@@ -20900,6 +20928,7 @@ x Les urines sont très concentrées ⇄ Les urines sont très diluées
 ~ Panhypopituitarisme : quelle hormone remplacer d’abord ?
 ~ Déficit hypophysaire multiple : dans quel ordre substituer ?
 - Hormone de croissance avant tout / Testostérone avant hydrocortisone
+~ TSH, T4 et cortisol effondrés après chirurgie hypophysaire : quel ordre de traitement ?
 
 @ r61-adhy-v-di
 = Polyurie à 6 L/j, osmolalité urinaire 100 mOsm/kg, glycémie normale : diagnostic à évoquer ? ⇒ Diabète insipide
@@ -21249,12 +21278,14 @@ x La natrémie baisse en général ⇄ La natrémie est normale haute ou élevé
 = Forme d’insuffisance surrénale et caractéristique : appariez. ⇒ Appariement
 ~ Surrénale ou hypophyse en panne : quel trait ?
 ~ Relie chaque insuffisance surrénale à son caractère.
+~ Déficit surrénalien : quelle caractéristique pour quelle forme ?
 
 @ r61-isur-i-def2
 = Insuffisance surrénale centrale : pourquoi l’aldostérone est-elle préservée ? ⇒ Régulation par la rénine-angiotensine
 ~ Hypophyse en panne : pourquoi l’aldostérone tient-elle ?
 ~ Qui commande l’aldostérone quand l’ACTH manque ?
 - Commande directe par la TSH / Réserves de la peau
+~ Adénome hypophysaire, kaliémie normale : quel système protège l’aldostérone ?
 
 @ r61-isur-i-syn1
 = Insuffisance corticotrope récente après chirurgie hypophysaire : Synacthène ? ⇒ Faux négatif possible
@@ -24956,6 +24987,7 @@ x La génétique explique tout ⇄ L’environnement intervient aussi
 ~ Syndrome de reprise alimentaire après un long jeûne : vrai ou faux ?
 x Il survient après un mois ⇄ Il survient dans les premiers jours
 x Le potassium augmente ⇄ Le potassium diminue
+~ Que savez-vous de la renutrition d’un grand dénutri ? Vrai ou faux ?
 
 @ r61-hta-i3-enf1
 = HTA chez l’enfant : vrai ou faux ? ⇒ Vrai/Faux
@@ -25049,6 +25081,7 @@ x Le sport reprend en une semaine ⇄ Le sport est arrêté jusqu’à guérison
 ~ Déficit en ACTH, biologie : vrai ou faux ?
 + Le cortisol de 8 h est bas ⇄ Le cortisol de 8 h est élevé
 + L’ACTH est basse ou normale ⇄ L’ACTH est très élevée
+~ Que devient l’ionogramme dans un déficit en ACTH ? Vrai ou faux ?
 
 @ r61-isur-o3-cort1
 = Insuffisance corticotrope : cortisol, ACTH et différences avec l’Addison, vrai ou faux ? ⇒ Vrai/Faux
@@ -25064,6 +25097,7 @@ x Le sport reprend en une semaine ⇄ Le sport est arrêté jusqu’à guérison
 ~ Que viser en ETP ? Vrai ou faux ?
 x Ils sont identiques pour chaque patient ⇄ Ils sont personnalisés
 x Ils sont fixés une fois pour toutes ⇄ Ils sont réévalués
+~ Comment doivent être les objectifs fixés en ETP ? Vrai ou faux ?
 
 @ r61-ircr-u2-htp1
 = Hypertension pulmonaire (ESC 2022) : vrai ou faux ? ⇒ Vrai/Faux
@@ -26010,6 +26044,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Enfant dyspnéique, médiastin élargi : quelle image demander ?
 ~ Masse du médiastin comprimant la trachée d’un enfant : quel examen ?
 - Transit pharyngo-œsophagien / Scintigraphie pulmonaire / Médiastinoscopie sans imagerie
+~ Garçon de 5 ans, masse du médiastin, stridor : quel examen demander ?
 
 @ r61-nfs-b3-sph1
 = Sphérocytes au frottis avec anémie hémolytique : causes ? ⇒ Hémolyse auto-immune ou sphérocytose
@@ -26289,24 +26324,28 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Corticoïdes : au-delà de quelle durée l’axe est-il freiné ?
 ~ Arrêt de prednisone : après combien de temps craindre une insuffisance surrénale ?
 - Plus de 24 heures / Plus d’un an / Plus de 7 jours
+~ Prednisone à 20 mg par jour : à partir de quand prévoir un sevrage prudent ?
 
 @ r61-isur-b3-k1
 = Insuffisance corticotrope : pourquoi la kaliémie est-elle normale ? ⇒ Aldostérone préservée
 ~ Déficit hypophysaire en ACTH : pourquoi pas d’hyperkaliémie ?
 ~ Potassium normal dans une panne d’ACTH : quelle explication ?
 - Rénine absente / Excès d’hormone de croissance / Diurèse osmotique
+~ Panne d’ACTH et ionogramme : quelle hormone maintient le potassium normal ?
 
 @ r61-isur-ov2-gly1
 = Insuffisance corticotrope : anomalie glycémique attendue ? ⇒ Hypoglycémie
 ~ Manque de cortisol d’origine hypophysaire : que fait la glycémie ?
 ~ Panhypopituitarisme et malaise à jeun : quelle glycémie ?
 - Glycosurie sans hyperglycémie / Hyperglycémie nocturne / Glycémie instable avec cétose
+~ Déficit en ACTH chez l’enfant à jeun : quel trouble glycémique craindre ?
 
 @ r61-isur-r3-mel1
 = Insuffisance corticotrope : signe cutané absent, contrairement à l’insuffisance surrénale primaire ? ⇒ Mélanodermie
 ~ Peau pâle ou bronzée ? Quel signe manque dans la forme hypophysaire ?
 ~ Quel signe de peau oriente vers une maladie d’Addison et non hypophysaire ?
 - Vergetures pourpres / Hirsutisme / Acanthosis nigricans
+~ Déficit en ACTH : quel signe cutané d’Addison ne verra-t-on pas ?
 
 @ r61-fa-g3-val1
 = FA valvulaire imposant un AVK : valvulopathies concernées ? ⇒ Rétrécissement mitral serré ou valve mécanique
@@ -26319,24 +26358,28 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Koïlonychie : quel élément manque ?
 ~ Quelle carence creuse les ongles ?
 - Cuivre / Iode / Vitamine D
+~ Ongles creusés chez une femme aux règles abondantes : que manque-t-il ?
 
 @ r61-peric-n2-dr1
 = Tamponnade confirmée en échographie : traitement ? ⇒ Drainage péricardique urgent
 ~ Cœur comprimé par un épanchement : que faire ?
 ~ Pouls paradoxal, choc et épanchement péricardique : quel geste ?
 - Bêtabloquant IV / Choc électrique externe / Colchicine et surveillance
+~ Tamponnade, PAS à 70 mmHg : quel geste salvateur ?
 
 @ r61-mtmv-t-etp2
 = Objectif d’ETP le mieux formulé ? ⇒ Marcher 20 min 3 fois par semaine
 ~ Quel objectif d’activité physique est assez précis ?
 ~ Choisir le meilleur objectif avec un patient sédentaire : lequel ?
 - Devenir sportif / Bouger quand il y pense / Suivre les conseils reçus
+~ Diabétique sédentaire en ETP : quelle formulation d’objectif choisir ?
 
 @ r61-fdr-l-epi2
 = INTERHEART : part du risque d’infarctus expliquée par 9 facteurs modifiables ? ⇒ ≈ 90 %
 ~ Neuf facteurs modifiables : quelle part des infarctus expliquent-ils ?
 ~ Étude INTERHEART : quel pourcentage du risque est évitable ?
 - ≈ 70 % / ≈ 20 % / ≈ 5 %
+~ Tabac, lipides, HTA et six autres facteurs : quelle part des infarctus en dépend ?
 
 @ r61-ekg-a3-axe1
 = Axe du QRS au-delà de −45° : diagnostic ? ⇒ Hémibloc antérieur gauche
@@ -27062,6 +27105,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Insuffisance surrénale aiguë : traitement immédiat ? ⇒ Hydrocortisone 100 mg IV ; Sérum salé isotonique ; Apport glucosé
 ~ Crise surrénalienne : que faire sans attendre ?
 ~ Insuffisance surrénale aiguë : quels traitements injecter ?
+~ Addisonien en choc avec vomissements : que perfuser d’emblée ?
 
 @ edn-245-autoimmunite
 = Quelles sont des causes d’insuffisance surrénale primaire de l’adulte ? ⇒ Rétraction corticale auto-immune ; Tuberculose surrénalienne ; Hémorragie bilatérale sous anticoagulant ; Métastases bilatérales
@@ -27666,16 +27710,19 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Traitement de l’anévrisme de l’aorte abdominale : vrai ou faux ? ⇒ Surveillance sous seuil ; chirurgie ouverte ou endoprothèse au-delà
 ~ Anévrisme aortique : opérer ou surveiller ? Vrai ou faux ?
 ~ AAA : diamètre et chirurgie. Vrai ou faux ?
+~ AAA découvert à 42 mm : que lui proposer, vrai ou faux ?
 
 @ r61-mtmv-psychosociales
 = Vrai ou faux sur le renforcement des compétences psychosociales ? ⇒ Renforcer le sentiment d’efficacité personnelle
 ~ Compétences psychosociales : à quoi servent-elles ? Vrai ou faux ?
 ~ Apprendre à gérer ses émotions, dès l’enfance : vrai ou faux ?
+~ Renforcer les compétences psychosociales d’un patient : vrai ou faux ?
 
 @ r61-fdr-epid
 = Épidémiologie des facteurs de risque cardiovasculaire : vrai ou faux ? ⇒ Neuf facteurs modifiables expliquent 90 % des infarctus
 ~ HTA, diabète, tabac en France : vrai ou faux ?
 ~ Facteurs de risque cardiaque : combien de Français ? Vrai ou faux ?
+~ Que savez-vous de la fréquence des facteurs de risque cardiovasculaire ? Vrai ou faux ?
 
 @ r61-pnut-sedentarite
 = Vrai ou faux sur l’inactivité physique et la sédentarité ? ⇒ La sédentarité est un facteur de risque indépendant
@@ -28043,16 +28090,19 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Mélanodermie ou pâleur : relier chaque signe au niveau de l’atteinte ⇒ Appariement
 ~ Surrénale ou hypophyse : que révèle chaque signe ?
 ~ Relie chaque signe à la cause d’insuffisance surrénale.
+~ Teint, potassium, autres hormones : à quel étage la panne surrénalienne se situe-t-elle ?
 
 @ r61-isur-s2-cen1
 = Associer chaque signe au type d’insuffisance surrénale. ⇒ Appariement
 ~ Insuffisance surrénale : périphérique ou centrale selon le signe ?
 ~ Relie chaque indice au mécanisme de l’insuffisance surrénale.
+~ Quel signe pour une atteinte des surrénales, lequel pour l’hypophyse ?
 
 @ r61-sarc-s2-ext1
 = Associer chaque atteinte de sarcoïdose à sa manifestation. ⇒ Appariement
 ~ Sarcoïdose : comment se manifeste chaque atteinte ?
 ~ Relie chaque organe ou trouble à son expression sarcoïdosique.
+~ Au-delà du thorax, comment la sarcoïdose touche-t-elle chaque organe ?
 
 @ r61-pid-h3-pnc2
 = Associer chaque pneumoconiose à son aspect scanographique ⇒ Appariement
@@ -28073,16 +28123,19 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Associer chaque stade de Leriche-Fontaine à sa clinique ⇒ Appariement
 ~ Leriche-Fontaine : que ressent le patient à chaque stade ?
 ~ AOMI : relie chaque stade à ses signes.
+~ Du pied froid à la gangrène : quel stade de Leriche-Fontaine pour chaque tableau ?
 
 @ r61-artm-s2-cla1
 = Associer chaque claudication à son mécanisme. ⇒ Appariement
 ~ Douleur de jambe : quel mécanisme pour chaque profil ?
 ~ Relie chaque type de claudication à sa cause.
+~ Il s’arrête de marcher à cause de la douleur : quelle origine selon le siège ?
 
 @ r61-fdr-l-epi1
 = Facteur de risque et prévalence : appariez. ⇒ Appariement
 ~ Facteurs de risque en France : quelle fréquence pour chacun ?
 ~ Tabac, HTA, diabète : quelle part de la population ?
+~ Quelle proportion d’adultes français porte chaque facteur de risque ?
 
 @ r61-palp-u2-exa1
 = Associer chaque situation de palpitations à l’examen adapté. ⇒ Appariement
@@ -28620,6 +28673,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Classez chaque résultat : restriction parenchymateuse ou neuromusculaire ? ⇒ DLCO effondrée → parenchymateuse
 ~ Syndrome restrictif : poumon ou muscles en cause ?
 ~ Que suggère chaque résultat d’EFR : parenchyme ou neuromusculaire ?
+~ CPT abaissée : quel indice accuse le poumon, lequel accuse les muscles ?
 
 @ r61-thr-meca
 = Range chaque cause : thrombopénie centrale ou périphérique ? ⇒ Centrale : leucémie, aplasie ; périphérique : PTI, CIVD, hypersplénisme
@@ -31145,6 +31199,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel VGM fait parler de macrocytose ?
 ~ Buveur, VGM à 108 fL, hémoglobine normale : quel seuil est dépassé ?
 - 70 fL / 85 fL / 200 fL
+~ Volume globulaire moyen : quelle limite supérieure chez l’adulte ?
 
 @ r61-v71-212-03
 = Par quoi divise-t-on l’hématocrite pour obtenir le VGM ? ⇒ Nombre d’hématies
@@ -32143,6 +32198,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quelle image périhilaire bilatérale évoque l’OAP ?
 ~ Assis au bord du lit, mousse rosée, opacités autour des deux hiles : quelle image ?
 - Lâcher de ballons / Croissant gazeux / Nid d’abeille
+~ Détresse respiratoire cardiaque : quel aspect prennent les opacités hilaires ?
 
 @ r61-v71-234-15
 = En combien de temps la radiographie d’un OAP se nettoie-t-elle ? ⇒ 24 à 48 heures
@@ -32393,12 +32449,14 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quelle localisation de la graisse est la plus athérogène ?
 ~ IMC à 27 mais tour de taille à 108 cm : quelle graisse en cause ?
 - Graisse sous-cutanée des bras / Graisse orbitaire / Graisse plantaire
+~ Obésité androïde : quel tissu graisseux est en cause ?
 
 @ r61-v71-222-08
 = Quels facteurs psychiques augmentent le risque d’infarctus ? ⇒ Stress et dépression
 ~ Quel état moral compte parmi les neuf facteurs d’INTERHEART ?
 ~ Infarctus à 49 ans, licenciement, pleurs quotidiens depuis des mois : quel facteur associé ?
 - Hypnose et méditation / Introversion / Perfectionnisme et humour
+~ Vie personnelle et infarctus : quel facteur INTERHEART a-t-il retenu ?
 
 @ r61-v71-217-01
 = Quel test rapide confirme une mononucléose de l’adolescent ? ⇒ MNI-test
@@ -33376,6 +33434,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quelle zone est respectée par l’œdème alvéolaire d’origine cardiaque ?
 ~ Poumons blancs au centre, crachats mousseux roses : quelle zone reste noire ?
 - Zone centrale / Lobe moyen / Région paracardiaque
+~ Œdème alvéolaire cardiaque sur un cliché : quelle zone est épargnée ?
 
 @ r61-v71-248-07
 = 3,5 mL d’O₂ par kg et par minute : quelle situation pour l’organisme ? ⇒ Repos assis
@@ -33737,6 +33796,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Que calculer avant de bander une jambe ulcérée ?
 ~ Ulcère malléolaire interne, varices, bandes prêtes : que faire avant ?
 - Pression oncotique / Pression intracompartimentale / Index de masse corporelle
+~ Ulcère de jambe et compression : quel calcul préalable ?
 
 @ r61-v71-228-06
 = Plaie ischémique de jambe : dans quel but demander une cartographie des artères ? ⇒ En vue d’une revascularisation
@@ -33837,6 +33897,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Comment note-t-on le galop protodiastolique ?
 ~ Insuffisance cardiaque, galop juste après le deuxième bruit : comment le noter ?
 - Frottement péricardique / Dédoublement de B1 / Éclat de B2
+~ Galop du ventricule défaillant : quel est son nom abrégé ?
 
 @ r61-v71-239-08
 = Quelle condition vasculaire vérifie-t-on avant une ponction artérielle au poignet ? ⇒ Arcade palmaire perméable
@@ -34260,6 +34321,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Arrêt du tabac : quel délai retire le facteur de risque du calcul ?
 ~ Il a écrasé sa dernière cigarette en 2024 : combien d’années reste-t-il classé fumeur ?
 - 1 an / 15 ans / 6 mois
+~ Ancien fumeur : quand son tabagisme sort-il des facteurs de risque ?
 
 @ r61-v71-222-14
 = Hérédité coronaire masculine : quel âge limite au premier degré ? ⇒ 55 ans
@@ -34567,12 +34629,14 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Sirop codéiné : à partir de quel anniversaire peut-on le délivrer ?
 ~ 9 ans, toux sèche, reste d’un sirop codéiné du père : quel âge minimal ?
 - 3 ans / 8 ans / 5 ans
+~ Codéine contre la toux : quel âge minimal ?
 
 @ r61-v71-204-14
 = Métaboliseur ultrarapide sous codéine : quel accident ? ⇒ Dépression respiratoire
 ~ Quel danger vital un sirop opioïde fait-il courir à un enfant ?
 ~ Enfant opéré des amygdales, codéine, très endormi, pupilles serrées : quel danger ?
 - Hémolyse aiguë / Agranulocytose / Rhabdomyolyse
+~ Pourquoi la codéine est-elle interdite après une amygdalectomie ?
 
 @ r61-v71-207-04
 = Masse hilaire de 4 cm d’un fumeur : comment obtenir la preuve ? ⇒ Fibroscopie bronchique
@@ -34993,6 +35057,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel score ajoute l’HbA1c et le DFG aux facteurs classiques ?
 ~ DT2 de 60 ans, jamais d’infarctus, statine à discuter : quel calculateur ouvrir ?
 - GRACE / FINDRISC / FRAX
+~ Prédire infarctus et AVC à dix ans chez un DT2 : quel outil ?
 
 @ r61-v71-240-07
 = 0,48 g/L, resucré par son épouse : quel critère de sévérité ? ⇒ Aide d’un tiers nécessaire
@@ -35045,6 +35110,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Par quel facteur le DT2 élève-t-il la fréquence des infarctus ?
 ~ Deux frères de 60 ans, l’un diabétique : quel rapport de risque coronaire ?
 - ≈ 1,3 / ≈ 5 / ≈ 20
+~ Diabète et infarctus : par combien la probabilité est-elle multipliée ?
 
 @ r61-v71-244-23
 = Prolactinome de l’homme : quel symptôme mène chez l’urologue ? ⇒ Baisse de libido, impuissance
@@ -35611,12 +35677,14 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel nom porte la phlébite du bras déclenchée par l’effort ?
 ~ Rameur de 22 ans, bras gonflé et violacé après l’entraînement : quel syndrome ?
 - Leriche / Cockett / Trousseau
+~ Volleyeur au bras violacé et gonflé après un tournoi : quel syndrome ?
 
 @ r61-v71-226-39
 = Phlébite ilio-fémorale massive sans ischémie : quel nom latin ? ⇒ Phlegmatia alba dolens
 ~ Quel terme désigne une cuisse gonflée et pâle par thrombose veineuse étendue ?
 ~ Accouchée de 10 jours, membre énorme et blanc, pouls présents : quel nom ?
 - Phlegmatia cerulea dolens / Cutis marmorata / Erythema migrans
+~ Jambe blanche et énorme d’une thrombose proximale : comment la nomme-t-on ?
 
 @ r61-v71-247-39
 = Quel antidiabétique oral réduit surtout la production hépatique de glucose ? ⇒ Metformine
