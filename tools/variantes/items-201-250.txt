@@ -572,6 +572,7 @@ x Un enfant qui va mieux peut rentrer sans avis ⇄ Un syndrome de pénétration
 = Grade mMRC et dyspnée : appariez. ⇒ Appariement
 ~ Relie chaque grade mMRC à l’essoufflement.
 ~ De 0 à 4 : quel effort essouffle le patient ?
+~ Échelle mMRC : quel niveau d’essoufflement pour quel grade ?
 
 @ r61-dysp-r2-def1
 = Dyspnée, polypnée et échelle mMRC : vrai ou faux ? ⇒ Vrai/Faux
@@ -1799,12 +1800,14 @@ x Une toux grasse se bloque ⇄ Une toux grasse ne se bloque pas
 = Saignement extériorisé par la bouche et origine : appariez. ⇒ Appariement
 ~ Relie l’aspect du sang à son point de départ.
 ~ Du sang sort de la bouche : d’où vient-il ?
+~ Crachat, vomissement ou saignement de nez : quel aspect du sang les distingue ?
 
 @ r61-hemo-p-def2
 = Hémoptysie : origine du sang ? ⇒ Voies aériennes sous-glottiques
 ~ Hémoptysie : de quel étage vient le sang ?
 ~ Cracher du sang en toussant : où saigne-t-il ?
 - Rhinopharynx / Estomac
+~ Sang rejeté dans un effort de toux : de quelle région provient-il ?
 
 @ r61-hemo-q-def1
 = Crachats noirâtres dans les jours suivant une hémoptysie : nom ? ⇒ Queue de l’hémoptysie
@@ -2187,6 +2190,7 @@ x Le choc hémorragique tue avant l’asphyxie ⇄ L’asphyxie tue avant le cho
 ~ Pus dans la plèvre : que faire ? Vrai ou faux ?
 ~ Plèvre infectée : que sais-tu ?
 + Une kinésithérapie respiratoire suit ⇄ Un repos strict au lit suit
+~ Ponction pleurale ramenant un liquide purulent : quelle suite ? Vrai ou faux ?
 
 @ r61-plr-n2-rx1
 = Épanchement pleural sur radiographie de face debout : vrai ou faux ? ⇒ Vrai/Faux
@@ -2208,6 +2212,7 @@ x Un glucose pleural très bas rassure ⇄ Un glucose pleural très bas inquièt
 ~ Empyème : que sais-tu ?
 ~ Épanchement infecté : vrai ou faux ?
 + Le glucose pleural est bas ⇄ Le glucose pleural est élevé
+~ Fièvre, mauvaises dents et épanchement purulent : vrai ou faux ?
 
 @ r61-plr-r3-ate1
 = Épanchement pleural massif sans déviation médiastinale controlatérale : mécanisme à évoquer ? ⇒ Atélectasie associée
@@ -2582,6 +2587,7 @@ x La radiographie voit mieux une petite quantité ⇄ L’échographie voit mieu
 = Associe chaque compartiment médiastinal à sa masse typique chez l’enfant. ⇒ Antérieur : lymphome ; moyen : adénopathies, kyste bronchogénique ; postérieur : neuroblastome
 ~ Masse du médiastin chez un enfant : quelle tumeur à quel endroit ?
 ~ Devant, au milieu, derrière : relie la masse au compartiment.
+~ Radio de thorax d’un enfant, masse médiastinale : quel siège pour quelle tumeur ?
 
 @ r61-opth-n-alv1
 = Syndrome alvéolaire radiographique : signes ? ⇒ Bronchogramme aérien ; Contours flous ; Opacités confluentes
@@ -2962,6 +2968,7 @@ x Le poumon devient noir à cet endroit ⇄ La zone devient blanche
 = Quelles conséquences l’hypoxémie chronique entraîne-t-elle ? ⇒ Polyglobulie ; Hypertension pulmonaire ; Rétention hydrosodée ; Décompensations aiguës
 ~ Manque d’oxygène pendant des années : quels effets ?
 ~ Hypoxémie chronique : que fait-elle au corps ?
+~ PaO2 basse depuis longtemps : quelles conséquences craindre ?
 
 @ edn-208-syncope
 = Quels symptômes doivent faire évoquer une hypertension pulmonaire ? ⇒ Dyspnée d’effort progressive ; Syncope d’effort ; Œdèmes des membres inférieurs ; Éclat de B2 au foyer pulmonaire
@@ -3132,6 +3139,7 @@ x Le poumon devient noir à cet endroit ⇄ La zone devient blanche
 = Résultat des EFR et trouble : appariez. ⇒ Appariement
 ~ EFR : quel trouble derrière chaque résultat ?
 ~ Relie chaque résultat de spirométrie à son trouble.
+~ Lire des EFR : quelle anomalie correspond à quel trouble ?
 
 @ r61-ircr-r-o2h2
 = Excès d’oxygène chez l’hypercapnique : mécanismes ? ⇒ Levée de la vasoconstriction hypoxique ; Effet Haldane ; Moindre stimulation ventilatoire
@@ -3324,6 +3332,7 @@ x Un antibiotique est donné à chaque fois ⇄ Un antibiotique se donne surtout
 = Range chaque argument : en faveur d’une BPCO ou d’un asthme ? ⇒ BPCO : fumeur > 40 ans, obstruction persistante ; asthme : jeune, atopie, réversibilité
 ~ BPCO ou asthme ? Trie les arguments.
 ~ Quel élément penche vers la BPCO, lequel vers l’asthme ?
+~ Dyspnée sifflante : chaque élément évoque-t-il l’asthme ou la BPCO ?
 
 @ r61-bpco-def
 = Critère spirométrique qui définit la BPCO ? ⇒ VEMS/CVF < 0,7 après bronchodilatateur
@@ -3397,6 +3406,7 @@ x Une radiographie normale exclut une BPCO ⇄ Une radiographie normale est poss
 = Mesures du traitement de fond de la BPCO qui modifient l’évolution ? ⇒ Sevrage tabagique ; Réhabilitation respiratoire ; Vaccination antigrippale
 ~ BPCO stable : quelles mesures font la différence à long terme ?
 ~ Hors inhalateurs, que proposer à un BPCO ?
+~ Mieux vivre avec une BPCO : quelles mesures en dehors des aérosols ?
 
 @ r61-bpco-o-img1
 = BPCO : indications du scanner thoracique ? ⇒ Bilan avant réduction de volume ; Suspicion de cancer bronchique ; Bronchectasies suspectées
@@ -4143,6 +4153,7 @@ x Quatre heures par jour suffisent ⇄ Il faut au moins 15 heures par jour
 = Pneumopathie interstitielle diffuse : bilan biologique ? ⇒ Anticorps antinucléaires ; Précipitines si exposition antigénique ; Enzyme de conversion si sarcoïdose suspectée
 ~ PID : que demander au laboratoire ?
 ~ Pneumopathie interstitielle : quelle prise de sang ?
+~ Fibrose pulmonaire de cause inconnue : quels dosages sanguins ?
 
 @ r61-pid-m-efr1
 = PID fibrosante : anomalies des EFR ? ⇒ Trouble ventilatoire restrictif ; DLCO abaissée ; VEMS/CVF normal
@@ -5856,6 +5867,7 @@ x Il convient dès la naissance ⇄ Il est déconseillé avant 1 an
 ~ Hémoglobine à 8 g/dL et douleur thoracique : quel symptôme fait décider la transfusion ?
 ~ Quel symptôme coronarien traduit une anémie mal tolérée ?
 - Bourdonnements / Chute de cheveux / Glossite
+~ Coronarien anémié : quelle plainte abaisse le seuil transfusionnel ?
 
 @ r61-v70-213-36
 = Réticulocytes à 200 G/L sans hémolyse : quelle autre cause ? ⇒ Hémorragie aiguë récente
@@ -7433,6 +7445,7 @@ x On attend la NFS pour injecter ⇄ On injecte avant tout résultat
 = Causes fréquentes de CIVD ? ⇒ Sepsis grave ; Hématome rétroplacentaire ; Leucémie aiguë promyélocytaire
 ~ CIVD : après quoi survient-elle ?
 ~ Quelles maladies déclenchent une CIVD ?
+~ Coagulation activée dans tout l’organisme : quelles maladies en sont l’origine ?
 
 @ r61-hem-d-phy2
 = Fibrinolyse : enzyme qui dissout le caillot ? ⇒ Plasmine
@@ -7473,12 +7486,14 @@ x On attend la NFS pour injecter ⇄ On injecte avant tout résultat
 = CIVD : étiologies fréquentes ? ⇒ Leucémie aiguë promyélocytaire ; Mort fœtale in utero ; Sepsis
 ~ CIVD : quelles causes chercher ?
 ~ Fibrinogène effondré, plaquettes basses : quelles maladies causales ?
+~ Saignements diffus et D-dimères très hauts : quelles étiologies chercher ?
 
 @ r61-hem-h3-civd2
 = CIVD de leucémie promyélocytaire : traitement urgent spécifique ? ⇒ Acide tout-trans-rétinoïque
 ~ Leucémie à promyélocytes et CIVD : que donner tout de suite ?
 ~ LAM3 qui saigne : quel médicament cible la cause ?
 - Rituximab / Imatinib
+~ Leucémie à promyélocytes : quel traitement donner avant même la génétique ?
 
 @ r61-hem-hemoph-acq
 = Sujet âgé, grands hématomes spontanés, TCA allongé non corrigé par le plasma témoin ? ⇒ Hémophilie acquise
@@ -7785,6 +7800,7 @@ x Le TP est allongé ⇄ Le TP est normal
 ~ Découverte d’une thrombopénie : quel document du passé aide le plus ?
 ~ Thrombopénie isolée d’un bilan de routine : à quoi la comparer ?
 - Radiographies / Électrocardiogramme / Carnet de vaccination
+~ Thrombopénie de découverte fortuite : que demander au laboratoire de ville ?
 
 @ r61-v69-216-08
 = Numération sur citrate : par combien multiplier le résultat ? ⇒ 1,1
@@ -8015,6 +8031,7 @@ x Le TP est allongé ⇄ Le TP est normal
 ~ Contrôle d’une thrombopénie douteuse : quel tube prendre ?
 ~ Quelle couleur de tube sert au bilan de coagulation ?
 - Gris / Jaune / Rose
+~ Amas plaquettaires sous EDTA : quel bouchon pour le second tube ?
 
 @ r61-v70-216-31
 = Thrombasthénie de Glanzmann : quel récepteur plaquettaire manque ? ⇒ GPIIb-IIIa
@@ -8603,6 +8620,7 @@ x Le TP est allongé ⇄ Le TP est normal
 = Fer oral de l’adulte : modalités de prise ? ⇒ Un jour sur deux ; À distance des repas ; Plusieurs mois
 ~ Comprimés de fer : comment les prendre ?
 ~ Fer oral : quels conseils de prise ?
+~ Ordonnance de sulfate ferreux : quelles consignes donner ?
 
 @ r61-fer-c3-elec1
 = Microcytose de l’enfant, ferritine normale sans inflammation : examen ? ⇒ Électrophorèse de l’hémoglobine
@@ -8815,6 +8833,7 @@ x Les ongles deviennent plus durs ⇄ Les ongles deviennent cassants
 ~ Hémoglobine redevenue normale sous fer : jusqu’à quand poursuivre ?
 ~ Fer oral contre une carence : jusqu’à quel terme ?
 - Jusqu’à un VGM de 80 fL / Encore 2 semaines
+~ Carence martiale traitée : jusqu’à quel moment continuer les comprimés ?
 
 @ r61-fer-v-bilan
 = Homme, ferritine à 8 µg/L : examen prioritaire ? ⇒ Endoscopies haute et basse
@@ -9904,6 +9923,7 @@ x Un antécédent familial à {80-85} ans compte ⇄ Un antécédent familial co
 ~ Surpoids et cœur : que sais-tu ?
 ~ Surpoids et artères : tri du vrai et du faux.
 + Il favorise l’hypertension artérielle ⇄ Il protège de l’hypertension artérielle
+~ Obésité abdominale et artères : vrai ou faux ?
 
 @ r61-fdr-v-ap
 = Activité physique recommandée à l’adulte pour la prévention cardiovasculaire ? ⇒ 150 minutes modérées par semaine
@@ -10639,6 +10659,7 @@ x Une chute est sans rapport avec le traitement ⇄ Une chute fait revoir le tra
 = Objectifs de la consultation d’annonce de l’HTA ? ⇒ Expliquer les risques de l’HTA ; Apprendre l’automesure ; Proposer des règles hygiéno-diététiques
 ~ Annoncer une hypertension : que transmettre au patient ?
 ~ Première consultation dédiée à l’HTA : quels buts ?
+~ Hypertension tout juste confirmée : que doit apporter la consultation dédiée ?
 
 @ r61-hta-b3-mal1
 = HTA sévère, urgence et HTA maligne : vrai ou faux ? ⇒ Vrai/Faux
@@ -11221,6 +11242,7 @@ x Un scanner des surrénales est fait d’emblée ⇄ Le scanner des surrénales
 ~ « Ma tension est bonne, j’arrête ? » Combien de temps traiter ?
 ~ HTA nouvelle : pour combien de temps prend-on des comprimés ?
 - Une semaine par mois / Pendant l’hiver / Jusqu’à la fin de la boîte
+~ Comprimés contre l’hypertension : pour quelques mois ou combien de temps ?
 
 @ r61-v69-224-02
 = Traiter une HTA après 80 ans : quelle maladie du cœur évite-t-on surtout ? ⇒ Insuffisance cardiaque
@@ -12077,6 +12099,7 @@ x Il irradie la patiente enceinte ⇄ Il n’irradie pas
 ~ EP possible, clairance à {15-25} mL/min : quelle imagerie ?
 ~ Produit de contraste à éviter : comment chercher une EP ?
 - Artériographie pulmonaire / TEP-scanner
+~ Insuffisant rénal sévère et EP possible : quel examen sans iode ?
 
 @ r61-mtev-ov4-amb1
 = EP, sPESI à 0, VD normal, entourage présent : prise en charge ? ⇒ Traitement ambulatoire
@@ -12179,6 +12202,7 @@ x Il irradie la patiente enceinte ⇄ Il n’irradie pas
 ~ EP : quelle image pour quel patient ?
 ~ Prouver une embolie pulmonaire : tri du vrai et du faux.
 x Une radiographie normale élimine une EP ⇄ Une radiographie normale n’élimine pas une EP
+~ Suspicion d’EP : quel examen selon le terrain ? Vrai ou faux ?
 
 @ r61-mtev-r-can1
 = MTEV non provoquée : recherche de cancer de première intention ? ⇒ Interrogatoire et examen complet ; Toucher rectal et pelvien ; Radiographie thoracique ; Dépistages organisés à jour
@@ -12956,6 +12980,7 @@ x Palper les pouls est inutile ⇄ Les pouls sont palpés aussi
 ~ Plaie noire et très douloureuse de la jambe chez une hypertendue : laquelle ?
 ~ Femme âgée hypertendue, ulcère nécrotique hyperalgique : que suspecter ?
 - Ulcère artériel de l’avant-pied / Panaris
+~ Escarre noire hyperalgique de la face externe d’une jambe : quelle maladie ?
 
 @ r61-ulj-d-comp1
 = Ulcère de jambe et eczéma périulcéreux : examen ? ⇒ Tests épicutanés
@@ -13447,6 +13472,7 @@ x Palper les pouls est inutile ⇄ Les pouls sont palpés aussi
 = Associe chaque aspect ECG à l’urgence évoquée. ⇒ ST+ systématisé avec miroir, S1Q3, ST+ diffus concave, alternance électrique
 ~ Quel tracé pour quelle urgence ?
 ~ Douleur du thorax : relie l’ECG au diagnostic.
+~ Douleur thoracique aiguë : quel diagnostic derrière chaque tracé ?
 
 @ r61-dthx-ep-clinique
 = Arguments cliniques pour une embolie pulmonaire ? ⇒ Dyspnée brutale ; Signes de thrombose veineuse profonde ; Tachycardie
@@ -13628,6 +13654,7 @@ x Palper les pouls est inutile ⇄ Les pouls sont palpés aussi
 ~ Péricardite : comment l’ECG change-t-il au fil des jours ?
 ~ ECG d’une péricardite : quelle évolution attendre ?
 - Bloc de branche gauche puis droit / Mort des potentiels en une heure
+~ Tracés répétés d’une péricardite : comment évoluent les anomalies ?
 
 @ r61-dthx-t3-vd1
 = Douleur thoracique avec choc, échocardiographie : cœur droit dilaté, orientation ? ⇒ Embolie pulmonaire grave
@@ -17145,6 +17172,7 @@ x Des sifflements prouvent un asthme ⇄ Des sifflements ne prouvent pas un asth
 ~ Mal qui augmente couché et cède en se penchant, frottement : diagnostic ?
 ~ Jeune adulte, virose récente, bruit de cuir neuf au cœur : maladie ?
 - Myocardite fulminante / Pneumothorax
+~ Douleur qui cède assis, buste en avant : quelle inflammation ?
 
 @ r61-peric-q2-hosp1
 = Péricardite aiguë : critères de mauvais pronostic imposant l’hospitalisation ? ⇒ Fièvre > 38 °C ; Épanchement abondant ; Début subaigu ; Échec des AINS à 1 semaine
@@ -19996,6 +20024,7 @@ x Le cœur ralentit ⇄ Le cœur accélère
 ~ Trop d’hormones thyroïdiennes : que sais-tu ?
 ~ Fabrication ou libération d’hormones ? Vrai ou faux ?
 + Basedow : hyperproduction hormonale ⇄ Basedow : simple libération de stock
+~ Excès d’hormones : la thyroïde en fabrique-t-elle toujours trop ? Vrai ou faux ?
 
 @ r61-thyx-ov1-scin
 = Hyperthyroïdie, anticorps anti-récepteurs de la TSH négatifs : imagerie fonctionnelle à réaliser ? ⇒ Scintigraphie
@@ -23685,6 +23714,7 @@ x Un besoin d’oxygène est compatible avec Hestia négative ⇄ Un besoin d’
 ~ Traitement par comprimés de fer : combien de temps ? Vrai ou faux ?
 ~ Le traitement martial oral : vrai ou faux ?
 + La ferritine contrôle la recharge des réserves ⇄ Le VGM contrôle la recharge des réserves
+~ Traitement oral d’une ferritine basse : que sait-on ? Vrai ou faux ?
 
 @ edn-245-synacthene
 = Test au Synacthène : vrai ou faux ? ⇒ 250 µg, cortisol à 0 et 30-60 min, normal si pic suffisant
@@ -24161,6 +24191,7 @@ x Un écho-doppler retarde la chirurgie sans dommage ⇄ La revascularisation pr
 = Ordonne le bilan d’une carence martiale chez un homme. ⇒ Ferritine, NFS, endoscopies haute et basse avec biopsies duodénales, vidéocapsule si négatif
 ~ Homme de 60 ans sans réserves en fer : quelle suite d’examens ?
 ~ Anémie ferriprive masculine : remets le bilan dans l’ordre.
+~ Anémie microcytaire d’un homme : quel examen, puis lesquels ?
 
 @ edn-205-angioscanner
 = Classe le bilan d’une hémoptysie de moyenne abondance, patient stable. ⇒ Biologie, angioscanner thoracique, puis fibroscopie bronchique
@@ -24351,6 +24382,7 @@ x Un agoniste dopaminergique est donné d’emblée ⇄ Un agoniste dopaminergiq
 ~ Scanner injecté devant une hémoptysie : vrai ou faux ?
 x Il est réservé aux échecs de la fibroscopie ⇄ Il précède souvent la fibroscopie
 x Les artères pulmonaires saignent le plus souvent ⇄ Les artères bronchiques saignent le plus souvent
+~ Imagerie avant embolisation d’une hémoptysie : que sait-on ? Vrai ou faux ?
 
 @ r61-hypot-a-epi1
 = Hypothyroïdie : terrain et fréquence, vrai ou faux ? ⇒ Évaluer
@@ -24566,6 +24598,7 @@ x Une syncope s’en passe ⇄ Une syncope impose un ECG
 ~ Foie, cœur et gènes devant un excès de fer : vrai ou faux ?
 x La mutation C282Y à l’état hétérozygote suffit ⇄ La mutation C282Y homozygote est en cause
 x L’IRM est sans intérêt ⇄ L’IRM mesure le fer du foie
+~ Bilan d’une ferritine élevée : que faire et pourquoi ? Vrai ou faux ?
 
 @ r61-opth-j3-int1
 = Syndrome interstitiel radiologique : vrai ou faux ? ⇒ Vrai/Faux
@@ -24721,6 +24754,7 @@ x Le délai est de 2 jours ⇄ Le délai est de 2 à 6 semaines
 ~ Bilan d’un cœur qui pompe mal : vrai ou faux ?
 + La coronarographie se discute ⇄ La scintigraphie osseuse est systématique
 + La TSH est dosée ⇄ Le PSA est dosé
+~ Insuffisance cardiaque récente : quel bilan complémentaire ? Vrai ou faux ?
 
 @ r61-ivc-s2-fdr1
 = Varices : hérédité, pilule et station debout, vrai ou faux ? ⇒ Vrai/Faux
@@ -24736,6 +24770,7 @@ x La maigreur les favorise ⇄ L’obésité les favorise
 ~ Ulcère de Martorell : vrai ou faux ?
 + HTA et diabète en sont le terrain ⇄ Varices et phlébite en sont le terrain
 + Une greffe cutanée soulage ⇄ Une contention forte soulage
+~ Nécrose cutanée de jambe chez une hypertendue âgée : vrai ou faux ?
 
 @ r61-palp-u2-nev1
 = « Névrose cardiaque » devant des palpitations : vrai ou faux ? ⇒ Vrai/Faux
@@ -24743,6 +24778,7 @@ x La maigreur les favorise ⇄ L’obésité les favorise
 ~ Cœur qui bat fort chez un anxieux : vrai ou faux ?
 x L’ECG est inutile chez l’anxieux ⇄ Un ECG est fait
 x Une anémie est hors de cause ⇄ Une anémie est recherchée
+~ Palpitations sans maladie retrouvée : peut-on conclure au stress ? Vrai ou faux ?
 
 @ r61-mtev-j3-htp1
 = Avant d’arrêter l’anticoagulation après une EP : vrai ou faux ? ⇒ Vrai/Faux
@@ -24757,6 +24793,7 @@ x Une anémie est hors de cause ⇄ Une anémie est recherchée
 ~ Enfant hypertendu, quelle cause ? Vrai ou faux ?
 x Le brassard adulte convient ⇄ Le brassard est adapté au bras
 x Le cœur en est la première cause ⇄ Le rein en est la première cause
+~ Hypertension avant 18 ans : causes et conduite, vrai ou faux ?
 
 @ r61-athr-y2-img1
 = Patient athéromateux : explorations, vrai ou faux ? ⇒ Vrai/Faux
@@ -24764,6 +24801,7 @@ x Le cœur en est la première cause ⇄ Le rein en est la première cause
 ~ Artères malades, bilan des autres territoires : vrai ou faux ?
 x Une coronarographie est systématique ⇄ Un ECG de repos est fait
 x L’écho-Doppler carotidien est irradiant ⇄ L’écho-Doppler carotidien est sans rayonnement
+~ Athérome : quand demander quel examen ? Vrai ou faux ?
 
 @ r61-isur-y2-sv1
 = Insuffisance surrénale traitée : surveillance, vrai ou faux ? ⇒ Vrai/Faux
@@ -24771,6 +24809,7 @@ x L’écho-Doppler carotidien est irradiant ⇄ L’écho-Doppler carotidien es
 ~ Hydrocortisone au long cours, le contrôle : vrai ou faux ?
 x L’ACTH guide la dose ⇄ La clinique guide la dose
 x Une hypotension évoque un surdosage ⇄ Une hypotension évoque un sous-dosage
+~ Contrôle d’un traitement surrénalien substitutif : vrai ou faux ?
 
 @ r61-ivc-c-ceap3
 = Maladie veineuse chronique : vrai ou faux ? ⇒ Vrai/Faux
@@ -26020,6 +26059,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Hydrocortisone substitutive : sur quoi juge-t-on la dose ?
 ~ Addison traité : quel suivi ?
 - Par le cortisol libre urinaire / Par le cortisol salivaire de minuit / Par la glycémie à jeun
+~ Patient sous hydrocortisone à vie : comment vérifier la dose ?
 
 @ r61-adp-examens-enfant
 = Enfant, adénopathie cervicale inflammatoire après une angine, bon état général : conduite ? ⇒ Antibiotique et réévaluation
@@ -26735,46 +26775,55 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Quelles sont les principales complications d’une péricardite aiguë ? ⇒ Récidive ; Tamponnade ; Péricardite chronique constrictive ; Myopéricardite
 ~ Péricardite aiguë : que peut-il arriver ensuite ?
 ~ Après une péricardite : quelles complications craindre ?
+~ Péricarde inflammé : quelles évolutions défavorables ?
 
 @ r61-peric-e3-tamp1
 = Tamponnade : signes cliniques ? ⇒ Pouls paradoxal ; Turgescence jugulaire ; Hypotension artérielle
 ~ Cœur comprimé : quels signes à l’examen ?
 ~ Tamponnade : comment la reconnaître cliniquement ?
+~ Épanchement qui étouffe le cœur : quels signes au lit du malade ?
 
 @ edn-228-06-qc
 = Éléments du diagnostic d’angiodermite nécrotique ? ⇒ Femme âgée hypertendue ; Début brutal ; Douleur intense
 ~ Ulcère nécrotique hyperalgique : quels éléments pour l’angiodermite ?
 ~ Angiodermite nécrotique : sur quoi la reconnaît-on ?
+~ Ulcère de Martorell : quels arguments le font reconnaître ?
 
 @ r61-isur-w2-sig1
 = Insuffisance surrénale primaire : signes cliniques et biologiques ? ⇒ Mélanodermie des plis palmaires ; Taches ardoisées des muqueuses ; Hyponatrémie avec natriurèse inadaptée ; Hyperkaliémie
 ~ Quels éléments font reconnaître une maladie d’Addison ?
 ~ Déficit surrénalien primaire : quel tableau clinique et biologique ?
+~ Peau bronzée et ionogramme perturbé : que réunit la maladie d’Addison ?
 
 @ edn-243-coma
 = Complications de l’hypothyroïdie ? ⇒ Coma myxœdémateux ; Péricardite ; Insuffisance coronaire ; Fausse couche
 ~ Hypothyroïdie non traitée : que risque-t-on ?
 ~ Quelles complications a une hypothyroïdie profonde ?
+~ Des années sans hormone thyroïdienne : quelles complications ?
 
 @ r61-mtmv-e3-ali1
 = Maladie rénale chronique : conseils alimentaires ? ⇒ Apports protidiques modérés ; Sel limité ; Surveillance du potassium
 ~ MRC : que conseiller à table ?
 ~ Rein malade : quelles règles alimentaires ?
+~ Débit de filtration réduit : que modifier dans l’alimentation ?
 
 @ r61-athr-imagerie
 = Recherche d’autres localisations chez un patient athéromateux ? ⇒ Index de pression systolique ; ECG de repos ; Écho-Doppler des troncs supra-aortiques selon le contexte
 ~ Athérome connu d’un territoire : où et comment en chercher ailleurs ?
 ~ Patient athéromateux : quels examens pour les autres artères ?
+~ Artérite des jambes connue : comment dépister cœur, carotides et aorte ?
 
 @ edn-245-carte
 = Comment prévenir l’insuffisance surrénale aiguë ? ⇒ Éducation thérapeutique ; Hydrocortisone parentérale lors d’une chirurgie ; Décroissance progressive d’une corticothérapie prolongée ; Carte d’insuffisant surrénalien
 ~ Insuffisant surrénalien : comment éviter la crise ?
 ~ Crise surrénalienne : quelles consignes de prévention ?
+~ Éviter une décompensation surrénalienne : quelles mesures enseigner ?
 
 @ r61-isur-e3-prev1
 = Insuffisance surrénale traitée : outils de prévention de la crise ? ⇒ Carte d’insuffisant surrénalien ; Hydrocortisone injectable au domicile ; Dose augmentée en cas de fièvre
 ~ Addison traité : que doit-il toujours avoir ou savoir ?
 ~ Patient sous hydrocortisone : quels moyens de sécurité ?
+~ Addisonien en voyage : que doit-il emporter et savoir ?
 
 @ r61-dnut-e3-adu1
 = Dénutrition de l’adulte : causes iatrogènes ? ⇒ Régime restrictif prolongé ; Chimiothérapie ; Polymédication
@@ -27763,6 +27812,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Associe chaque situation à l’adaptation de l’hydrocortisone. ⇒ Fièvre : doubler ou tripler ; vomissements : 100 mg IM ; chirurgie lourde : 100 mg IV puis 200 mg/24 h
 ~ Insuffisant surrénal : comment adapter l’hydrocortisone ?
 ~ Relie chaque stress à la dose d’hydrocortisone.
+~ Fièvre, vomissements, opération : quelle dose d’hydrocortisone dans chaque cas ?
 
 @ r61-dnut-e3-enf1
 = Mécanisme de dénutrition de l’enfant et exemple : appariez. ⇒ Appariement
@@ -27873,11 +27923,13 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Associez chaque maladie chronique à la mesure alimentaire prioritaire. ⇒ HTA → réduction du sel
 ~ Maladies chroniques : quelle priorité dans l’assiette ?
 ~ Relie chaque maladie chronique à son conseil alimentaire clé.
+~ Conseils nutritionnels : quelle mesure passe en premier dans chaque maladie ?
 
 @ r61-mtmv-k3-ali1
 = Associer chaque maladie chronique à son conseil alimentaire ⇒ Appariement
 ~ Que conseiller à table pour chaque maladie ?
 ~ Relie chaque patient chronique à son régime.
+~ À chaque malade chronique, son conseil de table : lequel ?
 
 @ r61-nfs-c-fro1
 = Anomalie du frottis et cause : appariez. ⇒ Appariement
@@ -30875,6 +30927,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel premier objectif de perte de poids fixer dans l’obésité ?
 ~ 110 kg, 155/95, refuse les médicaments : quelle perte proposer ?
 - 1 à 2 % / 30 à 40 % / 80 %
+~ Maigrir pour faire baisser sa tension : quel pourcentage du poids viser ?
 
 @ r61-v71-233-01
 = Valve qui fuit par prolapsus : quelle chirurgie choisir d’abord ? ⇒ Plastie mitrale
@@ -31548,6 +31601,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quelle mesure change le plus l’histoire de la BPCO ?
 ~ VEMS moins 80 mL en un an, fume encore : quelle mesure passe avant toutes ?
 - Cure thermale / Oxygène nocturne / Antitussif
+~ Ralentir une BPCO : quelle est la mesure la plus efficace ?
 
 @ r61-v71-209-12
 = Quelle cellule du sang guide le corticoïde inhalé dans la BPCO ? ⇒ Éosinophiles
@@ -32386,6 +32440,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Que demander devant des D-dimères positifs et une dyspnée inexpliquée ?
 ~ Dyspnée après un vol de dix heures, D-dimères à 2 400, stable : quel examen ?
 - IRM cardiaque / Bronchoscopie / Pléthysmographie
+~ Embolie possible, D-dimères élevés, rein normal : quelle imagerie ?
 
 @ r61-v71-226-17
 = Quel examen affirme une phlébite proximale ? ⇒ Écho-doppler veineux
@@ -32459,18 +32514,21 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel modèle remplace le médecin qui décide seul ?
 ~ HTA récente, deux classes possibles, patient invité à choisir : quel principe ?
 - Observance contrôlée / Contrat de soins / Avis collégial
+~ Choisir ensemble, médecin et patient bien informé : comment dit-on ?
 
 @ r61-v71-224-16
 = Prédiabète ou HTA légère : quel premier traitement ? ⇒ Mesures d’hygiène de vie
 ~ Que propose-t-on avant tout médicament quand le risque est faible ?
 ~ 145/92 confirmé, 42 ans, aucun autre facteur : par quoi commencer ?
 - Aspirine / Jeûne / Hospitalisation
+~ Hypertension légère et faible risque : que tenter pendant trois mois ?
 
 @ r61-v71-224-17
 = Quelle maladie une HTA de longue date provoque-t-elle par surcharge de pression ? ⇒ Insuffisance cardiaque
 ~ Quel événement baisse le plus quand on traite l’HTA après 80 ans ?
 ~ Femme de 84 ans, 180/80 depuis dix ans, essoufflée à plat : quelle maladie ?
 - Myxome / Valvulopathie rhumatismale / Asthme
+~ Des années de pression haute : vers quoi évolue le ventricule gauche ?
 
 @ r61-v71-224-18
 = Quel trouble ionique fait chuter un aîné sous thiazidique et ISRS ? ⇒ Hyponatrémie
@@ -32508,6 +32566,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Que devient un poumon quand le ventricule gauche lâche brutalement ?
 ~ Infarctus hier, assis, essoufflé, crépitants jusqu’aux sommets : quelle complication ?
 - Pneumonie / Asthme / Atélectasie
+~ Pompe cardiaque défaillante en aigu : quel accident respiratoire en résulte ?
 
 @ r61-v71-234-24
 = Quels vaisseaux drainent l’interstitium pulmonaire ? ⇒ Lymphatiques
@@ -33304,6 +33363,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel résultat de la NFS explique un essoufflement avec conjonctives décolorées ?
 ~ Règles abondantes, essoufflée dans l’escalier, spirométrie parfaite : que regarder ?
 - Leucocytes / Ferritine seule / Procalcitonine
+~ Dyspnée d’effort et teint pâle : quelle valeur de la NFS regarder ?
 
 @ r61-v71-203-22
 = Essoufflement ancien : quels examens simples demander en première intention ? ⇒ ECG, BNP, spirométrie
@@ -33328,6 +33388,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel manque de transporteur d’oxygène donne une dyspnée d’effort ?
 ~ Opéré du grêle, langue lisse, essoufflé, auscultation normale : quelle maladie ?
 - Hémochromatose / Leucopénie / Drépanocytose trait
+~ Essoufflement et tachycardie à l’effort, radio et ECG normaux : quelle cause sanguine ?
 
 @ r61-v71-203-26
 = Comment nomme-t-on un essoufflement qui apparaît assis et cède couché ? ⇒ Platypnée
@@ -34406,6 +34467,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel dépôt lipidique siège à l’angle interne de l’œil ?
 ~ Une collègue veut effacer ses taches jaunes près du nez : quel diagnostic ?
 - Vitiligo / Kératose séborrhéique / Dermatite atopique
+~ Taches jaunâtres au coin des yeux : comment les appelle-t-on ?
 
 @ r61-v71-223-04
 = Gérontoxon chez un adulte : quand devient-il anormal ? ⇒ Avant 50 à 60 ans
@@ -34509,6 +34571,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quelle maladie dominante expose à l’infarctus dès la trentaine ?
 ~ LDL à 3,1 g/L à 25 ans, tendons des doigts bosselés : quelle maladie ?
 - Dysbêtalipoprotéinémie / Maladie de Wilson / Maladie de Gaucher
+~ Cholestérol très haut de père en fils : quelle maladie génétique ?
 
 @ r61-v71-230-35
 = Sonde sur le cœur d’un choc obstructif embolique : que voit-on ? ⇒ Dilatation du ventricule droit
@@ -34664,12 +34727,14 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel danger persiste des heures après le resucrage sous sulfonylurée ?
 ~ 85 ans, DFG à 25, gliclazide, réveillée par le SAMU : quel danger dans la nuit ?
 - Hémorragie cérébrale / Acidocétose / Syndrome de renutrition
+~ Hypoglycémie sous sulfamide corrigée : que craint-on dans les heures suivantes ?
 
 @ r61-v71-240-03
 = 0,25 g/L et patient inconscient : quel tonus et quels réflexes ? ⇒ Hypertonie, réflexes vifs
 ~ Qu’est-ce qui distingue à l’examen le coma hypoglycémique de l’acidocétose ?
 ~ Trempé de sueur, mâchoires serrées, Babinski des deux côtés : quel tableau neurologique ?
 - Flaccidité complète / Areflexie des jambes / Rigidité en roue dentée
+~ Coma par manque de sucre : que montrent tonus et réflexes ?
 
 @ r61-v71-240-04
 = Retrouvé après douze heures à 0,15 g/L, resucré mais confus : quelle séquelle ? ⇒ Encéphalopathie
@@ -34810,12 +34875,14 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quelle définition purement clinique précède souvent une BPCO ?
 ~ « Je crache tous les matins de novembre à mars » : quelle définition remplit-il ?
 - Toux 8 semaines / Sifflements chaque nuit / Rhumes répétés
+~ Bronchite chronique : quelle est la définition par la durée des symptômes ?
 
 @ r61-v71-209-43
 = Bulles et raréfaction vasculaire au scanner d’un fumeur : quel diagnostic lésionnel ? ⇒ Emphysème
 ~ Quelle lésion explique une DLCO basse avec distension ?
 ~ Thorax en tonneau, murmure diminué, DLCO à 45 % : quelle lésion ?
 - Pneumoconiose / Atélectasie / Sarcoïdose
+~ Alvéoles détruites et distension : comment s’appelle cette lésion du fumeur ?
 
 @ r61-v71-209-44
 = VEMS/CVF à 0,58, non corrigé par le salbutamol : quel trouble conclure ? ⇒ Trouble ventilatoire obstructif
@@ -34835,6 +34902,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel diagnostic peut porter un fumeur qui crache sans obstruction ?
 ~ Expectore trois mois chaque année, VEMS/CVF à 0,78 : quel diagnostic ?
 - Emphysème / Trachéomalacie / Tuberculose
+~ Toux grasse hivernale d’un tabagique au souffle normal : quel diagnostic ?
 
 @ r61-v71-209-47
 = Trois millions de BPCO en France : quelle part l’ignore ? ⇒ Environ deux tiers

@@ -4411,6 +4411,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Quel concept règle le sort des patients qui changent de médicament ?
 ~ Protocole précisant « effet quel que soit le recours à l’insuline » : quel concept ?
 - Randomisation / Imputation / Hawthorne
+~ Arrêts et changements de traitement anticipés dans le protocole : comment dit-on ?
 
 @ r61-v71-lca-156
 = Nouvel anticoagulant dans la phlébite : contre quoi le tester ? ⇒ Traitement de référence
@@ -4438,6 +4439,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Quel doute sincère rend acceptable un tirage au sort ?
 ~ Chirurgiens divisés entre deux techniques, aucune preuve : quelle condition est remplie ?
 - Préférence personnelle / Absence de risque / Indépendance financière
+~ Randomiser est-il éthique ? Quel état des connaissances l’autorise ?
 
 @ r61-v71-lca-160
 = Protocole annonçant cinq objectifs principaux : combien en garder ? ⇒ Un seul
@@ -4486,6 +4488,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Que gagne-t-on à choisir un événement fréquent ?
 ~ Budget limité à 600 patients, mortalité à 1 % : que permet un critère plus fréquent ?
 - Moins de consentements / Moins d’éthique / Critère incontestable
+~ Critère principal survenant souvent : quel avantage pour l’effectif ?
 
 @ r61-v71-lca-167
 = Suivre des femmes qui ont choisi elles-mêmes leur contraception : quel genre d’étude ? ⇒ Observationnelle
@@ -4527,6 +4530,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Quel critère FINER parle de moyens, de temps et de patients disponibles ?
 ~ Projet exigeant 40 000 patients et un seul attaché de recherche : quelle qualité fait défaut ?
 - Pertinente / Originale / Transposable
+~ Grille FINER : quel mot désigne un projet réalisable avec ses moyens ?
 
 @ r61-v71-lca-173
 = Fatigue notée par le patient lui-même : quelle protection méthodologique exiger ? ⇒ Aveugle
@@ -4540,6 +4544,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Que doit-on démontrer au-delà d’un chiffre corrigé ?
 ~ HbA1c améliorée, infarctus et décès inchangés : qu’est-ce qui manque ?
 - Une baisse du dosage / Une valeur de p / Un effet pharmacologique
+~ Critère biologique amélioré, malades pas mieux portants : que reste-t-il à prouver ?
 
 @ r61-v71-lca-175
 = Loi de 2012 sur la recherche médicale en France : quel nom ? ⇒ Loi Jardé
@@ -4553,6 +4558,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Étude sans risque ni contrainte sur la personne : quelle catégorie ?
 ~ Recueil de la douleur pendant des soins habituels : quelle catégorie de recherche ?
 - Catégorie 4 / Catégorie 5 / Catégorie A
+~ Loi Jardé, recherche sans aucune intervention : quelle est sa catégorie ?
 
 @ r61-v71-lca-177
 = Essai excluant les plus de 75 ans et les insuffisants rénaux : quel défaut ? ⇒ Patients peu représentatifs
@@ -4566,6 +4572,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Que vérifie-t-on en comparant le registre et la publication ?
 ~ Registre : mortalité ; article : durée de séjour, p = 0,03 : qu’ont fait les auteurs ?
 - Fabriquer un auteur / Vendre les données / Inclure des sujets sains
+~ Enregistrer un essai avant la première inclusion : quelle manœuvre cela décourage-t-il ?
 
 @ r61-v71-lca-179
 = Enfant de 8 ans, essai vaccinal : quelles signatures faut-il ? ⇒ Titulaires de l’autorité parentale
@@ -5382,6 +5389,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Que vaut un critère secondaire positif quand le principal ne l’est pas ?
 ~ Mortalité inchangée, qualité de vie meilleure, p = 0,03 : que conclure ?
 - Essai frauduleux / Bénéfice prouvé / Essai à interrompre
+~ Critère principal non significatif, secondaire significatif : comment lire ce résultat ?
 
 @ r61-v71-lca-304
 = « Amélioration clinique » sans échelle ni date : quel défaut du critère ? ⇒ Mal défini
@@ -5395,6 +5403,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Que ferait-on subir à un malade en remplaçant un traitement efficace par un placebo ?
 ~ Méningite bactérienne, essai contre placebo refusé par le CPP : pour quelle raison ?
 - Puissance trop forte / Publication impossible / Goût du comprimé
+~ Traitement efficace connu, bras placebo seul : quel dommage pour les malades ?
 
 @ r61-v71-lca-306
 = « 80 % de mes patients guérissent » : que manque-t-il pour conclure ? ⇒ Un groupe contrôle
@@ -5415,12 +5424,14 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Qu’est-ce qui reste non prouvé si seule la réhospitalisation diminue ?
 ~ Publicité : « réduit décès et hospitalisations », décès 5 contre 5 % : que faut-il corriger ?
 - Une bonne tolérance / Un suivi complet / Un effet sur l’hôpital
+~ Composite positif tiré par les seules réhospitalisations : quelle affirmation serait abusive ?
 
 @ r61-v71-lca-309
 = Décès cardiovasculaire, infarctus, AVC réunis : quel sigle ? ⇒ MACE
 ~ Quel sigle anglais désigne les événements cardiovasculaires majeurs ?
 ~ Résumé : « 3-point … reduced by 14% ». Quel sigle manque ?
 - LVEF / TIMI / SCORE
+~ Essai de cardiologie : quelles quatre lettres résument les événements majeurs ?
 
 @ r61-v71-lca-310
 = Avant toute prise de sang de l’étude : quel document signer ? ⇒ Formulaire de consentement
@@ -5434,18 +5445,21 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Quel comité valide les événements en aveugle ?
 ~ Douleur thoracique douteuse : infarctus ou non ? Qui tranche dans l’essai ?
 - Comité de surveillance / Comité des usagers / Comité scientifique du congrès
+~ Experts qui classent les événements sans connaître le traitement : quel nom ?
 
 @ r61-v71-lca-312
 = Dapagliflozine ou placebo, ajoutés au traitement complet de l’insuffisance cardiaque : quel schéma ? ⇒ Essai add-on
 ~ Quel essai ajoute un médicament au traitement habituel dans les deux bras ?
 ~ Tous sous metformine, puis nouvelle molécule ou placebo en plus : quel schéma ?
 - Essai de sevrage / Essai en grappes / Essai de phase I
+~ Nouveau médicament ou placebo en plus du traitement de référence : quel plan ?
 
 @ r61-v71-lca-313
 = Comparer chaque paire sur le décès, puis l’hospitalisation : quelle méthode ? ⇒ Win ratio
 ~ Quelle méthode compte les victoires d’un bras sur l’autre ?
 ~ « Le traitement gagne 1,3 fois plus souvent » dans une étude cardiologique : quelle méthode ?
 - Score de propension / Test exact / Indice de fragilité
+~ Critère composite hiérarchisé, comparaisons deux à deux : quel indicateur ?
 
 @ r61-v71-lca-314
 = Entretiens de patients sur la vie avec une stomie : que cherche-t-on ? ⇒ Un vécu
@@ -5466,6 +5480,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Que produit une analyse non prévue pour conclure ?
 ~ Effet surprenant chez les gauchers, analyse exploratoire : qu’en fait-on ?
 - Une AMM / Une contre-indication / Une certitude
+~ Analyse exploratoire positive : à quoi sert son résultat ?
 
 @ r61-v71-lca-317
 = Pourquoi se méfier d’un test unilatéral choisi après coup ? ⇒ Significativité plus facile
@@ -5958,6 +5973,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Comment éviter qu’une hospitalisation compte autant qu’un décès dans un composite ?
 ~ Insuffisance cardiaque, « gagnants sur perdants : 1,28 » : quelle méthode ?
 - Coefficient kappa / Score z / Taux d’incidence
+~ Victoires divisées par défaites entre deux bras : quel nom porte ce résultat ?
 
 @ r61-v71-lca-390
 = Maladie incurable : pourquoi un bras inactif est-il admis dans un essai ? ⇒ Aucun traitement efficace connu

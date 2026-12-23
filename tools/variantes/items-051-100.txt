@@ -23,6 +23,7 @@
 = Trouble mictionnel de l’enfant : causes organiques à rechercher ? ⇒ Diabète sucré ; Dysraphie spinale ; Uretère ectopique
 ~ Fuites d’urine d’un enfant : quelles maladies ne pas manquer ?
 ~ Fuites urinaires d’enfant : quelles causes sont organiques ?
+~ Enfant qui se mouille : quelles causes organiques chercher ?
 
 @ r61-mict-clinique
 = Éléments de l’enquête clinique devant un trouble mictionnel de l’enfant ? ⇒ Calendrier mictionnel ; Recherche d’une constipation ; Examen de la région lombo-sacrée ; Examen neurologique des membres inférieurs
@@ -874,6 +875,7 @@ x L’âge osseux se lit sur la radio du genou droit ⇄ L’âge osseux se lit 
 = Examens de première intention devant une boiterie de l’enfant ? ⇒ Radiographie du bassin de face ; Radiographie des hanches de profil ; Échographie de hanche ; NFS et CRP si fièvre
 ~ Un enfant boite : quels premiers examens ?
 ~ Boiterie : quelles images, quelle prise de sang ?
+~ Enfant qui refuse de poser le pied : que prescrire d’abord ?
 
 @ lot-054-06
 = Arguments pour une arthrite septique de hanche chez l’enfant ? ⇒ Refus d’appui ; Douleur à la mobilisation passive ; CRP élevée ; Épanchement à l’échographie
@@ -910,6 +912,7 @@ x L’âge osseux se lit sur la radio du genou droit ⇄ L’âge osseux se lit 
 ~ Un enfant se plaint du genou : quelle autre articulation contrôler ?
 ~ Gonalgie d’un enfant : d’où peut venir la douleur ?
 - Poignet / Mâchoire
+~ Genou douloureux mais normal chez un enfant : quelle articulation mobiliser ?
 
 @ r61-boit-d-def1
 = Jeune enfant qui refuse soudain de marcher : valeur ? ⇒ Équivalent de boiterie
@@ -2978,6 +2981,7 @@ x Une fracture avant l’âge de la marche est banale ⇄ Une fracture avant l�
 = Associe chaque notion à sa définition ⇒ Pauvreté : revenu < 60 % du médian
 ~ Précarité, pauvreté, exclusion : relie mot et sens.
 ~ Santé et social : associe chaque terme à sa définition.
+~ Notions de la précarité : quelle définition pour quel mot ?
 
 @ r61-prc-epidemio
 = Vrai ou faux sur l’épidémiologie de la précarité en France ⇒ Plus de 9 millions sous le seuil
@@ -3001,6 +3005,7 @@ x Une fracture avant l’âge de la marche est banale ⇄ Une fracture avant l�
 = Structures offrant des consultations ou dépistages gratuits ? ⇒ CeGIDD ; CLAT ; PMI ; PASS
 ~ Où se faire soigner ou dépister sans payer ?
 ~ Consultations gratuites : quels sigles ?
+~ Patient sans couverture sociale : quelles structures peuvent le recevoir ?
 
 @ r61-prc-i3-aide1
 = Associer chaque aide sociale à son critère ⇒ Appariement
@@ -5577,6 +5582,7 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 ~ Trouble de l’adaptation : quelle place en consultation de psychiatrie ?
 ~ Sur 100 patients vus en santé mentale, combien ont un trouble de l’adaptation ?
 - ≈ 90 % / ≈ 45 %
+~ Fréquence du trouble de l’adaptation en psychiatrie ambulatoire : quel ordre de grandeur ?
 
 @ r61-p66-l-adp2
 = Trouble de l’adaptation : quand discuter un antidépresseur ? ⇒ Évolution vers un EDC
@@ -8742,12 +8748,14 @@ x Un simple conseil du médecin est inutile ⇄ Un simple conseil du médecin au
 ~ En fin de grossesse, quelle part des femmes fume encore ?
 ~ Fumer au dernier trimestre : quelle proportion de femmes ?
 - ≈ 3 % / ≈ 25 %
+~ Enquête en maternité : quel pourcentage de femmes fument encore au dernier trimestre ?
 
 @ r61-taba-l-fem1
 = Tabagisme féminin : conséquence épidémiologique récente ? ⇒ Hausse du cancer du poumon chez la femme
 ~ Les femmes fument plus depuis 50 ans : que voit-on aujourd’hui ?
 ~ Femmes et tabac : quelle maladie progresse nettement ?
 - Baisse de la BPCO chez la femme / Hausse du cancer de l’ovaire
+~ Tabagisme féminin : quelle évolution des maladies constate-t-on ?
 
 @ r61-taba-l-jeu1
 = Tabac à 17 ans : tendances récentes, vrai ou faux ? ⇒ Évaluer
@@ -8778,6 +8786,7 @@ x Un simple conseil du médecin est inutile ⇄ Un simple conseil du médecin au
 ~ Vivre avec un fumeur : de combien monte le risque de cancer du poumon ?
 ~ Tabagisme passif du conjoint : quel sur-risque de cancer bronchique ?
 - ≈ + 200 % / Aucun sur-risque
+~ Époux fumeur, femme non fumeuse : de combien augmente son risque de cancer bronchique ?
 
 @ r61-taba-mortalite-mondiale
 = Tabagisme : vrai ou faux ? ⇒ Début vers 14 ans ; un fumeur sur deux meurt d’une maladie du tabac ; 8 millions de décès mondiaux
@@ -8813,6 +8822,7 @@ x Réduire sa consommation est inutile ⇄ Réduire sa consommation peut être u
 = Cancers favorisés par le tabac ? ⇒ Poumon ; Pancréas ; Vessie ; Leucémie myéloïde
 ~ Quels cancers le tabac provoque-t-il ?
 ~ Fumer : quels organes risquent un cancer ?
+~ Quelles tumeurs sont liées à la cigarette ?
 
 @ r61-taba-o-com1
 = Fumeur : comorbidités à rechercher selon le terrain ? ⇒ Troubles anxieux et dépressifs ; Usage de cannabis ; HTA ; BPCO
@@ -9463,6 +9473,7 @@ x Il argumente contre le patient ⇄ Il évite l’argumentation
 = Nombre maximal de verres standard par semaine pour une consommation à moindre risque ? ⇒ 10 verres
 ~ Combien de verres par semaine au maximum pour limiter les risques ?
 ~ Alcool : quel plafond hebdomadaire recommandé ?
+~ Repères de consommation d’alcool : combien de verres au plus en sept jours ?
 
 @ r61-alc-sevrage-signes
 = Quels signes évoquent un syndrome de sevrage alcoolique ? ⇒ Tremblements ; Sueurs ; Tachycardie ; Anxiété
@@ -11224,6 +11235,7 @@ x La presbytie rend aveugle ⇄ La presbytie se corrige par des verres
 = Associe chaque examen à son indication principale. ⇒ OCT : macula ; angiographie : vaisseaux rétiniens ; échographie B : milieux opaques
 ~ Œil : quel examen pour quelle question ?
 ~ Relie chaque examen de l’œil à son usage.
+~ Explorations de l’œil : laquelle pour quelle maladie ?
 
 @ edn-082-08-v58
 = Quels troubles visuels récents imposent une IRM cérébrale et orbitaire ? ⇒ Névrite optique rétrobulbaire ; Hémianopsie latérale homonyme ; Œdème papillaire bilatéral ; Hémianopsie bitemporale
@@ -11304,6 +11316,7 @@ x La presbytie rend aveugle ⇄ La presbytie se corrige par des verres
 = Associer chaque anomalie pupillaire à sa lésion ⇒ Appariement
 ~ Pupille anormale : quelle lésion pour chaque anomalie ?
 ~ Relie chaque signe de la pupille au nerf malade.
+~ Examen des pupilles : à quelle atteinte rapporter chaque signe ?
 
 @ r61-avis-i-exa1
 = Examen ophtalmologique et indication : appariez. ⇒ Appariement
@@ -13494,6 +13507,7 @@ x La vision reste normale ⇄ La vision chute
 = Canal excréteur de la parotide où siègent les calculs parotidiens ? ⇒ Canal de Sténon
 ~ Par quel canal la parotide se vide-t-elle dans la bouche ?
 ~ Quel conduit salivaire s’ouvre en face de la 2e molaire supérieure ?
+~ Calcul de la parotide : dans quel canal le chercher ?
 
 @ r61-sal-q2-img1
 = Situation et examen des glandes salivaires : appariez. ⇒ Appariement
@@ -15055,6 +15069,7 @@ x L’ENMG se demande avant l’examen ⇄ L’ENMG suit l’examen clinique
 = Siège de la compression médullaire et cause : appariez. ⇒ Appariement
 ~ Moelle comprimée : quelle lésion dans quel espace ?
 ~ Relie chaque espace à sa cause de compression.
+~ Dedans, dehors, autour de la dure-mère : quelle cause pour quel siège ?
 
 @ r61-cm-d-irm1
 = Signes IRM d’une compression médullaire métastatique ? ⇒ Épidurite ; Recul du mur postérieur ; Signal médullaire anormal
@@ -15114,6 +15129,7 @@ x Un EMG suffit ⇄ L’EMG ne montre pas la moelle
 = Associer chaque compression médullaire à sa localisation ⇒ Appariement
 ~ Quelle tumeur comprime la moelle depuis quel espace ?
 ~ Relie chaque lésion à sa place par rapport à la dure-mère.
+~ Compression de la moelle : à quel compartiment appartient chaque lésion ?
 
 @ r61-cm-i3-dd1
 = Associer chaque tableau à son diagnostic ⇒ Appariement
@@ -15204,12 +15220,14 @@ x Un EMG suffit ⇄ L’EMG ne montre pas la moelle
 = Compression médullaire lente : causes épidurales ou intradurales ? ⇒ Métastase épidurale ; Méningiome ; Neurinome ; Épidurite infectieuse
 ~ Compression médullaire lente : la cause est-elle dans ou hors de la dure-mère ?
 ~ Trie les causes de compression médullaire selon la dure-mère.
+~ Moelle comprimée par une lésion située hors d’elle : quelles causes ?
 
 @ r61-cm-s2-irm1
 = IRM d’une compression médullaire métastatique : vrai ou faux ? ⇒ Vrai/Faux
 ~ Métastase et moelle comprimée : que sais-tu de l’IRM ?
 ~ Compression métastatique : tri du vrai et du faux sur l’image.
 x Une seule vertèbre est à explorer ⇄ Il faut explorer aussi les autres vertèbres
+~ Imagerie d’une épidurite métastatique : vrai ou faux ?
 
 @ r61-cm-s2-qdc1
 = Syndrome de la queue de cheval : vrai ou faux ? ⇒ Vrai/Faux
@@ -16989,6 +17007,7 @@ x Une douleur qui cède au repos est un drapeau rouge ⇄ Une douleur nocturne q
 ~ Sciatique et pied qui ne se lève plus : que faire ?
 ~ Force à {0-2}/5 sur une sciatique : quelle conduite ?
 - Semelles orthopédiques / Manipulation vertébrale
+~ Sciatique avec déficit moteur majeur : quelle suite donner ?
 
 @ r61-rad-h-def1
 = Déficit du membre supérieur ne correspondant ni à une racine ni à un tronc : terme ? ⇒ Plexopathie
@@ -17053,6 +17072,7 @@ x Une douleur qui cède au repos est un drapeau rouge ⇄ Une douleur nocturne q
 = Racine et territoire douloureux : appariez. ⇒ Appariement
 ~ Jambe et pied : quel trajet pour quelle racine ?
 ~ Sciatique et cruralgie : relie chaque racine à son territoire.
+~ Douleur d’un membre : quel territoire signe quelle racine ?
 
 @ r61-rad-n2-top2
 = Pied tombant : signe distinguant L5 d’une paralysie fibulaire ? ⇒ Inversion du pied déficitaire
@@ -17141,6 +17161,7 @@ x Une douleur qui cède au repos est un drapeau rouge ⇄ Une douleur nocturne q
 = Associe chaque tableau à la plexopathie ⇒ Apex pulmonaire et Horner : Pancoast-Tobias
 ~ Douleur du bras : quelle atteinte du plexus ?
 ~ Relie chaque tableau à son atteinte plexique.
+~ Lésion d’un plexus : quel tableau pour quelle cause ?
 
 @ r61-rad-q-cc2
 = Causes endocriniennes ou métaboliques de canal carpien ? ⇒ Hypothyroïdie ; Diabète ; Acromégalie
@@ -17164,6 +17185,7 @@ x Une douleur qui cède au repos est un drapeau rouge ⇄ Une douleur nocturne q
 ~ Nerf comprimé et muscle fondu : que faire ? Vrai ou faux ?
 ~ Compression sévère d’un nerf : que sais-tu ?
 + L’ENMG précise la sévérité ⇄ La radiographie précise la sévérité
+~ Syndrome canalaire évolué : quels critères pour opérer ? Vrai ou faux ?
 
 @ r61-rad-q2-urg1
 = Radiculalgie : signes imposant un avis urgent ? ⇒ Déficit moteur ; Troubles sphinctériens ; Douleur résistant au palier 3 ; Antécédent de cancer
@@ -17187,6 +17209,7 @@ x Une douleur qui cède au repos est un drapeau rouge ⇄ Une douleur nocturne q
 ~ Atteinte d’un plexus nerveux : que sais-tu ?
 ~ Plexus brachial ou lombosacré lésé : tri du vrai et du faux.
 + Une radiothérapie ancienne peut en être la cause ⇄ La radiothérapie protège les plexus
+~ Paralysie traumatique ou tumorale d’une épaule : que sait-on des plexopathies ? Vrai ou faux ?
 
 @ r61-rad-s-cc1
 = Test de Phalen : manœuvre ? ⇒ Flexion forcée du poignet 1 minute
@@ -17229,6 +17252,7 @@ x Une douleur qui cède au repos est un drapeau rouge ⇄ Une douleur nocturne q
 = Associe chaque racine cervicale à son territoire ⇒ C6 : pouce, réflexe stylo-radial
 ~ Douleur dans la main : quel doigt pour quelle racine ?
 ~ Relie chaque racine cervicale au doigt ou au territoire.
+~ Névralgie cervicobrachiale : où la douleur se projette-t-elle selon la racine ?
 
 @ r61-rad-ttt
 = Traitement de première intention d’une sciatique commune ? ⇒ Maintien de l’activité ; AINS sur une courte durée ; Antalgiques
@@ -17778,6 +17802,7 @@ x Le LCS est purulent ⇄ Le LCS est clair
 ~ PRNA : que sais-tu ?
 ~ Paralysie qui monte en quelques jours : vrai ou faux ?
 + Les réflexes sont abolis ⇄ Les réflexes sont vifs
+~ Atteinte aiguë des racines et des nerfs : vrai ou faux ?
 
 @ r61-pra-u-gb1
 = Syndrome de Guillain-Barré : vrai ou faux ? ⇒ Aréflexie, nerfs crâniens possibles
@@ -20423,6 +20448,7 @@ x Elle se mesure sans correction seulement ⇄ Elle se mesure avec la correction
 ~ Polyneuropathie, quelques repères : vrai ou faux ?
 + L’alcool en est une cause fréquente ⇄ L’hypertension en est une cause fréquente
 + Les pieds sont touchés avant les mains ⇄ Les mains sont touchées avant les pieds
+~ Origine des polyneuropathies longueur-dépendantes : vrai ou faux ?
 
 @ r61-myas-m3-urg1
 = Crise myasthénique : vrai ou faux ? ⇒ Vrai/Faux
@@ -20453,6 +20479,7 @@ x Le suicide y est rare ⇄ Le taux de suicide y est le plus élevé
 ~ Patient hypocondriaque et bilans : vrai ou faux ?
 x Rassurer par un scanner guérit ⇄ Une TCC est efficace
 x Le patient simule ⇄ La souffrance est réelle
+~ Crainte excessive d’être malade : faut-il multiplier les bilans ? Vrai ou faux ?
 
 @ r61-oeil-p-ker2
 = Kératite aiguë : vrai ou faux ? ⇒ Vrai/Faux
@@ -21922,6 +21949,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Œil rouge et vue qui baisse : que faire ?
 ~ Rougeur, douleur et vision trouble d’un œil : quelle suite ?
 - Compresses et contrôle à une semaine / Changement de lunettes / Collyre antihistaminique
+~ Œil rouge qui voit moins bien : vers qui et quand adresser ?
 
 @ r61-adro-f3-tso1
 = Méthadone : qui peut faire la primo-prescription ? ⇒ Médecin de CSAPA ou hospitalier
@@ -22907,41 +22935,49 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Yeux secs et dysfonction meibomienne : mesures et dispositifs ? ⇒ Substituts sans conservateur ; Massages palpébraux ; Bouchons méatiques si forme sévère
 ~ Glandes de Meibomius bouchées et yeux secs : que faire ?
 ~ Sécheresse oculaire par meibomite : quels moyens ?
+~ Dysfonction des glandes de Meibomius : quels soins proposer ?
 
 @ lot-055-10
 = Quels signes de dysfonctionnement relationnel repérer chez un nourrisson de 18 mois ? ⇒ Absence de pointage ; Absence de réponse au prénom ; Évitement du regard ; Absence de jeu de faire-semblant
 ~ Enfant de 18 mois : quels signes d’un lien perturbé ?
 ~ Relation parent-bébé difficile : que remarque-t-on à 18 mois ?
+~ À un an et demi, quels comportements trahissent un trouble du lien ?
 
 @ lot-055-13
 = Quels critères sont requis pour diagnostiquer une dyslexie ? ⇒ Persistance malgré une aide ciblée ; Absence de déficit sensoriel ; Absence de trouble du développement intellectuel ; Retentissement scolaire
 ~ Dyslexie : à quelles conditions la diagnostiquer ?
 ~ Enfant qui lit mal : quels critères affirment une dyslexie ?
+~ Difficultés sévères de lecture : quels critères font parler de dyslexie ?
 
 @ r61-dpm-x2-tsa1
 = Signes d’alerte d’un trouble du spectre de l’autisme ? ⇒ Absence de pointage ; Régression du langage ; Pas de réponse au prénom
 ~ Petit enfant : quels signes font penser à l’autisme ?
 ~ TSA : quels comportements doivent alerter ?
+~ Bilan du développement à 18 mois : quels signes orientent vers un TSA ?
 
 @ r61-npp-g3-bil1
 = Polyneuropathie axonale longueur-dépendante : bilan biologique initial ? ⇒ Glycémie et HbA1c ; Vitamine B12 ; Électrophorèse des protéines
 ~ Pieds engourdis des deux côtés : quelles analyses ?
 ~ Polyneuropathie longueur-dépendante : que doser en premier ?
+~ Neuropathie des pieds, symétrique : quel premier bilan sanguin ?
 
 @ r61-npp-n3-pnax1
 = Polyneuropathie axonale longueur-dépendante : causes principales ? ⇒ Diabète ; Alcoolisme chronique ; Métronidazole au long cours ; Carence en vitamine B12
 ~ Neuropathie en chaussettes : quelles causes dominent ?
 ~ Polyneuropathie axonale : à quoi penser d’abord ?
+~ Pieds puis mains engourdis : quelles étiologies sont les plus fréquentes ?
 
 @ r61-npp-u2-axo1
 = Causes de polyneuropathie axonale longueur-dépendante ? ⇒ Diabète ; Alcool ; Insuffisance rénale ; Gammapathie monoclonale
 ~ D’où vient une polyneuropathie des extrémités ?
 ~ Fourmillements des pieds puis des mains : quelles maladies ?
+~ Atteinte des nerfs les plus longs : quelles causes citer ?
 
 @ r61-ehan-a-mdph1
 = MDPH : rôles ? ⇒ Évaluer les besoins ; Plan personnalisé de compensation ; Accueil des familles
 ~ À quoi sert la MDPH ?
 ~ Dossier MDPH : quelles missions a cette maison ?
+~ Enfant handicapé : que peuvent attendre ses parents de la MDPH ?
 
 @ r61-myas-o3-urg1
 = Crise myasthénique : signes d’alerte respiratoires et bulbaires ? ⇒ Troubles de déglutition ; Capacité vitale effondrée ; Toux inefficace ; Voix nasonnée
@@ -22962,6 +22998,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Examens orientés devant une première attaque de panique ? ⇒ ECG ; Glycémie capillaire ; TSH
 ~ Attaque de panique inaugurale : quels examens cibler ?
 ~ Première crise d’angoisse aiguë : que vérifier au bilan ?
+~ Premier épisode de panique : quels examens simples demander ?
 
 @ r61-psyt-g3-isrs1
 = ISRS : effets indésirables fréquents ? ⇒ Dysfonctions sexuelles ; Nausées ; Hyponatrémie
@@ -24280,6 +24317,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Vrai ou faux sur l’espérance de vie des patients atteints de troubles psychiatriques sévères ? ⇒ Réduite de 10 à 20 ans
 ~ Schizophrénie, bipolarité et durée de vie : vrai ou faux ?
 ~ Santé physique des malades psychiatriques : vrai ou faux ?
+~ Pourquoi meurt-on plus tôt avec une maladie mentale sévère ? Vrai ou faux ?
 
 @ r61-tdpe-pec
 = Vrai ou faux sur la prise en charge du trouble délirant persistant ? ⇒ Alliance thérapeutique difficile mais centrale
@@ -24529,6 +24567,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Indice et diagnostic différentiel d’une sciatique : appariez. ⇒ Appariement
 ~ Fausse sciatique : quelle autre cause pour chaque indice ?
 ~ Relie chaque douleur de jambe à son vrai diagnostic.
+~ Douleur de jambe trompeuse : quel indice mène à quel diagnostic ?
 
 @ lot-091-10
 = Associe chaque examen à la situation où il est prioritaire. ⇒ Glycémie : tout déficit ; PL : Guillain-Barré ; ENMG : périphérique ; CK : muscle
@@ -24570,11 +24609,13 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Associer chaque situation à son orientation ⇒ Appariement
 ~ Troubles mictionnels de l’enfant : quelle cause évoquer ?
 ~ Relie chaque signe urinaire de l’enfant à une piste.
+~ Miction anormale de l’enfant : que suggère chaque tableau ?
 
 @ r61-mict-orientation
 = Associez chaque tableau à son orientation diagnostique. ⇒ Fuites nocturnes isolées → énurésie
 ~ Enfant et miction : quel diagnostic pour chaque tableau ?
 ~ Fuites, urgenturie, jet faible : relie chacun à sa cause.
+~ À chaque trouble urinaire de l’enfant, son diagnostic : lequel ?
 
 @ r61-tdpe-i3-del1
 = Associer chaque critère d’analyse d’un délire à son contenu ⇒ Appariement
@@ -24784,6 +24825,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Associer chaque traitement de sécheresse oculaire à son indication ⇒ Appariement
 ~ Œil sec : quel traitement pour chaque situation ?
 ~ Relie chaque forme de sécheresse oculaire à sa prise en charge.
+~ Sécheresse oculaire : quel soin correspond à quelle forme ?
 
 @ lot-074-25
 = Associe chaque psychostimulant à son indication. ⇒ Méthylphénidate : TDAH ; modafinil : narcolepsie
@@ -25455,6 +25497,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Dysfonction sexuelle masculine ou féminine ? ⇒ Vaginisme : féminine
 ~ Trouble sexuel : chez l’homme ou chez la femme ?
 ~ Trie ces dysfonctions sexuelles : masculines ou féminines.
+~ À quel sexe se rapporte chaque trouble sexuel ?
 
 @ r61-hb-ddx
 = Range chaque tableau : hyperphagie boulimique ou boulimie ? ⇒ Hyperphagie : pas de compensation, obésité ; boulimie : purges, poids normal
@@ -29124,6 +29167,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quel examen sans rayons montre un calcul de la glande submandibulaire ?
 ~ Gonfle sous la mâchoire en mangeant, plancher souple : quel examen demander ?
 - Angiographie / Transit / Biopsie
+~ Colique salivaire : par quelle imagerie commencer ?
 
 @ r61-v71-090-15
 = Quelle glande explique la plupart des coliques salivaires ? ⇒ Submandibulaire
@@ -29611,12 +29655,14 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quelle glande longe la branche de la mandibule et le nerf facial ?
 ~ Homme de 50 ans, joue tendue pendant le dîner, dégonfle ensuite : quelle glande ?
 - Lacrymale / Parathyroïde / Thymus
+~ Tuméfaction de la joue rythmée par les repas : quelle glande en cause ?
 
 @ r61-v71-076-11
 = Excès d’alcool d’un soir, palpitations le lendemain : quel trouble du rythme ? ⇒ Fibrillation atriale
 ~ Quelle arythmie accompagne le « holiday heart syndrome » ?
 ~ Étudiant, mariage samedi, pouls irrégulier dimanche : quelle arythmie ?
 - Torsades de pointes / Dissociation sinusale / Bigéminisme
+~ Cœur irrégulier au lendemain d’une fête arrosée : quel diagnostic à l’ECG ?
 
 @ r61-v71-059-09
 = Patient à l’AME éconduit par un cabinet : quelle démarche ? ⇒ Plainte auprès de l’Ordre
@@ -31062,6 +31108,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quel rythme d’instillation convient à un analogue de prostaglandine ?
 ~ « J’en mets à chaque repas pour être sûre » : que corriger ?
 - Une si douleur / Une avant chaque lecture / Deux le matin
+~ Collyre à la prostaglandine : combien de gouttes par jour, et quand ?
 
 @ r61-v71-052-07
 = Baisse fonctionnelle découverte tard : quand le cache devient-il presque inutile ? ⇒ Après 8 à 10 ans

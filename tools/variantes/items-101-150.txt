@@ -2151,6 +2151,7 @@ x Une faiblesse d’un bras est habituelle ⇄ Une faiblesse d’un bras fait cr
 = Examens du bilan ophtalmologique d’une NORB ? ⇒ Champ visuel ; Vision des couleurs ; IRM cérébrale et des nerfs optiques
 ~ Névrite optique : quels examens demander ?
 ~ NORB : que comporte le bilan ?
+~ Œil douloureux à la mobilisation, acuité en baisse : quel bilan prescrire ?
 
 @ r61-sep-complic
 = Complications fréquentes de la SEP évoluée ? ⇒ Troubles vésico-sphinctériens ; Dépression ; Spasticité
@@ -2235,6 +2236,7 @@ x Une faiblesse d’un bras est habituelle ⇄ Une faiblesse d’un bras fait cr
 = NORB : anomalies au bilan ophtalmologique ? ⇒ Dyschromatopsie d’axe rouge-vert ; Scotome cæcocentral ; Latence de l’onde P100 allongée
 ~ Névrite optique : que trouve l’ophtalmologue ?
 ~ NORB : quels résultats aux tests visuels ?
+~ Nerf optique enflammé : quelles anomalies aux examens de la vision ?
 
 @ r61-sep-irm
 = Examen de première intention devant une suspicion de SEP ? ⇒ IRM cérébrale et médullaire
@@ -4671,6 +4673,7 @@ x Une atrophie prouve la maladie ⇄ Une atrophie peut avoir d’autres causes
 = Associer chaque examen isotopique à son apport ⇒ Appariement
 ~ Image nucléaire du cerveau : quel résultat pour quelle maladie ?
 ~ Relie chaque examen isotopique à ce qu’il révèle.
+~ Scintigraphies et TEP du cerveau : quelle anomalie pour quel diagnostic ?
 
 @ r61-conf-iatro
 = Quels médicaments sont des causes fréquentes de confusion ? ⇒ Benzodiazépines ; Anticholinergiques ; Opioïdes
@@ -5034,6 +5037,7 @@ x Une benzodiazépine est donnée en première intention ⇄ Les benzodiazépine
 = Associe chaque examen de médecine nucléaire à son indication. ⇒ TEP-FDG, DaTscan, scintigraphie MIBG
 ~ Quel examen nucléaire pour quelle question sur la mémoire ?
 ~ Relie chaque traceur à son usage dans les démences.
+~ Démence et imagerie isotopique : que montre chaque examen ?
 
 @ r61-conf2-physio
 = Physiopathologie de la confusion : vrai ou faux ? ⇒ Défaillance cérébrale globale aiguë sur cerveau vulnérable
@@ -5730,6 +5734,7 @@ x Une benzodiazépine est donnée en première intention ⇄ Les benzodiazépine
 = Associer chaque constat d’examen au trouble qu’il oriente. ⇒ Appariement
 ~ Équilibre : que suggère chaque constat ?
 ~ Relie chaque signe d’examen à son trouble de l’équilibre.
+~ Trouble de la marche : à quel mécanisme mène chaque signe ?
 
 @ r61-marc-w-etio
 = Marche fauchante avec bras en flexion : atteinte ? ⇒ Syndrome pyramidal unilatéral
@@ -5866,6 +5871,7 @@ x La plupart des nourrissons font leurs nuits à 1 mois ⇄ Les nuits complètes
 = SAHOS : signes diurnes ? ⇒ Céphalées matinales ; Troubles de la concentration ; Somnolence diurne
 ~ Apnées du sommeil : que ressent le patient le jour ?
 ~ Comment les apnées gênent-elles la journée ?
+~ Conjoint d’un ronfleur apnéique : de quoi souffre ce patient en journée ?
 
 @ r61-somm-circadien
 = Régulation du rythme veille-sommeil ? ⇒ La lumière est le principal synchroniseur ; Mélatonine sécrétée la nuit ; Pression de sommeil croissante pendant l’éveil
@@ -5984,6 +5990,7 @@ x La plupart des nourrissons font leurs nuits à 1 mois ⇄ Les nuits complètes
 ~ Epworth : à partir de quel score est-on trop somnolent ?
 ~ Somnolence anormale : quel résultat au test d’Epworth ?
 - Score > 5 / Score > 8
+~ Auto-questionnaire de somnolence sur 24 : quelle valeur est pathologique ?
 
 @ r61-somm-l-arc1
 = Sommeil normal de l’adulte : vrai ou faux ? ⇒ Évaluer
@@ -9170,6 +9177,7 @@ x Le calcium seul remplace le traitement de fond ⇄ Calcium et vitamine D ne so
 ~ Femme ménopausée : quel antécédent gynécologique fragilise l’os ?
 ~ Quel événement gynécologique augmente le risque d’ostéoporose ?
 - Contraception par DIU / Allaitement bref
+~ Os fragile à 60 ans : quel antécédent hormonal chercher ?
 
 @ r61-osp-photo-radio
 = Radiographie : tassement cunéiforme de L1, os hypertransparent, mur postérieur respecté. Diagnostic ? ⇒ Fracture vertébrale ostéoporotique
@@ -9563,6 +9571,7 @@ x Le calcium seul remplace le traitement de fond ⇄ Calcium et vitamine D ne so
 = Liquide articulaire et cause : appariez. ⇒ Appariement
 ~ Quelle maladie derrière chaque liquide articulaire ?
 ~ Relie chaque liquide de ponction à sa cause.
+~ Analyse d’un épanchement articulaire : quel résultat évoque quelle maladie ?
 
 @ r61-arth-adr
 = Éléments de diagnostic d’une coxarthrose destructrice rapide ? ⇒ Douleur intense d’apparition rapide ; Ponction pour éliminer une arthrite septique ; Sujet âgé
@@ -12228,6 +12237,7 @@ x Le soignant estime mieux que le patient ⇄ Le patient estime mieux sa douleur
 ~ Amygdales opérées : pourquoi la codéine est-elle dangereuse chez l’enfant ?
 ~ Codéine et enfant : quel accident a conduit à l’interdire après amygdalectomie ?
 - Saignement de la loge opératoire / Convulsions fébriles
+~ Interdiction de la codéine chez le petit opéré ORL : pour quel motif ?
 
 @ r61-dlre-codeine-ancien
 = Pratique ancienne ou actuelle chez l’enfant ? ⇒ Codéine avant 12 ans : ancienne
@@ -12286,6 +12296,7 @@ x Le soignant estime mieux que le patient ⇄ Le patient estime mieux sa douleur
 = Douleur de l’enfant : principes de prise en charge ? ⇒ Outil d’évaluation adapté à l’âge ; Privilégier la voie orale ; Anesthésiques locaux pour les soins
 ~ Enfant douloureux : comment bien le soulager ?
 ~ Quelles règles pour traiter la douleur d’un enfant ?
+~ Soigner sans faire mal : quels principes chez le petit patient ?
 
 @ r61-dlre-r2-nn1
 = Nourrisson : moyens non médicamenteux contre la douleur d’un soin ? ⇒ Succion non nutritive ; Solution sucrée ; Allaitement pendant le soin ; Regroupement des soins
@@ -12665,6 +12676,7 @@ x Ils ne servent qu’aux derniers jours ⇄ Ils peuvent commencer tôt
 ~ Fin de vie : comment évaluer les symptômes ?
 ~ Symptômes en soins palliatifs : tri du vrai et du faux.
 + La dyspnée s’évalue aussi par le ressenti ⇄ La dyspnée se juge sur la seule saturation
+~ Coter douleur et inconfort en fin de vie : vrai ou faux ?
 
 @ r61-pall-r-dem1
 = Phase palliative : éléments de la démarche de soins ? ⇒ Priorités du patient ; Prescriptions anticipées personnalisées ; Alimentation plaisir ; Transmission aux intervenants
@@ -12978,6 +12990,7 @@ x Ils ne servent qu’aux derniers jours ⇄ Ils peuvent commencer tôt
 = Réanimation : situations évocatrices d’obstination déraisonnable ? ⇒ Coma post-anoxique de pronostic catastrophique ; Défaillances multiples réfractaires
 ~ En réanimation, quand les soins deviennent-ils déraisonnables ?
 ~ Acharnement thérapeutique : quelles situations de réanimation l’évoquent ?
+~ Limiter les traitements en réanimation : devant quels tableaux y penser ?
 
 @ r61-larea-non-admission
 = Principes justifiant une non-admission en réanimation ? ⇒ Absence de bénéfice attendu ; Refus exprimé par le patient ; Directives anticipées refusant la réanimation
@@ -15400,12 +15413,14 @@ x Elle touche surtout l’enfant de 3 ans ⇄ Elle touche surtout l’adolescent
 ~ Angine traitée par ibuprofène : quelle complication craindre ?
 ~ AINS et angine bactérienne : quel accident local ?
 - Mastoïdite / Paralysie du voile
+~ Mal de gorge soigné par AINS, puis trismus : quelle complication ?
 
 @ r61-ang-p-ery1
 = Angines érythémato-pultacées : vrai ou faux ? ⇒ Vrai/Faux
 ~ Points blancs sur les amygdales : que sais-tu ?
 ~ Gorge rouge à enduit blanc : vrai ou faux ?
 + L’aspect ne prédit pas le germe ⇄ L’enduit blanc prouve une bactérie
+~ Angine rouge ou blanche : quelles causes, quel test ? Vrai ou faux ?
 
 @ r61-ang-p-ulc1
 = Angine ulcéreuse et cause : appariez. ⇒ Appariement
@@ -15483,6 +15498,7 @@ x Elle touche surtout l’enfant de 3 ans ⇄ Elle touche surtout l’adolescent
 = Associe chaque ulcération amygdalienne à sa cause ⇒ Unilatérale souple, haleine fétide : Vincent
 ~ Ulcère d’une amygdale : quelle cause ?
 ~ Relie chaque aspect d’ulcération amygdalienne à son diagnostic.
+~ Amygdale creusée d’un ulcère : quel aspect pour quelle maladie ?
 
 @ r61-ang-ulc-etio
 = Agents de l’angine de Vincent ? ⇒ Fusobactéries et spirochètes
@@ -15851,6 +15867,7 @@ x Les membranes de la diphtérie se décollent facilement ⇄ Les membranes de l
 = Quelles sont des complications de l’OMA ? ⇒ Mastoïdite ; Paralysie faciale périphérique ; Labyrinthite ; Méningite
 ~ OMA : que craindre si elle s’étend ?
 ~ Otite moyenne qui se complique : quelles formes ?
+~ Infection de l’oreille moyenne : jusqu’où peut-elle s’étendre ?
 
 @ otite-oma
 = Quels signes otoscopiques définissent l’OMA purulente ? ⇒ Tympan bombant ; Tympan opaque avec effacement des reliefs ; Otorrhée purulente ; Otoscopie bilatérale
@@ -15899,12 +15916,14 @@ x Les membranes de la diphtérie se décollent facilement ⇄ Les membranes de l
 ~ OMA de l’enfant : que faut-il ajouter ou éviter ?
 ~ OMA : tri du vrai et du faux sur les soins.
 + Un antalgique est donné ⇄ Un antihistaminique est donné
+~ Otite moyenne aiguë : quels soins en plus de l’antibiotique ? Vrai ou faux ?
 
 @ r61-oto-c-ab3
 = Syndrome otite-conjonctivite : germe en cause ? ⇒ Haemophilus influenzae
 ~ Yeux qui collent et otite en même temps : quel germe ?
 ~ Conjonctivite purulente et otite : quelle bactérie ?
 - Adénovirus / Staphylocoque doré
+~ Otite avec yeux purulents chez un petit : quelle bactérie suspecter ?
 
 @ r61-oto-i-phy1
 = OMA du jeune enfant : facteurs physiopathologiques ? ⇒ Trompe d’Eustache courte et horizontale ; Rhinopharyngite virale préalable ; Surinfection par la flore du rhinopharynx ; Hypertrophie adénoïdienne
@@ -15933,6 +15952,7 @@ x Les membranes de la diphtérie se décollent facilement ⇄ Les membranes de l
 = Associer chaque otite à sa prise en charge initiale ⇒ Appariement
 ~ Quelle otite, quel traitement ? Relie.
 ~ Externe, moyenne, nécrosante : que faire d’abord ?
+~ À chaque type d’otite, son premier traitement : lequel ?
 
 @ r61-oto-osm-diag
 = Otite séromuqueuse : vrai ou faux ? ⇒ Épanchement sans inflammation, surdité de transmission
@@ -16099,6 +16119,7 @@ x Les membranes de la diphtérie se décollent facilement ⇄ Les membranes de l
 = Complications de l’otite moyenne aiguë ? ⇒ Mastoïdite ; Thrombophlébite du sinus latéral ; Paralysie faciale
 ~ Quelles suites graves après une OMA ?
 ~ OMA compliquée : à quoi s’attendre ?
+~ Otite mal évoluée : quels accidents locaux ou intracrâniens ?
 
 @ r61-oto-y-ex1
 = Otite externe et gouttes auriculaires : vrai ou faux ? ⇒ Vrai
@@ -17300,6 +17321,7 @@ x La ponction lombaire est facultative ⇄ La ponction lombaire fait partie du b
 ~ Morbillivirus, les étapes : vrai ou faux ?
 + L’incubation dure environ 10 jours ⇄ L’incubation dure 30 jours
 + L’éruption descend en 3 à 4 jours ⇄ L’éruption monte des pieds au visage
+~ Rougeole jour après jour : que sait-on ? Vrai ou faux ?
 
 @ r61-dfac-b3-ros1
 = Rosacée : formes et traitements, vrai ou faux ? ⇒ Vrai/Faux
@@ -17379,6 +17401,7 @@ x La maladie est à déclaration facultative ⇄ La maladie est à déclaration 
 ~ Col du fémur cassé et os fragile, chiffres : vrai ou faux ?
 x Les hommes sont épargnés ⇄ Les hommes en meurent davantage
 x La fracture du col précède celle du poignet ⇄ La fracture du poignet précède celle du col
+~ Ostéoporose et fractures : que disent les statistiques ? Vrai ou faux ?
 
 @ r61-sin-u2-pre1
 = Prélèvements dans les infections naso-sinusiennes : vrai ou faux ? ⇒ Vrai/Faux
@@ -17386,6 +17409,7 @@ x La fracture du col précède celle du poignet ⇄ La fracture du poignet préc
 ~ Pus du sinus au laboratoire : vrai ou faux ?
 x Un mouchage suffit au laboratoire ⇄ Une ponction ou un méat moyen est prélevé
 x Un patient immunodéprimé en est dispensé ⇄ Un patient immunodéprimé est prélevé
+~ Analyse bactériologique d’une sinusite : dans quels cas ? Vrai ou faux ?
 
 @ r61-dfac-n3-ds1
 = Dermatite séborrhéique du visage : vrai ou faux ? ⇒ Vrai/Faux
@@ -17401,6 +17425,7 @@ x Un patient immunodéprimé en est dispensé ⇄ Un patient immunodéprimé est
 ~ Plaques grasses du visage : vrai ou faux ?
 x Un acarien en est la cause ⇄ Une levure Malassezia est impliquée
 x Le traitement guérit pour toujours ⇄ Les rechutes sont fréquentes
+~ Dermatite séborrhéique, terrain et traitement : vrai ou faux ?
 
 @ r61-sep-h3-norb1
 = Névrite optique rétrobulbaire : vrai ou faux ? ⇒ Vrai/Faux
@@ -17408,6 +17433,7 @@ x Le traitement guérit pour toujours ⇄ Les rechutes sont fréquentes
 ~ Nerf optique enflammé : vrai ou faux ?
 + La douleur augmente au mouvement de l’œil ⇄ La douleur augmente à la mastication
 + Le fond d’œil est souvent normal ⇄ Le fond d’œil montre une hémorragie
+~ Douleur en bougeant l’œil et vision floue : que sait-on de cette névrite ? Vrai ou faux ?
 
 @ r61-sep-p3-norb1
 = NORB : forme bilatérale sévère et risque à long terme, vrai ou faux ? ⇒ Vrai/Faux
@@ -17415,6 +17441,7 @@ x Le traitement guérit pour toujours ⇄ Les rechutes sont fréquentes
 ~ Après une névrite optique, que risque-t-on ? Vrai ou faux ?
 x Le corticoïde IV change le handicap final ⇄ Le corticoïde IV accélère la récupération
 x Les anticorps anti-AQP4 signent une SEP ⇄ Les anticorps anti-AQP4 signent une NMO
+~ Névrite optique grave ou bilatérale : que faut-il en penser ? Vrai ou faux ?
 
 @ r61-erd-x2-kaw1
 = Syndrome de Kawasaki : vrai ou faux ? ⇒ Vrai/Faux
@@ -17422,6 +17449,7 @@ x Les anticorps anti-AQP4 signent une SEP ⇄ Les anticorps anti-AQP4 signent un
 ~ Vascularite fébrile de l’enfant : vrai ou faux ?
 x Un antibiotique fait céder la fièvre ⇄ La fièvre résiste aux antibiotiques
 x L’âge habituel est 12 ans ⇄ L’âge habituel est inférieur à 5 ans
+~ Kawasaki, critères, risque et traitement : vrai ou faux ?
 
 @ r61-meno-h3-and2
 = Déficit androgénique lié à l’âge : vrai ou faux ? ⇒ Vrai/Faux
@@ -18765,48 +18793,56 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Doser le PSA d’un homme gêné pour uriner : à quelle condition ?
 ~ HBP probable : chez qui proposer un PSA ?
 - Refus de l’examen clinique / Infection urinaire en cours / Âge > 85 ans avec comorbidités
+~ PSA de dépistage : à quelle condition de longévité est-il utile ?
 
 @ r61-hbpr-f3-cat1
 = SBAU avec nycturie : outil quantifiant fréquences et volumes ? ⇒ Calendrier mictionnel
 ~ Se lève quatre fois la nuit : quel relevé demander ?
 ~ Noter heures et volumes d’urine : quel outil ?
 - Auto-questionnaire de qualité de vie / Bandelette urinaire / Carnet alimentaire
+~ Se lève trois fois par nuit pour uriner : que faire remplir pendant trois jours ?
 
 @ r61-hbpr-q3-cre1
 = Symptômes urinaires évoquant une HBP : quand doser la créatininémie ? ⇒ Si retentissement rénal suspecté
 ~ HBP : dans quel cas vérifier la créatinine ?
 ~ Prostate gênante : quand contrôler la fonction rénale ?
 - Chaque mois par principe / Si PSA normal / Si sexualité perturbée
+~ Créatinine devant un adénome de prostate : quand la demander ?
 
 @ r61-hbpr-r3-echo1
 = SBAU évoquant une HBP : examen d’imagerie de première intention ? ⇒ Échographie réno-vésico-prostatique
 ~ Homme gêné pour uriner : quelle image d’abord ?
 ~ Mesurer la prostate et le résidu : par quel examen ?
 - Radiographie du bassin / Scintigraphie rénale / TEP au PSMA
+~ Adénome : quelle imagerie évalue son volume et le résidu ?
 
 @ r61-prur-c3-pemph1
 = Pemphigoïde bulleuse suspectée : examen de confirmation ? ⇒ Biopsie avec immunofluorescence directe
 ~ Bulles et prurit à 82 ans : quel examen confirme ?
 ~ Dépôts d’IgG sur la membrane basale : quel examen les montre ?
 - Culture du liquide de bulle / Patch-tests / Examen en lumière de Wood
+~ Bulles tendues d’un octogénaire : quel prélèvement affirme le diagnostic ?
 
 @ r61-dfac-ds-reconn
 = Homme parkinsonien, rougeurs squameuses des sourcils et des ailes du nez : diagnostic ? ⇒ Dermatite séborrhéique
 ~ Parkinson et squames grasses des sourcils : quelle dermatose ?
 ~ Quelle dermatose du visage accompagne souvent un parkinson ?
 - Dermatite atopique / Kératose actinique / Dermatophytie du visage
+~ Rougeurs grasses médiofaciales chez un parkinsonien : quel nom ?
 
 @ r61-sep-c3-norb1
 = NORB isolée avec IRM cérébrale normale : risque de SEP ultérieure ? ⇒ Faible
 ~ Névrite optique avec IRM propre : quel risque de SEP ?
 ~ NORB sans lésion cérébrale : que dire de l’avenir ?
 - Une chance sur deux à un an / Trois chances sur quatre / Identique à une SEP certaine
+~ Névrite optique isolée, encéphale normal : quelle probabilité de SEP ?
 
 @ r61-sep-n3-norb1
 = Après une névrite optique rétrobulbaire : facteur prédictif principal de SEP ? ⇒ Le nombre de lésions IRM de la substance blanche
 ~ Névrite optique : qu’est-ce qui prédit le mieux une SEP ?
 ~ Risque de SEP après une NORB : que regarde-t-on ?
 - Le taux de vitamine B12 / L’aspect du champ visuel / Le délai de récupération visuelle
+~ NORB : quel élément de l’imagerie annonce une SEP future ?
 
 @ r61-prur-lichenification
 = Plaque épaissie, quadrillage cutané accentué, après grattage chronique ? ⇒ Lichénification
@@ -19376,6 +19412,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Facteurs de risque d’arthrose ? ⇒ Obésité ; Ménisectomie ancienne ; Dysplasie de hanche
 ~ Qui risque de faire de l’arthrose ?
 ~ Arthrose : quels facteurs la favorisent ?
+~ Cartilage usé avant l’âge : quels facteurs l’expliquent ?
 
 @ r61-pk-agonistes
 = Effets indésirables des agonistes dopaminergiques ? ⇒ Accès de sommeil soudains ; Jeu pathologique ; Hallucinations
@@ -19451,6 +19488,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Contact de rougeole : prophylaxie post-exposition ? ⇒ ROR dans les 72 heures ; Immunoglobulines dans les 6 jours si à risque ; Déclaration obligatoire
 ~ Non immunisé et exposé à la rougeole : que faire ?
 ~ Après un contage de rougeole : quelles protections ?
+~ Cas de rougeole à la crèche : que proposer aux contacts non protégés ?
 
 @ r61-dvul-e3-som1
 = Trouble somatique fonctionnel connu : signes imposant un bilan organique ? ⇒ Amaigrissement ; Fièvre ; Douleur réveillant la nuit
@@ -19557,36 +19595,43 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = SBAU évoquant une HBP : examens de la démarche initiale ? ⇒ Toucher rectal ; Bandelette urinaire ; Débitmétrie selon le contexte
 ~ Jet faible et nycturie : quels examens au début ?
 ~ HBP possible : par quels examens commencer ?
+~ Homme qui pousse pour uriner : par quoi débuter le bilan ?
 
 @ r61-hbpr-o3-dem1
 = Symptômes du bas appareil évoquant une HBP : bilan recommandé ? ⇒ Score IPSS ; Toucher rectal ; Bandelette urinaire ; Résidu post-mictionnel
 ~ Homme de 65 ans qui urine mal : quel bilan ?
 ~ SBAU masculins : quelles évaluations sont recommandées ?
+~ Adénome de la prostate après 60 ans : que comporte l’évaluation recommandée ?
 
 @ r61-epi-fdr
 = Facteurs favorisant la survenue d’une crise chez un épileptique ? ⇒ Privation de sommeil ; Oubli du traitement ; Sevrage alcoolique ; Tramadol
 ~ Épileptique connu : qu’est-ce qui provoque une crise ?
 ~ Crise chez un patient traité : quels déclencheurs ?
+~ Épileptique équilibré qui convulse à nouveau : quels facteurs interroger ?
 
 @ r61-dfac-e3-ds1
 = Dermatite séborrhéique : localisations typiques ? ⇒ Sillons nasogéniens ; Sourcils ; Lisière du cuir chevelu
 ~ Où siège une dermatite séborrhéique ?
 ~ Squames grasses : quelles zones regarder ?
+~ Peau grasse et squameuse : à quels endroits chercher une dermatite séborrhéique ?
 
 @ r61-dfac-j3-ds1
 = Dermatite séborrhéique du visage : localisations typiques ? ⇒ Sillons nasogéniens ; Glabelle ; Région présternale
 ~ Visage : quelles zones touche la dermatite séborrhéique ?
 ~ Dermatite séborrhéique faciale : où sont les plaques ?
+~ Dermatite séborrhéique d’un homme jeune : quelles zones sont atteintes ?
 
 @ r61-palc-accompagner
 = Repères pour accompagner une personne en fin de vie et ses proches ? ⇒ Disponibilité et écoute ; Soutien des aidants ; Bénévoles d’accompagnement ; Préparation au deuil
 ~ Fin de vie : comment accompagner malade et famille ?
 ~ Quels repères guident l’accompagnement d’un mourant ?
+~ Malade mourant et proches épuisés : que leur apporter ?
 
 @ r61-erd-kawasaki
 = Critères cliniques du syndrome de Kawasaki ? ⇒ Fièvre depuis au moins 5 jours ; Conjonctivite bilatérale non purulente ; Érythème palmoplantaire
 ~ Enfant fébrile depuis cinq jours : quels signes de Kawasaki ?
 ~ Kawasaki : quels critères cliniques retenir ?
+~ Maladie de Kawasaki complète : quels critères cliniques réunit-elle ?
 
 @ r61-meno-andro-effets
 = Quelles conséquences d’un déficit androgénique non traité ? ⇒ Ostéoporose ; Sarcopénie ; Anémie modérée ; Augmentation de la masse grasse
@@ -20781,6 +20826,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Isotrétinoïne orale chez une femme en âge de procréer : vrai ou faux ? ⇒ Contraception efficace et tests de grossesse
 ~ Isotrétinoïne chez une femme jeune : vrai ou faux ?
 ~ Isotrétinoïne et contraception : vrai ou faux ?
+~ Acné sévère d’une adolescente : quelles règles pour l’isotrétinoïne ? Vrai ou faux ?
 
 @ r61-vieil-fragilite
 = Vrai ou faux sur la fragilité du sujet âgé ? ⇒ Réversible avec une intervention précoce
@@ -21353,16 +21399,19 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Associer chaque prurit à sa dermatose ⇒ Appariement
 ~ Prurit : quel signe pour chaque dermatose ?
 ~ Relie chaque maladie qui gratte à son indice.
+~ Patients qui se grattent : quel indice trahit quelle dermatose ?
 
 @ r61-prur-n3-dif1
 = Associer chaque aspect de prurit diffus avec lésions à sa cause ⇒ Appariement
 ~ Démangeaisons diffuses : quelle maladie pour chaque aspect ?
 ~ Relie chaque patient qui se gratte à sa dermatose.
+~ Prurit avec lésions visibles : quel aspect pour quelle cause ?
 
 @ r61-sedx-ressources
 = Associez chaque ressource palliative à son rôle. ⇒ EMSP → conseil aux équipes hospitalières
 ~ Soins palliatifs : que propose chaque structure ?
 ~ EMSP, USP, LISP, HAD : quel rôle pour chacune ?
+~ Quatre structures de soins palliatifs : que fait chacune ?
 
 @ r61-arth-e3-sec1
 = Arthrose secondaire et cause : appariez. ⇒ Appariement
@@ -22203,6 +22252,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Agitation d’un patient avec trouble neurocognitif : ordonner la démarche. ⇒ Ordre
 ~ Patient dément agité : que faire d’abord, puis ensuite ?
 ~ Ordonne la conduite face à l’agitation d’un patient Alzheimer.
+~ Malade d’Alzheimer qui s’agite : dans quel ordre intervenir ?
 
 @ r61-meno-p-met1
 = Métrorragies après la ménopause : ordonnez la démarche. ⇒ Examen clinique
@@ -24328,6 +24378,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quelle parasitose fébrile est une urgence au retour des tropiques ?
 ~ Mission au Bénin terminée il y a deux semaines, 40 °C, vomit : que craindre d’abord ?
 - Bilharziose / Leishmaniose / Amibiase
+~ Voyageur fébrile rentré d’Afrique : quel diagnostic peut tuer en quelques heures ?
 
 @ r61-v71-147-08
 = Enfant en forme mais toujours fiévreux : au bout de combien de jours le revoir ? ⇒ 3 jours
@@ -24833,6 +24884,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quelle source de lumière retarde la mélatonine au coucher ?
 ~ Lycéen, vidéos au lit, endormi à 2 heures : quel objet laisser hors de la chambre ?
 - Livre / Oreiller / Lampe de poche
+~ Hygiène du sommeil d’un adolescent : que ranger avant de se coucher ?
 
 @ r61-v71-110-06
 = Quelle sieste peut-on garder quand on souffre d’insomnie ? ⇒ 20 à 30 minutes
@@ -25916,12 +25968,14 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Epworth : quel résultat traduit une somnolence excessive ?
 ~ Il s’endort au cinéma et au feu rouge : quel Epworth attendre ?
 - Score = 0 / Score < 2 / Score > 30
+~ Test sur 24 points : à partir de quand la somnolence est-elle anormale ?
 
 @ r61-v71-110-15
 = SAOS : quel symptôme matinal en plus de la fatigue ? ⇒ Céphalées
 ~ Hypercapnie nocturne : quel symptôme au lever ?
 ~ IMC à 38, ronfle, bouche sèche, front lourd au lever : quel symptôme ?
 - Otalgies / Palpitations / Démangeaisons
+~ Apnées et rétention de CO2 la nuit : quelle plainte au réveil ?
 
 @ r61-v71-137-11
 = Quelle particularité génétique transforme trop de codéine en morphine ? ⇒ Métaboliseurs CYP2D6 ultrarapides
@@ -26154,6 +26208,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quel signe endobuccal affirme une rougeole ?
 ~ Toux, yeux rouges, fièvre, non vacciné : que cherche-t-on dans la bouche ?
 - Aphtes géants / Pétéchies des gencives / Enduit noir
+~ Signe de Koplik : à quoi ressemble-t-il ?
 
 @ r61-v71-124-02
 = Traitement hormonal : jusqu’à quelle ancienneté de la ménopause le commencer ? ⇒ Moins de 10 ans
@@ -26262,6 +26317,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ À partir de quelle note l’infirmière donne-t-elle l’antalgique prescrit ?
 ~ « Je mettrais cinq sur dix » : au-dessus de quelle note faut-il agir ?
 - Supérieur à 6 / Supérieur à 8 / Supérieur à 5
+~ Échelle numérique de la douleur : quel score déclenche le traitement ?
 
 @ r61-v71-134-03
 = Lendemain d’une laparotomie : dans quelles deux conditions coter le mal ? ⇒ Au repos et au mouvement
@@ -26699,6 +26755,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quel phénomène collectif protège les personnes non vaccinées ?
 ~ Leucémique non vaccinable, école entièrement à jour : pourquoi est-il protégé ?
 - Vaccin transmis par contact / Traitement préventif / Isolement strict
+~ Immunité de groupe : par quel effet protège-t-elle un enfant fragile ?
 
 @ r61-v71-146-25
 = 95 % pour la rougeole, 80 % pour la polio : de quoi dépend cette différence ? ⇒ Contagiosité du germe
@@ -26943,6 +27000,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quelle vitamine doser avant un traitement de l’ostéoporose ?
 ~ Perfusion prévue demain, elle ne sort plus de chez elle : quelle carence corriger ?
 - Vitamine A / Vitamine B1 / Vitamine B9
+~ Avant un bisphosphonate injectable : quelle carence corriger ?
 
 @ r61-v71-128-22
 = Injection semestrielle anti-RANKL oubliée : que craindre ? ⇒ Fractures vertébrales multiples

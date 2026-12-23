@@ -6506,6 +6506,7 @@ x Le tabac n’a pas d’influence ⇄ Le tabac augmente les récidives
 = Critères d’Ottawa du genou : radiographie si ? ⇒ Âge de 55 ans ou plus ; Flexion inférieure à 90° ; Impossibilité de faire 4 pas
 ~ Ottawa et genou : quand faire une radio ?
 ~ Genou traumatisé : quels critères imposent des clichés ?
+~ Entorse du genou aux urgences : dans quels cas radiographier ?
 
 @ r61-pa-entorse-radio
 = Signes radiographiques d’une entorse grave de cheville ? ⇒ Arrachement de la pointe de la malléole latérale ; Bâillement tibio-talien ; Diastasis tibio-fibulaire
@@ -8572,6 +8573,7 @@ x La peau abîmée se plâtre sans regarder ⇄ La peau est inspectée avant
 ~ Quel geste du patient crée des plaies sous plâtre ?
 ~ Collégien plâtré qui se gratte avec une règle : quel conseil ?
 - Tapoter le plâtre / Refroidir la pièce / Prendre un antalgique
+~ Plâtre qui gratte : quel réflexe du patient est dangereux ?
 
 @ r61-v70-365-13
 = Plâtre classique : combien de temps avant l’appui ? ⇒ 48 heures
@@ -9587,6 +9589,7 @@ x Une fracture associée est exclue ⇄ Une fracture du trochiter est recherché
 ~ Radiographier un genou après un choc : vrai ou faux ?
 + Être incapable de fléchir à 90° l’indique ⇄ Une ecchymose de cuisse l’indique
 + Un âge ≥ 55 ans l’indique ⇄ Un âge < 30 ans l’indique
+~ Traumatisme du genou : radiographie, IRM ou rien ? Vrai ou faux ?
 
 @ r61-envi-y2-voi1
 = Voies d’exposition aux toxiques : vrai ou faux ? ⇒ Vrai/Faux
@@ -10166,6 +10169,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 = Épidémiologie de l’appendicite : vrai ou faux ? ⇒ Pic entre 10 et 20 ans, rare avant 3 ans, mortalité très faible sauf sujet âgé
 ~ Appendicite : qui, quand ? Vrai ou faux ?
 ~ Fréquence de l’appendicite : vrai ou faux ?
+~ Appendicite selon l’âge : que disent les chiffres ? Vrai ou faux ?
 
 @ lot-364-04
 = Épidémiologie des fractures de l’enfant : vrai ou faux ? ⇒ Fréquentes, membre supérieur, garçons plus touchés
@@ -10277,6 +10281,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 = Associe chaque fracture à son profil épidémiologique. ⇒ Fémur proximal : femme vers 80 ans, mortalité 20-25 % à 1 an ; EIR : femme ménopausée, fracture sentinelle
 ~ Fractures de fragilité ou accident : quel profil pour chacune ?
 ~ Relie chaque fracture au patient typique.
+~ Fémur, poignet, cheville : quel patient type pour chaque fracture ?
 
 @ r61-pa-coiffe-diag
 = Associe chaque manœuvre au tendon testé ⇒ Jobe : supra-épineux
@@ -11434,12 +11439,14 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quand fixer la première consultation après une tentative de suicide ?
 ~ Sort des urgences mardi, tentative dimanche : à quand le rendez-vous ?
 - Dans les deux mois / Sans rendez-vous / Au prochain semestre
+~ Après un geste suicidaire, retour au domicile : quand prévoir la consultation suivante ?
 
 @ r61-v71-353-07
 = Patient déprimé suicidaire à domicile : comment remettre ses comprimés ? ⇒ En petites quantités
 ~ Que demander au pharmacien pour un patient à risque suicidaire ?
 ~ Antidépresseur chez une femme aux idées noires : comment prescrire la délivrance ?
 - En boîte géante / Une fois par an / Sans surveillance
+~ Crise suicidaire et ordonnance : comment limiter le stock de médicaments ?
 
 @ r61-v71-353-08
 = Comment nomme-t-on l’aide aux proches après un suicide ? ⇒ Postvention

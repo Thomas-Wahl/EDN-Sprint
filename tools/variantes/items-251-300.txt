@@ -1100,6 +1100,7 @@ x Une ponction du lymphœdème est conseillée ⇄ Une ponction du lymphœdème 
 = Associer chaque œdème localisé à sa cause probable. ⇒ Appariement
 ~ Relie chaque jambe gonflée à sa cause.
 ~ Une seule jambe gonflée : quel indice pour quel diagnostic ?
+~ Œdème d’un seul membre : quel signe pour quelle maladie ?
 
 @ r61-oedm-s-def1
 = Œdèmes diffus associés à des épanchements des séreuses : terme ? ⇒ Anasarque
@@ -1577,6 +1578,7 @@ x Les œdèmes apparaissent avant toute prise de poids ⇄ Le poids augmente ava
 = Associer chaque argument à l’atteinte parenchymateuse évoquée. ⇒ Appariement
 ~ IRA : quel indice pour quelle partie du rein ?
 ~ Relie chaque argument au glomérule, au tube ou à l’interstitium.
+~ IRA parenchymateuse : quel argument désigne quel compartiment ?
 
 @ r61-crea-s2-dfg1
 = Associer chaque formule à son usage. ⇒ Appariement
@@ -2153,11 +2155,13 @@ x Le risque infectieux est nul sans corticoïdes ⇄ Le risque infectieux existe
 = Caractéristique de l’hématurie et orientation : appariez. ⇒ Appariement
 ~ Hématurie : urologue ou néphrologue ?
 ~ Relie chaque trait de l’hématurie à la bonne orientation.
+~ Urines rouges : quel trait oriente vers quel bilan ?
 
 @ r61-hemu-c-arb4
 = Hématurie : arguments pour une origine glomérulaire ? ⇒ Cylindres hématiques ; Protéinurie associée ; Absence de caillots
 ~ Sang dans les urines : quels signes accusent le glomérule ?
 ~ Hématurie d’origine rénale : quels arguments ?
+~ Hématurie venue du filtre rénal : quels indices la trahissent ?
 
 @ r61-hemu-e-ir1
 = Hématurie caillotante avec caillotage bilatéral des uretères : complication ? ⇒ Insuffisance rénale obstructive
@@ -2265,6 +2269,7 @@ x Elle distingue hématies et hémoglobine à coup sûr ⇄ Elle ne sépare pas 
 ~ Patient sous AOD, urines rouges : que faire ?
 ~ Sang dans les urines et anticoagulant bien dosé : quelle conduite ?
 - Changement d’anticoagulant / Contrôle dans six mois
+~ Saignement urinaire visible sous AVK bien équilibré : que faire ?
 
 @ r61-hemu-r2-cai1
 = Hématurie macroscopique caillotante : prise en charge initiale ? ⇒ Sonde vésicale double courant ; Irrigation ; Bilan étiologique ; Transfusion si besoin
@@ -2759,6 +2764,7 @@ x Un anticoagulant suffit à expliquer une hématurie ⇄ Sous anticoagulant, on
 = Néphropathie interstitielle chronique : causes immunologiques ou métaboliques ? ⇒ Sarcoïdose ; Syndrome de Sjögren ; Hypercalcémie chronique
 ~ Quelles maladies générales abîment l’interstitium du rein ?
 ~ NIC sans médicament ni obstacle : quelles causes ?
+~ Interstitium rénal détruit peu à peu : quelles maladies générales chercher ?
 
 @ r61-nic-c-bio1
 = Néphropathie interstitielle chronique : signes biologiques ? ⇒ Acidose hyperchlorémique précoce ; Protéinurie faible ; Leucocyturie aseptique
@@ -6118,6 +6124,7 @@ x L’ECG est inutile ⇄ L’ECG est fait même sans symptôme
 ~ Albumine très basse : quel calcium croire ?
 ~ Calcémie totale trompeuse chez un dénutri : que doser ?
 - Magnésémie / Calcium total après garrot
+~ Dénutri avec albumine à 18 g/L : quelle mesure du calcium demander ?
 
 @ r61-hca-complications
 = Complications graves de l’hypercalcémie ? ⇒ Insuffisance rénale aiguë ; Troubles du rythme ventriculaire ; Pancréatite aiguë ; Coma
@@ -7602,6 +7609,7 @@ x Un bébé trop calme a rarement mal ⇄ Un bébé trop calme peut avoir très 
 = Ancienne pratique ou recommandation actuelle pour le RGO du nourrisson ? ⇒ Proclive dorsal à 30° : ancienne
 ~ Bébé qui régurgite : hier ou aujourd’hui ? Trie les conseils.
 ~ Reflux du nourrisson : quelle règle est dépassée ?
+~ Reflux du bébé : quels conseils sont abandonnés, lesquels actuels ?
 
 @ r61-rgoh-i-ipp1
 = Situation de RGO et traitement : appariez. ⇒ Appariement
@@ -7635,6 +7643,7 @@ x Un bébé trop calme a rarement mal ⇄ Un bébé trop calme peut avoir très 
 ~ Bébé qui régurgite : que sais-tu ?
 ~ Reflux du nourrisson : tri du vrai et du faux.
 + Une prise de poids normale rassure ⇄ Une perte de poids est habituelle
+~ Régurgitations du nourrisson : quelles mesures ? Vrai ou faux ?
 
 @ r61-rgoh-t-fogd1
 = RGO : indications de l’endoscopie ? ⇒ Âge > 50 ans ; Signes d’alarme ; Symptômes atypiques ; Résistance au traitement
@@ -8748,6 +8757,7 @@ x La doxylamine est interdite pendant la grossesse ⇄ La doxylamine est possibl
 = Associer chaque situation de lithiase biliaire à la conduite d’imagerie. ⇒ Appariement
 ~ Calculs biliaires : quelle image dans quel cas ?
 ~ Relie chaque situation biliaire à l’imagerie utile.
+~ Lithiase biliaire : quel examen selon la situation ?
 
 @ r61-v70-277-01
 = Calcul vésiculaire sans aucun symptôme : quelle prise en charge ? ⇒ Abstention
@@ -9081,6 +9091,7 @@ x Les selles sont décolorées ⇄ Les selles sont colorées
 ~ Yeux jaunes à jeun, tout le reste normal : quel diagnostic ?
 ~ Étudiant jaune pendant les examens, foie sain : quelle cause ?
 - Cancer du pancréas / Paludisme
+~ Jaunisse légère au jeûne, foie normal, pas d’hémolyse : quelle particularité génétique ?
 
 @ r61-ict-ov3-ang1
 = Fièvre, ictère, PA {75-85}/{45-55}, lithiase biliaire connue : geste urgent ? ⇒ Drainage biliaire endoscopique
@@ -11829,6 +11840,7 @@ x Un amaigrissement en fait partie ⇄ Un amaigrissement fait chercher autre cho
 = Causes de diarrhée motrice ? ⇒ Syndrome de l’intestin irritable ; Hyperthyroïdie ; Neuropathie diabétique ; Syndrome carcinoïde
 ~ Transit trop rapide : quelles causes ?
 ~ Diarrhée motrice : quelles maladies ?
+~ Diarrhée par accélération du transit : quelles étiologies ?
 
 @ lot-285-12
 = Maldigestion ou malabsorption pariétale ? ⇒ Pancréatite chronique : maldigestion
@@ -11856,6 +11868,7 @@ x Un amaigrissement en fait partie ⇄ Un amaigrissement fait chercher autre cho
 = Diarrhée motrice : caractéristiques ? ⇒ Selles postprandiales précoces ; Aliments non digérés ; Efficacité des ralentisseurs du transit
 ~ Diarrhée motrice : quels traits ?
 ~ Transit accéléré : à quoi le reconnaître ?
+~ Besoin urgent aussitôt après les repas : quels autres traits de diarrhée motrice ?
 
 @ r61-dch-j3-coel1
 = Maladie cœliaque : manifestations possibles ? ⇒ Cassure de la courbe pondérale ; Hypertransaminasémie isolée ; Vésicules prurigineuses des faces d’extension
@@ -12191,12 +12204,14 @@ x Un amaigrissement en fait partie ⇄ Un amaigrissement fait chercher autre cho
 ~ Enfant un peu déshydraté : comment le réhydrater ?
 ~ Soluté de réhydratation : tri du vrai et du faux.
 x Le soda dégazé remplace le soluté ⇄ Le soda dégazé ne remplace pas le soluté
+~ Réhydrater un enfant par la bouche : quelles modalités ? Vrai ou faux ?
 
 @ r61-diar-o-sro2
 = Nourrisson déshydraté à 5 % qui vomit : modalité ? ⇒ SRO par petites gorgées fréquentes
 ~ Bébé qui vomit et se déshydrate un peu : comment le faire boire ?
 ~ SRO chez un nourrisson qui vomit : à quel rythme ?
 - Un biberon entier d’un coup / Bouillon salé maison
+~ Vomissements et perte de 5 % du poids à huit mois : quelle réhydratation ?
 
 @ r61-diar-ov1-copro
 = Diarrhée aiguë fébrile glairo-sanglante de l’adulte : examen à prescrire ? ⇒ Coproculture
@@ -12879,6 +12894,7 @@ x Des diverticules sans symptôme s’opèrent ⇄ Des diverticules sans symptô
 = Maladie hémorroïdaire : manifestations ? ⇒ Saignement ; Prolapsus ; Thrombose ; Douleur
 ~ Hémorroïdes : comment se manifestent-elles ?
 ~ Maladie hémorroïdaire : de quoi se plaint le patient ?
+~ Gêne anale ancienne : quels symptômes les hémorroïdes peuvent-elles donner ?
 
 @ r61-hemr-j3-int1
 = Hémorroïdes internes et externes : vrai ou faux ? ⇒ Vrai/Faux
@@ -13824,6 +13840,7 @@ x Il touche dix fois plus de femmes que d’hommes ⇄ Il touche un peu plus d�
 ~ Cellules d’une même tumeur : que sais-tu ?
 ~ Clones tumoraux : vrai ou faux ?
 + Un seul prélèvement peut manquer une mutation ⇄ Un seul prélèvement suffit pour toute la maladie
+~ Diversité des cellules cancéreuses : que sait-on ? Vrai ou faux ?
 
 @ lot-291-07
 = Associe chaque type de cancer à sa définition. ⇒ Sporadique : sans contexte ; familial : agrégation sans mutation identifiée ; syndrome : mutation germinale
@@ -16774,6 +16791,7 @@ x Le tabac en est la cause principale ⇄ Les poussières de bois en sont la cau
 = Bilan d’extension d’un cancer du col invasif ? ⇒ IRM pelvienne ; TEP-scanner si forme avancée ; Marqueur SCC
 ~ Cancer du col prouvé : que demander pour l’extension ?
 ~ Stade d’un cancer du col : quels examens ?
+~ Cancer invasif du col : comment rechercher son extension ?
 
 @ lot-300-12
 = Métrorragies chez une femme ménopausée : cancer à éliminer ? ⇒ Cancer de l’endomètre
@@ -18165,6 +18183,7 @@ x Le dépistage devient inutile ensuite ⇄ Le dépistage reste nécessaire ensu
 ~ Traiter un DG : vrai ou faux ?
 x La metformine est le premier choix en France ⇄ La diététique est le premier traitement
 x L’objectif à jeun est de 1,20 g/L ⇄ L’objectif à jeun est inférieur à 0,95 g/L
+~ Femme enceinte diabétique : surveillance et traitement, vrai ou faux ?
 
 @ r61-diar-w2-des1
 = Déshydratation au cours d’une diarrhée aiguë : vrai ou faux ? ⇒ Vrai/Faux
@@ -18302,6 +18321,7 @@ x Une dent douloureuse est sans effet ⇄ Une dent douloureuse réduit les appor
 ~ Hémorroïdes normales ou pathologiques ? Vrai ou faux ?
 x La ligne pectinée est au-dessus des internes ⇄ La ligne pectinée sépare internes et externes
 x Elles apparaissent à 50 ans ⇄ Elles existent dès la naissance
+~ Quand parle-t-on de maladie hémorroïdaire ? Vrai ou faux ?
 
 @ r61-ugd-d3-gas1
 = Gastrite : vrai ou faux ? ⇒ Vrai/Faux
@@ -18316,6 +18336,7 @@ x Elles apparaissent à 50 ans ⇄ Elles existent dès la naissance
 ~ Échographie d’une douleur de l’hypochondre droit : vrai ou faux ?
 x La vésicule est de petite taille ⇄ Le Murphy échographique est positif
 x L’ASP est le premier examen ⇄ L’échographie est le premier examen
+~ Vésicule épaissie et douloureuse : que montre l’imagerie ? Vrai ou faux ?
 
 @ r61-nglo-j3-trt1
 = Traitement néphroprotecteur d’une glomérulopathie : vrai ou faux ? ⇒ Vrai/Faux
@@ -19477,12 +19498,14 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Qu’est-ce qui affirme une gastrite ?
 ~ Diagnostiquer une gastrite : par quel moyen sûr ?
 - Test respiratoire à l’urée / Scanner abdominal / Dosage de la gastrine
+~ Gastrite suspectée à la fibroscopie : quel examen la confirme ?
 
 @ r61-ticr-e3-def1
 = Tumeur primitive intracrânienne la plus fréquente de l’adulte ? ⇒ Méningiome
 ~ Quelle tumeur née dans le crâne est la plus courante chez l’adulte ?
 ~ Tumeur intracrânienne primitive : laquelle vient en tête à l’âge adulte ?
 - Craniopharyngiome / Schwannome vestibulaire / Oligodendrogliome
+~ Adulte, tumeur du crâne non métastatique : quel type est le plus courant ?
 
 @ r61-ugd-hp-controle
 = Quel test pour contrôler l’éradication de H. pylori ? ⇒ Test respiratoire à l’urée 13C
@@ -19711,6 +19734,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Cancer du col confirmé : quelle image mesure l’extension locale ?
 ~ Quel examen juge l’envahissement des paramètres ?
 - Radiographie du bassin / Coloscopie / Scintigraphie osseuse
+~ Col utérin cancéreux : quelle imagerie mesure la tumeur et les paramètres ?
 
 @ r61-hepm-e3-ex1
 = Hépatomégalie douloureuse avec reflux hépato-jugulaire : origine ? ⇒ Insuffisance cardiaque droite
@@ -20503,6 +20527,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Constipation de l’adulte : signes d’alarme ? ⇒ Rectorragies ; Amaigrissement ; Anémie ferriprive
 ~ Constipation : quand faut-il s’inquiéter ?
 ~ Adulte constipé : quels signes font explorer le côlon ?
+~ Constipation récente après 50 ans : quels signes imposent une coloscopie ?
 
 @ lot-286-15
 = Éléments du suivi et de la prévention d’une gastroentérite de l’enfant ? ⇒ Pesée régulière ; Lavage des mains ; Vaccination contre le rotavirus ; Explication des signes d’alerte aux parents
@@ -20765,6 +20790,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Diarrhée aiguë liquidienne de l’enfant : affirmations exactes ? ⇒ Le rotavirus est une cause fréquente ; Un ionogramme est fait en cas de déshydratation sévère ; Une coproculture est indiquée si les selles sont sanglantes ; Une infection urinaire peut donner une diarrhée
 ~ Enfant avec selles liquides : quelles affirmations sont justes ?
 ~ Que sait-on de la diarrhée aiguë liquidienne de l’enfant ?
+~ Gastro-entérite de l’enfant : quelles propositions sont vraies ?
 
 @ r61-cnst-clinique
 = Signes d’alarme devant une constipation de l’adulte ? ⇒ Rectorragies ; Constipation récente après 50 ans ; Amaigrissement ; Anémie ferriprive
@@ -20775,6 +20801,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Facteurs favorisant les poussées hémorroïdaires ? ⇒ Constipation ; Diarrhée ; Post-partum ; Période prémenstruelle
 ~ Hémorroïdes : qu’est-ce qui déclenche une poussée ?
 ~ Crise hémorroïdaire : quels facteurs la favorisent ?
+~ Poussée d’hémorroïdes : quelles circonstances la provoquent ?
 
 @ edn-265-fortuite
 = Quelles présentations peut prendre une lithiase urinaire hors colique néphrétique ? ⇒ Découverte fortuite à l’imagerie ; Hématurie ; Infections urinaires récidivantes ; Insuffisance rénale chronique
@@ -22220,6 +22247,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Associez chaque aspect à la lésion hémorroïdaire. ⇒ Muqueuse rouge prolabée → hémorroïdes internes
 ~ Lésions de l’anus : quel nom pour chaque aspect ?
 ~ Relie chaque image anale à sa lésion.
+~ Inspection de la marge anale : quel aspect pour quelle lésion ?
 
 @ r61-cnst-o3-bri1
 = Associer chaque type de l’échelle de Bristol à sa signification ⇒ Appariement
@@ -22904,6 +22932,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Tumeur primitive du système nerveux central ou de ses annexes ? ⇒ Méningiome : annexes
 ~ Tumeur du système nerveux : cerveau et moelle, ou annexes ?
 ~ Trie ces tumeurs : système nerveux central ou ses annexes.
+~ Glioblastome, méningiome, schwannome : tissu nerveux central ou annexes ?
 
 @ lot-294-15
 = Classez chaque thérapie ciblée : anticorps monoclonal ou inhibiteur de tyrosine kinase ? ⇒ Suffixe -mab → anticorps monoclonal
@@ -23077,6 +23106,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Ordonnez la prise en charge d’un diabète gestationnel. ⇒ Mesures hygiéno-diététiques d’abord
 ~ Diabète gestationnel découvert : que faire d’abord, puis ensuite ?
 ~ Ordonne la prise en charge d’un diabète de grossesse.
+~ Glycémie haute à 26 SA : quelles étapes de traitement, dans l’ordre ?
 
 @ r61-acp-a3-chn1
 = Examen anatomopathologique : ordonnez la chaîne technique. ⇒ Ordre
@@ -23110,6 +23140,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Hématurie : premières étapes ? ⇒ Confirmer par ECBU
 ~ Sang dans les urines : que faire d’abord ?
 ~ Ordonne le début du bilan d’une hématurie.
+~ Hématurie découverte : quelles sont les premières vérifications ?
 
 @ r61-canc-c-sym2
 = Compression médullaire métastatique : séquence ? ⇒ Corticoïdes à forte dose
@@ -24851,6 +24882,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Régurgitations sans retentissement à 4 mois : quel bilan ?
 ~ Que demander devant un reflux physiologique du nourrisson ?
 - Échographie du pylore / Manométrie œsophagienne / Fibroscopie bronchique
+~ Bébé qui régurgite et grossit bien : quel examen demander ?
 
 @ r61-v71-271-10
 = IPP chez le nourrisson : quelle situation les justifie ? ⇒ Œsophagite érosive prouvée
@@ -27193,6 +27225,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel traitement du diabète gestationnel ne passe pas au fœtus ?
 ~ 28 SA, 1,02 à jeun malgré la diététique : quel traitement ?
 - Gliptine / Acarbose / Pioglitazone
+~ Enceinte, objectifs glycémiques manqués sous diététique : quel médicament ?
 
 @ r61-v71-267-42
 = Acidose majeure : quel signe impose la réanimation d’emblée ? ⇒ Collapsus
@@ -27272,18 +27305,21 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Comment appelle-t-on les battements d’aile du cirrhotique ?
 ~ Ascite, lenteur, poignets qui s’affaissent bras tendus : quel signe ?
 - Clonus / Myokymies / Athétose
+~ Bras tendus, mains qui lâchent par à-coups : quel signe ?
 
 @ r61-v71-278-28
 = Cirrhotique : quel trouble la famille remarque-t-elle avant la confusion ? ⇒ Inversion du rythme du sommeil
 ~ Quel changement de nuit annonce une encéphalopathie hépatique ?
 ~ « Il vit la nuit et somnole à table » dit l’épouse d’un cirrhotique : quel trouble ?
 - Énurésie / Somnambulisme / Paralysie du sommeil
+~ Encéphalopathie hépatique débutante : que devient l’horloge du patient ?
 
 @ r61-v71-278-29
 = Hépatite aiguë avec TP à 25 % et désorientation : comment la nommer ? ⇒ Hépatite fulminante
 ~ Quel terme associe encéphalopathie et effondrement des facteurs de coagulation ?
 ~ Ictère depuis six jours, TP à 22 %, tient des propos incohérents : quel terme ?
 - Hépatite granulomateuse / Stéatose aiguë / Cholangite
+~ Foie qui cesse de fonctionner, facteur V à 20 %, confusion : quel diagnostic ?
 
 @ r61-v71-278-30
 = Facteur V à 28 % dans une hépatite : quel appel ne pas différer ? ⇒ Contacter un centre de transplantation
@@ -27296,6 +27332,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel signe endocrinien voit-on sur le thorax d’un cirrhotique ?
 ~ Buveur de 60 ans, poils rares, disque ferme sous les aréoles : quel signe ?
 - Angiome / Lipome / Vergetures
+~ Homme cirrhotique : que montre l’examen de la poitrine ?
 
 @ r61-v71-278-32
 = Petite étoile rouge du décolleté : que se passe-t-il à la vitropression ? ⇒ Il disparaît
@@ -28011,6 +28048,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quelle évolution des lipides sanguins dans une néphrose ?
 ~ Enfant bouffi, protéinurie à quatre croix : que fait son LDL ?
 - Il baisse / Il se normalise / Il devient indosable
+~ Syndrome néphrotique : comment varie le cholestérol LDL ?
 
 @ r61-v71-261-07
 = Rein détruit en trois semaines, ECG à ondes T pointues : pourquoi dialyser ? ⇒ Hyperkaliémie menaçante
@@ -28105,6 +28143,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel saignement anal survient en fin de défécation, sans douleur ?
 ~ 40 ans, constipé, papier taché, pas de douleur : quel saignement attendre ?
 - Sang digéré goudronneux / Sang avec pus / Sang uniquement au microscope
+~ Rectorragie d’origine hémorroïdaire : quelle description en fait le malade ?
 
 @ r61-v71-288-05
 = Bourrelet anal à la poussée, qui rentre sans aide : quelle classification et quel niveau ? ⇒ Stade 2
@@ -28234,6 +28273,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel diagnostic urinaire imite une douleur vésiculaire ?
 ~ Se roule par terre, sang à la bandelette, vésicule normale : quel diagnostic ?
 - Pancréatite / Ulcère perforé / Cholécystite
+~ Douleur lombaire droite irradiant vers les organes génitaux : quelle cause ?
 
 @ r61-v71-277-06
 = Mal sous les côtes à droite, 39 °C, polypnée, écho normale : quelle imagerie ? ⇒ Radiographie thoracique
@@ -28290,6 +28330,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Comment vérifier une kaliémie haute douteuse ?
 ~ Poing serré, veine difficile, potassium à 6, patient en forme : que faire ?
 - Insuline et glucose / Kayexalate au long cours / Furosémide IV
+~ Potassium haut sur un tube hémolysé : comment refaire le dosage ?
 
 @ r61-v71-267-66
 = Diabétique, kaliémie à 5,9, DFG à 50, acidose tubulaire de type 4 : quelle cause ? ⇒ Hyporéninisme
@@ -28302,6 +28343,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quelle vérification précède le traitement d’un potassium haut inattendu ?
 ~ Le laboratoire appelle à 18 heures : K+ 6,3, tube hémolysé. Que demander ?
 - Scanner rénal / Régime sans fruits à vie / Biopsie
+~ Fausse hyperkaliémie possible, patient en forme : que demander avant tout traitement ?
 
 @ r61-v71-267-68
 = Hyporéninisme : quelle hormone fait défaut pour excréter le potassium ? ⇒ Aldostérone
@@ -28350,6 +28392,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quelle habitude réduit le cycle entérohépatique de la bilirubine ?
 ~ Bébé de 3 jours, trois repas par jour, un peu jaune : que recommander ?
 - Bains chauds / Laxatif / Jeûne nocturne
+~ Ictère simple d’un bébé au sein : que recommander à la maman ?
 
 @ r61-v71-278-39
 = Bébé jaune dès la salle de naissance ou presque : quelle précocité est pathologique ? ⇒ Moins de 24 heures
@@ -28368,6 +28411,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Bilirubine au-dessus de la courbe à 60 heures de vie : quel traitement ?
 ~ Bébé en couche, lunettes sur les yeux, berceau lumineux : quel traitement ?
 - Oxygénothérapie / Kangourou / Aérosol
+~ Ictère néonatal au-dessus du seuil : par quoi le traiter ?
 
 @ r61-v71-278-42
 = Glucuronyltransférase peu active à la naissance : quelle étape est ralentie ? ⇒ Conjugaison
@@ -28690,6 +28734,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Que prouve un élargissement des canaux dans le foie ?
 ~ Ictère nu, vésicule palpable, canaux larges à l’échographie : quel type de cause ?
 - Hépatite auto-immune / Médicament toxique / Syndrome de Gilbert
+~ Voies biliaires dilatées à l’échographie : où se situe la cause ?
 
 @ r61-v71-278-84
 = Rendez-vous d’imagerie hépatobiliaire demain matin : quelle consigne ? ⇒ À jeun
@@ -28975,12 +29020,14 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ À partir de quelle force des releveurs opérer rapidement ?
 ~ Il steppe depuis hier, le pied ne se relève plus : quelle cotation alerte ?
 - Force normale / Signe de Lasègue / Atrophie du mollet
+~ Sciatique : à partir de quel testing des releveurs opérer en urgence ?
 
 @ r61-v71-270-12
 = Cancer de la prostate et douleur dorsale nocturne : quelle urgence écarter ? ⇒ Compression médullaire métastatique
 ~ Quelle urgence oncologique impose une IRM du rachis entier le jour même ?
 ~ Cancer du sein, jambes lourdes depuis deux jours, dos douloureux : quelle urgence ?
 - Lombosciatique / Polyneuropathie / Arthrose
+~ Cancer connu, rachialgie et jambes faibles : quel diagnostic éliminer aujourd’hui ?
 
 @ r61-v71-297-11
 = VMA et HVA : à quelle famille de dosages appartiennent-ils ? ⇒ Catécholamines urinaires
@@ -29034,6 +29081,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel fruit bloque le CYP3A4 de l’intestin ?
 ~ Sous inhibiteur de tyrosine kinase, boit un verre amer chaque matin : quel fruit ?
 - Ananas / Pomme / Raisin
+~ Thérapie ciblée par comprimés : quel aliment en augmente la concentration ?
 
 @ r61-v71-279-77
 = Bilirubine, albumine, TP, ascite et encéphalopathie : quel score ? ⇒ Child-Pugh

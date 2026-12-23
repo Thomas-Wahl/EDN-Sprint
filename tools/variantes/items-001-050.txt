@@ -233,6 +233,7 @@
 ~ Infections associées aux soins : que fait le ministère ?
 ~ Lutte contre les IAS en France : par quoi l’État l’oriente-t-il ?
 - Achat du savon des services / Traitement des patients infectés
+~ Infections nosocomiales : par quel outil l’État fixe-t-il ses priorités ?
 
 @ r61-qs-a-res1
 = Résistances transférables : supports génétiques ? ⇒ Plasmides ; Transposons ; Intégrons
@@ -286,6 +287,7 @@
 = Range chaque caractère : assurance qualité ou amélioration continue ? ⇒ Assurance : garantir un niveau ; amélioration : progresser par cycles
 ~ Répondre à une norme ou progresser sans fin ?
 ~ Trie les traits de deux démarches de qualité.
+~ Qualité à l’hôpital : quel trait appartient à quelle démarche ?
 
 @ r61-qs-desinfection
 = Désinfection : vrai ou faux ? ⇒ Objets et surfaces inertes, résultat momentané
@@ -449,6 +451,7 @@ x Un laboratoire choisit les sujets ⇄ Les participants choisissent les sujets
 = Précautions standard : composantes ? ⇒ Hygiène des mains ; Équipements de protection individuelle ; Gestion des excreta ; Prévention des AES
 ~ Que comprennent les précautions standard ?
 ~ Mesures appliquées à tout patient, quel que soit son statut infectieux ?
+~ Précautions valables pour tous les malades, infectés ou non : lesquelles ?
 
 @ r61-qs-pairs
 = Groupes d’échange de pratiques entre pairs : vrai ou faux ? ⇒ Même discipline, réunions régulières, cas réels
@@ -565,6 +568,7 @@ x Les gants dispensent de se frotter les mains ⇄ On se frotte les mains après
 ~ Quelles infections de l’hôpital signaler à l’extérieur ? Vrai ou faux ?
 ~ Signaler une infection nosocomiale : que sais-tu ?
 + Un cas groupé se signale ⇄ Un cas groupé se règle en interne
+~ Infection contractée à l’hôpital : quand et par qui la signaler ? Vrai ou faux ?
 
 @ r61-qual-m-sec1
 = Sécurité des soins : vrai ou faux ? ⇒ Vrai/Faux
@@ -600,6 +604,7 @@ x Les gants dispensent de se frotter les mains ⇄ On se frotte les mains après
 ~ Quels malades doivent bénéficier des précautions de base à l’hôpital ?
 ~ Quel public concernent les précautions de base ?
 - Aux voyageurs / Aux enfants / Aux porteurs de BMR
+~ Hygiène de base en service : pour quels malades l’appliquer ?
 
 @ r61-v70-004-05
 = Friction hydroalcoolique : durée minimale ? ⇒ 30 secondes
@@ -1052,6 +1057,7 @@ x La perte d’indépendance supprime le droit de refuser un soin ⇄ Le droit d
 = Loi du 4 mars 2002 : droits individuels du patient ? ⇒ Désigner une personne de confiance ; Accéder directement à son dossier ; Être indemnisé d’un accident médical
 ~ Que garantit au patient la loi Kouchner de 2002 ?
 ~ Droits reconnus au malade par la loi du 4 mars 2002 ?
+~ Droits des malades depuis 2002 : lesquels peut-on citer ?
 
 @ r61-droi-q2-min1
 = Soins d’un mineur et autorité parentale : vrai ou faux ? ⇒ Vrai/Faux
@@ -1186,6 +1192,7 @@ x La famille peut imposer le soin à un majeur capable ⇄ La famille ne peut pa
 ~ Il faut l’aider à se laver, mais il comprend tout : que conserve-t-il ?
 ~ Tétraplégique lucide : quelle forme d’autonomie n’est pas touchée ?
 - Autonomie de déplacement / Autonomie professionnelle / Autonomie pour s’alimenter
+~ Aide pour tous les gestes, esprit clair : quelle autonomie reste intacte ?
 
 @ r61-v69-007-02
 = Patient lucide qui refuse un traitement vital : que doit-il faire de ce refus ? ⇒ Le réitérer
@@ -2435,6 +2442,7 @@ x Le CCNE vote les lois ⇄ Le Parlement vote les lois
 ~ Femme sous emprise, vie menacée, qui refuse toute démarche : que fait le médecin ?
 ~ Danger immédiat et emprise : que permet la loi au médecin ?
 - Rédiger un certificat et attendre / Demander l’accord de la famille
+~ Emprise et péril imminent, sans accord de la victime : quelle démarche ?
 
 @ r61-vio-depist2
 = Signes devant faire évoquer des violences ? ⇒ Ecchymoses d’âges différents ; Accompagnant qui répond à sa place ; Consultations répétées pour plaintes vagues ; Phobie scolaire
@@ -5124,6 +5132,7 @@ x Financement par les seules mutuelles ⇄ Financement par cotisations et CSG
 = Différence attendue divisée par deux : facteur multiplicatif du nombre de sujets ? ⇒ 4
 ~ On cherche une différence deux fois plus petite : par combien multiplier l’effectif ?
 ~ Effet attendu réduit de moitié : combien de fois plus de sujets ?
+~ Moitié moins de différence à détecter : l’effectif est multiplié par combien ?
 
 @ r61-rech-o-reg1
 = Recherche en santé : vrai ou faux ? ⇒ Évaluer
@@ -5152,6 +5161,7 @@ x Financement par les seules mutuelles ⇄ Financement par cotisations et CSG
 ~ Relire d’anciens dossiers pour une étude : quelle obligation ?
 ~ Étude sur dossiers déjà existants : que doit-on aux patients ?
 - Autorisation du préfet / Consentement écrit de chaque médecin
+~ Recherche sur données de dossiers anciens : quelle règle envers les patients ?
 
 @ r61-rech-significatif
 = Signification statistique : vrai ou faux ? ⇒ Significatif n’est pas pertinent ; IC informe sur l’ampleur
@@ -6294,6 +6304,7 @@ x Une échographie normale exclut toute malformation ⇄ Une échographie normal
 = Situation et cause d’hémorragie du post-partum : appariez. ⇒ Appariement
 ~ Saignement après l’accouchement : quelle cause pour quel signe ?
 ~ Relie chaque constat à la cause de l’hémorragie.
+~ Hémorragie après la naissance : à quelle cause correspond chaque signe ?
 
 @ r61-cg-n2-map1
 = Longueur du col en échographie et risque : appariez. ⇒ Appariement
@@ -6346,6 +6357,7 @@ x Une échographie normale exclut toute malformation ⇄ Une échographie normal
 = Nouvelle grossesse après une prééclampsie : mesures à prévoir ? ⇒ Consultation préconceptionnelle ; Aspirine à faible dose dès 12 SA ; Surveillance renforcée
 ~ Femme ayant fait une prééclampsie, nouveau projet : que prévoir ?
 ~ Après une prééclampsie, comment préparer la grossesse suivante ?
+~ Antécédent de prééclampsie et désir de grossesse : quelles précautions ?
 
 @ r61-cg-p-pre2
 = Aspirine préventive de la prééclampsie : début idéal ? ⇒ Dès 12 SA
@@ -8009,6 +8021,7 @@ x L’aspirine est donnée en urgence ⇄ L’aspirine est contre-indiquée
 ~ Bactériurie sans signe chez une femme enceinte : quel seuil ?
 ~ ECBU gravidique : à partir de combien d’UFC parle-t-on de colonisation ?
 - ≥ 10² UFC/mL / ≥ 10³ UFC/mL, plusieurs germes
+~ Femme enceinte sans brûlure mictionnelle : quel résultat d’ECBU fait traiter ?
 
 @ lot-028-04
 = Dépistage de la colonisation urinaire gravidique : vrais énoncés ? ⇒ Bandelette mensuelle à partir du 4e mois ; ECBU mensuel si facteur de risque ; Traitement systématique ; ECBU de contrôle après traitement
@@ -8786,6 +8799,7 @@ x Une manipulatrice radio est licenciée ⇄ Une manipulatrice radio change de p
 = Surveillance et soins du post-partum immédiat ? ⇒ Surveillance du globe utérin et des pertes ; Pouls et pression artérielle ; Mise au sein et première tétée précoces ; Prévention thromboembolique selon les facteurs de risque
 ~ Deux heures après la naissance : que surveiller, que faire ?
 ~ Accouchée récente : quels soins immédiats ?
+~ En salle de naissance, juste après la délivrance : que contrôler ?
 
 @ r61-v70-031-01
 = Délivrance spontanée : durée maximale admise après la naissance ? ⇒ 30 minutes
@@ -9984,6 +9998,7 @@ x Elles imposent le sevrage ⇄ Elles n’imposent pas le sevrage
 = Associez chaque cause d’hémorragie tardive à son traitement. ⇒ Rétention → aspiration sous échographie
 ~ Saignement tardif après l’accouchement : quel traitement pour chaque cause ?
 ~ Relie chaque cause d’hémorragie à son geste.
+~ Hémorragie des suites de couches : quel traitement correspond à quelle cause ?
 
 @ r61-spp-l3-hem1
 = Associer chaque situation hémorragique du post-partum à son repère ⇒ Appariement
@@ -10444,6 +10459,7 @@ x Le risque cesse à la naissance ⇄ Le risque persiste plusieurs semaines
 ~ Pilule prise sans oubli : combien de grossesses pour 100 femmes par an ?
 ~ Indice de Pearl théorique de la pilule ?
 - 3 / 13
+~ Pilule sans aucun oubli : quel taux annuel d’échec ?
 
 @ r61-ctr-c3-avt1
 = Contraception œstroprogestative : bénéfices non contraceptifs ? ⇒ Régularisation des cycles ; Réduction de l’acné ; Moins de dysménorrhées
@@ -10498,6 +10514,7 @@ x L’accord du conjoint est exigé ⇄ L’accord du conjoint n’est pas oblig
 = Associe chaque contraception à son effet indésirable typique ⇒ Implant : saignements irréguliers
 ~ Relie chaque contraception à l’effet dont se plaignent les femmes.
 ~ Contraception : quel effet indésirable pour chaque méthode ?
+~ Quelle méthode contraceptive donne quel désagrément ?
 
 @ r61-ctr-f-av1
 = Implant à l’étonogestrel : inconvénient principal ? ⇒ Saignements irréguliers
@@ -10756,6 +10773,7 @@ x Contre-indiquées pendant l’allaitement ⇄ Possibles pendant l’allaitemen
 = Contraceptif et effet indésirable typique : appariez. ⇒ Appariement
 ~ Quel effet indésirable attendre de chaque contraceptif ?
 ~ Relie chaque contraceptif à son effet typique.
+~ Effets indésirables des contraceptifs : lequel va avec lequel ?
 
 @ r61-ctr-risquev
 = Femme de {36-45} ans, fumeuse, hypertendue : contraception adaptée ? ⇒ DIU au cuivre
@@ -11363,6 +11381,7 @@ x Le mari doit donner son accord ⇄ La femme décide seule
 = Infertilité du couple : examens de première intention ? ⇒ Spermogramme ; AMH ; Sérologie chlamydia
 ~ Couple infertile : par quels examens commencer ?
 ~ Premier bilan d’une infertilité : que demander ?
+~ Un an d’essais sans grossesse : quels examens pour débuter ?
 
 @ r61-ifer-j-cpl1
 = Désir de grossesse : fréquence de rapports conseillée ? ⇒ 2 à 3 par semaine
@@ -14024,18 +14043,21 @@ x L’aspect du visage suffit ⇄ L’aspect du visage ne suffit pas
 ~ Trisomie 21 libre : quel accident chromosomique en est la cause ?
 ~ Quelle erreur de division donne la majorité des trisomies 21 ?
 - Expansion de triplets / Inversion / Disomie uniparentale
+~ Trois chromosomes 21 : à quelle erreur de la méiose le doit-on le plus souvent ?
 
 @ r61-v70-045-18
 = Taches blanchâtres de l’iris du nouveau-né trisomique 21 : nom ? ⇒ Taches de Brushfield
 ~ Petits points blancs de l’iris dans la trisomie 21 : quel nom ?
 ~ Quel signe oculaire accompagne les fentes palpébrales obliques de la trisomie 21 ?
 - Taches de Bitot / Gérontoxon / Drusen
+~ Iris moucheté de blanc à la naissance : comment appelle-t-on ce signe ?
 
 @ r61-v70-045-19
 = Orientation des fentes palpébrales dans la trisomie 21 ? ⇒ En haut et en dehors
 ~ Trisomie 21 : dans quel sens les yeux sont-ils obliques ?
 ~ Comment sont orientées les paupières d’un nouveau-né trisomique 21 ?
 - En bas et en dedans / Verticale / Asymétrique
+~ Visage d’un bébé trisomique 21 : vers où montent les fentes palpébrales ?
 
 @ r61-v70-045-20
 = Nouveau-né trisomique 21 : quelle anomalie des orteils ? ⇒ Écart entre 1er et 2e
@@ -14277,6 +14299,7 @@ x L’aspect du visage suffit ⇄ L’aspect du visage ne suffit pas
 ~ Paume du nouveau-né hypotonique aux yeux bridés : quel aspect ?
 ~ Quel signe de la main évoque une trisomie 21 ?
 - Pli en étoile / Pli en forme de Y / Plis plantaires absents
+~ Examen de la main d’un bébé trisomique 21 : que voit-on ?
 
 @ r61-v70-045-60
 = Épilepsie apparue chez un adulte trisomique 21 : quelle maladie évoque-t-elle ? ⇒ Maladie d’Alzheimer
@@ -14930,6 +14953,7 @@ x Le garçon atteint a un petit volume testiculaire ⇄ Le garçon atteint a de 
 = Âge et test auditif : appariez. ⇒ Appariement
 ~ Enfant : quel test d’audition selon l’âge ?
 ~ Relie chaque âge à un test auditif.
+~ Dépister une surdité : quelle méthode à quel âge ?
 
 @ r61-suiv-lch-compl
 = Complications d’une luxation congénitale de hanche ? ⇒ Coxarthrose précoce ; Ostéonécrose de la tête fémorale ; Boiterie ; Inégalité de longueur
@@ -15031,6 +15055,7 @@ x Le garçon atteint a un petit volume testiculaire ⇄ Le garçon atteint a de 
 = Scoliose : ce qui prédit l’aggravation ? ⇒ Croissance restante importante ; Courbure initiale importante ; Découverte avant les premières règles ; Risser bas
 ~ Quelles scolioses risquent de s’aggraver ?
 ~ Enfant scoliotique : quels éléments de mauvais pronostic ?
+~ Scoliose constatée à dix ans : quels éléments font craindre une progression ?
 
 @ r61-suiv-scol-exam
 = Signes cliniques d’une scoliose structurale ? ⇒ Gibbosité à l’antéflexion ; Asymétrie des plis de taille ; Asymétrie des épaules
@@ -17713,6 +17738,7 @@ x Un antécédent de césarienne l’interdit ⇄ Un antécédent de césarienne
 ~ Rattraper un oubli de préservatif : vrai ou faux ?
 x Le lévonorgestrel agit jusqu’à 5 jours ⇄ L’ulipristal agit jusqu’à 5 jours
 x Une ordonnance est requise en pharmacie ⇄ La délivrance se fait sans ordonnance
+~ Contraception après un rapport à risque : vrai ou faux ?
 
 @ r61-gn-c-sur2
 = Surveillance d’une grossesse normale : vrai ou faux ? ⇒ Vrai/Faux
@@ -17735,6 +17761,7 @@ x La datation est plus sûre à 32 SA ⇄ La datation est plus sûre à 12 SA
 ~ Agressions sexuelles en France : vrai ou faux ?
 x Le lieu habituel est la rue ⇄ Le lieu habituel est un domicile
 x Les hommes sont la majorité des victimes ⇄ Les femmes sont la majorité des victimes
+~ Victimes et auteurs de violences sexuelles : que disent les chiffres ? Vrai ou faux ?
 
 @ r61-qs-o-iun1
 = Sonde urinaire : vrai ou faux ? ⇒ Évaluer
@@ -17742,6 +17769,7 @@ x Les hommes sont la majorité des victimes ⇄ Les femmes sont la majorité des
 ~ Porter une sonde vésicale : vrai ou faux ?
 x Le système est ouvert chaque jour ⇄ Le système de drainage reste clos
 x La sonde se garde par confort du service ⇄ La sonde se retire dès que possible
+~ Patient sondé : quelles règles de soin ? Vrai ou faux ?
 
 @ r61-endm-o-epi1
 = Endométriose : vrai ou faux ? ⇒ Évaluer
@@ -17749,6 +17777,7 @@ x La sonde se garde par confort du service ⇄ La sonde se retire dès que possi
 ~ L’endométriose, repères de fréquence : vrai ou faux ?
 x Elle débute après la ménopause ⇄ Elle touche la femme en âge de procréer
 x Elle touche 1 femme sur 1 000 ⇄ Elle touche environ 1 femme sur 10
+~ Endométriose, fréquence et errance des patientes : vrai ou faux ?
 
 @ r61-rech-h3-nsn1
 = Nombre de sujets nécessaire : vrai ou faux ? ⇒ Vrai/Faux
@@ -17756,6 +17785,7 @@ x Elle touche 1 femme sur 1 000 ⇄ Elle touche environ 1 femme sur 10
 ~ Taille d’un essai : vrai ou faux ?
 + Une puissance plus forte l’augmente ⇄ Un risque alpha plus fort l’augmente
 + Une variance plus grande l’augmente ⇄ Une différence attendue plus grande l’augmente
+~ Effectif d’un essai : de quoi dépend-il ? Vrai ou faux ?
 
 @ r61-rech-w2-inc1
 = Prévalence et incidence : vrai ou faux ? ⇒ Vrai/Faux
@@ -17771,6 +17801,7 @@ x Un traitement qui prolonge la vie baisse la prévalence ⇄ Un traitement qui 
 ~ Contrat d’engagement de service public : vrai ou faux ?
 x L’allocation est de 5 000 € par mois ⇄ L’allocation est d’environ 1 200 € par mois
 x L’engagement dure 6 mois ⇄ L’engagement dure au moins 2 ans
+~ Signer un CESP pendant ses études : vrai ou faux ?
 
 @ r61-ssan-a-puma1
 = PUMa : conditions et droits, vrai ou faux ? ⇒ Évaluer
@@ -17778,6 +17809,7 @@ x L’engagement dure 6 mois ⇄ L’engagement dure au moins 2 ans
 ~ Protection universelle maladie : vrai ou faux ?
 x Elle dépend du mariage ⇄ Elle est un droit individuel
 x Elle remplace la mutuelle ⇄ Elle couvre la part obligatoire
+~ Qui a droit à la prise en charge des soins en France ? Vrai ou faux ?
 
 @ r61-cg-j3-hpp1
 = Prévention de l’hémorragie du post-partum : vrai ou faux ? ⇒ Vrai/Faux
@@ -19569,18 +19601,21 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ À partir de quand parle-t-on d’infertilité ?
 ~ Couple sans grossesse : après combien de temps est-il infertile ?
 - 6 mois / 24 mois / 5 ans
+~ Rapports réguliers sans contraception : quel délai définit l’infertilité ?
 
 @ r61-rfoet-toxo-surv
 = Femme enceinte séronégative pour la toxoplasmose : quelle surveillance ? ⇒ Sérologie mensuelle
 ~ Non immunisée contre la toxoplasmose et enceinte : quel suivi ?
 ~ Toxoplasmose et grossesse : à quel rythme contrôler une séronégative ?
 - Sérologie chaque semaine / Amniocentèse systématique / Sérologie à l’accouchement seulement
+~ Enceinte et non immunisée contre la toxoplasmose : quelle surveillance prescrire ?
 
 @ r61-ifer-d3-tub1
 = Infertilité après chirurgie pelvienne : examen d’orientation ? ⇒ Hystérosalpingographie
 ~ Infertilité et antécédent d’appendicite compliquée : quel examen des trompes ?
 ~ Trompes bouchées ? Quel examen radiologique le montre ?
 - Biopsie d’endomètre / Réserve ovarienne par AMH / IRM hypophysaire
+~ Perméabilité tubaire à vérifier chez une femme infertile : quel examen ?
 
 @ r61-ifer-u3-del1
 = Couple fertile en population générale : proportion de grossesses obtenues en 12 mois ? ⇒ Environ 85 %
@@ -19593,6 +19628,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Petits revenus : quelle complémentaire demander ?
 ~ C2S : que signifie ce sigle ?
 - Contrat local de santé / Allocation supplémentaire d’invalidité / Carte de soins européenne
+~ Ressources modestes : quel dispositif paie la part complémentaire ?
 
 @ r61-cg-x2-hpp2
 = Délivrance dirigée : dose d’ocytocine ? ⇒ 5 à 10 UI
@@ -20372,16 +20408,19 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Principales causes d’infertilité féminine ? ⇒ Syndrome des ovaires polykystiques ; Séquelles d’infection à Chlamydia ; Endométriose ; Synéchies utérines
 ~ Pourquoi une femme n’arrive-t-elle pas à être enceinte ?
 ~ Infertilité féminine : quelles grandes étiologies ?
+~ Femme infertile : quelles maladies expliquent la plupart des cas ?
 
 @ r61-ifer-d3-iop1
 = Infertilité féminine : causes ovulatoires ? ⇒ SOPK ; Insuffisance ovarienne prématurée ; Hyperprolactinémie
 ~ Absence d’ovulation : quelles maladies en cause ?
 ~ Infertilité par trouble de l’ovulation : quelles causes ?
+~ Cycles sans ovulation : quelles étiologies chercher ?
 
 @ r61-ifer-j3-cau1
 = Infertilité féminine : causes principales ? ⇒ SOPK ; Séquelles d’infection à Chlamydia ; Aménorrhée hypothalamique du sport intensif
 ~ Bilan d’infertilité féminine : quelles anomalies trouve-t-on ?
 ~ Femme infertile : quelles causes chercher en priorité ?
+~ Désir d’enfant sans succès côté féminin : quelles causes dominent ?
 
 @ r61-cyme-b3-cau1
 = Règles abondantes : causes organiques ? ⇒ Adénomyose ; Polype endométrial ; DIU au cuivre
@@ -20578,11 +20617,13 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Facteurs favorisant l’erreur humaine en soins ? ⇒ Interruptions de tâche ; Fatigue ; Défaut de transmissions
 ~ Pourquoi se trompe-t-on en soignant ?
 ~ Erreur de soin : quels facteurs humains et d’organisation ?
+~ Analyse d’un événement indésirable : quels facteurs ont pu favoriser l’erreur ?
 
 @ r61-rech-predatrices
 = Signes d’une revue prédatrice ? ⇒ Sollicitations répétées par courriel ; Acceptation en quelques jours ; Faux facteur d’impact
 ~ Comment repérer une revue scientifique douteuse ?
 ~ Revue prédatrice : quels indices ?
+~ Invitation flatteuse d’une revue inconnue : quels signes doivent alerter ?
 
 @ r61-cg-hpp-prev
 = Mesures de prévention de l’hémorragie du post-partum ? ⇒ Ocytocine après la naissance ; Sac de recueil gradué ; Examen du placenta ; Surveillance 2 heures en salle de naissance
@@ -21823,26 +21864,31 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Rôle du ministère chargé de la santé : vrai ou faux ? ⇒ Politique nationale, réglementation, tutelle des ARS
 ~ Que fait le ministère de la santé ? Vrai ou faux ?
 ~ Le ministère et la qualité des soins : vrai ou faux ?
+~ Qualité des soins en France : quel est le rôle du ministère ? Vrai ou faux ?
 
 @ r61-ssan-cesp
 = Vrai ou faux sur le contrat d’engagement de service public (CESP) ? ⇒ Allocation mensuelle contre exercice en zone sous-dense
 ~ Contrat proposé aux étudiants en médecine : vrai ou faux ?
 ~ CESP : quelles obligations ? Vrai ou faux ?
+~ Allocation contre engagement d’exercice : que prévoit le CESP ? Vrai ou faux ?
 
 @ r61-ssan-sante-soins
 = Vrai ou faux sur la différence entre santé et soins ? ⇒ Les soins ne déterminent qu’une partie de la santé
 ~ Être en bonne santé : grâce aux soins ? Vrai ou faux ?
 ~ Santé ou soins : ne pas confondre. Vrai ou faux ?
+~ Déterminants de la santé et place des soins : vrai ou faux ?
 
 @ lot-020-14
 = Ajustement d’une analyse : vrai ou faux ? ⇒ Contrôle les facteurs de confusion mesurés ; OR ajusté « à âge et sexe égaux »
 ~ Prendre en compte les facteurs de confusion : vrai ou faux ?
 ~ Pourquoi ajuster ? Vrai ou faux ?
+~ Analyse ajustée : que corrige-t-elle ? Vrai ou faux ?
 
 @ r61-rech-p
 = Interprétation du degré de signification p : vrai ou faux ? ⇒ p < α : rejet de H0 ; p ne mesure ni l’effet ni sa pertinence clinique
 ~ Que signifie p < 0,05 ? Vrai ou faux ?
 ~ Petit p, grand effet ? Vrai ou faux ?
+~ Le petit p d’un essai : que permet-il de dire ? Vrai ou faux ?
 
 @ lot-006-05
 = Vrai ou faux sur la réunion de concertation pluridisciplinaire en cancérologie ? ⇒ Obligatoire pour tout patient atteint de cancer
@@ -22287,6 +22333,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Associe chaque comparaison au test adapté. ⇒ Deux pourcentages : khi-deux ; deux moyennes : Student ; plus de deux moyennes : ANOVA
 ~ Quel test statistique pour chaque comparaison ?
 ~ Statistiques : relie chaque question au test qui convient.
+~ À chaque type de comparaison, quel test choisir ?
 
 @ r61-tpel-u2-mas1
 = Masse pelvienne : associer chaque constatation à son origine probable. ⇒ Appariement
@@ -22378,6 +22425,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Associez chaque outil à son usage dans l’information hospitalière. ⇒ CIM-10 → codage des diagnostics
 ~ Hôpital et données : à quoi sert chaque outil ?
 ~ CIM-10, CCAM, GHM, SNDS : relie chacun à son usage.
+~ Outils de codage et bases de données : quel usage pour chacun ?
 
 @ r61-rfoet-p3-cls1
 = Grossesse : relier chaque médicament à son niveau de risque ⇒ Appariement
@@ -23065,11 +23113,13 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Cause d’infertilité féminine ou masculine ? ⇒ Oligo-asthéno-tératospermie : masculine
 ~ Infertilité : cause chez la femme ou chez l’homme ?
 ~ Trie ces causes d’infertilité : féminines ou masculines.
+~ Couple infertile : à quel sexe rattacher chaque cause ?
 
 @ r61-rech-descriptif
 = Paramètre de position ou de dispersion ? ⇒ Position : moyenne, médiane, mode ; dispersion : écart-type, variance, étendue, IQR
 ~ Statistiques : position ou dispersion ?
 ~ Trie ces paramètres : position ou dispersion.
+~ Classe chaque indicateur statistique : centre ou étalement des valeurs ?
 
 @ lot-001-07
 = Stratégie d’ajustement centrée sur le problème ou sur l’émotion ? ⇒ Rechercher des informations : problème
@@ -23252,6 +23302,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Ordonnez la stratégie d’imagerie devant une suspicion d’endométriose. ⇒ Échographie pelvienne endovaginale d’abord
 ~ Endométriose suspectée : que faire d’abord, puis ensuite ?
 ~ Ordonne les examens devant une possible endométriose.
+~ Bilan d’une endométriose : quel examen vient en premier, puis ensuite ?
 
 @ lot-031-06
 = Ordonnez les étapes de l’accouchement. ⇒ Travail, expulsion, délivrance
@@ -23339,21 +23390,25 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Indice de Pearl pratique : du plus efficace au moins efficace ? ⇒ Implant
 ~ Contraceptions : de la plus sûre à la moins sûre en pratique ?
 ~ Range ces contraceptions par efficacité pratique décroissante.
+~ Échecs en vie réelle : quelle contraception en a le moins, puis lesquelles ?
 
 @ r61-ctr-pearl
 = Ordonne du plus efficace au moins efficace (usage courant) ⇒ Implant, DIU, pilule, préservatif
 ~ En usage courant, quelle contraception échoue le moins, puis lesquelles ?
 ~ Range ces méthodes contraceptives, de la plus à la moins efficace.
+~ Efficacité en vie courante : dans quel ordre classer ces contraceptions ?
 
 @ r61-rech-publication
 = Classe les étapes de publication d’un article. ⇒ Soumission, évaluation par les pairs, révision, acceptation, publication
 ~ Article scientifique : quelles étapes jusqu’à la parution ?
 ~ Ordonne la publication d’un travail de recherche.
+~ Du manuscrit à la parution : quel est l’ordre des étapes ?
 
 @ r61-cg-hpp-ttt
 = Ordonne la prise en charge d’une HPP par atonie. ⇒ Délivrance, ocytocine, sulprostone, embolisation ou chirurgie
 ~ Atonie utérine : quel traitement, puis lequel ?
 ~ Ordonne l’escalade thérapeutique d’une hémorragie du post-partum.
+~ Utérus atone qui saigne : dans quel ordre agir ?
 
 @ r61-rais-i-ebm1
 = Niveaux de preuve : du plus élevé au plus faible ? ⇒ Méta-analyse d’essais randomisés
@@ -26381,6 +26436,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quelle crème pour un gland rouge avec enduit blanchâtre ?
 ~ Diabétique, gland rouge qui démange, dépôts blancs dans le sillon : quel traitement ?
 - Rétinoïde / Podophyllotoxine / Antihistaminique
+~ Balanite candidosique : que contient la crème à prescrire ?
 
 @ r61-v71-012-11
 = Jusqu’à combien de temps après un viol débute-t-on un traitement anti-VIH ? ⇒ 48 heures
@@ -27347,12 +27403,14 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Que contiennent les articles R. 4127-1 et suivants ?
 ~ Un interne cherche les règles de sa future profession : que trouvera-t-il dans ce texte ?
 - Tarifs des actes / Recommandations de la HAS / Statuts des hôpitaux
+~ Code de déontologie médicale : que renferme-t-il ?
 
 @ r61-v71-007-06
 = Éthique : que veulent dire « autos » et « nomos » réunis ? ⇒ Se donner sa propre loi
 ~ Que désigne littéralement, en grec, la capacité à décider pour soi ?
 ~ Un étudiant cherche la racine grecque du premier principe de Beauchamp : quel sens ?
 - Agir pour autrui / Marcher sans aide / Se suffire à soi-même
+~ Autonomie : quel est le sens étymologique du mot ?
 
 @ r61-v71-012-33
 = Lésions évocatrices d’abus chez un enfant hospitalisé : quel magistrat alerter ? ⇒ Procureur de la République
