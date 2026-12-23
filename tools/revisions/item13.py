@@ -946,3 +946,24 @@ C(Carte("v71-013-17", "013-06", "sante-publique", "Le silence des commissariats"
     "Proportion",
     "La peur et l’emprise expliquent ce chiffre.",
     ("MIPROF · Lettre de l’Observatoire national des violences faites aux femmes", "https://arretonslesviolences.gouv.fr"), saisie=unique("+Environ 1 sur 6", "Environ 9 sur 10", "Environ 2 sur 3", "Environ 1 sur 2")))
+C(Carte("v71-013-18", "013-08", "seuils", "Contravention ou délit", "unique", 2,
+    "Au-delà de quelle ITT des coups volontaires ne sont-ils plus une contravention ?",
+    ["8 jours"],
+    ["Hors circonstance aggravante", "Tribunal correctionnel"],
+    "Durée",
+    "Entre conjoints, c’est un délit même sans ITT.",
+    ("HAS · Repérage des femmes victimes de violences au sein du couple, 2019", "https://www.has-sante.fr"), saisie=unique("+8 jours", "3 jours", "30 jours", "90 jours")))
+C(Carte("v71-013-19", "013-08", "complications", "Une arme à la maison", "unique", 1,
+    "Violences conjugales : quel risque une arme au domicile multiplie-t-elle ?",
+    ["Homicide"],
+    ["Strangulation, menaces", "Signalement possible sans accord"],
+    "Risque",
+    "Menaces de mort et strangulation sont d’autres signaux graves.",
+    ("HAS · Repérage des femmes victimes de violences au sein du couple, 2019", "https://www.has-sante.fr"), saisie=unique("+Homicide", "Divorce", "Alcoolisme", "Surendettement")))
+C(Carte("v71-013-20", "013-08", "complications", "Des coups sur le ventre", "unique", 2,
+    "Coups sur le ventre d’une femme enceinte : quelle urgence obstétricale ?",
+    ["Hématome rétroplacentaire"],
+    ["Utérus de bois", "Métrorragies noires"],
+    "Urgence",
+    "Un utérus contracturé et des métrorragies noires l’évoquent.",
+    ("HAS · Repérage des femmes victimes de violences au sein du couple, 2019", "https://www.has-sante.fr"), saisie=unique("+Hématome rétroplacentaire", "Placenta prævia", "Môle hydatiforme", "Diabète gestationnel")))

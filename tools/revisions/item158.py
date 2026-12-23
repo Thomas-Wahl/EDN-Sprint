@@ -1628,3 +1628,17 @@ C(Carte("v71-158-48", "158-08", "germes", "Deux recherches jumelles", "unique", 
     "Germes",
     "Pour l’un d’eux, le sérogroupe 1 est surtout détecté.",
     ("Surviving Sepsis Campaign 2021", "https://doi.org/10.1007/s00134-021-06506-y"), saisie=unique("+Légionelle et pneumocoque", "Mycoplasme et Chlamydia", "Staphylocoque et Klebsiella", "Grippe et VRS")))
+C(Carte("v71-158-49", "158-01", "scores", "Un score qui bondit", "unique", 2,
+    "Sepsis : quelle hausse du SOFA signe la défaillance d’organe ?",
+    ["2 points ou plus"],
+    ["Mortalité d’environ dix pour cent", "Par rapport à l’état antérieur"],
+    "Hausse",
+    "L’état antérieur du patient sert de référence.",
+    ("Sepsis-3 (JAMA 2016)", "https://doi.org/10.1001/jama.2016.0287"), saisie=unique("+2 points ou plus", "1 point", "6 points ou plus", "10 points ou plus")))
+C(Carte("v71-158-50", "158-01", "signes", "Le dernier à tomber", "unique", 2,
+    "Choc de l’enfant : quel signe n’apparaît qu’à la phase décompensée ?",
+    ["Hypotension"],
+    ["Vasoconstriction efficace", "Arrêt proche"],
+    "Signe",
+    "L’enfant maintient longtemps ses pressions, puis s’effondre.",
+    ("Sepsis-3 (JAMA 2016)", "https://doi.org/10.1001/jama.2016.0287"), saisie=unique("+Hypotension", "Tachycardie", "Polypnée", "Recoloration allongée")))

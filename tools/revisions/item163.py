@@ -973,3 +973,38 @@ C(Carte("v71-163-27", "163-08", "sante-publique", "Prévenir pour dépister", "u
     "Mesure",
     "Elle précise les signes à surveiller et le délai.",
     ("HCSP · Conduite à tenir devant un ou plusieurs cas de coqueluche, 2014", "https://www.hcsp.fr/explore.cgi/avisrapportsdomaine?clefr=461"), saisie=unique("+Informer les familles", "Attendre le deuxième cas", "Fermer la crèche", "Garder le silence")))
+C(Carte("v71-163-28", "163-07", "prises-en-charge", "Pas tout l’entourage", "unique", 2,
+    "Antibioprophylaxie de la coqueluche : à qui la réserver autour du malade ?",
+    ["Proches non protégés"],
+    ["Contact rapproché", "Moins de trois semaines"],
+    "Destinataires",
+    "Les contacts occasionnels à risque sont aussi concernés.",
+    ("HCSP · Conduite à tenir devant un ou plusieurs cas de coqueluche, 2014", "https://www.hcsp.fr/explore.cgi/avisrapportsdomaine?clefr=461"), saisie=unique("+Proches non protégés", "Toute la classe", "Tout le voisinage", "Personnes déjà vaccinées récemment")))
+C(Carte("v71-163-29", "163-07", "sante-publique", "Croisée dans le bus", "unique", 2,
+    "Pour protéger un futur nouveau-né, quel contact de coqueluche traiter ?",
+    ["Femme enceinte au 3e trimestre"],
+    ["Futur nouveau-né", "Asthmatique, immunodéprimé aussi"],
+    "Exemple",
+    "Le nouveau-né serait contaminé avant tout vaccin.",
+    ("HCSP · Conduite à tenir devant un ou plusieurs cas de coqueluche, 2014", "https://www.hcsp.fr/explore.cgi/avisrapportsdomaine?clefr=461"), saisie=unique("+Femme enceinte au 3e trimestre", "Adolescent sportif", "Retraité en bonne santé", "Écolier vacciné")))
+C(Carte("v71-163-30", "163-07", "seuils", "Retour en classe", "unique", 2,
+    "Coquelucheux traité par clarithromycine : après combien de temps revenir à l’école ?",
+    ["5 jours"],
+    ["Azithromycine : trois", "Sans traitement : trois semaines"],
+    "Durée",
+    "Avec l’azithromycine, trois jours suffisent.",
+    ("HCSP · Conduite à tenir devant un ou plusieurs cas de coqueluche, 2014", "https://www.hcsp.fr/explore.cgi/avisrapportsdomaine?clefr=461"), saisie=unique("+5 jours", "24 heures", "10 jours", "21 jours")))
+C(Carte("v71-163-31", "163-07", "sante-publique", "Très contagieuse", "unique", 3,
+    "Coqueluche en population non immune : combien de cas secondaires par malade ?",
+    ["≈ 15"],
+    ["Proche de la rougeole", "Gouttelettes"],
+    "Nombre",
+    "Ce taux est proche de celui de la rougeole.",
+    ("HCSP · Conduite à tenir devant un ou plusieurs cas de coqueluche, 2014", "https://www.hcsp.fr/explore.cgi/avisrapportsdomaine?clefr=461"), saisie=unique("+≈ 15", "≈ 1", "≈ 3", "≈ 50")))
+C(Carte("v71-163-32", "163-07", "prises-en-charge", "Un masque à moins d’un mètre", "unique", 1,
+    "Coqueluche à l’hôpital : quel type de précautions afficher sur la porte ?",
+    ["Gouttelettes"],
+    ["Masque chirurgical", "Chambre seule"],
+    "Type",
+    "Masque chirurgical pour qui approche le malade.",
+    ("HCSP · Conduite à tenir devant un ou plusieurs cas de coqueluche, 2014", "https://www.hcsp.fr/explore.cgi/avisrapportsdomaine?clefr=461"), saisie=unique("+Gouttelettes", "Air", "Contact entérique", "Isolement protecteur")))

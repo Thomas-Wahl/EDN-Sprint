@@ -481,3 +481,31 @@ C(Carte("v71-275-18", "275-03", "mecanismes", "Le sang fait demi-tour", "unique"
     "Mécanisme",
     "La cirrhose en est la première cause en France.",
     ("Société française d’hématologie · Référentiel, item 275 Splénomégalie", "https://sfh.hematologie.net"), saisie=unique("+Hypertension portale", "Hyperhémolyse chronique", "Infiltration tumorale", "Surcharge lysosomale")))
+C(Carte("v71-275-19", "275-10", "complications", "La période la plus dangereuse", "unique", 2,
+    "Pendant combien de temps le risque infectieux est-il maximal après splénectomie ?",
+    ["2 ans"],
+    ["Prophylaxie quotidienne", "Risque ensuite réduit, persistant"],
+    "Durée",
+    "Le risque persiste ensuite, à un niveau moindre.",
+    ("HCSP · Vaccinations des personnes immunodéprimées ou aspléniques (2014)", "https://www.hcsp.fr"), saisie=unique("+2 ans", "2 semaines", "15 jours", "20 ans")))
+C(Carte("v71-275-20", "275-10", "prises-en-charge", "La consigne de la carte", "unique", 1,
+    "Quelle consigne écrite remettre à un patient sans rate en cas de frissons ?",
+    ["Antibiotique immédiat et urgences"],
+    ["Carte d’asplénique", "Comprimés gardés sur soi"],
+    "Consigne",
+    "Le sepsis peut tuer en quelques heures.",
+    ("HCSP · Vaccinations des personnes immunodéprimées ou aspléniques (2014)", "https://www.hcsp.fr"), saisie=unique("+Antibiotique immédiat et urgences", "Paracétamol et repos au lit", "Hémocultures en ville sous trois jours", "Appel du médecin le lundi")))
+C(Carte("v71-275-21", "275-10", "germes", "Une capsule redoutable", "unique", 1,
+    "Quelle bactérie cause plus de la moitié des sepsis foudroyants sans rate ?",
+    ["Pneumocoque"],
+    ["Capsule polysaccharidique", "Vaccination répétée"],
+    "Bactérie",
+    "Vaccination et pénicilline orale visent d’abord cette bactérie.",
+    ("HCSP · Vaccinations des personnes immunodéprimées ou aspléniques (2014)", "https://www.hcsp.fr"), saisie=unique("+Pneumocoque", "Méningocoque", "Escherichia coli", "Staphylocoque doré")))
+C(Carte("v71-275-22", "275-10", "germes", "Dans la gueule du chien", "unique", 3,
+    "Quel bacille de la salive du chien menace surtout aspléniques et alcooliques ?",
+    ["Capnocytophaga canimorsus"],
+    ["Sepsis et purpura", "Quelques jours après la morsure"],
+    "Bacille",
+    "Purpura, choc et gangrène des extrémités peuvent suivre une simple morsure.",
+    ("HCSP · Vaccinations des personnes immunodéprimées ou aspléniques (2014)", "https://www.hcsp.fr"), saisie=unique("+Capnocytophaga canimorsus", "Pasteurella multocida", "Bartonella henselae", "Eikenella corrodens")))

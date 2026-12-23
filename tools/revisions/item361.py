@@ -1325,3 +1325,10 @@ C(Carte("v71-361-28", "361-18", "imagerie", "Compter l’os perdu", "unique", 3,
     "Examen",
     "Il oriente vers une butée ou une réparation du bourrelet.",
     ("SOFCOT · Société française de chirurgie orthopédique et traumatologique", "https://www.sofcot.fr"), saisie=unique("+Scanner de la glène", "Échographie de la coiffe", "Scintigraphie osseuse", "Cliché du rachis")))
+C(Carte("v71-361-29", "361-04", "medicaments", "Un coude rouge et chaud", "unique", 2,
+    "Hygroma infecté du coude : quel traitement de première intention ?",
+    ["Antistaphylococcique, ± drainage"],
+    ["Porte d’entrée cutanée", "Mobilité articulaire conservée"],
+    "Traitement",
+    "Le staphylocoque doré domine et la ponction guide le choix.",
+    ("COFER · Collège français des enseignants en rhumatologie, référentiel", "https://www.rhumatologie.asso.fr"), saisie=unique("+Antistaphylococcique, ± drainage", "Colchicine, ± glaçage", "Corticoïde local, ± attelle", "Antifongique, ± lavage")))

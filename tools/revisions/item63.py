@@ -1355,3 +1355,31 @@ C(Carte("v71-063-40", "063-10", "prises-en-charge", "Des ordres dangereux", "uni
     "Évaluation",
     "Il peut imposer une hospitalisation sans consentement.",
     ("Collège national des universitaires de psychiatrie · Référentiel", "https://www.asso-aesp.fr"), saisie=unique("+Risque de passage à l’acte", "Niveau de langage", "Qualité du sommeil", "Besoin d’un arrêt de travail")))
+C(Carte("v71-063-41", "063-18", "prises-en-charge", "Un savoir vécu", "unique", 1,
+    "Rétablissement en psychiatrie : qui aide grâce à sa propre expérience ?",
+    ["Pair-aidant"],
+    ["Formation possible", "Espoir et déstigmatisation"],
+    "Intervenant",
+    "Il redonne espoir et lutte contre la stigmatisation.",
+    ("HAS · Réhabilitation psychosociale et parcours (2023)", "https://www.has-sante.fr"), saisie=unique("+Pair-aidant", "Ergothérapeute", "Infirmier en pratique avancée", "Curateur")))
+C(Carte("v71-063-42", "063-17", "seuils", "Ne pas arrêter trop tôt", "unique", 1,
+    "Guéri d’un premier épisode psychotique : combien de temps garder l’antipsychotique ?",
+    ["1 à 2 ans"],
+    ["Rechute fréquente", "Décroissance progressive"],
+    "Durée",
+    "La rechute est fréquente en cas d’interruption précoce.",
+    ("WFSBP · Traitement biologique de la schizophrénie", "https://doi.org/10.3109/15622975.2012.696143"), saisie=unique("+1 à 2 ans", "1 à 2 semaines", "3 à 6 mois", "Toute la vie")))
+C(Carte("v71-063-43", "063-17", "biologie", "Des prises de sang obligées", "unique", 1,
+    "Clozapine : quel examen conditionne chaque délivrance en pharmacie ?",
+    ["NFS régulière"],
+    ["Hebdomadaire d’abord, puis mensuelle", "Carnet de suivi"],
+    "Examen",
+    "Hebdomadaire pendant 18 semaines, puis mensuel.",
+    ("WFSBP · Traitement biologique de la schizophrénie", "https://doi.org/10.3109/15622975.2012.696143"), saisie=unique("+NFS régulière", "Lithiémie", "Fond d’œil", "Clairance urinaire")))
+C(Carte("v71-063-44", "063-17", "prises-en-charge", "Une gorge qui inquiète", "unique", 1,
+    "Patient sous clozapine avec mal de gorge et frissons : que demander ?",
+    ["NFS en urgence"],
+    ["Agranulocytose", "Arrêt du médicament"],
+    "Examen",
+    "Un taux de neutrophiles bas impose l’arrêt définitif.",
+    ("WFSBP · Traitement biologique de la schizophrénie", "https://doi.org/10.3109/15622975.2012.696143"), saisie=unique("+NFS en urgence", "TDR angine seul", "ECG de contrôle", "Lithiémie dans la semaine")))

@@ -1174,3 +1174,17 @@ C(Carte("v71-157-34", "157-09", "biologie", "Prendre son temps", "unique", 3,
     "Organisation",
     "On prouve ainsi une bactériémie continue.",
     ("CMIT · Pilly étudiant, bactériémies et fongémies", "https://www.infectiologie.com/fr/pilly-etudiant.html"), saisie=unique("+Prélèvements espacés", "Tout sur le cathéter en place", "Une seule ponction", "Après la première dose")))
+C(Carte("v71-157-35", "157-07", "biologie", "Un seul suffit", "unique", 2,
+    "Staphylocoque doré dans un flacon sur quatre : que retenir ?",
+    ["Bactériémie vraie"],
+    ["Traiter sans attendre", "Porte d’entrée à chercher"],
+    "Interprétation",
+    "Seuls les germes cutanés banals exigent plusieurs flacons.",
+    ("ESCMID-IDSA · Bactériémie à Staphylococcus aureus", "https://doi.org/10.1093/cid/ciy1095"), saisie=unique("+Bactériémie vraie", "Contamination cutanée", "Colonisation nasale", "Portage transitoire")))
+C(Carte("v71-157-36", "157-07", "complications", "Un dos qui fait mal", "unique", 2,
+    "S. aureus dans le sang et raideur du dos : quel os examiner par IRM ?",
+    ["Vertèbre"],
+    ["Spondylodiscite", "Épidurite possible"],
+    "Os",
+    "Une spondylodiscite prolonge le traitement et menace la moelle.",
+    ("ESCMID-IDSA · Bactériémie à Staphylococcus aureus", "https://doi.org/10.1093/cid/ciy1095"), saisie=unique("+Vertèbre", "Sternum", "Crête iliaque", "Côte")))

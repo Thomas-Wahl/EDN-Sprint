@@ -358,3 +358,10 @@ C(Carte("v71-229-17", "229-04", "maladies", "Un cordon sous la peau", "unique", 
     "Diagnostic",
     "Le premier geste est de retirer le cathéter.",
     ("SF2H · Prévention des infections liées aux cathéters périphériques vasculaires et sous-cutanés (2019)", "https://www.sf2h.net"), saisie=unique("+Veinite", "Érysipèle", "Hématome", "Lymphœdème")))
+C(Carte("v71-229-18", "229-03", "prises-en-charge", "Pas de changement systématique", "unique", 2,
+    "Cathéter veineux périphérique : quelle règle guide son retrait ?",
+    ["Si signe local ou inutile"],
+    ["Surveillance quotidienne du point de ponction", "Bactériémie évitable"],
+    "Règle",
+    "Chaque jour, on se demande s’il sert encore.",
+    ("SF2H · Prévention des infections liées aux cathéters périphériques vasculaires et sous-cutanés (2019)", "https://www.sf2h.net"), saisie=unique("+Si signe local ou inutile", "Toutes les 12 heures", "Une fois par semaine", "À la sortie du service")))

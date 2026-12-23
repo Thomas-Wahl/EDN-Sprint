@@ -380,3 +380,17 @@ C(Carte("v71-190-10", "190-03", "signes", "Oreille sur le cœur", "unique", 3,
     "Signe",
     "L’examen se répète, car les signes changent.",
     ("CMIT · ECN Pilly, item 190 Fièvre prolongée", "https://www.infectiologie.com"), saisie=unique("+Souffle cardiaque nouveau", "Râles crépitants fixes", "Bruits intestinaux", "Souffle fémoral")))
+C(Carte("v71-190-11", "190-03", "signes", "Trois mesures par jour", "unique", 1,
+    "Fièvre tierce, ondulante ou en plateau : quel relevé la distingue ?",
+    ["Courbe thermique"],
+    ["Mesures pluriquotidiennes", "Sans antipyrétique"],
+    "Relevé",
+    "Elle vérifie aussi que la fièvre est réelle.",
+    ("CMIT · ECN Pilly, item 190 Fièvre prolongée", "https://www.infectiologie.com"), saisie=unique("+Courbe thermique", "Hémogramme répété", "Procalcitonine quotidienne", "Tension artérielle ambulatoire")))
+C(Carte("v71-190-12", "190-04", "germes", "Des nuits trempées", "unique", 1,
+    "Fièvre vespérale prolongée et toux chronique : quelle infection contagieuse chercher ?",
+    ["Tuberculose"],
+    ["Amaigrissement", "Isolement respiratoire"],
+    "Infection",
+    "Trois prélèvements de crachats se demandent sous isolement.",
+    ("CMIT · ECN Pilly, item 190 Fièvre prolongée", "https://www.infectiologie.com"), saisie=unique("+Tuberculose", "Fièvre Q", "Brucellose", "Endocardite subaiguë")))

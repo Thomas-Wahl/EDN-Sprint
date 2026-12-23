@@ -1382,3 +1382,10 @@ C(Carte("v71-176-38", "176-09", "biologie", "Des bicarbonates perdus", "unique",
     "Trouble",
     "Le potassium est bas lui aussi.",
     ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Acidose à trou anionique normal", "Alcalose métabolique hypochlorémique", "Acidose à trou anionique élevé", "Acidose respiratoire")))
+C(Carte("v71-176-39", "176-07", "prises-en-charge", "Pas pour toutes les diarrhées", "unique", 2,
+    "Diarrhée aiguë de l’adulte : quels tableaux justifient une analyse bactériologique des selles ?",
+    ["Syndrome dysentérique ou fièvre"],
+    ["Glaires, sang", "Terrain fragile"],
+    "Tableaux",
+    "Une diarrhée aqueuse banale se traite sans prélèvement.",
+    ("IDSA 2017 · Infectious diarrhea", "https://doi.org/10.1093/cid/cix669"), saisie=unique("+Syndrome dysentérique ou fièvre", "Selles aqueuses de la veille", "Vomissements isolés", "Crampes sans autre signe")))

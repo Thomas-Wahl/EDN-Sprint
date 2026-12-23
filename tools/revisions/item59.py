@@ -1319,3 +1319,17 @@ C(Carte("v71-059-26", "059-08", "sante-publique", "Le gradient social", "unique"
     "Indicateurs",
     "Chaque marche sociale améliore l’état de santé.",
     ("Santé publique France · Inégalités sociales de santé", "https://www.santepubliquefrance.fr"), saisie=unique("+Niveau de vie et diplôme", "Distance au CHU et climat", "Nombre de médecins du canton", "Taille et groupe sanguin")))
+C(Carte("v71-059-27", "059-07", "prises-en-charge", "Partager hors de l’équipe", "unique", 2,
+    "Travailleur social extérieur à l’équipe : à quelle condition échanger des informations ?",
+    ["Accord du patient"],
+    ["Information préalable", "Strict nécessaire"],
+    "Condition",
+    "Au sein d’une même équipe, il est présumé.",
+    ("Ordre des médecins · Code de déontologie", "https://www.conseil-national.medecin.fr"), saisie=unique("+Accord du patient", "Ordre du directeur", "Demande de la famille", "Simple appel téléphonique")))
+C(Carte("v71-059-28", "059-07", "prises-en-charge", "Se retirer proprement", "unique", 2,
+    "Désaccord durable avec un malade, sans péril : que peut faire le médecin ?",
+    ["Se dégager d’un suivi"],
+    ["Continuité des soins", "Dossier transmis au confrère"],
+    "Possibilité",
+    "Il prévient le malade et transmet le dossier à un confrère.",
+    ("Ordre des médecins · Code de déontologie", "https://www.conseil-national.medecin.fr"), saisie=unique("+Se dégager d’un suivi", "Imposer le traitement", "Le radier de l’assurance maladie", "Cesser sans prévenir")))

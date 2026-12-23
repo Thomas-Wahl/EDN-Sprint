@@ -444,3 +444,24 @@ C(Carte("v71-054-10", "054-05", "maladies", "Premiers pas, premier plâtre", "un
     "Fracture",
     "Un cliché à dix jours montre l’apposition osseuse.",
     ("SOFOP · Collège de chirurgie orthopédique pédiatrique, item 54 Boiterie chez l’enfant", "https://www.sofop.org"), saisie=unique("+Fracture sous-périostée du tibia", "Fracture de la diaphyse fémorale", "Fracture du calcanéus", "Arrachement du trochanter")))
+C(Carte("v71-054-11", "054-01", "signes", "Un moyen fessier faible", "unique", 2,
+    "Quel type de boiterie traduit un moyen fessier insuffisant ?",
+    ["Équilibration"],
+    ["Épaules déjetées", "Signe de Trendelenburg"],
+    "Type",
+    "Le tronc penche du côté porteur à chaque pas.",
+    ("SOFOP · Collège de chirurgie orthopédique pédiatrique, item 54 Boiterie chez l’enfant", "https://www.sofop.org"), saisie=unique("+Équilibration", "Esquive", "Salutation", "Fauchage")))
+C(Carte("v71-054-12", "054-01", "signes", "Mesurer le temps au sol", "unique", 2,
+    "Appui du côté douloureux : comment est-il dans une marche antalgique ?",
+    ["Raccourci"],
+    ["Pas inégaux", "Douleur"],
+    "Durée",
+    "Le pas controlatéral devient plus rapide.",
+    ("SOFOP · Collège de chirurgie orthopédique pédiatrique, item 54 Boiterie chez l’enfant", "https://www.sofop.org"), saisie=unique("+Raccourci", "Allongé", "Normal", "Doublé")))
+C(Carte("v71-054-13", "054-01", "mecanismes", "Le pied qui fuit le sol", "unique", 1,
+    "Enfant qui boite : que cherche une marche en esquive ?",
+    ["Raccourcir l’appui douloureux"],
+    ["Pas inégaux", "Pied évité"],
+    "But",
+    "Le pied reste le moins possible au sol.",
+    ("SOFOP · Collège de chirurgie orthopédique pédiatrique, item 54 Boiterie chez l’enfant", "https://www.sofop.org"), saisie=unique("+Raccourcir l’appui douloureux", "Allonger le membre court", "Compenser un muscle faible", "Stabiliser le bassin")))

@@ -268,3 +268,10 @@ C(Carte("v71-249-03", "249-01", "seuils", "Le slogan de la télévision", "uniqu
     "Repère",
     "Une portion pèse 80 à 100 g.",
     ("Collège des enseignants de nutrition · Référentiel, item 249 Modifications thérapeutiques du mode de vie", "https://www.sfnutrition.org"), saisie=unique("+5 portions", "2 portions", "12 portions", "1 portion")))
+C(Carte("v71-249-04", "249-02", "prises-en-charge", "Se lever souvent", "unique", 1,
+    "Travail de bureau : à quel rythme interrompre la position assise ?",
+    ["30 à 60 minutes"],
+    ["Quelques pas suffisent", "Distinct du sport"],
+    "Rythme",
+    "Le sport du soir n’efface pas une journée assise.",
+    ("HAS · Guide de promotion, consultation et prescription médicale d’activité physique et sportive pour la santé (2022)", "https://www.has-sante.fr"), saisie=unique("+30 à 60 minutes", "2 à 3 heures", "4 à 5 heures", "Une fois par jour")))

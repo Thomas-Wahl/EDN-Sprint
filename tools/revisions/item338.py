@@ -1153,3 +1153,10 @@ C(Carte("v71-338-37", "338-08", "seuils", "Un deuxième stylo", "unique", 2,
     "Délai",
     "C’est pourquoi on porte deux stylos sur soi.",
     ("SFMU-SRLF 2016 · Prise en charge de l’anaphylaxie en médecine d’urgence", "https://www.sfmu.org/upload/consensus/RFE_anaphylaxie_2016.pdf"), saisie=unique("+5", "1", "30", "60")))
+C(Carte("v71-338-38", "338-05", "signes", "Le palier hémodynamique", "unique", 2,
+    "Classification de Ring et Messmer : quel signe sépare le grade III du grade II ?",
+    ["Collapsus"],
+    ["Menace vitale", "Tachycardie ou bradycardie"],
+    "Signe",
+    "Le grade II ne comporte que des atteintes modérées.",
+    ("SFMU-SRLF 2016 · Prise en charge de l’anaphylaxie en médecine d’urgence", "https://www.sfmu.org/upload/consensus/RFE_anaphylaxie_2016.pdf"), saisie=unique("+Collapsus", "Urticaire étendue", "Œdème des lèvres", "Toux isolée")))

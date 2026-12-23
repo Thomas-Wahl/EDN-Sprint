@@ -1078,3 +1078,24 @@ C(Carte("v71-311-39", "311-03", "imagerie", "Une tache blanche dans le rein", "u
     "Aspect",
     "Un petit carcinome peut avoir le même aspect.",
     ("Collège français des urologues · Référentiel", "https://www.urofrance.org"), saisie=unique("+Très hyperéchogène", "Anéchogène à parois fines", "Hypoéchogène et cloisonnée", "Isoéchogène au cortex")))
+C(Carte("v71-311-40", "311-03", "maladies", "De la graisse dans le rein", "unique", 1,
+    "Quelle tumeur rénale accompagne la sclérose tubéreuse de Bourneville ?",
+    ["Angiomyolipome"],
+    ["Densité négative", "Sclérose tubéreuse"],
+    "Tumeur",
+    "Au-delà de quatre centimètres, elle peut saigner.",
+    ("Collège français des urologues · Référentiel", "https://www.urofrance.org"), saisie=unique("+Angiomyolipome", "Oncocytome", "Kyste simple", "Adénome papillaire")))
+C(Carte("v71-311-41", "311-03", "sante-publique", "Une découverte fortuite", "unique", 1,
+    "Cancer du rein : quelle circonstance de découverte domine ?",
+    ["Par hasard en imagerie"],
+    ["Échographie abdominale banale", "Tumeurs plus petites"],
+    "Circonstance",
+    "La triade hématurie, douleur et masse est devenue rare.",
+    ("Collège français des urologues · Référentiel", "https://www.urofrance.org"), saisie=unique("+Par hasard en imagerie", "Par une hématurie massive", "Par un dépistage organisé", "Par une masse palpée")))
+C(Carte("v71-311-42", "311-03", "etiologies", "Des varices révélatrices", "unique", 2,
+    "Varices scrotales gauches fixes en décubitus : quelle tumeur évoquer ?",
+    ["Cancer du rein"],
+    ["Veine rénale envahie", "Homme mûr"],
+    "Tumeur",
+    "Un thrombus de la veine rénale gêne le retour spermatique.",
+    ("Collège français des urologues · Référentiel", "https://www.urofrance.org"), saisie=unique("+Cancer du rein", "Cancer de la vessie", "Cancer du testicule", "Cancer du pancréas")))

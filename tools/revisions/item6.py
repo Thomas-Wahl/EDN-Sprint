@@ -217,3 +217,10 @@ C(Carte("v71-006-02", "006-06", "sante-publique", "Pause avant l’incision", "u
     "But",
     "Elle a diminué la mortalité opératoire dans l’étude de l’OMS.",
     ("HAS · Outils de sécurisation et d’autoévaluation des soins : RMM, check-list, RCP, protocoles pluriprofessionnels", "https://www.has-sante.fr"), saisie=unique("+Prévenir les erreurs évitables", "Gagner du temps", "Former les étudiants", "Facturer l’acte")))
+C(Carte("v71-006-03", "006-06", "sante-publique", "Trois pauses au bloc", "unique", 1,
+    "Liste de contrôle de la HAS au bloc : combien de temps de pause ?",
+    ["3"],
+    ["Induction, incision, sortie", "Vérification croisée"],
+    "Nombre",
+    "Avant l’induction, avant l’incision et avant la sortie de salle.",
+    ("HAS · Outils de sécurisation et d’autoévaluation des soins : RMM, check-list, RCP, protocoles pluriprofessionnels", "https://www.has-sante.fr"), saisie=unique("+3", "1", "5", "10")))

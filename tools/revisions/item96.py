@@ -565,3 +565,24 @@ C(Carte("v71-096-05", "096-11", "etiologies", "Plusieurs nerfs, l’un après l�
     "Cause",
     "Un traitement rapide limite les séquelles.",
     ("Collège des enseignants de neurologie · Référentiel, item 96 Neuropathies périphériques", "https://www.cen-neurologie.fr"), saisie=unique("+Vascularite", "Carence en vitamine B12", "Compression répétée", "Diabète débutant")))
+C(Carte("v71-096-06", "096-05", "imagerie", "Le sensitif épargné", "unique", 2,
+    "Maladie de Charcot : quels potentiels sensitifs trouve-t-on à l’électrophysiologie ?",
+    ["Normaux"],
+    ["Atteinte motrice pure", "Dénervation diffuse"],
+    "Résultat",
+    "Leur altération oriente vers un autre diagnostic.",
+    ("Collège des enseignants de neurologie · Référentiel, item 96 Neuropathies périphériques", "https://www.cen-neurologie.fr"), saisie=unique("+Normaux", "Abolis", "Ralentis", "Diminués")))
+C(Carte("v71-096-07", "096-05", "imagerie", "Des muscles dénervés", "unique", 1,
+    "Fasciculations et amyotrophie : quel examen prouve la dénervation dans plusieurs territoires ?",
+    ["Électromyogramme"],
+    ["Régions bulbaire, cervicale, lombaire", "Aiguille"],
+    "Examen",
+    "Il cherche une atteinte de plusieurs régions, même muettes.",
+    ("Collège des enseignants de neurologie · Référentiel, item 96 Neuropathies périphériques", "https://www.cen-neurologie.fr"), saisie=unique("+Électromyogramme", "Électroencéphalogramme", "Potentiels évoqués visuels", "Biopsie cutanée")))
+C(Carte("v71-096-08", "096-05", "medicaments", "Quelques mois gagnés", "unique", 1,
+    "Maladie de Charcot : quel antiglutamate prescrire ?",
+    ["Riluzole"],
+    ["Transaminases à surveiller", "Gain modeste"],
+    "Médicament",
+    "Les transaminases se surveillent.",
+    ("Collège des enseignants de neurologie · Référentiel, item 96 Neuropathies périphériques", "https://www.cen-neurologie.fr"), saisie=unique("+Riluzole", "Mémantine", "Baclofène", "Pyridostigmine")))

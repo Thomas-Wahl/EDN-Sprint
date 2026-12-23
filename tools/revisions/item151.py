@@ -1760,3 +1760,17 @@ C(Carte("v71-151-47", "151-11", "complications", "Une oreille qui se ferme", "un
     "Évolution",
     "Elle peut rendre l’implant impossible en quelques semaines.",
     ("SPILF · Méningites bactériennes aiguës communautaires", "https://recospilf.infectiologie.com/pathologie/neuromeningees/meningites-bacteriennes-aigues-communautaires-a-lexclusion-du-nouveau-ne/"), saisie=unique("+Ossification cochléaire", "Otospongiose", "Bouchon de cérumen", "Neurinome de l’acoustique")))
+C(Carte("v71-151-48", "151-03", "imagerie", "Effacer le liquide", "unique", 2,
+    "Encéphalite : quelle séquence IRM efface le LCS pour révéler l’hypersignal ?",
+    ["FLAIR"],
+    ["Lobe temporal", "Atteinte asymétrique"],
+    "Séquence",
+    "Avec la diffusion, elle montre l’atteinte temporale.",
+    ("CMIT · Pilly étudiant, item 151", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-151-web.pdf"), saisie=unique("+FLAIR", "T1 sans injection", "T2 étoile", "Temps de vol")))
+C(Carte("v71-151-49", "151-03", "signes", "Au-delà des méninges", "unique", 2,
+    "Comportement modifié, crises focales et fièvre : quel syndrome reconnaître ?",
+    ["Encéphalitique"],
+    ["Aciclovir sans attendre", "Atteinte du parenchyme"],
+    "Syndrome",
+    "L’aciclovir se donne sans attendre la PCR.",
+    ("CMIT · Pilly étudiant, item 151", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-151-web.pdf"), saisie=unique("+Encéphalitique", "Cérébelleux", "Pyramidal", "Méningé isolé")))

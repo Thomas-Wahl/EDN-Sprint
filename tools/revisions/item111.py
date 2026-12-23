@@ -784,3 +784,10 @@ C(Carte("v71-111-08", "111-03", "maladies", "Ongles et boutons", "unique", 4,
     "Forme",
     "Le geste de gratter entretient les lésions plus que l’acné elle-même.",
     ("Collège des enseignants en dermatologie de France (CEDEF) · Dermatologie, item 111 Dermatoses faciales", "https://www.sfdermato.org"), saisie=unique("+Acné excoriée", "Acné néonatale", "Acné conglobata", "Acné chimique")))
+C(Carte("v71-111-09", "111-09", "seuils", "Un test très récent", "unique", 2,
+    "Avant chaque ordonnance de rétinoïde oral : quelle ancienneté maximale pour l’hCG ?",
+    ["3 jours"],
+    ["Femme en âge de procréer", "Carnet de suivi"],
+    "Délai",
+    "Le test est noté sur le carnet, puis refait chaque mois.",
+    ("ANSM · Isotrétinoïne orale : conditions de prescription et de délivrance", "https://ansm.sante.fr"), saisie=unique("+3 jours", "10 jours", "1 mois", "6 semaines")))

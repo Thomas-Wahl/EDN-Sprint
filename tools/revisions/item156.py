@@ -1179,3 +1179,17 @@ C(Carte("v71-156-28", "156-06", "imagerie", "Séquence STIR", "unique", 2,
     "Aspect",
     "L’eau de l’œdème brille.",
     ("CMIT · ECN Pilly, infections ostéo-articulaires", "https://www.infectiologie.com"), saisie=unique("+Hypersignal", "Hyposignal", "Vide de signal", "Isosignal")))
+C(Carte("v71-156-29", "156-14", "signes", "Une douleur qui ne dort pas", "unique", 2,
+    "Infection discale : en quoi la douleur diffère-t-elle d’un lumbago ?",
+    ["Inflammatoire, non soulagée par le repos"],
+    ["Raideur rachidienne", "Fièvre inconstante"],
+    "Caractère",
+    "La fièvre manque dans près de la moitié des cas.",
+    ("SPILF 2022 · Spondylodiscites infectieuses", "https://www.infectiologie.com"), saisie=unique("+Inflammatoire, non soulagée par le repos", "Mécanique, calmée par le décubitus", "Fulgurante, déclenchée par la toux", "Brève, limitée à l’effort")))
+C(Carte("v71-156-30", "156-17", "imagerie", "Avant que la radio ne change", "unique", 2,
+    "Ostéite du diabétique : quelle imagerie la montre avant la radiographie ?",
+    ["IRM du pied"],
+    ["Contact osseux au stylet", "Radiographie retardée de trois semaines"],
+    "Imagerie",
+    "Les clichés standards ne changent qu’après deux à trois semaines.",
+    ("GPIP-SFP · Infections ostéo-articulaires de l’enfant", "https://gpip.sfpediatrie.com"), saisie=unique("+IRM du pied", "Échographie du pied", "Densitométrie du pied", "Doppler du pied")))

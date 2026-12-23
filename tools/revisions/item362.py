@@ -581,3 +581,17 @@ C(Carte("v71-362-11", "362-04", "signes", "Le nerf de la loge antérieure", "uni
     "Zone",
     "Les pouls restent longtemps présents.",
     ("SPILF-SOFCOT 2009, actualisation CRIOAc · Infections ostéoarticulaires sur matériel", "https://www.infectiologie.com"), saisie=unique("+Premier espace interdigital", "Talon", "Face interne du genou opposé", "Bord externe du pied")))
+C(Carte("v71-362-12", "362-01", "prises-en-charge", "Plaque, vis ou clou", "unique", 1,
+    "Que réalise-t-on avec une plaque, des vis ou un clou ?",
+    ["Fixation d’une fracture par matériel"],
+    ["Os remis en place", "Appui parfois immédiat"],
+    "Geste",
+    "Le remplacement s’appelle arthroplastie, le blocage arthrodèse.",
+    ("SOFCOT · Référentiel du collège d’orthopédie et de traumatologie, item 362", "https://www.sofcot.fr"), saisie=unique("+Fixation d’une fracture par matériel", "Remplacement d’une articulation", "Section d’un os sain", "Blocage d’une articulation")))
+C(Carte("v71-362-13", "362-01", "medicaments", "Une demi-prothèse", "unique", 2,
+    "Arthrose fémorotibiale médiale isolée : que remplace une prothèse partielle ?",
+    ["Un seul compartiment"],
+    ["Ligaments croisés intacts", "Suites plus simples"],
+    "Partie",
+    "Elle suppose un ligament croisé antérieur compétent.",
+    ("SOFCOT · Référentiel du collège d’orthopédie et de traumatologie, item 362", "https://www.sofcot.fr"), saisie=unique("+Un seul compartiment", "Les trois compartiments", "La rotule seule", "Les deux ménisques")))

@@ -2006,3 +2006,10 @@ C(Carte("v71-234-57", "234-07", "imagerie", "Un poumon sec", "unique", 3,
     "Profil",
     "On échographie ensuite les veines des jambes.",
     ("ESC · Insuffisance cardiaque", "https://academic.oup.com/eurheartj/article/42/36/3599/6358045"), saisie=unique("+Lignes A, sans anomalie", "Lignes B diffuses des deux côtés", "Épanchement et lignes B", "Consolidation")))
+C(Carte("v71-234-58", "234-19", "prises-en-charge", "Pas de régime sans sel strict", "unique", 2,
+    "Restriction sodée de l’insuffisant cardiaque stable : quelle quantité quotidienne conseiller ?",
+    ["Environ 5 à 6 g/j"],
+    ["Dénutrition à éviter", "Charcuterie, pain, plats préparés"],
+    "Quantité",
+    "Un régime trop strict expose à la dénutrition, surtout chez l’âgé.",
+    ("HAS · Insuffisance cardiaque", "https://www.has-sante.fr/jcms/c_1242981/fr/points-critiques-parcours-de-soins-ic"), saisie=unique("+Environ 5 à 6 g/j", "Environ 1 à 2 g/j", "Environ 12 à 15 g/j", "Aucune limite chiffrée")))

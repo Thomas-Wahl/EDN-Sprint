@@ -1058,3 +1058,31 @@ C(Carte("v71-304-38", "304-05", "imagerie", "Il s’allume puis s’éteint", "u
     "Comportement",
     "Il dispense de biopsie sur un foie cirrhotique.",
     ("EASL · Clinical practice guidelines, hepatocellular carcinoma, J Hepatol 2018", "https://doi.org/10.1016/j.jhep.2018.03.019"), saisie=unique("+Wash-in artériel et wash-out portal", "Remplissage centripète tardif", "Absence de rehaussement", "Cicatrice centrale tardive")))
+C(Carte("v71-304-39", "304-03", "prises-en-charge", "Un rendez-vous régulier", "unique", 1,
+    "Cirrhose : à quel rythme répéter l’échographie de dépistage du cancer ?",
+    ["6 mois"],
+    ["Cirrhose Child A ou B", "Nodules de petite taille"],
+    "Rythme",
+    "Ce rythme détecte des nodules encore curables.",
+    ("EASL · Clinical practice guidelines, hepatocellular carcinoma, J Hepatol 2018", "https://doi.org/10.1016/j.jhep.2018.03.019"), saisie=unique("+6 mois", "18 mois", "2 ans", "3 ans")))
+C(Carte("v71-304-40", "304-03", "sante-publique", "Même sans fibrose", "unique", 3,
+    "Porteur du VHB sans fibrose : un cancer du foie est-il envisageable ?",
+    ["Possible"],
+    ["ADN viral intégré", "Dépistage selon le terrain"],
+    "Éventualité",
+    "Le virus s’intègre au génome des hépatocytes.",
+    ("EASL · Clinical practice guidelines, hepatocellular carcinoma, J Hepatol 2018", "https://doi.org/10.1016/j.jhep.2018.03.019"), saisie=unique("+Possible", "Exclu", "Réservé aux greffés", "Limité aux alcooliques")))
+C(Carte("v71-304-41", "304-03", "sante-publique", "Le terrain habituel", "unique", 2,
+    "Sur cent carcinomes hépatocellulaires en France, combien naissent sur un foie cirrhotique ?",
+    ["Environ 90 %"],
+    ["Alcool, virus, NASH", "Dépistage ciblé"],
+    "Proportion",
+    "D’où l’intérêt de surveiller toute cirrhose.",
+    ("EASL · Clinical practice guidelines, hepatocellular carcinoma, J Hepatol 2018", "https://doi.org/10.1016/j.jhep.2018.03.019"), saisie=unique("+Environ 90 %", "Environ 10 %", "Environ 30 %", "Environ 50 %")))
+C(Carte("v71-304-42", "304-03", "sante-publique", "Un risque chaque année", "unique", 3,
+    "Cirrhose virale active : quelle incidence annuelle du cancer du foie ?",
+    ["3 à 5 %"],
+    ["Échographie semestrielle", "Diminue après guérison"],
+    "Incidence",
+    "La guérison du virus la réduit sans l’annuler.",
+    ("EASL · Clinical practice guidelines, hepatocellular carcinoma, J Hepatol 2018", "https://doi.org/10.1016/j.jhep.2018.03.019"), saisie=unique("+3 à 5 %", "0,1 à 0,2 %", "20 à 30 %", "50 à 60 %")))

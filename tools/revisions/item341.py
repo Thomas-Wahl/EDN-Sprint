@@ -903,3 +903,10 @@ C(Carte("v71-341-22", "341-04", "imagerie", "Deuxième lecture des artères", "u
     "Délai",
     "Un spasme a pu cacher l’anévrisme.",
     ("Collège des enseignants de neurologie · Référentiel, item 341", "https://www.cen-neurologie.fr"), saisie=unique("+Après 1 à 2 semaines", "Le lendemain", "Après 6 mois", "Après 2 ans")))
+C(Carte("v71-341-23", "341-09", "seuils", "Avant que ça ressaigne", "unique", 2,
+    "Anévrisme rompu : dans quelle fenêtre l’occlure pour prévenir le resaignement ?",
+    ["Dans les 24 à 72 heures"],
+    ["Coils ou clip", "Resaignement précoce"],
+    "Fenêtre",
+    "Le risque de resaignement est maximal le premier jour.",
+    ("SFAR, SFNR, ANARLF · Prise en charge de l’hémorragie sous-arachnoïdienne anévrysmale grave, Anaesth Crit Care Pain Med 2023", "https://sfar.org"), saisie=unique("+Dans les 24 à 72 heures", "Après 7 à 10 jours", "Après 3 à 4 semaines", "Dans les 6 mois")))

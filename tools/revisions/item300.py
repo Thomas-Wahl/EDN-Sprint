@@ -898,3 +898,24 @@ C(Carte("v71-300-09", "300-12", "mecanismes", "Une hormone de trop", "unique", 2
     "Hormone",
     "L’inhibine est un marqueur de cette tumeur.",
     ("Collège national des gynécologues et obstétriciens français · Référentiel de gynécologie, item 300", "https://www.cngof.fr"), saisie=unique("+Œstrogènes", "Progestérone", "Androgènes", "Prolactine")))
+C(Carte("v71-300-10", "300-08", "imagerie", "Mesurer et voir les paramètres", "unique", 1,
+    "Cancer du col : quelle imagerie juge la taille et les paramètres ?",
+    ["IRM pelvienne"],
+    ["Séquences T2", "Ganglions à part"],
+    "Imagerie",
+    "Le PET-scan complète pour les ganglions.",
+    ("Institut national du cancer · Cancer du col de l’utérus, cancer de l’endomètre", "https://www.e-cancer.fr"), saisie=unique("+IRM pelvienne", "Échographie abdominale", "Urographie intraveineuse", "Scanner sans injection")))
+C(Carte("v71-300-11", "300-08", "seuils", "Une taille qui change tout", "unique", 2,
+    "Cancer du col confiné : à partir de quelle taille proposer la radiochimiothérapie ?",
+    ["4 cm"],
+    ["Stade IB3", "Chirurgie en dessous"],
+    "Taille",
+    "En dessous, la chirurgie reste possible.",
+    ("Institut national du cancer · Cancer du col de l’utérus, cancer de l’endomètre", "https://www.e-cancer.fr"), saisie=unique("+4 cm", "1 cm", "2 cm", "8 cm")))
+C(Carte("v71-300-12", "300-08", "scores", "Un rein qui se dilate", "unique", 2,
+    "Tumeur du col et uretère comprimé : quel stade FIGO ?",
+    ["IIIB"],
+    ["Paroi pelvienne atteinte", "Néphrostomie possible"],
+    "Stade",
+    "L’extension à la paroi pelvienne donne le même stade.",
+    ("Institut national du cancer · Cancer du col de l’utérus, cancer de l’endomètre", "https://www.e-cancer.fr"), saisie=unique("+IIIB", "IB", "IIA", "IVB")))

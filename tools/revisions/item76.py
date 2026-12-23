@@ -1479,3 +1479,17 @@ C(Carte("v71-076-36", "076-05", "signes", "Toujours plus pour le même effet", "
     "Phénomène",
     "C’est une adaptation du cerveau à l’exposition répétée.",
     ("OMS · CIM-11, troubles dus à l’usage d’alcool", "https://icd.who.int/browse/2024-01/mms/fr"), saisie=unique("+Tolérance", "Sevrage", "Sensibilisation inverse", "Intoxication pathologique")))
+C(Carte("v71-076-37", "076-13", "sante-publique", "Un écran sans vin", "unique", 1,
+    "Publicité pour le vin : quel grand média lui est fermé en France ?",
+    ["Télévision"],
+    ["Loi de 1991", "Protection des jeunes"],
+    "Média",
+    "La loi Évin autorise certains supports, avec un contenu encadré.",
+    ("SFA · Mésusage de l’alcool : dépistage, diagnostic et traitement", "https://santepubliquefrance.fr/content/download/103886/1692014?version=2"), saisie=unique("+Télévision", "Affichage urbain", "Presse pour adultes", "Radio la nuit")))
+C(Carte("v71-076-38", "076-12", "complications", "Un pont abîmé", "unique", 3,
+    "Quelle complication rare de l’alcool détruit les fibres unissant les deux hémisphères ?",
+    ["Marchiafava-Bignami"],
+    ["Dénutrition", "Signes de déconnexion"],
+    "Complication",
+    "Dysarthrie, troubles de la marche et déconnexion interhémisphérique la révèlent.",
+    ("SFA · Mésusage de l’alcool : dépistage, diagnostic et traitement", "https://santepubliquefrance.fr/content/download/103886/1692014?version=2"), saisie=unique("+Marchiafava-Bignami", "Gayet-Wernicke", "Korsakoff", "Myélinolyse centropontine")))

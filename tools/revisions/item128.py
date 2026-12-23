@@ -980,3 +980,10 @@ C(Carte("v71-128-27", "128-13", "biologie", "La glande qui compense", "unique", 
     "Taux",
     "C’est une hyperparathyroïdie secondaire.",
     ("COFER · Collège français des enseignants en rhumatologie, item 128", "https://www.rhumatologie.asso.fr"), saisie=unique("+Élevée", "Effondrée", "Indétectable", "Normale par définition")))
+C(Carte("v71-128-28", "128-12", "biologie", "De larges bordures", "unique", 3,
+    "Carence profonde en vitamine D : quel tissu épaissi montre la biopsie d’os ?",
+    ["Ostéoïde"],
+    ["Défaut de minéralisation", "Stries de Looser"],
+    "Tissu",
+    "La matrice est produite mais ne se minéralise pas.",
+    ("COFER · Collège français des enseignants en rhumatologie, item 128", "https://www.rhumatologie.asso.fr"), saisie=unique("+Ostéoïde", "Cartilage", "Graisse médullaire", "Fibrose collagène")))

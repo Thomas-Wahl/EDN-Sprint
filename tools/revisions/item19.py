@@ -440,3 +440,17 @@ C(Carte("v71-019-13", "019-05", "sante-publique", "Vivre en France", "unique", 4
     "Critère",
     "Plus besoin d’avoir cotisé.",
     ("CUESP · Santé publique, référentiel du Collège universitaire des enseignants de santé publique, item 19", "https://www.cuesp.fr"), saisie=unique("+Résidence stable en France", "Âge de plus de 60 ans", "Nationalité française", "Propriété d’un logement")))
+C(Carte("v71-019-14", "019-05", "sante-publique", "Une branche de plus", "unique", 1,
+    "Avec la branche autonomie : quel est le total des branches du régime général ?",
+    ["5"],
+    ["Maladie, vieillesse, famille…", "Depuis 2020"],
+    "Total",
+    "Maladie, AT-MP, vieillesse, famille et autonomie.",
+    ("CUESP · Santé publique, référentiel du Collège universitaire des enseignants de santé publique, item 19", "https://www.cuesp.fr"), saisie=unique("+5", "2", "4", "7")))
+C(Carte("v71-019-15", "019-05", "sante-publique", "Le délai de résidence", "unique", 2,
+    "Étranger arrivant sans emploi : quelle durée de séjour ouvre la PUMa ?",
+    ["3 mois"],
+    ["Résidence stable et régulière", "Dispense pour certains"],
+    "Durée",
+    "Demandeurs d’asile mineurs et bénéficiaires d’aides en sont dispensés.",
+    ("CUESP · Santé publique, référentiel du Collège universitaire des enseignants de santé publique, item 19", "https://www.cuesp.fr"), saisie=unique("+3 mois", "15 jours", "1 an", "5 ans")))

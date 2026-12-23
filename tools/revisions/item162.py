@@ -1641,3 +1641,10 @@ C(Carte("v71-162-28", "162-13", "seuils", "Une ascension silencieuse", "unique",
     "Délai",
     "D’où l’intérêt de traiter dès le dépistage.",
     ("CNGOF-SPILF 2019 · Infections génitales hautes", "https://www.cngof.fr"), saisie=unique("+Semaines à mois", "Quelques minutes", "Vingt-quatre heures", "Dix ans")))
+C(Carte("v71-162-29", "162-04", "prises-en-charge", "Prélever puis traiter", "unique", 1,
+    "Urétrite symptomatique : à quel moment débuter les antibiotiques ?",
+    ["Sans attendre les résultats"],
+    ["Prélèvement fait avant", "Partenaires à prévenir"],
+    "Moment",
+    "Le prélèvement est fait juste avant la première dose.",
+    ("HAS-CNS · Recommandations de prise en charge des IST (2024)", "https://www.has-sante.fr"), saisie=unique("+Sans attendre les résultats", "Après la culture positive", "Après l’antibiogramme", "Une semaine plus tard")))

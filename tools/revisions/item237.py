@@ -901,3 +901,17 @@ C(Carte("v71-237-32", "237-08", "complications", "De l’oreillette au ventricul
     "Enchaînement",
     "Un intervalle RR très court en signale le risque.",
     ("Collège national des enseignants de cardiologie (CNEC) · Référentiel de cardiologie, item 237", "https://www.sfcardio.fr"), saisie=unique("+FA dégénérant en fibrillation ventriculaire", "Bloc auriculo-ventriculaire complet puis asystolie", "Flutter passant en rythme sinusal", "Extrasystoles puis dissociation")))
+C(Carte("v71-237-33", "237-03", "sante-publique", "Pas toujours le rythme", "unique", 2,
+    "Palpitations : quelle proportion trouve une cause rythmique ?",
+    ["≈ 40 %"],
+    ["Anxiété fréquente", "Tracé per-critique"],
+    "Proportion",
+    "Anxiété, anémie et hyperthyroïdie expliquent beaucoup des autres cas.",
+    ("Collège national des enseignants de cardiologie (CNEC) · Référentiel de cardiologie, item 237", "https://www.sfcardio.fr"), saisie=unique("+≈ 40 %", "≈ 5 %", "≈ 75 %", "≈ 95 %")))
+C(Carte("v71-237-34", "237-03", "imagerie", "La preuve qui compte", "unique", 2,
+    "Alerte d’un objet connecté : quel document valide une arythmie ?",
+    ["Tracé ECG relu"],
+    ["Trente secondes", "Médecin"],
+    "Preuve",
+    "Il faut au moins trente secondes d’enregistrement.",
+    ("Collège national des enseignants de cardiologie (CNEC) · Référentiel de cardiologie, item 237", "https://www.sfcardio.fr"), saisie=unique("+Tracé ECG relu", "Historique de fréquence cardiaque", "Questionnaire de symptômes", "Mesure de saturation")))

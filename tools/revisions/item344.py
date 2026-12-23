@@ -1245,3 +1245,17 @@ C(Carte("v71-344-52", "344-07", "imagerie", "Le cerveau d’abord", "unique", 3,
     "Mécanisme",
     "Le sang est dirigé vers cerveau, cœur et surrénales.",
     ("CNGOF · Référentiel de gynécologie-obstétrique", "https://www.cngof.fr"), saisie=unique("+Redistribution des flux", "Hyperthermie maternelle", "Anémie corrigée", "Maturité pulmonaire")))
+C(Carte("v71-344-53", "344-02", "biologie", "Deux facteurs du placenta", "unique", 3,
+    "Rapport des facteurs angiogéniques : que trouve-t-on avant une pré-éclampsie ?",
+    ["sFlt-1 élevé, PlGF bas"],
+    ["Placenta ischémique", "Valeur prédictive négative"],
+    "Profil",
+    "Un rapport bas écarte la maladie pour une semaine.",
+    ("SFAR-CNGOF 2020 · Prise en charge de la pré-éclampsie", "https://www.cngof.fr"), saisie=unique("+sFlt-1 élevé, PlGF bas", "sFlt-1 bas, PlGF élevé", "sFlt-1 et PlGF bas", "sFlt-1 et PlGF élevés")))
+C(Carte("v71-344-54", "344-09", "seuils", "Tôt, le soir", "unique", 1,
+    "Forme précoce lors d’une première grossesse : avant quel âge gestationnel donner l’aspirine ?",
+    ["16 SA"],
+    ["Placentation en cours", "Prise au coucher"],
+    "Terme",
+    "Passé ce terme, la placentation est faite et l’effet diminue.",
+    ("SFAR-CNGOF 2020 · Prise en charge de la pré-éclampsie", "https://www.cngof.fr"), saisie=unique("+16 SA", "6 SA", "24 SA", "32 SA")))

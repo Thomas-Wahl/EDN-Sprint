@@ -702,3 +702,10 @@ C(Carte("v71-236-16", "236-05", "mecanismes", "Un greffon sans fils", "unique", 
     "Mécanisme",
     "L’isoprénaline reste efficace.",
     ("ESC 2021 Guidelines on cardiac pacing and cardiac resynchronization therapy. Eur Heart J 2021;42:3427-520", "https://doi.org/10.1093/eurheartj/ehab364"), saisie=unique("+Cœur dénervé", "Récepteurs saturés", "Foie insuffisant", "Allergie croisée")))
+C(Carte("v71-236-17", "236-02", "seuils", "Un grand carreau dépassé", "unique", 1,
+    "Espace PR : à partir de quelle mesure parle-t-on d’allongement ?",
+    ["> 200 ms"],
+    ["Conduction constante", "Aucune onde P bloquée"],
+    "Mesure",
+    "Chaque onde P reste suivie d’un QRS dans le premier degré.",
+    ("Collège national des enseignants de cardiologie (CNEC) · Référentiel de cardiologie, item 236", "https://www.sfcardio.fr"), saisie=unique("+> 200 ms", "> 120 ms", "> 320 ms", "> 440 ms")))

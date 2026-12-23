@@ -2277,3 +2277,24 @@ C(Carte("v71-188-78", "188-21", "signes", "Une couleur pour l’urgence", "uniqu
     "Zone",
     "Elle commande d’appeler le 15.",
     ("GINA · Stratégie internationale asthme (2026)", "https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf"), saisie=unique("+Rouge", "Verte", "Orange", "Bleue")))
+C(Carte("v71-188-79", "188-14", "maladies", "Sans période de latence", "unique", 3,
+    "Asthme sans latence après inhalation massive d’irritants : quel éponyme ?",
+    ["Brooks"],
+    ["RADS", "Fumées, acides, chlore"],
+    "Éponyme",
+    "Il ne nécessite aucune sensibilisation préalable.",
+    ("CDC–NIOSH · Asthme lié au travail", "https://www.cdc.gov/niosh/asthma/about/index.html"), saisie=unique("+Brooks", "Löffler", "Widal", "Churg-Strauss")))
+C(Carte("v71-188-80", "188-14", "sante-publique", "La part du métier", "unique", 2,
+    "Asthme apparu à l’âge adulte : quelle part revient au travail ?",
+    ["≈ 15 %"],
+    ["Interrogatoire professionnel", "Amélioration en vacances"],
+    "Proportion",
+    "D’où la question du métier devant tout asthme récent.",
+    ("CDC–NIOSH · Asthme lié au travail", "https://www.cdc.gov/niosh/asthma/about/index.html"), saisie=unique("+≈ 15 %", "≈ 1 %", "≈ 50 %", "≈ 80 %")))
+C(Carte("v71-188-81", "188-14", "prises-en-charge", "Ne pas attendre", "unique", 1,
+    "Asthme du boulanger confirmé : quand organiser l’éviction de la farine ?",
+    ["Le plus tôt possible"],
+    ["Pronostic lié à la durée d’exposition", "Reclassement"],
+    "Moment",
+    "Plus l’exposition dure, plus l’asthme persiste après l’éviction.",
+    ("CDC–NIOSH · Asthme lié au travail", "https://www.cdc.gov/niosh/asthma/about/index.html"), saisie=unique("+Le plus tôt possible", "Après un an de traitement", "À la retraite", "Après échec des corticoïdes")))

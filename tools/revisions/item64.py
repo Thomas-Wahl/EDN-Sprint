@@ -1070,3 +1070,10 @@ C(Carte("v71-064-19", "064-12", "prises-en-charge", "Se coucher à la même heur
     "Habitude",
     "Une nuit blanche peut déclencher une manie.",
     ("HAS · Troubles bipolaires : repérage et diagnostic en premier recours, 2014", "https://www.has-sante.fr"), saisie=unique("+Sommeil régulier", "Sport tardif", "Sieste de trois heures", "Travail de nuit")))
+C(Carte("v71-064-20", "064-10", "signes", "Quand l’humeur délire", "unique", 2,
+    "Dépression du sujet jeune : quelles caractéristiques orientent vers un trouble bipolaire ?",
+    ["Psychotiques"],
+    ["Début avant 25 ans", "Antécédents familiaux"],
+    "Caractéristiques",
+    "Un début précoce et des antécédents familiaux y font aussi penser.",
+    ("HAS · Troubles bipolaires : repérage et diagnostic en premier recours, 2014", "https://www.has-sante.fr"), saisie=unique("+Psychotiques", "Somatiques", "Obsessionnelles", "Phobiques")))

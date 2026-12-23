@@ -1478,3 +1478,17 @@ C(Carte("v71-103-48", "103-08", "medicaments", "Une ordonnance courte", "unique"
     "Durée",
     "Les poursuivre retarde la guérison.",
     ("Collège français d’ORL · Vertiges", "https://www.orlfrance.org"), saisie=unique("+3 jours au plus", "3 semaines au moins", "3 mois", "1 an")))
+C(Carte("v71-103-49", "103-05", "imagerie", "Des verres grossissants", "unique", 2,
+    "Vertige : pourquoi examiner les yeux derrière de fortes loupes ?",
+    ["Voir le nystagmus"],
+    ["Lunettes de Frenzel", "Obscurité utile"],
+    "But",
+    "Sans ces loupes, le patient fixe un point et le signe s’atténue.",
+    ("Collège français d’ORL · Vertiges", "https://www.orlfrance.org"), saisie=unique("+Voir le nystagmus", "Mesurer la pupille", "Tester la convergence", "Observer le fond d’œil")))
+C(Carte("v71-103-50", "103-15", "imagerie", "Empêcher de se fixer", "unique", 3,
+    "Quel but ont les verres de +20 dioptries devant un nystagmus périphérique ?",
+    ["Supprimer la fixation"],
+    ["Loupes éclairées", "Signe amplifié"],
+    "But",
+    "La fixation du regard freine le nystagmus d’origine périphérique.",
+    ("Collège français d’ORL · Vertiges", "https://www.orlfrance.org"), saisie=unique("+Supprimer la fixation", "Corriger une hypermétropie", "Dilater la pupille", "Occlure un œil")))

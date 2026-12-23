@@ -1103,3 +1103,17 @@ C(Carte("v71-146-45", "146-06", "sante-publique", "Dès 65 ans pour tous", "uniq
     "Germe",
     "Une dose suffit chez la personne jamais vaccinée.",
     ("Ministère de la Santé · Calendrier des vaccinations 2026", "https://sante.gouv.fr/prevention-en-sante/preserver-sa-sante/vaccination/calendrier-vaccinal"), saisie=unique("+Pneumocoque", "Méningocoque B", "Haemophilus", "Tuberculose")))
+C(Carte("v71-146-46", "146-07", "medicaments", "Un vaccin sans aiguille", "unique", 1,
+    "Vaccin grippal vivant de l’enfant : par quelle voie le donner ?",
+    ["Nasale"],
+    ["De 2 à 17 ans", "Contre-indiqué chez l’immunodéprimé"],
+    "Voie",
+    "Vivant atténué, il est contre-indiqué chez l’immunodéprimé.",
+    ("Ministère de la Santé · Calendrier des vaccinations 2026", "https://sante.gouv.fr/prevention-en-sante/preserver-sa-sante/vaccination/calendrier-vaccinal"), saisie=unique("+Nasale", "Orale", "Intradermique", "Sous-cutanée")))
+C(Carte("v71-146-47", "146-07", "medicaments", "Une fois pour toutes", "unique", 2,
+    "VPC20 chez un adulte à risque : quel schéma pour une première vaccination ?",
+    ["Une seule dose"],
+    ["Vingt sérotypes", "Remplace l’ancien enchaînement"],
+    "Schéma",
+    "Il remplace l’enchaînement VPC13 puis VPP23.",
+    ("Ministère de la Santé · Calendrier des vaccinations 2026", "https://sante.gouv.fr/prevention-en-sante/preserver-sa-sante/vaccination/calendrier-vaccinal"), saisie=unique("+Une seule dose", "Deux doses à deux mois", "Trois doses en un an", "Un rappel annuel")))

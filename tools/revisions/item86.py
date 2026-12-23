@@ -771,3 +771,17 @@ C(Carte("v71-086-18", "086-04", "complications", "Une pupille qui alerte", "uniq
     "Lésion",
     "Sa rupture donne une hémorragie méningée.",
     ("Collège des enseignants de neurologie · Paralysies oculomotrices et ptosis", "https://www.cen-neurologie.fr"), saisie=unique("+Anévrisme de la communicante postérieure", "Sténose de la carotide externe droite", "Dissection vertébrale", "Athérome sylvien")))
+C(Carte("v71-086-19", "086-06", "etiologies", "Un cil infecté", "unique", 2,
+    "Bouton aigu et douloureux du bord palpébral : de quelle infection s’agit-il ?",
+    ["Furoncle du follicule d’un cil"],
+    ["Staphylocoque doré", "Aigu, douloureux"],
+    "Infection",
+    "Le chalazion, lui, est une inflammation d’une glande de Meibomius.",
+    ("Collège des ophtalmologistes universitaires de France (COUF) · Ophtalmologie, item 86 Pathologie des paupières", "https://www.sfo-online.fr"), saisie=unique("+Furoncle du follicule d’un cil", "Mycose de la glande lacrymale", "Herpès de la conjonctive", "Verrue du canthus")))
+C(Carte("v71-086-20", "086-06", "signes", "Le petit abcès du cil", "unique", 1,
+    "Orgelet : comment évolue-t-il spontanément ?",
+    ["Pustule vidée en quelques jours"],
+    ["Compresses chaudes", "Ne pas presser"],
+    "Évolution",
+    "Des compresses chaudes suffisent le plus souvent.",
+    ("Collège des ophtalmologistes universitaires de France (COUF) · Ophtalmologie, item 86 Pathologie des paupières", "https://www.sfo-online.fr"), saisie=unique("+Pustule vidée en quelques jours", "Nodule indolore pendant des mois", "Extension constante à l’orbite", "Cicatrice du bord palpébral")))

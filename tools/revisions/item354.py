@@ -1572,3 +1572,31 @@ C(Carte("v71-354-55", "354-11", "etiologies", "Souvenir d’une opération", "un
     "Cause",
     "Elle peut se former des années après l’opération.",
     ("Société française de chirurgie pédiatrique", "https://www.sfcp.fr"), saisie=unique("+Bride", "Tumeur", "Bézoard", "Hernie diaphragmatique")))
+C(Carte("v71-354-56", "354-10", "prises-en-charge", "Un temps pour la sonde", "unique", 2,
+    "Bride sans souffrance au scanner : que tenter avant le bloc ?",
+    ["Traitement médical et test aux hydrosolubles"],
+    ["Sonde gastrique, à jeun", "Cliché à quelques heures"],
+    "Stratégie",
+    "L’arrivée du produit dans le côlon prédit la levée de l’occlusion.",
+    ("SNFGE · Occlusions intestinales", "https://www.snfge.org"), saisie=unique("+Traitement médical et test aux hydrosolubles", "Colostomie de décharge immédiate", "Laxatif osmotique et retour à domicile", "Lavement et coloscopie exsufflante")))
+C(Carte("v71-354-57", "354-10", "seuils", "Le délai d’attente", "unique", 2,
+    "Occlusion sur bride qui ne cède pas : après combien de temps opérer ?",
+    ["48 à 72 heures"],
+    ["Sonde gastrique efficace", "Pas d’ischémie"],
+    "Délai",
+    "Toute douleur continue ou fièvre avance l’intervention.",
+    ("SNFGE · Occlusions intestinales", "https://www.snfge.org"), saisie=unique("+48 à 72 heures", "4 à 6 heures", "7 à 10 jours", "2 à 3 semaines")))
+C(Carte("v71-354-58", "354-10", "prises-en-charge", "Une anse prisonnière", "unique", 1,
+    "Anse grêle coincée dans une hernie : quel traitement ?",
+    ["Chirurgie sans délai"],
+    ["Orifices à palper", "Nécrose en quelques heures"],
+    "Traitement",
+    "La nécrose peut survenir en quelques heures.",
+    ("SNFGE · Occlusions intestinales", "https://www.snfge.org"), saisie=unique("+Chirurgie sans délai", "Bandage herniaire", "Réduction par lavement", "Sonde gastrique et attente")))
+C(Carte("v71-354-59", "354-10", "prises-en-charge", "Décharger en amont", "unique", 3,
+    "Sigmoïde obstrué par une tumeur : quel geste de décharge en urgence ?",
+    ["Colostomie d’amont"],
+    ["Cæcum distendu", "Résection différée"],
+    "Geste",
+    "La résection se fait après bilan, quelques jours plus tard.",
+    ("SNFGE · Occlusions intestinales", "https://www.snfge.org"), saisie=unique("+Colostomie d’amont", "Gastrostomie de décharge", "Iléostomie terminale d’aval", "Appendicectomie première")))

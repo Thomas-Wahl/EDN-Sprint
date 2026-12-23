@@ -1582,3 +1582,24 @@ C(Carte("v71-226-54", "226-02", "mecanismes", "Une artère sur une veine", "uniq
     "Syndrome",
     "Un stent veineux peut être posé.",
     ("ESC 2019 · Embolie pulmonaire aiguë", "https://doi.org/10.1093/eurheartj/ehz405"), saisie=unique("+Syndrome de May-Thurner", "Syndrome de Budd-Chiari", "Syndrome du casse-noisette", "Syndrome de Paget-Schroetter")))
+C(Carte("v71-226-55", "226-11", "seuils", "Bas après phlébite", "unique", 3,
+    "Phlébite proximale : quelle pression exercent les bas de la troisième classe française ?",
+    ["20 à 36 mmHg"],
+    ["À la cheville", "Portés le jour"],
+    "Pression",
+    "La mesure se fait à la cheville.",
+    ("HAS 2010 · Dispositifs de compression médicale", "https://www.has-sante.fr/jcms/c_1056657/fr/la-compression-medicale-dans-les-affections-veineuses-chroniques"), saisie=unique("+20 à 36 mmHg", "5 à 9 mmHg", "10 à 15 mmHg", "60 à 80 mmHg")))
+C(Carte("v71-226-56", "226-11", "medicaments", "Quel numéro sur la boîte", "unique", 2,
+    "Bas exerçant 20 à 36 mmHg : à quelle classe française correspondent-ils ?",
+    ["Classe 3"],
+    ["TVP proximale", "Soulagement de l’œdème"],
+    "Classe",
+    "La classe 4 dépasse 36 mmHg.",
+    ("HAS 2010 · Dispositifs de compression médicale", "https://www.has-sante.fr/jcms/c_1056657/fr/la-compression-medicale-dans-les-affections-veineuses-chroniques"), saisie=unique("+Classe 3", "Classe 1", "Classe 2", "Classe 4")))
+C(Carte("v71-226-57", "226-11", "medicaments", "Le bas ne suffit pas", "unique", 1,
+    "Compression élastique d’une phlébite : peut-on alors se passer d’AOD ?",
+    ["Non, elle s’y ajoute"],
+    ["Effet sur l’œdème", "Pas sur l’embolie"],
+    "Réponse",
+    "Elle soulage la jambe, l’anticoagulant évite l’embolie.",
+    ("HAS 2010 · Dispositifs de compression médicale", "https://www.has-sante.fr/jcms/c_1056657/fr/la-compression-medicale-dans-les-affections-veineuses-chroniques"), saisie=unique("+Non, elle s’y ajoute", "Oui, si le caillot est distal", "Oui, après une semaine", "Oui, chez le sujet jeune")))

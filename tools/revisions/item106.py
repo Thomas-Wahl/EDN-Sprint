@@ -1148,3 +1148,10 @@ C(Carte("v71-106-25", "106-11", "medicaments", "Un antiépileptique à revoir", 
     "Effet",
     "Des troubles cognitifs l’accompagnent souvent.",
     ("ANSM · Médicaments et syndromes parkinsoniens", "https://ansm.sante.fr"), saisie=unique("+Parkinsonisme réversible", "Chorée définitive et progressive", "Paralysie flasque", "Crampes")))
+C(Carte("v71-106-26", "106-04", "imagerie", "Un striatum éteint", "unique", 2,
+    "Scintigraphie des transporteurs de la dopamine : quelle maladie la rend anormale ?",
+    ["Parkinson"],
+    ["Dénervation présynaptique", "Putamen atteint d’abord"],
+    "Maladie",
+    "Elle est normale dans le tremblement essentiel.",
+    ("MDS 2015 · Critères diagnostiques cliniques de la maladie de Parkinson", "https://doi.org/10.1002/mds.26424"), saisie=unique("+Parkinson", "Tremblement essentiel", "Tremblement psychogène", "Dystonie du poignet")))

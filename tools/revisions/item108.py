@@ -2010,3 +2010,10 @@ C(Carte("v71-108-64", "108-14", "imagerie", "L’équilibre trompeur", "unique",
     "Piège",
     "Les pressions des deux hémisphères s’équilibrent.",
     ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Pas de déviation médiane", "Pas d’effacement des sillons", "Pas de fracture visible", "Pas d’hyperdensité")))
+C(Carte("v71-108-65", "108-07", "mecanismes", "Un trajet en six stades", "unique", 3,
+    "Stades de Braak : quelle progression suit la protéine tau ?",
+    ["Temporal puis néocortex"],
+    ["Mémoire touchée d’abord", "Langage ensuite"],
+    "Progression",
+    "Elle explique l’ordre des troubles : mémoire, puis fonctions instrumentales.",
+    ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Temporal puis néocortex", "Occipital puis cervelet", "Frontal puis moelle", "Pariétal puis tronc cérébral")))

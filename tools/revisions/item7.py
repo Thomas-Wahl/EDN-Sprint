@@ -631,3 +631,31 @@ C(Carte("v71-007-08", "007-10", "sante-publique", "Quand l’écrit prend la par
     "Situation",
     "Tant que le malade parle, sa parole prime.",
     ("Code de la santé publique · Loi du 4 mars 2002 relative aux droits des malades ; articles L.1110-1 à L.1111-11", "https://www.legifrance.gouv.fr"), saisie=unique("+Patient hors d’état d’exprimer sa volonté", "Patient en désaccord avec ses enfants", "Patient âgé de plus de 80 ans", "Patient admis aux urgences")))
+C(Carte("v71-007-09", "007-09", "prises-en-charge", "La volonté du malade", "unique", 1,
+    "Loi de 2002 : que doit faire le médecin si un malade décline un soin vital ?",
+    ["Respecter le refus, réinformer"],
+    ["Capacité de décision", "Conséquences expliquées"],
+    "Conduite",
+    "Il explique les conséquences, laisse du temps et trace tout au dossier.",
+    ("Code de la santé publique · Loi du 4 mars 2002 relative aux droits des malades ; articles L.1110-1 à L.1111-11", "https://www.legifrance.gouv.fr"), saisie=unique("+Respecter le refus, réinformer", "Traiter sous contrainte légale", "Saisir le juge des tutelles", "Mettre fin au suivi")))
+C(Carte("v71-007-10", "007-09", "seuils", "Un temps sans chiffre", "unique", 3,
+    "Que prévoit la loi avant qu’un malade confirme une décision qui menace sa vie ?",
+    ["Délai raisonnable"],
+    ["Demande réitérée", "Dossier renseigné"],
+    "Réponse",
+    "Aucun nombre de jours n’est fixé par le code de la santé publique.",
+    ("Code de la santé publique · Loi du 4 mars 2002 relative aux droits des malades ; articles L.1110-1 à L.1111-11", "https://www.legifrance.gouv.fr"), saisie=unique("+Délai raisonnable", "Délai de 24 heures", "Délai de sept jours", "Délai d’un mois")))
+C(Carte("v71-007-11", "007-09", "prises-en-charge", "La mère avant tout", "unique", 2,
+    "Un fœtus en danger autorise-t-il à opérer une femme contre sa volonté ?",
+    ["Non, son refus prime"],
+    ["Femme capable", "Autonomie"],
+    "Réponse",
+    "Le fœtus n’a pas de personnalité juridique avant la naissance.",
+    ("Code de la santé publique · Loi du 4 mars 2002 relative aux droits des malades ; articles L.1110-1 à L.1111-11", "https://www.legifrance.gouv.fr"), saisie=unique("+Non, son refus prime", "Oui, sur décision du chef", "Oui, si le père accepte", "Oui, après accord du parquet")))
+C(Carte("v71-007-12", "007-09", "prises-en-charge", "Un second avis", "unique", 2,
+    "Décliner un traitement vital : quel avis supplémentaire le malade peut-il demander ?",
+    ["Un confrère au choix du patient"],
+    ["Loi Claeys-Leonetti", "Avis non contraignant"],
+    "Personne",
+    "Il peut faire appel à un autre membre du corps médical.",
+    ("Code de la santé publique · Loi du 4 mars 2002 relative aux droits des malades ; articles L.1110-1 à L.1111-11", "https://www.legifrance.gouv.fr"), saisie=unique("+Un confrère au choix du patient", "Un expert nommé par l’hôpital", "Un médecin de l’assurance maladie", "Un magistrat du parquet")))

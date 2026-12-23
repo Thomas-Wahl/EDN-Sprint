@@ -901,3 +901,10 @@ C(Carte("v71-363-13", "363-08", "sante-publique", "Une fracture qui tue", "uniqu
     "Mortalité",
     "Une unité d’orthogériatrie réduit cette mortalité.",
     ("HAS · Fracture de l’extrémité supérieure du fémur chez le patient âgé, parcours, 2017-2023", "https://www.has-sante.fr"), saisie=unique("+Environ 20 à 25 %", "Environ 1 à 2 %", "Environ 60 à 70 %", "Environ 90 %")))
+C(Carte("v71-363-14", "363-14", "signes", "Une ligne devenue horizontale", "unique", 2,
+    "Fracture de Pouteau-Colles : où palpe-t-on la styloïde du radius ?",
+    ["Remontée au niveau de l’ulnaire"],
+    ["Ligne bistyloïdienne", "Main botte radiale"],
+    "Position",
+    "La ligne bistyloïdienne devient horizontale.",
+    ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 363", "https://www.sofcot.fr"), saisie=unique("+Remontée au niveau de l’ulnaire", "Abaissée sous l’ulnaire", "En place, un centimètre plus bas", "Absente à la palpation")))

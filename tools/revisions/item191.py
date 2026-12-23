@@ -707,3 +707,10 @@ C(Carte("v71-191-13", "191-03", "germes", "La tache noire", "unique", 2,
     "Bactérie",
     "Le traitement initial couvre toujours ce bacille.",
     ("ECIL et IDSA 2010-2018 · Neutropénie fébrile : prise en charge empirique ; MASCC", "https://www.ecil-leukaemia.com"), saisie=unique("+Pseudomonas aeruginosa", "Bacillus anthracis", "Escherichia coli", "Proteus mirabilis")))
+C(Carte("v71-191-14", "191-01", "seuils", "Le palier le plus bas", "unique", 2,
+    "Échelle des neutropénies : quel seuil désigne la forme profonde ?",
+    ["< 100/mm³"],
+    ["Chimiothérapie lourde", "Risque fongique"],
+    "Seuil",
+    "Agranulocytose signifie moins de 500, profonde encore moins.",
+    ("ECIL et IDSA 2010-2018 · Neutropénie fébrile : prise en charge empirique ; MASCC", "https://www.ecil-leukaemia.com"), saisie=unique("+< 100/mm³", "< 1 500/mm³", "< 500/mm³", "< 1 000/mm³")))

@@ -1189,3 +1189,17 @@ C(Carte("v71-074-25", "074-14", "medicaments", "Un anti-H1 contre l’angoisse",
     "Médicament",
     "Il n’entraîne pas de dépendance mais allonge le QT.",
     ("HAS · Quelle place pour les benzodiazépines dans l’anxiété ? (2018) ; dans l’insomnie ? (2015)", "https://www.has-sante.fr"), saisie=unique("+Hydroxyzine", "Buspirone", "Étifoxine", "Propranolol, bêtabloquant non sélectif")))
+C(Carte("v71-074-26", "074-10", "complications", "Par paliers", "unique", 2,
+    "Quel syndrome prévient-on en diminuant la paroxétine par paliers ?",
+    ["Syndrome d’arrêt"],
+    ["Demi-vie courte", "Quelques jours"],
+    "Syndrome",
+    "Les antidépresseurs à demi-vie courte y exposent le plus.",
+    ("Collège national des universitaires en psychiatrie (CNUP) · Référentiel de psychiatrie, item 74", "https://www.asso-aesp.fr"), saisie=unique("+Syndrome d’arrêt", "Syndrome malin", "Syndrome sérotoninergique", "Syndrome anticholinergique")))
+C(Carte("v71-074-27", "074-10", "signes", "Deux sensations bien connues", "unique", 2,
+    "Syndrome de discontinuation des ISRS : quels deux symptômes sont typiques ?",
+    ["Vertiges et décharges électriques"],
+    ["Deux à quatre jours", "Pas de dépendance"],
+    "Symptômes",
+    "Ils régressent en une à deux semaines ou à la reprise du traitement.",
+    ("Collège national des universitaires en psychiatrie (CNUP) · Référentiel de psychiatrie, item 74", "https://www.asso-aesp.fr"), saisie=unique("+Vertiges et décharges électriques", "Hyperthermie et rigidité", "Myosis et bradypnée", "Soif et polyurie")))

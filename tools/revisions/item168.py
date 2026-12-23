@@ -1058,3 +1058,10 @@ C(Carte("v71-168-32", "168-04", "germes", "Un virus, deux proliférations", "uni
     "Virus",
     "Il profite d’une immunodépression pour proliférer.",
     ("CMIT · E. Pilly, ECN Pilly, item 168", "https://www.infectiologie.com"), saisie=unique("+HHV-8", "HHV-6", "EBV", "CMV")))
+C(Carte("v71-168-33", "168-16", "signes", "Le coton qui ne fait rien", "unique", 2,
+    "Test au coton après des kératites herpétiques : comment évolue la sensibilité cornéenne ?",
+    ["Elle diminue"],
+    ["Atteinte du V1", "Kératite neurotrophique"],
+    "Évolution",
+    "D’où le risque d’ulcère neurotrophique indolore.",
+    ("Société française d’ophtalmologie · Kératites herpétiques et zona ophtalmique", "https://www.sfo-online.fr"), saisie=unique("+Elle diminue", "Elle augmente", "Elle reste intacte", "Elle devient douloureuse")))

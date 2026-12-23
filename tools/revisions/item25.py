@@ -1265,3 +1265,17 @@ C(Carte("v71-025-33", "025-04", "signes", "Une douleur projetée", "unique", 2,
     "Siège",
     "Le sang irrite le diaphragme et son nerf.",
     ("CNGOF · Recommandations Grossesse extra-utérine (2016)", "https://www.cngof.fr"), saisie=unique("+Épaule", "Mâchoire", "Genou", "Nuque")))
+C(Carte("v71-025-34", "025-12", "prises-en-charge", "L’été d’après", "unique", 2,
+    "Photosensibilité du méthotrexate : quelle attitude conseiller face au soleil ?",
+    ["S’en protéger"],
+    ["GEU traitée", "Quelques semaines"],
+    "Conseil",
+    "Vêtements couvrants et écran solaire suffisent.",
+    ("CNGOF · Recommandations Grossesse extra-utérine (2016)", "https://www.cngof.fr"), saisie=unique("+S’en protéger", "S’y exposer progressivement", "S’y exposer le matin", "N’en rien changer")))
+C(Carte("v71-025-35", "025-12", "prises-en-charge", "Quand elle le souhaite", "unique", 3,
+    "Salpingectomie pour GEU : que répondre sur l’attente avant une nouvelle conception ?",
+    ["Aucun délai imposé"],
+    ["Pas de méthotrexate", "Échographie précoce ensuite"],
+    "Réponse",
+    "L’attente de trois mois ne concerne que le méthotrexate.",
+    ("CNGOF · Recommandations Grossesse extra-utérine (2016)", "https://www.cngof.fr"), saisie=unique("+Aucun délai imposé", "Attendre trois mois", "Attendre un an", "Attendre une hystérographie")))

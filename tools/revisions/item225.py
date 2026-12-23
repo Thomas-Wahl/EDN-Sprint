@@ -1065,3 +1065,24 @@ C(Carte("v71-225-19", "225-09", "prises-en-charge", "Aider la gravité", "unique
     "Position",
     "On protège aussi le talon du matelas.",
     ("ESVS · Clinical practice guidelines on the management of abdominal aorto-iliac artery aneurysms, Eur J Vasc Endovasc Surg 2024", "https://doi.org/10.1016/j.ejvs.2023.11.002"), saisie=unique("+Légèrement déclive", "Surélevée sur deux oreillers", "À plat sous un cerceau glacé", "Genou fléchi")))
+C(Carte("v71-225-20", "225-05", "prises-en-charge", "Un programme chiffré", "unique", 3,
+    "Rééducation d’une claudication artérielle : quel volume de marche prescrire ?",
+    ["30 min, 3 fois/semaine, 3 mois"],
+    ["Séances supervisées", "Marcher jusqu’à la gêne"],
+    "Programme",
+    "Le périmètre de marche peut doubler.",
+    ("ESC/ESVS · Guidelines on the diagnosis and treatment of peripheral arterial diseases, Eur Heart J 2018", "https://doi.org/10.1093/eurheartj/ehx095"), saisie=unique("+30 min, 3 fois/semaine, 3 mois", "10 min, 1 fois/semaine, 1 mois", "2 h, 7 fois/semaine, 1 an", "5 min, 2 fois/mois, 6 mois")))
+C(Carte("v71-225-21", "225-05", "medicaments", "Un seul antiplaquettaire", "unique", 1,
+    "Artérite des membres inférieurs symptomatique : quel antithrombotique quotidien ?",
+    ["Clopidogrel ou aspirine"],
+    ["Prévention cardiovasculaire", "Avec statine et IEC"],
+    "Antithrombotique",
+    "Il se prescrit avec une statine et un IEC ou un sartan.",
+    ("ESC/ESVS · Guidelines on the diagnosis and treatment of peripheral arterial diseases, Eur Heart J 2018", "https://doi.org/10.1093/eurheartj/ehx095"), saisie=unique("+Clopidogrel ou aspirine", "Apixaban ou warfarine", "Héparine ou fondaparinux", "Dipyridamole ou héparinoïde")))
+C(Carte("v71-225-22", "225-05", "seuils", "Très haut risque", "unique", 2,
+    "Artériopathie périphérique : sous quel LDL ramener le patient ?",
+    ["< 0,55 g/L"],
+    ["Très haut risque cardiovasculaire", "Statine forte"],
+    "Cible",
+    "L’AOMI symptomatique classe d’emblée à très haut risque.",
+    ("ESC/ESVS · Guidelines on the diagnosis and treatment of peripheral arterial diseases, Eur Heart J 2018", "https://doi.org/10.1093/eurheartj/ehx095"), saisie=unique("+< 0,55 g/L", "< 1,00 g/L", "< 1,30 g/L", "< 1,60 g/L")))

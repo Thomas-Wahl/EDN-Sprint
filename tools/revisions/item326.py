@@ -390,3 +390,10 @@ C(Carte("v71-326-10", "326-07", "biologie", "La créatinine ment", "unique", 1,
     "Calcul",
     "La fonte musculaire masque sa baisse.",
     ("Collège national de pharmacologie médicale · Référentiel, item 326 Cadre réglementaire de la prescription", "https://pharmacomedicale.org"), saisie=unique("+Débit de filtration", "Fraction d’éjection", "Taux de prothrombine", "Indice de masse corporelle")))
+C(Carte("v71-326-11", "326-02", "sante-publique", "Pas une copie exacte", "unique", 2,
+    "Dossier d’un médicament biosimilaire : que prouve la comparaison avec le produit d’origine ?",
+    ["Similarité"],
+    ["Qualité, sécurité, efficacité", "Pas un générique"],
+    "Résultat",
+    "Un produit vivant ne peut être copié à l’identique, à la différence d’un générique.",
+    ("Collège national de pharmacologie médicale · Référentiel, item 326 Cadre réglementaire de la prescription", "https://pharmacomedicale.org"), saisie=unique("+Similarité", "Supériorité", "Identité moléculaire stricte", "Innocuité absolue")))

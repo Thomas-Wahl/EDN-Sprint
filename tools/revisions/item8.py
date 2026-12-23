@@ -703,3 +703,24 @@ C(Carte("v71-008-34", "008-03", "sante-publique", "Où se plaindre", "unique", 2
     "Instance",
     "Une conciliation y est d’abord proposée.",
     ("Défenseur des droits · Discriminations et refus de soins, rapports 2019-2024", "https://www.defenseurdesdroits.fr"), saisie=unique("+Conseil départemental de l’Ordre", "Syndicat des médecins libéraux", "Tribunal de commerce", "Académie de médecine")))
+C(Carte("v71-008-35", "008-02", "sante-publique", "Un effet mesuré", "unique", 1,
+    "Discriminations vécues : quel retentissement est le mieux documenté ?",
+    ["Dégradation de la santé mentale"],
+    ["Dépression, anxiété", "Stress répété"],
+    "Retentissement",
+    "Dépression, anxiété et renoncement aux soins augmentent.",
+    ("Collège des enseignants de santé publique · Référentiel, item 8 Les discriminations", "https://www.cuesp.fr"), saisie=unique("+Dégradation de la santé mentale", "Baisse de l’acuité auditive", "Retard de croissance osseuse", "Hausse des cancers cutanés")))
+C(Carte("v71-008-36", "008-02", "sante-publique", "Un cumul", "unique", 2,
+    "Inégalités sociales : quel effet les discriminations ont-elles sur elles ?",
+    ["Elles les accentuent"],
+    ["Renoncement aux soins", "Gradient"],
+    "Effet",
+    "Refus de soins et stress s’ajoutent à la précarité.",
+    ("Collège des enseignants de santé publique · Référentiel, item 8 Les discriminations", "https://www.cuesp.fr"), saisie=unique("+Elles les accentuent", "Elles les réduisent", "Elles les compensent", "Elles n’y changent rien")))
+C(Carte("v71-008-37", "008-02", "mecanismes", "Un axe toujours allumé", "unique", 3,
+    "Stress social chronique : quel axe hypophysaire reste activé ?",
+    ["Corticotrope"],
+    ["Tension artérielle", "Sommeil"],
+    "Axe",
+    "Il contribue au risque cardiovasculaire et métabolique.",
+    ("Collège des enseignants de santé publique · Référentiel, item 8 Les discriminations", "https://www.cuesp.fr"), saisie=unique("+Corticotrope", "Thyréotrope", "Somatotrope", "Gonadotrope")))

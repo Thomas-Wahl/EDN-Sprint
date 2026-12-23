@@ -1825,3 +1825,24 @@ C(Carte("v71-348-52", "348-13", "medicaments", "Ne pas nourrir la toxine", "uniq
     "Classe",
     "Il peut augmenter la libération de toxine.",
     ("Santé publique France · Syndrome hémolytique et urémique", "https://www.santepubliquefrance.fr"), saisie=unique("+Antibiotique", "Paracétamol", "Soluté de réhydratation", "Vitamine D")))
+C(Carte("v71-348-53", "348-15", "seuils", "Avant l’injection iodée", "unique", 2,
+    "Produits iodés : quelle filtration signale le terrain le plus exposé à la néphrotoxicité ?",
+    ["Moins de 30 mL/min"],
+    ["Hydratation préalable", "Metformine à arrêter"],
+    "Seuil",
+    "Au-dessus, le risque est faible en l’absence d’autre agression rénale.",
+    ("KDIGO · Acute Kidney Injury (2012)", "https://kdigo.org/guidelines/acute-kidney-injury/"), saisie=unique("+Moins de 30 mL/min", "Moins de 60 mL/min", "Moins de 90 mL/min", "Moins de 120 mL/min")))
+C(Carte("v71-348-54", "348-15", "complications", "Une peau qui se cartonne", "unique", 3,
+    "Gadolinium linéaire chez un dialysé : quelle complication cutanée et viscérale ?",
+    ["Fibrose néphrogénique"],
+    ["Induration des membres", "Chélates linéaires évités"],
+    "Complication",
+    "Les chélates macrocycliques ont rendu cette maladie exceptionnelle.",
+    ("KDIGO · Acute Kidney Injury (2012)", "https://kdigo.org/guidelines/acute-kidney-injury/"), saisie=unique("+Fibrose néphrogénique", "Calciphylaxie", "Porphyrie cutanée tardive", "Amylose des dialysés")))
+C(Carte("v71-348-55", "348-06", "mecanismes", "Une tumeur qui serre", "unique", 2,
+    "Cancer pelvien évolué : comment provoque-t-il une insuffisance rénale aiguë ?",
+    ["Compression des deux uretères"],
+    ["Dilatation bilatérale", "Dérivation urgente"],
+    "Mécanisme",
+    "Sondes JJ ou néphrostomies rétablissent la diurèse.",
+    ("Collège universitaire des enseignants de néphrologie", "https://cuen.fr"), saisie=unique("+Compression des deux uretères", "Infiltration des deux reins", "Thrombose des veines rénales", "Dépôts de complexes immuns")))

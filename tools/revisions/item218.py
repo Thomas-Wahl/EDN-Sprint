@@ -670,3 +670,24 @@ C(Carte("v71-218-13", "218-04", "medicaments", "Traiter sans avoir trouvé", "un
     "Traitement",
     "L’anguillulose doit être couverte avant tout corticoïde.",
     ("Collège français des enseignants d’hématologie · Référentiel, item 218 Éosinophilie", "https://www.sfh.hematologie.net"), saisie=unique("+Ivermectine et albendazole", "Métronidazole et paromomycine", "Praziquantel seul", "Quinine")))
+C(Carte("v71-218-14", "218-09", "seuils", "Un taux qui persiste", "unique", 2,
+    "Syndrome hyperéosinophilique : quel taux doit persister ?",
+    ["> 1,5 G/L"],
+    ["Deux numérations", "Atteinte d’organe"],
+    "Taux",
+    "On cherche alors une atteinte cardiaque, pulmonaire ou neurologique.",
+    ("Collège français des enseignants d’hématologie · Référentiel, item 218 Éosinophilie", "https://www.sfh.hematologie.net"), saisie=unique("+> 1,5 G/L", "> 0,3 G/L", "> 0,8 G/L", "> 10 G/L")))
+C(Carte("v71-218-15", "218-09", "complications", "Un cœur tapissé de caillots", "unique", 3,
+    "Endocardite de Löffler : d’où viennent les embolies cérébrales ?",
+    ["Thrombus cardiaque"],
+    ["Endocarde lésé", "IRM myocardique"],
+    "Source",
+    "Les éosinophiles abîment l’endocarde, où se forment des caillots.",
+    ("Collège français des enseignants d’hématologie · Référentiel, item 218 Éosinophilie", "https://www.sfh.hematologie.net"), saisie=unique("+Thrombus cardiaque", "Plaque carotidienne", "Phlébite surale", "Embolie graisseuse")))
+C(Carte("v71-218-16", "218-09", "germes", "Du gibier mal cuit", "unique", 1,
+    "Quelle parasitose contracte-t-on en mangeant du sanglier mal cuit ?",
+    ["Trichinellose"],
+    ["CPK élevées", "Œdème palpébral"],
+    "Parasitose",
+    "Les larves s’enkystent dans les muscles et élèvent les CPK.",
+    ("Collège français des enseignants d’hématologie · Référentiel, item 218 Éosinophilie", "https://www.sfh.hematologie.net"), saisie=unique("+Trichinellose", "Toxocarose", "Anguillulose", "Distomatose")))

@@ -1641,3 +1641,38 @@ C(Carte("v71-359-46", "359-07", "complications", "En bas à droite", "unique", 2
     "Territoire",
     "La gravité et l’axe de la bronche souche l’expliquent.",
     ("Société française de pédiatrie · Détresse respiratoire", "https://www.sfpediatrie.com"), saisie=unique("+Lobe inférieur droit", "Lobe supérieur gauche", "Lingula", "Lobe azygos")))
+C(Carte("v71-359-47", "359-16", "complications", "Une pilule récente", "unique", 1,
+    "Contraception combinée débutée récemment et essoufflement brutal : quelle complication redouter ?",
+    ["Embolie pulmonaire"],
+    ["Auscultation normale", "Désaturation"],
+    "Complication",
+    "Le risque thrombotique est maximal la première année d’utilisation.",
+    ("SRLF · Insuffisance respiratoire aiguë", "https://www.srlf.org"), saisie=unique("+Embolie pulmonaire", "Pneumothorax spontané", "Crise d’asthme", "Pneumopathie d’inhalation")))
+C(Carte("v71-359-48", "359-09", "biologie", "Un chiffre qui écarte", "unique", 1,
+    "BNP et essoufflement aigu : quelle valeur écarte une décompensation cardiaque ?",
+    ["< 100 ng/L"],
+    ["Forte valeur prédictive négative", "Obésité à part"],
+    "Valeur",
+    "L’obésité peut abaisser faussement ce dosage.",
+    ("SRLF · Insuffisance respiratoire aiguë", "https://www.srlf.org"), saisie=unique("+< 100 ng/L", "< 400 ng/L", "< 900 ng/L", "< 1 800 ng/L")))
+C(Carte("v71-359-49", "359-08", "maladies", "Des bulles aux deux bases", "unique", 1,
+    "Orthopnée, jugulaires gonflées, crépitants aux deux bases : quel diagnostic ?",
+    ["Œdème pulmonaire cardiogénique"],
+    ["HTA ou coronaropathie", "BNP élevé"],
+    "Diagnostic",
+    "BNP et échographie pulmonaire confirment vite.",
+    ("SRLF · Insuffisance respiratoire aiguë", "https://www.srlf.org"), saisie=unique("+Œdème pulmonaire cardiogénique", "Pneumothorax compressif", "Crise d’asthme sévère", "Embolie pulmonaire bilatérale")))
+C(Carte("v71-359-50", "359-08", "maladies", "Une expiration qui siffle", "unique", 1,
+    "Dyspnée aiguë expiratoire et sifflante d’un jeune adulte : quelle cause ?",
+    ["Asthme"],
+    ["Distension", "Terrain atopique"],
+    "Cause",
+    "Le débit de pointe apprécie la gravité.",
+    ("SRLF · Insuffisance respiratoire aiguë", "https://www.srlf.org"), saisie=unique("+Asthme", "Laryngite", "Épiglottite", "Trachéite")))
+C(Carte("v71-359-51", "359-08", "complications", "Des muscles qui lâchent", "unique", 2,
+    "Dyspnée aiguë : que traduit une respiration abdominale paradoxale ?",
+    ["Épuisement"],
+    ["Arrêt respiratoire proche", "Somnolence"],
+    "Signification",
+    "L’assistance ventilatoire se prépare sans attendre.",
+    ("SRLF · Insuffisance respiratoire aiguë", "https://www.srlf.org"), saisie=unique("+Épuisement", "Anxiété", "Amélioration", "Simulation")))

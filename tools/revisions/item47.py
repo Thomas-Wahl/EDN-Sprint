@@ -1603,3 +1603,17 @@ C(Carte("v71-047-15", "047-34", "sante-publique", "En grande section", "unique",
     "But",
     "Vision, audition et langage y sont testés.",
     ("Éducation nationale · Santé des élèves", "https://www.education.gouv.fr"), saisie=unique("+Dépister les troubles des apprentissages", "Mesurer l’âge osseux et le périmètre crânien", "Faire un caryotype", "Doser la ferritine")))
+C(Carte("v71-047-16", "047-21", "sante-publique", "Une question sur la famille", "unique", 1,
+    "Hanche du nouveau-né : quel élément familial fait prescrire l’échographie ?",
+    ["Parent atteint"],
+    ["Premier degré", "Siège et bassin asymétrique aussi"],
+    "Élément",
+    "Siège, bassin asymétrique et torticolis comptent aussi.",
+    ("SOFOP · Société française d’orthopédie pédiatrique", "https://www.sofop.org"), saisie=unique("+Parent atteint", "Parent diabétique", "Parent de grande taille", "Parent allergique")))
+C(Carte("v71-047-17", "047-21", "sante-publique", "Laisser les hanches libres", "unique", 1,
+    "Langes serrés, hanches en extension : quelle conséquence orthopédique ?",
+    ["Favorise la luxation"],
+    ["Position jambes écartées", "Portage physiologique"],
+    "Conséquence",
+    "Flexion et abduction centrent au contraire la tête fémorale.",
+    ("SOFOP · Société française d’orthopédie pédiatrique", "https://www.sofop.org"), saisie=unique("+Favorise la luxation", "Protège la hanche", "Accélère la marche", "Prévient la scoliose")))

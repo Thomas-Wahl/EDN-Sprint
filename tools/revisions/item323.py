@@ -765,3 +765,10 @@ C(Carte("v71-323-08", "323-10", "sante-publique", "Visiteur au cabinet", "unique
     "Texte",
     "Le médecin peut noter la qualité de l’entretien.",
     ("Collège national de pharmacologie médicale (CNPM) · Référentiel, item 323 Analyse critique et niveaux de preuve", "https://pharmacomedicale.org"), saisie=unique("+Charte de l’information promotionnelle", "Serment d’Hippocrate", "Loi Évin", "Convention de Genève")))
+C(Carte("v71-323-09", "323-10", "sante-publique", "Un site public", "unique", 1,
+    "Conflits d’intérêts : sur quel site vérifier les avantages perçus par un médecin ?",
+    ["Base Transparence Santé"],
+    ["Loi Bertrand", "Conventions et repas"],
+    "Site",
+    "Conventions, repas et rémunérations y figurent.",
+    ("Collège national de pharmacologie médicale (CNPM) · Référentiel, item 323 Analyse critique et niveaux de preuve", "https://pharmacomedicale.org"), saisie=unique("+Base Transparence Santé", "Vidal en ligne", "Ameli.fr", "Doctolib")))

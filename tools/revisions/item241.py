@@ -1004,3 +1004,31 @@ C(Carte("v71-241-19", "241-08", "sante-publique", "Une découverte au TEP", "uni
     "Probabilité",
     "Une cytoponction est donc indiquée.",
     ("SFE-AFCE-SFMN · Consensus sur la prise en charge des nodules thyroïdiens, Ann Endocrinol 2022", "https://doi.org/10.1016/j.ando.2022.10.001"), saisie=unique("+Un tiers environ", "Moins de 1 %", "Cent pour cent", "Un sur vingt")))
+C(Carte("v71-241-20", "241-09", "signes", "Une histoire de famille", "unique", 2,
+    "Quel antécédent chez un parent proche alourdit le pronostic d’un nodule cervical ?",
+    ["Cancer thyroïdien familial"],
+    ["Forme médullaire", "NEM 2"],
+    "Antécédent",
+    "Une forme médullaire familiale fait chercher une mutation de RET.",
+    ("SFE-AFCE-SFMN · Consensus sur la prise en charge des nodules thyroïdiens, Ann Endocrinol 2022", "https://doi.org/10.1016/j.ando.2022.10.001"), saisie=unique("+Cancer thyroïdien familial", "Goitre familial banal", "Diabète familial", "Vitiligo familial")))
+C(Carte("v71-241-21", "241-09", "signes", "Les doigts qui inquiètent", "unique", 1,
+    "Masse cervicale antérieure : quels caractères palpatoires inquiètent ?",
+    ["Dur, fixé, avec adénopathie"],
+    ["Dysphonie", "Croissance rapide"],
+    "Caractères",
+    "Une dysphonie ou une croissance rapide inquiètent aussi.",
+    ("SFE-AFCE-SFMN · Consensus sur la prise en charge des nodules thyroïdiens, Ann Endocrinol 2022", "https://doi.org/10.1016/j.ando.2022.10.001"), saisie=unique("+Dur, fixé, avec adénopathie", "Mou, mobile, indolore", "Souple, pulsatile, isolé", "Tendu, sensible, récent")))
+C(Carte("v71-241-22", "241-09", "complications", "Du sang dans un kyste", "unique", 2,
+    "Saignement dans un nodule kystique thyroïdien : quel nom porte-t-il ?",
+    ["Hématocèle"],
+    ["Douleur brutale", "Régression spontanée"],
+    "Nom",
+    "Elle régresse le plus souvent sans traitement.",
+    ("SFE-AFCE-SFMN · Consensus sur la prise en charge des nodules thyroïdiens, Ann Endocrinol 2022", "https://doi.org/10.1016/j.ando.2022.10.001"), saisie=unique("+Hématocèle", "Goitre plongeant", "Abcès thyroïdien", "Thyroïdite silencieuse")))
+C(Carte("v71-241-23", "241-09", "mecanismes", "La source de la calcitonine", "unique", 2,
+    "Quelle cellule de la thyroïde sécrète la calcitonine ?",
+    ["Cellule C"],
+    ["Crête neurale", "Cancer médullaire"],
+    "Type",
+    "Sa tumeur est le cancer médullaire.",
+    ("SFE-AFCE-SFMN · Consensus sur la prise en charge des nodules thyroïdiens, Ann Endocrinol 2022", "https://doi.org/10.1016/j.ando.2022.10.001"), saisie=unique("+Cellule C", "Cellule folliculaire", "Cellule principale", "Cellule oxyphile")))

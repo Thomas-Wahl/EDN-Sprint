@@ -2940,3 +2940,31 @@ C(Carte("v71-066-61", "066-52", "seuils", "Au-delà du stress aigu", "unique", 1
     "Durée",
     "En deçà, on parle d’état de stress aigu.",
     ("AESP · Référentiel de psychiatrie et addictologie (4e éd.)", "https://www.asso-aesp.fr/wp-content/uploads/2024/04/EDN-Psychiatrie-et-addictologie-4ed-bd.pdf"), saisie=unique("+Plus d’un mois", "Plus de deux jours", "Plus d’une semaine", "Plus d’un an")))
+C(Carte("v71-066-62", "066-25", "maladies", "Toujours une inquiétude", "unique", 1,
+    "Six mois de soucis excessifs, tension musculaire et insomnie : quel trouble ?",
+    ["Anxiété généralisée"],
+    ["Thèmes multiples", "Fatigue"],
+    "Trouble",
+    "Les soucis portent sur plusieurs domaines et le patient ne les maîtrise pas.",
+    ("HAS · Épisode dépressif caractérisé de l’adulte", "https://www.has-sante.fr/jcms/c_1739917/fr/depression-de-l-adulte-reperage-et-prise-en-charge-initiale"), saisie=unique("+Anxiété généralisée", "Trouble panique", "Phobie sociale", "Trouble obsessionnel compulsif")))
+C(Carte("v71-066-63", "066-25", "seuils", "Un critère allégé", "unique", 3,
+    "DSM : combien de symptômes associés exige-t-on pour un enfant anxieux chronique ?",
+    ["1"],
+    ["Six mois de soucis", "Trois chez l’adulte"],
+    "Nombre",
+    "L’adulte doit en présenter trois.",
+    ("HAS · Épisode dépressif caractérisé de l’adulte", "https://www.has-sante.fr/jcms/c_1739917/fr/depression-de-l-adulte-reperage-et-prise-en-charge-initiale"), saisie=unique("+1", "2", "4", "6")))
+C(Carte("v71-066-64", "066-14", "prises-en-charge", "Avant d’augmenter la dose", "unique", 2,
+    "Virage de l’humeur sous antidépresseur : que demander avant de poursuivre ?",
+    ["Avis spécialisé"],
+    ["Trouble bipolaire possible", "Thymorégulateur"],
+    "Démarche",
+    "Un thymorégulateur est souvent nécessaire.",
+    ("HAS · Épisode dépressif caractérisé de l’adulte", "https://www.has-sante.fr/jcms/c_1739917/fr/depression-de-l-adulte-reperage-et-prise-en-charge-initiale"), saisie=unique("+Avis spécialisé", "Doublement de la dose", "Relais par benzodiazépine", "Bilan thyroïdien seul")))
+C(Carte("v71-066-65", "066-14", "prises-en-charge", "Quand passer la main", "unique", 1,
+    "Dépression avec idées suicidaires : quel spécialiste associer rapidement ?",
+    ["Psychiatre"],
+    ["Échec de deux traitements", "Doute diagnostique"],
+    "Spécialiste",
+    "Résistance, caractéristiques psychotiques et risque vital imposent aussi cet avis.",
+    ("HAS · Épisode dépressif caractérisé de l’adulte", "https://www.has-sante.fr/jcms/c_1739917/fr/depression-de-l-adulte-reperage-et-prise-en-charge-initiale"), saisie=unique("+Psychiatre", "Neurologue", "Endocrinologue", "Gériatre")))

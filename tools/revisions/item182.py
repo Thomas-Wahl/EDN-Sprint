@@ -610,3 +610,17 @@ C(Carte("v71-182-27", "182-02", "sante-publique", "Quand rien ne convient", "uni
     "Issue",
     "Les indemnités de rupture sont dues.",
     ("Code du travail · Articles R4624-29 à R4624-34 (visites de pré-reprise et de reprise) et L1226-7 à L1226-17", "https://www.legifrance.gouv.fr"), saisie=unique("+Licenciement pour inaptitude", "Démission d’office", "Retraite forcée", "Suspension sans fin")))
+C(Carte("v71-182-28", "182-01", "signes", "Mieux en vacances", "unique", 1,
+    "Rhinite qui disparaît pendant les vacances : quelle cause suspecter ?",
+    ["Origine professionnelle"],
+    ["Rythme avec le travail", "Déclaration possible"],
+    "Cause",
+    "L’interrogatoire note le calendrier des symptômes et les postes occupés.",
+    ("INRS · Tableaux des maladies professionnelles et prévention de la désinsertion professionnelle", "https://www.inrs.fr"), saisie=unique("+Origine professionnelle", "Origine psychogène", "Origine alimentaire", "Origine hormonale")))
+C(Carte("v71-182-29", "182-01", "sante-publique", "Une présomption utile", "unique", 2,
+    "Maladie inscrite à un tableau : quelle démonstration du lien le salarié doit-il fournir ?",
+    ["Aucune preuve"],
+    ["Présomption d’origine", "Conditions du tableau remplies"],
+    "Charge",
+    "Délai, durée d’exposition et travaux doivent correspondre au tableau.",
+    ("INRS · Tableaux des maladies professionnelles et prévention de la désinsertion professionnelle", "https://www.inrs.fr"), saisie=unique("+Aucune preuve", "Preuve par expertise", "Témoignage de l’employeur", "Mesure d’exposition")))

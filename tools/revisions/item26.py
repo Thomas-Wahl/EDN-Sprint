@@ -520,3 +520,31 @@ C(Carte("v71-026-12", "026-02", "etiologies", "Mal à droite, enceinte", "unique
     "Urgence",
     "La retarder augmente la perte fœtale.",
     ("CNGOF · Référentiel d’obstétrique, item 26 Douleur abdominale aiguë chez la femme enceinte", "https://cngof.fr"), saisie=unique("+Appendicite aiguë", "Colique néphrétique", "Reflux acide", "Constipation")))
+C(Carte("v71-026-13", "026-02", "seuils", "Un col trop court", "unique", 2,
+    "Col court au deuxième trimestre : sous quelle longueur discuter la progestérone ?",
+    ["< 25 mm"],
+    ["Voie vaginale", "Prévention de la prématurité"],
+    "Longueur",
+    "La voie vaginale est la plus utilisée.",
+    ("CNGOF · Référentiel d’obstétrique, item 26 Douleur abdominale aiguë chez la femme enceinte", "https://cngof.fr"), saisie=unique("+< 25 mm", "< 45 mm", "< 35 mm", "< 10 mm")))
+C(Carte("v71-026-14", "026-02", "signes", "Une appendicite déplacée", "unique", 2,
+    "Appendicite près du terme : où l’utérus a-t-il repoussé la douleur ?",
+    ["Flanc droit, plus haut"],
+    ["Défense discrète", "Échographie puis IRM"],
+    "Siège",
+    "L’IRM aide quand l’échographie n’est pas concluante.",
+    ("CNGOF · Référentiel d’obstétrique, item 26 Douleur abdominale aiguë chez la femme enceinte", "https://cngof.fr"), saisie=unique("+Flanc droit, plus haut", "Fosse iliaque droite, inchangée", "Région ombilicale, médiane", "Fosse iliaque gauche")))
+C(Carte("v71-026-15", "026-02", "complications", "La barre sous les seins", "unique", 1,
+    "Barre épigastrique et mouches volantes : quelle maladie de la grossesse ?",
+    ["Pré-éclampsie sévère"],
+    ["Pression artérielle", "HELLP possible"],
+    "Maladie",
+    "HELLP, éclampsie et hématome rétroplacentaire menacent.",
+    ("CNGOF · Référentiel d’obstétrique, item 26 Douleur abdominale aiguë chez la femme enceinte", "https://cngof.fr"), saisie=unique("+Pré-éclampsie sévère", "Cholestase gravidique", "Reflux gastro-œsophagien", "Hépatite virale bénigne")))
+C(Carte("v71-026-16", "026-02", "signes", "Un uretère plus comprimé", "unique", 2,
+    "Dilatation des cavités rénales pendant la grossesse : quel côté domine ?",
+    ["Droit"],
+    ["Utérus dextroposé", "Physiologique"],
+    "Côté",
+    "L’utérus tourne de ce côté et comprime l’uretère.",
+    ("CNGOF · Référentiel d’obstétrique, item 26 Douleur abdominale aiguë chez la femme enceinte", "https://cngof.fr"), saisie=unique("+Droit", "Gauche", "Les deux à égalité", "Côté du placenta")))

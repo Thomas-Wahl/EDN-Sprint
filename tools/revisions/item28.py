@@ -560,3 +560,10 @@ C(Carte("v71-028-04", "028-10", "imagerie", "Dilaté ou obstrué ?", "unique", 2
     "Imagerie",
     "Une dilatation droite modérée est banale à ce terme.",
     ("SPILF · Diagnostic et antibiothérapie des infections urinaires bactériennes communautaires de l’adulte (2015, actualisation 2017)", "https://www.infectiologie.com"), saisie=unique("+Échographie rénale", "Uroscanner injecté", "Radiographie d’abdomen", "Urographie intraveineuse")))
+C(Carte("v71-028-05", "028-10", "seuils", "Le seuil d’E. coli", "unique", 2,
+    "E. coli et fièvre chez une femme enceinte : quelle bactériurie suffit au diagnostic ?",
+    ["≥ 10³ UFC/mL"],
+    ["Leucocyturie associée", "Hospitalisation initiale"],
+    "Seuil",
+    "Il vaut pour E. coli et Staphylococcus saprophyticus.",
+    ("SPILF · Diagnostic et antibiothérapie des infections urinaires bactériennes communautaires de l’adulte (2015, actualisation 2017)", "https://www.infectiologie.com"), saisie=unique("+≥ 10³ UFC/mL", "≥ 10 UFC/mL", "≥ 100 000 UFC/mL", "≥ 1 000 000 UFC/mL")))

@@ -1202,3 +1202,38 @@ C(Carte("v71-094-23", "094-14", "maladies", "Penché en avant pour dormir", "uni
     "Organe",
     "Un scanner est demandé devant une altération de l’état général.",
     ("COFER · Référentiel de rhumatologie, item 94", "https://www.lecofer.org"), saisie=unique("+Pancréas", "Rate", "Côlon transverse", "Vésicule")))
+C(Carte("v71-094-24", "094-12", "prises-en-charge", "Le passif ne suffit pas", "unique", 1,
+    "Lombalgie chronique : quel soin passif ne se prescrit pas seul ?",
+    ["Massages isolés"],
+    ["Rééducation active", "Autonomie"],
+    "Soin",
+    "La rééducation active reste le pilier.",
+    ("HAS 2019 · Prise en charge du patient présentant une lombalgie commune", "https://www.has-sante.fr/jcms/c_2961499/fr/prise-en-charge-du-patient-presentant-une-lombalgie-commune"), saisie=unique("+Massages isolés", "Activité physique adaptée", "Éducation thérapeutique", "Thérapie cognitive")))
+C(Carte("v71-094-25", "094-12", "prises-en-charge", "Rester debout", "unique", 1,
+    "Lumbago commun : quel repos au lit est utile ?",
+    ["Aucun"],
+    ["Activité maintenue", "Chronicisation"],
+    "Durée",
+    "Rester actif raccourcit l’épisode.",
+    ("HAS 2019 · Prise en charge du patient présentant une lombalgie commune", "https://www.has-sante.fr/jcms/c_2961499/fr/prise-en-charge-du-patient-presentant-une-lombalgie-commune"), saisie=unique("+Aucun", "Trois jours stricts", "Une semaine", "Quinze jours")))
+C(Carte("v71-094-26", "094-12", "medicaments", "Un palier à éviter", "unique", 2,
+    "Quel opioïde fort écarter du traitement d’une lombalgie commune ?",
+    ["Morphine"],
+    ["Pas de bénéfice démontré", "Dépendance"],
+    "Antalgique",
+    "Aucun bénéfice démontré, et un risque de dépendance.",
+    ("HAS 2019 · Prise en charge du patient présentant une lombalgie commune", "https://www.has-sante.fr/jcms/c_2961499/fr/prise-en-charge-du-patient-presentant-une-lombalgie-commune"), saisie=unique("+Morphine", "Paracétamol", "Ibuprofène", "Kétoprofène")))
+C(Carte("v71-094-27", "094-12", "signes", "Un message qui rassure", "unique", 1,
+    "Histoire naturelle du lumbago : que deviennent neuf patients sur dix ?",
+    ["Guérison sous 6 semaines"],
+    ["Évolution favorable", "Activité maintenue"],
+    "Évolution",
+    "Les récidives sont possibles, mais bénignes.",
+    ("HAS 2019 · Prise en charge du patient présentant une lombalgie commune", "https://www.has-sante.fr/jcms/c_2961499/fr/prise-en-charge-du-patient-presentant-une-lombalgie-commune"), saisie=unique("+Guérison sous 6 semaines", "Chronicité après 3 mois", "Récidive sous 2 jours", "Chirurgie dans l’année")))
+C(Carte("v71-094-28", "094-12", "medicaments", "Tramadol avec retenue", "unique", 1,
+    "Lombalgie : quelle place pour la codéine ou le tramadol ?",
+    ["En dernier recours"],
+    ["Durée la plus courte", "Mésusage"],
+    "Place",
+    "Durée courte et réévaluation limitent le mésusage.",
+    ("HAS 2019 · Prise en charge du patient présentant une lombalgie commune", "https://www.has-sante.fr/jcms/c_2961499/fr/prise-en-charge-du-patient-presentant-une-lombalgie-commune"), saisie=unique("+En dernier recours", "En première intention", "En entretien prolongé", "En prévention")))
