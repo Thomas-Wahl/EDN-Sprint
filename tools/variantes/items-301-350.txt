@@ -177,6 +177,7 @@
 ~ Tumeurs du côlon et de l’anus : que sais-tu ?
 ~ Histologie des cancers colique et anal : vrai ou faux ?
 + Anus : HPV en cause ⇄ Côlon : HPV en cause
+~ Du côlon au canal anal : quels types de tumeurs ? Vrai ou faux ?
 
 @ r61-ccr-r-rec1
 = Associer examen et apport dans le cancer du rectum ⇒ Associer
@@ -1827,11 +1828,13 @@ x Le dépistage s’arrête après guérison d’une hépatite C ⇄ Le dépista
 = Lésion ou terrain et cancer de l’œsophage : appariez. ⇒ Appariement
 ~ Œsophage : quel terrain, quel cancer ?
 ~ Relie chaque terrain au type de cancer.
+~ Œsophage : épidermoïde ou glandulaire, que favorise ce terrain ?
 
 @ r61-oeso-p-fdr2
 = Carcinome épidermoïde de l’œsophage : facteurs de risque ? ⇒ Alcool ; Tabac ; Syndrome de Plummer-Vinson ; Radiothérapie médiastinale
 ~ Cancer épidermoïde de l’œsophage : chez qui ?
 ~ Qu’est-ce qui favorise le cancer malpighien de l’œsophage ?
+~ Tumeur malpighienne de l’œsophage : quels antécédents ou habitudes chercher ?
 
 @ r61-oeso-r-his1
 = Associer type histologique et caractéristique ⇒ Associer
@@ -2685,6 +2688,7 @@ x Le traitement est le même quelle que soit l’histologie ⇄ L’histologie g
 = Range chaque traitement : selon la cible moléculaire ou en l’absence de cible ? ⇒ Cible : inhibiteur de tyrosine kinase ; sans cible : immunothérapie ± chimiothérapie
 ~ Cancer du poumon : traitement ciblé ou non ?
 ~ Trie ces traitements selon qu’une cible existe.
+~ Cancer bronchique métastatique : ce médicament exige-t-il une mutation ou un réarrangement ?
 
 @ r61-kbp-pro
 = Expositions professionnelles reconnues pour le cancer bronchique ? ⇒ Amiante ; Silice cristalline ; Radon ; Gaz d’échappement diesel
@@ -3237,6 +3241,7 @@ x Le cannabis fumé est sans effet ⇄ Le cannabis fumé augmente le risque
 ~ Tumeur à petites cellules étendue : quelle arme thérapeutique ?
 ~ Cancer neuroendocrine du poumon, rarement opéré : quel traitement agit ?
 - Curiethérapie / Surveillance / Hormonothérapie
+~ Carcinome à petites cellules métastatique : quel traitement est le pilier ?
 
 @ r61-v70-309-31
 = Petites cellules, bonne réponse : quelle irradiation préventive discuter ? ⇒ Encéphale
@@ -3255,6 +3260,7 @@ x Le cannabis fumé est sans effet ⇄ Le cannabis fumé augmente le risque
 ~ Anticorps utilisé si PD-L1 ≥ 50 % : quelle est sa cible ?
 ~ Quel récepteur du lymphocyte bloque le pembrolizumab ?
 - VEGF / TNF / CTLA-8
+~ Immunothérapie du cancer bronchique : sur quel récepteur agit le pembrolizumab ?
 
 @ r61-v70-309-34
 = Toux et fièvre sous pembrolizumab : quelle toxicité craindre ? ⇒ Pneumopathie immunologique
@@ -4806,6 +4812,7 @@ x Leur retour après chirurgie est sans valeur ⇄ Leur retour après chirurgie 
 ~ Comment distinguer une masse solide d’un kyste au scanner ?
 ~ Que devient la densité d’une tumeur rénale après iode ?
 - Absence de paroi / Forme ovale / Déplacement à l’expiration
+~ Tumeur du rein : quel comportement au produit de contraste la révèle ?
 
 @ r61-v70-311-15
 = Classification de Bosniak : à partir de quel type opère-t-on en général ? ⇒ III
@@ -4831,6 +4838,7 @@ x Leur retour après chirurgie est sans valeur ⇄ Leur retour après chirurgie 
 ~ Petite tumeur du rein : quelle intervention préserve les néphrons ?
 ~ T1a du pôle inférieur : quel geste proposer ?
 - Embolisation seule / Lombotomie simple / Greffe rénale
+~ Cancer du rein T1a : quelle opération est recommandée ?
 
 @ r61-v70-311-19
 = Petite tumeur rénale chez un patient fragile : quelle option moins invasive ? ⇒ Ablation percutanée
@@ -5857,6 +5865,7 @@ x Le tamoxifène protège de la phlébite ⇄ Le tamoxifène augmente le risque 
 ~ Bras gonflé un an après un curage axillaire : quel diagnostic ?
 ~ Ganglion sentinelle plutôt que curage : quelle complication évite-t-on ?
 - Ostéonécrose / Paralysie du sciatique / Ischémie
+~ Exérèse des ganglions de l’aisselle : quelle complication tardive prévenir ?
 
 @ r61-v69-312-29
 = Après un cancer du sein : quelle contraception choisir ? ⇒ DIU au cuivre
@@ -6233,12 +6242,14 @@ x Le tamoxifène protège de la phlébite ⇄ Le tamoxifène augmente le risque 
 ~ Après chirurgie conservatrice du sein : quel résultat évite une réintervention ?
 ~ Que vérifie le pathologiste au bord de la pièce ?
 - Peau bronzée / Ganglion absent / Mamelon présent
+~ Traitement conservateur du sein : que doit confirmer l’histologie ?
 
 @ r61-v70-312-54
 = Quand préférer une mastectomie à une chirurgie conservatrice ? ⇒ Tumeur multicentrique
 ~ Plusieurs foyers dans des quadrants différents : quelle indication ?
 ~ Quelle situation impose d’enlever tout le sein ?
 - Nodule unique / Ménopause
+~ Cancer du sein : quelle répartition des lésions contre-indique la conservation ?
 
 @ r61-v70-312-55
 = Chimiothérapie avant la chirurgie du sein : quel objectif ? ⇒ Réduire la tumeur
@@ -6251,6 +6262,7 @@ x Le tamoxifène protège de la phlébite ⇄ Le tamoxifène augmente le risque 
 ~ Surexpression d’HER2 : quelle thérapie ciblée ?
 ~ Quel traitement a changé le pronostic des tumeurs HER2+ ?
 - Adalimumab / Dénosumab / Omalizumab
+~ Tumeur du sein amplifiée HER2 : quelle biothérapie prescrire ?
 
 @ r61-v70-312-57
 = Anthracyclines du cancer du sein : quelle toxicité tardive ? ⇒ Cardiomyopathie
@@ -6269,18 +6281,21 @@ x Le tamoxifène protège de la phlébite ⇄ Le tamoxifène augmente le risque 
 ~ Cancer du sein hormonosensible à 68 ans : quelle classe prescrire ?
 ~ Quelle classe bloque la synthèse périphérique des œstrogènes ?
 - Trastuzumab / Anti-androgène / Corticoïde
+~ Après la ménopause, tumeur à récepteurs positifs : quel traitement hormonal d’abord ?
 
 @ r61-v70-312-60
 = Anti-aromatase : quel symptôme rhumatologique gênant ? ⇒ Arthralgies
 ~ Douleurs des mains sous létrozole : quel effet indésirable ?
 ~ Pourquoi les patientes arrêtent-elles leur anti-aromatase ?
 - Lumbago / Sciatique / Crampes d’effort
+~ Létrozole ou anastrozole : de quoi se plaignent beaucoup de patientes ?
 
 @ r61-v70-312-61
 = Suivi après un cancer du sein : quelle imagerie systématique ? ⇒ Mammographie annuelle
 ~ Patiente guérie et asymptomatique : que prescrire chaque année ?
 ~ Quel examen dépiste une récidive locale ou un second cancer du sein ?
 - IRM cérébrale / Radiographie du squelette / CA 15-3 mensuel
+~ Cancer du sein traité il y a deux ans : quel examen d’imagerie, à quel rythme ?
 
 @ r61-v70-312-62
 = Ganglion sentinelle : comment le repère-t-on ? ⇒ Traceur injecté
@@ -6293,18 +6308,21 @@ x Le tamoxifène protège de la phlébite ⇄ Le tamoxifène augmente le risque 
 ~ Cancer du sein à 32 ans : quelle consultation organiser avant le traitement ?
 ~ Quelle démarche doit précéder un traitement gonadotoxique ?
 - Pose d’implant hormonal / Curetage / Ménopause forcée
+~ Chimiothérapie prévue à 30 ans : que proposer en oncofertilité ?
 
 @ r61-v70-312-64
 = Hormonothérapie adjuvante : quelle durée minimale ? ⇒ 5 ans
 ~ Cancer RH+ opéré : combien de temps prendre le comprimé ?
 ~ Quelle durée standard pour le tamoxifène ou l’anti-aromatase ?
 - 3 mois / 2 ans / 15 ans
+~ Tamoxifène débuté cette année : pendant combien de temps au minimum ?
 
 @ r61-v70-312-65
 = Trastuzumab adjuvant : quelle durée habituelle ? ⇒ 1 an
 ~ Tumeur HER2 3+ opérée : combien de temps l’anticorps ?
 ~ Quelle durée pour l’anti-HER2 après chirurgie ?
 - 2 semaines / 3 ans / 7 ans
+~ Anticorps anti-HER2 en situation adjuvante : pendant combien de mois ?
 
 @ r61-v70-312-66
 = Traitement hormonal de la ménopause : quel cancer augmente surtout avec la durée ? ⇒ Sein
@@ -8706,16 +8724,19 @@ x Les AINS sont permis au 3e trimestre ⇄ Les AINS sont interdits dès 24 SA
 = Patient qui se soigne seul avec des produits sans ordonnance : dangers ? ⇒ Surdosage par spécialités de même molécule ; Retard diagnostique ; Interactions médicamenteuses
 ~ Se soigner seul : que risque-t-on ?
 ~ Produits achetés sans ordonnance : quels dangers ?
+~ Armoire à pharmacie familiale : à quels accidents expose-t-elle ?
 
 @ r61-etpo-l-obs1
 = Notion et définition : appariez. ⇒ Appariement
 ~ Observance, adhésion, concordance : quelle différence ?
 ~ Relie chaque terme à sa définition.
+~ Patient et prescription : que désigne chacun de ces mots ?
 
 @ r61-etpo-n3-aut1
 = Automédication : risques principaux ? ⇒ Surdosage en paracétamol par cumul ; AINS au troisième trimestre ; Masquage d’une maladie grave ; Interactions médicamenteuses
 ~ Quels accidents l’automédication provoque-t-elle ?
 ~ Paracétamol, AINS et compagnie sans avis : quels risques ?
+~ Antalgiques achetés librement : quelles complications craindre ?
 
 @ r61-etpo-o-obs1
 = Non-observance : comportements possibles chez un même patient ? ⇒ Arrêt par crainte des effets indésirables ; Observance de façade avant consultation ; Vacances thérapeutiques ; Erreurs de compréhension
@@ -8766,6 +8787,7 @@ x Les AINS sont permis au 3e trimestre ⇄ Les AINS sont interdits dès 24 SA
 ~ L’addictovigilance : que sais-tu ?
 ~ Addictovigilance : tri du vrai et du faux.
 + Un médecin doit y déclarer un abus grave ⇄ Un médecin n’a rien à y déclarer
+~ Vigilance sur les substances à potentiel d’abus : quel rôle ? Vrai ou faux ?
 
 @ lot-325-14
 = Rupture d’une prothèse mammaire : modalités de déclaration ? ⇒ Déclaration à l’ANSM ; Correspondant local de matériovigilance ; Obligatoire si incident grave ; Traçabilité de l’implant
@@ -9888,6 +9910,7 @@ x On transfuse d’emblée une anémie bien tolérée ⇄ On traite d’abord la
 ~ Patient de réanimation prélevé chaque jour : quelle épargne simple ?
 ~ Quel matériel limite la spoliation sanguine ?
 - Tubes sous vide géants / Aiguille épaisse / Cathéter tunnelisé
+~ Épargne sanguine en réanimation : quel conditionnement de prélèvement choisir ?
 
 @ r61-v70-329-11
 = Transfusion autologue programmée : quelle place aujourd’hui ? ⇒ Exceptionnelle
@@ -9912,6 +9935,7 @@ x On transfuse d’emblée une anémie bien tolérée ⇄ On traite d’abord la
 ~ Premières minutes d’une poche : comment régler la perfusion ?
 ~ Comment débute-t-on une transfusion non urgente ?
 - Rapide sous pression / Par à-coups / Très variable
+~ Pose d’un culot globulaire : à quelle vitesse couler les premiers millilitres ?
 
 @ r61-v70-329-15
 = Peut-on ajouter un médicament dans une poche de sang ? ⇒ Non, jamais
@@ -9924,12 +9948,14 @@ x On transfuse d’emblée une anémie bien tolérée ⇄ On traite d’abord la
 ~ Poche terminée : quand peut-on la jeter ?
 ~ Quel délai de conservation des poches transfusées ?
 - Une minute / Une semaine / Un an
+~ Poche de sang vidée : jusqu’à quand la conserver au lit du malade ?
 
 @ r61-v70-329-17
 = Surveillance d’une transfusion : quel signe urinaire alerte ? ⇒ Urines rouges
 ~ Patient transfusé qui urine « porto » : que craindre comme signe ?
 ~ Quel changement des urines fait stopper la poche ?
 - Urines vertes / Oligurie de nuit / Urines troubles
+~ Hémolyse transfusionnelle : que remarque-t-on dans le bocal à diurèse ?
 
 @ r61-v70-329-18
 = TRALI : dans quel délai survient-il ? ⇒ 6 heures
@@ -11790,6 +11816,7 @@ x On masse avec les deux mains chez le nourrisson ⇄ On masse avec les doigts o
 ~ Où insérer une aiguille intra-osseuse chez un petit enfant ?
 ~ Quel site osseux choisir pour perfuser en urgence ?
 - Radius / Rotule / Os du crâne
+~ Arrêt cardiaque d’un nourrisson, veines introuvables : où piquer l’os ?
 
 @ r61-v70-331-22
 = Quel rythme d’arrêt cardiaque répond au choc électrique ? ⇒ Fibrillation ventriculaire
@@ -12679,6 +12706,7 @@ x Une diurèse normale est la règle ⇄ Une oligurie est fréquente
 = Douleur croissante, résistante aux antalgiques, à l’étirement passif sous plâtre ? ⇒ Syndrome des loges
 ~ Sous le plâtre, la douleur explose quand on étire les orteils : quel diagnostic ?
 ~ Muscle comprimé dans sa gaine après une fracture : quel nom ?
+~ Plâtre du tibia, morphine inefficace, orteils douloureux à l’extension : quel diagnostic ?
 
 @ r61-mb-m-def1
 = Critères de Vittel : catégories ? ⇒ Physiologie ; Lésions anatomiques ; Cinétique ; Réanimation préhospitalière
@@ -16340,6 +16368,7 @@ x Un œdème du visage isolé suffit au diagnostic ⇄ Il faut une atteinte resp
 ~ Langue gonflée sous énalapril, l’adrénaline n’y fait rien : que donner ?
 ~ Angiœdème à bradykinine qui gêne la gorge : quel traitement ?
 - Théophylline / Insuline
+~ Gonflement laryngé dû au ramipril : quel médicament spécifique injecter ?
 
 @ r61-anaph-b-resp2
 = Anaphylaxie avec dyspnée sans hypotension : position ? ⇒ Demi-assise
@@ -17949,6 +17978,7 @@ x Le tabac ne joue pas avant 50 ans ⇄ Le tabac est la première cause avant 50
 ~ Combien de temps a-t-on pour thrombolyser un AVC ?
 ~ Alteplase dans l’AVC ischémique : quelle fenêtre habituelle ?
 - 3 jours / 24 heures sans imagerie
+~ Altéplase intraveineuse : jusqu’à quand après le début des symptômes ?
 
 @ r61-avc-q-urg2
 = Occlusion d’une grosse artère : délai classique de thrombectomie ? ⇒ 6 heures
@@ -18445,12 +18475,14 @@ x Elle ne montre pas le sang ⇄ La séquence T2* montre le sang
 ~ Quel ordre de grandeur annuel pour les AVC français ?
 ~ Épidémiologie : combien de nouveaux AVC par an en France ?
 - Environ 800 / Environ 3 millions / Environ 40 000
+~ AVC : combien de personnes touchées chaque année dans le pays ?
 
 @ r61-v70-340-02
 = AVC : quel rang parmi les causes de handicap acquis de l’adulte ? ⇒ Premier
 ~ Handicap acquis non traumatique : quelle place pour l’AVC ?
 ~ Quelle position occupe l’AVC parmi les causes de handicap ?
 - Quatrième / Huitième / Deuxième
+~ Handicap non traumatique de l’adulte : à quel rang placer l’AVC ?
 
 @ r61-v70-340-03
 = Zone ischémique encore récupérable : quel nom ? ⇒ Pénombre
@@ -18463,6 +18495,7 @@ x Elle ne montre pas le sang ⇄ La séquence T2* montre le sang
 ~ Bras faible dix minutes puis normal : quelle conduite ?
 ~ Quelle conduite pour un déficit neurologique déjà disparu ?
 - Prescrire du repos / Kinésithérapie / Rien si jeune
+~ Aphasie résolue en cinq minutes : que décider pour ce patient ?
 
 @ r61-v70-340-05
 = Thrombectomie : jusqu’à quel délai avec une imagerie favorable ? ⇒ 24 heures
@@ -20449,6 +20482,7 @@ x Un scanner cérébral est souvent utile ⇄ Le scanner cérébral est rarement
 ~ CAM positive : quels critères faut-il réunir ?
 ~ Comment combine-t-on les quatre critères de la CAM ?
 - 4 critères sur 4 obligatoires / 1 seul critère suffit
+~ Échelle CAM : quelle règle de combinaison conclut à une confusion ?
 
 @ r61-cfs-d-cam2
 = Confusion chez l’enfant : expression fréquente ? ⇒ Comportement inhabituel
@@ -20971,6 +21005,7 @@ x Elle demande un bilan plus léger qu’une confusion agitée ⇄ Elle demande 
 ~ Patient éveillé la nuit et somnolent le jour : quel rythme perturbé ?
 ~ Quel rythme biologique s’inverse dans la confusion ?
 - Respiration / Tension / Digestion
+~ Syndrome confusionnel : quel rythme de la journée s’inverse ?
 
 @ r61-v70-343-06
 = Confusion : quel signe moteur chercher bras tendus ? ⇒ Astérixis
@@ -20983,6 +21018,7 @@ x Elle demande un bilan plus léger qu’une confusion agitée ⇄ Elle demande 
 ~ Patient confus : quel type de souvenirs perd-il ?
 ~ Quelle mémoire dépend de l’attention et s’effondre ?
 - Habiletés motrices / Dates historiques / Nom des parents
+~ Syndrome confusionnel : qu’est-ce que le malade ne retient plus ?
 
 @ r61-v70-343-08
 = Enfant confus : quelle cause métabolique vérifier au doigt ? ⇒ Hypoglycémie
@@ -22901,6 +22937,7 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 ~ Créatinine haute et poumons congestifs : quel principe ?
 ~ IRA par insuffisance cardiaque : que vise le traitement ?
 - Bicarbonates IV / Régime enrichi en sel
+~ Syndrome cardiorénal aigu : quel est l’objectif thérapeutique ?
 
 @ r61-ira-urgence
 = Complications d’une IRA imposant une prise en charge urgente ? ⇒ Hyperkaliémie à 7 mmol/L ; Œdème aigu du poumon ; pH à 7,10 ; Péricardite
@@ -25966,6 +26003,7 @@ x L’âge habituel est 70 ans ⇄ L’âge habituel est 15 à 40 ans
 ~ JAK2, BCR-ABL et CALR : vrai ou faux ?
 + CALR est muté dans la TE ⇄ CALR est muté dans la LMC
 + Le t(9;22) fusionne BCR et ABL ⇄ Le t(15;17) fusionne BCR et ABL
+~ Biologie moléculaire des néoplasies myéloprolifératives : vrai ou faux ?
 
 @ r61-lam-x2-enf1
 = Myélogramme chez l’enfant : vrai ou faux ? ⇒ Vrai/Faux
@@ -26059,6 +26097,7 @@ x Le nerf ulnaire longe l’humérus moyen ⇄ Le nerf radial longe l’humérus
 ~ Douleur croissante d’une jambe cassée : vrai ou faux ?
 + L’aponévrotomie est le traitement ⇄ L’anticoagulation est le traitement
 + Des paresthésies sont précoces ⇄ Une fièvre est précoce
+~ Hyperpression musculaire après fracture : signes et conduite, vrai ou faux ?
 
 @ r61-anaph-d3-iv1
 = Adrénaline intraveineuse : indications et doses, vrai ou faux ? ⇒ Vrai/Faux
@@ -26066,6 +26105,7 @@ x Le nerf ulnaire longe l’humérus moyen ⇄ Le nerf radial longe l’humérus
 ~ Adrénaline dans la veine : vrai ou faux ?
 + Un échec de deux injections IM l’indique ⇄ Une urticaire isolée l’indique
 + Un arrêt cardiaque l’indique ⇄ Une rhinite l’indique
+~ Collapsus anaphylactique réfractaire et voie veineuse : quelles règles ? Vrai ou faux ?
 
 @ r61-pe-u2-sui1
 = Grossesse suivante après pré-éclampsie : vrai ou faux ? ⇒ Vrai/Faux
@@ -27024,6 +27064,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Prouver qu’un médicament marche : quel type d’étude ?
 ~ Quelle étude a le plus de poids pour juger un traitement ?
 - Étude transversale / Registre national / Étude écologique
+~ Nouveau traitement face au placebo : quel plan d’étude donne la meilleure preuve ?
 
 @ r61-iatr-w2-pmi1
 = Sujet âgé : liste française des médicaments inappropriés ? ⇒ Liste de Laroche
@@ -27385,18 +27426,21 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Jambe tendue, douleur à l’étirement des orteils : quel traitement ?
 ~ Syndrome des loges confirmé : quel geste ?
 - Drainage lymphatique / Contention élastique forte / Ponction des loges à l’aiguille fine
+~ Pression musculaire à 45 mmHg dans la jambe : que fait le chirurgien ?
 
 @ r61-dtp-w2-mac1
 = Macrolide sans inhibition notable du CYP3A4 ? ⇒ Spiramycine
 ~ Quel macrolide associer sans craindre une hausse des statines ?
 ~ CYP3A4 : quel macrolide ne le freine guère ?
 - Télithromycine / Troléandomycine / Clarithromycine à libération prolongée
+~ Allergie à la pénicilline sous ciclosporine : quel macrolide interagit le moins ?
 
 @ r61-ccr-u3-rec1
 = Cancer colorectal : tranche d’âge de la majorité des cas ? ⇒ Après 50 ans
 ~ À quel âge le cancer colorectal devient-il fréquent ?
 ~ Cancer du côlon : la plupart des patients ont quel âge ?
 - Entre 20 et 30 ans / Entre 40 et 50 ans / Avant 40 ans
+~ Cancer du côlon : à partir de quel âge survient l’immense majorité des cas ?
 
 @ r61-coma-c3-pl1
 = Coma fébrile avec purpura : conduite ? ⇒ Antibiothérapie immédiate
@@ -28345,26 +28389,31 @@ x La dilution est faible ⇄ La dilution est extrême
 = Fracture de membre : complications précoces à rechercher ? ⇒ Ouverture cutanée secondaire ; Choc hémorragique ; Embolie graisseuse
 ~ Os cassé depuis quelques heures : quelles complications ?
 ~ Premiers jours d’une fracture : que surveiller ?
+~ Fracture du fémur dans les premières 48 heures : quels accidents redouter ?
 
 @ r61-mb-q3-loc1
 = Traumatisme de membre : complications précoces locales à rechercher ? ⇒ Lésion artérielle ; Lésion nerveuse ; Syndrome des loges ; Ouverture cutanée
 ~ Membre traumatisé : quelles lésions locales immédiates redouter ?
 ~ Fracture récente : quelles atteintes de voisinage chercher ?
+~ Genou ou coude luxé, os brisé : quelles atteintes voisines chercher aussitôt ?
 
 @ r61-etpo-n3-obs1
 = Observance médicamenteuse : mesures qui l’améliorent ? ⇒ Limiter le nombre de prises ; Décision partagée ; Pilulier ; Gérer les effets indésirables
 ~ Comment améliorer la prise des médicaments ?
 ~ Patient qui oublie ses comprimés : quelles mesures ?
+~ Six comprimés oubliés sur dix : que peut faire le prescripteur ?
 
 @ r61-etpo-x2-obs1
 = Leviers d’amélioration de l’observance ? ⇒ Associations fixes ; Plan de prise écrit ; Gestion des effets indésirables
 ~ Favoriser l’observance : quels moyens ?
 ~ Quels outils aident à suivre une ordonnance ?
+~ Traitement chronique mal suivi : quels moyens concrets proposer ?
 
 @ r61-mb-e3-fo1
 = Fracture fermée déplacée d’un membre : principes initiaux ? ⇒ Immobilisation ; Contrôle vasculo-nerveux ; Antalgie
 ~ Membre fracturé et déformé, peau intacte : que faire d’abord ?
 ~ Fracture fermée déplacée : quels premiers soins ?
+~ Jambe angulée sans plaie, aux urgences : quels premiers gestes ?
 
 @ r61-mb-j3-fum1
 = Victime d’incendie en milieu clos : traitements à débuter ? ⇒ Oxygène à haut débit ; Hydroxocobalamine si cyanure suspecté ; Intubation précoce si dysphonie
@@ -28375,21 +28424,25 @@ x La dilution est faible ⇄ La dilution est extrême
 = Inducteurs enzymatiques puissants ? ⇒ Rifampicine ; Carbamazépine ; Phénytoïne
 ~ Quels médicaments accélèrent le métabolisme des autres ?
 ~ CYP3A4 : quels inducteurs connaître ?
+~ Pilule rendue inefficace : quels médicaments accélèrent sa dégradation ?
 
 @ r61-rau-atypique
 = Sous quelles formes atypiques une RAU peut-elle se présenter ? ⇒ Confusion chez le sujet âgé ; Fuites par regorgement ; Rétention indolore sur vessie neurologique ; Douleur abdominale pseudo-chirurgicale
 ~ Rétention d’urine trompeuse : sous quels aspects ?
 ~ Vessie pleine sans envie d’uriner : comment cela se voit-il ?
+~ Globe vésical silencieux : sous quels masques se présente-t-il ?
 
 @ r61-rau-e3-cau1
 = Rétention aiguë d’urine : médicaments favorisants ? ⇒ Antidépresseurs tricycliques ; Morphiniques ; Antihistaminiques
 ~ Quels médicaments bloquent la vessie ?
 ~ Homme en rétention : quels traitements incriminer ?
+~ Rétention d’urine après une nouvelle ordonnance : quelles classes suspecter ?
 
 @ r61-rau-x2-aty1
 = Rétention aiguë d’urine : présentations trompeuses ? ⇒ Fuites par regorgement ; Agitation du sujet âgé ; Rétention indolore sous péridurale
 ~ RAU chez un aîné : quels tableaux déroutants ?
 ~ Quels signes cachent une rétention d’urine ?
+~ Rétention d’urine méconnue : quels signes déroutants doivent y faire penser ?
 
 @ lot-324-18
 = Acteurs et facteurs influençant l’automédication ? ⇒ Le pharmacien ; L’entourage ; La publicité grand public ; Internet
@@ -29193,6 +29246,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Évaluation d’une thérapeutique, médicamenteuse ou non : vrai ou faux ? ⇒ Essai randomisé contrôlé, même exigence
 ~ Prouver qu’un traitement marche : vrai ou faux ?
 ~ Évaluer un médicament ou une rééducation : vrai ou faux ?
+~ Essais de chirurgie, de psychothérapie ou de médicament : quelles règles ? Vrai ou faux ?
 
 @ lot-301-11
 = Polypose adénomateuse familiale : vrai ou faux ? ⇒ Mutation APC autosomique dominante, centaines d’adénomes, colectomie prophylactique
@@ -29233,11 +29287,13 @@ x La dilution est faible ⇄ La dilution est extrême
 = Adrénaline IV dans l’anaphylaxie : vrai ou faux ? ⇒ Titration par bolus de 0,05 à 0,1 mg ou perfusion, sous monitorage ; 1 mg si arrêt
 ~ Choc anaphylactique : adrénaline dans la veine ? Vrai ou faux ?
 ~ Voie IV de l’adrénaline : vrai ou faux ?
+~ Adrénaline par voie veineuse : pour qui, comment ? Vrai ou faux ?
 
 @ lot-301-08
 = Épidémiologie du cancer colorectal en France : vrai ou faux ? ⇒ ≈ 47 000 cas par an, 2e cause de décès par cancer, rectum ≈ un tiers
 ~ Cancer du côlon : chiffres français. Vrai ou faux ?
 ~ Fréquence du cancer colorectal : vrai ou faux ?
+~ Cancer colorectal : incidence, mortalité, siège, vrai ou faux ?
 
 @ lot-318-06
 = Vrai ou faux sur le traitement de la LLC ? ⇒ Pas de traitement au stade A
@@ -29552,6 +29608,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Médicament et rôle dans les interactions : appariez. ⇒ Appariement
 ~ Interactions : que fait chaque médicament ?
 ~ Relie chaque molécule à son rôle dans le métabolisme.
+~ Inducteur, inhibiteur ou substrat : comment classer ces médicaments ?
 
 @ r61-ccr-x2-pt1
 = Associer chaque stade T à l’atteinte pariétale. ⇒ Appariement
@@ -29612,6 +29669,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Associez chaque syndrome myéloprolifératif à son anomalie moléculaire caractéristique. ⇒ LMC → BCR-ABL
 ~ Myéloprolifératifs : quelle mutation pour chacun ?
 ~ Relie LMC, Vaquez et thrombocytémie à leur gène.
+~ Néoplasies myéloprolifératives : quel gène muté pour quelle maladie ?
 
 @ edn-327-01-v58
 = Associez chaque terme à sa définition. ⇒ Médecine intégrative → associe soins conventionnels et complémentaires validés
@@ -33672,6 +33730,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Que nébuliser contre le bronchospasme d’une anaphylaxie ?
 ~ Noisette, adrénaline faite, tension remontée, sibilants des deux côtés : quel aérosol ?
 - Ribavirine / Colistine / Tobramycine
+~ Anaphylaxie avec sibilants persistants : quel bronchodilatateur nébuliser ?
 
 @ r61-v71-338-13
 = Quel produit nébulise-t-on contre un œdème du larynx allergique ? ⇒ Adrénaline
@@ -33690,6 +33749,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel cancer de l’œsophage est lié à l’alcool et au tabac ?
 ~ Fumeur, buveur, dysphagie, tumeur à 25 cm des arcades dentaires : quel type ?
 - Carcinome à petites cellules / Schwannome / Métastase
+~ Dysphagie d’un fumeur alcoolique : quel type de tumeur attendre à la biopsie ?
 
 @ r61-v71-305-02
 = Quel état corporel favorise l’adénocarcinome de l’œsophage ? ⇒ Obésité abdominale
@@ -34045,6 +34105,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Que vérifier au doigt devant tout déficit neurologique brutal ?
 ~ Diabétique sous insuline, hémiparésie à jeun, sueurs : que mesurer d’abord ?
 - CRP / Potassium / Créatinine
+~ Hémiplégie brutale : quelle mesure immédiate au bout du doigt ?
 
 @ r61-v71-340-30
 = Comment débusquer une fibrillation atriale paroxystique après un AVC ? ⇒ Holter ECG long
@@ -34233,12 +34294,14 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Que montre l’IRM de diffusion quand le tissu est nécrosé ?
 ~ Main faible vingt minutes, tout est rentré, diffusion anormale : quelle lésion ?
 - Accident ischémique transitoire / Méningiome / Gliose
+~ Hypersignal de diffusion persistant : de quelle lésion s’agit-il ?
 
 @ r61-v71-340-35
 = Quel événement annonce souvent un AVC dans les 48 heures ? ⇒ Accident ischémique transitoire
 ~ Quel déficit bref sans lésion à l’IRM est une urgence ?
 ~ Parole perdue dix minutes au déjeuner, IRM normale : quel événement ?
 - Crise partielle / Syncope / Hypoglycémie
+~ Hémiparésie de quinze minutes sans séquelle à l’imagerie : comment nommer l’épisode ?
 
 @ r61-v71-340-36
 = Quel score additionne âge, pression, clinique, durée et diabète ? ⇒ ABCD2
@@ -34487,6 +34550,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel germe des angines peut aussi nécroser un fascia ?
 ~ Varicelle à J4, cuisse gonflée et violette, choc : quel germe ?
 - Enterococcus faecium / Bacteroides fragilis / Candida albicans
+~ Fasciite nécrosante d’un sujet sain : quelle bactérie toxinogène ?
 
 @ r61-v71-350-11
 = Fasciite probable : quel geste à la fois confirme et traite ? ⇒ Exploration chirurgicale
@@ -34505,6 +34569,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quelle région la gangrène de Fournier détruit-elle ?
 ~ Diabétique, abcès anal négligé, bourses noires qui crépitent : quelle région ?
 - Aisselle / Face / Plante du pied
+~ Gangrène de Fournier : quelle est la zone anatomique atteinte ?
 
 @ r61-v71-350-14
 = Fasciite excisée hier : à quand la reprise systématique ? ⇒ 24 à 48 heures
@@ -34957,12 +35022,14 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Que voit le patient dans la cuvette quand la tumeur envahit le trigone ?
 ~ PSA à 80, urines rosées depuis une semaine : quel mot écrire ?
 - Pyurie / Glycosurie / Oligurie
+~ Cancer prostatique évolué : quel signe rouge remarque-t-on dans les urines ?
 
 @ r61-v71-310-09
 = Anurie par envahissement du trigone : quel geste programmer en urgence ? ⇒ Dérivation urinaire
 ~ Que proposer devant deux reins dilatés et une vessie vide ?
 ~ Kaliémie à 6,5, vessie vide, cancer prostatique connu : quel geste ?
 - Ponction sus-pubienne / Lithotritie / Résection endoscopique
+~ Obstruction des deux uretères par une tumeur prostatique : que faire sans tarder ?
 
 @ r61-v71-310-10
 = Cancer prostatique et œdème d’un membre inférieur sans phlébite : qu’est-ce qui comprime ? ⇒ Adénopathies pelviennes
@@ -34987,6 +35054,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Une prostate normale au doigt écarte-t-elle un cancer ?
 ~ PSA à 9, toucher sans anomalie, il veut en rester là : a-t-il raison ?
 - Oui, si l’urine est claire / Oui, après contrôle annuel / Oui, sans antécédent familial
+~ Toucher rectal normal malgré un PSA haut : cela exclut-il un cancer ?
 
 @ r61-v71-310-14
 = Nodule prostatique dur, unilatéral, sans extension hors de la glande : quelle classe T ? ⇒ T2
@@ -35005,12 +35073,14 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Pourquoi demander une ostéodensitométrie sous agoniste de la LH-RH ?
 ~ Deux ans d’injections trimestrielles, chute légère, poignet cassé : quelle complication ?
 - Algodystrophie / Chondrocalcinose / Maladie de Paget
+~ Hormonothérapie de la prostate pendant des années : quel accident osseux redouter ?
 
 @ r61-v71-310-17
 = Métastases condensantes : quelle enzyme sérique reflète l’activité osseuse ? ⇒ Phosphatases alcalines
 ~ Prostate métastatique à l’os : quelle enzyme suit l’ostéoblastose ?
 ~ Douleurs de tout le squelette, PSA à 900, GGT normales : quelle enzyme monte ?
 - Créatine kinase / Amylase / Aldolase
+~ Ostéocondensation diffuse d’origine prostatique : quel marqueur sanguin s’élève ?
 
 @ r61-v71-310-18
 = Faux besoins et glaires chez un patient au cancer prostatique étendu : quel tableau ? ⇒ Syndrome rectal
@@ -35036,6 +35106,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quelle sensation au doigt distingue l’infection du cancer de la prostate ?
 ~ 39,5 °C, brûlures, jet faible, 45 ans : que trouve le doigt ?
 - Froide et nodulaire / Petite et ligneuse / Asymétrique et indolore
+~ Fièvre et troubles mictionnels : comment le doigt décrit-il la prostate ?
 
 @ r61-v71-310-22
 = PSA qui remonte, testostérone < 0,5 ng/mL : comment qualifier ce cancer prostatique ? ⇒ Résistant à la castration
@@ -35072,6 +35143,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel changement de silhouette annoncer avant une castration chimique ?
 ~ Un an d’injections, pantalon trop serré, moins de force : quel changement ?
 - Rétention d’eau isolée / Fonte du ventre / Hypertrophie des mollets
+~ Hormonothérapie de la prostate : que deviennent muscles et tour de taille ?
 
 @ r61-v71-310-28
 = Cancer prostatique disséminé au squelette : pourquoi les trois lignées sanguines chutent-elles ? ⇒ Envahissement de la moelle osseuse
@@ -35695,12 +35767,14 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel examen local montre l’envahissement médullaire avant de prélever ?
 ~ 15 ans, réaction en feu d’herbe du tibia : quel examen avant l’aiguille ?
 - Radiographie controlatérale / Doppler artériel / Densitométrie
+~ Tumeur osseuse avant biopsie : quelle imagerie du segment atteint ?
 
 @ r61-v71-307-16
 = Image agressive de l’os chez un lycéen : quel réseau contacter avant tout geste ? ⇒ RESOS et NETSARC
 ~ Quels réseaux organisent la RCP nationale des sarcomes ?
 ~ Radiologue inquiet, réaction périostée d’un tibia de 16 ans : quel réseau alerter ?
 - COREVIH et CeGIDD / SDIS et SAMU / CLAT et PMI
+~ Radiographie osseuse inquiétante à 14 ans : à qui adresser le dossier ?
 
 @ r61-v71-307-17
 = 13 ans, genou qui réveille chaque nuit depuis un mois : que demander d’abord ? ⇒ Radiographie de la zone douloureuse
@@ -35720,12 +35794,14 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Ostéosarcome, Ewing et chondrosarcome réunis : quel nombre annuel de cas en France ?
 ~ « C’est fréquent, docteur ? » demande la mère d’un garçon atteint d’Ewing : quel chiffre ?
 - ≈ 9 000 / ≈ 100 000 / ≈ 25 000
+~ Sarcomes osseux en France : quelle incidence annuelle approximative ?
 
 @ r61-v71-307-20
 = Lycéen de 17 ans, chimiothérapie longue : quelle structure adaptée à son âge ? ⇒ Équipe AJA
 ~ Qui accompagne scolarité, fertilité et projets d’un jeune atteint d’un cancer ?
 ~ 18 ans, bac en juin, tumeur du fémur : quelle structure solliciter ?
 - Maison des femmes / Crèche hospitalière / Équipe de liaison en addictologie
+~ Adolescent soigné pour un sarcome : quel dispositif dédié le soutient ?
 
 @ r61-v71-307-21
 = Garçon de 15 ans avant ifosfamide : quelle démarche au CECOS ? ⇒ Conserver son sperme
@@ -35759,6 +35835,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quelle survie nette annoncer pour une tumeur prostatique ?
 ~ Gleason 6 découvert à 70 ans, il pense mourir vite : quelle survie à cinq ans ?
 - ≈ 60 % / ≈ 35 % / ≈ 5 %
+~ Cancer de la prostate en France : quelle survie nette à cinq ans ?
 
 @ r61-v71-310-32
 = Père et deux frères atteints : à quel anniversaire proposer le premier PSA ? ⇒ 45 ans
@@ -35771,6 +35848,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quels hommes informer dès 45 ans sans même un antécédent familial ?
 ~ Guadeloupéen de 47 ans, aucun symptôme : quel facteur de risque présente-t-il ?
 - Bretonne / Slave / Chinoise
+~ Risque de cancer de la prostate : quelle origine géographique familiale compte ?
 
 @ r61-v71-310-34
 = Décès masculins par cancer : quelle place pour la prostate derrière poumon et côlon ? ⇒ Troisième
@@ -36208,6 +36286,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel antiagrégant prévient une toxémie récidivante ?
 ~ 10 SA, HELLP lors de la grossesse passée : quel comprimé quotidien ?
 - Progestérone / Magnésium / Clopidogrel
+~ Antécédent de prééclampsie précoce : quel médicament débuter avant 16 SA ?
 
 @ r61-v71-344-28
 = Acide acétylsalicylique chez une femme à risque vasculaire placentaire : quelle posologie ? ⇒ 100 à 160 mg le soir
@@ -36253,6 +36332,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quelle question fait basculer une jambe rouge vers le chirurgien ?
 ~ Diabétique, jambe rouge, douleur atroce : que chercher en tout premier ?
 - Voyage récent ? / Dernière vaccination ? / Profession debout ?
+~ Dermohypodermite aiguë : quelle première question se poser devant le malade ?
 
 @ r61-v71-350-20
 = Jambe rouge, zones grises et crépitation sous les doigts : quelle démarche ? ⇒ Avis chirurgical urgent
@@ -36266,6 +36346,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel diagnostic évite un antibiotique inutile après un hyménoptère ?
 ~ Moustique hier soir, mollet gonflé qui gratte, bonne humeur : quel diagnostic ?
 - Abcès / Gangrène / Maladie de Lyme
+~ Piqûre d’insecte, placard prurigineux sans fièvre : quel est ce phénomène ?
 
 @ r61-v71-350-22
 = Tennisman, sensation de coup de fouet dans la jambe : quel diagnostic ? ⇒ Rupture musculaire

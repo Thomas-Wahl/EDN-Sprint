@@ -3510,6 +3510,7 @@ x Une radiographie normale exclut une BPCO ⇄ Une radiographie normale est poss
 = Signes radiographiques de distension thoracique de la BPCO ? ⇒ Aplatissement des coupoles ; Élargissement des espaces intercostaux ; Hyperclarté des champs pulmonaires
 ~ BPCO : que montre la radio quand le poumon est trop gonflé ?
 ~ Radiographie d’un emphysème : quels signes ?
+~ Emphysème : quelles modifications visibles sur un cliché de face et de profil ?
 
 @ r61-bpco-s3-dd1
 = Exacerbation de BPCO : diagnostics différentiels à éliminer ? ⇒ Embolie pulmonaire ; Pneumothorax ; Insuffisance cardiaque gauche
@@ -4755,6 +4756,7 @@ x Les normes de l’adulte s’appliquent dès la naissance ⇄ Les normes chang
 = Situations justifiant une NFS en urgence ? ⇒ Fièvre sous antithyroïdien de synthèse ; Purpura cutanéomuqueux ; Fièvre sous chimiothérapie ; Pâleur avec dyspnée
 ~ Quand faut-il une NFS dans l’heure ?
 ~ Quels signes font demander une NFS sans attendre ?
+~ Numération sanguine : dans quels tableaux exiger le résultat le jour même ?
 
 @ r61-nfs-normes
 = Associe chaque paramètre de l’hémogramme adulte à sa valeur normale. ⇒ Hb ≥ 13 g/dL (H) ou 12 (F) ; VGM 80-100 fL ; PNN 1,5-7 G/L ; plaquettes 150-400 G/L
@@ -4783,6 +4785,7 @@ x Les normes de l’adulte s’appliquent dès la naissance ⇄ Les normes chang
 = Associer l’anomalie de l’hémogramme à l’orientation principale. ⇒ Appariement
 ~ NFS anormale : quel examen demander ensuite ?
 ~ Relie chaque anomalie sanguine à l’étape suivante.
+~ Hémogramme perturbé : quel bilan de deuxième ligne pour chaque profil ?
 
 @ r61-nfs-s2-enf1
 = Associer chaque âge au seuil d’anémie. ⇒ Appariement
@@ -5126,6 +5129,7 @@ x Des leucocytes à 8 G/L sont trop hauts ⇄ Des leucocytes à 8 G/L sont norma
 = Quels marqueurs biologiques signent une hémolyse ? ⇒ Haptoglobine effondrée ; LDH élevées ; Bilirubine libre élevée
 ~ Globules rouges détruits : que montre le sang ?
 ~ Prouver une hémolyse : quels résultats attendre ?
+~ Ictère et pâleur : quelles analyses prouvent la destruction des globules rouges ?
 
 @ r61-an-inflammatoire
 = Anémie normo- ou microcytaire, ferritine normale ou élevée, CRP élevée : diagnostic ? ⇒ Anémie inflammatoire
@@ -5392,6 +5396,7 @@ x Le contrôle au lit du malade est facultatif en urgence ⇄ Le contrôle au li
 = Associe chaque type d’anémie selon le VGM à sa cause typique. ⇒ Microcytaire : carence en fer ; macrocytaire : carence en B12 ; normocytaire : inflammation ou hémorragie aiguë
 ~ Taille des globules : quelle cause ?
 ~ Relie chaque type d’anémie à une cause.
+~ Micro, normo ou macrocytose : quelle étiologie attendre ?
 
 @ r61-an-w-arbre-macro
 = Anémie macrocytaire arégénérative : premiers dosages ? ⇒ Vitamine B12 et folates
@@ -7488,6 +7493,7 @@ x On attend la NFS pour injecter ⇄ On injecte avant tout résultat
 = Fibrinogène au-dessous duquel le risque hémorragique est majeur ? ⇒ 1 g/L
 ~ À partir de quelle baisse du fibrinogène craint-on une hémorragie grave ?
 ~ Hypofibrinogénémie : quel seuil est dangereux ?
+~ CIVD : au-dessous de quel fibrinogène le saignement devient-il très menaçant ?
 
 @ r61-hem-h3-civd1
 = CIVD : étiologies fréquentes ? ⇒ Leucémie aiguë promyélocytaire ; Mort fœtale in utero ; Sepsis
@@ -7623,6 +7629,7 @@ x On attend la NFS pour injecter ⇄ On injecte avant tout résultat
 = Hémorragie grave sous AVK : traitement immédiat ? ⇒ CCP et vitamine K
 ~ Patient sous warfarine qui fait un hématome cérébral : que perfuser ?
 ~ Comment annuler en urgence l’effet d’un AVK ?
+~ INR à 6 et hémorragie intracrânienne : quel traitement administrer ?
 
 @ r61-hem-v-citrate
 = Plaquettes à 40 G/L sur EDTA, aucun saignement : premier examen ? ⇒ Tube citraté
@@ -11602,6 +11609,7 @@ x Un scanner des surrénales est fait d’emblée ⇄ Le scanner des surrénales
 ~ IPS à {1,35-1,60} : que signifie-t-il ?
 ~ Diabétique, index cheville-bras trop haut : que conclure ?
 - Sténose iliaque serrée / Thrombose veineuse
+~ Index de pression systolique à 1,5 : que traduit ce résultat ?
 
 @ r61-artm-h-aaa1
 = Masse battante abdominale : manœuvre suggérant un anévrisme sous-rénal ? ⇒ Signe de De Bakey
@@ -11673,6 +11681,7 @@ x Le membre est surélevé et réchauffé activement ⇄ Le membre reste horizon
 = IPS cheville/bras et interprétation : appariez. ⇒ Appariement
 ~ IPS : que veut dire ce chiffre ?
 ~ Relie chaque IPS à son interprétation.
+~ Index de pression systolique : comment lire une valeur basse, normale ou haute ?
 
 @ r61-artm-p-isc2
 = Après revascularisation d’une ischémie aiguë : complication locale à guetter ? ⇒ Syndrome des loges
@@ -12993,6 +13002,7 @@ x Palper les pouls est inutile ⇄ Les pouls sont palpés aussi
 ~ Ulcère veineux propre qui stagne : que proposer ?
 ~ Compression bien faite, ulcère qui ne se ferme pas : quelle étape ?
 - Repos au lit strict / Antiseptiques au quotidien
+~ Plaie de jambe bourgeonnante qui n’épidermise plus : quel geste chirurgical simple ?
 
 @ r61-ulj-c3-necr1
 = Ulcère très douloureux, nécrotique, chez une femme âgée hypertendue : diagnostic ? ⇒ Angiodermite nécrotique
@@ -14548,6 +14558,7 @@ x Une radiographie normale élimine un infarctus ⇄ Une radiographie normale n�
 = Quels éléments comptent dans le score CHA2DS2-VA ? ⇒ Insuffisance cardiaque ; Hypertension artérielle ; Âge ≥ 65 ans ; Diabète ; Antécédent d’AVC ou d’AIT
 ~ Risque d’AVC dans la FA : quels critères donnent des points ?
 ~ Que compte-t-on pour décider d’anticoaguler une FA ?
+~ Fibrillation atriale et risque embolique : quels items additionne-t-on ?
 
 @ r61-fa-chadsvasc
 = Score qui évalue le risque thromboembolique de la FA non valvulaire ? ⇒ CHA2DS2-VA
@@ -14628,6 +14639,7 @@ x Une radiographie normale élimine un infarctus ⇄ Une radiographie normale n�
 = Score du risque hémorragique sous anticoagulant dans la FA ? ⇒ HAS-BLED
 ~ Quel score chiffre le danger de saigner sous anticoagulant dans une FA ?
 ~ FA anticoagulée : quel outil repère les facteurs de saignement à corriger ?
+~ Fibrillation atriale : quel score estime le risque de saignement ?
 
 @ r61-fa-i3-com1
 = Fibrillation atriale : comorbidités à traiter ? ⇒ Apnées du sommeil ; Obésité ; Consommation d’alcool
@@ -17118,6 +17130,7 @@ x Des sifflements prouvent un asthme ⇄ Des sifflements ne prouvent pas un asth
 = Péricardite aiguë sans critère de gravité : prise en charge ? ⇒ Traitement en ambulatoire ; Réévaluation à 1 semaine ; AINS et colchicine
 ~ Péricardite simple : que faire ?
 ~ Péricardite sans gravité : quelle prise en charge ?
+~ Douleur calmée assise, pas d’épanchement : que proposer pour cette péricardite ?
 
 @ r61-peric-d3-eti1
 = Péricardite aiguë : causes spécifiques à rechercher ? ⇒ Tuberculose ; Cancer ; Lupus systémique
@@ -17374,6 +17387,7 @@ x Des sifflements prouvent un asthme ⇄ Des sifflements ne prouvent pas un asth
 = Associer chaque trouble conductif à sa cause ⇒ Appariement
 ~ Cœur qui conduit mal : quelle cause pour quel bloc ?
 ~ Relie le terrain au trouble de conduction.
+~ Trouble de conduction : à quelle origine penser devant chaque tableau ?
 
 @ r61-bav-j-ex1
 = Syncopes rares, ECG et Holter normaux : examen pour documenter ? ⇒ Moniteur ECG implantable
@@ -17413,12 +17427,14 @@ x Des sifflements prouvent un asthme ⇄ Des sifflements ne prouvent pas un asth
 = Stimulateur cardiaque définitif indiqué, hors cause réversible ? ⇒ BAV complet ; BAV 2:1 infranodal ; Syndrome bradycardie-tachycardie symptomatique
 ~ Pacemaker définitif : pour quels troubles ?
 ~ Quelles situations justifient un stimulateur cardiaque ?
+~ Quels troubles de la conduction ou du rythme lent font implanter un stimulateur ?
 
 @ r61-bav-p-pm2
 = BAV complet sous bêtabloquant et hyperkaliémie : première étape ? ⇒ Corriger la cause réversible
 ~ BAV complet, potassium haut, bêtabloquant : que faire d’abord ?
 ~ Bloc complet peut-être passager : quelle première action ?
 - Pose d’un moniteur implantable / Cardioversion électrique
+~ Bloc complet et kaliémie à 7 mmol/L : que faire avant de parler d’implantation ?
 
 @ r61-bav-q-pac1
 = Syncope réflexe cardio-inhibitrice sévère récidivante : stimulateur possible après quel âge ? ⇒ 40 ans
@@ -17594,6 +17610,7 @@ x Un BAV complet est normal chez lui ⇄ Un BAV complet n’est jamais physiolog
 ~ Bloc de branche et syncope : quel intervalle anormal décide du pacemaker ?
 ~ Exploration du faisceau de His : quelle anomalie fait implanter ?
 - AH court / QT long
+~ Étude endocavitaire pour syncope : quelle mesure justifie un pacemaker ?
 
 @ r61-v70-236-01
 = BAV 1 : durée du PR ? ⇒ > 200 ms
@@ -18263,6 +18280,7 @@ x Il laisse des ulcères de pulpe ⇄ Les ulcères de pulpe orientent vers une m
 = Description et acrosyndrome : appariez. ⇒ Appariement
 ~ Couleur des mains : quel acrosyndrome ?
 ~ Relie chaque aspect des extrémités à son nom.
+~ Raynaud, acrocyanose, érythermalgie : à quoi ressemble chacun ?
 
 @ r61-acro-p-def2
 = Érythermalgie secondaire : cause à rechercher ? ⇒ Syndrome myéloprolifératif
@@ -20407,6 +20425,7 @@ x La dose pleine est donnée d’emblée ⇄ La dose est augmentée par paliers
 ~ Lévothyroxine : combien de temps reste-t-elle dans le sang ?
 ~ TSH contrôlée après 6 semaines : quelle demi-vie l’explique ?
 - Environ 12 heures / Environ 30 jours
+~ Une prise quotidienne de lévothyroxine suffit : en raison de quelle demi-vie ?
 
 @ r61-hypot-s3-wc1
 = Hypothyroïdie après surcharge iodée : mécanisme ? ⇒ Effet Wolff-Chaikoff
@@ -24761,6 +24780,7 @@ x La dépression est sans lien avec la coronaropathie ⇄ La dépression aggrave
 ~ Toxidermie avec éosinophilie : vrai ou faux ?
 + Le foie est souvent atteint ⇄ Le pancréas est souvent atteint
 + Une réactivation de HHV-6 est décrite ⇄ Une réactivation du VZV est la règle
+~ Hypersensibilité avec éosinophilie et signes généraux : quelles règles ? Vrai ou faux ?
 
 @ r61-eos-o3-dress1
 = Syndrome DRESS : vrai ou faux ? ⇒ Vrai/Faux
@@ -24768,6 +24788,7 @@ x La dépression est sans lien avec la coronaropathie ⇄ La dépression aggrave
 ~ Réaction médicamenteuse avec éosinophiles élevés : vrai ou faux ?
 + Des adénopathies sont fréquentes ⇄ Des bulles étendues sont fréquentes
 + L’allopurinol peut en être la cause ⇄ Le paracétamol en est la première cause
+~ Toxidermie grave à éosinophiles : clinique et évolution, vrai ou faux ?
 
 @ r61-eos-z2-dr1
 = DRESS : vrai ou faux ? ⇒ Vrai/Faux
@@ -24775,6 +24796,7 @@ x La dépression est sans lien avec la coronaropathie ⇄ La dépression aggrave
 ~ Carbamazépine, fièvre et adénopathies : vrai ou faux ?
 x Le médicament est repris à demi-dose ⇄ Le médicament est contre-indiqué à vie
 x Le délai est de 2 jours ⇄ Le délai est de 2 à 6 semaines
+~ Syndrome d’hypersensibilité à un antiépileptique : que savoir ? Vrai ou faux ?
 
 @ r61-ic-m3-bil1
 = Bilan d’une insuffisance cardiaque : vrai ou faux ? ⇒ Vrai/Faux
@@ -24900,6 +24922,7 @@ x L’enfant est le plus touché ⇄ L’adulte de 25 à 45 ans est le plus touc
 ~ QRS qui s’enroulent autour de la ligne : vrai ou faux ?
 + La bradycardie les favorise ⇄ La tachycardie les favorise
 + L’hypokaliémie est corrigée ⇄ L’hyperglycémie est corrigée
+~ Arythmie ventriculaire d’un QT allongé : tracé et traitement, vrai ou faux ?
 
 @ r61-bpco-j3-epi1
 = BPCO en France, fréquence et sous-diagnostic : vrai ou faux ? ⇒ Vrai/Faux
@@ -26066,12 +26089,14 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ DRESS peu sévère : que prescrire ?
 ~ Éruption du DRESS sans organe menacé : quel traitement ?
 - Ciclosporine orale / Antiviral IV / Photothérapie UVB
+~ DRESS limité à la peau : par quelle classe de topiques commencer ?
 
 @ r61-eos-s3-del1
 = DRESS : délai d’apparition après le début du médicament ? ⇒ 2 à 8 semaines
 ~ Combien de temps après le médicament survient un DRESS ?
 ~ DRESS : à quel moment après l’introduction du produit ?
 - 1 à 2 jours / 6 à 12 mois / Moins d’une heure
+~ Allopurinol débuté récemment : dans quelle fenêtre un DRESS peut-il apparaître ?
 
 @ edn-245-aldosterone
 = Pourquoi n’y a-t-il pas d’hyperkaliémie dans l’insuffisance corticotrope ? ⇒ L’aldostérone est préservée
@@ -26779,11 +26804,13 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Causes d’angor fonctionnel, sans sténose coronaire ? ⇒ Anémie ; Rétrécissement aortique ; Cardiomyopathie hypertrophique
 ~ Angor à coronaires saines : quelles causes ?
 ~ Quelles maladies privent le cœur d’oxygène sans sténose ?
+~ Ischémie d’effort et coronarographie normale : quelles maladies vérifier ?
 
 @ r61-dthx-n3-fct1
 = Angor d’effort sans sténose coronaire : causes fonctionnelles ? ⇒ Rétrécissement aortique serré ; Anémie sévère ; Cardiomyopathie hypertrophique ; Hyperthyroïdie
 ~ Douleur d’effort, coronaires normales : quels mécanismes ?
 ~ Angor fonctionnel : quelles étiologies vérifier ?
+~ Apport en oxygène insuffisant malgré des coronaires perméables : quelles causes ?
 
 @ r61-trpl-donneur-vivant
 = Conditions encadrant le don d’organe par un donneur vivant ? ⇒ Consentement devant le tribunal judiciaire ; Avis d’un comité d’experts ; Suivi médical à vie ; Don croisé possible
@@ -26807,6 +26834,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = DRESS : conduite à tenir ? ⇒ Arrêt du médicament suspect ; Recherche d’atteinte viscérale ; Déclaration de pharmacovigilance
 ~ DRESS confirmé : que faire ?
 ~ Suspicion de DRESS : quelles mesures prendre ?
+~ Fièvre, visage gonflé, éosinophiles à 3 G/L sous carbamazépine : quelles décisions ?
 
 @ edn-235-recidive
 = Quelles sont les principales complications d’une péricardite aiguë ? ⇒ Récidive ; Tamponnade ; Péricardite chronique constrictive ; Myopéricardite
@@ -26926,16 +26954,19 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Torsades de pointes : traitement ? ⇒ Sulfate de magnésium IV ; Correction de l’hypokaliémie ; Isoprénaline
 ~ Torsade de pointes : que donner ou faire ?
 ~ Quel traitement stoppe et prévient les torsades ?
+~ QT à 560 ms et salves de torsades : quels traitements ?
 
 @ r61-ekg-n3-hvd1
 = Hypertrophie ventriculaire droite : signes ECG ? ⇒ Déviation axiale droite ; Grande onde R en V1 ; Onde S profonde en V6 ; Onde P ample en DII
 ~ Gros ventricule droit : que montre l’ECG ?
 ~ HVD : quels critères électriques ?
+~ Hypertension pulmonaire ancienne : quelles modifications des QRS attendre ?
 
 @ r61-ekg-n3-tdp1
 = Torsades de pointes : mesures thérapeutiques ? ⇒ Sulfate de magnésium IV ; Correction de l’hypokaliémie ; Arrêt des médicaments allongeant le QT ; Entraînement électrosystolique
 ~ Torsades répétées sur QT long : quelles mesures ?
 ~ Scope avec torsades : que mettre en œuvre ?
+~ QT long et syncopes par arythmie ventriculaire : que faire au lit du malade ?
 
 @ r61-ivc-b3-mec1
 = Syndrome post-thrombotique : mécanismes ? ⇒ Obstruction résiduelle ; Destruction valvulaire
@@ -27854,6 +27885,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Angor sans sténose coronaire : relier chaque tableau à sa cause ⇒ Appariement
 ~ Angor à coronaires saines : quelle cause pour chaque tableau ?
 ~ Relie chaque patient angineux à sa cause extracoronaire ou spastique.
+~ Douleur d’effort sans lésion coronaire : quelle maladie derrière chaque tableau ?
 
 @ edn-245-stress
 = Associe chaque situation à l’adaptation de l’hydrocortisone. ⇒ Fièvre : doubler ou tripler ; vomissements : 100 mg IM ; chirurgie lourde : 100 mg IV puis 200 mg/24 h
@@ -27889,11 +27921,13 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Associe chaque cancer thyroïdien à sa caractéristique. ⇒ Papillaire : lymphatique ; vésiculaire : hématogène ; médullaire : calcitonine ; anaplasique : grave
 ~ Cancers de la thyroïde : quel trait pour chacun ?
 ~ Relie chaque type de cancer thyroïdien à sa particularité.
+~ Papillaire, vésiculaire, médullaire, anaplasique : que retenir de chacun ?
 
 @ edn-248-01-v58
 = Associez chaque notion à sa définition. ⇒ Sédentarité → position assise ou allongée éveillée
 ~ Sport et santé : que désigne chaque terme ?
 ~ Sédentarité, inactivité, condition physique : quelle différence ?
+~ Bouger, s’entraîner, rester assis : quelle définition pour chaque mot ?
 
 @ r61-ic-l-phy2
 = Système activé et traitement ciblé : appariez. ⇒ Appariement
@@ -28490,6 +28524,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Malabsorption du fer d’origine gastrique ou du grêle proximal ? ⇒ Estomac : achlorhydrie, gastrectomie ; grêle proximal : maladie cœliaque, bypass
 ~ Fer mal absorbé : à cause de l’estomac ou du grêle ?
 ~ Trie ces malabsorptions du fer : gastriques ou du grêle proximal.
+~ Ferritine basse sans saignement : est-ce l’estomac ou le duodénum ?
 
 @ edn-235-dressler
 = Classez chaque caractéristique : péricardite précoce ou syndrome de Dressler ? ⇒ Premiers jours de l’infarctus → précoce
@@ -28683,6 +28718,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Syndrome hyperosmolaire : ordonner le traitement ⇒ Ordre
 ~ Coma hyperosmolaire : quel traitement d’abord, puis lesquels ?
 ~ Ordonne la prise en charge d’un état hyperosmolaire diabétique.
+~ Glycémie à 45 mmol/L et déshydratation majeure : dans quel ordre agir ?
 
 @ r61-ic-l-phy1
 = Insuffisance cardiaque : enchaînement ? ⇒ Baisse du débit cardiaque
@@ -30548,6 +30584,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quelle hormone de synthèse remplace la thyroïde ?
 ~ Maladie de Hashimoto, TSH à 45, T4 effondrée : quel traitement ?
 - Carbimazole / Iodure / Tériparatide
+~ Hypothyroïdie avérée : quel médicament substitutif prescrit-on ?
 
 @ r61-v71-243-07
 = Homme de 70 kg sans thyroïde : quelle dose quotidienne de lévothyroxine ? ⇒ Environ 112 µg
@@ -32062,6 +32099,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel antidote extrait de poisson bloque l’héparine ?
 ~ Seringue réglée dix fois trop fort, saigne de partout : quel antidote ?
 - Fer / Danaparoïde / Acide tranexamique seul
+~ Surdosage en héparine standard et saignement : quel antagoniste injecter ?
 
 @ r61-v71-216-04
 = Que donne-t-on contre une hémorragie grave sous apixaban ? ⇒ CCP non activé
@@ -32866,6 +32904,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Que sent le doigt sur un purpura de vascularite à IgA ?
 ~ Garçon de 6 ans, taches des mollets, 320 G/L de plaquettes : que sentir ?
 - Froideur / Pulsation / Fluctuation
+~ Taches pourpres sans thrombopénie : quel caractère cherche la pulpe des doigts ?
 
 @ r61-v71-218-08
 = Hyperéosinophilie et troponine haute : quelle atteinte craindre ? ⇒ Myocardite à éosinophiles
@@ -33558,6 +33597,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Thrombopénie : sous quel chiffre une hémorragie survient-elle sans choc ?
 ~ Leucémie, ecchymoses apparues sans coup : au-dessous de quel chiffre s’y attendait-on ?
 - 200 G/L / 120 G/L / 70 G/L
+~ Plaquettes : sous quel nombre le saignement spontané devient-il à redouter ?
 
 @ r61-v71-216-09
 = À partir de quel ratio de TCA craint-on un saignement sans traumatisme ? ⇒ > 2 fois le témoin
@@ -33570,6 +33610,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quelle valeur de fibrinogène attend-on chez un sujet sain ?
 ~ Bilan avant césarienne, fibrinogène à 1 : à quelles valeurs le comparer ?
 - 0,01 à 0,1 g/L / 20 à 40 g/L / 5 à 9 g/L
+~ Fibrinogène d’un adulte bien portant : quelle fourchette ?
 
 @ r61-v71-216-11
 = Anti-IIa oral et hémorragie vitale : quel anticorps neutralise le médicament ? ⇒ Idarucizumab
@@ -33582,6 +33623,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel aspect des joues traduit une thrombopénie menaçante ?
 ~ Plaquettes à 4, cloques violettes en face des molaires : quelle lésion ?
 - Aphtes géants / Nodules jaunâtres / Muguet
+~ Purpura thrombopénique immunologique : que chercher dans la bouche ?
 
 @ r61-v71-216-13
 = Contre quelle molécule le Praxbind est-il efficace ? ⇒ Dabigatran
@@ -33711,12 +33753,14 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel trouble vasomoteur l’aspirine calme-t-elle en cas de thrombocytémie ?
 ~ Pieds rouges et cuisants la nuit, il les trempe dans l’eau : quel diagnostic ?
 - Livedo / Acrorhigose / Érysipèle
+~ Extrémités rouges et brûlantes à la chaleur : comment s’appelle ce trouble ?
 
 @ r61-v71-239-11
 = Quel acrosyndrome s’associe volontiers à la maigreur et à l’hyperhidrose ? ⇒ Acrocyanose
 ~ Mains violettes sans crise ni trouble trophique : quel acrosyndrome ?
 ~ Lycéenne mince, doigts froids et violets toute l’année, sans douleur : quel diagnostic ?
 - Acrorhigose / Ischémie digitale / Maladie de Buerger
+~ Mains froides, moites et violacées en permanence : quel acrosyndrome bénin ?
 
 @ r61-v71-239-12
 = Quelle hémopathie la NFS cherche-t-elle devant une érythermalgie ? ⇒ Syndrome myéloprolifératif
@@ -33735,6 +33779,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel profil dans le temps sépare l’acrocyanose du Raynaud ?
 ~ Ses mains sont violettes l’été comme l’hiver : quel rythme pour l’acrocyanose ?
 - Une semaine par mois / Après chaque repas / Surtout au réveil
+~ Acrocyanose : la couleur évolue-t-elle par crises ou autrement ?
 
 @ r61-v71-239-15
 = Phases syncopale, asphyxique puis hyperhémique : quelles couleurs des doigts ? ⇒ Blanc, bleu, rouge
@@ -33754,6 +33799,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ À quoi ressemblent des engelures ?
 ~ Fillette aux orteils gonflés, elle se gratte depuis la neige : quelles lésions ?
 - Nodules jaunâtres fermes / Macules dépigmentées / Vésicules en bouquet
+~ Pernions des doigts en hiver : à quoi ressemblent-ils ?
 
 @ r61-v71-229-12
 = Avant de piquer une veine : quelle solution sur une peau propre ? ⇒ Chlorhexidine alcoolique 2 %
@@ -34024,6 +34070,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Fièvre et taches : quelle lésion déclenche l’injection de ceftriaxone ?
 ~ 39,8 °C, tache noire de la cuisse grande comme une lentille : quel critère ?
 - En cocarde / Vésiculeux / Squameux
+~ Purpura fébrile : quel aspect d’un seul élément impose l’antibiotique immédiat ?
 
 @ r61-v71-203-31
 = Quelle classification va de I à IV selon la gêne à l’effort ? ⇒ NYHA
@@ -35084,6 +35131,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quelle place pour l’aspirine quand aucune artère n’a encore souffert ?
 ~ « Mon voisin prend de l’aspirine pour son cœur » : place chez un sujet sain ?
 - Obligatoire après 50 ans / Réservée aux femmes / Systématique si fumeur
+~ Homme sain de 60 ans : quelle place pour l’aspirine préventive ?
 
 @ r61-v71-222-22
 = Salière, pain, charcuterie : quel plafond quotidien fixe l’OMS ? ⇒ 5 g
@@ -35285,6 +35333,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel bêtabloquant non sélectif réduit la transformation de T4 en T3 ?
 ~ FC à 160, tremblements, thyroïde volumineuse : quel bêtabloquant abaisse aussi la T3 ?
 - Nébivolol / Sotalol / Acébutolol
+~ Crise thyrotoxique : quel bêtabloquant choisir de préférence ?
 
 @ r61-v71-242-08
 = Fièvre, conscience, cœur et digestif cotés dans l’hyperthyroïdie grave : quel score ? ⇒ Burch et Wartofsky
@@ -35329,12 +35378,14 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quelle anémie se définit par des anticorps fixés sur les hématies du patient ?
 ~ Lupique pâle et ictérique, LDH à 3 N : quel diagnostic évoquer ?
 - Drépanocytose / Thalassémie / Érythroblastopénie
+~ Coombs direct positif, haptoglobine effondrée : quelle maladie du sang ?
 
 @ r61-v71-213-46
 = DFG à 18 mL/min, hémoglobine à 9 g/dL, fer normal : quel mécanisme ? ⇒ Défaut d’érythropoïétine
 ~ Quel manque hormonal explique la pâleur du dialysé ?
 ~ Polykystose, créatinine à 350, VGM à 90, réticulocytes bas : quel mécanisme ?
 - Hypersplénisme / Saignement digestif / Excès d’hepcidine
+~ Anémie d’une insuffisance rénale chronique : par quel mécanisme principal ?
 
 @ r61-v71-213-47
 = Hémolyse à IgG chaudes : par quel traitement commencer ? ⇒ Corticothérapie
@@ -35353,6 +35404,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel nombre absolu de réticulocytes traduit une réponse médullaire ?
 ~ Réticulocytes à 240 G/L trois jours après une hémorragie : quel seuil est franchi ?
 - 80 G/L / 300 G/L / 10 G/L
+~ Régénératif ou non : à partir de quelle valeur de réticulocytes trancher ?
 
 @ r61-v71-213-50
 = Règles abondantes, hémoglobine à 9, VGM à 68 : quelle cause ? ⇒ Carence martiale
@@ -35396,6 +35448,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quelle voie évite l’absorption iléale au début d’une maladie de Biermer ?
 ~ Paresthésies et anticorps anti-facteur intrinsèque : comment donner la cobalamine ?
 - Sublinguale à faible dose / Oculaire / Intrathécale
+~ Maladie de Biermer : par quelle voie injecter la vitamine B12 ?
 
 @ r61-v71-213-57
 = Splénomégalie familiale, billes sans centre clair au frottis : quel test confirme ? ⇒ Test à l’EMA
@@ -35507,12 +35560,14 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Avec quels objets du quotidien le patient estime-t-il son hémoptysie ?
 ~ « J’ai perdu beaucoup de sang, docteur » : quelles unités lui proposer ?
 - Mouchoirs, draps, serviettes / Pas, coudées, pouces / Tasses, pichets, cruches
+~ Interrogatoire devant une hémoptysie : comment faire chiffrer la quantité ?
 
 @ r61-v71-205-15
 = Fistule trachéo-artérielle : quel adjectif pour le petit saignement précurseur ? ⇒ Sentinelle
 ~ Comment appelle-t-on l’hémoptysie minime qui annonce un saignement foudroyant ?
 ~ Trachéotomisé depuis 10 jours, un filet de sang ce matin : quel type d’hémoptysie craindre ?
 - Factice / Cyclique / Intermittente
+~ Canule de trachéotomie et saignement discret avant le cataclysme : quel qualificatif ?
 
 @ r61-v71-205-16
 = Embolisation bronchique urgente : quel bilan de sang réserver aux culots ? ⇒ Groupage et RAI
@@ -35533,6 +35588,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel anévrisme naît au contact d’une caverne du sommet ?
 ~ Ancien tuberculeux, sang rouge à flots, caverne au scanner : quelle lésion ?
 - Varice de Dieulafoy / Hématome de Morel-Lavallée / Angiome de Sturge
+~ Séquelle de tuberculose et hémoptysie massive : quelle anomalie vasculaire suspecter ?
 
 @ r61-v71-219-18
 = Ferritine élevée avec fer sérique bas : quelle cause ? ⇒ Inflammation
@@ -35632,6 +35688,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quelle toxidermie tardive gonfle le visage et les ganglions ?
 ~ Carbamazépine depuis cinq semaines, visage bouffi, cytolyse : quelle toxidermie ?
 - Vascularite leucocytoclasique / Pustulose exanthématique / Lichen plan
+~ Allopurinol, fièvre, adénopathies, éosinophiles élevés : quel acronyme ?
 
 @ r61-v71-218-10
 = DRESS modéré, foie et rein intacts : quel traitement local ? ⇒ Dermocorticoïdes forts
@@ -35923,6 +35980,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quelle anémie se confirme par les cassures chromosomiques provoquées ?
 ~ Taches café au lait, petite taille, pouces absents, cytopénies : quelle anémie ?
 - Anémie de Minkowski / Anémie de Lederer / Anémie sidéroblastique
+~ Pancytopénie d’un enfant malformé aux chromosomes fragiles : quelle maladie génétique ?
 
 @ r61-v71-213-71
 = Drépanocytose suspectée chez un enfant : quel examen confirme ? ⇒ Électrophorèse de l’hémoglobine

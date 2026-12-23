@@ -3592,12 +3592,14 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Pourquoi un essai compte-t-il plus qu’un autre dans l’effet combiné ?
 ~ Essai de 10 000 patients et essai de 80 : qu’est-ce qui fixe leur influence ?
 - De son financeur / De la langue / Du nombre d’auteurs
+~ Taille du carré d’une étude sur un forest plot : de quoi dépend-elle ?
 
 @ r61-v71-lca-31
 = Forest plot : le losange touche la ligne de nullité. Que conclure ? ⇒ Effet global non significatif
 ~ Losange posé en partie sur le trait vertical : quel message ?
 ~ Risque relatif combiné 0,93, IC de 0,85 à 1,02 : que conclure ?
 - Traitements équivalents / Essais mal choisis / Bénéfice certain
+~ L’intervalle du résultat combiné contient 1 : comment conclure ?
 
 @ r61-v71-lca-32
 = Funnel plot asymétrique : quelles études manquent probablement ? ⇒ Petites études négatives
@@ -3616,6 +3618,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Que dit un I² nul des études regroupées ?
 ~ Quatre essais aux résultats voisins, I² = 0 % : que conclure ?
 - Effectif insuffisant prouvé / Traitement inefficace / Synthèse impossible
+~ Études regroupées très concordantes, I² au plancher : quelle lecture ?
 
 @ r61-v71-lca-35
 = Revue « parapluie » : que synthétise-t-elle ? ⇒ Des revues systématiques
@@ -3646,12 +3649,14 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Preuve issue d’essais tirés au sort : à quel échelon commence-t-elle ?
 ~ Trois essais randomisés à noter avec GRADE : de quel échelon partir ?
 - Intermédiaire / Indéterminé / Nul
+~ Avant toute dégradation, comment GRADE cote-t-il un corpus d’essais randomisés ?
 
 @ r61-v71-lca-40
 = GRADE : combien de niveaux de certitude ? ⇒ Quatre
 ~ Combien d’échelons compte l’échelle de confiance de GRADE ?
 ~ Tableau de synthèse avec des ronds pleins et vides : combien d’échelons possibles ?
 - Cinq / Sept / Six
+~ De « très faible » à « élevé » : combien de degrés prévoit GRADE ?
 
 @ r61-v71-lca-41
 = Recommandation « forte » : que feraient les patients informés ? ⇒ La plupart l’accepteraient
@@ -3688,6 +3693,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Combien traiter quand le risque passe de 8 à 6 % ?
 ~ Huit AVC pour cent patients, six avec le médicament : combien traiter pour en éviter un ?
 - 75 / 100 / 200
+~ Réduction absolue du risque de 2 % : quel nombre de sujets à traiter ?
 
 @ r61-v71-lca-47
 = Réduction absolue du risque de 0,5 % : quel NNT ? ⇒ 200
@@ -3731,18 +3737,21 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Quel dessin rend un petit risque compréhensible ?
 ~ Patient peu à l’aise avec les chiffres, risque de 4 % : que lui montrer ?
 - Un odds ratio / Un funnel plot / Un tableau de régression
+~ Décision partagée : quelle image traduit le mieux un risque de 4 % ?
 
 @ r61-v71-lca-54
 = Conclusion d’une cohorte : quel verbe employer ? ⇒ « Est associé à »
 ~ Café et longévité dans une cohorte : quelle formule honnête écrire ?
 ~ Les gros marcheurs vivent plus longtemps dans l’étude : comment le formuler ?
 - « Garantit » / « Empêche » / « Cause »
+~ Observation sans tirage au sort : quelle formule ne prétend pas à la causalité ?
 
 @ r61-v71-lca-55
 = NNT de 10 pour un décès, NNH de 200 pour une nausée : quelle balance ? ⇒ Favorable
 ~ Un décès évité sur dix, une nausée de plus sur deux cents : que penser ?
 ~ Traitement sauvant un patient sur dix, rares nausées : quel avis donner ?
 - Dangereuse / Inconnue / Équilibrée
+~ Grand bénéfice, effets indésirables rares et bénins : comment juger la balance ?
 
 @ r61-v71-lca-56
 = Rapporter un risque relatif : que préciser toujours ? ⇒ Son intervalle de confiance
@@ -4916,6 +4925,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Quel pourcentage accompagne le bas d’un forest plot ?
 ~ Douze essais aux résultats éparpillés : quel chiffre résume cette dispersion ?
 - Écart-type / Bêta / Alpha de Cronbach
+~ Méta-analyse : quel indice chiffre la part de variabilité entre études ?
 
 @ r61-v71-lca-226
 = Essais menés à des doses et chez des patients variés : quel modèle de méta-analyse ? ⇒ Modèle à effets aléatoires
@@ -4946,6 +4956,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Que vérifie-t-on en comparant un résultat aux publications précédentes ?
 ~ Discussion : « nos données rejoignent celles de cinq équipes ». Quel argument ?
 - Consentement éclairé / Double lecture / Biais d’attrition
+~ Résultat retrouvé par d’autres équipes ailleurs : quel critère est satisfait ?
 
 @ r61-v71-lca-231
 = Quelle phrase dit le mieux un bénéfice à un patient ? ⇒ 2 AVC évités sur 100
@@ -4971,6 +4982,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Que reprocher à qui étend un résultat à des patients non étudiés ?
 ~ Essai chez l’adulte, publicité visant l’enfant : quel reproche ?
 - Aveugle rompu / Fraude des données / Double publication
+~ Conclusion étendue à une population absente de l’essai : quelle erreur ?
 
 @ r61-v71-lca-235
 = Dépistage par scanner thoracique : quel critère prouve son utilité ? ⇒ Mortalité spécifique
@@ -4997,6 +5009,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Un écart minuscule mais très significatif : que vaut-il pour le patient ?
 ~ Antitussif qui raccourcit la toux de deux heures, p = 0,002 : que dire de l’effet ?
 - Définitivement prouvé et utile / Non mesurable / Dangereux
+~ Différence statistiquement significative, sans bénéfice ressenti : comment qualifier l’effet ?
 
 @ r61-v71-lca-239
 = « Dormir peu rend obèse », étude menée un seul jour : quelle erreur ? ⇒ Association prise pour cause
@@ -5017,6 +5030,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Que dire de l’hétérogénéité quand I² approche 90 % ?
 ~ Cinq essais favorables, quatre défavorables, I² de 85 % : quelle hétérogénéité ?
 - Absente / Négligeable / Incalculable
+~ Études de sens opposé dans une méta-analyse : comment juger l’hétérogénéité ?
 
 @ r61-v71-lca-242
 = Effet variable selon la dose dans douze essais : quelle analyse le montre ? ⇒ Méta-régression
@@ -5029,18 +5043,21 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Que signifie le sigle AE dans un texte de la HAS ?
 ~ Conduite sans aucune étude disponible, votée par un groupe : quelle base ?
 - Analyse de décision / Registre national / Étude pivot
+~ Recommandation gradée sans essai ni cohorte : quel en est le fondement ?
 
 @ r61-v71-lca-244
 = Protocole d’hôpital universitaire appliqué en maison de santé : que vérifier ? ⇒ Transposabilité
 ~ Que faut-il questionner quand l’essai vient d’un centre très spécialisé ?
 ~ Chirurgie testée par trois experts mondiaux, votre bloc en fait deux par an : que vérifier ?
 - Impact factor / Langue de publication / Âge des auteurs
+~ Résultats obtenus en centre expert : que vérifier avant de changer sa pratique ?
 
 @ r61-v71-lca-245
 = « Moitié moins de cancers », 2 cas au lieu de 4 pour dix mille : que cache-t-on ? ⇒ Le risque absolu
 ~ Que cache une réduction relative annoncée seule ?
 ~ « − 50 % » en gros titre, événement rarissime : quelle donnée réclamer ?
 - Le grade de l’auteur / La couleur du placebo / Le nombre de pages
+~ Publicité ne donnant qu’un pourcentage de réduction : quel chiffre manque au lecteur ?
 
 @ r61-v71-lca-246
 = Âge moyen de 61 et 63 ans après tirage au sort : d’où vient l’écart ? ⇒ Du hasard
@@ -5059,12 +5076,14 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Quelle unité multiplie les années de vie par leur qualité ?
 ~ « 40 000 € par … gagné », avis de la HAS : quelle unité ?
 - EVA / SMR / PMSI
+~ Évaluation médico-économique coût-utilité : en quoi compte-t-on le bénéfice ?
 
 @ r61-v71-lca-249
 = 8 cas pour mille personnes-années : que mesure-t-on ? ⇒ Un taux d’incidence
 ~ Quelle mesure a du temps à son dénominateur ?
 ~ Cohorte aux suivis inégaux, cas rapportés aux années vécues : quelle mesure ?
 - Une proportion / Un taux d’attaque / Un ratio standardisé
+~ Nouveaux cas rapportés à un cumul de temps de suivi : quel indicateur ?
 
 @ r61-v71-lca-250
 = Deux événements de plus et p dépasse 0,05 : quel indice est bas ? ⇒ Indice de fragilité
@@ -5162,6 +5181,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Que donne un risque de 10 % multiplié par 1,5 ?
 ~ Risque de 30 % divisé par deux par un vaccin : quel risque restant ?
 - 3 % / 8,5 % / 60 %
+~ Risque de 5 % et risque relatif de 3 : combien chez les exposés ?
 
 @ r61-v71-lca-266
 = Risque de base de 4 %, réduit d’un quart : quel NNT ? ⇒ 100
@@ -5180,6 +5200,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Quelle limite interdit de conclure à une cause dans une cohorte ?
 ~ Buveurs de thé vivant plus longtemps, ajusté sur l’âge et le tabac : quelle limite demeure ?
 - Biais de publication / Placebo absent / Suivi trop long
+~ Étude observationnelle bien ajustée : quelle réserve garder malgré tout ?
 
 @ r61-v71-lca-269
 = NNT de 25 pour un infarctus, NNH de 500 pour un saignement mineur : quelle balance ? ⇒ Favorable
@@ -5760,6 +5781,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ NNH trois fois plus petit que le NNT : que dire du traitement ?
 ~ Aspirine chez un sujet à faible risque : peu d’infarctus évités, saignements plus nombreux. Conclusion ?
 - Puissance insuffisante / Bénéfice certain / Risque nul
+~ Plus de patients lésés que de patients aidés : quel jugement sur le traitement ?
 
 @ r61-v71-lca-355
 = Essai de 12 000 patients parmi dix petits : quelle place dans la méta-analyse ? ⇒ Étude de poids élevé
@@ -5787,18 +5809,21 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Déséquilibre minime au tableau 1 après un tirage au sort caché : quelle origine ?
 ~ Essai de 60 patients, plus de diabétiques dans un bras : comment l’expliquer ?
 - Erreur de mesure / Biais de publication / Levée de l’aveugle
+~ Groupes tirés au sort légèrement déséquilibrés : quelle explication ?
 
 @ r61-v71-lca-359
 = Quelles deux dimensions réunit une analyse coût-utilité ? ⇒ Durée et qualité de vie
 ~ Que pèse-t-on pour comparer dialyse et greffe en économie de la santé ?
 ~ Gagner quatre ans mais alité : quelles dimensions l’économiste combine-t-il ?
 - Prix et volume / Poids et taille / Incidence et prévalence
+~ Le QALY : quelles deux composantes réunit-il en un seul chiffre ?
 
 @ r61-v71-lca-360
 = Thème récent et flou : que permet d’abord un inventaire large des études ? ⇒ Cartographier les connaissances
 ~ À quoi sert une revue qui ne juge pas la qualité des études ?
 ~ Santé et réalité virtuelle : 300 articles classés par thème. Quel but ?
 - Classer les revues / Départager deux traitements / Recruter des patients
+~ Scoping review : quel est son objectif ?
 
 @ r61-v71-lca-361
 = Une seule base consultée pour gagner du temps : que perd la revue ? ⇒ L’exhaustivité
@@ -5825,6 +5850,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Par quelle méthode passe-t-on de « élevé » à « faible » selon les défauts ?
 ~ Panel de recommandation, essais discordants, « certitude modérée » : quelle méthode ?
 - CARE / QUADAS / ARRIVE
+~ Noter la confiance dans un ensemble de preuves : quel système international ?
 
 @ r61-v71-lca-365
 = Preuves incertaines : que fait le médecin face au patient ? ⇒ Décider avec lui
@@ -5882,6 +5908,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Que publier quand la question est trop large pour une méta-analyse ?
 ~ Télésoin et diabète, 180 articles très divers, aucun chiffre commun : quelle synthèse ?
 - Étude cas-témoins / Audit clinique / Registre
+~ Question large, études disparates : quelle synthèse choisir ?
 
 @ r61-v71-lca-374
 = Que signale une petite barre verticale sur une courbe de survie ? ⇒ Patient vivant aux dernières nouvelles

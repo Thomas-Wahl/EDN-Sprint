@@ -1860,6 +1860,7 @@ x Refuser à cause de l’origine est permis en libéral ⇄ Refuser à cause de
 ~ Coma sans espoir : à qui revient la décision d’arrêter ?
 ~ Arrêt des soins d’un patient inconscient : qui tranche ?
 - Le directeur de l’hôpital / Le comité d’éthique
+~ Malade incapable de s’exprimer : qui signe l’arrêt des thérapeutiques ?
 
 @ r61-ethi-o-rech1
 = Texte de référence : apport ? ⇒ Appariement
@@ -1886,6 +1887,7 @@ x Elle décide à la place du patient conscient ⇄ Elle témoigne de la volont�
 = Associer chaque mesure de protection à sa durée initiale maximale. ⇒ Appariement
 ~ Protection juridique : combien de temps au maximum la première fois ?
 ~ Relie chaque mesure de protection à sa durée.
+~ Sauvegarde, curatelle, tutelle : quelle durée le juge peut-il fixer au départ ?
 
 @ r61-ethi-t-bio1
 = Bioéthique : CCNE, lois et Agence de la biomédecine ? ⇒ Évaluer
@@ -1942,6 +1944,7 @@ x Le CCNE vote les lois ⇄ Le Parlement vote les lois
 ~ Le patient dit non : que sais-tu de la conduite du médecin ?
 ~ Refus d’un traitement : vrai ou faux ?
 + Le médecin explique les conséquences du refus ⇄ Le médecin rompt la prise en charge
+~ Patient lucide opposé au traitement : que peut-on, que doit-on faire ? Vrai ou faux ?
 
 @ r61-v70-009-01
 = Combien de principes compte l’éthique de Beauchamp et Childress ? ⇒ 4
@@ -2097,6 +2100,7 @@ x Le CCNE vote les lois ⇄ Le Parlement vote les lois
 ~ Suture chez un petit terrorisé : que proposer au lieu de le tenir ?
 ~ Prélèvement impossible sans forcer l’enfant : quelle autre solution ?
 - Punition après le geste / Morphine à forte dose / Report sans explication
+~ Enfant agité avant une suture : que proposer pour ne pas le maintenir de force ?
 
 @ r61-v69-011-02
 = Toucher vaginal d’apprentissage sous anesthésie générale : quelle condition ? ⇒ Accord de la patiente avant
@@ -2146,12 +2150,14 @@ x Le CCNE vote les lois ⇄ Le Parlement vote les lois
 ~ Mari qui répond pour sa femme : quelle condition d’entretien créer ?
 ~ Quelle organisation facilite la révélation de violences ?
 - Convoquer les voisins / Appeler l’employeur / Faire signer un papier
+~ Repérer des violences conjugales : comment organiser l’entretien ?
 
 @ r61-v70-011-08
 = Victime qui raconte des violences : quelle première parole ? ⇒ « Je vous crois »
 ~ Patiente qui révèle des coups : quelle phrase dire en premier ?
 ~ Quelle réponse soutient une victime qui se confie ?
 - « Portez plainte d’abord » / « Il va changer » / « Parlez-en ensemble »
+~ Femme battue qui parle enfin : que lui répondre d’emblée ?
 
 @ r61-v70-011-09
 = Personne âgée dépendante : quel signe évoque une négligence ? ⇒ Dénutrition et escarres
@@ -2164,6 +2170,7 @@ x Le CCNE vote les lois ⇄ Le Parlement vote les lois
 ~ Voisin inquiet pour une dame âgée frappée : quelle ligne d’écoute ?
 ~ Quelle ligne nationale concerne les maltraitances du grand âge ?
 - 116 117 / 3114 / 3919
+~ Résident d’EHPAD malmené : quel numéro national composer ?
 
 @ r61-v70-011-11
 = Cycle des violences conjugales : quelle phase suit l’agression ? ⇒ Justification
@@ -2182,30 +2189,35 @@ x Le CCNE vote les lois ⇄ Le Parlement vote les lois
 ~ Avant de poser un spéculum : quelle étape orale ?
 ~ Quel préalable est indispensable à un examen intime ?
 - Le silence / Un antalgique / Une photographie
+~ Toucher vaginal ou spéculum : que demander juste avant ?
 
 @ r61-v70-011-14
 = Examen gynécologique sans symptôme avant une première pilule : est-il obligatoire ? ⇒ Non, tension et entretien suffisent
 ~ Jeune fille demandant la pilule : examen vaginal nécessaire ?
 ~ Prescrire une contraception exige-t-il un toucher vaginal ?
 - Oui, avant 18 ans / Non, sauf la nuit / Oui, à chaque renouvellement
+~ Contraception orale à 17 ans, aucune plainte : faut-il un examen gynécologique ?
 
 @ r61-v70-011-15
 = Soin douloureux prévu : quand donner l’antalgique ? ⇒ Avant le geste
 ~ Pansement d’escarre douloureux : à quel moment calmer ?
 ~ Quel moment d’administration prévient la douleur induite ?
 - Le lendemain / À la sortie / Uniquement la nuit
+~ Douleur provoquée par un pansement : quand prendre la morphine orale ?
 
 @ r61-v70-011-16
 = Crème anesthésiante chez l’enfant : quel délai avant la ponction ? ⇒ 1 heure
 ~ Prise de sang d’un enfant : quand poser l’EMLA ?
 ~ Quel délai d’action pour un patch de lidocaïne-prilocaïne ?
 - 30 secondes / 12 heures / 10 minutes
+~ Patch anesthésiant avant une piqûre : combien de temps à l’avance le coller ?
 
 @ r61-v70-011-17
 = Parler au-dessus du patient comme s’il était absent : quelle atteinte ? ⇒ À la dignité
 ~ Visite où l’on commente le malade devant lui : à quoi porte-t-on atteinte ?
 ~ Quelle valeur est touchée quand on ignore la personne soignée ?
 - Au budget / À l’hygiène / À la prescription
+~ Tutoyer, infantiliser, ignorer un malade alité : à quoi porte-t-on atteinte ?
 
 @ r61-v70-011-18
 = Peut-on parler de maltraitance sans intention de nuire ? ⇒ Oui, négligences comprises
@@ -2218,6 +2230,7 @@ x Le CCNE vote les lois ⇄ Le Parlement vote les lois
 ~ Aide à la toilette au lit : comment préserver la pudeur ?
 ~ Quelles précautions respectent l’intimité pendant un soin d’hygiène ?
 - Laver à l’eau froide / Supprimer la toilette / Laisser la famille la faire
+~ Bassin ou toilette en chambre double : quels gestes protègent l’intimité ?
 
 @ r61-v70-011-20
 = Enfant immobilisé de force pour un soin : quelle conséquence à long terme ? ⇒ Phobie des soins
@@ -2279,6 +2292,7 @@ x Le CCNE vote les lois ⇄ Le Parlement vote les lois
 ~ Quel numéro d’urgence peut être joint par écrit ?
 ~ Agresseur dans la pièce : à quel numéro envoyer un SMS ?
 - 112 / 17 / 3977
+~ Alerter la police ou le SAMU sans parler : quel numéro ?
 
 @ r61-v70-011-30
 = Questionnaire court de repérage des violences dans le couple : lequel ? ⇒ WAST
@@ -2780,6 +2794,7 @@ x Poser la question choque la plupart des femmes ⇄ La question est en généra
 = Associez le numéro à son usage. ⇒ 17 : police en urgence
 ~ Numéros d’urgence et d’aide : relie chacun à son rôle.
 ~ Quel numéro pour quel besoin ?
+~ Danger, écoute, enfance : quel numéro composer dans chaque situation ?
 
 @ r61-vio-x-dp3
 = Victime de violences conjugales : rôle du médecin ? ⇒ Évaluer le danger ; Élaborer un scénario de protection ; Orienter vers une unité médico-judiciaire
@@ -3203,6 +3218,7 @@ x Une ancienne relation consentie vaut accord ⇄ Chaque rapport demande un acco
 = Associe chaque victime à la règle de signalement ⇒ Mineur : signalement sans accord
 ~ Victime de violence sexuelle : faut-il son accord pour signaler ?
 ~ Relie chaque victime à la bonne règle.
+~ Agression sexuelle : selon l’âge et l’état de la victime, quelle règle de signalement ?
 
 @ r61-vsx-msf
 = Associe chaque type de mutilation (OMS) à sa description ⇒ Type III : infibulation
@@ -4195,6 +4211,7 @@ x Mieux vaut interroger la femme devant son conjoint ⇄ La femme se reçoit seu
 = Associez chaque mécanisme de défense à son expression. ⇒ Déni → ignore le diagnostic annoncé
 ~ Annonce de maladie grave : relie chaque défense psychique à sa manifestation.
 ~ Mécanismes de défense du patient : apparie nom et exemple.
+~ Malade en fin de vie : quelle attitude traduit quel mécanisme psychique ?
 
 @ r61-mort-existentiel
 = Accompagner un patient face à l’horizon de la mort ? ⇒ Écoute active ; Exploration d’une demande de mort ; Proposer de rédiger des directives anticipées
@@ -7135,6 +7152,7 @@ x Une échographie normale élimine la GEU ⇄ Une échographie normale n’éli
 ~ Retard de règles puis saignements : premier dosage ?
 ~ Saignement génital après aménorrhée : quel examen en premier ?
 - TSH / FSH et œstradiol
+~ Saignement après un retard de règles : quel dosage prescrire avant l’échographie ?
 
 @ r61-gu-z2-mtx1
 = GEU sous méthotrexate : critères de suivi, vrai ou faux ? ⇒ Vrai/Faux
@@ -7196,6 +7214,7 @@ x Une échographie normale élimine la GEU ⇄ Une échographie normale n’éli
 ~ GEU : quel résultat décide d’une injection d’anti-D ?
 ~ Quel examen sanguin guide la prévention de l’allo-immunisation dans une GEU ?
 - TSH / CRP / Glycémie
+~ Grossesse extra-utérine opérée ce soir : quelle analyse sanguine vérifier pour l’avenir ?
 
 @ r61-v70-025-10
 = hCG en plateau à 48 h, utérus vide : quelle hypothèse prime ? ⇒ GEU
@@ -7274,12 +7293,14 @@ x Une échographie normale élimine la GEU ⇄ Une échographie normale n’éli
 ~ Échographie endovaginale sans sac visible : quel seuil d’hCG fait craindre une GEU ?
 ~ Quel seuil rend anormale l’absence de sac intra-utérin ?
 - 200 UI/L / 50 000 UI/L / 500 000 UI/L
+~ Cavité utérine vide : à partir de combien d’hCG suspecter une grossesse extra-utérine ?
 
 @ r61-v70-025-23
 = Grossesse de localisation inconnue : quand répéter l’hCG ? ⇒ À 48 heures
 ~ hCG à 600 et échographie normale : quel délai avant le second dosage ?
 ~ Quel intervalle entre deux dosages d’hCG ?
 - À 1 mois / À 10 jours / À 3 mois
+~ Test positif, rien à l’échographie : quand recontrôler le taux sanguin ?
 
 @ r61-v70-025-24
 = GEU sous méthotrexate : quelle vitamine éviter ? ⇒ Acide folique
@@ -7755,6 +7776,7 @@ x L’aspirine est donnée en urgence ⇄ L’aspirine est contre-indiquée
 ~ Alcool et fœtus : que sais-tu ?
 ~ Exposition à l’alcool avant la naissance : vrai ou faux ?
 + Le zéro alcool est conseillé dès le projet de grossesse ⇄ Un verre par semaine est autorisé au deuxième trimestre
+~ Syndrome d’alcoolisation fœtale : visage, fréquence, conséquences, vrai ou faux ?
 
 @ r61-rfoet-i-vih1
 = VIH et grossesse : vrai ou faux ? ⇒ Évaluer
@@ -8436,6 +8458,7 @@ x Une manipulatrice radio est licenciée ⇄ Une manipulatrice radio change de p
 ~ Changer les couches enceinte : quel virus tératogène ?
 ~ Quel agent infectieux menace surtout le personnel de crèche enceinte ?
 - Virus d’Epstein-Barr / Rotavirus / Rougeole
+~ Assistante maternelle enceinte : quel virus des tout-petits justifie des gants ?
 
 @ r61-v70-029-12
 = Congé maternité : quelle durée minimale obligatoire ? ⇒ 8 semaines
@@ -11270,6 +11293,7 @@ x Le mari doit donner son accord ⇄ La femme décide seule
 ~ Grossesse non désirée : dans quel contexte survient-elle ? Vrai ou faux ?
 ~ Grossesses non prévues : que sais-tu ?
 + Un oubli de pilule est une cause fréquente ⇄ Un DIU expulsé est la cause la plus fréquente
+~ Grossesse non prévue : contraception, fréquence, contexte, vrai ou faux ?
 
 @ r61-ivg-t-ci1
 = IVG médicamenteuse : contre-indications ou prudence ? ⇒ Allergie à la mifépristone ; Troubles de l’hémostase ; Insuffisance surrénale
@@ -11448,6 +11472,7 @@ x Le mari doit donner son accord ⇄ La femme décide seule
 = Terme et définition : appariez. ⇒ Appariement
 ~ Reproduction : quel mot pour quelle définition ?
 ~ Relie chaque terme de reproduction à son sens.
+~ Fertilité, fécondité, fécondabilité : que veut dire chaque mot ?
 
 @ r61-ifer-p-inf1
 = Bilan d’infertilité sans attendre 12 mois : situation ? ⇒ Antécédent de salpingite
@@ -11634,6 +11659,7 @@ x Le mari doit donner son accord ⇄ La femme décide seule
 ~ Douleur aiguë du bas-ventre chez une femme : que faire avant tout ?
 ~ Quelle question se poser d’abord devant une douleur pelvienne brutale ?
 - Rechercher une endométriose / Prescrire une pilule en continu
+~ Femme pliée en deux par une douleur pelvienne : quelle priorité ?
 
 @ r61-algp-e-chr1
 = Douleur pelvienne chronique : comment la considérer ? ⇒ Maladie à part entière
@@ -11790,6 +11816,7 @@ x Le mari doit donner son accord ⇄ La femme décide seule
 ~ Comment nomme-t-on des règles douloureuses ?
 ~ Quel mot désigne une douleur qui accompagne les menstruations ?
 - Ménorragie / Aménorrhée / Métrorragie
+~ Crampes pelviennes contemporaines du saignement menstruel : quel est le terme médical ?
 
 @ r61-v70-040-04
 = Douleur pelvienne persistante, hyperalgésie diffuse, bilan normal : quel mécanisme ? ⇒ Sensibilisation centrale
@@ -11860,6 +11887,7 @@ x Le mari doit donner son accord ⇄ La femme décide seule
 ~ Endométriose : quelle évolution ? Vrai ou faux ?
 ~ Endométriose : que sais-tu de son retentissement ?
 + Elle peut donner des douleurs chroniques ⇄ Elle est indolore à distance des règles
+~ Endométriose : fertilité, uretère, évolution, que faut-il savoir ? Vrai ou faux ?
 
 @ lot-041-07
 = Traitements hormonaux de première intention d’une endométriose douloureuse ? ⇒ Contraception œstroprogestative ; DIU au lévonorgestrel
@@ -11875,6 +11903,7 @@ x Le mari doit donner son accord ⇄ La femme décide seule
 = Endométriose : complications possibles ? ⇒ Sténose digestive ; Urétéro-hydronéphrose ; Cancer ovarien à cellules claires
 ~ Endométriose évoluée : que peut-elle abîmer ?
 ~ Quelles complications craindre avec une endométriose ?
+~ Endométriose profonde : quelles atteintes d’organes redouter à terme ?
 
 @ r61-endm-f-csq1
 = Endométriome ovarien : conséquence sur la fertilité ? ⇒ Altération de la réserve ovarienne
@@ -12458,6 +12487,7 @@ x Il faut attendre un an sans règles pour explorer ⇄ Trois mois sans règles 
 ~ Saignement utérin abondant sans lésion : que sais-tu ?
 ~ Soigner une hémorragie utérine fonctionnelle : vrai ou faux ?
 + Une carence en fer se cherche ⇄ Une carence en folates se cherche
+~ Hémorragie utérine : quel traitement selon la cause ? Vrai ou faux ?
 
 @ r61-hgen-s3-hcg1
 = Hémorragie génitale en période d’activité génitale : dosage systématique ? ⇒ hCG
@@ -13337,6 +13367,7 @@ x Le souhait des parents suffit pour tester l’enfant ⇄ Le souhait des parent
 ~ Prélever le trophoblaste : à quel terme ?
 ~ Biopsie de villosités choriales : quand la faire ?
 - 16-18 SA / 8-9 SA
+~ Caryotype précoce par prélèvement du chorion : à combien de semaines ?
 
 @ r61-t21-c-cg1
 = Conseil génétique après une trisomie 21 : vrai ou faux ? ⇒ Vrai/Faux
@@ -14098,12 +14129,14 @@ x L’aspect du visage suffit ⇄ L’aspect du visage ne suffit pas
 ~ Combien d’enfants naissent avec une mucoviscidose chaque année en France ?
 ~ Dépistage néonatal : ordre de grandeur annuel des mucoviscidoses ?
 - Environ 5 / Environ 800 / Environ 5 000
+~ Mucoviscidose : combien de nouveau-nés touchés par an sur le territoire français ?
 
 @ r61-v70-045-23
 = Fréquence des porteurs sains de la mucoviscidose en France ? ⇒ 1 sur 34
 ~ Mucoviscidose : quelle part de la population est hétérozygote ?
 ~ Combien de Français portent une mutation CFTR sans être malades ?
 - 1 sur 10 / 1 sur 100 / 1 sur 1 000
+~ Gène CFTR : quelle fréquence des hétérozygotes en population française ?
 
 @ r61-v70-045-24
 = Faux positif de la TIR à J3 : chez quels nouveau-nés ? ⇒ Souffrance néonatale
@@ -14122,6 +14155,7 @@ x L’aspect du visage suffit ⇄ L’aspect du visage ne suffit pas
 ~ Recherche de mutations CFTR chez un nouveau-né : quelle formalité ?
 ~ Que signent les parents sur le carton de dépistage néonatal ?
 - Déclaration de naissance / Accord du juge / Prise en charge ALD
+~ Buvard néonatal et analyse d’ADN : que doit-on obtenir de la famille ?
 
 @ r61-v70-045-27
 = Bénéfice démontré du dépistage néonatal de la mucoviscidose ? ⇒ Meilleure croissance
@@ -14946,6 +14980,7 @@ x Le garçon atteint a un petit volume testiculaire ⇄ Le garçon atteint a de 
 = Tranche d’âge et appellation : appariez. ⇒ Appariement
 ~ De la naissance à l’adolescence : quel nom à quel âge ?
 ~ Relie chaque tranche d’âge à son nom.
+~ Nouveau-né, nourrisson, enfant : à quel âge change-t-on de mot ?
 
 @ r61-suiv-i-car1
 = Carnet de santé : usages et confidentialité, vrai ou faux ? ⇒ Évaluer
@@ -15243,6 +15278,7 @@ x Le garçon atteint a un petit volume testiculaire ⇄ Le garçon atteint a de 
 = Associer chaque âge à un examen visuel de dépistage. ⇒ Appariement
 ~ Yeux de l’enfant : quel test, à quel âge ?
 ~ Relie chaque âge à son test visuel.
+~ Dépister un trouble de la vue : quelle épreuve selon l’âge de l’enfant ?
 
 @ r61-v70-047-01
 = Ancien prématuré : jusqu’à quel âge utiliser l’âge corrigé ? ⇒ 2 ans
@@ -17906,6 +17942,7 @@ x La putréfaction débute au bras ⇄ La putréfaction débute à la fosse ilia
 ~ Une approche centrée sur la personne : vrai ou faux ?
 x Elle réserve la décision au médecin ⇄ Elle partage la décision
 x Elle ignore le contexte familial ⇄ Elle prend en compte le contexte de vie
+~ Consultation centrée sur la personne : que fait le médecin ? Vrai ou faux ?
 
 @ r61-rmm-y2-em1
 = Entretien motivationnel : vrai ou faux ? ⇒ Vrai/Faux
@@ -17913,6 +17950,7 @@ x Elle ignore le contexte familial ⇄ Elle prend en compte le contexte de vie
 ~ Motiver sans imposer : vrai ou faux ?
 x Confronter le patient est efficace ⇄ L’ambivalence est explorée
 x Le médecin argumente pour le changement ⇄ Le patient exprime ses propres raisons
+~ Ambivalence d’un patient : comment l’entretien motivationnel y répond-il ? Vrai ou faux ?
 
 @ r61-ethi-e3-dpi1
 = DPI en France : indications et encadrement légal, vrai ou faux ? ⇒ Vrai/Faux
@@ -17920,6 +17958,7 @@ x Le médecin argumente pour le changement ⇄ Le patient exprime ses propres ra
 ~ Diagnostic avant implantation : vrai ou faux ?
 + Il est réalisé dans des centres agréés ⇄ Il est réalisé en ville
 + Le couple donne un consentement écrit ⇄ Le généraliste donne son accord écrit
+~ Diagnostic préimplantatoire : à quels couples la loi l’ouvre-t-elle ? Vrai ou faux ?
 
 @ r61-sdc-w2-opp1
 = Ordonnance de placement provisoire : vrai ou faux ? ⇒ Vrai/Faux
@@ -17927,6 +17966,7 @@ x Le médecin argumente pour le changement ⇄ Le patient exprime ses propres ra
 ~ OPP : vrai ou faux ?
 x Le médecin la signe ⇄ Un magistrat la signe
 x Le juge des enfants est saisi sous 3 mois ⇄ Le juge des enfants est saisi sous 8 jours
+~ Enfant en danger immédiat : que permet le placement provisoire ? Vrai ou faux ?
 
 @ r61-ifer-z2-ang1
 = Fertilité, fécondité : vrai ou faux ? ⇒ Vrai/Faux
@@ -17934,6 +17974,7 @@ x Le juge des enfants est saisi sous 3 mois ⇄ Le juge des enfants est saisi so
 ~ Fertile ou fécond ? Vrai ou faux ?
 x La fertilité se mesure en nombre d’enfants ⇄ La fertilité est une aptitude à concevoir
 x La fécondabilité est de 80 % par cycle ⇄ La fécondabilité est d’environ 25 % par cycle
+~ Vocabulaire de la reproduction : quels pièges de sens ? Vrai ou faux ?
 
 @ r61-scrot-e3-cryp1
 = Cryptorchidie : âge de la chirurgie et risques, vrai ou faux ? ⇒ Vrai/Faux
@@ -17941,6 +17982,7 @@ x La fécondabilité est de 80 % par cycle ⇄ La fécondabilité est d’enviro
 ~ Testicule non descendu, suites : vrai ou faux ?
 + La fertilité peut baisser ⇄ La puberté est absente
 + Une descente spontanée est possible avant 6 mois ⇄ Une descente spontanée est habituelle à 4 ans
+~ Abaisser un testicule : quand, et que surveiller ensuite ? Vrai ou faux ?
 
 @ r61-scrot-x2-cry1
 = Cryptorchidie : vrai ou faux ? ⇒ Vrai/Faux
@@ -17948,6 +17990,7 @@ x La fécondabilité est de 80 % par cycle ⇄ La fécondabilité est d’enviro
 ~ Garçon opéré d’un testicule ectopique : vrai ou faux ?
 x Un testicule oscillant s’opère ⇄ Un testicule oscillant se surveille
 x Deux testicules absents sont banals ⇄ Deux testicules absents imposent un bilan hormonal
+~ Antécédent de testicule abaissé : quels conseils à l’adolescent ? Vrai ou faux ?
 
 @ r61-resp-w2-err1
 = Erreur médicale : vrai ou faux ? ⇒ Vrai/Faux
@@ -17955,6 +17998,7 @@ x Deux testicules absents sont banals ⇄ Deux testicules absents imposent un bi
 ~ Erreur, faute et déclaration : vrai ou faux ?
 x Elle équivaut à une faute ⇄ Elle se distingue de la faute
 x La cacher protège le patient ⇄ Le patient en est informé
+~ Dose mal calculée à l’hôpital : que faut-il savoir de l’erreur ? Vrai ou faux ?
 
 @ r61-resp-n3-ale1
 = Aléa thérapeutique : indemnisation, vrai ou faux ? ⇒ Vrai/Faux
@@ -19704,6 +19748,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Être empathique avec un patient : que fait-on ?
 ~ Qu’est-ce que l’empathie en consultation ?
 - Approuver tous les choix du patient / Garder ses distances et se taire / Détourner la conversation
+~ Empathie ou sympathie : que fait précisément le médecin empathique ?
 
 @ r61-mrar-e-err1
 = Diagnostic non posé faute d’investigations appropriées : terme ? ⇒ Errance diagnostique
@@ -20746,21 +20791,25 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Complications d’une cryptorchidie ? ⇒ Hypofertilité ; Cancer du testicule ; Torsion ; Hernie inguinale
 ~ Testicule non descendu : quels risques ?
 ~ Cryptorchidie non traitée : que craindre ?
+~ Gonade restée dans l’aine : à quoi l’enfant est-il exposé plus tard ?
 
 @ r61-scrot-d3-four1
 = Gangrène de Fournier : caractéristiques ? ⇒ Polymicrobienne ; Débridement chirurgical ; Terrain diabétique
 ~ Fournier : que faut-il retenir ?
 ~ Gangrène du périnée : quels traits et quel traitement ?
+~ Fasciite nécrosante du périnée : quels éléments la caractérisent ?
 
 @ r61-scrot-d3-tor1
 = Torsion du cordon : geste chirurgical ? ⇒ Détorsion ; Orchidopexie controlatérale ; Orchidopexie du côté atteint
 ~ Torsion testiculaire au bloc : que fait-on ?
 ~ Testicule tordu : quels temps opératoires ?
+~ Exploration scrotale en urgence : quels gestes successifs sauvent les deux testicules ?
 
 @ r61-scrot-fournier
 = Prise en charge d’une gangrène de Fournier ? ⇒ Débridement chirurgical en urgence ; Antibiothérapie large intraveineuse ; Réanimation ; Équilibre du diabète
 ~ Gangrène de Fournier : que faire en urgence ?
 ~ Nécrose extensive du périnée : quelles mesures ?
+~ Périnée noirâtre et crépitant, patient en sepsis : que faire sans délai ?
 
 @ r61-resp-d3-alea1
 = Procédure amiable en CCI : caractéristiques ? ⇒ Gratuite ; Expertise prise en charge ; Avocat non obligatoire
@@ -21955,6 +22004,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Phimosis du garçon : vrai ou faux ? ⇒ Physiologique jusqu’à 3 à 5 ans ; dermocorticoïde puis chirurgie si échec
 ~ Prépuce serré du petit garçon : que faire ? Vrai ou faux ?
 ~ Faut-il opérer un phimosis ? Vrai ou faux ?
+~ Prépuce non rétractable à 3 ans : quelle conduite ? Vrai ou faux ?
 
 @ lot-009-27
 = Examen des caractéristiques génétiques : vrai ou faux ? ⇒ Consentement écrit, information de la parentèle, interdiction de discrimination
@@ -22402,6 +22452,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Associez chaque mécanisme de défense à son exemple. ⇒ Déni → « ce n’est pas possible »
 ~ Mécanismes de défense : comment s’exprime chacun ?
 ~ Relie chaque réaction psychique du patient à un exemple.
+~ Annonce d’une maladie grave : quelle attitude révèle quelle défense psychique ?
 
 @ r61-tpel-y2-dd1
 = Associer chaque situation à son diagnostic différentiel du prolapsus. ⇒ Appariement
@@ -23184,6 +23235,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Imagerie indiquée ou non indiquée ? ⇒ PNA gravidique : échographie rénale
 ~ Infection urinaire de la femme enceinte : faut-il une imagerie ?
 ~ Trie ces situations : imagerie indiquée ou non.
+~ Cystite, pyélonéphrite, sepsis pendant la grossesse : quand demander une image ?
 
 @ lot-020-28
 = Situation de confusion ou d’interaction ? ⇒ Confusion : biais à corriger ; interaction : effet différent selon les strates, à décrire
@@ -23482,11 +23534,13 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Ordonnez les stades du changement de Prochaska et DiClemente. ⇒ Précontemplation d’abord
 ~ Changer de comportement : quels stades se succèdent ?
 ~ Prochaska et DiClemente : ordonne les étapes du changement.
+~ Arrêter de fumer selon Prochaska : par quels stades passe-t-on successivement ?
 
 @ r61-scrot-torsion-ttt
 = Ordonne la prise en charge d’une torsion du cordon. ⇒ Bloc sans imagerie, détorsion, évaluation, orchidopexie bilatérale
 ~ Torsion du testicule : que faire, dans quel ordre ?
 ~ Ordonne les étapes chirurgicales d’une torsion testiculaire.
+~ Garçon de 14 ans, torsion du cordon : dans quel ordre agir ?
 
 @ r61-t21-c-cf1
 = Couple à risque de mucoviscidose : démarche ? ⇒ Mutations parentales identifiées
@@ -23498,6 +23552,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Limitation de traitement, patient inconscient : ordre de recherche de sa volonté ? ⇒ Directives anticipées
 ~ Patient inconscient : qui ou quoi consulter d’abord sur sa volonté ?
 ~ Fin de vie : ordonne les sources de la volonté du patient.
+~ Patient hors d’état de s’exprimer : quelle source prime, laquelle vient ensuite ?
 
 @ r61-cyme-bilan-amen
 = Classez les étapes du bilan d’une aménorrhée secondaire. ⇒ β-hCG, puis prolactine, FSH, estradiol, TSH
@@ -26489,6 +26544,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Que doit-on encore au patient qui refuse son opération ?
 ~ Refuse la chimiothérapie, souffre, rentre chez lui : que lui devez-vous ?
 - Une facture / Un signalement / Une tutelle
+~ Opération refusée en toute connaissance : que garde le médecin à sa charge ?
 
 @ r61-v71-050-10
 = Quel traitement local d’une balanite à Candida ? ⇒ Antifongique
@@ -26810,12 +26866,14 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Que provoque la peur d’être jugé chez une personne obèse ou trans ?
 ~ Humiliée aux urgences l’an dernier, elle attend un mois avant de venir : quel effet ?
 - Automutilation / Nomadisme / Surdiagnostic
+~ Stigmatisation vécue à l’hôpital : quel comportement entraîne-t-elle ensuite ?
 
 @ r61-v71-008-03
 = Ouvriers et cadres : six ans d’espérance de vie d’écart, quel terme ? ⇒ Inégalités sociales de santé
 ~ Quel terme pour une mortalité qui suit le revenu ?
 ~ Deux quartiers d’une même ville, dix ans d’espérance de vie d’écart : quel terme ?
 - Prédispositions familiales / Effets de cohorte / Biais de mesure
+~ Espérance de vie plus courte chez l’ouvrier que chez le cadre : quel nom ?
 
 @ r61-v71-008-04
 = Rappeler un préjugé avant un test baisse le score : quel phénomène ? ⇒ Menace du stéréotype
@@ -27067,18 +27125,21 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Sur cent décès en France, combien surviennent au domicile ?
 ~ « Je voudrais mourir chez moi », dit-il : quelle part y parvient ?
 - Environ neuf sur dix / Environ trois quarts / Environ un sur cent
+~ Mourir chez soi en France : à quelle fréquence cela arrive-t-il ?
 
 @ r61-v71-014-03
 = Déni, colère, marchandage : à quoi servent ces réactions du malade ? ⇒ Protéger d’une angoisse intolérable
 ~ Quel est le rôle du déni après l’annonce d’un cancer ?
 ~ « Les analyses ont été échangées », répète-t-il : à quoi sert cette réaction ?
 - Retarder la chirurgie / Culpabiliser les proches / Tester l’équipe
+~ Malade qui nie son cancer : quelle fonction psychique cela remplit-il ?
 
 @ r61-v71-014-04
 = « Faites que ça s’arrête » en soins palliatifs : que faire d’abord ? ⇒ Explorer la souffrance exprimée
 ~ Demande de mort anticipée : quel premier temps de l’entretien ?
 ~ SLA, « je veux en finir », famille épuisée : quelle première attitude ?
 - Convoquer le juge / Refuser l’entretien / Appeler le comité d’éthique
+~ « Aidez-moi à mourir » : par quoi commence la réponse du soignant ?
 
 @ r61-v71-014-05
 = Où meurt plus d’un Français sur deux ? ⇒ Établissement de santé
@@ -27105,12 +27166,14 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quelle défense fait revenir un malade à un stade antérieur ?
 ~ Cadre de 50 ans hospitalisé, pleurniche et exige sa mère : quelle défense ?
 - Isolation / Maîtrise / Combativité
+~ Adulte malade qui se comporte en petit enfant : quel mécanisme de défense ?
 
 @ r61-v71-014-09
 = L’épouse d’un malade en fin de vie se détache déjà : quel phénomène ? ⇒ Deuil anticipé
 ~ Quel processus psychique des proches précède la mort ?
 ~ « Pour moi il est déjà parti », dit-elle du malade : quel phénomène ?
 - Deuil différé / Deuil compliqué / Clivage
+~ Proches qui pleurent le malade avant son décès : comment nomme-t-on ce processus ?
 
 @ r61-v71-014-10
 = Il fonde une association après son cancer : que fait la sublimation ? ⇒ Créer ou aider les autres
@@ -27129,12 +27192,14 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quelle souffrance porte sur le sens de la vie ?
 ~ « Ma vie n’a servi à rien », confie-t-elle sans douleur : quelle souffrance ?
 - Iatrogène / Viscérale / Factice
+~ « À quoi bon encore vivre ? » : de quelle nature est cette souffrance ?
 
 @ r61-v71-014-13
 = « Total pain » : combien de facettes compte-t-on ? ⇒ 4
 ~ Douleur globale en soins palliatifs : combien de composantes ?
 ~ Mal au dos, factures, peur, sens de la vie : combien de composantes ?
 - 3 / 5 / 8
+~ Cicely Saunders et la douleur totale : combien de dimensions décrit-elle ?
 
 @ r61-v71-023-17
 = Hauteur utérine sous la courbe : quelle anomalie fœtale vérifier à l’échographie ? ⇒ Retard de croissance
@@ -27596,6 +27661,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quel précurseur s’accumule en amont de la 21-hydroxylase ?
 ~ Fille aux organes génitaux virilisés, J3 : quel stéroïde le buvard dose-t-il ?
 - Testostérone libre / DHEA / Prégnénolone
+~ Dépistage néonatal de l’hyperplasie des surrénales : quelle hormone est mesurée ?
 
 @ r61-v71-032-17
 = Traitement génique d’autant plus efficace que précoce : quelle maladie musculaire dépister à J3 ? ⇒ Amyotrophie spinale
@@ -27902,6 +27968,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quelle durée maximale garde des règles dans la norme ?
 ~ Règles de douze jours chaque mois à 16 ans : quelle limite est dépassée ?
 - 3 jours / 5 jours / 21 jours
+~ Durée des règles : quelle limite supérieure garde-t-on comme normale ?
 
 @ r61-v71-035-04
 = Quelle hormone élève la température après l’ovulation ? ⇒ Progestérone
@@ -27915,6 +27982,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quelle phase du cycle change le plus d’une femme à l’autre ?
 ~ Ovulation au vingt-cinquième jour, règles deux semaines après : quelle phase est longue ?
 - Ischémique / Péri-ovulatoire / Proliférative courte
+~ Cycle de quarante jours avec ovulation : quelle phase s’est étirée ?
 
 @ r61-v71-035-06
 = Déclenchement par hCG en FIV : après quel délai ponctionner les follicules ? ⇒ 36 heures environ
@@ -28086,6 +28154,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quelle fréquence sépare ventilation seule et massage associé à la naissance ?
 ~ Bébé ventilé depuis trente secondes, cœur très lent : quel seuil fait masser ?
 - 80/min / 150/min / 110/min
+~ Réanimation en salle de naissance : au-dessous de quel rythme injecter l’adrénaline ?
 
 @ r61-v71-032-23
 = Réanimation du nouveau-né : quel rapport compressions sur insufflations ? ⇒ 3 pour 1
@@ -28229,6 +28298,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quels dosages contrôle-t-on tous les cinq ans sous contraception combinée ?
 ~ 18 ans, pilule débutée en septembre, pas d’antécédent : quels dosages prescrire ?
 - Créatinine, urée / CRP, VS / Calcium, phosphore
+~ Pilule œstroprogestative : quel bilan sanguin faire à trois mois ?
 
 @ r61-v71-004-18
 = Pneumonie déclarée à l’hôpital : à partir de quel délai est-elle nosocomiale ? ⇒ 48 heures

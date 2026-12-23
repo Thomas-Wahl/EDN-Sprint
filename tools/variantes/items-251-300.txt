@@ -930,6 +930,7 @@ x Il ne récidive pas aux grossesses suivantes ⇄ Il récidive souvent aux gros
 = Règle ancienne ou règle actuelle pour le certificat sportif ? ⇒ Certificat annuel pour chaque licence d’enfant : ancienne
 ~ Certificat de sport : règle d’avant ou d’aujourd’hui ?
 ~ Trie les règles du certificat médical sportif.
+~ Licence sportive : cette exigence est-elle encore en vigueur ?
 
 @ r61-apsp-certificat
 = Vrai ou faux sur le certificat d’absence de contre-indication au sport ? ⇒ Mineur : questionnaire de santé suffit en général
@@ -1003,6 +1004,7 @@ x Il ne récidive pas aux grossesses suivantes ⇄ Il récidive souvent aux gros
 ~ Œdèmes par rétention d’eau et de sel : que sais-tu ?
 ~ Jambes gonflées des deux côtés : vrai ou faux ?
 + Le poids augmente ⇄ Le poids diminue
+~ Prise de poids et chevilles gonflées : que sait-on de ces œdèmes ? Vrai ou faux ?
 
 @ r61-oedm-c-def2
 = Rétention hydrosodée : volume avant œdème visible ? ⇒ ≈ 2 à 3 litres
@@ -1015,6 +1017,7 @@ x Il ne récidive pas aux grossesses suivantes ⇄ Il récidive souvent aux gros
 = Type d’œdème et aspect : appariez. ⇒ Appariement
 ~ Relie chaque type d’œdème à son aspect.
 ~ Mou, dur, douloureux : quel œdème ?
+~ Jambe gonflée : que montre l’examen selon le mécanisme ?
 
 @ r61-oedm-c3-lym1
 = Lymphœdème secondaire du membre inférieur : causes ? ⇒ Curage ganglionnaire ; Radiothérapie pelvienne ; Tumeur pelvienne
@@ -1495,6 +1498,7 @@ x Les œdèmes apparaissent avant toute prise de poids ⇄ Le poids augmente ava
 ~ Créatinine élevée : quelle cause ne jamais rater ?
 ~ Insuffisance rénale découverte : pourquoi faire vite une échographie ?
 - Amylose / Syndrome d’Alport
+~ Échographie rénale en urgence : quelle cause d’insuffisance rénale cherche-t-elle ?
 
 @ r61-crea-e-obs2
 = Anurie obstructive très récente, échographie sans dilatation : interprétation ? ⇒ Obstacle non éliminé
@@ -1605,6 +1609,7 @@ x Les œdèmes apparaissent avant toute prise de poids ⇄ Le poids augmente ava
 = Arguments pour une insuffisance rénale aiguë fonctionnelle ? ⇒ Natriurèse < 20 mmol/L ; Rapport urée/créatinine plasmatiques élevé ; Urines concentrées ; Contexte d’hypovolémie
 ~ Rein qui manque de sang : quels indices au laboratoire ?
 ~ Quels résultats font dire que l’IRA est fonctionnelle ?
+~ Insuffisance rénale après une diarrhée profuse : quels indices d’un rein intact ?
 
 @ r61-crea-w-ckd
 = Adaptation de posologie d’un médicament selon la fonction rénale : formule historiquement utilisée ? ⇒ Cockcroft-Gault
@@ -3067,6 +3072,7 @@ x Un anticoagulant suffit à expliquer une hématurie ⇄ Sous anticoagulant, on
 = Associe chaque rapport albuminurie/créatininurie à sa catégorie ⇒ 30 à 300 mg/g : A2
 ~ Relie chaque taux d’albumine urinaire à sa classe.
 ~ A1, A2, A3 : quel chiffre pour quelle classe ?
+~ Rapport albumine sur créatinine urinaires : dans quelle classe ranger ce résultat ?
 
 @ r61-irc-anemie
 = Caractéristiques de l’anémie de l’IRC ? ⇒ Normocytaire ; Arégénérative ; Défaut d’érythropoïétine
@@ -3122,6 +3128,7 @@ x Un anticoagulant suffit à expliquer une hématurie ⇄ Sous anticoagulant, on
 = Associe chaque stade à l’action prioritaire ⇒ Stade 4 : préparer la suppléance
 ~ MRC : que faire à quel stade ?
 ~ Relie chaque stade rénal à ce qu’il faut faire.
+~ Maladie rénale du stade 3a au stade 5 : quelle priorité à chacun ?
 
 @ r61-irc-cause-orient
 = Associe chaque tableau à l’atteinte rénale ⇒ Protéinurie > 1 g/j, hématurie : glomérulaire
@@ -3398,6 +3405,7 @@ x Un anticoagulant suffit à expliquer une hématurie ⇄ Sous anticoagulant, on
 ~ Protéines dans les urines : comment les mesurer ?
 ~ Mesurer la protéinurie : tri du vrai et du faux.
 + Un rapport sur échantillon suffit ⇄ Un recueil de trois jours est nécessaire
+~ Albuminurie, protéinurie, bandelette : que vaut chaque mesure ? Vrai ou faux ?
 
 @ r61-irc-s3-np1
 = Néphroprotection : associations médicamenteuses, vrai ou faux ? ⇒ Vrai/Faux
@@ -3510,6 +3518,7 @@ x Il faut manger beaucoup de sel ⇄ Le sel est limité à environ 6 g par jour
 = Mesures de préparation à la suppléance au stade 4 ? ⇒ Préserver les veines du bras non dominant ; Vacciner contre l’hépatite B ; Bilan prégreffe
 ~ MRC stade 4 : comment préparer la suite ?
 ~ Dialyse ou greffe dans l’avenir : quelles mesures dès maintenant ?
+~ DFG à 22 mL/min : que protéger et que prévoir dès aujourd’hui ?
 
 @ r61-irc-w-aggrav-ains
 = MRC stade 3 sous IEC, lombalgie traitée par ibuprofène : risque ? ⇒ Insuffisance rénale aiguë
@@ -3943,6 +3952,7 @@ x Il faut manger beaucoup de sel ⇄ Le sel est limité à environ 6 g par jour
 ~ Colique néphrétique : qu’est-ce qui la provoque le plus souvent ?
 ~ Douleur lombaire en crise : quelle cause d’abord ?
 - Tumeur du rein / Caillot
+~ Obstruction brutale de l’uretère : quel en est le responsable habituel ?
 
 @ r61-lith-q-def2
 = Causes non lithiasiques de colique néphrétique ? ⇒ Caillot ; Nécrose papillaire ; Compression extrinsèque
@@ -7347,6 +7357,7 @@ x Un bébé trop calme a rarement mal ⇄ Un bébé trop calme peut avoir très 
 ~ Quel test capillaire évite une laparotomie inutile chez l’adolescent ?
 ~ Ventre douloureux, soif, haleine de pomme : que doser au lit ?
 - Troponine / INR capillaire / CRP capillaire
+~ Abdomen douloureux et polypnée à 16 ans : quelle mesure faire au lit du malade ?
 
 @ r61-v70-269-08
 = Douleur du flanc gauche fébrile à 60 ans : quelle imagerie ? ⇒ Scanner injecté
@@ -8338,6 +8349,7 @@ x La doxylamine est interdite pendant la grossesse ⇄ La doxylamine est possibl
 = Principes de prise en charge des vomissements de l’adulte ? ⇒ Corriger l’hypokaliémie ; Sonde nasogastrique en cas d’occlusion ; Métoclopramide sur 5 jours maximum ; Arrêt d’un médicament responsable
 ~ Un adulte vomit : quelles règles pour le soigner ?
 ~ Vomissements de l’adulte : quelles mesures sont justes ?
+~ Vomissements répétés à 50 ans : quel traitement et quelles précautions ?
 
 @ r61-vomi-q-ch1
 = Vomissements chroniques : causes à évoquer ? ⇒ Gastroparésie diabétique ; Grossesse ; Troubles des conduites alimentaires
@@ -8890,6 +8902,7 @@ x La doxylamine est interdite pendant la grossesse ⇄ La doxylamine est possibl
 = Nourrisson avec ictère prolongé et selles décolorées : quelle urgence chirurgicale ? ⇒ Atrésie des voies biliaires
 ~ Bébé jaune à 3 semaines avec selles blanches : quelle malformation opérer vite ?
 ~ Cholestase néonatale avec selles mastic : quel diagnostic ?
+~ Selles mastic du premier mois : quelle maladie opère-t-on avant six semaines ?
 
 @ r61-ict-b-nn1
 = Ictère nucléaire : mécanisme ? ⇒ Bilirubine libre dans les noyaux gris
@@ -8919,6 +8932,7 @@ x La doxylamine est interdite pendant la grossesse ⇄ La doxylamine est possibl
 = Élévation des phosphatases alcalines et des GGT avec bilirubine conjuguée : quel syndrome ? ⇒ Cholestase
 ~ PAL, GGT et bilirubine conjuguée élevées : comment nommer ce tableau ?
 ~ Bile qui ne s’écoule plus : quel syndrome biologique ?
+~ Prurit, selles claires, GGT à 10 N : quel syndrome traduisent ces analyses ?
 
 @ r61-ict-courvoisier
 = Ictère progressif sans douleur ni fièvre avec grosse vésicule palpable : diagnostic ? ⇒ Cancer du pancréas
@@ -9198,6 +9212,7 @@ x Les selles sont décolorées ⇄ Les selles sont colorées
 = Range chaque cause : ictère à bilirubine libre ou conjuguée ? ⇒ Libre : hémolyse, Gilbert ; conjuguée : cholestase, hépatite
 ~ Jaunisse : bilirubine avant ou après le foie ?
 ~ Trie chaque cause selon la bilirubine qui monte.
+~ Ictère : l’obstacle ou l’excès de production, quelle bilirubine augmente ?
 
 @ r61-ict-v-avb
 = Ictère du nourrisson de 3 semaines : signes d’alerte d’atrésie des voies biliaires ? ⇒ Selles décolorées ; Urines foncées ; Hépatomégalie ferme ; Bilirubine conjuguée élevée
@@ -9659,6 +9674,7 @@ x Un calcul de la vésicule en est la cause habituelle ⇄ Un calcul de la vési
 ~ Suspicion d’incompatibilité ABO : quel examen chez l’enfant ?
 ~ Quel test montre des anticorps maternels sur les hématies du bébé ?
 - Test de Kleihauer / Caryotype
+~ Ictère des premières 24 heures : quelle analyse prouve l’allo-immunisation ?
 
 @ r61-v70-278-11
 = Garçon ictérique d’origine méditerranéenne, Coombs négatif : quel dosage ? ⇒ G6PD
@@ -9677,6 +9693,7 @@ x Un calcul de la vésicule en est la cause habituelle ⇄ Un calcul de la vési
 ~ Quel nuancier du carnet de santé dépiste une atrésie des voies biliaires ?
 ~ Que doivent surveiller les parents avec la carte de couleurs ?
 - Teinte des lèvres / Couleur du vernix / Pigment des cheveux
+~ Dépister l’atrésie biliaire chez soi : quel élément les parents observent-ils ?
 
 @ r61-v70-278-14
 = Ictère visible : bilirubine totale au-dessus de quelle valeur ? ⇒ 50 µmol/L
@@ -9707,6 +9724,7 @@ x Un calcul de la vésicule en est la cause habituelle ⇄ Un calcul de la vési
 ~ Ictère ondulant et saignement digestif : quelle tumeur évoquer ?
 ~ Quelle tumeur se voit au duodénoscope dans un ictère ?
 - Gastrinome / Insulinome
+~ Voies biliaires et pancréas dilatés, saignement occulte : quelle tumeur duodénale ?
 
 @ r61-v70-278-19
 = Ictère cholestatique avec rectocolite : quelle maladie des voies biliaires ? ⇒ Cholangite sclérosante primitive
@@ -9719,12 +9737,14 @@ x Un calcul de la vésicule en est la cause habituelle ⇄ Un calcul de la vési
 ~ Prurit des paumes au 8e mois : quelle maladie du foie ?
 ~ Acides biliaires élevés au 3e trimestre : quel diagnostic ?
 - Prurigo simple / Toxoplasmose / Gale
+~ Prurit sans éruption au troisième trimestre : quelle maladie hépatique rechercher ?
 
 @ r61-v70-278-21
 = Ictère à bilirubine libre avec anémie et réticulocytes : quelle cause ? ⇒ Hémolyse
 ~ Conjonctives jaunes, urines claires, hémoglobine 8 : quel mécanisme ?
 ~ Quel mécanisme sanguin produit trop de bilirubine ?
 - Hépatite / Cancer du pancréas / Médicament cholestatique
+~ Jaunisse avec haptoglobine effondrée : par quel phénomène ?
 
 @ r61-v70-278-22
 = Grosse vésicule palpable et ictère sans douleur : quel nom porte ce signe ? ⇒ Courvoisier-Terrier
@@ -11364,6 +11384,7 @@ x Le scanner sans injection étudie bien les veines ⇄ Le Doppler étudie bien 
 ~ Abdomen très tendu par le liquide : quel symptôme respiratoire ?
 ~ Pourquoi ponctionner une ascite volumineuse sans fièvre ?
 - Surdité / Dysurie / Tremblement
+~ Paracentèse d’un abdomen très distendu : quelle plainte respiratoire soulage-t-elle ?
 
 @ r61-v70-280-03
 = Signe du flot : que doit faire l’aide pendant la manœuvre ? ⇒ Main sur la ligne médiane
@@ -11376,6 +11397,7 @@ x Le scanner sans injection étudie bien les veines ⇄ Le Doppler étudie bien 
 ~ Abdomen distendu et sonore : que contient-il ?
 ~ Distension sans aucune matité : quelle explication ?
 - Splénomégalie / Kyste ovarien / Obésité
+~ Abdomen gonflé, sonore jusque dans les flancs : comment appelle-t-on cet état ?
 
 @ r61-v70-280-05
 = Matité abdominale centrale et flancs sonores : que faut-il évoquer ? ⇒ Kyste ovarien ou globe
@@ -12230,6 +12252,7 @@ x Le soda dégazé remplace le soluté ⇄ Le soda dégazé ne remplace pas le s
 ~ Adulte fébrile avec glaires et sang dans les selles : que prescrire comme examen ?
 ~ Diarrhée sanglante et fièvre : quelle analyse ?
 - Scanner cérébral / Test respiratoire à l’urée
+~ Syndrome dysentérique avec 39 °C : quelle analyse des selles demander ?
 
 @ r61-diar-q-mec1
 = Vomissements 2 heures après un repas suspect : mécanisme ? ⇒ Toxines préformées
@@ -13848,6 +13871,7 @@ x Il touche dix fois plus de femmes que d’hommes ⇄ Il touche un peu plus d�
 = Propriétés acquises des cellules cancéreuses ? ⇒ Résistance à l’apoptose ; Réactivation de la télomérase ; Angiogenèse ; Échappement immunitaire
 ~ Cellule cancéreuse : quels pouvoirs nouveaux ?
 ~ Qu’acquiert une cellule en devenant cancéreuse ?
+~ De la cellule normale à la cellule tumorale : que gagne-t-elle ?
 
 @ lot-291-06
 = Hétérogénéité tumorale : vrai ou faux ? ⇒ Sous-clones différents dans une même tumeur et dans le temps ; source de résistance
@@ -13921,6 +13945,7 @@ x Il touche dix fois plus de femmes que d’hommes ⇄ Il touche un peu plus d�
 = Caractéristiques de Hanahan et Weinberg : exemples ? ⇒ Angiogenèse ; Immortalité réplicative ; Échappement immunitaire
 ~ Hanahan et Weinberg : quelles propriétés ont-ils décrites ?
 ~ Capacités communes à tous les cancers : cites-en.
+~ « Hallmarks of cancer » : quels exemples donner ?
 
 @ r61-cgen-e3-onc1
 = Gènes suppresseurs de tumeur : exemples ? ⇒ TP53 ; RB1 ; APC
@@ -15002,6 +15027,7 @@ x Un bilan sanguin normal élimine un cancer ⇄ Un bilan sanguin normal n’él
 = Soins de support : composantes ? ⇒ Douleur ; Nutrition ; Soutien psychologique ; Activité physique adaptée
 ~ Soins de support : que comprennent-ils ?
 ~ À côté de la chimiothérapie, quelles aides proposer ?
+~ Malade sous chimiothérapie : quels besoins couvrent les soins de support ?
 
 @ r61-canc-t3-ign1
 = Patient souhaitant ne pas connaître son diagnostic de cancer : conduite ? ⇒ Respecter sa volonté
@@ -15268,6 +15294,7 @@ x L’annonce se fait par courrier ⇄ L’annonce se fait en consultation
 ~ Patient d’origine africaine : sous quel chiffre parle-t-on de neutropénie ?
 ~ Neutropénie ethnique : quel seuil retenir ?
 - < 1,8 G/L / < 2 G/L
+~ Polynucléaires bas chez un Antillais bien portant : quelle limite appliquer ?
 
 @ r61-agra-b3-foy1
 = Agranulocytose fébrile : particularité d’une pneumopathie ? ⇒ Image radiologique discrète
@@ -18379,6 +18406,7 @@ x L’ASP est le premier examen ⇄ L’échographie est le premier examen
 ~ Douleur du flanc par obstacle : vrai ou faux ?
 x La douleur est soulagée par l’immobilité ⇄ Le patient cherche une position en vain
 x Un calcul d’acide urique est le plus fréquent ⇄ Un calcul d’oxalate de calcium est le plus fréquent
+~ Crise de colique néphrétique : cause, mécanisme, comportement, vrai ou faux ?
 
 @ r61-colu-a-epi1
 = Épidémiologie du cancer de l’endomètre : vrai ou faux ? ⇒ Vrai/Faux
@@ -18386,6 +18414,7 @@ x Un calcul d’acide urique est le plus fréquent ⇄ Un calcul d’oxalate de 
 ~ Tumeur de l’endomètre, repères : vrai ou faux ?
 x HPV en est la cause ⇄ L’obésité en est un facteur de risque
 x La pilule combinée l’augmente ⇄ La pilule combinée le diminue
+~ Cancer de l’endomètre : âge, fréquence, terrain, vrai ou faux ?
 
 @ r61-canc-t-sup1
 = Soins de support en cancérologie : vrai ou faux ? ⇒ Évaluer
@@ -18393,6 +18422,7 @@ x La pilule combinée l’augmente ⇄ La pilule combinée le diminue
 ~ Aider à vivre avec un cancer : vrai ou faux ?
 x Ils débutent en fin de vie ⇄ Ils débutent dès le diagnostic
 x Ils remplacent la chimiothérapie ⇄ Ils s’associent à la chimiothérapie
+~ Oncologie au-delà des traitements spécifiques : que propose-t-on, et quand ? Vrai ou faux ?
 
 @ r61-lith-l-img1
 = Colique néphrétique : imagerie, vrai ou faux ? ⇒ Évaluer
@@ -18400,6 +18430,7 @@ x Ils remplacent la chimiothérapie ⇄ Ils s’associent à la chimiothérapie
 ~ Imagerie et calcul urinaire : vrai ou faux ?
 x L’acide urique est radio-opaque ⇄ L’acide urique est radiotransparent
 x Le scanner convient à la femme enceinte ⇄ L’échographie convient à la femme enceinte
+~ Échographie, cliché d’abdomen, scanner : lequel pour un calcul ? Vrai ou faux ?
 
 @ r61-crea-i3-obs1
 = Insuffisance rénale obstructive : vrai ou faux ? ⇒ Vrai/Faux
@@ -18407,6 +18438,7 @@ x Le scanner convient à la femme enceinte ⇄ L’échographie convient à la f
 ~ Reins bloqués en aval : vrai ou faux ?
 + Un rein unique favorise l’anurie ⇄ Un rein ectopique favorise l’anurie
 + Une dérivation urinaire est urgente si hyperkaliémie ⇄ Une biopsie rénale est urgente si hyperkaliémie
+~ Insuffisance rénale postrénale : clinique et imagerie, vrai ou faux ?
 
 @ r61-tcan-j3-lyse1
 = Syndrome de lyse tumorale : vrai ou faux ? ⇒ Vrai/Faux
@@ -19789,6 +19821,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Pancréas calcifié à 45 ans : quelle cause en premier ?
 ~ D’où vient le plus souvent une pancréatite chronique ?
 - Mucoviscidose / Hyperparathyroïdie / Auto-immunité
+~ Calcifications pancréatiques et stéatorrhée : quel toxique est le plus souvent responsable ?
 
 @ r61-kepi-ov1-hpv
 = Dépistage du cancer du col : âge du passage de la cytologie au test HPV ? ⇒ Âge de 30 ans
@@ -20922,16 +20955,19 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Quels examens pour le diagnostic étiologique d’une lithiase ? ⇒ Analyse du calcul par spectrophotométrie infrarouge ; Calcémie ; Calciurie des 24 heures ; pH des urines du réveil
 ~ Calcul urinaire : comment en trouver la cause ?
 ~ Bilan étiologique d’une lithiase : quels examens ?
+~ Lithiase expulsée et recueillie au filtre : quel bilan demander ?
 
 @ r61-lith-e3-bil1
 = Lithiase : dosages sur la diurèse de 24 heures ? ⇒ Calciurie ; Natriurèse ; Volume de diurèse
 ~ Urines des 24 heures d’un lithiasique : que mesurer ?
 ~ Calculs récidivants : quels dosages urinaires ?
+~ Recueil urinaire d’une journée entière : que dose-t-on après deux calculs ?
 
 @ r61-lith-y2-bio1
 = Lithiase urinaire : bilan métabolique de première intention ? ⇒ Spectrophotométrie infrarouge ; Calciurie des 24 h ; pH urinaire du réveil
 ~ Premier calcul : quel bilan métabolique ?
 ~ Lithiase : que doser et analyser en première ligne ?
+~ Première crise de colique néphrétique passée : quelles analyses de base ?
 
 @ r61-splm-c3-htp1
 = Splénomégalie : signes associés évocateurs d’hypertension portale ? ⇒ Circulation veineuse collatérale ; Ascite ; Angiomes stellaires
@@ -21801,6 +21837,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Cancers de l’enfant : vrai ou faux ? ⇒ Rares, leucémies puis tumeurs cérébrales, survie environ 80 %
 ~ Cancers pédiatriques : fréquence et guérison : vrai ou faux ?
 ~ Que savoir des cancers avant 15 ans ? Vrai ou faux ?
+~ Oncologie pédiatrique : types, fréquence, pronostic, vrai ou faux ?
 
 @ lot-289-09
 = Vrai ou faux sur l’imagerie devant une hernie pariétale ? ⇒ Inutile si diagnostic clinique certain
@@ -27282,6 +27319,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel signe hémodynamique complique un pH sous 7 ?
 ~ pH à 6,92, marbrures, 70/35 : quel signe de gravité ?
 - Hoquet / Myosis / Hypersalivation
+~ Acidose métabolique sévère : quelle défaillance circulatoire guetter ?
 
 @ r61-v71-267-43
 = Alcalose métabolique profonde : quel accident neurologique redouter ? ⇒ Convulsions
@@ -27300,6 +27338,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel ion quitte la cellule en échange des protons ?
 ~ Insuffisance rénale, pH à 7,08, ondes T amples : quel ion ?
 - Lithium / Cuivre / Sélénium
+~ Acidose et ECG menaçant : quel électrolyte vérifier en premier ?
 
 @ r61-v71-268-01
 = Calcium total trompeur : quel dosage dit la vérité ? ⇒ Calcémie ionisée
@@ -27403,6 +27442,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Ascite du cirrhotique : par quel diurétique commence-t-on ?
 ~ Cirrhose, 6 kg de plus, natriurèse basse : quelle molécule d’abord ?
 - Indapamide / Dapagliflozine / Triamtérène
+~ Œdèmes et ascite d’une cirrhose : quel antagoniste hormonal prescrire en premier ?
 
 @ r61-v71-257-19
 = Furosémide à forte dose insuffisant : quelle classe ajouter pour bloquer le tube distal ? ⇒ Thiazidiques
@@ -27427,6 +27467,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Œdème iatrogène des jambes : pourquoi un diurétique ne règle-t-il rien, que faire ?
 ~ HTA contrôlée, chevilles gonflées depuis l’inhibiteur calcique : que faire ?
 - Restreindre l’eau / Porter un plâtre / Attendre un an
+~ Œdème des chevilles dû à un inhibiteur calcique : quelle attitude adopter ?
 
 @ r61-v71-295-03
 = Moelle comprimée par une métastase : quel médicament injecter avant même l’IRM ? ⇒ Corticothérapie à forte dose
@@ -27550,6 +27591,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Pourquoi poursuivre la surveillance ORL au-delà de cinq ans ?
 ~ Laryngectomisé en 2017, fume encore, toux nouvelle : que redouter ?
 - Ostéoporose / Hépatite auto-immune / Glaucome
+~ Tabac poursuivi après une tumeur du larynx : quel événement guetter ?
 
 @ r61-v71-298-21
 = Voix rauque d’un fumeur : au bout de combien de temps voir un ORL ? ⇒ Plus de 3 semaines
@@ -27563,6 +27605,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quelle région ORL est protégée par la vaccination contre l’HPV ?
 ~ Non-fumeur de 48 ans, ganglion kystique, p16 positif : où chercher la tumeur ?
 - Sinus maxillaire / Lèvre / Oreille moyenne
+~ Carcinome lié à HPV : quelle partie de la gorge touche-t-il ?
 
 @ r61-v71-298-23
 = Fumer et boire : quel effet sur le risque de cancer ORL ? ⇒ Ils se multiplient
@@ -27581,6 +27624,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Chéilite actinique puis carcinome labial : quel agent en cause ?
 ~ Marin pêcheur, croûte de la lèvre du bas depuis trois mois : quel agent ?
 - Vent / Poussière / Peinture
+~ Carcinome de la lèvre inférieure : quel facteur environnemental l’explique ?
 
 @ r61-v71-298-26
 = Travailleurs du bois : comment dépister un adénocarcinome de l’ethmoïde ? ⇒ Nasofibroscopie
@@ -27618,6 +27662,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Hyposialie après irradiation : que ressent le patient ?
 ~ Six mois après ses rayons, il avale en buvant sans cesse : quelle séquelle ?
 - Fourmillement des lèvres / Mâchoire luxée / Odorat exacerbé
+~ Glandes salivaires irradiées : de quoi se plaint le patient au repas ?
 
 @ r61-v71-298-30
 = Leucoplasie d’un fumeur : comment la décrit-on par exclusion ? ⇒ Plaque blanche non détachable inclassable
@@ -27654,6 +27699,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quelle modification électrique redouter quand le calcium est très haut ?
 ~ Myélome, somnolent, calcémie à 3,6 : que chercher à l’ECG ?
 - Onde delta / PR court / Sous-décalage en cupule
+~ Hypercalcémie : quel intervalle de l’ECG se modifie, et dans quel sens ?
 
 @ r61-v71-268-12
 = Calcium élevé et tubule insensible à l’ADH : quel trouble en résulte ? ⇒ Diabète insipide néphrogénique
@@ -27666,6 +27712,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel médicament cardiaque devient toxique quand la calcémie monte ?
 ~ FA, nausées, calcémie à 3,3, bigéminisme : quel médicament incriminer ?
 - Atorvastatine / Apixaban / Nitroglycérine
+~ Hypercalcémie d’un cardiaque : quel traitement en cours devient dangereux ?
 
 @ r61-v71-268-14
 = Quel tableau clinique accompagne d’ordinaire une calcémie à 2,75 mmol/L ? ⇒ Asymptomatique
@@ -27686,6 +27733,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel tableau de l’humeur justifie de doser la calcémie ?
 ~ Femme de 62 ans ralentie, sans envie, assoiffée : quel tableau masque l’hypercalcémie ?
 - Trouble panique / Boulimie / Trouble délirant persistant
+~ Hypercalcémie chronique : avec quel trouble psychique la confond-on ?
 
 @ r61-v71-268-17
 = PTH élevée : quel organe abdominal souffre le plus de l’excès de calcium ? ⇒ Rein
@@ -28067,6 +28115,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel aspect protéique associe défaut de synthèse et excès d’IgA ?
 ~ Chevilles gonflées, angiomes stellaires, TP à 45 % : quel tracé attendre ?
 - Hypergammaglobulinémie monoclonale / Absence de gamma / Alpha-1 effondrées
+~ Cirrhose : quel profil dessine l’électrophorèse des protéines sériques ?
 
 @ r61-v71-259-04
 = Protéinurie massive : que montre le bilan lipidique ? ⇒ Hypercholestérolémie
@@ -28106,24 +28155,28 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel trouble ionique mortel fait brancher un malade atteint de GNRP ?
 ~ GNRP, 7,4 mmol/L de potassium, QRS larges : quel motif de dialyse ?
 - Hypocalcémie légère / Hypophosphatémie / Hyperuricémie
+~ Glomérulonéphrite rapidement progressive : quelle anomalie rend la dialyse urgente ?
 
 @ r61-v71-261-08
 = Croissants à la biopsie : de quoi dépend surtout la récupération du rein ? ⇒ Délai de traitement
 ~ Pourquoi dit-on que chaque jour perdu coûte des néphrons ?
 ~ Hémoptysie et créatinine à 280, week-end férié : quel facteur menace son rein ?
 - Âge du médecin / Saison / Régime végétarien
+~ GNRP : quel élément, maîtrisable par le médecin, pèse sur le pronostic rénal ?
 
 @ r61-v71-261-09
 = Rein qui se bouche en trois semaines, cylindres hématiques : quel geste diagnostique ? ⇒ Ponction-biopsie rénale
 ~ Quel examen compte les glomérules avec croissants ?
 ~ Créatinine passée de 80 à 350 µmol/L, hématurie : quel examen dans les 24 heures ?
 - Lavage alvéolaire / Myélogramme / Coloscopie
+~ Suspicion de GNRP : quel examen affirme la prolifération extracapillaire ?
 
 @ r61-v71-261-10
 = Biopsie d’un rein à croissants un dimanche : qu’est-ce que cela permet ? ⇒ Débuter le traitement sans retard
 ~ Que gagne-t-on à prélever le rein dès le premier jour ?
 ~ Néphrologue d’astreinte, créatinine qui double : pourquoi prélever ce soir ?
 - Occuper le lit / Attendre les ANCA / Mesurer le DFG
+~ GNRP : quel est l’intérêt d’obtenir l’histologie en urgence ?
 
 @ r61-v71-261-11
 = Écolier hypertendu et gonflé après un impétigo : quel traitement symptomatique ? ⇒ Furosémide et restriction sodée
@@ -28948,6 +29001,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Comment vider manuellement une vessie tamponnée ?
 ~ Globe et sonde bouchée après une résection de prostate : quel geste manuel ?
 - Retrait simple / Attente de 24 heures / Instillation d’alcool
+~ Hématurie avec rétention par caillots : quel geste faire avant l’irrigation ?
 
 @ r61-v71-296-13
 = Antithyroïdien et angine ulcéreuse fébrile : quel diagnostic ? ⇒ Agranulocytose médicamenteuse
@@ -29177,12 +29231,14 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quelle hémorragie prévient-on par ligature élastique ?
 ~ Cirrhose, rate à quatre travers de doigt, vomit du sang rouge : quelle cause ?
 - Ulcère / Mallory-Weiss / Fistule aortique
+~ Splénomégalie d’hypertension portale : quel accident digestif menace le malade ?
 
 @ r61-v71-275-18
 = Circulation collatérale et grosse rate : quel mécanisme ? ⇒ Hypertension portale
 ~ Quel mécanisme explique ascite, varices et rate augmentée ?
 ~ Buveur, veines visibles autour du nombril, rate palpable : quel mécanisme ?
 - Hémopathie / Infection / Insuffisance cardiaque
+~ Cirrhose, rate augmentée, plaquettes basses : quel phénomène vasculaire relie le tout ?
 
 @ r61-v71-253-12
 = Repas énormes et honteux, sans vomissement ni jeûne : quel trouble ? ⇒ Hyperphagie boulimique

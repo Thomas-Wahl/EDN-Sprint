@@ -1412,6 +1412,7 @@ x Une seule hémoculture suffit avant de traiter ⇄ Trois paires d’hémocultu
 ~ S. gallolyticus dans les hémocultures : où regarder ?
 ~ Endocardite à streptocoque du groupe D : quel examen digestif ?
 - Scanner des sinus / Biopsie gastrique
+~ Streptocoque du tube digestif sur une valve : quelle exploration programmer ?
 
 @ r61-ei-n2-emb1
 = Localisations emboliques d’une endocardite du cœur gauche ? ⇒ Cerveau ; Rate ; Reins ; Membres
@@ -5326,6 +5327,7 @@ x Une CRP haute prouve une bactérie ⇄ Une CRP haute peut avoir d’autres cau
 ~ Drépanocytaire : pourquoi le pneumocoque le tue-t-il ?
 ~ Rate détruite par la drépanocytose : quelle conséquence immunitaire ?
 - Excès d’IgE / Manque de vitamine C
+~ SS homozygote et sepsis foudroyant : quel état de la rate l’explique ?
 
 @ r61-sep3-pct
 = CRP et procalcitonine dans le sepsis : vrai ou faux ? ⇒ Aucune ne retarde l’antibiothérapie ; la PCT aide à raccourcir le traitement
@@ -5347,6 +5349,7 @@ x La PCT donne le nom du germe ⇄ La PCT ne donne pas le nom du germe
 = Germe principal du purpura fulminans ? ⇒ Méningocoque
 ~ Quelle bactérie donne un purpura fulminans ?
 ~ Purpura et choc foudroyant : quel germe ?
+~ Purpura fulminans : quel germe rend la déclaration urgente à l’ARS ?
 
 @ r61-sep3-pf-ordre
 = Ordonne la conduite devant un purpura fulminans au cabinet ⇒ C3G, appel du 15, remplissage, transfert en réanimation
@@ -8614,6 +8617,7 @@ x Une seule grossesse vaccinée protège les suivantes ⇄ Chaque grossesse dema
 ~ Coqueluche : que sais-tu ?
 ~ Toux coquelucheuse : tri du vrai et du faux.
 + L’immunité vaccinale s’estompe avec le temps ⇄ L’immunité vaccinale dure toute la vie
+~ Coqueluche : contagion, traitement, vaccin, que faut-il savoir ? Vrai ou faux ?
 
 @ r61-coq-r-cpl1
 = Nourrisson coquelucheux : surveillance des complications ? ⇒ Désaturations lors des quintes ; Apnées ; Bradycardies ; Pneumopathie de surinfection
@@ -9186,6 +9190,7 @@ x Toute la classe est renvoyée ⇄ Les enfants sans toux restent à l’école
 ~ Varicelle : de quel type est l’éruption ?
 ~ Quelle lésion élémentaire signe une varicelle ?
 - Éruption morbilliforme / Éruption en cocarde
+~ Primo-infection à VZV : quel type de lésion couvre la peau ?
 
 @ r61-exan-p-b19a
 = Terrain et complication du parvovirus B19 : appariez. ⇒ Appariement
@@ -9872,6 +9877,7 @@ x Le VHA laisse un portage chronique ⇄ Le VHA guérit sans portage chronique
 = Transaminases à 50 N après un état de choc, normalisation rapide en quelques jours ? ⇒ Hépatite ischémique
 ~ Choc puis transaminases explosives qui chutent en quelques jours : quelle cause ?
 ~ Bas débit et cytolyse majeure passagère : quelle atteinte du foie ?
+~ Cytolyse massive au lendemain d’un choc cardiogénique : quel diagnostic porter ?
 
 @ r61-hep-l3-def1
 = Définition d’une hépatite : vrai ou faux ? ⇒ Vrai/Faux
@@ -13248,6 +13254,7 @@ x La viande cuite les transmet mieux ⇄ Une cuisson suffisante réduit le risqu
 = Indications de l’examen parasitologique des selles ? ⇒ Diarrhée persistante ; Retour de zone tropicale ; Immunodépression
 ~ Diarrhée : quand chercher des parasites ?
 ~ Quand demander un examen parasitologique des selles ?
+~ Selles liquides : quels contextes justifient de rechercher un parasite ?
 
 @ r61-dia-f-atb1
 = Salmonellose avec sepsis grave : antibiothérapie probabiliste ? ⇒ C3G intraveineuse
@@ -13947,6 +13954,7 @@ x L’eau pure suffit ⇄ L’eau pure ne suffit pas
 ~ Pourquoi éviter le cotrimoxazole chez un nouveau-né ?
 ~ Sulfamides et nouveau-né : quel danger cérébral ?
 - Surdité / Syndrome gris
+~ Sulfaméthoxazole et bilirubine du nouveau-né : quel accident redouter ?
 
 @ r61-ainf-c3-bhre1
 = Bactéries hautement résistantes émergentes ? ⇒ Entérobactéries productrices de carbapénémases ; Entérocoques résistants aux glycopeptides
@@ -13975,6 +13983,7 @@ x L’eau pure suffit ⇄ L’eau pure ne suffit pas
 = Associe chaque infection à la durée d’antibiothérapie recommandée. ⇒ Cystite simple : dose unique ou 3-5 j ; PAC stable : 3 j ; PNA simple : 7 j
 ~ Combien de jours d’antibiotique pour chaque infection ?
 ~ Relie chaque infection à sa durée de traitement.
+~ Angine, érysipèle, prostatite : combien de jours traiter chaque infection ?
 
 @ r61-ainf-e-nat1
 = Céphalosporines et entérocoques : type de résistance ? ⇒ Naturelle
@@ -14079,6 +14088,7 @@ x Une bronchite de l’adulte sain en demande un ⇄ Une bronchite de l’adulte
 = Antibiotique et effet redouté chez l’enfant : appariez. ⇒ Appariement
 ~ Antibiotiques de l’enfant : quel danger pour lequel ?
 ~ Relie chaque antibiotique à son risque pédiatrique.
+~ Enfant traité par antibiotique : quel accident attribuer à quelle famille ?
 
 @ r61-ainf-n3-res1
 = Résistance bactérienne aux antibiotiques : conséquences ? ⇒ Échecs thérapeutiques ; Surmortalité ; Recours à des antibiotiques plus larges ; Diffusion épidémique
@@ -15027,12 +15037,14 @@ x Une exposition ancienne est sans intérêt ⇄ Une exposition ancienne peut su
 = Équipe pluridisciplinaire de santé au travail : membres ? ⇒ Infirmiers en santé au travail ; Intervenants en prévention des risques ; Assistants de service de santé au travail
 ~ Qui travaille avec le médecin du travail ?
 ~ Service de santé au travail : quels métiers ?
+~ Autour du médecin du travail : quels professionnels composent l’équipe ?
 
 @ r61-smt-h3-out1
 = Médecin du travail : part du temps consacrée au milieu de travail ? ⇒ Un tiers
 ~ Médecin du travail : combien de temps sur le terrain ?
 ~ Quelle part de son temps le médecin du travail passe-t-il en entreprise ?
 - Les deux tiers / La totalité
+~ Visites d’ateliers et études de poste : quelle part du temps médical ?
 
 @ r61-smt-i3-act1
 = Service de santé au travail : modes d’action ? ⇒ Visites des lieux de travail ; Mesures d’exposition ; Participation au CSE
@@ -15050,6 +15062,7 @@ x Une exposition ancienne est sans intérêt ⇄ Une exposition ancienne peut su
 = Évaluation des risques professionnels : étapes ? ⇒ Identifier les dangers
 ~ Risques d’un atelier : par quelle étape commencer, par laquelle finir ?
 ~ Remets dans l’ordre l’évaluation des risques au travail.
+~ Prévention en entreprise : comment s’enchaînent les étapes de l’évaluation ?
 
 @ r61-smt-o-org1
 = Médecin du travail depuis la loi de 2021 : vrai ou faux ? ⇒ Évaluer
@@ -15088,6 +15101,7 @@ x Il prescrit les arrêts maladie ⇄ Le médecin traitant prescrit les arrêts 
 = Documents rédigés par le médecin du travail ? ⇒ Fiche d’entreprise ; Attestations de suivi ; Avis d’aptitude ou d’inaptitude ; Signalement de maladie à caractère professionnel
 ~ Que rédige le médecin du travail ?
 ~ Santé au travail : quels écrits signe le médecin ?
+~ Médecin du travail : de quels documents est-il l’auteur ?
 
 @ r61-smt-v-collectif
 = Gestion des risques professionnels : vrai ou faux ? ⇒ Collectif avant individuel, document unique
@@ -16778,6 +16792,7 @@ x Elle est contagieuse ⇄ Elle n’est pas contagieuse
 = Urticaire : mécanismes ? ⇒ Activation des mastocytes ; Libération d’histamine ; Vasodilatation et œdème dermique
 ~ Urticaire : que se passe-t-il dans la peau ?
 ~ Plaques d’urticaire : quels mécanismes ?
+~ De la dégranulation à la papule : quels phénomènes expliquent l’urticaire ?
 
 @ r61-ur-l-phy2
 = Angio-œdème sans urticaire, inefficacité des antihistaminiques : mécanisme ? ⇒ Excès de bradykinine
@@ -20619,6 +20634,7 @@ x Il est bénin et sans lien avec les vaisseaux ⇄ Il peut révéler une maladi
 ~ SAPL : quand le retenir ?
 ~ Syndrome des antiphospholipides : tri du vrai et du faux.
 + Une thrombose est un critère clinique ⇄ Une hémorragie est un critère clinique
+~ Thromboses et pertes fœtales : quelles règles pour le diagnostic ? Vrai ou faux ?
 
 @ r61-lup2-sapl-ttt
 = SAPL thrombotique : vrai ou faux ? ⇒ AVK au long cours, souvent à vie ; AOD déconseillés
@@ -24658,6 +24674,7 @@ x La sérologie est négative dans l’abcès du foie ⇄ La sérologie est posi
 ~ Autoprélèvement et test HPV : vrai ou faux ?
 + Un test positif conduit à un frottis ⇄ Un test positif conduit à une conisation
 + Il est réservé aux 30-65 ans ⇄ Il est réservé aux plus de 65 ans
+~ Prélèvement fait par la femme elle-même : pour qui, pour chercher quoi ? Vrai ou faux ?
 
 @ r61-ist-prev2
 = Vrai ou faux sur la vaccination HPV en France ⇒ Garçons et filles dès 11 ans
@@ -25764,6 +25781,7 @@ x Le début après 60 ans est typique ⇄ Le début se fait avant 45 ans
 ~ Genou gonflé et chondrocalcinose : vrai ou faux ?
 x Les cristaux sont de forte biréfringence négative ⇄ Les cristaux sont faiblement biréfringents positifs
 x L’homme de 30 ans est typique ⇄ Le sujet âgé est typique
+~ Arthrite à microcristaux losangiques : bilan et traitement, vrai ou faux ?
 
 @ r61-fimd-r3-por1
 = Neutropénique fébrile : cathéter, tube digestif et poumon comme portes d’entrée, vrai ou faux ? ⇒ Vrai/Faux
@@ -25778,6 +25796,7 @@ x L’homme de 30 ans est typique ⇄ Le sujet âgé est typique
 ~ Yeux rouges et dos raide : vrai ou faux ?
 + Un œil rouge impose un avis en 24 heures ⇄ Un œil rouge attend un mois
 + Une insuffisance aortique est possible ⇄ Un rétrécissement mitral est possible
+~ Spondyloarthrite : à quoi ressemblent les atteintes de l’œil et du poumon ? Vrai ou faux ?
 
 @ r61-allg-s2-pai1
 = Éducation thérapeutique dans l’allergie alimentaire : vrai ou faux ? ⇒ Vrai/Faux
@@ -25785,6 +25804,7 @@ x L’homme de 30 ans est typique ⇄ Le sujet âgé est typique
 ~ Allergie alimentaire, apprendre à réagir : vrai ou faux ?
 x Un seul stylo suffit ⇄ Deux stylos sont disponibles
 x L’antihistaminique précède l’adrénaline ⇄ L’adrénaline passe en premier
+~ Allergie aux fruits à coque et école : que faut-il prévoir ? Vrai ou faux ?
 
 @ r61-exan-q-vari3
 = Varicelle de l’enfant : vrai ou faux ? ⇒ Fièvre modérée
@@ -25792,6 +25812,7 @@ x L’antihistaminique précède l’adrénaline ⇄ L’adrénaline passe en pr
 ~ Enfant couvert de boutons qui grattent : vrai ou faux ?
 + Les muqueuses peuvent être touchées ⇄ Les paumes sont touchées en premier
 + L’incubation est de 14 jours ⇄ L’incubation est de 2 jours
+~ Primo-infection à VZV à 4 ans : aspect et précautions, vrai ou faux ?
 
 @ r61-zoo-u2-gri1
 = Maladie des griffes du chat : vrai ou faux ? ⇒ Vrai/Faux
@@ -25807,6 +25828,7 @@ x La sérologie est inutile ⇄ La sérologie aide au diagnostic
 ~ Purpura palpable : vrai ou faux ?
 + Il est aggravé par la station debout ⇄ Il est aggravé par le froid seul
 + La biopsie vise une lésion de moins de 48 h ⇄ La biopsie vise une peau saine
+~ Purpura avec numération normale : que faut-il en savoir ? Vrai ou faux ?
 
 @ r61-ioa-w2-art1
 = Arthrite septique de l’adulte : vrai ou faux ? ⇒ Vrai/Faux
@@ -26654,6 +26676,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Femme de 25 à 29 ans : quel dépistage du col et à quel rythme ?
 ~ Frottis avant 30 ans : quel calendrier ?
 - Test HPV annuel / Cytologie tous les 5 ans / Aucun dépistage avant 30 ans
+~ Première participation au dépistage du col à 25 ans : quel test, quel rythme ?
 
 @ r61-ist-c3-tpe1
 = Rapport à risque de VIH il y a 24 h : mesure de prévention ? ⇒ Traitement post-exposition antirétroviral
@@ -27344,6 +27367,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ CD4 à 150 : quel médicament préventif ?
 ~ Prévenir la pneumocystose d’un patient VIH : par quoi ?
 - Isoniazide / Aciclovir / Doxycycline
+~ Moins de 200 CD4 : quelle molécule prescrire contre pneumocystose et toxoplasmose ?
 
 @ r61-allg-u3-hym1
 = Réactions systémiques aux piqûres d’hyménoptères en population générale : fréquence ? ⇒ Quelques %
@@ -27406,12 +27430,14 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Purpura fulminans : quelle bactérie d’abord ?
 ~ Fièvre et taches nécrotiques extensives : quel germe domine ?
 - Haemophilus influenzae b / Listeria monocytogenes / Pseudomonas aeruginosa
+~ Diplocoque à Gram négatif et purpura foudroyant : quelle bactérie ?
 
 @ r61-sep3-ov2-pf1
 = Étudiant, fièvre, purpura nécrotique extensif et choc : bactérie la plus probable ? ⇒ Méningocoque
 ~ Jeune adulte choqué avec purpura extensif : quel germe suspecter ?
 ~ Internat, fièvre et purpura en quelques heures : quelle bactérie ?
 - Salmonelle / Streptocoque B / Pasteurella
+~ Purpura fulminans du jeune : quel germe invasif des collectivités est en cause ?
 
 @ r61-fimd-b3-pe1
 = Neutropénie fébrile : mécanisme de l’infection d’origine digestive ? ⇒ Translocation bactérienne
@@ -27436,24 +27462,28 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Comment attrape-t-on Taenia saginata ?
 ~ Quel aliment transmet le ver solitaire du bœuf ?
 - Poisson d’eau douce cru / Charcuterie de porc / Lait non pasteurisé
+~ Steak tartare et ver plat : par quoi l’homme s’infeste-t-il ?
 
 @ r61-pdig-ov2-tae1
 = Tænia adulte dans l’intestin : longueur habituelle ? ⇒ Plusieurs mètres
 ~ Quelle longueur atteint un ver solitaire ?
 ~ Taenia : quelle taille à l’âge adulte ?
 - Environ 5 cm / Environ 50 cm / 100 mètres
+~ Ver plat intestinal de l’adulte : quel ordre de grandeur pour sa longueur ?
 
 @ r61-vasc-purpura-photo
 = Lésions pourpres palpables des chevilles, en poussées, plaquettes normales : diagnostic ? ⇒ Purpura vasculaire
 ~ Photo : taches pourpres en relief des jambes, plaquettes normales. Quelle cause ?
 ~ Purpura palpable et déclive : quel mécanisme ?
 - Purpura par carence en vitamine K / Angiomes stellaires / Dermite ocre
+~ Taches en relief des jambes ne s’effaçant pas : à quel type de lésion a-t-on affaire ?
 
 @ r61-ainf-b3-cls1
 = Linézolide : classe d’antibiotiques ? ⇒ Oxazolidinones
 ~ À quelle classe appartient le linézolide ?
 ~ Linézolide : quelle famille d’antibiotiques ?
 - Macrolides / Lipopeptides / Pénèmes
+~ Anti-staphylocoque résistant, actif par voie orale : de quelle famille est le linézolide ?
 
 @ r61-ainf-q3-tet1
 = Tétracyclines : contre-indication liée à l’âge ? ⇒ Enfant de moins de 8 ans
@@ -28285,21 +28315,25 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Éléments à rechercher à l’interrogatoire d’une fièvre prolongée ? ⇒ Voyages ; Contact animal ; Prise médicamenteuse récente ; Contage tuberculeux
 ~ Fièvre qui dure : que demander au patient ?
 ~ Fièvre prolongée : quels points d’interrogatoire ?
+~ Température élevée depuis trois semaines : quelles questions poser ?
 
 @ r61-fpro-f3-exam1
 = Fièvre prolongée : signes cutanés orientant l’enquête ? ⇒ Faux panaris d’Osler ; Purpura vasculaire ; Érythème noueux
 ~ Fièvre prolongée : que chercher sur la peau ?
 ~ Quelles lésions cutanées aident devant une fièvre qui dure ?
+~ Fièvre depuis un mois : quelles lésions de la peau feraient avancer l’enquête ?
 
 @ r61-fpro-q2-ex1
 = Fièvre prolongée inexpliquée : éléments d’examen à ne pas oublier ? ⇒ Palpation des artères temporales ; Foyers dentaires ; Toucher rectal ; Examen des seins
 ~ Fièvre inexpliquée : que faut-il palper et regarder ?
 ~ Examen d’une fièvre prolongée : quels gestes systématiques ?
+~ Fièvre de trois semaines : quels gestes d’examen négligés faut-il refaire ?
 
 @ r61-fpro-z2-exm1
 = Fièvre prolongée : zones d’examen souvent oubliées ? ⇒ Organes génitaux ; Artères temporales ; État dentaire
 ~ Fièvre prolongée : où oublie-t-on d’examiner ?
 ~ Quels sites réexaminer devant une fièvre persistante ?
+~ Bilan de fièvre négatif : quelles régions du corps n’ont pas été vues ?
 
 @ r61-vasc-differentiels
 = Quels diagnostics éliminer avant de retenir une vascularite primitive ? ⇒ Endocardite infectieuse ; Emboles de cholestérol ; Syndrome des antiphospholipides ; Myxome de l’oreillette
@@ -28346,6 +28380,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = VIH, CD4 < 200/mm³ : cotrimoxazole prévient ? ⇒ Pneumocystose ; Toxoplasmose cérébrale
 ~ CD4 effondrés : contre quoi protège le cotrimoxazole ?
 ~ Cotrimoxazole préventif chez un patient VIH : quelles infections évite-t-il ?
+~ Sida non traité : quelles infections opportunistes le même comprimé évite-t-il ?
 
 @ r61-allg-arachide
 = Prise en charge d’un enfant après anaphylaxie à l’arachide ? ⇒ Éviction de l’arachide ; Deux stylos d’adrénaline auto-injectable ; Bilan allergologique avec IgE anti-Ara h 2
@@ -28417,11 +28452,13 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Purpura fulminans à méningocoque : mesures autour du cas ? ⇒ Déclaration obligatoire ; Antibioprophylaxie des contacts ; Vaccination selon le sérogroupe
 ~ Méningococcémie : que faire pour l’entourage ?
 ~ Cas de purpura fulminans : quelles mesures collectives ?
+~ Interne d’un lycée atteint de méningococcémie : quelles actions autour de lui ?
 
 @ r61-sep3-i3-pf1
 = Purpura fulminans : germes et conduite ? ⇒ Pneumocoque chez l’asplénique ; Ceftriaxone immédiate ; Antibioprophylaxie des contacts proches
 ~ Purpura fulminans : quel germe selon le terrain, quel geste ?
 ~ Purpura fébrile et choc : quelles affirmations sont justes ?
+~ Fièvre et purpura nécrotique : quelle bactérie, quel traitement ? Que retenir ?
 
 @ r61-fimd-l3-pe1
 = Fièvre du neutropénique : principales portes d’entrée ? ⇒ Digestive ; Cathéter veineux central ; Pulmonaire
@@ -28437,11 +28474,13 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Spondylarthrite : atteintes de l’œil, du cœur et de l’intestin ? ⇒ Uvéite antérieure aiguë ; Troubles de conduction ; Rectocolite hémorragique
 ~ Spondylarthrite : que chercher hors des articulations ?
 ~ SpA : quelles atteintes oculaires, cardiaques et digestives ?
+~ Lombalgie inflammatoire du jeune : quelles maladies associées dépister ?
 
 @ r61-spa-w2-ext1
 = Manifestations extra-articulaires des spondyloarthrites ? ⇒ Uvéite antérieure aiguë ; Psoriasis ; MICI ; Insuffisance aortique
 ~ Rhumatisme axial : quels organes en plus du squelette ?
 ~ Spondyloarthrite : quelles manifestations associées ?
+~ Spondyloarthrite : quelles atteintes imposent un avis d’un autre spécialiste ?
 
 @ r61-orei-vaccin
 = Prévention des oreillons ? ⇒ ROR à 12 mois ; Deuxième dose à 16-18 mois ; Rattrapage chez les personnes nées depuis 1980
@@ -28452,21 +28491,25 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Quelles caractéristiques épidémiologiques des maladies auto-immunes sont exactes ? ⇒ Elles touchent 5 à 8 % de la population ; Elles prédominent chez la femme ; Elles débutent souvent chez l’adulte jeune ; Elles peuvent s’associer chez un même patient
 ~ Maladies auto-immunes : qui touchent-elles ?
 ~ Auto-immunité : quelles données épidémiologiques sont justes ?
+~ Maladies auto-immunes en France : fréquence, sexe, terrain, que retenir ?
 
 @ r61-vasc-e3-pv1
 = Purpura vasculaire : aspect clinique typique ? ⇒ Infiltré ; Déclive ; Évolution par poussées
 ~ Purpura d’origine vasculaire : quels traits ?
 ~ Purpura palpable : comment se présente-t-il ?
+~ Taches qui ne s’effacent pas et se sentent au doigt : quels autres caractères ?
 
 @ r61-bcm-u3-cmp1
 = Bactériémie à Staphylococcus aureus : complications à rechercher ? ⇒ Endocardite ; Spondylodiscite ; Abcès profonds
 ~ S. aureus dans le sang : où peut-il se fixer ?
 ~ Septicémie à staphylocoque doré : quelles localisations ?
+~ Staphylocoque doré dans les hémocultures : quels foyers secondaires traquer ?
 
 @ r61-herp-virologie
 = Caractéristiques communes des herpèsvirus ? ⇒ Virus à ADN enveloppé ; Réactivations possibles ; Contrôle par l’immunité cellulaire
 ~ Herpèsvirus : quels points communs ?
 ~ HSV, VZV, CMV : que partagent ces virus ?
+~ De l’herpès au zona : quelles propriétés rapprochent ces agents ?
 
 @ lot-177-10
 = Effets indésirables des fluoroquinolones ? ⇒ Rupture du tendon d’Achille ; Photosensibilisation ; Allongement du QT
@@ -29278,6 +29321,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Associe chaque âge au test de dépistage du col ⇒ 30 à 65 ans : test HPV tous les 5 ans
 ~ Col de l’utérus : quel test à quel âge ?
 ~ Cytologie ou test HPV : selon l’âge ?
+~ Cancer du col : de 25 à 65 ans, quel examen proposer et quand ?
 
 @ edn-198-age
 = Associe chaque microcristal à son terrain typique. ⇒ Urate : homme 40-60 ans, syndrome métabolique ; PPCa : sujet âgé ; apatite : femme 40-60 ans, épaule
@@ -29552,6 +29596,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Épidémiologie des bactériémies : vrai ou faux ? ⇒ E. coli en tête, puis S. aureus ; mortalité 15 à 30 %
 ~ Bactéries dans le sang : fréquence et germes. Vrai ou faux ?
 ~ Bactériémies : origine et mortalité. Vrai ou faux ?
+~ Hémocultures positives : germes, origine, gravité, vrai ou faux ?
 
 @ lot-177-15
 = Vancomycine : vrai ou faux ? ⇒ Gram positif dont SARM, IV ; per os pour C. difficile ; néphrotoxique, red man
@@ -29892,31 +29937,37 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Purpura fulminans : relier chaque situation au germe ou à la mesure ⇒ Appariement
 ~ Purpura fulminans : quel germe ou quelle mesure ?
 ~ Relie chaque contexte de purpura fulminans à sa réponse.
+~ Rate absente, entourage, premier geste : quelle réponse face au purpura fulminans ?
 
 @ edn-197-uveite
 = Associe chaque atteinte extra-articulaire à son organe. ⇒ Œil : uvéite antérieure aiguë ; peau : psoriasis ; intestin : MICI ; cœur : insuffisance aortique, BAV
 ~ Spondyloarthrite : que touche-t-elle hors des articulations ?
 ~ Relie chaque organe à son atteinte dans la spondyloarthrite.
+~ Œil, peau, intestin : quelle maladie accompagne la spondyloarthrite ?
 
 @ r61-spa-d3-ext1
 = Atteinte extra-articulaire de spondyloarthrite et organe : appariez. ⇒ Appariement
 ~ Spondyloarthrite : quelle maladie pour chaque organe ?
 ~ Relie œil, peau, intestin et cœur à leur atteinte.
+~ Rachialgie inflammatoire : quelle atteinte chercher organe par organe ?
 
 @ r61-spa-n3-ext1
 = Associer chaque manifestation extra-articulaire de spondyloarthrite à son organe ⇒ Appariement
 ~ Signes hors articulations : que révèlent-ils dans la spondyloarthrite ?
 ~ Relie chaque signe associé à la spondyloarthrite à sa cause.
+~ Spondyloarthrite et nouveau symptôme : que faut-il suspecter ?
 
 @ r61-pdig-x2-tae1
 = Associer chaque parasite à son aspect macroscopique. ⇒ Appariement
 ~ Vers dans les selles : à quoi ressemble chacun ?
 ~ Relie chaque ver intestinal à son aspect.
+~ Élément retrouvé dans les selles : à quel ver fait penser sa forme ?
 
 @ r61-vasc-types
 = Associez chaque vascularite à la taille des vaisseaux atteints. ⇒ Artérite à cellules géantes → gros vaisseaux
 ~ Vascularites : quel calibre de vaisseau pour chacune ?
 ~ Relie chaque vascularite aux vaisseaux qu’elle atteint.
+~ Classification de Chapel Hill : quels vaisseaux pour quelle maladie ?
 
 @ r61-ainf-f3-cla1
 = Classe d’antibiotique et cible bactérienne : appariez. ⇒ Appariement
@@ -30029,11 +30080,13 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Associer chaque signe d’une fièvre prolongée à l’orientation ⇒ Appariement
 ~ Fièvre qui dure : que suggère chaque signe ?
 ~ Relie chaque signe d’une fièvre au long cours à sa cause.
+~ Bilan d’une fièvre traînante : vers quoi mène ce signe d’examen ?
 
 @ r61-fpro-o3-cli1
 = Associer chaque signe clinique à l’étiologie de fièvre prolongée évoquée ⇒ Appariement
 ~ Fièvre prolongée : quelle maladie derrière chaque indice ?
 ~ Souffle, éruption, artère temporale, ganglions : quelle fièvre pour chacun ?
+~ Fièvre qui persiste : quel signe physique pour quelle maladie ?
 
 @ r61-voy-parasitoses-prev
 = Associez chaque mesure préventive au parasite qu’elle évite. ⇒ Ne pas se baigner en eau douce → schistosomes
@@ -30852,6 +30905,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Ordonne les étapes de l’eczéma de contact allergique. ⇒ Sensibilisation, puis révélation 24 à 48 h après réexposition
 ~ De l’haptène à l’eczéma : quelles étapes ?
 ~ Ordonne la naissance d’un eczéma de contact.
+~ Bijou en nickel et sensibilisation : dans quel ordre s’enchaînent les événements ?
 
 @ r61-zoo-rage-pec
 = Classez les étapes de la prise en charge d’une morsure à risque rabique. ⇒ Lavage, centre antirabique, vaccination, immunoglobulines
@@ -34920,6 +34974,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quel antibiotique injecte-t-on à domicile devant un purpura fébrile ?
 ~ Enceinte de 5 mois, mari hospitalisé pour méningocoque : quel antibiotique ?
 - Doxycycline / Vancomycine / Rifabutine
+~ Méningocoque : quelle molécule injectable sert en urgence et chez la femme enceinte ?
 
 @ r61-v71-167-18
 = Quels paramètres font transférer une hépatite aiguë en centre de greffe ? ⇒ TP et facteur V
@@ -34995,6 +35050,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quelle bactérie des furoncles se greffe sur une valve saine ?
 ~ Furoncle négligé, frissons, souffle, emboles cutanés : quel germe ?
 - Escherichia coli / Klebsiella / Listeria
+~ Endocardite aiguë sur valve saine ou du toxicomane : quel germe est en tête ?
 
 @ r61-v71-152-19
 = Quel germe de la peau contamine le plus souvent les hémocultures ? ⇒ Staphylococcus epidermidis
@@ -35228,12 +35284,14 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quelle toxine explique une colite pseudomembraneuse ?
 ~ 82 ans, EHPAD, clindamycine, 38,5 °C et leucocytes à 22 G/L : que chercher ?
 - Toxine tétanique / Élastase / Œufs de ténia
+~ Diarrhée postantibiotique fébrile : que demander au laboratoire ?
 
 @ r61-v71-176-15
 = Quel examen cherche une giardiose ? ⇒ Parasitologie des selles
 ~ Diarrhée de trois semaines au retour d’Asie : quel examen ?
 ~ Randonneur, eau de torrent, ballonnements depuis un mois : quel examen ?
 - Antigène de selles pour H. pylori / Échographie / Sérologie VIH
+~ Diarrhée traînante du voyageur : que demander au laboratoire en premier ?
 
 @ r61-v71-167-26
 = Transaminases à 40 fois la normale : comment nomme-t-on ce profil ? ⇒ Cytolyse
@@ -36134,6 +36192,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Aplasique fébrile : quelle famille d’antibiotiques en première ligne ?
 ~ Leucémie, 0,1 G/L de neutrophiles, 39 °C : quelle famille d’antibiotiques ?
 - Cycline / Bêtalactamine orale de 1re génération / Sulfamide
+~ Neutropénie fébrile : à quelle classe appartient l’antibiotique de première ligne ?
 
 @ r61-v71-158-09
 = Sepsis avec lactate à 5 : quand injecter l’antibiotique ? ⇒ Dans l’heure
@@ -36147,12 +36206,14 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Infarctus spléniques à répétition : quel déficit en résulte ?
 ~ SS homozygote, 3 ans, corps de Howell-Jolly : quel état explique le risque ?
 - Hypersplénisme / Déficit en complément / Leucopénie toxique
+~ Drépanocytose : quel état de la rate justifie vaccins et pénicilline ?
 
 @ r61-v71-158-11
 = Rate retirée après un accident : que remettre au patient à la sortie ? ⇒ Carte et antibiotique de réserve
 ~ Prévention de l’infection fulminante : quel équipement personnel ?
 ~ Il part en randonnée sans rate depuis un an : que doit contenir son sac ?
 - Masque et gel / Thermomètre et aspirine / Ordonnance de fer
+~ Splénectomisé qui voyage : que garder sur soi en permanence ?
 
 @ r61-v71-189-06
 = CH50 effondré : quel déficit chez un jeune aux méningococcies répétées ? ⇒ Déficit en complément
@@ -36773,6 +36834,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Dans quel sexe le prépuce favorise-t-il une pyélonéphrite précoce ?
 ~ Bébé de 5 semaines, E. coli à l’ECBU : quel sexe est le plus probable ?
 - Jumelles / Filles allaitées / Filles nées par césarienne
+~ Pyélonéphrite avant trois mois : quel sexe est le plus souvent atteint ?
 
 @ r61-v71-161-52
 = Proteus ou Pseudomonas dans l’ECBU d’un bébé : quelle anomalie rechercher ? ⇒ Uropathie
@@ -36962,12 +37024,14 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Que faire des valvulopathies natives avant un soin dentaire ?
 ~ Fuite mitrale modérée, dent de sagesse à retirer : que répondre au dentiste ?
 - Systématique à vie / Réservée au détartrage / Par voie IM
+~ Valvulopathie native et extraction dentaire : quelle est la place de l’antibioprophylaxie ?
 
 @ r61-v71-152-67
 = Valve à deux feuillets, détartrage programmé : que répondre au dentiste qui propose de l’amoxicilline ? ⇒ Non, groupe non concerné
 ~ Une malformation aortique simple fait-elle partie des hauts risques d’Osler ?
 ~ Malformation aortique découverte à 25 ans, soin dentaire demain : faut-il couvrir ?
 - Oui, à vie / Oui, si le soin saigne / Non, faire une ETO
+~ Bicuspidie aortique et soins dentaires : l’antibioprophylaxie est-elle justifiée ?
 
 @ r61-v71-152-68
 = Panoramique dentaire chez un porteur de valve : faut-il de l’amoxicilline ? ⇒ Non, muqueuse non lésée
@@ -37034,6 +37098,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Que disent les sociétés savantes avant une endoscopie digestive chez un valvulaire ?
 ~ Valve mécanique, coloscopie mardi, le patient réclame son antibiotique : quelle indication ?
 - Systématique / Réservée aux polypes / Conseillée après 70 ans
+~ Porteur de valve avant une coloscopie : quelle place a l’antibioprophylaxie ?
 
 @ r61-v71-152-78
 = Valve mécanique infectée animée d’un mouvement de bascule à l’ETO : quel mécanisme ? ⇒ Désinsertion de prothèse
@@ -37052,6 +37117,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quelle priorité quand une valve infectée se rompt ?
 ~ Osler connu, orthopnée brutale, souffle diastolique neuf : quelle priorité ?
 - Coloscopie / Rééducation / ETO à 7 jours
+~ Endocardite avec insuffisance cardiaque brutale : qui appeler immédiatement ?
 
 @ r61-v71-152-81
 = Fièvre et souffle, état stable : combien de prélèvements sanguins espacés avant de traiter ? ⇒ 3 paires
@@ -37072,6 +37138,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quelle imagerie recherche rate, reins et cerveau atteints en même temps ?
 ~ Végétation mitrale de 12 mm, examen neurologique normal : quelle imagerie demander ?
 - Coloscanner / Densitométrie / Mammographie
+~ Emboles silencieux d’une endocardite : quel examen explore plusieurs organes à la fois ?
 
 @ r61-v71-152-84
 = Osler avec hémorragie méningée : quelle lésion distale voir à l’angioscanner ? ⇒ Anévrisme infectieux
@@ -37090,6 +37157,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quel accident redoute-t-on devant un anévrisme mycotique ?
 ~ Osler traité, « coup de tonnerre » ce matin : quel accident ?
 - Méningiome / Sclérose en plaques / Migraine
+~ Endocardite et anévrisme infectieux intracrânien : quel accident peut survenir ?
 
 @ r61-v71-158-12
 = qSOFA : à partir de combien d’items présents faut-il s’inquiéter ? ⇒ 2 critères
