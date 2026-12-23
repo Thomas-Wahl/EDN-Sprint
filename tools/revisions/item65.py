@@ -264,3 +264,17 @@ C(Carte("v71-065-01", "065-06", "signes", "Érotomanie", "unique", 7,
     "Phase",
     "L’évolution classique suit trois phases : espoir, dépit, puis rancune, avec un risque de passage à l’acte lors des deux dernières.",
     ("Collège national des universitaires de psychiatrie · Référentiel, item 65 Trouble délirant persistant", "https://www.asso-aesp.fr"), saisie=unique("+Espoir", "Rancune", "Dépit", "Indifférence")))
+C(Carte("v71-065-02", "065-06", "maladies", "Délire et entourage", "unique", 8,
+    "Conjoint qui adopte les idées du patient puis guérit une fois séparé : quel trouble ?",
+    ["Folie à deux"],
+    ["Relation étroite", "Sujet dominant"],
+    "Trouble",
+    "Aussi appelée délire partagé : un proche influençable adhère au délire du sujet dominant. La séparation suffit souvent.",
+    ("Collège national des universitaires de psychiatrie · Référentiel, item 65 Trouble délirant persistant", "https://www.asso-aesp.fr"), saisie=unique("+Folie à deux", "Érotomanie", "Syndrome de Capgras", "Trouble factice")))
+C(Carte("v71-065-03", "065-07", "etiologies", "Délire tardif", "unique", 6,
+    "Premier délire après 60 ans : quel examen d’imagerie demander ?",
+    ["IRM cérébrale"],
+    ["Cause organique", "Bilan cognitif associé"],
+    "Imagerie",
+    "Un délire tardif fait chercher une démence, une tumeur, une cause vasculaire ou iatrogène avant de conclure à un trouble psychiatrique.",
+    ("Collège national des universitaires de psychiatrie · Référentiel, item 65 Trouble délirant persistant", "https://www.asso-aesp.fr"), saisie=unique("+IRM cérébrale", "Scanner thoracique", "Échographie cardiaque", "Scintigraphie osseuse")))

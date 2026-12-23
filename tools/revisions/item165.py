@@ -267,3 +267,31 @@ C(Carte("v71-165-02", "165-09", "medicaments", "Vaccin ROR contre-indiqué", "un
     "Contre-indication",
     "Vaccin vivant atténué : contre-indiqué pendant la grossesse et en cas d’immunodépression sévère ; éviter une grossesse dans le mois qui suit.",
     ("Ministère de la santé · Calendrier des vaccinations 2025 ; HCSP · Conduite à tenir autour d’un cas d’oreillons", "https://sante.gouv.fr"), saisie=unique("+Grossesse", "Allergie à l’œuf", "Rhume banal", "Allaitement")))
+C(Carte("v71-165-03", "165-03", "maladies", "Parotidite chronique", "unique", 7,
+    "Grosses parotides bilatérales et chroniques chez un adulte : quel virus rechercher ?",
+    ["VIH"],
+    ["Indolores", "Sérologie"],
+    "Virus",
+    "L’infection par le VIH peut donner des parotides augmentées de volume et des kystes. Les oreillons, eux, guérissent en 10 jours.",
+    ("CMIT · ECN Pilly, item 165 Oreillons", "https://www.infectiologie.com"), saisie=unique("+VIH", "Virus de la grippe", "Rotavirus", "Parvovirus B19")))
+C(Carte("v71-165-04", "165-02", "germes", "Virus des oreillons", "unique", 6,
+    "Oreillons : quel est le réservoir du virus ?",
+    ["L’être humain"],
+    ["Salive", "Transmission directe"],
+    "Réservoir",
+    "Réservoir strictement humain, transmission par gouttelettes et salive. L’élimination par la vaccination est donc possible.",
+    ("CMIT · ECN Pilly, item 165 Oreillons", "https://www.infectiologie.com"), saisie=unique("+L’être humain", "Le porc", "Les rongeurs", "Les oiseaux")))
+C(Carte("v71-165-05", "165-09", "sante-publique", "Troisième dose de ROR", "unique", 8,
+    "Oreillons autour d’un sujet à deux doses : après combien d’années en refaire une ?",
+    ["10 ans"],
+    ["Cas groupés", "Contact étroit"],
+    "Ancienneté",
+    "En cas de foyer, une troisième dose de ROR est proposée aux contacts dont la deuxième dose date de plus de 10 ans (HCSP 2013).",
+    ("HCSP, conduite à tenir devant des cas groupés d’oreillons, 2013", "https://www.hcsp.fr"), saisie=unique("+10 ans", "1 an", "2 ans", "30 ans")))
+C(Carte("v71-165-06", "165-05", "complications", "Méningite ourlienne", "unique", 6,
+    "Méningite des oreillons : quelle évolution habituelle ?",
+    ["Guérison sans séquelle"],
+    ["LCS lymphocytaire", "Traitement symptomatique"],
+    "Pronostic",
+    "La méningite ourlienne guérit seule en quelques jours. L’encéphalite est rare et plus sévère.",
+    ("CMIT · ECN Pilly, item 165 Oreillons", "https://www.infectiologie.com"), saisie=unique("+Guérison sans séquelle", "Hydrocéphalie", "Épilepsie séquellaire", "Passage à la chronicité")))

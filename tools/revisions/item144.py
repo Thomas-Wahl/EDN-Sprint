@@ -171,3 +171,10 @@ C(Carte("v70-144-07", "144-01", "signes", "Deuil", "unique", 7,
     "Sémiologie",
     "Alarmant si injonctions suicidaires.",
     ("American Psychiatric Association · DSM-5-TR, Prolonged grief disorder (2022)", "https://www.psychiatry.org"), saisie=unique("+Phénomène normal", "Schizophrénie", "Démence", "Délire chronique")))
+C(Carte("v71-144-01", "144-02", "maladies", "Deuil périnatal", "unique", 7,
+    "Mort fœtale in utero : quel professionnel associer pour accompagner les parents ?",
+    ["Psychologue de maternité"],
+    ["Rencontre possible avec l’enfant", "Rituels"],
+    "Accompagnement",
+    "Voir l’enfant, le nommer et garder des traces est proposé, jamais imposé. Un suivi psychologique est offert aux deux parents.",
+    ("Collège national des universitaires de psychiatrie · Référentiel, item 144 Deuil normal et pathologique", "https://www.asso-aesp.fr"), saisie=unique("+Psychologue de maternité", "Assistante sociale seule", "Médecin du travail", "Généticien")))

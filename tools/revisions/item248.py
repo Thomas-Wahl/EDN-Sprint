@@ -320,3 +320,17 @@ C(Carte("v70-248-03", "248-13", "sante-publique", "Nutrition", "unique", 7,
     "Seuil",
     "Algorithme révisé en 2024-2025.",
     ("Santé publique France · Recommandations relatives à l’alimentation, à l’activité physique et à la sédentarité (PNNS 4, 2019)", "https://www.mangerbouger.fr"), saisie=unique("+5", "3", "7", "10")))
+C(Carte("v71-248-01", "248-06", "sante-publique", "Sel et santé", "unique", 5,
+    "Sel : quel apport quotidien maximal recommande l’OMS chez l’adulte ?",
+    ["5 g"],
+    ["Hypertension", "Aliments transformés"],
+    "Quantité",
+    "L’OMS recommande moins de 5 g de sel par jour, soit 2 g de sodium. Les Français en consomment environ 8 g.",
+    ("OMS, réduction de l’apport en sodium, 2025", "https://www.who.int/news-room/fact-sheets/detail/sodium-reduction"), saisie=unique("+5 g", "1 g", "8 g", "12 g")))
+C(Carte("v71-248-02", "248-06", "sante-publique", "Sucres libres", "unique", 6,
+    "Sucres libres : quelle part de l’énergie quotidienne ne pas dépasser (OMS) ?",
+    ["10 %"],
+    ["Boissons sucrées", "Caries et surpoids"],
+    "Proportion",
+    "L’OMS conseille moins de 10 % de l’énergie, idéalement moins de 5 %. Un jus de fruits compte comme sucre libre.",
+    ("OMS, apport en sucres chez l’adulte et l’enfant, 2015", "https://www.who.int/publications/i/item/9789241549028"), saisie=unique("+10 %", "1 %", "20 %", "35 %")))

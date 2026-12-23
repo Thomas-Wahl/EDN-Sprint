@@ -338,3 +338,17 @@ C(Carte("v71-262-01", "262-03", "mecanismes", "Syndrome de Fanconi", "unique", 7
     "Segment",
     "Le syndrome de Fanconi traduit une perte de réabsorption proximale : glucose, phosphate, bicarbonate, acides aminés, urate.",
     ("CUEN · Néphrologie, référentiel du Collège universitaire des enseignants de néphrologie, item 262 Néphropathies interstitielles", "https://www.cuen.fr"), saisie=unique("+Tube proximal", "Tube collecteur", "Anse de Henle", "Tube distal")))
+C(Carte("v71-262-02", "262-04", "etiologies", "NIC et mésalazine", "unique", 8,
+    "Rectocolite traitée, créatinine en hausse : quel médicament donne une néphrite interstitielle ?",
+    ["Mésalazine"],
+    ["5-ASA", "Surveillance de la créatinine"],
+    "Molécule",
+    "Les dérivés 5-aminosalicylés peuvent provoquer une néphrite interstitielle, d’où une créatininémie et une protéinurie régulières.",
+    ("CUEN · Néphrologie, référentiel du Collège universitaire des enseignants de néphrologie, item 262 Néphropathies interstitielles", "https://www.cuen.fr"), saisie=unique("+Mésalazine", "Infliximab", "Azathioprine", "Budésonide")))
+C(Carte("v71-262-03", "262-03", "etiologies", "NIC et uvéite", "unique", 8,
+    "Néphrite interstitielle aiguë et uvéite chez une adolescente : quel syndrome ?",
+    ["Syndrome TINU"],
+    ["Tubulo-interstitielle", "Œil rouge"],
+    "Syndrome",
+    "Le TINU associe néphrite tubulo-interstitielle et uvéite. La sarcoïdose et le syndrome de Sjögren sont à éliminer.",
+    ("CUEN · Néphrologie, référentiel du Collège universitaire des enseignants de néphrologie, item 262 Néphropathies interstitielles", "https://www.cuen.fr"), saisie=unique("+Syndrome TINU", "Syndrome d’Alport", "Maladie de Behçet", "Syndrome de Goodpasture")))

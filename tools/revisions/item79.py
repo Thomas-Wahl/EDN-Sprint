@@ -259,3 +259,17 @@ C(Carte("v70-079-02", "079-07", "signes", "Jeu pathologique", "unique", 7,
     "Évaluation",
     "Lie-Bet : 2 questions.",
     ("OFDT et Observatoire des jeux · Baromètre santé, jeux d’argent et de hasard (2019-2023) ; ANJ", "https://www.ofdt.fr"), saisie=unique("+ICJE", "AUDIT", "DETA", "CAST")))
+C(Carte("v71-079-01", "079-07", "sante-publique", "Jeux d’argent et mineurs", "unique", 5,
+    "Jeux d’argent en France : à partir de quel âge sont-ils autorisés ?",
+    ["18 ans"],
+    ["Grattage compris", "Contrôle par le vendeur"],
+    "Âge",
+    "Vente interdite aux mineurs pour tous les jeux d’argent, en point de vente comme en ligne.",
+    ("OFDT et Observatoire des jeux · Baromètre santé, jeux d’argent et de hasard (2019-2023) ; ANJ", "https://www.ofdt.fr"), saisie=unique("+18 ans", "12 ans", "16 ans", "21 ans")))
+C(Carte("v71-079-02", "079-08", "prises-en-charge", "Interdiction volontaire de jeu", "unique", 7,
+    "Interdiction volontaire de jeu : quelle durée minimale ?",
+    ["3 ans"],
+    ["Casinos et jeux en ligne", "Démarche personnelle"],
+    "Durée",
+    "Inscription à la demande du joueur, auprès de l’Autorité nationale des jeux, pour 3 ans au moins, renouvelable.",
+    ("Autorité nationale des jeux, interdiction volontaire de jeux", "https://anj.fr"), saisie=unique("+3 ans", "1 mois", "6 mois", "10 ans")))

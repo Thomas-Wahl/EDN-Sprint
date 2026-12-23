@@ -324,3 +324,31 @@ C(Carte("v71-190-02", "190-05", "medicaments", "Fièvre méditerranéenne famili
     "Traitement",
     "Prise quotidienne à vie : elle espace les crises et prévient l’amylose AA. Les anti-IL-1 sont réservés aux échecs.",
     ("Collège des enseignants de médecine interne · Référentiel, item 190 Fièvre prolongée", "https://www.snfmi.org"), saisie=unique("+Colchicine", "Allopurinol", "Ibuprofène", "Azithromycine")))
+C(Carte("v71-190-03", "190-05", "medicaments", "Maladie de Still", "unique", 7,
+    "Maladie de Still : à quoi ressemble l’éruption ?",
+    ["Macules saumonées fugaces"],
+    ["Pendant les pics fébriles", "Tronc et racines"],
+    "Aspect",
+    "L’éruption rose saumon apparaît avec la fièvre, le soir, puis s’efface. Arthrites et mal de gorge complètent le tableau.",
+    ("Collège des enseignants de médecine interne · Référentiel, item 190 Fièvre prolongée", "https://www.snfmi.org"), saisie=unique("+Macules saumonées fugaces", "Vésicules en bouquet", "Plaques squameuses fixes", "Purpura infiltré")))
+C(Carte("v71-190-04", "190-04", "germes", "Fièvre Q", "unique", 7,
+    "Fièvre prolongée chez un éleveur de chèvres : quelle bactérie rechercher ?",
+    ["Coxiella burnetii"],
+    ["Mise bas", "Contamination par aérosol"],
+    "Bactérie",
+    "La fièvre Q se transmet par inhalation, surtout lors des mises bas. Elle peut se compliquer d’endocardite.",
+    ("CMIT · ECN Pilly, item 190 Fièvre prolongée", "https://www.infectiologie.com"), saisie=unique("+Coxiella burnetii", "Borrelia burgdorferi", "Francisella tularensis", "Leptospira")))
+C(Carte("v71-190-05", "190-04", "germes", "Brucellose", "unique", 7,
+    "Fièvre ondulante après du fromage de chèvre artisanal rapporté de Méditerranée : quelle infection ?",
+    ["Brucellose"],
+    ["Sueurs", "Sacro-iliite"],
+    "Infection",
+    "La brucellose se contracte par le lait cru et donne une fièvre sudoro-algique. Doxycycline et rifampicine, six semaines.",
+    ("CMIT · ECN Pilly, item 190 Fièvre prolongée", "https://www.infectiologie.com"), saisie=unique("+Brucellose", "Toxoplasmose", "Listériose", "Typhoïde")))
+C(Carte("v71-190-06", "190-06", "imagerie", "Fièvre et sujet âgé", "unique", 6,
+    "Fièvre prolongée après 60 ans, CRP élevée : quelle artère biopsier ?",
+    ["Artère temporale"],
+    ["Maladie de Horton", "Même sans céphalée"],
+    "Vaisseau",
+    "L’artérite à cellules géantes peut se limiter à une fièvre. L’échographie-Doppler peut remplacer la biopsie si elle est typique.",
+    ("CMIT · ECN Pilly, item 190 Fièvre prolongée", "https://www.infectiologie.com"), saisie=unique("+Artère temporale", "Artère radiale", "Artère faciale", "Artère fémorale")))

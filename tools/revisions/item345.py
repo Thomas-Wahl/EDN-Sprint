@@ -328,3 +328,24 @@ C(Carte("v70-345-04", "345-08", "sante-publique", "Mort inattendue du nourrisson
     "Santé publique",
     "Peluches également.",
     ("HAS · Prise en charge en cas de mort inattendue du nourrisson (moins de 2 ans), recommandations (2007)", "https://www.has-sante.fr"), saisie=unique("+Tour de lit", "Matelas ferme", "Gigoteuse", "Drap-housse")))
+C(Carte("v71-345-01", "345-03", "etiologies", "Malaise et cœur", "unique", 7,
+    "Mort inattendue du nourrisson : quelle canalopathie rechercher dans la fratrie ?",
+    ["QT long congénital"],
+    ["ECG des proches", "Sommeil ou effort"],
+    "Trouble du rythme",
+    "Le QT long explique une part des morts inattendues. Un ECG est proposé aux parents et à la fratrie.",
+    ("HAS · Prise en charge en cas de mort inattendue du nourrisson (moins de 2 ans), recommandations (2007)", "https://www.has-sante.fr"), saisie=unique("+QT long congénital", "Wolff-Parkinson-White", "Bloc de branche droit", "Extrasystolie atriale")))
+C(Carte("v71-345-02", "345-08", "sante-publique", "Tétine et sommeil", "unique", 5,
+    "Pour réduire la mort inattendue : quel accessoire proposer à l’endormissement ?",
+    ["La sucette"],
+    ["Effet protecteur", "Une fois l’allaitement installé"],
+    "Objet",
+    "La sucette à l’endormissement réduit le risque. Oreiller, cale-bébé, couverture et tour de lit exposent à l’étouffement.",
+    ("HAS · Prise en charge en cas de mort inattendue du nourrisson (moins de 2 ans), recommandations (2007)", "https://www.has-sante.fr"), saisie=unique("+La sucette", "L’oreiller plat", "Le cale-bébé", "La couverture légère")))
+C(Carte("v71-345-03", "345-02", "sante-publique", "Âge et mort inattendue", "unique", 5,
+    "Mort inattendue du nourrisson : après quel âge devient-elle rare ?",
+    ["6 mois"],
+    ["Pic entre 2 et 4 mois", "Sommeil"],
+    "Âge",
+    "Environ neuf cas sur dix surviennent avant 6 mois. La définition va pourtant jusqu’à 2 ans.",
+    ("HAS · Prise en charge en cas de mort inattendue du nourrisson (moins de 2 ans), recommandations (2007)", "https://www.has-sante.fr"), saisie=unique("+6 mois", "1 mois", "18 mois", "2 ans")))

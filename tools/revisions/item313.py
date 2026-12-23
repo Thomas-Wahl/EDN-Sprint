@@ -371,3 +371,31 @@ C(Carte("v71-313-04", "313-06", "prises-en-charge", "Voie scrotale", "unique", 5
     "Erreur à éviter",
     "Ouvrir ou ponctionner le scrotum modifie le drainage lymphatique et dissémine la tumeur : orchidectomie par voie inguinale.",
     ("Collège français des urologues · Référentiel, item 313 Tumeurs du testicule", "https://www.urofrance.org"), saisie=unique("+Biopsie transscrotale", "Échographie Doppler", "Dosage des marqueurs", "Congélation de sperme")))
+C(Carte("v71-313-05", "313-07", "medicaments", "Séminome", "unique", 7,
+    "Séminome : à quel traitement est-il particulièrement sensible ?",
+    ["Radiothérapie"],
+    ["Aires lombo-aortiques", "Tumeur germinale"],
+    "Traitement",
+    "Le séminome est très radiosensible et chimiosensible. Les tumeurs non séminomateuses sont peu radiosensibles.",
+    ("CCAFU · Recommandations françaises du comité de cancérologie de l’AFU, tumeurs germinales du testicule", "https://www.urofrance.org"), saisie=unique("+Radiothérapie", "Hormonothérapie", "Immunothérapie", "Anti-angiogéniques")))
+C(Carte("v71-313-06", "313-04", "prises-en-charge", "Cryptorchidie", "unique", 5,
+    "Homme opéré d’un testicule non descendu : que lui apprendre ?",
+    ["Autopalpation mensuelle"],
+    ["Risque persistant", "Dès l’adolescence"],
+    "Geste",
+    "L’abaissement ne supprime pas le risque de cancer, mais rend le testicule palpable. Une masse conduit à une échographie.",
+    ("CCAFU · Recommandations françaises du comité de cancérologie de l’AFU, tumeurs germinales du testicule", "https://www.urofrance.org"), saisie=unique("+Autopalpation mensuelle", "Dosage annuel d’AFP", "Scanner annuel", "Port d’un suspensoir")))
+C(Carte("v71-313-07", "313-07", "prises-en-charge", "Masse résiduelle", "unique", 8,
+    "Tumeur non séminomateuse, masse lombo-aortique résiduelle après chimiothérapie : que faire ?",
+    ["Curage chirurgical"],
+    ["Plus d’un centimètre", "Marqueurs normalisés"],
+    "Geste",
+    "Toute masse résiduelle de plus de 1 cm est retirée : elle peut contenir du tératome ou de la tumeur active.",
+    ("CCAFU · Recommandations françaises du comité de cancérologie de l’AFU, tumeurs germinales du testicule", "https://www.urofrance.org"), saisie=unique("+Curage chirurgical", "Surveillance simple", "Hormonothérapie", "Antibiothérapie")))
+C(Carte("v71-313-08", "313-01", "maladies", "Lymphome testiculaire", "unique", 6,
+    "Tumeur du testicule après 60 ans : quel type est le plus fréquent ?",
+    ["Lymphome"],
+    ["Sujet âgé", "Parfois bilatéral"],
+    "Type",
+    "Après 60 ans, le lymphome B à grandes cellules domine. Les tumeurs germinales touchent surtout l’homme de 20 à 40 ans.",
+    ("Collège français des urologues · Référentiel, item 313 Tumeurs du testicule", "https://www.urofrance.org"), saisie=unique("+Lymphome", "Choriocarcinome", "Tératome", "Tumeur vitelline")))

@@ -292,3 +292,24 @@ C(Carte("v71-122-01", "122-10", "prises-en-charge", "Nombre de séances", "uniqu
     "Professionnel",
     "Le prescripteur indique l’indication et la région à traiter. Le kinésithérapeute choisit les techniques et le nombre de séances.",
     ("Assurance maladie · Prescription des actes de masso-kinésithérapie et d’orthophonie", "https://www.ameli.fr"), saisie=unique("+Kinésithérapeute", "Pharmacien", "Médecin-conseil", "Patient")))
+C(Carte("v71-122-02", "122-03", "prises-en-charge", "Appareillage", "unique", 5,
+    "Prothèse de jambe après amputation : quel professionnel la fabrique ?",
+    ["Orthoprothésiste"],
+    ["Sur moulage", "Grand appareillage"],
+    "Métier",
+    "L’orthoprothésiste conçoit prothèses de membre et orthèses sur mesure. Le podo-orthésiste fait les chaussures orthopédiques.",
+    ("Collège français des enseignants universitaires de médecine physique et de réadaptation · Référentiel, item 122", "https://www.cofemer.fr"), saisie=unique("+Orthoprothésiste", "Podologue", "Ergothérapeute", "Opticien")))
+C(Carte("v71-122-03", "122-03", "prises-en-charge", "Basse vision", "unique", 6,
+    "DMLA évoluée, lecture difficile : quel professionnel rééduque la basse vision ?",
+    ["Orthoptiste"],
+    ["Auxiliaire médical", "Fixation excentrée"],
+    "Métier",
+    "L’orthoptiste apprend à utiliser la rétine encore saine. L’opticien fournit les aides optiques.",
+    ("Collège français des enseignants universitaires de médecine physique et de réadaptation · Référentiel, item 122", "https://www.cofemer.fr"), saisie=unique("+Orthoptiste", "Orthophoniste", "Audioprothésiste", "Psychomotricien")))
+C(Carte("v71-122-04", "122-03", "prises-en-charge", "Psychomotricité", "unique", 6,
+    "Enfant maladroit, troubles du schéma corporel : quel rééducateur ?",
+    ["Psychomotricien"],
+    ["Geste et corps", "Sur prescription"],
+    "Métier",
+    "Le psychomotricien travaille le schéma corporel, la coordination, le tonus et la relation.",
+    ("Collège français des enseignants universitaires de médecine physique et de réadaptation · Référentiel, item 122", "https://www.cofemer.fr"), saisie=unique("+Psychomotricien", "Orthoptiste", "Orthophoniste", "Podologue")))

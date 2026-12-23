@@ -5247,6 +5247,42 @@
       "complications",
       "Malformation veineuse"
     ],
+    "r61-v71-113-01": [
+      "etiologies",
+      "Hémangiome infantile"
+    ],
+    "r61-v71-113-02": [
+      "complications",
+      "Hémangiome lombosacré"
+    ],
+    "r61-v71-113-03": [
+      "complications",
+      "Hémangiomes multiples"
+    ],
+    "r61-v71-113-04": [
+      "medicaments",
+      "Propranolol de l’hémangiome"
+    ],
+    "r61-v71-113-05": [
+      "medicaments",
+      "Propranolol de l’hémangiome"
+    ],
+    "r61-v71-113-06": [
+      "medicaments",
+      "Angiome plan du visage"
+    ],
+    "r61-v71-113-07": [
+      "maladies",
+      "Angiome plan d’un membre"
+    ],
+    "r61-v71-113-08": [
+      "imagerie",
+      "Malformation veineuse"
+    ],
+    "r61-v71-113-09": [
+      "signes",
+      "Malformation à haut débit"
+    ],
     "r61-erd-exantheme-def": [
       "signes",
       "Définition d’un exanthème"
@@ -12390,6 +12426,10 @@
     "r61-v70-144-07": [
       "signes",
       "Deuil"
+    ],
+    "r61-v71-144-01": [
+      "maladies",
+      "Deuil périnatal"
     ],
     "r61-fiev-def": [
       "seuils",
@@ -29451,6 +29491,22 @@
       "germes",
       "Éosinophilie"
     ],
+    "r61-v71-218-01": [
+      "germes",
+      "Giardia et éosinophiles"
+    ],
+    "r61-v71-218-02": [
+      "medicaments",
+      "Toxocarose"
+    ],
+    "r61-v71-218-03": [
+      "medicaments",
+      "Bilharziose"
+    ],
+    "r61-v71-218-04": [
+      "medicaments",
+      "Éosinophilie clonale"
+    ],
     "r61-fer-carence-def": [
       "biologie",
       "Définition de la carence martiale"
@@ -38983,6 +39039,14 @@
       "sante-publique",
       "Nutrition"
     ],
+    "r61-v71-248-01": [
+      "sante-publique",
+      "Sel et santé"
+    ],
+    "r61-v71-248-02": [
+      "sante-publique",
+      "Sucres libres"
+    ],
     "r61-mtmv-comportement": [
       "signes",
       "Évaluer le comportement alimentaire"
@@ -40242,6 +40306,14 @@
     "r61-v70-255-11": [
       "mecanismes",
       "Diabète gestationnel"
+    ],
+    "r61-v71-255-01": [
+      "prises-en-charge",
+      "Dépistage après bypass"
+    ],
+    "r61-v71-255-02": [
+      "mecanismes",
+      "Macrosomie"
     ],
     "r61-oedm-def": [
       "maladies",
@@ -48419,6 +48491,18 @@
       "mecanismes",
       "Hernies"
     ],
+    "r61-v71-289-01": [
+      "medicaments",
+      "Hernie inguinale de l’adulte"
+    ],
+    "r61-v71-289-02": [
+      "complications",
+      "Chirurgie herniaire"
+    ],
+    "r61-v71-289-03": [
+      "maladies",
+      "Hernie obturatrice"
+    ],
     "r61-rpro-effets": [
       "complications",
       "Effets des expositions professionnelles"
@@ -50522,6 +50606,30 @@
     "r61-v70-299-07": [
       "imagerie",
       "Tumeurs cérébrales"
+    ],
+    "r61-v71-299-01": [
+      "imagerie",
+      "Glioblastome à l’IRM"
+    ],
+    "r61-v71-299-02": [
+      "medicaments",
+      "Glioblastome"
+    ],
+    "r61-v71-299-03": [
+      "mecanismes",
+      "Glioblastome"
+    ],
+    "r61-v71-299-04": [
+      "complications",
+      "Glioblastome"
+    ],
+    "r61-v71-299-05": [
+      "prises-en-charge",
+      "Méningiome"
+    ],
+    "r61-v71-299-06": [
+      "etiologies",
+      "Lymphome cérébral"
     ],
     "r61-rais-ebm-grades": [
       "methodologie",
@@ -62174,6 +62282,18 @@
     "r61-v70-345-04": [
       "sante-publique",
       "Mort inattendue du nourrisson"
+    ],
+    "r61-v71-345-01": [
+      "etiologies",
+      "Malaise et cœur"
+    ],
+    "r61-v71-345-02": [
+      "sante-publique",
+      "Tétine et sommeil"
+    ],
+    "r61-v71-345-03": [
+      "sante-publique",
+      "Âge et mort inattendue"
     ],
     "r61-conv-tableaux": [
       "signes",
@@ -82031,6 +82151,14 @@
       "maladies",
       "Troubles du comportement"
     ],
+    "r61-v71-068-01": [
+      "prises-en-charge",
+      "Trouble des conduites"
+    ],
+    "r61-v71-068-02": [
+      "maladies",
+      "Irritabilité de l’enfant"
+    ],
     "r61-tca-def": [
       "maladies",
       "Troubles des conduites alimentaires"
@@ -83183,6 +83311,18 @@
       "medicaments",
       "Psychothérapies"
     ],
+    "r61-v71-073-01": [
+      "mecanismes",
+      "TCC des phobies"
+    ],
+    "r61-v71-073-02": [
+      "prises-en-charge",
+      "Hypnose et EMDR"
+    ],
+    "r61-v71-073-03": [
+      "maladies",
+      "Troisième vague"
+    ],
     "r61-taba-risques": [
       "complications",
       "Tabagisme actif, passif et in utero"
@@ -84095,6 +84235,14 @@
       "signes",
       "Jeu pathologique"
     ],
+    "r61-v71-079-01": [
+      "sante-publique",
+      "Jeux d’argent et mineurs"
+    ],
+    "r61-v71-079-02": [
+      "prises-en-charge",
+      "Interdiction volontaire de jeu"
+    ],
     "r61-discr-def": [
       "sante-publique",
       "Définition juridique de la discrimination"
@@ -84458,6 +84606,14 @@
     "r61-v70-080-02": [
       "complications",
       "Dopage"
+    ],
+    "r61-v71-080-01": [
+      "complications",
+      "Anabolisants"
+    ],
+    "r61-v71-080-02": [
+      "complications",
+      "Hormone de croissance"
     ],
     "r61-avis-mono": [
       "signes",
@@ -95415,6 +95571,18 @@
       "signes",
       "Santé des migrants"
     ],
+    "r61-v71-174-01": [
+      "sante-publique",
+      "Rendez-vous santé du migrant"
+    ],
+    "r61-v71-174-02": [
+      "sante-publique",
+      "Demandeur d’asile"
+    ],
+    "r61-v71-174-03": [
+      "prises-en-charge",
+      "Consultation et langue"
+    ],
     "r61-nfs-normes": [
       "seuils",
       "Valeurs normales de l’hémogramme adulte"
@@ -105595,6 +105763,18 @@
       "medicaments",
       "Jambes sans repos"
     ],
+    "r61-v71-107-09": [
+      "signes",
+      "Tremblement essentiel"
+    ],
+    "r61-v71-107-10": [
+      "maladies",
+      "Chorée"
+    ],
+    "r61-v71-107-11": [
+      "maladies",
+      "Myoclonies"
+    ],
     "r61-somm-cycles": [
       "mecanismes",
       "Architecture du sommeil"
@@ -106535,6 +106715,18 @@
       "prises-en-charge",
       "Nombre de séances"
     ],
+    "r61-v71-122-02": [
+      "prises-en-charge",
+      "Appareillage"
+    ],
+    "r61-v71-122-03": [
+      "prises-en-charge",
+      "Basse vision"
+    ],
+    "r61-v71-122-04": [
+      "prises-en-charge",
+      "Psychomotricité"
+    ],
     "r61-derec-types": [
       "etiologies",
       "Types et causes de dysfonction érectile"
@@ -106682,6 +106874,26 @@
     "r61-v71-126-01": [
       "complications",
       "Érection et cœur"
+    ],
+    "r61-v71-126-02": [
+      "medicaments",
+      "Érection et médicaments"
+    ],
+    "r61-v71-126-03": [
+      "scores",
+      "Score IIEF-5"
+    ],
+    "r61-v71-126-04": [
+      "mecanismes",
+      "Maladie de Lapeyronie"
+    ],
+    "r61-v71-126-05": [
+      "medicaments",
+      "Tadalafil et nitrés"
+    ],
+    "r61-v71-126-06": [
+      "medicaments",
+      "Dysfonction érectile, 2e ligne"
     ],
     "r61-hbpr-definition": [
       "maladies",
@@ -110470,6 +110682,22 @@
     "r61-v71-165-02": [
       "medicaments",
       "Vaccin ROR contre-indiqué"
+    ],
+    "r61-v71-165-03": [
+      "maladies",
+      "Parotidite chronique"
+    ],
+    "r61-v71-165-04": [
+      "germes",
+      "Virus des oreillons"
+    ],
+    "r61-v71-165-05": [
+      "sante-publique",
+      "Troisième dose de ROR"
+    ],
+    "r61-v71-165-06": [
+      "complications",
+      "Méningite ourlienne"
     ],
     "r61-herp-transmission": [
       "germes",
@@ -114963,6 +115191,22 @@
       "medicaments",
       "Fièvre méditerranéenne familiale"
     ],
+    "r61-v71-190-03": [
+      "medicaments",
+      "Maladie de Still"
+    ],
+    "r61-v71-190-04": [
+      "germes",
+      "Fièvre Q"
+    ],
+    "r61-v71-190-05": [
+      "germes",
+      "Brucellose"
+    ],
+    "r61-v71-190-06": [
+      "imagerie",
+      "Fièvre et sujet âgé"
+    ],
     "r61-mai-def": [
       "mecanismes",
       "Définition de l’auto-immunité"
@@ -118306,6 +118550,26 @@
     "r61-v71-229-01": [
       "imagerie",
       "PICC-line"
+    ],
+    "r61-v71-229-02": [
+      "signes",
+      "PICC line"
+    ],
+    "r61-v71-229-03": [
+      "prises-en-charge",
+      "Chambre implantable"
+    ],
+    "r61-v71-229-04": [
+      "seuils",
+      "Midline"
+    ],
+    "r61-v71-229-05": [
+      "medicaments",
+      "Extravasation"
+    ],
+    "r61-v71-229-06": [
+      "biologie",
+      "Culture de cathéter"
     ],
     "r61-bav-physio": [
       "mecanismes",
@@ -122051,6 +122315,18 @@
       "prises-en-charge",
       "Règles d’or du sportif"
     ],
+    "r61-v71-256-03": [
+      "complications",
+      "Sport et cœur"
+    ],
+    "r61-v71-256-04": [
+      "complications",
+      "Commotion cérébrale"
+    ],
+    "r61-v71-256-05": [
+      "complications",
+      "Sportive et aménorrhée"
+    ],
     "r61-nic-clinique": [
       "signes",
       "Présentation d’une NIC"
@@ -122214,6 +122490,14 @@
     "r61-v71-262-01": [
       "mecanismes",
       "Syndrome de Fanconi"
+    ],
+    "r61-v71-262-02": [
+      "etiologies",
+      "NIC et mésalazine"
+    ],
+    "r61-v71-262-03": [
+      "etiologies",
+      "NIC et uvéite"
     ],
     "r61-nvas-types": [
       "maladies",
@@ -124739,6 +125023,18 @@
       "etiologies",
       "Splénomégalie et thrombose"
     ],
+    "r61-v71-275-03": [
+      "germes",
+      "Asplénie"
+    ],
+    "r61-v71-275-04": [
+      "germes",
+      "Morsure et asplénie"
+    ],
+    "r61-v71-275-05": [
+      "maladies",
+      "Maladie de Gaucher"
+    ],
     "r61-hepm-definition": [
       "signes",
       "Définition d’une masse abdominale"
@@ -124878,6 +125174,10 @@
     "r61-v71-276-03": [
       "signes",
       "Reflux hépatojugulaire"
+    ],
+    "r61-v71-276-04": [
+      "maladies",
+      "Hyperplasie nodulaire focale"
     ],
     "r61-pchr-definition": [
       "maladies",
@@ -126639,6 +126939,22 @@
       "prises-en-charge",
       "Voie scrotale"
     ],
+    "r61-v71-313-05": [
+      "medicaments",
+      "Séminome"
+    ],
+    "r61-v71-313-06": [
+      "prises-en-charge",
+      "Cryptorchidie"
+    ],
+    "r61-v71-313-07": [
+      "prises-en-charge",
+      "Masse résiduelle"
+    ],
+    "r61-v71-313-08": [
+      "maladies",
+      "Lymphome testiculaire"
+    ],
     "r61-tves-histologie": [
       "maladies",
       "Type histologique principal"
@@ -126962,6 +127278,26 @@
     "r61-v71-316-01": [
       "medicaments",
       "Myélodysplasie de haut risque"
+    ],
+    "r61-v71-316-02": [
+      "biologie",
+      "SMD anémique"
+    ],
+    "r61-v71-316-03": [
+      "biologie",
+      "SMD transfusé"
+    ],
+    "r61-v71-316-04": [
+      "biologie",
+      "SMD et caryotype"
+    ],
+    "r61-v71-316-05": [
+      "medicaments",
+      "SMD à sidéroblastes"
+    ],
+    "r61-v71-316-06": [
+      "maladies",
+      "Hématopoïèse clonale"
     ],
     "r61-smp-definition": [
       "maladies",
@@ -134443,6 +134779,18 @@
       "medicaments",
       "Éjaculation prématurée"
     ],
+    "r61-v71-058-02": [
+      "medicaments",
+      "Vaginisme"
+    ],
+    "r61-v71-058-03": [
+      "medicaments",
+      "Atrophie vaginale"
+    ],
+    "r61-v71-058-04": [
+      "medicaments",
+      "ISRS et sexualité"
+    ],
     "r61-tdpe-idee": [
       "signes",
       "Définition d’une idée délirante"
@@ -134571,6 +134919,14 @@
       "signes",
       "Érotomanie"
     ],
+    "r61-v71-065-02": [
+      "maladies",
+      "Délire et entourage"
+    ],
+    "r61-v71-065-03": [
+      "etiologies",
+      "Délire tardif"
+    ],
     "r61-ppsy-definitions": [
       "maladies",
       "Troubles psychiques du post-partum"
@@ -134682,6 +135038,10 @@
     "r61-v71-069-05": [
       "etiologies",
       "Thyroïdite du post-partum"
+    ],
+    "r61-v71-069-06": [
+      "medicaments",
+      "Lithium et allaitement"
     ],
     "r61-droi-individuels": [
       "sante-publique",
@@ -135122,6 +135482,10 @@
     "r61-v71-070-04": [
       "signes",
       "Syndrome de glissement"
+    ],
+    "r61-v71-070-05": [
+      "maladies",
+      "Dépression tardive"
     ],
     "r61-psyt-classes": [
       "medicaments",
@@ -137719,6 +138083,18 @@
       "mecanismes",
       "Verres de l’hypermétrope"
     ],
+    "r61-v71-085-03": [
+      "complications",
+      "Myopie forte"
+    ],
+    "r61-v71-085-04": [
+      "complications",
+      "Hypermétropie et œil"
+    ],
+    "r61-v71-085-05": [
+      "medicaments",
+      "Chirurgie réfractive"
+    ],
     "r61-voix-larynx": [
       "mecanismes",
       "Fonctions du larynx"
@@ -137923,6 +138299,18 @@
       "etiologies",
       "Œdème de Reinke"
     ],
+    "r61-v71-088-03": [
+      "maladies",
+      "Nodules des cordes vocales"
+    ],
+    "r61-v71-088-04": [
+      "medicaments",
+      "Nodules vocaux"
+    ],
+    "r61-v71-088-05": [
+      "complications",
+      "Lobectomie thyroïdienne"
+    ],
     "r61-surd-tonal": [
       "methodologie",
       "Test auditif tonal"
@@ -138126,6 +138514,22 @@
     "r61-v71-089-02": [
       "mecanismes",
       "Surdité congénitale"
+    ],
+    "r61-v71-089-03": [
+      "medicaments",
+      "Ototoxicité"
+    ],
+    "r61-v71-089-04": [
+      "medicaments",
+      "Cisplatine"
+    ],
+    "r61-v71-089-05": [
+      "etiologies",
+      "Surdité et CMV"
+    ],
+    "r61-v71-089-06": [
+      "medicaments",
+      "Otospongiose"
     ],
     "r61-dfac-acne-def": [
       "maladies",

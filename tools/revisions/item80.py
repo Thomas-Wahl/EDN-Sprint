@@ -250,3 +250,17 @@ C(Carte("v70-080-02", "080-09", "complications", "Dopage", "unique", 7,
     "Complication",
     "Réticulocytes variables.",
     ("Collège de médecine du sport · Référentiel, item 80 Dopage et conduites dopantes", "https://www.sfmes.org"), saisie=unique("+Hématocrite élevé", "Plaquettes basses", "Leucocytes hauts", "VGM bas")))
+C(Carte("v71-080-01", "080-09", "complications", "Anabolisants", "unique", 6,
+    "Homme sous stéroïdes anabolisants : que devient le spermogramme ?",
+    ["Azoospermie"],
+    ["Freinage de l’axe", "Testicules petits"],
+    "Résultat",
+    "Les androgènes exogènes freinent LH et FSH : atrophie testiculaire et arrêt de la spermatogenèse, souvent réversible en quelques mois.",
+    ("Collège de médecine du sport · Référentiel, item 80 Dopage et conduites dopantes", "https://www.sfmes.org"), saisie=unique("+Azoospermie", "Hyperspermie", "Aucun changement", "Sperme infecté")))
+C(Carte("v71-080-02", "080-09", "complications", "Hormone de croissance", "unique", 7,
+    "Dopage à l’hormone de croissance : quelle maladie endocrinienne imite-t-il ?",
+    ["Acromégalie"],
+    ["Mains et visage élargis", "Diabète"],
+    "Maladie",
+    "Élargissement des extrémités, diabète, HTA et cardiomyopathie : le tableau d’un excès de GH.",
+    ("Collège de médecine du sport · Référentiel, item 80 Dopage et conduites dopantes", "https://www.sfmes.org"), saisie=unique("+Acromégalie", "Maladie d’Addison", "Hyperthyroïdie", "Hypoparathyroïdie")))

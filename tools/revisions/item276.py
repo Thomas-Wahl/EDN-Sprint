@@ -274,3 +274,10 @@ C(Carte("v71-276-03", "276-04", "signes", "Reflux hépatojugulaire", "unique", 4
     "Évolution",
     "Hépatomégalie lisse, sensible, avec reflux hépatojugulaire, qui diminue avec la congestion : « foie accordéon ».",
     ("CDU-HGE · Référentiel, item 276 Hépatomégalie et masse abdominale", "https://www.snfge.org"), saisie=unique("+Elle régresse", "Elle durcit", "Elle se calcifie", "Elle devient nodulaire")))
+C(Carte("v71-276-04", "276-05", "maladies", "Hyperplasie nodulaire focale", "unique", 7,
+    "Nodule hépatique avec cicatrice centrale vasculaire : quel diagnostic ?",
+    ["Hyperplasie nodulaire focale"],
+    ["Femme jeune", "Aucun traitement"],
+    "Diagnostic",
+    "Lésion bénigne, sans risque de saignement ni de cancer. L’IRM typique dispense de biopsie et de suivi.",
+    ("AFEF · Recommandations sur la biopsie hépatique ; EASL · Lésions hépatiques focales (2016) et CHC (2018)", "https://afef.asso.fr"), saisie=unique("+Hyperplasie nodulaire focale", "Métastase", "Kyste hydatique", "Abcès")))

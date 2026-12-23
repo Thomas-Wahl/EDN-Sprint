@@ -712,8 +712,8 @@ C(Carte("men-r-np1", "151-17", "medicaments", "Méningite non purulente : traite
     ["Associer"],
     ["Lymphocytes", "Glycorachie"],
     "Traitement",
-    "Méningite lymphocytaire normoglycorachique avec bon état neurologique : virale, traitement symptomatique ; signes d’encéphalite : aciclovir IV en urgence ; listériose : amoxicilline + gentamicine ; tuberculose : quadrithérapie + corticoïdes ; Lyme : ceftriaxone ; méningite bactérienne décapitée : traiter comme bactérienne.",
-    SPILF, saisie=appariement(("Encéphalite", "Aciclovir IV"), ("Listériose", "Amoxicilline-gentamicine"), ("Tuberculose", "Quadrithérapie et corticoïdes"), ("Méningoradiculite de Lyme", "Ceftriaxone"))))
+    "Méningite lymphocytaire normoglycorachique avec bon état neurologique : virale, traitement symptomatique ; signes d’encéphalite : aciclovir IV en urgence ; listériose : amoxicilline + gentamicine ; tuberculose : quadrithérapie + corticoïdes ; Lyme : doxycycline, ou ceftriaxone IV (HAS 2025) ; méningite bactérienne décapitée : traiter comme bactérienne.",
+    SPILF, saisie=appariement(("Encéphalite", "Aciclovir IV"), ("Listériose", "Amoxicilline-gentamicine"), ("Tuberculose", "Quadrithérapie et corticoïdes"), ("Méningoradiculite de Lyme", "Doxycycline"))))
 
 # --- couverture 2026-12 (vague 23) ---
 C(Carte("men-p-lcs1", "151-07", "biologie", "LCS et orientation", "match", 3,
@@ -1358,12 +1358,12 @@ C(Carte("v70-151-52", "151-14", "complications", "Purpura fulminans", "unique", 
     "Déficit acquis en protéine C.",
     ("SPILF · Méningites bactériennes aiguës communautaires", "https://recospilf.infectiologie.com/pathologie/neuromeningees/meningites-bacteriennes-aigues-communautaires-a-lexclusion-du-nouveau-ne/"), saisie=unique("+CIVD", "Hémophilie", "Thrombopénie héparinique", "Maladie de Willebrand")))
 C(Carte("v70-151-53", "151-17", "medicaments", "Méningites", "unique", 7,
-    "Méningite de Lyme : quel antibiotique ?",
-    ["Ceftriaxone"],
-    ["Voie veineuse ou doxycycline", "14 à 21 jours"],
+    "Neuroborréliose récente de l’adulte : antibiotique de première intention ?",
+    ["Doxycycline"],
+    ["Voie orale possible", "14 jours avant 6 mois d’évolution"],
     "Antibiothérapie",
-    "LCR lymphocytaire, synthèse intrathécale.",
-    ("CMIT · Pilly étudiant, item 151", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-151-web.pdf"), saisie=unique("+Ceftriaxone", "Vancomycine", "Métronidazole", "Rifampicine")))
+    "HAS 2025 : doxycycline 200 mg/j pendant 14 jours, 21 jours si l’évolution dépasse 6 mois. Alternative : ceftriaxone IV 2 g/j, mêmes durées. LCS lymphocytaire, synthèse intrathécale d’anticorps.",
+    ("CMIT · Pilly étudiant, item 151", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-151-web.pdf"), saisie=unique("+Doxycycline", "Vancomycine", "Métronidazole", "Rifampicine")))
 C(Carte("v70-151-54", "151-19", "sante-publique", "Méningite", "unique", 7,
     "Méningocoque : quelle bouche-à-bouche est une situation de contact ?",
     ["Baiser intime"],

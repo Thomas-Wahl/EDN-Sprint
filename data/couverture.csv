@@ -779,10 +779,10 @@ jo2023-057-29;57;A;Etiologies;Maltraitance et enfants en danger : savoir évoque
 jo2023-057-30;57;A;Définition;Connaître les institutions de prise en charge : Protection maternelle et infantile;r61-mal2-pmi, r61-mal-v-pmi, r61-mal-w-pmi, r61-mal-t3-pmi1, r61-mal-ov3-pmi1, r61-v70-057-28, r61-v70-057-29, r61-v70-057-54, r61-v70-057-84, r61-v70-057-85
 jo2023-058-01;58;A;Définition;Connaître les définitions : genres, sexualités et société. Enjeux de reconnaissance et médicalisation;r61-sexn-definitions, r61-sexn-l-gen1, r61-sexn-l-gen2
 jo2023-058-02;58;A;Eléments physiopathologiques;Connaître les quatre phases du rapport sexuel;r61-sexn-phases, r61-sexn-i-rep1, r61-sexn-i-rep2
-jo2023-058-03;58;A;Diagnostic positif;Connaître la sémiologie des principales dysfonctions sexuelles masculines et féminines;r61-sexn-dysfonctions, r61-sexn-o-dys1, r61-sexn-o-dys2, r61-v70-058-01
+jo2023-058-03;58;A;Diagnostic positif;Connaître la sémiologie des principales dysfonctions sexuelles masculines et féminines;r61-sexn-dysfonctions, r61-sexn-o-dys1, r61-sexn-o-dys2, r61-v70-058-01, r61-v71-058-02
 jo2023-058-04;58;B;Diagnostic positif;Connaître les éléments de l’interrogatoire permettant d’identifier les troubles de la sexualité;r61-sexn-interrogatoire, r61-sexn-l-int1, r61-sexn-e3-int1
 jo2023-058-05;58;A;Diagnostic positif;Connaître les quatre composantes impliquées dans la sexualité;r61-sexn-composantes, r61-sexo-m-com1, r61-sexn-e3-comp1, r61-sexn-j3-comp1, r61-sexn-ov2-bio1, r61-sexn-p3-mod1, r61-sexn-q3-rel1
-jo2023-058-06;58;A;Etiologies;Connaître les causes organiques des dysfonctions sexuelles masculines et féminines;r61-sexn-organiques, r61-sexo-m-org1, r61-sexo-m-org2, r61-sexn-i3-org1, r61-v70-058-02, r61-v70-058-03
+jo2023-058-06;58;A;Etiologies;Connaître les causes organiques des dysfonctions sexuelles masculines et féminines;r61-sexn-organiques, r61-sexo-m-org1, r61-sexo-m-org2, r61-sexn-i3-org1, r61-v70-058-02, r61-v70-058-03, r61-v71-058-03, r61-v71-058-04
 jo2023-058-07;58;B;Etiologies;Connaître les autres étiologies des principales dysfonctions sexuelles;r61-sexn-autres, r61-sexn-l-psy1
 jo2023-058-08;58;B;Prise en charge;Savoir orienter la prise en charge d’un couple présentant des troubles de la sexualité;r61-sexn-pec, r61-sexn-u3-ori1, r61-v71-058-01
 jo2023-059-01;59;A;Définition;Connaître la définition de la précarité;r61-prc-def, r61-prc-w-def, r61-prc-n-def1, r61-prc-n-def2, r61-prc-c3-wre1, r61-prc-k3-def1, r61-v70-059-29
@@ -860,8 +860,8 @@ jo2023-065-02;65;A;Définition;Connaître la définition du trouble délirant pe
 jo2023-065-03;65;B;Epidémiologie;Connaître les facteurs de risque, le pronostic et l’évolution;r61-tdpe-fdr, r61-tdpe-a-fdr1, r61-tdpe-a-pro1, r61-tdpe-a-pro2
 jo2023-065-04;65;A;Diagnostic positif;Savoir faire l’analyse sémiologique d’un syndrome délirant;r61-tdpe-semiologie, r61-tdpe-w-sem, r61-tdpe-b-sem1, r61-tdpe-b-sem2, r61-tdpe-w2-sem1, r61-tdpe-i3-del1, r61-v70-065-01
 jo2023-065-05;65;B;Diagnostic positif;Connaître les critères diagnostiques DSM-5;r61-tdpe-dsm, r61-tdpe-o-dsm1
-jo2023-065-06;65;A;Diagnostic positif;Connaître les formes cliniques;r61-tdpe-formes, r61-tdpe-w-formes, r61-tdpe-b-for1, r61-tdpe-b-for2, r61-tdpe-u2-for1, r61-tdpe-i3-form1, r61-v70-065-02, r61-v71-065-01
-jo2023-065-07;65;B;Diagnostic positif;Connaître les principaux diagnostics différentiels psychiatriques et non psychiatriques;r61-tdpe-differentiels, r61-tdpe-x2-dd1
+jo2023-065-06;65;A;Diagnostic positif;Connaître les formes cliniques;r61-tdpe-formes, r61-tdpe-w-formes, r61-tdpe-b-for1, r61-tdpe-b-for2, r61-tdpe-u2-for1, r61-tdpe-i3-form1, r61-v70-065-02, r61-v71-065-01, r61-v71-065-02
+jo2023-065-07;65;B;Diagnostic positif;Connaître les principaux diagnostics différentiels psychiatriques et non psychiatriques;r61-tdpe-differentiels, r61-tdpe-x2-dd1, r61-v71-065-03
 jo2023-065-08;65;B;Prise en charge;Connaître les principes généraux de la prise en charge;r61-tdpe-pec, r61-tdpe-a-pec1, r61-v70-065-03
 jo2023-066-01;66;A;Définition;Connaître la définition d’un épisode dépressif caractérisé, d’un trouble dépressif récurrent;r61-isrs, r61-bipolaire-virage, r61-p66-d-edc1, r61-p66-b3-bip1, r61-p66-g3-edc1, r61-p66-n3-edc1, r61-v70-066-20
 jo2023-066-02;66;B;Epidémiologie;Connaître la prévalence;r61-p66-edc-prev, r61-p66-l-edc1
@@ -944,9 +944,9 @@ jo2023-067-04;67;A;Définition;Connaître la définition et la sémiologie d’u
 jo2023-067-05;67;B;Diagnostic positif;Connaître les critères diagnostiques selon l’âge;r61-tnd-tdah-crit, r61-tnd-tdah-diff, r61-tnd-tdah-eval, r61-tnd-w-age, r61-tnd-y-cr1, r61-tnd-y-cr2, r61-tnd-y-cr3, r61-tnd-y-cr4, r61-tnd-s3-ctx1, r61-v70-067-21, r61-v70-067-27, r61-v70-067-41
 jo2023-067-06;67;B;Prise en charge;Connaître les principes des traitements psychosociaux et médicamenteux;r61-tnd-tdah-ttt, r61-tnd-mph-presc, r61-tnd-mph-ancien, r61-tnd-mph-surv, r61-tnd-mph-ei, r61-tnd-tdah-psy, r61-tnd-z-tt1, r61-tnd-z-tt2, r61-tnd-s3-tdah1, r61-v70-067-19, r61-v70-067-22, r61-v70-067-28, r61-v70-067-42, r61-v70-067-43
 jo2023-068-01;68;A;Définition;Connaître les caractéristiques de l’adolescence normale;r61-tcea-adolescence, r61-tcea-w-ado, r61-tcea-e-ado1, r61-tcea-s2-ado1, r61-tcea-d3-ado1, r61-tcea-j3-ado1, r61-v70-068-02
-jo2023-068-02;68;A;Définition;Connaître la définition des troubles du comportement de l’enfant et de l’adolescent;r61-tcea-definition, r61-tcea-w-def, r61-tcea-f-def1, r61-tcea-u2-tc1, r61-tcea-d3-top1, r61-v70-068-03
+jo2023-068-02;68;A;Définition;Connaître la définition des troubles du comportement de l’enfant et de l’adolescent;r61-tcea-definition, r61-tcea-w-def, r61-tcea-f-def1, r61-tcea-u2-tc1, r61-tcea-d3-top1, r61-v70-068-03, r61-v71-068-02
 jo2023-068-03;68;B;Epidémiologie;Connaître les facteurs de risque;r61-tcea-fdr, r61-tcea-l-fdr1, r61-tcea-l-fdr2, r61-tcea-e3-prot1
-jo2023-068-04;68;A;Diagnostic;Connaître le diagnostic positif des troubles du comportement de l’enfant et de l’adolescent;r61-tcea-diagnostic, r61-tcea-w-diag, r61-tcea-n-dg1, r61-tcea-n-dg2, r61-tcea-c3-toc1, r61-tcea-k3-tc1, r61-v70-068-01
+jo2023-068-04;68;A;Diagnostic;Connaître le diagnostic positif des troubles du comportement de l’enfant et de l’adolescent;r61-tcea-diagnostic, r61-tcea-w-diag, r61-tcea-n-dg1, r61-tcea-n-dg2, r61-tcea-c3-toc1, r61-tcea-k3-tc1, r61-v70-068-01, r61-v71-068-01
 jo2023-069-01;69;A;Définition;Connaître la définition des principaux troubles concernés, y compris le post-partum blues et le trouble de stress post- traumatique en lien avec la grossesse;r61-ppsy-definitions, r61-ppsy-t-def1, r61-v70-069-01, r61-v71-069-01
 jo2023-069-02;69;B;Epidémiologie;Connaître la prévalence;r61-ppsy-prevalence, r61-ppsy-u3-pp1, r61-v70-069-03
 jo2023-069-03;69;B;Epidémiologie;Connaître les facteurs de risque prédisposant à un trouble psychique de la grossesse et du post partum;r61-ppsy-fdr, r61-ppsy-a-fdr1, r61-ppsy-a-fdr2
@@ -954,12 +954,12 @@ jo2023-069-04;69;B;Diagnostic positif;Connaître les spécificités sémiologiqu
 jo2023-069-05;69;B;Diagnostic positif;Connaître les spécificités sémiologiques d’un trouble psychique en période post-natale;r61-ppsy-postnatal, r61-ppsy-i-pp1, r61-v70-069-02
 jo2023-069-06;69;B;Diagnostic positif;Connaître les principaux diagnostics différentiels psychiatriques et non psychiatriques spécifiques à la périnatalité;r61-ppsy-differentiels, r61-ppsy-i-dd1, r61-ppsy-i-dd2, r61-v71-069-04, r61-v71-069-05
 jo2023-069-07;69;B;Examens complémentaires;Connaître les indications spécifiques à la périnatalité d’un bilan complémentaire en urgence;r61-ppsy-bilan, r61-ppsy-i-bil1, r61-ppsy-k3-bil1
-jo2023-069-08;69;B;Prise en charge;Connaître les principes généraux spécifiques à la périnatalité;r61-ppsy-pec, r61-ppsy-u3-umb1, r61-v71-069-02, r61-v71-069-03
+jo2023-069-08;69;B;Prise en charge;Connaître les principes généraux spécifiques à la périnatalité;r61-ppsy-pec, r61-ppsy-u3-umb1, r61-v71-069-02, r61-v71-069-03, r61-v71-069-06
 jo2023-070-01;70;A;Définition;Connaître la définition des troubles psychiatriques du sujet âgé;r61-psag-definition, r61-psag-l-def1
 jo2023-070-02;70;B;Epidémiologie;Connaître la prévalence des troubles psychiatriques du sujet âgé;r61-psag-prevalence, r61-psag-u3-dep1
 jo2023-070-03;70;B;Epidémiologie;Connaître la prévalence des symptômes psycho-comportementaux chez le sujet âgé dément;r61-psag-scpd-prevalence, r61-psag-c-spc1, r61-psag-c-spc2
 jo2023-070-04;70;B;Epidémiologie;Connaître les spécificités en matière de facteurs de risque, de pronostic et d’évolution des troubles psychiatriques du sujet âgé;r61-psag-specificites, r61-psag-a-ev1, r61-psag-a-ev2
-jo2023-070-05;70;A;Diagnostic positif;Connaître les spécificités sémiologiques des troubles psychiatriques du sujet âgé;r61-psag-semiologie, r61-psag-i-sem1, r61-psag-i-sem2, r61-v70-070-01, r61-v71-070-03, r61-v71-070-04
+jo2023-070-05;70;A;Diagnostic positif;Connaître les spécificités sémiologiques des troubles psychiatriques du sujet âgé;r61-psag-semiologie, r61-psag-i-sem1, r61-psag-i-sem2, r61-v70-070-01, r61-v71-070-03, r61-v71-070-04, r61-v71-070-05
 jo2023-070-06;70;A;Diagnostic positif;Connaître la sémiologie des symptômes psycho-comportementaux chez le sujet âgé dément;r61-psag-scpd, r61-psag-r-spc1, r61-psag-x2-spc1, r61-psag-k3-scpd1, r61-v70-070-02
 jo2023-070-07;70;B;Diagnostic positif;Connaître les spécificités du diagnostic différentiel et comorbide chez le sujet âgé;r61-psag-differentiel, r61-psag-l-dif1, r61-psag-l-dif2, r61-psag-e3-ddx1
 jo2023-070-08;70;B;Examens complémentaires;Connaître le bilan clinique et paraclinique spécifique au sujet âgé;r61-psag-bilan, r61-psag-a-bil1, r61-psag-a-bil2, r61-psag-a-bil3
@@ -1013,10 +1013,10 @@ jo2023-072-11;72;B;Prise en charge;Connaître les indications et non-indications
 jo2023-073-01;73;A;Définition;Connaître la définition du terme psychothérapie;r61-pthe-definition, r61-pthe-l-def1, r61-pthe-l-def2
 jo2023-073-02;73;A;Définition;"Connaître ce qui relève de la psychothérapie ; Ce qui s’en rapproche ; Ce qui n’en est pas";r61-pthe-limites, r61-pthe-a-def1, r61-pthe-a-def2
 jo2023-073-03;73;B;Définition;Connaître la aspects réglementaires;r61-pthe-reglementation, r61-pthe-a-reg1, r61-pthe-a-reg2
-jo2023-073-04;73;A;Définition;Connaître les principaux courants psychothérapeutiques;r61-pthe-courants, r61-pthe-a-cou1, r61-pthe-a-cou2
+jo2023-073-04;73;A;Définition;Connaître les principaux courants psychothérapeutiques;r61-pthe-courants, r61-pthe-a-cou1, r61-pthe-a-cou2, r61-v71-073-02
 jo2023-073-05;73;B;Prise en charge;Connaître les principes communs à toutes les psychothérapies;r61-pthe-communs, r61-pthe-a-com1, r61-pthe-a-com2
 jo2023-073-06;73;B;Prise en charge;Connaître la psychothérapie de soutien;r61-pthe-soutien, r61-pthe-a-sou1, r61-pthe-a-sou2, r61-pthe-e3-sout1
-jo2023-073-07;73;B;Prise en charge;Connaître les thérapies cognitivo-comportementales;r61-pthe-tcc, r61-pthe-a-tcc1, r61-pthe-a-tcc2, r61-pthe-a-tcc3, r61-v70-073-01
+jo2023-073-07;73;B;Prise en charge;Connaître les thérapies cognitivo-comportementales;r61-pthe-tcc, r61-pthe-a-tcc1, r61-pthe-a-tcc2, r61-pthe-a-tcc3, r61-v70-073-01, r61-v71-073-01, r61-v71-073-03
 jo2023-073-08;73;B;Prise en charge;Connaître la remédiation cognitive;r61-pthe-remediation, r61-pthe-a-rem1, r61-pthe-a-rem2
 jo2023-073-09;73;B;Prise en charge;Connaître les principales indications;r61-pthe-indications, r61-pthe-c-ind1, r61-pthe-c-ind2
 jo2023-074-01;74;A;Définition;Connaître la définition et les principales classes de psychotropes;r61-psyt-classes, r61-psyt-o-cls1, r61-v70-074-01, r61-v70-074-11
@@ -1130,8 +1130,8 @@ jo2023-079-03;79;B;Epidémiologie;Connaître les facteurs de risque, l’évolut
 jo2023-079-04;79;A;Diagnostic positif;Connaître les principaux types d’addiction comportementale;r61-addc-types, r61-addc-i-typ1, r61-addc-i-typ2, r61-v70-079-01
 jo2023-079-05;79;A;Diagnostic positif;Connaître les comorbidités psychiatriques et addictives;r61-addc-comorbidites, r61-addc-i-com1, r61-addc-i-com2
 jo2023-079-06;79;B;Prise en charge;Connaître les principes et les objectifs de la prise en charge;r61-addc-pec, r61-addc-a-pec2, r61-addc-a-pec3, r61-addc-y2-cog1, r61-addc-e3-cog1
-jo2023-079-07;79;B;Prise en charge;Connaître les principes généraux de la prévention primaire et secondaire;r61-addc-prevention, r61-addc-c-pre1, r61-addc-e3-prev1, r61-v70-079-02
-jo2023-079-08;79;B;Prise en charge;Connaître les mesures associées;r61-addc-mesures, r61-addc-a-mes2, r61-addc-k3-jeu1
+jo2023-079-07;79;B;Prise en charge;Connaître les principes généraux de la prévention primaire et secondaire;r61-addc-prevention, r61-addc-c-pre1, r61-addc-e3-prev1, r61-v70-079-02, r61-v71-079-01
+jo2023-079-08;79;B;Prise en charge;Connaître les mesures associées;r61-addc-mesures, r61-addc-a-mes2, r61-addc-k3-jeu1, r61-v71-079-02
 jo2023-080-01;80;A;Définition;Connaître la définition du dopage et des conduites dopantes;r61-dopg-definition, r61-dopg-a-def1, r61-dopg-a-def2, r61-dopg-a-def3
 jo2023-080-02;80;A;Définition;Savoir comment un produit est qualifié de dopant, comment une méthode est qualifiée de dopante;r61-dopg-criteres, r61-dopg-a-qua1, r61-dopg-a-qua2
 jo2023-080-03;80;B;Définition;Connaître les principales substances et méthodes dopantes;r61-dopg-substances, r61-dopg-c-sub1, r61-v70-080-01
@@ -1140,7 +1140,7 @@ jo2023-080-05;80;B;Epidémiologie;Connaître la prévalence générale;r61-dopg-
 jo2023-080-06;80;B;Définition;Connaître les principes, règles, méthodes, et organisations de la lutte contre le dopage;r61-dopg-organisation, r61-dopg-medecin, r61-dopg-c-org1
 jo2023-080-07;80;B;Définition;Savoir à qui s’applique la règlementation anti-dopage;r61-dopg-champ, r61-dopg-c-app1
 jo2023-080-08;80;A;Prise en charge;Savoir rechercher le caractère dopant ou non d’une prescription médicale;r61-dopg-prescription, r61-dopg-pseudoephedrine, r61-dopg-a-pre1, r61-dopg-a-pre2, r61-dopg-a-pre3
-jo2023-080-09;80;B;Suivi et/ou pronostic;Connaître les risques liés au dopage et aux conduites dopantes;r61-dopg-risques, r61-dopg-c-ris1, r61-v70-080-02
+jo2023-080-09;80;B;Suivi et/ou pronostic;Connaître les risques liés au dopage et aux conduites dopantes;r61-dopg-risques, r61-dopg-c-ris1, r61-v70-080-02, r61-v71-080-01, r61-v71-080-02
 jo2023-080-10;80;B;Prise en charge;Connaître les grands principes de la politique de prévention du dopage;r61-dopg-prevention, r61-dopg-a-pre4, r61-dopg-a-pre5
 jo2023-081-01;81;A;Étiologies;Connaître les principales étiologies d’altération chronique de la vision;r61-vis-causes, r61-vis-glaucome, r61-vis-pio, r61-vis-diabete, r61-vis-presbytie, r61-vis-y-et1, r61-vis-y-et2, r61-vis-y-et3, r61-vis-z2-ref1, r61-vis-r3-gpn1, r61-v70-081-01, r61-v70-081-02, r61-v70-081-03, r61-v70-081-04, r61-v70-081-26, r61-v70-081-43, r61-v70-081-44
 jo2023-081-02;81;B;Diagnostic positif;Connaître la séméiologie et les moyens de dépistage d’un syndrome maculaire;r61-vis2-macula, r61-vis-v2-macula-amsler, r61-vis-w-macula-oct, r61-vis-s-amsl1, r61-vis-s-amsl2, r61-vis-p-mac1, r61-vis-p-mac2, r61-vis-z2-ams1, r61-vis-f3-mac1, r61-vis-m3-mac1
@@ -1198,7 +1198,7 @@ jo2023-084-13;84;B;Diagnostic positif;Connaître les facteurs de risque et les f
 jo2023-084-14;84;A;Identifier une urgence;Savoir qu’une crise de glaucome aigu par fermeture de l’angle est une urgence menaçant le pronostic visuel;r61-glc-urgence, r61-glc-urgence2, r61-glc-v-urg, r61-glc-w-urg-delai, r61-glc-w-urg-medic, r61-glc-b-gfa1, r61-glc-b-gfa2, r61-glc-r3-adel1, r61-v70-084-12, r61-v70-084-13, r61-v70-084-14, r61-v70-084-15, r61-v70-084-26, r61-v70-084-27, r61-v70-084-28, r61-v70-084-45, r61-v70-084-48, r61-v70-084-49
 jo2023-084-15;84;B;Prise en charge;Connaître la prise en charge en urgence du glaucome aigu par fermeture de l’angle;r61-glc-gafa-ttt, r61-glc-w-gafa-mannitol, r61-glc-h-gafa1, r61-glc-u2-gfa1, r61-glc-c3-iri1, r61-glc-i3-crise1, r61-glc-ov4-mann1
 jo2023-085-01;85;A;Définition;Savoir définir l’œil emmétrope;r61-refr-emmetrope, r61-refr-w-emm, r61-refr-e-emm1, r61-refr-e-ast1, r61-refr-r2-ame1, r61-refr-a3-ast1, r61-refr-f3-pres1, r61-refr-m3-emm1
-jo2023-085-02;85;B;Physiopathologie;Savoir en quoi consistent les amétropies;r61-refr-ametropies, r61-refr-l-ame1, r61-refr-l-ame2, r61-refr-e3-amet1, r61-refr-k3-amet1, r61-refr-ov1-myo, r61-v71-085-01, r61-v71-085-02
+jo2023-085-02;85;B;Physiopathologie;Savoir en quoi consistent les amétropies;r61-refr-ametropies, r61-refr-l-ame1, r61-refr-l-ame2, r61-refr-e3-amet1, r61-refr-k3-amet1, r61-refr-ov1-myo, r61-v71-085-01, r61-v71-085-02, r61-v71-085-03, r61-v71-085-04, r61-v71-085-05
 jo2023-085-03;85;A;Définition;Savoir définir la presbytie, ses conséquences, son mode de correction optique;r61-refr-presbytie, r61-refr-w-pres, r61-refr-d-pres1, r61-refr-d-pres2, r61-refr-u2-pre1, r61-v70-085-01, r61-v70-085-02
 jo2023-085-04;85;B;Définition;Savoir définir l’acuité visuelle normale selon l’âge;r61-refr-acuite-age, r61-refr-o-av1, r61-refr-o-av2, r61-refr-e3-av1
 jo2023-085-05;85;B;Diagnostic positif;Connaître les bases physiologiques, les modalités et les conditions de la mesure de l’acuité visuelle;r61-refr-mesure, r61-refr-o-mes1, r61-refr-o-mes2
@@ -1235,9 +1235,9 @@ jo2023-088-04;88;A;Définition;Connaître la définition d’une dysphonie;r61-v
 jo2023-088-05;88;A;Diagnostic positif;Connaître la démarche diagnostique devant une dysphonie;r61-voix-demarche, r61-voix-a-dem1, r61-v70-088-01
 jo2023-088-06;88;A;Étiologies;Connaître les quatre principales causes de dysphonie;r61-voix-causes, r61-voix-o-cau1, r61-voix-o-cau2, r61-v70-088-02, r61-v71-088-02
 jo2023-088-07;88;B;Diagnostic positif;Connaître les examens à réaliser en première intention dans le cadre d’une dysphonie;r61-voix-examens, r61-voix-l-dys1, r61-voix-k3-exa1
-jo2023-088-08;88;B;Étiologies;Connaître l’orientation diagnostique d’une paralysie laryngée en fonction du contexte et des manifestations associées;r61-voix-paralysie-orientation, r61-voix-c-par1, r61-voix-c-par2, r61-v71-088-01
+jo2023-088-08;88;B;Étiologies;Connaître l’orientation diagnostique d’une paralysie laryngée en fonction du contexte et des manifestations associées;r61-voix-paralysie-orientation, r61-voix-c-par1, r61-voix-c-par2, r61-v71-088-01, r61-v71-088-05
 jo2023-088-09;88;B;Examens complémentaires;Connaître les indications des examens d’imagerie devant une dysphonie;r61-voix-imagerie, r61-voix-c-ima1
-jo2023-088-10;88;A;Étiologies;Connaître l’orientation diagnostique en fonction du contexte et des manifestations associées d’une dysphonie trainante;r61-voix-trainante, r61-voix-o-or1, r61-voix-o-or2, r61-voix-x2-dys1
+jo2023-088-10;88;A;Étiologies;Connaître l’orientation diagnostique en fonction du contexte et des manifestations associées d’une dysphonie trainante;r61-voix-trainante, r61-voix-o-or1, r61-voix-o-or2, r61-voix-x2-dys1, r61-v71-088-03, r61-v71-088-04
 jo2023-088-11;88;B;Diagnostic positif;Connaître les modalités du diagnostic d’une dysphonie par paralysie laryngée unilatérale ou bilatérale;r61-voix-paralysie, r61-voix-a-plg1, r61-voix-a-plg2, r61-voix-a-plg3
 jo2023-088-12;88;B;Diagnostic positif;Identifier la dysphonie et la dysarthrie en cas de syndrome parkinsonien;r61-voix-parkinson, r61-voix-a-par1, r61-voix-a-par2, r61-voix-a-par3
 jo2023-088-13;88;A;Diagnostic positif;Connaître les modalités du diagnostic d’une laryngite (aiguë, chronique) en cas de dysphonie;r61-voix-laryngite, r61-voix-u3-lar1, r61-v70-088-03
@@ -1251,12 +1251,12 @@ jo2023-089-06;89;B;Examens complémentaires;Connaître les principes d’un test
 jo2023-089-07;89;A;Diagnostic positif;Connaître les caractéristiques de surdités de transmission (ST);r61-surd-transmission, r61-surd-o-st1, r61-v70-089-01, r61-v70-089-03
 jo2023-089-08;89;B;Examens complémentaires;Indication des examens d’imagerie devant une ST;r61-surd-imagerie-st, r61-surd-l-img1, r61-surd-e3-img1
 jo2023-089-09;89;B;Examens complémentaires;Connaître l’utilité de la tympanométrie dans le diagnostic des ST;r61-surd-tympanometrie, r61-surd-a-tym1, r61-surd-a-tym2
-jo2023-089-10;89;A;Etiologie;Connaître les étiologies principales des ST;r61-surd-st-causes, r61-surd-t-tr1, r61-surd-t-tr2, r61-surd-e3-tra1, r61-v70-089-04
+jo2023-089-10;89;A;Etiologie;Connaître les étiologies principales des ST;r61-surd-st-causes, r61-surd-t-tr1, r61-surd-t-tr2, r61-surd-e3-tra1, r61-v70-089-04, r61-v71-089-06
 jo2023-089-11;89;A;Diagnostic positif;Connaître les caractéristiques de surdités de perception (SP);r61-surd-perception, r61-surd-o-sp1, r61-surd-o-sp2, r61-v70-089-05
 jo2023-089-12;89;A;Examens complémentaires;Indication des examens d’imagerie devant une SP;r61-surd-imagerie-sp, r61-surd-x2-irm1, r61-surd-x2-irm2
 jo2023-089-13;89;B;Examens complémentaires;Indication des examens d’imagerie devant une SP chez l’enfant;r61-surd-imagerie-enfant, r61-surd-a-img1
-jo2023-089-14;89;A;Etiologie;Connaître les étiologies principales des SP;r61-surd-sp-causes, r61-surd-r-sp1, r61-v70-089-06
-jo2023-089-15;89;B;Diagnostic positif;Connaître les particularités des SP de l’enfant;r61-surd-enfant, r61-surd-a-enf1, r61-v71-089-02
+jo2023-089-14;89;A;Etiologie;Connaître les étiologies principales des SP;r61-surd-sp-causes, r61-surd-r-sp1, r61-v70-089-06, r61-v71-089-03, r61-v71-089-04
+jo2023-089-15;89;B;Diagnostic positif;Connaître les particularités des SP de l’enfant;r61-surd-enfant, r61-surd-a-enf1, r61-v71-089-02, r61-v71-089-05
 jo2023-090-01;90;A;Diagnostic positif;Connaître la clinique des lithiases submandibulaire et parotidienne;r61-sal-colique, r61-sal-parot-lith, r61-sal-sous-max, r61-sal-v2-lith-vf, r61-sal-w-lith-imag, r61-sal-w-lith-wharton, r61-sal-w-lith-colique, r61-sal-u-lith1, r61-sal-u-lith2, r61-sal-z2-lit1, r61-sal-f3-paro1, r61-sal-l3-lit1, r61-sal-r3-her1, r61-v70-090-01, r61-v70-090-02, r61-v70-090-03, r61-v70-090-04, r61-v70-090-05, r61-v70-090-34, r61-v70-090-35, r61-v70-090-45, r61-v70-090-50, r61-v70-090-51
 jo2023-090-02;90;A;Définition;Connaître les trois étiologies principales des pathologies des glandes salivaires;r61-sal-3-cats, r61-sal-v-3-cats, r61-sal-v2-sjogren, r61-sal-w-etio-match, r61-sal-w-etio-sjogren, r61-sal-w-etio-lymphome, r61-v69-090-01, r61-v69-090-02, r61-v69-090-03, r61-v70-090-06, r61-v70-090-07, r61-v70-090-08, r61-v70-090-09, r61-v70-090-10, r61-v70-090-36, r61-v70-090-46, r61-v70-090-52
 jo2023-090-03;90;A;Diagnostic;Savoir différencier les trois types de pathologie des glandes salivaires;r61-sal-tumeur, r61-sal-differencier, r61-sal-malin, r61-sal-v2-trois-types, r61-sal-w-types-malin, r61-sal-w-types-vf, r61-sal-w-types-sm, r61-v69-090-04, r61-v69-090-05, r61-v69-090-06, r61-v69-090-07, r61-v69-090-08, r61-v70-090-11, r61-v70-090-12, r61-v70-090-13, r61-v70-090-14, r61-v70-090-15, r61-v70-090-16, r61-v70-090-17, r61-v70-090-47
@@ -1487,7 +1487,7 @@ jo2023-106-09;106;B;Prise en charge;Connaître les thérapeutiques non médicame
 jo2023-106-10;106;B;Prise en charge;Connaître les principes du traitement à la phase initiale de la maladie;r61-pk-init, r61-pk-w-ttt, r61-pk-j-ini1, r61-pk-ov4-jeune1, r61-v70-106-08, r61-v70-106-19, r61-v70-106-24
 jo2023-106-11;106;A;Prise en charge;Connaître les médicaments susceptibles d’induire un syndrome parkinsonien;r61-pk-iatro, r61-pk-iatro-cat, r61-pk-iatro-diag, r61-pk-w-medic1, r61-pk-w-medic2, r61-pk-s-iat1, r61-pk-s-iat2, r61-pk-c-iat1, r61-pk-c-iat3, r61-pk-z2-flu1, r61-pk-f3-med1, r61-pk-l3-iat1, r61-pk-o3-med1, r61-pk-q3-nl1, r61-pk-r3-akr1, r61-v70-106-25
 jo2023-106-12;106;A;Contenu multimédia;Chez un patient réel ou sur un cas vidéo, définir les éléments qui orientent vers le diagnostic de maladie de Parkinson;r61-pk-video, r61-pk-v-trem, r61-pk-w-diag1, r61-pk-w-diag2, r61-pk-y-cl1, r61-pk-y-cl2, r61-pk-y-cl3, r61-pk-y-cl4, r61-pk-b3-drap1, r61-pk-ov4-te1, r61-v70-106-20
-jo2023-107-01;107;A;Diagnostic positif;Savoir décrire les principaux mouvements anormaux : tremblement, chorée et dyskinésies, myoclonies, tics, dystonies (crampe de l’écrivain, torticolis spasmodique), blépharospasme et hémispasme facial;r61-mvta-semio, r61-mvta-dystonie, r61-mvta-asterixis, r61-mvta-i-dsc1, r61-mvta-i-dsc2, r61-mvta-i-dsc3, r61-v71-107-05, r61-v71-107-06
+jo2023-107-01;107;A;Diagnostic positif;Savoir décrire les principaux mouvements anormaux : tremblement, chorée et dyskinésies, myoclonies, tics, dystonies (crampe de l’écrivain, torticolis spasmodique), blépharospasme et hémispasme facial;r61-mvta-semio, r61-mvta-dystonie, r61-mvta-asterixis, r61-mvta-i-dsc1, r61-mvta-i-dsc2, r61-mvta-i-dsc3, r61-v71-107-05, r61-v71-107-06, r61-v71-107-09, r61-v71-107-10, r61-v71-107-11
 jo2023-107-02;107;A;Diagnostic positif;Citer les principales causes de tremblement en fonction du type sémiologique (repos ou action);r61-mvta-tremblement, r61-mvta-essentiel, r61-mvta-a-tre1, r61-mvta-a-tre2, r61-v70-107-01, r61-v71-107-01, r61-v71-107-02, r61-v71-107-03
 jo2023-107-03;107;A;Étiologies;Citer les principaux médicaments susceptibles d’induire les différents types de mouvements anormaux;r61-mvta-medicaments, r61-mvta-dystonie-aigue, r61-mvta-i-med1, r61-mvta-i-med2, r61-mvta-i-med3, r61-v71-107-04
 jo2023-107-04;107;A;Contenu multimédia;Reconnaître les principaux mouvements anormaux sur des cas vidéo typiques;r61-mvta-video, r61-mvta-intentionnel, r61-mvta-l-tr1, r61-mvta-l-tr2
@@ -1571,13 +1571,13 @@ jo2023-112-05;112;B;Étiologies;Connaître les autres étiologies des maladies b
 jo2023-112-06;112;A;Contenu multimédia;Reconnaître une lésion bulleuse;r61-dbai-lesion, r61-dbai-v-bulle, r61-dbai-w-lesion, r61-dbai-u-bul1, r61-dbai-u-pb1, r61-dbai-u-pb2, r61-dbai-c-bul1, r61-dbai-c-bul2, r61-dbai-c-bul3, r61-dbai-c-bul4, r61-dbai-z2-bul1, r61-dbai-g3-nik1, r61-dbai-m3-bul1
 jo2023-112-07;112;B;Contenu multimédia;Photographie d’une pemphigoïde bulleuse;r61-dbai-photo-pb, r61-dbai-r-pb1, r61-dbai-x2-pb1, r61-v70-112-06
 jo2023-112-08;112;B;Contenu multimédia;Photographie de lésions cutanéo-muqueuses de pemphigus vulgaire;r61-dbai-photo-pemphigus, r61-bul-m-pem1, r61-bul-m-pem2, r61-v70-112-07, r61-v70-112-11
-jo2023-113-01;113;A;Définition;Connaître la définition d’un hémangiome et son histoire naturelle;r61-hgio-definition, r61-hgio-histoire, r61-hgio-ov1-surv, r61-v70-113-03
+jo2023-113-01;113;A;Définition;Connaître la définition d’un hémangiome et son histoire naturelle;r61-hgio-definition, r61-hgio-histoire, r61-hgio-ov1-surv, r61-v70-113-03, r61-v71-113-01
 jo2023-113-02;113;A;Diagnostic positif;Connaître les signes cliniques d’un hémangiome;r61-hgio-clinique, r61-hgio-l-cli1, r61-hgio-l-cli2
 jo2023-113-03;113;B;Diagnostic positif;Connaître les principaux diagnostics différentiels des hémangiomes;r61-hgio-differentiel, r61-hgio-a-dd1, r61-hgio-a-dd2, r61-hgio-a-dd3, r61-v70-113-04
-jo2023-113-04;113;A;Identifier une urgence;Connaître les localisations à risque et les complications des hémangiomes;r61-hgio-risque, r61-hgio-ulceration, r61-hgio-propranolol, r61-hgio-i-cpl2, r61-hgio-i-cpl3, r61-v70-113-01, r61-v70-113-02
-jo2023-113-05;113;B;Diagnostic positif;Connaître les modalités du diagnostic d’une d’un angiome plan;r61-hgio-angiome-plan, r61-hgio-sturge, r61-hgio-a-ap1, r61-hgio-a-ap2
-jo2023-113-06;113;B;Suivi et/ou Pronostic;Connaître les complications d’une malformation veineuse;r61-hgio-veineuse, r61-hgio-a-mv2, r61-hgio-a-mv3, r61-v70-113-05
-jo2023-113-07;113;B;Suivi et/ou Pronostic;Connaître les complications d’une malformation artério-veineuse;r61-hgio-mav, r61-hgio-c-mav1
+jo2023-113-04;113;A;Identifier une urgence;Connaître les localisations à risque et les complications des hémangiomes;r61-hgio-risque, r61-hgio-ulceration, r61-hgio-propranolol, r61-hgio-i-cpl2, r61-hgio-i-cpl3, r61-v70-113-01, r61-v70-113-02, r61-v71-113-02, r61-v71-113-03, r61-v71-113-04, r61-v71-113-05
+jo2023-113-05;113;B;Diagnostic positif;Connaître les modalités du diagnostic d’une d’un angiome plan;r61-hgio-angiome-plan, r61-hgio-sturge, r61-hgio-a-ap1, r61-hgio-a-ap2, r61-v71-113-06, r61-v71-113-07
+jo2023-113-06;113;B;Suivi et/ou Pronostic;Connaître les complications d’une malformation veineuse;r61-hgio-veineuse, r61-hgio-a-mv2, r61-hgio-a-mv3, r61-v70-113-05, r61-v71-113-08
+jo2023-113-07;113;B;Suivi et/ou Pronostic;Connaître les complications d’une malformation artério-veineuse;r61-hgio-mav, r61-hgio-c-mav1, r61-v71-113-09
 jo2023-114-01;114;A;Définition;Connaître la définition d’un exanthème;r61-erd-exantheme-def, r61-erd-n-exa1, r61-erd-n-exa2, r61-erd-w2-exa1
 jo2023-114-02;114;A;Définition;Connaître la définition d’une érythrodermie;r61-erd-erythrodermie-def, r61-erd-b-def1, r61-erd-b-def2, r61-erd-d3-ery1, r61-v70-114-05
 jo2023-114-03;114;A;diagnostic positif;Savoir reconnaître les trois types séméiologiques d’exanthème;r61-erd-types, r61-erd-w-types, r61-erd-f-typ1, r61-erd-s2-typ1, r61-erd-i3-exan1, r61-v70-114-02
@@ -1668,7 +1668,7 @@ jo2023-121-04;121;B;Prise en charge;Connaître les principes de la réhabilitati
 jo2023-121-05;121;B;Prise en charge;Connaître les principes de la prise en charge judiciaire;r61-hpsy-judiciaire, r61-hpsy-certificat, r61-hpsy-c-jur1, r61-hpsy-c-jur2
 jo2023-122-01;122;A;Définition;Connaître le rôle du médecin;r61-reed-medecin, r61-reed-a-med1
 jo2023-122-02;122;A;Définition;Connaître le rôle du médecin de médecine physique et réadaptation (MPR);r61-reed-mpr, r61-reed-l-mpr1
-jo2023-122-03;122;A;Définition;Connaître le rôle des auxiliaires médicaux;r61-reed-auxiliaires, r61-reed-a-aux1, r61-reed-a-aux2
+jo2023-122-03;122;A;Définition;Connaître le rôle des auxiliaires médicaux;r61-reed-auxiliaires, r61-reed-a-aux1, r61-reed-a-aux2, r61-v71-122-02, r61-v71-122-03, r61-v71-122-04
 jo2023-122-04;122;A;Prise en charge;Connaître les principales indications d’un programme de rééducation;r61-reed-indications, r61-reed-i-ind1, r61-reed-i-ind2
 jo2023-122-05;122;A;Prise en charge;Connaître les principaux objectifs de la rééducation;r61-reed-objectifs, r61-reed-i-obj1, r61-reed-i-obj2
 jo2023-122-06;122;A;Prise en charge;Connaître les principales indications d’un programme de kinésithérapie;r61-reed-kine-indications, r61-reed-i-kin1, r61-reed-k3-kine1
@@ -1728,13 +1728,13 @@ jo2023-125-09;125;B;Examens complémentaires;Connaître l’indication et l’ap
 jo2023-125-10;125;B;Diagnostic;Connaître le bilan étiologique et les principes thérapeutiques d’une nycturie;r61-incu-nycturie, r61-incu-o-noc1, r61-incu-o-noc2, r61-incu-y2-nyc1, r61-incu-k3-nyc1, r61-v70-125-03
 jo2023-125-11;125;A;Étiologies;Connaître les principales étiologies de la dysurie de l’homme et de la femme;r61-incu-dysurie, r61-incu-w-dys, r61-incu-n-dys1, r61-incu-n-dys2, r61-incu-e3-dys1, r61-v70-125-04
 jo2023-125-12;125;B;Prise en charge;Connaître les principes de traitement des principales étiologies de dysurie chez l’homme et chez la femme;r61-incu-dysurie-ttt, r61-incu-l-trt1, r61-incu-k3-dys1
-jo2023-126-01;126;A;Définition;Connaître la définition des différents types de dysfonction érectile et leurs étiologies;r61-derec-types, r61-derec-w-types, r61-derec-f-def1, r61-derec-q2-def1, r61-derec-d3-org1, r61-derec-d3-cv1
-jo2023-126-02;126;B;Epidémiologie;Connaître les structures anatomiques et les mécanismes de l’érection;r61-derec-mecanisme, r61-derec-l-mec1, r61-derec-l-mec2, r61-v70-126-03
-jo2023-126-03;126;B;Diagnostic positif;Savoir faire le bilan clinique d’une dysfonction érectile;r61-derec-clinique, r61-derec-t-bil1, r61-derec-x2-exa1, r61-derec-j3-bil1, r61-derec-n3-bil1
-jo2023-126-04;126;B;Diagnostic positif;Savoir diagnostiquer une maladie de Lapeyronie;r61-derec-lapeyronie, r61-derec-t-lap1, r61-v70-126-01
+jo2023-126-01;126;A;Définition;Connaître la définition des différents types de dysfonction érectile et leurs étiologies;r61-derec-types, r61-derec-w-types, r61-derec-f-def1, r61-derec-q2-def1, r61-derec-d3-org1, r61-derec-d3-cv1, r61-v71-126-02
+jo2023-126-02;126;B;Epidémiologie;Connaître les structures anatomiques et les mécanismes de l’érection;r61-derec-mecanisme, r61-derec-l-mec1, r61-derec-l-mec2, r61-v70-126-03, r61-v71-126-05
+jo2023-126-03;126;B;Diagnostic positif;Savoir faire le bilan clinique d’une dysfonction érectile;r61-derec-clinique, r61-derec-t-bil1, r61-derec-x2-exa1, r61-derec-j3-bil1, r61-derec-n3-bil1, r61-v71-126-03
+jo2023-126-04;126;B;Diagnostic positif;Savoir diagnostiquer une maladie de Lapeyronie;r61-derec-lapeyronie, r61-derec-t-lap1, r61-v70-126-01, r61-v71-126-04
 jo2023-126-05;126;A;Identifier une urgence;Savoir identifier un priapisme;r61-derec-priapisme, r61-derec-w-prap, r61-derec-d-pri1, r61-derec-d-pri2, r61-derec-d-pri3, r61-derec-c3-pri1, r61-derec-k3-pria1
 jo2023-126-06;126;B;Etiologies;Connaître les causes du priapisme;r61-derec-priapisme-causes, r61-derec-o-pri2, r61-derec-x2-pri1, r61-v70-126-02
-jo2023-126-07;126;A;Examens complémentaires;Connaître le bilan de première intention d’une dysfonction érectile;r61-derec-bilan, r61-derec-w-bilan, r61-derec-e-cv1, r61-derec-e-img1, r61-derec-c3-cv1, r61-derec-h3-cv1, r61-derec-ov2-cv1, r61-v71-126-01
+jo2023-126-07;126;A;Examens complémentaires;Connaître le bilan de première intention d’une dysfonction érectile;r61-derec-bilan, r61-derec-w-bilan, r61-derec-e-cv1, r61-derec-e-img1, r61-derec-c3-cv1, r61-derec-h3-cv1, r61-derec-ov2-cv1, r61-v71-126-01, r61-v71-126-06
 jo2023-127-01;127;A;Définition;Connaître la définition clinique et l’histoire naturelle de l’hypertrophie bénigne de la prostate (HBP);r61-hbpr-definition, r61-hbpr-r-def1, r61-hbpr-d3-zone1, r61-hbpr-d3-hist1, r61-v70-127-03
 jo2023-127-02;127;A;Diagnostic positif;Connaître la démarche diagnostique;r61-hbpr-demarche, r61-hbpr-w-dem, r61-hbpr-g-dem1, r61-hbpr-b3-psa1, r61-hbpr-f3-cat1, r61-hbpr-l3-dem1, r61-hbpr-o3-dem1, r61-hbpr-q3-cre1, r61-hbpr-r3-echo1
 jo2023-127-03;127;A;Identifier une urgence;Connaître les complications aiguës;r61-hbpr-aigues, r61-hbpr-w-cx, r61-hbpr-j-ra1, r61-hbpr-j-ra2, r61-hbpr-q2-rau1, r61-hbpr-b3-cat1, r61-v70-127-01
@@ -1927,7 +1927,7 @@ jo2023-143-01;143;A;Définition;Décrire le processus de limitation ou d’arrê
 jo2023-143-02;143;B;Diagnostic positif;Reconnaître les situations d’obstination déraisonnable dans le cadre de la réanimation;r61-larea-obstination, r61-larea-v-obst, r61-larea-w-obst, r61-larea-u-od1, r61-larea-u-od2, r61-larea-n2-obs1, r61-larea-b3-cons1, r61-larea-h3-obs1, r61-larea-m3-obs1
 jo2023-143-03;143;B;Prise en charge;Connaître les principes généraux justifiant d’une non-admission en réanimation;r61-larea-non-admission, r61-larea-v-nonadm, r61-larea-w-nonadm, r61-larea-j-nad1, r61-larea-r2-nad1, r61-larea-b3-nonad1, r61-larea-g3-col1, r61-larea-t3-eth1, r61-v70-143-09
 jo2023-144-01;144;A;Définition;Connaître les caractéristiques d’un deuil normal et pathologique;r61-deui-normal, r61-deui-ancien, r61-deui-f-def1, r61-deui-u2-pat1, r61-deui-d3-prol1, r61-v70-144-04, r61-v70-144-06, r61-v70-144-07
-jo2023-144-02;144;B;Étiologies;Connaître les facteurs de risque de complications du deuil;r61-deui-fdr, r61-deui-x2-fdr1, r61-deui-e3-pro1
+jo2023-144-02;144;B;Étiologies;Connaître les facteurs de risque de complications du deuil;r61-deui-fdr, r61-deui-x2-fdr1, r61-deui-e3-pro1, r61-v71-144-01
 jo2023-144-03;144;A;Prise en charge;Connaître les principes de la prise en charge d’un deuil normal et pathologique;r61-deui-pec, r61-deui-v-pec, r61-deui-w-pec, r61-deui-t-pec1, r61-v70-144-01, r61-v70-144-02, r61-v70-144-03, r61-v70-144-05
 jo2023-145-01;145;A;Définition;"Connaître la définition d’une maladie infectieuse transmissible ; la définition d’épidémie/pandémie ; les indicateurs";r61-smit-epidemie, r61-smit-w-def, r61-smit-n-r01, r61-smit-n-def1, r61-smit-u2-epi1, r61-smit-d3-r01, r61-smit-d3-def1
 jo2023-145-02;145;B;Définition;Connaître les principes de la surveillance des maladies infectieuses transmissibles : organisation nationale et internationale de la surveillance, sources des données, objectifs;r61-smit-organisation, r61-smit-u3-sur1
@@ -2268,14 +2268,14 @@ jo2023-164-09;164;A;Etiologies;Maladies infectieuses éruptives : scarlatine;r61
 jo2023-164-10;164;A;Etiologies;Maladies infectieuses éruptives : maladie de Kawasaki;r61-exan-kawasaki, r61-exan-kawasaki-ttt, r61-exan-s-kaw1, r61-exan-s-kaw2, r61-exan-c-kaw2, r61-exan-c-kaw3, r61-v70-164-11
 jo2023-164-11;164;A;Etiologies;Maladies infectieuses éruptives : varicelle;r61-exan-varicelle, r61-exan-w-vari, r61-exan-q-vari1, r61-exan-q-vari2, r61-exan-q-vari3, r61-exan-c3-var1, r61-exan-c3-reye1, r61-exan-h3-var1, r61-exan-ov1-vzv
 jo2023-165-01;165;A;Définition;Connaître la définition des oreillons;r61-orei-definition, r61-orei-a-def1, r61-orei-e3-def1
-jo2023-165-02;165;B;Physiopathologie;Connaître le tropisme du virus des oreillons et les modalités de transmission;r61-orei-transmission, r61-orei-c-tr1
-jo2023-165-03;165;A;Diagnostic positif;Connaître les modalités du diagnostic des oreillons;r61-orei-diagnostic, r61-orei-l-dia1, r61-orei-y2-dg1, r61-v70-165-01
+jo2023-165-02;165;B;Physiopathologie;Connaître le tropisme du virus des oreillons et les modalités de transmission;r61-orei-transmission, r61-orei-c-tr1, r61-v71-165-04
+jo2023-165-03;165;A;Diagnostic positif;Connaître les modalités du diagnostic des oreillons;r61-orei-diagnostic, r61-orei-l-dia1, r61-orei-y2-dg1, r61-v70-165-01, r61-v71-165-03
 jo2023-165-04;165;B;Diagnostic positif;Connaître les modalités évolutives des oreillons;r61-orei-evolution, r61-orei-a-evo1, r61-orei-a-evo2, r61-orei-a-evo3
-jo2023-165-05;165;A;Diagnostic positif;Connaître les signes cliniques des complications des oreillons;r61-orei-complications, r61-orei-a-cpl1, r61-orei-a-cpl2, r61-v70-165-02, r61-v71-165-01
+jo2023-165-05;165;A;Diagnostic positif;Connaître les signes cliniques des complications des oreillons;r61-orei-complications, r61-orei-a-cpl1, r61-orei-a-cpl2, r61-v70-165-02, r61-v71-165-01, r61-v71-165-06
 jo2023-165-06;165;B;Examens complémentaires;Connaître les indications des examens complémentaires en cas de suspicion d’oreillons;r61-orei-examens, r61-orei-a-exa1, r61-orei-a-exa2, r61-orei-a-exa3, r61-v70-165-03
 jo2023-165-07;165;B;Examens complémentaires;Connaître les modalités de confirmation des oreillons;r61-orei-confirmation, r61-orei-a-cnf1, r61-orei-y2-cf1
 jo2023-165-08;165;B;Prise en charge;Connaître les modalités thérapeutique des oreillons;r61-orei-traitement, r61-orei-a-tt2, r61-orei-y2-tt1, r61-orei-e3-ttt1
-jo2023-165-09;165;A;Prise en charge;Connaître les moyens préventifs des oreillons;r61-orei-vaccin, r61-orei-l-pre1, r61-orei-l-pre2, r61-v71-165-02
+jo2023-165-09;165;A;Prise en charge;Connaître les moyens préventifs des oreillons;r61-orei-vaccin, r61-orei-l-pre1, r61-orei-l-pre2, r61-v71-165-02, r61-v71-165-05
 jo2023-166-01;166;A;Physiopathologie;Connaître les modes de transmission de la grippe;r61-grip-transmission, r61-grip-o-tr1, r61-v70-166-01
 jo2023-166-02;166;B;Epidémiologie;Connaître les moyens de surveillance épidémiologique;r61-grip-surveillance, r61-grip-a-sur1, r61-v70-166-09
 jo2023-166-03;166;B;Physiopathologie;Connaître l’agent, les caractéristiques du virus;r61-grip-virus, r61-grip-l-vir1, r61-grip-l-vir2
@@ -2401,8 +2401,8 @@ jo2023-173-20;173;B;Diagnostic positif;Savoir évoquer le diagnostic de leishman
 jo2023-174-01;174;A;Définition;Connaître la la définition d’un migrant (personne immigrée);r61-migr-definition, r61-migr-l-def1, r61-migr-l-def2, r61-migr-y2-def1
 jo2023-174-02;174;A;Physiopathologie;Connaître les principales pathologies infectieuses des migrants;r61-migr-pathologies, r61-migr-a-pat1, r61-v70-174-03
 jo2023-174-03;174;B;Diagnostic positif;Connaître les arguments épidémio-cliniques et les stratégies d’examens complémentaires pour identifier les principales pathologies infectieuses des migrants;r61-migr-strategie, r61-migr-a-dep1, r61-migr-a-dep2, r61-migr-a-dep3
-jo2023-174-04;174;A;Prise en charge;Connaître les modalités d’accès aux soins des migrants;r61-migr-acces, r61-migr-i-acc1, r61-migr-i-acc2, r61-v70-174-01, r61-v70-174-02
-jo2023-174-05;174;A;Diagnostic positif;Connaître les principales pathologies à dépister chez les migrants;r61-migr-depistage, r61-migr-o-dep1, r61-migr-o-dep2, r61-migr-y2-dep1, r61-migr-e3-dep1, r61-migr-k3-dep1
+jo2023-174-04;174;A;Prise en charge;Connaître les modalités d’accès aux soins des migrants;r61-migr-acces, r61-migr-i-acc1, r61-migr-i-acc2, r61-v70-174-01, r61-v70-174-02, r61-v71-174-02, r61-v71-174-03
+jo2023-174-05;174;A;Diagnostic positif;Connaître les principales pathologies à dépister chez les migrants;r61-migr-depistage, r61-migr-o-dep1, r61-migr-o-dep2, r61-migr-y2-dep1, r61-migr-e3-dep1, r61-migr-k3-dep1, r61-v71-174-01
 jo2023-174-06;174;A;Prise en charge;Connaître les principes de la prévention à mettre en place chez les migrants;r61-migr-prevention, r61-migr-l-pre1, r61-migr-l-pal1
 jo2023-174-07;174;B;Prise en charge;Connaître les principaux vaccins à mettre à jour;r61-migr-vaccins, r61-migr-a-vac1, r61-migr-e3-vac1
 jo2023-175-01;175;A;Définition;Connaître les populations, destinations et situations à risque dans le cadre des voyages, connaître les sources numériques d’information;r61-voy-risque, r61-voy-n-ris1, r61-voy-n-ris2, r61-voy-e3-src1
@@ -2624,9 +2624,9 @@ jo2023-189-08;189;B;Prise en charge;Connaître les principes de la prise en char
 jo2023-190-01;190;A;Définition;"Connaître ladéfinition d’une fièvre prolongée ""classique""";r61-fpro-definition, r61-fpro-m-def1, r61-fpro-m-def2, r61-fpro-u2-def1, r61-fpro-c3-faus1, r61-fpro-c3-pet1
 jo2023-190-02;190;A;Étiologies;Connaître les trois principales catégories de causes de fièvres prolongées;r61-fpro-categories, r61-fpro-w-cat, r61-fpro-b-cat2, r61-fpro-b-cat3, r61-fpro-c3-div1
 jo2023-190-03;190;A;Étiologies;Connaître les principaux signes cliniques dans l’enquête étiologique d’une fièvre prolongée;r61-fpro-clinique, r61-fpro-w-clin, r61-fpro-f-cli1, r61-fpro-q2-ex1, r61-fpro-z2-exm1, r61-fpro-f3-exam1, r61-fpro-m3-cli1, r61-fpro-o3-cli1
-jo2023-190-04;190;A;Étiologies;Citer les principales infections responsables de fièvre prolongée;r61-fpro-infections, r61-fpro-w-inf, r61-fpro-d-inf1, r61-fpro-d-inf2, r61-fpro-u2-inf1
-jo2023-190-05;190;A;Étiologies;Citer les principales causes non infectieuses de fièvre prolongée;r61-fpro-non-infectieuses, r61-fpro-w-noninf, r61-fpro-d-ni1, r61-fpro-d-ni2, r61-v70-190-01, r61-v71-190-01, r61-v71-190-02
-jo2023-190-06;190;B;Examens complémentaires;Connaître l’indication des examens d’imagerie devant une fièvre prolongée;r61-fpro-imagerie, r61-fpro-o-img1, r61-fpro-o-img2, r61-fpro-e3-img1, r61-fpro-ov1-tep
+jo2023-190-04;190;A;Étiologies;Citer les principales infections responsables de fièvre prolongée;r61-fpro-infections, r61-fpro-w-inf, r61-fpro-d-inf1, r61-fpro-d-inf2, r61-fpro-u2-inf1, r61-v71-190-04, r61-v71-190-05
+jo2023-190-05;190;A;Étiologies;Citer les principales causes non infectieuses de fièvre prolongée;r61-fpro-non-infectieuses, r61-fpro-w-noninf, r61-fpro-d-ni1, r61-fpro-d-ni2, r61-v70-190-01, r61-v71-190-01, r61-v71-190-02, r61-v71-190-03
+jo2023-190-06;190;B;Examens complémentaires;Connaître l’indication des examens d’imagerie devant une fièvre prolongée;r61-fpro-imagerie, r61-fpro-o-img1, r61-fpro-o-img2, r61-fpro-e3-img1, r61-fpro-ov1-tep, r61-v71-190-06
 jo2023-190-07;190;B;Examens complémentaires;Connaître la démarche diagnostique et la stratégie de hiérarchisation des examens complémentaires;r61-fpro-demarche, r61-fpro-u3-ini1, r61-v70-190-02
 jo2023-191-01;191;A;Définition;Connaître la définition de la neutropénie fébrile;r61-fimd-def, r61-fimd-v-def, r61-fimd-j-def1, r61-fimd-k3-nf1, r61-fimd-m3-def1, r61-v70-191-01, r61-v70-191-03, r61-v70-191-06
 jo2023-191-02;191;B;Epidémiologie;Connaître les facteurs de risque des principales infections fongiques;r61-fimd-fongique, r61-fimd-a-fdr1, r61-fimd-a-fdr2
@@ -2940,16 +2940,16 @@ jo2023-217-05;217;A;Étiologies;Connaître les principales étiologies infectieu
 jo2023-217-06;217;B;Étiologies;Connaître les principales étiologies non infectieuses de syndrome mononucléosique;r61-smn-non-infectieux, r61-smn-b-nin1, r61-smn-b-nin2, r61-smn-u2-ni1, r61-smn-d3-dress1
 jo2023-218-01;218;A;Définition;Connaître la définition de l’éosinophilie;r61-eos-seuil, r61-eos-n-def1, r61-eos-n-def2, r61-eos-w2-def1, r61-v70-218-06
 jo2023-218-02;218;B;Physiopathologie;Connaître le rôle délétère de l’excès d’éosinophiles;r61-eos-toxicite, r61-eos-a-tox1
-jo2023-218-03;218;A;Diagnostic positif;Savoir que parmi les parasitoses ce sont essentiellement les helminthoses qui en sont responsables;r61-eos-helminthes, r61-eos-w-helm, r61-eos-f-hel1, r61-eos-q2-hel1, r61-eos-b3-lav1, r61-eos-b3-prot1, r61-eos-g3-hel1, r61-eos-m3-hel1
+jo2023-218-03;218;A;Diagnostic positif;Savoir que parmi les parasitoses ce sont essentiellement les helminthoses qui en sont responsables;r61-eos-helminthes, r61-eos-w-helm, r61-eos-f-hel1, r61-eos-q2-hel1, r61-eos-b3-lav1, r61-eos-b3-prot1, r61-eos-g3-hel1, r61-eos-m3-hel1, r61-v71-218-01
 jo2023-218-04;218;A;Diagnostic positif;Connaître et savoir identifier les causes classiques d’éosinophilie (atopie, parasitoses, iatrogènes, cancer);r61-eos-causes, r61-eos-w-caus, r61-eos-h-cau1, r61-eos-d3-med1, r61-v70-218-01, r61-v70-218-02, r61-v70-218-07
-jo2023-218-05;218;B;Diagnostic positif;Savoir évoquer le diagnostic d’éosinophilie clonale;r61-eos-clonale, r61-eos-t-clo1, r61-eos-y2-clo1
+jo2023-218-05;218;B;Diagnostic positif;Savoir évoquer le diagnostic d’éosinophilie clonale;r61-eos-clonale, r61-eos-t-clo1, r61-eos-y2-clo1, r61-v71-218-04
 jo2023-218-06;218;B;Diagnostic positif;Connaître les pathologies à évoquer face à une éosinophilie dans un contexte d’asthme;r61-eos-asthme, r61-eos-t-ast1, r61-v70-218-08
 jo2023-218-07;218;B;Diagnostic positif;Savoir identifier un syndrome hyperéosinophilique;r61-eos-she, r61-eos-i-she1, r61-eos-i-she2
 jo2023-218-08;218;B;Diagnostic positif;Connaître les principaux retentissements viscéraux d’une éosinophilie chronique;r61-eos-viscere, r61-eos-t-coe1, r61-v70-218-09
 jo2023-218-09;218;A;Identifier une urgence;Identifier les situations d’urgence en présence d’une éosinophilie;r61-eos-urgence, r61-eos-w-urg, r61-eos-q-urg1, r61-eos-q-urg2, r61-eos-n2-urg1, r61-v70-218-03, r61-v70-218-04, r61-v70-218-05
 jo2023-218-10;218;A;Identifier une urgence;Identifier un syndrome d’hypersensibilité médicamenteuse sévère;r61-eos-dress, r61-eos-w-dress, r61-eos-q-dress1, r61-eos-q-dress2, r61-eos-p-dre1, r61-eos-z2-dr1, r61-eos-g3-dress1, r61-eos-l3-dre1, r61-eos-o3-dress1, r61-eos-q3-tt1, r61-eos-s3-del1
-jo2023-218-11;218;B;Etiologies;Connaître les principales étiologies parasitaires des éosinophilies chez un patient n’ayant pas séjourné hors France métropolitaine;r61-eos-metro, r61-eos-o-par1
-jo2023-218-12;218;B;Etiologies;Connaître les principales étiologies parasitaires des éosinophilies chez un patient ayant séjourné en zone tropicale/hors France métropolitaine;r61-eos-tropique, r61-eos-i-tro1, r61-eos-i-tro2, r61-eos-e3-par1, r61-eos-k3-trop1, r61-v70-218-10
+jo2023-218-11;218;B;Etiologies;Connaître les principales étiologies parasitaires des éosinophilies chez un patient n’ayant pas séjourné hors France métropolitaine;r61-eos-metro, r61-eos-o-par1, r61-v71-218-02
+jo2023-218-12;218;B;Etiologies;Connaître les principales étiologies parasitaires des éosinophilies chez un patient ayant séjourné en zone tropicale/hors France métropolitaine;r61-eos-tropique, r61-eos-i-tro1, r61-eos-i-tro2, r61-eos-e3-par1, r61-eos-k3-trop1, r61-v70-218-10, r61-v71-218-03
 jo2023-218-13;218;B;Étiologies;Connaître les principales causes non parasitaires d’une éosinophilie;r61-eos-non-parasit, r61-eos-o-np2, r61-eos-y2-cnp1, r61-eos-e3-ext1
 jo2023-218-14;218;B;Etiologies;Connaître les autres étiologies parasitaires des éosinophilies chez un patient n’ayant pas séjourné hors France métropolitaine;r61-eos-autres-metro, r61-eos-i-met1, r61-eos-i-met2
 jo2023-218-15;218;B;Examens complémentaires;Connaître les examens paracliniques de première intention à demander en cas d’éosinophilie;r61-eos-bilan, r61-eos-e3-bil1, r61-eos-j3-bil1
@@ -3099,13 +3099,13 @@ jo2023-228-12;228;B;Examens complémentaires;Connaître les modalités d’inter
 jo2023-228-13;228;A;Diagnostic positif;Connaître les trois phases de cicatrisation d’un ulcère;r61-ulj-cicatrisation, r61-ulj-v-cic, r61-ulj-j-cic1, r61-ulj-j-cic2, r61-ulj-n2-cic1, r61-ulj-z2-pan1, r61-ulj-f3-pans1, r61-ulj-m3-cic1, r61-ulj-o3-cic1, r61-ulj-q3-bou1, r61-ulj-r3-epi1
 jo2023-228-14;228;A;Prise en charge;Connaître les soins locaux, la gestion des exsudats, la détersion;r61-ulj-soins, r61-ulj-v-soins, r61-ulj-w-soins, r61-ulj-n-loc1, r61-ulj-n-loc2, r61-ulj-n-loc3, r61-ulj-c3-det1, r61-ulj-c3-greffe1, r61-ulj-h3-soin1, r61-ulj-h3-soin2
 jo2023-228-15;228;A;Suivi et/ou pronostic;Connaître les complications des ulcères : allergies cutanées (ec- zéma de contact), infection et transformation maligne;r61-ulj-complications, r61-ulj-w-malin, r61-ulj-d-comp1, r61-ulj-d-comp2, r61-ulj-u2-cpl1, r61-ulj-d3-comp1, r61-v70-228-08
-jo2023-229-01;229;A;Définition;Connaître les différents types d’abords veineux;r61-abve-types, r61-abve-i-typ1, r61-abve-i-typ2, r61-v70-229-01, r61-v70-229-02
+jo2023-229-01;229;A;Définition;Connaître les différents types d’abords veineux;r61-abve-types, r61-abve-i-typ1, r61-abve-i-typ2, r61-v70-229-01, r61-v70-229-02, r61-v71-229-02, r61-v71-229-03, r61-v71-229-04
 jo2023-229-02;229;A;Définition;Connaître les complications des différents abords veineux;r61-abve-complications, r61-abve-o-cpl1, r61-abve-o-cpl2, r61-v70-229-03
 jo2023-229-03;229;A;Prise en charge;Connaître la technique d’insertion d’une voie veineuse périphérique;r61-abve-pose, r61-abve-n-vvp1, r61-abve-n-vvp2, r61-abve-e3-vvp1, r61-v70-229-04, r61-v70-229-05
 jo2023-229-04;229;A;Suivi et/ou pronostic;Connaître les modalités de surveillance d’une voie veineuse périphérique et centrale;r61-abve-surveillance, r61-abve-l-sur1, r61-v70-229-06
 jo2023-229-05;229;A;Suivi et/ou pronostic;Connaître les modalités de retrait d’une voie veineuse;r61-abve-retrait, r61-abve-l-ret1, r61-v70-229-07
 jo2023-229-06;229;B;Prise en charge;Connaître les conditions d’insertion d’une voie veineuse centrale;r61-abve-central, r61-abve-i-cvc2, r61-abve-y2-cvc1, r61-abve-k3-cvc1, r61-v70-229-08, r61-v71-229-01
-jo2023-229-07;229;B;Prise en charge;Connaître les principes de traitement des complications les plus fréquentes des voies veineuses;r61-abve-traitement, r61-abve-a-cpl1, r61-abve-a-cpl2
+jo2023-229-07;229;B;Prise en charge;Connaître les principes de traitement des complications les plus fréquentes des voies veineuses;r61-abve-traitement, r61-abve-a-cpl1, r61-abve-a-cpl2, r61-v71-229-05, r61-v71-229-06
 jo2023-230-01;230;A;Définition;Connaître la définition d’uune douleur thoracique aiguë;r61-dthx-def, r61-dthx-w-def, r61-dthx-n-def1, r61-dthx-c3-def1, r61-dthx-ov2-ecg1, r61-dthx-m3-def1, r61-v70-230-13
 jo2023-230-02;230;A;Identifier une urgence;Savoir rechercher une détresse vitale devant une douleur thoracique;r61-dthx-detresse, r61-dthx-v-detresse-vf, r61-dthx-w-detresse, r61-dthx-e-bras1, r61-dthx-c3-bras1, r61-dthx-c3-4urg1, r61-dthx-t3-cho1, r61-v70-230-14, r61-v70-230-15, r61-v70-230-16, r61-v70-230-22
 jo2023-230-03;230;A;Identifier une urgence;Identifier les signes de gravité imposant des décisions thérapeutiques tiques immédiates;r61-dthx-gravite, r61-dthx-v-gravite, r61-dthx-w-grav-tamp, r61-dthx-u-tamp, r61-dthx-u-tamp2, r61-dthx-p-gra1, r61-dthx-p-gra2, r61-dthx-s3-exs1, r61-v70-230-03, r61-v70-230-17, r61-v70-230-23
@@ -3363,7 +3363,7 @@ jo2023-248-02;248;A;Définition;Connaître la définition définir et expliquer 
 jo2023-248-03;248;B;Diagnostic positif;Connaître les modalités d’évaluation du niveau d’activité physique;r61-pnut-evaluation, r61-pnut-a-eva1, r61-pnut-a-eva2, r61-pnut-a-eva3
 jo2023-248-04;248;B;Diagnostic positif;Connaître les modalités d’évaluation à l’entretien les différents types d’activité physique;r61-pnut-entretien, r61-pnut-c-ent1
 jo2023-248-05;248;A;Étiologies;Connaître les principaux effets de l’activité physique et de la condition physique sur la santé en prévention primaire;r61-pnut-effets-ap, r61-pnut-i-ap1, r61-pnut-i-ap2, r61-v70-248-01
-jo2023-248-06;248;A;Étiologies;Connaître les effets de l’alimentation sur la santé;r61-pnut-effets-alimentation, r61-pnut-l-ali1, r61-pnut-e3-fib1, r61-v70-248-02
+jo2023-248-06;248;A;Étiologies;Connaître les effets de l’alimentation sur la santé;r61-pnut-effets-alimentation, r61-pnut-l-ali1, r61-pnut-e3-fib1, r61-v70-248-02, r61-v71-248-01, r61-v71-248-02
 jo2023-248-07;248;A;Étiologies;Connaître les effets de l’inactivité physique et de la sédentarité sur la santé;r61-pnut-sedentarite, r61-pnut-l-sed1, r61-pnut-l-sed2
 jo2023-248-08;248;B;Étiologies;Connaître les différents freins aux changements de comportements;r61-pnut-freins, r61-pnut-a-fre1, r61-pnut-a-fre2, r61-pnut-e3-frein1, r61-pnut-k3-fre1
 jo2023-248-09;248;B;Étiologies;Connaître les repères de consommation des différentes catégories d’aliments bénéfiques pour la santé;r61-pnut-reperes, r61-pnut-a-pnns1, r61-pnut-a-pnns2
@@ -3423,8 +3423,8 @@ jo2023-254-04;254;A;Diagnostic positif;Connaître les populations à risque nutr
 jo2023-254-05;254;A;Prise en charge;Connaître les modalités de prévention de la carence en fer, en vitamine D et en calcium;r61-nfec-fer-vitd, r61-nfec-u3-vd1, r61-v70-254-01, r61-v70-254-02
 jo2023-254-06;254;A;Prise en charge;Connaître les modalités de prévention de la listériose et la toxoplasmose chez la femme non immunisée;r61-nfec-listeria-toxo, r61-nfec-n-lt1, r61-nfec-n-lt2, r61-nfec-x2-lis1
 jo2023-254-07;254;A;Prise en charge;Connaître les aliments à risque;r61-nfec-aliments, r61-nfec-n-ali1, r61-nfec-d3-ali1, r61-v70-254-03, r61-v70-254-04
-jo2023-255-01;255;A;Définition;Connaître la définition, les modalités de dépistage et de diagnostic du diabète gestationnel (DG);r61-dgest-seuils, r61-dgest-w-dep, r61-dgest-d-dep1, r61-dgest-d-dep2, r61-dgest-u2-dep1, r61-v70-255-06
-jo2023-255-02;255;B;Définition;Connaître les complications maternelles, fœtales et néonatales du DG;r61-dgest-complications, r61-dgest-l-cpl1, r61-v70-255-07
+jo2023-255-01;255;A;Définition;Connaître la définition, les modalités de dépistage et de diagnostic du diabète gestationnel (DG);r61-dgest-seuils, r61-dgest-w-dep, r61-dgest-d-dep1, r61-dgest-d-dep2, r61-dgest-u2-dep1, r61-v70-255-06, r61-v71-255-01
+jo2023-255-02;255;B;Définition;Connaître les complications maternelles, fœtales et néonatales du DG;r61-dgest-complications, r61-dgest-l-cpl1, r61-v70-255-07, r61-v71-255-02
 jo2023-255-03;255;A;Définition;Connaître les facteurs de risque du DG;r61-dgest-fdr, r61-dgest-w-fdr, r61-dgest-d-fdr1, r61-dgest-d-fdr2, r61-dgest-e3-fdr1, r61-v70-255-08
 jo2023-255-04;255;B;Physiopathologie;Connaître l’influence de la grossesse sur la sensibilité à l’insuline et la possibilité de survenue d’un diabète gestationnel en cas de défaut d’adaptation de la sécrétion d’insuline;r61-dgest-insuline, r61-dgest-l-phy1, r61-v70-255-11
 jo2023-255-05;255;B;Prise en charge;Connaître les principes de prise en charge basée sur le mode de vie et de recours à l’insulinothérapie;r61-dgest-traitement, r61-dgest-m-pec1, r61-dgest-m-pec2, r61-dgest-x2-ttt1
@@ -3434,8 +3434,8 @@ jo2023-256-01;256;A;Prise en charge;Connaître les circonstances de délivrance 
 jo2023-256-02;256;B;Définition;Connaître les contre-indications de la pratique du sport en milieu scolaire;r61-apsp-scolaire, r61-apsp-c-sco1
 jo2023-256-03;256;B;Prise en charge;Connaître les modalités de l’examen médical d’absence de contre-indication à la pratique du sport chez l’adulte;r61-apsp-examen-adulte, r61-apsp-a-adu1, r61-apsp-a-adu2, r61-v71-256-02
 jo2023-256-04;256;B;Prise en charge;Connaître les modalités de l’examen médical d’absence de contre-indication à la pratique du sport chez un enfant;r61-apsp-examen-enfant, r61-apsp-a-ekg1, r61-apsp-e3-ecg1, r61-v70-256-04
-jo2023-256-05;256;A;Définition;Connaître les principales causes de contre-indication à la pratique sportive;r61-apsp-ci, r61-apsp-i-ci1, r61-apsp-i-ci2, r61-apsp-i-ci3, r61-v70-256-03, r61-v71-256-01
-jo2023-256-06;256;A;Définition;Connaître les bénéfices et risques de la pratique sportive chez l’enfant et chez l’adulte;r61-apsp-benefices, r61-apsp-i-ben1, r61-apsp-i-ben2
+jo2023-256-05;256;A;Définition;Connaître les principales causes de contre-indication à la pratique sportive;r61-apsp-ci, r61-apsp-i-ci1, r61-apsp-i-ci2, r61-apsp-i-ci3, r61-v70-256-03, r61-v71-256-01, r61-v71-256-03, r61-v71-256-04
+jo2023-256-06;256;A;Définition;Connaître les bénéfices et risques de la pratique sportive chez l’enfant et chez l’adulte;r61-apsp-benefices, r61-apsp-i-ben1, r61-apsp-i-ben2, r61-v71-256-05
 jo2023-256-07;256;B;Etiologie;Connaître les principales pathologies liées à la pratique du sport chez l’enfant;r61-apsp-enfant-pathologies, r61-apsp-a-enf1, r61-apsp-a-enf2, r61-apsp-a-enf3, r61-v70-256-05
 jo2023-256-08;256;B;Prise en charge;Connaître les besoins nutritionnels des sportifs adultes;r61-apsp-nutrition-adulte, r61-apsp-a-nad1, r61-v70-256-06
 jo2023-256-09;256;B;Prise en charge;Connaître les besoins nutritionnels des enfants sportifs;r61-apsp-nutrition-enfant, r61-apsp-a-nen1
@@ -3505,8 +3505,8 @@ jo2023-261-17;261;B;Examens complémentaires;Connaître les éléments paraclini
 jo2023-261-18;261;B;Prise en charge;Connaître les principes du traitement des principales glomérulopathies (autres que SNLGM);r61-nglo-ttt, r61-nglo-t-ttt1, r61-nglo-e3-ttt1, r61-nglo-j3-trt1
 jo2023-262-01;262;A;Diagnostic positif;Connaître la présentation clinique d’une néphropathie interstitielle chronique (NIC);r61-nic-clinique, r61-nic-vs-glom, r61-nic-w-polyu, r61-nic-w-hta, r61-nic-j-cl1, r61-v69-262-01, r61-v70-262-01, r61-v70-262-02, r61-v70-262-03, r61-v70-262-04, r61-v70-262-05, r61-v70-262-06
 jo2023-262-02;262;A;Examens complémentaires;Reconnaître les signes biologiques évocateurs de NIC;r61-nic-biologie, r61-nic-v-bio, r61-nic-w-prot, r61-nic-w-leuco, r61-nic-h-bio1, r61-nic-c-bio1, r61-nic-c-bio2, r61-nic-c-bio3, r61-nic-z2-dif1, r61-nic-s3-pro1, r61-v70-262-07
-jo2023-262-03;262;A;Étiologies;Connaître les principaux mécanismes de NIC;r61-nic-mecanismes, r61-nic-v-meca, r61-nic-w-reflux, r61-nic-z-me1, r61-nic-z-me2, r61-nic-z-me3, r61-nic-b3-fib1, r61-nic-b3-mec1, r61-nic-s3-uro1, r61-v70-262-08, r61-v71-262-01
-jo2023-262-04;262;B;Diagnostic positif;Connaître les principales causes des NIC urologiques, médicamenteuses et métaboliques;r61-nic-causes, r61-nic-w-cause, r61-nic-m-cau1, r61-nic-m-cau2, r61-v70-262-09, r61-v70-262-10, r61-v70-262-11
+jo2023-262-03;262;A;Étiologies;Connaître les principaux mécanismes de NIC;r61-nic-mecanismes, r61-nic-v-meca, r61-nic-w-reflux, r61-nic-z-me1, r61-nic-z-me2, r61-nic-z-me3, r61-nic-b3-fib1, r61-nic-b3-mec1, r61-nic-s3-uro1, r61-v70-262-08, r61-v71-262-01, r61-v71-262-03
+jo2023-262-04;262;B;Diagnostic positif;Connaître les principales causes des NIC urologiques, médicamenteuses et métaboliques;r61-nic-causes, r61-nic-w-cause, r61-nic-m-cau1, r61-nic-m-cau2, r61-v70-262-09, r61-v70-262-10, r61-v70-262-11, r61-v71-262-02
 jo2023-263-01;263;A;Définition;Connaître les différents types de néphropathies vasculaires;r61-nvas-types, r61-nvas-i-typ1, r61-nvas-i-typ2
 jo2023-263-02;263;A;Définition;Connaître la définition du syndrome de microangiopathie thrombotique;r61-nvas-mat-definition, r61-nvas-t-mat1, r61-v70-263-01
 jo2023-263-03;263;B;Étiologies;Connaître les causes de microangiopathie thrombotique;r61-nvas-mat-causes, r61-nvas-l-mat1, r61-nvas-l-mat2, r61-v70-263-04
@@ -3672,14 +3672,14 @@ jo2023-275-04;275;A;Identifier une urgence;Identifier les signes d’un infarctu
 jo2023-275-05;275;A;Examens complémentaires;Connaître les principaux examens biologiques à réaliser en première intention devant une splénomégalie;r61-splm-biologie, r61-splm-h3-bio1, r61-splm-n3-bio1, r61-v70-275-05, r61-v70-275-06, r61-v70-275-08
 jo2023-275-06;275;B;Examens complémentaires;Connaître les principaux examens complémentaires (dont imagerie) pour orienter le diagnostic étiologique;r61-splm-orientation, r61-splm-a-exa1
 jo2023-275-07;275;B;Contenu multimédia;Coupe de tomodensitométrie abdominale avec splénomégalie;r61-splm-scanner, r61-splm-a-tdm1, r61-splm-a-tdm2
-jo2023-275-08;275;A;Étiologies;Connaître les principales causes de splénomégalie (dont infections et hémopathies);r61-splm-causes, r61-splm-r-eti1, r61-v70-275-02, r61-v71-275-02
+jo2023-275-08;275;A;Étiologies;Connaître les principales causes de splénomégalie (dont infections et hémopathies);r61-splm-causes, r61-splm-r-eti1, r61-v70-275-02, r61-v71-275-02, r61-v71-275-05
 jo2023-275-09;275;A;Etiologies;Connaître les principales hémopathies responsables d’une splénomégalie;r61-splm-hemopathies, r61-splm-m-hem1, r61-v70-275-03, r61-v71-275-01
-jo2023-275-10;275;B;Prise en charge;Connaître les mesures prophylactiques avant splénectomie;r61-splm-splenectomie, r61-splm-l-pro1, r61-splm-l-pro2, r61-v70-275-09
+jo2023-275-10;275;B;Prise en charge;Connaître les mesures prophylactiques avant splénectomie;r61-splm-splenectomie, r61-splm-l-pro1, r61-splm-l-pro2, r61-v70-275-09, r61-v71-275-03, r61-v71-275-04
 jo2023-276-01;276;A;Définition;Connaître la définition d’une masse abdominale;r61-hepm-definition, r61-hepm-fleche, r61-hepm-i-def1, r61-hepm-i-def2
 jo2023-276-02;276;B;Etiologie;Connaître les principales causes d’hépatomégalie et de masse abdominale;r61-hepm-causes, r61-hepm-masse-siege, r61-hepm-a-cau1, r61-hepm-a-cau2, r61-hepm-a-cau3
 jo2023-276-03;276;B;Diagnostic positif;Connaître la démarche diagnostique devant une hépatomégalie et une masse abdominale;r61-hepm-demarche, r61-hepm-a-dem1, r61-hepm-a-dem2, r61-hepm-e3-dem1
 jo2023-276-04;276;A;Diagnostic positif;Connaître les éléments de l’interrogatoire et de l’examen physique aidant au diagnostic d’hépatomégalie et de masse abdominale;r61-hepm-examen, r61-hepm-interrogatoire, r61-hepm-t-exa1, r61-hepm-e3-ex1, r61-v71-276-03
-jo2023-276-05;276;B;Examens complémentaires;Connaître les différents examens biologiques et radiologiques à réaliser en première intention devant une masse abdominale en fonction de l’étiologie suspectée;r61-hepm-examens, r61-hepm-a-exa1, r61-hepm-a-exa2, r61-v71-276-01, r61-v71-276-02
+jo2023-276-05;276;B;Examens complémentaires;Connaître les différents examens biologiques et radiologiques à réaliser en première intention devant une masse abdominale en fonction de l’étiologie suspectée;r61-hepm-examens, r61-hepm-a-exa1, r61-hepm-a-exa2, r61-v71-276-01, r61-v71-276-02, r61-v71-276-04
 jo2023-276-06;276;B;Examens complémentaires;Connaître les indications et contre-indications de la ponction et de la biopsie de foie;r61-hepm-pbh-ind, r61-hepm-pbh-ci, r61-v70-276-01
 jo2023-276-07;276;B;Contenu multimédia;Tomodensitométrie de carcinome hépatocellulaire (CHC) typique chez un patient porteur d’une cirrhose;r61-hepm-chc, r61-hepm-a-chc1, r61-hepm-a-chc2
 jo2023-276-08;276;B;Contenu multimédia;Tomodensitométrie de métastases hépatiques;r61-hepm-metastases, r61-hepm-a-mts1, r61-hepm-a-mts2
@@ -3845,7 +3845,7 @@ jo2023-289-01;289;A;Définition;Connaître la définition d’une hernie, d’un
 jo2023-289-02;289;B;Epidémiologie;Connaître les principaux éléments épidémiologiques des hernies pariétales;r61-hern-epidemio, r61-hern-u3-cru1
 jo2023-289-03;289;B;Epidémiologie;Connaître les facteurs de risque des différents types d’hernies pariétales;r61-hern-fdr, r61-hern-a-fdr1, r61-hern-e3-fdr1, r61-v70-289-13
 jo2023-289-04;289;B;Physiopathologie;Connaître l’anatomie et la physiopathologie des hernies inguinales chez l’enfant et l’adulte;r61-hern-anatomie, r61-hern-a-ana1, r61-hern-a-ana2, r61-v70-289-14
-jo2023-289-05;289;A;Diagnostic positif;Connaître les tableaux cliniques typiques;r61-hern-clinique, r61-hern-w-tab, r61-hern-e-malg1, r61-hern-e-img1, r61-hern-s2-ing1, r61-hern-d3-crur1, r61-hern-d3-etr1, r61-hern-p3-tab1
+jo2023-289-05;289;A;Diagnostic positif;Connaître les tableaux cliniques typiques;r61-hern-clinique, r61-hern-w-tab, r61-hern-e-malg1, r61-hern-e-img1, r61-hern-s2-ing1, r61-hern-d3-crur1, r61-hern-d3-etr1, r61-hern-p3-tab1, r61-v71-289-01, r61-v71-289-02, r61-v71-289-03
 jo2023-289-06;289;A;Diagnostic positif;Connaître les signes cliniques évocateur d’une hernie inguinale non compliquée chez l’enfant;r61-hern-enfant, r61-hern-w-enf, r61-hern-r-enf1, r61-v70-289-01, r61-v70-289-02, r61-v70-289-08
 jo2023-289-07;289;A;Contenu multimédia;Photographie d’une hernie inguinale du garçon;r61-hern-photo, r61-hern-n-gar1, r61-hern-n-gar2, r61-v70-289-06, r61-v70-289-07, r61-v70-289-09
 jo2023-289-08;289;A;Identifier une urgence;Connaître les signes cliniques évocateurs d’une hernie étranglée chez l’enfant et l’adulte;r61-hern-etranglee, r61-hern-w-etr, r61-hern-g-etr1, r61-hern-n2-etr1, r61-hern-b3-nec1, r61-hern-h3-etr1, r61-v70-289-10
@@ -3973,11 +3973,11 @@ jo2023-298-08;298;B;Contenu multimédia;Photographie d’une leucoplasie de la f
 jo2023-298-09;298;B;Examens complémentaires;Connaître l’indication de l’imagerie devant un cancers VADS;r61-vads-bilan, r61-vads-irm, r61-vads-dents, r61-vads-b-img1, r61-vads-b-img2, r61-v70-298-19, r61-v70-298-29, r61-v70-298-42
 jo2023-298-10;298;A;Prise en charge;Connaître les généralités sur la prévention en cancérologie VADS;r61-vads-prev-prim, r61-vads-hpv, r61-vads-prev-sec, r61-vads-prev-tert, r61-vads-bois, r61-vads-w-prev1, r61-vads-w-prev2, r61-vads-y-pv1, r61-vads-y-pv2, r61-vads-y-pv3, r61-v69-298-06, r61-v70-298-20, r61-v70-298-21, r61-v70-298-22, r61-v70-298-23, r61-v70-298-24, r61-v70-298-25, r61-v70-298-37, r61-v70-298-38, r61-v70-298-39, r61-v70-298-40
 jo2023-299-01;299;A;Définition;Connaître les principaux types et localisations des tumeurs intracrâniennes;r61-ticr-types, r61-ticr-t-typ1, r61-ticr-t-typ2
-jo2023-299-02;299;A;Définition;Connaître la définition des tumeurs primitives intracrâniennes : système nerveux central et annexes;r61-ticr-primitives, r61-ticr-t-def1, r61-ticr-e3-def1, r61-v70-299-03
-jo2023-299-03;299;B;Définition;Connaître les principaux types histologiques des tumeurs cérébrales;r61-ticr-histologie, r61-ticr-a-his1, r61-ticr-a-his2
+jo2023-299-02;299;A;Définition;Connaître la définition des tumeurs primitives intracrâniennes : système nerveux central et annexes;r61-ticr-primitives, r61-ticr-t-def1, r61-ticr-e3-def1, r61-v70-299-03, r61-v71-299-05
+jo2023-299-03;299;B;Définition;Connaître les principaux types histologiques des tumeurs cérébrales;r61-ticr-histologie, r61-ticr-a-his1, r61-ticr-a-his2, r61-v71-299-02, r61-v71-299-03, r61-v71-299-04, r61-v71-299-06
 jo2023-299-04;299;B;Epidémiologie;Connaître l’épidémiologie des différents types tumeurs primitives intracrâniennes;r61-ticr-epidemio, r61-ticr-u3-glio1
 jo2023-299-05;299;A;Diagnostic positif;Connaître les principaux tableaux cliniques devant faire évoquer une tumeur intracrânienne;r61-ticr-clinique, r61-ticr-b-tab1, r61-ticr-b-tab2, r61-ticr-b-tab3, r61-ticr-x2-tab1, r61-v70-299-04
-jo2023-299-06;299;B;Examens complémentaires;Connaître la stratégie d’exploration en imagerie devant une tumeur intracrânienne de l’adulte;r61-ticr-imagerie, r61-ticr-l-img1, r61-v70-299-07
+jo2023-299-06;299;B;Examens complémentaires;Connaître la stratégie d’exploration en imagerie devant une tumeur intracrânienne de l’adulte;r61-ticr-imagerie, r61-ticr-l-img1, r61-v70-299-07, r61-v71-299-01
 jo2023-299-07;299;A;Diagnostic positif;Décrire la recherche systématique de cancer primitif à effectuer devant une métastase cérébrale;r61-ticr-metastase, r61-ticr-e-prim1, r61-ticr-e-bio1, r61-ticr-w2-pri1, r61-ticr-w2-his1, r61-v70-299-05
 jo2023-299-08;299;A;Identifier une urgence;Savoir évoquer une hypertension intracrânienne (HTIC) et une épilepsie chez un patient porteur d’une tumeur intra- cérébrale;r61-ticr-urgences, r61-ticr-w-htic, r61-ticr-i-htic1, r61-v70-299-01, r61-v70-299-02, r61-v70-299-06
 jo2023-299-09;299;B;Suivi et/ou pronostic;Connaître les principes de la prise en charge de l’HTIC et de l’épilepsie chez un patient porteur d’une tumeur intra- cérébrale.;r61-ticr-pec, r61-ticr-a-htic1
@@ -4116,13 +4116,13 @@ jo2023-312-09;312;B;Examen complémentaire;Connaître les indications de la biop
 jo2023-312-10;312;B;Définition;Connaître les principaux types de lésions bénignes et de tumeurs malignes du sein;r61-sein-benin, r61-sein-malin, r61-sein-pronostic, r61-sein-w-pronostic, r61-sein-z-ty1, r61-sein-z-ty2, r61-sein-z-ty3, r61-sein-z-ty4, r61-sein-q2-ben1, r61-sein-c3-lob1, r61-sein-h3-phy1, r61-v70-312-77
 jo2023-312-11;312;B;Examens complémentaires;Connaître les principes du bilan d’extension d’un cancer du sein;r61-sein-tnm, r61-sein-extension, r61-sein-irm, r61-sein-ca153, r61-sein-w-ext-tep, r61-sein-b-ext1, r61-sein-b-ext2, r61-sein-b-ext3, r61-sein-a3-surv1, r61-v70-312-50, r61-v70-312-51, r61-v70-312-52, r61-v70-312-70, r61-v70-312-78, r61-v70-312-79
 jo2023-312-12;312;A;Prise en charge;Connaître les objectifs et principes de traitement du cancer du sein;r61-sein-ttt-principes, r61-sein-chir, r61-sein-radio, r61-sein-hormono, r61-sein-her2, r61-sein-surv, r61-sein-v-ttt-vf, r61-sein-v-tamoxifene, r61-sein-w-ttt-rcp, r61-sein-w-ttt-gs, r61-sein-w-ttt-tamox, r61-sein-w-ttt-her2, r61-sein-w-ttt-anti-aro, r61-sein-w-ttt-radio, r61-sein-u-ttt, r61-sein-ov3-rt1, r61-sein-ov3-tam1, r61-v69-312-25, r61-v69-312-26, r61-v69-312-27, r61-v69-312-28, r61-v69-312-29, r61-v69-312-30, r61-v70-312-53, r61-v70-312-54, r61-v70-312-55, r61-v70-312-56, r61-v70-312-57, r61-v70-312-58, r61-v70-312-59, r61-v70-312-60, r61-v70-312-61, r61-v70-312-62, r61-v70-312-63, r61-v70-312-64, r61-v70-312-65, r61-v70-312-97, r61-v70-312-98, r61-v70-312-99, r61-v70-312-100, r61-v70-312-101, r61-v71-312-01, r61-v71-312-02, r61-v71-312-03, r61-v71-312-04, r61-v71-312-05, r61-v71-312-06
-jo2023-313-01;313;A;Définition;Connaître les trois principaux types histologiques des tumeurs du testicule dont les tumeurs germinales du testicule;r61-ttes-types, r61-ttes-o-typ1, r61-v70-313-02
+jo2023-313-01;313;A;Définition;Connaître les trois principaux types histologiques des tumeurs du testicule dont les tumeurs germinales du testicule;r61-ttes-types, r61-ttes-o-typ1, r61-v70-313-02, r61-v71-313-08
 jo2023-313-02;313;B;Epidémiologie;Connaître les données épidémiologiques;r61-ttes-epidemio, r61-ttes-c-epi1
 jo2023-313-03;313;B;Etiologie;Connaître l’histoire naturelle des tumeurs germinales du testicule;r61-ttes-histoire, r61-ttes-l-nat2, r61-ttes-e3-hist1
-jo2023-313-04;313;B;Etiologie;Connaître les facteurs de risque des tumeurs germinales du testicule;r61-ttes-fdr, r61-ttes-a-fdr1, r61-ttes-a-fdr2, r61-ttes-k3-fdr1, r61-v70-313-06
+jo2023-313-04;313;B;Etiologie;Connaître les facteurs de risque des tumeurs germinales du testicule;r61-ttes-fdr, r61-ttes-a-fdr1, r61-ttes-a-fdr2, r61-ttes-k3-fdr1, r61-v70-313-06, r61-v71-313-06
 jo2023-313-05;313;A;Diagnostic positif;Connaître les présentations cliniques des tumeurs du testicule;r61-ttes-clinique, r61-ttes-b-pre1, r61-ttes-b-pre2, r61-ttes-b-pre3, r61-ttes-w2-pre1, r61-v70-313-03
 jo2023-313-06;313;A;Diagnostic positif;Connaître les modalités de l’examen clinique du testicule tumoral;r61-ttes-examen, r61-ttes-o-exa1, r61-v70-313-01, r61-v70-313-04, r61-v71-313-04
-jo2023-313-07;313;A;Diagnostic positif;Connaître la démarche diagnostique;r61-ttes-demarche, r61-ttes-n-dem1, r61-ttes-n-dem2, r61-ttes-e3-mark1, r61-v70-313-05
+jo2023-313-07;313;A;Diagnostic positif;Connaître la démarche diagnostique;r61-ttes-demarche, r61-ttes-n-dem1, r61-ttes-n-dem2, r61-ttes-e3-mark1, r61-v70-313-05, r61-v71-313-05, r61-v71-313-07
 jo2023-313-08;313;A;Examens complémentaires;Connaître l’examen de première intention : échographie scrotale;r61-ttes-echographie, r61-ttes-r-echo1, r61-ttes-w2-eco2, r61-ttes-e3-echo1, r61-ttes-i3-echo1
 jo2023-313-09;313;B;Examens complémentaires;Connaître le bilan d’extension : tomodensitométrie thoraco-abdomino-pelvienne et les trois marqueurs sériques : alpha-foeto-protéine (AFP), hormone chorionique gonadotrophique (HCG) totales et lactico-deshydrogénases (LDH);r61-ttes-extension, r61-ttes-l-bil1, r61-v71-313-01, r61-v71-313-02, r61-v71-313-03
 jo2023-313-10;313;B;Diagnostic positif;Connaître les diagnostics différentiels : tumeurs testiculaires bénignes, tumeurs extra-testiculaires;r61-ttes-differentiels, r61-ttes-l-dif1, r61-ttes-k3-dd1, r61-v70-313-07
@@ -4145,12 +4145,12 @@ jo2023-315-07;315;B;Diagnostic positif;Connaître l’intérêt diagnostique du 
 jo2023-315-08;315;A;Epidémiologie;Connaître les particularités épidémiologiques des LA de l’enfant;r61-lam-enfant-epi, r61-lam-u3-age1, r61-v70-315-04
 jo2023-315-09;315;A;Diagnostic positif;Connaître les circonstances cliniques et biologiques devant faire évoquer une LA chez l’enfant;r61-lam-enfant-evoquer, r61-lam-w-enf, r61-lam-u-enf1, r61-lam-u-enf2, r61-lam-c-enf1, r61-lam-c-enf2, r61-lam-z2-enf1, r61-lam-f3-enf1, r61-lam-l3-enf1, r61-lam-o3-enf1, r61-lam-q3-enf1
 jo2023-315-10;315;B;Diagnostic positif;Connaître les indications de réalisation d’un myélogramme chez l’enfant;r61-lam-enfant-myelo, r61-lam-m-ped1, r61-lam-x2-enf1, r61-lam-j3-myel1, r61-v70-315-08
-jo2023-316-01;316;A;Définition;Connaître la définition d’un syndrome myélodysplasique (SMD);r61-smdy-definition, r61-smdy-v-def, r61-smdy-h-def1, r61-smdy-s2-def1, r61-v70-316-01, r61-v70-316-02, r61-v70-316-03, r61-v70-316-04
+jo2023-316-01;316;A;Définition;Connaître la définition d’un syndrome myélodysplasique (SMD);r61-smdy-definition, r61-smdy-v-def, r61-smdy-h-def1, r61-smdy-s2-def1, r61-v70-316-01, r61-v70-316-02, r61-v70-316-03, r61-v70-316-04, r61-v71-316-06
 jo2023-316-02;316;B;Etiologie;Connaître les étiologies des SMD;r61-smdy-etiologies, r61-smdy-m-eti1, r61-smdy-m-eti2, r61-smdy-x2-eti1, r61-smdy-d3-eti1, r61-smdy-j3-eti1
 jo2023-316-03;316;A;Diagnostic positif;Connaître les anomalies de l’hémogramme;r61-smdy-hemogramme, r61-smdy-v-nfs, r61-smdy-w-nfs, r61-smdy-z-hg1, r61-smdy-z-hg2, r61-smdy-z-hg3, r61-smdy-c-nfs1, r61-smdy-c-nfs2, r61-smdy-c3-tox1, r61-smdy-g3-frot1, r61-smdy-n3-hgr1
 jo2023-316-04;316;B;Diagnostic positif;Connaître les anomalies du myélogramme;r61-smdy-myelogramme, r61-smdy-e-perls1, r61-smdy-e-oms1, r61-smdy-u2-mye1, r61-v70-316-06
 jo2023-316-05;316;A;Examens complémentaires;Connaître les autres éléments du bilan biologique permettant d’évoquer un diagnostic différentiel;r61-smdy-differentiel, r61-smdy-v-ddx, r61-smdy-w-diff, r61-smdy-g-dif1, r61-smdy-q2-dd1, r61-smdy-z2-rx1, r61-smdy-f3-mac1, r61-smdy-l3-dd1, r61-smdy-o3-ddx1, r61-smdy-q3-cu1, r61-smdy-r3-mye1
-jo2023-316-06;316;B;Suivi et/ou pronostic;Connaître le profil évolutif des SMD;r61-smdy-evolution, r61-smdy-o-evo1, r61-v70-316-05, r61-v71-316-01
+jo2023-316-06;316;B;Suivi et/ou pronostic;Connaître le profil évolutif des SMD;r61-smdy-evolution, r61-smdy-o-evo1, r61-v70-316-05, r61-v71-316-01, r61-v71-316-02, r61-v71-316-03, r61-v71-316-04, r61-v71-316-05
 jo2023-317-01;317;A;Définition;Connaître la définition des syndromes myéloprolifératifs et leur classification;r61-smp-definition, r61-smp-classif, r61-smp-v-def, r61-smp-w-def, r61-smp-w-class, r61-smp-u-def1, r61-smp-r3-te1, r61-v70-317-01, r61-v70-317-02, r61-v70-317-03, r61-v70-317-04, r61-v70-317-11, r61-v70-317-13, r61-v70-317-14, r61-v70-317-16, r61-v70-317-17
 jo2023-317-02;317;B;Physiopathologie;Connaître les bases physiopathologiques de la leucémie myéloïde chronique (LMC), de la polyglobulie primitive (PV) et de la thrombocytémie essentielle (TE);r61-smp-physio, r61-smp-b-phy1, r61-smp-b-phy2, r61-smp-b-phy3, r61-smp-b-phy4, r61-smp-u2-phy1, r61-smp-d3-mol1, r61-v71-317-01
 jo2023-317-03;317;A;Diagnostic positif;Connaître les principales circonstances diagnostiques et les signes cliniques de la LMC, de la PV et de la TE;r61-smp-pv-clinique, r61-smp-cliniques, r61-smp-v-prurit, r61-smp-w-te, r61-smp-w-pv, r61-smp-w-lmc, r61-smp-x-pv1, r61-smp-x-pv2, r61-smp-x-te1, r61-smp-x-te2, r61-smp-x-lm1, r61-v70-317-05, r61-v70-317-06, r61-v70-317-07, r61-v70-317-08, r61-v70-317-09, r61-v70-317-12
@@ -4579,13 +4579,13 @@ jo2023-344-09;344;B;Prise en charge;Connaître les principes de prévention des 
 jo2023-344-10;344;B;Suivi et/ou pronostic;Connaître les principes de la surveillance de la pré-éclampsie;r61-pe-surv, r61-pe-w-surv, r61-pe-f-sur1, r61-pe-f3-surv1, r61-pe-l3-sur1, r61-pe-o3-surv1, r61-pe-q3-sur1, r61-pe-ov4-mg1
 jo2023-344-11;344;B;Suivi et/ou pronostic;Connaître les éléments de prévention pour la grossesse suivante;r61-pe-suivante, r61-pe-w-prev, r61-pe-e-asp1, r61-pe-e-cv1, r61-pe-u2-sui1, r61-v70-344-31
 jo2023-345-01;345;A;Définition;Mort inattendue du nourrisson : connaître la définition;r61-mgn-min-definition, r61-mgn-r-min1, r61-mgn-w2-dem1, r61-mgn-d3-min1, r61-mgn-j3-min1
-jo2023-345-02;345;A;Epidémiologie;Mort inattendue du nourrisson : connaître l’épidémiologie et facteurs de risque;r61-mgn-min-fdr, r61-mgn-i-min2, r61-mgn-y2-cam1, r61-mgn-e3-prev1, r61-mgn-k3-fdr1
-jo2023-345-03;345;A;Étiologies;Mort inattendue du nourrisson : connaître les aspects étiologiques (causes fréquentes);r61-mgn-min-causes, r61-mgn-n-cau2, r61-mgn-u2-cau1, r61-v70-345-01, r61-v70-345-02
+jo2023-345-02;345;A;Epidémiologie;Mort inattendue du nourrisson : connaître l’épidémiologie et facteurs de risque;r61-mgn-min-fdr, r61-mgn-i-min2, r61-mgn-y2-cam1, r61-mgn-e3-prev1, r61-mgn-k3-fdr1, r61-v71-345-03
+jo2023-345-03;345;A;Étiologies;Mort inattendue du nourrisson : connaître les aspects étiologiques (causes fréquentes);r61-mgn-min-causes, r61-mgn-n-cau2, r61-mgn-u2-cau1, r61-v70-345-01, r61-v70-345-02, r61-v71-345-01
 jo2023-345-04;345;A;Définition;Malaise grave du nourrisson : connaître la définition;r61-mgn-malaise-definition, r61-mgn-m-def1, r61-mgn-m-def2
 jo2023-345-05;345;A;Diagnostic positif;Malaise grave du nourrisson : identifier un malaise;r61-mgn-identifier, r61-mgn-w-id, r61-mgn-e-rpp1, r61-mgn-e-rep1, r61-mgn-s2-idt1, r61-mgn-d3-mal1, r61-v70-345-03
 jo2023-345-06;345;A;Identifier une urgence;Malaise grave du nourrisson : identifier les situations d’urgence;r61-mgn-urgence, r61-mgn-w-urg, r61-mgn-f-urg1, r61-mgn-r2-hr1, r61-mgn-c3-haut1, r61-mgn-j3-hr1
 jo2023-345-07;345;B;Diagnostic positif;Malaise grave du nourrisson : connaître les modalités de l’enquête étiologique;r61-mgn-enquete, r61-mgn-i-enq1, r61-mgn-i-enq2, r61-mgn-i-enq3
-jo2023-345-08;345;A;Prise en charge;Connaître les mesures préventives du malaise grave et de la mort inattendue du nourrisson;r61-mgn-prevention, r61-mgn-w-prev, r61-mgn-t-prev1, r61-mgn-t-prev2, r61-v70-345-04
+jo2023-345-08;345;A;Prise en charge;Connaître les mesures préventives du malaise grave et de la mort inattendue du nourrisson;r61-mgn-prevention, r61-mgn-w-prev, r61-mgn-t-prev1, r61-mgn-t-prev2, r61-v70-345-04, r61-v71-345-02
 jo2023-346-01;346;A;Diagnostic positif;Connaître les principaux tableaux cliniques d’une crise convulsive du nourrisson et du jeune enfant;r61-conv-tableaux, r61-conv-west, r61-conv-w-tab, r61-conv-y-tb1, r61-conv-y-tb2, r61-conv-y-we1, r61-conv-y-we2, r61-conv-y-we3, r61-v70-346-05, r61-v70-346-07, r61-v70-346-12
 jo2023-346-02;346;A;Définition;Connaître la définition d’une crise convulsive hyperthermique simple et d’une crise convulsive complexe;r61-conv-cch, r61-conv-v-cch, r61-conv-w-def, r61-v69-346-01, r61-v70-346-01, r61-v70-346-02, r61-v70-346-06, r61-v70-346-10
 jo2023-346-03;346;A;Étiologies;Connaître les étiologies des crises convulsives du nourrisson et du jeune enfant;r61-conv-etiologies, r61-conv-v-etio, r61-conv-w-etio, r61-conv-u-cau1, r61-conv-u-cau2, r61-conv-p-eti1, r61-conv-p-eti2, r61-conv-t3-met1, r61-v70-346-13

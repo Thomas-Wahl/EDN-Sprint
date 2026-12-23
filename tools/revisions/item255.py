@@ -290,3 +290,17 @@ C(Carte("v70-255-11", "255-04", "mecanismes", "Diabète gestationnel", "unique",
     "Biologie",
     "Besoins en insuline doublés.",
     ("CNGOF · Référentiel de gynécologie-obstétrique, item 255 Diabète gestationnel", "https://www.cngof.fr"), saisie=unique("+HPL (lactogène)", "TSH", "Ocytocine", "Érythropoïétine")))
+C(Carte("v71-255-01", "255-01", "prises-en-charge", "Dépistage après bypass", "unique", 8,
+    "Femme enceinte opérée d’un bypass gastrique : par quoi remplacer l’HGPO ?",
+    ["Autosurveillance glycémique"],
+    ["Risque de dumping", "Entre 24 et 28 SA"],
+    "Méthode",
+    "Le sucre concentré provoque un dumping et des hypoglycémies. On suit les glycémies capillaires à jeun et après les repas pendant une semaine.",
+    ("CNGOF-SFD · Le diabète gestationnel, recommandations pour la pratique clinique (2010)", "https://www.cngof.fr"), saisie=unique("+Autosurveillance glycémique", "Hémoglobine glyquée seule", "Glycosurie", "Insulinémie")))
+C(Carte("v71-255-02", "255-02", "mecanismes", "Macrosomie", "unique", 5,
+    "Diabète gestationnel : quelle hormone fœtale explique la macrosomie ?",
+    ["Insuline"],
+    ["Passage du glucose maternel", "Pancréas fœtal"],
+    "Hormone",
+    "Le glucose traverse le placenta, pas l’insuline. Le pancréas du fœtus répond par un hyperinsulinisme, qui stimule la croissance.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique, item 255 Diabète gestationnel", "https://www.cngof.fr"), saisie=unique("+Insuline", "Cortisol", "Glucagon", "Thyroxine")))

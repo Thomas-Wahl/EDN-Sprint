@@ -284,3 +284,24 @@ C(Carte("v71-085-02", "085-02", "mecanismes", "Verres de l’hypermétrope", "un
     "Verre",
     "Une lentille positive ramène l’image sur la rétine. Le verre divergent corrige la myopie, le cylindrique l’astigmatisme.",
     ("Collège des ophtalmologistes universitaires de France · Référentiel, item 85 Troubles de la réfraction", "https://www.sfo-online.fr"), saisie=unique("+Verre convergent", "Verre divergent", "Verre cylindrique", "Verre prismatique")))
+C(Carte("v71-085-03", "085-02", "complications", "Myopie forte", "unique", 6,
+    "Myopie forte : quelle urgence rétinienne redouter ?",
+    ["Décollement de rétine"],
+    ["Œil trop long", "Périphérie fragile"],
+    "Complication",
+    "Œil long, rétine amincie : déchirure puis décollement. Glaucome et cataracte précoce sont aussi plus fréquents.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel, item 85 Troubles de la réfraction", "https://www.sfo-online.fr"), saisie=unique("+Décollement de rétine", "Rétinite pigmentaire", "Occlusion veineuse", "Rétinoblastome")))
+C(Carte("v71-085-04", "085-02", "complications", "Hypermétropie et œil", "unique", 7,
+    "Forte hypermétropie : quelle crise oculaire aiguë favorise-t-elle ?",
+    ["Fermeture de l’angle"],
+    ["Œil court", "Chambre antérieure étroite"],
+    "Crise",
+    "L’œil court a un angle étroit : la dilatation pupillaire peut le fermer. La myopie favorise plutôt le glaucome chronique.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel, item 85 Troubles de la réfraction", "https://www.sfo-online.fr"), saisie=unique("+Fermeture de l’angle", "Névrite optique", "Kératite herpétique", "Uvéite antérieure")))
+C(Carte("v71-085-05", "085-02", "medicaments", "Chirurgie réfractive", "unique", 7,
+    "Chirurgie réfractive au laser : quelle maladie de la cornée la contre-indique ?",
+    ["Kératocône"],
+    ["Topographie cornéenne", "Cornée fine"],
+    "Maladie",
+    "Le laser amincit la cornée et aggrave un kératocône. La topographie le dépiste avant l’opération.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel, item 85 Troubles de la réfraction", "https://www.sfo-online.fr"), saisie=unique("+Kératocône", "Ptérygion", "Gérontoxon", "Kératite ancienne guérie")))

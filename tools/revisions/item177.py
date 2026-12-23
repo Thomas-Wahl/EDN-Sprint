@@ -400,7 +400,7 @@ C(Carte("ainf-s-enf2", "177-29", "medicaments", "Tétracyclines chez l’enfant"
     ["8 ans"],
     ["Dents", "Coloration", "Émail"],
     "Contre-indication",
-    "Les tétracyclines sont évitées avant 8 ans (coloration définitive des dents, hypoplasie de l’émail), sauf exceptions (rickettsioses graves).",
+    "Les tétracyclines sont évitées avant 8 ans (coloration définitive des dents, hypoplasie de l’émail), sauf exceptions : rickettsioses graves, et maladie de Lyme, où la HAS admet la doxycycline avant 8 ans depuis 2025.",
     ANSM, saisie=unique("+8 ans", "6 mois", "2 ans", "16 ans")))
 
 # --- couverture 2026-12 (vague 6) ---
@@ -416,14 +416,14 @@ C(Carte("ainf-q-enf2", "177-31", "medicaments", "Fluoroquinolones enfant", "sing
     ["Fluoroquinolones"],
     ["Cartilage", "Tendons", "Croissance"],
     "Contre-indication",
-    "Les fluoroquinolones sont évitées chez l’enfant (toxicité sur le cartilage de croissance) ; les cyclines sont contre-indiquées avant 8 ans (coloration dentaire).",
+    "Les fluoroquinolones sont évitées chez l’enfant (toxicité sur le cartilage de croissance) ; les cyclines sont en règle évitées avant 8 ans (coloration dentaire), sauf rickettsiose grave ou maladie de Lyme.",
     ANSM, saisie=unique("+Fluoroquinolones", "Pénicillines", "Céphalosporines de 3e génération", "Macrolides")))
 C(Carte("ainf-q-enf3", "177-31", "medicaments", "Cyclines enfant", "single", 5,
-    "Cyclines : âge avant lequel elles sont contre-indiquées ?",
+    "Cyclines : âge avant lequel elles sont en règle évitées ?",
     ["8 ans"],
     ["Dents", "Coloration", "Émail"],
     "Âge",
-    "Les cyclines sont contre-indiquées avant 8 ans en raison de la coloration définitive des dents.",
+    "Les cyclines sont en règle évitées avant 8 ans en raison de la coloration définitive des dents. Exceptions : rickettsioses graves, et maladie de Lyme (HAS 2025, doxycycline possible à tout âge dans l’érythème migrant).",
     ANSM, saisie=unique("+8 ans", "6 mois", "2 ans", "15 ans")))
 
 # --- couverture 2026-12 (vague 8) ---

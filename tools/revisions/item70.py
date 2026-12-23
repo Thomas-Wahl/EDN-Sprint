@@ -303,3 +303,10 @@ C(Carte("v71-070-04", "070-05", "signes", "Syndrome de glissement", "unique", 6,
     "Syndrome",
     "Détérioration rapide après un intervalle libre : anorexie, repli, déshydratation. À traiter comme une dépression mélancolique, après recherche d’une cause organique.",
     ("Collège national des universitaires de psychiatrie · Référentiel, item 70 Troubles psychiques du sujet âgé", "https://www.asso-aesp.fr"), saisie=unique("+Syndrome de glissement", "Syndrome de Diogène", "Démence débutante", "Syndrome de Charles Bonnet")))
+C(Carte("v71-070-05", "070-05", "maladies", "Dépression tardive", "unique", 7,
+    "Dépression résistante et mélancolique du sujet âgé : quel traitement est très efficace ?",
+    ["Électroconvulsivothérapie"],
+    ["Refus alimentaire", "Sous anesthésie générale"],
+    "Traitement",
+    "L’âge n’est pas une contre-indication. Elle est proposée en première ligne si le pronostic vital est en jeu.",
+    ("Collège national des universitaires de psychiatrie · Référentiel, item 70 Troubles psychiques du sujet âgé", "https://www.asso-aesp.fr"), saisie=unique("+Électroconvulsivothérapie", "Luminothérapie seule", "Benzodiazépines", "Phytothérapie")))

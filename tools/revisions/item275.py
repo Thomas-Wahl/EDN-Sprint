@@ -369,3 +369,24 @@ C(Carte("v71-275-02", "275-08", "etiologies", "Splénomégalie et thrombose", "u
     "Étiologie",
     "Bloc préhépatique : thrombose porte ou splénique. Chercher syndrome myéloprolifératif (JAK2), thrombophilie, foyer infectieux.",
     ("Société française d’hématologie · Référentiel, item 275 Splénomégalie", "https://sfh.hematologie.net"), saisie=unique("+Thrombose porte", "Thrombose rénale", "Embolie pulmonaire", "Sténose aortique")))
+C(Carte("v71-275-03", "275-10", "germes", "Asplénie", "unique", 5,
+    "Patient sans rate et septicémie foudroyante : quel germe redouter d’abord ?",
+    ["Pneumocoque"],
+    ["Bactérie encapsulée", "Risque à vie"],
+    "Germe",
+    "Pneumocoque, méningocoque et Haemophilus b sont des bactéries encapsulées. Le pneumocoque cause la majorité des infections fulminantes.",
+    ("HCSP · Vaccinations des personnes immunodéprimées ou aspléniques (2014)", "https://www.hcsp.fr"), saisie=unique("+Pneumocoque", "Staphylocoque blanc", "Pseudomonas", "Entérocoque")))
+C(Carte("v71-275-04", "275-10", "germes", "Morsure et asplénie", "unique", 8,
+    "Morsure de chien chez un patient splénectomisé : quelle bactérie redouter ?",
+    ["Capnocytophaga canimorsus"],
+    ["Purpura fulminans", "Amoxicilline-acide clavulanique"],
+    "Bactérie",
+    "Ce bacille de la salive du chien donne un sepsis fulminant chez l’asplénique et le cirrhotique.",
+    ("HCSP · Vaccinations des personnes immunodéprimées ou aspléniques (2014)", "https://www.hcsp.fr"), saisie=unique("+Capnocytophaga canimorsus", "Bartonella henselae", "Eikenella corrodens", "Clostridium tetani")))
+C(Carte("v71-275-05", "275-08", "maladies", "Maladie de Gaucher", "unique", 8,
+    "Splénomégalie, thrombopénie et douleurs osseuses, sans hémopathie : quelle maladie de surcharge ?",
+    ["Maladie de Gaucher"],
+    ["Glucocérébrosidase", "Traitement substitutif"],
+    "Maladie",
+    "Déficit en glucocérébrosidase. Dosage enzymatique sur sang, puis enzymothérapie substitutive.",
+    ("Société française d’hématologie · Référentiel, item 275 Splénomégalie", "https://sfh.hematologie.net"), saisie=unique("+Maladie de Gaucher", "Maladie de Fabry", "Mucoviscidose", "Glycogénose de type 1")))

@@ -211,3 +211,17 @@ C(Carte("v70-068-03", "068-02", "maladies", "Troubles du comportement", "unique"
     "Diagnostic",
     "Plus grave que l’opposition simple.",
     ("Collège national des universitaires de psychiatrie · Référentiel, item 68 Troubles du comportement de l’enfant et de l’adolescent", "https://www.asso-aesp.fr"), saisie=unique("+Trouble des conduites", "TDAH", "Trouble oppositionnel", "Dyslexie")))
+C(Carte("v71-068-01", "068-04", "prises-en-charge", "Trouble des conduites", "unique", 6,
+    "Trouble des conduites de l’enfant : quel traitement en première intention ?",
+    ["Guidance parentale"],
+    ["Psychosocial", "Avec l’école"],
+    "Prise en charge",
+    "Programmes d’aide à la parentalité, thérapie familiale et lien avec l’école passent avant tout médicament.",
+    ("Collège national des universitaires de psychiatrie · Référentiel, item 68 Troubles du comportement de l’enfant et de l’adolescent", "https://www.asso-aesp.fr"), saisie=unique("+Guidance parentale", "Méthylphénidate", "Rispéridone", "Placement")))
+C(Carte("v71-068-02", "068-02", "maladies", "Irritabilité de l’enfant", "unique", 7,
+    "Colères extrêmes et irritabilité permanente avant 10 ans : quel diagnostic du DSM-5 ?",
+    ["Dysrégulation d’humeur explosive"],
+    ["Trois accès par semaine", "Depuis un an"],
+    "Diagnostic",
+    "Créé pour éviter le surdiagnostic de trouble bipolaire chez l’enfant. L’irritabilité est continue, sans épisodes.",
+    ("Collège national des universitaires de psychiatrie · Référentiel, item 68 Troubles du comportement de l’enfant et de l’adolescent", "https://www.asso-aesp.fr"), saisie=unique("+Dysrégulation d’humeur explosive", "Trouble bipolaire", "Schizophrénie précoce", "Mutisme sélectif")))

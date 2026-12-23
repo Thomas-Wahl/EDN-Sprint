@@ -225,3 +225,10 @@ C(Carte("v71-069-05", "069-06", "etiologies", "Thyroïdite du post-partum", "uni
     "Diagnostic différentiel",
     "Hyperthyroïdie transitoire entre 1 et 6 mois, puis hypothyroïdie. Doser la TSH devant tout trouble de l’humeur du post-partum.",
     ("Collège national des universitaires de psychiatrie · Référentiel, item 69 Troubles psychiques de la grossesse et du post-partum", "https://www.asso-aesp.fr"), saisie=unique("+Thyroïdite du post-partum", "Insuffisance surrénale", "Prolactinome", "Hyperparathyroïdie")))
+C(Carte("v71-069-06", "069-08", "medicaments", "Lithium et allaitement", "unique", 7,
+    "Mère traitée par lithium : que conseiller pour l’alimentation du nouveau-né ?",
+    ["Lait infantile"],
+    ["Passage lacté important", "Rein immature"],
+    "Alimentation",
+    "Le lithium passe largement dans le lait et le nouveau-né l’élimine mal : l’allaitement est déconseillé.",
+    ("Collège national des universitaires de psychiatrie · Référentiel, item 69 Troubles psychiques de la grossesse et du post-partum", "https://www.asso-aesp.fr"), saisie=unique("+Lait infantile", "Allaitement exclusif", "Allaitement la nuit", "Lait de vache")))

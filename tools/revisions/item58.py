@@ -254,3 +254,24 @@ C(Carte("v71-058-01", "058-08", "medicaments", "Éjaculation prématurée", "uni
     "Traitement",
     "La dapoxétine s’associe à une prise en charge sexologique. Contre-indiquée avec les autres sérotoninergiques et les IMAO.",
     ("Collège national des universitaires de psychiatrie · Référentiel, item 58 Sexualité normale et ses troubles", "https://www.asso-aesp.fr"), saisie=unique("+Dapoxétine", "Sildénafil", "Finastéride", "Alprostadil")))
+C(Carte("v71-058-02", "058-03", "medicaments", "Vaginisme", "unique", 6,
+    "Vaginisme : quelle prise en charge en première intention ?",
+    ["Sexothérapie et rééducation"],
+    ["Désensibilisation progressive", "Dilatateurs"],
+    "Traitement",
+    "Information, exercices de relaxation et de dilatation progressive, avec sexologue ou kinésithérapeute.",
+    ("Collège national des universitaires de psychiatrie · Référentiel, item 58 Sexualité normale et ses troubles", "https://www.asso-aesp.fr"), saisie=unique("+Sexothérapie et rééducation", "Chirurgie vulvaire", "Œstrogènes oraux", "Toxine botulique")))
+C(Carte("v71-058-03", "058-06", "medicaments", "Atrophie vaginale", "unique", 5,
+    "Dyspareunie après la ménopause : quel traitement local est efficace ?",
+    ["Œstrogènes vaginaux"],
+    ["Sécheresse", "Atrophie"],
+    "Traitement",
+    "Les œstrogènes locaux restaurent la muqueuse. Lubrifiants et hydratants suffisent parfois, ou en cas d’antécédent de cancer du sein.",
+    ("Collège français des urologues · Troubles de la sexualité masculine", "https://www.urofrance.org"), saisie=unique("+Œstrogènes vaginaux", "Corticoïdes locaux", "Antifongiques", "Acide borique")))
+C(Carte("v71-058-04", "058-06", "medicaments", "ISRS et sexualité", "unique", 7,
+    "Dysfonction sexuelle sous ISRS : vers quel antidépresseur changer ?",
+    ["Mirtazapine"],
+    ["Peu d’effet sexuel", "Prise le soir"],
+    "Molécule",
+    "La mirtazapine et la vortioxétine altèrent peu la sexualité. La paroxétine est la plus pourvoyeuse de troubles.",
+    ("Collège français des urologues · Troubles de la sexualité masculine", "https://www.urofrance.org"), saisie=unique("+Mirtazapine", "Paroxétine", "Clomipramine", "Venlafaxine")))

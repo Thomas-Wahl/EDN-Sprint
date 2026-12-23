@@ -991,8 +991,8 @@ x Le méningocoque en est une cause rare ⇄ Le méningocoque en est la premièr
 - Purpura rhumatoïde / PTI / Déficit en vitamine K
 
 @ r61-v70-151-53
-= Méningite de Lyme : quel antibiotique ? ⇒ Ceftriaxone
-~ Quel bêtalactame traite la neuroborréliose ?
+= Neuroborréliose récente de l’adulte : antibiotique de première intention ? ⇒ Doxycycline
+~ Quel antibiotique donner d’abord devant une neuroborréliose précoce ?
 ~ Paralysie faciale double, tique cet été, LCR lymphocytaire : que prescrire ?
 - Isoniazide / Aciclovir / Gentamicine
 
@@ -13566,7 +13566,7 @@ x Une bronchite de l’adulte sain en demande un ⇄ Une bronchite de l’adulte
 - Nitro-imidazolés / Aminosides
 
 @ r61-ainf-q-enf3
-= Cyclines : âge avant lequel elles sont contre-indiquées ? ⇒ 8 ans
+= Cyclines : âge avant lequel elles sont en règle évitées ? ⇒ 8 ans
 ~ Avant quel âge ne pas donner de doxycycline ?
 ~ Dents jaunes et cyclines : quel âge limite ?
 - 3 ans / 18 ans
@@ -31372,3 +31372,69 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Tatouvigilance : qui l’assure depuis 2024 ?
 ~ Encre de tatouage mal tolérée : autorité chargée de la vigilance ?
 - Santé publique France / DGCCRF / Ordre des médecins
+
+@ r61-v71-165-03
+= Grosses parotides bilatérales et chroniques chez un adulte : quel virus rechercher ? ⇒ VIH
+~ Quelle sérologie virale demander devant des parotides gonflées depuis des mois ?
+~ Homme de 35 ans, joues gonflées depuis un an sans fièvre : quel virus ?
+- Virus ourlien / Adénovirus / VRS
+
+@ r61-v71-165-04
+= Oreillons : quel est le réservoir du virus ? ⇒ L’être humain
+~ Où le virus ourlien se maintient-il entre deux épidémies ?
+~ Cas groupés d’oreillons dans une école : chez qui se cache le virus ?
+- Le chien / La chauve-souris / L’eau de surface
+
+@ r61-v71-165-05
+= Oreillons autour d’un sujet à deux doses : après combien d’années en refaire une ? ⇒ 10 ans
+~ Foyer d’oreillons : quelle ancienneté de la deuxième dose justifie une dose de plus ?
+~ Étudiant vacciné deux fois, cas groupés dans son foyer : à partir de quelle ancienneté revacciner ?
+- 6 mois / 3 ans / 20 ans
+
+@ r61-v71-165-06
+= Méningite des oreillons : quelle évolution habituelle ? ⇒ Guérison sans séquelle
+~ Que devient une méningite ourlienne sans traitement spécifique ?
+~ Oreillons, raideur de nuque, LCS lymphocytaire : que dire du pronostic ?
+- Abcès cérébral / Rechutes annuelles / Déficit moteur durable
+
+@ r61-v71-174-01
+= Migrant primo-arrivant : dans quel délai idéal après l’arrivée proposer le bilan ? ⇒ 4 mois
+~ Quand le rendez-vous santé d’un primo-arrivant devrait-il avoir lieu ?
+~ Famille arrivée hier en France, sans symptôme : jusqu’à quand programmer son bilan ?
+- 1 semaine / 18 mois / 3 ans
+
+@ r61-v71-174-02
+= Demandeur d’asile majeur : quel délai avant d’ouvrir la protection universelle maladie ? ⇒ 3 mois
+~ Après combien de temps un demandeur d’asile adulte accède-t-il à la PUMa ?
+~ Asile demandé aujourd’hui par un homme de 30 ans : quand sera-t-il couvert ?
+- 15 jours / 6 mois / 2 ans
+
+@ r61-v71-174-03
+= Patient migrant ne parlant pas français : qui doit traduire la consultation ? ⇒ Un interprète professionnel
+~ À qui confier la traduction d’un entretien médical ?
+~ Femme seule avec son fils de 9 ans qui propose de traduire : qui appeler ?
+- Son conjoint / Un patient de la salle / Un collègue de travail
+
+@ r61-v71-190-03
+= Maladie de Still : à quoi ressemble l’éruption ? ⇒ Macules saumonées fugaces
+~ Quelle éruption accompagne les pics de fièvre de la maladie de Still ?
+~ Jeune adulte, fièvre du soir, arthralgies, ferritine à 9 000 : quelle éruption chercher ?
+- Nodules violacés / Cocardes acrales / Papules ombiliquées
+
+@ r61-v71-190-04
+= Fièvre prolongée chez un éleveur de chèvres : quelle bactérie rechercher ? ⇒ Coxiella burnetii
+~ Quel germe se transmet par les placentas de chèvre ?
+~ Fièvre et hépatite un mois après l’agnelage : quelle sérologie demander ?
+- Pasteurella multocida / Bartonella henselae / Rickettsia conorii
+
+@ r61-v71-190-05
+= Fièvre ondulante après du fromage de chèvre artisanal rapporté de Méditerranée : quelle infection ? ⇒ Brucellose
+~ Quelle zoonose donne une fièvre sudoro-algique après du lait cru ?
+~ Retour d’Algérie, sueurs, sciatique et fièvre qui va et vient : quelle zoonose ?
+- Leptospirose / Tularémie / Psittacose
+
+@ r61-v71-190-06
+= Fièvre prolongée après 60 ans, CRP élevée : quelle artère biopsier ? ⇒ Artère temporale
+~ Quel vaisseau prélever devant une fièvre nue du sujet âgé ?
+~ Femme de 74 ans, fièvre depuis un mois, tout est négatif : quelle artère prélever ?
+- Artère sous-clavière / Artère occipitale / Artère poplitée
