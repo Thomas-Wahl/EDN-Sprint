@@ -41,6 +41,7 @@
 = Hallucinations visuelles : causes organiques ? ⇒ Démence à corps de Lewy ; Sevrage alcoolique compliqué ; Confusion
 ~ Voir ce qui n’existe pas : quelles causes organiques ?
 ~ Quelles maladies non psychiatriques font voir des choses ?
+~ Patient qui voit des animaux absents : quelles étiologies non psychiatriques ?
 
 @ r61-agit-contention
 = Associe chaque mesure à sa durée maximale initiale (loi de 2022). ⇒ Isolement 12 h, contention 6 h, renouvelables
@@ -80,6 +81,7 @@
 = Éléments de dangerosité d’un syndrome délirant ? ⇒ Persécuteur désigné ; Hallucinations impératives ; Consommation d’alcool ; Accès à une arme
 ~ Patient délirant : qu’est-ce qui le rend dangereux ?
 ~ Délire : quels éléments font craindre un passage à l’acte ?
+~ Patient délirant et hostile : quels éléments imposent de protéger l’entourage ?
 
 @ r61-agit-delire-def
 = Associe chaque terme à sa définition. ⇒ Idée délirante : conviction inébranlable ; hallucination : perception sans objet
@@ -90,6 +92,7 @@
 = Éléments de l’évaluation initiale d’un patient agité ? ⇒ Glycémie capillaire ; Évaluation de la dangerosité ; Recherche d’une confusion ; Informations de l’entourage
 ~ Patient agité : que vérifier d’emblée ?
 ~ Devant une agitation : quels éléments recueillir ?
+~ Agitation à l’accueil : quelles étapes d’évaluation ?
 
 @ r61-agit-duree
 = Durée du trouble psychotique bref selon le DSM-5 ? ⇒ De 1 jour à moins de 1 mois
@@ -124,6 +127,7 @@
 ~ Il voit des insectes, tremble et transpire : que suspecter ?
 ~ Zoopsies, sueurs et tremblements : quel diagnostic ?
 - Attaque de panique / Hyperthyroïdie simple
+~ Troisième jour d’hospitalisation, tremblements, visions d’animaux : quel syndrome ?
 
 @ r61-agit-imagerie
 = Imagerie cérébrale devant une agitation : vrai ou faux ? ⇒ Indiquée si signes neurologiques, trauma, confusion, premier épisode atypique ou âgé
@@ -206,6 +210,7 @@ x Le délire est bien organisé ⇄ Le délire est mal organisé
 ~ Agitation : quel test au bout du doigt ?
 ~ Patient agité : quel dosage immédiat ne faut-il pas oublier ?
 - Radiographie du thorax / Alcootest seul
+~ Patient agité et incohérent : quelle mesure en quelques secondes ?
 
 @ r61-agit-themes
 = Associe chaque élément d’analyse d’un délire à un exemple. ⇒ Thème, mécanisme, systématisation, adhésion
@@ -406,6 +411,7 @@ x Le délire est bien organisé ⇄ Le délire est mal organisé
 = Délire : éléments à évaluer au-delà de la sémiologie ? ⇒ Risque suicidaire ; Retentissement affectif ; Dangerosité
 ~ Devant un délire : quels risques évaluer ?
 ~ Patient délirant : que chercher en plus des idées délirantes ?
+~ Patient délirant aux urgences : quels risques apprécier avant l’orientation ?
 
 @ r61-v69-351-01
 = Besoin de bouger sans arrêt sous neuroleptique : quel terme ? ⇒ Akathisie
@@ -599,6 +605,7 @@ x Le délire est bien organisé ⇄ Le délire est mal organisé
 = Attaque de panique : critères diagnostiques ? ⇒ Pic en quelques minutes ; Au moins 4 symptômes ; Peur de mourir
 ~ Attaque de panique : quels critères ?
 ~ Peur intense et soudaine : quels critères pour une attaque de panique ?
+~ Critères du DSM : comment définit-on une attaque de panique ?
 
 @ r61-panq-differentiels
 = Diagnostic différentiel psychiatrique ou non psychiatrique ? ⇒ Hypoglycémie : non psychiatrique
@@ -627,12 +634,14 @@ x Le délire est bien organisé ⇄ Le délire est mal organisé
 = Première attaque de panique : examens pour éliminer une cause organique ? ⇒ ECG ; Glycémie capillaire ; TSH
 ~ Première attaque de panique : quels examens simples ?
 ~ Panique inaugurale : que vérifier pour écarter une maladie physique ?
+~ Palpitations et angoisse inaugurales : quelles vérifications biologiques et électriques ?
 
 @ r61-panq-g3-fond1
 = Trouble panique : traitement médicamenteux de fond ? ⇒ ISRS
 ~ Trouble panique : quel médicament au long cours ?
 ~ Prévenir les attaques de panique : quelle classe ?
 - Thymorégulateur / Antihistaminique
+~ Attaques de panique récurrentes avec agoraphobie : quelle classe prescrire ?
 
 @ r61-panq-j-aig1
 = Attaque de panique : place d’une benzodiazépine en aigu ? ⇒ Si échec de la réassurance
@@ -656,6 +665,7 @@ x Le délire est bien organisé ⇄ Le délire est mal organisé
 = Première attaque de panique aux urgences : démarche diagnostique ? ⇒ Examen clinique complet ; ECG ; Glycémie capillaire ; Recherche d’intoxication ou de sevrage
 ~ Panique aux urgences pour la première fois : que faire ?
 ~ Première crise d’angoisse aiguë : quelles étapes ?
+~ Jeune adulte paniqué, premier épisode : quelle conduite avant de conclure ?
 
 @ r61-panq-p-aig1
 = Crise de panique aux urgences : ordre des étapes ? ⇒ Éliminer une cause organique
@@ -672,12 +682,14 @@ x Le délire est bien organisé ⇄ Le délire est mal organisé
 = Attaque de panique : diagnostics somatiques à éliminer selon le contexte ? ⇒ Embolie pulmonaire ; Syndrome coronarien aigu ; Hypoglycémie
 ~ Attaque de panique ou maladie du corps ? Que craindre ?
 ~ Panique : quelles urgences physiques peuvent l’imiter ?
+~ Oppression thoracique et angoisse aiguë : quelles maladies éliminer ?
 
 @ r61-panq-t3-med1
 = Attaque de panique aux urgences : place du traitement médicamenteux ? ⇒ Non systématique
 ~ Crise de panique : faut-il un médicament ?
 ~ Attaque de panique qui cède en parlant : quelle place pour un médicament ?
 - Lithium en prévention / Injection dès l’accueil
+~ Patient rassuré, angoisse qui décroît : faut-il encore un anxiolytique ?
 
 @ r61-panq-u-ddx1
 = Attaque de panique : diagnostics non psychiatriques à éliminer ? ⇒ Hyperthyroïdie ; Crise d’asthme ; Crise focale ; Hypoglycémie
@@ -738,6 +750,7 @@ x Le délire est bien organisé ⇄ Le délire est mal organisé
 ~ Panique qui dure : comment donner la benzodiazépine ?
 ~ Benzodiazépine dans une attaque de panique : quelle modalité ?
 - Patch / Voie rectale
+~ Alprazolam en crise d’angoisse : selon quelle modalité ?
 
 @ r61-v70-352-01
 = Attaque de panique : quelle durée maximale habituelle ? ⇒ Moins d’une heure
@@ -1613,6 +1626,7 @@ x Seuls les dépressifs se suicident ⇄ On peut se suicider sans dépression
 ~ Il vomit tout depuis deux jours, intestin bouché haut : que devient le pH ?
 ~ Perdre son acide gastrique : quel trouble du sang ?
 - pH inchangé à coup sûr / Acidose lactique isolée
+~ Vomissements gastriques répétés sur sténose : quel déséquilibre gazométrique ?
 
 @ r61-occ-b3-exa1
 = Occlusion : bruits, défense et terrain, vrai ou faux ? ⇒ Vrai/Faux
@@ -1625,6 +1639,7 @@ x Seuls les dépressifs se suicident ⇄ On peut se suicider sans dépression
 = Bilan biologique initial devant une occlusion ? ⇒ Ionogramme et créatinine ; Lactates ; NFS et CRP ; Groupe et RAI
 ~ Intestin bouché : quelle prise de sang ?
 ~ Occlusion : que doser à l’arrivée ?
+~ Syndrome occlusif à l’accueil : quelles analyses de sang ?
 
 @ r61-occ-bio-lact
 = Anomalie biologique évocatrice de souffrance intestinale ? ⇒ Hyperlactatémie
@@ -1723,6 +1738,7 @@ x Une bouillie barytée orale est l’examen d’entrée ⇄ L’échographie es
 = Signes cliniques de gravité d’une occlusion ? ⇒ Défense abdominale ; Tachycardie et hypotension ; Fièvre ; Douleur continue intense
 ~ Occlusion : quels signes font appeler le chirurgien tout de suite ?
 ~ À quoi voit-on qu’une occlusion est grave ?
+~ Syndrome occlusif : quels signes physiques évoquent une strangulation ?
 
 @ r61-occ-gravite-bio
 = Signes biologiques de gravité d’une occlusion ? ⇒ Acidose métabolique ; Hyperlactatémie ; Insuffisance rénale aiguë ; Hyperleucocytose
@@ -2541,11 +2557,13 @@ x Un ulcère est impossible avant 10 ans ⇄ Un ulcère est possible avant 10 an
 ~ Saignement digestif grave sous AVK : comment neutraliser l’AVK ?
 ~ Hémorragie menaçante sous fluindione : que perfuser ?
 - Idarucizumab / Acide tranexamique seul
+~ INR à 6 et hématémèse sévère : quelle réversion ?
 
 @ r61-hdig-b3-bas1
 = Hémorragie digestive basse : causes ? ⇒ Diverticules ; Angiodysplasies ; Pathologie anale
 ~ Sang rouge par l’anus : quelles causes ?
 ~ Hémorragie digestive basse : d’où peut-elle venir ?
+~ Rectorragies abondantes, endoscopie haute normale : quelles origines ?
 
 @ r61-hdig-b3-cir1
 = Hémorragie du cirrhotique : transfusion et traitements, vrai ou faux ? ⇒ Vrai/Faux
@@ -2581,6 +2599,7 @@ x Un ulcère est impossible avant 10 ans ⇄ Un ulcère est possible avant 10 an
 = Traitements urgents d’une hémorragie digestive chez un cirrhotique ? ⇒ Terlipressine ; Ceftriaxone ; Ligature élastique endoscopique ; Transfusion restrictive
 ~ Cirrhose et vomissement de sang : quels soins en urgence ?
 ~ Rupture de varices probable : que faire tout de suite ?
+~ Hématémèse sur hypertension portale : quelles thérapeutiques immédiates ?
 
 @ r61-hdig-e-asp1
 = Hémorragie ulcéreuse sous aspirine en prévention secondaire : reprise ? ⇒ Précoce, avec IPP
@@ -2753,6 +2772,7 @@ x Un ulcère est impossible avant 10 ans ⇄ Un ulcère est possible avant 10 an
 ~ Coronarien qui saigne : à partir de quelle hémoglobine transfuser ?
 ~ Cœur malade et hémorragie digestive : quel seuil transfusionnel ?
 - 6 g/dL / 11 à 13 g/dL
+~ Hématémèse et cardiopathie ischémique : quel objectif d’hémoglobine ?
 
 @ r61-hdig-t3-mel1
 = Méléna : origine habituelle du saignement ? ⇒ Haute le plus souvent
@@ -2766,6 +2786,7 @@ x Un ulcère est impossible avant 10 ans ⇄ Un ulcère est possible avant 10 an
 ~ Coronarien qui saigne du tube digestif : que doser en plus ?
 ~ Hémorragie et cœur fragile : quel dosage cherche une ischémie ?
 - Amylase / BNP isolé
+~ Méléna chez un patient stenté : quel marqueur cardiaque surveiller ?
 
 @ r61-hdig-u-gb1
 = Hémorragie digestive haute : score de Glasgow-Blatchford autorisant l’ambulatoire ? ⇒ ≤ 1
@@ -3183,6 +3204,7 @@ x Une réévaluation est prévue à un mois ⇄ Une réévaluation est prévue �
 = Appendicite avant 4 ans : pourquoi le diagnostic est-il tardif ? ⇒ Symptômes atypiques ; Examen difficile ; Diarrhée trompeuse
 ~ Appendicite du tout-petit : pourquoi passe-t-on à côté ?
 ~ Avant 4 ans : qu’est-ce qui trompe dans une appendicite ?
+~ Appendicite de l’enfant de 2 ans : quelles sources d’erreur ?
 
 @ r61-app-complic
 = Associe chaque tableau à la complication de l’appendicite ⇒ Appariement complications
@@ -3387,6 +3409,7 @@ x Une diarrhée l’exclut ⇄ Une diarrhée est possible
 ~ Plastron calmé par antibiotiques : quand retirer l’appendice ?
 ~ Appendicectomie « à froid » : combien de temps après ?
 - 1 semaine / 12 mois
+~ Masse appendiculaire refroidie : quel intervalle avant la chirurgie ?
 
 @ r61-app-s3-eco1
 = Appendicite : signes échographiques évocateurs ? ⇒ Appendice non compressible ; Diamètre > 6 mm ; Douleur au passage de la sonde
@@ -3405,6 +3428,7 @@ x Une diarrhée l’exclut ⇄ Une diarrhée est possible
 ~ Appendicite soignée sans opération : quel risque ensuite ?
 ~ Antibiotiques seuls contre l’appendicite : quel est leur défaut ?
 - Cancer de l’appendice / Allergie obligatoire
+~ Traitement médical exclusif de l’appendicite : quel inconvénient à distance ?
 
 @ r61-app-signes
 = Signes de l’appendicite aiguë typique ? ⇒ Douleur en fosse iliaque droite ; Fébricule à 38 °C ; Nausées ; Défense au point de McBurney
@@ -4061,6 +4085,7 @@ x Un enfant qui ne bouge plus va mieux ⇄ Un enfant figé dans son lit inquièt
 = Péritonite : facteurs de mauvais pronostic ? ⇒ Diagnostic tardif ; Germes résistants ; Insuffisance rénale
 ~ Péritonite : qui risque le plus de mourir ?
 ~ Quels éléments assombrissent une péritonite ?
+~ Mortalité d’une péritonite : quels éléments l’augmentent ?
 
 @ r61-peri-c-ima1
 = Péritonite suspectée, patient stable : examen d’imagerie ? ⇒ Scanner abdominopelvien injecté
@@ -4115,6 +4140,7 @@ x Un enfant qui ne bouge plus va mieux ⇄ Un enfant figé dans son lit inquièt
 = Péritonite généralisée : prise en charge ? ⇒ Antibiothérapie IV précoce ; Chirurgie en urgence ; Réanimation hémodynamique
 ~ Ventre de bois : quel traitement ?
 ~ Péritonite : quels trois volets de soins ?
+~ Perforation colique avec péritonite : quelles mesures thérapeutiques ?
 
 @ r61-peri-j-cau1
 = Péritonite chez un adulte jeune, douleur ayant migré en fosse iliaque droite : cause ? ⇒ Appendicite perforée
@@ -4199,12 +4225,14 @@ x Un enfant qui ne bouge plus va mieux ⇄ Un enfant figé dans son lit inquièt
 ~ Péritonite à {80-92} ans : comment se cache-t-elle ?
 ~ Ventre du sujet âgé : quel signe discret peut révéler une péritonite ?
 - Vomissements de sang / Ictère isolé
+~ Irritation péritonéale à 86 ans : que trouve-t-on à la palpation ?
 
 @ r61-peri-t3-bio1
 = Suspicion de péritonite : rôle principal du bilan biologique ? ⇒ Évaluer le retentissement
 ~ Péritonite : à quoi sert la prise de sang ?
 ~ Bilan sanguin d’un ventre de bois : quel intérêt ?
 - Choisir l’incision / Prouver la perforation
+~ Contracture abdominale évidente : qu’attendre des analyses de sang ?
 
 @ r61-peri-v-bio
 = Péritonite : examens biologiques avant le bloc ? ⇒ Groupe, Rhésus, RAI ; Lactates ; Hémocultures
@@ -4290,6 +4318,7 @@ x Le ventre respire normalement ⇄ Le ventre ne suit plus la respiration
 = Causes de péritonite chez l’enfant ? ⇒ Appendicite perforée ; Diverticule de Meckel ; Invagination négligée
 ~ Enfant : d’où vient une péritonite ?
 ~ Péritonite de l’enfant : quelles causes ?
+~ Abdomen chirurgical fébrile avant 10 ans : quelles origines de péritonite ?
 
 @ r61-peri-z-gr1
 = Gravité d’une péritonite : vrai ou faux ? ⇒ Vrai
@@ -4467,6 +4496,7 @@ x Le ventre respire normalement ⇄ Le ventre ne suit plus la respiration
 = Diagnostics différentiels à éliminer devant une douleur épigastrique aiguë ? ⇒ Ulcère gastroduodénal perforé ; Infarctus du myocarde inférieur ; Ischémie mésentérique ; Fissuration d’anévrisme de l’aorte
 ~ Douleur brutale au creux de l’estomac : quelles urgences éliminer ?
 ~ Lipase en attente : à quoi d’autre penser devant cette douleur ?
+~ Épigastralgie violente : quels diagnostics graves écarter ?
 
 @ lot-358-07
 = Associe chaque examen d’imagerie à son objectif. ⇒ Échographie précoce : lithiase ; scanner 72-96 h : gravité ; scanner immédiat si doute
@@ -4477,6 +4507,7 @@ x Le ventre respire normalement ⇄ Le ventre ne suit plus la respiration
 = Autres causes de pancréatite aiguë à rechercher ? ⇒ Hypertriglycéridémie supérieure à 10 g/L ; Hyperparathyroïdie primaire ; Azathioprine ; Tumeur intracanalaire papillaire et mucineuse
 ~ Pancréatite sans calcul ni alcool : quelles causes ?
 ~ Pancréatite inexpliquée : que chercher ?
+~ Pancréatite sans lithiase chez un abstinent : quelles étiologies explorer ?
 
 @ lot-358-12
 = Traitement symptomatique de la pancréatite aiguë : vrai ou faux ? ⇒ Remplissage, analgésie multimodale dont morphiniques, renutrition orale ou entérale précoce
@@ -4499,6 +4530,7 @@ x Le ventre respire normalement ⇄ Le ventre ne suit plus la respiration
 ~ Pancréatite : quand faire le scanner de gravité ?
 ~ Nécrose du pancréas : à quel moment le scanner la mesure-t-il ?
 - À 24 heures / À 15 jours
+~ Score de Balthazar : quel délai après le début des douleurs ?
 
 @ r61-panc-d3-inf1
 = Nécrose pancréatique infectée : prise en charge ? ⇒ Antibiothérapie adaptée ; Drainage endoscopique ou percutané ; Différer le drainage si possible
@@ -4613,6 +4645,7 @@ x Le ventre respire normalement ⇄ Le ventre ne suit plus la respiration
 = Lipase élevée sans pancréatite aiguë : causes possibles ? ⇒ Insuffisance rénale ; Acidocétose diabétique ; Perforation ou occlusion digestive
 ~ Lipase haute mais pancréas sain : pourquoi ?
 ~ Lipasémie élevée : quelles causes hors pancréatite ?
+~ Hyperlipasémie, scanner pancréatique normal : quelles explications ?
 
 @ r61-panc-r-cau1
 = Pancréatite aiguë : causes hors lithiase et alcool ? ⇒ Hypertriglycéridémie ; Hypercalcémie ; Valproate ; Tumeur
@@ -4630,6 +4663,7 @@ x Le ventre respire normalement ⇄ Le ventre ne suit plus la respiration
 ~ Pancréatite, rein défaillant pendant 24 heures puis guéri : quelle gravité ?
 ~ Défaillance d’organe passagère dans une pancréatite : quel niveau ?
 - Mortelle dans tous les cas / Chronique
+~ Atlanta révisée, défaillance transitoire : quel degré de sévérité ?
 
 @ r61-panc-t-ttt1
 = Pancréatite : soluté, alimentation et aspiration gastrique ? ⇒ Évaluer
@@ -4647,12 +4681,14 @@ x Le ventre respire normalement ⇄ Le ventre ne suit plus la respiration
 = Douleur épigastrique aiguë : causes extra-digestives à évoquer ? ⇒ Infarctus inférieur ; Pneumopathie de la base ; Colique néphrétique
 ~ Mal au creux de l’estomac, mais le ventre n’y est pour rien : quelles causes ?
 ~ Épigastralgie : quelles maladies hors du tube digestif ?
+~ Douleur épigastrique, bilan digestif normal : quels diagnostics hors abdomen ?
 
 @ r61-panc-t3-img1
 = Pancréatite aiguë typique, lipase > 3 N : imagerie pour le diagnostic ? ⇒ Inutile, sauf doute diagnostique
 ~ Pancréatite évidente : faut-il une image pour l’affirmer ?
 ~ Douleur typique et lipase > 3 N : quelle utilité pour l’imagerie ?
 - IRM dans l’heure / Radiographie de l’abdomen répétée
+~ Critères cliniques et biologiques réunis de pancréatite : l’imagerie est-elle utile ?
 
 @ r61-panc-tdm-necrose
 = Scanner injecté à J4 : zones pancréatiques non rehaussées. Signification ? ⇒ Nécrose pancréatique
@@ -5219,6 +5255,7 @@ x On balaye la bouche au doigt à l’aveugle ⇄ On ne retire que ce qu’on vo
 = Radiographie : opacité alvéolaire systématisée avec bronchogramme aérique ? ⇒ Pneumonie
 ~ Lobe tout blanc traversé de bronches claires : quel diagnostic ?
 ~ Fièvre et opacité d’un lobe entier : de quoi s’agit-il ?
+~ Condensation lobaire avec bronches visibles : quelle affection ?
 
 @ r61-dra-q-ca1
 = Insuffisance respiratoire aiguë par OAP : facteur déclenchant fréquent ? ⇒ Fibrillation atriale rapide
@@ -5848,6 +5885,7 @@ x On pique au milieu du sternum ⇄ On ne pique jamais le sternum
 = Mesures de prévention des récidives de pneumothorax ? ⇒ Arrêt du tabac ; Arrêt du cannabis ; Pleurodèse après récidive ; Pleurodèse dès le premier épisode chez un plongeur professionnel
 ~ Éviter un nouveau pneumothorax : comment ?
 ~ Pneumothorax guéri : que faire contre la récidive ?
+~ Prévention secondaire du pneumothorax : quelles mesures ?
 
 @ edn-360-tension
 = Signes de gravité d’un pneumothorax ? ⇒ Hypotension artérielle ; Turgescence jugulaire ; Polypnée supérieure à 30 ; Déviation médiastinale controlatérale
@@ -5883,6 +5921,7 @@ x On pique au milieu du sternum ⇄ On ne pique jamais le sternum
 = Radiographie d’un pneumothorax complet : signes ? ⇒ Poumon rétracté en moignon au hile ; Hémithorax hyperclair ; Déviation médiastinale controlatérale si compressif
 ~ Poumon totalement décollé : que montre la radio ?
 ~ Tout un côté du thorax est noir : quels autres signes chercher ?
+~ Cliché d’un pneumothorax total : quels signes rechercher ?
 
 @ r61-pnx-conseils
 = Conseils après un pneumothorax spontané : vrai ou faux ? ⇒ Pas d’avion avant guérison radiologique ; plongée contre-indiquée sauf pleurodèse
@@ -5912,11 +5951,13 @@ x On pique au milieu du sternum ⇄ On ne pique jamais le sternum
 = Pneumothorax secondaire : pathologies sous-jacentes ? ⇒ BPCO emphysémateuse ; Mucoviscidose ; Pneumocystose
 ~ Pneumothorax secondaire : quelle maladie du poumon derrière ?
 ~ Quelles maladies pulmonaires se compliquent d’un pneumothorax ?
+~ Pneumothorax du sujet de 60 ans : quelles affections pulmonaires chercher ?
 
 @ r61-pnx-g3-trt1
 = Pneumothorax spontané primaire symptomatique : options thérapeutiques ? ⇒ Exsufflation à l’aiguille ; Drain de petit calibre ; Arrêt du tabac
 ~ Jeune homme, premier pneumothorax gênant : quelles options ?
 ~ Poumon décollé et essoufflé : que proposer ?
+~ PSP mal supporté : quelles modalités de prise en charge ?
 
 @ r61-pnx-gravite-ordre
 = Classe la prise en charge d’un pneumothorax spontané primaire mal toléré. ⇒ Oxygène, radiographie, exsufflation, contrôle, drainage si échec
@@ -5946,6 +5987,7 @@ x On pique au milieu du sternum ⇄ On ne pique jamais le sternum
 ~ Poumon décollé de haut en bas sur le côté : quelle abondance ?
 ~ Liseré visible sur tout le bord du thorax : comment le classer ?
 - Pneumomédiastin / Emphysème sous-cutané
+~ Décollement axillaire complet sans rétraction du parenchyme : quel degré ?
 
 @ r61-pnx-n2-tol1
 = Pneumothorax spontané : critère principal pour décider d’un geste ? ⇒ Tolérance clinique
@@ -5971,6 +6013,7 @@ x Le murmure est renforcé ⇄ Le murmure a disparu
 ~ Intubé qui fait un pneumothorax : pourquoi ?
 ~ Ventilateur et plèvre : quel mécanisme rompt l’alvéole ?
 - Infection de la plèvre / Allergie
+~ Pressions élevées sous respirateur puis pneumothorax : quel phénomène ?
 
 @ r61-pnx-r-rec1
 = Pneumothorax, plongée et avion : vrai ou faux ? ⇒ Évaluer
@@ -5983,6 +6026,7 @@ x Le murmure est renforcé ⇄ Le murmure a disparu
 ~ Pneumothorax spontané primaire : chez qui ?
 ~ Quel profil fait un pneumothorax sans maladie du poumon ?
 - Enfant asthmatique / Homme obèse de 60 ans
+~ Rupture de bulle apicale idiopathique : quel est le patient type ?
 
 @ r61-pnx-s3-sf1
 = Pneumothorax : symptômes fonctionnels typiques ? ⇒ Douleur thoracique brutale ; Dyspnée ; Toux sèche
@@ -6334,6 +6378,7 @@ x Le tabac n’a pas d’influence ⇄ Le tabac augmente les récidives
 = Signes évocateurs d’une bursite septique ? ⇒ Rougeur et chaleur ; Porte d’entrée cutanée ; Fièvre ; Douleur vive
 ~ Coude gonflé en arrière : quand craindre une infection ?
 ~ Bursite : quels signes font penser au pus ?
+~ Tuméfaction olécrânienne inflammatoire : quels arguments infectieux ?
 
 @ r61-pa-bursite-ttt
 = Ordonne la prise en charge d’une bursite septique ⇒ Ponction, antibiothérapie antistaphylococcique, chirurgie si échec
@@ -6344,6 +6389,7 @@ x Le tabac n’a pas d’influence ⇄ Le tabac augmente les récidives
 = Imagerie de première intention d’une épaule douloureuse chronique ? ⇒ Radiographies de face en trois rotations ; Échographie ; IRM si chirurgie envisagée
 ~ Épaule qui fait mal depuis des mois : quelles images ?
 ~ Épaule chronique : quelle imagerie demander ?
+~ Scapulalgie traînante : quel bilan d’imagerie ?
 
 @ r61-pa-coiffe-urg
 = Situations urgentes devant une épaule douloureuse ? ⇒ Rupture traumatique chez un sujet de 45 ans ; Épaule hyperalgique sur calcification ; Impossibilité d’élever le bras après une chute
@@ -6397,6 +6443,7 @@ x Le tabac n’a pas d’influence ⇄ Le tabac augmente les récidives
 = Luxation antérieure de l’épaule : conduite ? ⇒ Examen du nerf axillaire ; Radiographies avant réduction ; Contrôle radiographique après réduction
 ~ Épaule luxée en avant : que faire ?
 ~ Épaule en épaulette : quelles étapes ?
+~ Rugbyman, épaule déboîtée en avant : que faire, dans quel ordre ?
 
 @ r61-pa-genou-5
 = Associe chaque localisation de douleur à la lésion ⇒ Pointe de la rotule : tendinopathie rotulienne
@@ -6430,6 +6477,7 @@ x Le tabac n’a pas d’influence ⇄ Le tabac augmente les récidives
 = Complications à rechercher dans une luxation de l’épaule ? ⇒ Hypoesthésie du moignon de l’épaule ; Fracture du tubercule majeur ; Rupture de coiffe chez le sujet âgé ; Récidive chez le sujet jeune
 ~ Épaule luxée : que craindre ?
 ~ Luxation de l’épaule : quelles lésions associées ou suites ?
+~ Avant et après réduction d’une épaule : quelles lésions associées vérifier ?
 
 @ r61-pa-luxation-img
 = Vrai ou faux sur l’imagerie d’une luxation antérieure de l’épaule ⇒ Radiographie avant et après réduction
@@ -6587,12 +6635,14 @@ x L’IRM se fait d’emblée ⇄ L’IRM se discute après les radios et l’é
 ~ Chute d’un travailleur, bras qui ne se lève plus : quelle image ?
 ~ Coiffe peut-être rompue par un choc : quel examen après la radio ?
 - Arthrographie au plomb / EMG d’emblée
+~ Épaule pseudo-paralysée après une chute à 45 ans : quel examen d’imagerie ?
 
 @ r61-pa-s3-sub1
 = Douleur à la rotation interne contrariée de l’épaule : tendon atteint ? ⇒ Subscapulaire
 ~ Main contre le ventre, pousser fait mal : quel tendon de l’épaule ?
 ~ Rotation interne douloureuse contre résistance : quel tendon ?
 - Grand rond / Deltoïde
+~ Test de Gerber ou lift-off positif : quel tendon ?
 
 @ r61-pa-t-cap1
 = Capsulite : radiographies et type de limitation ? ⇒ Évaluer
@@ -6610,6 +6660,7 @@ x L’IRM se fait d’emblée ⇄ L’IRM se discute après les radios et l’é
 ~ Entorse de cheville : à partir de quel âge radiographier d’office ?
 ~ Ottawa : quel âge suffit pour demander la radio ?
 - Plus de 45 ans / Plus de 65 ans
+~ Traumatisme de cheville : au-delà de quel âge la radio se justifie-t-elle ?
 
 @ r61-pa-tendon-clin
 = Signes cliniques d’une tendinopathie ? ⇒ Douleur à l’étirement passif ; Douleur à la contraction contrariée ; Douleur à la palpation
@@ -7040,6 +7091,7 @@ x Une plaque dispense l’os de consolider ⇄ L’os doit consolider malgré la
 ~ Prothèse qui fait mal des mois après : que rechercher toujours ?
 ~ Prothèse douloureuse : quelle cause ne pas manquer ?
 - Goutte / Rejet immunitaire
+~ Genou prothétique douloureux depuis la pose : quel diagnostic éliminer ?
 
 @ r61-prot-s2-cpl1
 = Complications tardives d’une prothèse articulaire ? ⇒ Descellement ; Infection hématogène ; Luxation ; Fracture périprothétique
@@ -7150,6 +7202,7 @@ x On traite sans reprendre au bloc ⇄ Une reprise au bloc est en général néc
 = Luxation de prothèse de hanche : éléments de la prise en charge ? ⇒ Examen du nerf sciatique ; Radiographie ; Recherche d’une cause
 ~ Hanche artificielle déboîtée : que faire ?
 ~ Prothèse de hanche luxée : quels points de prise en charge ?
+~ Hanche prothétique luxée après un faux mouvement : quelles étapes suivre ?
 
 @ r61-v70-362-01
 = Matériel fixé à l’extérieur de la peau par des broches : quel nom ? ⇒ Fixateur externe
@@ -7271,6 +7324,7 @@ x On traite sans reprendre au bloc ⇄ Une reprise au bloc est en général néc
 = Imagerie devant une suspicion de fracture du fémur proximal ? ⇒ Radiographie du bassin de face ; Radiographie de la hanche de face et profil ; IRM si radiographies normales et doute
 ~ Chute et hanche douloureuse : quelles images ?
 ~ Col du fémur peut-être cassé : que demander, même si la radio est normale ?
+~ Personne âgée ne pouvant plus se lever après une chute : quels clichés et examens ?
 
 @ lot-363-09
 = Associe chaque fracture au traitement chirurgical habituel chez le sujet âgé. ⇒ Col non déplacé : vissage ; col déplacé : prothèse ; trochantérienne : clou ou vis-plaque
@@ -7393,6 +7447,7 @@ x On traite sans reprendre au bloc ⇄ Une reprise au bloc est en général néc
 = Fracture de Pouteau-Colles : signes cliniques ? ⇒ Déformation en dos de fourchette ; Horizontalisation de la ligne bistyloïdienne ; Chute sur la paume ; Examen du nerf médian
 ~ Pouteau-Colles : quels éléments cliniques ?
 ~ Poignet cassé après une chute : que voit-on, que vérifie-t-on ?
+~ Radius distal cassé à 68 ans : que retenir du mécanisme et de l’examen ?
 
 @ r61-frac-o3-ger1
 = Fracture du fémur proximal du sujet âgé : problèmes associés à rechercher ? ⇒ Cause de la chute ; Confusion postopératoire ; Dénutrition ; Ostéoporose à traiter
@@ -7569,6 +7624,7 @@ x On attend une semaine pour opérer ⇄ On opère si possible dans les 48 heure
 = Fracture du radius distal : ce qu’analysent les radiographies ? ⇒ Déplacement postérieur ; Styloïde ulnaire ; Trait articulaire
 ~ Radio d’un poignet cassé : que regarder ?
 ~ Lire les clichés d’une fracture du radius distal : quels éléments ?
+~ Fracture de l’extrémité inférieure du radius : que préciser sur les clichés ?
 
 @ r61-v70-363-01
 = Fracture du massif trochantérien : quel signe cutané retardé ? ⇒ Ecchymose de hanche
@@ -7719,6 +7775,7 @@ x On attend une semaine pour opérer ⇄ On opère si possible dans les 48 heure
 = Quels éléments devant une fracture font suspecter une maltraitance ? ⇒ Fracture chez un nourrisson qui ne marche pas ; Fractures d’âges différents ; Fracture métaphysaire en coin ; Fracture costale postérieure ; Retard de consultation
 ~ Fracture d’un enfant : quand suspecter des coups ?
 ~ Maltraitance : quels éléments d’une fracture alertent ?
+~ Traumatologie pédiatrique : quels éléments font douter du caractère accidentel ?
 
 @ lot-364-07
 = Imagerie devant une fracture de l’enfant : vrai ou faux ? ⇒ Deux incidences orthogonales, articulations sus et sous-jacentes
@@ -7743,6 +7800,7 @@ x On attend une semaine pour opérer ⇄ On opère si possible dans les 48 heure
 = Quels éléments du diagnostic d’une fracture de cheville de l’adolescent ? ⇒ Radiographies de face et de profil ; Incidence de la mortaise ; Scanner pour une fracture triplane ; Palpation du cartilage de croissance fibulaire
 ~ Cheville d’un ado : comment ne pas rater une fracture ?
 ~ Adolescent, cheville gonflée : que palper, que demander ?
+~ Traumatisme de cheville à 13 ans : quels examens cliniques et radiologiques ?
 
 @ r61-frenf-b-pec1
 = Fracture de l’enfant : traitement le plus fréquent ? ⇒ Orthopédique
@@ -7829,6 +7887,7 @@ x Elle se surveille sans radiographie ⇄ Elle peut se déplacer sous plâtre
 ~ Cartilage de croissance de la cheville abîmé : que surveiller ?
 ~ Fracture du cartilage de conjugaison : quelle séquelle à distance ?
 - Hallux valgus / Scoliose idiopathique
+~ Décollement épiphysaire tibial distal guéri : quelle complication de croissance ?
 
 @ r61-frenf-u-chev
 = Traumatisme de cheville de l’enfant : vrai ou faux ? ⇒ Face rotation interne, scanner si doute
@@ -8154,6 +8213,7 @@ x Un plâtre serré soulage la douleur ⇄ Une douleur sous plâtre fait ouvrir 
 ~ Plâtre, mollet douloureux et {37,8-38,2} °C : que faire ?
 ~ Phlébite sous plâtre suspectée : quelle conduite ?
 - Massage du mollet / Attente du retrait du plâtre
+~ Immobilisation du membre inférieur, mollet tendu : quelle démarche ?
 
 @ r61-plat-d-cons1
 = Plâtre : consignes au patient ? ⇒ Surélever le membre ; Ne pas mouiller le plâtre ; Consulter si fourmillements
@@ -8182,6 +8242,7 @@ x Un plâtre serré soulage la douleur ⇄ Une douleur sous plâtre fait ouvrir 
 = Sous plâtre : signes faisant craindre un syndrome des loges ? ⇒ Douleur croissante malgré antalgiques ; Douleur à l’étirement passif ; Paresthésies
 ~ Plâtre : quels signes font craindre une loge sous pression ?
 ~ Plâtré : quand redouter un syndrome des loges ?
+~ Avant-bras plâtré hier : quels signes imposent d’ouvrir le plâtre ?
 
 @ r61-plat-j-dep1
 = Douleur sous plâtre avec doute sur une compression : premier geste ? ⇒ Fendre ou retirer le plâtre
@@ -8602,6 +8663,7 @@ x Une source inconnue interdit le traitement ⇄ Un traitement reste possible si
 ~ Du sang tombe sur une peau intacte : est-ce un AES ?
 ~ Goutte de sang sur une main sans plaie : faut-il la déclarer comme AES ?
 - Oui, à déclarer sous 48 heures / Oui, si le sang est frais
+~ Éclaboussure sanguine sur un avant-bras intact : protocole AES à déclencher ?
 
 @ r61-aes-t3-vhc1
 = Piqûre percutanée avec du sang VHC positif : risque moyen de transmission ? ⇒ Environ 1 à 2 %
@@ -8706,6 +8768,7 @@ x Une source inconnue interdit le traitement ⇄ Un traitement reste possible si
 ~ Piqûre et VIH : jusqu’à quand commencer le traitement ?
 ~ Traitement post-exposition au VIH : quelle limite de temps ?
 - 12 heures / 5 jours
+~ Prophylaxie post-exposition au VIH : après combien d’heures est-elle inutile ?
 
 @ r61-aes-z-hb1
 = Sérovaccination VHB après AES : vrai ou faux ? ⇒ Vrai
@@ -9535,30 +9598,35 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Sur quoi classe-t-on une disjonction acromio-claviculaire ?
 ~ Luxation acromio-claviculaire : comment en juger le stade ?
 - Selon le nerf atteint / Selon le mécanisme du choc / Selon le sport pratiqué
+~ Chute sur le moignon, clavicule saillante : sur quel critère classer la lésion ?
 
 @ r61-app-u3-epi1
 = Appendicite aiguë : âge du pic de fréquence ? ⇒ Entre 10 et 20 ans
 ~ À quel âge l’appendicite est-elle la plus fréquente ?
 ~ Appendicite : quelle tranche d’âge est la plus touchée ?
 - Entre 25 et 35 ans / Avant 5 ans / Entre 55 et 65 ans
+~ Épidémiologie de l’inflammation appendiculaire : quelle période de la vie ?
 
 @ lot-358-06
 = Quel argument biologique précoce oriente vers une pancréatite biliaire ? ⇒ ALAT > 3N précoces
 ~ Pancréatite aiguë : quel dosage évoque un calcul ?
 ~ Quelle enzyme élevée tôt fait penser à une origine lithiasique ?
 - LDH élevée / Calcémie basse / Amylase urinaire élevée
+~ Bilan hépatique d’entrée d’une pancréatite : quelle anomalie accuse un calcul ?
 
 @ r61-panc-d3-bil1
 = Pancréatite aiguë : argument biologique d’origine biliaire ? ⇒ ALAT > 3 N dans les 48 h
 ~ Pancréatite : quel résultat sanguin précoce oriente vers un calcul ?
 ~ Quel seuil d’ALAT évoque une pancréatite lithiasique ?
 - Calcémie supérieure à 3 mmol/L / Gamma-GT normales / Leucocytes > 15 G/L
+~ Transaminases et pancréatite : quel seuil oriente vers la lithiase ?
 
 @ r61-panq-q3-peur1
 = Attaque de panique : crainte typique exprimée pendant la crise ? ⇒ Perdre le contrôle
 ~ Que redoute le patient pendant une attaque de panique ?
 ~ Quelle peur accompagne typiquement une crise de panique ?
 - Grossir / Être contaminé / Être jugé par le jury
+~ Pensée catastrophique lors d’une crise d’angoisse : laquelle est typique ?
 
 @ r61-panc-z2-oh1
 = Pancréatite aiguë alcoolique : terrain habituel ? ⇒ Pancréatite chronique sous-jacente

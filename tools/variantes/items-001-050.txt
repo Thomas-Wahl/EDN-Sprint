@@ -17,6 +17,7 @@
 = Communication adaptée avec le patient : bonnes pratiques ? ⇒ Langage clair sans jargon ; S’asseoir à sa hauteur ; Environnement calme
 ~ Parler avec un patient : quelles bonnes habitudes ?
 ~ Consultation : comment se faire bien comprendre ?
+~ Entretien médical : quelles attitudes facilitent la compréhension ?
 
 @ r61-rmm-a-cor1
 = Bonne relation médecin-malade : effets démontrés ? ⇒ Meilleure mémorisation de l’information ; Moins de plaintes ; Meilleur équilibre glycémique
@@ -58,6 +59,7 @@
 = Comment prendre en compte les représentations et attentes du patient ? ⇒ Questions ouvertes sur ses représentations ; Recherche de ses attentes de consultation ; Prise en compte de ses valeurs ; Reformulation
 ~ Faire exprimer ses croyances au patient : par quels moyens ?
 ~ Comment tenir compte de ce que le patient pense et attend ?
+~ Approche centrée sur le patient : comment explorer son point de vue ?
 
 @ lot-003-18
 = Quelles technologies de l’information aident à la décision clinique ? ⇒ Logiciel d’aide à la prescription avec alertes ; Dossier médical partagé ; Téléexpertise ; Calculateur de score en ligne
@@ -219,6 +221,7 @@
 = Indications de l’hygiène des mains (OMS) ? ⇒ Avant de toucher le patient ; Avant un geste aseptique ; Après contact avec l’environnement du patient
 ~ À quels moments se frictionner les mains selon l’OMS ?
 ~ Soins : quand l’hygiène des mains est-elle indiquée ?
+~ Hygiène des mains : quelles situations du soin sont visées par l’OMS ?
 
 @ r61-qs-a-min1
 = Prévention des IAS : rôle du ministère de la santé ? ⇒ Programme national de prévention
@@ -240,17 +243,20 @@
 = Règles d’utilisation des antiseptiques ? ⇒ Respecter le temps de contact ; Dater le flacon à l’ouverture ; Garder la même gamme de produits
 ~ Bien utiliser un antiseptique : quelles règles ?
 ~ Antiseptique avant un geste : que faut-il respecter ?
+~ Povidone iodée ou chlorhexidine : quelles consignes d’emploi ?
 
 @ r61-qs-asepsie
 = Définition de l’asepsie ? ⇒ Empêcher l’apport de germes
 ~ Que signifie travailler en asepsie ?
 ~ Asepsie : quel est le principe ?
 - Traiter une infection déclarée / Isoler un patient contagieux
+~ Bloc opératoire et asepsie : quel objectif poursuit-on ?
 
 @ r61-qs-culture
 = Composantes d’une culture de sécurité ? ⇒ Signalement des événements encouragé ; Approche non punitive de l’erreur ; Communication structurée en équipe
 ~ Équipe attentive à la sécurité : à quoi la reconnaît-on ?
 ~ Culture de sécurité dans un service : quels piliers ?
+~ Culture de sécurité : quels comportements d’équipe la traduisent ?
 
 @ r61-qs-d-sha1
 = Mains visiblement souillées : technique d’hygiène des mains ? ⇒ Lavage au savon doux
@@ -268,6 +274,7 @@
 = Certification périodique des médecins : composantes ? ⇒ Actualiser ses connaissances ; Améliorer la relation avec les patients ; Prendre soin de sa santé
 ~ Que contient la certification périodique d’un médecin ?
 ~ Certification périodique : quels objectifs pour le médecin ?
+~ Loi sur la certification périodique : quelles obligations pour un praticien ?
 
 @ r61-qs-demarche
 = Range chaque caractère : assurance qualité ou amélioration continue ? ⇒ Assurance : garantir un niveau ; amélioration : progresser par cycles
@@ -291,11 +298,13 @@
 ~ Tous les combien un soignant doit-il valider son DPC ?
 ~ DPC : sur quelle période court l’obligation ?
 - Tous les 5 ans / Tous les 2 ans
+~ Développement professionnel continu : quelle périodicité légale ?
 
 @ r61-qs-e3-dim1
 = Qualité des soins : dimensions ? ⇒ Sécurité ; Efficience ; Accessibilité
 ~ Sur quelles dimensions juge-t-on la qualité des soins ?
 ~ De quoi est faite la qualité des soins ?
+~ Évaluer un établissement : quels critères de qualité examiner ?
 
 @ r61-qs-e3-epp1
 = Méthode d’évaluation des pratiques et exemple : appariez. ⇒ Appariement
@@ -339,6 +348,7 @@
 = Mesures de prévention des infections liées aux cathéters ? ⇒ Retrait dès qu’il est inutile ; Chlorhexidine alcoolique 2 % ; Pansement transparent
 ~ Éviter l’infection d’un cathéter : quels gestes ?
 ~ Voie veineuse posée : comment prévenir son infection ?
+~ Cathéter veineux périphérique : quelles précautions limitent la colonisation bactérienne ?
 
 @ r61-qs-l-eva1
 = Principes d’évaluation en santé ? ⇒ Données objectives ; Expertise sans conflit d’intérêts ; Publication des résultats
@@ -359,6 +369,7 @@
 = Mesures associées aux précautions complémentaires ? ⇒ Chambre individuelle ; Signalisation dans le dossier ; Matériel dédié ; Information du service receveur
 ~ Patient en isolement : quelles mesures d’organisation ?
 ~ Précautions complémentaires : que prévoir autour du patient ?
+~ Patient porteur d’une bactérie multirésistante : quelle organisation dans le service ?
 
 @ r61-qs-n-ant1
 = Antisepsie avant geste invasif sur peau saine : produit recommandé ? ⇒ Solution alcoolique
@@ -443,6 +454,7 @@ x Un laboratoire choisit les sujets ⇄ Les participants choisissent les sujets
 = Composantes de la définition OMS de la qualité des soins ? ⇒ Meilleur résultat en termes de santé ; Conforme à l’état actuel de la science ; Moindre risque iatrogène ; Plus grande satisfaction du patient
 ~ Selon l’OMS, qu’apportent des soins de qualité ?
 ~ Soins de qualité d’après l’OMS : quels éléments de la définition ?
+~ OMS et qualité des soins : quels mots-clés figurent dans la définition ?
 
 @ r61-qs-r-dpc1
 = DPC : vrai ou faux ? ⇒ Évaluer
@@ -478,11 +490,13 @@ x Les gants dispensent de se frotter les mains ⇄ On se frotte les mains après
 ~ Que cherche-t-on en travaillant la sécurité du patient ?
 ~ Sécurité du patient : quel est le but ?
 - Trouver le responsable d’une erreur / Réduire le coût des soins
+~ Gestion des risques à l’hôpital : quelle finalité pour le malade ?
 
 @ r61-qs-signalement
 = IAS à signaler à l’ARS et au CPias ? ⇒ Décès lié à une IAS ; Cas groupés ; Portage d’une entérobactérie à carbapénémase
 ~ Quelles infections liées aux soins faut-il déclarer ?
 ~ Signalement externe d’une IAS : dans quels cas ?
+~ Infection nosocomiale : quelles situations imposent un signalement aux autorités ?
 
 @ r61-qs-u2-ats1
 = Utilisation des antiseptiques : vrai ou faux ? ⇒ Vrai/Faux
@@ -531,6 +545,7 @@ x Les gants dispensent de se frotter les mains ⇄ On se frotte les mains après
 ~ OMS : quels actes recevoir pour parler de soins de qualité ?
 ~ Que doit garantir à chaque patient un soin de qualité (OMS) ?
 - Actes réalisés le plus vite possible / Actes les plus récents
+~ Soins de qualité selon l’OMS : quels actes chaque malade doit-il obtenir ?
 
 @ r61-qs-w2-sig1
 = Signalement externe des infections associées aux soins : vrai ou faux ? ⇒ Vrai/Faux
@@ -2369,6 +2384,7 @@ x Le CCNE vote les lois ⇄ Le Parlement vote les lois
 = Mesures de prévention des violences envers les soignants ? ⇒ Informer sur le délai d’attente ; Techniques de désescalade verbale ; Déclarer à l’ONVS ; Porter plainte
 ~ Éviter l’agression d’un soignant : que mettre en place ?
 ~ Soignants menacés : quelles mesures prendre ?
+~ Patient qui s’énerve à l’accueil : quelles mesures limitent le passage à l’acte ?
 
 @ r61-vio-conflit2
 = Situations favorisant les violences dans la relation de soin ? ⇒ Attente prolongée sans information ; Refus d’un arrêt de travail ; Douleur non soulagée ; Intoxication alcoolique
@@ -2407,6 +2423,7 @@ x Le CCNE vote les lois ⇄ Le Parlement vote les lois
 = Formes de violence reconnues ? ⇒ Psychologique ; Économique ; Négligence ; Sexuelle
 ~ Sans coups ni blessures, quelles violences existent aussi ?
 ~ Quelles conduites sont reconnues comme des violences ?
+~ Violences : quels types faut-il connaître au-delà des coups ?
 
 @ r61-vio-instit
 = Exemples de violences institutionnelles ou systémiques ? ⇒ Coucher imposé à 18 heures par organisation ; Refus de soins à un bénéficiaire de l’AME ; Douleur sous-estimée selon l’origine ; Remarques sur le poids
@@ -2552,6 +2569,7 @@ x Un homme victime relève d’une autre loi ⇄ Un homme peut aussi être victi
 ~ Fillette excisée vue en consultation : peut-on alerter les autorités ?
 ~ Mutilation sexuelle d’une mineure : la loi autorise-t-elle le signalement ?
 - Seulement si la mineure le demande / Seulement sur réquisition
+~ Excision découverte chez une enfant : l’alerte aux autorités est-elle permise au soignant ?
 
 @ r61-vio-types
 = Associe chaque situation au type de violence interpersonnelle ⇒ Harcèlement d’un élève : violence scolaire
@@ -3019,6 +3037,7 @@ x Le médecin doit prouver les faits ⇄ Le médecin rapporte ce qu’il voit et
 = Soumission chimique suspectée : prélèvements utiles ? ⇒ Sang au plus tôt ; Urines au plus tôt ; Cheveux en différé
 ~ On a peut-être drogué la victime : que prélever ?
 ~ Drogue du violeur : quels prélèvements demander ?
+~ Amnésie après une soirée : quels échantillons biologiques conserver ?
 
 @ r61-vsx-b-leg1
 = Viol sur mineur : délai de prescription de l’action publique ? ⇒ 30 ans après la majorité
@@ -3262,6 +3281,7 @@ x Se laver avant l’examen facilite les prélèvements ⇄ Mieux vaut ne pas se
 = Risques médicaux à prévenir en urgence après un viol ? ⇒ Grossesse ; Infection par le VIH ; Hépatite B ; Risque suicidaire
 ~ Après un viol, quels dangers prévenir tout de suite ?
 ~ Viol : quelles conséquences médicales éviter ?
+~ Agression sexuelle hier soir : quelles complications anticiper aux urgences ?
 
 @ r61-vsx-s-def1
 = Pénétration d’un majeur sur un mineur de {13-14} ans, écart d’âge de {6-12} ans : qualification ? ⇒ Viol
@@ -3472,6 +3492,7 @@ x Le certificat qualifie les faits de viol ⇄ Le certificat décrit sans qualif
 ~ Viol et VIH : en combien de temps donner le traitement ?
 ~ Après un viol, quand la trithérapie agit-elle le mieux ?
 - Dans la semaine / Après la sérologie de contrôle
+~ Traitement post-exposition après un rapport imposé : quel délai optimal ?
 
 # --- item 13 ---
 
@@ -3486,11 +3507,13 @@ x Le certificat qualifie les faits de viol ⇄ Le certificat décrit sans qualif
 = Critères cliniques de la mort encéphalique ? ⇒ Absence totale de conscience ; Abolition des réflexes du tronc cérébral ; Absence de ventilation spontanée
 ~ Mort cérébrale : que constate-t-on à l’examen ?
 ~ Quels signes cliniques signent la mort encéphalique ?
+~ Avant l’EEG ou l’angioscanner de confirmation, quels signes de mort encéphalique ?
 
 @ r61-cert-a3-oml1
 = Obstacle médico-légal coché : conséquences ? ⇒ Corps à disposition de la justice ; Pas de soins de conservation ; Autopsie médico-légale possible
 ~ Certificat de décès avec obstacle médico-légal : que se passe-t-il ?
 ~ Cocher l’obstacle médico-légal : quelles suites ?
+~ Décès suspect signalé au parquet : quelles conséquences pratiques ?
 
 @ r61-cert-autopsies
 = Associe chaque autopsie à sa caractéristique. ⇒ Médico-légale : judiciaire, sans opposition possible ; médicale : scientifique, sauf refus
@@ -3514,6 +3537,7 @@ x Le certificat qualifie les faits de viol ⇄ Le certificat décrit sans qualif
 = Certificats médicaux à refuser ? ⇒ Certificat de virginité ; Absence scolaire de courte durée ; Sortie scolaire
 ~ Quels certificats un médecin doit-il refuser ?
 ~ Certificat inutile ou interdit : lesquels ?
+~ Demandes abusives de certificats : lesquelles décliner ?
 
 @ r61-cert-deces-regles
 = Règles de rédaction du certificat de décès ? ⇒ Examen du corps préalable ; Volet médical anonyme ; Case d’obstacle médico-légal
@@ -3525,6 +3549,7 @@ x Le certificat qualifie les faits de viol ⇄ Le certificat décrit sans qualif
 = Signes positifs de la mort ? ⇒ Lividités cadavériques ; Rigidité cadavérique ; Refroidissement du corps
 ~ Mort certaine : quels signes le prouvent ?
 ~ Quels signes apparaissent sur un corps après le décès ?
+~ Examen d’un corps avant le certificat de décès : quels signes tardifs constater ?
 
 @ r61-cert-e-oml1
 = Obstacle médico-légal coché : qui décide de la suite ? ⇒ Procureur de la République
@@ -3536,6 +3561,7 @@ x Le certificat qualifie les faits de viol ⇄ Le certificat décrit sans qualif
 = Victime de violences conjugales : retentissement psychique ? ⇒ Stress post-traumatique ; Conduites addictives ; Risque suicidaire
 ~ Coups répétés dans le couple : quelles séquelles mentales ?
 ~ Quel retentissement psychique chez une femme battue ?
+~ Femme sous emprise et battue : quels troubles psychiques dépister ?
 
 @ r61-cert-f-obl1
 = Certificat interdit depuis la loi du 24 août 2021 ? ⇒ Virginité
@@ -3567,6 +3593,7 @@ x Un certificat peut être antidaté ⇄ Un certificat n’est jamais antidaté
 = Obstacle médico-légal coché : actes alors suspendus ? ⇒ Soins de conservation ; Crémation ; Prélèvements d’organes sans accord du procureur
 ~ Obstacle médico-légal : qu’est-ce qui devient impossible sans la justice ?
 ~ Décès avec obstacle médico-légal : quels actes attendent ?
+~ Enquête judiciaire après un décès : quelles opérations sont bloquées ?
 
 @ r61-cert-g3-sig1
 = Signalement judiciaire d’une maltraitance par un médecin : destinataire ? ⇒ Procureur de la République
@@ -3706,6 +3733,7 @@ x La grossesse protège des coups ⇄ La grossesse est une période à risque
 = Retentissement psychologique des violences conjugales ? ⇒ Trouble de stress post-traumatique ; Dépression ; Risque suicidaire
 ~ Vivre sous les coups d’un conjoint : quels troubles mentaux ?
 ~ Santé mentale d’une victime du conjoint : que rechercher ?
+~ Certificat pour violences conjugales : quel préjudice psychique décrire ?
 
 @ r61-cert-s2-me1
 = Constat de mort encéphalique : vrai ou faux ? ⇒ Vrai/Faux
@@ -3718,6 +3746,7 @@ x La grossesse protège des coups ⇄ La grossesse est une période à risque
 ~ En consultation, quelle attitude du mari doit alerter ?
 ~ Quel comportement du partenaire fait suspecter des violences ?
 - Pose des questions sur le traitement / Arrive en retard
+~ Couple reçu en consultation : quelle conduite du partenaire est suspecte ?
 
 @ r61-cert-signalement-vc
 = Signalement possible sans l’accord de la victime ou accord nécessaire ? ⇒ Sans accord : mineur, personne vulnérable, danger immédiat avec emprise ; sinon accord
@@ -3729,6 +3758,7 @@ x La grossesse protège des coups ⇄ La grossesse est une période à risque
 ~ Taches violettes du cadavre : quand ne bougent-elles plus ?
 ~ Après combien d’heures les lividités sont-elles fixées ?
 - Environ 24 à 48 minutes / Environ 2 semaines
+~ Corps retourné après le décès : dès quel délai les lividités restent-elles en place ?
 
 @ r61-cert-u2-obl1
 = Certificats médicaux prévus par les textes (obligatoires) ? ⇒ Certificat de décès ; Certificat de maladie professionnelle ; Certificats de santé de l’enfant ; Certificat pour mesure de protection juridique
@@ -3765,6 +3795,7 @@ x Le mari peut servir d’interprète ⇄ Un interprète neutre est préférable
 = Particularités des violences conjugales ? ⇒ Mécanisme d’emprise ; Aggravation pendant la grossesse ; Violences économiques
 ~ Violences dans le couple : qu’ont-elles de propre ?
 ~ Qu’est-ce qui distingue les violences conjugales des autres ?
+~ Violences au sein du couple : quelles spécificités ?
 
 @ r61-cert-vc-reperage
 = Signes devant faire rechercher des violences conjugales ? ⇒ Lésions d’âges différents ; Conjoint répondant à la place de la patiente ; Troubles anxio-dépressifs
@@ -4725,6 +4756,7 @@ x Un oncle peut signer seul ⇄ Il faut un titulaire de l’autorité parentale
 = Branches de la Sécurité sociale ? ⇒ Branche maladie ; Branche famille ; Branche vieillesse
 ~ Sécu : quelles sont ses branches ?
 ~ Comment la Sécurité sociale est-elle découpée ?
+~ Organisation de la Sécurité sociale : quels risques couvrent ses branches ?
 
 @ lot-019-08
 = Associez chaque population à son régime de Sécurité sociale. ⇒ Exploitant agricole → MSA
@@ -4907,6 +4939,7 @@ x Financement par les seules mutuelles ⇄ Financement par cotisations et CSG
 = Conditions pour qu’un facteur soit un facteur de confusion ? ⇒ Associé à l’exposition ; Facteur de risque de la maladie ; Non situé sur le chemin causal
 ~ Facteur de confusion : quelles sont ses trois conditions ?
 ~ Quand un tiers facteur brouille-t-il une association ?
+~ Café, tabac et cancer du poumon : quels critères font du tabac un confondant ?
 
 @ r61-rech-d-grade1
 = Grade A des recommandations HAS : signification ? ⇒ Preuve scientifique établie
@@ -4967,6 +5000,7 @@ x Financement par les seules mutuelles ⇄ Financement par cotisations et CSG
 = Prérequis d’un essai médicamenteux de catégorie 1 ? ⇒ Avis favorable d’un CPP ; Autorisation de l’ANSM ; Consentement écrit
 ~ Tester un nouveau médicament chez l’humain : quelles autorisations ?
 ~ Essai de médicament : que faut-il avant de commencer ?
+~ Loi Jardé, recherche interventionnelle à risque : quelles conditions préalables ?
 
 @ r61-rech-k3-info1
 = Recherche clinique : bonnes pratiques d’usage des données ? ⇒ Données pseudonymisées ; Traçabilité des modifications ; Hébergeur certifié de données de santé
@@ -5195,6 +5229,7 @@ x Financement par les seules mutuelles ⇄ Financement par cotisations et CSG
 = Critères pour définir une priorité de santé publique ? ⇒ Coût socio-économique ; Inégalités de santé associées ; Interventions efficaces disponibles
 ~ Choisir une priorité de santé publique : selon quels critères ?
 ~ Pourquoi un problème de santé devient-il prioritaire ?
+~ Hiérarchiser les problèmes de santé d’une population : sur quels critères ?
 
 @ r61-msp-criteres
 = Critères pour définir une priorité de santé publique ? ⇒ Fréquence du problème ; Gravité et années de vie perdues ; Existence d’interventions efficaces
@@ -5230,6 +5265,7 @@ x Financement par les seules mutuelles ⇄ Financement par cotisations et CSG
 = Problème de santé publique prioritaire : critères ? ⇒ Prévalence et incidence ; Coût socio-économique ; Inégalités de santé associées
 ~ Qu’est-ce qui rend un problème de santé prioritaire ?
 ~ Santé publique : quels éléments pèsent dans le choix des priorités ?
+~ Plan national de santé : qu’est-ce qui justifie de cibler une maladie ?
 
 @ r61-msp-priorites
 = Problèmes de santé publique prioritaires en France ? ⇒ Tabagisme ; Consommation d’alcool ; Santé mentale et suicide
@@ -5276,6 +5312,7 @@ x Financement par les seules mutuelles ⇄ Financement par cotisations et CSG
 ~ Un décès est dit prématuré avant quel âge ?
 ~ Mortalité prématurée : quelle limite d’âge en France ?
 - 75 ans / 50 ans
+~ Indicateurs de santé : avant quel anniversaire un décès compte-t-il comme prématuré ?
 
 @ r61-msp-v-evsi
 = Nombre moyen d’années vécues sans limitation d’activité ? ⇒ Espérance de vie sans incapacité
@@ -5499,6 +5536,7 @@ x Les accidents tuent plus que les cancers ⇄ Les cancers tuent plus que les ac
 ~ Coup sur le ventre à 30 SA, tout va bien : que faire ?
 ~ Chute sur le ventre au 7e mois, aucun signe : quelle conduite ?
 - Scanner abdominal d’emblée / Césarienne d’urgence
+~ Accident de voiture bénin au 3e trimestre : quelle surveillance proposer ?
 
 @ r61-gn-cholestase
 = Associe chaque signe d’alerte à la complication évoquée. ⇒ Cholestase, prééclampsie, rupture des membranes, hyperémèse
@@ -5509,6 +5547,7 @@ x Les accidents tuent plus que les cancers ⇄ Les cancers tuent plus que les ac
 = Durée du congé maternité pour un premier enfant ? ⇒ 16 semaines
 ~ Premier enfant : combien de semaines de congé maternité ?
 ~ Congé maternité d’un premier bébé : quelle durée totale ?
+~ Grossesse unique, aucun enfant à charge : quelle durée d’arrêt légal ?
 
 @ r61-gn-d-alert1
 = Prurit palmoplantaire nocturne au 3e trimestre : dosage à demander ? ⇒ Acides biliaires
@@ -5526,6 +5565,7 @@ x Les accidents tuent plus que les cancers ⇄ Les cancers tuent plus que les ac
 = Facteurs de risque justifiant un dépistage du diabète gestationnel ? ⇒ IMC à 29 ; Antécédent de macrosomie ; Mère diabétique de type 2
 ~ Diabète gestationnel : chez qui le chercher ?
 ~ Quelles femmes enceintes passent une glycémie dès le début ?
+~ Début de grossesse : quels profils font doser la glycémie à jeun ?
 
 @ r61-gn-e-decl1
 = Déclaration de grossesse : adressée à quel organisme ? ⇒ Assurance maladie et CAF
@@ -5631,6 +5671,7 @@ x Le VIH est dépisté sans en parler ⇄ Le VIH est proposé avec accord
 = Outils de la dimension psychosociale du suivi de grossesse ? ⇒ Entretien prénatal précoce ; Repérage des violences ; Entretien postnatal précoce
 ~ Grossesse : comment explore-t-on la vie psychique et sociale ?
 ~ Vulnérabilité psychosociale pendant la grossesse : comment la dépister ?
+~ Suivi de grossesse : quels temps ou outils explorent le contexte de vie ?
 
 @ r61-gn-q-maux1
 = AINS pendant la grossesse : terme à partir duquel ils sont contre-indiqués ? ⇒ 24 SA
@@ -5958,6 +5999,7 @@ x Une échographie normale exclut toute malformation ⇄ Une échographie normal
 = Menace d’accouchement prématuré : examens du bilan ? ⇒ Échographie du col ; ECBU ; Prélèvement vaginal
 ~ Contractions avant terme : quels examens demander ?
 ~ MAP : par quels examens l’explorer ?
+~ Contractions à 29 SA : quelles explorations pour le pronostic et la cause ?
 
 @ r61-cg-b-pe2
 = Prééclampsie : protéinurie massive en 2020 ? ⇒ Plus critère de sévérité
@@ -6008,12 +6050,14 @@ x Une échographie normale exclut toute malformation ⇄ Une échographie normal
 = GEU : critères permettant le méthotrexate ? ⇒ β-hCG < 5 000 UI/L ; Hématosalpinx < 4 cm ; Patiente compliante
 ~ GEU : quand peut-on éviter l’opération ?
 ~ Méthotrexate dans une GEU : pour quelles patientes ?
+~ GEU pauci-symptomatique : quels éléments autorisent le traitement médical ?
 
 @ r61-cg-h3-geu2
 = GEU avec patiente instable : traitement ? ⇒ Chirurgie en urgence (salpingectomie)
 ~ GEU et tension effondrée : que faire ?
 ~ GEU rompue : quel traitement sans délai ?
 - Transfusion et contrôle à 48 h / Embolisation programmée
+~ Hémopéritoine sur grossesse tubaire : quelle décision thérapeutique ?
 
 @ r61-cg-h3-map1b
 = Prévention de la prématurité : mesures ? ⇒ Arrêt du tabac ; Progestérone vaginale si col ≤ 25 mm ; Cerclage selon les antécédents
@@ -6036,6 +6080,7 @@ x Une échographie normale exclut toute malformation ⇄ Une échographie normal
 = Fièvre pendant la grossesse : bilan et conduite ? ⇒ Hémocultures à la recherche de Listeria ; Rythme cardiaque fœtal ; Amoxicilline si fièvre sans point d’appel
 ~ Enceinte et fébrile : que faire ?
 ~ 38,5 °C pendant la grossesse : quels examens, quel traitement ?
+~ Fièvre inexpliquée au 2e trimestre : quelle prise en charge initiale ?
 
 @ r61-cg-i3-pes1
 = Prééclampsie sévère : critères de sévérité ? ⇒ Douleur épigastrique en barre ; Troubles visuels ; Oligurie
@@ -6153,6 +6198,7 @@ x Une échographie normale exclut toute malformation ⇄ Une échographie normal
 = Menace d’accouchement prématuré : bilan initial ? ⇒ Enregistrement cardiotocographique ; Mesure échographique du col ; ECBU ; Prélèvement vaginal
 ~ Contractions à {28-33} SA : quel bilan en urgence ?
 ~ Que demander à l’arrivée d’une femme en MAP ?
+~ Admission pour contractions régulières à 31 SA : quelles explorations d’emblée ?
 
 @ r61-cg-ov4-cort1
 = {32-33} SA, contractions régulières, col à {12-18} mm : traitement à visée fœtale ? ⇒ Bétaméthasone
@@ -6334,6 +6380,7 @@ x Une échographie normale exclut toute malformation ⇄ Une échographie normal
 = Après une prééclampsie : bilan à distance ? ⇒ Recherche d’HTA chronique ; Protéinurie ; Anticorps antiphospholipides
 ~ Trois mois après une prééclampsie : que chercher ?
 ~ Prééclampsie passée : quel bilan plus tard ?
+~ Consultation à 3 mois d’une grossesse compliquée de prééclampsie : quels examens ?
 
 @ r61-v70-024-01
 = Placenta prævia recouvrant à 37 SA : mode d’accouchement ? ⇒ Césarienne programmée
@@ -6449,6 +6496,7 @@ x Une échographie normale exclut toute malformation ⇄ Une échographie normal
 = Grossesse extra-utérine : terrains favorisants ? ⇒ Grossesse sous DIU ; Tabagisme ; Chirurgie tubaire
 ~ Qu’est-ce qui favorise une grossesse dans la trompe ?
 ~ GEU : quels antécédents chercher ?
+~ Nidation hors de l’utérus : quels éléments du dossier y prédisposent ?
 
 @ r61-gu-antid
 = Prévention chez une patiente Rhésus négatif traitée pour GEU ? ⇒ Immunoglobulines anti-D
@@ -6480,6 +6528,7 @@ x Une échographie normale exclut toute malformation ⇄ Une échographie normal
 ~ Grossesse bien placée : comment l’hCG évolue-t-elle au début ?
 ~ Deux dosages d’hCG à deux jours d’écart : que voit-on si la grossesse évolue bien ?
 - Triplement en 5 jours / Hausse de 10 % en 48 heures
+~ Début de grossesse normale : quel rythme de croissance pour l’hCG ?
 
 @ r61-gu-clin
 = Triade évocatrice de GEU ? ⇒ Retard de règles ; Douleur pelvienne latéralisée ; Métrorragies peu abondantes noirâtres
@@ -6751,6 +6800,7 @@ x On l’utilise si la trompe est rompue ⇄ Une rupture impose la chirurgie
 ~ hCG à {2 000|2 500|3 000} UI/L : que doit montrer l’échographie dans l’utérus ?
 ~ Grossesse débutante bien placée : quelle première image par voie vaginale ?
 - Colonne vertébrale fœtale / Deux ovaires multifolliculaires
+~ hCG à 3 000 UI/L, grossesse intra-utérine : que voit la sonde endovaginale ?
 
 @ r61-gu-seuil
 = hCG au-delà de laquelle un sac intra-utérin devrait être vu ? ⇒ 1 500 UI/L
@@ -7268,6 +7318,7 @@ x Une échographie normale élimine la GEU ⇄ Une échographie normale n’éli
 ~ Appendicite en fin de grossesse : où a-t-elle mal ?
 ~ L’utérus pousse l’appendice : où se situe la douleur ?
 - Épaule gauche / Creux épigastrique uniquement
+~ Appendice refoulé par un utérus de 34 SA : quel siège douloureux ?
 
 @ r61-dage-d3-hrp1
 = Hématome rétroplacentaire : signes ? ⇒ Douleur en coup de poignard ; Utérus de bois ; Anomalies du rythme cardiaque fœtal
@@ -7994,6 +8045,7 @@ x L’aspirine est donnée en urgence ⇄ L’aspirine est contre-indiquée
 = Quels effets une exposition professionnelle peut-elle avoir sur la grossesse ? ⇒ Fausse couche ; Malformation ; Accouchement prématuré ; Retard de croissance intra-utérin ; Troubles du neurodéveloppement
 ~ Travail et grossesse : que risque le bébé ?
 ~ Exposition au travail d’une femme enceinte : quelles conséquences ?
+~ Solvants, station debout, rayonnements : que craindre pour la grossesse ?
 
 @ r61-rpro-interdits
 = Limite de dose pour l’enfant à naître d’une travailleuse exposée aux rayonnements ? ⇒ 1 mSv jusqu’à la naissance
@@ -8315,6 +8367,7 @@ x Une manipulatrice radio est licenciée ⇄ Une manipulatrice radio change de p
 = Détresse respiratoire du nouveau-né : causes possibles ? ⇒ Inhalation méconiale ; Hernie diaphragmatique ; Cardiopathie
 ~ Un nouveau-né respire mal : quelles causes envisager ?
 ~ Pourquoi un nouveau-né peut-il être en détresse respiratoire ?
+~ Polypnée et geignement en salle de naissance : quelles étiologies ?
 
 @ r61-prem-g-rci1
 = Antécédent de prééclampsie sévère avec RCIU : prévention à la grossesse suivante ? ⇒ Aspirine avant 16 SA
@@ -8366,12 +8419,14 @@ x Une manipulatrice radio est licenciée ⇄ Une manipulatrice radio change de p
 ~ Col trop court au {5|6}e mois, sans douleur : que donner ?
 ~ Échographie : col à {15-24} mm sans contraction. Quel traitement ?
 - Ocytocine / Antispasmodique au besoin
+~ Longueur cervicale à 18 mm à 21 SA : quelle molécule proposer ?
 
 @ r61-prem-t3-rciu1
 = RCIU : définition par rapport au petit poids pour l’âge gestationnel ? ⇒ PAG avec arguments de restriction
 ~ Petit à la naissance ou arrêté de grandir : quand dit-on RCIU ?
 ~ Un fœtus sous le 10e percentile : que faut-il de plus pour un RCIU ?
 - Taille de la mère sous 1,55 m / Tout jumeau, par définition
+~ Différence entre fœtus constitutionnellement petit et RCIU : comment le définir ?
 
 @ r61-prem-v-def
 = Prématurité : vrai ou faux ? ⇒ Avant 37 SA, grande avant 32
@@ -9505,6 +9560,7 @@ x La prise en charge est réservée au chirurgien seul ⇄ La prise en charge es
 ~ OMS : combien de temps le lait maternel seul ?
 ~ Allaiter sans autre aliment : jusqu’à quand selon l’OMS ?
 - 2 mois / 9 mois
+~ Avant quel âge l’OMS déconseille-t-elle tout autre aliment que le lait maternel ?
 
 @ r61-allm-b-med1
 = Médicament chez une femme qui allaite : source à consulter ? ⇒ CRAT
@@ -9532,6 +9588,7 @@ x La prise en charge est réservée au chirurgien seul ⇄ La prise en charge es
 = Bénéfices de l’allaitement maternel ? ⇒ Moins d’infections digestives ; Moindre risque de mort inattendue du nourrisson ; Moins de cancers du sein chez la mère
 ~ Pourquoi conseiller l’allaitement ?
 ~ Lait maternel : quels bienfaits pour l’enfant et la mère ?
+~ Promouvoir l’allaitement : quels effets favorables mettre en avant ?
 
 @ r61-allm-mecanismes
 = Quels facteurs favorisent engorgement et lymphangite ? ⇒ Vidange insuffisante du sein ; Tétées espacées ; Mauvaise position de l’enfant ; Crevasses comme porte d’entrée
@@ -9573,6 +9630,7 @@ x Une tétée douloureuse est normale ⇄ Une douleur persistante fait revoir la
 = Bénéfices de l’allaitement pour la mère ? ⇒ Meilleure involution utérine ; Moins de cancer du sein ; Perte de poids facilitée
 ~ Allaiter : que gagne la mère ?
 ~ Quels effets l’allaitement a-t-il sur la santé de la femme ?
+~ Femme qui hésite à allaiter : quels avantages pour sa propre santé ?
 
 @ r61-allm-s3-mas1
 = Mastite inflammatoire de l’allaitement : conduite, vrai ou faux ? ⇒ Vrai/Faux
@@ -9769,11 +9827,13 @@ x Elles imposent le sevrage ⇄ Elles n’imposent pas le sevrage
 ~ Utérus infecté après l’accouchement : quel antibiotique ?
 ~ Infection de l’endomètre chez une accouchée : que prescrire ?
 - Nitrofurantoïne / Fluconazole
+~ Fièvre et lochies fétides au 4e jour : quelle antibiothérapie ?
 
 @ r61-spp-hpp-dx
 = Quels examens réaliser devant une hémorragie génitale à J15 du post-partum ? ⇒ NFS et bilan d’hémostase ; Échographie pelvienne avec Doppler ; Dosage des hCG ; Groupe-rhésus et RAI
 ~ Saignement deux semaines après l’accouchement : quel bilan ?
 ~ Hémorragie tardive du post-partum : que demander ?
+~ Métrorragies au 15e jour après l’accouchement : quelles explorations ?
 
 @ r61-spp-hpp-ttt
 = Associez chaque cause d’hémorragie tardive à son traitement. ⇒ Rétention → aspiration sous échographie
@@ -9808,6 +9868,7 @@ x Un mal de tête persistant est banal ⇄ Un mal de tête persistant fait cherc
 ~ Elle n’allaite pas : quand reviennent les règles ?
 ~ Après la naissance, sans allaitement : à quand les premières règles ?
 - 2 semaines / 4 à 5 mois
+~ Allaitement artificiel : quand attendre le retour de couches ?
 
 @ r61-spp-tv-pelvienne
 = Associez chaque thrombose du post-partum à son tableau et son examen. ⇒ Veine ovarienne → fièvre résistante, scanner
@@ -9824,6 +9885,7 @@ x La fluindione est l’AVK conseillé ⇄ La fluindione est déconseillée
 = Quels signes évoquent une thrombose veineuse profonde dans le post-partum ? ⇒ Douleur du mollet ; Fébricule ; Pouls accéléré dissocié de la température ; Dyspnée brutale
 ~ Accouchée récente : qu’est-ce qui fait craindre une phlébite ?
 ~ TVP du post-partum : quels signes ?
+~ Suites de couches : quels signes orientent vers une thrombose des jambes ?
 
 @ r61-spp-u2-fev1
 = Associer chaque cause de fièvre du post-partum à son argument. ⇒ Appariement
@@ -10216,6 +10278,7 @@ x Le risque cesse à la naissance ⇄ Le risque persiste plusieurs semaines
 ~ Sur 100 couples n’utilisant que le préservatif masculin, combien de grossesses en un an ?
 ~ Préservatif masculin en vie réelle : quel taux de grossesse annuel ?
 - Environ 30 % / Environ 5 %
+~ Indice de Pearl pratique du préservatif masculin : quelle valeur ?
 
 @ r61-ctr-bio
 = Bilan biologique à l’initiation d’un estroprogestatif sans antécédent ? ⇒ Cholestérol total ; Triglycérides ; Glycémie à jeun
@@ -10237,6 +10300,7 @@ x Le risque cesse à la naissance ⇄ Le risque persiste plusieurs semaines
 = Contre-indications métaboliques ou hépatiques des œstroprogestatifs ? ⇒ Diabète compliqué ; Dyslipidémie sévère ; Hépatopathie sévère
 ~ Diabète, lipides, foie : quand refuser une pilule combinée ?
 ~ Quelles maladies métaboliques ou du foie interdisent la pilule combinée ?
+~ Avant une pilule œstroprogestative : quelles anomalies métaboliques ou hépatiques l’excluent ?
 
 @ r61-ctr-ci-diu
 = Range chaque situation : contre-indication du DIU ou non ? ⇒ Infection génitale en cours : contre-indication
@@ -10559,6 +10623,7 @@ x Contre-indiquées pendant l’allaitement ⇄ Possibles pendant l’allaitemen
 = Conditions légales de la stérilisation à visée contraceptive ? ⇒ Personne majeure ; Délai de réflexion de 4 mois ; Consentement écrit
 ~ Ligature ou vasectomie : que demande la loi ?
 ~ Stérilisation volontaire : quelles conditions ?
+~ Demande de ligature des trompes : quelles exigences légales ?
 
 @ r61-ctr-suivi
 = Vrai ou faux sur le suivi d’une contraception ⇒ Revoir à 3 mois puis chaque année
@@ -10571,18 +10636,21 @@ x Contre-indiquées pendant l’allaitement ⇄ Possibles pendant l’allaitemen
 ~ Compter les jours fertiles : quelle fiabilité contraceptive ?
 ~ Méthodes dites naturelles : que valent-elles en pratique ?
 - Identique à l’implant / Meilleure après 40 ans
+~ Méthode Ogino ou des températures : quel niveau de protection en pratique ?
 
 @ r61-ctr-t3-pre1
 = Après une contraception d’urgence hormonale : protection jusqu’aux règles suivantes ? ⇒ Préservatif
 ~ Pilule du lendemain prise : que faire jusqu’aux règles ?
 ~ Après une contraception d’urgence : comment se protéger ce mois-ci ?
 - Retrait seul / Aspirine quotidienne
+~ Lévonorgestrel pris hier : quelle protection associer jusqu’à la fin du cycle ?
 
 @ r61-ctr-t3-tut1
 = Stérilisation contraceptive chez un majeur protégé : condition ? ⇒ Décision du juge des tutelles
 ~ Majeur protégé qui veut une ligature : qui l’autorise ?
 ~ Stériliser une personne protégée : quel accord faut-il ?
 - Accord du maire / Accord du conjoint
+~ Vasectomie d’un adulte juridiquement protégé : quelle instance se prononce ?
 
 @ r61-ctr-urg
 = Associe chaque contraception d’urgence à son délai maximal ⇒ Lévonorgestrel : 72 heures
@@ -11106,6 +11174,7 @@ x Le mari doit donner son accord ⇄ La femme décide seule
 = Infertilité : situations justifiant un bilan sans attendre 12 mois ? ⇒ Antécédent de salpingite ; Aménorrhée ; Anomalie spermatique connue
 ~ Désir de grossesse : quand explorer avant un an d’essai ?
 ~ Infertilité : qui bilanter sans attendre ?
+~ Projet d’enfant depuis 5 mois : quels éléments avancent les explorations ?
 
 @ r61-ifer-d-fem2
 = Antécédents orientant vers une cause tubaire d’infertilité ? ⇒ Grossesse extra-utérine ; Infection à Chlamydia ; Chirurgie pelvienne
@@ -11374,11 +11443,13 @@ x Le mari doit donner son accord ⇄ La femme décide seule
 = GEU rompue : signes cliniques ? ⇒ Scapulalgie ; Cri du Douglas ; Tachycardie
 ~ Trompe rompue par une grossesse : quels signes ?
 ~ Quels signes trahissent un saignement dans le ventre par GEU ?
+~ Grossesse ectopique avec hémopéritoine : quel tableau à l’examen ?
 
 @ r61-algp-m3-chir1
 = Douleur pelvienne aiguë : urgences chirurgicales ? ⇒ GEU avec retentissement hémodynamique ; Torsion d’annexe ; Kyste hémorragique avec hémopéritoine abondant
 ~ Mal au pelvis d’un coup : quelles causes mènent au bloc ?
 ~ Femme au bas-ventre douloureux : quelles urgences pour le chirurgien ?
+~ Pelvialgie brutale fébrile ou non : quels diagnostics relèvent de la chirurgie ?
 
 @ r61-algp-r2-def1
 = Douleur pelvienne : vrai ou faux ? ⇒ Vrai/Faux
@@ -12081,6 +12152,7 @@ x Il faut attendre un an sans règles pour explorer ⇄ Trois mois sans règles 
 = Saignements génitaux : causes iatrogènes ? ⇒ Anticoagulants ; Traitement hormonal ; DIU au cuivre
 ~ Quels traitements font saigner une femme ?
 ~ Saignement génital provoqué par un traitement : lequel ?
+~ Métrorragies iatrogènes : quels produits ou dispositifs incriminer ?
 
 @ r61-hgen-d-img1
 = Échographie avec injection de sérum dans la cavité utérine : nom ? ⇒ Hystérosonographie
@@ -12157,6 +12229,7 @@ x Il faut attendre un an sans règles pour explorer ⇄ Trois mois sans règles 
 ~ Saignement génital : quel geste montre d’où vient le sang ?
 ~ Vulve, vagin, col ou utérus : comment voir d’où vient le saignement ?
 - Palpation abdominale / Hystérographie d’emblée
+~ Métrorragies : quel temps d’examen localise la source ?
 
 @ r61-hgen-v-endometre
 = Métrorragies chez une femme ménopausée : cause à éliminer ? ⇒ Cancer de l’endomètre
@@ -13001,6 +13074,7 @@ x Le souhait des parents suffit pour tester l’enfant ⇄ Le souhait des parent
 ~ Que rate un caryotype classique ?
 ~ Anomalie invisible au caryotype standard : laquelle ?
 - Une trisomie 13 libre / Une grande délétion chromosomique
+~ Déficience intellectuelle, caryotype normal : que peut-il avoir laissé passer ?
 
 @ r61-t21-age
 = Principal facteur de risque de trisomie 21 libre ? ⇒ Âge maternel
@@ -13093,6 +13167,7 @@ x Le souhait des parents suffit pour tester l’enfant ⇄ Le souhait des parent
 = Amniocentèse : précautions et risques ? ⇒ Consentement écrit ; Anti-D si femme Rh négatif ; Risque de fausse couche
 ~ Avant et après une amniocentèse : que savoir ?
 ~ Amniocentèse : quelles précautions, quel risque ?
+~ Prélèvement de liquide amniotique : quelles informations et mesures ?
 
 @ r61-t21-g3-dep1
 = Dépistage combiné du premier trimestre de la trisomie 21 : éléments ? ⇒ Clarté nucale ; PAPP-A ; Âge maternel
@@ -13207,11 +13282,13 @@ x Le souhait des parents suffit pour tester l’enfant ⇄ Le souhait des parent
 ~ Enfant trisomique 21 avec translocation : que faire chez les parents ?
 ~ T21 par translocation : quel examen familial ?
 - Échographie rénale des parents / Test de la sueur
+~ Trisomie 21 non libre : quelle analyse prescrire au père et à la mère ?
 
 @ r61-t21-t3-cyt1
 = Caryotype standard : anomalies détectées ? ⇒ Anomalies de nombre ; Grands remaniements de structure
 ~ Que voit un caryotype standard ?
 ~ Quelles anomalies chromosomiques un caryotype montre-t-il ?
+~ Résolution d’un caryotype : quels types d’anomalies repère-t-il ?
 
 @ r61-t21-t3-eco1
 = Nouveau-né trisomique 21 : examen systématique à la naissance ? ⇒ Échocardiographie
@@ -13225,12 +13302,14 @@ x Le souhait des parents suffit pour tester l’enfant ⇄ Le souhait des parent
 ~ X fragile après la puberté : que trouve-t-on aux organes génitaux ?
 ~ Adolescent avec un X fragile : quel signe physique ?
 - Hypospade / Gynécomastie douloureuse
+~ Expansion CGG du gène FMR1 : quel signe génital chez l’adolescent ?
 
 @ r61-t21-t3-rh1
 = Prélèvement fœtal invasif chez une femme Rhésus négatif : mesure associée ? ⇒ Immunoglobulines anti-D
 ~ Amniocentèse chez une femme Rh négatif : que faire en plus ?
 ~ Femme Rh négatif et ponction du liquide amniotique : quelle injection ?
 - Fer intraveineux / Vaccin contre la rubéole
+~ Choriocentèse chez une patiente A négatif : quelle prévention ?
 
 @ r61-t21-trophoblaste
 = Quel prélèvement fœtal invasif est réalisable dès 11 SA ? ⇒ Biopsie de trophoblaste
@@ -14509,6 +14588,7 @@ x Le garçon atteint a un petit volume testiculaire ⇄ Le garçon atteint a de 
 = Examens de santé obligatoires de l’enfant : caractéristiques ? ⇒ Pris en charge à 100 % ; Trois certificats ; Vingt examens
 ~ Visites obligatoires de l’enfant : combien, à quel prix ?
 ~ Suivi obligatoire de l’enfant : que prévoit la loi ?
+~ Carnet de santé et examens obligatoires : quelles modalités réglementaires ?
 
 @ r61-suiv-e3-lch1
 = Manœuvre et anomalie recherchée : appariez. ⇒ Appariement
@@ -14519,6 +14599,7 @@ x Le garçon atteint a un petit volume testiculaire ⇄ Le garçon atteint a de 
 = Médecine scolaire : missions ? ⇒ Bilan de santé de la 6e année ; Projet d’accueil individualisé ; Repérage de l’enfance en danger
 ~ Médecin scolaire : que fait-il ?
 ~ Santé à l’école : quelles missions pour le médecin ?
+~ Promotion de la santé en milieu scolaire : quelles activités pour le médecin ?
 
 @ r61-suiv-e3-scol1
 = Scoliose de l’enfant : examen clinique ? ⇒ Gibbosité en antéflexion ; Asymétrie du pli de taille ; Examen neurologique
@@ -14613,6 +14694,7 @@ x Le garçon atteint a un petit volume testiculaire ⇄ Le garçon atteint a de 
 = Scoliose de l’enfant : facteurs d’aggravation ? ⇒ Risser 0-1 ; Angle de Cobb initial élevé ; Croissance restante importante
 ~ Scoliose : qu’est-ce qui annonce une aggravation ?
 ~ Quels éléments prédisent une scoliose évolutive ?
+~ Radiographie et maturation osseuse : quels éléments prédisent la progression d’une scoliose ?
 
 @ r61-suiv-l-aud1
 = Âge et test auditif : appariez. ⇒ Appariement
@@ -14721,6 +14803,7 @@ x Le garçon atteint a un petit volume testiculaire ⇄ Le garçon atteint a de 
 = Facteurs de risque d’aggravation d’une scoliose ? ⇒ Sexe féminin ; Puberté ; Antécédent familial ; Maladie neuromusculaire
 ~ Quels enfants voient leur scoliose s’aggraver ?
 ~ Scoliose qui progresse : quels terrains ?
+~ Dépistage d’une gibbosité : quels profils surveiller de près ?
 
 @ r61-suiv-sourd
 = Associe chaque perte auditive moyenne au degré (BIAP) ⇒ Plus de 90 dB : profonde
@@ -15767,6 +15850,7 @@ x La vitamine C se donne chaque jour en gouttes ⇄ Seules les vitamines K et D 
 = Balanoposthite : vrai pour quels éléments ? ⇒ Candida chez le diabétique ; Atteinte du gland et du prépuce ; Rechercher un diabète ; Soins locaux
 ~ Gland et prépuce enflammés : que savoir ?
 ~ Balanoposthite : quels énoncés sont exacts ?
+~ Inflammation du gland chez un adulte : quelles notions retenir ?
 
 @ r61-scrot-c3-para1
 = Paraphimosis : ordonnez la prise en charge. ⇒ Ordre
@@ -15798,6 +15882,7 @@ x La vitamine C se donne chaque jour en gouttes ⇄ Seules les vitamines K et D 
 = Éléments de l’examen clinique d’une bourse ? ⇒ Transillumination ; Réflexe crémastérien ; Palpation des orifices inguinaux ; Examen du testicule controlatéral
 ~ Examiner une bourse : quels gestes ?
 ~ Bourse gonflée ou douloureuse : que rechercher à l’examen ?
+~ Pathologie scrotale : quelles étapes d’examen physique ?
 
 @ r61-scrot-f-para1
 = Paraphimosis non réduit : complication redoutée ? ⇒ Nécrose du gland
@@ -15822,11 +15907,13 @@ x La vitamine C se donne chaque jour en gouttes ⇄ Seules les vitamines K et D 
 ~ Testicule tordu : combien de temps pour le sauver ?
 ~ Torsion : à partir de quand le testicule meurt-il ?
 - 2 heures / 7 jours
+~ Ischémie testiculaire : combien d’heures avant des lésions souvent irréversibles ?
 
 @ r61-scrot-h3-para1
 = Paraphimosis : circonstances favorisantes ? ⇒ Décalottage forcé ; Sondage urinaire non recalotté
 ~ Prépuce coincé en arrière : dans quelles circonstances ?
 ~ Qu’est-ce qui provoque un paraphimosis ?
+~ Quels gestes exposent à la striction du gland par le prépuce ?
 
 @ r61-scrot-h3-phim1
 = Associer chaque anomalie préputiale à sa définition ⇒ Appariement
@@ -15837,11 +15924,13 @@ x La vitamine C se donne chaque jour en gouttes ⇄ Seules les vitamines K et D 
 = Caractéristiques cliniques d’une hydrocèle vaginale ? ⇒ Indolore ; Transilluminable ; Rénitente ; Testicule difficile à palper
 ~ Comment reconnaître une hydrocèle au doigt et à la lampe ?
 ~ Hydrocèle : que trouve-t-on à l’examen ?
+~ Épanchement de la vaginale testiculaire : quels caractères physiques ?
 
 @ r61-scrot-hydrocele-enfant
 = Âge jusqu’auquel on surveille une hydrocèle communicante du nourrisson ? ⇒ 2 ans
 ~ Hydrocèle du bébé : jusqu’à quel âge attendre avant d’opérer ?
 ~ Place l’âge limite de surveillance d’une hydrocèle.
+~ Canal péritonéo-vaginal perméable : à partir de quel âge opérer l’hydrocèle ?
 
 @ r61-scrot-i3-bour1
 = Grosse bourse aiguë de l’enfant : vrai ou faux ? ⇒ Vrai/Faux
@@ -15884,6 +15973,7 @@ x La vitamine C se donne chaque jour en gouttes ⇄ Seules les vitamines K et D 
 = Arguments cliniques pour une orchi-épididymite ? ⇒ Fièvre ; Signes urinaires ; Épididyme induré ; Prehn positif
 ~ Bourse douloureuse chez un adulte : qu’est-ce qui plaide pour l’infection ?
 ~ Quels signes orientent vers une orchi-épididymite ?
+~ Grosse bourse inflammatoire à 35 ans : quels arguments infectieux ?
 
 @ r61-scrot-oe-doppler
 = Échographie-doppler et orchi-épididymite : vrai ou faux ? ⇒ Hypervascularisation épididymaire ; utile si doute ou complication
@@ -15913,6 +16003,7 @@ x La vitamine C se donne chaque jour en gouttes ⇄ Seules les vitamines K et D 
 ~ Gland gonflé, prépuce bloqué derrière : quel diagnostic ?
 ~ Prépuce coincé en arrière du gland : quel nom ?
 - Priapisme / Frein court
+~ Prépuce non remis en place après un soin, gland gonflé : diagnostic ?
 
 @ r61-scrot-photo-transillu
 = Bourse augmentée de volume, lumineuse à la lampe : diagnostic le plus probable ? ⇒ Hydrocèle
@@ -15947,6 +16038,7 @@ x La vitamine C se donne chaque jour en gouttes ⇄ Seules les vitamines K et D 
 ~ Petit point bleu douloureux au pôle du testicule : quel traitement ?
 ~ Torsion d’hydatide affirmée : que faire ?
 - Radiothérapie / Ponction du testicule
+~ Hydatide de Morgagni tordue, diagnostic sûr : quelle prise en charge ?
 
 @ r61-scrot-t3-tor1
 = Torsion du cordon spermatique : prise en charge, vrai ou faux ? ⇒ Vrai/Faux
@@ -18548,18 +18640,21 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Après combien de temps parle-t-on d’infertilité ?
 ~ Couple sans grossesse : à partir de quel délai est-il infertile ?
 - 24 mois / 6 mois / 9 mois
+~ Rapports réguliers sans contraception : quand débuter un bilan de couple ?
 
 @ edn-022-05-v58
 = Aucun diagnostic malgré toutes les investigations disponibles : comment l’appeler ? ⇒ Impasse diagnostique
 ~ Patient exploré à fond, toujours sans diagnostic : quel terme ?
 ~ Toutes les explorations sont faites, la maladie reste inconnue : quel nom ?
 - Annonce diagnostique / Diagnostic différé / Diagnostic d’élimination
+~ Centre de référence maladies rares : quel nom pour l’errance devenue définitive ?
 
 @ lot-009-03
 = Qu’est-ce que la déontologie médicale ? ⇒ Devoirs des médecins, codifiés dans le CSP
 ~ Déontologie médicale : que désigne ce mot ?
 ~ Que contient la déontologie médicale ?
 - Lois de bioéthique / Règlement intérieur de l’hôpital / Science des maladies
+~ Quelle réalité recouvre le code de déontologie médicale ?
 
 @ r61-gn-z2-afo1
 = Acide folique : quand débuter la supplémentation ? ⇒ Dès le projet de grossesse
@@ -18572,30 +18667,35 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Doppler rassurant mais torsion d’ovaire très probable : que faire ?
 ~ Torsion d’annexe suspectée avec flux ovarien conservé : quelle suite ?
 - Doppler de contrôle à 24 heures / Scanner pelvien / Progestatif et surveillance
+~ Ovaire douloureux et augmenté de volume, vascularisation visible : que décider ?
 
 @ r61-scrot-oe-ttt-ist
 = Traitement probabiliste d’une orchi-épididymite à 25 ans ? ⇒ Ceftriaxone et doxycycline
 ~ Épididymite du jeune sexuellement actif : quels antibiotiques ?
 ~ Homme de 25 ans, épididyme douloureux et écoulement : que donner ?
 - Ofloxacine seule 3 jours / Cotrimoxazole 14 jours / Métronidazole 7 jours
+~ Orchi-épididymite d’origine vénérienne : quelle bithérapie ?
 
 @ r61-scrot-oe-ttt-uri
 = Traitement d’une orchi-épididymite à E. coli à 70 ans ? ⇒ Fluoroquinolone 10 jours
 ~ Épididymite d’origine urinaire à 70 ans : quel antibiotique et combien de temps ?
 ~ Orchi-épididymite à colibacille sensible : que prescrire ?
 - Amoxicilline 3 jours / Doxycycline 7 jours / Azithromycine dose unique
+~ Homme âgé, ECBU à colibacille, bourse inflammatoire : quelle molécule, quelle durée ?
 
 @ r61-scrot-t3-c3g1
 = Orchi-épididymite non liée aux IST, signes de gravité : antibiothérapie initiale ? ⇒ C3G parentérale
 ~ Épididymite urinaire avec sepsis : quel premier antibiotique ?
 ~ Homme âgé fébrile et frissonnant, épididymite : quelle antibiothérapie débuter ?
 - Nitrofurantoïne orale / Vancomycine seule / Métronidazole IV
+~ Orchi-épididymite urinaire hospitalisée : quelle classe injectable en probabiliste ?
 
 @ r61-suiv-c3-scol1
 = Scoliose évolutive en période pubertaire : surveillance ? ⇒ Rapprochée pendant la croissance
 ~ Scoliose qui s’aggrave à la puberté : quel rythme de contrôle ?
 ~ Adolescente avec scoliose évolutive : comment la suivre ?
 - Tous les 2 ans / Arrêt du suivi à 12 ans / Seulement en cas de douleur
+~ Cobb à 22° chez une fille de 12 ans : quelle surveillance ?
 
 @ r61-gn-f3-term1
 = Grossesse : terme à partir duquel on parle de dépassement de terme ? ⇒ 42 SA
@@ -18614,24 +18714,28 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Femme enceinte et infection urinaire : quelle bactérie domine ?
 ~ Quelle bactérie cause la plupart des cystites de grossesse ?
 - Klebsiella pneumoniae / Streptococcus agalactiae / Proteus mirabilis
+~ ECBU positif au 2e trimestre : quel germe est le plus probable ?
 
 @ r61-rech-b3-nsn1
 = Augmenter la puissance d’un essai : effet sur le nombre de sujets nécessaire ? ⇒ Il augmente
 ~ Passer de 80 à 90 % de puissance : que devient l’effectif ?
 ~ Vouloir un essai plus puissant : quelle conséquence sur l’effectif ?
 - Il est divisé par quatre / Il devient imprévisible / Il baisse de 10 %
+~ Risque bêta abaissé de 20 à 10 % : que devient l’effectif à recruter ?
 
 @ r61-rech-prev-duree
 = Un traitement allonge la survie sans guérir : effet sur la prévalence ? ⇒ La prévalence augmente
 ~ Malades qui vivent plus longtemps : que devient la prévalence ?
 ~ Survie prolongée sans guérison : quel indicateur change, et dans quel sens ?
 - L’incidence augmente / La létalité augmente / La prévalence s’annule
+~ Antirétroviraux et recul des décès : comment évolue la prévalence du VIH ?
 
 @ r61-t21-t3-fmr1
 = Prémutation FMR1 transmise par le père : devenir chez ses filles ? ⇒ Prémutation, sans expansion
 ~ Père porteur d’une prémutation FMR1 : que reçoivent ses filles ?
 ~ Transmission paternelle de la prémutation X fragile : quel résultat ?
 - Mutation complète une fois sur deux / Allèle normal / Duplication du chromosome X
+~ Homme atteint du syndrome tremblement-ataxie lié à FMR1 : qu’ont hérité ses filles ?
 
 @ r61-cg-f3-pyel1
 = Femme enceinte fébrile, douleur lombaire droite : diagnostic ? ⇒ Pyélonéphrite aiguë
@@ -18644,6 +18748,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Mortalité maternelle : que représente l’HPP ?
 ~ Quelle part tient l’hémorragie de la délivrance dans les décès maternels ?
 - Cause évitée en France / Cause propre aux pays pauvres / Cause seulement après césarienne
+~ Décès maternels en France : quel rang pour l’hémorragie ?
 
 @ edn-027-09-v58
 = Comment définit-on la rougeole materno-fœtale ? ⇒ Rougeole maternelle périnatale
@@ -19525,6 +19630,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Responsabilité pénale du médecin : vrais énoncés ? ⇒ Elle sanctionne une infraction du Code pénal ; Elle est personnelle ; Elle n’est pas assurable ; La prescription des délits est de 6 ans
 ~ Médecin devant le juge pénal : quelles affirmations sont justes ?
 ~ Que sait-on de la responsabilité pénale médicale ?
+~ Plainte au pénal contre un soignant : quels principes s’appliquent ?
 
 @ r61-rfoet-saf
 = Quels signes composent le syndrome d’alcoolisation fœtale ? ⇒ Fentes palpébrales courtes ; Philtrum lisse ; Retard de croissance ; Microcéphalie ; Troubles de l’attention
@@ -19536,6 +19642,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Missions sanitaires et sociales des conseils départementaux ? ⇒ Protection maternelle et infantile ; Aide sociale à l’enfance ; Allocation personnalisée d’autonomie ; Centres de santé sexuelle
 ~ Santé et social : de quoi s’occupe le département ?
 ~ Quelles compétences sanitaires et sociales ont les départements ?
+~ Conseil départemental : quels services de santé et d’action sociale gère-t-il ?
 
 @ lot-019-09
 = Missions de l’assurance maladie du régime général ? ⇒ Rembourser les soins ; Verser les indemnités journalières ; Financer des actions de prévention
@@ -19546,6 +19653,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Principes du don d’organes en France ? ⇒ Consentement présumé ; Gratuité ; Anonymat ; Registre national des refus
 ~ Quelles règles encadrent le don d’organes ?
 ~ Don d’organes : quels grands principes en droit français ?
+~ Prélever des organes sur un défunt : quels principes légaux ?
 
 @ r61-gn-f3-rgo1
 = Pyrosis de la femme enceinte : mesures ? ⇒ Repas fractionnés ; Surélévation de la tête du lit ; Alginates
@@ -19557,11 +19665,13 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Symptômes évocateurs d’endométriose ? ⇒ Dysménorrhée intense ; Dyspareunie profonde ; Dyschésie cataméniale ; Infertilité
 ~ Quelles douleurs et gênes font penser à l’endométriose ?
 ~ Endométriose : quels symptômes chercher à l’interrogatoire ?
+~ Douleurs rythmées par les cycles : quelles plaintes orientent vers l’endométriose ?
 
 @ r61-rech-hill
 = Critères de causalité de Bradford Hill ? ⇒ Antériorité de l’exposition ; Relation dose-effet ; Force de l’association
 ~ Association ou cause ? Quels critères de Hill ?
 ~ Bradford Hill : quels arguments plaident pour un lien causal ?
+~ Épidémiologie : quels arguments font passer d’un lien statistique à une cause ?
 
 @ lot-038-07
 = Bilan de première intention d’un couple infertile ? ⇒ Spermogramme ; FSH, LH et œstradiol en début de cycle ; Échographie pelvienne endovaginale ; Hystérosalpingographie
@@ -19572,31 +19682,37 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Prévention de la mort inattendue du nourrisson : mesures ? ⇒ Couchage sur le dos ; Sans oreiller ni couette ; Pièce à 18-20 °C
 ~ Coucher un bébé en sécurité : quels conseils ?
 ~ Mort inattendue du nourrisson : que dire aux parents ?
+~ Jeunes parents avant la sortie : quelles règles de sommeil sûr ?
 
 @ r61-suiv-r2-acc1
 = Prévention des accidents chez le jeune enfant ? ⇒ Médicaments hors de portée ; Siège auto adapté ; Barrières d’escalier ; Couchage sur le dos
 ~ Maison et tout-petit : quels conseils de sécurité ?
 ~ Comment éviter les accidents domestiques d’un jeune enfant ?
+~ Enfant de 18 mois qui explore tout : quelles mesures de protection ?
 
 @ r61-tlms-e3-int1
 = Télésanté : intérêts pour les pratiques ? ⇒ Accès aux soins en zone sous-dotée ; Moins de déplacements ; Accès à l’expertise
 ~ Qu’apporte la télésanté aux soignants ?
 ~ Télémédecine et télésoin : quels avantages ?
+~ Téléconsultation et télé-expertise : quels bénéfices pour l’offre de soins ?
 
 @ lot-044-08
 = Arguments pour un kyste fonctionnel de l’ovaire ? ⇒ Kyste uniloculaire anéchogène ; Paroi fine sans végétation ; Disparition au contrôle à 3 mois ; Femme non ménopausée
 ~ Kyste de l’ovaire : qu’est-ce qui le rend fonctionnel ?
 ~ Quels éléments rassurent devant un kyste ovarien ?
+~ Image ovarienne liquidienne à 28 ans : quels critères rassurants ?
 
 @ lot-042-10
 = Causes d’hyperprolactinémie à rechercher ? ⇒ Grossesse ; Métoclopramide ; Hypothyroïdie ; Adénome à prolactine
 ~ Pourquoi la prolactine serait-elle élevée ?
 ~ Hyperprolactinémie : quelles origines envisager ?
+~ Galactorrhée et prolactine à 80 ng/mL : quelles étiologies explorer ?
 
 @ r61-cg-map-def
 = Définition de la menace d’accouchement prématuré ? ⇒ Contractions utérines régulières ; Modification du col ; Terme avant 37 SA
 ~ MAP : quels éléments la définissent ?
 ~ Quand parle-t-on de menace d’accouchement prématuré ?
+~ Quels critères cliniques et de terme font parler de MAP ?
 
 @ edn-031-04-v58
 = Contractions utérines du travail : vrais énoncés ? ⇒ Elles dilatent le col ; Elles font progresser le fœtus ; Surveillance par tocographie externe ; Plus de 5 par 10 minutes : hypercinésie
