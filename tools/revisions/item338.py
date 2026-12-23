@@ -1160,3 +1160,10 @@ C(Carte("v71-338-38", "338-05", "signes", "Le palier hémodynamique", "unique", 
     "Signe",
     "Le grade II ne comporte que des atteintes modérées.",
     ("SFMU-SRLF 2016 · Prise en charge de l’anaphylaxie en médecine d’urgence", "https://www.sfmu.org/upload/consensus/RFE_anaphylaxie_2016.pdf"), saisie=unique("+Collapsus", "Urticaire étendue", "Œdème des lèvres", "Toux isolée")))
+C(Carte("v71-338-39", "338-04", "medicaments", "Deux molécules en une", "unique", 2,
+    "Traitement récent de l’insuffisance cardiaque exposant à un œdème bradykinique : lequel ?",
+    ["Sacubitril-valsartan"],
+    ["Néprilysine inhibée", "Délai de 36 heures après un IEC"],
+    "Molécule",
+    "On attend 36 heures après l’arrêt d’un IEC.",
+    ("CREAK · Centre de référence des angiœdèmes à kinines", "https://www.angioedeme-creak.fr"), saisie=unique("+Sacubitril-valsartan", "Empagliflozine", "Ivabradine", "Spironolactone")))

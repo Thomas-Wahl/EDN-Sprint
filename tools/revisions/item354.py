@@ -1600,3 +1600,38 @@ C(Carte("v71-354-59", "354-10", "prises-en-charge", "Décharger en amont", "uniq
     "Geste",
     "La résection se fait après bilan, quelques jours plus tard.",
     ("SNFGE · Occlusions intestinales", "https://www.snfge.org"), saisie=unique("+Colostomie d’amont", "Gastrostomie de décharge", "Iléostomie terminale d’aval", "Appendicectomie première")))
+C(Carte("v71-354-60", "354-05", "mecanismes", "Une anse étouffée", "unique", 1,
+    "Anse digestive ischémiée par une bride : quel mécanisme d’occlusion ?",
+    ["Strangulation"],
+    ["Douleur continue", "Chirurgie sans délai"],
+    "Mécanisme",
+    "L’anse et ses vaisseaux sont pris dans la striction.",
+    ("SNFGE · Occlusions intestinales", "https://www.snfge.org"), saisie=unique("+Strangulation", "Obstruction simple", "Paralysie du péristaltisme", "Invagination passagère")))
+C(Carte("v71-354-61", "354-05", "biologie", "Un ventre muet", "unique", 1,
+    "Anses toutes dilatées sans obstacle : quel ion doser en premier ?",
+    ["Potassium"],
+    ["Diurétiques et diarrhée", "ECG"],
+    "Ion",
+    "Les diurétiques et la diarrhée le font baisser.",
+    ("SNFGE · Occlusions intestinales", "https://www.snfge.org"), saisie=unique("+Potassium", "Chlore", "Phosphate", "Fer")))
+C(Carte("v71-354-62", "354-05", "biologie", "Du liquide qui quitte le sang", "unique", 2,
+    "Troisième secteur dans l’occlusion : quel effet sur le sang circulant ?",
+    ["Hémoconcentration"],
+    ["Plasma perdu dans les anses", "Protidémie haute"],
+    "Effet",
+    "Des litres d’eau stagnent dans les anses.",
+    ("SNFGE · Occlusions intestinales", "https://www.snfge.org"), saisie=unique("+Hémoconcentration", "Hémolyse", "Hémodilution", "Hypercoagulabilité isolée")))
+C(Carte("v71-354-63", "354-05", "biologie", "L’inflammation monte", "unique", 2,
+    "Anse nécrosée : quels marqueurs sanguins s’élèvent, hors lactates ?",
+    ["CRP et leucocytes"],
+    ["Bilan de souffrance", "Répétés toutes les six heures"],
+    "Marqueurs",
+    "Des valeurs normales n’écartent pas une ischémie débutante.",
+    ("SNFGE · Occlusions intestinales", "https://www.snfge.org"), saisie=unique("+CRP et leucocytes", "Bilirubine et ferritine", "TSH et cortisol", "Hémoglobine et plaquettes")))
+C(Carte("v71-354-64", "354-05", "biologie", "Le rein manque d’eau", "unique", 2,
+    "Vomissements d’une occlusion et rein mal perfusé : que fait l’urée face à la créatinine ?",
+    ["Élévation disproportionnée"],
+    ["Insuffisance fonctionnelle", "Natriurèse basse"],
+    "Profil",
+    "C’est le profil d’une insuffisance rénale fonctionnelle.",
+    ("SNFGE · Occlusions intestinales", "https://www.snfge.org"), saisie=unique("+Élévation disproportionnée", "Baisse parallèle", "Stabilité parfaite", "Chute isolée")))

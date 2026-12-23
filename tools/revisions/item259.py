@@ -780,3 +780,17 @@ C(Carte("v71-259-09", "259-06", "seuils", "Deux chiffres pour un nom", "unique",
     "Seuils",
     "Les œdèmes sont fréquents mais n’entrent pas dans la définition.",
     ("Collège universitaire des enseignants de néphrologie (CUEN) · Item 259", "https://www.cuen.fr"), saisie=unique("+Protéinurie > 3 g/24 h, hypoalbuminémie", "Protéinurie < 1 g/24 h, hématurie", "Protéinurie > 3 g/24 h, albuminémie normale", "Protéinurie > 0,5 g/24 h, hypertension")))
+C(Carte("v71-259-10", "259-11", "etiologies", "Un cancer derrière la protéinurie", "unique", 3,
+    "Lésions glomérulaires minimes à 25 ans, prurit, ganglions : quelle maladie associée ?",
+    ["Lymphome de Hodgkin"],
+    ["Fièvre et sueurs", "Médiastin à l’imagerie"],
+    "Maladie",
+    "Le syndrome néphrotique peut précéder les ganglions de plusieurs mois.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Item 259", "https://www.cuen.fr"), saisie=unique("+Lymphome de Hodgkin", "Myélome multiple", "Leucémie myéloïde chronique", "Cancer du rein")))
+C(Carte("v71-259-11", "259-11", "etiologies", "Le prix de l’inflammation", "unique", 2,
+    "Inflammation chronique de vingt ans, gros reins, protéinurie massive : quelle complication ?",
+    ["Amylose AA"],
+    ["Dépôts rouge Congo", "Biopsie salivaire possible"],
+    "Complication",
+    "La protéine SAA s’accumule dans les tissus.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Item 259", "https://www.cuen.fr"), saisie=unique("+Amylose AA", "Néphropathie à IgA", "Amylose AL", "Glomérulonéphrite aiguë")))

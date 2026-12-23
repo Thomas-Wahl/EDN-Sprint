@@ -1644,3 +1644,10 @@ C(Carte("v71-154-60", "154-12", "imagerie", "Le liseré latéral", "unique", 2,
     "Image",
     "Elle traduit du liquide entre poumon et paroi.",
     ("SPILF-SPLF · Pneumonies aiguës communautaires (2025)", "https://www.infectiologie.com"), saisie=unique("+Ligne bordante", "Croissant clair", "Niveau liquide horizontal", "Image en rayon de miel")))
+C(Carte("v71-154-61", "154-15", "medicaments", "Aucune amélioration au troisième jour", "unique", 2,
+    "Suspicion de germe intracellulaire après échec d’une bêtalactamine à J3 : quelle suite ?",
+    ["Relais par un macrolide"],
+    ["Mycoplasma", "Hospitalisation si aggravation"],
+    "Suite",
+    "Les germes intracellulaires échappent aux bêtalactamines.",
+    ("SPILF-SPLF · Pneumonies aiguës communautaires (2025)", "https://www.infectiologie.com"), saisie=unique("+Relais par un macrolide", "Doublement de la dose", "Ajout d’un corticoïde", "Arrêt de tout antibiotique")))

@@ -2363,3 +2363,10 @@ C(Carte("v71-152-89", "152-16", "prises-en-charge", "Revenir voir le côlon", "u
     "Suivi",
     "Une tumeur peut apparaître après l’infection.",
     ("CMIT · Pilly étudiant, item 152", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-152-web.pdf"), saisie=unique("+Coloscopie de contrôle", "Scanner cérébral annuel", "Antibiotique au long cours", "Échoendoscopie")))
+C(Carte("v71-152-90", "152-11", "mecanismes", "Un amas sur une valve", "unique", 2,
+    "Que colonisent et agglomèrent les bactéries sur une valve abîmée ?",
+    ["Fibrine, plaquettes, germes"],
+    ["Embols septiques", "Peu de leucocytes"],
+    "Composition",
+    "Les bactéries y sont à l’abri des défenses.",
+    ("ESC 2023 · Endocardite infectieuse", "https://academic.oup.com/eurheartj/article/44/39/3948/7243107"), saisie=unique("+Fibrine, plaquettes, germes", "Calcium, cholestérol, macrophages", "Collagène, élastine, fibroblastes", "Hématies, albumine, amidon")))

@@ -1162,3 +1162,17 @@ C(Carte("v71-325-27", "325-01", "mecanismes", "Écrit dans le mode d’action", 
     "Caractère",
     "Réduire la posologie suffit souvent.",
     ("Code de la santé publique, articles R5121-150 et suivants (pharmacovigilance), R5132-97 et suivants (addictovigilance), R5212-1 et suivants (matériovigilance)", "https://www.legifrance.gouv.fr"), saisie=unique("+Prévisible, dose-dépendant", "Imprévisible, immuno-allergique", "Retardé, tératogène", "Rare, sans rapport avec la quantité")))
+C(Carte("v71-325-28", "325-07", "etiologies", "La boîte à pharmacie d’abord", "unique", 1,
+    "Désorientation brutale à 84 ans après une nouvelle ordonnance : quelle origine d’abord ?",
+    ["Cause médicamenteuse"],
+    ["Anticholinergiques, benzodiazépines", "Ordonnance à relire"],
+    "Origine",
+    "Anticholinergiques et benzodiazépines sont les premiers suspects.",
+    ("HAS · Outils de sécurisation et d’auto-évaluation de l’administration des médicaments ; prévention de la iatrogénie chez le sujet âgé", "https://www.has-sante.fr"), saisie=unique("+Cause médicamenteuse", "Maladie d’Alzheimer", "Dépression", "Tumeur cérébrale")))
+C(Carte("v71-325-29", "325-07", "biologie", "Avant la digoxine", "unique", 1,
+    "Anticoagulant direct prescrit à 87 ans : quelle valeur calculer pour la dose ?",
+    ["Clairance de la créatinine"],
+    ["Formule de Cockcroft", "Poids et âge"],
+    "Valeur",
+    "Pour les AOD, on utilise encore la formule de Cockcroft.",
+    ("HAS · Outils de sécurisation et d’auto-évaluation de l’administration des médicaments ; prévention de la iatrogénie chez le sujet âgé", "https://www.has-sante.fr"), saisie=unique("+Clairance de la créatinine", "Rapport albumine sur globuline", "Index de masse grasse", "Taux de prothrombine")))

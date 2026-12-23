@@ -576,3 +576,24 @@ C(Carte("v71-117-03", "117-08", "complications", "Au-delà des plaques", "unique
     "Maladie",
     "Le DLQI mesure le retentissement sur la vie quotidienne.",
     ("SFD 2019 · Recommandations sur le traitement systémique du psoriasis de l’adulte (actualisées)", "https://www.sfdermato.org"), saisie=unique("+Dépression", "Schizophrénie", "Trouble bipolaire", "Démence")))
+C(Carte("v71-117-04", "117-06", "maladies", "Pointe dans un encrier", "unique", 1,
+    "Aspect « pencil in cup » d’une phalange : quel rhumatisme ?",
+    ["Psoriasique"],
+    ["Ongles atteints", "Interphalangienne distale"],
+    "Type",
+    "Destruction et reconstruction osseuses coexistent.",
+    ("COFER · Rhumatisme psoriasique ; critères CASPAR 2006", "https://www.rhumatologie.asso.fr"), saisie=unique("+Psoriasique", "Polyarthrite rhumatoïde", "Goutteux", "Lupique")))
+C(Carte("v71-117-05", "117-06", "scores", "Trois points suffisent", "unique", 2,
+    "Atteinte unguéale, dactylite, facteur rhumatoïde absent : quels critères additionnent ces points ?",
+    ["CASPAR"],
+    ["Score d’au moins 3", "Antécédent familial compté"],
+    "Critères",
+    "Trois points suffisent devant une atteinte inflammatoire.",
+    ("COFER · Rhumatisme psoriasique ; critères CASPAR 2006", "https://www.rhumatologie.asso.fr"), saisie=unique("+CASPAR", "ASAS", "ACR-EULAR 2010", "Amsel")))
+C(Carte("v71-117-06", "117-06", "scores", "Cinq questions au cabinet", "unique", 3,
+    "Repérage d’un rhumatisme chez un porteur de plaques : quel auto-questionnaire ?",
+    ["PEST"],
+    ["Cinq questions", "Avis rhumatologique à partir de 3"],
+    "Outil",
+    "À partir de trois réponses positives, on adresse au rhumatologue.",
+    ("COFER · Rhumatisme psoriasique ; critères CASPAR 2006", "https://www.rhumatologie.asso.fr"), saisie=unique("+PEST", "DLQI", "PASI", "EVA")))

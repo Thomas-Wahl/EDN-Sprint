@@ -1648,3 +1648,24 @@ C(Carte("v71-162-29", "162-04", "prises-en-charge", "Prélever puis traiter", "u
     "Moment",
     "Le prélèvement est fait juste avant la première dose.",
     ("HAS-CNS · Recommandations de prise en charge des IST (2024)", "https://www.has-sante.fr"), saisie=unique("+Sans attendre les résultats", "Après la culture positive", "Après l’antibiogramme", "Une semaine plus tard")))
+C(Carte("v71-162-30", "162-12", "germes", "Comme du lait caillé", "unique", 1,
+    "Vulve rouge et prurit après une antibiothérapie : quel agent ?",
+    ["Candida"],
+    ["pH vaginal inférieur à 4,5", "Antifongique local"],
+    "Agent",
+    "Le pH vaginal reste acide.",
+    ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Candida", "Gonocoque", "Chlamydia", "Gardnerella")))
+C(Carte("v71-162-31", "162-12", "sante-publique", "Un test proposé d’office", "unique", 1,
+    "Prélèvement vaginal d’auto-dépistage de Chlamydia : à quelles femmes le proposer d’office ?",
+    ["15 à 25 ans sexuellement actives"],
+    ["Infection souvent muette", "Risque de stérilité tubaire"],
+    "Population",
+    "L’infection est muette dans la plupart des cas.",
+    ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+15 à 25 ans sexuellement actives", "30 à 45 ans mariées", "Plus de 60 ans ménopausées", "Moins de 12 ans vaccinées")))
+C(Carte("v71-162-32", "162-12", "scores", "Trois sur quatre", "unique", 2,
+    "pH, odeur, leucorrhées, clue-cells : quel nom porte cet ensemble de critères ?",
+    ["Amsel"],
+    ["Trois critères suffisent", "Test à la potasse"],
+    "Critères",
+    "Trois critères sur quatre suffisent.",
+    ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Amsel", "Nugent", "Centor", "Duke")))

@@ -1213,3 +1213,38 @@ C(Carte("v71-110-19", "110-23", "signes", "Jamais fatigué, toujours agité", "u
     "Signe",
     "Chez l’adulte, on observe plutôt une somnolence.",
     ("Collège français d’ORL · Référentiel, hypertrophie adéno-amygdalienne", "https://www.orlfrance.org"), saisie=unique("+Hyperactivité", "Apathie complète", "Mutisme", "Tics vocaux")))
+C(Carte("v71-110-20", "110-22", "prises-en-charge", "Libérer le passage", "unique", 1,
+    "Apnées et grosses végétations à 4 ans : quelle intervention ?",
+    ["Adénoamygdalectomie"],
+    ["Guérison dans trois quarts des cas", "Contrôle après l’opération"],
+    "Traitement",
+    "Elle guérit la plupart des enfants sans obésité.",
+    ("Collège français d’ORL · Référentiel, hypertrophie adéno-amygdalienne", "https://www.orlfrance.org"), saisie=unique("+Adénoamygdalectomie", "Trachéotomie", "Septoplastie", "Pose de drains")))
+C(Carte("v71-110-21", "110-22", "signes", "Le visage d’un enfant encombré", "unique", 1,
+    "Obstruction du cavum : quel aspect du visage le jour ?",
+    ["Bouche ouverte"],
+    ["Faciès allongé", "Palais ogival"],
+    "Aspect",
+    "Cette respiration gêne à la longue la croissance de la face.",
+    ("Collège français d’ORL · Référentiel, hypertrophie adéno-amygdalienne", "https://www.orlfrance.org"), saisie=unique("+Bouche ouverte", "Paupières tombantes", "Lèvres pincées", "Joues creusées")))
+C(Carte("v71-110-22", "110-22", "scores", "De 1 à 4", "unique", 2,
+    "Amygdales jointives cotées 4 : selon quelle classification ?",
+    ["Friedman"],
+    ["Stades de 1 à 4", "Examen de la gorge"],
+    "Classification",
+    "Le stade 4 désigne des amygdales qui se touchent.",
+    ("Collège français d’ORL · Référentiel, hypertrophie adéno-amygdalienne", "https://www.orlfrance.org"), saisie=unique("+Friedman", "Mallampati", "Epworth", "Cobb")))
+C(Carte("v71-110-23", "110-22", "complications", "Le cœur droit fatigue", "unique", 2,
+    "Hypoxies nocturnes répétées de l’enfant : quel retentissement vasculaire du poumon ?",
+    ["Hypertension pulmonaire"],
+    ["Vasoconstriction hypoxique", "Cœur droit à l’échographie"],
+    "Complication",
+    "Elle régresse le plus souvent après l’opération.",
+    ("Collège français d’ORL · Référentiel, hypertrophie adéno-amygdalienne", "https://www.orlfrance.org"), saisie=unique("+Hypertension pulmonaire", "Embolie pulmonaire", "Coarctation de l’aorte", "Fistule artérioveineuse")))
+C(Carte("v71-110-24", "110-22", "signes", "Turbulent plutôt que somnolent", "unique", 1,
+    "Apnées du sommeil à 6 ans : quel comportement en classe ?",
+    ["Hyperactivité, troubles de l’attention"],
+    ["Somnolence rare à cet âge", "Résultats en baisse"],
+    "Signe",
+    "Contrairement à l’adulte, il est rarement somnolent.",
+    ("Collège français d’ORL · Référentiel, hypertrophie adéno-amygdalienne", "https://www.orlfrance.org"), saisie=unique("+Hyperactivité, troubles de l’attention", "Mutisme, repli sur soi", "Vols, mensonges répétés", "Tics vocaux, compulsions")))

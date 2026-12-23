@@ -1077,3 +1077,17 @@ C(Carte("v71-064-20", "064-10", "signes", "Quand l’humeur délire", "unique", 
     "Caractéristiques",
     "Un début précoce et des antécédents familiaux y font aussi penser.",
     ("HAS · Troubles bipolaires : repérage et diagnostic en premier recours, 2014", "https://www.has-sante.fr"), saisie=unique("+Psychotiques", "Somatiques", "Obsessionnelles", "Phobiques")))
+C(Carte("v71-064-21", "064-05", "sante-publique", "Autant d’hommes que de femmes", "unique", 2,
+    "Trouble bipolaire de type I : combien de femmes pour un homme ?",
+    ["Proche de 1"],
+    ["Contrairement à la dépression", "Début vers 20 ans"],
+    "Rapport",
+    "La dépression, elle, touche deux fois plus de femmes.",
+    ("Collège national des universitaires de psychiatrie · Référentiel, item 64", "https://www.asso-aesp.fr"), saisie=unique("+Proche de 1", "Proche de 4", "Proche de 9", "Proche de 0,2")))
+C(Carte("v71-064-22", "064-05", "complications", "Un risque vital", "unique", 2,
+    "Bipolarité : quelle proportion des malades attente un jour à sa vie ?",
+    ["Environ la moitié"],
+    ["Phases mixtes à risque", "Lithium protecteur"],
+    "Proportion",
+    "Le lithium réduit ce risque.",
+    ("Collège national des universitaires de psychiatrie · Référentiel, item 64", "https://www.asso-aesp.fr"), saisie=unique("+Environ la moitié", "Environ un sur cent", "Presque tous", "Environ un sur vingt")))

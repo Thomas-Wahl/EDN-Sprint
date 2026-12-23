@@ -739,3 +739,17 @@ C(Carte("v71-166-08", "166-10", "seuils", "Le pic du virus", "unique", 2,
     "Délai",
     "L’excrétion virale décroît ensuite.",
     ("CMIT · ECN.Pilly, item 166 Grippe", "https://www.infectiologie.com"), saisie=unique("+3 à 4 premiers jours", "10 à 14 jours", "Après la fièvre", "Au bout de trois semaines")))
+C(Carte("v71-166-09", "166-06", "medicaments", "Protéger la mère et l’enfant", "unique", 1,
+    "Enceinte de 28 SA, grippe confirmée ce matin : quel antiviral prescrire ?",
+    ["Oseltamivir précoce"],
+    ["Dans les 48 heures", "Cinq jours de traitement"],
+    "Traitement",
+    "Le bénéfice est le plus net dans les deux premiers jours.",
+    ("Ministère de la santé · Calendrier des vaccinations et recommandations vaccinales 2025 ; HAS 2023, vaccination grippale des enfants", "https://sante.gouv.fr"), saisie=unique("+Oseltamivir précoce", "Aciclovir intraveineux", "Ribavirine inhalée", "Amantadine retardée")))
+C(Carte("v71-166-10", "166-06", "germes", "Une fièvre en deux temps", "unique", 1,
+    "Première bactérie en cause dans un foyer pulmonaire après la grippe : laquelle ?",
+    ["Pneumocoque"],
+    ["Staphylocoque doré ensuite", "Amoxicilline-acide clavulanique"],
+    "Germe",
+    "Le staphylocoque doré donne les formes les plus graves.",
+    ("Ministère de la santé · Calendrier des vaccinations et recommandations vaccinales 2025 ; HAS 2023, vaccination grippale des enfants", "https://sante.gouv.fr"), saisie=unique("+Pneumocoque", "Legionella", "Mycoplasma", "Klebsiella")))

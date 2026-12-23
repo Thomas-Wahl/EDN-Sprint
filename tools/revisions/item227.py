@@ -525,3 +525,24 @@ C(Carte("v71-227-05", "227-07", "signes", "Quand la journée finit", "unique", 1
     "Symptôme",
     "Elle cède en surélevant les membres.",
     ("Lurie F et al. The 2020 update of the CEAP classification system. J Vasc Surg Venous Lymphat Disord 2020;8:342-52", "https://doi.org/10.1016/j.jvsv.2019.12.075"), saisie=unique("+Lourdeur des jambes le soir", "Crampe du mollet à la marche", "Douleur du matin au réveil", "Pied froid la nuit")))
+C(Carte("v71-227-06", "227-09", "scores", "Le dernier stade", "unique", 1,
+    "Insuffisance veineuse la plus sévère de la classification CEAP : quel signe clinique ?",
+    ["Ulcère actif"],
+    ["C6", "Plaie ouverte"],
+    "Stade",
+    "Le stade C5 correspond à une plaie cicatrisée.",
+    ("Collège des enseignants de médecine vasculaire · Référentiel, item 227 Insuffisance veineuse chronique, varices", "https://www.cemv.fr"), saisie=unique("+Ulcère actif", "Œdème", "Télangiectasies", "Dermite ocre")))
+C(Carte("v71-227-07", "227-09", "seuils", "Le sang qui redescend", "unique", 3,
+    "Valve saphène incontinente : combien de temps le flux inversé doit-il durer ?",
+    ["Plus de 0,5 seconde"],
+    ["Manœuvre de compression du mollet", "Patient debout"],
+    "Durée",
+    "On examine le patient debout après compression du mollet.",
+    ("Collège des enseignants de médecine vasculaire · Référentiel, item 227 Insuffisance veineuse chronique, varices", "https://www.cemv.fr"), saisie=unique("+Plus de 0,5 seconde", "Plus de 10 secondes", "Plus de 0,01 seconde", "Plus de 30 secondes")))
+C(Carte("v71-227-08", "227-09", "scores", "Plus de trois millimètres", "unique", 1,
+    "Veines sinueuses de plus de 3 mm : quel signe de la CEAP ?",
+    ["Varices"],
+    ["Stade C2", "Station debout"],
+    "Signe",
+    "Les télangiectasies, plus fines, sont au stade C1.",
+    ("Collège des enseignants de médecine vasculaire · Référentiel, item 227 Insuffisance veineuse chronique, varices", "https://www.cemv.fr"), saisie=unique("+Varices", "Télangiectasies", "Œdème", "Ulcère cicatrisé")))

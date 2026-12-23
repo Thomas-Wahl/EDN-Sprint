@@ -2968,3 +2968,24 @@ C(Carte("v71-066-65", "066-14", "prises-en-charge", "Quand passer la main", "uni
     "Spécialiste",
     "Résistance, caractéristiques psychotiques et risque vital imposent aussi cet avis.",
     ("HAS · Épisode dépressif caractérisé de l’adulte", "https://www.has-sante.fr/jcms/c_1739917/fr/depression-de-l-adulte-reperage-et-prise-en-charge-initiale"), saisie=unique("+Psychiatre", "Neurologue", "Endocrinologue", "Gériatre")))
+C(Carte("v71-066-66", "066-11", "prises-en-charge", "Ne pas le laisser repartir", "unique", 1,
+    "Projet de mort daté, arme à la maison, refus d’aide : quelle décision ?",
+    ["Hospitalisation"],
+    ["Sans consentement si besoin", "Moyens à écarter"],
+    "Décision",
+    "Elle peut se faire à la demande d’un tiers en cas de refus.",
+    ("AESP · Référentiel de psychiatrie et addictologie (4e éd.)", "https://www.asso-aesp.fr/wp-content/uploads/2024/04/EDN-Psychiatrie-et-addictologie-4ed-bd.pdf"), saisie=unique("+Hospitalisation", "Consultation dans quinze jours", "Arrêt de travail simple", "Appel téléphonique hebdomadaire")))
+C(Carte("v71-066-67", "066-11", "scores", "Un plan pour demain", "unique", 1,
+    "Projet précis, imminent, moyen disponible : quel degré d’urgence noter ?",
+    ["Urgence suicidaire élevée"],
+    ["Jamais seul", "Risque, dangerosité à évaluer aussi"],
+    "Degré",
+    "On ne laisse pas le patient seul.",
+    ("AESP · Référentiel de psychiatrie et addictologie (4e éd.)", "https://www.asso-aesp.fr/wp-content/uploads/2024/04/EDN-Psychiatrie-et-addictologie-4ed-bd.pdf"), saisie=unique("+Urgence suicidaire élevée", "Urgence suicidaire faible", "Urgence suicidaire moyenne", "Absence d’urgence")))
+C(Carte("v71-066-68", "066-11", "prises-en-charge", "Un appel après la crise", "unique", 2,
+    "Rappels et cartes postales après un geste suicidaire : quel dispositif français ?",
+    ["VigilanS"],
+    ["Recontact pendant six mois", "Carte avec numéro"],
+    "Dispositif",
+    "Il réduit le risque de récidive dans l’année.",
+    ("AESP · Référentiel de psychiatrie et addictologie (4e éd.)", "https://www.asso-aesp.fr/wp-content/uploads/2024/04/EDN-Psychiatrie-et-addictologie-4ed-bd.pdf"), saisie=unique("+VigilanS", "Mon Soutien Psy", "Santé Info Droits", "Sentinelles et territoires")))

@@ -2219,3 +2219,24 @@ C(Carte("v71-093-77", "093-17", "etiologies", "Une colonne soudée", "unique", 3
     "Lésion",
     "L’évolution est lente et la chirurgie aide peu.",
     ("WFNS · Queue de cheval et cône médullaire (2024)", "https://doi.org/10.1016/j.wnsx.2024.100274"), saisie=unique("+Kystes arachnoïdiens", "Abcès épiduraux", "Métastases vertébrales", "Angiomes vertébraux")))
+C(Carte("v71-093-78", "093-03", "imagerie", "Sans l’aimant", "unique", 1,
+    "Paraparésie récente, valve cérébrale non compatible avec l’aimant : quel examen de la moelle ?",
+    ["Scanner rachidien injecté"],
+    ["Myéloscanner possible", "Urgence maintenue"],
+    "Examen",
+    "Un myéloscanner peut le compléter.",
+    ("NICE · Compression médullaire métastatique, NG234", "https://www.nice.org.uk/guidance/ng234/resources/spinal-metastases-and-metastatic-spinal-cord-compression-pdf-66143896133317"), saisie=unique("+Scanner rachidien injecté", "Radiographie du rachis", "Électromyogramme", "Scintigraphie osseuse")))
+C(Carte("v71-093-79", "093-03", "prises-en-charge", "Un geste à ne pas faire", "unique", 2,
+    "Bloc au-dessus du point de ponction : que redouter d’un prélèvement de LCR ?",
+    ["Risque d’aggravation"],
+    ["Gradient de pression", "IRM d’abord"],
+    "Danger",
+    "La baisse de pression sous l’obstacle peut coincer la moelle.",
+    ("NICE · Compression médullaire métastatique, NG234", "https://www.nice.org.uk/guidance/ng234/resources/spinal-metastases-and-metastatic-spinal-cord-compression-pdf-66143896133317"), saisie=unique("+Risque d’aggravation", "Résultat faussement normal", "Allergie au produit", "Perte de l’ouïe")))
+C(Carte("v71-093-80", "093-03", "imagerie", "Ne pas s’arrêter au niveau", "unique", 1,
+    "Signes médullaires d’origine tumorale : quel champ d’exploration en IRM ?",
+    ["Rachis entier"],
+    ["Lésions multiples fréquentes", "Niveau clinique trompeur"],
+    "Étendue",
+    "D’autres localisations silencieuses changent le traitement.",
+    ("NICE · Compression médullaire métastatique, NG234", "https://www.nice.org.uk/guidance/ng234/resources/spinal-metastases-and-metastatic-spinal-cord-compression-pdf-66143896133317"), saisie=unique("+Rachis entier", "Charnière lombosacrée", "Vertèbre douloureuse", "Crâne et cou")))

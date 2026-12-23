@@ -1195,3 +1195,10 @@ C(Carte("v71-216-34", "216-09", "medicaments", "Un dérivé de la vitamine A", "
     "Traitement",
     "Il force les blastes à mûrir.",
     ("ISTH · Score de CIVD", "https://doi.org/10.1055/s-0037-1616068"), saisie=unique("+Acide tout-trans-rétinoïque", "Hydroxocobalamine", "Isotrétinoïne en gélules", "Acide folinique")))
+C(Carte("v71-216-35", "216-08", "mecanismes", "Des plaquettes qui n’agrègent pas", "unique", 3,
+    "Absence d’agrégation plaquettaire sauf à la ristocétine : quel complexe manque ?",
+    ["GPIIb-IIIa"],
+    ["Fibrinogène non fixé", "Transmission récessive"],
+    "Complexe",
+    "Ce récepteur fixe le fibrinogène entre deux plaquettes.",
+    ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+GPIIb-IIIa", "GPIb-IX", "Facteur Willebrand", "P2Y12")))

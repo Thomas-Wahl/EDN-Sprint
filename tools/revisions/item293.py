@@ -570,3 +570,24 @@ C(Carte("v71-293-14", "293-02", "prises-en-charge", "Pas de bocal tout de suite"
     "Transmission",
     "La cytométrie exige des cellules vivantes.",
     ("Collège français des pathologistes (CoPath) · Référentiel d’anatomie et cytologie pathologiques, item 293", "https://www.sfpathol.org"), saisie=unique("+À l’état frais", "Dans l’alcool pur", "Séchée sur buvard", "Congelée à domicile")))
+C(Carte("v71-293-15", "293-07", "prises-en-charge", "Surtout pas de formol", "unique", 1,
+    "Exérèse d’un ganglion suspect d’hémopathie : comment remettre la pièce au pathologiste ?",
+    ["À l’état frais"],
+    ["Cytométrie et biologie moléculaire possibles", "Compresse humide de sérum"],
+    "Modalité",
+    "Le formol empêcherait une partie des analyses.",
+    ("Collège français des pathologistes (CoPath) · Référentiel d’anatomie et cytologie pathologiques, item 293", "https://www.sfpathol.org"), saisie=unique("+À l’état frais", "Dans l’alcool", "Dans l’eau stérile", "Dans la paraffine")))
+C(Carte("v71-293-16", "293-07", "prises-en-charge", "Contre la montre", "unique", 1,
+    "Ganglion non fixé posé sur une compresse humide : quelle contrainte pour l’infirmière ?",
+    ["Acheminement rapide au laboratoire"],
+    ["Cellules fragiles", "Pathologiste prévenu"],
+    "Contrainte",
+    "Au-delà de quelques heures, les cellules se dégradent.",
+    ("Collège français des pathologistes (CoPath) · Référentiel d’anatomie et cytologie pathologiques, item 293", "https://www.sfpathol.org"), saisie=unique("+Acheminement rapide au laboratoire", "Congélation à domicile", "Envoi postal en fin de semaine", "Conservation à température chaude")))
+C(Carte("v71-293-17", "293-07", "prises-en-charge", "Garder une partie pour la lame", "unique", 2,
+    "Ganglion partagé en deux : dans quel liquide mettre la part destinée à la morphologie ?",
+    ["Formol tamponné"],
+    ["Inclusion en paraffine ensuite", "Morphologie conservée"],
+    "Fixateur",
+    "Il préserve l’architecture pour l’immunohistochimie.",
+    ("Collège français des pathologistes (CoPath) · Référentiel d’anatomie et cytologie pathologiques, item 293", "https://www.sfpathol.org"), saisie=unique("+Formol tamponné", "Sérum glucosé", "Alcool à 70°", "Eau distillée")))

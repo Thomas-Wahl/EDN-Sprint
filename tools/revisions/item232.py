@@ -1741,3 +1741,31 @@ C(Carte("v71-232-54", "232-07", "medicaments", "Aucun score à calculer", "uniqu
     "Situations",
     "L’antivitamine K y reste le seul choix oral.",
     ("ESC 2024 · Fibrillation atriale", "https://doi.org/10.1093/eurheartj/ehae176"), saisie=unique("+Rétrécissement mitral serré ou valve mécanique", "Insuffisance mitrale ou bioprothèse ancienne", "Prolapsus ou stent coronaire", "Bicuspidie ou plastie")))
+C(Carte("v71-232-55", "232-06", "signes", "Battements perdus", "unique", 2,
+    "FA à 140/min au stéthoscope, 100/min au poignet : que sont les battements manquants ?",
+    ["Systoles précoces peu éjectantes"],
+    ["Remplissage incomplet", "Mesure au stéthoscope"],
+    "Explication",
+    "Le ventricule, mal rempli, n’éjecte presque rien.",
+    ("ESC 2024 · Fibrillation atriale", "https://doi.org/10.1093/eurheartj/ehae176"), saisie=unique("+Systoles précoces peu éjectantes", "Extrasystoles ventriculaires bloquées", "Bruits d’origine respiratoire", "Ondes de reflux veineux")))
+C(Carte("v71-232-56", "232-06", "mecanismes", "Un cul-de-sac dangereux", "unique", 1,
+    "Fermeture percutanée en cas d’anticoagulant impossible : quelle poche du cœur obture-t-on ?",
+    ["Auricule gauche"],
+    ["Thrombus à l’ETO", "Flux ralenti"],
+    "Cavité",
+    "Neuf thrombus sur dix s’y forment dans la FA non valvulaire.",
+    ("ESC 2024 · Fibrillation atriale", "https://doi.org/10.1093/eurheartj/ehae176"), saisie=unique("+Auricule gauche", "Ventricule droit", "Sinus coronaire", "Fosse ovale")))
+C(Carte("v71-232-57", "232-06", "signes", "Un galop impossible", "unique", 3,
+    "Bruit présystolique lié à la contraction atriale : lequel disparaît dans la FA ?",
+    ["B4"],
+    ["Oreillette qui ne se contracte plus", "HTA"],
+    "Bruit",
+    "Il suppose une contraction efficace de l’oreillette.",
+    ("ESC 2024 · Fibrillation atriale", "https://doi.org/10.1093/eurheartj/ehae176"), saisie=unique("+B4", "B1", "B2", "B3")))
+C(Carte("v71-232-58", "232-06", "mecanismes", "Pas le temps de se remplir", "unique", 2,
+    "FA à 150/min : que se passe-t-il dans le ventricule entre deux battements rapprochés ?",
+    ["Diastoles courtes, éjection insuffisante"],
+    ["Pouls plus lent que le cœur", "Débit abaissé"],
+    "Mécanisme",
+    "Ralentir la cadence améliore le débit.",
+    ("ESC 2024 · Fibrillation atriale", "https://doi.org/10.1093/eurheartj/ehae176"), saisie=unique("+Diastoles courtes, éjection insuffisante", "Diastoles longues, éjection excessive", "Systoles absentes, reflux massif", "Valves fermées, pression nulle")))

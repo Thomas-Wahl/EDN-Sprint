@@ -667,3 +667,24 @@ C(Carte("v71-347-09", "347-08", "prises-en-charge", "Urètre infranchissable", "
     "Drainage",
     "Troubles de coagulation et tumeur de vessie le contre-indiquent.",
     ("Collège français des urologues (CFU) · Référentiel d’urologie, item 347 Rétention aiguë d’urine", "https://www.urofrance.org"), saisie=unique("+Cathéter sus-pubien", "Sonde de gros calibre forcée", "Néphrostomie bilatérale", "Sonde JJ")))
+C(Carte("v71-347-10", "347-06", "signes", "Rien à drainer", "unique", 1,
+    "Absence d’urines depuis hier : quel constat échographique écarte une rétention ?",
+    ["Vessie vide"],
+    ["Pas de globe", "Créatinine en hausse"],
+    "Constat",
+    "Le problème siège alors en amont : obstacle haut ou rein.",
+    ("Collège français des urologues (CFU) · Référentiel d’urologie, item 347 Rétention aiguë d’urine", "https://www.urofrance.org"), saisie=unique("+Vessie vide", "Rein ectopique", "Prostate volumineuse", "Paroi vésicale épaissie")))
+C(Carte("v71-347-11", "347-06", "etiologies", "Un seul rein, un seul tuyau", "unique", 1,
+    "Rein unique, plus d’urines, bassinet dilaté : quelle cause ?",
+    ["Obstacle urétéral"],
+    ["Calcul ou tumeur", "Sonde JJ en urgence"],
+    "Cause",
+    "Une dérivation urgente sauve ce rein.",
+    ("Collège français des urologues (CFU) · Référentiel d’urologie, item 347 Rétention aiguë d’urine", "https://www.urofrance.org"), saisie=unique("+Obstacle urétéral", "Nécrose tubulaire", "Glomérulonéphrite rapide", "Globe vésical")))
+C(Carte("v71-347-12", "347-06", "signes", "Un son plein sous l’ombilic", "unique", 1,
+    "Percussion d’une voussure sus-pubienne pleine d’urine : quel son ?",
+    ["Matité"],
+    ["Convexité vers le haut", "Envie d’uriner à la pression"],
+    "Son",
+    "La convexité est dirigée vers le haut.",
+    ("Collège français des urologues (CFU) · Référentiel d’urologie, item 347 Rétention aiguë d’urine", "https://www.urofrance.org"), saisie=unique("+Matité", "Tympanisme", "Gargouillement", "Sonorité normale")))

@@ -517,3 +517,24 @@ C(Carte("v71-038-07", "038-05", "mecanismes", "Syndrome de Klinefelter", "unique
     "Formule",
     "C’est la première cause génétique d’azoospermie non obstructive.",
     ("CFEF · Collège français d’urologie · Andrologie, infertilité masculine, item 38", "https://www.urofrance.org"), saisie=unique("+47,XXY", "45,X", "46,XX", "47,XYY")))
+C(Carte("v71-038-08", "038-07", "seuils", "Ni trop court, ni trop long", "unique", 1,
+    "Recueil de sperme au laboratoire : combien de jours sans éjaculation avant ?",
+    ["2 à 7 jours"],
+    ["Recueil sur place", "Contrôle à trois mois si anomalie"],
+    "Délai",
+    "Un résultat anormal se contrôle trois mois plus tard.",
+    ("CNGOF · Gynécologie obstétrique, référentiel du Collège, item 38 Infertilité du couple ; recommandations 2010", "https://www.cngof.fr"), saisie=unique("+2 à 7 jours", "12 à 24 heures", "3 à 4 semaines", "2 à 3 mois")))
+C(Carte("v71-038-09", "038-07", "imagerie", "Un produit qui passe ou non", "unique", 1,
+    "Produit de contraste injecté par le col : que cherche-t-on dans l’infertilité ?",
+    ["Perméabilité des trompes"],
+    ["Épreuve de Cotte", "Première partie du cycle"],
+    "But",
+    "Le produit doit passer dans le péritoine.",
+    ("CNGOF · Gynécologie obstétrique, référentiel du Collège, item 38 Infertilité du couple ; recommandations 2010", "https://www.cngof.fr"), saisie=unique("+Perméabilité des trompes", "Réserve ovarienne", "Qualité de la glaire", "Épaisseur du myomètre")))
+C(Carte("v71-038-10", "038-07", "biologie", "Combien d’ovocytes reste-t-il ?", "unique", 1,
+    "Quel dosage, stable pendant le cycle, estime le stock de follicules ?",
+    ["Hormone antimüllérienne"],
+    ["Comptage des follicules antraux associé", "Basse après 40 ans"],
+    "Dosage",
+    "On l’interprète avec le compte des follicules antraux.",
+    ("CNGOF · Gynécologie obstétrique, référentiel du Collège, item 38 Infertilité du couple ; recommandations 2010", "https://www.cngof.fr"), saisie=unique("+Hormone antimüllérienne", "Progestérone", "Prolactine", "Testostérone")))

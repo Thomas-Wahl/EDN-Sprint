@@ -591,3 +591,38 @@ C(Carte("v71-136-05", "136-07", "complications", "Assise elle a mal, couchée no
     "Suite",
     "Le blood patch ferme la brèche.",
     ("SFAR · Collège national des enseignants d’anesthésie-réanimation, item 136", "https://sfar.org"), saisie=unique("+Céphalées post-ponction", "Hypertension maligne", "Lombalgie chronique invalidante", "Rétention fécale")))
+C(Carte("v71-136-06", "136-04", "scores", "De I à VI", "unique", 1,
+    "Évaluer l’état de santé d’un opéré avant une anesthésie : quel score ?",
+    ["Score ASA"],
+    ["Classes I à VI", "Mortalité périopératoire"],
+    "Score",
+    "La classe III désigne une maladie sévère non menaçante à court terme.",
+    ("SFAR · Collège national des enseignants d’anesthésie-réanimation, item 136", "https://sfar.org"), saisie=unique("+Score ASA", "Score de Glasgow", "Score APACHE", "Score de Norton")))
+C(Carte("v71-136-07", "136-04", "scores", "Ouvrez la bouche", "unique", 1,
+    "Luette et piliers cachés bouche ouverte : quelle classification l’anesthésiste note-t-il ?",
+    ["Mallampati"],
+    ["Stades I à IV", "Intubation difficile probable"],
+    "Classification",
+    "Un stade III ou IV annonce une intubation délicate.",
+    ("SFAR · Collège national des enseignants d’anesthésie-réanimation, item 136", "https://sfar.org"), saisie=unique("+Mallampati", "Friedman", "Killip", "Forrest")))
+C(Carte("v71-136-08", "136-04", "seuils", "Pas la veille au soir", "unique", 1,
+    "Quel délai légal sépare la consultation d’anesthésie d’une opération prévue ?",
+    ["Plusieurs jours"],
+    ["Hors urgence", "Visite préanesthésique en plus"],
+    "Délai",
+    "Une visite a lieu en plus dans les heures qui précèdent.",
+    ("SFAR · Collège national des enseignants d’anesthésie-réanimation, item 136", "https://sfar.org"), saisie=unique("+Plusieurs jours", "Une heure", "Une demi-journée", "Six mois au minimum")))
+C(Carte("v71-136-09", "136-04", "medicaments", "À sauter ce matin-là", "unique", 2,
+    "Comprimés d’un diabétique de type 2 le jour d’une anesthésie : lequel suspendre ?",
+    ["Metformine"],
+    ["Acidose lactique", "Reprise après 48 heures si le rein va bien"],
+    "Traitement",
+    "Elle est reprise après contrôle de la fonction rénale.",
+    ("SFAR · Collège national des enseignants d’anesthésie-réanimation, item 136", "https://sfar.org"), saisie=unique("+Metformine", "Bisoprolol", "Lévothyroxine", "Atorvastatine")))
+C(Carte("v71-136-10", "136-04", "seuils", "Un café avant le bloc ?", "unique", 1,
+    "Eau ou café noir avant une anesthésie programmée : jusqu’à quand ?",
+    ["2 heures"],
+    ["Six heures pour les solides", "Risque d’inhalation"],
+    "Délai",
+    "Les solides demandent six heures de jeûne.",
+    ("SFAR · Collège national des enseignants d’anesthésie-réanimation, item 136", "https://sfar.org"), saisie=unique("+2 heures", "12 heures", "24 heures", "15 minutes")))

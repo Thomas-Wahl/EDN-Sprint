@@ -811,3 +811,17 @@ C(Carte("v71-164-13", "164-07", "germes", "Le cousin du virus", "unique", 3,
     "Virus",
     "La primo-infection survient un peu plus tard.",
     ("Société française de pédiatrie · Référentiel de pédiatrie, item 164", "https://www.sfpediatrie.com"), saisie=unique("+HHV-7", "HHV-8", "CMV", "EBV")))
+C(Carte("v71-164-14", "164-04", "germes", "Contagieux avant les taches", "unique", 1,
+    "Toux, yeux rouges et éruption qui part de derrière les oreilles : quel agent ?",
+    ["Virus de la rougeole"],
+    ["Paramyxovirus", "Vaccin ROR"],
+    "Agent",
+    "Un malade contamine 15 à 20 personnes non immunisées.",
+    ("CMIT · E. Pilly, ECN Pilly, item 164", "https://www.infectiologie.com"), saisie=unique("+Virus de la rougeole", "Parvovirus B19", "Herpèsvirus 6", "Streptocoque A")))
+C(Carte("v71-164-15", "164-04", "signes", "Avant l’éruption", "unique", 1,
+    "Muqueuse buccale, veille d’une éruption : que voit-on dans la rougeole ?",
+    ["Taches blanches sur les joues"],
+    ["Signe de Köplik", "Fugace"],
+    "Aspect",
+    "Elles disparaissent quand l’éruption se généralise.",
+    ("CMIT · E. Pilly, ECN Pilly, item 164", "https://www.infectiologie.com"), saisie=unique("+Taches blanches sur les joues", "Langue framboisée luisante", "Vésicules du palais", "Ulcères des lèvres")))

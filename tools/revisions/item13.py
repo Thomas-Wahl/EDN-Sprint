@@ -974,3 +974,31 @@ C(Carte("v71-013-21", "013-14", "seuils", "Le thermomètre du légiste", "unique
     "Perte",
     "Les vêtements, la corpulence et l’air ambiant modifient cette vitesse.",
     ("Collège des enseignants de médecine légale · Référentiel, item 13", "https://www.sfmlegale.fr"), saisie=unique("+≈ 1 °C", "≈ 5 °C", "≈ 0,1 °C", "≈ 10 °C")))
+C(Carte("v71-013-22", "013-13", "sante-publique", "Avant d’inhumer", "unique", 1,
+    "Mort suspecte signalée sur le certificat : quelle autorité délivre le permis d’inhumer ?",
+    ["Procureur de la République"],
+    ["Enquête et autopsie", "Corps à disposition de la justice"],
+    "Autorité",
+    "Le corps reste à la disposition de la justice.",
+    ("Ministère de la Santé · Certificat de décès et décret du 2 décembre 1996 sur la mort encéphalique", "https://www.legifrance.gouv.fr"), saisie=unique("+Procureur de la République", "Maire de la commune", "Préfet du département", "Directeur de l’hôpital")))
+C(Carte("v71-013-23", "013-07", "sante-publique", "Pas un arrêt de travail", "unique", 1,
+    "ITT inscrite après des coups : que traduit ce nombre de jours ?",
+    ["Gêne dans la vie courante"],
+    ["Se laver, s’habiller, manger", "Seuil de huit jours"],
+    "Sens",
+    "Elle s’applique aussi à un enfant ou à un retraité.",
+    ("MIPROF · Lettre de l’Observatoire national des violences faites aux femmes", "https://arretonslesviolences.gouv.fr"), saisie=unique("+Gêne dans la vie courante", "Durée de l’arrêt de travail", "Délai de cicatrisation", "Montant de l’indemnisation")))
+C(Carte("v71-013-24", "013-07", "seuils", "Un an de répit", "unique", 2,
+    "Juge aux affaires familiales et violences : combien de temps protège l’ordonnance ?",
+    ["12 mois"],
+    ["Prolongation possible", "Éviction du conjoint"],
+    "Durée",
+    "Elle peut être prolongée si un divorce est demandé.",
+    ("MIPROF · Lettre de l’Observatoire national des violences faites aux femmes", "https://arretonslesviolences.gouv.fr"), saisie=unique("+12 mois", "3 jours", "5 ans", "4 semaines")))
+C(Carte("v71-013-25", "013-07", "signes", "Seule contre tous", "unique", 1,
+    "Violences conjugales : quel procédé coupe la victime de ses soutiens ?",
+    ["Isolement"],
+    ["Téléphone surveillé", "Visites refusées"],
+    "Procédé",
+    "Il rend la demande d’aide plus difficile.",
+    ("MIPROF · Lettre de l’Observatoire national des violences faites aux femmes", "https://arretonslesviolences.gouv.fr"), saisie=unique("+Isolement", "Dénigrement", "Contrôle financier", "Lune de miel")))

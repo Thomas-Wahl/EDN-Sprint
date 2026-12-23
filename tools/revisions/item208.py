@@ -663,3 +663,24 @@ C(Carte("v71-208-13", "208-03", "sante-publique", "Le groupe le plus peuplé", "
     "Groupe",
     "C’est la première cause d’HTP.",
     ("ESC/ERS 2022 · Humbert M et al. Guidelines for the diagnosis and treatment of pulmonary hypertension. Eur Heart J 2022;43:3618-731", "https://doi.org/10.1093/eurheartj/ehac237"), saisie=unique("+Groupe 2", "Groupe 1", "Groupe 3", "Groupe 4")))
+C(Carte("v71-208-14", "208-05", "scores", "Marcher pour mesurer", "unique", 1,
+    "BPCO sévère : quel examen de terrain mesure distance et saturation ?",
+    ["Test de marche de 6 minutes"],
+    ["Couloir de 30 mètres", "Oxymètre et échelle de Borg"],
+    "Examen",
+    "Une désaturation peut conduire à une oxygénothérapie d’effort.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel de pneumologie, item 208 Insuffisance respiratoire chronique", "https://cep.splf.fr"), saisie=unique("+Test de marche de 6 minutes", "Épreuve d’effort maximale", "Polysomnographie", "Test de Schirmer")))
+C(Carte("v71-208-15", "208-05", "mecanismes", "Des volumes normaux, une diffusion basse", "unique", 3,
+    "Dyspnée, spirométrie intacte, transfert du CO effondré : quel lit est atteint ?",
+    ["Vasculaire"],
+    ["Hypertension pulmonaire", "Embolies répétées"],
+    "Compartiment",
+    "Hypertension pulmonaire et embolies répétées en sont les causes types.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel de pneumologie, item 208 Insuffisance respiratoire chronique", "https://cep.splf.fr"), saisie=unique("+Vasculaire", "Bronchique", "Pleural", "Musculaire")))
+C(Carte("v71-208-16", "208-05", "seuils", "Des poumons trop petits", "unique", 1,
+    "Fibrose, obésité ou cyphoscoliose : quel chiffre signe la restriction ?",
+    ["CPT < 80 % théorique"],
+    ["Pléthysmographie", "Volumes réduits"],
+    "Critère",
+    "La spirométrie seule ne suffit pas à l’affirmer.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel de pneumologie, item 208 Insuffisance respiratoire chronique", "https://cep.splf.fr"), saisie=unique("+CPT < 80 % théorique", "VR > 120 % théorique", "DLCO < 40 % théorique", "VEMS < 30 % théorique")))

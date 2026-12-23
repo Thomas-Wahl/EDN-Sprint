@@ -1147,3 +1147,38 @@ C(Carte("v71-050-27", "050-15", "mecanismes", "Une fixation trop haute", "unique
     "Anomalie",
     "Elle justifie de fixer aussi l’autre côté.",
     ("Collège français des urologues · Référentiel d’urologie, item 50", "https://www.urofrance.org"), saisie=unique("+Testicule en battant de cloche", "Varicocèle gauche ancienne", "Canal péritonéovaginal", "Ectopie crurale")))
+C(Carte("v71-050-28", "050-14", "etiologies", "Une peau blanche et rigide", "unique", 2,
+    "Anneau blanc nacré et décalottage impossible à 50 ans : quelle maladie ?",
+    ["Lichen scléreux"],
+    ["Risque de carcinome", "Dermocorticoïde fort"],
+    "Maladie",
+    "Une surveillance s’impose, car un cancer peut s’y développer.",
+    ("Collège français des urologues · Référentiel d’urologie, item 50", "https://www.urofrance.org"), saisie=unique("+Lichen scléreux", "Psoriasis inversé", "Vitiligo", "Candidose")))
+C(Carte("v71-050-29", "050-14", "seuils", "Laisser le temps", "unique", 1,
+    "Prépuce non rétractable et indolore chez un garçon : attendre jusqu’à quel âge ?",
+    ["Vers 5 à 7 ans"],
+    ["Adhérences banales", "Pas de décalottage forcé"],
+    "Âge",
+    "Un décalottage forcé crée des cicatrices.",
+    ("Collège français des urologues · Référentiel d’urologie, item 50", "https://www.urofrance.org"), saisie=unique("+Vers 5 à 7 ans", "Vers 6 à 9 mois", "Vers 2 à 3 ans", "Vers 16 à 18 ans")))
+C(Carte("v71-050-30", "050-14", "medicaments", "Avant la chirurgie", "unique", 1,
+    "Prépuce serré gênant la miction à 8 ans : quel traitement local essayer ?",
+    ["Dermocorticoïde"],
+    ["Quelques semaines", "Succès dans trois cas sur quatre"],
+    "Traitement",
+    "La posthectomie est proposée en cas d’échec.",
+    ("Collège français des urologues · Référentiel d’urologie, item 50", "https://www.urofrance.org"), saisie=unique("+Dermocorticoïde", "Antifongique", "Antiseptique", "Anesthésique local")))
+C(Carte("v71-050-31", "050-14", "etiologies", "Le gland qui rougit souvent", "unique", 1,
+    "Candidoses génitales répétées chez un homme de 55 ans : quelle maladie dépister ?",
+    ["Diabète"],
+    ["Glycémie à jeun", "Gliflozine possible"],
+    "Maladie",
+    "Une gliflozine peut aussi en être la cause.",
+    ("Collège français des urologues · Référentiel d’urologie, item 50", "https://www.urofrance.org"), saisie=unique("+Diabète", "Hyperthyroïdie", "Goutte", "Hémochromatose")))
+C(Carte("v71-050-32", "050-14", "seuils", "Quelques semaines de patience", "unique", 2,
+    "Corticoïde local sur un prépuce serré : quelle durée de traitement prévoir ?",
+    ["4 à 8 semaines"],
+    ["Une à deux applications par jour", "Décalottage doux associé"],
+    "Durée",
+    "On associe un décalottage doux et progressif.",
+    ("Collège français des urologues · Référentiel d’urologie, item 50", "https://www.urofrance.org"), saisie=unique("+4 à 8 semaines", "2 à 3 jours", "6 à 9 mois", "1 à 2 ans")))

@@ -2060,3 +2060,24 @@ C(Carte("v71-161-90", "161-03", "prises-en-charge", "Mieux vaut cibler", "unique
     "Stratégie",
     "Le résultat arrive en 48 heures environ.",
     ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+Attendre l’antibiogramme", "Fluoroquinolone d’emblée", "Dose unique de fosfomycine", "Hospitalisation")))
+C(Carte("v71-161-91", "161-01", "sante-publique", "Presque une banalité", "unique", 1,
+    "Infections urinaires au cours d’une vie de femme : quelle fréquence ?",
+    ["Environ une sur deux"],
+    ["Urètre court", "Pics à la jeunesse et après la ménopause"],
+    "Proportion",
+    "L’urètre court explique cette fréquence.",
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+Environ une sur deux", "Environ une sur cent", "Environ une sur vingt", "Presque toutes")))
+C(Carte("v71-161-92", "161-01", "scores", "Le diabète n’y change rien", "unique", 2,
+    "Dysurie sans fièvre chez une femme de 40 ans, HbA1c à 8 % : quelle catégorie ?",
+    ["Cystite simple"],
+    ["Fosfomycine en une prise", "Bandelette suffisante"],
+    "Catégorie",
+    "Le diabète ne compte plus parmi les facteurs de risque de complication.",
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+Cystite simple", "Cystite à risque de complication", "Pyélonéphrite simple", "Infection urinaire masculine")))
+C(Carte("v71-161-93", "161-01", "seuils", "L’âge qui classe seul", "unique", 2,
+    "Cystite d’une femme âgée en bonne forme : quel âge suffit à la dire à risque ?",
+    ["75 ans"],
+    ["Critères de Fried inutiles alors", "ECBU obligatoire"],
+    "Âge",
+    "Avant, il faut au moins trois critères de fragilité.",
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+75 ans", "45 ans", "55 ans", "95 ans")))

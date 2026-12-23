@@ -867,3 +867,24 @@ C(Carte("v71-228-12", "228-10", "mecanismes", "Douce la nuit, forte en marchant"
     "Pression",
     "Elle travaille quand le mollet se contracte.",
     ("HAS · Prise en charge de l’ulcère de jambe à prédominance veineuse hors pansement, 2006 ; dispositifs de compression médicale, 2010", "https://www.has-sante.fr"), saisie=unique("+Faible", "Maximale", "Constante jour et nuit", "Double de la marche")))
+C(Carte("v71-228-13", "228-04", "maladies", "Une plaie peu douloureuse", "unique", 1,
+    "Plaie peu profonde de la cheville sur peau brune, jambes gonflées : quel diagnostic ?",
+    ["Ulcère veineux"],
+    ["Contention indispensable", "IPS normal"],
+    "Diagnostic",
+    "La contention est la base du traitement.",
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Item 228, ulcère de jambe", "https://www.sfdermato.org"), saisie=unique("+Ulcère veineux", "Mal perforant", "Escarre", "Carcinome")))
+C(Carte("v71-228-14", "228-04", "signes", "Toujours au même endroit", "unique", 1,
+    "Plaie d’origine veineuse : où la trouve-t-on le plus souvent ?",
+    ["Sus-malléolaire interne"],
+    ["Guêtre", "Dermite ocre autour"],
+    "Siège",
+    "C’est là que la pression veineuse est la plus forte.",
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Item 228, ulcère de jambe", "https://www.sfdermato.org"), saisie=unique("+Sus-malléolaire interne", "Plante du pied", "Orteils", "Face antérieure du genou")))
+C(Carte("v71-228-15", "228-04", "etiologies", "Ne pas serrer cette jambe", "unique", 1,
+    "Plaie de jambe pour laquelle la compression forte est dangereuse : quelle origine ?",
+    ["Artérielle"],
+    ["IPS à 0,4", "Douleur calmée jambe pendante"],
+    "Origine",
+    "Une compression forte aggraverait l’ischémie.",
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Item 228, ulcère de jambe", "https://www.sfdermato.org"), saisie=unique("+Artérielle", "Veineuse", "Lymphatique", "Allergique")))

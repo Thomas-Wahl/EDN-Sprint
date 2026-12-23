@@ -1738,3 +1738,17 @@ C(Carte("v71-071-19", "071-21", "signes", "L’acide sur les incisives", "unique
     "Signe",
     "Elle touche surtout la face interne des incisives.",
     ("HAS · Anorexie mentale : prise en charge (2010)", "https://www.has-sante.fr"), saisie=unique("+Érosion de l’émail", "Gencives violettes", "Dents surnuméraires", "Tartre noir")))
+C(Carte("v71-071-20", "071-04", "biologie", "Une kaliémie qui trahit", "unique", 1,
+    "Joues gonflées, émail usé, malaises chez une jeune fille maigre : que redouter au ionogramme ?",
+    ["Hypokaliémie"],
+    ["Alcalose associée", "ECG nécessaire"],
+    "Anomalie",
+    "Elle expose à un trouble du rythme mortel.",
+    ("APA · DSM-5-TR", "https://www.psychiatry.org/psychiatrists/practice/dsm"), saisie=unique("+Hypokaliémie", "Hyperkaliémie", "Hypercalcémie", "Hypernatrémie")))
+C(Carte("v71-071-21", "071-04", "signes", "Remâcher en secret", "unique", 2,
+    "Remontée et remastication volontaires des aliments : quel terme ?",
+    ["Mérycisme"],
+    ["Pratiqué en cachette", "Conduite purgative ou apaisante"],
+    "Terme",
+    "Il est recherché à l’interrogatoire, car rarement avoué.",
+    ("APA · DSM-5-TR", "https://www.psychiatry.org/psychiatrists/practice/dsm"), saisie=unique("+Mérycisme", "Potomanie", "Pica", "Trichophagie")))

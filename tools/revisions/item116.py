@@ -561,3 +561,31 @@ C(Carte("v71-116-05", "116-02", "medicaments", "Une ordonnance peu utile", "uniq
     "Valeur",
     "L’histamine n’est pas le médiateur en cause.",
     ("CEDEF · Dermatologie, référentiel du Collège des enseignants en dermatologie de France, item 116 Prurit", "https://www.sfdermato.org"), saisie=unique("+Peu d’efficacité", "Efficacité constante", "Toxicité hépatique majeure", "Efficacité après un mois de traitement")))
+C(Carte("v71-116-06", "116-03", "maladies", "Tout le foyer se gratte", "unique", 1,
+    "Démangeaisons vespérales, poignets et fesses atteints, conjoint aussi : quel diagnostic ?",
+    ["Gale"],
+    ["Sarcoptes", "Traiter tout le foyer"],
+    "Diagnostic",
+    "Le prurit vient d’une réaction immunitaire au parasite.",
+    ("CEDEF · Dermatologie, référentiel du Collège des enseignants en dermatologie de France, item 116 Prurit", "https://www.sfdermato.org"), saisie=unique("+Gale", "Eczéma de contact", "Urticaire chronique", "Dermatite herpétiforme")))
+C(Carte("v71-116-07", "116-03", "mecanismes", "Une peau qui démange sans lésion", "unique", 1,
+    "Insuffisance rénale terminale et démangeaisons : de quel type de prurit s’agit-il ?",
+    ["Urémique"],
+    ["Sécheresse de la peau", "Gabapentine à dose réduite"],
+    "Type",
+    "La sécheresse cutanée et l’inflammation y contribuent.",
+    ("CEDEF · Dermatologie, référentiel du Collège des enseignants en dermatologie de France, item 116 Prurit", "https://www.sfdermato.org"), saisie=unique("+Urémique", "Cholestatique", "Neurogène", "Psychogène")))
+C(Carte("v71-116-08", "116-14", "medicaments", "Pas pour les aînés", "unique", 1,
+    "Hydroxyzine à 85 ans : à quelle famille d’antihistaminiques à éviter appartient-elle ?",
+    ["Sédatifs"],
+    ["Chutes et confusion", "Effet atropinique"],
+    "Famille",
+    "Cétirizine et loratadine sont mieux tolérées.",
+    ("CEDEF · Dermatologie, référentiel du Collège des enseignants en dermatologie de France, item 116 Prurit", "https://www.sfdermato.org"), saisie=unique("+Sédatifs", "Non anticholinergiques", "Topiques", "De deuxième génération")))
+C(Carte("v71-116-09", "116-14", "medicaments", "Ne pas masquer", "unique", 1,
+    "Démangeaisons diffuses inexpliquées : quelle prescription d’épreuve refuser ?",
+    ["Corticothérapie générale à l’aveugle"],
+    ["Lymphome masqué", "Bilan d’abord"],
+    "Prescription",
+    "Elle peut masquer un lymphome ou aggraver une gale.",
+    ("CEDEF · Dermatologie, référentiel du Collège des enseignants en dermatologie de France, item 116 Prurit", "https://www.sfdermato.org"), saisie=unique("+Corticothérapie générale à l’aveugle", "Émollient quotidien", "Bilan sanguin de base", "Antihistaminique peu sédatif")))

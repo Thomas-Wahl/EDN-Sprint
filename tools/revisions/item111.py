@@ -840,3 +840,24 @@ C(Carte("v71-111-16", "111-05", "medicaments", "Toutes au même stade", "unique"
     "Traitement",
     "L’éruption régresse après l’arrêt.",
     ("Collège des enseignants en dermatologie de France (CEDEF) · Dermatologie, item 111 Dermatoses faciales", "https://www.sfdermato.org"), saisie=unique("+Corticoïde", "Amoxicilline", "Paracétamol", "Metformine")))
+C(Carte("v71-111-17", "111-15", "maladies", "Des squames grasses", "unique", 1,
+    "Rougeurs et squames grasses de la barbe et des sillons du nez : quel diagnostic ?",
+    ["Dermatite séborrhéique"],
+    ["Malassezia", "Aggravée par le stress"],
+    "Diagnostic",
+    "Une forme profuse doit faire proposer un dépistage du VIH.",
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Dermatologie, item 111 Dermatoses faciales", "https://www.sfdermato.org"), saisie=unique("+Dermatite séborrhéique", "Rosacée", "Lupus cutané", "Couperose")))
+C(Carte("v71-111-18", "111-15", "medicaments", "Cibler une levure", "unique", 1,
+    "Plaques squameuses du visage dues à Malassezia : quel traitement local débuter ?",
+    ["Antifongique azolé local"],
+    ["Kétoconazole", "Gel moussant"],
+    "Traitement",
+    "L’entretien prévient les rechutes, fréquentes.",
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Dermatologie, item 111 Dermatoses faciales", "https://www.sfdermato.org"), saisie=unique("+Antifongique azolé local", "Antibiotique macrolide local", "Antiviral local", "Rétinoïde local")))
+C(Carte("v71-111-19", "111-15", "medicaments", "Quelques jours, pas plus", "unique", 2,
+    "Visage très rouge malgré le kétoconazole : quel complément sur quelques jours ?",
+    ["Dermocorticoïde faible"],
+    ["Désonide", "Cure courte"],
+    "Complément",
+    "Un usage prolongé expose à la couperose et à l’atrophie.",
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Dermatologie, item 111 Dermatoses faciales", "https://www.sfdermato.org"), saisie=unique("+Dermocorticoïde faible", "Isotrétinoïne orale", "Antibiotique oral", "Dermocorticoïde très fort")))

@@ -963,3 +963,24 @@ C(Carte("v71-129-15", "129-06", "maladies", "Une petite taille et des hanches us
     "Maladie",
     "Les vertèbres y sont aplaties sur la radiographie.",
     ("Collège français des enseignants en rhumatologie (COFER) · Item 129, arthrose", "https://www.rhumatologie.asso.fr"), saisie=unique("+Dysplasie spondylo-épiphysaire", "Maladie de Paget", "Spondyloarthrite axiale débutante", "Goutte")))
+C(Carte("v71-129-16", "129-22", "imagerie", "Un éperon sous la tête", "unique", 2,
+    "Arthrose glénohumérale, coiffe intacte : que montre la radiographie de face ?",
+    ["Ostéophyte inférieur de la tête humérale"],
+    ["Interligne pincé", "Coiffe respectée"],
+    "Signe",
+    "La tête reste centrée car la coiffe est conservée.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Item 129, arthrose", "https://www.rhumatologie.asso.fr"), saisie=unique("+Ostéophyte inférieur de la tête humérale", "Ascension avec pincement sous l’acromion", "Géode du trochiter avec calcification", "Luxation postérieure de l’épaule")))
+C(Carte("v71-129-17", "129-22", "signes", "Le geste perdu en premier", "unique", 2,
+    "Épaule arthrosique débutante : quelle rotation tester d’abord ?",
+    ["Externe"],
+    ["Coude au corps", "Amplitude passive aussi"],
+    "Rotation",
+    "La perte touche les mouvements actifs et passifs.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Item 129, arthrose", "https://www.rhumatologie.asso.fr"), saisie=unique("+Externe", "Interne", "Cervicale", "Lombaire")))
+C(Carte("v71-129-18", "129-22", "prises-en-charge", "Quand la coiffe a lâché", "unique", 2,
+    "Omarthrose excentrée sans tendons fonctionnels : quelle prothèse poser ?",
+    ["Prothèse inversée"],
+    ["Deltoïde utilisé", "Après 70 ans surtout"],
+    "Prothèse",
+    "Le deltoïde remplace alors les tendons rompus.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Item 129, arthrose", "https://www.rhumatologie.asso.fr"), saisie=unique("+Prothèse inversée", "Prothèse anatomique", "Prothèse de resurfaçage", "Prothèse à deux condyles")))

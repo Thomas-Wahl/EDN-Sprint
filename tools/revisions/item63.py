@@ -1390,3 +1390,38 @@ C(Carte("v71-063-45", "063-13", "etiologies", "Une psychose qui n’en est pas u
     "Maladie",
     "Un tératome de l’ovaire se cherche chez la femme jeune.",
     ("Collège national des universitaires de psychiatrie · Référentiel", "https://www.asso-aesp.fr"), saisie=unique("+Encéphalite anti-NMDA", "Neurolupus", "Maladie de Wilson", "Encéphalopathie de Wernicke")))
+C(Carte("v71-063-46", "063-01", "signes", "Une radio dans la tête", "unique", 2,
+    "« J’entends ce que je viens de penser » : quel phénomène ?",
+    ["Écho de la pensée"],
+    ["Automatisme mental", "Schizophrénie"],
+    "Phénomène",
+    "Il fait partie de l’automatisme mental.",
+    ("Collège national des universitaires de psychiatrie · Référentiel", "https://www.asso-aesp.fr"), saisie=unique("+Écho de la pensée", "Fuite des idées", "Barrage", "Dépersonnalisation")))
+C(Carte("v71-063-47", "063-01", "signes", "Je sais que ce n’est pas réel", "unique", 2,
+    "Perception sans objet, critiquée par le malade : quel mot ?",
+    ["Hallucinose"],
+    ["Critique conservée", "Cause neurologique ou oculaire"],
+    "Mot",
+    "Le syndrome de Charles Bonnet en est un exemple.",
+    ("Collège national des universitaires de psychiatrie · Référentiel", "https://www.asso-aesp.fr"), saisie=unique("+Hallucinose", "Illusion", "Délire", "Confabulation")))
+C(Carte("v71-063-48", "063-01", "signes", "Tout est un signe", "unique", 1,
+    "Paranoïa : quel mécanisme domine ?",
+    ["Interprétatif"],
+    ["Voiture garée, regard d’un passant", "Conviction immédiate"],
+    "Mécanisme",
+    "Il part d’une perception exacte, mal comprise.",
+    ("Collège national des universitaires de psychiatrie · Référentiel", "https://www.asso-aesp.fr"), saisie=unique("+Interprétatif", "Intuitif", "Imaginatif", "Hallucinatoire")))
+C(Carte("v71-063-49", "063-01", "signes", "Entre veille et sommeil", "unique", 2,
+    "Voix ou images fugaces juste avant de sombrer dans le sommeil : quel adjectif ?",
+    ["Hypnagogiques"],
+    ["Narcolepsie", "Souvent normales"],
+    "Adjectif",
+    "Au réveil, on les appelle hypnopompiques.",
+    ("Collège national des universitaires de psychiatrie · Référentiel", "https://www.asso-aesp.fr"), saisie=unique("+Hypnagogiques", "Hypnopompiques", "Oniriques", "Diurnes")))
+C(Carte("v71-063-50", "063-01", "signes", "Des fourmis imaginaires", "unique", 2,
+    "Cocaïnomane qui se gratte, « des bêtes rampent en moi » : quel type d’hallucination ?",
+    ["Cénesthésique"],
+    ["Sevrage alcoolique aussi", "Sensibilité interne"],
+    "Type",
+    "Le delirium et la cocaïne en sont des causes classiques.",
+    ("Collège national des universitaires de psychiatrie · Référentiel", "https://www.asso-aesp.fr"), saisie=unique("+Cénesthésique", "Gustative", "Olfactive", "Auditive")))

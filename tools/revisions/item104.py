@@ -1553,3 +1553,24 @@ C(Carte("v71-104-38", "104-03", "seuils", "Assez long pour compter", "unique", 1
     "Durée",
     "Deux poussées sont séparées d’au moins trente jours.",
     ("Collège des enseignants de neurologie · Sclérose en plaques", "https://www.cen-neurologie.fr"), saisie=unique("+24 heures", "10 minutes", "1 heure", "3 semaines")))
+C(Carte("v71-104-39", "104-11", "medicaments", "Pas guérir, mais freiner", "unique", 1,
+    "Interféron, natalizumab ou ocrélizumab : quel but dans la SEP ?",
+    ["Réduire les poussées et le handicap"],
+    ["Activité à l’IRM aussi", "Traitement prolongé"],
+    "But",
+    "Ils ne réparent pas les lésions anciennes.",
+    ("HAS · Guide ALD sclérose en plaques", "https://www.has-sante.fr"), saisie=unique("+Réduire les poussées et le handicap", "Remyéliniser les axones détruits", "Éliminer les plaques anciennes", "Calmer les douleurs")))
+C(Carte("v71-104-40", "104-11", "medicaments", "Plus vite, pas mieux", "unique", 2,
+    "Méthylprednisolone à forte dose dans la SEP : quel paramètre est amélioré ?",
+    ["La durée de la poussée"],
+    ["Récupération finale identique", "Voie orale possible"],
+    "Effet",
+    "Le pronostic à long terme reste le même.",
+    ("HAS · Guide ALD sclérose en plaques", "https://www.has-sante.fr"), saisie=unique("+La durée de la poussée", "Le handicap à dix ans", "Le nombre de plaques", "Le risque de forme progressive")))
+C(Carte("v71-104-41", "104-11", "seuils", "Une cure brève", "unique", 1,
+    "Un gramme de méthylprednisolone par jour dans la SEP : sur quelle période ?",
+    ["3 à 5 jours"],
+    ["Kaliémie, glycémie à surveiller", "Sans relais oral en général"],
+    "Durée",
+    "Un relais oral n’est en général pas utile.",
+    ("HAS · Guide ALD sclérose en plaques", "https://www.has-sante.fr"), saisie=unique("+3 à 5 jours", "3 à 5 semaines", "24 heures", "2 à 3 mois")))

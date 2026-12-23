@@ -1576,3 +1576,24 @@ C(Carte("v71-309-66", "309-08", "prises-en-charge", "Fouiller les archives", "un
     "Réflexe",
     "Une stabilité de deux ans rassure sur un nodule solide.",
     ("Collège des enseignants de pneumologie · Tumeurs du poumon", "https://cep-pneumo.org"), saisie=unique("+Comparer aux clichés antérieurs", "Biopsier d’emblée", "Opérer sans attendre", "Doser les marqueurs tumoraux")))
+C(Carte("v71-309-67", "309-01", "sante-publique", "Le plus agressif", "unique", 1,
+    "Tumeurs neuroendocrines de haut grade à petites cellules : quelle part des cancers du poumon ?",
+    ["Environ 15 %"],
+    ["Tabac presque constant", "Doublement rapide"],
+    "Proportion",
+    "L’adénocarcinome est devenu le plus fréquent.",
+    ("Collège des enseignants de pneumologie · Tumeurs du poumon", "https://cep-pneumo.org"), saisie=unique("+Environ 15 %", "Environ 60 %", "Environ 1 %", "Environ 85 %")))
+C(Carte("v71-309-68", "309-01", "biologie", "Une signature du poumon", "unique", 2,
+    "Métastase cérébrale d’un adénocarcinome : quel marqueur oriente vers le poumon ?",
+    ["TTF-1"],
+    ["Thyroïde aussi", "Marquage nucléaire"],
+    "Marqueur",
+    "Il marque aussi les cancers de la thyroïde.",
+    ("Collège des enseignants de pneumologie · Tumeurs du poumon", "https://cep-pneumo.org"), saisie=unique("+TTF-1", "CK20", "PSA", "CDX2")))
+C(Carte("v71-309-69", "309-01", "biologie", "Jamais fumé", "unique", 1,
+    "Femme asiatique non fumeuse et adénocarcinome bronchique : quel gène rechercher d’abord ?",
+    ["EGFR"],
+    ["Osimertinib", "Exons 19 et 21"],
+    "Gène",
+    "L’osimertinib cible cette mutation.",
+    ("Collège des enseignants de pneumologie · Tumeurs du poumon", "https://cep-pneumo.org"), saisie=unique("+EGFR", "KRAS", "BRCA1", "APC")))

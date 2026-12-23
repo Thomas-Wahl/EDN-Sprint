@@ -467,3 +467,17 @@ C(Carte("v71-153-07", "153-01", "signes", "Un silence inquiétant", "unique", 2,
     "Bruit",
     "Sa disparition fait craindre une thrombose de la prothèse.",
     ("ESC/EACTS 2021 · Vahanian A et al. Guidelines for the management of valvular heart disease. Eur Heart J 2022;43:561-632", "https://doi.org/10.1093/eurheartj/ehab395"), saisie=unique("+Un clic de fermeture", "Un galop présystolique", "Un frottement péricardique", "Un roulement diastolique")))
+C(Carte("v71-153-08", "153-03", "seuils", "Une image de départ", "unique", 2,
+    "Valve posée ce mois : quand programmer l’échographie qui servira de référence ?",
+    ["6 à 12 semaines après"],
+    ["Gradients de base", "Cicatrisation terminée"],
+    "Moment",
+    "Elle sert de point de comparaison pour toute la vie.",
+    ("ESC/EACTS 2021 · Vahanian A et al. Guidelines for the management of valvular heart disease. Eur Heart J 2022;43:561-632", "https://doi.org/10.1093/eurheartj/ehab395"), saisie=unique("+6 à 12 semaines après", "2 à 3 jours après", "5 à 6 ans après", "3 à 4 ans après")))
+C(Carte("v71-153-09", "153-03", "biologie", "Une fuite qui casse les globules", "unique", 2,
+    "Fuite autour d’une valve mécanique : quel bilan sanguin est perturbé ?",
+    ["Bilan d’hémolyse"],
+    ["LDH et haptoglobine", "Schizocytes"],
+    "Bilan",
+    "Les globules rouges se brisent contre le bord de l’anneau.",
+    ("ESC/EACTS 2021 · Vahanian A et al. Guidelines for the management of valvular heart disease. Eur Heart J 2022;43:561-632", "https://doi.org/10.1093/eurheartj/ehab395"), saisie=unique("+Bilan d’hémolyse", "Bilan lipidique", "Bilan phosphocalcique", "Bilan hépatique")))

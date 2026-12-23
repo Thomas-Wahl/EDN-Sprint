@@ -480,3 +480,10 @@ C(Carte("v71-273-02", "273-06", "maladies", "Un vaisseau mal placé", "unique", 
     "Nom",
     "L’angioscanner montre l’artère derrière l’œsophage.",
     ("Collégiale des universitaires en hépato-gastro-entérologie (CDU-HGE) · Référentiel, item 273 Dysphagie", "https://www.snfge.org"), saisie=unique("+Dysphagia lusoria", "Globus hystericus", "Pyrosis", "Odynophagie")))
+C(Carte("v71-273-03", "273-02", "maladies", "Avaler de travers", "unique", 1,
+    "Liquide qui ressort par le nez et toux immédiate en buvant : quel type de dysphagie ?",
+    ["Dysphagie oropharyngée"],
+    ["AVC ou SLA", "Pneumopathies à répétition"],
+    "Type",
+    "La nasofibroscopie de déglutition précise le mécanisme.",
+    ("Collégiale des universitaires en hépato-gastro-entérologie (CDU-HGE) · Référentiel, item 273 Dysphagie", "https://www.snfge.org"), saisie=unique("+Dysphagie oropharyngée", "Dysphagie œsophagienne", "Odynophagie", "Globus hystérique")))

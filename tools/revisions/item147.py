@@ -791,3 +791,17 @@ C(Carte("v71-147-23", "147-04", "prises-en-charge", "Deux flacons d’abord", "u
     "Moment",
     "Une dose déjà reçue rend souvent la culture stérile.",
     ("GPIP-SFP · Fièvre du nourrisson de moins de 3 mois, recommandations", "https://gpip.sfpediatrie.com"), saisie=unique("+Avant tout antibiotique", "Après la première perfusion", "Au bout de 48 heures", "Après le scanner")))
+C(Carte("v71-147-24", "147-03", "etiologies", "Une fièvre, mais chez qui ?", "unique", 1,
+    "Splénectomie, chimiothérapie, corticoïdes : quel terrain rend une fièvre urgente ?",
+    ["Immunodépression"],
+    ["Neutropénie", "Antibiothérapie sans attendre"],
+    "Terrain",
+    "Une fièvre du neutropénique se traite dans l’heure.",
+    ("CMIT · E. Pilly, ECN Pilly, fièvre aiguë", "https://www.infectiologie.com"), saisie=unique("+Immunodépression", "Allergie aux pollens", "Surpoids", "Hypercholestérolémie")))
+C(Carte("v71-147-25", "147-03", "etiologies", "Une urgence de voyageur", "unique", 1,
+    "Fièvre dans les trois mois après un séjour tropical : que chercher le jour même ?",
+    ["Paludisme"],
+    ["Frottis et goutte épaisse", "Chimioprophylaxie mal suivie"],
+    "Diagnostic",
+    "Le frottis se fait en urgence, résultat en deux heures.",
+    ("CMIT · E. Pilly, ECN Pilly, fièvre aiguë", "https://www.infectiologie.com"), saisie=unique("+Paludisme", "Dengue", "Fièvre typhoïde", "Schistosomose")))

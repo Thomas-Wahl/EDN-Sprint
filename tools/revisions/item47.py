@@ -1631,3 +1631,10 @@ C(Carte("v71-047-19", "047-22", "signes", "La fin d’un dépistage", "unique", 
     "Étape",
     "Après, une boiterie ou une inégalité de longueur alerte.",
     ("SOFOP · Société française d’orthopédie pédiatrique", "https://www.sofop.org"), saisie=unique("+Acquisition de la marche", "Fermeture de la fontanelle", "Station assise sans appui", "Acquisition de la propreté")))
+C(Carte("v71-047-20", "047-13", "etiologies", "Une surdité qui arrive tard", "unique", 1,
+    "Infection maternelle banale au premier trimestre, enfant sourd à 3 ans : quel virus ?",
+    ["Cytomégalovirus"],
+    ["Première cause infectieuse de surdité", "Salive des petits enfants"],
+    "Virus",
+    "La surdité peut apparaître après une audition normale à la naissance.",
+    ("HAS · Surdité de l’enfant : repérage et diagnostic", "https://www.has-sante.fr"), saisie=unique("+Cytomégalovirus", "Rotavirus", "Virus respiratoire syncytial", "Rhinovirus")))

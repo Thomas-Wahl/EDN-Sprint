@@ -358,3 +358,17 @@ C(Carte("v71-318-09", "318-02", "biologie", "Une prise de sang suffit", "unique"
     "Examen",
     "Ni myélogramme ni biopsie ne sont nécessaires.",
     ("Société française d’hématologie · Référentiel, item 318 Leucémie lymphoïde chronique", "https://sfh.hematologie.net"), saisie=unique("+Immunophénotypage sanguin", "Myélogramme", "Biopsie ganglionnaire", "Caryotype constitutionnel")))
+C(Carte("v71-318-10", "318-04", "biologie", "Des taches sur la lame", "unique", 2,
+    "Frottis d’une LLC : à quoi correspondent les ombres décrites par le biologiste ?",
+    ["Cellules écrasées"],
+    ["Lymphocytes fragiles", "Étalement de la lame"],
+    "Nature",
+    "Les lymphocytes, fragiles, éclatent à l’étalement.",
+    ("Société française d’hématologie · Référentiel, item 318 Leucémie lymphoïde chronique", "https://sfh.hematologie.net"), saisie=unique("+Cellules écrasées", "Plaquettes géantes", "Parasites sanguins", "Précipités de colorant")))
+C(Carte("v71-318-11", "318-04", "complications", "Des infections à répétition", "unique", 2,
+    "Pneumonies à répétition au cours d’une LLC : quelle anomalie des protides l’explique ?",
+    ["Hypogammaglobulinémie"],
+    ["Vaccins anti-pneumococciques", "Immunoglobulines substitutives"],
+    "Anomalie",
+    "Des perfusions d’immunoglobulines sont parfois nécessaires.",
+    ("Société française d’hématologie · Référentiel, item 318 Leucémie lymphoïde chronique", "https://sfh.hematologie.net"), saisie=unique("+Hypogammaglobulinémie", "Pic des alpha-2", "Hyperalbuminémie", "Bloc bêta-gamma")))

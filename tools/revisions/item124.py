@@ -673,3 +673,17 @@ C(Carte("v71-124-04", "124-18", "biologie", "Un dosage à la bonne heure", "uniq
     "Moment",
     "La sécrétion culmine au réveil et varie d’un jour à l’autre.",
     ("Collège des enseignants d’endocrinologie (CEEDMM) · Référentiel, item 124 ; SFE-AFU, déficit androgénique lié à l’âge", "https://www.sfendocrino.org"), saisie=unique("+Le matin, deux fois", "Le soir, une seule fois", "À minuit", "Après un repas, une fois par an")))
+C(Carte("v71-124-05", "124-14", "imagerie", "Un saignement à explorer", "unique", 1,
+    "Saignement après la ménopause : quel examen mesure l’endomètre ?",
+    ["Échographie endovaginale"],
+    ["Cancer de l’endomètre", "Biopsie ensuite"],
+    "Examen",
+    "Un endomètre épais impose un prélèvement.",
+    ("CNGOF-GEMVi 2021 · Recommandations pour la pratique clinique : prise en charge de la femme ménopausée", "https://www.cngof.fr"), saisie=unique("+Échographie endovaginale", "Hystérosalpingographie", "Colposcopie", "Scanner pelvien")))
+C(Carte("v71-124-06", "124-14", "seuils", "Une muqueuse trop épaisse", "unique", 2,
+    "Biopsie à la pipelle : quelle épaisseur la justifie ?",
+    ["> 4 mm"],
+    ["Biopsie à la pipelle", "Hystéroscopie"],
+    "Seuil",
+    "En dessous, le risque de cancer est inférieur à 1 %.",
+    ("CNGOF-GEMVi 2021 · Recommandations pour la pratique clinique : prise en charge de la femme ménopausée", "https://www.cngof.fr"), saisie=unique("+> 4 mm", "> 1 mm", "> 15 mm", "> 25 mm")))
