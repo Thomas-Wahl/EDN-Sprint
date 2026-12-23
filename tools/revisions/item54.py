@@ -416,3 +416,17 @@ C(Carte("v71-054-06", "054-06", "maladies", "Tête fémorale menacée", "unique"
     "Infection",
     "La pression du pus écrase les vaisseaux de la tête.",
     ("GPIP-SFP · Infections ostéoarticulaires de l’enfant, propositions 2023", "https://gpip.sfpediatrie.com"), saisie=unique("+Arthrite septique de hanche", "Spondylodiscite", "Ostéomyélite du tibia", "Ténosynovite")))
+C(Carte("v71-054-07", "054-01", "signes", "Refus de poser le pied", "unique", 3,
+    "Tout-petit qui ne veut plus poser le pied : comment l’interpréter ?",
+    ["Équivalent de boiterie"],
+    ["Examen de la hanche", "Fièvre à chercher"],
+    "Interprétation",
+    "On explore comme si l’enfant boitait.",
+    ("SOFOP · Collège de chirurgie orthopédique pédiatrique, item 54 Boiterie chez l’enfant", "https://www.sofop.org"), saisie=unique("+Équivalent de boiterie", "Caprice", "Retard moteur", "Peur du noir")))
+C(Carte("v71-054-08", "054-01", "signes", "Bassin qui penche", "unique", 4,
+    "Fessier trop faible : quel nom donne-t-on à la marche ?",
+    ["Dandinante"],
+    ["Trendelenburg", "Luxation de hanche ou myopathie"],
+    "Marche",
+    "Elle est dite « de canard » quand les deux côtés sont atteints.",
+    ("SOFOP · Collège de chirurgie orthopédique pédiatrique, item 54 Boiterie chez l’enfant", "https://www.sofop.org"), saisie=unique("+Dandinante", "Talonnante", "Fauchante", "Ébrieuse")))

@@ -1211,3 +1211,38 @@ C(Carte("v71-356-10", "356-17", "complications", "Cicatrice qui suinte", "unique
     "Complication",
     "Ouvrir quelques points suffit, l’antibiotique est rarement utile.",
     ("WSES · Jerusalem guidelines, appendicite aiguë (2020)", "https://doi.org/10.1186/s13017-020-00306-3"), saisie=unique("+Abcès de paroi", "Éventration", "Chéloïde", "Hématome ancien")))
+C(Carte("v71-356-11", "356-01", "signes", "Saute, petit", "unique", 3,
+    "Quel petit test réveille l’irritation péritonéale d’un enfant ?",
+    ["Sauter à cloche-pied"],
+    ["Douleur à droite", "Descente du lit prudente"],
+    "Test",
+    "Un enfant qui saute sans mal a rarement une péritonite.",
+    ("Société française de chirurgie pédiatrique", "https://www.sfcp.fr"), saisie=unique("+Sauter à cloche-pied", "Souffler dans une paille", "Lever les bras", "Fermer les yeux")))
+C(Carte("v71-356-12", "356-01", "signes", "Appendice en arrière", "unique", 4,
+    "Appendice placé derrière le cæcum : où l’enfant a-t-il mal ?",
+    ["Région lombaire droite"],
+    ["Peu de défense en avant", "Fait penser au rein"],
+    "Siège",
+    "Une bandelette urinaire peut être un peu positive.",
+    ("Société française de chirurgie pédiatrique", "https://www.sfcp.fr"), saisie=unique("+Région lombaire droite", "Épaule gauche", "Aine gauche", "Creux épigastrique")))
+C(Carte("v71-356-13", "356-01", "signes", "Envies fréquentes", "unique", 4,
+    "Appendicite plongeant dans le petit bassin : quel signe urinaire apparaît ?",
+    ["Pollakiurie"],
+    ["Vessie irritée", "ECBU stérile"],
+    "Signe",
+    "Le toucher rectal réveille la douleur à droite.",
+    ("Société française de chirurgie pédiatrique", "https://www.sfcp.fr"), saisie=unique("+Pollakiurie", "Anurie", "Pneumaturie", "Énurésie")))
+C(Carte("v71-356-14", "356-01", "maladies", "Ventre après un rhume", "unique", 4,
+    "Rhume puis douleur à droite, échographie normale côté appendice : quel diagnostic ?",
+    ["Adénolymphite mésentérique"],
+    ["Virus récent", "Guérison en quelques jours"],
+    "Diagnostic",
+    "On réexamine l’enfant le lendemain.",
+    ("Société française de chirurgie pédiatrique", "https://www.sfcp.fr"), saisie=unique("+Adénolymphite mésentérique", "Invagination intestinale", "Torsion du testicule", "Colique néphrétique")))
+C(Carte("v71-356-15", "356-01", "signes", "Il ne tend plus la jambe", "unique", 4,
+    "Tout-petit fébrile : quelle posture de la jambe trahit l’appendicite ?",
+    ["Cuisse droite fléchie"],
+    ["Psoïtis", "Extension douloureuse"],
+    "Posture",
+    "L’appendice irrite le psoas voisin.",
+    ("Société française de chirurgie pédiatrique", "https://www.sfcp.fr"), saisie=unique("+Cuisse droite fléchie", "Cuisse gauche tendue", "Pied en équin", "Genou en recurvatum")))

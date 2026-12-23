@@ -616,3 +616,10 @@ C(Carte("v70-191-08", "191-11", "sante-publique", "Immunodépression", "unique",
     "Vaccination",
     "Immunité meilleure à distance.",
     ("HCSP 2014 et calendrier vaccinal 2025 · Vaccination des personnes immunodéprimées ou aspléniques", "https://www.hcsp.fr"), saisie=unique("+Entre deux cures", "Pendant l’aplasie", "Jamais", "Trois ans après")))
+C(Carte("v71-191-01", "191-01", "seuils", "Une heure", "unique", 3,
+    "Neutropénie fébrile : combien de temps avant la première perfusion ?",
+    ["1 heure"],
+    ["Hémocultures puis bêtalactamine", "Urgence vitale"],
+    "Délai",
+    "On n’attend ni radio ni résultat.",
+    ("ECIL et IDSA 2010-2018 · Neutropénie fébrile : prise en charge empirique ; MASCC", "https://www.ecil-leukaemia.com"), saisie=unique("+1 heure", "4 heures", "12 heures", "24 heures")))

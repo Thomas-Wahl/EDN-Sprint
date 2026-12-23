@@ -351,3 +351,10 @@ C(Carte("v71-256-09", "256-06", "mecanismes", "Entraînement et tension", "uniqu
     "Évolution",
     "Le gain équivaut à celui d’un médicament chez certains patients.",
     ("Société française de médecine de l’exercice et du sport · Référentiel, item 256 Aptitude au sport", "https://www.sfmes.org"), saisie=unique("+Elle baisse", "Elle monte", "Elle reste fixe", "Elle devient variable")))
+C(Carte("v71-256-10", "256-06", "complications", "Sportive en déficit d’énergie", "unique", 4,
+    "Quelle lésion osseuse guette une sportive en déficit d’énergie ?",
+    ["Fracture de fatigue"],
+    ["Aménorrhée", "Tibia ou métatarse"],
+    "Lésion",
+    "Corriger les apports passe avant la reprise de l’entraînement.",
+    ("Société française de médecine de l’exercice et du sport · Référentiel, item 256 Aptitude au sport", "https://www.sfmes.org"), saisie=unique("+Fracture de fatigue", "Ostéome ostéoïde", "Luxation récidivante", "Goutte")))

@@ -832,3 +832,17 @@ C(Carte("v71-301-07", "301-10", "biologie", "Utérus et Lynch", "unique", 7,
     "Syndrome",
     "Coloscopie tous les deux ans, et surveillance gynécologique.",
     ("SNFGE · Thésaurus national de cancérologie digestive, cancer du côlon et du rectum", "https://www.snfge.org/tncd"), saisie=unique("+Syndrome de Lynch", "Syndrome de Cowden", "Syndrome de Gardner", "Syndrome de Li-Fraumeni")))
+C(Carte("v71-301-08", "301-01", "maladies", "Voie de la méthylation", "unique", 6,
+    "Quelle anomalie plane du côlon droit mène au cancer par méthylation ?",
+    ["Lésion festonnée sessile"],
+    ["Chapeau de mucus", "Voie MSI"],
+    "Anomalie",
+    "Difficile à voir, elle explique une part des cancers d’intervalle.",
+    ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 301", "https://www.snfge.org"), saisie=unique("+Lésion festonnée sessile", "Polype hyperplasique du rectum", "Angiodysplasie", "Pseudopolype inflammatoire")))
+C(Carte("v71-301-09", "301-01", "maladies", "HPV et marge anale", "unique", 4,
+    "HPV 16 : de quelle tumeur maligne de l’anus est-il responsable ?",
+    ["Carcinome épidermoïde"],
+    ["Radiochimiothérapie", "VIH"],
+    "Tumeur",
+    "La chirurgie n’est pas le premier traitement.",
+    ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 301", "https://www.snfge.org"), saisie=unique("+Carcinome épidermoïde", "Adénocarcinome", "Mélanome", "Lymphome")))

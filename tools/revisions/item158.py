@@ -1320,3 +1320,17 @@ C(Carte("v71-158-04", "158-14", "medicaments", "Hormone et choc", "unique", 5,
     "Hormone",
     "Elle retient aussi l’eau par les récepteurs V2.",
     ("Surviving Sepsis Campaign 2021", "https://doi.org/10.1007/s00134-021-06506-y"), saisie=unique("+Vasopressine", "Ocytocine", "Aldostérone", "Cortisol")))
+C(Carte("v71-158-05", "158-01", "mecanismes", "Infection qui déraille", "unique", 4,
+    "Qu’est-ce qui sépare un sepsis d’une simple infection ?",
+    ["Dysfonction d’organe"],
+    ["SOFA augmenté de 2 points", "Réponse dérégulée"],
+    "Critère",
+    "On n’utilise plus le SIRS pour le définir.",
+    ("Sepsis-3 (JAMA 2016)", "https://doi.org/10.1001/jama.2016.0287"), saisie=unique("+Dysfonction d’organe", "Fièvre élevée", "Hémoculture positive", "Leucocytes élevés")))
+C(Carte("v71-158-06", "158-01", "scores", "Score de l’enfant", "unique", 6,
+    "Sepsis pédiatrique : quel score a remplacé les anciens critères en 2024 ?",
+    ["Phoenix"],
+    ["Quatre systèmes", "Deux points suffisent"],
+    "Score",
+    "Il compte respiration, circulation, coagulation et conscience.",
+    ("Sepsis-3 (JAMA 2016)", "https://doi.org/10.1001/jama.2016.0287"), saisie=unique("+Phoenix", "Apgar", "Glasgow", "PRISM")))

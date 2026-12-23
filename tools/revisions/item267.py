@@ -3000,3 +3000,31 @@ C(Carte("v71-267-41", "267-17", "prises-en-charge", "Goûter du dialysé", "uniq
     "En-cas",
     "Cuire les légumes à grande eau fait baisser leur potassium.",
     ("UK Kidney Association · Hyperkaliémie (2023)", "https://www.ukkidney.org/sites/renal.org/files/FINAL%20VERSION%20-%20UKKA%20CLINICAL%20PRACTICE%20GUIDELINE%20-%20MANAGEMENT%20OF%20HYPERKALAEMIA%20IN%20ADULTS%20-%20191223_0.pdf"), saisie=unique("+Fruits secs", "Pain blanc", "Riz soufflé", "Pomme cuite")))
+C(Carte("v71-267-42", "267-04", "signes", "Acidose et tension", "unique", 3,
+    "Acidose majeure : quel signe impose la réanimation d’emblée ?",
+    ["Collapsus"],
+    ["Marbrures", "Catécholamines moins efficaces"],
+    "Signe",
+    "L’acidose diminue la réponse vasculaire aux catécholamines.",
+    ("MSD · Troubles acido-basiques", "https://www.msdmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/acid-base-disorders"), saisie=unique("+Collapsus", "Prurit", "Hyperacousie", "Constipation")))
+C(Carte("v71-267-43", "267-04", "signes", "Alcalose et cerveau", "unique", 5,
+    "Alcalose métabolique profonde : quel accident neurologique redouter ?",
+    ["Convulsions"],
+    ["pH supérieur à 7,55", "Calcium ionisé bas"],
+    "Accident",
+    "Le débit sanguin cérébral diminue.",
+    ("MSD · Troubles acido-basiques", "https://www.msdmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/acid-base-disorders"), saisie=unique("+Convulsions", "Paraplégie", "Cécité", "Aphasie définitive")))
+C(Carte("v71-267-44", "267-04", "mecanismes", "Crampes et pH", "unique", 6,
+    "Pourquoi une alcalose donne-t-elle des fourmis et des spasmes ?",
+    ["Baisse du calcium ionisé"],
+    ["Plus de liaison à l’albumine", "Main d’accoucheur"],
+    "Mécanisme",
+    "Le calcium total, lui, reste normal.",
+    ("MSD · Troubles acido-basiques", "https://www.msdmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/acid-base-disorders"), saisie=unique("+Baisse du calcium ionisé", "Hausse du potassium", "Excès de lactates", "Perte de fer")))
+C(Carte("v71-267-45", "267-04", "complications", "Ion qui sort", "unique", 3,
+    "Acidose aiguë : quel ion dosé en urgence menace le rythme ?",
+    ["Potassium"],
+    ["ECG immédiat", "Échange avec H⁺"],
+    "Ion",
+    "Il rechute vite dès que l’acidose est corrigée.",
+    ("MSD · Troubles acido-basiques", "https://www.msdmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/acid-base-disorders"), saisie=unique("+Potassium", "Magnésium", "Chlore", "Phosphate")))

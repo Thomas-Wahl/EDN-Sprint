@@ -653,3 +653,10 @@ C(Carte("v71-236-09", "236-06", "medicaments", "Nerf vague bloqué", "unique", 3
     "Médicament",
     "Elle est inutile si le bloc siège sous le faisceau de His.",
     ("ESC 2021 Guidelines on cardiac pacing and cardiac resynchronization therapy. Eur Heart J 2021;42:3427-520", "https://doi.org/10.1093/eurheartj/ehab364"), saisie=unique("+Atropine", "Adénosine", "Digoxine", "Amiodarone")))
+C(Carte("v71-236-10", "236-02", "imagerie", "Axe très à gauche", "unique", 5,
+    "Quelle anomalie dévie l’axe au-delà de -30° avec des QRS presque fins ?",
+    ["Hémibloc antérieur gauche"],
+    ["qR en DI et aVL", "Bloc bifasciculaire"],
+    "Anomalie",
+    "Une syncope sur ce tracé fait craindre un BAV complet.",
+    ("Collège national des enseignants de cardiologie (CNEC) · Référentiel de cardiologie, item 236", "https://www.sfcardio.fr"), saisie=unique("+Hémibloc antérieur gauche", "Hémibloc postérieur gauche", "Bloc du faisceau de His", "Bloc sino-auriculaire")))

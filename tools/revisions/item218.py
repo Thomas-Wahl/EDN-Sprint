@@ -614,3 +614,24 @@ C(Carte("v71-218-05", "218-14", "germes", "Ver qui passe au poumon", "unique", 7
     "Parasite",
     "L’examen des selles est négatif à ce stade : les œufs viennent deux mois après.",
     ("ANOFEL · Parasitologie et mycologie médicales, éosinophilies parasitaires", "https://anofel.net"), saisie=unique("+Ascaris", "Oxyure", "Trichine", "Ténia")))
+C(Carte("v71-218-06", "218-09", "medicaments", "Larves avant cortisone", "unique", 5,
+    "Séjour tropical ancien, corticoïdes prévus : que donner d’abord ?",
+    ["Ivermectine"],
+    ["Anguillules", "Dose unique"],
+    "Molécule",
+    "L’anguillule survit trente ans dans l’intestin.",
+    ("Collège français des enseignants d’hématologie · Référentiel, item 218 Éosinophilie", "https://www.sfh.hematologie.net"), saisie=unique("+Ivermectine", "Praziquantel", "Albendazole seul", "Métronidazole")))
+C(Carte("v71-218-07", "218-09", "maladies", "Asthme, purpura, pied tombant", "unique", 6,
+    "Quelle vascularite associe asthme tardif et éosinophiles élevés ?",
+    ["Vascularite EGPA"],
+    ["Anciennement Churg-Strauss", "ANCA anti-MPO"],
+    "Vascularite",
+    "L’atteinte cardiaque fait le pronostic.",
+    ("Collège français des enseignants d’hématologie · Référentiel, item 218 Éosinophilie", "https://www.sfh.hematologie.net"), saisie=unique("+Vascularite EGPA", "Artérite de Takayasu", "Maladie de Wegener", "Vascularite à IgA")))
+C(Carte("v71-218-08", "218-09", "complications", "Cœur menacé", "unique", 6,
+    "Hyperéosinophilie et troponine haute : quelle atteinte craindre ?",
+    ["Myocardite à éosinophiles"],
+    ["IRM cardiaque", "Corticoïdes en urgence"],
+    "Atteinte",
+    "Une fibrose endomyocardique peut suivre.",
+    ("Collège français des enseignants d’hématologie · Référentiel, item 218 Éosinophilie", "https://www.sfh.hematologie.net"), saisie=unique("+Myocardite à éosinophiles", "Infarctus par athérome", "Péricardite virale", "Endocardite bactérienne")))

@@ -325,3 +325,17 @@ C(Carte("v71-255-05", "255-03", "biologie", "Sucre dans les urines", "unique", 4
     "Valeur",
     "Le rein de la femme enceinte laisse passer du glucose à glycémie normale.",
     ("CNGOF-SFD · Le diabète gestationnel, recommandations pour la pratique clinique (2010)", "https://www.cngof.fr"), saisie=unique("+Aucune valeur", "Bonne sensibilité", "Bonne spécificité", "Valeur après 24 SA")))
+C(Carte("v71-255-06", "255-01", "prises-en-charge", "Sirop mal toléré", "unique", 6,
+    "HGPO mal tolérée après une chirurgie bariatrique : quelle méthode de dépistage ?",
+    ["Autosurveillance glycémique"],
+    ["Une semaine de mesures", "24 à 28 SA"],
+    "Méthode",
+    "Le sirop peut provoquer un dumping après un bypass.",
+    ("CNGOF-SFD · Le diabète gestationnel, recommandations pour la pratique clinique (2010)", "https://www.cngof.fr"), saisie=unique("+Autosurveillance glycémique", "HbA1c seule", "Bandelette urinaire", "Fructosamine")))
+C(Carte("v71-255-07", "255-05", "medicaments", "Régime insuffisant", "unique", 2,
+    "Glycémies trop hautes après dix jours de régime : que prescrire à une femme enceinte ?",
+    ["Insuline"],
+    ["Ne traverse pas le placenta", "Jusqu’à l’accouchement"],
+    "Traitement",
+    "On l’arrête le plus souvent à la naissance.",
+    ("CNGOF-SFD · Le diabète gestationnel, recommandations pour la pratique clinique (2010)", "https://www.cngof.fr"), saisie=unique("+Insuline", "Sulfamide", "Gliflozine", "Agoniste du GLP-1")))

@@ -625,3 +625,17 @@ C(Carte("v71-347-03", "347-11", "complications", "Après le sondage", "unique", 
     "Complication",
     "La polyurie entraîne une perte de sodium et d’eau. On compense en partie et on surveille la natrémie et le potassium.",
     ("AFU · Recommandations sur la prise en charge de la rétention aiguë d’urine", "https://www.urofrance.org"), saisie=unique("+Syndrome de levée d’obstacle", "Diabète sucré", "Choc septique", "Hématome du rein")))
+C(Carte("v71-347-04", "347-03", "etiologies", "Vessie bloquée et jambes engourdies", "unique", 5,
+    "Rétention d’urine d’une femme de 30 ans : quelle origine craindre d’abord ?",
+    ["Neurologique"],
+    ["Moelle ou queue de cheval", "SEP possible"],
+    "Origine",
+    "L’obstacle prostatique n’existe pas chez elle : on cherche plus haut.",
+    ("AFU · Recommandations sur la prise en charge de la rétention aiguë d’urine", "https://www.urofrance.org"), saisie=unique("+Neurologique", "Prostatique", "Lithiasique", "Tumorale")))
+C(Carte("v71-347-05", "347-03", "medicaments", "Vessie qui ne se contracte plus", "unique", 4,
+    "Quelle classe de médicaments paralyse le détrusor ?",
+    ["Anticholinergiques"],
+    ["Bouche sèche", "Confusion de l’âgé"],
+    "Classe",
+    "Certains collyres et antihistaminiques en ont l’effet.",
+    ("AFU · Recommandations sur la prise en charge de la rétention aiguë d’urine", "https://www.urofrance.org"), saisie=unique("+Anticholinergiques", "Bêtabloquants", "Statines", "Diurétiques")))

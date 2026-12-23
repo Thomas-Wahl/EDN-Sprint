@@ -426,3 +426,17 @@ C(Carte("v71-019-11", "019-05", "sante-publique", "Trois mois de résidence", "u
     "Durée",
     "Les demandeurs d’asile sont soumis à ce délai, sauf les mineurs.",
     ("CUESP · Santé publique, référentiel du Collège universitaire des enseignants de santé publique, item 19", "https://www.cuesp.fr"), saisie=unique("+3 mois", "1 semaine", "2 ans", "5 ans")))
+C(Carte("v71-019-12", "019-05", "sante-publique", "Caisse nationale de solidarité", "unique", 4,
+    "Quelle branche de la Sécurité sociale gère la CNSA ?",
+    ["Autonomie"],
+    ["Cinquième branche", "Créée en 2020"],
+    "Branche",
+    "Elle finance l’APA et la PCH.",
+    ("CUESP · Santé publique, référentiel du Collège universitaire des enseignants de santé publique, item 19", "https://www.cuesp.fr"), saisie=unique("+Autonomie", "Famille", "Maladie", "Retraite")))
+C(Carte("v71-019-13", "019-05", "sante-publique", "Vivre en France", "unique", 4,
+    "Sur quoi se fonde le droit aux soins sans activité professionnelle ?",
+    ["Résidence stable en France"],
+    ["Trois mois sur place", "PUMa depuis 2016"],
+    "Critère",
+    "Plus besoin d’avoir cotisé.",
+    ("CUESP · Santé publique, référentiel du Collège universitaire des enseignants de santé publique, item 19", "https://www.cuesp.fr"), saisie=unique("+Résidence stable en France", "Âge de plus de 60 ans", "Nationalité française", "Propriété d’un logement")))

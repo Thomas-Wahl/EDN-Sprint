@@ -1034,3 +1034,10 @@ C(Carte("v71-157-14", "157-10", "imagerie", "Végétation de 3 mm", "unique", 4,
     "Examen",
     "On le répète à une semaine si le doute persiste.",
     ("CMIT · Pilly étudiant, bactériémies et fongémies", "https://www.infectiologie.com/fr/pilly-etudiant.html"), saisie=unique("+Échographie cardiaque transœsophagienne", "Échographie cardiaque transthoracique", "Radiographie", "ECG")))
+C(Carte("v71-157-15", "157-07", "biologie", "Un flacon qui compte", "unique", 3,
+    "Hémoculture : quel germe n’est pas un contaminant, même isolé une fois ?",
+    ["Staphylococcus aureus"],
+    ["Écho-cœur ensuite", "Recontrôler à 48 heures"],
+    "Germe",
+    "Un staphylocoque blanc demande, lui, plusieurs flacons.",
+    ("ESCMID-IDSA · Bactériémie à Staphylococcus aureus", "https://doi.org/10.1093/cid/ciy1095"), saisie=unique("+Staphylococcus aureus", "Cutibacterium acnes", "Corynebacterium", "Staphylococcus epidermidis")))

@@ -1161,3 +1161,24 @@ C(Carte("v71-149-05", "149-07", "medicaments", "Langue framboisée", "unique", 3
     "Antibiotique",
     "C’est le même traitement que l’angine à streptocoque A.",
     ("SPILF-SFP-GPIP 2021 · Antibiothérapie des infections ORL", "https://www.infectiologie.com"), saisie=unique("+Amoxicilline orale", "Azithromycine", "Ceftriaxone injectable", "Cotrimoxazole")))
+C(Carte("v71-149-06", "149-04", "signes", "Rhume associé", "unique", 2,
+    "Angine : quel symptôme fait pencher vers un virus ?",
+    ["Toux"],
+    ["Rhinorrhée, voix rauque", "Mac Isaac baisse"],
+    "Symptôme",
+    "Son absence vaut un point au score de Mac Isaac.",
+    ("SPILF-SFP-GPIP 2021 · Antibiothérapie des infections ORL", "https://www.infectiologie.com"), saisie=unique("+Toux", "Fièvre", "Ganglions cervicaux", "Douleur à la déglutition")))
+C(Carte("v71-149-07", "149-04", "biologie", "Bandelette de gorge", "unique", 2,
+    "Angine d’un écolier : que faire avant de décider d’un antibiotique ?",
+    ["TDR streptococcique"],
+    ["Dès 3 ans", "Cinq minutes"],
+    "Examen",
+    "S’il est négatif sans facteur de risque, pas d’antibiotique.",
+    ("SPILF-SFP-GPIP 2021 · Antibiothérapie des infections ORL", "https://www.infectiologie.com"), saisie=unique("+TDR streptococcique", "Numération sanguine", "ASLO", "Radiographie du cavum")))
+C(Carte("v71-149-08", "149-04", "sante-publique", "Protéger la classe", "unique", 3,
+    "Traiter une angine à streptocoque A : quel bénéfice pour l’école ?",
+    ["Réduire la contagion"],
+    ["Retour après 24 heures", "Porteurs sains"],
+    "Bénéfice",
+    "Il réduit aussi le risque de rhumatisme articulaire aigu.",
+    ("SPILF-SFP-GPIP 2021 · Antibiothérapie des infections ORL", "https://www.infectiologie.com"), saisie=unique("+Réduire la contagion", "Créer une immunité", "Éviter la grippe", "Supprimer les virus")))

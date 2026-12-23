@@ -1667,3 +1667,10 @@ C(Carte("v71-108-15", "108-06", "prises-en-charge", "Tuyau superflu", "unique", 
     "Dispositif",
     "Tout ce qui attache au lit entretient la confusion.",
     ("HAS · Prise en charge de l’agitation", "https://www.has-sante.fr/jcms/c_819557/fr/confusion-aigue-chez-la-personne-agee-prise-en-charge-initiale-de-l-agitation"), saisie=unique("+Sonde urinaire", "Prothèse auditive", "Lunettes", "Alliance")))
+C(Carte("v71-108-16", "108-07", "mecanismes", "Autour des neurones", "unique", 5,
+    "Dépôts d’amyloïde bêta dans l’Alzheimer : où se trouvent-ils ?",
+    ["Extracellulaires"],
+    ["Plaques séniles", "TEP amyloïde positive"],
+    "Siège",
+    "Tau s’accumule, elle, dans le neurone.",
+    ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Extracellulaires", "Intranucléaires", "Mitochondriaux", "Membranaires")))

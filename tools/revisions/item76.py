@@ -1290,3 +1290,17 @@ C(Carte("v71-076-09", "076-14", "prises-en-charge", "Vite fait, bien fait", "uni
     "Durée",
     "Même cinq minutes réduisent la consommation à un an.",
     ("HAS · Repérage précoce et intervention brève (2021)", "https://www.has-sante.fr/jcms/c_1795221/fr/outil-d-aide-au-reperage-precoce-et-intervention-breve-alcool-cannabis-tabac-chez-l-adulte"), saisie=unique("+5 à 20 minutes", "10 secondes", "2 heures", "1 journée")))
+C(Carte("v71-076-10", "076-13", "sante-publique", "Un ou deux verres", "unique", 2,
+    "Quelle alcoolémie ne pas atteindre au volant en France ?",
+    ["0,5 g/L"],
+    ["Deux verres environ", "0,2 en période probatoire"],
+    "Seuil",
+    "Le risque d’accident augmente dès le premier verre.",
+    ("SFA · Mésusage de l’alcool : dépistage, diagnostic et traitement", "https://santepubliquefrance.fr/content/download/103886/1692014?version=2"), saisie=unique("+0,5 g/L", "0,2 g/L", "0,8 g/L", "1 g/L")))
+C(Carte("v71-076-11", "076-12", "complications", "Cœur du lundi", "unique", 3,
+    "Excès d’alcool d’un soir, palpitations le lendemain : quel trouble du rythme ?",
+    ["Fibrillation atriale"],
+    ["« Holiday heart »", "Retour spontané fréquent"],
+    "Arythmie",
+    "L’abstinence réduit nettement les récidives.",
+    ("SFA · Mésusage de l’alcool : dépistage, diagnostic et traitement", "https://santepubliquefrance.fr/content/download/103886/1692014?version=2"), saisie=unique("+Fibrillation atriale", "Tachycardie ventriculaire", "Bloc sino-auriculaire", "Flutter ventriculaire")))

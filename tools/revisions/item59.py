@@ -1193,3 +1193,17 @@ C(Carte("v71-059-08", "059-02", "sante-publique", "Treize biens courants", "uniq
     "Privation",
     "Elle complète la mesure de la pauvreté par le revenu.",
     ("INSEE · Pauvreté et niveaux de vie", "https://www.insee.fr"), saisie=unique("+Matérielle et sociale", "Affective", "Alimentaire et sanitaire", "Culturelle et scolaire")))
+C(Carte("v71-059-09", "059-07", "sante-publique", "Médecin et couverture sociale", "unique", 3,
+    "Patient à l’AME éconduit par un cabinet : quelle démarche ?",
+    ["Plainte auprès de l’Ordre"],
+    ["CPAM aussi", "Conciliation puis sanction"],
+    "Démarche",
+    "Un testing peut servir de preuve.",
+    ("Ordre des médecins · Code de déontologie", "https://www.conseil-national.medecin.fr"), saisie=unique("+Plainte auprès de l’Ordre", "Grève de la faim", "Changement de nom", "Recours à l’ambassade")))
+C(Carte("v71-059-10", "059-07", "sante-publique", "Urgence sans papiers", "unique", 6,
+    "Accouchement d’une femme sans AME : quel budget rembourse l’hôpital ?",
+    ["Fonds des soins urgents"],
+    ["Femmes enceintes et mineurs inclus", "Dispositif de l’État"],
+    "Financement",
+    "Une urgence ne se refuse jamais faute de papiers.",
+    ("Ordre des médecins · Code de déontologie", "https://www.conseil-national.medecin.fr"), saisie=unique("+Fonds des soins urgents", "Caisse de retraite", "Budget de la mairie", "Assurance de l’employeur")))

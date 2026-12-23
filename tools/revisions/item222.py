@@ -958,3 +958,10 @@ C(Carte("v71-222-09", "222-03", "seuils", "Tour de taille féminin", "unique", 5
     "Seuil",
     "La fédération internationale du diabète retient 80 cm en Europe.",
     ("Collège national des enseignants de cardiologie · Référentiel", "https://www.sfcardio.fr"), saisie=unique("+88 cm", "60 cm", "72 cm", "120 cm")))
+C(Carte("v71-222-10", "222-01", "sante-publique", "Avant la maladie", "unique", 2,
+    "Vacciner, ne pas fumer, bouger : quel est le but commun ?",
+    ["Éviter la survenue de la maladie"],
+    ["Prévention primaire", "Incidence diminuée"],
+    "But",
+    "La prévention secondaire agit, elle, sur une maladie déjà là.",
+    ("Collège national des enseignants de cardiologie · Référentiel", "https://www.sfcardio.fr"), saisie=unique("+Éviter la survenue de la maladie", "Dépister au stade précoce", "Limiter les séquelles", "Réinsérer le patient")))

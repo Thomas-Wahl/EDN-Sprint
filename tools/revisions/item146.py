@@ -823,3 +823,31 @@ C(Carte("v71-146-05", "146-07", "medicaments", "Pneumocoque en une fois", "uniqu
     "Nombre",
     "Le schéma VPC13 puis VPP23 n’a plus cours pour les nouveaux vaccinés.",
     ("Ministère de la Santé · Calendrier des vaccinations 2026", "https://sante.gouv.fr/prevention-en-sante/preserver-sa-sante/vaccination/calendrier-vaccinal"), saisie=unique("+Une seule dose", "Trois doses", "Cinq doses", "Une dose par an")))
+C(Carte("v71-146-06", "146-07", "medicaments", "VRS avant la naissance", "unique", 5,
+    "Quel vaccin donné à la mère protège son bébé de la bronchiolite ?",
+    ["Abrysvo"],
+    ["32 à 36 SA", "De septembre à janvier"],
+    "Vaccin",
+    "Le nirsévimab du nouveau-né est l’autre option.",
+    ("Ministère de la Santé · Calendrier des vaccinations 2026", "https://sante.gouv.fr/prevention-en-sante/preserver-sa-sante/vaccination/calendrier-vaccinal"), saisie=unique("+Abrysvo", "Gardasil", "Shingrix", "Bexsero")))
+C(Carte("v71-146-07", "146-07", "seuils", "Coqueluche et ventre rond", "unique", 5,
+    "À quel terme injecter le vaccin contre la coqueluche ?",
+    ["20 à 36 SA"],
+    ["À chaque grossesse", "Anticorps transmis"],
+    "Terme",
+    "Deux semaines au moins avant la naissance.",
+    ("Ministère de la Santé · Calendrier des vaccinations 2026", "https://sante.gouv.fr/prevention-en-sante/preserver-sa-sante/vaccination/calendrier-vaccinal"), saisie=unique("+20 à 36 SA", "Avant 12 SA", "Après 38 SA", "Au jour de l’accouchement")))
+C(Carte("v71-146-08", "146-07", "medicaments", "Pneumocoque en une fois", "unique", 4,
+    "Adulte de 68 ans : quel vaccin pneumococcique lui proposer ?",
+    ["VPC20"],
+    ["Une seule injection", "20 sérotypes"],
+    "Vaccin",
+    "Il remplace l’ancien schéma en deux vaccins.",
+    ("Ministère de la Santé · Calendrier des vaccinations 2026", "https://sante.gouv.fr/prevention-en-sante/preserver-sa-sante/vaccination/calendrier-vaccinal"), saisie=unique("+VPC20", "VPP23 seul", "VPC7", "VPC10")))
+C(Carte("v71-146-09", "146-07", "mecanismes", "Cadeau de la mère", "unique", 4,
+    "Quels anticorps passent le placenta et protègent les premiers mois ?",
+    ["IgG maternelles"],
+    ["Taux maximal au terme", "Disparaissent en six mois"],
+    "Anticorps",
+    "Les IgA du lait complètent cette protection.",
+    ("Ministère de la Santé · Calendrier des vaccinations 2026", "https://sante.gouv.fr/prevention-en-sante/preserver-sa-sante/vaccination/calendrier-vaccinal"), saisie=unique("+IgG maternelles", "IgM maternelles", "IgA fœtales", "IgE maternelles")))

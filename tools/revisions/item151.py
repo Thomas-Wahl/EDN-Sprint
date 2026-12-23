@@ -1501,3 +1501,24 @@ C(Carte("v71-151-10", "151-19", "medicaments", "Injection à domicile", "unique"
     "Antibiotique",
     "Une dose unique sert aussi de prophylaxie chez la femme enceinte.",
     ("CMIT · Pilly étudiant, item 151", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-151-web.pdf"), saisie=unique("+Ceftriaxone", "Azithromycine", "Gentamicine", "Clindamycine")))
+C(Carte("v71-151-11", "151-03", "maladies", "Lobe temporal enflammé", "unique", 3,
+    "Quelle maladie infectieuse nécrose les lobes temporaux ?",
+    ["Encéphalite herpétique"],
+    ["HSV-1", "Aciclovir sans attendre la PCR"],
+    "Maladie",
+    "Le retard de traitement laisse des troubles de mémoire.",
+    ("CMIT · Pilly étudiant, item 151", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-151-web.pdf"), saisie=unique("+Encéphalite herpétique", "Méningite à pneumocoque", "Neuropaludisme", "Neurosyphilis")))
+C(Carte("v71-151-12", "151-03", "germes", "Tronc cérébral et fromage", "unique", 5,
+    "Rhombencéphalite : quel germe alimentaire faut-il couvrir ?",
+    ["Listeria monocytogenes"],
+    ["Amoxicilline", "Ceftriaxone inefficace"],
+    "Germe",
+    "Il résiste naturellement aux céphalosporines.",
+    ("CMIT · Pilly étudiant, item 151", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-151-web.pdf"), saisie=unique("+Listeria monocytogenes", "Clostridium botulinum", "Campylobacter jejuni", "Salmonella Typhi")))
+C(Carte("v71-151-13", "151-03", "signes", "Odeurs étranges", "unique", 6,
+    "Encéphalite du lobe temporal : quel type d’hallucinations ?",
+    ["Hallucinations olfactives"],
+    ["Goût ou odeur de brûlé", "Crises temporales"],
+    "Type",
+    "Elles traduisent une crise focale de l’uncus.",
+    ("CMIT · Pilly étudiant, item 151", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-151-web.pdf"), saisie=unique("+Hallucinations olfactives", "Hallucinations tactiles", "Hallucinations lilliputiennes", "Hallucinations auditives verbales")))

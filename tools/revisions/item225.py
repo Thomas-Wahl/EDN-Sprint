@@ -960,3 +960,17 @@ C(Carte("v71-225-04", "225-06", "signes", "Jambe hors du lit", "unique", 3,
     "Symptôme",
     "C’est le stade III de Leriche et Fontaine.",
     ("ESC/ESVS · Guidelines on the diagnosis and treatment of peripheral arterial diseases, Eur Heart J 2018", "https://doi.org/10.1093/eurheartj/ehx095"), saisie=unique("+Douleur de repos", "Crampe d’effort", "Prurit", "Impatiences")))
+C(Carte("v71-225-05", "225-05", "prises-en-charge", "Marcher pour guérir", "unique", 4,
+    "Artérite avec crampe à 200 m : quel temps donner au traitement médical ?",
+    ["3 à 6 mois"],
+    ["Marche encadrée, sevrage tabagique", "Avant tout stent"],
+    "Durée",
+    "La marche double souvent la distance parcourue.",
+    ("ESC/ESVS · Guidelines on the diagnosis and treatment of peripheral arterial diseases, Eur Heart J 2018", "https://doi.org/10.1093/eurheartj/ehx095"), saisie=unique("+3 à 6 mois", "1 semaine", "15 jours", "3 ans")))
+C(Carte("v71-225-06", "225-05", "prises-en-charge", "Orteil noir", "unique", 4,
+    "Artérite, douleurs de repos et orteil noir : quelle priorité ?",
+    ["Revascularisation rapide"],
+    ["Pontage ou angioplastie", "Amputation à éviter"],
+    "Priorité",
+    "On soigne la plaie en même temps.",
+    ("ESC/ESVS · Guidelines on the diagnosis and treatment of peripheral arterial diseases, Eur Heart J 2018", "https://doi.org/10.1093/eurheartj/ehx095"), saisie=unique("+Revascularisation rapide", "Programme de marche", "Bas de contention", "Surveillance annuelle")))

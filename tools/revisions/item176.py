@@ -1207,3 +1207,17 @@ C(Carte("v71-176-13", "176-15", "sante-publique", "Légionelle confirmée", "uni
     "Démarche",
     "La toxi-infection alimentaire collective suit la même règle.",
     ("Santé publique France · Toxi-infections alimentaires collectives", "https://www.santepubliquefrance.fr"), saisie=unique("+Déclaration à l’ARS", "Lettre au maire", "Dossier à la CPAM", "Plainte au procureur")))
+C(Carte("v71-176-14", "176-07", "biologie", "Après l’antibiotique", "unique", 3,
+    "Amoxicilline il y a dix jours, dix selles liquides : que chercher ?",
+    ["Toxine de C. difficile"],
+    ["Hospitalisation récente", "Vancomycine ou fidaxomicine"],
+    "Recherche",
+    "Isolement et savon : l’alcool ne tue pas les spores.",
+    ("IDSA 2017 · Infectious diarrhea", "https://doi.org/10.1093/cid/cix669"), saisie=unique("+Toxine de C. difficile", "Toxine botulique", "Sang occulte", "Graisses fécales")))
+C(Carte("v71-176-15", "176-07", "biologie", "Trois semaines après l’Inde", "unique", 3,
+    "Quel examen cherche une giardiose ?",
+    ["Parasitologie des selles"],
+    ["Giardia", "Trois prélèvements"],
+    "Examen",
+    "Les bactéries donnent plutôt des diarrhées courtes.",
+    ("IDSA 2017 · Infectious diarrhea", "https://doi.org/10.1093/cid/cix669"), saisie=unique("+Parasitologie des selles", "Coloscopie", "Test à la sueur", "Calprotectine")))

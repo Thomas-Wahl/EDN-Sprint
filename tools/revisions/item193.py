@@ -548,3 +548,17 @@ C(Carte("v71-193-05", "193-04", "complications", "Orteils bleus", "unique", 6,
     "Complication",
     "Des cristaux se détachent des plaques de l’aorte.",
     ("Collège des enseignants de médecine interne (CEMI) · Référentiel, item 193 Vascularites systémiques", "https://www.snfmi.org"), saisie=unique("+Embolies de cholestérol", "Phlébite", "Engelures", "Érythermalgie")))
+C(Carte("v71-193-06", "193-01", "mecanismes", "Mur du vaisseau", "unique", 2,
+    "Que montre une biopsie d’artère temporale positive ?",
+    ["Inflammation de la paroi vasculaire"],
+    ["Cellules et nécrose", "Lumière rétrécie"],
+    "Lésion",
+    "Elle aboutit à l’ischémie ou à l’anévrisme.",
+    ("Chapel Hill 2012 · Jennette JC et al. Revised International Chapel Hill Consensus Conference Nomenclature of Vasculitides. Arthritis Rheum 2013;65:1-11", "https://doi.org/10.1002/art.37715"), saisie=unique("+Inflammation de la paroi vasculaire", "Dépôt de cholestérol", "Caillot isolé", "Dilatation simple")))
+C(Carte("v71-193-07", "193-01", "maladies", "Tempe douloureuse", "unique", 3,
+    "Quelle vascularite peut rendre aveugle après 50 ans ?",
+    ["Artérite à cellules géantes"],
+    ["Maladie de Horton", "Gros vaisseaux"],
+    "Vascularite",
+    "Corticoïdes le jour même, avant la biopsie.",
+    ("Chapel Hill 2012 · Jennette JC et al. Revised International Chapel Hill Consensus Conference Nomenclature of Vasculitides. Arthritis Rheum 2013;65:1-11", "https://doi.org/10.1002/art.37715"), saisie=unique("+Artérite à cellules géantes", "Maladie de Behçet", "Périartérite noueuse", "Vascularite à IgA")))

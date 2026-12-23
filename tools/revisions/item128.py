@@ -875,3 +875,17 @@ C(Carte("v71-128-12", "128-05", "maladies", "Becs de perroquet", "unique", 3,
     "Maladie",
     "On lit alors plutôt la densité de la hanche.",
     ("HAS · Ostéodensitométrie, indications de remboursement, 2006", "https://www.has-sante.fr"), saisie=unique("+Arthrose", "Ostéoporose", "Ostéomalacie", "Myélome")))
+C(Carte("v71-128-13", "128-12", "etiologies", "Os mal minéralisé", "unique", 3,
+    "Os mous de l’adulte : quel manque trouve-t-on le plus souvent ?",
+    ["Carence en vitamine D"],
+    ["Peu de soleil", "Malabsorption"],
+    "Cause",
+    "Supplémenter corrige douleurs et marche en quelques semaines.",
+    ("COFER · Collège français des enseignants en rhumatologie, item 128", "https://www.rhumatologie.asso.fr"), saisie=unique("+Carence en vitamine D", "Carence en vitamine C", "Carence en magnésium", "Carence en vitamine B12")))
+C(Carte("v71-128-14", "128-12", "medicaments", "Antirétroviral et rein", "unique", 7,
+    "Quelle molécule anti-VIH fait fuir le phosphate par le rein ?",
+    ["Ténofovir disoproxil"],
+    ["Syndrome de Fanconi", "Fractures"],
+    "Molécule",
+    "La forme alafénamide en donne beaucoup moins.",
+    ("COFER · Collège français des enseignants en rhumatologie, item 128", "https://www.rhumatologie.asso.fr"), saisie=unique("+Ténofovir disoproxil", "Dolutégravir", "Efavirenz", "Abacavir")))

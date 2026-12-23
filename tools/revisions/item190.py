@@ -373,3 +373,10 @@ C(Carte("v71-190-09", "190-04", "germes", "Grosse rate du Sud", "unique", 7,
     "Parasitose",
     "L’amphotéricine B liposomale la guérit.",
     ("CMIT · ECN Pilly, item 190 Fièvre prolongée", "https://www.infectiologie.com"), saisie=unique("+Leishmaniose viscérale", "Paludisme à P. ovale", "Toxoplasmose", "Hydatidose")))
+C(Carte("v71-190-10", "190-03", "signes", "Oreille sur le cœur", "unique", 3,
+    "Fièvre depuis trois semaines : que réécouter à chaque visite ?",
+    ["Souffle cardiaque nouveau"],
+    ["Endocardite", "Hémocultures avant antibiotique"],
+    "Signe",
+    "L’examen se répète, car les signes changent.",
+    ("CMIT · ECN Pilly, item 190 Fièvre prolongée", "https://www.infectiologie.com"), saisie=unique("+Souffle cardiaque nouveau", "Râles crépitants fixes", "Bruits intestinaux", "Souffle fémoral")))

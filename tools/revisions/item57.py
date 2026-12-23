@@ -2065,3 +2065,24 @@ C(Carte("v71-057-23", "057-29", "sante-publique", "Examen sur réquisition", "un
     "Lieu",
     "L’accueil pédiatrique y est adapté dans les unités dédiées aux enfants.",
     ("HAS · Maltraitance chez l’enfant", "https://www.has-sante.fr/jcms/c_1760393/"), saisie=unique("+Unité médico-judiciaire", "Centre médico-psychologique", "Maison départementale", "PMI")))
+C(Carte("v71-057-24", "057-09", "biologie", "Coagulation du bébé", "unique", 4,
+    "Hématome sous-dural d’un nourrisson : quel bilan sanguin systématique ?",
+    ["Bilan d’hémostase"],
+    ["TP, TCA, facteurs VIII, IX et XIII", "Médico-légal"],
+    "Bilan",
+    "Un bilan normal renforce l’hypothèse de secouement.",
+    ("HAS · Syndrome du bébé secoué", "https://www.has-sante.fr/upload/docs/application/pdf/2017-09/reco239_argumentaire_syndrome_bebe_secoue.pdf"), saisie=unique("+Bilan d’hémostase", "Bilan lipidique", "Bilan martial", "Bilan thyroïdien")))
+C(Carte("v71-057-25", "057-09", "mecanismes", "Oubli à la naissance", "unique", 4,
+    "Allaité sans supplément, saignement crânien à 5 semaines : quel manque ?",
+    ["Carence en vitamine K"],
+    ["TP effondré", "Forme tardive"],
+    "Carence",
+    "Trois prises orales protègent l’enfant allaité.",
+    ("HAS · Syndrome du bébé secoué", "https://www.has-sante.fr/upload/docs/application/pdf/2017-09/reco239_argumentaire_syndrome_bebe_secoue.pdf"), saisie=unique("+Carence en vitamine K", "Carence en vitamine D", "Carence en fer", "Carence en vitamine C")))
+C(Carte("v71-057-26", "057-09", "signes", "Bleu depuis la naissance", "unique", 3,
+    "Grande plaque bleue du dos d’un bébé d’origine asiatique : quel diagnostic ?",
+    ["Tache mongoloïde"],
+    ["Ne change pas de couleur", "Disparaît vers 4 ans"],
+    "Diagnostic",
+    "La décrire dans le carnet de santé évite des erreurs.",
+    ("HAS · Syndrome du bébé secoué", "https://www.has-sante.fr/upload/docs/application/pdf/2017-09/reco239_argumentaire_syndrome_bebe_secoue.pdf"), saisie=unique("+Tache mongoloïde", "Ecchymose de maltraitance", "Angiome plan", "Purpura")))

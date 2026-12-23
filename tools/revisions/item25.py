@@ -1104,3 +1104,17 @@ C(Carte("v71-025-10", "025-09", "medicaments", "Injection de 28 SA", "unique", 3
     "Injection",
     "On la fait dans les 72 heures après un événement à risque.",
     ("CNGOF · Recommandations Grossesse extra-utérine (2016)", "https://www.cngof.fr"), saisie=unique("+Immunoglobuline anti-D", "Corticoïdes", "Fer intraveineux", "Vaccin contre la rubéole")))
+C(Carte("v71-025-11", "025-12", "prises-en-charge", "Couple à soigner", "unique", 4,
+    "GEU sur infection à Chlamydia : qui d’autre soigner ?",
+    ["Partenaires récents"],
+    ["Doxycycline 7 jours", "Rapports protégés"],
+    "Personnes",
+    "Sans cela la trompe restante est menacée.",
+    ("CNGOF · Recommandations Grossesse extra-utérine (2016)", "https://www.cngof.fr"), saisie=unique("+Partenaires récents", "Enfants du couple", "Frères et sœurs", "Collègues")))
+C(Carte("v71-025-12", "025-12", "biologie", "Avant de traiter une GEU", "unique", 3,
+    "GEU : quel examen sanguin prévient un accident Rhésus ?",
+    ["Groupe et RAI"],
+    ["Rhésus négatif", "Anti-D si besoin"],
+    "Examen",
+    "L’immunoglobuline se donne dans les 72 heures.",
+    ("CNGOF · Recommandations Grossesse extra-utérine (2016)", "https://www.cngof.fr"), saisie=unique("+Groupe et RAI", "NFS seule", "Ionogramme", "Bilan lipidique")))

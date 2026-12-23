@@ -1529,3 +1529,17 @@ C(Carte("v71-162-12", "162-10", "maladies", "Col et Chlamydia", "unique", 4,
     "Inflammation",
     "Non traitée, elle peut remonter jusqu’aux trompes.",
     ("CNGOF-SPILF 2019 · Infections génitales hautes", "https://www.cngof.fr"), saisie=unique("+Cervicite", "Vulvite", "Endométriose", "Dysplasie")))
+C(Carte("v71-162-13", "162-04", "prises-en-charge", "Contact d’un gonocoque", "unique", 3,
+    "Rapport récent avec un porteur de gonocoque : quelle conduite ?",
+    ["Dépister et traiter"],
+    ["Rapports des 60 derniers jours", "VIH et syphilis aussi"],
+    "Conduite",
+    "Sans cela, le couple se réinfecte.",
+    ("HAS-CNS · Recommandations de prise en charge des IST (2024)", "https://www.has-sante.fr"), saisie=unique("+Dépister et traiter", "Attendre des symptômes", "Vacciner", "Isoler à domicile")))
+C(Carte("v71-162-14", "162-04", "sante-publique", "Ordonnance pour l’autre", "unique", 5,
+    "Traitement accéléré du partenaire : comment reçoit-il ses comprimés ?",
+    ["Remis par le patient"],
+    ["Partenaire non examiné", "Chlamydia surtout"],
+    "Voie",
+    "Une information écrite accompagne les comprimés.",
+    ("HAS-CNS · Recommandations de prise en charge des IST (2024)", "https://www.has-sante.fr"), saisie=unique("+Remis par le patient", "Envoyés par la mairie", "Achetés sans ordonnance", "Livrés par l’hôpital")))

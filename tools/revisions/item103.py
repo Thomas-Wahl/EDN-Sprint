@@ -1226,3 +1226,24 @@ C(Carte("v71-103-12", "103-06", "prises-en-charge", "Otolithes à replacer", "un
     "Geste",
     "Les antivertigineux au long cours sont inutiles.",
     ("HAS · Vertige positionnel paroxystique bénin", "https://www.has-sante.fr"), saisie=unique("+Manœuvre libératoire", "Infiltration", "Ponction lombaire", "Méchage")))
+C(Carte("v71-103-13", "103-05", "signes", "Yeux qui battent vers le bas", "unique", 5,
+    "Quel nystagmus impose une IRM cérébrale ?",
+    ["Vertical pur"],
+    ["Tronc cérébral ou cervelet", "Pas de latence"],
+    "Type",
+    "Il ne diminue pas quand le patient fixe un point.",
+    ("Collège français d’ORL · Vertiges", "https://www.orlfrance.org"), saisie=unique("+Vertical pur", "Horizonto-rotatoire", "Unidirectionnel", "Inhibé par la fixation")))
+C(Carte("v71-103-14", "103-05", "signes", "Grosses loupes", "unique", 3,
+    "Quel instrument supprime la fixation pour examiner un vertige ?",
+    ["Lunettes de Frenzel"],
+    ["Verres de 20 dioptries", "Vidéonystagmoscopie aussi"],
+    "Instrument",
+    "Le nystagmus périphérique y devient bien visible.",
+    ("Collège français d’ORL · Vertiges", "https://www.orlfrance.org"), saisie=unique("+Lunettes de Frenzel", "Lampe à fente", "Verres rouges et verts", "Miroir de Clar")))
+C(Carte("v71-103-15", "103-15", "signes", "Oreille ou cerveau", "unique", 4,
+    "Nystagmus d’un seul sens, freiné par le regard fixe : quelle origine ?",
+    ["Nystagmus vestibulaire périphérique"],
+    ["Bat vers l’oreille saine", "Secousse rapide et lente"],
+    "Origine",
+    "Il s’accentue quand on regarde vers la phase rapide.",
+    ("Collège français d’ORL · Vertiges", "https://www.orlfrance.org"), saisie=unique("+Nystagmus vestibulaire périphérique", "Nystagmus central", "Nystagmus congénital", "Nystagmus toxique")))

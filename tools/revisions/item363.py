@@ -810,3 +810,24 @@ C(Carte("v70-363-23", "363-07", "medicaments", "Fracture du fémur proximal", "u
     "Repère",
     "Jeune : ostéosynthèse urgente.",
     ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 363", "https://www.sofcot.fr"), saisie=unique("+Prothèse de hanche", "Vissage", "Traction six semaines", "Plâtre pelvipédieux")))
+C(Carte("v71-363-01", "363-14", "signes", "Main botte", "unique", 4,
+    "Poignet cassé en compression-extension : vers où part le fragment du radius ?",
+    ["Déplacement postérieur"],
+    ["Dos de fourchette", "Pouteau-Colles"],
+    "Sens",
+    "La fracture de Goyrand part à l’inverse.",
+    ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 363", "https://www.sofcot.fr"), saisie=unique("+Déplacement postérieur", "Déplacement antérieur", "Déplacement médial", "Aucun déplacement")))
+C(Carte("v71-363-02", "363-14", "signes", "Fourmis des trois premiers doigts", "unique", 3,
+    "Poignet cassé : quel nerf peut être comprimé dans son canal ?",
+    ["Nerf médian"],
+    ["Pulpe de l’index", "Avant et après plâtre"],
+    "Nerf",
+    "On note l’examen avant toute réduction.",
+    ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 363", "https://www.sofcot.fr"), saisie=unique("+Nerf médian", "Nerf axillaire", "Nerf circonflexe", "Nerf sciatique")))
+C(Carte("v71-363-03", "363-14", "maladies", "Dos de fourchette", "unique", 2,
+    "Quelle fracture prend l’aspect en dos de fourchette ?",
+    ["Pouteau-Colles"],
+    ["Femme après 60 ans", "Ostéoporose à chercher"],
+    "Nom",
+    "Elle doit faire mesurer la densité osseuse.",
+    ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 363", "https://www.sofcot.fr"), saisie=unique("+Pouteau-Colles", "Goyrand-Smith", "Bennett", "Galeazzi")))

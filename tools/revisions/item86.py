@@ -652,3 +652,24 @@ C(Carte("v71-086-01", "086-07", "maladies", "Bille de la paupière", "unique", 3
     "Lésion",
     "L’orgelet est un furoncle du cil, au bord libre, douloureux.",
     ("Collège des ophtalmologistes universitaires de France (COUF) · Ophtalmologie, item 86 Pathologie des paupières", "https://www.sfo-online.fr"), saisie=unique("+Chalazion", "Orgelet", "Xanthélasma", "Dacryocystite")))
+C(Carte("v71-086-02", "086-06", "maladies", "Bord de paupière", "unique", 2,
+    "Quelle maladie est un furoncle de la racine d’un cil ?",
+    ["Orgelet"],
+    ["Point jaune", "Douleur vive"],
+    "Maladie",
+    "Des compresses chaudes suffisent presque toujours.",
+    ("Collège des ophtalmologistes universitaires de France (COUF) · Ophtalmologie, item 86 Pathologie des paupières", "https://www.sfo-online.fr"), saisie=unique("+Orgelet", "Chalazion", "Dacryocystite", "Xanthélasma")))
+C(Carte("v71-086-03", "086-06", "germes", "Germe des cils", "unique", 3,
+    "Infection aiguë d’un cil : quel germe trouve-t-on presque toujours ?",
+    ["Staphylococcus aureus"],
+    ["Même germe que le furoncle", "Portage nasal"],
+    "Germe",
+    "Se laver les mains limite les récidives.",
+    ("Collège des ophtalmologistes universitaires de France (COUF) · Ophtalmologie, item 86 Pathologie des paupières", "https://www.sfo-online.fr"), saisie=unique("+Staphylococcus aureus", "Streptococcus pneumoniae", "Haemophilus influenzae", "Pseudomonas aeruginosa")))
+C(Carte("v71-086-04", "086-06", "maladies", "Boule froide", "unique", 3,
+    "Quelle boule palpébrale résulte d’une glande de Meibomius bouchée ?",
+    ["Chalazion"],
+    ["Ni rougeur ni pus", "Plusieurs semaines"],
+    "Lésion",
+    "Récidivant après 60 ans, il faut le biopsier.",
+    ("Collège des ophtalmologistes universitaires de France (COUF) · Ophtalmologie, item 86 Pathologie des paupières", "https://www.sfo-online.fr"), saisie=unique("+Chalazion", "Orgelet", "Xanthélasma", "Papillome")))

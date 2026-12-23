@@ -1148,3 +1148,17 @@ C(Carte("v71-023-14", "023-03", "imagerie", "Clarté nucale", "unique", 4,
     "Examen",
     "La mesure se combine à l’âge maternel et aux marqueurs sériques.",
     ("CNGOF · Référentiel de gynécologie-obstétrique", "https://www.cngof.fr"), saisie=unique("+Échographie à 11-13 SA", "Échographie à 22 SA", "Échographie à 32 SA", "Amniocentèse")))
+C(Carte("v71-023-15", "023-06", "sante-publique", "Dossier de maternité", "unique", 2,
+    "Remplir le formulaire « vie maternité » : quel intérêt pour la femme ?",
+    ["Ouverture des droits"],
+    ["Prise en charge à 100 %", "Avant 14 SA"],
+    "Intérêt",
+    "Les examens obligatoires sont alors remboursés.",
+    ("Assurance maladie · Grossesse et maternité", "https://www.ameli.fr"), saisie=unique("+Ouverture des droits", "Choix du sexe", "Dispense de suivi", "Inscription en crèche")))
+C(Carte("v71-023-16", "023-06", "sante-publique", "Sept rendez-vous", "unique", 3,
+    "Suivi d’une grossesse normale : combien d’examens sont obligatoires ?",
+    ["7"],
+    ["Un avant 15 SA", "Puis un chaque mois"],
+    "Nombre",
+    "S’y ajoutent un entretien précoce et trois échographies conseillées.",
+    ("Assurance maladie · Grossesse et maternité", "https://www.ameli.fr"), saisie=unique("+7", "3", "5", "10")))

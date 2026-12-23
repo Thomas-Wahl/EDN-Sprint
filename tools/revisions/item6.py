@@ -210,3 +210,10 @@ C(Carte("v71-006-01", "006-05", "sante-publique", "Document partagé", "unique",
     "Document",
     "Il est remis au patient et adressé au médecin traitant.",
     ("HAS · Outils de sécurisation et d’autoévaluation des soins : RMM, check-list, RCP, protocoles pluriprofessionnels", "https://www.has-sante.fr"), saisie=unique("+Programme personnalisé de soins", "Dossier de l’assurance", "Projet d’accueil individualisé", "Bulletin de situation")))
+C(Carte("v71-006-02", "006-06", "sante-publique", "Pause avant l’incision", "unique", 3,
+    "Avant l’incision, à quoi sert l’arrêt de toute l’équipe ?",
+    ["Prévenir les erreurs évitables"],
+    ["Identité, côté, antibioprophylaxie", "Trois temps"],
+    "But",
+    "Elle a diminué la mortalité opératoire dans l’étude de l’OMS.",
+    ("HAS · Outils de sécurisation et d’autoévaluation des soins : RMM, check-list, RCP, protocoles pluriprofessionnels", "https://www.has-sante.fr"), saisie=unique("+Prévenir les erreurs évitables", "Gagner du temps", "Former les étudiants", "Facturer l’acte")))

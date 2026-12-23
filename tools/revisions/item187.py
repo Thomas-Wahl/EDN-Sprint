@@ -1550,3 +1550,31 @@ C(Carte("v71-187-19", "187-07", "mecanismes", "Démangeaison et médiateur", "un
     "Médiateur",
     "Elle dilate les vaisseaux et les rend perméables.",
     ("Recommandation internationale · Urticaire (2026)", "https://pubmed.ncbi.nlm.nih.gov/41649409/"), saisie=unique("+Histamine", "Insuline", "Dopamine", "Bilirubine")))
+C(Carte("v71-187-20", "187-07", "prises-en-charge", "Anti-H1 insuffisant", "unique", 5,
+    "Plaques malgré un anti-H1 par jour depuis deux semaines : que faire ?",
+    ["Augmenter la dose"],
+    ["Jusqu’à quatre comprimés", "Hors AMM"],
+    "Étape",
+    "L’omalizumab vient après, si cela échoue.",
+    ("Recommandation internationale · Urticaire (2026)", "https://pubmed.ncbi.nlm.nih.gov/41649409/"), saisie=unique("+Augmenter la dose", "Ajouter une crème cortisonée", "Passer à l’adrénaline", "Arrêter tout traitement")))
+C(Carte("v71-187-21", "187-07", "prises-en-charge", "Première seringue", "unique", 2,
+    "Plaques, voix rauque et malaise après des crevettes : quel premier traitement ?",
+    ["Adrénaline intramusculaire"],
+    ["0,5 mg chez l’adulte", "Face externe de la cuisse"],
+    "Traitement",
+    "À répéter après cinq minutes si besoin.",
+    ("Recommandation internationale · Urticaire (2026)", "https://pubmed.ncbi.nlm.nih.gov/41649409/"), saisie=unique("+Adrénaline intramusculaire", "Antihistaminique oral", "Corticoïde intraveineux", "Salbutamol inhalé")))
+C(Carte("v71-187-22", "187-07", "medicaments", "Pas de cortisone", "unique", 5,
+    "Pourquoi éviter la cortisone dans une urticaire aiguë simple ?",
+    ["Rebond à l’arrêt"],
+    ["Risque de chronicisation", "Aucun gain sur la durée"],
+    "Motif",
+    "L’antihistaminique seul suffit.",
+    ("Recommandation internationale · Urticaire (2026)", "https://pubmed.ncbi.nlm.nih.gov/41649409/"), saisie=unique("+Rebond à l’arrêt", "Allergie croisée", "Somnolence", "Coloration des urines")))
+C(Carte("v71-187-23", "187-07", "biologie", "Thyroïde et plaques", "unique", 5,
+    "Anti-TPO positifs dans une urticaire chronique : quelle maladie associée ?",
+    ["Thyroïdite"],
+    ["Frilosité, goitre", "Dosage si signes"],
+    "Maladie",
+    "Traiter une hypothyroïdie ne guérit pas toujours la peau.",
+    ("Recommandation internationale · Urticaire (2026)", "https://pubmed.ncbi.nlm.nih.gov/41649409/"), saisie=unique("+Thyroïdite", "Maladie d’Addison", "Maladie cœliaque", "Diabète")))

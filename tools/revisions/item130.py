@@ -723,3 +723,17 @@ C(Carte("v71-130-09", "130-14", "medicaments", "Deux médicaments, un organe", "
     "Fonction",
     "Les deux s’éliminent par les urines et s’accumulent si le DFG baisse.",
     ("Collège national des enseignants de gériatrie (CNEG) · Référentiel de gériatrie, item 130", "https://www.sfgg.org"), saisie=unique("+Fonction rénale", "Fonction respiratoire", "Fonction thyroïdienne", "Fonction auditive")))
+C(Carte("v71-130-10", "130-09", "signes", "Vieux et essoufflé, ou pas", "unique", 5,
+    "Embolie pulmonaire après 85 ans : qu’est-ce qui remplace la douleur ?",
+    ["Malaise ou chute"],
+    ["Pas de douleur", "Confusion parfois"],
+    "Présentation",
+    "On y pense devant une décompensation inexpliquée.",
+    ("Collège national des enseignants de gériatrie (CNEG) · Référentiel de gériatrie, item 130", "https://www.sfgg.org"), saisie=unique("+Malaise ou chute", "Toux grasse", "Prurit diffus", "Diarrhée fébrile")))
+C(Carte("v71-130-11", "130-09", "signes", "Bouchon et fuites", "unique", 3,
+    "Selles liquides chez un alité constipé : comment nomme-t-on ce piège ?",
+    ["Fausse diarrhée"],
+    ["Toucher rectal", "Bouchon dur"],
+    "Terme",
+    "Donner un ralentisseur aggrave la situation.",
+    ("Collège national des enseignants de gériatrie (CNEG) · Référentiel de gériatrie, item 130", "https://www.sfgg.org"), saisie=unique("+Fausse diarrhée", "Côlon irritable", "Diarrhée infectieuse", "Incontinence vraie")))

@@ -465,3 +465,31 @@ C(Carte("v70-008-25", "008-01", "sante-publique", "Discriminations", "unique", 7
     "Santé publique",
     "Au pénal, la charge reste classique.",
     ("Code pénal, article 225-1 · Code de la santé publique, article L1110-3", "https://www.legifrance.gouv.fr"), saisie=unique("+Au défendeur de se justifier", "À la victime de tout prouver", "Au témoin de démontrer", "Au juge de chercher seul")))
+C(Carte("v71-008-01", "008-02", "mecanismes", "Prise en charge plus lente", "unique", 4,
+    "Douleur thoracique d’une femme mise sur le compte du stress : quel biais ?",
+    ["Biais de genre"],
+    ["Retard au coronarographe", "Symptômes dits atypiques"],
+    "Biais",
+    "La maladie cardiovasculaire est leur première cause de décès.",
+    ("Collège des enseignants de santé publique · Référentiel, item 8 Les discriminations", "https://www.cuesp.fr"), saisie=unique("+Biais de genre", "Biais de sélection", "Biais de mémorisation", "Biais de publication")))
+C(Carte("v71-008-02", "008-02", "complications", "Consulter trop tard", "unique", 3,
+    "Patients qui craignent d’être mal reçus : quelle conséquence sur les soins ?",
+    ["Retard de recours"],
+    ["Diagnostics tardifs", "Renoncement"],
+    "Conséquence",
+    "Un accueil neutre et respectueux change la suite.",
+    ("Collège des enseignants de santé publique · Référentiel, item 8 Les discriminations", "https://www.cuesp.fr"), saisie=unique("+Retard de recours", "Consommation excessive de soins", "Meilleure observance", "Vaccination plus fréquente")))
+C(Carte("v71-008-03", "008-02", "sante-publique", "Évitable et injuste", "unique", 3,
+    "Ouvriers et cadres : six ans d’espérance de vie d’écart, quel terme ?",
+    ["Inégalités sociales de santé"],
+    ["Gradient à tous les échelons", "Déterminants sociaux"],
+    "Terme",
+    "Elles concernent toute l’échelle sociale, pas seulement les plus pauvres.",
+    ("Collège des enseignants de santé publique · Référentiel, item 8 Les discriminations", "https://www.cuesp.fr"), saisie=unique("+Inégalités sociales de santé", "Variations biologiques normales", "Aléas de l’échantillon", "Effets du climat")))
+C(Carte("v71-008-04", "008-02", "mecanismes", "Peur de confirmer", "unique", 7,
+    "Rappeler un préjugé avant un test baisse le score : quel phénomène ?",
+    ["Menace du stéréotype"],
+    ["Anxiété de performance", "Psychologie sociale"],
+    "Phénomène",
+    "On l’a montré sur les tests de mémoire des aînés.",
+    ("Collège des enseignants de santé publique · Référentiel, item 8 Les discriminations", "https://www.cuesp.fr"), saisie=unique("+Menace du stéréotype", "Effet placebo", "Effet Hawthorne", "Effet de halo")))

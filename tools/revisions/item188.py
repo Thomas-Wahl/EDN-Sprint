@@ -1906,3 +1906,17 @@ C(Carte("v71-188-25", "188-16", "medicaments", "Viser juste", "unique", 4,
     "Direction",
     "Se moucher ou laver le nez avant.",
     ("GINA · Stratégie internationale asthme (2026)", "https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf"), saisie=unique("+Vers l’aile du nez", "Vers la cloison", "Vers le haut du front", "Vers la gorge")))
+C(Carte("v71-188-26", "188-14", "maladies", "Vacances sans sifflement", "unique", 2,
+    "Sifflements de semaine qui cessent en congé : quel diagnostic ?",
+    ["Asthme professionnel"],
+    ["Débit de pointe au poste et au repos", "Rhinite avant"],
+    "Diagnostic",
+    "Il faut prouver le lien avant de changer de métier.",
+    ("CDC–NIOSH · Asthme lié au travail", "https://www.cdc.gov/niosh/asthma/about/index.html"), saisie=unique("+Asthme professionnel", "Asthme d’effort", "BPCO", "Asthme à l’aspirine")))
+C(Carte("v71-188-27", "188-14", "etiologies", "Peinture automobile", "unique", 4,
+    "Carrossier asthmatique : quel agent chimique suspecter ?",
+    ["Isocyanates"],
+    ["Peintures et mousses polyuréthanes", "Tableau 62"],
+    "Agent",
+    "Même une trace peut relancer les crises.",
+    ("CDC–NIOSH · Asthme lié au travail", "https://www.cdc.gov/niosh/asthma/about/index.html"), saisie=unique("+Isocyanates", "Farine de blé", "Latex", "Persulfates")))

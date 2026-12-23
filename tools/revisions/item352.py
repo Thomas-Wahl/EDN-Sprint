@@ -422,3 +422,10 @@ C(Carte("v71-352-01", "352-03", "biologie", "Hyperventilation", "unique", 6,
     "Trouble",
     "La baisse de la PaCO₂ élève le pH et diminue le calcium ionisé : fourmillements, spasmes, sensation vertigineuse.",
     ("CNUP · Référentiel de psychiatrie et addictologie, item 352 Crise d’angoisse aiguë et attaque de panique", "https://www.asso-aesp.fr"), saisie=unique("+Alcalose respiratoire", "Acidose métabolique", "Acidose hypercapnique", "Alcalose par vomissements")))
+C(Carte("v71-352-02", "352-01", "signes", "Pic rapide", "unique", 2,
+    "Combien de temps dure le plus souvent une attaque de panique ?",
+    ["20 à 30 minutes"],
+    ["Pic rapide", "Fin spontanée"],
+    "Durée",
+    "Savoir que cela passe tout seul aide déjà.",
+    ("American Psychiatric Association · DSM-5-TR (2022), attaque de panique et trouble panique", "https://www.psychiatry.org/psychiatrists/practice/dsm"), saisie=unique("+20 à 30 minutes", "2 à 3 jours", "6 à 8 heures", "5 à 10 secondes")))

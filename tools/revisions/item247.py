@@ -2427,3 +2427,17 @@ C(Carte("v71-247-21", "247-23", "medicaments", "Aspirine au diabétique", "uniqu
     "Réponse",
     "En prévention secondaire, elle garde toute sa place.",
     ("HAS · Parcours de soins du diabète de type 2 (2025)", "https://www.has-sante.fr/upload/docs/application/pdf/2025-07/parcours_de_soins_du_patient_adulte_vivant_avec_un_diabete_de_type_2_-_guide_2025-07-15_16-42-8_797.pdf"), saisie=unique("+Non en règle générale", "Oui, à vie", "Oui, dès 40 ans", "Oui, avec la metformine")))
+C(Carte("v71-247-22", "247-14", "prises-en-charge", "Cœur muet", "unique", 5,
+    "Diabète ancien, protéinurie, artérite : quel dépistage cardiaque discuter ?",
+    ["Recherche d’ischémie silencieuse"],
+    ["Coroscanner ou imagerie d’effort", "Douleur absente"],
+    "Dépistage",
+    "La neuropathie masque l’angor.",
+    ("HAS · Parcours de soins du diabète de type 2 (2025)", "https://www.has-sante.fr/upload/docs/application/pdf/2025-07/parcours_de_soins_du_patient_adulte_vivant_avec_un_diabete_de_type_2_-_guide_2025-07-15_16-42-8_797.pdf"), saisie=unique("+Recherche d’ischémie silencieuse", "Recherche de foramen ovale", "Recherche de myocardite", "Recherche d’amylose")))
+C(Carte("v71-247-23", "247-21", "prises-en-charge", "Aiguille du stylo", "unique", 2,
+    "Injection d’insuline : combien de fois se servir de la même aiguille ?",
+    ["Une seule"],
+    ["Pointe émoussée", "Boîte à objets perçants"],
+    "Nombre",
+    "Réutiliser favorise douleurs et lipodystrophies.",
+    ("SFD · Référentiel et prises de position", "https://www.sfdiabete.org"), saisie=unique("+Une seule", "Deux ou trois", "Une semaine entière", "Jusqu’à la douleur")))

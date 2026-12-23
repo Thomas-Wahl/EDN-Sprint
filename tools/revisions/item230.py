@@ -1066,3 +1066,17 @@ C(Carte("v71-230-25", "230-09", "biologie", "Nécrose du myocarde", "unique", 2,
     "Dosage",
     "Une insuffisance rénale peut l’élever sans infarctus.",
     ("ESC 2019 · Embolie pulmonaire aiguë", "https://doi.org/10.1093/eurheartj/ehz405"), saisie=unique("+Dosage de la troponine", "Dosage du BNP", "Dosage des D-dimères", "Dosage de la CRP")))
+C(Carte("v71-230-26", "230-04", "maladies", "Poumon décollé", "unique", 2,
+    "Douleur thoracique brutale d’un sujet mince : quelle urgence pleurale ?",
+    ["Pneumothorax"],
+    ["Murmure aboli d’un côté", "Tympanisme"],
+    "Urgence",
+    "Une radiographie en inspiration suffit.",
+    ("Collège national des enseignants de cardiologie · Référentiel", "https://www.sfcardio.fr/page/referentiel-cardiologie"), saisie=unique("+Pneumothorax", "Pleurésie purulente", "Hémothorax", "Mésothéliome")))
+C(Carte("v71-230-27", "230-04", "signes", "Bruit de cuir", "unique", 3,
+    "Douleur thoracique calmée penché en avant : quel bruit d’auscultation la confirme ?",
+    ["Frottement péricardique"],
+    ["Fugace", "Persiste en apnée"],
+    "Bruit",
+    "Son absence n’élimine rien.",
+    ("Collège national des enseignants de cardiologie · Référentiel", "https://www.sfcardio.fr/page/referentiel-cardiologie"), saisie=unique("+Frottement péricardique", "Souffle continu", "Galop", "Claquement d’ouverture")))

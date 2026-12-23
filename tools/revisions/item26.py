@@ -492,3 +492,31 @@ C(Carte("v71-026-08", "026-03", "medicaments", "Canal artériel fermé", "unique
     "Classe",
     "Ils exposent aussi à l’insuffisance rénale fœtale.",
     ("CNGOF · Référentiel d’obstétrique, item 26 Douleur abdominale aiguë chez la femme enceinte", "https://cngof.fr"), saisie=unique("+AINS", "Paracétamol", "Opioïdes faibles", "Antispasmodiques")))
+C(Carte("v71-026-09", "026-02", "complications", "Ventre de bois et sang noir", "unique", 3,
+    "Troisième trimestre, contracture utérine permanente et sang noir : quel accident ?",
+    ["Hématome rétroplacentaire"],
+    ["HTA, tabac, cocaïne", "Césarienne si enfant vivant"],
+    "Accident",
+    "La CIVD peut s’installer en une heure.",
+    ("CNGOF · Référentiel d’obstétrique, item 26 Douleur abdominale aiguë chez la femme enceinte", "https://cngof.fr"), saisie=unique("+Hématome rétroplacentaire", "Placenta prævia", "Rupture des membranes", "Fausse alerte")))
+C(Carte("v71-026-10", "026-02", "complications", "Foie qui saigne", "unique", 7,
+    "HELLP et douleur de l’épaule droite : quelle complication du foie ?",
+    ["Hématome sous-capsulaire"],
+    ["Scanner ou échographie", "Rupture mortelle"],
+    "Complication",
+    "On évite de palper fort le foie.",
+    ("CNGOF · Référentiel d’obstétrique, item 26 Douleur abdominale aiguë chez la femme enceinte", "https://cngof.fr"), saisie=unique("+Hématome sous-capsulaire", "Abcès hépatique", "Cholécystite", "Stéatose aiguë")))
+C(Carte("v71-026-11", "026-02", "etiologies", "Cicatrice qui cède", "unique", 3,
+    "Quel terrain fait redouter un déclenchement par prostaglandines ?",
+    ["Utérus cicatriciel"],
+    ["Césarienne ou myomectomie", "Bradycardie fœtale"],
+    "Antécédent",
+    "Le misoprostol à terme est alors interdit.",
+    ("CNGOF · Référentiel d’obstétrique, item 26 Douleur abdominale aiguë chez la femme enceinte", "https://cngof.fr"), saisie=unique("+Utérus cicatriciel", "Diabète gestationnel", "Placenta bas inséré", "Grossesse gémellaire")))
+C(Carte("v71-026-12", "026-02", "etiologies", "Mal à droite, enceinte", "unique", 3,
+    "Enceinte de 26 SA, fièvre et défense à droite : quelle urgence chirurgicale ?",
+    ["Appendicite aiguë"],
+    ["Point douloureux déplacé vers le haut", "IRM si doute"],
+    "Urgence",
+    "La retarder augmente la perte fœtale.",
+    ("CNGOF · Référentiel d’obstétrique, item 26 Douleur abdominale aiguë chez la femme enceinte", "https://cngof.fr"), saisie=unique("+Appendicite aiguë", "Colique néphrétique", "Reflux acide", "Constipation")))

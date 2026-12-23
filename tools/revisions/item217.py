@@ -426,3 +426,17 @@ C(Carte("v71-217-04", "217-01", "maladies", "Blastes trompeurs", "unique", 4,
     "Maladie",
     "Des cytopénies associées doivent faire appeler l’hématologue.",
     ("Société française d’hématologie · Référentiel d’hématologie, item 217 Syndrome mononucléosique", "https://sfh.hematologie.net"), saisie=unique("+Leucémie aiguë", "Drépanocytose", "Hémophilie", "Polyglobulie")))
+C(Carte("v71-217-05", "217-01", "biologie", "Gros lymphocytes bleus", "unique", 4,
+    "Quelle proportion cherche-t-on au frottis devant angine et ganglions ?",
+    ["Plus de 50 %"],
+    ["Lymphocytes hyperbasophiles", "Au moins un sur dix"],
+    "Proportion",
+    "Le frottis suffit à le reconnaître.",
+    ("Société française d’hématologie · Référentiel d’hématologie, item 217 Syndrome mononucléosique", "https://sfh.hematologie.net"), saisie=unique("+Plus de 50 %", "Plus de 5 %", "Plus de 20 %", "Plus de 90 %")))
+C(Carte("v71-217-06", "217-01", "germes", "Rash et amoxicilline", "unique", 2,
+    "Éruption généralisée après amoxicilline pour une angine : quel virus en cause ?",
+    ["Epstein-Barr"],
+    ["Ganglions cervicaux postérieurs", "Pas une allergie"],
+    "Virus",
+    "Inutile d’interdire les pénicillines à vie.",
+    ("Société française d’hématologie · Référentiel d’hématologie, item 217 Syndrome mononucléosique", "https://sfh.hematologie.net"), saisie=unique("+Epstein-Barr", "Rougeole", "Parvovirus B19", "Coxsackie")))

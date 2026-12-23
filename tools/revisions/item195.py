@@ -1268,3 +1268,38 @@ C(Carte("v71-195-25", "195-06", "complications", "Nerf optique ischémié", "uni
     "Séquelle",
     "Traiter en urgence protège surtout le second œil.",
     ("PNDS Artérite à cellules géantes (Horton), 2024", "https://has-sante.fr/upload/docs/application/pdf/2024-03/pnds_acg_vf_1.pdf"), saisie=unique("+Cécité", "Strabisme", "Cataracte", "Myopie")))
+C(Carte("v71-195-26", "195-02", "mecanismes", "Épaules bloquées au réveil", "unique", 5,
+    "PPR : que montre l’échographie des épaules ?",
+    ["Bourses et gaines enflammées"],
+    ["Atteinte des deux côtés", "Bursite sous-deltoïdienne"],
+    "Structures",
+    "Les mêmes images existent aux hanches.",
+    ("PNDS Artérite à cellules géantes (Horton), 2024", "https://has-sante.fr/upload/docs/application/pdf/2024-03/pnds_acg_vf_1.pdf"), saisie=unique("+Bourses et gaines enflammées", "Érosions osseuses", "Calcifications de la coiffe", "Rupture du biceps")))
+C(Carte("v71-195-27", "195-02", "prises-en-charge", "Dose de départ", "unique", 5,
+    "PPR sans signe céphalique : par quelle dose de prednisone débuter ?",
+    ["12,5 à 25 mg/j"],
+    ["Soulagement en trois jours", "Horton écarté"],
+    "Dose",
+    "Une absence de réponse remet en cause le diagnostic.",
+    ("PNDS Artérite à cellules géantes (Horton), 2024", "https://has-sante.fr/upload/docs/application/pdf/2024-03/pnds_acg_vf_1.pdf"), saisie=unique("+12,5 à 25 mg/j", "1 mg/kg/j", "60 à 80 mg/j", "2 à 5 mg/j")))
+C(Carte("v71-195-28", "195-02", "prises-en-charge", "Combien de temps", "unique", 4,
+    "Cortisone et PPR : pour combien de temps en tout ?",
+    ["1 à 2 ans"],
+    ["Baisse par paliers", "Rechutes à l’arrêt"],
+    "Durée",
+    "Protéger l’os fait partie de l’ordonnance.",
+    ("PNDS Artérite à cellules géantes (Horton), 2024", "https://has-sante.fr/upload/docs/application/pdf/2024-03/pnds_acg_vf_1.pdf"), saisie=unique("+1 à 2 ans", "1 à 2 semaines", "5 à 6 ans", "Toute la vie")))
+C(Carte("v71-195-29", "195-02", "signes", "Réveil difficile", "unique", 2,
+    "Se coiffer devient impossible : quel mouvement manque dans la PPR ?",
+    ["Lever les bras"],
+    ["Dérouillage de plus de 45 minutes", "Hanches aussi"],
+    "Geste",
+    "La force musculaire est pourtant normale.",
+    ("PNDS Artérite à cellules géantes (Horton), 2024", "https://has-sante.fr/upload/docs/application/pdf/2024-03/pnds_acg_vf_1.pdf"), saisie=unique("+Lever les bras", "Serrer le poing", "Plier le poignet", "Ouvrir la bouche")))
+C(Carte("v71-195-30", "195-02", "imagerie", "Quand penser à Horton", "unique", 4,
+    "PPR : qu’est-ce qui conduit à biopsier l’artère temporale ?",
+    ["Signes céphaliques associés"],
+    ["Tempe, mâchoire, vue", "Écho-doppler possible"],
+    "Indication",
+    "Devant un trouble visuel, on traite avant la biopsie.",
+    ("PNDS Artérite à cellules géantes (Horton), 2024", "https://has-sante.fr/upload/docs/application/pdf/2024-03/pnds_acg_vf_1.pdf"), saisie=unique("+Signes céphaliques associés", "Âge de plus de 50 ans", "Raideur matinale", "Bonne réponse à la cortisone")))

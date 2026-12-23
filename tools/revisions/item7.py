@@ -603,3 +603,10 @@ C(Carte("v71-007-04", "007-09", "prises-en-charge", "Soulager quand même", "uni
     "Devoir",
     "Il peut changer d’avis à tout moment.",
     ("Code de la santé publique · Loi du 4 mars 2002 relative aux droits des malades ; articles L.1110-1 à L.1111-11", "https://www.legifrance.gouv.fr"), saisie=unique("+Soulagement et suivi", "Rien de plus", "Un transfert obligatoire", "Une expertise")))
+C(Carte("v71-007-05", "007-09", "prises-en-charge", "Écrire le refus", "unique", 2,
+    "Où noter l’information donnée à un patient qui refuse ses soins ?",
+    ["Dossier médical"],
+    ["Date, contenu, témoins", "Preuve de l’information"],
+    "Support",
+    "C’est au médecin de prouver qu’il a informé.",
+    ("Code de la santé publique · Loi du 4 mars 2002 relative aux droits des malades ; articles L.1110-1 à L.1111-11", "https://www.legifrance.gouv.fr"), saisie=unique("+Dossier médical", "Registre de police", "Carte Vitale", "Journal personnel")))

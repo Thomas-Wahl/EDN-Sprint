@@ -751,3 +751,17 @@ C(Carte("v71-323-06", "323-02", "methodologie", "Confusion maîtrisée", "unique
     "Schéma",
     "Le hasard répartit aussi les facteurs que personne n’a mesurés.",
     ("Collège national de pharmacologie médicale (CNPM) · Référentiel, item 323 Analyse critique et niveaux de preuve", "https://pharmacomedicale.org"), saisie=unique("+Essai contrôlé randomisé", "Cohorte prospective", "Étude cas-témoins", "Étude transversale")))
+C(Carte("v71-323-07", "323-10", "mecanismes", "Moitié moins, vraiment ?", "unique", 4,
+    "Réclame : « diminue de moitié les fractures ». Que peut-elle masquer ?",
+    ["Un faible risque absolu"],
+    ["De 2 à 1 pour cent", "NNT à calculer"],
+    "Fait caché",
+    "Demandez toujours les chiffres bruts des deux bras.",
+    ("Collège national de pharmacologie médicale (CNPM) · Référentiel, item 323 Analyse critique et niveaux de preuve", "https://pharmacomedicale.org"), saisie=unique("+Un faible risque absolu", "Un essai trop long", "Un prix trop bas", "Un excès de patients")))
+C(Carte("v71-323-08", "323-10", "sante-publique", "Visiteur au cabinet", "unique", 6,
+    "Quel texte impose des règles au visiteur médical ?",
+    ["Charte de l’information promotionnelle"],
+    ["Pas de cadeaux ni d’échantillons", "Certification HAS"],
+    "Texte",
+    "Le médecin peut noter la qualité de l’entretien.",
+    ("Collège national de pharmacologie médicale (CNPM) · Référentiel, item 323 Analyse critique et niveaux de preuve", "https://pharmacomedicale.org"), saisie=unique("+Charte de l’information promotionnelle", "Serment d’Hippocrate", "Loi Évin", "Convention de Genève")))

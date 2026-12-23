@@ -1047,3 +1047,17 @@ C(Carte("v71-355-14", "355-12", "maladies", "Bulles dans la paroi", "unique", 6,
     "Maladie",
     "On arrête l’alimentation et on perfuse des antibiotiques.",
     ("Collège national des pédiatres universitaires · Référentiel de pédiatrie", "https://www.cnpu.fr"), saisie=unique("+Entérocolite ulcéronécrosante", "Maladie de Hirschsprung", "Iléus méconial", "Atrésie duodénale")))
+C(Carte("v71-355-15", "355-15", "medicaments", "Vasoactif de l’enfant", "unique", 6,
+    "Enfant à l’hypertension portale qui saigne : quelle molécule perfuser ?",
+    ["Octréotide"],
+    ["Avant l’endoscopie", "Ligature ensuite"],
+    "Molécule",
+    "Il baisse le débit du sang splanchnique.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie", "https://www.cnpu.fr"), saisie=unique("+Octréotide", "Terlipressine orale", "Propranolol", "Dopamine")))
+C(Carte("v71-355-16", "355-15", "etiologies", "Sang avalé", "unique", 4,
+    "Nourrisson allaité en forme, un peu de sang régurgité : quelle origine ?",
+    ["Crevasse du sein"],
+    ["Sang maternel", "Test d’Apt"],
+    "Origine",
+    "Soigner le mamelon règle le problème.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie", "https://www.cnpu.fr"), saisie=unique("+Crevasse du sein", "Ulcère gastrique", "Varices œsophagiennes", "Hémophilie")))

@@ -944,3 +944,17 @@ C(Carte("v71-169-19", "169-16", "maladies", "Coins de bouche", "unique", 4,
     "Nom",
     "Une carence en fer ou un appareil dentaire mal adapté la favorise.",
     ("CMIT · E. Pilly, ECN Pilly, item 169", "https://www.infectiologie.com"), saisie=unique("+Perlèche", "Muguet", "Aphte", "Glossite")))
+C(Carte("v71-169-20", "169-05", "mecanismes", "Entrée dans le stade C", "unique", 3,
+    "Que faut-il observer pour parler de sida et non de simple séropositivité ?",
+    ["Infection opportuniste ou tumeur classante"],
+    ["Pneumocystose, Kaposi", "Classification CDC"],
+    "Critère",
+    "Le traitement peut restaurer l’immunité.",
+    ("CMIT · E. Pilly, ECN Pilly, item 169", "https://www.infectiologie.com"), saisie=unique("+Infection opportuniste ou tumeur classante", "Charge virale détectable", "Première fièvre", "CD4 à 450")))
+C(Carte("v71-169-21", "169-05", "biologie", "Tableau de mononucléose", "unique", 4,
+    "Fièvre, ganglions, éruption, MNI-test négatif : quel test ne pas oublier ?",
+    ["Test VIH avec antigène p24"],
+    ["Primo-infection", "Dès deux semaines"],
+    "Test",
+    "À ce stade la contagiosité est maximale.",
+    ("CMIT · E. Pilly, ECN Pilly, item 169", "https://www.infectiologie.com"), saisie=unique("+Test VIH avec antigène p24", "Sérologie rubéole seule", "Test au Synacthène", "Sérologie de la brucellose")))
