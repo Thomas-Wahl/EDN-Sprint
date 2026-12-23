@@ -937,3 +937,17 @@ C(Carte("v71-233-20", "233-02", "mecanismes", "Deux contraintes à la fois", "un
     "Surcharge",
     "C’est ce qui la distingue d’une fuite mitrale.",
     ("ESC/EACTS · Guidelines for the management of valvular heart disease, Eur Heart J 2021", "https://doi.org/10.1093/eurheartj/ehab395"), saisie=unique("+De volume et de pression", "De pression seule", "Par ischémie", "De volume droit")))
+C(Carte("v71-233-21", "233-05", "imagerie", "Les artères avant la valve", "unique", 1,
+    "Remplacement aortique prévu à 65 ans : quelles artères vérifier, par quel examen ?",
+    ["Coronarographie"],
+    ["Pontage associé possible", "Coroscanner si risque faible"],
+    "Examen",
+    "Un pontage peut être fait dans le même temps.",
+    ("ESC/EACTS · Guidelines for the management of valvular heart disease, Eur Heart J 2021", "https://doi.org/10.1093/eurheartj/ehab395"), saisie=unique("+Coronarographie", "Écho-Doppler rénal", "Artériographie des jambes", "Angio-IRM cérébrale")))
+C(Carte("v71-233-22", "233-05", "imagerie", "Mesurer le calcaire", "unique", 3,
+    "Sténose aortique douteuse, chiffres d’échographie contradictoires : quelle mesure au scanner tranche ?",
+    ["Score calcique"],
+    ["Seuil plus bas chez la femme", "Unités Agatston"],
+    "Mesure",
+    "Le seuil est plus bas chez la femme.",
+    ("ESC/EACTS · Guidelines for the management of valvular heart disease, Eur Heart J 2021", "https://doi.org/10.1093/eurheartj/ehab395"), saisie=unique("+Score calcique", "Fraction d’éjection", "Diamètre de l’anneau", "Épaisseur du septum")))

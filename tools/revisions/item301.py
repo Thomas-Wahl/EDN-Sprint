@@ -923,3 +923,10 @@ C(Carte("v71-301-20", "301-13", "biologie", "Un marqueur pour après", "unique",
     "Utilité",
     "Une hausse fait chercher une récidive.",
     ("INCa · Dépistage organisé du cancer colorectal ; panorama des cancers en France", "https://www.e-cancer.fr"), saisie=unique("+Surveiller après traitement", "Dépister la population", "Affirmer le cancer", "Typer la tumeur")))
+C(Carte("v71-301-21", "301-15", "imagerie", "Le mésorectum en images", "unique", 2,
+    "Quel examen décide d’un traitement avant la chirurgie du rectum ?",
+    ["IRM pelvienne"],
+    ["Décide de la radiochimiothérapie", "Écho-endoscopie si petite tumeur"],
+    "Examen",
+    "Il guide l’indication d’un traitement néoadjuvant.",
+    ("SNFGE · Thésaurus national de cancérologie digestive, cancer du côlon et du rectum", "https://www.snfge.org/tncd"), saisie=unique("+IRM pelvienne", "Lavement baryté", "Cystoscopie", "Scanner cérébral")))

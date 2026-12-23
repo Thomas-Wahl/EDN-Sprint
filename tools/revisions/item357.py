@@ -948,3 +948,17 @@ C(Carte("v71-357-29", "357-05", "germes", "Le streptocoque des fillettes", "uniq
     "Germe",
     "Le néphrotique y est très exposé.",
     ("Société française de chirurgie pédiatrique · Référentiel, péritonites et appendicite de l’enfant", "https://www.sfcp.fr"), saisie=unique("+Pneumocoque", "Gonocoque", "Méningocoque", "Colibacille seul")))
+C(Carte("v71-357-30", "357-02", "maladies", "Du pus sans perforation", "unique", 2,
+    "Pus péritonéal à un seul germe, viscères intacts : quelle catégorie ?",
+    ["Péritonite primaire"],
+    ["Voie hématogène", "Sans chirurgie digestive"],
+    "Catégorie",
+    "Le traitement est médical.",
+    ("Collège français de chirurgie viscérale et digestive (CFCD) / CDU-HGE · Item 357, péritonite aiguë", "https://www.snfge.org"), saisie=unique("+Péritonite primaire", "Péritonite secondaire", "Péritonite tertiaire", "Péritonite biliaire")))
+C(Carte("v71-357-31", "357-02", "germes", "Un germe de la peau", "unique", 2,
+    "Cathéter de dialyse péritonéale : quel germe cutané infecte le plus souvent le liquide ?",
+    ["Staphylocoque blanc"],
+    ["Faute d’asepsie", "Antibiotique dans la poche"],
+    "Bactérie",
+    "L’antibiotique est injecté dans la poche.",
+    ("Collège français de chirurgie viscérale et digestive (CFCD) / CDU-HGE · Item 357, péritonite aiguë", "https://www.snfge.org"), saisie=unique("+Staphylocoque blanc", "Bacteroides fragilis", "Candida albicans", "Klebsiella")))

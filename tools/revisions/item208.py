@@ -649,3 +649,17 @@ C(Carte("v71-208-11", "208-12", "sante-publique", "Une prise en charge à 100 %"
     "Critère",
     "Une PaO2 < 60 mmHg l’ouvre aussi.",
     ("HAS · Guide ALD 14 Insuffisance respiratoire chronique grave et prescription de l’oxygénothérapie à long terme", "https://www.has-sante.fr"), saisie=unique("+VEMS < 50 % théorique", "VEMS < 80 % théorique", "Tiffeneau < 80 %", "DLCO < 80 % théorique")))
+C(Carte("v71-208-12", "208-03", "imagerie", "Une présomption, pas une preuve", "unique", 2,
+    "Suspicion d’HTP : que permet la vitesse de fuite tricuspide mesurée à l’échographie ?",
+    ["Estimer une probabilité"],
+    ["Faible, intermédiaire, élevée", "Cathétérisme ensuite"],
+    "Rôle",
+    "Le cathétérisme droit reste indispensable.",
+    ("ESC/ERS 2022 · Humbert M et al. Guidelines for the diagnosis and treatment of pulmonary hypertension. Eur Heart J 2022;43:3618-731", "https://doi.org/10.1093/eurheartj/ehac237"), saisie=unique("+Estimer une probabilité", "Poser un diagnostic définitif", "Mesurer la pression capillaire", "Choisir le traitement")))
+C(Carte("v71-208-13", "208-03", "sante-publique", "Le groupe le plus peuplé", "unique", 2,
+    "Classification des HTP : où ranger celles dues à une FEVG altérée ?",
+    ["Groupe 2"],
+    ["Cause la plus fréquente", "Pression capillaire élevée"],
+    "Groupe",
+    "C’est la première cause d’HTP.",
+    ("ESC/ERS 2022 · Humbert M et al. Guidelines for the diagnosis and treatment of pulmonary hypertension. Eur Heart J 2022;43:3618-731", "https://doi.org/10.1093/eurheartj/ehac237"), saisie=unique("+Groupe 2", "Groupe 1", "Groupe 3", "Groupe 4")))

@@ -275,3 +275,24 @@ C(Carte("v71-058-04", "058-06", "medicaments", "ISRS et sexualité", "unique", 7
     "Molécule",
     "La mirtazapine et la vortioxétine altèrent peu la sexualité. La paroxétine est la plus pourvoyeuse de troubles.",
     ("Collège français des urologues · Troubles de la sexualité masculine", "https://www.urofrance.org"), saisie=unique("+Mirtazapine", "Paroxétine", "Clomipramine", "Venlafaxine")))
+C(Carte("v71-058-05", "058-03", "signes", "Une gêne qui dure", "unique", 1,
+    "Trouble sexuel du DSM-5 : depuis combien de temps doit-il exister ?",
+    ["≈ 6 mois"],
+    ["Presque chaque rapport", "Détresse personnelle"],
+    "Durée",
+    "Il survient dans la plupart des rapports.",
+    ("Collège national des universitaires de psychiatrie · Référentiel, item 58 Sexualité normale et ses troubles", "https://www.asso-aesp.fr"), saisie=unique("+≈ 6 mois", "≈ 2 semaines", "≈ 1 mois", "≈ 5 ans")))
+C(Carte("v71-058-06", "058-03", "maladies", "Une porte qui se ferme", "unique", 1,
+    "Spasme réflexe des muscles périnéaux, tampon impossible : quel diagnostic ?",
+    ["Vaginisme"],
+    ["Sans lésion", "Peur de la pénétration"],
+    "Diagnostic",
+    "L’examen ne montre aucune lésion.",
+    ("Collège national des universitaires de psychiatrie · Référentiel, item 58 Sexualité normale et ses troubles", "https://www.asso-aesp.fr"), saisie=unique("+Vaginisme", "Endométriose", "Anorgasmie", "Lichen scléreux")))
+C(Carte("v71-058-07", "058-03", "prises-en-charge", "Apprivoiser le geste", "unique", 2,
+    "Spasme périnéal lors des rapports : quelle prise en charge proposer d’abord ?",
+    ["Sexothérapie et rééducation"],
+    ["Dilatateurs progressifs", "Partenaire associé"],
+    "Prise en charge",
+    "Le partenaire y est associé.",
+    ("Collège national des universitaires de psychiatrie · Référentiel, item 58 Sexualité normale et ses troubles", "https://www.asso-aesp.fr"), saisie=unique("+Sexothérapie et rééducation", "Chirurgie de la vulve", "Œstrogènes locaux", "Antidépresseur à forte dose")))

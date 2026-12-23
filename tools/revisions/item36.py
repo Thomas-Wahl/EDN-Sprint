@@ -1291,3 +1291,10 @@ C(Carte("v71-036-12", "036-09", "biologie", "Un bilan simple", "unique", 2,
     "Dosages",
     "Une thrombophilie n’est cherchée qu’en cas d’antécédent familial.",
     ("HAS · Fiches mémo contraception (2019)", "https://www.has-sante.fr"), saisie=unique("+Cholestérol, triglycérides, glycémie", "TSH, prolactine et cortisol", "Facteur V, protéine C", "Ferritine, folates")))
+C(Carte("v71-036-13", "036-14", "prises-en-charge", "Sauter la pause", "unique", 2,
+    "Comprimé manqué au jour 18 : comment gérer la semaine sans hormone ?",
+    ["Enchaîner les plaquettes"],
+    ["Pas d’intervalle libre", "Préservatif 7 jours"],
+    "Conduite",
+    "La suppression ovarienne est ainsi maintenue.",
+    ("HAS · Fiches mémo contraception (2019)", "https://www.has-sante.fr"), saisie=unique("+Enchaîner les plaquettes", "Allonger la pause à dix jours", "Arrêter deux mois", "Doubler les prises suivantes")))

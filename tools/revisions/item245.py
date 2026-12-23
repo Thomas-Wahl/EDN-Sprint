@@ -972,3 +972,24 @@ C(Carte("v71-245-10", "245-09", "mecanismes", "La surrénale endormie", "unique"
     "Raison",
     "Un test au Synacthène peut vérifier la reprise.",
     ("Collège des enseignants d’endocrinologie (CEEDMM) · Référentiel, item 245 Insuffisance surrénale", "https://www.sfendocrino.org"), saisie=unique("+Axe corticotrope freiné", "Thyroïde bloquée", "Pancréas épuisé", "Ovaires stimulés")))
+C(Carte("v71-245-11", "245-05", "biologie", "Stimuler pour savoir", "unique", 1,
+    "Cortisol matinal à 300 nmol/L : par quel test explorer la réserve surrénale ?",
+    ["Test au Synacthène"],
+    ["ACTH de synthèse", "Dosage à 30 et 60 minutes"],
+    "Test",
+    "On dose le cortisol à trente et soixante minutes.",
+    ("SFE 2017 · Consensus sur l’insuffisance surrénale de l’adulte (Ann Endocrinol 2017)", "https://doi.org/10.1016/j.ando.2017.10.001"), saisie=unique("+Test au Synacthène", "Test au glucagon", "Freinage à la dexaméthasone", "Hyperglycémie provoquée")))
+C(Carte("v71-245-12", "245-05", "etiologies", "Pas seulement les comprimés", "unique", 2,
+    "Freinage surrénalien sans aucun corticoïde oral : quelles autres administrations incriminer ?",
+    ["Infiltrations et inhalés"],
+    ["Fluticasone à forte dose", "Dermocorticoïdes puissants"],
+    "Formes",
+    "Les dermocorticoïdes puissants sont aussi en cause.",
+    ("SFE 2017 · Consensus sur l’insuffisance surrénale de l’adulte (Ann Endocrinol 2017)", "https://doi.org/10.1016/j.ando.2017.10.001"), saisie=unique("+Infiltrations et inhalés", "Vaccins et sérums", "Collyres antibiotiques", "Pansements gras")))
+C(Carte("v71-245-13", "245-05", "seuils", "La limite basse", "unique", 3,
+    "Insuffisance surrénale affirmée d’emblée : quelle valeur du cortisol de 8 h ?",
+    ["< 138 nmol/L"],
+    ["Soit 5 µg/dL", "Pas de test dynamique alors"],
+    "Valeur",
+    "Elle correspond à cinq microgrammes par décilitre.",
+    ("SFE 2017 · Consensus sur l’insuffisance surrénale de l’adulte (Ann Endocrinol 2017)", "https://doi.org/10.1016/j.ando.2017.10.001"), saisie=unique("+< 138 nmol/L", "> 500 nmol/L", "< 400 nmol/L", "> 800 nmol/L")))

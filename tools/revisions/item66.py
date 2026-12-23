@@ -2919,3 +2919,10 @@ C(Carte("v71-066-58", "066-47", "etiologies", "Une seconde blessure", "unique", 
     "Antécédent",
     "Le faible soutien social compte aussi.",
     ("NICE NG116 · Trouble stress post-traumatique", "https://www.nice.org.uk/guidance/ng116"), saisie=unique("+Traumatisme antérieur", "Diabète", "Myopie", "Fracture ancienne")))
+C(Carte("v71-066-59", "066-16", "medicaments", "Quand le soleil manque", "unique", 1,
+    "Tristesse qui revient chaque novembre et cède en avril : quel traitement non médicamenteux ?",
+    ["Luminothérapie"],
+    ["10 000 lux le matin", "Trente minutes"],
+    "Traitement",
+    "On s’expose trente minutes le matin.",
+    ("HAS · Épisode dépressif caractérisé de l’adulte", "https://www.has-sante.fr/jcms/c_1739917/fr/depression-de-l-adulte-reperage-et-prise-en-charge-initiale"), saisie=unique("+Luminothérapie", "Acupuncture", "Musicothérapie", "Cryothérapie")))

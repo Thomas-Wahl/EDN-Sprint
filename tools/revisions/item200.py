@@ -679,3 +679,10 @@ C(Carte("v71-200-02", "200-02", "signes", "Poignée de main douloureuse", "uniqu
     "Manœuvre",
     "Positif, il fait adresser au rhumatologue sans attendre.",
     ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 200", "https://www.rhumatologie.asso.fr"), saisie=unique("+Squeeze test", "Test de Phalen", "Test de Finkelstein", "Test de Schober")))
+C(Carte("v71-200-03", "200-09", "seuils", "Une ponction rassurante", "unique", 1,
+    "Arthrose du genou, liquide clair et visqueux : combien d’éléments par millimètre cube ?",
+    ["Moins de 2 000"],
+    ["Formule sans neutrophiles", "Protides bas"],
+    "Cellularité",
+    "Au-delà, le liquide est inflammatoire.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 200", "https://www.rhumatologie.asso.fr"), saisie=unique("+Moins de 2 000", "Entre 5 000 et 10 000", "Plus de 20 000", "Plus de 50 000")))

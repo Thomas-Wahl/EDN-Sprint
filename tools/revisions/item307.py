@@ -756,3 +756,10 @@ C(Carte("v71-307-22", "307-05", "complications", "Premier lieu de dissémination
     "Organe",
     "Leur ablation chirurgicale améliore la survie.",
     ("INCa · Réseau de référence des sarcomes (NETSARC+, RESOS) : prise en charge des sarcomes osseux", "https://www.e-cancer.fr"), saisie=unique("+Poumons", "Foie", "Cerveau", "Rate")))
+C(Carte("v71-307-23", "307-07", "prises-en-charge", "Assécher avant de couper", "unique", 3,
+    "Métastase fémorale d’un carcinome rénal, clou prévu : que demander la veille au radiologue ?",
+    ["Embolisation"],
+    ["Tumeur très vascularisée", "Hémorragie opératoire"],
+    "Geste",
+    "Ces lésions saignent beaucoup au bloc.",
+    ("INCa · Réseau de référence des sarcomes (NETSARC+, RESOS) : prise en charge des sarcomes osseux", "https://www.e-cancer.fr"), saisie=unique("+Embolisation", "Drainage biliaire", "Arthrographie", "Pose de filtre cave")))

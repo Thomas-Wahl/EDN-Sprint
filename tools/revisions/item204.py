@@ -711,3 +711,17 @@ C(Carte("v71-204-21", "204-05", "maladies", "Une mousse rosée", "unique", 1,
     "Diagnostic",
     "Les diurétiques et les nitrés sont débutés sans attendre.",
     ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 204 Toux", "https://www.splf.fr"), saisie=unique("+Œdème pulmonaire", "Dilatation des bronches", "Cancer bronchique", "Tuberculose")))
+C(Carte("v71-204-22", "204-01", "mecanismes", "La voie du réflexe", "unique", 2,
+    "Récepteurs du larynx et des bronches : quel nerf conduit l’information au bulbe ?",
+    ["Vague"],
+    ["Nerf X", "Rameau auriculaire"],
+    "Nerf",
+    "Son rameau auriculaire explique la toux du bouchon de cérumen.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 204 Toux", "https://www.splf.fr"), saisie=unique("+Vague", "Phrénique", "Hypoglosse", "Récurrent sympathique")))
+C(Carte("v71-204-23", "204-01", "etiologies", "Le trio de la toux", "unique", 1,
+    "Toux de plus de huit semaines, radiographie normale, sans tabac : quelles causes chercher ?",
+    ["Asthme, reflux, rhinorrhée postérieure"],
+    ["Interrogatoire", "Arrêt d’un IEC avant tout"],
+    "Causes",
+    "On vérifie d’abord l’absence d’IEC.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 204 Toux", "https://www.splf.fr"), saisie=unique("+Asthme, reflux, rhinorrhée postérieure", "Cancer, tuberculose, pneumonie", "BPCO, silicose, embolie", "Coqueluche, grippe, angine")))

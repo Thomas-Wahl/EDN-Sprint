@@ -726,3 +726,38 @@ C(Carte("v71-206-18", "206-05", "medicaments", "Dissoudre les cloisons", "unique
     "Produit",
     "La thoracoscopie est l’autre option.",
     ("BTS Guideline for pleural disease. Thorax 2023;78(Suppl 3):s1-s42", "https://doi.org/10.1136/thorax-2022-219784"), saisie=unique("+Fibrinolytique", "Talc", "Héparine", "Produit iodé")))
+C(Carte("v71-206-19", "206-04", "biologie", "Du lait dans la plèvre", "unique", 2,
+    "Plaie du canal thoracique : quel épanchement pleural en résulte ?",
+    ["Chylothorax"],
+    ["Chylomicrons", "Lymphome aussi"],
+    "Nature",
+    "Un lymphome peut aussi en être la cause.",
+    ("Light RW et al. Pleural effusions: the diagnostic separation of transudates and exudates. Ann Intern Med 1972;77:507-13", "https://doi.org/10.7326/0003-4819-77-4-507"), saisie=unique("+Chylothorax", "Hémothorax", "Empyème", "Hydrothorax")))
+C(Carte("v71-206-20", "206-04", "seuils", "Deux tiers", "unique", 3,
+    "LDH pleurales sans dosage sanguin simultané : quelle valeur signe un exsudat ?",
+    ["> 2/3 de la normale sérique"],
+    ["Un critère suffit", "Light"],
+    "Valeur",
+    "Un seul critère de Light suffit.",
+    ("Light RW et al. Pleural effusions: the diagnostic separation of transudates and exudates. Ann Intern Med 1972;77:507-13", "https://doi.org/10.7326/0003-4819-77-4-507"), saisie=unique("+> 2/3 de la normale sérique", "< 1/10 de la normale sérique", "> 5 fois la normale sérique", "Égale à la glycémie")))
+C(Carte("v71-206-21", "206-04", "seuils", "La moitié du sang", "unique", 2,
+    "Protides pleuraux à 33 g/L, sang à 62 g/L : quel rapport définit l’exsudat ?",
+    ["> 0,5"],
+    ["Entre 25 et 35 g/L", "Light"],
+    "Rapport",
+    "On le calcule surtout entre 25 et 35 g/L.",
+    ("Light RW et al. Pleural effusions: the diagnostic separation of transudates and exudates. Ann Intern Med 1972;77:507-13", "https://doi.org/10.7326/0003-4819-77-4-507"), saisie=unique("+> 0,5", "> 0,1", "< 0,3", "> 0,9")))
+C(Carte("v71-206-22", "206-04", "seuils", "Un vrai saignement", "unique", 2,
+    "Ponction pleurale rouge après un choc : quel hématocrite parle d’hémothorax ?",
+    ["> 50 % du sanguin"],
+    ["Drainage", "Liquide non coagulé"],
+    "Valeur",
+    "Un simple liquide rosé n’en est pas un.",
+    ("Light RW et al. Pleural effusions: the diagnostic separation of transudates and exudates. Ann Intern Med 1972;77:507-13", "https://doi.org/10.7326/0003-4819-77-4-507"), saisie=unique("+> 50 % du sanguin", "> 5 % du sanguin", "> 10 % du sanguin", "< 1 % du sanguin")))
+C(Carte("v71-206-23", "206-04", "biologie", "Une enzyme égarée", "unique", 3,
+    "Amylase pleurale élevée à gauche : quels accidents de voisinage évoquer ?",
+    ["Pancréatite, rupture œsophagienne"],
+    ["Scanner abdominothoracique", "Vomissements violents"],
+    "Causes",
+    "Des vomissements violents orientent vers Boerhaave.",
+    ("Light RW et al. Pleural effusions: the diagnostic separation of transudates and exudates. Ann Intern Med 1972;77:507-13", "https://doi.org/10.7326/0003-4819-77-4-507"), saisie=unique("+Pancréatite, rupture œsophagienne", "Cirrhose, insuffisance cardiaque", "Tuberculose, lupus", "Fracture costale, embolie")))

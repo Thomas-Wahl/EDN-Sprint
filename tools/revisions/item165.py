@@ -295,3 +295,10 @@ C(Carte("v71-165-06", "165-05", "complications", "Méningite ourlienne", "unique
     "Pronostic",
     "La méningite ourlienne guérit seule en quelques jours. L’encéphalite est rare et plus sévère.",
     ("CMIT · ECN Pilly, item 165 Oreillons", "https://www.infectiologie.com"), saisie=unique("+Guérison sans séquelle", "Hydrocéphalie", "Épilepsie séquellaire", "Passage à la chronicité")))
+C(Carte("v71-165-07", "165-03", "sante-publique", "Contagieux avant de gonfler", "unique", 2,
+    "Parotidite ourlienne : quelle période d’éviction autour du gonflement ?",
+    ["7 jours avant à 9 après"],
+    ["Gouttelettes de salive", "Vaccin ROR"],
+    "Période",
+    "La salive transmet le virus avant le gonflement.",
+    ("CMIT · ECN Pilly, item 165 Oreillons", "https://www.infectiologie.com"), saisie=unique("+7 jours avant à 9 après", "1 jour avant à 1 après", "21 jours avant à 30 après", "Uniquement après le gonflement")))

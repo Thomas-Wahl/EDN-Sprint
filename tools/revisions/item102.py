@@ -895,3 +895,10 @@ C(Carte("v71-102-09", "102-10", "signes", "Yeux au plafond", "unique", 4,
     "Épreuve",
     "On chronomètre la chute de la paupière.",
     ("Collège des enseignants de neurologie · Référentiel, item 102", "https://www.cen-neurologie.fr"), saisie=unique("+Regarder longtemps en haut", "Fermer un œil", "Lire de très près", "Tirer la langue")))
+C(Carte("v71-102-10", "102-12", "germes", "Un champignon qui dévore", "unique", 3,
+    "Diabète déséquilibré, sinusite nécrosante, vision double : quelle infection ?",
+    ["Mucormycose"],
+    ["Escarre noire du palais", "Chirurgie et amphotéricine B"],
+    "Infection",
+    "Une escarre noire du palais est évocatrice.",
+    ("Collège des enseignants de neurologie · Référentiel, item 102", "https://www.cen-neurologie.fr"), saisie=unique("+Mucormycose", "Candidose", "Cryptococcose", "Aspergillome")))

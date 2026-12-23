@@ -489,3 +489,10 @@ C(Carte("v71-217-13", "217-04", "medicaments", "L’éruption de l’angine trai
     "Médicament",
     "Une allergie ne doit pas être inscrite à tort.",
     ("CMIT · E. Pilly, infections à EBV, CMV, primo-infection VIH, toxoplasmose", "https://www.infectiologie.com"), saisie=unique("+Amoxicilline", "Paracétamol", "Azithromycine", "Ibuprofène")))
+C(Carte("v71-217-14", "217-03", "biologie", "Un frottis bariolé", "unique", 2,
+    "Adolescent fatigué, grands lymphocytes bleus : quel trait rassure au frottis ?",
+    ["Population polymorphe"],
+    ["Cellules de tailles variées", "Hémoglobine normale"],
+    "Trait",
+    "Les cellules malignes, elles, se ressemblent toutes.",
+    ("Société française d’hématologie · Référentiel d’hématologie, item 217 Syndrome mononucléosique", "https://sfh.hematologie.net"), saisie=unique("+Population polymorphe", "Population uniforme de blastes", "Corps d’Auer", "Érythroblastose")))

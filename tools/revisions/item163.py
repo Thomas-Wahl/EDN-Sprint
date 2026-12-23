@@ -840,3 +840,10 @@ C(Carte("v71-163-08", "163-04", "medicaments", "La bradykinine s’accumule", "u
     "Classe",
     "Un sartan peut la remplacer.",
     ("CMIT · ECN.Pilly, Maladies infectieuses et tropicales", "https://www.infectiologie.com"), saisie=unique("+Inhibiteur de l’enzyme de conversion", "Antagoniste des récepteurs de l’angiotensine II", "Bêtabloquant cardiosélectif", "Diurétique thiazidique")))
+C(Carte("v71-163-09", "163-05", "prises-en-charge", "Toute la maison tousse", "unique", 2,
+    "Contact familial d’une coqueluche confirmée, toux typique : quelle confirmation biologique exiger ?",
+    ["Aucune, on traite"],
+    ["Diagnostic épidémiologique", "Macrolide"],
+    "Réponse",
+    "Le lien avec un cas prouvé suffit.",
+    ("HCSP · Conduite à tenir devant un ou plusieurs cas de coqueluche, 2014", "https://www.hcsp.fr/explore.cgi/avisrapportsdomaine?clefr=461"), saisie=unique("+Aucune, on traite", "PCR nasopharyngée", "Sérologie à un mois", "Culture sur milieu spécial")))

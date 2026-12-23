@@ -1422,3 +1422,38 @@ C(Carte("v71-024-26", "024-15", "medicaments", "Un IEC pour la mère qui allaite
     "Médicament",
     "Captopril et bénazépril sont d’autres options.",
     ("SFAR-CNGOF 2020 · Hypertension artérielle et grossesse", "https://www.cngof.fr"), saisie=unique("+Énalapril", "Trandolapril", "Périndopril", "Lisinopril")))
+C(Carte("v71-024-27", "024-24", "germes", "Le fromage et le fœtus", "unique", 1,
+    "Femme enceinte fébrile : quel bacille à Gram positif redouter ?",
+    ["Listeria monocytogenes"],
+    ["Lait cru et charcuterie", "Accouchement prématuré"],
+    "Bactérie",
+    "L’infection peut tuer le fœtus.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique", "https://www.cngof.fr"), saisie=unique("+Listeria monocytogenes", "Clostridium botulinum", "Bacillus cereus", "Corynebacterium")))
+C(Carte("v71-024-28", "024-24", "medicaments", "Couvrir sans attendre", "unique", 1,
+    "Grossesse, 38,5 °C, aucun foyer : quel antibiotique débuter après les prélèvements ?",
+    ["Amoxicilline"],
+    ["C3G naturellement inactives", "Hémocultures d’abord"],
+    "Antibiotique",
+    "Les C3G n’agissent pas sur ce germe.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique", "https://www.cngof.fr"), saisie=unique("+Amoxicilline", "Ciprofloxacine", "Ceftriaxone", "Doxycycline")))
+C(Carte("v71-024-29", "024-11", "biologie", "Trois lettres pour le foie", "unique", 1,
+    "Cytolyse du HELLP syndrome : quels mots anglais la résument ?",
+    ["Elevated Liver enzymes"],
+    ["ASAT et ALAT", "Lettres E et L"],
+    "Expression",
+    "Elles mesurent la cytolyse.",
+    ("SFAR-CNGOF 2020 · Hypertension artérielle et grossesse", "https://www.cngof.fr"), saisie=unique("+Elevated Liver enzymes", "Low Platelets", "Hemolysis", "Low Hemoglobin")))
+C(Carte("v71-024-30", "024-11", "complications", "Sous la capsule", "unique", 2,
+    "Barre épigastrique d’une prééclampsie, choc soudain : quelle lésion s’est rompue ?",
+    ["Hématome sous-capsulaire du foie"],
+    ["Échographie au lit", "Césarienne et hémostase"],
+    "Lésion",
+    "L’échographie la recherche au lit.",
+    ("SFAR-CNGOF 2020 · Hypertension artérielle et grossesse", "https://www.cngof.fr"), saisie=unique("+Hématome sous-capsulaire du foie", "Ulcère du duodénum", "Anévrisme splénique", "Kyste ovarien")))
+C(Carte("v71-024-31", "024-11", "complications", "Se noyer sans eau", "unique", 1,
+    "Prééclampsie sévère, saturation à 88 % et crépitants : quelle complication ?",
+    ["Œdème aigu du poumon"],
+    ["Remplissage prudent", "Césarienne à discuter"],
+    "Complication",
+    "Un remplissage excessif la provoque.",
+    ("SFAR-CNGOF 2020 · Hypertension artérielle et grossesse", "https://www.cngof.fr"), saisie=unique("+Œdème aigu du poumon", "Pneumothorax", "Crise d’asthme", "Pleurésie")))

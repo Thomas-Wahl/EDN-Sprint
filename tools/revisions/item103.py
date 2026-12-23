@@ -1401,3 +1401,38 @@ C(Carte("v71-103-37", "103-02", "mecanismes", "Petits cristaux déplacés", "uni
     "Cristaux",
     "La manœuvre d’Epley les ramène dans l’utricule.",
     ("Collège français d’ORL · Vertiges", "https://www.orlfrance.org"), saisie=unique("+Otolithes", "Urates", "Calculs biliaires", "Pyrophosphates")))
+C(Carte("v71-103-38", "103-03", "maladies", "Une instabilité sans manège", "unique", 1,
+    "Patient âgé chancelant, sans rotation ni nystagmus : est-ce un vertige vrai ?",
+    ["Non, faux vertige"],
+    ["Médicaments à revoir", "Pas d’illusion de mouvement"],
+    "Réponse",
+    "L’illusion de mouvement manque.",
+    ("Collège français d’ORL · Vertiges", "https://www.orlfrance.org"), saisie=unique("+Non, faux vertige", "Oui, vertige central", "Oui, vertige positionnel", "Oui, maladie de Menière")))
+C(Carte("v71-103-39", "103-03", "signes", "Trois minutes debout", "unique", 1,
+    "Malaise au lever du lit : quelle mesure répéter à une et trois minutes ?",
+    ["Orthostatisme"],
+    ["Baisse de 20 mmHg", "Médicaments en cause"],
+    "Mesure",
+    "Une baisse de 20 mmHg de systolique est retenue.",
+    ("Collège français d’ORL · Vertiges", "https://www.orlfrance.org"), saisie=unique("+Orthostatisme", "Glycémie", "Saturation", "Température")))
+C(Carte("v71-103-40", "103-03", "complications", "Un aminoside passé par là", "unique", 3,
+    "Vision qui saute à chaque pas après un aminoside : quel déficit ?",
+    ["Aréflexie vestibulaire"],
+    ["Atteinte bilatérale", "Épreuves caloriques nulles"],
+    "Déficit",
+    "Les épreuves caloriques ne répondent plus.",
+    ("Collège français d’ORL · Vertiges", "https://www.orlfrance.org"), saisie=unique("+Aréflexie vestibulaire", "Névrite optique", "Presbyacousie", "Neuropathie sensitive")))
+C(Carte("v71-103-41", "103-03", "maladies", "La peur qui fait tanguer", "unique", 1,
+    "Tête qui tourne, souffle court, fourmillements, peur intense de vingt minutes : quel diagnostic ?",
+    ["Attaque de panique"],
+    ["ECG normal", "Hyperventilation"],
+    "Diagnostic",
+    "L’hyperventilation explique les fourmillements.",
+    ("Collège français d’ORL · Vertiges", "https://www.orlfrance.org"), saisie=unique("+Attaque de panique", "Épilepsie du lobe temporal", "Embolie pulmonaire", "Hypoglycémie")))
+C(Carte("v71-103-42", "103-03", "signes", "Les yeux en retard", "unique", 2,
+    "Test d’impulsion rapide de la tête (Halmagyi) : quelle réponse signe l’atteinte périphérique ?",
+    ["Saccade de rattrapage"],
+    ["HINTS", "Côté atteint"],
+    "Réponse",
+    "Son absence dans un vertige aigu fait craindre un AVC.",
+    ("Collège français d’ORL · Vertiges", "https://www.orlfrance.org"), saisie=unique("+Saccade de rattrapage", "Fixité du regard", "Mydriase", "Diplopie verticale")))

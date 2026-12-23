@@ -571,3 +571,10 @@ C(Carte("v71-189-16", "189-03", "biologie", "Un chiffre que l’on oublie de lir
     "Anomalie",
     "La greffe de moelle est une urgence thérapeutique.",
     ("CEREDIH · Centre de référence des déficits immunitaires héréditaires, signes d’alerte et PNDS déficit immunitaire commun variable", "https://www.ceredih.fr"), saisie=unique("+Lymphopénie", "Éosinophilie", "Thrombocytose", "Microcytose")))
+C(Carte("v71-189-17", "189-08", "complications", "Des lymphocytes sans frein", "unique", 2,
+    "DICV et adénopathies qui grossissent : quelle tumeur redouter ?",
+    ["Lymphome"],
+    ["Biopsie ganglionnaire", "Risque aussi gastrique"],
+    "Tumeur",
+    "Le cancer gastrique est aussi plus fréquent.",
+    ("CEREDIH · Centre de référence des déficits immunitaires héréditaires, signes d’alerte et PNDS déficit immunitaire commun variable", "https://www.ceredih.fr"), saisie=unique("+Lymphome", "Mélanome", "Sarcome", "Carcinome du rein")))

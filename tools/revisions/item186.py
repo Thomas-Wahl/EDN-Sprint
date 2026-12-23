@@ -922,3 +922,38 @@ C(Carte("v71-186-19", "186-16", "medicaments", "Rééduquer le système immunita
     "Traitement",
     "Elle dure au moins trois ans.",
     ("Collège des ophtalmologistes universitaires de France (COUF) · Conjonctivites allergiques", "https://www.sfo-online.fr"), saisie=unique("+Immunothérapie allergénique", "Corticoïde oral continu", "Antibiotique local", "Chirurgie du canal lacrymal")))
+C(Carte("v71-186-20", "186-15", "maladies", "Le printemps dans les yeux", "unique", 1,
+    "Prurit oculaire bilatéral saisonnier et rhinite : quelle maladie de l’œil ?",
+    ["Conjonctivite allergique"],
+    ["Papilles", "Pollens"],
+    "Maladie",
+    "Les pollens en sont la cause la plus courante.",
+    ("Collège des ophtalmologistes universitaires de France (COUF) · Conjonctivites allergiques", "https://www.sfo-online.fr"), saisie=unique("+Conjonctivite allergique", "Kératite herpétique", "Uvéite antérieure", "Glaucome aigu")))
+C(Carte("v71-186-21", "186-15", "signes", "Un signe qui n’en fait pas partie", "unique", 1,
+    "Rougeur oculaire banale en apparence : quel symptôme impose l’ophtalmologue ?",
+    ["Baisse d’acuité visuelle"],
+    ["Cornée ou uvée", "Avis urgent"],
+    "Alerte",
+    "La cornée ou l’uvée sont alors suspectes.",
+    ("Collège des ophtalmologistes universitaires de France (COUF) · Conjonctivites allergiques", "https://www.sfo-online.fr"), saisie=unique("+Baisse d’acuité visuelle", "Prurit", "Larmoiement clair", "Paupières collées")))
+C(Carte("v71-186-22", "186-15", "signes", "Un relief sous la paupière", "unique", 2,
+    "Paupière retournée d’un allergique : quel relief voit-on ?",
+    ["Papilles"],
+    ["Aspect velouté", "Follicules : virus"],
+    "Relief",
+    "Les follicules orientent plutôt vers un virus.",
+    ("Collège des ophtalmologistes universitaires de France (COUF) · Conjonctivites allergiques", "https://www.sfo-online.fr"), saisie=unique("+Papilles", "Follicules", "Fausses membranes", "Verrues")))
+C(Carte("v71-186-23", "186-15", "medicaments", "Une goutte contre le prurit", "unique", 1,
+    "Yeux allergiques aux graminées : quel traitement local soulage ?",
+    ["Collyre antihistaminique"],
+    ["Lavage au sérum", "Sans conservateur"],
+    "Traitement",
+    "On le choisit sans conservateur.",
+    ("Collège des ophtalmologistes universitaires de France (COUF) · Conjonctivites allergiques", "https://www.sfo-online.fr"), saisie=unique("+Collyre antihistaminique", "Collyre antibiotique", "Collyre corticoïde au long cours", "Collyre anesthésique")))
+C(Carte("v71-186-24", "186-15", "maladies", "Des pavés sous la paupière", "unique", 3,
+    "Garçon de 8 ans, atteinte sévère du tarse chaque été : quelle kératoconjonctivite ?",
+    ["Vernale"],
+    ["Climat chaud", "Risque pour la cornée"],
+    "Forme",
+    "Elle touche surtout le garçon avant la puberté.",
+    ("Collège des ophtalmologistes universitaires de France (COUF) · Conjonctivites allergiques", "https://www.sfo-online.fr"), saisie=unique("+Vernale", "Virale", "Bactérienne", "Sèche")))

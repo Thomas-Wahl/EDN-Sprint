@@ -882,3 +882,24 @@ C(Carte("v71-341-19", "341-08", "maladies", "Sans anévrisme, sans crainte", "un
     "Pronostic",
     "Aucune récidive n’est attendue.",
     ("Collège des enseignants de neurologie · Référentiel, item 341", "https://www.cen-neurologie.fr"), saisie=unique("+Excellent", "Récidive dans la moitié des cas", "Décès une fois sur deux", "Handicap constant")))
+C(Carte("v71-341-20", "341-04", "biologie", "Le temps du jaune", "unique", 2,
+    "Liquide xanthochromique : combien de temps faut-il à la bilirubine pour apparaître ?",
+    ["12 heures"],
+    ["Spectrophotométrie", "Dégradation de l’hémoglobine"],
+    "Délai",
+    "L’hémoglobine doit être dégradée en bilirubine.",
+    ("Collège des enseignants de neurologie · Référentiel, item 341", "https://www.cen-neurologie.fr"), saisie=unique("+12 heures", "30 minutes", "3 jours", "2 semaines")))
+C(Carte("v71-341-21", "341-04", "imagerie", "Une fenêtre de six heures", "unique", 3,
+    "Coup de tonnerre, scanner précoce normal lu par un radiologue : que conclure ?",
+    ["Il exclut presque l’hémorragie"],
+    ["Sensibilité proche de 100 %", "Appareil récent"],
+    "Conclusion",
+    "La sensibilité baisse ensuite avec les heures.",
+    ("Collège des enseignants de neurologie · Référentiel, item 341", "https://www.cen-neurologie.fr"), saisie=unique("+Il exclut presque l’hémorragie", "Il ne vaut rien", "Il impose une artériographie", "Il prouve une migraine")))
+C(Carte("v71-341-22", "341-04", "imagerie", "Deuxième lecture des artères", "unique", 3,
+    "Sang diffus dans les citernes, aucun anévrisme vu : quand répéter l’examen des artères ?",
+    ["Après 1 à 2 semaines"],
+    ["Vasospasme ou thrombus masquant", "Périmésencéphalique : non"],
+    "Délai",
+    "Un spasme a pu cacher l’anévrisme.",
+    ("Collège des enseignants de neurologie · Référentiel, item 341", "https://www.cen-neurologie.fr"), saisie=unique("+Après 1 à 2 semaines", "Le lendemain", "Après 6 mois", "Après 2 ans")))

@@ -709,3 +709,17 @@ C(Carte("v71-184-13", "184-04", "sante-publique", "Le bon repère de date", "uni
     "Repère",
     "Un ancien examen daté peut servir de preuve.",
     ("INRS · Tableaux des maladies professionnelles ; visites de reprise et de pré-reprise (loi du 2 août 2021)", "https://www.inrs.fr"), saisie=unique("+La première constatation médicale", "La guérison", "La date d’embauche", "Le départ définitif en retraite")))
+C(Carte("v71-184-14", "184-01", "sante-publique", "Qui paie l’accident", "unique", 1,
+    "Accidents du travail : quelle ressource alimente la caisse qui les indemnise ?",
+    ["Cotisations des employeurs"],
+    ["Taux selon le risque", "Aucune part salariale"],
+    "Ressource",
+    "Le salarié ne verse rien pour cette branche.",
+    ("Code de la sécurité sociale · Livre IV, accidents du travail et maladies professionnelles (articles L.411-1, L.411-2, L.461-1)", "https://www.legifrance.gouv.fr"), saisie=unique("+Cotisations des employeurs", "TVA", "Cotisations des salariés", "Dons des mutuelles")))
+C(Carte("v71-184-15", "184-01", "sante-publique", "Chacun paie ses accidents", "unique", 3,
+    "Usine de 400 personnes : comment est fixé son taux de cotisation accidents ?",
+    ["Tarification individuelle"],
+    ["Coût réel des sinistres", "Prévention encouragée"],
+    "Mode de calcul",
+    "Le taux suit le coût réel des sinistres.",
+    ("Code de la sécurité sociale · Livre IV, accidents du travail et maladies professionnelles (articles L.411-1, L.411-2, L.461-1)", "https://www.legifrance.gouv.fr"), saisie=unique("+Tarification individuelle", "Tarification collective", "Tarification au forfait national", "Tarification selon le bénéfice")))

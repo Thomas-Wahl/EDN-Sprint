@@ -1157,3 +1157,24 @@ C(Carte("v71-298-37", "298-06", "signes", "Le grattage qui tranche", "unique", 2
     "Résultat",
     "Le muguet, lui, s’enlève en frottant.",
     ("Collège français d’ORL et de chirurgie cervico-faciale · Référentiel", "https://www.orlfrance.org"), saisie=unique("+Ne se détache pas", "Laisse un fond rouge saignant", "S’efface à la pression", "Devient bleue")))
+C(Carte("v71-298-38", "298-04", "sante-publique", "Un virus de bon augure", "unique", 2,
+    "Cancer de l’oropharynx p16 positif : comment est la survie face aux formes tabagiques ?",
+    ["Meilleure"],
+    ["Radiosensible", "Classification TNM propre"],
+    "Comparaison",
+    "La tumeur répond bien à la radiothérapie.",
+    ("INCa · Cancers des voies aérodigestives supérieures", "https://www.e-cancer.fr"), saisie=unique("+Meilleure", "Identique", "Moins bonne", "Presque nulle")))
+C(Carte("v71-298-39", "298-04", "germes", "Un virus et une région", "unique", 1,
+    "Carcinome indifférencié du nasopharynx : quelle infection virale en est la cause ?",
+    ["Epstein-Barr"],
+    ["Asie du Sud-Est et Maghreb", "Charge virale suivie"],
+    "Virus",
+    "L’ADN viral plasmatique sert au suivi.",
+    ("INCa · Cancers des voies aérodigestives supérieures", "https://www.e-cancer.fr"), saisie=unique("+Epstein-Barr", "Papillomavirus", "Cytomégalovirus", "Hépatite B")))
+C(Carte("v71-298-40", "298-04", "complications", "Le tabac frappe deux fois", "unique", 2,
+    "Guéri d’un cancer du larynx tabagique : où guetter une seconde tumeur ?",
+    ["Poumon et œsophage"],
+    ["Même cause toxique", "Endoscopie et scanner"],
+    "Localisations",
+    "L’alcool et le tabac exposent les mêmes muqueuses.",
+    ("INCa · Cancers des voies aérodigestives supérieures", "https://www.e-cancer.fr"), saisie=unique("+Poumon et œsophage", "Peau et thyroïde", "Prostate et rein", "Os et cerveau")))

@@ -503,3 +503,17 @@ C(Carte("v71-292-01", "292-01", "signes", "Doigts bombés", "unique", 5,
     "Cancer",
     "Avec des douleurs osseuses, on parle d’ostéoarthropathie hypertrophiante de Pierre Marie.",
     ("Collège national des enseignants de cancérologie · Référentiel, item 292 Diagnostic des cancers", "https://www.e-cancer.fr"), saisie=unique("+Bronchique", "Colique", "Thyroïdien", "Prostatique")))
+C(Carte("v71-292-02", "292-09", "methodologie", "La réponse pendant que l’on opère", "unique", 1,
+    "Extemporané : à quel moment le chirurgien reçoit-il le résultat ?",
+    ["Pendant l’intervention"],
+    ["Coupe congelée", "Adapte le geste"],
+    "Moment",
+    "Le tissu est congelé puis coupé.",
+    ("INCa · Dispositif d’annonce et parcours de soins en cancérologie", "https://www.e-cancer.fr"), saisie=unique("+Pendant l’intervention", "Une semaine plus tard", "La veille du bloc", "À la consultation de contrôle")))
+C(Carte("v71-292-03", "292-09", "signes", "Un liseré douteux", "unique", 2,
+    "Compte rendu opératoire « R1 » : que reste-t-il chez le patient ?",
+    ["Résidu microscopique"],
+    ["R0 : marges saines", "R2 : macroscopique"],
+    "Signification",
+    "R2 désigne un reste visible à l’œil nu.",
+    ("INCa · Dispositif d’annonce et parcours de soins en cancérologie", "https://www.e-cancer.fr"), saisie=unique("+Résidu microscopique", "Résidu visible à l’œil nu", "Aucune cellule tumorale", "Métastase hépatique")))

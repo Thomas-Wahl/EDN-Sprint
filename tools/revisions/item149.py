@@ -1182,3 +1182,31 @@ C(Carte("v71-149-08", "149-04", "sante-publique", "Protéger la classe", "unique
     "Bénéfice",
     "Il réduit aussi le risque de rhumatisme articulaire aigu.",
     ("SPILF-SFP-GPIP 2021 · Antibiothérapie des infections ORL", "https://www.infectiologie.com"), saisie=unique("+Réduire la contagion", "Créer une immunité", "Éviter la grippe", "Supprimer les virus")))
+C(Carte("v71-149-09", "149-03", "signes", "Une gorge écarlate", "unique", 1,
+    "Mal de gorge viral : que voit-on le plus souvent à l’examen des amygdales ?",
+    ["Rouges sans enduit"],
+    ["Forme la plus fréquente", "Virus surtout"],
+    "Aspect",
+    "C’est la forme la plus fréquente.",
+    ("Collège français d’ORL · Référentiel", "https://www.orlfrance.org"), saisie=unique("+Rouges sans enduit", "Creusées d’un ulcère", "Grises et adhérentes", "Asymétriques et bombées")))
+C(Carte("v71-149-10", "149-03", "signes", "Une membrane qui déborde", "unique", 2,
+    "Enduit épais gagnant la luette chez un adolescent asthénique : quelle forme d’angine ?",
+    ["Pseudomembraneuse"],
+    ["EBV", "Diphtérie à écarter"],
+    "Forme",
+    "On pense au virus d’Epstein-Barr et à la diphtérie.",
+    ("Collège français d’ORL · Référentiel", "https://www.orlfrance.org"), saisie=unique("+Pseudomembraneuse", "Vésiculeuse", "Érythémateuse", "Ulcéronécrotique")))
+C(Carte("v71-149-11", "149-03", "signes", "Le test de l’abaisse-langue", "unique", 2,
+    "Enduit d’amygdale frotté doucement : comment réagissent les fausses membranes ?",
+    ["Elles sont adhérentes"],
+    ["Saignement au décollement", "Extension au voile"],
+    "Réaction",
+    "Leur décollement fait saigner la muqueuse.",
+    ("Collège français d’ORL · Référentiel", "https://www.orlfrance.org"), saisie=unique("+Elles sont adhérentes", "Elles se dissolvent", "Elles s’effritent aussitôt", "Elles changent de couleur")))
+C(Carte("v71-149-12", "149-03", "signes", "L’œil ne suffit pas", "unique", 1,
+    "Virus ou streptocoque : quel aspect de gorge ne permet pas de trancher ?",
+    ["Rouge ou à points blancs"],
+    ["TDR nécessaire", "Score de Mac Isaac"],
+    "Aspect",
+    "Seul le test rapide tranche.",
+    ("Collège français d’ORL · Référentiel", "https://www.orlfrance.org"), saisie=unique("+Rouge ou à points blancs", "Vésiculeux", "Ulcéré d’un côté", "Grisâtre et adhérent")))

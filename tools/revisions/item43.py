@@ -679,3 +679,17 @@ C(Carte("v71-043-09", "043-05", "complications", "Un nid de vaisseaux", "unique"
     "Lésion",
     "Un curetage serait dangereux.",
     ("Collège national des gynécologues et obstétriciens français · Référentiel de gynécologie, item 43", "https://www.cngof.fr"), saisie=unique("+Malformation artérioveineuse", "Hémangiome du foie", "Varices pelviennes", "Dissection")))
+C(Carte("v71-043-10", "043-07", "medicaments", "Un médicament sous surveillance", "unique", 2,
+    "Ulipristal contre les fibromes : quel bilan sanguin surveiller, pour quel risque ?",
+    ["Hépatique"],
+    ["Greffes rapportées", "Transaminases mensuelles"],
+    "Organe exposé",
+    "Des greffes ont été rapportées.",
+    ("CNGOF · Ménométrorragies, recommandations 2008 ; prise en charge des myomes 2011, actualisation 2022", "https://www.cngof.fr"), saisie=unique("+Hépatique", "Rénal", "Cardiaque", "Hématologique")))
+C(Carte("v71-043-11", "043-07", "prises-en-charge", "Une découverte sans conséquence", "unique", 1,
+    "Fibrome de petite taille trouvé par hasard : quelle prise en charge ?",
+    ["Surveillance simple"],
+    ["Aucun symptôme", "Pas de traitement"],
+    "Conduite",
+    "Aucun traitement n’est justifié sans symptôme.",
+    ("CNGOF · Ménométrorragies, recommandations 2008 ; prise en charge des myomes 2011, actualisation 2022", "https://www.cngof.fr"), saisie=unique("+Surveillance simple", "Hystérectomie", "Embolisation", "Analogue de la GnRH")))
