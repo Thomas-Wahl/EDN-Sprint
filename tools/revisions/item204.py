@@ -578,3 +578,31 @@ C(Carte("v71-204-02", "204-10", "medicaments", "Toux réfractaire", "unique", 11
     "Médicament",
     "On y associe une rééducation par orthophoniste. Le bilan doit être complet avant.",
     ("SPLF 2006 · Recommandations sur la prise en charge de la toux chronique de l’adulte ; ERS 2020 chronic cough guidelines", "https://doi.org/10.1183/13993003.01136-2019"), saisie=unique("+Gabapentine", "Dompéridone", "Terbinafine", "Furosémide")))
+C(Carte("v71-204-03", "204-10", "medicaments", "Fréquence d’un effet", "unique", 5,
+    "Sur cent patients sous IEC, combien toussent ?",
+    ["5 à 20"],
+    ["Bradykinine", "Femme, Asie"],
+    "Nombre",
+    "Le sartan ne donne pas cette toux.",
+    ("SPLF 2006 · Recommandations sur la prise en charge de la toux chronique de l’adulte ; ERS 2020 chronic cough guidelines", "https://doi.org/10.1183/13993003.01136-2019"), saisie=unique("+5 à 20", "Moins de 1", "40 à 50", "70 à 80")))
+C(Carte("v71-204-04", "204-10", "medicaments", "Nez qui coule", "unique", 4,
+    "Raclement de gorge, toux au coucher, mucus au pharynx : quel traitement d’épreuve ?",
+    ["Lavage et corticoïde nasal"],
+    ["Rhinorrhée postérieure", "Quelques semaines"],
+    "Traitement",
+    "L’amélioration confirme la cause. C’est l’une des trois grandes causes avec l’asthme et le reflux.",
+    ("SPLF 2006 · Recommandations sur la prise en charge de la toux chronique de l’adulte ; ERS 2020 chronic cough guidelines", "https://doi.org/10.1183/13993003.01136-2019"), saisie=unique("+Lavage et corticoïde nasal", "Antibiotique", "Codéine", "Oméprazole")))
+C(Carte("v71-204-05", "204-10", "medicaments", "Arrêt et délai", "unique", 5,
+    "Ramipril arrêté pour toux : quand juger si la toux en dépendait ?",
+    ["1 à 4 semaines"],
+    ["Jusqu’à trois mois parfois", "Relais par sartan"],
+    "Délai",
+    "On ne conclut pas trop vite : quelques patients toussent encore plusieurs semaines.",
+    ("SPLF 2006 · Recommandations sur la prise en charge de la toux chronique de l’adulte ; ERS 2020 chronic cough guidelines", "https://doi.org/10.1183/13993003.01136-2019"), saisie=unique("+1 à 4 semaines", "24 heures", "6 mois", "1 an")))
+C(Carte("v71-204-06", "204-10", "medicaments", "Toux rebelle", "unique", 8,
+    "Toux chronique réfractaire sans cause : quelle molécule antiépileptique essayer ?",
+    ["Gabapentine"],
+    ["Hypersensibilité des voies nerveuses", "Kinésithérapie"],
+    "Molécule",
+    "L’orthophonie et l’éducation à la suppression de la toux sont proposées en parallèle.",
+    ("SPLF 2006 · Recommandations sur la prise en charge de la toux chronique de l’adulte ; ERS 2020 chronic cough guidelines", "https://doi.org/10.1183/13993003.01136-2019"), saisie=unique("+Gabapentine", "Valproate", "Phénytoïne", "Éthosuximide")))

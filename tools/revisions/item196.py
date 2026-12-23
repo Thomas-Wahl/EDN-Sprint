@@ -902,3 +902,31 @@ C(Carte("v70-196-29", "196-11", "complications", "Polyarthrite rhumatoïde", "un
     "Complication",
     "Nodules multiples, arrondis, périphériques.",
     ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 196", "https://www.lecofer.org"), saisie=unique("+Caplan", "Felty", "Löfgren", "Reiter")))
+C(Carte("v71-196-01", "196-12", "imagerie", "Voir l’inflammation", "unique", 5,
+    "Doigts raides, radiographies normales, doute clinique : quelle imagerie au lit du malade ?",
+    ["Échographie articulaire"],
+    ["Doppler", "Synovite"],
+    "Examen",
+    "Le Doppler montre l’inflammation active. L’IRM fait aussi bien, mais coûte plus.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 196", "https://www.lecofer.org"), saisie=unique("+Échographie articulaire", "Scintigraphie", "Arthroscanner", "Radiographie du bassin")))
+C(Carte("v71-196-02", "196-12", "imagerie", "Pied rhumatoïde", "unique", 7,
+    "Polyarthrite rhumatoïde : quel cliché, en plus des mains, montre les érosions précoces ?",
+    ["Avant-pieds de face"],
+    ["Cinquième métatarsien", "Asymptomatique parfois"],
+    "Cliché",
+    "La tête du 5e métatarsien est souvent touchée la première, même sans douleur.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 196", "https://www.lecofer.org"), saisie=unique("+Avant-pieds de face", "Genoux de profil", "Coudes de face", "Rachis lombaire")))
+C(Carte("v71-196-03", "196-12", "complications", "Cou et intubation", "unique", 7,
+    "PR ancienne, nuque douloureuse, décharges dans les bras : quelle atteinte du cou ?",
+    ["Luxation atlas-axis"],
+    ["Clichés en flexion", "Risque d’intubation"],
+    "Atteinte",
+    "Le ligament transverse est détruit. Prévenir l’anesthésiste évite une compression de la moelle.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 196", "https://www.lecofer.org"), saisie=unique("+Luxation atlas-axis", "Hernie discale C6", "Torticolis", "Arthrose lombaire")))
+C(Carte("v71-196-04", "196-12", "imagerie", "Encoche osseuse", "unique", 7,
+    "Synovite rongeant l’os hors du cartilage : où regarder l’érosion ?",
+    ["Au bord de l’articulation"],
+    ["Zone nue", "Érosion marginale"],
+    "Endroit",
+    "La membrane synoviale touche l’os là où il n’a pas de cartilage.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 196", "https://www.lecofer.org"), saisie=unique("+Au bord de l’articulation", "Au milieu de la diaphyse", "Au centre du cartilage", "Sur la plaque de croissance")))

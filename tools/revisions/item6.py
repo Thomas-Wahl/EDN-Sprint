@@ -203,3 +203,10 @@ C(Carte("v70-006-03", "006-06", "sante-publique", "Check-list", "unique", 7,
     "Nombre",
     "OMS puis HAS.",
     ("HAS · Outils de sécurisation et d’autoévaluation des soins : RMM, check-list, RCP, protocoles pluriprofessionnels", "https://www.has-sante.fr"), saisie=unique("+3", "1", "6", "10")))
+C(Carte("v71-006-01", "006-05", "sante-publique", "Document partagé", "unique", 3,
+    "Dates des cures, coordonnées de l’équipe, soins de support : quel document ?",
+    ["Programme personnalisé de soins"],
+    ["Après la RCP", "Consultation d’annonce"],
+    "Document",
+    "Il est remis au patient et adressé au médecin traitant.",
+    ("HAS · Outils de sécurisation et d’autoévaluation des soins : RMM, check-list, RCP, protocoles pluriprofessionnels", "https://www.has-sante.fr"), saisie=unique("+Programme personnalisé de soins", "Dossier de l’assurance", "Projet d’accueil individualisé", "Bulletin de situation")))

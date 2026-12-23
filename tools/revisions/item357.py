@@ -801,3 +801,38 @@ C(Carte("v71-357-08", "357-04", "mecanismes", "Péritonite diverticulaire", "uni
     "Événement",
     "Le pus se répand dans tout l’abdomen. Hinchey IV désigne une péritonite stercorale.",
     ("Collège français de chirurgie viscérale et digestive (CFCD) / CDU-HGE · Item 357, péritonite aiguë", "https://www.snfge.org"), saisie=unique("+Rupture d’un abcès", "Fermeture du diverticule", "Hémorragie diverticulaire", "Spasme colique")))
+C(Carte("v71-357-09", "357-12", "imagerie", "Bulles d’air", "unique", 7,
+    "Perforation sigmoïdienne minime : quel réglage du scanner montre les bulles ?",
+    ["Fenêtre pulmonaire"],
+    ["Air distinct de la graisse", "Niveau large"],
+    "Réglage",
+    "En fenêtre abdominale, l’air et la graisse se ressemblent. Élargir la fenêtre les distingue.",
+    ("Collège français de chirurgie viscérale et digestive (CFCD) / CDU-HGE · Item 357, péritonite aiguë", "https://www.snfge.org"), saisie=unique("+Fenêtre pulmonaire", "Fenêtre osseuse", "Fenêtre cérébrale", "Coupe épaisse")))
+C(Carte("v71-357-10", "357-12", "imagerie", "Air après cœlioscopie", "unique", 7,
+    "Croissant gazeux sous le diaphragme au deuxième jour d’une cholécystectomie : quelle interprétation ?",
+    ["Gaz résiduel possible"],
+    ["CO2 insufflé", "Clinique décisive"],
+    "Interprétation",
+    "Le CO2 se résorbe en quelques jours, l’air d’une laparotomie en une à deux semaines.",
+    ("Collège français de chirurgie viscérale et digestive (CFCD) / CDU-HGE · Item 357, péritonite aiguë", "https://www.snfge.org"), saisie=unique("+Gaz résiduel possible", "Perforation certaine", "Pneumothorax", "Abcès constitué")))
+C(Carte("v71-357-11", "357-12", "imagerie", "Position de l’air", "unique", 5,
+    "Pneumopéritoine sur un scanner en décubitus dorsal : dans quelle zone le chercher ?",
+    ["En avant du foie"],
+    ["Zone la plus haute", "Air mobile"],
+    "Zone",
+    "L’air monte vers la paroi antérieure ; le liquide descend dans les zones déclives.",
+    ("Collège français de chirurgie viscérale et digestive (CFCD) / CDU-HGE · Item 357, péritonite aiguë", "https://www.snfge.org"), saisie=unique("+En avant du foie", "Dans le cul-de-sac de Douglas", "Derrière le rein", "Sous le psoas")))
+C(Carte("v71-357-12", "357-12", "imagerie", "Collection postopératoire", "unique", 6,
+    "Fièvre au septième jour d’une appendicectomie, collection du Douglas à coque prenant le contraste : diagnostic ?",
+    ["Abcès intrapéritonéal"],
+    ["Drainage percutané", "Antibiotiques"],
+    "Diagnostic",
+    "Le drainage guidé par imagerie évite souvent une reprise. Un toucher rectal douloureux l’évoque.",
+    ("Collège français de chirurgie viscérale et digestive (CFCD) / CDU-HGE · Item 357, péritonite aiguë", "https://www.snfge.org"), saisie=unique("+Abcès intrapéritonéal", "Lymphocèle", "Kyste ovarien", "Hématome ancien")))
+C(Carte("v71-357-13", "357-11", "imagerie", "Image en cible", "unique", 5,
+    "Pleurs paroxystiques et pâleur à 9 mois : quelle image échographique en coupe transversale ?",
+    ["Cocarde"],
+    ["Invagination", "Lavement"],
+    "Image",
+    "En coupe longitudinale, on décrit un sandwich. Le lavement à l’air ou à l’eau réduit le boudin.",
+    ("Société française de chirurgie pédiatrique · Référentiel, péritonites et appendicite de l’enfant", "https://www.sfcp.fr"), saisie=unique("+Cocarde", "Double canal", "Grain de café", "Pile d’assiettes")))

@@ -1808,3 +1808,17 @@ C(Carte("v71-188-11", "188-20", "medicaments", "Salbutamol de l’enfant", "uniq
     "Dose",
     "Une bouffée de 100 µg pour 2 kg, sans dépasser 10 bouffées, toutes les 20 minutes pendant 1 heure, puis évaluer.",
     ("GINA · Stratégie internationale asthme (2026)", "https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf"), saisie=unique("+1 bouffée pour 2 kg", "1 bouffée quel que soit le poids", "1 bouffée par kg", "1 bouffée pour 10 kg")))
+C(Carte("v71-188-12", "188-11", "imagerie", "Cœur et distension", "unique", 6,
+    "Thorax distendu, coupoles aplaties : quelle silhouette cardiaque ?",
+    ["En goutte verticale"],
+    ["Emphysème", "Hyperclarté"],
+    "Silhouette",
+    "Le diaphragme abaissé étire le cœur, qui paraît petit et vertical.",
+    ("Collège des enseignants de pneumologie · Référentiel", "https://cep.splf.fr"), saisie=unique("+En goutte verticale", "En carafe", "En sabot", "En bonhomme de neige")))
+C(Carte("v71-188-13", "188-11", "imagerie", "Radiographie de l’asthmatique", "unique", 4,
+    "Premier bilan d’un asthme de l’adulte : que cherche la radiographie ?",
+    ["Un diagnostic différentiel"],
+    ["Souvent normale", "Corps étranger, tumeur"],
+    "But",
+    "Elle est normale en dehors des crises. En crise grave, elle cherche un pneumothorax.",
+    ("Collège des enseignants de pneumologie · Référentiel", "https://cep.splf.fr"), saisie=unique("+Un diagnostic différentiel", "Un score de gravité", "Une preuve d’allergie", "Un trouble ventilatoire")))

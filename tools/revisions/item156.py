@@ -1046,3 +1046,10 @@ C(Carte("v71-156-09", "156-05", "germes", "Spondylodiscite du voyageur", "unique
     "Bactérie",
     "Le traitement associe doxycycline et rifampicine ou gentamicine, pendant plusieurs semaines.",
     ("GPIP-SFP · Infections ostéo-articulaires de l’enfant", "https://gpip.sfpediatrie.com"), saisie=unique("+Brucella", "Bartonella", "Borrelia", "Kingella")))
+C(Carte("v71-156-10", "156-09", "etiologies", "Porte d’entrée locale", "unique", 5,
+    "Arthrite septique du genou quinze jours après un geste : quel geste ?",
+    ["Infiltration de corticoïdes"],
+    ["Asepsie", "Moins de 1 sur 10 000"],
+    "Geste",
+    "Toute douleur fébrile après une infiltration impose une ponction. Une articulation déjà malade est plus exposée.",
+    ("CMIT · ECN Pilly, infections ostéo-articulaires", "https://www.infectiologie.com"), saisie=unique("+Infiltration de corticoïdes", "Radiographie", "Massage", "Prise de sang")))

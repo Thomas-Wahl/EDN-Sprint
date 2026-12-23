@@ -796,3 +796,38 @@ C(Carte("v71-186-01", "186-12", "biologie", "Tests multiallergéniques", "unique
     "Dosage",
     "Le test de dépistage dit « oui » ou « non », sans nommer l’allergène. Les prick-tests sont l’autre voie.",
     ("Collège des enseignants d’allergologie (CEA/SFA) · Référentiel, item 186", "https://www.lefrancaisdesallergies.fr"), saisie=unique("+IgE spécifiques unitaires", "IgE totales", "IgA sériques", "Tryptase")))
+C(Carte("v71-186-02", "186-11", "etiologies", "Allergène du lit", "unique", 2,
+    "Éternuements au réveil toute l’année, literie ancienne : quel allergène ?",
+    ["Acariens"],
+    ["Matelas, humidité", "Housses"],
+    "Allergène",
+    "Chaleur et humidité les favorisent. Laver à 60 °C les tue.",
+    ("Collège des enseignants d’allergologie (CEA/SFA) · Référentiel, item 186", "https://www.lefrancaisdesallergies.fr"), saisie=unique("+Acariens", "Pollen de graminées", "Venin de guêpe", "Latex")))
+C(Carte("v71-186-03", "186-11", "etiologies", "Pollen d’arbre", "unique", 5,
+    "Nez qui coule en avril dans l’est de la France : quel arbre ?",
+    ["Bouleau"],
+    ["Pomme, noisette", "Printemps"],
+    "Arbre",
+    "Le cyprès pollinise dès janvier dans le sud, l’olivier en mai et juin.",
+    ("Collège des enseignants d’allergologie (CEA/SFA) · Référentiel, item 186", "https://www.lefrancaisdesallergies.fr"), saisie=unique("+Bouleau", "Cyprès", "Olivier", "Chêne vert")))
+C(Carte("v71-186-04", "186-11", "etiologies", "Bouche qui pique", "unique", 5,
+    "Bouche qui gratte en croquant un fruit cru, printemps difficile : quel fruit ?",
+    ["Pomme"],
+    ["Bouleau", "Cuite, elle est tolérée"],
+    "Fruit",
+    "La protéine PR-10 est détruite par la cuisson. Le syndrome oral est le plus souvent bénin.",
+    ("Collège des enseignants d’allergologie (CEA/SFA) · Référentiel, item 186", "https://www.lefrancaisdesallergies.fr"), saisie=unique("+Pomme", "Citron", "Raisin", "Fraise")))
+C(Carte("v71-186-05", "186-11", "etiologies", "Latex et fruits", "unique", 6,
+    "Infirmière allergique aux gants : quel fruit lui déconseiller ?",
+    ["Banane"],
+    ["Avocat, kiwi, châtaigne", "Réaction croisée"],
+    "Fruit",
+    "Le bloc opératoire doit être sans latex. L’avocat et le kiwi sont aussi en cause.",
+    ("Collège des enseignants d’allergologie (CEA/SFA) · Référentiel, item 186", "https://www.lefrancaisdesallergies.fr"), saisie=unique("+Banane", "Pomme", "Poire", "Cerise")))
+C(Carte("v71-186-06", "186-11", "etiologies", "Orage et asthme", "unique", 7,
+    "Melbourne, 2016 : des milliers d’asthmes un soir d’orage. Quel pollen ?",
+    ["Graminées"],
+    ["Grains éclatés par l’humidité", "Juin"],
+    "Pollen",
+    "L’eau fait éclater les grains en particules assez fines pour atteindre les bronches.",
+    ("Collège des enseignants d’allergologie (CEA/SFA) · Référentiel, item 186", "https://www.lefrancaisdesallergies.fr"), saisie=unique("+Graminées", "Bouleau", "Cyprès", "Ambroisie")))

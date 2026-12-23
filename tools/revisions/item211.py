@@ -682,3 +682,31 @@ C(Carte("v71-211-02", "211-13", "complications", "Sarcoïdose évoluée", "uniqu
     "Complication",
     "Une DLCO très basse par rapport aux volumes oriente vers les vaisseaux. L’échographie cardiaque la dépiste.",
     ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 211, sarcoïdose", "https://cep.splf.fr"), saisie=unique("+Hypertension pulmonaire", "Anévrisme aortique", "Thrombose cave", "Artérite temporale")))
+C(Carte("v71-211-03", "211-13", "biologie", "Suivre la fonction", "unique", 7,
+    "Sarcoïdose pulmonaire : quel paramètre perd 10 % quand la maladie progresse ?",
+    ["CVF"],
+    ["Trouble restrictif", "Tous les 3 à 6 mois"],
+    "Paramètre",
+    "Une baisse de 15 % de la DLCO a la même signification.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 211, sarcoïdose", "https://cep.splf.fr"), saisie=unique("+CVF", "VEMS sur CVF", "Débit de pointe", "PaCO2")))
+C(Carte("v71-211-04", "211-13", "complications", "Vaisseaux du poumon", "unique", 7,
+    "Sarcoïdose stade IV, syncope d’effort, éclat de B2 : quelle complication ?",
+    ["Hypertension pulmonaire"],
+    ["DLCO effondrée", "Échocardiographie"],
+    "Complication",
+    "On la confirme par cathétérisme droit. Elle aggrave nettement le pronostic.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 211, sarcoïdose", "https://cep.splf.fr"), saisie=unique("+Hypertension pulmonaire", "Embolie graisseuse", "Péricardite", "Coarctation")))
+C(Carte("v71-211-05", "211-10", "signes", "Peau muette", "unique", 6,
+    "Tuberculine négative chez un vacciné par le BCG, ganglions des hiles : que traduit-elle ?",
+    ["Anergie"],
+    ["Sarcoïdose", "Lymphocytes retenus dans les granulomes"],
+    "État",
+    "Les lymphocytes sont attirés dans les organes. Un test devenu positif fait chercher une tuberculose.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 211, sarcoïdose", "https://cep.splf.fr"), saisie=unique("+Anergie", "Allergie", "Tuberculose active", "Erreur d’injection")))
+C(Carte("v71-211-06", "211-10", "mecanismes", "Vitamine D activée", "unique", 8,
+    "Granulomes et calcium élevé : quelle vitamine y est activée en excès ?",
+    ["Vitamine D"],
+    ["1-alpha-hydroxylase", "Éviter le soleil"],
+    "Vitamine",
+    "Le macrophage fabrique du calcitriol. Soleil et compléments aggravent l’hypercalcémie.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 211, sarcoïdose", "https://cep.splf.fr"), saisie=unique("+Vitamine D", "Vitamine K", "Vitamine C", "Vitamine B1")))

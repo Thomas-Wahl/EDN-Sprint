@@ -876,3 +876,10 @@ C(Carte("v71-168-06", "168-12", "maladies", "Vésicules récidivantes", "unique"
     "Diagnostic",
     "Le virus reste latent dans le ganglion de Gasser. Le soleil, la fièvre et la fatigue le réveillent.",
     ("CMIT · E. Pilly, ECN Pilly, item 168", "https://www.infectiologie.com"), saisie=unique("+Herpès labial récurrent", "Impétigo", "Perlèche", "Aphtose")))
+C(Carte("v71-168-07", "168-12", "signes", "Durée d’une poussée", "unique", 3,
+    "Bouton de fièvre : au bout de combien de temps la croûte tombe-t-elle ?",
+    ["7 à 10 jours"],
+    ["Sans cicatrice", "Contagieux au début"],
+    "Durée",
+    "Les vésicules se rompent, une croûte se forme, la peau guérit sans marque.",
+    ("CMIT · E. Pilly, ECN Pilly, item 168", "https://www.infectiologie.com"), saisie=unique("+7 à 10 jours", "24 heures", "3 semaines", "2 mois")))

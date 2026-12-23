@@ -643,3 +643,10 @@ C(Carte("v70-258-09", "258-11", "signes", "Insuffisance rénale aiguë", "unique
     "Sémiologie",
     "Environ 80 % des cas.",
     ("Collège universitaire des enseignants de néphrologie (CUEN) · Référentiel, item 258", "https://www.cuen.fr"), saisie=unique("+Nécrose tubulaire aiguë", "Glomérulonéphrite extracapillaire", "Néphrite lupique", "Vascularite")))
+C(Carte("v71-258-01", "258-05", "etiologies", "Gros reins", "unique", 5,
+    "Créatinine à 500, deux reins de 17 cm bosselés : quelle cause ?",
+    ["Polykystose rénale"],
+    ["Autosomique dominante", "Kystes du foie"],
+    "Cause",
+    "Diabète, amylose et VIH gardent aussi des reins de taille normale ou grande.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Référentiel, item 258", "https://www.cuen.fr"), saisie=unique("+Polykystose rénale", "Néphroangiosclérose", "Glomérulonéphrite chronique", "Néphropathie de reflux")))

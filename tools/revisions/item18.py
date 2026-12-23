@@ -269,3 +269,10 @@ C(Carte("v71-018-03", "018-06", "sante-publique", "Identité nationale de santé
     "Numéro",
     "Le matricule INS est le NIR, ou le NIA en attente. L’IPP est propre à un établissement ; le RPPS identifie le professionnel.",
     ("Collège des enseignants d’informatique médicale · Référentiel, item 18 Santé et numérique", "https://www.cimes-sante.fr"), saisie=unique("+NIR", "IPP", "RPPS", "FINESS")))
+C(Carte("v71-018-04", "018-09", "sante-publique", "Secret et réseaux", "unique", 3,
+    "Photo de radiographie partagée sur un groupe de messagerie : quelle condition ?",
+    ["Aucune donnée identifiante"],
+    ["Nom, date, visage", "Secret professionnel"],
+    "Condition",
+    "Nom, date, tatouage ou anecdote suffisent parfois à reconnaître quelqu’un. Une messagerie sécurisée est préférable.",
+    ("Collège des enseignants d’informatique médicale · Référentiel, item 18 Santé et numérique", "https://www.cimes-sante.fr"), saisie=unique("+Aucune donnée identifiante", "Groupe de moins de dix personnes", "Photo en couleur", "Accord du chef de service")))

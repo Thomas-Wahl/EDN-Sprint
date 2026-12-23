@@ -1031,3 +1031,17 @@ C(Carte("v71-032-08", "032-05", "signes", "Cryptorchidie", "unique", 4,
     "Anomalie",
     "La descente peut se terminer dans les premiers mois. Passé ce délai, on opère avant deux ans.",
     ("HAS · Sortie de maternité après accouchement (2014)", "https://www.has-sante.fr"), saisie=unique("+Testicule non descendu", "Hydrocèle", "Varicocèle", "Hypospadias")))
+C(Carte("v71-032-09", "032-05", "imagerie", "Cordon à deux vaisseaux", "unique", 7,
+    "Cordon à deux vaisseaux au lieu de trois : quelle échographie proposer ?",
+    ["Rein et voies urinaires"],
+    ["Artère ombilicale unique", "Malformation associée"],
+    "Échographie",
+    "Isolée, l’anomalie est le plus souvent sans conséquence.",
+    ("HAS · Sortie de maternité après accouchement (2014)", "https://www.has-sante.fr"), saisie=unique("+Rein et voies urinaires", "Hanches", "Foie", "Thyroïde")))
+C(Carte("v71-032-10", "032-05", "biologie", "Mère diabétique", "unique", 4,
+    "Nouveau-né de 4,3 kg, trémulations à deux heures de vie : quel dosage ?",
+    ["Glycémie"],
+    ["Hyperinsulinisme", "Alimentation précoce"],
+    "Dosage",
+    "L’insuline du bébé reste haute alors que le sucre maternel n’arrive plus.",
+    ("HAS · Sortie de maternité après accouchement (2014)", "https://www.has-sante.fr"), saisie=unique("+Glycémie", "Bilirubine", "TSH", "Ammoniémie")))

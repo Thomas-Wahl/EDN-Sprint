@@ -1101,3 +1101,10 @@ C(Carte("v70-170-63", "170-04", "seuils", "Paludisme grave", "unique", 7,
     "Seuil",
     "Associé à une parasitémie élevée ou une autre défaillance.",
     ("SPILF · Prise en charge du paludisme d’importation (2017)", "https://www.infectiologie.com"), saisie=unique("+> 50 µmol/L", "> 10 µmol/L", "> 17 µmol/L", "> 500 µmol/L")))
+C(Carte("v71-170-01", "170-01", "sante-publique", "Conseil aux voyageurs", "unique", 5,
+    "Médecin préparant une consultation de voyage : quelle publication annuelle française ouvrir ?",
+    ["BEH"],
+    ["Santé publique France", "Vaccins, paludisme"],
+    "Publication",
+    "Le Bulletin épidémiologique hebdomadaire lui consacre un numéro chaque année.",
+    ("HCSP · Recommandations sanitaires aux voyageurs (BEH)", "https://www.hcsp.fr"), saisie=unique("+BEH", "Vidal", "Journal officiel", "Revue Prescrire")))

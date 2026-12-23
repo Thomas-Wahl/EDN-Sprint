@@ -1498,3 +1498,10 @@ C(Carte("v70-047-38", "047-08", "signes", "Vision de l’enfant", "unique", 7,
     "Repère",
     "Réflexe photomoteur : dès la naissance.",
     ("Société française d’ophtalmologie · Dépistage des troubles visuels de l’enfant", "https://www.sfo-online.fr"), saisie=unique("+3 mois", "Dès J1", "12 mois", "18 mois")))
+C(Carte("v71-047-01", "047-05", "maladies", "Pupille blanche", "unique", 4,
+    "Photo au flash, une pupille blanche chez un bébé : quelle tumeur craindre ?",
+    ["Rétinoblastome"],
+    ["Leucocorie", "Fond d’œil urgent"],
+    "Tumeur",
+    "Un strabisme peut aussi la révéler. On voit l’ophtalmologue dans la semaine.",
+    ("Société française d’ophtalmologie · Dépistage des troubles visuels de l’enfant", "https://www.sfo-online.fr"), saisie=unique("+Rétinoblastome", "Mélanome choroïdien", "Neuroblastome", "Gliome du nerf optique")))

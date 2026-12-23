@@ -553,3 +553,17 @@ C(Carte("v70-223-16", "223-10", "sante-publique", "Dyslipidémie", "unique", 6,
     "Santé publique",
     "Les acides gras trans sont encore plus délétères.",
     ("HAS 2017 · Principales dyslipidémies : stratégies de prise en charge", "https://www.has-sante.fr"), saisie=unique("+Acides gras saturés", "Acides gras mono-insaturés", "Oméga 3", "Stérols végétaux")))
+C(Carte("v71-223-01", "223-02", "biologie", "Dyslipidémie héréditaire", "unique", 4,
+    "Xanthomes tendineux et infarctus précoce : quelle fraction lipidique est élevée ?",
+    ["LDL-cholestérol"],
+    ["Triglycérides normaux", "Au-delà de 1,9 g/L"],
+    "Fraction",
+    "La forme hétérozygote touche environ une personne sur 250. On dépiste les parents proches.",
+    ("HAS 2017 · Principales dyslipidémies : stratégies de prise en charge", "https://www.has-sante.fr"), saisie=unique("+LDL-cholestérol", "HDL-cholestérol", "Triglycérides", "Chylomicrons")))
+C(Carte("v71-223-02", "223-02", "biologie", "Deux fractions", "unique", 4,
+    "LDL à 1,9 et triglycérides à 3 g/L : quel type de dyslipidémie ?",
+    ["Hyperlipidémie mixte"],
+    ["Deux fractions hautes", "Diabète, syndrome métabolique"],
+    "Type",
+    "On cherche un diabète, l’alcool, une hypothyroïdie ou un syndrome néphrotique.",
+    ("HAS 2017 · Principales dyslipidémies : stratégies de prise en charge", "https://www.has-sante.fr"), saisie=unique("+Hyperlipidémie mixte", "Hypercholestérolémie pure", "Hypertriglycéridémie pure", "Hypolipidémie")))

@@ -2385,3 +2385,10 @@ C(Carte("v71-334-06", "334-56", "imagerie", "Carotide menacée", "unique", 7,
     "Examen",
     "Une dissection se révèle parfois après plusieurs heures. Fracture cervicale ou du rocher la font chercher.",
     ("SFMU · Traumatisme crânien léger (2012)", "https://www.sfmu.org"), saisie=unique("+Angioscanner cervico-encéphalique", "Radiographie du cou", "EEG", "Scintigraphie")))
+C(Carte("v71-334-07", "334-20", "biologie", "Lactates et incendie", "unique", 7,
+    "Victime d’incendie comateuse, lactates à 12 mmol/L : quel toxique, outre le CO ?",
+    ["Cyanure"],
+    ["Hydroxocobalamine", "Seuil de 8 mmol/L"],
+    "Toxique",
+    "On donne l’antidote sans attendre le dosage. Il colore la peau et les urines en rouge.",
+    ("SFB · Société française d’étude et de traitement des brûlures", "https://www.sfb-brulure.com"), saisie=unique("+Cyanure", "Méthanol", "Plomb", "Ammoniac")))

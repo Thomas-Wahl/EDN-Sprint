@@ -1099,3 +1099,24 @@ C(Carte("v71-148-01", "148-12", "complications", "Ethmoïdite compliquée", "uni
     "Type",
     "Abcès sous-périosté ou intra-orbitaire : la vision est menacée en quelques heures.",
     ("Collège français d’ORL · Rhinosinusites", "https://www.orlfrance.org"), saisie=unique("+Complication orbitaire", "Complication auditive", "Complication dentaire", "Complication laryngée")))
+C(Carte("v71-148-02", "148-12", "maladies", "Paupière inflammatoire", "unique", 5,
+    "Rhinite, 39,5 °C, angle interne de l’œil gonflé à 3 ans : quelle infection ?",
+    ["Ethmoïdite aiguë"],
+    ["Hospitalisation", "Scanner"],
+    "Infection",
+    "Le sinus ethmoïdal est déjà développé à la naissance. La cellulite de l’orbite et la cécité menacent.",
+    ("Collège français d’ORL · Rhinosinusites", "https://www.orlfrance.org"), saisie=unique("+Ethmoïdite aiguë", "Conjonctivite virale", "Orgelet", "Chalazion")))
+C(Carte("v71-148-03", "148-12", "signes", "Conjonctive propre", "unique", 6,
+    "Paupière fébrile et gonflée, conjonctive blanche : quel signe négatif fait craindre l’ethmoïdite ?",
+    ["Pas de sécrétion"],
+    ["Conjonctivite écartée", "Unilatéral"],
+    "Signe",
+    "Une conjonctivite colle les cils et rougit l’œil lui-même.",
+    ("Collège français d’ORL · Rhinosinusites", "https://www.orlfrance.org"), saisie=unique("+Pas de sécrétion", "Pas de fièvre", "Pas de douleur", "Pas de rougeur")))
+C(Carte("v71-148-04", "148-12", "maladies", "Œil collé", "unique", 2,
+    "Sécrétions purulentes des deux yeux, vision normale, enfant gai : diagnostic ?",
+    ["Conjonctivite"],
+    ["Lavage au sérum physiologique", "Contagieuse"],
+    "Diagnostic",
+    "Lavages et hygiène des mains suffisent souvent. Pas d’éviction obligatoire en crèche.",
+    ("Collège français d’ORL · Rhinosinusites", "https://www.orlfrance.org"), saisie=unique("+Conjonctivite", "Glaucome congénital", "Ethmoïdite", "Uvéite")))

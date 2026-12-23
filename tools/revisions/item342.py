@@ -1488,3 +1488,17 @@ C(Carte("v71-342-07", "342-01", "signes", "Chute sans malaise", "unique", 7,
     "Terme",
     "Les jambes lâchent pendant la marche et la patiente se relève aussitôt.",
     ("ESC 2018 · Syncope", "https://doi.org/10.1093/eurheartj/ehy037"), saisie=unique("+Drop attack", "Status epilepticus", "Locked-in", "Blackout")))
+C(Carte("v71-342-08", "342-16", "medicaments", "Pas de comprimé", "unique", 4,
+    "Étudiante, troisième malaise vagal, bilan normal : quel médicament prescrire ?",
+    ["Aucun"],
+    ["Éducation", "Boire, saler, s’allonger"],
+    "Médicament",
+    "Reconnaître les prodromes et éviter les déclencheurs suffit dans l’immense majorité des cas.",
+    ("ESC 2018 · Syncope", "https://doi.org/10.1093/eurheartj/ehy037"), saisie=unique("+Aucun", "Bêtabloquant", "Benzodiazépine", "Antiépileptique")))
+C(Carte("v71-342-09", "342-16", "prises-en-charge", "Après la syncope", "unique", 3,
+    "Témoin redressant tout de suite une personne évanouie : quelle position fallait-il ?",
+    ["Allongée, jambes levées"],
+    ["Relever trop vite", "Récidive"],
+    "Position",
+    "On relève lentement, après plusieurs minutes, sinon elle retombe.",
+    ("ESC 2018 · Syncope", "https://doi.org/10.1093/eurheartj/ehy037"), saisie=unique("+Allongée, jambes levées", "Assise, tête en arrière", "Debout, soutenue", "À genoux")))

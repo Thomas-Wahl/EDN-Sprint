@@ -1102,3 +1102,17 @@ C(Carte("v71-277-01", "277-12", "imagerie", "Aérobilie ou calcul", "unique", 10
     "Nature",
     "L’air monte, le calcul tombe dans la partie déclive. L’aérobilie est fréquente après sphinctérotomie.",
     ("Collégiale des universitaires en hépato-gastro-entérologie (CDU-HGE) · Référentiel, item 277", "https://www.snfge.org"), saisie=unique("+Bulle d’air", "Calcul", "Tumeur", "Caillot")))
+C(Carte("v71-277-02", "277-12", "imagerie", "Voie biliaire remplie", "unique", 7,
+    "Voie biliaire principale remplie de calculs du hile à la papille : quel nom ?",
+    ["Empierrement"],
+    ["Bili-IRM", "Angiocholite"],
+    "Nom",
+    "Plusieurs séances d’endoscopie ou une chirurgie sont parfois nécessaires.",
+    ("Collégiale des universitaires en hépato-gastro-entérologie (CDU-HGE) · Référentiel, item 277", "https://www.snfge.org"), saisie=unique("+Empierrement", "Cholestérolose", "Pneumobilie", "Sténose de Klatskin")))
+C(Carte("v71-277-03", "277-12", "imagerie", "Vide qui flotte", "unique", 8,
+    "Sphinctérotomie il y a un mois, vide arrondi au-dessus de la bile : quelle nature ?",
+    ["Bulle d’air"],
+    ["Partie haute", "Calcul en bas"],
+    "Nature",
+    "L’air monte, le calcul tombe. Changer de position lève le doute.",
+    ("Collégiale des universitaires en hépato-gastro-entérologie (CDU-HGE) · Référentiel, item 277", "https://www.snfge.org"), saisie=unique("+Bulle d’air", "Calcul", "Tumeur", "Parasite")))

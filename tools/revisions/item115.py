@@ -679,3 +679,10 @@ C(Carte("v70-115-21", "115-04", "medicaments", "Photosensibilité", "unique", 7,
     "Traitement",
     "Vêtement couvrant.",
     ("Collège des enseignants en dermatologie de France (CEDEF) · Item 115, toxidermies", "https://www.sfdermato.org"), saisie=unique("+Kétoprofène", "Piroxicam oral", "Ibuprofène", "Salicylate")))
+C(Carte("v71-115-01", "115-01", "mecanismes", "Définir", "unique", 3,
+    "Éruption provoquée par un comprimé ou une injection : quel mot ?",
+    ["Toxidermie"],
+    ["Médicament par voie générale", "Maculopapules"],
+    "Mot",
+    "Neuf sur dix sont bénignes. Bulles, muqueuses ou fièvre font craindre une forme grave.",
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Item 115, toxidermies", "https://www.sfdermato.org"), saisie=unique("+Toxidermie", "Eczéma de contact", "Photosensibilité", "Prurigo")))

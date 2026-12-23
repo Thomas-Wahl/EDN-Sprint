@@ -1319,3 +1319,24 @@ C(Carte("v70-359-46", "359-12", "imagerie", "Détresse respiratoire du nourrisso
     "Microbiologie",
     "Réanimation.",
     ("Société française de pédiatrie · Détresse respiratoire", "https://www.sfpediatrie.com"), saisie=unique("+Staphylocoque doré", "VRS", "Mycoplasme", "Coqueluche")))
+C(Carte("v71-359-01", "359-11", "imagerie", "Poumons blancs", "unique", 6,
+    "Prématuré de 29 SA, geignement dès la naissance, poumons granités : que manque-t-il ?",
+    ["Surfactant"],
+    ["Verre dépoli, bronchogramme", "Instillation"],
+    "Substance",
+    "On l’instille dans la trachée. Les corticoïdes maternels avant la naissance préviennent la maladie.",
+    ("Société française de pédiatrie · Détresse respiratoire", "https://www.sfpediatrie.com"), saisie=unique("+Surfactant", "Hémoglobine", "Glucose", "Oxyde nitrique")))
+C(Carte("v71-359-02", "359-11", "imagerie", "Intestin mal placé", "unique", 6,
+    "Ventre plat, bruits du cœur à droite, détresse à la naissance : quel diagnostic ?",
+    ["Hernie diaphragmatique"],
+    ["Pas de masque", "Sonde gastrique"],
+    "Diagnostic",
+    "Ventiler au masque gonfle l’intestin et comprime le poumon : on intube d’emblée.",
+    ("Société française de pédiatrie · Détresse respiratoire", "https://www.sfpediatrie.com"), saisie=unique("+Hernie diaphragmatique", "Atrésie de l’œsophage", "Cardiopathie cyanogène", "Pneumothorax droit")))
+C(Carte("v71-359-03", "359-11", "maladies", "Liquide pulmonaire", "unique", 4,
+    "Né par césarienne sans travail, essoufflé, guéri en un jour : quel diagnostic ?",
+    ["Retard de résorption"],
+    ["Liquide pulmonaire", "Régression en 24 à 48 heures"],
+    "Diagnostic",
+    "Sans contractions, le liquide n’est pas chassé. L’infection reste à éliminer si cela dure.",
+    ("Société française de pédiatrie · Détresse respiratoire", "https://www.sfpediatrie.com"), saisie=unique("+Retard de résorption", "Inhalation méconiale", "Infection materno-fœtale", "Hernie diaphragmatique")))

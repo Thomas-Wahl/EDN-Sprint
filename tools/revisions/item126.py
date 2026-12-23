@@ -365,3 +365,10 @@ C(Carte("v71-126-08", "126-04", "mecanismes", "Enveloppe des corps caverneux", "
     "Enveloppe",
     "Cette gaine entoure les corps caverneux. On la suture en urgence pour éviter une courbure.",
     ("Collège français des urologues · Référentiel, item 126 Trouble de l’érection", "https://www.urofrance.org"), saisie=unique("+L’albuginée", "Le prépuce", "Le frein", "L’urètre spongieux")))
+C(Carte("v71-126-09", "126-04", "prises-en-charge", "Quand opérer", "unique", 7,
+    "Courbure de verge gênante : quel délai de stabilité exiger avant la chirurgie ?",
+    ["Environ 12 mois"],
+    ["Fin de la phase douloureuse", "Trois à six mois sans changement"],
+    "Délai",
+    "Opérer en phase active expose à une nouvelle courbure.",
+    ("Collège français des urologues · Référentiel, item 126 Trouble de l’érection", "https://www.urofrance.org"), saisie=unique("+Environ 12 mois", "Environ 1 mois", "Environ 3 ans", "Aucun délai")))

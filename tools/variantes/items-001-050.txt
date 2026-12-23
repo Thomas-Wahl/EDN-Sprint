@@ -24803,3 +24803,129 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quelle proportion de couples conçoit la première année ?
 ~ Couple de 28 ans inquiet après quatre mois d’essais : quelle chance au bout d’un an ?
 - Environ 35 / Environ 70 / Environ 99
+
+@ r61-v71-004-06
+= Une panne grave mais qui se voit tout de suite : quel critère AMDEC est favorable ? ⇒ Détectabilité
+~ Dans une AMDEC, que note-t-on à côté de la fréquence et de la gravité ?
+~ Alarme qui sonne dès l’erreur de débit : quelle note s’améliore dans l’AMDEC ?
+- Acceptabilité / Traçabilité / Faisabilité
+
+@ r61-v71-004-07
+= Cartographie des risques : comment classer les priorités ? ⇒ Fréquence × gravité
+~ Quel produit place un risque dans la zone rouge d’une matrice ?
+~ Erreur mortelle exceptionnelle, chute quotidienne sans suite : quel calcul les compare ?
+- Durée × distance / Gravité − fréquence / Coût ÷ gravité
+
+@ r61-v71-004-08
+= Mannequin, comédien ou réalité virtuelle avant le malade : quelle méthode ? ⇒ Simulation en santé
+~ Quelle méthode entraîne l’équipe à l’arrêt cardiaque sans patient ?
+~ Étudiante posant sa première voie centrale sur un bras en silicone : quelle méthode ?
+- Tutorat par les pairs / Revue de morbi-mortalité / Évaluation par chariot
+
+@ r61-v71-004-09
+= Allergie repérée au lit juste avant l’injection : quel type de barrière a fonctionné ? ⇒ Barrière de récupération
+~ Quelle barrière rattrape une erreur avant le dommage ?
+~ Mauvaise poche de sang arrêtée au contrôle ultime : quelle barrière ?
+- Barrière thérapeutique / Barrière d’hygiène / Barrière réglementaire
+
+@ r61-v71-028-02
+= ECBU d’une femme enceinte sans symptôme : à partir de quel compte bactérien traiter ? ⇒ 10⁵ UFC/mL
+~ Quel compte définit une colonisation urinaire de la grossesse ?
+~ Enceinte de 16 SA, aucun signe, E. coli isolé : quel compte impose un traitement ?
+- 10⁴ leucocytes par mL / 10⁶ UFC par litre / 50 colonies par boîte
+
+@ r61-v71-028-03
+= Colonisation ou cystite de la grossesse : quel symptôme les sépare ? ⇒ Brûlures mictionnelles
+~ Que ressent une femme enceinte atteinte de cystite ?
+~ ECBU à 10⁵ E. coli à 20 SA : quelle plainte ferait parler de cystite ?
+- Pyrosis / Céphalées / Prurit
+
+@ r61-v71-032-09
+= Cordon à deux vaisseaux au lieu de trois : quelle échographie proposer ? ⇒ Rein et voies urinaires
+~ Quel appareil accompagne parfois une malformation du cordon ?
+~ Sage-femme comptant une artère et une veine au cordon : quoi explorer ?
+- Poumons / Tube digestif bas / Cerveau et moelle
+
+@ r61-v71-032-10
+= Nouveau-né de 4,3 kg, trémulations à deux heures de vie : quel dosage ? ⇒ Glycémie
+~ Que surveille-t-on chez le bébé d’une mère diabétique ?
+~ Macrosome, mère sous insuline, tétée au sein tardive : quel dosage ?
+- Créatinine / Fer / Vitamine K
+
+@ r61-v71-019-07
+= Employeur versant ses cotisations chaque mois : à quel organisme ? ⇒ URSSAF
+~ Quelle union encaisse les cotisations du régime général ?
+~ Médecin libéral déclarant ses revenus chaque année : qui prélève ses cotisations ?
+- CAF / HAS / CNAM
+
+@ r61-v71-019-08
+= Sage-femme à domicile organisée par la CPAM après l’accouchement : quel programme ? ⇒ PRADO
+~ Quel service de la CPAM prend les rendez-vous de sortie ?
+~ Insuffisant cardiaque sortant demain, infirmière programmée par la caisse : quel programme ?
+- SAMU / MAIA / PMI
+
+@ r61-v71-019-09
+= Cotisation d’accident du travail et conseil aux entreprises : quelle caisse régionale ? ⇒ CARSAT
+~ Quelle caisse envoie des contrôleurs de sécurité dans les usines ?
+~ Menuiserie demandant une aide pour capter les poussières de bois : quelle caisse ?
+- CAF / MSA / CNAF
+
+@ r61-v71-020-04
+= Deux groupes tirés de la même population, deux moyennes différentes : quelle raison ? ⇒ Fluctuation d’échantillonnage
+~ Quelle variation due au hasard un grand effectif réduit-il ?
+~ Sondage répété le même jour, 32 puis 35 % : quelle raison ?
+- Biais de mémorisation / Surajustement / Effet centre
+
+@ r61-v71-049-01
+= Puberté absente à 17 ans, ne sent aucune odeur : quelle structure manque à l’IRM ? ⇒ Bulbes olfactifs
+~ Que montre l’IRM dans le syndrome de Kallmann ?
+~ Garçon de 16 ans, FSH basse, café sans odeur : quelle structure manque ?
+- Corps calleux / Cervelet / Hippocampes
+
+@ r61-v71-049-02
+= Seins développés à 6 ans : quel examen mesure utérus et ovaires ? ⇒ Échographie pelvienne
+~ Quel examen simple cherche une imprégnation œstrogénique chez une fillette ?
+~ Fille de 5 ans, saignement vaginal, taches café au lait : quel examen des ovaires ?
+- Radiographie du bassin / Scintigraphie / Frottis
+
+@ r61-v71-018-04
+= Photo de radiographie partagée sur un groupe de messagerie : quelle condition ? ⇒ Aucune donnée identifiante
+~ Que faut-il retirer avant de demander un avis en ligne ?
+~ Interne postant « cas du jour » avec la date et la ville : que devait-il respecter ?
+- Texte en anglais / Publication la nuit / Compte vérifié
+
+@ r61-v71-023-01
+= Longueur cranio-caudale à 12 SA : à quoi sert-elle surtout ? ⇒ Dater la grossesse
+~ Quelle information donne la mesure de l’embryon au premier trimestre ?
+~ Règles oubliées, embryon de 60 mm : que permet cette mesure ?
+- Prévoir le poids / Doser l’hCG / Poser l’AMM
+
+@ r61-v71-023-02
+= Conception un 1er janvier, soit 2 SA : à combien de SA fixe-t-on le terme ? ⇒ 41 SA
+~ À quel âge gestationnel fixe-t-on le terme en France ?
+~ Terme prévu le 20 octobre : à quel âge gestationnel correspond cette date ?
+- 35 SA / 38 SA / 45 SA
+
+@ r61-v71-023-03
+= Grossesse non accouchée : à partir de quand est-elle prolongée au point d’être post-terme ? ⇒ 42 SA
+~ Au-delà de quel âge gestationnel le terme est-il dépassé ?
+~ Femme à 41 SA + 5 jours, col fermé : à quel seuil déclencher au plus tard ?
+- 40 SA / 43 SA / 47 SA
+
+@ r61-v71-023-04
+= Règles et longueur de l’embryon donnent deux termes différents : quelle référence garder ? ⇒ Datation échographique
+~ Quelle référence l’emporte sur la date des dernières règles ?
+~ Cycles de 40 jours, embryon plus petit que prévu : quelle référence retenir ?
+- Date des nausées / Date donnée par la patiente / Hauteur utérine
+
+@ r61-v71-047-01
+= Photo au flash, une pupille blanche chez un bébé : quelle tumeur craindre ? ⇒ Rétinoblastome
+~ Quel cancer de l’œil touche l’enfant de moins de 5 ans ?
+~ Grand-mère montrant une photo, œil gauche « de chat » à 10 mois : quelle tumeur ?
+- Lymphome / Médulloblastome / Angiome
+
+@ r61-v71-006-01
+= Dates des cures, coordonnées de l’équipe, soins de support : quel document ? ⇒ Programme personnalisé de soins
+~ Quel document le plan cancer impose-t-il de remettre à chaque patient ?
+~ Cancer du côlon, chimiothérapie dans dix jours : quel papier recevoir de l’équipe ?
+- Certificat de décès / Déclaration d’ALD seule / Carnet de vaccination

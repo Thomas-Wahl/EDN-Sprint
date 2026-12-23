@@ -1103,3 +1103,10 @@ C(Carte("v71-063-04", "063-18", "sante-publique", "Pair-aidance", "unique", 4,
     "Profil",
     "Formé et parfois salarié, il partage son parcours. Le proche aidant, lui, est un parent ou un ami.",
     ("HAS · Réhabilitation psychosociale et parcours (2023)", "https://www.has-sante.fr"), saisie=unique("+Un patient rétabli", "Un infirmier spécialisé", "Un membre de la famille", "Un tuteur")))
+C(Carte("v71-063-05", "063-03", "signes", "Planifier", "unique", 5,
+    "Schizophrénie : organiser sa journée devient impossible. Quel domaine cognitif est atteint ?",
+    ["Fonctions exécutives"],
+    ["Planification", "Remédiation cognitive"],
+    "Domaine",
+    "Attention et mémoire de travail sont aussi touchées. Ces troubles pèsent plus que les délires sur l’emploi.",
+    ("Collège national des universitaires de psychiatrie · Référentiel", "https://www.asso-aesp.fr"), saisie=unique("+Fonctions exécutives", "Vision des couleurs", "Motricité fine", "Odorat")))

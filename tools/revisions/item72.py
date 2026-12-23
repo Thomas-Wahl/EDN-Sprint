@@ -409,3 +409,10 @@ C(Carte("v71-072-01", "072-08", "signes", "Dépression masquée", "unique", 6,
     "Trouble",
     "À cet âge, la tristesse s’exprime souvent par le corps. On demande aussi des idées suicidaires.",
     ("CNUP · Référentiel de psychiatrie et addictologie, item 72 Troubles à symptomatologie somatique et apparentés", "https://www.asso-aesp.fr"), saisie=unique("+Dépression", "Schizophrénie déficitaire", "Trisomie", "Trouble bipolaire de type I")))
+C(Carte("v71-072-02", "072-08", "maladies", "Plaintes répétées", "unique", 5,
+    "Fille de 14 ans, maux de tête, isolement, notes en chute : quel trouble rechercher ?",
+    ["Dépression"],
+    ["Idées suicidaires", "Plaintes physiques au premier plan"],
+    "Trouble",
+    "À cet âge, l’irritabilité remplace souvent la tristesse. On pose la question du suicide.",
+    ("CNUP · Référentiel de psychiatrie et addictologie, item 72 Troubles à symptomatologie somatique et apparentés", "https://www.asso-aesp.fr"), saisie=unique("+Dépression", "Schizophrénie", "Migraine", "Épilepsie")))

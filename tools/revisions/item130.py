@@ -667,3 +667,17 @@ C(Carte("v71-130-01", "130-05", "mecanismes", "Schéma de Bouchon", "unique", 5,
     "Facteur",
     "Le vieillissement (1) et la maladie chronique (2) rapprochent du seuil d’insuffisance, le facteur aigu (3) le fait franchir.",
     ("Collège national des enseignants de gériatrie (CNEG) · Référentiel de gériatrie, item 130", "https://www.sfgg.org"), saisie=unique("+Maladie chronique", "Vieillissement normal", "Facteur aigu", "Isolement social")))
+C(Carte("v71-130-02", "130-05", "mecanismes", "Effet domino", "unique", 4,
+    "Bronchite, puis confusion, puis chute, puis escarre : quel concept ?",
+    ["Cascade gériatrique"],
+    ["Décompensations en chaîne", "Alitement"],
+    "Concept",
+    "Une petite maladie aiguë fait céder les organes l’un après l’autre. On agit tôt sur chaque maillon.",
+    ("Collège national des enseignants de gériatrie (CNEG) · Référentiel de gériatrie, item 130", "https://www.sfgg.org"), saisie=unique("+Cascade gériatrique", "Fragilité isolée", "Syndrome de glissement", "Vieillissement réussi")))
+C(Carte("v71-130-03", "130-05", "mecanismes", "Modèle de Bouchon", "unique", 6,
+    "Schéma de Bouchon : quel chiffre désigne l’âge seul ?",
+    ["1"],
+    ["Jamais seul en cause", "Âge"],
+    "Chiffre",
+    "2 est la maladie chronique, 3 le facteur déclenchant. L’âge seul ne fait pas défaillir un organe.",
+    ("Collège national des enseignants de gériatrie (CNEG) · Référentiel de gériatrie, item 130", "https://www.sfgg.org"), saisie=unique("+1", "2", "3", "4")))

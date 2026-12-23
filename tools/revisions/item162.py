@@ -1487,3 +1487,10 @@ C(Carte("v71-162-06", "162-19", "germes", "Génotypes à risque", "unique", 4,
     "Génotype",
     "Avec le 18, il cause environ 70 % des cancers du col. Les types 6 et 11 donnent des condylomes.",
     ("HAS · Dépistage du cancer du col par test HPV (2019)", "https://www.has-sante.fr"), saisie=unique("+HPV 16", "HPV 6", "HPV 11", "HPV 1")))
+C(Carte("v71-162-07", "162-19", "prises-en-charge", "Vaccinée et dépistée", "unique", 3,
+    "Vaccin contre l’HPV fait à 14 ans : quel suivi du col à 25 ans ?",
+    ["Le même que les autres"],
+    ["Types non couverts", "Vaccin préventif"],
+    "Suivi",
+    "Le vaccin ne couvre pas tous les types à risque et ne traite pas une infection acquise.",
+    ("HAS · Dépistage du cancer du col par test HPV (2019)", "https://www.has-sante.fr"), saisie=unique("+Le même que les autres", "Aucun dépistage", "Un frottis tous les six mois", "Un dépistage à 40 ans")))

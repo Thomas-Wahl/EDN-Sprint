@@ -1170,3 +1170,17 @@ C(Carte("v71-195-11", "195-10", "medicaments", "Réponse au traitement", "unique
     "Délai",
     "L’absence de réponse à une semaine fait chercher un cancer, une artérite ou une polyarthrite.",
     ("PNDS Artérite à cellules géantes (Horton), 2024", "https://has-sante.fr/upload/docs/application/pdf/2024-03/pnds_acg_vf_1.pdf"), saisie=unique("+Quelques jours", "Quelques minutes", "Quelques mois", "Un an")))
+C(Carte("v71-195-12", "195-03", "sante-publique", "Répartition géographique", "unique", 5,
+    "Descendant de Scandinave de 78 ans : quelle vascularite est plus fréquente ?",
+    ["Artérite à cellules géantes"],
+    ["Europe du Nord", "Après 50 ans"],
+    "Vascularite",
+    "L’incidence décroît du nord au sud. Le Behçet suit la route de la soie, Takayasu l’Asie.",
+    ("PNDS Artérite à cellules géantes (Horton), 2024", "https://has-sante.fr/upload/docs/application/pdf/2024-03/pnds_acg_vf_1.pdf"), saisie=unique("+Artérite à cellules géantes", "Maladie de Behçet", "Maladie de Takayasu", "Maladie de Kawasaki")))
+C(Carte("v71-195-13", "195-03", "complications", "Perdre la vue", "unique", 5,
+    "Horton non traité : quelle atteinte irréversible frappe 15 % des malades environ ?",
+    ["Cécité"],
+    ["Neuropathie optique ischémique", "Corticoïdes urgents"],
+    "Atteinte",
+    "Une amaurose fugace est un signal d’alarme : on traite tout de suite, avant la biopsie.",
+    ("PNDS Artérite à cellules géantes (Horton), 2024", "https://has-sante.fr/upload/docs/application/pdf/2024-03/pnds_acg_vf_1.pdf"), saisie=unique("+Cécité", "Surdité", "Paraplégie", "Insuffisance rénale")))

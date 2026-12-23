@@ -1076,3 +1076,10 @@ C(Carte("v71-020-03", "020-18", "methodologie", "Série de cas", "unique", 4,
     "Élément",
     "Sans comparaison, on ne sépare pas l’effet du traitement de la guérison spontanée.",
     ("CIMES (Collège des enseignants de biostatistique, informatique médicale et santé publique) · Référentiel, item 20", "https://www.cimes-sante.fr"), saisie=unique("+Groupe comparateur", "Un titre", "Un hôpital", "Un comité d’éthique")))
+C(Carte("v71-020-04", "020-26", "methodologie", "Hasard et échantillon", "unique", 5,
+    "Deux groupes tirés de la même population, deux moyennes différentes : quelle raison ?",
+    ["Fluctuation d’échantillonnage"],
+    ["Hasard", "Intervalle de confiance"],
+    "Raison",
+    "Elle diminue quand l’effectif augmente, contrairement à un biais.",
+    ("CIMES (Collège des enseignants de biostatistique, informatique médicale et santé publique) · Référentiel, item 20", "https://www.cimes-sante.fr"), saisie=unique("+Fluctuation d’échantillonnage", "Biais de sélection", "Confusion", "Erreur de classement")))

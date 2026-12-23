@@ -320,3 +320,17 @@ C(Carte("v71-180-01", "180-05", "medicaments", "Accident nucléaire", "unique", 
     "Comprimé",
     "L’iode stable sature la thyroïde : 130 mg chez l’adulte, pris dans l’heure qui précède ou au plus tard dans les 24 heures.",
     ("Autorité de sûreté nucléaire et de radioprotection · Radioprotection des patients", "https://www.asnr.fr"), saisie=unique("+Iodure de potassium", "Bleu de Prusse", "Lévothyroxine", "Carbimazole")))
+C(Carte("v71-180-02", "180-04", "sante-publique", "Distance et rayons", "unique", 6,
+    "Reculer de un à deux mètres d’une source : que devient la dose ?",
+    ["Elle est divisée par quatre"],
+    ["Carré de la distance", "Travailleur"],
+    "Dose",
+    "Temps court, distance, écran : trois moyens simples qui se cumulent.",
+    ("Autorité de sûreté nucléaire et de radioprotection · Radioprotection des patients", "https://www.asnr.fr"), saisie=unique("+Elle est divisée par quatre", "Elle est divisée par deux", "Elle ne change pas", "Elle double")))
+C(Carte("v71-180-03", "180-04", "sante-publique", "Protéger des rayons", "unique", 3,
+    "Médecine nucléaire, bloc et réacteurs : quelle discipline limite les effets des rayonnements ?",
+    ["Radioprotection"],
+    ["Justifier, optimiser, limiter", "ASNR"],
+    "Discipline",
+    "Elle protège les patients, les travailleurs, le public et l’environnement.",
+    ("Autorité de sûreté nucléaire et de radioprotection · Radioprotection des patients", "https://www.asnr.fr"), saisie=unique("+Radioprotection", "Radiothérapie", "Radiosensibilité", "Matériovigilance")))

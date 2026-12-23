@@ -337,3 +337,10 @@ C(Carte("v71-107-11", "107-01", "maladies", "Myoclonies", "unique", 6,
     "Mécanisme",
     "C’est une myoclonie négative : le tonus s’interrompt brièvement. Foie, CO2, urée et médicaments en sont les causes.",
     ("Collège des enseignants de neurologie · Référentiel, item 107 Mouvements anormaux", "https://www.cen-neurologie.fr"), saisie=unique("+Chute brève du tonus", "Contraction soutenue", "Oscillation rythmique", "Spasme douloureux")))
+C(Carte("v71-107-12", "107-03", "medicaments", "Bouger sans cesse", "unique", 6,
+    "Patient sous halopéridol qui piétine et ne tient pas assis : quel effet ?",
+    ["Akathisie"],
+    ["Impatience motrice", "Risque suicidaire"],
+    "Effet",
+    "On la prend parfois pour de l’agitation et l’on augmente à tort la dose. Le propranolol aide.",
+    ("Collège des enseignants de neurologie · Référentiel, item 107 Mouvements anormaux", "https://www.cen-neurologie.fr"), saisie=unique("+Akathisie", "Dystonie aiguë", "Dyskinésie tardive", "Catatonie")))

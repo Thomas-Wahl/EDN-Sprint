@@ -539,3 +539,17 @@ C(Carte("v71-028-01", "028-03", "signes", "Cystite gravidique", "unique", 4,
     "Symptôme",
     "La colonisation est sans symptôme par définition. La fièvre et la douleur lombaire feraient évoquer une pyélonéphrite.",
     ("SPILF · Diagnostic et antibiothérapie des infections urinaires bactériennes communautaires de l’adulte (2015, actualisation 2017)", "https://www.infectiologie.com"), saisie=unique("+Brûlures mictionnelles", "Douleur lombaire fébrile", "Contractions régulières", "Œdèmes des jambes")))
+C(Carte("v71-028-02", "028-03", "biologie", "Seuil de l’ECBU", "unique", 5,
+    "ECBU d’une femme enceinte sans symptôme : à partir de quel compte bactérien traiter ?",
+    ["10⁵ UFC/mL"],
+    ["Un seul germe", "Leucocyturie facultative"],
+    "Seuil",
+    "En cas de cystite, le seuil est plus bas : 10³ UFC/mL pour E. coli.",
+    ("SPILF · Diagnostic et antibiothérapie des infections urinaires bactériennes communautaires de l’adulte (2015, actualisation 2017)", "https://www.infectiologie.com"), saisie=unique("+10⁵ UFC/mL", "10² UFC/mL", "10³ UFC/mL", "10⁸ UFC/mL")))
+C(Carte("v71-028-03", "028-03", "signes", "Cystite gravidique", "unique", 4,
+    "Colonisation ou cystite de la grossesse : quel symptôme les sépare ?",
+    ["Brûlures mictionnelles"],
+    ["Pollakiurie", "Traitement sans attendre"],
+    "Symptôme",
+    "Sans symptôme, on attend l’antibiogramme ; avec symptômes, on traite d’emblée par fosfomycine.",
+    ("SPILF · Diagnostic et antibiothérapie des infections urinaires bactériennes communautaires de l’adulte (2015, actualisation 2017)", "https://www.infectiologie.com"), saisie=unique("+Brûlures mictionnelles", "Contractions", "Nausées", "Œdèmes")))

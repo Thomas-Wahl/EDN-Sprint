@@ -932,3 +932,24 @@ C(Carte("v70-225-28", "225-09", "prises-en-charge", "Ischémie aiguë de membre"
     "Prise en charge",
     "Un matelas mousse évite les escarres.",
     ("ESVS · Clinical practice guidelines on the management of abdominal aorto-iliac artery aneurysms, Eur J Vasc Endovasc Surg 2024", "https://doi.org/10.1016/j.ejvs.2023.11.002"), saisie=unique("+Légèrement déclive", "Surélevé", "Dans la glace", "Sous bouillotte")))
+C(Carte("v71-225-01", "225-15", "maladies", "Triade de rupture", "unique", 4,
+    "Homme de 74 ans, lombalgie brutale, pâleur, masse battante : quelle urgence ?",
+    ["Rupture d’anévrisme de l’aorte"],
+    ["Fumeur, hypertendu", "Bloc immédiat"],
+    "Urgence",
+    "La mortalité dépasse 80 %. Un patient instable va au bloc sans scanner.",
+    ("ESVS · Clinical practice guidelines on the management of abdominal aorto-iliac artery aneurysms, Eur J Vasc Endovasc Surg 2024", "https://doi.org/10.1016/j.ejvs.2023.11.002"), saisie=unique("+Rupture d’anévrisme de l’aorte", "Colique néphrétique", "Lumbago", "Pancréatite")))
+C(Carte("v71-225-02", "225-15", "complications", "Prothèse et digestif", "unique", 8,
+    "Aorte opérée il y a huit ans, hématémèse : quelle complication évoquer d’abord ?",
+    ["Fistule aortodigestive"],
+    ["Troisième duodénum", "Hémorragie sentinelle"],
+    "Complication",
+    "Un petit saignement annonce souvent l’hémorragie massive. Angioscanner sans attendre.",
+    ("ESVS · Clinical practice guidelines on the management of abdominal aorto-iliac artery aneurysms, Eur J Vasc Endovasc Surg 2024", "https://doi.org/10.1016/j.ejvs.2023.11.002"), saisie=unique("+Fistule aortodigestive", "Ulcère de stress", "Varices", "Mallory-Weiss")))
+C(Carte("v71-225-03", "225-15", "seuils", "Pression tolérée", "unique", 7,
+    "Anévrisme rompu, patient conscient à 85 mmHg : faut-il remplir ?",
+    ["Non, viser 80 à 90 mmHg"],
+    ["Hypotension permissive", "Avant le clampage"],
+    "Cible",
+    "Remonter la pression ferait céder l’hématome qui tamponne la brèche.",
+    ("ESVS · Clinical practice guidelines on the management of abdominal aorto-iliac artery aneurysms, Eur J Vasc Endovasc Surg 2024", "https://doi.org/10.1016/j.ejvs.2023.11.002"), saisie=unique("+Non, viser 80 à 90 mmHg", "Oui, viser 120 mmHg", "Oui, viser 150 mmHg", "Non, viser 40 mmHg")))

@@ -784,3 +784,10 @@ C(Carte("v70-163-43", "163-09", "mecanismes", "Coqueluche", "unique", 7,
     "Vaccination",
     "La protection vaccinale diminue aussi.",
     ("HAS · Recommandation vaccinale contre la coqueluche chez la femme enceinte, 2022", "https://www.has-sante.fr"), saisie=unique("+L’immunité naturelle s’épuise", "La maladie rend allergique", "Le vaccin est vivant", "La bactérie reste latente")))
+C(Carte("v71-163-01", "163-02", "mecanismes", "Toux de cent jours", "unique", 6,
+    "Coqueluche traitée, bactérie éradiquée, quintes encore à six semaines : pourquoi ?",
+    ["Lésions épithéliales persistantes"],
+    ["Cils à refaire", "Contagiosité disparue"],
+    "Raison",
+    "Les macrolides stoppent la contagion, pas la toux. L’épithélium repousse en plusieurs semaines.",
+    ("CMIT · ECN.Pilly, Maladies infectieuses et tropicales", "https://www.infectiologie.com"), saisie=unique("+Lésions épithéliales persistantes", "Résistance bactérienne", "Allergie", "Réinfection")))

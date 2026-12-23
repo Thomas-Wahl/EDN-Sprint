@@ -954,3 +954,10 @@ C(Carte("v70-302-42", "302-03", "sante-publique", "Tumeurs cutanées", "unique",
     "Santé publique",
     "Le reste sur nævus.",
     ("INCa · Mélanome cutané, épidémiologie et prévention", "https://www.e-cancer.fr"), saisie=unique("+≈ 70 à 80 %", "≈ 5 %", "≈ 30 %", "100 %")))
+C(Carte("v71-302-01", "302-03", "mecanismes", "Naissance du mélanome", "unique", 5,
+    "Mélanome : sur quel terrain cutané apparaît-il le plus souvent ?",
+    ["Peau saine, 70 à 80 %"],
+    ["Tache nouvelle", "Autosurveillance"],
+    "Origine",
+    "Retirer tous les grains de beauté ne protège donc pas. On surveille l’apparition d’une tache.",
+    ("INCa · Mélanome cutané, épidémiologie et prévention", "https://www.e-cancer.fr"), saisie=unique("+Peau saine, 70 à 80 %", "Nævus, 90 %", "Cicatrice, 60 %", "Kératose, 70 %")))

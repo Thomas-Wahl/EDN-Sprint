@@ -1317,3 +1317,17 @@ C(Carte("v71-155-02", "155-21", "signes", "Anthrax", "unique", 4,
     "Siège",
     "Nuque et haut du dos : follicules nombreux et frottements. Un traitement antibiotique oral est nécessaire.",
     ("CEDEF · Collège des enseignants en dermatologie de France, item 155", "https://www.sfdermato.org"), saisie=unique("+Nuque", "Paumes", "Cuir chevelu frontal", "Plante des pieds")))
+C(Carte("v71-155-03", "155-08", "maladies", "Pus et cavité", "unique", 3,
+    "Tuméfaction rouge devenue molle et fluctuante : quelle lésion ?",
+    ["Abcès"],
+    ["Incision et drainage", "Cavité créée par l’infection"],
+    "Lésion",
+    "Un empyème remplit une cavité déjà existante, comme la plèvre.",
+    ("SFD-SPILF · Érysipèle et fasciite nécrosante, conférence de consensus 2000", "https://www.infectiologie.com"), saisie=unique("+Abcès", "Érysipèle", "Lipome", "Hématome")))
+C(Carte("v71-155-04", "155-08", "germes", "Germe des abcès de peau", "unique", 3,
+    "Furoncle collecté : quelle bactérie cultive-t-on le plus souvent ?",
+    ["Staphylococcus aureus"],
+    ["Portage nasal", "Toxine de Panton-Valentine"],
+    "Bactérie",
+    "Des abcès à répétition dans une famille font chercher une souche à toxine de Panton-Valentine.",
+    ("SFD-SPILF · Érysipèle et fasciite nécrosante, conférence de consensus 2000", "https://www.infectiologie.com"), saisie=unique("+Staphylococcus aureus", "Streptococcus pyogenes", "Escherichia coli", "Pseudomonas aeruginosa")))

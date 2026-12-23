@@ -337,3 +337,17 @@ C(Carte("v71-256-07", "256-06", "sante-publique", "Sport et tension", "unique", 
     "Effet",
     "Chez l’hypertendu, la baisse atteint 5 à 8 mmHg. C’est un vrai traitement associé.",
     ("Société française de médecine de l’exercice et du sport · Référentiel, item 256 Aptitude au sport", "https://www.sfmes.org"), saisie=unique("+Elle baisse", "Elle augmente", "Elle double à l’arrêt", "Elle devient instable")))
+C(Carte("v71-256-08", "256-06", "sante-publique", "Bouger et cancer", "unique", 4,
+    "Marcher trente minutes par jour : quel cancer digestif prévient-on ?",
+    ["Côlon"],
+    ["Transit, insuline", "Prévention"],
+    "Cancer",
+    "Le cancer du sein et celui de l’endomètre sont aussi moins fréquents.",
+    ("Société française de médecine de l’exercice et du sport · Référentiel, item 256 Aptitude au sport", "https://www.sfmes.org"), saisie=unique("+Côlon", "Œsophage", "Pancréas", "Foie")))
+C(Carte("v71-256-09", "256-06", "mecanismes", "Entraînement et tension", "unique", 3,
+    "Trois mois de vélo chez un hypertendu léger : que fait la pression de repos ?",
+    ["Elle baisse"],
+    ["5 à 8 mmHg", "Endurance"],
+    "Évolution",
+    "Le gain équivaut à celui d’un médicament chez certains patients.",
+    ("Société française de médecine de l’exercice et du sport · Référentiel, item 256 Aptitude au sport", "https://www.sfmes.org"), saisie=unique("+Elle baisse", "Elle monte", "Elle reste fixe", "Elle devient variable")))

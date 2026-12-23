@@ -1293,3 +1293,24 @@ C(Carte("v71-101-09", "101-02", "maladies", "Angle ponto-cérébelleux", "unique
     "Nerf",
     "Une paralysie faciale progressive avec surdité fait chercher une tumeur de l’angle par IRM.",
     ("Collège des enseignants de neurologie · Paralysie faciale", "https://www.cen-neurologie.fr"), saisie=unique("+VIII", "IV", "X", "XII")))
+C(Carte("v71-101-10", "101-02", "prises-en-charge", "Urgence vasculaire", "unique", 4,
+    "Bouche déviée, front mobile, bras lourd depuis vingt minutes : quel appel ?",
+    ["Alerte AVC"],
+    ["Composer le 15", "Heure de début"],
+    "Appel",
+    "Le front épargné oriente vers une cause centrale. Chaque minute compte pour la reperfusion.",
+    ("Collège des enseignants de neurologie · Paralysie faciale", "https://www.cen-neurologie.fr"), saisie=unique("+Alerte AVC", "Prise de rendez-vous ORL", "Garde d’ophtalmologie", "Médecin du travail")))
+C(Carte("v71-101-11", "101-02", "scores", "Score du visage", "unique", 5,
+    "Grade III après une paralysie de Bell : de quelle échelle parle-t-on ?",
+    ["House-Brackmann"],
+    ["Six grades", "Fonction du visage"],
+    "Échelle",
+    "Du grade I, normal, au grade VI, paralysie totale. Elle sert au suivi et au pronostic.",
+    ("Collège des enseignants de neurologie · Paralysie faciale", "https://www.cen-neurologie.fr"), saisie=unique("+House-Brackmann", "Glasgow", "NIHSS", "Rankin")))
+C(Carte("v71-101-12", "101-02", "signes", "Pli du visage", "unique", 3,
+    "Quel pli s’efface du côté d’une paralysie faciale ?",
+    ["Pli nasogénien"],
+    ["Entre nez et bouche", "Commissure abaissée"],
+    "Pli",
+    "Les rides du front s’effacent aussi si l’atteinte est périphérique.",
+    ("Collège des enseignants de neurologie · Paralysie faciale", "https://www.cen-neurologie.fr"), saisie=unique("+Pli nasogénien", "Pli palmaire", "Pli axillaire", "Pli inguinal")))

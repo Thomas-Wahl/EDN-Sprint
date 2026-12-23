@@ -1502,3 +1502,10 @@ C(Carte("v71-231-05", "231-25", "imagerie", "Ondes T", "unique", 6,
     "Aspect",
     "Dans l’ischémie, elles sont localisées à un territoire ; dans l’hyperkaliémie, diffuses et étroites.",
     ("ESC 2023 · Syndromes coronaires aigus", "https://doi.org/10.1093/eurheartj/ehad191"), saisie=unique("+Amples et pointues", "Plates et larges", "Négatives et profondes", "Biphasiques et fragmentées")))
+C(Carte("v71-231-06", "231-17", "signes", "Avant de masser le cou", "unique", 5,
+    "Massage du cou envisagé pour une syncope : quel bruit l’interdit ?",
+    ["Souffle carotidien"],
+    ["Athérome", "Risque d’AVC"],
+    "Bruit",
+    "Sténose connue ou AVC récent sont aussi des contre-indications. On enregistre l’ECG.",
+    ("ESC 2019 · Tachycardies supraventriculaires", "https://doi.org/10.1093/eurheartj/ehz467"), saisie=unique("+Souffle carotidien", "Frottement pleural", "Galop", "Ronchus")))

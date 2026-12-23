@@ -421,3 +421,24 @@ C(Carte("v70-182-16", "182-02", "sante-publique", "Reprise du travail", "unique"
     "Santé publique",
     "Accord de la caisse nécessaire.",
     ("Code du travail · Articles R4624-29 à R4624-34 (visites de pré-reprise et de reprise) et L1226-7 à L1226-17", "https://www.legifrance.gouv.fr"), saisie=unique("+Tester sa capacité à reprendre", "Contrôler l’arrêt", "Remplacer un collègue", "Allonger les congés")))
+C(Carte("v71-182-01", "182-03", "sante-publique", "Prise en charge", "unique", 3,
+    "Entorse au travail : quelle part des soins l’assurance maladie rembourse-t-elle ?",
+    ["100 %"],
+    ["Tiers payant", "Tarif de base"],
+    "Part",
+    "Le salarié n’avance rien. Les dépassements d’honoraires ne sont pas couverts.",
+    ("Code du travail · Articles R4624-29 à R4624-34 (visites de pré-reprise et de reprise) et L1226-7 à L1226-17", "https://www.legifrance.gouv.fr"), saisie=unique("+100 %", "65 %", "70 %", "30 %")))
+C(Carte("v71-182-02", "182-03", "sante-publique", "Licenciement", "unique", 5,
+    "Contrat suspendu après un accident du travail : quel motif de licenciement reste valable ?",
+    ["Faute grave"],
+    ["Contrat suspendu", "Protection"],
+    "Motif",
+    "Le seul autre motif est l’impossibilité de maintenir le contrat, étrangère à l’accident.",
+    ("Code du travail · Articles R4624-29 à R4624-34 (visites de pré-reprise et de reprise) et L1226-7 à L1226-17", "https://www.legifrance.gouv.fr"), saisie=unique("+Faute grave", "Absence prolongée", "Baisse d’activité temporaire", "Âge")))
+C(Carte("v71-182-03", "182-03", "sante-publique", "Reprise à l’essai", "unique", 7,
+    "Tester son poste sans rompre l’arrêt de travail : pour combien de jours ?",
+    ["14 jours"],
+    ["Essai encadré", "Renouvelable dans la limite de 28"],
+    "Durée",
+    "Le salarié garde ses indemnités. La demande passe par l’assurance maladie.",
+    ("Code du travail · Articles R4624-29 à R4624-34 (visites de pré-reprise et de reprise) et L1226-7 à L1226-17", "https://www.legifrance.gouv.fr"), saisie=unique("+14 jours", "2 jours", "60 jours", "90 jours")))

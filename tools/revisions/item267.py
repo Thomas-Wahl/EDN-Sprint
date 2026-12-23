@@ -2804,3 +2804,17 @@ C(Carte("v71-267-13", "267-28", "medicaments", "Freiner la correction", "unique"
     "Médicament",
     "Elle arrête la diurèse aqueuse, et l’eau perfusée ramène la natrémie sous la limite.",
     ("AAFP · Troubles de la natrémie (2023)", "https://www.aafp.org/afp/2023/1100/sodium-disorders-hyponatremia-hypernatremia.pdf"), saisie=unique("+Desmopressine", "Furosémide", "Tolvaptan", "Spironolactone")))
+C(Carte("v71-267-14", "267-32", "biologie", "Test à la desmopressine", "unique", 7,
+    "Urines qui doublent de concentration après desmopressine : quel diagnostic ?",
+    ["Diabète insipide central"],
+    ["Déficit en ADH", "IRM hypophysaire"],
+    "Diagnostic",
+    "Le rein répond : l’hormone manquait. S’il ne répond pas, la cause est rénale.",
+    ("AAFP · Troubles de la natrémie (2023)", "https://www.aafp.org/afp/2023/1100/sodium-disorders-hyponatremia-hypernatremia.pdf"), saisie=unique("+Diabète insipide central", "Diabète insipide néphrogénique", "Potomanie", "Diabète sucré")))
+C(Carte("v71-267-15", "267-32", "mecanismes", "Cellule et sodium", "unique", 5,
+    "Natrémie à 165 : que fait le volume des neurones ?",
+    ["Il diminue"],
+    ["Sortie d’eau", "Risque de saignement"],
+    "Volume",
+    "L’eau quitte les cellules vers le plasma concentré. Le cerveau se rétracte et ses veines peuvent se rompre.",
+    ("AAFP · Troubles de la natrémie (2023)", "https://www.aafp.org/afp/2023/1100/sodium-disorders-hyponatremia-hypernatremia.pdf"), saisie=unique("+Il diminue", "Il augmente", "Il reste stable", "Il oscille")))

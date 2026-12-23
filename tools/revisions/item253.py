@@ -915,3 +915,24 @@ C(Carte("v70-253-27", "253-11", "complications", "Obésité de l’adulte", "uni
     "Repère",
     "Bile saturée en cholestérol.",
     ("HAS · Obésité de l’adulte : prise en charge de 2e et 3e niveaux, 2022-2023", "https://www.has-sante.fr"), saisie=unique("+Lithiase vésiculaire", "Cholangite sclérosante", "Kyste du cholédoque", "Hémobilie")))
+C(Carte("v71-253-01", "253-09", "signes", "Courbe avant l’obésité", "unique", 4,
+    "IMC qui remonte dès 3 ans au lieu de 6 : quel signe d’alerte ?",
+    ["Rebond d’adiposité précoce"],
+    ["Avant 6 ans", "Risque d’obésité"],
+    "Signe",
+    "Plus il est précoce, plus le risque d’obésité est élevé. On le voit seulement si l’on trace l’IMC.",
+    ("HAS · Obésité de l’adulte : prise en charge de 2e et 3e niveaux, 2022-2023", "https://www.has-sante.fr"), saisie=unique("+Rebond d’adiposité précoce", "Cassure pondérale", "Avance de taille", "Puberté tardive")))
+C(Carte("v71-253-02", "253-09", "etiologies", "Petit et gros", "unique", 5,
+    "Obésité et petite taille chez un enfant : quel type de cause chercher ?",
+    ["Endocrinienne"],
+    ["Hypothyroïdie, Cushing", "Taille qui ralentit"],
+    "Cause",
+    "L’obésité commune s’accompagne au contraire d’une taille un peu avancée.",
+    ("HAS · Obésité de l’adulte : prise en charge de 2e et 3e niveaux, 2022-2023", "https://www.has-sante.fr"), saisie=unique("+Endocrinienne", "Alimentaire", "Psychologique", "Scolaire")))
+C(Carte("v71-253-03", "253-09", "prises-en-charge", "Temps d’écran", "unique", 3,
+    "Écran de loisir entre 6 et 12 ans : quelle limite quotidienne ?",
+    ["Moins de 2 heures"],
+    ["Sommeil, activité physique", "Pas dans la chambre"],
+    "Limite",
+    "On conseille aussi une heure d’activité physique par jour et des repas sans écran.",
+    ("HAS · Obésité de l’adulte : prise en charge de 2e et 3e niveaux, 2022-2023", "https://www.has-sante.fr"), saisie=unique("+Moins de 2 heures", "Moins de 6 heures", "Aucune limite", "Moins de 5 heures")))

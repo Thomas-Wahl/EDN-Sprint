@@ -858,3 +858,10 @@ C(Carte("v70-129-22", "129-16", "signes", "Arthrose", "unique", 7,
     "Seuil",
     "Hanche ou genou.",
     ("Collège français des enseignants en rhumatologie (COFER) · Item 129, arthrose", "https://www.rhumatologie.asso.fr"), saisie=unique("+> 10 à 12", "> 1", "> 3", "> 40")))
+C(Carte("v71-129-01", "129-16", "scores", "Score de Lequesne", "unique", 7,
+    "Indice de Lequesne : que coûte un score supérieur à 12 au patient ?",
+    ["Une gêne extrêmement sévère"],
+    ["Douleur, marche, vie quotidienne", "Prothèse"],
+    "Niveau",
+    "Le score évalue douleur, périmètre de marche et activités. Au-delà de 10 à 12, on discute la chirurgie.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Item 129, arthrose", "https://www.rhumatologie.asso.fr"), saisie=unique("+Une gêne extrêmement sévère", "Une gêne minime", "Une gêne modérée", "Aucune gêne")))

@@ -1364,3 +1364,31 @@ C(Carte("v71-004-05", "004-19", "sante-publique", "Incertitude scientifique", "u
     "Principe",
     "La prévention, elle, s’applique à un risque connu et démontré.",
     ("HAS · Qualité et sécurité des soins", "https://www.has-sante.fr"), saisie=unique("+Principe de précaution", "Principe de prévention", "Principe pollueur-payeur", "Principe de solidarité")))
+C(Carte("v71-004-06", "004-22", "sante-publique", "Méthode AMDEC", "unique", 7,
+    "Une panne grave mais qui se voit tout de suite : quel critère AMDEC est favorable ?",
+    ["Détectabilité"],
+    ["Trois notes multipliées", "Analyse a priori"],
+    "Critère",
+    "On multiplie fréquence, gravité et détectabilité : une défaillance invisible est plus critique.",
+    ("HAS · Qualité et sécurité des soins", "https://www.has-sante.fr"), saisie=unique("+Détectabilité", "Gravité", "Fréquence", "Rentabilité")))
+C(Carte("v71-004-07", "004-22", "sante-publique", "Échelle des risques", "unique", 5,
+    "Cartographie des risques : comment classer les priorités ?",
+    ["Fréquence × gravité"],
+    ["Criticité", "Matrice colorée"],
+    "Calcul",
+    "La case rouge, fréquente et grave, se traite d’abord. On y ajoute parfois le niveau de maîtrise.",
+    ("HAS · Qualité et sécurité des soins", "https://www.has-sante.fr"), saisie=unique("+Fréquence × gravité", "Coût × durée", "Âge × poids", "Personnel × lits")))
+C(Carte("v71-004-08", "004-22", "sante-publique", "Apprendre sans danger", "unique", 3,
+    "Mannequin, comédien ou réalité virtuelle avant le malade : quelle méthode ?",
+    ["Simulation en santé"],
+    ["Débriefing", "Travail d’équipe"],
+    "Méthode",
+    "Le débriefing est le temps le plus formateur. Elle entraîne aussi à la communication en équipe.",
+    ("HAS · Qualité et sécurité des soins", "https://www.has-sante.fr"), saisie=unique("+Simulation en santé", "Compagnonnage", "Cours magistral", "Audit clinique")))
+C(Carte("v71-004-09", "004-22", "sante-publique", "Trois barrières", "unique", 8,
+    "Allergie repérée au lit juste avant l’injection : quel type de barrière a fonctionné ?",
+    ["Barrière de récupération"],
+    ["Erreur déjà commise", "Aucun dommage"],
+    "Barrière",
+    "La prévention évite l’erreur, la récupération la rattrape, l’atténuation limite ses conséquences.",
+    ("HAS · Qualité et sécurité des soins", "https://www.has-sante.fr"), saisie=unique("+Barrière de récupération", "Barrière de prévention", "Barrière d’atténuation", "Barrière administrative")))

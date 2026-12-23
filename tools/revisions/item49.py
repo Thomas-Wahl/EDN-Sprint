@@ -816,3 +816,17 @@ C(Carte("v70-049-14", "049-22", "signes", "Adrénarche", "unique", 7,
     "Sémiologie",
     "Sinon : virilisation pathologique.",
     ("SFEDP · Société française d’endocrinologie et diabétologie pédiatrique, puberté précoce centrale (PNDS 2023)", "https://www.sfedp.org"), saisie=unique("+Clitoromégalie", "Odeur de transpiration", "Pilosité pubienne", "Comédons")))
+C(Carte("v71-049-01", "049-24", "imagerie", "Nez et puberté", "unique", 7,
+    "Puberté absente à 17 ans, ne sent aucune odeur : quelle structure manque à l’IRM ?",
+    ["Bulbes olfactifs"],
+    ["Syndrome de Kallmann", "Gonadotrophines basses"],
+    "Structure",
+    "Les neurones à GnRH migrent avec les nerfs olfactifs pendant la vie fœtale.",
+    ("SFEDP · Société française d’endocrinologie et diabétologie pédiatrique, puberté précoce centrale (PNDS 2023)", "https://www.sfedp.org"), saisie=unique("+Bulbes olfactifs", "Tige pituitaire", "Chiasma", "Glande pinéale")))
+C(Carte("v71-049-02", "049-24", "imagerie", "Puberté avancée", "unique", 6,
+    "Seins développés à 6 ans : quel examen mesure utérus et ovaires ?",
+    ["Échographie pelvienne"],
+    ["Utérus de plus de 35 mm", "Kyste ovarien"],
+    "Examen",
+    "Un utérus impubère avec un gros kyste oriente vers une origine ovarienne.",
+    ("SFEDP · Société française d’endocrinologie et diabétologie pédiatrique, puberté précoce centrale (PNDS 2023)", "https://www.sfedp.org"), saisie=unique("+Échographie pelvienne", "Hystérographie", "Scanner abdominal", "Cœlioscopie")))

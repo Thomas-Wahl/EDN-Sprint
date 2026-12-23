@@ -527,3 +527,17 @@ C(Carte("v71-193-02", "193-08", "imagerie", "Biopsie cutanée", "unique", 8,
     "Âge",
     "Une lésion récente montre la nécrose fibrinoïde et les dépôts d’IgA. Ensuite les images deviennent banales.",
     ("Collège des enseignants de médecine interne (CEMI) · Référentiel, item 193 Vascularites systémiques", "https://www.snfmi.org"), saisie=unique("+Moins de 48 heures", "Plus d’une semaine", "Un mois", "Stade cicatriciel")))
+C(Carte("v71-193-03", "193-08", "biologie", "Virus et artères", "unique", 7,
+    "HTA, mononévrites et douleurs des testicules : quel virus chercher ?",
+    ["Hépatite B"],
+    ["Périartérite noueuse", "ANCA négatifs"],
+    "Virus",
+    "La vaccination a raréfié cette forme. On associe antiviraux, corticoïdes et échanges plasmatiques.",
+    ("Collège des enseignants de médecine interne (CEMI) · Référentiel, item 193 Vascularites systémiques", "https://www.snfmi.org"), saisie=unique("+Hépatite B", "Hépatite A", "Rougeole", "Rotavirus")))
+C(Carte("v71-193-04", "193-08", "imagerie", "Bonne lésion", "unique", 7,
+    "Biopsie d’un purpura infiltré : quelle ancienneté de lésion choisir ?",
+    ["Moins de 48 heures"],
+    ["Immunofluorescence", "Dépôts d’IgA"],
+    "Ancienneté",
+    "Après deux jours, les immunoglobulines disparaissent et l’image devient banale.",
+    ("Collège des enseignants de médecine interne (CEMI) · Référentiel, item 193 Vascularites systémiques", "https://www.snfmi.org"), saisie=unique("+Moins de 48 heures", "Plus d’une semaine", "Plus d’un mois", "Cicatricielle")))

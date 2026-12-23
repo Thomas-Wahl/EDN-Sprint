@@ -1257,3 +1257,10 @@ C(Carte("v71-264-06", "264-20", "prises-en-charge", "Acidose de la maladie réna
     "Aliments",
     "Ils apportent des bases, alors que les protéines animales apportent des acides. Une hyperkaliémie limite ce conseil.",
     ("Collège universitaire des enseignants de néphrologie · Référentiel", "https://cuen.fr"), saisie=unique("+Fruits et légumes", "Fromages affinés", "Charcuterie", "Œufs")))
+C(Carte("v71-264-07", "264-16", "seuils", "Créatinine sous IEC", "unique", 6,
+    "Créatinine de 100 à 120 µmol/L sous ramipril : faut-il l’arrêter ?",
+    ["Non, hausse sous 30 %"],
+    ["Contrôle à une ou deux semaines", "Potassium"],
+    "Réponse",
+    "Au-delà de 30 %, on arrête et on cherche une sténose des artères rénales ou une hypovolémie.",
+    ("KDIGO 2024 · Évaluation et prise en charge de la maladie rénale chronique", "https://doi.org/10.1016/j.kint.2023.10.018"), saisie=unique("+Non, hausse sous 30 %", "Oui, toute hausse compte", "Oui, dès 10 %", "Non, aucune limite")))

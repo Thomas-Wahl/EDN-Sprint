@@ -1191,3 +1191,17 @@ C(Carte("v71-075-04", "075-26", "prises-en-charge", "Méthodes non validées", "
     "Information",
     "On ne les interdit pas, mais on les associe à une aide éprouvée.",
     ("HAS 2014 · Arrêt de la consommation de tabac : du dépistage au maintien de l’abstinence", "https://www.has-sante.fr/jcms/c_1718021/fr/arret-de-la-consommation-de-tabac-du-depistage-individuel-au-maintien-de-l-abstinence-en-premier-recours"), saisie=unique("+Pas d’efficacité démontrée", "Première intention", "Efficacité supérieure aux patchs", "Remboursement intégral")))
+C(Carte("v71-075-05", "075-32", "prises-en-charge", "Lieux d’aide gratuits", "unique", 4,
+    "Lycéen qui fume du cannabis chaque jour : quelle consultation anonyme et gratuite ?",
+    ["Consultation jeunes consommateurs"],
+    ["CSAPA", "Famille reçue aussi"],
+    "Lieu",
+    "Elle est rattachée à un CSAPA et reçoit les 12-25 ans, avec ou sans leurs parents.",
+    ("HAS 2014 · Arrêt de la consommation de tabac : du dépistage au maintien de l’abstinence", "https://www.has-sante.fr/jcms/c_1718021/fr/arret-de-la-consommation-de-tabac-du-depistage-individuel-au-maintien-de-l-abstinence-en-premier-recours"), saisie=unique("+Consultation jeunes consommateurs", "Consultation de santé au travail", "Centre antipoison", "Centre médico-sportif")))
+C(Carte("v71-075-06", "075-28", "prises-en-charge", "Après l’infarctus", "unique", 3,
+    "Quel geste réduit le plus la mortalité d’un fumeur après son infarctus ?",
+    ["Arrêt du tabac"],
+    ["Mortalité réduite d’un tiers", "Dès l’hospitalisation"],
+    "Geste",
+    "Substituts nicotiniques possibles dès l’unité de soins intensifs.",
+    ("HAS 2014 · Arrêt de la consommation de tabac : du dépistage au maintien de l’abstinence", "https://www.has-sante.fr/jcms/c_1718021/fr/arret-de-la-consommation-de-tabac-du-depistage-individuel-au-maintien-de-l-abstinence-en-premier-recours"), saisie=unique("+Arrêt du tabac", "Régime sans sel", "Vitamine E", "Polyoméga-3")))

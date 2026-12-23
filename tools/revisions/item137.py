@@ -311,3 +311,17 @@ C(Carte("v71-137-02", "137-05", "medicaments", "Codéine et enfant", "unique", 7
     "Antalgique",
     "Elle est contre-indiquée avant 12 ans et après une amygdalectomie jusqu’à 18 ans.",
     ("ANSM · Codéine chez l’enfant : contre-indication avant 12 ans (2013)", "https://ansm.sante.fr"), saisie=unique("+Codéine", "Paracétamol", "Ibuprofène", "Nalbuphine")))
+C(Carte("v71-137-03", "137-05", "medicaments", "Codéine et enfant", "unique", 7,
+    "Codéine transformée trop vite en morphine : quel accident chez l’enfant ?",
+    ["Dépression respiratoire mortelle"],
+    ["CYP2D6", "Amygdales"],
+    "Accident",
+    "Des enfants apnéiques sont morts la nuit suivant l’opération. D’où l’interdiction avant 12 ans.",
+    ("ANSM · Codéine chez l’enfant : contre-indication avant 12 ans (2013)", "https://ansm.sante.fr"), saisie=unique("+Dépression respiratoire mortelle", "Convulsion fébrile", "Hépatite fulminante", "Occlusion")))
+C(Carte("v71-137-04", "137-05", "medicaments", "Voie nasale", "unique", 7,
+    "Avant-bras déformé, enfant qui hurle, pas de voie veineuse : quel antalgique dans le nez ?",
+    ["Fentanyl"],
+    ["1,5 µg/kg", "Action en 5 minutes"],
+    "Antalgique",
+    "Il agit en quelques minutes et laisse le temps de poser la perfusion sous MEOPA.",
+    ("ANSM · Codéine chez l’enfant : contre-indication avant 12 ans (2013)", "https://ansm.sante.fr"), saisie=unique("+Fentanyl", "Paracétamol", "Ibuprofène", "Lidocaïne")))

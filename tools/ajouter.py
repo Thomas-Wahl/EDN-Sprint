@@ -23,6 +23,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build_content import lire_relations  # noqa: E402
+from build_variantes import cle  # noqa: E402
 from gabarits import mots_max, valide  # noqa: E402
 
 RACINE = Path(__file__).resolve().parent.parent
@@ -112,7 +113,9 @@ def controler(q, objectifs):
     if len(q["pieges"]) != 3 or len(q["rechanges"]) != 3:
         erreurs.append("il faut 3 pièges et 3 rechanges")
     options = [plat(o) for o in [q["reponse"], *q["pieges"], *q["rechanges"]]]
-    if len(set(options)) < len(options):
+    # build_variantes compare les rechanges sans les exposants : « 10³ » et « 10⁴ » y sont le même texte.
+    deja = {cle(o) for o in [q["reponse"], *q["pieges"]]}
+    if len(set(options)) < len(options) or any(cle(r) in deja for r in q["rechanges"]):
         erreurs.append("option en double")
     if len(q["signes"]) < 2:
         erreurs.append("il faut au moins 2 signes, séparés par « ; »")

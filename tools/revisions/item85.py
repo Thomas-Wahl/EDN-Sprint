@@ -305,3 +305,38 @@ C(Carte("v71-085-05", "085-02", "medicaments", "Chirurgie réfractive", "unique"
     "Maladie",
     "Le laser amincit la cornée et aggrave un kératocône. La topographie le dépiste avant l’opération.",
     ("Collège des ophtalmologistes universitaires de France · Référentiel, item 85 Troubles de la réfraction", "https://www.sfo-online.fr"), saisie=unique("+Kératocône", "Ptérygion", "Gérontoxon", "Kératite ancienne guérie")))
+C(Carte("v71-085-06", "085-03", "medicaments", "Corriger de près", "unique", 3,
+    "Presbyte par ailleurs sans défaut visuel : quels verres pour lire ?",
+    ["Verres convergents"],
+    ["Addition", "Vision de près"],
+    "Verres",
+    "Les verres progressifs associent vision de loin et de près.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel, item 85 Troubles de la réfraction", "https://www.sfo-online.fr"), saisie=unique("+Verres convergents", "Verres divergents", "Verres teintés", "Prismes")))
+C(Carte("v71-085-07", "085-03", "mecanismes", "Cristallin durci", "unique", 4,
+    "Presbytie : quelle structure de l’œil ne se bombe plus ?",
+    ["Cristallin"],
+    ["Perte d’élasticité", "Accommodation"],
+    "Structure",
+    "Le muscle ciliaire se contracte, mais la lentille durcie ne change plus de forme.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel, item 85 Troubles de la réfraction", "https://www.sfo-online.fr"), saisie=unique("+Cristallin", "Cornée", "Rétine", "Iris")))
+C(Carte("v71-085-08", "085-03", "seuils", "Âge d’apparition", "unique", 2,
+    "À quel âge les premières lunettes de lecture deviennent-elles nécessaires ?",
+    ["40 à 45 ans"],
+    ["Tout le monde", "Vision de près"],
+    "Âge",
+    "Tout le monde est concerné. L’hypermétrope est gêné plus tôt, le myope plus tard.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel, item 85 Troubles de la réfraction", "https://www.sfo-online.fr"), saisie=unique("+40 à 45 ans", "15 à 20 ans", "25 à 30 ans", "65 à 70 ans")))
+C(Carte("v71-085-09", "085-03", "mecanismes", "Avantage du myope", "unique", 5,
+    "Myope de − 3 dioptries à 55 ans : pourquoi lit-il sans lunettes ?",
+    ["Sa myopie compense"],
+    ["Point de vision nette à 33 cm", "Lunettes ôtées"],
+    "Raison",
+    "Sans correction, son œil est réglé pour 33 cm, distance de lecture.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel, item 85 Troubles de la réfraction", "https://www.sfo-online.fr"), saisie=unique("+Sa myopie compense", "Son cristallin rajeunit", "Sa rétine est plus fine", "Sa pupille est large")))
+C(Carte("v71-085-10", "085-03", "signes", "Gêne initiale", "unique", 2,
+    "Journal qu’on éloigne, lumière qu’on augmente : quel trouble visuel débute ?",
+    ["Presbytie"],
+    ["Après 40 ans", "Vision de loin conservée"],
+    "Trouble",
+    "La gêne est plus forte le soir et pour les petits caractères.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel, item 85 Troubles de la réfraction", "https://www.sfo-online.fr"), saisie=unique("+Presbytie", "Myopie", "Glaucome", "Dégénérescence maculaire")))
