@@ -610,3 +610,10 @@ C(Carte("v71-007-05", "007-09", "prises-en-charge", "Écrire le refus", "unique"
     "Support",
     "C’est au médecin de prouver qu’il a informé.",
     ("Code de la santé publique · Loi du 4 mars 2002 relative aux droits des malades ; articles L.1110-1 à L.1111-11", "https://www.legifrance.gouv.fr"), saisie=unique("+Dossier médical", "Registre de police", "Carte Vitale", "Journal personnel")))
+C(Carte("v71-007-06", "007-08", "sante-publique", "Le sens des mots", "unique", 3,
+    "Éthique : que veulent dire « autos » et « nomos » réunis ?",
+    ["Se donner sa propre loi"],
+    ["Racines grecques", "Principe de Beauchamp"],
+    "Sens",
+    "Elle fonde l’exigence du consentement.",
+    ("Collège des enseignants de médecine légale et de santé publique · Item 7, droits du patient", "https://www.uness.fr"), saisie=unique("+Se donner sa propre loi", "Vivre sans aucune règle", "Obéir à la loi commune", "Penser comme son groupe")))

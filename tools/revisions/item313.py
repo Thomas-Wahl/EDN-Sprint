@@ -399,3 +399,17 @@ C(Carte("v71-313-08", "313-01", "maladies", "Lymphome testiculaire", "unique", 6
     "Type",
     "Après 60 ans, le lymphome B à grandes cellules domine. Les tumeurs germinales touchent surtout l’homme de 20 à 40 ans.",
     ("Collège français des urologues · Référentiel, item 313 Tumeurs du testicule", "https://www.urofrance.org"), saisie=unique("+Lymphome", "Choriocarcinome", "Tératome", "Tumeur vitelline")))
+C(Carte("v71-313-09", "313-01", "biologie", "Un marqueur qui exclut", "unique", 4,
+    "Séminome à l’anatomopathologie : quel marqueur élevé contredit ce résultat ?",
+    ["Alpha-fœtoprotéine"],
+    ["Contingent vitellin", "Tumeur mixte"],
+    "Marqueur",
+    "Il traduit une composante non séminomateuse.",
+    ("Collège français des urologues · Référentiel, item 313 Tumeurs du testicule", "https://www.urofrance.org"), saisie=unique("+Alpha-fœtoprotéine", "hCG totale", "LDH", "PSA")))
+C(Carte("v71-313-10", "313-01", "sante-publique", "Un testicule âgé", "unique", 3,
+    "Grosse bourse dure à 72 ans : quelle tumeur envisager d’abord ?",
+    ["Lymphome"],
+    ["Bilatéral parfois", "Atteinte du système nerveux"],
+    "Type",
+    "Il est volontiers bilatéral.",
+    ("Collège français des urologues · Référentiel, item 313 Tumeurs du testicule", "https://www.urofrance.org"), saisie=unique("+Lymphome", "Séminome classique", "Tératome", "Choriocarcinome")))

@@ -1675,3 +1675,17 @@ C(Carte("v71-071-10", "071-17", "signes", "Rien ne se voit", "unique", 3,
     "Raison",
     "Le signe de Russell ou des caries peuvent alerter.",
     ("HAS · Boulimie et hyperphagie boulimique (2019)", "https://www.has-sante.fr"), saisie=unique("+Poids habituellement normal", "Maigreur toujours extrême", "Obésité souvent massive", "Règles toujours absentes")))
+C(Carte("v71-071-11", "071-03", "complications", "Deux dangers mortels", "unique", 3,
+    "Anorexique de 20 ans : quels deux dangers mettent sa vie en jeu ?",
+    ["Dénutrition et suicide"],
+    ["Mortalité la plus élevée en psychiatrie", "Troubles du rythme"],
+    "Dangers",
+    "Le cœur et l’humeur se surveillent ensemble.",
+    ("HAS · Anorexie mentale : prise en charge (2010)", "https://www.has-sante.fr"), saisie=unique("+Dénutrition et suicide", "Infection urinaire et cancer du sein", "Overdose et noyade", "Hémorragie et embolie")))
+C(Carte("v71-071-12", "071-03", "sante-publique", "Dix ans plus tard", "unique", 4,
+    "Dix ans après une anorexie mentale : quelle part des patientes va bien ?",
+    ["≈ 50 à 60 %"],
+    ["Chronicité une fois sur cinq", "Prise en charge précoce"],
+    "Proportion",
+    "Une prise en charge précoce améliore ce chiffre.",
+    ("HAS · Anorexie mentale : prise en charge (2010)", "https://www.has-sante.fr"), saisie=unique("+≈ 50 à 60 %", "≈ 5 à 10 %", "≈ 20 à 25 %", "≈ 90 à 95 %")))

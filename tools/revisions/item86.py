@@ -673,3 +673,17 @@ C(Carte("v71-086-04", "086-06", "maladies", "Boule froide", "unique", 3,
     "Lésion",
     "Récidivant après 60 ans, il faut le biopsier.",
     ("Collège des ophtalmologistes universitaires de France (COUF) · Ophtalmologie, item 86 Pathologie des paupières", "https://www.sfo-online.fr"), saisie=unique("+Chalazion", "Orgelet", "Xanthélasma", "Papillome")))
+C(Carte("v71-086-05", "086-05", "maladies", "Une glande bouchée", "unique", 2,
+    "Granulome d’une glande de Meibomius obstruée : quel nom ?",
+    ["Chalazion"],
+    ["Indolore", "Pas de germe"],
+    "Nom",
+    "L’orgelet, lui, est infectieux et douloureux.",
+    ("Collège des ophtalmologistes universitaires de France (COUF) · Ophtalmologie, item 86 Pathologie des paupières", "https://www.sfo-online.fr"), saisie=unique("+Chalazion", "Orgelet du bord ciliaire", "Dacryocystite", "Blépharite")))
+C(Carte("v71-086-06", "086-05", "prises-en-charge", "Paupière et patience", "unique", 2,
+    "Glande de Meibomius obstruée depuis une semaine, non infectée : que conseiller ?",
+    ["Compresses chaudes et massages"],
+    ["Dix minutes matin et soir", "Pommade corticoïde parfois"],
+    "Conseil",
+    "La chirurgie s’adresse aux formes qui durent.",
+    ("Collège des ophtalmologistes universitaires de France (COUF) · Ophtalmologie, item 86 Pathologie des paupières", "https://www.sfo-online.fr"), saisie=unique("+Compresses chaudes et massages", "Incision au bloc le jour même", "Antibiotique par voie orale", "Collyre antiviral")))

@@ -2405,3 +2405,38 @@ C(Carte("v71-337-41", "337-15", "medicaments", "Diarrhée, puis aplasie", "uniqu
     "Médicament",
     "Les cheveux tombent vers le dixième jour.",
     ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+Colchicine", "Allopurinol", "Fébuxostat", "Probénécide")))
+C(Carte("v71-337-42", "337-14", "scores", "Une courbe et deux axes", "unique", 2,
+    "Dosage à la 6e heure d’une ingestion unique de paracétamol : sur quel outil le reporter ?",
+    ["Nomogramme de Rumack-Matthew"],
+    ["À partir de la 4e heure", "Heure connue"],
+    "Outil",
+    "Il n’est pas valable pour les prises répétées.",
+    ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+Nomogramme de Rumack-Matthew", "Abaque de Siggaard-Andersen", "Échelle de Glasgow", "Courbe de Sokolow")))
+C(Carte("v71-337-43", "337-14", "complications", "Le troisième jour", "unique", 2,
+    "Surdose de paracétamol vue à J3 : quelle défaillance menace ?",
+    ["Insuffisance hépatique"],
+    ["TP et facteur V", "Centre de transplantation"],
+    "Défaillance",
+    "Le facteur V suit sa gravité.",
+    ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+Insuffisance hépatique", "Insuffisance respiratoire", "Dépression médullaire", "Insuffisance surrénale")))
+C(Carte("v71-337-44", "337-14", "seuils", "Ne pas perdre de temps", "unique", 3,
+    "Antidote du paracétamol : dans quelle fenêtre protège-t-il presque totalement ?",
+    ["8 premières heures"],
+    ["Utile même plus tard", "Dosage à la 4e heure"],
+    "Fenêtre",
+    "Il reste utile même plus tard.",
+    ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+8 premières heures", "30 premières minutes", "48 premières heures", "5 premiers jours")))
+C(Carte("v71-337-45", "337-14", "mecanismes", "Neutraliser le NAPQI", "unique", 4,
+    "Métabolite toxique du paracétamol accumulé : qu’apporte la N-acétylcystéine ?",
+    ["Restaure le glutathion"],
+    ["NAPQI", "Précurseur de cystéine"],
+    "Action",
+    "Le NAPQI est alors neutralisé.",
+    ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+Restaure le glutathion", "Accélère l’élimination urinaire", "Bloque l’absorption intestinale", "Chélate le fer libre")))
+C(Carte("v71-337-46", "337-14", "seuils", "Une perfusion chiffrée", "unique", 5,
+    "Antidote IV du paracétamol, protocole classique en 21 heures : quelle dose cumulée ?",
+    ["300 mg/kg"],
+    ["Première dose de 150 mg/kg", "Flush possible"],
+    "Dose",
+    "La moitié est donnée dès la première heure.",
+    ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+300 mg/kg", "3 mg/kg", "30 mg/kg", "3 000 mg/kg")))

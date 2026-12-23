@@ -434,3 +434,17 @@ C(Carte("v71-202-09", "202-04", "maladies", "Vaccin recombinant", "unique", 3,
     "Maladie",
     "Le vaccin est aussi proposé dès 18 ans aux immunodéprimés.",
     ("Club Rhumatismes et Inflammation (SFR) · Fiches pratiques de gestion des risques des biothérapies", "https://cri-net.com"), saisie=unique("+Zona", "Varicelle du nourrisson", "Mononucléose", "Herpès labial")))
+C(Carte("v71-202-10", "202-05", "complications", "Lymphocytes en furie", "unique", 4,
+    "Lymphocytes T modifiés perfusés lundi, 40 °C mercredi, IL-6 très haute : quelle complication ?",
+    ["Syndrome de relargage cytokinique"],
+    ["Tocilizumab", "Première semaine"],
+    "Complication",
+    "Le tocilizumab en est le traitement.",
+    ("Club Rhumatismes et Inflammation (SFR) · Fiches pratiques de gestion des risques des biothérapies", "https://cri-net.com"), saisie=unique("+Syndrome de relargage cytokinique", "Réaction du greffon contre l’hôte", "Choc anaphylactique retardé", "Syndrome de lyse tumorale")))
+C(Carte("v71-202-11", "202-07", "germes", "Avant le premier flacon", "unique", 3,
+    "Avant un anti-CD20 : quelle sérologie virale est indispensable ?",
+    ["Hépatite B"],
+    ["AgHBs et anti-HBc", "Entécavir préventif"],
+    "Virus",
+    "Un antiviral préventif est parfois donné.",
+    ("Club Rhumatismes et Inflammation (SFR) · Fiches pratiques de gestion des risques des biothérapies", "https://cri-net.com"), saisie=unique("+Hépatite B", "Hépatite E", "Dengue", "Rubéole")))

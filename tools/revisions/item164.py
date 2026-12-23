@@ -769,3 +769,17 @@ C(Carte("v71-164-07", "164-10", "signes", "Un nourrisson fébrile sans tableau n
     "Âge",
     "La CRP et les plaquettes aident au diagnostic.",
     ("AHA · Diagnosis, treatment and long-term management of Kawasaki disease, Circulation 2017", "https://doi.org/10.1161/CIR.0000000000000484"), saisie=unique("+Avant 6 mois", "Entre 5 et 8 ans", "Entre 9 et 12 ans", "Après 15 ans")))
+C(Carte("v71-164-08", "164-08", "maladies", "Un exanthème trompeur", "unique", 2,
+    "Étudiant avec grosses amygdales, rash au 3e jour d’un antibiotique : quelle infection ?",
+    ["Mononucléose infectieuse"],
+    ["EBV", "Splénomégalie"],
+    "Infection",
+    "L’éruption ne prouve pas une allergie.",
+    ("CMIT · E. Pilly, ECN Pilly, item 164", "https://www.infectiologie.com"), saisie=unique("+Mononucléose infectieuse", "Allergie vraie à la pénicilline", "Scarlatine", "Rougeole")))
+C(Carte("v71-164-09", "164-08", "medicaments", "Gorge qui se ferme", "unique", 4,
+    "EBV et amygdales qui se touchent, tirage : quel traitement médicamenteux ?",
+    ["Corticothérapie"],
+    ["Cure brève", "Surveillance en milieu ORL"],
+    "Traitement",
+    "Elle est réservée aux formes compliquées.",
+    ("CMIT · E. Pilly, ECN Pilly, item 164", "https://www.infectiologie.com"), saisie=unique("+Corticothérapie", "Aciclovir par voie intraveineuse", "Amoxicilline à forte dose", "Immunoglobulines polyvalentes")))

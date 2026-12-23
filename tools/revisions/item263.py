@@ -324,3 +324,10 @@ C(Carte("v71-263-03", "263-08", "prises-en-charge", "Revascularisation rénale",
     "Indication",
     "Le traitement médical est la règle. Revasculariser si OAP flash, HTA réfractaire ou dégradation rénale rapide.",
     ("Collège universitaire des enseignants de néphrologie · Référentiel, item 263 Néphropathies vasculaires", "https://www.cuen.fr"), saisie=unique("+OAP flash récidivants", "HTA bien contrôlée", "Sténose à 40 %", "Découverte fortuite")))
+C(Carte("v71-263-04", "263-02", "mecanismes", "Microangiopathie sans E. coli", "unique", 5,
+    "SHU atypique, C3 bas : quel mécanisme ?",
+    ["Anomalie du complément"],
+    ["Voie alterne", "Éculizumab"],
+    "Mécanisme",
+    "L’éculizumab bloque la fraction C5.",
+    ("HAS · PNDS Syndrome hémolytique et urémique atypique / microangiopathies thrombotiques", "https://www.has-sante.fr"), saisie=unique("+Anomalie du complément", "Shigatoxine d’une bactérie digestive", "Déficit en ADAMTS13", "Carence en vitamine B12")))

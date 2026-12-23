@@ -293,3 +293,10 @@ C(Carte("v71-314-04", "314-08", "medicaments", "Tumeur infiltrante", "unique", 7
     "Séquence",
     "Chimiothérapie néoadjuvante par cisplatine si la clairance le permet, puis cystectomie avec curage.",
     ("AFU · Recommandations du CCAFU, tumeurs de la vessie (2024-2026) ; tableaux de maladies professionnelles 15 ter et 16 bis", "https://www.urofrance.org"), saisie=unique("+Chimiothérapie à base de cisplatine", "Instillations hebdomadaires de BCG", "Hormonothérapie de blocage androgénique", "Irradiation prophylactique du foie")))
+C(Carte("v71-314-05", "314-01", "sante-publique", "Couleurs et vessie", "unique", 3,
+    "Hématurie d’un ouvrier exposé aux amines aromatiques : quel secteur d’activité ?",
+    ["Teinture et caoutchouc"],
+    ["Tableau 15 ter", "Délai de plusieurs décennies"],
+    "Secteur",
+    "La reconnaissance en maladie professionnelle est possible.",
+    ("AFU · Recommandations du CCAFU, tumeurs de la vessie (2024-2026) ; tableaux de maladies professionnelles 15 ter et 16 bis", "https://www.urofrance.org"), saisie=unique("+Teinture et caoutchouc", "Boulangerie et meunerie", "Élevage bovin", "Menuiserie et ébénisterie")))

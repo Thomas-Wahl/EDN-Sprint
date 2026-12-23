@@ -807,3 +807,10 @@ C(Carte("v71-078-13", "078-16", "biologie", "Trois médicaments, un tracé", "un
     "Paramètre",
     "On évite d’associer deux médicaments de cette liste.",
     ("HAS · Stratégies thérapeutiques pour les personnes dépendantes des opiacés : place des traitements de substitution (2004)", "https://www.has-sante.fr"), saisie=unique("+Intervalle QT", "Intervalle PR", "Segment ST", "Onde P")))
+C(Carte("v71-078-14", "078-03", "sante-publique", "Drogues et sexualité", "unique", 2,
+    "3-MMC et GHB pendant une soirée sexuelle entre hommes : comment nomme-t-on cette pratique ?",
+    ["Chemsex"],
+    ["Slam en injection", "Réduction des risques"],
+    "Pratique",
+    "L’injection du produit s’appelle « slam ».",
+    ("Collège universitaire national des enseignants d’addictologie (CUNEA) · Référentiel d’addictologie, item 78", "https://www.cunea.fr"), saisie=unique("+Chemsex", "Binge drinking", "Doping", "Slow sex")))

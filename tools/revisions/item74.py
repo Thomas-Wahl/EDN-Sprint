@@ -1140,3 +1140,17 @@ C(Carte("v71-074-18", "074-10", "medicaments", "Cœur du fœtus", "unique", 6,
     "Antidépresseur",
     "Ne pas l’arrêter brutalement : relais avec le psychiatre.",
     ("Collège national des universitaires en psychiatrie (CNUP) · Référentiel de psychiatrie, item 74", "https://www.asso-aesp.fr"), saisie=unique("+Paroxétine", "Sertraline", "Citalopram", "Fluvoxamine")))
+C(Carte("v71-074-19", "074-05", "seuils", "Un rythme pour le sang", "unique", 4,
+    "Olanzapine débutée en janvier : à quel rythme refaire glycémie et lipides ?",
+    ["3 mois puis chaque année"],
+    ["Poids chaque mois", "Syndrome métabolique"],
+    "Rythme",
+    "Le poids, lui, est suivi chaque mois au début.",
+    ("Collège national des universitaires en psychiatrie (CNUP) · Référentiel de psychiatrie, item 74", "https://www.asso-aesp.fr"), saisie=unique("+3 mois puis chaque année", "Chaque semaine pendant six mois", "Tous les cinq ans", "Seulement en cas de prise de poids")))
+C(Carte("v71-074-20", "074-26", "medicaments", "Écouter le cœur d’abord", "unique", 4,
+    "TDAH, psychostimulant envisagé : quel élément d’interrogatoire impose un avis spécialisé ?",
+    ["Cardiopathie ou mort subite familiale"],
+    ["Tension et pouls", "ECG"],
+    "Élément",
+    "Le pouls et la tension sont suivis ensuite.",
+    ("ANSM · État des lieux de la consommation des benzodiazépines en France ; valproate et grossesse", "https://ansm.sante.fr"), saisie=unique("+Cardiopathie ou mort subite familiale", "Souffle innocent connu de la mère", "Asthme dans la fratrie", "Hypertension du grand-père")))

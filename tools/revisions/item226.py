@@ -1435,3 +1435,17 @@ C(Carte("v71-226-33", "226-10", "medicaments", "Tumeur en place, muqueuse fragil
     "Défaut",
     "Les vomissements gênent aussi la prise orale.",
     ("ESC 2019 · Embolie pulmonaire aiguë", "https://doi.org/10.1093/eurheartj/ehz405"), saisie=unique("+Saignements plus fréquents sous AOD", "Efficacité nulle des AOD", "Allergie croisée", "Prix trop élevé des AOD")))
+C(Carte("v71-226-34", "226-17", "complications", "Un caillot qui s’organise", "unique", 3,
+    "Pression artérielle pulmonaire haute, défauts perfusionnels anciens : quelle suite d’une embolie ?",
+    ["HTP thromboembolique chronique"],
+    ["Scintigraphie", "Endartériectomie"],
+    "Complication",
+    "La scintigraphie de ventilation-perfusion la dépiste.",
+    ("ESC 2019 · Embolie pulmonaire aiguë", "https://doi.org/10.1093/eurheartj/ehz405"), saisie=unique("+HTP thromboembolique chronique", "Fibrose pulmonaire idiopathique", "Emphysème panlobulaire", "Insuffisance mitrale")))
+C(Carte("v71-226-35", "226-17", "imagerie", "Encore essoufflé", "unique", 3,
+    "Trois mois après une embolie, marche limitée : quel premier examen ?",
+    ["Échocardiographie"],
+    ["Pression pulmonaire", "Cavités droites"],
+    "Examen",
+    "Elle estime la pression artérielle pulmonaire.",
+    ("ESC 2019 · Embolie pulmonaire aiguë", "https://doi.org/10.1093/eurheartj/ehz405"), saisie=unique("+Échocardiographie", "Coroscanner", "Fibroscopie bronchique", "Épreuve d’effort d’emblée")))

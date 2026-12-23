@@ -631,3 +631,24 @@ C(Carte("v71-192-12", "192-10", "prises-en-charge", "Une fenêtre à saisir", "u
     "Prévention",
     "Sous traitement, la réponse est moins bonne.",
     ("Collège de médecine interne (SNFMI) · Référentiel, maladies auto-immunes systémiques", "https://www.snfmi.org"), saisie=unique("+Vaccins", "Soins esthétiques", "Examens d’allergie", "Bilans sportifs")))
+C(Carte("v71-192-13", "192-06", "maladies", "Un récepteur occupé", "unique", 3,
+    "Autoanticorps qui empêchent l’acétylcholine d’agir : quelle maladie ?",
+    ["Myasthénie"],
+    ["Ptosis variable", "Fatigabilité"],
+    "Maladie",
+    "Dans le Basedow, l’anticorps stimule au contraire.",
+    ("Collège des enseignants d’immunologie (ASSIM) · Immunopathologie, item 192", "https://www.assim.refer.org"), saisie=unique("+Myasthénie", "Maladie de Basedow", "Sclérose en plaques", "Polymyosite")))
+C(Carte("v71-192-14", "192-06", "biologie", "Goitre et anticorps", "unique", 2,
+    "Hypothyroïdie avec goitre ferme : quel anticorps demander d’abord ?",
+    ["Anti-TPO"],
+    ["Infiltrat lymphocytaire", "Positif neuf fois sur dix"],
+    "Anticorps",
+    "Il est positif dans plus de 90 % des cas.",
+    ("Collège des enseignants d’immunologie (ASSIM) · Immunopathologie, item 192", "https://www.assim.refer.org"), saisie=unique("+Anti-TPO", "Anti-récepteur de la TSH", "Anti-insuline", "Anti-GAD")))
+C(Carte("v71-192-15", "192-06", "biologie", "Estomac attaqué", "unique", 4,
+    "Gastrite atrophique auto-immune : quels anticorps sont les plus sensibles ?",
+    ["Anti-cellules pariétales"],
+    ["Anti-facteur intrinsèque plus spécifique", "Carence en B12"],
+    "Anticorps",
+    "L’anti-facteur intrinsèque est plus spécifique.",
+    ("Collège des enseignants d’immunologie (ASSIM) · Immunopathologie, item 192", "https://www.assim.refer.org"), saisie=unique("+Anti-cellules pariétales", "Anti-transglutaminase", "Anti-mitochondries", "Anti-muscle lisse")))

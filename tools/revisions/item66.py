@@ -2800,3 +2800,31 @@ C(Carte("v71-066-41", "066-26", "etiologies", "Boîte vide depuis deux jours", "
     "Famille",
     "Plus la demi-vie est courte, plus le sevrage est précoce.",
     ("HAS · Épisode dépressif caractérisé de l’adulte", "https://www.has-sante.fr/jcms/c_1739917/fr/depression-de-l-adulte-reperage-et-prise-en-charge-initiale"), saisie=unique("+Benzodiazépines", "Inhibiteurs de la pompe", "Statines", "Inhibiteurs calciques")))
+C(Carte("v71-066-42", "066-65", "seuils", "Le stress a disparu", "unique", 4,
+    "Stress terminé, symptômes persistants : après combien de temps récuser un trouble de l’adaptation ?",
+    ["6 mois"],
+    ["Chercher une dépression", "Facteur stressant fini"],
+    "Délai",
+    "Au-delà, il faut chercher un autre trouble.",
+    ("HAS · Épisode dépressif caractérisé de l’adulte", "https://www.has-sante.fr/jcms/c_1739917/fr/depression-de-l-adulte-reperage-et-prise-en-charge-initiale"), saisie=unique("+6 mois", "15 jours", "1 mois", "2 ans")))
+C(Carte("v71-066-43", "066-65", "prises-en-charge", "Retour à l’emploi", "unique", 2,
+    "Cadre épuisé en arrêt : quel praticien organise la visite de préreprise ?",
+    ["Médecin du travail"],
+    ["Aménagement du poste", "Secret vis-à-vis de l’employeur"],
+    "Praticien",
+    "Lui seul peut proposer un aménagement de poste.",
+    ("HAS · Épisode dépressif caractérisé de l’adulte", "https://www.has-sante.fr/jcms/c_1739917/fr/depression-de-l-adulte-reperage-et-prise-en-charge-initiale"), saisie=unique("+Médecin du travail", "Médecin-conseil de la caisse", "Psychiatre libéral", "Médecin agréé par le préfet")))
+C(Carte("v71-066-44", "066-65", "maladies", "Plus qu’une réaction", "unique", 3,
+    "Licenciement, puis tristesse et anhédonie constantes depuis trois semaines : quel diagnostic prime ?",
+    ["Épisode dépressif caractérisé"],
+    ["Cinq symptômes", "Deux semaines au moins"],
+    "Diagnostic",
+    "Ses critères l’emportent sur l’adaptation.",
+    ("HAS · Épisode dépressif caractérisé de l’adulte", "https://www.has-sante.fr/jcms/c_1739917/fr/depression-de-l-adulte-reperage-et-prise-en-charge-initiale"), saisie=unique("+Épisode dépressif caractérisé", "Trouble de l’adaptation avec humeur triste", "Deuil normal", "Dysthymie")))
+C(Carte("v71-066-45", "066-15", "prises-en-charge", "Le premier recours", "unique", 2,
+    "Anxiété généralisée sans complication : qui assure le suivi de première ligne ?",
+    ["Le médecin traitant"],
+    ["Psychothérapie associée", "Avis spécialisé si échec"],
+    "Interlocuteur",
+    "Le psychiatre intervient en cas d’échec ou de doute.",
+    ("AESP · Référentiel de psychiatrie et addictologie (4e éd.)", "https://www.asso-aesp.fr/wp-content/uploads/2024/04/EDN-Psychiatrie-et-addictologie-4ed-bd.pdf"), saisie=unique("+Le médecin traitant", "Le psychiatre hospitalier", "Le médecin du travail", "Le neurologue de ville")))

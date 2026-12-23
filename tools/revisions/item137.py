@@ -395,3 +395,17 @@ C(Carte("v71-137-14", "137-04", "seuils", "L’âge de la codéine", "unique", 2
     "Âge",
     "Entre 12 et 18 ans, prudence si apnées du sommeil.",
     ("ANSM · Codéine chez l’enfant : contre-indication avant 12 ans (2013)", "https://ansm.sante.fr"), saisie=unique("+12 ans", "3 ans", "6 ans", "18 mois")))
+C(Carte("v71-137-15", "137-03", "scores", "Une réglette pour l’écolier", "unique", 3,
+    "Écolière de 9 ans qui déplace le curseur : à partir de quelle note soulager ?",
+    ["3/10"],
+    ["Autoévaluation", "Réévaluer après une heure"],
+    "Seuil",
+    "On réévalue après chaque antalgique.",
+    ("Pediadol · Collège national des pédiatres universitaires, item 137 Douleur de l’enfant", "https://pediadol.org"), saisie=unique("+3/10", "1/10", "5/10", "8/10")))
+C(Carte("v71-137-16", "137-03", "scores", "Une échelle aux urgences", "unique", 4,
+    "Enfant de 3 ans, score comportemental à 6 sur 15 : quel seuil est franchi ?",
+    ["4/15"],
+    ["Évendol", "Avant 7 ans"],
+    "Seuil",
+    "L’échelle EVENDOL s’utilise de 0 à 7 ans.",
+    ("Pediadol · Collège national des pédiatres universitaires, item 137 Douleur de l’enfant", "https://pediadol.org"), saisie=unique("+4/15", "2/15", "8/15", "10/15")))

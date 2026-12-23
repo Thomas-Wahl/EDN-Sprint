@@ -453,3 +453,17 @@ C(Carte("v71-275-14", "275-01", "mecanismes", "Rate normale", "unique", 5,
     "Poids",
     "Le foie en pèse dix fois plus. Une rate de myélofibrose dépasse parfois 3 kg.",
     ("Société française d’hématologie · Référentiel, item 275 Splénomégalie", "https://sfh.hematologie.net"), saisie=unique("+150 g environ", "20 g environ", "700 g environ", "1,5 kg environ")))
+C(Carte("v71-275-15", "275-04", "imagerie", "Une rate triangulaire", "unique", 3,
+    "Douleur du flanc gauche, endocardite : quel aspect de la rate au scanner injecté ?",
+    ["Triangle hypodense non rehaussé"],
+    ["Base périphérique", "Embolie"],
+    "Aspect",
+    "Sa base est tournée vers la capsule.",
+    ("Société française d’hématologie · Référentiel, item 275 Splénomégalie", "https://sfh.hematologie.net"), saisie=unique("+Triangle hypodense non rehaussé", "Masse ronde calcifiée", "Collection avec niveau liquide", "Rate globalement hyperdense")))
+C(Carte("v71-275-16", "275-04", "etiologies", "Un choc sans traumatisme", "unique", 3,
+    "19 ans, angine récente, douleur de l’épaule gauche et collapsus : quelle infection en cause ?",
+    ["Mononucléose infectieuse"],
+    ["Hémopéritoine", "EBV"],
+    "Infection",
+    "Le sport de contact est arrêté un mois.",
+    ("Société française d’hématologie · Référentiel, item 275 Splénomégalie", "https://sfh.hematologie.net"), saisie=unique("+Mononucléose infectieuse", "Rubéole", "Toxoplasmose cérébrale", "Angine à streptocoque")))

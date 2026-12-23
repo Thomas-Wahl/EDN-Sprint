@@ -725,3 +725,24 @@ C(Carte("v71-364-07", "364-07", "mecanismes", "Face à la tête radiale", "uniqu
     "Partie",
     "Si l’axe du radius le manque, la tête radiale est luxée.",
     ("Société française d’orthopédie pédiatrique (SOFOP) · Référentiel du collège d’orthopédie, item 364", "https://www.sofop.org"), saisie=unique("+Capitulum", "Trochlée", "Épicondyle médial", "Olécrane")))
+C(Carte("v71-364-08", "364-06", "etiologies", "Une histoire qui ne colle pas", "unique", 1,
+    "Bébé de 5 mois, humérus cassé, « il a roulé dans son lit » : que suspecter ?",
+    ["Maltraitance"],
+    ["Radiographies du squelette", "Retard de consultation"],
+    "Cause",
+    "L’hospitalisation protège l’enfant.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, traumatismes de l’enfant", "https://www.sfpediatrie.com"), saisie=unique("+Maltraitance", "Rachitisme carentiel", "Maladie des os de verre", "Ostéomyélite")))
+C(Carte("v71-364-09", "364-06", "scores", "Choisir la bonne échelle", "unique", 3,
+    "Plâtre serré, enfant qui place un curseur : dès quel âge est-ce fiable ?",
+    ["6 ans"],
+    ["Avant : hétéroévaluation", "Visages possibles dès 4 ans"],
+    "Âge",
+    "Avant, on utilise une échelle comportementale.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, traumatismes de l’enfant", "https://www.sfpediatrie.com"), saisie=unique("+6 ans", "2 ans", "4 ans", "10 ans")))
+C(Carte("v71-364-10", "364-06", "scores", "Cinq types", "unique", 2,
+    "Fracture qui traverse le cartilage de croissance : quelle classification utiliser ?",
+    ["Salter et Harris"],
+    ["Types I à V", "Risque d’épiphysiodèse"],
+    "Classification",
+    "Le type II est le plus fréquent.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, traumatismes de l’enfant", "https://www.sfpediatrie.com"), saisie=unique("+Salter et Harris", "Garden", "Gustilo et Anderson", "Pauwels")))

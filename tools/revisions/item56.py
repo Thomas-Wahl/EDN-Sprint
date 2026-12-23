@@ -257,3 +257,17 @@ C(Carte("v70-056-04", "056-07", "etiologies", "Handicap de l’enfant", "unique"
     "Étiologie",
     "IRM cérébrale.",
     ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, item 56 L’enfant handicapé", "https://www.sfpediatrie.com"), saisie=unique("+Préhension d’une seule main", "Marche à 12 mois", "Babillage", "Peur de l’étranger")))
+C(Carte("v71-056-01", "056-01", "sante-publique", "La marche de trop", "unique", 3,
+    "Fauteuil roulant devant un escalier : comment la loi de 2005 pense-t-elle le handicap ?",
+    ["Limitation subie dans son environnement"],
+    ["Accessibilité", "Participation à la vie sociale"],
+    "Définition",
+    "La rampe d’accès réduit donc la situation de handicap.",
+    ("Loi n° 2005-102 du 11 février 2005 pour l’égalité des droits et des chances des personnes handicapées", "https://www.legifrance.gouv.fr"), saisie=unique("+Limitation subie dans son environnement", "Maladie inscrite sur une liste nationale", "Déficit chiffré par un barème", "Accident reconnu par l’employeur")))
+C(Carte("v71-056-02", "056-01", "seuils", "Allocation pour un enfant", "unique", 4,
+    "Enfant suivi par un SESSAD : dès quel taux d’incapacité l’AEEH est-elle possible ?",
+    ["50 %"],
+    ["Décision de la CDAPH", "Accompagnement spécialisé"],
+    "Taux",
+    "Entre 50 et 79 %, il faut aussi un accompagnement.",
+    ("Loi n° 2005-102 du 11 février 2005 pour l’égalité des droits et des chances des personnes handicapées", "https://www.legifrance.gouv.fr"), saisie=unique("+50 %", "20 %", "80 %", "100 %")))

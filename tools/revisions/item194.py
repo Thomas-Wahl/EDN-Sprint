@@ -1276,3 +1276,24 @@ C(Carte("v71-194-08", "194-16", "medicaments", "Fausses couches et SAPL", "uniqu
     "Dose",
     "Une thrombose antérieure ferait passer à une dose curative.",
     ("Critères de Sydney 2006 · SAPL", "https://doi.org/10.1111/j.1538-7836.2006.01753.x"), saisie=unique("+Dose préventive", "Dose curative", "Dose unique hebdomadaire", "Dose de charge")))
+C(Carte("v71-194-09", "194-07", "signes", "Des mailles brisées", "unique", 4,
+    "AVC à 35 ans et réseau violacé irrégulier des cuisses : quel signe cutané ?",
+    ["Livedo racemosa"],
+    ["Mailles ouvertes", "Syndrome de Sneddon"],
+    "Signe",
+    "Avec un AVC, il évoque le syndrome de Sneddon.",
+    ("Critères de Sydney 2006 · SAPL", "https://doi.org/10.1111/j.1538-7836.2006.01753.x"), saisie=unique("+Livedo racemosa", "Erythema ab igne", "Livedo réticulaire du froid", "Purpura rhumatoïde")))
+C(Carte("v71-194-10", "194-07", "seuils", "Un anticorps à titre suffisant", "unique", 5,
+    "IgG anticardiolipines à 25 unités après une phlébite : quel taux faudrait-il ?",
+    ["Plus de 40 unités"],
+    ["Contrôle à 12 semaines", "ELISA"],
+    "Taux",
+    "Le résultat doit être confirmé à 12 semaines.",
+    ("Critères de Sydney 2006 · SAPL", "https://doi.org/10.1111/j.1538-7836.2006.01753.x"), saisie=unique("+Plus de 40 unités", "Plus de 5 unités", "Plus de 10 unités", "Plus de 1 000 unités")))
+C(Carte("v71-194-11", "194-03", "medicaments", "La minocycline ou l’isoniazide", "unique", 4,
+    "Arthralgies et anti-histones sous isoniazide : quel profil de malade ?",
+    ["Âgé, sans atteinte rénale"],
+    ["Réversible à l’arrêt", "Anti-ADN absents"],
+    "Profil",
+    "Il guérit en arrêtant le médicament.",
+    ("HAS · PNDS lupus systémique", "https://www.has-sante.fr/jcms/c_2751893/fr/pnds-lupus-systemique"), saisie=unique("+Âgé, sans atteinte rénale", "Jeune femme, avec néphrite lupique", "Enfant, avec convulsions", "Femme enceinte, avec thromboses")))

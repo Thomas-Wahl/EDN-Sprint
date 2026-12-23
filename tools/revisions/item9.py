@@ -989,3 +989,17 @@ C(Carte("v71-009-02", "009-13", "sante-publique", "Qui peut aspirer", "unique", 
     "Professionnel",
     "Médecins et sages-femmes disposent d’une clause de conscience.",
     ("Code de la santé publique · Droits des malades (loi du 4 mars 2002), loi Claeys-Leonetti du 2 février 2016", "https://www.legifrance.gouv.fr"), saisie=unique("+Sage-femme", "Infirmier", "Pharmacien", "Kinésithérapeute")))
+C(Carte("v71-009-03", "009-03", "sante-publique", "Un blâme sans juge pénal", "unique", 3,
+    "Plainte d’un patient contre son généraliste libéral : qui prononce un blâme ?",
+    ["Chambre disciplinaire de l’Ordre"],
+    ["Première instance régionale", "Appel national"],
+    "Juridiction",
+    "Une conciliation est tentée avant de la saisir.",
+    ("Conseil national de l’Ordre des médecins · Code de déontologie médicale", "https://www.conseil-national.medecin.fr"), saisie=unique("+Chambre disciplinaire de l’Ordre", "Tribunal administratif du département", "Conseil de prud’hommes", "Agence régionale de santé")))
+C(Carte("v71-009-04", "009-03", "sante-publique", "Un code pour soigner", "unique", 2,
+    "Secret, probité, indépendance : que regroupe le texte qui les énonce ?",
+    ["Devoirs codifiés des médecins"],
+    ["Rédigé par l’Ordre", "Décret en Conseil d’État"],
+    "Contenu",
+    "Ces règles sont inscrites dans le Code de la santé publique.",
+    ("Conseil national de l’Ordre des médecins · Code de déontologie médicale", "https://www.conseil-national.medecin.fr"), saisie=unique("+Devoirs codifiés des médecins", "Usages locaux transmis oralement", "Droits des malades votés en 2002", "Peines prévues par la loi pénale")))

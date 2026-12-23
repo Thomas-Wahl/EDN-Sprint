@@ -611,3 +611,17 @@ C(Carte("v71-087-05", "087-03", "signes", "Où ça saigne", "unique", 4,
     "Région",
     "Cinq artères s’y rejoignent, juste derrière la narine.",
     ("SFORL 2016 · Recommandation pour la pratique clinique : prise en charge des épistaxis de l’adulte", "https://www.orlfrance.org"), saisie=unique("+Tache vasculaire", "Cornet supérieur", "Sinus sphénoïdal", "Cavum")))
+C(Carte("v71-087-06", "087-09", "etiologies", "Mouchoirs tachés", "unique", 2,
+    "Rhinite traitée chaque matin par un spray, mouchoirs rosés : quel médicament irrite la cloison ?",
+    ["Corticoïde nasal"],
+    ["Embout dirigé vers l’aile", "Sécheresse"],
+    "Médicament",
+    "Diriger l’embout vers l’extérieur limite le saignement.",
+    ("SFORL 2016 · Recommandation pour la pratique clinique : prise en charge des épistaxis de l’adulte", "https://www.orlfrance.org"), saisie=unique("+Corticoïde nasal", "Antihistaminique par voie orale", "Eau de mer", "Antileucotriène")))
+C(Carte("v71-087-07", "087-12", "seuils", "Retirer le tampon", "unique", 4,
+    "Ballonnet posé pour une épistaxis postérieure : quand l’ôter ?",
+    ["48 à 72 heures"],
+    ["Risque de nécrose", "Antibiotique souvent associé"],
+    "Durée",
+    "Au-delà, la muqueuse risque la nécrose.",
+    ("SFORL 2016 · Recommandation pour la pratique clinique : prise en charge des épistaxis de l’adulte", "https://www.orlfrance.org"), saisie=unique("+48 à 72 heures", "2 à 6 heures", "12 à 24 heures", "7 à 10 jours")))

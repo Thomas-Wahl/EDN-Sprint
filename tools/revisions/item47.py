@@ -1533,3 +1533,24 @@ C(Carte("v71-047-05", "047-21", "complications", "Vingt ans après", "unique", 3
     "Conséquence",
     "Une chirurgie correctrice peut la retarder.",
     ("SOFOP · Société française d’orthopédie pédiatrique", "https://www.sofop.org"), saisie=unique("+Coxarthrose précoce", "Algodystrophie", "Ostéoporose transitoire", "Scoliose dorsale évolutive")))
+C(Carte("v71-047-06", "047-28", "prises-en-charge", "Bassin déséquilibré", "unique", 4,
+    "Jambe droite plus courte de 2 cm : comment examiner correctement le dos debout ?",
+    ["Compenser par une cale"],
+    ["Épines iliaques à hauteur", "Fausse scoliose"],
+    "Technique",
+    "Une attitude scoliotique disparaît alors.",
+    ("SOFOP · Société française d’orthopédie pédiatrique", "https://www.sofop.org"), saisie=unique("+Compenser par une cale", "Fléchir le genou le plus long", "Porter un corset d’essai", "Allonger l’enfant sur le ventre")))
+C(Carte("v71-047-07", "047-28", "signes", "Regarder le dos en rasant", "unique", 1,
+    "Test d’Adams : quelle posture demander à l’enfant ?",
+    ["Penché en avant"],
+    ["Bras pendants", "Relief costal asymétrique"],
+    "Posture",
+    "La rotation des vertèbres fait saillir un côté.",
+    ("SOFOP · Société française d’orthopédie pédiatrique", "https://www.sofop.org"), saisie=unique("+Penché en avant", "Debout, les bras levés", "Allongé sur le ventre", "À genoux sur la table")))
+C(Carte("v71-047-08", "047-28", "scores", "La puberté accélère les courbures", "unique", 2,
+    "Scoliose de 11 ans : quelle cotation du développement pubertaire ?",
+    ["Tanner"],
+    ["De un à cinq", "Pic de croissance"],
+    "Cotation",
+    "Le risque culmine au début de la puberté.",
+    ("SOFOP · Société française d’orthopédie pédiatrique", "https://www.sofop.org"), saisie=unique("+Tanner", "Cobb", "Risser", "Greulich et Pyle")))

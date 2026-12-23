@@ -431,3 +431,17 @@ C(Carte("v70-145-06", "145-05", "methodologie", "Tests diagnostiques", "unique",
     "Seuil",
     "RV négatif : 0,11.",
     ("Santé publique France · Maladies à déclaration obligatoire", "https://www.santepubliquefrance.fr"), saisie=unique("+9", "0,9", "1", "81")))
+C(Carte("v71-145-01", "145-04", "seuils", "L’immunité de groupe", "unique", 4,
+    "Un cas en contamine quatre : quelle proportion immunisée arrête l’épidémie ?",
+    ["75 %"],
+    ["Calcul par 1 − 1/R0", "Efficacité supposée parfaite"],
+    "Proportion",
+    "Avec R0 à 15, il faudrait dépasser 90 %.",
+    ("CMIT · ECN Pilly, item 145 Surveillance des maladies infectieuses transmissibles", "https://www.infectiologie.com"), saisie=unique("+75 %", "25 %", "40 %", "95 %")))
+C(Carte("v71-145-02", "145-04", "methodologie", "Dessiner l’épidémie", "unique", 3,
+    "Investigation d’une TIAC : que trace-t-on pour voir le pic des malades ?",
+    ["Histogramme des cas"],
+    ["Date de début en abscisse", "Source commune ou propagée"],
+    "Graphique",
+    "Un pic unique évoque une source commune.",
+    ("CMIT · ECN Pilly, item 145 Surveillance des maladies infectieuses transmissibles", "https://www.infectiologie.com"), saisie=unique("+Histogramme des cas", "Courbe de survie de Kaplan-Meier", "Diagramme en secteurs", "Forest plot")))

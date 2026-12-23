@@ -313,3 +313,10 @@ C(Carte("v71-122-04", "122-03", "prises-en-charge", "Psychomotricité", "unique"
     "Métier",
     "Le psychomotricien travaille le schéma corporel, la coordination, le tonus et la relation.",
     ("Collège français des enseignants universitaires de médecine physique et de réadaptation · Référentiel, item 122", "https://www.cofemer.fr"), saisie=unique("+Psychomotricien", "Orthoptiste", "Orthophoniste", "Podologue")))
+C(Carte("v71-122-05", "122-09", "prises-en-charge", "Manger sans danger", "unique", 1,
+    "Toux à chaque gorgée après un infarctus cérébral : quel professionnel rééduque la déglutition ?",
+    ["Orthophoniste"],
+    ["Textures modifiées", "Bilan de déglutition"],
+    "Professionnel",
+    "Il rééduque aussi le langage.",
+    ("Collège français des enseignants universitaires de médecine physique et de réadaptation · Référentiel, item 122", "https://www.cofemer.fr"), saisie=unique("+Orthophoniste", "Ergothérapeute à domicile", "Diététicien", "Orthoptiste")))

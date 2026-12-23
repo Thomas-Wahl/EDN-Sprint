@@ -1185,3 +1185,17 @@ C(Carte("v71-110-15", "110-17", "signes", "Un réveil douloureux", "unique", 2,
     "Symptôme",
     "Elles cèdent en général dans la matinée.",
     ("SPLF · Recommandations pour la pratique clinique du SAHOS de l’adulte, 2010", "https://splf.fr"), saisie=unique("+Céphalées", "Vertiges", "Nausées", "Raideur articulaire")))
+C(Carte("v71-110-16", "110-03", "prises-en-charge", "Lumière bleue", "unique", 1,
+    "Insomnie d’endormissement d’un adolescent connecté : quel conseil pour le soir ?",
+    ["Les arrêter avant le coucher"],
+    ["Lumière bleue", "Téléphone hors de la chambre"],
+    "Conseil",
+    "La lumière bleue retarde la sécrétion de mélatonine.",
+    ("SFRMS · Société française de recherche et médecine du sommeil", "https://www.sfrms-sommeil.org"), saisie=unique("+Les arrêter avant le coucher", "Baisser seulement le son", "Changer la couleur de la coque", "Dormir avec la télévision")))
+C(Carte("v71-110-17", "110-03", "mecanismes", "Mélatonine retardée", "unique", 1,
+    "Quel objet du quotidien freine la mélatonine avec sa lumière bleue ?",
+    ["Écran"],
+    ["Téléphone", "Rétine"],
+    "Objet",
+    "Son usage au lit décale l’horloge interne.",
+    ("SFRMS · Société française de recherche et médecine du sommeil", "https://www.sfrms-sommeil.org"), saisie=unique("+Écran", "Radio-réveil éteint", "Livre en papier", "Bougie")))

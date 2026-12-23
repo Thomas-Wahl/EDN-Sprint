@@ -306,3 +306,10 @@ C(Carte("v71-367-02", "367-01", "sante-publique", "Perturbateur endocrinien", "u
     "Substance",
     "Interdit dans les biberons depuis 2010 et dans les contenants alimentaires en France depuis 2015.",
     ("Santé publique France · Pollution de l’air ambiant, impact sur la mortalité en France (2021)", "https://www.santepubliquefrance.fr"), saisie=unique("+Bisphénol A", "Benzène", "Dioxyde de titane", "Formaldéhyde")))
+C(Carte("v71-367-03", "367-04", "sante-publique", "Assez fines pour descendre", "unique", 3,
+    "Pic de pollution hivernal : quelles particules franchissent les bronchioles ?",
+    ["PM2,5"],
+    ["Diamètre en micromètres", "Chauffage au bois"],
+    "Particules",
+    "Les plus grosses restent dans le nez et les bronches.",
+    ("Collège des enseignants hospitalo-universitaires de médecine et santé au travail · Référentiel, item 367", "https://www.chu-rouen.fr/sfmt"), saisie=unique("+PM2,5", "PM10", "PM40", "PM100")))

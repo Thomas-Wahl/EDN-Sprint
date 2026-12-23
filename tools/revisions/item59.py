@@ -1284,3 +1284,38 @@ C(Carte("v71-059-21", "059-10", "sante-publique", "Vivre à la rue avec une mala
     "Structure",
     "Les lits halte soins santé sont pour les soins aigus.",
     ("Ministère de la Santé · Accès aux soins des personnes démunies", "https://sante.gouv.fr"), saisie=unique("+Lits d’accueil médicalisés", "Lits halte soins santé", "Centre d’hébergement d’urgence", "Pension de famille")))
+C(Carte("v71-059-22", "059-12", "seuils", "Sans enfant ni ressources", "unique", 2,
+    "Chômeur sans enfant : à partir de quel anniversaire peut-il demander le RSA ?",
+    ["25 ans"],
+    ["Versé par la CAF", "Résidence stable"],
+    "Âge",
+    "Les jeunes parents y ont accès plus tôt.",
+    ("Ministère de la Santé · Accès aux soins des personnes démunies", "https://sante.gouv.fr"), saisie=unique("+25 ans", "18 ans", "21 ans", "30 ans")))
+C(Carte("v71-059-23", "059-12", "seuils", "Une AAH sous condition", "unique", 4,
+    "Taux inférieur à 80 %, emploi très difficile à garder : quelle fourchette ouvre l’AAH ?",
+    ["50 à 79 %"],
+    ["Restriction substantielle et durable", "CDAPH"],
+    "Fourchette",
+    "Elle est attribuée pour une durée limitée.",
+    ("Ministère de la Santé · Accès aux soins des personnes démunies", "https://sante.gouv.fr"), saisie=unique("+50 à 79 %", "10 à 19 %", "20 à 49 %", "80 à 99 %")))
+C(Carte("v71-059-24", "059-12", "sante-publique", "Droit avant l’âge habituel", "unique", 3,
+    "Mère seule de 20 ans, sans ressources : qu’est-ce qui lui ouvre le RSA ?",
+    ["Enfant à charge ou à naître"],
+    ["CAF", "Majoration pour parent isolé"],
+    "Condition",
+    "Une grossesse déclarée suffit.",
+    ("Ministère de la Santé · Accès aux soins des personnes démunies", "https://sante.gouv.fr"), saisie=unique("+Enfant à charge ou à naître", "Inscription à l’université depuis un an", "Logement chez ses parents", "Contrat d’apprentissage signé")))
+C(Carte("v71-059-25", "059-08", "sante-publique", "Riches et pauvres", "unique", 3,
+    "Hommes, 5 % les plus riches contre 5 % les plus pauvres : quelle différence de longévité ?",
+    ["≈ 13 ans"],
+    ["Données de l’Insee", "Moins marqué chez les femmes"],
+    "Écart",
+    "L’écart est plus faible chez les femmes.",
+    ("Santé publique France · Inégalités sociales de santé", "https://www.santepubliquefrance.fr"), saisie=unique("+≈ 13 ans", "≈ 2 ans", "≈ 5 ans", "≈ 25 ans")))
+C(Carte("v71-059-26", "059-08", "sante-publique", "Le gradient social", "unique", 3,
+    "Gradient social de santé : quels éléments mesurent la position sociale ?",
+    ["Niveau de vie et diplôme"],
+    ["Catégorie socioprofessionnelle aussi", "Mortalité prématurée"],
+    "Indicateurs",
+    "Chaque marche sociale améliore l’état de santé.",
+    ("Santé publique France · Inégalités sociales de santé", "https://www.santepubliquefrance.fr"), saisie=unique("+Niveau de vie et diplôme", "Distance au CHU et climat", "Nombre de médecins du canton", "Taille et groupe sanguin")))

@@ -430,3 +430,17 @@ C(Carte("v71-054-08", "054-01", "signes", "Bassin qui penche", "unique", 4,
     "Marche",
     "Elle est dite « de canard » quand les deux côtés sont atteints.",
     ("SOFOP · Collège de chirurgie orthopédique pédiatrique, item 54 Boiterie chez l’enfant", "https://www.sofop.org"), saisie=unique("+Dandinante", "Talonnante", "Fauchante", "Ébrieuse")))
+C(Carte("v71-054-09", "054-05", "maladies", "Un petit garçon qui boite", "unique", 3,
+    "Écolier boiteux depuis un mois, noyau fémoral aplati et dense : quelle maladie ?",
+    ["Maladie de Legg-Perthes-Calvé"],
+    ["Abduction limitée", "Coquille d’œuf"],
+    "Maladie",
+    "C’est une nécrose du noyau fémoral.",
+    ("SOFOP · Collège de chirurgie orthopédique pédiatrique, item 54 Boiterie chez l’enfant", "https://www.sofop.org"), saisie=unique("+Maladie de Legg-Perthes-Calvé", "Épiphysiolyse fémorale supérieure", "Synovite aiguë transitoire", "Luxation congénitale")))
+C(Carte("v71-054-10", "054-05", "maladies", "Premiers pas, premier plâtre", "unique", 4,
+    "Fracture spiroïde fine « des premiers pas », souvent invisible : laquelle ?",
+    ["Fracture sous-périostée du tibia"],
+    ["Marche refusée", "Cliché à dix jours"],
+    "Fracture",
+    "Un cliché à dix jours montre l’apposition osseuse.",
+    ("SOFOP · Collège de chirurgie orthopédique pédiatrique, item 54 Boiterie chez l’enfant", "https://www.sofop.org"), saisie=unique("+Fracture sous-périostée du tibia", "Fracture de la diaphyse fémorale", "Fracture du calcanéus", "Arrachement du trochanter")))

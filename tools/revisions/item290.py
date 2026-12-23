@@ -1294,3 +1294,10 @@ C(Carte("v71-290-21", "290-24", "sante-publique", "Mammographie organisée", "un
     "Rythme",
     "Le test immunologique colorectal suit le même rythme.",
     ("OMS · Principes et pratique du dépistage (Wilson et Jungner, 1968)", "https://www.who.int"), saisie=unique("+Tous les 2 ans", "Tous les ans", "Tous les 4 ans", "Tous les 6 mois")))
+C(Carte("v71-290-22", "290-08", "sante-publique", "Un pronostic sombre", "unique", 3,
+    "Cancer bronchique, tous stades confondus : quelle part des malades vit cinq ans après ?",
+    ["Environ 20 %"],
+    ["Découverte tardive", "Mieux chez la femme"],
+    "Proportion",
+    "Les formes opérées font beaucoup mieux.",
+    ("INCa · Panorama des cancers en France (2024)", "https://www.e-cancer.fr"), saisie=unique("+Environ 20 %", "Environ 1 %", "Environ 50 %", "Environ 85 %")))

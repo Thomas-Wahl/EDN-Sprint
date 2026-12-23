@@ -1543,3 +1543,24 @@ C(Carte("v71-162-14", "162-04", "sante-publique", "Ordonnance pour l’autre", "
     "Voie",
     "Une information écrite accompagne les comprimés.",
     ("HAS-CNS · Recommandations de prise en charge des IST (2024)", "https://www.has-sante.fr"), saisie=unique("+Remis par le patient", "Envoyés par la mairie", "Achetés sans ordonnance", "Livrés par l’hôpital")))
+C(Carte("v71-162-15", "162-20", "medicaments", "Pus au réveil", "unique", 2,
+    "Écoulement jaune du méat, diplocoques intracellulaires à Gram négatif : que prescrire ?",
+    ["Ceftriaxone 1 g dose unique"],
+    ["Doxycycline associée", "Voie intramusculaire"],
+    "Traitement",
+    "On y ajoute la doxycycline si Chlamydia n’est pas exclu.",
+    ("HAS-CNS · Recommandations de prise en charge des IST (2024)", "https://www.has-sante.fr"), saisie=unique("+Ceftriaxone 1 g dose unique", "Azithromycine 1 g en monothérapie", "Ciprofloxacine 500 mg dose unique", "Benzathine pénicilline en trois injections")))
+C(Carte("v71-162-16", "162-20", "medicaments", "Enceinte et infectée", "unique", 3,
+    "TAAN positif à Chlamydia à 14 SA : quel antibiotique remplace la doxycycline ?",
+    ["Azithromycine"],
+    ["Prise unique", "Partenaire traité"],
+    "Antibiotique",
+    "La doxycycline est évitée aux 2e et 3e trimestres.",
+    ("HAS-CNS · Recommandations de prise en charge des IST (2024)", "https://www.has-sante.fr"), saisie=unique("+Azithromycine", "Ofloxacine pendant sept jours", "Minocycline", "Métronidazole")))
+C(Carte("v71-162-17", "162-20", "medicaments", "Une seule piqûre", "unique", 2,
+    "Chancre indolore, TPHA et VDRL positifs : quel traitement ?",
+    ["Benzathine benzylpénicilline IM unique"],
+    ["2,4 millions d’unités", "Contrôle du VDRL"],
+    "Traitement",
+    "La forme tardive en demande trois.",
+    ("HAS-CNS · Recommandations de prise en charge des IST (2024)", "https://www.has-sante.fr"), saisie=unique("+Benzathine benzylpénicilline IM unique", "Pénicilline G intraveineuse pendant 14 jours", "Aciclovir par voie orale", "Trois injections hebdomadaires")))
