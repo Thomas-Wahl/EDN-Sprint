@@ -642,3 +642,10 @@ C(Carte("v71-250-09", "250-05", "medicaments", "Enrichir l’assiette", "unique"
     "Mesure",
     "Puis compléments oraux, puis sonde si l’objectif n’est pas atteint.",
     ("HAS-FFN 2019 · Diagnostic de la dénutrition de l’enfant et de l’adulte", "https://www.has-sante.fr"), saisie=unique("+Repas enrichis", "Nutrition parentérale", "Gastrostomie", "Vitamines seules")))
+C(Carte("v71-250-10", "250-05", "prises-en-charge", "Avant les compléments", "unique", 4,
+    "Dénutrition de l’enfant : quelle mesure précède les compléments oraux ?",
+    ["Repas enrichis"],
+    ["Beurre, crème, œuf", "Fractionner la journée"],
+    "Mesure",
+    "On augmente les calories sans augmenter le volume.",
+    ("HAS-FFN 2019 · Diagnostic de la dénutrition de l’enfant et de l’adulte", "https://www.has-sante.fr"), saisie=unique("+Repas enrichis", "Sonde gastrique", "Nutrition parentérale", "Régime sans sel")))

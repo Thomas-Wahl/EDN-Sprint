@@ -1629,3 +1629,17 @@ C(Carte("v71-348-24", "348-16", "prises-en-charge", "Deux boucles", "unique", 3,
     "Siège",
     "Elle peut donner des envies pressantes et un peu de sang.",
     ("Collège universitaire des enseignants de néphrologie", "https://cuen.fr"), saisie=unique("+Rein et vessie", "Vessie et urètre", "Rein et peau", "Côlon et uretère")))
+C(Carte("v71-348-25", "348-21", "maladies", "Trois mois d’anomalie", "unique", 3,
+    "Quelle maladie se définit par trois mois d’anomalie du rein ?",
+    ["Maladie rénale chronique"],
+    ["DFG sous 60 ou albuminurie", "Suivi annuel"],
+    "Maladie",
+    "Une agression aiguë, même guérie, en augmente le risque.",
+    ("KDIGO · Acute Kidney Injury (2012)", "https://kdigo.org/guidelines/acute-kidney-injury/"), saisie=unique("+Maladie rénale chronique", "Glomérulonéphrite rapidement progressive", "Nécrose tubulaire aiguë", "Colique néphrétique")))
+C(Carte("v71-348-26", "348-21", "medicaments", "Rein à ménager", "unique", 3,
+    "Quels antalgiques réduisent la perfusion du glomérule ?",
+    ["AINS"],
+    ["Dilatation de l’artériole afférente bloquée", "Diurétique et IEC associés"],
+    "Classe",
+    "L’éducation du patient après une IRA commence par eux.",
+    ("KDIGO · Acute Kidney Injury (2012)", "https://kdigo.org/guidelines/acute-kidney-injury/"), saisie=unique("+AINS", "Paracétamol", "Morphine", "Triptans")))

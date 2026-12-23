@@ -793,3 +793,17 @@ C(Carte("v71-078-11", "078-16", "imagerie", "Cœur et méthadone", "unique", 5,
     "Examen",
     "La buprénorphine allonge peu cet intervalle.",
     ("HAS · Stratégies thérapeutiques pour les personnes dépendantes des opiacés : place des traitements de substitution (2004)", "https://www.has-sante.fr"), saisie=unique("+ECG", "EEG", "Spirométrie", "Échographie du foie")))
+C(Carte("v71-078-12", "078-18", "imagerie", "QT sous méthadone", "unique", 4,
+    "Quel examen mesure l’allongement du QT ?",
+    ["Électrocardiogramme"],
+    ["Avant et pendant le traitement", "Kaliémie associée"],
+    "Examen",
+    "Au-delà de 500 ms, le risque de torsade de pointes est élevé.",
+    ("HAS · Stratégies thérapeutiques pour les personnes dépendantes des opiacés : place des traitements de substitution (2004)", "https://www.has-sante.fr"), saisie=unique("+Électrocardiogramme", "Échocardiographie", "Holter tensionnel", "Électroencéphalogramme")))
+C(Carte("v71-078-13", "078-16", "biologie", "Trois médicaments, un tracé", "unique", 5,
+    "Que prolongent hydroxyzine, citalopram et méthadone ?",
+    ["Intervalle QT"],
+    ["Torsade de pointes", "Kaliémie à corriger"],
+    "Paramètre",
+    "On évite d’associer deux médicaments de cette liste.",
+    ("HAS · Stratégies thérapeutiques pour les personnes dépendantes des opiacés : place des traitements de substitution (2004)", "https://www.has-sante.fr"), saisie=unique("+Intervalle QT", "Intervalle PR", "Segment ST", "Onde P")))

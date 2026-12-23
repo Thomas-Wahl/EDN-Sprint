@@ -777,3 +777,10 @@ C(Carte("v71-111-07", "111-09", "medicaments", "Ordonnance limitée", "unique", 
     "Durée",
     "Le carnet-patiente est présenté au pharmacien.",
     ("ANSM · Isotrétinoïne orale : conditions de prescription et de délivrance", "https://ansm.sante.fr"), saisie=unique("+1 mois", "3 jours", "6 mois", "1 an")))
+C(Carte("v71-111-08", "111-03", "maladies", "Ongles et boutons", "unique", 4,
+    "Quelle acné traite-t-on aussi par un soutien psychologique ?",
+    ["Acné excoriée"],
+    ["Femme jeune", "Peu de comédons"],
+    "Forme",
+    "Le geste de gratter entretient les lésions plus que l’acné elle-même.",
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Dermatologie, item 111 Dermatoses faciales", "https://www.sfdermato.org"), saisie=unique("+Acné excoriée", "Acné néonatale", "Acné conglobata", "Acné chimique")))

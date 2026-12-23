@@ -848,3 +848,17 @@ C(Carte("v71-013-03", "013-05", "signes", "Bords nets", "unique", 4,
     "Instrument",
     "Une plaie contuse a des bords irréguliers et des ponts.",
     ("Collège des enseignants de médecine légale · Référentiel, item 13", "https://www.sfmlegale.fr"), saisie=unique("+Instrument tranchant", "Instrument contondant", "Morsure", "Corde")))
+C(Carte("v71-013-04", "013-02", "sante-publique", "Causes de mort", "unique", 6,
+    "Où le médecin inscrit-il la cause de la mort ?",
+    ["Volet médical"],
+    ["Cacheté ou électronique", "Sans le nom du défunt"],
+    "Partie",
+    "Le CépiDc code les causes de décès à partir de ce document.",
+    ("Conseil national de l’Ordre des médecins · Certificats médicaux, article R4127-76 du CSP", "https://www.conseil-national.medecin.fr"), saisie=unique("+Volet médical", "Volet administratif", "Fiche familiale", "Acte notarié")))
+C(Carte("v71-013-05", "013-02", "sante-publique", "Licence d’un mineur", "unique", 6,
+    "Qu’est-ce qui remplace la visite pour inscrire un enfant au judo ou au tennis ?",
+    ["Questionnaire de santé"],
+    ["Une réponse positive mène au médecin", "Sports à contraintes exclus"],
+    "Document",
+    "Un certificat reste exigé si une réponse est positive.",
+    ("Conseil national de l’Ordre des médecins · Certificats médicaux, article R4127-76 du CSP", "https://www.conseil-national.medecin.fr"), saisie=unique("+Questionnaire de santé", "Certificat d’aptitude", "Carnet de vaccination", "Ordonnance")))

@@ -643,3 +643,10 @@ C(Carte("v71-207-02", "207-11", "imagerie", "Voile sur la radio", "unique", 4,
     "Organe",
     "Il fond lors d’un stress ou sous corticoïdes, puis regrossit.",
     ("Société francophone d’imagerie pédiatrique et prénatale · Radiographie thoracique de l’enfant", "https://www.sfip-radiopediatrie.org"), saisie=unique("+Thymus", "Cœur", "Thyroïde", "Œsophage")))
+C(Carte("v71-207-03", "207-11", "imagerie", "Masse entre les poumons", "unique", 4,
+    "Quel examen précise les rapports d’une masse du médiastin avec les vaisseaux ?",
+    ["Scanner thoracique injecté"],
+    ["Avant toute biopsie", "Loge antérieure, moyenne ou postérieure"],
+    "Examen",
+    "Il situe la masse et oriente vers son origine.",
+    ("Société francophone d’imagerie pédiatrique et prénatale · Radiographie thoracique de l’enfant", "https://www.sfip-radiopediatrie.org"), saisie=unique("+Scanner thoracique injecté", "Radiographie de profil", "Échographie cervicale", "Fibroscopie")))

@@ -418,3 +418,10 @@ C(Carte("v70-153-14", "153-04", "signes", "Prothèse valvulaire", "unique", 7,
     "Sémiologie",
     "Pas d’antibiotique à l’aveugle.",
     ("ESC 2023 · Delgado V et al. Guidelines for the management of endocarditis. Eur Heart J 2023;44:3948-4042", "https://doi.org/10.1093/eurheartj/ehad193"), saisie=unique("+Au moindre frisson", "Une fois par mois", "Le soir seulement", "Chaque matin à jeun")))
+C(Carte("v71-153-01", "153-05", "complications", "Warfarine en début de grossesse", "unique", 7,
+    "Warfarine entre 6 et 12 SA : quel risque pour l’enfant ?",
+    ["Embryopathie"],
+    ["Nez hypoplasique", "Épiphyses ponctuées"],
+    "Risque",
+    "Un relais par héparine se discute avant la sixième semaine.",
+    ("ESC/EACTS 2021 · Vahanian A et al. Guidelines for the management of valvular heart disease. Eur Heart J 2022;43:561-632", "https://doi.org/10.1093/eurheartj/ehab395"), saisie=unique("+Embryopathie", "Macrosomie", "Trisomie", "Prématurité")))

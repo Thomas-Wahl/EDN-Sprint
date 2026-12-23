@@ -1399,3 +1399,24 @@ C(Carte("v71-004-10", "004-11", "prises-en-charge", "Laver avant de désinfecter
     "Étape",
     "Les souillures inactivent l’antiseptique.",
     ("SF2H 2017 · Actualisation des précautions standard", "https://www.sf2h.net"), saisie=unique("+Détersion", "Suture", "Séchage", "Cautérisation")))
+C(Carte("v71-004-11", "004-19", "sante-publique", "Charte de l’environnement", "unique", 6,
+    "Quel principe la Charte de l’environnement a-t-elle inscrit dans la Constitution en 2005 ?",
+    ["Principe de précaution"],
+    ["Dommage grave et irréversible", "Incertitude scientifique"],
+    "Principe",
+    "Son article 5 oblige les autorités à évaluer les risques.",
+    ("HAS · Qualité et sécurité des soins", "https://www.has-sante.fr"), saisie=unique("+Principe de précaution", "Principe de laïcité", "Principe de subsidiarité", "Principe d’indivisibilité")))
+C(Carte("v71-004-12", "004-45", "prises-en-charge", "Avant et après le contact", "unique", 2,
+    "Quel geste encadre chaque contact avec un patient ?",
+    ["Friction hydro-alcoolique"],
+    ["Mains sèches sans bijou", "Trente secondes"],
+    "Geste",
+    "Le savon reste nécessaire si les mains sont souillées ou contre C. difficile.",
+    ("SF2H 2017 · Actualisation des précautions standard", "https://www.sf2h.net"), saisie=unique("+Friction hydro-alcoolique", "Port de gants", "Port de masque", "Lavage chirurgical")))
+C(Carte("v71-004-13", "004-45", "mecanismes", "Germe qui voyage", "unique", 4,
+    "Comment nomme-t-on le passage d’un germe d’un patient à l’autre ?",
+    ["Transmission croisée"],
+    ["Mains du soignant", "Précautions contact"],
+    "Nom",
+    "Les mains en sont le principal vecteur.",
+    ("SF2H 2017 · Actualisation des précautions standard", "https://www.sf2h.net"), saisie=unique("+Transmission croisée", "Colonisation endogène", "Résistance acquise", "Translocation")))

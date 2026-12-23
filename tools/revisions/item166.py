@@ -683,3 +683,10 @@ C(Carte("v70-166-09", "166-02", "sante-publique", "Grippe", "unique", 7,
     "Santé publique",
     "Vaccin dès octobre.",
     ("Santé publique France · Surveillance de la grippe (réseau Sentinelles, CNR virus des infections respiratoires)", "https://www.santepubliquefrance.fr"), saisie=unique("+Décembre à mars", "Un seul mois, mai", "Avril à juin", "Toute l’année")))
+C(Carte("v71-166-01", "166-04", "signes", "Infection de l’aîné", "unique", 3,
+    "Quel signe neurologique révèle souvent une infection après 80 ans ?",
+    ["Confusion"],
+    ["Début brutal", "Fièvre parfois absente"],
+    "Signe",
+    "La grippe peut se présenter ainsi, sans toux ni courbatures.",
+    ("CMIT · ECN.Pilly, item 166 Grippe", "https://www.infectiologie.com"), saisie=unique("+Confusion", "Aphasie", "Convulsion", "Paralysie faciale")))

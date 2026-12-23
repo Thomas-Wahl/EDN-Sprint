@@ -300,3 +300,17 @@ C(Carte("v71-174-11", "174-03", "germes", "Ver et corticoïdes", "unique", 6,
     "Ver",
     "Une infestation peut durer des décennies.",
     ("HAS · Rendez-vous santé des personnes migrantes primo-arrivantes (2024) ; SPILF-HCSP · Bilan de santé des migrants (2015)", "https://www.has-sante.fr"), saisie=unique("+Anguillule", "Oxyure", "Ténia", "Ascaris")))
+C(Carte("v71-174-12", "174-03", "complications", "Avant les corticoïdes", "unique", 5,
+    "Quelle complication l’ivermectine prévient-elle avant une corticothérapie ?",
+    ["Anguillulose maligne"],
+    ["Antilles, Réunion, Afrique", "Éosinophiles élevés"],
+    "Complication",
+    "Les larves se disséminent et entraînent des bactéries dans le sang.",
+    ("HAS · Rendez-vous santé des personnes migrantes primo-arrivantes (2024) ; SPILF-HCSP · Bilan de santé des migrants (2015)", "https://www.has-sante.fr"), saisie=unique("+Anguillulose maligne", "Paludisme grave", "Bilharziose", "Amibiase hépatique")))
+C(Carte("v71-174-13", "174-03", "biologie", "Parasite dans l’hématie", "unique", 2,
+    "Quel examen montre Plasmodium dans les globules rouges ?",
+    ["Frottis-goutte épaisse"],
+    ["Résultat en deux heures", "Parasitémie en %"],
+    "Examen",
+    "À répéter 12 à 24 heures plus tard s’il est négatif.",
+    ("HAS · Rendez-vous santé des personnes migrantes primo-arrivantes (2024) ; SPILF-HCSP · Bilan de santé des migrants (2015)", "https://www.has-sante.fr"), saisie=unique("+Frottis-goutte épaisse", "Coproculture", "ECBU", "Intradermoréaction")))

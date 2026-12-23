@@ -1065,3 +1065,10 @@ C(Carte("v71-012-12", "012-07", "medicaments", "Foie et agression", "unique", 5,
     "Hépatite",
     "Aucun vaccin ni prophylaxie n’existe contre le virus C.",
     ("HAS · Repérage des femmes victimes de violences au sein du couple (2019)", "https://www.has-sante.fr"), saisie=unique("+Hépatite B", "Hépatite A", "Hépatite E", "Hépatite D seule")))
+C(Carte("v71-012-13", "012-01", "sante-publique", "Cour criminelle", "unique", 4,
+    "Quelle catégorie d’infraction juge une cour criminelle départementale ?",
+    ["Crime"],
+    ["Quinze ans de réclusion", "Instruction obligatoire"],
+    "Catégorie",
+    "Le viol en est l’exemple le plus fréquent.",
+    ("Légifrance · Code pénal, articles 222-22 à 222-33 et 226-14", "https://www.legifrance.gouv.fr"), saisie=unique("+Crime", "Délit", "Contravention", "Faute disciplinaire")))

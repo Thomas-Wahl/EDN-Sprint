@@ -541,3 +541,10 @@ C(Carte("v71-193-04", "193-08", "imagerie", "Bonne lésion", "unique", 7,
     "Ancienneté",
     "Après deux jours, les immunoglobulines disparaissent et l’image devient banale.",
     ("Collège des enseignants de médecine interne (CEMI) · Référentiel, item 193 Vascularites systémiques", "https://www.snfmi.org"), saisie=unique("+Moins de 48 heures", "Plus d’une semaine", "Plus d’un mois", "Cicatricielle")))
+C(Carte("v71-193-05", "193-04", "complications", "Orteils bleus", "unique", 6,
+    "Quelle complication donne des orteils bleus après un cathétérisme artériel ?",
+    ["Embolies de cholestérol"],
+    ["Pouls conservés", "Insuffisance rénale progressive"],
+    "Complication",
+    "Des cristaux se détachent des plaques de l’aorte.",
+    ("Collège des enseignants de médecine interne (CEMI) · Référentiel, item 193 Vascularites systémiques", "https://www.snfmi.org"), saisie=unique("+Embolies de cholestérol", "Phlébite", "Engelures", "Érythermalgie")))

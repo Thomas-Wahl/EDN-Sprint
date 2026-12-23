@@ -555,3 +555,10 @@ C(Carte("v71-109-01", "109-06", "signes", "Pas de départ", "unique", 6,
     "Région",
     "Couché, le patient pédale normalement.",
     ("Collège des enseignants de neurologie · Référentiel, item 109 Troubles de la marche et de l’équilibre", "https://www.cen-neurologie.fr"), saisie=unique("+Lobes frontaux", "Lobe occipital", "Bulbe olfactif", "Hippocampe")))
+C(Carte("v71-109-02", "109-06", "signes", "Frontal et marche", "unique", 7,
+    "Quel trouble extrême de la marche donne une atteinte bifrontale ?",
+    ["Astasie-abasie"],
+    ["Force normale au lit", "Rétropulsion"],
+    "Trouble",
+    "Hydrocéphalie et lacunes multiples en sont des causes.",
+    ("Collège des enseignants de neurologie · Référentiel, item 109 Troubles de la marche et de l’équilibre", "https://www.cen-neurologie.fr"), saisie=unique("+Astasie-abasie", "Steppage", "Démarche en canard", "Fauchage")))

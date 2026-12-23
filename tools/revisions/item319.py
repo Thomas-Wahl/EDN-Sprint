@@ -681,3 +681,10 @@ C(Carte("v71-319-02", "319-04", "maladies", "Lymphome du sida", "unique", 6,
     "Tumeur",
     "Le traitement d’épreuve de la toxoplasmose reste d’abord la règle.",
     ("Collège français des enseignants d’hématologie · Référentiel, item 319", "https://www.sfh.hematologie.net"), saisie=unique("+Lymphome primitif", "Méningiome", "Neurinome", "Adénome")))
+C(Carte("v71-319-03", "319-05", "maladies", "Granulomes sans nécrose", "unique", 4,
+    "Quelle granulomatose donne adénopathies hilaires et érythème noueux ?",
+    ["Sarcoïdose"],
+    ["Granulome sans nécrose", "Fixe au TEP"],
+    "Maladie",
+    "Elle peut simuler un lymphome à l’imagerie métabolique.",
+    ("Cheson et al. · Classification de Lugano, J Clin Oncol 2014", "https://doi.org/10.1200/JCO.2013.54.8800"), saisie=unique("+Sarcoïdose", "Tuberculose", "Maladie de Crohn", "Bérylliose")))

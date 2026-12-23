@@ -530,3 +530,10 @@ C(Carte("v70-096-12", "096-10", "etiologies", "Neuropathies", "unique", 7,
     "Génétique",
     "Duplication : Charcot-Marie-Tooth 1A.",
     ("Collège des enseignants de neurologie · Référentiel, item 96 Neuropathies périphériques", "https://www.cen-neurologie.fr"), saisie=unique("+PMP22", "SMN1", "DMPK", "HTT")))
+C(Carte("v71-096-01", "096-03", "etiologies", "Nerfs touchés un à un", "unique", 6,
+    "Quel groupe de maladies donne une mononeuropathie multiple ?",
+    ["Vascularites"],
+    ["Asymétrique", "Douleurs brutales"],
+    "Groupe",
+    "Chaque nerf souffre d’ischémie à son tour.",
+    ("Collège des enseignants de neurologie · Référentiel, item 96 Neuropathies périphériques", "https://www.cen-neurologie.fr"), saisie=unique("+Vascularites", "Myopathies", "Carences vitaminiques", "Dystrophies")))

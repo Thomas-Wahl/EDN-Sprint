@@ -742,3 +742,10 @@ C(Carte("v70-294-16", "294-17", "signes", "Immunothérapie", "unique", 7,
     "Pharmacologie",
     "Lévothyroxine, poursuite possible.",
     ("Collège national des enseignants de cancérologie (CNEC) · Référentiel de cancérologie, item 294 Traitement des cancers", "https://www.sfcancer.org"), saisie=unique("+Dysthyroïdie", "Diabète insipide", "Cushing", "Phéochromocytome")))
+C(Carte("v71-294-01", "294-16", "imagerie", "Os sous hormonothérapie", "unique", 4,
+    "Quel examen suit la perte osseuse sous hormonothérapie de prostate ?",
+    ["Ostéodensitométrie"],
+    ["Avant puis tous les deux ans", "Vitamine D"],
+    "Examen",
+    "Privation d’androgènes et anti-aromatases fragilisent l’os de la même façon.",
+    ("Collège national des enseignants de cancérologie (CNEC) · Référentiel de cancérologie, item 294 Traitement des cancers", "https://www.sfcancer.org"), saisie=unique("+Ostéodensitométrie", "Scintigraphie", "Radiographie du crâne", "IRM du rachis")))

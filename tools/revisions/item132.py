@@ -1121,3 +1121,10 @@ C(Carte("v71-132-07", "132-14", "signes", "Fonctions de chef", "unique", 4,
     "Fonctions",
     "Comportement et planification changent avant la mémoire.",
     ("HAS · Maladie d’Alzheimer et maladies apparentées : diagnostic et prise en charge (2011)", "https://www.has-sante.fr"), saisie=unique("+Fonctions exécutives", "Fonctions visuospatiales", "Mémoire épisodique", "Praxies")))
+C(Carte("v71-132-08", "132-06", "signes", "Nuits du parkinsonien", "unique", 5,
+    "Trouble du comportement en sommeil paradoxal : que décrit le conjoint ?",
+    ["Rêves agités"],
+    ["Coups et cris endormi", "Précède parfois la maladie de Lewy"],
+    "Plainte",
+    "Le tonus musculaire persiste pendant que le patient rêve.",
+    ("Consensus DLB 2017 · McKeith", "https://doi.org/10.1212/WNL.0000000000004058"), saisie=unique("+Rêves agités", "Ronflements", "Réveils à 3 heures", "Impatiences des jambes")))

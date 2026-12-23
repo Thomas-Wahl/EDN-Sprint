@@ -731,3 +731,10 @@ C(Carte("v71-259-02", "259-01", "maladies", "Protéinurie du debout", "unique", 
     "Nom",
     "Elle s’efface après 20 ans. On compare urines du lever et du soir.",
     ("Collège universitaire des enseignants de néphrologie (CUEN) · Item 259", "https://www.cuen.fr"), saisie=unique("+Orthostatique", "Glomérulaire", "Tubulaire", "De surcharge")))
+C(Carte("v71-259-03", "259-01", "biologie", "Fuite du néphrotique", "unique", 3,
+    "Quelle protéine du plasma fuit surtout dans un syndrome néphrotique ?",
+    ["Albumine"],
+    ["Œdèmes", "Barrière glomérulaire perméable"],
+    "Protéine",
+    "Son taux sanguin tombe sous 30 g/L.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Item 259", "https://www.cuen.fr"), saisie=unique("+Albumine", "Hémoglobine", "Myoglobine", "Collagène")))

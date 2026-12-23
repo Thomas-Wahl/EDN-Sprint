@@ -1287,3 +1287,10 @@ C(Carte("v71-290-20", "290-13", "mecanismes", "Réparation défaillante", "uniqu
     "Fonction",
     "BRCA1 et BRCA2 réparent, eux, les cassures double brin.",
     ("INCa · Panorama des cancers en France (2024)", "https://www.e-cancer.fr"), saisie=unique("+Réparation des mésappariements", "Synthèse du collagène", "Transport du fer", "Réparation des cassures double brin")))
+C(Carte("v71-290-21", "290-24", "sante-publique", "Mammographie organisée", "unique", 3,
+    "À quelle fréquence une femme de 60 ans est-elle invitée pour ses seins ?",
+    ["Tous les 2 ans"],
+    ["De 50 à 74 ans", "Double lecture"],
+    "Rythme",
+    "Le test immunologique colorectal suit le même rythme.",
+    ("OMS · Principes et pratique du dépistage (Wilson et Jungner, 1968)", "https://www.who.int"), saisie=unique("+Tous les 2 ans", "Tous les ans", "Tous les 4 ans", "Tous les 6 mois")))

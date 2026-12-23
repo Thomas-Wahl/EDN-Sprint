@@ -1124,3 +1124,10 @@ C(Carte("v71-084-09", "084-06", "sante-publique", "Peau noire et glaucome", "uni
     "Origine",
     "Antécédents familiaux et myopie forte sont les autres facteurs.",
     ("European Glaucoma Society · Terminology and Guidelines (5e éd., 2020)", "https://doi.org/10.1136/bjophthalmol-2021-egsguidelines"), saisie=unique("+Mélanoderme", "Peau rousse", "Peau très claire", "Vitiligo")))
+C(Carte("v71-084-10", "084-06", "signes", "Bâtonnets qui meurent", "unique", 6,
+    "Rétinite pigmentaire évoluée : que devient la vision ?",
+    ["Champ visuel tubulaire"],
+    ["Cécité nocturne d’abord", "Acuité centrale préservée"],
+    "Vision",
+    "Le glaucome terminal laisse la même vision en canon de fusil.",
+    ("European Glaucoma Society · Terminology and Guidelines (5e éd., 2020)", "https://doi.org/10.1136/bjophthalmol-2021-egsguidelines"), saisie=unique("+Champ visuel tubulaire", "Scotome central", "Hémianopsie", "Métamorphopsies")))

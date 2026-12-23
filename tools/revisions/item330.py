@@ -1463,3 +1463,31 @@ C(Carte("v71-330-22", "330-09", "medicaments", "Mélange dangereux", "unique", 3
     "Danger",
     "L’alcool s’y ajoute souvent dans les surdoses mortelles.",
     ("HAS · Fiches bon usage du médicament", "https://www.has-sante.fr"), saisie=unique("+Dépression respiratoire", "Hypertension", "Hypothermie maligne", "Diarrhée")))
+C(Carte("v71-330-23", "330-16", "complications", "Tramadol en excès", "unique", 5,
+    "Surdosage en tramadol : quel risque neurologique redouter ?",
+    ["Convulsions"],
+    ["Seuil épileptogène abaissé", "Antidépresseurs associés"],
+    "Risque",
+    "Le néfopam partage ce risque.",
+    ("ANSM · Bon usage des médicaments", "https://ansm.sante.fr"), saisie=unique("+Convulsions", "Paraplégie", "Neuropathie", "Surdité")))
+C(Carte("v71-330-24", "330-16", "complications", "Vessie sous morphine", "unique", 4,
+    "Quel effet partagent morphine et néfopam sur la vessie ?",
+    ["Rétention d’urine"],
+    ["Homme âgé", "Globe à chercher si agitation"],
+    "Effet",
+    "Une prostate volumineuse augmente ce risque.",
+    ("ANSM · Bon usage des médicaments", "https://ansm.sante.fr"), saisie=unique("+Rétention d’urine", "Incontinence", "Hématurie", "Cystite")))
+C(Carte("v71-330-25", "330-14", "medicaments", "Lente et rapides", "unique", 3,
+    "Quel schéma associe insuline lente et rapides aux repas ?",
+    ["Basal-bolus"],
+    ["Une lente, trois rapides", "Calcul des glucides"],
+    "Schéma",
+    "Il imite la sécrétion continue et les pics du pancréas.",
+    ("HAS · Fiches bon usage du médicament", "https://www.has-sante.fr"), saisie=unique("+Basal-bolus", "Prémélange", "Lente seule", "Correction à la demande")))
+C(Carte("v71-330-26", "330-14", "prises-en-charge", "Quinze grammes", "unique", 3,
+    "Hypoglycémie d’un patient conscient : quel traitement ?",
+    ["Resucrage oral"],
+    ["15 g de sucre", "Contrôle après 15 minutes"],
+    "Traitement",
+    "Trois morceaux de sucre ou un petit jus de fruits suffisent.",
+    ("HAS · Fiches bon usage du médicament", "https://www.has-sante.fr"), saisie=unique("+Resucrage oral", "Glucagon intramusculaire", "G30 intraveineux", "Dose d’insuline réduite")))

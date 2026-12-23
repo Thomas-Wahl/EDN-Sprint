@@ -1377,3 +1377,31 @@ C(Carte("v71-101-21", "101-09", "complications", "Sourire qui ferme l’œil", "
     "Nom",
     "Ne pas stimuler électriquement le visage : cela favorise ces mouvements.",
     ("Collège français d’ORL · Paralysie faciale", "https://www.orlfrance.org"), saisie=unique("+Syncinésie", "Fasciculation", "Hémispasme essentiel", "Myokymie")))
+C(Carte("v71-101-22", "101-10", "mecanismes", "Voyage du VII", "unique", 6,
+    "Quel trajet anatomique suit le nerf facial ?",
+    ["Du tronc à la parotide"],
+    ["Traverse le rocher", "Sort au trou stylo-mastoïdien"],
+    "Trajet",
+    "Une lésion à n’importe quel étage paralyse la moitié du visage.",
+    ("Collège français d’ORL · Paralysie faciale", "https://www.orlfrance.org"), saisie=unique("+Du tronc à la parotide", "De la moelle au cou", "Du thalamus à l’œil", "Du bulbe à la langue")))
+C(Carte("v71-101-23", "101-04", "signes", "Sourire sur commande", "unique", 6,
+    "Dissociation automatico-volontaire : quelle paralysie évoque-t-elle ?",
+    ["Paralysie faciale centrale"],
+    ["Front épargné", "Hémiplégie associée"],
+    "Paralysie",
+    "Le sourire spontané est conservé, le sourire demandé est asymétrique.",
+    ("Collège des enseignants de neurologie · Paralysie faciale", "https://www.cen-neurologie.fr"), saisie=unique("+Paralysie faciale centrale", "Paralysie du trijumeau", "Myasthénie", "Spasme de l’hémiface")))
+C(Carte("v71-101-24", "101-14", "mecanismes", "Larmes et VII", "unique", 7,
+    "Quel rameau du nerf facial commande la sécrétion des larmes ?",
+    ["Grand nerf pétreux"],
+    ["Naît au ganglion géniculé", "Test de Schirmer"],
+    "Rameau",
+    "Une lésion en amont du ganglion assèche l’œil.",
+    ("Collège français d’ORL · Paralysie faciale", "https://www.orlfrance.org"), saisie=unique("+Grand nerf pétreux", "Corde du tympan", "Nerf du muscle stapédien", "Rameau temporal")))
+C(Carte("v71-101-25", "101-14", "mecanismes", "Corde coupée", "unique", 6,
+    "Corde du tympan sectionnée : où le goût disparaît-il sur la langue ?",
+    ["Deux tiers antérieurs"],
+    ["Même côté", "Goût métallique fréquent"],
+    "Zone",
+    "Le glossopharyngien prend en charge l’arrière.",
+    ("Collège français d’ORL · Paralysie faciale", "https://www.orlfrance.org"), saisie=unique("+Deux tiers antérieurs", "Tiers postérieur", "Face inférieure", "Base et épiglotte")))

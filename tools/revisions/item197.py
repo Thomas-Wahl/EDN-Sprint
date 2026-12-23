@@ -755,3 +755,10 @@ C(Carte("v70-197-12", "197-14", "complications", "Spondyloarthrite", "unique", 7
     "Complication",
     "Échographie si souffle.",
     ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 197", "https://www.lecofer.org"), saisie=unique("+Aortique", "Tricuspide", "Rétrécissement mitral", "Mitrale seule")))
+C(Carte("v71-197-01", "197-12", "biologie", "Uvéites à répétition", "unique", 4,
+    "Quel antigène va avec des uvéites antérieures aiguës à répétition ?",
+    ["HLA-B27"],
+    ["Rachialgie nocturne", "7 % de la population"],
+    "Antigène",
+    "Il oriente vers une spondyloarthrite sans la prouver.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 197", "https://www.lecofer.org"), saisie=unique("+HLA-B27", "HLA-DR4", "HLA-DQ8", "HLA-DQ2")))

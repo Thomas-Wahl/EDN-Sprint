@@ -1537,3 +1537,17 @@ C(Carte("v71-231-10", "231-09", "medicaments", "Boîtier définitif", "unique", 
     "Dispositif",
     "IRM possible avec la plupart des modèles récents.",
     ("ESC 2021 · Stimulation cardiaque et resynchronisation", "https://doi.org/10.1093/eurheartj/ehab364"), saisie=unique("+Stimulateur cardiaque", "Défibrillateur externe", "Stent", "Valve")))
+C(Carte("v71-231-11", "231-20", "maladies", "Plus de pouls", "unique", 2,
+    "Ni pouls carotidien ni respiration : quel état ?",
+    ["Arrêt circulatoire"],
+    ["Gasps possibles", "Masser aussitôt"],
+    "État",
+    "Chaque minute sans massage fait perdre environ 10 % de survie.",
+    ("ESC 2022 · Arythmies ventriculaires et mort subite", "https://doi.org/10.1093/eurheartj/ehac262"), saisie=unique("+Arrêt circulatoire", "Syncope vagale", "Coma toxique", "Crise convulsive")))
+C(Carte("v71-231-12", "231-20", "maladies", "Coronaire bouchée", "unique", 2,
+    "Quelle maladie nécrose le myocarde par occlusion coronaire ?",
+    ["Infarctus"],
+    ["Sus-décalage ST", "Troponine élevée"],
+    "Maladie",
+    "Elle déclenche la plupart des morts subites de l’adulte.",
+    ("ESC 2022 · Arythmies ventriculaires et mort subite", "https://doi.org/10.1093/eurheartj/ehac262"), saisie=unique("+Infarctus", "Myocardite", "Péricardite", "Amylose")))

@@ -1028,3 +1028,10 @@ C(Carte("v71-050-10", "050-13", "medicaments", "Gland rouge", "unique", 3,
     "Traitement",
     "Le partenaire est traité s’il a des symptômes.",
     ("Collège français des urologues · Référentiel d’urologie, item 50", "https://www.urofrance.org"), saisie=unique("+Antifongique", "Antiviral", "Antiparasitaire", "Dermocorticoïde fort")))
+C(Carte("v71-050-11", "050-10", "etiologies", "Aine du tout-petit", "unique", 4,
+    "Quel contexte de naissance expose à la hernie inguinale du garçon ?",
+    ["Prématurité"],
+    ["Canal péritonéo-vaginal ouvert", "Testicule parfois non descendu"],
+    "Contexte",
+    "Le canal se ferme en fin de grossesse.",
+    ("Société française de chirurgie pédiatrique · Collège", "https://www.chirpediatric.fr"), saisie=unique("+Prématurité", "Post-terme", "Césarienne", "Macrosomie")))

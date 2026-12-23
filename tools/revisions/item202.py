@@ -406,3 +406,31 @@ C(Carte("v71-202-05", "202-07", "medicaments", "Opération et biothérapie", "un
     "Conduite",
     "Chirurgie propre : au moins une ou deux demi-vies.",
     ("Club Rhumatismes et Inflammation (SFR) · Fiches pratiques de gestion des risques des biothérapies", "https://cri-net.com"), saisie=unique("+Arrêt selon la demi-vie", "Double dose", "Poursuite sans changement", "Arrêt depuis un an")))
+C(Carte("v71-202-06", "202-01", "medicaments", "Imatinib", "unique", 4,
+    "Imatinib : par quelle voie le prend-on ?",
+    ["Orale"],
+    ["Un comprimé par jour", "Interactions par le CYP3A4"],
+    "Voie",
+    "L’observance à domicile devient l’enjeu principal.",
+    ("Club Rhumatismes et Inflammation (SFR) · Fiches pratiques de gestion des risques des biothérapies", "https://cri-net.com"), saisie=unique("+Orale", "Intraveineuse", "Sous-cutanée", "Intrathécale")))
+C(Carte("v71-202-07", "202-04", "maladies", "Bacille endormi", "unique", 4,
+    "Quelle infection révèle un IGRA positif sans symptôme ni image ?",
+    ["Tuberculose latente"],
+    ["Rifampicine et isoniazide trois mois", "Avant l’infliximab"],
+    "Infection",
+    "Le traitement préventif débute trois semaines avant l’anti-TNF.",
+    ("Club Rhumatismes et Inflammation (SFR) · Fiches pratiques de gestion des risques des biothérapies", "https://cri-net.com"), saisie=unique("+Tuberculose latente", "Aspergillose", "Toxoplasmose", "Cytomégalovirose")))
+C(Carte("v71-202-08", "202-04", "germes", "Virus réveillé", "unique", 4,
+    "Quelle infection virale dépiste-t-on avant rituximab ou chimiothérapie ?",
+    ["Hépatite B"],
+    ["AgHBs et anti-HBc", "Entécavir préventif"],
+    "Infection",
+    "Un anti-HBc isolé suffit à justifier la prévention sous rituximab.",
+    ("Club Rhumatismes et Inflammation (SFR) · Fiches pratiques de gestion des risques des biothérapies", "https://cri-net.com"), saisie=unique("+Hépatite B", "Rougeole", "Hépatite A", "Mononucléose")))
+C(Carte("v71-202-09", "202-04", "maladies", "Vaccin recombinant", "unique", 3,
+    "Quelle maladie virale un vaccin recombinant prévient-il après 65 ans ?",
+    ["Zona"],
+    ["Dermatome", "Douleurs séquellaires"],
+    "Maladie",
+    "Le vaccin est aussi proposé dès 18 ans aux immunodéprimés.",
+    ("Club Rhumatismes et Inflammation (SFR) · Fiches pratiques de gestion des risques des biothérapies", "https://cri-net.com"), saisie=unique("+Zona", "Varicelle du nourrisson", "Mononucléose", "Herpès labial")))

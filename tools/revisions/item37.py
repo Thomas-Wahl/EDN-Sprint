@@ -535,3 +535,10 @@ C(Carte("v71-037-02", "037-06", "medicaments", "Deux comprimés", "unique", 5,
     "Association",
     "Contrôle de l’efficacité entre J14 et J21.",
     ("Code de la santé publique, art. L. 2212-1 à L. 2212-11 (loi n° 2022-295 du 2 mars 2022)", "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000006171344"), saisie=unique("+Mifépristone et misoprostol", "Ocytocine et progestérone", "Ulipristal et œstradiol", "Méthotrexate et fer")))
+C(Carte("v71-037-03", "037-06", "medicaments", "Grossesse arrêtée", "unique", 4,
+    "Quels médicaments vident l’utérus après une grossesse arrêtée ?",
+    ["Mifépristone et misoprostol"],
+    ["Anti-progestérone puis prostaglandine", "36 à 48 heures d’écart"],
+    "Association",
+    "C’est la même association que pour une IVG médicamenteuse.",
+    ("Code de la santé publique, art. L. 2212-1 à L. 2212-11 (loi n° 2022-295 du 2 mars 2022)", "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000006171344"), saisie=unique("+Mifépristone et misoprostol", "Ocytocine et fer", "Méthotrexate et folates", "Progestérone et œstradiol")))

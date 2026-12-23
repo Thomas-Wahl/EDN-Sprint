@@ -1313,3 +1313,10 @@ C(Carte("v71-158-03", "158-14", "medicaments", "Soluté banni", "unique", 5,
     "Soluté",
     "L’albumine se discute après de gros volumes de cristalloïdes.",
     ("Surviving Sepsis Campaign 2021", "https://doi.org/10.1007/s00134-021-06506-y"), saisie=unique("+Amidon", "Ringer", "Sérum salé isotonique", "Bicarbonate isotonique")))
+C(Carte("v71-158-04", "158-14", "medicaments", "Hormone et choc", "unique", 5,
+    "Quelle hormone post-hypophysaire aide à remonter la PAM dans un choc ?",
+    ["Vasopressine"],
+    ["0,03 UI/min", "Épargne de noradrénaline"],
+    "Hormone",
+    "Elle retient aussi l’eau par les récepteurs V2.",
+    ("Surviving Sepsis Campaign 2021", "https://doi.org/10.1007/s00134-021-06506-y"), saisie=unique("+Vasopressine", "Ocytocine", "Aldostérone", "Cortisol")))

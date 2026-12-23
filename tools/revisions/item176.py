@@ -1200,3 +1200,10 @@ C(Carte("v71-176-12", "176-01", "seuils", "Selles pesées", "unique", 5,
     "Poids",
     "En pratique, on compte les selles plutôt que de les peser.",
     ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+300 g", "50 g", "100 g", "2 kg")))
+C(Carte("v71-176-13", "176-15", "sante-publique", "Légionelle confirmée", "unique", 3,
+    "Légionellose confirmée : quelle démarche administrative ?",
+    ["Déclaration à l’ARS"],
+    ["Sans délai", "Enquête sur l’eau"],
+    "Démarche",
+    "La toxi-infection alimentaire collective suit la même règle.",
+    ("Santé publique France · Toxi-infections alimentaires collectives", "https://www.santepubliquefrance.fr"), saisie=unique("+Déclaration à l’ARS", "Lettre au maire", "Dossier à la CPAM", "Plainte au procureur")))

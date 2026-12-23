@@ -493,3 +493,17 @@ C(Carte("v71-293-03", "293-04", "imagerie", "Anticorps sur lame", "unique", 4,
     "Technique",
     "HER2 à deux croix : on confirme par hybridation in situ.",
     ("Collège français des pathologistes (CoPath) · Référentiel d’anatomie et cytologie pathologiques, item 293", "https://www.sfpathol.org"), saisie=unique("+Immunohistochimie", "PCR", "Caryotype", "Western blot")))
+C(Carte("v71-293-04", "293-03", "medicaments", "Figer un tissu", "unique", 4,
+    "Quel produit conserve une biopsie sans déformer les cellules ?",
+    ["Formol tamponné à 4 %"],
+    ["Dix fois le volume du tissu", "6 à 72 heures"],
+    "Produit",
+    "Un tissu destiné à la congélation part au contraire à sec.",
+    ("Collège français des pathologistes (CoPath) · Référentiel d’anatomie et cytologie pathologiques, item 293", "https://www.sfpathol.org"), saisie=unique("+Formol tamponné à 4 %", "Sérum physiologique", "Alcool à 70°", "Eau stérile")))
+C(Carte("v71-293-05", "293-03", "mecanismes", "Encre sur la pièce", "unique", 5,
+    "À quoi sert l’encrage d’une pièce opératoire ?",
+    ["Situer les marges d’exérèse"],
+    ["Une couleur par face", "Lecture au microscope"],
+    "But",
+    "L’encre atteinte par la tumeur signe une résection incomplète.",
+    ("Collège français des pathologistes (CoPath) · Référentiel d’anatomie et cytologie pathologiques, item 293", "https://www.sfpathol.org"), saisie=unique("+Situer les marges d’exérèse", "Colorer les noyaux", "Désinfecter la pièce", "Dater le prélèvement")))

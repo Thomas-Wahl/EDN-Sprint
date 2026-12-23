@@ -1219,3 +1219,10 @@ C(Carte("v71-075-08", "075-26", "medicaments", "Oreille et tabac", "unique", 4,
     "Valeur",
     "On n’interdit pas, mais on propose d’abord une aide qui a fait ses preuves.",
     ("HAS 2014 · Arrêt de la consommation de tabac : du dépistage au maintien de l’abstinence", "https://www.has-sante.fr/jcms/c_1718021/fr/arret-de-la-consommation-de-tabac-du-depistage-individuel-au-maintien-de-l-abstinence-en-premier-recours"), saisie=unique("+Efficacité non démontrée", "Efficacité supérieure au patch", "Efficacité égale à la varénicline", "Efficacité prouvée chez la femme")))
+C(Carte("v71-075-09", "075-26", "medicaments", "Points d’oreille", "unique", 5,
+    "Arrêt du tabac : quelle méthode non validée stimule le pavillon de l’oreille ?",
+    ["Auriculothérapie"],
+    ["Aiguilles ou laser", "Efficacité non démontrée"],
+    "Méthode",
+    "Aucun essai solide ne montre un bénéfice supérieur au placebo.",
+    ("HAS 2014 · Arrêt de la consommation de tabac : du dépistage au maintien de l’abstinence", "https://www.has-sante.fr/jcms/c_1718021/fr/arret-de-la-consommation-de-tabac-du-depistage-individuel-au-maintien-de-l-abstinence-en-premier-recours"), saisie=unique("+Auriculothérapie", "Hypnose", "Sophrologie", "Ostéopathie")))

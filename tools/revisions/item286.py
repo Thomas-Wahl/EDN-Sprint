@@ -732,3 +732,10 @@ C(Carte("v71-286-08", "286-09", "sante-publique", "Populations fragiles", "uniqu
     "Patients",
     "Le premier ne peut demander à boire, le second ne ressent plus la soif.",
     ("ESPGHAN/ESPID · Evidence-based guidelines for the management of acute gastroenteritis in children in Europe, 2014", "https://doi.org/10.1097/MPG.0000000000000375"), saisie=unique("+Âges extrêmes", "Sportifs", "Adultes jeunes", "Adolescents")))
+C(Carte("v71-286-09", "286-02", "signes", "Rectum irrité", "unique", 5,
+    "Syndrome dysentérique : quel signe rectal accompagne les épreintes ?",
+    ["Ténesme"],
+    ["Faux besoins", "Glaires et sang"],
+    "Signe",
+    "C’est une tension douloureuse du rectum avec sensation de corps étranger.",
+    ("CMIT · E. Pilly, ECN Pilly, diarrhées infectieuses et TIAC", "https://www.infectiologie.com"), saisie=unique("+Ténesme", "Encoprésie", "Prurit anal", "Fécalome")))

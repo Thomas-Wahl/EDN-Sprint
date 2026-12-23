@@ -757,3 +757,17 @@ C(Carte("v71-257-11", "257-05", "mecanismes", "Albumine et œdème", "unique", 5
     "Protéine",
     "L’hypertension portale et l’aldostérone y participent.",
     ("Collège universitaire des enseignants de néphrologie · Référentiel, item 257", "https://cuen.fr"), saisie=unique("+Albumine", "Fibrinogène", "Transferrine", "Haptoglobine")))
+C(Carte("v71-257-12", "257-07", "etiologies", "Botte de peau dure", "unique", 5,
+    "Quelle affection explique une lipodermatosclérose de la jambe ?",
+    ["Insuffisance veineuse chronique"],
+    ["Dermite ocre", "Œdème du soir"],
+    "Affection",
+    "La compression ralentit l’évolution vers l’ulcère.",
+    ("Collège des enseignants de médecine vasculaire · Référentiel, item 257", "https://www.vasculaire.com"), saisie=unique("+Insuffisance veineuse chronique", "Artériopathie oblitérante", "Insuffisance cardiaque", "Hypothyroïdie")))
+C(Carte("v71-257-13", "257-07", "signes", "Lipœdème ou lymphœdème", "unique", 6,
+    "Quel signe présent au pied distingue un lymphœdème d’un lipœdème ?",
+    ["Signe de Stemmer"],
+    ["2e orteil", "Peau épaissie"],
+    "Signe",
+    "Dans le lipœdème, le pied est épargné.",
+    ("Collège des enseignants de médecine vasculaire · Référentiel, item 257", "https://www.vasculaire.com"), saisie=unique("+Signe de Stemmer", "Signe de Homans", "Signe de Lasègue", "Signe de Babinski")))

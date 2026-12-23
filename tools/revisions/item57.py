@@ -2051,3 +2051,17 @@ C(Carte("v71-057-21", "057-21", "sante-publique", "Après le téléphone", "uniq
     "Étape",
     "On rapporte les paroles entre guillemets.",
     ("HAS · Enfant en danger", "https://www.has-sante.fr/jcms/pprd_2974602/fr/maltraitance-chez-l-enfant-comment-agir-pour-le-proteger"), saisie=unique("+Confirmation écrite", "Radiographie", "Plainte personnelle", "Réunion de famille")))
+C(Carte("v71-057-22", "057-04", "maladies", "Sang sous-dural précoce", "unique", 4,
+    "Quelle cause évoque un hématome sous-dural plurifocal du nourrisson ?",
+    ["Syndrome du bébé secoué"],
+    ["Hémorragies rétiniennes", "Veines ponts rompues"],
+    "Cause",
+    "Il impose l’hospitalisation et un signalement au procureur.",
+    ("HAS · Syndrome du bébé secoué", "https://www.has-sante.fr/upload/docs/application/pdf/2017-09/reco239_argumentaire_syndrome_bebe_secoue.pdf"), saisie=unique("+Syndrome du bébé secoué", "Crâniosténose", "Hydrocéphalie", "Méningite virale")))
+C(Carte("v71-057-23", "057-29", "sante-publique", "Examen sur réquisition", "unique", 5,
+    "Où une victime d’agression est-elle examinée sur réquisition ?",
+    ["Unité médico-judiciaire"],
+    ["Prélèvements sous scellés", "ITT fixée"],
+    "Lieu",
+    "L’accueil pédiatrique y est adapté dans les unités dédiées aux enfants.",
+    ("HAS · Maltraitance chez l’enfant", "https://www.has-sante.fr/jcms/c_1760393/"), saisie=unique("+Unité médico-judiciaire", "Centre médico-psychologique", "Maison départementale", "PMI")))

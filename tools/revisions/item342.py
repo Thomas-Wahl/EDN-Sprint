@@ -1579,3 +1579,10 @@ C(Carte("v71-342-20", "342-14", "prises-en-charge", "Convulsions qui durent", "u
     "Lieu",
     "Propofol ou midazolam sous EEG.",
     ("ESC 2018 · Syncope", "https://doi.org/10.1093/eurheartj/ehy037"), saisie=unique("+Réanimation", "Consultation de neurologie", "Service de cardiologie", "Unité de courte durée")))
+C(Carte("v71-342-21", "342-04", "medicaments", "Lever sous alpha-bloquant", "unique", 4,
+    "Alpha-bloquant : quel malaise du lever faut-il annoncer ?",
+    ["Hypotension orthostatique"],
+    ["Première prise", "Se lever en deux temps"],
+    "Malaise",
+    "Le sang reste dans les jambes au passage debout.",
+    ("ESC 2018 · Syncope", "https://doi.org/10.1093/eurheartj/ehy037"), saisie=unique("+Hypotension orthostatique", "Hypoglycémie", "Crise d’épilepsie", "Vertige positionnel")))

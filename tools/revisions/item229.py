@@ -295,3 +295,24 @@ C(Carte("v71-229-08", "229-03", "prises-en-charge", "Fin de la perfusion", "uniq
     "Moment",
     "Le changement systématique à quatre jours n’a pas montré d’intérêt.",
     ("SF2H · Prévention des infections liées aux cathéters périphériques vasculaires et sous-cutanés (2019)", "https://www.sf2h.net"), saisie=unique("+Signe local ou inutilité", "Chaque matin", "Après deux heures", "Au dixième jour")))
+C(Carte("v71-229-09", "229-01", "medicaments", "Tout sous la peau", "unique", 4,
+    "Quel abord veineux central reste entièrement sous la peau ?",
+    ["Chambre implantable"],
+    ["Bain possible", "Boîtier et cathéter"],
+    "Abord",
+    "Elle convient aux cures espacées sur plusieurs mois.",
+    ("SF2H · Prévention des infections liées aux cathéters périphériques vasculaires et sous-cutanés (2019)", "https://www.sf2h.net"), saisie=unique("+Chambre implantable", "PICC line", "Cathéter tunnelisé", "Cathéter fémoral")))
+C(Carte("v71-229-10", "229-01", "mecanismes", "Veine médiale du bras", "unique", 6,
+    "Quelle veine monte à la face médiale du bras vers l’axillaire ?",
+    ["Veine basilique"],
+    ["Large et droite", "Repérée à l’échographie"],
+    "Veine",
+    "La céphalique, latérale, forme un angle avant la sous-clavière.",
+    ("SF2H · Prévention des infections liées aux cathéters périphériques vasculaires et sous-cutanés (2019)", "https://www.sf2h.net"), saisie=unique("+Veine basilique", "Veine céphalique", "Veine saphène", "Veine jugulaire")))
+C(Carte("v71-229-11", "229-01", "medicaments", "Pointe coudée", "unique", 5,
+    "Quelle aiguille perce un septum en silicone sans le carotter ?",
+    ["Aiguille de Huber"],
+    ["Biseau tangentiel", "Changée tous les sept jours"],
+    "Aiguille",
+    "Une aiguille ordinaire ferait fuir la chambre.",
+    ("SF2H · Prévention des infections liées aux cathéters périphériques vasculaires et sous-cutanés (2019)", "https://www.sf2h.net"), saisie=unique("+Aiguille de Huber", "Aiguille de Tuohy", "Aiguille de Menghini", "Aiguille de Quincke")))

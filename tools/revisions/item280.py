@@ -675,3 +675,17 @@ C(Carte("v71-280-16", "280-05", "imagerie", "Cœur et ascite", "unique", 7,
     "Origine",
     "Le liquide est riche en protéines avec un gradient élevé, contrairement à la cirrhose.",
     ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 280, ascite", "https://www.snfge.org"), saisie=unique("+Cardiaque", "Rénale", "Pancréatique", "Tuberculeuse")))
+C(Carte("v71-280-17", "280-05", "etiologies", "Origine des ascites", "unique", 3,
+    "Devant une ascite, quelle affection du foie arrive en tête ?",
+    ["Cirrhose"],
+    ["Liquide pauvre en protéines", "Hypertension portale"],
+    "Maladie",
+    "Les autres causes se cherchent quand le liquide est riche en protéines.",
+    ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 280, ascite", "https://www.snfge.org"), saisie=unique("+Cirrhose", "Tuberculose", "Cancer de l’ovaire", "Syndrome néphrotique")))
+C(Carte("v71-280-18", "280-05", "etiologies", "Jugulaires gonflées", "unique", 6,
+    "Ascite riche en protéines et turgescence jugulaire : quelle origine ?",
+    ["Cardiaque"],
+    ["Reflux hépato-jugulaire", "Gradient élevé"],
+    "Origine",
+    "Une péricardite constrictive peut se cacher derrière.",
+    ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 280, ascite", "https://www.snfge.org"), saisie=unique("+Cardiaque", "Rénale", "Pancréatique", "Lymphatique")))

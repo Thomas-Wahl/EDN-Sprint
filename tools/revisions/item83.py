@@ -796,3 +796,17 @@ C(Carte("v71-083-01", "083-07", "germes", "Kératite des lentilles", "unique", 8
     "Parasite",
     "Cette amibe libre vit dans l’eau. Il faut gratter la cornée et analyser les lentilles, le boîtier et le liquide.",
     ("Collège des ophtalmologistes universitaires de France · Référentiel d’ophtalmologie, item 83", "https://www.sfo-online.fr"), saisie=unique("+Acanthamoeba", "Toxoplasma gondii", "Toxocara canis", "Onchocerca volvulus")))
+C(Carte("v71-083-02", "083-06", "medicaments", "Herpès de la cornée", "unique", 3,
+    "Quel collyre aggrave un herpès de la cornée ?",
+    ["Corticoïde"],
+    ["Ulcère en branche", "Avis spécialisé avant"],
+    "Collyre",
+    "Il peut aussi déclencher un glaucome ou une cataracte.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel d’ophtalmologie, item 83", "https://www.sfo-online.fr"), saisie=unique("+Corticoïde", "Larmes artificielles", "Antibiotique", "Antihistaminique")))
+C(Carte("v71-083-03", "083-06", "maladies", "Œil court", "unique", 4,
+    "Quelle urgence guette l’hypermétrope dont la pupille se dilate ?",
+    ["Glaucome aigu"],
+    ["Angle fermé", "Œil dur comme une bille"],
+    "Urgence",
+    "Collyres et médicaments anticholinergiques peuvent la déclencher.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel d’ophtalmologie, item 83", "https://www.sfo-online.fr"), saisie=unique("+Glaucome aigu", "Uvéite", "Kératite", "Décollement de rétine")))

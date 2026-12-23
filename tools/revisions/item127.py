@@ -388,3 +388,10 @@ C(Carte("v71-127-04", "127-06", "seuils", "Jet mesuré", "unique", 5,
     "Débit",
     "Sous 10 mL/s, un obstacle est probable.",
     ("AFU · Recommandations du CTMH sur la prise en charge de l’HBP (2023)", "https://www.urofrance.org"), saisie=unique("+Plus de 15 mL/s", "Moins de 5 mL/s", "Plus de 60 mL/s", "Moins de 1 mL/s")))
+C(Carte("v71-127-05", "127-01", "medicaments", "Cible du finastéride", "unique", 5,
+    "Quelle enzyme bloque le finastéride ?",
+    ["5-alpha-réductase"],
+    ["Réduit le volume prostatique", "PSA divisé par deux"],
+    "Enzyme",
+    "La dihydrotestostérone n’est plus produite dans la prostate.",
+    ("Collège français des urologues · Référentiel, item 127 Hypertrophie bénigne de la prostate", "https://www.urofrance.org"), saisie=unique("+5-alpha-réductase", "Aromatase", "17-alpha-hydroxylase", "Phosphodiestérase 5")))

@@ -570,3 +570,17 @@ C(Carte("v71-136-02", "136-06", "medicaments", "Sugammadex", "unique", 7,
     "Antagoniste",
     "Il encapsule rocuronium et vécuronium. La néostigmine, avec atropine, antagonise les autres curares non dépolarisants. Contraception orale moins sûre 7 jours.",
     ("SFAR · Collège national des enseignants d’anesthésie-réanimation, item 136", "https://sfar.org"), saisie=unique("+Sugammadex", "Flumazénil", "Naloxone", "Atropine")))
+C(Carte("v71-136-03", "136-05", "medicaments", "Patch de sang", "unique", 6,
+    "Que colmate un blood-patch épidural ?",
+    ["Fuite de LCS"],
+    ["Céphalée debout", "Injection de sang du patient"],
+    "Cible",
+    "Le sang coagule sur la brèche de la dure-mère.",
+    ("SFAR · Collège national des enseignants d’anesthésie-réanimation, item 136", "https://sfar.org"), saisie=unique("+Fuite de LCS", "Abcès vertébral", "Hernie discale", "Varice épidurale")))
+C(Carte("v71-136-04", "136-05", "mecanismes", "Autour de la moelle", "unique", 5,
+    "Quel espace contient le liquide cérébrospinal ?",
+    ["Sous-arachnoïdien"],
+    ["Sous la dure-mère", "Lieu de la ponction lombaire"],
+    "Espace",
+    "La rachianesthésie s’y injecte, la péridurale reste en dehors.",
+    ("SFAR · Collège national des enseignants d’anesthésie-réanimation, item 136", "https://sfar.org"), saisie=unique("+Sous-arachnoïdien", "Sous-dural", "Épidural", "Intradiscal")))

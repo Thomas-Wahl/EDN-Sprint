@@ -1059,3 +1059,10 @@ C(Carte("v71-230-24", "230-05", "signes", "Déchirure qui voyage", "unique", 3,
     "Maladie",
     "Anticoaguler par erreur peut tuer le patient.",
     ("ESC 2024 · Maladies de l’aorte", "https://doi.org/10.1093/eurheartj/ehae179"), saisie=unique("+Dissection aortique", "Péricardite", "Pneumothorax", "Reflux")))
+C(Carte("v71-230-25", "230-09", "biologie", "Nécrose du myocarde", "unique", 2,
+    "Quel dosage affirme la nécrose myocardique ?",
+    ["Dosage de la troponine"],
+    ["Cinétique", "Valeur au-dessus du 99e percentile"],
+    "Dosage",
+    "Une insuffisance rénale peut l’élever sans infarctus.",
+    ("ESC 2019 · Embolie pulmonaire aiguë", "https://doi.org/10.1093/eurheartj/ehz405"), saisie=unique("+Dosage de la troponine", "Dosage du BNP", "Dosage des D-dimères", "Dosage de la CRP")))

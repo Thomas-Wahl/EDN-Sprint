@@ -1302,3 +1302,24 @@ C(Carte("v71-226-14", "226-11", "mecanismes", "À quoi sert le bas", "unique", 5
     "Bénéfice",
     "Il s’ajoute à l’anticoagulant, il ne le remplace pas.",
     ("HAS 2010 · Dispositifs de compression médicale", "https://www.has-sante.fr/jcms/c_1056657/fr/la-compression-medicale-dans-les-affections-veineuses-chroniques"), saisie=unique("+Soulager les symptômes", "Dissoudre le caillot", "Éviter l’embolie", "Remplacer l’anticoagulant")))
+C(Carte("v71-226-15", "226-03", "biologie", "Test du facteur V", "unique", 7,
+    "Quel test sanguin dépiste la mutation du facteur V Leiden ?",
+    ["Résistance à la protéine C activée"],
+    ["Thrombophilie fréquente", "Confirmation génétique"],
+    "Test",
+    "Le facteur V muté n’est plus inactivé correctement.",
+    ("ESC 2019 · Embolie pulmonaire aiguë", "https://doi.org/10.1093/eurheartj/ehz405"), saisie=unique("+Résistance à la protéine C activée", "Temps de saignement", "Test de Coombs", "Dosage du fibrinogène")))
+C(Carte("v71-226-16", "226-08", "imagerie", "Caillot dans l’artère", "unique", 3,
+    "Quel examen montre un thrombus dans les artères pulmonaires ?",
+    ["Angioscanner thoracique"],
+    ["Produit de contraste", "Créatinine et allergie à vérifier"],
+    "Examen",
+    "La scintigraphie est l’alternative si l’injection est impossible.",
+    ("ESC 2019 · Embolie pulmonaire aiguë", "https://doi.org/10.1093/eurheartj/ehz405"), saisie=unique("+Angioscanner thoracique", "Radiographie du thorax", "Spirométrie", "Échographie abdominale")))
+C(Carte("v71-226-17", "226-08", "imagerie", "Veine incompressible", "unique", 4,
+    "Quel examen affirme une phlébite proximale ?",
+    ["Écho-doppler veineux"],
+    ["Veine non compressible", "Au lit du patient"],
+    "Examen",
+    "Positif chez un suspect d’EP, il suffit à traiter.",
+    ("ESC 2019 · Embolie pulmonaire aiguë", "https://doi.org/10.1093/eurheartj/ehz405"), saisie=unique("+Écho-doppler veineux", "Phlébographie isotopique", "Angio-IRM cérébrale", "Radiographie")))

@@ -323,3 +323,17 @@ C(Carte("v71-318-04", "318-03", "complications", "LLC qui s’emballe", "unique"
     "Syndrome",
     "C’est la transformation en lymphome diffus à grandes cellules B. Le pronostic est sombre.",
     ("Société française d’hématologie · Référentiel, item 318 Leucémie lymphoïde chronique", "https://sfh.hematologie.net"), saisie=unique("+Richter", "Lynch", "Sézary", "Evans")))
+C(Carte("v71-318-05", "318-01", "biologie", "Cellules écrasées", "unique", 5,
+    "Quel artéfact du frottis oriente vers une hémopathie B du sujet âgé ?",
+    ["Ombres de Gumprecht"],
+    ["Noyaux nus", "Plus de 5 G/L de lymphocytes"],
+    "Aspect",
+    "On les voit surtout dans la leucémie lymphoïde chronique.",
+    ("Société française d’hématologie · Référentiel, item 318 Leucémie lymphoïde chronique", "https://sfh.hematologie.net"), saisie=unique("+Ombres de Gumprecht", "Corps d’Auer", "Corps de Jolly", "Schizocytes")))
+C(Carte("v71-318-06", "318-01", "maladies", "Avant la LLC", "unique", 7,
+    "Quel état sans symptôme précède la LLC ?",
+    ["Lymphocytose B monoclonale"],
+    ["Clone sous 5 G/L", "Aucune adénopathie"],
+    "État",
+    "Environ 1 à 2 % des formes à haut compte évoluent chaque année.",
+    ("Société française d’hématologie · Référentiel, item 318 Leucémie lymphoïde chronique", "https://sfh.hematologie.net"), saisie=unique("+Lymphocytose B monoclonale", "Gammapathie de signification indéterminée", "Myélodysplasie", "Thrombocytémie")))

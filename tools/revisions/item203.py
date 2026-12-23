@@ -1495,3 +1495,17 @@ C(Carte("v71-203-07", "203-05", "maladies", "Râles velcro", "unique", 5,
     "Famille",
     "La TLCO baisse avant les volumes.",
     ("Collège des enseignants de pneumologie · Dyspnée", "https://cep-pneumo.org"), saisie=unique("+Pneumopathies interstitielles diffuses", "Pneumothorax", "Bronchectasies", "Asthmes")))
+C(Carte("v71-203-08", "203-14", "maladies", "Nitrés et VNI", "unique", 3,
+    "Quelle urgence traite-t-on par dérivés nitrés, furosémide et VNI ?",
+    ["Œdème aigu du poumon"],
+    ["Position assise", "Mousse rosée"],
+    "Urgence",
+    "Une poussée hypertensive en est souvent la cause.",
+    ("Collège des enseignants de pneumologie · Dyspnée", "https://cep-pneumo.org"), saisie=unique("+Œdème aigu du poumon", "Pneumothorax", "Embolie pulmonaire", "Crise d’asthme")))
+C(Carte("v71-203-09", "203-14", "maladies", "DEP effondré", "unique", 4,
+    "Quelle urgence fait tomber le débit de pointe sous 150 L/min ?",
+    ["Asthme aigu"],
+    ["Parle par mots", "Bêta-2 nébulisés"],
+    "Urgence",
+    "Un thorax silencieux annonce l’arrêt.",
+    ("Collège des enseignants de pneumologie · Dyspnée", "https://cep-pneumo.org"), saisie=unique("+Asthme aigu", "Œdème pulmonaire", "Pneumopathie", "Pleurésie")))

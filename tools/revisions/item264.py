@@ -1334,3 +1334,10 @@ C(Carte("v71-264-17", "264-20", "biologie", "Trou anionique du rein", "unique", 
     "Valeur",
     "Au début, l’acidose est souvent hyperchlorémique.",
     ("Collège universitaire des enseignants de néphrologie · Référentiel", "https://cuen.fr"), saisie=unique("+Augmenté", "Normal", "Négatif", "Nul")))
+C(Carte("v71-264-18", "264-12", "signes", "Rein qui dilue", "unique", 4,
+    "Quel signe trahit un défaut de concentration des urines ?",
+    ["Polyurie"],
+    ["Soif", "Réveils nocturnes"],
+    "Signe",
+    "Énurésie secondaire et retard de croissance orientent vers le rein chez l’enfant.",
+    ("Collège universitaire des enseignants de néphrologie · Référentiel", "https://cuen.fr"), saisie=unique("+Polyurie", "Hématurie", "Leucocyturie", "Dysurie")))

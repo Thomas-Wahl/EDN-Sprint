@@ -972,3 +972,17 @@ C(Carte("v71-344-13", "344-06", "biologie", "Rapport urinaire", "unique", 4,
     "Seuil",
     "Il dispense du recueil des urines de 24 heures.",
     ("SFAR-CNGOF 2020 · Prise en charge de la pré-éclampsie", "https://www.cngof.fr"), saisie=unique("+30 mg/mmol", "3 mg/mmol", "10 mg/mmol", "300 mg/mmol")))
+C(Carte("v71-344-14", "344-06", "biologie", "HELLP", "unique", 4,
+    "HELLP syndrome : quel élément de la NFS s’effondre ?",
+    ["Plaquettes"],
+    ["Hémolyse", "Cytolyse hépatique"],
+    "Élément",
+    "Sous 50 G/L, la rachianesthésie est contre-indiquée.",
+    ("SFAR-CNGOF 2020 · Prise en charge de la pré-éclampsie", "https://www.cngof.fr"), saisie=unique("+Plaquettes", "Lymphocytes", "Éosinophiles", "Réticulocytes")))
+C(Carte("v71-344-15", "344-06", "methodologie", "Test rassurant", "unique", 5,
+    "Quel indice dit qu’un test normal écarte vraiment la maladie ?",
+    ["Valeur prédictive négative"],
+    ["Dépend de la fréquence", "Part de non-malades"],
+    "Indice",
+    "Le rapport sFlt-1/PlGF bas rassure pour une semaine.",
+    ("SFAR-CNGOF 2020 · Prise en charge de la pré-éclampsie", "https://www.cngof.fr"), saisie=unique("+Valeur prédictive négative", "Valeur prédictive positive", "Spécificité", "Prévalence")))

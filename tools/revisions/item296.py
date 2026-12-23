@@ -821,3 +821,10 @@ C(Carte("v71-296-04", "296-04", "signes", "Bouche de l’agranulocytose", "uniqu
     "Lésion",
     "Carbimazole, clozapine et métamizole : NFS devant toute angine.",
     ("Société française d’hématologie · Référentiel d’hématologie, item 296", "https://sfh.hematologie.net"), saisie=unique("+Ulcération nécrotique", "Vésicule", "Enduit blanc", "Pétéchie")))
+C(Carte("v71-296-05", "296-04", "complications", "Cæcum et aplasie", "unique", 7,
+    "Quel autre nom porte la typhlite du patient aplasique ?",
+    ["Entérocolite neutropénique"],
+    ["Cæcum épaissi au scanner", "Risque de perforation"],
+    "Nom",
+    "La coloscopie est contre-indiquée, le repos digestif de règle.",
+    ("Société française d’hématologie · Référentiel d’hématologie, item 296", "https://sfh.hematologie.net"), saisie=unique("+Entérocolite neutropénique", "Colite ischémique", "Maladie de Crohn", "Colite microscopique")))

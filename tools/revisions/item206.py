@@ -628,3 +628,10 @@ C(Carte("v71-206-04", "206-07", "imagerie", "Premier recoin", "unique", 6,
     "Cul-de-sac",
     "C’est pourquoi le profil montre un épanchement que la face ignore.",
     ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 206", "https://cep.splf.fr"), saisie=unique("+Postérieur", "Antérieur", "Latéral", "Médiastinal")))
+C(Carte("v71-206-05", "206-07", "maladies", "Bronche bouchée", "unique", 4,
+    "Quel trouble de ventilation suit l’obstruction d’une bronche ?",
+    ["Atélectasie"],
+    ["Perte de volume", "Médiastin attiré"],
+    "Trouble",
+    "Une tumeur ou un bouchon muqueux en est la cause.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 206", "https://cep.splf.fr"), saisie=unique("+Atélectasie", "Emphysème", "Épanchement", "Embolie")))

@@ -755,3 +755,10 @@ C(Carte("v71-164-05", "164-01", "signes", "Trajet de la rougeole", "unique", 4,
     "Point de départ",
     "Elle suit un catarrhe intense : yeux rouges, nez qui coule, toux.",
     ("Société française de pédiatrie · Référentiel de pédiatrie, item 164", "https://www.sfpediatrie.com"), saisie=unique("+Derrière les oreilles", "Sur les pieds", "Dans le dos", "Aux plis des coudes")))
+C(Carte("v71-164-06", "164-01", "germes", "Voile du palais vésiculeux", "unique", 4,
+    "Quel virus donne herpangine et myocardite du nourrisson ?",
+    ["Coxsackie"],
+    ["Entérovirus", "Été"],
+    "Virus",
+    "Il cause aussi le syndrome pieds-mains-bouche.",
+    ("Société française de pédiatrie · Référentiel de pédiatrie, item 164", "https://www.sfpediatrie.com"), saisie=unique("+Coxsackie", "Parvovirus", "Rotavirus", "Papillomavirus")))

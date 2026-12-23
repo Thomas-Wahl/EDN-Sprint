@@ -777,3 +777,10 @@ C(Carte("v71-341-04", "341-06", "signes", "Tubes qui s’éclaircissent", "uniqu
     "Conclusion",
     "Un caillot dans le tube va dans le même sens.",
     ("Collège des enseignants de neurologie · Référentiel, item 341", "https://www.cen-neurologie.fr"), saisie=unique("+Ponction traumatique", "Hémorragie méningée", "Méningite", "Hémorragie ancienne")))
+C(Carte("v71-341-05", "341-06", "biologie", "Surnageant clair", "unique", 6,
+    "LCS sanglant sans xanthochromie : quelle explication ?",
+    ["Ponction traumatique"],
+    ["Trois tubes de plus en plus clairs", "Vaisseau piqué"],
+    "Explication",
+    "Le pigment jaune demande environ douze heures pour apparaître.",
+    ("Collège des enseignants de neurologie · Référentiel, item 341", "https://www.cen-neurologie.fr"), saisie=unique("+Ponction traumatique", "Hémorragie méningée", "Méningite bactérienne", "Thrombose veineuse")))

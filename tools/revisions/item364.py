@@ -718,3 +718,10 @@ C(Carte("v71-364-06", "364-05", "signes", "Récit et lésion", "unique", 4,
     "Désaccord",
     "Un bébé de deux mois ne roule pas seul de la table à langer.",
     ("HAS 2017 · Maltraitance chez l’enfant : repérage et conduite à suivre ; Syndrome du bébé secoué (2017)", "https://www.has-sante.fr"), saisie=unique("+Récit incompatible", "Récit détaillé", "Récit confirmé par un témoin", "Récit stable")))
+C(Carte("v71-364-07", "364-07", "mecanismes", "Face à la tête radiale", "unique", 5,
+    "Quelle partie de l’humérus s’articule avec la tête radiale ?",
+    ["Capitulum"],
+    ["Visible dès l’âge d’un an", "Aligné avec le radius"],
+    "Partie",
+    "Si l’axe du radius le manque, la tête radiale est luxée.",
+    ("Société française d’orthopédie pédiatrique (SOFOP) · Référentiel du collège d’orthopédie, item 364", "https://www.sofop.org"), saisie=unique("+Capitulum", "Trochlée", "Épicondyle médial", "Olécrane")))

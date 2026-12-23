@@ -783,3 +783,31 @@ C(Carte("v70-228-08", "228-15", "complications", "Ulcère de jambe", "unique", 7
     "Vaccination",
     "Cas français : femmes âgées surtout.",
     ("Collège des enseignants en dermatologie de France (CEDEF) · Item 228, ulcère de jambe", "https://www.sfdermato.org"), saisie=unique("+Tétanos", "Fièvre jaune", "Rougeole", "Rotavirus")))
+C(Carte("v71-228-01", "228-15", "complications", "Marjolin", "unique", 7,
+    "Ulcère de Marjolin : que désigne ce nom ?",
+    ["Transformation maligne"],
+    ["Carcinome épidermoïde", "Brûlure ou plaie ancienne"],
+    "Sens",
+    "Une plaie de plus de dix ans qui bourgeonne doit être prélevée.",
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Item 228, ulcère de jambe", "https://www.sfdermato.org"), saisie=unique("+Transformation maligne", "Surinfection", "Nécrose ischémique", "Cicatrisation dirigée")))
+C(Carte("v71-228-02", "228-15", "biologie", "Allergène du pansement", "unique", 5,
+    "Quel examen identifie l’allergène d’un eczéma de contact ?",
+    ["Tests épicutanés"],
+    ["Lecture à 48 et 72 heures", "Batterie standard"],
+    "Examen",
+    "Baume du Pérou, lanoline et antiseptiques sont souvent en cause.",
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Item 228, ulcère de jambe", "https://www.sfdermato.org"), saisie=unique("+Tests épicutanés", "Prick-tests", "Dosage des IgE", "Examen mycologique")))
+C(Carte("v71-228-03", "228-15", "prises-en-charge", "Plaie qui ne ferme pas", "unique", 4,
+    "Quel geste affirme un carcinome sur une plaie chronique ?",
+    ["Biopsie"],
+    ["Plusieurs sites, bord et centre", "Anesthésie locale"],
+    "Geste",
+    "Elle se discute dès six mois sans amélioration sous traitement bien conduit.",
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Item 228, ulcère de jambe", "https://www.sfdermato.org"), saisie=unique("+Biopsie", "Écouvillon", "Écho-Doppler", "Radiographie")))
+C(Carte("v71-228-04", "228-15", "germes", "Plaie souillée", "unique", 3,
+    "Quelle maladie à toxine un rappel vaccinal prévient-il après une plaie souillée ?",
+    ["Tétanos"],
+    ["Terre ou rouille", "Trismus"],
+    "Maladie",
+    "Tout ulcère chronique est une porte d’entrée à couvrir.",
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Item 228, ulcère de jambe", "https://www.sfdermato.org"), saisie=unique("+Tétanos", "Rage", "Coqueluche", "Hépatite A")))

@@ -2409,3 +2409,17 @@ C(Carte("v71-045-12", "045-16", "medicaments", "Vider ses bronches", "unique", 2
     "Soin",
     "Elle continue même sous modulateurs de CFTR, avec un rythme adapté.",
     ("GeneReviews · Mucoviscidose", "https://www.ncbi.nlm.nih.gov/books/NBK1250/"), saisie=unique("+Kinésithérapie de drainage", "Oxygène", "Saignée", "Vaccin")))
+C(Carte("v71-045-13", "045-01", "mecanismes", "Deux hétérozygotes", "unique", 3,
+    "Drépanocytose : quel risque pour l’enfant de deux parents AS ?",
+    ["1 sur 4"],
+    ["Récessif autosomique", "Même risque à chaque grossesse"],
+    "Risque",
+    "Un enfant sur deux sera porteur sain.",
+    ("CNEPGM · Polycopié de génétique médicale", "https://archives.uness.fr/sites/campus-unf3s-2015/UNF3Smiroir/campus-numeriques/genetique-medicale/poly-genetique-medicale.pdf"), saisie=unique("+1 sur 4", "1 sur 2", "2 sur 3", "1 sur 8")))
+C(Carte("v71-045-14", "045-19", "mecanismes", "Hérédité mitochondriale", "unique", 5,
+    "Maladie mitochondriale : quel mode de passage à la descendance ?",
+    ["Transmission maternelle"],
+    ["Tous les enfants d’une femme atteinte", "Aucun d’un homme atteint"],
+    "Mode",
+    "Dans l’X fragile, l’expansion se fait aussi par ce côté.",
+    ("GeneReviews · Pathologies liées à FMR1", "https://www.ncbi.nlm.nih.gov/books/NBK1384/"), saisie=unique("+Transmission maternelle", "Transmission paternelle", "Transmission par le chromosome Y", "Transmission sporadique")))

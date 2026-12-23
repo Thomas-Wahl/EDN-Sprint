@@ -992,3 +992,24 @@ C(Carte("v71-338-14", "338-08", "medicaments", "Corticoïde secondaire", "unique
     "Place",
     "Ne pas retarder l’adrénaline pour en préparer.",
     ("SFMU-SRLF 2016 · Prise en charge de l’anaphylaxie en médecine d’urgence", "https://www.sfmu.org/upload/consensus/RFE_anaphylaxie_2016.pdf"), saisie=unique("+Adjuvants d’intérêt incertain", "Traitement de première ligne", "Substituts de l’adrénaline", "Contre-indiqués")))
+C(Carte("v71-338-15", "338-05", "medicaments", "Bêtabloquant en surdose", "unique", 6,
+    "Quel antidote contourne le blocage bêta et stimule le cœur ?",
+    ["Glucagon IV"],
+    ["Augmente l’AMPc", "Vomissements fréquents"],
+    "Antidote",
+    "On l’emploie aussi dans l’anaphylaxie sous bêtabloquant.",
+    ("SFMU-SRLF 2016 · Prise en charge de l’anaphylaxie en médecine d’urgence", "https://www.sfmu.org/upload/consensus/RFE_anaphylaxie_2016.pdf"), saisie=unique("+Glucagon IV", "Flumazénil", "Naloxone", "Vitamine K")))
+C(Carte("v71-338-16", "338-05", "medicaments", "Paralysés pour l’intubation", "unique", 4,
+    "Quels produits d’anesthésie paralysent les muscles ?",
+    ["Curares"],
+    ["Suxaméthonium, rocuronium", "Première cause d’allergie au bloc"],
+    "Produits",
+    "Une sensibilisation croisée avec des cosmétiques est possible.",
+    ("SFMU-SRLF 2016 · Prise en charge de l’anaphylaxie en médecine d’urgence", "https://www.sfmu.org/upload/consensus/RFE_anaphylaxie_2016.pdf"), saisie=unique("+Curares", "Hypnotiques", "Morphiniques", "Halogénés")))
+C(Carte("v71-338-17", "338-05", "medicaments", "DPP-4", "unique", 5,
+    "Quelle famille d’antidiabétiques inhibe la DPP-4 ?",
+    ["Gliptine"],
+    ["Prolonge les incrétines", "Neutre sur le poids"],
+    "Famille",
+    "Avec un IEC, l’angiœdème bradykinique devient plus fréquent.",
+    ("SFMU-SRLF 2016 · Prise en charge de l’anaphylaxie en médecine d’urgence", "https://www.sfmu.org/upload/consensus/RFE_anaphylaxie_2016.pdf"), saisie=unique("+Gliptine", "Gliflozine", "Glinide", "Sulfamide")))

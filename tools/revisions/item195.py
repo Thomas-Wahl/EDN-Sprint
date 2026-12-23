@@ -1254,3 +1254,17 @@ C(Carte("v71-195-23", "195-10", "signes", "Tempe et mâchoire", "unique", 4,
     "Signe",
     "Corticoïdes à forte dose sans attendre la biopsie.",
     ("PNDS Artérite à cellules géantes (Horton), 2024", "https://has-sante.fr/upload/docs/application/pdf/2024-03/pnds_acg_vf_1.pdf"), saisie=unique("+Claudication de la mâchoire", "Craquement articulaire", "Mâchoire luxée", "Dent sensible")))
+C(Carte("v71-195-24", "195-03", "maladies", "Grosse artère après 50 ans", "unique", 4,
+    "Quelle vascularite touche l’aorte et l’artère temporale après 50 ans ?",
+    ["Artérite à cellules géantes"],
+    ["Céphalée récente", "CRP élevée"],
+    "Vascularite",
+    "On l’appelle aussi maladie de Horton.",
+    ("PNDS Artérite à cellules géantes (Horton), 2024", "https://has-sante.fr/upload/docs/application/pdf/2024-03/pnds_acg_vf_1.pdf"), saisie=unique("+Artérite à cellules géantes", "Maladie de Takayasu", "Périartérite noueuse", "Maladie de Kawasaki")))
+C(Carte("v71-195-25", "195-06", "complications", "Nerf optique ischémié", "unique", 4,
+    "Neuropathie optique ischémique antérieure : quelle séquelle redouter ?",
+    ["Cécité"],
+    ["Perte brutale et indolore", "Risque pour l’autre œil"],
+    "Séquelle",
+    "Traiter en urgence protège surtout le second œil.",
+    ("PNDS Artérite à cellules géantes (Horton), 2024", "https://has-sante.fr/upload/docs/application/pdf/2024-03/pnds_acg_vf_1.pdf"), saisie=unique("+Cécité", "Strabisme", "Cataracte", "Myopie")))

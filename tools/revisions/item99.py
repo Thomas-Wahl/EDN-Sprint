@@ -1030,3 +1030,38 @@ C(Carte("v71-099-01", "099-04", "prises-en-charge", "Aura atypique", "unique", 7
     "Attitude",
     "Une aura s’installe en plusieurs minutes. Un début soudain et maximal est vasculaire jusqu’à preuve du contraire.",
     ("IHS · ICHD-3, classification internationale des céphalées (2018)", "https://doi.org/10.1177/0333102417738202"), saisie=unique("+Explorer comme un AIT", "Rassurer sans examen", "Doubler le triptan", "Attendre la céphalée")))
+C(Carte("v71-099-02", "099-09", "maladies", "Carie profonde", "unique", 3,
+    "Quelle inflammation suit une carie profonde ?",
+    ["Pulpite"],
+    ["Douleur la nuit", "Sensible au chaud"],
+    "Inflammation",
+    "Sans soin, la pulpe meurt et l’infection gagne l’apex.",
+    ("Collège français d’ORL · Référentiel", "https://www.orlfrance.org"), saisie=unique("+Pulpite", "Gingivite", "Parodontite", "Glossite")))
+C(Carte("v71-099-03", "099-09", "maladies", "Rhume et molaires", "unique", 3,
+    "Quelle infection fait mal aux molaires supérieures après un rhume ?",
+    ["Sinusite maxillaire aiguë"],
+    ["Pire en se penchant", "Mouchage purulent"],
+    "Infection",
+    "Sept jours d’évolution ou une double aggravation orientent vers une bactérie.",
+    ("Collège français d’ORL · Référentiel", "https://www.orlfrance.org"), saisie=unique("+Sinusite maxillaire aiguë", "Otite externe", "Parotidite", "Pharyngite")))
+C(Carte("v71-099-04", "099-09", "maladies", "Carbamazépine", "unique", 4,
+    "Quelle douleur faciale la carbamazépine soulage-t-elle ?",
+    ["Névralgie du trijumeau"],
+    ["Éclairs brefs", "Zone gâchette"],
+    "Douleur",
+    "Un examen sensitif anormal fait chercher une SEP ou une tumeur.",
+    ("Collège français d’ORL · Référentiel", "https://www.orlfrance.org"), saisie=unique("+Névralgie du trijumeau", "Migraine", "Algie vasculaire", "Céphalée de tension")))
+C(Carte("v71-099-05", "099-09", "mecanismes", "Dents serrées", "unique", 4,
+    "Quelle articulation le bruxisme fait-il souffrir ?",
+    ["Articulation temporomandibulaire"],
+    ["Craquement en bâillant", "Gouttière la nuit"],
+    "Articulation",
+    "La douleur peut imiter une otalgie.",
+    ("Collège français d’ORL · Référentiel", "https://www.orlfrance.org"), saisie=unique("+Articulation temporomandibulaire", "Articulation atlanto-axoïdienne", "Articulation sterno-claviculaire", "Articulation alvéolo-dentaire")))
+C(Carte("v71-099-06", "099-09", "maladies", "Dent trop haute", "unique", 6,
+    "Quelle inflammation touche le ligament autour de la racine dentaire ?",
+    ["Desmodontite"],
+    ["Percussion axiale douloureuse", "Aggravée par le chaud"],
+    "Inflammation",
+    "Elle précède souvent l’abcès de l’apex.",
+    ("Collège français d’ORL · Référentiel", "https://www.orlfrance.org"), saisie=unique("+Desmodontite", "Pulpite", "Gingivite", "Glossite")))

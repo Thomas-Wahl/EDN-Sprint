@@ -750,3 +750,17 @@ C(Carte("v71-243-12", "243-10", "medicaments", "Prise à jeun", "unique", 3,
     "Moment",
     "Toujours de la même façon, pour garder un taux stable.",
     ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques (CEEDMM) · Item 243", "https://www.sfendocrino.org"), saisie=unique("+À jeun", "Au milieu du repas", "Après le café", "Avec le lait")))
+C(Carte("v71-243-13", "243-10", "mecanismes", "Café et comprimé", "unique", 4,
+    "Que provoque un café pris avec la lévothyroxine ?",
+    ["Absorption réduite"],
+    ["À jeun, 30 minutes avant", "Même effet du calcium"],
+    "Effet",
+    "La TSH remonte sans que la dose ait changé.",
+    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques (CEEDMM) · Item 243", "https://www.sfendocrino.org"), saisie=unique("+Absorption réduite", "Surdosage", "Allergie", "Élimination accélérée")))
+C(Carte("v71-243-14", "243-10", "medicaments", "Cœur fragile à substituer", "unique", 5,
+    "Hypothyroïdie du coronarien : quelle règle de dose évite un angor ?",
+    ["Faible dose progressive"],
+    ["12,5 à 25 µg par jour", "ECG de contrôle"],
+    "Règle",
+    "L’hormone augmente la consommation d’oxygène du myocarde.",
+    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques (CEEDMM) · Item 243", "https://www.sfendocrino.org"), saisie=unique("+Faible dose progressive", "Pleine dose d’emblée", "Dose de charge", "Dose unique hebdomadaire")))

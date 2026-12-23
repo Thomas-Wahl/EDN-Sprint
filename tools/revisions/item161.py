@@ -1619,3 +1619,10 @@ C(Carte("v71-161-27", "161-07", "biologie", "Bandelette de grossesse", "unique",
     "Examen",
     "S’il est positif, on traite, puis on contrôle chaque mois.",
     ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+ECBU", "Hémoculture", "Échographie rénale", "Créatinine")))
+C(Carte("v71-161-28", "161-07", "prises-en-charge", "Sonde colonisée", "unique", 5,
+    "Bactériurie sans symptôme chez un porteur de sonde : quelle conduite ?",
+    ["Pas de traitement"],
+    ["Pas d’ECBU systématique", "Sélection de résistances"],
+    "Conduite",
+    "Toute sonde à demeure finit colonisée.",
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+Pas de traitement", "Amoxicilline sept jours", "Fosfomycine monodose", "Prophylaxie au long cours")))

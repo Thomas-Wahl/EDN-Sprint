@@ -1399,3 +1399,17 @@ C(Carte("v71-177-24", "177-01", "mecanismes", "Pic de l’aminoside", "unique", 
     "Raison",
     "Le pic fait l’efficacité, la vallée fait la toxicité.",
     ("CMIT · ECN.Pilly, Maladies infectieuses et tropicales, item 177", "https://www.infectiologie.com"), saisie=unique("+Effet concentration-dépendant", "Effet temps-dépendant", "Prix élevé", "Veines fragiles")))
+C(Carte("v71-177-25", "177-14", "medicaments", "Macrolide et bouche", "unique", 5,
+    "Clarithromycine : quel désagrément buccal est classique ?",
+    ["Goût métallique"],
+    ["Dès les premières prises", "Réversible"],
+    "Désagrément",
+    "Le métronidazole donne la même plainte.",
+    ("CMIT · ECN.Pilly, Maladies infectieuses et tropicales, item 177", "https://www.infectiologie.com"), saisie=unique("+Goût métallique", "Gencives gonflées", "Dents brunes", "Hypersalivation")))
+C(Carte("v71-177-26", "177-01", "mecanismes", "Paroi détruite", "unique", 4,
+    "Comment qualifie-t-on l’action des bêta-lactamines ?",
+    ["Bactéricide"],
+    ["Paroi bactérienne", "Temps au-dessus de la CMI"],
+    "Action",
+    "Les tétracyclines, elles, freinent seulement la croissance.",
+    ("CMIT · ECN.Pilly, Maladies infectieuses et tropicales, item 177", "https://www.infectiologie.com"), saisie=unique("+Bactéricide", "Bactériostatique", "Fongicide", "Virostatique")))

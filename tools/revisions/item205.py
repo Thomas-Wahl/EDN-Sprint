@@ -648,3 +648,17 @@ C(Carte("v71-205-07", "205-01", "biologie", "pH du sang rejeté", "unique", 6,
     "pH",
     "Le sang de l’estomac est noirâtre, acide et mêlé d’aliments.",
     ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 205, hémoptysie", "https://cep.splf.fr"), saisie=unique("+Alcalin", "Acide", "Neutre à la seconde", "Très acide")))
+C(Carte("v71-205-08", "205-01", "maladies", "Crachat à ne pas banaliser", "unique", 4,
+    "Hémoptysie minime du fumeur : quelle maladie éliminer par scanner et fibroscopie ?",
+    ["Cancer bronchique"],
+    ["Après 40 ans", "Même un seul épisode"],
+    "Maladie",
+    "Un saignement discret peut être le premier signe d’une tumeur.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 205, hémoptysie", "https://cep.splf.fr"), saisie=unique("+Cancer bronchique", "Asthme", "Pneumothorax", "Pleurésie")))
+C(Carte("v71-205-09", "205-04", "prises-en-charge", "Grelot qui saigne", "unique", 7,
+    "Aspergillome responsable d’hémoptysies : quel traitement définitif ?",
+    ["Chirurgie d’exérèse"],
+    ["Fonction respiratoire suffisante", "Embolisation en attente"],
+    "Traitement",
+    "La lobectomie supprime la cavité et le champignon.",
+    ("SPLF · Prise en charge des hémoptysies, recommandations et revue Rev Mal Respir", "https://splf.fr"), saisie=unique("+Chirurgie d’exérèse", "Radiothérapie", "Corticothérapie", "Antibiothérapie")))

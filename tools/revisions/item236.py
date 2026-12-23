@@ -646,3 +646,10 @@ C(Carte("v71-236-08", "236-02", "imagerie", "P qui saute", "unique", 6,
     "Intervalle",
     "C’est ce qui le distingue du Wenckebach.",
     ("Collège national des enseignants de cardiologie (CNEC) · Référentiel de cardiologie, item 236", "https://www.sfcardio.fr"), saisie=unique("+PR fixe", "PR qui s’allonge", "PR nul", "PR qui raccourcit")))
+C(Carte("v71-236-09", "236-06", "medicaments", "Nerf vague bloqué", "unique", 3,
+    "Quel médicament lève l’effet du nerf vague sur le cœur ?",
+    ["Atropine"],
+    ["0,5 mg répétés", "Mydriase et bouche sèche"],
+    "Médicament",
+    "Elle est inutile si le bloc siège sous le faisceau de His.",
+    ("ESC 2021 Guidelines on cardiac pacing and cardiac resynchronization therapy. Eur Heart J 2021;42:3427-520", "https://doi.org/10.1093/eurheartj/ehab364"), saisie=unique("+Atropine", "Adénosine", "Digoxine", "Amiodarone")))

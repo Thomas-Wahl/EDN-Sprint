@@ -1036,3 +1036,10 @@ C(Carte("v71-106-09", "106-04", "imagerie", "Scintigraphie normale", "unique", 7
     "Examen",
     "Il ne sépare pas Parkinson et autres maladies dégénératives.",
     ("MDS 2015 · Critères diagnostiques cliniques de la maladie de Parkinson", "https://doi.org/10.1002/mds.26424"), saisie=unique("+DaTSCAN", "IRM standard", "EEG", "Potentiels évoqués")))
+C(Carte("v71-106-10", "106-05", "signes", "Lévodopa qui s’épuise", "unique", 5,
+    "Quelle fluctuation survient quand l’effet de la lévodopa s’épuise ?",
+    ["Akinésie de fin de dose"],
+    ["Avant la prise suivante", "Fractionner les prises"],
+    "Fluctuation",
+    "On rapproche les prises ou on ajoute un inhibiteur de la COMT.",
+    ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Akinésie de fin de dose", "Dyskinésie de milieu de dose", "Tremblement d’attitude", "Myoclonies")))

@@ -711,3 +711,10 @@ C(Carte("v71-175-02", "175-08", "mecanismes", "Phase critique de la dengue", "un
     "Moment",
     "La phase critique débute quand la fièvre tombe : douleurs abdominales, vomissements, hémoconcentration et thrombopénie annoncent la forme grave.",
     ("CMIT · E. Pilly, item 175 Voyage en pays tropical", "https://www.infectiologie.com"), saisie=unique("+À la chute de la fièvre", "Avant la fièvre", "Au premier jour", "Après deux semaines")))
+C(Carte("v71-175-03", "175-16", "medicaments", "Anaérobies et parasites", "unique", 3,
+    "Quel antibiotique traite vaginose, amibes et anaérobies ?",
+    ["Métronidazole"],
+    ["Effet antabuse", "Goût métallique"],
+    "Antibiotique",
+    "La giardiose y répond aussi, avec une seconde cure à quinze jours.",
+    ("CMIT · E. Pilly, item 175 Voyage en pays tropical", "https://www.infectiologie.com"), saisie=unique("+Métronidazole", "Amoxicilline", "Doxycycline", "Fosfomycine")))

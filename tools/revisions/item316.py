@@ -428,3 +428,10 @@ C(Carte("v71-316-06", "316-01", "maladies", "Hématopoïèse clonale", "unique",
     "Nom",
     "CHIP : clone muté d’au moins 2 % sans cytopénie. Il augmente le risque d’hémopathie et de maladies cardiovasculaires.",
     ("Société française d’hématologie · Référentiel, item 316 Syndromes myélodysplasiques", "https://www.sfh.hematologie.net"), saisie=unique("+Hématopoïèse clonale (CHIP)", "SMD de bas risque", "Leucémie aiguë", "Aplasie médullaire")))
+C(Carte("v71-316-07", "316-03", "maladies", "Couronne de fer", "unique", 7,
+    "Quelle hémopathie montre des sidéroblastes en couronne ?",
+    ["Syndrome myélodysplasique"],
+    ["Coloration de Perls", "Mutation SF3B1"],
+    "Hémopathie",
+    "Cette forme a un pronostic plutôt favorable.",
+    ("Société française d’hématologie · Référentiel, item 316 Syndromes myélodysplasiques", "https://www.sfh.hematologie.net"), saisie=unique("+Syndrome myélodysplasique", "Thalassémie", "Anémie ferriprive", "Leucémie lymphoïde chronique")))

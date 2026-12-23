@@ -1417,3 +1417,17 @@ C(Carte("v71-359-14", "359-11", "medicaments", "Mousse du poumon", "unique", 4,
     "Substance",
     "Les corticoïdes donnés à la mère accélèrent sa production.",
     ("Société française de pédiatrie · Détresse respiratoire", "https://www.sfpediatrie.com"), saisie=unique("+Surfactant", "Mucus", "Collagène", "Cartilage")))
+C(Carte("v71-359-15", "359-16", "etiologies", "Oreillette et valve serrée", "unique", 5,
+    "Quel trouble du rythme décompense un rétrécissement mitral ?",
+    ["Fibrillation atriale rapide"],
+    ["Diastole raccourcie", "OAP brutal"],
+    "Trouble",
+    "Le remplissage du ventricule manque de temps.",
+    ("SRLF · Insuffisance respiratoire aiguë", "https://www.srlf.org"), saisie=unique("+Fibrillation atriale rapide", "Bradycardie sinusale", "Bloc du premier degré", "Extrasystoles isolées")))
+C(Carte("v71-359-16", "359-16", "maladies", "Barotraumatisme", "unique", 4,
+    "Quel accident pleural guette un malade ventilé avec forte pression ?",
+    ["Pneumothorax"],
+    ["Tympanisme", "Chute de tension"],
+    "Accident",
+    "Suffocant, il s’exsuffle avant toute radiographie.",
+    ("SRLF · Insuffisance respiratoire aiguë", "https://www.srlf.org"), saisie=unique("+Pneumothorax", "Pleurésie", "Empyème", "Chylothorax")))

@@ -340,3 +340,10 @@ C(Carte("v71-085-10", "085-03", "signes", "Gêne initiale", "unique", 2,
     "Trouble",
     "La gêne est plus forte le soir et pour les petits caractères.",
     ("Collège des ophtalmologistes universitaires de France · Référentiel, item 85 Troubles de la réfraction", "https://www.sfo-online.fr"), saisie=unique("+Presbytie", "Myopie", "Glaucome", "Dégénérescence maculaire")))
+C(Carte("v71-085-11", "085-03", "maladies", "Lunettes de lecture", "unique", 2,
+    "Quel trouble de la vision de près apparaît vers 45 ans ?",
+    ["Presbytie"],
+    ["Cristallin moins souple", "Verres progressifs"],
+    "Trouble",
+    "L’accommodation baisse avec l’âge chez tout le monde.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel, item 85 Troubles de la réfraction", "https://www.sfo-online.fr"), saisie=unique("+Presbytie", "Myopie", "Astigmatisme", "Daltonisme")))

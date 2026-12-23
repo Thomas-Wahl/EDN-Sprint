@@ -1050,3 +1050,10 @@ C(Carte("v71-311-35", "311-04", "complications", "Métastase à retardement", "u
     "Délai",
     "Une métastase isolée tardive s’opère volontiers.",
     ("Collège français des urologues · Référentiel", "https://www.urofrance.org"), saisie=unique("+Plus de dix ans", "Six semaines au plus", "Un an au plus", "Deux ans au plus")))
+C(Carte("v71-311-36", "311-02", "complications", "Rénine de la tumeur", "unique", 7,
+    "Quel trouble vasculaire un cancer du rein sécrétant de la rénine donne-t-il ?",
+    ["Hypertension artérielle"],
+    ["Régresse parfois après l’opération", "Aussi un facteur de risque"],
+    "Trouble",
+    "Le lien va dans les deux sens : elle favorise aussi ce cancer.",
+    ("CCAFU · Recommandations cancer du rein (2022-2024)", "https://www.urofrance.org"), saisie=unique("+Hypertension artérielle", "Hypotension orthostatique", "Syndrome de Raynaud", "Phlébite des bras")))

@@ -412,3 +412,17 @@ C(Carte("v71-077-02", "077-08", "sante-publique", "Matériel stérile", "unique"
     "Trousse",
     "Elle ne contient pas d’antidote. Les CAARUD en distribuent gratuitement.",
     ("CUNEA · Référentiel d’addictologie, item 77 Addiction aux benzodiazépines et apparentés", "https://www.cunea.fr"), saisie=unique("+Stéribox", "Naloxone", "Méthadone", "Kit de prélèvement")))
+C(Carte("v71-077-03", "077-03", "sante-publique", "Somnifère et apéritif", "unique", 4,
+    "Somnifère pris avec de l’alcool, sans dommage encore : quel usage ?",
+    ["Usage à risque"],
+    ["Conduite, machine, grossesse", "Rien n’est encore arrivé"],
+    "Usage",
+    "Le dommage possible suffit, même sans conséquence.",
+    ("CUNEA · Référentiel d’addictologie, item 77 Addiction aux benzodiazépines et apparentés", "https://www.cunea.fr"), saisie=unique("+Usage à risque", "Usage thérapeutique", "Usage nocif", "Usage ponctuel")))
+C(Carte("v71-077-04", "077-03", "sante-publique", "Plusieurs prescripteurs", "unique", 4,
+    "Comment nomme-t-on le fait de cumuler les médecins pour un même produit ?",
+    ["Nomadisme médical"],
+    ["Ordonnances qui se chevauchent", "Repérable par l’Assurance maladie"],
+    "Nom",
+    "Il fait évoquer une dépendance ou un trafic.",
+    ("CUNEA · Référentiel d’addictologie, item 77 Addiction aux benzodiazépines et apparentés", "https://www.cunea.fr"), saisie=unique("+Nomadisme médical", "Automédication", "Mauvaise observance", "Refus de soins")))

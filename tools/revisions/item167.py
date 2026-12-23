@@ -1290,3 +1290,31 @@ C(Carte("v71-167-17", "167-06", "complications", "Purpura et hépatite C", "uniq
     "Manifestation",
     "Le traitement antiviral est la première étape.",
     ("AFEF · Recommandations hépatites virales", "https://afef.asso.fr"), saisie=unique("+Cryoglobulinémie mixte", "Thrombopénie immune", "Maladie de Lyme", "Goutte")))
+C(Carte("v71-167-18", "167-05", "biologie", "Gravité du foie", "unique", 5,
+    "Quels paramètres font transférer une hépatite aiguë en centre de greffe ?",
+    ["TP et facteur V"],
+    ["Sous 50 %", "Astérixis à chercher"],
+    "Paramètres",
+    "Le niveau des transaminases ne prédit pas la gravité.",
+    ("CMIT · E. Pilly, hépatites virales", "https://www.infectiologie.com"), saisie=unique("+TP et facteur V", "ALAT et ASAT", "Bilirubine et GGT", "Albumine et plaquettes")))
+C(Carte("v71-167-19", "167-05", "maladies", "IgM anti-HBc", "unique", 5,
+    "Rapport non protégé, jaunisse, IgM anti-HBc : quelle maladie ?",
+    ["Hépatite B aiguë"],
+    ["Incubation 1 à 6 mois", "Guérison dans plus de 90 % des cas"],
+    "Maladie",
+    "La disparition de l’AgHBs avant six mois signe la guérison.",
+    ("CMIT · E. Pilly, hépatites virales", "https://www.infectiologie.com"), saisie=unique("+Hépatite B aiguë", "Cytomégalovirose", "Cirrhose biliaire", "Mononucléose")))
+C(Carte("v71-167-20", "167-05", "etiologies", "Antalgique et foie", "unique", 3,
+    "Quel antalgique est la première cause médicamenteuse d’hépatite fulminante ?",
+    ["Paracétamol"],
+    ["Dès 4 g chez certains", "N-acétylcystéine"],
+    "Molécule",
+    "Dosez-le même si le patient nie en avoir pris.",
+    ("CMIT · E. Pilly, hépatites virales", "https://www.infectiologie.com"), saisie=unique("+Paracétamol", "Tramadol", "Codéine", "Néfopam")))
+C(Carte("v71-167-21", "167-05", "mecanismes", "Wilson", "unique", 3,
+    "Quel métal s’accumule dans la maladie de Wilson ?",
+    ["Cuivre"],
+    ["Céruloplasmine basse", "Anneau vert de la cornée"],
+    "Métal",
+    "Le dosage urinaire des 24 heures aide au diagnostic.",
+    ("CMIT · E. Pilly, hépatites virales", "https://www.infectiologie.com"), saisie=unique("+Cuivre", "Fer", "Zinc", "Plomb")))

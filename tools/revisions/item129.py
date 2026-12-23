@@ -900,3 +900,10 @@ C(Carte("v71-129-06", "129-05", "mecanismes", "Graisse et mains", "unique", 7,
     "Explication",
     "Le tissu adipeux libère des médiateurs qui abîment le cartilage.",
     ("Collège français des enseignants en rhumatologie (COFER) · Item 129, arthrose", "https://www.rhumatologie.asso.fr"), saisie=unique("+Syndrome métabolique", "Excès de marche", "Carence en calcium", "Manque de soleil")))
+C(Carte("v71-129-07", "129-08", "maladies", "Genou de l’adolescent", "unique", 3,
+    "Masse dure et douloureuse près du genou d’un adolescent : que craindre ?",
+    ["Tumeur osseuse"],
+    ["Réveils nocturnes", "Radiographie sans attendre"],
+    "Crainte",
+    "La biopsie se fait dans un centre expert.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Item 129, arthrose", "https://www.rhumatologie.asso.fr"), saisie=unique("+Tumeur osseuse", "Maladie d’Osgood-Schlatter", "Kyste poplité", "Tendinite")))

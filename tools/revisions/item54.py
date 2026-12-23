@@ -402,3 +402,17 @@ C(Carte("v71-054-04", "054-06", "medicaments", "Antibiotique de la hanche", "uni
     "Antibiotique",
     "Relais oral vers trois jours si l’évolution est bonne, dix jours en tout.",
     ("GPIP-SFP · Infections ostéoarticulaires de l’enfant, propositions 2023", "https://gpip.sfpediatrie.com"), saisie=unique("+Céfazoline", "Gentamicine seule", "Fosfomycine", "Doxycycline")))
+C(Carte("v71-054-05", "054-06", "prises-en-charge", "Hémocultures de l’enfant", "unique", 4,
+    "Arthrite de l’enfant : quand prélever les hémocultures ?",
+    ["Avant antibiothérapie"],
+    ["Même si le liquide articulaire est prélevé", "Kingella kingae par PCR"],
+    "Moment",
+    "Une dose d’antibiotique suffit à stériliser les cultures.",
+    ("GPIP-SFP · Infections ostéoarticulaires de l’enfant, propositions 2023", "https://gpip.sfpediatrie.com"), saisie=unique("+Avant antibiothérapie", "Après 48 heures de traitement", "Au retour du bloc", "À la sortie")))
+C(Carte("v71-054-06", "054-06", "maladies", "Tête fémorale menacée", "unique", 5,
+    "Quelle infection peut nécroser la tête fémorale d’un enfant ?",
+    ["Arthrite septique de hanche"],
+    ["Refus d’appui", "Ponction en urgence"],
+    "Infection",
+    "La pression du pus écrase les vaisseaux de la tête.",
+    ("GPIP-SFP · Infections ostéoarticulaires de l’enfant, propositions 2023", "https://gpip.sfpediatrie.com"), saisie=unique("+Arthrite septique de hanche", "Spondylodiscite", "Ostéomyélite du tibia", "Ténosynovite")))

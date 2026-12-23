@@ -2300,3 +2300,31 @@ C(Carte("v71-337-26", "337-04", "medicaments", "Naloxone goutte à goutte", "uni
     "Manière",
     "Le but est de faire respirer, pas de réveiller tout à fait.",
     ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+Petites doses titrées", "Dose unique massive", "Comprimé", "Patch")))
+C(Carte("v71-337-27", "337-22", "complications", "Artère en spasme", "unique", 4,
+    "Quelle urgence le vasospasme lié à la cocaïne provoque-t-il ?",
+    ["Syndrome coronarien aigu"],
+    ["Douleur thoracique", "ECG d’emblée"],
+    "Urgence",
+    "Les bêtabloquants sont évités à la phase aiguë.",
+    ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+Syndrome coronarien aigu", "Endocardite", "Tamponnade", "Embolie pulmonaire")))
+C(Carte("v71-337-28", "337-12", "medicaments", "Antidote qui fait convulser", "unique", 6,
+    "Quel antidote peut déclencher des convulsions si un tricyclique est associé ?",
+    ["Flumazénil"],
+    ["Demi-vie courte", "Récepteur GABA"],
+    "Antidote",
+    "Il est contre-indiqué chez l’épileptique et en cas de poly-intoxication convulsivante.",
+    ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+Flumazénil", "Naloxone", "N-acétylcystéine", "Hydroxocobalamine")))
+C(Carte("v71-337-29", "337-16", "biologie", "Pompe bloquée", "unique", 6,
+    "Quelle anomalie ionique fait injecter des anticorps antidigitaliques ?",
+    ["Potassium élevé"],
+    ["Au-dessus de 5 mmol/L", "Bradycardie"],
+    "Anomalie",
+    "La digoxine bloque la pompe Na/K et le potassium sort des cellules.",
+    ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+Potassium élevé", "Calcium bas", "Sodium bas", "Magnésium élevé")))
+C(Carte("v71-337-30", "337-16", "medicaments", "Solution rectale", "unique", 6,
+    "Quelle benzodiazépine s’administre par voie rectale chez l’enfant qui convulse ?",
+    ["Diazépam"],
+    ["0,5 mg/kg", "Maximum 10 mg"],
+    "Molécule",
+    "Elle s’associe aussi à l’adrénaline dans l’intoxication à la chloroquine.",
+    ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+Diazépam", "Oxazépam", "Alprazolam", "Lorazépam")))

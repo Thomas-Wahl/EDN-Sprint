@@ -965,3 +965,17 @@ C(Carte("v71-064-04", "064-10", "etiologies", "Dépression après bébé", "uniq
     "Trouble",
     "Antécédents familiaux et début jeune renforcent le soupçon.",
     ("HAS · Troubles bipolaires : repérage et diagnostic en premier recours, 2014", "https://www.has-sante.fr"), saisie=unique("+Trouble bipolaire", "Trouble de l’adaptation", "Trouble phobique", "Personnalité dépendante")))
+C(Carte("v71-064-05", "064-07", "mecanismes", "Vol long-courrier", "unique", 5,
+    "Par quel mécanisme un voyage intercontinental déclenche-t-il un accès maniaque ?",
+    ["Privation de sommeil"],
+    ["Rythmes bouleversés", "Régularité à conseiller"],
+    "Mécanisme",
+    "Les nuits courtes sont aussi un signe précoce de rechute.",
+    ("Collège national des universitaires de psychiatrie · Référentiel, item 64", "https://www.asso-aesp.fr"), saisie=unique("+Privation de sommeil", "Déshydratation", "Baisse d’oxygène", "Changement d’alimentation")))
+C(Carte("v71-064-06", "064-03", "signes", "Dépression atypique", "unique", 5,
+    "Comment dort souvent un patient en phase dépressive de bipolarité ?",
+    ["Hypersomnie"],
+    ["Appétit augmenté", "Lourdeur des membres"],
+    "Trouble",
+    "Ces traits incitent à chercher un ancien accès d’euphorie.",
+    ("American Psychiatric Association · DSM-5-TR, 2022", "https://doi.org/10.1176/appi.books.9780890425787"), saisie=unique("+Hypersomnie", "Insomnie du petit matin", "Somnambulisme", "Cauchemars")))

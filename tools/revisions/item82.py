@@ -715,3 +715,17 @@ C(Carte("v70-082-16", "082-16", "prises-en-charge", "Décollement de rétine", "
     "Échéance",
     "Macula soulevée : moins urgent.",
     ("Collège des ophtalmologistes universitaires de France (COUF) · Ophtalmologie, item 82", "https://www.sfo-online.fr"), saisie=unique("+24 à 48 heures", "3 mois", "6 semaines", "1 an")))
+C(Carte("v71-082-01", "082-05", "imagerie", "Longueur de l’œil", "unique", 5,
+    "Quel examen mesure la longueur axiale de l’œil ?",
+    ["Biométrie"],
+    ["Avant l’opération du cristallin", "Laser ou ultrasons"],
+    "Examen",
+    "Avec la courbure de la cornée, il donne la puissance de l’implant.",
+    ("Collège des ophtalmologistes universitaires de France (COUF) · Ophtalmologie, item 82", "https://www.sfo-online.fr"), saisie=unique("+Biométrie", "Campimétrie", "Tonométrie", "Gonioscopie")))
+C(Carte("v71-082-02", "082-04", "medicaments", "Pilocarpine", "unique", 3,
+    "Quel état de la pupille donne une goutte de pilocarpine ?",
+    ["Myosis"],
+    ["Parasympathomimétique", "Baisse la pression oculaire"],
+    "État",
+    "L’uvéite, les morphiniques et l’atteinte sympathique le donnent aussi.",
+    ("Collège des ophtalmologistes universitaires de France (COUF) · Ophtalmologie, item 82", "https://www.sfo-online.fr"), saisie=unique("+Myosis", "Mydriase", "Anisocorie physiologique", "Hippus")))

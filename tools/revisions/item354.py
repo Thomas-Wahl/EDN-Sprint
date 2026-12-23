@@ -1264,3 +1264,10 @@ C(Carte("v71-354-11", "354-08", "imagerie", "Niveaux du grêle", "unique", 5,
     "Forme",
     "Dans le côlon, ils sont périphériques, peu nombreux et plus hauts que larges.",
     ("SFR · Guide du bon usage des examens d’imagerie", "https://gbu.radiologie.fr"), saisie=unique("+Plus larges que hauts", "Plus hauts que larges", "Ronds", "Triangulaires")))
+C(Carte("v71-354-12", "354-08", "imagerie", "Whirl sign", "unique", 6,
+    "Whirl sign au scanner : à quelle image compare-t-on les vaisseaux ?",
+    ["Tourbillon"],
+    ["Volvulus", "Méso enroulé"],
+    "Image",
+    "Il traduit la torsion du méso autour de son axe.",
+    ("SFR · Guide du bon usage des examens d’imagerie", "https://gbu.radiologie.fr"), saisie=unique("+Tourbillon", "Cocarde", "Verre dépoli", "Rayon de miel")))

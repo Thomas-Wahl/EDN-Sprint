@@ -972,3 +972,17 @@ C(Carte("v71-196-10", "196-03", "etiologies", "Virus des articulations", "unique
     "Virus",
     "D’où la règle : six semaines de durée avant de conclure.",
     ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 196", "https://www.lecofer.org"), saisie=unique("+Parvovirus B19", "Rotavirus", "HHV-6", "Coxsackie")))
+C(Carte("v71-196-11", "196-03", "imagerie", "Synoviale rouge à l’écran", "unique", 5,
+    "Quel examen montre la vascularisation d’une synoviale enflammée ?",
+    ["Échographie Doppler"],
+    ["Au lit du patient", "Sans irradiation"],
+    "Examen",
+    "Il détecte des synovites que la palpation manque.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 196", "https://www.lecofer.org"), saisie=unique("+Échographie Doppler", "Radiographie standard", "Scanner sans injection", "Densitométrie")))
+C(Carte("v71-196-12", "196-03", "biologie", "Anti-CCP", "unique", 4,
+    "Quelle maladie articulaire évoquent des anti-CCP à taux élevé ?",
+    ["Polyarthrite rhumatoïde"],
+    ["Très spécifiques", "Raideur du matin"],
+    "Maladie",
+    "Ils peuvent précéder les premiers symptômes de plusieurs années.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 196", "https://www.lecofer.org"), saisie=unique("+Polyarthrite rhumatoïde", "Goutte", "Spondyloarthrite", "Arthrose digitale")))

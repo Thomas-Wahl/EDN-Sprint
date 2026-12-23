@@ -716,3 +716,10 @@ C(Carte("v71-130-08", "130-05", "mecanismes", "Schéma en trois", "unique", 6,
     "Élément",
     "Le 2 est la maladie chronique, le 3 l’accident aigu déclenchant.",
     ("Collège national des enseignants de gériatrie (CNEG) · Référentiel de gériatrie, item 130", "https://www.sfgg.org"), saisie=unique("+Vieillissement physiologique", "Maladie chronique", "Accident aigu", "Iatrogénie")))
+C(Carte("v71-130-09", "130-14", "medicaments", "Deux médicaments, un organe", "unique", 4,
+    "Metformine et digoxine chez l’aîné : quelle fonction surveiller ?",
+    ["Fonction rénale"],
+    ["Créatinine et DFG", "Déshydratation à risque"],
+    "Fonction",
+    "Les deux s’éliminent par les urines et s’accumulent si le DFG baisse.",
+    ("Collège national des enseignants de gériatrie (CNEG) · Référentiel de gériatrie, item 130", "https://www.sfgg.org"), saisie=unique("+Fonction rénale", "Fonction respiratoire", "Fonction thyroïdienne", "Fonction auditive")))

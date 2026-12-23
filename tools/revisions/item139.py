@@ -563,3 +563,17 @@ C(Carte("v71-139-03", "139-05", "sante-publique", "Appui du généraliste", "uni
     "Dispositif",
     "Il a fusionné réseaux de santé, PTA et MAIA.",
     ("SFAP · Outil PALLIA 10 et recommandations de la Société française d’accompagnement et de soins palliatifs", "https://www.sfap.org"), saisie=unique("+DAC", "CMU", "DRESS", "GHT")))
+C(Carte("v71-139-04", "139-01", "sante-publique", "Soins de support", "unique", 4,
+    "Que cherche d’abord à améliorer un soin de support en cancérologie ?",
+    ["Qualité de vie"],
+    ["Douleur, nutrition, fatigue", "À tout stade"],
+    "But",
+    "Les soins palliatifs poursuivent le même but quand la guérison est impossible.",
+    ("Loi Claeys-Leonetti du 2 février 2016 · Code de la santé publique, articles L1110-5 à L1111-12", "https://www.legifrance.gouv.fr"), saisie=unique("+Qualité de vie", "Taux de guérison", "Durée d’hospitalisation", "Coût du traitement")))
+C(Carte("v71-139-05", "139-05", "sante-publique", "Soins lourds chez soi", "unique", 4,
+    "Quel service assure des soins techniques lourds chez le patient ?",
+    ["Hospitalisation à domicile"],
+    ["Équipe joignable jour et nuit", "Prescrite par un médecin"],
+    "Service",
+    "Elle intervient aussi en EHPAD.",
+    ("SFAP · Outil PALLIA 10 et recommandations de la Société française d’accompagnement et de soins palliatifs", "https://www.sfap.org"), saisie=unique("+Hospitalisation à domicile", "Portage de repas", "Aide ménagère", "Accueil de jour")))

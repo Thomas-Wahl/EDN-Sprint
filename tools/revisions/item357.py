@@ -892,3 +892,24 @@ C(Carte("v71-357-21", "357-01", "germes", "Péritonite qui traîne", "unique", 7
     "Champignon",
     "Entérocoque et bactéries résistantes sont les autres suspects.",
     ("Collège français de chirurgie viscérale et digestive (CFCD) / CDU-HGE · Item 357, péritonite aiguë", "https://www.snfge.org"), saisie=unique("+Candida", "Aspergillus", "Cryptococcus", "Trichophyton")))
+C(Carte("v71-357-22", "357-09", "biologie", "Tissus mal irrigués", "unique", 3,
+    "Quel dosage s’élève dans l’ischémie mésentérique et les chocs ?",
+    ["Lactatémie"],
+    ["Au-delà de 2 mmol/L", "Répété toutes les deux heures"],
+    "Dosage",
+    "Sa décroissance montre que la réanimation est efficace.",
+    ("Collège français de chirurgie viscérale et digestive (CFCD) / CDU-HGE · Item 357, péritonite aiguë", "https://www.snfge.org"), saisie=unique("+Lactatémie", "Bilirubine", "Uricémie", "Phosphatases alcalines")))
+C(Carte("v71-357-23", "357-09", "biologie", "Arrêter l’antibiotique", "unique", 4,
+    "Quel marqueur aide à arrêter un antibiotique en réanimation ?",
+    ["Procalcitonine"],
+    ["Baisse de 80 %", "Dosages répétés"],
+    "Marqueur",
+    "Elle monte peu dans les infections virales.",
+    ("Collège français de chirurgie viscérale et digestive (CFCD) / CDU-HGE · Item 357, péritonite aiguë", "https://www.snfge.org"), saisie=unique("+Procalcitonine", "Ferritine", "Fibrinogène", "Vitesse de sédimentation")))
+C(Carte("v71-357-24", "357-09", "methodologie", "Boîte à disques", "unique", 3,
+    "À quoi sert un antibiogramme ?",
+    ["Adapter l’antibiotique"],
+    ["Sensible ou résistant", "Désescalade"],
+    "But",
+    "On passe du spectre large au plus étroit efficace.",
+    ("Collège français de chirurgie viscérale et digestive (CFCD) / CDU-HGE · Item 357, péritonite aiguë", "https://www.snfge.org"), saisie=unique("+Adapter l’antibiotique", "Identifier un virus", "Mesurer l’inflammation", "Dater l’infection")))

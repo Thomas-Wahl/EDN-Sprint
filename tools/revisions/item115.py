@@ -693,3 +693,17 @@ C(Carte("v71-115-02", "115-01", "maladies", "Peau et médicament", "unique", 2,
     "Mot",
     "Fièvre, muqueuses atteintes ou peau qui se décolle : formes graves.",
     ("Collège des enseignants en dermatologie de France (CEDEF) · Item 115, toxidermies", "https://www.sfdermato.org"), saisie=unique("+Toxidermie", "Dermatophytie", "Génodermatose", "Photodermatose")))
+C(Carte("v71-115-03", "115-09", "mecanismes", "Peau qui se décolle", "unique", 6,
+    "Quelles cellules détruisent les kératinocytes dans un syndrome de Lyell ?",
+    ["Lymphocytes T"],
+    ["Granulysine", "Début entre 4 et 28 jours"],
+    "Cellules",
+    "Elles agissent aussi dans l’exanthème maculopapuleux.",
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Item 115, toxidermies", "https://www.sfdermato.org"), saisie=unique("+Lymphocytes T", "Mastocytes", "Plasmocytes", "Éosinophiles")))
+C(Carte("v71-115-04", "115-09", "mecanismes", "Choc à la pénicilline", "unique", 5,
+    "Quel mécanisme explique une anaphylaxie à la pénicilline ?",
+    ["Hypersensibilité immédiate IgE"],
+    ["Dégranulation des mastocytes", "Dans l’heure"],
+    "Mécanisme",
+    "Les tests cutanés se font quatre à six semaines plus tard.",
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Item 115, toxidermies", "https://www.sfdermato.org"), saisie=unique("+Hypersensibilité immédiate IgE", "Toxicité directe", "Complexes immuns", "Réaction cellulaire retardée")))

@@ -1380,3 +1380,10 @@ C(Carte("v71-024-20", "024-23", "maladies", "Rein et grossesse", "unique", 3,
     "Diagnostic",
     "L’utérus dévié comprime l’uretère droit.",
     ("CNGOF · Référentiel de gynécologie-obstétrique", "https://www.cngof.fr"), saisie=unique("+Pyélonéphrite", "Appendicite", "Cholécystite", "Torsion d’annexe")))
+C(Carte("v71-024-21", "024-03", "biologie", "Môle évacuée", "unique", 6,
+    "Comment surveiller une patiente après l’évacuation d’une môle ?",
+    ["hCG jusqu’à négativation"],
+    ["Dosage chaque semaine", "Contraception"],
+    "Surveillance",
+    "Une remontée fait craindre une tumeur trophoblastique.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique", "https://www.cngof.fr"), saisie=unique("+hCG jusqu’à négativation", "Scanner mensuel", "Progestérone à J7", "Frottis à trois mois")))

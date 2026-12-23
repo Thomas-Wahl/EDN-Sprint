@@ -549,3 +549,17 @@ C(Carte("v71-150-02", "150-06", "germes", "Oreille et œil", "unique", 4,
     "Germe",
     "Fièvre élevée et douleur vive orientent au contraire vers le pneumocoque.",
     ("HAS-SPILF-GPIP 2016, actualisé 2021 · Choix et durées d’antibiothérapie : otite moyenne aiguë de l’enfant et de l’adulte", "https://www.has-sante.fr"), saisie=unique("+Haemophilus influenzae", "Pneumocoque", "Pseudomonas", "Mycoplasme")))
+C(Carte("v71-150-03", "150-09", "maladies", "Conduit et base du crâne", "unique", 5,
+    "Quelle otite à Pseudomonas gagne la base du crâne ?",
+    ["Otite externe nécrosante"],
+    ["Diabète", "Douleur nocturne"],
+    "Otite",
+    "Le traitement antibiotique dure au moins six semaines.",
+    ("Collège français d’ORL et de chirurgie cervicofaciale · Référentiel, item 150", "https://www.orlfrance.org"), saisie=unique("+Otite externe nécrosante", "Otite séromuqueuse", "Otite congestive", "Otite barotraumatique")))
+C(Carte("v71-150-04", "150-09", "medicaments", "Tympan perforé", "unique", 6,
+    "Otite externe sur tympan perforé : quel traitement local ?",
+    ["Gouttes de fluoroquinolone"],
+    ["Pas d’ototoxicité", "Ofloxacine"],
+    "Traitement",
+    "Les aminosides peuvent léser l’oreille interne si le tympan est ouvert.",
+    ("Collège français d’ORL et de chirurgie cervicofaciale · Référentiel, item 150", "https://www.orlfrance.org"), saisie=unique("+Gouttes de fluoroquinolone", "Gouttes d’aminoside", "Gouttes de lidocaïne", "Eau oxygénée")))

@@ -744,3 +744,10 @@ C(Carte("v71-323-05", "323-12", "methodologie", "Nombre à traiter", "unique", 4
     "Calcul",
     "Réduction absolue de 5 points, donc 1/0,05 = 20 patients.",
     ("Collège national de pharmacologie médicale (CNPM) · Référentiel, item 323 Analyse critique et niveaux de preuve", "https://pharmacomedicale.org"), saisie=unique("+20", "5", "25", "80")))
+C(Carte("v71-323-06", "323-02", "methodologie", "Confusion maîtrisée", "unique", 5,
+    "Quel schéma d’étude équilibre les facteurs de confusion connus et inconnus ?",
+    ["Essai contrôlé randomisé"],
+    ["Tirage au sort", "Groupes comparables"],
+    "Schéma",
+    "Le hasard répartit aussi les facteurs que personne n’a mesurés.",
+    ("Collège national de pharmacologie médicale (CNPM) · Référentiel, item 323 Analyse critique et niveaux de preuve", "https://pharmacomedicale.org"), saisie=unique("+Essai contrôlé randomisé", "Cohorte prospective", "Étude cas-témoins", "Étude transversale")))

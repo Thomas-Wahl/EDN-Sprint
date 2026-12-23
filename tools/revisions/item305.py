@@ -390,3 +390,10 @@ C(Carte("v71-305-02", "305-02", "etiologies", "Ventre et reflux", "unique", 4,
     "État",
     "Maigreur, alcool et tabac vont plutôt avec le carcinome épidermoïde.",
     ("TNCD · Thésaurus national de cancérologie digestive, cancer de l’œsophage", "https://www.snfge.org/tncd"), saisie=unique("+Obésité abdominale", "Maigreur", "Grande taille", "Musculature forte")))
+C(Carte("v71-305-03", "305-02", "maladies", "Barrett", "unique", 4,
+    "Quel cancer naît d’une muqueuse de Barrett ?",
+    ["Adénocarcinome de l’œsophage"],
+    ["Reflux ancien", "Homme de plus de 50 ans"],
+    "Cancer",
+    "Le carcinome épidermoïde dépend surtout du tabac et de l’alcool.",
+    ("TNCD · Thésaurus national de cancérologie digestive, cancer de l’œsophage", "https://www.snfge.org/tncd"), saisie=unique("+Adénocarcinome de l’œsophage", "Carcinome épidermoïde", "Lymphome du MALT", "Tumeur stromale")))

@@ -1219,3 +1219,10 @@ C(Carte("v71-103-11", "103-07", "maladies", "Plongeur étourdi", "unique", 7,
     "Urgence",
     "Oxygène pur dès le bateau.",
     ("Collège français d’ORL · Vertiges", "https://www.orlfrance.org"), saisie=unique("+Accident de décompression", "Mal de mer", "Migraine vestibulaire", "Hypoglycémie")))
+C(Carte("v71-103-12", "103-06", "prises-en-charge", "Otolithes à replacer", "unique", 3,
+    "Que pratique-t-on contre des otolithes déplacés ?",
+    ["Manœuvre libératoire"],
+    ["Semont ou Epley", "Soulage en une séance"],
+    "Geste",
+    "Les antivertigineux au long cours sont inutiles.",
+    ("HAS · Vertige positionnel paroxystique bénin", "https://www.has-sante.fr"), saisie=unique("+Manœuvre libératoire", "Infiltration", "Ponction lombaire", "Méchage")))

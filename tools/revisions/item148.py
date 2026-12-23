@@ -1176,3 +1176,10 @@ C(Carte("v71-148-12", "148-13", "prises-en-charge", "Pus sous la dure-mère", "u
     "Spécialiste",
     "L’état peut se dégrader en quelques heures.",
     ("Collège français d’ORL · Rhinosinusites", "https://www.orlfrance.org"), saisie=unique("+Neurochirurgien", "Dentiste", "Cardiologue", "Pneumologue")))
+C(Carte("v71-148-13", "148-13", "complications", "Bosse molle", "unique", 7,
+    "Pott’s puffy tumor : quelle infection se cache dessous ?",
+    ["Ostéite du frontal"],
+    ["Sinusite négligée", "Adolescent"],
+    "Infection",
+    "Un scanner injecté cherche un empyème associé.",
+    ("Collège français d’ORL · Rhinosinusites", "https://www.orlfrance.org"), saisie=unique("+Ostéite du frontal", "Mastoïdite", "Dacryocystite", "Folliculite")))

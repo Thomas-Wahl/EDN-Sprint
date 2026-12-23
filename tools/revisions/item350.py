@@ -1012,3 +1012,17 @@ C(Carte("v71-350-05", "350-05", "biologie", "Gravité en dix minutes", "unique",
     "Dosage",
     "Élevé, il impose l’avis de réanimation et du chirurgien.",
     ("SFD-SPILF 2019 · Dermohypodermites bactériennes nécrosantes et non nécrosantes", "https://www.sfdermato.org"), saisie=unique("+Lactate", "Fer", "Ferritine", "VS")))
+C(Carte("v71-350-06", "350-02", "maladies", "Trait rouge vers l’aine", "unique", 4,
+    "Quelle inflammation dessine un trait rouge remontant vers l’aine ?",
+    ["Lymphangite"],
+    ["Ganglion douloureux", "Plaie du pied"],
+    "Inflammation",
+    "Elle suit une porte d’entrée comme une griffure ou un intertrigo.",
+    ("CEDEF · Collège des enseignants de dermatologie, référentiel", "https://www.sfdermato.org"), saisie=unique("+Lymphangite", "Érythème noueux", "Eczéma", "Zona")))
+C(Carte("v71-350-07", "350-02", "maladies", "IRM avant la radio", "unique", 5,
+    "Quelle infection l’IRM dépiste-t-elle avant la radiographie chez l’enfant ?",
+    ["Ostéomyélite aiguë"],
+    ["Métaphyse", "Hémocultures avant traitement"],
+    "Infection",
+    "Les signes radiologiques apparaissent après dix jours.",
+    ("CEDEF · Collège des enseignants de dermatologie, référentiel", "https://www.sfdermato.org"), saisie=unique("+Ostéomyélite aiguë", "Cellulite orbitaire", "Impétigo", "Lymphangite")))

@@ -672,3 +672,10 @@ C(Carte("v71-200-01", "200-11", "maladies", "Rotule déboîtée", "unique", 4,
     "Lésion",
     "On cherche un fragment ostéochondral par radiographies et souvent une IRM.",
     ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 200", "https://www.rhumatologie.asso.fr"), saisie=unique("+Luxation de la rotule", "Rupture du tendon quadricipital", "Kyste poplité", "Entorse du péroné")))
+C(Carte("v71-200-02", "200-02", "signes", "Poignée de main douloureuse", "unique", 5,
+    "Quelle manœuvre serre l’avant-pied ou les têtes métacarpiennes ?",
+    ["Squeeze test"],
+    ["Douleur à la pression transversale", "PR débutante"],
+    "Manœuvre",
+    "Positif, il fait adresser au rhumatologue sans attendre.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 200", "https://www.rhumatologie.asso.fr"), saisie=unique("+Squeeze test", "Test de Phalen", "Test de Finkelstein", "Test de Schober")))

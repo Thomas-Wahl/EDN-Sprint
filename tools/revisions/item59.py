@@ -1179,3 +1179,17 @@ C(Carte("v71-059-06", "059-10", "sante-publique", "Appartement et maladie", "uni
     "Condition",
     "Une équipe coordonne soins et droits.",
     ("Ministère de la Santé · Accès aux soins des personnes démunies", "https://sante.gouv.fr"), saisie=unique("+Maladie chronique", "Maladie aiguë bénigne", "Fracture simple", "Allergie saisonnière")))
+C(Carte("v71-059-07", "059-02", "sante-publique", "Pensée de Castel", "unique", 7,
+    "Robert Castel : quelle zone suit la vulnérabilité sociale ?",
+    ["Désaffiliation"],
+    ["Plus d’emploi", "Plus de liens proches"],
+    "Zone",
+    "Castel distingue trois zones : intégration, vulnérabilité, puis cette dernière.",
+    ("INSEE · Pauvreté et niveaux de vie", "https://www.insee.fr"), saisie=unique("+Désaffiliation", "Intégration", "Assistance", "Mobilité")))
+C(Carte("v71-059-08", "059-02", "sante-publique", "Treize biens courants", "unique", 7,
+    "Insee : quelle privation définit le manque de cinq biens courants sur treize ?",
+    ["Matérielle et sociale"],
+    ["Chauffer son logement", "Remplacer des vêtements"],
+    "Privation",
+    "Elle complète la mesure de la pauvreté par le revenu.",
+    ("INSEE · Pauvreté et niveaux de vie", "https://www.insee.fr"), saisie=unique("+Matérielle et sociale", "Affective", "Alimentaire et sanitaire", "Culturelle et scolaire")))

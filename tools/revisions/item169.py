@@ -937,3 +937,10 @@ C(Carte("v71-169-18", "169-05", "germes", "Mononucléose sans EBV", "unique", 5,
     "Virus",
     "CMV et toxoplasme sont les autres causes à tester.",
     ("CMIT · E. Pilly, ECN Pilly, item 169", "https://www.infectiologie.com"), saisie=unique("+VIH", "Hépatite C", "Rougeole", "Grippe")))
+C(Carte("v71-169-19", "169-16", "maladies", "Coins de bouche", "unique", 4,
+    "Chéilite angulaire : quel est son autre nom ?",
+    ["Perlèche"],
+    ["Commissure fissurée", "Candida ou staphylocoque"],
+    "Nom",
+    "Une carence en fer ou un appareil dentaire mal adapté la favorise.",
+    ("CMIT · E. Pilly, ECN Pilly, item 169", "https://www.infectiologie.com"), saisie=unique("+Perlèche", "Muguet", "Aphte", "Glossite")))

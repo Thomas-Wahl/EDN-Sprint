@@ -1265,3 +1265,10 @@ C(Carte("v71-095-14", "095-11", "imagerie", "Nerf ralenti", "unique", 6,
     "Conduction",
     "Le retard moteur signe une forme plus avancée.",
     ("HAS · Syndrome du canal carpien : prise en charge (2012)", "https://www.has-sante.fr"), saisie=unique("+Conduction sensitive", "Conduction motrice", "Réflexe H", "Onde F du pied")))
+C(Carte("v71-095-15", "095-05", "signes", "Douleur ressentie ailleurs", "unique", 6,
+    "Comment nomme-t-on une douleur du rachis ressentie à distance sans lésion nerveuse ?",
+    ["Douleur projetée"],
+    ["Pas de trajet dermatomal", "Fesse ou haut de cuisse"],
+    "Nom",
+    "Elle vient des articulations ou des disques et ne dépasse guère le genou.",
+    ("COFER · Collège français des enseignants en rhumatologie, référentiel", "https://www.rhumatologie.asso.fr"), saisie=unique("+Douleur projetée", "Douleur fantôme", "Douleur neuropathique", "Douleur psychogène")))

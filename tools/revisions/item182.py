@@ -498,3 +498,10 @@ C(Carte("v71-182-11", "182-01", "sante-publique", "Preuve inutile", "unique", 5,
     "Charge",
     "La faute inexcusable de l’employeur est un autre recours.",
     ("INRS · Tableaux des maladies professionnelles et prévention de la désinsertion professionnelle", "https://www.inrs.fr"), saisie=unique("+Aucune preuve", "La faute de l’employeur", "Le lien de causalité", "La durée de l’arrêt")))
+C(Carte("v71-182-12", "182-03", "sante-publique", "Reclasser ou licencier", "unique", 7,
+    "Inaptitude : au bout de quel délai l’employeur reprend-il le salaire ?",
+    ["Un mois"],
+    ["Sans reclassement ni licenciement", "Court dès l’avis d’inaptitude"],
+    "Délai",
+    "Ce délai laisse chercher un poste compatible.",
+    ("Code du travail · Articles R4624-29 à R4624-34 (visites de pré-reprise et de reprise) et L1226-7 à L1226-17", "https://www.legifrance.gouv.fr"), saisie=unique("+Un mois", "Une semaine", "Trois mois", "Six mois")))

@@ -538,3 +538,10 @@ C(Carte("v71-097-04", "097-03", "etiologies", "Épisode déclencheur", "unique",
     "Événement",
     "Les anticorps formés contre le microbe reconnaissent aussi le nerf.",
     ("Collège des enseignants de neurologie (CEN) · Référentiel, item 97 Syndrome de Guillain-Barré", "https://www.cen-neurologie.fr"), saisie=unique("+Une infection", "Un traumatisme", "Un jeûne", "Une grossesse")))
+C(Carte("v71-097-05", "097-07", "complications", "Fausse route", "unique", 3,
+    "Quelle infection suit une fausse route ?",
+    ["Pneumopathie d’inhalation"],
+    ["Lobe inférieur droit", "Déglutition altérée"],
+    "Infection",
+    "Toute atteinte bulbaire impose l’arrêt des repas par la bouche.",
+    ("Collège des enseignants de neurologie (CEN) · Référentiel, item 97 Syndrome de Guillain-Barré", "https://www.cen-neurologie.fr"), saisie=unique("+Pneumopathie d’inhalation", "Pleurésie tuberculeuse", "Bronchiolite", "Coqueluche")))

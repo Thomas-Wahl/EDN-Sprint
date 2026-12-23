@@ -1147,3 +1147,17 @@ C(Carte("v71-149-03", "149-21", "maladies", "Un seul côté creusé", "unique", 
     "Diagnostic",
     "Palper l’amygdale : un cancer ou un chancre lui ressemblent.",
     ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Angine de Vincent", "Herpangine", "Scarlatine", "Mononucléose")))
+C(Carte("v71-149-04", "149-07", "medicaments", "Josamycine", "unique", 3,
+    "À quelle classe appartiennent josamycine et azithromycine ?",
+    ["Macrolide"],
+    ["Résistances du streptocoque", "Allergie à la pénicilline"],
+    "Classe",
+    "On les réserve à l’allergie vraie aux bêta-lactamines.",
+    ("SPILF-SFP-GPIP 2021 · Antibiothérapie des infections ORL", "https://www.infectiologie.com"), saisie=unique("+Macrolide", "Pénicilline", "Quinolone", "Cycline")))
+C(Carte("v71-149-05", "149-07", "medicaments", "Langue framboisée", "unique", 3,
+    "Que prescrire devant une éruption granitée avec langue rouge ?",
+    ["Amoxicilline orale"],
+    ["Six jours", "Éviction de deux jours"],
+    "Antibiotique",
+    "C’est le même traitement que l’angine à streptocoque A.",
+    ("SPILF-SFP-GPIP 2021 · Antibiothérapie des infections ORL", "https://www.infectiologie.com"), saisie=unique("+Amoxicilline orale", "Azithromycine", "Ceftriaxone injectable", "Cotrimoxazole")))

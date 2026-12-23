@@ -1124,3 +1124,10 @@ C(Carte("v71-081-13", "081-08", "complications", "Myope et sang", "unique", 7,
     "Lésion",
     "Angiographie et OCT en quelques jours, puis injection.",
     ("Collège des ophtalmologistes universitaires de France · Référentiel", "https://www.sfo-online.fr"), saisie=unique("+Néovaisseaux choroïdiens", "Kyste de l’iris", "Cataracte", "Opacité du vitré")))
+C(Carte("v71-081-14", "081-04", "mecanismes", "Constriction de la pupille", "unique", 6,
+    "Quel nerf commande la constriction de la pupille droite ?",
+    ["Nerf oculomoteur droit"],
+    ["Fibres parasympathiques", "Ganglion ciliaire"],
+    "Nerf",
+    "Sa compression par un anévrisme donne une mydriase.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel", "https://www.sfo-online.fr"), saisie=unique("+Nerf oculomoteur droit", "Nerf trijumeau droit", "Nerf abducens droit", "Nerf facial droit")))

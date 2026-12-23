@@ -1197,3 +1197,17 @@ C(Carte("v71-356-08", "356-09", "signes", "Secousse", "unique", 4,
     "Geste",
     "La toux ou un saut à cloche-pied secoue le péritoine enflammé.",
     ("WSES · Jerusalem guidelines, appendicite aiguë (2020)", "https://doi.org/10.1186/s13017-020-00306-3"), saisie=unique("+La toux", "Le comptage à voix haute", "La fermeture des yeux", "Le serrement des poings")))
+C(Carte("v71-356-09", "356-17", "medicaments", "Anaérobies au bloc", "unique", 7,
+    "Quelle céphalosporine active sur les anaérobies sert au bloc digestif ?",
+    ["Céfoxitine"],
+    ["2 g à l’induction", "Dose unique"],
+    "Molécule",
+    "Elle évite d’associer le métronidazole.",
+    ("WSES · Jerusalem guidelines, appendicite aiguë (2020)", "https://doi.org/10.1186/s13017-020-00306-3"), saisie=unique("+Céfoxitine", "Céfazoline", "Céfixime", "Ceftriaxone")))
+C(Carte("v71-356-10", "356-17", "complications", "Cicatrice qui suinte", "unique", 2,
+    "Quelle complication donne une cicatrice rouge, chaude et fluctuante ?",
+    ["Abcès de paroi"],
+    ["Entre J5 et J10", "Désunion et mèche"],
+    "Complication",
+    "Ouvrir quelques points suffit, l’antibiotique est rarement utile.",
+    ("WSES · Jerusalem guidelines, appendicite aiguë (2020)", "https://doi.org/10.1186/s13017-020-00306-3"), saisie=unique("+Abcès de paroi", "Éventration", "Chéloïde", "Hématome ancien")))

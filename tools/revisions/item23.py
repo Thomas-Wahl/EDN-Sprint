@@ -1141,3 +1141,10 @@ C(Carte("v71-023-13", "023-10", "etiologies", "Utérus trop petit", "unique", 4,
     "Cause",
     "Un oligoamnios et une erreur de terme se cherchent aussi.",
     ("HAS 2016 · Suivi et orientation des femmes enceintes selon les situations à risque", "https://www.has-sante.fr"), saisie=unique("+Retard de croissance", "Gémellité", "Macrosomie", "Hydramnios")))
+C(Carte("v71-023-14", "023-03", "imagerie", "Clarté nucale", "unique", 4,
+    "Quel examen mesure la clarté nucale du fœtus ?",
+    ["Échographie à 11-13 SA"],
+    ["Dépistage de la trisomie 21", "Sert aussi à dater"],
+    "Examen",
+    "La mesure se combine à l’âge maternel et aux marqueurs sériques.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique", "https://www.cngof.fr"), saisie=unique("+Échographie à 11-13 SA", "Échographie à 22 SA", "Échographie à 32 SA", "Amniocentèse")))

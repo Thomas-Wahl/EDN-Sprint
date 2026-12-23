@@ -621,3 +621,17 @@ C(Carte("v71-208-07", "208-04", "signes", "Voix et artère", "unique", 9,
     "Syndrome",
     "Le nerf est coincé entre l’aorte et l’artère pulmonaire.",
     ("Collège des enseignants de pneumologie (CEP) · Référentiel de pneumologie, item 208 Insuffisance respiratoire chronique", "https://cep.splf.fr"), saisie=unique("+Syndrome d’Ortner", "Syndrome de Pancoast", "Syndrome de Dressler", "Syndrome de Horton")))
+C(Carte("v71-208-08", "208-08", "biologie", "Maux de tête du matin", "unique", 4,
+    "Quelle anomalie des gaz du sang donne céphalées matinales et astérixis ?",
+    ["Hypercapnie"],
+    ["Sueurs", "Hypoventilation nocturne"],
+    "Anomalie",
+    "Elle favorise aussi la rétention de sel et les œdèmes.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel de pneumologie, item 208 Insuffisance respiratoire chronique", "https://cep.splf.fr"), saisie=unique("+Hypercapnie", "Hyperoxie", "Alcalose respiratoire", "Hypocapnie")))
+C(Carte("v71-208-09", "208-10", "mecanismes", "Perfusé mais non ventilé", "unique", 5,
+    "Alvéoles pleines mais perfusées : quel mécanisme d’hypoxémie ?",
+    ["Shunt vrai"],
+    ["Ne répond pas à l’oxygène", "SDRA"],
+    "Mécanisme",
+    "La PEP rouvre des alvéoles et le réduit.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel de pneumologie, item 208 Insuffisance respiratoire chronique", "https://cep.splf.fr"), saisie=unique("+Shunt vrai", "Hypoventilation", "Espace mort", "Trouble de diffusion")))

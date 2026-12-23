@@ -502,3 +502,10 @@ C(Carte("v71-034-08", "034-06", "complications", "Fièvre sans foyer", "unique",
     "Cause",
     "Héparine et antibiotiques associés.",
     ("CNGOF · Référentiel de gynécologie-obstétrique, item 34 Suites de couches pathologiques", "https://cngof.fr"), saisie=unique("+Thrombophlébite pelvienne", "Endométriose", "Kyste ovarien", "Mastose")))
+C(Carte("v71-034-09", "034-05", "prises-en-charge", "Utérus à vider", "unique", 4,
+    "Fausse couche incomplète qui saigne beaucoup : quel geste ?",
+    ["Aspiration endo-utérine"],
+    ["Sous échographie", "Risque de synéchies"],
+    "Geste",
+    "C’est aussi le traitement d’un débris placentaire hémorragique.",
+    ("CNGOF · RPC Hémorragies du post-partum (2014) et Prévention de la maladie thromboembolique veineuse en post-partum (2015)", "https://cngof.fr"), saisie=unique("+Aspiration endo-utérine", "Cerclage", "Hystérectomie", "Laparotomie")))

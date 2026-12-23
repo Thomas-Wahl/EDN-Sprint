@@ -950,3 +950,10 @@ C(Carte("v71-272-13", "272-14", "mecanismes", "Avant le cancer gastrique", "uniq
     "Lésion",
     "Étendue, elle justifie une surveillance endoscopique tous les trois ans.",
     ("Collégiale des universitaires en hépato-gastro-entérologie (CDU-HGE) · Référentiel, item 272", "https://www.snfge.org"), saisie=unique("+Métaplasie intestinale", "Hyperplasie lymphoïde", "Ulcération", "Hamartome")))
+C(Carte("v71-272-14", "272-13", "medicaments", "Selles sous fer", "unique", 4,
+    "Supplément de fer oral : de quelle couleur deviennent les selles ?",
+    ["Noires"],
+    ["Sans odeur fétide", "Prévenir le patient"],
+    "Couleur",
+    "Cette couleur ne traduit pas un saignement.",
+    ("HAS 2017 · Diagnostic et traitement de l’infection à Helicobacter pylori chez l’adulte", "https://www.has-sante.fr"), saisie=unique("+Noires", "Blanches", "Rouges", "Jaunes")))

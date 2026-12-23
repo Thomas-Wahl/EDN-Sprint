@@ -1473,3 +1473,31 @@ C(Carte("v71-151-06", "151-16", "medicaments", "Après le neurochirurgien", "uni
     "Antibiotique",
     "Le matériel étranger doit souvent être retiré.",
     ("SPILF · Méningites bactériennes aiguës communautaires", "https://recospilf.infectiologie.com/pathologie/neuromeningees/meningites-bacteriennes-aigues-communautaires-a-lexclusion-du-nouveau-ne/"), saisie=unique("+Vancomycine", "Amoxicilline", "Azithromycine", "Métronidazole")))
+C(Carte("v71-151-07", "151-16", "medicaments", "Contre Listeria", "unique", 4,
+    "Quel antibiotique agit sur Listeria, contrairement aux céphalosporines ?",
+    ["Amoxicilline"],
+    ["Ajoutée chez le sujet âgé", "Avec la gentamicine"],
+    "Antibiotique",
+    "Les céphalosporines sont inactives sur ce bacille à Gram positif.",
+    ("SPILF · Méningites bactériennes aiguës communautaires", "https://recospilf.infectiologie.com/pathologie/neuromeningees/meningites-bacteriennes-aigues-communautaires-a-lexclusion-du-nouveau-ne/"), saisie=unique("+Amoxicilline", "Aztréonam", "Métronidazole", "Clindamycine")))
+C(Carte("v71-151-08", "151-16", "medicaments", "Carbapénème et méninges", "unique", 7,
+    "Quel carbapénème préfère-t-on dans une infection du système nerveux ?",
+    ["Méropénem"],
+    ["Peu convulsivant", "Forte dose"],
+    "Molécule",
+    "L’imipénem abaisse davantage le seuil épileptogène.",
+    ("SPILF · Méningites bactériennes aiguës communautaires", "https://recospilf.infectiologie.com/pathologie/neuromeningees/meningites-bacteriennes-aigues-communautaires-a-lexclusion-du-nouveau-ne/"), saisie=unique("+Méropénem", "Ertapénem", "Imipénem", "Témocilline")))
+C(Carte("v71-151-09", "151-16", "germes", "Fromage et tronc cérébral", "unique", 5,
+    "Quelle bactérie des aliments donne une rhombencéphalite ?",
+    ["Listeria"],
+    ["Fromage au lait cru", "Paralysie de nerfs crâniens"],
+    "Bactérie",
+    "Les terrains à risque sont le grand âge, la grossesse et l’immunodépression.",
+    ("SPILF · Méningites bactériennes aiguës communautaires", "https://recospilf.infectiologie.com/pathologie/neuromeningees/meningites-bacteriennes-aigues-communautaires-a-lexclusion-du-nouveau-ne/"), saisie=unique("+Listeria", "Salmonella", "Campylobacter", "Yersinia")))
+C(Carte("v71-151-10", "151-19", "medicaments", "Injection à domicile", "unique", 3,
+    "Quelle céphalosporine éradique le portage du méningocoque en une dose ?",
+    ["Ceftriaxone"],
+    ["Voie veineuse ou musculaire", "Avant le transfert"],
+    "Antibiotique",
+    "Une dose unique sert aussi de prophylaxie chez la femme enceinte.",
+    ("CMIT · Pilly étudiant, item 151", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-151-web.pdf"), saisie=unique("+Ceftriaxone", "Azithromycine", "Gentamicine", "Clindamycine")))

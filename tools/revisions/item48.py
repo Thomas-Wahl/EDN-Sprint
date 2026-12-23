@@ -646,3 +646,17 @@ C(Carte("v71-048-05", "048-02", "prises-en-charge", "Graisses permises", "unique
     "Nutriment",
     "Ajouter une cuillère d’huile de colza ou de noix dans la purée.",
     ("ESPGHAN Committee on Nutrition · Complementary feeding: a position paper, J Pediatr Gastroenterol Nutr 2017", "https://doi.org/10.1097/MPG.0000000000001454"), saisie=unique("+Lipides", "Sucres rapides", "Sel", "Protéines")))
+C(Carte("v71-048-06", "048-02", "mecanismes", "Neuf calories", "unique", 2,
+    "Quel nutriment apporte 9 kcal par gramme ?",
+    ["Lipides"],
+    ["Moitié de l’énergie du lait maternel", "Huile crue dans la purée"],
+    "Nutriment",
+    "Le nourrisson en a besoin pour grandir et myéliniser.",
+    ("ESPGHAN Committee on Nutrition · Complementary feeding: a position paper, J Pediatr Gastroenterol Nutr 2017", "https://doi.org/10.1097/MPG.0000000000001454"), saisie=unique("+Lipides", "Glucides", "Protéines", "Fibres")))
+C(Carte("v71-048-07", "048-02", "mecanismes", "DHA", "unique", 5,
+    "À quoi sert surtout le DHA du lait maternel ?",
+    ["Développement cérébral"],
+    ["Acide gras à longue chaîne", "Rétine aussi"],
+    "Rôle",
+    "Poisson gras et huile de colza en apportent.",
+    ("ESPGHAN Committee on Nutrition · Complementary feeding: a position paper, J Pediatr Gastroenterol Nutr 2017", "https://doi.org/10.1097/MPG.0000000000001454"), saisie=unique("+Développement cérébral", "Coagulation", "Minéralisation osseuse", "Immunité digestive")))

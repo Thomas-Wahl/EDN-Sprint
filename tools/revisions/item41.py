@@ -377,3 +377,17 @@ C(Carte("v71-041-07", "041-05", "complications", "Difficulté à concevoir", "un
     "Conséquence",
     "La maladie n’empêche pas la plupart des femmes d’être enceintes.",
     ("HAS-CNGOF · Prise en charge de l’endométriose, recommandations de bonne pratique (2017)", "https://www.has-sante.fr"), saisie=unique("+Infertilité", "Grossesse gémellaire", "Macrosomie", "Puberté tardive")))
+C(Carte("v71-041-08", "041-05", "signes", "Ligaments utérosacrés", "unique", 5,
+    "Quelle plainte donnent des nodules des ligaments utérosacrés ?",
+    ["Dyspareunie profonde"],
+    ["Selon la position", "Persiste après le rapport"],
+    "Plainte",
+    "Le toucher vaginal reproduit cette douleur.",
+    ("HAS-CNGOF · Prise en charge de l’endométriose, recommandations de bonne pratique (2017)", "https://www.has-sante.fr"), saisie=unique("+Dyspareunie profonde", "Vulvodynie", "Leucorrhées", "Prurit vulvaire")))
+C(Carte("v71-041-09", "041-05", "complications", "Uretère serré sans bruit", "unique", 6,
+    "Que risque un rein derrière un uretère sténosé et indolore ?",
+    ["Destruction rénale"],
+    ["Hydronéphrose silencieuse", "Échographie systématique"],
+    "Risque",
+    "Toute endométriose profonde impose de regarder les reins.",
+    ("HAS-CNGOF · Prise en charge de l’endométriose, recommandations de bonne pratique (2017)", "https://www.has-sante.fr"), saisie=unique("+Destruction rénale", "Glomérulonéphrite", "Lithiase", "Kyste simple")))

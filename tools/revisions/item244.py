@@ -806,3 +806,17 @@ C(Carte("v71-244-13", "244-01", "signes", "Sinus caverneux", "unique", 7,
     "Nerf",
     "Une paralysie brutale avec céphalée : penser à l’apoplexie.",
     ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques · Référentiel, item 244", "https://www.sfendocrino.org"), saisie=unique("+Nerf III", "Nerf VII", "Nerf IX", "Nerf XII")))
+C(Carte("v71-244-14", "244-03", "biologie", "Gonadotrophines freinées", "unique", 5,
+    "Hyperprolactinémie : que deviennent les gonadotrophines ?",
+    ["FSH et LH basses"],
+    ["Aménorrhée ou impuissance", "Testostérone basse"],
+    "Profil",
+    "Le même profil s’observe dans l’anorexie mentale.",
+    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques · Référentiel, item 244", "https://www.sfendocrino.org"), saisie=unique("+FSH et LH basses", "FSH et LH hautes", "TSH haute", "ACTH haute")))
+C(Carte("v71-244-15", "244-03", "biologie", "Deux axes, un test", "unique", 7,
+    "Quel test stimule à la fois cortisol et hormone de croissance ?",
+    ["Hypoglycémie insulinique"],
+    ["Glycémie sous 0,4 g/L", "Interdit si épilepsie ou angor"],
+    "Test",
+    "Le stress provoqué réveille les deux axes en une demi-heure.",
+    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques · Référentiel, item 244", "https://www.sfendocrino.org"), saisie=unique("+Hypoglycémie insulinique", "Test au Synacthène", "Freinage minute", "Charge orale en glucose")))

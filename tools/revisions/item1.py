@@ -350,3 +350,10 @@ C(Carte("v71-001-02", "001-07", "signes", "Évaluation du stress", "unique", 7,
     "Étape",
     "La première évaluation juge la menace, la suivante juge les moyens d’y répondre.",
     ("Collège des enseignants de sciences humaines et sociales en médecine · Référentiel, item 1 Relation médecin-malade", "https://www.cnfu-shs.fr"), saisie=unique("+Évaluation secondaire", "Évaluation primaire", "Évaluation tertiaire", "Évaluation automatique")))
+C(Carte("v71-001-03", "001-07", "sante-publique", "Père du coping", "unique", 6,
+    "Quels psychologues ont défini le coping en 1984 ?",
+    ["Lazarus et Folkman"],
+    ["Transaction entre personne et milieu", "Évaluation primaire puis secondaire"],
+    "Auteurs",
+    "Le coping regroupe les efforts pour faire face à une situation.",
+    ("Collège des enseignants de sciences humaines et sociales en médecine · Référentiel, item 1 Relation médecin-malade", "https://www.cnfu-shs.fr"), saisie=unique("+Lazarus et Folkman", "Balint et Rogers", "Beck et Ellis", "Miller et Rollnick")))

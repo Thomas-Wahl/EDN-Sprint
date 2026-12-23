@@ -984,3 +984,10 @@ C(Carte("v71-219-14", "219-18", "medicaments", "Anémie et angor", "unique", 3,
     "Traitement",
     "Le fer vient ensuite, pour reconstituer les réserves.",
     ("Collège français des enseignants d’hématologie · Référentiel, item 219", "https://www.sfh.hematologie.net"), saisie=unique("+Transfusion", "Fer oral seul", "Vitamine B12", "Érythropoïétine")))
+C(Carte("v71-219-15", "219-15", "seuils", "Fer et cœur malade", "unique", 7,
+    "Insuffisance cardiaque : sous quelle ferritine parle-t-on de carence martiale ?",
+    ["100 µg/L"],
+    ["Ou jusqu’à 299 si saturation basse", "Fer intraveineux possible"],
+    "Seuil",
+    "Le seuil est relevé car l’inflammation élève la ferritine.",
+    ("HAS · Choix des examens du métabolisme du fer en cas de suspicion de carence ou de surcharge, 2011", "https://www.has-sante.fr"), saisie=unique("+100 µg/L", "10 µg/L", "15 µg/L", "500 µg/L")))

@@ -953,3 +953,10 @@ C(Carte("v71-225-03", "225-15", "seuils", "Pression tolérée", "unique", 7,
     "Cible",
     "Remonter la pression ferait céder l’hématome qui tamponne la brèche.",
     ("ESVS · Clinical practice guidelines on the management of abdominal aorto-iliac artery aneurysms, Eur J Vasc Endovasc Surg 2024", "https://doi.org/10.1016/j.ejvs.2023.11.002"), saisie=unique("+Non, viser 80 à 90 mmHg", "Oui, viser 120 mmHg", "Oui, viser 150 mmHg", "Non, viser 40 mmHg")))
+C(Carte("v71-225-04", "225-06", "signes", "Jambe hors du lit", "unique", 3,
+    "Artérite : quel symptôme fait pendre la jambe hors du lit ?",
+    ["Douleur de repos"],
+    ["Orteils et avant-pied", "Plus de deux semaines"],
+    "Symptôme",
+    "C’est le stade III de Leriche et Fontaine.",
+    ("ESC/ESVS · Guidelines on the diagnosis and treatment of peripheral arterial diseases, Eur Heart J 2018", "https://doi.org/10.1093/eurheartj/ehx095"), saisie=unique("+Douleur de repos", "Crampe d’effort", "Prurit", "Impatiences")))
