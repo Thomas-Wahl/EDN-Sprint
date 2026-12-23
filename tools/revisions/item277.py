@@ -1095,3 +1095,10 @@ C(Carte("v70-277-16", "277-21", "complications", "Lithiase biliaire", "unique", 
     "Repère",
     "Lipasémie si douleur.",
     ("Collégiale des universitaires en hépato-gastro-entérologie (CDU-HGE) · Référentiel, item 277", "https://www.snfge.org"), saisie=unique("+Pancréatite aiguë", "Perforation", "Hémorragie", "Angiocholite")))
+C(Carte("v71-277-01", "277-12", "imagerie", "Aérobilie ou calcul", "unique", 10,
+    "Bili-IRM : image arrondie flottant à la surface de la bile. Nature ?",
+    ["Bulle d’air"],
+    ["Patient sur le dos", "Hyposignal"],
+    "Nature",
+    "L’air monte, le calcul tombe dans la partie déclive. L’aérobilie est fréquente après sphinctérotomie.",
+    ("Collégiale des universitaires en hépato-gastro-entérologie (CDU-HGE) · Référentiel, item 277", "https://www.snfge.org"), saisie=unique("+Bulle d’air", "Calcul", "Tumeur", "Caillot")))

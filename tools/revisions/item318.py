@@ -295,3 +295,10 @@ C(Carte("v70-318-03", "318-06", "sante-publique", "LLC", "unique", 7,
     "Santé publique",
     "Traiter si maladie active.",
     ("iwCLL · Guidelines for diagnosis, indications for treatment of CLL (Hallek 2018), doi:10.1182/blood-2017-09-806398", "https://doi.org/10.1182/blood-2017-09-806398"), saisie=unique("+Surveillance", "Allogreffe", "Chimiothérapie immédiate", "Radiothérapie")))
+C(Carte("v71-318-01", "318-03", "biologie", "Découverte d’une LLC", "unique", 5,
+    "Homme de 70 ans sans symptôme, lymphocytes à 18 G/L : quelle hémopathie ?",
+    ["Leucémie lymphoïde chronique"],
+    ["Hyperlymphocytose durable", "Immunophénotypage"],
+    "Hémopathie",
+    "Le frottis montre de petits lymphocytes mûrs et des ombres de Gumprecht. L’immunophénotypage du sang suffit au diagnostic.",
+    ("Société française d’hématologie · Référentiel, item 318 Leucémie lymphoïde chronique", "https://sfh.hematologie.net"), saisie=unique("+Leucémie lymphoïde chronique", "Leucémie aiguë lymphoblastique", "Maladie de Vaquez", "Maladie de Hodgkin")))

@@ -958,3 +958,17 @@ C(Carte("v70-050-25", "050-03", "imagerie", "Bourses de l’enfant", "unique", 7
     "Exploration",
     "Ne jamais ponctionner.",
     ("Collège français des urologues · Référentiel d’urologie, item 50", "https://www.urofrance.org"), saisie=unique("+Échographie", "Scanner", "IRM cérébrale", "Ponction")))
+C(Carte("v71-050-01", "050-05", "imagerie", "Orchi-épididymite du sujet âgé", "unique", 7,
+    "Orchi-épididymite après 60 ans : que chercher à l’échographie vésicale ?",
+    ["Résidu post-mictionnel"],
+    ["Obstacle prostatique", "Entérobactéries"],
+    "Anomalie",
+    "Après 60 ans, une mauvaise vidange vésicale favorise l’infection. Traiter l’obstacle prévient les récidives.",
+    ("SPILF · Infections sexuellement transmissibles et orchi-épididymites", "https://www.infectiologie.com"), saisie=unique("+Résidu post-mictionnel", "Pneumopéritoine", "Ascite", "Globe oculaire")))
+C(Carte("v71-050-02", "050-05", "imagerie", "Orchi-épididymite", "unique", 6,
+    "Orchi-épididymite non améliorée après 72 heures : quel examen ?",
+    ["Échographie scrotale"],
+    ["Fièvre persistante", "Traitement bien pris"],
+    "Examen",
+    "On cherche un abcès, une ischémie du testicule ou une tumeur sous-jacente.",
+    ("SPILF · Infections sexuellement transmissibles et orchi-épididymites", "https://www.infectiologie.com"), saisie=unique("+Échographie scrotale", "IRM lombaire", "Spermogramme", "Biopsie testiculaire")))

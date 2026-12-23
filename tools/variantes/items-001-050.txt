@@ -24521,3 +24521,129 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Après l’entretien psychosocial, combien de temps attendre avant l’IVG ?
 ~ Entretien psychosocial fait : quand l’IVG devient-elle possible ?
 - 24 heures / 72 heures / 10 jours
+
+@ r61-v71-004-01
+= AMDEC : fréquence, gravité et quel troisième critère ? ⇒ Détectabilité
+~ Quelle troisième note complète la fréquence et la gravité dans l’AMDEC ?
+~ Équipe notant chaque panne possible d’une perfusion : fréquence, gravité et quoi d’autre ?
+- Rentabilité / Durée / Popularité
+
+@ r61-v71-004-02
+= Criticité d’un risque : quel calcul ? ⇒ Fréquence × gravité
+~ Comment hiérarchise-t-on les risques d’une cartographie ?
+~ Chutes, erreurs d’identité, incendie : comment calculer lequel traiter d’abord ?
+- Nombre de lits × âge / Coût ÷ effectif / Délai + distance
+
+@ r61-v71-004-03
+= « Jamais la première fois sur le patient » : quelle méthode pédagogique ? ⇒ Simulation en santé
+~ S’entraîner à l’intubation sans danger pour personne : quelle méthode ?
+~ Équipe répétant un arrêt cardiaque sur mannequin, puis débriefing : quelle méthode ?
+- Audit clinique / Garde doublée / Examen écrit
+
+@ r61-v71-004-04
+= Erreur commise mais arrêtée avant d’atteindre le patient : quelle barrière ? ⇒ Barrière de récupération
+~ Quelle barrière intercepte une erreur déjà faite ?
+~ Mauvaise poche de sang repérée au contrôle ultime au lit : quelle barrière a joué ?
+- Barrière architecturale / Barrière financière / Barrière juridique
+
+@ r61-v71-028-01
+= Femme enceinte, bactériurie significative : quel symptôme fait parler de cystite ? ⇒ Brûlures mictionnelles
+~ Quel signe sépare la cystite gravidique de la simple colonisation ?
+~ Enceinte de 5 mois, 10⁵ UFC/mL à E. coli : quelle plainte change le diagnostic ?
+- Vomissements matinaux / Mouvements fœtaux vifs / Prurit des paumes
+
+@ r61-v71-032-01
+= Nouveau-né de mère diabétique : quel dosage dans les premières heures ? ⇒ Glycémie
+~ Que surveille-t-on chez un bébé macrosome dès la première tétée ?
+~ Bébé de 4 500 g, mère sous insuline, trémulations à 2 heures : quel dosage ?
+- Lactates / Lipase / Hémoculture
+
+@ r61-v71-032-02
+= Examen du nouveau-né : quels pouls dépistent une coarctation de l’aorte ? ⇒ Pouls fémoraux
+~ Où pose-t-on les doigts chez chaque nouveau-né pour vérifier l’aorte ?
+~ Nouveau-né bien rose à J2, examen de sortie : quels pouls palper ?
+- Pouls temporaux / Pouls axillaires / Pouls poplités
+
+@ r61-v71-019-02
+= Quel organisme recouvre les cotisations sociales ? ⇒ URSSAF
+~ À qui un employeur verse-t-il les cotisations de ses salariés ?
+~ Médecin qui embauche une secrétaire : à quel organisme verser les cotisations ?
+- HAS / CNSA / CAF
+
+@ r61-v71-019-03
+= Assurance maladie : quel programme organise le retour à domicile après hospitalisation ? ⇒ PRADO
+~ Quel service de l’assurance maladie prépare la sortie d’hôpital ?
+~ Insuffisant cardiaque sortant demain, rendez-vous à caler en ville : quel programme ?
+- SAMU / HAD / CMU
+
+@ r61-v71-019-04
+= Quelle caisse gère la prévention des risques professionnels en région ? ⇒ CARSAT
+~ Qui conseille une entreprise sur ses risques et verse aussi les retraites ?
+~ Usine aux accidents répétés, ingénieur-conseil envoyé sur place : par quelle caisse ?
+- CNSA / ONIAM / ARS
+
+@ r61-v71-024-01
+= Grippe pendant la grossesse : quel antiviral donner ? ⇒ Oseltamivir
+~ Quel médicament antigrippal prescrire à une femme enceinte ?
+~ Enceinte de 7 mois, fièvre et courbatures en pleine épidémie : quel antiviral ?
+- Ganciclovir / Molnupiravir / Entécavir
+
+@ r61-v71-024-02
+= Fièvre maternelle au troisième trimestre : quel enregistrement fœtal demander ? ⇒ Rythme cardiaque fœtal
+~ Fièvre à 34 SA : comment vérifier que le fœtus va bien ?
+~ Enceinte de 8 mois, 39 °C, contractions : quel examen du fœtus en urgence ?
+- Cordocentèse / Biopsie de trophoblaste / Échographie cervicale
+
+@ r61-v71-024-03
+= Enceinte, retour du Sénégal, fièvre : quelle infection éliminer le jour même ? ⇒ Paludisme
+~ Quel diagnostic d’urgence devant une fièvre de retour des tropiques pendant la grossesse ?
+~ Enceinte de 5 mois, rentrée d’Afrique depuis dix jours, 39,5 °C : que rechercher ?
+- Bilharziose / Cytomégalovirus / Lèpre
+
+@ r61-v71-050-01
+= Orchi-épididymite après 60 ans : que chercher à l’échographie vésicale ? ⇒ Résidu post-mictionnel
+~ Vessie du patient âgé avec épididyme infecté : quelle anomalie mesurer ?
+~ Homme de 72 ans, jet faible, épididyme douloureux et fébrile : que mesurer ?
+- Kyste rénal / Diverticule sigmoïdien / Anévrisme
+
+@ r61-v71-050-02
+= Orchi-épididymite non améliorée après 72 heures : quel examen ? ⇒ Échographie scrotale
+~ Bourse toujours douloureuse sous antibiotique adapté : comment l’explorer ?
+~ Ceftriaxone et doxycycline depuis trois jours, fièvre et bourse tendue : quel examen ?
+- Cystoscopie / Caryotype / Urographie
+
+@ r61-v71-024-04
+= Césarienne : quel utérotonique à longue action prévient l’hémorragie ? ⇒ Carbétocine
+~ Quel analogue de l’ocytocine agit plusieurs heures après une injection ?
+~ Naissance par césarienne, dose unique pour garder l’utérus contracté : laquelle ?
+- Salbutamol / Terlipressine / Bromocriptine
+
+@ r61-v71-024-05
+= Prévention de l’hémorragie du post-partum : que vérifier sur le placenta ? ⇒ Qu’il est complet
+~ Placenta expulsé : quel contrôle évite un saignement retardé ?
+~ Délivrance à 8 minutes, sage-femme penchée sur le placenta : que cherche-t-elle ?
+- Sa température / Son âge / Sa vascularisation au Doppler
+
+@ r61-v71-019-05
+= Régime général de la Sécurité sociale : combien de branches ? ⇒ 5
+~ Quel est le nombre de branches depuis la création de la branche autonomie ?
+~ Étudiant qui cite maladie, famille et retraite : combien de branches au total ?
+- 1 / 4 / 8
+
+@ r61-v71-019-06
+= Agriculteurs : quel organisme gère leur protection sociale ? ⇒ MSA
+~ Vers quel organisme un éleveur se tourne-t-il pour ses soins et sa retraite ?
+~ Ouvrier viticole en arrêt de travail : qui verse ses indemnités ?
+- CARSAT / MGEN / MDPH
+
+@ r61-v71-001-01
+= Modèle transactionnel du stress : quels auteurs ? ⇒ Lazarus et Folkman
+~ Qui a décrit le stress comme une transaction entre la personne et son milieu ?
+~ Cours sur le coping « centré sur le problème ou l’émotion » : quels auteurs citer ?
+- Freud et Breuer / Piaget et Wallon / Miller et Rollnick
+
+@ r61-v71-001-02
+= Face à un stress, « Que puis-je faire ? » : quelle évaluation cognitive ? ⇒ Évaluation secondaire
+~ Quelle étape du coping fait l’inventaire de ses ressources ?
+~ Patiente qui, après l’annonce, liste ses soutiens et ses options : quelle évaluation ?
+- Évaluation inconsciente / Évaluation finale / Évaluation sensorielle

@@ -336,3 +336,17 @@ C(Carte("rmm-k3-info1", "001-06", "sante-publique", "Information du patient : fa
     "Information",
     "L’information délivrée dépend de ce que le patient souhaite savoir, de son état émotionnel (l’anxiété réduit la mémorisation), de sa littératie en santé, de la langue (recourir à un interprète professionnel si besoin) ; obligation légale (loi du 4 mars 2002) ; on vérifie la compréhension en demandant au patient de reformuler ce qu’il a retenu ; il est utile de remettre un document écrit et de proposer une nouvelle consultation.",
     SHS, saisie=vrai_faux("V Anxiété réduisant la mémorisation | Anxiété améliorant la mémorisation", "V Reformulation par le patient | Question fermée « avez-vous compris ? »", "F Interprète familial préférable | Interprète professionnel si besoin")))
+C(Carte("v71-001-01", "001-07", "methodologie", "Modèle du stress", "unique", 7,
+    "Modèle transactionnel du stress : quels auteurs ?",
+    ["Lazarus et Folkman"],
+    ["Évaluation, coping", "1984"],
+    "Auteurs",
+    "Le stress naît de l’écart perçu entre les exigences et les ressources. Le patient évalue, puis s’ajuste.",
+    ("Collège des enseignants de sciences humaines et sociales en médecine · Référentiel, item 1 Relation médecin-malade", "https://www.cnfu-shs.fr"), saisie=unique("+Lazarus et Folkman", "Kübler-Ross et Bowlby", "Balint et Rogers", "Prochaska et DiClemente")))
+C(Carte("v71-001-02", "001-07", "signes", "Évaluation du stress", "unique", 7,
+    "Face à un stress, « Que puis-je faire ? » : quelle évaluation cognitive ?",
+    ["Évaluation secondaire"],
+    ["Ressources", "Modèle transactionnel"],
+    "Étape",
+    "La première évaluation juge la menace, la suivante juge les moyens d’y répondre.",
+    ("Collège des enseignants de sciences humaines et sociales en médecine · Référentiel, item 1 Relation médecin-malade", "https://www.cnfu-shs.fr"), saisie=unique("+Évaluation secondaire", "Évaluation primaire", "Évaluation tertiaire", "Évaluation automatique")))

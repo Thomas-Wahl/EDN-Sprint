@@ -520,3 +520,10 @@ C(Carte("v71-193-01", "193-08", "biologie", "Périartérite noueuse", "unique", 
     "Virus",
     "Une forme de périartérite noueuse est liée au virus de l’hépatite B : son traitement associe antiviral, corticoïdes courts et échanges plasmatiques.",
     ("Collège des enseignants de médecine interne (CEMI) · Référentiel, item 193 Vascularites systémiques", "https://www.snfmi.org"), saisie=unique("+Hépatite B", "Hépatite E", "Rubéole", "Parvovirus B19")))
+C(Carte("v71-193-02", "193-08", "imagerie", "Biopsie cutanée", "unique", 8,
+    "Purpura vasculaire : quel âge doit avoir la lésion à biopsier ?",
+    ["Moins de 48 heures"],
+    ["Vascularite leucocytoclasique", "Immunofluorescence"],
+    "Âge",
+    "Une lésion récente montre la nécrose fibrinoïde et les dépôts d’IgA. Ensuite les images deviennent banales.",
+    ("Collège des enseignants de médecine interne (CEMI) · Référentiel, item 193 Vascularites systémiques", "https://www.snfmi.org"), saisie=unique("+Moins de 48 heures", "Plus d’une semaine", "Un mois", "Stade cicatriciel")))

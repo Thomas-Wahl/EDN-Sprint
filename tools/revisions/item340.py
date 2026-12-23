@@ -1623,3 +1623,31 @@ C(Carte("v71-340-08", "340-18", "complications", "Accident vasculaire cérébral
     "Fréquence",
     "Un antidépresseur est prescrit si l’épisode est caractérisé, pas en prévention systématique.",
     ("HAS · Parcours AVC", "https://www.has-sante.fr/upload/docs/application/pdf/2025-10/dir2/avc_-_guide_du_parcours_de_sante.pdf"), saisie=unique("+Environ un tiers", "Environ 1 %", "Environ 3 %", "Plus de 95 %")))
+C(Carte("v71-340-09", "340-02", "seuils", "Prévention des AVC", "unique", 8,
+    "Baisser la pression systolique de 10 mmHg : combien d’AVC en moins ?",
+    ["Environ un quart"],
+    ["Essais randomisés", "Effet relatif"],
+    "Bénéfice",
+    "Les méta-analyses trouvent une réduction d’environ 27 %, plus nette que pour l’infarctus du myocarde.",
+    ("HAS · Parcours AVC", "https://www.has-sante.fr/upload/docs/application/pdf/2025-10/dir2/avc_-_guide_du_parcours_de_sante.pdf"), saisie=unique("+Environ un quart", "Environ 2 %", "Environ la moitié", "Environ 90 %")))
+C(Carte("v71-340-10", "340-02", "etiologies", "Athérome et AVC", "unique", 6,
+    "LDL-cholestérol élevé : quel type d’AVC favorise-t-il ?",
+    ["Infarctus par athérome"],
+    ["Facteur modifiable", "Statine"],
+    "Type",
+    "L’hypercholestérolémie favorise les plaques carotidiennes et intracrâniennes. Elle n’augmente pas les hémorragies cérébrales.",
+    ("HAS · Parcours AVC", "https://www.has-sante.fr/upload/docs/application/pdf/2025-10/dir2/avc_-_guide_du_parcours_de_sante.pdf"), saisie=unique("+Infarctus par athérome", "Hémorragie lobaire", "Thrombose veineuse cérébrale", "Hémorragie méningée")))
+C(Carte("v71-340-11", "340-02", "seuils", "Âge et AVC", "unique", 7,
+    "Après 55 ans, en combien d’années le risque d’AVC double-t-il ?",
+    ["10 ans"],
+    ["Facteur non modifiable", "Incidence"],
+    "Délai",
+    "Le risque double à chaque décennie après 55 ans. L’âge est le premier facteur non modifiable.",
+    ("HAS · Parcours AVC", "https://www.has-sante.fr/upload/docs/application/pdf/2025-10/dir2/avc_-_guide_du_parcours_de_sante.pdf"), saisie=unique("+10 ans", "1 an", "3 ans", "30 ans")))
+C(Carte("v71-340-12", "340-02", "etiologies", "Alcool et AVC", "unique", 6,
+    "Excès chronique d’alcool : quel type d’AVC augmente surtout ?",
+    ["Hémorragie cérébrale"],
+    ["Troubles de l’hémostase", "HTA"],
+    "Type",
+    "L’alcool élève la pression artérielle et perturbe plaquettes et coagulation. Le risque d’infarctus cérébral augmente aussi, à un moindre degré.",
+    ("HAS · Parcours AVC", "https://www.has-sante.fr/upload/docs/application/pdf/2025-10/dir2/avc_-_guide_du_parcours_de_sante.pdf"), saisie=unique("+Hémorragie cérébrale", "Infarctus lacunaire", "Thrombose veineuse cérébrale", "Dissection carotidienne")))

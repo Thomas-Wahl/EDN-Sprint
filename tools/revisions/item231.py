@@ -1467,3 +1467,17 @@ C(Carte("v70-231-07", "231-28", "signes", "ECG", "unique", 7,
     "Exploration",
     "Rares : moniteur implantable.",
     ("Collège national des enseignants de cardiologie · Référentiel", "https://www.sfcardio.fr"), saisie=unique("+Holter", "Moniteur implantable", "Tilt-test", "ECG unique")))
+C(Carte("v71-231-01", "231-25", "imagerie", "Syndrome de Wellens", "unique", 9,
+    "Ondes T négatives profondes en V2-V3, douleur disparue : quel syndrome ?",
+    ["Syndrome de Wellens"],
+    ["Troponine peu élevée", "Infarctus antérieur imminent"],
+    "Syndrome",
+    "Il traduit une sténose serrée de l’interventriculaire antérieure. L’épreuve d’effort est dangereuse, la coronarographie rapide.",
+    ("ESC 2023 · Syndromes coronaires aigus", "https://doi.org/10.1093/eurheartj/ehad191"), saisie=unique("+Syndrome de Wellens", "Syndrome de Brugada", "Wolff-Parkinson-White", "Tako-tsubo")))
+C(Carte("v71-231-02", "231-25", "imagerie", "Début d’un infarctus", "unique", 7,
+    "Occlusion coronaire débutante : que deviennent d’abord les ondes T ?",
+    ["Amples et pointues"],
+    ["Premières minutes", "Avant le sus-décalage"],
+    "Aspect",
+    "L’ischémie sous-endocardique précède la lésion sous-épicardique. Il faut répéter l’ECG à quelques minutes d’intervalle.",
+    ("ESC 2023 · Syndromes coronaires aigus", "https://doi.org/10.1093/eurheartj/ehad191"), saisie=unique("+Amples et pointues", "Plates", "Négatives", "Absentes")))

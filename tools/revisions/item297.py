@@ -514,3 +514,10 @@ C(Carte("v70-297-16", "297-03", "signes", "Tumeur cérébrale de l’enfant", "u
     "Sémiologie",
     "IRM au lieu de séances de kiné.",
     ("Société française de lutte contre les cancers et leucémies de l’enfant et de l’adolescent (SFCE) · Référentiel du collège de pédiatrie, item 297", "https://www.sfce.org"), saisie=unique("+Tumeur de la fosse postérieure", "Scoliose idiopathique", "Otite", "Myopie")))
+C(Carte("v71-297-01", "297-07", "imagerie", "Lymphome de l’enfant", "unique", 7,
+    "Enfant suspect de lymphome : quelle radiographie avant toute anesthésie ?",
+    ["Thorax"],
+    ["Masse médiastinale", "Décubitus dangereux"],
+    "Région",
+    "Une masse médiastinale peut comprimer la trachée dès l’endormissement. Aucun geste avant cette image.",
+    ("Société francophone d’imagerie pédiatrique et prénatale · Imagerie des tumeurs de l’enfant", "https://www.sfip-radiopediatrie.org"), saisie=unique("+Thorax", "Bassin", "Crâne", "Avant-bras")))

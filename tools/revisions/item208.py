@@ -572,3 +572,17 @@ C(Carte("v70-208-07", "208-13", "mecanismes", "Oxygénothérapie", "unique", 7,
     "Repère",
     "Baisse de la commande : mineure.",
     ("Collège des enseignants de pneumologie (CEP) · Référentiel de pneumologie, item 208 Insuffisance respiratoire chronique", "https://cep.splf.fr"), saisie=unique("+Inégalité ventilation-perfusion", "Fièvre", "Diffusion trop rapide", "Anémie")))
+C(Carte("v71-208-01", "208-04", "signes", "Hypertension pulmonaire", "unique", 6,
+    "Hypertension pulmonaire : quel bruit du cœur est renforcé ?",
+    ["Le deuxième"],
+    ["Foyer pulmonaire", "Fermeture valvulaire"],
+    "Bruit",
+    "La valve pulmonaire claque sous une pression élevée. On cherche aussi un souffle d’insuffisance tricuspide.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel de pneumologie, item 208 Insuffisance respiratoire chronique", "https://cep.splf.fr"), saisie=unique("+Le deuxième", "Le premier", "Le troisième gauche", "Le quatrième gauche")))
+C(Carte("v71-208-02", "208-04", "signes", "Syndrome d’Ortner", "unique", 12,
+    "Voix rauque par artère pulmonaire très dilatée : quel syndrome ?",
+    ["Syndrome d’Ortner"],
+    ["Nerf récurrent gauche", "Corde vocale"],
+    "Syndrome",
+    "Le nerf passe sous la crosse aortique, près de l’artère pulmonaire, qui le comprime.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel de pneumologie, item 208 Insuffisance respiratoire chronique", "https://cep.splf.fr"), saisie=unique("+Syndrome d’Ortner", "Syndrome de Pancoast", "Syndrome de Lemierre", "Syndrome d’Eisenmenger")))

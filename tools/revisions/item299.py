@@ -338,3 +338,24 @@ C(Carte("v71-299-06", "299-03", "etiologies", "Lymphome cérébral", "unique", 6
     "Virus",
     "L’immunodépression profonde, surtout au stade sida, favorise ce lymphome lié à l’EBV. Il est très sensible aux corticoïdes.",
     ("OMS · Classification des tumeurs du système nerveux central, 5e édition (Louis 2021), doi:10.1093/neuonc/noab106", "https://doi.org/10.1093/neuonc/noab106"), saisie=unique("+VIH", "VHC", "Papillomavirus", "HTLV-1")))
+C(Carte("v71-299-07", "299-01", "maladies", "Angle ponto-cérébelleux", "unique", 5,
+    "Angle ponto-cérébelleux : quelle tumeur la plus fréquente ?",
+    ["Schwannome vestibulaire"],
+    ["Surdité unilatérale", "Bénigne"],
+    "Tumeur",
+    "Elle naît du nerf vestibulaire et donne une surdité progressive. Bilatérale, elle évoque une neurofibromatose de type 2.",
+    ("Collège des enseignants de neurologie · Référentiel, item 299 Tumeurs intracrâniennes", "https://www.cen-neurologie.fr"), saisie=unique("+Schwannome vestibulaire", "Médulloblastome", "Craniopharyngiome", "Glioblastome")))
+C(Carte("v71-299-08", "299-01", "imagerie", "Lymphome cérébral", "unique", 8,
+    "Lymphome cérébral primitif : quel siège habituel ?",
+    ["Autour des ventricules"],
+    ["Rehaussement homogène", "Immunodépression"],
+    "Siège",
+    "Il touche la substance blanche profonde et le corps calleux. Il faut éviter les corticoïdes avant la biopsie.",
+    ("Collège des enseignants de neurologie · Référentiel, item 299 Tumeurs intracrâniennes", "https://www.cen-neurologie.fr"), saisie=unique("+Autour des ventricules", "Selle turcique", "Os du crâne", "Angle ponto-cérébelleux")))
+C(Carte("v71-299-09", "299-01", "maladies", "Tumeurs de l’enfant", "unique", 6,
+    "Tumeur maligne du vermis chez l’enfant : laquelle ?",
+    ["Médulloblastome"],
+    ["Fosse postérieure", "Dissémination dans le LCR"],
+    "Tumeur",
+    "Elle comble le quatrième ventricule et donne une hydrocéphalie. On explore aussi la moelle par IRM.",
+    ("Collège des enseignants de neurologie · Référentiel, item 299 Tumeurs intracrâniennes", "https://www.cen-neurologie.fr"), saisie=unique("+Médulloblastome", "Méningiome", "Craniopharyngiome", "Métastase")))

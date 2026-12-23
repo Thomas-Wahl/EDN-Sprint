@@ -532,3 +532,10 @@ C(Carte("v70-028-07", "028-11", "signes", "Pyélonéphrite gravidique", "unique"
     "Exploration",
     "Échographie obstétricale.",
     ("SPILF · Diagnostic et antibiothérapie des infections urinaires bactériennes communautaires de l’adulte (2015, actualisation 2017)", "https://www.infectiologie.com"), saisie=unique("+Rythme cardiaque fœtal", "Caryotype", "Score de Manning quotidien", "Amniocentèse")))
+C(Carte("v71-028-01", "028-03", "signes", "Cystite gravidique", "unique", 4,
+    "Femme enceinte, bactériurie significative : quel symptôme fait parler de cystite ?",
+    ["Brûlures mictionnelles"],
+    ["Absents dans la colonisation", "Bas appareil"],
+    "Symptôme",
+    "La colonisation est sans symptôme par définition. La fièvre et la douleur lombaire feraient évoquer une pyélonéphrite.",
+    ("SPILF · Diagnostic et antibiothérapie des infections urinaires bactériennes communautaires de l’adulte (2015, actualisation 2017)", "https://www.infectiologie.com"), saisie=unique("+Brûlures mictionnelles", "Douleur lombaire fébrile", "Contractions régulières", "Œdèmes des jambes")))

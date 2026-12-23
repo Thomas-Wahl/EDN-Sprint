@@ -244,3 +244,17 @@ C(Carte("v71-174-03", "174-04", "prises-en-charge", "Consultation et langue", "u
     "Personne",
     "L’interprète professionnel garantit l’exactitude et le secret (HAS 2017). Faire traduire un enfant l’expose et fausse l’échange.",
     ("CMIT · ECN Pilly, item 174 Pathologie infectieuse chez les migrants", "https://www.infectiologie.com"), saisie=unique("+Un interprète professionnel", "Son enfant scolarisé", "Un voisin", "Un agent d’accueil")))
+C(Carte("v71-174-04", "174-03", "biologie", "Maladie de Chagas", "unique", 8,
+    "Migrant d’Amérique du Sud, bloc de branche droit : quelle maladie dépister ?",
+    ["Maladie de Chagas"],
+    ["Sérologie", "Cardiopathie"],
+    "Maladie",
+    "Trypanosoma cruzi donne une cardiopathie des années après. On la dépiste aussi chez la femme enceinte.",
+    ("HAS · Rendez-vous santé des personnes migrantes primo-arrivantes (2024) ; SPILF-HCSP · Bilan de santé des migrants (2015)", "https://www.has-sante.fr"), saisie=unique("+Maladie de Chagas", "Bilharziose", "Leishmaniose viscérale", "Trypanosomiase africaine")))
+C(Carte("v71-174-05", "174-03", "biologie", "Microcytose du migrant", "unique", 6,
+    "Migrant, microcytose sans carence en fer : quel examen ?",
+    ["Électrophorèse de l’hémoglobine"],
+    ["Ferritine normale", "Conseil génétique"],
+    "Examen",
+    "On cherche un trait thalassémique ou une hémoglobine anormale. Le résultat compte pour un projet d’enfant.",
+    ("HAS · Rendez-vous santé des personnes migrantes primo-arrivantes (2024) ; SPILF-HCSP · Bilan de santé des migrants (2015)", "https://www.has-sante.fr"), saisie=unique("+Électrophorèse de l’hémoglobine", "Myélogramme", "Sérologie parvovirus B19", "Fibroscopie")))

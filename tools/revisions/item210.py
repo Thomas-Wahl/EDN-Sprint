@@ -499,3 +499,17 @@ C(Carte("v70-210-07", "210-07", "imagerie", "PID", "unique", 7,
     "Imagerie",
     "Biopsie alors inutile.",
     ("Collège des enseignants de pneumologie (CEP) · Référentiel de pneumologie, item 210 Pneumopathies interstitielles diffuses", "https://cep.splf.fr"), saisie=unique("+Rayon de miel basal, sous-pleural", "Verre dépoli isolé", "Micronodules des sommets", "Kystes bizarres")))
+C(Carte("v71-210-01", "210-02", "biologie", "Bérylliose", "unique", 11,
+    "Bérylliose : quel test sanguin la distingue de la sarcoïdose ?",
+    ["Test de prolifération lymphocytaire"],
+    ["Granulomes identiques", "Prothésiste dentaire, aéronautique"],
+    "Test",
+    "Il mesure la multiplication des lymphocytes mis au contact du béryllium. L’histologie ne sépare pas les deux maladies.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel de pneumologie, item 210 Pneumopathies interstitielles diffuses", "https://cep.splf.fr"), saisie=unique("+Test de prolifération lymphocytaire", "Enzyme de conversion", "Interféron gamma", "Calcémie")))
+C(Carte("v71-210-02", "210-02", "imagerie", "Silicose", "unique", 7,
+    "Silicose : quel aspect particulier des ganglions hilaires ?",
+    ["Calcifications en coquille d’œuf"],
+    ["Tailleur de pierre", "Liseré périphérique"],
+    "Aspect",
+    "Seul le pourtour du ganglion se calcifie. On peut aussi le voir dans la sarcoïdose.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel de pneumologie, item 210 Pneumopathies interstitielles diffuses", "https://cep.splf.fr"), saisie=unique("+Calcifications en coquille d’œuf", "Nécrose centrale", "Aspect en gâteau", "Cavitation")))

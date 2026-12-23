@@ -1904,3 +1904,17 @@ C(Carte("v70-057-87", "057-14", "imagerie", "Maltraitance", "unique", 7,
     "Imagerie",
     "Fractures de côtes postérieures aussi.",
     ("HAS · Maltraitance chez l’enfant", "https://www.has-sante.fr/jcms/c_1760393/"), saisie=unique("+En coin ou anse de seau", "En bois vert", "En motte de beurre", "Du scaphoïde")))
+C(Carte("v71-057-01", "057-02", "sante-publique", "Bébé secoué", "unique", 6,
+    "Bébé secoué : quel adulte est le plus souvent en cause ?",
+    ["Homme vivant avec la mère"],
+    ["Père ou compagnon", "Exaspération"],
+    "Profil",
+    "Père ou compagnon dans environ 70 % des cas, puis la personne qui garde l’enfant. Tous les milieux sont touchés.",
+    ("Syndrome du bébé secoué, HAS, 2017", "https://www.has-sante.fr/jcms/c_2794425/fr/syndrome-du-bebe-secoue-ou-traumatisme-cranien-non-accidentel-par-secouement"), saisie=unique("+Homme vivant avec la mère", "Grand-mère", "Aînée de la fratrie", "Institutrice")))
+C(Carte("v71-057-02", "057-02", "prises-en-charge", "Pleurs du nourrisson", "unique", 3,
+    "Pleurs incessants, parent à bout : quel conseil évite le secouement ?",
+    ["Le coucher et sortir"],
+    ["Sur le dos, dans son lit", "Demander de l’aide"],
+    "Conseil",
+    "Un bébé peut pleurer seul quelques minutes sans danger. On appelle un proche ou un professionnel.",
+    ("HAS · Syndrome du bébé secoué", "https://www.has-sante.fr/upload/docs/application/pdf/2017-09/reco239_argumentaire_syndrome_bebe_secoue.pdf"), saisie=unique("+Le coucher et sortir", "Le bercer plus fort", "Le baigner à l’eau froide", "Lui donner un sédatif")))

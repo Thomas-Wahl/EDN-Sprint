@@ -1008,3 +1008,10 @@ C(Carte("v71-325-05", "325-05", "complications", "Allopurinol et azathioprine", 
     "Effet",
     "La 6-mercaptopurine n’est plus dégradée et s’accumule : association déconseillée, ou dose d’azathioprine réduite à un quart.",
     ("Collège national de pharmacologie médicale · Référentiel de pharmacologie, item 325", "https://pharmacomedicale.org"), saisie=unique("+Aplasie médullaire", "Fibrillation atriale", "Pancréatite lithiasique", "Surdité brusque")))
+C(Carte("v71-325-06", "325-11", "sante-publique", "Enquêtes d’addictovigilance", "unique", 9,
+    "Enquête DRAMES en addictovigilance : que recense-t-elle ?",
+    ["Décès liés aux drogues"],
+    ["Analyses toxicologiques", "CEIP-A"],
+    "Objet",
+    "Les experts toxicologues transmettent les cas. OPPIDUM étudie les usagers, OSIAP les ordonnances falsifiées.",
+    ("Code de la santé publique, articles R5121-150 et suivants (pharmacovigilance), R5132-97 et suivants (addictovigilance), R5212-1 et suivants (matériovigilance)", "https://www.legifrance.gouv.fr"), saisie=unique("+Décès liés aux drogues", "Ventes d’alcool", "Ordonnances volées", "Cures de sevrage")))

@@ -398,3 +398,10 @@ C(Carte("v70-077-09", "077-06", "medicaments", "Benzodiazépines", "unique", 7,
     "Traitement",
     "Lettre au patient efficace.",
     ("ANSM · État des lieux de la consommation des benzodiazépines en France (2017)", "https://ansm.sante.fr"), saisie=unique("+Sur plusieurs semaines ou mois", "En 24 heures", "En 3 jours", "Jamais")))
+C(Carte("v71-077-01", "077-08", "sante-publique", "Matériel stérile", "unique", 6,
+    "Matériel d’injection vendu en pharmacie : quel nom porte la trousse ?",
+    ["Stéribox"],
+    ["Prix modique", "Prévention du VIH et du VHC"],
+    "Trousse",
+    "Elle contient seringues, eau, filtre, cupule et préservatif. Les CAARUD en distribuent gratuitement.",
+    ("CUNEA · Référentiel d’addictologie, item 77 Addiction aux benzodiazépines et apparentés", "https://www.cunea.fr"), saisie=unique("+Stéribox", "Naloxone", "Prenoxad", "Diabox")))

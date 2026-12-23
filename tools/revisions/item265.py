@@ -673,3 +673,17 @@ C(Carte("v70-265-15", "265-04", "mecanismes", "Lithiase urinaire", "unique", 7,
     "Nutrition",
     "Limiter sel et protéines animales.",
     ("Collège universitaire des enseignants de néphrologie (CUEN) · Lithiase urinaire, bilan métabolique", "https://www.cuen.fr"), saisie=unique("+Pauvre en calcium", "Pauvre en oxalate", "Pauvre en sel", "Riche en citrate")))
+C(Carte("v71-265-01", "265-02", "sante-publique", "Lithiase et saisons", "unique", 5,
+    "Coliques néphrétiques : quelle saison favorise les crises ?",
+    ["Été"],
+    ["Chaleur", "Urines concentrées"],
+    "Saison",
+    "La sueur réduit la diurèse et concentre les urines. Il faut boire assez pour uriner deux litres par jour.",
+    ("Collège français des urologues (CFU) · Référentiel, item 265 Lithiase urinaire", "https://www.urofrance.org"), saisie=unique("+Été", "Printemps", "Automne", "Hiver")))
+C(Carte("v71-265-02", "265-02", "etiologies", "Facteurs de risque", "unique", 6,
+    "Quel trouble métabolique fréquent favorise les calculs d’acide urique ?",
+    ["Diabète de type 2"],
+    ["Urines acides", "Surpoids"],
+    "Trouble",
+    "L’insulinorésistance rend les urines acides, où l’acide urique précipite. Alcaliniser les urines dissout ces calculs.",
+    ("Collège français des urologues (CFU) · Référentiel, item 265 Lithiase urinaire", "https://www.urofrance.org"), saisie=unique("+Diabète de type 2", "Hypothyroïdie", "Hémophilie", "Hypocalcémie")))

@@ -564,3 +564,17 @@ C(Carte("v70-204-15", "204-10", "medicaments", "Toux chronique", "unique", 7,
     "Repère",
     "Antihistaminique si allergie.",
     ("SPLF 2006 · Recommandations sur la prise en charge de la toux chronique de l’adulte ; ERS 2020 chronic cough guidelines", "https://doi.org/10.1183/13993003.01136-2019"), saisie=unique("+Lavage nasal et corticoïde nasal", "Antibiotique", "Antitussif opiacé", "Bronchodilatateur seul")))
+C(Carte("v71-204-01", "204-10", "seuils", "Toux sous IEC", "unique", 6,
+    "Toux sous IEC : en combien de temps cède-t-elle à l’arrêt ?",
+    ["1 à 4 semaines"],
+    ["Bradykinine", "Test d’arrêt"],
+    "Délai",
+    "Une toux qui persiste après quelques semaines d’arrêt fait chercher une autre cause.",
+    ("SPLF 2006 · Recommandations sur la prise en charge de la toux chronique de l’adulte ; ERS 2020 chronic cough guidelines", "https://doi.org/10.1183/13993003.01136-2019"), saisie=unique("+1 à 4 semaines", "1 heure", "6 mois", "1 an")))
+C(Carte("v71-204-02", "204-10", "medicaments", "Toux réfractaire", "unique", 11,
+    "Toux chronique réfractaire et inexpliquée : quel neuromodulateur discuter ?",
+    ["Gabapentine"],
+    ["Hypersensibilité du réflexe", "Avis spécialisé"],
+    "Médicament",
+    "On y associe une rééducation par orthophoniste. Le bilan doit être complet avant.",
+    ("SPLF 2006 · Recommandations sur la prise en charge de la toux chronique de l’adulte ; ERS 2020 chronic cough guidelines", "https://doi.org/10.1183/13993003.01136-2019"), saisie=unique("+Gabapentine", "Dompéridone", "Terbinafine", "Furosémide")))

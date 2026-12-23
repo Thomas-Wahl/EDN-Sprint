@@ -150,3 +150,17 @@ C(Carte("palc-y2-mec1", "140-03", "signes", "Mécanismes de défense du patient"
     "Défenses",
     "Mécanismes psycho-adaptatifs : déni (refus de la réalité), isolation (récit sans émotion), projection agressive, régression, maîtrise, sublimation, combativité ; ils protègent de l’angoisse et évoluent dans le temps ; le soignant les respecte mais repère ceux qui deviennent délétères (refus de soins, mise en danger).",
     CEMP, saisie=appariement(("Déni", "Refus de la réalité"), ("Isolation", "Récit sans émotion"), ("Régression", "Dépendance infantile"), ("Projection agressive", "Colère envers l’équipe"))))
+C(Carte("v71-140-01", "140-08", "sante-publique", "Limitation des traitements", "unique", 8,
+    "Hôpital public, famille opposée à un arrêt des traitements : quel tribunal saisir ?",
+    ["Tribunal administratif"],
+    ["Référé-liberté", "Décision médicale contestée"],
+    "Juridiction",
+    "Le référé-liberté est jugé en quelques jours. En clinique privée, on saisit le juge judiciaire.",
+    ("Loi n° 2016-87 du 2 février 2016 créant de nouveaux droits en faveur des malades et des personnes en fin de vie (Claeys-Leonetti)", "https://www.legifrance.gouv.fr"), saisie=unique("+Tribunal administratif", "Tribunal correctionnel", "Conseil de prud’hommes", "Cour d’assises")))
+C(Carte("v71-140-02", "140-08", "sante-publique", "Procédure collégiale", "unique", 6,
+    "Procédure collégiale : quel lien hiérarchique avec le médecin consultant ?",
+    ["Aucun"],
+    ["Avis motivé", "Indépendance"],
+    "Lien",
+    "Son avis doit être libre. Le médecin en charge reste celui qui décide.",
+    ("Loi n° 2016-87 du 2 février 2016 créant de nouveaux droits en faveur des malades et des personnes en fin de vie (Claeys-Leonetti)", "https://www.legifrance.gouv.fr"), saisie=unique("+Aucun", "Il est le chef de service", "Il est l’interne", "Il est le directeur")))

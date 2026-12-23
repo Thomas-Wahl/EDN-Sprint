@@ -356,3 +356,38 @@ C(Carte("v71-019-01", "019-13", "seuils", "Pension d’invalidité", "unique", 8
     "Seuil",
     "La capacité de travail ou de gain doit être réduite d’au moins 66 %. Trois catégories selon la possibilité de travailler et le besoin d’une tierce personne.",
     ("Assurance maladie · ameli.fr : participation forfaitaire, franchises, ALD, parcours de soins", "https://www.ameli.fr"), saisie=unique("+Au moins deux tiers", "Au moins un quart", "Au moins un tiers", "Au moins 90 %")))
+C(Carte("v71-019-02", "019-09", "sante-publique", "Recouvrement des cotisations", "unique", 4,
+    "Quel organisme recouvre les cotisations sociales ?",
+    ["URSSAF"],
+    ["Employeurs", "Sécurité sociale"],
+    "Organisme",
+    "L’URSSAF collecte, la CPAM rembourse. Les fonds sont répartis entre les branches.",
+    ("Assurance maladie · ameli.fr : participation forfaitaire, franchises, ALD, parcours de soins", "https://www.ameli.fr"), saisie=unique("+URSSAF", "CPAM", "CARSAT", "ARS")))
+C(Carte("v71-019-03", "019-09", "sante-publique", "Retour à domicile", "unique", 7,
+    "Assurance maladie : quel programme organise le retour à domicile après hospitalisation ?",
+    ["PRADO"],
+    ["Conseiller de l’assurance maladie", "Maternité, chirurgie, insuffisance cardiaque"],
+    "Programme",
+    "Un conseiller prend les rendez-vous avec l’infirmier, la sage-femme ou le médecin avant la sortie.",
+    ("Assurance maladie · ameli.fr : participation forfaitaire, franchises, ALD, parcours de soins", "https://www.ameli.fr"), saisie=unique("+PRADO", "PMSI", "ONDAM", "PUMA")))
+C(Carte("v71-019-04", "019-09", "sante-publique", "CARSAT", "unique", 7,
+    "Quelle caisse gère la prévention des risques professionnels en région ?",
+    ["CARSAT"],
+    ["Retraite", "Conseils aux entreprises"],
+    "Caisse",
+    "Elle conseille et contrôle les entreprises, et verse les retraites. La CPAM indemnise les accidents du travail.",
+    ("Assurance maladie · ameli.fr : participation forfaitaire, franchises, ALD, parcours de soins", "https://www.ameli.fr"), saisie=unique("+CARSAT", "URSSAF", "CAF", "MDPH")))
+C(Carte("v71-019-05", "019-05", "sante-publique", "Branches de la Sécurité sociale", "unique", 5,
+    "Régime général de la Sécurité sociale : combien de branches ?",
+    ["5"],
+    ["Maladie, famille, retraite", "Depuis 2020"],
+    "Nombre",
+    "Maladie, accidents du travail, famille, retraite et autonomie. Le recouvrement est assuré par l’URSSAF.",
+    ("CUESP · Santé publique, référentiel du Collège universitaire des enseignants de santé publique, item 19", "https://www.cuesp.fr"), saisie=unique("+5", "2", "3", "10")))
+C(Carte("v71-019-06", "019-05", "sante-publique", "Régime agricole", "unique", 3,
+    "Agriculteurs : quel organisme gère leur protection sociale ?",
+    ["MSA"],
+    ["Guichet unique", "Exploitants et salariés agricoles"],
+    "Organisme",
+    "La Mutualité sociale agricole réunit maladie, famille, retraite et recouvrement.",
+    ("CUESP · Santé publique, référentiel du Collège universitaire des enseignants de santé publique, item 19", "https://www.cuesp.fr"), saisie=unique("+MSA", "CPAM", "ONIAM", "CNSA")))

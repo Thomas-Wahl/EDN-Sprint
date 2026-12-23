@@ -1163,3 +1163,17 @@ C(Carte("v70-075-37", "075-07", "sante-publique", "Tabac", "unique", 7,
     "Santé publique",
     "Hausse des prix, paquet neutre.",
     ("Santé publique France · Baromètre de Santé publique France, tabac", "https://www.santepubliquefrance.fr/determinants-de-sante/tabac"), saisie=unique("+≈ 18 à 25 %", "≈ 5 %", "≈ 50 %", "≈ 70 %")))
+C(Carte("v71-075-01", "075-32", "prises-en-charge", "Jeunes consommateurs", "unique", 5,
+    "Adolescent fumant tabac et cannabis : quel lieu d’accueil gratuit proposer ?",
+    ["Consultation jeunes consommateurs"],
+    ["Anonyme", "Parents reçus aussi"],
+    "Orientation",
+    "Rattachée aux CSAPA, elle accueille les 12-25 ans et leur entourage, sans condition.",
+    ("HAS 2014 · Arrêt de la consommation de tabac : du dépistage au maintien de l’abstinence", "https://www.has-sante.fr/jcms/c_1718021/fr/arret-de-la-consommation-de-tabac-du-depistage-individuel-au-maintien-de-l-abstinence-en-premier-recours"), saisie=unique("+Consultation jeunes consommateurs", "Centre de vaccination", "CeGIDD", "Médecine du travail")))
+C(Carte("v71-075-02", "075-26", "mecanismes", "Varénicline", "unique", 7,
+    "Varénicline : quelle action sur le récepteur nicotinique ?",
+    ["Agoniste partiel"],
+    ["Moins de plaisir à fumer", "Moins de manque"],
+    "Action",
+    "Elle soulage le manque et bloque l’effet de la cigarette. Les nausées sont l’effet indésirable principal.",
+    ("HAS 2014 · Arrêt de la consommation de tabac : du dépistage au maintien de l’abstinence", "https://www.has-sante.fr/jcms/c_1718021/fr/arret-de-la-consommation-de-tabac-du-depistage-individuel-au-maintien-de-l-abstinence-en-premier-recours"), saisie=unique("+Agoniste partiel", "Antagoniste complet", "Agoniste complet", "Inhibiteur enzymatique")))

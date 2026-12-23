@@ -1329,3 +1329,31 @@ C(Carte("v70-004-22", "004-43", "prises-en-charge", "Précautions standard", "un
     "Prise en charge",
     "Le visiteur enrhumé en porte un aussi.",
     ("SF2H 2017 · Actualisation des précautions standard", "https://www.sf2h.net"), saisie=unique("+Masque", "Double paire de gants", "Surblouse stérile", "Isolement du patient")))
+C(Carte("v71-004-01", "004-22", "methodologie", "AMDEC", "unique", 7,
+    "AMDEC : fréquence, gravité et quel troisième critère ?",
+    ["Détectabilité"],
+    ["Analyse a priori", "Note de criticité"],
+    "Critère",
+    "Chaque défaillance possible reçoit trois notes, dont le produit donne la criticité. Les plus critiques sont traitées en premier.",
+    ("HAS · Qualité et sécurité des soins", "https://www.has-sante.fr"), saisie=unique("+Détectabilité", "Coût", "Ancienneté", "Responsabilité")))
+C(Carte("v71-004-02", "004-22", "methodologie", "Cartographie des risques", "unique", 6,
+    "Criticité d’un risque : quel calcul ?",
+    ["Fréquence × gravité"],
+    ["Cartographie", "Priorisation"],
+    "Calcul",
+    "La criticité classe les risques à traiter en premier. L’AMDEC y ajoute la détectabilité.",
+    ("HAS · Qualité et sécurité des soins", "https://www.has-sante.fr"), saisie=unique("+Fréquence × gravité", "Fréquence + coût", "Gravité ÷ durée", "Coût × délai")))
+C(Carte("v71-004-03", "004-22", "sante-publique", "Simulation en santé", "unique", 3,
+    "« Jamais la première fois sur le patient » : quelle méthode pédagogique ?",
+    ["Simulation en santé"],
+    ["Mannequin, débriefing", "Sécurité des soins"],
+    "Méthode",
+    "Elle permet de s’entraîner aux gestes et à la gestion de crise sans danger. Le débriefing en est le temps essentiel.",
+    ("HAS · Qualité et sécurité des soins", "https://www.has-sante.fr"), saisie=unique("+Simulation en santé", "Cours magistral", "Compagnonnage au bloc", "Lecture critique")))
+C(Carte("v71-004-04", "004-22", "mecanismes", "Barrières de sécurité", "unique", 9,
+    "Erreur commise mais arrêtée avant d’atteindre le patient : quelle barrière ?",
+    ["Barrière de récupération"],
+    ["Presque accident", "Défenses successives"],
+    "Type",
+    "La prévention évite l’erreur, la récupération l’intercepte, l’atténuation en limite les conséquences.",
+    ("HAS · Qualité et sécurité des soins", "https://www.has-sante.fr"), saisie=unique("+Barrière de récupération", "Barrière de prévention", "Barrière d’atténuation", "Barrière administrative")))

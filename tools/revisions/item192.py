@@ -554,3 +554,24 @@ C(Carte("v71-192-01", "192-05", "prises-en-charge", "Dermatomyosite de l’adult
     "Maladie associée",
     "Le risque est maximal dans les trois ans qui entourent le diagnostic, surtout après 40 ans et avec des anticorps anti-TIF1 gamma.",
     ("Collège de médecine interne (SNFMI) · Référentiel, maladies auto-immunes systémiques", "https://www.snfmi.org"), saisie=unique("+Cancer", "Sarcoïdose", "Tuberculose", "Maladie cœliaque")))
+C(Carte("v71-192-02", "192-10", "prises-en-charge", "Maladies auto-immunes systémiques", "unique", 5,
+    "Maladie auto-immune grave : quels sont les deux temps du traitement ?",
+    ["Induction puis entretien"],
+    ["Rémission", "Prévention des rechutes"],
+    "Schéma",
+    "Un traitement intense obtient la rémission, un traitement plus léger la maintient et épargne les corticoïdes.",
+    ("Collège de médecine interne (SNFMI) · Référentiel, maladies auto-immunes systémiques", "https://www.snfmi.org"), saisie=unique("+Induction puis entretien", "Attente puis chirurgie", "Curiethérapie puis greffe", "Vaccin puis sérum")))
+C(Carte("v71-192-03", "192-10", "medicaments", "Rituximab", "unique", 5,
+    "Rituximab : quelle cellule vise-t-il ?",
+    ["Lymphocyte B"],
+    ["Anti-CD20", "Vascularites à ANCA"],
+    "Cible",
+    "Il détruit les cellules CD20+, mais épargne les plasmocytes. Les vaccins répondent mal ensuite pendant des mois.",
+    ("Collège de médecine interne (SNFMI) · Référentiel, maladies auto-immunes systémiques", "https://www.snfmi.org"), saisie=unique("+Lymphocyte B", "Lymphocyte T", "Macrophage", "Plaquette")))
+C(Carte("v71-192-04", "192-10", "complications", "Immunosuppresseurs", "unique", 7,
+    "Corticoïdes à forte dose et cyclophosphamide : quelle infection pulmonaire prévenir ?",
+    ["Pneumocystose"],
+    ["Cotrimoxazole", "Lymphopénie"],
+    "Infection",
+    "Le cotrimoxazole à dose prophylactique la prévient. Il faut surveiller la peau et les globules.",
+    ("Collège de médecine interne (SNFMI) · Référentiel, maladies auto-immunes systémiques", "https://www.snfmi.org"), saisie=unique("+Pneumocystose", "Légionellose", "Coqueluche", "Psittacose")))

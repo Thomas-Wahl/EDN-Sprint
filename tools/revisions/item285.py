@@ -677,3 +677,17 @@ C(Carte("v70-285-18", "285-18", "complications", "Maladie cœliaque", "unique", 
     "Complication",
     "Écart de régime d’abord.",
     ("Al-Toma A et al. European Society for the Study of Coeliac Disease guideline for adults. United European Gastroenterol J 2019;7:583-613", "https://doi.org/10.1177/2050640619844125"), saisie=unique("+Lymphome T du grêle", "Adénome du côlon", "Mélanome", "Tumeur carcinoïde")))
+C(Carte("v71-285-01", "285-17", "prises-en-charge", "Régime sans gluten", "unique", 3,
+    "Maladie cœliaque : combien de temps suivre le régime sans gluten ?",
+    ["À vie"],
+    ["Prévention du lymphome", "Même sans symptôme"],
+    "Durée",
+    "L’intolérance ne guérit pas. La reprise du gluten fait rechuter les lésions, parfois sans symptôme.",
+    ("Al-Toma A et al. European Society for the Study of Coeliac Disease guideline for adults. United European Gastroenterol J 2019;7:583-613", "https://doi.org/10.1177/2050640619844125"), saisie=unique("+À vie", "6 mois", "2 ans", "Jusqu’à la puberté")))
+C(Carte("v71-285-02", "285-17", "imagerie", "Os et maladie cœliaque", "unique", 6,
+    "Maladie cœliaque de l’adulte : quel examen osseux au diagnostic ?",
+    ["Ostéodensitométrie"],
+    ["Malabsorption du calcium", "Vitamine D"],
+    "Examen",
+    "L’ostéoporose est fréquente et s’améliore avec le régime. On dose aussi la vitamine D.",
+    ("Al-Toma A et al. European Society for the Study of Coeliac Disease guideline for adults. United European Gastroenterol J 2019;7:583-613", "https://doi.org/10.1177/2050640619844125"), saisie=unique("+Ostéodensitométrie", "Scintigraphie osseuse", "Radiographie du crâne", "IRM du rachis")))

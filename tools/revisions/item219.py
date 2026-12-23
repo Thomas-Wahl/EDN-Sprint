@@ -886,3 +886,10 @@ C(Carte("v70-219-24", "219-16", "prises-en-charge", "Hémochromatose", "unique",
     "Seuil",
     "Rythme : 2 à 4 mois.",
     ("HAS · Prise en charge de l’hémochromatose liée au gène HFE, 2005", "https://www.has-sante.fr"), saisie=unique("+≤ 50 µg/L", "≤ 5 µg/L", "≤ 500 µg/L", "≤ 1 000 µg/L")))
+C(Carte("v71-219-01", "219-15", "imagerie", "Biopsies digestives", "unique", 6,
+    "Gastroscopie pour carence martiale, aspect normal : que faut-il biopsier ?",
+    ["Duodénum"],
+    ["Atrophie villositaire", "Malabsorption"],
+    "Siège",
+    "Une maladie cœliaque peut être invisible à l’œil. On ajoute des biopsies gastriques pour H. pylori et la gastrite atrophique.",
+    ("HAS · Choix des examens du métabolisme du fer en cas de suspicion de carence ou de surcharge, 2011", "https://www.has-sante.fr"), saisie=unique("+Duodénum", "Œsophage", "Cardia", "Pylore")))

@@ -975,3 +975,17 @@ C(Carte("v70-032-58", "032-06", "sante-publique", "Nouveau-né", "unique", 7,
     "Acteur",
     "PMI en relais.",
     ("Santé publique France · 1 000 premiers jours", "https://www.1000-premiers-jours.fr"), saisie=unique("+Sage-femme", "Orthoptiste", "Ambulancier", "Médecin du travail")))
+C(Carte("v71-032-01", "032-05", "biologie", "Nouveau-né de mère diabétique", "unique", 5,
+    "Nouveau-né de mère diabétique : quel dosage dans les premières heures ?",
+    ["Glycémie"],
+    ["Hyperinsulinisme", "Macrosomie"],
+    "Dosage",
+    "L’insuline fœtale reste élevée après la naissance alors que le glucose maternel s’arrête. On nourrit tôt et on contrôle.",
+    ("HAS · Sortie de maternité après accouchement (2014)", "https://www.has-sante.fr"), saisie=unique("+Glycémie", "Natrémie", "Ammoniémie", "Créatinine")))
+C(Carte("v71-032-02", "032-05", "signes", "Cœur du nouveau-né", "unique", 5,
+    "Examen du nouveau-né : quels pouls dépistent une coarctation de l’aorte ?",
+    ["Pouls fémoraux"],
+    ["Palpation bilatérale", "Fermeture du canal artériel"],
+    "Siège",
+    "Faibles ou absents, ils imposent une échographie cardiaque rapide. On les palpe à chaque examen de la première semaine.",
+    ("HAS · Sortie de maternité après accouchement (2014)", "https://www.has-sante.fr"), saisie=unique("+Pouls fémoraux", "Pouls carotidiens", "Pouls radiaux", "Pouls pédieux")))

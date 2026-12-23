@@ -716,3 +716,10 @@ C(Carte("v71-323-01", "323-03", "methodologie", "Hétérogénéité", "unique", 
     "Indice",
     "I² estime la part de variation entre essais qui n’est pas due au hasard. Au-delà de 50 %, l’hétérogénéité est jugée importante.",
     ("Collège national de pharmacologie médicale (CNPM) · Référentiel, item 323 Analyse critique et niveaux de preuve", "https://pharmacomedicale.org"), saisie=unique("+I²", "Coefficient kappa", "Alpha de Cronbach", "Coefficient de Pearson")))
+C(Carte("v71-323-02", "323-23", "sante-publique", "Pharmacovigilance", "unique", 6,
+    "Bénéfice-risque devenu défavorable après commercialisation : quelle mesure ?",
+    ["Retrait de l’AMM"],
+    ["Pharmacovigilance", "Agence du médicament"],
+    "Mesure",
+    "L’autorisation peut être suspendue ou retirée à tout moment. Le déremboursement, lui, répond à un service médical insuffisant.",
+    ("HAS · Niveau de preuve et gradation des recommandations de bonne pratique (2013)", "https://www.has-sante.fr"), saisie=unique("+Retrait de l’AMM", "Baisse du prix", "Déremboursement", "Changement de nom")))

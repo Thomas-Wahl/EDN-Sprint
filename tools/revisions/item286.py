@@ -676,3 +676,17 @@ C(Carte("v70-286-17", "286-09", "signes", "Déshydratation", "unique", 7,
     "Sémiologie",
     "Pli cutané : extracellulaire.",
     ("ESPGHAN/ESPID · Evidence-based guidelines for the management of acute gastroenteritis in children in Europe, 2014", "https://doi.org/10.1097/MPG.0000000000000375"), saisie=unique("+Intracellulaire", "Extracellulaire", "Interstitiel", "Lymphatique")))
+C(Carte("v71-286-01", "286-02", "signes", "Syndrome dysentérique", "unique", 4,
+    "Syndrome dysentérique : quel segment digestif est atteint ?",
+    ["Côlon"],
+    ["Muqueuse ulcérée", "Rectum souvent touché"],
+    "Siège",
+    "La muqueuse colique et rectale est envahie : glaires, sang et faux besoins. Le syndrome cholériforme touche le grêle.",
+    ("CMIT · E. Pilly, ECN Pilly, diarrhées infectieuses et TIAC", "https://www.infectiologie.com"), saisie=unique("+Côlon", "Estomac", "Duodénum", "Jéjunum")))
+C(Carte("v71-286-02", "286-02", "signes", "Épreintes", "unique", 4,
+    "Douleurs coliques suivies d’une envie impérieuse d’aller à la selle : quel terme ?",
+    ["Épreintes"],
+    ["Fosse iliaque gauche", "Atteinte rectosigmoïdienne"],
+    "Terme",
+    "Elles cèdent après l’émission. Le ténesme est une tension douloureuse permanente du rectum.",
+    ("CMIT · E. Pilly, ECN Pilly, diarrhées infectieuses et TIAC", "https://www.infectiologie.com"), saisie=unique("+Épreintes", "Ténesme", "Pyrosis", "Méléna")))

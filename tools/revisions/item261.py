@@ -674,3 +674,10 @@ C(Carte("v70-261-14", "261-13", "sante-publique", "Néphropathie à IgA", "uniqu
     "Santé publique",
     "Première glomérulopathie primitive.",
     ("KDIGO 2021 · Clinical Practice Guideline for the Management of Glomerular Diseases. Kidney Int 2021;100:S1-276", "https://doi.org/10.1016/j.kint.2021.05.021"), saisie=unique("+≈ 25 %", "≈ 1 %", "≈ 80 %", "≈ 60 %")))
+C(Carte("v71-261-01", "261-03", "sante-publique", "Néphropathie à IgA", "unique", 7,
+    "Néphropathie à IgA : quelle région du monde est la plus touchée ?",
+    ["Asie de l’Est"],
+    ["Gradient géographique", "Hématurie"],
+    "Région",
+    "Le Japon et la Chine ont les fréquences les plus fortes, l’Afrique subsaharienne les plus basses.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Néphrologie, item 261 Néphropathies glomérulaires", "https://cuen.fr"), saisie=unique("+Asie de l’Est", "Afrique centrale", "Amérique du Sud", "Europe du Nord")))

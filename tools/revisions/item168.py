@@ -848,3 +848,24 @@ C(Carte("v71-168-02", "168-18", "seuils", "Vaccin varicelle après contact", "un
     "Délai",
     "La vaccination dans les trois jours qui suivent l’exposition évite ou atténue la maladie. Femme enceinte ou immunodéprimé : immunoglobulines spécifiques.",
     ("HAS · Recommandation vaccinale contre le zona, place du vaccin Shingrix, 2024", "https://www.has-sante.fr"), saisie=unique("+3 jours", "10 jours", "21 jours", "30 jours")))
+C(Carte("v71-168-03", "168-16", "signes", "Kératite herpétique", "unique", 7,
+    "Kératite herpétique : que devient la sensibilité de la cornée ?",
+    ["Elle diminue"],
+    ["Coton ou esthésiomètre", "Récidives"],
+    "Sensibilité",
+    "Le virus abîme les terminaisons du trijumeau. L’œil peut être peu douloureux malgré un ulcère.",
+    ("Société française d’ophtalmologie · Kératites herpétiques et zona ophtalmique", "https://www.sfo-online.fr"), saisie=unique("+Elle diminue", "Elle augmente", "Elle reste normale", "Elle alterne")))
+C(Carte("v71-168-04", "168-16", "medicaments", "Nécrose rétinienne aiguë", "unique", 9,
+    "Nécrose rétinienne aiguë à HSV : par quelle voie donner l’aciclovir ?",
+    ["Intraveineuse"],
+    ["Urgence visuelle", "Hospitalisation"],
+    "Voie",
+    "La rétine est détruite en quelques jours, avec un risque de décollement. Une injection intravitréenne peut s’ajouter.",
+    ("Société française d’ophtalmologie · Kératites herpétiques et zona ophtalmique", "https://www.sfo-online.fr"), saisie=unique("+Intraveineuse", "Pommade ophtalmique", "Collyre", "Inhalée")))
+C(Carte("v71-168-05", "168-16", "biologie", "Kératite herpétique", "unique", 4,
+    "Kératite herpétique : quel colorant révèle l’ulcère à la lampe à fente ?",
+    ["Fluorescéine"],
+    ["Lumière bleue", "Aspect en branche"],
+    "Colorant",
+    "L’ulcère se colore en vert, avec un dessin en feuille de fougère.",
+    ("Société française d’ophtalmologie · Kératites herpétiques et zona ophtalmique", "https://www.sfo-online.fr"), saisie=unique("+Fluorescéine", "Bleu de méthylène", "Lugol", "Vert d’indocyanine")))

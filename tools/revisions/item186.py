@@ -789,3 +789,10 @@ C(Carte("v70-186-24", "186-05", "medicaments", "Allergie aux venins", "unique", 
     "Repère",
     "Plus trousse d’adrénaline.",
     ("Collège des enseignants d’allergologie (CEA/SFA) · Référentiel, item 186", "https://www.lefrancaisdesallergies.fr"), saisie=unique("+Désensibilisation au venin", "Antihistaminique à vie", "Corticoïde au long cours", "Éviction seule")))
+C(Carte("v71-186-01", "186-12", "biologie", "Tests multiallergéniques", "unique", 7,
+    "Test multiallergénique positif : quel dosage demander ensuite ?",
+    ["IgE spécifiques unitaires"],
+    ["Allergène à identifier", "Interrogatoire"],
+    "Dosage",
+    "Le test de dépistage dit « oui » ou « non », sans nommer l’allergène. Les prick-tests sont l’autre voie.",
+    ("Collège des enseignants d’allergologie (CEA/SFA) · Référentiel, item 186", "https://www.lefrancaisdesallergies.fr"), saisie=unique("+IgE spécifiques unitaires", "IgE totales", "IgA sériques", "Tryptase")))

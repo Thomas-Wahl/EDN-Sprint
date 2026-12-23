@@ -2720,3 +2720,31 @@ C(Carte("v71-267-01", "267-33", "seuils", "Correction d’une hypernatrémie", "
     "Vitesse",
     "Au plus 10 à 12 mmol/L par 24 h : une correction trop rapide provoque un œdème cérébral. Hypernatrémie aiguë : 1 mmol/L/h.",
     ("AAFP · Troubles de la natrémie (2023)", "https://www.aafp.org/afp/2023/1100/sodium-disorders-hyponatremia-hypernatremia.pdf"), saisie=unique("+0,5 mmol/L par heure", "5 mmol/L par heure", "0,05 mmol/L par heure", "3 mmol/L par heure")))
+C(Carte("v71-267-02", "267-32", "etiologies", "Pertes digestives d’eau", "unique", 7,
+    "Lactulose en excès, diarrhée abondante, sujet dément : quel trouble de la natrémie ?",
+    ["Hypernatrémie"],
+    ["Diarrhée osmotique", "Soif non exprimée"],
+    "Trouble",
+    "Une diarrhée osmotique fait perdre plus d’eau que de sodium. Sans accès à la boisson, le sodium se concentre.",
+    ("AAFP · Troubles de la natrémie (2023)", "https://www.aafp.org/afp/2023/1100/sodium-disorders-hyponatremia-hypernatremia.pdf"), saisie=unique("+Hypernatrémie", "Hyponatrémie", "Pseudohyponatrémie", "Natrémie stable")))
+C(Carte("v71-267-03", "267-32", "etiologies", "Diabète insipide néphrogénique", "unique", 8,
+    "Diabète insipide néphrogénique : quel trouble ionique peut le causer ?",
+    ["Hypercalcémie"],
+    ["Résistance à l’ADH", "Polyurie"],
+    "Cause",
+    "Hypercalcémie et hypokaliémie rendent le tubule insensible à la vasopressine, comme le lithium.",
+    ("AAFP · Troubles de la natrémie (2023)", "https://www.aafp.org/afp/2023/1100/sodium-disorders-hyponatremia-hypernatremia.pdf"), saisie=unique("+Hypercalcémie", "Hyponatrémie", "Hypocalcémie", "Hyperkaliémie")))
+C(Carte("v71-267-04", "267-32", "etiologies", "Diabète insipide central", "unique", 8,
+    "Hypernatrémie après hypophysectomie, urines très diluées : quelle hormone manque ?",
+    ["Vasopressine"],
+    ["Polyurie", "Posthypophyse"],
+    "Hormone",
+    "Sans ADH, le rein ne concentre plus les urines. La desmopressine corrige le défaut.",
+    ("AAFP · Troubles de la natrémie (2023)", "https://www.aafp.org/afp/2023/1100/sodium-disorders-hyponatremia-hypernatremia.pdf"), saisie=unique("+Vasopressine", "Aldostérone", "Cortisol", "Ocytocine")))
+C(Carte("v71-267-05", "267-32", "mecanismes", "Hypernatrémie", "unique", 6,
+    "Hypernatrémie : par quel mouvement d’eau les cellules souffrent-elles ?",
+    ["Sortie d’eau des cellules"],
+    ["Osmolalité élevée", "Soif"],
+    "Mouvement",
+    "Le milieu extracellulaire devient hypertonique et attire l’eau. Le cerveau se rétracte, d’où confusion et risque d’hématome.",
+    ("AAFP · Troubles de la natrémie (2023)", "https://www.aafp.org/afp/2023/1100/sodium-disorders-hyponatremia-hypernatremia.pdf"), saisie=unique("+Sortie d’eau des cellules", "Entrée d’eau dans les cellules", "Fuite de plasma", "Rétention rénale d’eau")))

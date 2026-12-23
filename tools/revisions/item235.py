@@ -652,3 +652,17 @@ C(Carte("v70-235-10", "235-14", "etiologies", "Tamponnade", "unique", 7,
     "Étiologie",
     "Cytologie du liquide.",
     ("ESC 2015 · Adler Y et al. Guidelines for the diagnosis and management of pericardial diseases. Eur Heart J 2015;36:2921-64", "https://doi.org/10.1093/eurheartj/ehv318"), saisie=unique("+Cancer", "Virus", "Lupus", "Goutte")))
+C(Carte("v71-235-01", "235-08", "prises-en-charge", "Péricardite et anticoagulant", "unique", 6,
+    "Péricardite aiguë chez un patient sous anticoagulant : où le traiter ?",
+    ["À l’hôpital"],
+    ["Risque d’hémopéricarde", "Critère mineur"],
+    "Lieu",
+    "Traitement anticoagulant, traumatisme récent et immunodépression sont aussi des critères d’hospitalisation.",
+    ("ESC 2015 · Adler Y et al. Guidelines for the diagnosis and management of pericardial diseases. Eur Heart J 2015;36:2921-64", "https://doi.org/10.1093/eurheartj/ehv318"), saisie=unique("+À l’hôpital", "Au cabinet", "En maison médicale", "À distance")))
+C(Carte("v71-235-02", "235-08", "signes", "Tamponnade", "unique", 7,
+    "Péricardite : quelle anomalie du pouls à l’inspiration annonce une tamponnade ?",
+    ["Il faiblit"],
+    ["Pouls paradoxal", "Turgescence jugulaire"],
+    "Anomalie",
+    "La pression systolique chute de plus de 10 mmHg à l’inspiration. L’échographie et le drainage sont urgents.",
+    ("ESC 2015 · Adler Y et al. Guidelines for the diagnosis and management of pericardial diseases. Eur Heart J 2015;36:2921-64", "https://doi.org/10.1093/eurheartj/ehv318"), saisie=unique("+Il faiblit", "Il s’accélère seul", "Il se dédouble", "Il devient bondissant")))

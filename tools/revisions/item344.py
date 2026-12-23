@@ -895,3 +895,24 @@ C(Carte("v71-344-02", "344-08", "medicaments", "Antihypertenseur de la grossesse
     "Traitement",
     "Labétalol, nifédipine, nicardipine ou alpha-méthyldopa. IEC, ARA2 et aliskirène sont contre-indiqués.",
     ("SFHTA, 2015", "https://www.sfhta.eu/"), saisie=unique("+Labétalol ou nifédipine", "Ramipril ou valsartan", "Aliskirène ou périndopril", "Spironolactone ou furosémide")))
+C(Carte("v71-344-03", "344-06", "biologie", "Pré-éclampsie", "unique", 7,
+    "Pré-éclampsie, haptoglobine basse : quel examen montre des schizocytes ?",
+    ["Frottis sanguin"],
+    ["HELLP syndrome", "Hémolyse mécanique"],
+    "Examen",
+    "Les hématies se fragmentent dans les petits vaisseaux. Leur présence oriente vers un HELLP ou une microangiopathie.",
+    ("SFAR-CNGOF 2020 · Prise en charge de la pré-éclampsie", "https://www.cngof.fr"), saisie=unique("+Frottis sanguin", "Myélogramme", "Test de Coombs", "Électrophorèse")))
+C(Carte("v71-344-04", "344-06", "biologie", "Pré-éclampsie", "unique", 5,
+    "Pré-éclampsie, barre épigastrique : quelles enzymes doser ?",
+    ["Transaminases"],
+    ["Foie sous tension", "HELLP"],
+    "Enzymes",
+    "La barre traduit une distension de la capsule hépatique. Avec des plaquettes basses et une hémolyse, c’est un HELLP.",
+    ("SFAR-CNGOF 2020 · Prise en charge de la pré-éclampsie", "https://www.cngof.fr"), saisie=unique("+Transaminases", "Phosphatases alcalines", "Amylase", "Aldolase")))
+C(Carte("v71-344-05", "344-06", "imagerie", "Doppler utérin", "unique", 7,
+    "Pré-éclampsie : quelle anomalie au Doppler des artères utérines ?",
+    ["Notch"],
+    ["Résistances élevées", "Encoche"],
+    "Signe",
+    "Cette incisure protodiastolique traduit une mauvaise implantation du placenta. Elle est normale en début de grossesse.",
+    ("SFAR-CNGOF 2020 · Prise en charge de la pré-éclampsie", "https://www.cngof.fr"), saisie=unique("+Notch", "Flux inversé permanent", "Anévrisme", "Thrombose")))

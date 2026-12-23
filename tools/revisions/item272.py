@@ -859,3 +859,17 @@ C(Carte("v70-272-14", "272-15", "complications", "Gastrite", "unique", 7,
     "Complication",
     "Tous les 3 ans.",
     ("Collégiale des universitaires en hépato-gastro-entérologie (CDU-HGE) · Référentiel, item 272", "https://www.snfge.org"), saisie=unique("+Tumeur neuroendocrine", "Lymphome", "GIST", "Léiomyome")))
+C(Carte("v71-272-01", "272-13", "signes", "Bismuth", "unique", 5,
+    "Quadrithérapie bismuthée : quelle couleur prennent les selles ?",
+    ["Noires"],
+    ["Effet attendu", "Fausse alerte"],
+    "Couleur",
+    "Le bismuth colore les selles sans saignement. Il faut prévenir le patient pour éviter la confusion avec un méléna.",
+    ("HAS 2017 · Diagnostic et traitement de l’infection à Helicobacter pylori chez l’adulte", "https://www.has-sante.fr"), saisie=unique("+Noires", "Blanches", "Vertes", "Rouges")))
+C(Carte("v71-272-02", "272-13", "prises-en-charge", "Tabac et ulcère", "unique", 4,
+    "Ulcère non compliqué : quelle habitude retarde la cicatrisation ?",
+    ["Tabagisme"],
+    ["Mesure associée", "Récidive"],
+    "Habitude",
+    "Fumer ralentit la cicatrisation et favorise les récidives. L’arrêt fait partie du traitement.",
+    ("HAS 2017 · Diagnostic et traitement de l’infection à Helicobacter pylori chez l’adulte", "https://www.has-sante.fr"), saisie=unique("+Tabagisme", "Café décaféiné", "Repas du soir", "Sédentarité")))

@@ -672,3 +672,17 @@ C(Carte("v70-131-08", "131-16", "medicaments", "Hypotension orthostatique", "uni
     "Traitement",
     "Contention, lever fractionné.",
     ("Collège national des enseignants de gériatrie (CNEG) · Référentiel, item 131 Troubles de la marche et de l’équilibre", "https://www.sfgg.org"), saisie=unique("+Alfuzosine", "Finastéride", "Dutastéride", "Serenoa repens")))
+C(Carte("v71-131-01", "131-10", "imagerie", "Marche ralentie après chute", "unique", 6,
+    "Marche ralentie trois semaines après une chute : que chercher au scanner cérébral ?",
+    ["Hématome sous-dural chronique"],
+    ["Sujet âgé, anticoagulant", "Croissant"],
+    "Lésion",
+    "Le saignement veineux progresse à bas bruit : lenteur, céphalées, confusion. L’évacuation chirurgicale est souvent efficace.",
+    ("Collège national des enseignants de gériatrie (CNEG) · Référentiel, item 131 Troubles de la marche et de l’équilibre", "https://www.sfgg.org"), saisie=unique("+Hématome sous-dural chronique", "Hémorragie méningée", "Méningiome", "Abcès cérébral")))
+C(Carte("v71-131-02", "131-10", "imagerie", "Hydrocéphalie à pression normale", "unique", 6,
+    "Marche magnétique, incontinence, troubles cognitifs : que montre l’imagerie cérébrale ?",
+    ["Gros ventricules"],
+    ["Sujet âgé", "Triade d’Hakim et Adams"],
+    "Aspect",
+    "Les ventricules sont trop larges par rapport aux sillons. Une ponction lombaire soustractive peut améliorer la marche.",
+    ("Collège national des enseignants de gériatrie (CNEG) · Référentiel, item 131 Troubles de la marche et de l’équilibre", "https://www.sfgg.org"), saisie=unique("+Gros ventricules", "Atrophie du cervelet", "Masse frontale", "Hématome extradural")))

@@ -526,3 +526,10 @@ C(Carte("v70-116-06", "116-13", "biologie", "Prurit", "unique", 7,
     "Seuil",
     "Extraction vers 36-37 SA si très élevé.",
     ("CEDEF · Dermatologie, référentiel du Collège des enseignants en dermatologie de France, item 116 Prurit", "https://www.sfdermato.org"), saisie=unique("+> 10 µmol/L", "> 1 µmol/L", "> 200 µmol/L", "> 500 µmol/L")))
+C(Carte("v71-116-01", "116-02", "mecanismes", "Médiateurs du prurit", "unique", 11,
+    "Prurit atopique : quelle interleukine le némolizumab bloque-t-il ?",
+    ["IL-31"],
+    ["Lymphocyte Th2", "Récepteur des fibres nerveuses"],
+    "Médiateur",
+    "Cette cytokine agit directement sur les nerfs sensitifs. Les antihistaminiques n’y peuvent rien.",
+    ("CEDEF · Dermatologie, référentiel du Collège des enseignants en dermatologie de France, item 116 Prurit", "https://www.sfdermato.org"), saisie=unique("+IL-31", "IL-6", "IL-17", "IL-1")))

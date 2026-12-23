@@ -1114,3 +1114,10 @@ C(Carte("v70-309-58", "309-08", "imagerie", "Cancer du poumon", "unique", 7,
     "Imagerie",
     "Bord conservé : lésion en arrière.",
     ("Collège des enseignants de pneumologie · Tumeurs du poumon", "https://cep-pneumo.org"), saisie=unique("+Signe de la silhouette", "Signe cervico-thoracique", "Signe du croissant", "Bronchogramme")))
+C(Carte("v71-309-01", "309-06", "mecanismes", "Cancer à petites cellules", "unique", 10,
+    "Cancer bronchique à petites cellules : quel gène suppresseur est inactivé avec TP53 ?",
+    ["RB1"],
+    ["Presque constant", "Fumeur"],
+    "Gène",
+    "La perte de RB1 et de TP53 explique la prolifération très rapide. Les mutations EGFR y sont rares.",
+    ("IFCT · Référentiels cancer bronchique", "https://www.ifct.fr"), saisie=unique("+RB1", "APC", "BRCA1", "VHL")))

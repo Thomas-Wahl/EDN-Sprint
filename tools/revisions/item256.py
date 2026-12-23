@@ -323,3 +323,17 @@ C(Carte("v71-256-05", "256-06", "complications", "Sportive et aménorrhée", "un
     "Lésion",
     "Déficit énergétique, aménorrhée et fragilité osseuse forment la triade de la sportive (syndrome RED-S).",
     ("Société française de médecine de l’exercice et du sport · Référentiel, item 256 Aptitude au sport", "https://www.sfmes.org"), saisie=unique("+Fracture de fatigue", "Ostéosarcome", "Maladie de Paget", "Exostose")))
+C(Carte("v71-256-06", "256-06", "sante-publique", "Sport et cancer", "unique", 6,
+    "Activité physique régulière : quel cancer digestif devient moins fréquent ?",
+    ["Cancer du côlon"],
+    ["Prévention primaire", "Preuves solides"],
+    "Cancer",
+    "Le niveau de preuve est le plus élevé pour le côlon, le sein et l’endomètre.",
+    ("Société française de médecine de l’exercice et du sport · Référentiel, item 256 Aptitude au sport", "https://www.sfmes.org"), saisie=unique("+Cancer du côlon", "Cancer du pancréas", "Cancer de l’anus", "Cancer des voies biliaires")))
+C(Carte("v71-256-07", "256-06", "sante-publique", "Sport et tension", "unique", 4,
+    "Entraînement d’endurance : quel effet sur la pression artérielle de repos ?",
+    ["Elle baisse"],
+    ["Hypertension légère", "Quelques semaines"],
+    "Effet",
+    "Chez l’hypertendu, la baisse atteint 5 à 8 mmHg. C’est un vrai traitement associé.",
+    ("Société française de médecine de l’exercice et du sport · Référentiel, item 256 Aptitude au sport", "https://www.sfmes.org"), saisie=unique("+Elle baisse", "Elle augmente", "Elle double à l’arrêt", "Elle devient instable")))

@@ -414,3 +414,17 @@ C(Carte("v70-284-08", "284-07", "signes", "Colopathie fonctionnelle", "unique", 
     "Sémiologie",
     "Aussi sang, amaigrissement.",
     ("SNFGE · Recommandations françaises sur la prise en charge du syndrome de l’intestin irritable, 2022", "https://www.snfge.org"), saisie=unique("+Réveil nocturne par diarrhée", "Stress déclenchant", "Douleur calmée par la selle", "Alternance du transit")))
+C(Carte("v71-284-01", "284-02", "imagerie", "Dyspepsie fonctionnelle", "unique", 6,
+    "Dyspepsie fonctionnelle : quel examen doit être normal pour l’affirmer ?",
+    ["Gastroscopie"],
+    ["Rome IV", "H. pylori recherché"],
+    "Examen",
+    "Plénitude, satiété précoce ou douleur épigastrique depuis des mois, sans lésion visible.",
+    ("Lacy BE et al. Bowel disorders (Rome IV). Gastroenterology 2016;150:1393-407", "https://doi.org/10.1053/j.gastro.2016.02.031"), saisie=unique("+Gastroscopie", "Coloscopie", "Scanner cérébral", "Échographie rénale")))
+C(Carte("v71-284-02", "284-02", "signes", "Diarrhée fonctionnelle", "unique", 7,
+    "Diarrhée fonctionnelle : quel symptôme manque, à la différence de l’intestin irritable ?",
+    ["Douleur abdominale"],
+    ["Rome IV", "Évolution chronique"],
+    "Symptôme",
+    "Sans douleur dominante, on ne parle pas d’intestin irritable. Les selles sont molles dans plus d’un quart des cas.",
+    ("Lacy BE et al. Bowel disorders (Rome IV). Gastroenterology 2016;150:1393-407", "https://doi.org/10.1053/j.gastro.2016.02.031"), saisie=unique("+Douleur abdominale", "Selles molles", "Selles fréquentes", "Urgence")))

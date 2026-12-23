@@ -908,3 +908,24 @@ C(Carte("v71-338-02", "338-10", "medicaments", "Crise d’angiœdème hérédita
     "Traitement",
     "Icatibant SC ou concentré de C1-inhibiteur IV. Adrénaline, corticoïdes et antihistaminiques sont inefficaces.",
     ("SFMU-SRLF 2016 · Prise en charge de l’anaphylaxie en médecine d’urgence", "https://www.sfmu.org/upload/consensus/RFE_anaphylaxie_2016.pdf"), saisie=unique("+Icatibant", "Adrénaline", "Dexchlorphéniramine", "Omalizumab")))
+C(Carte("v71-338-03", "338-11", "mecanismes", "Tryptase", "unique", 4,
+    "Quelle cellule libère la tryptase ?",
+    ["Mastocyte"],
+    ["Dégranulation", "Anaphylaxie"],
+    "Cellule",
+    "La tryptase du sang témoigne d’une activation massive des mastocytes. Les basophiles en contiennent très peu.",
+    ("SFMU-SRLF 2016 · Prise en charge de l’anaphylaxie en médecine d’urgence", "https://www.sfmu.org/upload/consensus/RFE_anaphylaxie_2016.pdf"), saisie=unique("+Mastocyte", "Plasmocyte", "Neutrophile", "Plaquette")))
+C(Carte("v71-338-04", "338-11", "seuils", "Tryptase", "unique", 12,
+    "Tryptase basale à 5 µg/L : quel pic signe l’activation mastocytaire ?",
+    ["8 µg/L"],
+    ["Formule 1,2 × base + 2", "Deux dosages"],
+    "Seuil",
+    "1,2 × 5 + 2 = 8. Un pic sous les normes du laboratoire peut donc être significatif chez un sujet à base faible.",
+    ("SFMU-SRLF 2016 · Prise en charge de l’anaphylaxie en médecine d’urgence", "https://www.sfmu.org/upload/consensus/RFE_anaphylaxie_2016.pdf"), saisie=unique("+8 µg/L", "4 µg/L", "5,5 µg/L", "6,5 µg/L")))
+C(Carte("v71-338-05", "338-11", "prises-en-charge", "Prélèvements et adrénaline", "unique", 3,
+    "Anaphylaxie : que ne doit jamais retarder le prélèvement de tryptase ?",
+    ["Adrénaline"],
+    ["Traitement vital", "Priorité"],
+    "Priorité",
+    "L’injection intramusculaire passe avant tout. Le tube se prélève ensuite, idéalement entre 30 minutes et 2 heures.",
+    ("SFMU-SRLF 2016 · Prise en charge de l’anaphylaxie en médecine d’urgence", "https://www.sfmu.org/upload/consensus/RFE_anaphylaxie_2016.pdf"), saisie=unique("+Adrénaline", "Tests cutanés", "Consultation d’allergologie", "Compte rendu")))

@@ -660,3 +660,10 @@ C(Carte("v70-130-27", "130-16", "signes", "Sujet âgé", "unique", 7,
     "Sémiologie",
     "Confusion possible.",
     ("Collège national des enseignants de gériatrie (CNEG) · Référentiel de gériatrie, item 130", "https://www.sfgg.org"), saisie=unique("+Dyspnée ou malaise", "Douleur constrictive typique", "Hémoptysie", "Fièvre isolée")))
+C(Carte("v71-130-01", "130-05", "mecanismes", "Schéma de Bouchon", "unique", 5,
+    "Schéma 1+2+3 de Bouchon : que représente le 2 ?",
+    ["Maladie chronique"],
+    ["Sujet âgé", "Décompensation d’organe"],
+    "Facteur",
+    "Le vieillissement (1) et la maladie chronique (2) rapprochent du seuil d’insuffisance, le facteur aigu (3) le fait franchir.",
+    ("Collège national des enseignants de gériatrie (CNEG) · Référentiel de gériatrie, item 130", "https://www.sfgg.org"), saisie=unique("+Maladie chronique", "Vieillissement normal", "Facteur aigu", "Isolement social")))

@@ -402,3 +402,10 @@ C(Carte("v70-072-10", "072-10", "prises-en-charge", "Troubles somatiques", "uniq
     "Prise en charge",
     "Reconnaître la souffrance.",
     ("CNUP · Référentiel de psychiatrie et addictologie, item 72 Troubles à symptomatologie somatique et apparentés", "https://www.asso-aesp.fr"), saisie=unique("+Rendez-vous fixes et rapprochés", "À la demande seulement", "Hospitalisation mensuelle", "Un spécialiste différent chaque fois")))
+C(Carte("v71-072-01", "072-08", "signes", "Dépression masquée", "unique", 6,
+    "Adolescent aux plaintes physiques répétées sans cause : quel trouble dépister ?",
+    ["Dépression"],
+    ["Fatigue, douleurs", "Sommeil et école"],
+    "Trouble",
+    "À cet âge, la tristesse s’exprime souvent par le corps. On demande aussi des idées suicidaires.",
+    ("CNUP · Référentiel de psychiatrie et addictologie, item 72 Troubles à symptomatologie somatique et apparentés", "https://www.asso-aesp.fr"), saisie=unique("+Dépression", "Schizophrénie déficitaire", "Trisomie", "Trouble bipolaire de type I")))

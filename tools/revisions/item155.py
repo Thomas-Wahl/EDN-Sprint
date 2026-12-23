@@ -1303,3 +1303,17 @@ C(Carte("v70-155-19", "155-40", "complications", "Cellulite cervicofaciale", "un
     "Complication",
     "Mortalité ≈ 20-40 %.",
     ("Collège de chirurgie maxillo-faciale et stomatologie · Cellulites faciales", "https://www.sfscmfco.fr"), saisie=unique("+Médiastin", "Plèvre abdominale", "Orbite controlatérale", "Péritoine")))
+C(Carte("v71-155-01", "155-05", "prises-en-charge", "Onychomycose", "unique", 8,
+    "Suspicion d’onychomycose : où faire le prélèvement ?",
+    ["Jonction avec l’ongle sain"],
+    ["Champignons vivants", "Découpe préalable"],
+    "Siège",
+    "Le champignon progresse vers la racine : au bord libre, il est souvent mort et la culture négative.",
+    ("ANOFEL · Association française des enseignants de parasitologie et mycologie", "https://anofel.net"), saisie=unique("+Jonction avec l’ongle sain", "Bord libre", "Pulpe du doigt", "Repli latéral cutané")))
+C(Carte("v71-155-02", "155-21", "signes", "Anthrax", "unique", 4,
+    "Anthrax staphylococcique : quel siège habituel ?",
+    ["Nuque"],
+    ["Peau épaisse et pileuse", "Homme, diabète"],
+    "Siège",
+    "Nuque et haut du dos : follicules nombreux et frottements. Un traitement antibiotique oral est nécessaire.",
+    ("CEDEF · Collège des enseignants en dermatologie de France, item 155", "https://www.sfdermato.org"), saisie=unique("+Nuque", "Paumes", "Cuir chevelu frontal", "Plante des pieds")))

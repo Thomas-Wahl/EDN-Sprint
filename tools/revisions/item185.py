@@ -481,3 +481,24 @@ C(Carte("v70-185-10", "185-10", "complications", "Syndrome inflammatoire", "uniq
     "Anatomie",
     "Syndrome néphrotique.",
     ("Collège français des enseignants en rhumatologie (COFER) et en médecine interne · Référentiel, item 185 Réaction inflammatoire", "https://www.lecofer.org"), saisie=unique("+Rein", "Poumon", "Œil", "Peau")))
+C(Carte("v71-185-01", "185-01", "signes", "Signes cardinaux", "unique", 2,
+    "Rougeur, chaleur, douleur et quel quatrième signe de l’inflammation ?",
+    ["Œdème"],
+    ["Celse", "Fuite de plasma"],
+    "Signe",
+    "Le plasma sort des vaisseaux devenus perméables. La perte de fonction est parfois ajoutée comme cinquième signe.",
+    ("Collège français des enseignants en rhumatologie (COFER) et en médecine interne · Référentiel, item 185 Réaction inflammatoire", "https://www.lecofer.org"), saisie=unique("+Œdème", "Fièvre", "Prurit", "Pâleur")))
+C(Carte("v71-185-02", "185-01", "mecanismes", "Diapédèse", "unique", 5,
+    "Passage des leucocytes à travers la paroi du vaisseau : quel nom ?",
+    ["Diapédèse"],
+    ["Sélectines, intégrines", "Inflammation aiguë"],
+    "Étape",
+    "Les leucocytes roulent, adhèrent, puis traversent l’endothélium vers le foyer.",
+    ("Collège français des enseignants en rhumatologie (COFER) et en médecine interne · Référentiel, item 185 Réaction inflammatoire", "https://www.lecofer.org"), saisie=unique("+Diapédèse", "Opsonisation", "Apoptose", "Hématopoïèse")))
+C(Carte("v71-185-03", "185-01", "mecanismes", "Inflammation chronique", "unique", 6,
+    "Inflammation chronique : quelles cellules dominent le tissu ?",
+    ["Macrophages et lymphocytes"],
+    ["Mois, années", "Fibrose"],
+    "Cellules",
+    "Les neutrophiles marquent la phase aiguë. La persistance de l’agent ou l’auto-immunité entretient l’infiltrat.",
+    ("Collège français des enseignants en rhumatologie (COFER) et en médecine interne · Référentiel, item 185 Réaction inflammatoire", "https://www.lecofer.org"), saisie=unique("+Macrophages et lymphocytes", "Neutrophiles et plaquettes", "Hématies et mégacaryocytes", "Mastocytes et neurones")))

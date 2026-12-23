@@ -668,3 +668,17 @@ C(Carte("v70-211-15", "211-09", "etiologies", "Granulomatoses", "unique", 7,
     "Étiologie",
     "Prothésistes dentaires aussi.",
     ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 211, sarcoïdose", "https://cep.splf.fr"), saisie=unique("+Béryllium", "Aluminium", "Cuivre", "Argent")))
+C(Carte("v71-211-01", "211-13", "seuils", "Suivi de la sarcoïdose", "unique", 8,
+    "Sarcoïdose : quelle baisse de la CVF traduit une aggravation ?",
+    ["10 %"],
+    ["Suivi fonctionnel", "DLCO : 15 %"],
+    "Seuil",
+    "En dessous, l’écart peut venir de la variabilité de la mesure. La DLCO doit baisser de 15 %.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 211, sarcoïdose", "https://cep.splf.fr"), saisie=unique("+10 %", "1 %", "2 %", "50 %")))
+C(Carte("v71-211-02", "211-13", "complications", "Sarcoïdose évoluée", "unique", 8,
+    "Sarcoïdose fibreuse, DLCO effondrée : quelle complication vasculaire chercher ?",
+    ["Hypertension pulmonaire"],
+    ["Dyspnée disproportionnée", "Échocardiographie"],
+    "Complication",
+    "Une DLCO très basse par rapport aux volumes oriente vers les vaisseaux. L’échographie cardiaque la dépiste.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 211, sarcoïdose", "https://cep.splf.fr"), saisie=unique("+Hypertension pulmonaire", "Anévrisme aortique", "Thrombose cave", "Artérite temporale")))

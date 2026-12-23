@@ -1100,3 +1100,17 @@ C(Carte("v71-195-01", "195-13", "medicaments", "Pseudopolyarthrite : corticoïde
     "Dose",
     "12,5 à 25 mg par jour, amélioration spectaculaire en moins d’une semaine, décroissance sur 12 mois environ. Une dose plus forte est réservée à l’artérite associée.",
     ("EULAR-ACR, 2015", "https://doi.org/10.1136/annrheumdis-2015-207492"), saisie=unique("+0,2 à 0,3 mg/kg/j", "1 mg/kg/j", "2 mg/kg/j", "0,02 mg/kg/j")))
+C(Carte("v71-195-02", "195-03", "sante-publique", "Artérite à cellules géantes", "unique", 6,
+    "Artérite à cellules géantes : quelle région du monde est la plus touchée ?",
+    ["Europe du Nord"],
+    ["Gradient géographique", "Après 50 ans"],
+    "Région",
+    "L’incidence est maximale en Scandinavie et décroît vers le sud. Elle est rare chez les sujets asiatiques.",
+    ("PNDS Artérite à cellules géantes (Horton), 2024", "https://has-sante.fr/upload/docs/application/pdf/2024-03/pnds_acg_vf_1.pdf"), saisie=unique("+Europe du Nord", "Afrique de l’Ouest", "Asie du Sud-Est", "Amérique latine")))
+C(Carte("v71-195-03", "195-03", "seuils", "Artérite à cellules géantes", "unique", 5,
+    "Artérite à cellules géantes : combien de femmes pour un homme ?",
+    ["2 à 3"],
+    ["Prédominance", "Sujet âgé"],
+    "Rapport",
+    "La maladie touche deux à trois femmes pour un homme, avec un pic entre 70 et 80 ans.",
+    ("PNDS Artérite à cellules géantes (Horton), 2024", "https://has-sante.fr/upload/docs/application/pdf/2024-03/pnds_acg_vf_1.pdf"), saisie=unique("+2 à 3", "1", "10", "20")))

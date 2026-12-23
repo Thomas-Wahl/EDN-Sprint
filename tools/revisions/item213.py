@@ -1352,3 +1352,10 @@ C(Carte("v71-213-12", "213-09", "medicaments", "Vitamine B12 injectable", "uniqu
     "Dose",
     "1 mg IM par jour pendant une semaine, puis par semaine pendant un mois, puis par mois à vie. La voie orale à 1 mg par jour est une alternative.",
     ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+1 mg", "1 µg", "50 mg", "1 g")))
+C(Carte("v71-213-13", "213-02", "sante-publique", "Anémie dans le monde", "unique", 6,
+    "Dans le monde, quelle part de la population est anémique ?",
+    ["Environ un quart"],
+    ["Carence en fer", "Enfants et femmes enceintes"],
+    "Proportion",
+    "Près de deux milliards de personnes sont touchées, surtout en Afrique et en Asie du Sud.",
+    ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+Environ un quart", "Environ 1 %", "Environ 5 %", "Environ 80 %")))

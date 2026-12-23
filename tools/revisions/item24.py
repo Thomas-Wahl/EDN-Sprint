@@ -1240,3 +1240,38 @@ C(Carte("v70-024-18", "024-15", "medicaments", "HTA du post-partum", "unique", 7
     "Traitement",
     "Labétalol, nicardipine : possibles.",
     ("SFAR-CNGOF 2020 · Hypertension artérielle et grossesse", "https://www.cngof.fr"), saisie=unique("+Clonidine", "Labétalol", "Nifédipine", "Nicardipine")))
+C(Carte("v71-024-01", "024-25", "medicaments", "Grippe et grossesse", "unique", 5,
+    "Grippe pendant la grossesse : quel antiviral donner ?",
+    ["Oseltamivir"],
+    ["Dès les premiers symptômes", "Terrain à risque"],
+    "Antiviral",
+    "La femme enceinte risque une forme grave. On traite sans attendre le résultat, au mieux dans les 48 heures.",
+    ("SPILF · Infections urinaires de la femme enceinte", "https://www.infectiologie.com"), saisie=unique("+Oseltamivir", "Aciclovir", "Ribavirine", "Ténofovir")))
+C(Carte("v71-024-02", "024-25", "imagerie", "Fièvre et grossesse", "unique", 5,
+    "Fièvre maternelle au troisième trimestre : quel enregistrement fœtal demander ?",
+    ["Rythme cardiaque fœtal"],
+    ["Tachycardie", "Bien-être fœtal"],
+    "Examen",
+    "Une tachycardie fœtale accompagne la fièvre maternelle et peut révéler une infection intra-utérine.",
+    ("SPILF · Infections urinaires de la femme enceinte", "https://www.infectiologie.com"), saisie=unique("+Rythme cardiaque fœtal", "Électroencéphalogramme fœtal", "IRM fœtale", "Amniocentèse")))
+C(Carte("v71-024-03", "024-25", "germes", "Fièvre et grossesse", "unique", 7,
+    "Enceinte, retour du Sénégal, fièvre : quelle infection éliminer le jour même ?",
+    ["Paludisme"],
+    ["Frottis et goutte épaisse", "Forme grave fréquente"],
+    "Infection",
+    "Le parasite s’accumule dans le placenta : anémie, mort fœtale, forme grave. L’artésunate s’utilise à tous les termes.",
+    ("SPILF · Infections urinaires de la femme enceinte", "https://www.infectiologie.com"), saisie=unique("+Paludisme", "Rubéole", "Toxoplasmose", "Coqueluche")))
+C(Carte("v71-024-04", "024-07", "medicaments", "Césarienne", "unique", 7,
+    "Césarienne : quel utérotonique à longue action prévient l’hémorragie ?",
+    ["Carbétocine"],
+    ["Injection unique", "Analogue de l’ocytocine"],
+    "Médicament",
+    "Une seule injection remplace la perfusion prolongée d’ocytocine. L’atosiban, lui, arrête les contractions.",
+    ("CNGOF 2014 · Hémorragie du post-partum", "https://doi.org/10.1016/j.jgyn.2014.10.003"), saisie=unique("+Carbétocine", "Atosiban", "Nifédipine", "Mifépristone")))
+C(Carte("v71-024-05", "024-07", "prises-en-charge", "Troisième phase du travail", "unique", 5,
+    "Prévention de l’hémorragie du post-partum : que vérifier sur le placenta ?",
+    ["Qu’il est complet"],
+    ["Rétention", "Révision utérine"],
+    "Contrôle",
+    "Un cotylédon ou une membrane manquante impose une révision utérine.",
+    ("CNGOF 2014 · Hémorragie du post-partum", "https://doi.org/10.1016/j.jgyn.2014.10.003"), saisie=unique("+Qu’il est complet", "Son poids exact", "Sa couleur", "Son groupe sanguin")))

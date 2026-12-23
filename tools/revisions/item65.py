@@ -278,3 +278,10 @@ C(Carte("v71-065-03", "065-07", "etiologies", "Délire tardif", "unique", 6,
     "Imagerie",
     "Un délire tardif fait chercher une démence, une tumeur, une cause vasculaire ou iatrogène avant de conclure à un trouble psychiatrique.",
     ("Collège national des universitaires de psychiatrie · Référentiel, item 65 Trouble délirant persistant", "https://www.asso-aesp.fr"), saisie=unique("+IRM cérébrale", "Scanner thoracique", "Échographie cardiaque", "Scintigraphie osseuse")))
+C(Carte("v71-065-04", "065-07", "etiologies", "Délire et toxiques", "unique", 6,
+    "Délire de persécution d’un homme jeune sous stimulants : quel toxique suspecter ?",
+    ["Cocaïne"],
+    ["Mydriase, tachycardie", "Dépistage urinaire"],
+    "Toxique",
+    "Cocaïne et amphétamines donnent des délires de persécution qui cèdent en quelques jours d’abstinence.",
+    ("Collège national des universitaires de psychiatrie · Référentiel, item 65 Trouble délirant persistant", "https://www.asso-aesp.fr"), saisie=unique("+Cocaïne", "Héroïne", "Tabac", "Caféine")))
