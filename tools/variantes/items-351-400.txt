@@ -684,6 +684,7 @@ x Le délire est bien organisé ⇄ Le délire est mal organisé
 = Crise de panique aux urgences : ordre des étapes ? ⇒ Éliminer une cause organique
 ~ Panique aux urgences : que faire, dans quel ordre ?
 ~ Remets en ordre la prise en charge d’une crise de panique.
+~ Peur de mourir, tachycardie, ECG à faire : quelle suite de gestes ?
 
 @ r61-panq-s2-ddx1
 = Diagnostics différentiels somatiques d’une attaque de panique ? ⇒ Syndrome coronarien ; Hypoglycémie ; Hyperthyroïdie ; Embolie pulmonaire
@@ -796,6 +797,7 @@ x Le délire est bien organisé ⇄ Le délire est mal organisé
 ~ Suicide des 15-24 ans : à quelle place parmi les causes de décès ?
 ~ Après les accidents, de quoi meurent le plus les jeunes : quel rang pour le suicide ?
 - Vingtième cause / Septième cause
+~ Mortalité des 15-24 ans en France : quel rang pour le suicide ?
 
 @ r61-sui-ado-signes
 = Quels signes d’alerte suicidaire rechercher chez l’adolescent ? ⇒ Repli sur soi ; Chute des résultats scolaires ; Conduites à risque ; Propos sur la mort
@@ -935,6 +937,7 @@ x On promet le secret absolu à l’adolescent ⇄ On ne promet pas un secret ab
 = Associer chaque mesure de prévention du suicide à son niveau. ⇒ Appariement
 ~ Relie chaque action contre le suicide à son niveau.
 ~ Avant, pendant, après la crise : quel niveau de prévention ?
+~ Limiter l’accès aux médicaments, repérer la crise, rappeler après : quel niveau de prévention ?
 
 @ r61-sui-t-epi1
 = Suicide selon l’âge et le sexe : vrai ou faux ? ⇒ Évaluer
@@ -968,11 +971,13 @@ x Un geste léger n’est qu’une comédie ⇄ Tout geste est pris au sérieux
 = Adolescent après tentative de suicide : indications d’hospitalisation ? ⇒ Danger immédiat ; Épisode psychotique ; Impossibilité d’un suivi rapproché ; Entourage défaillant
 ~ Ado après un geste suicidaire : pourquoi le garder à l’hôpital ?
 ~ Tentative de suicide à {13-17} ans : dans quels cas hospitaliser ?
+~ Comprimés avalés à 15 ans, examen normal : quelles raisons de l’hospitaliser ?
 
 @ r61-sui-urgence
 = Quels éléments témoignent d’une urgence suicidaire élevée ? ⇒ Scénario précis ; Date fixée ; Moyen létal accessible ; Isolement
 ~ Quand l’urgence suicidaire est-elle forte ?
 ~ Quels éléments montrent que le suicide est imminent ?
+~ « Ce sera samedi » : quels éléments d’une urgence suicidaire élevée ?
 
 @ r61-sui-v2-ado
 = Conduites suicidaires de l’adolescent : vrai ou faux ? ⇒ Fréquentes, souvent impulsives, récidives
@@ -1261,6 +1266,7 @@ x Seuls les dépressifs se suicident ⇄ On peut se suicider sans dépression
 ~ Suicides aboutis : quelle répartition entre hommes et femmes ?
 ~ Qui meurt le plus de suicide en France ?
 - Femmes, deux sur trois / Garçons de moins de 15 ans / Femmes enceintes
+~ Morts par suicide : quelle part masculine, quelle part féminine ?
 
 @ r61-v69-353-09
 = Suicide dans la famille proche : quel effet sur le risque du patient ? ⇒ Risque augmenté
@@ -2602,6 +2608,7 @@ x Un ulcère est impossible avant 10 ans ⇄ Un ulcère est possible avant 10 an
 ~ Varices rompues : que donner ? Vrai ou faux ?
 ~ Cirrhotique qui saigne : que sais-tu des traitements ?
 + Une cible d’Hb de 7 à 8 g/dL suffit ⇄ Une cible d’Hb de 12 g/dL est exigée
+~ Hématémèse d’un cirrhotique, hémoglobine à 8 g/dL : vrai ou faux ?
 
 @ r61-hdig-b3-diag1
 = Hémorragie digestive basse stabilisée : examen diagnostique ? ⇒ Coloscopie après préparation
@@ -2627,6 +2634,7 @@ x Un ulcère est impossible avant 10 ans ⇄ Un ulcère est possible avant 10 an
 ~ Sang rouge par l’anus venu de l’estomac : dans quel cas ?
 ~ Ulcère et rectorragie : comment est-ce possible ?
 - Saignement de la bouche / Hémorroïdes associées
+~ Fibroscopie demandée devant du sang rouge par l’anus : quelle condition l’explique ?
 
 @ r61-hdig-cirrhose
 = Traitements urgents d’une hémorragie digestive chez un cirrhotique ? ⇒ Terlipressine ; Ceftriaxone ; Ligature élastique endoscopique ; Transfusion restrictive
@@ -4205,6 +4213,7 @@ x Un enfant qui ne bouge plus va mieux ⇄ Un enfant figé dans son lit inquièt
 = Associer chaque péritonite à son élément d’orientation ⇒ Appariement
 ~ Péritonite : quel indice pour quelle origine ?
 ~ Relie chaque péritonite à son indice.
+~ Ventre de bois : quel élément oriente vers quelle péritonite ?
 
 @ r61-peri-n-ast1
 = Péritonite asthénique : terrains favorisants ? ⇒ Sujet âgé ; Corticoïdes ; Immunodépression ; Antalgiques puissants
@@ -4384,6 +4393,7 @@ x Le ventre respire normalement ⇄ Le ventre ne suit plus la respiration
 = Péritonite de l’adulte : autres causes ? ⇒ Perforation colique tumorale ; Infarctus mésentérique ; Péritonite postopératoire
 ~ Péritonite sans ulcère ni appendicite : quelles causes ?
 ~ Péritonite de l’adulte : que chercher d’autre ?
+~ Péritonite de 75 ans, appendice et estomac sains : quelles origines ?
 
 @ r61-v69-357-01
 = Enfant fébrile qui boite, cuisse fléchie, ventre douloureux : quel signe ? ⇒ Psoïtis
@@ -4598,6 +4608,7 @@ x Le ventre respire normalement ⇄ Le ventre ne suit plus la respiration
 = Pancréatite aiguë : éléments prédictifs de gravité ? ⇒ CRP élevée à 48 heures ; SIRS persistant ; Défaillance d’organe
 ~ Pancréatite : qu’est-ce qui annonce une forme grave ?
 ~ Quels signes prédisent une pancréatite sévère ?
+~ Lipase à 20 N hier : quels éléments font craindre le pire ?
 
 @ r61-panc-j-def1
 = Pancréatite aiguë : seuil de lipasémie retenu ? ⇒ > 3 fois la normale
@@ -5245,6 +5256,7 @@ x On balaye la bouche au doigt à l’aveugle ⇄ On ne retire que ce qu’on vo
 = Associe chaque situation à la cible de SpO2 ⇒ Appariement cible de SpO2
 ~ Oxygène : quelle saturation viser pour ce patient ?
 ~ Relie chaque malade à sa SpO2 cible.
+~ Pneumonie, BPCO, monoxyde de carbone : quelle consigne d’oxygène ?
 
 @ r61-dra-o3-ce1
 = Obstruction totale des voies aériennes de l’adulte conscient : ordre des gestes ⇒ Ordre
@@ -6102,6 +6114,7 @@ x Le murmure est renforcé ⇄ Le murmure a disparu
 = Pneumothorax : type ? ⇒ Appariement
 ~ Pneumothorax : comment le classer ?
 ~ Relie chaque circonstance au type de pneumothorax.
+~ Jeune longiligne, emphysémateux, ou après une ponction : quel type de pneumothorax ?
 
 @ r61-pnx-u-bulle
 = Pneumothorax et emphysème : vrai ou faux ? ⇒ Scanner si doute avec bulle
@@ -6437,6 +6450,7 @@ x Le tabac n’a pas d’influence ⇄ Le tabac augmente les récidives
 ~ Il a mal quand il tourne le bras vers l’extérieur contre ta main : quel tendon ?
 ~ Rotation externe résistée douloureuse : quel muscle de la coiffe ?
 - Grand pectoral / Triceps
+~ Rotation externe contrariée, coude au corps : quel tendon est testé ?
 
 @ r61-pa-bursite-sept
 = Signes évocateurs d’une bursite septique ? ⇒ Rougeur et chaleur ; Porte d’entrée cutanée ; Fièvre ; Douleur vive
@@ -6473,6 +6487,7 @@ x Le tabac n’a pas d’influence ⇄ Le tabac augmente les récidives
 ~ Épaule luxée : quelles images, quand ? Vrai ou faux ?
 ~ Radio et luxation d’épaule : que sais-tu ?
 + Deux incidences sont utiles ⇄ Une incidence de face suffit
+~ Épaulette et coup de hache après une chute : vrai ou faux ?
 
 @ r61-pa-def
 = Associe chaque terme à la structure atteinte ⇒ Enthésopathie : insertion osseuse du tendon
@@ -6552,6 +6567,7 @@ x Le tabac n’a pas d’influence ⇄ Le tabac augmente les récidives
 ~ Imager une épaule luxée : que sais-tu ?
 ~ Épaule luxée et radio : vrai ou faux ?
 + Une encoche humérale peut être visible ⇄ Une encoche de la clavicule est typique
+~ Rugbyman, épaule déboîtée, clichés demandés : vrai ou faux ?
 
 @ r61-pa-luxation-radio
 = Position de la tête humérale sur la radiographie d’une luxation antéro-interne ? ⇒ En dedans et en bas, sous la coracoïde
@@ -6587,6 +6603,7 @@ x Le tabac n’a pas d’influence ⇄ Le tabac augmente les récidives
 = Signe d’examen de l’épaule et diagnostic : appariez. ⇒ Appariement
 ~ Épaule : quel signe, quel diagnostic ?
 ~ Relie chaque signe d’épaule à sa cause.
+~ Passif limité, craquements ou douleur résistée : quel diagnostic d’épaule ?
 
 @ r61-pa-o-bur1
 = Bursite : facteurs favorisants ? ⇒ Appui prolongé ; Excoriation cutanée ; Goutte ; Polyarthrite rhumatoïde
@@ -8349,12 +8366,14 @@ x Un plâtre serré soulage la douleur ⇄ Une douleur sous plâtre fait ouvrir 
 = Syndrome des loges suspecté sous plâtre : étapes ? ⇒ Ouvrir le plâtre
 ~ Loge sous pression dans un plâtre : quels gestes l’un après l’autre ?
 ~ Remets en ordre les gestes devant une loge menacée sous plâtre.
+~ Doigts gonflés et douloureux sous résine : quels gestes, dans quel ordre ?
 
 @ r61-plat-o-log2
 = Syndrome des loges : signe le plus précoce ? ⇒ Douleur à l’étirement passif
 ~ Loge musculaire sous tension : quel signe vient en premier ?
 ~ Quel signe alerte le plus tôt d’un syndrome des loges ?
 - Œdème de la cheville / Fièvre
+~ Mollet tendu, pouls présents : quel signe apparaît d’abord ?
 
 @ r61-plat-p-dep1
 = Complication sous plâtre : vrai ou faux ? ⇒ Vrai/Faux
@@ -9967,6 +9986,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 = Péritonite asthénique : présentation ? ⇒ Altération de l’état général ; Troubles du transit ; Défaillance d’organe d’emblée
 ~ Péritonite sans ventre de bois : comment se présente-t-elle ?
 ~ Sujet âgé et péritonite fruste : quels signes ?
+~ 87 ans sous corticoïdes, colon perforé, ventre souple : quel tableau trompeur ?
 
 @ lot-366-07
 = Prise en charge infectieuse et médicale après un viol ? ⇒ Traitement post-exposition au VIH ; Contraception d’urgence ; Prévention de l’hépatite B ; Constatations médicolégales
@@ -10423,6 +10443,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 = Ischémie de membre sous plâtre : conduite dans l’ordre ? ⇒ Ordre
 ~ Plâtre trop serré, doigts froids : que faire, dans quel ordre ?
 ~ Ordonne les gestes devant une ischémie sous plâtre.
+~ Orteils violacés six heures après un plâtre : que faire, étape par étape ?
 
 @ r61-plat-w2-isc1
 = Ischémie de membre sous plâtre : ordonner la prise en charge. ⇒ Ordre
@@ -11353,12 +11374,14 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quel produit en vente libre favorise le passage à l’acte ?
 ~ Homme séparé hier, menace de se tuer, haleine caractéristique : quelle substance ?
 - Codéine / Vapoteuse / Millepertuis
+~ Quel désinhibiteur courant retrouve-t-on souvent dans le sang des suicidants ?
 
 @ r61-v71-353-03
 = Quel symptôme dure plus de trois mois et épuise le moral ? ⇒ Douleur chronique
 ~ Quelle plainte physique persistante faut-il relier au risque de suicide ?
 ~ Lombalgique en arrêt depuis un an, ne voit plus d’issue : quel symptôme pèse ?
 - Vertige / Fatigue passagère / Reflux
+~ Nuits blanches, travail perdu, lombes en feu depuis des mois : quel symptôme traiter ?
 
 @ r61-v71-364-07
 = Quelle partie de l’humérus s’articule avec la tête radiale ? ⇒ Capitulum
@@ -12010,6 +12033,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Contre quel virus transmis par piqûre existe-t-il un vaccin obligatoire ?
 ~ Interne piqué, source porteuse de l’AgHBs, anti-HBs à 250 : quelle infection est écartée ?
 - Paludisme / Syphilis / CMV
+~ Futur soignant au bilan d’embauche : pour quel virus vérifie-t-on les anti-HBs ?
 
 @ r61-v71-366-04
 = Piqûre après une ponction veineuse : quel type d’aiguille est le plus dangereux ? ⇒ Aiguille creuse
@@ -12046,12 +12070,14 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quelle infection à VRS remplit les urgences pédiatriques en décembre ?
 ~ Six mois, frère enrhumé, thorax distendu, SpO2 à 93 % : quel diagnostic ?
 - Pneumonie à pneumocoque / Asthme sévère / Mucoviscidose
+~ Nourrisson de 3 mois, toux, polypnée, wheezing après un rhume : quel diagnostic ?
 
 @ r61-v71-359-25
 = 18 mois, accès de suffocation en jouant, murmure vésiculaire diminué à droite : quelle cause ? ⇒ Corps étranger inhalé
 ~ Quelle cause accidentelle rend un poumon d’enfant sifflant d’un seul côté ?
 ~ Deux ans, toux depuis l’apéritif d’hier, emphysème d’un poumon : quelle cause ?
 - Asthme allergique / Trachéomalacie / Tuberculose ganglionnaire
+~ Sifflement d’un seul côté depuis le goûter : quelle origine évoquer ?
 
 @ r61-v71-359-26
 = 8 ans, soif, énurésie récente, respiration ample et haleine de pomme : quelle cause ? ⇒ Acidocétose diabétique
@@ -12064,6 +12090,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quel test immédiat repère une carence en insuline chez l’enfant ?
 ~ 10 ans, il boit la nuit et respire amplement : que mesurer sans attendre ?
 - Ionogramme et TSH / Test grippal et VRS / Ferritine et hémogramme
+~ Enfant qui respire vite, poumons clairs, langue sèche : quelle mesure en une minute ?
 
 @ r61-v71-360-04
 = Jeune homme essoufflé, trame absente jusqu’au hile sur le cliché : quel diagnostic ? ⇒ Pneumothorax complet
@@ -12100,12 +12127,14 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quel nerf passe devant le radius distal et anime l’opposition du pouce ?
 ~ Pouteau-Colles, elle ne sent plus la pulpe de l’index : quel nerf ?
 - Nerf radial / Nerf circonflexe / Nerf cutané latéral
+~ Fracture de Pouteau-Colles et index engourdi : quel nerf souffre ?
 
 @ r61-v71-363-07
 = Déformation en dos de fourchette : que contrôler avant le plâtre ? ⇒ Trouble vasculo-nerveux
 ~ Quelle atteinte de la main transforme une fracture simple en urgence ?
 ~ Doigts blancs et froids après une chute à roller : quelle complication chercher ?
 - Algodystrophie / Pseudarthrose / Cal vicieux
+~ Poignet déformé, main pâle : quelle urgence dépister avant de réduire ?
 
 @ r61-v71-363-08
 = Décharges insomniantes trois heures après une réduction plâtrée : quelle complication ? ⇒ Canal carpien aigu

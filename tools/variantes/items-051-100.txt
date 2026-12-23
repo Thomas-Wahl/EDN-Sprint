@@ -17,6 +17,7 @@
 = Énurésie primaire isolée : mécanismes ? ⇒ Défaut d’ADH nocturne ; Capacité vésicale nocturne faible ; Trouble de l’éveil
 ~ Pourquoi un enfant continue-t-il à mouiller son lit ?
 ~ Énurésie primaire : quels mécanismes en cause ?
+~ Six ans, draps mouillés chaque nuit, jamais sec : quels mécanismes expliquer aux parents ?
 
 @ r61-mict-c3-or1
 = Trouble mictionnel de l’enfant : causes organiques à rechercher ? ⇒ Diabète sucré ; Dysraphie spinale ; Uretère ectopique
@@ -639,6 +640,7 @@ x L’amblyopie se traite mieux à l’adolescence ⇄ L’amblyopie se traite m
 = Âge de l’enfant et radiographie de l’âge osseux : appariez. ⇒ Appariement
 ~ Âge osseux : quelle radiographie à quel âge ?
 ~ Relie l’âge de l’enfant au cliché servant à l’âge osseux.
+~ Évaluer la maturation osseuse à 18 mois ou à 8 ans : quel cliché ?
 
 @ r61-rcsp-u-tc
 = Taille cible : écart ajouté ou retiré à la moyenne parentale selon le sexe ? ⇒ 6,5 cm
@@ -3148,6 +3150,7 @@ x Elle mène vite à la grande pauvreté ⇄ Elle ne mène à la pauvreté que s
 = Associe chaque dispositif à sa mission ⇒ PASS : accès aux soins à l’hôpital
 ~ PASS, LHSS et autres : quelle mission ?
 ~ Relie chaque structure pour personnes précaires à son rôle.
+~ Sans-abri, sans droits, malade : quelle structure pour quel besoin ?
 
 @ r61-prc-patho
 = Domaines de pathologies surreprésentés chez les personnes précaires ? ⇒ Tuberculose ; Troubles psychiatriques et addictions ; Caries et pathologies dentaires ; Gale et pédiculose
@@ -5173,11 +5176,13 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 ~ Trouble délirant persistant : que sais-tu ?
 ~ Paranoïa : vrai ou faux ?
 + Le fonctionnement reste assez conservé ⇄ Une désorganisation est au premier plan
+~ Trouble délirant chez une comptable de 50 ans, toujours en poste : vrai ou faux ?
 
 @ r61-tdpe-l-def2
 = Trouble et caractéristique : appariez. ⇒ Appariement
 ~ Délire persistant, schizophrénie et autres : quelle caractéristique ?
 ~ Relie chaque trouble délirant à ce qui le distingue.
+~ Trouble délirant, schizophrénie, trouble bref : quel trait pour chacun ?
 
 @ r61-v70-065-01
 = Délire : quel mécanisme repose sur une perception sans objet ? ⇒ Hallucinatoire
@@ -8039,6 +8044,7 @@ x Une benzodiazépine se poursuit au long cours ⇄ Une benzodiazépine est à �
 ~ Symptômes sans lésion : que sais-tu de leur prise en charge ?
 ~ Troubles somatiques fonctionnels : tri du vrai et du faux.
 + Un médecin référent coordonne les soins ⇄ Changer souvent de médecin aide
+~ Douleurs multiples, examens normaux, la prise en charge : vrai ou faux ?
 
 @ r61-tsom-r-jeu1
 = Enfant, plaintes somatiques sans cause : principes de prise en charge ? ⇒ Prise en charge familiale ; Reprise rapide de la scolarité ; Éviter l’escalade des examens
@@ -8653,6 +8659,7 @@ x Une benzodiazépine se poursuit au long cours ⇄ Une benzodiazépine est à �
 = Substituts nicotiniques : professionnels autorisés à prescrire ? ⇒ Infirmiers ; Sages-femmes ; Masseurs-kinésithérapeutes
 ~ Patchs de nicotine : qui peut les prescrire en plus des médecins ?
 ~ Quels soignants peuvent prescrire des substituts ?
+~ Patchs remboursés sans voir un médecin : qui peut signer l’ordonnance ?
 
 @ r61-taba-grossesse
 = Tabac et grossesse en France : vrai ou faux ? ⇒ Environ une femme sur huit fume au 3e trimestre ; parmi les taux les plus élevés d’Europe
@@ -8766,6 +8773,7 @@ x Un simple conseil du médecin est inutile ⇄ Un simple conseil du médecin au
 ~ Aider un fumeur à arrêter : que sais-tu ?
 ~ Sevrage tabagique : quelles règles pour le soignant ?
 x Réduire sa consommation est inutile ⇄ Réduire sa consommation peut être une étape
+~ Fumeur qui hésite avant une opération : vrai ou faux ?
 
 @ r61-taba-n2-trt1
 = Arrêt du tabac : aides d’efficacité démontrée ? ⇒ Substituts nicotiniques ; Varénicline ; Thérapie cognitivo-comportementale ; Tabac info service
@@ -8821,6 +8829,7 @@ x Réduire sa consommation est inutile ⇄ Réduire sa consommation peut être u
 ~ Quel mois arrête-t-on de fumer tous ensemble en France ?
 ~ « Mois sans tabac » : à quelle période ?
 - Septembre / Mars
+~ Trente jours sans fumer, défi collectif d’automne : à quel moment ?
 
 @ r61-taba-q-tis2
 = Aide au sevrage tabagique en France : vrai ou faux ? ⇒ Outils institutionnels
@@ -8986,12 +8995,14 @@ x Réduire sa consommation est inutile ⇄ Réduire sa consommation peut être u
 ~ Quel numéro joindre pour un accompagnement au sevrage du tabac ?
 ~ Quel est le numéro de Tabac info service ?
 - 3919 / 3624 / 119
+~ Tabacologue gratuit au bout du fil : quels chiffres composer ?
 
 @ r61-v70-075-12
 = Emballage sans marque ni couleur imposé en 2017 : quel nom ? ⇒ Paquet neutre
 ~ Quelle mesure a supprimé les logos des paquets de cigarettes ?
 ~ Uniformiser la couleur des paquets : quelle mesure de prévention ?
 - Paquet vert / Paquet recyclé / Paquet libre
+~ Même teinte terne pour toutes les marques de cigarettes : quel nom ?
 
 @ r61-v70-075-13
 = France : combien d’adultes fument tous les jours ? ⇒ Un sur cinq
@@ -9203,6 +9214,7 @@ x Réduire sa consommation est inutile ⇄ Réduire sa consommation peut être u
 = Dépendance à l’alcool (CIM-11) : dimensions ? ⇒ Perte de contrôle ; Priorité donnée à l’alcool ; Tolérance ou sevrage
 ~ Être dépendant à l’alcool : quels critères dans la CIM-11 ?
 ~ CIM-11 : à quoi reconnaît-on la dépendance ?
+~ Il boit dès le matin et néglige tout : quelles dimensions valident la dépendance ?
 
 @ r61-alc-b3-nocif1
 = Usage nocif d’alcool (CIM-11) : durée habituelle requise ? ⇒ 12 mois
@@ -9319,6 +9331,7 @@ x Il ne donne pas de cancer du sein ⇄ Il favorise aussi le cancer du sein
 ~ CIM-11 ou DSM-5 : que sais-tu des addictions ?
 ~ Classer une addiction : vrai ou faux ?
 + DSM-5 : au moins 2 critères sur 12 mois ⇄ DSM-5 : au moins 8 critères sur 12 mois
+~ Compter les critères d’une addiction à l’alcool : vrai ou faux ?
 
 @ r61-alc-maintien
 = Quels médicaments aident au maintien de l’abstinence ou à la réduction ? ⇒ Acamprosate ; Naltrexone ; Nalméfène ; Baclofène
@@ -11636,6 +11649,7 @@ x La presbytie rend aveugle ⇄ La presbytie se corrige par des verres
 = Signe et orientation devant un œil rouge : appariez. ⇒ Appariement
 ~ Œil rouge : que suggère chaque signe ?
 ~ Relie chaque signe d’œil rouge à son diagnostic.
+~ Sable sous lentilles ou cercle périkératique : vers quel diagnostic ?
 
 @ r61-oeil-p-ker1
 = Ulcère cornéen ramifié coloré par la fluorescéine : diagnostic ? ⇒ Kératite herpétique
@@ -12945,6 +12959,7 @@ x La vision reste normale ⇄ La vision chute
 = Quand une imagerie est-elle indiquée devant une épistaxis ? ⇒ Épistaxis grave résistant aux tamponnements ; Adolescent avec obstruction nasale unilatérale et épistaxis récidivantes ; Traumatisme facial ; Bilan avant embolisation
 ~ Saignement de nez : dans quels cas demander une imagerie ?
 ~ Épistaxis : quelles situations exigent un scanner ou une IRM ?
+~ Garçon de 14 ans au nez bouché qui saigne : quand demander des images ?
 
 @ r61-epis-j-bio1
 = Épistaxis grave : examens biologiques de base ? ⇒ Hémogramme ; Groupe et RAI ; TP et TCA
@@ -13442,6 +13457,7 @@ x La vision reste normale ⇄ La vision chute
 = Parotidite suppurée du sujet âgé déshydraté : traitement ? ⇒ Antibiotiques et réhydratation
 ~ Pus au Sténon chez un sujet âgé qui boit peu : que prescrire ?
 ~ Parotidite bactérienne en gériatrie : quel traitement ?
+~ Joue gonflée, 87 ans, bouche sèche, pus au canal : quel traitement associer ?
 
 @ r61-sal-parot-lith
 = Canal excréteur de la parotide où siègent les calculs parotidiens ? ⇒ Canal de Sténon
@@ -13515,6 +13531,7 @@ x Elle paralyse souvent le visage ⇄ Elle ne paralyse pas le visage
 = Traitement d’une tumeur parotidienne bénigne ? ⇒ Parotidectomie
 ~ Adénome pléomorphe : quelle intervention ?
 ~ Comment traiter un adénome de la parotide ?
+~ Nodule parotidien mobile, ponction rassurante : quelle intervention ?
 
 @ r61-sal-u-lith1
 = Lithiase submandibulaire : complication infectieuse de la glande ? ⇒ Sous-maxillite
@@ -13801,6 +13818,7 @@ x Une lithiase siège surtout dans la parotide ⇄ Une lithiase siège surtout d
 ~ Vaccin trivalent de l’enfant : quelle parotidite évite-t-il ?
 ~ Parotidite virale classique du non-vacciné : quelle maladie ?
 - Grippe / Mononucléose / Coqueluche
+~ Rougeole, rubéole, et quelle autre maladie du vaccin fait gonfler les joues ?
 
 @ r61-v69-090-13
 = Petit calcul salivaire : quel aliment aide à l’expulser ? ⇒ Citron
@@ -15169,6 +15187,7 @@ x Un Babinski est attendu ⇄ Le Babinski est absent
 = Suspicion de compression médullaire : hiérarchiser l’imagerie. ⇒ Ordre
 ~ Moelle comprimée ? Range les examens du premier au dernier recours.
 ~ IRM, scanner, myéloscanner : dans quel ordre ?
+~ Paraplégie en quelques heures : quelle imagerie d’abord, laquelle ensuite ?
 
 @ r61-cm-u2-qch1
 = Queue de cheval : séquence IRM montrant le LCS en hypersignal ? ⇒ T2
@@ -15701,6 +15720,7 @@ x Une ponction lombaire est le premier examen ⇄ L’IRM est le premier examen
 ~ Sciatique et vie sexuelle : quelle plainte nouvelle impose une IRM ?
 ~ Quelle question intime poser devant une sciatique bilatérale ?
 - Infertilité / Douleur testiculaire isolée / Hémospermie
+~ Sciatique des deux jambes chez un homme : quelle panne nouvelle inquiète ?
 
 @ r61-v69-093-07
 = Suspicion de queue de cheval : dès quel résidu après miction s’inquiéter ? ⇒ 200 mL
@@ -15949,18 +15969,21 @@ x Une ponction lombaire est le premier examen ⇄ L’IRM est le premier examen
 ~ Pas de Babinski mais périnée insensible : sous quel niveau est la lésion ?
 ~ Quel niveau vertébral marque la fin de la moelle ?
 - T12 / C7 / S3
+~ Moelle épargnée, racines écrasées : à partir de quel niveau vertébral ?
 
 @ r61-v70-093-38
 = Queue de cheval : que devient le réflexe achilléen ? ⇒ Aboli
 ~ Marteau sur le tendon d’Achille, racines sacrées lésées : quelle réponse ?
 ~ Quelle réponse réflexe trouve-t-on à la cheville ?
 - Polycinétique / Pendulaire / Exagéré d’un côté
+~ Racine S1 comprimée dans une queue de cheval : que donne le réflexe achilléen ?
 
 @ r61-v70-093-39
 = Queue de cheval : quel territoire cutané tester à la piqûre ? ⇒ Périnée
 ~ Sciatique bilatérale : quelle zone examiner malgré la pudeur ?
 ~ Quelle zone sensitive dépend des dernières racines sacrées ?
 - Genou / Cuir chevelu / Dos du pied
+~ « Je ne sens plus le papier toilette » : quelle zone piquer à l’examen ?
 
 @ r61-v70-093-40
 = Queue de cheval : quel chirurgien appeler ? ⇒ Neurochirurgien ou chirurgien du rachis
@@ -16833,6 +16856,7 @@ x Une douleur qui cède au repos est un drapeau rouge ⇄ Une douleur nocturne q
 ~ Il steppe : nerf fibulaire ou racine L5 ? Vrai ou faux ?
 ~ Pied tombant : que sais-tu de son origine ?
 + Fibulaire : inversion conservée ⇄ Fibulaire : réflexe achilléen aboli
+~ Plâtre serré au genou ou sciatique, le pied tombe : vrai ou faux ?
 
 @ r61-rad-c3-irm1
 = Radiculalgie lombaire : indications d’IRM en urgence ? ⇒ Déficit moteur ; Troubles sphinctériens ; Suspicion de cause tumorale
@@ -16909,6 +16933,7 @@ x Une douleur qui cède au repos est un drapeau rouge ⇄ Une douleur nocturne q
 ~ Le pied tombe mais il peut le tourner en dedans : quel nerf ?
 ~ Jambes croisées trop longtemps, pied qui traîne : quel nerf ?
 - Nerf tibial / Nerf obturateur
+~ Il accroche le tapis du bout du pied, sans mal de dos : quel nerf ?
 
 @ r61-rad-g3-cub1
 = Atteinte du nerf ulnaire au coude : signes ? ⇒ Paresthésies du 5e doigt ; Signe de Froment ; Amyotrophie du premier espace
@@ -17973,6 +17998,7 @@ x Le repos dans le noir soulage ⇄ Le patient ne tient pas en place
 = Associe chaque suspicion à son examen de première intention. ⇒ Panoramique dentaire, scanner des sinus, IRM, VS-CRP
 ~ Mal au visage : quel examen pour quelle cause ?
 ~ Relie chaque cause suspectée à son imagerie.
+~ Dent, sinus, artère, nerf : quel examen pour chaque douleur du visage ?
 
 @ r61-face-oreille
 = Associe chaque otalgie à son signe. ⇒ Otite externe : traction du pavillon ; réflexe : tympan normal
@@ -20252,6 +20278,7 @@ x La plupart des lumbagos deviennent chroniques ⇄ La plupart des lumbagos gué
 ~ Psychothérapie et anorexie, l’organisation : vrai ou faux ?
 + Les soins durent au moins un an après amélioration ⇄ Les soins s’arrêtent dès la reprise de poids
 + Un suivi somatique est associé ⇄ Un suivi somatique est superflu
+~ Femme de 28 ans, IMC à 15, début de psychothérapie : vrai ou faux ?
 
 @ r61-adro-b3-sev1
 = Sevrage aux opioïdes : vrai ou faux ? ⇒ Vrai/Faux
@@ -20259,6 +20286,7 @@ x La plupart des lumbagos deviennent chroniques ⇄ La plupart des lumbagos gué
 ~ Manque chez un usager d’opioïdes : vrai ou faux ?
 x Un myosis est typique ⇄ Des bâillements et larmoiements sont typiques
 x Une constipation est typique ⇄ Une diarrhée est typique
+~ Dernière prise de méthadone il y a deux jours : vrai ou faux ?
 
 @ r61-adro-i3-sev1
 = Héroïne arrêtée depuis 8 heures, délai et signes du manque : vrai ou faux ? ⇒ Vrai/Faux
@@ -20266,6 +20294,7 @@ x Une constipation est typique ⇄ Une diarrhée est typique
 ~ Premières heures sans opioïde : vrai ou faux ?
 + Le pic se situe vers 48 à 72 heures ⇄ Le pic se situe vers 2 semaines
 + Des douleurs musculaires l’accompagnent ⇄ Un coma l’accompagne
+~ Bâillements, larmoiement, frissons en garde à vue : vrai ou faux ?
 
 @ r61-adro-n3-sev1
 = Manque à l’héroïne : délai, signes et gravité, vrai ou faux ? ⇒ Vrai/Faux
@@ -20273,6 +20302,7 @@ x Une constipation est typique ⇄ Une diarrhée est typique
 ~ Héroïnomane agité et larmoyant : vrai ou faux ?
 + Une méthadone calme les symptômes ⇄ La naloxone calme les symptômes
 + Une chair de poule est possible ⇄ Une peau sèche et chaude est typique
+~ Diarrhée, courbatures, insomnie sans héroïne : vrai ou faux ?
 
 @ r61-glc-k3-dep1
 = Dépistage du glaucome chronique à angle ouvert : vrai ou faux ? ⇒ Vrai/Faux
@@ -20280,6 +20310,7 @@ x Une constipation est typique ⇄ Une diarrhée est typique
 ~ Pression de l’œil et dépistage : vrai ou faux ?
 + Une myopie forte est un facteur de risque ⇄ Une presbytie est un facteur de risque
 + Le fond d’œil montre l’excavation papillaire ⇄ L’acuité visuelle baisse tôt
+~ Père glaucomateux, fils de 45 ans sans plainte : vrai ou faux ?
 
 @ r61-p66-j3-toc1
 = Rituels obsessionnels chez l’enfant, insight et famille : vrai ou faux ? ⇒ Vrai/Faux
@@ -21959,30 +21990,35 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Vomissements provoqués : quel ion surveiller ?
 ~ Patiente boulimique qui vomit : quel dosage protège son cœur ?
 - Vitamine D / Cholestérol / Calcitonine
+~ Boulimique avec crampes et palpitations : quelle valeur de l’ionogramme regarder ?
 
 @ r61-am-b3-mery1
 = Mérycisme : terrain fréquemment associé ? ⇒ Déficience intellectuelle
 ~ Chez qui voit-on souvent un mérycisme ?
 ~ Remastication des aliments : quel terrain y chercher ?
 - Sportif de haut niveau / Patient cirrhotique / Adulte allergique
+~ Régurgitations répétées dans une institution médico-sociale : quel terrain prédispose ?
 
 @ r61-am-n3-mer1
 = Mérycisme : de quoi s’agit-il ? ⇒ Régurgitations répétées d’aliments remâchés
 ~ Remonter et remâcher ses aliments : comment définir ce trouble ?
 ~ Que fait un patient atteint de mérycisme ?
 - Refus sélectif de certains aliments / Avale de grandes quantités d’eau / Mange la nuit sans souvenir
+~ Il mâche à nouveau son repas une heure après, sans nausée : que se passe-t-il ?
 
 @ r61-am-p3-mer1
 = Mérycisme : durée minimale des régurgitations pour retenir le diagnostic ? ⇒ 1 mois
 ~ Mérycisme : depuis combien de temps pour l’affirmer ?
 ~ DSM-5 et mérycisme : quel recul faut-il ?
 - 10 jours / 1 an / 2 ans
+~ Ruminations alimentaires depuis dix jours : quelle durée manque-t-il pour conclure ?
 
 @ edn-088-04-v55
 = Définition d’une dysphonie ? ⇒ Altération de la voix
 ~ Qu’est-ce qu’une dysphonie ?
 ~ Voix enrouée : quel terme médical ?
 - Manque du mot / Douleur en avalant / Bruit inspiratoire
+~ Enseignante au timbre éraillé : comment définir sa dysphonie ?
 
 @ r61-p66-adapt-dd
 = Tristesse après un licenciement remplissant les critères d’EDC : diagnostic retenu ? ⇒ Épisode dépressif caractérisé
@@ -22713,11 +22749,13 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Pica : complications possibles ? ⇒ Saturnisme ; Occlusion intestinale ; Parasitose
 ~ Manger de la terre ou du plâtre : quels risques ?
 ~ Pica : que peut-il provoquer ?
+~ Enfant qui mange les écailles de peinture : que craindre ?
 
 @ r61-am-i3-pica1
 = Pica : éléments de définition et de prise en charge ? ⇒ Durée d’au moins 1 mois ; Rechercher une carence martiale ; Risque d’intoxication au plomb
 ~ Pica : que faut-il en retenir ?
 ~ Ingestion répétée de choses non comestibles : quels critères et soins ?
+~ Femme enceinte qui avale de l’argile chaque jour : quels points connaître ?
 
 @ lot-089-10
 = Causes de surdité de transmission ? ⇒ Otite séromuqueuse ; Otospongiose ; Cholestéatome ; Bouchon de cérumen
@@ -24159,6 +24197,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Tabac et troubles psychiatriques : vrai ou faux ? ⇒ Tabagisme très fréquent dans la schizophrénie, la dépression, les autres addictions
 ~ Fumer quand on a une maladie psychique : vrai ou faux ?
 ~ Sevrage tabagique et dépression : vrai ou faux ?
+~ Patient schizophrène fumant deux paquets par jour : vrai ou faux ?
 
 @ r61-vis2-cata-epid
 = Épidémiologie de la cataracte : vrai ou faux ? ⇒ Première cause de cécité réversible dans le monde ; chirurgie la plus fréquente
@@ -24474,31 +24513,37 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Associer chaque critère d’analyse d’un délire à son contenu ⇒ Appariement
 ~ Analyser un délire : que recouvre chaque critère ?
 ~ Relie chaque dimension du délire à ce qu’elle décrit.
+~ « Ma femme me trompe, tout le prouve » : quels termes décrivent ce délire ?
 
 @ r61-tdpe-semiologie
 = Associez chaque dimension de l’analyse d’un délire à un exemple. ⇒ Mécanisme → interprétatif
 ~ Délire : quel exemple pour chaque dimension ?
 ~ Relie chaque caractéristique d’un délire à un exemple.
+~ Dossier de psychiatrie : quel exemple derrière thème, mécanisme et systématisation ?
 
 @ r61-tdpe-w2-sem1
 = Associer chaque axe d’analyse d’un délire à son exemple. ⇒ Appariement
 ~ Thème, mécanisme, structure : quel exemple pour chacun ?
 ~ Idées délirantes : relie chaque axe à son illustration.
+~ Vous présentez un patient délirant au staff : quel exemple pour chaque axe ?
 
 @ r61-am-m3-sev1
 = Associer chaque sévérité de boulimie au nombre de comportements compensatoires ⇒ Appariement
 ~ Boulimie : quelle fréquence pour chaque gravité ?
 ~ Combien de compensations par semaine pour chaque stade de boulimie ?
+~ Cinq, dix ou quinze vomissements par semaine : quel stade de boulimie ?
 
 @ r61-face-video
 = Associe chaque plainte du patient à son diagnostic. ⇒ Migraine, algie vasculaire, névralgie du trijumeau
 ~ Douleur du visage ou céphalée : quel diagnostic pour chaque phrase ?
 ~ Relie chaque phrase de patient à sa maladie.
+~ « Décharge électrique », « bandeau serré », « noir complet » : quel diagnostic ?
 
 @ r61-adro-p3-sev1
 = Relier chaque produit aux signes de son sevrage ⇒ Appariement
 ~ Sevrage : quels signes pour chaque produit ?
 ~ Relie chaque arrêt de substance à son tableau.
+~ Héroïne, cocaïne : que ressent l’usager quand il arrête ?
 
 @ r61-p66-e3-dsm1
 = Délai et diagnostic après un traumatisme : appariez. ⇒ Appariement
@@ -30722,12 +30767,14 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Que penser de clichés du dos faits dès la première semaine ?
 ~ Tour de rein après un déménagement, « je veux une radio » : que répondre ?
 - À répéter chaque mois / Réservés aux femmes / Exigés par l’assurance
+~ Mal de dos depuis lundi, aucun signe d’alarme : que valent des clichés ?
 
 @ r61-v71-094-14
 = Douleur en barre après avoir soulevé un seau à 78 ans : quel cliché demander ? ⇒ Radiographie du rachis
 ~ Quel cliché simple cherche un tassement vertébral ?
 ~ Dos voûté, douleur dorsale aiguë sans fièvre à 80 ans : quel premier examen ?
 - Radiographie du bassin / Écho-Doppler / Arthroscanner
+~ Corticothérapie ancienne, dos douloureux après une quinte de toux : quel cliché ?
 
 @ r61-v71-094-15
 = Vertèbre effondrée chez une ancienne cancéreuse : quel aspect fait craindre une métastase ? ⇒ Lyse du mur postérieur
@@ -30758,6 +30805,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quel symptôme commun à la dépression et à la schizophrénie touche le plaisir ?
 ~ « Même la guitare ne me fait plus rien », dit ce patient : quel symptôme ?
 - Apragmatisme / Aboulie / Athymhormie
+~ Il mange sans goût, rit sans joie : quel symptôme décrit-il ?
 
 @ r61-v71-063-21
 = Halopéridol débuté il y a un mois, visage figé et marche lente : quelle explication ? ⇒ Akinésie sous antipsychotique
@@ -30770,6 +30818,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quel syndrome déficitaire handicape le plus au long cours dans la schizophrénie ?
 ~ Il ne sort plus, ne se lave plus, sans tristesse exprimée : quel syndrome ?
 - Syndrome délirant / Syndrome catatonique / Syndrome dissociatif
+~ Peu de mots, peu de gestes, peu d’envies : quel syndrome schizophrénique ?
 
 @ r61-v71-063-23
 = Visage figé et lenteur depuis le changement d’antipsychotique : quelle molécule suspecter ? ⇒ Halopéridol
@@ -30788,6 +30837,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quel trouble fait répéter des rituels pour apaiser une angoisse ?
 ~ Étudiant qui aligne ses stylos deux heures avant de travailler : quel trouble ?
 - Agoraphobie / Trouble du déficit de l’attention / Phobie sociale
+~ Mains lavées soixante fois par jour, peau à vif : quel trouble ?
 
 @ r61-v71-066-48
 = Rituels de lavage : quelle durée quotidienne sépare une manie banale d’une maladie ? ⇒ Plus de 1 heure
@@ -30812,12 +30862,14 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quelle atteinte nerveuse progresse des pieds vers les mains ?
 ~ Diabétique ancien, marche sur du coton, monofilament non perçu : quelle topographie ?
 - Plexopathie / Myélopathie cervicale / Myopathie distale
+~ Fourmillements en chaussettes chez un alcoolique : comment nommer cette atteinte ?
 
 @ r61-v71-091-24
 = Douleur de la fesse au gros orteil, releveur faible : quelle structure souffre ? ⇒ Racine nerveuse
 ~ Quelle structure lésée donne une douleur impulsive à la toux ?
 ~ Bras douloureux jusqu’au pouce, réflexe bicipital aboli : quelle structure est comprimée ?
 - Tronc nerveux distal / Jonction neuromusculaire / Corne antérieure
+~ Lasègue à 30°, réflexe achilléen absent : quel élément anatomique est comprimé ?
 
 @ r61-v71-091-25
 = Paralysie du III gauche et déficit droit : quel étage du névraxe ? ⇒ Tronc cérébral
@@ -30830,6 +30882,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quel hémisphère lésé laisse le langage intact mais efface un côté de l’espace ?
 ~ Il ne mange que la moitié droite de son assiette, bras gauche mou : quel côté ?
 - Lobe occipital gauche / Vermis / Cortex temporal gauche
+~ Il heurte les portes à gauche sans s’en rendre compte : quel côté du cerveau ?
 
 @ r61-v71-052-05
 = Ptosis masquant la pupille depuis la naissance : quelle conséquence visuelle ? ⇒ Amblyopie par privation
@@ -30902,6 +30955,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quel terme désigne la souffrance d’un seul étage métamérique ?
 ~ Cervicalgie irradiant au pouce, bicipital diminué : quel type d’atteinte ?
 - Neuronopathie motrice / Myopathie / Syndrome cordonal
+~ Douleur et engourdissement sur un seul dermatome : quel mot pour cette atteinte ?
 
 @ r61-v71-095-17
 = Tumeur de l’apex pulmonaire, déficit C8 et T1 débordant : quelle atteinte ? ⇒ Plexopathie

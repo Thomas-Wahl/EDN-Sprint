@@ -7450,6 +7450,7 @@ x On attend la NFS pour injecter ⇄ On injecte avant tout résultat
 = Éléments qui rendent un saignement évocateur d’un trouble de l’hémostase ? ⇒ Saignement spontané ; Saignement prolongé après extraction dentaire ; Hémorragies de plusieurs sites
 ~ Quels saignements font suspecter une maladie de l’hémostase ?
 ~ Patient qui saigne : quels indices orientent vers un défaut de coagulation ?
+~ Interrogatoire préopératoire : quels saignements imposent un bilan de coagulation ?
 
 @ r61-hem-examen
 = Associe chaque signe d’examen à l’orientation étiologique ⇒ Appariement examen et cause
@@ -7565,6 +7566,7 @@ x On attend la NFS pour injecter ⇄ On injecte avant tout résultat
 = Saignement cutanéomuqueux, plaquettes normales : examens d’orientation ? ⇒ Dosage du facteur Willebrand ; Étude des fonctions plaquettaires
 ~ Bleus faciles et plaquettes normales : quels tests ensuite ?
 ~ Saignement de peau, NFS normale : que doser, que tester ?
+~ Règles hémorragiques, ecchymoses, TCA limite, plaquettes à 250 G/L : que demander ?
 
 @ r61-hem-seuils
 = Associe chaque paramètre à son seuil de risque d’hémorragie spontanée ⇒ Appariement seuils de risque hémorragique
@@ -8638,6 +8640,7 @@ x Le TP est allongé ⇄ Le TP est normal
 = Causes de surcharge en fer ? ⇒ Homozygotie C282Y du gène HFE ; Transfusions répétées ; Thalassémie majeure
 ~ Pourquoi le fer s’accumule-t-il ?
 ~ Trop de fer dans le corps : quelles causes ?
+~ Ferritine à 2 500, saturation à 80 % : quelles origines ?
 
 @ r61-fer-diff
 = Associe chaque anémie microcytaire à son profil biologique. ⇒ Carence : ferritine basse ; inflammatoire : ferritine haute, CRP ; thalassémie : ferritine normale, HbA2
@@ -9168,6 +9171,7 @@ x Les ongles deviennent plus durs ⇄ Les ongles deviennent cassants
 = Associe chaque examen d’imagerie à son indication. ⇒ Échographie : nature ganglionnaire ; scanner TAP : profondes ; TEP : lymphome
 ~ Ganglion : quelle image pour quelle question ?
 ~ Relie chaque imagerie à son but.
+~ Échographie, TEP ou radiographie : quelle place devant un ganglion ?
 
 @ r61-adp-interrogatoire
 = Éléments d’interrogatoire utiles devant une adénopathie ? ⇒ Griffure de chat récente ; Rapport sexuel non protégé ; Prurit et sueurs nocturnes
@@ -11516,17 +11520,20 @@ x Un scanner des surrénales est fait d’emblée ⇄ Le scanner des surrénales
 ~ Intestin privé de sang : que sais-tu ?
 ~ Infarctus mésentérique : vrai ou faux ?
 + Un angioscanner est fait en urgence ⇄ Une coloscopie est faite en urgence
+~ Douleur atroce, ventre souple, patient en FA : vrai ou faux ?
 
 @ r61-artm-c-sem2
 = Ischémie intestinale chronique : signes ? ⇒ Douleur 15 à 30 min après le repas ; Restriction alimentaire ; Amaigrissement
 ~ Intestin mal irrigué depuis des mois : quels signes ?
 ~ Angor mésentérique : que décrit le patient ?
+~ Artéritique qui a peur de manger : quels signes d’ischémie intestinale ?
 
 @ r61-artm-c-sem3
 = Angor mésentérique : délai de la douleur après le repas ? ⇒ 15 à 30 minutes
 ~ Douleur de l’angor mésentérique : combien de temps après le repas ?
 ~ Ischémie intestinale chronique : quand la douleur vient-elle ?
 - 2 à 3 heures / La nuit à jeun
+~ Il termine son assiette, puis la crampe arrive : après combien de temps ?
 
 @ r61-artm-c3-dbk1
 = Signe de De Bakey : signification ? ⇒ Anévrisme sous-rénal
@@ -14681,6 +14688,7 @@ x Une radiographie normale élimine un infarctus ⇄ Une radiographie normale n�
 ~ FA : que cherche l’examen clinique ?
 ~ Examiner un patient en FA : tri du vrai et du faux.
 + Le pouls est irrégulier ⇄ Le pouls est régulier et lent
+~ FA suspectée chez un homme de 75 ans, l’examen : vrai ou faux ?
 
 @ r61-fa-tsh
 = Dosage hormonal systématique devant une FA découverte ? ⇒ TSH
@@ -15548,6 +15556,7 @@ x Une FA silencieuse n’expose pas à l’AVC ⇄ Une FA silencieuse expose à 
 = Associe chaque complication à la valvulopathie qui l’expose le plus. ⇒ RA : mort subite ; IM : fibrillation atriale ; toutes : insuffisance cardiaque et endocardite
 ~ Quelle valve malade expose à quel accident ?
 ~ Relie chaque valvulopathie à sa complication.
+~ Mort subite, FA ou OAP brutal : quelle valvulopathie derrière chaque accident ?
 
 @ r61-valv-d-chir1
 = Prothèse valvulaire mécanique : anticoagulant ? ⇒ AVK
@@ -18244,6 +18253,7 @@ x Le Raynaud primaire commence après 60 ans ⇄ Le Raynaud primaire commence ch
 = Signes dermatologiques de la sclérodermie systémique ? ⇒ Sclérodactylie ; Télangiectasies ; Calcinose ; Cicatrices pulpaires déprimées
 ~ Sclérodermie : que voit-on sur la peau ?
 ~ Doigts effilés et raides : quels autres signes cutanés ?
+~ Raynaud ancien et bouche amincie : quelles autres lésions de la peau chercher ?
 
 @ r61-acro-sec-causes
 = Causes de phénomène de Raynaud secondaire ? ⇒ Sclérodermie systémique ; Bêtabloquant ; Usage d’un marteau-piqueur ; Lupus
@@ -19810,6 +19820,7 @@ x Tout nodule est ponctionné ⇄ La ponction dépend de la taille et de l’éc
 = Associe chaque type de thyrotoxicose à l’amiodarone à ses caractéristiques. ⇒ Type 1 : thyroïde pathologique, surcharge iodée ; type 2 : thyroïdite destructrice, corticoïdes
 ~ Amiodarone et thyroïde qui s’emballe : quel type, quel traitement ?
 ~ Relie chaque type à sa description.
+~ TSH effondrée sous amiodarone : type 1 ou 2, que retenir ?
 
 @ edn-242-chaud
 = Aspect scintigraphique d’un adénome toxique ? ⇒ Nodule chaud extinctif
@@ -23029,6 +23040,7 @@ x La mortalité est inchangée ⇄ La mortalité augmente
 ~ Un enfant est-il dénutri ? Quel outil regarder ?
 ~ Carnet de santé : quel outil repère une dénutrition ?
 - Albumine seule / Test de Denver
+~ Il ne grossit plus depuis six mois : quel document le montre ?
 
 @ r61-dnut-s3-eti1
 = Dénutrition de l’adulte : critères étiologiques, vrai ou faux ? ⇒ Vrai/Faux
@@ -24563,6 +24575,7 @@ x Une anémie arégénérative a des réticulocytes hauts ⇄ Une anémie arég�
 ~ Vers et éosinophiles : vrai ou faux ?
 + Une bilharziose peut en être la cause ⇄ Une giardiose en est la cause habituelle
 + Le paludisme donne rarement une éosinophilie ⇄ Le paludisme donne une éosinophilie majeure
+~ Prurit et éosinophiles à 4 G/L après un trek au Laos : vrai ou faux ?
 
 @ r61-ic-a-epi1
 = Insuffisance cardiaque en chiffres : vrai ou faux ? ⇒ Évaluer
@@ -25837,6 +25850,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Helminthose : comment évoluent les éosinophiles au fil du temps ?
 ~ Que décrit la courbe de Lavier ?
 - Éosinophiles bas puis pic tardif isolé / Oscillations quotidiennes / Éosinopénie prolongée
+~ Retour d’Afrique, éosinophiles à 6 puis à 1 G/L sans traitement : quelle évolution ?
 
 @ r61-dt-q3-pa1
 = Néphropathie diabétique : objectif de pression artérielle ? ⇒ < 130/80 mmHg
@@ -25890,6 +25904,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ P large et bifide en DII : que signifie-t-elle ?
 ~ Quelle anomalie cardiaque élargit l’onde P ?
 - Hypertrophie ventriculaire droite / Préexcitation / Hyperkaliémie
+~ Rétrécissement mitral, onde P en double bosse : que traduit ce tracé ?
 
 @ r61-dt-g3-pied1
 = Dépistage de la neuropathie du pied diabétique : test de référence ? ⇒ Monofilament de 10 g
@@ -27679,6 +27694,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Associer chaque hypertrophie à son signe ECG. ⇒ Appariement
 ~ Hypertrophies : que voit-on sur l’ECG ?
 ~ Relie chaque cavité hypertrophiée à son signe électrique.
+~ Onde P ou QRS modifiés : quelle cavité est hypertrophiée ?
 
 @ r61-dt-o3-mac1
 = Associer chaque complication macrovasculaire du diabétique à son examen ⇒ Appariement
@@ -32377,6 +32393,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quelle détresse respiratoire inonde les alvéoles à partir du cœur ?
 ~ HTA à 210, assise au bord du lit, bulles aux lèvres : quelle urgence ?
 - Pleurésie / Fausse route / Laryngospasme
+~ Crépitants jusqu’aux sommets, sueurs, HTA : quelle urgence traiter ?
 
 @ r61-v71-203-09
 = Quelle urgence fait tomber le débit de pointe sous 150 L/min ? ⇒ Asthme aigu
@@ -33330,6 +33347,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Purpura et fièvre : que permet une marque au feutre avec l’heure ?
 ~ L’infirmière dessine autour des taches et écrit 14 h 10 : pourquoi ?
 - Rassurer les parents / Mesurer la pression / Préparer l’opération
+~ Purpura fébrile entouré au stylo : dans quel but ?
 
 @ r61-v71-215-27
 = À partir de quelle taille d’élément purpurique fébrile injecte-t-on sans attendre ? ⇒ > 3 mm
@@ -33342,6 +33360,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Comment être sûr qu’un enfant fébrile n’a pas de taches purpuriques ?
 ~ Pyjama, chaussettes, 39,8 °C, grognon : que demander au père ?
 - Ses lunettes / Son bracelet / Son écharpe
+~ Bébé fébrile emmitouflé aux urgences : que retirer avant l’examen de la peau ?
 
 @ r61-v71-215-29
 = Enfant infecté : quel signe périphérique précède l’hypotension ? ⇒ Temps de recoloration allongé
@@ -34071,6 +34090,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Que débute-t-on devant une EP sans choc ?
 ~ Scanner positif, tension normale, troponine normale : que prescrire ?
 - Embolectomie / Repos strict et bas / Corticothérapie
+~ Embolie segmentaire, patient stable : quel traitement sans attendre ?
 
 @ r61-v71-226-27
 = Embolie pulmonaire à bas risque : quel résultat clinique permet l’ambulatoire ? ⇒ sPESI à 0
@@ -34564,6 +34584,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Qu’est-ce qui dispense de doser l’œstradiol dans un bilan hypophysaire ?
 ~ 28 ans, incidentalome hypophysaire, règles tous les 28 jours : quel élément rassure ?
 - Tension normale / Bonne vue / Pilosité fine
+~ Bilan gonadotrope d’une femme jeune : quel renseignement évite les dosages ?
 
 @ r61-v71-226-34
 = Pression artérielle pulmonaire haute, défauts perfusionnels anciens : quelle suite d’une embolie ? ⇒ HTP thromboembolique chronique
@@ -34813,6 +34834,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quelles lésions ponctuelles résistent à la pression d’un verre ?
 ~ Adolescente, chevilles piquetées de rouge depuis hier : comment nommer ces points ?
 - Ecchymoses / Taches rubis / Livedo
+~ Piqueté rouge des jambes, plaquettes à 14 G/L : quel terme dermatologique ?
 
 @ r61-v71-214-38
 = Extraction dentaire sous plaquettes à 25 G/L : comment se présente le saignement ? ⇒ Immédiat, muqueux
@@ -34849,6 +34871,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel antidiabétique agit sans stimuler la cellule bêta ?
 ~ Chauffeur routier, HbA1c à 7,8 %, inquiet des malaises : quel premier comprimé ?
 - Gliclazide / Insuline rapide / Insuline prémixée
+~ Vit seul, craint les malaises, DT2 récent : quel antidiabétique oral débuter ?
 
 @ r61-v71-240-11
 = Soirée arrosée sans manger : pourquoi la glycémie chute-t-elle la nuit ? ⇒ Blocage de la néoglucogenèse
@@ -34867,6 +34890,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel régime l’essai PREDIMED a-t-il évalué ?
 ~ Après son infarctus, il veut changer d’alimentation : quel modèle proposer ?
 - Paléolithique / Hypoglucidique strict / Végétalien
+~ Peu de viande, beaucoup de légumes et d’huile d’olive : comment nomme-t-on ce régime ?
 
 @ r61-v71-222-21
 = 55 ans, hypertendu, sans maladie athéromateuse : faut-il ajouter de l’aspirine ? ⇒ Non recommandée
@@ -34879,12 +34903,14 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quelle quantité de NaCl correspond à deux grammes de sodium ?
 ~ Hypertendu gourmand de charcuterie : quelle limite de sel par jour lui donner ?
 - 3 g / 8 g / 12 g
+~ Soupe en sachet et pain à chaque repas : quelle dose de sel ne pas dépasser ?
 
 @ r61-v71-222-23
 = Marche rapide cinq jours sur sept : quel total hebdomadaire viser au minimum ? ⇒ 150 minutes
 ~ Quel volume d’effort modéré l’OMS conseille-t-elle au minimum ?
 ~ Sédentaire de 50 ans prêt à marcher : quel temps cumulé viser en sept jours ?
 - 45 minutes / 90 minutes / 420 minutes
+~ Prescription d’activité physique modérée : combien par semaine au minimum ?
 
 @ r61-v71-222-24
 = LDL cible à 0,55 ou à 0,70 g/L : d’où vient cet écart ? ⇒ Deux sources différentes
@@ -34933,6 +34959,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quelle consigne alimentaire fiabilise le dosage des triglycérides ?
 ~ Prise de sang prévue à 8 heures : jusqu’où remonte le dernier repas ?
 - À jeun de 24 heures / Sans jeûne / À jeun de 6 heures
+~ EAL demain matin : que dire au patient sur son repas du soir ?
 
 @ r61-v71-223-10
 = Phénotype lipidique inhabituel malgré un premier bilan : quand séparer les lipoprotéines en laboratoire ? ⇒ Dyslipidémie complexe
@@ -34975,6 +35002,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quelle limite sépare tension équilibrée et tension élevée à domicile ?
 ~ Dix-huit mesures en trois jours, moyenne à 128/79 : quelle limite est respectée ?
 - < 145/95 mmHg / < 130/60 mmHg / < 155/90 mmHg
+~ Automesure à domicile : quelle moyenne rassure chez un hypertendu traité ?
 
 @ r61-v71-224-31
 = 88 ans, chutes, 168/80 mmHg : combien de molécules au départ ? ⇒ Monothérapie
@@ -34999,6 +35027,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quelle cause respiratoire d’hypertension se cherche par une polygraphie ?
 ~ MAPA sans baisse nocturne, épouse gênée par le bruit : quelle cause ?
 - Phéochromocytome / Acromégalie / Prise de réglisse
+~ HTA résistante, somnolence au volant, IMC à 36 : quelle cause chercher ?
 
 @ r61-v71-224-35
 = 162/102 confirmés à 24 ans : quelle démarche adopter avant de conclure ? ⇒ Rechercher une cause secondaire
@@ -35029,6 +35058,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quelle triade abdominale mène directement au bloc vasculaire ?
 ~ Hypertendu fumeur, 80/50, abdomen battant : quelle triade est réunie ?
 - Toux, dyspnée, crachats / Polyurie, soif, perte de poids / Diarrhée, fièvre, éruption
+~ Anévrisme aortique qui se rompt : quel trio clinique ?
 
 @ r61-v71-225-12
 = Pouls présents, extrémités violacées et douloureuses : quel tableau dû à une aorte athéromateuse ? ⇒ Orteils bleus
@@ -35041,6 +35071,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel mécanisme distingue le choc cardiogénique du choc septique ?
 ~ Cathétérisme à 1,6 L/min/m², extrémités marbrées, crépitants : quel mécanisme ?
 - Fuite capillaire / Anaphylaxie / Hypovolémie
+~ Myocardite fulminante, extrémités froides, lactates à 6 : qu’est-ce qui a cédé ?
 
 @ r61-v71-234-49
 = Massage cardiaque en cours sous ECMO : quel stade SCAI ? ⇒ Stade E
@@ -35059,6 +35090,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel service accueille une tempête thyroïdienne ?
 ~ Basedow non traité, chirurgie dentaire, coma fébrile : dans quel service ?
 - Consultation d’endocrinologie / Dermatologie / Rééducation
+~ Crise thyrotoxique avec coma : quelle orientation ?
 
 @ r61-v71-242-07
 = Tachycardie d’une tempête thyroïdienne : quelle molécule freine aussi la conversion de T4 ? ⇒ Propranolol
@@ -35077,6 +35109,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel facteur, corrigé tôt, protège le mieux la rétine d’un diabétique ?
 ~ Diabétique depuis 2005, microanévrismes, tension normale : quel facteur maîtriser ?
 - Hyperuricémie / Carence en vitamine A / Exposition au soleil
+~ Fond d’œil altéré après vingt ans de diabète : quel facteur modifiable dominait ?
 
 @ r61-v71-247-35
 = LDL élevé chez un diabétique : quel type de complications favorise-t-il surtout ? ⇒ Macroangiopathie
@@ -35095,6 +35128,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel rythme suit la surveillance rénale d’un diabétique sans complication ?
 ~ Dernier dosage des urines en décembre 2025, tout était normal : quel rythme garder ?
 - Semestriel / Hebdomadaire / Décennal
+~ Créatinine et albuminurie normales ce jour chez un DT2 : quand les refaire ?
 
 @ r61-v71-247-38
 = Insuline débutée après des années de déséquilibre : que contrôler avant de normaliser rapidement ? ⇒ Rétinopathie
@@ -35137,6 +35171,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quelle cause de microcytose est la plus fréquente chez la femme ?
 ~ Elle croque des glaçons, ongles concaves, fatigue : quelle carence ?
 - Carence en B12 / Carence en cuivre / Intoxication au plomb
+~ Fibrome hémorragique, pâleur, ferritine à 5 : quel mécanisme d’anémie ?
 
 @ r61-v71-213-51
 = Femme de 60 ans, constipation, prise de poids, VGM à 103 : quelle cause ? ⇒ Hypothyroïdie

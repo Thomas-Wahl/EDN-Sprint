@@ -3962,12 +3962,14 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Quelle copie d’un médicament biologique passe par un essai d’équivalence ?
 ~ Copie de l’adalimumab comparée à la marque, marges de ± 15 % : quel produit ?
 - Antidote / Isotope / Dispositif médical
+~ Bioéquivalence d’un anticorps copié : de quelle sorte de médicament s’agit-il ?
 
 @ r61-v71-lca-93
 = 400 patients pour détecter 10 points d’écart : combien pour en détecter 5 ? ⇒ 4 fois plus
 ~ Que devient l’effectif si l’on vise un effet deux fois plus petit ?
 ~ Bénéfice espéré revu de 12 à 6 points par le statisticien : quel effectif prévoir ?
 - 3 fois plus / 8 fois plus / 2 fois moins
+~ Diviser par deux l’écart attendu : par combien multiplier l’effectif ?
 
 @ r61-v71-lca-94
 = Essai trop petit : que lui manque-t-il pour détecter un effet réel ? ⇒ La puissance
@@ -3981,18 +3983,21 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Comment garder un risque global de 5 % avec cinq tests ?
 ~ Cinq doses comparées au placebo, erreur globale limitée à 5 % : quel seuil par dose ?
 - 0,02 / 0,001 / 0,5
+~ Bonferroni avec cinq comparaisons : quel seuil individuel ?
 
 @ r61-v71-lca-96
 = Trois critères testés l’un après l’autre, sans perte d’alpha : quelle méthode ? ⇒ Procédure hiérarchique
 ~ Quelle méthode évite de diviser le seuil entre plusieurs critères ?
 ~ Mortalité positive, puis hospitalisations négatives, qualité de vie non testée : quelle méthode ?
 - Méta-régression / Randomisation stratifiée / Imputation multiple
+~ On ne passe au critère suivant que si le précédent est significatif : quelle méthode ?
 
 @ r61-v71-lca-97
 = Deux petites proportions, 12 patients en tout : quel test ? ⇒ Test exact de Fisher
 ~ Quel test remplace le chi-2 dans une très petite série ?
 ~ 3 guérisons sur 6 contre 1 sur 6 : quel test comparer ces proportions ?
 - Test de Mann-Whitney / Test de McNemar / Test de Wilcoxon
+~ Effectifs théoriques inférieurs à 5 : quel test pour deux pourcentages ?
 
 @ r61-v71-lca-98
 = Durées de séjour avec quelques valeurs extrêmes : comment les résumer ? ⇒ Médiane et IIQ
@@ -4027,12 +4032,14 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Âge, sexe, tabac et phlébite oui ou non : quel modèle ?
 ~ « OR ajusté 2,1 » dans un tableau multivarié : quel modèle a été utilisé ?
 - Test de Student / Corrélation de Pearson / Kaplan-Meier
+~ Critère binaire et plusieurs facteurs de confusion : quel modèle statistique ?
 
 @ r61-v71-lca-103
 = Délai jusqu’au décès et cinq facteurs pronostiques : quelle analyse ? ⇒ Modèle de Cox
 ~ Quelle analyse multivariée exploite le temps de survie ?
 ~ Survie selon l’âge, le stade et le traitement, suivi inégal : quelle analyse ?
 - Test exact de Fisher / ANOVA / Régression logistique
+~ Hazard ratio ajusté sur cinq variables : de quelle analyse vient-il ?
 
 @ r61-v71-lca-104
 = 200 sujets calculés, 220 recrutés : que compensent les vingt de plus ? ⇒ Les perdus de vue
@@ -4060,24 +4067,28 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Alternative non paramétrique au test de Student : laquelle ?
 ~ Score de douleur très asymétrique, deux bras de 15 patients : quel test ?
 - Chi-2 / Log-rank / ANOVA
+~ Deux groupes, petits effectifs, distribution non normale : quel test ?
 
 @ r61-v71-lca-108
 = Quelle analyse écarte les patients qui n’ont pas suivi leur traitement ? ⇒ Per protocole
 ~ Quelle population ne garde que les patients conformes au plan prévu ?
 ~ 50 patients sur 400 retirés pour mauvaise observance avant l’analyse : quelle analyse ?
 - Analyse de sensibilité / Analyse groupée / Analyse univariée
+~ Seuls les patients parfaitement observants sont analysés : comment l’appelle-t-on ?
 
 @ r61-v71-lca-109
 = Nombreux passages d’un bras à l’autre : que fait l’intention de traiter ? ⇒ Elle rapproche les groupes
 ~ Pourquoi l’ITT dilue-t-elle une différence quand l’observance est mauvaise ?
 ~ Un tiers du bras placebo a finalement pris le médicament : effet de l’ITT ?
 - Elle inverse les groupes / Elle élimine les groupes / Elle allonge le suivi
+~ Beaucoup de croisements entre les bras : que devient la différence mesurée en ITT ?
 
 @ r61-v71-lca-110
 = Mortalité de 10 %, marge de non-infériorité de 8 points : quel danger ? ⇒ Accepter un traitement moins bon
 ~ Que risque-t-on avec une perte d’efficacité tolérée trop grande ?
 ~ Antibiotique guérissant 78 % contre 88 %, « non inférieur » selon l’article : quel danger ?
 - Manquer un effet placebo / Exclure trop de patients / Sous-doser les témoins
+~ Marge de non-infériorité très généreuse : quel risque pour les malades ?
 
 @ r61-v71-lca-111
 = Analyse imaginée après avoir vu les données : quel statut lui donner ? ⇒ Exploratoire
@@ -4098,6 +4109,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Pourquoi regarder le graphique même quand r vaut 0 ?
 ~ Anxiété et performance, courbe en cloche, r = 0,02 : que conclure ?
 - Mesures inutiles / Relation croissante / Relation décroissante
+~ r à 0,03 : que peut-on affirmer sur les deux variables ?
 
 @ r61-v71-lca-114
 = Œil droit traité, œil gauche témoin : quel type de test t ? ⇒ Apparié
@@ -4111,30 +4123,35 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Que dire quand les sous-groupes s’alignent sur le résultat global ?
 ~ Hommes 0,79, femmes 0,81, p d’interaction 0,85 : que conclure ?
 - Effet paradoxal / Effet réservé aux hommes / Effet inversé
+~ Forest plot, tous les sous-groupes alignés : quelle conclusion ?
 
 @ r61-v71-lca-116
 = Retirer deux patients gênants pour obtenir p = 0,049 : quel nom ? ⇒ P-hacking
 ~ Quel mot désigne la chasse au résultat significatif ?
 ~ Douze modèles essayés, seul le « bon » est publié : quelle pratique ?
 - Plagiat / Data sharing / Peer review
+~ Tester jusqu’à passer sous 0,05 : comment nomme-t-on cette dérive ?
 
 @ r61-v71-lca-117
 = Score de douleur, trois traitements : quel test sur les rangs ? ⇒ Kruskal-Wallis
 ~ Équivalent de l’ANOVA pour des rangs : lequel ?
 ~ Échelle de 0 à 10, quatre services, distribution asymétrique : quel test ?
 - Chi-2 / Log-rank / Pearson
+~ Trois groupes ou plus, variable non normale : quel test ?
 
 @ r61-v71-lca-118
 = Stade de cancer et score de fatigue : quel coefficient fondé sur les rangs ? ⇒ Spearman
 ~ Quel coefficient résiste aux valeurs extrêmes d’un nuage de points ?
 ~ NYHA de I à IV et score de qualité de vie : quel coefficient ?
 - Dice / Cronbach / Bland-Altman
+~ Deux variables ordinales à relier : quel coefficient de corrélation ?
 
 @ r61-v71-lca-119
 = À mi-parcours, aucun signe de bénéfice : pour quel motif arrêter l’essai ? ⇒ Peu de chances de conclure
 ~ Que signifie « probabilité conditionnelle de succès : 4 % » pour la suite de l’essai ?
 ~ Comité indépendant, courbes confondues à 50 % des événements : quel motif d’arrêt ?
 - Trop d’inclusions / Changement de promoteur / Toxicité majeure
+~ Analyse intermédiaire décevante, essai stoppé : quelle raison invoquer ?
 
 @ r61-v71-lca-120
 = Randomisation, aveugle, suivi complet : quel type de validité protègent-ils ? ⇒ Interne
@@ -5415,18 +5432,21 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Quel avantage douteux donne un test qui ne regarde que d’un côté ?
 ~ p de 0,08 devenu 0,04 en changeant de test : que gagnent les auteurs ?
 - Puissance diminuée / Randomisation meilleure / Biais corrigé
+~ Test unilatéral au lieu de bilatéral : que rend-il plus aisé ?
 
 @ r61-v71-lca-318
 = p = 0,03 : cette valeur est calculée en supposant quelle hypothèse ? ⇒ Hypothèse nulle
 ~ Sous quelle hypothèse calcule-t-on la valeur p ?
 ~ « Si le médicament était inutile, on verrait cela 3 fois sur 100 » : quelle hypothèse ?
 - Hypothèse d’équivalence / Hypothèse causale / Hypothèse forte
+~ Que suppose-t-on vrai au moment de calculer un p ?
 
 @ r61-v71-lca-319
 = Vingt biomarqueurs testés à 5 % : combien de faux positifs attendre en moyenne ? ⇒ 1
 ~ Combien de fausses découvertes donnent vingt tests sans aucun effet réel ?
 ~ Un seul gène « significatif » sur vingt testés à 5 % : combien en attendait-on par hasard ?
 - 3 / 8 / 19
+~ Vingt comparaisons sans correction : combien sortiront par hasard ?
 
 @ r61-v71-lca-320
 = Puissance de 90 % : quelle probabilité de rater un effet réel ? ⇒ 10 %
@@ -5440,12 +5460,14 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Comment décrire la médiane si la courbe reste au-dessus de 50 % ?
 ~ « mOS: NR » dans un tableau de résultats : que signifie NR ?
 - Négative / Censurée à droite / Dépassée
+~ Moins de la moitié des patients sont décédés : que dire de la survie médiane ?
 
 @ r61-v71-lca-322
 = Patiente vue en mai, vivante, étude arrêtée en juin : quel statut ? ⇒ Censurée
 ~ Quel statut a un malade vivant à la date de point ?
 ~ Homme perdu de vue après un an sans récidive : quel statut dans Kaplan-Meier ?
 - Récidivante / Appariée / Répondeuse
+~ Petit trait vertical sur une courbe de survie : quel statut du patient ?
 
 @ r61-v71-lca-323
 = Tension moyenne sous quatre régimes différents : quel test global ? ⇒ ANOVA

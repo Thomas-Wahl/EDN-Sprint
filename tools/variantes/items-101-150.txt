@@ -1017,6 +1017,7 @@ x Une primo-infection par le VIH est hors de cause ⇄ Une primo-infection par l
 = Paralysie du III : cause compressive ou ischémique ? ⇒ Compressive : mydriase ; ischémique microvasculaire : pupille épargnée
 ~ Nerf III paralysé : anévrisme ou diabète ?
 ~ Trie les signes : III comprimé ou mal irrigué.
+~ Diplopie et paupière tombante : quels éléments accusent l’artère ou le diabète ?
 
 @ r61-dipl-imagerie
 = Diplopie binoculaire aiguë : signes imposant une imagerie urgente ? ⇒ Paralysie du III avec mydriase ; Œdème papillaire ; Atteinte de plusieurs nerfs oculomoteurs
@@ -6024,6 +6025,7 @@ x La plupart des nourrissons font leurs nuits à 1 mois ⇄ Les nuits complètes
 = Hypertrophie des végétations : signes cliniques ? ⇒ Respiration bouche ouverte ; Rhinopharyngites à répétition ; Otites moyennes récidivantes
 ~ Grosses végétations : comment se manifestent-elles ?
 ~ Enfant au nez toujours bouché : quels signes d’hypertrophie adénoïdienne ?
+~ Quatre ans, voix nasonnée, nez toujours pris : quels éléments accusent les végétations ?
 
 @ r61-somm-p-eti1
 = Insomnie : maladies somatiques ou psychiatriques en cause ? ⇒ Pathologie psychiatrique ; Insuffisance cardiaque ; Trouble du rythme circadien
@@ -6143,6 +6145,7 @@ x La plupart des nourrissons font leurs nuits à 1 mois ⇄ Les nuits complètes
 = Signes évocateurs de SAOS chez l’enfant ? ⇒ Ronflement ; Énurésie secondaire ; Hyperactivité diurne
 ~ Enfant qui dort mal et bouge trop : quels signes d’apnées ?
 ~ Apnées du sommeil d’un enfant : que rapportent les parents ?
+~ Amygdales énormes à 4 ans : quels indices de mauvais sommeil chercher ?
 
 @ r61-somm-sjsr
 = Critères du syndrome des jambes sans repos ? ⇒ Besoin impérieux de bouger ; Soulagé par le mouvement ; Prédominance vespérale
@@ -8898,6 +8901,7 @@ x Il faut masser les rougeurs ⇄ Masser une rougeur aggrave la peau
 = HBP : complications évolutives ? ⇒ Rétention aiguë d’urine ; Lithiase vésicale ; Insuffisance rénale obstructive
 ~ Prostate qui grossit, jamais traitée : que craindre ?
 ~ HBP négligée : quelles complications ?
+~ Dix ans de dysurie sans soin : quelles complications de l’HBP ?
 
 @ r61-hbpr-e-ipss1
 = HBP : score évaluant la gêne des symptômes urinaires ? ⇒ IPSS
@@ -12986,6 +12990,7 @@ x Ils ne servent qu’aux derniers jours ⇄ Ils peuvent commencer tôt
 ~ Pas de place en réanimation pour ce patient : que sais-tu ?
 ~ Ne pas admettre en réanimation : pourquoi, et après ? Vrai ou faux ?
 + Les proches sont informés de la décision ⇄ Les proches signent la décision
+~ Réanimateur refusant un patient de 90 ans grabataire : vrai ou faux ?
 
 @ r61-larea-regles
 = Limitation et arrêt des thérapeutiques en réanimation : vrai ou faux ? ⇒ La décision finale revient au médecin en charge
@@ -13669,6 +13674,7 @@ x Le vaccin ROR provoque l’autisme ⇄ Le vaccin ROR ne provoque pas l’autis
 ~ Prématuré, immunodéprimé : que sais-tu de leurs vaccins ?
 ~ Vacciner une personne fragile : tri du vrai et du faux.
 + La femme enceinte peut recevoir le vaccin antigrippal ⇄ La femme enceinte ne doit pas recevoir le vaccin antigrippal
+~ Né à 30 SA ou sous chimiothérapie, les vaccins : vrai ou faux ?
 
 @ r61-vacc-m-rat1
 = Vaccination interrompue : recommencer le schéma ? ⇒ Non, compléter
@@ -13697,6 +13703,7 @@ x Le vaccin ROR provoque l’autisme ⇄ Le vaccin ROR ne provoque pas l’autis
 = Asplénie : germes responsables d’infections graves ? ⇒ Pneumocoque ; Méningocoque ; Haemophilus influenzae b
 ~ Sans rate : quelles bactéries redouter ?
 ~ Quels germes capsulés tuent un patient splénectomisé ?
+~ Splénectomie prévue dans un mois : contre quelles bactéries vacciner ?
 
 @ r61-vacc-obligatoires
 = Vaccinations obligatoires pour un enfant né en 2025 ? ⇒ Coqueluche ; Hépatite B ; Rougeole-oreillons-rubéole
@@ -14479,6 +14486,7 @@ x Une radiographie des sinus est nécessaire au diagnostic ⇄ Le diagnostic de 
 ~ Dent cariée et sinus infecté du même côté : quel antibiotique ?
 ~ Sinusite venue d’une dent : que prescrire ?
 - Doxycycline / Métronidazole seul
+~ Sinusite d’un seul côté, mauvaise odeur, molaire abîmée : quel antibiotique ?
 
 @ r61-sin-g3-eth1
 = Ethmoïdite aiguë de l’enfant avec exophtalmie : conduite ? ⇒ Hospitalisation, scanner et antibiotique IV
@@ -15181,6 +15189,7 @@ x L’œil est à l’abri ⇄ L’œil peut être menacé
 = Angine : ancienne règle ou règle actuelle ? ⇒ Actuelle : amoxicilline 6 jours après TDR positif
 ~ Soigner une angine : avant ou maintenant ?
 ~ Trie : règle dépassée ou règle en vigueur.
+~ Mal de gorge fébrile : quelles pratiques ont changé ?
 
 @ r61-ang-b-str1
 = Angine, Mac Isaac ≥ 2, TDR négatif : traitement ? ⇒ Symptomatique
@@ -17280,6 +17289,7 @@ x La ponction lombaire est facultative ⇄ La ponction lombaire fait partie du b
 ~ Rosacée, aspects et déclencheurs : vrai ou faux ?
 x Elle touche surtout l’adolescent ⇄ Elle touche surtout l’adulte de 30 à 50 ans
 x L’eau chaude la calme ⇄ L’eau chaude la déclenche
+~ Rosacée d’une femme de 45 ans : vrai ou faux ?
 
 @ r61-dipl-n3-vi1
 = Atteinte du VI : valeur localisatrice et causes, vrai ou faux ? ⇒ Vrai/Faux
@@ -17287,6 +17297,7 @@ x L’eau chaude la calme ⇄ L’eau chaude la déclenche
 ~ Paralysie de l’abducens, quelles causes ? Vrai ou faux ?
 + La diplopie est horizontale ⇄ La diplopie est verticale
 + Une dissection carotidienne peut en être la cause ⇄ Une cataracte peut en être la cause
+~ Un œil ne va plus en dehors, le VI : vrai ou faux ?
 
 @ r61-arth-j3-cox1
 = Radiographie de coxarthrose : vrai ou faux ? ⇒ Vrai/Faux
@@ -17294,6 +17305,7 @@ x L’eau chaude la calme ⇄ L’eau chaude la déclenche
 ~ Images d’une arthrose de hanche : vrai ou faux ?
 + Une ostéophytose de la tête est visible ⇄ Une ostéolyse à l’emporte-pièce est visible
 + Le bassin est radiographié debout de face ⇄ Le fémur est radiographié couché de profil
+~ Bassin de face d’un boiteux de 65 ans : vrai ou faux ?
 
 @ r61-prur-m3-dg1
 = Démarche diagnostique devant un prurit : vrai ou faux ? ⇒ Vrai/Faux
@@ -17301,6 +17313,7 @@ x L’eau chaude la calme ⇄ L’eau chaude la déclenche
 ~ Démangeaisons diffuses, le bilan : vrai ou faux ?
 + Une cholestase est cherchée ⇄ Une hypokaliémie est cherchée
 + La gale est évoquée si l’entourage se gratte ⇄ Le psoriasis est évoqué si l’entourage se gratte
+~ Il se gratte la nuit depuis des semaines : vrai ou faux ?
 
 @ r61-depa-p3-vf1
 = Perte d’indépendance du sujet âgé : sens, isolement, alitement, vrai ou faux ? ⇒ Vrai/Faux
@@ -18610,30 +18623,35 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Gratter sa tête sans cesse : que faut-il chercher ?
 ~ Démangeaison du cuir chevelu : quel parasite éliminer ?
 - Kyste sébacé / Naevus / Carence en zinc
+~ Lésions de grattage derrière les oreilles et la nuque : que chercher aux cheveux ?
 
 @ r61-prur-w2-sca1
 = Prurit du cuir chevelu chez l’enfant scolarisé : cause à rechercher ? ⇒ Pédiculose
 ~ Écolier qui se gratte la tête : quelle cause d’abord ?
 ~ Prurit de la nuque et du crâne d’un enfant de 7 ans : que chercher ?
 - Pelade / Varicelle / Urticaire
+~ Mot de la maîtresse, trois élèves se grattent la tête : quelle cause ?
 
 @ r61-dfac-rosacee-forme
 = Nez hypertrophique, bosselé et rouge : diagnostic ? ⇒ Rhinophyma compliquant une rosacée
 ~ Gros nez rouge et bosselé d’un homme mûr : quel nom ?
 ~ Quelle forme de rosacée épaissit le nez ?
 - Lupus pernio / Granulome facial / Kératoacanthome
+~ Viticulteur de 65 ans, nez en « fraise » : quel diagnostic ?
 
 @ r61-marc-d3-tap1
 = Hydrocéphalie à pression normale : principe du test de soustraction ? ⇒ Soustraction de LCS puis réévaluation de la marche
 ~ Tap test : en quoi consiste-t-il ?
 ~ Avant une dérivation pour HPN : quel test de marche ?
 - Marche après une dose de L-dopa / Marche après pose de semelles / Injection d’air dans les ventricules
+~ Ventricules larges, incontinence, chutes : que fait-on lors du tap test ?
 
 @ r61-dipl-d3-cov1
 = Cover test : œil qui bouge pour fixer quand on cache l’autre ? ⇒ Tropie
 ~ On cache un œil, l’autre bouge : que révèle ce test ?
 ~ Test de l’écran : le mouvement de l’œil découvert signe quoi ?
 - Amblyopie / Anisocorie / Exophtalmie
+~ L’œil gauche se redresse quand la main couvre le droit : quel trouble ?
 
 @ r61-dipl-vi-local
 = Pourquoi la paralysie du VI a-t-elle une faible valeur localisatrice ? ⇒ Long trajet, sensible à l’HTIC
@@ -18647,12 +18665,14 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Arthrose de hanche : où pince-t-elle le plus souvent ?
 ~ Quelle zone de la hanche s’use d’abord ?
 - Postéro-inférieure / Interne isolée / Globale d’emblée
+~ Coxarthrose commune : dans quelle direction la tête fémorale migre-t-elle ?
 
 @ r61-arth-radio-hanche
 = Pincement supéroexterne, ostéophyte du toit et géodes cotyloïdiennes : diagnostic ? ⇒ Coxarthrose supéroexterne
 ~ Radio de hanche : interligne pincé en haut et en dehors, ostéophytes. Diagnostic ?
 ~ Hanche avec géodes et ostéophyte du toit : quelle maladie ?
 - Maladie de Paget / Chondromatose synoviale / Dysplasie sans arthrose
+~ Douleur de l’aine à la marche, interligne effacé en haut : quel diagnostic ?
 
 @ r61-dfac-acne-classe
 = Comédons prédominants, quelques papules : quelle forme clinique d’acné ? ⇒ Acné mixte rétentionnelle
@@ -19412,31 +19432,37 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Rosacée papulo-pustuleuse légère : traitements locaux ? ⇒ Ivermectine crème ; Métronidazole gel ; Acide azélaïque
 ~ Rosacée avec papules : quelles crèmes ?
 ~ Papulo-pustules de rosacée peu nombreuses : que prescrire localement ?
+~ Quelques papules sur fond de couperose : quels topiques choisir ?
 
 @ r61-marc-examens
 = Examens complémentaires non radiologiques devant un trouble de la marche ? ⇒ Électroneuromyogramme ; Dosage de la vitamine B12 ; Ponction lombaire évacuatrice si HPN
 ~ Marche altérée : quels tests hors imagerie ?
 ~ Trouble de la marche : quelles analyses et explorations fonctionnelles ?
+~ Il marche moins bien, IRM normale : quelles explorations restent utiles ?
 
 @ r61-dipl-d3-vi1
 = Paralysie du VI : causes possibles ? ⇒ Hypertension intracrânienne ; Méningite ; Diabète
 ~ VI paralysé : quelles causes chercher ?
 ~ Œil qui ne va plus en dehors : quelles étiologies ?
+~ Diplopie horizontale, abduction impossible : à quelles causes penser ?
 
 @ r61-palc-proportionnalite
 = Situations imposant une réflexion sur la proportionnalité des traitements ? ⇒ Maladie grave évolutive ; Défaillances d’organe multiples ; Réanimation prolongée ; Demande du patient de limiter les soins
 ~ Quand se demander si les soins sont excessifs ?
 ~ Proportionnalité des traitements : devant quelles situations réfléchir ?
+~ Dialyser, opérer, intuber encore : dans quelles situations peser le pour et le contre ?
 
 @ r61-palc-souhait-mourir
 = Attitudes face à un patient qui exprime le souhait de mourir ? ⇒ Accueillir la demande sans jugement ; Rechercher une souffrance non soulagée ; Rechercher une dépression ; En discuter en équipe
 ~ « Je voudrais mourir » : comment réagir ?
 ~ Demande de mort d’un malade : quelles attitudes adopter ?
+~ « À quoi bon continuer, docteur ? » en soins palliatifs : que faire de cette phrase ?
 
 @ r61-prur-a3-bil1
 = Prurit généralisé sine materia : bilan de première intention ? ⇒ Bilan hépatique ; TSH ; Ferritine
 ~ Peau normale et prurit diffus : quel premier bilan ?
 ~ Se gratte partout sans lésion : quelles analyses demander ?
+~ Démangeaisons depuis deux mois, peau intacte : que doser ?
 
 @ r61-depa-h3-cau1
 = Sujet âgé : principales causes de perte d’indépendance ? ⇒ Maladie d’Alzheimer ; Maladie de Parkinson ; Pathologies ostéoarticulaires
@@ -20758,6 +20784,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Vrai ou faux sur l’évaluation d’une déficience cognitive ? ⇒ Tests de dépistage puis bilan neuropsychologique
 ~ Tester la cognition d’un patient : vrai ou faux ?
 ~ Déficience cognitive : comment l’évaluer ? Vrai ou faux ?
+~ Elle oublie ses rendez-vous, l’évaluation : vrai ou faux ?
 
 @ r61-somm-sas-eval
 = Explorations d’un SAHOS suspecté : vrai ou faux ? ⇒ Polygraphie ventilatoire en première intention si forte suspicion ; polysomnographie sinon
@@ -21102,6 +21129,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Associer chaque forme de rosacée à son aspect ⇒ Appariement
 ~ Rosacée : quelle forme pour chaque aspect ?
 ~ Relie chaque tableau de rosacée à son nom.
+~ Flushs, papules ou nez bosselé : quel nom de forme ?
 
 @ r61-dipl-tropies
 = Associe chaque tropie à la déviation de l’œil. ⇒ Ésotropie : en dedans ; exotropie : en dehors ; hypertropie : en haut
@@ -21113,21 +21141,25 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Associez chaque dispositif de la loi Claeys-Leonetti à sa définition. ⇒ Directives anticipées → volontés écrites du patient
 ~ Fin de vie : que désigne chaque dispositif légal ?
 ~ Loi Claeys-Leonetti : relie chaque terme à son sens.
+~ Directives, personne de confiance, sédation : que recouvre chaque terme ?
 
 @ r61-phan-sensoriel
 = Associez chaque déficience sensorielle à son évaluation clinique. ⇒ Vision → acuité visuelle et champ visuel
 ~ Handicap sensoriel : comment évaluer chaque fonction ?
 ~ Relie chaque sens à l’examen qui l’explore.
+~ Voir, entendre, se situer dans l’espace : quel examen pour chacun ?
 
 @ r61-vert-d3-men1
 = Vertiges récurrents et diagnostic : appariez. ⇒ Appariement
 ~ Vertiges à répétition : quel diagnostic selon la durée ?
 ~ Relie chaque profil de crises vertigineuses à sa maladie.
+~ Secondes, heures ou migraine associée : quelle maladie vertigineuse ?
 
 @ r61-vert-j3-rec1
 = Associer chaque vertige récurrent à sa durée typique ⇒ Appariement
 ~ Combien de temps dure chaque vertige ?
 ~ VPPB, Menière, névrite : à chacun sa durée.
+~ La durée d’un vertige oriente : laquelle pour chaque maladie ?
 
 @ r61-dfac-e3-gea1
 = Forme d’acné et lésions : appariez. ⇒ Appariement
@@ -26090,6 +26122,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quelle topographie distingue une usure mécanique d’une arthrite ?
 ~ 65 ans, genou varus, interligne interne effacé : comment décrire ce pincement ?
 - Global et symétrique / Prédominant au repos / Limité à la rotule saine
+~ Genou arthrosique : l’interligne se réduit-il partout ou en un point ?
 
 @ r61-v71-129-09
 = Articulation gonflée d’allure inflammatoire : quel signe osseux précoce sur le cliché ? ⇒ Déminéralisation épiphysaire
@@ -26290,6 +26323,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quelle classe locale réduit le mieux l’inflammation d’un nez allergique ?
 ~ Ronfle, nez pris depuis des mois, chat à la maison : quel traitement local ?
 - Collyre / Bronchodilatateur / Mucolytique
+~ Nez bouché toute l’année, sommeil gêné : quelle pulvérisation prescrire chaque jour ?
 
 @ r61-v71-148-20
 = Pseudoéphédrine en comprimé : pour quel danger l’ordonnance est-elle devenue obligatoire ? ⇒ AVC et infarctus
@@ -26302,24 +26336,28 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quels médicaments fluidifiants ont perdu leur indication chez le nourrisson ?
 ~ La grand-mère propose un ancien sirop fluidifiant au bébé : quelle classe refuser ?
 - Vitamine D / Probiotiques / Émollients
+~ Toux grasse à 8 mois : quels sirops ne plus donner ?
 
 @ r61-v71-148-22
 = Nez qui coule depuis cinq jours, enfant en forme : quelle évolution annoncer ? ⇒ 7 à 10 jours
 ~ Combien de temps un rhume d’enfant met-il à guérir seul ?
 ~ « Quand son nez arrêtera-t-il de couler ? » : quelle durée annoncer ?
 - 12 heures / 15 à 21 jours / 6 semaines
+~ Rhinopharyngite banale à 3 ans : en combien de temps passe-t-elle ?
 
 @ r61-v71-148-23
 = Dermatophagoides positif au prick-test : que faire de la literie ? ⇒ Housse anti-acariens
 ~ Quel achat isole le matelas d’un allergique à la poussière de maison ?
 ~ Éternue au réveil, été comme hiver : que mettre autour du matelas ?
 - Humidificateur / Moquette neuve / Couverture chauffante
+~ Allergie à la poussière de maison : de quoi recouvrir le lit ?
 
 @ r61-v71-148-24
 = Cétirizine ou desloratadine plutôt que dexchlorphéniramine : pour quelle raison ? ⇒ Peu de somnolence
 ~ Pourquoi un conducteur allergique préfère-t-il la deuxième génération ?
 ~ Chauffeur de bus qui éternue en mai : quel atout d’un antihistaminique récent ?
 - Dose unique à vie / Effet immunisant / Action coupe-faim
+~ Pilote allergique aux graminées : pourquoi éviter les anciennes molécules ?
 
 @ r61-v71-148-25
 = Comprimés d’extraits de graminées : combien d’années faut-il s’engager ? ⇒ 3 ans
@@ -26464,12 +26502,14 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quelle pénicilline vise d’abord le pneumocoque des sinus ?
 ~ Antrite à J5, antalgiques inefficaces, aucune allergie : que prescrire ?
 - Doxycycline / Gentamicine / Fosfomycine
+~ Joue douloureuse penché en avant, pus au méat moyen : quelle première molécule ?
 
 @ r61-v71-148-30
 = Amoxicilline débutée lundi pour un sinus maxillaire : quand l’arrêter ? ⇒ 7 jours
 ~ Quelle durée de pénicilline suffit pour une antrite de l’adulte ?
 ~ Ordonnance d’amoxicilline pour un empyème maxillaire simple : pendant combien de temps ?
 - 5 jours / 10 jours / 28 jours
+~ Antrite purulente sous amoxicilline, amélioration à J3 : jusqu’à quel jour poursuivre ?
 
 @ r61-v71-148-31
 = Rhume traînant : quelle plainte fait passer aux antibiotiques ? ⇒ Douleur unilatérale persistante
@@ -26500,6 +26540,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quels soins simples suffisent quand les sinus souffrent d’un simple rhume ?
 ~ Nez bouché, douleur bilatérale modérée, 37,8 °C : que conseiller ?
 - Aérosol d’antibiotique / Drainage chirurgical / Antihistaminique injectable
+~ Rhume et joues lourdes sans fièvre élevée : quelle ordonnance ?
 
 @ r61-v71-148-36
 = Cacosmie et rhinorrhée fétide d’un seul côté : quel praticien doit examiner ce patient ? ⇒ Dentiste
@@ -26560,6 +26601,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quel rééducateur stimule mots et déglutition dans une démence ?
 ~ MMSE à 22, il ne trouve plus le nom des objets : qui consulter ?
 - Diététicien / Ergothérapeute / Orthopédiste
+~ Alzheimer débutant, mots perdus : quel professionnel entretient le langage ?
 
 @ r61-v71-108-47
 = Démence prouvée : le ticket modérateur disparaît-il ? ⇒ Oui, ALD 15
@@ -26572,6 +26614,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quel thème de sécurité routière ne pas remettre à plus tard ?
 ~ MMSE à 20, aile de voiture froissée deux fois : de quoi parler ?
 - Voyages en avion / Jeux d’argent / Usage du téléphone
+~ Alzheimer débutant chez un livreur : quel sujet aborder sans attendre ?
 
 @ r61-v71-108-49
 = EHPAD, ateliers de jour pour douze déments déambulants : quel est ce pôle ? ⇒ PASA
@@ -26596,6 +26639,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quel destinataire la loi désigne-t-elle pour une annonce de maladie ?
 ~ Bilan mémoire terminé, conjoint au téléphone avant la consultation : qui informer ?
 - Au conjoint / Au maire / À l’employeur
+~ Le fils appelle le premier pour le résultat de l’IRM : à qui le donner ?
 
 @ r61-v71-146-23
 = Capsule de méningocoque liée à une anatoxine : quel type de réponse obtient-on ? ⇒ Réponse T-dépendante
@@ -26638,6 +26682,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quelle fracture de fragilité passe inaperçue deux fois sur trois ?
 ~ 76 ans, douleur dorsale après un éternuement, cliché : vertèbre affaissée. Quelle fracture ?
 - Fracture-luxation / Fracture de fatigue / Fracture de Chance
+~ T8 écrasée sans chute, électrophorèse normale : de quelle fracture s’agit-il ?
 
 @ r61-v71-128-16
 = Vertèbre dont le bord avant est tassé et l’arrière respecté : quelle forme ? ⇒ Cunéiforme antérieur

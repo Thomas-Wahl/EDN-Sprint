@@ -1966,6 +1966,7 @@ x Le risque infectieux est nul sans corticoïdes ⇄ Le risque infectieux existe
 ~ Enfant : quel rapport protéines/créatinine pour un syndrome néphrotique ?
 ~ Sur une miction d’enfant : quel seuil en g/mmol ?
 - ≥ 0,05 g/mmol / ≥ 1 g/mmol
+~ Quatre ans, paupières gonflées, échantillon d’urines : quelle limite du rapport ?
 
 @ r61-v70-259-01
 = Albuminurie sévère (A3) : seuil du rapport à la créatininurie ? ⇒ > 30 mg/mmol
@@ -2229,6 +2230,7 @@ x Elle distingue hématies et hémoglobine à coup sûr ⇄ Elle ne sépare pas 
 = Associer chaque hématurie à son origine probable ⇒ Appariement
 ~ Hématurie : quel tableau pour quelle source ?
 ~ Relie chaque hématurie à sa source.
+~ Sang au début du jet, caillots ou protéinurie : quelle origine ?
 
 @ r61-hemu-l-img1
 = Image et diagnostic : appariez. ⇒ Appariement
@@ -2266,6 +2268,7 @@ x Elle distingue hématies et hémoglobine à coup sûr ⇄ Elle ne sépare pas 
 = Hématurie macroscopique caillotante : prise en charge initiale ? ⇒ Sonde vésicale double courant ; Irrigation ; Bilan étiologique ; Transfusion si besoin
 ~ Le patient urine des caillots : que faire d’abord ?
 ~ Hématurie avec caillots : quels gestes au début ?
+~ Vessie pleine de caillots, douleur sus-pubienne : quelles mesures urgentes ?
 
 @ r61-hemu-s-arb1
 = Urines rouges, bandelette négative pour le sang : hypothèse ? ⇒ Coloration alimentaire ou médicamenteuse
@@ -3316,6 +3319,7 @@ x Un anticoagulant suffit à expliquer une hématurie ⇄ Sous anticoagulant, on
 = Maladie rénale chronique : complications cardiovasculaires ? ⇒ Hypertrophie ventriculaire gauche ; Péricardite urémique ; Calcifications valvulaires ; Troubles du rythme
 ~ Reins malades : que devient le cœur ?
 ~ Insuffisance rénale chronique : quelles atteintes du cœur ?
+~ Dix ans de MRC et d’HTA : dans quel état trouver le cœur ?
 
 @ r61-irc-parench
 = Taille des reins dans une MRC parenchymateuse évoluée ? ⇒ Petits reins
@@ -3328,6 +3332,7 @@ x Un anticoagulant suffit à expliquer une hématurie ⇄ Sous anticoagulant, on
 = Anomalies phosphocalciques de l’IRC ? ⇒ Hyperparathyroïdie secondaire ; Hyperphosphatémie ; Déficit en calcitriol ; FGF23 élevé
 ~ Rein malade : que font calcium, phosphore et PTH ?
 ~ MRC avancée : quelles anomalies osseuses au laboratoire ?
+~ DFG à 18 mL/min, douleurs osseuses : quelles perturbations phosphocalciques ?
 
 @ r61-irc-progf
 = Facteurs de progression de la maladie rénale chronique ? ⇒ HTA ; Protéinurie ; Tabagisme ; Épisodes d’insuffisance rénale aiguë
@@ -8328,6 +8333,7 @@ x La doxylamine est interdite pendant la grossesse ⇄ La doxylamine est possibl
 = Associez chaque mécanisme de splénomégalie à son exemple. ⇒ Hypertension portale → cirrhose
 ~ Grosse rate : quel mécanisme derrière chaque maladie ?
 ~ Relie la cause de grosse rate à son mécanisme.
+~ Paludisme, cirrhose, hémolyse : comment chacun grossit-il la rate ?
 
 @ lot-275-02
 = Vrai ou faux sur l’examen clinique d’une splénomégalie ? ⇒ Pôle inférieur mobile à l’inspiration
@@ -10157,6 +10163,7 @@ x Un calcul de la vésicule en est la cause habituelle ⇄ Un calcul de la vési
 = Méthodes diagnostiques d’une cirrhose compensée ? ⇒ Élastométrie impulsionnelle ; Score FIB-4 ; Échographie hépatique ; Biopsie hépatique en cas de doute
 ~ Cirrhose sans symptôme : comment la reconnaître ?
 ~ Le foie est-il fibreux ? Quels examens répondent ?
+~ Buveur sans plainte, foie dur : comment prouver la cirrhose ?
 
 @ r61-cir-e-chc1
 = Dépistage du CHC chez le cirrhotique : condition de qualité de l’échographie ? ⇒ Opérateur expérimenté
@@ -11590,6 +11597,7 @@ x Le scanner sans injection étudie bien les veines ⇄ Le Doppler étudie bien 
 ~ Constipation : que sais-tu des critères ?
 ~ Rome IV et transit lent : vrai ou faux ?
 + Des efforts de poussée sont un critère ⇄ Des selles liquides sont un critère
+~ Constipée depuis un an à 40 ans : vrai ou faux ?
 
 @ r61-v70-283-01
 = Constipation : quel laxatif en première intention ? ⇒ Osmotique
@@ -12521,6 +12529,7 @@ x Le soda dégazé remplace le soluté ⇄ Le soda dégazé ne remplace pas le s
 ~ Côlon gauche douloureux et fébrile : que sais-tu ?
 ~ Diverticulite ou autre chose : tri du vrai et du faux.
 + Le scanner fait le diagnostic ⇄ La coloscopie en urgence fait le diagnostic
+~ Paroi colique épaissie au scanner, fièvre : vrai ou faux ?
 
 @ r61-div-r-chir1
 = Associer situation et chirurgie ⇒ Associer
@@ -12538,6 +12547,7 @@ x Le soda dégazé remplace le soluté ⇄ Le soda dégazé ne remplace pas le s
 ~ Diverticulite : que sais-tu du diagnostic ?
 ~ Fièvre et fosse iliaque gauche : vrai ou faux ?
 + La CRP est élevée ⇄ La lipase est élevée
+~ Diverticulite suspectée à 60 ans, CRP à 120 : vrai ou faux ?
 
 @ r61-div-s-ddx1
 = Scanner : épaississement pariétal sigmoïdien court et irrégulier : diagnostic à redouter ? ⇒ Cancer colique
@@ -13181,6 +13191,7 @@ x Elle se ferme seule comme une hernie ombilicale ⇄ Elle ne se ferme pas seule
 = Fraction attribuable dans la population : dépend de ? ⇒ Risque relatif ; Prévalence de l’exposition
 ~ De quoi dépend la part de cancers due à un facteur ?
 ~ Calculer une fraction attribuable : à partir de quelles données ?
+~ Tabac et cancer de la vessie : que faut-il pour chiffrer la fraction attribuable ?
 
 @ r61-kepi-c3-tert1
 = Cancer : exemples de prévention tertiaire ? ⇒ Activité physique adaptée après cancer ; Réhabilitation ; Prévention des récidives
@@ -13193,6 +13204,7 @@ x Elle se ferme seule comme une hernie ombilicale ⇄ Elle ne se ferme pas seule
 ~ Cancer du côlon en France : que sais-tu ?
 ~ Cancer colorectal : fréquence et dépistage, tri du vrai et du faux.
 + Il vient le plus souvent d’un adénome ⇄ Il vient le plus souvent d’un diverticule
+~ Que répondre sur la gravité du cancer du côlon ? Vrai ou faux ?
 
 @ r61-kepi-ccr-fdr
 = Associe chaque situation au niveau de risque colorectal ⇒ Lynch : très élevé
@@ -13295,6 +13307,7 @@ x Elle se ferme seule comme une hernie ombilicale ⇄ Elle ne se ferme pas seule
 = Ordonne ces cancers selon leur nombre de décès annuels ⇒ Poumon, côlon-rectum, sein, prostate
 ~ Cancers : lequel tue le plus, puis lequel ?
 ~ Remets en ordre ces cancers du plus au moins meurtrier.
+~ Côlon, sein, poumon, prostate : quel classement selon les décès ?
 
 @ r61-kepi-g-mod1
 = Cancers favorisés par le surpoids et l’obésité ? ⇒ Sein après la ménopause ; Endomètre ; Côlon
@@ -13386,11 +13399,13 @@ x Elle se ferme seule comme une hernie ombilicale ⇄ Elle ne se ferme pas seule
 ~ Cancer colorectal : que disent les chiffres ?
 ~ Combien de cas, quelle survie : tri du vrai et du faux.
 x Il touche dix fois plus de femmes que d’hommes ⇄ Il touche un peu plus d’hommes que de femmes
+~ Un cancer du côlon vient d’être découvert, son pronostic : vrai ou faux ?
 
 @ r61-kepi-l-dec1
 = Cancer et décès annuels : appariez. ⇒ Appariement
 ~ Combien de morts par an pour chaque cancer ?
 ~ Relie chaque cancer à son nombre de décès annuels.
+~ Poumon, sein, côlon, prostate : combien de décès pour chacun ?
 
 @ r61-kepi-l-pou1
 = Cancer du poumon : incidence par sexe, vrai ou faux ? ⇒ Évaluer
@@ -13404,6 +13419,7 @@ x Il touche dix fois plus de femmes que d’hommes ⇄ Il touche un peu plus d�
 ~ Combien d’hommes découvrent chaque année un cancer de la prostate en France ?
 ~ Le cancer le plus fréquent de l’homme : combien de nouveaux cas par an ?
 - ≈ 2 000 / ≈ 600 000
+~ Combien de cancers de la prostate diagnostiqués en France par an ?
 
 @ r61-kepi-m-sein1
 = Cancer du sein en France : vrai ou faux ? ⇒ Évaluer
@@ -13444,12 +13460,14 @@ x Il touche dix fois plus de femmes que d’hommes ⇄ Il touche un peu plus d�
 = Niveau de risque et situation (cancer colorectal) : appariez. ⇒ Appariement
 ~ Cancer colorectal : quel risque pour quelle situation ?
 ~ Relie chaque personne à son niveau de risque colorectal.
+~ 50 ans, parent atteint ou syndrome de Lynch : quel niveau de risque colorectal ?
 
 @ r61-kepi-p-ra1
 = Risque attribuable dans la population : définition ? ⇒ Part des cas évitables sans l’exposition
 ~ Que mesure le risque attribuable dans la population ?
 ~ Si l’on supprimait un facteur de risque : quel indicateur dirait le gain ?
 - Nombre de malades vivants / Rapport des cotes
+~ « 20 % des cancers dus au tabac » : quelle définition derrière ce chiffre ?
 
 @ r61-kepi-poumon
 = Vrai ou faux sur l’épidémiologie du cancer du poumon ⇒ Première cause de décès par cancer
@@ -13474,6 +13492,7 @@ x Il touche dix fois plus de femmes que d’hommes ⇄ Il touche un peu plus d�
 ~ Cancer de la prostate en France : que sais-tu ?
 ~ Prostate et cancer : tri du vrai et du faux.
 + Il touche surtout après 65 ans ⇄ Il touche surtout avant 50 ans
+~ Ton patient de 70 ans redoute un cancer de la prostate : vrai ou faux ?
 
 @ r61-kepi-q2-ccr1
 = Niveau de risque de cancer colorectal et dépistage : appariez. ⇒ Appariement
@@ -13484,6 +13503,7 @@ x Il touche dix fois plus de femmes que d’hommes ⇄ Il touche un peu plus d�
 = Facteur de risque et cancer associé : appariez. ⇒ Appariement
 ~ Quel cancer pour quel mode de vie ?
 ~ Relie chaque facteur de risque à un cancer.
+~ Fumer, trop manger, peu de fibres : quels cancers favorisés ?
 
 @ r61-kepi-r2-sein1
 = Facteurs de risque du cancer du sein ? ⇒ Antécédent personnel de cancer du sein ; Mutation BRCA ; Obésité après la ménopause ; Puberté précoce
@@ -13494,6 +13514,7 @@ x Il touche dix fois plus de femmes que d’hommes ⇄ Il touche un peu plus d�
 = Associe chaque notion à sa définition ⇒ Fraction attribuable : part des cas due au facteur
 ~ Épidémiologie des cancers : quel mot pour quelle définition ?
 ~ Relie chaque définition à sa notion.
+~ Fraction attribuable, risque moyen ou très élevé : à quoi correspond chacun ?
 
 @ r61-kepi-s2-gyn1
 = Col, endomètre, ovaire : quel facteur de risque ? ⇒ Appariement
@@ -13504,6 +13525,7 @@ x Il touche dix fois plus de femmes que d’hommes ⇄ Il touche un peu plus d�
 = Associe chaque indicateur du cancer du sein à sa valeur ⇒ Environ 61 000 cas par an
 ~ Cancer du sein : quel chiffre pour quel indicateur ?
 ~ Relie chaque indicateur du cancer du sein à son chiffre.
+~ Nouveaux cas, décès, survie du cancer du sein : quelle valeur pour chacun ?
 
 @ r61-kepi-sein-fdr
 = Associe chaque situation au niveau de risque mammaire ⇒ BRCA1 : très élevé
@@ -15278,6 +15300,7 @@ x L’annonce se fait par courrier ⇄ L’annonce se fait en consultation
 ~ Moelle d’une agranulocytose par un médicament : que montre-t-elle ?
 ~ Myélogramme au 3e jour d’une agranulocytose immunoallergique : quel aspect ?
 - Excès de plasmocytes / Moelle fibreuse
+~ Neutrophiles à zéro sous carbimazole : à quoi ressemble la moelle ?
 
 @ r61-agra-q3-rec1
 = Agranulocytose médicamenteuse : délai habituel de récupération après l’arrêt ? ⇒ 1 à 3 semaines
@@ -16405,6 +16428,7 @@ x Le tabac en est la cause principale ⇄ Les poussières de bois en sont la cau
 = Range chaque indication : scanner ou IRM en priorité ? ⇒ Scanner : thorax, larynx ; IRM : cavum, cavité buccale
 ~ Tumeur ORL : scanner ou IRM ?
 ~ Classe chaque situation selon la meilleure image.
+~ Langue, larynx ou poumons à explorer : scanner ou IRM ?
 
 @ r61-vads-j-his1
 = Cancer du nasopharynx : type histologique typique ? ⇒ UCNT
@@ -18204,6 +18228,7 @@ x Elle est douloureuse et irréductible ⇄ Elle est indolore et réductible
 ~ Mutation du gène APC : vrai ou faux ?
 x Le dépistage familial débute à 40 ans ⇄ Le dépistage familial débute vers 10-12 ans
 x Le duodénum est épargné ⇄ Le duodénum est à surveiller
+~ Père porteur d’une PAF, enfant de 10 ans : vrai ou faux ?
 
 @ r61-amgr-h3-dem1
 = Amaigrissement : vrai ou faux ? ⇒ Vrai/Faux
@@ -18218,6 +18243,7 @@ x Le duodénum est épargné ⇄ Le duodénum est à surveiller
 ~ Prise alimentaire d’un malade : vrai ou faux ?
 x L’IMC mesure les apports ⇄ Un relevé de 3 jours estime les apports
 x Une dent douloureuse est sans effet ⇄ Une dent douloureuse réduit les apports
+~ Combien mange vraiment ce patient hospitalisé ? Vrai ou faux ?
 
 @ r61-dch-j3-str1
 = Exploration d’une diarrhée chronique : vrai ou faux ? ⇒ Vrai/Faux
@@ -19613,6 +19639,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Peu de muscle, créatinine basse : que penser du DFG calculé ?
 ~ Sarcopénie : dans quel sens la formule se trompe-t-elle ?
 - Égal à zéro / Réservé à l’homme / Doublé par l’âge
+~ 88 ans, 41 kg, créatinine à 60 : comment est faussé le DFG ?
 
 @ r61-hern-d3-crur1
 = Hernie de l’aine sous la ligne de Malgaigne, femme âgée : type ? ⇒ Hernie crurale
@@ -19625,12 +19652,14 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Que sait-on de la PAF : gène et polypes ?
 ~ PAF : quel gène, quelle présentation colique ?
 - STK11, taches des lèvres / TP53, sarcomes / CDH1, cancer gastrique diffus
+~ Colon tapissé de polypes à 18 ans : quel gène, combien d’adénomes ?
 
 @ r61-dgk-y2-st1
 = Syndrome tumoral : définition ? ⇒ Effets physiques de la masse
 ~ Que désigne le syndrome tumoral ?
 ~ Douleur ou compression par la masse : quel terme regroupe ces signes ?
 - Effets indésirables du traitement / Prédisposition familiale au cancer / Métastases à distance
+~ Boule, gêne ou obstruction : comment définir le syndrome tumoral ?
 
 @ r61-mici-q3-col1
 = Poussée grave de rectocolite hémorragique : complication à rechercher à l’imagerie ? ⇒ Colectasie
@@ -20582,26 +20611,31 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Signes évocateurs d’une hépatopathie chronique devant une splénomégalie ? ⇒ Angiomes stellaires ; Circulation veineuse collatérale ; Ascite ; Érythrose palmaire
 ~ Grosse rate : quels signes orientent vers le foie ?
 ~ Splénomégalie : quels stigmates d’hépatopathie chercher ?
+~ Rate à 16 cm, plaquettes basses : que chercher sur la peau et l’abdomen ?
 
 @ r61-crea-l3-dos1
 = Situations où doser la créatininémie ? ⇒ Diabète ou HTA ; Antécédent familial de maladie rénale ; Traitement à élimination rénale
 ~ Créatinine : dans quels cas la demander ?
 ~ Quels patients ont besoin d’un contrôle de la fonction rénale ?
+~ Consultation de médecine générale : chez qui vérifier le rein ?
 
 @ r61-crea-o3-dos1
 = Situations justifiant un dosage de la créatininémie ? ⇒ Diabète ; Introduction d’un IEC ; Avant scanner injecté chez un sujet à risque ; Traitement par aminoside
 ~ Quand un dosage de créatinine est-il justifié ?
 ~ Créatininémie : quelles raisons de la prescrire ?
+~ Prescrire une créatinine : pour quel examen, quel médicament, quel malade ?
 
 @ r61-crea-r3-med1
 = Créatininémie : médicaments justifiant une surveillance ? ⇒ Aminosides ; Metformine ; IEC ou ARA2 ; Lithium
 ~ Quels médicaments obligent à surveiller le rein ?
 ~ Traitements néphrotoxiques ou éliminés par le rein : lesquels surveiller ?
+~ Ordonnance de dix lignes, 80 ans : quelles molécules imposent de contrôler le rein ?
 
 @ r61-crea-z2-dos1
 = Situations justifiant un dosage de créatininémie ? ⇒ État de choc ; Infection par le VIH ; Traitement par lithium
 ~ Fonction rénale : quelles occasions de la mesurer ?
 ~ Devant quoi prescrire une créatinine ?
+~ Marbrures, sérologie positive ou bipolarité : pourquoi vérifier le rein ?
 
 @ r61-hern-d3-etr1
 = Hernie étranglée : signes ? ⇒ Irréductible ; Non impulsive à la toux ; Douloureuse
@@ -20612,11 +20646,13 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Bilan d’une hématurie macroscopique sans caillots chez un fumeur ? ⇒ ECBU ; Uroscanner ; Cystoscopie ; Cytologie urinaire
 ~ Fumeur aux urines rouges : quels examens ?
 ~ Sang visible dans les urines d’un tabagique : quel bilan ?
+~ 62 ans, 40 paquets-années, urines rouges sans douleur : que prescrire ?
 
 @ r61-hemu-i3-bil1
 = Hématurie macroscopique d’origine urologique : bilan ? ⇒ Scanner avec temps excréteur ; Cystoscopie ; Cytologie urinaire
 ~ Hématurie visible d’allure urologique : que demander ?
 ~ Urines sanglantes avec suspicion de cause urologique : quels examens ?
+~ Urines rouges, ni protéinurie ni cylindre : quel bilan ?
 
 @ lot-285-05
 = Quels sont les mécanismes de diarrhée chronique ? ⇒ Motrice ; Osmotique ; Malabsorption ; Sécrétoire ; Lésionnelle
@@ -21989,21 +22025,25 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Associez chaque manifestation à son mécanisme tumoral. ⇒ Ictère → compression de la voie biliaire
 ~ Cancer : comment s’explique chaque signe ?
 ~ Relie chaque symptôme tumoral à son mécanisme.
+~ Jaunisse, visage bouffi : par quel mécanisme le cancer agit-il ?
 
 @ r61-cgen-e3-gen1
 = Altération moléculaire et thérapie ciblée : appariez. ⇒ Appariement
 ~ Oncologie : quel traitement ciblé pour quelle altération ?
 ~ Relie chaque anomalie moléculaire à son médicament.
+~ HER2, BRAF, BCR-ABL : quel médicament ciblé pour chacun ?
 
 @ r61-dgk-e3-tum1
 = Compression tumorale et manifestation : appariez. ⇒ Appariement
 ~ Tumeur qui comprime : quel signe pour chaque structure ?
 ~ Relie chaque organe comprimé à sa conséquence.
+~ Voix cassée, visage gonflé : quelle structure la tumeur écrase-t-elle ?
 
 @ r61-hemu-n3-exa1
 = Associer chaque situation d’hématurie à l’examen adapté ⇒ Appariement
 ~ Hématurie : quel examen dans chaque situation ?
 ~ Sang dans les urines : relie chaque contexte à son examen.
+~ Voir le rein, la vessie ou les cellules : quel examen d’hématurie ?
 
 @ r61-nvas-d3-dfm1
 = Cause de sténose artérielle rénale et terrain : appariez. ⇒ Appariement
@@ -22847,6 +22887,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Médecine complémentaire ou alternative ? ⇒ Complémentaire : associée aux traitements ; alternative : les remplace
 ~ Cancer : pratique complémentaire ou alternative ?
 ~ Le recours est-il complémentaire ou alternatif au traitement ?
+~ Hypnose, acupuncture, jeûne : à côté du traitement ou à sa place ?
 
 @ r61-agra-postchimio-vs
 = Agranulocytose post-chimiothérapie ou médicamenteuse accidentelle ? ⇒ Chimiothérapie : attendue, prévisible ; accidentelle : imprévisible, médicament contre-indiqué
@@ -28395,6 +28436,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel facteur évitable dépasse l’alcool et l’alimentation dans les cancers français ?
 ~ Plan cancer, une seule action possible : contre quel facteur ?
 - Pollution de l’air / Radon / Infections
+~ Poumon, vessie, larynx : quel facteur commun tue le plus par cancer ?
 
 @ r61-v71-290-24
 = Tabac 20 %, alcool 8 %, et le manque d’exercice : quelle part des cancers ? ⇒ ≈ 1 %
@@ -28413,6 +28455,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel danger menace un malade dont le foie ne fabrique plus de facteurs ?
 ~ Ecchymoses spontanées, gingivorragies, astérixis : quelle complication guetter ?
 - Perforations / Fractures / Escarres
+~ Foie défaillant, facteurs effondrés : quel accident redouter après une ponction ?
 
 @ r61-v71-278-58
 = Astérixis lors d’une hépatite grave : que mesurer immédiatement au doigt ? ⇒ Glycémie capillaire
@@ -28443,6 +28486,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel soluté compense l’arrêt de la néoglucogenèse ?
 ~ TP à 12 %, dextro à 0,45 g/L deux fois : que brancher en continu ?
 - Chlorure de sodium à 3 % / Bicarbonate / Ringer lactate
+~ Hépatite fulminante, malaises à répétition : que perfuser en continu ?
 
 @ r61-v71-278-63
 = TP à 18 % sans hémorragie : pourquoi s’abstenir de PFC ? ⇒ Il masque l’évolution du TP
@@ -28455,6 +28499,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quelle molécule produite par la flore intestinale cible le lactulose ?
 ~ Cirrhotique constipé et confus : quel déchet azoté n’est plus épuré ?
 - Acide urique / Porphyrine / Créatine
+~ Le lactulose améliore sa conscience : quelle substance fait-il baisser ?
 
 @ r61-v71-278-65
 = Agitation d’un patient à TP effondré : quelle classe éviter pour surveiller sa conscience ? ⇒ Benzodiazépine
@@ -28503,6 +28548,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel traitement rend la bilirubine éliminable sans le foie ?
 ~ 38 SA, J2, jaune jusqu’aux genoux, 280 µmol/L : quel traitement ?
 - Albumine orale / Vitamine K / Corticoïde
+~ Ictère du nouveau-né, courbe franchie ce matin : quel traitement débuter ?
 
 @ r61-v71-278-69
 = Fraction non liée à l’albumine : comment abîme-t-elle le système nerveux du nouveau-né ? ⇒ Bilirubine libre dans les noyaux gris
@@ -28521,24 +28567,28 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quelle maladie impose l’opération de Kasai ?
 ~ Un mois, bilirubine conjuguée élevée, couches couleur mastic : quelle maladie ?
 - Galactosémie / Mucoviscidose / Hépatite B
+~ Selles décolorées à trois semaines de vie : quel diagnostic chirurgical évoquer ?
 
 @ r61-v71-278-72
 = Nourrisson de 4 jours, très jaune : quelle attitude de l’enfant doit inquiéter ? ⇒ Somnolence et refus de téter
 ~ Quels signes d’un nouveau-né ictérique font partir aux urgences ?
 ~ J5, jaune jusqu’aux pieds, il dort sans se réveiller pour manger : que retenir ?
 - Hoquet et régurgitations / Éternuements et peau sèche / Gaz et sursauts
+~ Bébé jaune de 5 jours, retour à domicile : quels signes faire surveiller aux parents ?
 
 @ r61-v71-278-73
 = Jaune dès la dixième heure : quel mécanisme pathologique ? ⇒ Hémolyse
 ~ Quel mécanisme rend un ictère visible le jour même de la naissance ?
 ~ Mère O, bébé A, jaune à H12 : quel mécanisme ?
 - Cholestase / Infection urinaire / Hématome résorbé
+~ Mère rhésus négatif, nouveau-né jaune à six heures : que se passe-t-il ?
 
 @ r61-v71-278-74
 = Sous la lampe bleue : que porte toujours le bébé ? ⇒ Lunettes opaques
 ~ Quel accessoire préserve la rétine pendant le traitement d’un ictère ?
 ~ Vous installez un nouveau-né nu sous une rampe lumineuse : que vérifier en premier ?
 - Casque antibruit / Chaussons / Masque à oxygène
+~ Tunnel de lumière bleue : quelle protection poser avant d’allumer ?
 
 @ r61-v71-278-75
 = Nouveau-né jaune dont tête et talons se rapprochent en arrière : quel signe ? ⇒ Opisthotonos
@@ -28599,3 +28649,4 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quelle préparation permet de bien voir les calculs vésiculaires ?
 ~ Vésicule contractée à l’échographie, il sort du petit déjeuner : quelle consigne oubliée ?
 - Après un litre d’eau gazeuse / Sous anesthésie / Après un lavement
+~ Échographie des voies biliaires : comment se présenter à l’examen ?

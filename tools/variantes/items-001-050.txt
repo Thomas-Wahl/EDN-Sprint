@@ -521,6 +521,7 @@ x Les gants dispensent de se frotter les mains ⇄ On se frotte les mains après
 = Précautions complémentaires contact pour Clostridioides difficile : mesures associées ? ⇒ Chambre individuelle ou regroupement des porteurs ; Lavage des mains au savon avant friction ; Limitation des déplacements du patient ; Désinfection sporicide de l’environnement
 ~ C. difficile dans une chambre : comment protéger les voisins ?
 ~ Diarrhée à C. difficile : quelles précautions dans le service ?
+~ Toxine B positive en gériatrie : que mettre en place autour du malade ?
 
 @ r61-qs-w-compl
 = Diarrhée à Clostridioides difficile : hygiène des mains spécifique ? ⇒ Lavage au savon puis friction
@@ -2481,6 +2482,7 @@ x Une victime qui reste est consentante ⇄ Rester ne veut pas dire accepter
 ~ Excision : que dit la loi, que faire ? Vrai ou faux ?
 ~ Mutilation sexuelle féminine : que sais-tu ?
 + Un risque pour une mineure se signale ⇄ Un risque pour une mineure relève du secret
+~ Fillette partant en vacances dans un pays à risque d’excision : vrai ou faux ?
 
 @ r61-vio-ov4-att1
 = Énervement après {3-5} heures d’attente aux urgences sans nouvelles : mesure préventive ? ⇒ Informer régulièrement du délai
@@ -3254,6 +3256,7 @@ x Une ancienne relation consentie vaut accord ⇄ Chaque rapport demande un acco
 ~ Exposition au VIH : jusqu’à quand débuter le traitement préventif ?
 ~ Rapport à risque de VIH : quel délai limite pour le TPE ?
 - 5 jours / 12 heures
+~ Viol survenu avant-hier, auteur séropositif : jusqu’à quand proposer le TPE ?
 
 @ r61-vsx-prelev
 = Vrai ou faux sur les prélèvements après agression sexuelle ⇒ Idéalement avant toute toilette, dans les 72 h
@@ -3372,6 +3375,7 @@ x Se laver avant l’examen facilite les prélèvements ⇄ Mieux vaut ne pas se
 = Éléments du suivi après une agression sexuelle ? ⇒ Sérologies de contrôle ; Test de grossesse ; Suivi psychologique ; Orientation vers une association d’aide
 ~ Agression sexuelle : que prévoir dans les semaines suivantes ?
 ~ Revoir une victime d’agression sexuelle : que contrôler ?
+~ Trois semaines après un viol : que vérifier en consultation ?
 
 @ r61-vsx-v-signal
 = Signalement au procureur de violences : vrai ou faux ? ⇒ Possible sans accord pour un mineur ou une personne vulnérable
@@ -3570,6 +3574,7 @@ x Le certificat qualifie les faits de viol ⇄ Le certificat décrit sans qualif
 ~ EEG de mort encéphalique : quel délai entre les deux tracés ?
 ~ Mort encéphalique : combien de temps sépare les deux EEG ?
 - 12 heures / 2 heures
+~ Premier EEG nul ce matin : quand refaire le second ?
 
 @ r61-cert-b3-sig1
 = Violences conjugales et levée du secret : vrai ou faux ? ⇒ Vrai/Faux
@@ -3633,6 +3638,7 @@ x Un certificat peut être antidaté ⇄ Un certificat n’est jamais antidaté
 ~ Mort du cerveau chez un ventilé : comment la constater ?
 ~ Constat légal de mort cérébrale : que sais-tu ?
 + L’hypothermie est écartée avant l’examen ⇄ L’hypothermie facilite le diagnostic
+~ Coma profond, réflexes du tronc abolis, donneur possible : vrai ou faux ?
 
 @ r61-cert-g3-oml1
 = Obstacle médico-légal coché : actes alors suspendus ? ⇒ Soins de conservation ; Crémation ; Prélèvements d’organes sans accord du procureur
@@ -3744,6 +3750,7 @@ x La grossesse protège des coups ⇄ La grossesse est une période à risque
 = Cycle de la violence conjugale : ordonnez les phases. ⇒ Montée de la tension
 ~ Violence dans le couple : quelle phase d’abord, laquelle à la fin ?
 ~ Range les phases du cycle de la violence.
+~ Il s’excuse, promet, puis tout recommence : comment s’enchaînent ces épisodes ?
 
 @ r61-cert-o-les1
 = Lésion : mécanisme évoqué ? ⇒ Appariement
@@ -3787,6 +3794,7 @@ x La grossesse protège des coups ⇄ La grossesse est une période à risque
 ~ Mort cérébrale : quels examens ? Vrai ou faux ?
 ~ Prouver la mort encéphalique : que sais-tu ?
 + Les réflexes du tronc cérébral sont abolis ⇄ Les réflexes du tronc cérébral persistent
+~ Avant un prélèvement d’organes, prouver le décès : vrai ou faux ?
 
 @ r61-cert-s3-vio1
 = Violences conjugales : comportement du conjoint évocateur en consultation ? ⇒ Refuse de la laisser seule
@@ -4010,6 +4018,7 @@ x Mieux vaut interroger la femme devant son conjoint ⇄ La femme se reçoit seu
 ~ Interdire à sa conjointe de voir ses proches : quelle étape de l’emprise ?
 ~ Quel procédé prive la victime de tout soutien extérieur ?
 - Inversion de la faute / Menace de suicide / Chantage affectif
+~ Téléphone surveillé, amis éloignés, famille interdite : quelle stratégie de l’agresseur ?
 
 @ r61-v70-013-13
 = Conjoint violent détenteur d’une arme à feu : quel risque augmente ? ⇒ Homicide
@@ -4860,6 +4869,7 @@ x Un oncle peut signer seul ⇄ Il faut un titulaire de l’autorité parentale
 ~ ALD : qui fait quoi, et que paie le patient ?
 ~ Affection de longue durée : que sais-tu de la prise en charge ?
 + Accord du médecin-conseil nécessaire ⇄ Accord du médecin-conseil inutile
+~ ALD d’un diabétique, demande de « 100 % » : vrai ou faux ?
 
 @ r61-secu-o-ps1
 = Protection sociale : notion ? ⇒ Appariement
@@ -6263,6 +6273,7 @@ x Une échographie normale exclut toute malformation ⇄ Une échographie normal
 = Fièvre pendant la grossesse : bilan initial ? ⇒ Hémocultures ; ECBU ; Bilan hépatique ; Échographie obstétricale
 ~ Femme enceinte fébrile : quels examens d’emblée ?
 ~ Fièvre et grossesse : que prescrire en première intention ?
+~ Enceinte de 28 SA, 38,8 °C : que demander aux urgences ?
 
 @ r61-cg-n2-hpp2
 = Situation et cause d’hémorragie du post-partum : appariez. ⇒ Appariement
@@ -8899,6 +8910,7 @@ x Une manipulatrice radio est licenciée ⇄ Une manipulatrice radio change de p
 = Examen du nouveau-né : anomalies dépistées cliniquement ? ⇒ Fente palatine ; Cryptorchidie ; Cataracte congénitale
 ~ Quelles malformations trouve-t-on en examinant un nouveau-né ?
 ~ Du palais aux bourses : que dépiste l’examen à la naissance ?
+~ Premier examen en maternité, bouche, yeux, bourses : que cherche-t-on ?
 
 @ r61-nn-c-ris1
 = Nouveau-né : perte de poids imposant une évaluation de l’alimentation ? ⇒ Plus de 10 %
@@ -9691,6 +9703,7 @@ x La prise en charge est réservée au chirurgien seul ⇄ La prise en charge es
 = Contre-indications de l’allaitement maternel en France ? ⇒ VIH maternel à charge virale détectable ; Galactosémie de l’enfant
 ~ Quand l’allaitement au sein est-il déconseillé en France ?
 ~ Sein interdit : quelles situations ?
+~ Quelles mères ou quels bébés doivent renoncer au lait maternel ?
 
 @ r61-allm-i-cpl1
 = Complications de l’allaitement : facteurs favorisants ? ⇒ Mauvaise mise au sein ; Tétées limitées en durée ; Soutien-gorge serré ; Frein de langue court
@@ -9720,11 +9733,13 @@ x La prise en charge est réservée au chirurgien seul ⇄ La prise en charge es
 ~ OMS : que doit boire un bébé jusqu’à 6 mois ?
 ~ Quel aliment suffit seul les six premiers mois ?
 - Lait de vache dilué / Eau et jus de fruits
+~ Ni eau, ni jus avant six mois : quel mode d’alimentation l’OMS défend-elle ?
 
 @ r61-allm-p-pra1
 = Allaitement : signes d’une bonne prise du sein ? ⇒ Enfant face à la mère ; Menton contre le sein ; Bouche grande ouverte
 ~ À quoi reconnaît-on un bébé bien installé au sein ?
 ~ Mise au sein correcte : quels signes observer ?
+~ Crevasses à J3 : quels points de la position du bébé vérifier ?
 
 @ r61-allm-p-pra2
 = Signes d’un allaitement efficace : vrai ou faux ? ⇒ Vrai/Faux
@@ -11374,12 +11389,14 @@ x Le mari doit donner son accord ⇄ La femme décide seule
 ~ Dans quel cas explorer une infertilité dès la première visite ?
 ~ Désir d’enfant : quel passé fait débuter le bilan sans attendre ?
 - Prise de poids de 2 kg / Rhumes répétés
+~ Six mois d’essais seulement : quel épisode ancien justifie d’explorer déjà ?
 
 @ r61-ifer-p-inf2
 = Infertilité du couple : vrai ou faux ? ⇒ Vrai/Faux
 ~ Couple qui n’arrive pas à concevoir : que sais-tu ?
 ~ Infertilité : définition et bilan, vrai ou faux ?
 + Les deux partenaires sont explorés ensemble ⇄ La femme est explorée avant son partenaire
+~ Un an d’essais sans grossesse, l’infertilité : vrai ou faux ?
 
 @ r61-ifer-r-hom1
 = Associer présentation et cause d’infertilité masculine ⇒ Associer
@@ -13259,12 +13276,14 @@ x Le souhait des parents suffit pour tester l’enfant ⇄ Le souhait des parent
 ~ Un enfant trisomique : quel risque pour les suivants ? Vrai ou faux ?
 ~ Après un premier enfant atteint de trisomie 21 : que sais-tu ?
 + Trisomie libre : récidive voisine de 1 % ⇄ Trisomie libre : récidive voisine de 25 %
+~ Couple qui redoute une récidive après un premier enfant trisomique : vrai ou faux ?
 
 @ r61-t21-c-cg2
 = Translocation robertsonienne : définition ? ⇒ Fusion de deux acrocentriques
 ~ Que se passe-t-il dans une translocation robertsonienne ?
 ~ Chromosomes 14 et 21 collés : quel mécanisme ?
 - Cassure d’un chromosome sexuel / Triple copie du génome entier
+~ Caryotype à 45 chromosomes chez une mère en bonne santé : quel remaniement ?
 
 @ r61-t21-c-fx1
 = Nombre de répétitions CGG et statut : appariez. ⇒ Appariement
@@ -14720,6 +14739,7 @@ x Le garçon atteint a un petit volume testiculaire ⇄ Le garçon atteint a de 
 = Associe chaque bilan à son âge et à son acteur ⇒ 6 ans : bilan par le médecin scolaire
 ~ Santé scolaire : qui examine l’enfant à quel âge ?
 ~ Relie chaque bilan de santé à son âge et à son acteur.
+~ De la maternelle au collège : quel bilan, et par qui ?
 
 @ r61-suiv-c-mor1
 = Décès avant 1 an : période et causes, vrai ou faux ? ⇒ Vrai/Faux
@@ -14856,6 +14876,7 @@ x Le garçon atteint a un petit volume testiculaire ⇄ Le garçon atteint a de 
 ~ Carnet de santé : que sais-tu ?
 ~ À quoi sert le carnet de santé ? Tri du vrai et du faux.
 + Il est remis à la naissance ⇄ Il est remis à l’entrée à l’école
+~ L’école réclame le carnet de santé : vrai ou faux ?
 
 @ r61-suiv-i-lch1
 = Luxation congénitale de hanche : signes selon l’âge ? ⇒ Ortolani positif à la naissance ; Limitation de l’abduction ; Inégalité de longueur ; Boiterie à la marche
@@ -15011,6 +15032,7 @@ x Le garçon atteint a un petit volume testiculaire ⇄ Le garçon atteint a de 
 ~ Médecine à l’école : que sais-tu ?
 ~ Équipe médicale scolaire, missions et limites : vrai ou faux ?
 + Elle dépiste les troubles des apprentissages ⇄ Elle remplace le médecin traitant
+~ Myopie repérée en classe, la médecine scolaire : vrai ou faux ?
 
 @ r61-suiv-u2-car1
 = Prévention de la carie chez l’enfant : mesures recommandées ? ⇒ Brossage biquotidien au dentifrice fluoré ; Limiter le grignotage et les boissons sucrées ; Examens bucco-dentaires gratuits (M’T dents) ; Dose de fluor adaptée à l’âge
@@ -16226,6 +16248,7 @@ x La vitamine C se donne chaque jour en gouttes ⇄ Seules les vitamines K et D 
 = Arguments en faveur d’une orchi-épididymite ? ⇒ Fièvre ; Épididyme augmenté de volume ; Contexte d’infection urinaire ; Début progressif
 ~ Bourse douloureuse : qu’est-ce qui fait penser à une infection ?
 ~ À quoi reconnaître une orchi-épididymite ?
+~ Homme de 25 ans, bourse rouge et chaude : quels éléments plaident contre une torsion ?
 
 @ r61-scrot-s2-phi1
 = Associer chaque situation préputiale à sa description. ⇒ Appariement
@@ -16258,6 +16281,7 @@ x La vitamine C se donne chaque jour en gouttes ⇄ Seules les vitamines K et D 
 ~ Point bleuté en haut de la bourse : qu’est-ce qui s’est tordu ?
 ~ Petit garçon, douleur modérée d’un point du testicule : quel diagnostic ?
 - Hydrocèle infectée / Purpura rhumatoïde
+~ 9 ans, tache bleutée sous le scrotum : quel reliquat s’est tordu ?
 
 @ r61-scrot-torsion-imagerie
 = Échographie-doppler et suspicion de torsion : vrai ou faux ? ⇒ Ne doit jamais retarder la chirurgie ; un doppler normal n’élimine pas une torsion
@@ -17587,6 +17611,7 @@ x Un cliché thoracique dépasse le seuil malformatif ⇄ Un cliché thoracique 
 ~ Transparence des experts de santé : vrai ou faux ?
 + La déclaration est mise à jour ⇄ La déclaration est faite une fois pour toutes
 + Un lien d’intérêts diffère d’un conflit d’intérêts ⇄ Un lien d’intérêts interdit toute expertise
+~ Expert siégeant à la commission des médicaments : vrai ou faux ?
 
 @ r61-rfoet-k3-tab1
 = Tabac pendant la grossesse : vrai ou faux ? ⇒ Vrai/Faux
@@ -17594,6 +17619,7 @@ x Un cliché thoracique dépasse le seuil malformatif ⇄ Un cliché thoracique 
 ~ Cigarette et fœtus : vrai ou faux ?
 + Le poids de naissance diminue ⇄ Le poids de naissance augmente
 + Un substitut nicotinique est possible ⇄ La varénicline est le premier choix
+~ Enceinte, « je suis passée à cinq cigarettes » : vrai ou faux ?
 
 @ r61-ctr-p3-exa1
 = Première consultation de contraception : examens des seins et gynécologique, vrai ou faux ? ⇒ Vrai/Faux
@@ -17601,6 +17627,7 @@ x Un cliché thoracique dépasse le seuil malformatif ⇄ Un cliché thoracique 
 ~ Prescrire une contraception sans examen gynécologique : vrai ou faux ?
 x Un frottis est requis à 17 ans ⇄ Le dépistage du col débute à 25 ans
 x Les antécédents thromboemboliques familiaux sont secondaires ⇄ Les antécédents thromboemboliques familiaux sont recherchés
+~ À 16 ans, elle redoute l’examen avant sa pilule : vrai ou faux ?
 
 @ r61-secp-a-par1
 = Médecin traitant et parcours coordonné : vrai ou faux ? ⇒ Évaluer
@@ -19416,36 +19443,42 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ À quel âge une radio du bassin devient-elle lisible chez le bébé ?
 ~ Hanche du nourrisson : quand la radiographie remplace-t-elle l’échographie ?
 - À 15 jours / Après 2 ans / Avant la fin du 1er mois
+~ Hanches douteuses, noyaux fémoraux bientôt ossifiés : dès quel âge radiographier ?
 
 @ r61-ctr-b3-bil1
 = Œstroprogestatif sans facteur de risque : quand faire le bilan glucido-lipidique ? ⇒ Dans les 3 à 6 mois
 ~ Première pilule combinée : à quel moment doser glycémie et lipides ?
 ~ Jeune femme saine sous pilule : quand prescrire le bilan ?
 - Dans les 8 jours / Tous les mois / Après 10 ans d’utilisation
+~ Pilule débutée à 19 ans sans antécédent : à quelle échéance la prise de sang ?
 
 @ r61-ctr-g3-ex1
 = Migraine avec aura : contraception hormonale contre-indiquée ? ⇒ Œstroprogestatif
 ~ Aura migraineuse : quel contraceptif est interdit ?
 ~ Patiente migraineuse avec aura : quelle contraception éviter ?
 - DIU au cuivre / Préservatif / Pilule au lévonorgestrel seul
+~ Scotomes scintillants avant chaque migraine : quelle classe de contraceptif refuser ?
 
 @ r61-algp-c-cli3
 = Femme en âge de procréer, douleur pelvienne aiguë : premier examen ? ⇒ hCG
 ~ Mal au bas-ventre chez une femme jeune : que doser en premier ?
 ~ Douleur pelvienne brutale à 28 ans : quel test avant tout ?
 - Prolactine / FSH / Frottis cervical
+~ Contraception ou non, douleur pelvienne brutale : quel dosage systématique ?
 
 @ r61-algp-q3-tor1
 = Suspicion clinique de torsion d’annexe : conduite ? ⇒ Cœlioscopie en urgence
 ~ Annexe probablement tordue : que faire ?
 ~ Douleur pelvienne brutale évoquant une torsion : quelle suite ?
 - Hystéroscopie / Pilule et contrôle à 3 mois / Ponction du Douglas
+~ Ovaire douloureux et vomissements, kyste de 7 cm connu : que faire sans attendre ?
 
 @ r61-valp-a-act1
 = Démocratie sanitaire : loi fondatrice ? ⇒ Loi du 4 mars 2002
 ~ Quelle loi a posé la démocratie sanitaire ?
 ~ Usagers représentés dans les hôpitaux : depuis quelle loi ?
 - Loi Touraine de 2016 / Loi HPST de 2009 / Loi Evin de 1991
+~ Personne de confiance, accès direct au dossier : quel texte fondateur ?
 
 @ r61-qs-x2-pdca2
 = Roue de Deming : modèle de quoi ? ⇒ Amélioration continue de la qualité
@@ -20385,41 +20418,49 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Mesures de prévention des pneumopathies sous ventilation ? ⇒ Tête surélevée à 30-45° ; Ventilation non invasive si possible ; Sédation minimale
 ~ Patient intubé : comment éviter une pneumonie ?
 ~ Ventilation mécanique : quelles mesures réduisent les pneumopathies ?
+~ Intubé depuis hier soir : que vérifier au lit pour épargner ses poumons ?
 
 @ r61-qs-y2-pav1
 = Prévention des pneumopathies acquises sous ventilation mécanique ? ⇒ Tête du lit à 30-45° ; Pression du ballonnet contrôlée ; Pause de sédation quotidienne
 ~ PAVM : quels moyens de prévention ?
 ~ Réanimation : que faire pour protéger les poumons d’un ventilé ?
+~ Dixième jour de respirateur, sans fièvre : quelles mesures maintenir chaque jour ?
 
 @ r61-rfoet-x2-tab1
 = Conséquences du tabagisme pendant la grossesse ? ⇒ Retard de croissance intra-utérin ; Placenta praevia ; Rupture prématurée des membranes
 ~ Tabac chez la femme enceinte : que craindre ?
 ~ Quels effets a le tabac sur la grossesse et l’enfant ?
+~ Enceinte de trois mois, un paquet par jour : quelles complications lui annoncer ?
 
 @ r61-ctr-cs
 = Éléments indispensables avant de prescrire une contraception hormonale ? ⇒ Antécédents familiaux de thrombose ; Tabagisme ; Pression artérielle ; Type de migraine
 ~ Première contraception hormonale : que vérifier avant ?
 ~ Avant une pilule : quels temps de consultation obligatoires ?
+~ À 17 ans, première demande de pilule : que faut-il aborder et mesurer ?
 
 @ r61-ctr-m3-exa1
 = Avant une contraception œstroprogestative : éléments à rechercher ? ⇒ Antécédent familial thromboembolique ; Tension artérielle ; Migraine avec aura
 ~ Pilule combinée demandée : quels antécédents et mesures ?
 ~ Œstroprogestatif : que chercher pour écarter une contre-indication ?
+~ Elle veut une pilule combinée : que demander et mesurer avant l’ordonnance ?
 
 @ r61-algp-f3-gro1
 = Douleur pelvienne aiguë, hCG positives : signes de GEU rompue ? ⇒ Scapulalgie ; Tachycardie ; Cri du Douglas
 ~ GEU : quels signes annoncent la rupture ?
 ~ Test de grossesse positif et ventre douloureux : quelles alertes ?
+~ Six semaines de retard de règles, malaise et ventre dur : quels signes de rupture ?
 
 @ r61-algp-l3-ex1
 = Douleur pelvienne aiguë : éléments d’orientation exacts ? ⇒ Masse latéro-utérine douloureuse : torsion ; Douleur à la mobilisation utérine : infection ; hCG positifs : grossesse extra-utérine
 ~ Bas-ventre douloureux chez une femme : quelles associations sont justes ?
 ~ Douleur pelvienne brutale : quels indices mènent au bon diagnostic ?
+~ Fièvre, retard de règles ou vomissements : quelles orientations pelviennes sont exactes ?
 
 @ lot-005-11
 = Conditions d’indemnisation d’un aléa thérapeutique par l’ONIAM ? ⇒ Absence de faute ; Conséquences anormales au regard de l’évolution prévisible ; Seuil de gravité atteint ; Saisine possible de la CCI
 ~ Accident médical sans faute : quand l’ONIAM paie-t-il ?
 ~ Aléa thérapeutique : quelles conditions pour être indemnisé ?
+~ Paralysie après une chirurgie bien menée : quelles conditions pour être indemnisé ?
 
 @ r61-tlms-d3-actes1
 = Télémédecine (CSP) : actes réglementaires ? ⇒ Télésurveillance ; Téléassistance ; Régulation médicale
@@ -21510,6 +21551,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Hauteur utérine et cause à rechercher : appariez. ⇒ Appariement
 ~ Hauteur utérine anormale : à quoi penser ?
 ~ Utérus trop grand ou trop petit : quelle cause ?
+~ Mètre ruban sur un ventre de 30 SA : que suggère chaque écart ?
 
 @ r61-qs-c3-asep1
 = Opération d’hygiène et support : appariez. ⇒ Appariement
@@ -21706,6 +21748,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Vrai ou faux sur les acteurs de santé et leurs interactions ? ⇒ Le patient est un acteur de sa santé
 ~ Qui influence la santé ? Vrai ou faux ?
 ~ Soignants, patients, institutions : quels liens ? Vrai ou faux ?
+~ Hôpital, usagers, ville : que sais-tu des acteurs de santé ? Vrai ou faux ?
 
 @ lot-006-07
 = Vrai ou faux sur la revue de morbi-mortalité ? ⇒ Analyse collective, systémique et non punitive
@@ -22130,11 +22173,13 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Principe de sécurité sanitaire et traduction : appariez. ⇒ Appariement
 ~ Agences sanitaires : que veut dire chaque principe ?
 ~ Relie chaque principe de sécurité sanitaire à son application.
+~ Précaution, transparence, indépendance : comment une agence les applique-t-elle ?
 
 @ r61-algp-o3-cli1
 = Associer chaque élément clinique de douleur pelvienne aiguë à son orientation ⇒ Appariement
 ~ Douleur pelvienne aiguë : vers quoi oriente chaque signe ?
 ~ Relie chaque signe pelvien à la cause évoquée.
+~ Aux urgences gynécologiques : quel diagnostic derrière chaque signe pelvien ?
 
 @ r61-tlms-j3-def1
 = Associer chaque acte de télémédecine à sa définition ⇒ Appariement
@@ -26136,6 +26181,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quel est le nombre légal de visites prénatales ?
 ~ Première grossesse, demande combien de fois elle viendra : quel nombre ?
 - 1 / 3 / 20
+~ Suivi d’une grossesse simple : combien de rendez-vous prénatals obligatoires ?
 
 @ r61-v71-023-13
 = Quelle cause fœtale explique une hauteur utérine insuffisante ? ⇒ Retard de croissance
@@ -26903,6 +26949,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Fœtus sous le 10e percentile : quelle anomalie ?
 ~ 30 SA, hauteur utérine à 24 cm, fumeuse : quelle anomalie du fœtus chercher ?
 - Grossesse gémellaire / Présentation du siège / Hydrocéphalie
+~ Le ventre pousse trop lentement au 3e trimestre : quelle anomalie fœtale confirmer ?
 
 @ r61-v71-011-01
 = Dentiste qui écarte les patients à la C2S : comment nommer ce comportement ? ⇒ Refus de soins discriminatoire
@@ -27342,6 +27389,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quel créneau évite les faux positifs de TSH sur papier buvard ?
 ~ Bébé né lundi matin : quand la sage-femme pique-t-elle le talon ?
 - À la 6e heure / À 7 jours / À 1 mois
+~ Accouchée samedi à midi : quel créneau pour le dépistage sur buvard ?
 
 @ r61-v71-032-16
 = Bloc en 21-hydroxylase : quel stéroïde mesure-t-on sur le buvard ? ⇒ 17-OH-progestérone
@@ -27408,6 +27456,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quel délai laisse neuf chances sur dix de sauver la gonade ?
 ~ Garçon de 14 ans réveillé à 5 heures par la douleur : combien de temps a-t-on ?
 - 12 heures / 36 heures / 72 heures
+~ Testicule ascensionné, douleur brutale : de combien de temps dispose le chirurgien ?
 
 @ r61-v71-050-13
 = Périnée noirâtre et crépitant, choc débutant : quel couple thérapeutique ? ⇒ Débridement chirurgical et antibiotiques
@@ -27432,18 +27481,21 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quelle précaution garde une chance de paternité après section des déférents ?
 ~ Deux enfants, il signe la demande de vasectomie : que lui proposer au CECOS ?
 - Don d’ovocytes / Varicocélectomie / Congélation d’embryon
+~ Vasectomie demandée à 30 ans : que proposer au cas où il changerait d’avis ?
 
 @ r61-v71-050-16
 = Bourse pleine de liquide chez un homme de 30 ans : quel examen vérifie la gonade ? ⇒ Échographie scrotale
 ~ Quel examen simple dépiste un cancer caché derrière un épanchement vaginal ?
 ~ Bourse droite gonflée depuis un mois, palpation impossible : que demander ?
 - Cavernographie / Cystoscopie / Scintigraphie rénale
+~ Bourse tendue, gonade impalpable : quelle imagerie demander ?
 
 @ r61-v71-050-17
 = Grosse bourse indolore : quelle manœuvre distingue liquide et masse pleine ? ⇒ Transillumination
 ~ Quelle manœuvre utilise une lampe de poche derrière la bourse ?
 ~ Nourrisson à la bourse tendue et bleutée, lampe en main : quelle manœuvre ?
 - Manœuvre de Valsalva / Pincement cutané / Toucher rectal
+~ Bourse gonflée : quel test simple se fait dans le noir ?
 
 @ r61-v71-036-08
 = Majeure protégée, projet de ligature des trompes : quelle autorisation obtenir ? ⇒ Décision du juge des tutelles
@@ -27480,6 +27532,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quelle infraction commet un praticien qui écarte les patients selon leur couverture ?
 ~ « Le docteur ne voit pas les CSS avant six mois » : comment qualifier cela ?
 - Dépassement d’honoraires / Abandon de poste / Publicité interdite
+~ Rendez-vous annulé dès l’annonce de la couverture sociale : que commet le cabinet ?
 
 @ r61-v71-008-09
 = Taille minimale exigée à l’embauche, qui écarte surtout des femmes : que doit prouver l’employeur ? ⇒ Justification objective
@@ -27498,18 +27551,21 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quel trait oppose discrimination directe et indirecte ?
 ~ Annonce de colocation « sans étrangers » : quel mécanisme rend la discrimination directe ?
 - Écart dû au hasard / Mesure compensatoire / Règle appliquée à tous
+~ Offre d’emploi « moins de 35 ans exigé » : pourquoi est-elle illicite d’emblée ?
 
 @ r61-v71-008-12
 = « Les Méditerranéens exagèrent leur douleur » : comment nommer cette idée toute faite ? ⇒ Stéréotype
 ~ Quel terme désigne une croyance généralisée sur un groupe ?
 ~ « Les vieux sont tous sourds », plaisante un externe : de quoi s’agit-il ?
 - Phobie / Rumeur / Lapsus
+~ « Les jeunes sont fragiles », répète un chef : quel nom porte cette idée ?
 
 @ r61-v71-008-13
 = Se sentir hostile avant même d’avoir rencontré quelqu’un : quel terme ? ⇒ Préjugé
 ~ Quel terme désigne l’attitude, quand la discrimination désigne l’acte ?
 ~ Il redoute les patients toxicomanes sans en avoir jamais soigné : quelle attitude ?
 - Contre-transfert / Compassion / Neutralité
+~ Aversion ressentie sans raison envers les gens du voyage : quel mot l’exprime ?
 
 @ r61-v71-008-14
 = Goffman : comment nomme-t-il l’attribut qui jette un discrédit sur la personne ? ⇒ Stigmate
@@ -27522,6 +27578,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quelle institution a remplacé la HALDE en 2011 ?
 ~ Locataire écarté pour son nom, il veut un recours sans avocat : qui saisir ?
 - Préfet / CNIL / Tribunal de commerce
+~ Refus d’inscription pour cause de handicap : quelle autorité enquête gratuitement ?
 
 @ r61-v71-008-16
 = Rappeler à des étudiantes que « les filles sont nulles en maths » avant l’examen : quel effet ? ⇒ Performance réduite
@@ -27534,6 +27591,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quel nom porte un avantage temporaire destiné à compenser une inégalité ?
 ~ Quota d’emploi de 6 % de travailleurs handicapés : de quel type de politique s’agit-il ?
 - Privilège / Assimilation / Favoritisme
+~ Bourse réservée aux filles en filière scientifique : quelle mesure est-ce ?
 
 @ r61-v71-008-18
 = Patient sourd en consultation : que doit prévoir le professionnel, sans charge disproportionnée ? ⇒ Aménagement raisonnable
@@ -27552,6 +27610,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quelle discrimination prive des seniors en forme d’un traitement curatif ?
 ~ Dépression d’un homme de 80 ans jugée « normale » : quelle discrimination ?
 - Eugénisme / Nihilisme / Élitisme
+~ Écarter un patient d’un essai pour sa seule date de naissance : quel terme ?
 
 @ r61-v71-008-21
 = Discrimination indirecte entrée dans la loi française par transposition européenne : quelle année ? ⇒ 2008
@@ -27588,12 +27647,14 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quel examen mesure le canal cervical en cas de contractions précoces ?
 ~ 30 SA, utérus qui durcit toutes les dix minutes : quel examen après le spéculum ?
 - Doppler ombilical / Amnioscopie / Tocométrie seule
+~ Contractions à 31 SA : comment mesurer objectivement le canal cervical ?
 
 @ r61-v71-024-23
 = Contractions à 29 SA : quelle cause traiter en premier, urines et vagin à l’appui ? ⇒ Infection
 ~ Quelle cause de contractions précoces contre-indique la tocolyse si elle atteint l’amnios ?
 ~ 27 SA, col à 18 mm, CRP à 45, urines troubles : quelle cause ?
 - Hypothyroïdie / Carence en fer / Hyperémèse
+~ Contractions précoces fébriles : quel facteur déclenchant rechercher par prélèvements ?
 
 @ r61-v71-024-24
 = Sonde vaginale à 30 SA : quel résultat fait hospitaliser et maturer les poumons ? ⇒ < 15 mm
