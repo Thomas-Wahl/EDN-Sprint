@@ -339,6 +339,7 @@ x Un bébé somnolent est rassurant ⇄ Un bébé trop somnolent inquiète
 ~ Fièvre et propos incohérents : quel antiviral perfuser sans attendre ?
 ~ Encéphalite possiblement herpétique : que donner tout de suite ?
 - Valaciclovir oral / Ténofovir
+~ Aphasie fébrile et crise temporale : quel traitement avant même la PCR ?
 
 @ r61-men-u2-abc1
 = Abcès cérébral : éléments d’orientation ? ⇒ Hypertension intracrânienne ; Porte d’entrée ORL ou dentaire ; Cardiopathie cyanogène ; Prise de contraste annulaire à l’imagerie
@@ -621,6 +622,7 @@ x Le méningocoque en est une cause rare ⇄ Le méningocoque en est la premièr
 ~ Purpura fébrile : que faire, que sais-tu ?
 ~ Purpura fulminans : tri du vrai et du faux.
 + Le SAMU assure le transfert ⇄ Le patient rejoint l’hôpital par ses moyens
+~ Méningococcémie foudroyante, les premières minutes : vrai ou faux ?
 
 @ r61-men2-gravite
 = Signes de gravité d’une méningite ? ⇒ Purpura extensif ; Coma ; État de choc
@@ -1282,6 +1284,7 @@ x L’échographie devient inutile ⇄ L’échographie reste le premier examen
 ~ Endocardite sans gravité : combien de temps peut-on attendre avant de traiter ?
 ~ Endocardite subaiguë : jusqu’à quand laisser pousser les hémocultures ?
 - Dix jours minimum / Aucun délai, même d’une heure
+~ Végétation découverte chez un patient stable : quel sursis avant la première dose ?
 
 @ r61-ei-f3-proph1
 = Cardiopathie à haut risque d’endocardite : mesures de prévention ? ⇒ Hygiène bucco-dentaire ; Suivi dentaire biannuel ; Éviter piercing et tatouage
@@ -1311,6 +1314,7 @@ x L’échographie devient inutile ⇄ L’échographie reste le premier examen
 ~ Endocardite : que vaut l’échographie ?
 ~ ETT ou ETO ? Tri du vrai et du faux.
 + L’examen se répète si le doute persiste ⇄ Un seul examen négatif clôt la recherche
+~ Chercher une végétation par échographie : vrai ou faux ?
 
 @ r61-ei-h3-pe1
 = Associer chaque germe d’EI à sa porte d’entrée ⇒ Appariement
@@ -1341,6 +1345,7 @@ x Une seule hémoculture suffit avant de traiter ⇄ Trois paires d’hémocultu
 ~ Cardiaque à haut risque chez le dentiste : que sais-tu de la prophylaxie ?
 ~ Éviter une endocardite après un soin dentaire : tri du vrai et du faux.
 + L’amoxicilline 2 g est le premier choix ⇄ La clindamycine est le premier choix
+~ Valve prothétique et extraction dentaire, quelle prévention : vrai ou faux ?
 
 @ r61-ei-m-ris1
 = Cardiopathies à haut risque d’endocardite ? ⇒ Prothèse valvulaire ; Antécédent d’endocardite ; Cardiopathie cyanogène non corrigée ; Shunt chirurgical
@@ -1470,6 +1475,7 @@ x Une seule hémoculture suffit avant de traiter ⇄ Trois paires d’hémocultu
 ~ Enfant à haut risque d’endocardite avant extraction : combien d’amoxicilline ?
 ~ Prophylaxie de l’endocardite de l’enfant : dose unique ?
 - 20 mg/kg per os / 100 mg/kg per os
+~ Enfant de 20 kg à cardiopathie à haut risque, soin dentaire : quelle posologie d’amoxicilline ?
 
 @ r61-ei-r3-del1
 = Endocardite suspectée : délai et spectre de l’antibiothérapie probabiliste, vrai ou faux ? ⇒ Vrai/Faux
@@ -1489,6 +1495,7 @@ x Une fièvre bien tolérée impose de traiter à l’aveugle ⇄ Une fièvre bi
 ~ ETT normale mais forte suspicion d’endocardite : que faire ?
 ~ Comment mieux voir les valves quand l’ETT ne montre rien ?
 - Holter ECG / Radiographie thoracique
+~ Fièvre, souffle nouveau, échographie transthoracique normale : quelle étape suivante ?
 
 @ r61-ei-r3-hcn1
 = Endocardite à hémocultures négatives : causes ? ⇒ Antibiothérapie préalable ; Coxiella burnetii ; Bartonella
@@ -1500,6 +1507,7 @@ x Une fièvre bien tolérée impose de traiter à l’aveugle ⇄ Une fièvre bi
 ~ Il a déjà eu une endocardite : quel risque de récidive ?
 ~ Après une première endocardite, comment classer le patient ?
 - Risque limité à la première année / Risque seulement si fièvre
+~ Patient guéri d’une endocardite, soin dentaire prévu : quel niveau de risque ?
 
 @ r61-ei-strepto-oral
 = Porte d’entrée habituelle d’une endocardite à streptocoque oral ? ⇒ Bucco-dentaire
@@ -1816,12 +1824,14 @@ x Dix jours suffisent sur prothèse ⇄ Six semaines sont nécessaires sur proth
 ~ Voir une végétation par l’œsophage : quelle sensibilité ?
 ~ ETO et végétations : combien en détecte-t-on ?
 - Environ 70 % / Exactement 100 %
+~ Suspicion d’endocardite : combien de végétations l’échographie transœsophagienne voit-elle ?
 
 @ r61-ei-z2-hc1
 = Hémocultures : principal déterminant de la sensibilité ? ⇒ Volume de sang prélevé
 ~ Qu’est-ce qui rend une hémoculture plus performante ?
 ~ Pour ne pas manquer une bactériémie, que faut-il surtout respecter ?
 - Site de ponction choisi / Température du laboratoire
+~ Bactériémie suspectée : quel paramètre technique compte le plus ?
 
 @ r61-ei-z2-hcn1
 = Ordonner la démarche devant une endocardite à hémocultures négatives. ⇒ Ordre
@@ -2363,6 +2373,7 @@ x Dix jours suffisent sur prothèse ⇄ Six semaines sont nécessaires sur proth
 ~ Valve opérée : quel suivi ? Vrai ou faux ?
 ~ Suivre un porteur de prothèse valvulaire : que sais-tu ?
 + Une fièvre impose des hémocultures ⇄ Une fièvre impose un antibiotique d’emblée
+~ INR, échographie et dents d’un opéré du cœur : vrai ou faux ?
 
 @ r61-prov-v-compl
 = Porteur de prothèse mécanique, fièvre depuis 10 jours : diagnostic à éliminer ? ⇒ Endocardite infectieuse
@@ -2588,6 +2599,7 @@ x Une ETT normale rassure ⇄ Une ETO est souvent nécessaire
 ~ Pneumonie avec liquide chez un enfant : que montre l’échographie ?
 ~ Pourquoi faire une échographie de la plèvre d’un enfant ?
 - Mesure du volume pulmonaire / Diagnostic d’asthme
+~ Matité d’une base chez un enfant fébrile : quel apport de l’échographie du thorax ?
 
 @ r61-irb-bronchiolite
 = Nourrisson, rhinite puis toux, polypnée, sibilants et crépitants en hiver ? ⇒ Bronchiolite aiguë
@@ -2880,12 +2892,14 @@ x Un rhume la justifie ⇄ Un rhume s’en passe
 ~ Toux grasse et fièvre légère chez un adulte sain : faut-il un antibiotique ?
 ~ Bronchite virale de l’adulte : quelle place pour l’antibiotique ?
 - Doxycycline 5 jours / Utile dès que le crachat est jaune
+~ Adulte sans comorbidité, toux depuis 6 jours, auscultation normale : quelle place pour l’antibiotique ?
 
 @ r61-irb-t3-lb1
 = Radiographie de l’enfant : signe d’épanchement pleural associé à une pneumopathie ? ⇒ Ligne bordante
 ~ Radio d’un enfant fébrile : comment voir du liquide pleural ?
 ~ Pneumopathie de l’enfant : quelle image traduit un épanchement ?
 - Hyperclarté d’un poumon / Thymus en voile
+~ Enfant fébrile, bande dense le long de la paroi thoracique : comment la nomme-t-on ?
 
 @ r61-irb-t3-prv1
 = Adulte à risque de pneumonie : mesures de prévention ? ⇒ Vaccination antipneumococcique ; Vaccination antigrippale ; Arrêt du tabac
@@ -2897,6 +2911,7 @@ x Un rhume la justifie ⇄ Un rhume s’en passe
 ~ Hôpital : comment se désinfecter les mains entre deux patients ?
 ~ Quel geste rapide remplace le savon entre deux soins ?
 - Lavage chirurgical de cinq minutes / Lingette sèche
+~ Avant de toucher un patient, mains propres à l’œil : quelle technique ?
 
 @ r61-irb-tdm
 = Indications du scanner thoracique dans une infection respiratoire basse ? ⇒ Doute diagnostique sur la radiographie ; Échec du traitement à 72 h ; Suspicion d’abcès ; Immunodépression
@@ -3711,6 +3726,7 @@ x Un antibiotique est utile en général ⇄ Aucun antibiotique n’est utile en
 ~ Articulation infectée : que faire, dans quel ordre ? Vrai ou faux ?
 ~ Arthrite à pyogènes : que sais-tu ?
 + Le lavage articulaire fait partie du traitement ⇄ L’infiltration fait partie du traitement
+~ Genou septique, ponction, lavage et antibiotique : vrai ou faux ?
 
 @ r61-ioa-b3-ost1
 = Ostéomyélite aiguë : délai d’apparition des signes radiographiques ? ⇒ 10 à 15 jours
@@ -3781,6 +3797,7 @@ x Un antibiotique est utile en général ⇄ Aucun antibiotique n’est utile en
 ~ Disque infecté : que sais-tu ?
 ~ Infection d’un disque et des vertèbres : vrai ou faux ?
 + Une endocardite se cherche selon le germe ⇄ Une otite se cherche selon le germe
+~ Rachialgie inflammatoire fébrile, germe, IRM et traitement : vrai ou faux ?
 
 @ r61-ioa-liquide
 = Range chaque résultat du liquide articulaire : évocateur d’arthrite septique ou non ? ⇒ Septique : trouble, > 50 000, germe au direct
@@ -3824,6 +3841,7 @@ x Un antibiotique est utile en général ⇄ Aucun antibiotique n’est utile en
 ~ Une articulation gonfle d’un coup : que sais-tu de la ponction ?
 ~ Ponction d’une articulation gonflée : tri du vrai et du faux.
 + Plus de 50 000 leucocytes/mm³ évoque une infection ⇄ Moins de 500 leucocytes/mm³ évoque une infection
+~ La ponction d’un genou chaud et fébrile : vrai ou faux ?
 
 @ r61-ioa-q-sd1
 = Spondylodiscite : germe le plus fréquent ? ⇒ Staphylococcus aureus
@@ -4484,12 +4502,14 @@ x La porte d’entrée importe peu une fois l’antibiotique donné ⇄ La porte
 ~ Sepsis : prélever ou traiter d’abord ? Vrai ou faux ?
 ~ Ordre des gestes devant un sepsis : que sais-tu ?
 + Un ECBU se prélève sans retarder le traitement ⇄ Un scanner précède le premier antibiotique
+~ Hémocultures et première dose d’antibiotique en cas de sepsis : vrai ou faux ?
 
 @ r61-bcm-probabiliste
 = Antibiothérapie probabiliste d’une bactériémie : vrai ou faux ? ⇒ Selon porte d’entrée, terrain, gravité, écologie ; bactéricide, IV, précoce
 ~ Antibiothérapie d’une bactériémie avant l’identification du germe : vrai ou faux ?
 ~ Première antibiothérapie d’une bactériémie : que sais-tu ?
 + Les antibiotiques récents du patient comptent ⇄ Le groupe sanguin du patient compte
+~ L’antibiothérapie initiale d’une bactériémie grave : vrai ou faux ?
 
 @ r61-bcm-q-hc1
 = Staphylocoque coagulase négative : condition pour retenir une bactériémie ? ⇒ Au moins deux hémocultures positives
@@ -4576,6 +4596,7 @@ x La porte d’entrée importe peu une fois l’antibiotique donné ⇄ La porte
 ~ Combien de sang dans chaque flacon d’hémoculture ?
 ~ Flacon d’hémoculture d’un adulte : quel remplissage ?
 - 0,5 mL / 20 à 25 mL
+~ Infirmière prélevant des hémocultures chez un adulte : jusqu’où remplir le flacon ?
 
 @ r61-bcm-u2-sui1
 = Bactériémie à Staphylococcus aureus : modalités de suivi ? ⇒ Hémocultures de contrôle ; Échographie cardiaque ; Avis infectiologique ; Retrait du cathéter en cause
@@ -4929,12 +4950,14 @@ x Un anaérobie évoque les poumons d’abord ⇄ Un anaérobie évoque le tube 
 ~ Sepsis : comment prélever le sang ?
 ~ Hémocultures en urgence : tri du vrai et du faux.
 + Deux paires au moins sont prélevées ⇄ Un seul flacon suffit à l’adulte
+~ Remplir des flacons d’hémoculture en urgence : vrai ou faux ?
 
 @ r61-sep3-a3-pf1
 = Purpura fulminans : vrai ou faux ? ⇒ Vrai/Faux
 ~ Purpura fulminans : quels gestes sont exacts ?
 ~ Purpura et choc : tri du vrai et du faux.
 + Enfant : ceftriaxone 50 à 100 mg/kg ⇄ Enfant : ceftriaxone 5 mg/kg
+~ Nécroses cutanées extensives et choc chez un adolescent : vrai ou faux ?
 
 @ r61-sep3-a3-qs1
 = qSOFA : nombre de critères définissant un risque élevé ? ⇒ 2 critères
@@ -5042,6 +5065,7 @@ x Un anaérobie évoque les poumons d’abord ⇄ Un anaérobie évoque le tube 
 ~ qSOFA : que sais-tu ?
 ~ Trois signes simples pour repérer un sepsis : vrai ou faux ?
 + Une confusion compte un point ⇄ Une fièvre compte un point
+~ Pression systolique, fréquence respiratoire et conscience, un score rapide : vrai ou faux ?
 
 @ r61-sep3-hemoc
 = Prélèvements à faire avant la première dose d’antibiotique d’un sepsis ? ⇒ Hémocultures
@@ -5169,6 +5193,7 @@ x La PCT donne le nom du germe ⇄ La PCT ne donne pas le nom du germe
 ~ Sepsis et choc septique : que sais-tu ?
 ~ Sepsis-3 : quels seuils ? Vrai ou faux ?
 + Sepsis : SOFA augmenté d’au moins 2 points ⇄ Sepsis : deux critères de SIRS
+~ SOFA, lactate et vasopresseurs, les définitions de 2016 : vrai ou faux ?
 
 @ r61-sep3-r3-asp1
 = Asplénique fébrile : bactérie la plus redoutée ? ⇒ Pneumocoque
@@ -5471,6 +5496,7 @@ x On se passe de prélèvements ⇄ On prélève sans retarder l’antibiotique
 ~ Purpura fébrile : quand et comment injecter ?
 ~ Purpura fulminans, premiers gestes : tri du vrai et du faux.
 + Une céphalosporine de 3e génération est choisie ⇄ Une fluoroquinolone est choisie
+~ Injecter la ceftriaxone au cabinet devant un purpura fébrile : vrai ou faux ?
 
 @ r61-v70-158-01
 = Définition du sepsis en 2016 : infection et ? ⇒ Défaillance d’organe
@@ -6245,18 +6271,21 @@ x Une forte fièvre ouvre le tableau ⇄ Une mâchoire bloquée ouvre le tableau
 ~ Personne âgée blessée au jardin, rappel tétanos très ancien : que faire ?
 ~ Plaie terreuse, dernier vaccin antitétanique il y a {30-45} ans : quelle prévention ?
 - Vaccin dans 6 mois / Immunoglobulines seules
+~ Plaie terreuse à 78 ans, vaccin oublié depuis {25-40} ans : quelle prophylaxie antitétanique ?
 
 @ r61-teta-prevention
 = Prévention du tétanos : vrai ou faux ? ⇒ Vaccination à vie, soins de plaie, immunoglobulines selon le risque ; pas de sérologie
 ~ Éviter le tétanos : que sais-tu ?
 ~ Plaie et tétanos : tri du vrai et du faux.
 + Une plaie minime peut suffire ⇄ Une plaie minime est sans risque
+~ Vaccin, sérologie et parage face au tétanos : vrai ou faux ?
 
 @ r61-teta-r3-tri1
 = Tétanos : premier signe dans la grande majorité des cas ? ⇒ Trismus
 ~ Par quel signe débute presque toujours un tétanos ?
 ~ Tétanos : qu’est-ce qui apparaît d’abord ?
 - Fièvre élevée / Paralysie des jambes
+~ Jardinier non vacciné : quelle contracture inaugure la maladie ?
 
 @ r61-teta-signes
 = Signes devant faire suspecter un tétanos ? ⇒ Trismus ; Rire sardonique ; Opisthotonos ; Spasmes déclenchés par le bruit ; Conscience conservée
@@ -6600,6 +6629,7 @@ x La maladie immunise pour la vie ⇄ La maladie n’immunise pas
 ~ Urines d’un bébé fébrile : comment prélever ? Vrai ou faux ?
 ~ Nourrisson et ECBU : que sais-tu ?
 + Une bandelette négative oriente ailleurs après 3 mois ⇄ Une poche suffit pour l’ECBU avant antibiotique
+~ Poche, sondage ou jet, recueillir des urines de bébé : vrai ou faux ?
 
 @ r61-iu-ancien
 = Cystite simple : ancienne règle ou règle actuelle ? ⇒ Actuelle : pivmécillinam 3 jours
@@ -6803,6 +6833,7 @@ x La maladie immunise pour la vie ⇄ La maladie n’immunise pas
 ~ Des bactéries dans l’urine, aucun signe : que faire ? Vrai ou faux ?
 ~ Bactériurie asymptomatique : que sais-tu ?
 + La femme enceinte est traitée ⇄ Le diabétique est traité
+~ Colonisation urinaire, traiter ou laisser : vrai ou faux ?
 
 @ r61-iu-n-ex2
 = Infection urinaire : imagerie de deuxième intention si ? ⇒ Échec à 72 h ; PNA à risque ; Cystites récidivantes atypiques
@@ -6963,6 +6994,7 @@ x La maladie immunise pour la vie ⇄ La maladie n’immunise pas
 ~ PNA simple sous céphalosporine injectable : que sais-tu ?
 ~ Pyélonéphrite simple et C3G : tri du vrai et du faux.
 + Un relais oral suit l’antibiogramme ⇄ Un relais oral est interdit
+~ Ceftriaxone puis relais oral dans une pyélonéphrite simple : vrai ou faux ?
 
 @ r61-iu-s3-ecbu1
 = Pyélonéphrite aiguë : examen systématique quelle que soit la forme ? ⇒ ECBU avec antibiogramme
@@ -7251,6 +7283,7 @@ x Une couche pressée suffit ⇄ Une couche pressée ne suffit pas
 ~ Pyélonéphrite de l’enfant : comment la traiter ?
 ~ PNA pédiatrique : tri du vrai et du faux.
 + Un ECBU précède l’antibiotique ⇄ Un ECBU se fait après l’antibiotique
+~ Fièvre et ECBU positif à 2 ans, quel antibiotique : vrai ou faux ?
 
 @ r61-iu2-exam1
 = Associe chaque infection urinaire à ses examens de première intention. ⇒ Cystite simple : BU ; à risque : ECBU ; PNA : ECBU, ± imagerie
@@ -8155,12 +8188,14 @@ x Une couche pressée suffit ⇄ Une couche pressée ne suffit pas
 ~ Coqueluche : quel antibiotique ?
 ~ Toux quinteuse à Bordetella : que prescrire ?
 - Cefpodoxime 5 jours / Métronidazole 7 jours
+~ Quintes nocturnes, PCR Bordetella positive : quelle ordonnance ?
 
 @ r61-coq-atb-indic
 = Antibiothérapie de la coqueluche : vrai ou faux ? ⇒ Utile si toux < 21 jours ; réduit la contagiosité, pas la toux
 ~ Coqueluche : que fait l’antibiothérapie ?
 ~ Coqueluche traitée : tri du vrai et du faux.
 + Un macrolide est le premier choix ⇄ L’amoxicilline est le premier choix
+~ L’antibiothérapie d’une coqueluche, efficacité et contagion : vrai ou faux ?
 
 @ r61-coq-calendrier
 = Ordonne les injections du calendrier vaccinal contre la coqueluche. ⇒ 2 mois, 4 mois, 11 mois, 6 ans, 11-13 ans, 25 ans
@@ -8855,6 +8890,7 @@ x Toute la classe est renvoyée ⇄ Les enfants sans toux restent à l’école
 ~ Rubéole : que sais-tu ?
 ~ Éruption de la rubéole : tri du vrai et du faux.
 + Elle peut passer inaperçue ⇄ Elle laisse des cicatrices
+~ Adénopathies occipitales, éruption pâle et grossesse : vrai ou faux ?
 
 @ r61-exan-r2-sca1
 = Scarlatine : vrai ou faux ? ⇒ Vrai/Faux
@@ -9148,6 +9184,7 @@ x Toute la classe est renvoyée ⇄ Les enfants sans toux restent à l’école
 ~ L’antiviral de la grippe : que sais-tu ?
 ~ Antiviral contre la grippe : vrai ou faux ?
 + Il est proposé au sujet à risque ⇄ Il est proposé pour remplacer le vaccin
+~ Oseltamivir, pour qui et dans quel délai ? Vrai ou faux ?
 
 @ r61-grip-h-dg1
 = Diagnostic de grippe : vrai ou faux ? ⇒ Test antigénique rapide moins sensible que la PCR
@@ -9423,6 +9460,7 @@ x Le VHA laisse un portage chronique ⇄ Le VHA guérit sans portage chronique
 ~ Intoxication au paracétamol avec cytolyse : quel antidote ?
 ~ Quel produit protège le foie après un surdosage en paracétamol ?
 - Hydroxocobalamine / Acide folinique
+~ Overdose volontaire de paracétamol il y a 12 heures : quel traitement spécifique ?
 
 @ r61-hep-g3-vhe1
 = Virus et risque de passage à la chronicité : appariez. ⇒ Appariement
@@ -9454,6 +9492,7 @@ x Le VHA laisse un portage chronique ⇄ Le VHA guérit sans portage chronique
 ~ Hépatite : aiguë, chronique, que sais-tu ?
 ~ Qu’est-ce qu’une hépatite ? Tri du vrai et du faux.
 + Elle peut être sans symptôme ⇄ Elle s’accompagne d’une fièvre en règle
+~ Cytolyse, durée et inflammation du foie : vrai ou faux ?
 
 @ r61-hep-marqueurs-b
 = Associe chaque profil sérologique VHB à son interprétation ⇒ Appariement des profils VHB
@@ -9542,6 +9581,7 @@ x Le VHA laisse un portage chronique ⇄ Le VHA guérit sans portage chronique
 ~ Ictère puis confusion : après combien de temps parle-t-on de forme subfulminante ?
 ~ Encéphalopathie retardée après l’ictère : délai de la forme subfulminante ?
 - 3 à 5 jours / 12 à 24 mois
+~ Ictère depuis un mois, astérixis récent : quel intervalle définit la forme subfulminante ?
 
 @ r61-hep-r3-vhe1
 = Hépatite aiguë après consommation de gibier mal cuit : virus en cause ? ⇒ VHE
@@ -10965,6 +11005,7 @@ x Le patient peut être testé sans le savoir ⇄ Le patient est informé et d�
 ~ Traiter le VIH : que sais-tu ?
 ~ Trithérapie : quels principes ? Vrai ou faux ?
 + Le but est une charge virale indétectable ⇄ Le but est l’éradication du virus
+~ Trois molécules, à vie, dès le diagnostic : vrai ou faux ?
 
 @ r61-vihi-s3-bcg1
 = Personne vivant avec le VIH : risque justifiant la contre-indication du BCG ? ⇒ Bécégite disséminée
@@ -11005,6 +11046,7 @@ x Le patient peut être testé sans le savoir ⇄ Le patient est informé et d�
 ~ Bouche blanche : que sais-tu ?
 ~ Muguet : vrai ou faux ?
 + Une antibiothérapie récente le favorise ⇄ Une carie le favorise
+~ Dépôts blancs de la bouche chez un immunodéprimé : vrai ou faux ?
 
 @ r61-vihi-w-arv
 = Personne vivant avec le VIH : quand débuter le traitement antirétroviral ? ⇒ Dès le diagnostic
@@ -11325,6 +11367,7 @@ x Avoir vécu là-bas protège à vie ⇄ L’immunité se perd après le dépar
 ~ Paludéen confus : où l’hospitaliser ?
 ~ Paludisme avec acidose : quel service ?
 - Service d’urgences puis domicile / Consultation de médecine tropicale
+~ Plasmodium falciparum, parasitémie à 12 %, somnolence : dans quel service l’admettre ?
 
 @ r61-palu-tdr
 = Examens de confirmation du paludisme : vrai ou faux ? ⇒ TDR associé au frottis ; un premier frottis négatif se répète
@@ -12855,6 +12898,7 @@ x La viande cuite les transmet mieux ⇄ Une cuisson suffisante réduit le risqu
 ~ Calmer une diarrhée : que sais-tu ?
 ~ Médicaments antidiarrhéiques : vrai ou faux ?
 + Boire est le premier traitement ⇄ Jeûner est le premier traitement
+~ Lopéramide, racécadotril et réhydratation : vrai ou faux ?
 
 @ r61-dia-synd
 = Associe chaque syndrome à sa présentation ⇒ Dysentérique : selles glairo-sanglantes
@@ -12895,6 +12939,7 @@ x La viande cuite les transmet mieux ⇄ Une cuisson suffisante réduit le risqu
 ~ Diarrhée : quand courir aux urgences ? Vrai ou faux ?
 ~ Diarrhée grave : que sais-tu ?
 + Une confusion est un signe de gravité ⇄ Un ballonnement est un signe de gravité
+~ Selles liquides avec malaise, fièvre ou sang, qui hospitaliser : vrai ou faux ?
 
 @ r61-dia-u-incub
 = Diarrhée fébrile 24 à 48 h après un repas : mécanisme probable ? ⇒ Bactérie invasive
@@ -14102,6 +14147,7 @@ x Le médecin traitant prononce l’inaptitude ⇄ Le médecin du travail pronon
 ~ Maladie dans un tableau professionnel : que doit prouver le salarié ?
 ~ Tableau rempli : qui doit démontrer le lien avec le travail ?
 - La faute de l’employeur / Sa bonne santé antérieure
+~ Tableau 57 rempli point par point : quelle preuve le salarié doit-il encore fournir ?
 
 @ r61-hst-reprise
 = Classez chaque caractéristique : visite de pré-reprise ou visite de reprise ? ⇒ Pendant l’arrêt → pré-reprise
@@ -14883,6 +14929,7 @@ x Le salarié avance ses frais une fois reconnu ⇄ Les soins sont pris en charg
 ~ Accident en allant travailler : que sais-tu ?
 ~ Trajet domicile-travail : quand est-on protégé ?
 + Un covoiturage régulier est admis ⇄ Un covoiturage fait perdre la protection
+~ Détour chez la nourrice sur la route du bureau, accident de trajet : vrai ou faux ?
 
 @ r61-atmp-v-decl-mp
 = Qui déclare une maladie professionnelle à la CPAM ? ⇒ Le patient
@@ -16020,6 +16067,7 @@ x On peut reprendre le produit une fois guéri ⇄ Reprendre le produit fait rec
 ~ Angio-œdème : quel siège peut tuer ?
 ~ Gonflement et voix qui change : quelle zone est touchée ?
 - Oreilles / Organes génitaux
+~ Œdème de Quincke : quelle localisation fait craindre l’asphyxie ?
 
 @ r61-ur-anaphylaxie
 = Urticaire avec hypotension ou dyspnée après une piqûre d’hyménoptère : diagnostic ? ⇒ Anaphylaxie
@@ -16106,6 +16154,7 @@ x Elle est contagieuse ⇄ Elle n’est pas contagieuse
 ~ Urticaire et angiœdème : que sais-tu ?
 ~ Plaques qui grattent ou visage gonflé : vrai ou faux ?
 + Chaque plaque disparaît en moins de 24 h ⇄ Chaque plaque persiste une semaine
+~ Derme superficiel ou hypoderme, deux formes d’urticaire : vrai ou faux ?
 
 @ r61-ur-n2-chr1
 = Urticaire chronique : durée et causes, vrai ou faux ? ⇒ Vrai/Faux
@@ -17129,6 +17178,7 @@ x Ils exigent d’arrêter le corticoïde inhalé ⇄ Le corticoïde inhalé peu
 ~ Que cherche-t-on à obtenir avec le traitement de fond de l’asthme ?
 ~ Asthme suivi : quel but fixe-t-on avec le patient ?
 - Augmentation de la CPT / Prick-tests négatifs
+~ Asthmatique sous corticoïde inhalé : que vérifie-t-on à chaque consultation ?
 
 @ r61-as-r3-saba1
 = Asthme : risque du salbutamol seul sans corticoïde inhalé ? ⇒ Exacerbations graves
@@ -18717,6 +18767,7 @@ x Le pus aide à trouver le foyer ⇄ Le pus manque, le foyer se cache
 ~ Quand le corps s’attaque lui-même : que sais-tu ?
 ~ Auto-anticorps et maladie : vrai ou faux ?
 + Des facteurs génétiques y prédisposent ⇄ Un gène unique est en cause en règle
+~ Un processus auto-immun : vrai ou faux ?
 
 @ r61-mai-anticorps
 = Associe chaque autoanticorps à la maladie qu’il évoque. ⇒ Anti-ADN natif : lupus ; anti-centromère : sclérodermie limitée ; anti-CCP : polyarthrite rhumatoïde
@@ -19133,6 +19184,7 @@ x Des antinucléaires à 1/80 prouvent un lupus ⇄ Des antinucléaires à 1/80 
 ~ Purpura des jambes par vascularite : que sais-tu ?
 ~ Reconnaître un purpura vasculaire : vrai ou faux ?
 + Il évolue par poussées ⇄ Il évolue en une poussée unique
+~ Purpura à plaquettes normales, aspect et topographie : vrai ou faux ?
 
 @ r61-vasc-i-typ2
 = Vascularites associées aux ANCA ? ⇒ Granulomatose avec polyangéite ; Polyangéite microscopique ; Granulomatose éosinophilique avec polyangéite
@@ -19506,6 +19558,7 @@ x Elle laisse des cicatrices ⇄ Elle régresse sans cicatrice
 ~ Lupus avec anticoagulant circulant : que risque le patient ?
 ~ Lupus et anticardiolipines : quelle complication prévenir ?
 - Risque hémorragique majeur / Risque de cancer du sein
+~ Lupus, TCA allongé non corrigé par le mélange : quel danger pour la patiente ?
 
 @ r61-lup-r3-com1
 = Lupus en poussée : évolution habituelle du complément ? ⇒ Abaissé par consommation
@@ -19529,6 +19582,7 @@ x Elle laisse des cicatrices ⇄ Elle régresse sans cicatrice
 ~ L’antipaludéen de synthèse du lupus : que sais-tu ?
 ~ Antipaludéen dans le lupus : vrai ou faux ?
 + Il réduit les poussées ⇄ Il augmente les poussées
+~ Plaquenil, dose et surveillance ophtalmologique : vrai ou faux ?
 
 @ r61-lup-terrain
 = Jeune femme, polyarthrite, érythème malaire et photosensibilité : diagnostic ? ⇒ Lupus systémique
@@ -19818,6 +19872,7 @@ x Il est bénin et sans lien avec les vaisseaux ⇄ Il peut révéler une maladi
 ~ Soigner un lupus : que sais-tu ?
 ~ Lupus au quotidien : quels traitements ? Vrai ou faux ?
 + Le tabac réduit l’effet du traitement ⇄ Le tabac améliore l’effet du traitement
+~ Soleil, tabac, corticoïdes et immunosuppresseurs du lupus : vrai ou faux ?
 
 @ r61-lup2-vespertilio
 = Aspect d’un vespertilio ? ⇒ Érythème en ailes de papillon ; Photosensible ; Respect des sillons nasogéniens
@@ -20309,6 +20364,7 @@ x Des plaquettes basses l’excluent ⇄ Des plaquettes basses sont possibles
 ~ Horton : que risque l’œil ?
 ~ Vue et artérite à cellules géantes : tri du vrai et du faux.
 + Une cécité transitoire annonce un accident définitif ⇄ Une cécité transitoire rassure
+~ Amaurose transitoire et maladie de Horton : vrai ou faux ?
 
 @ r61-acg-n3-dd1
 = Pseudo-polyarthrite rhizomélique : diagnostics différentiels à évoquer ? ⇒ Polyarthrite rhumatoïde à début rhizomélique ; Syndrome RS3PE ; Myopathie inflammatoire ; Hypothyroïdie
@@ -20633,6 +20689,7 @@ x Un arrêt brutal est sans danger ⇄ Un arrêt brutal est dangereux
 ~ PPR : que sais-tu ?
 ~ Maladie qui enraidit épaules et hanches : tri du vrai et du faux.
 + La raideur matinale est longue ⇄ La raideur matinale dure 5 minutes
+~ La pseudo-polyarthrite rhizomélique après 60 ans : vrai ou faux ?
 
 @ r61-acg2-takayasu
 = Artérite de Takayasu : vrai ou faux ? ⇒ Femme jeune, aorte et branches, abolition de pouls, asymétrie tensionnelle
@@ -21014,6 +21071,7 @@ x Le facteur rhumatoïde est très élevé ⇄ Le facteur rhumatoïde est absent
 ~ PR sous traitement : quel suivi ? Vrai ou faux ?
 ~ Suivre un patient atteint de PR : que sais-tu ?
 + La cible est la rémission ou une faible activité ⇄ La cible est une CRP élevée stable
+~ DAS28, radiographies et tolérance du traitement de fond : vrai ou faux ?
 
 @ r61-polyr-acpa
 = ACPA ou facteur rhumatoïde ? ⇒ ACPA : très spécifiques, précoces, pronostiques ; FR : peu spécifique
@@ -21111,6 +21169,7 @@ x Le facteur rhumatoïde est très élevé ⇄ Le facteur rhumatoïde est absent
 ~ MTX : que sais-tu ?
 ~ Prendre du méthotrexate : vrai ou faux ?
 + L’acide folique est associé ⇄ Le fer est associé
+~ Rythme, voie et supplémentation, le méthotrexate : vrai ou faux ?
 
 @ r61-polyr-ov4-chondro1
 = Arthrites des poignets, liseré calcique des ménisques en radiographie : diagnostic ? ⇒ Chondrocalcinose articulaire
@@ -21673,6 +21732,7 @@ x Une radiographie normale exclut la PR ⇄ Une radiographie normale est fréque
 ~ Famille des spondyloarthrites : que sais-tu ?
 ~ Enthèses, grosses articulations, B27 : vrai ou faux ?
 + Un psoriasis peut s’y associer ⇄ Une goutte s’y associe en règle
+~ Psoriasis, Crohn et rachis inflammatoire, un même groupe : vrai ou faux ?
 
 @ r61-spa-l-pro2
 = Rachis ankylosé, traumatisme mineur : risque redouté ? ⇒ Fracture avec lésion médullaire
@@ -21737,6 +21797,7 @@ x Une radiographie normale exclut la PR ⇄ Une radiographie normale est fréque
 ~ HLA-B27 présent et mal de dos inflammatoire : que conclure ?
 ~ Que vaut un HLA-B27 positif devant une lombalgie ?
 - Élimine une spondyloarthrite / Annonce une forme grave
+~ Dos raide le matin et antigène HLA-B27 présent : peut-on conclure ?
 
 @ r61-spa-t-rx1
 = Spondyloarthrite : vrai ou faux ? ⇒ Évaluer
@@ -21852,6 +21913,7 @@ x Fumer calme l’inflammation ⇄ L’arrêt du tabac est conseillé
 ~ Voir une spondyloarthrite : que sais-tu ?
 ~ Radio, écho, CRP d’une spondyloarthrite : vrai ou faux ?
 + L’IRM montre un œdème osseux précoce ⇄ L’IRM montre une fracture précoce
+~ Sacro-iliaques, IRM et radiographies d’une spondyloarthrite : vrai ou faux ?
 
 @ r61-spa-z2-syn1
 = Associer chaque image rachidienne à sa maladie. ⇒ Appariement
@@ -22284,6 +22346,7 @@ x Fumer calme l’inflammation ⇄ L’arrêt du tabac est conseillé
 ~ Que montre la prise de sang dans une algodystrophie ?
 ~ SDRC sans autre maladie : quel résultat biologique attendre ?
 - Hyperuricémie / Facteur rhumatoïde positif
+~ Main gonflée et douloureuse après un plâtre : à quoi ressemble la CRP ?
 
 @ r61-sdrc-budapest
 = Associe chaque catégorie des critères de Budapest à un signe. ⇒ Sensitive, vasomotrice, sudomotrice, motrice-trophique
@@ -22305,6 +22368,7 @@ x Fumer calme l’inflammation ⇄ L’arrêt du tabac est conseillé
 ~ Affirmer une algodystrophie : que sais-tu ?
 ~ SDRC : quels examens ? Vrai ou faux ?
 + Les critères de Budapest y aident ⇄ Les critères de Duke y aident
+~ Main raide et gonflée après une fracture, comment conclure au SDRC : vrai ou faux ?
 
 @ r61-sdrc-e-bloc1
 = SDRC rebelle : où discuter des blocs anesthésiques ? ⇒ Centre de la douleur
@@ -22323,6 +22387,7 @@ x Fumer calme l’inflammation ⇄ L’arrêt du tabac est conseillé
 ~ SDRC : combien de temps ? Vrai ou faux ?
 ~ Avenir d’un SDRC : que sais-tu ?
 + La douleur s’atténue avec le temps ⇄ La douleur s’aggrave au fil des années
+~ Le SDRC, guérison et séquelles : vrai ou faux ?
 
 @ r61-sdrc-fdr
 = Facteurs déclenchants d’un SDRC ? ⇒ Fracture du poignet ; Chirurgie du canal carpien ; Hémiplégie après AVC
@@ -22427,18 +22492,21 @@ x Un membre douloureux doit rester immobile ⇄ Le membre se remue dès que poss
 ~ SDRC évident à l’examen : quel examen faut-il pour confirmer ?
 ~ Algodystrophie typique : quel examen est nécessaire ?
 - Biopsie osseuse / Scanner avec injection
+~ Critères de Budapest réunis : quel examen reste obligatoire pour affirmer le SDRC ?
 
 @ r61-sdrc-r3-fav1
 = SDRC : immobilisation, vitamine C et causes neurologiques, vrai ou faux ? ⇒ Vrai/Faux
 ~ SDRC : que sais-tu de ses causes et de sa prévention ?
 ~ Algodystrophie : tri du vrai et du faux.
 + Une fracture du poignet est un déclencheur classique ⇄ Une fracture protège du SDRC
+~ Poignet cassé puis main gonflée, causes et prévention du SDRC : vrai ou faux ?
 
 @ r61-sdrc-radio
 = Radiographie standard dans le SDRC : vrai ou faux ? ⇒ Retardée, déminéralisation, interligne normal
 ~ SDRC : que montre la radio ? Vrai ou faux ?
 ~ Radio d’une algodystrophie : que sais-tu ?
 + Une comparaison avec l’autre côté aide ⇄ Une érosion osseuse est typique
+~ La radiographie d’une main algodystrophique : vrai ou faux ?
 
 @ r61-sdrc-terme
 = Ancienne règle ou règle actuelle ? Range chaque énoncé sur le SDRC. ⇒ Ancien : algodystrophie, calcitonine ; actuel : Budapest, rééducation
@@ -23342,6 +23410,7 @@ x Un liquide clair prouve l’infection ⇄ Un liquide trouble fait craindre l�
 ~ Épanchement pleural fébrile chez l’enfant : vrai ou faux ?
 ~ Pneumonie de l’enfant qui se complique à la plèvre : vrai ou faux ?
 + Le pneumocoque est un germe fréquent ⇄ Le méningocoque est le germe habituel
+~ Pneumocoque et liquide pleural chez un enfant : vrai ou faux ?
 
 @ r61-spa-l3-dac1
 = Dactylite (doigt ou orteil en saucisse) : vrai ou faux ? ⇒ Vrai/Faux
@@ -23349,6 +23418,7 @@ x Un liquide clair prouve l’infection ⇄ Un liquide trouble fait craindre l�
 ~ Doigt en saucisse, que sais-tu ? Vrai ou faux ?
 + Le rhumatisme psoriasique en est une cause ⇄ La goutte en est la cause principale
 x L’atteinte respecte les tendons ⇄ L’atteinte touche tendon, gaine et articulations
+~ Orteil boudiné en totalité, que traduit-il ? Vrai ou faux ?
 
 @ r61-spa-l3-rx1
 = Imagerie du rachis dans la spondyloarthrite : vrai ou faux ? ⇒ Vrai/Faux
@@ -23356,6 +23426,7 @@ x L’atteinte respecte les tendons ⇄ L’atteinte touche tendon, gaine et art
 ~ Rachis et bassin d’une spondylarthrite en images : vrai ou faux ?
 + La sacro-iliite se cherche sur le bassin de face ⇄ La sacro-iliite se cherche sur le rachis cervical
 + L’inflammation active donne un œdème osseux en IRM ⇄ L’IRM est normale à la phase inflammatoire
+~ Syndesmophytes et sacro-iliite, lire les images : vrai ou faux ?
 
 @ r61-spa-o3-dac1
 = Dactylite (orteil en saucisse) : vrai ou faux ? ⇒ Vrai/Faux
@@ -23363,36 +23434,42 @@ x L’atteinte respecte les tendons ⇄ L’atteinte touche tendon, gaine et art
 ~ Dactylite : juste ou faux ?
 + La dactylite fait partie des critères ASAS ⇄ La dactylite est un critère de polyarthrite rhumatoïde
 + Une ténosynovite des fléchisseurs participe au gonflement ⇄ Une atteinte veineuse explique le gonflement
+~ La dactylite, synovite et ténosynovite réunies : vrai ou faux ?
 
 @ r61-ioa-sd-urgence
 = Spondylodiscite sans signe de gravité : vrai ou faux ? ⇒ Documentation microbiologique avant tout antibiotique
 ~ Infection d’un disque intervertébral, patient stable : vrai ou faux ?
 ~ Spondylodiscite, faut-il traiter tout de suite ? Vrai ou faux ?
 + L’IRM du rachis est l’examen de référence ⇄ La radiographie est anormale dès les premiers jours
+~ Rachialgie fébrile sans déficit ni sepsis, hémocultures d’abord ? Vrai ou faux ?
 
 @ r61-fimd-examen
 = Examen clinique d’un neutropénique fébrile : vrai ou faux ? ⇒ Signes inflammatoires atténués, examen complet, pas de toucher rectal
 ~ Fièvre en aplasie, que chercher à l’examen ? Vrai ou faux ?
 ~ Neutropénie fébrile, l’examen physique : vrai ou faux ?
 + La cavité buccale est examinée ⇄ L’examen buccal attend la sortie d’aplasie
+~ Aplasie fébrile, l’examen clinique complet : vrai ou faux ?
 
 @ r61-grip-transmission
 = Transmission de la grippe : vrai ou faux ? ⇒ Gouttelettes, aérosols, mains ; contagion dès la veille des symptômes
 ~ Comment s’attrape la grippe ? Vrai ou faux ?
 ~ Contagion de la grippe : vrai ou faux ?
 + Un masque limite la transmission ⇄ Le lavage de nez limite la transmission autant qu’un masque
+~ Comment et quand la grippe se transmet : vrai ou faux ?
 
 @ r61-grip-vaccin
 = Vaccination antigrippale : vrai ou faux ? ⇒ Annuelle, ≥ 65 ans, maladies chroniques, grossesse, soignants, enfants
 ~ Vaccin contre la grippe, pour qui et quand ? Vrai ou faux ?
 ~ La vaccination d’automne contre la grippe : vrai ou faux ?
 + Elle est recommandée dès 65 ans ⇄ Elle est inutile après 65 ans sans maladie chronique
+~ L’injection annuelle contre la grippe : vrai ou faux ?
 
 @ r61-coq-notif
 = Déclaration de la coqueluche : vrai ou faux ? ⇒ Pas de déclaration obligatoire ; signalement ARS des cas groupés et nosocomiaux
 ~ Un cas de coqueluche, faut-il le signaler ? Vrai ou faux ?
 ~ Coqueluche et autorités sanitaires : vrai ou faux ?
 + L’entourage à risque doit être recherché ⇄ L’enquête d’entourage se limite aux enfants scolarisés
+~ Prévenir l’ARS d’une coqueluche : vrai ou faux ?
 
 @ r61-dimm-x2-epp1
 = Hypogammaglobulinémie : vrai ou faux ? ⇒ Vrai/Faux
@@ -23401,12 +23478,14 @@ x L’atteinte respecte les tendons ⇄ L’atteinte touche tendon, gaine et art
 x Un état inflammatoire en est la cause habituelle ⇄ Un myélome peut en être la cause
 x La cirrhose fait baisser les gammaglobulines ⇄ La cirrhose fait monter les gammaglobulines
 + Des corticoïdes au long cours peuvent la donner ⇄ Une hépatite auto-immune peut la donner
+~ Pic absent et gammaglobulines à 4 g/L, quelles causes ? Vrai ou faux ?
 
 @ edn-169-14-v58
 = Traitement antirétroviral : vrai ou faux ? ⇒ Pour tous, dès le diagnostic, à vie, trithérapie, charge virale indétectable
 ~ Le traitement du VIH : vrai ou faux ?
 ~ Traitement d’une personne vivant avec le VIH : vrai ou faux ?
 + Une charge indétectable évite la transmission sexuelle ⇄ Une charge indétectable laisse un risque sexuel élevé
+~ Le traitement antirétroviral au long cours : vrai ou faux ?
 
 @ r61-iu-c3-blse1
 = Entérobactéries BLSE dans les IU communautaires : vrai ou faux ? ⇒ Vrai/Faux
@@ -23414,6 +23493,7 @@ x La cirrhose fait baisser les gammaglobulines ⇄ La cirrhose fait monter les g
 ~ Résistance de E. coli aux céphalosporines dans l’urine : vrai ou faux ?
 + Un voyage en Asie en augmente le risque ⇄ Un voyage en Scandinavie en augmente le risque
 + Un carbapénème est souvent actif ⇄ La ceftriaxone reste active
+~ Antibiogramme d’un colibacille très résistant en ville : vrai ou faux ?
 
 @ r61-ainf-n2-bu1
 = Antibiotiques chez l’enfant : vrai ou faux ? ⇒ Vrai/Faux
@@ -23422,18 +23502,21 @@ x La cirrhose fait baisser les gammaglobulines ⇄ La cirrhose fait monter les g
 x Une bronchiolite relève de l’amoxicilline ⇄ Une bronchiolite se passe d’antibiotique
 x Une angine à TDR négatif relève de l’amoxicilline ⇄ Une angine à TDR négatif se passe d’antibiotique
 + L’amoxicilline est le premier choix dans l’OMA ⇄ L’azithromycine est le premier choix dans l’OMA
+~ Angine, otite, bronchiolite, faut-il un antibiotique ? Vrai ou faux ?
 
 @ r61-lup2-def
 = Lupus systémique : vrai ou faux ? ⇒ Maladie auto-immune polymorphe non spécifique d’organe, à AAN
 ~ Le LED en quelques mots : vrai ou faux ?
 ~ Lupus, généralités : vrai ou faux ?
 + Les femmes jeunes sont les plus touchées ⇄ Les hommes âgés sont les plus touchés
+~ Le lupus érythémateux systémique : vrai ou faux ?
 
 @ r61-polyr-nodules
 = Nodules rhumatoïdes : vrai ou faux ? ⇒ Sous-cutanés, fermes, indolores, face postérieure du coude, FR positif
 ~ Nodules du coude dans la PR : vrai ou faux ?
 ~ Nodules sous-cutanés d’une polyarthrite : vrai ou faux ?
 + Ils peuvent toucher le poumon ⇄ Ils contiennent des cristaux d’urate
+~ Les nodules sous-cutanés de la polyarthrite rhumatoïde : vrai ou faux ?
 
 @ r61-exan-s2-rou1
 = Rougeole : éruption et vaccination, vrai ou faux ? ⇒ Vrai/Faux
@@ -23442,6 +23525,7 @@ x Une angine à TDR négatif relève de l’amoxicilline ⇄ Une angine à TDR n
 x Köplik est un signe tardif, après l’éruption ⇄ Köplik précède l’éruption
 x La contagion commence avec l’éruption ⇄ La contagion précède l’éruption
 + C’est une maladie à déclaration obligatoire ⇄ La déclaration concerne les formes graves
+~ Signe de Köplik, contagion et vaccin : vrai ou faux ?
 
 @ r61-ei-m3-eco1
 = Arguments échocardiographiques d’endocardite : vrai ou faux ? ⇒ Vrai/Faux
@@ -23449,6 +23533,7 @@ x La contagion commence avec l’éruption ⇄ La contagion précède l’érupt
 ~ Images d’une endocardite à l’ETT et l’ETO : vrai ou faux ?
 + Une désinsertion de prothèse est évocatrice ⇄ Une calcification de l’anneau est évocatrice
 + Un examen négatif est refait 5 à 7 jours après ⇄ Un examen négatif clôt l’enquête
+~ Végétation, abcès et nouvelle fuite valvulaire à l’écho : vrai ou faux ?
 
 @ r61-ei-o3-eco1
 = Échocardiographie de l’endocardite : vrai ou faux ? ⇒ Vrai/Faux
@@ -23456,6 +23541,7 @@ x La contagion commence avec l’éruption ⇄ La contagion précède l’érupt
 ~ Suspicion d’infection valvulaire, l’imagerie cardiaque : vrai ou faux ?
 + ETO en présence d’une prothèse valvulaire ⇄ ETO contre-indiquée en présence d’une prothèse valvulaire
 + Une fuite valvulaire nouvelle est évocatrice ⇄ Une sténose ancienne est évocatrice
+~ ETT ou ETO chez un porteur de prothèse fébrile : vrai ou faux ?
 
 @ r61-ei-g3-pro1
 = Antibioprophylaxie de l’endocardite : vrai ou faux ? ⇒ Vrai/Faux
@@ -23463,12 +23549,14 @@ x La contagion commence avec l’éruption ⇄ La contagion précède l’érupt
 ~ Antibiotique avant le dentiste : vrai ou faux ?
 + Une prothèse valvulaire place à haut risque ⇄ Un souffle innocent place à haut risque
 + Une dose unique est prise avant le geste ⇄ Un traitement de 7 jours suit le geste
+~ Soins dentaires à risque infectieux cardiaque, quels patients ? Vrai ou faux ?
 
 @ edn-157-01-v58
 = Bactériémie et fongémie : vrai ou faux ? ⇒ Micro-organismes viables dans le sang, prouvés par hémoculture
 ~ Germes dans le sang, comment les interpréter ? Vrai ou faux ?
 ~ Hémocultures positives : vrai ou faux ?
 + Une candidémie impose un fond d’œil ⇄ Une levure dans le sang est une contamination banale
+~ Staphylocoque doré ou staphylocoque blanc dans un flacon : vrai ou faux ?
 
 @ r61-dia-h3-def1
 = Définition de la diarrhée : vrai ou faux ? ⇒ Vrai/Faux
@@ -23476,6 +23564,7 @@ x La contagion commence avec l’éruption ⇄ La contagion précède l’érupt
 ~ Diarrhée aiguë, persistante, chronique : vrai ou faux ?
 + Chronique au-delà de 4 semaines ⇄ Chronique au-delà de 7 jours
 + Aiguë en dessous de 14 jours ⇄ Aiguë en dessous de 6 semaines
+~ Nombre de selles, consistance et durée, les définitions : vrai ou faux ?
 
 @ r61-dia-h3-tiac1
 = Toxi-infection alimentaire collective : vrai ou faux ? ⇒ Vrai/Faux
@@ -23489,6 +23578,7 @@ x La contagion commence avec l’éruption ⇄ La contagion précède l’érupt
 ~ Repas de noces et vomissements en série : vrai ou faux ?
 ~ Gastroentérites groupées après un buffet : vrai ou faux ?
 + Salmonella est un agent fréquent ⇄ Helicobacter pylori est un agent fréquent
+~ Cantine et vomissements groupés, enquête et déclaration : vrai ou faux ?
 
 @ r61-tbc-m3-do1
 = Tuberculose, déclaration et isolement : vrai ou faux ? ⇒ Vrai/Faux
@@ -23517,6 +23607,7 @@ x L’amoxicilline est active ⇄ Une fluoroquinolone est active
 ~ Soulager un patient grippé : vrai ou faux ?
 ~ Ordonnance simple pour une grippe : vrai ou faux ?
 + L’oseltamivir vise surtout les patients à risque ⇄ L’oseltamivir vise tout patient jeune et sain
+~ Repos, paracétamol et boissons contre la grippe : vrai ou faux ?
 
 @ r61-herp-h3-lab1
 = Herpès labial récurrent : vrai ou faux ? ⇒ Vrai/Faux
@@ -23524,6 +23615,7 @@ x L’amoxicilline est active ⇄ Une fluoroquinolone est active
 ~ HSV-1 de la lèvre : vrai ou faux ?
 + Le soleil peut le déclencher ⇄ Le froid sec protège des récurrences
 + Contact avec un nouveau-né à éviter ⇄ Contact sans danger pour un nouveau-né
+~ Récurrences herpétiques de la lèvre : vrai ou faux ?
 
 @ r61-herp-r2-lab1
 = Herpès labial récurrent : vrai ou faux ? ⇒ Vrai/Faux
@@ -23537,6 +23629,7 @@ x Une PCR est requise pour le diagnostic ⇄ Le diagnostic est clinique
 ~ Souffle d’un asthmatique au laboratoire : vrai ou faux ?
 ~ Spirométrie et asthme : vrai ou faux ?
 + Une réversibilité complète est évocatrice ⇄ Une DLCO effondrée est évocatrice
+~ VEMS, réversibilité et débit de pointe de l’asthmatique : vrai ou faux ?
 
 @ r61-crist-w2-top1
 = Tophus goutteux : vrai ou faux ? ⇒ Vrai/Faux
@@ -23552,6 +23645,7 @@ x Ils sont irréversibles sous traitement ⇄ Ils régressent sous traitement hy
 ~ Fièvre et neutrophiles bas, à partir de quand ? Vrai ou faux ?
 + PNN < 500/mm³ ⇄ PNN < 2 000/mm³
 + Une baisse attendue sous 500 dans les 48 h compte ⇄ Une hausse attendue dans les 48 h est exigée
+~ Fièvre et neutrophiles bas, les critères chiffrés : vrai ou faux ?
 
 @ r61-ioa-m3-ost1
 = Douleur métaphysaire fébrile de l’enfant, siège et imagerie : vrai ou faux ? ⇒ Vrai/Faux
@@ -23579,6 +23673,7 @@ x Ils sont irréversibles sous traitement ⇄ Ils régressent sous traitement hy
 ~ Se faire vacciner en classe de 5e : vrai ou faux ?
 + L’accord des parents est nécessaire ⇄ L’accord de l’enfant suffit
 + Le vaccin est nonavalent ⇄ Le vaccin est vivant atténué
+~ La vaccination au collège contre les papillomavirus : vrai ou faux ?
 
 @ r61-icut-d3-porte1
 = Porte d’entrée d’une dermohypodermite de jambe : vrai ou faux ? ⇒ Vrai/Faux
@@ -23586,30 +23681,35 @@ x Ils sont irréversibles sous traitement ⇄ Ils régressent sous traitement hy
 ~ Jambe rouge et chaude, chercher la lésion d’entrée : vrai ou faux ?
 + Un ulcère de jambe peut servir d’entrée ⇄ Une varice sans plaie sert d’entrée
 + La traiter réduit les récidives ⇄ La traiter allonge l’antibiothérapie
+~ Le point d’entrée du streptocoque dans un érysipèle : vrai ou faux ?
 
 @ lot-155-27
 = Impétigo : vrai ou faux ? ⇒ Infection superficielle à S. aureus ou streptocoque A, contagieuse, de l’enfant ; impétiginisation sur dermatose
 ~ L’impétigo, croûtes couleur miel : vrai ou faux ?
 ~ Impétigo de l’enfant : vrai ou faux ?
 + Une éviction se discute si lésions non protégées ⇄ Une éviction de 3 semaines est requise
+~ L’impétigo à l’école : vrai ou faux ?
 
 @ edn-155-07-v58
 = Panaris : vrai ou faux ? ⇒ Infection aiguë des parties molles du doigt, S. aureus, après piqûre ; phlegmasique puis collecté
 ~ Panaris, doigt rouge et douloureux : vrai ou faux ?
 ~ Le panaris, infection du doigt : vrai ou faux ?
 + Une phase collectée relève de la chirurgie ⇄ Une phase collectée relève de bains antiseptiques
+~ Le panaris avant et après la collection : vrai ou faux ?
 
 @ edn-198-culture
 = Exclure une arthrite septique devant une monoarthrite aiguë : vrai ou faux ? ⇒ Ponction articulaire avec culture ; des cristaux n’excluent pas une infection
 ~ Un seul genou gonflé, est-ce infecté ? Vrai ou faux ?
 ~ Écarter une infection devant une articulation chaude : vrai ou faux ?
 + Le liquide part en bactériologie et en cytologie ⇄ Une radiographie normale écarte l’infection
+~ Liquide articulaire trouble, culture négative, que penser : vrai ou faux ?
 
 @ edn-198-colchicine
 = Traitement d’une crise de goutte : vrai ou faux ? ⇒ Colchicine précoce à faible dose, ou AINS, ou corticoïdes ; glaçage ; ne pas arrêter un hypouricémiant en cours
 ~ Gros orteil rouge et très douloureux, que donner ? Vrai ou faux ?
 ~ Traiter un accès goutteux : vrai ou faux ?
 + La dose est réduite en insuffisance rénale ⇄ La clarithromycine s’associe sans risque à la colchicine
+~ Le traitement d’un accès de goutte : vrai ou faux ?
 
 @ r61-ist-j3-hsv1
 = Herpès génital : vrai ou faux ? ⇒ Vrai/Faux
@@ -23617,6 +23717,7 @@ x Ils sont irréversibles sous traitement ⇄ Ils régressent sous traitement hy
 ~ Primo-infection génitale à HSV : vrai ou faux ?
 + Une PCR sur écouvillon confirme le diagnostic ⇄ Un examen au microscope à fond noir confirme le diagnostic
 + Des adénopathies inguinales l’accompagnent ⇄ Un chancre induré unique l’accompagne
+~ Herpès des organes génitaux, contagion et récidives : vrai ou faux ?
 
 @ r61-voy-vaccins
 = Vaccinations du voyageur : vrai ou faux ? ⇒ Fièvre jaune en centre agréé, une dose
@@ -23780,78 +23881,91 @@ x La forme vernale touche surtout la femme âgée ⇄ La forme vernale touche su
 ~ Cystite au cours de la vie : quelle part des femmes ?
 ~ Infection urinaire : combien de femmes en auront une ?
 - Environ une sur dix / Environ une sur cinquante / Environ une sur mille
+~ Risque de faire au moins une cystite dans sa vie quand on est une femme ?
 
 @ r61-hep-a3-chr1
 = Hépatite chronique : au-delà de quelle durée ? ⇒ 6 mois
 ~ Transaminases hautes : à partir de quand parle-t-on de chronicité ?
 ~ AgHBs positif : quelle durée affirme la chronicité ?
 - 6 semaines / 12 mois / 2 ans
+~ Hépatite C persistante : passé quel délai est-elle dite chronique ?
 
 @ r61-prov-ei-fievre
 = Fièvre chez un porteur de valve mécanique : quel examen avant tout antibiotique ? ⇒ Hémocultures répétées
 ~ Prothèse valvulaire et 38,5 °C : que prélever d’abord ?
 ~ Porteur de valve fébrile : quel prélèvement précède le traitement ?
 - Sérologie Lyme / Coproculture / Troponine
+~ Valve mécanique et fièvre isolée depuis deux jours : que faire avant de prescrire ?
 
 @ r61-dia-sro
 = Traitement de première intention d’une gastro-entérite du nourrisson ? ⇒ Soluté de réhydratation
 ~ Nourrisson, selles liquides et vomissements : que donner d’abord ?
 ~ Prévenir la déshydratation d’un bébé avec diarrhée : par quoi commencer ?
 - Bouillon de légumes salé / Métronidazole / Lait de soja dilué
+~ Bébé de 8 mois, cinq selles liquides, pas de choc : que donner à boire ?
 
 @ r61-exan-purpura
 = Fièvre et purpura avec un élément nécrotique de 4 mm : premier geste ? ⇒ Ceftriaxone IV ou IM immédiate
 ~ Fébrile avec une tache noire de plus de 3 mm : que faire ?
 ~ Suspicion de purpura fulminans : quelle action immédiate ?
 - Prednisone orale / Scanner cérébral / Transfusion de plaquettes
+~ Enfant fébrile, lésion purpurique nécrotique de 4 mm : que faire avant le transfert ?
 
 @ r61-dia-b3-tiac1
 = Toxi-infection alimentaire collective : définition ? ⇒ Au moins 2 cas, même aliment
 ~ À partir de quand parle-t-on de TIAC ?
 ~ Convives malades après un repas : quelle définition retenir ?
 - Au moins 3 cas en une semaine à l’hôpital / Un cas après un voyage / Au moins 2 cas de même âge
+~ Deux clients d’un même restaurant ont des vomissements : quel critère définit la TIAC ?
 
 @ r61-herp-photo-labial
 = Photographie : bouquet de vésicules sur la lèvre, à la jonction cutanéomuqueuse. Diagnostic ? ⇒ Herpès labial récurrent
 ~ Petites vésicules groupées au bord de la lèvre : quel diagnostic ?
 ~ « Bouton de fièvre » : quel nom médical ?
 - Perlèche candidosique / Chancre syphilitique / Carcinome épidermoïde de la lèvre
+~ Lèvre qui pique puis bouquet de vésicules, toujours au même endroit : diagnostic ?
 
 @ r61-herp-photo-zona
 = Photographie : vésicules en bande unilatérale sur l’hémithorax droit. Diagnostic ? ⇒ Zona thoracique
 ~ Éruption douloureuse en ceinture d’un seul côté : quel diagnostic ?
 ~ Vésicules suivant un dermatome du thorax : que lis-tu ?
 - Érysipèle / Gale / Pemphigoïde
+~ Douleur intercostale puis vésicules s’arrêtant à la ligne médiane : diagnostic ?
 
 @ r61-crist-tophus
 = Nodule sous-cutané blanc-jaunâtre de l’hélix chez un goutteux : diagnostic ? ⇒ Tophus
 ~ Dépôt crayeux sur l’oreille d’un hyperuricémique : de quoi s’agit-il ?
 ~ Petite masse blanche du pavillon après 15 ans de goutte : quel nom ?
 - Lipome / Xanthome / Calcinose
+~ Goutte ancienne, nodules crayeux des doigts et des oreilles : comment les nomme-t-on ?
 
 @ edn-191-01-v58
 = Quelle définition de la neutropénie fébrile ? ⇒ PNN < 500/mm³ et fièvre ≥ 38,3 °C
 ~ Neutropénie fébrile : quels chiffres ?
 ~ Fièvre après chimiothérapie : quels seuils imposent l’urgence ?
 - PNN < 2 000/mm³ et fièvre ≥ 38 °C / Lymphocytes < 500/mm³ et fièvre ≥ 38,3 °C / PNN < 1 000/mm³ et température ≥ 37,5 °C
+~ Dix jours après une chimiothérapie, frissons : quels chiffres font hospitaliser ?
 
 @ r61-grip-diag
 = Comment fait-on le diagnostic d’une grippe non compliquée en période épidémique ? ⇒ Cliniquement
 ~ Épidémie en cours, fièvre brutale et courbatures : comment affirmer la grippe ?
 ~ Faut-il un test pour une grippe simple en janvier ?
 - Par hémocultures / Par culture virale / Par scanner thoracique
+~ Fièvre, toux, courbatures en pleine épidémie chez un adulte jeune : quel moyen diagnostique ?
 
 @ edn-193-01-v58
 = Comment définit-on une vascularite ? ⇒ Inflammation de la paroi vasculaire
 ~ Que veut dire vascularite ?
 ~ Quelle lésion des vaisseaux définit ce groupe de maladies ?
 - Dilatation localisée d’une artère / Prolifération tumorale des capillaires / Dépôt de calcium dans la média
+~ Horton, périartérite noueuse, Takayasu : quel mécanisme lésionnel commun ?
 
 @ r61-ist-b3-hpv1
 = Vaccination contre les HPV en France : population cible ? ⇒ Filles et garçons de 11 à 14 ans
 ~ Papillomavirus : à qui propose-t-on le vaccin ?
 ~ Vacciner contre les HPV : quel âge et quel sexe ?
 - Filles et garçons de 6 à 8 ans / Femmes enceintes / Hommes de plus de 30 ans
+~ Collégiens invités à la vaccination contre les papillomavirus : quelle tranche d’âge ?
 
 @ r61-polyr-non-pharma
 = Mesures non pharmacologiques dans la polyarthrite rhumatoïde ? ⇒ Éducation thérapeutique ; Activité physique adaptée ; Ergothérapie et orthèses
@@ -25425,24 +25539,28 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Nodule inflammatoire centré par un poil et un bourbillon : diagnostic ?
 ~ Quelle infection donne un nodule nécrotique autour d’un poil ?
 - Anthrax / Kyste pilonidal / Folliculite superficielle
+~ Nodule de la nuque, bourbillon central autour d’un follicule : quelle infection ?
 
 @ r61-icut-photo-impetigo
 = Photo : croûtes jaune miel autour de la bouche d’un enfant : diagnostic ? ⇒ Impétigo croûteux
 ~ Enfant : croûtes mélicériques péribuccales, diagnostic ?
 ~ Quelle infection donne des croûtes couleur miel ?
 - Dermatite séborrhéique / Varicelle / Teigne
+~ École maternelle, lésions croûteuses jaunâtres contagieuses du visage : quelle maladie ?
 
 @ edn-200-02-v58
 = Qu’est-ce qu’une arthrite ? ⇒ Inflammation de la membrane synoviale
 ~ Arthrite : quel tissu est enflammé ?
 ~ Arthrite : quelle est sa définition ?
 - Inflammation d’une bourse séreuse / Infection de l’os / Rupture d’un ligament
+~ Genou chaud, gonflé, douloureux la nuit : quel phénomène anatomique définit l’arthrite ?
 
 @ r61-zoo-griffes
 = Quel germe cause la maladie des griffes du chat ? ⇒ Bartonella henselae
 ~ Adénopathie après griffure de chat : quel agent ?
 ~ Lymphadénite d’inoculation par un chat : bactérie en cause ?
 - Francisella tularensis / Borrelia burgdorferi / Sporothrix schenckii
+~ Papule de la main puis gros ganglion axillaire, chaton à la maison : quelle bactérie ?
 
 @ r61-herp-photo-varicelle
 = Photographie : vésicules, croûtes et macules mêlées sur tronc et cuir chevelu. Diagnostic ? ⇒ Varicelle

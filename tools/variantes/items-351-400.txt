@@ -7,6 +7,7 @@
 ~ Agitation d’un patient : que sais-tu ?
 ~ Agitation aux urgences : vrai ou faux ?
 + La glycémie est mesurée ⇄ Un scanner précède tout examen clinique
+~ Une agitation aiguë, causes et premières mesures : vrai ou faux ?
 
 @ r61-agit-b3-min1
 = Mineur hospitalisé en psychiatrie à la demande des parents : statut juridique ? ⇒ Soins libres
@@ -860,6 +861,7 @@ x On promet le secret absolu à l’adolescent ⇄ On ne promet pas un secret ab
 ~ « Il a des idées suicidaires » : que veut dire l’expression ?
 ~ Idéation suicidaire : de quoi parle-t-on ?
 - Peur de mourir / Prise de risque au volant
+~ « J’ai imaginé en finir » : comment définir cette idéation ?
 
 @ r61-sui-recontact
 = Dispositif qui garde le lien avec le suicidant après sa sortie des urgences ? ⇒ Recontact
@@ -1102,6 +1104,7 @@ x Il faut une ordonnance pour l’appeler ⇄ Toute personne peut l’appeler
 ~ Pense parfois à la mort sans projet : quelle urgence suicidaire ?
 ~ Patient aux idées noires floues, sans scénario : comment coter l’urgence ?
 - Maximale / Non évaluable
+~ « Parfois je voudrais disparaître », aucun scénario : quel degré d’urgence ?
 
 @ r61-sui-z2-urg1
 = Entretien et moyens létaux en crise suicidaire : vrai ou faux ? ⇒ Vrai/Faux
@@ -1126,6 +1129,7 @@ x Une promesse de ne rien faire suffit ⇄ Une promesse ne suffit pas à la prot
 ~ Suicide en France : que disent les chiffres ?
 ~ Suicide : tri du vrai et du faux.
 + Une tentative antérieure augmente le risque ⇄ Une tentative antérieure protège d’une récidive
+~ Le suicide en France, chiffres et profils : vrai ou faux ?
 
 @ r61-sui2-urgence
 = Crise suicidaire à urgence élevée : vrai ou faux ? ⇒ Ne pas laisser seul, retirer les moyens, hospitaliser, recontacter
@@ -1583,6 +1587,7 @@ x Seuls les dépressifs se suicident ⇄ On peut se suicider sans dépression
 ~ Ventre bloqué : que t’apprend l’examen ?
 ~ Examiner une occlusion : tri du vrai et du faux.
 + Orifices herniaires toujours palpés ⇄ Orifices herniaires examinés après le bloc
+~ Occlusion à l’examen, orifices herniaires et silence abdominal : vrai ou faux ?
 
 @ r61-occ-bio
 = Bilan biologique initial devant une occlusion ? ⇒ Ionogramme et créatinine ; Lactates ; NFS et CRP ; Groupe et RAI
@@ -1724,6 +1729,7 @@ x Une bouillie barytée orale est l’examen d’entrée ⇄ L’échographie es
 ~ Occlusion : que dit la prise de sang ?
 ~ Bilan sanguin d’une occlusion : tri du vrai et du faux.
 + Une créatinine élevée traduit la déshydratation ⇄ Une créatinine basse traduit la déshydratation
+~ Lactate, leucocytes et ionogramme d’un intestin obstrué : vrai ou faux ?
 
 @ r61-occ-m-asp1
 = Associer niveaux hydroaériques et siège de l’occlusion ⇒ Associer
@@ -2419,6 +2425,7 @@ x Elle lève une strangulation ⇄ Elle ne lève pas une strangulation
 ~ Affirmer une hémorragie digestive : que sais-tu ?
 ~ Selles noires : vrai ou faux ?
 + Un pouls rapide peut précéder la chute tensionnelle ⇄ Un pouls lent signe une hémorragie massive
+~ Toucher rectal, sonde gastrique, endoscopie devant un saignement : vrai ou faux ?
 
 @ lot-355-05
 = Causes d’hématémèse chez l’enfant ? ⇒ Sang maternel dégluti ; Œsophagite peptique ; Syndrome de Mallory-Weiss ; Carence en vitamine K du nouveau-né
@@ -2455,6 +2462,7 @@ x Elle lève une strangulation ⇄ Elle ne lève pas une strangulation
 ~ Enfant qui saigne par l’anus : que sais-tu ?
 ~ IIA et Meckel : vrai ou faux ?
 + Le Meckel se cherche par scintigraphie ⇄ Le Meckel se cherche par radiographie
+~ Rectorragie du petit enfant, deux causes chirurgicales : vrai ou faux ?
 
 @ lot-355-13
 = Mesures de prévention du saignement digestif ? ⇒ IPP sous AINS après 65 ans ; Éradication de Helicobacter pylori ; Bêtabloquant non cardiosélectif si grosses varices ; Éviter les AINS chez le cirrhotique
@@ -2580,6 +2588,7 @@ x Un ulcère est impossible avant 10 ans ⇄ Un ulcère est possible avant 10 an
 ~ IIA : que sais-tu ?
 ~ Bébé pâle qui pleure par accès : vrai ou faux ?
 + Le pic se situe avant 2 ans ⇄ Le pic se situe au premier mois
+~ Boudin intestinal du nourrisson, diagnostic et réduction : vrai ou faux ?
 
 @ r61-hdig-l-end1
 = Stade de Forrest et aspect : appariez. ⇒ Appariement
@@ -2591,12 +2600,14 @@ x Un ulcère est impossible avant 10 ans ⇄ Un ulcère est possible avant 10 an
 ~ Sang vomi ou selles noires : que sais-tu ?
 ~ Hémorragie digestive haute ou basse : vrai ou faux ?
 + Une réanimation précède l’endoscopie ⇄ Une endoscopie précède la réanimation
+~ Où saigne-t-il ? Hématémèse, méléna et fibroscopie : vrai ou faux ?
 
 @ r61-hdig-m3-prev1
 = Prévention des hémorragies digestives : vrai ou faux ? ⇒ Vrai/Faux
 ~ Éviter une hémorragie digestive : que sais-tu ?
 ~ Prévenir ulcère et varices : vrai ou faux ?
 + Un IPP protège un sujet âgé sous AINS ⇄ Un antiacide protège un sujet âgé sous AINS
+~ IPP, éradication d’Helicobacter et bêtabloquant en prévention : vrai ou faux ?
 
 @ r61-hdig-n-enf1
 = Hématémèse : associer âge ou contexte et cause ⇒ Associer
@@ -3103,6 +3114,7 @@ x Une réévaluation est prévue à un mois ⇄ Une réévaluation est prévue �
 ~ Appendicite : que valent les analyses ?
 ~ Prise de sang et urines devant une appendicite : tri du vrai et du faux.
 + Une hyperleucocytose est fréquente ⇄ Une leucopénie est fréquente
+~ CRP normale et douleur en fosse iliaque droite : vrai ou faux ?
 
 @ r61-app-c3-tromp1
 = Appendicite avant 4 ans : pourquoi le diagnostic est-il tardif ? ⇒ Symptômes atypiques ; Examen difficile ; Diarrhée trompeuse
@@ -4074,6 +4086,7 @@ x Un enfant qui ne bouge plus va mieux ⇄ Un enfant figé dans son lit inquièt
 ~ Péritonite : que trouve l’examen ?
 ~ Ventre de bois : tri du vrai et du faux.
 + Le toucher rectal est douloureux ⇄ Le toucher rectal est normal en règle
+~ Palper un abdomen infecté, selon l’âge et le terrain : vrai ou faux ?
 
 @ r61-peri-s-img1
 = Suspicion de péritonite : place de l’abdomen sans préparation ? ⇒ Plus recommandé
@@ -4445,6 +4458,7 @@ x Le ventre respire normalement ⇄ Le ventre ne suit plus la respiration
 ~ Affirmer une pancréatite : que sais-tu ?
 ~ Critères d’une pancréatite : vrai ou faux ?
 + La douleur épigastrique est un critère ⇄ La fièvre est un critère
+~ Combien de critères pour une pancréatite, et lesquels ? Vrai ou faux ?
 
 @ r61-panc-n-bil1
 = Pancréatite biliaire : CPRE en urgence si ? ⇒ Angiocholite
@@ -4883,6 +4897,7 @@ x L’IRM ne voit pas les calculs du cholédoque ⇄ La bili-IRM voit les calcul
 ~ Bébé conscient qui s’étouffe sans bruit : que faire ?
 ~ Nourrisson à la toux muette : quel premier geste ?
 - Le secouer par les pieds / Lui donner à boire
+~ Nourrisson de 8 mois, morceau de pomme, aucun son : quel geste avant les compressions ?
 
 @ r61-dra-f3-grav1
 = Détresse respiratoire : signes d’épuisement imminent ? ⇒ Bradypnée ; Respiration abdominale paradoxale ; Somnolence
@@ -4929,6 +4944,7 @@ x On balaye la bouche au doigt à l’aveugle ⇄ On ne retire que ce qu’on vo
 ~ Radiographie : œdème pulmonaire cardiaque ou lésionnel ?
 ~ Œdème du poumon à la radio : tri du vrai et du faux.
 + Des lignes de Kerley peuvent se voir ⇄ Un poumon trop clair est typique
+~ Opacités en ailes de papillon et lignes de Kerley : vrai ou faux ?
 
 @ r61-dra-heimlich
 = Ordonne les gestes devant un adulte conscient qui s’étouffe et ne peut plus tousser ⇒ Claques dans le dos, puis compressions abdominales, puis RCP si inconscient
@@ -4952,6 +4968,7 @@ x On balaye la bouche au doigt à l’aveugle ⇄ On ne retire que ce qu’on vo
 ~ Adulte qui s’étouffe : que sais-tu ?
 ~ Aliment coincé dans les voies aériennes : vrai ou faux ?
 + Toux inefficace : claques puis compressions abdominales ⇄ Toux inefficace : boire de l’eau
+~ Fausse route au restaurant, gestes et suites : vrai ou faux ?
 
 @ r61-dra-l3-ce1
 = Corps étranger chez l’enfant de plus de 1 an, toux inefficace : ordre des gestes ⇒ Ordre
@@ -5120,18 +5137,21 @@ x On balaye la bouche au doigt à l’aveugle ⇄ On ne retire que ce qu’on vo
 ~ Il s’est étouffé puis va bien : où envoyer l’enfant ?
 ~ Objet peut-être inhalé, examen normal : quelle orientation ?
 - Médecine scolaire / Consultation d’allergologie dans un mois
+~ Quinte brutale en mangeant des cacahuètes, puis plus rien : où adresser l’enfant ?
 
 @ r61-dra-s3-par1
 = Adulte avec obstruction partielle des voies aériennes : conduite ? ⇒ Encourager à tousser
 ~ Adulte qui s’étouffe mais parle encore : que faire ?
 ~ Morceau de viande, il tousse et respire : quelle conduite ?
 - Trachéotomie / Position allongée
+~ Convive rouge qui s’étouffe mais répond : faut-il un Heimlich, ou autre chose ?
 
 @ r61-dra-s3-tou1
 = Enfant qui s’étouffe avec une toux efficace : conduite ? ⇒ Encourager à tousser
 ~ Enfant qui s’étouffe mais tousse fort : que faire ?
 ~ Morceau avalé de travers, il crie encore : quelle conduite ?
 - Bouche-à-bouche / Boire un verre d’eau
+~ Bille avalée de travers, enfant bruyant et rose : quelle attitude immédiate ?
 
 @ r61-dra-sdra
 = Hypoxémie sévère, opacités bilatérales, une semaine après une pancréatite, cœur normal ? ⇒ SDRA
@@ -5154,6 +5174,7 @@ x On balaye la bouche au doigt à l’aveugle ⇄ On ne retire que ce qu’on vo
 ~ Pourquoi ne voit-on presque plus d’épiglottites chez l’enfant ?
 ~ Quel vaccin a fait disparaître l’épiglottite ?
 - Vaccin contre la coqueluche / Usage du paracétamol
+~ Enfant assis, bave, voix étouffée : pourquoi ce tableau a-t-il presque disparu ?
 
 @ r61-dra-t3-pnm1
 = Pneumonie grave de l’adulte : prélèvements microbiologiques ? ⇒ Hémocultures ; Antigénuries légionelle et pneumocoque ; Prélèvement respiratoire
@@ -5365,12 +5386,14 @@ x L’âge typique est 10 ans ⇄ L’âge typique est de 1 à 3 ans
 ~ Gaz du sang : lequel fait appeler le réanimateur ?
 ~ Détresse respiratoire : quel duo pH et PaCO2 inquiète ?
 - pH 7,40 et PaCO2 40 / pH 7,45 et PaCO2 35
+~ Asthme épuisé, gaz du sang : quels chiffres de pH et de PaCO2 alarment ?
 
 @ r61-dra-z2-lar1
 = Laryngite sévère de l’enfant : traitement en plus du corticoïde ? ⇒ Adrénaline en aérosol
 ~ Laryngite avec gêne au repos : que faire respirer à l’enfant ?
 ~ Stridor au repos : quel médicament nébuliser ?
 - Codéine / Sérum glucosé en aérosol
+~ Laryngite avec tirage, dexaméthasone donnée : que nébuliser en plus ?
 
 @ r61-v69-359-01
 = Nourrisson polypnéique qui geint : quel étage respiratoire est atteint ? ⇒ Alvéoles
@@ -5670,6 +5693,7 @@ x L’âge typique est 10 ans ⇄ L’âge typique est de 1 à 3 ans
 ~ Pneumothorax : que veut dire ce mot ?
 ~ Poumon décollé de la paroi : qu’y a-t-il dans la plèvre ?
 - Sang dans le poumon / Graisse dans la plèvre
+~ Épanchement gazeux autour du poumon : quelle définition en quelques mots ?
 
 @ edn-360-decompression
 = Exsufflation d’un pneumothorax : vrai ou faux ? ⇒ Aiguille ou cathéter, 2e espace médioclaviculaire, primaire symptomatique, en ambulatoire possible
@@ -5709,6 +5733,7 @@ x On pique au milieu du sternum ⇄ On ne pique jamais le sternum
 ~ Bulle d’emphysème ou pneumothorax ? Quel examen tranche ?
 ~ Radio douteuse sur poumon emphysémateux : que demander ?
 - Bronchoscopie / Doppler veineux
+~ Emphysème sévère, hyperclarté apicale ambiguë sur la radio : quel examen ?
 
 @ r61-pnx-c-rad1
 = Situation et examen du pneumothorax : appariez. ⇒ Appariement
@@ -5774,6 +5799,7 @@ x On pique au milieu du sternum ⇄ On ne pique jamais le sternum
 ~ Pneumothorax : petit ou grand ? Vrai ou faux ?
 ~ Mesurer un pneumothorax : que sais-tu ?
 + Le cliché est fait en inspiration ⇄ Le cliché est fait couché en règle
+~ Décollement pleural gazeux, seuils français et britannique : vrai ou faux ?
 
 @ r61-pnx-l3-eti1
 = Associer chaque pneumothorax à son contexte ⇒ Appariement
@@ -6288,6 +6314,7 @@ x Le tabac n’a pas d’influence ⇄ Le tabac augmente les récidives
 ~ Cheville tordue : que sais-tu d’Ottawa ?
 ~ Radio de cheville ou pas ? Vrai ou faux ?
 + L’os naviculaire est palpé ⇄ Le tibia proximal est palpé
+~ Entorse de cheville, qui radiographier ? Vrai ou faux ?
 
 @ r61-pa-menisque
 = Signes d’une lésion méniscale ? ⇒ Douleur de l’interligne ; Blocage du genou ; Manœuvre de McMurray positive ; Épanchement
@@ -6816,6 +6843,7 @@ x Le patient dort bien ⇄ La douleur empêche de dormir
 ~ Loge musculaire sous pression après une opération : que sais-tu ?
 ~ Syndrome des loges postopératoire : tri du vrai et du faux.
 + La douleur résiste aux antalgiques ⇄ La douleur cède au paracétamol
+~ Douleur disproportionnée après une plaque de tibia : vrai ou faux ?
 
 @ r61-prot-e-mat1
 = Ostéosynthèse consolidée, plaque saillante douloureuse : conduite possible ? ⇒ Ablation du matériel
@@ -7197,6 +7225,7 @@ x On traite sans reprendre au bloc ⇄ Une reprise au bloc est en général néc
 ~ Hanche cassée du sujet âgé : que sais-tu ?
 ~ Opérer une hanche fracturée : vrai ou faux ?
 + Un lever précoce est recherché ⇄ Un repos au lit de six semaines est prescrit
+~ Bloc antalgique et date de l’opération d’une hanche : vrai ou faux ?
 
 @ r61-frac-o3-eir1
 = Fracture de Pouteau-Colles : signes cliniques ? ⇒ Déformation en dos de fourchette ; Horizontalisation de la ligne bistyloïdienne ; Chute sur la paume ; Examen du nerf médian
@@ -7522,6 +7551,7 @@ x On attend une semaine pour opérer ⇄ On opère si possible dans les 48 heure
 ~ Radio d’un enfant fracturé : que sais-tu ?
 ~ Imager un os d’enfant : vrai ou faux ?
 + Une fracture peut passer inaperçue au début ⇄ Un cartilage de croissance est opaque à la radio
+~ Quels clichés pour un enfant tombé du trampoline : vrai ou faux ?
 
 @ lot-364-09
 = Quels signes de gravité rechercher dans une fracture supracondylienne ? ⇒ Pouls radial absent ; Impossibilité de faire le signe OK ; Menace cutanée ; Douleur à l’extension passive des doigts
@@ -7584,6 +7614,7 @@ x On attend une semaine pour opérer ⇄ On opère si possible dans les 48 heure
 ~ Bébé au fémur cassé sans explication : que faire ?
 ~ Fracture inexpliquée d’un nourrisson : quelle conduite ?
 - Rendez-vous de rééducation / Dosage de vitamine D et retour chez lui
+~ Fracture fémorale à 5 mois, récit parental incohérent : quelle décision aux urgences ?
 
 @ r61-frenf-r-cl1
 = Condyle latéral, déplacement et suivi : vrai ou faux ? ⇒ Évaluer
@@ -8332,12 +8363,14 @@ x La peau abîmée se plâtre sans regarder ⇄ La peau est inspectée avant
 ~ Tu viens de te piquer : que faire ?
 ~ Nettoyer après un AES : tri du vrai et du faux.
 + La plaie est lavée à l’eau et au savon ⇄ La plaie est brossée à l’alcool pur
+~ Le lavage d’une piqûre accidentelle : vrai ou faux ?
 
 @ r61-aes-projection
 = Projection de sang dans l’œil : premier geste ? ⇒ Rinçage abondant pendant 5 minutes
 ~ Sang dans l’œil d’un soignant : que faire aussitôt ?
 ~ Projection oculaire de sang : quel premier réflexe ?
 - Couvrir l’œil d’un pansement / Eau de Javel diluée
+~ Éclaboussure de sang dans la conjonctive au bloc : quelle conduite immédiate ?
 
 @ r61-aes-q2-src1
 = Sérologies chez la personne source d’un AES : vrai ou faux ? ⇒ Vrai/Faux
@@ -8362,6 +8395,7 @@ x Une source inconnue interdit le traitement ⇄ Un traitement reste possible si
 ~ Soignant piqué : quel suivi ?
 ~ Après un AES : tri du vrai et du faux.
 + La plaie est lavée puis désinfectée ⇄ La plaie est pressée pour faire saigner
+~ Sérologies à J0 puis à distance d’une piqûre : vrai ou faux ?
 
 @ r61-aes-t3-pea1
 = Projection de sang sur une peau saine, intacte : accident d’exposition au sang ? ⇒ Non, pas d’effraction ni de lésion
@@ -8374,6 +8408,7 @@ x Une source inconnue interdit le traitement ⇄ Un traitement reste possible si
 ~ Piqûre avec un sang infecté par l’hépatite C : quel risque ?
 ~ Hépatite C : combien de piqûres contaminent ?
 - Environ 10 à 15 % / Environ 50 %
+~ Infirmier piqué, patient source porteur du VHC : quelle probabilité de contamination ?
 
 @ r61-aes-v-def
 = Accident d’exposition aux liquides biologiques : vrai ou faux ? ⇒ Piqûre, coupure, projection muqueuse
@@ -8726,12 +8761,14 @@ x On attend la sérologie à 3 mois pour agir ⇄ On agit dans les 48 à 72 heur
 ~ Avant et après la pose d’un plâtre : vrai ou faux ?
 ~ Éviter les complications d’une immobilisation : vrai ou faux ?
 + Une douleur sous plâtre impose une consultation ⇄ Une douleur sous plâtre se traite par antalgique au téléphone
+~ Poser un plâtre sans dommage : vrai ou faux ?
 
 @ lot-357-01
 = Péritonite aiguë : vrai ou faux ? ⇒ Inflammation aiguë du péritoine, urgence médicochirurgicale, mortalité élevée
 ~ La péritonite, ventre de bois et fièvre : vrai ou faux ?
 ~ Inflammation aiguë du péritoine : vrai ou faux ?
 + Une perforation digestive en est une cause ⇄ Une gastroentérite virale en est la cause habituelle
+~ Une péritonite aiguë, signes et causes : vrai ou faux ?
 
 @ r61-agit-l3-sdc1
 = Syndrome délirant et soins sans consentement : vrai ou faux ? ⇒ Vrai/Faux
@@ -8739,12 +8776,14 @@ x On attend la sérologie à 3 mois pour agir ⇄ On agit dans les 48 à 72 heur
 ~ Soins psychiatriques contraints, les cadres : vrai ou faux ?
 + SDT : demande d’un proche ⇄ SDT : demande du maire
 + Un juge contrôle la mesure avant le 12e jour ⇄ Un juge contrôle la mesure au 3e mois
+~ Certificats, tiers et préfet devant un délire agité : vrai ou faux ?
 
 @ pa-tableau
 = Diagnostic de pancréatite aiguë : vrai ou faux ? ⇒ Douleur épigastrique transfixiante, position antalgique, lipase > 3N
 ~ Douleur épigastrique en barre : vrai ou faux ?
 ~ Reconnaître une pancréatite : vrai ou faux ?
 + Deux critères sur trois suffisent au diagnostic ⇄ Un scanner est requis pour affirmer le diagnostic
+~ Lipase et scanner, affirmer une pancréatite : vrai ou faux ?
 
 @ r61-panc-m3-dg1
 = Douleur pancréatique et lipasémie : vrai ou faux ? ⇒ Vrai/Faux
@@ -8752,6 +8791,7 @@ x On attend la sérologie à 3 mois pour agir ⇄ On agit dans les 48 à 72 heur
 ~ Lipase haute et douleur, comment conclure ? Vrai ou faux ?
 + Le dosage unique suffit au diagnostic ⇄ Le dosage est répété chaque jour pour suivre l’évolution
 + La position en chien de fusil soulage ⇄ La marche soulage
+~ Lipase, douleur et irradiation, les arguments d’une pancréatite : vrai ou faux ?
 
 @ r61-panc-o3-diag1
 = Lipasémie et pancréatite aiguë : vrai ou faux ? ⇒ Vrai/Faux
@@ -8759,6 +8799,7 @@ x On attend la sérologie à 3 mois pour agir ⇄ On agit dans les 48 à 72 heur
 ~ Interpréter une lipasémie : vrai ou faux ?
 + Une lipase haute sans douleur laisse un doute ⇄ Une lipase haute sans douleur suffit au diagnostic
 + La cause se cherche par une échographie ⇄ La cause se cherche par une radiographie du ventre
+~ Lipase à 5 N sans douleur, que penser ? Vrai ou faux ?
 
 @ r61-panq-l3-aig1
 = Attaque de panique en aigu : vrai ou faux ? ⇒ Vrai/Faux
@@ -8766,12 +8807,14 @@ x On attend la sérologie à 3 mois pour agir ⇄ On agit dans les 48 à 72 heur
 ~ Calmer une attaque de panique : vrai ou faux ?
 + Une cause organique est éliminée au premier épisode ⇄ Un scanner cérébral est fait à chaque épisode
 + Un lieu calme et isolé est proposé ⇄ Une contention physique est proposée
+~ Rassurer, isoler, benzodiazépine, gérer une crise d’angoisse : vrai ou faux ?
 
 @ r61-prot-infection
 = Suspicion d’infection sur prothèse : vrai ou faux ? ⇒ Ponction avant antibiotique, avis chirurgical urgent
 ~ Prothèse de hanche infectée ? Vrai ou faux ?
 ~ Genou prothétique chaud et douloureux : vrai ou faux ?
 + Plusieurs prélèvements profonds sont faits au bloc ⇄ Un écouvillon de la cicatrice identifie le germe
+~ Prothèse articulaire douloureuse et CRP élevée : vrai ou faux ?
 
 @ lot-365-09
 = Syndrome des loges sous plâtre : vrai ou faux ? ⇒ Douleur à l’étirement passif, pouls conservés, aponévrotomie urgente
@@ -8813,6 +8856,7 @@ x Le lever attend la consolidation ⇄ Le lever est précoce
 ~ Peur intense et brutale avec tachycardie : vrai ou faux ?
 ~ Crise d’angoisse, critères et durée : vrai ou faux ?
 + Des paresthésies font partie des symptômes ⇄ Une perte de connaissance fait partie des symptômes
+~ L’attaque de panique, déroulé et symptômes : vrai ou faux ?
 
 @ r61-pa-m3-lux1
 = Luxation antéro-interne de l’épaule : vrai ou faux ? ⇒ Vrai/Faux
@@ -8845,48 +8889,56 @@ x Le lever attend la consolidation ⇄ Le lever est précoce
 ~ Thorax distendu, trachée déviée, collapsus : que faire ?
 ~ Pneumothorax sous tension : quelle action sans attendre l’image ?
 - Intubation d’abord / Remplissage et surveillance / Drain posé le lendemain
+~ Traumatisé thoracique, tympanisme, jugulaires turgescentes, collapsus : quel geste salvateur ?
 
 @ edn-358-01-v58
 = Combien de critères faut-il pour retenir une pancréatite aiguë ? ⇒ 2 critères sur 3
 ~ Pancréatite aiguë : quelle règle de diagnostic ?
 ~ Douleur, lipase, imagerie : combien suffisent pour conclure ?
 - 3 critères sur 5 / 2 critères sur 5 / 3 critères sur 4
+~ Lipase à 4 N et douleur typique, sans scanner : le compte y est-il ? Quelle règle ?
 
 @ lot-357-10
 = Imagerie de référence chez l’adulte stable suspect de péritonite ? ⇒ Scanner abdominopelvien injecté
 ~ Ventre de bois, hémodynamique correcte : quelle image demander ?
 ~ Trouver la cause d’une péritonite de l’adulte : quel examen ?
 - Transit aux hydrosolubles / Coloscopie / Laparoscopie sans imagerie
+~ Contracture, pneumopéritoine probable, patient stable : quelle imagerie trouve la perforation ?
 
 @ edn-355-01-v58
 = Repère anatomique séparant hémorragie digestive haute et basse ? ⇒ Angle de Treitz
 ~ Où passe la limite entre saignement haut et bas ?
 ~ Jonction duodéno-jéjunale : quel repère sépare les hémorragies digestives ?
 - Ampoule de Vater / Angle colique gauche / Ligament rond
+~ Méléna ou rectorragie : quelle frontière anatomique distingue haut et bas ?
 
 @ lot-362-06
 = Douleur brutale et membre raccourci en rotation interne après PTH : conduite ? ⇒ Radiographie puis réduction
 ~ Prothèse de hanche, craquement puis jambe bloquée vers l’intérieur : que faire ?
 ~ Suspicion de luxation de prothèse : quelle prise en charge ?
 - Scintigraphie osseuse / Traction au lit pendant 3 semaines / Reprise de la marche avec cannes
+~ Hanche opérée il y a 3 semaines, douleur soudaine en se baissant, membre court : conduite ?
 
 @ lot-363-15
 = Imagerie de première intention devant une suspicion de fracture du radius distal ? ⇒ Radiographies face et profil
 ~ Poignet en dos de fourchette : quelle image d’abord ?
 ~ Chute sur la paume, poignet déformé : que demander ?
 - Arthroscanner / Cliché de face seul / Scanner corps entier
+~ Déformation du poignet après une chute : quels clichés prescrire ?
 
 @ lot-355-07
 = Cause la plus fréquente d’hémorragie digestive haute ? ⇒ Ulcère gastroduodénal
 ~ Hématémèse : quelle lésion en premier par fréquence ?
 ~ Saignement au-dessus de l’angle de Treitz : quelle cause domine ?
 - Œsophagite peptique / Angiodysplasie gastrique / Ulcération de Dieulafoy
+~ Vomissement de sang rouge sans cirrhose connue : quelle étiologie domine ?
 
 @ edn-357-06-v58
 = Première cause de péritonite chez l’enfant ? ⇒ Appendicite aiguë perforée
 ~ Ventre de bois à 9 ans : quelle origine la plus probable ?
 ~ Quelle cause domine dans les péritonites pédiatriques ?
 - Diverticule de Meckel perforé / Pancréatite aiguë / Perforation par ingestion de caustique
+~ Enfant opéré d’une péritonite : quelle cause trouve le plus souvent le chirurgien ?
 
 @ lot-366-03
 = Facteurs augmentant le risque de transmission après un AES ? ⇒ Blessure profonde ; Aiguille creuse ayant servi en intraveineux ; Charge virale élevée de la source ; Absence de gants

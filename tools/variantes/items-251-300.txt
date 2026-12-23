@@ -1206,6 +1206,7 @@ x Les œdèmes apparaissent avant toute prise de poids ⇄ Le poids augmente ava
 ~ Chaussures trop serrées par rétention de sel : à quelle heure est-ce pire ?
 ~ Quand mesurer le tour de cheville pour voir l’œdème le plus gros ?
 - En pleine nuit / Après la sieste / Au petit-déjeuner
+~ Insuffisance cardiaque et marques de chaussettes : quel moment de la journée est le pire ?
 
 @ r61-v69-257-02
 = Œdèmes résistants au furosémide : quelle classe de diurétique ajouter ? ⇒ Thiazidique
@@ -1642,6 +1643,7 @@ x Les œdèmes apparaissent avant toute prise de poids ⇄ Le poids augmente ava
 ~ Bandelette et protéines : que sais-tu ?
 ~ Dépister une protéinurie : tri du vrai et du faux.
 x Une bandelette négative exclut un myélome ⇄ Une bandelette négative n’exclut pas un myélome
+~ La bandelette urinaire et l’albumine : vrai ou faux ?
 
 @ edn-259-hematurie
 = Bilan initial d’un syndrome néphrotique de l’adulte ? ⇒ Albuminémie ; Créatininémie ; Recherche d’hématurie ; Bilan lipidique
@@ -1734,6 +1736,7 @@ x Une bandelette négative exclut un myélome ⇄ Une bandelette négative n’e
 ~ Syndrome néphrotique : que sais-tu ?
 ~ Albumine basse et protéinurie massive : vrai ou faux ?
 + Protéinurie > 3 g/24 h ⇄ Protéinurie > 0,3 g/24 h
+~ Œdèmes et protéinurie abondante, les seuils : vrai ou faux ?
 
 @ r61-snep-n2-phy1
 = Protéinurie physiologique de l’adulte : seuil ? ⇒ < 150 mg/24 h
@@ -2023,6 +2026,7 @@ x Le risque infectieux est nul sans corticoïdes ⇄ Le risque infectieux existe
 ~ Prouver une hématurie : que sais-tu ?
 ~ Urines rouges, est-ce du sang ? Vrai ou faux ?
 + La betterave peut colorer les urines ⇄ La banane peut colorer les urines
+~ Bandelette positive au sang, la suite du raisonnement : vrai ou faux ?
 
 @ edn-260-retention
 = Signes de gravité d’une hématurie macroscopique caillotante ? ⇒ Globe vésical par caillotage ; Tachycardie et hypotension ; Hémoglobine à 7 g/dL ; INR à 6 sous AVK
@@ -2765,6 +2769,7 @@ x Un anticoagulant suffit à expliquer une hématurie ⇄ Sous anticoagulant, on
 ~ Rein interstitiel chronique : que sais-tu ?
 ~ NIC : vrai ou faux ?
 + Une leucocyturie sans germe est possible ⇄ Une albuminurie massive est la règle
+~ Néphropathie interstitielle chronique, urines et acidose : vrai ou faux ?
 
 @ r61-v69-262-01
 = Néphropathie interstitielle chronique : pourquoi le régime sans sel est-il mal supporté ? ⇒ Perte de sel urinaire
@@ -2967,6 +2972,7 @@ x Un anticoagulant suffit à expliquer une hématurie ⇄ Sous anticoagulant, on
 ~ Anémie d’un MRC : que sais-tu ?
 ~ EPO : vrai ou faux ?
 + Une HTA peut apparaître sous EPO ⇄ Une hypotension peut apparaître sous EPO
+~ Cible d’hémoglobine d’un dialysé sous érythropoïétine : vrai ou faux ?
 
 @ r61-irc-c3-iec1
 = MRC sous IEC déshydratée : mécanisme de l’insuffisance rénale aiguë ? ⇒ Perte de la vasoconstriction efférente
@@ -3240,6 +3246,7 @@ x Un anticoagulant suffit à expliquer une hématurie ⇄ Sous anticoagulant, on
 ~ Protéger le rein : quels médicaments associer ?
 ~ Néphroprotection : tri du vrai et du faux.
 + Une hausse modérée de créatinine sous IEC est tolérée ⇄ Une hausse modérée de créatinine sous IEC impose l’arrêt
+~ IEC, gliflozine et sartan, que peut-on associer ? Vrai ou faux ?
 
 @ r61-irc-s3-pca1
 = Arguments biologiques phosphocalciques en faveur d’une maladie rénale chronique ? ⇒ Hypocalcémie ; Hyperparathyroïdie secondaire ; Hyperphosphatémie
@@ -3672,6 +3679,7 @@ x Il faut manger beaucoup de sel ⇄ Le sel est limité à environ 6 g par jour
 ~ Traiter un calcul : que sais-tu ?
 ~ Calculs rénaux et urétéraux : vrai ou faux ?
 + Une fièvre impose un drainage ⇄ Une fièvre impose une lithotritie
+~ Le traitement d’un calcul urinaire : vrai ou faux ?
 
 @ edn-265-fievre
 = Quels éléments définissent une colique néphrétique compliquée ? ⇒ Fièvre à 39 °C ; Anurie ; Rein unique ; Douleur résistant à la morphine
@@ -4334,6 +4342,7 @@ x Le sel protège des calculs ⇄ Trop de sel favorise les calculs
 ~ Perfuser du potassium : que sais-tu ?
 ~ KCl en perfusion : vrai ou faux ?
 + Une injection directe peut tuer ⇄ Une injection directe est la voie d’urgence
+~ Ampoule de KCl, dilution et vitesse : vrai ou faux ?
 
 @ r61-el-a3-nag1
 = Hyponatrémie : principal déterminant des symptômes ? ⇒ La rapidité d’installation
@@ -4486,6 +4495,7 @@ x Le sel protège des calculs ⇄ Trop de sel favorise les calculs
 ~ Kaliémie à 3,1, ECG normal : que donner ?
 ~ Hypokaliémie bien tolérée : quel traitement ?
 - Bicarbonate de sodium oral / Furosémide
+~ Kaliémie à 3,2 sous diurétique, aucun symptôme : quel traitement et quelle voie ?
 
 @ r61-el-g3-hkcause1
 = Hypokaliémie : causes par pertes rénales ? ⇒ Diurétiques thiazidiques ; Hyperaldostéronisme primaire ; Consommation de réglisse
@@ -4523,6 +4533,7 @@ x Le sel protège des calculs ⇄ Trop de sel favorise les calculs
 ~ Potassium à 2,0 : que faire ? Vrai ou faux ?
 ~ Hypokaliémie grave : que sais-tu du traitement ?
 + Un apport IV est nécessaire ⇄ Un apport oral suffit
+~ Kaliémie à 2 mmol/L et scope, corriger vite et bien : vrai ou faux ?
 
 @ r61-el-m-at1
 = Acidose tubulaire distale (type 1) : caractéristiques ? ⇒ Hypokaliémie ; pH urinaire > 5,5 ; Néphrocalcinose ; Lithiases
@@ -4539,6 +4550,7 @@ x Le sel protège des calculs ⇄ Trop de sel favorise les calculs
 ~ Corriger un sodium bas : que sais-tu ?
 ~ Hyponatrémie symptomatique : vrai ou faux ?
 + Une correction trop rapide lèse le pont ⇄ Une correction trop rapide lèse le rein
+~ Sodium à 112 et convulsions, vitesse de correction : vrai ou faux ?
 
 @ r61-el-n2-hca1
 = Hypocalcémie confirmée : dosages d’orientation ? ⇒ PTH ; Magnésémie ; 25-OH vitamine D ; Phosphatémie
@@ -4555,6 +4567,7 @@ x Le sel protège des calculs ⇄ Trop de sel favorise les calculs
 ~ K⁺ très bas avec troubles à l’ECG : que sais-tu ?
 ~ Corriger une hypokaliémie grave : vrai ou faux ?
 + Le débit reste sous 1 à 1,5 g/h ⇄ Le débit atteint 5 g/h
+~ Onde U, extrasystoles et potassium effondré, le traitement : vrai ou faux ?
 
 @ r61-el-ov1-hna
 = Sujet âgé dépendant, fièvre, apports hydriques insuffisants : trouble ionique attendu ? ⇒ Hypernatrémie
@@ -4663,6 +4676,7 @@ x Le sel protège des calculs ⇄ Trop de sel favorise les calculs
 ~ Potassium sanguin : que sais-tu ?
 ~ Kaliémie et seuils : tri du vrai et du faux.
 + Une hémolyse du tube la surestime ⇄ Une hémolyse du tube la sous-estime
+~ Normes du potassium et hémolyse du tube : vrai ou faux ?
 
 @ r61-el-r3-ecg1
 = Hypokaliémie : signes électrocardiographiques ? ⇒ Onde U ; Aplatissement de l’onde T ; Sous-décalage du ST
@@ -4702,12 +4716,14 @@ x Le sel protège des calculs ⇄ Trop de sel favorise les calculs
 ~ Potassium à {5,3-5,8} sous IEC protecteur du rein : quel but ?
 ~ Hyperkaliémie modérée sous ramipril : que cherche-t-on à préserver ?
 - Doubler la dose d’IEC / Supprimer tout légume
+~ Ramipril utile, kaliémie à {5,3-5,8} : pourquoi donner une résine plutôt que l’arrêter ?
 
 @ r61-el-s3-hks1
 = Hypokaliémie sévère : seuil de kaliémie ? ⇒ < 2,5 mmol/L
 ~ Sous quelle kaliémie l’hypokaliémie est-elle sévère ?
 ~ Potassium dangereusement bas : quel chiffre ?
 - < 3 mmol/L / < 2 mmol/L
+~ Crampes, paralysie, onde U : quel chiffre signe une forme sévère ?
 
 @ r61-el-s3-hna1
 = Hypernatrémie : soluté de correction adapté ? ⇒ Glucosé 5 % ou NaCl 0,45 %
@@ -5872,6 +5888,7 @@ x L’ECG est inutile ⇄ L’ECG est fait même sans symptôme
 ~ Comment corriger un calcium quand l’albumine est basse ?
 ~ Albumine à 25 g/L : quel calcul pour la vraie calcémie ?
 - Calcémie + 0,02 × albumine / Calcémie − 0,2 × 40
+~ Calcémie basse chez un dénutri : comment calculer la valeur réelle ?
 
 @ r61-hca-ecg
 = Anomalies ECG de l’hypercalcémie ? ⇒ QT raccourci ; Raccourcissement du segment ST ; Troubles du rythme ventriculaire
@@ -5893,6 +5910,7 @@ x L’ECG est inutile ⇄ L’ECG est fait même sans symptôme
 ~ Calcium très haut : que faire ?
 ~ Hypercalcémie grave : tri du vrai et du faux.
 + Un bisphosphonate IV est donné ⇄ Un supplément de vitamine D est donné
+~ Hydrater, puis bisphosphonates, traiter une hypercalcémie : vrai ou faux ?
 
 @ r61-hca-hhf
 = Hypercalcémie hypocalciurique familiale : vrai ou faux ? ⇒ Calciurie basse, PTH normale, pas de chirurgie
@@ -5910,6 +5928,7 @@ x L’ECG est inutile ⇄ L’ECG est fait même sans symptôme
 ~ Adénome d’une parathyroïde : comment guérir le patient ?
 ~ Hyperparathyroïdie primaire : quel traitement définitif ?
 - Vitamine D à forte dose / Calcitonine nasale
+~ Calcémie haute, PTH haute, nodule au MIBI : quel traitement guérit ?
 
 @ r61-hca-identifier
 = Interprétation d’une calcémie élevée : vrai ou faux ? ⇒ Contrôler, corriger par l’albumine, ionisée
@@ -6045,6 +6064,7 @@ x L’albumine n’a pas d’influence ⇄ L’albumine modifie le calcium total
 ~ Calcium ionisé : au-dessus de combien est-il trop haut ?
 ~ Quelle valeur de calcium ionisé définit l’hypercalcémie ?
 - > 0,80 mmol/L / > 2,20 mmol/L
+~ Gaz du sang avec calcium ionisé : à partir de quelle valeur s’alarmer ?
 
 @ r61-hca-r3-pthrp1
 = Hypercalcémie à PTH basse chez un fumeur amaigri : dosage orientant ? ⇒ PTHrp
@@ -6057,6 +6077,7 @@ x L’albumine n’a pas d’influence ⇄ L’albumine modifie le calcium total
 ~ Trop de calcium : quand donner du furosémide ?
 ~ Furosémide et hypercalcémie : à quel moment ?
 - En prévention, chaque matin / À la place du sérum salé
+~ Calcémie à 3,6 mmol/L, patient déshydraté : le furosémide tout de suite ?
 
 @ r61-hca-signes
 = Signes cliniques de l’hypercalcémie ? ⇒ Constipation ; Confusion ; Nausées
@@ -6092,6 +6113,7 @@ x Le QT s’allonge ⇄ Le QT se raccourcit
 ~ Calcium à 3,8 et confusion : que faire ? Vrai ou faux ?
 ~ Hypercalcémie grave : que sais-tu ?
 + Une perfusion de sérum salé est débutée ⇄ Une restriction hydrique est débutée
+~ Calcémie menaçante, réhydratation et surveillance : vrai ou faux ?
 
 @ r61-hca-v-corr
 = Calcémie totale 2,70 mmol/L, albumine 25 g/L. Calcémie corrigée ? ⇒ 3,00 mmol/L
@@ -6521,6 +6543,7 @@ x La vitamine D est utile ⇄ La vitamine D est arrêtée
 ~ Intestin qui s’invagine : quelle image à l’échographie ?
 ~ Échographie d’un nourrisson qui hurle par crises : que chercher ?
 - Signe du tourbillon / Paroi vésiculaire épaissie
+~ Pleurs paroxystiques, pâleur, vomissements à 9 mois : quelle image cherche l’échographiste ?
 
 @ r61-dab-iia-ttt
 = Ordonne la prise en charge d’une IIA du nourrisson. ⇒ Voie veineuse, échographie, lavement de réduction, chirurgie si échec
@@ -6974,6 +6997,7 @@ x Un bébé trop calme a rarement mal ⇄ Un bébé trop calme peut avoir très 
 ~ Enfant qui boit, urine, maigrit et a mal au ventre : que craindre ?
 ~ Mal de ventre et soif intense chez un enfant : quelle urgence ?
 - Infection urinaire / Maladie cœliaque
+~ Pseudo-appendicite avec polyurie et haleine de pomme chez un enfant : quel diagnostic ?
 
 @ r61-v70-269-01
 = Douleur abdominale de l’enfant : quel signe évoque une cause organique ? ⇒ Réveil nocturne
@@ -8598,12 +8622,14 @@ x La doxylamine est interdite pendant la grossesse ⇄ La doxylamine est possibl
 ~ Paracétamol à dose massive : quel antidote ?
 ~ Foie détruit par le paracétamol : que perfuser ?
 - Fomépizole / Hydroxocobalamine
+~ Cytolyse majeure et TP à 30 % après 15 g de paracétamol : quel antidote ?
 
 @ r61-ict-f3-nn1
 = Ictère néonatal : apparition considérée comme pathologique ? ⇒ Avant 24 h de vie
 ~ Bébé jaune : quand est-ce toujours anormal ?
 ~ Jaunisse du nouveau-né : quel horaire inquiète d’emblée ?
 - Après la première tétée du deuxième jour / Entre J2 et J4
+~ Nouveau-né jaune dès la salle de naissance : quelle limite de temps rend l’ictère suspect ?
 
 @ r61-ict-facteur-v
 = Facteur de coagulation qui reflète la fonction hépatique sans dépendre de la vitamine K ? ⇒ Facteur V
@@ -8664,6 +8690,7 @@ x La doxylamine est interdite pendant la grossesse ⇄ La doxylamine est possibl
 ~ Nouveau-né jaune : que sais-tu ?
 ~ Ictère du bébé : tri du vrai et du faux.
 + Un ictère avant 24 heures de vie est pathologique ⇄ Un ictère avant 24 heures de vie est banal
+~ Ictère à J2, mesure transcutanée et photothérapie : vrai ou faux ?
 
 @ r61-ict-n-nn1
 = Ictère simple du nouveau-né : vrai ou faux ? ⇒ Vrai/Faux
@@ -8782,12 +8809,14 @@ x Les selles sont décolorées ⇄ Les selles sont colorées
 ~ Foie défaillant : quelles complications graves ?
 ~ Insuffisance hépatique sévère : tri du vrai et du faux.
 + Une hypoglycémie est possible ⇄ Une hyperglycémie est la règle
+~ Encéphalopathie, sepsis et créatinine qui monte en cas de foie défaillant : vrai ou faux ?
 
 @ r61-ict-t3-gil1
 = Maladie de Gilbert : prise en charge ? ⇒ Abstention thérapeutique
 ~ Maladie de Gilbert confirmée : que prescrire ?
 ~ Que proposer à un patient porteur d’une maladie de Gilbert ?
 - Régime sans graisse à vie / Surveillance annuelle par IRM
+~ Bilirubine libre à 40 µmol/L, bilan normal, sujet jeune : que proposer ?
 
 @ r61-ict-types
 = Range chaque cause : ictère à bilirubine libre ou conjuguée ? ⇒ Libre : hémolyse, Gilbert ; conjuguée : cholestase, hépatite
@@ -9156,6 +9185,7 @@ x Un calcul de la vésicule en est la cause habituelle ⇄ Un calcul de la vési
 ~ Bébé né à terme encore jaune : à partir de quand explorer ?
 ~ Après combien de temps une jaunisse néonatale est-elle dite prolongée ?
 - Au-delà de 3 jours / Au-delà de 3 mois
+~ Nourrisson à terme, allaité, encore jaune : à quel âge doser la bilirubine conjuguée ?
 
 @ r61-v69-278-01
 = Ictère après deux semaines de vie : que regarder dans la couche ? ⇒ Couleur des selles
@@ -9955,6 +9985,7 @@ x La biopsie est faite d’emblée ⇄ Les tests non invasifs suffisent souvent
 ~ FibroScan : à partir de quel chiffre penser à une cirrhose ?
 ~ Foie dur à l’élastométrie : quel seuil très évocateur ?
 - ≥ 8 kPa / ≥ 30 kPa
+~ FibroScan chez un patient alcoolique : quelle valeur oriente fortement vers une cirrhose ?
 
 @ r61-cir-t3-pro1
 = Ascite du cirrhotique : apports protidiques ? ⇒ Normaux, non restreints
@@ -10760,6 +10791,7 @@ x Une ascite sanglante est habituelle dans la cirrhose ⇄ Une ascite sanglante 
 ~ À partir de combien de liquide l’échographie voit-elle une ascite ?
 ~ Ascite invisible à l’examen : quel volume voit la sonde ?
 - Environ 3 L / Environ 1 L
+~ Matité des flancs absente : quelle quantité d’ascite l’échographie décèle-t-elle ?
 
 @ r61-asci-u-def1
 = Ascite : volume à partir duquel elle devient cliniquement détectable (L) ? ⇒ 1,5 L
@@ -11949,6 +11981,7 @@ x Le soda dégazé remplace le soluté ⇄ Le soda dégazé ne remplace pas le s
 ~ Diverticulite simple d’un sujet sain : que sais-tu ?
 ~ Soigner une diverticulite sans gravité : vrai ou faux ?
 + Le paracétamol est l’antalgique de choix ⇄ Un AINS est l’antalgique de choix
+~ Fièvre modérée et douleur en fosse iliaque gauche, sujet jeune et sain : vrai ou faux ?
 
 @ lot-287-03
 = Mécanismes favorisant la formation des diverticules ? ⇒ Hyperpression intraluminale ; Faiblesse pariétale aux points de pénétration vasculaire ; Alimentation pauvre en fibres ; Microperforation dans la diverticulite
@@ -11980,6 +12013,7 @@ x Le soda dégazé remplace le soluté ⇄ Le soda dégazé ne remplace pas le s
 ~ Diverticulite simple : faut-il un antibiotique ? Vrai ou faux ?
 ~ Diverticulite et antibiotiques : que sais-tu ?
 + Antibiotique chez la femme enceinte ⇄ Antibiotique en prévention à vie
+~ Sigmoïdite au scanner, ni abcès ni perforation, se passer d’antibiotique : vrai ou faux ?
 
 @ r61-div-b3-scan1
 = Diverticulite : signes au scanner ? ⇒ Épaississement pariétal ; Infiltration de la graisse ; Abcès éventuel
@@ -12865,6 +12899,7 @@ x Elle se ferme seule comme une hernie ombilicale ⇄ Elle ne se ferme pas seule
 ~ Cancers en France : que sais-tu ?
 ~ Combien de cancers, quelle mortalité ? Vrai ou faux ?
 + Le cancer du sein est le plus fréquent chez la femme ⇄ Le cancer du col est le plus fréquent chez la femme
+~ Sein, prostate, poumon, côlon, le classement français : vrai ou faux ?
 
 @ r61-kepi-j-fdr2
 = Menuisier, épistaxis et obstruction nasale unilatérale : cancer professionnel ? ⇒ Adénocarcinome de l’ethmoïde
@@ -12954,6 +12989,7 @@ x Il touche dix fois plus de femmes que d’hommes ⇄ Il touche un peu plus d�
 ~ Cancer du poumon en France : que sais-tu ?
 ~ Fréquence et mortalité du cancer du poumon : vrai ou faux ?
 + Il est souvent découvert à un stade avancé ⇄ Il est souvent découvert à un stade localisé
+~ Le cancer bronchique, tabac et mortalité : vrai ou faux ?
 
 @ r61-kepi-prevpop
 = Associe chaque action au type de prévention selon la population ⇒ Toute la population : universelle
@@ -13017,6 +13053,7 @@ x Il touche dix fois plus de femmes que d’hommes ⇄ Il touche un peu plus d�
 ~ Prostate et famille : que sais-tu du risque ?
 ~ Hérédité et cancer de la prostate : vrai ou faux ?
 + Une mutation BRCA2 augmente le risque ⇄ Une mutation BRCA2 diminue le risque
+~ Antécédents et origine, qui risque un cancer prostatique ? Vrai ou faux ?
 
 @ r61-kepi-u2-pop1
 = Associer chaque type de prévention à sa population cible. ⇒ Appariement
@@ -13135,6 +13172,7 @@ x Il touche dix fois plus de femmes que d’hommes ⇄ Il touche un peu plus d�
 ~ Cancer de la prostate : qui y est exposé ? Vrai ou faux ?
 ~ Risque de cancer prostatique : que sais-tu ?
 + L’âge est le premier facteur ⇄ Le tabac est le premier facteur
+~ Âge, hérédité et origine, qui surveiller par le PSA ? Vrai ou faux ?
 
 @ r61-v70-290-01
 = Cancer : quelle proportion est évitable par la prévention ? ⇒ Environ 40 %
@@ -13293,6 +13331,7 @@ x Il touche dix fois plus de femmes que d’hommes ⇄ Il touche un peu plus d�
 ~ Cancers d’origine professionnelle : que sais-tu ?
 ~ Cancers liés au métier : vrai ou faux ?
 + Un retraité peut demander une reconnaissance ⇄ Un retraité perd le droit à une reconnaissance
+~ Les cancers liés à l’amiante, au bois ou au benzène : vrai ou faux ?
 
 @ r61-cgen-anomalies
 = Associe chaque anomalie génétique à son exemple. ⇒ Translocation : BCR-ABL ; amplification : HER2 ; mutation ponctuelle : KRAS ; épigénétique : méthylation de MLH1
@@ -14083,6 +14122,7 @@ x Un bilan sanguin normal élimine un cancer ⇄ Un bilan sanguin normal n’él
 ~ RCP : que sais-tu ?
 ~ Discuter un dossier de cancer en réunion : vrai ou faux ?
 + Trois spécialités au moins sont représentées ⇄ Une seule spécialité suffit
+~ Combien de spécialités autour d’un dossier de cancer ? Vrai ou faux ?
 
 @ r61-tcan-r-bil1
 = Avant tout traitement d’un cancer : étapes ? ⇒ Preuve histologique ; Bilan d’extension ; Fonctions d’organes ; Préservation de la fertilité
@@ -14595,6 +14635,7 @@ x L’annonce se fait par courrier ⇄ L’annonce se fait en consultation
 ~ Agranulocytose sans fièvre : que faire ?
 ~ Neutrophiles effondrés, patient apyrétique : tri du vrai et du faux.
 + Le médicament est contre-indiqué à vie ⇄ Le médicament peut être repris après guérison
+~ Neutrophiles à zéro, température normale, hospitaliser ou non : vrai ou faux ?
 
 @ r61-agra-a3-cart1
 = Agranulocytose médicamenteuse : mesures après l’épisode ? ⇒ Déclaration de pharmacovigilance ; Carte de contre-indication ; Éviction définitive du médicament
@@ -14606,6 +14647,7 @@ x L’annonce se fait par courrier ⇄ L’annonce se fait en consultation
 ~ Mal de gorge fébrile sous antithyroïdien : que demander tout de suite ?
 ~ Sous carbimazole, 39 °C et angine : quel examen sans attendre ?
 - Scintigraphie de la thyroïde / Sérologie de la mononucléose
+~ Maladie de Basedow traitée depuis un mois, angine fébrile : quel examen, sans délai ?
 
 @ r61-agra-b3-eth1
 = Seuil de neutropénie chez les sujets d’origine africaine ? ⇒ < 1,2 G/L
@@ -14674,6 +14716,7 @@ x L’annonce se fait par courrier ⇄ L’annonce se fait en consultation
 ~ Agranulocytose due à un médicament : que sais-tu ?
 ~ Neutrophiles effondrés, autres lignées normales : vrai ou faux ?
 + Neutrophiles < 0,5 G/L ⇄ Neutrophiles < 1,5 G/L
+~ Zéro neutrophile sous un nouveau médicament : vrai ou faux ?
 
 @ r61-agra-l-chi1
 = Neutropénie après chimiothérapie : durée et G-CSF, vrai ou faux ? ⇒ Évaluer
@@ -14720,6 +14763,7 @@ x L’annonce se fait par courrier ⇄ L’annonce se fait en consultation
 ~ Plus de neutrophiles et fièvre : que sais-tu ?
 ~ Infection sans polynucléaires : tri du vrai et du faux.
 + Une antibiothérapie débute dans l’heure ⇄ Une antibiothérapie attend les cultures
+~ Pas de pus, peu de signes, mais une infection : vrai ou faux ?
 
 @ r61-agra-v-nfs
 = Sous thiamazole, fièvre, angine, PNN 0,2 G/L, Hb et plaquettes normales : diagnostic ? ⇒ Agranulocytose médicamenteuse
@@ -15323,6 +15367,7 @@ x Un traumatisme récent exclut une tumeur ⇄ Un traumatisme peut faire découv
 ~ Cavum : quel est l’autre terme anatomique ?
 ~ Étage du pharynx situé derrière le nez : comment s’appelle-t-il ?
 - Vestibule laryngé / Trachée / Vallécule
+~ Cancer lié à l’EBV, derrière les fosses nasales : quel est l’autre nom de ce siège ?
 
 @ r61-v69-298-03
 = Base de langue : quelle région anatomique ? ⇒ Oropharynx
@@ -15789,6 +15834,7 @@ x Le tabac en est la cause principale ⇄ Les poussières de bois en sont la cau
 ~ Plaie de la langue : cancer ou non ?
 ~ Langue ulcérée : tri du vrai et du faux.
 + Une ulcération de plus de 3 semaines est biopsiée ⇄ Une ulcération de plus de 3 semaines est surveillée un an
+~ Ulcération indurée de la langue, facteurs et bilan : vrai ou faux ?
 
 @ r61-vads-langue
 = Aspect typique d’un carcinome épidermoïde de la langue ? ⇒ Bord latéral de la langue ; Base indurée ; Saignement au contact
@@ -15800,6 +15846,7 @@ x Le tabac en est la cause principale ⇄ Les poussières de bois en sont la cau
 ~ Lésion de la langue : qu’est-ce qui prouve le cancer ?
 ~ Ulcère lingual suspect : quel examen tranche ?
 - Frottis à la brosse / Échographie du cou
+~ Ulcération indurée du bord de langue chez un fumeur : quel geste diagnostique ?
 
 @ r61-vads-langue-ddx
 = Range chaque ulcération linguale : bénigne probable ou cancer suspect ? ⇒ Cancer : induré, persistant ; aphte : douloureux, bref
@@ -15832,6 +15879,7 @@ x Une adénopathie cervicale isolée exclut un cancer ORL ⇄ Une adénopathie c
 ~ Fumeur avec mal d’oreille et tympan sain : que faire ?
 ~ Douleur d’oreille sans otite chez un buveur-fumeur : quel examen ?
 - Bouchon de cérumen à extraire / Scanner des rochers seul
+~ Oreille douloureuse depuis deux mois, otoscopie normale, 40 paquets-années : quelle exploration ?
 
 @ r61-vads-precancer
 = Lésions buccales potentiellement malignes ? ⇒ Leucoplasie ; Érythroplasie ; Lichen plan érosif
@@ -16088,6 +16136,7 @@ x Le tabac en est la cause principale ⇄ Les poussières de bois en sont la cau
 ~ Ménopausée qui saigne : quel cancer écarter ?
 ~ Saignement après la ménopause : quelle tumeur chercher ?
 - Cancer de la vulve / Cancer de la vessie
+~ Spotting à 64 ans sans traitement hormonal : quel diagnostic grave exclure ?
 
 @ lot-300-13
 = Classe les étapes du diagnostic devant des métrorragies post-ménopausiques. ⇒ Examen au spéculum, échographie endovaginale, biopsie d’endomètre, hystéroscopie si besoin
@@ -16190,6 +16239,7 @@ x Un frottis normal l’exclut ⇄ Un frottis normal ne l’exclut pas
 ~ Cancer du col étendu : quels signes ?
 ~ Col : extension aux organes voisins, tri du vrai et du faux.
 + Une fistule vésicovaginale est possible ⇄ Une fistule vésicovaginale écarte le diagnostic
+~ Hydronéphrose, œdème de jambe et cancer du col : vrai ou faux ?
 
 @ r61-colu-s3-cyt1
 = Dépistage du col à 25 ans : rythme des deux premières cytologies ? ⇒ À un an d’intervalle
@@ -16545,6 +16595,7 @@ x Il fait mal dès le début ⇄ Il est longtemps silencieux
 ~ Enfant qui a mal au ventre, quels examens ? Vrai ou faux ?
 ~ Douleur abdominale fébrile à 6 ans, bilan : vrai ou faux ?
 + Une radiographie de thorax se discute si fièvre et toux ⇄ Une pneumonie de la base épargne l’abdomen
+~ Bandelette, échographie et prise de sang chez l’enfant douloureux : vrai ou faux ?
 
 @ r61-dysph-i3-def1
 = Dysphagie : vrai ou faux ? ⇒ Vrai/Faux
@@ -16552,12 +16603,14 @@ x Il fait mal dès le début ⇄ Il est longtemps silencieux
 ~ Que recouvre le mot dysphagie ? Vrai ou faux ?
 + L’odynophagie est une douleur à la déglutition ⇄ L’odynophagie est une gêne sans douleur
 + Une dysphagie aux solides évoque un obstacle ⇄ Une dysphagie aux solides évoque un trouble moteur
+~ Dysphagie, odynophagie, globus, ne pas confondre : vrai ou faux ?
 
 @ lot-295-06
 = Douleur cancéreuse traitée par morphine : vrai ou faux ? ⇒ Interdoses de 1/10 à 1/6, laxatif systématique
 ~ Opioïdes chez un patient atteint de cancer : vrai ou faux ?
 ~ Morphine à libération prolongée, règles de prescription : vrai ou faux ?
 + La dose est réduite en cas d’insuffisance rénale ⇄ L’élimination de la morphine est indépendante du rein
+~ Titrer et surveiller la morphine d’un patient atteint de cancer : vrai ou faux ?
 
 @ r61-kepi-w2-sein1
 = Dépistage organisé du cancer du sein : vrai ou faux ? ⇒ Vrai/Faux
@@ -16566,6 +16619,7 @@ x Il fait mal dès le début ⇄ Il est longtemps silencieux
 + Un examen clinique des seins complète les clichés ⇄ L’IRM remplace la mammographie dans le programme
 x Le dépistage organisé débute à 40 ans ⇄ Le dépistage organisé débute à 50 ans
 x Il s’adresse aux femmes déjà traitées d’un cancer du sein ⇄ Une femme déjà traitée relève d’un suivi à part
+~ Mammographies de dépistage, âge, rythme et lecture : vrai ou faux ?
 
 @ r61-el-i3-kal1
 = Kaliémie et hypokaliémie : vrai ou faux ? ⇒ Vrai/Faux
@@ -16573,6 +16627,7 @@ x Il s’adresse aux femmes déjà traitées d’un cancer du sein ⇄ Une femme
 ~ Potassium bas, les seuils : vrai ou faux ?
 + Un ECG est fait en cas d’hypokaliémie ⇄ Un EEG est fait en cas d’hypokaliémie
 x La normale va de 5,5 à 6,5 mmol/L ⇄ La normale va de 3,5 à 5 mmol/L
+~ Ionogramme et potassium, normes et gravité : vrai ou faux ?
 
 @ r61-agra-m3-pec1
 = Prise en charge d’une agranulocytose médicamenteuse : vrai ou faux ? ⇒ Vrai/Faux
@@ -16580,6 +16635,7 @@ x La normale va de 5,5 à 6,5 mmol/L ⇄ La normale va de 3,5 à 5 mmol/L
 ~ Fièvre et neutrophiles effondrés sous carbimazole : vrai ou faux ?
 + Le médicament suspect est arrêté sans délai ⇄ L’arrêt du médicament attend le myélogramme
 + Le patient est isolé à l’hôpital ⇄ Le patient est traité en ville par voie orale
+~ Isolement, prélèvements, antibiotique et arrêt du médicament : vrai ou faux ?
 
 @ r61-div-i3-hem1
 = Rectorragie abondante sur diverticulose, évolution et facteurs : vrai ou faux ? ⇒ Vrai/Faux
@@ -16587,6 +16643,7 @@ x La normale va de 5,5 à 6,5 mmol/L ⇄ La normale va de 3,5 à 5 mmol/L
 ~ Hémorragie d’origine diverticulaire : vrai ou faux ?
 + Les anticoagulants augmentent le risque ⇄ Un régime riche en fibres augmente le risque
 + Une coloscopie cherche l’origine ⇄ Un lavement baryté cherche l’origine
+~ Saignement rouge indolore chez un patient sous aspirine et diverticules connus : vrai ou faux ?
 
 @ r61-lomb-d3-bio1
 = Lombalgie aiguë, bilan biologique : vrai ou faux ? ⇒ Vrai/Faux
@@ -16594,6 +16651,7 @@ x La normale va de 5,5 à 6,5 mmol/L ⇄ La normale va de 3,5 à 5 mmol/L
 ~ Dos douloureux depuis 3 jours, quelle biologie ? Vrai ou faux ?
 + Une fièvre justifie des hémocultures ⇄ Une contracture musculaire justifie un dosage de CPK
 + Une perte de poids est un drapeau rouge ⇄ Une douleur à l’effort de soulèvement est un drapeau rouge
+~ CRP et NFS devant un lumbago banal : vrai ou faux ?
 
 @ r61-lomb-r2-bio1
 = Bilan biologique d’une douleur lombaire aiguë : vrai ou faux ? ⇒ Vrai/Faux
@@ -16601,12 +16659,14 @@ x La normale va de 5,5 à 6,5 mmol/L ⇄ La normale va de 3,5 à 5 mmol/L
 ~ Prise de sang et douleur lombaire : vrai ou faux ?
 x Le HLA B27 est dosé au premier lumbago ⇄ Le HLA B27 se discute devant une rachialgie inflammatoire
 x Une CRP normale permet de se passer d’examen clinique ⇄ L’examen clinique guide le choix du bilan
+~ Bandelette, créatinine et CRP d’une colique lombaire : vrai ou faux ?
 
 @ lot-294-18
 = Décision thérapeutique en cancérologie : vrai ou faux ? ⇒ Tout dossier passe en RCP, PPS remis
 ~ Réunion de concertation et projet de soins : vrai ou faux ?
 ~ Comment décide-t-on d’un traitement anticancéreux ? Vrai ou faux ?
 + L’avis de la RCP est consigné au dossier ⇄ L’avis de la RCP reste oral
+~ De l’annonce au traitement d’un cancer, l’organisation : vrai ou faux ?
 
 @ r61-snep-m3-prt1
 = Protéinurie physiologique : vrai ou faux ? ⇒ Vrai/Faux
@@ -16614,6 +16674,7 @@ x Une CRP normale permet de se passer d’examen clinique ⇄ L’examen cliniqu
 ~ Protéines urinaires du sujet sain : vrai ou faux ?
 + Un effort intense peut l’augmenter ⇄ Un effort intense la fait disparaître
 + Sa valeur normale est inférieure à 150 mg par jour ⇄ Sa valeur normale est inférieure à 1,5 g par jour
+~ Débit de protéines urinaires, quelles limites normales ? Vrai ou faux ?
 
 @ r61-crea-a3-cg1
 = Estimation de la fonction rénale : vrai ou faux ? ⇒ Vrai/Faux
@@ -16641,30 +16702,35 @@ x Une pièce fraîche peut attendre la nuit à température ambiante ⇄ Une pi�
 ~ Bébé de 5 mois avec selles liquides : vrai ou faux ?
 ~ Gastroentérite du petit nourrisson, que faire ? Vrai ou faux ?
 + Le poids est le repère de la déshydratation ⇄ La natrémie est dosée à chaque épisode
+~ Nourrisson qui vomit et a la diarrhée, boire et manger : vrai ou faux ?
 
 @ r61-diar-ttt
 = Traitement d’une diarrhée aiguë de l’adulte : vrai ou faux ? ⇒ Réhydratation orale, alimentation conservée, lopéramide sauf fièvre ou sang, antibiotiques si invasive grave
 ~ Selles liquides depuis 2 jours chez un adulte : vrai ou faux ?
 ~ Gastroentérite de l’adulte, que prescrire ? Vrai ou faux ?
 + Le racécadotril diminue la sécrétion intestinale ⇄ Le racécadotril ralentit la motricité
+~ Le traitement d’une gastroentérite de l’adulte sain : vrai ou faux ?
 
 @ edn-288-01-v58
 = Hémorroïdes : vrai ou faux ? ⇒ Structures vasculaires normales du canal anal
 ~ Hémorroïdes, coussinets du canal anal : vrai ou faux ?
 ~ Anatomie et sens du mot hémorroïdes : vrai ou faux ?
 + Une douleur vive évoque une thrombose ⇄ Une douleur vive évoque une hémorroïde interne simple
+~ Les hémorroïdes normales et la maladie hémorroïdaire : vrai ou faux ?
 
 @ r61-ict-gilbert-def
 = Syndrome de Gilbert : vrai ou faux ? ⇒ Hyperbilirubinémie libre modérée, bilan hépatique normal, bénin
 ~ Le Gilbert, ictère discret à jeun : vrai ou faux ?
 ~ Gilbert, bilirubine un peu haute et bilan normal : vrai ou faux ?
 + Il s’agit d’un déficit de glucuroconjugaison ⇄ Il s’agit d’une hémolyse chronique
+~ Le syndrome de Gilbert, bénin ou non : vrai ou faux ?
 
 @ lot-293-06
 = Examen extemporané : vrai ou faux ? ⇒ Examen per-opératoire sur tissu congelé
 ~ L’extemporané pendant l’opération : vrai ou faux ?
 ~ Examen de la pièce pendant l’opération : vrai ou faux ?
 + Il précise si une limite de résection est saine ⇄ Il donne le statut moléculaire de la tumeur
+~ L’examen extemporané, utilité et limites : vrai ou faux ?
 
 @ lot-288-14
 = Règles de préambule au traitement des hémorroïdes : vrai ou faux ? ⇒ Ne traiter que les hémorroïdes symptomatiques
@@ -16820,66 +16886,77 @@ x Des reins de 7 cm orientent ⇄ Des reins de 11 cm orientent
 ~ Bras de 40 cm de tour : comment prendre la tension ?
 ~ Tension faussement haute chez un obèse : quel réglage corrige ?
 - Mesure à la cheville / Deux mesures après effort / Mesure à travers la manche
+~ Patient de 140 kg, tension à prendre au cabinet : quel matériel choisir ?
 
 @ r61-kenf-cerveau-cas
 = Enfant, vomissements matinaux depuis 3 semaines et démarche instable : examen ? ⇒ IRM cérébrale en urgence
 ~ Maux de tête matinaux et ataxie à 5 ans : quel examen ?
 ~ Suspicion de tumeur de la fosse postérieure chez l’enfant : que demander ?
 - EEG de sieste / Radiographie du crâne / Échographie abdominale
+~ Torticolis, vomissements du matin et marche ébrieuse à 6 ans : quel examen prescrire ?
 
 @ r61-lith-cn-fievre
 = Colique néphrétique avec fièvre à 39 °C et calcul obstructif : conduite ? ⇒ Drainage urinaire urgent
 ~ Rein obstrué et infecté : quel geste ?
 ~ Pyélonéphrite sur calcul urétéral : quelle priorité ?
 - Alcalinisation des urines / Néphrectomie en urgence / Antibiotique oral et contrôle à 48 h
+~ Calcul urétéral, 39 °C, frissons : quel geste en plus des antibiotiques ?
 
 @ r61-oedm-b3-uni1
 = Œdème unilatéral récent du membre inférieur : diagnostic à éliminer ? ⇒ Thrombose veineuse profonde
 ~ Une seule jambe gonfle depuis 2 jours : que faut-il écarter ?
 ~ Mollet gonflé d’un côté : quelle urgence rechercher ?
 - Insuffisance cardiaque / Dénutrition sévère / Œdème iatrogène des inhibiteurs calciques
+~ Gonflement d’un seul membre inférieur après un long vol : que rechercher en priorité ?
 
 @ edn-259-definition
 = Définition biologique du syndrome néphrotique de l’adulte ? ⇒ Protéinurie ≥ 3 g/j, albumine < 30 g/L
 ~ Quels chiffres définissent un syndrome néphrotique ?
 ~ Œdèmes et protéines urinaires massives : quels seuils retenir ?
 - Protéinurie ≥ 3 g/j, albumine normale / Albumine < 20 g/L et hématurie / Protéinurie ≥ 0,3 g/j, albumine < 38 g/L
+~ Bouffissure des paupières et urines mousseuses : quels critères chiffrés confirment le syndrome néphrotique ?
 
 @ edn-258-ckd-epi
 = Quelle équation est recommandée pour estimer le DFG de l’adulte ? ⇒ CKD-EPI
 ~ Débit de filtration chez l’adulte : quelle formule choisir ?
 ~ À partir de la créatinine, quel calcul préfère la HAS ?
 - Formule de Friedewald / MDRD simplifiée / Formule de Lorentz
+~ Laboratoire français, compte rendu de créatinine : quelle formule de DFG ?
 
 @ lot-295-03
 = Qu’est-ce que le programme personnalisé de soins (PPS) ? ⇒ Plan de traitement remis au patient
 ~ Que contient le PPS remis à un malade du cancer ?
 ~ Quel document résume les soins prévus en cancérologie ?
 - Certificat pour l’assurance / Liste des essais en cours / Feuille de remboursement
+~ Après la RCP, document expliquant au malade les étapes de sa prise en charge : lequel ?
 
 @ lot-300-03
 = Type histologique le plus fréquent du cancer du col ? ⇒ Carcinome épidermoïde
 ~ Cancer cervical : que montre le plus souvent la lame ?
 ~ Quelle histologie domine dans le cancer du col utérin ?
 - Mélanome / Carcinome neuroendocrine / Lymphome
+~ Conisation puis anatomopathologie : quel cancer du col trouve-t-on le plus souvent ?
 
 @ edn-257-01-v58
 = Définition d’un œdème ? ⇒ Excès de liquide dans le secteur interstitiel
 ~ Jambes gonflées qui prennent le godet : quel mécanisme définit l’œdème ?
 ~ Où s’accumule l’eau dans un œdème ?
 - Excès de lymphe dans les ganglions / Accumulation d’air sous la peau / Perte d’eau du secteur interstitiel
+~ Godet aux chevilles en fin de journée : où l’eau s’est-elle accumulée ?
 
 @ edn-272-05-v58
 = Quel examen confirme le diagnostic d’ulcère ? ⇒ Endoscopie œsogastroduodénale
 ~ Douleur épigastrique rythmée par les repas : quel examen tranche ?
 ~ Voir et biopsier un cratère gastrique : par quel examen ?
 - Test respiratoire à l’urée / pH-métrie / IRM hépatique
+~ Crampe épigastrique calmée par l’alimentation : quel examen prescrire pour conclure ?
 
 @ r61-hemu-macro-photo
 = Urines rouges avec caillots après la miction : origine la plus probable ? ⇒ Urologique
 ~ Caillots en fin de miction : d’où vient le sang ?
 ~ Hématurie avec caillots : quel type d’origine ?
 - Médicamenteuse colorante / Porphyrique / Alimentaire
+~ Hématurie totale avec caillots : cause rénale glomérulaire ou autre ?
 
 @ edn-269-05-qc
 = Signes d’invagination intestinale aiguë du nourrisson ? ⇒ Crises de pleurs paroxystiques ; Pâleur pendant les crises ; Refus du biberon ; Rectorragies
@@ -18231,36 +18308,42 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quelles tumeurs sont les plus fréquentes dans le cerveau de l’adulte ?
 ~ Tumeur cérébrale de l’adulte : première cause ?
 - Schwannomes vestibulaires / Adénomes hypophysaires / Médulloblastomes
+~ IRM de l’encéphale à 60 ans, lésions multiples en cocarde : quel type de tumeur domine ?
 
 @ lot-272-13
 = Traitement probabiliste de H. pylori, sensibilité inconnue ? ⇒ Quadrithérapie bismuthée 10 jours
 ~ H. pylori sans antibiogramme : quel traitement donner ?
 ~ Éradiquer H. pylori quand la résistance est inconnue : que prescrire ?
 - Bithérapie IPP-amoxicilline 14 jours / Métronidazole seul 10 jours / Trithérapie 14 jours
+~ Gastrite à H. pylori, culture impossible : quelle association et quelle durée ?
 
 @ edn-275-01-v58
 = Définition clinique de la splénomégalie chez l’adulte ? ⇒ Rate palpable
 ~ Comment reconnaît-on une splénomégalie à l’examen ?
 ~ Grosse rate de l’adulte : quel signe clinique suffit ?
 - Douleur de l’hypochondre gauche / Rate de plus de 10 cm au scanner / Gargouillement du flanc gauche
+~ Bord antérieur crénelé perçu à l’inspiration sous les côtes gauches : que conclure ?
 
 @ r61-irc-a3-ter1
 = Maladie rénale chronique : DFG définissant le stade terminal ? ⇒ < 15 mL/min/1,73 m²
 ~ À partir de quel DFG parle-t-on de stade 5 ?
 ~ Insuffisance rénale terminale : quel débit de filtration ?
 - < 5 mL/min/1,73 m² / < 10 mL/min/1,73 m² / < 20 mL/min/1,73 m²
+~ Préparer la dialyse : au-dessous de quel DFG le rein est-il dit terminal ?
 
 @ edn-286-01-v58
 = Définition d’une diarrhée aiguë ? ⇒ ≥ 3 selles molles par jour depuis < 14 jours
 ~ À partir de quand parle-t-on de diarrhée aiguë ?
 ~ Diarrhée aiguë : quels fréquence et délai ?
 - Une selle molle par jour / Selles dures et rares / Selles liquides depuis plus de 4 semaines
+~ Selles liquides depuis hier : quels critères de fréquence et de durée retenir ?
 
 @ r61-ict-echo
 = Objectif principal de l’échographie devant un ictère à bilirubine conjuguée ? ⇒ Rechercher une dilatation biliaire
 ~ Ictère cholestatique : que cherche d’abord l’échographie ?
 ~ Jaunisse avec bilirubine conjuguée élevée : à quoi sert l’échographie ?
 - Rechercher une ascite / Peser le foie / Guider une biopsie
+~ Ictère, urines foncées, selles claires : que regarder en premier à l’échographie ?
 
 @ edn-277-22-v58
 = Traitement d’une lithiase vésiculaire symptomatique non compliquée ? ⇒ Cholécystectomie par cœlioscopie

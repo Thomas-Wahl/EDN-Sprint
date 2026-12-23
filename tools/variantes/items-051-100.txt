@@ -1082,6 +1082,7 @@ x On attend 48 heures avant d’agir ⇄ C’est une urgence chirurgicale
 ~ Dormir, manger, être propre : que sais-tu des âges ?
 ~ Repères du jeune enfant : vrai ou faux ?
 + La sieste disparaît vers 4 ans ⇄ La sieste disparaît vers 1 an
+~ Siestes, repas en morceaux et couches, à quel âge ? Vrai ou faux ?
 
 @ lot-055-06
 = Quand un trouble du sommeil ou de l’alimentation devient-il anormal ? ⇒ Cassure de la courbe de poids ; Ronflement avec pauses respiratoires ; Énurésie secondaire ; Retentissement sur le comportement diurne
@@ -1519,6 +1520,7 @@ x La couleur date un bleu au jour près ⇄ La couleur ne date pas un bleu avec 
 ~ Écrire au procureur pour un enfant maltraité : que sais-tu ?
 ~ Signalement d’un enfant : tri du vrai et du faux.
 + Les faits sont décrits avec précision ⇄ Les faits sont interprétés par le médecin
+~ Certificat, destinataire et contenu d’un signalement : vrai ou faux ?
 
 @ r61-mal-b-def1
 = Maltraitance de l’enfant (OMS) : critère ? ⇒ Préjudice réel ou potentiel
@@ -1986,6 +1988,7 @@ x Un enfant qui se rétracte a menti ⇄ Une rétractation ne prouve pas un mens
 ~ Enfant maltraité : que peut et doit faire le médecin ?
 ~ Médecin devant un enfant battu : tri du vrai et du faux.
 + L’hospitalisation met l’enfant à l’abri ⇄ Le retour à domicile est la règle
+~ Bleus d’âges différents à 2 ans, les devoirs du médecin : vrai ou faux ?
 
 @ r61-mal2-opp
 = Ordonnance de placement provisoire : vrai ou faux ? ⇒ Décision judiciaire urgente confiant l’enfant à un tiers
@@ -3739,6 +3742,7 @@ x Un salarié ne peut pas être précaire ⇄ Un salarié peut être précaire
 ~ Mémoire et attention dans la schizophrénie : que sais-tu ?
 ~ Cognition du patient schizophrène : vrai ou faux ?
 + La remédiation cognitive peut aider ⇄ Les antipsychotiques corrigent ces troubles
+~ Fonctions exécutives et remédiation chez un patient schizophrène : vrai ou faux ?
 
 @ r61-scz-debut
 = Vrai ou faux sur le début des troubles schizophréniques ⇒ Début insidieux le plus fréquent
@@ -6234,6 +6238,7 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 ~ TDAH : quels critères ? Vrai ou faux ?
 ~ Symptômes exigés pour un TDAH : que sais-tu ?
 + Les symptômes durent depuis plus de 6 mois ⇄ Les symptômes durent depuis 2 semaines
+~ Les symptômes d’inattention et d’hyperactivité, durée et contextes : vrai ou faux ?
 
 @ r61-tnd-tdah-def
 = Dimensions cliniques du TDAH ? ⇒ Inattention ; Hyperactivité ; Impulsivité
@@ -6265,6 +6270,7 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 ~ TSA : quels signes doivent alerter ?
 ~ Repérer un autisme tôt : tri du vrai et du faux.
 + L’absence de pointage à 18 mois alerte ⇄ L’absence de pointage à 18 mois est normale
+~ Enfant de 18 mois qui ne pointe pas, signaux de l’autisme : vrai ou faux ?
 
 @ r61-tnd-tsa-b
 = Range chaque signe : communication sociale ou comportement restreint et répétitif ? ⇒ Social : contact visuel ; répétitif : alignements, sensoriel
@@ -6281,6 +6287,7 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 ~ TSA : quels critères ? Vrai ou faux ?
 ~ Affirmer un autisme selon le DSM-5 : que sais-tu ?
 + Le début est précoce dans le développement ⇄ Le début est typique à l’adolescence
+~ Autisme, combien de critères et lesquels ? Vrai ou faux ?
 
 @ r61-tnd-tsa-eval
 = Évaluation devant une suspicion de TSA ? ⇒ Bilan auditif ; Consultation génétique ; Évaluation orthophonique ; Recherche d’une épilepsie si signes
@@ -7645,6 +7652,7 @@ x Un défaut d’éducation parentale en est la cause ⇄ L’éducation parenta
 ~ Symptômes physiques et souffrance psychique : que sais-tu ?
 ~ Trouble à symptomatologie somatique : quels critères ? Vrai ou faux ?
 + Les symptômes durent plus de 6 mois ⇄ Les symptômes durent quelques jours
+~ Douleurs multiples et inquiétude excessive pour sa santé : vrai ou faux ?
 
 @ r61-tsom-jeune
 = Spécificités chez l’enfant et l’adolescent ? ⇒ Douleurs abdominales récurrentes ; Maintien de la scolarité ; Recherche de maltraitance ou de harcèlement ; Implication de la famille
@@ -10465,6 +10473,7 @@ x Elle rend l’œil rouge et douloureux ⇄ Elle laisse l’œil blanc et indol
 ~ Macula vieillissante : que sais-tu ?
 ~ DMLA : évolution et traitements, tri du vrai et du faux.
 + Forme exsudative : anti-VEGF dans l’œil ⇄ Forme exsudative : anti-VEGF par voie orale
+~ Forme sèche ou humide, la macula après 60 ans : vrai ou faux ?
 
 @ r61-vis-o-cat1
 = Cataracte : fréquence et facteurs, vrai ou faux ? ⇒ Évaluer
@@ -10512,6 +10521,7 @@ x Elle rend l’œil rouge et douloureux ⇄ Elle laisse l’œil blanc et indol
 ~ Nerf optique droit détruit : comment réagit la pupille droite ?
 ~ Œil aveugle par section du nerf optique : que deviennent ses réflexes pupillaires ?
 - Direct lent, consensuel absent / Direct normal, consensuel lent
+~ Déficit afférent droit complet : que donnent les deux réflexes de la pupille droite ?
 
 @ r61-vis-r3-cat1
 = Chirurgie de la cataracte : anesthésie, implant et indication, vrai ou faux ? ⇒ Vrai/Faux
@@ -10526,6 +10536,7 @@ x On attend que le cristallin soit blanc ⇄ On opère quand la gêne le justifi
 ~ Peut-on creuser son nerf optique avec une pression de l’œil normale ?
 ~ Nerf optique creusé, pression à {14-18} mmHg : une neuropathie par pression est-elle possible ?
 - Seulement si la cornée est épaisse / Seulement après 80 ans
+~ Excavation papillaire et déficit arciforme, tonométrie à {14-18} mmHg : peut-on parler de glaucome ?
 
 @ r61-vis-rpm
 = Œil droit éclairé : pupille gauche se contracte, pas la droite. Où est la lésion ? ⇒ Voie efférente droite
@@ -10722,6 +10733,7 @@ x La presbytie rend aveugle ⇄ La presbytie se corrige par des verres
 ~ Vision qui baisse lentement : que sais-tu ?
 ~ Glaucome, presbytie et vision : tri du vrai et du faux.
 + La cataracte donne une baisse indolore ⇄ La cataracte est douloureuse
+~ Mal voir de loin, de près ou sur les côtés : vrai ou faux ?
 
 @ r61-vis2-examens
 = Associe chaque examen ophtalmologique à son indication. ⇒ OCT, angiographie, champ visuel, échographie B
@@ -10883,6 +10895,7 @@ x La presbytie rend aveugle ⇄ La presbytie se corrige par des verres
 ~ Cécité brutale d’un œil par artère bouchée : que sais-tu ?
 ~ Occlusion d’une artère rétinienne : tri du vrai et du faux.
 + Elle est brutale et indolore ⇄ Elle est progressive et douloureuse
+~ L’occlusion artérielle rétinienne et le bilan d’AVC : vrai ou faux ?
 
 @ r61-avis-r2-mon1
 = Trouble visuel persistant quel que soit l’œil fermé : nature ? ⇒ Binoculaire
@@ -12895,6 +12908,7 @@ x La vision reste normale ⇄ La vision chute
 ~ Glande sous la mâchoire qui gonfle aux repas : que sais-tu ?
 ~ Calcul salivaire : tri du vrai et du faux.
 + La colique salivaire est rythmée par les repas ⇄ La colique salivaire survient la nuit
+~ Obstacle sur le canal de Wharton : vrai ou faux ?
 
 @ r61-sal-lith-tt
 = Ordonne la prise en charge d’une lithiase submandibulaire ⇒ Traiter la surinfection, puis sialendoscopie, puis chirurgie si échec
@@ -12911,6 +12925,7 @@ x La vision reste normale ⇄ La vision chute
 ~ Où se voit un gonflement de la parotide ?
 ~ Quel relief du visage la parotide augmentée modifie-t-elle ?
 - Sous l’angle interne de l’œil / Au-dessus du pavillon
+~ Visage élargi près de l’oreille : où siège une parotide augmentée de volume ?
 
 @ r61-sal-mm-parot-sm
 = Range chaque localisation : parotide ou submandibulaire ? ⇒ Parotide : prétragienne, lobule soulevé ; submandibulaire : sous la branche horizontale
@@ -12967,12 +12982,14 @@ x Elle paralyse souvent le visage ⇄ Elle ne paralyse pas le visage
 ~ Sous la mâchoire, une boule gonfle au repas puis disparaît : quel signe ?
 ~ Quel symptôme fait évoquer un calcul du canal de Wharton ?
 - Sécheresse buccale constante / Fistule cutanée du menton
+~ Tuméfaction sous-mandibulaire au moment du déjeuner, disparue une heure après : quel nom ?
 
 @ r61-sal-r3-our1
 = Parotidite bilatérale, ostium de Sténon rouge sans pus : cause ? ⇒ Oreillons
 ~ Deux parotides gonflées, orifice rouge mais salive claire : quelle maladie ?
 ~ Parotidite des deux côtés sans pus : quelle cause virale ?
 - Actinomycose / Tumeur de Warthin
+~ Joues gonflées des deux côtés chez un adulte non vacciné : quelle infection ?
 
 @ r61-sal-s2-his1
 = Associer chaque tumeur parotidienne bénigne à sa caractéristique. ⇒ Appariement
@@ -14519,6 +14536,7 @@ x Un EMG suffit ⇄ L’EMG ne montre pas la moelle
 ~ IRM d’une moelle comprimée : que sais-tu ?
 ~ Que montre l’IRM d’une compression médullaire ?
 + Elle se fait en urgence ⇄ Elle se fait sous un mois
+~ Hypersignal T2 et épidurite, lire la moelle : vrai ou faux ?
 
 @ r61-cm-m3-qrx1
 = Diagnostic radiologique d’un syndrome de la queue de cheval : vrai ou faux ? ⇒ Vrai/Faux
@@ -16283,6 +16301,7 @@ x Une douleur qui cède au repos est un drapeau rouge ⇄ Une douleur nocturne q
 ~ Sciatique : quelle image, à quel moment ? Vrai ou faux ?
 ~ Imager une radiculalgie : que sais-tu ?
 + Une IRM est demandée avant une infiltration ou une chirurgie ⇄ Une IRM est demandée dès le premier jour
+~ Cruralgie depuis 10 jours, scanner ou patience : vrai ou faux ?
 
 @ r61-rad-formes
 = Associe chaque nerf à son site de compression habituel ⇒ Médian : canal carpien
@@ -17039,6 +17058,7 @@ x Le LCS est purulent ⇄ Le LCS est clair
 ~ Guillain-Barré : à quoi ressemble le liquide lombaire ?
 ~ Quel LCS confirme une polyradiculonévrite aiguë ?
 - LCS hémorragique / Glycorachie effondrée isolée
+~ Paralysie ascendante aréflexique depuis 8 jours : quelle analyse du LCS attendre ?
 
 @ r61-pra-r-dec1
 = Événements déclenchants du Guillain-Barré : vrai ou faux ? ⇒ Évaluer
@@ -17308,6 +17328,7 @@ x Le repos dans le noir soulage ⇄ Le patient ne tient pas en place
 ~ Mal dans la bouche : que sais-tu ?
 ~ Aphte, ulcère, mâchoire : vrai ou faux ?
 + Une pulpite donne une douleur pulsatile ⇄ Une carie débutante donne une fièvre
+~ Dent, muqueuse ou articulation, d’où vient la douleur ? Vrai ou faux ?
 
 @ r61-face-dent
 = Associe chaque atteinte dentaire à sa douleur. ⇒ Pulpite : chaud et froid ; desmodontite : percussion
@@ -17364,6 +17385,7 @@ x Le repos dans le noir soulage ⇄ Le patient ne tient pas en place
 ~ Céphalée née d’un excès d’antalgiques : que sais-tu ?
 ~ Céphalée entretenue par les comprimés : vrai ou faux ?
 + Les triptans peuvent en être la cause ⇄ Les bêtabloquants en sont la cause
+~ La céphalée par abus de triptans ou de codéine : vrai ou faux ?
 
 @ r61-mig-alarme
 = Signes d’alarme devant une céphalée ? ⇒ Début en coup de tonnerre ; Aggravation progressive sur plusieurs semaines ; Fièvre avec raideur méningée ; Début après 50 ans
@@ -17446,6 +17468,7 @@ x Le repos dans le noir soulage ⇄ Le patient ne tient pas en place
 ~ CAM : que sais-tu ?
 ~ Abus d’antalgiques et céphalée : vrai ou faux ?
 + Au moins 15 jours de céphalée par mois ⇄ Au moins 5 jours de céphalée par an
+~ Quinze jours de paracétamol par mois et mal de tête permanent : vrai ou faux ?
 
 @ r61-mig-h3-fav1
 = Migraine : facteurs favorisants classiques ? ⇒ Repas sauté ; Règles ; Détente du week-end
@@ -17544,6 +17567,7 @@ x Le repos dans le noir soulage ⇄ Le patient ne tient pas en place
 ~ Mal de tête habituel : comment l’affirmer ? Vrai ou faux ?
 ~ Céphalée sans lésion : que sais-tu ?
 + Un agenda des crises aide au diagnostic ⇄ Un EEG aide au diagnostic
+~ Migraine, céphalée de tension, algie vasculaire, sans imagerie : vrai ou faux ?
 
 @ r61-mig-q2-fac1
 = Facteurs déclenchants classiques de crise migraineuse ? ⇒ Règles ; Détente après un stress ; Manque de sommeil ; Stimuli sensoriels
@@ -18308,18 +18332,21 @@ x Un examen normal dispense d’imagerie malgré un début brutal ⇄ Un début 
 ~ D’où vient un lumbago ? Vrai ou faux ?
 ~ Origine d’un mal de dos banal : vrai ou faux ?
 + Les facteurs psychosociaux favorisent la chronicité ⇄ Le repos au lit prévient la chronicité
+~ Les structures en cause dans un lumbago : vrai ou faux ?
 
 @ r61-rch-imagerie
 = Imagerie devant une lombalgie commune aiguë : vrai ou faux ? ⇒ Aucune imagerie sans drapeau rouge ; IRM si drapeau rouge
 ~ Lumbago de 5 jours, faut-il des images ? Vrai ou faux ?
 ~ Radio, scanner, IRM du dos : quand ? Vrai ou faux ?
 + Des images se discutent si la douleur se prolonge ⇄ Une image normale est exigée avant de reprendre le travail
+~ Mal de dos banal, la place des examens d’imagerie : vrai ou faux ?
 
 @ r61-p66-toc-exam
 = Examens complémentaires devant un TOC : vrai ou faux ? ⇒ Aucun systématiquement ; imagerie si début tardif ou signe neurologique
 ~ TOC, quel bilan demander ? Vrai ou faux ?
 ~ Obsessions et compulsions, comment confirmer ? Vrai ou faux ?
 + Une dépression associée est recherchée ⇄ Un EEG confirme le diagnostic
+~ Rituels de lavage envahissants, scanner et bilan sanguin : vrai ou faux ?
 
 @ r61-strab-g3-amb1
 = Amblyopie de l’enfant : vrai ou faux ? ⇒ Vrai/Faux
@@ -18327,6 +18354,7 @@ x Un examen normal dispense d’imagerie malgré un début brutal ⇄ Un début 
 ~ Baisse de vision d’un seul œil chez l’enfant, traitement : vrai ou faux ?
 + Une correction optique est portée d’abord ⇄ La chirurgie réfractive est faite d’abord
 + Un strabisme en est une cause ⇄ Un daltonisme en est une cause
+~ Pénaliser le bon œil pour faire travailler l’autre : vrai ou faux ?
 
 @ r61-strab-m3-dg1
 = Raisonnement devant un strabisme de l’enfant : vrai ou faux ? ⇒ Vrai/Faux
@@ -18334,6 +18362,7 @@ x Un examen normal dispense d’imagerie malgré un début brutal ⇄ Un début 
 ~ Les pièges d’un strabisme de l’enfant : vrai ou faux ?
 + Après 6 mois, un strabisme intermittent se consulte ⇄ Un strabisme permanent est attendu jusqu’à 12 mois
 + Un épicanthus peut faire un faux strabisme ⇄ Un épicanthus donne une vraie déviation
+~ Reflet pupillaire, fond d’œil et réfraction d’un enfant qui louche : vrai ou faux ?
 
 @ r61-strab-o3-rai1
 = Strabisme de l’enfant : raisonnement diagnostique, vrai ou faux ? ⇒ Vrai/Faux
@@ -18341,18 +18370,21 @@ x Un examen normal dispense d’imagerie malgré un début brutal ⇄ Un début 
 ~ Déviation oculaire de l’enfant, que faire ? Vrai ou faux ?
 + Les reflets cornéens sont comparés ⇄ Le champ visuel est la première étape
 + La réfraction se mesure sous cycloplégique ⇄ La réfraction se mesure sans collyre
+~ Éliminer d’abord une cause organique devant un œil dévié : vrai ou faux ?
 
 @ r61-strab-raisonnement
 = Conduite devant un strabisme de l’enfant : vrai ou faux ? ⇒ Fond d’œil systématique ; strabisme aigu avec diplopie : imagerie urgente ; traiter l’amblyopie d’abord
 ~ Yeux non parallèles chez un enfant : vrai ou faux ?
 ~ Un petit de 3 ans louche : vrai ou faux ?
 + Un rétinoblastome peut se révéler ainsi ⇄ Un glaucome de l’adulte peut se révéler ainsi
+~ Strabisme permanent après 4 mois, à qui l’adresser ? Vrai ou faux ?
 
 @ r61-rad-cc-exam
 = Vrai ou faux sur les examens d’un syndrome du canal carpien ⇒ Diagnostic clinique ; ENMG si doute, gravité ou avant chirurgie
 ~ Mains engourdies la nuit, quel bilan ? Vrai ou faux ?
 ~ Canal carpien, faut-il des examens ? Vrai ou faux ?
 + Le signe de Tinel se cherche au poignet ⇄ Le signe de Tinel se cherche au coude
+~ Nerf médian comprimé, électromyogramme utile ou non : vrai ou faux ?
 
 @ r61-avis-h3-dr2
 = Décollement de rétine : vrai ou faux ? ⇒ Vrai/Faux
@@ -18360,6 +18392,7 @@ x Un examen normal dispense d’imagerie malgré un début brutal ⇄ Un début 
 ~ Rétine décollée, urgence et terrain : vrai ou faux ?
 + Des éclairs précèdent souvent le voile ⇄ Une douleur vive précède le voile
 + Une chirurgie est nécessaire ⇄ Une corticothérapie recolle la rétine
+~ Phosphènes, myodésopsies puis voile noir : vrai ou faux ?
 
 @ r61-mal-x2-opp1
 = Placement provisoire, procédure : vrai ou faux ? ⇒ Vrai/Faux
@@ -18368,12 +18401,14 @@ x Un examen normal dispense d’imagerie malgré un début brutal ⇄ Un début 
 + L’hôpital peut accueillir l’enfant ⇄ L’enfant reste chez lui le temps de l’enquête
 x Le maire signe la mesure ⇄ Le parquet des mineurs est saisi par signalement
 x La mesure dure 6 mois sans juge ⇄ Un juge statue dans les 15 jours
+~ Procureur, juge des enfants et durée de l’OPP : vrai ou faux ?
 
 @ r61-ceph-migraine-crise
 = Traitement de crise de la migraine : vrai ou faux ? ⇒ AINS ou triptan pris tôt ; moins de 10 jours par mois ; pas d’opioïdes
 ~ Migraine en cours, que prendre ? Vrai ou faux ?
 ~ Soulager une crise migraineuse : vrai ou faux ?
 + Un AINS est une option de première intention ⇄ Un bêtabloquant arrête la crise
+~ AINS, triptans et opioïdes pendant une migraine : vrai ou faux ?
 
 @ r61-mal-o3-sbs1
 = Bébé secoué : quand l’évoquer devant un nourrisson, vrai ou faux ? ⇒ Vrai/Faux
@@ -18381,18 +18416,21 @@ x La mesure dure 6 mois sans juge ⇄ Un juge statue dans les 15 jours
 ~ Traumatisme crânien infligé du nourrisson : vrai ou faux ?
 + Le fond d’œil cherche des hémorragies rétiniennes ⇄ Le fond d’œil est normal dans cette situation
 + Un hématome sous-dural est évocateur ⇄ Un hématome extradural isolé est évocateur
+~ Hématome sous-dural et hémorragies rétiniennes à 4 mois : vrai ou faux ?
 
 @ r61-bip-etiologie
 = Étiologie des troubles bipolaires : vrai ou faux ? ⇒ Forte héritabilité, gènes multiples et facteurs environnementaux
 ~ D’où vient la maladie bipolaire ? Vrai ou faux ?
 ~ Gènes, environnement et bipolarité : vrai ou faux ?
 + Le cannabis favorise un début précoce ⇄ Un antécédent familial est sans influence
+~ Hérédité et facteurs précipitants du trouble bipolaire : vrai ou faux ?
 
 @ edn-065-02-v58
 = Vrai ou faux sur le trouble délirant persistant ? ⇒ Délire d’au moins 1 mois
 ~ Conviction délirante isolée et durable : vrai ou faux ?
 ~ Délire systématisé sans désorganisation : vrai ou faux ?
 + Le délire de jalousie en est un thème ⇄ Le début se situe surtout à l’adolescence
+~ Paranoïaque convaincu d’être suivi, sans hallucination au premier plan : vrai ou faux ?
 
 @ r61-cm-a3-qdc1
 = Syndrome de la queue de cheval suspecté : vrai ou faux ? ⇒ Vrai/Faux
@@ -18400,6 +18438,7 @@ x La mesure dure 6 mois sans juge ⇄ Un juge statue dans les 15 jours
 ~ Racines lombosacrées comprimées, que faire cette nuit ? Vrai ou faux ?
 x L’ENMG est l’examen urgent ⇄ L’ENMG est inutile en urgence
 x Un corticoïde remplace la chirurgie ⇄ Un avis chirurgical est pris sans délai
+~ Sciatique bilatérale et troubles sphinctériens, IRM ou scanner : vrai ou faux ?
 
 @ r61-cm-h3-qc1
 = Syndrome de la queue de cheval : vrai ou faux ? ⇒ Vrai/Faux
@@ -18407,18 +18446,21 @@ x Un corticoïde remplace la chirurgie ⇄ Un avis chirurgical est pris sans dé
 ~ Hernie qui comprime toutes les racines basses : vrai ou faux ?
 + Les réflexes achilléens peuvent être abolis ⇄ Un signe de Babinski est attendu
 + Un résidu post-mictionnel est mesuré ⇄ Un bilan urodynamique est fait en premier
+~ Atteinte périphérique des racines L2 à S5 : vrai ou faux ?
 
 @ r61-qc-radio
 = Imagerie d’un syndrome de la queue de cheval : vrai ou faux ? ⇒ IRM lombaire en urgence, scanner si contre-indication
 ~ Quelle image pour des racines sacrées comprimées ? Vrai ou faux ?
 ~ Troubles sphinctériens et sciatique bilatérale, imagerie : vrai ou faux ?
 + Une métastase vertébrale peut en être la cause ⇄ Une arthrose de hanche peut en être la cause
+~ Compression des racines sacrées, l’IRM et son délai : vrai ou faux ?
 
 @ r61-glc-urgence
 = Vrai ou faux sur la crise de glaucome aigu par fermeture de l’angle ⇒ Urgence menaçant la vision en quelques heures
 ~ Œil rouge, dur et très douloureux : vrai ou faux ?
 ~ Pression oculaire à 55 mmHg d’un coup : vrai ou faux ?
 + L’acétazolamide fait baisser la pression ⇄ La dexaméthasone fait baisser la pression
+~ Fermeture brutale de l’angle iridocornéen : vrai ou faux ?
 
 @ r61-paup-j3-chal1
 = Chalazion : vrai ou faux ? ⇒ Vrai/Faux
@@ -18426,6 +18468,7 @@ x Un corticoïde remplace la chirurgie ⇄ Un avis chirurgical est pris sans dé
 ~ Kyste de Meibomius : vrai ou faux ?
 + Des soins chauds et massages le traitent ⇄ Un antibiotique oral le traite
 + Une forme récidivante du sujet âgé se biopsie ⇄ Une forme récidivante du sujet âgé se surveille à l’œil nu
+~ Nodule indolore et ancien de la paupière : vrai ou faux ?
 
 @ r61-tcea-diagnostic
 = Vrai ou faux sur le diagnostic d’un trouble du comportement de l’enfant ? ⇒ Persistance et retentissement nécessaires
@@ -18479,24 +18522,28 @@ x L’IRM est faite dès le premier jour d’une sciatique simple ⇄ L’IRM at
 ~ Lumbago récent, quels conseils ? Vrai ou faux ?
 ~ Dos bloqué depuis hier sans signe d’alerte : vrai ou faux ?
 + Un antalgique est pris à dose efficace et brève ⇄ Une infiltration est faite dès la première semaine
+~ Bouger ou rester couché, que dire d’un lumbago : vrai ou faux ?
 
 @ r61-p66-adapt-def
 = Stress et adaptation : vrai ou faux ? ⇒ Réponse normale au stress ; trouble si disproportionné ou invalidant
 ~ Réagir à un événement stressant : vrai ou faux ?
 ~ Mal supporter une séparation ou un licenciement : vrai ou faux ?
 + Les symptômes débutent dans les 3 mois ⇄ Les symptômes débutent après 1 an
+~ Le trouble de l’adaptation : vrai ou faux ?
 
 @ r61-tnd-tsa-ttt
 = Prise en charge du TSA : vrai ou faux ? ⇒ Précoce, éducative et comportementale, pluridisciplinaire
 ~ Prise en charge d’un enfant autiste : vrai ou faux ?
 ~ Prise en charge de l’autisme, quelles interventions ? Vrai ou faux ?
 + Les interventions sont développementales et comportementales ⇄ Un régime sans gluten est recommandé
+~ La prise en charge précoce d’un enfant avec TSA : vrai ou faux ?
 
 @ r61-p66-edc-etio
 = Étiologie de la dépression : vrai ou faux ? ⇒ Multifactorielle : vulnérabilité génétique, stress, facteurs psychologiques
 ~ Pourquoi devient-on déprimé ? Vrai ou faux ?
 ~ Origines d’un épisode dépressif : vrai ou faux ?
 + Une hypothyroïdie peut mimer le tableau ⇄ Une hypothyroïdie protège de la dépression
+~ Gènes, événements de vie et humeur dépressive : vrai ou faux ?
 
 @ r61-alc-b3-rep1
 = Alcool, repères de moindre risque : vrai ou faux ? ⇒ Vrai/Faux
@@ -18504,12 +18551,14 @@ x L’IRM est faite dès le premier jour d’une sciatique simple ⇄ L’IRM at
 ~ Boire à moindre risque, les limites : vrai ou faux ?
 x 21 verres par semaine au plus chez l’homme ⇄ 10 verres par semaine au plus
 x Les repères diffèrent selon le sexe ⇄ Les repères sont les mêmes pour les deux sexes
+~ Consommation d’alcool à moindre risque, les repères : vrai ou faux ?
 
 @ lot-075-26
 = Substituts nicotiniques : vrai ou faux ? ⇒ Patch + forme orale, dose adaptée au sevrage ; remboursés
 ~ Patchs et gommes à la nicotine : vrai ou faux ?
 ~ Remplacer la nicotine du tabac : vrai ou faux ?
 + Une sage-femme peut les prescrire ⇄ Leur prescription est réservée au tabacologue
+~ Les substituts nicotiniques et leur association : vrai ou faux ?
 
 @ r61-mict-enuresie
 = Vrai ou faux sur l’énurésie primaire de l’enfant ? ⇒ Diagnostic retenu après 5 ans
@@ -18522,18 +18571,21 @@ x Les repères diffèrent selon le sexe ⇄ Les repères sont les mêmes pour le
 ~ Aborder le tabac en consultation : vrai ou faux ?
 ~ Repérer un fumeur : vrai ou faux ?
 + Le conseil minimal aide à l’arrêt ⇄ Le conseil minimal prend une consultation entière
+~ « Fumez-vous ? », la question et la suite : vrai ou faux ?
 
 @ r61-paup-orgelet-ttt
 = Traitement de l’orgelet : vrai ou faux ? ⇒ Soins locaux et pommade antibiotique ; ne pas presser
 ~ L’orgelet, furoncle du bord de la paupière : vrai ou faux ?
 ~ Orgelet douloureux à la racine d’un cil, que faire ? Vrai ou faux ?
 + Le cil en cause peut être retiré ⇄ Un collyre corticoïde est le premier choix
+~ L’orgelet, quels soins : vrai ou faux ?
 
 @ r61-refr-presbytie
 = Vrai ou faux sur la presbytie ? ⇒ Perte d’accommodation liée à l’âge
 ~ La presbytie à 47 ans : vrai ou faux ?
 ~ Presbytie, tendre les bras pour lire : vrai ou faux ?
 + Le pouvoir d’accommodation diminue ⇄ La cornée se bombe avec l’âge
+~ La presbytie et ses verres correcteurs : vrai ou faux ?
 
 @ r61-mict-examens
 = Vrai ou faux sur les examens devant un trouble mictionnel de l’enfant ? ⇒ Bandelette urinaire en première intention
@@ -18703,54 +18755,63 @@ x Un scanner sans injection montre un petit schwannome ⇄ L’IRM injectée mon
 ~ Hémiplégie brutale : que vérifier au bout du doigt ?
 ~ Quel dosage immédiat écarte un faux AVC ?
 - Troponine / Calcémie / TSH
+~ Aphasie soudaine, avant même le scanner : quel dosage au lit ?
 
 @ r61-nt-ttt
 = Traitement de première intention de la névralgie du trijumeau ? ⇒ Carbamazépine
 ~ Décharges électriques de la joue : quel médicament ?
 ~ Tic douloureux de la face : que prescrire en premier ?
 - Amitriptyline / Morphine orale / Prednisone
+~ Douleur fulgurante de la face déclenchée par la mastication : quel traitement de fond ?
 
 @ edn-065-01-v55
 = Définition d’une idée délirante ? ⇒ Conviction inébranlable
 ~ Que désigne un délire en psychiatrie ?
 ~ « Rien ne le fera changer d’avis » : quelle définition de l’idée délirante ?
 - Souvenir intrusif et répété / Trouble de l’orientation dans le temps / Pensée ralentie et triste
+~ Croyance fausse que nulle preuve n’ébranle : comment définir l’idée délirante ?
 
 @ lot-053-05
 = Quel examen détermine l’âge osseux chez l’enfant ? ⇒ Main et poignet gauches
 ~ Croissance lente : quelle radiographie estime la maturation osseuse ?
 ~ Atlas de Greulich et Pyle : quel cliché faut-il ?
 - Genou droit de profil / Rachis entier de face / Panoramique dentaire
+~ Retard de taille à 9 ans : quelle radiographie pour la maturation du squelette ?
 
 @ lot-075-24
 = Quand proposer une aide à l’arrêt du tabac ? ⇒ À chaque contact
 ~ À quelle fréquence parler d’arrêt du tabac à un fumeur ?
 ~ Conseil minimal : à quel moment le donner ?
 - Une fois tous les 5 ans / À la sortie d’hôpital / Au premier rendez-vous de l’année
+~ Fumeur venu pour une entorse : faut-il aborder l’arrêt du tabac ? Quand le fait-on ?
 
 @ lot-075-27
 = Numéro national de Tabac info service ? ⇒ 39 89
 ~ Arrêter de fumer : quel numéro appeler ?
 ~ Quel téléphone donner à un fumeur motivé ?
 - 3919 / 3624 / 112
+~ Ligne d’aide au sevrage tabagique : quel numéro à quatre chiffres ?
 
 @ lot-054-02
 = Boiterie fébrile chez l’enfant : diagnostic à évoquer en premier ? ⇒ Infection ostéoarticulaire
 ~ Enfant fébrile qui refuse de poser le pied : que craindre ?
 ~ Boiterie avec 39 °C : quel diagnostic prime ?
 - Maladie de Lyme / Fracture en cheveu / Rhumatisme articulaire aigu / Hémophilie
+~ Enfant de 2 ans, appui refusé, CRP élevée : quelle urgence diagnostique ?
 
 @ r61-p66-a3-cump1
 = Attentat : structure de prise en charge psychologique immédiate ? ⇒ CUMP
 ~ Après un attentat, qui prend en charge le choc psychique sur place ?
 ~ Victimes choquées d’une catastrophe : quelle cellule mobiliser ?
 - Équipe mobile de gériatrie / Hôpital de jour de psychiatrie / Service social du département
+~ Prise d’otages terminée, témoins sidérés : quel dispositif psychologique le SAMU active-t-il ?
 
 @ lot-082-03
 = Atteinte du nerf optique droit : que donne l’éclairement de l’œil droit ? ⇒ Pas de réflexe direct ni consensuel
 ~ Pupille droite afférente malade : que voit-on si on l’éclaire ?
 ~ Neuropathie optique droite et lampe sur l’œil droit : quelle réponse ?
 - Constriction des deux pupilles / Dilatation de l’œil gauche seul / Constriction de l’œil droit seul
+~ Névrite optique droite, lumière sur l’œil malade : comment réagissent les deux pupilles ?
 
 @ r61-pra-diagnostic
 = Quels éléments cliniques évoquent un syndrome de Guillain-Barré ? ⇒ Déficit moteur bilatéral et symétrique ; Aréflexie ostéotendineuse ; Paresthésies distales ; Diplégie faciale
@@ -20440,24 +20501,28 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Patient sans droits ouverts : où l’adresser à l’hôpital ?
 ~ Structure hospitalière pour patients précaires sans Assurance maladie ?
 - SAMU social / Service des urgences / CCAS
+~ Sans domicile ni couverture sociale, soins nécessaires : vers quelle permanence hospitalière ?
 
 @ r61-alc-f3-rep1
 = Repères à moindre risque : jours sans alcool par semaine ? ⇒ Plusieurs jours
 ~ Consommation d’alcool à faible risque : pauses conseillées dans la semaine ?
 ~ Alcool : combien de jours sans boire chaque semaine ?
 - Un jour sur dix / Seulement les jours fériés / Un seul jour par trimestre
+~ « Pas tous les jours » : que recommande Santé publique France pour l’alcool ?
 
 @ edn-097-01-v58
 = Comment définit-on une polyradiculonévrite ? ⇒ Atteinte des racines et des troncs nerveux
 ~ Que lèse une polyradiculonévrite ?
 ~ Polyradiculonévrite : quelles structures nerveuses sont touchées ?
 - Atteinte d’un seul tronc nerveux / Atteinte des cordons postérieurs / Atteinte des fibres musculaires
+~ Déficit ascendant et symétrique, réflexes abolis : quelles structures sont malades ?
 
 @ lot-089-12
 = Surdité de perception unilatérale de l’adulte : imagerie à demander ? ⇒ IRM des conduits auditifs internes
 ~ Perte d’audition d’un seul côté, type perception : quelle image ?
 ~ Adulte sourd d’une oreille par atteinte neurosensorielle : quel examen d’imagerie ?
 - TEP cérébrale / Scanner des rochers injecté / Échographie cervicale
+~ Surdité d’un seul côté avec acouphène : quel examen élimine un schwannome ?
 
 @ r61-paup-chalazion
 = Nodule palpébral peu douloureux, à distance du bord libre, depuis 3 semaines : diagnostic ? ⇒ Chalazion

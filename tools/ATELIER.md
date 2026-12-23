@@ -48,7 +48,8 @@ Une question sans déclinaison revient mot pour mot. Pour en traiter beaucoup d'
    ```
 
    Vrai/faux : deux reformulations et une ou deux affirmations, chacune avec sa version inverse. Choix unique : deux reformulations et trois pièges de rechange (`- piège / piège / piège`). Autres formats : deux reformulations.
-3. `python3 -B tools/decliner.py lignes.txt` contrôle, `--ecrire` ajoute les blocs, puis `python3 -B tools/build_variantes.py` reconstruit.
+3. `python3 -B tools/decliner.py lignes.txt` contrôle, puis `python3 -B tools/fuites_variantes.py lignes.txt` montre les reformulations qui donnent un mot ou un chiffre de la réponse. Relire cette liste.
+4. `python3 -B tools/decliner.py lignes.txt --ecrire` ajoute les blocs, puis `python3 -B tools/build_variantes.py` reconstruit.
 
 Si une affirmation de la carte commence par « Elle » ou « Il », chaque reformulation nomme ce sujet, au même genre et au même nombre : « La colique hépatique », et non « Douleur après un repas gras » suivi de « Elle dure plusieurs jours » sans que le joueur sache de quoi il s'agit.
 

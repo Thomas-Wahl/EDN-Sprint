@@ -482,6 +482,7 @@ x Les gants dispensent de se frotter les mains ⇄ On se frotte les mains après
 ~ Appliquer un antiseptique : quelles règles ? Vrai ou faux ?
 ~ Bien se servir d’un antiseptique : que sais-tu ?
 + La peau souillée est d’abord nettoyée ⇄ La peau souillée est désinfectée sans nettoyage
+~ Bétadine, chlorhexidine et peau à préparer : vrai ou faux ?
 
 @ r61-qs-u2-pc1
 = Précautions complémentaires contact pour Clostridioides difficile : mesures associées ? ⇒ Chambre individuelle ou regroupement des porteurs ; Lavage des mains au savon avant friction ; Limitation des déplacements du patient ; Désinfection sporicide de l’environnement
@@ -858,6 +859,7 @@ x Une complication prouve une faute ⇄ Une complication peut survenir sans faut
 ~ Soigner un mineur : qui consent ? Vrai ou faux ?
 ~ Mineur et décision de soin : que sais-tu ?
 + Son avis pèse selon sa maturité ⇄ Son avis ne compte qu’à partir de 16 ans
+~ Autorité parentale et avis de l’enfant avant une intervention : vrai ou faux ?
 
 @ lot-007-06
 = Associe chaque situation de partage d’informations à la règle applicable. ⇒ Équipe de soins : partage sauf opposition ; hors équipe : consentement préalable ; famille : avec accord
@@ -944,6 +946,7 @@ x Le patient ne peut pas refuser d’être informé ⇄ Le patient peut refuser 
 ~ Que peut-on dire, et à qui ? Le secret médical : vrai ou faux ?
 ~ Partager des informations sur un patient : que sais-tu ?
 + Le patient peut s’opposer au partage ⇄ Le patient subit le partage sans recours
+~ Équipe de soins, famille et assureur, à qui parler ? Vrai ou faux ?
 
 @ r61-droi-j-aut1
 = Autonomie et dépendance : vrai ou faux ? ⇒ Deux notions distinctes
@@ -958,6 +961,7 @@ x La perte d’indépendance supprime le droit de refuser un soin ⇄ Le droit d
 ~ Informer un malade : que dit la loi ?
 ~ Droit à l’information : tri du vrai et du faux.
 + Le médecin doit pouvoir prouver l’information ⇄ Le patient doit prouver l’absence d’information
+~ Risques fréquents ou graves, preuve et urgence, informer : vrai ou faux ?
 
 @ r61-droi-n-dos1
 = Dossier médical de moins de 5 ans : délai de communication ? ⇒ 8 jours
@@ -2450,12 +2454,14 @@ x Les violences se limitent aux coups ⇄ Les violences peuvent être psychologi
 ~ Qu’est-ce qu’une violence institutionnelle ?
 ~ Comment reconnaître une violence institutionnelle ?
 - Vol commis par un visiteur / Sanction d’un salarié fautif
+~ Toilettes imposées à heure fixe à tous les résidents : quelle définition de cette violence ?
 
 @ r61-vio-r3-ord1
 = Maltraitance « ordinaire » dans les soins : définition ? ⇒ Atteintes banalisées à la dignité
 ~ Qu’appelle-t-on maltraitance « ordinaire » en établissement de soins ?
 ~ Maltraitance ordinaire : en quoi consiste-t-elle ?
 - Erreurs de prescription répétées / Privation volontaire de nourriture
+~ Tutoyer, parler au-dessus du patient, ne pas frapper : que recouvre la maltraitance ordinaire ?
 
 @ r61-vio-soin
 = Situations de soin pouvant constituer des violences ? ⇒ Examen gynécologique sans consentement ; Douleur induite non prévenue ; Propos humiliants ; Contention sans prescription
@@ -3206,6 +3212,7 @@ x Se laver avant l’examen facilite les prélèvements ⇄ Mieux vaut ne pas se
 ~ Après un viol, jusqu’à quand commencer la trithérapie préventive ?
 ~ TPE du VIH : quelle limite de temps ?
 - 12 heures au plus / 15 jours
+~ Prophylaxie VIH après une agression : au-delà de quel délai devient-elle inutile ?
 
 @ r61-vsx-signal
 = Associe chaque acte à sa définition ⇒ Réquisition : demande d’une autorité judiciaire
@@ -3429,6 +3436,7 @@ x Le certificat qualifie les faits de viol ⇄ Le certificat décrit sans qualif
 ~ Femme battue sous emprise : peut-on alerter le procureur ? Vrai ou faux ?
 ~ Secret médical et violences dans le couple : que sais-tu ?
 + Le signalement s’adresse au procureur ⇄ Le signalement s’adresse au conjoint
+~ Violences conjugales sans plainte, le médecin et le procureur : vrai ou faux ?
 
 @ r61-cert-c3-ill1
 = Certificats médicaux à refuser ? ⇒ Certificat de virginité ; Absence scolaire de courte durée ; Sortie scolaire
@@ -3492,6 +3500,7 @@ x Un certificat peut être antidaté ⇄ Un certificat n’est jamais antidaté
 ~ Maltraitance : à quel magistrat écrit le médecin ?
 ~ Signalement judiciaire : à qui l’envoyer ?
 - Juge des tutelles / Président du conseil départemental
+~ Enfant battu, danger grave et immédiat : à quelle autorité judiciaire téléphoner ?
 
 @ r61-cert-h-dc1
 = Certificat de décès : vrai ou faux ? ⇒ Obstacle médico-légal suspend l’inhumation
@@ -3560,6 +3569,7 @@ x Une mort suspecte n’impose rien de particulier ⇄ Une mort suspecte impose 
 ~ Mort violente ou suspecte : que se passe-t-il ? Vrai ou faux ?
 ~ Case obstacle médico-légal cochée : que sais-tu de la suite ?
 + Une autopsie peut être ordonnée ⇄ Une autopsie exige l’accord de la famille
+~ Certificat de décès, police et autopsie : vrai ou faux ?
 
 @ r61-cert-n-psy2
 = Enfant exposé aux violences conjugales : conséquence ? ⇒ Troubles du développement
@@ -4263,6 +4273,7 @@ x Nutrition artificielle : un soin de confort à maintenir ⇄ Nutrition artific
 ~ Mineure suicidaire et parents opposés aux soins : que faire ?
 ~ Des parents refusent d’hospitaliser leur fille suicidaire : quel recours ?
 - Rendez-vous de consultation à une semaine / Soins sur décision du préfet
+~ Risque vital chez une mineure, refus parental des soins : quelle démarche auprès du procureur ?
 
 @ r61-sdc-opp-modalites
 = Placement d’un mineur en psychiatrie par le juge : vrai ou faux ? ⇒ Avis médical extérieur, 15 jours renouvelables
@@ -4286,6 +4297,7 @@ x Nutrition artificielle : un soin de confort à maintenir ⇄ Nutrition artific
 ~ Un prisonnier délirant refuse les soins : quel cadre pour l’hospitaliser ?
 ~ Trouble psychiatrique grave en prison : quel texte permet l’hospitalisation ?
 - Soins en cas de péril imminent / Injonction de soins
+~ Détenu délirant, transfert à l’hôpital sans son accord : quel texte le permet ?
 
 @ r61-sdc-t-prin1
 = Soins sans consentement : priorité, décideur et délai du juge ? ⇒ Évaluer
@@ -5148,6 +5160,7 @@ x Financement par les seules mutuelles ⇄ Financement par cotisations et CSG
 ~ Handicap : comment la loi de 2005 le définit-elle ?
 ~ Le handicap au sens de la loi : vrai ou faux ?
 + Le handicap psychique est inclus ⇄ Le handicap psychique est exclu
+~ Ce que la loi de 2005 appelle handicap : vrai ou faux ?
 
 @ r61-msp-t-prio1
 = Décès annuels en France : cause ? ⇒ Appariement
@@ -5529,6 +5542,7 @@ x Le VIH est dépisté sans en parler ⇄ Le VIH est proposé avec accord
 ~ Déclaration d’une grossesse : que sais-tu ?
 ~ Déclaration de grossesse : tri du vrai et du faux.
 + Elle est transmise à l’assurance maladie et à la CAF ⇄ Elle est transmise à l’employeur par le médecin
+~ Déclarer une grossesse, quand et par qui ? Vrai ou faux ?
 
 @ r61-gn-s-terme1
 = Terme théorique de la grossesse en France ? ⇒ 41 SA
@@ -5962,6 +5976,7 @@ x Une échographie normale exclut toute malformation ⇄ Une échographie normal
 ~ Éviter une naissance prématurée : que sais-tu ?
 ~ Prévenir la prématurité : vrai ou faux ?
 + Arrêter de fumer réduit le risque ⇄ Arrêter de fumer en fin de grossesse est dangereux
+~ Menace de naissance avant terme, comment prévenir : vrai ou faux ?
 
 @ r61-cg-map-ttt
 = Traitements d’une MAP à 30 SA ? ⇒ Tocolyse de 48 heures ; Bétaméthasone ; Transfert vers une maternité adaptée
@@ -6448,6 +6463,7 @@ x Un foie malade ne gêne pas ⇄ Une maladie du foie contre-indique l’injecti
 ~ GEU : où siège-t-elle, chez qui ?
 ~ Grossesse hors de l’utérus : tri du vrai et du faux.
 + Un antécédent de GEU en augmente le risque ⇄ Un antécédent de GEU en protège
+~ Trompe, ovaire ou cicatrice, une implantation anormale : vrai ou faux ?
 
 @ r61-gu-mtx
 = Conditions d’un traitement par méthotrexate de la GEU ? ⇒ Hémodynamique stable ; hCG inférieure à 5 000 UI/L ; Pas d’activité cardiaque ; Suivi possible
@@ -6573,12 +6589,14 @@ x On l’utilise si la trompe est rompue ⇄ Une rupture impose la chirurgie
 ~ Quelle bactérie abîme les trompes et favorise la GEU ?
 ~ Quelle infection sexuelle dépister après une grossesse tubaire ?
 - Gardnerella vaginalis / Herpès simplex 2
+~ Trompe altérée par une infection ancienne : quel germe rechercher après une GEU ?
 
 @ r61-gu-r3-dou1
 = Suspicion de GEU : signe d’examen évocateur d’hémopéritoine ? ⇒ Cri du Douglas
 ~ Test positif et douleur vive au toucher vaginal en arrière : quel signe ?
 ~ Quel signe au toucher vaginal fait craindre du sang dans le péritoine ?
 - Signe de Homans / Signe de Blumberg
+~ Aménorrhée de 7 semaines, douleur vive au toucher du cul-de-sac postérieur : quel signe ?
 
 @ r61-gu-r3-hcg1
 = Femme en âge de procréer, douleur pelvienne aiguë : premier examen biologique ? ⇒ hCG
@@ -6591,6 +6609,7 @@ x On l’utilise si la trompe est rompue ⇄ Une rupture impose la chirurgie
 ~ GEU traitée par injection : quand retenter une grossesse ?
 ~ Méthotrexate reçu : combien de temps garder une contraception ?
 - Deux semaines / Cinq ans
+~ Grossesse extra-utérine guérie sous méthotrexate : combien de temps attendre pour concevoir ?
 
 @ r61-gu-r3-sac1
 = hCG au-dessus du seuil de visibilité : image intra-utérine attendue à l’échographie endovaginale ? ⇒ Sac gestationnel
@@ -6787,6 +6806,7 @@ x Une échographie normale élimine la GEU ⇄ Une échographie normale n’éli
 ~ GEU traitée par injection : comment la suivre ?
 ~ Méthotrexate et GEU : tri du vrai et du faux.
 + Une contraception est prise pendant 3 mois ⇄ Une grossesse est conseillée le mois suivant
+~ Suivre l’hCG après une injection de méthotrexate : vrai ou faux ?
 
 @ r61-v70-025-01
 = Mode de contraception qui, en cas d’échec, augmente la part de GEU ? ⇒ DIU
@@ -7149,6 +7169,7 @@ x Une échographie normale élimine la GEU ⇄ Une échographie normale n’éli
 ~ Rein infecté pendant la grossesse : que faire ? Vrai ou faux ?
 ~ PNA de la femme enceinte : que sais-tu ?
 + Une échographie rénale est faite ⇄ Un uroscanner est fait en première intention
+~ Enceinte de 28 SA, frissons et douleur lombaire droite : vrai ou faux ?
 
 @ r61-dage-r-im1
 = Imagerie pendant la grossesse : vrai ou faux ? ⇒ Évaluer
@@ -7807,6 +7828,7 @@ x L’aspirine est donnée en urgence ⇄ L’aspirine est contre-indiquée
 ~ Poste reprotoxique et reclassement impossible chez une femme enceinte : quelle issue ?
 ~ Femme enceinte ne pouvant être ni protégée ni mutée : que prévoit la loi ?
 - Congé parental anticipé non indemnisé / Retraite anticipée
+~ Laborantine enceinte, reclassement impossible : quelle solution prévoit le Code du travail ?
 
 @ r61-rpro-demarche
 = Classe les étapes de la démarche de prévention pour une salariée enceinte exposée. ⇒ Évaluer, supprimer ou substituer, aménager, réaffecter, sinon suspendre le contrat
@@ -7823,12 +7845,14 @@ x L’aspirine est donnée en urgence ⇄ L’aspirine est contre-indiquée
 ~ Travailleuse enceinte en radiologie : quelle dose maximale pour le fœtus ?
 ~ Quelle limite de rayonnement protège l’enfant à naître au travail ?
 - 10 mSv jusqu’à la naissance / 50 mSv par grossesse
+~ Manipulatrice radio enceinte : quelle exposition maximale du fœtus autorise la loi ?
 
 @ r61-rpro-medecin
 = Rôle du médecin du travail auprès d’une salariée enceinte : vrai ou faux ? ⇒ Propose les aménagements, peut demander une affectation de jour
 ~ Enceinte et salariée : que peut le médecin du travail ?
 ~ Médecin du travail et grossesse : vrai ou faux ?
 + La salariée peut le consulter à sa demande ⇄ La salariée doit passer par l’employeur
+~ Le médecin du travail devant une grossesse déclarée : vrai ou faux ?
 
 @ r61-rpro-r3-enc1
 = Salariée enceinte exposée : déclaration, reclassement et dispense, vrai ou faux ? ⇒ Vrai/Faux
@@ -7964,6 +7988,7 @@ x Une manipulatrice radio est licenciée ⇄ Une manipulatrice radio change de p
 ~ Contrat suspendu pour risque reprotoxique : comment la salariée est-elle indemnisée ?
 ~ Grossesse et suspension du contrat faute de reclassement : quel revenu ?
 - Pension d’invalidité / Prime unique de l’Assurance maladie
+~ Enceinte, écartée de son poste faute de reclassement : qui compense la perte de salaire ?
 
 @ r61-v69-029-01
 = Salariée enceinte qui travaille la nuit : que peut-elle obtenir ? ⇒ Un poste de jour payé pareil
@@ -8122,6 +8147,7 @@ x Une manipulatrice radio est licenciée ⇄ Une manipulatrice radio change de p
 ~ Petit poids à la naissance : que sais-tu ?
 ~ Fœtus trop petit : vrai ou faux ?
 + Le Doppler ombilical aide au suivi ⇄ Le Doppler ombilical mesure le poids
+~ Biométrie fœtale insuffisante, seuils, causes et suivi : vrai ou faux ?
 
 @ r61-prem-a3-dr1
 = Détresse respiratoire du nouveau-né : causes possibles ? ⇒ Inhalation méconiale ; Hernie diaphragmatique ; Cardiopathie
@@ -8286,6 +8312,7 @@ x Une manipulatrice radio est licenciée ⇄ Une manipulatrice radio change de p
 ~ Fœtus trop petit : que montre le Doppler ? Vrai ou faux ?
 ~ RCIU sévère : que sais-tu ?
 + Une cassure de la courbe est un argument ⇄ Une courbe régulière est un argument
+~ Croissance fœtale ralentie, seuils et Doppler ombilical : vrai ou faux ?
 
 @ r61-v70-030-01
 = RCIU précoce et harmonieux : quelle famille de causes évoquer d’abord ? ⇒ Causes fœtales
@@ -8560,6 +8587,7 @@ x Une manipulatrice radio est licenciée ⇄ Une manipulatrice radio change de p
 ~ Bien coucher un bébé : que sais-tu ?
 ~ Sommeil du nourrisson et mort inattendue : vrai ou faux ?
 + La chambre est à 18-20 °C ⇄ La chambre est à 24-25 °C
+~ Lit, matelas et position d’un bébé endormi : vrai ou faux ?
 
 @ r61-nn-dn
 = Maladies dépistées sur le buvard néonatal ? ⇒ Phénylcétonurie ; Hypothyroïdie congénitale ; Mucoviscidose ; Hyperplasie congénitale des surrénales
@@ -8604,6 +8632,7 @@ x Une manipulatrice radio est licenciée ⇄ Une manipulatrice radio change de p
 ~ Quel test automatisé explore l’oreille du nouveau-né ?
 ~ Surdité à la naissance : par quoi la dépister ?
 - Test au diapason / Impédancemétrie de l’oreille moyenne
+~ Audition testée à J2 par une sonde dans l’oreille : quel est ce test ?
 
 @ r61-nn-hanche
 = Indications d’une échographie de hanche à 1 mois ? ⇒ Présentation du siège ; Antécédent familial au premier degré ; Examen clinique douteux
@@ -8634,6 +8663,7 @@ x La vitamine K se donne en cas de saignement ⇄ La vitamine K se donne à tous
 ~ Dépister à la naissance : que sais-tu ?
 ~ Nouveau-né et dépistages : tri du vrai et du faux.
 + Les hanches sont testées à chaque examen ⇄ Les hanches sont testées à la marche
+~ Hanches, yeux et organes génitaux à la naissance : vrai ou faux ?
 
 @ r61-nn-liens
 = Mesures favorisant l’attachement en maternité ? ⇒ Peau à peau précoce ; Cohabitation jour et nuit ; Allaitement à la demande ; Repérage de la dépression maternelle
@@ -8706,6 +8736,7 @@ x Un bain immédiat est recommandé ⇄ Le bain attend, pour garder la chaleur
 ~ Comment teste-t-on l’audition en maternité ?
 ~ Quel examen dépiste une surdité chez un bébé endormi ?
 - Audiométrie vocale / Potentiels évoqués visuels
+~ Avant la sortie de maternité : quels tests objectifs de l’audition ?
 
 @ r61-nn-v-couchage
 = Position de couchage recommandée pour prévenir la mort inattendue du nourrisson ? ⇒ Sur le dos
@@ -9353,6 +9384,7 @@ x Une tétée douloureuse est normale ⇄ Une douleur persistante fait revoir la
 ~ Sein rouge et douloureux chez une femme qui allaite : que faire ?
 ~ Mastite : vrai ou faux ?
 + Vider le sein soulage ⇄ Bander le sein soulage
+~ Tire-lait, poursuite des tétées et antalgique : vrai ou faux ?
 
 @ r61-allm-v-ben
 = Bénéfices de l’allaitement maternel : vrai ou faux ? ⇒ Moins d’infections, moins de cancer du sein
@@ -9533,6 +9565,7 @@ x Elles imposent le sevrage ⇄ Elles n’imposent pas le sevrage
 ~ Infection après l’accouchement : comment traiter ?
 ~ Fièvre du post-partum et traitement : tri du vrai et du faux.
 + Vider le sein soulage la lymphangite ⇄ Bander le sein guérit la lymphangite
+~ Endométrite après césarienne, antibiotiques et allaitement : vrai ou faux ?
 
 @ r61-spp-g3-endo1
 = Endométrite du post-partum : traitement de référence ? ⇒ Amoxicilline-acide clavulanique
@@ -10111,6 +10144,7 @@ x Le patch convient à une fumeuse de {38-45} ans ⇄ Le patch est déconseillé
 ~ Contraception : quand dire non ? Vrai ou faux ?
 ~ Limites des méthodes contraceptives : que sais-tu ?
 + Migraine avec aura : pas d’œstrogènes ⇄ Migraine avec aura : pas de progestatif
+~ Fumeuse de 37 ans, migraine avec aura, quelle contraception ? Vrai ou faux ?
 
 @ r61-ctr-meca
 = Associe chaque contraception à son mécanisme principal ⇒ Estroprogestatif : blocage de l’ovulation
@@ -10349,6 +10383,7 @@ x Contre-indiquées pendant l’allaitement ⇄ Possibles pendant l’allaitemen
 ~ Contraception d’urgence, pilule ou DIU : que sais-tu ?
 ~ La contraception de rattrapage après un rapport : vrai ou faux ?
 + Le lévonorgestrel se prend dans les 72 heures ⇄ Le lévonorgestrel se prend dans les 10 jours
+~ La contraception d’urgence après un oubli : vrai ou faux ?
 
 @ r61-ctr-v-barr
 = Associe chaque méthode à sa caractéristique. ⇒ Préservatif : IST ; retrait : peu fiable
@@ -11500,6 +11535,7 @@ x Le mari doit donner son accord ⇄ La femme décide seule
 ~ {16-17} ans, puberté faite, aucune règle : comment nommer ce trouble ?
 ~ Seins formés mais jamais de règles à {16-17} ans : quel terme ?
 - Dysménorrhée / Ménopause précoce
+~ Puberté complète mais ménarche absente à {16-17} ans : quel nom ?
 
 @ r61-amen-demarche-primaire
 = Associe chaque situation d’aménorrhée primaire à l’examen clé. ⇒ Utérus absent : caryotype ; FSH élevée : caryotype (Turner) ; FSH basse : IRM et odorat
@@ -11770,6 +11806,7 @@ x Il faut attendre un an sans règles pour explorer ⇄ Trois mois sans règles 
 ~ Saignement utérin : que prélever ? Vrai ou faux ?
 ~ Biopsies devant un saignement génital : que sais-tu ?
 + L’hystéroscopie permet une biopsie guidée ⇄ Le toucher vaginal permet une biopsie guidée
+~ Frottis, biopsie d’endomètre et hCG devant des métrorragies : vrai ou faux ?
 
 @ lot-043-08
 = Traitements de l’adénomyose symptomatique ? ⇒ DIU au lévonorgestrel ; Progestatif ; Analogue de la GnRH ; Hystérectomie
@@ -12758,6 +12795,7 @@ x Le souhait des parents suffit pour tester l’enfant ⇄ Le souhait des parent
 ~ DPNI : que sais-tu ?
 ~ Chercher la trisomie 21 dans le sang maternel : vrai ou faux ?
 + Une prise de sang maternelle suffit ⇄ Une ponction de liquide amniotique est nécessaire
+~ Dépister ou diagnostiquer la trisomie 21 par une prise de sang : vrai ou faux ?
 
 @ r61-t21-c3-fam1
 = Diagnostic d’une maladie génétique : retentissements familiaux ? ⇒ Tensions dans le couple ; Culpabilité parentale ; Information de la parentèle
@@ -12886,6 +12924,7 @@ x Le souhait des parents suffit pour tester l’enfant ⇄ Le souhait des parent
 ~ Nouveau-né trisomique qui vomit vert : quelle malformation ?
 ~ Image en double bulle et trisomie 21 : quel diagnostic ?
 - Maladie de Hirschsprung isolée / Invagination intestinale
+~ Échographie anténatale avec double bulle et trisomie 21 : quelle malformation ?
 
 @ r61-t21-r3-ile1
 = Mucoviscidose : proportion de cas révélés par un iléus méconial ? ⇒ Environ 15 %
@@ -12898,6 +12937,7 @@ x Le souhait des parents suffit pour tester l’enfant ⇄ Le souhait des parent
 ~ Pourquoi l’X fragile passe-t-il inaperçu chez un petit garçon ?
 ~ X fragile avant la puberté : quel obstacle au diagnostic clinique ?
 - Le développement reste normal jusqu’à 10 ans / Le test génétique est impossible avant la puberté
+~ Retard de langage à 3 ans, visage banal : pourquoi l’X fragile n’est-il pas évoqué ?
 
 @ r61-t21-signes
 = Quels signes néonatals évoquent une trisomie 21 ? ⇒ Hypotonie ; Fentes palpébrales obliques en haut et en dehors ; Pli palmaire transverse unique
@@ -14828,6 +14868,7 @@ x Les allergènes s’introduisent après 1 an ⇄ Les allergènes s’introduis
 ~ Diversifier l’alimentation d’un bébé : que sais-tu ?
 ~ Morceaux, miel, lait de vache : que sais-tu ?
 x Le gluten est introduit après 1 an ⇄ Le gluten est introduit entre 4 et 12 mois
+~ Ce qu’un bébé de 8 mois peut manger : vrai ou faux ?
 
 @ r61-nour-lait-vache
 = Pourquoi pas de lait de vache avant 1 an ? ⇒ Pauvre en fer ; Trop riche en protéines ; Trop riche en sodium ; Risque d’anémie ferriprive
@@ -14856,6 +14897,7 @@ x Le gluten est introduit après 1 an ⇄ Le gluten est introduit entre 4 et 12 
 ~ Pourquoi interdire le miel à un bébé ?
 ~ Quelle maladie paralysante un bébé attrape-t-il avec du miel ?
 - Tétanos néonatal / Brucellose
+~ Bébé de 5 mois, hypotonie et constipation après une tétine trempée dans le miel : diagnostic ?
 
 @ r61-nour-r3-pqi1
 = Diversification : maturation digestive, fer et textures, vrai ou faux ? ⇒ Vrai/Faux
@@ -14870,6 +14912,7 @@ x On diversifie dès 2 mois ⇄ On diversifie entre 4 et 6 mois
 ~ Bébé au sein : combien de vitamine K, et quand ?
 ~ Prévenir l’hémorragie du nouveau-né allaité : quelles prises orales ?
 - 10 mg par voie orale une fois par mois / 2 mg chaque semaine jusqu’au sevrage
+~ Prophylaxie de la maladie hémorragique chez l’enfant allaité : dose et calendrier ?
 
 @ r61-nour-specifiques
 = Associe chaque situation au lait adapté. ⇒ APLV : hydrolysat poussé ; régurgitations : lait épaissi ; prématuré : lait maternel enrichi
@@ -14886,6 +14929,7 @@ x On diversifie dès 2 mois ⇄ On diversifie entre 4 et 6 mois
 ~ Vitamine K chez un bébé nourri au sein : à quels moments ?
 ~ Allaitement exclusif : quand donner les doses de vitamine K ?
 - Naissance, 6 mois, puis 1 an / Chaque jour pendant 3 mois
+~ Sortie de maternité, allaitement au sein : à quelles dates prévoir la vitamine K ?
 
 @ r61-nour-volume
 = Règle d’Appert : lait quotidien d’un nourrisson de 4 kg (mL) ? ⇒ 650 mL
@@ -15502,6 +15546,7 @@ x La vitamine C se donne chaque jour en gouttes ⇄ Seules les vitamines K et D 
 ~ Enfant à la bourse gonflée et douloureuse : que faire ?
 ~ Bourse aiguë chez un garçon : vrai ou faux ?
 + Le testicule est souvent ascensionné ⇄ Le testicule est indolore
+~ Garçon de 12 ans réveillé par une douleur scrotale : vrai ou faux ?
 
 @ r61-scrot-k3-crypt1
 = Bourse vide à l’examen du garçon, conduite : vrai ou faux ? ⇒ Vrai/Faux
@@ -15520,6 +15565,7 @@ x La vitamine C se donne chaque jour en gouttes ⇄ Seules les vitamines K et D 
 ~ Torsion d’une annexe testiculaire ou du cordon : que sais-tu ?
 ~ Bourse douloureuse : hydatide ou cordon ? Vrai ou faux ?
 + Hydatide : évolution bénigne ⇄ Hydatide : perte du testicule en 6 heures
+~ Deux torsions du scrotum à distinguer cliniquement : vrai ou faux ?
 
 @ r61-scrot-n2-urg1
 = Urgence génitale et geste : appariez. ⇒ Appariement
@@ -15603,6 +15649,7 @@ x La vitamine C se donne chaque jour en gouttes ⇄ Seules les vitamines K et D 
 ~ Testicule tordu : que faire ? Vrai ou faux ?
 ~ Torsion testiculaire : que sais-tu ?
 + Une orchidectomie est possible en cas de nécrose ⇄ Une orchidectomie est la règle avant 6 heures
+~ Testicule ascensionné et douloureux, délai et geste : vrai ou faux ?
 
 @ r61-scrot-torsion-diff
 = Torsion du cordon ou orchi-épididymite ? ⇒ Torsion : brutal, apyrétique, crémastérien aboli ; épididymite : progressif, fébrile, Prehn positif
@@ -15898,24 +15945,28 @@ x Elle s’opère avant 3 mois ⇄ Elle s’opère seulement si elle persiste ap
 ~ Comment aborder la question des violences ? Vrai ou faux ?
 ~ Repérer une victime de violences conjugales en consultation : vrai ou faux ?
 + Des troubles psychosomatiques répétés doivent y faire penser ⇄ Le repérage se limite aux blessures visibles
+~ Repérer des violences conjugales en consultation : vrai ou faux ?
 
 @ r61-nour-allait-pratique
 = Conduite de l’allaitement maternel : vrai ou faux ? ⇒ À la demande, 8 à 12 tétées par jour, bonne position
 ~ Une mère allaite son premier enfant, conseils pratiques : vrai ou faux ?
 ~ Premières semaines d’allaitement : juste ou faux ?
 + Une vitamine D est donnée au nourrisson allaité ⇄ Le lait maternel couvre les besoins en vitamine D
+~ L’allaitement maternel au quotidien : vrai ou faux ?
 
 @ r61-nour-diversif-regles
 = Règles pratiques de la diversification : vrai ou faux ? ⇒ Sans sel ni sucre ajouté, matière grasse ajoutée, lait maintenu
 ~ Premières purées, conseils aux parents : vrai ou faux ?
 ~ Diversification alimentaire du nourrisson : juste ou faux ?
 + Le miel est évité avant 1 an ⇄ Le miel est possible dès 6 mois
+~ De 4 à 6 mois, introduire de nouveaux aliments : vrai ou faux ?
 
 @ r61-rpro-periode
 = Expositions professionnelles et grossesse : vrai ou faux ? ⇒ Risque maximal au début, souvent avant la déclaration
 ~ Travail et grossesse, les risques : vrai ou faux ?
 ~ Salariée enceinte exposée à un solvant : vrai ou faux ?
 + Un aménagement de poste peut être demandé ⇄ La salariée démissionne si le poste est à risque
+~ Toxiques au travail, avant et pendant la grossesse : vrai ou faux ?
 
 @ r61-tpel-w2-pro1
 = Prolapsus génital : vrai ou faux ? ⇒ Vrai/Faux
@@ -15924,18 +15975,21 @@ x Elle s’opère avant 3 mois ⇄ Elle s’opère seulement si elle persiste ap
 + Le pessaire est une option de traitement ⇄ Le pessaire est réservé à l’incontinence anale
 x La rectocèle concerne la paroi antérieure ⇄ La rectocèle concerne la paroi postérieure
 x Une imagerie est requise pour le diagnostic ⇄ Le diagnostic se fait à l’examen clinique
+~ Pesanteur pelvienne le soir, bilan et traitement : vrai ou faux ?
 
 @ lot-005-03
 = Responsabilité civile médicale : vrai ou faux ? ⇒ Faute, préjudice, lien de causalité
 ~ Responsabilité civile d’un médecin libéral : vrai ou faux ?
 ~ La responsabilité civile devant le tribunal : vrai ou faux ?
 + La responsabilité civile vise à indemniser le patient ⇄ La responsabilité civile vise à punir le médecin
+~ La responsabilité civile, ses conditions et sa réparation : vrai ou faux ?
 
 @ lot-008-03
 = Refus de soins et système de santé : vrai ou faux ? ⇒ Refuser un patient AME ou CSS est illégal
 ~ Cabinet qui refuse un patient sous AME : vrai ou faux ?
 ~ Refuser des soins à un patient précaire : vrai ou faux ?
 + L’Assurance maladie peut recevoir une plainte ⇄ La plainte est réservée aux associations
+~ Complémentaire santé solidaire et rendez-vous refusé, le droit : vrai ou faux ?
 
 @ r61-iug-d3-colo1
 = Bactériurie asymptomatique gravidique : critères et conduite, vrai ou faux ? ⇒ Vrai/Faux
@@ -15943,6 +15997,7 @@ x Une imagerie est requise pour le diagnostic ⇄ Le diagnostic se fait à l’e
 ~ Grossesse et colonisation urinaire : vrai ou faux ?
 + Un ECBU de contrôle suit le traitement ⇄ Le traitement est poursuivi jusqu’à l’accouchement
 x La bandelette urinaire suffit au diagnostic ⇄ L’ECBU est nécessaire au diagnostic
+~ Dépister puis traiter une bactériurie chez une femme enceinte : vrai ou faux ?
 
 @ r61-droi-a3-dou1
 = Droits individuels du patient : vrai ou faux ? ⇒ Vrai/Faux
@@ -15951,54 +16006,63 @@ x La bandelette urinaire suffit au diagnostic ⇄ L’ECBU est nécessaire au di
 + Désigner une personne de confiance ⇄ Imposer un traitement jugé inutile
 x Obtenir le dossier d’un proche vivant ⇄ Obtenir copie de son propre dossier
 x Payer pour consulter son dossier sur place ⇄ Consulter gratuitement son dossier sur place
+~ Loi de 2002, information et consentement : vrai ou faux ?
 
 @ lot-007-07
 = Dossier médical : vrai ou faux ? ⇒ Accès direct, délai 8 jours (2 mois si plus de 5 ans), conservation 20 ans à l’hôpital
 ~ Un patient réclame son dossier : vrai ou faux ?
 ~ Accès aux informations médicales : vrai ou faux ?
 + Le délai passe à 2 mois au-delà de 5 ans ⇄ Le délai passe à 1 an au-delà de 5 ans
+~ Consulter ses comptes rendus hospitaliers : vrai ou faux ?
 
 @ r61-cg-fievre-ttt
 = Fièvre sans foyer pendant la grossesse : vrai ou faux ? ⇒ Amoxicilline après hémocultures, paracétamol, pas d’AINS
 ~ Enceinte et 39 °C, quel traitement ? Vrai ou faux ?
 ~ Fièvre nue au 7e mois de grossesse : vrai ou faux ?
 + Le paracétamol est l’antipyrétique adapté ⇄ L’aspirine est l’antipyrétique adapté
+~ Femme enceinte fébrile sans point d’appel, antibiotique ou pas : vrai ou faux ?
 
 @ r61-ctr-barr
 = Vrai ou faux sur le préservatif et les méthodes naturelles ⇒ Seul le préservatif protège des IST
 ~ Contraception sans hormone : vrai ou faux ?
 ~ Préservatif, retrait, abstinence périodique : juste ou faux ?
 + Le préservatif s’associe à une contraception efficace ⇄ Un corps gras lubrifie bien un préservatif en latex
+~ Méthodes barrières et abstinence périodique, leur efficacité : vrai ou faux ?
 
 @ lot-001-14
 = Vrai ou faux sur la communication avec le patient ? ⇒ Le non-verbal compte autant que les mots
 ~ Parler avec un patient : vrai ou faux ?
 ~ Entretien médical, les bons usages : vrai ou faux ?
 + Le silence laisse au patient le temps de répondre ⇄ Interrompre le patient fait gagner en précision
+~ Écouter, reformuler, annoncer, les bases de la relation : vrai ou faux ?
 
 @ r61-gn-declaration
 = Déclaration de grossesse : vrai ou faux ? ⇒ Avant 14 SA, par médecin ou sage-femme, ouvre les droits
 ~ Déclarer sa grossesse, quand et comment ? Vrai ou faux ?
 ~ Premier papier administratif de la grossesse : vrai ou faux ?
 + Elle est adressée à la CAF et à l’Assurance maladie ⇄ Elle est adressée à la mairie
+~ La déclaration de grossesse à la caisse : vrai ou faux ?
 
 @ r61-gn-social
 = Couverture sociale de la grossesse : vrai ou faux ? ⇒ 100 % à partir du 6e mois, congé maternité de 16 semaines
 ~ Droits sociaux d’une future mère : vrai ou faux ?
 ~ Congés et remboursements pendant la grossesse : vrai ou faux ?
 + Un licenciement est interdit pendant le congé maternité ⇄ L’employeur peut raccourcir le congé maternité
+~ Consultations, échographies et congé maternité, qui paie quoi : vrai ou faux ?
 
 @ lot-019-12
 = Protocole de soins ALD : vrai ou faux ? ⇒ Rédigé par le médecin traitant, validé par le médecin-conseil
 ~ Le protocole de soins d’une maladie chronique : vrai ou faux ?
 ~ Demander une ALD pour un patient : vrai ou faux ?
 + Le médecin traitant rédige la demande ⇄ Le pharmacien rédige la demande
+~ Le protocole de soins d’un patient en ALD : vrai ou faux ?
 
 @ lot-019-05
 = Régime général de la Sécurité sociale : vrai ou faux ? ⇒ Couvre la grande majorité de la population
 ~ Régime général : qui est couvert ? Vrai ou faux ?
 ~ Affiliation à la Sécurité sociale : vrai ou faux ?
 + Le régime agricole est géré par la MSA ⇄ Le régime agricole est géré par la CNAV
+~ Le régime général : vrai ou faux ?
 
 @ r61-secu-x2-pro1
 = Protection sociale en France : vrai ou faux ? ⇒ Vrai/Faux
@@ -16006,12 +16070,14 @@ x Payer pour consulter son dossier sur place ⇄ Consulter gratuitement son doss
 ~ Que couvre la Sécurité sociale ? Vrai ou faux ?
 x La branche famille verse les retraites ⇄ La branche famille verse les allocations familiales
 x La dépendance relève de la branche maladie ⇄ La dépendance relève de la branche autonomie
+~ Maladie, famille, retraite, autonomie, qui finance ? Vrai ou faux ?
 
 @ r61-qs-epi
 = Mise en œuvre des précautions d’hygiène : vrai ou faux ? ⇒ Gants si liquide biologique, masque si projection ou toux
 ~ Gants, masque, lunettes : quand ? Vrai ou faux ?
 ~ Précautions standard au lit du malade : vrai ou faux ?
 + Un tablier protège lors d’un soin souillant ⇄ Un tablier sert à plusieurs patients de suite
+~ Se protéger des liquides biologiques : vrai ou faux ?
 
 @ r61-cg-a3-fiev1
 = Fièvre pendant la grossesse : bilan, vrai ou faux ? ⇒ Vrai/Faux
@@ -16019,6 +16085,7 @@ x La dépendance relève de la branche maladie ⇄ La dépendance relève de la 
 ~ Bilan de fièvre, terme de 28 SA : vrai ou faux ?
 x L’échographie fœtale est inutile ⇄ La vitalité fœtale est vérifiée
 x Un scanner thoraco-abdominal est fait d’emblée ⇄ Une échographie rénale se discute si signes urinaires
+~ Femme enceinte à 39 °C, les prélèvements utiles : vrai ou faux ?
 
 @ r61-cg-m3-t1
 = Métrorragies du premier trimestre : vrai ou faux ? ⇒ Vrai/Faux
@@ -16026,12 +16093,14 @@ x Un scanner thoraco-abdominal est fait d’emblée ⇄ Une échographie rénale
 ~ Début de grossesse et pertes de sang : vrai ou faux ?
 + Une grossesse extra-utérine est à éliminer ⇄ Un placenta prævia est à éliminer
 + Le groupe et le Rhésus sont vérifiés ⇄ Le caryotype maternel est vérifié
+~ hCG, échographie et groupe Rhésus à 8 SA : vrai ou faux ?
 
 @ r61-cg-t3-cat
 = Métrorragies au 3e trimestre : vrai ou faux ? ⇒ Pas de toucher vaginal avant l’échographie
 ~ Saignement à 32 SA : vrai ou faux ?
 ~ Pertes de sang en fin de grossesse, les gestes : vrai ou faux ?
 + La position du placenta est vérifiée à l’échographie ⇄ Un scanner cherche la position du placenta
+~ Placenta prævia possible, les gestes à faire ou à éviter : vrai ou faux ?
 
 @ r61-allm-q3-vhb1
 = Allaitement maternel : durée, hépatite B maternelle et diversification, vrai ou faux ? ⇒ Vrai/Faux
@@ -16078,42 +16147,49 @@ x La palpation abdominale suffit à 5 SA ⇄ L’utérus devient palpable au-des
 ~ L’espérance de vie à la naissance : vrai ou faux ?
 ~ Espérance de vie, un indicateur de longévité : vrai ou faux ?
 + Elle suppose des conditions de mortalité constantes ⇄ Elle prévoit la durée de vie réelle d’un individu
+~ L’espérance de vie et l’espérance de vie en bonne santé : vrai ou faux ?
 
 @ r61-pub-normal
 = Développement pubertaire normal : vrai ou faux ? ⇒ Fille 8-13 ans, garçon 9-14 ans
 ~ Comment se déroule la puberté ? Vrai ou faux ?
 ~ Étapes de la puberté, fille et garçon : vrai ou faux ?
 + Le pic de croissance est plus précoce chez la fille ⇄ Le pic de croissance est plus précoce chez le garçon
+~ Stades de Tanner, ordre et âges habituels : vrai ou faux ?
 
 @ lot-009-08
 = Personne de confiance : vrai ou faux ? ⇒ Désignée par écrit, révocable, avis consultatif prioritaire
 ~ Personne de confiance choisie par un malade : vrai ou faux ?
 ~ Désigner une personne de confiance : vrai ou faux ?
 + Elle peut assister aux consultations ⇄ Elle a accès au dossier sans l’accord du patient
+~ La personne de confiance d’un patient hospitalisé : vrai ou faux ?
 
 @ lot-009-13
 = IVG en France : vrai ou faux ? ⇒ Jusqu’à 16 SA, sans délai de réflexion, mineure sans autorisation parentale
 ~ Interrompre une grossesse, la loi : vrai ou faux ?
 ~ Demande d’avortement, le cadre légal : vrai ou faux ?
 + Une sage-femme peut réaliser une IVG ⇄ Le partenaire doit donner son accord
+~ Avorter en France, délais et droits : vrai ou faux ?
 
 @ r61-qs-ps
 = Précautions standard : vrai ou faux ? ⇒ Tous les patients, tous les soignants
 ~ Précautions d’hygiène de base : vrai ou faux ?
 ~ Précautions standard au quotidien : vrai ou faux ?
 + Elles incluent la gestion des excreta ⇄ Elles imposent une chambre seule
+~ Les précautions standard, pour quels patients : vrai ou faux ?
 
 @ lot-003-13
 = Personne de confiance : vrai ou faux ? ⇒ Désignée par écrit, révocable à tout moment
 ~ Personne de confiance, porte-parole du patient : vrai ou faux ?
 ~ La personne de confiance et sa désignation : vrai ou faux ?
 + Un médecin traitant peut être choisi ⇄ Le choix se limite à la famille
+~ La personne de confiance et les directives anticipées : vrai ou faux ?
 
 @ r61-rfoet-grippe
 = Grippe et grossesse : vrai ou faux ? ⇒ Vaccin recommandé à tout terme, oséltamivir si grippe
 ~ Enceinte en hiver, faut-il se vacciner ? Vrai ou faux ?
 ~ Virus grippal chez la femme enceinte : vrai ou faux ?
 + La grippe expose à une forme grave maternelle ⇄ La grippe donne des malformations dans la moitié des cas
+~ Oseltamivir et vaccin inactivé pendant la grossesse : vrai ou faux ?
 
 @ r61-ethi-j3-deo1
 = Devoirs du médecin et code qui les fixe : vrai ou faux ? ⇒ Vrai/Faux
@@ -16245,36 +16321,42 @@ x Une infection apparue 6 heures après l’entrée est nosocomiale ⇄ Une infe
 ~ Descente d’organes chez la femme : que désigne ce terme ?
 ~ Quand parle-t-on de prolapsus génital ?
 - Procidence du col dans la vessie / Éversion de la muqueuse urétrale / Béance du sphincter anal
+~ Boule vulvaire à l’effort après trois accouchements : comment définir ce trouble ?
 
 @ r61-spp-hpp-cause
 = Métrorragies abondantes à J10 du post-partum : première cause à évoquer ? ⇒ Rétention placentaire
 ~ Dix jours après l’accouchement, saignement abondant : quelle cause chercher ?
 ~ Hémorragie secondaire du post-partum : à quoi penser d’abord ?
 - Inversion utérine / Fibrome sous-séreux / Déchirure du périnée
+~ Saignement abondant dix jours après la naissance, utérus gros : quelle origine probable ?
 
 @ edn-038-02-v57
 = Délai définissant un couple infertile chez une femme de {25-33} ans ? ⇒ 12 mois
 ~ Après combien de temps de rapports réguliers parle-t-on d’infertilité ?
 ~ Couple jeune sans grossesse : quand débuter le bilan ?
 - 9 mois / 18 mois / 36 mois
+~ Couple jeune, rapports réguliers sans contraception : au bout de quelle durée explorer ?
 
 @ r61-cg-a3-rh1
 = Rh négatif, métrorragies du 1er trimestre : délai des anti-D ? ⇒ 72 heures
 ~ Saignement à 9 SA chez une femme Rh négatif : dans quel délai injecter ?
 ~ Immunoglobulines anti-D après un saignement : combien de temps a-t-on ?
 - 24 jours / 10 jours / Au 6e mois
+~ Fausse couche chez une femme O négatif : délai maximal de la prophylaxie anti-D ?
 
 @ r61-ctr-d3-oub1
 = Oubli de pilule combinée de moins de 12 heures : conduite ? ⇒ Prendre le comprimé et continuer
 ~ Comprimé pris avec 8 heures de retard : que faire ?
 ~ Pilule œstroprogestative oubliée depuis 10 heures : quelle conduite ?
 - Sauter le comprimé oublié / Test de grossesse le jour même / Doubler la dose pendant 7 jours
+~ Pilule du soir prise le lendemain matin, 9 heures trop tard : que faire ensuite ?
 
 @ r61-gn-terme
 = Méthode de référence pour dater la grossesse ? ⇒ Longueur cranio-caudale au T1
 ~ Terme d’une grossesse : quelle mesure est la plus fiable ?
 ~ Échographie de 12 SA : quel paramètre date la grossesse ?
 - Diamètre bipariétal à 22 SA / Taux d’hCG à 6 SA / Longueur du fémur à 32 SA
+~ Première échographie de grossesse : quelle mesure fixe le terme ?
 
 @ lot-043-04
 = Premiers examens biologiques devant une hémorragie génitale abondante ? ⇒ β-hCG ; Hémogramme ; Ferritine ; Groupe sanguin et RAI
@@ -18094,6 +18176,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Intervalle de confiance d’un RR allant de 0,9 à 2,1 : conclusion ?
 ~ L’IC 95 % d’un RR contient 1 : que conclure ?
 - Facteur de risque démontré / Étude sans valeur / Absence d’effet prouvée
+~ RR à 1,4 dont l’intervalle descend à 0,9 : quelle conclusion ?
 
 @ r61-ifer-f3-def1
 = Infertilité du couple : délai de définition (OMS) ? ⇒ 12 mois

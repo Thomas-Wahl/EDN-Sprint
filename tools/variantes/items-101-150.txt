@@ -254,6 +254,7 @@ x Les paupières gauches ne se ferment plus ⇄ Les paupières gauches se fermen
 ~ En quoi consiste le signe de Charles Bell ?
 ~ Paupière paralysée qui ne se ferme pas : que voit-on derrière ?
 - Nystagmus vers le côté sain / Larmoiement en mangeant
+~ Paralysie faciale, une paupière ne se rabat pas : que fait l’œil ?
 
 @ r61-pf-r3-oti1
 = Paralysie faciale périphérique sur otite chronique : imagerie ? ⇒ Scanner des rochers
@@ -925,6 +926,7 @@ x Une primo-infection par le VIH est hors de cause ⇄ Une primo-infection par l
 ~ Paupière tombante, pupille dilatée, douleur : quelle urgence artérielle ?
 ~ III douloureux avec pupille large : que craindre ?
 - Dissection de l’aorte / Migraine
+~ Ptosis douloureux et pupille aréactive du même côté : quelle lésion vasculaire ?
 
 @ r61-dipl-anevrisme-cat
 = III aigu avec mydriase : examen à faire en urgence ? ⇒ Angioscanner ou angio-IRM cérébrale
@@ -1763,6 +1765,7 @@ x Le diabète protège du III ⇄ Le diabète peut léser le III en épargnant l
 ~ Vertige et AVC du cervelet : que sais-tu ?
 ~ Grand vertige brutal : quand craindre un AVC ?
 + Un angioscanner cherche une occlusion ou une dissection ⇄ Un Doppler veineux cherche la cause
+~ Vertige continu depuis ce matin, HINTS et imagerie : vrai ou faux ?
 
 @ r61-vert-meca
 = Mécanisme d’un syndrome vestibulaire aigu périphérique ? ⇒ Asymétrie du tonus vestibulaire
@@ -2392,30 +2395,35 @@ x La baisse de vision est en général définitive ⇄ La vision remonte le plus
 ~ À quel âge commence le plus souvent une SEP ?
 ~ SEP : quelle tranche d’âge touche-t-elle d’abord ?
 - 50 à 65 ans / 10 à 15 ans
+~ Première poussée de sclérose en plaques : dans quelle tranche d’âge le plus souvent ?
 
 @ r61-sep-r3-cor1
 = Névrite optique rétrobulbaire : bolus de corticoïdes et formes urgentes, vrai ou faux ? ⇒ Vrai/Faux
 ~ Traiter une névrite optique : que sais-tu ?
 ~ NORB et corticoïdes : tri du vrai et du faux.
 x Les corticoïdes sont donnés en collyre ⇄ Les corticoïdes sont donnés en perfusion
+~ Œil douloureux et vision en baisse chez une jeune femme, corticoïdes : vrai ou faux ?
 
 @ r61-sep-r3-fo1
 = NORB à la phase aiguë : aspect habituel du fond d’œil ? ⇒ Normal
 ~ NORB débutante : que montre le fond d’œil ?
 ~ Névrite optique rétrobulbaire récente : aspect de la papille ?
 - Tache rouge cerise / Exsudats en étoile maculaire
+~ « Ni le patient ni le médecin ne voient rien » : quelle papille en cas de NORB ?
 
 @ r61-sep-r3-lhe1
 = Signe de Lhermitte : description ? ⇒ Décharge le long du rachis à la flexion du cou
 ~ Le patient baisse la tête : que ressent-il si Lhermitte est présent ?
 ~ Que ressent un patient qui a un signe de Lhermitte ?
 - Douleur de jambe à l’élévation jambe tendue / Fourmis des mains la nuit
+~ Sensation électrique dans le dos en baissant la tête : comment décrire le signe de Lhermitte ?
 
 @ r61-sep-r3-uve1
 = Sclérose en plaques : type d’uvéite associée ? ⇒ Uvéite intermédiaire
 ~ SEP : quelle inflammation de l’œil lui est liée, hors nerf optique ?
 ~ Quelle uvéite faire chercher chez un patient atteint de SEP ?
 - Uvéite postérieure à toxoplasme / Rétinite à CMV
+~ Corps flottants chez une patiente suivie pour SEP : quelle inflammation oculaire ?
 
 @ r61-sep-s3-pse1
 = Pseudo-poussée de SEP lors d’une fièvre : conduite ? ⇒ Traiter la cause (fièvre, infection)
@@ -2966,24 +2974,28 @@ x La maladie débute surtout après 70 ans ⇄ La maladie débute surtout entre 
 ~ Enfant qui « décroche » quelques secondes : que sais-tu de cette épilepsie ?
 ~ Épilepsie-absences : tri du vrai et du faux.
 + Elle débute vers 6 ans en moyenne ⇄ Elle débute avant 1 an en moyenne
+~ Ruptures de contact brèves chez un écolier : vrai ou faux ?
 
 @ r61-epi-b3-abs1
 = Épilepsie-absences de l’enfant : âge de début habituel ? ⇒ 4 à 10 ans
 ~ À quel âge débutent les absences de l’enfant ?
 ~ Il « décroche » plusieurs fois par jour : à quel âge typique ?
 - 14 à 18 ans / 2 à 3 ans
+~ Ruptures de contact répétées à l’école : à quel âge débutent-elles d’habitude ?
 
 @ r61-epi-b3-vie1
 = Épilepsie : conduite automobile et vie quotidienne, vrai ou faux ? ⇒ Vrai/Faux
 ~ Vivre avec une épilepsie : que sais-tu ?
 ~ Conduite, sport, traitement : règles pour le patient épileptique ?
 x L’arrêt du traitement est libre après 1 mois sans crise ⇄ L’arrêt se discute après plusieurs années sans crise
+~ Permis, bain, sommeil et alcool après une première crise : vrai ou faux ?
 
 @ r61-epi-c3-eme1
 = État de mal épileptique : vrai ou faux ? ⇒ Vrai/Faux
 ~ Convulsions qui ne s’arrêtent pas : que sais-tu ?
 ~ EME : vrai ou faux ?
 + Une cause est recherchée en même temps ⇄ Une cause est recherchée après la guérison
+~ Crise tonicoclonique prolongée, seuils et conduite : vrai ou faux ?
 
 @ r61-epi-cat
 = Gestes adaptés devant une personne en crise tonico-clonique ? ⇒ Protéger la tête ; Noter l’heure de début ; Position latérale de sécurité après la crise ; Glycémie capillaire
@@ -3160,6 +3172,7 @@ x Une crise myoclonique est focale par définition ⇄ Une crise myoclonique est
 ~ Crises en série : que sais-tu ?
 ~ EME convulsif : vrai ou faux ?
 + Un antiépileptique IV suit si la crise persiste ⇄ Un antiépileptique oral suit si la crise persiste
+~ Benzodiazépine, seconde ligne et EEG d’un malade qui convulse : vrai ou faux ?
 
 @ r61-epi-n-cau1
 = Classification ILAE 2017 : catégories de causes ? ⇒ Génétique ; Structurelle ; Infectieuse ; Métabolique
@@ -3206,6 +3219,7 @@ x L’un des parents est en général épileptique ⇄ Les parents sont souvent 
 ~ Spasmes du nourrisson : quelle lumière passer sur la peau ?
 ~ West : comment chercher des taches blanches de sclérose tubéreuse ?
 - Scanner de la peau / Test à la vitropression
+~ Hypsarythmie à 6 mois : comment rechercher des taches achromiques ?
 
 @ r61-epi-types
 = Associe chaque description au type de crise ⇒ Rupture de contact de 10 s : absence
@@ -3282,6 +3296,7 @@ x Une imagerie cérébrale est faite d’emblée ⇄ Aucune imagerie n’est né
 ~ Que conseiller à un patient épileptique ?
 ~ Épilepsie : quelles précautions chaque jour ?
 + L’alcool en excès est à éviter ⇄ L’alcool en excès protège des crises
+~ Vie quotidienne et sécurité avec des crises d’épilepsie : vrai ou faux ?
 
 @ r61-epi-w-absence-hyperv
 = Épilepsie-absences : manœuvre déclenchant les absences en consultation ? ⇒ Hyperpnée
@@ -3685,6 +3700,7 @@ x Un traitement de fond est commencé ⇄ Aucun traitement de fond n’est comme
 ~ À quel âge débute le plus souvent un Parkinson ?
 ~ Parkinson : quel âge au diagnostic en moyenne ?
 - Vers 40 ans / Vers 80 ans
+~ Tremblement de repos débutant : vers quel âge apparaît la forme idiopathique ?
 
 @ r61-pk-autres-signes
 = Signes non moteurs de la maladie de Parkinson ? ⇒ Constipation ; Hypotension orthostatique ; Dépression
@@ -3898,12 +3914,14 @@ x Un traitement de fond est commencé ⇄ Aucun traitement de fond n’est comme
 ~ Un début de Parkinson peut ressembler à quel problème de rhumatologie ?
 ~ Raideur d’un côté prise pour une tendinite : quelle plainte ouvre le Parkinson ?
 - Doigt à ressaut / Sciatique
+~ Capsulite traînante, petit pas, écriture réduite : quelle plainte avait masqué le Parkinson ?
 
 @ r61-pk-r3-ldo1
 = Syndrome parkinsonien : réponse à la lévodopa allant contre une maladie de Parkinson ? ⇒ Absence de réponse
 ~ Lévodopa : quel effet fait douter de la maladie de Parkinson ?
 ~ Quelle réaction à la lévodopa oriente vers un syndrome atypique ?
 - Nausées de début / Amélioration de 50 %
+~ Syndrome parkinsonien, 1 g de lévodopa par jour : quel résultat fait revoir le diagnostic ?
 
 @ r61-pk-redflags-multi
 = Signes qui vont contre une maladie de Parkinson ? ⇒ Chutes la première année ; Syndrome cérébelleux ; Signe de Babinski
@@ -4806,6 +4824,7 @@ x Une benzodiazépine est donnée en première intention ⇄ Les benzodiazépine
 ~ Démences : laquelle fait quoi ?
 ~ Pas un Alzheimer : tri du vrai et du faux.
 + Lewy : hallucinations visuelles ⇄ Lewy : chorée d’emblée
+~ Corps de Lewy, frontotemporale ou vasculaire, les repères : vrai ou faux ?
 
 @ r61-conf2-alz-lesions
 = Associe chaque lésion de la maladie d’Alzheimer à sa protéine. ⇒ Plaques amyloïdes et dégénérescences neurofibrillaires
@@ -7039,6 +7058,7 @@ x Les lésions sont fixes pendant 7 jours ⇄ Les lésions sont fugaces, moins d
 ~ Urticaire après un médicament : que sais-tu ?
 ~ Urticaire après une prise médicamenteuse : tri du vrai et du faux.
 + Un angiœdème peut l’accompagner ⇄ Des bulles l’accompagnent en règle
+~ L’urticaire après une prise d’antibiotique : vrai ou faux ?
 
 @ r61-toxi-v-angio
 = Angioœdème et choc anaphylactique médicamenteux : vrai ou faux ? ⇒ IEC bradykinique, adrénaline IM
@@ -8843,6 +8863,7 @@ x Le calcium seul remplace le traitement de fond ⇄ Calcium et vitamine D ne so
 ~ Quand parle-t-on d’ostéoporose ?
 ~ Ostéoporose, critères : tri du vrai et du faux.
 + Elle fragilise la microarchitecture de l’os ⇄ Elle laisse intacte la microarchitecture de l’os
+~ Densitométrie et fragilité osseuse, les définitions : vrai ou faux ?
 
 @ r61-osp-s2-oml1
 = Ostéomalacie : mécanisme et causes, vrai ou faux ? ⇒ Vrai/Faux
@@ -11167,6 +11188,7 @@ x Une image normale prouve qu’elle est inventée ⇄ Une image normale n’exc
 ~ Mal par lésion des tissus : comment traiter ? Vrai ou faux ?
 ~ Soulager une douleur nociceptive : que sais-tu ?
 + Une réévaluation régulière est prévue ⇄ Le traitement se fixe une fois pour toutes
+~ Paliers d’antalgiques pour une douleur par excès de nociception : vrai ou faux ?
 
 @ r61-alg-o-ad1
 = Amitriptyline à visée antalgique : modalités ? ⇒ 10 à 25 mg le soir ; Augmentation progressive ; Effet en quelques semaines
@@ -13132,6 +13154,7 @@ x Les somnifères se donnent pendant un an ⇄ Un somnifère ne se donne que que
 ~ Après un vaccin, quelles réactions attendre ?
 ~ Effets des vaccins : tri du vrai et du faux.
 x Le vaccin ROR provoque l’autisme ⇄ Le vaccin ROR ne provoque pas l’autisme
+~ Fièvre, nodule et allergie après une vaccination : vrai ou faux ?
 
 @ r61-vacc-g-cal1
 = ROR du nourrisson : âges des deux injections ? ⇒ 12 mois et 16-18 mois
@@ -13434,6 +13457,7 @@ x Un vaccin inactivé peut donner la maladie ⇄ Un vaccin inactivé ne donne pa
 ~ Mesurer et comprendre une fièvre : que sais-tu ?
 ~ Température élevée : vrai ou faux ?
 + La mesure rectale est la plus fiable ⇄ La mesure frontale est la plus fiable
+~ Thermostat hypothalamique déréglé ou coup de chaleur : vrai ou faux ?
 
 @ r61-fiev-d-nn2
 = Fièvre du nouveau-né de moins de 28 jours : examens ? ⇒ Procalcitonine ; Hémoculture ; Ponction lombaire ; ECBU
@@ -13491,6 +13515,7 @@ x Un vaccin inactivé peut donner la maladie ⇄ Un vaccin inactivé ne donne pa
 ~ Fièvre : comment la faire baisser ?
 ~ Faire tomber une fièvre : tri du vrai et du faux.
 + Le but est surtout le confort ⇄ Le but est de ramener à 36 °C
+~ Découvrir, donner à boire, paracétamol, que faire à 39 °C ? Vrai ou faux ?
 
 @ r61-fiev-o3-pal1
 = Fièvre au retour de zone d’endémie palustre : conduite initiale ? ⇒ Frottis sanguin et goutte épaisse ; Résultat dans les 2 heures ; Recherche de signes de gravité ; Répéter si négatif
@@ -13936,6 +13961,7 @@ x Une radiographie des sinus est nécessaire au diagnostic ⇄ Le diagnostic de 
 ~ Œil gonflé du bébé et ethmoïde : que sais-tu ?
 ~ Ethmoïdite du tout-petit : tri du vrai et du faux.
 + Une fièvre élevée est habituelle ⇄ L’apyrexie est habituelle
+~ Paupière supérieure gonflée et fièvre à 10 mois : vrai ou faux ?
 
 @ r61-sin-imagerie
 = Associe chaque situation à l’imagerie indiquée ⇒ Appariement situation et imagerie
@@ -14830,6 +14856,7 @@ x Elle touche surtout l’enfant de 3 ans ⇄ Elle touche surtout l’adolescent
 ~ Mal de gorge : quels tests ? Vrai ou faux ?
 ~ TDR, culture, sérologie : que sais-tu ?
 + Un score aide à cibler le TDR chez l’adulte ⇄ Une NFS aide à cibler le TDR chez l’adulte
+~ Gorge rouge, streptocoque et prélèvements : vrai ou faux ?
 
 @ r61-ang-sympt
 = Traitement symptomatique d’une angine ? ⇒ Paracétamol ; Hydratation
@@ -15290,6 +15317,7 @@ x Les membranes de la diphtérie se décollent facilement ⇄ Les membranes de l
 ~ Otite externe ou tympan au liquide collant : que sais-tu ?
 ~ Deux otites sans pus derrière le tympan : vrai ou faux ?
 + Une otite externe fait mal à la traction du pavillon ⇄ Une otite séreuse fait mal à la traction du pavillon
+~ Conduit enflammé ou tympan mat, deux otites : vrai ou faux ?
 
 @ r61-oto-k3-pec1
 = Associer chaque otite à sa prise en charge initiale ⇒ Appariement
@@ -15301,6 +15329,7 @@ x Les membranes de la diphtérie se décollent facilement ⇄ Les membranes de l
 ~ Otite à liquide collant derrière le tympan : que sais-tu ?
 ~ L’otite séreuse de l’enfant : vrai ou faux ?
 + Elle peut retarder le langage ⇄ Elle détruit la cochlée
+~ L’otite séromuqueuse et la baisse d’audition : vrai ou faux ?
 
 @ r61-oto-osm-ttt
 = Otite séromuqueuse bilatérale depuis 4 mois avec surdité de 35 dB chez l’enfant : traitement ? ⇒ Aérateurs transtympaniques
@@ -15563,6 +15592,7 @@ x Les membranes de la diphtérie se décollent facilement ⇄ Les membranes de l
 ~ Qu’appelle-t-on une chute chez la personne âgée ? Vrai ou faux ?
 ~ Chutes du sujet âgé, le vocabulaire : vrai ou faux ?
 + Un séjour au sol de plus d’une heure est grave ⇄ Le temps passé au sol est sans valeur pronostique
+~ Le patient âgé retrouvé au sol, les définitions de la HAS : vrai ou faux ?
 
 @ r61-fiev-l3-ex1
 = Examens de première intention d’une fièvre aiguë : vrai ou faux ? ⇒ Vrai/Faux
@@ -15570,6 +15600,7 @@ x Les membranes de la diphtérie se décollent facilement ⇄ Les membranes de l
 ~ Bilan d’une fièvre de moins de 5 jours : vrai ou faux ?
 + Un signe de gravité impose des hémocultures ⇄ Les hémocultures attendent 5 jours de fièvre
 x Une fièvre isolée de l’adulte impose un scanner ⇄ Une fièvre isolée bien tolérée peut se surveiller
+~ Adulte fébrile depuis 24 heures, faut-il un bilan ? Vrai ou faux ?
 
 @ r61-fiev-s3-bu1
 = Enfant fébrile sans point d’appel, sans gravité : examens, vrai ou faux ? ⇒ Vrai/Faux
@@ -15577,12 +15608,14 @@ x Une fièvre isolée de l’adulte impose un scanner ⇄ Une fièvre isolée bi
 ~ Enfant fébrile, examen normal, que demander ? Vrai ou faux ?
 + Avant 3 mois, un bilan est fait à l’hôpital ⇄ Avant 3 mois, le bilan est le même qu’à 5 ans
 x Une radiographie de thorax est faite même sans signe respiratoire ⇄ Une radiographie de thorax répond à un signe respiratoire
+~ 39 °C à 18 mois, aucun foyer, la place de la bandelette : vrai ou faux ?
 
 @ r61-pk-iatro-diag
 = Syndrome parkinsonien médicamenteux : vrai ou faux ? ⇒ Symétrique, réversible en quelques mois
 ~ Syndrome parkinsonien sous neuroleptique : vrai ou faux ?
 ~ Parkinson ou médicament ? Vrai ou faux ?
 + Le métoclopramide peut en être la cause ⇄ La dompéridone passe largement la barrière hémato-encéphalique
+~ Le parkinsonisme iatrogène : vrai ou faux ?
 
 @ r61-pk-q3-nl1
 = Parkinsonisme des neuroleptiques : tremblement, lévodopa et conduite, vrai ou faux ? ⇒ Vrai/Faux
@@ -15591,6 +15624,7 @@ x Une radiographie de thorax est faite même sans signe respiratoire ⇄ Une rad
 x Une atteinte asymétrique est la règle ⇄ Une atteinte symétrique est habituelle
 x La clozapine est la plus pourvoyeuse ⇄ La clozapine donne peu de syndrome parkinsonien
 + L’installation est rapide, en semaines ⇄ L’installation prend plusieurs années
+~ Raideur symétrique sous antipsychotique : vrai ou faux ?
 
 @ r61-tnc-m3-pec1
 = Prise en charge des troubles neurocognitifs : vrai ou faux ? ⇒ Vrai/Faux
@@ -15598,12 +15632,14 @@ x La clozapine est la plus pourvoyeuse ⇄ La clozapine donne peu de syndrome pa
 ~ Soigner un patient dément : vrai ou faux ?
 + Un proche aidant doit être soutenu ⇄ Le répit de l’aidant est à éviter
 + Une orthophonie peut être prescrite ⇄ L’orthophonie se limite aux séquelles d’AVC
+~ Orthophonie, aides à domicile et protection juridique d’un patient dément : vrai ou faux ?
 
 @ r61-sin-rhino-tt
 = Rhinopharyngite de l’enfant : vrai ou faux ? ⇒ Lavages de nez et paracétamol ; pas d’antibiotique
 ~ Nez qui coule et fièvre chez l’enfant, quel traitement ? Vrai ou faux ?
 ~ Rhume de l’enfant : vrai ou faux ?
 + Une évolution spontanée en 7 à 10 jours est attendue ⇄ Un rhume de 5 jours doit être traité par corticoïde
+~ Soigner le nez qui coule d’un enfant de 3 ans : vrai ou faux ?
 
 @ r61-conf-m3-hpn1
 = Hydrocéphalie chronique de l’adulte : vrai ou faux ? ⇒ Vrai/Faux
@@ -15611,18 +15647,21 @@ x La clozapine est la plus pourvoyeuse ⇄ La clozapine donne peu de syndrome pa
 ~ Triade de Hakim et Adams : vrai ou faux ?
 + Les troubles de la marche ouvrent souvent le tableau ⇄ Les troubles de la mémoire ouvrent souvent le tableau
 + Une dérivation ventriculaire peut être proposée ⇄ L’acétazolamide est le traitement de référence
+~ Pas magnétique et ventricules dilatés chez un sujet âgé : vrai ou faux ?
 
 @ edn-144-03-v58
 = Vrai ou faux sur la prise en charge du deuil ? ⇒ Deuil normal : soutien, pas d’antidépresseur
 ~ Accompagner une personne endeuillée : vrai ou faux ?
 ~ Trois semaines après la mort d’un proche, que faire ? Vrai ou faux ?
 + Un deuil prolongé relève d’une psychothérapie dédiée ⇄ Un deuil prolongé relève d’un anxiolytique au long cours
+~ Veuf depuis un mois, l’attitude du médecin traitant : vrai ou faux ?
 
 @ r61-meno-iop
 = Insuffisance ovarienne prématurée : vrai ou faux ? ⇒ Avant 40 ans, aménorrhée et FSH > 25 UI/L
 ~ Plus de règles à 34 ans, FSH élevée : vrai ou faux ?
 ~ Ménopause avant l’heure : vrai ou faux ?
 + Un traitement hormonal substitutif est proposé ⇄ Un traitement hormonal substitutif est contre-indiqué
+~ Aménorrhée et bouffées de chaleur chez une femme jeune : vrai ou faux ?
 
 @ r61-toxi-l3-def1
 = Définition d’une toxidermie : vrai ou faux ? ⇒ Vrai/Faux
@@ -15630,6 +15669,7 @@ x La clozapine est la plus pourvoyeuse ⇄ La clozapine donne peu de syndrome pa
 ~ Accident cutané médicamenteux, définition : vrai ou faux ?
 + Une introduction récente est recherchée ⇄ Une prise ancienne et stable est la plus suspecte
 x La voie locale est la voie en cause ⇄ L’eczéma de contact est exclu de la définition
+~ Peau et médicaments, bénin ou grave : vrai ou faux ?
 
 @ r61-somm-a3-sti1
 = Insomnie chronique, contrôle du stimulus : vrai ou faux ? ⇒ Vrai/Faux
@@ -15638,12 +15678,14 @@ x La voie locale est la voie en cause ⇄ L’eczéma de contact est exclu de la
 + Se lever à heure fixe ⇄ Rattraper le sommeil le week-end
 x Se coucher tôt même sans sommeil ⇄ Se coucher quand la somnolence arrive
 x Regarder l’heure pendant les éveils ⇄ Éloigner le réveil du regard
+~ Quand se coucher, quand se relever, la méthode du contrôle du stimulus : vrai ou faux ?
 
 @ r61-dbai-biopsie-vf
 = Biopsies d’une dermatose bulleuse : vrai ou faux ? ⇒ Bulle récente pour l’histologie, peau périlésionnelle sans formol pour l’IFD
 ~ Prélever la peau d’un patient à bulles : vrai ou faux ?
 ~ Suspicion de pemphigoïde, comment biopsier ? Vrai ou faux ?
 + Deux fragments au moins sont prélevés ⇄ Un seul fragment sert aux deux analyses
+~ Où et comment biopsier une bulle ? Vrai ou faux ?
 
 @ r61-dbai-q3-ifd1
 = Biopsie pour immunofluorescence directe d’une dermatose bulleuse : site et transport, vrai ou faux ? ⇒ Vrai/Faux
@@ -15651,12 +15693,14 @@ x Regarder l’heure pendant les éveils ⇄ Éloigner le réveil du regard
 ~ Immunofluorescence directe cutanée, le prélèvement : vrai ou faux ?
 + Le fragment peut être congelé ⇄ Le fragment est fixé au formol
 x Le toit de la bulle est le meilleur site ⇄ La peau autour de la bulle est le meilleur site
+~ Peau péribulleuse et azote liquide : vrai ou faux ?
 
 @ edn-128-mineralisation
 = Ostéomalacie : vrai ou faux ? ⇒ Défaut de minéralisation de la matrice osseuse, surtout par carence en vitamine D
 ~ Os mou de l’adulte : vrai ou faux ?
 ~ Os mal minéralisé : vrai ou faux ?
 + Des douleurs osseuses diffuses la révèlent ⇄ Elle reste indolore jusqu’à la fracture vertébrale
+~ Vitamine D effondrée et douleurs osseuses, l’ostéomalacie : vrai ou faux ?
 
 @ r61-dipl-g3-mono1
 = Diplopie monoculaire : vrai ou faux ? ⇒ Vrai/Faux
@@ -15664,18 +15708,21 @@ x Le toit de la bulle est le meilleur site ⇄ La peau autour de la bulle est le
 ~ Image dédoublée, œil gauche seul ouvert : vrai ou faux ?
 + Une cataracte peut en être la cause ⇄ Une paralysie du VI peut en être la cause
 + Un astigmatisme peut en être la cause ⇄ Une myasthénie peut en être la cause
+~ Voir double avec un seul œil ouvert : vrai ou faux ?
 
 @ r61-pk-diag
 = Diagnostic de maladie de Parkinson : vrai ou faux ? ⇒ Clinique, réponse à la dopa, imagerie si doute
 ~ Tremblement de repos et lenteur, comment conclure ? Vrai ou faux ?
 ~ Affirmer une maladie de Parkinson : vrai ou faux ?
 + Un début asymétrique est évocateur ⇄ Des chutes dès le début sont évocatrices
+~ Akinésie, rigidité et asymétrie, poser le diagnostic de Parkinson : vrai ou faux ?
 
 @ r61-ang-tdr
 = Vrai ou faux sur le test de diagnostic rapide du streptocoque ⇒ Chez l’enfant dès 3 ans ; chez l’adulte si McIsaac ≥ 2
 ~ Écouvillon devant une gorge rouge : vrai ou faux ?
 ~ Angine, qui tester ? Vrai ou faux ?
 + Un TDR positif conduit à l’amoxicilline ⇄ Un TDR positif conduit à une céphalosporine de 3e génération
+~ Score de Mac Isaac et prélèvement de gorge : vrai ou faux ?
 
 @ r61-alg-b3-droit1
 = Loi et soulagement de la douleur : vrai ou faux ? ⇒ Vrai/Faux
@@ -15683,24 +15730,28 @@ x Le toit de la bulle est le meilleur site ⇄ La peau autour de la bulle est le
 ~ Antalgie et devoirs du soignant : vrai ou faux ?
 x Un placebo est donné pour tester la sincérité ⇄ La plainte du patient est crue
 x La douleur se traite une fois le diagnostic posé ⇄ La douleur se traite sans attendre le diagnostic
+~ Évaluer et traiter la douleur, un devoir ? Vrai ou faux ?
 
 @ r61-alg-codeine
 = Prescription de codéine : vrai ou faux ? ⇒ Prodrogue, CYP2D6, interdite avant 12 ans
 ~ Prescrire de la codéine, à qui ? Vrai ou faux ?
 ~ La codéine, antalgique de palier 2 : vrai ou faux ?
 + Elle est contre-indiquée après amygdalectomie chez l’enfant ⇄ Elle est le choix de référence après amygdalectomie chez l’enfant
+~ La codéine, métabolisme et âge minimal : vrai ou faux ?
 
 @ r61-alg-droit
 = Droit du patient à être soulagé : vrai ou faux ? ⇒ Loi du 4 mars 2002, douleur prévenue, évaluée, traitée
 ~ La douleur devant la loi : vrai ou faux ?
 ~ Soulager, une obligation ? Vrai ou faux ?
 + L’hôpital évalue la satisfaction sur la prise en charge de la douleur ⇄ La loi limite ce droit à la fin de vie
+~ Patient douloureux hospitalisé, ce que dit la loi : vrai ou faux ?
 
 @ r61-alg-emla
 = Crème lidocaïne-prilocaïne : vrai ou faux ? ⇒ 60 minutes sous pansement occlusif
 ~ Crème anesthésiante avant une ponction : vrai ou faux ?
 ~ Crème ou patch anesthésiant chez l’enfant : vrai ou faux ?
 + Une vasoconstriction locale peut pâlir la peau ⇄ Une dépigmentation définitive est attendue
+~ La crème EMLA, délai et précautions : vrai ou faux ?
 
 @ r61-alg-m3-p2
 = Tramadol et codéine, pièges de prescription : vrai ou faux ? ⇒ Vrai/Faux
@@ -15708,6 +15759,7 @@ x La douleur se traite une fois le diagnostic posé ⇄ La douleur se traite san
 ~ Avant de prescrire un palier 2 : vrai ou faux ?
 + Tramadol avec un ISRS : syndrome sérotoninergique possible ⇄ Tramadol avec un ISRS : effet protecteur sur l’humeur
 + Codéine : surdosage chez les métaboliseurs ultrarapides ⇄ Codéine : élimination identique chez tous les patients
+~ Convulsions, somnolence et métaboliseurs rapides : vrai ou faux ?
 
 @ r61-alg-r2-drt1
 = Douleur : obligation de moyens et CLUD, vrai ou faux ? ⇒ Vrai/Faux
@@ -15715,12 +15767,14 @@ x La douleur se traite une fois le diagnostic posé ⇄ La douleur se traite san
 ~ Lutte contre la douleur dans un établissement : vrai ou faux ?
 x L’évaluation relève du seul médecin ⇄ L’infirmier participe à l’évaluation
 x Un résultat est garanti au patient ⇄ Un résultat ne peut pas être garanti
+~ Établissement de santé et douleur, quelles obligations ? Vrai ou faux ?
 
 @ lot-147-06
 = Traitement symptomatique de la fièvre : vrai ou faux ? ⇒ Confort de l’enfant ; paracétamol 60 mg/kg/j en 4 prises ; pas de bain
 ~ Enfant fiévreux, que donner ? Vrai ou faux ?
 ~ Faire baisser la fièvre d’un enfant : vrai ou faux ?
 + L’ibuprofène est évité en cas de varicelle ⇄ L’aspirine est préférée en cas de varicelle
+~ Paracétamol, bain et boissons chez l’enfant fébrile : vrai ou faux ?
 
 @ r61-larea-b3-nonad1
 = Non-admission en réanimation : justification et suites, vrai ou faux ? ⇒ Vrai/Faux
@@ -15728,6 +15782,7 @@ x Un résultat est garanti au patient ⇄ Un résultat ne peut pas être garanti
 ~ Patient non admis en réanimation, et après ? Vrai ou faux ?
 x La famille décide de l’admission ⇄ L’avis de la famille est recueilli
 x L’âge à lui seul motive le refus ⇄ L’autonomie antérieure pèse dans la décision
+~ Pas d’entrée en réanimation, comment décider et suivre : vrai ou faux ?
 
 @ r61-sin-l3-def1
 = Sinusite aiguë de l’adulte : vrai ou faux ? ⇒ Vrai/Faux
@@ -15756,36 +15811,42 @@ x Un scanner corps entier est fait à J1 ⇄ Un patient fragile est réévalué 
 ~ Le rhume du petit, notions de base : vrai ou faux ?
 + L’origine est virale ⇄ Le pneumocoque en est la cause habituelle
 + La durée habituelle est de 7 à 10 jours ⇄ La durée habituelle est de 3 semaines
+~ Rhume fébrile à 2 ans, cause et évolution : vrai ou faux ?
 
 @ lot-126-05
 = Vrai ou faux sur le priapisme ? ⇒ Érection prolongée de plus de 4 heures
 ~ Le priapisme, érection involontaire prolongée : vrai ou faux ?
 ~ Priapisme de plus de 4 heures : vrai ou faux ?
 + La drépanocytose en est une cause ⇄ L’hypertrophie de prostate en est une cause
+~ Le priapisme ischémique : vrai ou faux ?
 
 @ r61-arth-imagerie-indic
 = Imagerie de l’arthrose : vrai ou faux ? ⇒ Radiographies standard suffisent ; pas d’IRM pour le diagnostic ; mains : radiographie non systématique
 ~ Quelles images pour une articulation usée ? Vrai ou faux ?
 ~ Radio ou IRM dans l’arthrose ? Vrai ou faux ?
 + Un pincement localisé est typique ⇄ Une déminéralisation en bande est typique
+~ Radiographies d’une gonarthrose, lesquelles et quand : vrai ou faux ?
 
 @ r61-dlr-definition
 = Définition de la douleur : vrai ou faux ? ⇒ Expérience sensorielle et émotionnelle désagréable
 ~ Qu’est-ce que la douleur selon l’IASP ? Vrai ou faux ?
 ~ La douleur, que recouvre ce mot ? Vrai ou faux ?
 + L’autoévaluation est préférée quand elle est possible ⇄ L’avis du soignant prime sur celui du patient
+~ La douleur, une expérience ? Vrai ou faux ?
 
 @ r61-alg-morphine
 = Prescription de morphine orale : vrai ou faux ? ⇒ Ordonnance sécurisée, 28 jours, laxatif, interdoses
 ~ Rédiger une ordonnance de morphine : vrai ou faux ?
 ~ Comprimés de morphine, les règles : vrai ou faux ?
 + La dose s’écrit en toutes lettres ⇄ La dose s’écrit en chiffres
+~ La prescription d’un opioïde fort par voie orale : vrai ou faux ?
 
 @ r61-pall-principes
 = Principes des soins palliatifs : vrai ou faux ? ⇒ Soins actifs, globaux, interdisciplinaires, sans hâter ni retarder la mort
 ~ Soins palliatifs, soigner sans guérir : vrai ou faux ?
 ~ Philosophie des soins palliatifs : vrai ou faux ?
 + Ils peuvent débuter avec un traitement spécifique ⇄ Ils commencent dans les derniers jours de vie
+~ Les soins palliatifs, dès quand et pour qui ? Vrai ou faux ?
 
 @ r61-erd-i3-pho1
 = Érythrodermie à l’examen : vrai ou faux ? ⇒ Vrai/Faux
@@ -15931,48 +15992,56 @@ x Un corticoïde oral à vie est la base ⇄ Un dermocorticoïde très fort est 
 ~ Que désigne le mot toxidermie ?
 ~ Médicament et peau : quel terme pour quelle réalité ?
 - Réaction de la peau à un insecte / Mycose sous corticoïde local / Brûlure par un produit chimique
+~ Éruption apparue sous amoxicilline : quel terme général, et que signifie-t-il ?
 
 @ r61-dbai-diag-terrain
 = Sujet âgé, prurit intense, bulles tendues des membres : diagnostic le plus probable ? ⇒ Pemphigoïde bulleuse
 ~ À 84 ans, bulles à liquide clair et démangeaisons : quelle maladie ?
 ~ Bulles solides sur plaques urticariennes chez une octogénaire : à quoi penser ?
 - Dermatite herpétiforme / Porphyrie cutanée / Érythème polymorphe bulleux
+~ Dermatose bulleuse auto-immune la plus fréquente après 80 ans : laquelle ?
 
 @ r61-oto-externe-diag
 = Otalgie intense augmentée par la traction du pavillon après baignade : diagnostic ? ⇒ Otite externe
 ~ Oreille du nageur, douleur au toucher du tragus : quel diagnostic ?
 ~ Conduit auditif gonflé et très douloureux en été : de quoi s’agit-il ?
 - Cholestéatome / Bouchon de cérumen / Zona auriculaire
+~ Tympan normal, conduit œdématié, douleur vive à la mobilisation de l’oreille : diagnostic ?
 
 @ r61-pall-recours
 = Score PALLIA 10 à 4 chez un patient hospitalisé : conduite ? ⇒ Appeler l’équipe de soins palliatifs
 ~ PALLIA 10 supérieur à 3 : que proposer ?
 ~ Que déclenche un score PALLIA 10 élevé ?
 - Refaire le score dans 6 mois / Orienter en rééducation / Organiser une curatelle
+~ Plus de trois « oui » au questionnaire PALLIA 10 : qui solliciter ?
 
 @ edn-114-01-v58
 = Définition d’un exanthème ? ⇒ Érythème diffus d’apparition brutale et transitoire
 ~ Que désigne le mot exanthème ?
 ~ Rougeur diffuse et soudaine de la peau : quelle définition ?
 - Atteinte brutale d’une muqueuse / Tache pigmentée stable / Papule unique persistante
+~ Rougeole, scarlatine, rubéole : quel type d’éruption partagent-elles, et comment le définir ?
 
 @ r61-sin-b3-rhino1
 = Rhinopharyngite de l’enfant : traitement ? ⇒ Lavages de nez et antipyrétique
 ~ Enfant enrhumé et fiévreux : que prescrire ?
 ~ Rhume du petit : quelle ordonnance ?
 - Antitussif opiacé / Ibuprofène et amoxicilline / Adrénaline en aérosol
+~ Nez bouché, 38,3 °C, enfant de 3 ans en bon état : quel traitement ?
 
 @ r61-sin-n2-rh1
 = Rhinopharyngite aiguë de l’enfant : origine habituelle ? ⇒ Virale
 ~ Nez qui coule chez l’enfant : quel type d’agent en cause ?
 ~ D’où vient un rhume de l’enfant ?
 - Allergique saisonnière / Staphylococcique / Parasitaire
+~ Pourquoi les antibiotiques sont-ils inutiles dans le rhume de l’enfant : quelle origine ?
 
 @ r61-alg-paracetamol
 = Dose maximale de paracétamol chez un adulte de 70 kg sans facteur de risque ? ⇒ 4 g par jour
 ~ Paracétamol : quel plafond quotidien chez l’adulte sain ?
 ~ Adulte de 70 kg douloureux : combien de paracétamol au plus par 24 h ?
 - 3 g par jour / 5 g par jour / 10 g par jour
+~ Ordonnance de paracétamol chez un adulte en bonne santé : dose quotidienne à ne pas dépasser ?
 
 @ lot-147-02
 = Situations d’urgence devant une fièvre aiguë de l’adulte ? ⇒ Purpura extensif ; Fièvre sous chimiothérapie ; Confusion et polypnée
@@ -17427,18 +17496,21 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Question surprise pour repérer un besoin palliatif : laquelle ?
 ~ Que se demande le médecin pour repérer un patient en fin de vie ?
 - Combien de médicaments prend-il ? / Vit-il seul à domicile ? / Est-il hospitalisé depuis 15 jours ?
+~ Maladie avancée : quelle question se pose le médecin pour repérer un besoin palliatif ?
 
 @ r61-meno-diag
 = Femme de {50-56} ans, aménorrhée de 12 mois, bouffées de chaleur : examen hormonal nécessaire ? ⇒ Aucun, diagnostic clinique
 ~ Aménorrhée d’un an et bouffées de chaleur à 52 ans : quel dosage ?
 ~ Affirmer une ménopause à l’âge habituel : quel examen ?
 - Inhibine B / Prolactine / Échographie ovarienne
+~ Un an sans règles à {50-56} ans et suées nocturnes : que doser ?
 
 @ r61-meno-metrorragie
 = Métrorragie chez une femme ménopausée sans THM : premier examen ? ⇒ Échographie endovaginale
 ~ Saignement après la ménopause : par quoi commencer ?
 ~ Une femme ménopausée saigne : quel examen demander d’abord ?
 - Hystéroscopie opératoire / IRM pelvienne / Test à l’œstradiol
+~ Saignement génital à 60 ans, aucun traitement hormonal : quel examen en première ligne ?
 
 @ r61-ang-a3-def1
 = Angine : inflammation de quelle région ? ⇒ Amygdales, voire oropharynx

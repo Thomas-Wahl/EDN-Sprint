@@ -93,6 +93,7 @@
 ~ IC du risque relatif allant de 0,60 à 1,07 : que conclure ?
 ~ L’intervalle de confiance contient 1 : quelle conclusion ?
 - Effet nocif prouvé / Traitement efficace chez tous
+~ RR à 0,80, borne haute au-dessus de 1 : quel verdict statistique ?
 
 @ edn-lca-insu-evaluateur
 = Évaluateur connaissant le bras de traitement : quel biais menace un critère subjectif ? ⇒ Biais de mesure
@@ -266,6 +267,7 @@ x Un arrêt décidé par les investigateurs seuls est la règle ⇄ Un comité i
 ~ Un test d’AUC 0,5 : que vaut-il ?
 ~ Courbe ROC confondue avec la diagonale : que conclure ?
 - Test très spécifique / Test à seuil élevé
+~ Test aussi performant qu’un pile ou face : comment le qualifier ?
 
 @ r61-lca-avant-apres
 = Limites d’une étude avant-après sans groupe contrôle ? ⇒ Tendance temporelle préexistante ; Régression à la moyenne ; Changements simultanés
@@ -295,6 +297,7 @@ x Les témoins sains suffisent ⇄ Des témoins sains surestiment les performanc
 ~ Un AVC évité sur 50 traités, une hémorragie grave sur 25 : que conclure ?
 ~ NNH plus petit que le NNT pour des événements graves : que conclure ?
 - Balance neutre / Essai non éthique
+~ Pour 100 patients traités : 2 AVC évités, 4 hémorragies graves. Quel jugement ?
 
 @ r61-lca-bases-medico-admin
 = Études sur le SNDS : vrai ou faux ? ⇒ Grands effectifs, vie réelle ; données cliniques manquantes, confusion
@@ -309,24 +312,28 @@ x L’indication du traitement y est en général notée ⇄ L’indication du t
 ~ Témoins fumeurs pris en pneumologie dans une étude sur le tabac : quel biais ?
 ~ Témoins mal choisis à l’hôpital : de quel type de biais s’agit-il ?
 - Biais de publication / Biais de vérification
+~ Cas et témoins recrutés tous deux à l’hôpital, exposition liée à l’hospitalisation : quel biais ?
 
 @ r61-lca-bland-altman
 = Comparer deux appareils de mesure de la glycémie : méthode adaptée ? ⇒ Méthode de Bland-Altman
 ~ Deux tensiomètres donnent-ils la même valeur : comment le vérifier ?
 ~ Quelle méthode trace la différence contre la moyenne de deux mesures ?
 - Test de Fisher / Régression logistique
+~ Nouveau capteur de glycémie face au laboratoire : quelle analyse de concordance ?
 
 @ r61-lca-bonferroni
 = Cinq comparaisons avec correction de Bonferroni : seuil de chaque test ? ⇒ 0,01
 ~ Cinq tests, risque global de 5 % : quel seuil pour chacun ?
 ~ Bonferroni avec 5 comparaisons : à partir de quel p conclure ?
 - 0,1 % / 0,025
+~ Risque alpha de 5 % partagé entre cinq tests : quelle valeur pour chacun ?
 
 @ r61-lca-booleen-cas
 = Ajouter « ET enfant » à une recherche : effet sur le nombre de résultats ? ⇒ Diminution
 ~ Relier un mot de plus par ET : que devient la liste d’articles ?
 ~ AND dans PubMed : quel effet sur les résultats ?
 - Tri par date / Tirage aléatoire
+~ Croiser son équation avec un concept supplémentaire : comment évolue le nombre d’articles ?
 
 @ r61-lca-bradford-hill
 = Arguments de causalité selon Bradford Hill ? ⇒ Relation dose-effet ; Temporalité ; Reproductibilité ; Force de l’association
@@ -343,6 +350,7 @@ x L’indication du traitement y est en général notée ⇄ L’indication du t
 ~ Chaque malade est son propre témoin, à deux moments : quel plan ?
 ~ Effort juste avant un infarctus contre effort la veille : quel type d’étude ?
 - Cas-témoins nichée / Étude avant-après d’un service
+~ Téléphone au volant : minutes avant l’accident comparées à la veille. Quel plan ?
 
 @ r61-lca-censure
 = Situations donnant une donnée censurée dans une analyse de survie ? ⇒ Perdu de vue ; Fin de l’étude sans événement ; Retrait de consentement
@@ -367,6 +375,7 @@ x Elle se corrige en ajoutant des sujets ⇄ Ajouter des sujets ne la corrige pa
 ~ D’autres études trouvent la même chose : quel argument en tire-t-on ?
 ~ Résultat en accord avec les connaissances : comment appeler cette qualité ?
 - Reproductibilité du questionnaire / Significativité
+~ Trois cohortes et un essai antérieurs vont dans le même sens : quel argument de causalité ?
 
 @ r61-lca-cohorte-avantages
 = Range ces caractéristiques de la cohorte : avantage ou limite ? ⇒ Incidence, temporalité, plusieurs maladies ; coût, durée, perdus de vue
@@ -386,6 +395,7 @@ x La qualité des données est maîtrisée ⇄ La qualité des données dépend 
 ~ Sans aveugle, un groupe reçoit plus de soins que l’autre : quel biais ?
 ~ Co-interventions inégales entre les bras : quel biais ?
 - Biais de confusion / Biais de mémorisation
+~ Kinésithérapie ajoutée dans un seul bras, sans aveugle : quel biais ?
 
 @ r61-lca-composite-limites
 = Limites d’un critère de jugement composite ? ⇒ Gravité inégale des composantes ; Effet porté par la composante la moins grave ; Effets opposés masqués
@@ -405,6 +415,7 @@ x Elle peut étendre l’effet à toute population ⇄ Elle ne doit pas étendre
 ~ Petits effectifs dans un tableau à quatre cases : quel test choisir ?
 ~ Chi-2 impossible car trop peu de sujets : par quoi le remplacer ?
 - ANOVA / Test de Wilcoxon
+~ Tableau croisé avec trois patients attendus dans une case : quel test ?
 
 @ r61-lca-conflits
 = Liens d’intérêts et financement d’un article : vrai ou faux ? ⇒ Déclaration obligatoire ; financement industriel associé à des conclusions plus favorables
@@ -424,12 +435,14 @@ x Un lien d’intérêts prouve une fraude ⇄ Un lien d’intérêts ne prouve 
 ~ Même après un ajustement soigneux, que reste-t-il à craindre dans une cohorte ?
 ~ Facteurs non mesurés dans une étude observationnelle : quelle limite ?
 - Biais de spectre / Manque d’aveugle seulement
+~ Ajustement complet sur les facteurs connus : pourquoi la causalité reste-t-elle incertaine ?
 
 @ r61-lca-consecutif
 = Inclure tous les patients éligibles vus sur une période : quel intérêt ? ⇒ Limiter la sélection
 ~ Prendre tous les patients à la suite plutôt que ceux choisis : pourquoi ?
 ~ Recrutement consécutif : quel biais réduit-on ?
 - Gagner du temps de suivi / Remplacer le consentement
+~ Dossiers inclus un par un, sans tri par l’investigateur : quel avantage méthodologique ?
 
 @ r61-lca-consentement
 = Consentement dans un essai médicamenteux : vrai ou faux ? ⇒ Libre, éclairé, écrit, révocable à tout moment
@@ -444,6 +457,7 @@ x Un accord oral suffit ⇄ Un accord écrit est nécessaire
 ~ Des témoins profitent par hasard de l’intervention testée : quel phénomène ?
 ~ Randomiser des écoles entières : quel problème évite-t-on ?
 - Effet placebo / Attrition
+~ Même service, deux bras, les soignants appliquent la nouvelle méthode à tous : quel problème ?
 
 @ r61-lca-correlation
 = Coefficient de corrélation r = 0,8 : vrai ou faux ? ⇒ Forte relation linéaire, sans preuve de causalité
@@ -479,6 +493,7 @@ x Il recrute les patients ⇄ Il ne recrute pas les patients
 ~ Seul un critère secondaire est positif : que peut-on conclure ?
 ~ Essai raté sur son objectif mais réussi ailleurs : comment l’interpréter ?
 - Autorisation de mise sur le marché / Essai à arrêter pour efficacité
+~ Mortalité inchangée (critère principal), douleur améliorée (critère secondaire) : quelle conclusion ?
 
 @ r61-lca-croise-conditions
 = Conditions de validité d’un essai croisé ? ⇒ Maladie chronique stable ; Effet réversible ; Période de wash-out
@@ -495,12 +510,14 @@ x Il recrute les patients ⇄ Il ne recrute pas les patients
 ~ Durées de séjour très étalées vers le haut : comment les résumer ?
 ~ Distribution non normale : quels chiffres donner au lecteur ?
 - Moyenne et minimum / Variance seule
+~ Délais avec quelques valeurs extrêmes : quels paramètres résument la série ?
 
 @ r61-lca-donnees-individuelles
 = Méta-analyse réanalysant les données patient par patient de chaque essai : intérêt principal ? ⇒ Analyses en sous-groupes fiables
 ~ Reprendre les données de chaque patient des essais : qu’y gagne-t-on ?
 ~ Méta-analyse sur données individuelles : quel atout ?
 - Randomisation inutile / Plus rapide à réaliser
+~ Obtenir les fichiers bruts de tous les essais : que permet cette méta-analyse ?
 
 @ r61-lca-donnees-manquantes
 = Associe chaque gestion des données manquantes à sa limite. ⇒ Cas complets, dernière observation reportée, imputation multiple
@@ -512,6 +529,7 @@ x Il recrute les patients ⇄ Il ne recrute pas les patients
 ~ Comprimé contre injection : comment garder l’aveugle ?
 ~ Chaque patient reçoit un actif et un faux de l’autre forme : quel procédé ?
 - Double évaluation / Essai ouvert
+~ Sachet contre perfusion : comment rendre les deux bras indiscernables ?
 
 @ r61-lca-ecart-type
 = Écart-type et erreur-type : vrai ou faux ? ⇒ Écart-type : dispersion ; erreur-type : précision de la moyenne
@@ -531,18 +549,21 @@ x L’erreur-type décrit la variabilité des patients ⇄ L’erreur-type décr
 ~ Conclure sur les individus à partir de moyennes de pays : quelle erreur ?
 ~ Comparer des pays entre eux trompe sur les personnes : quel biais ?
 - Biais de publication / Régression à la moyenne
+~ Corrélation entre pays transposée aux habitants : quelle erreur commet-on ?
 
 @ r61-lca-effet-centre
 = Essai multicentrique : pourquoi stratifier la randomisation sur le centre ? ⇒ Équilibre des bras par centre
 ~ Tirer au sort séparément dans chaque hôpital : pour quoi faire ?
 ~ Stratifier sur le centre : quel déséquilibre évite-t-on ?
 - Diminuer le coût / Accélérer le recrutement
+~ Dix hôpitaux aux patients différents : pourquoi une liste de randomisation par hôpital ?
 
 @ r61-lca-effet-surestime
 = Calcul d’effectif fondé sur un effet attendu trop optimiste : conséquence ? ⇒ Manque de puissance
 ~ Espérer un effet énorme pour recruter peu : quel risque ?
 ~ Hypothèse d’efficacité trop belle : que manquera-t-il à l’essai ?
 - Perte de l’aveugle / Excès de patients
+~ Effet espéré de 40 %, effet réel de 15 % : de quoi souffre l’essai ?
 
 @ r61-lca-enregistrement
 = Enregistrement préalable d’un essai : vrai ou faux ? ⇒ Obligatoire avant inclusion ; limite publication sélective et changement de critère
@@ -562,12 +583,14 @@ x Il se fait à la publication ⇄ Il se fait avant l’inclusion
 ~ Metformine et diabète gestationnel dans PubMed : que taper ?
 ~ Quelle équation cherche les articles traitant des deux sujets à la fois ?
 - metformin alone / diabetes OR metformin OR pregnancy
+~ Articles portant à la fois sur la metformine et le diabète gestationnel : quelle syntaxe ?
 
 @ r61-lca-equivalence-hyp
 = Dans quel contexte typique utilise-t-on un essai d’équivalence ? ⇒ Biosimilaire ou générique
 ~ Montrer que deux produits font pareil : dans quel cas ?
 ~ Pour quel type de médicament mène-t-on un essai d’équivalence ?
 - Vaccin nouveau / Chirurgie innovante
+~ Copie d’un médicament biologique : quel produit justifie un essai d’équivalence ?
 
 @ r61-lca-exposome
 = Associe chaque « -ome » à sa définition. ⇒ Génome, exposome, microbiome, épigénome
@@ -579,6 +602,7 @@ x Il se fait à la publication ⇄ Il se fait avant l’inclusion
 ~ Essai chez des hommes, conseil donné aux femmes âgées : quelle faute ?
 ~ Appliquer un résultat à une population jamais étudiée : quel défaut ?
 - Biais de mémorisation / Conflit d’intérêts
+~ Médicament prescrit à des patients différents de ceux de l’essai : quelle erreur de raisonnement ?
 
 @ r61-lca-facteur-impact
 = Facteur d’impact d’une revue : vrai ou faux ? ⇒ Nombre moyen de citations des articles de la revue ; ne juge pas un article
@@ -593,12 +617,14 @@ x Il mesure la valeur d’un chercheur ⇄ Il ne mesure pas la valeur d’un che
 ~ Deux traitements testés en même temps, seuls ou ensemble : quel plan ?
 ~ Quatre groupes : A, B, A et B, aucun : quel type d’essai ?
 - Essai séquentiel / Essai à bras unique
+~ Un seul essai pour évaluer deux médicaments et leur interaction : quel schéma ?
 
 @ r61-lca-fausse-randomisation
 = Allocation selon le jour pair ou impair d’admission : quel problème ? ⇒ Biais de sélection
 ~ Randomiser selon la date de naissance : quel biais ouvre-t-on ?
 ~ Si l’on devine le prochain bras, quel biais apparaît ?
 - Biais d’attrition / Biais de mémorisation
+~ Lundi traitement A, mardi traitement B : quelle conséquence sur les groupes ?
 
 @ r61-lca-flowchart
 = Informations attendues dans le diagramme de flux CONSORT ? ⇒ Patients randomisés ; Perdus de vue par bras ; Patients analysés ; Motifs d’exclusion
@@ -654,24 +680,28 @@ x H1 affirme que les traitements sont identiques ⇄ H1 affirme que les traiteme
 ~ Salariés en meilleure santé que la population : comment s’appelle ce biais ?
 ~ Mortalité plus basse chez des ouvriers exposés que dans la population : pourquoi ?
 - Effet Hawthorne / Régression à la moyenne
+~ Ouvriers du nucléaire vivant plus longtemps que la moyenne nationale : quel biais ?
 
 @ r61-lca-hierarchique
 = Critères secondaires testés dans un ordre fixé, arrêt au premier non significatif : nom ? ⇒ Procédure hiérarchique
 ~ Tester les critères l’un après l’autre et s’arrêter au premier échec : quel nom ?
 ~ Comment tester plusieurs critères secondaires sans gonfler le risque alpha ?
 - Analyse post hoc / Imputation multiple
+~ Alpha conservé en testant les critères secondaires à la suite : quelle méthode ?
 
 @ r61-lca-hr-interpretation
 = HR = 0,75 [IC 95 % 0,62-0,90] : interprétation ? ⇒ Baisse significative de 25 %
 ~ HR à 0,75 avec un IC qui exclut 1 : que dire ?
 ~ HR de 0,75, IC de 0,62 à 0,90 : quelle phrase est juste ?
 - 75 % des patients guéris / Risque augmenté de 75 %
+~ Survie sous traitement : HR 0,75, borne haute à 0,90. Quelle lecture ?
 
 @ r61-lca-hypothese-ni
 = Essai de non-infériorité : quelle est l’hypothèse nulle ? ⇒ Inférieur d’au moins la marge
 ~ Dans un essai de non-infériorité, que cherche-t-on à rejeter ?
 ~ H0 d’un essai de non-infériorité : que dit-elle du nouveau traitement ?
 - Identique à la référence / Mieux toléré
+~ Non-infériorité : quelle hypothèse sur le nouveau traitement cherche-t-on à réfuter ?
 
 @ r61-lca-hypothese-posthoc
 = Hypothèse formulée après l’examen des données : vrai ou faux ? ⇒ Exploratoire ; doit être confirmée sur de nouvelles données
@@ -694,6 +724,7 @@ x Une AUC élevée prouve un bénéfice patient ⇄ Une AUC élevée ne prouve p
 ~ Baisse de 2 mmHg prouvée mais 5 mmHg étaient espérés : que conclure ?
 ~ IC de 1 à 3 mmHg, seuil utile à 5 : intérêt pour le patient ?
 - Essai à arrêter / Effet nul prouvé
+~ PA abaissée de 1 à 3 mmHg, il en fallait 5 : comment qualifier ce résultat ?
 
 @ r61-lca-ic-largeur
 = Facteurs qui élargissent un intervalle de confiance ? ⇒ Petit effectif ; Peu d’événements ; Grande variabilité ; IC à 99 % au lieu de 95 %
@@ -723,6 +754,7 @@ x L’essai a alors besoin de plus de sujets ⇄ L’essai a alors besoin de moi
 ~ Le diagnostic final utilise le test que l’on évalue : quel biais ?
 ~ Étude diagnostique où le test étudié sert aussi de référence : quel biais ?
 - Biais d’attrition / Biais de vérification
+~ Score clinique validé contre un diagnostic qui l’utilise déjà : quel biais ?
 
 @ r61-lca-interaction-vs-confusion
 = Range ces constats : confusion ou interaction ? ⇒ Confusion : brut différent de l’ajusté ; interaction : effet différent selon les strates
@@ -734,6 +766,7 @@ x L’essai a alors besoin de plus de sujets ⇄ L’essai a alors besoin de moi
 ~ Ajuster sur une étape entre la cause et la maladie : quelle conséquence ?
 ~ Étude du sel et de l’AVC ajustée sur la tension : quelle conséquence ?
 - Randomisation recréée / Précision doublée sans biais
+~ Obésité et infarctus, ajustement sur le diabète : quelle erreur sur l’association ?
 
 @ r61-lca-itt-avantages
 = Intérêts de l’analyse en intention de traiter dans un essai de supériorité ? ⇒ Préserve la comparabilité initiale ; Conservatrice en supériorité ; Reflète la stratégie en pratique
@@ -761,6 +794,7 @@ x Elle discute les limites de l’étude ⇄ Les limites sont dans la discussion
 ~ Deux lecteurs disent « normal » ou « anormal » : comment mesurer leur accord ?
 ~ Quel indice corrige l’accord dû au hasard ?
 - Risque relatif / Valeur prédictive
+~ Deux psychiatres posent le même diagnostic dans 80 % des cas : quel indice calculer ?
 
 @ r61-lca-km-lecture
 = Courbe de Kaplan-Meier : vrai ou faux ? ⇒ Marches à chaque événement, censures marquées, effectifs à risque sous l’axe
@@ -775,6 +809,7 @@ x Elle demande la même durée de suivi pour chacun ⇄ Elle accepte des durées
 ~ Dépister plus tôt sans allonger la vie : quel biais fait croire à un gain ?
 ~ Survie comptée depuis un diagnostic plus précoce : quel biais ?
 - Biais de spectre / Biais de sélection à l’entrée
+~ Diagnostic posé plus tôt, décès à la même date : quel biais sur la survie ?
 
 @ r61-lca-length-time
 = Associe chaque biais du dépistage à sa définition. ⇒ Avance au diagnostic, durée, surdiagnostic
@@ -799,6 +834,7 @@ x Plus elle est large, plus l’essai est exigeant ⇄ Plus elle est étroite, p
 ~ Médiane à 8 mois contre 5 mois : que veut-elle dire ?
 ~ Médiane de survie sans progression de 8 mois : comment l’expliquer ?
 - Tous ont progressé à 8 mois / 8 % ont progressé
+~ Bras traité, médiane de 8 mois : que s’est-il passé à cette date ?
 
 @ r61-lca-medico-eco
 = Associe chaque analyse médico-économique à son critère de résultat. ⇒ Coût-efficacité, coût-utilité, minimisation, coût-bénéfice
@@ -818,6 +854,7 @@ x Un article tout récent est déjà indexé ⇄ Un article tout récent peut ne
 ~ Expliquer un bénéfice à un patient : quelle phrase choisir ?
 ~ Quel chiffre un patient comprend-il le mieux ?
 - OR de 0,65 / NNT avec son IC à 95 %
+~ « Docteur, à quoi sert ce traitement ? » Quelle formulation du bénéfice est la plus claire ?
 
 @ r61-lca-meta-reseau
 = Méta-analyse en réseau : vrai ou faux ? ⇒ Compare plusieurs traitements avec comparaisons directes et indirectes
@@ -832,12 +869,14 @@ x Le classement obtenu est certain ⇄ Le classement obtenu reste incertain
 ~ Retirer les études douteuses et recalculer : pour quoi faire ?
 ~ Analyse de sensibilité d’une méta-analyse : que cherche-t-on ?
 - Gagner en puissance / Trouver de nouvelles études
+~ Méta-analyse recalculée sans les essais ouverts : dans quel but ?
 
 @ r61-lca-mixte
 = Essai randomisé complété par des entretiens sur l’adhésion : quelle approche ? ⇒ Méthodes mixtes
 ~ Chiffres d’un essai et entretiens de patients dans la même étude : quel terme ?
 ~ Associer quantitatif et qualitatif : comment appelle-t-on cette approche ?
 - Essai adaptatif / Étude écologique
+~ Questionnaire chiffré et groupes de parole dans un même projet : quelle approche ?
 
 @ r61-lca-mortalite
 = Critère « mortalité toutes causes » : vrai ou faux ? ⇒ Objectif, pertinent, insensible aux erreurs d’attribution
@@ -852,6 +891,7 @@ x Elle est insensible aux perdus de vue ⇄ Les perdus de vue la biaisent aussi
 ~ N’inclure que les malades encore en vie : quel biais ?
 ~ Biais de Neyman : que désigne-t-il ?
 - Biais de publication / Biais de détection
+~ Étude des infarctus chez les seuls patients sortis vivants : quel biais ?
 
 @ r61-lca-ni-justif
 = Justifications d’un essai de non-infériorité ? ⇒ Meilleure tolérance ; Voie orale au lieu d’injectable ; Coût moindre ; Traitement plus court
@@ -871,12 +911,14 @@ x Un essai bâclé rend la conclusion plus sûre ⇄ Un essai bâclé favorise u
 ~ Essai de non-infériorité très favorable : peut-on annoncer une supériorité ?
 ~ Passer de la non-infériorité à la supériorité : est-ce permis ?
 - Non, il faut deux nouveaux essais / Oui, si p < 0,10
+~ IC entièrement du côté du nouveau traitement, en non-infériorité : peut-on le dire supérieur ?
 
 @ r61-lca-nichee
 = Cas et témoins tirés d’une cohorte déjà constituée : quel plan ? ⇒ Cas-témoins nichée
 ~ Au sein d’une cohorte suivie, on compare malades et quelques non-malades : quel plan ?
 ~ Sérothèque d’une cohorte exploitée pour les seuls cas et des témoins : quel plan ?
 - Cas-croisé / Série de cas
+~ Cas survenus dans une cohorte, appariés à des participants indemnes : quel plan ?
 
 @ r61-lca-niveau-preuve-diag
 = Évaluer un test diagnostique : vrai ou faux ? ⇒ Performance ne suffit pas ; l’impact sur les décisions et le pronostic compte
@@ -901,18 +943,21 @@ x Son coût reste hors du calcul ⇄ Son coût entre en compte
 ~ « Pas de différence significative, donc équivalents » : est-ce une erreur ?
 ~ p = 0,30 en supériorité, conclusion d’équivalence : est-ce une faute ?
 - Non : p > 0,05 le prouve / Seulement si l’effectif est petit
+~ Supériorité non démontrée : l’auteur écrit « les deux traitements se valent ». A-t-il tort ?
 
 @ r61-lca-normale
 = Distribution normale : proportion des valeurs entre moyenne ± 1,96 écart-type ? ⇒ 95 %
 ~ Quelle part des sujets se situe à moins de 1,96 écart-type de la moyenne ?
 ~ Loi normale : que contient l’intervalle moyenne ± 1,96 écart-type ?
 - 90 % / 80 %
+~ Variable gaussienne : quel pourcentage de sujets entre les bornes à 1,96 écart-type ?
 
 @ r61-lca-nsn-delta
 = Diviser par 2 la différence attendue multiplie l’effectif par combien ? ⇒ 4
 ~ Chercher un effet deux fois plus petit : combien de fois plus de patients ?
 ~ Différence attendue divisée par 2 : que devient le nombre de sujets ?
 - 10 / 1,4
+~ Détecter 5 % d’écart au lieu de 10 % : par combien multiplier l’effectif ?
 
 @ r61-lca-nsn-facteurs
 = Range ces changements : augmentent ou diminuent le nombre de sujets nécessaire ? ⇒ Plus petit effet, alpha plus faible, puissance plus grande : plus de sujets
@@ -932,6 +977,7 @@ x Il se devine après lecture des résultats ⇄ Il est écrit à la fin de l’
 ~ L’association disparaît quand on tient compte du tabac : pourquoi ?
 ~ OR passant de 2,5 à 1,1 après ajustement sur le tabac : que conclure ?
 - Manque de puissance / Tabac protecteur
+~ Association effacée après prise en compte du tabac : quelle explication ?
 
 @ r61-lca-or-calcul
 = Cas : 40 exposés, 60 non exposés ; témoins : 20 et 80. Odds ratio ? ⇒ 2,67
@@ -972,6 +1018,7 @@ x Moins de 50 % de pertes est sans importance ⇄ Dès 5 à 20 % de pertes, le b
 ~ Effet indésirable très rare : quelle étude peut le voir ?
 ~ Médicament déjà vendu : quelle étude cherche ses effets rares ?
 - Essai de phase I / Étude in vitro
+~ Hépatite rare suspectée sous un médicament commercialisé : quelle étude mener ?
 
 @ r61-lca-phases
 = Associe chaque phase d’essai clinique à son objectif. ⇒ I tolérance, II dose et activité, III efficacité comparative, IV pharmacovigilance
@@ -988,6 +1035,7 @@ x Moins de 50 % de pertes est sans importance ⇄ Dès 5 à 20 % de pertes, le b
 ~ Supposer le pire pour les perdus de vue : à quoi cela sert-il ?
 ~ Analyse du scénario le plus défavorable : quel but ?
 - Supprimer l’attrition / Réduire le coût
+~ Données manquantes remplacées par l’hypothèse la plus défavorable : que vérifie-t-on ?
 
 @ r61-lca-plan-question
 = Associe chaque question au plan d’étude le plus adapté. ⇒ Essai randomisé, cohorte, cas-témoins, transversale
@@ -1071,6 +1119,7 @@ x L’échantillon doit être représentatif ⇄ L’échantillon doit être div
 ~ Tirer au sort les traitements : de quoi cela protège-t-il d’abord ?
 ~ Quel biais l’essai randomisé écarte-t-il mieux que la cohorte ?
 - Biais de déclaration sélective / Biais de vérification
+~ Facteurs inconnus répartis au hasard : quel biais disparaît en moyenne ?
 
 @ r61-lca-randomisation-methodes
 = Associe chaque méthode de randomisation à son intérêt. ⇒ Par blocs, stratifiée, minimisation, centralisée
@@ -1087,24 +1136,28 @@ x L’échantillon doit être représentatif ⇄ L’échantillon doit être div
 ~ Zéro accident chez 300 patients : quel risque maximal reste possible ?
 ~ Règle des trois : aucun événement sur 300, quelle borne haute ?
 - 3 % / 10 %
+~ Nouveau vaccin, 300 sujets, aucun choc : quelle borne supérieure du risque ?
 
 @ r61-lca-regression-coef
 = OR ajusté de l’âge = 1,05 par année : interprétation ? ⇒ Cote multipliée par 1,05 par année
 ~ OR de 1,05 par année d’âge : que veut-il dire ?
 ~ Comment lire un odds ratio de 1,05 pour chaque année de plus ?
 - 5 % des patients atteints / Risque nul avant 65 ans
+~ Régression logistique, âge : OR 1,05. Que se passe-t-il à chaque anniversaire ?
 
 @ r61-lca-regression-moyenne
 = Patients inclus sur une PA très élevée qui baisse sans traitement : phénomène ? ⇒ Régression à la moyenne
 ~ Valeurs extrêmes qui se rapprochent seules de la normale : quel phénomène ?
 ~ Tension très haute un jour, moins haute au contrôle sans rien faire : pourquoi ?
 - Effet cohorte / Biais d’indication
+~ Cholestérol très élevé au dépistage, plus bas au contrôle sans traitement : quel phénomène ?
 
 @ r61-lca-relatif-absolu
 = Risque passant de 2 % à 1 % : présentation la plus flatteuse ? ⇒ Réduction relative de 50 %
 ~ Comment enjoliver une baisse de 2 % à 1 % ?
 ~ De 2 % à 1 % : quel chiffre une publicité choisirait-elle ?
 - 1 patient sur 100 / Odds ratio de 0,49
+~ Visite d’un laboratoire, risque passé de 2 à 1 % : quel chiffre sera mis en avant ?
 
 @ r61-lca-reporting
 = Associe chaque type d’étude à sa grille de rédaction. ⇒ CONSORT, STROBE, STARD, PRISMA
@@ -1141,6 +1194,7 @@ x L’échantillon doit être représentatif ⇄ L’échantillon doit être div
 ~ Mourir d’autre chose empêche d’observer la récidive : quel problème statistique ?
 ~ Sujets très âgés suivis pour récidive : que faut-il prendre en compte ?
 - Biais de publication / Effet placebo
+~ Cancer de prostate à 85 ans : quel phénomène fausse le calcul des récidives ?
 
 @ r61-lca-rob2
 = Associe chaque outil au type d’étude évalué. ⇒ RoB 2, ROBINS-I, QUADAS-2, AMSTAR 2
@@ -1172,6 +1226,7 @@ x L’échantillon doit être représentatif ⇄ L’échantillon doit être div
 ~ Le biais diminuait l’effet et l’essai est quand même positif : que penser ?
 ~ Erreur qui dilue l’effet dans une étude positive : que devient la conclusion ?
 - Conclusion annulée / Conclusion ininterprétable
+~ Biais jouant contre le traitement, bénéfice tout de même observé : comment juger la conclusion ?
 
 @ r61-lca-sensibilite-recherche
 = Range ces actions : augmentent la sensibilité ou la spécificité de la recherche ? ⇒ Synonymes par OU : sensibilité ; ET, filtres : spécificité
@@ -1191,6 +1246,7 @@ x Le tirage au sort répartit les patients ⇄ Aucun tirage au sort n’est fait
 ~ Choisir après coup le meilleur seuil d’un test : que devient sa performance affichée ?
 ~ Seuil optimal calculé sur les mêmes données : quel défaut ?
 - Performances sous-évaluées / Prévalence modifiée
+~ Biomarqueur testé avec un seuil trouvé dans la même population : quelle conséquence ?
 
 @ r61-lca-seuil-test
 = Range ces situations : privilégier sensibilité ou spécificité ? ⇒ Maladie grave curable : sensibilité ; traitement lourd : spécificité
@@ -1202,6 +1258,7 @@ x Le tirage au sort répartit les patients ⇄ Aucun tirage au sort n’est fait
 ~ Effet visible chez les hommes seulement mais interaction à p = 0,40 : que croire ?
 ~ Sous-groupes différents en apparence, test d’interaction négatif : que conclure ?
 - Traiter uniquement les hommes / Refaire la randomisation
+~ Bénéfice chez les hommes seulement, p d’interaction à 0,40 : que répondre à l’auteur ?
 
 @ r61-lca-sous-groupes
 = Analyses en sous-groupes : vrai ou faux ? ⇒ Prédéfinies, peu nombreuses, test d’interaction ; sinon exploratoires
@@ -1216,12 +1273,14 @@ x On compare les p de chaque sous-groupe ⇄ On teste l’interaction entre sous
 ~ Tester un examen sur des cas caricaturaux : quel biais ?
 ~ Sensibilité flatteuse chez des malades très graves : quel biais ?
 - Biais d’attrition / Biais de publication
+~ Test étudié sans aucun cas débutant ni douteux : quel biais ?
 
 @ r61-lca-spin
 = Essai négatif dont le résumé met en avant un critère secondaire positif : phénomène ? ⇒ Spin
 ~ Résumé trop flatteur d’un essai négatif : quel mot anglais ?
 ~ Embellir ses résultats en déplaçant l’attention : quel terme ?
 - Peer review / Crossover
+~ Conclusion d’article qui tait l’échec du critère principal : comment nomme-t-on ce procédé ?
 
 @ r61-lca-substitution-valid
 = Critère de substitution : vrai ou faux ? ⇒ Intermédiaire, plus rapide ; valide seulement si lié au critère clinique
@@ -1236,12 +1295,14 @@ x L’HbA1c est un critère clinique ⇄ L’HbA1c est un critère de substituti
 ~ Trop de variables pour trop peu d’événements : quel défaut ?
 ~ Moins de 10 événements par variable dans un modèle : que craindre ?
 - Biais de vérification / Confusion par indication
+~ Deux événements par variable dans la régression : quel défaut du modèle ?
 
 @ r61-lca-surdiag-concl
 = Critère de jugement de référence pour évaluer un dépistage ? ⇒ Mortalité spécifique randomisée
 ~ Un dépistage est-il efficace : quel critère le prouve ?
 ~ Dépister sauve-t-il des vies : que comparer entre groupes tirés au sort ?
 - Nombre de tests réalisés / Survie depuis le diagnostic
+~ Mammographie de dépistage : quel résultat d’essai prouverait son utilité ?
 
 @ r61-lca-tableau1
 = Tableau 1 d’un essai randomisé : vrai ou faux ? ⇒ Décrit les caractéristiques initiales ; les tests de comparaison y sont inutiles
@@ -1256,6 +1317,7 @@ x Une différence y prouve une triche ⇄ Une différence peut être due au hasa
 ~ Base de données analysée comme si l’on avait randomisé : quel nom ?
 ~ Définir le protocole d’un essai imaginaire puis l’appliquer à une cohorte : quel terme ?
 - Essai croisé / Revue systématique
+~ Registre analysé avec critères d’inclusion, bras et temps zéro d’un essai virtuel : quel nom ?
 
 @ r61-lca-taux-standardise
 = Associe chaque méthode de standardisation à son principe. ⇒ Directe : population de référence ; indirecte : SMR
@@ -1267,12 +1329,14 @@ x Une différence y prouve une triche ⇄ Une différence peut être due au hasa
 ~ Il fallait survivre 6 mois pour être classé traité : quel biais ?
 ~ Définir l’exposition par un événement futur : quel biais dans une cohorte ?
 - Biais de spectre / Biais écologique
+~ Période où le groupe « exposé » ne pouvait pas mourir : quel biais ?
 
 @ r61-lca-temps-mesure
 = Critère « HbA1c » sans délai de mesure précisé : quel défaut ? ⇒ Critère mal défini
 ~ Critère principal noté « HbA1c », sans plus : quel défaut ?
 ~ Un critère sans moment de mesure pose quel problème ?
 - Conflit d’intérêts / Biais d’attrition
+~ « Amélioration de la douleur » sans échelle ni date : que reprocher au critère principal ?
 
 @ r61-lca-test-apparie
 = Associe chaque situation appariée à son test. ⇒ McNemar, t apparié, Wilcoxon apparié
@@ -1289,6 +1353,7 @@ x Une différence y prouve une triche ⇄ Une différence peut être due au hasa
 ~ CONSORT : que doit annoncer le titre d’un essai ?
 ~ Titre d’un essai contrôlé : quelle caractéristique doit-on y lire ?
 - Le nombre de centres / Le nom du médicament commercial
+~ Titre d’un essai : quelle information méthodologique CONSORT impose-t-il d’y faire figurer ?
 
 @ r61-lca-tri-references
 = Ordonne la sélection des articles d’une revue systématique. ⇒ Doublons, titres et résumés, texte intégral, inclusion
@@ -1310,12 +1375,14 @@ x Une différence y prouve une triche ⇄ Une différence peut être due au hasa
 ~ Pourquoi se méfier d’un test unilatéral ?
 ~ Test unilatéral au lieu de bilatéral : qu’est-ce qui change ?
 - Risque bêta annulé / Plus grande sévérité
+~ Même alpha, une seule direction testée : quel avantage discutable s’accorde l’auteur ?
 
 @ r61-lca-valeurs-reference
 = Bilan de 20 paramètres chez un sujet sain : probabilité d’au moins un résultat hors normes ? ⇒ Environ 64 %
 ~ Demander 20 dosages à un sujet sain : quelle chance d’en avoir un anormal ?
 ~ Vingt tests indépendants, normaux à 95 % : quelle chance d’au moins un anormal ?
 - Environ 95 % / Environ 1 %
+~ Vingt analyses chez un volontaire sain : quelle probabilité d’une « anomalie » ?
 
 @ r61-lca-variable-types
 = Associe chaque variable à son type. ⇒ Quantitative continue, discrète, qualitative nominale, ordinale
@@ -1370,12 +1437,14 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 ~ Dans PICO, quel élément vient entre l’intervention et le résultat ?
 ~ Essai d’une statine contre placebo : quel rôle PICO tient le placebo ?
 - Consentement / Causalité / Corrélation
+~ Question PICO : à quoi renvoie le troisième élément ?
 
 @ r61-v69-lca-02
 = Question étiologique : par quoi remplacer l’intervention de PICO ? ⇒ Exposition
 ~ PECO : que signifie le E ?
 ~ Amiante et cancer : comment appeler l’amiante dans la question de recherche ?
 - Événement / Effectif / Éligibilité
+~ PECO à la place de PICO : quel élément change ?
 
 @ r61-v69-lca-03
 = PICOT : que précise le T ? ⇒ Temps de suivi
@@ -1388,60 +1457,70 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 ~ Équipoise clinique : que désigne ce terme ?
 ~ Pourquoi peut-on accepter un tirage au sort entre deux soins ?
 - Maladie bénigne / Volonté du laboratoire / Placebo sans danger
+~ Médecins partagés entre deux traitements : qu’est-ce qui rend l’essai éthique ?
 
 @ r61-v69-lca-05
 = Quand un placebo est-il un comparateur acceptable ? ⇒ Aucun traitement efficace connu
 ~ Comparer à un comprimé inactif : dans quelle situation est-ce éthique ?
 ~ Placebo seul dans le groupe contrôle : à quelle condition ?
 - Accord du promoteur / Effet attendu faible / Étude rapide
+~ Essai contre placebo seul : dans quelle circonstance le comité d’éthique l’accepte-t-il ?
 
 @ r61-v69-lca-06
 = Essai clinique : combien d’objectifs principaux, en règle ? ⇒ Un seul
 ~ Un protocole liste cinq questions : combien peuvent être principales ?
 ~ Objectif principal d’un essai : quel nombre idéal ?
 - Deux par bras / Dix / Aucun
+~ Calcul du nombre de sujets : combien d’objectifs principaux peut-il servir ?
 
 @ r61-v69-lca-07
 = Survie globale : quel événement compte ? ⇒ Décès de toute cause
 ~ Essai en cancérologie : que mesure-t-on par la survie globale ?
 ~ Quel événement arrête le compteur de la survie globale ?
 - Effet indésirable / Arrêt du traitement / Progression
+~ Survie globale, un patient meurt d’un accident de la route : que compte-t-on ?
 
 @ r61-v69-lca-08
 = Survie sans progression : quels événements comptent ? ⇒ Progression ou décès
 ~ Essai en cancérologie : qu’est-ce qui met fin à la survie sans progression ?
 ~ Critère intermédiaire fréquent en cancérologie : quels événements le composent ?
 - Guérison ou rechute / Hospitalisation ou douleur / Perte de vue
+~ PFS en cancérologie : quels événements la définissent ?
 
 @ r61-v69-lca-09
 = Quel critère de jugement est le plus objectif ? ⇒ Décès
 ~ Essai sans aveugle : quel critère résiste le mieux à la subjectivité ?
 ~ Quel résultat ne dépend pas de l’avis de l’évaluateur ?
 - Anxiété / Satisfaction / Aspect de la cicatrice
+~ Critère le moins sensible au jugement de l’investigateur : lequel ?
 
 @ r61-v69-lca-10
 = Quel comité indépendant examine la tolérance pendant un essai ? ⇒ Comité de surveillance
 ~ DSMB : quel est son nom français ?
 ~ Trop de décès dans un bras : quel comité recommande l’arrêt ?
 - Comité d’adjudication / Comité de lecture / Conseil de l’Ordre
+~ Experts extérieurs voyant les données non aveugles en cours d’essai : quel comité ?
 
 @ r61-v69-lca-11
 = « Combien de Français sont hypertendus ? » Quel type de question ? ⇒ Descriptive
 ~ Estimer la prévalence de l’asthme : quelle catégorie de question ?
 ~ Une enquête qui mesure une fréquence répond à quel type de question ?
 - Génétique / Pronostique / Expérimentale
+~ « Quelle est la fréquence du diabète en Guyane ? » De quel type de question s’agit-il ?
 
 @ r61-v69-lca-12
 = « Que devient un patient après un AVC ? » Quel type de question ? ⇒ Pronostique
 ~ Prédire la récidive à 5 ans : quelle catégorie de question ?
 ~ Quelle question clinique appelle une cohorte de malades suivis dès le diagnostic ?
 - De dépistage / Descriptive instantanée / Qualitative
+~ « Quel est l’avenir d’un malade après un infarctus ? » De quel type de question s’agit-il ?
 
 @ r61-v69-lca-13
 = Nouveau médicament testé contre une dose trop faible de l’ancien : quel défaut ? ⇒ Comparateur inadapté
 ~ Essai contre une demi-dose du traitement habituel : quelle critique ?
 ~ Pourquoi vérifier la dose donnée au groupe contrôle ?
 - Perdus de vue / Randomisation inutile / Suivi trop long
+~ Nouveau traitement jugé meilleur qu’un ancien mal dosé : que critiquer ?
 
 @ r61-v69-lca-14
 = Traitement d’une maladie chronique évalué sur 4 semaines : quel défaut ? ⇒ Suivi trop court
@@ -1460,6 +1539,7 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 ~ Gain de 2 points sur 100 : à quel seuil le comparer pour juger son utilité ?
 ~ DMCI : que désigne ce sigle ?
 - Erreur-type / Étendue / Fréquence de base
+~ Seuil à partir duquel un patient ressent le bénéfice : comment l’appelle-t-on ?
 
 @ r61-v69-lca-17
 = Qui prend l’initiative et la responsabilité d’une recherche ? ⇒ Promoteur
@@ -1472,12 +1552,14 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 ~ Comparer le prix de deux dépistages par décès évité : quelle catégorie de question ?
 ~ Quelle question intéresse surtout celui qui décide d’un remboursement ?
 - Descriptive / Qualitative / Génétique
+~ « Ce dépistage vaut-il son prix ? » Quel type de question ?
 
 @ r61-v69-lca-19
 = IMRaD : quel plan d’article ? ⇒ Introduction, méthodes, résultats, discussion
 ~ Dans quel ordre sont rangées les parties d’un article original ?
 ~ Que signifie le sigle IMRaD ?
 - Résumé, budget, annexes, index / Hypothèse, thèse, synthèse, avis / Titre, auteurs, date, revue
+~ Article scientifique original : quelle structure en quatre parties ?
 
 @ r61-v69-lca-20
 = Revue systématique : quelle grille de rédaction ? ⇒ PRISMA
@@ -1490,18 +1572,21 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 ~ Rédiger l’histoire d’un patient pour une revue : quelle liste suivre ?
 ~ Quelle grille pour un article décrivant un seul patient ?
 - STROBE / AGREE II / SQUIRE
+~ Interne publiant une observation unique : quelle grille respecter ?
 
 @ r61-v69-lca-22
 = Quel identifiant permanent retrouve un article en ligne ? ⇒ DOI
 ~ Référence commençant par « 10.1056/… » : de quoi s’agit-il ?
 ~ Quel code coller dans un navigateur pour ouvrir l’article exact ?
 - SIRET / RPPS / URL personnelle
+~ Lien stable d’un article, quel que soit l’éditeur : quel identifiant ?
 
 @ r61-v69-lca-23
 = Opérateur NOT dans PubMed : quel risque ? ⇒ Perdre des articles utiles
 ~ Écrire « NOT children » : pourquoi est-ce délicat ?
 ~ Quel inconvénient à exclure un mot d’une recherche ?
 - Ajouter des doublons / Traduire les titres / Élargir la recherche
+~ Exclure le mot « enfant » d’une équation : quel danger pour la recherche ?
 
 @ r61-v69-lca-24
 = Question de traitement, trop de résultats : quel filtre appliquer ? ⇒ Essais randomisés
@@ -1514,6 +1599,7 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 ~ Trois articles seulement : que modifier dans l’équation ?
 ~ Équation trop étroite : quelle correction ?
 - Mettre des guillemets / Limiter au français / Limiter au titre
+~ Équation PubMed qui ne rend presque rien : quelle modification tenter ?
 
 @ r61-v69-lca-26
 = Quel site recense les essais cliniques du monde entier ? ⇒ ClinicalTrials.gov
@@ -1526,6 +1612,7 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 ~ Vérifier qu’une méta-analyse n’a pas changé de critère : quel registre ?
 ~ Quel registre reçoit les protocoles de revues systématiques ?
 - Embase / Légifrance / CONSORT
+~ Équipe débutant une méta-analyse : où déposer son protocole ?
 
 @ r61-v69-lca-28
 = Revue systématique : qui sélectionne les articles ? ⇒ Deux lecteurs indépendants
@@ -1538,12 +1625,14 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 ~ Conduite à tenir officielle en France : quel site ouvrir ?
 ~ Fiche mémo de bonne pratique : qui la publie ?
 - Site d’une mutuelle / Site du Sénat / Encyclopédie en ligne
+~ Interne cherchant la conduite à tenir nationale validée : quel site consulter ?
 
 @ r61-v69-lca-30
 = Quelle base européenne complète PubMed, surtout sur les médicaments ? ⇒ Embase
 ~ Revue systématique sur PubMed seul : quelle autre base biomédicale manque ?
 ~ Quelle base indexe davantage la pharmacologie et les congrès ?
 - CINAHL / Cairn / Vidal
+~ Base bibliographique d’Elsevier riche en pharmacologie : laquelle ?
 
 @ r61-v69-lca-31
 = Article retiré par la revue pour fraude ou erreur grave : quel terme ? ⇒ Rétractation
@@ -1556,18 +1645,21 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 ~ Open access : que veut dire ce terme ?
 ~ Quel modèle de publication supprime le péage du lecteur ?
 - Paiement à l’article / Archive fermée / Double publication
+~ Auteur qui paie pour que chacun lise son article : quel modèle économique ?
 
 @ r61-v69-lca-33
 = Café et cancer du poumon associés : quel facteur de confusion ? ⇒ Tabac
 ~ Le lien entre café et cancer du poumon disparaît après ajustement : sur quoi ?
 ~ Pourquoi le café semble-t-il cancérigène pour le poumon ?
 - Sucre / Hydratation / Hasard seul
+~ Buveurs de café atteints de cancer du poumon : quelle habitude associée explique le lien ?
 
 @ r61-v69-lca-34
 = Perdus de vue : dès quelle proportion douter fortement des résultats ? ⇒ 20 %
 ~ Combien de sorties d’étude rendent un essai fragile ?
 ~ Suivi incomplet : quelle part de patients manquants fait perdre confiance ?
 - 0,5 % / 90 % / 2 %
+~ Patients manquants à la fin d’un essai : quelle proportion devient alarmante ?
 
 @ r61-v69-lca-35
 = Traitement efficace chez l’homme, pas chez la femme : quel phénomène tester ? ⇒ Interaction
@@ -1580,12 +1672,14 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 ~ p = 0,03 : comment l’interpréter correctement ?
 ~ Quelle définition exacte donner au petit p ?
 - Risque d’effet indésirable / Part de biais / Probabilité de guérir
+~ « p = 0,03 » : de quoi parle ce chiffre, exactement ?
 
 @ r61-v69-lca-37
 = Risque relatif 0,9, IC 95 % de 0,4 à 2,1 : quelle faiblesse ? ⇒ Manque de précision
 ~ IC de 0,4 à 2,1 autour d’un risque relatif : que reprocher à l’étude ?
 ~ Quel défaut trahit un intervalle de confiance très étendu ?
 - Biais de mémorisation / Puissance excessive / Critère trop objectif
+~ Intervalle allant de 0,4 à 2,1 : pourquoi l’étude ne permet-elle pas de trancher ?
 
 @ r61-v69-lca-38
 = Hazard ratio 0,82, IC 95 % de 0,70 à 0,95 : conclusion ? ⇒ Risque réduit, significatif
@@ -1598,6 +1692,7 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 ~ Quel risque de faux positif accepte-t-on en général dans un essai ?
 ~ Seuil de significativité courant : combien ?
 - 10 % / 0 % / 80 %
+~ Conclure à tort à une différence : quelle probabilité tolère-t-on par convention ?
 
 @ r61-v69-lca-40
 = Puissance d’un essai : quel calcul à partir du risque bêta ? ⇒ 1 − bêta
@@ -1610,12 +1705,14 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 ~ Vingt critères testés, aucun effet réel : quelle chance d’un résultat positif à tort ?
 ~ Vingt comparaisons sans effet réel, seuil 5 % : quel risque de faux positif ?
 - 10 % / 25 % / 50 %
+~ Vingt critères comparés sans correction : quel risque de faux positif au total ?
 
 @ r61-v69-lca-42
 = Comparer les moyennes de quatre groupes : quel test ? ⇒ ANOVA
 ~ Tension moyenne sous 3 doses : quel test global ?
 ~ Au-delà de deux groupes, que remplace le test t ?
 - Corrélation de Pearson / Test exact de Fisher / Kappa
+~ Poids moyen selon cinq régimes : quel test avant toute comparaison deux à deux ?
 
 @ r61-v69-lca-43
 = Comparer deux courbes de survie : quel test ? ⇒ Log-rank
@@ -1628,24 +1725,28 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 ~ Borne haute de l’intervalle à 1,22, marge fixée à 1,30 : que conclut l’essai ?
 ~ Essai de non-infériorité : la marge n’est pas franchie. Verdict ?
 - Équipoise perdue / Traitement dangereux / Marge à recalculer
+~ HR de 0,90 à 1,22, marge fixée à 1,30 : quel verdict ?
 
 @ r61-v69-lca-45
 = Essai de supériorité : que dit l’hypothèse alternative ? ⇒ Il existe une différence
 ~ H1 : quel est son contenu dans un essai contre placebo ?
 ~ Quand on rejette H0, quelle affirmation retient-on ?
 - Égalité parfaite / Effectif insuffisant / Échec du tirage
+~ Rejeter l’hypothèse nulle en supériorité : qu’accepte-t-on alors ?
 
 @ r61-v69-lca-46
 = Critère oui ou non, plusieurs facteurs à ajuster : quel modèle ? ⇒ Régression logistique
 ~ Décès à 30 jours, ajusté sur l’âge et le sexe : quel modèle ?
 ~ Quel modèle multivarié fournit des odds ratios ajustés ?
 - ANOVA / Kaplan-Meier / Bland-Altman
+~ Récidive oui ou non selon cinq facteurs : quel modèle multivarié ?
 
 @ r61-v69-lca-47
 = Quelle méthode fournit un hazard ratio ajusté ? ⇒ Modèle de Cox
 ~ Délai jusqu’à la rechute, ajusté sur le stade : quelle analyse ?
 ~ Survie et facteurs multiples : quelle méthode statistique ?
 - ANOVA / Corrélation / Bland-Altman
+~ Survie comparée en tenant compte de l’âge et du stade : quelle analyse ?
 
 @ r61-v69-lca-48
 = Pourquoi inclure plus de patients que le calcul ne l’exige ? ⇒ Compenser les perdus de vue
@@ -1670,60 +1771,70 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 ~ Même test fait en service spécialisé plutôt qu’en ville : quel effet sur la VPP ?
 ~ Prévalence qui monte : dans quel sens va la valeur prédictive positive ?
 - Elle égale la sensibilité / Elle s’inverse / Elle vaut 50 %
+~ Test utilisé chez des patients très suspects : comment évolue la VPP ?
 
 @ r61-v69-lca-52
 = Maladie très rare : pourquoi éviter la cohorte ? ⇒ Trop de sujets à suivre
 ~ Une maladie à 1 cas pour 100 000 : quel obstacle pour une cohorte ?
 ~ Pourquoi préférer un cas-témoins quand la maladie est exceptionnelle ?
 - Temporalité inconnue / Témoins introuvables / Randomisation obligatoire
+~ Un cas sur 100 000 par an : pourquoi une étude prospective est-elle irréaliste ?
 
 @ r61-v69-lca-53
 = Risque relatif de 0,80 : quelle réduction relative du risque ? ⇒ 20 %
 ~ RR à 0,80 : de combien le risque baisse-t-il, en relatif ?
 ~ Comment traduire un risque relatif de 0,80 en pourcentage de baisse ?
 - 2 % / 40 % / 18 %
+~ Événements réduits à 0,80 fois le risque de départ : quel pourcentage de baisse ?
 
 @ r61-v69-lca-54
 = Événements : 10 % contre 8 % sous traitement. Quelle réduction absolue ? ⇒ 2 points
 ~ Risque de 8 % sous traitement, 10 % sans : de combien baisse-t-il en absolu ?
 ~ Quel gain absolu quand le risque passe de 10 à 8 % ?
 - 18 points / 10 points / 1,25 point
+~ Dix événements pour cent sans traitement, huit avec : quel gain absolu ?
 
 @ r61-v69-lca-55
 = Même risque relatif, patient à plus faible risque : que devient le NNT ? ⇒ Il augmente
 ~ Statine en prévention primaire plutôt que secondaire : quel effet sur le NNT ?
 ~ Risque de base divisé par deux, efficacité relative égale : quel sens pour le NNT ?
 - Il s’inverse / Il vaut 1 / Il est divisé par deux
+~ Patients à risque de base plus bas, même efficacité relative : comment évolue le NNT ?
 
 @ r61-v69-lca-56
 = Forest plot : que représente le losange ? ⇒ Effet combiné
 ~ Au bas d’une méta-analyse, une figure en diamant : que lit-on ?
 ~ Quel élément du forest plot donne le résultat global ?
 - Étude exclue / Hétérogénéité / Effectif total
+~ Méta-analyse de douze essais : quel résultat donne la figure en losange ?
 
 @ r61-v69-lca-57
 = Forest plot : que représente la ligne verticale ? ⇒ Absence d’effet
 ~ Trait vertical à 1 sur un forest plot : quelle signification ?
 ~ Un intervalle croise la ligne verticale : quelle valeur atteint-il ?
 - Risque alpha / Meilleure étude / Effet attendu
+~ Forest plot de risques relatifs : à quoi correspond l’axe vertical placé à 1 ?
 
 @ r61-v69-lca-58
 = Quand l’odds ratio est-il proche du risque relatif ? ⇒ Événement rare
 ~ À quelle condition lire un odds ratio comme un risque relatif ?
 ~ Odds ratio et risque relatif presque égaux : que sait-on du critère étudié ?
 - Suivi très long / Étude transversale / Test unilatéral
+~ Cas-témoins : quand lire l’odds ratio comme un risque relatif ?
 
 @ r61-v69-lca-59
 = Aire sous la courbe ROC à 0,5 : que vaut le test ? ⇒ Pas mieux que le hasard
 ~ Courbe ROC sur la diagonale : quelle valeur pour le test ?
 ~ Un marqueur a une aire de 0,5 : quel intérêt ?
 - Excellent chez l’enfant / Sensible à 100 % / Spécifique à 100 %
+~ Courbe ROC confondue avec la première bissectrice : que penser du marqueur ?
 
 @ r61-v69-lca-60
 = Baisse de 1 mmHg, p = 0,001 : quelle critique ? ⇒ Effet cliniquement négligeable
 ~ Différence minuscule mais très significative : que répondre à l’auteur ?
 ~ Essai sur 40 000 patients, gain de 1 mmHg : quelle limite ?
 - Risque alpha trop haut / Test mal choisi / Hypothèse nulle vraie
+~ Antihypertenseur, p = 0,001, 1 mmHg de moins : pourquoi ne pas s’enthousiasmer ?
 
 @ r61-v69-lca-61
 = Étude transversale : « le café cause l’anxiété ». Quelle erreur ? ⇒ Association prise pour cause
@@ -1736,66 +1847,77 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 ~ Quel élément de PICO correspond aux critères d’inclusion ?
 ~ Diabétiques de plus de 65 ans : quelle partie du PICO ?
 - Placebo / Puissance / Publication
+~ « Chez l’adulte asthmatique, … » : quel élément du PICO ce début décrit-il ?
 
 @ r61-v70-lca-02
 = PICO : que désigne la lettre O ? ⇒ Critère de jugement
 ~ Mortalité à un an : quelle partie du PICO ?
 ~ Quel élément de PICO dit ce que l’on mesure ?
 - Options de traitement / Ordre d’inclusion / Origine des patients
+~ « … réduit-il le nombre d’exacerbations ? » : quel élément du PICO est-ce ?
 
 @ r61-v70-lca-03
 = Critère « infarctus non mortel » : quel avantage sur la mortalité ? ⇒ Moins de sujets nécessaires
 ~ Pourquoi préférer un critère d’événement fréquent ?
 ~ Quel intérêt statistique a un critère de jugement fréquent ?
 - Aveugle inutile / Toujours pertinent / Randomisation superflue
+~ Compter les infarctus non mortels plutôt que les décès : quel gain pour l’essai ?
 
 @ r61-v70-lca-04
 = Critère composite positif, porté par la seule réhospitalisation : que conclure ? ⇒ Aucune preuve sur la mortalité
 ~ « Décès ou réhospitalisation » réduit, décès identiques : quelle prudence ?
 ~ Quelle limite si une seule composante bénigne tire le résultat ?
 - Baisse des deux événements / Fraude probable / Effet sur tous les organes
+~ Composite réduit grâce aux seules hospitalisations : que ne peut-on affirmer ?
 
 @ r61-v70-lca-05
 = L’investigateur n’impose aucune exposition : comment qualifier l’étude ? ⇒ Observationnelle
 ~ Étude sans intervention du chercheur : quel adjectif ?
 ~ Cohorte et cas-témoins : dans quelle grande famille ?
 - Quasi expérimentale / Factorielle / Croisée
+~ Le chercheur recueille sans rien prescrire : de quel type d’étude s’agit-il ?
 
 @ r61-v70-lca-06
 = « Le tabac cause-t-il le cancer de la vessie ? » Quel type de question ? ⇒ Étiologique
 ~ Chercher un facteur de risque : quel type de question ?
 ~ Quel type de question étudie un lien de cause à effet ?
 - Descriptive / Pronostique / Qualitative
+~ « Les écrans favorisent-ils la myopie ? » Quel type de question ?
 
 @ r61-v70-lca-07
 = « Ce test sanguin repère-t-il l’infarctus ? » Quel type de question ? ⇒ Diagnostique
 ~ Évaluer la sensibilité d’un dosage : quel type de question ?
 ~ Quel type de question exige un test de référence ?
 - Pronostique / Économique / Organisationnelle
+~ « L’échographie reconnaît-elle l’appendicite ? » Quel type de question ?
 
 @ r61-v70-lca-08
 = Densité osseuse à la place des fractures : quel défaut du critère ? ⇒ Substitution
 ~ Charge virale au lieu des décès : quelle nature de critère ?
 ~ Quel type de critère remplace un événement clinique par une mesure ?
 - Secondaire / Catégoriel / Pondéré
+~ LDL-cholestérol à la place des infarctus : quel genre de critère ?
 
 @ r61-v70-lca-09
 = Essai où le bras contrôle reçoit un placebo malgré un traitement efficace : quel problème ? ⇒ Perte de chance
 ~ Placebo dans la pneumonie bactérienne : quel problème éthique ?
 ~ Quel préjudice subit le groupe non traité si un traitement existe ?
 - Effet Hawthorne / Biais de mémorisation / Biais de publication
+~ Antibiotique efficace disponible, bras contrôle sans rien : que subissent ces patients ?
 
 @ r61-v70-lca-10
 = Quel texte international fonde l’éthique de la recherche ? ⇒ Déclaration d’Helsinki
 ~ Recherche sur l’homme : quel texte de 1964 ?
 ~ Quel texte de l’Association médicale mondiale encadre les essais ?
 - Charte d’Ottawa / Accord de Schengen / Convention de Berne
+~ Principes éthiques des essais chez l’homme : quel texte de référence mondial ?
 
 @ r61-v70-lca-100
 = AGREE II : quel type de document évalue-t-elle ? ⇒ Recommandation
 ~ Quel texte médical juge-t-on avec la grille AGREE II ?
 ~ Deux sociétés savantes se contredisent, laquelle est la mieux construite : pour quel document cette grille ?
 - Essai croisé / Lettre à l’éditeur / Rapport d’autopsie
+~ Méthode d’élaboration d’un guide de pratique : qu’évalue-t-on avec AGREE II ?
 
 @ r61-v70-lca-101
 = Où comparer les caractéristiques initiales des deux groupes ? ⇒ Tableau 1
@@ -1808,6 +1930,7 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 ~ Quelle rubrique signale le rôle de l’industriel ?
 ~ Médicament nouveau, résultats très flatteurs : quelle rubrique consulter ?
 - Mots-clés / Figure 1 / Plan du site
+~ Lecteur soupçonnant l’influence d’un laboratoire : quelle partie de l’article lire ?
 
 @ r61-v70-lca-103
 = Revue narrative : quelle est sa principale faiblesse ? ⇒ Choix subjectif des articles
@@ -1820,12 +1943,14 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 ~ Quel risque prend-on en s’arrêtant à l’abstract ?
 ~ Le résumé vante un sous-groupe, le tableau principal est négatif : quel piège ?
 - Erreur de date / Mauvaise pagination / Droits d’auteur
+~ Décider d’un traitement sur la foi de l’abstract seul : à quoi s’expose-t-on ?
 
 @ r61-v70-lca-105
 = Enquête par téléphone fixe à 14 heures : qui manque surtout ? ⇒ Actifs et jeunes
 ~ Quelle population échappe à un sondage de journée à domicile ?
 ~ Prévalence du tabac estimée par des appels de l’après-midi : qui n’a pas répondu ?
 - Habitants âgés / Convalescents / Parents en congé
+~ Sondage à domicile en pleine journée : quelle population n’est pas jointe ?
 
 @ r61-v70-lca-106
 = Tabac et cancer, témoins hospitalisés pour BPCO : quel effet sur le résultat ? ⇒ Association sous-estimée
@@ -1838,6 +1963,7 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 ~ Quel profil ont en général les personnes qui acceptent un questionnaire ?
 ~ Étude sur l’alcool, 48 % de retours : en quoi diffèrent ceux qui ont répondu ?
 - Moins éduqués / Plus fumeurs / Tirés au sort
+~ Volontaires d’une étude de santé : en quoi diffèrent-ils de la population ?
 
 @ r61-v70-lca-108
 = RoB 2 : quelles études évalue-t-il ? ⇒ Essais randomisés
@@ -1856,60 +1982,70 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 ~ « Infarctus » et « heart attack » : quel opérateur entre eux ?
 ~ Quel opérateur élargit une recherche ?
 - XOR / TITLE / LIMIT
+~ « Cancer » et « tumeur » dans la même équation : quel mot les relie ?
 
 @ r61-v70-lca-110
 = Quel indicateur décrit la dispersion des patients autour de la moyenne ? ⇒ Écart-type
 ~ Quel indicateur montre à quel point les individus diffèrent entre eux ?
 ~ Âge moyen 62 ans, « ± 11 » pour décrire le groupe : quelle grandeur ?
 - Risque bêta / Coefficient I² / Moyenne
+~ Moyenne et variabilité des patients : quel paramètre accompagne la moyenne ?
 
 @ r61-v70-lca-111
 = Distribution normale : quelle part entre − 2 et + 2 écarts-types ? ⇒ Environ 95 %
 ~ Quelle proportion de sujets sains est dans l’intervalle de référence ?
 ~ Norme biologique construite sur la moyenne ± 2 écarts-types : qui est « normal » ?
 - Environ 5 % / Environ 30 % / Environ 60 %
+~ Courbe en cloche : quelle proportion entre les deux bornes à deux écarts-types ?
 
 @ r61-v70-lca-112
 = Corrélation de Pearson à 0 : que conclure ? ⇒ Pas de relation linéaire
 ~ Que signifie un coefficient r nul entre deux mesures ?
 ~ Nuage de points en U, r = 0 : que dit vraiment ce chiffre ?
 - Erreur de calcul / Relation inverse / Effectif insuffisant
+~ Coefficient r proche de zéro : que peut-on dire, et rien de plus ?
 
 @ r61-v70-lca-113
 = Comparer un poids avant et après traitement : quel test t ? ⇒ Apparié
 ~ Quelle variante du test de Student pour des mesures répétées ?
 ~ Trente patients pesés à J0 puis à J90 : quelle version du test ?
 - De Fisher / Unilatéral obligatoire / De Cox
+~ Même patient mesuré deux fois : quelle version du test de Student ?
 
 @ r61-v70-lca-114
 = Analyses intermédiaires répétées à 5 % : quel risque augmente ? ⇒ Risque alpha
 ~ Quelle erreur gonfle quand on regarde les données plusieurs fois ?
 ~ Quatre regards sur les données avant la fin, chacun à p < 0,05 : quel danger ?
 - Risque absolu / Perte de vue / Biais d’indication
+~ Résultats regardés tous les six mois sans correction : quelle erreur favorise-t-on ?
 
 @ r61-v70-lca-115
 = Sous-groupes : p d’interaction à 0,60 : que conclure ? ⇒ Effet homogène
 ~ Que dit un test d’interaction non significatif ?
 ~ Hommes : p = 0,03 ; femmes : p = 0,08 ; interaction : 0,60 : que dire ?
 - Effet inversé / Biais de mémoire / Sous-groupe à traiter seul
+~ Interaction non significative entre sexe et traitement : comment lire l’effet ?
 
 @ r61-v70-lca-116
 = Médiane de survie « non atteinte » : que signifie-t-elle ? ⇒ Moins de la moitié d’événements
 ~ Pourquoi ne peut-on donner la médiane d’une courbe de survie ?
 ~ Courbe finissant à 63 % à 5 ans : pourquoi pas de médiane ?
 - Erreur de calcul / Groupe trop âgé / Critère composite
+~ Médiane affichée « NR » dans un tableau de survie : qu’en déduire ?
 
 @ r61-v70-lca-117
 = Analyse de survie : quel patient est censuré ? ⇒ Vivant aux dernières nouvelles
 ~ Quel malade sort du calcul sans avoir fait l’événement ?
 ~ Déménagé au 14e mois, en bonne santé : quel est son statut dans l’analyse ?
 - Mort d’un accident / Traité dans l’autre bras / Randomisé par erreur
+~ Kaplan-Meier : à quel patient s’applique la censure ?
 
 @ r61-v70-lca-118
 = Phase II d’un médicament : quel but ? ⇒ Trouver la dose
 ~ Que cherche l’étape entre volontaires sains et grand essai comparatif ?
 ~ 80 malades, trois posologies comparées : quel est l’objectif ?
 - Fixer le prix / Comparer au générique / Obtenir le remboursement
+~ Après les volontaires sains, premiers malades traités : que cherche cette phase ?
 
 @ r61-v70-lca-119
 = Rapport de vraisemblance positif de 12 : quel apport diagnostique ? ⇒ Fort
@@ -1922,12 +2058,14 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 ~ Diabète et grossesse ensemble : quel opérateur ?
 ~ Quel opérateur réduit le nombre de résultats en croisant deux idées ?
 - TILDE / TITLE / LIMIT
+~ Asthme chez la femme enceinte : quel mot placer entre les deux thèmes ?
 
 @ r61-v70-lca-120
 = Randomisation par blocs : quel intérêt ? ⇒ Effectifs équilibrés
 ~ Que garantit un tirage au sort par groupes de quatre ou six ?
 ~ Essai arrêté tôt, pourtant 51 et 49 patients par bras : quel procédé l’explique ?
 - Observance parfaite / Effet plus grand / Critère objectif
+~ Tirage au sort par séries de six : que surveille-t-on ainsi tout au long ?
 
 @ r61-v70-lca-121
 = Kaplan-Meier : que signifie une marche vers le bas ? ⇒ Un événement
@@ -1940,46 +2078,54 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 ~ À quel niveau de certitude GRADE place-t-il d’abord les études observationnelles ?
 ~ Association vue dans trois cohortes, sans essai : quelle certitude initiale ?
 - Certain / Maximal / Très élevé
+~ Preuves issues d’études observationnelles : quelle certitude initiale selon GRADE ?
 
 @ r61-v70-lca-123
 = Tableau 1 d’un essai randomisé : pourquoi les valeurs p y sont-elles inutiles ? ⇒ Différences dues au hasard
 ~ Pourquoi ne pas tester statistiquement l’équilibre initial après randomisation ?
 - Variables non mesurées / Erreurs de saisie / Analyse per protocole
+~ Randomisation correcte, écart d’âge entre bras : comment l’expliquer sans test ?
 
 @ r61-v70-lca-124
 = Événement fréquent : que fait l’odds ratio par rapport au risque relatif ? ⇒ Il exagère l’effet
 ~ Comment l’odds ratio trompe-t-il quand la maladie est commune ?
 ~ Succès 60 % contre 40 %, article annonçant un OR de 2,25 : que se passe-t-il ?
 - Il reste nul / Il l’inverse / Il égale la différence
+~ Maladie touchant la moitié des sujets : comment l’odds ratio déforme-t-il le risque ?
 
 @ r61-v70-lca-125
 = QALY : que combine-t-il ? ⇒ Durée et qualité de vie
 ~ Quelles deux dimensions réunit l’année de vie ajustée ?
 ~ Deux traitements, même survie, handicap différent : que mesure le QALY ?
 - Prix et volume / Douleur et fièvre / Morbidité et budget
+~ Évaluation économique en QALY : quelles deux composantes ?
 
 @ r61-v70-lca-126
 = 5 cas pour 100 personnes-années : de quelle mesure s’agit-il ? ⇒ Taux d’incidence
 ~ Quel indicateur a des personnes-années au dénominateur ?
 ~ Suivis inégaux dans une cohorte, cas rapportés au temps : quel indicateur ?
 - Odds ratio / Risque relatif / Létalité
+~ Nouveaux cas divisés par le temps de suivi cumulé : que calcule-t-on ?
 
 @ r61-v70-lca-127
 = Comité d’adjudication : quel est son rôle ? ⇒ Valider chaque événement en aveugle
 ~ Infarctus « probable » signalé par un centre : que fait ce comité ?
 - Choisir la revue / Tirer au sort / Fixer le prix
+~ Dossiers relus par des experts qui ignorent le bras : que fait ce comité ?
 
 @ r61-v70-lca-128
 = Essai « add-on » : quel est son principe ? ⇒ Traitement ajouté au traitement habituel
 ~ Comment teste-t-on un nouveau produit sans interrompre le soin courant ?
 ~ Tous reçoivent la metformine, puis produit ou placebo : quel principe ?
 - Traitement choisi par le patient / Traitement de sauvetage / Traitement alterné
+~ Nouvelle molécule ou placebo, sans rien arrêter chez le patient : quel principe ?
 
 @ r61-v70-lca-129
 = Essai chez un mineur : qui signe le consentement ? ⇒ Les titulaires de l’autorité parentale
 ~ Quelle signature obtenir avant d’inclure un enfant ?
 ~ Vaccin testé à 9 ans, enfant d’accord : quelle signature reste nécessaire ?
 - Le juge / L’enfant seul / Le promoteur
+~ Recherche en pédiatrie : de qui faut-il l’accord écrit ?
 
 @ r61-v70-lca-13
 = Où lire le calcul du nombre de sujets nécessaires ? ⇒ Méthodes
@@ -1992,36 +2138,42 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 ~ Dans quel ordre examine-t-on les composantes de ce critère ?
 ~ Décès, hospitalisation puis score de marche, en paires : par quoi commencer ?
 - Le plus facile à coder / Le dernier survenu / Le plus subjectif
+~ Patients comparés deux à deux dans un win ratio : quel événement passe d’abord ?
 
 @ r61-v70-lca-131
 = Critères ICMJE : que définissent-ils ? ⇒ Qui peut signer un article
 ~ Quelle qualité décide-t-on avec ces quatre conditions ?
 ~ Chef de service cité sans avoir participé : quelle règle est enfreinte ?
 - La durée d’archivage / Le format des figures / Le plan d’analyse
+~ Concevoir, rédiger, valider, répondre du travail : que fixent ces quatre conditions ?
 
 @ r61-v70-lca-132
 = Article biomédical : que signifie souvent la dernière place dans la liste des auteurs ? ⇒ Responsable de l’équipe
 ~ Quel rôle occupe d’habitude le dernier signataire ?
 ~ Interne en premier, professeur à la fin : que signale cette place ?
 - Relecteur externe / Patient partenaire / Éditeur
+~ Dernier nom d’une longue liste d’auteurs : quelle fonction en général ?
 
 @ r61-v70-lca-133
 = Google Scholar : quel défaut par rapport à PubMed ? ⇒ Recherche peu reproductible
 ~ Pourquoi ne suffit-il pas pour une revue systématique ?
 ~ Même équation relancée, résultats différents : quel défaut du moteur ?
 - Aucun résumé affiché / Limité à la cardiologie / Interdit aux étudiants
+~ Pourquoi Google Scholar ne suffit-il pas à une revue systématique ?
 
 @ r61-v70-lca-134
 = « Effet boule de neige » vers l’avant : que cherche-t-on ? ⇒ Les articles qui citent l’étude
 ~ Quelles publications trouve-t-on par la recherche de citations prospective ?
 ~ Article clé de 2015, on veut sa suite : que suit-on ?
 - Les brouillons / Les brevets expirés / Les erreurs corrigées
+~ « Cité par » sous une publication : que trouve-t-on en cliquant ?
 
 @ r61-v70-lca-135
 = Réseau EQUATOR : que rassemble-t-il ? ⇒ Les grilles de rédaction
 ~ Que trouve-t-on sur ce site destiné aux auteurs ?
 ~ Étude de cohorte à rédiger, liste d’items à suivre : que trouver ici ?
 - Les revues prédatrices / Les méta-analyses / Les thèses
+~ CONSORT, STROBE, PRISMA réunis sur un même site : que propose EQUATOR ?
 
 @ r61-v70-lca-136
 = Ajuster sur une conséquence commune de l’exposition et de la maladie : quel biais ? ⇒ Biais de collision
@@ -2033,6 +2185,7 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 = Effet global inversé par rapport à chaque sous-groupe : quel nom ? ⇒ Paradoxe de Simpson
 ~ Traitement meilleur dans les petits et les gros calculs, pire au total : quel nom ?
 - Effet Hawthorne / Effet cohorte / Effet nocebo
+~ Tendance présente dans chaque strate, renversée une fois tout regroupé : quel phénomène ?
 
 @ r61-v70-lca-138
 = Stades mieux classés par une imagerie plus fine, survie améliorée partout : quel phénomène ? ⇒ Will Rogers
@@ -2063,24 +2216,28 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 ~ Quelle pratique douteuse consiste à torturer les données ?
 ~ Douze modèles testés, seul le dernier est publié : quelle pratique ?
 - Randomisation / Triangulation / Appariement
+~ Variables et sous-groupes modifiés jusqu’au résultat voulu : quel terme anglais ?
 
 @ r61-v70-lca-142
 = Trois groupes, variable non normale : quel test de comparaison ? ⇒ Kruskal-Wallis
 ~ Quel test sur les rangs s’utilise à partir de trois groupes ?
 ~ Durée de séjour très asymétrique dans quatre hôpitaux : quel test ?
 - Chi-2 / Fisher / Pearson
+~ Douleur ordinale comparée entre quatre services : quel test global ?
 
 @ r61-v70-lca-143
 = Corrélation entre deux variables ordinales : quel coefficient ? ⇒ Spearman
 ~ Quel coefficient de corrélation utilise les rangs ?
 ~ Stade de 1 à 4 et douleur de 0 à 10 : quel coefficient ?
 - Youden / R² ajusté / Phi de Cramer
+~ Relation monotone mais non linéaire entre deux mesures : quel coefficient ?
 
 @ r61-v70-lca-144
 = Analyse intermédiaire : que signifie un arrêt pour « futilité » ? ⇒ Peu de chances de conclure
 ~ Pourquoi interrompt-on un essai jugé inutile à poursuivre ?
 ~ HR à 1,01 à mi-parcours, l’étude est stoppée : pour quel motif ?
 - Bénéfice écrasant / Fraude démontrée / Fin des inclusions
+~ Essai stoppé à mi-parcours faute d’effet probable : que veut dire « futilité » ?
 
 @ r61-v70-lca-145
 = Essai « parapluie » : quel est son principe ? ⇒ Un cancer, plusieurs cibles
@@ -2147,36 +2304,42 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 ~ Que dit cet indice sur la solidité d’un résultat positif ?
 ~ Trois décès de plus et p dépasse 0,05 : que calcule-t-on ainsi ?
 - Fragilité des sujets âgés / Écart entre deux essais / Nombre de critères secondaires
+~ Résultat positif mais fragile : que compte le fragility index ?
 
 @ r61-v70-lca-155
 = Méta-analyse : que montre une analyse cumulative ? ⇒ L’évolution de l’effet avec le temps
 ~ Que voit-on quand les essais sont ajoutés un à un par année ?
 ~ Losange recalculé à chaque nouvel essai depuis 1980 : quel intérêt ?
 - Le coût total des essais / La qualité de chaque essai / La liste des exclus
+~ Méta-analyse mise à jour après chaque publication : que suit-on ?
 
 @ r61-v70-lca-156
 = Dépistage : que mesure le nombre de sujets à dépister ? ⇒ Tests nécessaires pour éviter un décès
 ~ Quel effort de dépistage cet indicateur exprime-t-il ?
 ~ « 1 000 femmes suivies pendant dix ans, une vie sauvée » : quel indicateur ?
 - Biopsies pour un cancer trouvé / Coût pour un décès évité
+~ « Combien de mammographies pour sauver une femme ? » : que compte cet indicateur ?
 
 @ r61-v70-lca-157
 = Une question « non PICO » d’étude qualitative : que cherche-t-elle ? ⇒ Un vécu
 ~ Quel objet étudie une recherche par entretiens ?
 ~ « Comment les aidants vivent-ils l’annonce ? » : que cherche l’étude ?
 - Une prévalence / Un biais / Un odds ratio
+~ Entretiens ouverts avec des patients dialysés : que veut comprendre le chercheur ?
 
 @ r61-v70-lca-158
 = Titre d’un essai : quel mot annonce l’attribution au hasard ? ⇒ Randomisé
 ~ Quel terme doit figurer dans le titre d’un essai contrôlé avec tirage au sort ?
 ~ « Essai de phase 3, double aveugle… » : quel mot manque si tirage au sort ?
 - Prospectif / Consécutif / Apparié
+~ Titre à compléter : « essai contrôlé … en double aveugle ». Quel mot ?
 
 @ r61-v70-lca-159
 = Un objectif « exploratoire » : que peut-il produire ? ⇒ Des hypothèses
 ~ Quel type de conclusion attendre d’un objectif exploratoire ?
 ~ Sous-groupe intéressant trouvé après coup : que fournit-il ?
 - Une recommandation / Un non-lieu / Une obligation
+~ Analyse non prévue au protocole : que peut-elle fournir au mieux ?
 
 @ r61-v70-lca-16
 = Étude diagnostique : quelle grille de rédaction ? ⇒ STARD
@@ -2195,12 +2358,14 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 ~ Avant d’inclure, on rédige : selon quelle liste de contrôle ?
 ~ Quelle grille concerne le protocole et non les résultats ?
 - COREQ / PRISMA / TRIPOD
+~ Rédiger le protocole avant le premier patient : quelle grille suivre ?
 
 @ r61-v70-lca-19
 = Étude qualitative par entretiens : quelle grille de rédaction ? ⇒ COREQ
 ~ Article fondé sur des entretiens : quelle liste de contrôle ?
 ~ Quelle grille évalue le compte rendu d’une étude qualitative ?
 - CONSORT / CARE / SPIRIT
+~ Groupes de discussion avec des patients : quelle grille pour publier ?
 
 @ r61-v70-lca-20
 = Première étape avant d’écrire une équation de recherche ? ⇒ Formuler la question
@@ -2213,71 +2378,83 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 ~ Témoins plus exposés que la population : quel biais ?
 ~ Quel biais naît d’un mauvais choix de témoins ?
 - Biais de mémorisation / Effet placebo / Erreur alpha
+~ Tabac et vessie, témoins pris parmi des patients BPCO : quel biais ?
 
 @ r61-v70-lca-22
 = Radiologue qui connaît le résultat de la biopsie : quel risque ? ⇒ Biais d’interprétation
 ~ Test lu en sachant le diagnostic : quel biais ?
 ~ Quel biais évite une lecture en aveugle du test de référence ?
 - Biais d’attrition / Biais de publication / Biais d’avance
+~ Cardiologue informé du taux de troponine avant de lire l’échographie : quel biais ?
 
 @ r61-v70-lca-23
 = Poids déclaré par les patients plus bas que le poids réel : quel biais ? ⇒ Désirabilité sociale
 ~ Consommation d’alcool sous-déclarée : quel biais ?
 ~ Quel biais fait donner la réponse attendue par la société ?
 - Biais de Neyman / Biais de spectre / Effet centre
+~ Patients qui minimisent leur consommation devant l’enquêteur : quel biais ?
 
 @ r61-v70-lca-24
 = Cancers lents découverts surtout par le dépistage : quel biais ? ⇒ Biais de durée
 ~ Dépistage qui repère les formes peu agressives : quel biais ?
 ~ Quel biais surreprésente les tumeurs d’évolution lente ?
 - Biais de sélection des témoins / Biais de mémoire / Contamination
+~ Dépistage tous les deux ans : quelles tumeurs trouve-t-il surtout, et quel biais ?
 
 @ r61-v70-lca-25
 = Cancer dépisté qui n’aurait jamais causé de symptôme : quel terme ? ⇒ Surdiagnostic
 ~ Dépistage : quel nom pour une vraie tumeur inoffensive ?
 ~ Quel effet délétère du dépistage conduit à traiter inutilement ?
 - Cancer d’intervalle / Prévalence instantanée / Échec de l’observance
+~ Cancer trouvé au dépistage chez un homme qui mourra d’autre chose : quel terme ?
 
 @ r61-v70-lca-26
 = Randomisation : que garantit-elle en moyenne ? ⇒ Des groupes comparables
 ~ Tirage au sort : quel bénéfice au début de l’essai ?
 - Une validité externe / Un résultat positif / Une tolérance meilleure
+~ Âge, sexe et comorbidités semblables dans les deux bras : que doit-on au tirage au sort ?
 
 @ r61-v70-lca-27
 = Aveugle : que maintient-il pendant l’essai ? ⇒ La comparabilité
 ~ Après le tirage au sort, à quoi sert l’aveugle ?
 ~ Quel rôle a le double aveugle au cours du suivi ?
 - La puissance / Le recrutement / L’observance parfaite
+~ Groupes semblables au départ : quel est l’apport de l’aveugle ensuite ?
 
 @ r61-v70-lca-28
 = Enveloppes transparentes pour le tirage au sort : quelle faille ? ⇒ Allocation prévisible
 ~ Le médecin devine le prochain bras : quel défaut ?
 ~ Quelle faille permet au recruteur de choisir le patient ?
 - Suivi trop court / Données censurées / Effet centre
+~ Liste de randomisation affichée dans le bureau du recruteur : quel défaut ?
 
 @ r61-v70-lca-29
 = Confusion : quel moyen agit au stade de l’analyse ? ⇒ Ajustement multivarié
 ~ Âge différent entre groupes d’une cohorte : que faire à l’analyse ?
 ~ Quelle technique statistique corrige un facteur de confusion mesuré ?
 - Aveugle / Tirage au sort / Double placebo
+~ Cohorte terminée, âges différents : quelle correction reste possible ?
 
 @ r61-v70-lca-30
 = Score de propension : à quoi sert-il ? ⇒ Rapprocher deux groupes observés
 ~ Cohorte de traités et non traités : quel intérêt au score de propension ?
 ~ Quel but a l’appariement sur la probabilité d’être traité ?
 - Prédire la mortalité / Classer les revues / Trouver la dose
+~ Patients appariés sur leur probabilité de recevoir le traitement : que cherche-t-on ?
 
 @ r61-v70-lca-31
 = Score de propension : quelle limite demeure ? ⇒ Facteurs non mesurés
 ~ Cohorte appariée sur 20 variables : que ne contrôle-t-on pas ?
 ~ Quelle confusion échappe à toute méthode d’ajustement ?
 - Erreurs de calcul / Sexe des patients / Durée du suivi
+~ Appariement réussi sur toutes les données du registre : quel doute subsiste ?
 
 @ r61-v70-lca-32
 = Bras traité plus souvent revu, donc plus d’événements repérés : quel biais ? ⇒ Biais de détection
 ~ Plus de scanners dans un bras : quel biais sur les récidives ?
 ~ Quel biais vient d’une surveillance plus intense d’un groupe ?
 - Biais de publication / Biais écologique / Effet cohorte
+~ Consultations mensuelles d’un côté, annuelles de l’autre : quel biais ?
 
 @ r61-v70-lca-33
 = p = 0,20 dans un essai de supériorité : que conclure ? ⇒ Différence non démontrée
@@ -2320,17 +2497,20 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 ~ Durées de séjour très asymétriques : quel test de comparaison ?
 ~ Quel test non paramétrique remplace celui de Student ?
 - ANOVA / McNemar / Log-rank
+~ Scores ordinaux dans deux groupes indépendants : quel test sur les rangs ?
 
 @ r61-v70-lca-40
 = Non-infériorité : quelle population d’analyse est la plus exigeante ? ⇒ Per protocole
 ~ Quelle analyse évite de conclure à tort à la non-infériorité ?
 - Population source / Analyse post-hoc / Population générale
+~ Arrêts de traitement qui masquent une infériorité : quelle population faut-il aussi analyser ?
 
 @ r61-v70-lca-41
 = Non-infériorité : pourquoi l’ITT seule est-elle trompeuse ? ⇒ Elle rapproche les groupes
 ~ Patients non observants gardés dans leur bras : quel effet sur la différence ?
 ~ Quel effet a la mauvaise observance sur l’écart entre bras ?
 - Elle grossit l’effet / Elle inverse les bras / Elle annule la randomisation
+~ Non-infériorité et nombreux arrêts de traitement : quel piège de l’intention de traiter ?
 
 @ r61-v70-lca-42
 = Marge de non-infériorité trop large : quel danger ? ⇒ Accepter un traitement moins bon
@@ -2343,204 +2523,238 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 ~ Principal non significatif, secondaire à p = 0,01 : quelle portée ?
 ~ Quelle valeur de preuve a un critère secondaire isolé ?
 - Causale certaine / Réglementaire / Équivalente au principal
+~ Critère principal négatif, un secondaire positif : comment qualifier ce second résultat ?
 
 @ r61-v70-lca-44
 = Quel plan convient le mieux à une maladie rare ? ⇒ Cas-témoins
 ~ Facteur de risque d’un cancer exceptionnel : quel plan ?
 ~ Quel plan part des malades pour remonter aux expositions ?
 - Écologique / Croisé / Factoriel
+~ Sarcome touchant dix personnes par an : quel type d’étude étiologique ?
 
 @ r61-v70-lca-45
 = Quel plan convient le mieux à une exposition rare ? ⇒ Cohorte
 ~ Travailleurs exposés à un produit rare : quel plan ?
 ~ Quel plan recrute sur l’exposition puis attend la maladie ?
 - Cas-croisé / Méta-analyse / Sondage
+~ Verriers exposés à un solvant peu utilisé : quel type d’étude ?
 
 @ r61-v70-lca-46
 = Quel plan mesure la prévalence d’une maladie ? ⇒ Transversale
 ~ Combien d’asthmatiques aujourd’hui en France : quel plan ?
 ~ Quel plan photographie une population à un moment donné ?
 - Essai randomisé / Croisé / Par paliers
+~ Sondage national un jour donné sur le diabète : quel type d’étude ?
 
 @ r61-v70-lca-47
 = Étude transversale : quelle limite pour la causalité ? ⇒ Chronologie inconnue
 ~ Sédentarité et dépression mesurées le même jour : que ne sait-on pas ?
 ~ Quelle preuve manque quand tout est mesuré en même temps ?
 - Effectif nul / Mesure impossible / Diagnostic absent
+~ Obésité et asthme relevés à la même visite : qu’est-ce qui manque pour conclure ?
 
 @ r61-v70-lca-48
 = Cas-témoins : quelle mesure ne peut-on pas calculer directement ? ⇒ Incidence
 ~ Enquête partant des malades : quel indicateur est impossible à estimer ?
 ~ Quelle fréquence le cas-témoins ne fournit-il pas ?
 - Cote d’exposition / Médiane d’âge / Nombre de témoins
+~ 200 malades et 200 témoins choisis par l’enquêteur : quelle mesure est impossible ?
 
 @ r61-v70-lca-49
 = Essai croisé : quelle période évite l’effet du premier traitement ? ⇒ Wash-out
 ~ Effet résiduel entre deux traitements successifs : quelle période prévoir ?
 ~ Quelle période sépare les deux séquences d’un essai croisé ?
 - Phase d’inclusion / Période fenêtre / Extension
+~ Traitement A, pause, puis traitement B : comment se nomme la pause ?
 
 @ r61-v70-lca-50
 = Période de run-in avant randomisation : quel but ? ⇒ Écarter les non-observants
 ~ Un mois de placebo pour tous avant le tirage : à quoi sert-il ?
 ~ Quel intérêt a une phase préliminaire commune à tous ?
 - Remplacer le contrôle / Éviter le consentement / Calculer l’alpha
+~ Tous sous placebo quelques semaines avant l’essai : qui veut-on repérer ?
 
 @ r61-v70-lca-51
 = Randomisation par grappes : que tire-t-on au sort ? ⇒ Des groupes de personnes
 ~ Éducation à l’hygiène par école : quelle unité tire-t-on au sort ?
 ~ Quelle unité est randomisée dans un essai en grappes ?
 - Des investigateurs seuls / Des dates de suivi / Des articles
+~ Vingt villages répartis entre deux programmes : que randomise-t-on ?
 
 @ r61-v70-lca-52
 = Stratification de la randomisation : quel objectif ? ⇒ Équilibrer un facteur majeur
 ~ Tirage séparé par stade tumoral : pourquoi ?
 ~ Quel but a le tirage au sort fait dans chaque strate ?
 - Réduire le suivi / Éviter l’éthique / Gagner du temps d’analyse
+~ Listes de tirage séparées pour diabétiques et non-diabétiques : que cherche-t-on ?
 
 @ r61-v70-lca-53
 = Phase I d’un médicament : qui participe le plus souvent ? ⇒ Volontaires sains
 ~ Première administration à l’homme : chez qui en général ?
 ~ Quels sujets reçoivent un nouveau médicament en premier ?
 - Patients en réanimation / Population générale / Personnes âgées
+~ Pharmacocinétique d’une molécule jamais donnée à l’homme : quels participants ?
 
 @ r61-v70-lca-54
 = Phase III d’un médicament : quel but ? ⇒ Prouver l’efficacité
 ~ Essai comparatif avant l’AMM : quelle finalité ?
 ~ Quel objectif a l’étape qui précède l’autorisation de mise sur le marché ?
 - Tester la première dose / Fixer le prix / Synthétiser la molécule
+~ Grand essai comparatif multicentrique avant commercialisation : quel objectif ?
 
 @ r61-v70-lca-55
 = Phase IV d’un médicament : quand a-t-elle lieu ? ⇒ Après l’AMM
 ~ Effets rares observés en vie réelle : à quel moment du développement ?
 ~ Quel moment pour la surveillance en population réelle ?
 - Entre phases I et II / Chez l’animal / À la synthèse
+~ Étude de pharmacovigilance d’un vaccin déjà vendu : à quel moment se situe-t-elle ?
 
 @ r61-v70-lca-56
 = Test très sensible et négatif : que faire de la maladie ? ⇒ L’écarter
 ~ D-dimères négatifs à faible probabilité : que conclure ?
 ~ Quel usage a un test à sensibilité proche de 100 % ?
 - La graduer / La répéter dix fois / L’opérer
+~ Sensibilité de 99 %, résultat négatif : que faire de l’hypothèse diagnostique ?
 
 @ r61-v70-lca-57
 = Test très spécifique et positif : que faire de la maladie ? ⇒ La confirmer
 ~ Test sans faux positif qui revient positif : que conclure ?
 ~ Quel usage a un test à spécificité proche de 100 % ?
 - La dépister en masse / La nier / La reporter
+~ Spécificité de 99 %, résultat positif : que faire de l’hypothèse diagnostique ?
 
 @ r61-v70-lca-58
 = Maladie plus rare : que devient la valeur prédictive négative ? ⇒ Elle augmente
 ~ Test négatif en population générale : comment évolue la VPN ?
 ~ Quel effet a une faible prévalence sur la confiance dans un test négatif ?
 - Elle reste fixe / Elle devient négative / Elle égale la spécificité
+~ Même test, service spécialisé puis ville : dans quel sens évolue la VPN ?
 
 @ r61-v70-lca-59
 = Risque de 10 % avec, 5 % sans exposition : quel risque relatif ? ⇒ 2
 ~ 10 % contre 5 % : combien vaut le rapport de risques ?
 ~ Exposés malades deux fois plus souvent : quelle valeur de RR ?
 - 0,2 / 50 / 1,5
+~ Exposés : 10 malades sur 100 ; non exposés : 5 sur 100. Quel RR ?
 
 @ r61-v70-lca-60
 = Risque de 10 % sous placebo, 7 % sous traitement : réduction absolue ? ⇒ 3 %
 ~ Événements 10 % puis 7 % : quelle différence de risque ?
 ~ Quelle soustraction donne le bénéfice absolu ici : 10 % et 7 % ?
 - 17 % / 1,4 % / 43 %
+~ 100 traités, 7 événements ; 100 sous placebo, 10 événements : quel bénéfice absolu ?
 
 @ r61-v70-lca-61
 = Risque de 10 % sous placebo, 7 % sous traitement : réduction relative ? ⇒ 30 %
 ~ De 10 à 7 % d’événements : quelle baisse relative ?
 ~ Quel pourcentage du risque initial est supprimé, de 10 à 7 % ?
 - 43 % / 17 % / 0,3 %
+~ Dix événements ramenés à sept : quelle réduction, rapportée au risque initial ?
 
 @ r61-v70-lca-62
 = Risque absolu réduit de 2 % : quel nombre de sujets à traiter ? ⇒ 50
 ~ Deux événements évités pour cent patients : quel NNT ?
 ~ Quel NNT correspond à deux points de réduction absolue ?
 - 200 / 5 / 500
+~ Réduction absolue de 0,02 : combien traiter pour éviter un événement ?
 
 @ r61-v70-lca-63
 = OR = 1,8, IC 95 % de 1,2 à 2,7 : l’association est-elle significative ? ⇒ Oui, valeur nulle exclue
 ~ Odds ratio dont les bornes dépassent 1 : résultat significatif ?
 ~ IC d’un OR de 1,2 à 2,7 : le lien est-il statistiquement prouvé ?
 - Non, il faut p = 0 / Oui, dès que l’OR dépasse 0,5 / Non, sauf si RR
+~ OR à 1,8, borne basse à 1,2 : le lien est-il statistiquement établi ?
 
 @ r61-v70-lca-64
 = Différence de moyennes, IC 95 % de −1 à + 5 : que conclure ? ⇒ Non significative
 ~ Un IC de différence qui traverse zéro : quelle conclusion ?
 ~ Quel sens a un intervalle de différence contenant 0 ?
 - Supériorité certaine / Erreur de calcul / Non-infériorité certaine
+~ Écart moyen de 2 points, IC de −1 à +5 : quel verdict ?
 
 @ r61-v70-lca-65
 = Doubler puis quadrupler l’effectif : que devient la largeur de l’IC ? ⇒ Divisée par deux
 ~ Échantillon quatre fois plus grand : quel gain de précision ?
 ~ Quel effet sur la largeur de l’IC si n est multiplié par 4 ?
 - Divisée par quatre / Doublée / Nulle
+~ De 100 à 400 patients : que gagne l’intervalle de confiance ?
 
 @ r61-v70-lca-66
 = Kaplan-Meier : que signifient les petites barres verticales ? ⇒ Patients censurés
 ~ Tirets sur une courbe de survie : que marquent-ils ?
 ~ Quel symbole d’une courbe de survie signale une fin de suivi ?
 - Randomisation / Récidives / Inclusions
+~ Courbe de survie hérissée de petits traits : que représentent-ils ?
 
 @ r61-v70-lca-67
 = Queue d’une courbe de survie : pourquoi s’en méfier ? ⇒ Peu de patients à risque
 ~ Grande marche en fin de courbe : quelle prudence ?
 ~ Quelle faiblesse a la partie droite d’une courbe de survie ?
 - Randomisation perdue / Biais de mémorisation / Absence de témoin
+~ Courbe de survie à 10 ans, marches de plus en plus hautes : pourquoi rester prudent ?
 
 @ r61-v70-lca-68
 = Courbes de survie qui se croisent : quelle hypothèse du modèle de Cox est violée ? ⇒ Risques proportionnels
 ~ Effet tardif d’un traitement, courbes croisées : quelle hypothèse tombe ?
 ~ Quelle hypothèse suppose un HR constant dans le temps ?
 - Homogénéité / Symétrie / Égalité des variances
+~ HR qui change au fil du suivi : quelle condition du modèle manque ?
 
 @ r61-v70-lca-69
 = 100 malades, 80 tests positifs : quelle sensibilité ? ⇒ 80 %
 ~ Quatre-vingts malades sur cent détectés : quelle Se ?
 ~ Quelle sensibilité si 20 malades sur 100 sont manqués ?
 - 100 % / 60 % / 40 %
+~ Dépistage : 80 vrais positifs, 20 faux négatifs. Quelle sensibilité ?
 
 @ r61-v70-lca-70
 = 200 non-malades, 20 tests positifs : quelle spécificité ? ⇒ 90 %
 ~ Vingt faux positifs sur 200 sujets sains : quelle Sp ?
 ~ Quelle spécificité si 180 sujets sains sur 200 sont négatifs ?
 - 70 % / 10 % / 50 %
+~ Dépistage : 180 vrais négatifs, 20 faux positifs. Quelle spécificité ?
 
 @ r61-v70-lca-71
 = Rapport de vraisemblance positif : à partir de quelle valeur est-il très utile ? ⇒ 10
 ~ RV+ d’un bon test de confirmation : quel seuil retenir ?
 ~ Quel RV+ apporte un argument fort pour la maladie ?
 - 0,5 / 3 / 1,5
+~ Test positif qui augmente nettement la probabilité de maladie : quel RV+ minimal ?
 
 @ r61-v70-lca-72
 = Rapport de vraisemblance négatif : quelle valeur permet d’exclure ? ⇒ Moins de 0,1
 ~ RV− d’un bon test d’exclusion : quelle valeur ?
 ~ Quel RV− fait chuter la probabilité de maladie ?
 - Environ 0,8 / Plus de 2 / Environ 3
+~ Test négatif qui écarte presque la maladie : quel RV− ?
 
 @ r61-v70-lca-73
 = Seuil d’un test abaissé pour trouver plus de malades : quel prix ? ⇒ Plus de faux positifs
 ~ Glycémie seuil plus basse : quel inconvénient ?
 ~ Quelle erreur augmente quand on rend un test plus sensible ?
 - Moins de malades / Courbe ROC inversée / Kappa nul
+~ Abaisser le seuil d’un dosage : quel inconvénient pour les sujets sains ?
 
 @ r61-v70-lca-74
 = Étude observationnelle, p < 0,001 : la cause est-elle prouvée ? ⇒ Non, association seulement
 ~ Forte corrélation dans une cohorte : peut-on affirmer la cause ?
 ~ Une valeur p très basse suffit-elle à prouver un lien causal ?
 - Oui, si l’OR dépasse 2 / Non, sauf si rétrospectif / Oui, dans une grande revue
+~ Lien très net dans une base de données : est-ce une preuve de causalité ?
 
 @ r61-v70-lca-75
 = Forest plot : que représente la ligne verticale centrale ? ⇒ Absence d’effet
 ~ Forest plot d’odds ratios : que signifie la ligne à 1 ?
 ~ Quelle ligne sert de repère de nullité dans une méta-analyse ?
 - Biais de publication / Seuil de rentabilité / Médiane de survie
+~ Méta-analyse, trait vertical à 1 : que signifie un essai posé dessus ?
 
 @ r61-v70-lca-76
 = Forest plot : que représente le losange ? ⇒ Effet global
 ~ Figure de méta-analyse : que lire dans le losange final ?
 ~ Quel symbole résume l’ensemble des études ?
 - Biais / Plus petite étude / Effectif total
+~ Dernière ligne d’un forest plot, forme en diamant : que résume-t-elle ?
 
 @ r61-v70-lca-77
 = Forest plot : que traduit un gros carré ? ⇒ Étude de poids élevé
@@ -2559,6 +2773,7 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 ~ Résultats discordants entre essais : comment comprendre pourquoi ?
 ~ Quelle méthode relie l’effet aux caractéristiques des études ?
 - Analyse de survie / Courbe ROC / Test de Fisher
+~ I² à 80 % : quelle analyse complémentaire l’explique ?
 
 @ r61-v70-lca-80
 = Méta-analyse d’études biaisées : quel résultat obtient-on ? ⇒ Des conclusions fausses
@@ -2601,64 +2816,75 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 ~ Quelle qualité pratique vérifie-t-on d’abord dans une question de recherche ?
 ~ Maladie touchant dix patients par an, essai de 800 malades prévu : quel critère manque ?
 - Formel / Fondamental / Factoriel
+~ Moyens, temps et patients disponibles : quelle qualité FINER vérifie-t-on ?
 
 @ r61-v70-lca-87
 = Critère « qualité de vie » : quel outil l’essai doit-il utiliser ? ⇒ Questionnaire validé
 ~ Comment mesurer rigoureusement la qualité de vie dans un essai ?
 ~ Les auteurs ont inventé leur échelle de bien-être : qu’aurait-il fallu ?
 - Avis du médecin traitant / Durée du séjour / Dosage de cortisol
+~ Sommeil, moral, autonomie évalués dans un essai : avec quel instrument ?
 
 @ r61-v70-lca-88
 = Critère subjectif comme la douleur : quelle protection est indispensable ? ⇒ Aveugle
 ~ Quelle précaution évite qu’un score de douleur soit influencé ?
 ~ Antalgique testé, malades informés de leur traitement : que manque-t-il ?
 - Appariement / Multicentrisme / Publication rapide
+~ Essai d’un antidépresseur avec autoévaluation : quelle précaution méthodologique est essentielle ?
 
 @ r61-v70-lca-89
 = MACE : que regroupe ce critère ? ⇒ Événements cardiovasculaires majeurs
 ~ Tableau de résultats : décès, infarctus ou AVC comptés ensemble : de quoi s’agit-il ?
 - Mesures anthropométriques / Maladies chroniques évitées / Mutations actives
+~ Critère composite très courant, abrégé MACE : que contient-il ?
 
 @ r61-v70-lca-90
 = Critère de substitution : que doit-il prédire pour être valide ? ⇒ Un bénéfice clinique
 ~ À quelle condition un marqueur biologique peut-il remplacer un événement ?
 ~ L’HbA1c baisse, les infarctus restent inconnus : que faut-il avoir démontré ?
 - La bonne humeur du patient / L’aveugle / Un effet immédiat
+~ Tension abaissée ou infarctus évités : que doit garantir le critère intermédiaire ?
 
 @ r61-v70-lca-91
 = Recherches sur la personne humaine : quelle loi les encadre en France ? ⇒ Loi Jardé
 ~ Quel texte classe les recherches selon leur risque et l’intervention ?
 ~ Protocole d’essai à déposer, catégories 1, 2 ou 3 : dans quelle loi ?
 - Loi Leonetti / Loi Claeys / Loi Informatique
+~ Recherche impliquant la personne humaine, trois catégories : quel texte français ?
 
 @ r61-v70-lca-92
 = Loi Jardé : quelle catégorie pour une étude purement observationnelle ? ⇒ Catégorie 3
 ~ Dans quelle catégorie entre un suivi prospectif sans intervention ?
 ~ Questionnaires remplis lors de consultations habituelles : quelle catégorie ?
 - Catégorie 4 / Catégorie A / Catégorie 0
+~ Suivi de patients sans changer leur prise en charge : quelle catégorie de la loi Jardé ?
 
 @ r61-v70-lca-93
 = Critères d’exclusion trop nombreux : quelle conséquence ? ⇒ Patients peu représentatifs
 ~ Que perd-on quand un essai écarte les comorbidités ?
 ~ Essai sur l’HTA : sujets de plus de 70 ans et diabétiques écartés : quel défaut ?
 - Critère mal mesuré / Coût trop faible / Fraude
+~ Essai limité aux adultes sans aucune autre maladie : quelle critique en pratique ?
 
 @ r61-v70-lca-94
 = Pourquoi enregistrer un essai avant la première inclusion ? ⇒ Éviter de changer le critère
 ~ À quoi sert la déclaration préalable d’un essai ?
 - Réduire les coûts / Accélérer la relecture / Protéger le brevet
+~ ClinicalTrials.gov avant le premier patient : quelle dérive cherche-t-on à empêcher ?
 
 @ r61-v70-lca-95
 = Essai clinique : quel document le patient signe-t-il ? ⇒ Formulaire de consentement
 ~ Quelle pièce écrite prouve l’accord du participant ?
 ~ Information lue, deux jours de réflexion, « je veux participer » : que signer ?
 - Procuration / Chèque / Certificat de guérison
+~ Avant tout acte de recherche, quel papier le volontaire doit-il parapher ?
 
 @ r61-v70-lca-96
 = Troncature « cardio* » : quel effet ? ⇒ Toutes les terminaisons
 ~ Que récupère l’astérisque placé à la fin d’une racine ?
 ~ Taper « hypert* » rapporte hypertension et hyperthermie : que fait le signe ?
 - Recherche par auteur / Tri par date / Synonymes officiels
+~ « Pneumo* » dans une équation : que ramène le moteur ?
 
 @ r61-v70-lca-97
 = Facteur d’impact : que mesure-t-il ? ⇒ Citations moyennes de la revue
@@ -2671,6 +2897,7 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 ~ Quel comportement éditorial doit rendre une revue suspecte ?
 ~ « Cher éminent professeur, publiez sous 72 heures » : quel signe d’alerte ?
 - Éditeur connu / Comité scientifique réel / Délai de six mois
+~ Revue inconnue très pressée de publier : quel délai doit alerter ?
 
 @ r61-v70-lca-99
 = Préprint : que lui manque-t-il ? ⇒ Relecture par les pairs

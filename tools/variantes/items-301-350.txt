@@ -590,6 +590,7 @@ x Un ventre souple exclut le cancer ⇄ Un examen normal n’exclut pas le cance
 ~ Grain de beauté et mélanome : que sais-tu ?
 ~ Nævus : tri du vrai et du faux.
 + Une peau claire est un facteur de risque de mélanome ⇄ Une peau noire est le principal terrain du mélanome
+~ Nombre de nævus et soleil dans l’enfance : vrai ou faux ?
 
 @ r61-tcut-s3-bre1
 = Mélanome : critère fixant les marges de la reprise chirurgicale ? ⇒ Indice de Breslow
@@ -1990,6 +1991,7 @@ x Elle disparaît toute seule ⇄ Elle s’aggrave peu à peu
 ~ Os suspect : que faire avant de piquer ? Vrai ou faux ?
 ~ Tumeur osseuse maligne probable : que sais-tu ?
 + Une IRM précède la biopsie ⇄ Une IRM suit la biopsie
+~ Lésion osseuse agressive à la radio, la marche à suivre : vrai ou faux ?
 
 @ r61-tos-n-img1
 = Tumeur osseuse : associer examen et apport ⇒ Associer
@@ -2007,6 +2009,7 @@ x Elle disparaît toute seule ⇄ Elle s’aggrave peu à peu
 ~ Biopsier un os suspect : que sais-tu ?
 ~ Prélever une tumeur osseuse : vrai ou faux ?
 + Le chirurgien qui opérera choisit le trajet ⇄ Le premier médecin disponible choisit le trajet
+~ Obtenir l’histologie d’un os suspect, où et par qui : vrai ou faux ?
 
 @ r61-tos-o3-met1
 = Métastases osseuses : cancers primitifs les plus fréquents ? ⇒ Prostate ; Poumon ; Rein ; Sein
@@ -2018,6 +2021,7 @@ x Elle disparaît toute seule ⇄ Elle s’aggrave peu à peu
 ~ Sarcome osseux possible : que sais-tu de la biopsie ?
 ~ Prélever un sarcome : vrai ou faux ?
 + Un centre expert la réalise ⇄ Un cabinet de ville la réalise
+~ Suspicion de sarcome, imagerie, prélèvement et orientation : vrai ou faux ?
 
 @ r61-tos-p-cir1
 = Tumeur osseuse : signes radiologiques d’agressivité ? ⇒ Ostéolyse en aspect mité ; Limites floues ; Rupture de la corticale ; Réaction périostée en feu d’herbe
@@ -2047,6 +2051,7 @@ x Une tumeur de l’os se biopsie n’importe où ⇄ La biopsie se fait en cent
 ~ Sarcome de l’os possible : quel réseau appeler ?
 ~ Tumeur osseuse suspecte : vers quels experts orienter ?
 - Réseau des centres antipoison / Réseau sentinelles
+~ Genou douloureux à 15 ans, réaction périostée en feu d’herbe : quel réseau contacter ?
 
 @ r61-tos-r3-ado1
 = Adolescent : principales tumeurs osseuses malignes primitives ? ⇒ Ostéosarcome ; Sarcome d’Ewing
@@ -2158,6 +2163,7 @@ x Une tumeur de l’os se biopsie n’importe où ⇄ La biopsie se fait en cent
 ~ Sarcome de l’os : où passe l’aiguille ? Vrai ou faux ?
 ~ Trajet d’une biopsie osseuse : que sais-tu ?
 + Le trajet est dans l’axe de la future incision ⇄ Le trajet traverse plusieurs compartiments
+~ Cicatrice de biopsie et chirurgie du sarcome : vrai ou faux ?
 
 @ r61-tos-z2-mo1
 = Métastases osseuses : sites habituels ? ⇒ Rachis ; Bassin ; Fémur proximal
@@ -2265,6 +2271,7 @@ x Une tumeur de l’os se biopsie n’importe où ⇄ La biopsie se fait en cent
 ~ Pancréas tumoral : que valent les marqueurs ? Vrai ou faux ?
 ~ CA 19-9 : que sais-tu ?
 + Une angiocholite peut élever le CA 19-9 ⇄ Une hypothyroïdie élève nettement le CA 19-9
+~ Ictère nu et masse de la tête du pancréas, le laboratoire : vrai ou faux ?
 
 @ lot-308-05
 = Ordonnez les examens devant une suspicion d’adénocarcinome pancréatique. ⇒ Scanner thoraco-abdomino-pelvien injecté d’abord
@@ -4204,6 +4211,7 @@ x Une scintigraphie est faite d’emblée ⇄ Le bilan dépend du niveau de risq
 ~ Biopsie d’une masse du rein : que sais-tu ?
 ~ Masse rénale et biopsie : tri du vrai et du faux.
 x Elle dissémine fréquemment la tumeur ⇄ Elle dissémine très rarement la tumeur
+~ La biopsie d’une tumeur rénale : vrai ou faux ?
 
 @ r61-rein-clin
 = Circonstances de découverte possibles d’un cancer du rein ? ⇒ Découverte fortuite à l’échographie ; Hématurie macroscopique totale ; Varicocèle gauche récente ; Masse lombaire
@@ -4340,6 +4348,7 @@ x Elle dissémine fréquemment la tumeur ⇄ Elle dissémine très rarement la t
 ~ Kyste simple du rein : que sais-tu ?
 ~ Kyste rénal à l’échographie : vrai ou faux ?
 + Il est le plus souvent sans symptôme ⇄ Il donne le plus souvent une hématurie
+~ Image liquidienne rénale sans cloison, surveiller ou non : vrai ou faux ?
 
 @ r61-rein-tdm
 = Examen de référence pour caractériser une masse rénale ? ⇒ Scanner avec injection
@@ -4385,6 +4394,7 @@ x Une varicocèle récente à gauche est sans valeur ⇄ Une varicocèle récent
 ~ Varicocèle gauche apparue après 60 ans : que faut-il craindre ?
 ~ Pourquoi examiner le rein devant une varicocèle gauche récente ?
 - Hydrocèle / Insuffisance veineuse des jambes
+~ Testicule gauche lourd et dilaté à 65 ans : quelle explication vasculaire ?
 
 @ r61-rein-vhl
 = Type histologique associé à la maladie de von Hippel-Lindau ? ⇒ Carcinome à cellules claires
@@ -4763,6 +4773,7 @@ x Leur retour après chirurgie est sans valeur ⇄ Leur retour après chirurgie 
 ~ Biopsie du sein : que sais-tu ?
 ~ Prélever une lésion du sein : tri du vrai et du faux.
 + Une image ACR 2 se surveille simplement ⇄ Une image ACR 2 se biopsie
+~ Microbiopsie d’une masse mammaire, indications et méthode : vrai ou faux ?
 
 @ r61-birads
 = Associe chaque classe ACR à la conduite à tenir. ⇒ ACR 2 : rien ; 3 : contrôle ; 4-5 : biopsie
@@ -4779,6 +4790,7 @@ x Leur retour après chirurgie est sans valeur ⇄ Leur retour après chirurgie 
 ~ Porteuse de BRCA1 muté : que sais-tu du suivi ?
 ~ Femme BRCA1 : vrai ou faux ?
 + Le risque de cancer de l’ovaire est accru ⇄ Le risque de cancer du col est accru
+~ La surveillance d’une femme porteuse de BRCA1 : vrai ou faux ?
 
 @ r61-cci
 = Carcinome canalaire in situ : vrai ou faux ? ⇒ Membrane basale intacte, pas de métastase, microcalcifications
@@ -4814,6 +4826,7 @@ x Il donne déjà des métastases ⇄ Il ne donne pas de métastases
 ~ Combien de clichés et lesquels pour une mammographie de dépistage ?
 ~ Mammographie de dépistage : quelles vues réalise-t-on ?
 - Un cliché unique de profil / Clichés agrandis d’emblée
+~ Dépistage organisé du cancer du sein : quels clichés de chaque côté ?
 
 @ r61-effets-tamoxifene
 = Surveillance après traitement d’un cancer du sein ? ⇒ Examen clinique tous les 6 mois ; Mammographie annuelle ; Ostéodensitométrie sous anti-aromatase
@@ -4825,6 +4838,7 @@ x Il donne déjà des métastases ⇄ Il ne donne pas de métastases
 ~ Cancer du sein, chiffres : que sais-tu ?
 ~ Cancer du sein : combien, qui ? Vrai ou faux ?
 + Une femme sur huit environ est concernée ⇄ Une femme sur cent environ est concernée
+~ Le cancer du sein en France, fréquence et mortalité : vrai ou faux ?
 
 @ r61-fdr
 = Facteurs de risque de cancer du sein ? ⇒ Ménopause tardive ; Nulliparité ; Consommation d’alcool ; Irradiation thoracique dans l’enfance
@@ -4862,6 +4876,7 @@ x Il donne déjà des métastases ⇄ Il ne donne pas de métastases
 ~ Cancer du sein localisé : faut-il chercher des métastases ?
 ~ Bilan d’extension mammaire : tri du vrai et du faux.
 + Un stade avancé justifie un bilan d’extension ⇄ Un stade in situ justifie un TEP-scanner
+~ Petite tumeur du sein sans ganglion, quel bilan ? Vrai ou faux ?
 
 @ r61-sein-acr-images
 = Range chaque image mammographique : suspecte ou bénigne ? ⇒ Suspectes : opacité spiculée, microcalcifications fines ; bénignes : grossières
@@ -5070,6 +5085,7 @@ x Une seule lecture suffit ⇄ Une seconde lecture est prévue
 ~ Os d’une patiente au cancer du sein : quel aspect attend-on ?
 ~ Sein et métastases des os : trou ou zone blanche ?
 - Appositions périostées isolées / Os normal toujours
+~ Rachis d’une patiente suivie pour un cancer mammaire : quelle image prédomine ?
 
 @ r61-sein-t3-eis1
 = Score d’Eisinger : seuil justifiant une consultation d’oncogénétique ? ⇒ ≥ 3
@@ -5087,6 +5103,7 @@ x Une seule lecture suffit ⇄ Une seconde lecture est prévue
 ~ Cancer du sein : comment décide-t-on du traitement ?
 ~ Soigner un cancer du sein : tri du vrai et du faux.
 + Les récepteurs hormonaux orientent le choix ⇄ L’âge seul oriente le choix
+~ Chirurgie, rayons et médicaments du cancer du sein : vrai ou faux ?
 
 @ r61-sein-u-ttt
 = Traitement du cancer du sein : vrai ou faux ? ⇒ RCP, ganglion sentinelle si petite tumeur
@@ -6701,6 +6718,7 @@ x Les réticulocytes sont très élevés ⇄ Les réticulocytes sont bas
 ~ Myéloprolifératif : que veut dire ce mot ?
 ~ Vaquez, LMC, TE : quel point commun ?
 - Destruction accélérée des cellules sanguines / Moelle vide
+~ Trop de globules différenciés, tous issus de la même cellule : que définit-on ainsi ?
 
 @ lot-317-03
 = Quels signes cliniques évoquent une polyglobulie de Vaquez ? ⇒ Prurit après la douche ; Érythrose faciale ; Splénomégalie ; Thrombose des veines sus-hépatiques
@@ -7092,6 +7110,7 @@ x Un prurit à l’eau l’écarte ⇄ Un prurit à l’eau est évocateur
 ~ Hodgkin : quel examen montre toutes les zones atteintes ?
 ~ Stade d’un lymphome de Hodgkin : quelle imagerie ?
 - Échographie abdominale / Lymphographie
+~ Lymphome de Hodgkin confirmé par biopsie : quel examen pour le stade d’Ann Arbor ?
 
 @ r61-lymph-ann-arbor
 = Associe chaque stade d’Ann Arbor à sa définition. ⇒ I une aire, II même côté du diaphragme, III deux côtés, IV viscéral disséminé
@@ -7888,6 +7907,7 @@ x Il faut une preuve certaine ⇄ Un doute suffit pour signaler
 ~ Décider avec le patient : que sais-tu ?
 ~ Décision partagée : tri du vrai et du faux.
 + Une aide écrite peut éclairer le choix ⇄ Une aide écrite remplace l’entretien
+~ Préférences du patient et données de la science : vrai ou faux ?
 
 @ r61-dtp-b-pres1
 = Principes d’une bonne prescription ? ⇒ Indication validée ; Bénéfice/risque individuel ; Durée définie ; Critères d’efficacité
@@ -8388,6 +8408,7 @@ x Les AINS sont permis au 3e trimestre ⇄ Les AINS sont interdits dès 24 SA
 ~ Effet indésirable : que sais-tu ?
 ~ Déclarer un effet indésirable : vrai ou faux ?
 + Un patient peut le déclarer ⇄ Le fabricant est seul à pouvoir le déclarer
+~ L’effet indésirable d’un médicament, dose et prévisibilité : vrai ou faux ?
 
 @ lot-325-11
 = Addictovigilance : vrai ou faux ? ⇒ Surveillance des abus, dépendances, usages détournés de substances psychoactives, CEIP-A
@@ -8989,6 +9010,7 @@ x Au-dessus de 10 g/dL on transfuse souvent ⇄ Au-dessus de 10 g/dL on transfus
 ~ Saignement massif, groupe inconnu : que transfuser ? Vrai ou faux ?
 ~ Culots avant le groupe : que sais-tu ?
 + Un prélèvement précède la transfusion si possible ⇄ Un prélèvement est inutile dans ce cas
+~ O négatif, plasma AB et pronostic vital engagé : vrai ou faux ?
 
 @ r61-tf-m-hem1
 = Hémochromatose post-transfusionnelle : organes atteints ? ⇒ Cœur ; Foie ; Glandes endocrines
@@ -9125,6 +9147,7 @@ x Au-dessus de 10 g/dL on transfuse souvent ⇄ Au-dessus de 10 g/dL on transfus
 ~ Anémie mal supportée : jusqu’à quelle hémoglobine transfuse-t-on ?
 ~ Angor sur anémie : sous quelle hémoglobine transfuser ?
 - 14 g/dL / 5 g/dL
+~ Anémique et essoufflé au repos : jusqu’à quel taux d’hémoglobine envisager un CGR ?
 
 @ r61-tf-r3-rai1
 = RAI : antécédents empêchant d’étendre leur validité à 21 jours ? ⇒ Transfusion dans les 6 mois ; Grossesse dans les 6 mois ; Greffe dans les 6 mois
@@ -9922,12 +9945,14 @@ x Elles améliorent la mémoire ⇄ Elles peuvent troubler la mémoire
 ~ Statines : que sais-tu ?
 ~ Mécanisme et surveillance d’une statine : vrai ou faux ?
 + Elles freinent la synthèse du cholestérol ⇄ Elles freinent l’absorption du cholestérol
+~ Baisser le LDL par une statine, foie et muscles : vrai ou faux ?
 
 @ r61-med-l3-ae1
 = Antiépileptiques et interactions : vrai ou faux ? ⇒ Vrai/Faux
 ~ Antiépileptiques : que sais-tu des interactions ?
 ~ Prescrire un antiépileptique : vrai ou faux ?
 + La carbamazépine est un inducteur ⇄ La carbamazépine est un inhibiteur puissant
+~ Carbamazépine, valproate et pilule, quels pièges : vrai ou faux ?
 
 @ r61-med-metformine
 = Situations imposant d’arrêter ou de suspendre la metformine ? ⇒ DFG à 20 mL/min ; Scanner avec injection ; Chirurgie programmée ; Insuffisance respiratoire décompensée
@@ -10839,6 +10864,7 @@ x Le sport augmente le besoin d’insuline ⇄ Le sport diminue le besoin d’in
 ~ Enfant en arrêt : par quoi commence-t-on, contrairement à l’adulte ?
 ~ Premier temps de la réanimation d’un enfant ?
 - Pose d’une voie veineuse / Position latérale de sécurité
+~ Noyade d’un enfant de 4 ans, arrêt respiratoire : que faire avant de masser ?
 
 @ r61-acr-h-algo1
 = Algorithme de RCP de l’adulte : vrai ou faux ? ⇒ Reprise des compressions juste après le choc
@@ -12192,6 +12218,7 @@ x On assoit le blessé pour l’examiner ⇄ On garde le blessé allongé, tête
 ~ Immobiliser une fracture : que sais-tu ?
 ~ Attelle sur un membre cassé : vrai ou faux ?
 + Le pouls est palpé avant et après ⇄ Le pouls est palpé à l’arrivée au bloc
+~ Bloquer les articulations autour d’une fracture : vrai ou faux ?
 
 @ r61-mb-n2-med1
 = Signes évoquant une lésion médullaire chez un traumatisé ? ⇒ Hypotension avec bradycardie ; Béance anale ; Priapisme ; Respiration abdominale
@@ -12786,6 +12813,7 @@ x On assoit le blessé pour l’examiner ⇄ On garde le blessé allongé, tête
 ~ LCS qui coule par le nez : que faire ?
 ~ Brèche de la base du crâne : tri du vrai et du faux.
 + La vaccination antipneumococcique est vérifiée ⇄ La vaccination antitétanique suffit à prévenir la méningite
+~ Rhinorrhée claire après un traumatisme crânien : vrai ou faux ?
 
 @ r61-tf-a3-man1
 = Fracture de la branche horizontale de la mandibule : nerf exposé ? ⇒ Nerf alvéolaire inférieur
@@ -12978,6 +13006,7 @@ x La dent remise tient seule ⇄ Une contention la maintient quelques jours
 ~ Mandibule cassée : que sais-tu ?
 ~ Fracture de la mâchoire inférieure : vrai ou faux ?
 + Une anesthésie du menton est possible ⇄ Une anesthésie du front est possible
+~ Trouble de l’occlusion dentaire après un choc au menton : vrai ou faux ?
 
 @ r61-tf-mandibule
 = Quels signes évoquent une fracture de la mandibule ? ⇒ Trouble de l’articulé dentaire ; Hypoesthésie de la lèvre inférieure ; Trismus
@@ -14494,6 +14523,7 @@ x Les médicaments sont rarement en cause ⇄ Les médicaments sont souvent en c
 ~ Intoxication grave : que faire d’abord ?
 ~ Soigner une intoxication : tri du vrai et du faux.
 + Le centre antipoison peut conseiller ⇄ Un vomissement provoqué est recommandé
+~ Coma toxique, voies aériennes, remplissage, antidotes : vrai ou faux ?
 
 @ r61-tox-o3-syn1
 = Associer chaque toxidrome à son signe caractéristique ⇒ Appariement
@@ -14590,12 +14620,14 @@ x Les médicaments sont rarement en cause ⇄ Les médicaments sont souvent en c
 ~ Enfant et comprimé de buprénorphine avalé : que faire ?
 ~ Il a croqué un Subutex et semble bien : quelle décision ?
 - Appel au médecin traitant le lendemain / Lait et surveillance par les parents
+~ Comprimé de substitution avalé par un enfant de 2 ans, asymptomatique : quelle orientation ?
 
 @ r61-tox-r3-cha1
 = Charbon activé : dose unique recommandée ? ⇒ 1 g/kg
 ~ Charbon activé : combien par kilo ?
 ~ Quelle dose de charbon pour une intoxication récente ?
 - 0,5 mg/kg / 3 g/kg
+~ Toxique carbo-adsorbable avalé il y a 40 minutes : quelle dose de charbon ?
 
 @ r61-tox-r3-co1
 = Intoxication au CO : mesures autour du patient ? ⇒ Rechercher les autres occupants ; Signalement à l’ARS ; Contrôle de l’installation
@@ -14607,6 +14639,7 @@ x Les médicaments sont rarement en cause ⇄ Les médicaments sont souvent en c
 ~ Il a trop bu et ronfle, on ne peut pas l’intuber : comment l’installer ?
 ~ Coma par alcool, il respire : dans quelle position attendre ?
 - Jambes surélevées sur le dos / Assis penché en avant
+~ Fin de soirée, coma éthylique, respiration régulière : comment placer la victime ?
 
 @ r61-tox-r3-ser1
 = Syndrome sérotoninergique : signes neuromusculaires caractéristiques ? ⇒ Myoclonies et hyperréflexie
@@ -15026,12 +15059,14 @@ x La SpO2 baisse nettement ⇄ La SpO2 est faussement normale
 ~ Enfant et gliclazide avalé : comment le surveiller ?
 ~ Un comprimé contre le diabète avalé par un enfant : quelle surveillance ?
 - Kaliémie toutes les heures / ECG unique
+~ Glibenclamide avalé à 3 ans, enfant encore bien : que contrôler, et pendant combien de temps ?
 
 @ r61-tox-z2-int1
 = Intoxication : critère classique d’intubation ? ⇒ Glasgow ≤ 8 sans cause réversible
 ~ Intoxiqué : à partir de quel état intuber ?
 ~ Coma toxique : quel critère fait protéger les voies aériennes ?
 - Agitation / Vomissement unique
+~ Coma médicamenteux aux urgences : quel seuil décide de la ventilation ?
 
 @ r61-tox-z2-nal1
 = Naloxone dans l’intoxication aux opioïdes : objectif de la titration ? ⇒ Fréquence respiratoire correcte
@@ -15724,6 +15759,7 @@ x Il est dû à un excès de bradykinine ⇄ Il est dû à une libération d’h
 ~ Quincke : que sais-tu ?
 ~ Œdème du visage avec des plaques : vrai ou faux ?
 + Il répond à l’adrénaline ⇄ Il répond à l’icatibant seul
+~ Lèvres gonflées après un repas, l’angiœdème histaminique : vrai ou faux ?
 
 @ r61-anaph-m-dg1
 = Anaphylaxie : vrai ou faux ? ⇒ Évaluer
@@ -16336,12 +16372,14 @@ x Une diarrhée exclut le diagnostic ⇄ Une diarrhée peut en faire partie
 ~ Déboucher une coronaire : que sais-tu ?
 ~ Angioplastie, fibrinolyse, pontage : vrai ou faux ?
 + Une fibrinolyse est suivie d’un transfert ⇄ Une fibrinolyse dispense de coronarographie
+~ Stent, thrombolyse ou chirurgie coronaire : vrai ou faux ?
 
 @ r61-sca-m3-ecg1
 = Topographie et pièges ECG de l’infarctus : vrai ou faux ? ⇒ Vrai/Faux
 ~ Infarctus : quels pièges à l’ECG ? Vrai ou faux ?
 ~ Localiser un infarctus : que sais-tu ?
 + Un antérieur s’exprime de V1 à V4 ⇄ Un antérieur s’exprime en II, III, aVF
+~ Dérivations, territoires et diagnostics voisins, lire un infarctus : vrai ou faux ?
 
 @ r61-sca-n-tro1
 = Troponine ultrasensible : algorithme ESC privilégié ? ⇒ 0 h/1 h
@@ -16451,6 +16489,7 @@ x Les femmes ne font pas d’infarctus ⇄ Les femmes consultent plus tard
 ~ Infarctus ST+ : jusqu’à combien d’heures déboucher sans discuter ?
 ~ Douleur et ST haut : dans quelle limite reperfuser en urgence ?
 - 1 heure / 7 jours
+~ Sus-décalage persistant : au-delà de quel délai l’urgence de reperfusion se discute-t-elle ?
 
 @ r61-sca-reperfusion
 = SCA ST+ de moins de 12 heures : reperfusion de référence ? ⇒ Angioplastie primaire
@@ -16491,6 +16530,7 @@ x Les femmes ne font pas d’infarctus ⇄ Les femmes consultent plus tard
 ~ SAMU et ST sus-décalé : où conduire le patient ?
 ~ Artère bouchée diagnostiquée à domicile : quelle destination ?
 - Service de réanimation générale / Scanner des urgences
+~ Infarctus ST+ confirmé dans l’ambulance : vers quel service rouler ?
 
 @ r61-sca-territoires
 = Associe chaque territoire à ses dérivations ECG. ⇒ Antérieur : V1-V4 ; latéral : D1, aVL, V5-V6 ; inférieur : D2, D3, aVF
@@ -16705,6 +16745,7 @@ x Le patient rejoint l’hôpital en bus ⇄ Le patient part avec le SMUR
 ~ Douleur d’infarctus à la maison : que faire ? Vrai ou faux ?
 ~ Infarctus possible chez soi : que sais-tu ?
 + Le patient reste au repos ⇄ Le patient marche pour se détendre
+~ Un proche se plaint d’un étau dans la poitrine, les réflexes : vrai ou faux ?
 
 @ r61-sca2-e-icp1
 = STEMI : délai maximal entre diagnostic et angioplastie primaire ? ⇒ 120 minutes
@@ -18156,6 +18197,7 @@ x Elle ne montre pas le sang ⇄ La séquence T2* montre le sang
 ~ Sang sous l’arachnoïde : quelle cause est la plus fréquente ?
 ~ Hémorragie méningée, avec ou sans choc à la tête : première cause ?
 - Hypertension artérielle / Trouble de la coagulation
+~ Scanner aux urgences, sang dans les sillons corticaux : quelle origine la plus commune ?
 
 @ r61-hmen-b3-wfns1
 = Score WFNS de l’hémorragie méningée : éléments ? ⇒ Glasgow et déficit moteur
@@ -18168,6 +18210,7 @@ x Elle ne montre pas le sang ⇄ La séquence T2* montre le sang
 ~ Scanner d’une hémorragie méningée : que sais-tu ?
 ~ Coup de tonnerre et scanner : vrai ou faux ?
 + Le sang remplit les citernes de la base ⇄ Le sang remplit l’espace extradural
+~ Sang spontanément dense et délai du scanner cérébral : vrai ou faux ?
 
 @ r61-hmen-g-tdm1
 = Céphalée en coup de tonnerre, scanner sans injection normal à 10 h : suite ? ⇒ Ponction lombaire
@@ -18198,6 +18241,7 @@ x Un scanner normal à J5 exclut le diagnostic ⇄ Un scanner normal à J5 n’e
 ~ Sang dans les méninges : que sais-tu ?
 ~ HSA : vrai ou faux ?
 + Hors traumatisme : anévrisme en premier lieu ⇄ Hors traumatisme : tumeur en premier lieu
+~ Céphalée explosive, où est le sang et pourquoi : vrai ou faux ?
 
 @ r61-hmen-j-def1
 = Hémorragie méningée post-traumatique certaine : exploration anévrismale ? ⇒ Pas nécessaire
@@ -18228,6 +18272,7 @@ x Un scanner normal à J5 exclut le diagnostic ⇄ Un scanner normal à J5 n’e
 ~ Anévrisme rompu : que sais-tu ?
 ~ Hémorragie méningée, que faire ? Vrai ou faux ?
 + Une nimodipine est donnée ⇄ Une corticothérapie est donnée
+~ Rupture d’anévrisme, resaignement et vasospasme : vrai ou faux ?
 
 @ r61-hmen-n2-tdm1
 = Scanner sans injection et hémorragie sous-arachnoïdienne : vrai ou faux ? ⇒ Vrai/Faux
@@ -18274,6 +18319,7 @@ x Le sucre est effondré comme dans une méningite ⇄ Le sucre est normal en g�
 ~ Hémorragie méningée : que vaut le scanner ?
 ~ Céphalée brutale et scanner : tri du vrai et du faux.
 + Un angioscanner cherche l’anévrisme ⇄ Une radiographie du crâne cherche l’anévrisme
+~ Scanner normal à la 10e heure d’une céphalée brutale : vrai ou faux ?
 
 @ r61-hmen-spont-trauma
 = Hémorragie méningée spontanée ou traumatique ? ⇒ Spontanée : anévrisme ; traumatique : contusion, souvent associée
@@ -18291,6 +18337,7 @@ x Le sucre est effondré comme dans une méningite ⇄ Le sucre est normal en g�
 ~ Sang méningé et ventricules qui gonflent : quel geste ?
 ~ Hydrocéphalie après rupture d’anévrisme : comment vider ?
 - Craniotomie bilatérale / Diurétique oral
+~ Coma secondaire après rupture d’anévrisme, hydrocéphalie au scanner : quel geste neurochirurgical ?
 
 @ r61-hmen-tdm-diff
 = Associe chaque aspect scanographique à l’hémorragie. ⇒ Citernes : sous-arachnoïdienne ; croissant : sous-dural ; lentille : extradural
@@ -19592,6 +19639,7 @@ x Un scanner cérébral est souvent utile ⇄ Le scanner cérébral est rarement
 ~ Benzodiazépine arrêtée net, confusion et tremblements à J3 : pourquoi ?
 ~ Hospitalisé sans son somnifère habituel, il délire : quelle cause ?
 - Démence débutante / Carence en fer
+~ Patient âgé privé de bromazépam à l’hôpital, agité au troisième jour : quelle explication ?
 
 @ r61-cfs-b3-img1
 = Confusion : indications d’imagerie cérébrale ? ⇒ Signe focal ; Chute sous anticoagulant ; Hypertension intracrânienne
@@ -19663,6 +19711,7 @@ x On attend le lendemain ⇄ C’est une urgence
 ~ Confus ou dément : comment les distinguer ?
 ~ Confusion et démence : tri du vrai et du faux.
 + Une vigilance altérée oriente vers la confusion ⇄ Une vigilance altérée oriente vers la démence
+~ Un sujet âgé soudain incohérent, le tableau clinique : vrai ou faux ?
 
 @ r61-cfs-fdr
 = Facteurs prédisposants de la confusion ? ⇒ Troubles cognitifs préexistants ; Déficit auditif ; Polymédication ; Dénutrition
@@ -19796,6 +19845,7 @@ x L’attention est intacte ⇄ L’attention est troublée
 ~ Quelle confusion passe inaperçue ?
 ~ Patient calme et ralenti à l’hôpital : quel type de confusion manque-t-on souvent ?
 - Hallucinatoire / Convulsive
+~ Somnolence et repli chez une patiente de 88 ans opérée : quelle forme de confusion ?
 
 @ r61-cfs-s-cam1
 = CAM : critère à ajouter au début aigu et à l’inattention pour retenir la confusion ? ⇒ Pensée désorganisée ou vigilance altérée
@@ -20074,6 +20124,7 @@ x Elle demande un bilan plus léger qu’une confusion agitée ⇄ Elle demande 
 ~ Comment tester l’attention d’un patient confus en une minute ?
 ~ Confusion : quel petit exercice demander au lit ?
 - Test de Schirmer / Marche sur une ligne
+~ CAM au lit du malade : quelle épreuve d’attention faire faire ?
 
 @ r61-cfs-z2-ns1
 = Confusion inexpliquée : diagnostic révélé par l’EEG ? ⇒ État de mal non convulsif
@@ -20409,6 +20460,7 @@ x Elle demande un bilan plus léger qu’une confusion agitée ⇄ Elle demande 
 ~ Enceinte, tension haute, barre sous les côtes : que craindre ?
 ~ Pré-éclampsie et douleur haute du ventre : que se passe-t-il ?
 - Reflux acide / Pyélonéphrite droite
+~ Signe de Chaussier chez une femme enceinte hypertendue : que traduit-il ?
 
 @ r61-pe-c3-bil1
 = Pré-éclampsie : examens biologiques maternels ? ⇒ Groupe-Rhésus et RAI ; Haptoglobine ; Protéinurie des 24 heures
@@ -20453,6 +20505,7 @@ x Elle demande un bilan plus léger qu’une confusion agitée ⇄ Elle demande 
 ~ Crise convulsive de la femme enceinte : que sais-tu ?
 ~ Éclampsie : tri du vrai et du faux.
 + Des mouches devant les yeux peuvent la précéder ⇄ Une fièvre la précède en règle
+~ Une éclampsie en fin de grossesse : vrai ou faux ?
 
 @ r61-pe-fdr
 = Facteurs de risque de pré-éclampsie ? ⇒ Antécédent de pré-éclampsie ; Syndrome des antiphospholipides ; Grossesse gémellaire ; Obésité
@@ -21410,6 +21463,7 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 ~ RAU : quelle place pour l’imagerie ? Vrai ou faux ?
 ~ Vessie pleine et échographie : que sais-tu ?
 + Le drainage précède l’imagerie ⇄ L’imagerie précède le drainage
+~ Bladder-scan, reins et prostate devant une rétention : vrai ou faux ?
 
 @ r61-rau-b3-anu1
 = Anurie avec vessie vide et dilatation des cavités sur rein unique : cause ? ⇒ Obstacle urétéral
@@ -22560,6 +22614,7 @@ x L’iode est formellement interdit ⇄ L’iode reste possible si l’examen e
 ~ Abcès de la peau : que sais-tu ?
 ~ Furoncle devenu abcès : vrai ou faux ?
 + Un abcès fluctuant est mûr pour l’incision ⇄ Un abcès induré sans pus est incisé
+~ Collection purulente sous la peau, quel traitement : vrai ou faux ?
 
 @ r61-pmol-b3-gai1
 = Phlegmon des gaines des fléchisseurs : gestes chirurgicaux ? ⇒ Excision de la porte d’entrée ; Lavage de la gaine ; Prélèvements bactériologiques
@@ -23049,6 +23104,7 @@ x Tout abcès simple est hospitalisé ⇄ Un abcès simple se soigne en ambulato
 ~ Jambe rouge et chaude : que sais-tu ?
 ~ Grosse jambe rouge : tri du vrai et du faux.
 + Une porte d’entrée est recherchée ⇄ Une porte d’entrée est inutile à chercher
+~ Érysipèle, phlébite ou eczéma, la jambe rouge : vrai ou faux ?
 
 @ r61-gjr-erysip
 = Principale cause de grosse jambe rouge aiguë fébrile ? ⇒ Érysipèle
@@ -23182,6 +23238,7 @@ x Une crépitation est attendue ⇄ Une crépitation alarme
 ~ Nécrose infectieuse probable : attend-on le scanner pour opérer ?
 ~ Imagerie et fasciite nécrosante : quelle place ?
 - Radiographie suffisante pour exclure / Scintigraphie avant le bloc
+~ Fasciite nécrosante probable, scanner disponible dans deux heures : que décider ?
 
 @ r61-gjr-recid
 = Prévention des récidives fréquentes d’érysipèle ? ⇒ Antibioprophylaxie par pénicilline
@@ -23834,30 +23891,35 @@ x Un écho-Doppler est fait d’emblée ⇄ Un écho-Doppler se fait si une phl�
 ~ Suspicion d’AVC, premières heures : juste ou faux ?
 + L’heure de début des signes est demandée ⇄ L’heure de début importe peu pour le traitement
 + Une thrombectomie se discute si occlusion proximale ⇄ La thrombectomie concerne les occlusions distales
+~ Bouche déviée depuis 20 minutes, la filière d’urgence : vrai ou faux ?
 
 @ r61-avc2-urgence
 = Prise en charge initiale d’un AVC : vrai ou faux ? ⇒ Appel du 15, imagerie immédiate, thrombolyse et thrombectomie dans des délais courts
 ~ Bras lâché d’un coup, parole confuse : que faire ? Vrai ou faux ?
 ~ Les gestes de la première heure d’un AVC : vrai ou faux ?
 + La glycémie capillaire est mesurée d’emblée ⇄ La glycémie peut attendre le lendemain
+~ Du premier appel à l’unité neurovasculaire : vrai ou faux ?
 
 @ r61-extension
 = Bilan d’extension d’un cancer du sein : vrai ou faux ? ⇒ À distance si T3-T4, N+, chimiothérapie première ou symptômes
 ~ Cancer du sein prouvé, quel bilan à distance ? Vrai ou faux ?
 ~ Où chercher des métastases d’un cancer du sein ? Vrai ou faux ?
 + L’os est un site fréquent de métastase ⇄ La rate est le premier site de métastase
+~ Tumeur mammaire localisée ou avancée, les examens d’extension : vrai ou faux ?
 
 @ r61-pe-ttt
 = Prise en charge d’une pré-éclampsie sévère : vrai ou faux ? ⇒ Maternité adaptée, antihypertenseurs, corticoïdes, extraction selon terme
 ~ Enceinte, tension à 170/110 et protéinurie : que faire ? Vrai ou faux ?
 ~ Pré-éclampsie sévère, le traitement : vrai ou faux ?
 + Le sulfate de magnésium prévient l’éclampsie ⇄ Le furosémide prévient l’éclampsie
+~ Sulfate de magnésium, antihypertenseurs et naissance : vrai ou faux ?
 
 @ r61-tf2-incarc-ttt
 = Fracture du plancher avec incarcération : vrai ou faux ? ⇒ Urgence chirurgicale : libérer le muscle, reconstruire le plancher
 ~ Œil bloqué dans le regard vers le haut après un coup : vrai ou faux ?
 ~ Muscle coincé dans le plancher de l’orbite : vrai ou faux ?
 + Une diplopie verticale est évocatrice ⇄ Une diplopie horizontale est évocatrice
+~ Diplopie verticale et vomissements après un coup de poing chez un enfant : vrai ou faux ?
 
 @ r61-tox-l3-opi1
 = Intoxication aux opioïdes : vrai ou faux ? ⇒ Vrai/Faux
@@ -23865,6 +23927,7 @@ x Un écho-Doppler est fait d’emblée ⇄ Un écho-Doppler se fait si une phl�
 ~ Surdose d’héroïne, reconnaître et traiter : vrai ou faux ?
 + La bradypnée fait la gravité ⇄ La tachypnée fait la gravité
 + Une surveillance suit le réveil sous antidote ⇄ Le patient peut sortir dès son réveil
+~ Patient bradypnéique et comateux, antidote et surveillance : vrai ou faux ?
 
 @ r61-syn-u2-ref1
 = Syncope réflexe typique : vrai ou faux ? ⇒ Vrai/Faux
@@ -23873,18 +23936,21 @@ x Un écho-Doppler est fait d’emblée ⇄ Un écho-Doppler se fait si une phl�
 + Station debout prolongée et chaleur la favorisent ⇄ Le décubitus la favorise
 x Un EEG est demandé au premier épisode ⇄ L’ECG fait partie du bilan initial
 x Une syncope à l’effort en est la forme habituelle ⇄ Une syncope à l’effort oriente vers le cœur
+~ Sueurs, nausées puis chute à la vue du sang : vrai ou faux ?
 
 @ r61-anaph-im-site
 = Adrénaline dans l’anaphylaxie : vrai ou faux ? ⇒ IM dans la cuisse, sans délai, même chez le coronarien ou la femme enceinte
 ~ Injecter l’adrénaline, comment ? Vrai ou faux ?
 ~ Adrénaline devant un choc allergique : vrai ou faux ?
 + L’injection peut être répétée après 5 minutes ⇄ Un délai de 1 heure sépare deux injections
+~ L’auto-injecteur d’adrénaline, où et comment : vrai ou faux ?
 
 @ r61-conv-pronostic
 = Pronostic d’une crise fébrile simple : vrai ou faux ? ⇒ Bénin, récidive dans 30 % des cas, pas de traitement de fond
 ~ Convulsion fébrile simple, l’avenir : vrai ou faux ?
 ~ Que dire aux parents après une crise fébrile ? Vrai ou faux ?
 + Le risque d’épilepsie reste faible ⇄ La moitié des enfants deviennent épileptiques
+~ La crise fébrile simple et son pronostic : vrai ou faux ?
 
 @ r61-tcut-l3-mel1
 = Lésion suspecte de mélanome : vrai ou faux ? ⇒ Vrai/Faux
@@ -23892,18 +23958,21 @@ x Une syncope à l’effort en est la forme habituelle ⇄ Une syncope à l’ef
 ~ Mélanome suspect, chirurgie : vrai ou faux ?
 + L’indice de Breslow se mesure à l’histologie ⇄ L’indice de Breslow se mesure en dermoscopie
 + Les marges de reprise dépendent du Breslow ⇄ Les marges de reprise dépendent de l’âge
+~ Naevus suspect, quelle exérèse et quelle suite : vrai ou faux ?
 
 @ r61-choc-hemorragique-pec
 = Choc hémorragique traumatique : vrai ou faux ? ⇒ Hypotension permissive, transfusion précoce, acide tranexamique < 3 h, hémostase rapide
 ~ Polytraumatisé qui saigne et s’effondre : vrai ou faux ?
 ~ Hémorragie massive après accident, la réanimation : vrai ou faux ?
 + Plasma et globules rouges sont transfusés tôt ⇄ Le plasma attend l’arrêt du saignement
+~ Garrot, acide tranexamique et transfusion précoce : vrai ou faux ?
 
 @ lot-325-17
 = Prévention des erreurs médicamenteuses : vrai ou faux ? ⇒ Prescription informatisée, conciliation, étiquetage, pas d’interruption, double contrôle
 ~ Éviter une erreur de médicament : vrai ou faux ?
 ~ Sécuriser la prescription et l’injection : vrai ou faux ?
 + Une double vérification protège pour les produits à risque ⇄ L’interruption des tâches améliore la vigilance
+~ Double contrôle et ordonnance lisible, à quoi cela sert : vrai ou faux ?
 
 @ lot-326-01
 = Prescription hors AMM : vrai ou faux ? ⇒ Possible si aucune alternative appropriée
@@ -23917,6 +23986,7 @@ x Une syncope à l’effort en est la forme habituelle ⇄ Une syncope à l’ef
 ~ Collections cutanées aiguës : vrai ou faux ?
 + S. aureus est le germe principal ⇄ E. coli est le germe principal
 + Un panaris avant collection se traite par bains antiseptiques ⇄ Un panaris avant collection se traite par incision
+~ Abcès ou panaris collecté, bistouri ou antibiotique : vrai ou faux ?
 
 @ r61-avc2-penombre
 = Physiopathologie de l’ischémie cérébrale : vrai ou faux ? ⇒ Cœur nécrotique entouré d’une pénombre récupérable
@@ -23935,6 +24005,7 @@ x Une syncope à l’effort en est la forme habituelle ⇄ Une syncope à l’ef
 ~ Cancer du sang de l’enfant : vrai ou faux ?
 ~ LAL, LAM et enfance : vrai ou faux ?
 + La trisomie 21 en augmente le risque ⇄ La trisomie 21 en diminue le risque
+~ Enfant pâle avec ecchymoses et blastes circulants : vrai ou faux ?
 
 @ r61-tf-w2-man1
 = Fracture de la mandibule : vrai ou faux ? ⇒ Vrai/Faux
@@ -23956,24 +24027,28 @@ x Une fracture ouverte en bouche se passe d’antibiotique ⇄ Une fracture ouve
 ~ Un syndrome myélodysplasique : que sais-tu ?
 ~ Myélodysplasie du sujet âgé : vrai ou faux ?
 + Une anémie le révèle souvent ⇄ Une hyperlymphocytose le révèle souvent
+~ Un syndrome myélodysplasique découvert à 75 ans : vrai ou faux ?
 
 @ lot-318-04
 = Vrai ou faux sur l’hémogramme d’une LLC ? ⇒ Hyperlymphocytose de petits lymphocytes
 ~ Prise de sang d’une leucémie lymphoïde chronique : vrai ou faux ?
 ~ Hyperlymphocytose du sujet âgé, que montre le sang ? Vrai ou faux ?
 + Le score de Matutes repose sur l’immunophénotypage ⇄ Le score de Matutes repose sur le caryotype
+~ Hyperlymphocytose chronique, ce que montre le frottis : vrai ou faux ?
 
 @ lot-321-04
 = Vrai ou faux sur la déclaration d’un effet indésirable ? ⇒ Déclaration au CRPV ou sur le portail national
 ~ Signaler une réaction à un médicament : vrai ou faux ?
 ~ Pharmacovigilance, qui déclare et quoi ? Vrai ou faux ?
 + Un patient peut déclarer lui-même ⇄ La déclaration est réservée aux médecins hospitaliers
+~ Le signalement d’un effet indésirable : vrai ou faux ?
 
 @ r61-mgn-prevention
 = Vrai ou faux sur la prévention de la mort inattendue du nourrisson ? ⇒ Couchage sur le dos
 ~ Faire dormir un bébé sans risque : vrai ou faux ?
 ~ Conseils de couchage du nourrisson : vrai ou faux ?
 + Un tabagisme parental augmente le risque ⇄ Un oreiller diminue le risque
+~ Prévenir la mort inattendue du nourrisson, le couchage : vrai ou faux ?
 
 @ r61-coma-j3-hypo1
 = Hypoglycémie : vrai ou faux ? ⇒ Vrai/Faux
@@ -23981,12 +24056,14 @@ x Une fracture ouverte en bouche se passe d’antibiotique ⇄ Une fracture ouve
 ~ Sucre sanguin trop bas : vrai ou faux ?
 + Glucose IV ou glucagon si inconscient ⇄ Insuline rapide si inconscient
 + Un déficit focal peut la révéler ⇄ Un déficit focal écarte ce diagnostic
+~ Glycémie capillaire à 0,40 g/L : vrai ou faux ?
 
 @ lot-325-08
 = Pharmacovigilance : vrai ou faux ? ⇒ Surveillance des effets indésirables après AMM, CRPV, ANSM, EMA
 ~ La pharmacovigilance après l’AMM : vrai ou faux ?
 ~ Pharmacovigilance et CRPV : vrai ou faux ?
 + L’ANSM pilote le système national ⇄ La HAS pilote le système national
+~ La pharmacovigilance au quotidien : vrai ou faux ?
 
 @ r61-iatr-w2-dec1
 = Déclaration d’un effet indésirable : vrai ou faux ? ⇒ Vrai/Faux
@@ -24127,54 +24204,63 @@ x Une réduction relative suffit à juger ⇄ La réduction absolue complète la
 ~ Convulsion et taches ne s’effaçant pas à la pression : que faire tout de suite ?
 ~ Fièvre, convulsion, purpura qui s’étend : quelle urgence ?
 - Hémogramme en ville / EEG en urgence / Valproate IV
+~ Convulsion fébrile et taches violacées extensives chez l’enfant : que faire avant toute imagerie ?
 
 @ edn-332-01-v58
 = Définition de l’état de choc ? ⇒ Défaillance circulatoire avec hypoxie
 ~ Que veut dire « choc » en réanimation ?
 ~ Organes mal perfusés et lactates hauts : quelle définition ?
 - Infection avec fièvre et frissons / Hypotension orthostatique passagère / Bradycardie avec malaise
+~ Marbrures, oligurie, lactate à 5 mmol/L : quelle définition donner à cet état ?
 
 @ r61-tcut-photo-melanome
 = Photo : lésion pigmentée asymétrique, bords irréguliers, plusieurs couleurs, 9 mm. Conduite ? ⇒ Exérèse complète
 ~ Critères ABCDE positifs sur un nævus : que faire ?
 ~ Tache noire irrégulière qui change : quelle conduite ?
 - Laser dépigmentant / Dermocorticoïde pendant 1 mois / Photographie et contrôle à 1 an
+~ Lésion noire de 9 mm, polychrome, aux bords encochés : quel geste diagnostique ?
 
 @ r61-choc-anaphylaxie
 = Posologie d’adrénaline intramusculaire dans l’anaphylaxie de l’adulte ? ⇒ 0,01 mg/kg, maximum 0,5 mg
 ~ Choc allergique de l’adulte : quelle dose injecter dans la cuisse ?
 ~ Adrénaline IM : quelle dose par kilo et quel plafond ?
 - 0,001 mg/kg, maximum 0,05 mg / 0,05 mg/kg, maximum 3 mg / 0,1 mg par voie sous-cutanée
+~ Piqûre de guêpe, collapsus chez un adulte : quelle dose d’adrénaline dans la cuisse ?
 
 @ edn-301-04-v58
 = Définition d’une polypose colique ? ⇒ Plus de 10 polypes coliques
 ~ Combien de polypes pour parler de polypose ?
 ~ Côlon tapissé d’adénomes : à partir de quel seuil parle-t-on de polypose ?
 - Plus de 3 polypes coliques / Deux polypes chez un apparenté / Un polype festonné du rectum
+~ Onzième adénome découvert chez un même patient : quel diagnostic, et quel seuil ?
 
 @ r61-ccr-w2-pol1
 = Polype digestif : définition ? ⇒ Saillie de la muqueuse dans la lumière
 ~ Qu’est-ce qu’un polype du côlon ?
 ~ Relief vu en coloscopie : quelle définition du polype ?
 - Hernie de la muqueuse à travers la paroi / Dilatation veineuse sous-muqueuse / Rétrécissement fibreux de la lumière
+~ Excroissance découverte pendant une coloscopie : comment définir un polype ?
 
 @ lot-349-03
 = Bactérie la plus souvent responsable des abcès et panaris ? ⇒ Staphylococcus aureus
 ~ Pus d’un doigt ou d’un furoncle : quel germe attendre ?
 ~ Collection cutanée purulente : quelle bactérie en premier ?
 - Pasteurella multocida / Enterococcus faecalis / Streptococcus pneumoniae
+~ Panaris à opérer : quelle bactérie prévoit-on à la culture ?
 
 @ edn-347-01-v58
 = Comment définit-on la rétention aiguë d’urine ? ⇒ Impossibilité d’uriner, vessie pleine
 ~ Globe vésical douloureux : quelle définition ?
 ~ Quand parle-t-on de RAU ?
 - Fuite d’urine à l’effort / Brûlures à chaque miction / Miction plus de 8 fois par jour
+~ Douleur hypogastrique, matité convexe, aucune miction : comment définir ce tableau ?
 
 @ r61-rau-w2-trt1
 = Rétention aiguë d’urine : geste urgent ? ⇒ Drainage vésical
 ~ Globe vésical très douloureux : que faire ?
 ~ Homme qui n’urine plus, vessie tendue : quel geste soulage ?
 - Alphabloquant seul et retour à domicile / Ponction lombaire / Dialyse
+~ Globe douloureux aux urgences : que faire avant tout bilan étiologique ?
 
 @ lot-341-09
 = Pourquoi l’hémorragie méningée est-elle une urgence vitale ? ⇒ Resaignement surtout dans les premières 24 heures ; Hydrocéphalie aiguë ; Mortalité élevée ; Transfert en centre neurochirurgical
@@ -25576,24 +25662,28 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Sang dans les selles et carence en fer à 62 ans : que demander ?
 ~ Quel examen devant une anémie ferriprive avec saignement rectal après 60 ans ?
 - Coloscanner à l’eau / Rectoscopie seule / Coproculture
+~ Ferritine basse et sang dans les selles à 62 ans : quel examen ?
 
 @ r61-lam-w2-cat1
 = Leucémies aiguës : base des deux grandes catégories ? ⇒ Lignée myéloïde ou lymphoïde
 ~ Sur quoi repose la séparation LAM ou LAL ?
 ~ Qu’est-ce qui distingue les deux familles de leucémies aiguës ?
 - Présence d’adénopathies / Taux d’hémoglobine / Rapidité d’installation
+~ Vingt pour cent de blastes dans la moelle : quelle question sépare LAM et LAL ?
 
 @ lot-323-14
 = Quel est l’objectif principal de la randomisation ? ⇒ Rendre les groupes comparables
 ~ Pourquoi tire-t-on au sort les patients d’un essai ?
 ~ Tirage au sort dans un essai : dans quel but ?
 - Réduire le nombre de sujets / Éviter les perdus de vue / Accélérer les inclusions
+~ Répartir les patients par le hasard : que cherche-t-on avant tout ?
 
 @ r61-mb-b3-frac1
 = Suspicion de fracture d’un membre : règle de l’imagerie ? ⇒ Deux incidences orthogonales
 ~ Membre peut-être cassé : combien de clichés, et comment orientés ?
 ~ Radiographier un os long : quelle règle respecter ?
 - Une incidence oblique / Deux clichés du côté sain / Scanner sans radiographie
+~ Douleur du tibia après un choc : combien de clichés, sous quels angles ?
 
 @ lot-336-03
 = Yeux ouverts à la douleur, sons incompréhensibles, retrait à la douleur : score ? ⇒ 8
