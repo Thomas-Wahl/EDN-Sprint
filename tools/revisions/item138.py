@@ -314,3 +314,10 @@ C(Carte("v71-138-04", "138-02", "medicaments", "Lithium et entorse", "unique", 5
     "Classe",
     "Déshydratation et diurétiques ont le même effet.",
     ("CNUP · Référentiel de psychiatrie, douleur et troubles psychiatriques", "https://www.asso-aesp.fr"), saisie=unique("+AINS", "Opioïdes", "Paracétamol", "Triptans")))
+C(Carte("v71-138-05", "138-02", "complications", "Une plainte étrange", "unique", 3,
+    "Douleur décrite de façon délirante : quelle erreur le médecin risque-t-il ?",
+    ["Méconnaître une cause organique"],
+    ["Seuil douloureux élevé", "Mortalité somatique accrue"],
+    "Erreur",
+    "La schizophrénie réduit l’expression de la douleur.",
+    ("CNUP · Référentiel de psychiatrie, douleur et troubles psychiatriques", "https://www.asso-aesp.fr"), saisie=unique("+Méconnaître une cause organique", "Prescrire trop d’imagerie", "Doser trop l’antalgique", "Oublier la famille")))

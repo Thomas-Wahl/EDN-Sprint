@@ -1162,3 +1162,10 @@ C(Carte("v71-023-16", "023-06", "sante-publique", "Sept rendez-vous", "unique", 
     "Nombre",
     "S’y ajoutent un entretien précoce et trois échographies conseillées.",
     ("Assurance maladie · Grossesse et maternité", "https://www.ameli.fr"), saisie=unique("+7", "3", "5", "10")))
+C(Carte("v71-023-17", "023-10", "etiologies", "L’utérus trop petit", "unique", 2,
+    "Hauteur utérine sous la courbe : quelle anomalie fœtale vérifier à l’échographie ?",
+    ["Retard de croissance"],
+    ["Doppler ombilical", "Erreur de terme à exclure"],
+    "Anomalie",
+    "Une erreur de terme donne le même tableau.",
+    ("HAS 2016 · Suivi et orientation des femmes enceintes selon les situations à risque", "https://www.has-sante.fr"), saisie=unique("+Retard de croissance", "Macrosomie", "Hydramnios", "Placenta accreta")))

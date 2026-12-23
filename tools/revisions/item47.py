@@ -1519,3 +1519,17 @@ C(Carte("v71-047-03", "047-32", "sante-publique", "Papier des 24 mois", "unique"
     "Destinataire",
     "Ces certificats servent aux statistiques et repèrent les enfants à aider.",
     ("Assurance maladie · Les 20 examens obligatoires de l’enfant", "https://www.ameli.fr"), saisie=unique("+Médecin de PMI", "Maire", "Procureur", "Employeur des parents")))
+C(Carte("v71-047-04", "047-21", "sante-publique", "Dix hanches instables", "unique", 2,
+    "Dysplasie de hanche : quels nouveau-nés sont les plus touchés ?",
+    ["Filles"],
+    ["Siège", "Antécédents familiaux"],
+    "Nouveau-nés",
+    "La laxité hormonale est l’une des explications avancées.",
+    ("SOFOP · Société française d’orthopédie pédiatrique", "https://www.sofop.org"), saisie=unique("+Filles", "Garçons", "Prématurés", "Enfants de petit poids")))
+C(Carte("v71-047-05", "047-21", "complications", "Vingt ans après", "unique", 3,
+    "Dysplasie résiduelle de l’acétabulum : quelle conséquence chez l’adulte jeune ?",
+    ["Coxarthrose précoce"],
+    ["Couverture insuffisante de la tête fémorale", "Boiterie"],
+    "Conséquence",
+    "Une chirurgie correctrice peut la retarder.",
+    ("SOFOP · Société française d’orthopédie pédiatrique", "https://www.sofop.org"), saisie=unique("+Coxarthrose précoce", "Algodystrophie", "Ostéoporose transitoire", "Scoliose dorsale évolutive")))

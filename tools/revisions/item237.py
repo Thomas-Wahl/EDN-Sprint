@@ -754,3 +754,17 @@ C(Carte("v71-237-11", "237-05", "biologie", "Un ion à regarder", "unique", 3,
     "Résultat",
     "On vise plus de 4 mmol/L chez le cardiaque.",
     ("Collège national des enseignants de cardiologie (CNEC) · Référentiel de cardiologie, item 237", "https://www.sfcardio.fr"), saisie=unique("+Hypokaliémie", "Hypernatrémie", "Hypercalcémie", "Hyperchlorémie")))
+C(Carte("v71-237-12", "237-03", "imagerie", "Le cœur bat juste", "unique", 3,
+    "Symptômes présents et tracé sinusal normal au même instant : que conclure ?",
+    ["Origine rythmique écartée"],
+    ["Corrélation symptôme-tracé", "Anxiété possible"],
+    "Conclusion",
+    "C’est la corrélation qui compte, pas la durée du tracé.",
+    ("Collège national des enseignants de cardiologie (CNEC) · Référentiel de cardiologie, item 237", "https://www.sfcardio.fr"), saisie=unique("+Origine rythmique écartée", "Trouble paroxystique confirmé", "Ischémie coronaire probable", "Enregistrement à refaire sous effort")))
+C(Carte("v71-237-13", "237-03", "imagerie", "Deux fois par an", "unique", 4,
+    "Symptômes deux fois par an, Holter muet : quel enregistreur choisir ?",
+    ["Moniteur d’événements ou implantable"],
+    ["Corrélation avec le tracé", "Durée de plusieurs mois"],
+    "Enregistreur",
+    "Plus l’épisode est rare, plus l’enregistrement doit durer.",
+    ("Collège national des enseignants de cardiologie (CNEC) · Référentiel de cardiologie, item 237", "https://www.sfcardio.fr"), saisie=unique("+Moniteur d’événements ou implantable", "Épreuve d’effort maximale", "ECG de repos répété chaque mois", "Mesure ambulatoire de la pression")))

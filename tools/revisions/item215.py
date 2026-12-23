@@ -1019,3 +1019,38 @@ C(Carte("v71-215-32", "215-03", "etiologies", "Après le cathéter", "unique", 4
     "Cause",
     "On arrête les anticoagulants si possible.",
     ("Collège français des enseignants d’hématologie · Référentiel, item 215", "https://doi.org/10.1016/B978-2-294-77587-5"), saisie=unique("+Emboles de cholestérol", "Allergie à l’iode", "Thrombose veineuse profonde", "Endocardite à streptocoque")))
+C(Carte("v71-215-33", "215-05", "prises-en-charge", "Tout regarder", "unique", 2,
+    "Fièvre de l’enfant : comment ne pas manquer une pétéchie ?",
+    ["Déshabillage complet"],
+    ["Plis, conjonctives, sièges", "Vitropression"],
+    "Geste",
+    "On entoure les lésions pour suivre leur extension.",
+    ("Collège français des enseignants d’hématologie · Référentiel, item 215", "https://doi.org/10.1016/B978-2-294-77587-5"), saisie=unique("+Déshabillage complet", "Lampe de Wood", "Bilan sanguin seul", "Photographie du visage")))
+C(Carte("v71-215-34", "215-05", "imagerie", "Voir un saignement caché", "unique", 4,
+    "Plaquettes à 5 G/L : quel examen non sanguin cherche une hémorragie rétinienne ?",
+    ["Fond d’œil"],
+    ["Risque d’hémorragie cérébrale", "Bulles buccales"],
+    "Examen",
+    "Une hémorragie rétinienne annonce un risque cérébral.",
+    ("Collège français des enseignants d’hématologie · Référentiel, item 215", "https://doi.org/10.1016/B978-2-294-77587-5"), saisie=unique("+Fond d’œil", "Champ visuel", "Tonométrie", "Échographie cardiaque")))
+C(Carte("v71-215-35", "215-05", "prises-en-charge", "Relire les ordonnances", "unique", 4,
+    "Thrombopénie médicamenteuse : sur quelle période interroger le patient ?",
+    ["3 dernières semaines"],
+    ["Quinine, sulfamides, héparine", "Délai de 5 à 10 jours"],
+    "Période",
+    "L’automédication et le tonic à la quinine comptent aussi.",
+    ("Collège français des enseignants d’hématologie · Référentiel, item 215", "https://doi.org/10.1016/B978-2-294-77587-5"), saisie=unique("+3 dernières semaines", "3 dernières années", "24 dernières heures", "6 derniers mois au moins")))
+C(Carte("v71-215-36", "215-05", "signes", "Une main sous les côtes", "unique", 2,
+    "Pétéchies : quel signe palpé oriente vers hémopathie ou hypersplénisme ?",
+    ["Splénomégalie"],
+    ["Adénopathies associées", "Bord antérieur crénelé"],
+    "Signe",
+    "Dans le PTI, elle est absente.",
+    ("Collège français des enseignants d’hématologie · Référentiel, item 215", "https://doi.org/10.1016/B978-2-294-77587-5"), saisie=unique("+Splénomégalie", "Défense de l’hypochondre", "Globe vésical", "Contact lombaire")))
+C(Carte("v71-215-37", "215-05", "signes", "Trois millimètres", "unique", 3,
+    "Quel aspect d’une lésion fait parler de purpura fulminans ?",
+    ["Nécrotique ou ecchymotique ≥ 3 mm"],
+    ["Fièvre", "Ceftriaxone sans délai"],
+    "Critère",
+    "Ce critère suffit pour injecter l’antibiotique.",
+    ("Collège français des enseignants d’hématologie · Référentiel, item 215", "https://doi.org/10.1016/B978-2-294-77587-5"), saisie=unique("+Nécrotique ou ecchymotique ≥ 3 mm", "Punctiforme, isolé de la paupière", "Rosé, effaçable à la pression", "Papuleux, prurigineux et mobile")))

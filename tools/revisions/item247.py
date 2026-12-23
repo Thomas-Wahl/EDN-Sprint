@@ -2441,3 +2441,24 @@ C(Carte("v71-247-23", "247-21", "prises-en-charge", "Aiguille du stylo", "unique
     "Nombre",
     "Réutiliser favorise douleurs et lipodystrophies.",
     ("SFD · Référentiel et prises de position", "https://www.sfdiabete.org"), saisie=unique("+Une seule", "Deux ou trois", "Une semaine entière", "Jusqu’à la douleur")))
+C(Carte("v71-247-24", "247-23", "seuils", "Deux chiffres pour le diabétique", "unique", 2,
+    "Diabète et tension : quel objectif en automesure et au cabinet, si bien toléré ?",
+    ["< 130/80 mmHg"],
+    ["Néphropathie prévenue", "Bloqueur du SRA"],
+    "Objectif",
+    "Chez le sujet âgé fragile, on accepte plus.",
+    ("HAS · Parcours de soins du diabète de type 2 (2025)", "https://www.has-sante.fr/upload/docs/application/pdf/2025-07/parcours_de_soins_du_patient_adulte_vivant_avec_un_diabete_de_type_2_-_guide_2025-07-15_16-42-8_797.pdf"), saisie=unique("+< 130/80 mmHg", "< 150/95 mmHg", "< 110/60 mmHg", "< 145/90 mmHg")))
+C(Carte("v71-247-25", "247-23", "complications", "Un foie gras qui tourne mal", "unique", 3,
+    "Stéatohépatite du diabétique : quelle tumeur primitive craindre ?",
+    ["Carcinome hépatocellulaire"],
+    ["Cirrhose ou fibrose avancée", "Échographie semestrielle"],
+    "Tumeur",
+    "Elle peut survenir avant le stade de cirrhose.",
+    ("HAS · Parcours de soins du diabète de type 2 (2025)", "https://www.has-sante.fr/upload/docs/application/pdf/2025-07/parcours_de_soins_du_patient_adulte_vivant_avec_un_diabete_de_type_2_-_guide_2025-07-15_16-42-8_797.pdf"), saisie=unique("+Carcinome hépatocellulaire", "Angiome géant", "Lymphome splénique", "Cholangiocarcinome du hile")))
+C(Carte("v71-247-26", "247-23", "scores", "Quatre données, un score", "unique", 4,
+    "Quel score combine âge, ASAT, ALAT et plaquettes ?",
+    ["FIB-4"],
+    ["Seuil à 1,3", "Élastographie ensuite"],
+    "Score",
+    "Au-delà de 1,3, on demande une élastographie.",
+    ("HAS · Parcours de soins du diabète de type 2 (2025)", "https://www.has-sante.fr/upload/docs/application/pdf/2025-07/parcours_de_soins_du_patient_adulte_vivant_avec_un_diabete_de_type_2_-_guide_2025-07-15_16-42-8_797.pdf"), saisie=unique("+FIB-4", "MELD", "CHA2DS2-VASc", "SCORE2-Diabetes")))

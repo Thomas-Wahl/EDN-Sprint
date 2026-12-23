@@ -690,3 +690,10 @@ C(Carte("v71-166-01", "166-04", "signes", "Infection de l’aîné", "unique", 3
     "Signe",
     "La grippe peut se présenter ainsi, sans toux ni courbatures.",
     ("CMIT · ECN.Pilly, item 166 Grippe", "https://www.infectiologie.com"), saisie=unique("+Confusion", "Aphasie", "Convulsion", "Paralysie faciale")))
+C(Carte("v71-166-02", "166-07", "seuils", "Fièvre après l’été", "unique", 3,
+    "Syndrome rétroviral aigu : combien de temps après la contamination ?",
+    ["2 à 6 semaines"],
+    ["Fièvre, éruption, angine", "Ag p24"],
+    "Délai",
+    "L’antigène p24 est déjà détectable.",
+    ("CMIT · ECN.Pilly, item 166 Grippe", "https://www.infectiologie.com"), saisie=unique("+2 à 6 semaines", "2 à 6 mois", "2 à 6 jours", "2 à 6 ans")))

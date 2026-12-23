@@ -686,3 +686,17 @@ C(Carte("v71-307-12", "307-01", "etiologies", "Près du genou, en pleine croissa
     "Tumeur",
     "Le sarcome d’Ewing touche plutôt la diaphyse.",
     ("Collège français des enseignants en rhumatologie (COFER) · Item 307, tumeurs osseuses", "https://www.rhumatologie.asso.fr"), saisie=unique("+Ostéosarcome", "Chondrosarcome", "Myélome", "Fibrosarcome")))
+C(Carte("v71-307-13", "307-04", "imagerie", "Avant l’IRM", "unique", 2,
+    "Douleur osseuse nocturne d’un adolescent : quelle imagerie d’abord ?",
+    ["Radiographie standard"],
+    ["Face et profil", "Ostéolyse ou condensation"],
+    "Imagerie",
+    "L’IRM précise ensuite l’extension locale.",
+    ("ESMO-EURACAN-GENTURIS-ERN PaedCan · Bone sarcomas guidelines. Ann Oncol 2021;32:1520-36", "https://doi.org/10.1016/j.annonc.2021.08.1995"), saisie=unique("+Radiographie standard", "Scintigraphie au technétium", "TEP au FDG", "Échographie du genou")))
+C(Carte("v71-307-14", "307-04", "prises-en-charge", "Une cicatrice à emporter", "unique", 4,
+    "Qui choisit le trajet du prélèvement d’une tumeur maligne de l’os ?",
+    ["L’équipe qui opérera"],
+    ["Trajet de biopsie réséqué", "Centre expert"],
+    "Opérateur",
+    "Une voie d’abord mal placée peut coûter le membre.",
+    ("ESMO-EURACAN-GENTURIS-ERN PaedCan · Bone sarcomas guidelines. Ann Oncol 2021;32:1520-36", "https://doi.org/10.1016/j.annonc.2021.08.1995"), saisie=unique("+L’équipe qui opérera", "Le radiologue de ville", "Le médecin traitant", "Le service d’urgence le plus proche")))

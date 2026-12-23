@@ -911,3 +911,17 @@ C(Carte("v71-168-11", "168-16", "medicaments", "Rétine qui meurt", "unique", 6,
     "Voie",
     "Des injections dans le vitré s’y ajoutent souvent.",
     ("Société française d’ophtalmologie · Kératites herpétiques et zona ophtalmique", "https://www.sfo-online.fr"), saisie=unique("+Intraveineuse", "Collyre", "Inhalée", "Cutanée")))
+C(Carte("v71-168-12", "168-16", "medicaments", "Corticoïde, jamais seul", "unique", 4,
+    "Kératite à HSV avec atteinte profonde : à quelle condition un corticoïde local ?",
+    ["Sous couvert antiviral"],
+    ["Avis ophtalmologique", "Épithélium cicatrisé"],
+    "Condition",
+    "Prescrit seul, il aggrave une ulcération dendritique.",
+    ("Société française d’ophtalmologie · Kératites herpétiques et zona ophtalmique", "https://www.sfo-online.fr"), saisie=unique("+Sous couvert antiviral", "Après un antibiotique local", "Avec un anesthésique", "Une fois la cornée ulcérée")))
+C(Carte("v71-168-13", "168-16", "signes", "Le coton ne le gêne pas", "unique", 4,
+    "Que teste-t-on avec une mèche de coton sur un œil herpétique ?",
+    ["Sensibilité"],
+    ["Hypoesthésie", "Ulcère neurotrophique"],
+    "Fonction",
+    "Une cornée insensible cicatrise mal.",
+    ("Société française d’ophtalmologie · Kératites herpétiques et zona ophtalmique", "https://www.sfo-online.fr"), saisie=unique("+Sensibilité", "Transparence", "Pression", "Sécrétion lacrymale")))

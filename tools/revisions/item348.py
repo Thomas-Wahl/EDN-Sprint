@@ -1685,3 +1685,17 @@ C(Carte("v71-348-32", "348-15", "medicaments", "Produit d’IRM", "unique", 5,
     "Produit",
     "Depuis l’abandon de ces agents, la maladie a presque disparu.",
     ("KDIGO · Acute Kidney Injury (2012)", "https://kdigo.org/guidelines/acute-kidney-injury/"), saisie=unique("+Gadolinium linéaire", "Gadolinium macrocyclique", "Air", "Sérum salé")))
+C(Carte("v71-348-33", "348-16", "medicaments", "Rein unique bloqué", "unique", 3,
+    "Fièvre et calcul enclavé : quel geste avant de retirer la pierre ?",
+    ["Dérivation des urines"],
+    ["Sonde JJ ou néphrostomie", "Antibiothérapie"],
+    "Geste",
+    "La pierre est traitée à distance.",
+    ("Collège universitaire des enseignants de néphrologie", "https://cuen.fr"), saisie=unique("+Dérivation des urines", "Lithotritie en urgence", "Néphrectomie d’hémostase", "Hyperhydratation intraveineuse")))
+C(Carte("v71-348-34", "348-16", "complications", "Dix litres en un jour", "unique", 3,
+    "Diurèse massive après sondage d’une rétention : que craindre ?",
+    ["Déshydratation et troubles ioniques"],
+    ["Compensation intraveineuse", "Ionogramme répété"],
+    "Risque",
+    "On compense la diurèse par du sérum salé.",
+    ("Collège universitaire des enseignants de néphrologie", "https://cuen.fr"), saisie=unique("+Déshydratation et troubles ioniques", "Œdème pulmonaire et hypertension", "Embolie et thrombose", "Infection et abcès rénal")))

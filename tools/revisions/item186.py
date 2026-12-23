@@ -873,3 +873,17 @@ C(Carte("v71-186-12", "186-19", "biologie", "Peau trop malade", "unique", 5,
     "Test",
     "Elles se choisissent d’après l’interrogatoire.",
     ("Collège des enseignants d’allergologie (CEA/SFA) · Référentiel, item 186", "https://www.lefrancaisdesallergies.fr"), saisie=unique("+IgE spécifiques", "IgE totales", "Patch-tests du dos", "Biopsie de peau")))
+C(Carte("v71-186-13", "186-19", "biologie", "Allergique ou pas ?", "unique", 3,
+    "À quoi sert un Phadiatop ?",
+    ["Dépister une sensibilisation"],
+    ["Réponse positive ou négative", "Pas de liste d’allergènes"],
+    "Usage",
+    "Un test positif ne prouve pas la maladie allergique.",
+    ("Collège des enseignants d’allergologie (CEA/SFA) · Référentiel, item 186", "https://www.lefrancaisdesallergies.fr"), saisie=unique("+Dépister une sensibilisation", "Mesurer la gravité d’un asthme", "Prédire le risque d’anaphylaxie", "Choisir la dose d’antihistaminique")))
+C(Carte("v71-186-14", "186-19", "biologie", "Un test qui rassure", "unique", 4,
+    "Phadiatop négatif chez l’enfant siffleur : quel terrain devient improbable ?",
+    ["Atopie"],
+    ["IgE spécifiques absentes", "Bonne valeur prédictive négative"],
+    "Terrain",
+    "Un asthme non allergique reste possible.",
+    ("Collège des enseignants d’allergologie (CEA/SFA) · Référentiel, item 186", "https://www.lefrancaisdesallergies.fr"), saisie=unique("+Atopie", "Asthme viral", "Mucoviscidose", "Reflux gastro-œsophagien")))

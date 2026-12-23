@@ -1067,3 +1067,17 @@ C(Carte("v71-135-07", "135-02", "signes", "Pas de chiffre, une phrase", "unique"
     "Réponse",
     "Elle convient aux patients gênés par les chiffres.",
     ("Collège des enseignants de la douleur (CNEUD) · Référentiel", "https://www.sfetd-douleur.org"), saisie=unique("+Il choisit un mot", "Il déplace un curseur", "Il donne une note sur dix", "Il montre un visage dessiné")))
+C(Carte("v71-135-08", "135-06", "medicaments", "Une ordonnance qui expire", "unique", 4,
+    "Combien de temps une prescription de tramadol peut-elle couvrir au plus ?",
+    ["12 semaines"],
+    ["Risque de dépendance", "Ordonnance sécurisée"],
+    "Durée",
+    "Au-delà, une nouvelle ordonnance est nécessaire.",
+    ("ANSM · Médicaments antalgiques et sécurité", "https://ansm.sante.fr"), saisie=unique("+12 semaines", "28 jours", "7 jours", "12 mois, comme un traitement chronique")))
+C(Carte("v71-135-09", "135-06", "medicaments", "Une amygdale en moins", "unique", 4,
+    "Dans quelle situation la codéine est-elle proscrite chez l’adolescent ?",
+    ["Après amygdalectomie avant 18 ans"],
+    ["Métaboliseur ultrarapide CYP2D6", "Dépression respiratoire"],
+    "Situation",
+    "Des décès ont été décrits en cas d’apnées du sommeil.",
+    ("ANSM · Médicaments antalgiques et sécurité", "https://ansm.sante.fr"), saisie=unique("+Après amygdalectomie avant 18 ans", "Fracture du poignet", "Règles douloureuses", "Migraine avec aura avant 16 ans")))

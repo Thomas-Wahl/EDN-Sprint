@@ -507,3 +507,31 @@ C(Carte("v71-293-05", "293-03", "mecanismes", "Encre sur la pièce", "unique", 5
     "But",
     "L’encre atteinte par la tumeur signe une résection incomplète.",
     ("Collège français des pathologistes (CoPath) · Référentiel d’anatomie et cytologie pathologiques, item 293", "https://www.sfpathol.org"), saisie=unique("+Situer les marges d’exérèse", "Colorer les noyaux", "Désinfecter la pièce", "Dater le prélèvement")))
+C(Carte("v71-293-06", "293-01", "prises-en-charge", "Un bocal bien rempli", "unique", 3,
+    "Dans quelle quantité de formol plonge-t-on un prélèvement ?",
+    ["10 fois le volume du tissu"],
+    ["Bocal adapté", "Fixation homogène"],
+    "Quantité",
+    "Trop peu de fixateur laisse le centre se dégrader.",
+    ("Collège français des pathologistes (CoPath) · Référentiel d’anatomie et cytologie pathologiques, item 293", "https://www.sfpathol.org"), saisie=unique("+10 fois le volume du tissu", "2 fois le volume du tissu", "La moitié du volume du tissu", "100 fois le volume du tissu")))
+C(Carte("v71-293-07", "293-01", "seuils", "HER2 et patience", "unique", 4,
+    "Récepteurs hormonaux et HER2 : combien de temps laisser la biopsie dans le formol ?",
+    ["6 à 72 heures"],
+    ["Antigènes préservés", "Biologie moléculaire possible"],
+    "Durée",
+    "Une fixation trop longue dégrade les acides nucléiques.",
+    ("Collège français des pathologistes (CoPath) · Référentiel d’anatomie et cytologie pathologiques, item 293", "https://www.sfpathol.org"), saisie=unique("+6 à 72 heures", "1 à 2 heures", "5 à 7 jours", "10 à 15 jours selon la taille")))
+C(Carte("v71-293-08", "293-04", "biologie", "Rose magenta", "unique", 4,
+    "Réaction à l’acide périodique de Schiff : que colore-t-elle en rose ?",
+    ["Glycogène, champignons"],
+    ["Membranes basales", "Mucines neutres"],
+    "Cible",
+    "L’alcool-acido-résistance demande, elle, un Ziehl.",
+    ("Collège français des pathologistes (CoPath) · Référentiel d’anatomie et cytologie pathologiques, item 293", "https://www.sfpathol.org"), saisie=unique("+Glycogène, champignons", "Fer, cuivre", "Graisses neutres", "Amylose, calcium")))
+C(Carte("v71-293-09", "293-04", "biologie", "Du bleu dans le foie", "unique", 3,
+    "Surcharge hépatique : quelle coloration confirme l’hémosidérine ?",
+    ["Bleu de Perls"],
+    ["Hémochromatose", "Grains cytoplasmiques"],
+    "Coloration",
+    "Elle sert aussi à voir les sidéroblastes en couronne.",
+    ("Collège français des pathologistes (CoPath) · Référentiel d’anatomie et cytologie pathologiques, item 293", "https://www.sfpathol.org"), saisie=unique("+Bleu de Perls", "Rouge Congo", "Trichrome de Masson", "Bleu de toluidine")))

@@ -355,3 +355,17 @@ C(Carte("v71-180-06", "180-04", "mecanismes", "Deux fois plus loin", "unique", 3
     "Loi",
     "Temps, distance et écran : les trois moyens de protection.",
     ("Autorité de sûreté nucléaire et de radioprotection · Radioprotection des patients", "https://www.asnr.fr"), saisie=unique("+Inverse du carré", "Proportionnelle", "Logarithme", "Double exponentielle")))
+C(Carte("v71-180-07", "180-05", "sante-publique", "Écho ou IRM d’abord ?", "unique", 3,
+    "Radioprotection : comment appliquer la justification devant deux examens équivalents ?",
+    ["Privilégier une technique non irradiante"],
+    ["Échographie ou IRM", "Femme enceinte"],
+    "Consigne",
+    "Vient ensuite l’optimisation de la dose.",
+    ("Autorité de sûreté nucléaire et de radioprotection · Radioprotection des patients", "https://www.asnr.fr"), saisie=unique("+Privilégier une technique non irradiante", "Choisir le scanner le plus rapide", "Répéter à faible dose", "Alterner deux appareils")))
+C(Carte("v71-180-08", "180-05", "medicaments", "Une pastille contre un nuage", "unique", 3,
+    "Accident de centrale : quel médicament sature la thyroïde ?",
+    ["Iodure de potassium"],
+    ["Dans les heures avant ou après", "Enfants prioritaires"],
+    "Médicament",
+    "L’idéal est une prise une heure avant l’exposition.",
+    ("Autorité de sûreté nucléaire et de radioprotection · Radioprotection des patients", "https://www.asnr.fr"), saisie=unique("+Iodure de potassium", "Bleu de Prusse", "Lévothyroxine", "Carbonate de lithium")))

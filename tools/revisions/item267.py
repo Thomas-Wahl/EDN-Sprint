@@ -3091,3 +3091,38 @@ C(Carte("v71-267-54", "267-01", "signes", "Avant de piquer l’artère", "unique
     "Manœuvre",
     "Son utilité systématique est discutée.",
     ("MSD · Troubles acido-basiques", "https://www.msdmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/acid-base-disorders"), saisie=unique("+Test d’Allen", "Test de Phalen", "Signe de Tinel", "Manœuvre d’Adson")))
+C(Carte("v71-267-55", "267-20", "signes", "Une bosse de plus", "unique", 2,
+    "Kaliémie à 2,6 : quelle onde supplémentaire sur le tracé ?",
+    ["Onde U"],
+    ["V2 à V4", "QU long"],
+    "Onde",
+    "Elle se voit surtout de V2 à V4.",
+    ("MSD · Hypokaliémie", "https://www.msdmanuals.com/professional/nephrology/electrolyte-disorders/hypokalemia"), saisie=unique("+Onde U", "Onde delta", "Onde J d’Osborn", "Onde F en dents de scie")))
+C(Carte("v71-267-56", "267-20", "signes", "L’onde qui s’écrase", "unique", 2,
+    "Potassium bas : quel est le premier changement de la repolarisation ?",
+    ["Aplatissement"],
+    ["Onde T", "Avant l’onde U"],
+    "Changement",
+    "Une onde T pointue évoque l’inverse, l’hyperkaliémie.",
+    ("MSD · Hypokaliémie", "https://www.msdmanuals.com/professional/nephrology/electrolyte-disorders/hypokalemia"), saisie=unique("+Aplatissement", "Pointe symétrique", "Élargissement", "Bifidité en double bosse")))
+C(Carte("v71-267-57", "267-20", "medicaments", "Un vieux digitalique", "unique", 3,
+    "Diurétique de l’anse et cardiotonique : quel médicament devient dangereux ?",
+    ["Digoxine"],
+    ["Potassium bas", "Extrasystoles"],
+    "Médicament",
+    "On corrige le potassium avant tout.",
+    ("MSD · Hypokaliémie", "https://www.msdmanuals.com/professional/nephrology/electrolyte-disorders/hypokalemia"), saisie=unique("+Digoxine", "Amlodipine", "Aténolol", "Isosorbide")))
+C(Carte("v71-267-58", "267-20", "signes", "Un ST qui descend", "unique", 3,
+    "Manque de potassium : dans quel sens le segment ST se déplace-t-il ?",
+    ["Sous-décalage"],
+    ["Onde T plate", "Onde U"],
+    "Segment ST",
+    "Il peut faire croire à une ischémie.",
+    ("MSD · Hypokaliémie", "https://www.msdmanuals.com/professional/nephrology/electrolyte-disorders/hypokalemia"), saisie=unique("+Sous-décalage", "Sus-décalage convexe", "Sus-décalage concave diffus", "Déplacement nul")))
+C(Carte("v71-267-59", "267-20", "biologie", "Le compagnon du potassium", "unique", 3,
+    "Potassium qui ne remonte pas malgré les apports : quelle carence corriger ?",
+    ["Magnésium"],
+    ["Torsades de pointes", "Diurétiques, alcool"],
+    "Ion",
+    "Sa carence entretient la fuite rénale de potassium.",
+    ("MSD · Hypokaliémie", "https://www.msdmanuals.com/professional/nephrology/electrolyte-disorders/hypokalemia"), saisie=unique("+Magnésium", "Zinc", "Phosphore", "Fer")))

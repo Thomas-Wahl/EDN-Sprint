@@ -316,3 +316,17 @@ C(Carte("v71-229-11", "229-01", "medicaments", "Pointe coudée", "unique", 5,
     "Aiguille",
     "Une aiguille ordinaire ferait fuir la chambre.",
     ("SF2H · Prévention des infections liées aux cathéters périphériques vasculaires et sous-cutanés (2019)", "https://www.sf2h.net"), saisie=unique("+Aiguille de Huber", "Aiguille de Tuohy", "Aiguille de Menghini", "Aiguille de Quincke")))
+C(Carte("v71-229-12", "229-03", "prises-en-charge", "Quel flacon ?", "unique", 3,
+    "Avant de piquer une veine : quelle solution sur une peau propre ?",
+    ["Chlorhexidine alcoolique 2 %"],
+    ["Séchage spontané", "Peau saine"],
+    "Antiseptique",
+    "Elle réduit les infections mieux que la povidone alcoolique.",
+    ("SF2H · Prévention des infections liées aux cathéters périphériques vasculaires et sous-cutanés (2019)", "https://www.sf2h.net"), saisie=unique("+Chlorhexidine alcoolique 2 %", "Hexamidine aqueuse", "Éosine aqueuse", "Povidone iodée moussante non rincée")))
+C(Carte("v71-229-13", "229-03", "prises-en-charge", "Pas de date fixe", "unique", 4,
+    "Qu’est-ce qui décide du retrait d’une voie périphérique ?",
+    ["Signe local ou inutilité"],
+    ["Inspection quotidienne", "Pas de rythme fixe"],
+    "Motif",
+    "Le changement systématique ne réduit pas les infections.",
+    ("SF2H · Prévention des infections liées aux cathéters périphériques vasculaires et sous-cutanés (2019)", "https://www.sf2h.net"), saisie=unique("+Signe local ou inutilité", "Délai de 96 heures atteint", "Changement d’équipe", "Nouvelle prescription d’antibiotiques")))

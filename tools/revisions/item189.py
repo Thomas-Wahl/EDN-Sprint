@@ -494,3 +494,17 @@ C(Carte("v71-189-05", "189-05", "germes", "Lymphome après greffe", "unique", 6,
     "Virus",
     "La réduction de l’immunosuppression est la première mesure, complétée par le rituximab.",
     ("CMIT · E. Pilly, Infections chez l’immunodéprimé", "https://www.infectiologie.com"), saisie=unique("+Virus d’Epstein-Barr", "Virus de l’hépatite A", "Virus varicelle-zona", "Parvovirus B19")))
+C(Carte("v71-189-06", "189-03", "biologie", "CH50 effondré", "unique", 4,
+    "CH50 effondré : quel déficit chez un jeune aux méningococcies répétées ?",
+    ["Déficit en complément"],
+    ["C5 à C9", "Vaccination ACWY et B"],
+    "Déficit",
+    "La voie terminale forme le complexe d’attaque membranaire.",
+    ("CEREDIH · Centre de référence des déficits immunitaires héréditaires, signes d’alerte et PNDS déficit immunitaire commun variable", "https://www.ceredih.fr"), saisie=unique("+Déficit en complément", "Déficit en IgA", "Déficit en G6PD", "Déficit en NADPH oxydase")))
+C(Carte("v71-189-07", "189-03", "maladies", "Des bactéries à capsule", "unique", 4,
+    "Bronchectasies et otites sans fin : quel maillon des défenses fait défaut ?",
+    ["Déficit de l’immunité humorale"],
+    ["Hypogammaglobulinémie", "DICV"],
+    "Déficit",
+    "Le DICV en est la forme la plus fréquente de l’adulte.",
+    ("CEREDIH · Centre de référence des déficits immunitaires héréditaires, signes d’alerte et PNDS déficit immunitaire commun variable", "https://www.ceredih.fr"), saisie=unique("+Déficit de l’immunité humorale", "Déficit cellulaire T", "Déficit en intégrines", "Déficit de la phagocytose")))

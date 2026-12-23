@@ -1028,3 +1028,17 @@ C(Carte("v71-064-13", "064-13", "seuils", "Prise de sang du matin", "unique", 4,
     "Fourchette",
     "La forme à libération prolongée vise 0,8 à 1,2 mmol/L.",
     ("CANMAT-ISBD · Recommandations sur le trouble bipolaire, Bipolar Disord 2018", "https://doi.org/10.1111/bdi.12609"), saisie=unique("+0,5 à 0,8 mmol/L", "0,1 à 0,3 mmol/L", "1,2 à 1,5 mmol/L", "2 à 3 mmol/L")))
+C(Carte("v71-064-14", "064-10", "signes", "Après la naissance", "unique", 3,
+    "Épisode mélancolique délirant de l’accouchée : quel moment évoque un trouble bipolaire ?",
+    ["Post-partum"],
+    ["Risque de récidive élevé", "Psychose puerpérale"],
+    "Moment",
+    "Une psychose puerpérale évolue souvent vers une bipolarité.",
+    ("HAS · Troubles bipolaires : repérage et diagnostic en premier recours, 2014", "https://www.has-sante.fr"), saisie=unique("+Post-partum", "Ménopause", "Ovulation", "Premier trimestre de grossesse")))
+C(Carte("v71-064-15", "064-10", "seuils", "Trois rechutes", "unique", 3,
+    "EDC récurrents : quel nombre fait rechercher une hypomanie passée ?",
+    ["3"],
+    ["Âge de début avant 25 ans", "Réponse instable aux antidépresseurs"],
+    "Nombre",
+    "On interroge aussi l’entourage sur des phases d’excitation.",
+    ("HAS · Troubles bipolaires : repérage et diagnostic en premier recours, 2014", "https://www.has-sante.fr"), saisie=unique("+3", "1", "6", "10")))

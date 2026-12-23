@@ -709,3 +709,10 @@ C(Carte("v71-319-06", "319-03", "biologie", "BCL2 au mauvais endroit", "unique",
     "Anomalie",
     "Elle ne suffit pas à elle seule à créer le lymphome.",
     ("OMS · Classification des hémopathies lymphoïdes, 5e édition 2022", "https://doi.org/10.1038/s41375-022-01620-2"), saisie=unique("+t(14;18)", "t(8;14)", "t(9;22)", "t(11;14)")))
+C(Carte("v71-319-07", "319-04", "medicaments", "Guérir sans chimiothérapie", "unique", 3,
+    "Lymphome gastrique de la zone marginale, stade I : quelle première mesure ?",
+    ["Éradiquer Helicobacter pylori"],
+    ["Forme localisée", "Contrôle endoscopique ensuite"],
+    "Mesure",
+    "La réponse peut demander plusieurs mois.",
+    ("Collège français des enseignants d’hématologie · Référentiel, item 319", "https://www.sfh.hematologie.net"), saisie=unique("+Éradiquer Helicobacter pylori", "Opérer par gastrectomie totale", "Débuter une immunochimiothérapie", "Irradier la rate")))

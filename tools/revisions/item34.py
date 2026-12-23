@@ -509,3 +509,31 @@ C(Carte("v71-034-09", "034-05", "prises-en-charge", "Utérus à vider", "unique"
     "Geste",
     "C’est aussi le traitement d’un débris placentaire hémorragique.",
     ("CNGOF · RPC Hémorragies du post-partum (2014) et Prévention de la maladie thromboembolique veineuse en post-partum (2015)", "https://cngof.fr"), saisie=unique("+Aspiration endo-utérine", "Cerclage", "Hystérectomie", "Laparotomie")))
+C(Carte("v71-034-10", "034-06", "imagerie", "Un mollet après la maternité", "unique", 2,
+    "Accouchée depuis huit jours, mollet dur : quel examen confirme la thrombose ?",
+    ["Écho-Doppler veineux"],
+    ["Non irradiant", "Compatible avec l’allaitement"],
+    "Examen",
+    "Les D-dimères restent élevés après l’accouchement.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique, item 34 Suites de couches pathologiques", "https://cngof.fr"), saisie=unique("+Écho-Doppler veineux", "D-dimères seuls", "Phlébographie", "Scanner abdominal")))
+C(Carte("v71-034-11", "034-06", "imagerie", "Une fièvre qui résiste", "unique", 5,
+    "Thrombophlébite pelvienne suspectée en suites de couches : quelle imagerie ?",
+    ["Scanner injecté"],
+    ["Fosse iliaque droite", "Fièvre sous antibiotiques"],
+    "Imagerie",
+    "L’IRM est une alternative.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique, item 34 Suites de couches pathologiques", "https://cngof.fr"), saisie=unique("+Scanner injecté", "Radiographie du bassin", "Hystérosalpingographie", "Échographie vésicale")))
+C(Carte("v71-034-12", "034-06", "mecanismes", "Pourquoi la gauche ?", "unique", 4,
+    "Quel conflit anatomique favorise la phlébite gauche de la femme enceinte ?",
+    ["Veine iliaque comprimée"],
+    ["Croisement artériel", "Utérus gravide"],
+    "Conflit",
+    "Le croisement artériel droit explique l’asymétrie.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique, item 34 Suites de couches pathologiques", "https://cngof.fr"), saisie=unique("+Veine iliaque comprimée", "Artère fémorale thrombosée", "Veine rénale dilatée", "Nerf sciatique étiré")))
+C(Carte("v71-034-13", "034-06", "medicaments", "Elle allaite", "unique", 4,
+    "Phlébite et allaitement : quelle classe éviter ?",
+    ["Anticoagulant oral direct"],
+    ["Passage dans le lait", "Données insuffisantes"],
+    "Classe",
+    "HBPM et warfarine sont compatibles.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique, item 34 Suites de couches pathologiques", "https://cngof.fr"), saisie=unique("+Anticoagulant oral direct", "Héparine de bas poids moléculaire", "Warfarine", "Héparine non fractionnée")))

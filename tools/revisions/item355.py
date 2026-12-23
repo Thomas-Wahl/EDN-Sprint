@@ -1075,3 +1075,31 @@ C(Carte("v71-355-18", "355-13", "medicaments", "Le compte des jours sans aspirin
     "Délai",
     "Chercher et traiter Helicobacter pylori.",
     ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 355", "https://www.snfge.org/content/referentiel-cdu-hge"), saisie=unique("+Dans les 3 jours", "Après 15 jours", "Après 6 semaines", "Après 6 mois")))
+C(Carte("v71-355-19", "355-08", "etiologies", "Le foie fait saigner", "unique", 2,
+    "Hypertension portale : quelle lésion saigne le plus souvent ?",
+    ["Varices œsophagiennes"],
+    ["Cirrhose", "Hématémèse abondante"],
+    "Lésion",
+    "La ligature élastique les traite et prévient la récidive.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 355", "https://www.snfge.org/content/referentiel-cdu-hge"), saisie=unique("+Varices œsophagiennes", "Hémorroïdes internes", "Syndrome de Mallory-Weiss", "Ulcère gastroduodénal")))
+C(Carte("v71-355-20", "355-08", "etiologies", "Un jet sur muqueuse saine", "unique", 5,
+    "Quelle anomalie artérielle de l’estomac saigne sans vrai ulcère autour ?",
+    ["Lésion de Dieulafoy"],
+    ["Petite courbure haute", "Hémostase par clip"],
+    "Anomalie",
+    "Elle peut être invisible entre deux saignements.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 355", "https://www.snfge.org/content/referentiel-cdu-hge"), saisie=unique("+Lésion de Dieulafoy", "Syndrome de Mallory-Weiss", "Ulcère de Cameron", "Angiodysplasie du fundus")))
+C(Carte("v71-355-21", "355-08", "etiologies", "Forrest en tête", "unique", 2,
+    "AINS et aspirine : quelle lésion hémorragique favorisent-ils le plus ?",
+    ["Ulcère gastroduodénal"],
+    ["Méléna", "Helicobacter pylori"],
+    "Lésion",
+    "Les IPP réduisent la récidive hémorragique.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 355", "https://www.snfge.org/content/referentiel-cdu-hge"), saisie=unique("+Ulcère gastroduodénal", "Varices œsophagiennes", "Cancer du côlon", "Syndrome de Mallory-Weiss")))
+C(Carte("v71-355-22", "355-08", "complications", "Neuf jours après l’anse", "unique", 4,
+    "Saignement retardé après ablation d’un polype à l’anse : quel mécanisme ?",
+    ["Chute d’escarre"],
+    ["Délai de 5 à 15 jours", "Arrêt souvent spontané"],
+    "Mécanisme",
+    "Les gros polypes et les anticoagulants augmentent ce risque.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 355", "https://www.snfge.org/content/referentiel-cdu-hge"), saisie=unique("+Chute d’escarre", "Récidive du polype", "Perforation bouchée", "Coagulopathie de consommation")))

@@ -1336,3 +1336,17 @@ C(Carte("v71-224-18", "224-17", "complications", "Thiazidique et ISRS", "unique"
     "Trouble",
     "La chaleur et le régime sans sel l’aggravent.",
     ("ESC 2024 · Hypertension artérielle", "https://doi.org/10.1093/eurheartj/ehae178"), saisie=unique("+Hyponatrémie", "Hypernatrémie", "Hyperkaliémie", "Hypophosphorémie")))
+C(Carte("v71-224-19", "224-11", "maladies", "Des vaisseaux du rein étranglés", "unique", 4,
+    "Quelle urgence tensionnelle associe rétinopathie stade III et microangiopathie ?",
+    ["HTA maligne"],
+    ["Insuffisance rénale", "Polyurie"],
+    "Diagnostic",
+    "Le fond d’œil est l’examen clé.",
+    ("ESC 2024 · Hypertension artérielle", "https://doi.org/10.1093/eurheartj/ehae178"), saisie=unique("+HTA maligne", "HTA blouse blanche", "Phéochromocytome bénin", "Coarctation de l’aorte")))
+C(Carte("v71-224-20", "224-11", "maladies", "Quand l’organe souffre", "unique", 2,
+    "PA à 220/130 avec souffrance d’un organe : quel terme ?",
+    ["Urgence hypertensive"],
+    ["OAP, encéphalopathie, dissection", "Traitement IV"],
+    "Terme",
+    "Sans souffrance d’organe, un traitement oral suffit.",
+    ("ESC 2024 · Hypertension artérielle", "https://doi.org/10.1093/eurheartj/ehae178"), saisie=unique("+Urgence hypertensive", "HTA blouse blanche", "Poussée tensionnelle simple", "HTA résistante")))

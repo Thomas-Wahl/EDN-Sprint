@@ -718,3 +718,31 @@ C(Carte("v71-175-03", "175-16", "medicaments", "Anaérobies et parasites", "uniq
     "Antibiotique",
     "La giardiose y répond aussi, avec une seconde cure à quinze jours.",
     ("CMIT · E. Pilly, item 175 Voyage en pays tropical", "https://www.infectiologie.com"), saisie=unique("+Métronidazole", "Amoxicilline", "Doxycycline", "Fosfomycine")))
+C(Carte("v71-175-04", "175-08", "etiologies", "Banal, même après les tropiques", "unique", 3,
+    "Fièvre du voyageur, bilan tropical négatif : quelle origine reste probable ?",
+    ["Infection cosmopolite"],
+    ["Paludisme écarté", "Radiographie et ECBU"],
+    "Origine",
+    "Grippe, pneumonie et pyélonéphrite sont fréquentes au retour.",
+    ("CMIT · E. Pilly, item 175 Voyage en pays tropical", "https://www.infectiologie.com"), saisie=unique("+Infection cosmopolite", "Arbovirose tardive", "Parasitose intestinale", "Fièvre hémorragique virale")))
+C(Carte("v71-175-05", "175-08", "maladies", "Un foie à ne pas secouer", "unique", 3,
+    "Quelle maladie tropicale donne un abcès du foie couleur chocolat ?",
+    ["Amibiase hépatique"],
+    ["Douleur à l’ébranlement", "Sérologie positive"],
+    "Maladie",
+    "Le métronidazole en est le traitement de référence.",
+    ("CMIT · E. Pilly, item 175 Voyage en pays tropical", "https://www.infectiologie.com"), saisie=unique("+Amibiase hépatique", "Hydatidose compliquée", "Paludisme viscéral", "Bilharziose à Schistosoma mansoni")))
+C(Carte("v71-175-06", "175-08", "maladies", "Une croûte noire au mollet", "unique", 4,
+    "Escarre d’inoculation après une piqûre de tique en brousse : quelle maladie ?",
+    ["Rickettsiose africaine"],
+    ["Adénopathie satellite", "Doxycycline"],
+    "Maladie",
+    "Les escarres sont souvent multiples.",
+    ("CMIT · E. Pilly, item 175 Voyage en pays tropical", "https://www.infectiologie.com"), saisie=unique("+Rickettsiose africaine", "Borréliose de Lyme", "Maladie du sommeil", "Fièvre hémorragique de Crimée")))
+C(Carte("v71-175-07", "175-08", "complications", "La phase critique", "unique", 3,
+    "Dengue : quand survient la phase critique ?",
+    ["À la chute de la fièvre"],
+    ["Hématocrite qui monte", "Douleurs abdominales"],
+    "Moment",
+    "Elle se situe entre le 3e et le 7e jour.",
+    ("CMIT · E. Pilly, item 175 Voyage en pays tropical", "https://www.infectiologie.com"), saisie=unique("+À la chute de la fièvre", "Dès la première heure", "Pendant l’incubation", "Trois semaines après la guérison")))

@@ -1221,3 +1221,38 @@ C(Carte("v71-176-15", "176-07", "biologie", "Trois semaines après l’Inde", "u
     "Examen",
     "Les bactéries donnent plutôt des diarrhées courtes.",
     ("IDSA 2017 · Infectious diarrhea", "https://doi.org/10.1093/cid/cix669"), saisie=unique("+Parasitologie des selles", "Coloscopie", "Test à la sueur", "Calprotectine")))
+C(Carte("v71-176-16", "176-14", "medicaments", "Un vaccin qui se boit", "unique", 1,
+    "Vaccin contre la gastro-entérite du nourrisson : par quelle voie ?",
+    ["Orale"],
+    ["Virus vivant atténué", "Dès 6 semaines"],
+    "Voie",
+    "Il est contre-indiqué en cas d’antécédent d’invagination.",
+    ("Santé publique France · Toxi-infections alimentaires collectives", "https://www.santepubliquefrance.fr"), saisie=unique("+Orale", "Intramusculaire", "Sous-cutanée", "Intradermique au bras")))
+C(Carte("v71-176-17", "176-14", "seuils", "Après, il est trop tard", "unique", 4,
+    "Rotavirus : jusqu’à quel âge peut-on finir la vaccination ?",
+    ["24 ou 32 semaines"],
+    ["Selon le vaccin choisi", "Risque d’invagination"],
+    "Âge",
+    "Le risque d’invagination augmente avec l’âge.",
+    ("Santé publique France · Toxi-infections alimentaires collectives", "https://www.santepubliquefrance.fr"), saisie=unique("+24 ou 32 semaines", "12 ou 18 mois", "4 ou 6 semaines", "52 ou 60 semaines")))
+C(Carte("v71-176-18", "176-14", "germes", "La crème pâtissière", "unique", 2,
+    "Quelle toxine préformée fait vomir deux à quatre heures après le repas ?",
+    ["Staphylocoque doré"],
+    ["Toxine thermostable", "Pas de fièvre"],
+    "Germe",
+    "La cuisson ne détruit pas cette toxine.",
+    ("Santé publique France · Toxi-infections alimentaires collectives", "https://www.santepubliquefrance.fr"), saisie=unique("+Staphylocoque doré", "Salmonelle", "Campylobacter", "Shigella sonnei de portage humain")))
+C(Carte("v71-176-19", "176-14", "prises-en-charge", "Un verre en voyage", "unique", 1,
+    "Séjour sous les tropiques : quelle eau pour se brosser les dents ?",
+    ["Capsulée ou bouillie"],
+    ["Glaçons à éviter", "Lavage des mains"],
+    "Eau",
+    "Les glaçons sont faits avec l’eau du réseau.",
+    ("Santé publique France · Toxi-infections alimentaires collectives", "https://www.santepubliquefrance.fr"), saisie=unique("+Capsulée ou bouillie", "Glacée ou citronnée", "Du robinet, le matin", "Gazeuse, servie au verre avec glaçons")))
+C(Carte("v71-176-20", "176-14", "sante-publique", "Dix convives malades", "unique", 2,
+    "Dix malades après un repas commun : que doit faire le médecin ?",
+    ["Déclaration obligatoire"],
+    ["ARS", "Au moins deux cas groupés"],
+    "Démarche",
+    "Deux cas groupés suffisent à la définir.",
+    ("Santé publique France · Toxi-infections alimentaires collectives", "https://www.santepubliquefrance.fr"), saisie=unique("+Déclaration obligatoire", "Fermeture du restaurant par le médecin", "Hospitalisation des cas", "Coproculture de chaque convive")))

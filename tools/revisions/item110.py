@@ -1171,3 +1171,17 @@ C(Carte("v71-110-13", "110-17", "signes", "Tête lourde au réveil", "unique", 3
     "Mal",
     "Somnolence, irritabilité et troubles de concentration complètent le tableau.",
     ("SPLF · Recommandations pour la pratique clinique du SAHOS de l’adulte, 2010", "https://splf.fr"), saisie=unique("+Céphalées", "Lombalgies", "Arthralgies", "Otalgies")))
+C(Carte("v71-110-14", "110-17", "scores", "Huit situations", "unique", 2,
+    "Questionnaire de huit situations d’endormissement : quel résultat est pathologique ?",
+    ["Score > 10"],
+    ["Maximum 24", "Échelle subjective"],
+    "Résultat",
+    "Il mesure un ressenti et non la gravité des apnées.",
+    ("SPLF · Recommandations pour la pratique clinique du SAHOS de l’adulte, 2010", "https://splf.fr"), saisie=unique("+Score > 10", "Score > 3", "Score < 5", "Score > 24")))
+C(Carte("v71-110-15", "110-17", "signes", "Un réveil douloureux", "unique", 2,
+    "SAOS : quel symptôme matinal en plus de la fatigue ?",
+    ["Céphalées"],
+    ["Sommeil non réparateur", "Nycturie"],
+    "Symptôme",
+    "Elles cèdent en général dans la matinée.",
+    ("SPLF · Recommandations pour la pratique clinique du SAHOS de l’adulte, 2010", "https://splf.fr"), saisie=unique("+Céphalées", "Vertiges", "Nausées", "Raideur articulaire")))
