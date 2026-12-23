@@ -76,6 +76,7 @@
 ~ Le même médicament réduit de 20 % : à qui profite-t-il le plus en absolu ?
 ~ Réduction relative constante : chez qui le NNT est-il le plus bas ?
 - Les moins de 40 ans / Ceux qui ont le moins de facteurs de risque
+~ Efficacité relative identique partout : quels patients gagnent le plus à être traités ?
 
 @ edn-lca-forest-plot
 = Graphique d’une méta-analyse montrant l’effet et l’IC de chaque étude ? ⇒ Forest plot
@@ -2481,6 +2482,7 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 ~ Quelle formule repère le meilleur seuil d’une courbe ROC ?
 ~ Sensibilité 0,85, spécificité 0,80, indice 0,65 : quelle formule ?
 - Sp − Se / VPP − VPN / 1 − Sp
+~ Choisir un seuil avec l’indice de Youden : comment le calcule-t-on ?
 
 @ r61-v70-lca-151
 = RMST : que représente cette durée sur le graphique ? ⇒ Aire sous la courbe de survie
@@ -3197,6 +3199,7 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 ~ Prouver que deux traitements se valent : où doit tenir l’intervalle ?
 ~ Équivalence : quelle position de l’IC par rapport aux bornes prévues ?
 - Entièrement sous zéro / À cheval sur une marge
+~ Deux traitements jugés équivalents : où trouve-t-on l’intervalle de confiance ?
 
 @ v60-estimand-cible
 = Quel concept définit précisément l’effet de traitement que l’essai veut estimer ? ⇒ Estimand
@@ -4709,6 +4712,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Quel indicateur combine sensibilité et spécificité sans dépendre de la prévalence ?
 ~ Se 80 %, Sp 90 %, calcul 0,8/0,1 : qu’obtient-on ?
 - Prévalence / Risque relatif / Coefficient de corrélation
+~ Sensibilité divisée par le complément de la spécificité : quel est cet indicateur ?
 
 @ r61-v71-lca-200
 = Comparer deux marqueurs à tous les seuils possibles : quel graphique ? ⇒ Courbe ROC
@@ -4750,12 +4754,14 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Que protège une règle d’arrêt écrite à l’avance ?
 ~ Dix analyses intermédiaires sans correction, la dixième « significative » : quel risque ?
 - Risque compétitif / Risque instantané / Risque attribuable
+~ Regarder sans cesse les résultats en cours d’essai : quelle erreur augmente ?
 
 @ r61-v71-lca-206
 = Bénéfice significatif chez les diabétiques, pas chez les autres : quel test demander ? ⇒ Test d’interaction
 ~ Comment prouver qu’un effet change selon le sexe ?
 ~ Hommes p = 0,03, femmes p = 0,09 : quel test avant de conclure ?
 - Test de normalité / Test d’Egger / Test unilatéral
+~ L’effet semble différer entre deux sous-groupes : quel calcul le prouve ?
 
 @ r61-v71-lca-207
 = Risque passant de 4 à 2 pour mille : quelle réduction relative ? ⇒ 50 %
@@ -4776,12 +4782,14 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Pourquoi une association s’évanouit-elle quand on sépare fumeurs et non-fumeurs ?
 ~ OR 1,9 au total, 1,0 dans chaque strate selon les cigarettes : quelle explication ?
 - Effet dose / Biais de mémorisation / Causalité directe
+~ Lien brut qui disparaît après stratification sur les cigarettes : comment l’interpréter ?
 
 @ r61-v71-lca-210
 = Démence étudiée après 85 ans, décès fréquents avant : quel problème d’analyse ? ⇒ Risque compétitif
 ~ Quand la mort empêche l’événement étudié de survenir, de quoi parle-t-on ?
 ~ Prothèse de hanche, descellement étudié chez des nonagénaires : quel problème ?
 - Biais de spectre / Effet de grappe / Sur-ajustement
+~ Patients très âgés qui meurent avant le critère : quel problème statistique ?
 
 @ r61-v71-lca-211
 = Valeurs de référence d’un laboratoire : quelle part des sujets sains contiennent-elles ? ⇒ 95 %
@@ -4795,12 +4803,14 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Pourquoi faire un tirage au sort séparé dans chaque hôpital ?
 ~ Un hôpital très expert risque d’inclure surtout d’un côté : que faut-il assurer ?
 - Vitesse d’inclusion / Accord des CPP / Suivi identique
+~ Essai multicentrique : pourquoi tirer au sort hôpital par hôpital ?
 
 @ r61-v71-lca-213
 = Modèle parfait sur ses données, mauvais ailleurs : quel défaut ? ⇒ Sur-ajustement
 ~ Trop de variables pour trop peu d’événements : quel défaut ?
 ~ Score de 18 critères bâti sur 40 décès, inefficace ailleurs : quel défaut ?
 - Sous-déclaration / Effet centre / Biais d’avance
+~ Score excellent chez ses auteurs, décevant ailleurs : comment nommer ce défaut ?
 
 @ r61-v71-lca-214
 = Risque de 14 % chez les exposés, 7 % chez les autres : quel risque relatif ? ⇒ 2
@@ -4842,6 +4852,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Pourquoi la fin d’une courbe de survie bouge-t-elle par grandes marches ?
 ~ Écart spectaculaire des courbes après huit ans, 5 contre 4 sujets : pourquoi se méfier ?
 - Tests unilatéraux / Critère subjectif / Suivi trop long
+~ Bout de courbe de Kaplan-Meier en escalier : quelle en est la cause ?
 
 @ r61-v71-lca-220
 = 50 malades, 10 tests négatifs parmi eux : quelle sensibilité ? ⇒ 80 %
@@ -4855,6 +4866,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Test positif dix fois plus fréquent chez les malades : quel RV+ ?
 ~ 50 % des malades positifs contre 5 % des autres : quel RV+ ?
 - 2 / 5 / 45
+~ 45 malades positifs sur 50, 9 sains positifs sur 100 : quel RV+ ?
 
 @ r61-v71-lca-222
 = Abaisser le seuil des D-dimères : quelle erreur augmente ? ⇒ Les faux positifs
@@ -5551,42 +5563,49 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Que conclure si tout l’intervalle reste du bon côté de la marge ?
 ~ Marge de 10 %, différence de 2 %, borne haute à 7 % : que conclure ?
 - Équivalence impossible / Essai arrêté / Résultat ininterprétable
+~ L’intervalle de confiance ne franchit pas la borne prévue : quelle conclusion ?
 
 @ r61-v71-lca-331
 = Marges de 5 points de chaque côté, IC de − 3 à + 4 : que conclure ? ⇒ Équivalence démontrée
 ~ Que conclure quand l’intervalle entier tient entre les deux marges ?
 ~ Générique, rapport entre 0,94 et 1,08, bornes de 20 % : que conclure ?
 - Essai négatif / Puissance nulle / Biais de confusion
+~ L’écart entre deux génériques reste entre les bornes fixées : quelle conclusion ?
 
 @ r61-v71-lca-332
 = OR de 1,10 par année d’âge : que vaut l’odds ratio pour deux ans ? ⇒ 1,21
 ~ Un OR par unité de 1,10 : quel OR pour deux unités ?
 ~ Chaque année augmente la cote de 10 % : que devient-elle après deux ans ?
 - 1,02 / 1,55 / 11
+~ Odds ratio de 1,1 par an : combien pour deux années de plus ?
 
 @ r61-v71-lca-333
 = Cas : 30 exposés, 70 non ; témoins : 10 et 90. Quel odds ratio ? ⇒ 3,86
 ~ Quel odds ratio donnent 2700 et 700 après produit en croix ?
 ~ 100 malades dont 30 fumeurs, 100 témoins dont 10 : quel odds ratio ?
 - 1,20 / 20 / 0,33
+~ Tableau croisé, 30/70 chez les cas, 10/90 chez les témoins : quel OR ?
 
 @ r61-v71-lca-334
 = Maladie rare, test performant, résultat anormal : que faut-il craindre surtout ? ⇒ Un faux positif
 ~ Quelle erreur domine quand on dépiste une maladie rare ?
 ~ Dépistage de masse, prévalence de 0,5 % : que cache souvent une alerte ?
 - Un test périmé / Une double maladie / Une mauvaise hygiène
+~ Résultat anormal pour une maladie très rare : de quoi s’agit-il le plus souvent ?
 
 @ r61-v71-lca-335
 = Pour réduire de moitié la largeur d’un IC : par combien multiplier l’effectif ? ⇒ 4
 ~ Par combien faut-il augmenter l’effectif pour doubler la précision ?
 ~ 100 patients, IC large de 20 points ; on veut 10 points : combien de fois plus ?
 - 1,4 / 3 / 10
+~ Intervalle deux fois plus étroit : combien de fois plus de patients ?
 
 @ r61-v71-lca-336
 = RV négatif de 0,05 : à quoi sert un test négatif ? ⇒ Écarter la maladie
 ~ Que permet un test au rapport négatif inférieur à 0,1 ?
 ~ D-dimères négatifs, RV− de 0,08, probabilité faible : que peut-on faire ?
 - Suivre l’évolution / Choisir la dose / Dater le début
+~ Rapport de vraisemblance négatif très bas : que peut faire le clinicien ?
 
 @ r61-v71-lca-337
 = Sur 200 malades, 20 meurent : que mesure ce 10 % ? ⇒ Létalité
@@ -5600,6 +5619,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Sous-groupes discordants sans interaction : quel effet retenir ?
 ~ Essai positif, « rien chez les femmes », interaction p = 0,6 : que dire des femmes ?
 - Traitement dangereux pour elles / Sous-effectif frauduleux / Exclusion justifiée
+~ Résultat « négatif » dans un sous-groupe, interaction non significative : que retenir ?
 
 @ r61-v71-lca-339
 = Consommation de noix et longévité, p < 0,001 : que prouve cette cohorte ? ⇒ Une association

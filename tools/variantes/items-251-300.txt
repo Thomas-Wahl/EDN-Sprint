@@ -10361,6 +10361,7 @@ x La biopsie est faite d’emblée ⇄ Les tests non invasifs suffisent souvent
 = Prévention de l’encéphalopathie hépatique : associe chaque facteur à sa mesure. ⇒ Appariement
 ~ Relie ce qui déclenche l’encéphalopathie à la façon de l’éviter.
 ~ Foie malade et confusion : quelle mesure pour quel facteur ?
+~ Éviter une encéphalopathie chez un cirrhotique : que faire pour chaque déclencheur ?
 
 @ r61-cir-t3-kpa1
 = Élastométrie hépatique : valeur très évocatrice de maladie chronique avancée ? ⇒ ≥ 15 kPa
@@ -11822,6 +11823,7 @@ x Un amaigrissement en fait partie ⇄ Un amaigrissement fait chercher autre cho
 = Associez chaque élément clinique au mécanisme évoqué. ⇒ Débris alimentaires → motrice
 ~ Relie l’aspect de la diarrhée à son mécanisme.
 ~ Diarrhée chronique : quel indice pour quel mécanisme ?
+~ Débris alimentaires, glaires, arrêt au jeûne : quel mécanisme pour chaque indice ?
 
 @ lot-285-10
 = Causes de diarrhée motrice ? ⇒ Syndrome de l’intestin irritable ; Hyperthyroïdie ; Neuropathie diabétique ; Syndrome carcinoïde
@@ -11843,6 +11845,7 @@ x Un amaigrissement en fait partie ⇄ Un amaigrissement fait chercher autre cho
 = Éléments du diagnostic positif de maladie cœliaque chez l’adulte ? ⇒ Anticorps anti-transglutaminase IgA positifs ; Atrophie villositaire duodénale ; Hyperlymphocytose intraépithéliale ; Amélioration sous régime sans gluten
 ~ Affirmer une maladie cœliaque chez l’adulte : avec quoi ?
 ~ Cœliaque adulte : quels éléments prouvent le diagnostic ?
+~ Diarrhée et anémie, atteinte cœliaque probable : que faut-il réunir pour conclure ?
 
 @ r61-dch-a-dia1
 = Enfant : diagnostic de maladie cœliaque sans biopsie, conditions ESPGHAN 2020 ? ⇒ Anti-tTG ≥ 10 N ; Anti-endomysium positifs ; Second prélèvement
@@ -13263,6 +13266,7 @@ x Elle se ferme seule comme une hernie ombilicale ⇄ Elle ne se ferme pas seule
 = Cancer du sein : facteurs de risque hormonaux ? ⇒ Ménopause tardive ; Nulliparité ; Traitement hormonal de la ménopause
 ~ Hormones et sein : quels facteurs augmentent le risque ?
 ~ Cancer du sein : quels éléments de la vie hormonale comptent ?
+~ Exposition aux œstrogènes : quels éléments favorisent un cancer du sein ?
 
 @ r61-kepi-depist
 = Vrai ou faux sur le dépistage des cancers ⇒ Population asymptomatique ; test non diagnostique
@@ -13380,6 +13384,7 @@ x Elle se ferme seule comme une hernie ombilicale ⇄ Elle ne se ferme pas seule
 = Histoire gynécologique et lésions mammaires : facteurs majorant le risque ? ⇒ Première grossesse tardive ; Hyperplasie atypique ; Antécédent personnel de cancer du sein
 ~ Antécédents du sein et grossesses : lesquels augmentent le risque ?
 ~ Cancer du sein : quels antécédents pèsent ?
+~ Histoire obstétricale et mammaire : quels éléments majorent le risque de tumeur du sein ?
 
 @ r61-kepi-incid
 = Vrai ou faux sur les cancers en France ⇒ Environ 430 000 nouveaux cas par an
@@ -13520,6 +13525,7 @@ x Il touche dix fois plus de femmes que d’hommes ⇄ Il touche un peu plus d�
 = Facteurs de risque du cancer du sein ? ⇒ Antécédent personnel de cancer du sein ; Mutation BRCA ; Obésité après la ménopause ; Puberté précoce
 ~ Qui risque un cancer du sein ?
 ~ Cancer du sein : quels facteurs de risque ?
+~ Évaluer le risque mammaire d’une patiente : que rechercher ?
 
 @ r61-kepi-ra
 = Associe chaque notion à sa définition ⇒ Fraction attribuable : part des cas due au facteur
@@ -18266,6 +18272,7 @@ x Une dent douloureuse est sans effet ⇄ Une dent douloureuse réduit les appor
 ~ Diarrhée qui dure, les examens : vrai ou faux ?
 + La TSH fait partie du bilan ⇄ Le PSA fait partie du bilan
 + Des anticorps antitransglutaminase sont dosés ⇄ Des anticorps antithyroïdiens sont dosés d’emblée
+~ Bilan d’une diarrhée de plus de quatre semaines : vrai ou faux ?
 
 @ r61-mici-m3-rev1
 = Circonstances révélatrices d’une MICI : vrai ou faux ? ⇒ Vrai/Faux
@@ -18273,6 +18280,7 @@ x Une dent douloureuse est sans effet ⇄ Une dent douloureuse réduit les appor
 ~ Premiers signes d’une MICI : vrai ou faux ?
 + Un érythème noueux peut la révéler ⇄ Un zona peut la révéler
 + Une fissure anale atypique oriente vers Crohn ⇄ Une fissure anale atypique oriente vers la RCH
+~ Débuts trompeurs des maladies inflammatoires de l’intestin : vrai ou faux ?
 
 @ r61-dch-j3-osm1
 = Diarrhée osmotique : vrai ou faux ? ⇒ Vrai/Faux
@@ -19303,6 +19311,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel signe à l’examen évoque une hernie de l’aine ?
 ~ Hernie de l’aine simple : que sent-on quand le patient tousse ?
 - Souffle à l’auscultation / Peau rouge et chaude / Empâtement de la fosse iliaque
+~ Main posée sur l’aine pendant un effort de toux : que perçoit-on ?
 
 @ r61-cgen-w2-apc1
 = Polypose adénomateuse familiale : gène en cause ? ⇒ APC
@@ -19682,12 +19691,14 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ RCH en poussée sévère : que chercher sur l’imagerie ?
 ~ Colite aiguë grave : quelle dilatation redouter ?
 - Appendicite / Invagination du grêle / Hernie étranglée
+~ Rectocolite fulminante, ventre météorisé : que montre le cliché de grave ?
 
 @ r61-dgk-e3-ps1
 = Patient alité plus de 50 % de la journée : score OMS ? ⇒ 3
 ~ Au lit plus de la moitié du jour mais pas toujours : quel score OMS ?
 ~ Performance status d’un patient alité 60 % du temps : combien ?
 - 5 / 4 / 2 bis
+~ Il se lève un peu, mais passe l’essentiel du jour couché : quel OMS ?
 
 @ r61-colu-u3-age1
 = Cancer du col de l’utérus : cause nécessaire ? ⇒ Infection persistante à HPV oncogène
@@ -20348,6 +20359,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Signes et conséquences d’une déshydratation globale ? ⇒ Perte de poids ; Pli cutané persistant ; Oligurie ; Insuffisance rénale fonctionnelle
 ~ Déshydratation globale : que voit-on, que craindre ?
 ~ Enfant déshydraté : quels signes et quelles conséquences ?
+~ Nourrisson qui manque d’eau et de sel : quels signes, quel retentissement ?
 
 @ lot-293-01
 = Quelles règles respecter lors d’une biopsie destinée à l’anatomie pathologique ? ⇒ Prélèvement représentatif de la lésion ; Absence d’écrasement ; Immersion rapide dans le formol tamponné ; Volume de fixateur suffisant
@@ -20693,11 +20705,13 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Traitements anticancéreux : complications urgentes ? ⇒ Neutropénie fébrile ; Thrombose sur chambre implantable ; Extravasation
 ~ Patient traité pour un cancer : quelles urgences liées au traitement ?
 ~ Quels effets d’un anticancéreux imposent d’agir vite ?
+~ Sous chimiothérapie, il appelle la nuit : quelles urgences redouter ?
 
 @ r61-mici-a3-rev1
 = Maladie de Crohn : modes de révélation ? ⇒ Tableau pseudo-appendiculaire ; Fistule anale ; Retard de croissance
 ~ Crohn : par quels tableaux débute-t-il ?
 ~ Comment découvre-t-on une maladie de Crohn ?
+~ Adolescent maigre, douleurs à droite, fissures : comment se révèle un Crohn ?
 
 @ r61-mici-c3-trt1
 = MICI : complications des traitements immunosuppresseurs ? ⇒ Infections opportunistes ; Lymphome ; Cancers cutanés
@@ -20708,6 +20722,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Rectocolite hémorragique : modes de révélation ? ⇒ Rectorragies ; Faux besoins ; Ténesme
 ~ RCH : quels symptômes la révèlent ?
 ~ Comment débute une rectocolite hémorragique ?
+~ Quels symptômes du bas intestin amènent au diagnostic de RCH ?
 
 @ r61-mici-h3-cpl1
 = MICI : complications à connaître ? ⇒ Mégacôlon toxique > 6 cm ; Colite aiguë grave ; Cancer colorectal
@@ -20718,6 +20733,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = MICI : manifestations extra-intestinales pouvant être révélatrices ? ⇒ Érythème noueux ; Spondyloarthrite ; Uvéite
 ~ Quels signes hors du tube digestif révèlent une MICI ?
 ~ Peau, œil, articulations : quelles atteintes évoquent une MICI ?
+~ Diarrhée chronique : quelles atteintes de la peau, de l’œil ou du dos orientent ?
 
 @ r61-lomb-i3-dd1
 = Douleur lombaire : causes extrarachidiennes à évoquer ? ⇒ Fissuration d’anévrisme aortique ; Ulcère postérieur ; Pancréatite
@@ -20728,6 +20744,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Syndromes paranéoplasiques classiques ? ⇒ SIADH ; Hypercalcémie humorale ; Syndrome de Lambert-Eaton ; Ostéoarthropathie hypertrophiante pneumique
 ~ Quels syndromes à distance un cancer peut-il donner ?
 ~ Cancer : quelles manifestations paranéoplasiques connaître ?
+~ Effets d’un cancer loin de la tumeur : quels syndromes citer ?
 
 @ lot-285-11
 = Diarrhée osmotique : vrais énoncés ? ⇒ Elle cède au jeûne ; Le sorbitol peut la provoquer ; Le trou osmotique fécal est augmenté
@@ -22075,26 +22092,31 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Associer chaque complication de traitement anticancéreux à sa conduite ou son repère ⇒ Appariement
 ~ Chimiothérapie : quel repère ou geste pour chaque complication ?
 ~ Relie chaque incident de traitement anticancéreux à sa réponse.
+~ Nadir, extravasation, hypersensibilité : quelle donnée ou quel geste associer ?
 
 @ r61-tcan-o3-cpl1
 = Associer chaque complication d’un traitement anticancéreux à sa conduite ⇒ Appariement
 ~ Incident sous traitement anticancéreux : que faire ?
 ~ Relie chaque effet grave d’un anticancéreux au geste adapté.
+~ Fièvre, dyspnée, diarrhée sous traitement du cancer : quelle réaction pour chacune ?
 
 @ r61-tcan-q3-cpl2
 = Anticancéreux : relier chaque classe à sa complication caractéristique ⇒ Appariement
 ~ Anticancéreux : quelle toxicité pour quelle classe ?
 ~ Relie chaque famille d’anticancéreux à son risque propre.
+~ Cœur, rein, immunité : quel anticancéreux pour quelle toxicité ?
 
 @ r61-dch-d3-exp1
 = Mécanisme de diarrhée chronique et indice : appariez. ⇒ Appariement
 ~ Diarrhée chronique : quel mécanisme pour chaque indice ?
 ~ Relie chaque type de diarrhée chronique à son signe.
+~ Quel indice clinique trahit chaque type de diarrhée chronique ?
 
 @ r61-tcan-medicaments
 = Associez chaque médicament à sa famille thérapeutique. ⇒ Pembrolizumab → immunothérapie
 ~ Anticancéreux : à quelle famille appartient chacun ?
 ~ Relie chaque médicament du cancer à son type.
+~ Cisplatine, trastuzumab, tamoxifène : quel type de traitement est chacun ?
 
 @ edn-282-06-v58
 = Associez chaque complication à sa MICI ou sa situation typique. ⇒ Colectasie → colite aiguë grave
@@ -22110,11 +22132,13 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Associer chaque présentation à la MICI évoquée ⇒ Appariement
 ~ Crohn ou RCH : laquelle pour chaque tableau ?
 ~ Relie chaque patient à sa maladie inflammatoire intestinale.
+~ Quel tableau évoque un Crohn, lequel une rectocolite ?
 
 @ r61-dgk-j3-ps1
 = Associer chaque grade de performance status à sa définition ⇒ Appariement
 ~ Performance status : que décrit chaque grade ?
 ~ État général en cancérologie : relie chaque grade OMS à son sens.
+~ Échelle OMS de 0 à 4 : quel niveau d’autonomie à chaque grade ?
 
 @ lot-291-05
 = Associe chaque notion à sa définition. ⇒ Oncogène : gain de fonction, un allèle suffit ; suppresseur : perte de fonction des deux allèles
@@ -23074,11 +23098,13 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Ordonnez la stratégie d’exploration d’une diarrhée chronique. ⇒ Interrogatoire, biologie, endoscopies, examens spécialisés
 ~ Diarrhée qui dure : quelles étapes d’exploration ?
 ~ Ordonne le bilan d’une diarrhée chronique.
+~ Du simple interrogatoire à l’endoscopie : comment avancer devant une diarrhée chronique ?
 
 @ r61-dgk-u2-dem1
 = Ordonner la démarche diagnostique d’un cancer. ⇒ Ordre
 ~ Cancer : après la suspicion, quelles étapes ?
 ~ Ordonne le chemin entre biopsie et traitement.
+~ Du soupçon de cancer au premier traitement : quelles étapes successives ?
 
 @ r61-hemu-c-arb3
 = Hématurie : premières étapes ? ⇒ Confirmer par ECBU
@@ -28677,6 +28703,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Glomérulonéphrite extramembraneuse après 65 ans sans anti-PLA2R : que chercher ?
 ~ 68 ans, syndrome néphrotique, amaigrissement, dépôts extramembraneux : quelle cause ?
 - Sarcoïdose rénale / Myélome débutant / Vascularite à IgA
+~ Syndrome néphrotique de l’adulte fumeur, GEM : quelle maladie sous-jacente ?
 
 @ r61-v71-253-10
 = Setmélanotide : quel récepteur de la satiété stimule-t-il ? ⇒ MC4R
@@ -28808,6 +28835,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Prolapsus hémorroïdaire de grade 3 : quel geste le patient fait-il ?
 ~ « Je dois les repousser à chaque fois » : quel geste caractérise ce grade ?
 - Les percer à l’aiguille / Les laisser remonter seules / Les masser à l’alcool
+~ Hémorroïdes extériorisées qui ne rentrent pas seules : que fait le patient ?
 
 @ r61-v71-260-08
 = Caillots dans les deux uretères : quelle conséquence sur le rein ? ⇒ Insuffisance rénale obstructive
@@ -28940,6 +28968,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quelle urgence associe sciatique bilatérale et incontinence récente ?
 ~ Lumbago depuis lundi, n’urine plus, s’essuie sans rien sentir : quelle urgence ?
 - Lumbago simple / Canal lombaire étroit / Coccygodynie
+~ Sciatique, périnée insensible, vessie pleine : quelle urgence opérer ?
 
 @ r61-v71-270-11
 = Quelle force musculaire définit une sciatique paralysante ? ⇒ Cotation ≤ 3/5
@@ -28958,30 +28987,35 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quels dosages non sanguins orientent vers un neuroblastome ?
 ~ 18 mois, boiterie, yeux cernés de bleu, masse abdominale : quels dosages ?
 - Bêta-hCG / Protéinurie / Calciurie
+~ Masse abdominale du nourrisson, paupières bleutées : que doser ?
 
 @ r61-v71-297-12
 = Quelle tumeur de l’enfant fixe la MIBG en scintigraphie ? ⇒ Neuroblastome
 ~ Quelle tumeur pédiatrique naît de la crête neurale ?
 ~ Deux ans, masse calcifiée franchissant la ligne médiane, HVA élevé : quelle tumeur ?
 - Hépatoblastome / Ostéosarcome / Tératome
+~ Enfant aux mouvements anarchiques des yeux : quelle tumeur chercher ?
 
 @ r61-v71-297-13
 = Tumeur rénale de l’enfant comprimant l’artère : quel effet sur la tension ? ⇒ Hypertension
 ~ Quelle anomalie tensionnelle mesure-t-on chez un quart des enfants avec néphroblastome ?
 ~ Trois ans, gros ventre découvert au bain, maux de tête : quelle anomalie ?
 - Collapsus / Malaise vagal / Tension normale
+~ Néphroblastome : que montre souvent la prise de tension ?
 
 @ r61-v71-269-25
 = Lactates élevés et douleur abdominale chez un artéritique : quel diagnostic craindre ? ⇒ Ischémie mésentérique aiguë
 ~ Quel diagnostic vasculaire se cache sous un ventre souple très douloureux ?
 ~ 79 ans, FA sans anticoagulant, se tord de douleur, ventre souple : quel diagnostic ?
 - Colique hépatique / Ulcère / Gastrite
+~ Douleur atroce, abdomen souple, arythmie connue : quelle urgence vasculaire ?
 
 @ r61-v71-269-26
 = Arceau géant en grain de café sur le cliché : quel diagnostic ? ⇒ Volvulus du sigmoïde
 ~ Quelle occlusion se traite d’abord par détorsion endoscopique ?
 ~ 86 ans, institution, ventre asymétrique et tympanique, plus de gaz : quel diagnostic ?
 - Hernie crurale / Fécalome / Appendicite
+~ Sujet âgé constipé, ventre soudain distendu d’un côté : quelle occlusion ?
 
 @ r61-v71-285-12
 = Diarrhée aqueuse, coloscopie d’aspect normal, biopsies anormales : quel diagnostic ? ⇒ Colite microscopique
@@ -29006,30 +29040,35 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel score cote ascite et encéphalopathie en plus de trois dosages ?
 ~ Cirrhose, ascite modérée, TP à 45 % : quel score de 5 à 15 ?
 - CHA2DS2 / Ranson / METAVIR
+~ Cirrhose : quel score pronostique se donne en classe A, B ou C ?
 
 @ r61-v71-279-78
 = Bilirubine, INR et créatinine : quel score ? ⇒ MELD
 ~ Quel score classe les patients en attente de greffe de foie ?
 ~ Cirrhose, INR à 2,1, créatinine qui monte : quel score calculer ?
 - Lille / Metavir / ALBI
+~ Cirrhose grave : quel score décide de la priorité de greffe ?
 
 @ r61-v71-279-79
 = Quelle complication de la cirrhose survient le plus souvent en premier ? ⇒ Ascite
 ~ Quelle complication gonfle le ventre et mate les flancs ?
 ~ Cirrhose stable depuis six ans, pantalon trop serré ce mois-ci : quelle complication ?
 - Ictère isolé / Prurit / Varices
+~ Quelle complication fait passer la cirrhose au stade décompensé ?
 
 @ r61-v71-279-80
 = MELD : bilirubine, INR et quel troisième dosage ? ⇒ Créatinine
 ~ Quel dosage élevé fait craindre un syndrome hépatorénal ?
 ~ Ascite tendue, diurèse à 300 mL : quel dosage alourdit le score ?
 - Urée / Ferritine / Alphafœtoprotéine
+~ Quel dosage explorant le rein entre dans le score MELD ?
 
 @ r61-v71-279-81
 = Hypertension portale : quel bêtabloquant agit aussi sur les récepteurs alpha-1 ? ⇒ Carvédilol
 ~ Quel bêtabloquant Baveno VII préfère-t-il dans la cirrhose compensée ?
 ~ Cirrhose compensée, varices de petite taille, 135/85 : quel médicament ?
 - Sotalol / Esmolol / Nébivolol
+~ Prévenir la première décompensation d’une cirrhose : quel médicament ?
 
 @ r61-v71-275-17
 = Grosse rate et étoiles vasculaires : quelle hémorragie craindre ? ⇒ Rupture de varices
@@ -29048,36 +29087,42 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel trouble alimentaire est le plus fréquent chez les patients obèses ?
 ~ IMC à 41, mange en cachette jusqu’au malaise, ne se purge pas : quel trouble ?
 - Boulimie nerveuse / Potomanie / Orthorexie
+~ Obésité et crises alimentaires sans vomissements : quel trouble dépister ?
 
 @ r61-v71-253-13
 = Ghréline en hausse, leptine en baisse : quel mode de vie en cause ? ⇒ Dette de sommeil
 ~ Quel facteur de prise de poids touche les travailleurs postés ?
 ~ Infirmière de nuit, cinq heures au lit, grignote : quel facteur corriger ?
 - Hydratation / Tabagisme / Télétravail
+~ Travail de nuit et prise de poids : quel facteur corriger d’abord ?
 
 @ r61-v71-253-14
 = Craniopharyngiome opéré puis faim insatiable : quelle région est lésée ? ⇒ Hypothalamus
 ~ Quelle région du cerveau règle faim, soif et température ?
 ~ Opéré d’une tumeur au-dessus de la selle, prend 25 kg en un an : quelle région ?
 - Hippocampe / Bulbe / Amygdale
+~ Obésité brutale après une lésion du cerveau : quel siège ?
 
 @ r61-v71-253-15
 = Prise de poids, tremblement, perte de cheveux : quel antiépileptique ? ⇒ Valproate
 ~ Quel antiépileptique fait à la fois grossir et trembler ?
 ~ 27 ans, épileptique, +9 kg, ovaires polykystiques : quel médicament ?
 - Zonisamide / Éthosuximide / Felbamate
+~ Épilepsie et prise de poids sous traitement : quel médicament suspecter ?
 
 @ r61-v71-291-01
 = Premier apparenté atteint à être testé en oncogénétique : quel nom ? ⇒ Cas index
 ~ Quel terme désigne la personne qui fait découvrir la mutation familiale ?
 ~ Atteinte à 38 ans, première analysée chez les siens : comment la désigner ?
 - Cas témoin / Conductrice / Cas groupé
+~ Oncogénétique : comment nomme-t-on le premier malade testé d’une famille ?
 
 @ r61-v71-291-02
 = BRCA, Lynch, polypose APC : quel mode de transmission ? ⇒ Autosomique dominant
 ~ Quel mode de transmission touche une personne sur deux à chaque génération ?
 ~ Père porteur de BRCA2, deux filles et un fils : quel mode ?
 - Multifactoriel / Digénique / Récessif
+~ Prédisposition héréditaire au cancer : comment se transmet-elle le plus souvent ?
 
 @ r61-v71-291-03
 = Sarcome à 12 ans, sein à 28 ans, surrénale chez le frère : quel syndrome ? ⇒ Li-Fraumeni
@@ -29090,42 +29135,49 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel élément familial fait adresser en consultation d’oncogénétique ?
 ~ Mère au sein à 34 ans, tante à l’ovaire à 41 ans : quel élément retenir ?
 - Fratrie nombreuse / Longévité / Obésité
+~ Plusieurs cancers dans une famille : quel détail oriente vers l’hérédité ?
 
 @ r61-v71-253-16
 = Obésité du tronc, ecchymoses et faiblesse des cuisses : quelle cause endocrinienne ? ⇒ Syndrome de Cushing
 ~ Quelle maladie dépiste-t-on par un freinage minute ?
 ~ 44 ans, bosse sur la nuque, bleus, se lève avec les mains : quelle maladie ?
 - Myxœdème / Insulinome / Diabète
+~ Vergetures pourpres, visage rond, muscles fondus : quelle maladie ?
 
 @ r61-v71-253-17
 = Quelle période de la vie féminine laisse souvent des kilos en trop ? ⇒ Grossesse
 ~ Quelle circonstance expose à un gain de poids durable avant 40 ans ?
 ~ 32 ans, 58 kg avant sa fille, 71 kg aujourd’hui : quelle circonstance ?
 - Mariage / Déménagement / Jeûne
+~ Prise de poids chez la femme jeune : quel événement la précède souvent ?
 
 @ r61-v71-296-18
 = Agranulocytose sous carbimazole : quelle famille interdire à vie ? ⇒ Antithyroïdiens de synthèse
 ~ Quelle famille regroupe thiamazole, carbimazole et PTU ?
 ~ Basedow, angine ulcéreuse au deuxième mois de traitement : quelle famille proscrire ?
 - Hormones / Statines / Antivitamines K
+~ Neutrophiles effondrés sous thiamazole : quels médicaments bannir ensuite ?
 
 @ r61-v71-296-19
 = Neutrophiles à zéro : quelle voie d’administration éviter ? ⇒ Injection intramusculaire
 ~ Quel geste expose à un abcès quand les neutrophiles manquent ?
 ~ Aplasie, l’infirmier prépare un vaccin dans le deltoïde : quel geste refuser ?
 - Prise de sang / Toilette / Bain de bouche
+~ Agranulocytose : quel geste de soin est déconseillé ?
 
 @ r61-v71-296-20
 = Neutropénie fébrile : pipéracilline-tazobactam ou céfépime, quelle famille ? ⇒ Bêtalactamine antipyocyanique
 ~ Quelle famille d’antibiotiques débuter dans l’heure chez un patient en aplasie ?
 ~ 0,1 G/L de neutrophiles, 39 °C, aucun foyer : quelle famille ?
 - Cycline / Antifongique / Sulfamide
+~ Agranulocytose fébrile : par quelle famille d’antibiotiques commencer ?
 
 @ r61-v71-296-21
 = Effet indésirable grave d’un médicament : qui prévenir ? ⇒ Centre de pharmacovigilance
 ~ Quel organisme régional analyse le rôle d’un médicament dans un accident ?
 ~ Métamizole, puis neutrophiles à zéro : à qui le signaler ?
 - CPAM / Centre antipoison / HAS
+~ Agranulocytose due à un médicament : où faire la déclaration ?
 
 @ r61-v71-296-22
 = Quel aminoside garde la meilleure activité sur Pseudomonas ? ⇒ Amikacine
@@ -29138,30 +29190,35 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quelle lésion douloureuse de la muqueuse précède souvent la septicémie ?
 ~ Sous sulfasalazine depuis un mois, avale mal, langue creusée : quelle lésion ?
 - Purpura / Muguet / Glossite
+~ Agranulocytose : que montre l’examen de la bouche ?
 
 @ r61-v71-296-24
 = Agranulocytose médicamenteuse : quel effet espérer du G-CSF ? ⇒ Peut raccourcir la neutropénie
 ~ Pourquoi prescrit-on parfois un facteur de croissance dans une agranulocytose ?
 ~ Clozapine arrêtée, aplasie depuis six jours : quel effet espérer du G-CSF ?
 - Évite l’isolement / Traite la fièvre / Guérit la moelle
+~ Facteur de croissance granulocytaire en pleine aplasie : quel bénéfice attendre ?
 
 @ r61-v71-261-13
 = Quel examen classe un lupus rénal de I à VI ? ⇒ Ponction-biopsie rénale
 ~ Syndrome néphrotique de l’adulte : quel examen classe la lésion ?
 ~ 51 ans, œdèmes, 6 g/24 h de protéinurie, pas de diabète : quel examen ?
 - Cystoscopie / Artériographie / Fond d’œil
+~ Protéinurie massive de l’adulte : quel examen donne le diagnostic histologique ?
 
 @ r61-v71-261-14
 = Dépôts mésangiaux d’IgA : quelle glomérulopathie ? ⇒ Maladie de Berger
 ~ Quelle est la glomérulopathie primitive la plus fréquente dans le monde ?
 ~ 23 ans, urines coca dès le premier jour d’un rhume : quelle maladie ?
 - Syndrome d’Alport / Lupus / Cystite
+~ Urines rouges en même temps qu’une angine : quelle glomérulopathie ?
 
 @ r61-v71-261-15
 = Syndrome néphrotique avant 10 ans sans HTA ni hématurie : quelle conduite suit-on ? ⇒ SNLGM corticosensible de l’enfant
 ~ Dans quelle situation traite-t-on un syndrome néphrotique sans histologie ?
 ~ Quatre ans, paupières gonflées, 0,5 g/mmol de protéinurie, tension normale : quelle situation ?
 - Néphropathie diabétique / Pyélonéphrite / Myélome
+~ Glomérulopathie traitée sans biopsie rénale : de quelle situation s’agit-il ?
 
 @ r61-v71-272-15
 = Ulcère non traité : comment la douleur évolue-t-elle dans l’année ? ⇒ Par poussées de quelques semaines
@@ -29186,27 +29243,32 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quelle couleur correspond à 460 nanomètres ?
 ~ Bébé jaune en couche et lunettes sous une rampe : quelle lumière ?
 - Verte / Violette / Jaune
+~ Ictère du nouveau-né : de quelle couleur est la lumière qui traite ?
 
 @ r61-v71-284-09
 = Phloroglucinol, mébévérine, trimébutine : quelle classe ? ⇒ Antispasmodique
 ~ Quelle classe soulage en premier les crampes d’un côlon irritable ?
 ~ 29 ans, crampes soulagées par la selle, bilan normal : quelle classe ?
 - Antibiotique / Corticoïde / Laxatif irritant
+~ Intestin irritable douloureux : quel type de médicament essayer d’abord ?
 
 @ r61-v71-278-86
 = Bilirubine libre à 450 µmol/L chez un nouveau-né : quel risque neurologique ? ⇒ Ictère nucléaire
 ~ Quelle complication explique surdité et dystonie après une jaunisse sévère ?
 ~ Quatre jours, orange, hypotonique, tète mal, cri aigu : quel risque ?
 - Méningite / Paralysie du plexus / Hypoglycémie
+~ Jaunisse sévère non traitée du nouveau-né : quelle séquelle cérébrale craindre ?
 
 @ r61-v71-286-11
 = Quelle perte de poids impose une réhydratation à l’hôpital ? ⇒ ≥ 10 %
 ~ Diarrhée du bébé : quelle perte de poids définit une forme sévère ?
 ~ Sept mois, yeux cernés, fontanelle creuse, plus de larmes : quelle perte craindre ?
 - ≥ 2 % / ≥ 4 % / ≥ 5 %
+~ Déshydratation sévère du nourrisson : quelle part du poids a-t-il perdue ?
 
 @ r61-v71-286-12
 = Gastro-entérite : sous quel âge examiner systématiquement à l’hôpital ? ⇒ Moins de 3 mois
 ~ Quel âge suffit, à lui seul, pour hospitaliser une gastro-entérite ?
 ~ Dix semaines, cinq selles liquides, sourit encore : quel critère d’âge s’applique ?
 - Moins de 9 mois / Moins de 4 ans / Moins de 6 ans
+~ Bébé diarrhéique : quel très jeune âge impose les urgences ?

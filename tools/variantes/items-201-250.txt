@@ -2570,6 +2570,7 @@ x La radiographie voit mieux une petite quantité ⇄ L’échographie voit mieu
 ~ Côte cassée : que sais-tu ?
 ~ Traumatisme costal : tri du vrai et du faux.
 + L’antalgie prévient l’encombrement ⇄ Le bandage serré prévient l’encombrement
+~ Douleur du thorax après une chute, fracture de côte : vrai ou faux ?
 
 @ r61-opth-l-cot1
 = Côte fracturée : rôle de la radiographie, vrai ou faux ? ⇒ Évaluer
@@ -2661,6 +2662,7 @@ x Un petit pneumothorax s’y voit très bien ⇄ Un petit pneumothorax peut y �
 = Quels caractères évoquent un thymus normal sur la radiographie du nourrisson ? ⇒ Opacité médiastinale antérieure et supérieure ; Aspect en voile de bateau ; Bords ondulés par les côtes ; Absence de compression trachéale
 ~ Radio d’un bébé : comment reconnaître un thymus normal ?
 ~ Médiastin large chez un nourrisson : quels signes rassurent ?
+~ Ombre large au-dessus du cœur d’un bébé en bonne santé : à quoi voir le thymus ?
 
 @ r61-opth-u-pnx1
 = Pneumothorax compressif à la radiographie : position du médiastin ? ⇒ Déviée vers le côté sain
@@ -4311,6 +4313,7 @@ x Quatre heures par jour suffisent ⇄ Il faut au moins 15 heures par jour
 = Causes de granulomatose à éliminer avant de retenir une sarcoïdose ? ⇒ Tuberculose ; Bérylliose ; Immunothérapie anti-PD-1
 ~ Granulomes à la biopsie : que discuter avant la sarcoïdose ?
 ~ Quelles autres maladies font des granulomes ?
+~ Granulome sans sarcoïdose : quelles causes écarter ?
 
 @ r61-sarc-a3-cas1
 = Granulome avec nécrose caséeuse : diagnostic à évoquer ? ⇒ Tuberculose
@@ -8196,6 +8199,7 @@ x Le TP est allongé ⇄ Le TP est normal
 ~ Frottis d’une mononucléose : que sais-tu ?
 ~ Lymphocytes activés ou blastes ? Vrai ou faux ?
 + Les lymphocytes sont de grande taille ⇄ Les lymphocytes sont de petite taille
+~ Mononucléose vue au microscope : vrai ou faux ?
 
 @ r61-smn-u2-ni1
 = Causes non infectieuses de syndrome mononucléosique ? ⇒ DRESS ; Maladies auto-immunes (lupus) ; Réaction du greffon contre l’hôte ; Lymphome
@@ -9790,6 +9794,7 @@ x Deux facteurs modérés ne comptent pas ⇄ Deux facteurs modérés pèsent lo
 = Facteurs psychosociaux associés au risque cardiovasculaire ? ⇒ Stress professionnel ; Isolement social ; Dépression
 ~ Moral, travail, entourage : quels facteurs abîment le cœur ?
 ~ Quels éléments psychosociaux augmentent le risque cardiovasculaire ?
+~ Infarctus : quels éléments du vécu et de l’entourage comptent ?
 
 @ r61-fdr-q-ap1
 = Adulte : fréquence recommandée du renforcement musculaire ? ⇒ 2 jours par semaine
@@ -9878,6 +9883,7 @@ x Deux facteurs modérés ne comptent pas ⇄ Deux facteurs modérés pèsent lo
 ~ Hausse des triglycérides : que sais-tu ?
 ~ Hypertriglycéridémie et risque : tri du vrai et du faux.
 + Le diabète mal équilibré l’aggrave ⇄ La marche rapide l’aggrave
+~ Triglycérides à 12 g/L, l’hypertriglycéridémie : vrai ou faux ?
 
 @ r61-fdr-u-agr
 = Facteurs de risque cardiovasculaire : vrai ou faux ? ⇒ Ils se potentialisent
@@ -11466,6 +11472,7 @@ x Un scanner des surrénales est fait d’emblée ⇄ Le scanner des surrénales
 ~ Artérite des jambes : que devient le patient ? Vrai ou faux ?
 ~ Avenir d’un patient atteint d’AOMI : que sais-tu ?
 + Le tabac aggrave le pronostic ⇄ La marche aggrave le pronostic
+~ Boiterie artérielle, évolution de l’AOMI : vrai ou faux ?
 
 @ r61-artm-a-isc1
 = Ischémie aiguë de membre : causes hors athérome et FA ? ⇒ Thrombus post-infarctus ; Artère poplitée piégée ; Syndrome des antiphospholipides
@@ -17249,6 +17256,7 @@ x Des sifflements prouvent un asthme ⇄ Des sifflements ne prouvent pas un asth
 = Associe chaque trouble à son siège sur le tissu de conduction. ⇒ Dysfonction sinusale : nœud sinusal ; BAV : nœud AV ou His-Purkinje ; bloc de branche : branche du faisceau de His
 ~ Conduction cardiaque : où est la panne ?
 ~ Relie chaque trouble au tissu atteint.
+~ Du nœud sinusal au faisceau de His : où siège chaque trouble ?
 
 @ edn-236-03-v58
 = Causes de trouble de conduction à rechercher ? ⇒ Hyperkaliémie ; Collyre bêtabloquant ; Maladie de Lyme ; Sarcoïdose cardiaque
@@ -23016,6 +23024,7 @@ x Il faut juger chaque écart ⇄ L’entretien se fait sans jugement
 = Syndrome de renutrition inappropriée : anomalies biologiques ? ⇒ Hypophosphatémie ; Hypokaliémie ; Hypomagnésémie
 ~ Renourrir trop vite : que devient l’ionogramme ?
 ~ Renutrition inappropriée : quels ions chutent ?
+~ Dénutri sévère réalimenté : quels ions s’effondrent en quelques jours ?
 
 @ r61-dnut-h-csq1
 = Conséquences de la dénutrition : vrai ou faux ? ⇒ Toxicité médicamenteuse accrue
@@ -24358,6 +24367,7 @@ x Le dépistage général est recommandé ⇄ Un antécédent de radiothérapie 
 x La marche accélère la cicatrisation ⇄ La marche retarde la cicatrisation
 x Un écouvillon superficiel guide l’antibiotique ⇄ Un prélèvement profond guide l’antibiotique
 x Une plaie propre reçoit un antibiotique ⇄ Une plaie propre se passe d’antibiotique
+~ Ulcère indolore du pied chez un diabétique : vrai ou faux ?
 
 @ r61-dt-m3-ret1
 = Traitement de la rétinopathie diabétique : vrai ou faux ? ⇒ Vrai/Faux
@@ -24674,6 +24684,7 @@ x La fludrocortisone est nécessaire ⇄ L’hydrocortisone seule suffit
 ~ Vivant donneur d’organe, la loi : vrai ou faux ?
 x Un mineur peut donner un rein ⇄ Un majeur est requis pour un rein
 x Le don est rémunéré ⇄ Le don est gratuit
+~ Prélever un organe sur une personne vivante, le droit : vrai ou faux ?
 
 @ r61-fdr-x2-psy1
 = Facteurs psychosociaux et cœur : vrai ou faux ? ⇒ Vrai/Faux
@@ -24681,6 +24692,7 @@ x Le don est rémunéré ⇄ Le don est gratuit
 ~ Le mental influence-t-il les artères ? Vrai ou faux ?
 x L’isolement social protège ⇄ L’isolement social augmente le risque
 x La dépression est sans lien avec la coronaropathie ⇄ La dépression aggrave le pronostic coronarien
+~ Risque cardiaque et facteurs psychosociaux : vrai ou faux ?
 
 @ r61-eos-l3-dre1
 = Délai, signes et conduite dans le DRESS : vrai ou faux ? ⇒ Vrai/Faux
@@ -25450,6 +25462,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ BAV mal toléré en attendant l’entraînement : quel médicament perfuser ?
 ~ Quel bêta-mimétique accélère un cœur trop lent en urgence ?
 - Adénosine / Esmolol / Lidocaïne
+~ Bloc complet avec syncope : quelle perfusion en attendant la sonde ?
 
 @ r61-palp-anxiete
 = Palpitations anxieuses, ECG et Holter symptomatique sinusaux : conclusion ? ⇒ Palpitations sans trouble du rythme
@@ -25968,12 +25981,14 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Bord du cœur effacé par une opacité : quel signe ?
 ~ Quel signe radiologique situe une opacité en avant ou en arrière ?
 - Signe du halo / Bronchogramme aérien / Signe de Westermark
+~ Opacité qui gomme un contour : comment s’appelle ce repère radiologique ?
 
 @ r61-opth-mediastin
 = Opacité médiastinale à la radiographie : quel examen ensuite ? ⇒ Scanner thoracique injecté
 ~ Médiastin élargi à la radio : que demander ?
 ~ Masse du médiastin découverte à la radio : quel examen la précise ?
 - Radiographie en expiration / Échographie abdominale / Spirométrie
+~ Élargissement du médiastin sur un cliché : quel examen programmer ?
 
 @ r61-eos-q3-tt1
 = DRESS sans atteinte viscérale sévère : traitement ? ⇒ Dermocorticoïdes forts
@@ -26697,16 +26712,19 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Conditions encadrant le don d’organe par un donneur vivant ? ⇒ Consentement devant le tribunal judiciaire ; Avis d’un comité d’experts ; Suivi médical à vie ; Don croisé possible
 ~ Donner un rein de son vivant : à quelles conditions ?
 ~ Donneur vivant : quelles règles à respecter ?
+~ Elle veut donner un rein à son frère : quelles étapes légales ?
 
 @ r61-trpl-e3-viv1
 = Don d’organe d’un donneur vivant : garanties légales ? ⇒ Consentement devant le tribunal judiciaire ; Consentement révocable à tout moment ; Suivi médical à vie du donneur
 ~ Donneur vivant : comment la loi le protège-t-elle ?
 ~ Quelles garanties entourent le don entre vivants ?
+~ Don d’un rein entre proches : quelles protections pour celui qui donne ?
 
 @ r61-hta-d3-sec1
 = HTA : éléments faisant rechercher une cause secondaire ? ⇒ HTA avant 30 ans ; Hypokaliémie ; HTA résistante à trois médicaments
 ~ Hypertendu : quand chercher une cause ?
 ~ Quels éléments font douter d’une HTA essentielle ?
+~ Tension élevée inhabituelle : quels indices d’une cause curable ?
 
 @ r61-eos-g3-dress1
 = DRESS : conduite à tenir ? ⇒ Arrêt du médicament suspect ; Recherche d’atteinte viscérale ; Déclaration de pharmacovigilance
@@ -34471,6 +34489,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel profil douloureux distingue l’aorte déchirée de l’infarctus ?
 ~ « Un poignard dans la poitrine qui est descendu dans le dos » : quel profil ?
 - Oppression progressive sur trois jours / Piqûre à l’inspiration / Crampe du mollet à la marche
+~ Dissection aortique : quelles caractéristiques a la douleur ?
 
 @ r61-v71-230-33
 = Suspicion de déchirure de l’aorte, tension correcte : quelle imagerie en urgence ? ⇒ Angioscanner aortique
@@ -35002,6 +35021,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quelle maladie du récepteur du LDL épaissit les tendons ?
 ~ Nodules des extenseurs des doigts, LDL à 3 g/L : quel diagnostic ?
 - Abêtalipoprotéinémie / Dysbêtalipoprotéinémie / Lipodystrophie
+~ Cholestérol très élevé dès l’enfance, xanthomes : quel diagnostic ?
 
 @ r61-v71-223-12
 = LDL à 2 g/L découvert à 50 ans : quels dosages sanguins avant de traiter ? ⇒ TSH, créatinine, glycémie
@@ -35381,12 +35401,14 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel mécanisme augmente la ferritine sans charger le foie ?
 ~ Polyarthrite en poussée, CRP à 90, ferritine à 700, saturation à 12 % : quelle cause ?
 - Surcharge alimentaire / Carence martiale / Porphyrie cutanée
+~ Hyperferritinémie avec saturation basse : quelle explication ?
 
 @ r61-v71-219-19
 = IRM de quantification du fer : quel organe explore-t-on ? ⇒ Foie
 ~ Quel organe une surcharge martiale atteint-elle en premier ?
 ~ Homozygote C282Y, ferritine à 1 500 : quel organe passe à l’IRM ?
 - Rein / Prostate / Intestin
+~ Hémochromatose : dans quel organe mesurer le fer en imagerie ?
 
 @ r61-v71-219-20
 = Myélodysplasie : après combien de culots discuter un chélateur du fer ? ⇒ 20
@@ -35399,6 +35421,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Anémie inflammatoire : quelle hormone séquestre le fer ?
 ~ Homozygote C282Y qui absorbe trop de fer : quelle hormone manque ?
 - Leptine / Calcitonine / Gastrine
+~ Quelle hormone du foie freine l’absorption du fer ?
 
 @ r61-v71-250-11
 = Impédancemétrie et DEXA : quel compartiment mesurent-elles dans la dénutrition ? ⇒ Masse musculaire
@@ -35689,60 +35712,70 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quelle décision s’impose devant une coqueluche du tout-petit ?
 ~ Sept semaines, devient bleu pendant les quintes : quelle décision ?
 - Kinésithérapie en ville / Téléconsultation / Retour simple
+~ Quintes avec apnées à six semaines de vie : que décider ?
 
 @ r61-v71-204-17
 = Toux et sibilants d’un seul côté chez un enfant de deux ans : quelle cause ? ⇒ Corps étranger inhalé
 ~ Quelle cause évoquer devant des pneumopathies répétées dans le même territoire ?
 ~ Jouait avec des perles, toux soudaine, murmure diminué à droite : quelle cause ?
 - Bronchiolite / Croup / Reflux
+~ Suffocation à table, puis tout semble normal : quelle cause de toux ?
 
 @ r61-v71-204-18
 = Quel examen retire un fragment d’arachide coincé dans les voies aériennes ? ⇒ Endoscopie bronchique
 ~ Quel geste sous anesthésie explore les voies aériennes d’un enfant ?
 ~ Trois ans, suffocation avec une noix, sourit aux urgences : quel examen ?
 - Nébulisation / Radiographie seule / Spirométrie
+~ Syndrome de pénétration chez l’enfant : quel examen ne pas différer ?
 
 @ r61-v71-213-63
 = Quel dosage sanguin de l’enfant est à déclaration obligatoire dès 50 µg/L ? ⇒ Plombémie
 ~ Quel dosage affirme un saturnisme ?
 ~ Peintures écaillées, enfant pâle et irritable qui gratte les murs : quel dosage ?
 - Ferritinémie / Calcémie / Arsenic
+~ Enfant anémique dans un logement ancien et dégradé : quel dosage demander ?
 
 @ r61-v71-213-64
 = Drépanocytose : quelle urgence les parents apprennent-ils à repérer en palpant le ventre ? ⇒ Séquestration splénique
 ~ Quelle urgence associe chute de l’hémoglobine et grosse rate chez le drépanocytaire ?
 ~ Deux ans, SS, blanc et mou, ventre tendu à gauche : quelle urgence ?
 - Priapisme / Crise simple / Ostéomyélite
+~ Petit drépanocytaire soudain pâle, ventre qui gonfle : quelle complication ?
 
 @ r61-v71-213-65
 = Quel virus stoppe l’érythropoïèse d’un enfant atteint de sphérocytose ? ⇒ Parvovirus B19
 ~ Quel virus donne des joues souffletées et une érythroblastopénie ?
 ~ Sphérocytose connue, école avec éruptions, 4 g/dL sans régénération : quel virus ?
 - Rougeole / Entérovirus / CMV
+~ Hémolyse chronique et chute brutale des réticulocytes : quel virus chercher ?
 
 @ r61-v71-213-66
 = Coombs direct positif chez un nouveau-né anémique : quel mécanisme ? ⇒ Incompatibilité fœto-maternelle
 ~ Quel mécanisme immunologique provoque un ictère avant 24 heures ?
 ~ Mère de groupe O, bébé A, jaune dès la première nuit : quel mécanisme ?
 - Galactosémie / Sphérocytose / Atrésie biliaire
+~ Nouveau-né jaune et pâle dès le premier jour : quelle cause immunologique ?
 
 @ r61-v71-213-67
 = Pourquoi traiter tôt une carence en fer avant deux ans ? ⇒ Retard psychomoteur
 ~ Quelle conséquence développementale redoute-t-on d’une carence en fer prolongée ?
 ~ 15 mois, boit surtout du lait de vache, ne marche pas : quelle conséquence craindre ?
 - Épilepsie / Cataracte / Autisme
+~ Fer trop bas chez le nourrisson : quel retentissement sur l’éveil ?
 
 @ r61-v71-213-68
 = De un à trois ans : quelle boisson enrichie en fer proposer ? ⇒ Lait de croissance
 ~ Quel produit lacté prend le relais des préparations de suite après un an ?
 ~ 18 mois, ferritine basse, biberons de vache entière : que conseiller ?
 - Fromage blanc / Lait écrémé / Infusion
+~ Prévenir la carence en fer après le premier anniversaire : quel biberon ?
 
 @ r61-v71-213-69
 = Érythroblastopénie : quelle lignée médullaire est en cause ? ⇒ Lignée rouge
 ~ Quelle lignée s’éteint pendant une infection à parvovirus B19 ?
 ~ Hémoglobine à 5, plaquettes et leucocytes normaux, réticulocytes nuls : quelle lignée ?
 - Lignée plaquettaire / Lignée monocytaire / Lignée plasmocytaire
+~ Maladie de Blackfan-Diamond : quelle lignée de la moelle fait défaut ?
 
 @ r61-v71-213-70
 = Quelle anémie constitutionnelle vient d’un défaut de réparation de l’ADN ? ⇒ Anémie de Fanconi
@@ -35755,78 +35788,91 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel examen sépare les fractions A, F, S et A2 du sang ?
 ~ Dépistage néonatal fait hors de France, crises osseuses à 4 ans : quel examen ?
 - Ferritine / Caryotype / Test de Kleihauer
+~ Microcytose sans carence en fer chez un enfant : quel examen demander ?
 
 @ r61-v71-237-14
 = Extrasystoles bénignes : quel motif de consultation les révèle le plus ? ⇒ Palpitations
 ~ Quel symptôme traduit le plus souvent une extrasystole ressentie ?
 ~ Il sent son cœur sauter un temps au coucher : quel symptôme ?
 - Claudication / Orthopnée / Hémoptysie
+~ « Mon cœur bat trop fort » : quel est le nom de ce symptôme ?
 
 @ r61-v71-237-15
 = Corrélation électro-clinique : quelle preuve l’établit ? ⇒ ECG pendant le symptôme
 ~ Quel tracé affirme ou écarte l’origine rythmique d’une plainte ?
 ~ Ses crises durent une heure, il habite près du cabinet : quelle preuve obtenir ?
 - Coroscanner / Tilt-test / IRM cardiaque
+~ Holter normal, palpitations persistantes : quel tracé faut-il réussir à obtenir ?
 
 @ r61-v71-237-16
 = Syncopes rares et inexpliquées : quel dispositif surveille le cœur pendant trois ans ? ⇒ Moniteur ECG implantable
 ~ Quel petit enregistreur se glisse sous la peau du thorax ?
 ~ Trois malaises en deux ans, bilans normaux : quel dispositif proposer ?
 - Ceinture thoracique / Électrode œsophagienne / Tensiomètre
+~ Palpitations très rares : quel appareil les enregistre au long cours ?
 
 @ r61-v71-237-17
 = Manœuvre vagale stoppant net les palpitations : quel trouble du rythme ? ⇒ Tachycardie jonctionnelle
 ~ Quel trouble du rythme s’arrête net sous adénosine ?
 ~ 27 ans, cœur sain, crises stoppées en soufflant dans une seringue : quel trouble ?
 - Bradycardie / Extrasystole / Torsade
+~ Cœur régulier à 190, début et fin brusques : quel trouble ?
 
 @ r61-v71-237-18
 = Fièvre, anémie, anxiété : quelle tachycardie provoquent-elles ? ⇒ Sinusale
 ~ Quelle tachycardie accompagne l’hyperthyroïdie et la douleur ?
 ~ Examen demain, 115 battements, ondes P normales : quelle tachycardie ?
 - Ventriculaire / Flutter / Nodale
+~ Accélération progressive du cœur pendant l’effort : quelle origine ?
 
 @ r61-v71-237-19
 = Taurine et caféine à fortes doses : quel produit provoque ces palpitations ? ⇒ Boisson énergisante
 ~ Quel produit vendu en canette accélère le cœur des lycéens ?
 ~ 16 ans, révise la nuit, trois canettes avant minuit : quel produit ?
 - Tisane / Eau gazeuse / Jus de raisin
+~ Adolescent aux palpitations nocturnes : quelle consommation rechercher ?
 
 @ r61-v71-203-40
 = Abdomen qui se creuse à l’inspiration : quel signe de détresse ? ⇒ Balancement thoraco-abdominal
 ~ Quel signe traduit la faillite du diaphragme ?
 ~ Bronchiolite, thorax qui monte quand le ventre descend : quel signe ?
 - Geignement / Tirage intercostal / Bradypnée
+~ Dyspnée majeure : quel mouvement paradoxal du torse précède l’arrêt respiratoire ?
 
 @ r61-v71-203-41
 = Dyspnée, extrémités froides, recoloration à cinq secondes : que craindre ? ⇒ État de choc
 ~ Quelle défaillance associe marbrures, oligurie et confusion ?
 ~ Essoufflé, genoux violacés, ne sait plus la date : quelle défaillance ?
 - Hypothermie simple / Malaise vagal / Raynaud
+~ Dyspnée avec marbrures : quel état grave cela signe-t-il ?
 
 @ r61-v71-204-19
 = Bronchite aiguë de l’adulte sain : quelle cause, et donc pas d’antibiotique ? ⇒ Infection virale des voies aériennes
 ~ Quelle cause explique la plupart des toux de moins de trois semaines ?
 ~ Nez qui coule puis toux depuis cinq jours, auscultation normale : quelle cause ?
 - Tuberculose / Embolie / Asthme sévère
+~ Toux aiguë de l’adulte sans signe de gravité : quelle est la cause habituelle ?
 
 @ r61-v71-204-20
 = Quelle maladie, contractée auprès d’adultes, menace les nourrissons non vaccinés ? ⇒ Coqueluche
 ~ Quelle maladie fait tousser cent jours malgré une vaccination ancienne ?
 ~ Baby-sitter, quintes la nuit depuis trois semaines, visage rouge : quelle maladie ?
 - Grippe / Tuberculose / Sinusite
+~ Toux quinteuse de plus de deux semaines, la nuit surtout : quelle maladie ?
 
 @ r61-v71-204-21
 = Crachats mousseux et rosés : quel diagnostic ? ⇒ Œdème pulmonaire
 ~ Quel diagnostic fait dormir assis avec une toux nocturne ?
 ~ 80 ans, tousse dès qu’il s’allonge, chevilles gonflées : quel diagnostic ?
 - Pneumonie / Bronchite / Pleurésie
+~ Toux et orthopnée chez un insuffisant cardiaque : quel diagnostic ?
 
 @ r61-v71-224-37
 = Protéinurie du diabétique hypertendu : quelle classe freine la maladie rénale ? ⇒ Bloqueur du système rénine-angiotensine
 ~ Quelle classe diminue la pression dans le glomérule ?
 ~ DT2, 148/92, RAC à 45 mg/mmol : quelle classe débuter ?
 - Diurétique de l’anse / Vasodilatateur / Central
+~ Hypertendu diabétique avec albuminurie : quelle classe choisir en premier ?
 
 @ r61-v71-224-38
 = Quel ARA2 augmente l’élimination urinaire de l’acide urique ? ⇒ Losartan
@@ -35839,42 +35885,49 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel type histologique associe calcosphérites et noyaux en verre dépoli ?
 ~ 31 ans, ganglion du cou à la thyroglobuline : quel type de cancer ?
 - Vésiculaire / Oncocytaire / Insulaire
+~ Quel est le cancer de la thyroïde le plus fréquent ?
 
 @ r61-v71-242-09
 = Hyperthyroïdie avec exophtalmie et TRAK positifs : quelle cause ? ⇒ Maladie de Basedow
 ~ Quelle thyréopathie auto-immune fait souffler le goitre à l’auscultation ?
 ~ 33 ans, fume, amaigrie, regard fixe et brillant : quelle maladie ?
 - Maladie de Hashimoto / Surcharge iodée / Thyrotoxicose factice
+~ Goitre diffus, yeux saillants, amaigrissement : quel diagnostic ?
 
 @ r61-v71-242-10
 = TRAK : contre quel récepteur ces anticorps sont-ils dirigés ? ⇒ Récepteur de la TSH
 ~ Quel récepteur les anticorps du Basedow stimulent-ils ?
 ~ Mutation activatrice dans un nodule chaud : quel récepteur est concerné ?
 - Récepteur de l’insuline / Récepteur du TSI / Récepteur nucléaire
+~ Nodule autonome ou anticorps stimulants : quelle cible commune sur le thyréocyte ?
 
 @ r61-v71-203-42
 = Embolie pulmonaire grave : quel mécanisme cardiaque explique le choc ? ⇒ Défaillance du ventricule droit
 ~ Quel mécanisme entraîne turgescence jugulaire et foie douloureux ?
 ~ Syncope, SpO2 à 84 %, jugulaires saillantes, poumons clairs : quel mécanisme ?
 - Bas débit gauche / Hypovolémie / Dissection
+~ Cœur pulmonaire aigu : que fait la cavité placée devant l’obstacle ?
 
 @ r61-v71-242-11
 = Hyperhormonémie sans TRAK : quel examen isotopique distingue Basedow et thyrotoxicose destructrice ? ⇒ Scintigraphie thyroïdienne
 ~ Quel examen reste demandé pour un nodule quand la TSH est freinée ?
 ~ TSH à 0,02, TRAK négatifs, cou douloureux : quel examen ?
 - IRM hypophysaire / Cytoponction / Laryngoscopie
+~ Nodule avec TSH basse : quel examen le déclare chaud ou froid ?
 
 @ r61-v71-242-12
 = Cou bosselé depuis trente ans, FA et TSH effondrée : quel diagnostic ? ⇒ Goitre multinodulaire toxique
 ~ Quelle hyperthyroïdie apparaît dans un cou bosselé depuis des décennies ?
 ~ 78 ans, cou bosselé, palpitations après un coroscanner : quel diagnostic ?
 - Adénome isolé / Thyroïdite / Résistance
+~ Plusieurs nodules dont certains chauds, TSH basse : quel diagnostic ?
 
 @ r61-v71-245-04
 = Insuffisant surrénalien qui vomit : comment s’administre l’hydrocortisone au domicile ? ⇒ Sous-cutanée ou intramusculaire
 ~ Quelle voie utilise le kit d’urgence de l’insuffisant surrénalien ?
 ~ Addison connu, gastro-entérite, trois vomissements, seringue au frigo : quelle voie ?
 - Orale en double dose / Cutanée / Rectale
+~ Vomissements chez un addisonien : par où passe l’hydrocortisone d’urgence ?
 
 @ r61-v71-245-05
 = Que penser d’un minéralocorticoïde pendant les premières heures d’une crise surrénalienne ? ⇒ Inutile
@@ -35893,12 +35946,14 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Comment adapter le traitement avant une extraction dentaire ?
 ~ Hypophysectomie il y a trois ans, grippe, 39,5 °C : comment adapter la dose ?
 - Espacer les prises / Remplacer / Attendre
+~ Insuffisant surrénalien fébrile : que faire de la dose habituelle d’hydrocortisone ?
 
 @ r61-v71-218-11
 = Éosinophiles à 0,9 G/L chez un asthmatique : quelle explication d’abord ? ⇒ Atopie
 ~ Quel terrain associe rhinite, eczéma et éosinophilie modérée ?
 ~ 16 ans, renifle chaque printemps, plis des coudes rouges, 0,8 G/L : quelle cause ?
 - Mastocytose / Sarcoïdose / Vascularite
+~ Éosinophilie modérée en France : à quel terrain penser en premier ?
 
 @ r61-v71-218-12
 = Opacités périphériques migratrices, éosinophiles au lavage : quelle maladie ? ⇒ Maladie de Carrington
@@ -35917,9 +35972,11 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel signe oriente vers une artériosclérose de la rétine ?
 ~ HTA depuis quinze ans, vue normale, veine pincée au fond d’œil : quel signe ?
 - Tache rouge cerise / Drusen / Œdème maculaire
+~ HTA ancienne : que montre typiquement le fond d’œil ?
 
 @ r61-v71-235-07
 = Pouls paradoxal et jugulaires turgescentes : quel examen immédiat ? ⇒ Échocardiographie
 ~ Quel examen montre un collapsus de l’oreillette droite ?
 ~ Cancer du sein, dyspnée, bruits du cœur étouffés, 80 de systolique : quel examen ?
 - IRM cardiaque / Holter / Scintigraphie
+~ Suspicion de tamponnade : quel examen la confirme au lit ?

@@ -4641,6 +4641,7 @@ x Le ventre respire normalement ⇄ Le ventre ne suit plus la respiration
 = Pancréatite sans calcul ni alcool : causes à rechercher ? ⇒ Hypertriglycéridémie ; Post-CPRE ; Pancréatite auto-immune
 ~ Ni alcool ni calcul : d’où vient la pancréatite ?
 ~ Pancréatite inexpliquée : quelles autres causes ?
+~ Échographie sans lithiase, patient sobre, lipase très haute : quelles causes restantes ?
 
 @ r61-panc-j3-tard1
 = Pancréatite aiguë : complications tardives ? ⇒ Pseudokyste après 4 semaines ; Insuffisance pancréatique exocrine ; Thrombose veineuse splénique
@@ -8399,6 +8400,7 @@ x On rappelle le patient dans une semaine ⇄ On voit le patient le jour même
 ~ Jambe plâtrée sans appui : quel traitement préventif envisager ?
 ~ Plâtre de la jambe : comment éviter une phlébite ?
 - Bas de contention sous le plâtre / Diurétique quotidien
+~ Botte plâtrée sans appui, facteurs de risque veineux : que prescrire ?
 
 @ r61-plat-s-urg1
 = Douleur sous plâtre persistant après ouverture complète : suspicion ? ⇒ Syndrome des loges
@@ -9832,12 +9834,14 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Viol il y a quatre jours : quelle contraception d’urgence ?
 ~ Quatrième jour après un rapport forcé : quelle méthode est la plus sûre ?
 - Clomifène / Spermicide / Désogestrel
+~ Rapport forcé vendredi, consultation mardi : quelle contraception protège encore le mieux ?
 
 @ r61-aes-g3-vio1
 = Exposition sexuelle à risque de VIH : délai maximal pour débuter le TPE ? ⇒ 48 heures
 ~ Risque VIH après un rapport : jusqu’à quand commencer le TPE ?
 ~ TPE sexuel : quel délai maximal ?
 - 5 jours / 10 jours / 21 jours
+~ Rapport non protégé à risque de VIH : quelle limite pour débuter les antirétroviraux ?
 
 @ lot-363-02
 = Mécanisme habituel d’une fracture du fémur proximal chez le sujet âgé ? ⇒ Chute de sa hauteur, os fragile
@@ -10000,11 +10004,13 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 = Prise en charge infectieuse et médicale après un viol ? ⇒ Traitement post-exposition au VIH ; Contraception d’urgence ; Prévention de l’hépatite B ; Constatations médicolégales
 ~ Victime de viol : quels traitements préventifs ?
 ~ Après une agression sexuelle : quelle prise en charge médicale ?
+~ Agression sexuelle la veille : que proposer d’emblée à la victime ?
 
 @ r61-aes-n3-viol1
 = Après un viol : mesures de prise en charge en urgence ? ⇒ Traitement post-exposition VIH ; Contraception d’urgence ; Certificat médical descriptif ; Suivi psychologique
 ~ Viol récent : que faire aux urgences ?
 ~ Accueil d’une victime de viol : quelles mesures immédiates ?
+~ Victime d’une agression sexuelle ce matin : quelles mesures immédiates ?
 
 @ lot-367-04
 = Voies d’exposition d’un toxique environnemental ? ⇒ Respiratoire ; Cutanée ; Digestive ; Transplacentaire
@@ -10245,6 +10251,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 = Associe chaque complication à sa période. ⇒ Immédiate : ouverture, médian ; secondaire : déplacement, SDRC ; tardive : cal vicieux, rupture du long extenseur du pouce
 ~ Fractures : quand survient chaque complication ?
 ~ Relie chaque complication de fracture à son délai.
+~ Immédiate, secondaire ou tardive : quand arrive chaque complication d’une fracture ?
 
 @ r61-envi-m3-exp1
 = Associer chaque polluant environnemental à sa source ou son effet ⇒ Appariement
@@ -12366,60 +12373,70 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quel dosage révèle un infarctus favorisé par une spoliation sanguine ?
 ~ Méléna, 6 g/dL, serrement dans la poitrine : quel dosage ?
 - BNP / Lipase / CRP
+~ Hémorragie digestive chez un coronarien : quel dosage ajouter ?
 
 @ r61-v71-355-30
 = Hématocrite précoce lors d’une hémorragie massive : comment le juger ? ⇒ Faussement rassurant
 ~ Que penser d’un taux de globules normal au tout début d’un saignement ?
 ~ Hématémèse il y a trente minutes, pouls 125, 13 g/dL : que penser ?
 - Contaminé / Artefact / Pathognomonique
+~ Hémorragie toute récente, NFS normale : quelle valeur lui donner ?
 
 @ r61-v71-355-31
 = Stratégie transfusionnelle restrictive dans l’hémorragie digestive : quelle zone d’hémoglobine viser ? ⇒ 7 à 9 g/dL
 ~ Quelle zone d’hémoglobine viser quand on transfuse avec parcimonie ?
 ~ Ulcère hémorragique, 45 ans, cœur sain, culots en route : quelle cible ?
 - 11 à 13 g/dL / 4 à 5 g/dL / 13 à 15 g/dL
+~ Hémorragie digestive sans cardiopathie : quel intervalle d’hémoglobine après transfusion ?
 
 @ r61-v71-355-32
 = Hématémèse massive avec INR à 6 : quelle réversion ? ⇒ CCP et vitamine K
 ~ Quelle association corrige en urgence un surdosage en warfarine qui saigne ?
 ~ Fibrillation traitée par fluindione, vomit du sang, 70 de systolique : quelle réversion ?
 - Andexanet / Desmopressine / Fibrinogène
+~ Il saigne sous antivitamine K et s’effondre : que perfuser ?
 
 @ r61-v71-355-33
 = Hémorragie digestive : quel dosage suit l’efficacité de la réanimation ? ⇒ Lactate
 ~ Quel dosage répété doit baisser quand les tissus sont de nouveau perfusés ?
 ~ Remplissage en cours, marbrures qui s’effacent : quel dosage confirme l’amélioration ?
 - Fer sérique / Amylase / Albumine
+~ Choc hémorragique digestif : quel dosage reflète la souffrance des tissus ?
 
 @ r61-v71-353-19
 = Quel effet protecteur porte le nom d’un personnage de Mozart ? ⇒ Effet Papageno
 ~ Quel effet attend-on d’un reportage qui montre des solutions et des numéros d’aide ?
 ~ Une chanteuse raconte comment elle s’en est sortie : quel effet attendu ?
 - Effet placebo / Effet Pygmalion / Effet de halo
+~ Témoignage d’une crise suicidaire surmontée : quel effet sur le public ?
 
 @ r61-v71-353-20
 = Quel moyen de suicide l’aménagement des cellules de prison cherche-t-il à empêcher ? ⇒ Pendaison
 ~ Quel moyen explique plus de la moitié des suicides aboutis en France ?
 ~ Une unité retire les points d’accroche des chambres : quel moyen prévenir ?
 - Défenestration / Intoxication / Électrocution
+~ Suicides aboutis en France : quel moyen arrive en tête ?
 
 @ r61-v71-353-21
 = Tentatives de suicide admises à l’hôpital : quel mode domine ? ⇒ Médicaments
 ~ Que faut-il délivrer en petites quantités à un patient suicidaire ?
 ~ 17 ans, trouvée somnolente, tiroir de la mère vide : quel mode probable ?
 - Pendaison / Gaz / Noyade
+~ Gestes suicidaires non mortels : que prend-on le plus souvent ?
 
 @ r61-v71-353-22
 = Dépression du sujet âgé : quelle classe pour sa tolérance cardiaque ? ⇒ ISRS
 ~ Quelle classe d’antidépresseurs expose à l’hyponatrémie après 75 ans ?
 ~ 82 ans, ne veut plus vivre, bloc de branche à l’ECG : quelle classe ?
 - Lithium / Benzodiazépines / Agonistes dopaminergiques
+~ Dépression avec idées suicidaires après 80 ans : quel type d’antidépresseur ?
 
 @ r61-v71-363-10
 = Hanche opérée chez l’âgé : quand faire le premier lever ? ⇒ Dès le lendemain
 ~ À quel moment débuter la rééducation après une chirurgie de la hanche ?
 ~ Opérée hier d’un col fémoral, 87 ans, douleur calmée : quand la lever ?
 - À trois semaines / Après 48 heures d’alitement / Au retour chez elle
+~ Après une prothèse de hanche : quand le patient pose-t-il le pied par terre ?
 
 @ r61-v71-363-11
 = Quel bisphosphonate se perfuse une fois par an ? ⇒ Acide zolédronique
@@ -12432,42 +12449,49 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quelle violence répétée entre élèves augmente le risque suicidaire ?
 ~ 13 ans, maux de ventre le dimanche soir, plus d’amies : que dépister ?
 - Dyslexie / Précocité / Phobie des transports
+~ Collégien suicidaire : quelle violence entre élèves faut-il chercher ?
 
 @ r61-v71-353-24
 = Arme à feu ou corde plutôt que comprimés : que dire du choix masculin ? ⇒ Moyens plus létaux
 ~ Quelle raison explique trois décès masculins pour un féminin ?
 ~ 58 ans, isolé, a gardé le fusil de son père : quelle particularité masculine retenir ?
 - Biologie seule / Alcool plus rare / Suivi meilleur
+~ Les hommes meurent plus par suicide que les femmes : pour quelle raison ?
 
 @ r61-v71-353-25
 = Résident qui cesse de manger après son entrée en institution : quel équivalent suicidaire ? ⇒ Refus alimentaire
 ~ Quel comportement passif fait craindre un syndrome de glissement ?
 ~ 89 ans, tourne la tête devant la cuillère depuis le décès du mari : quel comportement ?
 - Fugue / Chute / Mutisme électif
+~ Personne âgée qui se laisse mourir : quel comportement passif le montre ?
 
 @ r61-v71-359-28
 = Pneumothorax compressif mal toléré : quel geste avant toute radiographie ? ⇒ Exsufflation
 ~ Quel geste lève un tamponnement gazeux ?
 ~ Coup de couteau, veines du cou saillantes, trachée déviée, 60 de tension : quel geste ?
 - Péricardiocentèse / Aspiration / Remplissage
+~ Détresse, tympanisme d’un côté, collapsus : quel geste immédiat ?
 
 @ r61-v71-359-29
 = Hémoptysie de 250 mL avec SpO2 à 85 % : où admettre le patient ? ⇒ Réanimation
 ~ Quelle orientation si l’intubation est à craindre ?
 ~ Crache des verres de sang, 32 cycles par minute, confus : quelle orientation ?
 - Médecine polyvalente / Domicile / Chirurgie
+~ Hémoptysie abondante avec détresse respiratoire : dans quel service ?
 
 @ r61-v71-359-30
 = Pression qui monte et tension qui chute sous ventilation : quel accident ? ⇒ Pneumothorax
 ~ Quel accident de barotraumatisme impose une aiguille immédiate ?
 ~ Asthme intubé, alarme de pression, hémithorax gauche silencieux : quel accident ?
 - Bouchon muqueux / Extubation / Embolie
+~ Ventilé, il se dégrade d’un coup : quelle complication pleurale ?
 
 @ r61-v71-359-31
 = Impossible d’intuber ni d’oxygéner : quel geste au cou ? ⇒ Cricothyrotomie
 ~ Quel geste perce la membrane située sous la pomme d’Adam ?
 ~ Glotte fermée par l’œdème, SpO2 à 50 %, masque inefficace : quel geste ?
 - Exsufflation / Bronchoscopie / Mandrin
+~ Voies aériennes bouchées, tube impossible à passer : quel geste de sauvetage ?
 
 @ r61-v71-359-32
 = Embolie pulmonaire à haut risque, hémorragie cérébrale récente : quel recours ? ⇒ Embolectomie
@@ -12480,75 +12504,88 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quel plateau technique choisir quand un objet est passé dans les voies aériennes ?
 ~ Quatre ans, avalé de travers un pois, calme, sibilant à droite : vers où ?
 - Cabinet de radiologie / Hôpital de jour / Centre dentaire
+~ Corps étranger inhalé, enfant calme : où l’envoyer ?
 
 @ r61-v71-359-34
 = BPCO : quel dispositif garantit 28 % d’oxygène quelle que soit la respiration ? ⇒ Masque Venturi
 ~ Quel dispositif utilise des raccords colorés de 24 à 60 % ?
 ~ BPCO, pH à 7,36, SpO2 à 84 %, respiration irrégulière : quel dispositif ?
 - Ballon autoremplisseur / Masque simple / Canule
+~ Oxygène chez un insuffisant respiratoire chronique : quel dispositif donne une FiO2 précise ?
 
 @ r61-v71-359-35
 = Pneumonie virale, 32 cycles par minute, PaCO2 basse : quel support ? ⇒ Oxygène à haut débit
 ~ Quel support délivre jusqu’à 60 L/min de gaz humidifié ?
 ~ Pneumocoque, masque à réserve insuffisant, bien éveillé : quel support ?
 - Oxygène en lunettes / Aérosols / PPC de nuit
+~ Hypoxémie sévère sans hypercapnie : quel support nasal proposer ?
 
 @ r61-v71-359-36
 = BPCO somnolent sous 8 L/min d’oxygène : quelle complication ? ⇒ Carbonarcose
 ~ Quelle complication neurologique vient d’une PaCO2 très élevée ?
 ~ Ambulance, masque à fond, arrive obnubilé et en sueur, mains qui flappent : quelle complication ?
 - AVC / Encéphalite / Épilepsie
+~ Trop d’oxygène chez un hypercapnique chronique : que risque-t-il ?
 
 @ r61-v71-359-37
 = BPCO en acidose, pH à 7,28 : quel support respiratoire en premier ? ⇒ Ventilation non invasive
 ~ Quel support réduit le travail du cœur dans l’œdème pulmonaire ?
 ~ OAP, épuisé, PaCO2 à 58, répond aux questions : quel support ?
 - Lunettes à oxygène / Kinésithérapie / ECMO
+~ Œdème pulmonaire hypercapnique, patient conscient : quel support proposer ?
 
 @ r61-v71-359-38
 = Hémoptysie massive : quel examen permet d’emboliser ? ⇒ Artériographie bronchique
 ~ Quel examen interventionnel tarit le saignement d’une mucoviscidose ?
 ~ Mucoviscidose, 300 mL de sang rouge en une nuit : quel examen ?
 - Cœlioscopie / Coronarographie / Fibroscopie seule
+~ Crachats de sang abondants : quel examen repère et bouche le vaisseau en cause ?
 
 @ r61-v71-353-26
 = En France, quel groupe d’âge détient le taux de suicide maximal ? ⇒ 85 ans et plus
 ~ Quel groupe d’âge la prévention du suicide oublie-t-elle souvent ?
 ~ Un élu veut cibler le taux de suicide le plus fort : quel groupe ?
 - 35 à 44 ans / 60 à 64 ans / Moins de 20 ans
+~ Taux de suicide selon l’âge : où se situe le pic en France ?
 
 @ r61-v71-353-27
 = Hausse des passages aux urgences pour geste suicidaire depuis 2020 : quel public ? ⇒ Adolescentes et jeunes femmes
 ~ Quel public a vu ses hospitalisations pour auto-agression doubler ?
 ~ Un service d’urgence compare 2019 et 2023 : quel public augmente le plus ?
 - Agriculteurs / Soignants / Hommes divorcés
+~ Gestes suicidaires en hausse depuis 2020 : dans quelle population ?
 
 @ r61-v71-353-28
 = Reportages répétés sur un suicide célèbre : quel effet redouter ? ⇒ Effet Werther
 ~ Quel effet d’imitation porte le nom d’un héros de Goethe ?
 ~ Un chanteur meurt, les urgences se remplissent dans la semaine : quel effet ?
 - Effet nocebo / Effet Hawthorne / Effet de masse
+~ Suicide raconté en détail à la télévision : quel effet craindre ?
 
 @ r61-v71-353-29
 = Quel sexe consulte moins et décède plus, chez les jeunes ? ⇒ Garçons
 ~ Entre 15 et 24 ans, qui meurt le plus par suicide ?
 ~ Un lycée prépare une action de prévention des décès : quel public repérer ?
 - Aînés de fratrie / Internes / Élèves de seconde
+~ Suicide des jeunes : quel sexe est le plus touché par les décès ?
 
 @ r61-v71-353-30
 = Suicide des agriculteurs : quelle difficulté financière revient le plus ? ⇒ Surendettement
 ~ Quelle situation économique la MSA repère-t-elle comme facteur de risque ?
 ~ Éleveur, 53 ans, lettres de la banque non ouvertes : quel facteur explorer ?
 - Héritage / Expropriation / Divorce
+~ Suicide en milieu agricole : quel problème d’argent repérer ?
 
 @ r61-v71-353-31
 = Suicide des mères dans l’année suivant la naissance : quelle place parmi leurs décès ? ⇒ Premier rang
 ~ Quelle place occupe le suicide dans l’enquête nationale sur la mortalité maternelle ?
 ~ Une maternité révise ses priorités après l’enquête nationale : quelle place pour le suicide ?
 - Quatrième rang / Dernier rang / Huitième rang
+~ Mortalité maternelle en France : à quel rang se place le suicide ?
 
 @ r61-v71-353-32
 = Après 75 ans, derrière quels symptômes une dépression se cache-t-elle souvent ? ⇒ Plaintes somatiques
 ~ Quels symptômes trompeurs masquent une humeur triste chez un octogénaire ?
 ~ 79 ans, douleurs diffuses, constipation, bilans normaux, ne voit plus personne : quels symptômes ?
 - Plaintes délirantes / Plaintes mnésiques seules / Plaintes visuelles
+~ Dépression masquée du sujet âgé : par quels symptômes se montre-t-elle ?

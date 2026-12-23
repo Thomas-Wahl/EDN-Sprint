@@ -3191,6 +3191,7 @@ x L’arrêt du traitement est libre après 1 mois sans crise ⇄ L’arrêt se 
 = Range chaque élément : plutôt crise épileptique ou plutôt syncope ? ⇒ Épilepsie : morsure latérale, confusion prolongée
 ~ Perte de connaissance : épilepsie ou syncope ?
 ~ Trie les indices : plutôt crise ou plutôt syncope.
+~ Il est tombé sans connaissance : cet indice plaide-t-il pour l’épilepsie ou la syncope ?
 
 @ r61-epi-e-eme1
 = État de mal épileptique tonico-clonique : définition hors crise prolongée ? ⇒ Crises sans retour de conscience
@@ -3321,6 +3322,7 @@ x L’un des parents est en général épileptique ⇄ Les parents sont souvent 
 ~ Fourmis de la main à la bouche, puis mal de tête : quel diagnostic ?
 ~ Une marche lente de fourmillements puis une céphalée : quel diagnostic ?
 - Hypocalcémie / Syndrome du canal carpien
+~ Picotements gagnant main puis joue en vingt minutes, puis céphalée : quel diagnostic ?
 
 @ r61-epi-t3-tem1
 = Témoin d’une crise tonico-clonique : geste à éviter ? ⇒ Maintenir la personne de force
@@ -8816,6 +8818,7 @@ x Il faut masser les rougeurs ⇄ Masser une rougeur aggrave la peau
 ~ Priapisme ischémique : que faire si la ponction ne suffit pas ?
 ~ Érection prolongée non levée par l’aspiration : que proposer ensuite ?
 - Toxine botulique / Corticoïde local
+~ Priapisme, sang aspiré mais verge toujours rigide : quel traitement ensuite ?
 
 @ r61-derec-d-pri1
 = Érection prolongée sans désir ni stimulation : diagnostic ? ⇒ Priapisme
@@ -14607,6 +14610,7 @@ x Une radiographie des sinus est nécessaire au diagnostic ⇄ Le diagnostic de 
 = Complications de la rhinopharyngite à surveiller chez l’enfant ? ⇒ Otite moyenne aiguë ; Conjonctivite purulente ; Laryngite
 ~ Un rhume d’enfant qui tourne mal : que craindre ?
 ~ Quelles infections peuvent suivre un rhume de l’enfant ?
+~ Enfant enrhumé, la fièvre revient : quelles complications infectieuses chercher ?
 
 @ r61-sin-rhinopharyngite
 = Jeune enfant, rhinorrhée, fièvre modérée, toux, tympans normaux : diagnostic ? ⇒ Rhinopharyngite aiguë
@@ -14996,6 +15000,7 @@ x L’œil est à l’abri ⇄ L’œil peut être menacé
 ~ Combien d’épisodes de rhume par an restent normaux chez le petit enfant ?
 ~ Enfant en crèche toujours enrhumé : quel nombre annuel est attendu ?
 - 2 au plus / 15 à 18 / 30 à 35
+~ Parents inquiets des rhumes répétés à la crèche : quel nombre annuel est normal ?
 
 @ r61-v70-148-19
 = Rhinite perannuelle, tests cutanés négatifs, éosinophiles nasaux élevés : quel nom ? ⇒ NARES
@@ -15382,6 +15387,7 @@ x Elle touche surtout l’enfant de 3 ans ⇄ Elle touche surtout l’adolescent
 ~ Mononucléose qui gêne la respiration : que donner ?
 ~ Amygdales énormes à EBV, patient qui étouffe : quel médicament ?
 - Immunoglobulines / Adrénaline sous-cutanée
+~ EBV et amygdales obstruant la gorge : quel traitement soulage ?
 
 @ r61-ang-ov1-amox
 = Angine, test de diagnostic rapide positif, sans allergie : traitement ? ⇒ Amoxicilline orale
@@ -15494,6 +15500,7 @@ x Elle touche surtout l’enfant de 3 ans ⇄ Elle touche surtout l’adolescent
 = Examens et traitement devant une angine ulcéro-nécrotique ? ⇒ NFS ; Sérologie syphilitique ; Amoxicilline ou métronidazole si Vincent ; Biopsie si ulcération persistante
 ~ Angine ulcérée et nécrosée : que demander, que donner ?
 ~ Ulcères nécrotiques de la gorge : quelle conduite ?
+~ Ulcération d’une amygdale, haleine fétide : quel bilan, quel traitement ?
 
 @ r61-ang-v-mcisaac
 = Critères du score de Mac Isaac chez l’adulte ? ⇒ Fièvre > 38 °C ; Absence de toux ; Adénopathies cervicales sensibles
@@ -17356,6 +17363,7 @@ x Une PPC efficace interdit la conduite ⇄ Une PPC efficace permet la reprise
 ~ Risque vital de l’anesthésie en France : vrai ou faux ?
 + Le score ASA influe ⇄ Le groupe sanguin influe
 + L’hypovolémie mal compensée en est une cause ⇄ La douleur en est une cause
+~ Sécurité de l’anesthésie, les chiffres de décès : vrai ou faux ?
 
 @ r61-ang-x2-dip1
 = Angine diphtérique : vrai ou faux ? ⇒ Vrai/Faux
@@ -17363,6 +17371,7 @@ x Une PPC efficace interdit la conduite ⇄ Une PPC efficace permet la reprise
 ~ Membranes grises sur les amygdales : vrai ou faux ?
 x Le traitement attend le résultat ⇄ Le sérum est donné en urgence
 x La maladie est à déclaration facultative ⇄ La maladie est à déclaration obligatoire
+~ Gorge, toxine et vaccination, la diphtérie : vrai ou faux ?
 
 @ r61-osp-a-epi1
 = Fragilité osseuse en chiffres : vrai ou faux ? ⇒ Évaluer
@@ -18714,12 +18723,14 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Trois critères de Fried chez une aînée : quel statut ?
 ~ Amaigrie, lente et épuisée : comment la classer selon Fried ?
 - Sarcopénique sévère / Grabataire / En fin de vie
+~ Fatigue, marche lente et poids perdu à 82 ans : quel statut selon Fried ?
 
 @ edn-117-01-v58
 = Quelle proportion de la population française est atteinte de psoriasis ? ⇒ Environ 2 à 4 %
 ~ Psoriasis : combien de Français touchés ?
 ~ Quelle est la fréquence du psoriasis ?
 - Environ 8 à 12 % / Environ 50 % / Environ 1 pour 10 000
+~ Sur cent Français, combien ont un psoriasis ?
 
 @ r61-anst-d3-mort1
 = Décès imputables à l’anesthésie : principal facteur ? ⇒ Défaut de surveillance postopératoire
@@ -18733,18 +18744,21 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quel est le risque de mourir de la seule anesthésie ?
 ~ Mortalité purement anesthésique : quel ordre de grandeur ?
 - Environ 1 pour 100 / Environ 1 pour 5 000 / Environ 1 pour 2 500
+~ Un patient craint de ne pas se réveiller du bloc : quel chiffre lui donner ?
 
 @ r61-ang-a-epi1
 = Angine de l’enfant : part du streptocoque du groupe A ? ⇒ 25 à 40 %
 ~ Mal de gorge d’un écolier : quelle probabilité de streptocoque ?
 ~ Quelle proportion d’angines d’enfant est streptococcique ?
 - 5 à 10 % / 50 à 70 % / 80 à 90 %
+~ Cent enfants avec une angine : combien ont un streptocoque A ?
 
 @ r61-erd-cause-principale
 = Principale cause d’exanthème chez l’enfant ? ⇒ Infection virale
 ~ Éruption fébrile d’un enfant : quelle cause domine ?
 ~ Enfant couvert de taches rouges : quelle origine est la plus banale ?
 - Maladie auto-immune / Infection fongique / Piqûres d’insectes
+~ Exanthème fébrile du petit enfant : quel type de cause est le plus fréquent ?
 
 @ r61-hbpr-b3-psa1
 = SBAU évoquant une HBP : condition pour doser le PSA ? ⇒ Espérance de vie > 10 ans
@@ -19537,6 +19551,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Quels éléments font la gravité d’une chute chez le sujet âgé ? ⇒ Station au sol de plus d’une heure ; Incapacité à se relever seul ; Traumatisme crânien sous anticoagulant ; Chute précédée d’une perte de connaissance
 ~ Aîné tombé : quels signes de gravité ?
 ~ Quand une chute est-elle grave après 75 ans ?
+~ Il est resté par terre après sa chute : quels éléments de gravité ?
 
 @ r61-hbpr-l3-dem1
 = SBAU évoquant une HBP : examens de la démarche initiale ? ⇒ Toucher rectal ; Bandelette urinaire ; Débitmétrie selon le contexte
@@ -20819,6 +20834,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Traitement hormonal de la ménopause : vrai ou faux ? ⇒ Œstrogène, de préférence transdermique, plus progestatif si utérus
 ~ Hormones à la ménopause : vrai ou faux ?
 ~ THM : bénéfices et risques. Vrai ou faux ?
+~ Bouffées de chaleur, traitement par hormones : vrai ou faux ?
 
 @ r61-tme-kine
 = Kinésithérapie du sujet âgé chuteur : vrai ou faux ? ⇒ Équilibre, renforcement, relever du sol
@@ -21939,6 +21955,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Cascade gériatrique ou cercle vicieux ? ⇒ Cascade : décompensations successives d’organes ; cercle vicieux : boucle qui s’auto-entretient
 ~ Sujet âgé : l’enchaînement est-il une cascade ou un cercle vicieux ?
 ~ Classe chaque suite d’événements : cascade ou cercle vicieux.
+~ Un problème en entraîne un autre ou s’entretient lui-même : cascade ou cercle ?
 
 @ r61-dlre-paliers
 = Antalgique de palier 1 ou de palier 2-3 chez l’enfant ? ⇒ Tramadol : palier 2
@@ -26022,6 +26039,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Que peut montrer un corps privé de sang cérébral dix secondes ?
 ~ Prise de sang, elle pâlit, tombe, ses bras bougent : quels mouvements attendus ?
 - Marche tonico-clonique complète / Mouvements de pédalage / Tremblement de repos
+~ Syncope convulsivante : que voient les témoins sans que ce soit une épilepsie ?
 
 @ r61-v71-105-27
 = Pâleur, chute, clonies de cinq secondes, réveil lucide : quel diagnostic ? ⇒ Syncope convulsivante
@@ -27083,36 +27101,42 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quel traitement anti-inflammatoire améliore la récupération d’une paralysie faciale a frigore ?
 ~ Bouche de travers depuis hier soir, tympan normal, aucune vésicule : quel traitement ?
 - Aciclovir seul / Antibiothérapie / Anticoagulants
+~ Paralysie faciale a frigore vue tôt : quel traitement débuter ?
 
 @ r61-v71-101-27
 = Diabétique avec paralysie faciale a frigore : quel traitement garde-t-on, glycémie surveillée ? ⇒ Corticoïdes oraux
 ~ Quels comprimés, pris le matin pendant une semaine, traitent la paralysie a frigore ?
 ~ 62 ans, HbA1c 7,4 %, joue flasque depuis ce matin : quel traitement ?
 - Antiviraux seuls / Antiagrégants / Sulfamides
+~ Paralysie faciale a frigore du diabétique : que prescrire malgré la glycémie ?
 
 @ r61-v71-101-28
 = Paralysie faciale toujours complète : à partir de quand juger l’évolution anormale ? ⇒ 3 mois
 ~ Sans aucun mouvement revenu, à quelle échéance remettre en cause le diagnostic a frigore ?
 ~ Elle ne ferme toujours pas l’œil depuis l’été : quel délai alerte ?
 - 2 semaines / 1 an / 2 ans
+~ Paralysie faciale sans récupération : après quel délai demander une IRM ?
 
 @ r61-v71-101-29
 = Fibres salivaires réinnervant la glande lacrymale : larmes de quel animal ? ⇒ Crocodile
 ~ Quel reptile donne son nom au larmoiement gustatif après paralysie faciale ?
 ~ Un œil coule à chaque bouchée, un an après la paralysie : quel animal ?
 - Serpent / Lézard / Phoque
+~ Séquelle d’une paralysie faciale : il larmoie en mangeant, de quel animal parle-t-on ?
 
 @ r61-v71-101-30
 = Mouvement involontaire accompagnant un mouvement volontaire du visage : quel terme ? ⇒ Syncinésie
 ~ Comment nomme-t-on deux mouvements du visage devenus indissociables ?
 ~ Sa bouche se relève dès qu’elle cligne, un an après : quel terme ?
 - Tic / Clonie / Parésie
+~ Séquelle d’une paralysie faciale : l’œil se ferme quand il sourit, quel terme ?
 
 @ r61-v71-101-31
 = Œil sec par inocclusion : quel test colore une ulcération de la cornée ? ⇒ Test à la fluorescéine
 ~ Quel test montre en vert une kératite d’exposition ?
 ~ Paupière ouverte la nuit, œil rouge et douloureux au réveil : quel test ?
 - Test de Lancaster / Angiographie / Topographie
+~ Paralysie faciale et œil douloureux : quel test à la lampe bleue ?
 
 @ r61-v71-101-32
 = Quel implant fait descendre par son poids une paupière paralysée ? ⇒ Plaque d’or
@@ -27125,30 +27149,35 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quel tableau du premier jour fait craindre des séquelles ?
 ~ Aucun mouvement du visage dès le premier matin : quel élément retenir ?
 - Larmoiement / Sécheresse buccale / Otalgie
+~ Paralysie faciale a frigore : quel signe initial est de mauvais pronostic ?
 
 @ r61-v71-101-34
 = Prévenir la kératite d’exposition après paralysie faciale : quelles mesures au coucher ? ⇒ Pommade et occlusion
 ~ Comment protéger la cornée pendant le sommeil quand la paupière ne ferme plus ?
 ~ Son œil reste entrouvert pendant le sommeil : que lui conseiller ?
 - Bains d’yeux / Collyre antibiotique / Sutures
+~ Paralysie faciale : quels soins de l’œil pour la nuit ?
 
 @ r61-v71-101-35
 = Quelle technique de rééducation favorise le spasme de l’hémiface ? ⇒ Électrostimulation
 ~ Quel procédé faut-il bannir de la kinésithérapie d’une paralysie faciale périphérique ?
 ~ Son kinésithérapeute veut stimuler la joue par un courant : quelle technique refuser ?
 - Biofeedback / Étirement manuel / Orthophonie
+~ Rééducation d’une paralysie faciale : quelle méthode est à proscrire ?
 
 @ r61-v71-126-10
 = Diabétique sous thiazidique et bêtabloquant : quel trouble sexuel est favorisé ? ⇒ Dysfonction érectile
 ~ Quel trouble sexuel fait dépister diabète, tabac et cholestérol ?
 ~ 56 ans, fume, plus aucun rapport possible depuis l’hiver : quel trouble ?
 - Andropause / Anorgasmie / Hypospermie
+~ Trouble sexuel de l’homme diabétique : lequel est le plus fréquent ?
 
 @ r61-v71-126-11
 = Avant un inhibiteur de la PDE5 : quelle maladie faut-il rechercher ? ⇒ Maladie coronaire
 ~ Quelle maladie rend risquée la reprise de l’activité sexuelle ?
 ~ 59 ans, gêne au deuxième étage, demande du tadalafil : quelle maladie écarter ?
 - Lithiase / Asthme / Hépatite
+~ Trouble de l’érection à 58 ans : quelle maladie artérielle cherche-t-on derrière ?
 
 @ r61-v71-126-12
 = Quelle prostaglandine s’injecte dans le corps caverneux ? ⇒ Alprostadil
@@ -27161,36 +27190,42 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quel test de Dubois explore vite la mémoire épisodique ?
 ~ Oublie les rendez-vous, l’indice ne l’aide pas : quel test rapide ?
 - Trail making test / MoCA / Codex
+~ Troubles de mémoire en consultation : quel test verbal bref avec indices ?
 
 @ r61-v71-132-25
 = Quel score radiologique cote la taille de la corne temporale ? ⇒ Score de Scheltens
 ~ Atrophie de l’hippocampe cotée de 0 à 4 à l’IRM : quel score ?
 ~ Compte rendu : « 3/4 à gauche, coupe coronale T1 » : quel score ?
 - Score ASPECTS / Score NIHSS / Score UPDRS
+~ IRM d’un trouble de mémoire : quel score juge les hippocampes ?
 
 @ r61-v71-144-03
 = Flash-back, évitement et hypervigilance depuis plus d’un mois : quel trouble ? ⇒ État de stress post-traumatique
 ~ Quel trouble fait revivre sans cesse une scène violente ?
 ~ A trouvé son frère pendu, revoit la scène chaque nuit, évite la maison : quel trouble ?
 - Schizophrénie / Phobie sociale / Manie
+~ Deuil après une mort violente, cauchemars et reviviscences : quel trouble ?
 
 @ r61-v71-144-04
 = Rêver du défunt ou lui parler tout bas : comment l’interpréter ? ⇒ Phénomène normal
 ~ Quelle valeur donner à une brève sensation de présence du disparu ?
 ~ Veuve depuis un mois, met deux assiettes puis se reprend : que penser ?
 - Délire / Hallucinose / Confusion
+~ Deuil : il a cru entendre la voix de sa femme, est-ce pathologique ?
 
 @ r61-v71-147-12
 = Quelle température définit la fièvre, mesurée sans effort ni couverture ? ⇒ 38 °C
 ~ Avant trois mois : à partir de quelle température consulter sans délai ?
 ~ Six semaines, tète moins, chaud au front : quelle température fait partir ?
 - 36,9 °C / 39 °C / 37 °C
+~ Bébé couvert ou bébé malade : quelle température affirme la fièvre ?
 
 @ r61-v71-147-13
 = Mercure interdit : quel appareil le remplace à domicile ? ⇒ Thermomètre électronique
 ~ Quel appareil à embout souple convient au nourrisson ?
 ~ Jeunes parents, préparent la pharmacie du bébé : quel appareil acheter ?
 - Tétine à cristaux / Montre connectée / Sonde cutanée
+~ Prendre la température d’un bébé : avec quel matériel ?
 
 @ r61-v71-104-20
 = Première poussée de SEP : quel tableau annonce une évolution plus favorable ? ⇒ Névrite optique isolée
@@ -27215,18 +27250,21 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Adulte de 80 kg, stylo d’adrénaline en intramusculaire : quelle dose ?
 ~ Piqué par une guêpe, 95 kg, tension à 70, cuisse découverte : quelle dose ?
 - 2 mg / 0,01 mg / 10 mg
+~ Anaphylaxie de l’adulte : combien d’adrénaline dans la cuisse ?
 
 @ r61-v71-115-13
 = Angioœdème bradykinique : quel antagoniste du récepteur B2 injecter ? ⇒ Icatibant
 ~ Quel médicament bloque le récepteur B2 de la bradykinine ?
 ~ Langue énorme sous énalapril, aucune urticaire, adrénaline sans effet : quel médicament ?
 - Méthylprednisolone / Cétirizine / Salbutamol
+~ Gonflement de la langue sous IEC : quel traitement spécifique ?
 
 @ r61-v71-115-14
 = Quel marqueur du mastocyte doser entre 30 minutes et 2 heures ? ⇒ Tryptase
 ~ Quel dosage sanguin affirme une dégranulation des mastocytes ?
 ~ Collapsus à l’induction, rougeur diffuse, tension remontée : quel dosage ?
 - Lactate / Troponine / Myoglobine
+~ Suspicion de choc anaphylactique : quel dosage le confirme après coup ?
 
 @ r61-v71-115-15
 = Sartan, IEC, gliptine, sacubitril : quel accident commun redouter ? ⇒ Angioœdème
@@ -27239,33 +27277,39 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quel accident s’annonce par un malaise et un prurit des extrémités ?
 ~ Ceftriaxone en cours, paumes qui grattent, angoisse, pouls 120 : que redouter ?
 - Phlébite / Colique / Crise d’angoisse
+~ Ça gratte aux mains et aux pieds après une injection : à quoi se préparer ?
 
 @ r61-v71-115-17
 = Choc, bronchospasme, mais cœur qui bat encore : quel grade de Ring et Messmer ? ⇒ Grade III
 ~ Quel grade précède l’arrêt cardiaque dans l’anaphylaxie ?
 ~ Tension à 55, sibilants, inconscient, pouls perçu : quel grade ?
 - Grade 0 / Grade V / Grade VI
+~ Anaphylaxie avec collapsus et bronches serrées : quel grade ?
 
 @ r61-v71-150-05
 = Tympan rosé, reliefs visibles, rhinopharyngite : quel diagnostic ? ⇒ Otite congestive
 ~ Quelle atteinte virale rougit le tympan sans le bomber ?
 ~ Trois ans, nez qui coule, tympan rouge aux reliefs nets : quel diagnostic ?
 - Otite séreuse / Otite externe / Otite barotraumatique
+~ Fièvre et tympan simplement rosé, non bombé : quel diagnostic ?
 
 @ r61-v71-150-06
 = Où se projette le cône lumineux d’un tympan sain ? ⇒ Antéro-inférieur
 ~ Quel quadrant brille à l’otoscopie d’une oreille saine ?
 ~ Otoscopie droite, reflet triangulaire vers cinq heures : quel quadrant ?
 - Postérieur haut / Antéro-supérieur / Flaccide
+~ Tympan normal : vers où regarder pour trouver le reflet de la lampe ?
 
 @ r61-v71-150-07
 = Quelle inflammation du tympan fait des bulles pendant une grippe ? ⇒ Myringite phlycténulaire
 ~ Bulles hémorragiques du tympan et otalgie brutale : quel diagnostic ?
 ~ Rhume, douleur atroce puis goutte de sang et soulagement : quel diagnostic ?
 - Perforation / Bouchon / Mastoïdite
+~ Otalgie très violente, bulles sur la membrane : quel diagnostic ?
 
 @ r61-v71-150-08
 = Cérumen obstruant et fièvre inexpliquée du nourrisson : que faire ? ⇒ Nettoyer le conduit
 ~ Quel geste précède toute décision quand le tympan est invisible ?
 ~ 13 mois, 39 °C, bouchon brun à droite, grincheux : que faire ?
 - Mettre des gouttes / Mesurer la CRP / Rassurer
+~ Tympan caché, enfant fébrile : que faire avant de parler d’otite ?

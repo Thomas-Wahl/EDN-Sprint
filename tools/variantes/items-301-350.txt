@@ -1764,6 +1764,7 @@ x Le dépistage s’arrête après guérison d’une hépatite C ⇄ Le dépista
 = Carcinome épidermoïde ou adénocarcinome de l’œsophage ? ⇒ Endobrachyœsophage : adénocarcinome
 ~ Œsophage : quel cancer pour quel terrain ? Trie.
 ~ Tabac-alcool ou reflux : quel cancer ?
+~ Cancers de l’œsophage : cet élément va-t-il avec l’épidermoïde ou l’adénocarcinome ?
 
 @ lot-305-02
 = Lésions augmentant le risque de cancer de l’œsophage ? ⇒ Endobrachyœsophage ; Sténose caustique ancienne ; Achalasie ; Antécédent de cancer ORL
@@ -2019,6 +2020,7 @@ x Elle disparaît toute seule ⇄ Elle s’aggrave peu à peu
 = Associe chaque examen d’imagerie à son rôle. ⇒ Radiographie : première intention ; IRM : extension locale ; scanner : corticale ; TEP ou scintigraphie : autres lésions
 ~ Relie chaque image à son rôle devant une tumeur de l’os.
 ~ Radio, IRM, scanner : à quoi sert chacun ?
+~ Tumeur osseuse : pourquoi demander chacune de ces images ?
 
 @ lot-307-07
 = Enquête devant une métastase osseuse révélatrice d’un cancer ? ⇒ Examen des seins ; Toucher rectal et PSA ; Scanner thoraco-abdomino-pelvien ; Biopsie de la lésion osseuse
@@ -2585,6 +2587,7 @@ x Le traitement est le même quelle que soit l’histologie ⇄ L’histologie g
 = Altérations à rechercher sur un adénocarcinome bronchique avancé ? ⇒ Mutation EGFR ; Réarrangement ALK ; Expression de PD-L1 ; Réarrangement ROS1
 ~ Adénocarcinome bronchique avancé : quelles cibles chercher sur la biopsie ?
 ~ Quels tests moléculaires orientent le traitement d’un adénocarcinome du poumon ?
+~ Cancer du poumon non épidermoïde métastatique : quelles anomalies génétiques chercher ?
 
 @ r61-kbp-n-cpc1
 = Cancer bronchique à petites cellules : caractéristiques ? ⇒ Tabagique ; Central ; Paranéoplasique ; Chimiosensible
@@ -3038,6 +3041,7 @@ x Le cannabis fumé est sans effet ⇄ Le cannabis fumé augmente le risque
 ~ Ponction transthoracique d’un nodule : que chercher sur le cliché de contrôle ?
 ~ Douleur et dyspnée après une biopsie transthoracique : à quoi penser ?
 - Pneumonie / Rupture de l’œsophage / Chylothorax
+~ Ponction d’un nodule du poumon sous scanner : quel incident surveiller ?
 
 @ r61-v70-309-01
 = Cancer bronchique du non-fumeur : quel type histologique ? ⇒ Adénocarcinome
@@ -7736,6 +7740,7 @@ x Le VIH ne se teste pas ⇄ Le VIH se teste
 ~ Avant la chimiothérapie d’un Burkitt : quelle perfusion prévoir ?
 ~ Quelle première précaution protège le rein d’une lyse ?
 - Diurétique épargneur / Jeûne / Apport de phosphore
+~ Chimiothérapie d’un lymphome très volumineux : comment protéger les reins ?
 
 @ r61-v70-319-12
 = Rasburicase : quel déficit enzymatique rechercher avant ? ⇒ G6PD
@@ -7761,6 +7766,7 @@ x Le VIH ne se teste pas ⇄ Le VIH se teste
 ~ Visage œdématié et cyanose : comment installer le patient ?
 ~ Quelle installation diminue la pression veineuse céphalique ?
 - Décubitus latéral gauche / Accroupie / Trendelenburg
+~ Compression de la veine cave : dans quelle posture attendre les secours ?
 
 @ r61-v70-319-16
 = Neutropénie fébrile après chimiothérapie de lymphome : quel seuil de neutrophiles ? ⇒ < 0,5 G/L
@@ -7797,6 +7803,7 @@ x Le VIH ne se teste pas ⇄ Le VIH se teste
 ~ Compression cave débutante : que remarque le patient le matin ?
 ~ Quel signe facial matinal annonce une compression de la veine cave ?
 - Pâleur du nez / Lèvres sèches / Chute des cils
+~ Syndrome cave supérieur débutant : que voit-on autour des yeux le matin ?
 
 @ r61-v70-319-22
 = Score de Deauville : à quoi compare-t-on la fixation tumorale ? ⇒ Au foie et au médiastin
@@ -12468,6 +12475,7 @@ x Une diurèse normale est la règle ⇄ Une oligurie est fréquente
 = Signes évoquant une brûlure des voies aériennes ? ⇒ Suies dans la cavité buccale ; Voix rauque ; Vibrisses brûlées ; Stridor
 ~ Brûlé du visage : quels signes d’atteinte des voies aériennes ?
 ~ Incendie : que chercher dans la bouche, le nez et la voix ?
+~ Victime d’un feu en espace clos : quels indices d’inhalation au visage ?
 
 @ r61-brul-w-loc
 = Brûlure superficielle peu étendue : soin local après refroidissement ? ⇒ Pansement gras
@@ -12516,6 +12524,7 @@ x Une diurèse normale est la règle ⇄ Une oligurie est fréquente
 = Hémothorax drainé : critères de thoracotomie ? ⇒ Drainage initial supérieur à 1 500 mL ; Débit supérieur à 200 mL/h pendant 2-4 h ; Instabilité hémodynamique persistante
 ~ Drain thoracique qui donne du sang : quand opérer ?
 ~ Hémothorax : quels chiffres mènent au bloc ?
+~ Plaie du thorax, le bocal se remplit : quels volumes décident l’opération ?
 
 @ r61-mb-f-os1
 = Suspicion de fracture d’un membre : examen à faire avant toute immobilisation ? ⇒ Pouls et sensibilité en aval
@@ -12685,6 +12694,7 @@ x On assoit le blessé pour l’examiner ⇄ On garde le blessé allongé, tête
 = Profondeur de brûlure et aspect : appariez. ⇒ Appariement
 ~ Brûlure : quel aspect pour quel degré ?
 ~ Relie chaque profondeur de brûlure à ce que l’on voit.
+~ Rougeur, bulles ou peau cartonnée : à quel degré correspond chaque aspect ?
 
 @ r61-mb-o-inh1
 = Inhalation de fumées d’incendie : prise en charge ? ⇒ FiO2 maximale ; Hydroxocobalamine si cyanure suspecté ; Intubation précoce si atteinte laryngée ; Caisson hyperbare discuté
@@ -12743,12 +12753,14 @@ x On assoit le blessé pour l’examiner ⇄ On garde le blessé allongé, tête
 = Signes de brûlure des voies aériennes ? ⇒ Crachats noirs ; Dysphonie ; Stridor ; Vibrisses brûlées
 ~ Voies aériennes brûlées : à quoi le voit-on ?
 ~ Après un feu, quels signes respiratoires alertent ?
+~ Sorti d’un feu, il tousse et parle mal : quels signes font craindre l’œdème laryngé ?
 
 @ r61-mb-u2-hth1
 = Hémothorax drainé : débit imposant une thoracotomie ? ⇒ > 200 mL/h pendant 2-4 h
 ~ Drain thoracique hémorragique : à partir de quel débit ouvrir ?
 ~ Hémothorax qui continue : quel seuil horaire impose le bloc ?
 - > 20 mL/h dès la pose / > 300 mL sur 48 h
+~ Sang dans le drain heure après heure : quel débit fait ouvrir le thorax ?
 
 @ r61-mb-vasc-neuro
 = Examen indispensable avant et après toute réduction d’une fracture ? ⇒ Vasculonerveux d’aval
@@ -13415,6 +13427,7 @@ x La dent remise tient seule ⇄ Une contention la maintient quelques jours
 = Pommette aplatie après un choc : bilan à prescrire ? ⇒ Scanner avec reconstructions 3D ; Examen ophtalmologique ; Test de Lancaster si diplopie
 ~ Pommette enfoncée : quels examens ?
 ~ Fracture probable du zygoma : quel bilan ?
+~ Coup de poing sur la joue, vision double : quel bilan ?
 
 @ r61-tf-i-cnd1
 = Fracture du condyle mandibulaire : séquelles ? ⇒ Ankylose temporo-mandibulaire ; Limitation définitive de l’ouverture buccale ; Asymétrie faciale ; Rétrognathie chez l’enfant
@@ -15116,6 +15129,7 @@ x Les médicaments sont rarement en cause ⇄ Les médicaments sont souvent en c
 ~ Coma dans un incendie avec lactates à 10 mmol/L : quel antidote ?
 ~ Cyanure des fumées : par quoi le neutraliser ?
 - Bleu de méthylène / Fomépizole
+~ Fumées toxiques et collapsus : quel antidote du cyanure injecter ?
 
 @ r61-tox-p-sta1
 = Intoxication aux stabilisants de membrane : éléments exacts ? ⇒ QRS > 100 ms est un signe de gravité ; Bicarbonate de sodium molaire ; Surveillance scopée
@@ -21772,6 +21786,7 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 = Causes fréquentes retrouvées après une mort inattendue du nourrisson ? ⇒ Infection ; Accident de couchage ; Maltraitance ; Trouble du rythme cardiaque
 ~ Mort inattendue du nourrisson : que trouve-t-on ensuite ?
 ~ Bilan après une mort inattendue : quelles causes ?
+~ Bébé retrouvé mort dans son lit : quelles explications l’enquête peut-elle donner ?
 
 @ r61-mgn-n-cau2
 = MIN : proportion de cas avec cause retrouvée ? ⇒ Environ la moitié
@@ -22468,6 +22483,7 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 = Insuffisance rénale aiguë : situations imposant un avis néphrologique rapide ? ⇒ Microangiopathie thrombotique ; Indication d’épuration ; Syndrome glomérulaire
 ~ IRA : quand le néphrologue doit-il voir le patient vite ?
 ~ IRA : quels tableaux justifient un transfert en néphrologie ?
+~ Créatinine qui flambe : quels tableaux imposent le spécialiste dans la journée ?
 
 @ r61-ira-bilan
 = Examen d’imagerie à faire devant toute IRA ? ⇒ Échographie rénale
@@ -22594,6 +22610,7 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 = IRA : situations imposant un avis néphrologique ? ⇒ Rein unique ; Patient transplanté ; Suspicion de glomérulonéphrite
 ~ IRA : quels terrains ou soupçons font appeler le néphrologue ?
 ~ Créatinine en hausse : chez qui demander l’avis sans attendre ?
+~ Rein fragile ou maladie suspecte : dans quels cas appeler tôt le néphrologue ?
 
 @ r61-ira-hyperk-ecg
 = Examen à faire immédiatement devant une kaliémie à 6,8 mmol/L ? ⇒ ECG
@@ -22634,6 +22651,7 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 = Insuffisance rénale aiguë : situations imposant un avis néphrologique ? ⇒ Suspicion de GN rapidement progressive ; Microangiopathie thrombotique ; Hyperkaliémie réfractaire
 ~ IRA : quelles situations graves appellent le néphrologue ?
 ~ Quels constats au cours d’une IRA mènent au néphrologue ?
+~ Insuffisance rénale aiguë inhabituelle : quels constats ne tolèrent aucun retard ?
 
 @ r61-ira-nau
 = Range chaque résultat urinaire : IRA fonctionnelle ou nécrose tubulaire ? ⇒ Fonctionnelle : FENa < 1 %, Na urinaire bas ; NTA : FENa > 2 %
@@ -25803,6 +25821,7 @@ x Les plaquettes sont dosées une seule fois ⇄ Les plaquettes sont dosées de 
 ~ Globe vésical, bilan : vrai ou faux ?
 + Un ECBU est prélevé au sondage ⇄ Un ECBU est prélevé à un mois
 + Un fécalome est recherché ⇄ Une hernie hiatale est recherchée
+~ Bilan entourant le drainage d’une rétention : vrai ou faux ?
 
 @ r61-rau-o3-bil1
 = Rétention aiguë d’urine : bilan initial, vrai ou faux ? ⇒ Vrai/Faux
@@ -25810,6 +25829,7 @@ x Les plaquettes sont dosées une seule fois ⇄ Les plaquettes sont dosées de 
 ~ Rétention d’urine, biologie : vrai ou faux ?
 + Une levée d’obstacle est à surveiller ⇄ Une oligurie est attendue après sondage
 + Une échographie cherche une dilatation ⇄ Une urographie cherche une dilatation
+~ Prélèvements utiles après une rétention aiguë d’urine : vrai ou faux ?
 
 @ r61-dtp-j3-age1
 = Prescription chez le sujet âgé : vrai ou faux ? ⇒ Vrai/Faux
@@ -27186,12 +27206,14 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Vessie drainée et diurèse qui explose : quel syndrome ?
 ~ Quel risque de déshydratation après la levée d’une RAU ?
 - Diabète insipide central / Fistule vésicale / Glomérulonéphrite
+~ Trois litres d’urines par jour après un sondage : quelle complication ?
 
 @ r61-rau-b3-psa1
 = Rétention aiguë d’urine : pourquoi ne pas doser le PSA en phase aiguë ? ⇒ Faussement élevé
 ~ PSA pendant une RAU : pourquoi le reporter ?
 ~ Dosage du PSA en pleine rétention : que vaut-il ?
 - Négatif par dilution urinaire / Réservé au cancer connu / Détruit par la sonde
+~ Globe vésical hier, PSA à 18 ce matin : que vaut ce chiffre ?
 
 @ r61-estm-w2-kru1
 = Métastases ovariennes d’un cancer gastrique : nom ? ⇒ Tumeur de Krukenberg
@@ -28047,21 +28069,25 @@ x La dilution est faible ⇄ La dilution est extrême
 = Quels examens réaliser en première intention devant une RAU ? ⇒ Créatininémie et ionogramme ; ECBU ; Bandelette urinaire ; Bilan d’hémostase avant cathéter sus-pubien
 ~ RAU drainée : que demander d’abord ?
 ~ Rétention d’urine : quel premier bilan ?
+~ Vessie bloquée depuis hier : quels examens simples en premier ?
 
 @ r61-rau-f3-bil1
 = Rétention aiguë d’urine : examens à prévoir ? ⇒ Créatininémie ; ECBU ; Bladder scan
 ~ Après sondage pour rétention : quels examens ?
 ~ Vessie bloquée : que prélever et que contrôler ?
+~ Rétention d’urine soulagée : que contrôler dans le sang, les urines, la vessie ?
 
 @ r61-rau-q3-med1
 = Rétention aiguë d’urine : médicaments à rechercher ? ⇒ Anticholinergiques ; Antidépresseurs tricycliques ; Opioïdes ; Neuroleptiques
 ~ Urines bloquées : quels médicaments en cause ?
 ~ Rétention iatrogène : quelles classes chercher ?
+~ Il n’urine plus depuis un nouveau comprimé : quelles classes suspecter ?
 
 @ r61-rau-t3-fev1
 = Rétention aiguë d’urine fébrile : examens à ajouter au bilan ? ⇒ Hémocultures ; ECBU
 ~ Rétention et fièvre : que demander en plus ?
 ~ RAU fébrile : quels prélèvements ajouter ?
+~ Globe vésical avec 39 °C : quels examens microbiologiques ?
 
 @ lot-349-05
 = Modes d’inoculation d’un panaris ? ⇒ Piqûre d’épine ; Écharde ; Manucure ; Morsure
@@ -30185,6 +30211,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Classe les phases évolutives d’un panaris. ⇒ Inoculation, phase phlegmasique, collection, complications
 ~ Panaris : quelles phases se succèdent ?
 ~ De la piqûre à l’abcès du doigt : ordonne le panaris.
+~ Panaris non traité : comment évolue-t-il, phase après phase ?
 
 @ lot-323-13
 = Classez les phases du développement d’un médicament. ⇒ Phase I, II, III, IV
@@ -35218,6 +35245,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quelle imagerie classe une lésion selon Lodwick ?
 ~ 14 ans, genou douloureux la nuit depuis un mois : que demander en premier ?
 - Arthroscanner / Artériographie / Densitométrie
+~ Suspicion de tumeur osseuse : par quelle image débuter ?
 
 @ r61-v71-307-14
 = Qui choisit le trajet du prélèvement d’une tumeur maligne de l’os ? ⇒ L’équipe qui opérera
@@ -35478,6 +35506,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel prélèvement donne le type de cancer quand le foie seul parle ?
 ~ 64 ans, dix nodules du foie au scanner, TAP et coloscopie normaux : quel examen ?
 - Splénectomie / Myélogramme / Fibroscan
+~ Nodules du foie sans primitif connu : quel geste donne la réponse ?
 
 @ r61-v71-304-20
 = Cancer trouvé dans un foie sain : quelle origine est la plus probable ? ⇒ Métastase
@@ -36703,18 +36732,21 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quelle tumeur se révèle volontiers par une occlusion chez un sujet âgé ?
 ~ 76 ans, plus de gaz depuis hier, selles rubanées depuis Noël : quelle cause ?
 - Fécalome / Iléus paralytique / Bride
+~ Occlusion chez un homme âgé amaigri : quelle tumeur évoquer ?
 
 @ r61-v71-301-15
 = Tumeur à six centimètres de la marge anale : quel cancer ? ⇒ Cancer du rectum
 ~ Quel cancer digestif bas s’explore par IRM pelvienne et échoendoscopie ?
 ~ Envies incessantes d’aller à la selle, sang et glaires : quel cancer ?
 - Cancer du cæcum / Cancer de la vessie / Cancer du grêle
+~ Ténesme, faux besoins et sang rouge : où siège probablement la tumeur ?
 
 @ r61-v71-301-16
 = Sang occulte trouvé dans les selles au dépistage : quel examen ? ⇒ Coloscopie
 ~ Quel examen permet de voir, biopsier et retirer un polype ?
 ~ 58 ans, test de dépistage positif, aucun symptôme : quel examen ?
 - Marqueur ACE / Échographie / Transit du grêle
+~ Transit modifié depuis un mois à 65 ans : quel examen prescrire ?
 
 @ r61-v71-301-17
 = Bactériémie à Clostridium septicum : que rechercher ? ⇒ Tumeur colique
@@ -36727,18 +36759,21 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quelle complication se voit par la dilatation des ventricules ?
 ~ Hématome du thalamus, somnolence croissante au deuxième jour : quelle complication ?
 - Épilepsie / Abcès / Engagement du cou
+~ AVC du cervelet : quelle complication le neurochirurgien doit-il traiter vite ?
 
 @ r61-v71-340-47
 = Locked-in syndrome : quelle artère est bouchée ? ⇒ Tronc basilaire
 ~ Quelle artère irrigue la protubérance ?
 ~ Conscient, muet, cligne pour répondre, quatre membres inertes : quelle artère ?
 - Artère ophtalmique / Artère sylvienne / Artère péricalleuse
+~ Coma soudain et paralysie des quatre membres : quelle artère cérébrale ?
 
 @ r61-v71-340-48
 = Hémorragie cérébrale : que calcule la formule A × B × C / 2 ? ⇒ Volume de l’hématome
 ~ Quelle mesure du scanner entre dans le score ICH ?
 ~ Le neurochirurgien demande trois diamètres du saignement : que veut-il calculer ?
 - Âge du saignement / Densité / Score d’Evans
+~ Hémorragie cérébrale : quelle mesure est la plus liée au pronostic ?
 
 @ r61-v71-340-49
 = Hématome lobaire superficiel et vigilance qui baisse : quel traitement discuter ? ⇒ Évacuation chirurgicale
@@ -36751,102 +36786,119 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel examen compense la faiblesse de la TEP pour l’encéphale ?
 ~ Adénocarcinome bronchique localement avancé, aucun trouble neurologique : quel examen ajouter ?
 - Doppler transcrânien / PET amyloïde / Potentiels évoqués
+~ Cancer bronchique : quel examen dépiste le mieux des lésions du cerveau ?
 
 @ r61-v71-309-09
 = Avant toute chimiothérapie d’une opacité pulmonaire suspecte : quel préalable ? ⇒ Preuve histologique
 ~ Quel préalable exige-t-on, même si l’image est typique ?
 ~ Masse spiculée du lobe supérieur, fixe en TEP : que faut-il obtenir ?
 - Marqueurs sanguins / Avis du patient seul / Second scanner
+~ Image très suspecte de cancer bronchique : que faut-il avant de traiter ?
 
 @ r61-v71-309-10
 = Quelle imagerie précède la fibroscopie dans la suspicion de cancer bronchique ? ⇒ Scanner thoracique injecté
 ~ Hémoptysie du fumeur, radiographie normale : quelle imagerie ?
 ~ 61 ans, 45 paquets-années, crache un filet de sang : quelle imagerie ?
 - Échographie / Radiographie des côtes / Bronchographie
+~ Suspicion de cancer du poumon : quel premier examen en coupes ?
 
 @ r61-v71-309-11
 = Quel geste mini-invasif évite souvent la médiastinoscopie ? ⇒ EBUS
 ~ Quel geste prélève les ganglions du médiastin par voie bronchique ?
 ~ Ganglion sous-carinaire de 14 mm avant chirurgie : quel geste ?
 - TEP / Biopsie liquide / Lavage alvéolaire
+~ Adénopathie du médiastin : comment la ponctionner sans incision ?
 
 @ r61-v71-319-08
 = Quelle bactérie éradiquer peut suffire à guérir un lymphome de l’estomac ? ⇒ Helicobacter pylori
 ~ Quelle bactérie spiralée stimule les lymphocytes de la muqueuse gastrique ?
 ~ Lymphome de la zone marginale limité à l’antre : quelle bactérie chercher ?
 - Borrelia / Bartonella / Chlamydia
+~ Lymphome du MALT de l’estomac : quel agent infectieux traiter ?
 
 @ r61-v71-319-09
 = Quel lymphome, rapide mais curable, traite-t-on par R-CHOP ? ⇒ B diffus à grandes cellules
 ~ Quel lymphome agressif représente un tiers des lymphomes non hodgkiniens ?
 ~ 66 ans, masse du cou doublée en trois semaines, LDH hautes : quel type ?
 - Folliculaire / De la zone marginale / Du manteau
+~ Quel est le lymphome agressif le plus fréquent de l’adulte ?
 
 @ r61-v71-319-10
 = Quel lymphome évolue par poussées sur quinze ans et peut se transformer ? ⇒ Folliculaire
 ~ Translocation t(14;18) et BCL2 surexprimé : quel lymphome ?
 ~ Ganglions qui vont et viennent depuis quatre ans, se porte bien : quel lymphome ?
 - À grandes cellules / De Hodgkin / T périphérique
+~ Quel est le lymphome indolent le plus fréquent ?
 
 @ r61-v71-319-11
 = Quel symptôme survient quelques minutes après un verre dans le lymphome de Hodgkin ? ⇒ Douleur des adénopathies
 ~ Quel symptôme rare, dû à l’alcool, évoque un lymphome de Hodgkin ?
 ~ 24 ans, gros ganglions du cou, évite la bière depuis peu : quel symptôme ?
 - Céphalée / Vomissements / Crampes
+~ Lymphome de Hodgkin : que peut provoquer un verre de vin ?
 
 @ r61-v71-335-34
 = Fracture du plancher de l’orbite : quel nerf sensitif est souvent lésé ? ⇒ Nerf infraorbitaire
 ~ Quel nerf donne la sensibilité de l’aile du nez et de la lèvre supérieure ?
 ~ Coup de poing, joue aplatie, dents du haut insensibles : quel nerf ?
 - Nerf mentonnier / Nerf lacrymal / Nerf lingual
+~ Joue et lèvre supérieure insensibles après un choc de l’orbite : quel nerf ?
 
 @ r61-v71-312-31
 = Quelle affection du mamelon révèle un cancer sous-jacent ? ⇒ Maladie de Paget
 ~ Eczéma du mamelon d’un seul côté, résistant aux dermocorticoïdes : quel diagnostic ?
 ~ 58 ans, croûte du mamelon droit depuis cinq mois, crème inefficace : quel diagnostic ?
 - Candidose / Gale / Impétigo
+~ Lésion rouge et suintante d’un seul mamelon : à quoi penser ?
 
 @ r61-v71-312-32
 = Attraction de la peau du sein au mouvement : quel nom ? ⇒ Capiton
 ~ Quel signe cherche-t-on en faisant contracter le grand pectoral ?
 ~ Devant son miroir, un petit creux apparaît bras levés : quel signe ?
 - Ulcération / Nodule / Fossette sacrée
+~ Fossette du sein qui apparaît en levant les bras : comment la nommer ?
 
 @ r61-v71-312-33
 = Mastite qui résiste aux antibiotiques, sans allaitement : quel cancer du sein ? ⇒ Inflammatoire
 ~ Quel cancer du sein ressemble à un abcès ?
 ~ 52 ans, sein chaud et gonflé en un mois, peau épaisse : quel cancer ?
 - Médullaire / Phyllode / In situ
+~ Sein rouge, chaud, œdématié sans fièvre : quel type de cancer ?
 
 @ r61-v71-312-34
 = Lymphatiques du derme envahis : quel aspect cutané du sein ? ⇒ Peau d’orange
 ~ Quel aspect évoque un fruit devant un œdème cutané du sein ?
 ~ Peau épaissie, pores visibles, sein lourd à droite : quel nom ?
 - Peau cartonnée / Lichénification / Érythème
+~ Peau du sein épaisse aux pores dilatés : quelle comparaison ?
 
 @ r61-v71-312-35
 = Mamelon invaginé depuis peu d’un seul côté : quel terme ? ⇒ Ombilication
 ~ Quel terme désigne un mamelon tiré en dedans ?
 ~ 55 ans, le bout du sein gauche ne ressort plus depuis avril : quel terme ?
 - Crevasse / Ectasie / Écoulement
+~ Mamelon récemment rentré : quel mot dans le compte rendu ?
 
 @ r61-v71-312-36
 = Cellules de Paget dans l’épiderme : quelle tumeur chercher dans la glande ? ⇒ Carcinome canalaire
 ~ Quelle tumeur mammaire gagne la peau en remontant vers le mamelon ?
 ~ Biopsie du mamelon : cellules claires dans l’épiderme, HER2 positif : quelle tumeur ?
 - Lipome / Mélanome / Papillome
+~ Maladie de Paget du sein : quelle tumeur sous-jacente ?
 
 @ r61-v71-340-50
 = Sinus cérébral obstrué chez une jeune femme : quel traitement ? ⇒ Anticoagulation
 ~ Quel traitement empêche l’extension du caillot dans un sinus veineux ?
 ~ Post-partum, céphalées, convulsion, sinus latéral obstrué : quel traitement ?
 - Chirurgie / Antiviraux / Embolisation
+~ Thrombose veineuse cérébrale : que prescrire, même avec un saignement ?
 
 @ r61-v71-340-51
 = Paroi du sinus rehaussée autour d’un centre noir : quel signe ? ⇒ Signe du delta
 ~ Quel signe scanographique porte le nom d’une lettre grecque ?
 ~ Céphalée sous pilule, triangle creux à l’arrière du crâne au scanner : quel signe ?
 - Signe de l’hirondelle / Signe de la ligne / Signe de la cible
+~ Thrombose du sinus sagittal : que voit-on au scanner injecté ?
 
 @ r61-v71-303-03
 = Comment contrôler l’éradication d’Helicobacter, et quand ? ⇒ Test respiratoire à 4 semaines
@@ -36859,96 +36911,112 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quelle hémopathie associe hyperleucocytose, myélémie et basophilie ?
 ~ 48 ans, 120 G/L de leucocytes, myélémie, rate au nombril : quelle hémopathie ?
 - Thrombocytémie / Lymphome / Aplasie
+~ Grosse rate, basophiles élevés, précurseurs granuleux dans le sang : quelle hémopathie ?
 
 @ r61-v71-317-07
 = Translocation entre les chromosomes 9 et 22 : quel nom porte le petit dérivé ? ⇒ Chromosome Philadelphie
 ~ Quelle anomalie porte le nom d’une ville américaine ?
 ~ Caryotype médullaire : un petit chromosome 22 raccourci : quelle anomalie ?
 - Délétion 5q / Trisomie 8 / Chromosome fragile
+~ Quelle anomalie chromosomique signe la leucémie myéloïde chronique ?
 
 @ r61-v71-317-08
 = Mutation JAK2 V617F et hématocrite à 58 % : quelle maladie ? ⇒ Maladie de Vaquez
 ~ Quelle maladie traite-t-on par saignées et aspirine ?
 ~ 64 ans, se gratte après le bain, teint rouge, phlébite : quelle maladie ?
 - Myélome / Porphyrie / Déshydratation
+~ Hémoglobine à 19 g/dL, prurit à l’eau : quelle maladie ?
 
 @ r61-v71-317-09
 = Vaquez ancien, grosse rate et cytopénies : quelle évolution ? ⇒ Myélofibrose
 ~ Quelle évolution donne une ponction de moelle blanche ?
 ~ Saigné depuis quinze ans, plus besoin de saignées, rate énorme : quelle évolution ?
 - Guérison / Hémolyse / Carence en fer
+~ Polyglobulie ancienne : quelle transformation de la moelle redouter ?
 
 @ r61-v71-317-10
 = Imatinib : à quelle classe appartient-il ? ⇒ Inhibiteur de tyrosine kinase
 ~ Quelle classe bloque la protéine BCR-ABL ?
 ~ LMC en phase chronique, 50 ans, ne veut pas de greffe : quelle classe ?
 - Interféron / Anti-métabolite / Agent hypométhylant
+~ Leucémie myéloïde chronique : quelle classe de médicaments prend-on à vie ?
 
 @ r61-v71-317-11
 = Globule rouge en forme de larme : quel terme ? ⇒ Dacryocyte
 ~ Quel terme désigne une hématie étirée à une extrémité ?
 ~ Rate géante, myélémie, hématies en poire au frottis : quel terme ?
 - Sphérocyte / Cible / Elliptocyte
+~ Frottis d’une myélofibrose : quel globule rouge particulier voit-on ?
 
 @ r61-v71-325-17
 = Méthotrexate donné tous les jours au lieu d’une fois par semaine : quel terme anglais ? ⇒ Never event
 ~ Quel terme anglais désigne une erreur grave et évitable ?
 ~ Ampoule de potassium injectée pure, arrêt cardiaque : quel terme ?
 - Presque accident / Side effect / Benchmark
+~ Erreur médicamenteuse qui ne devrait jamais se produire : quel nom ?
 
 @ r61-v71-325-18
 = Dilution pédiatrique : quelle erreur de calcul est la plus redoutée ? ⇒ Facteur 10
 ~ Quel type d’erreur vient d’une virgule déplacée ?
 ~ Morphine 1 mg au lieu de 0,1 mg chez un bébé : quelle erreur ?
 - Facteur 2 / Double prise / Mauvais patient
+~ Seringue pédiatrique mal préparée : de combien se trompe-t-on typiquement ?
 
 @ r61-v71-337-60
 = Cartes ressources et appels après une tentative : quel dispositif français ? ⇒ VigilanS
 ~ Quel dispositif garde le contact six mois avec un suicidant ?
 ~ Sort des urgences après une intoxication, vit seul : quel dispositif signaler ?
 - SOS Amitié / Maison des ados / Équipe mobile
+~ Après une tentative de suicide : quel programme rappelle le patient chez lui ?
 
 @ r61-v71-337-61
 = Intentionnalité suicidaire élevée : quel comportement avant le geste ? ⇒ Précautions pour ne pas être trouvé
 ~ Quel comportement distingue un geste mûri d’un geste impulsif ?
 ~ A loué une chambre sous un faux nom, téléphone éteint : quel élément ?
 - Dispute récente / Moyen peu létal / Appel à l’aide
+~ Tentative de suicide : quel détail traduit une vraie volonté de mourir ?
 
 @ r61-v71-337-62
 = Crise suicidaire d’urgence élevée et refus de soins : quelle mesure ? ⇒ Hospitalisation sans consentement
 ~ Quelle mesure demande un certificat et, souvent, un tiers ?
 ~ Veut repartir pour « en finir ce soir », pas de famille : quelle mesure ?
 - Tutelle / Garde à vue / Main courante
+~ Risque suicidaire imminent, le patient veut partir : que peut-on décider ?
 
 @ r61-v71-337-63
 = Quel facteur personnel pèse le plus dans le risque de suicide ? ⇒ Tentative antérieure
 ~ Quel antécédent impose un suivi rapproché pendant un an ?
 ~ Déprimée, intoxication volontaire en février : quel facteur de risque majeur ?
 - Divorce / Insomnie / Chômage
+~ Risque de suicide : quel antécédent est le plus prédictif ?
 
 @ r61-v71-337-64
 = Apaisement brusque et inexpliqué d’un patient suicidaire : que redouter ? ⇒ Raptus imminent
 ~ Quel risque se cache derrière une sérénité soudaine ?
 ~ Hier en larmes, ce matin souriant, distribue ses affaires : que redouter ?
 - Rémission / Hypomanie / Sédation
+~ Suicidaire très angoissé, soudain détendu : quel danger ?
 
 @ r61-v71-337-65
 = Tentative de suicide de l’adolescent : quel lieu d’évaluation initial ? ⇒ À l’hôpital
 ~ Où évaluer un mineur après un geste, même peu dangereux ?
 ~ 14 ans, dix comprimés de paracétamol hier, dit que ça va : où l’évaluer ?
 - En téléconsultation / En foyer / Au CMP plus tard
+~ Adolescent après une tentative de suicide : où le garder au départ ?
 
 @ r61-v71-344-48
 = Décollement placentaire ou éclampsie : quel retentissement pour le bébé ? ⇒ Souffrance fœtale
 ~ Quel retentissement craindre d’un placenta mal perfusé ?
 ~ 33 SA, 170/110, rythme plat, ne sent plus bouger : quel retentissement ?
 - Prématurité tardive / Jumeau perdu / Terme dépassé
+~ Pré-éclampsie, mouvements du bébé en baisse : que craindre ?
 
 @ r61-v71-344-49
 = Placenta insuffisant : quelle anomalie du liquide amniotique ? ⇒ Oligoamnios
 ~ Quelle anomalie traduit une diurèse fœtale basse ?
 ~ 32 SA, petit poids estimé, citerne à 1,5 cm : quelle anomalie ?
 - Anasarque / Polyhydramnios / Poche rompue
+~ Pré-éclampsie avec petit poids fœtal : que devient le liquide amniotique ?
 
 @ r61-v71-344-50
 = Doppler ombilical : quel aspect précède le flux inversé ? ⇒ Diastole nulle
@@ -36961,6 +37029,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quelle issue une surveillance rapprochée du rythme veut-elle éviter ?
 ~ 35 SA, ventre de bois, plus de battements à l’échographie : quelle issue ?
 - Siège / Jaunisse / Surdité
+~ Pré-éclampsie non surveillée : quel est le pire risque pour l’enfant ?
 
 @ r61-v71-344-52
 = Artère cérébrale moyenne du fœtus dilatée : quelle adaptation ? ⇒ Redistribution des flux
@@ -36973,57 +37042,67 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quelle démarche croise ordonnance, officine et entourage ?
 ~ 85 ans, onze comprimés par jour, bêtabloquant oublié à l’admission : quelle démarche ?
 - Audit clinique / Double saisie / Matériovigilance
+~ Entrée à l’hôpital : comment repérer les écarts entre deux ordonnances ?
 
 @ r61-v71-335-35
 = Nécrose du cartilage septal : quelle déformation tardive ? ⇒ Nez en selle
 ~ Quelle déformation cause un effondrement du dorsum ?
 ~ Choc négligé il y a six mois, arête affaissée de profil : quelle déformation ?
 - Nez crochu / Nez dévié / Nez camus de naissance
+~ Hématome de cloison négligé : à quoi ressemblera le profil ?
 
 @ r61-v71-335-36
 = Rhinorrhée claire après fracture nasale, accentuée tête penchée : quelle origine ? ⇒ Brèche ostéoméningée
 ~ Quelle lésion expose à des méningites répétées après un traumatisme ?
 ~ Nez cassé au rugby, goutte claire et salée depuis hier : quelle origine ?
 - Allergie / Rhume / Hématome
+~ Nez cassé et liquide clair qui coule : que suspecter ?
 
 @ r61-v71-335-37
 = Quel cliché est utile quand le nez craque sous les doigts ? ⇒ Aucune (diagnostic clinique)
 ~ Fracture isolée du nez : quelle radiographie demander ?
 ~ Nez dévié, épistaxis tarie, reste du visage normal : quel cliché ?
 - IRM faciale / Scanner injecté / Échographie
+~ Nez cassé sans autre lésion : quelle imagerie est nécessaire ?
 
 @ r61-v71-335-38
 = Œdème masquant une déviation du nez : quand réévaluer ? ⇒ Vers le 5e jour
 ~ À quel moment juger la forme du nez après un traumatisme ?
 ~ Lundi, nez énorme, déviation impossible à juger : quand le revoir ?
 - Vers la 6e semaine / Le lendemain / Au 21e jour
+~ Fracture du nez trop gonflée : quel jour programmer la consultation ORL ?
 
 @ r61-v71-335-39
 = Nez bouché des deux côtés après un choc, septum bombé : quel diagnostic ? ⇒ Hématome de cloison
 ~ Quelle complication du traumatisme nasal menace le cartilage ?
 ~ Dix ans, coup de coude, ne respire plus par le nez, masse violacée : quel diagnostic ?
 - Corps étranger / Sinusite / Angiofibrome
+~ Traumatisme du nez de l’enfant : quelle lésion drainer en urgence ?
 
 @ r61-v71-349-19
 = Infection après une piqûre de rosier au bord de l’ongle : comment définir le panaris ? ⇒ Infection aiguë d’un doigt
 ~ Que désigne le mot panaris ?
 ~ S’est rongé les ongles, pulpe rouge et battante : quelle définition ?
 - Goutte du pouce / Engelure / Tumeur glomique
+~ Rougeur chaude et battante au bord de l’ongle : de quoi parle-t-on ?
 
 @ r61-v71-349-20
 = Que trouve le chirurgien quand la douleur du doigt empêche de dormir ? ⇒ Une collection
 ~ Douleur pulsatile et insomniante du doigt : que faut-il évacuer ?
 ~ Pulpe tendue, n’a pas dormi, antibiotique depuis trois jours : que cache le doigt ?
 - Une allergie / Une fracture / Une névrite
+~ Panaris : que signifie une douleur qui empêche de dormir ?
 
 @ r61-v71-349-21
 = Prélèvement d’un panaris collecté : quel germe attendre ? ⇒ Staphylocoque doré
 ~ Quel germe domine les infections de la main ?
 ~ Cuisinier, coupure, pulpe pleine de pus : quel germe ?
 - Entérocoque / Pasteurella / Méningocoque
+~ Panaris banal : quelle bactérie en cause dans la plupart des cas ?
 
 @ r61-v71-349-22
 = Quels deux doigts ont une gaine qui remonte jusqu’au poignet ? ⇒ Pouce et auriculaire
 ~ Phlegmon des gaines en U : quelles gaines digitales communiquent au poignet ?
 ~ Piqûre du premier rayon, douleur au cinquième deux jours après : quelles gaines ?
 - Annulaire et pouce / Pouce et index / Majeur et auriculaire
+~ Infection de gaine passant d’un doigt à l’autre : lesquels communiquent ?

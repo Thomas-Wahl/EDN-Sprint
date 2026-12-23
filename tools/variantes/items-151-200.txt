@@ -3626,6 +3626,7 @@ x Un antibiotique est utile en général ⇄ Aucun antibiotique n’est utile en
 ~ Érysipèle qui revient : que sais-tu ?
 ~ Éviter un nouvel érysipèle : vrai ou faux ?
 + Un lymphœdème expose à la récidive ⇄ Une peau bien hydratée expose à la récidive
+~ Troisième érysipèle de jambe en deux ans, la prévention : vrai ou faux ?
 
 @ r61-icut-s2-grv1
 = Signes locaux de gravité d’une dermohypodermite ? ⇒ Plaques cyaniques ; Crépitation ; Hypoesthésie ; Nécrose
@@ -12522,6 +12523,7 @@ x Falciparum dort aussi dans le foie ⇄ Falciparum ne donne pas de rechute hép
 = Parasites pouvant donner une atteinte hépatique ? ⇒ Entamoeba histolytica ; Fasciola hepatica ; Echinococcus granulosus
 ~ Quels parasites abîment le foie ?
 ~ Foie malade et voyage : quels parasites ?
+~ Abcès ou kyste du foie d’origine parasitaire : quels coupables ?
 
 @ r61-pdig-i-par1
 = Parasitose et contexte : appariez. ⇒ Appariement
@@ -13831,6 +13833,7 @@ x L’eau pure suffit ⇄ L’eau pure ne suffit pas
 = Associe chaque classe à sa cible principale. ⇒ Bêta-lactamines : paroi ; aminosides : ribosome ; fluoroquinolones : ADN gyrase ; sulfamides : folates
 ~ Antibiotiques : sur quoi agit chaque classe ?
 ~ Relie chaque famille d’antibiotiques à sa cible.
+~ Paroi, ribosome, ADN : que vise chaque famille d’antibiotiques ?
 
 @ lot-177-07
 = Céphalosporines de 3e génération orales : vrai pour quels éléments ? ⇒ Céfixime ; Cefpodoxime ; Faible biodisponibilité
@@ -17619,6 +17622,7 @@ x Des tests allergologiques sont faits à chaque fois ⇄ Les tests se font si u
 = Radiographie : signes de distension thoracique ? ⇒ Coupoles aplaties ; Côtes horizontales ; Espace clair rétrosternal augmenté
 ~ Poumons trop gonflés : que montre la radio ?
 ~ Distension du thorax à la radio : quels signes ?
+~ Cliché d’un asthmatique en crise : à quoi voit-on l’air piégé ?
 
 @ r61-as-definition
 = Maladie inflammatoire chronique des bronches avec obstruction variable et réversible ? ⇒ Asthme
@@ -18285,6 +18289,7 @@ x On arrête le traitement dès que tout va bien ⇄ Le traitement de fond se po
 = Signes radiographiques d’une distension thoracique ? ⇒ Aplatissement des coupoles ; Hyperclarté des champs pulmonaires ; Côtes horizontales
 ~ Radio de thorax : comment reconnaître une distension ?
 ~ Thorax distendu d’un BPCO : que voit-on à la radio ?
+~ Emphysème sur le cliché de face et de profil : quels signes ?
 
 @ r61-as2-tests
 = Tests allergologiques dans l’asthme et la rhinite : vrai ou faux ? ⇒ Prick-tests en 1re intention, IgE spécifiques en 2e, interprétés avec l’histoire
@@ -19736,6 +19741,7 @@ x Des antinucléaires à 1/80 prouvent un lupus ⇄ Des antinucléaires à 1/80 
 ~ Vascularite systémique : comment la traiter ?
 ~ Traiter une vascularite : tri du vrai et du faux.
 + Le rituximab est une option des vascularites à ANCA ⇄ Le rituximab est contre-indiqué dans les vascularites à ANCA
+~ Prise en charge d’une vascularite systémique : vrai ou faux ?
 
 @ r61-v70-193-01
 = Vascularite des gros vaisseaux avant 40 ans : organe-cible ? ⇒ Aorte et ses branches
@@ -21361,6 +21367,7 @@ x Une atteinte d’un seul côté écarte le diagnostic ⇄ L’atteinte peut ê
 ~ Deux artérites des gros vaisseaux : que sais-tu ?
 ~ Takayasu ou Horton ? Vrai ou faux ?
 + Takayasu : femme jeune en majorité ⇄ Takayasu : homme âgé en majorité
+~ Deux artérites des gros troncs, Horton et Takayasu : vrai ou faux ?
 
 @ r61-acg-x-oe1
 = Artérite à cellules géantes : complications ophtalmologiques ? ⇒ Neuropathie optique ischémique antérieure ; Occlusion de l’artère centrale de la rétine ; Diplopie
@@ -29422,6 +29429,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Prick-tests : vrai ou faux ? ⇒ Lecture à 15-20 min, témoins positif et négatif, antihistaminiques arrêtés avant, possibles à tout âge
 ~ Tests cutanés d’allergie : vrai ou faux ?
 ~ Goutte d’allergène et piqûre : vrai ou faux ?
+~ Bilan allergologique cutané, les prick-tests : vrai ou faux ?
 
 @ lot-181-16
 = Vrai ou faux sur l’identitovigilance ? ⇒ Vérifier l’identité à chaque étape du soin
@@ -29748,6 +29756,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Situation d’infection urinaire et examen : appariez. ⇒ Appariement
 ~ Infection urinaire : quel examen dans chaque cas ?
 ~ Relie chaque infection urinaire au bilan demandé.
+~ Cystite, prostate ou rein : quel examen complémentaire selon le tableau ?
 
 @ r61-grip-o3-ddx1
 = Associer chaque contexte de syndrome pseudo-grippal au diagnostic à évoquer ⇒ Appariement
@@ -29758,6 +29767,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Associez chaque situation de toxoplasmose à l’élément diagnostique clé. ⇒ Abcès cérébral VIH → IRM en cocarde
 ~ Toxoplasmose : quel examen dans chaque situation ?
 ~ Relie chaque patient exposé au toxoplasme à son test clé.
+~ Toxoplasme selon le terrain : quel élément diagnostique pour chaque patient ?
 
 @ r61-voy-parasitoses-dx
 = Associez chaque parasitose intestinale à son tableau évocateur. ⇒ Giardiase → diarrhée chronique, ballonnements, malabsorption
@@ -35807,6 +35817,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Streptocoque très sensible : quel antibiotique intraveineux en premier choix ?
 ~ Soins dentaires, souffle, S. sanguinis CMI 0,06 : quel antibiotique ?
 - Clindamycine / Fluconazole / Amikacine
+~ Endocardite à streptocoque sensible : quelle bêtalactamine à forte dose ?
 
 @ r61-v71-152-34
 = SARM dans les hémocultures et végétation mitrale : que prescrire ? ⇒ Daptomycine ou vancomycine
@@ -36377,6 +36388,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quel est le nom français d’Enterobius vermicularis ?
 ~ Petite fille de maternelle, vulve irritée, nuits agitées : quel parasite ?
 - Anguillule / Trichine / Douve
+~ Démangeaisons anales le soir chez un écolier : quel ver ?
 
 @ r61-v71-179-01
 = Deux convives malades après un même plat : à qui incombe la déclaration ? ⇒ Tout médecin ou responsable d’établissement
@@ -37710,24 +37722,28 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quelle pression moyenne assure en général une perfusion rénale suffisante ?
 ~ Seringue électrique branchée, moyenne à 52, marbrures : quelle cible viser ?
 - 40 mmHg / 100 mmHg / 85 mmHg
+~ Choc septique sous vasopresseur : quelle pression artérielle moyenne viser d’abord ?
 
 @ r61-v71-158-18
 = À quoi sert le lever de jambes passif au lit d’un choc septique ? ⇒ Guider le remplissage
 ~ Quel est l’objectif des tests de précharge-dépendance ?
 ~ Déjà deux litres perfusés, tension basse, jambes relevées par l’interne : dans quel but ?
 - Réduire la fièvre / Drainer le poumon / Poser le cathéter
+~ Lever de jambes, variation de pression pulsée : à quoi servent ces tests ?
 
 @ r61-v71-158-19
 = Oligurie en réanimation : quelle définition horaire ? ⇒ < 0,5 mL/kg/h
 ~ Sous quel débit urinaire parle-t-on d’oligurie chez l’adulte ?
 ~ 80 kg, 30 mL dans la poche en une heure : quel seuil est franchi ?
 - < 1,5 mL/kg/h / < 3 mL/kg/h / < 4 mL/kg/h
+~ Choc septique : sous quelle diurèse le rein souffre-t-il ?
 
 @ r61-v71-158-20
 = SOFA : bilirubine, créatinine, et quelle numération ? ⇒ Plaquettes
 ~ Quelle numération baisse quand un sepsis se complique de CIVD ?
 ~ Sepsis, taches purpuriques, saignement aux points de ponction : quelle numération surveiller ?
 - Éosinophiles / Hématies / Basophiles
+~ Hémostase du score SOFA : quel paramètre compte-t-on ?
 
 @ r61-v71-158-21
 = Cathéter en veine cave supérieure : quelle saturation y mesure-t-on ? ⇒ ScvO2
@@ -37740,42 +37756,49 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quels temps respiratoires compare-t-on après un syndrome de pénétration ?
 ~ Deux ans, toux depuis la cacahuète, premier cliché normal : que demander ?
 - Décubitus dorsal / Incidence de Blondeau / Bucky
+~ Suspicion d’objet inhalé chez un tout-petit : quels clichés demander ?
 
 @ r61-v71-163-06
 = Virus respiratoire syncytial à quatre mois : quelle maladie donne-t-il ? ⇒ Bronchiolite
 ~ Quelle maladie virale fait siffler les nourrissons en décembre ?
 ~ Cinq mois, nez pris, tète la moitié, siffle : quelle maladie ?
 - Rhinopharyngite / Pneumonie / Asthme
+~ Bébé qui tousse et siffle en plein hiver : quelle maladie plutôt que la coqueluche ?
 
 @ r61-v71-163-07
 = Coqueluche sans complication : que montre la radiographie du thorax ? ⇒ Normale
 ~ Quel aspect du cliché thoracique attendre dans une coqueluche simple ?
 ~ Quintes depuis trois semaines, rien aux poumons, cliché demandé : quel aspect ?
 - Miliaire / Atélectasie / Cavité
+~ Coqueluche simple : quel résultat attendre du cliché thoracique ?
 
 @ r61-v71-163-08
 = Quelle classe provoque une toux par accumulation de bradykinine ? ⇒ Inhibiteur de l’enzyme de conversion
 ~ Quelle classe d’antihypertenseurs fait tousser sans autre signe ?
 ~ Ramipril depuis six semaines, toux sèche nocturne : quelle classe accuser ?
 - Inhibiteur calcique / Alphabloquant / Statine
+~ Hypertendu qui toussote depuis son nouveau traitement : quelle classe suspecter ?
 
 @ r61-v71-187-24
 = Nickel, parfum, teinture : quelle dermatose allergique donnent-ils ? ⇒ Eczéma de contact
 ~ Quelle dermatose explore-t-on par des patch-tests ?
 ~ Nombril rouge et suintant sous le bouton du jean : quelle dermatose ?
 - Impétigo / Dermatophytie / Lichen plan
+~ Vésicules et démangeaisons sous un bracelet en métal : quelle dermatose ?
 
 @ r61-v71-187-25
 = Eczéma aigu du visage après teinture : quelle atteinte imite un érysipèle ? ⇒ Œdème
 ~ Quelle atteinte gonfle les paupières au lendemain d’une coloration ?
 ~ Cheveux teints samedi, visage gonflé et prurigineux lundi : quelle atteinte ?
 - Atrophie / Sclérose / Télangiectasies
+~ Eczéma aigu des paupières : quel signe domine ?
 
 @ r61-v71-187-26
 = Vésicules dures des faces latérales des doigts, l’été : quelle forme d’eczéma ? ⇒ Dyshidrosique
 ~ Quelle forme d’eczéma réagit à la chaleur et à la transpiration ?
 ~ Chaque mois de juin, petites bulles entre les doigts : quelle forme ?
 - Atopique / De stase / Craquelée
+~ Bulles prurigineuses des paumes et des plantes : quelle forme d’eczéma ?
 
 @ r61-v71-187-27
 = Parfum d’ambiance, peinture fraîche : quel mode d’exposition donne un eczéma du visage ? ⇒ Aéroporté
@@ -37788,54 +37811,63 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quelle infection ne laisse aucune immunité après guérison ?
 ~ 82 ans, épine de rosier, mâchoire raide une semaine après : quelle infection ?
 - Tularémie / Leptospirose / Pasteurellose
+~ Mâchoire bloquée, contractures, conscience claire : quelle maladie ?
 
 @ r61-v71-160-16
 = Attitude en hyperextension du tronc et de la nuque : quel terme ? ⇒ Opisthotonos
 ~ Quel terme décrit un corps qui repose sur la tête et les talons ?
 ~ Contractures douloureuses, seuls talons et occiput touchent le lit : quel terme ?
 - Décérébration / Catatonie / Torticolis
+~ Spasme généralisé, corps en arc de cercle : quel mot décrit l’attitude ?
 
 @ r61-v71-160-17
 = Tétanos : quels stimuli évite-t-on en isolant le patient ? ⇒ Bruit ou lumière
 ~ Contre quels stimuli protège une chambre isolée en réanimation ?
 ~ La porte claque, tout son corps se raidit : quels déclencheurs limiter ?
 - Repas ou boisson / Rêves / Couleurs
+~ Tétanos : qu’est-ce qui déclenche les spasmes ?
 
 @ r61-v71-160-18
 = Voix étouffée, luette refoulée, bouche difficile à ouvrir : quel diagnostic ? ⇒ Phlegmon périamygdalien
 ~ Quelle suppuration de la gorge donne un trismus unilatéral ?
 ~ 22 ans, 39 °C, bave, voix de patate chaude : quel diagnostic ?
 - Cellulite dentaire / Oreillons / Abcès du poumon
+~ Mal de gorge d’un côté, trismus et fièvre : quel diagnostic ?
 
 @ r61-v71-160-19
 = Spasme du larynx et du thorax dans le tétanos : quelle défaillance tue ? ⇒ Insuffisance respiratoire
 ~ Quelle défaillance justifie la réanimation d’un tétanos généralisé ?
 ~ Tétanos généralisé, lèvres bleues pendant chaque spasme : quelle défaillance ?
 - Insuffisance surrénale / Choc septique / Coma
+~ De quoi meurt-on le plus souvent pendant un tétanos ?
 
 @ r61-v71-160-20
 = Cordon coupé sans asepsie, mère non vaccinée : quel premier signe chez le bébé ? ⇒ Refus de téter
 ~ Quel signe alerte vers le septième jour d’un nouveau-né à cordon infecté ?
 ~ Né à domicile, six jours, bouche serrée devant le sein : quel signe ?
 - Hypotonie / Pleurs aigus / Purpura
+~ Tétanos du nouveau-né : comment commence-t-il ?
 
 @ r61-v71-155-14
 = Ongles, cheveux, couche cornée : quelle protéine commune attire les champignons ? ⇒ Kératine
 ~ Quelle protéine manque aux muqueuses, épargnées par les teignes ?
 ~ Un pied d’athlète gagne l’ongle mais jamais la bouche : quelle protéine l’explique ?
 - Fibrine / Actine / Laminine
+~ Pourquoi une teigne reste-t-elle dans les cheveux et les ongles : quel aliment ?
 
 @ r61-v71-155-15
 = Placard fébrile de la face : quel signe distingue l’érysipèle d’un eczéma ? ⇒ Bourrelet périphérique
 ~ Quel relief palpe-t-on à la frontière d’un érysipèle facial ?
 ~ Joue rouge vif, 39 °C, bord net et surélevé : quel signe ?
 - Pustules / Papules ombiliquées / Croûtes
+~ Érysipèle du visage : que sent le doigt en limite de plaque ?
 
 @ r61-v71-158-22
 = Pyélonéphrite avec sepsis : quel prélèvement avant l’antibiotique ? ⇒ ECBU
 ~ Quel prélèvement compte leucocytes et bactéries des urines ?
 ~ 40 °C, frissons, fosse lombaire douloureuse, tension basse : quel prélèvement ajouter ?
 - Coproculture / Ponction de sinus / Frottis
+~ Sepsis d’origine urinaire : quel examen en plus des hémocultures ?
 
 @ r61-v71-158-23
 = Pseudomonas aeruginosa : dans quel flacon d’hémoculture pousse-t-il ? ⇒ Aérobie
@@ -37848,6 +37880,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quel dosage reflète le métabolisme anaérobie des tissus ?
 ~ Noradrénaline en cours, marbrures jusqu’aux genoux : quel dosage suivre ?
 - Troponine / Haptoglobine / Glycémie
+~ Sepsis : quel dosage recontrôler toutes les deux heures ?
 
 @ r61-v71-185-08
 = Hématies en rouleaux et VS très élevée : quelle cause suspecter ? ⇒ Gammapathie monoclonale
@@ -37878,24 +37911,28 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Pneumonie qui efface le bord droit du cœur : quel lobe ?
 ~ Point de côté droit, contour cardiaque droit flou, coupole nette : quel lobe ?
 - Supérieur droit / Lingula / Inférieur gauche
+~ Contour droit du cœur effacé par une opacité : quel lobe malade ?
 
 @ r61-v71-154-34
 = Quelle ligne sépare le lobe supérieur droit du lobe moyen ? ⇒ Petite scissure
 ~ Quel repère horizontal ne se voit que du côté droit ?
 ~ Opacité du sommet droit coupée net à sa base : quel repère ?
 - Hile droit / Clavicule / Sillon costal
+~ Bord inférieur net d’une opacité du lobe supérieur droit : quelle structure ?
 
 @ r61-v71-162-18
 = Syphilis primaire et choc antérieur à l’amoxicilline : quel traitement oral ? ⇒ Doxycycline 14 jours
 ~ Quel traitement par cycline guérit une syphilis précoce ?
 ~ Chancre du gland, œdème de Quincke sous amoxicilline à 12 ans : quel traitement ?
 - Métronidazole / Gentamicine / Rifampicine
+~ Syphilis récente, pénicilline contre-indiquée : quelle prescription ?
 
 @ r61-v71-162-19
 = Lyse brutale des tréponèmes : quelle réaction provoque-t-elle ? ⇒ Réaction de Jarisch-Herxheimer
 ~ Quelle réaction fébrile bénigne suit la première dose d’un traitement antisyphilitique ?
 ~ Injection ce matin, frissons et éruption plus vive ce soir : quelle réaction ?
 - DRESS / Choc / Érythème pigmenté
+~ Fièvre le soir du premier traitement d’une syphilis : quel est ce phénomène ?
 
 @ r61-v71-162-20
 = Quel test doit voir son titre divisé par quatre après guérison ? ⇒ VDRL quantitatif
@@ -37908,12 +37945,14 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quel traitement local évite la somnolence des antiépileptiques ?
 ~ 84 ans, chemise insupportable un an après l’éruption, chutes fréquentes : quel traitement ?
 - TENS / Cryothérapie / Corticoïde local
+~ Douleur localisée après un zona : quel traitement poser sur la peau ?
 
 @ r61-v71-168-20
 = Brûlures et décharges après zona : quelle classe à faible dose ? ⇒ Antidépresseur tricyclique
 ~ À quelle classe appartient l’amitriptyline ?
 ~ Décharges dans le flanc quatre mois après l’éruption, 55 ans : quelle classe ?
 - Neuroleptique / AINS / Corticoïde
+~ Douleur neuropathique après un zona : quelle classe orale au long cours ?
 
 @ r61-v71-168-21
 = AVC quelques semaines après un zona du V1 : quel mécanisme ? ⇒ Vascularite cérébrale
@@ -37938,27 +37977,32 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quel signe prouve que l’opacité siège dans les alvéoles ?
 ~ Sur le cliché, un arbre sombre se dessine dans la zone blanche : quel signe ?
 - Bague à chaton / Croissant gazeux / Niveau liquide
+~ Pneumonie à la radiographie : quel signe voit-on au sein de l’opacité ?
 
 @ r61-v71-154-36
 = Condensation d’un lobe entier, début brutal : quel diagnostic ? ⇒ Pneumonie franche lobaire aiguë
 ~ Quel diagnostic évoquer devant un frisson solennel et un souffle tubaire ?
 ~ 40 °C d’un coup, point de côté, crachats rouille, opacité systématisée : quel diagnostic ?
 - Abcès / Embolie / Bronchite
+~ Opacité d’un lobe entier et fièvre brutale : quel diagnostic ?
 
 @ r61-v71-170-29
 = Coma et parasitémie à 12 % : quel antipaludique débuter ? ⇒ Artésunate IV
 ~ Quel dérivé de l’artémisinine a supplanté la quinine dans les formes graves ?
 ~ Retour du Cameroun, confus, ictère, 85 de systolique : quel traitement ?
 - Doxycycline / Primaquine / Atovaquone
+~ Paludisme grave à falciparum : quel traitement en urgence ?
 
 @ r61-v71-170-30
 = Paludisme grave guéri, anémie à J14 : quelle complication du traitement ? ⇒ Hémolyse retardée
 ~ Quelle complication impose une NFS hebdomadaire pendant un mois ?
 ~ Guéri d’un accès grave il y a deux semaines, pâle, urines foncées : quelle complication ?
 - Récidive / Méthémoglobinémie / CIVD
+~ Artésunate reçu, puis hémoglobine en baisse deux semaines après : quelle cause ?
 
 @ r61-v71-170-31
 = Quinine et parasite stimulent l’insuline ou consomment le glucose : quelle complication ? ⇒ Hypoglycémie
 ~ Quelle complication explique un coma qui se prolonge sous quinine ?
 ~ Enceinte de 26 SA, accès grave, sueurs puis convulsion sous perfusion : quelle complication ?
 - Hyponatrémie / Hypothermie / Éclampsie
+~ Paludisme grave et quinine : quel trouble métabolique surveiller au doigt ?

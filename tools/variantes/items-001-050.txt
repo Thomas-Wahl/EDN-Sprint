@@ -5071,6 +5071,7 @@ x Financement par les seules mutuelles ⇄ Financement par cotisations et CSG
 = Bonnes pratiques informatiques dans un essai clinique ? ⇒ Pseudonymisation des participants ; Traçabilité des modifications ; Conformité au RGPD
 ~ Protéger les données d’un essai : quelles pratiques ?
 ~ Fichiers d’un essai clinique : que faut-il garantir ?
+~ Fichier informatique d’une étude chez l’homme : quelles règles suivre ?
 
 @ r61-rech-jarde
 = Associe chaque catégorie de recherche à son consentement requis. ⇒ RIPH 1 : écrit ; RIPH 2 : exprès ; RIPH 3 : non-opposition
@@ -5088,6 +5089,7 @@ x Financement par les seules mutuelles ⇄ Financement par cotisations et CSG
 = Recherche clinique : bonnes pratiques d’usage des données ? ⇒ Données pseudonymisées ; Traçabilité des modifications ; Hébergeur certifié de données de santé
 ~ Données des patients d’une étude : comment bien les traiter ?
 ~ Quelles précautions pour les données d’une recherche clinique ?
+~ L’interne garde les données de l’étude sur sa clé USB : quelles règles rappeler ?
 
 @ r61-rech-l-bia1
 = Biais et mécanisme : appariez. ⇒ Appariement
@@ -5133,6 +5135,7 @@ x Financement par les seules mutuelles ⇄ Financement par cotisations et CSG
 = Avantage de la cohorte ou du cas-témoins ? ⇒ Cohorte : incidence, temporalité ; cas-témoins : maladie rare, rapide
 ~ Suivre dans le temps ou regarder en arrière : quel avantage ?
 ~ Trie les atouts : cohorte ou cas-témoins.
+~ Deux schémas d’étude observationnelle : à qui revient chaque atout ?
 
 @ r61-rech-r-bia1
 = Associer exemple et biais ⇒ Associer
@@ -10434,6 +10437,7 @@ x Le risque cesse à la naissance ⇄ Le risque persiste plusieurs semaines
 = Bilan biologique à l’initiation d’un estroprogestatif sans antécédent ? ⇒ Cholestérol total ; Triglycérides ; Glycémie à jeun
 ~ Première pilule combinée : que doser ?
 ~ Pilule œstroprogestative : quelle prise de sang faire au départ ?
+~ Elle débute une pilule combinée, aucun antécédent : que vérifier dans le sang ?
 
 @ r61-ctr-c-pea1
 = Pilule : indice de Pearl en usage parfait ? ⇒ 0,3
@@ -10711,6 +10715,7 @@ x Contre-indiquées pendant l’allaitement ⇄ Possibles pendant l’allaitemen
 ~ Débuter une pilule : quand est-elle efficace ? Vrai ou faux ?
 ~ Première plaquette : que sais-tu ?
 + La mesure de la tension précède la prescription ⇄ Un frottis précède la prescription
+~ Commencer une pilule, efficacité et oublis : vrai ou faux ?
 
 @ r61-ctr-proges
 = Associe chaque contraception progestative à sa durée d’action ⇒ Implant : 3 ans
@@ -10775,6 +10780,7 @@ x Contre-indiquées pendant l’allaitement ⇄ Possibles pendant l’allaitemen
 ~ Début de pilule : quelles prises de sang ? Vrai ou faux ?
 ~ Glycémie et lipides sous œstroprogestatif : que sais-tu ?
 + Une glycémie à jeun fait partie du bilan ⇄ Une TSH fait partie du bilan
+~ Prise de sang et pilule œstroprogestative : vrai ou faux ?
 
 @ r61-ctr-s2-diu1
 = Associer chaque contraception à un avantage à expliquer. ⇒ Appariement
@@ -11144,6 +11150,7 @@ x Elle provoque un avortement ⇄ Elle retarde l’ovulation
 = Contraception après une IVG : vrais énoncés ? ⇒ Implant posable le jour de la mifépristone ; DIU posable à la fin de l’aspiration ; Choix guidé par la préférence de la femme ; Analyse de la cause de l’échec
 ~ Après une IVG : que sais-tu de la contraception ?
 ~ Contraception après une IVG : quelles règles ?
+~ Quelle contraception peut-on débuter aussitôt après une IVG ?
 
 @ r61-ivg-age
 = Tranche d’âge avec le plus fort taux de recours à l’IVG ? ⇒ 20 à 29 ans
@@ -11179,6 +11186,7 @@ x Elle provoque un avortement ⇄ Elle retarde l’ovulation
 = Contraception après IVG : modalités ? ⇒ DIU posé pendant l’IVG instrumentale ; Implant dès la mifépristone ; Pilule le jour du misoprostol
 ~ IVG faite : à quel moment commencer chaque contraception ?
 ~ Pilule, implant, DIU : quand les débuter après une IVG ?
+~ Elle veut une contraception dès son IVG : quel moment pour chaque méthode ?
 
 @ r61-ivg-h-str1
 = Structures de prise en charge des IVG : vrai ou faux ? ⇒ Établissement public avec maternité : obligation d’organiser
@@ -11497,6 +11505,7 @@ x Le mari doit donner son accord ⇄ La femme décide seule
 = Indications d’une insémination intra-utérine ? ⇒ Infertilité inexpliquée ; Anomalie de la glaire cervicale ; Altération modérée du sperme
 ~ Quand propose-t-on une insémination ?
 ~ Insémination intra-utérine : pour quels couples ?
+~ Assistance à la procréation : quand l’insémination suffit-elle ?
 
 @ r61-ampx-o-don1
 = Don de gamètes : indications ? ⇒ Azoospermie sans spermatozoïde extrait ; Insuffisance ovarienne ; Risque de transmission génétique grave
@@ -14808,6 +14817,7 @@ x Le garçon atteint a un petit volume testiculaire ⇄ Le garçon atteint a de 
 = Manœuvre et anomalie recherchée : appariez. ⇒ Appariement
 ~ Barlow, Ortolani : que cherche chaque geste ?
 ~ Examen des hanches : relie la manœuvre à ce qu’elle trouve.
+~ Hanches du nouveau-né : que met en évidence chaque manœuvre ?
 
 @ r61-suiv-e3-sco1
 = Médecine scolaire : missions ? ⇒ Bilan de santé de la 6e année ; Projet d’accueil individualisé ; Repérage de l’enfance en danger
@@ -15907,6 +15917,7 @@ x La vitamine C se donne chaque jour en gouttes ⇄ Seules les vitamines K et D 
 = Terme et définition : appariez. ⇒ Appariement
 ~ Puberté qui commence : quel mot, quel signe ?
 ~ Relie chaque terme à son signe pubertaire.
+~ Seins, pilosité, premières règles : quel mot désigne chaque étape ?
 
 @ r61-pub-o-ao1
 = Âge osseux : méthode de référence ? ⇒ Radio de main gauche, Greulich-Pyle
@@ -15929,6 +15940,7 @@ x La vitamine C se donne chaque jour en gouttes ⇄ Seules les vitamines K et D 
 = Puberté précoce : seuil d’âge ? ⇒ Appariement
 ~ Avant quel âge une puberté est-elle précoce ?
 ~ Puberté précoce : relie chaque sexe à sa limite d’âge.
+~ Signes pubertaires chez un enfant : quelle limite d’âge selon le sexe ?
 
 @ r61-pub-t-def2
 = Puberté précoce : pourquoi traiter ? ⇒ Petite taille adulte ; Difficultés psychologiques
@@ -16911,6 +16923,7 @@ x La palpation abdominale suffit à 5 SA ⇄ L’utérus devient palpable au-des
 ~ Quel terme pour cette grossesse ? Vrai ou faux ?
 + Mesure fiable entre 11 et 13 SA + 6 jours ⇄ Mesure fiable après 28 SA
 + Terme théorique à 41 SA ⇄ Terme théorique à 38 SA
+~ Fixer le début d’une grossesse à l’échographie : vrai ou faux ?
 
 @ r61-rais-w2-rep1
 = Représentations et attentes du patient : vrai ou faux ? ⇒ Vrai/Faux
@@ -17669,6 +17682,7 @@ x Le médecin traitant est désigné par la CPAM ⇄ Le médecin traitant est ch
 ~ Gêne qui revient chaque mois avant les règles : vrai ou faux ?
 + Les symptômes cèdent avec les règles ⇄ Les symptômes débutent avec les règles
 + L’activité physique aide ⇄ Le repos au lit aide
+~ Diagnostic du syndrome prémenstruel : vrai ou faux ?
 
 @ r61-ivg-x2-ci1
 = Méthodes d’IVG : vrai ou faux ? ⇒ Vrai/Faux
@@ -19032,12 +19046,14 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ À partir de combien de semaines le terme est-il dépassé ?
 ~ Dépassement de terme : quel âge gestationnel ?
 - 38 SA / 40 SA / 44 SA
+~ Toujours pas accouchée : à partir de quand le terme est-il dépassé ?
 
 @ r61-gn-z2-ter1
 = Datation du 1er trimestre : peut-on la modifier ensuite ? ⇒ Non, elle reste la référence
 ~ Terme fixé à l’échographie de 12 SA : change-t-il plus tard ?
 ~ Écho du 3e trimestre discordante : faut-il corriger le terme ?
 - Oui, selon la hauteur utérine / Oui, selon le poids estimé / Non, sauf si le fœtus est gros
+~ Fœtus plus petit que prévu à 32 SA : recalcule-t-on la date de début ?
 
 @ lot-028-02
 = Germe le plus fréquent des infections urinaires gravidiques ? ⇒ Escherichia coli
@@ -19533,12 +19549,14 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Bébé fille de 5 jours, petite perte de sang vaginale : que penser ?
 ~ Seins gonflés et métrorragie minime à J5 : quelle cause ?
 - Puberté précoce centrale / Infection urinaire / Corps étranger vaginal
+~ Trace de sang dans la couche d’une fille de cinq jours : comment l’expliquer ?
 
 @ r61-cyme-u2-spm1
 = Syndrome prémenstruel : survenue des symptômes au cours du cycle ? ⇒ Phase lutéale, cédant avec les règles
 ~ Quand dans le cycle surviennent les signes prémenstruels ?
 ~ Syndrome prémenstruel : quelle phase du cycle ?
 - Toute la durée du cycle / Une semaine avant l’ovulation / Premier jour des règles
+~ Agenda des symptômes prémenstruels : à quel moment du cycle se regroupent-ils ?
 
 @ r61-iug-d3-dil1
 = PNA gravidique : dilatation pyélocalicielle droite modérée à l’échographie ? ⇒ Souvent physiologique
@@ -20519,11 +20537,13 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Saignements utérins anormaux : causes structurelles du groupe PALM ? ⇒ Polype ; Adénomyose ; Léiomyome ; Malignité
 ~ PALM : à quoi correspondent les quatre lettres ?
 ~ Saignement utérin : quelles lésions anatomiques en cause ?
+~ Saignement utérin : quelles lésions visibles à l’imagerie rassemble le mot PALM ?
 
 @ r61-cyme-c3-spm1
 = Syndrome prémenstruel : symptômes ? ⇒ Mastodynies ; Prise de poids ; Irritabilité
 ~ Avant les règles : quels symptômes ?
 ~ SPM : de quoi se plaignent les patientes ?
+~ Mal-être cyclique avant chaque menstruation : que ressent la patiente ?
 
 @ r61-iug-pna-bio
 = Examens biologiques d’une pyélonéphrite gravidique ? ⇒ ECBU avant antibiothérapie ; Hémocultures ; CRP ; Créatininémie
@@ -20534,21 +20554,25 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Causes d’insuffisance ovarienne prématurée ? ⇒ Syndrome de Turner ; Prémutation FMR1 ; Chimiothérapie par alkylant ; Origine auto-immune
 ~ IOP : d’où vient-elle ?
 ~ Ménopause avant 40 ans : quelles causes ?
+~ Bouffées de chaleur et règles absentes à 34 ans : quelles causes ovariennes ?
 
 @ r61-amen-b3-iop1
 = Insuffisance ovarienne prématurée : étiologies génétiques et acquises ? ⇒ Prémutation FMR1 ; Syndrome de Turner ; Chimiothérapie
 ~ Ovaires épuisés trop tôt : quelles origines ?
 ~ IOP : quelles étiologies génétiques, auto-immunes ou iatrogènes ?
+~ Réserve ovarienne épuisée à 36 ans : quelles causes rechercher ?
 
 @ r61-amen-o3-iop1
 = Insuffisance ovarienne prématurée : causes ? ⇒ Prémutation FMR1 ; Syndrome de Turner ; Chimiothérapie ; Auto-immunité surrénalienne
 ~ FSH élevée avant 40 ans : quelles causes chercher ?
 ~ Insuffisance ovarienne précoce : quelles étiologies ?
+~ Pourquoi des ovaires cessent-ils de fonctionner avant 40 ans ?
 
 @ lot-028-01
 = Facteurs favorisant les infections urinaires pendant la grossesse ? ⇒ Effet myorelaxant de la progestérone ; Compression urétérale par l’utérus ; Glycosurie physiologique ; Antécédent d’infection urinaire
 ~ Enceinte : pourquoi les infections urinaires sont-elles plus fréquentes ?
 ~ Quelles femmes enceintes risquent une infection urinaire ?
+~ Pourquoi une grossesse expose-t-elle à la cystite et à la pyélonéphrite ?
 
 @ r61-resp-e3-fac1
 = Facteurs favorisant l’erreur humaine en soins ? ⇒ Interruptions de tâche ; Fatigue ; Défaut de transmissions
@@ -21793,6 +21817,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = CMV et grossesse : vrai ou faux ? ⇒ Première infection virale congénitale, première cause de surdité acquise
 ~ Cytomégalovirus chez la femme enceinte : vrai ou faux ?
 ~ CMV : que risque le fœtus ? Vrai ou faux ?
+~ Virus transmis par les jeunes enfants à la femme enceinte, le CMV : vrai ou faux ?
 
 @ r61-qs-ministere
 = Rôle du ministère chargé de la santé : vrai ou faux ? ⇒ Politique nationale, réglementation, tutelle des ARS
@@ -22010,6 +22035,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Associe chaque petit mal au traitement de première intention. ⇒ Alginate, macrogol, doxylamine-pyridoxine, contention
 ~ Petits maux de la grossesse : que proposer pour chacun ?
 ~ Femme enceinte gênée : relie chaque plainte à son traitement.
+~ Brûlures d’estomac, constipation, nausées de la grossesse : quel remède pour chaque plainte ?
 
 @ edn-017-01-v58
 = Associez chaque acte de télémédecine à sa définition. ⇒ Téléexpertise → avis d’un confrère à distance
@@ -22231,26 +22257,31 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Âge et cause typique de métrorragies : appariez. ⇒ Appariement
 ~ Saignement génital : quelle cause à chaque âge ?
 ~ Relie chaque âge de la femme à sa cause de métrorragies.
+~ De la nouveau-née à la femme ménopausée : pourquoi saigne-t-on à chaque âge ?
 
 @ r61-cyme-l3-met1
 = Associer chaque situation de métrorragies à la cause à évoquer ⇒ Appariement
 ~ Métrorragies : quelle cause évoquer dans chaque situation ?
 ~ Relie chaque patiente qui saigne à la première hypothèse.
+~ Elles consultent toutes pour métrorragies : que craindre chez chacune ?
 
 @ r61-cyme-o3-met1
 = Associer chaque situation de métrorragies à sa cause ⇒ Appariement
 ~ Saignements hors des règles : quelle origine pour chaque cas ?
 ~ Relie chaque contexte de métrorragies à son origine.
+~ Métrorragies selon les circonstances : quelle cause pour chaque patiente ?
 
 @ r61-cyme-z2-plm1
 = Associer chaque cause de saignement à son groupe PALM-COEIN. ⇒ Appariement
 ~ Quelle lettre de PALM-COEIN pour chaque cause ?
 ~ Relie chaque cause de saignement utérin à sa lettre.
+~ Classification FIGO des saignements utérins : quel groupe pour chaque cause ?
 
 @ r61-ampx-dons
 = Associez chaque don à son indication typique. ⇒ Don d’ovocytes → insuffisance ovarienne prématurée
 ~ Don de gamètes ou d’embryon : pour qui ?
 ~ Relie chaque don à l’infertilité qu’il compense.
+~ Spermatozoïdes, ovocytes, embryon : à quelle situation répond chaque don ?
 
 @ r61-rech-tests
 = Associe chaque comparaison au test adapté. ⇒ Deux pourcentages : khi-deux ; deux moyennes : Student ; plus de deux moyennes : ANOVA
@@ -23028,6 +23059,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Indication préférentielle de FIV conventionnelle ou d’ICSI ? ⇒ Altération sévère du sperme : ICSI
 ~ Couple infertile : FIV classique ou ICSI ?
 ~ Quelle technique préférer : FIV conventionnelle ou ICSI ?
+~ Trompes bouchées ou sperme très altéré : FIV classique ou ICSI ?
 
 @ r61-ampx-etiologies
 = Cause d’infertilité féminine ou masculine ? ⇒ Oligo-asthéno-tératospermie : masculine
@@ -25787,6 +25819,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quel médicament calme la douleur sans danger reconnu pour le fœtus ?
 ~ 29 SA, entorse de cheville, demande un comprimé : lequel ?
 - Kétoprofène / Tramadol / Célécoxib
+~ Mal de dents chez une femme enceinte : quel antidouleur en premier ?
 
 @ r61-v71-023-08
 = À quel moment commence-t-on la vitamine B9 ? ⇒ Dès le projet de grossesse
@@ -26828,6 +26861,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Luxation de hanche : quels bébés concerne-t-elle en majorité ?
 ~ Dix bébés à hanche instable en un an : quels bébés dominent la liste ?
 - Jumeaux / Post-termes / Enfants nés par forceps
+~ Hanche luxable à la naissance : quel sexe est le plus concerné ?
 
 @ r61-v71-047-05
 = Dysplasie résiduelle de l’acétabulum : quelle conséquence chez l’adulte jeune ? ⇒ Coxarthrose précoce
@@ -27281,6 +27315,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quelle cotation en cinq stades décrit les seins et la pilosité ?
 ~ Courbure de 18°, premières règles attendues : par quels stades juger la puberté ?
 - Lenke / Apgar / Salter
+~ Risque d’aggravation d’une scoliose : quels stades pubertaires utiliser ?
 
 @ r61-v71-009-03
 = Plainte d’un patient contre son généraliste libéral : qui prononce un blâme ? ⇒ Chambre disciplinaire de l’Ordre
@@ -27466,6 +27501,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quel geste d’accueil réduit les incivilités aux urgences ?
 ~ Quatre heures assis, personne ne lui a parlé, il s’énerve : que fallait-il faire ?
 - Le faire passer devant / Verrouiller l’accueil / Menacer d’une plainte
+~ L’attente s’allonge aux urgences : que faire pour éviter que le ton monte ?
 
 @ r61-v71-011-14
 = Coup porté à une infirmière pendant son service : quel effet pénal ? ⇒ Peine aggravée
@@ -27490,6 +27526,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quel secteur ouvert jour et nuit concentre l’agressivité à l’hôpital ?
 ~ Formation à la désescalade, places limitées : quelle équipe inscrire d’abord ?
 - Laboratoire / Néonatologie / Anatomopathologie
+~ Violences envers les soignants : quel service est en première ligne hors psychiatrie ?
 
 @ r61-v71-050-12
 = Bourse douloureuse depuis ce matin : sous combien d’heures détordre ? ⇒ 6 heures
@@ -27819,6 +27856,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quel intervalle de triplets définit la prémutation FMR1 ?
 ~ Homme de 68 ans, tremblement et ataxie, petit-fils X fragile : quelle taille ?
 - 10 à 30 / 250 à 500 / 1 500 à 2 000
+~ Prémutation du gène FMR1 : combien de répétitions CGG ?
 
 @ r61-v71-045-30
 = Quelle stéréotypie gestuelle voit-on dans l’X fragile ? ⇒ Battements des mains
@@ -27873,42 +27911,49 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quel niveau de protection attendre d’une contraception par calcul des dates ?
 ~ Elle compte les jours sur une application pour éviter une grossesse : quelle efficacité ?
 - Équivalente à l’implant / Totale / Forte après 40 ans
+~ Elle surveille sa glaire et sa température : que vaut cette contraception ?
 
 @ r61-v71-036-10
 = Vaseline, huile de massage : quelle catégorie de produit abîme le latex ? ⇒ Lubrifiant gras
 ~ Quelle catégorie de produit fait éclater un préservatif en latex ?
 ~ Préservatif déchiré, ils utilisaient de l’huile de coco : quelle catégorie en cause ?
 - Gel douche / Anesthésique local / Gel antiseptique
+~ Préservatif et massage : quel type de produit ne faut-il pas associer ?
 
 @ r61-v71-050-19
 = Que décrit un signe de Prehn positif devant une grosse bourse ? ⇒ Soulagement à l’élévation du testicule
 ~ Quel effet du soutien de la bourse plaide pour une épididymite ?
 ~ Fièvre, brûlures urinaires, bourse chaude : quel signe recherchez-vous à l’examen ?
 - Aggravation à la toux / Réduction au décubitus / Fluctuation
+~ Bourse infectée ou tordue : quel signe de Prehn plaide pour l’infection ?
 
 @ r61-v71-050-20
 = Bourse brutalement douloureuse : quelle urgence opérer avant la sixième heure ? ⇒ Torsion du cordon
 ~ Quelle urgence menace la vitalité d’un testicule en quelques heures ?
 ~ 15 ans, réveillé à 3 h par une douleur scrotale, vomit : quelle urgence ?
 - Hernie simple / Épididymite / Kyste
+~ Adolescent, douleur scrotale soudaine : quelle cause ne peut pas attendre l’échographie ?
 
 @ r61-v71-050-21
 = Urétrite claire puis épididymite à 22 ans : quel germe ? ⇒ Chlamydia trachomatis
 ~ Quel germe intracellulaire domine dans les épididymites sexuellement transmises ?
 ~ 24 ans, nouveau partenaire, bourse chaude et fièvre : quel germe ?
 - Treponema pallidum / Proteus mirabilis / Candida albicans
+~ Épididymite avant 35 ans : quelle bactérie sexuellement transmise viser ?
 
 @ r61-v71-032-20
 = Quelle vitamine prévient la maladie hémorragique du nouveau-né ? ⇒ Vitamine K
 ~ Quelle vitamine manque au nouveau-né pour coaguler ?
 ~ Allaité, saigne du nombril au cinquième jour : quelle vitamine a manqué ?
 - Vitamine A / Vitamine E / Vitamine B6
+~ Une goutte ou une piqûre dès la salle de naissance : quelle vitamine donne-t-on ?
 
 @ r61-v71-032-21
 = Apnée persistante après séchage et stimulation à la naissance : quel geste ? ⇒ Ventilation au masque
 ~ Quel geste rétablit la fréquence cardiaque de presque tous les nouveau-nés en difficulté ?
 ~ Bébé séché, bleu, cœur à 80, ne crie pas : quel geste ?
 - Massage cardiaque / Oxygène libre / Bicarbonate
+~ Il ne crie pas malgré la stimulation : par quel geste commence la réanimation ?
 
 @ r61-v71-032-22
 = Adrénaline à la naissance : sous quelle fréquence cardiaque malgré massage et ventilation ? ⇒ 60/min
@@ -27921,72 +27966,84 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quel rapport donne 90 compressions et 30 insufflations par minute ?
 ~ Massage à deux pouces, le collègue tient le masque : quel rapport ?
 - 10 pour 1 / 7 pour 2 / 20 pour 2
+~ Cœur sous 60 malgré une bonne ventilation : à quel rythme masser et insuffler ?
 
 @ r61-v71-045-32
 = Anosmie et nez bouché dans la mucoviscidose : quelle cause ORL ? ⇒ Polypose naso-sinusienne
 ~ Quelle lésion ORL de l’enfant fait demander un test de la sueur ?
 ~ Neuf ans, respire par la bouche, masses gélatineuses dans les fosses nasales : quelle cause ?
 - Fibrome nasopharyngien / Déviation septale / Corps étranger
+~ Mucoviscidose et nez bouché en permanence : que voit-on dans les fosses nasales ?
 
 @ r61-v71-045-33
 = Mucoviscidose et foie dur : quel examen sans rayons apprécie le flux porte ? ⇒ Échographie hépatique Doppler
 ~ Quel examen simple explore le flux portal d’un patient atteint de mucoviscidose ?
 ~ Mucoviscidose, 14 ans, rate palpable, plaquettes basses : quel examen ?
 - Scintigraphie / Laparoscopie / Radiographie
+~ Atteinte du foie dans la mucoviscidose : quelle imagerie renouveler sans danger ?
 
 @ r61-v71-045-34
 = Mucoviscidose et varices de l’œsophage : quel mécanisme ? ⇒ Hypertension portale
 ~ Quelle conséquence de la cirrhose fait grossir la rate et saigner l’œsophage ?
 ~ Mucoviscidose, 17 ans, vomit du sang, foie bosselé : quel mécanisme ?
 - Coagulopathie isolée / Ulcère de stress / Hémoptysie déglutie
+~ Mucoviscidose et grosse rate : quelle conséquence vasculaire de la cirrhose ?
 
 @ r61-v71-045-35
 = Mucoviscidose : quel syndrome bloque l’iléon terminal par des selles visqueuses ? ⇒ Obstruction intestinale distale
 ~ Quel syndrome digestif du grand enfant ressemble à un iléus méconial tardif ?
 ~ Mucoviscidose, chaleur, extraits pancréatiques oubliés, masse à droite : quel syndrome ?
 - Appendicite / Volvulus / Colite pseudomembraneuse
+~ Mucoviscidose de l’adulte, selles arrêtées, masse iliaque droite : quel syndrome ?
 
 @ r61-v71-045-36
 = Bronche plus large que l’artère voisine au scanner : quelle image ? ⇒ Bague à chaton
 ~ À quel bijou compare-t-on une bronche dilatée et son artère ?
 ~ Mucoviscidose, anneaux clairs accolés à un point blanc : quelle image ?
 - Nid d’abeilles / Ligne de Kerley / Cocarde
+~ Bronche dilatée et artère accolée en coupe : quel nom donner à l’image ?
 
 @ r61-v71-045-37
 = Mucoviscidose évoluée : quelle complication fait poser un drain pleural ? ⇒ Pneumothorax
 ~ Quelle complication pleurale brutale guette le poumon distendu de mucoviscidose ?
 ~ Mucoviscidose, 24 ans, douleur vive, hémithorax muet : quelle complication ?
 - Pleurésie / Pneumonie / Hémoptysie
+~ Mucoviscidose et douleur thoracique soudaine : quelle complication pleurale craindre ?
 
 @ r61-v71-045-38
 = Quelle occlusion de la naissance révèle une mucoviscidose sur dix ? ⇒ Iléus méconial
 ~ Quelle occlusion vient d’un contenu intestinal trop visqueux avant la naissance ?
 ~ Deux jours, aucune selle, vomissements verts, oncle atteint de mucoviscidose : quelle occlusion ?
 - Invagination / Imperforation anale / Hernie étranglée
+~ Intestin bouché dès la naissance, sueur trop salée : quelle occlusion ?
 
 @ r61-v71-045-39
 = Insuffisance pancréatique de la mucoviscidose : quel remaniement voit-on au scanner ? ⇒ Involution graisseuse
 ~ Quel remaniement du pancréas accompagne sa perte de fonction exocrine ?
 ~ Mucoviscidose, selles grasses, pancréas noir au scanner : quel remaniement ?
 - Pseudokyste / Tumeur kystique / Atrophie du foie
+~ Mucoviscidose de l’adulte : que devient le tissu du pancréas à l’imagerie ?
 
 @ r61-v71-045-40
 = Ostéoporose de la mucoviscidose : quel examen la dépiste ? ⇒ Densitométrie
 ~ Quel examen par rayons X mesure la masse minérale des os ?
 ~ Mucoviscidose, 19 ans, corticoïdes répétés, fracture de côte : quel examen ?
 - Radiographie du poignet / Calciurie / Échographie du talon
+~ Mucoviscidose et corticoïdes : quel examen vérifie la solidité des os ?
 
 @ r61-v71-045-41
 = Mucoviscidose : quel examen mesure le VEMS à chaque consultation ? ⇒ Spirométrie
 ~ Quel examen du souffle suit le déclin respiratoire de mucoviscidose ?
 ~ Mucoviscidose, 12 ans, tousse plus, moins d’endurance au foot : quel examen fonctionnel ?
 - Scanner / Oxymétrie / Polysomnographie
+~ Mucoviscidose : quel examen dit si le souffle baisse d’une visite à l’autre ?
 
 @ r61-v71-045-42
 = Dilatations bronchiques de la mucoviscidose : où prédominent-elles ? ⇒ Lobes supérieurs
 ~ Quel territoire du poumon la mucoviscidose abîme-t-elle avant les autres ?
 ~ Mucoviscidose, 8 ans, premier scanner peu altéré : où regarder d’abord ?
 - Plèvre / Médiastin / Culs-de-sac
+~ Mucoviscidose débutante : quelle partie des poumons est atteinte en premier ?
 
 @ r61-v71-024-25
 = Quel antihypertenseur central provoque un rebond à l’arrêt brutal ? ⇒ Clonidine
@@ -28011,18 +28068,21 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quel bilan cherche une maladie de Willebrand ?
 ~ 14 ans, règles de douze jours, bleus faciles comme sa mère : quel bilan ?
 - Bilan hépatique / Bilan lipidique / Bilan auto-immun
+~ Règles hémorragiques dès la ménarche : quel bilan sanguin s’impose ?
 
 @ r61-v71-035-08
 = Quel examen décolle les parois de l’utérus pour voir un polype ? ⇒ Hystérosonographie
 ~ Quel examen associe sonde endovaginale et sérum physiologique ?
 ~ Saignements entre les règles, muqueuse épaissie par endroits : quel examen ?
 - Scanner pelvien / Curetage / Doppler des veines
+~ Muqueuse utérine irrégulière à l’échographie : quel examen simple précise la cavité ?
 
 @ r61-v71-035-09
 = Combien de tampons, combien de caillots : quel score remplit la patiente ? ⇒ Higham
 ~ Quel score visuel dépasse 100 en cas de ménorragies ?
 ~ Dit saigner beaucoup, ferritine à 6, tient un tableau : quel score ?
 - Gail / Manning / Ferriman
+~ Règles abondantes : quel tableau à remplir chiffre le saignement ?
 
 @ r61-v71-035-10
 = Aménorrhée et galactorrhée : quelle hormone doser ? ⇒ Prolactine
@@ -28035,6 +28095,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quelle contraception est formellement contre-indiquée après une phlébite ?
 ~ 29 ans, voit des zigzags avant ses migraines, veut la pilule : quelle classe refuser ?
 - DIU hormonal / Préservatif / Diaphragme
+~ Migraine avec aura : quel type de pilule est interdit ?
 
 @ r61-v71-036-12
 = Première pilule combinée : que dose-t-on dans le sang ? ⇒ Cholestérol, triglycérides, glycémie
@@ -28047,12 +28108,14 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quel délai sépare une infection communautaire d’une infection acquise à l’hôpital ?
 ~ Admise lundi matin, fièvre et foyer pulmonaire mercredi soir : quel délai retenir ?
 - 24 heures / 15 jours / 5 jours
+~ Soigné dans un service, puis infecté : quel délai fait parler d’infection nosocomiale ?
 
 @ r61-v71-004-19
 = Infection du site opératoire avec matériel implanté : jusqu’à quel délai l’imputer ? ⇒ 90 jours
 ~ Jusqu’à quand surveiller une prothèse au titre des infections associées aux soins ?
 ~ Genou posé en janvier, cicatrice qui coule en mars : quel délai compte ?
 - 2 ans / 3 semaines / 120 jours
+~ Prothèse articulaire infectée : combien de temps après la pose l’attribue-t-on aux soins ?
 
 @ r61-v71-042-15
 = Défaut de migration des neurones à GnRH et odorat absent : quel syndrome ? ⇒ Syndrome de Kallmann
@@ -28065,6 +28128,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quelle cause d’absence de règles la restriction alimentaire provoque-t-elle ?
 ~ 20 ans, danse vingt heures par semaine, saute des repas : quelle cause ?
 - Hyperprolactinémie / Grossesse / Maladie d’Addison
+~ Plus de règles depuis qu’elle s’entraîne et mange peu : quel diagnostic ?
 
 @ r61-v71-042-17
 = Insuffisance hypophysaire : quel profil gonadique chez la femme ? ⇒ Œstradiol bas, FSH-LH inadaptées
@@ -28077,24 +28141,28 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quel examen passe une optique par le col ?
 ~ 52 ans, saignements, image arrondie dans la cavité : quel examen ?
 - Colposcopie / Curetage à l’aveugle / Rectoscopie
+~ Polype intra-utérin repéré à l’échographie : quel examen le confirme et l’enlève ?
 
 @ r61-v71-043-06
 = Métrorragies : quel examen d’imagerie, sus-pubien puis endovaginal ? ⇒ Échographie pelvienne
 ~ Quelle imagerie mesure l’endomètre et montre les fibromes ?
 ~ 44 ans, règles de dix jours, utérus augmenté de taille : quelle imagerie ?
 - IRM d’emblée / Mammographie / Artériographie
+~ Saignement hors des règles : par quelle imagerie commencer ?
 
 @ r61-v71-043-07
 = Quel type de fibrome gêne l’implantation de l’embryon ? ⇒ Sous-muqueux
 ~ Quel type de fibrome (FIGO 0 à 2) donne le plus de ménorragies ?
 ~ 39 ans, caillots, 8 g/dL, nodule bombant dans la cavité : quel type ?
 - Sous-séreux / Calcifié / Rétropéritonéal
+~ Fibrome bombant dans la cavité utérine : quel nom porte cette situation ?
 
 @ r61-v71-043-08
 = Quelle épaisseur rassure ou inquiète après la ménopause ? ⇒ > 4 mm
 ~ Après la ménopause : au-delà de quelle épaisseur d’endomètre biopsier ?
 ~ 63 ans, une tache de sang dans la culotte, sonde endovaginale : quel seuil ?
 - > 15 mm / > 25 mm / > 10 mm
+~ Saignement à 60 ans : quelle épaisseur de muqueuse utérine inquiète ?
 
 @ r61-v71-043-09
 = Métrorragies cataclysmiques après une fausse couche aspirée : quelle lésion vasculaire ? ⇒ Malformation artérioveineuse
@@ -28107,33 +28175,39 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quel test analyse l’ADN libre circulant de la femme enceinte ?
 ~ 36 ans, 13 SA, risque combiné à 1/420 : quel test ?
 - Fœtoscopie / Exome / Test de O’Sullivan
+~ Risque de trisomie 21 intermédiaire : quel dépistage non invasif proposer ?
 
 @ r61-v71-045-44
 = Non-disjonction méiotique : quel facteur maternel l’augmente ? ⇒ Âge maternel
 ~ Quel facteur fait passer le risque de 1/1 500 à 1/100 ?
 ~ Première grossesse à 41 ans, couple sans antécédent : quel facteur compte ?
 - Surpoids / Rang de naissance / Groupe sanguin
+~ Trisomie 21 libre : quel facteur pèse le plus dans le risque ?
 
 @ r61-v71-045-45
 = Clarté nucale à 4 mm et caryotype normal : quelle malformation chercher ? ⇒ Cardiopathie
 ~ Quelle malformation justifie une échographie spécialisée vers 20 SA ?
 ~ Nuque épaisse à 12 SA, chromosomes normaux : que chercher en priorité ?
 - Polydactylie / Agénésie rénale / Hypospadias
+~ Nuque fœtale épaisse sans anomalie des chromosomes : quel organe est souvent malformé ?
 
 @ r61-v71-045-46
 = Test ADN positif pour le chromosome 21 : quelle confirmation ? ⇒ Prélèvement invasif et caryotype
 ~ Quelle suite le résultat d’un simple dépistage impose-t-il s’il est positif ?
 ~ DPNI positif à 14 SA, échographie normale, couple perdu : quelle suite ?
 - Marqueurs sériques / Surveillance simple / Dosage d’hCG
+~ Dépistage sur ADN libre positif : que faire avant toute décision du couple ?
 
 @ r61-v71-045-47
 = Dépistage prénatal : la patiente peut-elle dire non ? ⇒ Oui, sans justification
 ~ Une femme enceinte de 40 ans est-elle libre de décliner ce test ?
 ~ 12 SA, « je garderai cet enfant quoi qu’il arrive » : peut-elle décliner le test ?
 - Non, après 38 ans / Oui, devant témoin / Non, sauf dérogation
+~ Elle ne veut pas du dépistage de la trisomie 21 : en a-t-elle le droit ?
 
 @ r61-v71-045-48
 = Pourquoi le DPNI peut-il se tromper en cas de mosaïque confinée ? ⇒ ADN d’origine placentaire
 ~ Quelle particularité de l’ADN circulant explique un faux positif ?
 ~ Test positif, amniocentèse normale, jumelle évanouie exclue : quelle explication ?
 - Erreur d’identité / Effet du tabac / Anémie
+~ Dépistage sanguin positif mais fœtus indemne : quelle est l’explication ?
