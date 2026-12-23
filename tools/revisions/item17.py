@@ -223,3 +223,10 @@ C(Carte("v70-017-04", "017-05", "sante-publique", "Télémédecine", "unique", 7
     "Santé publique",
     "Diabète, prothèses rythmiques aussi.",
     ("HAS · Qualité et sécurité des actes de téléconsultation et de téléexpertise, fiche mémo (2019)", "https://www.has-sante.fr"), saisie=unique("+Télésurveillance", "Téléexpertise", "Téléconsultation", "Téléassistance")))
+C(Carte("v71-017-01", "017-04", "sante-publique", "Au bout du 15", "unique", 1,
+    "Parmi les cinq actes de télémédecine, lequel se pratique au 15 ?",
+    ["Régulation médicale"],
+    ["Appel enregistré", "Décision d’envoi du SMUR"],
+    "Acte",
+    "Les appels sont enregistrés.",
+    ("Collège universitaire des enseignants de santé publique · Référentiel, item 17 Télémédecine", "https://www.cuesp.fr"), saisie=unique("+Régulation médicale", "Téléexpertise", "Télésurveillance", "Téléassistance")))

@@ -851,3 +851,10 @@ C(Carte("v71-351-05", "351-12", "sante-publique", "Mineur et parents", "unique",
     "Régime",
     "Seul le préfet peut imposer des soins sans consentement à un mineur.",
     ("Code de la santé publique · Articles L3211-1 et suivants, soins psychiatriques sans consentement", "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000006140643"), saisie=unique("+Soins libres", "SDRE", "Péril imminent", "Tutelle d’État")))
+C(Carte("v71-351-06", "351-12", "sante-publique", "Un proche et deux médecins", "unique", 3,
+    "SDT sans péril imminent : quels papiers réunir ?",
+    ["Demande du tiers + 2 certificats"],
+    ["Un médecin extérieur", "Délai de quinze jours"],
+    "Pièces",
+    "Un des deux médecins est extérieur à l’établissement.",
+    ("Code de la santé publique · Articles L3211-1 et suivants, soins psychiatriques sans consentement", "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000006140643"), saisie=unique("+Demande du tiers + 2 certificats", "Arrêté du préfet seul", "Ordonnance du juge + 1 témoin", "Lettre du patient + 1 ordonnance")))

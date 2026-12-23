@@ -408,3 +408,10 @@ C(Carte("v70-221-06", "221-05", "mecanismes", "Athérome", "unique", 7,
     "Mécanisme",
     "Antiagrégants.",
     ("Collège des enseignants de médecine vasculaire et de cardiologie · Référentiel, item 221 Athérome", "https://www.cemv.fr"), saisie=unique("+Thrombose", "Spasme isolé", "Dilatation", "Régression")))
+C(Carte("v71-221-01", "221-04", "sante-publique", "Devant le cœur", "unique", 1,
+    "Quelle famille de maladies tue le plus en France depuis 2004 ?",
+    ["Cancers"],
+    ["Devant les maladies cardiovasculaires", "Tabac"],
+    "Famille",
+    "Chez la femme, le cœur et les vaisseaux restent devant.",
+    ("Santé publique France · Maladies cardiovasculaires et accident vasculaire cérébral", "https://www.santepubliquefrance.fr"), saisie=unique("+Cancers", "Maladies infectieuses", "Suicides", "Accidents de la route")))

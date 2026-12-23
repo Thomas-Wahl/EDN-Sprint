@@ -650,3 +650,17 @@ C(Carte("v71-207-03", "207-11", "imagerie", "Masse entre les poumons", "unique",
     "Examen",
     "Il situe la masse et oriente vers son origine.",
     ("Société francophone d’imagerie pédiatrique et prénatale · Radiographie thoracique de l’enfant", "https://www.sfip-radiopediatrie.org"), saisie=unique("+Scanner thoracique injecté", "Radiographie de profil", "Échographie cervicale", "Fibroscopie")))
+C(Carte("v71-207-04", "207-01", "imagerie", "Aller voir dans la bronche", "unique", 2,
+    "Masse hilaire de 4 cm d’un fumeur : comment obtenir la preuve ?",
+    ["Fibroscopie bronchique"],
+    ["Biopsies", "Lésion proximale"],
+    "Examen",
+    "Une lésion périphérique se ponctionne plutôt sous scanner.",
+    ("Collège des enseignants de radiologie de France (CERF) · Imagerie thoracique", "https://www.sfrnet.org"), saisie=unique("+Fibroscopie bronchique", "Radiographie de contrôle", "Ponction lombaire", "Marqueurs tumoraux seuls")))
+C(Carte("v71-207-05", "207-01", "imagerie", "Une colline, pas une falaise", "unique", 4,
+    "Opacité extrapulmonaire du médiastin : quel aspect du bord avec le poumon ?",
+    ["Raccordement en pente douce"],
+    ["Limite externe nette", "Limite interne invisible"],
+    "Aspect",
+    "La limite interne se confond avec le cœur ou les vaisseaux.",
+    ("Collège des enseignants de radiologie de France (CERF) · Imagerie thoracique", "https://www.sfrnet.org"), saisie=unique("+Raccordement en pente douce", "Bord spiculé", "Angle aigu avec la plèvre", "Contour polylobé à cavité")))

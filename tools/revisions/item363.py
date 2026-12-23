@@ -831,3 +831,17 @@ C(Carte("v71-363-03", "363-14", "maladies", "Dos de fourchette", "unique", 2,
     "Nom",
     "Elle doit faire mesurer la densité osseuse.",
     ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 363", "https://www.sofcot.fr"), saisie=unique("+Pouteau-Colles", "Goyrand-Smith", "Bennett", "Galeazzi")))
+C(Carte("v71-363-04", "363-15", "maladies", "Le piège des clichés normaux", "unique", 1,
+    "Tabatière sensible, pouce douloureux à la pression axiale : quelle lésion ?",
+    ["Fracture du scaphoïde"],
+    ["Risque de pseudarthrose", "Plâtre et nouveau cliché"],
+    "Lésion",
+    "Sans traitement, l’os peut se nécroser.",
+    ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 363", "https://www.sofcot.fr"), saisie=unique("+Fracture du scaphoïde", "Entorse du genou", "Canal carpien", "Luxation du coude")))
+C(Carte("v71-363-05", "363-15", "imagerie", "Deux styloïdes à comparer", "unique", 4,
+    "Radius tassé après une chute : quel index chiffre le raccourcissement ?",
+    ["Index radio-ulnaire"],
+    ["Cliché de face", "Normalement négatif ou nul"],
+    "Mesure",
+    "Il devient positif quand le radius se tasse.",
+    ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 363", "https://www.sofcot.fr"), saisie=unique("+Index radio-ulnaire", "Index cardiothoracique", "Index de pression systolique", "Index de Sokolow")))

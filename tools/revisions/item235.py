@@ -687,3 +687,10 @@ C(Carte("v71-235-05", "235-08", "prises-en-charge", "Péricardite rebelle", "uni
     "Suite",
     "On refait l’échographie et l’on cherche tuberculose, cancer ou maladie auto-immune.",
     ("ESC 2015 · Adler Y et al. Guidelines for the diagnosis and management of pericardial diseases. Eur Heart J 2015;36:2921-64", "https://doi.org/10.1093/eurheartj/ehv318"), saisie=unique("+Hospitalisation", "Arrêt du traitement", "Antibiotique", "Doublement de la colchicine")))
+C(Carte("v71-235-06", "235-05", "prises-en-charge", "Sous l’appendice, vers l’épaule", "unique", 4,
+    "Épanchement du péricarde bien toléré à prélever : quel abord choisir ?",
+    ["Sous-xiphoïdienne échoguidée"],
+    ["Aiguille vers l’épaule gauche", "Scopie ou échographie"],
+    "Abord",
+    "Le geste se fait sous contrôle d’image.",
+    ("ESC 2015 · Adler Y et al. Guidelines for the diagnosis and management of pericardial diseases. Eur Heart J 2015;36:2921-64", "https://doi.org/10.1093/eurheartj/ehv318"), saisie=unique("+Sous-xiphoïdienne échoguidée", "Transœsophagienne", "Trans-septale", "Dorsale basse")))

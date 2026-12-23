@@ -1108,3 +1108,31 @@ C(Carte("v71-230-31", "230-06", "biologie", "Un résultat trop précoce", "uniqu
     "Suite",
     "Un ECG avec sus-décalage dispense d’attendre.",
     ("Collège national des enseignants de cardiologie · Référentiel", "https://www.sfcardio.fr/page/referentiel-cardiologie"), saisie=unique("+Répéter le dosage", "Rassurer et faire sortir", "Demander des D-dimères", "Attendre la semaine suivante")))
+C(Carte("v71-230-32", "230-05", "signes", "Un coup de poignard qui descend", "unique", 2,
+    "Aorte qui se déchire : comment décrire le mal ressenti ?",
+    ["Très intense, d’emblée maximale, migratrice"],
+    ["Dorsale puis lombaire", "Agitation"],
+    "Description",
+    "Elle peut gagner le dos puis les lombes.",
+    ("ESC 2024 · Maladies de l’aorte", "https://doi.org/10.1093/eurheartj/ehae179"), saisie=unique("+Très intense, d’emblée maximale, migratrice", "Modérée, à l’effort, calmée au repos", "Brûlure après le repas, matinale", "Pincement bref, reproduit au doigt")))
+C(Carte("v71-230-33", "230-05", "imagerie", "De la crosse aux iliaques", "unique", 1,
+    "Suspicion de déchirure de l’aorte, tension correcte : quelle imagerie en urgence ?",
+    ["Angioscanner aortique"],
+    ["Faux chenal", "Sans attendre les D-dimères"],
+    "Imagerie",
+    "Chez le patient instable, l’échographie se fait au bloc.",
+    ("ESC 2024 · Maladies de l’aorte", "https://doi.org/10.1093/eurheartj/ehae179"), saisie=unique("+Angioscanner aortique", "Radiographie du thorax seule", "Scintigraphie myocardique", "Doppler des jambes")))
+C(Carte("v71-230-34", "230-05", "seuils", "Faire retomber la pression", "unique", 3,
+    "Aorte déchirée à 200/110 : à combien ramener la systolique ?",
+    ["100 à 120 mmHg"],
+    ["Labétalol ou esmolol IV", "Fréquence sous 60"],
+    "Objectif",
+    "Un bêtabloquant IV est donné en premier.",
+    ("ESC 2024 · Maladies de l’aorte", "https://doi.org/10.1093/eurheartj/ehae179"), saisie=unique("+100 à 120 mmHg", "160 à 180 mmHg", "60 à 70 mmHg", "140 à 150 mmHg")))
+C(Carte("v71-230-35", "230-11", "imagerie", "Le cœur droit sous pression", "unique", 2,
+    "Sonde sur le cœur d’un choc obstructif embolique : que voit-on ?",
+    ["Dilatation du ventricule droit"],
+    ["Septum paradoxal", "Veine cave non compliante"],
+    "Signe",
+    "Ce signe suffit à traiter un malade en choc intransportable.",
+    ("ESC 2024 · Maladies de l’aorte", "https://doi.org/10.1093/eurheartj/ehae179"), saisie=unique("+Dilatation du ventricule droit", "Hypertrophie du septum", "Végétation aortique", "Thrombus de l’apex gauche")))

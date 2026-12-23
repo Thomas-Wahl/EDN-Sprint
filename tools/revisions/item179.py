@@ -334,3 +334,10 @@ C(Carte("v70-179-07", "179-04", "sante-publique", "Qualité de l’eau", "unique
     "Seuil",
     "Biberon : eau faiblement minéralisée.",
     ("Santé publique France · Toxi-infections alimentaires collectives", "https://www.santepubliquefrance.fr"), saisie=unique("+50 mg/L", "5 mg/L", "500 mg/L", "1 g/L")))
+C(Carte("v71-179-01", "179-09", "sante-publique", "Deux cas suffisent", "unique", 2,
+    "Deux convives malades après un même plat : à qui incombe la déclaration ?",
+    ["Tout médecin ou responsable d’établissement"],
+    ["ARS ou DDPP", "Sans attendre la bactérie"],
+    "Déclarant",
+    "On garde les repas témoins pour l’analyse.",
+    ("Santé publique France · Toxi-infections alimentaires collectives", "https://www.santepubliquefrance.fr"), saisie=unique("+Tout médecin ou responsable d’établissement", "Le plus jeune des malades", "Le cuisinier seul", "Le pharmacien d’officine")))

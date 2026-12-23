@@ -1014,3 +1014,17 @@ C(Carte("v71-222-17", "222-02", "sante-publique", "Un frère, un AVC", "unique",
     "Hérédité",
     "L’infarctus d’un père compte, lui, avant 55 ans.",
     ("Collège national des enseignants de cardiologie · Référentiel", "https://www.sfcardio.fr"), saisie=unique("+Oui, avant 45 ans", "Non, seul l’infarctus compte", "Oui, avant 75 ans", "Oui, quel que soit l’âge")))
+C(Carte("v71-222-18", "222-03", "etiologies", "Ronfler abîme les artères", "unique", 2,
+    "HTA résistante, somnolence et gros cou : quelle maladie nocturne ?",
+    ["Apnées obstructives"],
+    ["Polygraphie", "Obésité"],
+    "Maladie",
+    "La pression positive continue améliore surtout la somnolence.",
+    ("Collège national des enseignants de cardiologie · Référentiel", "https://www.sfcardio.fr"), saisie=unique("+Apnées obstructives", "Narcolepsie", "Somnambulisme", "Insomnie d’endormissement")))
+C(Carte("v71-222-19", "222-03", "seuils", "Le bon cholestérol trop bas", "unique", 4,
+    "Homme au tour de taille de 104 cm : quel HDL compte pour le syndrome métabolique ?",
+    ["< 0,40 g/L"],
+    ["Seuil plus haut chez la femme", "Trois critères sur cinq"],
+    "Seuil",
+    "Le seuil est de 0,50 g/L chez la femme.",
+    ("Collège national des enseignants de cardiologie · Référentiel", "https://www.sfcardio.fr"), saisie=unique("+< 0,40 g/L", "< 1,60 g/L", "< 1,30 g/L", "< 2 g/L")))

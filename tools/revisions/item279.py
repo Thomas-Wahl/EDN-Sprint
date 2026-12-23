@@ -1783,3 +1783,24 @@ C(Carte("v71-279-66", "279-04", "imagerie", "Des bulles dans le cœur gauche", "
     "Examen",
     "Des bulles immédiates font évoquer un foramen ovale.",
     ("EASL 2018 · Cirrhose décompensée", "https://doi.org/10.1016/j.jhep.2018.03.024"), saisie=unique("+Échocardiographie de contraste", "Scanner sans injection", "Scintigraphie myocardique", "Radiographie en décubitus")))
+C(Carte("v71-279-67", "279-11", "medicaments", "Avant le résultat des cultures", "unique", 3,
+    "300 PNN/mm³ dans le liquide péritonéal d’un cirrhotique : quel antibiotique débuter ?",
+    ["Céphalosporine de 3e génération"],
+    ["Avec albumine IV", "Contrôle à 48 heures"],
+    "Antibiotique",
+    "L’albumine protège le rein.",
+    ("EASL 2018 · Cirrhose décompensée", "https://doi.org/10.1016/j.jhep.2018.03.024"), saisie=unique("+Céphalosporine de 3e génération", "Vancomycine par voie orale seule", "Aminoside seul", "Pénicilline G")))
+C(Carte("v71-279-68", "279-11", "prises-en-charge", "Ne pas affamer le foie", "unique", 3,
+    "Cirrhose décompensée : quelle consigne pour la viande et les œufs ?",
+    ["Normaux, non restreints"],
+    ["Dénutrition fréquente", "Collation du soir"],
+    "Consigne",
+    "Une restriction aggraverait la fonte musculaire.",
+    ("EASL 2018 · Cirrhose décompensée", "https://doi.org/10.1016/j.jhep.2018.03.024"), saisie=unique("+Normaux, non restreints", "Supprimés dès l’ascite", "Limités à 10 g par jour", "Remplacés par du sucre")))
+C(Carte("v71-279-69", "279-11", "prises-en-charge", "Toujours prélever", "unique", 2,
+    "Épanchement péritonéal d’un malade admis pour encéphalopathie : quel geste précoce ?",
+    ["Ponction d’ascite"],
+    ["PNN et culture", "Fosse iliaque gauche"],
+    "Geste",
+    "Le risque hémorragique est faible malgré un TP bas.",
+    ("EASL 2018 · Cirrhose décompensée", "https://doi.org/10.1016/j.jhep.2018.03.024"), saisie=unique("+Ponction d’ascite", "Coloscopie", "Biopsie du foie", "Pose d’un TIPS")))

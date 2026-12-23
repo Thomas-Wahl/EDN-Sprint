@@ -1169,3 +1169,24 @@ C(Carte("v71-023-17", "023-10", "etiologies", "L’utérus trop petit", "unique"
     "Anomalie",
     "Une erreur de terme donne le même tableau.",
     ("HAS 2016 · Suivi et orientation des femmes enceintes selon les situations à risque", "https://www.has-sante.fr"), saisie=unique("+Retard de croissance", "Macrosomie", "Hydramnios", "Placenta accreta")))
+C(Carte("v71-023-18", "023-02", "imagerie", "Cinq semaines après les règles", "unique", 3,
+    "Sonde vaginale : quand voit-on pour la première fois une grossesse en place ?",
+    ["5 SA"],
+    ["Couronne trophoblastique", "Embryon vers 6 SA"],
+    "Terme",
+    "L’activité cardiaque apparaît vers 6 SA.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique", "https://www.cngof.fr"), saisie=unique("+5 SA", "2 SA", "12 SA", "9 SA")))
+C(Carte("v71-023-19", "023-02", "seuils", "Utérus vide : normal ou non ?", "unique", 3,
+    "Quelle valeur de l’hormone fait attendre une image utérine par voie vaginale ?",
+    ["≈ 1 500 UI/L"],
+    ["Suspicion de GEU", "Contrôle à 48 heures"],
+    "Taux",
+    "Une cinétique est refaite à 48 heures.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique", "https://www.cngof.fr"), saisie=unique("+≈ 1 500 UI/L", "≈ 50 UI/L", "≈ 200 UI/L", "≈ 25 UI/L")))
+C(Carte("v71-023-20", "023-02", "seuils", "Deux dosages espacés", "unique", 2,
+    "Grossesse débutante évolutive : quel délai pour multiplier l’hormone par deux ?",
+    ["48 heures"],
+    ["Cinétique", "Même laboratoire"],
+    "Délai",
+    "Une montée plus lente évoque une GEU ou une fausse couche.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique", "https://www.cngof.fr"), saisie=unique("+48 heures", "2 heures", "10 jours", "3 semaines")))

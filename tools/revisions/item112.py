@@ -616,3 +616,10 @@ C(Carte("v71-112-10", "112-01", "mecanismes", "Le ciment lâche", "unique", 4,
     "Mécanisme",
     "Le signe de Nikolsky en est la traduction clinique.",
     ("Collège des enseignants en dermatologie de France (CEDEF) · Référentiel, item 112 Dermatoses bulleuses", "https://www.sfdermato.org"), saisie=unique("+Perte de cohésion entre kératinocytes", "Décollement sous la membrane basale", "Œdème du derme papillaire", "Prolifération de la couche cornée")))
+C(Carte("v71-112-11", "112-03", "imagerie", "Un grillage entre les cellules", "unique", 4,
+    "IgG et C3 autour de chaque kératinocyte : quel dessin en fluorescence ?",
+    ["Résille"],
+    ["Anti-desmogléines", "Clivage intraépidermique"],
+    "Dessin",
+    "La pemphigoïde donne un dépôt linéaire sur la membrane basale.",
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Référentiel, item 112 Dermatoses bulleuses", "https://www.sfdermato.org"), saisie=unique("+Résille", "Bande linéaire", "Amas granuleux", "Cercle unique")))

@@ -834,3 +834,38 @@ C(Carte("v71-244-17", "244-01", "signes", "Extension vers le sinus caverneux", "
     "Nerf",
     "L’atteinte visuelle chiasmatique est bien plus fréquente.",
     ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques · Référentiel, item 244", "https://www.sfendocrino.org"), saisie=unique("+Nerf III", "Nerf IV", "Nerf VI", "Nerf V1")))
+C(Carte("v71-244-18", "244-05", "biologie", "Une TSH faussement rassurante", "unique", 3,
+    "Fatigue et adénome volumineux, T4L à 8 pmol/L, TSH à 2 : quel diagnostic ?",
+    ["Insuffisance thyréotrope"],
+    ["Atteinte hypophysaire", "Corriger le cortisol d’abord"],
+    "Diagnostic",
+    "Le cortisol est substitué avant la lévothyroxine.",
+    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques · Référentiel, item 244", "https://www.sfendocrino.org"), saisie=unique("+Insuffisance thyréotrope", "Hypothyroïdie primaire", "Résistance aux hormones", "Bilan normal")))
+C(Carte("v71-244-19", "244-05", "biologie", "La TSH ne sert plus à rien", "unique", 3,
+    "Lésion hypophysaire et lévothyroxine : sur quel dosage régler les comprimés ?",
+    ["T4 libre"],
+    ["Moitié haute de la normale", "TSH ininterprétable"],
+    "Dosage",
+    "On vise la moitié haute de la normale.",
+    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques · Référentiel, item 244", "https://www.sfendocrino.org"), saisie=unique("+T4 libre", "TSH seule", "Thyroglobuline", "Calcitonine")))
+C(Carte("v71-244-20", "244-05", "biologie", "Le reflet stable de la GH", "unique", 2,
+    "Acromégalie ou déficit en GH : quel dosage à jeun en première intention ?",
+    ["IGF-1"],
+    ["Synthèse hépatique", "Selon l’âge"],
+    "Dosage",
+    "Un taux normal n’exclut pas un déficit.",
+    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques · Référentiel, item 244", "https://www.sfendocrino.org"), saisie=unique("+IGF-1", "GH isolée", "Insuline", "Prolactine")))
+C(Carte("v71-244-21", "244-05", "biologie", "Des gonadotrophines trop sages", "unique", 3,
+    "Baisse de libido, hormone mâle effondrée sans élévation de la LH : quel siège ?",
+    ["Insuffisance gonadotrope"],
+    ["Doser la prolactine", "IRM hypophysaire"],
+    "Interprétation",
+    "Une hyperprolactinémie est à chercher.",
+    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques · Référentiel, item 244", "https://www.sfendocrino.org"), saisie=unique("+Insuffisance gonadotrope", "Insuffisance testiculaire primaire", "Résistance aux androgènes", "Hyperplasie surrénale")))
+C(Carte("v71-244-22", "244-05", "signes", "L’interrogatoire suffit", "unique", 1,
+    "Macroadénome à 32 ans, sans pilule : quel élément rassure sur LH et FSH ?",
+    ["Cycles réguliers"],
+    ["Pas de contraception hormonale", "Ovulation"],
+    "Élément",
+    "Aucun dosage n’est alors utile sur cet axe.",
+    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques · Référentiel, item 244", "https://www.sfendocrino.org"), saisie=unique("+Cycles réguliers", "Poids stable", "Sommeil profond", "Peau grasse")))

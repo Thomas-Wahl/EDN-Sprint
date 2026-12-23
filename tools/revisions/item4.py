@@ -1441,3 +1441,10 @@ C(Carte("v71-004-16", "004-03", "sante-publique", "Ouf", "unique", 3,
     "Classement",
     "Ces faits, bien plus fréquents, apprennent beaucoup.",
     ("HAS · Qualité et sécurité des soins", "https://www.has-sante.fr"), saisie=unique("+Erreur interceptée à temps", "Aléa thérapeutique", "Faute pénale", "Accident grave")))
+C(Carte("v71-004-17", "004-50", "sante-publique", "Comparer à la norme", "unique", 2,
+    "Évaluer cent dossiers d’antibioprophylaxie : quel point de comparaison choisir ?",
+    ["À un référentiel"],
+    ["Critères explicites", "Second tour"],
+    "Comparaison",
+    "Un deuxième tour vérifie l’amélioration.",
+    ("HAS · Qualité et sécurité des soins", "https://www.has-sante.fr"), saisie=unique("+À un référentiel", "À l’avis du chef", "Au hasard", "Aux dépenses du service")))

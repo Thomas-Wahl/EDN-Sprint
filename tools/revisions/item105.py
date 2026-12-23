@@ -1155,3 +1155,17 @@ C(Carte("v71-105-25", "105-14", "scores", "Taches en feuille", "unique", 6,
     "Éclairage",
     "Trois taches en feuille de sorbier doivent alerter.",
     ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Lampe de Wood", "Lampe à fente", "Dermatoscope", "Lumière froide")))
+C(Carte("v71-105-26", "105-08", "signes", "Témoin affolé", "unique", 2,
+    "Malaise vagal : quels mouvements inquiètent à tort l’entourage ?",
+    ["Quelques secousses brèves"],
+    ["Moins de quinze secondes", "Réveil rapide"],
+    "Mouvements",
+    "Une manœuvre simple suffit : allonger la personne.",
+    ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Quelques secousses brèves", "Déviation prolongée des yeux", "Automatismes de mâchonnement", "Raideur de dix minutes")))
+C(Carte("v71-105-27", "105-08", "maladies", "Ni épilepsie, ni simulation", "unique", 3,
+    "Pâleur, chute, clonies de cinq secondes, réveil lucide : quel diagnostic ?",
+    ["Syncope convulsivante"],
+    ["Hypoperfusion cérébrale", "Pas de confusion"],
+    "Diagnostic",
+    "Un ECG reste nécessaire.",
+    ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Syncope convulsivante", "Crise généralisée tonico-clonique", "Crise psychogène", "Absence typique")))

@@ -749,3 +749,24 @@ C(Carte("v71-294-01", "294-16", "imagerie", "Os sous hormonothérapie", "unique"
     "Examen",
     "Privation d’androgènes et anti-aromatases fragilisent l’os de la même façon.",
     ("Collège national des enseignants de cancérologie (CNEC) · Référentiel de cancérologie, item 294 Traitement des cancers", "https://www.sfcancer.org"), saisie=unique("+Ostéodensitométrie", "Scintigraphie", "Radiographie du crâne", "IRM du rachis")))
+C(Carte("v71-294-02", "294-05", "seuils", "Un joule par kilo", "unique", 2,
+    "Dans quelle unité prescrit-on une irradiation tumorale ?",
+    ["Gray"],
+    ["Un joule par kilogramme", "Dose absorbée"],
+    "Unité",
+    "Le sievert exprime le risque biologique.",
+    ("SFRO · Collège des enseignants de cancérologie, radiothérapie : principes et toxicités", "https://www.sfro.fr"), saisie=unique("+Gray", "Sievert", "Becquerel", "Curie")))
+C(Carte("v71-294-03", "294-05", "seuils", "La limite à ne pas franchir", "unique", 4,
+    "Irradiation d’une vertèbre : quel plafond pour la moelle ?",
+    ["≈ 45 à 50 Gy"],
+    ["Myélopathie radique", "Fractionnement classique"],
+    "Plafond",
+    "Une myélopathie radique peut survenir des mois après.",
+    ("SFRO · Collège des enseignants de cancérologie, radiothérapie : principes et toxicités", "https://www.sfro.fr"), saisie=unique("+≈ 45 à 50 Gy", "≈ 5 à 10 Gy", "≈ 90 à 100 Gy", "≈ 120 à 130 Gy")))
+C(Carte("v71-294-04", "294-05", "seuils", "Cinq jours sur sept", "unique", 2,
+    "Tumeur ORL traitée par rayons à visée curative : quel rythme habituel ?",
+    ["2 Gy, 5 fois par semaine"],
+    ["Six à sept semaines", "Tissus sains épargnés"],
+    "Rythme",
+    "Le repos entre les séances laisse les tissus sains se réparer.",
+    ("SFRO · Collège des enseignants de cancérologie, radiothérapie : principes et toxicités", "https://www.sfro.fr"), saisie=unique("+2 Gy, 5 fois par semaine", "20 Gy, 1 fois par mois", "0,2 Gy, 7 fois par semaine", "10 Gy, 5 fois par semaine")))

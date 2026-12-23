@@ -566,3 +566,24 @@ C(Carte("v71-288-03", "288-11", "prises-en-charge", "Bille douloureuse", "unique
     "Traitement",
     "L’œdème important fait préférer les AINS et les laxatifs.",
     ("SNFCP · Recommandations pour la pratique clinique sur le traitement de la maladie hémorroïdaire (2016)", "https://www.snfcp.org"), saisie=unique("+Excision sous anesthésie locale", "Antibiotique", "Coloscopie", "Radiothérapie")))
+C(Carte("v71-288-04", "288-06", "signes", "En fin de selle", "unique", 1,
+    "Hémorroïdes : à quoi ressemble le saignement décrit par le patient ?",
+    ["Sang rouge éclaboussant la cuvette"],
+    ["Indolore", "Coloscopie selon l’âge"],
+    "Aspect",
+    "Après 45 ans, il ne dispense pas de coloscopie.",
+    ("SNFCP · Recommandations pour la pratique clinique sur le traitement de la maladie hémorroïdaire (2016)", "https://www.snfcp.org"), saisie=unique("+Sang rouge éclaboussant la cuvette", "Sang noir, collant et très odorant", "Sang mêlé aux glaires", "Caillots avec fièvre")))
+C(Carte("v71-288-05", "288-06", "scores", "Il sort, puis il rentre seul", "unique", 3,
+    "Bourrelet anal à la poussée, qui rentre sans aide : quelle classification et quel niveau ?",
+    ["Stade 2"],
+    ["Goligher", "Réintégration spontanée"],
+    "Niveau",
+    "Au niveau suivant, il faut le repousser au doigt.",
+    ("SNFCP · Recommandations pour la pratique clinique sur le traitement de la maladie hémorroïdaire (2016)", "https://www.snfcp.org"), saisie=unique("+Stade 2", "Stade 1", "Stade 4", "Stade 3")))
+C(Carte("v71-288-06", "288-06", "scores", "Dehors en permanence", "unique", 2,
+    "Procidence hémorroïdaire irréductible : quel numéro dans la classification de Goligher ?",
+    ["4"],
+    ["Chirurgie", "Non réintégrable"],
+    "Numéro",
+    "La chirurgie est souvent proposée.",
+    ("SNFCP · Recommandations pour la pratique clinique sur le traitement de la maladie hémorroïdaire (2016)", "https://www.snfcp.org"), saisie=unique("+4", "1", "2", "3")))

@@ -738,3 +738,38 @@ C(Carte("v71-259-03", "259-01", "biologie", "Fuite du néphrotique", "unique", 3
     "Protéine",
     "Son taux sanguin tombe sous 30 g/L.",
     ("Collège universitaire des enseignants de néphrologie (CUEN) · Item 259", "https://www.cuen.fr"), saisie=unique("+Albumine", "Hémoglobine", "Myoglobine", "Collagène")))
+C(Carte("v71-259-04", "259-06", "biologie", "Le foie compense", "unique", 2,
+    "Protéinurie massive : que montre le bilan lipidique ?",
+    ["Hypercholestérolémie"],
+    ["Synthèse hépatique accrue", "Statine si durable"],
+    "Anomalie",
+    "Elle régresse avec la rémission.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Item 259", "https://www.cuen.fr"), saisie=unique("+Hypercholestérolémie", "Hypotriglycéridémie", "HDL très élevé seul", "Bilan normal")))
+C(Carte("v71-259-05", "259-06", "etiologies", "Les anticorps manquent à l’appel", "unique", 4,
+    "GEM à 70 ans sans anti-PLA2R : quelle maladie associée faut-il dépister ?",
+    ["Cancer"],
+    ["Poumon, côlon, prostate", "Lupus chez la jeune femme"],
+    "Maladie",
+    "Un scanner et des dépistages adaptés à l’âge sont faits.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Item 259", "https://www.cuen.fr"), saisie=unique("+Cancer", "Diabète", "Hypertension", "Goutte")))
+C(Carte("v71-259-06", "259-06", "mecanismes", "La fuite qui coagule", "unique", 4,
+    "Phlébite pendant une néphrose : quel anticoagulant naturel part dans les urines ?",
+    ["Antithrombine"],
+    ["Cofacteur de l’héparine", "Albumine sous 20 g/L"],
+    "Protéine",
+    "Son déficit réduit aussi l’effet de l’héparine.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Item 259", "https://www.cuen.fr"), saisie=unique("+Antithrombine", "Fibrinogène", "Facteur V", "Facteur VIII")))
+C(Carte("v71-259-07", "259-06", "imagerie", "Deux reins, bonne taille", "unique", 2,
+    "Avant de ponctionner un rein : quelle image demander ?",
+    ["Échographie des reins"],
+    ["Rein unique", "Kystes"],
+    "Imagerie",
+    "Elle vérifie la taille et l’absence de rein unique.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Item 259", "https://www.cuen.fr"), saisie=unique("+Échographie des reins", "Urographie", "Scintigraphie osseuse", "TEP-scanner")))
+C(Carte("v71-259-08", "259-05", "biologie", "Les graisses s’envolent", "unique", 2,
+    "Hypoalbuminémie par fuite rénale : dans quel sens évolue le LDL ?",
+    ["Il augmente"],
+    ["Réponse hépatique", "Risque vasculaire"],
+    "Sens",
+    "Le foie fabrique plus de lipoprotéines.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Item 259", "https://www.cuen.fr"), saisie=unique("+Il augmente", "Il s’effondre", "Il reste stable", "Il disparaît")))

@@ -321,3 +321,38 @@ C(Carte("v71-138-05", "138-02", "complications", "Une plainte étrange", "unique
     "Erreur",
     "La schizophrénie réduit l’expression de la douleur.",
     ("CNUP · Référentiel de psychiatrie, douleur et troubles psychiatriques", "https://www.asso-aesp.fr"), saisie=unique("+Méconnaître une cause organique", "Prescrire trop d’imagerie", "Doser trop l’antalgique", "Oublier la famille")))
+C(Carte("v71-138-06", "138-03", "prises-en-charge", "Une question de routine", "unique", 2,
+    "Unité psychiatrique : à quels moments interroger sur un mal physique ?",
+    ["À l’admission puis régulièrement"],
+    ["Plaintes rares", "Expression modifiée"],
+    "Moments",
+    "Les malades expriment moins spontanément leur gêne.",
+    ("SFETD · Collège des enseignants de la douleur, item 138 Douleur chez la personne vulnérable", "https://www.sfetd-douleur.org"), saisie=unique("+À l’admission puis régulièrement", "À la sortie seulement", "Après trois mois", "Sur demande écrite de la famille")))
+C(Carte("v71-138-07", "138-03", "scores", "Lui demander d’abord", "unique", 2,
+    "Schizophrénie stabilisée et mal de dent : comment coter l’intensité ?",
+    ["Autoévaluation par échelle numérique"],
+    ["Souvent possible", "Consigne simple"],
+    "Méthode",
+    "L’observation ne vient qu’en cas d’échec.",
+    ("SFETD · Collège des enseignants de la douleur, item 138 Douleur chez la personne vulnérable", "https://www.sfetd-douleur.org"), saisie=unique("+Autoévaluation par échelle numérique", "Avis de l’infirmier seul", "Mesure de la tension", "Imagerie cérébrale fonctionnelle")))
+C(Carte("v71-138-08", "138-03", "scores", "Quand les mots manquent", "unique", 2,
+    "Catatonie, aucun mot, grimaces lors des soins : quelle méthode pour coter ?",
+    ["Hétéroévaluation"],
+    ["Observation des mimiques", "Équipe formée"],
+    "Méthode",
+    "On observe visage, plaintes et posture.",
+    ("SFETD · Collège des enseignants de la douleur, item 138 Douleur chez la personne vulnérable", "https://www.sfetd-douleur.org"), saisie=unique("+Hétéroévaluation", "Échelle verbale", "Questionnaire DN4 complet", "Dessin du corps")))
+C(Carte("v71-138-09", "138-03", "scores", "Se cogner la tête pour le dire", "unique", 3,
+    "Enfant autiste non verbal qui se frappe la joue : quel type d’outil utiliser ?",
+    ["Grille d’observation"],
+    ["GED-DI", "Comparaison au comportement habituel"],
+    "Outil",
+    "On compare avec son comportement ordinaire.",
+    ("SFETD · Collège des enseignants de la douleur, item 138 Douleur chez la personne vulnérable", "https://www.sfetd-douleur.org"), saisie=unique("+Grille d’observation", "Échelle visuelle analogique", "Questionnaire de Saint-Antoine", "Épreuve de calcul")))
+C(Carte("v71-138-10", "138-03", "complications", "Souffrir à en mourir", "unique", 3,
+    "Lombalgique depuis cinq ans : quel danger psychiatrique dépister à chaque visite ?",
+    ["Suicide"],
+    ["Dépression associée", "Opioïdes à portée de main"],
+    "Danger",
+    "La dépression touche un malade sur trois environ.",
+    ("SFETD · Collège des enseignants de la douleur, item 138 Douleur chez la personne vulnérable", "https://www.sfetd-douleur.org"), saisie=unique("+Suicide", "Schizophrénie", "Kleptomanie", "Trouble bipolaire")))

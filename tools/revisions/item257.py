@@ -834,3 +834,31 @@ C(Carte("v71-257-22", "257-08", "medicaments", "Chevilles et amlodipine", "uniqu
     "Conduite",
     "Associer un IEC réduit aussi ce gonflement.",
     ("Collège universitaire des enseignants de néphrologie · Référentiel, item 257", "https://cuen.fr"), saisie=unique("+Changer de médicament", "Ajouter un diurétique", "Doubler la dose", "Faire un écho-doppler annuel")))
+C(Carte("v71-257-23", "257-06", "biologie", "Avant toute prise de sang", "unique", 1,
+    "Paupières et chevilles gonflées : quel test au bout du couloir ?",
+    ["Bandelette urinaire"],
+    ["Protéines", "Sang"],
+    "Test",
+    "Trois croix de protéines orientent vers le rein.",
+    ("Collège universitaire des enseignants de néphrologie · Référentiel, item 257", "https://cuen.fr"), saisie=unique("+Bandelette urinaire", "Glycémie capillaire", "Oxymétrie", "Test de grossesse")))
+C(Carte("v71-257-24", "257-06", "imagerie", "Un mollet plus gros que l’autre", "unique", 1,
+    "Score de Wells élevé pour une grosse jambe : quel examen d’emblée ?",
+    ["Écho-doppler veineux"],
+    ["Compression des veines", "Sans injection"],
+    "Examen",
+    "Une veine non compressible signe le caillot.",
+    ("Collège universitaire des enseignants de néphrologie · Référentiel, item 257", "https://cuen.fr"), saisie=unique("+Écho-doppler veineux", "D-dimères seuls", "Radiographie du tibia", "Artériographie")))
+C(Carte("v71-257-25", "257-06", "maladies", "Une seule jambe", "unique", 1,
+    "Grosse jambe rouge et douloureuse d’apparition brutale : quelle urgence écarter ?",
+    ["Thrombose veineuse profonde"],
+    ["Score de Wells", "Risque embolique"],
+    "Urgence",
+    "Son risque immédiat est l’embolie pulmonaire.",
+    ("Collège universitaire des enseignants de néphrologie · Référentiel, item 257", "https://cuen.fr"), saisie=unique("+Thrombose veineuse profonde", "Lymphœdème congénital précoce", "Insuffisance rénale", "Lipœdème")))
+C(Carte("v71-257-26", "257-06", "biologie", "Deux bosses qui fusionnent", "unique", 3,
+    "Électrophorèse d’un foie cirrhotique avec ascite : quel tracé ?",
+    ["Albumine basse, bloc bêta-gamma"],
+    ["IgA élevées", "Pression oncotique"],
+    "Tracé",
+    "Le bloc est dû à l’élévation des IgA.",
+    ("Collège universitaire des enseignants de néphrologie · Référentiel, item 257", "https://cuen.fr"), saisie=unique("+Albumine basse, bloc bêta-gamma", "Pic étroit des gamma isolé", "Alpha-2 élevées et gamma basses", "Tracé normal")))

@@ -634,3 +634,38 @@ C(Carte("v71-204-10", "204-07", "imagerie", "Un niveau dans une boule", "unique"
     "Diagnostic",
     "On cherche inhalation et mauvais état dentaire.",
     ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 204 Toux", "https://www.splf.fr"), saisie=unique("+Abcès du poumon", "Kyste bronchogénique", "Pneumatocèle", "Bulle d’emphysème")))
+C(Carte("v71-204-11", "204-09", "seuils", "Pas de fluidifiant chez les tout-petits", "unique", 2,
+    "Acétylcystéine en sirop : jusqu’à quel âge est-elle interdite ?",
+    ["2 ans"],
+    ["Retrait en 2010", "Surencombrement"],
+    "Âge",
+    "Le nourrisson ne sait pas cracher le mucus fluidifié.",
+    ("ANSM · Contre-indication des mucolytiques avant 2 ans (2010) et de la codéine avant 12 ans (2013)", "https://ansm.sante.fr"), saisie=unique("+2 ans", "12 ans", "18 ans", "8 ans")))
+C(Carte("v71-204-12", "204-09", "medicaments", "Une cuillère au coucher", "unique", 1,
+    "Rhume de l’enfant de 4 ans : quel produit de cuisine calme la toux ?",
+    ["Miel"],
+    ["Interdit avant 1 an", "Botulisme infantile"],
+    "Produit",
+    "Avant un an, il expose au botulisme.",
+    ("ANSM · Contre-indication des mucolytiques avant 2 ans (2010) et de la codéine avant 12 ans (2013)", "https://ansm.sante.fr"), saisie=unique("+Miel", "Vinaigre", "Huile d’olive", "Jus de citron pur")))
+C(Carte("v71-204-13", "204-09", "seuils", "Un opioïde chez l’enfant ?", "unique", 3,
+    "Quel âge faut-il avoir pour recevoir de la codéine en France ?",
+    ["12 ans"],
+    ["Métaboliseurs rapides", "Ordonnance obligatoire"],
+    "Âge",
+    "Certains métabolisent la codéine trop vite en morphine.",
+    ("ANSM · Contre-indication des mucolytiques avant 2 ans (2010) et de la codéine avant 12 ans (2013)", "https://ansm.sante.fr"), saisie=unique("+12 ans", "2 ans", "6 ans", "4 ans")))
+C(Carte("v71-204-14", "204-09", "complications", "Morphine cachée", "unique", 3,
+    "Métaboliseur ultrarapide sous codéine : quel accident ?",
+    ["Dépression respiratoire"],
+    ["CYP2D6", "Myosis et somnolence"],
+    "Accident",
+    "La naloxone est l’antidote.",
+    ("ANSM · Contre-indication des mucolytiques avant 2 ans (2010) et de la codéine avant 12 ans (2013)", "https://ansm.sante.fr"), saisie=unique("+Dépression respiratoire", "Hépatite fulminante", "Convulsions fébriles", "Surdité brutale")))
+C(Carte("v71-204-15", "204-09", "complications", "Laisser tousser utile", "unique", 2,
+    "Codéine chez un fumeur qui crache beaucoup : quelle conséquence redouter ?",
+    ["Encombrement bronchique"],
+    ["Sécrétions retenues", "Insuffisance respiratoire"],
+    "Conséquence",
+    "Les sécrétions stagnent et s’infectent.",
+    ("ANSM · Contre-indication des mucolytiques avant 2 ans (2010) et de la codéine avant 12 ans (2013)", "https://ansm.sante.fr"), saisie=unique("+Encombrement bronchique", "Pneumothorax sous tension", "Hémoptysie massive", "Rhinite chronique")))

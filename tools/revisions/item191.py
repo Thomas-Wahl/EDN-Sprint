@@ -623,3 +623,10 @@ C(Carte("v71-191-01", "191-01", "seuils", "Une heure", "unique", 3,
     "Délai",
     "On n’attend ni radio ni résultat.",
     ("ECIL et IDSA 2010-2018 · Neutropénie fébrile : prise en charge empirique ; MASCC", "https://www.ecil-leukaemia.com"), saisie=unique("+1 heure", "4 heures", "12 heures", "24 heures")))
+C(Carte("v71-191-02", "191-08", "imagerie", "Chercher le champignon", "unique", 3,
+    "Cinq jours de fièvre malgré les antibiotiques, PNN à 0 : quelle imagerie ?",
+    ["Scanner thoracique"],
+    ["Signe du halo", "Aspergillose"],
+    "Imagerie",
+    "Un halo autour d’un nodule évoque l’aspergillose.",
+    ("ECIL et IDSA 2010-2018 · Neutropénie fébrile : prise en charge empirique ; MASCC", "https://www.ecil-leukaemia.com"), saisie=unique("+Scanner thoracique", "Radiographie des sinus", "IRM médullaire", "Échographie de la thyroïde")))

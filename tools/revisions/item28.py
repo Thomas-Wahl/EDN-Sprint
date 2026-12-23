@@ -553,3 +553,10 @@ C(Carte("v71-028-03", "028-03", "signes", "Cystite gravidique", "unique", 4,
     "Symptôme",
     "Sans symptôme, on attend l’antibiogramme ; avec symptômes, on traite d’emblée par fosfomycine.",
     ("SPILF · Diagnostic et antibiothérapie des infections urinaires bactériennes communautaires de l’adulte (2015, actualisation 2017)", "https://www.infectiologie.com"), saisie=unique("+Brûlures mictionnelles", "Contractions", "Nausées", "Œdèmes")))
+C(Carte("v71-028-04", "028-10", "imagerie", "Dilaté ou obstrué ?", "unique", 2,
+    "Enceinte de 28 SA, fièvre et lombalgie droite : quelle imagerie sans rayon ?",
+    ["Échographie rénale"],
+    ["Dilatation droite physiologique", "Obstacle à écarter"],
+    "Imagerie",
+    "Une dilatation droite modérée est banale à ce terme.",
+    ("SPILF · Diagnostic et antibiothérapie des infections urinaires bactériennes communautaires de l’adulte (2015, actualisation 2017)", "https://www.infectiologie.com"), saisie=unique("+Échographie rénale", "Uroscanner injecté", "Radiographie d’abdomen", "Urographie intraveineuse")))

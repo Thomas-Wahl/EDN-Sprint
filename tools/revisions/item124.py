@@ -652,3 +652,10 @@ C(Carte("v71-124-01", "124-18", "biologie", "Deuxième dosage", "unique", 5,
     "Conduite",
     "Une infection aiguë ou une nuit blanche abaisse le taux.",
     ("Collège des enseignants d’endocrinologie (CEEDMM) · Référentiel, item 124 ; SFE-AFU, déficit androgénique lié à l’âge", "https://www.sfendocrino.org"), saisie=unique("+Redoser le matin", "Traiter aussitôt", "Doser le soir", "Biopsie du testicule")))
+C(Carte("v71-124-02", "124-12", "seuils", "La fenêtre favorable", "unique", 3,
+    "Traitement hormonal : jusqu’à quelle ancienneté de la ménopause le commencer ?",
+    ["Moins de 10 ans"],
+    ["Avant 60 ans", "Risque coronaire"],
+    "Ancienneté",
+    "Commencé plus tard, il augmente le risque coronaire.",
+    ("CNGOF-GEMVi 2021 · Recommandations pour la pratique clinique : prise en charge de la femme ménopausée", "https://www.cngof.fr"), saisie=unique("+Moins de 10 ans", "Moins de 30 ans", "Moins de 25 ans", "Moins de 20 ans")))

@@ -1103,3 +1103,24 @@ C(Carte("v71-355-22", "355-08", "complications", "Neuf jours après l’anse", "
     "Mécanisme",
     "Les gros polypes et les anticoagulants augmentent ce risque.",
     ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 355", "https://www.snfge.org/content/referentiel-cdu-hge"), saisie=unique("+Chute d’escarre", "Récidive du polype", "Perforation bouchée", "Coagulopathie de consommation")))
+C(Carte("v71-355-23", "355-11", "medicaments", "Le pouls qui ment", "unique", 2,
+    "Hématémèse, pouls à 68 et marbrures : quel médicament fausse l’évaluation ?",
+    ["Bêtabloquant"],
+    ["Bloque la réponse adrénergique", "Cirrhose ou cardiopathie"],
+    "Médicament",
+    "La tension et l’état de la peau guident mieux.",
+    ("ESGE 2021 · Hémorragie digestive haute non variqueuse", "https://doi.org/10.1055/a-1369-5274"), saisie=unique("+Bêtabloquant", "Statine", "Lévothyroxine", "Paracétamol")))
+C(Carte("v71-355-24", "355-11", "scores", "Sortir ou rester ?", "unique", 4,
+    "Rectorragie peu abondante aux urgences : quel score permet une sortie sans risque ?",
+    ["Oakland"],
+    ["Jusqu’à 8 points", "Hémoglobine et toucher rectal"],
+    "Score",
+    "Un total de 8 au plus autorise la sortie.",
+    ("ESGE 2021 · Hémorragie digestive haute non variqueuse", "https://doi.org/10.1055/a-1369-5274"), saisie=unique("+Oakland", "Rockall", "Child-Pugh", "Mayo")))
+C(Carte("v71-355-25", "355-11", "scores", "De I à III au fond du cratère", "unique", 2,
+    "Vaisseau visible, caillot, fond propre : que classe Forrest ?",
+    ["Aspect endoscopique de l’ulcère"],
+    ["Risque de récidive", "Clip si I ou IIa"],
+    "Objet",
+    "Un fond propre permet la sortie rapide.",
+    ("ESGE 2021 · Hémorragie digestive haute non variqueuse", "https://doi.org/10.1055/a-1369-5274"), saisie=unique("+Aspect endoscopique de l’ulcère", "Taille des varices œsophagiennes", "Gravité de la cirrhose", "Étendue du cancer")))

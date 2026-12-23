@@ -662,3 +662,17 @@ C(Carte("v70-332-21", "332-13", "mecanismes", "Choc anaphylactique", "unique", 7
     "Mécanisme",
     "Stabilise aussi les mastocytes.",
     ("SFMU-SFAR · Prise en charge de l’anaphylaxie en médecine d’urgence, 2016 ; EAACI 2021", "https://www.sfmu.org"), saisie=unique("+Bêta-2", "Alpha-1", "Bêta-3", "Muscarinique")))
+C(Carte("v71-332-01", "332-11", "etiologies", "Le cœur qui a soif", "unique", 3,
+    "Infarctus inférieur, poumons clairs, jugulaires pleines, choc : quelle extension ?",
+    ["Infarctus du ventricule droit"],
+    ["V3R et V4R", "Pas de dérivé nitré"],
+    "Extension",
+    "Les dérivés nitrés aggravent l’hypotension.",
+    ("Collège national des enseignants de réanimation (CNER) · Référentiel de médecine intensive-réanimation, item 332", "https://www.ce-mir.fr"), saisie=unique("+Infarctus du ventricule droit", "Rupture du septum", "Infarctus de l’oreillette gauche", "Anévrisme de l’apex")))
+C(Carte("v71-332-02", "332-11", "medicaments", "Remonter la pression", "unique", 3,
+    "Cœur défaillant et hypotension profonde : quelle catécholamine pour les vaisseaux ?",
+    ["Noradrénaline"],
+    ["Voie centrale", "Récepteurs alpha"],
+    "Catécholamine",
+    "La dobutamine est ajoutée pour la contraction.",
+    ("Collège national des enseignants de réanimation (CNER) · Référentiel de médecine intensive-réanimation, item 332", "https://www.ce-mir.fr"), saisie=unique("+Noradrénaline", "Isoprénaline", "Dobutamine seule", "Éphédrine orale")))

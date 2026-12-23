@@ -691,3 +691,17 @@ C(Carte("v71-242-03", "242-03", "signes", "Vieillard ralenti", "unique", 6,
     "Forme",
     "Le cœur ou l’amaigrissement parle souvent seul.",
     ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques (CEEDMM) · Item 242", "https://www.sfendocrino.org"), saisie=unique("+Forme apathique", "Forme agitée", "Forme goitreuse", "Forme fébrile")))
+C(Carte("v71-242-04", "242-13", "medicaments", "Calmer le cœur en attendant", "unique", 1,
+    "Basedow, 130 battements et tremblement : que prescrire dès aujourd’hui ?",
+    ["Propranolol"],
+    ["Contre-indiqué dans l’asthme", "Bloque aussi la conversion en T3"],
+    "Médicament",
+    "Il est arrêté une fois l’euthyroïdie obtenue.",
+    ("SFE · Consensus sur la prise en charge de la maladie de Basedow, Ann Endocrinol 2016;77:621-30", "https://doi.org/10.1016/j.ando.2016.10.001"), saisie=unique("+Propranolol", "Digoxine", "Vérapamil IV", "Lévothyroxine")))
+C(Carte("v71-242-05", "242-13", "medicaments", "Avant dix semaines d’aménorrhée", "unique", 3,
+    "Test de grossesse positif chez une femme avec un Basedow actif : quel antithyroïdien ?",
+    ["Propylthiouracile"],
+    ["Hépatotoxicité", "Dose minimale"],
+    "Antithyroïdien",
+    "Le carbimazole expose à l’aplasie du cuir chevelu.",
+    ("SFE · Consensus sur la prise en charge de la maladie de Basedow, Ann Endocrinol 2016;77:621-30", "https://doi.org/10.1016/j.ando.2016.10.001"), saisie=unique("+Propylthiouracile", "Carbimazole", "Iode radioactif 131", "Perchlorate")))

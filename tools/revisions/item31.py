@@ -522,3 +522,10 @@ C(Carte("v70-031-18", "031-13", "signes", "Délivrance", "unique", 7,
     "Exploration",
     "Et inspection du périnée.",
     ("CNGOF · Hémorragie du post-partum, recommandations pour la pratique clinique (2014)", "https://www.cngof.fr"), saisie=unique("+Vérifier son intégrité", "Le peser seulement", "Groupe sanguin du placenta", "Le congeler")))
+C(Carte("v71-031-01", "031-04", "seuils", "Trop, c’est trop", "unique", 3,
+    "Tocographie sous ocytocine : quel nombre de contractions en dix minutes ne pas dépasser ?",
+    ["5"],
+    ["Hypercinésie de fréquence", "Baisser l’ocytocine"],
+    "Nombre",
+    "On réduit ou on arrête l’ocytocine.",
+    ("CNGOF · Gynécologie obstétrique, référentiel du Collège, item 31 Accouchement, délivrance et suites de couches ; RPC prévention de la protraction du travail (2020)", "https://www.cngof.fr"), saisie=unique("+5", "10", "15", "2")))

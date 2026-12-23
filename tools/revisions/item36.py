@@ -1242,3 +1242,10 @@ C(Carte("v71-036-05", "036-03", "medicaments", "Os et piqûre", "unique", 5,
     "Perte",
     "L’œstradiol baisse sous ce traitement.",
     ("HAS · Fiches mémo contraception (2019)", "https://www.has-sante.fr"), saisie=unique("+Densité minérale", "Vascularisation", "Cartilage", "Moelle rouge")))
+C(Carte("v71-036-06", "036-03", "seuils", "Un petit T bien durable", "unique", 2,
+    "Stérilet hormonal : pendant combien d’années protège-t-il ?",
+    ["5 à 8 ans"],
+    ["52 mg, la plus longue", "Règles moins abondantes"],
+    "Durée",
+    "Les modèles faiblement dosés durent cinq ans au plus.",
+    ("HAS · Fiches mémo contraception (2019)", "https://www.has-sante.fr"), saisie=unique("+5 à 8 ans", "1 à 2 ans", "15 à 20 ans", "6 à 12 mois")))

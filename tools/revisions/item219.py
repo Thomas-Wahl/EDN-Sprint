@@ -991,3 +991,17 @@ C(Carte("v71-219-15", "219-15", "seuils", "Fer et cœur malade", "unique", 7,
     "Seuil",
     "Le seuil est relevé car l’inflammation élève la ferritine.",
     ("HAS · Choix des examens du métabolisme du fer en cas de suspicion de carence ou de surcharge, 2011", "https://www.has-sante.fr"), saisie=unique("+100 µg/L", "10 µg/L", "15 µg/L", "500 µg/L")))
+C(Carte("v71-219-16", "219-07", "complications", "Le mauvais lait", "unique", 1,
+    "Pourquoi préférer un lait de croissance au lait de vache avant 3 ans ?",
+    ["Carence martiale"],
+    ["Pauvre en fer", "Microsaignements digestifs"],
+    "Risque",
+    "500 mL par jour de lait enrichi couvrent les besoins.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie", "https://www.cnpu.fr"), saisie=unique("+Carence martiale", "Excès de vitamine D", "Obésité", "Intolérance au gluten")))
+C(Carte("v71-219-17", "219-07", "seuils", "Des réserves épuisées", "unique", 2,
+    "À quelle période de la vie les besoins en fer dépassent-ils les apports lactés ?",
+    ["6 mois à 3 ans"],
+    ["Diversification", "Croissance rapide"],
+    "Période",
+    "L’adolescence est la deuxième période à risque.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie", "https://www.cnpu.fr"), saisie=unique("+6 mois à 3 ans", "Naissance à 1 mois", "5 à 7 ans", "8 à 10 ans")))

@@ -739,3 +739,10 @@ C(Carte("v71-286-09", "286-02", "signes", "Rectum irrité", "unique", 5,
     "Signe",
     "C’est une tension douloureuse du rectum avec sensation de corps étranger.",
     ("CMIT · E. Pilly, ECN Pilly, diarrhées infectieuses et TIAC", "https://www.infectiologie.com"), saisie=unique("+Ténesme", "Encoprésie", "Prurit anal", "Fécalome")))
+C(Carte("v71-286-10", "286-06", "biologie", "La mauvaise question au laboratoire", "unique", 3,
+    "Selles liquides au cinquième jour d’un séjour : pourquoi ne pas chercher Salmonella ?",
+    ["Inutile sauf exception"],
+    ["Chercher C. difficile", "Règle des trois jours"],
+    "Place",
+    "On cherche plutôt Clostridioides difficile.",
+    ("CMIT · E. Pilly, ECN Pilly, diarrhées infectieuses et TIAC", "https://www.infectiologie.com"), saisie=unique("+Inutile sauf exception", "Urgent dans l’heure", "Systématique chaque matin", "Obligatoire avant la sortie")))

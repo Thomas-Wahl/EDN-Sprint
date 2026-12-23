@@ -1055,3 +1055,38 @@ C(Carte("v71-216-14", "216-06", "medicaments", "Remplacer ce qui manque", "uniqu
     "Concentré",
     "L’emicizumab sert en prophylaxie.",
     ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+Facteur VIII", "Facteur IX", "Facteur VII activé", "Facteur XI")))
+C(Carte("v71-216-15", "216-03", "etiologies", "Le foie ne fabrique plus les facteurs", "unique", 2,
+    "Ecchymoses, angiomes stellaires et TP à 38 % : quelle cause ?",
+    ["Hépatopathie chronique"],
+    ["Facteur V abaissé", "Splénomégalie"],
+    "Cause",
+    "Le facteur V bas la distingue d’une carence en vitamine K.",
+    ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+Hépatopathie chronique", "Hémophilie A", "Maladie de Willebrand", "Purpura rhumatoïde")))
+C(Carte("v71-216-16", "216-03", "medicaments", "Plaquettes privées de sérotonine", "unique", 3,
+    "Quelle classe de psychotropes augmente le saignement en s’ajoutant à un AINS ?",
+    ["ISRS"],
+    ["Recapture de la sérotonine", "Plaquettes"],
+    "Classe",
+    "Le risque digestif est surtout net avec un anti-inflammatoire.",
+    ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+ISRS", "Benzodiazépines", "Antiépileptiques", "Neuroleptiques")))
+C(Carte("v71-216-17", "216-03", "maladies", "Tous les tests sont normaux", "unique", 5,
+    "Quel déficit échappe au bilan de coagulation standard ?",
+    ["Facteur XIII"],
+    ["Caillot instable", "Hémorragie intracrânienne"],
+    "Facteur",
+    "Il stabilise le caillot de fibrine.",
+    ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+Facteur XIII", "Facteur VIII", "Facteur XII", "Facteur IX")))
+C(Carte("v71-216-18", "216-03", "maladies", "La plus fréquente des maladies hémorragiques", "unique", 2,
+    "Ménorragies et épistaxis de mère en fille : quelle maladie constitutionnelle ?",
+    ["Willebrand"],
+    ["Transmission dominante", "TCA parfois allongé"],
+    "Maladie",
+    "La desmopressine corrige beaucoup de formes modérées.",
+    ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+Willebrand", "Hémophilie A", "Hémophilie B", "Thalassémie")))
+C(Carte("v71-216-19", "216-03", "maladies", "Trop souple, trop fragile", "unique", 4,
+    "Hématomes, luxations répétées et cicatrices élargies : quelle maladie du collagène ?",
+    ["Ehlers-Danlos"],
+    ["Bilan d’hémostase normal", "Forme vasculaire grave"],
+    "Maladie",
+    "La forme vasculaire expose aux ruptures artérielles.",
+    ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+Ehlers-Danlos", "Marfan", "Ostéogenèse imparfaite", "Pseudoxanthome élastique")))

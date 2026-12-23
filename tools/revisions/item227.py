@@ -490,3 +490,10 @@ C(Carte("v70-227-08", "227-02", "mecanismes", "Insuffisance veineuse", "unique",
     "Mécanisme",
     "Ankylose : défaillance.",
     ("Collège des enseignants de médecine vasculaire · Référentiel, item 227 Insuffisance veineuse chronique, varices", "https://www.cemv.fr"), saisie=unique("+Pompe musculaire du mollet", "Pompe cardiaque droite seule", "Voûte palatine", "Muscles du bras")))
+C(Carte("v71-227-01", "227-10", "maladies", "Une bulle qui passe à gauche", "unique", 4,
+    "Mousse sclérosante veineuse : quelle communication entre oreillettes est dangereuse ?",
+    ["Foramen ovale perméable"],
+    ["AVC", "Troubles visuels transitoires"],
+    "Anomalie",
+    "Des troubles visuels ou un AVC ont été décrits.",
+    ("HAS · Prise en charge de l’ulcère de jambe à prédominance veineuse hors pansement (2006)", "https://www.has-sante.fr"), saisie=unique("+Foramen ovale perméable", "Rétrécissement mitral", "Sinus coronaire dilaté", "Prolapsus de la valve tricuspide")))

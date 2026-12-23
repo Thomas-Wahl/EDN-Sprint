@@ -875,3 +875,10 @@ C(Carte("v71-341-18", "341-10", "medicaments", "Céphalée à soulager sans risq
     "Produit",
     "On soulage avec du paracétamol, puis un opioïde si besoin.",
     ("SFAR, SFNR, ANARLF · Prise en charge de l’hémorragie sous-arachnoïdienne anévrysmale grave, Anaesth Crit Care Pain Med 2023", "https://sfar.org"), saisie=unique("+Aspirine", "Paracétamol", "Tramadol", "Morphine")))
+C(Carte("v71-341-19", "341-08", "maladies", "Sans anévrisme, sans crainte", "unique", 4,
+    "Sang autour du tronc cérébral et artères normales : quel avenir pour le malade ?",
+    ["Excellent"],
+    ["Origine veineuse supposée", "Vie normale"],
+    "Pronostic",
+    "Aucune récidive n’est attendue.",
+    ("Collège des enseignants de neurologie · Référentiel, item 341", "https://www.cen-neurologie.fr"), saisie=unique("+Excellent", "Récidive dans la moitié des cas", "Décès une fois sur deux", "Handicap constant")))

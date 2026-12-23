@@ -1261,3 +1261,10 @@ C(Carte("v71-103-17", "103-12", "imagerie", "Oreille éteinte et vertige", "uniq
     "Image",
     "La surdité brusque se traite par corticoïdes sans attendre.",
     ("Collège français d’ORL · Vertiges", "https://www.orlfrance.org"), saisie=unique("+IRM des angles", "IRM lombaire", "Scanner des sinus", "Échographie du cou")))
+C(Carte("v71-103-18", "103-07", "maladies", "Le vertige le plus fréquent", "unique", 1,
+    "Manœuvre de Dix-Hallpike positive : quel diagnostic ?",
+    ["VPPB"],
+    ["Audition normale", "Moins d’une minute"],
+    "Diagnostic",
+    "La manœuvre d’Epley guérit la plupart des patients.",
+    ("Collège français d’ORL · Vertiges", "https://www.orlfrance.org"), saisie=unique("+VPPB", "Maladie de Ménière", "Névrite vestibulaire", "Neurinome de l’acoustique")))

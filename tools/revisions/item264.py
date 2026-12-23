@@ -1369,3 +1369,31 @@ C(Carte("v71-264-22", "264-20", "biologie", "Sulfates et phosphates retenus", "u
     "Trou anionique",
     "Au stade 3, il est souvent encore normal.",
     ("Collège universitaire des enseignants de néphrologie · Référentiel", "https://cuen.fr"), saisie=unique("+Augmenté", "Normal", "Abaissé", "Négatif, par excès de chlore")))
+C(Carte("v71-264-23", "264-03", "etiologies", "Le marathon de dimanche", "unique", 2,
+    "Albumine urinaire positive un lundi chez un coureur : quel facteur l’explique ?",
+    ["Effort intense"],
+    ["Fièvre aussi", "Contrôle à distance"],
+    "Facteur",
+    "La fièvre et l’infection urinaire la faussent également.",
+    ("KDIGO 2024 · Évaluation et prise en charge de la maladie rénale chronique", "https://doi.org/10.1016/j.kint.2023.10.018"), saisie=unique("+Effort intense", "Repas riche en fruits", "Prise de paracétamol", "Nuit courte")))
+C(Carte("v71-264-24", "264-03", "prises-en-charge", "Le premier flacon du jour", "unique", 2,
+    "RAC sur échantillon : à quel moment de la journée recueillir ?",
+    ["Matin"],
+    ["Première miction", "Protéinurie orthostatique"],
+    "Moment",
+    "Elle évite la protéinurie due à la station debout.",
+    ("KDIGO 2024 · Évaluation et prise en charge de la maladie rénale chronique", "https://doi.org/10.1016/j.kint.2023.10.018"), saisie=unique("+Matin", "Après le sport", "Soirée", "Après le déjeuner")))
+C(Carte("v71-264-25", "264-11", "seuils", "La taille d’un rein", "unique", 1,
+    "Échographie rénale d’un adulte sain : quelle longueur lire sur le compte rendu ?",
+    ["10 à 12 cm"],
+    ["Moins de 9 cm si atrophie", "Reins gros du diabète"],
+    "Longueur",
+    "Un petit rein parle en faveur d’une maladie ancienne.",
+    ("Collège universitaire des enseignants de néphrologie · Référentiel", "https://cuen.fr"), saisie=unique("+10 à 12 cm", "5 à 7 cm", "15 à 18 cm", "20 à 22 cm")))
+C(Carte("v71-264-26", "264-11", "biologie", "Fouiller le vieux dossier", "unique", 1,
+    "Aigu ou chronique : quel résultat retrouver dans les archives du laboratoire ?",
+    ["Créatininémie de plus de 3 mois"],
+    ["Antériorité", "Médecin traitant"],
+    "Résultat",
+    "Un appel au laboratoire évite parfois une biopsie.",
+    ("Collège universitaire des enseignants de néphrologie · Référentiel", "https://cuen.fr"), saisie=unique("+Créatininémie de plus de 3 mois", "Cholestérol de l’an dernier", "Groupe sanguin", "Glycémie de la veille")))

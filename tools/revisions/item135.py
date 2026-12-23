@@ -1081,3 +1081,24 @@ C(Carte("v71-135-09", "135-06", "medicaments", "Une amygdale en moins", "unique"
     "Situation",
     "Des décès ont été décrits en cas d’apnées du sommeil.",
     ("ANSM · Médicaments antalgiques et sécurité", "https://ansm.sante.fr"), saisie=unique("+Après amygdalectomie avant 18 ans", "Fracture du poignet", "Règles douloureuses", "Migraine avec aura avant 16 ans")))
+C(Carte("v71-135-10", "135-05", "seuils", "Pas plus de quatre", "unique", 1,
+    "Paracétamol : plafond quotidien d’un adulte en bonne santé ?",
+    ["4 g par jour"],
+    ["3 g en automédication", "Moins si dénutri"],
+    "Plafond",
+    "On descend à 3 g ou moins chez le sujet fragile.",
+    ("ANSM · Médicaments antalgiques et sécurité", "https://ansm.sante.fr"), saisie=unique("+4 g par jour", "10 g par jour", "8 g par jour", "500 mg par jour")))
+C(Carte("v71-135-11", "135-05", "prises-en-charge", "Peu et pas longtemps", "unique", 1,
+    "Ibuprofène pour une entorse : quel principe de prescription ?",
+    ["Dose minimale, durée la plus courte"],
+    ["Rein", "Estomac"],
+    "Principe",
+    "Un seul AINS à la fois.",
+    ("ANSM · Médicaments antalgiques et sécurité", "https://ansm.sante.fr"), saisie=unique("+Dose minimale, durée la plus courte", "Forte dose, durée illimitée", "Dose croissante, trois mois", "Prise à jeun, dose unique mensuelle")))
+C(Carte("v71-135-12", "135-05", "medicaments", "Un comprimé, puis on attend", "unique", 1,
+    "Paracétamol pour une grippe à 30 ans : quelle prescription écrire ?",
+    ["1 g toutes les 6 heures"],
+    ["Intervalle de 4 heures au moins", "Quatre prises"],
+    "Posologie",
+    "Un intervalle de quatre heures reste le minimum.",
+    ("ANSM · Médicaments antalgiques et sécurité", "https://ansm.sante.fr"), saisie=unique("+1 g toutes les 6 heures", "1 g toutes les 2 heures", "3 g en une prise", "100 mg toutes les 12 heures")))

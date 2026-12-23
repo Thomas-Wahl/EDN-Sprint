@@ -1558,3 +1558,10 @@ C(Carte("v71-231-13", "231-24", "etiologies", "Un tracé partout pareil", "uniqu
     "Diagnostic",
     "Les stades de Holzmann décrivent l’évolution.",
     ("ESC 2015 · Maladies du péricarde", "https://doi.org/10.1093/eurheartj/ehv318"), saisie=unique("+Péricardite aiguë", "Infarctus antérieur", "Embolie pulmonaire", "Hypertrophie ventriculaire gauche")))
+C(Carte("v71-231-14", "231-28", "biologie", "Un jour entier de tracé", "unique", 1,
+    "Crises de palpitations chaque jour, ECG de repos normal : quel appareil ?",
+    ["Holter"],
+    ["Carnet des symptômes", "Électrodes à domicile"],
+    "Appareil",
+    "Des crises plus rares demandent un enregistreur plus long.",
+    ("Collège national des enseignants de cardiologie · Référentiel", "https://www.sfcardio.fr"), saisie=unique("+Holter", "Tilt-test", "Polygraphie", "Épreuve d’effort en première intention")))

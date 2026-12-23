@@ -2391,3 +2391,17 @@ C(Carte("v71-337-39", "337-04", "medicaments", "L’antidote qui ne dure pas", "
     "Modalité",
     "Sa demi-vie est plus courte que celle des morphiniques.",
     ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+Petites doses titrées", "Bolus unique de 2 mg", "Perfusion continue d’emblée", "Voie orale fractionnée")))
+C(Carte("v71-337-40", "337-15", "seuils", "Une dose sans retour", "unique", 4,
+    "Colchicine avalée : quel seuil par kilo laisse très peu d’espoir ?",
+    ["0,8 mg/kg"],
+    ["Aplasie", "Défaillance multiviscérale"],
+    "Seuil",
+    "Entre 0,5 et 0,8 mg/kg, l’aplasie domine.",
+    ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+0,8 mg/kg", "8 mg/kg", "25 mg/kg", "80 mg/kg")))
+C(Carte("v71-337-41", "337-15", "medicaments", "Diarrhée, puis aplasie", "unique", 2,
+    "Quel antigoutteux donne diarrhée, puis choc et aplasie en cas de surdosage ?",
+    ["Colchicine"],
+    ["Marge thérapeutique étroite", "Clarithromycine à proscrire"],
+    "Médicament",
+    "Les cheveux tombent vers le dixième jour.",
+    ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+Colchicine", "Allopurinol", "Fébuxostat", "Probénécide")))

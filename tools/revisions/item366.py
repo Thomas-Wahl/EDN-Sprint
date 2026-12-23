@@ -713,3 +713,17 @@ C(Carte("v70-366-24", "366-06", "sante-publique", "Exposition au sang", "unique"
     "Microbiologie",
     "Règle des trois.",
     ("CNS et ANRS-MIE · Prise en charge des accidents d’exposition au VIH, VHB et VHC, recommandations du groupe d’experts", "https://cns.sante.fr"), saisie=unique("+VHB", "VIH", "VHC", "CMV")))
+C(Carte("v71-366-01", "366-02", "seuils", "Trente, trois, zéro virgule trois", "unique", 2,
+    "Soignant non immunisé, aiguille creuse : quel virus se transmet le plus facilement ?",
+    ["Virus de l’hépatite B"],
+    ["Jusqu’à 30 %", "Vaccin"],
+    "Virus",
+    "Le risque atteint 30 % sans immunité.",
+    ("CMIT · E. Pilly, ECN Pilly, item 366", "https://www.infectiologie.com"), saisie=unique("+Virus de l’hépatite B", "Virus de l’hépatite C", "VIH", "Cytomégalovirus")))
+C(Carte("v71-366-02", "366-02", "prises-en-charge", "Protégé avant l’accident", "unique", 1,
+    "Avant tout stage infirmier : quelle protection contre l’hépatite B exiger ?",
+    ["Vaccination avec anticorps"],
+    ["Anti-HBs au-dessus de 10 UI/L", "Obligatoire"],
+    "Protection",
+    "Le taux d’anti-HBs est contrôlé une fois.",
+    ("CMIT · E. Pilly, ECN Pilly, item 366", "https://www.infectiologie.com"), saisie=unique("+Vaccination avec anticorps", "Port de deux paires de gants", "Immunoglobulines chaque année", "Antiviral préventif")))
