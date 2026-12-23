@@ -40,6 +40,7 @@
 = Associe chaque plan d’étude à sa démarche. ⇒ Cohorte, cas-témoins, transversale, essai randomisé
 ~ Que fait chaque étude ?
 ~ Relie chaque schéma d’étude à sa façon de procéder.
+~ Suivre, comparer après coup ou photographier : quel plan d’étude ?
 
 @ edn-lca-cohorte-pronostique
 = Quel plan estime le risque de récidive après un premier épisode ? ⇒ Cohorte
@@ -5563,6 +5564,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Tirer au sort des villages plutôt que des habitants : que randomise-t-on ?
 ~ Lavage des mains enseigné dans 20 classes sur 40 : qu’a-t-on tiré au sort ?
 - Des mesures répétées / Des questionnaires / Des investigateurs
+~ Essai en grappes : quelle unité tire-t-on au sort ?
 
 @ r61-v71-lca-343
 = À quel moment étudie-t-on un médicament chez des centaines de milliers de patients ? ⇒ Après l’AMM
@@ -5576,12 +5578,14 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Rapport d’allocation de 2 pour 1 : que verra-t-on dans les effectifs ?
 ~ Sur 450 inclus, 300 reçoivent l’anticorps : comment lire ces effectifs ?
 - Un arrêt prématuré / Une analyse intermédiaire / Un biais de mémorisation
+~ Randomisation 2:1 : quelle différence entre les deux bras ?
 
 @ r61-v71-lca-345
 = Comparer le taux moyen de suicide de vingt pays : qu’observe-t-on ? ⇒ Des populations entières
 ~ Sur quoi portent les données d’une étude faite avec des moyennes nationales ?
 ~ Fromage consommé et infarctus, un point par pays : que représente chaque point ?
 - Des familles / Des jumeaux / Des hôpitaux randomisés
+~ Étude écologique : quelle est l’unité d’observation ?
 
 @ r61-v71-lca-346
 = Pourquoi inclure vingt patients avant de lancer un grand essai ? ⇒ Tester la faisabilité
@@ -5601,6 +5605,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Pourquoi exiger une validation externe avant d’utiliser un score ?
 ~ AUC à 0,94 dans l’hôpital d’origine, 0,71 ailleurs : que valaient les premiers chiffres ?
 - Résultats sous-estimés / Données volées / Questions trop longues
+~ Score testé seulement sur les patients qui ont servi à le bâtir : quel défaut ?
 
 @ r61-v71-lca-349
 = Évaluer une loi nationale sans pays témoin : quelle analyse choisir ? ⇒ Série temporelle interrompue
@@ -5625,6 +5630,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Dans quelle population la sensibilité mesurée sera-t-elle utile au médecin ?
 ~ Test de la coqueluche essayé sur tous les tousseurs d’un cabinet : qui sont-ils ?
 - Patients guéris / Donneurs de sang / Étudiants volontaires
+~ Évaluer un test diagnostique : chez quels patients recruter ?
 
 @ r61-v71-lca-353
 = « Open label » dans un article : que faut-il comprendre ? ⇒ Traitement connu de tous
@@ -5644,6 +5650,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Intervalle très étroit dans un forest plot : que vaut cet essai dans le calcul ?
 ~ Un essai géant au milieu de dix essais de 80 patients : comment le qualifier ?
 - Étude de rang inférieur / Étude non publiée / Étude observationnelle
+~ Le plus gros carré du forest plot : que dit-il de cet essai ?
 
 @ r61-v71-lca-356
 = « Garbage in, garbage out » : que prédit cette formule en méta-analyse ? ⇒ Des conclusions fausses
@@ -5682,12 +5689,14 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Que sacrifie-t-on en ne cherchant que dans PubMed ?
 ~ Revue faite en trois semaines pour une cellule de crise : quelle qualité sacrifiée ?
 - La pertinence / La confidentialité / La neutralité
+~ Revue rapide : quelle qualité d’une revue systématique abandonne-t-elle ?
 
 @ r61-v71-lca-362
 = Nouvelles données chaque semaine : que doit offrir une bonne synthèse ? ⇒ Mise à jour en continu
 ~ Qu’a de spécial une « living review » ?
 ~ Traitements du Covid-19 : la synthèse change tous les mois. Quelle particularité ?
 - Accès payant / Résumé graphique / Comité secret
+~ Revue systématique « vivante » : qu’est-ce qui la distingue ?
 
 @ r61-v71-lca-363
 = Funnel plot : par quoi compléter l’impression visuelle ? ⇒ Test d’Egger
@@ -5719,6 +5728,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Quel chiffre dit combien de personnes inviter pour un décès évité ?
 ~ « 1 000 femmes, dix ans, un décès de moins » : quel indicateur ?
 - Taux de rappel / Délai de lecture / Coût par examen
+~ Combien de femmes inviter pour éviter un décès par cancer : quel indice ?
 
 @ r61-v71-lca-368
 = Comment savoir en quelle année la preuve d’efficacité suffisait déjà ? ⇒ Analyse cumulative
@@ -5743,6 +5753,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ « Nous suggérons de » dans un texte GRADE : quel type de recommandation ?
 ~ Bénéfice minime, contrainte lourde, avis partagés du panel : quelle recommandation ?
 - Réglementaire / Universelle / Abrogée
+~ GRADE : comment appelle-t-on une recommandation faible ?
 
 @ r61-v71-lca-372
 = Cohorte ajustée sur dix variables : pourquoi rester prudent ? ⇒ Confusion résiduelle possible
@@ -5843,6 +5854,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Quelle instance valide chaque événement d’un essai cardiovasculaire ?
 ~ Mort subite à domicile, bras masqué, trois cardiologues relisent : quelle instance ?
 - Comité social / Comité technique / Comité régional
+~ Des experts tranchent en aveugle « infarctus ou non » : quelle instance forment-ils ?
 
 @ r61-v71-lca-387
 = Quel critère composite domine les essais de statines ? ⇒ MACE
@@ -5856,6 +5868,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Quel schéma ajoute la molécule à des soins optimaux déjà en place ?
 ~ Épilepsie mal contrôlée, nouvelle molécule en plus des deux autres : quel schéma ?
 - Essai d’arrêt / Essai par grappes / Essai de bioéquivalence
+~ Traitement habituel pour tous, plus produit ou placebo : quel schéma ?
 
 @ r61-v71-lca-389
 = Quelle méthode classe les événements par gravité avant de comparer deux patients ? ⇒ Win ratio

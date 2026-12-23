@@ -883,18 +883,21 @@ x Celui qui en parle ne le fait pas ⇄ Celui qui en parle peut le faire
 = Terme et définition : appariez. ⇒ Appariement
 ~ Suicide : quel mot pour quelle personne ?
 ~ Relie chaque terme à sa définition.
+~ Suicidé, suicidant, suicidaire : quelle personne derrière chaque mot ?
 
 @ r61-sui-p-def2
 = Tentative de suicide : critère définissant ? ⇒ Intention de mourir, même ambivalente
 ~ Quand un geste est-il une tentative de suicide ?
 ~ Tentative de suicide : qu’est-ce qui la définit ?
 - Présence d’une dépression connue / Dose de médicament toxique
+~ Scarifications ou tentative de suicide : quel élément fait la différence ?
 
 @ r61-sui-q-def1
 = Personne ayant survécu à une tentative de suicide : terme ? ⇒ Suicidant
 ~ Il a survécu à son geste : comment le désigne-t-on ?
 ~ Passage à l’acte non mortel : quel mot désigne la personne ?
 - Endeuillé / Parasuicidaire
+~ Intoxication volontaire, sauvé à temps : quel mot dans le dossier ?
 
 @ r61-sui-question
 = Entretien avec un patient suicidaire : vrai ou faux ? ⇒ Demander directement les idées suicidaires n’augmente pas le risque
@@ -5963,6 +5966,7 @@ x On pique au milieu du sternum ⇄ On ne pique jamais le sternum
 ~ Après un pneumothorax : quels conseils ? Vrai ou faux ?
 ~ Reprendre sa vie après un pneumothorax : que sais-tu ?
 + Le tabac favorise la récidive ⇄ La natation de surface favorise la récidive
+~ Tabac, avion, plongée après un poumon décollé : vrai ou faux ?
 
 @ r61-pnx-diff
 = Diagnostics différentiels d’un pneumothorax ? ⇒ Embolie pulmonaire ; Syndrome coronaire aigu ; Péricardite ; Bulle d’emphysème géante
@@ -7375,6 +7379,7 @@ x On traite sans reprendre au bloc ⇄ Une reprise au bloc est en général néc
 = Associe chaque fracture au traitement chirurgical habituel chez le sujet âgé. ⇒ Col non déplacé : vissage ; col déplacé : prothèse ; trochantérienne : clou ou vis-plaque
 ~ Fémur cassé après 75 ans : quelle opération ?
 ~ Relie la fracture du sujet âgé au traitement.
+~ Garden I, Garden IV, trochanter : quelle opération à 80 ans ?
 
 @ lot-363-17
 = Signes de gravité immédiate d’une fracture du poignet ? ⇒ Ouverture cutanée ; Paresthésies des trois premiers doigts ; Abolition du pouls radial ; Syndrome des loges
@@ -7391,6 +7396,7 @@ x On traite sans reprendre au bloc ⇄ Une reprise au bloc est en général néc
 = Traitement orthopédique ou chirurgical ? ⇒ Orthopédique : non déplacée, stable ; chirurgical : déplacée, instable, articulaire
 ~ Fracture : plâtre ou chirurgie ?
 ~ Trie les fractures selon leur traitement.
+~ Fracture ouverte, stable ou déplacée : plâtrer ou opérer ?
 
 @ r61-frac-a-fem1
 = Fracture du fémur proximal opérée : complications secondaires ? ⇒ Démontage du matériel ; Institutionnalisation ; Escarres
@@ -8252,6 +8258,7 @@ x Un plâtre serré soulage la douleur ⇄ Une douleur sous plâtre fait ouvrir 
 = Associe chaque contention à son étendue. ⇒ BABP : bras à main ; manchette : avant-bras à main ; botte : jambe et pied ; cruropédieux : cuisse à pied
 ~ Plâtre du membre : jusqu’où va-t-il ?
 ~ Relie chaque contention à la zone couverte.
+~ BABP, manchette, botte : quelles articulations sont prises ?
 
 @ lot-365-06
 = Comment examiner un patient plâtré qui consulte pour douleur ? ⇒ Temps de recoloration capillaire ; Douleur à l’étirement passif des doigts ; Sensibilité des extrémités ; Recherche d’une douleur du mollet
@@ -9013,6 +9020,7 @@ x On attend la sérologie à 3 mois pour agir ⇄ On agit dans les 48 à 72 heur
 = Structures de prise en charge des pathologies environnementales et professionnelles ? ⇒ Centres régionaux de pathologies professionnelles et environnementales ; Services de santé au travail ; Centres antipoison ; Conseillers médicaux en environnement intérieur
 ~ Malade de son logement ou de son travail : qui peut aider ?
 ~ Santé et environnement : quelles structures contacter ?
+~ Moisissures dans la chambre, solvants à l’atelier : vers qui orienter ?
 
 @ r61-envi-e-dose1
 = Biométrologie : grandeur évaluée ? ⇒ Dose interne
@@ -9437,6 +9445,7 @@ x Un cancer du cæcum est hors de cause ⇄ Un cancer du cæcum est recherché
 ~ Matériel articulaire et bactéries : vrai ou faux ?
 + Un descellement précoce est suspect ⇄ Une cicatrice sèche écarte l’infection
 + Le staphylocoque est fréquent ⇄ Le pneumocoque est le germe habituel
+~ Hanche artificielle fébrile : ponctionner, traiter, changer ? Vrai ou faux ?
 
 @ r61-dra-j3-img1
 = Imagerie d’une détresse respiratoire du nourrisson : vrai ou faux ? ⇒ Vrai/Faux
@@ -9444,6 +9453,7 @@ x Un cancer du cæcum est hors de cause ⇄ Un cancer du cæcum est recherché
 ~ Gêne respiratoire avant 1 an, place de l’image : vrai ou faux ?
 + Un doute sur un corps étranger justifie un cliché ⇄ Une toux sèche justifie un scanner
 + Un souffle cardiaque associé justifie un cliché ⇄ Une otite associée justifie un cliché
+~ Nourrisson de 4 mois qui siffle : quelle place pour l’imagerie ? Vrai ou faux ?
 
 @ r61-occ-j3-asp1
 = ASP d’une occlusion du grêle : vrai ou faux ? ⇒ Vrai/Faux
@@ -9451,6 +9461,7 @@ x Un cancer du cæcum est hors de cause ⇄ Un cancer du cæcum est recherché
 ~ Niveaux hydroaériques : vrai ou faux ?
 + Côlon : niveaux périphériques ⇄ Côlon : niveaux centraux
 + Le scanner précise la cause ⇄ L’échographie cardiaque précise la cause
+~ Ventre ballonné, cliché debout : que voit-on du grêle ? Vrai ou faux ?
 
 @ r61-peri-j3-tdm1
 = Scanner d’une péritonite : vrai ou faux ? ⇒ Vrai/Faux
@@ -9737,6 +9748,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Niveaux hydroaériques du grêle : quelle forme ?
 ~ ASP d’occlusion grêlique : à quoi ressemblent les niveaux ?
 - Unique et sous la coupole droite / En cadre le long du côlon / Verticaux avec haustrations
+~ Grêle ou côlon : quelle forme de niveaux pour le grêle ?
 
 @ lot-365-08
 = Main froide et pâle, pouls radial absent sous BABP : premier geste ? ⇒ Ouvrir immédiatement le plâtre
@@ -9908,11 +9920,13 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 = Tendinopathie de la coiffe des rotateurs : éléments du diagnostic ? ⇒ Douleur nocturne au décubitus sur l’épaule atteinte ; Arc douloureux entre 60° et 120° d’abduction ; Manœuvres de conflit sous-acromial positives ; Échographie ou radiographies si imagerie
 ~ Épaule douloureuse : qu’est-ce qui prouve une atteinte de la coiffe ?
 ~ Coiffe des rotateurs : quels signes et examens retenir ?
+~ Peintre qui souffre bras levés : quels arguments pour un tendon malade ?
 
 @ r61-pa-w2-epa1
 = Épaule : présentations périarticulaires ? ⇒ Rupture de la coiffe ; Capsulite rétractile ; Tendinopathie calcifiante
 ~ Épaule douloureuse non articulaire : quelles formes cliniques ?
 ~ Pathologie périarticulaire de l’épaule : quels tableaux ?
+~ Épaule bloquée, faible ou hyperalgique : quelles affections de voisinage ?
 
 @ r61-pa-fdr-tendon
 = Facteurs favorisant une tendinopathie ? ⇒ Fluoroquinolones ; Gestes répétitifs ; Âge ; Spondyloarthrite
@@ -10064,6 +10078,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 = Associer chaque fracture du poignet à son trait ⇒ Appariement
 ~ Poignet cassé : quel nom pour quel déplacement ?
 ~ Reliez chaque fracture du radius à son trait.
+~ Bascule en avant ou en arrière : quel nom de fracture du radius ?
 
 @ r61-agit-causes-age
 = Associe chaque terrain à la cause d’agitation la plus probable. ⇒ Sujet âgé : confusion (rétention, fécalome) ; adulte jeune : toxiques
@@ -10112,21 +10127,25 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 = Associer chaque complication de prothèse articulaire à son délai ou signe ⇒ Appariement
 ~ Prothèse articulaire : quel signe pour chaque complication ?
 ~ Relie chaque incident sur prothèse à son indice.
+~ Liseré, jambe raccourcie, fistule : quelle complication de prothèse ?
 
 @ r61-prot-q3-del1
 = Prothèse articulaire : relier chaque tableau à la complication ⇒ Appariement
 ~ Prothèse douloureuse : quelle complication dans chaque cas ?
 ~ Relie chaque histoire de prothèse à son diagnostic.
+~ Trois semaines, un an ou quinze ans après la prothèse : quel problème ?
 
 @ r61-pa-d3-coif1
 = Manœuvre et tendon testé : appariez. ⇒ Appariement
 ~ Épaule : quel tendon teste chaque manœuvre ?
 ~ Relie chaque test de la coiffe à son muscle.
+~ Jobe, Patte, belly-press : quel muscle met-on à l’épreuve ?
 
 @ lot-364-02
 = Associe chaque âge à la fracture ou au mécanisme typique. ⇒ Avant la marche : maltraitance ; premiers pas : fracture spiroïde du tibia ; adolescent : sport
 ~ Fractures de l’enfant : laquelle à quel âge ?
 ~ Relie chaque âge à sa fracture typique.
+~ 4 mois, 8 ans, 14 ans : quelle fracture attendre ?
 
 @ r61-prot-x2-con1
 = Associer chaque anomalie de consolidation à sa définition. ⇒ Appariement
@@ -11398,6 +11417,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quel nom porte la fracture du radius à bascule dorsale ?
 ~ Verglas, 68 ans, bosse au dos du poignet : quel nom ?
 - Monteggia / Rolando / Dupuytren
+~ Main en « dos de fourchette » après une chute : quelle fracture éponyme ?
 
 @ r61-v71-355-16
 = Nourrisson allaité en forme, un peu de sang régurgité : quelle origine ? ⇒ Crevasse du sein
@@ -11671,6 +11691,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quelle lésion la terlipressine et la ligature traitent-elles ?
 ~ Ictère, angiomes stellaires, il vomit du sang rouge : quelle lésion suspecter ?
 - Angiodysplasie gastrique / Cancer du cardia / Ulcération de Cameron
+~ Cirrhotique en hématémèse : quelle source de saignement est la plus probable ?
 
 @ r61-v71-355-20
 = Quelle anomalie artérielle de l’estomac saigne sans vrai ulcère autour ? ⇒ Lésion de Dieulafoy
@@ -11683,6 +11704,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quelle lésion la classification de Forrest décrit-elle ?
 ~ 72 ans, ibuprofène depuis dix jours, selles noires : quelle lésion probable ?
 - Diverticules coliques / Hémorroïdes internes / Angiome hépatique
+~ Méléna sous anti-inflammatoire : que verra l’endoscopiste dans l’estomac ou le bulbe ?
 
 @ r61-v71-355-22
 = Saignement retardé après ablation d’un polype à l’anse : quel mécanisme ? ⇒ Chute d’escarre

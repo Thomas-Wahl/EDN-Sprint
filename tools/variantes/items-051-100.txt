@@ -4615,6 +4615,7 @@ x Le retentissement est majeur ⇄ Le retentissement reste limité
 = Rôle du médecin généraliste chez un patient bipolaire sous lithium ? ⇒ Surveillance du syndrome métabolique ; Éviter les AINS sous lithium ; Contraception et projet de grossesse ; Repérage des signes de rechute
 ~ Bipolaire sous lithium : que fait le médecin traitant ?
 ~ Généraliste et patient sous lithium : à quoi veiller ?
+~ Humeur stable sous lithium : que vérifier au cabinet du généraliste ?
 
 @ r61-bip-mixte
 = Épisode maniaque avec tristesse, idées suicidaires et agitation : spécification ? ⇒ Caractéristiques mixtes
@@ -4711,6 +4712,7 @@ x Un deuil exclut le diagnostic ⇄ Un deuil n’exclut pas le diagnostic
 = Associe chaque histoire au diagnostic. ⇒ Type I : au moins un épisode maniaque ; type II : hypomanie et dépression
 ~ Bipolaire I, II ou cyclothymie : relie l’histoire au diagnostic.
 ~ Quel trouble de l’humeur pour chaque parcours ?
+~ Manie, hypomanie ou simples oscillations : quel type de trouble bipolaire ?
 
 @ r61-bip-v-depdef
 = Épisode dépressif d’un trouble bipolaire : vrai ou faux ? ⇒ Critères d’EDC, antécédent maniaque
@@ -7188,6 +7190,7 @@ x Un défaut d’éducation parentale en est la cause ⇄ L’éducation parenta
 = Épisode dépressif à caractéristiques atypiques : éléments ? ⇒ Réactivité de l’humeur ; Sensibilité au rejet ; Hypersomnie
 ~ Dépression atypique : quels traits ?
 ~ Déprimé qui dort trop et mange trop : quels autres traits atypiques ?
+~ Jambes de plomb et appétit augmenté chez un déprimé : quels traits associés ?
 
 @ r61-am-b3-sig1
 = Anorexie avec purges : signes associés ? ⇒ Érosions dentaires ; Hypertrophie parotidienne ; Hypokaliémie
@@ -7530,6 +7533,7 @@ x Un défaut d’éducation parentale en est la cause ⇄ L’éducation parenta
 = Troubles fréquemment associés à la boulimie ? ⇒ Trouble de l’usage de l’alcool ; Trouble de personnalité borderline ; Dépression ; Automutilations
 ~ Boulimie : quels autres troubles chercher ?
 ~ Derrière une boulimie : quelles comorbidités psychiatriques ?
+~ Crises alimentaires et vomissements : quels troubles psychiques s’y associent ?
 
 @ r61-bou-ddx
 = Diagnostics à évoquer devant des accès hyperphagiques ? ⇒ Hyperphagie boulimique ; Anorexie mentale avec crises et purges ; Tumeur hypothalamique
@@ -8152,6 +8156,7 @@ x Une benzodiazépine se poursuit au long cours ⇄ Une benzodiazépine est à �
 ~ Somnifères : quels dangers ? Vrai ou faux ?
 ~ Effets gênants des hypnotiques : que sais-tu ?
 + Une amnésie est possible ⇄ Une perte de poids est habituelle
+~ Zolpidem et zopiclone, revers de la médaille : vrai ou faux ?
 
 @ lot-074-24
 = Psychostimulant de référence dans le TDAH en France ? ⇒ Méthylphénidate
@@ -8518,6 +8523,7 @@ x Une benzodiazépine se poursuit au long cours ⇄ Une benzodiazépine est à �
 = Associe chaque mode de consommation à sa particularité. ⇒ Cigarette roulée, narguilé, tabac chauffé, tabac à mâcher
 ~ Chicha, tabac à mâcher, cigarette roulée : quel danger pour chacun ?
 ~ Relie chaque façon de consommer du tabac à son problème.
+~ Narguilé, tabac sans fumée, tabac à rouler : quelle particularité ?
 
 @ lot-075-14
 = Principales causes de décès liées au tabagisme actif ? ⇒ Cancer du poumon ; Infarctus du myocarde ; BPCO ; Artériopathie des membres inférieurs
@@ -8679,6 +8685,7 @@ x Un simple conseil du médecin est inutile ⇄ Un simple conseil du médecin au
 ~ Jeunes et cigarette : que sais-tu ?
 ~ Fumer à l’adolescence : vrai ou faux ?
 + L’entourage fumeur y incite ⇄ L’entourage fumeur en dissuade
+~ Première cigarette au collège : vrai ou faux ?
 
 @ r61-taba-l-cv1
 = Tabac et infarctus avant 45 ans : vrai ou faux ? ⇒ Évaluer
@@ -8734,6 +8741,7 @@ x Un simple conseil du médecin est inutile ⇄ Un simple conseil du médecin au
 ~ Fumer en France et dans le monde : que disent les chiffres ?
 ~ Tabac : vrai ou faux ?
 + Le tabac tue plus que l’alcool ⇄ Le tabac tue moins que les accidents de la route
+~ Cigarette, décès et entrée dans le tabagisme : vrai ou faux ?
 
 @ r61-taba-n2-ar1
 = Aide à l’arrêt du tabac : vrai ou faux ? ⇒ Vrai/Faux
@@ -9234,6 +9242,7 @@ x Réduire sa consommation est inutile ⇄ Réduire sa consommation peut être u
 = Ressource en addictologie et rôle : appariez. ⇒ Appariement
 ~ Addiction : quel lieu pour quel soin ?
 ~ Relie chaque structure d’addictologie à sa mission.
+~ CSAPA, SSR, association d’entraide : à quoi sert chacun ?
 
 @ r61-alc-f-mq1
 = GGT élevées par l’alcool : délai de normalisation après arrêt ? ⇒ 4 à 10 semaines
@@ -9637,6 +9646,7 @@ x Le soignant fixe seul l’objectif ⇄ L’objectif se choisit ensemble
 = Associe chaque structure à son rôle en addictologie. ⇒ CSAPA, ELSA, groupes d’entraide, CJC
 ~ Quel service rend chaque structure d’addictologie ?
 ~ Relie chaque sigle à son activité.
+~ CSAPA, ELSA, CJC : que fait chacun ?
 
 @ r61-alc2-prevention
 = Mesures de prévention primaire du mésusage d’alcool ? ⇒ Loi Évin ; Interdiction de vente aux mineurs ; Taxation ; Repères de consommation
@@ -10766,6 +10776,7 @@ x On attend le sevrage pour soigner la dépression ⇄ On soigne la dépression 
 = Associe chaque cause de baisse visuelle chronique à son atteinte. ⇒ Cataracte : cristallin ; DMLA : macula ; glaucome : nerf optique ; rétinopathie diabétique : rétine
 ~ Vision qui baisse lentement : relie maladie et structure atteinte.
 ~ Baisse visuelle chronique : quelle lésion pour quelle cause ?
+~ Cristallin, macula, nerf optique : quelle maladie les abîme lentement ?
 
 @ r61-vis-corticoides
 = Quel traitement au long cours favorise la cataracte ? ⇒ Corticoïdes
@@ -10777,6 +10788,7 @@ x On attend le sevrage pour soigner la dépression ⇄ On soigne la dépression 
 ~ Diabète sans atteinte rétinienne : à quelle fréquence contrôler la rétine ?
 ~ Patient diabétique, fond d’œil normal : quand refaire une rétinographie ?
 - Tous les mois / Tous les 10 ans
+~ Glycémie équilibrée, rétine indemne : dans combien de temps la prochaine rétinographie ?
 
 @ r61-vis-dmla
 = Après 50 ans, baisse de vision centrale et lignes droites déformées : diagnostic ? ⇒ DMLA
@@ -11167,6 +11179,7 @@ x La presbytie rend aveugle ⇄ La presbytie se corrige par des verres
 = Associe chaque atteinte au résultat du réflexe photomoteur. ⇒ Nerf optique : voie afférente ; III : voie efférente, mydriase aréactive
 ~ Relie chaque lésion à la réaction des pupilles.
 ~ On éclaire un œil : quelle réponse selon le nerf atteint ?
+~ Nerf optique, nerf oculomoteur : que donne l’éclairement de chaque œil ?
 
 @ r61-avis-b-no1
 = NOIAA du sujet âgé avec céphalées et CRP élevée : traitement ? ⇒ Corticothérapie immédiate
@@ -13382,6 +13395,7 @@ x La vision reste normale ⇄ La vision chute
 = Range chaque localisation : parotide ou submandibulaire ? ⇒ Parotide : prétragienne, lobule soulevé ; submandibulaire : sous la branche horizontale
 ~ Glandes salivaires : devant quelle glande êtes-vous ?
 ~ Trie ces repères : parotide ou glande sous la mandibule ?
+~ Lobule soulevé ou plancher de bouche : quelle glande salivaire ?
 
 @ r61-sal-mm-sialite
 = Enfant non vacciné, parotides gonflées bilatéralement, oreilles décollées, fièvre ? ⇒ Oreillons
@@ -16170,6 +16184,7 @@ x Une ponction lombaire est le premier examen ⇄ L’IRM est le premier examen
 = Lombalgie commune chronique : traitements recommandés ? ⇒ Kinésithérapie active ; Restauration fonctionnelle ; Maintien de l’activité
 ~ Lombalgie de plus de 3 mois : que proposer ?
 ~ Soigner une lombalgie chronique : quelles mesures marchent ?
+~ Mal de dos depuis un an : quelles prescriptions sont recommandées ?
 
 @ r61-rch-dd
 = Causes extrarachidiennes à évoquer devant une lombalgie ? ⇒ Fissuration d’anévrisme de l’aorte ; Colique néphrétique ; Pancréatite ; Cancer du pancréas
@@ -17916,6 +17931,7 @@ x Le repos dans le noir soulage ⇄ Le patient ne tient pas en place
 = Associe chaque atteinte dentaire à sa douleur. ⇒ Pulpite : chaud et froid ; desmodontite : percussion
 ~ Relie chaque mal de dent à sa douleur.
 ~ Froid, percussion, pulsation : quelle dent malade ?
+~ Mal au froid, mal à la percussion : quelle atteinte de la dent ?
 
 @ r61-face-exam
 = Associe chaque suspicion à son examen de première intention. ⇒ Panoramique dentaire, scanner des sinus, IRM, VS-CRP
@@ -19138,6 +19154,7 @@ x Un corticoïde remplace la chirurgie ⇄ Un avis chirurgical est pris sans dé
 ~ Angoisse brutale avec palpitations, conduite : vrai ou faux ?
 x Un neuroleptique injectable est le premier choix ⇄ La réassurance est le premier geste
 x Un ISRS agit en quelques minutes ⇄ Un ISRS agit en quelques semaines
+~ Rassurer, respirer, prescrire : la panique aux urgences, vrai ou faux ?
 
 @ r61-p66-trauma-imm
 = Prise en charge immédiate d’une victime d’attentat : vrai ou faux ? ⇒ Sécurité, soutien, information ; pas de débriefing ni de benzodiazépine systématique
@@ -19635,6 +19652,7 @@ x Un scanner sans injection montre un petit schwannome ⇄ L’IRM injectée mon
 = Ordonne la prise en charge d’une attaque de panique aux urgences. ⇒ Éliminer une cause organique, rassurer, contrôler la respiration, anxiolytique si besoin
 ~ Crise d’angoisse aux urgences : que faire, dans l’ordre ?
 ~ Attaque de panique : remets les gestes dans l’ordre.
+~ Elle hyperventile et croit mourir : quels gestes, l’un après l’autre ?
 
 @ r61-epis-n3-str1
 = Épistaxis : remettre la prise en charge graduée dans l’ordre ⇒ Ordre
@@ -19724,6 +19742,7 @@ x Un scanner sans injection montre un petit schwannome ⇄ L’IRM injectée mon
 ~ RPIB, AUDIT puis conseil bref : vrai ou faux ?
 x Il vise les patients dépendants sévères ⇄ Il vise les buveurs à risque
 x Un ton moralisateur est plus efficace ⇄ Le choix est laissé au patient
+~ Quelques questions sur la boisson, puis un conseil : vrai ou faux ?
 
 @ r61-alc-l3-sev1
 = Sevrage alcoolique et accidents : vrai ou faux ? ⇒ Vrai/Faux
@@ -20030,6 +20049,7 @@ x L’âge jeune en est le premier facteur ⇄ L’insatisfaction au travail en 
 ~ Rechute dépressive, les définitions : vrai ou faux ?
 + La perte d’intérêt peut suffire comme signe majeur ⇄ L’insomnie peut suffire comme signe majeur
 + Au moins 5 symptômes ⇄ Au moins 7 symptômes
+~ Une dépression, puis une autre : quand la dire récurrente ? Vrai ou faux ?
 
 @ r61-cm-q3-eti2
 = Syndrome de la queue de cheval : tumeurs, traumatisme et urgence, vrai ou faux ? ⇒ Vrai/Faux
@@ -20037,6 +20057,7 @@ x L’âge jeune en est le premier facteur ⇄ L’insatisfaction au travail en 
 ~ Causes d’une compression sous L2 : vrai ou faux ?
 x Une moelle comprimée au cou en est la cause ⇄ Une hernie discale lombaire en est une cause
 x Une neuropathie diabétique en est une cause ⇄ Une épidurite métastatique en est une cause
+~ Quelles lésions écrasent les racines sous le cône médullaire ? Vrai ou faux ?
 
 @ r61-glc-e3-mec1
 = GPAO : mécanisme et facteurs de risque, vrai ou faux ? ⇒ Vrai/Faux
@@ -20052,6 +20073,7 @@ x Une neuropathie diabétique en est une cause ⇄ Une épidurite métastatique 
 ~ Soigner une douleur du rachis : vrai ou faux ?
 + L’exercice est le traitement de fond ⇄ Le corset est le traitement de fond
 + Un opioïde fort est évité ⇄ Un opioïde fort est la base
+~ Comprimés, exercices, repos : traiter un dos douloureux, vrai ou faux ?
 
 @ r61-avis-i3-cmt1
 = Cécité monoculaire transitoire : vrai ou faux ? ⇒ Vrai/Faux
@@ -20059,6 +20081,7 @@ x Une neuropathie diabétique en est une cause ⇄ Une épidurite métastatique 
 ~ Amaurose fugace : vrai ou faux ?
 + Un bilan vasculaire est fait en urgence ⇄ Un bilan vasculaire est fait dans les 3 mois
 + Un Horton est évoqué après 50 ans ⇄ Un glaucome chronique est évoqué
+~ Il ne voit plus d’un œil, puis tout revient : vrai ou faux ?
 
 @ r61-epis-e3-hta1
 = Épistaxis et pression artérielle élevée : conduite, vrai ou faux ? ⇒ Vrai/Faux
@@ -20066,6 +20089,7 @@ x Une neuropathie diabétique en est une cause ⇄ Une épidurite métastatique 
 ~ HTA découverte pendant une épistaxis : vrai ou faux ?
 + La tension est recontrôlée à distance ⇄ La tension est ignorée ensuite
 + L’anxiété fait monter les chiffres ⇄ L’anxiété fait baisser les chiffres
+~ Hypertension à 190 pendant un saignement de nez : vrai ou faux ?
 
 @ r61-psyt-x2-hyp1
 = Hypnotiques : vrai ou faux ? ⇒ Vrai/Faux
@@ -21802,6 +21826,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Perte de vue d’un œil quelques minutes : pourquoi regarder la carotide du même côté ?
 ~ Amaurose fugace : quel lien anatomique avec la carotide ?
 - Artère centrale de la rétine issue de l’aorte / Nerf optique traversant la carotide / Artère ophtalmique issue de la carotide externe
+~ Rideau noir de cinq minutes sur un œil : pourquoi un écho-Doppler du cou ?
 
 @ r61-rad-t3-mp1
 = Canal carpien d’origine professionnelle : tableau de maladie professionnelle ? ⇒ Tableau 57
@@ -21821,6 +21846,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Qu’est-ce qu’un secteur de psychiatrie ?
 ~ Comment les soins psychiatriques publics sont-ils découpés ?
 - Tri selon l’âge seulement / Tri selon la gravité / Choix libre d’un hôpital national
+~ Psychiatrie publique : que désigne le mot « secteur » ?
 
 @ r61-defn-l3-pl1
 = Déficit neurologique récent fébrile, suspicion de méningo-encéphalite : examen après l’imagerie ? ⇒ Ponction lombaire
@@ -22497,11 +22523,13 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Benzodiazépines : effets indésirables cognitifs et comportementaux ? ⇒ Réactions paradoxales ; Troubles mnésiques ; Chutes
 ~ Benzodiazépines : quels effets sur la mémoire et la conduite ?
 ~ Que font les benzodiazépines au cerveau et au comportement ?
+~ Lorazépam chez une dame de 80 ans : quels effets inattendus ?
 
 @ r61-psyt-h3-bzd1
 = Benzodiazépines : risques à connaître ? ⇒ Dépression respiratoire majorée avec les opioïdes ; Convulsions en cas d’arrêt brutal ; Anxiété rebond au sevrage
 ~ De quels dangers prévenir un patient sous benzodiazépine ?
 ~ Prendre une benzodiazépine : à quoi s’expose-t-on ?
+~ Alprazolam depuis six mois : quels accidents redouter ?
 
 @ r61-defn-f3-bio1
 = Déficit neurologique aigu avant thrombolyse : examens non radiologiques ? ⇒ Glycémie capillaire ; Plaquettes ; INR si traitement par AVK
@@ -23867,11 +23895,13 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Type de neuropathie et topographie : appariez. ⇒ Appariement
 ~ Neuropathies : quelle distribution pour chacune ?
 ~ Poly, mono, multinévrite : où sont les signes ?
+~ Chaussettes, tronc unique ou plusieurs troncs : quel nom de neuropathie ?
 
 @ r61-npp-u2-typ1
 = Associer chaque neuropathie à sa topographie. ⇒ Appariement
 ~ Atteinte nerveuse : quelle topographie pour quel nom ?
 ~ Reliez la neuropathie à sa répartition.
+~ Un nerf, plusieurs nerfs, une racine : comment nommer l’atteinte ?
 
 @ r61-paup-o3-cha2
 = Associer chaque lésion palpébrale à ses caractéristiques ⇒ Appariement
@@ -23998,11 +24028,13 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Vrai ou faux sur la MDPH ? ⇒ Guichet unique créé par la loi de 2005
 ~ À quoi sert la MDPH ? Vrai ou faux ?
 ~ Maison départementale des personnes handicapées : vrai ou faux ?
+~ Un enfant handicapé et ses droits : que fait la MDPH ? Vrai ou faux ?
 
 @ lot-055-11
 = Diagnostic d’un trouble du neurodéveloppement : vrai ou faux ? ⇒ Orientation vers une PCO, bilan pluridisciplinaire
 ~ Affirmer un TND : vrai ou faux ?
 ~ Enfant au développement atypique : comment conclure ? Vrai ou faux ?
+~ Suspicion d’autisme ou de TDAH : qui pose le diagnostic ? Vrai ou faux ?
 
 @ r61-epis-embolisation
 = Embolisation dans l’épistaxis : vrai ou faux ? ⇒ Branches de la carotide externe ; pas les artères ethmoïdales
@@ -24014,11 +24046,13 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = HTA et épistaxis : vrai ou faux ? ⇒ HTA souvent réactionnelle, ne pas la baisser brutalement
 ~ Saignement de nez et tension élevée : vrai ou faux ?
 ~ L’hypertension cause-t-elle l’épistaxis ? Vrai ou faux ?
+~ Tension haute retrouvée aux urgences ORL : cause ou conséquence ? Vrai ou faux ?
 
 @ r61-epis-tamponnement-ap
 = Tamponnement antéropostérieur : vrai ou faux ? ⇒ Sonde à double ballonnet, hospitalisation, surveillance
 ~ Méchage par l’avant et l’arrière : vrai ou faux ?
 ~ Tamponnement nasal complet : vrai ou faux ?
+~ Tamponnement étendu aux choanes : vrai ou faux ?
 
 @ r61-psag-semiologie
 = Vrai ou faux sur la dépression du sujet âgé ? ⇒ Plaintes somatiques au premier plan
@@ -25110,6 +25144,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Paramètre et fréquence de surveillance sous lithium : appariez. ⇒ Appariement
 ~ Patient sous lithium : à quel rythme doser chaque paramètre ?
 ~ Lithium : relie chaque prise de sang à sa fréquence.
+~ Lithiémie, TSH, calcémie : à quel intervalle les contrôler ?
 
 @ r61-mig-aura-ait
 = Range chaque trait : aura migraineuse ou AIT ? ⇒ Aura : progressive, positive ; AIT : brutal, négatif
@@ -25181,6 +25216,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Boiterie d’esquive ou d’équilibration ? ⇒ Appui raccourci douloureux : esquive
 ~ Boiterie de l’enfant : esquive ou équilibration ?
 ~ À quelle boiterie se rattache chaque élément : esquive ou équilibration ?
+~ Il se penche ou il abrège l’appui : quel type de boiterie ?
 
 @ lot-075-01
 = Range ces risques : tabagisme in utero ou tabagisme passif de l’enfant ? ⇒ In utero : RCIU, prématurité ; passif : asthme, otites, mort subite
@@ -25198,6 +25234,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Polyneuropathie ou polyradiculonévrite ? ⇒ Aréflexie globale avec atteinte proximale : polyradiculonévrite
 ~ Nerfs périphériques : polyneuropathie ou polyradiculonévrite ?
 ~ Que suggère chaque signe : polyneuropathie ou polyradiculonévrite ?
+~ Chaussettes ou déficit proximal et distal : quelle neuropathie ?
 
 @ r61-tca-def
 = Range chaque trouble : avec restriction ou avec crises de boulimie ? ⇒ Restriction : anorexie mentale ; crises : boulimie, hyperphagie boulimique
@@ -25314,6 +25351,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Ordonne les étapes du RPIB. ⇒ Repérage AUDIT-C, restitution, information, objectif, suivi
 ~ Alcool et intervention brève : quelles étapes, dans quel ordre ?
 ~ Repérage précoce de l’alcool : ordonne la consultation.
+~ Buveur à risque au cabinet : quel enchaînement pour une intervention brève ?
 
 @ r61-pra-phases
 = Classez les trois phases d’évolution du syndrome de Guillain-Barré. ⇒ Extension, plateau, récupération
@@ -27868,6 +27906,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Que mesurer pour juger la tolérance d’un saignement de nez ?
 ~ Homme pâle, deux serviettes tachées, sueurs : quelle constante ?
 - Glycémie / Fréquence respiratoire seule / Taille
+~ Mouchoirs imbibés, patient livide : quel chiffre relever avant tout examen ?
 
 @ r61-v71-087-04
 = Saignement nasal postérieur, tête droite : où voit-on le sang ? ⇒ Dans le pharynx
@@ -29440,12 +29479,14 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quel adjectif pour un mal de dos installé depuis plus de douze semaines ?
 ~ Maçon arrêté depuis cinq mois pour son dos : quel stade ?
 - Transitoire / Commune / Spécifique
+~ Lombalgique depuis quatre mois : quel terme pour cette durée ?
 
 @ r61-v71-094-09
 = Comment nomme-t-on une douleur entre T1 et T12 ? ⇒ Dorsalgie
 ~ Quel mot désigne le mal situé en regard des côtes, derrière ?
 ~ Femme, mal entre les omoplates depuis un mois : quel terme écrire ?
 - Coccygodynie / Pygalgie / Radiculalgie
+~ Rachis thoracique douloureux : quel terme médical ?
 
 @ r61-v71-094-10
 = Quelle frontière anatomique sépare la région lombaire douloureuse de la cuisse ? ⇒ Pli fessier
@@ -29836,6 +29877,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quel signe la sclérose en plaques donne-t-elle quand on baisse la tête ?
 ~ Elle baisse la tête, une décharge file jusqu’aux pieds : quel signe ?
 - Signe de Kernig / Signe de Hoffmann / Signe de Lasègue
+~ Fourmillements électriques jusqu’aux talons en baissant le menton : quel nom ?
 
 @ r61-v71-052-01
 = Quel est l’effet recherché du cyclopentolate avant la réfraction ? ⇒ Supprimer l’accommodation
@@ -29902,6 +29944,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quel signe donne une extension majestueuse du gros orteil ?
 ~ Vous grattez le bord externe du pied, l’orteil monte lentement : quel signe ?
 - Kernig / Phalen / Trousseau
+~ Réflexe cutané plantaire en extension : quel nom porte-t-il ?
 
 @ r61-v71-052-04
 = Enfant qui louche : quelle mesure objective précède la prescription de lunettes ? ⇒ Skiascopie sous cycloplégie
@@ -29968,12 +30011,14 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quelle crise un collyre dilatateur provoque-t-il chez l’hypermétrope ?
 ~ Hypermétrope de 70 ans, mal de tête et vue brouillée le soir : quel diagnostic ?
 - Névrite optique / Occlusion de l’artère centrale / Endophtalmie
+~ Œil rouge et dur comme une bille, pupille figée : quelle maladie ?
 
 @ r61-v71-100-02
 = Coup de tonnerre et raideur : quel diagnostic éliminer par scanner ? ⇒ Hémorragie méningée
 ~ Rupture d’anévrisme du polygone de Willis : quelle conséquence ?
 ~ Pendant un effort, douleur en éclair puis vomissements : que craindre ?
 - Névralgie d’Arnold / Hypotension du LCR / Tumeur du cervelet
+~ Céphalée explosive, sang dans les citernes au scanner : quel diagnostic ?
 
 @ r61-v71-100-03
 = Ptosis, myosis et cou douloureux : quelle lésion artérielle ? ⇒ Dissection carotidienne
@@ -29992,18 +30037,21 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quelle cause cherche-t-on par dosage de l’HbCO ?
 ~ Mère, enfant et chien nauséeux, chaudière ancienne : quelle cause ?
 - Hypertension maligne / Déshydratation / Méningite virale
+~ Chauffe-eau mal ventilé, toute la famille a mal à la tête : quelle cause ?
 
 @ r61-v71-100-06
 = Enceinte de 33 SA, phosphènes : quelle mesure faire en premier ? ⇒ Pression artérielle
 ~ Quel geste simple dépiste une pré-éclampsie devant des mouches volantes ?
 ~ 8e mois, barre au front et acouphènes : que mesurer d’abord ?
 - Température / Saturation en oxygène / Poids
+~ Enceinte de 30 SA, céphalée en casque : quel chiffre vérifier tout de suite ?
 
 @ r61-v71-057-40
 = Lésion grave vue tardivement : quel comportement parental alerte ? ⇒ Retard au recours aux soins
 ~ Quel délai anormal fait suspecter une maltraitance ?
 ~ Fracture du bras gonflée depuis quatre jours, « il n’a rien dit » : quel signe d’alerte ?
 - Refus d’un vaccin / Changement de médecin / Carnet de santé perdu
+~ Brûlure de trois jours montrée seulement aujourd’hui : quel signal de maltraitance ?
 
 @ r61-v71-057-41
 = Enfant immobile, silencieux, qui surveille chaque geste : quel terme ? ⇒ Vigilance gelée
@@ -30022,6 +30070,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Enfant covictime : de quelle situation familiale ?
 ~ Coquard de la mère, enfant qui sursaute : quelle situation suspecter ?
 - Télétravail des parents / Famille recomposée / Bilinguisme
+~ Au foyer, quel climat entre adultes met aussi l’enfant en danger ?
 
 @ r61-v71-057-44
 = Symptômes inventés ou provoqués par un parent soignant modèle : quel syndrome ? ⇒ Münchhausen par procuration

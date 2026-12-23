@@ -445,6 +445,7 @@ x Un enfant qui va mieux peut rentrer sans avis ⇄ Un syndrome de pénétration
 = Range chaque signe : obstacle haut (inspiratoire) ou bas (expiratoire) ? ⇒ Inspiratoire : stridor, cornage ; expiratoire : sibilants, frein expiratoire
 ~ Ce bruit ou ce signe : obstacle haut ou bas ?
 ~ Gorge ou bronches : classe chaque signe.
+~ Stridor, sibilants, tirage : temps inspiratoire ou expiratoire ?
 
 @ r61-dysp-l3-ex1
 = Examens de première intention d’une dyspnée : vrai ou faux ? ⇒ Vrai/Faux
@@ -552,12 +553,14 @@ x Un enfant qui va mieux peut rentrer sans avis ⇄ Un syndrome de pénétration
 = Signe et type de dyspnée : appariez. ⇒ Appariement
 ~ Bruit de respiration : quel obstacle ?
 ~ Relie chaque signe à son type de dyspnée.
+~ Stridor, sibilants, polypnée superficielle : quel type de dyspnée ?
 
 @ r61-dysp-p-def2
 = Enfant, dyspnée inspiratoire avec bruit rauque : siège de l’obstacle ? ⇒ Larynx
 ~ Enfant qui inspire mal avec un bruit rauque : où est l’obstacle ?
 ~ Cornage à l’inspiration chez un enfant : quel organe est rétréci ?
 - Trachée intrathoracique / Bronches souches
+~ Garçon de 2 ans, voix éteinte et inspiration bruyante : quel étage est atteint ?
 
 @ r61-dysp-pno
 = Douleur thoracique brutale, tympanisme et abolition du murmure : quel diagnostic ? ⇒ Pneumothorax
@@ -2556,6 +2559,7 @@ x La radiographie voit mieux une petite quantité ⇄ L’échographie voit mieu
 = Quels signes radiologiques caractérisent une atélectasie lobaire ? ⇒ Opacité systématisée rétractile ; Attraction du médiastin vers l’opacité ; Ascension de la coupole ; Déplacement des scissures
 ~ Lobe affaissé : que montre la radio ?
 ~ Bronche bouchée : quels signes radiologiques ?
+~ Poumon collabé derrière un bouchon : que chercher sur le cliché ?
 
 @ r61-opth-cote
 = Fracture de côte : vrai ou faux ? ⇒ Diagnostic clinique, radiographie pour les complications
@@ -4753,6 +4757,7 @@ x Les normes de l’adulte s’appliquent dès la naissance ⇄ Les normes chang
 = Associer chaque âge au seuil d’anémie. ⇒ Appariement
 ~ Enfant : sous quelle hémoglobine parle-t-on d’anémie ?
 ~ Relie chaque âge au seuil d’hémoglobine.
+~ 3 ans, 8 ans, garçon pubère : sous quel taux d’hémoglobine est-on anémique ?
 
 @ r61-nfs-s3-mat1
 = Suspicion de microangiopathie thrombotique : examen à demander avec la NFS ? ⇒ Frottis (schizocytes)
@@ -4873,6 +4878,7 @@ x Des leucocytes à 8 G/L sont trop hauts ⇄ Des leucocytes à 8 G/L sont norma
 ~ NFS d’un nourrisson : quel intervalle attendre pour les plaquettes ?
 ~ Numération plaquettaire pédiatrique : entre quelles bornes ?
 - 80 à 120 G/L / 900 à 1 200 G/L / 10 à 50 G/L
+~ Plaquettes à 420 G/L chez un enfant de 2 ans : quelles bornes de référence ?
 
 @ r61-v70-212-01
 = Volume globulaire moyen : seuil de la macrocytose chez l’adulte ? ⇒ > 100 fL
@@ -6859,6 +6865,7 @@ x Les taches démangent beaucoup ⇄ Les taches ne démangent pas
 = Ordonne la prise en charge d’un purpura fulminans. ⇒ C3G, SAMU, réanimation, déclaration ARS, prophylaxie des contacts
 ~ Purpura fulminans : du premier geste aux proches, range.
 ~ Dans quel ordre soigner un purpura fulminans et protéger l’entourage ?
+~ Bébé moribond et taches nécrotiques : quelles actions, l’une après l’autre ?
 
 @ r61-purp-g-gr1
 = Purpura thrombopénique : seuil plaquettaire en dessous duquel le risque hémorragique grave augmente ? ⇒ 20 G/L
@@ -8703,6 +8710,7 @@ x Le TP est allongé ⇄ Le TP est normal
 = Carence martiale de l’enfant : examens d’orientation étiologique ? ⇒ Anticorps anti-transglutaminase ; Recherche de saignement digestif ; Enquête alimentaire
 ~ Enfant qui manque de fer : comment en trouver la cause ?
 ~ Carence en fer d’un enfant malgré les comprimés : que chercher ?
+~ Ferritine basse à 9 ans, sans cause évidente : quels examens ?
 
 @ r61-fer-o3-enf1
 = Enfant : situations devant faire évoquer une carence en fer ? ⇒ Prématurité ; Lait de vache avant 1 an ; Adolescente avec règles abondantes ; Maladie cœliaque
@@ -9075,6 +9083,7 @@ x Les ongles deviennent plus durs ⇄ Les ongles deviennent cassants
 = Associe chaque tableau à l’étiologie la plus probable. ⇒ Angine et polyadénopathie : MNI ; prurit, sueurs : Hodgkin ; hyperlymphocytose : LLC
 ~ Relie chaque ganglion à sa cause.
 ~ Âge et contexte : d’où vient l’adénopathie ?
+~ Angine, sueurs nocturnes, ulcérations : quelle cause au ganglion ?
 
 @ r61-adp-d-circ1
 = Enfant : taille définissant une adénopathie épitrochléenne ? ⇒ > 0,5 cm
@@ -10758,6 +10767,7 @@ x Une chute est sans rapport avec le traitement ⇄ Une chute fait revoir le tra
 = Conditions d’une mesure correcte de la PA au cabinet ? ⇒ Repos de 5 minutes ; Brassard adapté au périmètre du bras ; Mesure aux deux bras la première fois
 ~ Bien prendre la tension : quelles règles ?
 ~ Tensiomètre au cabinet : comment ne pas se tromper ?
+~ 158/94 en arrivant essoufflé : quelles conditions fallait-il respecter ?
 
 @ r61-hta-n-sec1
 = Hyperaldostéronisme par hyperplasie bilatérale : traitement ? ⇒ Spironolactone
@@ -12855,6 +12865,7 @@ x Palper les pouls est inutile ⇄ Les pouls sont palpés aussi
 = Causes non vasculaires d’ulcère de jambe ? ⇒ Pyoderma gangrenosum ; Carcinome épidermoïde ; Drépanocytose
 ~ Ulcère de jambe à pouls et veines normaux : quelles causes ?
 ~ Plaie de jambe atypique : quelles maladies chercher ?
+~ Plaie de jambe rebelle à six mois, Doppler normal : que rechercher ?
 
 @ edn-228-10-qc
 = Associe chaque valeur d’IPS à la compression possible. ⇒ IPS > 0,9 : compression forte ; 0,6-0,9 : compression adaptée réduite ; < 0,6 : contre-indiquée
@@ -13375,6 +13386,7 @@ x Palper les pouls est inutile ⇄ Les pouls sont palpés aussi
 = Signes évocateurs de dissection aortique ? ⇒ Douleur déchirante migrant dans le dos ; Souffle d’insuffisance aortique ; Déficit neurologique
 ~ Aorte déchirée : quels signes ?
 ~ Douleur qui descend dans le dos : qu’est-ce qui plaide pour une dissection ?
+~ Hypertendu, mal atroce entre les omoplates : quels signes font craindre l’aorte ?
 
 @ r61-dthx-e-bras1
 = Douleur thoracique aiguë : mesure orientant vers une dissection aortique ? ⇒ Asymétrie tensionnelle
@@ -13547,6 +13559,7 @@ x Palper les pouls est inutile ⇄ Les pouls sont palpés aussi
 ~ Dissection possible, patient stable : quel examen ?
 ~ Comment voir la déchirure de l’aorte ?
 - IRM cérébrale / Doppler des membres
+~ Asymétrie tensionnelle et douleur dorsale, hémodynamique stable : quelle imagerie ?
 
 @ r61-dthx-t3-cho1
 = Douleur thoracique aiguë : signes de choc à rechercher ? ⇒ Extrémités froides ; Marbrures ; Pression artérielle basse
@@ -20636,6 +20649,7 @@ x Les urines sont très concentrées ⇄ Les urines sont très diluées
 = Insuffisance surrénale basse (corticotrope) ou périphérique ? ⇒ Basse : pâleur, pas d’hyperkaliémie ; périphérique : mélanodermie, hyperkaliémie
 ~ Surrénale lente : la faute à l’hypophyse ou à la glande ? Trie.
 ~ Mélanodermie, sel, ACTH : à quelle insuffisance surrénale ?
+~ Peau pâle ou bronzée : où siège l’insuffisance surrénale ?
 
 @ r61-adhy-prl-homme
 = Mode de révélation habituel d’un prolactinome chez l’homme ? ⇒ Baisse de libido, impuissance
@@ -24395,6 +24409,7 @@ x L’alcool est sans effet sur le foie surchargé ⇄ L’alcool aggrave l’at
 ~ Grands lymphocytes bleus au microscope : vrai ou faux ?
 + Le cytoplasme est hyperbasophile ⇄ Le cytoplasme contient des corps d’Auer
 + Les cellules sont surtout des lymphocytes T activés ⇄ Les cellules sont des lymphoblastes
+~ Lymphocytes étranges chez un étudiant fatigué : vrai ou faux ?
 
 @ r61-dt-l3-nep1
 = Néphroprotection chez le diabétique : vrai ou faux ? ⇒ Vrai/Faux
@@ -24402,6 +24417,7 @@ x L’alcool est sans effet sur le foie surchargé ⇄ L’alcool aggrave l’at
 ~ Albuminurie et diabète, quels médicaments ? Vrai ou faux ?
 + Créatinine et kaliémie sont contrôlées après l’introduction ⇄ Créatinine et kaliémie sont inutiles à contrôler
 + La finérénone est une option ⇄ L’amlodipine est le premier néphroprotecteur
+~ Albuminurie à 300 mg/g chez un diabétique : que prescrire ? Vrai ou faux ?
 
 @ r61-ekg-l3-fv1
 = Fibrillation ventriculaire : vrai ou faux ? ⇒ Vrai/Faux
@@ -24416,6 +24432,7 @@ x L’alcool est sans effet sur le foie surchargé ⇄ L’alcool aggrave l’at
 ~ Dents de scie au tracé, que savoir ? Vrai ou faux ?
 + QRS habituellement fins ⇄ QRS habituellement larges
 + Une manœuvre vagale démasque les ondes ⇄ Une manœuvre vagale guérit la crise
+~ Pouls rapide et régulier, ondes en toit d’usine : vrai ou faux ?
 
 @ r61-ekg-m3-nor1
 = Interprétation d’un ECG normal : vrai ou faux ? ⇒ Vrai/Faux
@@ -24423,6 +24440,7 @@ x L’alcool est sans effet sur le foie surchargé ⇄ L’alcool aggrave l’at
 ~ Normes de l’ECG : vrai ou faux ?
 + Axe normal entre -30° et +90° ⇄ Axe normal entre +90° et +180°
 + QTc normal inférieur à 450 ms chez l’homme ⇄ QTc normal inférieur à 550 ms chez l’homme
+~ Intervalles, axe et fréquence d’un cœur sain : vrai ou faux ?
 
 @ r61-ekg-o3-flu1
 = Flutter atrial commun : vrai ou faux ? ⇒ Vrai/Faux
@@ -24430,6 +24448,7 @@ x L’alcool est sans effet sur le foie surchargé ⇄ L’alcool aggrave l’at
 ~ Flutter autour de la valve tricuspide : vrai ou faux ?
 + Le circuit est situé dans l’oreillette droite ⇄ Le circuit est situé dans le ventricule gauche
 + Il s’associe souvent à une FA ⇄ Il protège de la FA
+~ Circuit atrial droit qui tourne en boucle : vrai ou faux ?
 
 @ r61-ekg-o3-fv1
 = Fibrillation ventriculaire : aspect ECG et conduite immédiate, vrai ou faux ? ⇒ Vrai/Faux
@@ -24444,6 +24463,7 @@ x L’alcool est sans effet sur le foie surchargé ⇄ L’alcool aggrave l’at
 ~ Situations où le tracé s’impose : vrai ou faux ?
 x Un jeune opéré du poignet en a besoin d’office ⇄ Un jeune sain opéré du poignet peut s’en passer
 x Une syncope s’en passe ⇄ Une syncope impose un ECG
+~ Faut-il un tracé avant chaque opération ou chaque ordonnance ? Vrai ou faux ?
 
 @ r61-fer-x2-bil1
 = Surcharge en fer, bilan : vrai ou faux ? ⇒ Vrai/Faux
@@ -24458,6 +24478,7 @@ x L’IRM est sans intérêt ⇄ L’IRM mesure le fer du foie
 ~ Atteinte des cloisons du poumon : vrai ou faux ?
 + Des lignes de Kerley peuvent se voir ⇄ Un comblement systématisé se voit
 + Un œdème cardiaque peut le donner ⇄ Une atélectasie le donne
+~ Fibrose pulmonaire débutante sur le cliché : vrai ou faux ?
 
 @ r61-nfs-c-fro2
 = Hémogramme : vrai ou faux ? ⇒ Vrai/Faux
@@ -24465,6 +24486,7 @@ x L’IRM est sans intérêt ⇄ L’IRM mesure le fer du foie
 ~ Machine et microscope en hématologie : vrai ou faux ?
 x Le tube contient de l’héparine ⇄ Le tube contient de l’EDTA
 x L’automate reconnaît chaque blaste ⇄ L’œil du biologiste confirme les blastes
+~ Lame colorée ou comptage électronique : à quoi sert chacun ? Vrai ou faux ?
 
 @ r61-nfs-q3-ret1
 = Hémogramme : automate, frottis et réticulocytes, vrai ou faux ? ⇒ Vrai/Faux
@@ -24472,6 +24494,7 @@ x L’automate reconnaît chaque blaste ⇄ L’œil du biologiste confirme les 
 ~ Jeunes globules rouges et frottis : vrai ou faux ?
 x Les réticulocytes font partie de toute NFS ⇄ Les réticulocytes sont à demander à part
 x Une anémie arégénérative a des réticulocytes hauts ⇄ Une anémie arégénérative a des réticulocytes bas
+~ Compter les hématies jeunes : à quoi bon ? Vrai ou faux ?
 
 @ r61-eos-m3-hel1
 = Hyperéosinophilie au retour de voyage, quels parasites : vrai ou faux ? ⇒ Vrai/Faux
@@ -25673,30 +25696,35 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Où voir le mieux un flutter commun à l’ECG ?
 ~ Dents de scie du flutter : quelles dérivations regarder ?
 - V7, V8, V9 / V3R et V4R / V3 et V4
+~ Ondes F négatives : dans quelles dérivations les chercher ?
 
 @ r61-ekg-f3-flut1
 = Flutter atrial commun récidivant : traitement de référence ? ⇒ Ablation de l’isthme cavo-tricuspide
 ~ Flutter qui revient : quel geste le guérit ?
 ~ Flutter commun récurrent : que proposer ?
 - Isolement des veines pulmonaires seul / Ablation du faisceau de His / Vérapamil à la demande
+~ Troisième flutter typique en un an : quel traitement définitif ?
 
 @ r61-ekg-q3-axe1
 = ECG de l’adulte : seuil de déviation axiale droite du QRS ? ⇒ 110 degrés
 ~ À partir de combien de degrés l’axe du QRS est-il dévié à droite ?
 ~ Déviation axiale droite : quelle valeur limite ?
 - 30 degrés / 80 degrés / 0 degré
+~ Hypertrophie droite : au-delà de quel angle l’axe est-il pathologique ?
 
 @ r61-ekg-q3-flu2
 = Flutter atrial commun : siège du circuit de réentrée ? ⇒ Autour de l’anneau tricuspide
 ~ Où tourne le flutter commun ?
 ~ Macro-réentrée du flutter typique : autour de quelle structure ?
 - Autour de l’anneau mitral / Autour de l’auricule gauche / Dans la paroi du ventricule droit
+~ Flutter typique : quel trajet l’onde suit-elle dans l’oreillette droite ?
 
 @ r61-ekg-r3-syn1
 = Syncope : indication de l’ECG 12 dérivations ? ⇒ Systématique
 ~ Après une syncope : chez qui faire un ECG ?
 ~ Syncope d’allure banale à 20 ans : faut-il un ECG ?
 - Si traumatisme associé / Si antécédent familial seulement / Après avis cardiologique
+~ Malaise vagal typique d’une lycéenne : quelle place pour l’ECG ?
 
 @ r61-ekg-z2-fv1
 = FV choquée : que faire immédiatement après le choc ? ⇒ Reprendre le massage 2 minutes
@@ -25715,24 +25743,28 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Sphérocytes et anémie : à quelles maladies penser ?
 ~ Frottis : petites hématies rondes et denses. Quelles causes ?
 - Thalassémie mineure ou hémoglobinose C / Carence en fer ou inflammation / Cirrhose ou hypothyroïdie
+~ Petites hématies sans centre clair : quelles deux familles de causes ?
 
 @ r61-nfs-b3-tear1
 = Hématies en larme (dacryocytes) au frottis : contexte évocateur ? ⇒ Myélofibrose
 ~ Frottis avec hématies en poire : quelle maladie évoquer ?
 ~ Dacryocytes : à quoi penser ?
 - Sphérocytose héréditaire / Déficit en G6PD / Drépanocytose
+~ Grosse rate, érythromyélémie et hématies déformées en goutte : quelle maladie ?
 
 @ r61-nfs-g3-reti1
 = Anémie normocytaire avec réticulocytes à 250 G/L : orientation ? ⇒ Hémolyse ou hémorragie
 ~ Anémie et réticulocytes très élevés : quel mécanisme ?
 ~ Réticulocytes à 250 G/L : que signifie cette anémie ?
 - Insuffisance rénale / Envahissement de la moelle / Érythroblastopénie
+~ Hb à 8 g/dL, moelle qui produit beaucoup : quelles deux causes ?
 
 @ r61-nfs-s3-ret1
 = Anémie normocytaire, réticulocytes à 40 G/L : origine ? ⇒ Centrale (médullaire)
 ~ Réticulocytes bas et anémie normocytaire : d’où vient-elle ?
 ~ Moelle qui ne répond pas à une anémie : quelle origine ?
 - Hypersplénisme / Rupture de rate / Accident transfusionnel
+~ VGM à 90, Hb à 8, réticulocytes effondrés : quel est le siège du problème ?
 
 @ r61-eos-b3-lav1
 = Courbe de Lavier : évolution de l’éosinophilie dans une helminthose ? ⇒ Pic à l’invasion puis décroissance
@@ -25745,6 +25777,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Diabète et albuminurie : quelle tension viser ?
 ~ Rein diabétique : sous quelle pression artérielle rester ?
 - < 170/100 mmHg / < 145/95 mmHg / < 100/50 mmHg
+~ Diabétique au rein atteint : au-dessous de quels chiffres tensionnels ?
 
 @ r61-soue-still
 = Enfant fébrile, souffle systolique vibratoire 2/6 isolé : nature ? ⇒ Souffle fonctionnel
@@ -25757,12 +25790,14 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quelle position soulage une douleur de péricardite ?
 ~ Douleur du thorax mieux penché en avant : quel profil évoque la péricardite ?
 - Calmée par la position couchée / Calmée par l’alimentation / Reproduite à la palpation costale
+~ Frottement au stéthoscope : quel caractère de la douleur s’y associe ?
 
 @ edn-225-echo-depistage
 = Population ciblée par le dépistage échographique de l’anévrisme de l’aorte abdominale ? ⇒ Hommes de 65-75 ans fumeurs
 ~ Anévrisme de l’aorte : chez qui faire une échographie de dépistage ?
 ~ Quel profil justifie de dépister un AAA ?
 - Hommes de 40 à 50 ans non fumeurs / Femmes enceintes hypertendues / Sportifs de haut niveau
+~ À qui proposer une échographie unique de l’aorte abdominale ?
 
 @ r61-toux-iec
 = Toux sèche chronique sous IEC : conduite ? ⇒ Remplacer l’IEC par un ARA2
@@ -26393,51 +26428,61 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Médicaments imposant un ECG avant ou pendant le traitement ? ⇒ Méthadone ; Sotalol ; Hydroxychloroquine
 ~ Quels médicaments surveiller par ECG ?
 ~ Avant quel traitement faut-il un ECG ?
+~ Quels traitements allongent le QT au point d’exiger un tracé ?
 
 @ r61-ekg-indic
 = Situations imposant un ECG sans délai ? ⇒ Douleur thoracique ; Syncope ; Hyperkaliémie ; Intoxication aux antidépresseurs tricycliques
 ~ Quand faire un ECG immédiatement ?
 ~ Quels motifs de consultation imposent un ECG dans les minutes ?
+~ Tri aux urgences : chez qui brancher les électrodes sans attendre ?
 
 @ r61-ekg-l3-ind1
 = Indications d’un ECG sans délai ? ⇒ Douleur thoracique ; Hyperkaliémie significative ; Intoxication par un cardiotrope
 ~ ECG en urgence : pour quels symptômes ou anomalies ?
 ~ Devant quels tableaux brancher un ECG tout de suite ?
+~ Douze dérivations dans les dix minutes : pour quels motifs ?
 
 @ r61-ekg-o3-ind1
 = ECG indiqué sans délai : situations ? ⇒ Douleur thoracique ; Hyperkaliémie ; Syncope ; Intoxication aux tricycliques
 ~ Quelles situations ne permettent pas de différer l’ECG ?
 ~ Urgences : chez quels patients faire un ECG d’emblée ?
+~ Kaliémie, malaise, toxique, poitrine : quand le tracé ne peut-il attendre ?
 
 @ r61-opth-c3-int1
 = Syndrome interstitiel radiologique : aspects ? ⇒ Septas interlobulaires épaissis ; Rayon de miel ; Micronodules
 ~ Interstitium pulmonaire malade : que voit-on à la radio ?
 ~ Quelles images composent un syndrome interstitiel ?
+~ Lignes, réseau, petits nodules : quels signes d’une atteinte de l’interstitium ?
 
 @ r61-pnut-equilibre
 = Principes d’une alimentation équilibrée chez l’adulte ? ⇒ Alimentation variée ; Riche en fibres ; Huiles de colza et d’olive ; Limiter les produits ultra-transformés
 ~ Bien manger à l’âge adulte : quels principes ?
 ~ Alimentation équilibrée : quelles recommandations ?
+~ PNNS : quels conseils pour l’assiette d’un adulte en bonne santé ?
 
 @ r61-purp-e3-fv1
 = Purpura fébrile aux urgences : bilan de première intention ? ⇒ Hémocultures ; Bilan de coagulation ; Hémogramme
 ~ Fièvre et purpura : que prélever d’abord ?
 ~ Purpura fébrile : quels examens en urgence ?
+~ 40 °C et taches violacées, antibiotique injecté : quels prélèvements envoyer ?
 
 @ r61-dt-f3-neph1
 = Néphropathie diabétique albuminurique : traitements néphroprotecteurs ? ⇒ IEC ou ARA2 ; iSGLT2 ; Finérénone
 ~ Diabète et albuminurie : quels médicaments protègent le rein ?
 ~ Ralentir une néphropathie diabétique : par quels traitements ?
+~ Diabète de type 2, albuminurie à 400 mg/g : quelles classes pour freiner ?
 
 @ r61-pid-d3-med1
 = Médicaments pourvoyeurs de PID ? ⇒ Amiodarone ; Méthotrexate ; Nitrofurantoïne
 ~ Quels médicaments abîment l’interstitium pulmonaire ?
 ~ Pneumopathie interstitielle iatrogène : quels suspects ?
+~ Dyspnée et verre dépoli : quelles lignes de l’ordonnance suspecter ?
 
 @ r61-mtev-e3-spt1
 = Syndrome post-thrombotique : signes cliniques ? ⇒ Œdème de jambe ; Dermite ocre ; Ulcère veineux
 ~ Jambe après phlébite : quels signes tardifs ?
 ~ Syndrome post-thrombotique : que voit-on sur la jambe ?
+~ Deux ans après une thrombose fémorale : quels stigmates au mollet ?
 
 @ r61-dt-e3-pied1
 = Pied diabétique : facteurs de risque de plaie ? ⇒ Antécédent d’ulcération ; Orteils en griffe ; Artériopathie
@@ -27438,6 +27483,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Associer chaque claudication à son origine ⇒ Appariement
 ~ Douleur à la marche : d’où vient-elle dans chaque cas ?
 ~ Relie chaque claudication au niveau de la lésion.
+~ Fesse, mollet, ou soulagement penché en avant : quelle lésion ?
 
 @ edn-228-15-qc
 = Associe chaque complication de l’ulcère à son signe d’alerte. ⇒ Eczéma de contact : prurit et vésicules ; infection : dermohypodermite ; cancer : bourgeon exubérant
@@ -27453,71 +27499,85 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Associer chaque situation au mécanisme de thrombopénie. ⇒ Appariement
 ~ Plaquettes basses : quel mécanisme dans chaque situation ?
 ~ Relie chaque cause de thrombopénie à sa physiopathologie.
+~ Auto-anticorps, grosse rate ou moelle vide : pourquoi peu de plaquettes ?
 
 @ r61-ulj-f3-pans1
 = Phase de cicatrisation et pansement : appariez. ⇒ Appariement
 ~ Plaie chronique : quel pansement à chaque phase ?
 ~ Relie chaque état de la plaie au pansement utile.
+~ Plaie sèche, suintante ou bourgeonnante : que poser dessus ?
 
 @ r61-ulj-z2-pan1
 = Associer chaque phase de cicatrisation au pansement adapté. ⇒ Appariement
 ~ Quel pansement pour chaque type de plaie ?
 ~ Cicatrisation d’un ulcère : relie chaque stade à son pansement.
+~ Hydrogel, alginate, interface : pour quelle plaie ?
 
 @ edn-206-light
 = Associe chaque résultat de ponction pleurale à l’orientation. ⇒ Protides > 30 g/L : exsudat ; lymphocytes : tuberculose ou cancer ; pH < 7,2 : drainage
 ~ Liquide pleural : que signifie chaque résultat ?
 ~ Relie chaque analyse de pleurésie à son orientation.
+~ Protides, ADA, triglycérides, pH : que dit chaque résultat pleural ?
 
 @ edn-205-bronchectasies
 = Associe chaque tableau à la cause d’hémoptysie évoquée. ⇒ Fumeur de 60 ans : cancer ; migrant fébrile : tuberculose ; bronchorrhée : DDB ; postopératoire : embolie
 ~ Crachats de sang : quelle cause pour chaque patient ?
 ~ Relie chaque histoire d’hémoptysie à son origine.
+~ Fumeur amaigri, migrant fiévreux, bronchorrhée ancienne : pourquoi du sang ?
 
 @ r61-dt-o3-npro1
 = Associer chaque mesure néphroprotectrice à son intérêt ⇒ Appariement
 ~ Rein du diabétique : quel intérêt ou risque pour chaque mesure ?
 ~ Relie chaque moyen de protéger le rein à son repère.
+~ IEC, gliflozine, finérénone : que retenir de chacun pour le rein ?
 
 @ r61-ekg-normal
 = Associe chaque mesure à sa valeur normale chez l’adulte ⇒ PR 120-200 ms, QRS < 120 ms
 ~ ECG normal : quelle valeur pour chaque mesure ?
 ~ Relie chaque paramètre du tracé à sa norme.
+~ PR, QRS, axe, fréquence : jusqu’où est-ce normal ?
 
 @ r61-ekg-o3-nl1
 = Associer chaque paramètre de l’ECG à sa valeur normale ⇒ Appariement
 ~ Lire un ECG : quelle norme pour chaque intervalle ?
 ~ PR, QRS, QTc, axe : à chacun sa valeur normale.
+~ Tracé d’un adulte sain : quelle limite pour chaque mesure ?
 
 @ r61-hypog-x2-sig1
 = Associer chaque signe d’hypoglycémie à son mécanisme. ⇒ Appariement
 ~ Hypoglycémie : d’où vient chaque signe ?
 ~ Relie chaque symptôme d’hypoglycémie au système responsable.
+~ Cœur rapide, sueurs, trouble du comportement : quel mécanisme derrière ?
 
 @ r61-nfs-l3-fro1
 = Associer chaque anomalie du frottis à sa signification ⇒ Appariement
 ~ Frottis : que révèle chaque anomalie ?
 ~ Relie chaque cellule anormale du frottis à sa cause.
+~ Schizocytes, corps de Jolly, sphérocytes : quelle signification ?
 
 @ r61-nfs-o3-qual1
 = Frottis sanguin : relier chaque anomalie morphologique à ce qu’elle évoque ⇒ Appariement
 ~ Au microscope : quelle maladie derrière chaque cellule ?
 ~ Relie chaque image du frottis au diagnostic.
+~ Schizocytes, hématies en larme, neutrophiles pâles : que faut-il évoquer ?
 
 @ r61-nfs-qualitatif
 = Associe chaque anomalie morphologique du frottis à sa signification. ⇒ Schizocytes : MAT ; blastes : leucémie aiguë ; corps de Jolly : asplénie
 ~ Que signale chaque anomalie vue sur le frottis ?
 ~ Relie chaque forme cellulaire anormale à ce qu’elle évoque.
+~ Anomalie signalée par le biologiste sur la lame : que craindre ?
 
 @ r61-purp-bio-orientation
 = Associe chaque orientation au bilan de première intention. ⇒ Vasculaire : BU, créatinine ; PTI : sérologies ; MAT : schizocytes
 ~ Purpura : quel bilan selon l’orientation ?
 ~ Relie chaque type de purpura à ses examens.
+~ Vasculaire, thrombopénique ou fébrile : quels prélèvements ?
 
 @ r61-bioth-fond
 = Associez chaque traitement de fond à sa catégorie. ⇒ Baricitinib → synthétique ciblé
 ~ Rhumatismes inflammatoires : à quelle famille appartient chaque traitement ?
 ~ Relie chaque traitement de fond à sa classe.
+~ Méthotrexate, adalimumab, baricitinib : quelle classe pour chacun ?
 
 @ edn-204-asthme
 = Associe chaque cause de toux chronique à sa prise en charge. ⇒ IEC : arrêt ; asthme : corticoïde inhalé ; tabac : sevrage
@@ -28047,6 +28107,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Associe chaque complication tardive à sa présentation. ⇒ Syndrome post-thrombotique ; HTAP thromboembolique chronique
 ~ Des mois après une thrombose : que signifie chaque situation ?
 ~ Relie chaque séquelle ou examen tardif à son nom.
+~ Ulcère, dyspnée, dépistage : que signifie chaque situation après une thrombose ?
 
 @ r61-hta-urgence
 = Range chaque situation : urgence hypertensive ou HTA sévère sans atteinte aiguë ? ⇒ Urgence : HTA sévère + atteinte aiguë d’organe ; sinon simple poussée
@@ -28125,16 +28186,19 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Claudication artérielle ou neurogène ? ⇒ Neurogène : paresthésies, soulagée penché ou assis, pouls présents
 ~ Douleur à la marche : artères ou canal lombaire ?
 ~ Que suggère chaque trait : claudication artérielle ou neurogène ?
+~ Soulagé en s’arrêtant ou en se penchant : artère ou canal lombaire ?
 
 @ edn-240-03-v58
 = Signe neurogène ou neuroglucopénique ? ⇒ Neurogènes : tremblements, sueurs, palpitations, faim ; neuroglucopéniques : confusion, déficit
 ~ Hypoglycémie : signe neurogène ou neuroglucopénique ?
 ~ Glycémie basse : alerte neurogène ou souffrance du cerveau ?
+~ Sueurs, faim, confusion : adrénaline ou cerveau en manque de sucre ?
 
 @ r61-opth-interstitiel
 = Signe de syndrome alvéolaire ou interstitiel ? ⇒ Alvéolaire : confluence, bronchogramme ; interstitiel : réticulations, micronodules, Kerley
 ~ Radio du thorax : syndrome alvéolaire ou interstitiel ?
 ~ À quel syndrome radiologique appartient chaque signe ?
+~ Opacités floues ou rayon de miel : quel syndrome ?
 
 @ edn-238-02-v58
 = Classez chaque caractéristique : souffle fonctionnel ou organique ? ⇒ Fonctionnel : varie avec la position
@@ -28295,31 +28359,37 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Cicatrisation d’un ulcère : remettre les phases dans l’ordre ⇒ Ordre
 ~ Ulcère qui guérit : quelle phase vient d’abord, puis lesquelles ?
 ~ De la plaie sale à la peau refermée : ordonne la guérison.
+~ Une plaie de jambe guérit : quelles phases se suivent ?
 
 @ r61-ulj-n2-cic1
 = Cicatrisation d’un ulcère : remettez les phases dans l’ordre. ⇒ Ordre
 ~ Comment se referme un ulcère, phase après phase ?
 ~ Ordonne les phases de guérison d’un ulcère.
+~ Plaie variqueuse bien comprimée : comment se répare-t-elle, étape par étape ?
 
 @ r61-ulj-o3-cic1
 = Ulcère de jambe : ordre des étapes de cicatrisation de la plaie ⇒ Ordre
 ~ Plaie de jambe : par quelles étapes passe-t-elle avant de guérir ?
 ~ Ordonne la réparation d’un ulcère de jambe.
+~ Fibrine, bourgeons, peau neuve : dans quel ordre logique ?
 
 @ r61-ekg-lecture
 = Ordonne la lecture systématique d’un ECG ⇒ Rythme, fréquence, axe, P, PR, QRS, ST-T, QT
 ~ Lire un ECG : que regarder d’abord, puis ensuite ?
 ~ Ordonne les étapes de lecture d’un électrocardiogramme.
+~ Tracé en main : par où commencer, par où finir ?
 
 @ r61-dt-m3-nep2
 = Néphropathie diabétique : remettre l’évolution classique dans l’ordre ⇒ Ordre
 ~ Rein et diabète : comment évolue l’atteinte ?
 ~ Ordonne la progression de l’atteinte rénale du diabétique.
+~ Vingt ans de diabète mal équilibré : quelles étapes pour le rein ?
 
 @ r61-dt-o3-nep1
 = Néphropathie diabétique : remettre les stades dans l’ordre ⇒ Ordre
 ~ Du rein hyperfiltrant à l’IRC : quels stades chez le diabétique ?
 ~ Ordonne les stades du rein diabétique.
+~ De l’hyperfiltration à la dialyse : quel ordre chez un diabétique ?
 
 @ edn-210-exposition
 = Classez les étapes de la stratégie diagnostique devant une PID. ⇒ Interrogatoire, scanner, biologie, LBA, DMD
@@ -32550,6 +32620,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Que dire à un patient qui garde l’aiguille vissée plusieurs jours ?
 ~ Bosses du ventre, aiguille changée le dimanche : combien d’usages faut-il conseiller ?
 - Une dizaine / Quatre par jour / Un mois
+~ Aiguille de stylo à insuline : combien d’injections maximum ?
 
 @ r61-v71-225-05
 = Artérite avec crampe à 200 m : quel temps donner au traitement médical ? ⇒ 3 à 6 mois
@@ -33046,6 +33117,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Comment se laver la bouche quand les plaquettes sont effondrées ?
 ~ PTI sévère rentré chez lui, demande comment se laver les gencives : que conseiller ?
 - Bain de bouche alcoolisé / Brosse dure le soir / Cure-dents après repas
+~ Bulles hémorragiques sur les gencives, PTI : comment entretenir sa bouche ?
 
 @ r61-v71-215-19
 = Méningococcémie suspectée : quel équipement pour le soignant auprès du patient ? ⇒ Masque chirurgical
@@ -33058,12 +33130,14 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quelle activité de contact est dangereuse sous 20 G/L de plaquettes ?
 ~ PTI à 12 G/L, il demande la liste des sports : lequel attendra ?
 - Danse / Golf / Badminton
+~ Bleus et plaquettes très basses : quel sport collectif interdire en premier ?
 
 @ r61-v71-215-21
 = Première dose de ceftriaxone faite à domicile : quel numéro composer ? ⇒ SAMU (15)
 ~ Purpura fébrile chez un généraliste : qui organise le transport en réanimation ?
 ~ Antibiotique injecté chez un étudiant marbré : qui contacter à la seconde ?
 - ARS (veille sanitaire) / Pharmacien de garde / Médecin scolaire
+~ Purpura fulminans au cabinet, piqûre faite : qui appeler dans la foulée ?
 
 @ r61-v71-203-19
 = Crise d’asthme grave : que signifie une fréquence qui chute avec somnolence ? ⇒ Épuisement respiratoire
@@ -33323,6 +33397,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quelle valvulopathie efface le deuxième bruit chez le sujet âgé ?
 ~ 82 ans, malaise dans l’escalier, souffle râpeux, B2 inaudible : quelle valvulopathie ?
 - Insuffisance tricuspide / Rétrécissement pulmonaire / Insuffisance pulmonaire
+~ Souffle éjectionnel, angor et malaise d’effort : quelle valvulopathie ?
 
 @ r61-v71-233-05
 = Différentielle tensionnelle très large : quel signe chercher au bout des doigts ? ⇒ Pouls capillaire de Quincke
@@ -33395,6 +33470,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Par quelles teintes passe un doigt au cours d’un Raynaud complet ?
 ~ Ses doigts changent trois fois de teinte au rayon surgelés : lesquelles ?
 - Rouge, bleu, blanc / Bleu, rouge, blanc / Blanc, jaune, rouge
+~ Crise vasospastique des doigts : quelles teintes successives ?
 
 @ r61-v71-239-16
 = Qu’est-ce qui distingue l’acrorhigose de l’acrocyanose ? ⇒ Froideur sans changement de couleur
@@ -33443,18 +33519,21 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel médicament en prise unique soulage un croup modéré ?
 ~ 2 ans, voix rauque, stridor à l’effort, 38 °C : quel traitement donner ?
 - Théophylline / Antihistaminique / Sirop mucolytique
+~ Toux aboyante et tirage modéré à minuit : quel sirop ou comprimé donner ?
 
 @ r61-v71-203-28
 = Quelle urgence respiratoire une poussée hypertensive déclenche-t-elle ? ⇒ Œdème aigu pulmonaire
 ~ Assis au bord du lit, mousse rosée aux lèvres : quelle urgence ?
 ~ HTA mal suivie, 3 heures du matin, il étouffe, crépitants aux bases : quel diagnostic ?
 - Pleurésie purulente / Laryngospasme / Hémorragie intra-alvéolaire
+~ Crépitants jusqu’aux sommets et PA à 220/120 : quelle urgence ?
 
 @ r61-v71-203-29
 = Obstacle au-dessus du thorax : quel temps respiratoire devient bruyant et long ? ⇒ Inspiration
 ~ Quel temps respiratoire le tirage sus-sternal accompagne-t-il ?
 ~ Corps étranger du larynx, stridor audible à distance : quel temps est freiné ?
 - Apnée / Toux / Fin de phrase
+~ Stridor : à quel moment du cycle respiratoire l’entend-on ?
 
 @ r61-v71-203-30
 = Quel étage l’obstacle occupe-t-il quand la gêne est inspiratoire et expiratoire ? ⇒ Trachée
@@ -33503,6 +33582,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel événement accélère le déclin du VEMS d’un fumeur ?
 ~ VEMS à 45 %, toux majorée depuis mardi, sifflements : quel diagnostic ?
 - Pneumothorax / Asthme d’effort / Œdème de Quincke
+~ Fumeur à VEMS bas, dyspnée majorée depuis trois jours : quel diagnostic ?
 
 @ r61-v71-209-34
 = PaCO2 à 80 mmHg et confusion : quelle complication neurologique ? ⇒ Encéphalopathie hypercapnique
@@ -33557,6 +33637,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quelle tension vise-t-on chez un diabétique avec albuminurie ?
 ~ DT2 sous ramipril, 142/86, 58 ans : quel objectif ?
 - < 160/100 mmHg / < 100/50 mmHg / < 155/85 mmHg
+~ Diabétique de 55 ans sans fragilité : sous quels chiffres ramener sa tension ?
 
 @ r61-v71-247-25
 = Stéatohépatite du diabétique : quelle tumeur primitive craindre ? ⇒ Carcinome hépatocellulaire
@@ -33635,6 +33716,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel geste précède l’inspection de la peau d’un nourrisson fébrile ?
 ~ 2 ans, 40 °C, gris, body fermé : que faire avant tout examen ?
 - Écouvillon de gorge / Mesure du périmètre crânien / Test du garrot
+~ 39,5 °C, pyjama fermé, enfant grognon : quel premier geste pour voir sa peau ?
 
 @ r61-v71-215-34
 = Plaquettes à 5 G/L : quel examen non sanguin cherche une hémorragie rétinienne ? ⇒ Fond d’œil
@@ -33653,6 +33735,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel signe abdominal plaide contre un PTI ?
 ~ Plaquettes à 45 G/L, masse du flanc gauche mobile à la respiration : quel signe ?
 - Hépatalgie / Fécalome / Hernie
+~ Purpura et hypertension portale : quelle masse palper à gauche ?
 
 @ r61-v71-215-37
 = Quel aspect d’une lésion fait parler de purpura fulminans ? ⇒ Nécrotique ou ecchymotique ≥ 3 mm
@@ -33665,6 +33748,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Classe III : à quelle classification du cardiologue appartient-elle ?
 ~ FEVG à 30 %, s’arrête au premier étage, « stade III » : quelle classification ?
 - Killip / Leriche / Forrest
+~ Quatre stades d’essoufflement en cardiologie : comment s’appelle l’échelle ?
 
 @ r61-v71-203-32
 = « Je m’arrête après 100 m sur terrain plat » : quelle échelle cote 3 ? ⇒ mMRC
@@ -33701,12 +33785,14 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Adulte au repos : quelle fréquence respiratoire attendre ?
 ~ Infirmier d’accueil, patient calme et stable : quelle fréquence respiratoire attendue ?
 - 30 à 40/min / 2 à 6/min / 22 à 30/min
+~ Combien de respirations par minute chez un adulte détendu ?
 
 @ r61-v71-203-38
 = Quel symptôme se compte en nombre d’oreillers ? ⇒ Orthopnée
 ~ Dormir dans un fauteuil pour respirer : quel symptôme ?
 ~ Il dort assis depuis dix jours, jambes gonflées : quel symptôme ?
 - Apnée / Trépopnée gauche / Toux psychogène
+~ Impossible de rester à plat, il étouffe : quel mot médical ?
 
 @ r61-v71-203-39
 = Quel symptôme le foramen ovale perméable ou un shunt des bases provoque-t-il ? ⇒ Gêne majorée debout
@@ -33719,12 +33805,14 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Premier facteur modifiable de l’infarctus précoce : lequel ?
 ~ 38 ans, sportif, infarctus antérieur, cannabis occasionnel : quel facteur chercher en premier ?
 - Sédentarité / Ménopause / Hypertriglycéridémie isolée
+~ Infarctus à 40 ans : quelle habitude est en cause huit fois sur dix ?
 
 @ r61-v71-222-12
 = Risque cardiovasculaire féminin : quel seuil d’âge retient-on ? ⇒ 60 ans
 ~ Femme : à quel âge s’ajoute un facteur non modifiable ?
 ~ Femme ménopausée à 52 ans, sans autre facteur : à quel âge l’âge comptera-t-il ?
 - 55 ans / 45 ans / 80 ans
+~ Chez une femme, à partir de quand l’âge devient-il un facteur cardiovasculaire ?
 
 @ r61-v71-222-13
 = Sevrage tabagique : combien d’années avant de ne plus compter ce facteur ? ⇒ 3 ans
@@ -33737,6 +33825,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Infarctus du frère : avant quel âge est-il retenu ?
 ~ Son père a eu un infarctus à 52 ans : quelle limite d’âge appliquer ?
 - 35 ans / 70 ans / 40 ans
+~ Mort subite d’un père : avant quel âge parle-t-on d’hérédité coronaire ?
 
 @ r61-v71-222-15
 = INTERHEART : combien de facteurs modifiables ont été retenus ? ⇒ 9
@@ -33755,12 +33844,14 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel terme désigne une HTA sévère avec atteinte aiguë d’organe ?
 ~ 230/135, OAP, SpO2 à 84 % : quel terme employer ?
 - HTA labile / HTA secondaire / HTA réfractaire
+~ Encéphalopathie et 230 de systolique : comment appelle-t-on cette situation ?
 
 @ r61-v71-222-16
 = Risque cardiovasculaire masculin : à partir de quel anniversaire l’âge compte-t-il ? ⇒ 50 ans
 ~ À quel âge un homme gagne-t-il un facteur de risque non modifiable ?
 ~ Homme non fumeur, tension normale : à quel âge un facteur s’ajoute-t-il ?
 - 35 ans / 75 ans / 45 ans
+~ Chez un homme, à partir de quand l’âge devient-il un facteur cardiovasculaire ?
 
 @ r61-v71-222-17
 = Accident cérébral d’un frère : fait-il partie des hérédités à risque ? ⇒ Oui, avant 45 ans

@@ -1908,6 +1908,7 @@ x Le diabète protège du III ⇄ Le diabète peut léser le III en épargnant l
 = Range chaque signe : syndrome vestibulaire périphérique ou central ? ⇒ Périphérique : harmonieux, nystagmus unidirectionnel inhibé par la fixation ; central : dysharmonieux, nystagmus vertical
 ~ Vertige : oreille ou cerveau ?
 ~ Trie les signes vestibulaires : périphériques ou centraux.
+~ Nystagmus horizontal ou vertical, fixation : oreille interne ou tronc cérébral ?
 
 @ r61-vert-sv-exam
 = Signes d’examen d’un syndrome vestibulaire périphérique droit ? ⇒ Nystagmus battant vers la gauche ; Déviation des index vers la droite ; Romberg latéralisé à droite
@@ -2723,6 +2724,7 @@ x La maladie débute surtout après 70 ans ⇄ La maladie débute surtout entre 
 ~ Que gagne-t-on à perfuser des corticoïdes dans une NORB ?
 ~ Méthylprednisolone dans la névrite optique : quel bénéfice ?
 - Prévention certaine de la SEP / Disparition des lésions IRM
+~ Vision floue et œil douloureux : qu’apporte un gramme de corticoïdes ?
 
 @ r61-v70-104-01
 = SEP : premier symptôme sensitif habituel ? ⇒ Paresthésies ascendantes
@@ -3193,6 +3195,7 @@ x L’arrêt du traitement est libre après 1 mois sans crise ⇄ L’arrêt se 
 = Pourquoi l’état de mal épileptique est-il une urgence vitale ? ⇒ Hypoxie ; Rhabdomyolyse ; Lésions neuronales ; Résistance croissante aux benzodiazépines
 ~ Pourquoi faut-il stopper vite un état de mal ?
 ~ Convulser longtemps : quels dégâts ?
+~ Crises subintrantes depuis vingt minutes : quelles conséquences si l’on tarde ?
 
 @ r61-epi-etio-classe
 = Associe chaque épilepsie à sa catégorie étiologique ⇒ Épilepsie-absences : génétique
@@ -3298,6 +3301,7 @@ x L’un des parents est en général épileptique ⇄ Les parents sont souvent 
 = État de mal tonico-clonique : complications générales ? ⇒ Hypoxie ; Acidose lactique ; Hyperthermie
 ~ Convulsions qui durent : que risque l’organisme ?
 ~ État de mal : quelles perturbations générales ?
+~ Secousses généralisées depuis trente minutes : quel retentissement sur l’organisme ?
 
 @ r61-epi-t3-mig1
 = Troubles sensitifs s’étendant lentement sur plusieurs minutes puis céphalée : diagnostic ? ⇒ Migraine avec aura
@@ -3649,6 +3653,7 @@ x Un traitement de fond est commencé ⇄ Aucun traitement de fond n’est comme
 ~ Quelle est la durée d’une absence épileptique ?
 ~ Enfant qui « décroche » en classe : combien de temps par épisode ?
 - 1 à 2 minutes / 5 minutes / 1 heure
+~ Regard vide puis reprise de la phrase : quelle durée typique ?
 
 @ r61-v70-105-25
 = Après une crise tonicoclonique : quelle respiration ? ⇒ Stertoreuse
@@ -4634,6 +4639,7 @@ x Une atrophie prouve la maladie ⇄ Une atrophie peut avoir d’autres causes
 = Range chaque caractéristique : confusion ou démence ? ⇒ Confusion : brutale, fluctuante, troubles de vigilance ; démence : progressive, chronique, vigilance normale
 ~ Confusion ou démence : à laquelle appartient ce trait ?
 ~ Trie ces signes : trouble aigu ou chronique de la cognition ?
+~ Installation en deux jours ou en deux ans : quel trouble cognitif ?
 
 @ r61-conf-hsd
 = Sujet âgé sous anticoagulant, troubles cognitifs subaigus et céphalées après une chute ? ⇒ Hématome sous-dural
@@ -7566,6 +7572,7 @@ x L’automédication ne compte pas ⇄ L’automédication est recherchée
 = Prurit diffus sans lésion spécifique : causes ? ⇒ Cholestase ; Insuffisance rénale chronique ; Maladie de Vaquez
 ~ Ça gratte partout sans bouton : quelles maladies chercher ?
 ~ Prurit sine materia : quelles causes générales ?
+~ Lésions de grattage isolées, sommeil perdu : quelles causes internes ?
 
 @ r61-prur-m-def1
 = Prurit au contact de l’eau : évoquer ? ⇒ Polyglobulie de Vaquez
@@ -7691,6 +7698,7 @@ x L’automédication ne compte pas ⇄ L’automédication est recherchée
 = Associe chaque diagnostic différentiel à son élément distinctif. ⇒ Dermite séborrhéique : squames grasses du visage ; pityriasis rosé : médaillon initial ; dermatophytie : bordure active
 ~ Pas un psoriasis : quel détail pour quelle maladie ?
 ~ Relie chaque maladie au détail qui la sépare du psoriasis.
+~ Psoriasis ou lésion voisine : quel détail tranche ?
 
 @ r61-psor-e-cc1
 = Plaques squameuses épaisses du cuir chevelu dépassant la lisière frontale : diagnostic ? ⇒ Psoriasis
@@ -8150,6 +8158,7 @@ x La maladie est contagieuse ⇄ La maladie n’est pas contagieuse
 = Alitement : complications précoces ? ⇒ Escarre en quelques heures ; Hypotension orthostatique ; Embolie pulmonaire
 ~ Couché depuis peu : que risque déjà le patient ?
 ~ Rester au lit : quelles complications en premier ?
+~ Patient grabataire depuis hier : quels accidents peuvent déjà survenir ?
 
 @ r61-imob-l3-dsp1
 = Syndrome de désadaptation psychomotrice : signes ? ⇒ Rétropulsion ; Perte des réactions posturales ; Flexion des genoux à la marche
@@ -8167,6 +8176,7 @@ x La maladie est contagieuse ⇄ La maladie n’est pas contagieuse
 = Alitement : complications des premiers jours ? ⇒ Hypotension orthostatique ; Thrombose veineuse ; Escarre ; Pneumopathie d’inhalation
 ~ Alité depuis {2-4} jours : que craindre ?
 ~ Premiers jours au lit : quels dangers ?
+~ Fracture du bassin, repos forcé : quels risques dès la première semaine ?
 
 @ r61-imob-o3-dpm1
 = Syndrome de désadaptation psychomotrice : signes à dépister ? ⇒ Rétropulsion ; Akinésie axiale ; Absence de déroulement du pas ; Peur de tomber
@@ -8197,6 +8207,7 @@ x La maladie est contagieuse ⇄ La maladie n’est pas contagieuse
 = Complications précoces de l’alitement ? ⇒ Hypotension orthostatique ; Perte musculaire ; Encombrement bronchique ; Thrombose veineuse
 ~ Que provoque l’alitement dès le début ?
 ~ Lit strict depuis {3-5} jours : quels effets sur le corps ?
+~ Trois jours sans se lever à 82 ans : quelles conséquences immédiates ?
 
 @ r61-imob-s2-esc1
 = Associer chaque facteur de risque d’escarre à sa catégorie. ⇒ Appariement
@@ -8510,6 +8521,7 @@ x Il faut masser les rougeurs ⇄ Masser une rougeur aggrave la peau
 = Ménopause : conseils hygiéno-diététiques ? ⇒ Activité physique ; Limitation de l’alcool ; Contrôle du poids ; Apports calciques suffisants
 ~ Ménopause : quels conseils de vie donner ?
 ~ Os, cœur, poids à la ménopause : que recommander ?
+~ Femme de 52 ans sans règles : quelles habitudes de vie encourager ?
 
 @ r61-meno-t-thm1
 = Avant un traitement hormonal de la ménopause : vrai ou faux ? ⇒ Évaluer
@@ -9872,6 +9884,7 @@ x Le calcium seul remplace le traitement de fond ⇄ Calcium et vitamine D ne so
 = Affection du sujet âgé et présentation : appariez. ⇒ Appariement
 ~ Vieux patient : quelle maladie se cache sous quel tableau ?
 ~ Relie chaque maladie à sa forme trompeuse du sujet âgé.
+~ Confus, sans fièvre ni contracture à 88 ans : quelle maladie derrière ?
 
 @ r61-pag-c3-hosp1
 = Hospitalisation du sujet âgé : mesures spécifiques ? ⇒ Anticipation de la sortie ; Révision de l’ordonnance ; Prévention de la confusion
@@ -12516,6 +12529,7 @@ x Les antalgiques lui sont interdits ⇄ Les antalgiques lui sont permis
 = Situation palliative et ressource : appariez. ⇒ Appariement
 ~ Fin de vie : quelle aide pour quelle situation ?
 ~ Relie chaque besoin palliatif à la bonne équipe.
+~ Mourir à domicile, symptômes complexes, conseil au service : qui appeler ?
 
 @ r61-pall-d-ago1
 = Signes de la phase agonique ? ⇒ Pouls filant ; Marbrures ; Râles agoniques
@@ -12550,6 +12564,7 @@ x Les antalgiques lui sont interdits ⇄ Les antalgiques lui sont permis
 = Structure de soins palliatifs et mission : appariez. ⇒ Appariement
 ~ EMSP, LISP, USP, HAD : que fait chacun ?
 ~ Soins palliatifs : relie la structure à son rôle.
+~ Dix lits dédiés, conseil itinérant, soins à domicile : quelle structure palliative ?
 
 @ r61-pall-i3-ago1
 = Phase agonique : signes et accompagnement ? ⇒ Respiration de Cheyne-Stokes ; Limitation des aspirations ; Présence des proches
@@ -13645,6 +13660,7 @@ x Le vaccin ROR provoque l’autisme ⇄ Le vaccin ROR ne provoque pas l’autis
 ~ Vaccin à avaler, recommandé avant 6 mois à tous : lequel ?
 ~ Gastro-entérite grave du nourrisson : quel vaccin buvable la prévient ?
 - Pneumocoque / Rougeole
+~ Quelques gouttes dans la bouche à 2 et 3 mois : contre quel virus ?
 
 @ r61-vacc-populations
 = Associe chaque vaccination à la population concernée. ⇒ Population générale, à risque, particulièrement exposée
@@ -15147,6 +15163,7 @@ x L’œil est à l’abri ⇄ L’œil peut être menacé
 = Range chaque signe : plutôt viral ou plutôt streptococcique ? ⇒ Viral : toux, rhinite ; streptocoque : sans toux, adénopathies sensibles
 ~ Angine : virus ou streptocoque ?
 ~ Trie les signes d’une angine.
+~ Toux et nez qui coule, ou ganglions du cou : quelle angine ?
 
 @ r61-ang-d-def1
 = Angine : symptôme principal ? ⇒ Odynophagie fébrile
@@ -15278,6 +15295,7 @@ x Elle touche surtout l’enfant de 3 ans ⇄ Elle touche surtout l’adolescent
 ~ Gorge rouge : que sais-tu ?
 ~ Angine rouge : virus ou bactérie ? Vrai ou faux ?
 + Une toux plaide pour un virus ⇄ Une toux plaide pour un streptocoque
+~ Amygdales rouges sans enduit : vrai ou faux ?
 
 @ r61-ang-o-ebv1
 = Mononucléose infectieuse : complications ? ⇒ Obstruction des voies aériennes ; Anémie hémolytique ; Rupture splénique ; Thrombopénie
@@ -16651,6 +16669,7 @@ x Un corticoïde oral à vie est la base ⇄ Un dermocorticoïde très fort est 
 = Indications d’une ostéodensitométrie ? ⇒ Fracture du poignet après une chute ; Corticothérapie prolongée ; Ménopause avant 40 ans
 ~ À qui prescrire une mesure de densité osseuse ?
 ~ DXA : quels patients en bénéficient ?
+~ Femme de 60 ans : quels antécédents justifient de mesurer son os ?
 
 @ r61-dbai-diag
 = Quels examens confirment une dermatose bulleuse auto-immune ? ⇒ Histologie d’une bulle récente ; Immunofluorescence directe sur peau périlésionnelle ; ELISA anti-BP180 ; Immunofluorescence indirecte sur sérum
@@ -16865,6 +16884,7 @@ x La lévodopa est arrêtée d’un coup ⇄ La lévodopa est conservée à dose
 ~ Présentations atypiques en gériatrie : vrai ou faux ?
 + Un infarctus peut se passer de douleur ⇄ Un infarctus s’accompagne d’une douleur typique
 + Une chute peut révéler une infection ⇄ Une chute est attribuée à l’âge
+~ Infection ou urgence abdominale sans les signes du livre : vrai ou faux ?
 
 @ r61-dfac-s2-ros1
 = Rosacée : vrai ou faux ? ⇒ Vrai/Faux
@@ -17073,6 +17093,7 @@ x La fatigue d’un soir suffit ⇄ La difficulté doit être persistante
 ~ Examen d’imagerie selon la démarche : vrai ou faux ?
 + Un syndrome cérébelleux récent impose une image cérébrale ⇄ Un steppage impose une image cérébrale
 + Une douleur de hanche se radiographie ⇄ Une douleur de hanche s’explore par IRM cérébrale
+~ Scanner, IRM ou rien devant une marche anormale : vrai ou faux ?
 
 @ r61-dlr-h3-age1
 = Évaluation de la douleur du sujet âgé : vrai ou faux ? ⇒ Vrai/Faux
@@ -17088,6 +17109,7 @@ x La fatigue d’un soir suffit ⇄ La difficulté doit être persistante
 ~ Avoir mal par dérèglement du contrôle central : vrai ou faux ?
 + La sensibilisation centrale est en cause ⇄ Une inflammation locale est en cause
 + Les opioïdes forts sont déconseillés ⇄ Les opioïdes forts sont conseillés
+~ Souffrir partout avec des examens normaux : vrai ou faux ?
 
 @ r61-dlr-n3-neu1
 = Douleur neuropathique : diagnostic, vrai ou faux ? ⇒ Vrai/Faux
@@ -17103,6 +17125,7 @@ x La fatigue d’un soir suffit ⇄ La difficulté doit être persistante
 ~ Maladie du cartilage et de l’os voisin : vrai ou faux ?
 x La main est épargnée ⇄ La main est souvent touchée
 x La radiographie reflète bien la douleur ⇄ La douleur est mal corrélée à la radiographie
+~ Genou de 65 ans qui craque et souffre : l’arthrose, vrai ou faux ?
 
 @ r61-dfac-u2-def1
 = Acné : vrai ou faux ? ⇒ Vrai/Faux
@@ -17110,6 +17133,7 @@ x La radiographie reflète bien la douleur ⇄ La douleur est mal corrélée à 
 ~ Follicule pilosébacé bouché : vrai ou faux ?
 x Le chocolat en est la cause principale ⇄ Les androgènes stimulent la glande sébacée
 x La lésion élémentaire est la bulle ⇄ Le comédon en est la lésion élémentaire
+~ Comédons, sébum et adolescence : vrai ou faux ?
 
 @ r61-vert-i3-sym1
 = Traitement symptomatique d’un vertige aigu : vrai ou faux ? ⇒ Vrai/Faux
@@ -17117,6 +17141,7 @@ x La lésion élémentaire est la bulle ⇄ Le comédon en est la lésion élém
 ~ Médicaments du grand vertige : vrai ou faux ?
 + L’acétylleucine est souvent prescrite ⇄ La bétahistine se donne en urgence IV
 + Un antiémétique est utile ⇄ Un antibiotique est utile
+~ Tanganil et antiémétiques : combien de temps, à quel prix ? Vrai ou faux ?
 
 @ r61-vert-n3-sym1
 = Traitement symptomatique de la crise vertigineuse : vrai ou faux ? ⇒ Vrai/Faux
@@ -17124,6 +17149,7 @@ x La lésion élémentaire est la bulle ⇄ Le comédon en est la lésion élém
 ~ Vertige aigu, traitement des symptômes : vrai ou faux ?
 + Le lever précoce est encouragé ⇄ L’obscurité pendant 15 jours est conseillée
 + Une hydratation IV se discute si vomissements ⇄ Un diurétique se discute si vomissements
+~ La pièce tourne et il vomit, soulager sans nuire : vrai ou faux ?
 
 @ r61-vert-r2-epl1
 = Vertige positionnel paroxystique bénin : vrai ou faux ? ⇒ Vrai/Faux
@@ -17131,6 +17157,7 @@ x La lésion élémentaire est la bulle ⇄ Le comédon en est la lésion élém
 ~ Cristaux de l’oreille interne déplacés : vrai ou faux ?
 x L’IRM précède le traitement ⇄ Le diagnostic est clinique
 x La crise dure plusieurs heures ⇄ La crise dure moins d’une minute
+~ Soigner un VPPB au cabinet : vrai ou faux ?
 
 @ r61-dfac-l3-ds1
 = Squames grasses du visage et terrain évocateur : vrai ou faux ? ⇒ Vrai/Faux
@@ -17138,6 +17165,7 @@ x La crise dure plusieurs heures ⇄ La crise dure moins d’une minute
 ~ Dermatite séborrhéique, terrain et soins : vrai ou faux ?
 + Le stress l’aggrave ⇄ Le soleil l’aggrave en règle
 + Un antifongique local est efficace ⇄ Un antibiotique local est efficace
+~ Parkinsonien aux sourcils rouges et squameux : vrai ou faux ?
 
 @ r61-somm-x2-ttt1
 = Insomnie chronique : vrai ou faux ? ⇒ Vrai/Faux
@@ -18431,36 +18459,42 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Gouttelettes d’un malade qui tousse : jusqu’où vont-elles ?
 ~ Quelle distance franchissent les gouttelettes respiratoires ?
 - Environ 5 à 8 mètres / Moins de 10 centimètres / Environ 25 mètres
+~ Grippe : à quelle distance du malade risque-t-on les gouttelettes ?
 
 @ r61-vert-b3-dh1
 = VPPB du canal postérieur : nystagmus à la manœuvre de Dix-Hallpike ? ⇒ Géotropique rotatoire
 ~ Vertige en se couchant : quel nystagmus déclenche Dix-Hallpike ?
 ~ Canal postérieur en cause : comment bat l’œil lors de la manœuvre ?
 - Vertical supérieur isolé / Multidirectionnel / Absent malgré le vertige
+~ Tête basculée à droite, vertige de dix secondes : comment battent les yeux ?
 
 @ r61-vert-d3-sed1
 = Grand vertige : pourquoi limiter les sédatifs vestibulaires ? ⇒ Ils retardent la compensation centrale
 ~ Pourquoi arrêter vite l’acétylleucine et les sédatifs après un vertige ?
 ~ Sédatifs trop longs après une névrite vestibulaire : quel inconvénient ?
 - Ils déplacent les otolithes / Ils font monter la tension / Ils endommagent la cochlée
+~ Névrite vestibulaire au quatrième jour : pourquoi cesser les antivertigineux ?
 
 @ r61-vert-o3-dur1
 = Crise vertigineuse : durée recommandée des médicaments symptomatiques ? ⇒ Quelques jours au plus
 ~ Médicaments du vertige aigu : combien de temps les donner ?
 ~ Névrite vestibulaire : quand arrêter les antivertigineux ?
 - Trois semaines au moins / Six mois / Jusqu’à la fin de la rééducation
+~ Antiémétique et antivertigineux : sur combien de temps rédiger l’ordonnance ?
 
 @ r61-vert-p3-epl1
 = Manœuvre libératoire d’Epley dans un VPPB : comment agit-elle ? ⇒ Elle ramène les débris otolithiques du canal vers l’utricule
 ~ À quoi sert la manœuvre d’Epley ?
 ~ VPPB : que devient l’otolithe pendant la manœuvre d’Epley ?
 - Elle dissout les débris otolithiques par agitation / Elle abaisse la pression de l’endolymphe / Elle détend les muscles du cou
+~ Rotation de la tête en quatre temps contre un VPPB : quel effet recherché ?
 
 @ r61-vert-q3-ace1
 = Crise vertigineuse : molécule antivertigineuse classique ? ⇒ Acétylleucine
 ~ Quel médicament donne-t-on pour calmer une crise de vertige ?
 ~ Vertige aigu : quel antivertigineux courant ?
 - Amlodipine / Lévétiracétam / Pyridostigmine
+~ Quel produit injecte-t-on aux urgences contre un grand vertige ?
 
 @ r61-dfac-a3-tt1
 = Dermatite séborrhéique du visage : traitement de première intention ? ⇒ Kétoconazole local
@@ -18474,6 +18508,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Bébé avec squames grasses et jaunes sur la tête : de quoi s’agit-il ?
 ~ Croûtes épaisses du crâne d’un nourrisson en forme : quel nom ?
 - Pédiculose / Cutis aplasia / Histiocytose
+~ Dermite séborrhéique du nourrisson : quel nom populaire porte-t-elle ?
 
 @ edn-109-06-v58
 = Astasie-abasie : définition ? ⇒ Station et marche impossibles sans déficit
@@ -19202,16 +19237,19 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Traitements recommandés d’une gonarthrose symptomatique ? ⇒ Activité physique adaptée ; Perte de poids ; Infiltration de corticoïde lors d’une poussée
 ~ Arthrose du genou : que proposer ?
 ~ Gonarthrose douloureuse : quels traitements sont conseillés ?
+~ Genou usé à 68 ans : quelles mesures ont une efficacité reconnue ?
 
 @ r61-vert-g3-vppb1
 = VPPB : caractéristiques des vertiges ? ⇒ Durée inférieure à 1 minute ; Déclenchés par la position ; Sans signe auditif
 ~ Vertige positionnel bénin : comment sont les crises ?
 ~ VPPB : que décrit le patient ?
+~ Otolithe égaré dans un canal : comment se manifestent les crises ?
 
 @ r61-smit-prevention
 = Mesures de prévention des maladies infectieuses transmissibles interhumaines ? ⇒ Hygiène des mains ; Vaccination ; Prophylaxie des sujets contacts ; Précautions complémentaires
 ~ Empêcher une infection de passer d’homme à homme : comment ?
 ~ Maladie contagieuse : quels moyens de prévention ?
+~ Rompre la chaîne de transmission d’un microbe : par quelles mesures ?
 
 @ edn-129-05-v58
 = Facteurs de risque d’arthrose ? ⇒ Obésité ; Ménisectomie ancienne ; Dysplasie de hanche
@@ -20619,6 +20657,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Autonomie et dépendance : vrai ou faux ? ⇒ On peut être dépendant mais autonome
 ~ Être autonome, être indépendant : vrai ou faux ?
 ~ Autonomie ou dépendance : quelle différence ? Vrai ou faux ?
+~ Autonomie, indépendance, dépendance : des mots à ne pas mélanger ? Vrai ou faux ?
 
 @ r61-alg-meopa-usage
 = Protoxyde d’azote : vrai ou faux ? ⇒ Action rapide et réversible, soins courts, mésusage neurologique
@@ -20911,16 +20950,19 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Associez chaque tableau à l’examen d’imagerie indiqué. ⇒ Paraparésie spastique → IRM médullaire
 ~ Trouble de la marche : quel examen pour chaque tableau ?
 ~ Relie chaque marche anormale à l’imagerie utile.
+~ Paraparésie, claudication, boiterie : quelle image demander ?
 
 @ r61-dlr-g3-ev1
 = Échelle de la douleur et caractéristique : appariez. ⇒ Appariement
 ~ Mesurer la douleur : à quoi sert chaque échelle ?
 ~ Relie chaque outil de la douleur à son patient ou à son format.
+~ EVA, Algoplus, EVENDOL : pour qui, sous quelle forme ?
 
 @ r61-dlr-m3-int1
 = Associer chaque échelle de douleur à sa caractéristique ⇒ Appariement
 ~ Échelles de la douleur : comment fonctionne chacune ?
 ~ Relie chaque échelle à sa façon de coter la douleur.
+~ Chiffre, réglette ou mots : comment cote chaque échelle de douleur ?
 
 @ r61-dlr-p3-rub1
 = Douleur : relier chaque donnée recueillie à la rubrique de l’interrogatoire ⇒ Appariement
@@ -21731,11 +21773,13 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Associer chaque élément du VPPB à sa description ⇒ Appariement
 ~ VPPB : à quoi correspond chaque élément ?
 ~ Vertige positionnel bénin : relie chaque terme à sa signification.
+~ Dix-Hallpike, Epley, otolithes : que désigne chaque mot ?
 
 @ r61-incu-e3-dys1
 = Terrain et cause de dysurie : appariez. ⇒ Appariement
 ~ Dysurie : quelle cause pour chaque patient ?
 ~ Relie chaque terrain à l’obstacle ou au trouble vésical.
+~ Urétrite ancienne, bandelette, diabète : pourquoi la vessie se vide-t-elle mal ?
 
 @ r61-pk-iatro-cat
 = Range chaque médicament : utilisable ou à éviter chez un parkinsonien ? ⇒ Utilisables : dompéridone, clozapine ; à éviter : métoclopramide, halopéridol
@@ -21757,6 +21801,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Classez chaque lésion : rétentionnelle ou inflammatoire ? ⇒ Comédon ouvert → rétentionnelle
 ~ Acné : lésion rétentionnelle ou inflammatoire ?
 ~ Boutons d’acné : trie-les en rétentionnels ou inflammatoires.
+~ Point noir, papule, nodule : quelle catégorie de lésion ?
 
 @ r61-deui-normal
 = Caractéristique d’un deuil normal ou d’un deuil compliqué ? ⇒ Culpabilité centrée sur le défunt : normal
@@ -21819,6 +21864,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Cause de dysurie plutôt masculine ou féminine ? ⇒ Cystocèle : féminine
 ~ Il ou elle urine mal : cause plutôt masculine ou féminine ?
 ~ Trie ces causes de dysurie : chez l’homme ou chez la femme.
+~ Prostate, prolapsus, col vésical : dysurie de l’homme ou de la femme ?
 
 @ r61-somm-sas-ttt
 = SAHOS : PPC ou orthèse d’avancée mandibulaire en première intention ? ⇒ PPC si IAH ≥ 30 ; orthèse si 15-30 sans comorbidité cardiovasculaire grave
@@ -21975,6 +22021,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Classe les étapes de la constitution d’une OMA purulente. ⇒ Rhinopharyngite virale, dysfonction tubaire, épanchement, surinfection bactérienne
 ~ Du rhume à l’otite purulente : quelles étapes ?
 ~ Ordonne la formation d’une otite moyenne aiguë.
+~ Trompe d’Eustache bouchée après un rhume : que se passe-t-il ensuite ?
 
 @ r61-palc-deliberation
 = Ordonnez la procédure collégiale de limitation des traitements chez un patient qui ne peut s’exprimer. ⇒ Recueillir la volonté du patient
@@ -25330,12 +25377,14 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quel symptôme respiratoire rend le streptocoque peu probable ?
 ~ Gorge rouge, voix cassée, nez qui coule : quel autre signe appuie un virus ?
 - Pétéchies du palais / Frissons / Trismus
+~ Angine : quel signe, par son absence, ajoute un point au Mac Isaac ?
 
 @ r61-v71-149-07
 = Angine d’un écolier : que faire avant de décider d’un antibiotique ? ⇒ TDR streptococcique
 ~ Quel test du cabinet évite deux antibiotiques sur trois dans l’angine ?
 ~ 6 ans, amygdales rouges à points blancs, 39 °C : quel examen ?
 - MNI-test / Hémoculture / Scanner du cou
+~ Mac Isaac à 3 chez un adulte : quel geste avant l’ordonnance ?
 
 @ r61-v71-149-08
 = Traiter une angine à streptocoque A : quel bénéfice pour l’école ? ⇒ Réduire la contagion
@@ -25516,6 +25565,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Doit-on adresser un confus à l’hôpital ?
 ~ Voisine de 87 ans, ne reconnaît plus sa rue depuis ce matin : hôpital ?
 - Non, somnifère le soir / Non, repos à domicile / Non, dépression probable
+~ Confusion récente à la maison : faut-il hospitaliser ?
 
 @ r61-v71-108-29
 = Confus silencieux au fond du lit : quel danger pose ce tableau ? ⇒ Forme souvent méconnue
@@ -25534,6 +25584,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Confusion hospitalière : quel dispositif invasif enlever tôt ?
 ~ Elle tire sans cesse sur un tuyau posé aux urgences : lequel supprimer ?
 - Prothèse dentaire / Canne / Calendrier
+~ Patient confus dans son lit : quel matériel retirer dès que possible ?
 
 @ r61-v71-135-06
 = Douleur en fin de vie : à partir de quelle note agir sans attendre ? ⇒ > 3/10
@@ -25546,6 +25597,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ « Faible, modérée ou intense » : comment ce test s’utilise-t-il ?
 ~ Fatigué, perdu avec les notes sur dix, il parle encore bien : comment l’évaluer ?
 - Il colorie un bonhomme / Il serre la main / Il écrit une phrase
+~ Échelle verbale simple : que fait le malade pour coter son mal ?
 
 @ r61-v71-127-06
 = Homme traité par inhibiteur de la 5-alpha-réductase : comment lire son PSA ? ⇒ Multiplier par deux
@@ -25738,12 +25790,14 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ « One airway, one disease » : quelle maladie accompagne la rhinite ?
 ~ Rhinite aux acariens, toux la nuit et à l’effort : quelle maladie chercher ?
 - Emphysème / Dilatation des bronches / Coqueluche
+~ Éternuements chroniques aux acariens : quelle maladie des bronches les accompagne souvent ?
 
 @ r61-v71-148-17
 = Rhume des foins : quel examen lit-on au bout de quinze minutes ? ⇒ Prick-tests cutanés
 ~ Pollens : quelle première exploration d’une sensibilisation ?
 ~ Nez qui coule chaque mai, yeux rouges : quel examen en premier ?
 - Biopsie nasale / Scanner des sinus / Test au nitrate
+~ Piqûre superficielle d’allergènes sur l’avant-bras : quel est ce test ?
 
 @ r61-v71-148-18
 = Acronyme français des signes de la rhinite allergique : lequel ? ⇒ PAREO

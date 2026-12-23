@@ -2497,6 +2497,7 @@ x Un anticoagulant suffit à expliquer une hématurie ⇄ Sous anticoagulant, on
 = Quels éléments évoquent une glomérulonéphrite aiguë post-infectieuse ? ⇒ Intervalle libre de 10 à 15 jours après une angine ; Œdèmes et HTA brutaux ; Hématurie macroscopique ; Oligurie
 ~ Angine, puis urines rouges : quels indices de glomérulonéphrite ?
 ~ GNA post-infectieuse : quel tableau ?
+~ Écolier bouffi aux urines brunes, gorge douloureuse récemment : que rechercher ?
 
 @ edn-261-pur
 = Quels éléments font suspecter un syndrome néphrotique à lésions glomérulaires minimes ? ⇒ Âge entre 2 et 10 ans ; Début brutal des œdèmes ; Absence d’hématurie et d’HTA ; Complément sérique normal
@@ -6839,18 +6840,21 @@ x La vitamine D est utile ⇄ La vitamine D est arrêtée
 ~ Pancréatite aiguë : comment l’affirmer ?
 ~ Lipase et scanner : tri du vrai et du faux dans la pancréatite.
 + Le scanner d’emblée se discute en cas de doute ⇄ Le scanner passe avant l’échographie
+~ Douleur épigastrique en barre : quand suffit-il d’un dosage ? Vrai ou faux ?
 
 @ r61-dab-p-enf1
 = Nourrisson, accès de douleur paroxystique avec pâleur : examen ? ⇒ Échographie abdominale
 ~ Bébé qui pleure par crises et pâlit : quelle image demander ?
 ~ Invagination suspectée : quel examen la montre ?
 - Coloscopie / Transit du grêle
+~ 8 mois, pleurs intermittents, refus du biberon, teint blafard : quelle imagerie ?
 
 @ r61-dab-p-enf2
 = Enfant : douleur abdominale avec syndrome polyuro-polydipsique, examen ? ⇒ Glycémie capillaire
 ~ Enfant qui boit, urine et a mal au ventre : quel test au doigt ?
 ~ Mal au ventre et soif intense chez l’enfant : quel premier examen ?
 - Radiographie du thorax / Test de grossesse
+~ Il a maigri, boit beaucoup et vomit : que mesurer avant de penser à l’appendice ?
 
 @ r61-dab-pylore
 = Sténose du pylore : vrai pour quels éléments ? ⇒ Vomissements en jet non bilieux ; Âge de 3 à 6 semaines ; Alcalose hypochlorémique ; Diagnostic échographique
@@ -8955,6 +8959,7 @@ x La doxylamine est interdite pendant la grossesse ⇄ La doxylamine est possibl
 = Ictère modéré à bilirubine libre, majoré par le jeûne, bilan hépatique normal : diagnostic ? ⇒ Maladie de Gilbert
 ~ Jeune un peu jaune après un jeûne, foie normal : quel diagnostic ?
 ~ Bilirubine libre à 35 µmol/L sans hémolyse ni maladie du foie : quel diagnostic bénin ?
+~ Étudiant aux yeux jaunes pendant les examens, ASAT et NFS normales : quelle cause ?
 
 @ r61-ict-h-ech1
 = Ictère cholestatique, voies biliaires non dilatées à l’échographie : orientation ? ⇒ Cholestase intrahépatique
@@ -11118,6 +11123,7 @@ x Les reins sont petits à l’échographie ⇄ Les reins sont normaux à l’é
 = Associe chaque signe échographique à la cause d’ascite évoquée. ⇒ Foie dysmorphique : cirrhose ; veines hépatiques non vues : Budd-Chiari ; nodules péritonéaux : carcinose
 ~ Ascite à l’échographie : quel détail trahit la cause ?
 ~ Relie chaque image à l’origine de l’ascite.
+~ Foie bosselé, veines sus-hépatiques muettes, nodules : quelle ascite ?
 
 @ r61-asci-k3-cau1
 = Causes d’ascite : vrai ou faux ? ⇒ Vrai/Faux
@@ -12177,6 +12183,7 @@ x Le soda dégazé remplace le soluté ⇄ Le soda dégazé ne remplace pas le s
 = Associe chaque germe de TIAC à son tableau typique. ⇒ Staphylocoque : 1-6 h, vomissements ; C. perfringens : 8-24 h ; Salmonella : 12-48 h, fièvre ; Campylobacter : volailles
 ~ Intoxication alimentaire : quel plat, quel délai, quel germe ?
 ~ Relie chaque bactérie à son intoxication typique.
+~ Pâtisserie, riz réchauffé, œufs crus : quelle bactérie ?
 
 @ r61-diar-w-atb
 = Diarrhée sous antibiotique : forme la plus fréquente ? ⇒ Diarrhée bénigne sans germe identifié
@@ -14719,6 +14726,7 @@ x Un bilan sanguin normal élimine un cancer ⇄ Un bilan sanguin normal n’él
 = Classe les phases du parcours de soins en cancérologie. ⇒ Diagnostic, annonce, traitement, après-cancer, éventuelle rechute, palliatif
 ~ Cancer : du diagnostic à la suite, range les temps.
 ~ Parcours d’un patient atteint de cancer : dans quel ordre ?
+~ Cancer du sein découvert lundi : quelles grandes périodes vont suivre ?
 
 @ r61-canc-a3-pps1
 = Cancer : document remis au patient après la RCP ? ⇒ Programme personnalisé de soins
@@ -14824,6 +14832,7 @@ x Un bilan sanguin normal élimine un cancer ⇄ Un bilan sanguin normal n’él
 ~ Cancer et soins palliatifs : que sais-tu ?
 ~ Palliatif en cancérologie : tri du vrai et du faux.
 + Ils soulagent douleur et angoisse ⇄ Ils excluent les antalgiques forts
+~ Chimiothérapie en cours et soins palliatifs : compatibles ? Vrai ou faux ?
 
 @ r61-canc-ps
 = Patient alité plus de la moitié de la journée, autonome pour sa toilette : score OMS ? ⇒ 3
@@ -16212,6 +16221,7 @@ x Un traumatisme récent exclut une tumeur ⇄ Un traumatisme peut faire découv
 = Range chaque structure : cavité buccale ou oropharynx ? ⇒ Cavité buccale : palais dur ; oropharynx : voile
 ~ Bouche ou gorge ? Trie ces structures.
 ~ Classe chaque zone : cavité buccale ou oropharynx.
+~ Langue mobile, amygdale, voile : bouche ou oropharynx ?
 
 @ r61-vads-b-img1
 = Cancer de la cavité buccale : imagerie la meilleure pour les parties molles ? ⇒ IRM
@@ -17950,6 +17960,7 @@ x Le seuil de 25 s’applique à 5 ans ⇄ Les seuils dépendent de l’âge et 
 ~ Vomissements en pédiatrie, les priorités : vrai ou faux ?
 + La déshydratation est évaluée par le poids ⇄ La déshydratation est évaluée par la taille
 + Une acidocétose diabétique peut en être la cause ⇄ Une hypothyroïdie peut en être la cause
+~ Vert, sang ou céphalées : quand s’alarmer d’un enfant qui vomit ? Vrai ou faux ?
 
 @ r61-agra-m3-enq1
 = Enquête étiologique d’une agranulocytose : vrai ou faux ? ⇒ Vrai/Faux
@@ -17965,6 +17976,7 @@ x Le seuil de 25 s’applique à 5 ans ⇄ Les seuils dépendent de l’âge et 
 ~ Calcul vésiculaire douloureux, bilan : vrai ou faux ?
 + La lipase écarte une pancréatite ⇄ La lipase confirme la crise vésiculaire
 + La paroi vésiculaire est fine ⇄ La paroi vésiculaire est épaissie
+~ Douleur biliaire de deux heures, apyrexie : que valent les examens ? Vrai ou faux ?
 
 @ r61-bili-m3-chol1
 = Cholécystite aiguë lithiasique : vrai ou faux ? ⇒ Vrai/Faux
@@ -17972,6 +17984,7 @@ x Le seuil de 25 s’applique à 5 ans ⇄ Les seuils dépendent de l’âge et 
 ~ Douleur sous-costale droite fébrile : vrai ou faux ?
 + La douleur dépasse 6 heures ⇄ La douleur dure moins de 1 heure
 + L’ictère est absent en règle ⇄ L’ictère est constant
+~ Vésicule à paroi épaissie et signe de Murphy : vrai ou faux ?
 
 @ r61-bili-m3-mig1
 = Migration d’un calcul dans la voie biliaire principale : vrai ou faux ? ⇒ Vrai/Faux
@@ -17979,6 +17992,7 @@ x Le seuil de 25 s’applique à 5 ans ⇄ Les seuils dépendent de l’âge et 
 ~ Migration lithiasique : vrai ou faux ?
 + L’enzyme hépatique décroît vite ensuite ⇄ L’enzyme hépatique reste haute 3 mois
 + Une pancréatite aiguë peut en résulter ⇄ Une cirrhose en résulte rapidement
+~ Transaminases en flèche puis normales en deux jours : vrai ou faux ?
 
 @ r61-bili-q2-lv1
 = Lithiase vésiculaire symptomatique : vrai ou faux ? ⇒ Vrai/Faux
@@ -17986,6 +18000,7 @@ x Le seuil de 25 s’applique à 5 ans ⇄ Les seuils dépendent de l’âge et 
 ~ Calculs de la vésicule, image et symptômes : vrai ou faux ?
 x Les calculs sont anéchogènes ⇄ Les calculs sont hyperéchogènes
 x L’examen se fait après un repas ⇄ L’examen se fait à jeun
+~ Boules blanches avec ombre à l’échographie : vrai ou faux ?
 
 @ r61-sii-g3-crit1
 = Syndrome de l’intestin irritable, critères de Rome IV : vrai ou faux ? ⇒ Vrai/Faux
@@ -17993,6 +18008,7 @@ x L’examen se fait après un repas ⇄ L’examen se fait à jeun
 ~ Douleur et transit modifié, critères de Rome : vrai ou faux ?
 + Au moins un jour par semaine ⇄ Au moins un jour par an
 + La fréquence ou la consistance des selles change ⇄ Un amaigrissement fait partie des critères
+~ Défécation, durée, forme des selles : poser un SII, vrai ou faux ?
 
 @ r61-hemu-x2-cai1
 = Hématurie caillotante : vrai ou faux ? ⇒ Vrai/Faux
@@ -18000,6 +18016,7 @@ x L’examen se fait après un repas ⇄ L’examen se fait à jeun
 ~ Vessie pleine de sang, les gestes : vrai ou faux ?
 x Une sonde fine suffit ⇄ Un décaillotage à la seringue est fait
 x Un diurétique dissout les caillots ⇄ Un lavage continu évite les caillots
+~ Rétention par caillots chez un patient sous AVK : vrai ou faux ?
 
 @ r61-asci-m3-dem1
 = Démarche diagnostique devant une ascite : vrai ou faux ? ⇒ Vrai/Faux
@@ -18007,6 +18024,7 @@ x Un diurétique dissout les caillots ⇄ Un lavage continu évite les caillots
 ~ Première ponction d’ascite : vrai ou faux ?
 + Plus de 250 neutrophiles/mm³ : infection ⇄ Plus de 250 lymphocytes/mm³ : infection
 + L’albumine est dosée dans le sang et l’ascite ⇄ L’amylase est dosée dans les urines
+~ Gradient, protides, flacons : interpréter une ponction, vrai ou faux ?
 
 @ r61-dgk-u2-anp1
 = Examen anatomopathologique en cancérologie : vrai ou faux ? ⇒ Vrai/Faux
@@ -18014,6 +18032,7 @@ x Un diurétique dissout les caillots ⇄ Un lavage continu évite les caillots
 ~ Que dit le pathologiste d’une tumeur ? Vrai ou faux ?
 x Le grade décrit l’extension à distance ⇄ Le grade décrit l’agressivité des cellules
 x Une imagerie typique la remplace en règle ⇄ Le CHC sur cirrhose peut s’en passer
+~ Biopsie, grade et biomarqueurs : vrai ou faux ?
 
 @ r61-sii-o3-rom1
 = Critères de Rome IV du SII : vrai ou faux ? ⇒ Vrai/Faux
@@ -18021,6 +18040,7 @@ x Une imagerie typique la remplace en règle ⇄ Le CHC sur cirrhose peut s’en
 ~ Mal au ventre chronique, critères de Rome : vrai ou faux ?
 + Un lien avec la défécation compte ⇄ Un réveil nocturne par la douleur compte
 + Le SII à diarrhée est un sous-type ⇄ Le SII à saignement est un sous-type
+~ Poser le diagnostic de SII, fréquence et durée : vrai ou faux ?
 
 @ r61-snep-i3-sym1
 = Œdèmes néphrotiques, sel, protéines et IEC : vrai ou faux ? ⇒ Vrai/Faux
@@ -18028,6 +18048,7 @@ x Une imagerie typique la remplace en règle ⇄ Le CHC sur cirrhose peut s’en
 ~ Néphrose, régime et médicaments : vrai ou faux ?
 + Un diurétique de l’anse est utilisé ⇄ Un antihistaminique est utilisé
 + Une statine se discute si le syndrome dure ⇄ Un fer IV se discute si le syndrome dure
+~ Paupières gonflées et protéinurie massive : vrai ou faux ?
 
 @ r61-colu-w2-hpv2
 = Vaccination HPV : vrai ou faux ? ⇒ Vrai/Faux
@@ -18035,6 +18056,7 @@ x Une imagerie typique la remplace en règle ⇄ Le CHC sur cirrhose peut s’en
 ~ Gardasil 9 en France : vrai ou faux ?
 x Le vaccin traite des condylomes installés ⇄ Le vaccin évite de nouvelles infections
 x Le dépistage devient inutile ensuite ⇄ Le dépistage reste nécessaire ensuite
+~ Gardasil au collège, âges et doses : vrai ou faux ?
 
 @ r61-dgest-x2-ttt1
 = Diabète gestationnel : vrai ou faux ? ⇒ Vrai/Faux
@@ -19355,66 +19377,77 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ H. pylori traité : quel test sans fibroscopie pour vérifier ?
 ~ Un mois après l’antibiothérapie d’H. pylori : quel contrôle ?
 - Antibiogramme de contrôle / Fibroscopie sans biopsie / Dosage de la gastrinémie
+~ Quadrithérapie finie depuis cinq semaines : comment vérifier la guérison ?
 
 @ r61-kepi-q3-ina1
 = France : part des cancers attribuables à l’inactivité physique ? ⇒ ≈ 1 %
 ~ Cancers dus au manque d’activité physique : quelle part en France ?
 ~ Inactivité physique : quel poids dans les cancers français ?
 - ≈ 15 % / ≈ 40 % / ≈ 25 %
+~ Rester assis toute la journée : quel pourcentage des cancers français ?
 
 @ r61-kepi-t3-pds1
 = France : part des cancers attribuables au surpoids et à l’obésité ? ⇒ Environ 5 %
 ~ Surpoids : quelle part des cancers en France ?
 ~ Quelle proportion des cancers français vient de l’excès de poids ?
 - Environ 30 % des cas / Environ 15 % des cas / Environ 60 % des cas
+~ IMC trop élevé : combien de cancers français sur cent ?
 
 @ r61-kepi-z2-att1
 = Part des cancers attribuables à des facteurs modifiables en France ? ⇒ Environ 40 %
 ~ Cancers évitables : quelle proportion en France ?
 ~ Quelle part des cancers viendrait du mode de vie et de l’environnement ?
 - Environ 15 % / Environ 1 % / Environ 85 %
+~ Prévention parfaite en France : combien de cancers sur cent en moins ?
 
 @ r61-sii-a3-bio1
 = Diarrhée chronique, coloscopie normale : but des biopsies étagées ? ⇒ Colite microscopique
 ~ Diarrhée aqueuse, côlon d’aspect normal : pourquoi biopsier ?
 ~ Que cherchent des biopsies sur un côlon macroscopiquement sain ?
 - Endométriose digestive / Lipome colique / Angiodysplasie
+~ Femme de 65 ans, dix selles liquides, muqueuse saine : que montrera l’histologie ?
 
 @ r61-sii-q3-rom1
 = Intestin irritable (Rome IV) : fréquence minimale des douleurs abdominales ? ⇒ ≥ 1 j/semaine sur 3 mois
 ~ Rome IV : à quel rythme doit-on avoir mal au ventre ?
 ~ Combien de jours douloureux pour un intestin irritable ?
 - ≥ 1 j/an sur 5 ans / ≥ 5 j/semaine sur 1 mois / ≥ 2 j/mois sur 24 mois
+~ Intestin irritable : quel rythme de douleurs, sur quelle période ?
 
 @ r61-asci-a3-pnn1
 = Liquide d’ascite : seuil de PNN définissant l’infection ? ⇒ > 250/mm³
 ~ Ascite infectée : combien de neutrophiles faut-il ?
 ~ Ponction d’ascite d’un cirrhotique : quel taux de PNN impose l’antibiotique ?
 - > 100/mm³ / > 500/mm³ / > 2 500/mm³
+~ Infection du liquide d’ascite : à partir de combien de polynucléaires ?
 
 @ r61-oedm-e3-lym1
 = Lymphœdème : signe d’impossibilité de plisser la peau du 2e orteil ? ⇒ Signe de Stemmer
 ~ Peau du 2e orteil impossible à pincer : quel signe ?
 ~ Quel signe confirme un lymphœdème à l’examen du pied ?
 - Signe de Babinski / Signe de Lhermitte / Signe de Tinel
+~ Gros pied dur après curage inguinal : quel signe cutané rechercher sur l’orteil ?
 
 @ r61-sii-c3-rome1
 = Critères de Rome IV du SII : fréquence de la douleur ? ⇒ Au moins 1 jour par semaine
 ~ Côlon irritable : quelle fréquence de douleur exige Rome IV ?
 ~ Combien de jours douloureux par semaine pour retenir un SII ?
 - Au moins 5 jours par semaine / Au moins 1 jour par trimestre / Au moins 2 jours par an
+~ Rome IV : combien de fois avoir mal pour porter le diagnostic ?
 
 @ r61-snep-c3-thr1
 = Syndrome néphrotique : facteur majeur du risque thrombotique ? ⇒ Albuminémie basse
 ~ Néphrose et phlébite : quel dosage annonce le risque ?
 ~ Quelle anomalie biologique expose un néphrotique à la thrombose ?
 - Cholestérol HDL élevé / Calcémie élevée / Leucocytose
+~ Thrombose de la veine rénale : quel chiffre sanguin la laissait prévoir ?
 
 @ r61-colu-z2-aro1
 = Obésité post-ménopausique : origine des œstrogènes en excès ? ⇒ Aromatisation dans le tissu adipeux
 ~ Pourquoi l’obésité expose-t-elle au cancer de l’endomètre ?
 ~ Après la ménopause, d’où viennent les œstrogènes d’une femme obèse ?
 - Stockage hypophysaire / Production par l’endomètre / Alimentation riche en soja
+~ Ovaires au repos et IMC à 38 : par quelle voie naissent encore les œstrogènes ?
 
 @ r61-acp-z2-fix1
 = Prélèvement pour immunohistochimie : durée de fixation au formol ? ⇒ 6 à 72 heures
@@ -20118,6 +20151,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Quels éléments font suspecter une glomérulonéphrite rapidement progressive ? ⇒ Créatininémie doublant en quelques semaines ; Hématurie avec cylindres hématiques ; Hémoptysie associée ; ANCA positifs
 ~ Rein qui se dégrade en quelques semaines : quels signes de GNRP ?
 ~ GNRP : quels indices cliniques et biologiques ?
+~ Fonction rénale normale en mars, effondrée en avril : quels indices d’atteinte glomérulaire ?
 
 @ edn-274-01-v58
 = Signes de gravité devant des vomissements de l’enfant ? ⇒ Vomissements bilieux ; Perte de poids supérieure à 5 % ; Troubles de la conscience ; Abdomen douloureux à la palpation
@@ -20340,51 +20374,61 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Éléments du suivi et de la prévention d’une gastroentérite de l’enfant ? ⇒ Pesée régulière ; Lavage des mains ; Vaccination contre le rotavirus ; Explication des signes d’alerte aux parents
 ~ Gastro de l’enfant : que surveiller et comment prévenir ?
 ~ Enfant en gastro-entérite : quels conseils de suivi ?
+~ Retour à domicile d’un nourrisson diarrhéique : quels conseils donner à la famille ?
 
 @ r61-vomi-ttt-sympto-enfant
 = Traitement symptomatique des vomissements de l’enfant ? ⇒ Réhydratation orale fractionnée ; Ondansétron en dose unique aux urgences ; Réalimentation précoce ; Perfusion si déshydratation sévère
 ~ Enfant qui vomit : que donner ?
 ~ Vomissements pédiatriques : quelles mesures symptomatiques ?
+~ Gastro-entérite, il rejette tout : quels moyens de le soulager ?
 
 @ r61-ugd-e3-hp1
 = Test respiratoire à l’urée : causes de faux négatif ? ⇒ IPP non arrêtés ; Antibiothérapie récente ; Bismuth récent
 ~ Test à l’urée faussement négatif : pourquoi ?
 ~ H. pylori : qu’est-ce qui fausse le test respiratoire ?
+~ Test respiratoire négatif malgré la bactérie : quelles explications ?
 
 @ r61-sii-m3-col1
 = Symptômes d’intestin irritable : signes d’alarme imposant une coloscopie ? ⇒ Rectorragies ; Anémie ; Antécédent familial de cancer colorectal
 ~ Ventre irritable : quels signes ne collent pas et font explorer ?
 ~ Quand un SII apparent mérite-t-il une coloscopie ?
+~ Étiquette de côlon irritable : quels éléments la remettent en cause ?
 
 @ r61-sii-n2-col1
 = Troubles fonctionnels intestinaux : signes justifiant une coloscopie ? ⇒ Rectorragies ; Amaigrissement ; Début après 50 ans ; Anémie
 ~ Douleurs et ballonnements : dans quels cas explorer le côlon ?
 ~ Troubles fonctionnels : qu’est-ce qui oblige à une coloscopie ?
+~ Ballonnements récents : quels signes ne pas négliger ?
 
 @ r61-sii-o3-col1
 = Symptômes évoquant un SII : signes imposant une coloscopie ? ⇒ Rectorragies ; Anémie ; Début après 50 ans ; Antécédent familial de cancer colorectal
 ~ SII probable : quels drapeaux rouges ?
 ~ Quels éléments interdisent de conclure à un SII sans coloscopie ?
+~ Avant de parler d’intestin irritable : quels signes doivent être absents ?
 
 @ r61-sii-r3-bio1
 = Symptômes d’intestin irritable : examens biologiques minimaux ? ⇒ NFS ; CRP ; Anticorps anti-transglutaminase
 ~ SII : quelle prise de sang de base ?
 ~ Intestin irritable : quel bilan biologique suffit ?
+~ 25 ans, ballonnements sans signe d’alarme : quelles analyses minimales ?
 
 @ r61-irc-c3-prot1
 = Restriction protidique dans la MRC : principes ? ⇒ Suivi diététique ; Réduit l’acidose ; Ralentit la progression
 ~ MRC : comment réduire les protéines ?
 ~ Rein malade : quelles règles pour l’apport protéique ?
+~ DFG à 25 : pourquoi et comment alléger les apports protéiques ?
 
 @ edn-259-diuretique
 = Mesures symptomatiques devant un syndrome néphrotique persistant ? ⇒ Régime pauvre en sel ; Diurétique de l’anse ; IEC ou ARA2 ; Anticoagulation si albuminémie très basse
 ~ Syndrome néphrotique qui dure : quelles mesures ?
 ~ Œdèmes et protéinurie persistants : quel traitement symptomatique ?
+~ Protéinurie massive malgré les corticoïdes : comment limiter les œdèmes et les caillots ?
 
 @ r61-colu-l3-fdr1
 = Cancer de l’endomètre : facteurs de risque ? ⇒ Obésité ; Syndrome de Lynch ; Tamoxifène
 ~ Endomètre : qu’est-ce qui augmente le risque de cancer ?
 ~ Quelles femmes ont un risque accru de cancer de l’endomètre ?
+~ Métrorragies après la ménopause : quels antécédents pèsent en faveur d’un cancer ?
 
 @ r61-colu-o3-fdr1
 = Cancer du corps utérin : facteurs de risque ? ⇒ Obésité ; Tamoxifène ; Syndrome de Lynch ; Nulliparité
@@ -20396,11 +20440,13 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Syndrome de Lynch chez la femme : cancers à risque augmenté ? ⇒ Endomètre ; Côlon ; Ovaire
 ~ Femme porteuse d’un Lynch : quels cancers surveiller ?
 ~ Mutation MMR chez une femme : quels organes à risque ?
+~ Déficit MMR familial : quels organes surveiller chez une femme ?
 
 @ r61-colu-z2-hyp1
 = Situations d’hyperœstrogénie favorisant le cancer de l’endomètre ? ⇒ Tumeur de la granulosa ; Syndrome des ovaires polykystiques ; Ménopause tardive
 ~ D’où vient un excès d’œstrogènes dangereux pour l’endomètre ?
 ~ Quelles situations exposent l’endomètre à trop d’œstrogènes ?
+~ Imprégnation œstrogénique sans contrepoids : quelles causes ?
 
 @ r61-snep-c3-sec1
 = Syndrome néphrotique : causes secondaires ? ⇒ Diabète ; Cancers solides ; Lupus
@@ -21510,6 +21556,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Chimiothérapie anticancéreuse : vrai ou faux ? ⇒ Index thérapeutique étroit, dose selon surface corporelle
 ~ Médicaments cytotoxiques : vrai ou faux ?
 ~ Que faut-il savoir d’une chimiothérapie ? Vrai ou faux ?
+~ Doses, cures et surveillance sous cytotoxiques : vrai ou faux ?
 
 @ lot-300-01
 = Cancer du col en France : vrai ou faux ? ⇒ Environ 3 000 cas et 1 100 décès par an, pic vers 50 ans, incidence en baisse
@@ -21750,16 +21797,19 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Médicament et contexte d’agranulocytose : appariez. ⇒ Appariement
 ~ Agranulocytose : quel médicament dans chaque contexte ?
 ~ Relie chaque patient au produit suspect d’agranulocytose.
+~ Thyroïde, schizophrénie, douleur : quel médicament a vidé la moelle ?
 
 @ r61-lomb-l3-urg1
 = Associer chaque douleur lombaire à l’urgence évoquée ⇒ Appariement
 ~ Lombalgie urgente : quel danger derrière chaque tableau ?
 ~ Relie chaque mal de dos aigu au diagnostic à ne pas manquer.
+~ Hypotension, jambes faibles ou fièvre avec mal de dos : quelle urgence ?
 
 @ r61-lomb-o3-urg1
 = Associer chaque lombalgie urgente à son diagnostic ⇒ Appariement
 ~ Mal de dos et urgence : quel diagnostic pour chaque patient ?
 ~ Relie chaque lombalgie alarmante à sa cause.
+~ Fumeur âgé, périnée endormi, diabétique fébrile : quelle cause au lumbago ?
 
 @ r61-kepi-f3-inf1
 = Agent infectieux et cancer associé : appariez. ⇒ Appariement
@@ -21771,6 +21821,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Associer chaque facteur à sa part de cancers attribuables en France ⇒ Appariement
 ~ Cancers évitables : quelle part pour chaque facteur ?
 ~ Relie chaque facteur de risque à son pourcentage de cancers.
+~ 20 %, 8 %, 4 % : à quel facteur attribuer chaque part ?
 
 @ edn-260-terminale
 = Associe chaque type d’hématurie macroscopique à l’origine évoquée. ⇒ Initiale : urètre-prostate ; terminale : vessie ; totale : non localisatrice
@@ -22542,31 +22593,37 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Associer chaque œdème localisé à son mécanisme ⇒ Appariement
 ~ Œdème d’une seule jambe : quel mécanisme pour chaque cause ?
 ~ Thrombose, érysipèle, lymphœdème : comment naît chaque œdème ?
+~ Phlébite, érysipèle, curage : quel dérèglement derrière chaque gonflement ?
 
 @ r61-oedm-starling
 = Associe chaque œdème localisé à son mécanisme. ⇒ TVP : pression veineuse ; lymphœdème : défaut de drainage ; érysipèle : perméabilité capillaire
 ~ Phlébite, curage, érysipèle : pourquoi l’œdème ?
 ~ Relie chaque gonflement localisé à sa physiopathologie.
+~ Thrombose, curage, infection de jambe : quel mécanisme fait gonfler ?
 
 @ edn-284-01-v58
 = Associez chaque sous-type de SII à sa définition. ⇒ SII-C → selles dures prédominantes
 ~ Intestin irritable : que désigne chaque sous-type ?
 ~ SII-C, SII-D, SII-M, SII-NC : quelles selles pour chacun ?
+~ Constipé, diarrhéique, mixte : comment classe-t-on l’intestin irritable ?
 
 @ r61-sii-h3-sous1
 = Associer chaque sous-type de SII à sa définition ⇒ Appariement
 ~ SII : quel type de selles définit chaque forme ?
 ~ Côlon irritable : relie chaque sous-type à son profil de Bristol.
+~ Échelle de Bristol et intestin irritable : à quoi correspond chaque lettre ?
 
 @ r61-sii-n3-sty1
 = Associer chaque profil de selles au sous-type de SII ⇒ Appariement
 ~ Selles dures ou molles : quel sous-type de SII ?
 ~ Relie chaque répartition des selles à la forme d’intestin irritable.
+~ Plus d’un quart de selles dures, ou molles : quelle lettre après SII ?
 
 @ r61-colu-q3-mec1
 = Cancer de l’endomètre : relier chaque facteur de risque à son mécanisme ⇒ Appariement
 ~ Endomètre et cancer : comment agit chaque facteur de risque ?
 ~ Relie chaque facteur de cancer de l’endomètre à son mécanisme.
+~ Obésité, tamoxifène, granulosa : comment stimulent-ils l’endomètre ?
 
 @ edn-258-hypovolemie
 = Index urinaire en faveur d’une IR fonctionnelle ou d’une nécrose tubulaire aiguë ? ⇒ Fonctionnelle : Na urinaire < 20, FENa < 1 % ; NTA : FENa > 2 %
@@ -22677,6 +22734,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Classez chaque thérapie ciblée : anticorps monoclonal ou inhibiteur de tyrosine kinase ? ⇒ Suffixe -mab → anticorps monoclonal
 ~ Anticancéreux ciblé : anticorps ou inhibiteur de tyrosine kinase ?
 ~ À quelle catégorie appartient chaque thérapie ciblée ?
+~ Suffixe -mab ou -nib : quelle famille de médicament ciblé ?
 
 @ r61-vomi-causes-adulte
 = Cause digestive ou extradigestive de vomissements ? ⇒ Hypercalcémie : extradigestive
@@ -22818,21 +22876,25 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Suspicion de GNRP : remettre la prise en charge dans l’ordre ⇒ Ordre
 ~ Glomérulonéphrite rapidement progressive : que faire, dans quel ordre ?
 ~ Ordonne la conduite urgente devant une GNRP suspectée.
+~ Créatinine doublée en dix jours, hématurie : quelles étapes en urgence ?
 
 @ r61-bili-m3-ang1
 = Triade de Charcot : remettre les signes dans l’ordre d’apparition ⇒ Ordre
 ~ Infection des voies biliaires : quel signe d’abord, puis lesquels ?
 ~ Douleur, fièvre, ictère : quel est leur ordre d’apparition ?
+~ Charcot l’a décrite : comment la triade se déroule-t-elle ?
 
 @ r61-kepi-fdr
 = Ordonne les facteurs selon la part des cancers attribuables en France ⇒ Tabac, alcool, alimentation et surpoids
 ~ Causes évitables de cancer : de la plus à la moins importante ?
 ~ Range ces facteurs selon leur part dans les cancers français.
+~ Alcool, soleil, poids, cigarette : lequel cause le plus de cancers français ?
 
 @ lot-280-04
 = Classe les étapes de la démarche devant une ascite récente. ⇒ Examen clinique, échographie, ponction exploratrice, analyses, bilan étiologique orienté
 ~ Ascite récente : que faire d’abord, puis ensuite ?
 ~ Ordonne le bilan d’un premier épanchement péritonéal.
+~ Abdomen distendu depuis un mois : quel enchaînement, de l’examen au laboratoire ?
 
 @ dg-insuline
 = Ordonnez la prise en charge d’un diabète gestationnel. ⇒ Mesures hygiéno-diététiques d’abord
@@ -27266,6 +27328,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel geste simple sépare candidose et leucoplasie ?
 ~ Corticoïde inhalé, taches blanches du palais : quel geste ?
 - Colorer à la fluorescéine / Souffler de l’air / Passer du vinaigre
+~ Enduit blanc buccal : comment vérifier s’il se détache ?
 
 @ r61-v71-267-53
 = Trou osmolaire puis cristaux d’oxalate : quel toxique a été bu ? ⇒ Éthylène glycol
@@ -27338,12 +27401,14 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Calcium discrètement élevé : quel tableau est le plus fréquent ?
 ~ Calcium à 2,72 sur un bilan de routine : quel tableau clinique attendre ?
 - Psychiatrique / Cardiaque / Comateux
+~ Hyperparathyroïdie découverte au laboratoire : quelle est la présentation habituelle ?
 
 @ r61-v71-268-15
 = Quel signe urinaire explique la soif de l’hypercalcémie ? ⇒ Polyurie
 ~ Quel trouble du débit urinaire l’excès de calcium provoque-t-il ?
 ~ Cancer du sein, soif, levers nocturnes, calcium à 3,2 : quel signe quantifier ?
 - Pyurie / Rétention / Incontinence
+~ Hypercalcémie : pourquoi se lève-t-il cinq fois par nuit ?
 
 @ r61-v71-268-16
 = Calcium élevé : quel tableau psychiatrique peut-il mimer ? ⇒ Syndrome dépressif
@@ -27356,6 +27421,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Hypercalciurie prolongée : où se forment les dépôts ?
 ~ Calcémie à 2,9, PTH à 140, colique du flanc : quel organe imager ?
 - Utérus / Duodénum / Côlon
+~ Néphrocalcinose et calculs : quel organe paie l’hyperparathyroïdie ?
 
 @ r61-v71-268-18
 = Radiographie des mains d’une hyperparathyroïdie sévère : quel aspect ? ⇒ Résorption des phalanges
@@ -27392,6 +27458,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel cancer gynécologique se révèle souvent par une ascite ?
 ~ 62 ans, jupe trop serrée, ascite exsudative, CA 125 à 900 : quel organe ?
 - Larynx / Glande surrénale / Parotide
+~ Femme de 60 ans, ascite et nodules du péritoine : d’où vient la tumeur ?
 
 @ r61-v71-280-22
 = Cirrhose et vasodilatation splanchnique : quel système provoque la rétention sodée ? ⇒ Rénine-angiotensine-aldostérone
@@ -27440,6 +27507,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Diverticules coliques : quelle classe d’antalgiques déconseiller ?
 ~ Diverticulite, il prend de l’ibuprofène pour son dos : quelle classe arrêter ?
 - Laxatifs osmotiques / IPP / Vitamines
+~ Sigmoïde diverticulaire et arthrose : quels antidouleurs éviter ?
 
 @ r61-v71-280-26
 = Ascite riche en protides avec jugulaires pleines : quelle cause ? ⇒ Insuffisance cardiaque droite
@@ -27500,6 +27568,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel facteur digestif banal le lactulose corrige-t-il ?
 ~ Cirrhotique ralenti, astérixis, pas de selles depuis cinq jours : quel facteur ?
 - Hoquet / Aérophagie / Hernie hiatale
+~ Encéphalopathie sans infection ni saignement : quel trouble intestinal banal chercher ?
 
 @ r61-v71-279-45
 = Rupture variqueuse d’un Child C à 11 points : quelle dérivation discuter sous 72 heures ? ⇒ TIPS
@@ -27512,6 +27581,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel geste endoscopique éradique les varices de l’œsophage ?
 ~ Intubé, varice en jet à l’endoscopie : quel geste ?
 - Sphinctérotomie / Mucosectomie / Gastrostomie
+~ Hématémèse du cirrhotique : que pose l’endoscopiste sur la varice ?
 
 @ r61-v71-279-47
 = Hémorragie variqueuse non contrôlée : quel tamponnement provisoire ? ⇒ Sonde de Blakemore
@@ -27548,12 +27618,14 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quelle onde apparaît quand le potassium manque ?
 ~ Diurétique, crampes, bosse après l’onde T : quelle onde ?
 - Onde epsilon / Onde P rétrograde / Onde R’
+~ Hypokaliémie : quelle déflexion apparaît entre T et P ?
 
 @ r61-v71-267-56
 = Potassium bas : quel est le premier changement de la repolarisation ? ⇒ Aplatissement
 ~ Kaliémie à 3,0 : comment se modifie l’onde T ?
 ~ Vomissements depuis quatre jours, K+ à 2,9 : que devient l’onde T ?
 - Amplification / Raccourcissement / Disparition du QRS
+~ Hypokaliémie débutante sous diurétique : quel changement de l’onde T ?
 
 @ r61-v71-267-57
 = Diurétique de l’anse et cardiotonique : quel médicament devient dangereux ? ⇒ Digoxine
@@ -27590,18 +27662,21 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Flapping tremor : quel est l’autre nom ?
 ~ Cirrhotique qui inverse jour et nuit, mains qui lâchent par à-coups : quel signe ?
 - Tétanie / Dysmétrie / Fasciculation
+~ Encéphalopathie : quel signe voit-on aux poignets tendus ?
 
 @ r61-v71-279-53
 = Annulaire en flexion permanente chez un buveur : quel diagnostic ? ⇒ Maladie de Dupuytren
 ~ Cordes et nodules de la paume : quelle maladie ?
 ~ Il ne pose plus la main à plat sur la table : quelle maladie ?
 - Arthrose digitale / Griffe ulnaire / Kyste synovial
+~ Rétraction de l’aponévrose de la paume : quel nom propre ?
 
 @ r61-v71-279-54
 = Hypogonadisme, ongles blancs et foie dur : quelle maladie ? ⇒ Cirrhose
 ~ Insuffisance hépatocellulaire et hypertension portale : quelle maladie les réunit ?
 ~ Ongles blancs, seins développés, plaquettes à 90 G/L chez un buveur : quelle maladie ?
 - Stéatose simple / Kyste hydatique / Abcès amibien
+~ Fibrose du foie au stade F4 : quel est son nom ?
 
 @ r61-v71-279-55
 = Au rebord costal droit, qu’évoque une fibrose hépatique avancée ? ⇒ Dur et tranchant
@@ -27614,12 +27689,14 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Tête de Méduse : sur quelle partie du corps ?
 ~ Cirrhotique torse nu, veines bleues en étoile : sur quelle région ?
 - Dos / Bras / Front
+~ Circulation collatérale porto-cave : quelle région du corps inspecter ?
 
 @ r61-v71-279-57
 = Épanchement péritonéal : que trouve la percussion des flancs ? ⇒ Matité déclive
 ~ Signe du glaçon et ventre étalé : que cherche la percussion ?
 ~ Il se couche sur le côté gauche, la matité se déplace : comment la nommer ?
 - Hypersonorité prévésicale / Matité hépatique disparue / Matité du Traube isolée
+~ Ascite : qu’entend-on en percutant les flancs ?
 
 @ r61-v71-279-58
 = Visage du buveur chronique : quelle modification des joues ? ⇒ Hypertrophie parotidienne

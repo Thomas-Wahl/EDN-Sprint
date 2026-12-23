@@ -2531,6 +2531,7 @@ x Une tumeur de l’os se biopsie n’importe où ⇄ La biopsie se fait en cent
 = Ordonne la démarche devant une opacité suspecte chez un fumeur ⇒ Scanner, preuve histologique, bilan d’extension, RCP
 ~ Tache au poumon d’un fumeur : dans quel ordre avancer ?
 ~ Range les étapes devant une opacité suspecte.
+~ Nodule spiculé de 3 cm, 40 paquets-années : quelles étapes ?
 
 @ r61-kbp-epid
 = Rang du cancer du poumon parmi les causes de décès par cancer en France ? ⇒ Premier
@@ -4418,6 +4419,7 @@ x Elle dissémine fréquemment la tumeur ⇄ Elle dissémine très rarement la t
 = Range chaque kyste rénal : surveillance inutile ou chirurgie à discuter ? ⇒ Bosniak I-II : rien ; III-IV : chirurgie
 ~ Kyste du rein : l’oublier ou l’opérer ?
 ~ Trie ces kystes selon Bosniak.
+~ Bosniak I, II, III, IV : lesquels confier au chirurgien ?
 
 @ r61-rein-kyste-echo
 = Critères échographiques d’un kyste rénal simple ? ⇒ Contenu anéchogène ; Renforcement postérieur ; Paroi fine et régulière
@@ -5087,6 +5089,7 @@ x Il donne déjà des métastases ⇄ Il ne donne pas de métastases
 ~ À quoi sert vraiment le CA 15-3 ?
 ~ Marqueur tumoral du sein : dans quel cas le doser ?
 - Choix du type de chirurgie / Bilan de tout nodule palpé
+~ Cancer mammaire : quand le CA 15-3 rend-il service ?
 
 @ r61-sein-dep-divergence
 = Range chaque recommandation selon son âge de début de dépistage. ⇒ France : 50 ans ; USPSTF 2024 : 40 ans
@@ -8140,6 +8143,7 @@ x Il faut une preuve certaine ⇄ Un doute suffit pour signaler
 ~ Patient obèse : comment doser un médicament ?
 ~ Obésité et posologie : tri du vrai et du faux.
 + Le poids maigre sert pour certains médicaments ⇄ Une dose standard convient à tous les poids
+~ 140 kg : quel poids retenir pour l’ordonnance ? Vrai ou faux ?
 
 @ lot-322-03
 = Quels principes guident la prescription chez la femme enceinte ? ⇒ Consulter le CRAT ; Tenir compte du terme de la grossesse ; Éviter les AINS à partir de 24 SA ; Le paracétamol est l’antalgique de référence
@@ -8151,6 +8155,7 @@ x Il faut une preuve certaine ⇄ Un doute suffit pour signaler
 = Quels principes guident la prescription chez le cirrhotique ? ⇒ Tenir compte du score de Child-Pugh ; Éviter les benzodiazépines ; Éviter les AINS ; Paracétamol à dose réduite
 ~ Foie cirrhotique : comment prescrire ?
 ~ Cirrhose : quelles règles avant une ordonnance ?
+~ Ascite, ictère et mal de dos : quelles précautions sur l’ordonnance ?
 
 @ lot-322-07
 = Décision thérapeutique partagée : vrai ou faux ? ⇒ Patient informé, préférences intégrées, entourage associé
@@ -8395,12 +8400,14 @@ x Les AINS sont permis au 3e trimestre ⇄ Les AINS sont interdits dès 24 SA
 = Quels éléments vérifier en priorité dans le protocole d’un essai thérapeutique ? ⇒ Critère de jugement principal défini a priori ; Calcul du nombre de sujets nécessaire ; Modalités de randomisation ; Enregistrement préalable de l’essai
 ~ Lire le protocole d’un essai : quels points d’abord ?
 ~ Protocole d’essai : que doit-on y trouver fixé d’avance ?
+~ Avant de croire un essai : que doit annoncer son protocole ?
 
 @ lot-323-22
 = Vérification de la comparabilité initiale des groupes : vrai ou faux ? ⇒ Tableau 1 descriptif, sans test statistique
 ~ Ressemblance des groupes au départ d’un essai : vrai ou faux ?
 ~ Comparaison initiale des groupes, tableau 1 : que sais-tu ?
 + La randomisation équilibre aussi les facteurs inconnus ⇄ L’appariement équilibre les facteurs inconnus
+~ Comparabilité de deux bras, l’un plus âgé que l’autre : vrai ou faux ?
 
 @ lot-323-24
 = Associez chaque schéma d’essai à sa caractéristique. ⇒ Croisé → chaque patient reçoit les deux traitements
@@ -9234,6 +9241,7 @@ x Au-dessus de 10 g/dL on transfuse souvent ⇄ Au-dessus de 10 g/dL on transfus
 = Anémie ferriprive à 3 semaines d’une prothèse de hanche : quel traitement ? ⇒ Fer injectable
 ~ Prothèse dans 3 semaines et manque de fer : comment corriger vite ?
 ~ Anémie par carence martiale juste avant une chirurgie : quelle voie pour le fer ?
+~ Ferritine à 8, opération dans vingt jours : sous quelle forme apporter le fer ?
 
 @ r61-tf-g-enf1
 = Enfant : volume de CGR élevant l’hémoglobine d’environ 1 g/dL ? ⇒ 3 à 4 mL/kg
@@ -11281,6 +11289,7 @@ x On masse dix minutes avant d’insuffler ⇄ On associe insufflations et massa
 = Ordonne la séquence habituelle de l’arrêt hypoxique de l’enfant ⇒ Hypoxie, bradycardie, asystolie
 ~ Enfant qui manque d’air : comment arrive-t-il à l’arrêt ? Remets en ordre.
 ~ Du manque d’oxygène au tracé plat : remets en ordre.
+~ Bronchiolite qui s’épuise : quels événements précèdent l’arrêt cardiaque ?
 
 @ r61-acr-ped-med
 = Associe chaque traitement pédiatrique à sa dose ⇒ Adrénaline 10 µg/kg, choc 4 J/kg
@@ -11291,6 +11300,7 @@ x On masse dix minutes avant d’insuffler ⇄ On associe insufflations et massa
 = Gestes des premières minutes d’un arrêt pédiatrique ? ⇒ Cinq insufflations initiales ; Ventilation au masque en oxygène pur ; DAE avec électrodes pédiatriques ; Voie intra-osseuse si pas de veine
 ~ Enfant en arrêt : que faire dans les premières minutes ?
 ~ RCP d’un enfant : quels gestes débuter ?
+~ Nourrisson inerte sans pouls : par quels gestes commencer ?
 
 @ r61-acr-r-def1
 = Arrêt cardiaque, pouls et gasps : vrai ou faux ? ⇒ Évaluer
@@ -12993,6 +13003,7 @@ x On assoit le blessé pour l’examiner ⇄ On garde le blessé allongé, tête
 = Hémorragie d’un membre non contrôlée par compression directe : quel geste ? ⇒ Garrot
 ~ On appuie mais la jambe saigne toujours à flots : que poser ?
 ~ Membre arraché, sang en jet : quel geste sauve ?
+~ Plaie de la cuisse, le pansement compressif ne suffit pas : que faire ?
 
 @ r61-trau-gravite
 = Critères physiologiques de Vittel ? ⇒ Glasgow inférieur à 13 ; PAS inférieure à 90 mmHg ; SpO2 inférieure à 90 %
@@ -14872,6 +14883,7 @@ x Une bouche intacte exclut une brûlure de l’œsophage ⇄ Une bouche intacte
 ~ Charbon activé : quand est-il utile ?
 ~ Donner du charbon : tri du vrai et du faux.
 x Il est donné au comateux non intubé ⇄ Il est évité chez le comateux non intubé
+~ Un adsorbant noir à avaler contre un toxique : vrai ou faux ?
 
 @ r61-tox-g-drog1
 = Consommateur chronique de cannabis, vomissements cycliques soulagés par douches chaudes : diagnostic ? ⇒ Syndrome d’hyperémèse cannabinoïde
@@ -16196,6 +16208,7 @@ x Un œdème du visage isolé suffit au diagnostic ⇄ Il faut une atteinte resp
 = Angiœdème bradykinique : caractéristiques ? ⇒ Absence d’urticaire ; Durée de 2 à 5 jours ; Crises abdominales
 ~ Angiœdème à bradykinine : quels traits ?
 ~ Gonflement qui résiste aux corticoïdes : quels traits évocateurs ?
+~ Lèvres gonflées sous IEC, sans plaque : quels autres traits ?
 
 @ r61-anaph-e-brad1
 = Angiœdème bradykinique : durée habituelle d’une crise ? ⇒ 2 à 5 jours
@@ -16835,6 +16848,7 @@ x Une diarrhée exclut le diagnostic ⇄ Une diarrhée peut en faire partie
 ~ Infarctus ST+ : combien de minutes au plus pour choisir l’angioplastie ?
 ~ Angioplastie ou fibrinolyse : quel délai tranche ?
 - 60 minutes / 240 minutes
+~ Sus-décalage à l’ECG, salle de coronarographie éloignée : quel temps limite ?
 
 @ r61-sca-fibrinolyse
 = Fibrinolyse d’un SCA ST+ : vrai ou faux ? ⇒ Si angioplastie impossible en 120 min ; puis coronarographie
@@ -16918,6 +16932,7 @@ x Les femmes ne font pas d’infarctus ⇄ Les femmes consultent plus tard
 ~ SCA sans ST+ et choc : quel examen tout de suite ?
 ~ Tension effondrée pendant un SCA non ST+ : que faire en moins de 2 heures ?
 - IRM cardiaque / Angioscanner aortique
+~ Troponine élevée, marbrures, 75 de systolique : quel geste ne peut attendre ?
 
 @ r61-sca-ov4-ang1
 = Douleur thoracique d’effort depuis {3-6} mois, cédant au repos : diagnostic ? ⇒ Angor stable
@@ -20298,6 +20313,7 @@ x On attend le lendemain ⇄ C’est une urgence
 = Facteurs prédisposants de la confusion ? ⇒ Troubles cognitifs préexistants ; Déficit auditif ; Polymédication ; Dénutrition
 ~ Quels patients deviennent facilement confus ?
 ~ Confusion : quels terrains fragiles ?
+~ Chez qui une simple infection urinaire suffit-elle à désorienter ?
 
 @ r61-cfs-formes
 = Associe chaque forme de confusion à sa présentation ⇒ Appariement formes de confusion
@@ -23855,6 +23871,7 @@ x Tout abcès simple est hospitalisé ⇄ Un abcès simple se soigne en ambulato
 ~ Deux jambes rouges, pas de fièvre : à quoi penser ?
 ~ Rougeur symétrique des jambes, patient apyrétique : quelle origine ?
 - Gangrène gazeuse / Lymphangite double
+~ Les deux jambes rouges, 37 °C, CRP normale : quelle origine privilégier ?
 
 @ r61-gjr-ov3-bul1
 = Érysipèle de jambe fébrile, quelques bulles superficielles : signification ? ⇒ Fréquentes, sans gravité isolée
@@ -23929,6 +23946,7 @@ x Une crépitation est attendue ⇄ Une crépitation alarme
 ~ Éviter que l’érysipèle revienne sans cesse : quel médicament ?
 ~ Quelle injection ou prise au long cours prévient l’érysipèle récidivant ?
 - Colchicine / Antihistaminique
+~ Quatrième érysipèle en deux ans malgré la contention : que prescrire au long cours ?
 
 @ r61-gjr-s3-nec1
 = Grosse jambe rouge, douleur intense disproportionnée : diagnostic à craindre ? ⇒ Dermohypodermite nécrosante
@@ -24854,6 +24872,7 @@ x Le néphroblastome domine chez l’adulte ⇄ Le carcinome à cellules claires
 ~ La pré-éclampsie, la suite : vrai ou faux ?
 ~ Que devient une pré-éclampsie ? Vrai ou faux ?
 + Un HELLP peut la compliquer ⇄ Une hypotension peut la compliquer
+~ Tension à 160 et protéinurie : comment évolue cette maladie ? Vrai ou faux ?
 
 @ r61-ebm-x2-per1
 = Pertinence clinique d’un essai : vrai ou faux ? ⇒ Vrai/Faux
@@ -24870,6 +24889,7 @@ x Un placebo est préféré malgré un traitement validé ⇄ Un traitement vali
 ~ Combien le traitement change-t-il les choses ? Vrai ou faux ?
 x Le p en donne la mesure ⇄ L’intervalle de confiance en donne la précision
 x Une réduction relative suffit à juger ⇄ La réduction absolue complète la réduction relative
+~ La taille de l’effet, au-delà du petit p : vrai ou faux ?
 
 @ r61-mb-m3-os1
 = Suspicion de fracture de membre : vrai ou faux ? ⇒ Vrai/Faux
@@ -25130,6 +25150,7 @@ x Une réduction relative suffit à juger ⇄ La réduction absolue complète la
 = Classe les étapes de la filiation adénome-cancer. ⇒ Muqueuse normale, adénome, dysplasie de haut grade, cancer intramuqueux, cancer invasif
 ~ De la muqueuse saine au cancer du côlon : quelle séquence ?
 ~ Cancérogenèse colique : remets les stades dans l’ordre.
+~ Un polype oublié quinze ans : par quels stades passe-t-il ?
 
 @ r61-mb-m3-ini1
 = Traumatisé sévère : remettre la prise en charge initiale dans l’ordre ⇒ Ordre
@@ -25469,6 +25490,7 @@ x Le risque de myélome est de 20 % par an ⇄ Le risque de myélome est de 1 % 
 ~ Erreur dans la prise en charge médicamenteuse : vrai ou faux ?
 + Elle peut survenir à la dispensation ⇄ Elle se limite à la prescription
 + Une erreur interceptée se déclare aussi ⇄ Une erreur interceptée est sans intérêt
+~ Dix fois la dose par mégarde : comment définir cette erreur ? Vrai ou faux ?
 
 @ r61-iatr-m3-err1
 = Définition et exemples d’erreurs médicamenteuses graves : vrai ou faux ? ⇒ Vrai/Faux
@@ -25476,6 +25498,7 @@ x Le risque de myélome est de 20 % par an ⇄ Le risque de myélome est de 1 % 
 ~ Never events : vrai ou faux ?
 + Un anticoagulant mal surveillé en fait partie ⇄ Une diarrhée sous antibiotique en fait partie
 + Une injection intrathécale par erreur en fait partie ⇄ Un retard de 10 minutes en fait partie
+~ Chlorure de potassium en bolus : l’erreur à ne jamais voir, vrai ou faux ?
 
 @ r61-mb-s2-tc1
 = Imagerie d’un traumatisme crânien léger : vrai ou faux ? ⇒ Vrai/Faux
@@ -25498,6 +25521,7 @@ x Une seule incidence suffit pour un os long ⇄ Deux incidences sont faites pou
 ~ Leucémie avant 10 ans : vrai ou faux ?
 x Un corticoïde d’essai est anodin ⇄ Un corticoïde masque le diagnostic
 x L’hémogramme est normal ⇄ Une ou plusieurs cytopénies sont fréquentes
+~ Blastes dans la moelle d’un enfant de 4 ans : vrai ou faux ?
 
 @ r61-iatr-x2-con1
 = Médicaments contrefaits : vrai ou faux ? ⇒ Vrai/Faux
@@ -25513,6 +25537,7 @@ x Le dosage affiché est fiable ⇄ Un toxique peut remplacer le principe actif
 ~ Insu de l’allocation dans un essai : vrai ou faux ?
 + Une randomisation centralisée la garantit ⇄ Une liste affichée au mur la garantit
 + Elle reste possible sans placebo ⇄ Elle suppose un placebo
+~ Allocation gardée secrète par un serveur central : vrai ou faux ?
 
 @ r61-hmen-w2-exc1
 = Anévrisme intracrânien rompu : vrai ou faux ? ⇒ Vrai/Faux
@@ -25520,6 +25545,7 @@ x Le dosage affiché est fiable ⇄ Un toxique peut remplacer le principe actif
 ~ HSA par rupture, sécuriser l’anévrisme : vrai ou faux ?
 x L’exclusion attend 3 semaines ⇄ L’exclusion se fait dans les 24 à 72 heures
 x La nimodipine remplace la chirurgie ⇄ La nimodipine prévient l’ischémie retardée
+~ Coils ou clip après une rupture : vrai ou faux ?
 
 @ r61-tox-o3-bzd2
 = Intoxication aux benzodiazépines : clinique, vrai ou faux ? ⇒ Vrai/Faux
@@ -26566,6 +26592,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Taille de l’effet : que mesure-t-elle ?
 ~ Quelle notion décrit l’importance d’une différence, au-delà du p ?
 - La taille de l’échantillon / Le risque de première espèce / La durée du suivi
+~ p < 0,001 mais bénéfice minuscule : que chiffre la taille de l’effet ?
 
 @ lot-323-18
 = Baisse significative de la PAS de 1 mmHg sur 20 000 patients. Que conclure ? ⇒ Significatif, peu pertinent
@@ -26689,12 +26716,14 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Comment agit l’antidote du paracétamol ?
 ~ N-acétylcystéine : que reconstitue-t-elle dans le foie ?
 - Inhibe les cyclo-oxygénases / Alcalinise les urines / Bloque les récepteurs opioïdes
+~ Paracétamol en excès : quelle réserve hépatique la N-acétylcystéine reconstitue-t-elle ?
 
 @ r61-tox-g3-pc1
 = Adulte : dose de paracétamol potentiellement hépatotoxique en une prise ? ⇒ ≥ 150 mg/kg
 ~ À partir de quelle dose le paracétamol menace-t-il le foie d’un adulte ?
 ~ Paracétamol en une prise : quel seuil toxique par kilo ?
 - ≥ 100 mg/kg / ≥ 30 mg/kg / ≥ 300 mg/kg
+~ Femme de 60 kg, une boîte de paracétamol d’un coup : quel seuil par kilo ?
 
 @ r61-cfs-n2-cam1
 = Outil clinique rapide de dépistage de la confusion ? ⇒ CAM
@@ -26823,18 +26852,21 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Hémorragie et trauma crânien grave : quelle pression maintenir ?
 ~ Traumatisé crânien qui saigne : pas d’hypotension permissive, quelle cible ?
 - PAM ≥ 50 mmHg / PAM 60 à 65 mmHg / PAS ≥ 180 mmHg
+~ Glasgow à 6 et bassin instable : quelle pression artérielle moyenne exiger ?
 
 @ r61-tos-a3-mk1
 = Lésion osseuse suspecte : place des marqueurs tumoraux ? ⇒ Sans valeur diagnostique (hors PSA)
 ~ Tumeur osseuse : faut-il doser les marqueurs ?
 ~ Devant une image osseuse suspecte, que valent les marqueurs tumoraux ?
 - Précisent le grade histologique / Dispensent du scanner / Guident le site de biopsie
+~ ACE et CA 19-9 devant une ostéolyse : que valent-ils ?
 
 @ r61-tos-q3-ca1
 = Lésion osseuse suspecte : valeur diagnostique du CA 15-3 ? ⇒ Aucune
 ~ CA 15-3 élevé et image osseuse : que conclure ?
 ~ Métastase osseuse possible : que prouve un CA 15-3 ?
 - Affirme un myélome / Localise le cancer primitif / Date la métastase
+~ Vertèbre suspecte chez une femme : quelle confirmation attendre du CA 15-3 ?
 
 @ lot-325-18
 = Définition d’un médicament falsifié ? ⇒ Fausse identité ou origine
@@ -26848,12 +26880,14 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Tension haute, pouls lent et respiration irrégulière : quel nom ?
 ~ Quelle réaction annonce un engagement cérébral ?
 - Triade de Virchow / Triade de Whipple / Syndrome de Wallenberg
+~ 210/110, 42 battements, respiration anarchique : comment nomme-t-on ce phénomène ?
 
 @ r61-tf-g3-cp1
 = Hémorragie active chez un thrombopénique : seuil plaquettaire visé ? ⇒ 50 G/L
 ~ Saignement et plaquettes basses : au-dessus de quel taux remonter ?
 ~ Transfuser des plaquettes devant une hémorragie : quel objectif ?
 - 20 G/L / 200 G/L / 30 G/L
+~ Hématémèse avec 22 G/L de plaquettes : quel taux atteindre ?
 
 @ lot-323-17
 = Quel biais l’assignation secrète du traitement prévient-elle ? ⇒ Biais de sélection
@@ -26873,12 +26907,14 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Qu’assure le secret d’allocation dans un essai ?
 ~ Enveloppes opaques avant inclusion : que protègent-elles ?
 - Absence de perdus de vue / Puissance suffisante / Juge ignorant le traitement en fin d’étude
+~ Randomisation par serveur : qu’ignore l’investigateur, et à quel moment ?
 
 @ lot-341-11
 = Méthode privilégiée pour exclure un anévrisme rompu quand elle est possible ? ⇒ Embolisation endovasculaire par coils
 ~ Anévrisme cérébral rompu : quel geste choisir en premier ?
 ~ Sécuriser un anévrisme après hémorragie méningée : quelle technique ?
 - Radiochirurgie stéréotaxique / Ligature de la carotide / Pose d’une dérivation seule
+~ Sang méningé, anévrisme de la communicante antérieure : quel traitement en radiologie ?
 
 @ r61-ccr-e3-bil1
 = Cancer du rectum : examen du bilan locorégional ? ⇒ IRM pelvienne
@@ -27541,76 +27577,91 @@ x La dilution est faible ⇄ La dilution est extrême
 = Enfant : signes évocateurs de leucémie aiguë ? ⇒ Douleurs osseuses ; Purpura ; Hépatosplénomégalie
 ~ Enfant fatigué : quels signes font craindre une leucémie ?
 ~ Quels signes d’examen évoquent une leucémie chez un enfant ?
+~ Pâleur et fatigue à 5 ans : quels autres signes chercher ?
 
 @ r61-lam-l3-enf1
 = Leucémie aiguë de l’enfant : circonstances évocatrices ? ⇒ Refus de marcher ; Ecchymoses inexpliquées ; Masse médiastinale
 ~ Leucémie de l’enfant : dans quels contextes y penser ?
 ~ Quelles plaintes d’enfant cachent une leucémie aiguë ?
+~ Il boite, il a des bleus : quels tableaux révèlent des blastes ?
 
 @ r61-lam-o3-enf1
 = Enfant : signes devant faire évoquer une leucémie aiguë ? ⇒ Refus de marcher par douleurs osseuses ; Purpura ; Adénopathies diffuses ; Masse médiastinale
 ~ Pédiatrie : quels signes mènent à demander un hémogramme urgent ?
 ~ Suspecter une leucémie chez un enfant : sur quels signes ?
+~ 4 ans, hémogramme à demander ce soir : devant quels signes ?
 
 @ r61-lam-q3-enf1
 = Leucémie aiguë de l’enfant : signes ou situations évocateurs ? ⇒ Augmentation du volume testiculaire ; Fièvre persistante ; Syndrome de lyse au diagnostic
 ~ Blastes chez l’enfant : quels signes avant la prise de sang ?
 ~ Leucémie infantile : quels éléments cliniques d’alerte ?
+~ Hémopathie maligne du garçon : quels éléments d’alerte ?
 
 @ r61-mb-g3-pre1
 = Traumatisé sévère hémorragique en préhospitalier : mesures ? ⇒ Garrot si hémorragie de membre ; Ceinture pelvienne ; Prévention de l’hypothermie
 ~ Accidenté qui saigne : que faire avant l’hôpital ?
 ~ Hémorragie traumatique sur les lieux : quels gestes ?
+~ Moto contre voiture, il saigne et a froid : que fait le SMUR ?
 
 @ lot-323-15
 = Quels biais l’insu (aveugle) permet-il de limiter ? ⇒ Biais de suivi ; Biais d’évaluation du critère de jugement ; Effet placebo différentiel
 ~ Double aveugle : contre quels biais protège-t-il ?
 ~ Que limite l’insu dans un essai ?
+~ Ni le patient ni le médecin ne savent : quelles erreurs évite-t-on ?
 
 @ r61-ira-d3-dial1
 = IRA : indications de dialyse en urgence ? ⇒ Hyperkaliémie menaçante résistante ; OAP résistant aux diurétiques ; Péricardite urémique
 ~ Quand dialyser en urgence une IRA ?
 ~ IRA : quelles situations imposent l’épuration extrarénale ?
+~ Anurie, potassium à 7,2, poumons noyés : quand appeler la dialyse ?
 
 @ r61-tos-biologie
 = Bilan biologique devant une lésion osseuse lytique de l’adulte ? ⇒ Calcémie ; Électrophorèse des protéines sériques ; Chaînes légères libres sériques ; PSA chez l’homme
 ~ Trou dans l’os d’un adulte : que demander au laboratoire ?
 ~ Image lytique : quel bilan sanguin et urinaire ?
+~ Fracture sur une zone de lyse : quels tubes prélever ?
 
 @ r61-tos-f3-bio1
 = Lyse osseuse tumorale : anomalies biologiques attendues ? ⇒ Hypercalcémie ; PTH basse
 ~ Métastases osseuses lytiques : que montre la biologie ?
 ~ Os détruit par une tumeur : quelles anomalies sanguines ?
+~ Confusion et soif, os rongé par les métastases : quel profil sanguin ?
 
 @ r61-tos-m3-bio1
 = Lésion osseuse lytique suspecte : bilan biologique ? ⇒ Calcémie ; Immunofixation des protéines sériques ; Chaînes légères libres sériques
 ~ Lacune osseuse inquiétante : quelles analyses ?
 ~ Os suspect à la radio : par quels dosages commencer ?
+~ Vertèbre lytique : quelles analyses demander le premier jour ?
 
 @ r61-tos-o3-bio2
 = Ostéolyse découverte à la radio : examens sanguins et urinaires à demander ? ⇒ Électrophorèse des protéines ; Calcémie ; PSA chez l’homme ; Chaînes légères libres
 ~ Radio montrant une ostéolyse : quelles analyses de sang et d’urine ?
 ~ Ostéolyse inexpliquée : quel bilan de laboratoire ?
+~ Crâne à l’emporte-pièce sur le cliché : que demander au biologiste ?
 
 @ r61-tos-r3-mye1
 = Lésion osseuse lytique du sujet âgé : examens biologiques recherchant un myélome ? ⇒ Électrophorèse des protéines sériques ; Immunofixation ; Chaînes légères libres sériques
 ~ Ostéolyse à 75 ans : quelles analyses dépistent un myélome ?
 ~ Myélome possible : que doser devant une lacune osseuse ?
+~ Anémie, mal de dos et lacunes à 78 ans : que demander au laboratoire ?
 
 @ r61-coma-f3-urg1
 = Coma inexpliqué : gestes immédiats ? ⇒ Glycémie capillaire ; Liberté des voies aériennes ; Thiamine si alcoolisme
 ~ Comateux sans cause évidente : que faire aussitôt ?
 ~ Coma : quels gestes dans les premières minutes ?
+~ Glasgow à 5 dans la rue : que faire avant même le diagnostic ?
 
 @ r61-tf-x2-zcp1
 = Fracture du zygoma : complications ? ⇒ Hypoesthésie V2 ; Limitation d’ouverture buccale ; Diplopie
 ~ Pommette cassée : quelles complications ?
 ~ Que peut entraîner une fracture du zygoma ?
+~ Coup de poing sur la joue : quelles conséquences sur l’œil, le nerf, la bouche ?
 
 @ r61-tf2-zygoma-compl
 = Séquelles possibles d’une fracture du zygoma ? ⇒ Enfoncement de la pommette ; Hypoesthésie sous-orbitaire persistante ; Énophtalmie ; Diplopie
 ~ Fracture de la pommette : quelles traces peuvent rester ?
 ~ Zygoma mal consolidé : quelles séquelles ?
+~ Malaire opéré trop tard : que garde le patient ?
 
 @ lot-301-15
 = Bilan initial d’un adénocarcinome colique prouvé ? ⇒ Scanner thoraco-abdomino-pelvien injecté ; Dosage de l’ACE ; Coloscopie totale
@@ -28763,11 +28814,13 @@ x La dilution est faible ⇄ La dilution est extrême
 = Associe chaque atteinte respiratoire à son traitement complémentaire. ⇒ Bronchospasme : salbutamol ; œdème laryngé : adrénaline nébulisée ; asphyxie : intubation
 ~ Anaphylaxie respiratoire : que donner après l’adrénaline ?
 ~ Bronches ou larynx : quel traitement ajouter ?
+~ Adrénaline faite, il siffle ou stridule encore : que nébuliser ?
 
 @ r61-anaph-d3-resp1
 = Atteinte respiratoire anaphylactique et traitement complémentaire : appariez. ⇒ Appariement
 ~ Choc allergique et respiration : quel traitement ajouter ?
 ~ Anaphylaxie : quel complément selon la gêne respiratoire ?
+~ Sifflements ou voix étouffée après une piqûre de guêpe : quel aérosol ?
 
 @ lot-325-02
 = Enjeux du risque iatrogène : vrai ou faux ? ⇒ Cause fréquente d’hospitalisation, surtout chez le sujet âgé, souvent évitable
@@ -28990,31 +29043,37 @@ x La dilution est faible ⇄ La dilution est extrême
 = Associe chaque erreur médicamenteuse à son mécanisme. ⇒ Confusion de noms : sound-alike ; virgule mal placée : erreur de dose ; oubli à l’entrée : défaut de conciliation
 ~ Erreurs de médicament : quel mécanisme dans chaque cas ?
 ~ Relie chaque incident médicamenteux à ce qui l’explique.
+~ Noms voisins, virgule oubliée, mauvaise voie : quel mécanisme d’erreur ?
 
 @ r61-iatr-o3-err1
 = Associer chaque erreur médicamenteuse à son étape ⇒ Appariement
 ~ À quelle étape du circuit survient chaque erreur ?
 ~ Relie chaque erreur de médicament au moment où elle naît.
+~ Mauvaise ordonnance, mauvais flacon, oubli : à quelle étape ?
 
 @ r61-mb-n3-preh1
 = Associer chaque lésion à la mesure préhospitalière adaptée ⇒ Appariement
 ~ Blessé grave avant l’hôpital : quel geste pour chaque lésion ?
 ~ Relie chaque traumatisme à la mesure à prendre sur place.
+~ Jambe arrachée, bassin mobile, thorax soufflant : quel geste pour chacun ?
 
 @ lot-325-13
 = Associe chaque vigilance à son objet. ⇒ Pharmacovigilance : médicaments ; matériovigilance : dispositifs médicaux ; hémovigilance : produits sanguins
 ~ Vigilances sanitaires : que surveille chacune ?
 ~ Relie chaque vigilance aux produits qu’elle suit.
+~ Sang, médicament, dispositif médical : quelle vigilance pour chacun ?
 
 @ r61-tf-n3-plq1
 = Associer chaque situation au seuil de transfusion plaquettaire ⇒ Appariement
 ~ Transfuser des plaquettes : quel seuil dans chaque situation ?
 ~ Relie chaque patient à son seuil de transfusion plaquettaire.
+~ Aplasie, biopsie, neurochirurgie : à partir de quel taux transfuser ?
 
 @ r61-syn-y2-mec1
 = Associer chaque syncope à son mécanisme. ⇒ Appariement
 ~ Syncopes : quel mécanisme pour chaque cause ?
 ~ Relie chaque type de syncope à ce qui la provoque.
+~ Vagale, dysautonomique, sténose aortique : pourquoi perd-on connaissance ?
 
 @ r61-ttes-e3-mark1
 = Marqueur tumoral et tumeur testiculaire : appariez. ⇒ Appariement
@@ -29671,6 +29730,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Associer chaque signe chez un comateux à l’urgence extrême ⇒ Appariement
 ~ Coma et urgence extrême : que faire ou penser devant chaque signe ?
 ~ Relie chaque signe vital du comateux à sa réponse immédiate.
+~ Purpura, myosis, mydriase unilatérale : quelle réponse immédiate chez un comateux ?
 
 @ lot-301-01
 = Range chaque tumeur colorectale : bénigne ou maligne ? ⇒ Adénocarcinome majoritaire parmi les malignes ; adénome, polype hyperplasique bénins
@@ -29734,6 +29794,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Range ces caractéristiques : angiœdème histaminique ou bradykinique ? ⇒ Bradykinique : sans urticaire, durable, abdominal, IEC, résistant aux antihistaminiques
 ~ Angiœdème : histaminique ou bradykinique ?
 ~ À quel angiœdème appartient chaque trait ?
+~ Avec ou sans urticaire : quel médiateur gonfle ce visage ?
 
 @ lot-347-10
 = Classez chaque situation : contre-indique la sonde urétrale ou le cathéter sus-pubien ? ⇒ Prostatite aiguë → pas de sonde urétrale
@@ -29889,11 +29950,13 @@ x La dilution est faible ⇄ La dilution est extrême
 = Circuit du médicament à l’hôpital : ordre des étapes. ⇒ Ordre
 ~ Médicament à l’hôpital : du médecin au patient, quelles étapes ?
 ~ Ordonne le trajet d’un médicament hospitalier.
+~ De l’ordonnance au lit du malade : quel trajet pour un comprimé ?
 
 @ r61-coma-m3-urg1
 = Coma : remettre les premiers gestes dans l’ordre ⇒ Ordre
 ~ Patient dans le coma : quels gestes, dans quel ordre ?
 ~ Ordonne les priorités devant un coma.
+~ Inconscient, Glasgow à 6 : par quoi commencer, puis continuer ?
 
 @ lot-313-07
 = Ordonnez la démarche diagnostique devant une masse testiculaire. ⇒ Examen clinique puis échographie scrotale
@@ -32123,6 +32186,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quelle quantité de sucre rapide avaler en cas d’hypoglycémie ?
 ~ Diabétique tremblant, glycémie à 0,55 g/L, morceaux de 5 g : combien en grammes ?
 - 1 g / 30 g / 100 g
+~ Sueurs et glycémie à 0,50 : combien de sucre donner par la bouche ?
 
 @ r61-v71-342-03
 = Pression qui chute debout malgré une bonne hydratation : quel dispositif porter ? ⇒ Bas de contention
@@ -33853,6 +33917,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Comment nomme-t-on le tissu qui souffre mais n’est pas encore mort ?
 ~ NIHSS à 16, petite lésion en diffusion, grand trouble de perfusion : que sauver ?
 - Gliose / Œdème vasogénique / Cicatrice
+~ Hémiplégie depuis deux heures : comment s’appelle le tissu encore récupérable ?
 
 @ r61-v71-312-17
 = Ganglion de Troisier : où siège-t-il ? ⇒ Creux sus-claviculaire
@@ -34847,6 +34912,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Comment éviter des artefacts cosmétiques sur le cliché du sein ?
 ~ Mammographie demain matin, elle demande comment se préparer : que répondre ?
 - Boire deux litres d’eau / Arrêter l’aspirine / Porter un bijou repère
+~ Fausses microcalcifications sous l’aisselle : quel conseil les aurait évitées ?
 
 @ r61-v71-312-27
 = À quoi ressemblent les calcifications d’un carcinome canalaire in situ ? ⇒ Fines, irrégulières, groupées
@@ -34961,6 +35027,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Levée d’inhibition sous antidépresseur : quel risque ?
 ~ 16 ans, fluoxétine depuis huit jours, plus agité : que craindre ?
 - Bouffée hallucinatoire / Convulsions fébriles / Retard pubertaire
+~ Adolescent déprimé sous ISRS : pourquoi le revoir chaque semaine ?
 
 @ r61-v71-330-30
 = Quel syndrome suit l’arrêt sans paliers d’un ISRS à demi-vie courte ? ⇒ Syndrome de discontinuation
