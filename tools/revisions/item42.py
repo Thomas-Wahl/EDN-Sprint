@@ -756,3 +756,24 @@ C(Carte("v71-042-14", "042-02", "mecanismes", "Quand le cerveau coupe les cycles
     "Mécanisme",
     "Le retour à un bilan énergétique normal la restaure.",
     ("Collège national des gynécologues et obstétriciens français (CNGOF) · Référentiel de gynécologie, item 42", "https://www.cngof.fr"), saisie=unique("+Baisse de pulsatilité de la GnRH", "Épuisement prématuré du stock de follicules", "Hypersécrétion de prolactine", "Excès d’androgènes ovariens")))
+C(Carte("v71-042-15", "042-07", "maladies", "Ne sent pas les fleurs", "unique", 2,
+    "Défaut de migration des neurones à GnRH et odorat absent : quel syndrome ?",
+    ["Syndrome de Kallmann"],
+    ["Bulbes olfactifs absents", "Hypogonadisme"],
+    "Syndrome",
+    "L’IRM montre l’agénésie des bulbes olfactifs.",
+    ("Collège des enseignants d’endocrinologie (CEEDMM) · Aménorrhée et hyperprolactinémie", "https://www.sfendocrino.org"), saisie=unique("+Syndrome de Kallmann", "Syndrome de Rokitansky", "Syndrome de Klinefelter", "Syndrome d’Asherman")))
+C(Carte("v71-042-16", "042-07", "etiologies", "Trop de sport, pas assez d’assiette", "unique", 1,
+    "Marathonienne, IMC à 17, règles absentes : quelle cause ?",
+    ["Aménorrhée hypothalamique fonctionnelle"],
+    ["Déficit énergétique", "Stress"],
+    "Cause",
+    "Reprendre du poids rétablit les cycles.",
+    ("Collège des enseignants d’endocrinologie (CEEDMM) · Aménorrhée et hyperprolactinémie", "https://www.sfendocrino.org"), saisie=unique("+Aménorrhée hypothalamique fonctionnelle", "Syndrome des ovaires polykystiques", "Ménopause précoce", "Synéchies")))
+C(Carte("v71-042-17", "042-07", "biologie", "Des gonadotrophines trop calmes", "unique", 2,
+    "Insuffisance hypophysaire : quel profil gonadique chez la femme ?",
+    ["Œstradiol bas, FSH-LH inadaptées"],
+    ["Pas de réponse au manque", "IRM hypophysaire"],
+    "Profil",
+    "Des gonadotrophines « normales » sont ici anormales.",
+    ("Collège des enseignants d’endocrinologie (CEEDMM) · Aménorrhée et hyperprolactinémie", "https://www.sfendocrino.org"), saisie=unique("+Œstradiol bas, FSH-LH inadaptées", "Œstradiol bas, FSH très haute", "FSH et LH élevées", "Progestérone haute")))

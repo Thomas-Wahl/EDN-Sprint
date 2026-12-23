@@ -486,3 +486,24 @@ C(Carte("v71-089-13", "089-09", "imagerie", "Tracé plat, grand volume", "unique
     "Anomalie",
     "Avec un volume normal, la même courbe évoque une otite séromuqueuse.",
     ("Collège français d’ORL et de chirurgie cervico-faciale · Référentiel, item 89 Altération de la fonction auditive", "https://www.orlfrance.org"), saisie=unique("+Perforation", "Liquide derrière", "Bouchon", "Rétraction")))
+C(Carte("v71-089-14", "089-05", "imagerie", "Un plat pays", "unique", 1,
+    "Épanchement derrière le tympan : quelle forme prend le tympanogramme ?",
+    ["Courbe plate"],
+    ["Type B de Jerger", "Glue"],
+    "Forme",
+    "Une perforation donne la même forme, avec un grand volume.",
+    ("Collège français d’ORL et de chirurgie cervico-faciale · Référentiel, item 89 Altération de la fonction auditive", "https://www.orlfrance.org"), saisie=unique("+Courbe plate", "Pic centré à zéro", "Pic décalé vers la droite", "Pic très ample")))
+C(Carte("v71-089-15", "089-05", "imagerie", "L’oreille qui aspire son tympan", "unique", 2,
+    "Pic de tympanogramme à -250 daPa : quelle structure fonctionne mal ?",
+    ["Trompe d’Eustache"],
+    ["Type C", "Dépression de la caisse"],
+    "Structure",
+    "La caisse se met en dépression quand l’air ne se renouvelle plus.",
+    ("Collège français d’ORL et de chirurgie cervico-faciale · Référentiel, item 89 Altération de la fonction auditive", "https://www.orlfrance.org"), saisie=unique("+Trompe d’Eustache", "Articulation stapédienne", "Cochlée", "Muscle de l’étrier")))
+C(Carte("v71-089-16", "089-05", "imagerie", "Pas seulement le tympan", "unique", 2,
+    "Surdité de transmission, otoscopie normale : que teste l’impédancemétrie ?",
+    ["Compliance tympano-ossiculaire"],
+    ["Réflexe stapédien", "Examen objectif"],
+    "Mesure",
+    "L’abolition du réflexe stapédien oriente vers une otospongiose.",
+    ("Collège français d’ORL et de chirurgie cervico-faciale · Référentiel, item 89 Altération de la fonction auditive", "https://www.orlfrance.org"), saisie=unique("+Compliance tympano-ossiculaire", "Seuil auditif du nerf cochléaire", "Discrimination vocale", "Équilibre")))

@@ -470,3 +470,10 @@ C(Carte("v71-284-08", "284-02", "scores", "Familles du SII", "unique", 5,
     "Nombre",
     "La dernière est inclassable. Le sous-type guide le traitement.",
     ("Lacy BE et al. Bowel disorders (Rome IV). Gastroenterology 2016;150:1393-407", "https://doi.org/10.1053/j.gastro.2016.02.031"), saisie=unique("+4", "2", "6", "8")))
+C(Carte("v71-284-09", "284-08", "medicaments", "Calmer le ventre", "unique", 1,
+    "Phloroglucinol, mébévérine, trimébutine : quelle classe ?",
+    ["Antispasmodique"],
+    ["Douleur du côlon irritable", "Essai d’un mois"],
+    "Classe",
+    "Un régime pauvre en FODMAP peut s’y ajouter.",
+    ("SNFGE · Recommandations françaises sur la prise en charge du syndrome de l’intestin irritable, 2022", "https://www.snfge.org"), saisie=unique("+Antispasmodique", "Antiacide", "Prokinétique", "Antisécrétoire")))

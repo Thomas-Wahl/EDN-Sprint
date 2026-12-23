@@ -529,3 +529,10 @@ C(Carte("v71-031-01", "031-04", "seuils", "Trop, c’est trop", "unique", 3,
     "Nombre",
     "On réduit ou on arrête l’ocytocine.",
     ("CNGOF · Gynécologie obstétrique, référentiel du Collège, item 31 Accouchement, délivrance et suites de couches ; RPC prévention de la protraction du travail (2020)", "https://www.cngof.fr"), saisie=unique("+5", "10", "15", "2")))
+C(Carte("v71-031-02", "031-14", "seuils", "Le rendez-vous d’après", "unique", 1,
+    "Visite postnatale obligatoire : à quelle échéance après la naissance ?",
+    ["6 à 8 semaines"],
+    ["Contraception", "Examen du périnée"],
+    "Échéance",
+    "On y aborde contraception, périnée et moral.",
+    ("CNGOF · Gynécologie obstétrique, référentiel du Collège, item 31 Accouchement, délivrance et suites de couches ; RPC prévention de la protraction du travail (2020)", "https://www.cngof.fr"), saisie=unique("+6 à 8 semaines", "2 à 3 semaines", "4 à 5 mois", "9 à 10 jours")))

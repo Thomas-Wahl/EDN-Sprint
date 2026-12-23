@@ -873,3 +873,17 @@ C(Carte("v71-363-09", "363-17", "imagerie", "Le semi-lunaire isolé", "unique", 
     "Luxation",
     "Un quart sont manquées aux urgences.",
     ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 363", "https://www.sofcot.fr"), saisie=unique("+Périlunaire", "Radio-ulnaire distale", "Trapézo-métacarpienne", "Scapho-trapézienne")))
+C(Carte("v71-363-10", "363-09", "prises-en-charge", "Marcher pour survivre", "unique", 1,
+    "Hanche opérée chez l’âgé : quand faire le premier lever ?",
+    ["Dès le lendemain"],
+    ["Appui complet", "Kinésithérapie"],
+    "Moment",
+    "Le lever précoce réduit escarres, thromboses et confusion.",
+    ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 363", "https://www.sofcot.fr"), saisie=unique("+Dès le lendemain", "Après la cicatrisation cutanée", "Au dixième jour", "Après la radiographie du mois")))
+C(Carte("v71-363-11", "363-09", "medicaments", "Une perfusion par an", "unique", 2,
+    "Quel bisphosphonate se perfuse une fois par an ?",
+    ["Acide zolédronique"],
+    ["Clairance > 35 mL/min", "Vitamine D avant"],
+    "Médicament",
+    "La vitamine D est corrigée avant la perfusion.",
+    ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 363", "https://www.sofcot.fr"), saisie=unique("+Acide zolédronique", "Risédronate", "Dénosumab", "Alendronate")))

@@ -438,3 +438,17 @@ C(Carte("v70-098-04", "098-09", "medicaments", "Myasthénie", "unique", 7,
     "Pharmacologie",
     "Atropine si surdosage.",
     ("HAS · PNDS Myasthénie autoimmune (2015)", "https://www.has-sante.fr"), saisie=unique("+Diarrhée, crampes", "Constipation", "Dysphagie", "Bouche sèche")))
+C(Carte("v71-098-01", "098-06", "maladies", "Quand l’avaler devient dangereux", "unique", 1,
+    "Quelle urgence neuromusculaire traite-t-on par immunoglobulines ou échanges plasmatiques ?",
+    ["Crise myasthénique"],
+    ["Capacité vitale en baisse", "Réanimation"],
+    "Urgence",
+    "Elle est souvent déclenchée par une infection ou un médicament.",
+    ("HAS · PNDS Myasthénie autoimmune (2015)", "https://www.has-sante.fr"), saisie=unique("+Crise myasthénique", "Dystrophie de Duchenne", "Paralysie périodique", "Sclérose latérale amyotrophique")))
+C(Carte("v71-098-02", "098-06", "biologie", "Le thymus et la synapse", "unique", 2,
+    "Myasthénie avec thymome : quels anticorps trouve-t-on presque constamment ?",
+    ["Anti-récepteurs de l’acétylcholine"],
+    ["Scanner du thymus", "Forme généralisée"],
+    "Anticorps",
+    "Leur absence fait douter du thymome.",
+    ("HAS · PNDS Myasthénie autoimmune (2015)", "https://www.has-sante.fr"), saisie=unique("+Anti-récepteurs de l’acétylcholine", "Anti-canaux potassiques du cœur", "Anti-GQ1b", "Anti-Hu")))

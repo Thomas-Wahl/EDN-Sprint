@@ -923,3 +923,31 @@ C(Carte("v71-245-03", "245-25", "etiologies", "Naissance difficile", "unique", 7
     "Saignement",
     "L’échographie la distingue d’un neuroblastome : l’image régresse en quelques semaines.",
     ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, insuffisance surrénale de l’enfant ; HAS PNDS hyperplasie congénitale des surrénales 2021", "https://www.has-sante.fr"), saisie=unique("+Hémorragie surrénalienne", "Hémorragie du cordon", "Hématome sous-dural", "Hémorragie gastrique")))
+C(Carte("v71-245-04", "245-12", "prises-en-charge", "Quand rien ne passe par la bouche", "unique", 1,
+    "Insuffisant surrénalien qui vomit : comment s’administre l’hydrocortisone au domicile ?",
+    ["Sous-cutanée ou intramusculaire"],
+    ["100 mg", "Appel du 15"],
+    "Voie",
+    "L’entourage apprend ce geste.",
+    ("SFE 2017 · Consensus sur l’insuffisance surrénale de l’adulte (Ann Endocrinol 2017)", "https://doi.org/10.1016/j.ando.2017.10.001"), saisie=unique("+Sous-cutanée ou intramusculaire", "Suppositoire du soir", "Sublinguale", "Nébulisation")))
+C(Carte("v71-245-05", "245-12", "medicaments", "Un minéralocorticoïde de trop", "unique", 2,
+    "Que penser d’un minéralocorticoïde pendant les premières heures d’une crise surrénalienne ?",
+    ["Inutile"],
+    ["Effet minéralocorticoïde suffisant", "Reprise plus tard"],
+    "Attitude",
+    "À forte dose, l’hydrocortisone agit aussi sur le sodium.",
+    ("SFE 2017 · Consensus sur l’insuffisance surrénale de l’adulte (Ann Endocrinol 2017)", "https://doi.org/10.1016/j.ando.2017.10.001"), saisie=unique("+Inutile", "À doubler le premier jour", "À donner par voie veineuse", "À associer au potassium")))
+C(Carte("v71-245-06", "245-07", "biologie", "Un test trop tôt", "unique", 3,
+    "Synacthène normal deux semaines après une chirurgie hypophysaire : que craindre ?",
+    ["Faux négatif possible"],
+    ["Surrénales pas encore atrophiées", "Six semaines"],
+    "Interprétation",
+    "Les surrénales répondent encore pendant quelques semaines.",
+    ("SFE 2017 · Consensus sur l’insuffisance surrénale de l’adulte (Ann Endocrinol 2017)", "https://doi.org/10.1016/j.ando.2017.10.001"), saisie=unique("+Faux négatif possible", "Hypercorticisme débutant", "Allergie retardée", "Surdosage")))
+C(Carte("v71-245-07", "245-07", "medicaments", "Une grippe chez l’opéré de l’hypophyse", "unique", 1,
+    "Insuffisance corticotrope et 39 °C : comment adapter l’hydrocortisone ?",
+    ["Doubler ou tripler"],
+    ["Règle des jours de maladie", "Carte de patient"],
+    "Adaptation",
+    "La dose habituelle est reprise après guérison.",
+    ("SFE 2017 · Consensus sur l’insuffisance surrénale de l’adulte (Ann Endocrinol 2017)", "https://doi.org/10.1016/j.ando.2017.10.001"), saisie=unique("+Doubler ou tripler", "Garder la dose habituelle", "Arrêter trois jours", "Diviser par deux")))

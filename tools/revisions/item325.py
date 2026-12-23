@@ -1085,3 +1085,24 @@ C(Carte("v71-325-16", "325-10", "sante-publique", "Quatre métiers obligés", "u
     "Professions",
     "Les autres soignants et les patients peuvent aussi déclarer.",
     ("ANSM · Déclarer un effet indésirable ; guichet erreurs médicamenteuses", "https://ansm.sante.fr"), saisie=unique("+Médecins, dentistes, sages-femmes, pharmaciens", "Infirmiers, aides-soignants, ambulanciers", "Patients et leurs familles", "Directeurs d’hôpitaux et maires")))
+C(Carte("v71-325-17", "325-17", "sante-publique", "Un événement inadmissible", "unique", 1,
+    "Méthotrexate donné tous les jours au lieu d’une fois par semaine : quel terme anglais ?",
+    ["Never event"],
+    ["Liste officielle", "Évitable"],
+    "Terme",
+    "Une liste nationale en compte une douzaine.",
+    ("HAS · Outils de sécurisation et d’auto-évaluation de l’administration des médicaments ; prévention de la iatrogénie chez le sujet âgé", "https://www.has-sante.fr"), saisie=unique("+Never event", "Near miss", "Second victim", "Burn-out")))
+C(Carte("v71-325-18", "325-17", "sante-publique", "Une virgule mal placée", "unique", 2,
+    "Dilution pédiatrique : quelle erreur de calcul est la plus redoutée ?",
+    ["Facteur 10"],
+    ["Virgule", "Double contrôle"],
+    "Erreur",
+    "Un double contrôle des calculs est recommandé.",
+    ("HAS · Outils de sécurisation et d’auto-évaluation de l’administration des médicaments ; prévention de la iatrogénie chez le sujet âgé", "https://www.has-sante.fr"), saisie=unique("+Facteur 10", "Arrondi au milligramme", "Oubli du prénom", "Inversion des yeux")))
+C(Carte("v71-325-19", "325-17", "sante-publique", "Deux listes à comparer", "unique", 1,
+    "Domicile, urgences, service : quelle démarche évite les oublis de traitement au transfert ?",
+    ["Conciliation médicamenteuse"],
+    ["Trois sources", "Sortie aussi"],
+    "Démarche",
+    "Elle est utile à l’entrée, au transfert et à la sortie.",
+    ("HAS · Outils de sécurisation et d’auto-évaluation de l’administration des médicaments ; prévention de la iatrogénie chez le sujet âgé", "https://www.has-sante.fr"), saisie=unique("+Conciliation médicamenteuse", "Revue de morbi-mortalité", "Éducation thérapeutique", "Pharmacovigilance")))

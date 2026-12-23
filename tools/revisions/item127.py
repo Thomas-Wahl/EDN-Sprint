@@ -423,3 +423,17 @@ C(Carte("v71-127-09", "127-06", "seuils", "Un bon jet", "unique", 4,
     "Débit",
     "L’âge abaisse un peu cette valeur.",
     ("AFU · Recommandations du CTMH sur la prise en charge de l’HBP (2023)", "https://www.urofrance.org"), saisie=unique("+Plus de 15 mL/s", "Plus de 2 mL/s", "Plus de 5 mL/s", "Plus de 50 mL/s")))
+C(Carte("v71-127-10", "127-08", "complications", "L’orgasme sec", "unique", 1,
+    "Après une résection endoscopique de prostate, le sperme part dans la vessie : quel nom ?",
+    ["Éjaculation rétrograde"],
+    ["Col vésical ouvert", "Fertilité diminuée"],
+    "Complication",
+    "Il faut en prévenir le patient avant l’opération.",
+    ("AFU · Recommandations du CTMH sur la prise en charge de l’HBP (2023)", "https://www.urofrance.org"), saisie=unique("+Éjaculation rétrograde", "Impuissance d’origine nerveuse", "Azoospermie", "Priapisme")))
+C(Carte("v71-127-11", "127-08", "biologie", "Trop de liquide absorbé", "unique", 2,
+    "Quel trouble ionique définit le TURP syndrome ?",
+    ["Hyponatrémie"],
+    ["Résorption du liquide", "Bradycardie"],
+    "Trouble",
+    "Le sérum physiologique en bipolaire évite ce risque.",
+    ("AFU · Recommandations du CTMH sur la prise en charge de l’HBP (2023)", "https://www.urofrance.org"), saisie=unique("+Hyponatrémie", "Hyperkaliémie par hémolyse", "Hypercalcémie", "Hypophosphatémie")))

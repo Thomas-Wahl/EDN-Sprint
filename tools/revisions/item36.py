@@ -1263,3 +1263,31 @@ C(Carte("v71-036-08", "036-20", "sante-publique", "Une décision qui ne se dél�
     "Autorisation",
     "La personne est entendue et son avis recherché.",
     ("Légifrance · Code de la santé publique, stérilisation à visée contraceptive", "https://www.legifrance.gouv.fr"), saisie=unique("+Décision du juge des tutelles", "Accord écrit du tuteur", "Avis du maire", "Signature de deux infirmiers")))
+C(Carte("v71-036-09", "036-06", "signes", "Température et calendrier", "unique", 1,
+    "Méthode Ogino ou courbe de température : quelle efficacité contraceptive ?",
+    ["Faible"],
+    ["Cycles variables", "Contraintes quotidiennes"],
+    "Efficacité",
+    "Le taux de grossesses dépasse largement celui de la pilule.",
+    ("HAS · Fiches mémo contraception (2019)", "https://www.has-sante.fr"), saisie=unique("+Faible", "Comparable à la pilule", "Comparable au DIU", "Élevée si cycles réguliers")))
+C(Carte("v71-036-10", "036-06", "medicaments", "L’ennemi du latex", "unique", 1,
+    "Vaseline, huile de massage : quelle catégorie de produit abîme le latex ?",
+    ["Lubrifiant gras"],
+    ["Déchirure", "Préférer l’eau ou le silicone"],
+    "Produit",
+    "Un gel à base d’eau ou de silicone est compatible.",
+    ("HAS · Fiches mémo contraception (2019)", "https://www.has-sante.fr"), saisie=unique("+Lubrifiant gras", "Gel spermicide aqueux", "Lubrifiant à l’eau", "Gel au silicone")))
+C(Carte("v71-036-11", "036-09", "medicaments", "L’aura change tout", "unique", 1,
+    "Quelle contraception double le risque d’AVC d’une migraineuse avec aura ?",
+    ["Œstroprogestatif"],
+    ["Patch et anneau aussi", "Risque artériel"],
+    "Contraception",
+    "Les progestatifs seuls et le DIU restent possibles.",
+    ("HAS · Fiches mémo contraception (2019)", "https://www.has-sante.fr"), saisie=unique("+Œstroprogestatif", "Microprogestatif", "DIU au cuivre", "Implant à l’étonogestrel")))
+C(Carte("v71-036-12", "036-09", "biologie", "Un bilan simple", "unique", 2,
+    "Première pilule combinée : que dose-t-on dans le sang ?",
+    ["Cholestérol, triglycérides, glycémie"],
+    ["À jeun", "Répété tous les cinq ans"],
+    "Dosages",
+    "Une thrombophilie n’est cherchée qu’en cas d’antécédent familial.",
+    ("HAS · Fiches mémo contraception (2019)", "https://www.has-sante.fr"), saisie=unique("+Cholestérol, triglycérides, glycémie", "TSH, prolactine et cortisol", "Facteur V, protéine C", "Ferritine, folates")))

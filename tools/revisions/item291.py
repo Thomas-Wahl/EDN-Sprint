@@ -726,3 +726,31 @@ C(Carte("v70-291-23", "291-11", "medicaments", "Anomalies génétiques", "unique
     "Repère",
     "Diffusion cérébrale bonne.",
     ("Collège national des enseignants de cancérologie (CNEC) · Référentiel d’oncologie, item 291", "https://www.e-cancer.fr"), saisie=unique("+Inhibiteur de tyrosine kinase", "Radiothérapie seule", "Taxane seul", "Anti-VEGF seul")))
+C(Carte("v71-291-01", "291-07", "sante-publique", "Le premier de la famille", "unique", 1,
+    "Premier apparenté atteint à être testé en oncogénétique : quel nom ?",
+    ["Cas index"],
+    ["Test ciblé ensuite", "Arbre familial"],
+    "Terme",
+    "Une fois la mutation connue, on teste les apparentés.",
+    ("INCa · Oncogénétique et prédispositions héréditaires ; cancers professionnels", "https://www.e-cancer.fr"), saisie=unique("+Cas index", "Témoin apparié", "Porteur sain", "Propositus secondaire")))
+C(Carte("v71-291-02", "291-07", "mecanismes", "Une chance sur deux", "unique", 1,
+    "BRCA, Lynch, polypose APC : quel mode de transmission ?",
+    ["Autosomique dominant"],
+    ["50 % à chaque enfant", "Les deux sexes"],
+    "Transmission",
+    "MUTYH fait exception : sa transmission est récessive.",
+    ("INCa · Oncogénétique et prédispositions héréditaires ; cancers professionnels", "https://www.e-cancer.fr"), saisie=unique("+Autosomique dominant", "Lié à l’X récessif", "Autosomique récessif", "Mitochondrial")))
+C(Carte("v71-291-03", "291-07", "maladies", "Des tumeurs dans tous les sens", "unique", 3,
+    "Sarcome à 12 ans, sein à 28 ans, surrénale chez le frère : quel syndrome ?",
+    ["Li-Fraumeni"],
+    ["TP53", "Éviter les rayons"],
+    "Syndrome",
+    "La radiothérapie est évitée autant que possible.",
+    ("INCa · Oncogénétique et prédispositions héréditaires ; cancers professionnels", "https://www.e-cancer.fr"), saisie=unique("+Li-Fraumeni", "Von Hippel-Lindau", "Cowden", "Peutz-Jeghers")))
+C(Carte("v71-291-04", "291-07", "signes", "Trop jeune pour un cancer", "unique", 1,
+    "Arbre généalogique et cancers : quel élément alerte le plus ?",
+    ["Cancers à un âge jeune"],
+    ["Même lignée", "Tumeurs multiples"],
+    "Élément",
+    "Deux cancers chez la même personne alertent aussi.",
+    ("INCa · Oncogénétique et prédispositions héréditaires ; cancers professionnels", "https://www.e-cancer.fr"), saisie=unique("+Cancers à un âge jeune", "Cancers liés au tabac", "Cancers après 80 ans", "Cancers professionnels")))

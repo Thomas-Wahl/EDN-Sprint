@@ -620,3 +620,17 @@ C(Carte("v71-295-05", "295-05", "complications", "Remarchera-t-il ?", "unique", 
     "Pronostic",
     "Un déficit complet depuis 48 heures récupère rarement.",
     ("AFSOS · Référentiels interrégionaux en soins oncologiques de support", "https://www.afsos.org"), saisie=unique("+État neurologique au traitement", "Type histologique de la tumeur", "Nombre de vertèbres atteintes", "Âge du patient au diagnostic")))
+C(Carte("v71-295-06", "295-09", "sante-publique", "Quand la promesse devient emprise", "unique", 2,
+    "Dérives sectaires en santé : quel organisme public les surveille ?",
+    ["Miviludes"],
+    ["Emprise", "Signalement en ligne"],
+    "Organisme",
+    "Le signalement est possible en ligne par un proche.",
+    ("Collège national des enseignants de cancérologie (CNEC) · Référentiel, item 295", "https://www.e-cancer.fr"), saisie=unique("+Miviludes", "Haute Autorité de santé", "Défenseur des droits", "Ordre des médecins")))
+C(Carte("v71-295-07", "295-09", "medicaments", "L’agrume interdit", "unique", 1,
+    "Statine, ciclosporine, ibrutinib : quel agrume éviter ?",
+    ["Pamplemousse"],
+    ["Inhibition du CYP3A4", "Surdosage"],
+    "Fruit",
+    "L’orange amère a un effet voisin.",
+    ("Collège national des enseignants de cancérologie (CNEC) · Référentiel, item 295", "https://www.e-cancer.fr"), saisie=unique("+Pamplemousse", "Citron vert", "Clémentine", "Mandarine")))

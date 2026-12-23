@@ -754,3 +754,10 @@ C(Carte("v71-285-11", "285-11", "mecanismes", "Le sucre qui appelle l’eau", "u
     "Mécanisme",
     "Elle cesse quand le patient ne mange plus.",
     ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 285 Diarrhée chronique", "https://www.snfge.org"), saisie=unique("+Osmotique", "Sécrétoire", "Motrice", "Exsudative")))
+C(Carte("v71-285-12", "285-07", "maladies", "Normale à l’œil nu", "unique", 2,
+    "Diarrhée aqueuse, coloscopie d’aspect normal, biopsies anormales : quel diagnostic ?",
+    ["Colite microscopique"],
+    ["Budésonide", "Biopsies étagées"],
+    "Diagnostic",
+    "Le budésonide est très efficace.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 285 Diarrhée chronique", "https://www.snfge.org"), saisie=unique("+Colite microscopique", "Colite pseudomembraneuse", "Colopathie fonctionnelle", "Diverticulite")))

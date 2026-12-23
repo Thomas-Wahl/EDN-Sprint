@@ -615,3 +615,10 @@ C(Carte("v70-181-02", "181-16", "sante-publique", "Vigilances", "unique", 7,
     "Santé publique",
     "INS qualifiée : plus de traits.",
     ("HAS · Événements indésirables graves associés aux soins, déclaration et accréditation", "https://www.has-sante.fr"), saisie=unique("+Nom, prénom, date de naissance, sexe", "Chambre et service", "Médecin traitant", "Adresse seule")))
+C(Carte("v71-181-01", "181-06", "sante-publique", "Quand le doute persiste", "unique", 1,
+    "OGM, ondes, nanoparticules : quel principe invoque-t-on face au doute scientifique ?",
+    ["Principe de précaution"],
+    ["Charte de l’environnement", "Mesures provisoires"],
+    "Principe",
+    "La prévention, elle, vise un risque avéré.",
+    ("Collège universitaire des enseignants de santé publique · Référentiel, item 181 Sécurité sanitaire", "https://www.cuesp.fr"), saisie=unique("+Principe de précaution", "Principe du pollueur-payeur", "Principe de subsidiarité", "Principe d’équité")))

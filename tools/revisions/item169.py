@@ -958,3 +958,17 @@ C(Carte("v71-169-21", "169-05", "biologie", "Tableau de mononucléose", "unique"
     "Test",
     "À ce stade la contagiosité est maximale.",
     ("CMIT · E. Pilly, ECN Pilly, item 169", "https://www.infectiologie.com"), saisie=unique("+Test VIH avec antigène p24", "Sérologie rubéole seule", "Test au Synacthène", "Sérologie de la brucellose")))
+C(Carte("v71-169-22", "169-13", "biologie", "Une trace pour la vie", "unique", 2,
+    "VIH indétectable depuis dix ans : que devient la sérologie ELISA ?",
+    ["Reste positive"],
+    ["Anticorps persistants", "Charge virale seule utile"],
+    "Résultat",
+    "Le suivi se fait par la charge virale.",
+    ("CMIT · E. Pilly, ECN Pilly, item 169", "https://www.infectiologie.com"), saisie=unique("+Reste positive", "Se négative en un an", "Devient douteuse", "Fluctue avec les CD4")))
+C(Carte("v71-169-23", "169-13", "biologie", "Avant la première ordonnance", "unique", 2,
+    "VIH découvert : quel examen cherche des mutations transmises ?",
+    ["Génotypage de résistance"],
+    ["Avant traitement", "Refait en cas d’échec"],
+    "Examen",
+    "Il est aussi demandé en cas d’échec virologique.",
+    ("CMIT · E. Pilly, ECN Pilly, item 169", "https://www.infectiologie.com"), saisie=unique("+Génotypage de résistance", "Dosage plasmatique des médicaments", "Phénotype HLA", "Typage des CD4")))

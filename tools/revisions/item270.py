@@ -446,3 +446,24 @@ C(Carte("v71-270-09", "270-02", "maladies", "Une embole ailleurs qu’au cerveau
     "Diagnostic",
     "Une embolie part de l’auricule gauche.",
     ("HAS · Prise en charge du patient présentant une lombalgie commune (2019)", "https://www.has-sante.fr"), saisie=unique("+Infarctus rénal", "Calcul urétéral", "Pyélonéphrite", "Kyste hémorragique")))
+C(Carte("v71-270-10", "270-03", "complications", "Une hernie au milieu", "unique", 1,
+    "Volumineuse hernie discale médiane L4-L5 : quelle urgence neurologique ?",
+    ["Syndrome de la queue de cheval"],
+    ["Troubles sphinctériens", "Périnée insensible"],
+    "Urgence",
+    "L’opération se fait dans les 48 heures.",
+    ("HAS · Prise en charge du patient présentant une lombalgie commune (2019)", "https://www.has-sante.fr"), saisie=unique("+Syndrome de la queue de cheval", "Méralgie paresthésique bilatérale", "Sciatique simple", "Syndrome du piriforme")))
+C(Carte("v71-270-11", "270-03", "seuils", "La sciatique paralysante", "unique", 2,
+    "Quelle force musculaire définit une sciatique paralysante ?",
+    ["Cotation ≤ 3/5"],
+    ["Releveurs du pied", "Avis en urgence"],
+    "Seuil",
+    "Un déficit progressif compte autant que le chiffre.",
+    ("HAS · Prise en charge du patient présentant une lombalgie commune (2019)", "https://www.has-sante.fr"), saisie=unique("+Cotation ≤ 3/5", "Cotation à 4/5", "Cotation à 5/5", "Réflexe achilléen aboli")))
+C(Carte("v71-270-12", "270-03", "complications", "Le dos d’un prostatique traité", "unique", 2,
+    "Cancer de la prostate et douleur dorsale nocturne : quelle urgence écarter ?",
+    ["Compression médullaire métastatique"],
+    ["IRM du rachis entier", "Dexaméthasone"],
+    "Urgence",
+    "Le pronostic dépend de la marche au moment du traitement.",
+    ("HAS · Prise en charge du patient présentant une lombalgie commune (2019)", "https://www.has-sante.fr"), saisie=unique("+Compression médullaire métastatique", "Fracture de fatigue sacrée", "Hernie discale thoracique", "Syringomyélie")))

@@ -2123,3 +2123,17 @@ C(Carte("v71-278-84", "278-15", "prises-en-charge", "Une vésicule bien remplie"
     "Consigne",
     "Manger contracte la vésicule.",
     ("SNFGE · Référentiel de l’item ictère", "https://www.snfge.org/sites/www.snfge.org/files/SNFGE/Formation/dsn_cdu-hge_2022-decembre.pdf"), saisie=unique("+À jeun", "Vessie vide", "Après un repas gras", "Après un laxatif")))
+C(Carte("v71-278-85", "278-04", "medicaments", "Une lampe de couleur", "unique", 1,
+    "Photothérapie : quelle bande de lumière est la plus efficace ?",
+    ["Bleue"],
+    ["460 nm environ", "Yeux protégés"],
+    "Couleur",
+    "Les yeux sont protégés et la peau exposée au maximum.",
+    ("HAS · Ictère du nouveau-né, sortie de maternité", "https://www.has-sante.fr"), saisie=unique("+Bleue", "Ultraviolette de type B", "Rouge", "Infrarouge")))
+C(Carte("v71-278-86", "278-04", "complications", "Le cerveau en jaune", "unique", 1,
+    "Bilirubine libre à 450 µmol/L chez un nouveau-né : quel risque neurologique ?",
+    ["Ictère nucléaire"],
+    ["Surdité, dystonie", "Noyaux gris"],
+    "Risque",
+    "Les séquelles sont définitives.",
+    ("HAS · Ictère du nouveau-né, sortie de maternité", "https://www.has-sante.fr"), saisie=unique("+Ictère nucléaire", "Hémorragie intraventriculaire", "Hydrocéphalie", "Syndrome de Reye")))

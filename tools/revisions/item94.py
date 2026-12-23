@@ -1188,3 +1188,17 @@ C(Carte("v71-094-21", "094-07", "complications", "Après une endocardite", "uniq
     "Complication",
     "Le germe se greffe sur le disque.",
     ("HAS 2019 · Prise en charge du patient présentant une lombalgie commune", "https://www.has-sante.fr/jcms/c_2961499/fr/prise-en-charge-du-patient-presentant-une-lombalgie-commune"), saisie=unique("+Spondylodiscite", "Sacro-iliite rhumatismale", "Tassement bénin", "Hernie discale")))
+C(Carte("v71-094-22", "094-14", "maladies", "Le rein se plaint dans le dos", "unique", 1,
+    "Douleur lombaire unilatérale, 39,5 °C et frissons chez une femme : quel diagnostic ?",
+    ["Pyélonéphrite aiguë"],
+    ["ECBU", "Contact lombaire douloureux"],
+    "Diagnostic",
+    "Un obstacle associé impose un drainage urgent.",
+    ("COFER · Référentiel de rhumatologie, item 94", "https://www.lecofer.org"), saisie=unique("+Pyélonéphrite aiguë", "Lumbago fébrile grippal", "Spondylodiscite", "Colique hépatique")))
+C(Carte("v71-094-23", "094-14", "maladies", "Penché en avant pour dormir", "unique", 2,
+    "Douleur solaire irradiant dans le dos, calmée en chien de fusil : quel organe ?",
+    ["Pancréas"],
+    ["Amaigrissement", "Diabète récent"],
+    "Organe",
+    "Un scanner est demandé devant une altération de l’état général.",
+    ("COFER · Référentiel de rhumatologie, item 94", "https://www.lecofer.org"), saisie=unique("+Pancréas", "Rate", "Côlon transverse", "Vésicule")))

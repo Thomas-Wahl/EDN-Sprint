@@ -1108,3 +1108,17 @@ C(Carte("v71-269-24", "269-02", "maladies", "Pas de mal de tête encore", "uniqu
     "Diagnostic",
     "Beaucoup deviendront migraineux.",
     ("Collège national des pédiatres universitaires · Référentiel de pédiatrie", "https://www.cnpu.fr"), saisie=unique("+Migraine abdominale", "Épilepsie du ventre", "Névralgie pudendale", "Drépanocytose")))
+C(Carte("v71-269-25", "269-09", "maladies", "Une douleur sans défense", "unique", 1,
+    "Lactates élevés et douleur abdominale chez un artéritique : quel diagnostic craindre ?",
+    ["Ischémie mésentérique aiguë"],
+    ["Angioscanner immédiat", "Discordance clinique"],
+    "Diagnostic",
+    "Chaque heure perdue augmente la mortalité.",
+    ("Collégiale des universitaires en hépato-gastro-entérologie · Référentiel, item 269", "https://www.cdu-hge.fr"), saisie=unique("+Ischémie mésentérique aiguë", "Pancréatite biliaire bénigne", "Gastro-entérite", "Sigmoïdite")))
+C(Carte("v71-269-26", "269-09", "maladies", "Le grain de café", "unique", 1,
+    "Arceau géant en grain de café sur le cliché : quel diagnostic ?",
+    ["Volvulus du sigmoïde"],
+    ["Constipé chronique", "Détorsion endoscopique"],
+    "Diagnostic",
+    "L’endoscopie détord, puis une résection évite la récidive.",
+    ("Collégiale des universitaires en hépato-gastro-entérologie · Référentiel, item 269", "https://www.cdu-hge.fr"), saisie=unique("+Volvulus du sigmoïde", "Volvulus gastrique", "Iléus biliaire", "Pseudo-obstruction colique")))

@@ -1297,3 +1297,24 @@ C(Carte("v71-170-28", "170-07", "medicaments", "L’ancien reste utile", "unique
     "Perfusion",
     "Une dose de charge est utilisée au début.",
     ("SPILF · Prise en charge du paludisme d’importation (2017)", "https://www.infectiologie.com"), saisie=unique("+Quinine IV", "Chloroquine orale", "Doxycycline seule", "Méfloquine orale")))
+C(Carte("v71-170-29", "170-10", "medicaments", "Dès la suspicion", "unique", 1,
+    "Coma et parasitémie à 12 % : quel antipaludique débuter ?",
+    ["Artésunate IV"],
+    ["Réanimation", "Trois doses au moins"],
+    "Traitement",
+    "La quinine IV ne sert plus qu’en cas d’indisponibilité.",
+    ("SPILF · Prise en charge du paludisme d’importation (2017)", "https://www.infectiologie.com"), saisie=unique("+Artésunate IV", "Quinine orale", "Méfloquine", "Chloroquine IV")))
+C(Carte("v71-170-30", "170-10", "complications", "L’anémie d’après", "unique", 2,
+    "Paludisme grave guéri, anémie à J14 : quelle complication du traitement ?",
+    ["Hémolyse retardée"],
+    ["NFS hebdomadaire", "Haptoglobine basse"],
+    "Complication",
+    "On contrôle la NFS chaque semaine pendant un mois.",
+    ("SPILF · Prise en charge du paludisme d’importation (2017)", "https://www.infectiologie.com"), saisie=unique("+Hémolyse retardée", "Aplasie médullaire définitive", "Carence en folates", "Hémorragie occulte")))
+C(Carte("v71-170-31", "170-10", "complications", "La quinine vide le sucre", "unique", 2,
+    "Quinine et parasite stimulent l’insuline ou consomment le glucose : quelle complication ?",
+    ["Hypoglycémie"],
+    ["Femme enceinte à risque", "Dextro répété"],
+    "Complication",
+    "La femme enceinte y est très exposée.",
+    ("SPILF · Prise en charge du paludisme d’importation (2017)", "https://www.infectiologie.com"), saisie=unique("+Hypoglycémie", "Hyperkaliémie menaçante", "Hypercalcémie", "Acidose tubulaire")))

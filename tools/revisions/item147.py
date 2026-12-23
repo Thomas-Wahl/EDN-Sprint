@@ -707,3 +707,17 @@ C(Carte("v71-147-11", "147-06", "medicaments", "Rythme des prises", "unique", 3,
     "Intervalle",
     "Quatre prises par jour au plus. Vérifier que rien d’autre n’en contient.",
     ("HAS · Prise en charge de la fièvre chez l’enfant, fiche mémo 2016", "https://www.has-sante.fr"), saisie=unique("+6 heures", "1 heure", "2 heures", "24 heures")))
+C(Carte("v71-147-12", "147-01", "seuils", "Bébé tiède ou bébé chaud", "unique", 1,
+    "Quelle température définit la fièvre, mesurée sans effort ni couverture ?",
+    ["38 °C"],
+    ["Bilan à l’hôpital", "Mesure confirmée"],
+    "Seuil",
+    "À cet âge, une fièvre isolée justifie un bilan.",
+    ("HAS · Prise en charge de la fièvre chez l’enfant, fiche mémo 2016", "https://www.has-sante.fr"), saisie=unique("+38 °C", "37,2 °C", "39,5 °C", "40 °C")))
+C(Carte("v71-147-13", "147-01", "imagerie", "Le mercure a disparu", "unique", 1,
+    "Mercure interdit : quel appareil le remplace à domicile ?",
+    ["Thermomètre électronique"],
+    ["Embout souple", "Signal sonore"],
+    "Appareil",
+    "Les bandelettes frontales sont peu fiables.",
+    ("HAS · Prise en charge de la fièvre chez l’enfant, fiche mémo 2016", "https://www.has-sante.fr"), saisie=unique("+Thermomètre électronique", "Bandelette frontale colorée", "Caméra thermique", "Capteur de peau")))

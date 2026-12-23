@@ -1448,3 +1448,17 @@ C(Carte("v71-004-17", "004-50", "sante-publique", "Comparer à la norme", "uniqu
     "Comparaison",
     "Un deuxième tour vérifie l’amélioration.",
     ("HAS · Qualité et sécurité des soins", "https://www.has-sante.fr"), saisie=unique("+À un référentiel", "À l’avis du chef", "Au hasard", "Aux dépenses du service")))
+C(Carte("v71-004-18", "004-17", "seuils", "Deux jours pour accuser l’hôpital", "unique", 1,
+    "Pneumonie déclarée à l’hôpital : à partir de quel délai est-elle nosocomiale ?",
+    ["48 heures"],
+    ["Admission", "Incubation au-delà si connue"],
+    "Délai",
+    "Si l’incubation est connue, c’est elle qui compte.",
+    ("Ministère de la santé · Définition des infections associées aux soins (2007)", "https://sante.gouv.fr"), saisie=unique("+48 heures", "12 heures", "8 jours", "6 heures")))
+C(Carte("v71-004-19", "004-17", "seuils", "Un corps étranger dans la hanche", "unique", 2,
+    "Infection du site opératoire avec matériel implanté : jusqu’à quel délai l’imputer ?",
+    ["90 jours"],
+    ["Prothèse", "Trente jours sans matériel"],
+    "Délai",
+    "Sans matériel, on retient trente jours.",
+    ("Ministère de la santé · Définition des infections associées aux soins (2007)", "https://sante.gouv.fr"), saisie=unique("+90 jours", "15 jours", "6 mois", "45 jours")))

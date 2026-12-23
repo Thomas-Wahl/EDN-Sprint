@@ -666,3 +666,31 @@ C(Carte("v71-035-06", "035-04", "seuils", "De la piqûre à la ponction", "uniqu
     "Délai",
     "La ponction précède de peu l’ovulation.",
     ("FIGO 2018 · Munro MG et al. The two FIGO systems for normal and abnormal uterine bleeding symptoms (PALM-COEIN). Int J Gynaecol Obstet 2018;143:393-408", "https://doi.org/10.1002/ijgo.12666"), saisie=unique("+36 heures environ", "6 heures environ", "12 heures environ", "5 jours environ")))
+C(Carte("v71-035-07", "035-12", "biologie", "Des règles de famille", "unique", 1,
+    "Ménorragies et épistaxis chez une adolescente : quel bilan ?",
+    ["Bilan d’hémostase"],
+    ["Facteur Willebrand", "Antécédents familiaux"],
+    "Bilan",
+    "La maladie de Willebrand est la cause constitutionnelle la plus fréquente.",
+    ("CNGOF · Recommandations pour la pratique clinique, ménométrorragies (2008) et saignements utérins anormaux", "https://cngof.fr"), saisie=unique("+Bilan d’hémostase", "Bilan thyroïdien complet", "Caryotype", "Sérologies")))
+C(Carte("v71-035-08", "035-12", "imagerie", "Du sérum dans la cavité", "unique", 2,
+    "Quel examen décolle les parois de l’utérus pour voir un polype ?",
+    ["Hystérosonographie"],
+    ["Sérum physiologique", "Sonde endovaginale"],
+    "Examen",
+    "L’hystéroscopie permet ensuite l’ablation.",
+    ("CNGOF · Recommandations pour la pratique clinique, ménométrorragies (2008) et saignements utérins anormaux", "https://cngof.fr"), saisie=unique("+Hystérosonographie", "Hystérosalpingographie", "Colposcopie", "Coelioscopie")))
+C(Carte("v71-035-09", "035-12", "scores", "Compter les protections", "unique", 2,
+    "Combien de tampons, combien de caillots : quel score remplit la patiente ?",
+    ["Higham"],
+    ["Plus de 100 points", "Remplissage à domicile"],
+    "Score",
+    "Au-delà de 100, on parle de ménorragies.",
+    ("CNGOF · Recommandations pour la pratique clinique, ménométrorragies (2008) et saignements utérins anormaux", "https://cngof.fr"), saisie=unique("+Higham", "Bishop", "Apgar", "Kupperman")))
+C(Carte("v71-035-10", "035-09", "biologie", "Du lait sans bébé", "unique", 1,
+    "Aménorrhée et galactorrhée : quelle hormone doser ?",
+    ["Prolactine"],
+    ["Neuroleptique", "IRM si élevée"],
+    "Hormone",
+    "Au-delà de 200 ng/mL, un macroadénome est probable.",
+    ("CNGOF · Référentiel de gynécologie, item 35 Anomalies du cycle menstruel, métrorragies", "https://cngof.fr"), saisie=unique("+Prolactine", "Progestérone en phase lutéale", "Ocytocine", "Testostérone")))

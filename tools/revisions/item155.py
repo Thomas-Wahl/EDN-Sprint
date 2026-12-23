@@ -1394,3 +1394,17 @@ C(Carte("v71-155-13", "155-41", "complications", "Le triangle dangereux de la fa
     "Complication",
     "Le staphylocoque passe par la veine angulaire de la face.",
     ("Collège de chirurgie maxillo-faciale et stomatologie · Cellulites faciales", "https://www.sfscmfco.fr"), saisie=unique("+Thrombophlébite caverneuse", "Thrombose cave supérieure", "Varice sublinguale", "Phlébite temporale superficielle")))
+C(Carte("v71-155-14", "155-01", "mecanismes", "Ongles, poils et couche cornée", "unique", 1,
+    "Ongles, cheveux, couche cornée : quelle protéine commune attire les champignons ?",
+    ["Kératine"],
+    ["Dermatophytes", "Tissu mort"],
+    "Protéine",
+    "Ces champignons ne touchent pas les muqueuses.",
+    ("ANOFEL · Association française des enseignants de parasitologie et mycologie", "https://anofel.net"), saisie=unique("+Kératine", "Collagène de type I", "Élastine", "Mélanine")))
+C(Carte("v71-155-15", "155-15", "signes", "Une marche au bord de la joue", "unique", 2,
+    "Placard fébrile de la face : quel signe distingue l’érysipèle d’un eczéma ?",
+    ["Bourrelet périphérique"],
+    ["Streptocoque", "Unilatéral d’abord"],
+    "Signe",
+    "L’eczéma est prurigineux et sans fièvre.",
+    ("CEDEF · Collège des enseignants en dermatologie de France, item 155", "https://www.sfdermato.org"), saisie=unique("+Bourrelet périphérique", "Vésicules suintantes groupées", "Desquamation fine", "Comédons")))

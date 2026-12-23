@@ -908,3 +908,31 @@ C(Carte("v71-349-18", "349-12", "medicaments", "Contre un gros abcès", "unique"
     "Molécule",
     "La pristinamycine est l’autre choix.",
     ("SPILF, SFD · Prise en charge des infections cutanées bactériennes courantes, HAS 2019", "https://www.has-sante.fr"), saisie=unique("+Clindamycine", "Métronidazole", "Gentamicine orale", "Fosfomycine")))
+C(Carte("v71-349-19", "349-02", "maladies", "Autour de l’ongle", "unique", 1,
+    "Infection après une piqûre de rosier au bord de l’ongle : comment définir le panaris ?",
+    ["Infection aiguë d’un doigt"],
+    ["Porte d’entrée minime", "Excision si collecté"],
+    "Définition",
+    "Au stade collecté, l’excision est obligatoire.",
+    ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 349", "https://www.sofcot.fr"), saisie=unique("+Infection aiguë d’un doigt", "Nécrose d’origine artérielle", "Mycose de l’ongle", "Kyste mucoïde")))
+C(Carte("v71-349-20", "349-02", "signes", "Une nuit blanche, un bistouri", "unique", 1,
+    "Que trouve le chirurgien quand la douleur du doigt empêche de dormir ?",
+    ["Une collection"],
+    ["Chirurgie", "Antibiotique insuffisant"],
+    "Signification",
+    "L’antibiotique seul est alors inefficace.",
+    ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 349", "https://www.sofcot.fr"), saisie=unique("+Une collection", "Un hématome ancien", "Un œdème inflammatoire", "Un kyste")))
+C(Carte("v71-349-21", "349-02", "germes", "Le germe du doigt", "unique", 1,
+    "Prélèvement d’un panaris collecté : quel germe attendre ?",
+    ["Staphylocoque doré"],
+    ["SARM possible", "Peau"],
+    "Germe",
+    "Un streptocoque ou une flore mixte sont possibles.",
+    ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 349", "https://www.sofcot.fr"), saisie=unique("+Staphylocoque doré", "Pseudomonas aeruginosa", "Streptocoque B", "Candida albicans")))
+C(Carte("v71-349-22", "349-02", "mecanismes", "D’un bord à l’autre de la main", "unique", 2,
+    "Quels deux doigts ont une gaine qui remonte jusqu’au poignet ?",
+    ["Pouce et auriculaire"],
+    ["Espace de Parona", "Signe de Kanavel"],
+    "Gaines",
+    "Les autres gaines s’arrêtent au pli palmaire.",
+    ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 349", "https://www.sofcot.fr"), saisie=unique("+Pouce et auriculaire", "Index et majeur", "Majeur et annulaire", "Index et annulaire")))

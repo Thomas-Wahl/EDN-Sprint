@@ -874,3 +874,31 @@ C(Carte("v71-301-13", "301-10", "etiologies", "Côlon et utérus en famille", "u
     "Maladie",
     "La transmission est autosomique dominante.",
     ("SNFGE · Thésaurus national de cancérologie digestive, cancer du côlon et du rectum", "https://www.snfge.org/tncd"), saisie=unique("+Syndrome de Lynch", "Syndrome de Peutz-Jeghers", "Polypose adénomateuse familiale", "Syndrome de Cowden")))
+C(Carte("v71-301-14", "301-06", "maladies", "Le trognon de pomme", "unique", 1,
+    "Sténose courte en trognon de pomme du sigmoïde : quel diagnostic ?",
+    ["Cancer du côlon gauche"],
+    ["Occlusion", "Troubles du transit"],
+    "Diagnostic",
+    "Les formes droites se révèlent plutôt par une anémie.",
+    ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 301", "https://www.snfge.org"), saisie=unique("+Cancer du côlon gauche", "Colite ischémique cicatricielle", "Diverticulose", "Volvulus du cæcum")))
+C(Carte("v71-301-15", "301-06", "maladies", "À portée de doigt", "unique", 1,
+    "Tumeur à six centimètres de la marge anale : quel cancer ?",
+    ["Cancer du rectum"],
+    ["IRM pelvienne", "Toucher pelvien"],
+    "Localisation",
+    "L’IRM du pelvis précise l’extension locale.",
+    ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 301", "https://www.snfge.org"), saisie=unique("+Cancer du rectum", "Cancer du sigmoïde", "Cancer de la prostate", "Cancer de l’anus")))
+C(Carte("v71-301-16", "301-06", "imagerie", "Quand le test immunologique parle", "unique", 1,
+    "Sang occulte trouvé dans les selles au dépistage : quel examen ?",
+    ["Coloscopie"],
+    ["Préparation la veille", "Biopsies"],
+    "Examen",
+    "Un test positif impose l’exploration complète, sans refaire le test.",
+    ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 301", "https://www.snfge.org"), saisie=unique("+Coloscopie", "Coloscanner à l’eau de principe", "Second test immunologique", "Rectoscopie")))
+C(Carte("v71-301-17", "301-06", "etiologies", "Une bactérie bavarde", "unique", 3,
+    "Bactériémie à Clostridium septicum : que rechercher ?",
+    ["Tumeur colique"],
+    ["Porte d’entrée digestive", "Endoscopie"],
+    "Recherche",
+    "Ce germe, comme S. gallolyticus, passe par une muqueuse digestive lésée.",
+    ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 301", "https://www.snfge.org"), saisie=unique("+Tumeur colique", "Abcès dentaire", "Lithiase vésiculaire", "Pied diabétique")))

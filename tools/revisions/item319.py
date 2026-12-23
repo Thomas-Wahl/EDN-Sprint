@@ -716,3 +716,31 @@ C(Carte("v71-319-07", "319-04", "medicaments", "Guérir sans chimiothérapie", "
     "Mesure",
     "La réponse peut demander plusieurs mois.",
     ("Collège français des enseignants d’hématologie · Référentiel, item 319", "https://www.sfh.hematologie.net"), saisie=unique("+Éradiquer Helicobacter pylori", "Opérer par gastrectomie totale", "Débuter une immunochimiothérapie", "Irradier la rate")))
+C(Carte("v71-319-08", "319-01", "germes", "Guérir un lymphome par antibiotiques", "unique", 2,
+    "Quelle bactérie éradiquer peut suffire à guérir un lymphome de l’estomac ?",
+    ["Helicobacter pylori"],
+    ["MALT localisé", "Endoscopie de contrôle"],
+    "Bactérie",
+    "La régression peut demander plusieurs mois.",
+    ("Collège français des enseignants d’hématologie · Référentiel, item 319", "https://www.sfh.hematologie.net"), saisie=unique("+Helicobacter pylori", "Campylobacter jejuni", "Clostridioides difficile", "Tropheryma whipplei")))
+C(Carte("v71-319-09", "319-01", "maladies", "Un ganglion qui double", "unique", 2,
+    "Quel lymphome, rapide mais curable, traite-t-on par R-CHOP ?",
+    ["B diffus à grandes cellules"],
+    ["LDH élevées", "CD20 positif"],
+    "Type",
+    "Environ six patients sur dix guérissent.",
+    ("Collège français des enseignants d’hématologie · Référentiel, item 319", "https://www.sfh.hematologie.net"), saisie=unique("+B diffus à grandes cellules", "T cutané épidermotrope", "Lymphocytique", "Hodgkin nodulaire")))
+C(Carte("v71-319-10", "319-01", "maladies", "t(14;18) et BCL2", "unique", 2,
+    "Quel lymphome évolue par poussées sur quinze ans et peut se transformer ?",
+    ["Folliculaire"],
+    ["Évolution lente", "Surveillance possible"],
+    "Type",
+    "Une abstention surveillée est possible si la masse est faible.",
+    ("Collège français des enseignants d’hématologie · Référentiel, item 319", "https://www.sfh.hematologie.net"), saisie=unique("+Folliculaire", "Burkitt", "À cellules du manteau", "Anaplasique")))
+C(Carte("v71-319-11", "319-01", "signes", "Un verre qui fait mal", "unique", 3,
+    "Quel symptôme survient quelques minutes après un verre dans le lymphome de Hodgkin ?",
+    ["Douleur des adénopathies"],
+    ["Quelques minutes après", "Peu fréquent"],
+    "Symptôme",
+    "Il est rare mais très évocateur.",
+    ("Collège français des enseignants d’hématologie · Référentiel, item 319", "https://www.sfh.hematologie.net"), saisie=unique("+Douleur des adénopathies", "Flush du visage", "Prurit des paumes", "Diplopie transitoire")))

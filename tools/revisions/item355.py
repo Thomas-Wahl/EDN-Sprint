@@ -1145,3 +1145,38 @@ C(Carte("v71-355-28", "355-05", "complications", "Séquelle d’un cathéter omb
     "Séquelle",
     "L’hypertension portale est alors préhépatique.",
     ("Collège national des pédiatres universitaires · Référentiel de pédiatrie", "https://www.cnpu.fr"), saisie=unique("+Cavernome porte", "Anévrisme splénique", "Shunt porto-cave chirurgical", "Atrésie biliaire")))
+C(Carte("v71-355-29", "355-09", "biologie", "Le cœur souffre du manque de sang", "unique", 1,
+    "Hématémèse et douleur thoracique : quel marqueur cardiaque doser ?",
+    ["Troponine"],
+    ["Anémie aiguë", "ECG"],
+    "Dosage",
+    "L’anémie aiguë peut provoquer un infarctus de type 2.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 355", "https://www.snfge.org/content/referentiel-cdu-hge"), saisie=unique("+Troponine", "Myoglobine urinaire", "D-dimères", "Procalcitonine")))
+C(Carte("v71-355-30", "355-09", "biologie", "Le premier chiffre trompe", "unique", 2,
+    "Hématocrite précoce lors d’une hémorragie massive : comment le juger ?",
+    ["Faussement rassurant"],
+    ["Hémodilution retardée", "Pouls et tension"],
+    "Interprétation",
+    "La dilution n’apparaît qu’avec le remplissage et le temps.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 355", "https://www.snfge.org/content/referentiel-cdu-hge"), saisie=unique("+Faussement rassurant", "Plutôt alarmant à tort", "Ininterprétable après transfusion", "Fidèle aux pertes")))
+C(Carte("v71-355-31", "355-09", "seuils", "Transfuser avec mesure", "unique", 2,
+    "Stratégie transfusionnelle restrictive dans l’hémorragie digestive : quelle zone d’hémoglobine viser ?",
+    ["7 à 9 g/dL"],
+    ["Pas de surcharge", "Seuil plus haut chez le coronarien"],
+    "Cible",
+    "Trop transfuser augmente la pression portale et le risque de récidive.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 355", "https://www.snfge.org/content/referentiel-cdu-hge"), saisie=unique("+7 à 9 g/dL", "10 à 12 g/dL", "5 à 6 g/dL", "12 à 13 g/dL")))
+C(Carte("v71-355-32", "355-09", "medicaments", "Annuler la warfarine", "unique", 2,
+    "Hématémèse massive avec INR à 6 : quelle réversion ?",
+    ["CCP et vitamine K"],
+    ["Dix minutes", "Contrôle de l’INR"],
+    "Antidote",
+    "On contrôle l’INR à trente minutes.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 355", "https://www.snfge.org/content/referentiel-cdu-hge"), saisie=unique("+CCP et vitamine K", "Protamine et plasma frais", "Idarucizumab", "Acide tranexamique seul")))
+C(Carte("v71-355-33", "355-09", "biologie", "Mesurer la dette en oxygène", "unique", 2,
+    "Hémorragie digestive : quel dosage suit l’efficacité de la réanimation ?",
+    ["Lactate"],
+    ["Mesures répétées", "Clairance"],
+    "Dosage",
+    "Sa baisse en quelques heures est de bon augure.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 355", "https://www.snfge.org/content/referentiel-cdu-hge"), saisie=unique("+Lactate", "Bilirubine conjuguée", "Haptoglobine", "Ferritine")))

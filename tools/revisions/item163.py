@@ -812,3 +812,31 @@ C(Carte("v71-163-04", "163-03", "biologie", "Toxine et globules blancs", "unique
     "Anomalie",
     "La toxine empêche les lymphocytes de quitter le sang.",
     ("HCSP · Conduite à tenir devant un ou plusieurs cas de coqueluche, 2014", "https://www.hcsp.fr/explore.cgi/avisrapportsdomaine?clefr=461"), saisie=unique("+Hyperlymphocytose", "Hyperéosinophilie", "Neutropénie", "Anémie")))
+C(Carte("v71-163-05", "163-04", "imagerie", "Un poumon qui ne se vide pas", "unique", 2,
+    "Piégeage de l’air d’un seul côté : quels clichés le démontrent ?",
+    ["Inspiration et expiration"],
+    ["Corps étranger", "Asymétrie de clarté"],
+    "Clichés",
+    "Le côté obstrué reste clair à l’expiration.",
+    ("CMIT · ECN.Pilly, Maladies infectieuses et tropicales", "https://www.infectiologie.com"), saisie=unique("+Inspiration et expiration", "Face et profil couché", "Debout et oblique", "Mâchoires serrées")))
+C(Carte("v71-163-06", "163-04", "maladies", "Le virus de l’hiver", "unique", 1,
+    "Virus respiratoire syncytial à quatre mois : quelle maladie donne-t-il ?",
+    ["Bronchiolite"],
+    ["Sibilants", "Désobstruction du nez"],
+    "Maladie",
+    "La saturation et l’alimentation guident l’hospitalisation.",
+    ("CMIT · ECN.Pilly, Maladies infectieuses et tropicales", "https://www.infectiologie.com"), saisie=unique("+Bronchiolite", "Laryngite striduleuse", "Coqueluche", "Mucoviscidose")))
+C(Carte("v71-163-07", "163-04", "imagerie", "Une radiographie décevante", "unique", 2,
+    "Coqueluche sans complication : que montre la radiographie du thorax ?",
+    ["Normale"],
+    ["Examen peu utile", "Diagnostic par PCR"],
+    "Aspect",
+    "Elle sert surtout à chercher une surinfection.",
+    ("CMIT · ECN.Pilly, Maladies infectieuses et tropicales", "https://www.infectiologie.com"), saisie=unique("+Normale", "Opacité lobaire systématisée", "Distension majeure", "Pleurésie")))
+C(Carte("v71-163-08", "163-04", "medicaments", "La bradykinine s’accumule", "unique", 1,
+    "Quelle classe provoque une toux par accumulation de bradykinine ?",
+    ["Inhibiteur de l’enzyme de conversion"],
+    ["Toux sèche", "Disparaît à l’arrêt"],
+    "Classe",
+    "Un sartan peut la remplacer.",
+    ("CMIT · ECN.Pilly, Maladies infectieuses et tropicales", "https://www.infectiologie.com"), saisie=unique("+Inhibiteur de l’enzyme de conversion", "Antagoniste des récepteurs de l’angiotensine II", "Bêtabloquant cardiosélectif", "Diurétique thiazidique")))

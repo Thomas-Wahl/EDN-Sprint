@@ -499,3 +499,10 @@ C(Carte("v71-303-02", "303-07", "mecanismes", "Tumeur stromale", "unique", 7,
     "Gène",
     "La mutation de KIT, plus rarement de PDGFRA, active en permanence un récepteur à activité tyrosine kinase, cible de l’imatinib.",
     ("TNCD · Thésaurus national de cancérologie digestive, cancer de l’estomac", "https://www.snfge.org/tncd"), saisie=unique("+KIT", "KRAS", "HER2", "RET")))
+C(Carte("v71-303-03", "303-05", "prises-en-charge", "Vérifier que la bactérie est partie", "unique", 1,
+    "Comment contrôler l’éradication d’Helicobacter, et quand ?",
+    ["Test respiratoire à 4 semaines"],
+    ["Urée marquée", "Arrêt des IPP deux semaines"],
+    "Contrôle",
+    "Les IPP doivent être arrêtés deux semaines avant.",
+    ("Malfertheiner P et al. Management of Helicobacter pylori infection: the Maastricht VI/Florence consensus report. Gut 2022;71:1724-62", "https://doi.org/10.1136/gutjnl-2022-327745"), saisie=unique("+Test respiratoire à 4 semaines", "Sérologie à six mois", "Endoscopie dès l’arrêt", "Coproculture à dix jours")))

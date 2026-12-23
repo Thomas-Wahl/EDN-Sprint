@@ -694,3 +694,10 @@ C(Carte("v71-235-06", "235-05", "prises-en-charge", "Sous l’appendice, vers l�
     "Abord",
     "Le geste se fait sous contrôle d’image.",
     ("ESC 2015 · Adler Y et al. Guidelines for the diagnosis and management of pericardial diseases. Eur Heart J 2015;36:2921-64", "https://doi.org/10.1093/eurheartj/ehv318"), saisie=unique("+Sous-xiphoïdienne échoguidée", "Transœsophagienne", "Trans-septale", "Dorsale basse")))
+C(Carte("v71-235-07", "235-15", "imagerie", "Le cœur baigne", "unique", 1,
+    "Pouls paradoxal et jugulaires turgescentes : quel examen immédiat ?",
+    ["Échocardiographie"],
+    ["Collapsus des cavités droites", "Lit du malade"],
+    "Examen",
+    "Elle guide aussi la ponction.",
+    ("Collège national des enseignants de cardiologie (CNEC) · Référentiel de cardiologie, item 235 Péricardite aiguë", "https://www.sfcardio.fr"), saisie=unique("+Échocardiographie", "Radiographie du thorax de profil", "Coroscanner", "Cathétérisme")))

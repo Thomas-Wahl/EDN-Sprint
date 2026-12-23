@@ -1108,3 +1108,31 @@ C(Carte("v71-032-19", "032-04", "prises-en-charge", "Ne jamais sauter un biberon
     "Conseil",
     "Une gastro-entérite suffit à déclencher un coma.",
     ("Centre national de coordination du dépistage néonatal", "https://depistage-neonatal.fr"), saisie=unique("+Éviter le jeûne", "Supprimer le lait maternel", "Donner du fructose pur", "Limiter les biberons à trois")))
+C(Carte("v71-032-20", "032-03", "medicaments", "Contre les saignements du premier mois", "unique", 1,
+    "Quelle vitamine prévient la maladie hémorragique du nouveau-né ?",
+    ["Vitamine K"],
+    ["Facteurs II, VII, IX, X", "Dose répétée si allaitement"],
+    "Vitamine",
+    "Une dose à la naissance, puis des rappels en cas d’allaitement.",
+    ("ERC 2021 · Réanimation du nouveau-né", "https://doi.org/10.1016/j.resuscitation.2021.02.014"), saisie=unique("+Vitamine K", "Vitamine B9", "Vitamine D", "Vitamine C")))
+C(Carte("v71-032-21", "032-03", "prises-en-charge", "Une minute pour respirer", "unique", 1,
+    "Apnée persistante après séchage et stimulation à la naissance : quel geste ?",
+    ["Ventilation au masque"],
+    ["Air ambiant", "Soixante premières secondes"],
+    "Geste",
+    "Elle suffit dans la grande majorité des cas.",
+    ("ERC 2021 · Réanimation du nouveau-né", "https://doi.org/10.1016/j.resuscitation.2021.02.014"), saisie=unique("+Ventilation au masque", "Intubation d’emblée", "Aspiration gastrique", "Adrénaline ombilicale")))
+C(Carte("v71-032-22", "032-03", "seuils", "Quand sortir l’adrénaline", "unique", 3,
+    "Adrénaline à la naissance : sous quelle fréquence cardiaque malgré massage et ventilation ?",
+    ["60/min"],
+    ["Voie ombilicale", "Après trente secondes"],
+    "Seuil",
+    "Au-dessus de 100, on allège la réanimation.",
+    ("ERC 2021 · Réanimation du nouveau-né", "https://doi.org/10.1016/j.resuscitation.2021.02.014"), saisie=unique("+60/min", "100/min", "140/min", "120/min")))
+C(Carte("v71-032-23", "032-03", "prises-en-charge", "Le rythme des petits thorax", "unique", 2,
+    "Réanimation du nouveau-né : quel rapport compressions sur insufflations ?",
+    ["3 pour 1"],
+    ["Deux pouces", "Priorité à la ventilation"],
+    "Rapport",
+    "L’arrêt néonatal est d’abord respiratoire, d’où ce rapport.",
+    ("ERC 2021 · Réanimation du nouveau-né", "https://doi.org/10.1016/j.resuscitation.2021.02.014"), saisie=unique("+3 pour 1", "15 pour 2", "30 pour 2", "5 pour 1")))

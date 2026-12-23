@@ -1853,3 +1853,38 @@ C(Carte("v71-279-76", "279-10", "biologie", "Normale, elle fait douter", "unique
     "Dosage",
     "Élevé, il ne suffit pas à conclure.",
     ("EASL 2018 · Cirrhose décompensée", "https://doi.org/10.1016/j.jhep.2018.03.024"), saisie=unique("+Ammoniémie", "Bilirubinémie", "Kaliémie", "Lipasémie")))
+C(Carte("v71-279-77", "279-03", "scores", "Bilirubine, albumine, TP", "unique", 1,
+    "Bilirubine, albumine, TP, ascite et encéphalopathie : quel score ?",
+    ["Child-Pugh"],
+    ["Classes A à C", "De 5 à 15 points"],
+    "Score",
+    "La classe C correspond à une survie d’un an inférieure à 50 %.",
+    ("EASL 2018 · Cirrhose décompensée", "https://doi.org/10.1016/j.jhep.2018.03.024"), saisie=unique("+Child-Pugh", "FIB-4", "Glasgow-Blatchford", "Maddrey")))
+C(Carte("v71-279-78", "279-03", "scores", "Bilirubine, INR, créatinine", "unique", 1,
+    "Bilirubine, INR et créatinine : quel score ?",
+    ["MELD"],
+    ["De 6 à 40", "Attribution des greffons"],
+    "Score",
+    "Le sodium a été ajouté dans une version récente.",
+    ("EASL 2018 · Cirrhose décompensée", "https://doi.org/10.1016/j.jhep.2018.03.024"), saisie=unique("+MELD", "Child-Pugh", "Balthazar", "SOFA")))
+C(Carte("v71-279-79", "279-03", "signes", "Le ventre qui annonce la suite", "unique", 1,
+    "Quelle complication de la cirrhose survient le plus souvent en premier ?",
+    ["Ascite"],
+    ["Régime peu salé", "Matité déclive"],
+    "Complication",
+    "Une ponction est faite dès la première poussée.",
+    ("EASL 2018 · Cirrhose décompensée", "https://doi.org/10.1016/j.jhep.2018.03.024"), saisie=unique("+Ascite", "Carcinome hépatocellulaire", "Syndrome hépatorénal", "Hydrothorax")))
+C(Carte("v71-279-80", "279-03", "biologie", "Le rein compte dans le foie", "unique", 2,
+    "MELD : bilirubine, INR et quel troisième dosage ?",
+    ["Créatinine"],
+    ["Syndrome hépatorénal", "Fonction du rein"],
+    "Dosage",
+    "Le syndrome hépatorénal fait donc monter le score.",
+    ("EASL 2018 · Cirrhose décompensée", "https://doi.org/10.1016/j.jhep.2018.03.024"), saisie=unique("+Créatinine", "Albumine", "Ammoniémie", "Plaquettes")))
+C(Carte("v71-279-81", "279-03", "medicaments", "Un bêtabloquant plus complet", "unique", 2,
+    "Hypertension portale : quel bêtabloquant agit aussi sur les récepteurs alpha-1 ?",
+    ["Carvédilol"],
+    ["Résistance intrahépatique", "12,5 mg par jour"],
+    "Médicament",
+    "Il est contre-indiqué si la tension est basse.",
+    ("EASL 2018 · Cirrhose décompensée", "https://doi.org/10.1016/j.jhep.2018.03.024"), saisie=unique("+Carvédilol", "Bisoprolol", "Propranolol", "Aténolol")))

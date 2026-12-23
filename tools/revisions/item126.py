@@ -372,3 +372,24 @@ C(Carte("v71-126-09", "126-04", "prises-en-charge", "Quand opérer", "unique", 7
     "Délai",
     "Opérer en phase active expose à une nouvelle courbure.",
     ("Collège français des urologues · Référentiel, item 126 Trouble de l’érection", "https://www.urofrance.org"), saisie=unique("+Environ 12 mois", "Environ 1 mois", "Environ 3 ans", "Aucun délai")))
+C(Carte("v71-126-10", "126-07", "signes", "Le trouble sous bêtabloquant", "unique", 1,
+    "Diabétique sous thiazidique et bêtabloquant : quel trouble sexuel est favorisé ?",
+    ["Dysfonction érectile"],
+    ["Atteinte de l’endothélium", "Bilan cardiovasculaire"],
+    "Trouble",
+    "Le risque cardiovasculaire doit être évalué.",
+    ("AFU · Recommandations de prise en charge de la dysfonction érectile", "https://www.urofrance.org"), saisie=unique("+Dysfonction érectile", "Priapisme veineux prolongé", "Éjaculation précoce", "Maladie de La Peyronie")))
+C(Carte("v71-126-11", "126-07", "maladies", "Avant le sildénafil", "unique", 1,
+    "Avant un inhibiteur de la PDE5 : quelle maladie faut-il rechercher ?",
+    ["Maladie coronaire"],
+    ["Dérivés nitrés", "Test d’effort"],
+    "Maladie",
+    "L’association aux nitrés expose à une chute de tension grave.",
+    ("AFU · Recommandations de prise en charge de la dysfonction érectile", "https://www.urofrance.org"), saisie=unique("+Maladie coronaire", "Hypertrophie bénigne de prostate", "Insuffisance rénale légère", "Glaucome")))
+C(Carte("v71-126-12", "126-07", "medicaments", "L’injection intime", "unique", 2,
+    "Quelle prostaglandine s’injecte dans le corps caverneux ?",
+    ["Alprostadil"],
+    ["Auto-injection", "Risque de priapisme"],
+    "Produit",
+    "Une érection de plus de quatre heures impose les urgences.",
+    ("AFU · Recommandations de prise en charge de la dysfonction érectile", "https://www.urofrance.org"), saisie=unique("+Alprostadil", "Misoprostol vaginal", "Dinoprostone", "Iloprost")))

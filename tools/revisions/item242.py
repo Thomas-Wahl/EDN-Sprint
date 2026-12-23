@@ -726,3 +726,31 @@ C(Carte("v71-242-08", "242-04", "scores", "Des points contre l’orage", "unique
     "Score",
     "Au-delà de 45 points, le diagnostic est très probable.",
     ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques (CEEDMM) · Item 242", "https://www.sfendocrino.org"), saisie=unique("+Burch et Wartofsky", "Glasgow et Blatchford", "Mayo et Truelove", "Child et Pugh")))
+C(Carte("v71-242-09", "242-11", "maladies", "Des yeux trop grands", "unique", 1,
+    "Hyperthyroïdie avec exophtalmie et TRAK positifs : quelle cause ?",
+    ["Maladie de Basedow"],
+    ["Goitre vasculaire", "Myxœdème prétibial"],
+    "Cause",
+    "Le tabac aggrave l’atteinte des yeux.",
+    ("SFE · Consensus sur la prise en charge de la maladie de Basedow, Ann Endocrinol 2016;77:621-30", "https://doi.org/10.1016/j.ando.2016.10.001"), saisie=unique("+Maladie de Basedow", "Thyroïdite subaiguë de De Quervain", "Goitre endémique", "Adénome toxique")))
+C(Carte("v71-242-10", "242-11", "mecanismes", "La serrure et la fausse clé", "unique", 2,
+    "TRAK : contre quel récepteur ces anticorps sont-ils dirigés ?",
+    ["Récepteur de la TSH"],
+    ["Stimulation permanente", "Passage placentaire"],
+    "Récepteur",
+    "Ils peuvent provoquer une hyperthyroïdie néonatale.",
+    ("SFE · Consensus sur la prise en charge de la maladie de Basedow, Ann Endocrinol 2016;77:621-30", "https://doi.org/10.1016/j.ando.2016.10.001"), saisie=unique("+Récepteur de la TSH", "Transporteur de l’iode", "Thyroperoxydase", "Récepteur de la TRH")))
+C(Carte("v71-242-11", "242-11", "imagerie", "L’isotope tranche", "unique", 1,
+    "Hyperhormonémie sans TRAK : quel examen isotopique distingue Basedow et thyrotoxicose destructrice ?",
+    ["Scintigraphie thyroïdienne"],
+    ["Iode 123 ou technétium", "Fixation blanche ou diffuse"],
+    "Examen",
+    "Une fixation effondrée évoque une inflammation ou une surcharge en iode.",
+    ("SFE · Consensus sur la prise en charge de la maladie de Basedow, Ann Endocrinol 2016;77:621-30", "https://doi.org/10.1016/j.ando.2016.10.001"), saisie=unique("+Scintigraphie thyroïdienne", "Échographie du cou au Doppler", "Scanner cervical", "TEP au FDG")))
+C(Carte("v71-242-12", "242-11", "maladies", "Un vieux goitre se réveille", "unique", 2,
+    "Cou bosselé depuis trente ans, FA et TSH effondrée : quel diagnostic ?",
+    ["Goitre multinodulaire toxique"],
+    ["Injection d’iode déclenchante", "Fixation hétérogène"],
+    "Diagnostic",
+    "Un scanner injecté peut le déclencher.",
+    ("SFE · Consensus sur la prise en charge de la maladie de Basedow, Ann Endocrinol 2016;77:621-30", "https://doi.org/10.1016/j.ando.2016.10.001"), saisie=unique("+Goitre multinodulaire toxique", "Thyroïdite de Hashimoto débutante", "Maladie de Basedow", "Cancer vésiculaire")))

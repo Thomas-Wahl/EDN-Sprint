@@ -1408,3 +1408,17 @@ C(Carte("v71-024-24", "024-20", "seuils", "Le col presque effacé", "unique", 3,
     "Longueur",
     "Au-delà de 25 mm, on rassure.",
     ("CNGOF 2016 · Prévention de la prématurité spontanée", "https://doi.org/10.1016/j.jgyo.2016.09.013"), saisie=unique("+< 15 mm", "< 45 mm", "< 35 mm", "> 50 mm")))
+C(Carte("v71-024-25", "024-15", "medicaments", "L’arrêt qui rebondit", "unique", 2,
+    "Quel antihypertenseur central provoque un rebond à l’arrêt brutal ?",
+    ["Clonidine"],
+    ["Alpha-2 agoniste", "Bouche sèche"],
+    "Médicament",
+    "L’arrêt doit être progressif.",
+    ("SFAR-CNGOF 2020 · Hypertension artérielle et grossesse", "https://www.cngof.fr"), saisie=unique("+Clonidine", "Méthyldopa", "Labétalol", "Nicardipine")))
+C(Carte("v71-024-26", "024-15", "medicaments", "Un IEC pour la mère qui allaite", "unique", 3,
+    "Post-partum hypertendu, enfant à terme : quel IEC peu excrété choisir ?",
+    ["Énalapril"],
+    ["Passage lacté faible", "Fonction rénale maternelle"],
+    "Médicament",
+    "Captopril et bénazépril sont d’autres options.",
+    ("SFAR-CNGOF 2020 · Hypertension artérielle et grossesse", "https://www.cngof.fr"), saisie=unique("+Énalapril", "Trandolapril", "Périndopril", "Lisinopril")))

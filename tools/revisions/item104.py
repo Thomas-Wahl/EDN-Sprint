@@ -1420,3 +1420,10 @@ C(Carte("v71-104-19", "104-14", "signes", "Décharge en baissant la tête", "uni
     "Zone",
     "Les cordons postérieurs cervicaux sont en cause.",
     ("Critères de McDonald 2017", "https://doi.org/10.1016/S1474-4422(17)30470-2"), saisie=unique("+Moelle épinière", "Nerf optique", "Corps calleux", "Cortex moteur")))
+C(Carte("v71-104-20", "104-09", "signes", "Le premier épisode", "unique", 3,
+    "Première poussée de SEP : quel tableau annonce une évolution plus favorable ?",
+    ["Névrite optique isolée"],
+    ["Femme jeune", "Récupération complète"],
+    "Pronostic",
+    "Les formes motrices et cérébelleuses sont plus sévères.",
+    ("Collège des enseignants de neurologie · Sclérose en plaques", "https://www.cen-neurologie.fr"), saisie=unique("+Névrite optique isolée", "Syndrome cérébelleux d’emblée", "Déficit moteur", "Troubles urinaires")))

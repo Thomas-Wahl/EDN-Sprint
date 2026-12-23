@@ -960,3 +960,24 @@ C(Carte("v71-168-18", "168-07", "complications", "Mère non immunisée", "unique
     "Organe",
     "La pneumopathie varicelleuse est grave chez elle.",
     ("CMIT · E. Pilly, ECN Pilly, item 168", "https://www.infectiologie.com"), saisie=unique("+Poumon", "Foie, avec hépatite", "Rein", "Rate")))
+C(Carte("v71-168-19", "168-09", "medicaments", "Un pansement qui endort", "unique", 2,
+    "Allodynie séquellaire localisée du thorax chez un âgé fragile : quel traitement local ?",
+    ["Emplâtre de lidocaïne"],
+    ["Douze heures sur vingt-quatre", "Peau intacte"],
+    "Traitement",
+    "Il est posé sur une peau saine.",
+    ("CMIT · E. Pilly, ECN Pilly, item 168", "https://www.infectiologie.com"), saisie=unique("+Emplâtre de lidocaïne", "Capsaïcine à 8 % en première ligne", "Gel anti-inflammatoire", "Morphine cutanée")))
+C(Carte("v71-168-20", "168-09", "medicaments", "Pas pour la déprime", "unique", 2,
+    "Brûlures et décharges après zona : quelle classe à faible dose ?",
+    ["Antidépresseur tricyclique"],
+    ["Amitriptyline", "Prudence si glaucome"],
+    "Classe",
+    "Gabapentine et duloxétine sont d’autres options.",
+    ("CMIT · E. Pilly, ECN Pilly, item 168", "https://www.infectiologie.com"), saisie=unique("+Antidépresseur tricyclique", "Opioïde fort à libération rapide", "Paracétamol codéiné", "Benzodiazépine")))
+C(Carte("v71-168-21", "168-09", "complications", "Le virus dans l’artère", "unique", 3,
+    "AVC quelques semaines après un zona du V1 : quel mécanisme ?",
+    ["Vascularite cérébrale"],
+    ["PCR VZV dans le LCR", "Aciclovir IV"],
+    "Complication",
+    "Elle se traite par aciclovir IV et corticoïdes.",
+    ("CMIT · E. Pilly, ECN Pilly, item 168", "https://www.infectiologie.com"), saisie=unique("+Vascularite cérébrale", "Embolie d’origine cardiaque", "Thrombophlébite", "Hypertension maligne")))

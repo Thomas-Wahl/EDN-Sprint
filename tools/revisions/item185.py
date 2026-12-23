@@ -530,3 +530,24 @@ C(Carte("v71-185-07", "185-01", "mecanismes", "Dérivés de l’acide arachidoni
     "Médiateurs",
     "La lipo-oxygénase, elle, donne les leucotriènes.",
     ("Collège français des enseignants en rhumatologie (COFER) et en médecine interne · Référentiel, item 185 Réaction inflammatoire", "https://www.lecofer.org"), saisie=unique("+Prostaglandines", "Cytokines", "Histamine", "Bradykinine")))
+C(Carte("v71-185-08", "185-06", "biologie", "Des piles de pièces", "unique", 2,
+    "Hématies en rouleaux et VS très élevée : quelle cause suspecter ?",
+    ["Gammapathie monoclonale"],
+    ["Pic étroit", "Protides augmentés"],
+    "Cause",
+    "Un myélome doit alors être recherché.",
+    ("Collège français des enseignants en rhumatologie (COFER) et en médecine interne · Référentiel, item 185 Réaction inflammatoire", "https://www.lecofer.org"), saisie=unique("+Gammapathie monoclonale", "Anémie ferriprive simple", "Polyglobulie", "Drépanocytose")))
+C(Carte("v71-185-09", "185-06", "biologie", "Un fibrinogène de saison", "unique", 2,
+    "Fibrinogène à 5 g/L chez une femme jeune bien portante : quelle explication ?",
+    ["Grossesse"],
+    ["VS augmentée", "Troisième trimestre"],
+    "Explication",
+    "La VS perd alors son intérêt.",
+    ("Collège français des enseignants en rhumatologie (COFER) et en médecine interne · Référentiel, item 185 Réaction inflammatoire", "https://www.lecofer.org"), saisie=unique("+Grossesse", "Prise de vitamine C", "Régime végétarien", "Sport intense")))
+C(Carte("v71-185-10", "185-06", "biologie", "Une bosse près de l’albumine", "unique", 3,
+    "Haptoglobine élevée : quelle fraction de l’électrophorèse augmente ?",
+    ["Hyper-alpha-2"],
+    ["Inflammation aiguë", "Albumine basse"],
+    "Profil",
+    "Le bloc bêta-gamma évoque la cirrhose.",
+    ("Collège français des enseignants en rhumatologie (COFER) et en médecine interne · Référentiel, item 185 Réaction inflammatoire", "https://www.lecofer.org"), saisie=unique("+Hyper-alpha-2", "Hypogammaglobulinémie globale", "Bloc bêta-gamma", "Pic monoclonal")))

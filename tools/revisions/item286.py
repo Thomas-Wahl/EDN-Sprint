@@ -746,3 +746,17 @@ C(Carte("v71-286-10", "286-06", "biologie", "La mauvaise question au laboratoire
     "Place",
     "On cherche plutôt Clostridioides difficile.",
     ("CMIT · E. Pilly, ECN Pilly, diarrhées infectieuses et TIAC", "https://www.infectiologie.com"), saisie=unique("+Inutile sauf exception", "Urgent dans l’heure", "Systématique chaque matin", "Obligatoire avant la sortie")))
+C(Carte("v71-286-11", "286-13", "seuils", "Le poids d’avant la gastro", "unique", 1,
+    "Quelle perte de poids impose une réhydratation à l’hôpital ?",
+    ["≥ 10 %"],
+    ["Yeux creux", "Pli cutané persistant"],
+    "Seuil",
+    "Le choc hypovolémique menace alors.",
+    ("ESPGHAN/ESPID · Evidence-based guidelines for the management of acute gastroenteritis in children in Europe, 2014", "https://doi.org/10.1097/MPG.0000000000000375"), saisie=unique("+≥ 10 %", "≥ 3 %", "≥ 20 %", "≥ 15 %")))
+C(Carte("v71-286-12", "286-13", "seuils", "Trop petit pour attendre", "unique", 1,
+    "Gastro-entérite : sous quel âge examiner systématiquement à l’hôpital ?",
+    ["Moins de 3 mois"],
+    ["Réserves faibles", "Fièvre possible"],
+    "Âge",
+    "Prématurité et dénutrition abaissent aussi le seuil d’inquiétude.",
+    ("ESPGHAN/ESPID · Evidence-based guidelines for the management of acute gastroenteritis in children in Europe, 2014", "https://doi.org/10.1097/MPG.0000000000000375"), saisie=unique("+Moins de 3 mois", "Moins de 2 ans", "Moins de 12 mois", "Moins de 18 mois")))

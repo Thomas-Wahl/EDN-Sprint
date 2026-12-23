@@ -1719,3 +1719,24 @@ C(Carte("v71-203-39", "203-02", "signes", "Allongée, elle respire mieux", "uniq
     "Définition",
     "La saturation chute en même temps.",
     ("Collège des enseignants de pneumologie · Dyspnée", "https://cep-pneumo.org"), saisie=unique("+Gêne majorée debout", "Gêne majorée couchée", "Gêne majorée sur le côté gauche", "Gêne après les repas")))
+C(Carte("v71-203-40", "203-11", "signes", "Le ventre qui rentre", "unique", 1,
+    "Abdomen qui se creuse à l’inspiration : quel signe de détresse ?",
+    ["Balancement thoraco-abdominal"],
+    ["Fatigue du diaphragme", "Appel à la réanimation"],
+    "Signe",
+    "Il annonce l’arrêt respiratoire.",
+    ("Collège des enseignants de pneumologie · Dyspnée", "https://cep-pneumo.org"), saisie=unique("+Balancement thoraco-abdominal", "Battement des ailes du nez", "Frein expiratoire", "Hippocratisme digital")))
+C(Carte("v71-203-41", "203-04", "signes", "Des genoux violacés", "unique", 1,
+    "Dyspnée, extrémités froides, recoloration à cinq secondes : que craindre ?",
+    ["État de choc"],
+    ["Marbrures", "Confusion"],
+    "Gravité",
+    "La tension peut rester normale au début.",
+    ("Collège des enseignants de pneumologie · Dyspnée", "https://cep-pneumo.org"), saisie=unique("+État de choc", "Crise d’angoisse aiguë", "Anémie chronique", "Alcalose")))
+C(Carte("v71-203-42", "203-04", "complications", "Le ventricule qui force", "unique", 2,
+    "Embolie pulmonaire grave : quel mécanisme cardiaque explique le choc ?",
+    ["Défaillance du ventricule droit"],
+    ["Jugulaires turgescentes", "Septum paradoxal"],
+    "Mécanisme",
+    "L’échographie montre une cavité dilatée.",
+    ("Collège des enseignants de pneumologie · Dyspnée", "https://cep-pneumo.org"), saisie=unique("+Défaillance du ventricule droit", "Rupture de la valve mitrale", "Tamponnade", "Vasoplégie")))

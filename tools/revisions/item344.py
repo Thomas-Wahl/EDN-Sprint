@@ -1210,3 +1210,38 @@ C(Carte("v71-344-47", "344-04", "complications", "Une capsule sous tension", "un
     "Complication",
     "L’échographie cherche un hématome sous-capsulaire.",
     ("SFAR-CNGOF 2020 · Prise en charge de la pré-éclampsie", "https://www.cngof.fr"), saisie=unique("+Rupture hépatique", "Abcès du foie", "Cirrhose décompensée", "Thrombose porte")))
+C(Carte("v71-344-48", "344-07", "complications", "Le bébé bouge moins", "unique", 1,
+    "Décollement placentaire ou éclampsie : quel retentissement pour le bébé ?",
+    ["Souffrance fœtale"],
+    ["Rythme peu réactif", "Extraction"],
+    "Retentissement",
+    "Un enregistrement du rythme est fait sans attendre.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique", "https://www.cngof.fr"), saisie=unique("+Souffrance fœtale", "Macrosomie", "Hydramnios", "Malformation")))
+C(Carte("v71-344-49", "344-07", "imagerie", "Moins d’eau autour du bébé", "unique", 2,
+    "Placenta insuffisant : quelle anomalie du liquide amniotique ?",
+    ["Oligoamnios"],
+    ["Diurèse réduite", "Citerne < 2 cm"],
+    "Anomalie",
+    "Le fœtus économise son sang et urine moins.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique", "https://www.cngof.fr"), saisie=unique("+Oligoamnios", "Hydramnios aigu", "Liquide teinté de sang", "Chorioamniotite")))
+C(Carte("v71-344-50", "344-07", "imagerie", "Entre deux battements", "unique", 3,
+    "Doppler ombilical : quel aspect précède le flux inversé ?",
+    ["Diastole nulle"],
+    ["Résistances placentaires", "Corticoïdes anténatals"],
+    "Anomalie",
+    "Elle fait discuter hospitalisation et extraction.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique", "https://www.cngof.fr"), saisie=unique("+Diastole nulle", "Notch bilatéral", "Pic systolique élevé", "Onde a normale")))
+C(Carte("v71-344-51", "344-07", "complications", "Le cœur s’est arrêté", "unique", 1,
+    "Hématome rétroplacentaire massif : quelle issue redouter pour le fœtus ?",
+    ["Mort in utero"],
+    ["Absence de battements", "Coagulopathie maternelle"],
+    "Issue",
+    "La surveillance biologique de la mère est urgente.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique", "https://www.cngof.fr"), saisie=unique("+Mort in utero", "Post-maturité", "Luxation de hanche", "Infection")))
+C(Carte("v71-344-52", "344-07", "imagerie", "Le cerveau d’abord", "unique", 3,
+    "Artère cérébrale moyenne du fœtus dilatée : quelle adaptation ?",
+    ["Redistribution des flux"],
+    ["Hypoxie", "Rapport cérébro-placentaire"],
+    "Mécanisme",
+    "Le sang est dirigé vers cerveau, cœur et surrénales.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique", "https://www.cngof.fr"), saisie=unique("+Redistribution des flux", "Hyperthermie maternelle", "Anémie corrigée", "Maturité pulmonaire")))

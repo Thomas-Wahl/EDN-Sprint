@@ -1233,3 +1233,17 @@ C(Carte("v71-132-23", "132-05", "imagerie", "Le striatum éteint", "unique", 4,
     "Diagnostic",
     "Il est normal dans la maladie d’Alzheimer.",
     ("HAS · Maladie d’Alzheimer et maladies apparentées : diagnostic et prise en charge (2011)", "https://www.has-sante.fr"), saisie=unique("+Corps de Lewy", "Démence vasculaire", "Dégénérescence frontale", "Hydrocéphalie")))
+C(Carte("v71-132-24", "132-02", "scores", "Musée, limonade, sauterelle", "unique", 1,
+    "Musée, limonade, sauterelle, camion, passoire : quel test ?",
+    ["Test des 5 mots"],
+    ["Encodage contrôlé", "Rappel différé"],
+    "Test",
+    "Un total inférieur à 10 est anormal.",
+    ("HAS · Maladie d’Alzheimer et maladies apparentées : diagnostic et prise en charge (2011)", "https://www.has-sante.fr"), saisie=unique("+Test des 5 mots", "Test de l’horloge", "Fluences verbales", "Test de Stroop")))
+C(Carte("v71-132-25", "132-02", "imagerie", "L’hippocampe noté de 0 à 4", "unique", 2,
+    "Quel score radiologique cote la taille de la corne temporale ?",
+    ["Score de Scheltens"],
+    ["Coupe coronale T1", "Interprété selon l’âge"],
+    "Score",
+    "Fazekas cote les hypersignaux vasculaires.",
+    ("HAS · Maladie d’Alzheimer et maladies apparentées : diagnostic et prise en charge (2011)", "https://www.has-sante.fr"), saisie=unique("+Score de Scheltens", "Score de Fazekas pour la substance blanche", "Score d’Evans", "Score de Koedam")))

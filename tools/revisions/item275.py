@@ -467,3 +467,17 @@ C(Carte("v71-275-16", "275-04", "etiologies", "Un choc sans traumatisme", "uniqu
     "Infection",
     "Le sport de contact est arrêté un mois.",
     ("Société française d’hématologie · Référentiel, item 275 Splénomégalie", "https://sfh.hematologie.net"), saisie=unique("+Mononucléose infectieuse", "Rubéole", "Toxoplasmose cérébrale", "Angine à streptocoque")))
+C(Carte("v71-275-17", "275-03", "complications", "La rate et l’œsophage", "unique", 1,
+    "Grosse rate et étoiles vasculaires : quelle hémorragie craindre ?",
+    ["Rupture de varices"],
+    ["Endoscopie", "Bêtabloquant préventif"],
+    "Complication",
+    "L’endoscopie de dépistage guide la prévention.",
+    ("Société française d’hématologie · Référentiel, item 275 Splénomégalie", "https://sfh.hematologie.net"), saisie=unique("+Rupture de varices", "Hémothorax spontané", "Hématome musculaire", "Hémobilie")))
+C(Carte("v71-275-18", "275-03", "mecanismes", "Le sang fait demi-tour", "unique", 1,
+    "Circulation collatérale et grosse rate : quel mécanisme ?",
+    ["Hypertension portale"],
+    ["Flux inversé", "Cirrhose"],
+    "Mécanisme",
+    "La cirrhose en est la première cause en France.",
+    ("Société française d’hématologie · Référentiel, item 275 Splénomégalie", "https://sfh.hematologie.net"), saisie=unique("+Hypertension portale", "Hyperhémolyse chronique", "Infiltration tumorale", "Surcharge lysosomale")))

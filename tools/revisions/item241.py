@@ -934,3 +934,10 @@ C(Carte("v71-241-09", "241-04", "maladies", "Scintigraphie blanche et VS haute",
     "Diagnostic",
     "Elle guérit en quelques semaines à mois.",
     ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques · Référentiel, item 241", "https://www.sfendocrino.org"), saisie=unique("+Thyroïdite de De Quervain", "Maladie de Basedow", "Adénome toxique", "Cancer anaplasique")))
+C(Carte("v71-241-10", "241-07", "maladies", "Des grains au microscope", "unique", 2,
+    "Quel cancer thyroïdien donne des métastases ganglionnaires mais un excellent pronostic ?",
+    ["Papillaire"],
+    ["Calcosphérites", "Femme jeune"],
+    "Type",
+    "La survie à dix ans dépasse 90 %.",
+    ("SFE-AFCE-SFMN · Consensus sur la prise en charge des nodules thyroïdiens, Ann Endocrinol 2022", "https://doi.org/10.1016/j.ando.2022.10.001"), saisie=unique("+Papillaire", "Anaplasique du sujet âgé", "Médullaire", "Lymphome")))

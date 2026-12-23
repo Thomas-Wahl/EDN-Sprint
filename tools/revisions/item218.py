@@ -649,3 +649,24 @@ C(Carte("v71-218-10", "218-10", "medicaments", "Pas d’organe touché", "unique
     "Traitement",
     "La cortisone générale est pour les formes viscérales.",
     ("Collège français des enseignants d’hématologie · Référentiel, item 218 Éosinophilie", "https://www.sfh.hematologie.net"), saisie=unique("+Dermocorticoïdes forts", "Antifongique local", "Antibiotique local", "Rétinoïde topique")))
+C(Carte("v71-218-11", "218-04", "etiologies", "Rhinite, asthme, eczéma", "unique", 1,
+    "Éosinophiles à 0,9 G/L chez un asthmatique : quelle explication d’abord ?",
+    ["Atopie"],
+    ["IgE totales augmentées", "Terrain familial"],
+    "Cause",
+    "Hors des pays tropicaux, c’est la première explication.",
+    ("Collège français des enseignants d’hématologie · Référentiel, item 218 Éosinophilie", "https://www.sfh.hematologie.net"), saisie=unique("+Atopie", "Leucémie à éosinophiles", "Maladie de Hodgkin", "Ankylostomose")))
+C(Carte("v71-218-12", "218-04", "maladies", "Le négatif de l’œdème", "unique", 3,
+    "Opacités périphériques migratrices, éosinophiles au lavage : quelle maladie ?",
+    ["Maladie de Carrington"],
+    ["Femme asthmatique", "Corticosensible"],
+    "Maladie",
+    "La réponse aux corticoïdes est spectaculaire.",
+    ("Collège français des enseignants d’hématologie · Référentiel, item 218 Éosinophilie", "https://www.sfh.hematologie.net"), saisie=unique("+Maladie de Carrington", "Aspergillose invasive", "Pneumopathie d’hypersensibilité", "Sarcoïdose")))
+C(Carte("v71-218-13", "218-04", "medicaments", "Traiter sans avoir trouvé", "unique", 3,
+    "Quelle association antihelminthique large propose-t-on à l’aveugle ?",
+    ["Ivermectine et albendazole"],
+    ["Anguillulose, helminthes", "Contrôle à trois mois"],
+    "Traitement",
+    "L’anguillulose doit être couverte avant tout corticoïde.",
+    ("Collège français des enseignants d’hématologie · Référentiel, item 218 Éosinophilie", "https://www.sfh.hematologie.net"), saisie=unique("+Ivermectine et albendazole", "Métronidazole et paromomycine", "Praziquantel seul", "Quinine")))
