@@ -1015,3 +1015,24 @@ C(Carte("v71-325-06", "325-11", "sante-publique", "Enquêtes d’addictovigilanc
     "Objet",
     "Les experts toxicologues transmettent les cas. OPPIDUM étudie les usagers, OSIAP les ordonnances falsifiées.",
     ("Code de la santé publique, articles R5121-150 et suivants (pharmacovigilance), R5132-97 et suivants (addictovigilance), R5212-1 et suivants (matériovigilance)", "https://www.legifrance.gouv.fr"), saisie=unique("+Décès liés aux drogues", "Ventes d’alcool", "Ordonnances volées", "Cures de sevrage")))
+C(Carte("v71-325-07", "325-11", "sante-publique", "Déclarer un abus", "unique", 5,
+    "Usage détourné de tramadol : à quelle structure régionale le déclarer ?",
+    ["CEIP-A"],
+    ["Pharmacodépendance", "Déclaration obligatoire"],
+    "Structure",
+    "Les CRPV recueillent les effets indésirables des médicaments pris normalement.",
+    ("Code de la santé publique, articles R5121-150 et suivants (pharmacovigilance), R5132-97 et suivants (addictovigilance), R5212-1 et suivants (matériovigilance)", "https://www.legifrance.gouv.fr"), saisie=unique("+CEIP-A", "CRPV", "Centre antipoison", "CPAM")))
+C(Carte("v71-325-08", "325-11", "sante-publique", "Ordonnances suspectes", "unique", 8,
+    "Quelle enquête nationale recense les ordonnances falsifiées ?",
+    ["OSIAP"],
+    ["Pharmacies", "Médicaments détournés"],
+    "Enquête",
+    "OPPIDUM interroge les usagers de drogues, DRAMES analyse les décès.",
+    ("Code de la santé publique, articles R5121-150 et suivants (pharmacovigilance), R5132-97 et suivants (addictovigilance), R5212-1 et suivants (matériovigilance)", "https://www.legifrance.gouv.fr"), saisie=unique("+OSIAP", "DRAMES", "OPPIDUM", "EROPP")))
+C(Carte("v71-325-09", "325-11", "sante-publique", "Décès toxiques", "unique", 8,
+    "Analyses toxicologiques des morts par overdose : quelle enquête les rassemble ?",
+    ["DRAMES"],
+    ["Méthadone, héroïne, cocaïne", "Addictovigilance"],
+    "Enquête",
+    "La méthadone y figure souvent en tête, d’où la diffusion de la naloxone.",
+    ("Code de la santé publique, articles R5121-150 et suivants (pharmacovigilance), R5132-97 et suivants (addictovigilance), R5212-1 et suivants (matériovigilance)", "https://www.legifrance.gouv.fr"), saisie=unique("+DRAMES", "OSIAP", "OPPIDUM", "ASOS")))

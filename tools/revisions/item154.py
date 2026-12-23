@@ -1238,3 +1238,10 @@ C(Carte("v71-154-02", "154-13", "medicaments", "Légionellose grave", "unique", 
     "Classe",
     "Lévofloxacine dans les formes graves, macrolide (azithromycine) dans les formes modérées. Les bêta-lactamines sont inefficaces.",
     ("SPILF-SPLF · Pneumonies aiguës communautaires (2025)", "https://www.infectiologie.com"), saisie=unique("+Fluoroquinolone", "Bêta-lactamine", "Aminoside", "Glycopeptide")))
+C(Carte("v71-154-03", "154-10", "imagerie", "Pneumonie qui dure", "unique", 5,
+    "Pneumonie, toujours 39 °C au troisième jour d’antibiotique : quelle imagerie ?",
+    ["Scanner thoracique"],
+    ["Abcès, pleurésie, obstacle", "Doute diagnostique"],
+    "Examen",
+    "On cherche une complication, un obstacle ou un autre diagnostic, et l’on reprend les prélèvements.",
+    ("SPILF-SPLF · Pneumonies aiguës communautaires (2025)", "https://www.infectiologie.com"), saisie=unique("+Scanner thoracique", "Échographie rénale", "IRM cardiaque", "Scintigraphie osseuse")))

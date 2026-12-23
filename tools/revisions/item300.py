@@ -835,3 +835,17 @@ C(Carte("v70-300-28", "300-08", "signes", "Cancer du col", "unique", 7,
     "Sémiologie",
     "IVA : vessie, rectum.",
     ("Institut national du cancer · Cancer du col de l’utérus, cancer de l’endomètre", "https://www.e-cancer.fr"), saisie=unique("+IIIB", "IA", "IIA", "IVB")))
+C(Carte("v71-300-01", "300-01", "etiologies", "Agent causal", "unique", 4,
+    "Quel virus persistant explique presque tous les cancers du col ?",
+    ["HPV oncogène"],
+    ["Rapports sexuels", "16 et 18"],
+    "Virus",
+    "L’infection guérit seule neuf fois sur dix en deux ans. Seule la persistance conduit au cancer.",
+    ("Institut national du cancer · Cancer du col de l’utérus, cancer de l’endomètre", "https://www.e-cancer.fr"), saisie=unique("+HPV oncogène", "HSV-2", "VIH", "CMV")))
+C(Carte("v71-300-02", "300-01", "signes", "Métrorragies provoquées", "unique", 3,
+    "Spéculum sur un col bourgeonnant : quel symptôme a fait consulter ?",
+    ["Saignement après les rapports"],
+    ["Provoqué", "Col au spéculum"],
+    "Symptôme",
+    "Tout saignement de ce type impose de voir le col, quel que soit le dernier frottis.",
+    ("Institut national du cancer · Cancer du col de l’utérus, cancer de l’endomètre", "https://www.e-cancer.fr"), saisie=unique("+Saignement après les rapports", "Aménorrhée", "Douleur des seins", "Brûlure urinaire")))

@@ -349,3 +349,17 @@ C(Carte("v71-345-03", "345-02", "sante-publique", "Âge et mort inattendue", "un
     "Âge",
     "Environ neuf cas sur dix surviennent avant 6 mois. La définition va pourtant jusqu’à 2 ans.",
     ("HAS · Prise en charge en cas de mort inattendue du nourrisson (moins de 2 ans), recommandations (2007)", "https://www.has-sante.fr"), saisie=unique("+6 mois", "1 mois", "18 mois", "2 ans")))
+C(Carte("v71-345-04", "345-06", "seuils", "Âge et malaise", "unique", 5,
+    "Malaise bref d’un bébé de trois semaines : pourquoi le garder ?",
+    ["Âge inférieur à 1 mois"],
+    ["Haut risque", "Hospitalisation"],
+    "Raison",
+    "Avant deux mois, et surtout le premier mois, le risque de récidive et de cause grave est plus élevé.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, item 345", "https://www.sfpediatrie.com"), saisie=unique("+Âge inférieur à 1 mois", "Sexe masculin", "Allaitement maternel", "Rang de naissance")))
+C(Carte("v71-345-05", "345-06", "etiologies", "Lésion évocatrice", "unique", 4,
+    "Ecchymoses du thorax découvertes après un malaise à 3 mois : quelle hypothèse ?",
+    ["Maltraitance"],
+    ["Fond d’œil, scanner", "Protection"],
+    "Hypothèse",
+    "Un bébé qui ne se déplace pas ne se fait pas de bleus. On hospitalise pour bilan et protection.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, item 345", "https://www.sfpediatrie.com"), saisie=unique("+Maltraitance", "Hémangiome", "Purpura fulminans", "Reflux")))

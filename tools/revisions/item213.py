@@ -1359,3 +1359,38 @@ C(Carte("v71-213-13", "213-02", "sante-publique", "Anémie dans le monde", "uniq
     "Proportion",
     "Près de deux milliards de personnes sont touchées, surtout en Afrique et en Asie du Sud.",
     ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+Environ un quart", "Environ 1 %", "Environ 5 %", "Environ 80 %")))
+C(Carte("v71-213-14", "213-02", "sante-publique", "Trouble nutritionnel mondial", "unique", 3,
+    "Quel trouble nutritionnel est le plus répandu dans le monde ?",
+    ["Carence martiale"],
+    ["Enfants, femmes enceintes", "Anémie"],
+    "Trouble",
+    "Il touche aussi les pays riches, surtout les femmes réglées et les jeunes enfants.",
+    ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+Carence martiale", "Carence en iode", "Scorbut", "Béribéri")))
+C(Carte("v71-213-15", "213-02", "etiologies", "Recherche de saignement", "unique", 4,
+    "Femme ménopausée, réserves en fer vides : quelle origine chercher d’abord ?",
+    ["Saignement digestif"],
+    ["Endoscopies", "Aspirine, AINS"],
+    "Origine",
+    "Polype, cancer, angiodysplasie ou ulcère saignent à bas bruit. Un test immunologique négatif ne rassure pas.",
+    ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+Saignement digestif", "Hématurie minime", "Épistaxis", "Hémoptysie")))
+C(Carte("v71-213-16", "213-02", "mecanismes", "Rôle de l’hepcidine", "unique", 6,
+    "Hepcidine élevée, fer bloqué dans les macrophages : quelle cause d’anémie ?",
+    ["Inflammation"],
+    ["Interleukine 6", "Ferritine haute"],
+    "Cause",
+    "Le fer est présent mais inutilisable. Traiter la maladie causale corrige l’anémie.",
+    ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+Inflammation", "Hémorragie", "Hémolyse", "Carence en folates")))
+C(Carte("v71-213-17", "213-02", "germes", "Parasite et anémie", "unique", 6,
+    "Larve pénétrant par les pieds nus, puis anémie : quel parasite ?",
+    ["Ankylostome"],
+    ["Duodénum", "Éosinophilie"],
+    "Parasite",
+    "Fixé au duodénum, il se nourrit de sang. L’albendazole le traite.",
+    ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+Ankylostome", "Oxyure", "Ténia", "Plasmodium")))
+C(Carte("v71-213-18", "213-02", "germes", "Estomac et fer", "unique", 5,
+    "Gastrite atrophique et fer mal absorbé : quelle bactérie rechercher ?",
+    ["Helicobacter pylori"],
+    ["Acidité réduite", "Test respiratoire"],
+    "Bactérie",
+    "L’acidité est nécessaire à l’absorption du fer. L’éradication améliore la réponse au traitement.",
+    ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+Helicobacter pylori", "Escherichia coli", "Campylobacter", "Salmonella")))

@@ -304,3 +304,17 @@ C(Carte("v71-255-02", "255-02", "mecanismes", "Macrosomie", "unique", 5,
     "Hormone",
     "Le glucose traverse le placenta, pas l’insuline. Le pancréas du fœtus répond par un hyperinsulinisme, qui stimule la croissance.",
     ("CNGOF · Référentiel de gynécologie-obstétrique, item 255 Diabète gestationnel", "https://www.cngof.fr"), saisie=unique("+Insuline", "Cortisol", "Glucagon", "Thyroxine")))
+C(Carte("v71-255-03", "255-03", "biologie", "Dépistage précoce", "unique", 4,
+    "Femme enceinte de 6 SA, IMC à 31 : quel dosage de dépistage ?",
+    ["Glycémie à jeun"],
+    ["Seuil de 0,92 g/L", "Première consultation"],
+    "Dosage",
+    "À partir de 0,92 g/L : diabète gestationnel ; à partir de 1,26 g/L : diabète patent.",
+    ("CNGOF-SFD · Le diabète gestationnel, recommandations pour la pratique clinique (2010)", "https://www.cngof.fr"), saisie=unique("+Glycémie à jeun", "HbA1c seule", "Fructosamine", "Glycosurie")))
+C(Carte("v71-255-04", "255-03", "etiologies", "Terrain hormonal", "unique", 5,
+    "Spanioménorrhée, hyperandrogénie, puis grossesse : quel syndrome expose au diabète gestationnel ?",
+    ["SOPK"],
+    ["Insulinorésistance", "Ovaires multifolliculaires"],
+    "Syndrome",
+    "Il justifie une vigilance glycémique dès le début de la grossesse.",
+    ("CNGOF-SFD · Le diabète gestationnel, recommandations pour la pratique clinique (2010)", "https://www.cngof.fr"), saisie=unique("+SOPK", "Syndrome de Turner", "Syndrome d’Asherman", "Syndrome de Sheehan")))

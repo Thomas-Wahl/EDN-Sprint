@@ -1023,3 +1023,10 @@ C(Carte("v70-099-22", "099-02", "mecanismes", "Migraine", "unique", 7,
     "Mécanisme",
     "CGRP ensuite.",
     ("IHS · ICHD-3, classification internationale des céphalées (2018)", "https://doi.org/10.1177/0333102417738202"), saisie=unique("+Dépression corticale envahissante", "Embolie", "Décharge épileptique", "Vasospasme durable")))
+C(Carte("v71-099-01", "099-04", "prises-en-charge", "Aura atypique", "unique", 7,
+    "Trouble visuel brutal, d’emblée complet, chez un migraineux : quelle attitude ?",
+    ["Explorer comme un AIT"],
+    ["Pas de marche progressive", "Imagerie"],
+    "Attitude",
+    "Une aura s’installe en plusieurs minutes. Un début soudain et maximal est vasculaire jusqu’à preuve du contraire.",
+    ("IHS · ICHD-3, classification internationale des céphalées (2018)", "https://doi.org/10.1177/0333102417738202"), saisie=unique("+Explorer comme un AIT", "Rassurer sans examen", "Doubler le triptan", "Attendre la céphalée")))

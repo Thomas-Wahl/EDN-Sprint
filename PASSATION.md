@@ -17,10 +17,10 @@ EDN Sprint est un jeu de révision pour les épreuves dématérialisées nationa
 
 | Repère | Valeur |
 | --- | --- |
-| Questions | 34 950, dont 8 506 ajoutées en v70 et 724 en v71 |
+| Questions | 35 384, dont 8 506 ajoutées en v70 et 1 158 en v71 |
 | Objectifs officiels couverts | 4 879 sur 4 879, au moins 2 questions chacun |
 | Rang des objectifs | A 2 717, B 2 155, LCA 7 |
-| Questions avec reformulations | 34 950, soit toutes |
+| Questions avec reformulations | 35 384, soit toutes |
 | Formats | choix unique, choix multiple, vrai/faux, appariement, tri, ordre, saisie, curseur, intervalle |
 
 `python3 -B tools/build_content.py` affiche le nombre de questions et d'objectifs à jour.
@@ -88,6 +88,7 @@ python3 -m http.server                # essai local sur http://localhost:8000
 - Tous les modules à la fois : environ 35 secondes. La reconstruction complète depuis les modules a été vérifiée le 22 décembre 2026 sur les 34 226 cartes : aucune manquante, aucune modifiée. Seul l'ordre des cartes dans les fichiers change.
 - `tools/decliner.py` liste les questions sans déclinaison (ou peu déclinées), les plus tirées d'abord, et ajoute des reformulations en série, y compris à une question déjà déclinée.
 - `tools/ajouter.py` automatise l'ajout d'un lot de questions : voir [tools/ATELIER.md](tools/ATELIER.md).
+- `tools/voisines.py` liste les cartes qui reviennent seules à chaque révision, faute d'une autre carte sur la même notion, et contrôle les questions écrites pour leur en donner une.
 
 ### Code du jeu
 

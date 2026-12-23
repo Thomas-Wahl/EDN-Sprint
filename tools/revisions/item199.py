@@ -798,3 +798,31 @@ C(Carte("v70-199-42", "199-05", "signes", "Syndrome douloureux régional complex
     "Sémiologie",
     "La rééducation évite la capsulite.",
     ("COFER · Référentiel de rhumatologie", "https://www.lecofer.org"), saisie=unique("+Syndrome épaule-main", "Syndrome de Volkmann", "Syndrome du défilé", "Maladie de Dupuytren")))
+C(Carte("v71-199-01", "199-01", "signes", "Distribution de la douleur", "unique", 6,
+    "Main entière douloureuse après une fracture du poignet : quelle distribution ?",
+    ["Régionale, hors territoire nerveux"],
+    ["SDRC", "Disproportionnée"],
+    "Distribution",
+    "La douleur déborde tout territoire tronculaire ou radiculaire. Un territoire précis ferait chercher une compression.",
+    ("Harden RN et al. · Critères de Budapest validés (Pain 2010)", "https://doi.org/10.1016/j.pain.2010.04.020"), saisie=unique("+Régionale, hors territoire nerveux", "Limitée au nerf médian", "Limitée à une racine", "Limitée à un doigt")))
+C(Carte("v71-199-02", "199-01", "signes", "Troubles vasomoteurs", "unique", 5,
+    "Main tantôt rouge et chaude, tantôt froide et bleue : quels troubles ?",
+    ["Vasomoteurs"],
+    ["Asymétrie de température", "Budapest"],
+    "Troubles",
+    "Une différence de plus de 1 °C avec l’autre côté est un argument. Une phase chaude précède souvent une phase froide.",
+    ("Harden RN et al. · Critères de Budapest validés (Pain 2010)", "https://doi.org/10.1016/j.pain.2010.04.020"), saisie=unique("+Vasomoteurs", "Moteurs", "Trophiques", "Sudoraux")))
+C(Carte("v71-199-03", "199-01", "signes", "Allodynie", "unique", 4,
+    "Un coton effleurant la peau fait mal : quel terme ?",
+    ["Allodynie"],
+    ["Stimulus normalement indolore", "Douleur neuropathique"],
+    "Terme",
+    "L’hyperalgésie est une réponse exagérée à un stimulus déjà douloureux.",
+    ("Harden RN et al. · Critères de Budapest validés (Pain 2010)", "https://doi.org/10.1016/j.pain.2010.04.020"), saisie=unique("+Allodynie", "Hyperalgésie", "Anesthésie", "Causalgie")))
+C(Carte("v71-199-04", "199-01", "signes", "Négligence du membre", "unique", 7,
+    "« Cette main n’est plus la mienne » après une entorse : quel phénomène ?",
+    ["Négligence du membre"],
+    ["SDRC", "Thérapie en miroir"],
+    "Phénomène",
+    "Le cerveau intègre mal le membre douloureux. La thérapie en miroir vise ce trouble.",
+    ("Harden RN et al. · Critères de Budapest validés (Pain 2010)", "https://doi.org/10.1016/j.pain.2010.04.020"), saisie=unique("+Négligence du membre", "Simulation", "Hémiplégie", "Membre fantôme")))

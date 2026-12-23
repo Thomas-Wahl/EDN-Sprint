@@ -604,3 +604,24 @@ C(Carte("v70-347-08", "347-10", "prises-en-charge", "Rétention d’urine", "uni
     "Prise en charge",
     "Levée d’obstacle à surveiller.",
     ("AFU · Recommandations sur la prise en charge de la rétention aiguë d’urine", "https://www.urofrance.org"), saisie=unique("+≈ 500 mL", "≈ 50 mL", "≈ 5 L", "≈ 100 mL")))
+C(Carte("v71-347-01", "347-11", "prises-en-charge", "Prostatite et rétention", "unique", 6,
+    "Prostatite aiguë compliquée de rétention d’urine : comment drainer ?",
+    ["Cathéter sus-pubien"],
+    ["Urètre à éviter", "Hémostase vérifiée"],
+    "Drainage",
+    "Passer une sonde dans une prostate infectée expose à une bactériémie. Beaucoup d’urologues l’acceptent si elle est prudente.",
+    ("AFU · Recommandations sur la prise en charge de la rétention aiguë d’urine", "https://www.urofrance.org"), saisie=unique("+Cathéter sus-pubien", "Sonde urétrale à demeure", "Étui pénien", "Néphrostomie")))
+C(Carte("v71-347-02", "347-11", "prises-en-charge", "Rétention simple", "unique", 4,
+    "Adénome, globe douloureux, pas de fièvre : quel drainage au lit ?",
+    ["Sonde urétrale"],
+    ["Lubrification", "Asepsie"],
+    "Drainage",
+    "En cas de caillots, on choisit une sonde à double courant. Un traumatisme de l’urètre la contre-indique.",
+    ("AFU · Recommandations sur la prise en charge de la rétention aiguë d’urine", "https://www.urofrance.org"), saisie=unique("+Sonde urétrale", "Néphrostomie", "Lithotritie", "Sonde double J")))
+C(Carte("v71-347-03", "347-11", "complications", "Après le sondage", "unique", 6,
+    "Diurèse de 500 mL/h après sondage d’un globe chronique : quelle complication ?",
+    ["Syndrome de levée d’obstacle"],
+    ["Compenser les pertes", "Ionogramme"],
+    "Complication",
+    "La polyurie entraîne une perte de sodium et d’eau. On compense en partie et on surveille la natrémie et le potassium.",
+    ("AFU · Recommandations sur la prise en charge de la rétention aiguë d’urine", "https://www.urofrance.org"), saisie=unique("+Syndrome de levée d’obstacle", "Diabète sucré", "Choc septique", "Hématome du rein")))

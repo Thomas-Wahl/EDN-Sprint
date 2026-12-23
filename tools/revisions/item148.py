@@ -1092,3 +1092,10 @@ C(Carte("v70-148-48", "148-12", "signes", "Ethmoïdite", "unique", 7,
     "Sémiologie",
     "Le scanner la mesure.",
     ("Collège français d’ORL · Rhinosinusites", "https://www.orlfrance.org"), saisie=unique("+Sous le périoste interne", "Dans la cornée", "Dans la joue", "Dans le sac lacrymal")))
+C(Carte("v71-148-01", "148-12", "complications", "Ethmoïdite compliquée", "unique", 6,
+    "Ethmoïdite, œil saillant et immobile : quel type de complication ?",
+    ["Complication orbitaire"],
+    ["Mydriase, baisse d’acuité", "Chirurgie urgente"],
+    "Type",
+    "Abcès sous-périosté ou intra-orbitaire : la vision est menacée en quelques heures.",
+    ("Collège français d’ORL · Rhinosinusites", "https://www.orlfrance.org"), saisie=unique("+Complication orbitaire", "Complication auditive", "Complication dentaire", "Complication laryngée")))

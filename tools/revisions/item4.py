@@ -1357,3 +1357,10 @@ C(Carte("v71-004-04", "004-22", "mecanismes", "Barrières de sécurité", "uniqu
     "Type",
     "La prévention évite l’erreur, la récupération l’intercepte, l’atténuation en limite les conséquences.",
     ("HAS · Qualité et sécurité des soins", "https://www.has-sante.fr"), saisie=unique("+Barrière de récupération", "Barrière de prévention", "Barrière d’atténuation", "Barrière administrative")))
+C(Carte("v71-004-05", "004-19", "sante-publique", "Incertitude scientifique", "unique", 4,
+    "Danger possible mais non prouvé, dommage irréversible : quel principe invoquer ?",
+    ["Principe de précaution"],
+    ["Constitution depuis 2005", "Incertitude"],
+    "Principe",
+    "La prévention, elle, s’applique à un risque connu et démontré.",
+    ("HAS · Qualité et sécurité des soins", "https://www.has-sante.fr"), saisie=unique("+Principe de précaution", "Principe de prévention", "Principe pollueur-payeur", "Principe de solidarité")))

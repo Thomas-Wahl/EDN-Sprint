@@ -2569,3 +2569,38 @@ C(Carte("v71-066-08", "066-10", "maladies", "Dépression et cancer", "unique", 7
     "Organe",
     "Une dépression inaugurale précède parfois ce diagnostic. La douleur calmée penché en avant est évocatrice.",
     ("HAS · Épisode dépressif caractérisé de l’adulte", "https://www.has-sante.fr/jcms/c_1739917/fr/depression-de-l-adulte-reperage-et-prise-en-charge-initiale"), saisie=unique("+Pancréas", "Thyroïde", "Testicule", "Mélanome")))
+C(Carte("v71-066-09", "066-39", "etiologies", "TOC tardif", "unique", 7,
+    "Premiers rituels à 68 ans, IRM jamais faite : quelle origine chercher ?",
+    ["Neurologique"],
+    ["Noyaux gris, lobe frontal", "Début tardif"],
+    "Origine",
+    "Un TOC débute avant 25 ans dans la majorité des cas. Au-delà de 50 ans, on demande une imagerie.",
+    ("NICE CG31 · Trouble obsessionnel compulsif", "https://www.nice.org.uk/guidance/cg31"), saisie=unique("+Neurologique", "Scolaire", "Alimentaire", "Hormonale")))
+C(Carte("v71-066-10", "066-39", "prises-en-charge", "TOC après 50 ans", "unique", 6,
+    "Obsessions apparues brutalement à 60 ans : quelle conduite ?",
+    ["Rechercher une cause organique"],
+    ["IRM", "Examen neurologique"],
+    "Conduite",
+    "Lésion des noyaux gris, démence frontotemporale ou dépression : le traitement en dépend.",
+    ("NICE CG31 · Trouble obsessionnel compulsif", "https://www.nice.org.uk/guidance/cg31"), saisie=unique("+Rechercher une cause organique", "Débuter une psychanalyse", "Rassurer simplement", "Attendre un an")))
+C(Carte("v71-066-11", "066-50", "maladies", "Suites d’une agression", "unique", 3,
+    "Six mois après un attentat, cauchemars, évitement et sursauts : quel trouble ?",
+    ["Trouble de stress post-traumatique"],
+    ["Plus d’un mois", "Exposition à la mort"],
+    "Trouble",
+    "Avant un mois, on parle de trouble de stress aigu. La psychothérapie centrée sur le trauma est le traitement.",
+    ("NICE NG116 · Trouble stress post-traumatique", "https://www.nice.org.uk/guidance/ng116"), saisie=unique("+Trouble de stress post-traumatique", "Trouble panique", "Trouble délirant", "Dysthymie")))
+C(Carte("v71-066-12", "066-50", "signes", "Reviviscence", "unique", 4,
+    "Revivre la scène « comme si elle recommençait », en plein jour : quel terme ?",
+    ["Flash-back"],
+    ["Dissociation", "Odeur ou bruit déclencheur"],
+    "Terme",
+    "Le patient agit parfois comme si l’événement était présent. Un détail sensoriel le déclenche.",
+    ("NICE NG116 · Trouble stress post-traumatique", "https://www.nice.org.uk/guidance/ng116"), saisie=unique("+Flash-back", "Hallucination hypnagogique", "Déjà-vu", "Rumination")))
+C(Carte("v71-066-13", "066-51", "scores", "Critères pédiatriques", "unique", 7,
+    "DSM-5, trouble de stress post-traumatique du jeune enfant : critères adaptés jusqu’à quel âge ?",
+    ["6 ans"],
+    ["Jeux répétitifs", "Cauchemars"],
+    "Âge",
+    "Le jeu rejoue la scène et les cauchemars n’ont pas toujours un contenu reconnaissable.",
+    ("NICE NG116 · Trouble stress post-traumatique", "https://www.nice.org.uk/guidance/ng116"), saisie=unique("+6 ans", "2 ans", "10 ans", "15 ans")))

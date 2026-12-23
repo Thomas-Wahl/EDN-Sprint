@@ -585,3 +585,17 @@ C(Carte("v70-295-19", "295-10", "sante-publique", "Parcours de soins", "unique",
     "Nombre",
     "PPS remis au patient.",
     ("INCa · Dispositif d’annonce, programme personnalisé de soins et soins de support (Plans cancer, instruction DGOS 2017)", "https://www.e-cancer.fr"), saisie=unique("+4", "1", "2", "9")))
+C(Carte("v71-295-01", "295-03", "prises-en-charge", "Décision avant le programme", "unique", 4,
+    "Décision thérapeutique collégiale en cancérologie : quel temps d’échange ?",
+    ["RCP"],
+    ["Trois spécialités au moins", "Fiche tracée"],
+    "Réunion",
+    "Elle réunit au moins trois spécialités différentes. Le programme de soins est ensuite expliqué au patient.",
+    ("INCa · Dispositif d’annonce, programme personnalisé de soins et soins de support (Plans cancer, instruction DGOS 2017)", "https://www.e-cancer.fr"), saisie=unique("+RCP", "CLIN", "Staff de garde", "Conseil de l’Ordre")))
+C(Carte("v71-295-02", "295-03", "prises-en-charge", "Fin du traitement", "unique", 5,
+    "Fin des traitements d’un cancer : quel plan organise la surveillance ?",
+    ["PPAC"],
+    ["Après-cancer", "Médecin traitant"],
+    "Document",
+    "Il décrit le suivi alterné, les séquelles à surveiller et les ressources sociales.",
+    ("INCa · Dispositif d’annonce, programme personnalisé de soins et soins de support (Plans cancer, instruction DGOS 2017)", "https://www.e-cancer.fr"), saisie=unique("+PPAC", "PPS", "PAI", "PMSI")))

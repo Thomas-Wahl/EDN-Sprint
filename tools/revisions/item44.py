@@ -606,3 +606,17 @@ C(Carte("v70-044-10", "044-13", "signes", "Prolapsus", "unique", 7,
     "Sémiologie",
     "II : entre −1 et +1 cm.",
     ("CNGOF-SIFUD-PP · Recommandations pour la prise en charge du prolapsus génital (2021)", "https://www.cngof.fr"), saisie=unique("+III", "A", "IV", "VI")))
+C(Carte("v71-044-01", "044-02", "prises-en-charge", "Globe vésical", "unique", 4,
+    "Masse sus-pubienne mate après un accouchement : quel geste peut la faire disparaître ?",
+    ["Vider la vessie"],
+    ["Sondage évacuateur", "Matité convexe"],
+    "Geste",
+    "Une rétention urinaire imite un fibrome ou un kyste. L’anesthésie péridurale la favorise.",
+    ("CNGOF · Gynécologie obstétrique, référentiel du Collège, item 44 Tuméfaction pelvienne ; RPC tumeurs ovariennes présumées bénignes (2013) et fibromes (2011)", "https://www.cngof.fr"), saisie=unique("+Vider la vessie", "Masser l’abdomen", "Vider le côlon", "Changer de position")))
+C(Carte("v71-044-02", "044-02", "etiologies", "Utérus gravide", "unique", 3,
+    "Utérus gros et mou, retard de règles : quelle cause de masse pelvienne ?",
+    ["Grossesse"],
+    ["β-hCG", "Femme en âge de procréer"],
+    "Cause",
+    "Tout examen irradiant ou geste attend le résultat des β-hCG chez une femme en âge de procréer.",
+    ("CNGOF · Gynécologie obstétrique, référentiel du Collège, item 44 Tuméfaction pelvienne ; RPC tumeurs ovariennes présumées bénignes (2013) et fibromes (2011)", "https://www.cngof.fr"), saisie=unique("+Grossesse", "Fibrome", "Cancer du col", "Adénomyose")))

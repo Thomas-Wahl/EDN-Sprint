@@ -1461,3 +1461,24 @@ C(Carte("v70-348-51", "348-14", "seuils", "Insuffisance rénale aiguë", "unique
     "Repère",
     "Vérifier l’absence de globe.",
     ("KDIGO · Acute Kidney Injury (2012)", "https://kdigo.org/guidelines/acute-kidney-injury/"), saisie=unique("+< 500 mL/24 h", "< 1,5 L/24 h", "< 50 mL/24 h", "< 1 L/24 h")))
+C(Carte("v71-348-01", "348-20", "medicaments", "Toxique dialysable", "unique", 8,
+    "Lactates à 18 mmol/L sous biguanide, anurie : quelle intoxication dialyser ?",
+    ["Metformine"],
+    ["Petite molécule", "Acidose"],
+    "Intoxication",
+    "Elle s’élimine par le rein et se lie peu aux protéines : la dialyse l’épure bien.",
+    ("KDIGO · Acute Kidney Injury (2012)", "https://kdigo.org/guidelines/acute-kidney-injury/"), saisie=unique("+Metformine", "Paracétamol", "Digoxine", "Amiodarone")))
+C(Carte("v71-348-02", "348-20", "seuils", "Potassium", "unique", 6,
+    "Anurie, potassium à 7 mmol/L malgré l’insuline-glucose : quel traitement ?",
+    ["Épuration extrarénale en urgence"],
+    ["Ondes T amples", "Échec médical"],
+    "Traitement",
+    "Le calcium protège le cœur en attendant le branchement.",
+    ("KDIGO · Acute Kidney Injury (2012)", "https://kdigo.org/guidelines/acute-kidney-injury/"), saisie=unique("+Épuration extrarénale en urgence", "Régime pauvre en sel", "Kayexalate seul", "Surveillance")))
+C(Carte("v71-348-03", "348-20", "prises-en-charge", "Voie d’abord", "unique", 5,
+    "Fistule absente, hémodialyse ce soir : quelle voie d’abord ?",
+    ["Cathéter veineux central"],
+    ["Jugulaire droite ou fémorale", "Deux lumières"],
+    "Voie",
+    "La jugulaire interne droite est préférée. On évite la sous-clavière, qui expose à une sténose.",
+    ("KDIGO · Acute Kidney Injury (2012)", "https://kdigo.org/guidelines/acute-kidney-injury/"), saisie=unique("+Cathéter veineux central", "Fistule artério-veineuse", "Voie périphérique", "Cathéter artériel")))

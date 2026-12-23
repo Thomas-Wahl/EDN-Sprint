@@ -1056,3 +1056,17 @@ C(Carte("v71-074-06", "074-10", "complications", "Arrêt d’un antidépresseur"
     "Diagnostic",
     "On reprend la dose puis on baisse par paliers. Paroxétine et venlafaxine sont les plus concernées.",
     ("Collège national des universitaires en psychiatrie (CNUP) · Référentiel de psychiatrie, item 74", "https://www.asso-aesp.fr"), saisie=unique("+Syndrome d’arrêt", "Syndrome sérotoninergique", "Rechute dépressive", "Virage maniaque")))
+C(Carte("v71-074-07", "074-17", "medicaments", "Prescrire un hypnotique", "unique", 5,
+    "Somnifères apparentés aux benzodiazépines : lequel exige une ordonnance sécurisée ?",
+    ["Zolpidem"],
+    ["Depuis 2017", "28 jours au plus"],
+    "Réponse",
+    "L’arrêté de 2017 vise le mésusage et l’usage détourné. La dose s’écrit en toutes lettres.",
+    ("ANSM · État des lieux de la consommation des benzodiazépines en France ; valproate et grossesse", "https://ansm.sante.fr"), saisie=unique("+Zolpidem", "Zopiclone", "Lormétazépam", "Loprazolam")))
+C(Carte("v71-074-08", "074-17", "mecanismes", "Cible des hypnotiques", "unique", 6,
+    "Zolpidem et diazépam partagent un même récepteur : lequel ?",
+    ["GABA-A"],
+    ["Canal chlore", "Flumazénil"],
+    "Récepteur",
+    "Ce sont des modulateurs allostériques : ils renforcent l’effet du GABA. Le flumazénil les antagonise.",
+    ("ANSM · État des lieux de la consommation des benzodiazépines en France ; valproate et grossesse", "https://ansm.sante.fr"), saisie=unique("+GABA-A", "NMDA", "Histamine H1", "Mélatonine MT1")))

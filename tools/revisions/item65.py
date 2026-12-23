@@ -285,3 +285,17 @@ C(Carte("v71-065-04", "065-07", "etiologies", "Délire et toxiques", "unique", 6
     "Toxique",
     "Cocaïne et amphétamines donnent des délires de persécution qui cèdent en quelques jours d’abstinence.",
     ("Collège national des universitaires de psychiatrie · Référentiel, item 65 Trouble délirant persistant", "https://www.asso-aesp.fr"), saisie=unique("+Cocaïne", "Héroïne", "Tabac", "Caféine")))
+C(Carte("v71-065-05", "065-07", "imagerie", "Délire tardif", "unique", 5,
+    "Délire inaugural à 67 ans : quel examen cherche une lésion ?",
+    ["IRM cérébrale"],
+    ["Démence, tumeur", "Bilan organique"],
+    "Examen",
+    "On ajoute un bilan biologique et une évaluation des fonctions cognitives.",
+    ("Collège national des universitaires de psychiatrie · Référentiel, item 65 Trouble délirant persistant", "https://www.asso-aesp.fr"), saisie=unique("+IRM cérébrale", "Radiographie du crâne", "Doppler carotidien", "Scintigraphie thyroïdienne")))
+C(Carte("v71-065-06", "065-07", "etiologies", "Toxique et délire", "unique", 5,
+    "Sensation d’insectes sous la peau et persécution : quel stimulant ?",
+    ["Cocaïne"],
+    ["Hallucinations tactiles", "Mydriase"],
+    "Toxique",
+    "Le délire cède en général à l’arrêt. La toxicologie urinaire aide au diagnostic.",
+    ("Collège national des universitaires de psychiatrie · Référentiel, item 65 Trouble délirant persistant", "https://www.asso-aesp.fr"), saisie=unique("+Cocaïne", "Héroïne", "Cannabidiol", "Alcool à faible dose")))

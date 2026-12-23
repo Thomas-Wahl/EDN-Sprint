@@ -869,3 +869,10 @@ C(Carte("v71-168-05", "168-16", "biologie", "Kératite herpétique", "unique", 4
     "Colorant",
     "L’ulcère se colore en vert, avec un dessin en feuille de fougère.",
     ("Société française d’ophtalmologie · Kératites herpétiques et zona ophtalmique", "https://www.sfo-online.fr"), saisie=unique("+Fluorescéine", "Bleu de méthylène", "Lugol", "Vert d’indocyanine")))
+C(Carte("v71-168-06", "168-12", "maladies", "Vésicules récidivantes", "unique", 3,
+    "Picotements de la lèvre, puis vésicules groupées au même endroit chaque hiver : diagnostic ?",
+    ["Herpès labial récurrent"],
+    ["HSV-1", "Bord de la lèvre"],
+    "Diagnostic",
+    "Le virus reste latent dans le ganglion de Gasser. Le soleil, la fièvre et la fatigue le réveillent.",
+    ("CMIT · E. Pilly, ECN Pilly, item 168", "https://www.infectiologie.com"), saisie=unique("+Herpès labial récurrent", "Impétigo", "Perlèche", "Aphtose")))

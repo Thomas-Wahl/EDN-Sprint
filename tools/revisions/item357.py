@@ -787,3 +787,17 @@ C(Carte("v71-357-06", "357-04", "mecanismes", "Péritonite en deux temps", "uniq
     "Mécanisme",
     "L’abcès s’est formé pendant l’accalmie, puis s’ouvre dans le péritoine. L’accalmie ne doit pas rassurer.",
     ("Collège français de chirurgie viscérale et digestive (CFCD) / CDU-HGE · Item 357, péritonite aiguë", "https://www.snfge.org"), saisie=unique("+Rupture d’un abcès", "Occlusion mécanique", "Infarctus de la rate", "Translocation bactérienne")))
+C(Carte("v71-357-07", "357-04", "etiologies", "Pneumopéritoine", "unique", 4,
+    "Croissant d’air sous le diaphragme, patient sous aspirine au long cours : quelle cause ?",
+    ["Ulcère perforé"],
+    ["Douleur en coup de poignard", "Contracture"],
+    "Cause",
+    "L’appendicite perforée donne rarement un pneumopéritoine. On opère, puis on cherche H. pylori.",
+    ("Collège français de chirurgie viscérale et digestive (CFCD) / CDU-HGE · Item 357, péritonite aiguë", "https://www.snfge.org"), saisie=unique("+Ulcère perforé", "Appendicite perforée", "Cholécystite", "Pancréatite")))
+C(Carte("v71-357-08", "357-04", "mecanismes", "Péritonite diverticulaire", "unique", 7,
+    "Sigmoïdite avec collection, puis ventre de bois soudain : que s’est-il passé ?",
+    ["Rupture d’un abcès"],
+    ["Hinchey III", "Pus dans le péritoine"],
+    "Événement",
+    "Le pus se répand dans tout l’abdomen. Hinchey IV désigne une péritonite stercorale.",
+    ("Collège français de chirurgie viscérale et digestive (CFCD) / CDU-HGE · Item 357, péritonite aiguë", "https://www.snfge.org"), saisie=unique("+Rupture d’un abcès", "Fermeture du diverticule", "Hémorragie diverticulaire", "Spasme colique")))

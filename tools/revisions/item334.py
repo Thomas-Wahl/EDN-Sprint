@@ -2364,3 +2364,24 @@ C(Carte("v71-334-03", "334-56", "imagerie", "Dissection post-traumatique", "uniq
     "Examen",
     "La carotide interne traverse la base du crâne. Une dissection peut donner un AVC après un intervalle libre.",
     ("SFMU · Traumatisme crânien léger (2012)", "https://www.sfmu.org"), saisie=unique("+Angioscanner cervico-encéphalique", "Scanner sans injection répété", "Audiométrie", "Radiographie du crâne")))
+C(Carte("v71-334-04", "334-56", "imagerie", "Radiographie du crâne", "unique", 3,
+    "Père demandant « une radio du crâne » après une chute : quelle réponse ?",
+    ["Aucune utilité"],
+    ["Ne voit pas le cerveau", "Scanner"],
+    "Réponse",
+    "Une radiographie normale n’élimine pas un hématome et une fracture isolée ne dit rien du cerveau.",
+    ("SFMU · Traumatisme crânien léger (2012)", "https://www.sfmu.org"), saisie=unique("+Aucune utilité", "Indiquée dans tous les cas", "Indiquée après 6 heures", "Indiquée si bosse")))
+C(Carte("v71-334-05", "334-56", "imagerie", "Rachis associé", "unique", 5,
+    "Coma après accident de voiture, scanner cérébral lancé : quel segment inclure ?",
+    ["Rachis cervical"],
+    ["Collier gardé", "Coupes sagittales"],
+    "Segment",
+    "5 à 10 % des traumatisés graves ont une lésion cervicale. On garde le collier jusqu’à la lecture.",
+    ("SFMU · Traumatisme crânien léger (2012)", "https://www.sfmu.org"), saisie=unique("+Rachis cervical", "Bassin seul", "Genoux", "Rocher seul")))
+C(Carte("v71-334-06", "334-56", "imagerie", "Carotide menacée", "unique", 7,
+    "Hémiplégie après traumatisme, scanner cérébral normal : quel examen des vaisseaux ?",
+    ["Angioscanner cervico-encéphalique"],
+    ["Dissection carotidienne", "Fracture du rocher"],
+    "Examen",
+    "Une dissection se révèle parfois après plusieurs heures. Fracture cervicale ou du rocher la font chercher.",
+    ("SFMU · Traumatisme crânien léger (2012)", "https://www.sfmu.org"), saisie=unique("+Angioscanner cervico-encéphalique", "Radiographie du cou", "EEG", "Scintigraphie")))

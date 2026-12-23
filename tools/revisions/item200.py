@@ -665,3 +665,10 @@ C(Carte("v70-200-13", "200-10", "biologie", "Arthrite", "unique", 7,
     "Biologie",
     "PCR selon contexte.",
     ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 200", "https://www.rhumatologie.asso.fr"), saisie=unique("+Cytologie, bactériologie, cristaux", "Glycémie, urée, CRP", "Hémogramme, groupe, TP", "PSA, calcémie, TSH")))
+C(Carte("v71-200-01", "200-11", "maladies", "Rotule déboîtée", "unique", 4,
+    "Os du genou sorti en dehors puis rentré seul, hémarthrose : quelle lésion ?",
+    ["Luxation de la rotule"],
+    ["Appréhension", "Vaste médial"],
+    "Lésion",
+    "On cherche un fragment ostéochondral par radiographies et souvent une IRM.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 200", "https://www.rhumatologie.asso.fr"), saisie=unique("+Luxation de la rotule", "Rupture du tendon quadricipital", "Kyste poplité", "Entorse du péroné")))

@@ -178,3 +178,10 @@ C(Carte("v71-144-01", "144-02", "maladies", "Deuil périnatal", "unique", 7,
     "Accompagnement",
     "Voir l’enfant, le nommer et garder des traces est proposé, jamais imposé. Un suivi psychologique est offert aux deux parents.",
     ("Collège national des universitaires de psychiatrie · Référentiel, item 144 Deuil normal et pathologique", "https://www.asso-aesp.fr"), saisie=unique("+Psychologue de maternité", "Assistante sociale seule", "Médecin du travail", "Généticien")))
+C(Carte("v71-144-02", "144-02", "sante-publique", "Deuil périnatal", "unique", 5,
+    "Service de maternité, deuil périnatal : qui propose un soutien aux parents ?",
+    ["Psychologue"],
+    ["Équipe de maternité", "Associations"],
+    "Professionnel",
+    "On propose de voir l’enfant, de le prénommer, de garder des traces, sans imposer.",
+    ("Collège national des universitaires de psychiatrie · Référentiel, item 144 Deuil normal et pathologique", "https://www.asso-aesp.fr"), saisie=unique("+Psychologue", "Notaire", "Kinésithérapeute", "Assistant dentaire")))

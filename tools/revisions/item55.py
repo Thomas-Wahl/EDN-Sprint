@@ -655,3 +655,24 @@ C(Carte("v70-055-17", "055-13", "signes", "Troubles des apprentissages", "unique
     "Sémiologie",
     "Dysphasie : langage oral.",
     ("HAS · Troubles du neurodéveloppement : repérage et orientation des enfants à risque (2020)", "https://www.has-sante.fr"), saisie=unique("+Dyscalculie", "Dysorthographie", "Dyspraxie", "Dysphasie")))
+C(Carte("v71-055-01", "055-05", "seuils", "Sommeil du bébé", "unique", 4,
+    "Rythme jour-nuit du bébé : vers quel âge s’installe-t-il ?",
+    ["3 à 4 mois"],
+    ["Mélatonine", "Nuits plus longues"],
+    "Âge",
+    "La sécrétion de mélatonine se met en place et les réveils nocturnes s’espacent.",
+    ("Collège national des pédiatres universitaires (CNPU) · Pédiatrie, item 55 Développement psychomoteur", "https://www.cnpu.fr"), saisie=unique("+3 à 4 mois", "1 à 2 semaines", "10 à 12 mois", "2 à 3 ans")))
+C(Carte("v71-055-02", "055-05", "signes", "Heure des terreurs", "unique", 5,
+    "Enfant qui hurle deux heures après le coucher, sans souvenir : quelle partie de nuit ?",
+    ["Premier tiers"],
+    ["Sommeil lent profond", "Cauchemars en fin de nuit"],
+    "Moment",
+    "Le sommeil lent profond domine en début de nuit. On ne réveille pas l’enfant.",
+    ("Collège national des pédiatres universitaires (CNPU) · Pédiatrie, item 55 Développement psychomoteur", "https://www.cnpu.fr"), saisie=unique("+Premier tiers", "Milieu de nuit", "Dernier tiers", "Au réveil")))
+C(Carte("v71-055-03", "055-05", "seuils", "Besoin de sommeil", "unique", 5,
+    "Enfant de 18 mois : combien d’heures de sommeil, sieste comprise ?",
+    ["11 à 14"],
+    ["Sieste l’après-midi", "Un à deux ans"],
+    "Durée",
+    "De 3 à 5 ans, il faut 10 à 13 heures ; à l’adolescence, 8 à 10.",
+    ("Collège national des pédiatres universitaires (CNPU) · Pédiatrie, item 55 Développement psychomoteur", "https://www.cnpu.fr"), saisie=unique("+11 à 14", "5 à 7", "8 à 9", "17 à 20")))

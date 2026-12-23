@@ -428,3 +428,38 @@ C(Carte("v71-284-02", "284-02", "signes", "Diarrhée fonctionnelle", "unique", 7
     "Symptôme",
     "Sans douleur dominante, on ne parle pas d’intestin irritable. Les selles sont molles dans plus d’un quart des cas.",
     ("Lacy BE et al. Bowel disorders (Rome IV). Gastroenterology 2016;150:1393-407", "https://doi.org/10.1053/j.gastro.2016.02.031"), saisie=unique("+Douleur abdominale", "Selles molles", "Selles fréquentes", "Urgence")))
+C(Carte("v71-284-03", "284-02", "sante-publique", "Vocabulaire des critères", "unique", 7,
+    "Ballonnement gênant sans douleur : quel terme vague Rome IV a-t-il retiré ?",
+    ["Inconfort"],
+    ["Terme mal traduit", "Remplacé par douleur"],
+    "Terme",
+    "Le mot variait trop selon les langues : seule la douleur abdominale compte désormais.",
+    ("Lacy BE et al. Bowel disorders (Rome IV). Gastroenterology 2016;150:1393-407", "https://doi.org/10.1053/j.gastro.2016.02.031"), saisie=unique("+Inconfort", "Constipation", "Fatigue", "Urgence")))
+C(Carte("v71-284-04", "284-02", "scores", "Consistance des selles", "unique", 3,
+    "Selles de type 6, molles et déchiquetées : quelle échelle ?",
+    ["Échelle de Bristol"],
+    ["7 types", "Constipation, diarrhée"],
+    "Échelle",
+    "Types 1 et 2 pour la constipation, 6 et 7 pour la diarrhée. Elle définit le sous-type du syndrome.",
+    ("Lacy BE et al. Bowel disorders (Rome IV). Gastroenterology 2016;150:1393-407", "https://doi.org/10.1053/j.gastro.2016.02.031"), saisie=unique("+Échelle de Bristol", "Score de Rome", "Échelle de Bishop", "Score de Mayo")))
+C(Carte("v71-284-05", "284-02", "biologie", "Trier les diarrhées", "unique", 5,
+    "Distinguer maladie inflammatoire et trouble fonctionnel : quel marqueur des selles ?",
+    ["Calprotectine"],
+    ["Protéine des neutrophiles", "Moins de 50 µg/g"],
+    "Marqueur",
+    "Normale, elle rend une maladie de Crohn très improbable. Les AINS et les infections la font monter.",
+    ("Lacy BE et al. Bowel disorders (Rome IV). Gastroenterology 2016;150:1393-407", "https://doi.org/10.1053/j.gastro.2016.02.031"), saisie=unique("+Calprotectine", "Élastase", "Sang occulte", "pH fécal")))
+C(Carte("v71-284-06", "284-02", "imagerie", "Dyspepsie", "unique", 5,
+    "Dyspepsie après 50 ans ou avec amaigrissement : quel examen demander ?",
+    ["Gastroscopie"],
+    ["Biopsies", "Cancer, ulcère"],
+    "Examen",
+    "Sans alarme avant 50 ans, on peut d’abord chercher H. pylori par test respiratoire.",
+    ("Lacy BE et al. Bowel disorders (Rome IV). Gastroenterology 2016;150:1393-407", "https://doi.org/10.1053/j.gastro.2016.02.031"), saisie=unique("+Gastroscopie", "Coloscopie", "Transit du grêle", "pH-métrie")))
+C(Carte("v71-284-07", "284-02", "signes", "Symptôme obligatoire", "unique", 4,
+    "Syndrome de l’intestin irritable : quel symptôme est obligatoire ?",
+    ["Douleur abdominale"],
+    ["Un jour par semaine", "Rome IV"],
+    "Symptôme",
+    "Sans elle, on parle de constipation, de diarrhée ou de ballonnement fonctionnels.",
+    ("Lacy BE et al. Bowel disorders (Rome IV). Gastroenterology 2016;150:1393-407", "https://doi.org/10.1053/j.gastro.2016.02.031"), saisie=unique("+Douleur abdominale", "Ballonnement", "Glaires", "Fatigue")))

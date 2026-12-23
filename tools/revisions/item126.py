@@ -351,3 +351,17 @@ C(Carte("v71-126-06", "126-07", "medicaments", "Dysfonction érectile, 2e ligne"
     "Molécule",
     "L’alprostadil se donne en injection intracaverneuse ou en application urétrale. Il expose au priapisme.",
     ("AFU · Recommandations de prise en charge de la dysfonction érectile", "https://www.urofrance.org"), saisie=unique("+Alprostadil", "Toxine botulique", "Lidocaïne", "Yohimbine")))
+C(Carte("v71-126-07", "126-04", "maladies", "Maladie de Lapeyronie", "unique", 5,
+    "Plaque fibreuse palpable et érections douloureuses : quelle maladie de la verge ?",
+    ["Maladie de Lapeyronie"],
+    ["Homme de 50 à 60 ans", "Courbure acquise"],
+    "Maladie",
+    "Elle évolue en phase douloureuse, puis stable. On l’associe à la maladie de Dupuytren.",
+    ("Collège français des urologues · Référentiel, item 126 Trouble de l’érection", "https://www.urofrance.org"), saisie=unique("+Maladie de Lapeyronie", "Phimosis", "Priapisme", "Balanite")))
+C(Carte("v71-126-08", "126-04", "mecanismes", "Enveloppe des corps caverneux", "unique", 6,
+    "Craquement pendant un rapport, verge en aubergine : quelle enveloppe s’est rompue ?",
+    ["L’albuginée"],
+    ["Corps caverneux", "Urgence chirurgicale"],
+    "Enveloppe",
+    "Cette gaine entoure les corps caverneux. On la suture en urgence pour éviter une courbure.",
+    ("Collège français des urologues · Référentiel, item 126 Trouble de l’érection", "https://www.urofrance.org"), saisie=unique("+L’albuginée", "Le prépuce", "Le frein", "L’urètre spongieux")))

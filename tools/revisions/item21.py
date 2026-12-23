@@ -357,3 +357,31 @@ C(Carte("v70-021-10", "021-07", "sante-publique", "Santé de la population", "un
     "Santé publique",
     "Insee 2024.",
     ("CUESP · Santé publique, référentiel du Collège universitaire des enseignants de santé publique, item 21", "https://www.cuesp.fr"), saisie=unique("+≈ 85 à 86 ans", "≈ 75 ans", "≈ 95 ans", "≈ 65 ans")))
+C(Carte("v71-021-01", "021-04", "sante-publique", "Mortalité prématurée", "unique", 5,
+    "Décès avant 65 ans en France : quelles maladies arrivent en tête ?",
+    ["Les tumeurs"],
+    ["Mortalité prématurée", "Poumon"],
+    "Maladies",
+    "Le cancer du poumon y pèse lourd. Accidents et suicides dominent chez les plus jeunes.",
+    ("CUESP · Santé publique, référentiel du Collège universitaire des enseignants de santé publique, item 21", "https://www.cuesp.fr"), saisie=unique("+Les tumeurs", "Les maladies cardiovasculaires", "Les maladies infectieuses", "Les maladies neurologiques")))
+C(Carte("v71-021-02", "021-04", "sante-publique", "Politique de santé", "unique", 5,
+    "Décret du gouvernement énonçant ses grands axes sanitaires pour plusieurs années : quel document ?",
+    ["Stratégie nationale de santé"],
+    ["Ministère", "Prévention, inégalités"],
+    "Document",
+    "Les agences régionales la déclinent dans leurs projets régionaux de santé.",
+    ("CUESP · Santé publique, référentiel du Collège universitaire des enseignants de santé publique, item 21", "https://www.cuesp.fr"), saisie=unique("+Stratégie nationale de santé", "Projet régional de santé", "Contrat local de santé", "Rapport de la HAS")))
+C(Carte("v71-021-03", "021-04", "sante-publique", "Santé publique France", "unique", 5,
+    "Agence née en 2016 de la fusion InVS, INPES et EPRUS : laquelle ?",
+    ["Santé publique France"],
+    ["Surveillance, prévention, alerte", "Bulletins"],
+    "Agence",
+    "Elle surveille les épidémies, mène les campagnes et gère la réserve sanitaire.",
+    ("CUESP · Santé publique, référentiel du Collège universitaire des enseignants de santé publique, item 21", "https://www.cuesp.fr"), saisie=unique("+Santé publique France", "Haute Autorité de santé", "ANSM", "Anses")))
+C(Carte("v71-021-04", "021-04", "sante-publique", "Nutrition", "unique", 3,
+    "« Cinq fruits et légumes par jour » : de quel programme vient ce repère ?",
+    ["PNNS"],
+    ["Manger-bouger", "Depuis 2001"],
+    "Programme",
+    "Le programme fixe aussi des repères sur le sel, l’alcool et l’activité physique, et soutient le Nutri-Score.",
+    ("CUESP · Santé publique, référentiel du Collège universitaire des enseignants de santé publique, item 21", "https://www.cuesp.fr"), saisie=unique("+PNNS", "PMSI", "ONDAM", "PRADO")))

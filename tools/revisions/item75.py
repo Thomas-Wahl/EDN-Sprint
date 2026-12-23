@@ -1177,3 +1177,17 @@ C(Carte("v71-075-02", "075-26", "mecanismes", "Varénicline", "unique", 7,
     "Action",
     "Elle soulage le manque et bloque l’effet de la cigarette. Les nausées sont l’effet indésirable principal.",
     ("HAS 2014 · Arrêt de la consommation de tabac : du dépistage au maintien de l’abstinence", "https://www.has-sante.fr/jcms/c_1718021/fr/arret-de-la-consommation-de-tabac-du-depistage-individuel-au-maintien-de-l-abstinence-en-premier-recours"), saisie=unique("+Agoniste partiel", "Antagoniste complet", "Agoniste complet", "Inhibiteur enzymatique")))
+C(Carte("v71-075-03", "075-26", "medicaments", "Médicaments du sevrage", "unique", 6,
+    "Récepteur nicotinique alpha4-bêta2 : quel effet y a la varénicline ?",
+    ["Agoniste partiel"],
+    ["Manque réduit", "Plaisir diminué"],
+    "Effet",
+    "Elle stimule un peu, ce qui calme le manque, et occupe la place de la nicotine.",
+    ("HAS 2014 · Arrêt de la consommation de tabac : du dépistage au maintien de l’abstinence", "https://www.has-sante.fr/jcms/c_1718021/fr/arret-de-la-consommation-de-tabac-du-depistage-individuel-au-maintien-de-l-abstinence-en-premier-recours"), saisie=unique("+Agoniste partiel", "Agoniste complet", "Antagoniste pur", "Agoniste inverse")))
+C(Carte("v71-075-04", "075-26", "prises-en-charge", "Méthodes non validées", "unique", 4,
+    "Laser, acupuncture de l’oreille : que dire à un fumeur ?",
+    ["Pas d’efficacité démontrée"],
+    ["Études négatives", "Effet placebo"],
+    "Information",
+    "On ne les interdit pas, mais on les associe à une aide éprouvée.",
+    ("HAS 2014 · Arrêt de la consommation de tabac : du dépistage au maintien de l’abstinence", "https://www.has-sante.fr/jcms/c_1718021/fr/arret-de-la-consommation-de-tabac-du-depistage-individuel-au-maintien-de-l-abstinence-en-premier-recours"), saisie=unique("+Pas d’efficacité démontrée", "Première intention", "Efficacité supérieure aux patchs", "Remboursement intégral")))

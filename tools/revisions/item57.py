@@ -1918,3 +1918,17 @@ C(Carte("v71-057-02", "057-02", "prises-en-charge", "Pleurs du nourrisson", "uni
     "Conseil",
     "Un bébé peut pleurer seul quelques minutes sans danger. On appelle un proche ou un professionnel.",
     ("HAS · Syndrome du bébé secoué", "https://www.has-sante.fr/upload/docs/application/pdf/2017-09/reco239_argumentaire_syndrome_bebe_secoue.pdf"), saisie=unique("+Le coucher et sortir", "Le bercer plus fort", "Le baigner à l’eau froide", "Lui donner un sédatif")))
+C(Carte("v71-057-03", "057-06", "imagerie", "Fractures invisibles", "unique", 7,
+    "Nourrisson suspect de maltraitance, squelette complet normal : quel examen isotopique ?",
+    ["Scintigraphie osseuse"],
+    ["Fractures récentes de côtes", "Relecture spécialisée"],
+    "Examen",
+    "À défaut, on refait les radiographies dix à quatorze jours plus tard, quand les cals apparaissent.",
+    ("HAS · Maltraitance chez l’enfant", "https://www.has-sante.fr/jcms/c_1760393/"), saisie=unique("+Scintigraphie osseuse", "TEP au FDG", "Scintigraphie rénale", "Scintigraphie thyroïdienne")))
+C(Carte("v71-057-04", "057-06", "imagerie", "Technique radiologique", "unique", 6,
+    "Bilan osseux de maltraitance : pourquoi un cliché par segment ?",
+    ["Lésions fines mieux vues"],
+    ["Arrachements métaphysaires", "Côtes"],
+    "Raison",
+    "Un « babygramme » unique déforme et superpose. Les coins métaphysaires demandent des clichés centrés.",
+    ("HAS · Maltraitance chez l’enfant", "https://www.has-sante.fr/jcms/c_1760393/"), saisie=unique("+Lésions fines mieux vues", "Irradiation plus faible", "Examen plus rapide", "Moins de personnel")))

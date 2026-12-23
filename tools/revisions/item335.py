@@ -1801,3 +1801,24 @@ C(Carte("v71-335-04", "335-22", "prises-en-charge", "Fracture du plancher", "uni
     "Conduite",
     "On réexamine l’œil après la fonte de l’œdème. La chirurgie vise la diplopie persistante et le recul du globe.",
     ("Collège de chirurgie maxillo-faciale et stomatologie · Référentiel", "https://www.sfscmfco.fr"), saisie=unique("+Surveillance", "Chirurgie en urgence", "Énucléation", "Ponction du sinus")))
+C(Carte("v71-335-05", "335-22", "prises-en-charge", "Trappe orbitaire", "unique", 6,
+    "Enfant, œil blanc, regard bloqué vers le haut, vomissements : quel délai opératoire ?",
+    ["En urgence"],
+    ["Muscle coincé", "Ischémie"],
+    "Délai",
+    "Le muscle s’ischémie en quelques heures, d’où une fibrose et une diplopie définitives.",
+    ("Collège de chirurgie maxillo-faciale et stomatologie · Référentiel", "https://www.sfscmfco.fr"), saisie=unique("+En urgence", "À une semaine", "À trois semaines", "À un mois")))
+C(Carte("v71-335-06", "335-22", "signes", "Test sous anesthésie", "unique", 8,
+    "Pince sur le muscle, globe impossible à mobiliser : que signe ce test ?",
+    ["Incarcération musculaire"],
+    ["Duction forcée", "Plancher"],
+    "Lésion",
+    "En cas de paralysie du III, le globe se laisse mobiliser.",
+    ("Collège de chirurgie maxillo-faciale et stomatologie · Référentiel", "https://www.sfscmfco.fr"), saisie=unique("+Incarcération musculaire", "Paralysie nerveuse", "Glaucome", "Œdème simple")))
+C(Carte("v71-335-07", "335-22", "prises-en-charge", "Abstention", "unique", 5,
+    "Fracture minime du plancher, vision simple, œil en place : quelle conduite ?",
+    ["Surveillance"],
+    ["Pas de mouchage", "Contrôle après œdème"],
+    "Conduite",
+    "On revoit le patient après la fonte de l’œdème, vers dix jours, pour chercher diplopie et énophtalmie.",
+    ("Collège de chirurgie maxillo-faciale et stomatologie · Référentiel", "https://www.sfscmfco.fr"), saisie=unique("+Surveillance", "Greffe osseuse", "Énucléation", "Chirurgie immédiate")))

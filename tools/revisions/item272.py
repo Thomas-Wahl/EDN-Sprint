@@ -873,3 +873,31 @@ C(Carte("v71-272-02", "272-13", "prises-en-charge", "Tabac et ulcère", "unique"
     "Habitude",
     "Fumer ralentit la cicatrisation et favorise les récidives. L’arrêt fait partie du traitement.",
     ("HAS 2017 · Diagnostic et traitement de l’infection à Helicobacter pylori chez l’adulte", "https://www.has-sante.fr"), saisie=unique("+Tabagisme", "Café décaféiné", "Repas du soir", "Sédentarité")))
+C(Carte("v71-272-03", "272-13", "prises-en-charge", "Contrôle après ulcère", "unique", 6,
+    "Éradication de H. pylori après un ulcère du bulbe : comment la vérifier ?",
+    ["Test respiratoire à l’urée"],
+    ["Quatre semaines sans antibiotique", "Deux semaines sans IPP"],
+    "Contrôle",
+    "Pour un ulcère du bulbe simple, on ne refait pas d’endoscopie : le risque de cancer est négligeable.",
+    ("HAS 2017 · Diagnostic et traitement de l’infection à Helicobacter pylori chez l’adulte", "https://www.has-sante.fr"), saisie=unique("+Test respiratoire à l’urée", "Sérologie", "Endoscopie systématique", "Dosage de gastrine")))
+C(Carte("v71-272-04", "272-13", "medicaments", "AINS indispensable", "unique", 7,
+    "Polyarthrite, antécédent d’ulcère, anti-inflammatoire nécessaire : quelle prescription prudente ?",
+    ["Coxib et IPP"],
+    ["Risque cardiovasculaire évalué", "H. pylori éradiqué"],
+    "Prescription",
+    "Chaque mesure réduit le risque de récidive, et leur association davantage.",
+    ("HAS 2017 · Diagnostic et traitement de l’infection à Helicobacter pylori chez l’adulte", "https://www.has-sante.fr"), saisie=unique("+Coxib et IPP", "Kétoprofène et pansement", "Aspirine et anti-H2", "Deux AINS alternés")))
+C(Carte("v71-272-05", "272-13", "medicaments", "Effet du bismuth", "unique", 4,
+    "Selles noires sous sous-citrate de bismuth : que dire au patient ?",
+    ["Coloration sans gravité"],
+    ["Hémoglobine stable", "Quadrithérapie"],
+    "Information",
+    "Le bismuth noircit les selles et parfois la langue. Un méléna est collant, malodorant et s’accompagne de malaise.",
+    ("HAS 2017 · Diagnostic et traitement de l’infection à Helicobacter pylori chez l’adulte", "https://www.has-sante.fr"), saisie=unique("+Coloration sans gravité", "Arrêt en urgence", "Transfusion probable", "Gastroscopie immédiate")))
+C(Carte("v71-272-06", "272-13", "etiologies", "Habitude à corriger", "unique", 3,
+    "Récidive d’ulcère après éradication réussie, sans AINS : quelle habitude corriger ?",
+    ["Tabagisme"],
+    ["Cicatrisation lente", "Sevrage"],
+    "Habitude",
+    "Il retarde la cicatrisation et favorise les récidives. Aucun régime alimentaire n’est nécessaire.",
+    ("HAS 2017 · Diagnostic et traitement de l’infection à Helicobacter pylori chez l’adulte", "https://www.has-sante.fr"), saisie=unique("+Tabagisme", "Café", "Repas épicés", "Sédentarité")))

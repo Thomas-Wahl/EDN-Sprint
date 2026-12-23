@@ -964,3 +964,17 @@ C(Carte("v71-157-04", "157-10", "imagerie", "Bactériémie à Klebsiella", "uniq
     "Organe",
     "Ces souches donnent un abcès hépatique, parfois une endophtalmie ou une méningite.",
     ("CMIT · Pilly étudiant, bactériémies et fongémies", "https://www.infectiologie.com/fr/pilly-etudiant.html"), saisie=unique("+Foie", "Thyroïde", "Sein", "Testicule")))
+C(Carte("v71-157-05", "157-18", "biologie", "Bactériémie à S. aureus", "unique", 5,
+    "Bactériémie à S. aureus, apyrexie obtenue : que faut-il refaire quand même ?",
+    ["Hémocultures"],
+    ["48 à 72 heures", "Jusqu’à négativation"],
+    "Contrôle",
+    "Une bactériémie persistante sans fièvre existe : elle fait chercher une endocardite ou un foyer profond.",
+    ("CMIT · Pilly étudiant, bactériémies et fongémies", "https://www.infectiologie.com/fr/pilly-etudiant.html"), saisie=unique("+Hémocultures", "ECBU", "Coproculture", "Ponction lombaire")))
+C(Carte("v71-157-06", "157-18", "seuils", "Bactériémie à S. aureus", "unique", 7,
+    "Bactériémie à S. aureus : à compter de quel jour court la durée du traitement ?",
+    ["Première hémoculture négative"],
+    ["14 jours au moins", "Contrôles répétés"],
+    "Point de départ",
+    "On compte les jours efficaces, sang stérilisé. Une endocardite ou un matériel en place allonge la durée.",
+    ("CMIT · Pilly étudiant, bactériémies et fongémies", "https://www.infectiologie.com/fr/pilly-etudiant.html"), saisie=unique("+Première hémoculture négative", "Premier frisson", "Premier pic de CRP", "Admission à l’hôpital")))

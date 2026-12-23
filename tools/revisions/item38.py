@@ -489,3 +489,17 @@ C(Carte("v71-038-03", "038-09", "scores", "Critères de Rotterdam", "unique", 5,
     "Nombre",
     "Oligo-anovulation, hyperandrogénie clinique ou biologique, aspect échographique (ou AMH élevée chez l’adulte), après exclusion des autres causes.",
     ("CNGOF · Gynécologie obstétrique, référentiel du Collège, item 38 Infertilité du couple ; recommandations 2010", "https://www.cngof.fr"), saisie=unique("+2 sur 3", "1 sur 3", "3 sur 3", "4 sur 5")))
+C(Carte("v71-038-04", "038-03", "seuils", "Fertilité de l’âge", "unique", 5,
+    "Femme de 41 ans : quelle chance de grossesse par cycle ?",
+    ["Environ 5 %"],
+    ["Réserve ovarienne", "Fausses couches"],
+    "Chance",
+    "À 25 ans, elle est d’environ 25 %. On explore dès six mois d’essais après 35 ans.",
+    ("CNGOF · Gynécologie obstétrique, référentiel du Collège, item 38 Infertilité du couple ; recommandations 2010", "https://www.cngof.fr"), saisie=unique("+Environ 5 %", "Environ 25 %", "Environ 50 %", "Environ 85 %")))
+C(Carte("v71-038-05", "038-03", "seuils", "Un an d’essais", "unique", 4,
+    "Cent couples sans contraception pendant un an : combien de grossesses ?",
+    ["Environ 85"],
+    ["Définition de l’infertilité", "Un an"],
+    "Nombre",
+    "Les quinze autres répondent à la définition de l’infertilité, mais la moitié d’entre eux concevront l’année suivante.",
+    ("CNGOF · Gynécologie obstétrique, référentiel du Collège, item 38 Infertilité du couple ; recommandations 2010", "https://www.cngof.fr"), saisie=unique("+Environ 85", "Environ 25", "Environ 50", "Environ 60")))

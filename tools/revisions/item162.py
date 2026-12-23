@@ -1473,3 +1473,17 @@ C(Carte("v71-162-04", "162-19", "germes", "Dépistage du cancer de l’anus", "u
     "Génotype",
     "Il cause la grande majorité des cancers de l’anus. Un test positif conduit à une cytologie puis à une anuscopie haute résolution.",
     ("HAS · Dépistage du cancer du col par test HPV (2019)", "https://www.has-sante.fr"), saisie=unique("+HPV 16", "HPV 6", "HPV 11", "HPV 18")))
+C(Carte("v71-162-05", "162-19", "prises-en-charge", "Non-participantes", "unique", 5,
+    "Femme relancée deux fois sans frottis fait : quel examen recevoir chez elle ?",
+    ["Auto-prélèvement vaginal"],
+    ["HPV", "Kit postal"],
+    "Examen",
+    "L’envoi d’un kit augmente la participation. Un résultat positif impose un prélèvement au cabinet.",
+    ("HAS · Dépistage du cancer du col par test HPV (2019)", "https://www.has-sante.fr"), saisie=unique("+Auto-prélèvement vaginal", "Test urinaire de grossesse", "Test salivaire", "Échographie portable")))
+C(Carte("v71-162-06", "162-19", "germes", "Génotypes à risque", "unique", 4,
+    "Quel génotype cause à lui seul la moitié des cancers du col ?",
+    ["HPV 16"],
+    ["Haut risque oncogène", "Vaccin"],
+    "Génotype",
+    "Avec le 18, il cause environ 70 % des cancers du col. Les types 6 et 11 donnent des condylomes.",
+    ("HAS · Dépistage du cancer du col par test HPV (2019)", "https://www.has-sante.fr"), saisie=unique("+HPV 16", "HPV 6", "HPV 11", "HPV 1")))

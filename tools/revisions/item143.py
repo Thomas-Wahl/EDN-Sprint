@@ -291,3 +291,10 @@ C(Carte("v70-143-10", "143-01", "sante-publique", "Limitation des traitements", 
     "Santé publique",
     "Délai laissé à la famille avant l’application.",
     ("Code de la santé publique, art. L. 1110-5-1, L. 1111-11 et R. 4127-37-2 (procédure collégiale)", "https://www.legifrance.gouv.fr"), saisie=unique("+Juge administratif en référé", "Conseil départemental de l’Ordre", "Médiateur de la République", "Agence de santé")))
+C(Carte("v71-143-01", "143-02", "sante-publique", "Vocabulaire légal", "unique", 4,
+    "« Acharnement thérapeutique » : quel terme emploie la loi ?",
+    ["Obstination déraisonnable"],
+    ["Actes inutiles ou disproportionnés", "Loi de 2016"],
+    "Terme",
+    "Les actes peuvent être suspendus ou non entrepris, les soins de confort sont maintenus.",
+    ("Code de la santé publique, art. L. 1110-5-1, L. 1111-11 et R. 4127-37-2 (procédure collégiale)", "https://www.legifrance.gouv.fr"), saisie=unique("+Obstination déraisonnable", "Non-assistance", "Aléa thérapeutique", "Sédation profonde")))

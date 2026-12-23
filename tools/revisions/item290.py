@@ -1182,3 +1182,24 @@ C(Carte("v71-290-05", "290-27", "biologie", "Dépistage colorectal", "unique", 3
     "Nombre",
     "Un seul prélèvement suffit avec le test immunologique. L’ancien test au gaïac en demandait six.",
     ("HAS · Dépistage du cancer colorectal, niveaux de risque", "https://www.has-sante.fr"), saisie=unique("+1", "2", "3", "6")))
+C(Carte("v71-290-06", "290-16", "etiologies", "Très haut risque", "unique", 5,
+    "Cancer du sein à 34 ans chez la mère et la tante : quelle mutation chercher ?",
+    ["BRCA1"],
+    ["Oncogénétique", "Ovaire"],
+    "Gène",
+    "Le risque de cancer du sein atteint environ 70 % à 80 ans. BRCA2 et PALB2 sont aussi testés.",
+    ("HAS · Dépistage du cancer du sein en France", "https://www.has-sante.fr"), saisie=unique("+BRCA1", "JAK2", "HFE", "CFTR")))
+C(Carte("v71-290-07", "290-16", "prises-en-charge", "Surveillance rapprochée", "unique", 7,
+    "Femme de 31 ans porteuse de BRCA2 : quel examen des seins chaque année ?",
+    ["IRM mammaire"],
+    ["Dès 30 ans", "Avant la mammographie"],
+    "Examen",
+    "La mammographie s’y ajoute avec une seule incidence avant 35 ans.",
+    ("HAS · Dépistage du cancer du sein en France", "https://www.has-sante.fr"), saisie=unique("+IRM mammaire", "Scintigraphie", "Scanner thoracique", "Thermographie")))
+C(Carte("v71-290-08", "290-16", "mecanismes", "Seins denses", "unique", 6,
+    "Seins de densité D à la mammographie : quel est le défaut de l’examen ?",
+    ["Mammographie moins sensible"],
+    ["Cancer masqué", "Échographie complémentaire"],
+    "Défaut",
+    "La glande dense est blanche comme la tumeur. Le risque de cancer est lui aussi plus élevé.",
+    ("HAS · Dépistage du cancer du sein en France", "https://www.has-sante.fr"), saisie=unique("+Mammographie moins sensible", "Mammographie plus irradiante", "Mammographie plus douloureuse", "Mammographie moins chère")))

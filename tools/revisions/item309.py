@@ -1121,3 +1121,38 @@ C(Carte("v71-309-01", "309-06", "mecanismes", "Cancer à petites cellules", "uni
     "Gène",
     "La perte de RB1 et de TP53 explique la prolifération très rapide. Les mutations EGFR y sont rares.",
     ("IFCT · Référentiels cancer bronchique", "https://www.ifct.fr"), saisie=unique("+RB1", "APC", "BRCA1", "VHL")))
+C(Carte("v71-309-02", "309-06", "medicaments", "Petites cellules métastatique", "unique", 7,
+    "Petites cellules métastatique : qu’ajoute-t-on au platine-étoposide ?",
+    ["Un anti-PD-L1"],
+    ["Immunothérapie", "Entretien"],
+    "Ajout",
+    "Atézolizumab ou durvalumab prolongent modestement la survie, puis se poursuivent en entretien.",
+    ("IFCT · Référentiels cancer bronchique", "https://www.ifct.fr"), saisie=unique("+Un anti-PD-L1", "Un anti-EGFR", "Un anti-CD20", "Une hormonothérapie")))
+C(Carte("v71-309-03", "309-06", "maladies", "Tumeur neuroendocrine du fumeur", "unique", 6,
+    "Syndrome cave supérieur et SIADH chez un fumeur : quelle tumeur bronchique ?",
+    ["Cancer à petites cellules"],
+    ["Centrale", "Croissance rapide"],
+    "Tumeur",
+    "Syndromes compressifs et paranéoplasiques fréquents. La biopsie est urgente, car il répond vite à la chimiothérapie.",
+    ("IFCT · Référentiels cancer bronchique", "https://www.ifct.fr"), saisie=unique("+Cancer à petites cellules", "Adénocarcinome", "Carcinome épidermoïde", "Hamartome")))
+C(Carte("v71-309-04", "309-06", "biologie", "Hyponatrémie paranéoplasique", "unique", 6,
+    "Masse hilaire, natrémie basse, osmolalité urinaire à 500 : quel syndrome ?",
+    ["SIADH"],
+    ["Euvolémie", "Restriction hydrique"],
+    "Syndrome",
+    "Les urines restent concentrées malgré l’hyponatrémie. Le traitement de la tumeur corrige la sécrétion.",
+    ("IFCT · Référentiels cancer bronchique", "https://www.ifct.fr"), saisie=unique("+SIADH", "Cushing", "Diabète insipide", "Insuffisance surrénale")))
+C(Carte("v71-309-05", "309-06", "medicaments", "Forme localisée", "unique", 6,
+    "Petites cellules tenant dans un seul champ d’irradiation : quel traitement ?",
+    ["Radiochimiothérapie"],
+    ["Visée curative", "Platine-étoposide"],
+    "Traitement",
+    "On associe d’emblée platine-étoposide et irradiation thoracique. La chirurgie est réservée à de rares petits nodules.",
+    ("IFCT · Référentiels cancer bronchique", "https://www.ifct.fr"), saisie=unique("+Radiochimiothérapie", "Chirurgie seule", "Radiothérapie seule", "Soins de support")))
+C(Carte("v71-309-06", "309-06", "mecanismes", "Gène du rétinoblastome", "unique", 9,
+    "Rétinoblastome héréditaire et cancer à petites cellules : quel gène perdu en commun ?",
+    ["RB1"],
+    ["Suppresseur de tumeur", "Cycle cellulaire"],
+    "Gène",
+    "Sans ce frein, la cellule passe librement de G1 à S. Le TP53 est presque toujours perdu aussi.",
+    ("IFCT · Référentiels cancer bronchique", "https://www.ifct.fr"), saisie=unique("+RB1", "MYCN", "TP63", "WT1")))

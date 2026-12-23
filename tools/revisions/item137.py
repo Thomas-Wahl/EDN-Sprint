@@ -304,3 +304,10 @@ C(Carte("v71-137-01", "137-04", "medicaments", "Ibuprofène de l’enfant", "uni
     "Dose",
     "20 à 30 mg/kg par jour en 3 ou 4 prises, dès 3 mois. À éviter en cas de varicelle, de déshydratation ou d’infection sévère.",
     ("Base publique des médicaments, 2024", "https://base-donnees-publique.medicaments.gouv.fr/"), saisie=unique("+20 à 30 mg/kg", "2 à 3 mg/kg", "60 mg/kg", "100 mg/kg")))
+C(Carte("v71-137-02", "137-05", "medicaments", "Codéine et enfant", "unique", 7,
+    "Métaboliseurs ultrarapides du CYP2D6 : quel antalgique a tué des enfants ?",
+    ["Codéine"],
+    ["Transformée en morphine", "Amygdalectomie"],
+    "Antalgique",
+    "Elle est contre-indiquée avant 12 ans et après une amygdalectomie jusqu’à 18 ans.",
+    ("ANSM · Codéine chez l’enfant : contre-indication avant 12 ans (2013)", "https://ansm.sante.fr"), saisie=unique("+Codéine", "Paracétamol", "Ibuprofène", "Nalbuphine")))

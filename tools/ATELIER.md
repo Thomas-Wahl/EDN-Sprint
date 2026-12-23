@@ -55,6 +55,14 @@ Si une affirmation de la carte commence par « Elle » ou « Il », chaque refor
 
 Une affirmation ajoutée doit être vraie ou fausse sans discussion, porter sur un autre point que celles de la carte, et sa version inverse doit être vraiment l'inverse.
 
+## Donner une voisine aux cartes qui reviennent seules
+
+À l'échéance d'une révision, le jeu pose de préférence une « voisine » : une autre carte du même objectif, sur la même notion. Sans voisine, il repose la même carte. Environ deux cartes sur trois sont encore dans ce cas, d'où cette façon d'ajouter des questions :
+
+1. `python3 -B tools/voisines.py liste 0 200` affiche les cartes sans voisine, les plus tirées d'abord.
+2. Écrire pour chacune une question nouvelle (format ci-dessus) avec la même réponse, ou presque, sous un autre angle : définition au lieu du mini-cas, conséquence au lieu de la cause, autre chiffre pour le même calcul. Pas une simple reformulation : c'est le travail des déclinaisons.
+3. `python3 -B tools/voisines.py nouvelles.txt` donne la parenté obtenue. Il faut 0,4 ; une réponse sans mot de plus de 3 lettres (« HTA », « Non ») n'y arrive pas.
+
 ## Règles d'écriture
 
 Les questions servent à apprendre le cours par cœur, pas à imiter l'épreuve.
