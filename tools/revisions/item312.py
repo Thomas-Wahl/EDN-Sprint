@@ -1951,3 +1951,10 @@ C(Carte("v71-312-10", "312-01", "sante-publique", "Pronostic", "unique", 4,
     "Nombre",
     "Au stade localisé, la survie approche 99 %. Au stade métastatique, elle chute autour de 30 %.",
     ("INCa · Cancer du sein, dépistage et prise en charge", "https://www.e-cancer.fr"), saisie=unique("+Près de 90", "Près de 30", "Près de 50", "Près de 65")))
+C(Carte("v71-312-11", "312-01", "etiologies", "Grossesse jeune", "unique", 3,
+    "Quel effet a une première grossesse avant 25 ans sur le cancer du sein ?",
+    ["Effet protecteur"],
+    ["Allaitement aussi", "Moins de cycles"],
+    "Effet",
+    "Une première grossesse après 35 ans augmente le risque.",
+    ("INCa · Cancer du sein, dépistage et prise en charge", "https://www.e-cancer.fr"), saisie=unique("+Effet protecteur", "Effet aggravant", "Effet nul", "Effet limité à l’ovaire")))

@@ -672,3 +672,24 @@ C(Carte("v71-220-04", "220-09", "imagerie", "Aiguille insuffisante", "unique", 6
     "Manque",
     "On garde le ganglion entier, une partie fraîche, sans formol.",
     ("Société française d’hématologie · Référentiel du collège d’hématologie, item 220", "https://sfh.hematologie.net"), saisie=unique("+Architecture ganglionnaire", "Couleur du pus", "Cellules sanguines", "Résultat rapide")))
+C(Carte("v71-220-05", "220-01", "signes", "Boule médiane", "unique", 4,
+    "Quelle masse médiane du cou suit la langue quand on la tire ?",
+    ["Kyste thyréoglosse"],
+    ["Près de l’os hyoïde", "Enfant"],
+    "Masse",
+    "Infecté, il devient rouge ; on l’opère à distance.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, adénopathies de l’enfant", "https://www.cnpu.fr"), saisie=unique("+Kyste thyréoglosse", "Kyste branchial", "Lipome", "Adénopathie")))
+C(Carte("v71-220-06", "220-01", "seuils", "Ganglion du coude", "unique", 7,
+    "Dès quelle taille un ganglion du coude est-il anormal chez l’enfant ?",
+    ["Plus de 0,5 cm"],
+    ["Épitrochléen", "Griffure de chat"],
+    "Taille",
+    "Au cou, la limite est de 1 cm ; à l’aine, de 1,5 cm.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, adénopathies de l’enfant", "https://www.cnpu.fr"), saisie=unique("+Plus de 0,5 cm", "Plus de 3 cm", "Plus de 5 cm", "Plus de 10 cm")))
+C(Carte("v71-220-07", "220-01", "sante-publique", "Cou de l’enfant", "unique", 3,
+    "Quelle proportion d’enfants sains a des ganglions du cou palpables ?",
+    ["La moitié"],
+    ["Petits, mobiles", "Rhumes répétés"],
+    "Proportion",
+    "D’où une surveillance simple quand ils sont petits et souples.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, adénopathies de l’enfant", "https://www.cnpu.fr"), saisie=unique("+La moitié", "1 sur 1 000", "1 sur 100", "1 sur 50")))

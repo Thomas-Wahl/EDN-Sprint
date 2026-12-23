@@ -604,3 +604,10 @@ C(Carte("v71-087-04", "087-02", "signes", "Écoulement caché", "unique", 4,
     "Endroit",
     "On fait ouvrir la bouche : un filet qui coule derrière la luette signe l’origine postérieure.",
     ("SFORL 2016 · Recommandation pour la pratique clinique : prise en charge des épistaxis de l’adulte", "https://www.orlfrance.org"), saisie=unique("+Dans le pharynx", "Dans l’oreille", "Sous la peau", "Dans la conjonctive")))
+C(Carte("v71-087-05", "087-03", "signes", "Où ça saigne", "unique", 4,
+    "Quelle région de la cloison nasale saigne dans l’épistaxis banale ?",
+    ["Tache vasculaire"],
+    ["Avant de la cloison", "Compression des ailes du nez"],
+    "Région",
+    "Cinq artères s’y rejoignent, juste derrière la narine.",
+    ("SFORL 2016 · Recommandation pour la pratique clinique : prise en charge des épistaxis de l’adulte", "https://www.orlfrance.org"), saisie=unique("+Tache vasculaire", "Cornet supérieur", "Sinus sphénoïdal", "Cavum")))

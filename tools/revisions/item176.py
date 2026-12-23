@@ -1193,3 +1193,10 @@ C(Carte("v71-176-11", "176-15", "sante-publique", "Enquête en cuisine", "unique
     "Service",
     "La cantine garde ses plats témoins cinq jours.",
     ("Santé publique France · Toxi-infections alimentaires collectives", "https://www.santepubliquefrance.fr"), saisie=unique("+DDPP", "DREAL", "CPAM", "Inspection du travail")))
+C(Carte("v71-176-12", "176-01", "seuils", "Selles pesées", "unique", 5,
+    "À partir de quel poids quotidien de selles parle-t-on de diarrhée ?",
+    ["300 g"],
+    ["Trois selles molles par jour", "Alimentation occidentale"],
+    "Poids",
+    "En pratique, on compte les selles plutôt que de les peser.",
+    ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+300 g", "50 g", "100 g", "2 kg")))

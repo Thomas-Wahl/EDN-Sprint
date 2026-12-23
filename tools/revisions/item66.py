@@ -2751,3 +2751,17 @@ C(Carte("v71-066-34", "066-26", "maladies", "Humeur et angoisse", "unique", 5,
     "Trouble",
     "Traiter la dépression fait alors céder l’anxiété.",
     ("HAS · Épisode dépressif caractérisé de l’adulte", "https://www.has-sante.fr/jcms/c_1739917/fr/depression-de-l-adulte-reperage-et-prise-en-charge-initiale"), saisie=unique("+Épisode dépressif", "Phobie des animaux", "Trouble du déficit de l’attention", "Bégaiement")))
+C(Carte("v71-066-35", "066-14", "prises-en-charge", "Deux échecs", "unique", 5,
+    "Dépression résistante à deux traitements bien menés : à qui s’adresser ?",
+    ["Psychiatre"],
+    ["Avis spécialisé", "Vérifier l’observance"],
+    "Spécialiste",
+    "Potentialisation ou ECT se discutent alors.",
+    ("HAS · Épisode dépressif caractérisé de l’adulte", "https://www.has-sante.fr/jcms/c_1739917/fr/depression-de-l-adulte-reperage-et-prise-en-charge-initiale"), saisie=unique("+Psychiatre", "Neurologue", "Endocrinologue", "Algologue")))
+C(Carte("v71-066-36", "066-14", "maladies", "Épisode trop gai", "unique", 5,
+    "Quel trouble soupçonner devant un déprimé qui a connu une semaine d’exaltation ?",
+    ["Trouble bipolaire"],
+    ["Avis psychiatrique", "Antidépresseur seul à éviter"],
+    "Trouble",
+    "Une hypomanie dure au moins quatre jours.",
+    ("HAS · Épisode dépressif caractérisé de l’adulte", "https://www.has-sante.fr/jcms/c_1739917/fr/depression-de-l-adulte-reperage-et-prise-en-charge-initiale"), saisie=unique("+Trouble bipolaire", "Trouble panique", "Trouble obsessionnel", "Personnalité dépendante")))

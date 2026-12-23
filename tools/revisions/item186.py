@@ -852,3 +852,24 @@ C(Carte("v71-186-09", "186-12", "biologie", "Allergène par allergène", "unique
     "Dosage",
     "On les choisit selon l’interrogatoire, sans multiplier les dosages.",
     ("Collège des enseignants d’allergologie (CEA/SFA) · Référentiel, item 186", "https://www.lefrancaisdesallergies.fr"), saisie=unique("+IgE spécifiques unitaires", "IgE totales", "Éosinophiles", "IgG4")))
+C(Carte("v71-186-10", "186-19", "biologie", "IgE et preuve", "unique", 5,
+    "Quelle information tirer d’IgE totales à 400 sans autre signe ?",
+    ["Rien de précis"],
+    ["Parasitose, atopie, tabac", "Peu utile"],
+    "Valeur",
+    "On leur préfère un test multiallergénique ou des IgE spécifiques.",
+    ("Collège des enseignants d’allergologie (CEA/SFA) · Référentiel, item 186", "https://www.lefrancaisdesallergies.fr"), saisie=unique("+Rien de précis", "Une allergie alimentaire", "Un asthme grave", "Une vascularite")))
+C(Carte("v71-186-11", "186-19", "biologie", "Test en une prise", "unique", 4,
+    "Quel test sanguin de ville dépiste une allergie respiratoire ?",
+    ["IgE multiallergénique"],
+    ["Positif ou négatif", "Phadiatop"],
+    "Test",
+    "Positif, il conduit aux tests cutanés chez l’allergologue.",
+    ("Collège des enseignants d’allergologie (CEA/SFA) · Référentiel, item 186", "https://www.lefrancaisdesallergies.fr"), saisie=unique("+IgE multiallergénique", "IgE totales", "IgG4", "Histamine")))
+C(Carte("v71-186-12", "186-19", "biologie", "Peau trop malade", "unique", 5,
+    "Quel test remplace les prick-tests quand la peau est couverte d’eczéma ?",
+    ["IgE spécifiques"],
+    ["Prise de sang", "Antihistaminique permis"],
+    "Test",
+    "Elles se choisissent d’après l’interrogatoire.",
+    ("Collège des enseignants d’allergologie (CEA/SFA) · Référentiel, item 186", "https://www.lefrancaisdesallergies.fr"), saisie=unique("+IgE spécifiques", "IgE totales", "Patch-tests du dos", "Biopsie de peau")))

@@ -850,3 +850,31 @@ C(Carte("v70-239-43", "239-05", "sante-publique", "Manœuvre d’Allen", "unique
     "Geste",
     "Libérer un vaisseau à la fois.",
     ("Collège des enseignants de médecine vasculaire · Référentiel", "https://www.portail-vasculaire.fr"), saisie=unique("+Radiale et ulnaire", "Brachiale et axillaire", "Radiale seule", "Sous-clavière")))
+C(Carte("v71-239-01", "239-09", "imagerie", "Vaisseaux de l’ongle", "unique", 5,
+    "Que montre la capillaroscopie d’une sclérodermie débutante ?",
+    ["Mégacapillaires"],
+    ["Raynaud", "Plages désertes"],
+    "Anomalie",
+    "Leur absence chez une femme jeune rassure sur un Raynaud primitif.",
+    ("Collège des enseignants de médecine vasculaire · Référentiel", "https://www.portail-vasculaire.fr"), saisie=unique("+Mégacapillaires", "Capillaires fins et réguliers", "Télangiectasies en étoile", "Ischémie du lit")))
+C(Carte("v71-239-02", "239-09", "biologie", "Points comptés", "unique", 7,
+    "Quelle forme de sclérodermie va avec les anticorps anti-centromère ?",
+    ["Forme cutanée limitée"],
+    ["Hypertension pulmonaire", "Évolution lente"],
+    "Forme",
+    "Les anti-Scl70 vont avec la forme diffuse et la fibrose pulmonaire.",
+    ("Collège des enseignants de médecine vasculaire · Référentiel", "https://www.portail-vasculaire.fr"), saisie=unique("+Forme cutanée limitée", "Forme diffuse", "Forme en plaques", "Forme en coup de sabre")))
+C(Carte("v71-239-03", "239-08", "scores", "Main qui rosit", "unique", 5,
+    "Quelle artère assure le relais quand la radiale est comprimée ?",
+    ["Artère ulnaire"],
+    ["Manœuvre d’Allen", "Moins de 7 secondes"],
+    "Artère",
+    "Retour après plus de 15 secondes : relais insuffisant.",
+    ("Collège des enseignants de médecine vasculaire · Référentiel", "https://www.portail-vasculaire.fr"), saisie=unique("+Artère ulnaire", "Artère interosseuse", "Artère axillaire", "Artère brachiale")))
+C(Carte("v71-239-04", "239-08", "scores", "Avant de piquer", "unique", 4,
+    "Pour quel prélèvement vérifie-t-on d’abord la circulation de la main ?",
+    ["Ponction artérielle radiale"],
+    ["Gaz du sang", "Coronarographie"],
+    "Geste",
+    "Sa valeur prédictive est discutée, mais elle reste enseignée.",
+    ("Collège des enseignants de médecine vasculaire · Référentiel", "https://www.portail-vasculaire.fr"), saisie=unique("+Ponction artérielle radiale", "Prise de sang veineuse", "Infiltration du coude", "Perfusion du pied")))

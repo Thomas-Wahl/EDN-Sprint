@@ -293,3 +293,10 @@ C(Carte("v71-174-10", "174-01", "sante-publique", "Étranger ou immigré", "uniq
     "Critère",
     "On cesse d’être étranger en devenant français, pas d’être immigré.",
     ("CMIT · ECN Pilly, item 174 Pathologie infectieuse chez les migrants", "https://www.infectiologie.com"), saisie=unique("+Nationalité", "Durée du séjour", "Langue parlée", "Métier")))
+C(Carte("v71-174-11", "174-03", "germes", "Ver et corticoïdes", "unique", 6,
+    "Quel ver élimine-t-on avant de donner des corticoïdes à une personne née aux Antilles ?",
+    ["Anguillule"],
+    ["Ivermectine", "Éosinophilie"],
+    "Ver",
+    "Une infestation peut durer des décennies.",
+    ("HAS · Rendez-vous santé des personnes migrantes primo-arrivantes (2024) ; SPILF-HCSP · Bilan de santé des migrants (2015)", "https://www.has-sante.fr"), saisie=unique("+Anguillule", "Oxyure", "Ténia", "Ascaris")))

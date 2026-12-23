@@ -1283,3 +1283,10 @@ C(Carte("v71-076-08", "076-06", "biologie", "Alcool des semaines passées", "uni
     "Marqueur",
     "Elle est utile au suivi, peu sensible en dépistage.",
     ("HAS · Repérage précoce et intervention brève (2021)", "https://www.has-sante.fr/jcms/c_1795221/fr/outil-d-aide-au-reperage-precoce-et-intervention-breve-alcool-cannabis-tabac-chez-l-adulte"), saisie=unique("+CDT", "VGM", "Gamma-GT", "ASAT")))
+C(Carte("v71-076-09", "076-14", "prises-en-charge", "Vite fait, bien fait", "unique", 3,
+    "Combien de temps dure une intervention brève en alcoologie ?",
+    ["5 à 20 minutes"],
+    ["Consultation ordinaire", "Score, conseils, brochure"],
+    "Durée",
+    "Même cinq minutes réduisent la consommation à un an.",
+    ("HAS · Repérage précoce et intervention brève (2021)", "https://www.has-sante.fr/jcms/c_1795221/fr/outil-d-aide-au-reperage-precoce-et-intervention-breve-alcool-cannabis-tabac-chez-l-adulte"), saisie=unique("+5 à 20 minutes", "10 secondes", "2 heures", "1 journée")))

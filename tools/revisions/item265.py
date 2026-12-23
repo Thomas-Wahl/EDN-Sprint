@@ -722,3 +722,10 @@ C(Carte("v71-265-07", "265-02", "etiologies", "Chaleur et calculs", "unique", 3,
     "Mécanisme",
     "Cuisiniers, maçons et soudeurs sont exposés toute l’année.",
     ("Collège français des urologues (CFU) · Référentiel, item 265 Lithiase urinaire", "https://www.urofrance.org"), saisie=unique("+Déshydratation", "Alimentation froide", "Vitamine C", "Baignade")))
+C(Carte("v71-265-08", "265-14", "medicaments", "Calcul fondu", "unique", 4,
+    "Quel calcul peut fondre avec du bicarbonate ou du citrate ?",
+    ["Acide urique"],
+    ["Transparent aux rayons", "pH à 6,5"],
+    "Calcul",
+    "On boit beaucoup et on contrôle le pH à la bandelette.",
+    ("Comité lithiase de l’AFU 2022 · Recommandations sur la prise en charge des calculs ; SFMU-AFU, colique néphrétique de l’adulte", "https://www.urofrance.org"), saisie=unique("+Acide urique", "Oxalate de calcium", "Phosphate de calcium", "Struvite")))

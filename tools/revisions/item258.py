@@ -650,3 +650,10 @@ C(Carte("v71-258-01", "258-05", "etiologies", "Gros reins", "unique", 5,
     "Cause",
     "Diabète, amylose et VIH gardent aussi des reins de taille normale ou grande.",
     ("Collège universitaire des enseignants de néphrologie (CUEN) · Référentiel, item 258", "https://www.cuen.fr"), saisie=unique("+Polykystose rénale", "Néphroangiosclérose", "Glomérulonéphrite chronique", "Néphropathie de reflux")))
+C(Carte("v71-258-02", "258-02", "biologie", "Formule du rein", "unique", 3,
+    "Quelle formule calcule le DFG à partir de la créatinine ?",
+    ["CKD-EPI"],
+    ["Âge et sexe", "Laboratoires français"],
+    "Formule",
+    "Cockcroft reste utilisée pour certaines doses de médicaments.",
+    ("HAS 2011-2023 · Évaluation du débit de filtration glomérulaire et maladie rénale chronique ; KDIGO 2012 et 2024", "https://www.has-sante.fr"), saisie=unique("+CKD-EPI", "Friedewald", "Bazett", "Harris-Benedict")))

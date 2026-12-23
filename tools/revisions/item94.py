@@ -1041,3 +1041,17 @@ C(Carte("v70-094-25", "094-13", "sante-publique", "Rachialgie", "unique", 7,
     "Évaluation",
     "Dès deux semaines d’évolution.",
     ("HAS 2019 · Prise en charge du patient présentant une lombalgie commune", "https://www.has-sante.fr/jcms/c_2961499/fr/prise-en-charge-du-patient-presentant-une-lombalgie-commune"), saisie=unique("+STarT Back", "MMSE", "DN4", "Oswestry seul")))
+C(Carte("v71-094-01", "094-01", "sante-publique", "Mal de dos partagé", "unique", 2,
+    "Quelle part de la population aura mal au bas du dos dans sa vie ?",
+    ["80 %"],
+    ["Bénigne le plus souvent", "Premier motif d’arrêt long avant 45 ans"],
+    "Part",
+    "Neuf épisodes sur dix guérissent en quatre à six semaines.",
+    ("HAS 2019 · Prise en charge du patient présentant une lombalgie commune", "https://www.has-sante.fr/jcms/c_2961499/fr/prise-en-charge-du-patient-presentant-une-lombalgie-commune"), saisie=unique("+80 %", "5 %", "15 %", "25 %")))
+C(Carte("v71-094-02", "094-01", "signes", "Drapeaux", "unique", 4,
+    "De quelle couleur sont les drapeaux des facteurs psychosociaux de la lombalgie ?",
+    ["Jaunes"],
+    ["Risque de chronicité", "Croyances, peur du mouvement"],
+    "Couleur",
+    "Rouges : urgence. Bleus et noirs : travail.",
+    ("HAS 2019 · Prise en charge du patient présentant une lombalgie commune", "https://www.has-sante.fr/jcms/c_2961499/fr/prise-en-charge-du-patient-presentant-une-lombalgie-commune"), saisie=unique("+Jaunes", "Rouges", "Verts", "Blancs")))

@@ -998,3 +998,31 @@ C(Carte("v71-355-07", "355-04", "biologie", "Urée qui monte seule", "unique", 5
     "Rapport",
     "Les protéines du sang avalé se transforment en urée.",
     ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 355", "https://www.snfge.org/content/referentiel-cdu-hge"), saisie=unique("+Urée sur créatinine", "Sodium sur potassium", "ASAT sur ALAT", "Fer sur ferritine")))
+C(Carte("v71-355-08", "355-13", "medicaments", "Test malgré l’IPP", "unique", 6,
+    "Quel test d’H. pylori reste valable sous IPP ?",
+    ["Sérologie"],
+    ["Trace d’infection, pas activité", "Utile après saignement"],
+    "Test",
+    "Elle reste positive des mois après l’éradication.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 355", "https://www.snfge.org/content/referentiel-cdu-hge"), saisie=unique("+Sérologie", "Test à l’uréase", "Test respiratoire", "Histologie")))
+C(Carte("v71-355-09", "355-13", "medicaments", "Arrêt avant test", "unique", 4,
+    "Combien de temps arrête-t-on l’IPP avant un test respiratoire ?",
+    ["2 semaines"],
+    ["Antibiotiques : quatre semaines", "Faux négatif"],
+    "Durée",
+    "Un anti-acide peut soulager en attendant.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 355", "https://www.snfge.org/content/referentiel-cdu-hge"), saisie=unique("+2 semaines", "1 jour", "3 jours", "6 mois")))
+C(Carte("v71-355-10", "355-13", "medicaments", "Aspirine reprise", "unique", 6,
+    "Ulcère qui a saigné sous aspirine après infarctus : quand la reprendre ?",
+    ["Dans les 3 jours"],
+    ["Hémostase obtenue", "IPP associé"],
+    "Délai",
+    "L’arrêt prolongé augmente la mortalité cardiovasculaire.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 355", "https://www.snfge.org/content/referentiel-cdu-hge"), saisie=unique("+Dans les 3 jours", "Après 6 mois", "Après 1 an", "Plus aucune reprise")))
+C(Carte("v71-355-11", "355-13", "medicaments", "AOD et intestin", "unique", 7,
+    "Quel anti-Xa évite-t-on chez un patient qui a déjà saigné du côlon ?",
+    ["Rivaroxaban"],
+    ["Prise unique", "Préférer l’apixaban"],
+    "Anticoagulant",
+    "Le dabigatran 150 mg a le même défaut.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 355", "https://www.snfge.org/content/referentiel-cdu-hge"), saisie=unique("+Rivaroxaban", "Apixaban", "Édoxaban faible dose", "Fondaparinux")))

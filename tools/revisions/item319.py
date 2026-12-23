@@ -667,3 +667,17 @@ C(Carte("v70-319-29", "319-06", "maladies", "Lymphomes", "unique", 7,
     "Diagnostic",
     "Burkitt : t(8;14).",
     ("INCa · Lymphomes, informations pour les professionnels", "https://www.e-cancer.fr"), saisie=unique("+Folliculaire", "T anaplasique", "Manteau", "Hodgkin")))
+C(Carte("v71-319-01", "319-04", "germes", "Hépatite et rate", "unique", 8,
+    "Quel lymphome B peut reculer quand on guérit l’hépatite C ?",
+    ["Lymphome de la zone marginale"],
+    ["Splénomégalie", "Cryoglobuline"],
+    "Lymphome",
+    "Les antiviraux seuls font régresser une bonne partie des cas.",
+    ("Collège français des enseignants d’hématologie · Référentiel, item 319", "https://www.sfh.hematologie.net"), saisie=unique("+Lymphome de la zone marginale", "Lymphome anaplasique", "Lymphome du manteau", "Lymphome de Hodgkin")))
+C(Carte("v71-319-02", "319-04", "maladies", "Lymphome du sida", "unique", 6,
+    "Quelle tumeur de l’encéphale guette le VIH très avancé ?",
+    ["Lymphome primitif"],
+    ["EBV", "Moins de 50 CD4"],
+    "Tumeur",
+    "Le traitement d’épreuve de la toxoplasmose reste d’abord la règle.",
+    ("Collège français des enseignants d’hématologie · Référentiel, item 319", "https://www.sfh.hematologie.net"), saisie=unique("+Lymphome primitif", "Méningiome", "Neurinome", "Adénome")))

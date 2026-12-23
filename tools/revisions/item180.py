@@ -348,3 +348,10 @@ C(Carte("v71-180-05", "180-04", "sante-publique", "Discipline des rayons", "uniq
     "Discipline",
     "La limitation des doses ne s’applique pas aux patients.",
     ("Autorité de sûreté nucléaire et de radioprotection · Radioprotection des patients", "https://www.asnr.fr"), saisie=unique("+Radioprotection", "Radiothérapie", "Dosimétrie", "Radiologie")))
+C(Carte("v71-180-06", "180-04", "mecanismes", "Deux fois plus loin", "unique", 3,
+    "Quelle loi relie dose de rayons et distance ?",
+    ["Inverse du carré"],
+    ["Quatre fois moins à double distance", "S’éloigner"],
+    "Loi",
+    "Temps, distance et écran : les trois moyens de protection.",
+    ("Autorité de sûreté nucléaire et de radioprotection · Radioprotection des patients", "https://www.asnr.fr"), saisie=unique("+Inverse du carré", "Proportionnelle", "Logarithme", "Double exponentielle")))

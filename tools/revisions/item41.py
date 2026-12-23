@@ -363,3 +363,17 @@ C(Carte("v71-041-05", "041-06", "imagerie", "Endométriose digestive", "unique",
     "Imagerie",
     "Les lésions infiltrent la paroi de dehors en dedans : la muqueuse est souvent normale en coloscopie. IRM pelvienne, puis écho-endoscopie rectale.",
     ("HAS-CNGOF · Prise en charge de l’endométriose, recommandations de bonne pratique (2017)", "https://www.has-sante.fr"), saisie=unique("+Écho-endoscopie rectale", "Coloscopie avec biopsies", "Transit du grêle", "Hystéroscopie")))
+C(Carte("v71-041-06", "041-05", "complications", "Ovaire et kyste", "unique", 6,
+    "Quelle réserve l’endométriome diminue-t-il ?",
+    ["Réserve ovarienne"],
+    ["AMH", "Opération qui l’aggrave"],
+    "Réserve",
+    "On discute une congélation d’ovocytes avant de l’opérer.",
+    ("HAS-CNGOF · Prise en charge de l’endométriose, recommandations de bonne pratique (2017)", "https://www.has-sante.fr"), saisie=unique("+Réserve ovarienne", "Réserve en fer", "Réserve coronaire", "Réserve hépatique")))
+C(Carte("v71-041-07", "041-05", "complications", "Difficulté à concevoir", "unique", 3,
+    "Quelle conséquence de l’endométriose fait consulter un couple ?",
+    ["Infertilité"],
+    ["Un tiers des patientes environ", "FIV possible"],
+    "Conséquence",
+    "La maladie n’empêche pas la plupart des femmes d’être enceintes.",
+    ("HAS-CNGOF · Prise en charge de l’endométriose, recommandations de bonne pratique (2017)", "https://www.has-sante.fr"), saisie=unique("+Infertilité", "Grossesse gémellaire", "Macrosomie", "Puberté tardive")))

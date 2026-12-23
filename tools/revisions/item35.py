@@ -624,3 +624,17 @@ C(Carte("v70-035-08", "035-05", "complications", "Troubles du cycle", "unique", 
     "Complication",
     "Triade de l’athlète.",
     ("CNGOF · Référentiel de gynécologie, item 35 Anomalies du cycle menstruel, métrorragies", "https://cngof.fr"), saisie=unique("+Fracture de fatigue", "Ostéophytose", "Maladie de Paget", "Hyperostose")))
+C(Carte("v71-035-01", "035-09", "etiologies", "Hypophyse après hémorragie", "unique", 6,
+    "Quel syndrome supprime règles et lait après une hémorragie de la délivrance ?",
+    ["Syndrome de Sheehan"],
+    ["Nécrose de l’hypophyse", "Cortisol à doser"],
+    "Syndrome",
+    "L’hydrocortisone passe avant l’hormone thyroïdienne.",
+    ("CNGOF · Référentiel de gynécologie, item 35 Anomalies du cycle menstruel, métrorragies", "https://cngof.fr"), saisie=unique("+Syndrome de Sheehan", "Syndrome d’Asherman", "Syndrome de Turner", "Syndrome de Rokitansky")))
+C(Carte("v71-035-02", "035-09", "biologie", "Médicament et lait", "unique", 4,
+    "Quelle hormone élevée arrête les règles sous neuroleptique ?",
+    ["Prolactine"],
+    ["Galactorrhée", "Dopamine bloquée"],
+    "Hormone",
+    "Éliminer d’abord une grossesse.",
+    ("CNGOF · Référentiel de gynécologie, item 35 Anomalies du cycle menstruel, métrorragies", "https://cngof.fr"), saisie=unique("+Prolactine", "TSH", "Progestérone", "Testostérone")))

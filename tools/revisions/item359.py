@@ -1410,3 +1410,10 @@ C(Carte("v71-359-13", "359-07", "etiologies", "Aliment interdit", "unique", 3,
     "Aliment",
     "Elle gonfle et enflamme la bronche. Raisin entier et saucisse sont aussi dangereux.",
     ("Société française de pédiatrie · Détresse respiratoire", "https://www.sfpediatrie.com"), saisie=unique("+Cacahuète", "Purée", "Yaourt", "Banane écrasée")))
+C(Carte("v71-359-14", "359-11", "medicaments", "Mousse du poumon", "unique", 4,
+    "Que manque-t-il au poumon du prématuré ?",
+    ["Surfactant"],
+    ["Membranes hyalines", "Alvéoles qui s’affaissent"],
+    "Substance",
+    "Les corticoïdes donnés à la mère accélèrent sa production.",
+    ("Société française de pédiatrie · Détresse respiratoire", "https://www.sfpediatrie.com"), saisie=unique("+Surfactant", "Mucus", "Collagène", "Cartilage")))

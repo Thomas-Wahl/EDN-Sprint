@@ -552,3 +552,17 @@ C(Carte("v71-288-01", "288-03", "mecanismes", "Boule bleue de l’anus", "unique
     "Contenu",
     "Elle guérit seule en une à deux semaines.",
     ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 288 Pathologie hémorroïdaire", "https://www.snfge.org"), saisie=unique("+Un caillot", "Du pus", "De l’air", "Une tumeur")))
+C(Carte("v71-288-02", "288-11", "signes", "Boule sortie, violette", "unique", 5,
+    "Quel aspect a une hémorroïde interne sortie et thrombosée ?",
+    ["Muqueuse violacée"],
+    ["Irréductible", "Suintement"],
+    "Aspect",
+    "L’externe est couverte de peau, l’interne de muqueuse.",
+    ("SNFCP · Recommandations pour la pratique clinique sur le traitement de la maladie hémorroïdaire (2016)", "https://www.snfcp.org"), saisie=unique("+Muqueuse violacée", "Peau normale", "Muqueuse blanche", "Ulcère creux")))
+C(Carte("v71-288-03", "288-11", "prises-en-charge", "Bille douloureuse", "unique", 4,
+    "Que propose-t-on à une hémorroïde externe thrombosée très douloureuse vue tôt ?",
+    ["Excision sous anesthésie locale"],
+    ["Caillot unique, sans œdème", "Moins de 72 heures"],
+    "Traitement",
+    "L’œdème important fait préférer les AINS et les laxatifs.",
+    ("SNFCP · Recommandations pour la pratique clinique sur le traitement de la maladie hémorroïdaire (2016)", "https://www.snfcp.org"), saisie=unique("+Excision sous anesthésie locale", "Antibiotique", "Coloscopie", "Radiothérapie")))

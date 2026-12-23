@@ -548,3 +548,10 @@ C(Carte("v70-109-07", "109-11", "signes", "Troubles de la marche", "unique", 7,
     "Sémiologie",
     "Talonnante : proprioceptive.",
     ("Collège des enseignants de neurologie · Référentiel, item 109 Troubles de la marche et de l’équilibre", "https://www.cen-neurologie.fr"), saisie=unique("+Cérébelleuse", "Vestibulaire", "Proprioceptive", "Frontale")))
+C(Carte("v71-109-01", "109-06", "signes", "Pas de départ", "unique", 6,
+    "Quelle région du cerveau commande le démarrage de la marche ?",
+    ["Lobes frontaux"],
+    ["Apraxie de la marche", "Hydrocéphalie"],
+    "Région",
+    "Couché, le patient pédale normalement.",
+    ("Collège des enseignants de neurologie · Référentiel, item 109 Troubles de la marche et de l’équilibre", "https://www.cen-neurologie.fr"), saisie=unique("+Lobes frontaux", "Lobe occipital", "Bulbe olfactif", "Hippocampe")))

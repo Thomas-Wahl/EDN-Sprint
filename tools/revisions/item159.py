@@ -960,3 +960,17 @@ C(Carte("v71-159-04", "159-03", "sante-publique", "Métier exposé", "unique", 3
     "Métier",
     "Un test de référence permet d’interpréter un contact futur.",
     ("CMIT · ECN.Pilly, Maladies infectieuses et tropicales, item 159", "https://www.infectiologie.com"), saisie=unique("+Soignant", "Comptable", "Agriculteur", "Informaticien")))
+C(Carte("v71-159-05", "159-16", "sante-publique", "Agence prévenue", "unique", 3,
+    "Quelle agence reçoit la déclaration d’une tuberculose ?",
+    ["ARS"],
+    ["Médecin de l’agence", "Centre de lutte antituberculeuse"],
+    "Agence",
+    "L’infection latente se déclare chez les moins de 18 ans.",
+    ("HCSP · Enquête autour d’un cas de tuberculose, recommandations pratiques, 2013", "https://www.hcsp.fr"), saisie=unique("+ARS", "HAS", "ANSM", "CNAM")))
+C(Carte("v71-159-06", "159-16", "prises-en-charge", "Masque du malade", "unique", 4,
+    "Quel masque porte le patient tuberculeux qui sort de sa chambre ?",
+    ["Masque chirurgical"],
+    ["Soignants : FFP2", "Sorties limitées"],
+    "Masque",
+    "Il retient les gouttelettes à la source.",
+    ("HCSP · Enquête autour d’un cas de tuberculose, recommandations pratiques, 2013", "https://www.hcsp.fr"), saisie=unique("+Masque chirurgical", "Masque FFP2", "Masque à oxygène", "Aucun")))

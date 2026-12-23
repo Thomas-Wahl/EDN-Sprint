@@ -1051,3 +1051,17 @@ C(Carte("v71-012-10", "012-09", "biologie", "Urine des douze heures", "unique", 
     "Raison",
     "Une mèche se prélève quatre à six semaines après.",
     ("Société française de médecine légale · Prise en charge des victimes", "https://www.sfml.fr"), saisie=unique("+Élimination rapide", "Absence de toxicité", "Fixation osseuse", "Dégradation par l’air")))
+C(Carte("v71-012-11", "012-07", "medicaments", "Deux jours pour le TPE", "unique", 3,
+    "Jusqu’à combien de temps après un viol débute-t-on un traitement anti-VIH ?",
+    ["48 heures"],
+    ["Idéal avant 4 heures", "Vingt-huit jours"],
+    "Délai",
+    "Prélèvements médico-légaux au même moment si possible.",
+    ("HAS · Repérage des femmes victimes de violences au sein du couple (2019)", "https://www.has-sante.fr"), saisie=unique("+48 heures", "6 heures", "10 jours", "1 mois")))
+C(Carte("v71-012-12", "012-07", "medicaments", "Foie et agression", "unique", 5,
+    "Quelle hépatite prévient-on après un viol chez une personne non vaccinée ?",
+    ["Hépatite B"],
+    ["Vaccin et immunoglobulines", "Anti-HBs"],
+    "Hépatite",
+    "Aucun vaccin ni prophylaxie n’existe contre le virus C.",
+    ("HAS · Repérage des femmes victimes de violences au sein du couple (2019)", "https://www.has-sante.fr"), saisie=unique("+Hépatite B", "Hépatite A", "Hépatite E", "Hépatite D seule")))

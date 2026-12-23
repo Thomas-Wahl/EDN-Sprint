@@ -890,3 +890,24 @@ C(Carte("v71-168-08", "168-18", "prises-en-charge", "Vacciner après contact", "
     "Délai",
     "Femme enceinte non immunisée : ce sont les immunoglobulines, car le vaccin est vivant.",
     ("HAS · Recommandation vaccinale contre le zona, place du vaccin Shingrix, 2024", "https://www.has-sante.fr"), saisie=unique("+3 jours, au plus 5", "24 heures au plus", "3 semaines", "2 mois")))
+C(Carte("v71-168-09", "168-16", "signes", "Cornée endormie", "unique", 6,
+    "Quelle fonction de la cornée l’herpès fait-il baisser ?",
+    ["Sensibilité"],
+    ["Test au coton", "Récidives"],
+    "Fonction",
+    "Une cornée peu sensible cicatrise mal : ulcère neurotrophique.",
+    ("Société française d’ophtalmologie · Kératites herpétiques et zona ophtalmique", "https://www.sfo-online.fr"), saisie=unique("+Sensibilité", "Courbure", "Couleur", "Épaisseur")))
+C(Carte("v71-168-10", "168-16", "medicaments", "Colorant jaune", "unique", 4,
+    "Quel colorant montre l’ulcère en feuille de fougère ?",
+    ["Fluorescéine"],
+    ["Lumière bleue", "Lampe à fente"],
+    "Colorant",
+    "Ne pas prescrire de corticoïde avant ce test devant un œil rouge.",
+    ("Société française d’ophtalmologie · Kératites herpétiques et zona ophtalmique", "https://www.sfo-online.fr"), saisie=unique("+Fluorescéine", "Bleu de méthylène", "Lugol", "Carmin")))
+C(Carte("v71-168-11", "168-16", "medicaments", "Rétine qui meurt", "unique", 6,
+    "Comment administrer l’antiviral quand l’herpès détruit la rétine ?",
+    ["Intraveineuse"],
+    ["Hospitalisation", "Deuxième œil menacé"],
+    "Voie",
+    "Des injections dans le vitré s’y ajoutent souvent.",
+    ("Société française d’ophtalmologie · Kératites herpétiques et zona ophtalmique", "https://www.sfo-online.fr"), saisie=unique("+Intraveineuse", "Collyre", "Inhalée", "Cutanée")))

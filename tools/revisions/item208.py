@@ -607,3 +607,17 @@ C(Carte("v71-208-05", "208-08", "medicaments", "Oxygène à la maison", "unique"
     "Durée",
     "En dessous, il n’améliore pas la survie. Arrêt du tabac obligatoire près des bouteilles.",
     ("Collège des enseignants de pneumologie (CEP) · Référentiel de pneumologie, item 208 Insuffisance respiratoire chronique", "https://cep.splf.fr"), saisie=unique("+15 heures", "2 heures", "6 heures", "8 heures")))
+C(Carte("v71-208-06", "208-04", "signes", "Creux de l’estomac qui bat", "unique", 7,
+    "Quel signe palpe-t-on sous le sternum dans l’hypertension pulmonaire ?",
+    ["Signe de Harzer"],
+    ["Ventricule droit dilaté", "Inspiration"],
+    "Signe",
+    "Il s’accompagne souvent d’un souffle tricuspide.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel de pneumologie, item 208 Insuffisance respiratoire chronique", "https://cep.splf.fr"), saisie=unique("+Signe de Harzer", "Signe de Murphy", "Signe de Homans", "Signe de Hoover")))
+C(Carte("v71-208-07", "208-04", "signes", "Voix et artère", "unique", 9,
+    "Quel syndrome associe voix rauque et dilatation d’une cavité cardiaque ou artérielle ?",
+    ["Syndrome d’Ortner"],
+    ["Nerf récurrent gauche", "Hypertension pulmonaire"],
+    "Syndrome",
+    "Le nerf est coincé entre l’aorte et l’artère pulmonaire.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel de pneumologie, item 208 Insuffisance respiratoire chronique", "https://cep.splf.fr"), saisie=unique("+Syndrome d’Ortner", "Syndrome de Pancoast", "Syndrome de Dressler", "Syndrome de Horton")))

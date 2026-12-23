@@ -1162,3 +1162,17 @@ C(Carte("v71-148-10", "148-09", "medicaments", "Antibiotique dans la veine", "un
     "Association",
     "Un relais oral suit après amélioration nette.",
     ("SPILF-SFP-GPIP · Infections respiratoires hautes (2021)", "https://www.infectiologie.com"), saisie=unique("+C3G et métronidazole", "Gentamicine et rifampicine", "Amoxicilline et colistine", "Macrolide et cycline")))
+C(Carte("v71-148-11", "148-13", "complications", "Cerveau et sinus", "unique", 4,
+    "Quelle famille de complications guette une sinusite frontale non traitée ?",
+    ["Complications intracrâniennes"],
+    ["Abcès, empyème, thrombophlébite", "Céphalée intense"],
+    "Famille",
+    "Raideur de nuque, convulsion ou somnolence : scanner injecté.",
+    ("Collège français d’ORL · Rhinosinusites", "https://www.orlfrance.org"), saisie=unique("+Complications intracrâniennes", "Complications pulmonaires", "Complications articulaires", "Complications rénales")))
+C(Carte("v71-148-12", "148-13", "prises-en-charge", "Pus sous la dure-mère", "unique", 6,
+    "Quel spécialiste opère un empyème sous-dural d’origine sinusienne ?",
+    ["Neurochirurgien"],
+    ["Urgence", "ORL le même jour"],
+    "Spécialiste",
+    "L’état peut se dégrader en quelques heures.",
+    ("Collège français d’ORL · Rhinosinusites", "https://www.orlfrance.org"), saisie=unique("+Neurochirurgien", "Dentiste", "Cardiologue", "Pneumologue")))

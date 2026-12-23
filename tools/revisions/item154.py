@@ -1259,3 +1259,31 @@ C(Carte("v71-154-05", "154-10", "imagerie", "Contrôle à distance", "unique", 5
     "Délai",
     "Les images disparaissent lentement. Une opacité restante fait demander un scanner.",
     ("SPILF-SPLF · Pneumonies aiguës communautaires (2025)", "https://www.infectiologie.com"), saisie=unique("+6 à 8 semaines", "2 à 3 jours", "10 à 14 jours", "12 à 18 mois")))
+C(Carte("v71-154-06", "154-07", "imagerie", "Enfant guéri", "unique", 4,
+    "Refait-on une radiographie à l’enfant guéri d’une pneumonie simple ?",
+    ["Non, si guérison clinique"],
+    ["Pneumonie ronde ou atélectasie : oui", "Irradiation inutile"],
+    "Réponse",
+    "On la répète seulement si l’évolution est mauvaise.",
+    ("SPILF-SPLF · Pneumonies aiguës communautaires (2025)", "https://www.infectiologie.com"), saisie=unique("+Non, si guérison clinique", "Oui, à un mois", "Oui, à trois jours", "Oui, tous les ans")))
+C(Carte("v71-154-07", "154-07", "imagerie", "Écouter puis voir", "unique", 3,
+    "Quels bruits à l’auscultation font demander une radiographie de thorax ?",
+    ["Crépitants localisés"],
+    ["Fièvre, toux", "Foyer"],
+    "Bruits",
+    "Des ronchi qui changent avec la toux évoquent une bronchite.",
+    ("SPILF-SPLF · Pneumonies aiguës communautaires (2025)", "https://www.infectiologie.com"), saisie=unique("+Crépitants localisés", "Sibilants diffus", "Ronchi mobiles", "Souffle cardiaque")))
+C(Carte("v71-154-08", "154-07", "imagerie", "Sonde sur les côtes", "unique", 5,
+    "Quelle imagerie sans rayons montre une condensation du poumon ?",
+    ["Échographie pulmonaire"],
+    ["Hépatisation", "Patient intransportable"],
+    "Examen",
+    "Sa sensibilité dépasse celle du cliché au lit.",
+    ("SPILF-SPLF · Pneumonies aiguës communautaires (2025)", "https://www.infectiologie.com"), saisie=unique("+Échographie pulmonaire", "Spirométrie", "Scintigraphie", "Bronchoscopie")))
+C(Carte("v71-154-09", "154-07", "imagerie", "Poumon du fumeur", "unique", 4,
+    "Quelle tumeur peut se cacher derrière une pneumonie du fumeur ?",
+    ["Cancer bronchique"],
+    ["Six à huit semaines après", "Même territoire"],
+    "Lésion",
+    "Une pneumonie récidivante au même endroit mène au scanner.",
+    ("SPILF-SPLF · Pneumonies aiguës communautaires (2025)", "https://www.infectiologie.com"), saisie=unique("+Cancer bronchique", "Embolie", "Asthme", "Emphysème")))

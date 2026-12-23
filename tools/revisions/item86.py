@@ -645,3 +645,10 @@ C(Carte("v70-086-09", "086-13", "signes", "Voies lacrymales", "unique", 7,
     "Repère",
     "Puis intubation si échec.",
     ("Collège des ophtalmologistes universitaires de France (COUF) · Ophtalmologie, item 86 Pathologie des paupières", "https://www.sfo-online.fr"), saisie=unique("+6 à 12 mois", "À la naissance", "6 ans", "15 ans")))
+C(Carte("v71-086-01", "086-07", "maladies", "Bille de la paupière", "unique", 3,
+    "Quelle boule indolore de la paupière dure des semaines ?",
+    ["Chalazion"],
+    ["Glande de Meibomius", "Loin du bord libre"],
+    "Lésion",
+    "L’orgelet est un furoncle du cil, au bord libre, douloureux.",
+    ("Collège des ophtalmologistes universitaires de France (COUF) · Ophtalmologie, item 86 Pathologie des paupières", "https://www.sfo-online.fr"), saisie=unique("+Chalazion", "Orgelet", "Xanthélasma", "Dacryocystite")))

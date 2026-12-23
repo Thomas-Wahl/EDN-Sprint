@@ -977,3 +977,38 @@ C(Carte("v70-350-45", "350-07", "prises-en-charge", "Grosse jambe rouge", "uniqu
     "Prise en charge",
     "Une extension malgré 48 h de traitement alerte.",
     ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Le tracer au feutre", "Le percer", "Le masser", "Le bander serré")))
+C(Carte("v71-350-01", "350-05", "signes", "Jambe à surveiller", "unique", 4,
+    "À quel délai juge-t-on l’antibiotique d’un érysipèle ?",
+    ["72 heures"],
+    ["Crayon autour de la plaque", "Fièvre d’abord"],
+    "Délai",
+    "La fièvre tombe avant la rougeur.",
+    ("SFD-SPILF 2019 · Dermohypodermites bactériennes nécrosantes et non nécrosantes", "https://www.sfdermato.org"), saisie=unique("+72 heures", "6 heures", "10 jours", "3 semaines")))
+C(Carte("v71-350-02", "350-05", "medicaments", "Masque de la fasciite", "unique", 3,
+    "Quel médicament évite-t-on dans une dermo-hypodermite ?",
+    ["Anti-inflammatoires"],
+    ["Fasciite nécrosante", "Ibuprofène"],
+    "Classe",
+    "Ils retardent le diagnostic et sont associés aux formes graves.",
+    ("SFD-SPILF 2019 · Dermohypodermites bactériennes nécrosantes et non nécrosantes", "https://www.sfdermato.org"), saisie=unique("+Anti-inflammatoires", "Paracétamol", "Anticoagulant préventif", "Amoxicilline")))
+C(Carte("v71-350-03", "350-05", "imagerie", "Poche sous la rougeur", "unique", 4,
+    "Que cherche l’échographie d’un érysipèle qui ne guérit pas ?",
+    ["Abcès"],
+    ["Échec à trois jours", "Drainage"],
+    "Lésion",
+    "Une phlébite associée est rare mais possible.",
+    ("SFD-SPILF 2019 · Dermohypodermites bactériennes nécrosantes et non nécrosantes", "https://www.sfdermato.org"), saisie=unique("+Abcès", "Fracture", "Varice", "Lipome")))
+C(Carte("v71-350-04", "350-05", "biologie", "Sang peu utile", "unique", 5,
+    "Quelle proportion d’hémocultures est positive dans l’érysipèle ?",
+    ["Moins de 10 %"],
+    ["Non systématiques", "Forme grave"],
+    "Rendement",
+    "L’érysipèle typique se diagnostique à l’examen, sans prélèvement.",
+    ("SFD-SPILF 2019 · Dermohypodermites bactériennes nécrosantes et non nécrosantes", "https://www.sfdermato.org"), saisie=unique("+Moins de 10 %", "Plus de 90 %", "Environ 50 %", "Environ 75 %")))
+C(Carte("v71-350-05", "350-05", "biologie", "Gravité en dix minutes", "unique", 4,
+    "Quel dosage au lit révèle un sepsis sur érysipèle ?",
+    ["Lactate"],
+    ["Marbrures, confusion", "Plus de 2 mmol/L"],
+    "Dosage",
+    "Élevé, il impose l’avis de réanimation et du chirurgien.",
+    ("SFD-SPILF 2019 · Dermohypodermites bactériennes nécrosantes et non nécrosantes", "https://www.sfdermato.org"), saisie=unique("+Lactate", "Fer", "Ferritine", "VS")))

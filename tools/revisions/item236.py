@@ -618,3 +618,31 @@ C(Carte("v71-236-04", "236-06", "medicaments", "Entraînement du cœur", "unique
     "Geste",
     "Elle fait attendre la sonde endocavitaire.",
     ("ESC 2021 Guidelines on cardiac pacing and cardiac resynchronization therapy. Eur Heart J 2021;42:3427-520", "https://doi.org/10.1093/eurheartj/ehab364"), saisie=unique("+Stimulation transcutanée", "Choc électrique", "Massage du sinus", "Manœuvre de Valsalva")))
+C(Carte("v71-236-05", "236-02", "maladies", "Chute sans prévenir", "unique", 5,
+    "Quel syndrome est une syncope brutale par bloc cardiaque ?",
+    ["Syndrome d’Adams-Stokes"],
+    ["À l’emporte-pièce", "Reprise immédiate"],
+    "Syndrome",
+    "Le stimulateur supprime les malaises.",
+    ("Collège national des enseignants de cardiologie (CNEC) · Référentiel de cardiologie, item 236", "https://www.sfcardio.fr"), saisie=unique("+Syndrome d’Adams-Stokes", "Syndrome de Wolff-Parkinson-White", "Syndrome de Brugada", "Syndrome de Dressler")))
+C(Carte("v71-236-06", "236-02", "germes", "Tique et cœur", "unique", 5,
+    "Quelle maladie transmise par une tique ralentit le cœur ?",
+    ["Maladie de Lyme"],
+    ["BAV réversible", "Ceftriaxone"],
+    "Maladie",
+    "Un stimulateur provisoire suffit en général.",
+    ("Collège national des enseignants de cardiologie (CNEC) · Référentiel de cardiologie, item 236", "https://www.sfcardio.fr"), saisie=unique("+Maladie de Lyme", "Fièvre boutonneuse", "Tularémie", "Babésiose")))
+C(Carte("v71-236-07", "236-02", "imagerie", "P et QRS divorcés", "unique", 4,
+    "Que voit-on à l’ECG d’un bloc du troisième degré ?",
+    ["Dissociation complète"],
+    ["P plus nombreuses que les QRS", "Régulières chacune"],
+    "Aspect",
+    "L’échappement est lent, d’autant plus qu’il est bas situé.",
+    ("Collège national des enseignants de cardiologie (CNEC) · Référentiel de cardiologie, item 236", "https://www.sfcardio.fr"), saisie=unique("+Dissociation complète", "PR fixe et long", "Allongement progressif du PR", "Onde delta")))
+C(Carte("v71-236-08", "236-02", "imagerie", "P qui saute", "unique", 6,
+    "Que vaut l’intervalle PR avant l’onde P bloquée d’un Mobitz II ?",
+    ["PR fixe"],
+    ["Blocage soudain", "Stimulateur"],
+    "Intervalle",
+    "C’est ce qui le distingue du Wenckebach.",
+    ("Collège national des enseignants de cardiologie (CNEC) · Référentiel de cardiologie, item 236", "https://www.sfcardio.fr"), saisie=unique("+PR fixe", "PR qui s’allonge", "PR nul", "PR qui raccourcit")))

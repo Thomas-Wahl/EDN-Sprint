@@ -494,3 +494,24 @@ C(Carte("v71-092-06", "092-06", "signes", "Muscles qui frémissent", "unique", 4
     "Signe",
     "Isolées et sans déficit, elles sont le plus souvent bénignes.",
     ("Collège des enseignants de neurologie (CEN) · Référentiel, item 92 Déficit moteur et/ou sensitif des membres", "https://www.cen-neurologie.fr"), saisie=unique("+Fasciculations", "Tremblement", "Myoclonies", "Dystonie")))
+C(Carte("v71-092-07", "092-01", "signes", "Fatigue du soir", "unique", 4,
+    "Où est la lésion d’une faiblesse qui varie au cours de la journée ?",
+    ["Jonction neuromusculaire"],
+    ["Ptosis, diplopie", "Repos qui améliore"],
+    "Siège",
+    "Myasthénie d’abord ; Lambert-Eaton et botulisme ensuite.",
+    ("Collège des enseignants de neurologie (CEN) · Référentiel, item 92 Déficit moteur et/ou sensitif des membres", "https://www.cen-neurologie.fr"), saisie=unique("+Jonction neuromusculaire", "Muscle", "Racine", "Cortex moteur")))
+C(Carte("v71-092-08", "092-01", "signes", "Escalier et chignon", "unique", 4,
+    "Quel siège évoque un déficit des épaules et hanches avec réflexes présents ?",
+    ["Muscle"],
+    ["CPK", "Signe du tabouret"],
+    "Siège",
+    "Pas de trouble de la sensibilité.",
+    ("Collège des enseignants de neurologie (CEN) · Référentiel, item 92 Déficit moteur et/ou sensitif des membres", "https://www.cen-neurologie.fr"), saisie=unique("+Muscle", "Nerf périphérique", "Moelle", "Racine")))
+C(Carte("v71-092-09", "092-01", "signes", "Bouts des membres", "unique", 4,
+    "Où est la lésion d’une faiblesse des pieds avec réflexes achilléens absents ?",
+    ["Nerf périphérique"],
+    ["Chaussettes et gants", "ENMG"],
+    "Siège",
+    "Alcool et diabète sont les causes les plus fréquentes.",
+    ("Collège des enseignants de neurologie (CEN) · Référentiel, item 92 Déficit moteur et/ou sensitif des membres", "https://www.cen-neurologie.fr"), saisie=unique("+Nerf périphérique", "Muscle", "Cortex", "Cervelet")))

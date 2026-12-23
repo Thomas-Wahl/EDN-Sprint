@@ -975,3 +975,17 @@ C(Carte("v70-009-24", "009-27", "sante-publique", "Tests génétiques", "unique"
     "Exploration",
     "Sinon attendre la majorité.",
     ("Agence de la biomédecine · Don d’organes, DPN, DPI, génétique", "https://www.agence-biomedecine.fr"), saisie=unique("+Si bénéfice direct dans l’enfance", "Toujours à la demande des parents", "Jamais avant 25 ans", "Pour l’assurance")))
+C(Carte("v71-009-01", "009-13", "sante-publique", "Temps de réflexion", "unique", 4,
+    "Une majeure demande une IVG : quel délai doit-elle attendre ?",
+    ["Aucun délai"],
+    ["Entretien psychosocial proposé", "Loi de 2022"],
+    "Délai",
+    "Pour une mineure, l’entretien psychosocial est obligatoire.",
+    ("Code de la santé publique · Droits des malades (loi du 4 mars 2002), loi Claeys-Leonetti du 2 février 2016", "https://www.legifrance.gouv.fr"), saisie=unique("+Aucun délai", "48 heures", "7 jours", "1 mois")))
+C(Carte("v71-009-02", "009-13", "sante-publique", "Qui peut aspirer", "unique", 5,
+    "Quelle profession fait aussi l’IVG par aspiration à l’hôpital ?",
+    ["Sage-femme"],
+    ["Depuis 2023", "En établissement"],
+    "Professionnel",
+    "Médecins et sages-femmes disposent d’une clause de conscience.",
+    ("Code de la santé publique · Droits des malades (loi du 4 mars 2002), loi Claeys-Leonetti du 2 février 2016", "https://www.legifrance.gouv.fr"), saisie=unique("+Sage-femme", "Infirmier", "Pharmacien", "Kinésithérapeute")))

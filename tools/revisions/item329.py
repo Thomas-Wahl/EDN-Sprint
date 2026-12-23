@@ -1258,3 +1258,31 @@ C(Carte("v70-329-52", "329-12", "biologie", "Complication transfusionnelle", "un
     "Exploration",
     "Avec Coombs direct et haptoglobine.",
     ("ANSM · Hémovigilance", "https://ansm.sante.fr"), saisie=unique("+Recherche de CIVD", "Dosage du facteur XIII", "Protéine C", "Temps d’occlusion")))
+C(Carte("v71-329-01", "329-03", "seuils", "Froid des plaquettes", "unique", 5,
+    "À quelle température garde-t-on les plaquettes ?",
+    ["20 à 24 °C"],
+    ["Agitation douce", "5 à 7 jours"],
+    "Température",
+    "Cette chaleur favorise les bactéries, d’où le risque infectieux.",
+    ("Établissement français du sang", "https://www.efs.sante.fr"), saisie=unique("+20 à 24 °C", "2 à 6 °C", "−25 °C", "37 °C")))
+C(Carte("v71-329-02", "329-03", "seuils", "Âge d’une poche", "unique", 5,
+    "Combien de temps garde-t-on un concentré de globules rouges ?",
+    ["42 jours"],
+    ["Entre 2 et 6 °C", "Solution SAGM"],
+    "Durée",
+    "Le plasma congelé se garde, lui, un an et plus.",
+    ("Établissement français du sang", "https://www.efs.sante.fr"), saisie=unique("+42 jours", "5 jours", "10 jours", "1 an")))
+C(Carte("v71-329-03", "329-03", "seuils", "Six heures", "unique", 4,
+    "Dans quel délai transfuse-t-on une poche arrivée dans le service ?",
+    ["6 heures"],
+    ["Pas dans un réfrigérateur de soins", "Contrôle ultime au lit"],
+    "Délai",
+    "Passé ce temps, on la rend à l’établissement de transfusion.",
+    ("Établissement français du sang", "https://www.efs.sante.fr"), saisie=unique("+6 heures", "24 heures", "48 heures", "5 minutes")))
+C(Carte("v71-329-04", "329-03", "medicaments", "Rayons sur la poche", "unique", 7,
+    "Quelle réaction prévient l’irradiation des globules rouges ?",
+    ["Greffon contre l’hôte"],
+    ["Lymphocytes du donneur", "Greffé, immunodéprimé"],
+    "Réaction",
+    "L’irradiation élève le potassium de la poche.",
+    ("Établissement français du sang", "https://www.efs.sante.fr"), saisie=unique("+Greffon contre l’hôte", "Hémolyse ABO", "Surcharge en fer", "Hypocalcémie")))

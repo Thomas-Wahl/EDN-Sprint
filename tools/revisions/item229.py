@@ -281,3 +281,17 @@ C(Carte("v71-229-06", "229-07", "biologie", "Culture de cathéter", "unique", 9,
     "Seuil",
     "Technique de Brun-Buisson : au moins 10³ UFC/mL. Sous ce seuil, la contamination est probable.",
     ("SF2H · Prévention des infections liées aux cathéters périphériques vasculaires et sous-cutanés (2019)", "https://www.sf2h.net"), saisie=unique("+1 000 UFC/mL", "10 UFC/mL", "50 UFC/mL", "100 UFC/mL")))
+C(Carte("v71-229-07", "229-03", "prises-en-charge", "Gros tuyau", "unique", 4,
+    "Quel calibre de cathéter choisit-on pour remplir vite un patient en choc ?",
+    ["14 à 16 G"],
+    ["Deux voies", "Pli du coude"],
+    "Calibre",
+    "Plus le chiffre en gauge est petit, plus le cathéter est gros.",
+    ("SF2H · Prévention des infections liées aux cathéters périphériques vasculaires et sous-cutanés (2019)", "https://www.sf2h.net"), saisie=unique("+14 à 16 G", "22 à 24 G", "26 G", "20 à 22 G")))
+C(Carte("v71-229-08", "229-03", "prises-en-charge", "Fin de la perfusion", "unique", 4,
+    "Quand retire-t-on un cathéter veineux périphérique ?",
+    ["Signe local ou inutilité"],
+    ["Vérification quotidienne", "Rougeur, douleur"],
+    "Moment",
+    "Le changement systématique à quatre jours n’a pas montré d’intérêt.",
+    ("SF2H · Prévention des infections liées aux cathéters périphériques vasculaires et sous-cutanés (2019)", "https://www.sf2h.net"), saisie=unique("+Signe local ou inutilité", "Chaque matin", "Après deux heures", "Au dixième jour")))

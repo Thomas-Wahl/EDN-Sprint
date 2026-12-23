@@ -1721,3 +1721,10 @@ C(Carte("v71-340-22", "340-18", "sante-publique", "Rang du handicap", "unique", 
     "Maladie",
     "Environ 150 000 cas par an en France.",
     ("HAS · Parcours AVC", "https://www.has-sante.fr/upload/docs/application/pdf/2025-10/dir2/avc_-_guide_du_parcours_de_sante.pdf"), saisie=unique("+AVC", "Sclérose en plaques", "Accident de la route", "Polyarthrite")))
+C(Carte("v71-340-23", "340-18", "sante-publique", "Handicap de l’adulte", "unique", 2,
+    "Quelle maladie laisse le plus de handicaps acquis chez l’adulte ?",
+    ["Accident vasculaire cérébral"],
+    ["Première cause", "Rééducation précoce"],
+    "Maladie",
+    "C’est aussi une cause majeure de décès et de démence.",
+    ("HAS · Parcours AVC", "https://www.has-sante.fr/upload/docs/application/pdf/2025-10/dir2/avc_-_guide_du_parcours_de_sante.pdf"), saisie=unique("+Accident vasculaire cérébral", "Sclérose en plaques", "Parkinson", "Polyarthrite")))

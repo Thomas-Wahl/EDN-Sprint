@@ -1249,3 +1249,24 @@ C(Carte("v70-027-36", "027-45", "sante-publique", "Irradiation et grossesse", "u
     "Seuil",
     "Scanner abdominal : ≈ 10-25 mGy.",
     ("ASN-IRSN · Grossesse et rayonnements ionisants, CIPR 84", "https://www.irsn.fr"), saisie=unique("+< 0,01 mGy", "≈ 1 mGy", "≈ 100 mGy", "≈ 1 Gy")))
+C(Carte("v71-027-01", "027-08", "signes", "Oreille, œil et cœur", "unique", 5,
+    "Quels organes touche la rubéole congénitale ?",
+    ["Oreille, cœur, œil"],
+    ["Surdité, cardiopathie, cataracte", "Avant 18 SA"],
+    "Organes",
+    "Plus l’infection est précoce, plus l’atteinte est grave.",
+    ("Ministère de la santé · Calendrier des vaccinations et recommandations vaccinales 2025", "https://sante.gouv.fr"), saisie=unique("+Oreille, cœur, œil", "Rein, foie, rate", "Peau, os, poumon", "Muscle, dent, langue")))
+C(Carte("v71-027-02", "027-08", "medicaments", "Vaccin et test", "unique", 3,
+    "Quel délai de contraception après un vaccin contre la rubéole ?",
+    ["1 mois"],
+    ["Vaccin vivant", "Contraception"],
+    "Durée",
+    "Une vaccination faite par erreur ne justifie pas une IVG.",
+    ("Ministère de la santé · Calendrier des vaccinations et recommandations vaccinales 2025", "https://sante.gouv.fr"), saisie=unique("+1 mois", "1 jour", "1 an", "3 ans")))
+C(Carte("v71-027-03", "027-08", "medicaments", "Après la naissance", "unique", 3,
+    "Quand vaccine-t-on une femme enceinte non protégée contre la rubéole ?",
+    ["Après l’accouchement"],
+    ["Vaccin vivant interdit enceinte", "Allaitement possible"],
+    "Moment",
+    "En attendant, sérologie répétée jusqu’à 20 SA.",
+    ("Ministère de la santé · Calendrier des vaccinations et recommandations vaccinales 2025", "https://sante.gouv.fr"), saisie=unique("+Après l’accouchement", "Au premier trimestre", "À 28 SA", "Pendant le travail")))

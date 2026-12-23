@@ -1258,3 +1258,10 @@ C(Carte("v71-095-13", "095-14", "etiologies", "Dialyse et poignets", "unique", 8
     "Protéine",
     "Les membranes modernes et la greffe l’ont rendue rare.",
     ("HAS · Syndrome du canal carpien : prise en charge (2012)", "https://www.has-sante.fr"), saisie=unique("+Bêta-2-microglobuline", "Transthyrétine", "Chaîne légère", "Bêta-amyloïde")))
+C(Carte("v71-095-14", "095-11", "imagerie", "Nerf ralenti", "unique", 6,
+    "Quelle fibre l’électromyogramme trouve-t-il ralentie tôt dans le canal carpien ?",
+    ["Conduction sensitive"],
+    ["Au poignet", "Avant le thénar"],
+    "Conduction",
+    "Le retard moteur signe une forme plus avancée.",
+    ("HAS · Syndrome du canal carpien : prise en charge (2012)", "https://www.has-sante.fr"), saisie=unique("+Conduction sensitive", "Conduction motrice", "Réflexe H", "Onde F du pied")))

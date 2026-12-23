@@ -970,3 +970,17 @@ C(Carte("v71-219-12", "219-16", "medicaments", "Saignées d’entretien", "uniqu
     "Taux",
     "On contrôle l’hémoglobine avant chaque saignée : au moins 11 g/dL.",
     ("HAS · Prise en charge de l’hémochromatose liée au gène HFE, 2005", "https://www.has-sante.fr"), saisie=unique("+50 µg/L ou moins", "300 à 500 µg/L", "800 µg/L", "Zéro")))
+C(Carte("v71-219-13", "219-18", "biologie", "Premier signe du fer", "unique", 4,
+    "Quelles cellules montent en premier quand le fer agit ?",
+    ["Réticulocytes"],
+    ["Entre J5 et J10", "Avant l’hémoglobine"],
+    "Cellules",
+    "L’hémoglobine prend 1 à 2 g/dL en trois à quatre semaines.",
+    ("Collège français des enseignants d’hématologie · Référentiel, item 219", "https://www.sfh.hematologie.net"), saisie=unique("+Réticulocytes", "Plaquettes", "Lymphocytes", "Neutrophiles")))
+C(Carte("v71-219-14", "219-18", "medicaments", "Anémie et angor", "unique", 3,
+    "Que faire d’une hémoglobine à 6 g/dL avec douleur thoracique ?",
+    ["Transfusion"],
+    ["Coronarien : seuil plus haut", "Une unité à la fois"],
+    "Traitement",
+    "Le fer vient ensuite, pour reconstituer les réserves.",
+    ("Collège français des enseignants d’hématologie · Référentiel, item 219", "https://www.sfh.hematologie.net"), saisie=unique("+Transfusion", "Fer oral seul", "Vitamine B12", "Érythropoïétine")))

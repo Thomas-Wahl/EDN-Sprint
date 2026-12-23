@@ -786,3 +786,10 @@ C(Carte("v71-078-10", "078-18", "biologie", "Cœur et méthadone", "unique", 5,
     "Examen",
     "On le demande aussi avec tout autre médicament allongeant le QT.",
     ("HAS · Stratégies thérapeutiques pour les personnes dépendantes des opiacés : place des traitements de substitution (2004)", "https://www.has-sante.fr"), saisie=unique("+ECG", "Échographie cardiaque", "Troponine", "Holter tensionnel")))
+C(Carte("v71-078-11", "078-16", "imagerie", "Cœur et méthadone", "unique", 5,
+    "Quel examen fait-on avant et pendant un traitement par méthadone à forte dose ?",
+    ["ECG"],
+    ["Intervalle QT", "Torsades de pointes"],
+    "Examen",
+    "La buprénorphine allonge peu cet intervalle.",
+    ("HAS · Stratégies thérapeutiques pour les personnes dépendantes des opiacés : place des traitements de substitution (2004)", "https://www.has-sante.fr"), saisie=unique("+ECG", "EEG", "Spirométrie", "Échographie du foie")))

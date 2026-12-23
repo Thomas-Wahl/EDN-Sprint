@@ -467,3 +467,38 @@ C(Carte("v71-034-03", "034-05", "medicaments", "Vaisseaux de l’utérus", "uniq
     "Traitement",
     "Un curetage sur cette malformation déclencherait une hémorragie massive.",
     ("CNGOF · RPC Hémorragies du post-partum (2014) et Prévention de la maladie thromboembolique veineuse en post-partum (2015)", "https://cngof.fr"), saisie=unique("+Embolisation", "Curetage", "Méthotrexate", "Ocytocine seule")))
+C(Carte("v71-034-04", "034-06", "signes", "Pouls grimpant", "unique", 5,
+    "Quel signe est un pouls qui accélère sans fièvre après l’accouchement ?",
+    ["Signe de Mahler"],
+    ["Phlébite débutante", "Post-partum"],
+    "Signe",
+    "Il oriente vers une thrombose, même sans douleur du mollet.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique, item 34 Suites de couches pathologiques", "https://cngof.fr"), saisie=unique("+Signe de Mahler", "Signe de Noble", "Signe de Hegar", "Signe de Chadwick")))
+C(Carte("v71-034-05", "034-06", "etiologies", "Césarienne et veine", "unique", 3,
+    "Quel mode d’accouchement expose le plus à la phlébite ?",
+    ["Césarienne en urgence"],
+    ["HBPM ensuite", "Lever précoce"],
+    "Mode",
+    "Obésité, hémorragie et infection s’ajoutent au risque.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique, item 34 Suites de couches pathologiques", "https://cngof.fr"), saisie=unique("+Césarienne en urgence", "Voie basse", "Forceps", "Voie basse sous péridurale")))
+C(Carte("v71-034-06", "034-06", "seuils", "HBPM après naissance", "unique", 5,
+    "Quelle durée d’énoxaparine préventive après l’accouchement en cas d’antécédent d’embolie ?",
+    ["6 semaines"],
+    ["Antécédent de phlébite", "Compatible avec l’allaitement"],
+    "Durée",
+    "Risque modéré : au moins sept jours.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique, item 34 Suites de couches pathologiques", "https://cngof.fr"), saisie=unique("+6 semaines", "2 jours", "5 jours", "1 an")))
+C(Carte("v71-034-07", "034-06", "signes", "Côté de la phlébite", "unique", 4,
+    "Quelle jambe fait le plus de phlébites pendant la grossesse ?",
+    ["Gauche"],
+    ["Veine iliaque comprimée", "Souvent haut située"],
+    "Côté",
+    "L’artère iliaque droite croise et écrase cette veine.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique, item 34 Suites de couches pathologiques", "https://cngof.fr"), saisie=unique("+Gauche", "Droite", "Les deux à égalité", "Celle du placenta")))
+C(Carte("v71-034-08", "034-06", "complications", "Fièvre sans foyer", "unique", 7,
+    "Fièvre du post-partum qui résiste aux antibiotiques : que chercher ?",
+    ["Thrombophlébite pelvienne"],
+    ["Veine ovarique droite", "Scanner injecté"],
+    "Cause",
+    "Héparine et antibiotiques associés.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique, item 34 Suites de couches pathologiques", "https://cngof.fr"), saisie=unique("+Thrombophlébite pelvienne", "Endométriose", "Kyste ovarien", "Mastose")))

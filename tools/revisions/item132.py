@@ -1107,3 +1107,17 @@ C(Carte("v71-132-05", "132-06", "maladies", "Désinhibition précoce", "unique",
     "Démence",
     "Une cause génétique est fréquente : C9orf72, tau, progranuline.",
     ("Consensus DLB 2017 · McKeith", "https://doi.org/10.1212/WNL.0000000000004058"), saisie=unique("+Fronto-temporale", "Alzheimer", "Vasculaire", "À corps de Lewy")))
+C(Carte("v71-132-06", "132-14", "maladies", "Motoneurone et front", "unique", 6,
+    "Quelle maladie neuromusculaire s’associe à la démence frontotemporale ?",
+    ["Sclérose latérale amyotrophique"],
+    ["Fasciculations", "Gène C9orf72"],
+    "Maladie",
+    "Environ un patient sur dix à quinze développe les deux.",
+    ("HAS · Maladie d’Alzheimer et maladies apparentées : diagnostic et prise en charge (2011)", "https://www.has-sante.fr"), saisie=unique("+Sclérose latérale amyotrophique", "Myasthénie", "Dystrophie de Duchenne", "Polyradiculonévrite")))
+C(Carte("v71-132-07", "132-14", "signes", "Fonctions de chef", "unique", 4,
+    "Quelles fonctions souffrent d’abord dans la dégénérescence frontotemporale ?",
+    ["Fonctions exécutives"],
+    ["BREF", "Orientation longtemps gardée"],
+    "Fonctions",
+    "Comportement et planification changent avant la mémoire.",
+    ("HAS · Maladie d’Alzheimer et maladies apparentées : diagnostic et prise en charge (2011)", "https://www.has-sante.fr"), saisie=unique("+Fonctions exécutives", "Fonctions visuospatiales", "Mémoire épisodique", "Praxies")))

@@ -1133,3 +1133,17 @@ C(Carte("v71-149-01", "149-10", "signes", "Mouvements après l’angine", "uniqu
     "Complication",
     "Elle fait partie des critères majeurs de Jones.",
     ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Chorée de Sydenham", "Épilepsie", "Méningite", "Polyradiculonévrite")))
+C(Carte("v71-149-02", "149-21", "maladies", "Amygdale creuse et sang", "unique", 5,
+    "Quelle hémopathie se révèle par une angine ulcéro-nécrotique ?",
+    ["Leucémie aiguë"],
+    ["NFS en urgence", "Pâleur, purpura"],
+    "Hémopathie",
+    "L’agranulocytose donne la même gorge.",
+    ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Leucémie aiguë", "Hémophilie", "Myélome", "Polyglobulie")))
+C(Carte("v71-149-03", "149-21", "maladies", "Un seul côté creusé", "unique", 5,
+    "Quel mal de gorge ulcère une seule amygdale avec une haleine fétide ?",
+    ["Angine de Vincent"],
+    ["Fusospirilles", "Mauvais état dentaire"],
+    "Diagnostic",
+    "Palper l’amygdale : un cancer ou un chancre lui ressemblent.",
+    ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Angine de Vincent", "Herpangine", "Scarlatine", "Mononucléose")))

@@ -376,3 +376,17 @@ C(Carte("v70-305-14", "305-06", "signes", "Cancer de l’œsophage", "unique", 7
     "Nutrition",
     "Trouble moteur : les deux d’emblée.",
     ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 305 Tumeurs de l’œsophage", "https://www.snfge.org"), saisie=unique("+Solides", "Liquides", "Boissons gazeuses", "Aliments froids")))
+C(Carte("v71-305-01", "305-02", "etiologies", "Verre et cigarette", "unique", 3,
+    "Quel type histologique domine au tiers moyen de l’œsophage ?",
+    ["Carcinome épidermoïde"],
+    ["Deux tiers supérieurs", "Bilan ORL"],
+    "Cancer",
+    "La panendoscopie cherche un second cancer des voies aériennes supérieures.",
+    ("TNCD · Thésaurus national de cancérologie digestive, cancer de l’œsophage", "https://www.snfge.org/tncd"), saisie=unique("+Carcinome épidermoïde", "Adénocarcinome", "Léiomyome", "Lymphome")))
+C(Carte("v71-305-02", "305-02", "etiologies", "Ventre et reflux", "unique", 4,
+    "Quel état corporel favorise l’adénocarcinome de l’œsophage ?",
+    ["Obésité abdominale"],
+    ["Reflux", "Homme de plus de 50 ans"],
+    "État",
+    "Maigreur, alcool et tabac vont plutôt avec le carcinome épidermoïde.",
+    ("TNCD · Thésaurus national de cancérologie digestive, cancer de l’œsophage", "https://www.snfge.org/tncd"), saisie=unique("+Obésité abdominale", "Maigreur", "Grande taille", "Musculature forte")))

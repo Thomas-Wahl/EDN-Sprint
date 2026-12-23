@@ -1619,3 +1619,24 @@ C(Carte("v71-278-12", "278-01", "signes", "Bébé jaune au troisième jour", "un
     "Ictère",
     "Il touche plus de la moitié des enfants nés à terme.",
     ("HAS · Ictère du nouveau-né, sortie de maternité", "https://www.has-sante.fr"), saisie=unique("+Ictère physiologique", "Ictère hémolytique", "Ictère nucléaire", "Ictère cholestatique")))
+C(Carte("v71-278-13", "278-14", "biologie", "Facteur V bas", "unique", 4,
+    "Sous quel taux de facteur V appelle-t-on un centre de greffe ?",
+    ["Moins de 50 %"],
+    ["TP bas aussi", "Avec confusion : forme fulminante"],
+    "Seuil",
+    "On appelle un centre de greffe hépatique sans attendre.",
+    ("SNFGE · Référentiel de l’item ictère", "https://www.snfge.org/sites/www.snfge.org/files/SNFGE/Formation/dsn_cdu-hge_2022-decembre.pdf"), saisie=unique("+Moins de 50 %", "Moins de 90 %", "Moins de 5 %", "Plus de 120 %")))
+C(Carte("v71-278-14", "278-14", "prises-en-charge", "Bile infectée et choc", "unique", 4,
+    "Quand draine-t-on une angiocholite avec hypotension ?",
+    ["En urgence"],
+    ["Antibiotiques aussitôt", "CPRE"],
+    "Moment",
+    "Sans choc, le drainage se fait dans les 24 à 48 heures.",
+    ("SNFGE · Référentiel de l’item ictère", "https://www.snfge.org/sites/www.snfge.org/files/SNFGE/Formation/dsn_cdu-hge_2022-decembre.pdf"), saisie=unique("+En urgence", "Après trois jours", "À froid", "Après guérison")))
+C(Carte("v71-278-15", "278-14", "maladies", "Foie de fin de grossesse", "unique", 7,
+    "Quelle hépatopathie du troisième trimestre donne une hypoglycémie ?",
+    ["Stéatose hépatique aiguë gravidique"],
+    ["Accoucher sans attendre", "Insuffisance hépatique"],
+    "Maladie",
+    "L’enfant peut porter un déficit de la bêta-oxydation.",
+    ("SNFGE · Référentiel de l’item ictère", "https://www.snfge.org/sites/www.snfge.org/files/SNFGE/Formation/dsn_cdu-hge_2022-decembre.pdf"), saisie=unique("+Stéatose hépatique aiguë gravidique", "Cholestase gravidique", "Hépatite B chronique", "Maladie de Gilbert")))

@@ -1032,3 +1032,24 @@ C(Carte("v71-135-02", "135-01", "sante-publique", "Comité de la douleur", "uniq
     "Comité",
     "Le CLIN s’occupe des infections, le CLAN de la nutrition.",
     ("Code de la santé publique, art. L1110-5 · Légifrance", "https://www.legifrance.gouv.fr"), saisie=unique("+CLUD", "CLIN", "CLAN", "CME")))
+C(Carte("v71-135-03", "135-02", "scores", "Dix comportements", "unique", 5,
+    "Quelle échelle de douleur observe dix items chez le sujet âgé dément ?",
+    ["Doloplus"],
+    ["Douleur chronique", "Positif dès 5 sur 30"],
+    "Échelle",
+    "Algoplus sert plutôt pour la douleur aiguë.",
+    ("Collège des enseignants de la douleur (CNEUD) · Référentiel", "https://www.sfetd-douleur.org"), saisie=unique("+Doloplus", "DN4", "EVENDOL", "QDSA")))
+C(Carte("v71-135-04", "135-02", "scores", "Mots plutôt que chiffres", "unique", 2,
+    "Que choisit le patient sur une échelle verbale simple ?",
+    ["Un mot"],
+    ["Absente, faible, modérée, intense", "Sujet âgé"],
+    "Réponse",
+    "Elle dépanne quand l’échelle numérique est mal comprise.",
+    ("Collège des enseignants de la douleur (CNEUD) · Référentiel", "https://www.sfetd-douleur.org"), saisie=unique("+Un mot", "Un chiffre", "Un visage", "Une couleur")))
+C(Carte("v71-135-05", "135-02", "seuils", "Baisse qui compte", "unique", 5,
+    "Quelle baisse d’intensité fait juger un antalgique utile ?",
+    ["30 %"],
+    ["De 7 à 5 environ", "Sommeil, activité"],
+    "Baisse",
+    "Une baisse de moitié est un bon résultat dans la douleur chronique.",
+    ("Collège des enseignants de la douleur (CNEUD) · Référentiel", "https://www.sfetd-douleur.org"), saisie=unique("+30 %", "3 %", "8 %", "95 %")))

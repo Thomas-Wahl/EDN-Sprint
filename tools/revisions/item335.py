@@ -1906,3 +1906,17 @@ C(Carte("v71-335-19", "335-08", "imagerie", "Chute sur le menton", "unique", 4,
     "Partie",
     "Une plaie du menton fait palper les deux articulations de la mâchoire.",
     ("Collège de chirurgie maxillo-faciale et stomatologie · Référentiel", "https://www.sfscmfco.fr"), saisie=unique("+Condyle", "Dent de sagesse", "Canal dentaire", "Palais")))
+C(Carte("v71-335-20", "335-03", "prises-en-charge", "Bouche pleine de sang", "unique", 3,
+    "Quel danger tue en premier dans un fracas du visage ?",
+    ["Asphyxie"],
+    ["Langue qui recule", "Voies aériennes d’abord"],
+    "Danger",
+    "Aspirer, avancer la mandibule, intuber si besoin.",
+    ("R2C · Item 335, traumatisme maxillo-facial et oculaire", "https://www.s-ecn.com/sites/default/files/ITEM-R2C%20335%20-%20TRAUMATISME%20MAXILLO-FACIAL%20ET%20OCULAIRE%20-V2.pdf"), saisie=unique("+Asphyxie", "Infection", "Cécité", "Malocclusion")))
+C(Carte("v71-335-21", "335-03", "imagerie", "Os de l’oreille", "unique", 6,
+    "Quel examen montre une fracture du rocher ?",
+    ["Scanner en coupes fines"],
+    ["Otorragie, paralysie faciale", "Fenêtre osseuse"],
+    "Examen",
+    "L’audiogramme et la fonction faciale se notent le même jour.",
+    ("R2C · Item 335, traumatisme maxillo-facial et oculaire", "https://www.s-ecn.com/sites/default/files/ITEM-R2C%20335%20-%20TRAUMATISME%20MAXILLO-FACIAL%20ET%20OCULAIRE%20-V2.pdf"), saisie=unique("+Scanner en coupes fines", "Panoramique dentaire", "IRM", "Radiographie de profil")))

@@ -1014,3 +1014,17 @@ C(Carte("v71-050-08", "050-10", "etiologies", "Terrain de cryptorchidie", "uniqu
     "Nouveau-nés",
     "La descente continue souvent jusqu’à six mois d’âge corrigé.",
     ("Société française de chirurgie pédiatrique · Collège", "https://www.chirpediatric.fr"), saisie=unique("+Prématurés", "Macrosomes", "Jumelles", "Nés après terme")))
+C(Carte("v71-050-09", "050-10", "etiologies", "Bourses vides", "unique", 3,
+    "Quelle circonstance de naissance multiplie la cryptorchidie ?",
+    ["Prématuré"],
+    ["Descente au troisième trimestre", "Un tiers environ"],
+    "Terrain",
+    "La plupart descendent seuls avant six mois.",
+    ("Société française de chirurgie pédiatrique · Collège", "https://www.chirpediatric.fr"), saisie=unique("+Prématuré", "Né par césarienne", "Post-terme", "Gros bébé")))
+C(Carte("v71-050-10", "050-13", "medicaments", "Gland rouge", "unique", 3,
+    "Quel traitement local d’une balanite à Candida ?",
+    ["Antifongique"],
+    ["Crème", "Glycémie à vérifier"],
+    "Traitement",
+    "Le partenaire est traité s’il a des symptômes.",
+    ("Collège français des urologues · Référentiel d’urologie, item 50", "https://www.urofrance.org"), saisie=unique("+Antifongique", "Antiviral", "Antiparasitaire", "Dermocorticoïde fort")))

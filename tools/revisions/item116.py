@@ -547,3 +547,10 @@ C(Carte("v71-116-03", "116-02", "mecanismes", "Cytokine du grattage", "unique", 
     "Interleukine",
     "Son récepteur est porté par les fibres nerveuses de la peau.",
     ("CEDEF · Dermatologie, référentiel du Collège des enseignants en dermatologie de France, item 116 Prurit", "https://www.sfdermato.org"), saisie=unique("+IL-31", "IL-1", "IL-6", "IL-23")))
+C(Carte("v71-116-04", "116-09", "etiologies", "Gratter sans boutons", "unique", 5,
+    "Quelle maladie endocrinienne fait gratter sans lésion de peau ?",
+    ["Hyperthyroïdie"],
+    ["TSH", "Peau chaude"],
+    "Maladie",
+    "NFS, ferritine, créatinine et bilan hépatique complètent le tri.",
+    ("CEDEF · Dermatologie, référentiel du Collège des enseignants en dermatologie de France, item 116 Prurit", "https://www.sfdermato.org"), saisie=unique("+Hyperthyroïdie", "Acromégalie", "Maladie d’Addison", "Hyperprolactinémie")))

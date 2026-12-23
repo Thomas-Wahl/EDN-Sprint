@@ -447,3 +447,10 @@ C(Carte("v70-120-07", "120-01", "complications", "Immobilisation", "unique", 7,
     "Complication",
     "Trochanters en décubitus latéral.",
     ("Collège national des enseignants de gériatrie (CNEG) · Référentiel, item 120 Complications de l’immobilité et du décubitus", "https://www.sfgg.org"), saisie=unique("+Talons et sacrum", "Front et nez", "Nombril", "Genoux en avant")))
+C(Carte("v71-120-01", "120-03", "complications", "Immobilité et veines", "unique", 3,
+    "Quelle complication du lit prévient l’héparine à dose faible ?",
+    ["Maladie thromboembolique veineuse"],
+    ["HBPM", "Lever précoce"],
+    "Complication",
+    "Bas de compression et mobilisation des chevilles s’y ajoutent.",
+    ("Collège national des enseignants de gériatrie (CNEG) · Référentiel, item 120 Complications de l’immobilité et du décubitus", "https://www.sfgg.org"), saisie=unique("+Maladie thromboembolique veineuse", "Escarre", "Constipation", "Fonte musculaire")))

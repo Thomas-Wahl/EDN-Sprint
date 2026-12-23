@@ -1392,3 +1392,10 @@ C(Carte("v71-004-09", "004-22", "sante-publique", "Trois barrières", "unique", 
     "Barrière",
     "La prévention évite l’erreur, la récupération la rattrape, l’atténuation limite ses conséquences.",
     ("HAS · Qualité et sécurité des soins", "https://www.has-sante.fr"), saisie=unique("+Barrière de récupération", "Barrière de prévention", "Barrière d’atténuation", "Barrière administrative")))
+C(Carte("v71-004-10", "004-11", "prises-en-charge", "Laver avant de désinfecter", "unique", 3,
+    "Quelle étape enlève la terre d’une plaie avant l’antiseptique ?",
+    ["Détersion"],
+    ["Savon doux, rinçage", "Matières organiques"],
+    "Étape",
+    "Les souillures inactivent l’antiseptique.",
+    ("SF2H 2017 · Actualisation des précautions standard", "https://www.sf2h.net"), saisie=unique("+Détersion", "Suture", "Séchage", "Cautérisation")))

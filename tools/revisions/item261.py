@@ -695,3 +695,24 @@ C(Carte("v71-261-03", "261-03", "sante-publique", "Où est l’IgA", "unique", 7
     "Région",
     "Elle est rare en Afrique.",
     ("Collège universitaire des enseignants de néphrologie (CUEN) · Néphrologie, item 261 Néphropathies glomérulaires", "https://cuen.fr"), saisie=unique("+Asie de l’Est", "Afrique centrale", "Amérique du Sud", "Europe du Nord")))
+C(Carte("v71-261-04", "261-14", "biologie", "Bilan de la GNRP", "unique", 5,
+    "Quels anticorps dose-t-on en urgence devant une GNRP ?",
+    ["ANCA et anti-MBG"],
+    ["Complément aussi", "Résultat le jour même"],
+    "Anticorps",
+    "Anticorps antinucléaires et complément complètent le bilan.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Néphrologie, item 261 Néphropathies glomérulaires", "https://cuen.fr"), saisie=unique("+ANCA et anti-MBG", "Anti-TPO et TRAK", "Anti-CCP et facteur rhumatoïde", "Anti-HBs et anti-HBc")))
+C(Carte("v71-261-05", "261-14", "imagerie", "Croissant du glomérule", "unique", 5,
+    "Quelle lésion glomérulaire définit une GNRP ?",
+    ["Croissants extracapillaires"],
+    ["Plus de la moitié des glomérules", "Biopsie"],
+    "Lésion",
+    "Cellulaires, ils peuvent guérir ; fibreux, ils sont définitifs.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Néphrologie, item 261 Néphropathies glomérulaires", "https://cuen.fr"), saisie=unique("+Croissants extracapillaires", "Dépôts amyloïdes", "Nodules diabétiques", "Fibrose de l’interstitium")))
+C(Carte("v71-261-06", "261-14", "medicaments", "Laver le plasma", "unique", 6,
+    "Quel traitement retire les anti-MBG du sang ?",
+    ["Échanges plasmatiques"],
+    ["Goodpasture", "Corticoïdes et cyclophosphamide"],
+    "Traitement",
+    "On les poursuit jusqu’à disparition des anticorps.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Néphrologie, item 261 Néphropathies glomérulaires", "https://cuen.fr"), saisie=unique("+Échanges plasmatiques", "Perfusion d’albumine", "Colchicine", "Héparine")))

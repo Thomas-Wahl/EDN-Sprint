@@ -589,3 +589,17 @@ C(Carte("v71-007-02", "007-04", "sante-publique", "Preuve de l’information", "
     "Personne",
     "Un formulaire signé aide mais ne suffit pas à lui seul.",
     ("Code de la santé publique · Loi du 4 mars 2002 relative aux droits des malades ; articles L.1110-1 à L.1111-11", "https://www.legifrance.gouv.fr"), saisie=unique("+Médecin", "Patient", "Avocat", "Infirmière")))
+C(Carte("v71-007-03", "007-09", "sante-publique", "Refus répété", "unique", 4,
+    "Quelle étape exige la loi quand la vie est en jeu et le soin refusé ?",
+    ["Réitérer son refus"],
+    ["Délai raisonnable", "Tracé au dossier"],
+    "Demande",
+    "Il peut faire appel à un autre médecin de son choix.",
+    ("Code de la santé publique · Loi du 4 mars 2002 relative aux droits des malades ; articles L.1110-1 à L.1111-11", "https://www.legifrance.gouv.fr"), saisie=unique("+Réitérer son refus", "Signer une décharge seulement", "Quitter l’hôpital", "Payer les soins")))
+C(Carte("v71-007-04", "007-09", "prises-en-charge", "Soulager quand même", "unique", 3,
+    "Quels soins continue-t-on malgré un refus de traitement ?",
+    ["Soulagement et suivi"],
+    ["Non-abandon", "Soins palliatifs"],
+    "Devoir",
+    "Il peut changer d’avis à tout moment.",
+    ("Code de la santé publique · Loi du 4 mars 2002 relative aux droits des malades ; articles L.1110-1 à L.1111-11", "https://www.legifrance.gouv.fr"), saisie=unique("+Soulagement et suivi", "Rien de plus", "Un transfert obligatoire", "Une expertise")))
