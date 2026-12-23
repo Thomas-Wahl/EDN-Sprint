@@ -2953,6 +2953,7 @@ x Le poumon devient noir à cet endroit ⇄ La zone devient blanche
 = BPCO stable, PaO2 à 57 mmHg : quel élément associé justifie l’OLD ? ⇒ Hypertension pulmonaire ; Hématocrite supérieur à 55 % ; Œdèmes d’insuffisance cardiaque droite ; Désaturations nocturnes non apnéiques
 ~ BPCO, PaO2 entre 55 et 60 mmHg : quand donner l’oxygène au long cours ?
 ~ Oxygène à domicile avec une PaO2 de 57 : à quelles conditions ?
+~ Oxygénothérapie au long cours malgré une PaO2 à 58 mmHg : quels motifs ?
 
 @ edn-208-polyglobulie
 = Quelles conséquences l’hypoxémie chronique entraîne-t-elle ? ⇒ Polyglobulie ; Hypertension pulmonaire ; Rétention hydrosodée ; Décompensations aiguës
@@ -4052,6 +4053,7 @@ x Quatre heures par jour suffisent ⇄ Il faut au moins 15 heures par jour
 = Quels éléments évoquent une pneumopathie d’hypersensibilité ? ⇒ Exposition aux oiseaux ou au foin moisi ; Symptômes quelques heures après l’exposition ; Lymphocytose au lavage broncho-alvéolaire ; Précipitines sériques
 ~ Éleveur de pigeons essoufflé : quels éléments pour une PHS ?
 ~ Poumon du fermier : quels arguments ?
+~ Toux et fièvre à chaque visite du pigeonnier : quels éléments vont dans ce sens ?
 
 @ edn-210-silice
 = Quels éléments permettent le diagnostic d’une pneumoconiose ? ⇒ Exposition professionnelle prolongée ; Latence de plusieurs années ; Plaques pleurales associées à l’asbestose ; Adénopathies calcifiées en coquille d’œuf dans la silicose
@@ -4109,6 +4111,7 @@ x Quatre heures par jour suffisent ⇄ Il faut au moins 15 heures par jour
 = Pneumopathie d’hypersensibilité : arguments diagnostiques ? ⇒ Lymphocytose au lavage alvéolaire ; Précipitines sériques ; Symptômes rythmés par l’exposition
 ~ PHS : quels arguments ?
 ~ Alvéolite allergique : comment l’établir ?
+~ Agriculteur dyspnéique, verre dépoli au scanner : qu’est-ce qui étaye l’hypersensibilité ?
 
 @ r61-pid-e-ph1
 = Pneumopathie d’hypersensibilité : mécanisme ? ⇒ Réaction immunologique à un antigène inhalé
@@ -6185,6 +6188,7 @@ x Le PTI de l’enfant devient souvent chronique ⇄ Le PTI de l’enfant guéri
 = Range chaque aspect : purpura thrombopénique ou vasculaire ? ⇒ Thrombopénique : plan, muqueux ; vasculaire : infiltré, nécrotique
 ~ Purpura : plaquettes basses ou vaisseaux malades ?
 ~ Trie les traits d’un purpura selon son mécanisme.
+~ Taches planes ou infiltrées des jambes : plaquettes ou paroi vasculaire ?
 
 @ r61-thr-pti
 = Enfant, purpura 2 semaines après une virose, thrombopénie isolée, examen normal : diagnostic ? ⇒ Purpura thrombopénique immunologique
@@ -8332,6 +8336,7 @@ x Le TP est allongé ⇄ Le TP est normal
 = Asthme et éosinophilie : quelles pathologies évoquer ? ⇒ Granulomatose éosinophilique avec polyangéite ; Aspergillose bronchopulmonaire allergique ; Pneumopathie chronique à éosinophiles
 ~ Asthmatique à éosinophiles très hauts : à quoi penser ?
 ~ Quelles maladies associent asthme et éosinophiles élevés ?
+~ Asthme sévère tardif, éosinophiles à 3 G/L : quelles maladies chercher ?
 
 @ r61-eos-clonale
 = Arguments pour une éosinophilie clonale ? ⇒ Splénomégalie ; Myélémie ; Vitamine B12 élevée
@@ -8419,6 +8424,7 @@ x Le TP est allongé ⇄ Le TP est normal
 = Retentissements viscéraux d’une éosinophilie chronique ? ⇒ Fibrose endomyocardique ; Thromboses ; Neuropathie périphérique
 ~ Trop d’éosinophiles pendant des mois : quels organes souffrent ?
 ~ Que provoquent les éosinophiles en excès prolongé ?
+~ Éosinophiles à 5 G/L depuis un an : quelles atteintes d’organes craindre ?
 
 @ r61-eos-w-caus
 = Cause la plus fréquente d’éosinophilie modérée dans les pays industrialisés ? ⇒ Atopie
@@ -8656,6 +8662,7 @@ x Le TP est allongé ⇄ Le TP est normal
 ~ Ferritine ininterprétable à cause d’une CRP à {90-150} : que calculer ?
 ~ Petits globules et inflammation : quel marqueur du fer demander ?
 - LDH / Taux de prothrombine
+~ Anémie d’un malade inflammatoire, ferritine normale : quel autre dosage tranche ?
 
 @ r61-fer-g-bil1
 = Anémie microcytaire, CRP élevée, ferritine à 80 µg/L : examen complémentaire ? ⇒ Coefficient de saturation de la transferrine
@@ -9833,6 +9840,7 @@ x Deux facteurs modérés ne comptent pas ⇄ Deux facteurs modérés pèsent lo
 ~ Prévention au cabinet : qu’est-ce qui marche ?
 ~ Soins primaires et prévention : tri du vrai et du faux.
 + Des objectifs fixés avec le patient aident ⇄ Des objectifs imposés d’emblée aident
+~ Tabac, tension et observance au cabinet du généraliste : vrai ou faux ?
 
 @ r61-fdr-soins-prim
 = Éléments d’une prévention cardiovasculaire efficace en soins primaires ? ⇒ Décision partagée ; Entretien motivationnel ; Travail en équipe pluriprofessionnelle
@@ -10371,6 +10379,7 @@ x Le poids est la donnée principale ⇄ Âge, sexe, tabac, pression et cholest�
 = Anomalie lipidique et mesure diététique : appariez. ⇒ Appariement
 ~ Relie chaque anomalie des graisses à son conseil alimentaire.
 ~ Triglycérides ou LDL : que changer dans l’assiette ?
+~ Viandes grasses, sodas, huiles : que changer selon l’anomalie lipidique ?
 
 @ r61-dysl-p-hd2
 = Hypertriglycéridémie : vrai ou faux ? ⇒ Vrai/Faux
@@ -10806,11 +10815,13 @@ x Une chute est sans rapport avec le traitement ⇄ Une chute fait revoir le tra
 = Éléments orientant vers une HTA secondaire ? ⇒ HTA avant 30 ans ; Hypokaliémie ; HTA résistante ; Aggravation rapide
 ~ HTA : qu’est-ce qui fait chercher une cause ?
 ~ Quelle HTA n’est peut-être pas essentielle ?
+~ 26 ans, 170/105 mmHg : quels indices poussent vers un bilan étiologique ?
 
 @ r61-hta-o-sui1
 = HTA équilibrée : suivi au long cours ? ⇒ Automesure tensionnelle ; Créatinine et kaliémie annuelles ; ECG régulier ; Tolérance du traitement
 ~ Tension bien contrôlée : que surveiller les années suivantes ?
 ~ Suivre un hypertendu stable : quels contrôles ?
+~ Hypertendu à 128/78 sous bithérapie : que prévoir chaque année ?
 
 @ r61-hta-ov4-brass1
 = Obésité, PA mesurée avec un brassard standard trop petit : effet ? ⇒ Surestimation de la pression
@@ -11986,6 +11997,7 @@ x Une radio du ventre suffit ⇄ L’échographie mesure le diamètre
 = Range chaque facteur : transitoire ou persistant ? ⇒ Transitoire : chirurgie, immobilisation ; persistant : cancer, thrombophilie
 ~ Phlébite : facteur passager ou durable ?
 ~ Trie les facteurs de risque de thrombose.
+~ Cancer, plâtre, prothèse de hanche : quel type de facteur thrombotique ?
 
 @ r61-mtev-g3-thr1
 = EP avec choc : traitement de reperfusion ? ⇒ Thrombolyse systémique
@@ -12102,6 +12114,7 @@ x Il irradie la patiente enceinte ⇄ Il n’irradie pas
 ~ Chercher une anomalie de la coagulation : chez quel patient ?
 ~ Quelle phlébite fait discuter une thrombophilie ?
 - Embolie après un vol et un plâtre / Varices simples
+~ Protéine C, S et antithrombine : chez quel malade les demander ?
 
 @ r61-mtev-p-fdr2
 = MTEV non provoquée : recherche de cancer recommandée ? ⇒ Examen clinique ; Biologie simple ; Dépistages selon l’âge
@@ -13895,6 +13908,7 @@ x Une radiographie normale élimine un infarctus ⇄ Une radiographie normale n�
 = BAV : causes réversibles à éliminer ? ⇒ Hyperkaliémie ; Infarctus inférieur ; Inhibiteurs calciques
 ~ BAV : quelles causes peut-on corriger ?
 ~ Avant de poser un pacemaker : quelles causes chercher ?
+~ Bradycardie à 35 bpm aux urgences : quelles origines curables ?
 
 @ r61-ekg-a3-esv1
 = Extrasystoles ventriculaires nombreuses : que rechercher ? ⇒ Dyskaliémie ; Cardiopathie sous-jacente ; Hyperthyroïdie
@@ -14046,6 +14060,7 @@ x Une radiographie normale élimine un infarctus ⇄ Une radiographie normale n�
 = BAV : causes réversibles à éliminer ? ⇒ Hyperkaliémie ; Maladie de Lyme ; Bêtabloquant
 ~ Bloc cardiaque : quelles causes guérissables ?
 ~ BAV découvert : que corriger d’abord ?
+~ Pause ventriculaire chez un randonneur traité pour HTA : quelles causes réversibles ?
 
 @ r61-ekg-h3-bb1
 = Associer chaque trouble de conduction intraventriculaire à son aspect ⇒ Appariement
@@ -15516,6 +15531,7 @@ x Une FA silencieuse n’expose pas à l’AVC ⇄ Une FA silencieuse expose à 
 ~ Rétrécissement aortique et cœur faible, gradient bas : comment trancher ?
 ~ RA serré ou pseudo-serré quand la FEVG est basse : quel examen ?
 - IRM de stress à l’adénosine / Radiographie du thorax
+~ Aire aortique à 0,8 cm², FEVG à 30 %, gradient à 25 mmHg : que demander ?
 
 @ r61-valv-c3-ira1
 = RA serré sans symptôme : situations imposant le remplacement valvulaire ? ⇒ FEVG < 50 % ; Vmax ≥ 5 m/s ; Épreuve d’effort anormale
@@ -15526,6 +15542,7 @@ x Une FA silencieuse n’expose pas à l’AVC ⇄ Une FA silencieuse expose à 
 = Mécanisme d’insuffisance mitrale et aspect échographique : appariez. ⇒ Appariement
 ~ Fuite mitrale : quel aspect pour quel mécanisme ?
 ~ Relie l’image du feuillet à la cause de la fuite.
+~ Cordage, ischémie ou rhumatisme : quelle image pour chaque fuite mitrale ?
 
 @ r61-valv-complications
 = Associe chaque complication à la valvulopathie qui l’expose le plus. ⇒ RA : mort subite ; IM : fibrillation atriale ; toutes : insuffisance cardiaque et endocardite
@@ -15881,6 +15898,7 @@ x Un médicament rouvre la valve ⇄ Aucun médicament ne rouvre la valve
 = Insuffisance cardiaque : causes principales ? ⇒ Cardiopathie ischémique ; HTA ; Valvulopathie
 ~ Pourquoi le cœur devient-il insuffisant ?
 ~ Insuffisance cardiaque : quelles maladies y mènent ?
+~ FEVG à 30 % découverte ce jour : quelles étiologies courantes évoquer ?
 
 @ r61-ic-choc
 = Hypotension, signes d’hypoperfusion et pressions de remplissage élevées : diagnostic ? ⇒ Choc cardiogénique
@@ -18712,6 +18730,7 @@ x Le pouce est touché en premier ⇄ Le pouce est souvent épargné
 = Classe les réponses à une glycémie qui baisse. ⇒ Baisse insuline, glucagon et adrénaline, symptômes, troubles cognitifs
 ~ La glycémie baisse : que fait le corps, dans l’ordre ?
 ~ Range les défenses contre l’hypoglycémie.
+~ De 0,80 à 0,50 g/L : quelles réactions se succèdent ?
 
 @ r61-hypog-coma-diff
 = Associe chaque coma du diabétique à son signe distinctif. ⇒ Hypoglycémique : sueurs, agitation ; acidocétose : Kussmaul ; hyperosmolaire : déshydratation
@@ -19322,6 +19341,7 @@ x Un goitre est le plus souvent douloureux ⇄ Un goitre est le plus souvent ind
 = Nodule thyroïdien : ancienne pratique ou recommandation actuelle ? ⇒ Actuel : pas de lévothyroxine frénatrice, scintigraphie si TSH basse
 ~ Nodule thyroïdien : hier ou aujourd’hui ? Trie.
 ~ Quelle pratique est dépassée face à un nodule ?
+~ Thyroïde et nodule : quelles habitudes ont été abandonnées ?
 
 @ r61-nod-b3-age1
 = Nodule thyroïdien : éléments de l’interrogatoire augmentant le risque de malignité ? ⇒ Âge inférieur à 20 ans ; Irradiation cervicale dans l’enfance ; Sexe masculin
@@ -19363,6 +19383,7 @@ x Un goitre est le plus souvent douloureux ⇄ Un goitre est le plus souvent ind
 ~ Nodules bénins : que faire, que sais-tu ?
 ~ Goitre bénin : tri du vrai et du faux.
 + Une surveillance échographique suffit souvent ⇄ Une chirurgie est faite d’emblée
+~ Cytologie bénigne, thyroïde multinodulaire : vrai ou faux ?
 
 @ r61-nod-l3-goi1
 = Goitre : examens de première intention ? ⇒ TSH en premier ; Échographie avec EU-TIRADS ; EFR si goitre volumineux compressif
@@ -20283,6 +20304,7 @@ x Un traitement en ville suffit ⇄ La réanimation est nécessaire
 ~ Hypothyroïdie après 80 ans ou avec un cœur malade : que sais-tu ?
 ~ Débuter la lévothyroxine chez un coronarien : tri du vrai et du faux.
 x La dose pleine est donnée d’emblée ⇄ La dose est augmentée par paliers
+~ 82 ans, stent récent, TSH à 14 : vrai ou faux ?
 
 @ r61-hypot-s-age1
 = Coronarien hypothyroïdien : rythme d’augmentation de la lévothyroxine ? ⇒ 12,5 à 25 µg toutes les 2 à 4 semaines
@@ -20661,6 +20683,7 @@ x Les urines sont très concentrées ⇄ Les urines sont très diluées
 ~ Il boit et urine beaucoup : quelle épreuve distingue l’origine ?
 ~ Potomanie ou diabète insipide : quel test ?
 - Test au glucagon / Charge en sel et eau
+~ Six litres d’urines claires par jour : quel test sous surveillance hospitalière ?
 
 @ r61-adhy-p-tum1
 = Extension d’un adénome hypophysaire et signe : appariez. ⇒ Appariement
@@ -21223,6 +21246,7 @@ x La natrémie baisse en général ⇄ La natrémie est normale haute ou élevé
 = Adulte conscient en hypoglycémie : quantité de sucre rapide à prendre ? ⇒ 15 g
 ~ Malaise hypoglycémique conscient : combien de grammes de sucre avaler ?
 ~ Resucrage oral de l’adulte : quelle dose ?
+~ Glycémie à 0,55 g/L, patient qui parle : quelle quantité de glucides ?
 
 @ r61-acd-b-prv1
 = Diabète de type 1 malade : mesures pour prévenir la céto-acidose ? ⇒ Maintenir l’insuline ; Cétonémie si glycémie > 2,5 g/L ; Hydratation ; Suppléments d’insuline rapide
@@ -21313,23 +21337,27 @@ x La natrémie baisse en général ⇄ La natrémie est normale haute ou élevé
 = Syndrome d’hyperglycémie hyperosmolaire : caractéristiques ? ⇒ Glycémie très élevée ; Déshydratation massive ; Mortalité élevée
 ~ Sucre énorme sans acétone chez un sujet âgé : quels traits ?
 ~ Coma hyperosmolaire : que retenir ?
+~ 78 ans, somnolente, 45 mmol/L de glucose, pas d’acétone : quelles caractéristiques ?
 
 @ r61-dt-c-hyp2
 = Coma hyperosmolaire : vrai ou faux ? ⇒ Vrai/Faux
 ~ Hyperglycémie à {8-12} g/L sans cétose : que sais-tu ?
 ~ SHH : vrai ou faux ?
 + Une infection en est un déclencheur fréquent ⇄ Un excès d’insuline en est le déclencheur
+~ Osmolalité à 350, pas de cétose, 80 ans : vrai ou faux ?
 
 @ r61-dt-c-obj1
 = Indicateur et objectif usuel du DT1 adulte : appariez. ⇒ Appariement
 ~ Relie chaque indicateur du diabète de type 1 à sa cible.
 ~ HbA1c, temps dans la cible : quels objectifs ?
+~ Capteur de glucose et HbA1c d’un DT1 : quelles cibles viser ?
 
 @ r61-dt-c-pom1
 = Pompe à insuline : vrai ou faux ? ⇒ Vrai/Faux
 ~ Pompe à insuline : quels pièges ?
 ~ Porter une pompe à insuline : tri du vrai et du faux.
 + Le cathéter se change tous les 2 à 3 jours ⇄ Le cathéter se change tous les 15 jours
+~ Cathéter de pompe débranché toute la nuit : vrai ou faux ?
 
 @ r61-dt-d3-dt1a
 = DT1 avant une activité physique : précautions ? ⇒ Réduire l’insuline précédant l’effort ; Contrôler la glycémie avant l’effort ; Prévoir du sucre sur soi
@@ -22103,6 +22131,7 @@ x On fait boire un jus de fruit ⇄ Rien par la bouche s’il est inconscient
 = Seuil d’hypoglycémie chez le diabétique traité ? ⇒ 0,70 g/L
 ~ Diabétique traité : à partir de quel chiffre parle-t-on d’hypoglycémie ?
 ~ Glycémie trop basse sous insuline : quelle limite ?
+~ Lecteur de glycémie d’un patient sous insuline : sous quelle valeur se resucrer ?
 
 @ r61-hypo-signes
 = Range chaque signe d’hypoglycémie : adrénergique ou neuroglucopénique ? ⇒ Adrénergiques : sueurs, palpitations, tremblements ; neuroglucopéniques : confusion, troubles visuels, coma
@@ -22159,6 +22188,7 @@ x On fait boire un jus de fruit ⇄ Rien par la bouche s’il est inconscient
 = Objectif usuel d’HbA1c chez le diabétique adulte ? ⇒ 7 %
 ~ HbA1c : quel objectif pour la plupart des diabétiques ?
 ~ Diabète équilibré : sous quel pourcentage d’HbA1c ?
+~ Diabétique de type 2 de 55 ans, sans complication : quelle HbA1c viser ?
 
 @ r61-pregestationnel
 = Glycémie à jeun ≥ 1,26 g/L au premier trimestre : quel diagnostic ? ⇒ Diabète prégestationnel
@@ -24384,6 +24414,7 @@ x L’alcool est sans effet sur le foie surchargé ⇄ L’alcool aggrave l’at
 ~ Soigner une AOMI : vrai ou faux ?
 + Antiagrégant et statine ⇄ Anticoagulant et digoxine
 + Le tabac doit être arrêté ⇄ Le tabac peut être réduit de moitié
+~ Crampe du mollet à 200 mètres, IPS à 0,7 : vrai ou faux ?
 
 @ r61-peric-j3-ecg1
 = ECG de péricardite aiguë : vrai ou faux ? ⇒ Vrai/Faux
@@ -24555,6 +24586,7 @@ x La réhospitalisation est rare ⇄ La réhospitalisation est fréquente
 ~ Ulcère par manque de sang : vrai ou faux ?
 + La douleur est vive ⇄ La douleur est absente
 + Une revascularisation est discutée ⇄ Une saphénectomie est discutée
+~ Plaie douloureuse du pied chez un fumeur : vrai ou faux ?
 
 @ r61-ulj-q3-art1
 = Ulcère artériel : terrain, aspect et profondeur, vrai ou faux ? ⇒ Vrai/Faux
@@ -24562,6 +24594,7 @@ x La réhospitalisation est rare ⇄ La réhospitalisation est fréquente
 ~ Reconnaître un ulcère ischémique : vrai ou faux ?
 x Le siège habituel est la malléole interne ⇄ Le siège habituel est suspendu ou distal
 x Une dermite ocre l’entoure ⇄ La peau autour est froide et dépilée
+~ Artériopathe et perte de substance du cou-de-pied : vrai ou faux ?
 
 @ r61-dt-s3-pod1
 = Pied diabétique : gradation du risque et suivi, vrai ou faux ? ⇒ Vrai/Faux
@@ -25850,6 +25883,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Plaie de jambe d’origine artérielle : que prévoir ?
 ~ Ulcère et pouls abolis : quel bilan ?
 - Bilan allergologique / Bilan de thrombophilie seul / Biopsie de principe avant tout examen
+~ Plaie du dos du pied, IPS à 0,4 : quelle évaluation lancer ?
 
 @ r61-ekg-e3-oad1
 = ECG : onde P bifide de plus de 120 ms en DII ? ⇒ Hypertrophie atriale gauche
@@ -26284,6 +26318,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Quels éléments imposent d’hospitaliser une péricardite aiguë ? ⇒ Fièvre supérieure à 38 °C ; Épanchement de plus de 20 mm ; Élévation de la troponine ; Traitement anticoagulant
 ~ Péricardite : quels signes font hospitaliser ?
 ~ Quels critères de risque interdisent de traiter une péricardite en ville ?
+~ Douleur calmée penché en avant : quels critères obligent à garder le patient ?
 
 @ edn-225-heparine
 = Mesures urgentes devant une ischémie aiguë de membre ? ⇒ Héparine non fractionnée IV ; Antalgiques morphiniques ; Revascularisation en urgence
@@ -26528,16 +26563,19 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Grands principes légaux du don d’organes en France ? ⇒ Consentement présumé ; Gratuité ; Anonymat ; Registre national des refus
 ~ Greffe : quelles règles éthiques encadrent le don ?
 ~ Donner un organe en France : quels principes de loi ?
+~ Famille d’un donneur en mort encéphalique : quels principes légaux lui rappeler ?
 
 @ r61-ulj-o3-art1
 = Ulcère artériel typique : aspect clinique ? ⇒ Ulcère creusant à l’emporte-pièce ; Plaque de nécrose noire ; Pouls distaux abolis ; Peau dépilée
 ~ Ulcère de jambe par artérite : à quoi ressemble-t-il ?
 ~ Plaie artérielle : quels traits cliniques ?
+~ Plaie ischémique du bord externe de la jambe : que voit-on ?
 
 @ r61-ulj-q2-art1
 = Caractéristiques d’un ulcère artériel de jambe ? ⇒ Creusant, à l’emporte-pièce ; Pouls distaux abolis ; Très douloureux ; Siège antérieur ou distal
 ~ Qu’est-ce qui distingue un ulcère artériel d’un ulcère veineux ?
 ~ Ulcère artériel : quels éléments de description ?
+~ Plaie de jambe à IPS bas : comment la décrire ?
 
 @ r61-athr-n3-pec1
 = Patient polyathéromateux : mesures thérapeutiques recommandées ? ⇒ Antiagrégant plaquettaire au long cours ; Statine à forte dose ; Arrêt du tabac
@@ -26549,11 +26587,13 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Insuffisance surrénale lente primaire : signes cliniques et biologiques ? ⇒ Mélanodermie ; Hyperkaliémie ; Hyponatrémie ; Hypotension artérielle
 ~ Addison d’installation progressive : quels éléments ?
 ~ Insuffisance surrénale chronique : quels signes et quelles anomalies ?
+~ Fatigue, peau brunie, malaises : quels éléments confirment une surrénale défaillante ?
 
 @ r61-isur-x2-sig1
 = Insuffisance surrénale primaire : signes ? ⇒ Mélanodermie ; Hyperkaliémie ; Asthénie extrême
 ~ Surrénales auto-détruites : que remarque-t-on ?
 ~ Maladie d’Addison : quels signes la caractérisent ?
+~ Plis des mains foncés et envie de sel : quels autres éléments attendre ?
 
 @ r61-db-macro-bilan
 = Examens de dépistage macrovasculaire chez un diabétique de type 2 ? ⇒ ECG de repos annuel ; Index de pression systolique ; Bilan lipidique ; Rapport albuminurie/créatininurie
@@ -27457,11 +27497,13 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Associe chaque aspect au degré de BAV ⇒ PR > 200 ms fixe : BAV 1
 ~ Troubles de conduction : quel degré pour chaque tracé ?
 ~ Relie chaque ECG à son type de bloc auriculoventriculaire.
+~ Ondes P et QRS en désaccord : quel degré de bloc ?
 
 @ r61-ekg-h3-bav1
 = Associer chaque BAV à son aspect ECG ⇒ Appariement
 ~ BAV : à quoi ressemble chaque degré sur l’ECG ?
 ~ Relie chaque bloc auriculoventriculaire à son tracé.
+~ 1er degré, Wenckebach, Mobitz II, 3e degré : quel dessin sur l’ECG ?
 
 @ edn-244-igf1
 = Associe chaque axe hypophysaire à son bilan statique. ⇒ Corticotrope : cortisol 8 h ; thyréotrope : T4L et TSH ; gonadotrope : testostérone ou œstradiol, LH, FSH ; somatotrope : IGF-1
@@ -28451,6 +28493,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Polyathéromateux, LDL hors cible : ordonnez l’escalade hypolipémiante. ⇒ Ordre
 ~ LDL trop haut malgré tout : quel traitement ajouter, puis lequel ?
 ~ Ordonne l’intensification du traitement hypolipémiant.
+~ LDL à 1,2 g/L malgré une artère bouchée : quelles étapes médicamenteuses ?
 
 @ r61-bav-h3-atr1
 = BAV mal toléré : séquence thérapeutique à ordonner ⇒ Ordre
@@ -34575,6 +34618,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel toxique courant bloque la fabrication de glucose par le foie ?
 ~ Fin de fête, jeûne depuis deux jours, coma à 0,30 g/L : quel toxique ?
 - Benzodiazépine / Opiacé / Protoxyde d’azote
+~ Coma hypoglycémique d’un dénutri sans diabète : quel toxique ?
 
 @ r61-v71-247-27
 = DT2 de 55 ans sans complication : quel outil européen chiffre son danger cardiaque ? ⇒ SCORE2-Diabetes
@@ -34587,6 +34631,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Sur quoi repose le caractère sévère d’une hypoglycémie ?
 ~ Le collègue a injecté le glucagon : pourquoi l’épisode est-il dit sévère ?
 - Durée d’une heure / Oubli de repas / Effort physique
+~ Hypoglycémie du diabétique : quand la qualifie-t-on de sévère ?
 
 @ r61-v71-240-08
 = Hypoglycémie sévère au domicile, conjoint formé : combien de glucagon donner ? ⇒ 1 mg IM, 3 mg nasal
@@ -34605,18 +34650,21 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Sur quelle durée SCORE2 et ses dérivés prédisent-ils un infarctus ?
 ~ DT2, 12 % de risque affiché à l’écran : à quelle échéance ?
 - 2 ans / 20 ans / Vie entière
+~ SCORE2-Diabetes à 12 % : quel horizon temporel ?
 
 @ r61-v71-247-30
 = Neuropathie autonome du diabétique : comment peut se présenter son infarctus ? ⇒ Silencieux
 ~ Quelle forme d’infarctus un ECG annuel découvre-t-il chez un diabétique ?
 ~ Onde Q inférieure découverte par hasard, aucun souvenir de douleur : quel infarctus ?
 - Migrateur / Hyperalgique / Récidivant
+~ Diabète ancien, ECG de nécrose sans histoire de douleur : comment qualifier cet infarctus ?
 
 @ r61-v71-247-31
 = Quel dosage urinaire annuel d’un DT2 prédit aussi l’infarctus ? ⇒ Albuminurie
 ~ Quel marqueur reflète à la fois le rein et les artères d’un diabétique ?
 ~ RAC à 80 mg/g, DFG normal : quel marqueur alourdit son pronostic cardiaque ?
 - Protéine de Bence-Jones / Leucocyturie / Natriurèse
+~ Échantillon d’urines du matin d’un DT2 : que mesure-t-on pour son cœur et ses reins ?
 
 @ r61-v71-247-32
 = DT2 obèse après un AVC ischémique : quelle classe injectable réduit la récidive ? ⇒ Agoniste du GLP-1
@@ -34641,6 +34689,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quelle hormone antéhypophysaire épaissit les traits et élargit les extrémités ?
 ~ Bague coincée, mâchoire avancée, canal carpien des deux côtés : quelle hormone ?
 - Parathormone / Aldostérone / Insuline
+~ Acromégalie : quelle hormone hypophysaire est sécrétée en excès ?
 
 @ r61-v71-244-25
 = Acromégale de 50 ans : quel examen endoscopique systématique ? ⇒ Coloscopie
@@ -34653,6 +34702,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Que provoque un excès de GH avant la fin de la puberté ?
 ~ Collégien, 2 m, céphalées, pieds immenses : quel diagnostic ?
 - Hyperthyroïdie / Klinefelter / Nanisme
+~ Excès de GH pendant l’enfance : quel nom porte cette maladie ?
 
 @ r61-v71-244-27
 = GH pulsatile, dosage isolé inutile : quel autre dosage reflète la sécrétion ? ⇒ IGF-1
@@ -34677,6 +34727,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel signe nocturne trahit l’épaississement du pharynx dans l’excès de GH ?
 ~ Langue énorme, somnole au volant : que raconte son épouse ?
 - Toux sèche / Cauchemars / Sueurs froides
+~ Acromégalie et apnées du sommeil : quel signe sonore les annonce ?
 
 @ r61-v71-244-31
 = Thyrotoxicose, goitre et IRM hypophysaire anormale : quels dosages attendre ? ⇒ TSH normale ou haute, T4L haute
@@ -34701,6 +34752,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quelle conclusion devant un rapport de Tiffeneau sous 0,70 ?
 ~ 45 paquets-années, dyspnée, rapport à 0,61 après salbutamol : que conclure ?
 - Trouble neuromusculaire / Hyperventilation / Trouble diffusionnel isolé
+~ Courbe débit-volume concave, Tiffeneau à 0,60 : quel trouble ?
 
 @ r61-v71-209-45
 = BPCO, VEMS à 42 % de la théorique : quelle fourchette définit ce stade ? ⇒ 30 à 49 %

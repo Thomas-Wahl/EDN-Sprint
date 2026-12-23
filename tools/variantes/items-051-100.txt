@@ -229,6 +229,7 @@
 ~ Enfant qui louche : que sais-tu ?
 ~ Strabisme : quelles règles de prise en charge ?
 x Un strabisme à 1 an est normal ⇄ Un strabisme à 1 an justifie un bilan
+~ 18 mois, un œil qui part en dedans : vrai ou faux ?
 
 @ r61-strab-risque
 = Facteurs de risque justifiant un examen ophtalmologique précoce ? ⇒ Prématurité ; Strabisme chez un parent ; Trisomie 21 ; Anomalie neurologique
@@ -1560,6 +1561,7 @@ x La couleur date un bleu au jour près ⇄ La couleur ne date pas un bleu avec 
 = Bébé secoué : facteurs anatomiques favorisant les lésions ? ⇒ Tête lourde ; Muscles du cou faibles ; Veines ponts fragiles
 ~ Pourquoi le secouement est-il si dangereux pour un bébé ?
 ~ Anatomie du bébé : qu’est-ce qui le rend fragile au secouement ?
+~ Secouer un nourrisson : quelles particularités de son corps aggravent les lésions ?
 
 @ r61-mal-a3-hsd1
 = Hématome sous-dural du nourrisson : bilan à associer ? ⇒ Fond d’œil ; Squelette complet ; Bilan d’hémostase
@@ -2066,6 +2068,7 @@ x Un enfant qui se rétracte a menti ⇄ Une rétractation ne prouve pas un mens
 ~ L’OPP : que sais-tu ?
 ~ Une OPP pour un enfant en danger : vrai ou faux ?
 + Elle permet de garder l’enfant à l’hôpital ⇄ Elle retire l’autorité parentale
+~ OPP pour un enfant battu, parents opposés : vrai ou faux ?
 
 @ r61-mal2-pmi
 = Missions de la PMI ? ⇒ Suivi des enfants de moins de 6 ans ; Agrément des assistantes maternelles ; Bilan en école maternelle ; Visites à domicile
@@ -2113,6 +2116,7 @@ x Un enfant qui se rétracte a menti ⇄ Une rétractation ne prouve pas un mens
 ~ Bébé secoué : comment le cerveau est-il lésé ? Vrai ou faux ?
 ~ Secouer un bébé : que sais-tu des lésions ?
 + La tête lourde et le cou faible y exposent ⇄ Une chute du canapé donne les mêmes lésions
+~ Bébé pâle et hypotonique, saignement intracrânien : vrai ou faux ?
 
 @ r61-mal2-sbs-tdm
 = Range ces aspects TDM : évocateurs de secousse ou d’accident ? ⇒ HSD plurifocal de la faux pour la secousse ; HED avec fracture pour l’impact
@@ -3914,6 +3918,7 @@ x Une journée de délire suffit ⇄ Une journée de délire ne suffit pas
 = Range chaque signe : syndrome négatif ou désorganisation ? ⇒ Désorganisation : barrages, néologismes, rires immotivés
 ~ Repli ou pensée décousue : trie ces signes.
 ~ Schizophrénie : négatif ou désorganisé ? Classe.
+~ Barrages, apragmatisme, néologismes : à quelle dimension appartient chaque signe ?
 
 @ r61-scz-e-cog1
 = Schizophrénie : fonctions cognitives souvent altérées ? ⇒ Fonctions exécutives
@@ -4028,6 +4033,7 @@ x On arrête dès que les voix cessent ⇄ Le traitement se poursuit au moins un
 = Syndrome positif : exemples d’hallucinations acoustico-verbales ? ⇒ Voix commentant les actes ; Voix donnant des ordres
 ~ Le patient entend des voix : que peuvent-elles faire ?
 ~ Hallucinations verbales : quels exemples ?
+~ « On me parle toute la journée » : que disent typiquement ces voix ?
 
 @ r61-scz-n3-pec1
 = Schizophrénie : principes généraux de prise en charge ? ⇒ Psychoéducation du patient ; Réhabilitation psychosociale ; Surveillance du syndrome métabolique ; Antipsychotique à dose minimale efficace
@@ -4051,6 +4057,7 @@ x On arrête dès que les voix cessent ⇄ Le traitement se poursuit au moins un
 ~ Quel sens est le plus trompé dans la schizophrénie ?
 ~ Voir, entendre, sentir : quelle hallucination domine ?
 - Hallucinations tactiles / Hallucinations du membre fantôme
+~ Quelle modalité sensorielle hallucinatoire est au premier rang dans la schizophrénie ?
 
 @ r61-scz-ov4-aigu1
 = Premier épisode schizophrénique, bilan normal : traitement de première intention ? ⇒ Antipsychotique de 2e génération
@@ -6074,6 +6081,7 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 = Quels éléments évaluer face au risque suicidaire d’un patient déprimé ? ⇒ Existence d’un scénario ; Accès aux moyens ; Antécédent de tentative ; Isolement social
 ~ Risque suicidaire : que passer en revue ?
 ~ Patient déprimé : quels éléments pèsent dans le risque suicidaire ?
+~ « J’ai tout prévu », dit-il : que faut-il encore évaluer ?
 
 @ r61-tag
 = Inquiétudes excessives et incontrôlables, la plupart des jours depuis 6 mois : diagnostic ? ⇒ Trouble anxiété généralisée
@@ -6383,17 +6391,20 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 ~ Autisme : quand les signes apparaissent-ils ? Vrai ou faux ?
 ~ Âge des premiers signes d’autisme : que sais-tu ?
 + Un repérage est possible avant 2 ans ⇄ Un repérage attend l’âge de 6 ans
+~ Des premiers mois à l’école, repérer l’autisme : vrai ou faux ?
 
 @ r61-tnd-c-dsm2
 = TSA (DSM-5) : dimensions requises ? ⇒ Déficit de communication sociale ; Comportements restreints et répétitifs
 ~ DSM-5 : que faut-il pour dire « autisme » ?
 ~ TSA : quelles dimensions sont obligatoires ?
+~ Dyade autistique : quels deux domaines doivent être touchés ?
 
 @ r61-tnd-c-dsm3
 = TSA : outil standardisé d’observation ? ⇒ ADOS
 ~ Autisme : quel test filme et note le comportement ?
 ~ Quelle échelle d’observation confirme un TSA ?
 - WISC / Bayley
+~ Séance de jeu codée par un examinateur formé : quel outil diagnostique de l’autisme ?
 
 @ r61-tnd-j-pec1
 = Méthylphénidate : qui peut faire la première prescription ? ⇒ Neurologue, psychiatre ou pédiatre
@@ -8003,6 +8014,7 @@ x Une benzodiazépine se poursuit au long cours ⇄ Une benzodiazépine est à �
 = Quand demander une évaluation psychiatrique ? ⇒ Risque suicidaire ; Conviction délirante d’être malade ; Suspicion de trouble factice ; Échec de la prise en charge initiale
 ~ Plaintes physiques inexpliquées : quand appeler le psychiatre ?
 ~ Symptômes somatiques : quels éléments imposent un avis psychiatrique ?
+~ Certain d’avoir un cancer malgré des examens normaux : quand passer la main ?
 
 @ r61-tsom-psychotropes
 = Psychotrope indiqué ou à éviter ? ⇒ Antidépresseur si dépression associée : indiqué
@@ -8571,6 +8583,7 @@ x Une benzodiazépine se poursuit au long cours ⇄ Une benzodiazépine est à �
 = Associe chaque médicament d’aide à l’arrêt à son mécanisme ou sa contre-indication. ⇒ Varénicline : agoniste partiel nicotinique ; bupropion : contre-indiqué si épilepsie
 ~ Arrêt du tabac : que sais-tu de chaque médicament ?
 ~ Relie chaque aide à l’arrêt du tabac à sa particularité.
+~ Varénicline, bupropion, nicotine : quelle particularité pour chacun ?
 
 @ r61-add-m-dep1
 = Trouble de l’usage (DSM-5) : critères ? ⇒ Craving ; Perte de contrôle ; Tolérance ; Poursuite malgré les dommages
@@ -9212,6 +9225,7 @@ x Réduire sa consommation est inutile ⇄ Réduire sa consommation peut être u
 = Ivresse ou coma éthylique : quels diagnostics associés éliminer d’emblée ? ⇒ Hypoglycémie ; Traumatisme crânien ; Co-intoxication ; Hypothermie
 ~ Il est ivre et dort profondément : que faut-il éliminer ?
 ~ Coma éthylique : quels autres dangers chercher aussitôt ?
+~ Homme retrouvé inconscient, haleine alcoolisée : quelles causes associées écarter ?
 
 @ r61-alc-dt
 = Sevrage avec confusion, hallucinations, agitation, fièvre et sueurs profuses ? ⇒ Delirium tremens
@@ -9278,6 +9292,7 @@ x Réduire sa consommation est inutile ⇄ Réduire sa consommation peut être u
 ~ En une heure, combien d’alcool le corps élimine-t-il ?
 ~ Alcoolémie : de combien baisse-t-elle par heure ?
 - 0,02 à 0,03 g/L par heure / 0,30 g/L par heure
+~ Alcoolémie à 1,5 g/L à minuit : à quelle vitesse va-t-elle baisser ?
 
 @ r61-alc-g3-prev1
 = Repères de consommation d’alcool à moindre risque en France ? ⇒ Pas plus de 2 verres par jour ; Des jours sans alcool ; Zéro alcool pendant la grossesse
@@ -9385,11 +9400,13 @@ x Il fait peur pour convaincre ⇄ L’empathie remplace la menace
 = Coma supposé éthylique : situations imposant un scanner cérébral ? ⇒ Aggravation de la vigilance ; Signe de localisation ; Coma disproportionné à l’alcoolémie
 ~ Homme ivre et endormi : quand faire un scanner ?
 ~ Ivresse : quels signes imposent une image du cerveau ?
+~ Ivre et impossible à réveiller : quels motifs de scanner cérébral ?
 
 @ r61-alc-p-iaa2
 = Signe et complication à évoquer chez l’alcoolisé : appariez. ⇒ Appariement
 ~ Alcoolique confus : quel signe pour quelle cause ?
 ~ Relie chaque signe à la complication de l’alcool.
+~ Sueurs, yeux figés, désaturation : quelle complication chez cet alcoolisé ?
 
 @ r61-alc-q-coma1
 = Coma profond, alcoolémie à 0,8 g/L : conduite ? ⇒ Chercher une autre cause
@@ -11647,6 +11664,7 @@ x La presbytie rend aveugle ⇄ La presbytie se corrige par des verres
 = Associer chaque collyre à son risque principal en usage non encadré. ⇒ Appariement
 ~ Collyres : quel danger en cas d’usage prolongé ?
 ~ Relie chaque collyre à la complication à craindre.
+~ Flacons gardés dans l’armoire à pharmacie : quel danger pour chaque collyre ?
 
 @ r61-oeil-t3-cds1
 = Conjonctivite : topographie de la rougeur ? ⇒ Prédominant aux culs-de-sac
@@ -16967,6 +16985,7 @@ x Une douleur qui cède au repos est un drapeau rouge ⇄ Une douleur nocturne q
 = Radiculalgie : drapeaux rouges d’une cause symptomatique ? ⇒ Altération de l’état général ; Douleur nocturne inflammatoire ; Trajet non systématisé ; Antécédent de cancer
 ~ Douleur dans la jambe : quels signes font craindre une cause grave ?
 ~ Sciatique pas banale : quels indices ?
+~ Sciatique chez un homme de 68 ans : quels éléments imposent une imagerie ?
 
 @ r61-rad-n2-top1
 = Racine et territoire douloureux : appariez. ⇒ Appariement
@@ -17048,6 +17067,7 @@ x Une douleur qui cède au repos est un drapeau rouge ⇄ Une douleur nocturne q
 = Canal carpien non compliqué : ordonnez la stratégie. ⇒ Traiter un facteur favorisant
 ~ Canal carpien débutant : dans quel ordre traiter ?
 ~ Remets en ordre le traitement d’un canal carpien.
+~ Fourmillements nocturnes des trois premiers doigts : quelles étapes de traitement ?
 
 @ r61-rad-p-cc3
 = Canal carpien : signe imposant la chirurgie d’emblée ? ⇒ Amyotrophie thénarienne
@@ -17837,6 +17857,7 @@ x Le LCS est purulent ⇄ Le LCS est clair
 = Myasthénie : complications graves ? ⇒ Détresse respiratoire ; Fausses routes ; Pneumopathie d’inhalation
 ~ Myasthénie qui s’aggrave : que craindre ?
 ~ Crise myasthénique : quels dangers ?
+~ Myasthénique fébrile qui tousse mal : quelles complications redouter ?
 
 @ r61-myas-f-ris1
 = Myasthénie induite après traitement d’un cancer : classe médicamenteuse en cause ? ⇒ Inhibiteurs de points de contrôle immunitaires
@@ -17853,6 +17874,7 @@ x Le LCS est purulent ⇄ Le LCS est clair
 = Myasthénie : complications graves ? ⇒ Crise myasthénique avec détresse respiratoire ; Crise cholinergique ; Thymome invasif
 ~ Myasthénie : quelles complications menacent la vie ?
 ~ Quelles évolutions graves redouter dans la myasthénie ?
+~ Surdosage ou manque de traitement dans une myasthénie : quels accidents graves ?
 
 @ r61-myas-q2-ci1
 = Myasthénie : médicaments contre-indiqués ou à risque ? ⇒ Aminosides ; Fluoroquinolones ; Bêtabloquants ; Magnésium IV
@@ -18025,6 +18047,7 @@ x Le repos dans le noir soulage ⇄ Le patient ne tient pas en place
 ~ Vérapamil à forte dose pour des douleurs autour de l’œil : que surveiller ?
 ~ Quel examen avant d’augmenter le vérapamil ?
 - Kaliémie / Bilan hépatique
+~ Bloc de conduction possible sous vérapamil : quel contrôle régulier ?
 
 @ r61-mig-c3-ota1
 = Otalgie à tympan normal : causes ? ⇒ Origine dentaire ; Articulation temporo-mandibulaire ; Cancer du pharynx
@@ -18036,6 +18059,7 @@ x Le repos dans le noir soulage ⇄ Le patient ne tient pas en place
 = Névralgie du trijumeau : traitements et surveillance ? ⇒ Surveillance du bilan hépatique ; Décompression microchirurgicale ; Thermocoagulation du ganglion de Gasser
 ~ Décharges dans la joue : que surveiller, que proposer si échec ?
 ~ Névralgie du trijumeau rebelle : quels gestes et quel suivi ?
+~ Carbamazépine puis échec dans une névralgie faciale : que surveiller et que tenter ?
 
 @ r61-mig-conseil
 = Conseils à donner à une migraineuse avec aura ? ⇒ Tenir un agenda des crises ; Horaires de sommeil réguliers ; Éviter les œstroprogestatifs ; Limiter les prises de traitement de crise
@@ -18182,12 +18206,14 @@ x Le repos dans le noir soulage ⇄ Le patient ne tient pas en place
 = Contexte d’otalgie et cause : appariez. ⇒ Appariement
 ~ Mal d’oreille : quel contexte pour quelle cause ?
 ~ Relie chaque tableau à l’origine de l’otalgie.
+~ Vésicules de la conque, ou tympan normal chez un fumeur : quelle origine ?
 
 @ r61-mig-p-aur2
 = Otalgie à tympan normal chez un fumeur : examen indispensable ? ⇒ Examen ORL des VADS
 ~ Fumeur qui a mal à l’oreille sans raison visible : quel examen ?
 ~ Tympan normal, tabac et alcool : que faut-il inspecter ?
 - Prélèvement de cérumen / Radiographie des sinus
+~ Otalgie réflexe à 58 ans, 40 paquets-années : quelle exploration ?
 
 @ r61-mig-primaire
 = Diagnostic d’une céphalée primaire : vrai ou faux ? ⇒ Diagnostic clinique, examen normal, pas d’imagerie si typique
@@ -18213,6 +18239,7 @@ x Le repos dans le noir soulage ⇄ Le patient ne tient pas en place
 ~ Douleur atroce autour d’un œil, toujours du même côté : que sais-tu de cette algie ?
 ~ Algie vasculaire de la face : tri du vrai et du faux.
 + Le sumatriptan injectable soulage la crise ⇄ Le sumatriptan injectable aggrave la crise
+~ Fumeur de 35 ans, crises périorbitaires nocturnes : vrai ou faux ?
 
 @ r61-mig-r2-tri1
 = Névralgie du trijumeau essentielle : caractéristiques ? ⇒ Douleurs fulgurantes brèves ; Zone gâchette ; Examen neurologique normal ; Carbamazépine en première intention
@@ -20129,6 +20156,7 @@ x L’alcool en réduit les effets ⇄ L’alcool en majore les effets
 ~ Paralysie ascendante, les étapes : vrai ou faux ?
 + Un plateau suit l’extension ⇄ Une rechute mensuelle est habituelle
 + Un âge élevé est de moins bon pronostic ⇄ Un âge élevé est de meilleur pronostic
+~ Du premier fourmillement à la reprise de la marche, une PRN : vrai ou faux ?
 
 @ r61-pra-o3-pha1
 = Syndrome de Guillain-Barré : évolution et LCS, vrai ou faux ? ⇒ Vrai/Faux
@@ -20136,6 +20164,7 @@ x L’alcool en réduit les effets ⇄ L’alcool en majore les effets
 ~ LCS et chronologie d’une PRN aiguë : vrai ou faux ?
 + La protéinorachie est augmentée ⇄ La glycorachie est effondrée
 + La capacité vitale est surveillée ⇄ La pression intracrânienne est surveillée
+~ Aréflexie, délai d’installation et cellules du LCS : vrai ou faux ?
 
 @ r61-paup-l3-iii1
 = Ptosis douloureux et paralysie du III : vrai ou faux ? ⇒ Vrai/Faux
@@ -20143,6 +20172,7 @@ x L’alcool en réduit les effets ⇄ L’alcool en majore les effets
 ~ III douloureux : vrai ou faux ?
 + L’œil est dévié en dehors ⇄ L’œil est dévié en dedans
 + Un avis neurochirurgical est pris ⇄ Un avis dentaire est pris
+~ Diplopie, ptosis et céphalée brutale à 45 ans : vrai ou faux ?
 
 @ r61-paup-o3-iii1
 = Ptosis douloureux avec mydriase : vrai ou faux ? ⇒ Vrai/Faux
@@ -20150,6 +20180,7 @@ x L’alcool en réduit les effets ⇄ L’alcool en majore les effets
 ~ Nerf III comprimé : vrai ou faux ?
 + Une hémorragie méningée menace ⇄ Une cécité définitive menace
 + La diplopie est masquée par le ptosis ⇄ La diplopie est monoculaire
+~ Urgence neurovasculaire derrière une paupière tombante : vrai ou faux ?
 
 @ r61-mal-j3-silv1
 = Syndrome de Silverman : vrai ou faux ? ⇒ Vrai/Faux
@@ -20157,6 +20188,7 @@ x L’alcool en réduit les effets ⇄ L’alcool en majore les effets
 ~ Os fracturés chez un bébé, suspect ou pas ? Vrai ou faux ?
 + Une fracture de côte postérieure est évocatrice ⇄ Une fracture de clavicule néonatale est évocatrice
 + L’hospitalisation protège l’enfant ⇄ Le retour à domicile est la règle
+~ Squelette d’un nourrisson hospitalisé pour coups : vrai ou faux ?
 
 @ r61-bip-e3-epi1
 = Épidémiologie du trouble bipolaire : vrai ou faux ? ⇒ Vrai/Faux
@@ -20164,6 +20196,7 @@ x L’alcool en réduit les effets ⇄ L’alcool en majore les effets
 ~ Bipolarité, quelques chiffres : vrai ou faux ?
 + Une dépression ouvre souvent la maladie ⇄ Une démence ouvre souvent la maladie
 + Environ 1 à 2 % de la population est touchée ⇄ Environ 15 % de la population est touchée
+~ Qui, quand, combien : la bipolarité en population, vrai ou faux ?
 
 @ r61-p66-y2-anx1
 = Troubles anxieux, étiologie : vrai ou faux ? ⇒ Vrai/Faux
@@ -20171,6 +20204,7 @@ x L’alcool en réduit les effets ⇄ L’alcool en majore les effets
 ~ Origines d’une anxiété pathologique : vrai ou faux ?
 x La génétique est sans rôle ⇄ Une part génétique existe
 x Les hommes sont deux fois plus touchés ⇄ Les femmes sont deux fois plus touchées
+~ Tempérament inhibé, famille anxieuse : vrai ou faux ?
 
 @ r61-myas-i3-diag1
 = Diagnostic de la myasthénie : vrai ou faux ? ⇒ Vrai/Faux
@@ -20178,6 +20212,7 @@ x Les hommes sont deux fois plus touchés ⇄ Les femmes sont deux fois plus tou
 ~ Fatigabilité musculaire, comment prouver ? Vrai ou faux ?
 + Un décrément se voit à l’ENMG ⇄ Une vitesse de conduction basse se voit à l’ENMG
 + Un scanner thoracique cherche un thymome ⇄ Un scanner cérébral cherche un thymome
+~ Diplopie du soir, force normale le matin : vrai ou faux ?
 
 @ r61-tsom-k3-eval1
 = Symptômes somatiques : quand demander une évaluation psychiatrique ? ⇒ Vrai/Faux
@@ -20185,6 +20220,7 @@ x Les hommes sont deux fois plus touchés ⇄ Les femmes sont deux fois plus tou
 ~ Trouble somatoforme, quand demander un avis spécialisé ? Vrai ou faux ?
 + Un risque suicidaire impose l’avis ⇄ Une première plainte impose l’avis
 + Le suivi par le généraliste continue ⇄ Le généraliste se retire du suivi
+~ Douleurs diffuses, dix bilans normaux, avis spécialisé : vrai ou faux ?
 
 @ r61-am-e3-evo1
 = Anorexie mentale : pronostic à long terme, vrai ou faux ? ⇒ Vrai/Faux
@@ -20192,6 +20228,7 @@ x Les hommes sont deux fois plus touchés ⇄ Les femmes sont deux fois plus tou
 ~ Anorexie, dix ans plus tard : vrai ou faux ?
 + Un IMC initial très bas est défavorable ⇄ Un début avant 18 ans est le plus défavorable
 + Une rechute est possible ⇄ Une rechute est exceptionnelle
+~ Adolescente à IMC 14, devenir à long terme : vrai ou faux ?
 
 @ r61-p66-i3-hosp1
 = Hospitalisation dans un trouble de l’adaptation : vrai ou faux ? ⇒ Vrai/Faux
@@ -20207,6 +20244,7 @@ x Les hommes sont deux fois plus touchés ⇄ Les femmes sont deux fois plus tou
 ~ Rachialgies, fréquence et poids : vrai ou faux ?
 x La cervicalgie est surtout infectieuse ⇄ La cervicalgie est surtout commune
 x La plupart des lumbagos deviennent chroniques ⇄ La plupart des lumbagos guérissent en 4 à 6 semaines
+~ Lombaires, dorsales, cervicales : quelle fréquence ? Vrai ou faux ?
 
 @ r61-am-p3-psy1
 = Anorexie mentale de l’adulte : organisation du suivi psychothérapeutique, vrai ou faux ? ⇒ Vrai/Faux
@@ -21731,6 +21769,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Reviviscences dix jours après une agression : quel trouble ?
 ~ Symptômes de stress moins d’un mois après un traumatisme : quel nom ?
 - Trouble dissociatif de l’identité / Deuil pathologique / Trouble psychotique bref
+~ Cauchemars et évitement une semaine après un attentat : quel diagnostic ?
 
 @ r61-p66-z2-rec1
 = Trouble dépressif récurrent : nombre minimal d’épisodes ? ⇒ 2 épisodes
@@ -21892,6 +21931,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quel LCR attendre dans un Guillain-Barré ?
 ~ Protéines hautes et cellules normales dans le LCR : comment l’appeler ?
 - Pléiocytose à neutrophiles / LCR xanthochromique / LCR purulent
+~ Protéinorachie à 1,5 g/L et 3 cellules : comment qualifier ce LCR ?
 
 @ r61-paup-t3-emb1
 = Paralysie du III par anévrisme intracrânien : traitement de première intention ? ⇒ Embolisation endovasculaire
@@ -21912,6 +21952,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Trouble de l’adaptation : quand hospitaliser ?
 ~ Quelle situation impose l’hôpital après un stress mal vécu ?
 - Fatigue au réveil / Conflit avec un collègue / Refus de psychothérapie
+~ Licencié il y a un mois, effondré : quelle situation impose l’hospitalisation ?
 
 @ r61-am-q3-kal1
 = Boulimie avec vomissements : dosage biologique prioritaire pour les complications ? ⇒ Kaliémie
@@ -22574,11 +22615,13 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Myasthénie : tests cliniques au lit du malade ? ⇒ Test du glaçon ; Épreuves d’effort répétées ; Regard prolongé vers le haut
 ~ Myasthénie : quelles manœuvres simples au cabinet ?
 ~ Au lit du malade, comment tester une fatigabilité ?
+~ Ptosis en fin de journée : que faire faire au patient pendant l’examen ?
 
 @ r61-myas-u2-dg1
 = Arguments pour une myasthénie ? ⇒ Faiblesse fluctuante aggravée par l’effort ; Amélioration du ptosis au test du glaçon ; Anticorps anti-récepteurs de l’acétylcholine
 ~ Qu’est-ce qui plaide pour une myasthénie ?
 ~ Ptosis variable : quels éléments confirment la myasthénie ?
+~ Paupières tombantes et voix nasonnée en soirée : quels éléments soutiennent l’hypothèse ?
 
 @ r61-ceph-abus
 = Céphalée par abus médicamenteux : critères et prise en charge ? ⇒ Céphalée au moins 15 jours par mois ; Sevrage du médicament en excès ; Traitement de fond associé
@@ -22590,6 +22633,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Comorbidités à rechercher chez un fumeur à 30 paquets-années ? ⇒ Spirométrie ; Bilan lipidique et glycémie ; Examen de la cavité buccale ; Consommation d’alcool
 ~ Gros fumeur : quelles maladies chercher ?
 ~ 30 paquets-années : quels dépistages de comorbidités ?
+~ 55 ans, un paquet par jour depuis 30 ans : que vérifier en consultation ?
 
 @ r61-taba-d3-orien1
 = Adresser en consultation de tabacologie : situations ? ⇒ Échecs répétés ; Grossesse ; Comorbidité psychiatrique
@@ -22605,6 +22649,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Patient fumeur : pathologies associées à dépister ? ⇒ BPCO ; Troubles anxio-dépressifs ; Facteurs de risque cardiovasculaire
 ~ Fumeur en consultation : que dépister à côté ?
 ~ Tabac : quelles maladies associées ne pas manquer ?
+~ Un paquet par jour depuis 20 ans : quelles affections chercher en consultation ?
 
 @ r61-taba-tabacologie
 = Indications d’une consultation de tabacologie ? ⇒ Échecs répétés malgré traitement ; Comorbidité psychiatrique ; Grossesse ; Dépendance associée à l’alcool
@@ -22620,36 +22665,43 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Fumeur : comorbidités à rechercher ? ⇒ Spirométrie ; Pression artérielle ; Autres addictions
 ~ Que cherche-t-on systématiquement chez un fumeur ?
 ~ Tabagisme ancien : quelles affections liées dépister ?
+~ Consultation de tabacologie : quels dépistages faire en parallèle ?
 
 @ edn-094-05-v58
 = Facteurs de risque de lombalgie ? ⇒ Port de charges lourdes ; Vibrations du corps entier ; Insatisfaction au travail ; Antécédent de lombalgie
 ~ Pourquoi a-t-on mal au dos ? Quels facteurs ?
 ~ Mal de dos : qu’est-ce qui y prédispose ?
+~ Déménageur, conducteur d’engins, salarié mécontent : quels facteurs de lombalgie ?
 
 @ r61-p66-adapt-nonpharma
 = Mesures non médicamenteuses d’un trouble de l’adaptation ? ⇒ Psychothérapie de soutien ; Résolution de problèmes ; Action sur le facteur de stress ; Mobilisation de l’entourage
 ~ Trouble de l’adaptation : que faire sans médicament ?
 ~ Stress mal vécu : quelles aides hors médicament ?
+~ Séparation récente, tristesse et insomnie : que proposer avant tout médicament ?
 
 @ r61-p66-j3-adapt1
 = Trouble de l’adaptation : mesures non médicamenteuses ? ⇒ Thérapie brève de résolution de problèmes ; Aménagement du travail ; Aides sociales
 ~ Difficulté à s’adapter à un événement : quel soutien proposer ?
 ~ Quelles mesures psychologiques et sociales dans un trouble de l’adaptation ?
+~ Mutation professionnelle mal vécue depuis six semaines : quels soutiens proposer ?
 
 @ r61-p66-n3-adap1
 = Trouble de l’adaptation : mesures de première intention ? ⇒ Psychothérapie de soutien ; Action sur le facteur de stress ; Mobilisation de l’entourage
 ~ Trouble de l’adaptation : par quoi commencer ?
 ~ Réaction anxieuse à un stress de vie : quelles premières mesures ?
+~ Pleurs et inquiétude depuis un déménagement : quelles premières mesures ?
 
 @ r61-p66-n3-hos1
 = Trouble anxieux ou trouble de l’adaptation : indications d’hospitalisation ? ⇒ Risque suicidaire élevé ; Dépression sévère associée ; Sevrage complexe ; Échec de la prise en charge ambulatoire
 ~ Anxiété ou adaptation : quand faut-il hospitaliser ?
 ~ Trouble anxieux : quels motifs d’hospitalisation ?
+~ Patient anxieux aux urgences psychiatriques : quelles raisons de le garder ?
 
 @ r61-rch-e3-fdr1
 = Lombalgie : facteurs psychosociaux de chronicisation ? ⇒ Peur-évitement ; Catastrophisme ; Insatisfaction au travail
 ~ Mal de dos : quels « drapeaux jaunes » ?
 ~ Qu’est-ce qui fait durer une lombalgie sur le plan psychosocial ?
+~ Lombalgique arrêté depuis deux mois : quels éléments psychosociaux annoncent la chronicité ?
 
 @ r61-am-o3-bdia1
 = Boulimie : éléments de la démarche diagnostique ? ⇒ Recherche de vomissements provoqués ; Recherche de laxatifs ; Examen dentaire ; Kaliémie
@@ -23977,16 +24029,19 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Associez chaque forme de trouble délirant à sa conviction. ⇒ Érotomanie → être aimé d’une personne
 ~ Délires persistants : quelle conviction pour chaque forme ?
 ~ Érotomanie, jalousie, persécution : que croit le patient ?
+~ « Elle m’aime en secret », « il me trompe » : quelle forme de délire ?
 
 @ r61-voix-demarche
 = Vrai ou faux sur la démarche devant une dysphonie ? ⇒ Examen laryngé si plus de 3 semaines
 ~ Patient enroué : comment s’y prendre ? Vrai ou faux ?
 ~ Explorer un trouble de la voix : vrai ou faux ?
+~ Enseignante enrouée depuis un mois : vrai ou faux ?
 
 @ lot-075-28
 = Fumeur hospitalisé pour infarctus : vrai ou faux ? ⇒ Arrêt complet immédiat, substituts possibles, réadaptation cardiaque
 ~ Infarctus chez un fumeur : que faire pour le tabac ? Vrai ou faux ?
 ~ Sevrage tabagique en cardiologie : vrai ou faux ?
+~ Stent posé hier, envie de cigarette : vrai ou faux ?
 
 @ lot-075-30
 = Arrêt du tabac à long terme : vrai ou faux ? ⇒ Rechutes fréquentes, plusieurs tentatives souvent nécessaires, reproposer l’aide
@@ -24092,11 +24147,13 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Prise en charge d’un trouble anxieux : vrai ou faux ? ⇒ Psychoéducation, TCC, ISRS au long cours, benzodiazépines brèves
 ~ Soigner un trouble anxieux : vrai ou faux ?
 ~ Anxieux chronique : quelle prise en charge ? Vrai ou faux ?
+~ Phobie ou panique depuis un an : que faire ? Vrai ou faux ?
 
 @ r61-rch-prev
 = Épidémiologie des rachialgies : vrai ou faux ? ⇒ Lombalgie : plus de 80 % des adultes au cours de la vie
 ~ Mal de dos : combien de personnes ? Vrai ou faux ?
 ~ Rachialgies en population : vrai ou faux ?
+~ « J’ai mal au dos, docteur » : que disent les chiffres ? Vrai ou faux ?
 
 @ lot-075-23
 = Tabac et troubles psychiatriques : vrai ou faux ? ⇒ Tabagisme très fréquent dans la schizophrénie, la dépression, les autres addictions
@@ -24300,6 +24357,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Associer chaque symptôme au groupe du TSPT ⇒ Appariement
 ~ Stress post-traumatique : à quel groupe appartient chaque symptôme ?
 ~ Relie chaque réaction au traumatisme à sa catégorie.
+~ Flash-back, sursauts, évitement des lieux : à quelle famille de symptômes appartiennent-ils ?
 
 @ r61-p66-perso-clusters
 = Associe chaque personnalité à son groupe DSM-5. ⇒ A bizarres, B émotionnels, C anxieux
@@ -24382,6 +24440,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Durée des symptômes psychotiques et diagnostic : appariez. ⇒ Appariement
 ~ Symptômes psychotiques : quel diagnostic selon la durée ?
 ~ Relie chaque durée de psychose à son diagnostic.
+~ Dix jours, trois mois ou un an de délire : quel diagnostic ?
 
 @ r61-tsom-k3-nm1
 = Associer chaque trouble à l’intervention non médicamenteuse ⇒ Appariement
@@ -24393,11 +24452,13 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Associe chaque trouble anxieux à sa technique de TCC. ⇒ Exposition, restructuration cognitive, affirmation de soi
 ~ Troubles anxieux : quelle technique de TCC pour chacun ?
 ~ Relie chaque anxiété à sa méthode de thérapie.
+~ Exposition, affirmation de soi : quel trouble anxieux pour chaque technique ?
 
 @ r61-p66-e3-tcc1
 = Technique de TCC et trouble cible : appariez. ⇒ Appariement
 ~ Thérapie comportementale : quel trouble pour chaque technique ?
 ~ Relie chaque exercice de TCC au trouble visé.
+~ Se salir sans se laver, monter en ascenseur : quel trouble traite-t-on ?
 
 @ r61-mict-i3-orient1
 = Associer chaque situation à son orientation ⇒ Appariement
@@ -25414,6 +25475,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Guillain-Barré : remets les phases d’évolution dans l’ordre. ⇒ Ordre
 ~ Paralysie ascendante aiguë : quelles phases se succèdent ?
 ~ Ordonne l’évolution d’un syndrome de Guillain-Barré.
+~ Plateau, récupération, extension d’un Guillain-Barré : dans quel ordre ?
 
 @ r61-sexn-phases
 = Ordonnez les quatre phases de la réponse sexuelle (Masters et Johnson). ⇒ Excitation
@@ -29954,12 +30016,14 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quel type d’atteinte abolit les réflexes et fait fondre le muscle ?
 ~ Pied tombant, réflexe achilléen absent, jambe amaigrie : quel type d’atteinte ?
 - Atteinte psychogène / Atteinte musculaire pure / Atteinte thalamique
+~ Hypotonie, crampes, réflexe rotulien aboli : à quel niveau siège la lésion ?
 
 @ r61-v71-091-12
 = Déficit prédominant aux extenseurs du bras avec trépidation : quelle origine ? ⇒ Centrale
 ~ Clonus du pied et réflexes diffusés : quelle origine au déficit ?
 ~ Main maladroite, réflexe tricipital polycinétique, orteil vers le haut : quelle origine ?
 - Radiculaire / Tronculaire / Psychogène
+~ Spasticité et signe de Babinski : quelle origine donner à cette parésie ?
 
 @ r61-v71-091-13
 = Déficit en L5 avec douleur en bandelette : quel siège ? ⇒ Racine
@@ -29997,6 +30061,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Section d’un nerf moteur : que devient le volume du muscle ?
 ~ Plâtre retiré après six semaines, pied tombant, loge amincie : quel signe ?
 - Œdème musculaire / Spasticité / Calcinose
+~ Mollet qui a perdu 3 cm de tour après une sciatique paralysante : quel terme ?
 
 @ r61-v71-063-13
 = Psychose agitée : quel sédatif s’ajoute volontiers au traitement de fond ? ⇒ Benzodiazépine
@@ -30239,6 +30304,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quel âge ouvre le RSA à une personne seule sans enfant ?
 ~ Célibataire, fin de droits au chômage : à quel âge l’assistante sociale l’inscrira-t-elle ?
 - 16 ans / 23 ans / 28 ans
+~ RSA d’un célibataire : quel âge minimal ?
 
 @ r61-v71-059-23
 = Taux inférieur à 80 %, emploi très difficile à garder : quelle fourchette ouvre l’AAH ? ⇒ 50 à 79 %
@@ -30275,6 +30341,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quel praticien peut imposer à l’entreprise un horaire allégé ?
 ~ Burn-out, reprise envisagée dans un mois : qui rencontrer avant ?
 - Médecin expert / Médecin légiste / Médecin inspecteur
+~ Reprise après épuisement professionnel : quel praticien aménage le poste ?
 
 @ r61-v71-066-44
 = Licenciement, puis tristesse et anhédonie constantes depuis trois semaines : quel diagnostic prime ? ⇒ Épisode dépressif caractérisé
@@ -30287,6 +30354,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Qui débute et surveille un ISRS dans un TAG habituel ?
 ~ Inquiète de tout depuis un an, dort mal : qui consulter en premier ?
 - L’urgentiste / Le psychologue scolaire / Le pharmacien
+~ Ruminations et tensions musculaires depuis huit mois : vers quel professionnel se tourner ?
 
 @ r61-v71-071-11
 = Anorexique de 20 ans : quels deux dangers mettent sa vie en jeu ? ⇒ Dénutrition et suicide
@@ -30305,18 +30373,21 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quelle petite boule du tarse reste ferme et indolore pendant des semaines ?
 ~ Bille sous la peau de la paupière, ni rouge ni sensible : qu’est-ce ?
 - Xanthélasma / Kyste de la conjonctive / Mollusque
+~ Nodule indolore du tarse, stable depuis un mois : quel diagnostic ?
 
 @ r61-v71-086-06
 = Glande de Meibomius obstruée depuis une semaine, non infectée : que conseiller ? ⇒ Compresses chaudes et massages
 ~ Quel soin quotidien aide une glande palpébrale à se vider ?
 ~ Bille de la paupière apparue lundi, vision normale : quels soins à la maison ?
 - Glaçons / Lunettes de soleil / Port de lentilles
+~ Nodule palpébral indolore et récent : quel traitement local proposer d’abord ?
 
 @ r61-v71-087-06
 = Rhinite traitée chaque matin par un spray, mouchoirs rosés : quel médicament irrite la cloison ? ⇒ Corticoïde nasal
 ~ Quel traitement local de l’allergie fait volontiers saigner la cloison ?
 ~ Allergique au pollen, saigne du nez depuis sa nouvelle ordonnance : quel coupable ?
 - Collyre / Bronchodilatateur / Vaccin sublingual
+~ Spray quotidien contre la rhinite allergique et épistaxis : quelle classe est en cause ?
 
 @ r61-v71-087-07
 = Ballonnet posé pour une épistaxis postérieure : quand l’ôter ? ⇒ 48 à 72 heures
@@ -30335,6 +30406,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quelle structure divise la parotide en deux lobes ?
 ~ Masse prétragienne, coin de la bouche tombant : quel nerf est envahi ?
 - Nerf lingual / Nerf vague / Nerf accessoire
+~ Chirurgie de la parotide : quelle structure le chirurgien redoute-t-il de léser ?
 
 @ r61-v71-090-49
 = Parotidite à staphylocoque après une chirurgie : quel terrain habituel ? ⇒ Sujet âgé déshydraté
@@ -30347,6 +30419,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Le canal de Sténon draine quelle glande ?
 ~ Oreillons d’un enfant, lobules écartés : quelle glande est enflée ?
 - Parathyroïde / Lacrymale / Amygdale
+~ Quelle est la plus volumineuse des glandes salivaires ?
 
 @ r61-v71-090-51
 = Cystadénolymphome du fumeur, parfois bilatéral : quel autre nom ? ⇒ Tumeur de Warthin
@@ -30371,6 +30444,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Par quel mécanisme un calcul fait-il gonfler une glande au repas ?
 ~ Sa joue double de volume devant un citron : que se passe-t-il ?
 - Allergie alimentaire / Spasme musculaire / Reflux gastrique
+~ Glande qui gonfle au repas puis se vide : que se passe-t-il dans son conduit ?
 
 @ r61-v71-090-55
 = Angle de la mâchoire bombé des deux côtés : quelle consigne identifie le masséter ? ⇒ Serrer les dents
@@ -30383,6 +30457,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quel examen au bout du doigt précède l’imagerie d’un déficit soudain ?
 ~ Le SAMU arrive devant un bras inerte : quel examen fait-il dans le camion ?
 - Gaz du sang / Bandelette urinaire / Ponction lombaire
+~ Sueurs, aphasie, hémiparésie d’un diabétique : quel test avant l’IRM ?
 
 @ r61-v71-091-19
 = Membre qui ne bouge plus par douleur, force conservée : vers quelle origine s’orienter ? ⇒ Cause ostéoarticulaire
@@ -30395,6 +30470,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quelle urgence vasculaire simule une paralysie d’une jambe ?
 ~ En FA sans anticoagulant, pied froid et inerte : quel diagnostic ?
 - Érysipèle / Phlegmatia / Claudication neurogène
+~ Douleur, pâleur, pouls absent, paresthésies, paralysie d’une jambe : quel diagnostic ?
 
 @ r61-v71-091-21
 = Faiblesse fonctionnelle d’une jambe : quel signe utilise l’extension involontaire de la hanche ? ⇒ Signe de Hoover
@@ -30425,6 +30501,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quelle imagerie du rachis précède toute décompression radiculaire ?
 ~ Fuites urinaires depuis ce matin, jambes faibles : quelle imagerie cette nuit ?
 - Électromyogramme / Scanner cérébral / Myélographie demain
+~ Hypoesthésie périnéale et lombosciatique : par quelle imagerie confirmer ?
 
 @ r61-v71-093-23
 = Décompression à J5 d’une hernie géante : quel handicap persiste le plus ? ⇒ Troubles sphinctériens
@@ -30443,6 +30520,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Qui décomprime les racines sacrées ?
 ~ Hernie L4-L5 occupant tout le canal, vessie paralysée : qui appeler ?
 - Neurologue / Chirurgien vasculaire / Gastro-entérologue
+~ Racines sacrées comprimées en pleine nuit : qui doit opérer ?
 
 @ r61-v71-093-26
 = Paraplégie récente : quel médicament prévient la phlébite ? ⇒ Héparine à dose préventive
@@ -30479,6 +30557,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quelle céphalée réveille à heure fixe pendant quelques semaines par an ?
 ~ 30 ans, se cogne la tête au mur, paupière tombante : quelle maladie ?
 - Glaucome aigu / Sinusite sphénoïdale / Hémicrânie paroxystique
+~ Céphalée trigémino-autonomique la plus fréquente, 15 à 180 minutes : laquelle ?
 
 @ r61-v71-099-08
 = Décharges électriques de la joue en se brossant les dents : quelle imagerie prévoir ? ⇒ IRM cérébrale
@@ -30491,12 +30570,14 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quelle vascularite rend le peigne insupportable après 70 ans ?
 ~ 77 ans, mal en mâchant, amaigrie, CRP à 100 : quel diagnostic ?
 - Maladie de Takayasu / Maladie de Behçet / Arthrose cervicale
+~ Artérite à cellules géantes : quel est son autre nom ?
 
 @ r61-v71-090-56
 = Un doigt sous la langue, l’autre sous la mâchoire : quelle glande palpe-t-on ? ⇒ Submandibulaire
 ~ Quelle glande se vide par le canal de Wharton ?
 ~ Boule sous la mâchoire qui grossit en mangeant un citron : quelle glande ?
 - Lacrymale / Parathyroïde / Glande labiale
+~ Lithiase salivaire : quelle glande est la plus souvent touchée ?
 
 @ r61-v71-090-57
 = Masse prétragienne dure et paralysie du visage du même côté : quelle conclusion ? ⇒ Cancer parotidien
@@ -30515,6 +30596,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quel geste protège une vessie devenue insensible ?
 ~ Anesthésie en selle, ventre tendu, n’a pas uriné depuis 14 heures : quel geste ?
 - Diurétique / Lavement / Alphabloquant
+~ Queue de cheval et globe à 800 mL : que faire tout de suite aux urgences ?
 
 @ r61-v71-054-09
 = Écolier boiteux depuis un mois, noyau fémoral aplati et dense : quelle maladie ? ⇒ Maladie de Legg-Perthes-Calvé
@@ -30551,24 +30633,28 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quel facteur de risque modifiable vise tout traitement du glaucome ?
 ~ « À quoi servent mes gouttes ? », champ visuel altéré : quel but expliquer ?
 - Assécher la rétine / Corriger la myopie / Épaissir la cornée
+~ Ralentir un glaucome chronique : sur quel paramètre agir ?
 
 @ r61-v71-084-16
 = GPAO récent, asthmatique : quelle goutte unique du soir prescrire ? ⇒ Collyre prostaglandine
 ~ Quelle classe locale, en une goutte par jour, ouvre le traitement du GPAO ?
 ~ Pression à 26 mmHg, BPCO sévère : quel traitement local choisir ?
 - Acétazolamide oral / Mydriatique / Antihistaminique
+~ GPAO débutant : quelle famille de gouttes en premier ?
 
 @ r61-v71-084-17
 = Latanoprost débuté il y a quinze jours : quelle gêne banale signale le patient ? ⇒ Hyperhémie conjonctivale
 ~ Quel effet local fait souvent abandonner un analogue de prostaglandine ?
 ~ « Depuis ces gouttes, on me croit fatigué », vue stable : quel effet ?
 - Taies de cornée / Sécheresse buccale / Bradycardie
+~ Analogue de prostaglandine et œil rouge non douloureux : comment nommer cet effet ?
 
 @ r61-v71-084-18
 = Glaucome suivi : quel examen dit si la vision périphérique se dégrade ? ⇒ Champ visuel
 ~ Quel examen fonctionnel complète l’OCT des fibres ?
 ~ Points lumineux dans une coupole, bouton à presser : quel examen passe-t-il ?
 - Test d’Ishihara / Fond d’œil / Réfraction
+~ GPAO : par quel examen suivre le retentissement fonctionnel ?
 
 @ r61-v71-084-19
 = Traitement d’un seul œil par latanoprost : que voit-on en quelques mois ? ⇒ Pousse et pigmentation
@@ -30593,6 +30679,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ À quel rythme contrôler une pression bien équilibrée ?
 ~ « Je vois bien, est-ce utile de revenir ? », sous collyre : quel rythme fixer ?
 - Tous les 3 ans / Tous les 15 jours / Tous les 10 ans
+~ Glaucome stable sous traitement : quel espacement des consultations ?
 
 @ r61-v71-084-23
 = Latanoprost : par quelle voie l’humeur aqueuse sort-elle davantage ? ⇒ Écoulement uvéoscléral accru

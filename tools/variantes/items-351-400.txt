@@ -119,6 +119,7 @@
 ~ Délire dangereux, refus de soins, aucun proche : quelle mesure ?
 ~ Sans tiers et en danger : sous quel régime l’hospitaliser ?
 - Tutelle / Plainte pénale
+~ Voyageur isolé, délirant, menaçant pour lui-même : quel régime de soins ?
 
 @ r61-agit-hallu
 = Hallucination psychosensorielle ou intrapsychique ? ⇒ Psychosensorielle : perçue par les sens ; intrapsychique : sans sensorialité
@@ -1675,12 +1676,14 @@ x Seuls les dépressifs se suicident ⇄ On peut se suicider sans dépression
 = Occlusion intestinale : bilan biologique ? ⇒ Ionogramme et créatinine ; Lactates ; Bilan préopératoire
 ~ Intestin bouché : quelle prise de sang ?
 ~ Occlusion : que demander au laboratoire ?
+~ Ventre distendu, vomissements fécaloïdes : que demander en biologie ?
 
 @ r61-occ-c-bio2
 = Occlusion avec vomissements : trouble ionique fréquent ? ⇒ Hypokaliémie
 ~ Il vomit depuis deux jours, intestin bloqué : quel trouble du sang ?
 ~ Vomissements d’occlusion : quel ion baisse souvent ?
 - Hypernatrémie isolée / Hyperphosphatémie
+~ Sonde gastrique ramenant 2 litres : quelle anomalie de l’ionogramme attendre ?
 
 @ r61-occ-cardinaux
 = Quatre signes cardinaux du syndrome occlusif ? ⇒ Douleur abdominale ; Vomissements ; Arrêt des matières et des gaz ; Météorisme
@@ -2541,6 +2544,7 @@ x Elle lève une strangulation ⇄ Elle ne lève pas une strangulation
 = Associe chaque examen à son indication dans une hémorragie digestive. ⇒ Angioscanner, artériographie, vidéocapsule, scintigraphie
 ~ Hémorragie digestive : quel examen, pour quoi faire ?
 ~ Relie chaque examen à son utilité.
+~ Angioscanner, artériographie, vidéocapsule : que peut chacun devant un saignement ?
 
 @ lot-355-11
 = Signes de gravité d’une hémorragie digestive chez l’adulte ? ⇒ Pression artérielle systolique inférieure à 90 mmHg ; Fréquence cardiaque supérieure à 100/min ; Syncope ; Cirrhose
@@ -3423,6 +3427,7 @@ x Une diarrhée l’exclut ⇄ Une diarrhée est possible
 = Associer la position de l’appendice au tableau trompeur. ⇒ Appariement
 ~ Appendice mal placé : quel faux tableau ?
 ~ Relie chaque position de l’appendice au signe qui trompe.
+~ Appendicite sans douleur en fosse iliaque droite : quel tableau selon la position ?
 
 @ r61-app-s-img1
 = Homme jeune avec tableau d’appendicite typique : imagerie ? ⇒ Pas indispensable
@@ -4133,6 +4138,7 @@ x Un enfant qui ne bouge plus va mieux ⇄ Un enfant figé dans son lit inquièt
 ~ Ventre de bois mais tension stable : quelle image ?
 ~ Péritonite : quel examen trouve le trou et sa cause ?
 - Échographie cardiaque / Coloscopie
+~ Contracture généralisée, PA à 130/80 : quel examen avant le bloc ?
 
 @ r61-peri-c-ima2
 = Péritonite clinique évidente, patient instable : conduite ? ⇒ Bloc opératoire sans imagerie
@@ -4145,6 +4151,7 @@ x Un enfant qui ne bouge plus va mieux ⇄ Un enfant figé dans son lit inquièt
 ~ Enceinte et ventre de bois : quelle image choisir ?
 ~ Péritonite pendant la grossesse : comment éviter les rayons ?
 - Scintigraphie / Radio du thorax seule
+~ 22 SA et défense généralisée : quelle imagerie privilégier ?
 
 @ r61-peri-e-mort1
 = Péritonite généralisée : mortalité approximative ? ⇒ 10 à 20 %
@@ -4225,6 +4232,7 @@ x Un enfant qui ne bouge plus va mieux ⇄ Un enfant figé dans son lit inquièt
 = Péritonite : facteurs de gravité ? ⇒ Choc septique ; Délai de prise en charge > 24 h ; Troubles de coagulation ; Détresse respiratoire
 ~ Péritonite : qu’est-ce qui la rend plus grave ?
 ~ Quels éléments assombrissent une péritonite ?
+~ Péritonite opérée cette nuit : quels éléments annoncent un mauvais pronostic ?
 
 @ r61-peri-q2-bio1
 = Biologie devant une péritonite : vrai ou faux ? ⇒ Vrai/Faux
@@ -4543,6 +4551,7 @@ x Le ventre respire normalement ⇄ Le ventre ne suit plus la respiration
 = Associe chaque examen d’imagerie à son objectif. ⇒ Échographie précoce : lithiase ; scanner 72-96 h : gravité ; scanner immédiat si doute
 ~ Pancréatite : quelle image, à quel moment, pour quoi ?
 ~ Relie chaque imagerie du pancréas à son but.
+~ Écho à l’admission, scanner plus tard : que cherche-t-on à chaque fois ?
 
 @ lot-358-11
 = Autres causes de pancréatite aiguë à rechercher ? ⇒ Hypertriglycéridémie supérieure à 10 g/L ; Hyperparathyroïdie primaire ; Azathioprine ; Tumeur intracanalaire papillaire et mucineuse
@@ -6450,12 +6459,14 @@ x Le tabac n’a pas d’influence ⇄ Le tabac augmente les récidives
 = Situations urgentes devant une épaule douloureuse ? ⇒ Rupture traumatique chez un sujet de 45 ans ; Épaule hyperalgique sur calcification ; Impossibilité d’élever le bras après une chute
 ~ Épaule douloureuse : quand agir vite ?
 ~ Quelles épaules ne peuvent pas attendre ?
+~ Épaule vue aux urgences : quels tableaux exigent une action rapide ?
 
 @ r61-pa-coiffe-urg2
 = Élévation active impossible, passive normale après une chute : diagnostic ? ⇒ Rupture de la coiffe
 ~ Il ne lève plus le bras seul, mais on le lève sans peine : quel diagnostic ?
 ~ Pseudo-paralysie de l’épaule après une chute : quelle cause ?
 - Fracture de la clavicule / Syndrome du canal carpien
+~ Chute à ski, abduction active nulle, mobilité passive complète : quelle lésion ?
 
 @ r61-pa-d3-lux1
 = Luxation antéro-inférieure d’épaule, imagerie : vrai ou faux ? ⇒ Vrai/Faux
@@ -7535,6 +7546,7 @@ x On traite sans reprendre au bloc ⇄ Une reprise au bloc est en général néc
 = Fracture de l’extrémité inférieure du radius : à rechercher avant tout geste ? ⇒ Compression du nerf médian ; Ouverture cutanée ; Fracture du scaphoïde ; Luxation du carpe
 ~ Poignet déformé : que vérifier avant de réduire ?
 ~ Fracture du poignet : quelles lésions associées chercher ?
+~ Dos de fourchette aux urgences : quelles complications dépister avant la réduction ?
 
 @ r61-frac-q3-dec1
 = Fracture du fémur proximal du sujet âgé : complications de décubitus à prévenir ? ⇒ Escarres ; Thrombose veineuse profonde ; Pneumopathie d’inhalation ; Fécalome
@@ -7898,6 +7910,7 @@ x On attend une semaine pour opérer ⇄ On opère si possible dans les 48 heure
 = Fractures de l’enfant évocatrices de maltraitance ? ⇒ Fractures de côtes postérieures ; Fracture métaphysaire en anse de seau ; Fractures d’âges différents
 ~ Quelles fractures d’enfant ne collent pas avec une chute banale ?
 ~ Nourrisson fracturé : quelles lésions font penser à des coups ?
+~ Radiographies d’un bébé de 4 mois : quelles fractures accusent un adulte ?
 
 @ r61-frenf-g3-dec1
 = Classification des décollements épiphysaires de l’enfant ? ⇒ Salter et Harris
@@ -9948,6 +9961,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 = Facteurs favorisant une tendinopathie ? ⇒ Fluoroquinolones ; Gestes répétitifs ; Âge ; Spondyloarthrite
 ~ Pourquoi un tendon devient-il douloureux ?
 ~ Tendinopathie : quels facteurs l’expliquent ?
+~ Tendon d’Achille douloureux à 60 ans : quelles circonstances favorisantes rechercher ?
 
 @ r61-peri-c3-asth1
 = Péritonite asthénique : présentation ? ⇒ Altération de l’état général ; Troubles du transit ; Défaillance d’organe d’emblée
@@ -10191,11 +10205,13 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 = Suspicion chez l’enfant et imagerie : appariez. ⇒ Appariement
 ~ Ventre aigu de l’enfant : quelle imagerie pour chaque suspicion ?
 ~ Relie chaque urgence digestive de l’enfant à son examen.
+~ Nourrisson qui se tord de douleur ou vomit vert : quel examen demander ?
 
 @ lot-363-06
 = Associe chaque stade de Garden à sa description. ⇒ I : engrenée en valgus ; II : non déplacée ; III : déplacée, travées en varus ; IV : déplacement complet, travées parallèles
 ~ Col du fémur : que décrit chaque stade de Garden ?
 ~ Relie chaque stade de Garden à son déplacement.
+~ Garden I, II, III, IV : quel déplacement pour chacun ?
 
 @ lot-363-19
 = Associe chaque complication à sa période. ⇒ Immédiate : ouverture, médian ; secondaire : déplacement, SDRC ; tardive : cal vicieux, rupture du long extenseur du pouce
@@ -10370,6 +10386,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 = Pneumothorax spontané primaire ou secondaire ? ⇒ Primaire : poumon sain, homme jeune longiligne fumeur ; secondaire : poumon pathologique
 ~ Air dans la plèvre sans traumatisme : forme primaire ou secondaire ?
 ~ Que suggère chaque élément : pneumothorax primaire ou secondaire ?
+~ Grand jeune homme mince ou fumeur emphysémateux : quel type de pneumothorax ?
 
 @ lot-364-08
 = Traitement orthopédique ou chirurgical en première intention ? ⇒ Orthopédique : la majorité ; chirurgical : fractures articulaires déplacées, ouvertes, instables
@@ -11648,12 +11665,14 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quelle sonorité traduit l’air accumulé dans les anses ?
 ~ Ventre rond, tendu, plus de gaz depuis hier, vous percutez : quel son ?
 - Matité des flancs / Silence complet / Frottement
+~ Abdomen distendu d’une occlusion colique : que perçoit la main qui percute ?
 
 @ r61-v71-354-30
 = Douleur, vomissements, arrêt des matières et des gaz, météorisme : combien de signes ? ⇒ 4
 ~ Syndrome occlusif : combien de signes retenir ?
 ~ L’externe cite douleur, vomissements et arrêt des gaz : combien aurait-il dû en citer ?
 - 1 / 5 / 8
+~ Occlusion : combien de symptômes composent le tableau classique ?
 
 @ r61-v71-354-31
 = Occlusion sans atteinte vasculaire : quel rythme a la douleur ? ⇒ Colique, par vagues
@@ -11965,6 +11984,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Que cherchent les clichés du squelette entier chez un nourrisson fracturé ?
 ~ Trois mois, fémur cassé, récits contradictoires : que suspecter ?
 - Scorbut / Accident obstétrical / Tumeur osseuse
+~ Fracture diaphysaire avant l’âge de la marche : quelle cause craindre ?
 
 @ r61-v71-364-09
 = Plâtre serré, enfant qui place un curseur : dès quel âge est-ce fiable ? ⇒ 6 ans
@@ -11977,6 +11997,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quelle classification en cinq types prédit un trouble de croissance ?
 ~ Cheville de 12 ans, trait à travers la physe : comment la classer ?
 - Weber / Schatzker / Neer
+~ Décollement épiphysaire : par quelle classification le décrire ?
 
 @ r61-v71-367-03
 = Pic de pollution hivernal : quelles particules franchissent les bronchioles ? ⇒ PM2,5

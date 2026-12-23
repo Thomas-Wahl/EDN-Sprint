@@ -4538,6 +4538,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Où repérer une étude terminée mais jamais parue ?
 ~ Méta-analyse de cinq études toutes favorables : où chercher les manquantes ?
 - Annuaire hospitalier / Manuel de référence / Réseau social
+~ Études négatives restées dans un tiroir : où retrouver leur trace ?
 
 @ r61-v71-lca-182
 = Thèses, rapports et congrès oubliés d’une revue : quelles sources manquent ? ⇒ Littérature grise
@@ -4565,6 +4566,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Où vérifier qu’une revue systématique identique n’est pas en cours ?
 ~ « CRD42024… » dans la section méthodes : de quel registre vient ce numéro ?
 - OpenGrey / Scopus / LiSSa
+~ Protocole de revue systématique à déclarer d’avance : sur quel registre ?
 
 @ r61-v71-lca-186
 = Désaccord sur l’inclusion d’un article : entre qui se fait l’arbitrage ? ⇒ Deux lecteurs indépendants
@@ -4578,6 +4580,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Quelle base utilise le thésaurus Emtree ?
 ~ Revue sur un anticoagulant, PubMed déjà interrogé : quelle base ajouter en priorité ?
 - Légifrance / Vidal / ERIC
+~ Équation adaptée de MeSH vers Emtree : quelle base interroge-t-on ?
 
 @ r61-v71-lca-188
 = Étude de Wakefield liant vaccin ROR et autisme : quel sort en 2010 ? ⇒ Rétractation
@@ -4647,6 +4650,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Pourquoi un moteur personnalisé convient-il mal à une revue systématique ?
 ~ Deux internes, même mot sur Google Scholar, deux listes : quel défaut ?
 - Recherche illégale / Recherche incomplète en français / Recherche trop récente
+~ Résultats triés par un algorithme opaque : pourquoi est-ce gênant pour une revue ?
 
 @ r61-v71-lca-198
 = Bouton « Cited by » d’une base : que montre-t-il ? ⇒ Articles qui citent l’étude
@@ -5237,6 +5241,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Pourquoi déconseille-t-on l’opérateur qui exclut un mot ?
 ~ Étude sur hommes et femmes disparue après « NOT men » : quel défaut ?
 - Ralentissement du site / Traduction automatique / Tri par date perdu
+~ Équation avec NOT « animals » : quel risque pour les études mixtes ?
 
 @ r61-v71-lca-292
 = Trois mille articles sur un traitement : quel type d’étude cocher d’abord ? ⇒ Essais randomisés
@@ -5278,6 +5283,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Quelle grille prépare un essai, quand CONSORT en rapporte les résultats ?
 ~ Dossier à soumettre au CPP, plan statistique à écrire : quelle grille ?
 - CARE / STARD / SQUIRE
+~ Rédaction d’un protocole d’essai randomisé : quelle liste de contrôle suivre ?
 
 @ r61-v71-lca-298
 = Courriel flatteur, publication garantie en trois jours contre 900 € : quel type de revue ? ⇒ Revue prédatrice
@@ -5291,6 +5297,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Quelle grille note la qualité d’une recommandation en six domaines ?
 ~ Société savante financée par un laboratoire, recommandation douteuse : quelle grille ?
 - STARD / COREQ / STROBE
+~ Deux recommandations contradictoires : quel outil compare leur rigueur ?
 
 @ r61-v71-lca-300
 = Le résumé vante un critère secondaire, le texte avoue l’échec : que risque le lecteur pressé ? ⇒ Conclusion enjolivée
@@ -5304,6 +5311,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Quelles règles disent qui mérite d’être auteur ?
 ~ Rédacteur payé par l’industrie, absent de la signature : quelles règles s’appliquent ?
 - Critères de Jungner / Critères PICO / Critères d’inclusion
+~ Doctorant oublié, mécène cité comme auteur : à quelles règles se reporter ?
 
 @ r61-v71-lca-302
 = Article de biologie : quelle place occupe souvent le chef d’équipe ? ⇒ La dernière

@@ -527,6 +527,7 @@ x Un ventre souple exclut le cancer ⇄ Un examen normal n’exclut pas le cance
 ~ Mélanome à 0,8 mm d’épaisseur : combien retirer autour ?
 ~ Breslow à 0,8 mm : quelle marge de reprise ?
 - 2 cm / 3 cm
+~ Mélanome de 0,8 mm au compte rendu : quelle marge pour la reprise ?
 
 @ r61-tcut-formes
 = Associe chaque forme de mélanome à sa présentation. ⇒ SSM : fréquent ; nodulaire : rapide ; Dubreuilh : visage âgé ; acral : paume, plante, ongle
@@ -771,6 +772,7 @@ x Les cabines UV préparent la peau sans risque ⇄ Les cabines UV augmentent le
 ~ Journée à la plage : quand réappliquer la protection ?
 ~ Protection solaire : au bout de combien de temps recommencer l’application ?
 - Toutes les 12 heures / Un jour sur deux / Seulement le matin
+~ Randonnée en plein soleil : quel intervalle entre deux applications de crème ?
 
 @ r61-v70-302-01
 = Verrue vulgaire : siège le plus fréquent ? ⇒ Dos des mains et doigts
@@ -2041,6 +2043,7 @@ x Elle disparaît toute seule ⇄ Elle s’aggrave peu à peu
 = Métastase osseuse inaugurale : enquête étiologique ? ⇒ Électrophorèse des protéines sériques ; PSA chez l’homme ; Biopsie osseuse si primitif inconnu
 ~ Os troué par une métastase : comment trouver l’origine ?
 ~ Fracture sur métastase, cancer inconnu : quel bilan ?
+~ Vertèbre lytique à 66 ans, aucun cancer connu : quels examens demander ?
 
 @ r61-tos-h3-rad1
 = Radiographie d’une tumeur osseuse : signes d’agressivité ? ⇒ Spicules perpendiculaires ; Éperon de Codman ; Limites floues
@@ -2162,6 +2165,7 @@ x Une tumeur de l’os se biopsie n’importe où ⇄ La biopsie se fait en cent
 = Métastase osseuse révélatrice : enquête étiologique ? ⇒ Palpation des seins et de la thyroïde ; Toucher rectal et PSA ; Électrophorèse des protéines ; Scanner thoraco-abdomino-pelvien
 ~ Métastase osseuse sans cancer connu : que palper, que demander ?
 ~ Cinq cancers aiment l’os : comment les chercher ?
+~ Lésion osseuse secondaire inexpliquée : quels gestes et dosages simples ?
 
 @ r61-tos-v-meta
 = Métastases osseuses condensantes chez un homme : primitif probable ? ⇒ Prostate
@@ -9341,6 +9345,7 @@ x Au-dessus de 10 g/dL on transfuse souvent ⇄ Au-dessus de 10 g/dL on transfus
 ~ Avant des globules : que vérifie-t-on deux fois ?
 ~ Deux prises de sang séparées avant transfusion : pour quel examen ?
 - Test de grossesse / Sérologie VIH
+~ Deux tubes prélevés à deux moments : que veut-on sécuriser avant les CGR ?
 
 @ r61-tf-ov4-avk1
 = Sous AVK, INR à {3-6}, hématome intracrânien : traitement ? ⇒ CCP et vitamine K
@@ -9437,6 +9442,7 @@ x Au-dessus de 10 g/dL on transfuse souvent ⇄ Au-dessus de 10 g/dL on transfus
 ~ Femme de {17-41} ans qui saigne à mort, groupe inconnu : quels globules ?
 ~ Jeune femme, hémorragie, aucun groupe : quelle poche de globules ?
 - B RH:1 / AB RH:-1
+~ Accident de la route, 25 ans, choc hémorragique, aucune carte : quels culots globulaires ?
 
 @ r61-tf-qualif
 = Associe chaque qualification ou transformation à son indication ⇒ Appariement qualifications des CGR
@@ -9461,6 +9467,7 @@ x Au-dessus de 10 g/dL on transfuse souvent ⇄ Au-dessus de 10 g/dL on transfus
 = Durée de validité habituelle d’une RAI avant transfusion ? ⇒ 72 heures
 ~ RAI : combien de temps le résultat est-il valable ?
 ~ Place la durée de validité d’une RAI.
+~ Agglutinines irrégulières négatives lundi matin : jusqu’à quand ce résultat vaut-il ?
 
 @ r61-tf-regles
 = Groupe de CGR transfusable en urgence vitale immédiate sans groupe connu ? ⇒ O négatif
@@ -9473,6 +9480,7 @@ x Au-dessus de 10 g/dL on transfuse souvent ⇄ Au-dessus de 10 g/dL on transfus
 ~ Groupes sanguins : qui peut recevoir quoi ?
 ~ Transfusion et ABO : tri du vrai et du faux.
 + Un receveur O ne reçoit que des CGR O ⇄ Un receveur O peut recevoir des CGR A
+~ Patient de groupe A : que peut-on lui passer ? Vrai ou faux ?
 
 @ r61-tf-rh
 = Antigènes érythrocytaires à respecter, avec l’ABO, chez une femme jeune ? ⇒ RH et Kell
@@ -10098,6 +10106,7 @@ x On transfuse d’emblée une anémie bien tolérée ⇄ On traite d’abord la
 = INR cible sous AVK pour une fibrillation atriale ou une MTEV ? ⇒ Entre 2 et 3
 ~ FA sous warfarine : quel INR viser ?
 ~ AVK pour phlébite : quelle cible d’INR ?
+~ Warfarine pour une fibrillation atriale : entre quelles bornes garder l’INR ?
 
 @ r61-med-b3-nal1
 = Naloxone dans un surdosage en morphine : modalités ? ⇒ Titration intraveineuse ; Surveillance prolongée ; Objectif : fréquence respiratoire correcte
@@ -10142,11 +10151,13 @@ x Elles améliorent la mémoire ⇄ Elles peuvent troubler la mémoire
 = Anticoagulation orale : facteurs de risque hémorragique ? ⇒ Association à un AINS ; Insuffisance rénale ; Antécédent hémorragique
 ~ Anticoagulé : qu’est-ce qui augmente le risque de saigner ?
 ~ Quels éléments font craindre une hémorragie sous anticoagulant ?
+~ Apixaban chez un patient de 82 ans : quels éléments majorent le danger hémorragique ?
 
 @ r61-med-c3-induc1
 = Sous AVK : médicaments faisant baisser l’INR ? ⇒ Rifampicine ; Carbamazépine ; Millepertuis
 ~ INR qui chute sous AVK : quels médicaments en cause ?
 ~ Quels médicaments rendent un AVK moins efficace ?
+~ INR tombé de 2,5 à 1,3 : quelles nouvelles prescriptions suspecter ?
 
 @ r61-med-cortico
 = Mesures associées à une corticothérapie générale prolongée ? ⇒ Calcium et vitamine D ; Surveillance glycémique ; Ivermectine si séjour en zone tropicale ; Décroissance progressive
@@ -11109,6 +11120,7 @@ x Le sport augmente le besoin d’insuline ⇄ Le sport diminue le besoin d’in
 = Range chaque rythme : choquable ou non choquable ? ⇒ Choquables : FV, TV sans pouls
 ~ Arrêt cardiaque : faut-il choquer ce tracé ?
 ~ Trie ces tracés d’arrêt cardiaque.
+~ Le scope s’allume pendant le massage : pour quels tracés délivrer un choc ?
 
 @ r61-acr-arret
 = Éléments qui orientent vers l’arrêt de la réanimation ? ⇒ Asystolie persistante plus de 20 minutes ; Absence de cause réversible ; Directives anticipées refusant la réanimation
@@ -11290,6 +11302,7 @@ x On masse à 60 par minute ⇄ On masse à 100-120 par minute
 = Associe chaque paramètre pédiatrique à sa valeur ⇒ Profondeur : un tiers du thorax
 ~ Masser un enfant : quel chiffre pour quoi ?
 ~ Relie chaque réglage de la RCP pédiatrique à sa valeur.
+~ Enfant de 4 ans en arrêt : profondeur, rapport, technique, quelles valeurs ?
 
 @ r61-acr-ped-epi
 = Vrai ou faux sur l’arrêt cardiaque de l’enfant ⇒ Surtout le nourrisson, cause respiratoire
@@ -11916,6 +11929,7 @@ x On masse avec les deux mains chez le nourrisson ⇄ On masse avec les doigts o
 = Choc anaphylactique réfractaire à l’adrénaline IM : mesures ? ⇒ Adrénaline IV titrée ; Remplissage vasculaire ; Glucagon si bêtabloquant
 ~ Deux injections d’adrénaline IM et toujours en choc : que faire ?
 ~ Allergie grave qui ne cède pas : quelles mesures ajouter ?
+~ PA à 60 après deux doses intramusculaires d’adrénaline : quelle suite ?
 
 @ r61-choc-h3-def1
 = Paramètre et seuil évocateur de choc : appariez. ⇒ Appariement
@@ -11967,6 +11981,7 @@ x On masse avec les deux mains chez le nourrisson ⇄ On masse avec les doigts o
 ~ Adrénaline et anaphylaxie : que sais-tu ?
 ~ Injecter l’adrénaline à un adulte : tri du vrai et du faux.
 + Dose de 0,5 mg par voie intramusculaire ⇄ Dose de 5 mg par voie intramusculaire
+~ Piqûre de guêpe, collapsus : comment injecter l’adrénaline ? Vrai ou faux ?
 
 @ r61-choc-n2-pec1
 = État de choc : cibles et remplissage, vrai ou faux ? ⇒ Vrai/Faux
@@ -13315,6 +13330,7 @@ x On assoit le blessé pour l’examiner ⇄ On garde le blessé allongé, tête
 ~ Mâchoire cassée des deux côtés devant : quel danger immédiat ?
 ~ La langue n’est plus tenue en avant : que risque le blessé ?
 - Cécité brutale / Surdité
+~ Chute de vélo sur le menton, fracture bifocale antérieure : quel danger respiratoire ?
 
 @ r61-tf-g3-oeil1
 = Fracture du plancher avec incarcération musculaire : délai chirurgical ? ⇒ Dans les 24 à 48 heures
@@ -13340,6 +13356,7 @@ x On assoit le blessé pour l’examiner ⇄ On garde le blessé allongé, tête
 = Fracture du zygoma : signes cliniques ? ⇒ Effacement de la pommette ; Hypoesthésie infra-orbitaire ; Limitation de l’ouverture buccale
 ~ Pommette enfoncée : que trouve-t-on ?
 ~ Choc sur la pommette : quels signes d’une fracture ?
+~ Coup de coude sous l’œil au basket : quels éléments d’une fracture du malaire ?
 
 @ r61-tf-h-dent1
 = Expulsion d’une dent définitive : vrai ou faux ? ⇒ Réimplantation idéalement en moins d’une heure
@@ -13438,6 +13455,7 @@ x La dent remise tient seule ⇄ Une contention la maintient quelques jours
 = Quels signes évoquent une fracture de la mandibule ? ⇒ Trouble de l’articulé dentaire ; Hypoesthésie de la lèvre inférieure ; Trismus
 ~ Mâchoire cassée : à quoi le voit-on ?
 ~ Coup sur la mâchoire : quels signes de fracture ?
+~ « Mes dents ne s’emboîtent plus » après un coup de poing : quels autres signes ?
 
 @ r61-tf-n2-pec1
 = Traumatisme crânien de l’enfant : vrai ou faux ? ⇒ Vrai/Faux
@@ -13451,6 +13469,7 @@ x Tout enfant a un scanner ⇄ Le scanner se réserve aux enfants à risque
 = Signes évocateurs de traumatisme crânien non accidentel du nourrisson ? ⇒ Hématomes sous-duraux multiples ; Histoire incohérente ; Hémorragies rétiniennes ; Retard de consultation
 ~ Bébé secoué : quels indices ?
 ~ Quand penser qu’un traumatisme de bébé n’est pas un accident ?
+~ Nourrisson de 4 mois, malaise et convulsions, récit flou : quelles lésions accusent ?
 
 @ r61-tf-n2-urg1
 = Traumatisé facial : exophtalmie tendue et baisse visuelle. Geste urgent ? ⇒ Canthotomie latérale
@@ -14659,6 +14678,7 @@ x Une bouche intacte exclut une brûlure de l’œsophage ⇄ Une bouche intacte
 ~ À quel âge un enfant avale-t-il un produit ménager par accident ?
 ~ Intoxication accidentelle à la maison : quelle tranche d’âge surtout ?
 - 13 à 17 ans / Nouveau-né
+~ Berlingot de lessive avalé : quel âge a typiquement la victime ?
 
 @ r61-enfant-dangereux
 = Quels médicaments peuvent être mortels chez l’enfant à un seul comprimé ? ⇒ Méthadone ; Inhibiteur calcique ; Sulfamide hypoglycémiant
@@ -14751,6 +14771,7 @@ x Une bouche intacte exclut une brûlure de l’œsophage ⇄ Une bouche intacte
 = Quelles mesures préviennent les intoxications domestiques de l’enfant ? ⇒ Rangement en hauteur ou sous clé ; Bouchons de sécurité ; Ne jamais transvaser dans une bouteille alimentaire
 ~ Enfants et produits toxiques : comment éviter l’accident ?
 ~ Maison avec un petit enfant : quelles précautions contre les intoxications ?
+~ Berlingots de lessive et médicaments à portée de main : que corriger à la maison ?
 
 @ r61-protection
 = Événement chimique : quelles mesures de protection pour les soignants ? ⇒ Équipement de protection individuelle ; Décontamination avant l’hôpital ; Déshabillage des victimes
@@ -19247,6 +19268,7 @@ x Elle remplace le traitement de l’anévrisme ⇄ L’anévrisme doit être tr
 = Associe chaque situation à son type de syncope ⇒ Appariement des mécanismes de syncope
 ~ Il tombe en urinant, en se rasant, debout : quelle syncope ?
 ~ Relie la situation à la syncope.
+~ Miction, col serré, lever brutal, effort : quel mécanisme de syncope ?
 
 @ r61-syn-cnep
 = Crise prolongée, yeux fermés résistant à l’ouverture, mouvements asynchrones : quel diagnostic ? ⇒ Crise non épileptique psychogène
@@ -19264,6 +19286,7 @@ x Elle remplace le traitement de l’anévrisme ⇄ L’anévrisme doit être tr
 = Causes à rechercher devant une crise épileptique inaugurale de l’adulte ? ⇒ Hyponatrémie ; Sevrage alcoolique ; Hypoglycémie ; Tumeur cérébrale
 ~ Première crise d’épilepsie d’un adulte : que chercher ?
 ~ Il convulse pour la première fois à {40-65} ans : quelles causes ?
+~ Convulsion inaugurale aux urgences : quelles origines vérifier au bilan ?
 
 @ r61-syn-crise-pec2
 = Antiépileptique de première intention d’une épilepsie généralisée chez une femme en âge de procréer ? ⇒ Lamotrigine
@@ -19275,6 +19298,7 @@ x Elle remplace le traitement de l’anévrisme ⇄ L’anévrisme doit être tr
 = Range chaque argument : crise épileptique ou syncope ? ⇒ Crise : morsure latérale, confusion prolongée ; syncope : pâleur, récupération rapide
 ~ Crise d’épilepsie ou syncope : que dit ce signe ?
 ~ Classe chaque détail de la perte de connaissance.
+~ Langue mordue sur le côté, pâleur, confusion longue : crise ou syncope ?
 
 @ r61-syn-d-cv1
 = Syncope à l’effort chez un sportif avec souffle : cause à évoquer ? ⇒ Cardiomyopathie hypertrophique obstructive
@@ -19448,6 +19472,7 @@ x Elle remplace le traitement de l’anévrisme ⇄ L’anévrisme doit être tr
 = Associer chaque élément d’un malaise à l’avis requis ⇒ Appariement
 ~ Malaise : à quel spécialiste adresser ? Relie.
 ~ Relie chaque indice du malaise au bon spécialiste.
+~ Malaise à l’effort ou langue mordue : cardiologue ou neurologue ?
 
 @ r61-syn-mecanisme
 = Mécanisme commun à toute syncope ? ⇒ Hypoperfusion cérébrale globale transitoire
@@ -19477,6 +19502,7 @@ x Elle remplace le traitement de l’anévrisme ⇄ L’anévrisme doit être tr
 ~ Jeune qui s’évanouit : quelle cause le plus souvent ?
 ~ Syncope à {18-30} ans, sans maladie : laquelle est banale ?
 - Embolie pulmonaire / Rétrécissement aortique
+~ Étudiante qui tombe à la vue du sang : quelle cause, la plus commune ?
 
 @ r61-syn-ov3-crise1
 = Crise tonico-clonique devant vous {depuis une minute|depuis deux minutes|depuis 90 secondes} : conduite ? ⇒ Protéger sans contenir, chronométrer
@@ -19699,6 +19725,7 @@ x Le patient ne peut plus travailler ⇄ Seuls certains postes sont interdits
 = Associer chaque cause de syncope à sa catégorie. ⇒ Appariement
 ~ Syncope : nerf, tension ou rythme ?
 ~ Relie la cause de la syncope à sa famille.
+~ Réflexe, orthostatique ou rythmique : où ranger chaque cause ?
 
 @ r61-syn-u2-def1
 = Associer chaque terme à sa définition. ⇒ Appariement
@@ -22376,6 +22403,7 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 = Mesures médicamenteuses devant une IRA ? ⇒ Arrêter les AINS ; Suspendre la metformine ; Adapter les antibiotiques ; Éviter l’injection d’iode
 ~ IRA : que changer sur l’ordonnance ?
 ~ Créatinine qui grimpe : quels médicaments revoir ?
+~ Oligurie chez un diabétique polymédiqué : que modifier sur l’ordonnance ?
 
 @ r61-ira-anurie
 = Diurèse quotidienne définissant l’anurie ? ⇒ 100 mL/24 h
@@ -22421,6 +22449,7 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 = SHU typique de l’enfant : éléments du tableau ? ⇒ Diarrhée souvent sanglante ; Haptoglobine effondrée ; Schizocytes ; Thrombopénie
 ~ Enfant pâle après une diarrhée sanglante : quels signes de SHU ?
 ~ SHU de l’enfant : que trouve-t-on au sang et à l’interrogatoire ?
+~ Steak haché mal cuit, puis oligurie à 3 ans : quels éléments du SHU ?
 
 @ r61-ira-c-shu2
 = Prévention du SHU chez le jeune enfant : vrai ou faux ? ⇒ Vrai/Faux
@@ -22491,6 +22520,7 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 = Principales causes d’IRA chez l’enfant ? ⇒ Déshydratation sur gastro-entérite ; Syndrome hémolytique et urémique ; Valves de l’urètre postérieur ; Choc septique
 ~ Pourquoi les reins d’un enfant s’arrêtent-ils ?
 ~ IRA pédiatrique : quelles grandes causes ?
+~ Créatinine élevée à 2 ans : à quelles maladies penser ?
 
 @ r61-ira-epid
 = Proportion approximative de patients de réanimation qui développent une IRA ? ⇒ Plus de la moitié
@@ -23431,12 +23461,14 @@ x L’iode est formellement interdit ⇄ L’iode reste possible si l’examen e
 = Infection des parties molles et définition : appariez. ⇒ Appariement
 ~ Furoncle, abcès, érysipèle : quelle définition ?
 ~ Relie chaque infection de la peau à ce qu’elle atteint.
+~ Follicule, derme, fascia : quelle infection à chaque niveau ?
 
 @ r61-pmol-r2-phl1
 = Phlegmon des gaines des fléchisseurs : vrai ou faux ? ⇒ Vrai/Faux
 ~ Doigt en crochet, gaine infectée : que sais-tu ?
 ~ Phlegmon des gaines : vrai ou faux ?
 + L’extension passive du doigt est très douloureuse ⇄ La flexion passive du doigt est très douloureuse
+~ Piqûre de la pulpe, puis doigt fléchi et douloureux à l’extension : vrai ou faux ?
 
 @ r61-pmol-s3-urg1
 = Phlegmon des gaines des fléchisseurs : délai de la chirurgie ? ⇒ En urgence
@@ -25379,6 +25411,7 @@ x Les hémocultures attendent la réponse au remplissage ⇄ Les hémocultures p
 ~ Affirmer une LLC : vrai ou faux ?
 + Persistance d’au moins 3 mois ⇄ Persistance d’au moins 2 ans
 + Chaîne légère unique à la surface ⇄ Chaînes légères kappa et lambda mêlées
+~ Hémogramme à 12 G/L de lymphocytes, cytométrie en cours : vrai ou faux ?
 
 @ r61-llcx-r2-cir1
 = Découverte d’une LLC : vrai ou faux ? ⇒ Vrai/Faux
@@ -25632,6 +25665,7 @@ x Une fracture de côte s’opère en règle ⇄ Une fracture de côte se traite
 ~ Tracé cérébral après une chute inexpliquée : vrai ou faux ?
 + L’ECG passe avant l’EEG ⇄ L’EEG passe avant l’ECG
 + Une privation de sommeil le sensibilise ⇄ Un anticonvulsivant le sensibilise
+~ Convulsions possibles hier soir, EEG demandé : vrai ou faux ?
 
 @ r61-syn-w2-eeg1
 = EEG et malaise : vrai ou faux ? ⇒ Vrai/Faux
@@ -25639,6 +25673,7 @@ x Une fracture de côte s’opère en règle ⇄ Une fracture de côte se traite
 ~ Après une perte de connaissance, EEG ou pas ? Vrai ou faux ?
 x Une morsure latérale de langue évoque une syncope ⇄ Une morsure latérale de langue évoque une crise
 x Une confusion prolongée évoque une syncope ⇄ Une confusion prolongée évoque une crise
+~ Évanouissement banal ou convulsion, que faire du tracé ? Vrai ou faux ?
 
 @ r61-sca-o3-ang1
 = Coronaropathie stable : traitement au long cours, vrai ou faux ? ⇒ Vrai/Faux
@@ -25646,6 +25681,7 @@ x Une confusion prolongée évoque une syncope ⇄ Une confusion prolongée évo
 ~ Coronarien stable, que prescrire ? Vrai ou faux ?
 + Un bêtabloquant prévient les crises ⇄ Un digitalique prévient les crises
 + L’activité physique est conseillée ⇄ Le repos strict est conseillé
+~ Coronarien sans symptôme depuis deux ans : vrai ou faux ?
 
 @ r61-mye-i3-def1
 = Plasmocytes clonaux, MGUS et forme indolente : vrai ou faux ? ⇒ Vrai/Faux
@@ -25653,6 +25689,7 @@ x Une confusion prolongée évoque une syncope ⇄ Une confusion prolongée évo
 ~ Moelle envahie par des plasmocytes : vrai ou faux ?
 + La forme indolente est sans atteinte d’organe ⇄ La forme indolente a une anémie sévère
 + 10 % de plasmocytes médullaires font partie des critères ⇄ 2 % de plasmocytes médullaires suffisent
+~ Myélome chez un homme de 70 ans : vrai ou faux ?
 
 @ r61-mye-n3-def1
 = Myélome multiple : définition, vrai ou faux ? ⇒ Vrai/Faux
@@ -25660,6 +25697,7 @@ x Une confusion prolongée évoque une syncope ⇄ Une confusion prolongée évo
 ~ Cancer du plasmocyte : vrai ou faux ?
 + L’âge médian est d’environ 70 ans ⇄ L’âge médian est d’environ 35 ans
 + Des lésions osseuses lytiques sont fréquentes ⇄ Des lésions osseuses condensantes sont fréquentes
+~ Myélome révélé par une fracture vertébrale : vrai ou faux ?
 
 @ r61-syn-m3-sui1
 = Suivi d’un patient après syncope : vrai ou faux ? ⇒ Vrai/Faux
@@ -25667,6 +25705,7 @@ x Une confusion prolongée évoque une syncope ⇄ Une confusion prolongée évo
 ~ Syncope explorée, le suivi : vrai ou faux ?
 + La conduite automobile est abordée ⇄ La conduite automobile est interdite à vie
 + Une syncope d’effort impose un avis cardiologique ⇄ Une syncope d’effort se surveille
+~ Sortie des urgences après une perte de connaissance : vrai ou faux ?
 
 @ r61-mb-m3-loge2
 = Syndrome des loges compliquant une fracture : vrai ou faux ? ⇒ Vrai/Faux
@@ -26705,6 +26744,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ LLC : quel taux de lymphocytes B clonaux au minimum ?
 ~ Au-dessus de combien de lymphocytes B parle-t-on de LLC et non de MBL ?
 - ≥ 3 G/L / ≥ 7 G/L / ≥ 20 G/L
+~ Cytométrie : quelle quantité de lymphocytes B clonaux fait porter le nom de LLC ?
 
 @ r61-mgn-min-definition
 = Définition de la mort inattendue du nourrisson ? ⇒ Décès brutal imprévisible avant 2 ans
@@ -27006,18 +27046,21 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Première crise : quand faire l’EEG ?
 ~ Quel délai pour l’EEG après une première crise ?
 - Dans les 3 semaines / Avant 10 minutes / Après sevrage du traitement
+~ Convulsion inaugurale ce matin : jusqu’à quand l’EEG garde-t-il son meilleur rendement ?
 
 @ r61-sca-r3-dapt1
 = Après un SCA : durée habituelle de la double antiagrégation plaquettaire ? ⇒ 12 mois
 ~ Stent après infarctus : combien de temps deux antiagrégants ?
 ~ Aspirine et ticagrélor après un SCA : jusqu’à quand ?
 - 24 mois au minimum / 2 semaines / 10 ans
+~ Infarctus stenté en janvier : à quelle échéance passer à l’aspirine seule ?
 
 @ r61-syn-c3-ilr1
 = Moniteur ECG implantable : durée d’enregistrement ? ⇒ Plusieurs années
 ~ Holter implantable sous-cutané : combien de temps enregistre-t-il ?
 ~ Syncopes rares inexpliquées : quelle durée couvre le moniteur implanté ?
 - 1 mois / 48 heures / 3 mois
+~ Un malaise par an, bilan normal : combien de temps enregistre l’appareil implanté ?
 
 @ r61-mb-q3-pres1
 = Syndrome des loges cliniquement douteux : examen utile ? ⇒ Mesure des pressions des loges
@@ -27765,31 +27808,37 @@ x La dilution est faible ⇄ La dilution est extrême
 = Perte de connaissance : éléments orientant vers un EEG ? ⇒ Morsure latérale de langue ; Confusion post-critique prolongée ; Mouvements tonico-cloniques
 ~ Malaise : quels indices font penser à une crise et demander un EEG ?
 ~ Quand l’EEG est-il utile après une perte de connaissance ?
+~ Réveil courbatu après un malaise : quels éléments mènent à un EEG ?
 
 @ r61-sca-f3-lt1
 = Après syndrome coronarien aigu : traitements au long cours ? ⇒ Aspirine à vie ; Statine forte dose ; Réadaptation cardiaque
 ~ Sortie après infarctus : quels médicaments au long cours ?
 ~ Ordonnance de sortie après un SCA : que contient-elle ?
+~ Trois mois après un infarctus : que faut-il poursuivre ?
 
 @ r61-sca-l3-ang1
 = Angor stable : traitement au long cours ? ⇒ Aspirine à faible dose ; Statine de forte intensité ; Trinitrine sublinguale en cas de crise
 ~ Angor d’effort stable : que prescrire durablement ?
 ~ Coronarien stable : quels traitements de fond ?
+~ Douleur au troisième étage depuis un an, coronarographie faite : quelle ordonnance ?
 
 @ lot-324-10
 = Mesures améliorant l’observance ? ⇒ Une prise par jour ; Pilulier ; Éducation thérapeutique ; Implication du pharmacien
 ~ Aider un patient à bien prendre son traitement : comment ?
 ~ Mauvaise observance : quelles solutions ?
+~ Il oublie son comprimé un jour sur trois : que proposer ?
 
 @ lot-324-19
 = Risques de l’automédication ? ⇒ Retard diagnostique ; Interaction médicamenteuse ; Surdosage en paracétamol ; AINS pendant la grossesse
 ~ Se soigner seul : quels dangers ?
 ~ Automédication : que peut-il arriver ?
+~ Comprimés achetés sur internet sans ordonnance : que craindre ?
 
 @ r61-etpo-j3-obs1
 = Leviers pour améliorer l’observance ? ⇒ Limiter le nombre de médicaments ; Plan de prise écrit ; Impliquer l’entourage
 ~ Observance : sur quoi agir ?
 ~ Traitement mal suivi : quels moyens efficaces ?
+~ Dix comprimés par jour, trois oublis par semaine : quels leviers ?
 
 @ r61-ira-w2-glo1
 = IRA d’origine glomérulaire : causes ? ⇒ Vascularite à ANCA ; Glomérulonéphrite post-infectieuse ; Syndrome de Goodpasture
@@ -28907,6 +28956,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Polypose adénomateuse familiale : vrai ou faux ? ⇒ Mutation APC autosomique dominante, centaines d’adénomes, colectomie prophylactique
 ~ PAF : gène APC et côlon. Vrai ou faux ?
 ~ Des centaines de polypes à l’adolescence : vrai ou faux ?
+~ Père colectomisé à 30 ans, fils de 14 ans à dépister : vrai ou faux ?
 
 @ r61-tf2-morsure-decl
 = Morsure de chien : vrai ou faux ? ⇒ Déclaration en mairie et surveillance vétérinaire du chien
@@ -29154,11 +29204,13 @@ x La dilution est faible ⇄ La dilution est extrême
 = Angor stable : relier chaque objectif au traitement de fond ⇒ Appariement
 ~ Angor stable : quel médicament pour chaque but ?
 ~ Relie chaque objectif de l’angor stable à son traitement.
+~ Calmer la douleur ou éviter la thrombose : quel médicament pour quel objectif ?
 
 @ lot-322-14
 = Associez chaque médicament à son rôle dans les interactions. ⇒ Rifampicine → inducteur enzymatique puissant
 ~ Interactions médicamenteuses : quel rôle joue chaque produit ?
 ~ Inducteur ou inhibiteur : relie chaque médicament à son rôle.
+~ Rifampicine, clarithromycine, lithium : quel rôle dans une interaction ?
 
 @ r61-ccr-d3-ttt1
 = Situation de cancer colorectal et traitement : appariez. ⇒ Appariement
@@ -30023,11 +30075,13 @@ x La dilution est faible ⇄ La dilution est extrême
 = Classez ces études du niveau de preuve le plus élevé au plus faible. ⇒ Méta-analyse d’essais, essai randomisé, cohorte, cas-témoins
 ~ Types d’étude : de la preuve la plus forte à la plus faible ?
 ~ Range ces études par niveau de preuve décroissant.
+~ Méta-analyse, essai de faible puissance, série de cas : dans quel ordre de preuve ?
 
 @ r61-mye-c3-mgus1
 = Myélome : ordre de la filiation clonale ? ⇒ Ordre
 ~ Du pic isolé à la leucémie : comment évolue un clone plasmocytaire ?
 ~ Ordonne les stades qui mènent au myélome et au-delà.
+~ Dyscrasie plasmocytaire : quelle succession d’états jusqu’à la forme symptomatique ?
 
 @ r61-ira-w2-nta1
 = Nécrose tubulaire aiguë : ordonner les phases. ⇒ Ordre
@@ -35115,6 +35169,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quelle classe orale peut provoquer un malaise si un repas est sauté ?
 ~ 81 ans, glibenclamide, sueurs à 11 h, 0,45 g/L : quelle classe en cause ?
 - Gliflozine / Glitazone / Inhibiteur des alpha-glucosidases
+~ Glimépiride et malaise avant le déjeuner : quelle famille d’antidiabétiques ?
 
 @ r61-v71-330-34
 = Biguanide et DFG à 35 mL/min avant un scanner injecté : que faire ? ⇒ Suspendre la metformine
@@ -35399,6 +35454,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quelle place pour le carcinome prostatique parmi les tumeurs de l’homme, en nouveaux cas ?
 ~ Présentation à des étudiants, histogramme des cancers masculins : quelle place pour la prostate ?
 - Huitième / Sixième / Neuvième
+~ Tumeurs de l’homme classées par fréquence : à quelle place figure la prostate ?
 
 @ r61-v71-310-30
 = Carcinome prostatique : combien de diagnostics par an dans notre pays ? ⇒ ≈ 60 000
@@ -35610,6 +35666,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel degré de certitude exige une déclaration de pharmacovigilance ?
 ~ « Je ne suis pas sûr que ce soit le médicament » : que lui répondre ?
 - Hospitalisation exigée / Accord de l’ANSM exigé / Décès exigé
+~ Hésitation du médecin sur la causalité : faut-il quand même envoyer la fiche au CRPV ?
 
 @ r61-v71-325-13
 = Particules dans une ampoule injectable, personne n’est touché : quelle agence prévenir ? ⇒ ANSM
@@ -35634,6 +35691,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel coprescrit prévient l’effet digestif constant de l’oxycodone ?
 ~ Cancer osseux, morphine débutée hier, transit déjà lent : qu’a-t-on oublié ?
 - Diurétique / Antiagrégant / Benzodiazépine
+~ Opioïde fort au long cours : quelle coprescription d’office ?
 
 @ r61-v71-330-39
 = DFG à 20, somnolence après trois jours de morphine : quel mécanisme ? ⇒ Accumulation des métabolites actifs
@@ -35646,6 +35704,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel antagoniste titre-t-on jusqu’à une FR au-dessus de 10 ?
 ~ Héroïne, pupilles en tête d’épingle, cyanose : quel spray sauve ?
 - Physostigmine / Idarucizumab / Glucagon
+~ Surdosage d’opioïde avec bradypnée : quel antidote ?
 
 @ r61-v71-330-41
 = Premier patch de fentanyl posé à midi : quand compter sur son action ? ⇒ En 12 à 18 heures
@@ -35664,12 +35723,14 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel principe évite les convulsions à l’arrêt d’un anxiolytique ?
 ~ 82 ans, zolpidem depuis huit ans, chute cette nuit : comment l’en libérer ?
 - Alternance un jour sur deux à vie / Dose doublée / Changement de marque
+~ Vingt ans de bromazépam : quelle stratégie d’arrêt ?
 
 @ r61-v71-330-44
 = Hypnotique demandé par un obèse qui s’étouffe la nuit : quelle contre-indication redouter ? ⇒ Apnées sévères non traitées
 ~ Quel trouble nocturne s’aggrave avec un relaxant des muscles du pharynx ?
 ~ IAH à 50, refuse l’appareil, réclame du bromazépam : quel motif de refus ?
 - Insomnie / Cauchemars / Énurésie
+~ Benzodiazépine et sommeil : quelle maladie respiratoire nocturne l’interdit ?
 
 @ r61-v71-330-45
 = EVA à 9 aux urgences, 70 kg, voie posée : quel bolus de morphine ? ⇒ 2 à 3 mg
@@ -35754,6 +35815,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quand le lavage ou les vomissements aident-ils une allergie aiguë ?
 ~ « Je l’ai fait vomir, il avait mangé une noix » : quand est-ce utile ?
 - Au bout d’une heure / Après l’antihistaminique / En cas d’œdème
+~ Allergie alimentaire grave : place des vomissements provoqués ?
 
 @ r61-v71-338-22
 = Céfazoline en cours, urticaire et chute de tension : qu’est-ce qu’il ne faut pas retirer ? ⇒ La voie veineuse
@@ -35766,6 +35828,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Que prévoit un PAI quand l’enfant allergique devient gêné pour respirer ?
 ~ Cour de récréation, noisette avalée, voix rauque : que faire d’abord ?
 - Le coucher au calme / Le faire marcher / Prendre sa température
+~ Réaction allergique avec gêne respiratoire en classe : que doit faire l’enseignant ?
 
 @ r61-v71-338-24
 = Infirmière allergique aux gants : quels fruits peuvent la faire réagir ? ⇒ Banane, avocat, kiwi
@@ -35790,30 +35853,35 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Combien d’auto-injecteurs d’adrénaline figurent sur l’ordonnance ?
 ~ Un seul auto-injecteur dans son sac : combien devrait-il en avoir ?
 - 3 / 5 / 10
+~ Auto-injecteurs d’adrénaline : quel nombre garder sur soi ?
 
 @ r61-v71-338-28
 = Injection de pénicilline au cabinet : combien de temps garder le patient ? ⇒ 30 minutes
 ~ Durée de présence demandée après un vaccin chez un allergique ?
 ~ « Je peux partir tout de suite ? », injection faite : combien de temps le retenir ?
 - 1 minute / 12 heures / 4 heures
+~ Vaccin ou antibiotique injecté : quelle durée de surveillance sur place ?
 
 @ r61-v71-344-20
 = 34 SA, HTA et protéinurie : quel symptôme annonce l’éclampsie ? ⇒ Céphalées persistantes
 ~ Quel symptôme, avec phosphènes, fait débuter le sulfate de magnésium ?
 ~ Tension à 165, « casque » douloureux depuis ce matin : quel signe d’alarme ?
 - Lombalgie / Pyrosis / Insomnie
+~ Prééclampsie sévère : quelle plainte neurologique doit alerter ?
 
 @ r61-v71-344-21
 = Femme enceinte hypertendue : à partir de quelle systolique traiter en urgence ? ⇒ ≥ 160 mmHg
 ~ Quelle systolique fait passer une HTA gravidique dans la forme sévère ?
 ~ 33 SA, protéinurie, brassard à 164 : quel seuil est dépassé ?
 - ≥ 130 mmHg / ≥ 180 mmHg / ≥ 220 mmHg
+~ HTA gravidique sévère : quel chiffre de systolique ?
 
 @ r61-v71-344-22
 = 172/112 à 31 SA, confirmé après 15 minutes : que faire tout de suite ? ⇒ Antihypertenseur IV urgent
 ~ Quel traitement prévient l’AVC maternel à 180/115 ?
 ~ Enceinte de 35 SA, 176/114, barre épigastrique : quelle première perfusion ?
 - Aspirine / Ocytocine / Héparine curative
+~ Crise hypertensive au troisième trimestre : quelle mesure thérapeutique immédiate ?
 
 @ r61-v71-344-23
 = Nicardipine chez une femme enceinte : pourquoi ne pas normaliser vite la tension ? ⇒ Baisse progressive sans chute brutale
@@ -35838,6 +35906,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel siège d’œdème n’est pas banal en fin de grossesse ?
 ~ Alliance coincée, traits bouffis, 34 SA : quels œdèmes signalent le danger ?
 - Genou / Vulve seule / Dos du pied
+~ Œdèmes de la prééclampsie : où sont-ils les plus évocateurs ?
 
 @ r61-v71-344-27
 = Première grossesse interrompue à 30 SA pour HTA sévère : que prescrire à la suivante ? ⇒ Aspirine à faible dose
@@ -35880,6 +35949,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quelle dermohypodermite non nécrosante touche surtout la jambe ?
 ~ Frissons à 40 °C puis jambe rouge le lendemain, mycose des orteils : quel diagnostic ?
 - Insuffisance veineuse / Lymphangite / Érythème noueux
+~ Jambe rouge, chaude, d’installation brutale, avec adénopathie inguinale : quelle infection ?
 
 @ r61-v71-350-19
 = Jambe rouge et chaude, 39 °C : que vérifier avant même de nommer la maladie ? ⇒ Signes de gravité ?
@@ -35892,6 +35962,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quelle démarche devant une fasciite nécrosante probable ?
 ~ Placard livide, 80/45, gaz sous la peau : quel appel passer ?
 - Pansement gras / Bas de contention / Anticoagulant
+~ Dermohypodermite et peau cyanique crépitante : que faire sans perdre de temps ?
 
 @ r61-v71-350-21
 = Jambe rouge le lendemain d’une guêpe, démange, 36,8 °C : que diagnostiquer ? ⇒ Réaction locale étendue
@@ -35904,9 +35975,11 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel accident du jumeau interne donne une ecchymose à la cheville ?
 ~ Démarrage au badminton, claquement derrière la jambe, boite : quel diagnostic ?
 - Rupture ligamentaire / Crampe / Syndrome de loge chronique
+~ Douleur du mollet en plein sprint, encoche palpable : quelle lésion ?
 
 @ r61-v71-350-23
 = Dermohypodermite débutant son antibiotique : comment suivre l’étendue du placard ? ⇒ Le tracer au feutre
 ~ Quel moyen simple montre qu’une rougeur progresse malgré le traitement ?
 ~ Infirmière à domicile, jambe rouge : que faire du bord avant de partir ?
 - Le masser / Le percer / Le glacer
+~ Limites d’un érysipèle au premier jour : comment les matérialiser ?

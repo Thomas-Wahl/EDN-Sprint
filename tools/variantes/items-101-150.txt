@@ -1854,11 +1854,13 @@ x Le diabète protège du III ⇄ Le diabète peut léser le III en épargnant l
 = Causes de vertige associé à une surdité ? ⇒ Maladie de Ménière ; Schwannome vestibulaire ; Fracture du rocher
 ~ Vertige et perte d’audition : quelles maladies évoquer ?
 ~ Quelles maladies touchent à la fois équilibre et audition ?
+~ Otoscopie normale, vertige et hypoacousie du même côté : quelles hypothèses ?
 
 @ r61-vert-p-def1
 = Ne correspondent PAS à un vertige vrai ? ⇒ Lipothymie ; Tête vide ; Flou visuel
 ~ « Vertige » dit le patient : quels symptômes n’en sont pas un ?
 ~ Quelles sensations sont faussement appelées vertiges ?
+~ « J’ai la tête qui tourne » : quelles plaintes excluent un trouble vestibulaire ?
 
 @ r61-vert-p-dia1
 = Vertige : examens cliniques utiles ? ⇒ Head impulse test ; Pression artérielle couché-debout ; Recherche d’un nystagmus
@@ -1940,6 +1942,7 @@ x Le diabète protège du III ⇄ Le diabète peut léser le III en épargnant l
 = Causes d’un vertige unique prolongé ? ⇒ Névrite vestibulaire ; AVC cérébelleux ; Labyrinthite
 ~ Un seul vertige qui dure des jours : à quoi penser ?
 ~ Grand vertige depuis hier, sans antécédent : quelles causes ?
+~ Vertige rotatoire depuis 36 heures, vomissements : quels diagnostics discuter ?
 
 @ r61-vert-v-avc
 = Vertige aigu et AVC vertébrobasilaire : vrai ou faux ? ⇒ HINTS, nystagmus vertical, ataxie
@@ -2252,6 +2255,7 @@ x Une faiblesse d’un bras est habituelle ⇄ Une faiblesse d’un bras fait cr
 = Sclérose en plaques : complications au long cours ? ⇒ Troubles vésico-sphinctériens ; Troubles cognitifs ; Spasticité
 ~ SEP depuis 20 ans : quelles difficultés attendre ?
 ~ Que surveiller au fil d’une SEP ?
+~ SEP évoluée en consultation annuelle : que rechercher ?
 
 @ r61-sep-j3-mcd1
 = Critères de McDonald 2017 : vrai ou faux ? ⇒ Vrai/Faux
@@ -4464,6 +4468,7 @@ x Le tremblement est nécessaire au diagnostic ⇄ Le tremblement peut manquer
 = Quels troubles apparaissent au cours de la maladie d’Alzheimer ? ⇒ Troubles de la mémoire récente ; Aphasie ; Apraxie ; Perte d’autonomie
 ~ Alzheimer : que perd-on au fil du temps ?
 ~ Quels troubles s’ajoutent dans la maladie d’Alzheimer ?
+~ MMSE passé de 24 à 12 en cinq ans : quels déficits sont apparus ?
 
 @ r61-alz-v-diff
 = Relier chaque maladie à son signe distinctif ? ⇒ Corps de Lewy, frontotemporale, vasculaire
@@ -4642,6 +4647,7 @@ x Une atrophie prouve la maladie ⇄ Une atrophie peut avoir d’autres causes
 = Quelles causes non neurologiques de confusion chez le sujet âgé ? ⇒ Rétention urinaire ; Fécalome ; Hyponatrémie ; Anticholinergiques
 ~ Quelles causes hors du cerveau rendent confus un sujet âgé ?
 ~ Confusion gériatrique : quelles causes banales chercher ?
+~ 86 ans, désorientée depuis hier, scanner normal : quelles causes curables chercher ?
 
 @ r61-conf-def
 = Range chaque caractéristique : confusion ou démence ? ⇒ Confusion : brutale, fluctuante, troubles de vigilance ; démence : progressive, chronique, vigilance normale
@@ -4668,6 +4674,7 @@ x Une atrophie prouve la maladie ⇄ Une atrophie peut avoir d’autres causes
 = Associer chaque tableau confusionnel à sa cause neurologique ⇒ Appariement
 ~ Quelle maladie du cerveau explique chaque confusion ?
 ~ Relie chaque confusion à son origine neurologique.
+~ Fièvre et troubles du comportement, ou autre tableau : quelle encéphalopathie ?
 
 @ r61-conf-n-alz1
 = Lésions de la maladie d’Alzheimer ? ⇒ Plaques amyloïdes ; Dégénérescence neurofibrillaire ; Perte neuronale
@@ -5986,6 +5993,7 @@ x La plupart des nourrissons font leurs nuits à 1 mois ⇄ Les nuits complètes
 = Insomnie : règles de contrôle du stimulus ? ⇒ Se coucher seulement si somnolent ; Se lever si pas endormi en 20 minutes ; Heure de lever fixe
 ~ Réapprendre que le lit sert à dormir : quelles consignes ?
 ~ Insomnie : que conseiller sur l’usage du lit ?
+~ TCC de l’insomnie : quelles règles associent à nouveau lit et sommeil ?
 
 @ r61-somm-n2-hyg2
 = Hygiène du sommeil : vrai ou faux ? ⇒ Vrai/Faux
@@ -6010,6 +6018,7 @@ x La plupart des nourrissons font leurs nuits à 1 mois ⇄ Les nuits complètes
 ~ Combien d’adultes dorment mal de façon chronique ?
 ~ Insomnie chronique : quelle part de la population adulte ?
 - 5 à 6 % / 35 à 40 %
+~ Sur cent adultes français, combien ont une insomnie durable ?
 
 @ r61-somm-p-adn1
 = Hypertrophie des végétations : signes cliniques ? ⇒ Respiration bouche ouverte ; Rhinopharyngites à répétition ; Otites moyennes récidivantes
@@ -6025,6 +6034,7 @@ x La plupart des nourrissons font leurs nuits à 1 mois ⇄ Les nuits complètes
 = Parasomnie du sommeil lent profond ou du sommeil paradoxal ? ⇒ Lent profond : somnambulisme, terreurs ; paradoxal : cauchemars
 ~ Terreur nocturne, cauchemar : quel sommeil ?
 ~ Trie les parasomnies selon le stade du sommeil.
+~ Cris à 23 h ou rêve raconté à 5 h : quel stade de sommeil ?
 
 @ r61-somm-prevention
 = Mesures de prévention des troubles du sommeil chez l’enfant ? ⇒ Rituel du coucher régulier ; Pas d’écran dans la chambre ; Couchage sur le dos
@@ -6206,6 +6216,7 @@ x La plupart des nourrissons font leurs nuits à 1 mois ⇄ Les nuits complètes
 ~ Un enfant qui fait encore la sieste : jusqu’à quel âge est-ce habituel ?
 ~ Sommeil de l’enfant : quand n’a-t-il plus besoin de dormir l’après-midi ?
 - 2 à 3 mois / 9 à 11 ans / 15 à 16 ans
+~ Moyenne section, plus de dodo après le déjeuner : à quel âge est-ce attendu ?
 
 @ r61-v70-110-01
 = Sommeil lent profond : dans quelle partie de la nuit ? ⇒ Premier tiers
@@ -6624,6 +6635,7 @@ x Percer les boutons accélère la guérison ⇄ Percer les boutons laisse des c
 ~ Pemphigoïde : quels anticorps doser dans le sang ?
 ~ Personne âgée, grosses bulles tendues : quels anticorps chercher ?
 - Anti-CCP / Anti-récepteur de la TSH
+~ Prurit puis bulles tendues à 82 ans : que demander en ELISA ?
 
 @ r61-dbai-g-def1
 = Bulle cutanée suspecte de maladie auto-immune : examen confirmant le mécanisme ? ⇒ Immunofluorescence directe
@@ -6666,6 +6678,7 @@ x Percer les boutons accélère la guérison ⇄ Percer les boutons laisse des c
 = Associer chaque dermatose bulleuse auto-immune à ses caractéristiques ⇒ Appariement
 ~ Maladie bulleuse : laquelle a quelle marque ?
 ~ Relie chaque caractéristique à sa maladie bulleuse.
+~ Pemphigus ou pemphigoïde bulleuse : quelle caractéristique pour chacun ?
 
 @ r61-dbai-p-def1
 = Caractéristique et dermatose bulleuse : appariez. ⇒ Appariement
@@ -7253,6 +7266,7 @@ x Percer les boutons accélère la guérison ⇄ Percer les boutons laisse des c
 ~ Urticaire après un médicament : que sais-tu ?
 ~ Plaques d’urticaire et médicament : tri du vrai et du faux.
 x Les lésions sont fixes pendant 7 jours ⇄ Les lésions sont fugaces, moins de 24 heures
+~ Papules prurigineuses une heure après de l’amoxicilline : vrai ou faux ?
 
 @ r61-toxi-s-typ1
 = Exanthème maculopapuleux médicamenteux : délai d’apparition après le début ? ⇒ 4 à 14 jours
@@ -8225,6 +8239,7 @@ x La maladie est contagieuse ⇄ La maladie n’est pas contagieuse
 = Associer chaque facteur de risque d’escarre à sa catégorie. ⇒ Appariement
 ~ Relie chaque cause d’escarre à son mécanisme.
 ~ Pression, frottement, humidité : quel exemple pour chacun ?
+~ Patient alité : quel mécanisme d’escarre derrière chaque situation ?
 
 @ r61-imob-v-prev
 = Prévention des complications du décubitus : vrai ou faux ? ⇒ Lever précoce, supports, changements de position
@@ -8381,6 +8396,7 @@ x Il faut masser les rougeurs ⇄ Masser une rougeur aggrave la peau
 ~ Plus de règles avant 40 ans : que sais-tu ?
 ~ IOP : vrai ou faux ?
 + Un traitement hormonal est proposé ⇄ Un traitement hormonal est contre-indiqué
+~ 36 ans, FSH à 45, bouffées de chaleur : vrai ou faux ?
 
 @ r61-meno-avant-thm
 = Quels examens réaliser avant de débuter un THM ? ⇒ Examen clinique des seins ; Mammographie récente ; Dépistage du cancer du col à jour ; Bilan lipidique et glycémie
@@ -8785,6 +8801,7 @@ x Il faut masser les rougeurs ⇄ Masser une rougeur aggrave la peau
 = Dysfonction érectile : évaluation recommandée ? ⇒ Examen cardiovasculaire ; Bilan lipidique ; Testostérone matinale
 ~ Panne d’érection : que faut-il évaluer ?
 ~ Il consulte pour son érection : quel examen, quel bilan ?
+~ Homme de 60 ans et panne sexuelle : qu’ausculter, que doser ?
 
 @ r61-derec-c3-pri1
 = Priapisme ischémique après échec de l’aspiration : traitement ? ⇒ Injection intracaverneuse d’alpha-agoniste
@@ -8814,6 +8831,7 @@ x Il faut masser les rougeurs ⇄ Masser une rougeur aggrave la peau
 = Dysfonction érectile : causes organiques ? ⇒ Diabète ; Hypogonadisme ; Prostatectomie radicale
 ~ Troubles de l’érection : quelles causes physiques ?
 ~ Il n’a plus d’érection : quelles origines organiques ?
+~ Panne progressive à 60 ans, libido normale : quelles maladies ou suites opératoires ?
 
 @ r61-derec-e-cv1
 = Dysfonction érectile : délai fréquent avant un événement coronarien ? ⇒ 2 à 5 ans
@@ -8831,6 +8849,7 @@ x Il faut masser les rougeurs ⇄ Masser une rougeur aggrave la peau
 = Dysfonction érectile : bilan de première intention ? ⇒ Glycémie à jeun ou HbA1c ; Bilan lipidique ; Testostérone totale le matin
 ~ Troubles de l’érection : quelles prises de sang ?
 ~ Il n’a plus d’érection : que doser d’abord ?
+~ Érections insuffisantes depuis six mois : quelle ordonnance de biologie ?
 
 @ r61-derec-t-lap1
 = Maladie de Lapeyronie : vrai ou faux ? ⇒ Évaluer
@@ -9100,6 +9119,7 @@ x Il faut masser les rougeurs ⇄ Masser une rougeur aggrave la peau
 = Ostéomalacie : signes radiographiques ? ⇒ Déminéralisation floue ; Fissures perpendiculaires à la corticale ; Atteinte des cols fémoraux
 ~ Os mal minéralisé : que voit-on à la radio ?
 ~ Manque de vitamine D prolongé : quelles images osseuses ?
+~ Looser-Milkman et os flous : que décrire sur ces clichés d’ostéomalacie ?
 
 @ r61-osp-indications
 = Indications d’un traitement anti-ostéoporotique : vrai ou faux ? ⇒ Fracture sévère : traiter ; non sévère avec T ≤ -1 ; sans fracture selon T-score et FRAX
@@ -9902,6 +9922,7 @@ x Le calcium seul remplace le traitement de fond ⇄ Calcium et vitamine D ne so
 = Hospitalisation du sujet âgé : mesures spécifiques ? ⇒ Anticipation de la sortie ; Révision de l’ordonnance ; Prévention de la confusion
 ~ Personne âgée à l’hôpital : quelles précautions ?
 ~ Comment éviter qu’un séjour à l’hôpital la rende dépendante ?
+~ 85 ans, entre pour une pneumonie : que prévoir pour préserver son autonomie ?
 
 @ r61-pag-d-frag1
 = Fragilité gériatrique : position entre quels états ? ⇒ Robustesse et dépendance
@@ -10344,6 +10365,7 @@ x Elle se limite aux maladies ⇄ Elle inclut l’autonomie et l’entourage
 = Causes d’hypotension orthostatique ? ⇒ Dérivés nitrés ; Atrophie multisystématisée ; Insuffisance surrénale
 ~ Tension qui chute debout : quelles causes ?
 ~ Hypotension orthostatique : quels médicaments ou maladies ?
+~ Voile noir au lever, PA qui baisse de 30 mmHg : quelles origines ?
 
 @ r61-v70-131-01
 = Patient qui lève haut le genou, pointe du pied tombante : quelle marche ? ⇒ Steppage
@@ -10517,6 +10539,7 @@ x Elle se limite aux maladies ⇄ Elle inclut l’autonomie et l’entourage
 = Trouble neurocognitif : examens biologiques selon le contexte ? ⇒ Sérologie syphilitique ; Sérologie VIH ; Biomarqueurs du LCR
 ~ Troubles cognitifs : quels examens ne demander que dans certains cas ?
 ~ Démence atypique : quels dosages complémentaires discuter ?
+~ MMSE à 22 avec éléments inhabituels : quelles analyses ajouter au bilan de base ?
 
 @ r61-tnc-g3-lewy1
 = Maladie à corps de Lewy : éléments cliniques d’appui ? ⇒ Hypersensibilité aux neuroleptiques ; Hypotension orthostatique ; Chutes répétées
@@ -11403,6 +11426,7 @@ x Une image normale prouve qu’elle est inventée ⇄ Une image normale n’exc
 ~ Lidocaïne simple : combien de mg/kg au plus ?
 ~ Anesthésie locale sans adrénaline : quelle dose ne pas dépasser ?
 - 15 mg/kg / 0,03 mg/kg
+~ Suture d’une plaie chez un adulte de 60 kg : dose plafond de lidocaïne simple ?
 
 @ r61-alg-ae
 = Modalités de prescription de la gabapentine et de la prégabaline ? ⇒ Titration progressive ; Adaptation à la fonction rénale ; Risque de somnolence
@@ -11638,12 +11662,14 @@ x Une image normale prouve qu’elle est inventée ⇄ Une image normale n’exc
 = Toxicité systémique des anesthésiques locaux : ordonnez les signes. ⇒ Ordre
 ~ Trop d’anesthésique local : dans quel ordre viennent les signes ?
 ~ Lidocaïne en excès : remets les signes en ordre.
+~ Injection intravasculaire de lidocaïne : par quoi cela commence, puis finit ?
 
 @ r61-alg-q2-spa1
 = Antispasmodiques : vrai ou faux ? ⇒ Vrai/Faux
 ~ Médicaments contre les spasmes : que sais-tu ?
 ~ Phloroglucinol et autres antispasmodiques : tri du vrai et du faux.
 + Le tiémonium expose à la rétention d’urine ⇄ Le tiémonium fait uriner davantage
+~ Colique douloureuse, un comprimé de Spasfon : vrai ou faux ?
 
 @ r61-alg-r-noc1
 = Associer antalgique et palier OMS ⇒ Associer
@@ -12524,6 +12550,7 @@ x Les antalgiques lui sont interdits ⇄ Les antalgiques lui sont permis
 = Encombrement bronchique terminal : prise en charge ? ⇒ Position latérale ; Scopolamine ; Réduire les apports hydriques
 ~ Mourant qui râle : que faire ?
 ~ Râles de fin de vie : quelles mesures ?
+~ Respiration bruyante chez un patient en agonie : que proposer ?
 
 @ r61-pall-c-sym2
 = Dyspnée en soins palliatifs : vrai ou faux ? ⇒ Vrai/Faux
@@ -12536,6 +12563,7 @@ x Les antalgiques lui sont interdits ⇄ Les antalgiques lui sont permis
 = Symptôme en phase palliative et traitement : appariez. ⇒ Appariement
 ~ Fin de vie : quel médicament pour quel symptôme ?
 ~ Relie chaque symptôme palliatif à son traitement.
+~ Occlusion, agitation ou constipation en fin de vie : quelle molécule ?
 
 @ r61-pall-c3-ind1
 = Indicateurs d’une situation relevant de soins palliatifs ? ⇒ Déclin fonctionnel ; Hospitalisations répétées ; Perte de poids
@@ -13934,6 +13962,7 @@ x Un vaccin inactivé peut donner la maladie ⇄ Un vaccin inactivé ne donne pa
 = Nouveau-né de 15 jours fébrile à 38,4 °C : conduite ? ⇒ Hospitalisation ; Hémocultures ; Antibiothérapie intraveineuse probabiliste
 ~ Bébé de 15 jours avec 38,4 °C : que faire ?
 ~ Fièvre avant un mois de vie : quelles mesures ?
+~ Tout-petit de deux semaines, chaud et grognon : que faire aux urgences ?
 
 @ r61-fiev-c3-hyp1
 = Fièvre et hyperthermie : vrai ou faux ? ⇒ Vrai/Faux
@@ -14015,6 +14044,7 @@ x Un vaccin inactivé peut donner la maladie ⇄ Un vaccin inactivé ne donne pa
 ~ Avoir de la fièvre : à partir de quand, que sais-tu ?
 ~ Fièvre, fièvre prolongée, hyperthermie : vrai ou faux ?
 + Un coup de chaleur est une hyperthermie ⇄ Un coup de chaleur est une fièvre
+~ Thermomètre élevé, seuils et durées : vrai ou faux ?
 
 @ r61-fiev-p-def2
 = Coup de chaleur : mécanisme de l’élévation thermique ? ⇒ Hyperthermie sans réglage hypothalamique
@@ -14045,6 +14075,7 @@ x Un vaccin inactivé peut donner la maladie ⇄ Un vaccin inactivé ne donne pa
 ~ Enfant fiévreux : que faire à part les médicaments ?
 ~ Fièvre : quels gestes simples pour les parents ?
 - Bien le couvrir / Lui donner un bain froid
+~ 39 °C à deux ans : que conseiller aux parents en plus du paracétamol ?
 
 @ r61-fiev-v-diag
 = Démarche diagnostique devant une fièvre aiguë : vrai ou faux ? ⇒ Gravité, terrain, anamnèse, examen
@@ -14435,6 +14466,7 @@ x Une radiographie des sinus est nécessaire au diagnostic ⇄ Le diagnostic de 
 = Localisations de sinusite qui imposent une antibiothérapie d’emblée ? ⇒ Frontale ; Ethmoïdale ; Sphénoïdale
 ~ Quelles sinusites traiter sans attendre par antibiotique ?
 ~ Sinusites à risque de complication : lesquelles ?
+~ Céphalée sus-orbitaire ou œdème de la paupière : quels sinus traiter sans délai ?
 
 @ r61-sin-g-def1
 = Sinusite avec céphalée rétro-orbitaire intense, insomniante : localisation à craindre ? ⇒ Sphénoïdale
@@ -15370,6 +15402,7 @@ x Elle touche surtout l’enfant de 3 ans ⇄ Elle touche surtout l’adolescent
 = Angine vésiculeuse et cause : appariez. ⇒ Appariement
 ~ Vésicules de la bouche : quel virus pour quel tableau ?
 ~ Relie chaque angine à vésicules à son virus.
+~ Bouche douloureuse et vésicules : quel virus selon la localisation ?
 
 @ r61-ang-r-ulc1
 = Angine ulcéro-nécrotique : bilan ? ⇒ NFS ; Prélèvement local ; Sérologie syphilis ; MNI-test
@@ -15906,6 +15939,7 @@ x Les membranes de la diphtérie se décollent facilement ⇄ Les membranes de l
 = Nourrisson : signes fonctionnels évocateurs d’OMA ? ⇒ Irritabilité ; Troubles du sommeil ; Otalgie
 ~ Bébé qui a peut-être mal à l’oreille : comment le montre-t-il ?
 ~ Quels signes font regarder les tympans d’un nourrisson ?
+~ 9 mois, grognon, réveils nocturnes, rhume : quels indices d’une otite ?
 
 @ r61-oto-q-ext1
 = Diabétique âgé, otalgie persistante, granulation du conduit : diagnostic à craindre ? ⇒ Otite externe nécrosante
@@ -15929,6 +15963,7 @@ x Les membranes de la diphtérie se décollent facilement ⇄ Les membranes de l
 = Otalgie à otoscopie normale : causes extra-otologiques ? ⇒ Articulation temporo-mandibulaire ; Origine dentaire ; Cancer du pharynx ; Rachis cervical
 ~ Oreille douloureuse mais tympan normal : d’où vient le mal ?
 ~ Mal d’oreille sans otite : quelles origines ?
+~ Otalgie depuis un mois, examen de l’oreille normal : où chercher la cause ?
 
 @ r61-oto-s-pec1
 = OMA purulente, allergie à la pénicilline sans contre-indication aux céphalosporines : traitement ? ⇒ Cefpodoxime
@@ -16924,6 +16959,7 @@ x Le soleil l’améliore ⇄ Le soleil l’aggrave
 ~ Éruption de type rougeole : vrai ou faux ?
 + Une cause médicamenteuse est possible ⇄ Une cause mycosique est habituelle
 + Le visage est touché dans la rougeole ⇄ Le visage est épargné dans la rougeole
+~ Maculopapules fébriles séparées par de la peau normale : vrai ou faux ?
 
 @ r61-incu-i3-bil1
 = Bilan de première ligne de l’incontinence urinaire : vrai ou faux ? ⇒ Vrai/Faux
@@ -17109,6 +17145,7 @@ x Le visage impassible écarte une douleur ⇄ Une grimace peut traduire une dou
 x Elle est surtout psychologique après 60 ans ⇄ Un diabète est recherché
 x La fatigue d’un soir suffit ⇄ La difficulté doit être persistante
 + Des érections matinales orientent vers une cause psychogène ⇄ Des érections matinales orientent vers une cause vasculaire
+~ Rapports impossibles depuis quatre mois à 58 ans : vrai ou faux ?
 
 @ r61-marc-j3-img1
 = Imagerie d’un trouble de la marche : vrai ou faux ? ⇒ Vrai/Faux
@@ -17212,6 +17249,7 @@ x Un parvovirus en est la cause ⇄ Une toxine streptococcique en est la cause
 ~ Corps de Lewy, le tableau : vrai ou faux ?
 + La cognition fluctue ⇄ La cognition est stable d’un jour à l’autre
 + Un syndrome parkinsonien l’accompagne ⇄ Une chorée l’accompagne
+~ Il voit des enfants dans le salon et bouge lentement : vrai ou faux ?
 
 @ r61-vert-x2-mec1
 = Syndrome vestibulaire périphérique aigu : vrai ou faux ? ⇒ Vrai/Faux
@@ -17219,6 +17257,7 @@ x Un parvovirus en est la cause ⇄ Une toxine streptococcique en est la cause
 ~ Névrite vestibulaire, l’examen : vrai ou faux ?
 x Le nystagmus est vertical ⇄ Le nystagmus est horizonto-rotatoire
 x La fixation du regard augmente le nystagmus ⇄ La fixation du regard diminue le nystagmus
+~ Romberg latéralisé, grand vertige rotatoire : vrai ou faux ?
 
 @ r61-fiev-w2-nn1
 = Fièvre chez un nouveau-né de moins de 28 jours : vrai ou faux ? ⇒ Vrai/Faux
@@ -17226,6 +17265,7 @@ x La fixation du regard augmente le nystagmus ⇄ La fixation du regard diminue 
 ~ Nouveau-né fébrile : vrai ou faux ?
 x Une surveillance à domicile est possible ⇄ Une antibiothérapie IV est débutée
 x La ponction lombaire est facultative ⇄ La ponction lombaire fait partie du bilan
+~ Trois semaines de vie et 38,3 °C : vrai ou faux ?
 
 @ r61-erd-i3-roug1
 = Rougeole, incubation, Koplik et début de l’éruption : vrai ou faux ? ⇒ Vrai/Faux
@@ -18355,6 +18395,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Éruption maculopapuleuse avec peau saine entre les lésions : quel type ?
 ~ Quel exanthème ressemble à celui de la rougeole ?
 - Vésiculeux / Urticarien / Purpurique
+~ Rougeole, rubéole, certains médicaments : quel type d’exanthème donnent-ils ?
 
 @ r61-erd-photo-scarlatini
 = Nappes rouge vif sans peau saine, granitées, accentuées aux plis : type d’exanthème ? ⇒ Scarlatiniforme
@@ -18396,6 +18437,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quel trouble sexuel annonce parfois un infarctus ?
 ~ Quel symptôme sexuel est un marqueur d’athérome débutant ?
 - Priapisme / Anéjaculation / Dyspareunie
+~ Petites artères péniennes bouchées avant les coronaires : quelle plainte en résulte ?
 
 @ r61-dbai-c-bul1
 = Bulle : taille minimale ? ⇒ Plus de 5 mm
@@ -18451,6 +18493,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Troubles de l’érection à 55 ans : que craindre à côté ?
 ~ Pourquoi bilanter le cœur d’un patient avec dysfonction érectile ?
 - Marqueur de cancer du testicule / Marqueur d’infertilité masculine / Marqueur de maladie de Parkinson
+~ Vasculopathie des artères péniennes : que révèle-t-elle du reste de l’organisme ?
 
 @ r61-erd-t3-prp1
 = Érythrodermie de l’adulte : cause dermatologique rare ? ⇒ Pityriasis rubra pilaire
@@ -18560,6 +18603,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Après avoir uriné, quel trouble fait partie du SBAU ?
 ~ Quel signe urinaire survient une fois la miction finie ?
 - Retard au démarrage / Nycturie / Dysurie en début de jet
+~ « Ça coule encore quand je me rhabille » : quel symptôme décrit-il ?
 
 @ r61-prur-scalp
 = Cause de prurit du cuir chevelu à rechercher systématiquement ? ⇒ Pédiculose du cuir chevelu
@@ -19210,6 +19254,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Complications de l’anesthésie générale ? ⇒ Inhalation bronchique ; Anaphylaxie aux curares ; Nausées et vomissements
 ~ Anesthésie générale : que peut-il arriver ?
 ~ Quels accidents ou effets suivent une anesthésie générale ?
+~ Consultation d’anesthésie : de quels incidents de la générale prévenir le patient ?
 
 @ r61-pag-precipitants
 = Quels facteurs précipitent fréquemment une décompensation chez le sujet âgé ? ⇒ Infection urinaire ; Introduction d’un psychotrope ; Rétention urinaire ; Fécalome ; Déménagement en institution
@@ -19321,26 +19366,31 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Maladie à corps de Lewy : critères cardinaux ? ⇒ Fluctuations cognitives ; Hallucinations visuelles ; Troubles du comportement en sommeil paradoxal ; Syndrome parkinsonien
 ~ Corps de Lewy : quels signes majeurs ?
 ~ Démence à corps de Lewy : quels éléments cliniques essentiels ?
+~ Vigilance qui varie, petits animaux au mur, chutes : quels critères de Lewy ?
 
 @ r61-erd-megalerytheme
 = Éléments du mégalérythème épidémique ? ⇒ Parvovirus B19 ; Érythème des joues ; Risque d’anasarque fœtale
 ~ Joues giflées chez un enfant : quels éléments retenir ?
 ~ Parvovirus B19 de l’enfant : quel tableau ?
+~ École maternelle, visage souffleté puis dentelle des bras : que retenir ?
 
 @ r61-phan-domicile
 = Moyens facilitant le retour à domicile d’une personne handicapée ? ⇒ Aides humaines ; Aides techniques ; Aménagement du logement ; Prestation de compensation du handicap
 ~ Handicap et retour chez soi : quelles aides ?
 ~ Maintenir une personne handicapée à domicile : par quels moyens ?
+~ Paraplégique en fin de rééducation : que prévoir pour qu’il rentre chez lui ?
 
 @ r61-reed-k3-kine1
 = Kinésithérapie : principales indications ? ⇒ Raideur articulaire après immobilisation ; Lymphœdème ; Séquelles d’AVC
 ~ Pour quels problèmes prescrire de la kinésithérapie ?
 ~ Kinésithérapeute : dans quels cas l’appeler ?
+~ Coude enraidi, bras gonflé, hémiplégie : quand prescrire des séances ?
 
 @ r61-reed-kine-indications
 = Indications d’un programme de kinésithérapie ? ⇒ Raideur après immobilisation ; Prévention des chutes ; Désencombrement bronchique ; Rééducation périnéale
 ~ Quels patients bénéficient de la kinésithérapie ?
 ~ Programme de kinésithérapie : pour quelles situations ?
+~ Ordonnance chez le kinésithérapeute : quelles situations la justifient ?
 
 @ r61-reed-orthophonie
 = Indications de l’orthophonie ? ⇒ Aphasie ; Troubles de la déglutition ; Dyslexie ; Dysphonie
@@ -19356,6 +19406,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Trouble somatique fonctionnel connu : signes imposant un bilan organique ? ⇒ Amaigrissement ; Fièvre ; Douleur réveillant la nuit
 ~ Patient « fonctionnel » : quand refaire des examens ?
 ~ Trouble somatique connu : quelles alertes obligent à chercher une lésion ?
+~ Colopathe suivi depuis dix ans : quels nouveaux symptômes doivent faire réexplorer ?
 
 @ r61-dfac-g3-ros1
 = Rosacée papulo-pustuleuse légère : traitements locaux ? ⇒ Ivermectine crème ; Métronidazole gel ; Acide azélaïque
@@ -20919,6 +20970,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Forme de SEP et définition : appariez. ⇒ Appariement
 ~ Formes évolutives de la SEP : quelle description pour chacune ?
 ~ Relie chaque type de SEP à son évolution.
+~ Poussées, aggravation secondaire ou d’emblée : quel nom de SEP ?
 
 @ r61-depa-m3-soc1
 = Associer chaque dispositif à la personne âgée concernée ⇒ Appariement
@@ -21026,11 +21078,13 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Profil de sommeil et diagnostic : appariez. ⇒ Appariement
 ~ Rythmes de sommeil : quel diagnostic pour chaque dormeur ?
 ~ Relie chaque profil de dormeur à son trouble.
+~ Dort cinq heures en pleine forme, ou se couche à 3 h : quel profil ?
 
 @ r61-incu-w2-ipss1
 = Associer chaque total du score IPSS à sa sévérité. ⇒ Appariement
 ~ IPSS : quelle gravité pour chaque total ?
 ~ Troubles urinaires de l’homme : relie chaque score à sa sévérité.
+~ 5, 12 ou 25 à l’IPSS : quel niveau de gêne ?
 
 @ r61-tme-e3-hcau1
 = Cause d’hypotension orthostatique et exemple : appariez. ⇒ Appariement
@@ -21897,6 +21951,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Cause organique ou psychogène de dysfonction érectile ? ⇒ Érections matinales conservées : psychogène
 ~ Trouble de l’érection : organique ou psychogène ?
 ~ Dysfonction érectile : que suggère chaque élément, organe ou psychisme ?
+~ Érections matinales conservées ou perdues : quelle origine à la panne ?
 
 @ edn-125-11-qc
 = Cause de dysurie plutôt masculine ou féminine ? ⇒ Cystocèle : féminine
@@ -23956,6 +24011,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ À partir de quelle mesure rectale conduire un bébé de deux mois aux urgences ?
 ~ Bébé de cinq semaines, un peu chaud, à surveiller : quelle température doit alerter ?
 - 36,8 °C / 38,8 °C / 40 °C
+~ Quelle température rectale fait parler de fièvre chez un nourrisson ?
 
 @ r61-v71-147-06
 = Deux convulsions fébriles simples à 2 ans : quel traitement de fond ? ⇒ Aucun
@@ -25505,6 +25561,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Sous quelle forme débute le plus souvent une SEP à 25 ans ?
 ~ Névrite optique en 2023, fourmis en 2025, tout a guéri : quelle forme ?
 - Aiguë mortelle / Spinale pure / Bénigne héréditaire
+~ Deux épisodes neurologiques régressifs en trois ans : de quelle forme de SEP parle-t-on ?
 
 @ r61-v71-102-05
 = Quelle évolution d’une diplopie oriente vers une myasthénie ? ⇒ Fluctuante, aggravée le soir
@@ -26293,12 +26350,14 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Que dire des smartphones et tablettes à un insomniaque ?
 ~ Joue en ligne jusqu’à minuit, dort à 2 heures : quel conseil sur les jeux vidéo ?
 - Les regarder au lit / Les poser sur l’oreiller / Les garder allumés
+~ Télévision, téléphone et tablette le soir : quelle règle d’hygiène du sommeil ?
 
 @ r61-v71-110-17
 = Quel objet du quotidien freine la mélatonine avec sa lumière bleue ? ⇒ Écran
 ~ Tablette, console, ordinateur : quel mot les réunit dans l’hygiène du sommeil ?
 ~ Il « scrolle » une heure sous la couette : quel objet laisser au salon ?
 - Oreiller / Rideau / Couette
+~ Lumière bleue avant le coucher : d’où vient-elle le plus souvent ?
 
 @ r61-v71-122-05
 = Toux à chaque gorgée après un infarctus cérébral : quel professionnel rééduque la déglutition ? ⇒ Orthophoniste
@@ -26329,12 +26388,14 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quel type de procédure évite une décision solitaire en fin de vie ?
 ~ Équipe réunie, confrère d’un autre service consulté : quelle procédure suit-on ?
 - Contradictoire / Disciplinaire / Amiable
+~ Loi Claeys-Leonetti, malade inconscient : comment qualifier la procédure de limitation ?
 
 @ r61-v71-143-04
 = Ventilation arrêtée : quelle prise en charge continue jusqu’au bout ? ⇒ Soins palliatifs et confort
 ~ Que doit-on garantir quand les suppléances d’organes sont retirées ?
 ~ Noradrénaline stoppée ce matin, famille au chevet : que poursuit l’équipe ?
 - Prélèvements toutes les heures / Kinésithérapie intensive / Transfusions
+~ Dialyse et vasopresseurs interrompus : que doit-on encore au patient ?
 
 @ r61-v71-143-05
 = Témoin de Jéhovah lucide, transfusion refusée : quelle attitude légale ? ⇒ Respecter après délai raisonnable
@@ -26353,6 +26414,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quel document garde la trace d’une réunion collégiale ?
 ~ Réunion terminée, décision prise : où l’interne écrit-il le compte rendu ?
 - Cahier de transmissions personnel / Site de l’hôpital / Fichier de la CNAM
+~ Famille demandant les motifs d’un arrêt de traitement : où sont-ils écrits ?
 
 @ r61-v71-143-08
 = Réunion avant un arrêt de traitement : quel avis extérieur exige la loi ? ⇒ Un médecin sans lien hiérarchique
@@ -26377,6 +26439,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quelle benzodiazépine injectable utilise-t-on en fin de vie ?
 ~ Souffrance réfractaire, décès attendu en heures : quelle molécule ?
 - Caféine / Flumazénil / Adrénaline
+~ Endormir un mourant dont la dyspnée résiste à tout : quel sédatif ?
 
 @ r61-v71-143-12
 = Avis divergents dans l’équipe soignante sur une limitation : comment la décision est-elle prise ? ⇒ Le médecin tranche et motive
