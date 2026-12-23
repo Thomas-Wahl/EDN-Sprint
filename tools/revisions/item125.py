@@ -465,3 +465,17 @@ C(Carte("v71-125-04", "125-08", "imagerie", "Regarder après la miction", "uniqu
     "Examen",
     "Une vessie qui déborde se soigne autrement.",
     ("Collège français des urologues · Référentiel, item 125 Troubles de la miction et incontinence urinaire", "https://www.urofrance.org"), saisie=unique("+Échographie avec résidu", "Scanner sans injection", "Urographie intraveineuse", "IRM du rachis")))
+C(Carte("v71-125-05", "125-01", "imagerie", "Que reste-t-il après ?", "unique", 1,
+    "Impression de ne pas vider sa vessie : quelle mesure en consultation ?",
+    ["Mesure du résidu post-mictionnel"],
+    ["Bladder-scan", "Quelques secondes"],
+    "Examen",
+    "Au-delà de 150 mL, il est anormal.",
+    ("Collège français des urologues · Référentiel, item 125 Troubles de la miction et incontinence urinaire", "https://www.urofrance.org"), saisie=unique("+Mesure du résidu post-mictionnel", "Cystoscopie sous anesthésie générale", "Dosage du PSA seul", "Urographie")))
+C(Carte("v71-125-06", "125-01", "signes", "Encore quelques gouttes", "unique", 2,
+    "Slip mouillé juste après avoir quitté les toilettes : quel symptôme ?",
+    ["Gouttes retardataires"],
+    ["Phase d’après miction", "Bénin"],
+    "Symptôme",
+    "Presser le périnée vers l’avant aide à les éviter.",
+    ("Collège français des urologues · Référentiel, item 125 Troubles de la miction et incontinence urinaire", "https://www.urofrance.org"), saisie=unique("+Gouttes retardataires", "Urgenturie", "Dysurie", "Pollakiurie")))

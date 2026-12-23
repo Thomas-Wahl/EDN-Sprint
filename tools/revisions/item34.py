@@ -579,3 +579,10 @@ C(Carte("v71-034-19", "034-04", "signes", "L’odeur renseigne", "unique", 1,
     "Pertes",
     "Des lochies normales ont une odeur fade.",
     ("CNGOF · Référentiel de gynécologie-obstétrique, item 34 Suites de couches pathologiques", "https://cngof.fr"), saisie=unique("+Malodorantes", "Verdâtres et mousseuses", "Transparentes et filantes", "Blanches et caillebottées")))
+C(Carte("v71-034-20", "034-02", "maladies", "Sept jours après la naissance", "unique", 1,
+    "Accouchée récente, mollet tendu et 38 °C : quel diagnostic chercher d’abord ?",
+    ["Thrombose veineuse profonde"],
+    ["Écho-doppler", "Risque maximal en post-partum"],
+    "Diagnostic",
+    "Le post-partum est la période la plus à risque.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique, item 34 Suites de couches pathologiques", "https://cngof.fr"), saisie=unique("+Thrombose veineuse profonde", "Rupture du tendon d’Achille", "Crampe musculaire", "Érysipèle")))

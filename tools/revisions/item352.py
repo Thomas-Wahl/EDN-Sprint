@@ -443,3 +443,24 @@ C(Carte("v71-352-04", "352-03", "biologie", "Un gaz du sang inutile mais typique
     "Résultat",
     "Le gradient alvéolo-artériel est normal.",
     ("CNUP · Référentiel de psychiatrie et addictologie, item 352 Crise d’angoisse aiguë et attaque de panique", "https://www.asso-aesp.fr"), saisie=unique("+Alcalose respiratoire", "Acidose respiratoire", "Acidose métabolique", "Alcalose métabolique")))
+C(Carte("v71-352-05", "352-06", "medicaments", "Un comprimé, une seule fois", "unique", 1,
+    "Crise d’angoisse aiguë qui ne cède pas à la parole : comment donner l’alprazolam ?",
+    ["Voie orale, prise unique"],
+    ["Réassurance d’abord", "Pas d’ordonnance longue"],
+    "Modalité",
+    "On évite l’ordonnance de sortie prolongée.",
+    ("CNUP · Référentiel de psychiatrie et addictologie, item 352 Crise d’angoisse aiguë et attaque de panique", "https://www.asso-aesp.fr"), saisie=unique("+Voie orale, prise unique", "Voie intramusculaire répétée", "Perfusion continue", "Cure de trois mois")))
+C(Carte("v71-352-06", "352-06", "medicaments", "Traiter la peur d’avoir peur", "unique", 1,
+    "Attaques répétées et anticipation anxieuse : quel médicament au long cours ?",
+    ["ISRS"],
+    ["Avec une TCC", "Effet en plusieurs semaines"],
+    "Classe",
+    "La TCC est aussi efficace.",
+    ("CNUP · Référentiel de psychiatrie et addictologie, item 352 Crise d’angoisse aiguë et attaque de panique", "https://www.asso-aesp.fr"), saisie=unique("+ISRS", "Alprazolam", "Halopéridol", "Lithium")))
+C(Carte("v71-352-07", "352-06", "medicaments", "Parler d’abord", "unique", 1,
+    "Panique, hyperventilation, bilan normal : faut-il toujours un anxiolytique ?",
+    ["Non systématique"],
+    ["Calme, réassurance", "Guidance respiratoire"],
+    "Place",
+    "Le calme et la réassurance suffisent souvent.",
+    ("CNUP · Référentiel de psychiatrie et addictologie, item 352 Crise d’angoisse aiguë et attaque de panique", "https://www.asso-aesp.fr"), saisie=unique("+Non systématique", "Obligatoire par voie veineuse", "Toujours en première ligne", "Imposé avant l’ECG")))

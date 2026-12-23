@@ -2137,3 +2137,24 @@ C(Carte("v71-278-86", "278-04", "complications", "Le cerveau en jaune", "unique"
     "Risque",
     "Les séquelles sont définitives.",
     ("HAS · Ictère du nouveau-né, sortie de maternité", "https://www.has-sante.fr"), saisie=unique("+Ictère nucléaire", "Hémorragie intraventriculaire", "Hydrocéphalie", "Syndrome de Reye")))
+C(Carte("v71-278-87", "278-08", "maladies", "Une boule sous les côtes", "unique", 1,
+    "Jaune sans douleur ni fièvre, vésicule tendue, 72 ans : quelle cause ?",
+    ["Cancer de la tête du pancréas"],
+    ["Double canal", "Diabète récent"],
+    "Cause",
+    "Un diabète récent peut le précéder.",
+    ("SNFGE · Référentiel de l’item ictère", "https://www.snfge.org/sites/www.snfge.org/files/SNFGE/Formation/dsn_cdu-hge_2022-decembre.pdf"), saisie=unique("+Cancer de la tête du pancréas", "Calcul enclavé dans le cholédoque", "Hépatite virale", "Maladie de Gilbert")))
+C(Carte("v71-278-88", "278-08", "maladies", "Au confluent des deux canaux", "unique", 2,
+    "Voies biliaires dilatées dans tout le foie, vésicule plate : quelle tumeur ?",
+    ["Klatskin"],
+    ["Cholédoque fin", "Prurit"],
+    "Tumeur",
+    "Le cholédoque reste fin.",
+    ("SNFGE · Référentiel de l’item ictère", "https://www.snfge.org/sites/www.snfge.org/files/SNFGE/Formation/dsn_cdu-hge_2022-decembre.pdf"), saisie=unique("+Klatskin", "Ampullome", "Cancer de la tête du pancréas", "Hépatoblastome")))
+C(Carte("v71-278-89", "278-08", "signes", "La main sous le foie", "unique", 1,
+    "Palpation d’un ictérique : quelle vésicule écarte plutôt un calcul ?",
+    ["Palpable et indolore"],
+    ["Signe de Courvoisier-Terrier", "Tumeur basse"],
+    "Aspect",
+    "Un calcul ancien rétracte la vésicule.",
+    ("SNFGE · Référentiel de l’item ictère", "https://www.snfge.org/sites/www.snfge.org/files/SNFGE/Formation/dsn_cdu-hge_2022-decembre.pdf"), saisie=unique("+Palpable et indolore", "Douloureuse et non palpée", "Rétractée", "Calcifiée")))

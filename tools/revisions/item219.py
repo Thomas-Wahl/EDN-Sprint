@@ -1033,3 +1033,31 @@ C(Carte("v71-219-21", "219-02", "mecanismes", "La ferroportine disparaît", "uni
     "Hormone",
     "Elle fait dégrader la ferroportine.",
     ("HAS · Choix des examens du métabolisme du fer en cas de suspicion de carence ou de surcharge, 2011", "https://www.has-sante.fr"), saisie=unique("+Hepcidine", "Érythropoïétine", "Aldostérone", "Thrombopoïétine")))
+C(Carte("v71-219-22", "219-10", "seuils", "Les réserves au plus bas", "unique", 1,
+    "Ferritine sans inflammation : sous quelle valeur les réserves sont-elles vides ?",
+    ["< 15 à 30 µg/L"],
+    ["Seuil relevé en cas d’inflammation", "Femme jeune"],
+    "Seuil",
+    "En cas d’inflammation, on relève la limite à 100.",
+    ("HAS · Choix des examens du métabolisme du fer en cas de suspicion de carence ou de surcharge, 2011", "https://www.has-sante.fr"), saisie=unique("+< 15 à 30 µg/L", "< 200 à 300 µg/L", "< 1 à 2 µg/L", "< 100 à 150 µg/L")))
+C(Carte("v71-219-23", "219-10", "biologie", "Quand la ferritine ment", "unique", 3,
+    "Ferritine à 90 chez un patient atteint de Crohn : quel dosage tranche ?",
+    ["Récepteur soluble de la transferrine"],
+    ["Insensible à l’inflammation", "Élevé si fer absent"],
+    "Marqueur",
+    "L’inflammation ne le modifie pas.",
+    ("HAS · Choix des examens du métabolisme du fer en cas de suspicion de carence ou de surcharge, 2011", "https://www.has-sante.fr"), saisie=unique("+Récepteur soluble de la transferrine", "Hémoglobine glyquée", "Haptoglobine", "Érythropoïétine")))
+C(Carte("v71-219-24", "219-10", "mecanismes", "Ouvrir la porte au fer", "unique", 2,
+    "Réserves en fer vides : comment réagit l’hormone hépatique du fer ?",
+    ["Elle s’effondre"],
+    ["Ferroportine active", "Absorption duodénale accrue"],
+    "Évolution",
+    "L’absorption duodénale du fer augmente alors.",
+    ("HAS · Choix des examens du métabolisme du fer en cas de suspicion de carence ou de surcharge, 2011", "https://www.has-sante.fr"), saisie=unique("+Elle s’effondre", "Elle triple", "Elle reste stable", "Elle s’accumule dans l’os")))
+C(Carte("v71-219-25", "219-10", "biologie", "Des camions vides", "unique", 1,
+    "Manque de fer : comment varie la protéine qui le transporte ?",
+    ["Elle augmente"],
+    ["Saturation basse", "Inverse dans l’inflammation"],
+    "Évolution",
+    "Dans l’inflammation, c’est l’inverse.",
+    ("HAS · Choix des examens du métabolisme du fer en cas de suspicion de carence ou de surcharge, 2011", "https://www.has-sante.fr"), saisie=unique("+Elle augmente", "Elle disparaît", "Elle chute", "Elle est détruite")))

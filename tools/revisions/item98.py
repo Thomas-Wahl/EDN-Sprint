@@ -452,3 +452,17 @@ C(Carte("v71-098-02", "098-06", "biologie", "Le thymus et la synapse", "unique",
     "Anticorps",
     "Leur absence fait douter du thymome.",
     ("HAS · PNDS Myasthénie autoimmune (2015)", "https://www.has-sante.fr"), saisie=unique("+Anti-récepteurs de l’acétylcholine", "Anti-canaux potassiques du cœur", "Anti-GQ1b", "Anti-Hu")))
+C(Carte("v71-098-03", "098-07", "medicaments", "L’immunité déchaînée", "unique", 2,
+    "Ptosis et diplopie sous pembrolizumab : quelle famille de médicaments est responsable ?",
+    ["Inhibiteurs de points de contrôle"],
+    ["Myosite et myocardite associées", "Anti-PD-1"],
+    "Classe",
+    "Une myocardite associée doit être cherchée.",
+    ("HAS · PNDS Myasthénie autoimmune (2015)", "https://www.has-sante.fr"), saisie=unique("+Inhibiteurs de points de contrôle", "Antimétabolites", "Alkylants", "Hormonothérapies anti-androgènes")))
+C(Carte("v71-098-04", "098-07", "seuils", "Mieux que l’oxymètre", "unique", 1,
+    "Myasthénique essoufflé : quelle mesure répéter au lit pour prévoir l’intubation ?",
+    ["Capacité vitale"],
+    ["Compter en une expiration", "Avant l’hypercapnie"],
+    "Mesure",
+    "Compter à voix haute en une expiration l’estime.",
+    ("HAS · PNDS Myasthénie autoimmune (2015)", "https://www.has-sante.fr"), saisie=unique("+Capacité vitale", "SpO2 seule", "Débit de pointe", "Périmètre thoracique")))

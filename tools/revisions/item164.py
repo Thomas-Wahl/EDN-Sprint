@@ -783,3 +783,31 @@ C(Carte("v71-164-09", "164-08", "medicaments", "Gorge qui se ferme", "unique", 4
     "Traitement",
     "Elle est réservée aux formes compliquées.",
     ("CMIT · E. Pilly, ECN Pilly, item 164", "https://www.infectiologie.com"), saisie=unique("+Corticothérapie", "Aciclovir par voie intraveineuse", "Amoxicilline à forte dose", "Immunoglobulines polyvalentes")))
+C(Carte("v71-164-10", "164-07", "maladies", "La fièvre tombe, les taches sortent", "unique", 1,
+    "Neuf mois, 40 °C trois jours, puis taches rose pâle du tronc : quel diagnostic ?",
+    ["Exanthème subit"],
+    ["HHV-6", "Avant deux ans"],
+    "Diagnostic",
+    "La roséole en est l’autre nom.",
+    ("Société française de pédiatrie · Référentiel de pédiatrie, item 164", "https://www.sfpediatrie.com"), saisie=unique("+Exanthème subit", "Rougeole", "Scarlatine", "Mégalérythème")))
+C(Carte("v71-164-11", "164-07", "complications", "La montée trop rapide", "unique", 1,
+    "Roséole à la phase thermique : quelle complication neurologique est classique ?",
+    ["Convulsions fébriles"],
+    ["Bénignes", "Un enfant sur dix"],
+    "Complication",
+    "Elles sont généralement brèves et bénignes.",
+    ("Société française de pédiatrie · Référentiel de pédiatrie, item 164", "https://www.sfpediatrie.com"), saisie=unique("+Convulsions fébriles", "Hydrocéphalie", "Paralysie faciale", "Chorée")))
+C(Carte("v71-164-12", "164-07", "biologie", "Ne rien demander", "unique", 1,
+    "Roséole typique chez un bébé souriant : quel bilan ?",
+    ["Aucun, diagnostic clinique"],
+    ["Bébé en bon état", "Rassurer"],
+    "Bilan",
+    "Les parents sont rassurés, sans traitement.",
+    ("Société française de pédiatrie · Référentiel de pédiatrie, item 164", "https://www.sfpediatrie.com"), saisie=unique("+Aucun, diagnostic clinique", "PCR HHV-6 systématique", "Ponction lombaire", "Hémocultures répétées")))
+C(Carte("v71-164-13", "164-07", "germes", "Le cousin du virus", "unique", 3,
+    "Seconde roséole chez le même enfant : quel autre herpèsvirus est possible ?",
+    ["HHV-7"],
+    ["Bêta-herpèsvirus", "Primo-infection plus tardive"],
+    "Virus",
+    "La primo-infection survient un peu plus tard.",
+    ("Société française de pédiatrie · Référentiel de pédiatrie, item 164", "https://www.sfpediatrie.com"), saisie=unique("+HHV-7", "HHV-8", "CMV", "EBV")))

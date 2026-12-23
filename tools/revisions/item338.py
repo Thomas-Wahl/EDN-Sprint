@@ -1090,3 +1090,38 @@ C(Carte("v71-338-28", "338-07", "seuils", "Rester un moment au cabinet", "unique
     "Durée",
     "La plupart des réactions sévères surviennent avant.",
     ("SFMU-SRLF 2016 · Prise en charge de l’anaphylaxie en médecine d’urgence", "https://www.sfmu.org/upload/consensus/RFE_anaphylaxie_2016.pdf"), saisie=unique("+30 minutes", "3 minutes", "6 heures", "24 heures")))
+C(Carte("v71-338-29", "338-12", "seuils", "Laisser les mastocytes se recharger", "unique", 2,
+    "Tests cutanés après un choc aux curares : quel délai respecter ?",
+    ["4 à 6 semaines"],
+    ["Période réfractaire", "Tryptase à refaire"],
+    "Délai",
+    "Trop tôt, les tests peuvent être faussement négatifs.",
+    ("World Allergy Organization · Anaphylaxis guidance 2020", "https://doi.org/10.1016/j.waojou.2020.100472"), saisie=unique("+4 à 6 semaines", "4 à 6 jours", "1 à 2 ans", "24 heures")))
+C(Carte("v71-338-30", "338-12", "medicaments", "S’habituer au venin", "unique", 1,
+    "Choc après une piqûre d’abeille, tests positifs : quel traitement de fond ?",
+    ["Immunothérapie spécifique"],
+    ["Trois à cinq ans", "Efficace à plus de 90 %"],
+    "Traitement",
+    "Elle protège dans plus de 90 % des cas.",
+    ("World Allergy Organization · Anaphylaxis guidance 2020", "https://doi.org/10.1016/j.waojou.2020.100472"), saisie=unique("+Immunothérapie spécifique", "Antihistaminique à vie", "Corticoïde retard", "Aspirine")))
+C(Carte("v71-338-31", "338-12", "prises-en-charge", "Un stylo oublié au fond du sac", "unique", 1,
+    "Consultation de suivi d’un allergique : que lire sur son auto-injecteur ?",
+    ["Date de péremption"],
+    ["Deux stylos sur soi", "Solution limpide"],
+    "Vérification",
+    "La solution doit aussi rester limpide.",
+    ("World Allergy Organization · Anaphylaxis guidance 2020", "https://doi.org/10.1016/j.waojou.2020.100472"), saisie=unique("+Date de péremption", "Prix", "Numéro de téléphone", "Pays d’origine")))
+C(Carte("v71-338-32", "338-12", "prises-en-charge", "Pas de course après la pizza", "unique", 2,
+    "Allergie à l’oméga-5 gliadine : quel intervalle entre blé et sport ?",
+    ["4 heures"],
+    ["Cofacteurs : aspirine, alcool", "Toujours deux stylos"],
+    "Délai",
+    "Aspirine et alcool jouent le même rôle que le sport.",
+    ("World Allergy Organization · Anaphylaxis guidance 2020", "https://doi.org/10.1016/j.waojou.2020.100472"), saisie=unique("+4 heures", "10 minutes", "24 heures", "30 minutes")))
+C(Carte("v71-338-33", "338-12", "medicaments", "La bonne dose pour un petit", "unique", 1,
+    "Maternelle, 18 kg, allergie à l’arachide : quel auto-injecteur ?",
+    ["0,15 mg"],
+    ["0,01 mg/kg", "Cuisse"],
+    "Dosage",
+    "Au-delà de 25 à 30 kg, on passe à 0,30 mg.",
+    ("World Allergy Organization · Anaphylaxis guidance 2020", "https://doi.org/10.1016/j.waojou.2020.100472"), saisie=unique("+0,15 mg", "0,50 mg", "1 mg", "0,01 mg")))

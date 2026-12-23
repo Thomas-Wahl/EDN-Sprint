@@ -769,3 +769,17 @@ C(Carte("v71-197-02", "197-04", "imagerie", "Des ponts entre vertèbres", "uniqu
     "Lésion",
     "Ils aboutissent à la colonne bambou.",
     ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 197", "https://www.lecofer.org"), saisie=unique("+Syndesmophytes", "Ostéophytes en bec de perroquet", "Tassements", "Géodes")))
+C(Carte("v71-197-03", "197-10", "imagerie", "Un coin rongé", "unique", 2,
+    "Spondyloarthrite précoce, coins antérieurs des vertèbres rongés puis denses : quel signe ?",
+    ["Signe de Romanus"],
+    ["Vertèbre au carré ensuite", "Radiographie de profil"],
+    "Signe",
+    "La vertèbre devient ensuite carrée.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 197", "https://www.lecofer.org"), saisie=unique("+Signe de Romanus", "Signe de Schober", "Signe de Scheuermann", "Signe de Baastrup")))
+C(Carte("v71-197-04", "197-10", "imagerie", "Avant que la radiographie parle", "unique", 1,
+    "Fessalgies à bascule, clichés du bassin normaux : quel examen voit l’inflammation ?",
+    ["IRM des sacro-iliaques"],
+    ["Œdème osseux en séquence STIR", "Homme jeune"],
+    "Examen",
+    "Un œdème osseux sous-chondral est recherché.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 197", "https://www.lecofer.org"), saisie=unique("+IRM des sacro-iliaques", "Scanner cérébral", "Ostéodensitométrie", "Échographie hépatique")))

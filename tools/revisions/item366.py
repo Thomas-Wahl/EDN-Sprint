@@ -811,3 +811,31 @@ C(Carte("v71-366-14", "366-04", "medicaments", "Pas d’antiseptique dans l’œ
     "Solution",
     "L’eau du robinet convient aussi.",
     ("CMIT · E. Pilly, ECN Pilly, item 366", "https://www.infectiologie.com"), saisie=unique("+Sérum physiologique", "Alcool dilué", "Povidone iodée pure", "Eau de Javel diluée")))
+C(Carte("v71-366-15", "366-01", "sante-publique", "Une aiguille dans le sac jaune", "unique", 1,
+    "Piqûre, coupure ou projection sur muqueuse : quel point commun définit l’AES ?",
+    ["Contact avec du sang"],
+    ["Ou liquide biologique contaminant", "Soignants surtout"],
+    "Définition",
+    "Un liquide contenant du sang compte aussi.",
+    ("CMIT · E. Pilly, ECN Pilly, item 366", "https://www.infectiologie.com"), saisie=unique("+Contact avec du sang", "Contact avec une peau saine", "Inhalation d’aérosol", "Morsure d’insecte")))
+C(Carte("v71-366-16", "366-01", "prises-en-charge", "La nuit d’avant", "unique", 1,
+    "Préservatif rompu avec un partenaire séropositif non traité : quelle démarche ?",
+    ["Comme un AES"],
+    ["Consultation en urgence", "TPE"],
+    "Démarche",
+    "On évalue le risque puis on discute un traitement post-exposition.",
+    ("CMIT · E. Pilly, ECN Pilly, item 366", "https://www.infectiologie.com"), saisie=unique("+Comme un AES", "Attendre les premiers symptômes", "Test unique à six mois", "Vaccination contre le VIH")))
+C(Carte("v71-366-17", "366-01", "seuils", "Passé ce délai, inutile", "unique", 1,
+    "Traitement post-exposition du VIH : jusqu’à quand peut-il encore débuter ?",
+    ["48 heures"],
+    ["Idéalement avant quatre heures", "28 jours de prise"],
+    "Délai",
+    "Il est idéal dans les quatre premières heures.",
+    ("CMIT · E. Pilly, ECN Pilly, item 366", "https://www.infectiologie.com"), saisie=unique("+48 heures", "10 jours", "1 mois", "7 jours")))
+C(Carte("v71-366-18", "366-01", "sante-publique", "Une goutte sur la main", "unique", 1,
+    "Sang sur une main sans plaie, lavée aussitôt : faut-il déclarer un AES ?",
+    ["Non, pas d’effraction ni de lésion"],
+    ["Lavage simple", "Barrière efficace"],
+    "Réponse",
+    "La peau intacte est une barrière suffisante.",
+    ("CMIT · E. Pilly, ECN Pilly, item 366", "https://www.infectiologie.com"), saisie=unique("+Non, pas d’effraction ni de lésion", "Oui, quel que soit l’état de la peau", "Oui, si le sang est frais", "Oui, chez l’infirmier")))

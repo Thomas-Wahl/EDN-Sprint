@@ -1285,3 +1285,38 @@ C(Carte("v71-084-32", "084-08", "medicaments", "Une seule fois par jour", "uniqu
     "Rythme",
     "En mettre davantage réduit l’efficacité.",
     ("Collège des ophtalmologistes universitaires de France · Référentiel", "https://www.sfo-online.fr"), saisie=unique("+Une le soir", "Trois par jour", "Une toutes les heures", "Une par semaine")))
+C(Carte("v71-084-33", "084-02", "mecanismes", "Une pression surévaluée", "unique", 2,
+    "Cornée à 620 µm : quel effet sur la valeur lue au tonomètre ?",
+    ["Surestimation"],
+    ["Pachymétrie", "Faux hypertones"],
+    "Effet",
+    "La valeur réelle est donc plus basse.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel", "https://www.sfo-online.fr"), saisie=unique("+Surestimation", "Sous-estimation", "Aucun effet", "Mesure impossible")))
+C(Carte("v71-084-34", "084-02", "seuils", "Entre deux bornes", "unique", 1,
+    "Tonus oculaire de l’adulte : entre quelles bornes ?",
+    ["10 à 21 mmHg"],
+    ["Aplanation", "Matin plus haut"],
+    "Intervalle",
+    "Le glaucome existe aussi à pression normale.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel", "https://www.sfo-online.fr"), saisie=unique("+10 à 21 mmHg", "1 à 5 mmHg", "25 à 40 mmHg", "50 à 70 mmHg")))
+C(Carte("v71-084-35", "084-02", "imagerie", "Mesurer la cornée", "unique", 2,
+    "Interpréter une PIO limite : quel examen donne l’épaisseur de la cornée ?",
+    ["Pachymétrie"],
+    ["En micromètres", "Environ 540"],
+    "Examen",
+    "La valeur normale est proche de 540 µm.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel", "https://www.sfo-online.fr"), saisie=unique("+Pachymétrie", "Gonioscopie", "Périmétrie", "Angiographie")))
+C(Carte("v71-084-36", "084-02", "complications", "Le piège du laser", "unique", 2,
+    "Opéré de myopie au LASIK, PIO à 14 : comment lire ce chiffre ?",
+    ["PIO sous-estimée"],
+    ["Cornée amincie", "Antécédent à signaler"],
+    "Interprétation",
+    "Le patient doit signaler son opération.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel", "https://www.sfo-online.fr"), saisie=unique("+PIO sous-estimée", "PIO surestimée", "PIO exacte", "PIO illisible")))
+C(Carte("v71-084-37", "084-02", "mecanismes", "Un rythme sur vingt-quatre heures", "unique", 3,
+    "Courbe de pression oculaire sur la journée : quand est-elle la plus haute ?",
+    ["Le matin"],
+    ["Variation de 3 à 6 mmHg", "Répéter les mesures"],
+    "Moment",
+    "Une mesure normale l’après-midi peut tromper.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel", "https://www.sfo-online.fr"), saisie=unique("+Le matin", "À midi", "À seize heures", "Au coucher")))

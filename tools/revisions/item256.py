@@ -358,3 +358,10 @@ C(Carte("v71-256-10", "256-06", "complications", "Sportive en déficit d’éner
     "Lésion",
     "Corriger les apports passe avant la reprise de l’entraînement.",
     ("Société française de médecine de l’exercice et du sport · Référentiel, item 256 Aptitude au sport", "https://www.sfmes.org"), saisie=unique("+Fracture de fatigue", "Ostéome ostéoïde", "Luxation récidivante", "Goutte")))
+C(Carte("v71-256-11", "256-11", "etiologies", "La question qui sauve", "unique", 1,
+    "Certificat de sport : quel événement chez les parents ou la fratrie faire préciser ?",
+    ["Mort subite avant 50 ans"],
+    ["ECG dès douze ans", "Cardiomyopathie"],
+    "Antécédent",
+    "Il fait demander un avis cardiologique.",
+    ("Société française de cardiologie · Recommandations du club des cardiologues du sport, ECG de repos du sportif", "https://www.sfcardio.fr"), saisie=unique("+Mort subite avant 50 ans", "Arthrose avant 60 ans", "Myopie forte", "Fracture au ski")))

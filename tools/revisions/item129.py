@@ -928,3 +928,31 @@ C(Carte("v71-129-10", "129-10", "imagerie", "Un oiseau sur l’interphalangienne
     "Image",
     "Les poussées sont très inflammatoires.",
     ("Collège français des enseignants en rhumatologie (COFER) · Item 129, arthrose", "https://www.rhumatologie.asso.fr"), saisie=unique("+Aspect en aile de mouette", "Aspect en coup d’ongle", "Image en rail", "Aspect en queue de radis")))
+C(Carte("v71-129-11", "129-07", "signes", "Il ne croise plus les jambes", "unique", 1,
+    "Arthrose de hanche débutante : quelle mobilité se perd d’abord ?",
+    ["Rotation interne"],
+    ["Enfiler ses chaussettes devient dur", "Examen couché"],
+    "Mouvement",
+    "On la teste genou et hanche fléchis.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Item 129, arthrose", "https://www.rhumatologie.asso.fr"), saisie=unique("+Rotation interne", "Flexion", "Abduction", "Extension du genou")))
+C(Carte("v71-129-12", "129-07", "signes", "Le bruit sous la rotule", "unique", 1,
+    "Douleur en descendant l’escalier : quel signe en mobilisant la rotule ?",
+    ["Rabot"],
+    ["Craquement perçu à la main", "Compartiment antérieur"],
+    "Signe",
+    "La main perçoit un craquement.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Item 129, arthrose", "https://www.rhumatologie.asso.fr"), saisie=unique("+Rabot", "Tiroir antérieur", "Choc rotulien isolé", "Lachman")))
+C(Carte("v71-129-13", "129-07", "signes", "Le bassin bascule", "unique", 2,
+    "Coxarthrose, épaule qui penche du côté malade à chaque pas : quelle démarche ?",
+    ["Boiterie de Trendelenburg"],
+    ["Moyen fessier faible", "Canne du côté opposé"],
+    "Démarche",
+    "La canne se tient du côté opposé à la douleur.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Item 129, arthrose", "https://www.rhumatologie.asso.fr"), saisie=unique("+Boiterie de Trendelenburg", "Steppage", "Marche en ciseaux", "Marche dandinante du Parkinson")))
+C(Carte("v71-129-14", "129-07", "prises-en-charge", "Bouger malgré le genou", "unique", 2,
+    "Arthrose du genou : à quelle fréquence hebdomadaire faire marche ou vélo ?",
+    ["3 à 5"],
+    ["Sans impact", "Douleur tolérée"],
+    "Séances",
+    "Une douleur légère pendant l’effort est acceptable.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Item 129, arthrose", "https://www.rhumatologie.asso.fr"), saisie=unique("+3 à 5", "0", "1", "14")))

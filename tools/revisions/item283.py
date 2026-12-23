@@ -445,3 +445,10 @@ C(Carte("v71-283-12", "283-09", "complications", "Lavement phosphaté", "unique"
     "Sécurité",
     "Le phosphate absorbé chélate le calcium : hyperphosphatémie, hypocalcémie, tétanie, troubles du rythme. Contre-indiqué chez le petit enfant.",
     ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 283 Constipation", "https://www.snfge.org"), saisie=unique("+Hypocalcémie", "Hypercalcémie", "Hyponatrémie", "Alcalose métabolique")))
+C(Carte("v71-283-13", "283-02", "seuils", "Un semestre de recul", "unique", 2,
+    "Constipation fonctionnelle : depuis combien de temps les troubles ont-ils débuté ?",
+    ["6 mois"],
+    ["Rome IV", "Présents les trois derniers mois"],
+    "Ancienneté",
+    "Ils doivent être actifs les trois derniers mois.",
+    ("Critères de Rome IV, troubles fonctionnels intestinaux (2016), doi:10.1053/j.gastro.2016.02.031", "https://doi.org/10.1053/j.gastro.2016.02.031"), saisie=unique("+6 mois", "1 semaine", "15 jours", "5 ans")))

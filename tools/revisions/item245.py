@@ -951,3 +951,24 @@ C(Carte("v71-245-07", "245-07", "medicaments", "Une grippe chez l’opéré de l
     "Adaptation",
     "La dose habituelle est reprise après guérison.",
     ("SFE 2017 · Consensus sur l’insuffisance surrénale de l’adulte (Ann Endocrinol 2017)", "https://doi.org/10.1016/j.ando.2017.10.001"), saisie=unique("+Doubler ou tripler", "Garder la dose habituelle", "Arrêter trois jours", "Diviser par deux")))
+C(Carte("v71-245-08", "245-09", "etiologies", "Le traitement crée le manque", "unique", 2,
+    "Macroadénome traité : quels gestes peuvent détruire la sécrétion d’ACTH ?",
+    ["Chirurgie ou radiothérapie"],
+    ["Délai de plusieurs années possible", "Hydrocortisone à vie"],
+    "Causes",
+    "Après les rayons, le manque apparaît des années plus tard.",
+    ("Collège des enseignants d’endocrinologie (CEEDMM) · Référentiel, item 245 Insuffisance surrénale", "https://www.sfendocrino.org"), saisie=unique("+Chirurgie ou radiothérapie", "Cabergoline ou iode", "Statine ou metformine", "Repos ou régime")))
+C(Carte("v71-245-09", "245-09", "mecanismes", "Le potassium reste normal", "unique", 2,
+    "Manque d’ACTH : pourquoi le potassium reste-t-il normal ?",
+    ["Aldostérone conservée"],
+    ["Commandée par la rénine", "Pas de mélanodermie"],
+    "Mécanisme",
+    "Elle dépend surtout de la rénine.",
+    ("Collège des enseignants d’endocrinologie (CEEDMM) · Référentiel, item 245 Insuffisance surrénale", "https://www.sfendocrino.org"), saisie=unique("+Aldostérone conservée", "Rein détruit", "Insuline effondrée", "Cortisol élevé")))
+C(Carte("v71-245-10", "245-09", "mecanismes", "La surrénale endormie", "unique", 1,
+    "Prednisone six mois : quel risque hormonal explique la baisse par paliers ?",
+    ["Axe corticotrope freiné"],
+    ["Insuffisance surrénale", "Test au Synacthène"],
+    "Raison",
+    "Un test au Synacthène peut vérifier la reprise.",
+    ("Collège des enseignants d’endocrinologie (CEEDMM) · Référentiel, item 245 Insuffisance surrénale", "https://www.sfendocrino.org"), saisie=unique("+Axe corticotrope freiné", "Thyroïde bloquée", "Pancréas épuisé", "Ovaires stimulés")))

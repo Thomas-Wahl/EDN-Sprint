@@ -1699,3 +1699,38 @@ C(Carte("v71-348-34", "348-16", "complications", "Dix litres en un jour", "uniqu
     "Risque",
     "On compense la diurèse par du sérum salé.",
     ("Collège universitaire des enseignants de néphrologie", "https://cuen.fr"), saisie=unique("+Déshydratation et troubles ioniques", "Œdème pulmonaire et hypertension", "Embolie et thrombose", "Infection et abcès rénal")))
+C(Carte("v71-348-35", "348-01", "maladies", "Entre l’aigu et le chronique", "unique", 2,
+    "Créatinine encore haute un mois après un choc : quel terme ?",
+    ["Maladie rénale aiguë"],
+    ["Sept à 90 jours", "Avant la chronicité"],
+    "Terme",
+    "Après 90 jours, on parle de maladie chronique.",
+    ("KDIGO · Acute Kidney Injury (2012)", "https://kdigo.org/guidelines/acute-kidney-injury/"), saisie=unique("+Maladie rénale aiguë", "Insuffisance rénale terminale", "Syndrome néphrotique", "Rein unique")))
+C(Carte("v71-348-36", "348-01", "imagerie", "Des calices élargis", "unique", 1,
+    "Anurie et globe vésical : quel aspect des reins à l’échographie ?",
+    ["Cavités dilatées"],
+    ["Dérivation urinaire", "Peut manquer au début"],
+    "Aspect",
+    "Une déshydratation peut masquer ce signe.",
+    ("KDIGO · Acute Kidney Injury (2012)", "https://kdigo.org/guidelines/acute-kidney-injury/"), saisie=unique("+Cavités dilatées", "Petits reins bosselés", "Calcifications en couronne", "Kystes multiples")))
+C(Carte("v71-348-37", "348-01", "seuils", "Deux jours, trente micromoles", "unique", 2,
+    "Créatinine de 80 à 110 µmol/L en deux jours : quel critère d’IRA est atteint ?",
+    ["Hausse ≥ 26,5 µmol/L"],
+    ["KDIGO, sur 48 heures", "Stade 1"],
+    "Critère",
+    "Une hausse de 1,5 fois en sept jours suffit aussi.",
+    ("KDIGO · Acute Kidney Injury (2012)", "https://kdigo.org/guidelines/acute-kidney-injury/"), saisie=unique("+Hausse ≥ 26,5 µmol/L", "Hausse ≥ 5 µmol/L", "Doublement en un an", "Hausse ≥ 100 µmol/L")))
+C(Carte("v71-348-38", "348-01", "seuils", "Une poche presque vide", "unique", 1,
+    "Diurèse horaire en réanimation : quel seuil fait parler d’IRA ?",
+    ["Moins de 0,5 mL/kg/h"],
+    ["KDIGO, pendant 6 heures", "Sonde urinaire"],
+    "Seuil",
+    "Pour 70 kg, cela fait moins de 35 mL/h.",
+    ("KDIGO · Acute Kidney Injury (2012)", "https://kdigo.org/guidelines/acute-kidney-injury/"), saisie=unique("+Moins de 0,5 mL/kg/h", "Moins de 2 mL/kg/h", "Moins de 3 L par jour", "Moins de 5 mL/kg/h")))
+C(Carte("v71-348-39", "348-01", "seuils", "Une semaine pour conclure", "unique", 2,
+    "Créatinine × 1,5 : sur quelle période parle-t-on encore d’IRA ?",
+    ["7 jours"],
+    ["KDIGO", "Au-delà, maladie rénale aiguë"],
+    "Période",
+    "Au-delà, on parle de maladie rénale aiguë.",
+    ("KDIGO · Acute Kidney Injury (2012)", "https://kdigo.org/guidelines/acute-kidney-injury/"), saisie=unique("+7 jours", "3 mois", "1 an", "6 semaines")))

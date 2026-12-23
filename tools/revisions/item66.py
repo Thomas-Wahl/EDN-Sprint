@@ -2905,3 +2905,17 @@ C(Carte("v71-066-56", "066-28", "prises-en-charge", "Le premier recours", "uniqu
     "Soignant",
     "Il repère, traite et adresse si besoin.",
     ("HAS · Épisode dépressif caractérisé de l’adulte", "https://www.has-sante.fr/jcms/c_1739917/fr/depression-de-l-adulte-reperage-et-prise-en-charge-initiale"), saisie=unique("+Médecin généraliste", "Psychiatre hospitalier", "Neurologue", "Infirmier scolaire")))
+C(Carte("v71-066-57", "066-47", "signes", "Lire l’horreur chaque jour", "unique", 3,
+    "Enquêteur visionnant des vidéos de crimes : ce travail remplit-il le critère A du TSPT ?",
+    ["Oui, exposition professionnelle répétée"],
+    ["Critère A du DSM-5", "Écran admis si métier"],
+    "Réponse",
+    "Hors du métier, les images ne comptent pas.",
+    ("NICE NG116 · Trouble stress post-traumatique", "https://www.nice.org.uk/guidance/ng116"), saisie=unique("+Oui, exposition professionnelle répétée", "Non, il faut avoir été blessé", "Non, il faut être présent sur place", "Non, le travail est exclu")))
+C(Carte("v71-066-58", "066-47", "etiologies", "Une seconde blessure", "unique", 1,
+    "Quel antécédent fait revoir vite une victime d’agression ?",
+    ["Traumatisme antérieur"],
+    ["Femme, isolement aussi", "Enfance maltraitée"],
+    "Antécédent",
+    "Le faible soutien social compte aussi.",
+    ("NICE NG116 · Trouble stress post-traumatique", "https://www.nice.org.uk/guidance/ng116"), saisie=unique("+Traumatisme antérieur", "Diabète", "Myopie", "Fracture ancienne")))

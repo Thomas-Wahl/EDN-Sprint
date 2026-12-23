@@ -887,3 +887,17 @@ C(Carte("v71-363-11", "363-09", "medicaments", "Une perfusion par an", "unique",
     "Médicament",
     "La vitamine D est corrigée avant la perfusion.",
     ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 363", "https://www.sofcot.fr"), saisie=unique("+Acide zolédronique", "Risédronate", "Dénosumab", "Alendronate")))
+C(Carte("v71-363-12", "363-08", "prises-en-charge", "Debout dès le lendemain", "unique", 1,
+    "Prothèse de hanche après fracture à 82 ans : quand se lever et s’appuyer ?",
+    ["Précoce, selon la douleur"],
+    ["Kinésithérapeute au lit", "Lever à J1"],
+    "Reprise",
+    "Le lever dès J1 réduit les complications.",
+    ("HAS · Fracture de l’extrémité supérieure du fémur chez le patient âgé, parcours, 2017-2023", "https://www.has-sante.fr"), saisie=unique("+Précoce, selon la douleur", "Après six semaines", "Après la cicatrisation", "Après trois mois")))
+C(Carte("v71-363-13", "363-08", "sante-publique", "Une fracture qui tue", "unique", 1,
+    "Un an après une fracture de hanche à 80 ans : combien de décès ?",
+    ["Environ 20 à 25 %"],
+    ["Autonomie perdue pour la moitié", "Orthogériatrie"],
+    "Mortalité",
+    "Une unité d’orthogériatrie réduit cette mortalité.",
+    ("HAS · Fracture de l’extrémité supérieure du fémur chez le patient âgé, parcours, 2017-2023", "https://www.has-sante.fr"), saisie=unique("+Environ 20 à 25 %", "Environ 1 à 2 %", "Environ 60 à 70 %", "Environ 90 %")))

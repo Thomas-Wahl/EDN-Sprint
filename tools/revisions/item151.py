@@ -1634,3 +1634,24 @@ C(Carte("v71-151-29", "151-01", "germes", "Clair, lymphocytes, sucre bas", "uniq
     "Germes",
     "Une atteinte du tronc cérébral oriente vers la première.",
     ("CMIT · Pilly étudiant, item 151", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-151-web.pdf"), saisie=unique("+Listeria et tuberculose", "Entérovirus et oreillons", "Méningocoque et pneumocoque", "HSV et VZV")))
+C(Carte("v71-151-30", "151-20", "germes", "Venu du vagin maternel", "unique", 1,
+    "Cinq jours de vie, geignard, fontanelle bombée : quel germe en premier ?",
+    ["Streptocoque du groupe B"],
+    ["Portage maternel", "Cocci à Gram positif en chaînettes"],
+    "Germe",
+    "Un portage maternel est présent dans une grossesse sur cinq.",
+    ("CMIT · Pilly étudiant, item 151", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-151-web.pdf"), saisie=unique("+Streptocoque du groupe B", "Méningocoque du groupe C", "Pneumocoque", "Haemophilus")))
+C(Carte("v71-151-31", "151-20", "medicaments", "Ce que la céphalosporine rate", "unique", 1,
+    "Céfotaxime seul chez un nouveau-né méningé : quelle lacune faut-il combler ?",
+    ["Couvrir Listeria"],
+    ["Résistance naturelle aux C3G", "Amoxicilline"],
+    "But",
+    "Les céphalosporines sont naturellement inefficaces sur elle.",
+    ("CMIT · Pilly étudiant, item 151", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-151-web.pdf"), saisie=unique("+Couvrir Listeria", "Couvrir E. coli", "Traiter un virus", "Réduire la fièvre")))
+C(Carte("v71-151-32", "151-20", "germes", "Une capsule qui protège", "unique", 3,
+    "Quel germe partage sa capsule avec le méningocoque B ?",
+    ["E. coli K1"],
+    ["Capsule proche de celle du méningocoque B", "Prématuré"],
+    "Germe",
+    "Sa capsule ressemble à celle du méningocoque B.",
+    ("CMIT · Pilly étudiant, item 151", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-151-web.pdf"), saisie=unique("+E. coli K1", "Pseudomonas", "Salmonella", "Proteus")))

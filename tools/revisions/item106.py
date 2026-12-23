@@ -1071,3 +1071,38 @@ C(Carte("v71-106-14", "106-04", "imagerie", "Deux virgules dans le cerveau", "un
     "Examen",
     "Il ne sépare pas Parkinson et syndromes parkinsoniens atypiques.",
     ("MDS 2015 · Critères diagnostiques cliniques de la maladie de Parkinson", "https://doi.org/10.1002/mds.26424"), saisie=unique("+DaTSCAN", "MIBG des surrénales", "Scintigraphie osseuse", "TEP à la choline")))
+C(Carte("v71-106-15", "106-12", "maladies", "La main qui émiette", "unique", 1,
+    "Pouce frottant l’index au repos, visage figé, marche à petits pas : quelle maladie ?",
+    ["Maladie de Parkinson"],
+    ["Asymétrique", "Sensible à la L-dopa"],
+    "Maladie",
+    "La réponse à la L-dopa conforte le diagnostic.",
+    ("MDS 2015 · Critères diagnostiques cliniques de la maladie de Parkinson", "https://doi.org/10.1002/mds.26424"), saisie=unique("+Maladie de Parkinson", "Tremblement essentiel", "Maladie de Huntington", "Chorée de Sydenham")))
+C(Carte("v71-106-16", "106-12", "signes", "Le signe sans lequel rien", "unique", 1,
+    "Tremblement sans lenteur du geste : quel signe manque pour un syndrome parkinsonien ?",
+    ["Akinésie"],
+    ["Décrément au tapotement des doigts", "Bradykinésie"],
+    "Signe",
+    "On la teste en faisant tapoter les doigts.",
+    ("MDS 2015 · Critères diagnostiques cliniques de la maladie de Parkinson", "https://doi.org/10.1002/mds.26424"), saisie=unique("+Akinésie", "Dysarthrie", "Ataxie", "Hyperréflexie")))
+C(Carte("v71-106-17", "106-12", "signes", "Ça cède par crans", "unique", 1,
+    "Poignet mobilisé passivement, résistance par à-coups réguliers : quel phénomène ?",
+    ["Roue dentée"],
+    ["Rigidité plastique", "Toutes les vitesses"],
+    "Phénomène",
+    "La spasticité donne plutôt une lame de canif.",
+    ("MDS 2015 · Critères diagnostiques cliniques de la maladie de Parkinson", "https://doi.org/10.1002/mds.26424"), saisie=unique("+Roue dentée", "Lame de canif", "Trépidation épileptoïde", "Réflexe tonique")))
+C(Carte("v71-106-18", "106-12", "signes", "Occuper l’autre main", "unique", 2,
+    "Raideur du poignet douteuse : que fait-on faire à l’autre bras ?",
+    ["Manœuvre de Froment"],
+    ["Geste controlatéral", "Rend la raideur évidente"],
+    "Manœuvre",
+    "Le patient dévisse une ampoule imaginaire de l’autre main.",
+    ("MDS 2015 · Critères diagnostiques cliniques de la maladie de Parkinson", "https://doi.org/10.1002/mds.26424"), saisie=unique("+Manœuvre de Froment", "Manœuvre de Barré", "Signe de Hoffmann", "Épreuve de Mingazzini")))
+C(Carte("v71-106-19", "106-12", "signes", "Des pattes de mouche", "unique", 1,
+    "Signature qui rétrécit au fil de la ligne : quel terme ?",
+    ["Micrographie"],
+    ["Akinésie du geste", "Faire écrire une phrase"],
+    "Terme",
+    "Faire écrire une phrase fait partie de l’examen.",
+    ("MDS 2015 · Critères diagnostiques cliniques de la maladie de Parkinson", "https://doi.org/10.1002/mds.26424"), saisie=unique("+Micrographie", "Agraphie", "Dysgraphie développementale", "Dyslexie")))

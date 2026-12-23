@@ -961,3 +961,38 @@ C(Carte("v71-296-24", "296-11", "medicaments", "Relancer la moelle", "unique", 2
     "Effet",
     "Il ne remplace ni l’arrêt ni les antibiotiques.",
     ("Société française d’hématologie · Référentiel d’hématologie, item 296", "https://sfh.hematologie.net"), saisie=unique("+Peut raccourcir la neutropénie", "Remplace l’antibiothérapie", "Prévient les récidives", "Neutralise le toxique")))
+C(Carte("v71-296-25", "296-06", "imagerie", "Tous au même stade", "unique", 3,
+    "Moelle d’un patient à 0 neutrophile, bloquée aux promyélocytes : quel mécanisme décrit-on ?",
+    ["Blocage de maturation granuleuse"],
+    ["Autres lignées normales", "Médicament à arrêter"],
+    "Aspect",
+    "Les autres lignées sont normales.",
+    ("Société française d’hématologie · Référentiel d’hématologie, item 296", "https://sfh.hematologie.net"), saisie=unique("+Blocage de maturation granuleuse", "Envahissement par des blastes", "Fibrose diffuse", "Moelle déserte des trois lignées")))
+C(Carte("v71-296-26", "296-06", "maladies", "Et si c’étaient des blastes ?", "unique", 1,
+    "Neutrophiles à zéro et fièvre : quel diagnostic grave le myélogramme écarte-t-il ?",
+    ["Leucémie aiguë"],
+    ["Promyélocytes : piège", "Corps d’Auer"],
+    "Diagnostic",
+    "La forme à promyélocytes peut tromper.",
+    ("Société française d’hématologie · Référentiel d’hématologie, item 296", "https://sfh.hematologie.net"), saisie=unique("+Leucémie aiguë", "Mononucléose", "Anémie ferriprive", "Maladie de Gilbert")))
+C(Carte("v71-296-27", "296-06", "prises-en-charge", "Un os que l’on peut comprimer", "unique", 1,
+    "Ponction de moelle à 20 G/L de plaquettes : quel site choisir ?",
+    ["Sternum ou crête iliaque"],
+    ["Os superficiels", "Geste possible au lit"],
+    "Site",
+    "Ces os sont superficiels, donc faciles à comprimer.",
+    ("Société française d’hématologie · Référentiel d’hématologie, item 296", "https://sfh.hematologie.net"), saisie=unique("+Sternum ou crête iliaque", "Tibia de l’adulte", "Vertèbre lombaire", "Fémur")))
+C(Carte("v71-296-28", "296-06", "prises-en-charge", "Une cicatrice au milieu", "unique", 2,
+    "Myélogramme chez un ponté coronarien : qu’est-ce qui fait préférer le bassin ?",
+    ["Sternotomie"],
+    ["Radiothérapie locale aussi", "Crête iliaque postérieure"],
+    "Antécédent",
+    "Une irradiation locale pose le même problème.",
+    ("Société française d’hématologie · Référentiel d’hématologie, item 296", "https://sfh.hematologie.net"), saisie=unique("+Sternotomie", "Pacemaker", "Splénectomie", "Prothèse de hanche")))
+C(Carte("v71-296-29", "296-06", "prises-en-charge", "Appuyer cinq minutes", "unique", 1,
+    "Thrombopénie profonde et ponction iliaque : que faire juste après ?",
+    ["Compression prolongée"],
+    ["Appui manuel de plusieurs minutes", "Pas de transfusion obligatoire"],
+    "Précaution",
+    "Une transfusion préalable n’est pas nécessaire.",
+    ("Société française d’hématologie · Référentiel d’hématologie, item 296", "https://sfh.hematologie.net"), saisie=unique("+Compression prolongée", "Glace seule", "Transfusion systématique avant", "Suture")))

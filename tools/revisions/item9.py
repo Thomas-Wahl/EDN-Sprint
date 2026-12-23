@@ -1003,3 +1003,10 @@ C(Carte("v71-009-04", "009-03", "sante-publique", "Un code pour soigner", "uniqu
     "Contenu",
     "Ces règles sont inscrites dans le Code de la santé publique.",
     ("Conseil national de l’Ordre des médecins · Code de déontologie médicale", "https://www.conseil-national.medecin.fr"), saisie=unique("+Devoirs codifiés des médecins", "Usages locaux transmis oralement", "Droits des malades votés en 2002", "Peines prévues par la loi pénale")))
+C(Carte("v71-009-05", "009-26", "sante-publique", "Savoir d’où l’on vient", "unique", 2,
+    "Loi de 2021 : quand une personne issue d’un don peut-elle connaître le donneur ?",
+    ["À sa majorité, s’il le demande"],
+    ["Commission dédiée", "Donneur consentant d’emblée"],
+    "Condition",
+    "Le donneur accepte cette règle avant de donner.",
+    ("Collège des enseignants de médecine légale et de santé publique · Item 9, éthique médicale", "https://www.uness.fr"), saisie=unique("+À sa majorité, s’il le demande", "À six ans, avec ses parents", "Jamais", "À la naissance")))

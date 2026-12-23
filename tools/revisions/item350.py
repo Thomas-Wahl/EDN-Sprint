@@ -1173,3 +1173,24 @@ C(Carte("v71-350-28", "350-08", "seuils", "Le délai avant de s’inquiéter", "
     "Délai",
     "La rougeur, elle, met une à deux semaines.",
     ("SFD-SPILF 2019 · Dermohypodermites bactériennes nécrosantes et non nécrosantes", "https://www.sfdermato.org"), saisie=unique("+72 heures au plus", "Une heure", "10 jours", "3 semaines")))
+C(Carte("v71-350-29", "350-04", "maladies", "Une boule derrière le genou", "unique", 2,
+    "Gonarthrose, mollet soudain gonflé, veines compressibles : quel diagnostic ?",
+    ["Rupture de kyste poplité"],
+    ["Pseudo-thrombophlébite", "Échographie"],
+    "Diagnostic",
+    "On parle de pseudo-thrombophlébite.",
+    ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Rupture de kyste poplité", "Thrombose de la veine poplitée", "Rupture d’Achille", "Syndrome des loges")))
+C(Carte("v71-350-30", "350-04", "germes", "Du pus au centre", "unique", 1,
+    "Furoncle de l’avant-bras entouré d’un érythème : quel germe ?",
+    ["Staphylocoque doré"],
+    ["Drainage", "Portage nasal"],
+    "Germe",
+    "Le drainage est le premier traitement.",
+    ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Staphylocoque doré", "Streptocoque A", "Pasteurella", "Pseudomonas")))
+C(Carte("v71-350-31", "350-04", "germes", "Le chat a mordu ce matin", "unique", 1,
+    "Main rouge et très douloureuse six heures après une griffure de chat : quelle bactérie ?",
+    ["Pasteurella multocida"],
+    ["Incubation de quelques heures", "Bacille à Gram négatif"],
+    "Germe",
+    "L’amoxicilline est efficace.",
+    ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Pasteurella multocida", "Staphylocoque doré", "Clostridium tetani", "Brucella")))

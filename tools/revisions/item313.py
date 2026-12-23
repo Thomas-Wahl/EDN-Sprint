@@ -413,3 +413,24 @@ C(Carte("v71-313-10", "313-01", "sante-publique", "Un testicule âgé", "unique"
     "Type",
     "Il est volontiers bilatéral.",
     ("Collège français des urologues · Référentiel, item 313 Tumeurs du testicule", "https://www.urofrance.org"), saisie=unique("+Lymphome", "Séminome classique", "Tératome", "Choriocarcinome")))
+C(Carte("v71-313-11", "313-04", "etiologies", "Un testicule resté haut", "unique", 2,
+    "Testicule non descendu : par combien le risque de séminome est-il multiplié ?",
+    ["× 4 à 6"],
+    ["Même après abaissement", "Côté opposé aussi"],
+    "Risque",
+    "Le testicule opposé est un peu concerné aussi.",
+    ("CCAFU · Recommandations françaises du comité de cancérologie de l’AFU, tumeurs germinales du testicule", "https://www.urofrance.org"), saisie=unique("+× 4 à 6", "× 1,1", "× 50", "× 100")))
+C(Carte("v71-313-12", "313-04", "sante-publique", "Le cancer du jeune homme", "unique", 1,
+    "Tumeur germinale du testicule : quelle tranche d’âge est touchée ?",
+    ["20 à 40 ans"],
+    ["Guérison dans plus de 95 % des cas", "Conservation du sperme"],
+    "Âge",
+    "Une conservation de sperme est proposée avant traitement.",
+    ("CCAFU · Recommandations françaises du comité de cancérologie de l’AFU, tumeurs germinales du testicule", "https://www.urofrance.org"), saisie=unique("+20 à 40 ans", "5 à 10 ans", "60 à 70 ans", "75 à 85 ans")))
+C(Carte("v71-313-13", "313-04", "prises-en-charge", "Sous la douche", "unique", 1,
+    "Ancien cryptorchide de 22 ans : quelle habitude lui enseigner ?",
+    ["Autopalpation mensuelle"],
+    ["Sous la douche", "Consulter si masse dure"],
+    "Habitude",
+    "Toute masse dure mène à une échographie.",
+    ("CCAFU · Recommandations françaises du comité de cancérologie de l’AFU, tumeurs germinales du testicule", "https://www.urofrance.org"), saisie=unique("+Autopalpation mensuelle", "PSA annuel", "Scanner annuel", "Chaleur locale")))

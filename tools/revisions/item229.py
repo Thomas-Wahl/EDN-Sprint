@@ -351,3 +351,10 @@ C(Carte("v71-229-16", "229-07", "seuils", "La culture du bout de cathéter", "un
     "Seuil",
     "En dessous, on parle plutôt de colonisation faible.",
     ("SF2H · Prévention des infections liées aux cathéters périphériques vasculaires et sous-cutanés (2019)", "https://www.sf2h.net"), saisie=unique("+1 000 UFC/mL", "10 UFC/mL", "50 UFC/mL", "10 000 000 UFC/mL")))
+C(Carte("v71-229-17", "229-04", "maladies", "Un cordon sous la peau", "unique", 1,
+    "Cathéter retiré hier, traînée dure et chaude de l’avant-bras : quel diagnostic ?",
+    ["Veinite"],
+    ["Retirer le cathéter", "Collections à chercher"],
+    "Diagnostic",
+    "Le premier geste est de retirer le cathéter.",
+    ("SF2H · Prévention des infections liées aux cathéters périphériques vasculaires et sous-cutanés (2019)", "https://www.sf2h.net"), saisie=unique("+Veinite", "Érysipèle", "Hématome", "Lymphœdème")))

@@ -1144,3 +1144,24 @@ C(Carte("v71-135-18", "135-10", "sante-publique", "Une ordonnance infalsifiable"
     "Ordonnance",
     "La prescription est limitée à six mois.",
     ("ANSM · Médicaments antalgiques et sécurité", "https://ansm.sante.fr"), saisie=unique("+Sécurisée", "Bizone", "Renouvelable un an", "Réservée à l’hôpital")))
+C(Carte("v71-135-19", "135-07", "medicaments", "Une dose de sécurité", "unique", 2,
+    "Passer de morphine à oxycodone : comment corriger la dose calculée ?",
+    ["Réduire de 25 à 50 %"],
+    ["Tolérance croisée incomplète", "Interdoses prévues"],
+    "Ajustement",
+    "La tolérance croisée est incomplète.",
+    ("Collège des enseignants de la douleur (CNEUD) · Référentiel", "https://www.sfetd-douleur.org"), saisie=unique("+Réduire de 25 à 50 %", "Doubler", "Garder sans changement", "Augmenter de 80 %")))
+C(Carte("v71-135-20", "135-07", "seuils", "Le dixième au moins", "unique", 1,
+    "120 mg de morphine LP par jour : quelle fraction pour chaque dose de secours ?",
+    ["1/10 à 1/6"],
+    ["Libération immédiate", "Une heure d’intervalle"],
+    "Fraction",
+    "Au-delà de quatre par jour, on augmente le fond.",
+    ("Collège des enseignants de la douleur (CNEUD) · Référentiel", "https://www.sfetd-douleur.org"), saisie=unique("+1/10 à 1/6", "1/2", "1/50 à 1/30", "1/3 à 1/2")))
+C(Carte("v71-135-21", "135-07", "complications", "Un antidote trop bref", "unique", 2,
+    "Naloxone en bolus unique, patient réveillé : pourquoi le surveiller des heures ?",
+    ["Récidive de la dépression respiratoire"],
+    ["Demi-vie plus courte que celle de la morphine", "Perfusion continue"],
+    "Risque",
+    "Un relais en perfusion continue est souvent nécessaire.",
+    ("Collège des enseignants de la douleur (CNEUD) · Référentiel", "https://www.sfetd-douleur.org"), saisie=unique("+Récidive de la dépression respiratoire", "Allergie tardive", "Hépatite cytolytique à la naloxone", "Hypertension portale")))

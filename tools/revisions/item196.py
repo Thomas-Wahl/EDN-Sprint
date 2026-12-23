@@ -1077,3 +1077,10 @@ C(Carte("v71-196-25", "196-08", "medicaments", "Le comprimé du surlendemain", "
     "Complément",
     "On le prend un autre jour que le méthotrexate.",
     ("EULAR · Recommendations for the management of rheumatoid arthritis, 2022 update, Ann Rheum Dis 2023", "https://doi.org/10.1136/ard-2022-223356"), saisie=unique("+Acide folique", "Vitamine D", "Fer", "Vitamine C")))
+C(Carte("v71-196-26", "196-07", "maladies", "Des dépôts sur la radio", "unique", 1,
+    "Poignet gonflé à 78 ans, ménisques et triangle carpien calcifiés : quel diagnostic ?",
+    ["Chondrocalcinose articulaire"],
+    ["Cristaux de pyrophosphate", "Hémochromatose à chercher"],
+    "Diagnostic",
+    "Avant 60 ans, on cherche une hémochromatose.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 196", "https://www.lecofer.org"), saisie=unique("+Chondrocalcinose articulaire", "Goutte", "Polyarthrite rhumatoïde", "Rhumatisme à hydroxyapatite")))

@@ -314,3 +314,10 @@ C(Carte("v71-174-13", "174-03", "biologie", "Parasite dans l’hématie", "uniqu
     "Examen",
     "À répéter 12 à 24 heures plus tard s’il est négatif.",
     ("HAS · Rendez-vous santé des personnes migrantes primo-arrivantes (2024) ; SPILF-HCSP · Bilan de santé des migrants (2015)", "https://www.has-sante.fr"), saisie=unique("+Frottis-goutte épaisse", "Coproculture", "ECBU", "Intradermoréaction")))
+C(Carte("v71-174-14", "174-02", "imagerie", "À l’arrivée en France", "unique", 1,
+    "Migrant récent d’un pays très touché par la tuberculose : que faire même sans toux ?",
+    ["Radiographie thoracique"],
+    ["Dans les quatre mois", "IGRA avant 18 ans aussi"],
+    "Examen",
+    "Chez le jeune, on ajoute un test IGRA.",
+    ("CMIT · ECN Pilly, item 174 Pathologie infectieuse chez les migrants", "https://www.infectiologie.com"), saisie=unique("+Radiographie thoracique", "Bronchoscopie avec lavage", "Scanner cérébral", "Biopsie pleurale")))

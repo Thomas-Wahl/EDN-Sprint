@@ -832,3 +832,38 @@ C(Carte("v71-228-07", "228-11", "seuils", "Serrer ou ne pas serrer", "unique", 4
     "Valeur",
     "Un avis vasculaire est alors nécessaire.",
     ("HAS · Prise en charge de l’ulcère de jambe à prédominance veineuse hors pansement, 2006 ; dispositifs de compression médicale, 2010", "https://www.has-sante.fr"), saisie=unique("+Moins de 0,6", "Moins de 0,9", "Moins de 1,1", "Moins de 1,3")))
+C(Carte("v71-228-08", "228-10", "prises-en-charge", "Serrer fort, en couches", "unique", 2,
+    "Plaie de jambe d’origine veineuse, artères saines : quel dispositif compressif ?",
+    ["Bandes multitype, haute pression"],
+    ["IPS entre 0,9 et 1,3", "Port permanent"],
+    "Dispositif",
+    "Plusieurs couches de bandes différentes sont superposées.",
+    ("HAS · Prise en charge de l’ulcère de jambe à prédominance veineuse hors pansement, 2006 ; dispositifs de compression médicale, 2010", "https://www.has-sante.fr"), saisie=unique("+Bandes multitype, haute pression", "Bas de classe 1, pression légère", "Simple filet", "Plâtre circulaire")))
+C(Carte("v71-228-09", "228-10", "seuils", "Une force à la cheville", "unique", 2,
+    "Plaie veineuse sans artérite : quelle pression exercer en bas de la jambe ?",
+    ["30 à 40 mmHg"],
+    ["Dégressive vers le genou", "IPS normal"],
+    "Pression",
+    "En cas d’artérite modérée, on ne dépasse pas 30.",
+    ("HAS · Prise en charge de l’ulcère de jambe à prédominance veineuse hors pansement, 2006 ; dispositifs de compression médicale, 2010", "https://www.has-sante.fr"), saisie=unique("+30 à 40 mmHg", "5 à 10 mmHg", "70 à 80 mmHg", "100 à 120 mmHg")))
+C(Carte("v71-228-10", "228-10", "prises-en-charge", "Avant de poser le pied", "unique", 1,
+    "Infirmière à domicile, insuffisance veineuse : à quelle heure poser la contention ?",
+    ["Le matin avant le lever"],
+    ["Jambe non gonflée", "Position couchée"],
+    "Moment",
+    "La jambe n’a pas encore gonflé.",
+    ("HAS · Prise en charge de l’ulcère de jambe à prédominance veineuse hors pansement, 2006 ; dispositifs de compression médicale, 2010", "https://www.has-sante.fr"), saisie=unique("+Le matin avant le lever", "Le soir après le dîner", "Après la marche", "Au milieu de la nuit")))
+C(Carte("v71-228-11", "228-10", "mecanismes", "Du bas vers le haut", "unique", 1,
+    "Contention dégressive : quel endroit serrer le plus ?",
+    ["Cheville"],
+    ["Diminue vers le genou", "Retour veineux"],
+    "Zone",
+    "La force diminue ensuite jusqu’au genou.",
+    ("HAS · Prise en charge de l’ulcère de jambe à prédominance veineuse hors pansement, 2006 ; dispositifs de compression médicale, 2010", "https://www.has-sante.fr"), saisie=unique("+Cheville", "Creux poplité", "Milieu de cuisse", "Orteils")))
+C(Carte("v71-228-12", "228-10", "mecanismes", "Douce la nuit, forte en marchant", "unique", 3,
+    "Bande à allongement court chez un patient assis : quelle force exerce-t-elle ?",
+    ["Faible"],
+    ["Forte pendant la marche", "Tolérée la nuit"],
+    "Pression",
+    "Elle travaille quand le mollet se contracte.",
+    ("HAS · Prise en charge de l’ulcère de jambe à prédominance veineuse hors pansement, 2006 ; dispositifs de compression médicale, 2010", "https://www.has-sante.fr"), saisie=unique("+Faible", "Maximale", "Constante jour et nuit", "Double de la marche")))

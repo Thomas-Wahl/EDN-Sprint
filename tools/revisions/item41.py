@@ -426,3 +426,24 @@ C(Carte("v71-041-14", "041-01", "maladies", "Chocolat dans l’ovaire", "unique"
     "Lésion",
     "L’opérer peut réduire la réserve ovarienne.",
     ("HAS-CNGOF · Prise en charge de l’endométriose, recommandations de bonne pratique (2017)", "https://www.has-sante.fr"), saisie=unique("+Endométriome", "Kyste dermoïde", "Corps jaune", "Cystadénome mucineux")))
+C(Carte("v71-041-15", "041-04", "imagerie", "La sonde au bon endroit", "unique", 1,
+    "Règles très douloureuses et dyspareunie profonde : quelle voie échographique choisir ?",
+    ["Endovaginale"],
+    ["Opérateur entraîné", "Endométriomes, nodules"],
+    "Voie",
+    "L’IRM pelvienne vient en seconde ligne.",
+    ("HAS-CNGOF · Prise en charge de l’endométriose, recommandations de bonne pratique (2017)", "https://www.has-sante.fr"), saisie=unique("+Endovaginale", "Abdominale vessie vide", "Transrectale d’emblée", "Lombaire")))
+C(Carte("v71-041-16", "041-04", "imagerie", "Un brouillard homogène", "unique", 1,
+    "Kyste ovarien d’une femme endométriosique : à quoi ressemble son contenu ?",
+    ["Verre dépoli"],
+    ["Échos fins homogènes", "Peu vascularisé"],
+    "Aspect",
+    "Le contenu est du vieux sang.",
+    ("HAS-CNGOF · Prise en charge de l’endométriose, recommandations de bonne pratique (2017)", "https://www.has-sante.fr"), saisie=unique("+Verre dépoli", "Eau pure anéchogène", "Mosaïque de graisse", "Nid d’abeille")))
+C(Carte("v71-041-17", "041-04", "sante-publique", "Des années de douleur", "unique", 1,
+    "Des premiers symptômes au nom de la maladie : quelle durée pour l’endométriose ?",
+    ["≈ 7 ans"],
+    ["Douleurs banalisées", "Une femme sur dix"],
+    "Durée",
+    "Les douleurs de règles sont trop souvent banalisées.",
+    ("HAS-CNGOF · Prise en charge de l’endométriose, recommandations de bonne pratique (2017)", "https://www.has-sante.fr"), saisie=unique("+≈ 7 ans", "≈ 2 mois", "≈ 30 ans", "≈ 6 semaines")))

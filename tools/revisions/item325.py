@@ -1113,3 +1113,17 @@ C(Carte("v71-325-20", "325-08", "sante-publique", "Le relais de la région", "un
     "Organisme",
     "Il transmet ensuite à l’ANSM.",
     ("ANSM · Déclarer un effet indésirable ; guichet erreurs médicamenteuses", "https://ansm.sante.fr"), saisie=unique("+CRPV", "CPAM", "CNIL", "ARS")))
+C(Carte("v71-325-21", "325-14", "sante-publique", "Ne rien jeter", "unique", 2,
+    "Pompe ou pacemaker en panne, explanté : que faire du dispositif ?",
+    ["Le conserver pour expertise"],
+    ["Matériovigilance", "Fabricant et ANSM"],
+    "Conduite",
+    "L’ANSM et le fabricant peuvent le demander.",
+    ("ANSM · Déclarer un effet indésirable ; guichet erreurs médicamenteuses", "https://ansm.sante.fr"), saisie=unique("+Le conserver pour expertise", "Le jeter aux déchets infectieux", "Le réimplanter", "Le rendre à la famille")))
+C(Carte("v71-325-22", "325-14", "sante-publique", "Une carte à garder sur soi", "unique", 1,
+    "Porteur d’une prothèse de hanche : où lire le modèle et le lot ?",
+    ["Carte d’implant"],
+    ["Remise au patient", "Rappel de lot"],
+    "Document",
+    "Elle sert en cas de rappel de lot.",
+    ("ANSM · Déclarer un effet indésirable ; guichet erreurs médicamenteuses", "https://ansm.sante.fr"), saisie=unique("+Carte d’implant", "Carte Vitale", "Carnet de vaccination", "Ordonnance de sortie")))

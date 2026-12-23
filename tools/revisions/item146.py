@@ -1068,3 +1068,38 @@ C(Carte("v71-146-40", "146-03", "seuils", "ROR hier, varicelle demain ?", "uniqu
     "Délai",
     "L’interféron du premier gênerait la réponse au second.",
     ("Ministère de la Santé · Calendrier des vaccinations 2026", "https://sante.gouv.fr/prevention-en-sante/preserver-sa-sante/vaccination/calendrier-vaccinal"), saisie=unique("+4 semaines", "2 jours", "10 jours", "6 mois")))
+C(Carte("v71-146-41", "146-06", "sante-publique", "À âge fixe", "unique", 1,
+    "Vaccin contre diphtérie, tétanos, polio : quels rendez-vous entre 20 et 60 ans ?",
+    ["25 et 45 ans"],
+    ["Puis 65 ans et tous les dix ans", "Coqueluche incluse"],
+    "Âges",
+    "Après 65 ans, il revient tous les dix ans.",
+    ("Ministère de la Santé · Calendrier des vaccinations 2026", "https://sante.gouv.fr/prevention-en-sante/preserver-sa-sante/vaccination/calendrier-vaccinal"), saisie=unique("+25 et 45 ans", "20 et 40 ans", "35 et 55 ans", "30 et 60 ans")))
+C(Carte("v71-146-42", "146-06", "sante-publique", "Des gouttes à deux mois", "unique", 1,
+    "Gastro-entérites graves du nourrisson : contre quel virus un vaccin buvable ?",
+    ["Rotavirus"],
+    ["Deux ou trois doses dès deux mois", "Invagination rare"],
+    "Virus",
+    "La première dose se donne dès deux mois.",
+    ("Ministère de la Santé · Calendrier des vaccinations 2026", "https://sante.gouv.fr/prevention-en-sante/preserver-sa-sante/vaccination/calendrier-vaccinal"), saisie=unique("+Rotavirus", "Norovirus", "Adénovirus", "Entérovirus")))
+C(Carte("v71-146-43", "146-06", "medicaments", "Attendre l’accouchement", "unique", 1,
+    "Enceinte non immunisée contre la rubéole : pourquoi reporter le ROR ?",
+    ["Vivant atténué"],
+    ["En post-partum", "Varicelle aussi"],
+    "Type",
+    "On vaccine en post-partum.",
+    ("Ministère de la Santé · Calendrier des vaccinations 2026", "https://sante.gouv.fr/prevention-en-sante/preserver-sa-sante/vaccination/calendrier-vaccinal"), saisie=unique("+Vivant atténué", "Vaccin à ARN", "Anatoxine", "Vaccin sous-unitaire")))
+C(Carte("v71-146-44", "146-06", "complications", "Un vaccin qui a une date limite", "unique", 2,
+    "Rotavirus : quel effet rare fait respecter l’âge maximal du vaccin ?",
+    ["Risque d’invagination"],
+    ["Pleurs par accès, vomissements", "Sept jours après"],
+    "Effet",
+    "On prévient les parents des signes d’alerte.",
+    ("Ministère de la Santé · Calendrier des vaccinations 2026", "https://sante.gouv.fr/prevention-en-sante/preserver-sa-sante/vaccination/calendrier-vaccinal"), saisie=unique("+Risque d’invagination", "Risque de surdité", "Risque de convulsion", "Risque d’asthme")))
+C(Carte("v71-146-45", "146-06", "sante-publique", "Dès 65 ans pour tous", "unique", 1,
+    "Vaccins du senior : quel germe vise le vaccin conjugué à 20 valences ?",
+    ["Pneumocoque"],
+    ["Otites, méningites, bactériémies", "Une seule dose"],
+    "Germe",
+    "Une dose suffit chez la personne jamais vaccinée.",
+    ("Ministère de la Santé · Calendrier des vaccinations 2026", "https://sante.gouv.fr/prevention-en-sante/preserver-sa-sante/vaccination/calendrier-vaccinal"), saisie=unique("+Pneumocoque", "Méningocoque B", "Haemophilus", "Tuberculose")))
