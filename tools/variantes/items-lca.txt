@@ -1936,6 +1936,7 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 ~ Stepped wedge : quel nom français ?
 ~ Un programme s’étend d’hôpital en hôpital par tirage au sort : quel type d’essai ?
 - Cohorte historique / Cas-croisé / Essai de phase I
+~ Tous témoins au départ, tous traités à la fin : quel plan expérimental ?
 
 @ r61-v69-lca-51
 = Maladie plus fréquente : que devient la valeur prédictive positive ? ⇒ Elle augmente
@@ -2236,6 +2237,7 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 ~ Que vaut un test dont le RV+ dépasse 10 ?
 ~ Sensibilité 96 %, spécificité 92 % : que dire de l’apport d’un résultat positif ?
 - Trompeur / Modéré / Incalculable
+~ RV+ à 15 : comment qualifier le gain diagnostique ?
 
 @ r61-v70-lca-12
 = Quel opérateur croise deux concepts différents ? ⇒ AND (ET)
@@ -2441,6 +2443,7 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 ~ Que compare-t-on dans un essai « umbrella » ?
 ~ Cancer du poumon, un bras par anomalie moléculaire : quel principe ?
 - Une dose, plusieurs âges / Un placebo partagé en deux / Deux pays, un critère
+~ Protocole umbrella en oncologie : combien de tumeurs, combien de traitements ?
 
 @ r61-v70-lca-146
 = Essai adaptatif : que peut-on modifier en cours de route ? ⇒ Des éléments prévus au protocole
@@ -2469,6 +2472,7 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 ~ Quel but poursuit une enquête itérative et anonyme auprès de spécialistes ?
 ~ Trente spécialistes votent trois fois à distance : quel objectif ?
 - Doser un biomarqueur / Prouver une causalité / Lever l’aveugle
+~ Tours de questionnaires anonymes entre spécialistes : que cherche-t-on à produire ?
 
 @ r61-v70-lca-15
 = Flowchart : à quelle question répond-il ? ⇒ Que devient chaque patient ?
@@ -3411,24 +3415,28 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Que réunit un essai « basket » ?
 ~ Même mutation, tumeurs du poumon et de la thyroïde, même comprimé : quel principe ?
 - Un organe, une chimiothérapie / Deux doses chez chacun / Plusieurs pays, un médicament
+~ Mutation BRAF dans divers organes, un seul médicament testé : quel principe d’essai ?
 
 @ r61-v71-lca-02
 = Essai « plateforme » : que peut-on faire pendant son déroulement ? ⇒ Ajouter ou retirer des bras
 ~ Quelle souplesse offre un protocole de type plateforme ?
 ~ Pendant la pandémie, un même essai a évalué dix traitements successifs : que permettait son plan ?
 - Choisir les patients après coup / Modifier la marge / Fusionner deux essais
+~ Essai adaptatif de type plateforme : quelle liberté au fil des inclusions ?
 
 @ r61-v71-lca-03
 = Étude écologique : quelle est l’unité d’analyse ? ⇒ Des populations entières
 ~ Que compare une étude dite écologique ?
 ~ Consommation d’alcool et cirrhose dans vingt pays, un point par pays : que compare-t-on ?
 - Des cellules en culture / Des cas isolés / Des familles atteintes
+~ Corrélation entre moyennes nationales : que compare vraiment ce type d’étude ?
 
 @ r61-v71-lca-04
 = Attribution par minimisation : quel est son but ? ⇒ Équilibrer plusieurs facteurs à la fois
 ~ Pourquoi préférer la minimisation à un simple tirage au sort ?
 ~ Essai de 60 patients, âge, sexe et stade à maîtriser : pourquoi minimiser ?
 - Diminuer le nombre de centres / Limiter les perdus de vue / Supprimer l’analyse finale
+~ Petit essai multicentrique attribuant les bras par minimisation : quel bénéfice ?
 
 @ r61-v71-lca-05
 = Étude pilote : quel est son objectif ? ⇒ Tester la faisabilité
@@ -3442,30 +3450,35 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Évaluer une loi par des mesures mensuelles répétées : que regarde-t-on ?
 ~ Infarctus comptés chaque mois pendant six ans, tabac interdit à mi-parcours : quelle comparaison ?
 - Exposés et non-exposés / Hommes et femmes / Médecins et patients
+~ Ventes d’antibiotiques mensuelles, campagne en milieu de courbe : que juge-t-on ?
 
 @ r61-v71-lca-07
 = Cohorte où des sujets entrent pendant le suivi : quel nom ? ⇒ Cohorte ouverte
 ~ Comment qualifier une cohorte qui recrute en continu ?
 ~ Habitants d’une ville suivis vingt ans, avec arrivées et départs : quel type de cohorte ?
 - Cohorte historique / Cohorte appariée / Cohorte de naissance
+~ Entrées et sorties permanentes dans une population suivie : quel type de cohorte ?
 
 @ r61-v71-lca-08
 = Appariement dans une étude cas-témoins : sur quoi porte-t-il ? ⇒ Des facteurs de confusion connus
 ~ Selon quels caractères choisit-on un témoin semblable au cas ?
 ~ Malade de 60 ans, témoin de 60 ans : que neutralise-t-on ainsi ?
 - La gravité de la maladie / Le résultat attendu / L’opinion du patient
+~ Témoins de même âge et même sexe que les cas : que contrôle-t-on ?
 
 @ r61-v71-lca-09
 = Surappariement : quel est son danger ? ⇒ Masquer une association réelle
 ~ Des témoins trop semblables aux cas : quelle conséquence ?
 ~ Bronchite et tabac, témoins appariés sur la toux chronique : que risque l’étude ?
 - Allonger le suivi / Inverser les groupes / Perdre le consentement
+~ Trop de critères d’appariement : quel effet fâcheux sur le résultat ?
 
 @ r61-v71-lca-10
 = Étude cas-témoins : pourquoi préférer les cas incidents aux cas prévalents ? ⇒ Éviter la survie sélective
 ~ Recruter des malades tout juste diagnostiqués : quel avantage ?
 ~ Cancer du pancréas : pourquoi recruter dès le diagnostic plutôt qu’à cinq ans ?
 - Diminuer les coûts / Supprimer les témoins / Éviter le tirage au sort
+~ Cas prévalents d’une maladie vite mortelle : pourquoi leur préférer des cas incidents ?
 
 @ r61-v71-lca-11
 = Essai « ouvert » : que signifie ce terme ? ⇒ Traitement connu de tous
@@ -3486,30 +3499,35 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Quel indice chiffre l’accord entre mesures en millimètres ?
 ~ Deux échographistes mesurent la même aorte en millimètres : quel indice d’accord ?
 - Rapport de vraisemblance / Coefficient de Spearman / Indice de Youden
+~ Reproductibilité d’une mesure en mmHg entre deux infirmières : quel indice calculer ?
 
 @ r61-v71-lca-14
 = Coefficient kappa égal à 0 : que signifie-t-il ? ⇒ Accord dû au hasard
 ~ Quel accord traduit un kappa nul ?
 ~ Deux dermatologues classent cent nævus, kappa à 0,02 : que dire de leur accord ?
 - Accord très bon / Erreur de calcul / Juges identiques
+~ Deux radiologues, kappa proche de zéro : comment qualifier leur concordance ?
 
 @ r61-v71-lca-15
 = Évaluer un test diagnostique : quels patients recruter ? ⇒ Suspects de la maladie
 ~ Chez qui faut-il étudier un nouveau test ?
 ~ Nouveau dosage pour l’embolie pulmonaire : qui inclure aux urgences ?
 - Médecins de l’hôpital / Patients guéris / Malades en réanimation
+~ Validité d’un test : à quels sujets faut-il l’appliquer dans l’étude ?
 
 @ r61-v71-lca-16
 = Score construit et testé sur les mêmes patients : quel défaut ? ⇒ Performances surestimées
 ~ Pourquoi ne pas juger un score sur l’échantillon qui l’a créé ?
 ~ Aire sous la courbe à 0,95 chez les patients de construction : que craindre ?
 - Risque alpha nul / Effectif trop grand / Perdus de vue
+~ Modèle prédictif jugé sur ses propres données : quel est le travers attendu ?
 
 @ r61-v71-lca-17
 = Rééchantillonnage « bootstrap » d’un score : quelle validation ? ⇒ Validation interne
 ~ Rejouer un modèle sur mille tirages de ses propres données : quelle validation ?
 ~ Score corrigé par mille rééchantillonnages, sans autre hôpital : quelle validation a-t-on faite ?
 - Validation temporelle / Validation administrative / Validation biologique
+~ Tirages répétés avec remise dans l’échantillon d’origine : quel type de validation ?
 
 @ r61-v71-lca-18
 = Registre de cancers : quelle qualité est essentielle ? ⇒ L’exhaustivité
@@ -3530,18 +3548,21 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Comment sont couverts les dommages subis par un participant ?
 ~ Industriel sur le point d’inclure son premier patient : quel contrat a-t-il signé pour les protéger ?
 - Une licence / Une garantie décennale / Un accord de remboursement
+~ Loi Jardé et participants blessés par la recherche : quel contrat obligatoire ?
 
 @ r61-v71-lca-21
 = Événement indésirable grave pendant un essai : qui l’investigateur prévient-il ? ⇒ Le promoteur
 ~ À qui signaler l’hospitalisation d’un participant ?
 ~ Choc allergique sous produit à l’étude : à qui l’investigateur doit-il l’annoncer sans délai ?
 - La CPAM / Le procureur / L’éditeur de la revue
+~ Décès d’un participant sous médicament testé : quel destinataire pour la notification immédiate ?
 
 @ r61-v71-lca-22
 = Phase I en cancérologie : que cherche-t-on ? ⇒ Le seuil toxique
 ~ Augmenter les doses par petits groupes de patients : que veut-on trouver ?
 ~ Trois patients par palier, posologie croissante : que cherche l’équipe ?
 - La durée du traitement / Le prix de vente / Le délai de guérison
+~ Escalade de dose chez les tout premiers cancéreux traités : que veut-on déterminer ?
 
 @ r61-v71-lca-23
 = Phase I d’une chimiothérapie : qui participe ? ⇒ Patients en échec thérapeutique
@@ -3555,6 +3576,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Comment juge-t-on vite l’activité d’un anticancéreux ?
 ~ Quarante patients, scanner à huit semaines, étude non comparative : quel critère principal ?
 - Espérance de vie en population / Fréquence des visites / Taux de guérison à vingt ans
+~ Étude à un seul bras d’un anticancéreux : sur quel résultat précoce juge-t-on son activité ?
 
 @ r61-v71-lca-25
 = Quel plan fournit directement un risque relatif ? ⇒ Cohorte
@@ -3568,18 +3590,21 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Quelle particularité a le plan de Zelen pour l’accord du patient ?
 ~ Patients tirés au sort sur dossier, puis contactés pour accepter le nouveau soin : quand consentent-ils ?
 - Avant la sélection / Après le décès / Lors de l’archivage
+~ Zelen propose l’accord à un moment inhabituel : lequel ?
 
 @ r61-v71-lca-27
 = Jumeaux identiques comparés aux jumeaux fraternels : qu’estime-t-on ? ⇒ La part génétique
 ~ À quoi servent les études de jumeaux ?
 ~ Schizophrénie : concordance de 45 % chez les monozygotes, 12 % chez les dizygotes. Qu’estime-t-on ?
 - Le biais de mémoire / La létalité / Le coût du dépistage
+~ Vrais et faux jumeaux, concordances différentes : quelle part de la maladie chiffre-t-on ?
 
 @ r61-v71-lca-28
 = Randomisation mendélienne : quel instrument utilise-t-on ? ⇒ Des variants génétiques
 ~ Quel hasard naturel exploite cette méthode de causalité ?
 ~ LDL plus bas dès la naissance par hérédité, moins d’infarctus : quel instrument exploite l’étude ?
 - Des essais arrêtés / Des témoins hospitaliers / Des mesures répétées
+~ Randomisation mendélienne et alcool : qu’est-ce qui remplace le tirage au sort ?
 
 @ r61-v71-lca-29
 = Méta-analyse à effets fixes : que suppose-t-on ? ⇒ Un seul effet vrai
@@ -3831,12 +3856,14 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Quel plan économise des patients en jugeant deux traitements à la fois ?
 ~ Oméga-3, vitamine D, les deux ou rien, au hasard : quel plan ?
 - Plan en grappes / Plan de Zelen / Plan écologique
+~ Deux médicaments, quatre groupes, deux réponses en un essai : quel plan ?
 
 @ r61-v71-lca-68
 = Registre, « jour zéro » fixé et critères écrits d’avance : quelle méthode ? ⇒ Émulation d’essai cible
 ~ Quelle méthode limite les biais de temps d’une cohorte de registre ?
 ~ Statine débutée ou non le même jour, données du SNDS, protocole écrit d’avance : quelle méthode ?
 - Capture-recapture / Bootstrap / Revue parapluie
+~ Données de registre analysées comme si l’on avait randomisé : quelle méthode ?
 
 @ r61-v71-lca-69
 = Statistiques et verbatims d’entretiens analysés ensemble : quelle approche ? ⇒ Méthodes mixtes
@@ -3850,12 +3877,14 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Quel indice corrige un pourcentage d’accord flatteur ?
 ~ Deux médecins disent « normal » presque toujours et s’accordent souvent : quel indice calculer ?
 - Coefficient de Pearson / Indice de masse / Hazard ratio
+~ Accord trompeur entre deux lecteurs quand un diagnostic est rare : quel indice préférer ?
 
 @ r61-v71-lca-71
 = Différence des deux mesures, tracée selon leur moyenne : quelle méthode ? ⇒ Méthode de Bland-Altman
 ~ Quel graphique montre l’écart systématique entre deux tensiomètres ?
 ~ Tensiomètre de poignet contre brassard, 95 % des écarts entre −8 et +12 : quelle méthode ?
 - Méthode de Bonferroni / Méthode de Cox / Méthode du bootstrap
+~ Biais moyen et limites d’agrément entre deux appareils : quelle méthode graphique ?
 
 @ r61-v71-lca-72
 = Investigateur qui choisit ses patients un à un : quel biais ? ⇒ Biais de sélection
@@ -3869,6 +3898,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Quel plan évite de priver des hôpitaux d’une mesure jugée utile ?
 ~ Douze maternités débutent la mesure l’une après l’autre, au hasard : quel plan ?
 - Essai panier / Essai N-of-1 / Étude nichée
+~ Déploiement progressif d’une mesure, ordre tiré au sort entre hôpitaux : quel plan ?
 
 @ r61-v71-lca-74
 = Chômage et dépression relevés le même jour : que manque-t-il pour conclure à une cause ? ⇒ La chronologie
@@ -3910,18 +3940,21 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Que permet un signe présent quand il est presque absent chez les non-malades ?
 ~ Signe spécifique à 99 % retrouvé chez votre patient : à quoi sert-il ?
 - Dépister la famille / Choisir la dose / Exclure un cancer
+~ Test très spécifique, résultat positif : que permet-il ?
 
 @ r61-v71-lca-80
 = Rapport de vraisemblance négatif de 0,05 : quel apport diagnostique ? ⇒ Fort
 ~ Un test négatif au RV de 0,05 change-t-il beaucoup la probabilité ?
 ~ Probabilité initiale de 50 %, test négatif, RV− à 0,05 : quel apport ?
 - Douteux / Négligeable / Contradictoire
+~ RV− à 0,04 : comment qualifier l’apport d’un résultat négatif ?
 
 @ r61-v71-lca-81
 = Tirage simple dans un petit essai : quel défaut les blocs évitent-ils ? ⇒ Effectifs déséquilibrés
 ~ Quel aléa gênant menace un tirage simple sur 50 patients ?
 ~ Pile ou face pour 40 patients, 27 dans un bras : quel défaut ?
 - Biais de mémoire / Suivi trop court / Double publication
+~ Randomiser par blocs de quatre : quel inconvénient d’un tirage simple prévient-on ?
 
 @ r61-v71-lca-82
 = Un seul lecteur se relit à l’aveugle : quelle variabilité mesure-t-on ? ⇒ Intra-observateur
@@ -5225,12 +5258,14 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Quel ratio maximal est raisonnable entre témoins et cas ?
 ~ 60 cas d’une tumeur rare, budget pour recruter des témoins : combien par cas au plus ?
 - 2 / 20 / 100
+~ Puissance d’une étude cas-témoins : au-delà de combien de témoins par cas gagne-t-on peu ?
 
 @ r61-v71-lca-273
 = Villages, écoles ou cabinets tirés au sort : quelle randomisation ? ⇒ En grappes
 ~ Quelle randomisation évite que le voisin copie le traitement ?
 ~ Affiche sur le lavage des mains, dix écoles avec, dix sans : quelle randomisation ?
 - Par paires de jumeaux / À la carte / Par date de naissance
+~ Hasard appliqué à des écoles entières et non aux élèves : quel type de randomisation ?
 
 @ r61-v71-lca-274
 = Effet indésirable rare détecté après la mise sur le marché : quelle phase ? ⇒ Phase IV
@@ -5244,6 +5279,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Quel essai a pour effectif une seule personne ?
 ~ Myalgies sous statine, six périodes tirées au sort chez le même homme : quel essai ?
 - De phase IV / Pragmatique / D’équivalence
+~ Même patient, traitement et placebo alternés au hasard plusieurs fois : quel essai ?
 
 @ r61-v71-lca-276
 = 200 patients traités pour 100 témoins : quel ratio de randomisation ? ⇒ 2:1
@@ -5257,18 +5293,21 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Quelle méthode cherche un consensus par questionnaires successifs ?
 ~ Quarante spécialistes cotent des critères, puis revoient leur note : quelle méthode ?
 - Méthode de Kaplan / Méthode PICO / Entretien individuel
+~ Anonymat, tours successifs, retour des notes du groupe : quelle méthode de consensus ?
 
 @ r61-v71-lca-278
 = RECOVERY : un seul protocole, traitements ajoutés ou arrêtés en route : quel type d’essai ? ⇒ Essai plateforme
 ~ Quel essai accueille de nouveaux traitements pendant sa durée ?
 ~ Pandémie, six médicaments testés puis deux autres, sans refaire de protocole : quel essai ?
 - Essai N-of-1 / Essai avant-après / Essai d’observance
+~ Bras abandonnés ou ajoutés selon les résultats intermédiaires : quel nom porte cet essai ?
 
 @ r61-v71-lca-279
 = Vin et mortalité cardiaque comparés entre dix-huit pays : quel type d’étude ? ⇒ Écologique
 ~ Quel type d’étude compare des populations et non des individus ?
 ~ Vente de sel par région et taux d’AVC : quel type d’étude ?
 - Rétrospective / Pilote / Diagnostique
+~ Un point par pays sur un graphique, aucune donnée individuelle : quelle étude ?
 
 @ r61-v71-lca-280
 = Vingt patients inclus pour voir si le protocole tient : quel type d’étude ? ⇒ Étude pilote
@@ -5282,24 +5321,28 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Quelle analyse sépare l’effet d’une loi de la tendance déjà présente ?
 ~ Interdiction de fumer dans les cafés, infarctus suivis sur dix ans : quelle analyse ?
 - Régression logistique / Étude écologique simple / Courbe ROC
+~ Vingt mesures avant une réforme, vingt après, sans témoin : quel nom porte l’analyse ?
 
 @ r61-v71-lca-282
 = Témoin de même âge et de même sexe pour chaque cas : que corrige-t-on ? ⇒ Facteurs de confusion connus
 ~ À quoi sert d’apparier cas et témoins sur l’âge ?
 ~ Chaque malade couplé à un voisin du même âge : que veut-on maîtriser ?
 - Erreurs de saisie / Effet placebo / Biais de publication
+~ Couple cas-témoin formé sur l’âge, le sexe et le quartier : que neutralise ce choix ?
 
 @ r61-v71-lca-283
 = Cas et témoins appariés sur un facteur lié à l’exposition : quel défaut ? ⇒ Surappariement
 ~ Quel défaut rend les témoins trop semblables aux cas ?
 ~ Étude du café, témoins pris au même comptoir que les cas : quel défaut ?
 - Contamination / Effet cohorte / Perte de vue
+~ Témoins calqués sur les cas jusqu’à l’exposition : comment nommer cette erreur ?
 
 @ r61-v71-lca-284
 = N’inclure que les patients vivants depuis cinq ans : quel biais ? ⇒ Biais de survie sélective
 ~ Quel biais évite-t-on en recrutant des cas incidents ?
 ~ Infarctus interrogés un an après, les morts n’ont pas répondu : quel biais ?
 - Biais d’évaluation / Biais de langue / Biais écologique
+~ Malades décédés tôt et jamais recrutés : quel biais fausse l’étude ?
 
 @ r61-v71-lca-285
 = Chirurgie contre kinésithérapie, chacun sait ce qu’il reçoit : quel type d’essai ? ⇒ Ouvert
@@ -5313,30 +5356,35 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Quel coefficient mesure l’accord sur une valeur chiffrée ?
 ~ Deux internes mesurent la même cicatrice en millimètres : quel indice ?
 - Coefficient de variation / Rapport de vraisemblance / Rho de Spearman
+~ Tour de taille mesuré deux fois : quel coefficient pour cette variable continue ?
 
 @ r61-v71-lca-287
 = Deux radiologues d’accord comme à pile ou face : quelle valeur de kappa ? ⇒ 0
 ~ Quelle valeur prend le kappa sans accord au-delà du hasard ?
 ~ Accord observé 50 %, accord attendu 50 % : quel kappa ?
 - 0,25 / 0,05 / 100
+~ Concordance égale à celle attendue par chance : combien vaut le kappa ?
 
 @ r61-v71-lca-288
 = Score excellent dans l’hôpital qui l’a créé : quelle étape reste à faire ? ⇒ Validation externe
 ~ Quelle étape teste un score sur d’autres patients ?
 ~ Score bâti sur 300 patients de Lyon, à utiliser à Lille : que faut-il d’abord ?
 - Phase I / Randomisation 2:1 / Analyse intermédiaire
+~ Score performant à Lyon, inconnu ailleurs : quelle vérification avant de l’adopter ?
 
 @ r61-v71-lca-289
 = Phase I d’un antihypertenseur : qui participe ? ⇒ Volontaires sains
 ~ Qui reçoit en premier un nouveau médicament non cancéreux ?
 ~ Étudiants indemnisés, doses croissantes d’un futur antalgique : qui participe à cette phase ?
 - Femmes enceintes / Patients en réanimation / Médecins investigateurs
+~ Toute première administration humaine d’un antibiotique : à qui la propose-t-on ?
 
 @ r61-v71-lca-290
 = Variants du gène d’un récepteur du LDL utilisés comme tirage au sort : quelle méthode ? ⇒ Randomisation mendélienne
 ~ Quelle méthode se sert du hasard de la transmission des gènes ?
 ~ Buveurs peu tolérants à l’alcool par leur génotype, moins d’HTA : quelle méthode ?
 - Séquençage d’exome / Étude de jumeaux / Phase 0
+~ LDL génétiquement bas et infarctus : quelle méthode de causalité est employée ?
 
 @ r61-v71-lca-291
 = « cancer NOT child » écarte un article sur enfants et adultes : quel défaut de NOT ? ⇒ Perte d’articles utiles
@@ -5749,18 +5797,21 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Quelle méthode cherche une cassure de courbe à la date d’une mesure ?
 ~ Ventes de tabac mois par mois autour du paquet neutre : quelle analyse ?
 - Essai croisé / Étude pilote / Analyse coût-utilité
+~ Courbe mensuelle avec rupture de pente à la date d’un décret : quelle analyse ?
 
 @ r61-v71-lca-350
 = Cas et témoins rendus trop semblables : quel est ce défaut ? ⇒ Surappariement
 ~ Pourquoi un cas-témoins aux témoins choisis au même foyer peut-il échouer ?
 ~ Témoins pris dans la même usine que les cas, exposition identique : quel défaut ?
 - Biais d’attrition / Erreur de codage / Effet placebo
+~ Apparier sur un maillon de la chaîne causale : quel défaut en résulte ?
 
 @ r61-v71-lca-351
 = Quel schéma partage un seul bras témoin entre plusieurs molécules successives ? ⇒ Essai plateforme
 ~ Comment tester cinq molécules sans lancer cinq protocoles séparés ?
 ~ Covid-19, un protocole permanent, molécules qui entrent et sortent : quel schéma ?
 - Essai pilote / Essai en ouvert / Essai de non-infériorité
+~ Protocole permanent à témoin partagé : quel nom porte ce schéma ?
 
 @ r61-v71-lca-352
 = Nouveau test du cancer du pancréas : qui faut-il inclure pour l’évaluer ? ⇒ Suspects de la maladie

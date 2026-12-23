@@ -131,6 +131,7 @@
 = Facteurs de risque d’obésité chez l’enfant ? ⇒ Obésité des parents ; Temps d’écran élevé ; Sommeil insuffisant ; Diabète gestationnel
 ~ Qu’est-ce qui prédispose un enfant à l’obésité ?
 ~ Enfant qui grossit trop : quels facteurs chercher ?
+~ Rebond d’adiposité précoce : quels éléments familiaux et de mode de vie y exposent ?
 
 @ r61-obes-commune-secondaire
 = Obésité commune ou cause endocrinienne chez l’enfant ? ⇒ Commune : avance staturale ; endocrinienne : cassure staturale
@@ -844,6 +845,7 @@ x Il ne récidive pas aux grossesses suivantes ⇄ Il récidive souvent aux gros
 ~ Diabète gestationnel : que sais-tu du dépistage ?
 ~ Chercher un diabète pendant la grossesse : vrai ou faux ?
 + Un IMC ≥ 25 fait dépister ⇄ Un IMC à 20 fait dépister
+~ Qui dépister, quand et comment pour un diabète gestationnel : quelles affirmations sont exactes ?
 
 @ r61-dgest-w-dep
 = HGPO 75 g entre 24 et 28 SA : seuil à 1 heure ? ⇒ ≥ 1,80 g/L
@@ -1270,6 +1272,7 @@ x Les œdèmes apparaissent avant toute prise de poids ⇄ Le poids augmente ava
 ~ Mollet gonflé depuis deux jours, d’un seul côté : que craindre d’abord ?
 ~ Une jambe gonfle après un voyage : quel diagnostic éliminer ?
 - Rupture de kyste poplité / Lymphœdème primitif
+~ Plâtre du pied, mollet tendu et chaud : quel diagnostic grave écarter ?
 
 @ r61-v69-257-01
 = Œdèmes des chevilles par rétention de sel : à quel moment sont-ils maximaux ? ⇒ Le soir
@@ -7089,6 +7092,7 @@ x La vitamine D est utile ⇄ La vitamine D est arrêtée
 ~ Ado, testicule douloureux depuis 2 heures : que faire ?
 ~ Torsion possible du testicule : quelle décision ?
 - Détorsion à domicile / IRM scrotale
+~ Testicule ascensionné chez un garçon de 14 ans, vomissements : que décider ?
 
 @ r61-dab-x-exa1
 = Ordonne l’examen physique de l’abdomen. ⇒ Inspection
@@ -7127,6 +7131,7 @@ x La vitamine D est utile ⇄ La vitamine D est arrêtée
 ~ Bébé avec boule dure et douloureuse de l’aine : quel diagnostic ?
 ~ Grosseur de l’aine qui ne rentre pas chez un bébé qui pleure : que craindre ?
 - Torsion d’hydatide / Ectopie testiculaire
+~ Bébé inconsolable, vomit, boule tendue du pli de l’aine : quel diagnostic ?
 
 @ r61-dab-x-iia1
 = Invagination intestinale aiguë idiopathique : tranche d’âge typique ? ⇒ 2 mois à 2 ans
@@ -7273,6 +7278,7 @@ x La vitamine D est utile ⇄ La vitamine D est arrêtée
 ~ Vomissements verts d’un nouveau-né : que sais-tu ?
 ~ Vomissements verts des premiers jours : vrai ou faux ?
 + Un avis chirurgical est demandé ⇄ Un changement de lait est essayé
+~ Vomissements verts et ventre plat d’un nouveau-né : quelles affirmations sont exactes ?
 
 @ r61-dab-y-bi1
 = Biologie de la pancréatite aiguë : vrai ou faux ? ⇒ Vrai
@@ -8203,12 +8209,14 @@ x L’endoscopie attend une perte de poids ⇄ L’endoscopie se fait devant tou
 ~ Objet coincé dans l’œsophage : que sais-tu ?
 ~ Bol alimentaire ou pile avalée : vrai ou faux ?
 + Une hypersalivation évoque un blocage complet ⇄ Une bouche sèche évoque un blocage complet
+~ Enfant ou aîné avec un objet bloqué derrière le sternum : quelles affirmations sont exactes ?
 
 @ r61-dysph-t-ce2
 = Pile bouton à la radiographie : aspect ? ⇒ Double contour
 ~ Radio d’un enfant qui a avalé une pile : quel dessin ?
 ~ Comment distinguer une pile d’une pièce à la radio ?
 - Bord dentelé / Disque transparent
+~ Disque opaque de l’œsophage chez un bébé : quel détail trahit la pile ?
 
 @ r61-dysph-t3-tdm1
 = Cancer de l’œsophage confirmé : examen du bilan d’extension ? ⇒ Scanner thoraco-abdominal
@@ -8472,6 +8480,7 @@ x La doxylamine est interdite pendant la grossesse ⇄ La doxylamine est possibl
 = Splénomégalie : technique de palpation ? ⇒ Décubitus dorsal puis latéral droit ; De la fosse iliaque gauche vers l’hypochondre ; Mesure du débord costal
 ~ Comment palper une rate augmentée ?
 ~ Rechercher une grosse rate : comment s’y prendre ?
+~ Patient allongé, main du médecin à plat : quelles règles pour sentir la rate ?
 
 @ r61-splm-r-def1
 = Flèche splénique définissant une splénomégalie en imagerie ? ⇒ > 13 cm
@@ -8495,6 +8504,7 @@ x La doxylamine est interdite pendant la grossesse ⇄ La doxylamine est possibl
 ~ Rate douteuse à la palpation : quel examen simple demander ?
 ~ Comment mesurer la taille de la rate ?
 - Lavement opaque / Radiographie du thorax / Myélogramme
+~ Matité douteuse de l’hypochondre gauche : quelle imagerie de première ligne ?
 
 @ r61-v70-275-02
 = Splénomégalie de l’adolescent avec angine et adénopathies : quelle cause ? ⇒ Mononucléose infectieuse
@@ -8579,6 +8589,7 @@ x La doxylamine est interdite pendant la grossesse ⇄ La doxylamine est possibl
 ~ Calcul du cholédoque suspecté, écho muette : que demander ?
 ~ Bilan hépatique perturbé après une colique, écho normale : quel examen ?
 - Coloscopie / Biopsie du foie
+~ Voie biliaire dilatée sans calcul visible : quel examen plus sensible ?
 
 @ lot-277-28
 = Complications septiques de la cholécystite aiguë ? ⇒ Péritonite biliaire ; Abcès sous-hépatique ; Cholécystite gangreneuse ; Cholécystite emphysémateuse
@@ -10389,6 +10400,7 @@ x Un calcul de la vésicule en est la cause habituelle ⇄ Un calcul de la vési
 ~ Cirrhose en France : que sais-tu ?
 ~ Cirrhose : combien de cas, quelles causes ? Vrai ou faux ?
 + Le virus C recule grâce aux antiviraux ⇄ Le virus C progresse malgré les antiviraux
+~ Causes, nombre de cas et découverte de la cirrhose : quelles affirmations sont exactes ?
 
 @ r61-cir-prevention-hd
 = Prévention de la décompensation par hypertension portale cliniquement significative ? ⇒ Bêtabloquant non cardiosélectif
@@ -11777,6 +11789,7 @@ x Le scanner sans injection étudie bien les veines ⇄ Le Doppler étudie bien 
 = Associez chaque diagnostic différentiel à l’examen pour l’éliminer. ⇒ Maladie cœliaque → IgA anti-transglutaminase
 ~ Intestin irritable ou autre ? Quel test répond ?
 ~ Relie chaque maladie au test qui l’écarte.
+~ Avant de conclure à un SII : quel test élimine chaque maladie ?
 
 @ r61-sii-c-pec1
 = Symptôme dominant du SII et traitement : appariez. ⇒ Appariement
@@ -12447,6 +12460,7 @@ x Le soda dégazé remplace le soluté ⇄ Le soda dégazé ne remplace pas le s
 ~ Quel volume d’eau pour un sachet de réhydratation ?
 ~ Parents avec un sachet de SRO : quelle dilution leur indiquer ?
 - Dans 50 mL d’eau / Dans 500 mL de soupe / Dans du sirop
+~ Solution de réhydratation orale : combien d’eau par sachet ?
 
 @ r61-v70-286-03
 = Diarrhée aiguë : quel antisécrétoire intestinal prescrire ? ⇒ Racécadotril
@@ -12822,6 +12836,7 @@ x Des diverticules sans symptôme s’opèrent ⇄ Des diverticules sans symptô
 = Signes de gravité d’une péritonite par perforation diverticulaire ? ⇒ Défense ou raideur généralisée ; Hypotension avec fièvre ; Air extradigestif au scanner
 ~ Diverticule perforé : quels signes annoncent la péritonite grave ?
 ~ Ventre de bois et diverticulite : qu’est-ce qui inquiète ?
+~ Perforation sigmoïdienne : quels constats font appeler le chirurgien sur-le-champ ?
 
 @ r61-div-y-ur2
 = Rectorragie abondante d’origine diverticulaire : ordre de la prise en charge ? ⇒ Réanimation
@@ -12833,6 +12848,7 @@ x Des diverticules sans symptôme s’opèrent ⇄ Des diverticules sans symptô
 ~ Hémorragie d’un diverticule : que sais-tu ?
 ~ Rectorragie sur diverticules : vrai ou faux ?
 + Elle peut être abondante ⇄ Elle s’accompagne de fièvre
+~ Évolution d’une hémorragie diverticulaire : quelles affirmations sont exactes ?
 
 @ r61-v70-287-01
 = Diverticulite du sujet âgé : quel signe scanographique évoque plutôt un cancer ? ⇒ Épaississement court et asymétrique
@@ -12981,6 +12997,7 @@ x Des diverticules sans symptôme s’opèrent ⇄ Des diverticules sans symptô
 = Autres manifestations possibles des hémorroïdes internes ? ⇒ Thrombose hémorroïdaire interne ; Prolapsus étranglé ; Anémie ferriprive rare ; Suintement anal
 ~ Hémorroïdes internes : que donnent-elles hormis le saignement banal ?
 ~ Quels tableaux moins fréquents pour des hémorroïdes internes ?
+~ Hémorroïdes internes compliquées : quels accidents ou conséquences générales connaître ?
 
 @ r61-hemr-b-thr2
 = Thrombose hémorroïdaire : place des anticoagulants ? ⇒ Aucune indication
@@ -13412,6 +13429,7 @@ x Elle se ferme seule comme une hernie ombilicale ⇄ Elle ne se ferme pas seule
 ~ Dépister, oui, mais que faut-il avoir prévu pour la suite ?
 ~ Avant d’ouvrir un dépistage : quelle condition matérielle ?
 - Un vaccin disponible / Une maladie sans symptôme
+~ Test positif lors d’une campagne : que doit offrir le système de santé derrière ?
 
 @ r61-kepi-e-hpv1
 = Vaccination HPV des garçons : âge recommandé ? ⇒ 11 à 14 ans
@@ -14769,12 +14787,14 @@ x Un bilan sanguin normal élimine un cancer ⇄ Un bilan sanguin normal n’él
 = Quels facteurs augmentent l’efficacité des rayonnements sur les cellules tumorales ? ⇒ Bonne oxygénation tumorale ; Cellules en phase G2-M ; Chimiothérapie radiosensibilisante ; Respect de l’étalement prévu
 ~ Rayons : qu’est-ce qui rend une tumeur plus sensible ?
 ~ Radiothérapie plus efficace : grâce à quels facteurs ?
+~ Rendre les rayons plus destructeurs pour une tumeur : sur quoi jouer ?
 
 @ r61-tcan-a-chi1
 = Chimiothérapie antitumorale : vrai ou faux ? ⇒ Vrai/Faux
 ~ Chimiothérapie : que sais-tu ?
 ~ Cytotoxiques : vrai ou faux ?
 + Les cellules en division sont visées ⇄ Les cellules au repos sont visées
+~ Calcul des doses et rythme des cures de cytotoxiques : quelles affirmations sont exactes ?
 
 @ r61-tcan-e-ann1
 = Proposition de la RCP : où la décision finale est-elle prise ? ⇒ Consultation d’annonce
@@ -18676,6 +18696,7 @@ x Il évolue vers une MICI ⇄ Il laisse normal le risque de cancer
 ~ Néphrotique, les mesures de base : vrai ou faux ?
 x Une restriction hydrique est systématique ⇄ La restriction sodée est systématique
 x L’albumine sous 20 g/L protège des thromboses ⇄ L’albumine sous 20 g/L favorise les thromboses
+~ Régime et prévention des complications du syndrome néphrotique : quelles affirmations sont exactes ?
 
 @ r61-hemr-l-int1
 = Hémorroïdes internes : vrai ou faux ? ⇒ Évaluer
@@ -18683,6 +18704,7 @@ x L’albumine sous 20 g/L protège des thromboses ⇄ L’albumine sous 20 g/L 
 ~ Sang rouge après les selles : vrai ou faux ?
 x Le grade IV se réduit seul ⇄ Le grade II se réduit seul
 x La douleur est leur signe habituel ⇄ Le saignement est leur signe habituel
+~ Saignement, douleur, procidence des hémorroïdes internes : quelles affirmations sont exactes ?
 
 @ r61-acp-r2-fix1
 = Prélèvement pour anatomopathologie : vrai ou faux ? ⇒ Vrai/Faux
@@ -18697,6 +18719,7 @@ x L’alcool à 90° est le fixateur courant ⇄ Le formol est le fixateur coura
 ~ Perte de DFG au fil des ans : vrai ou faux ?
 x L’HTA la freine ⇄ L’HTA l’accélère
 x Un DFG à 40 perdant 1 mL/an est un déclin rapide ⇄ Le déclin dû à l’âge est d’environ 1 mL/an
+~ Vitesse de déclin et facteurs aggravants de la MRC : quelles affirmations sont exactes ?
 
 @ r61-bili-r2-cho1
 = Traitement de la cholécystite aiguë : vrai ou faux ? ⇒ Vrai/Faux
@@ -20186,12 +20209,14 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Qu’est-ce qui réduit le risque de cancer de l’endomètre ?
 ~ Quel traitement hormonal protège l’endomètre ?
 - Estrogènes seuls après la ménopause / Diabète de type 2 / Ménopause tardive
+~ Prise prolongée d’une pilule : laquelle diminue le risque de cancer du corps utérin ?
 
 @ r61-colu-c-fdr3
 = Obésité et cancer de l’endomètre : mécanisme ? ⇒ Aromatisation périphérique
 ~ Obésité : quel mécanisme hormonal stimule l’endomètre ?
 ~ Surpoids : pourquoi l’endomètre est-il trop stimulé ?
 - Hyperthyroïdie / Stockage du fer / Déficit en FSH
+~ IMC à 38 et adénocarcinome utérin : d’où viennent les œstrogènes en excès ?
 
 @ r61-acp-g3-ext1
 = Examen anatomopathologique peropératoire sur tissu congelé : nom ? ⇒ Examen extemporané
@@ -20204,6 +20229,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Métastases cérébrales : de quel cancer viennent-elles surtout ?
 ~ Lésions cérébrales multiples révélatrices : quel organe chercher d’abord ?
 - Vessie / Ovaire / Pancréas
+~ Première crise d’épilepsie, plusieurs lésions en cocarde : quel cancer rechercher en premier ?
 
 @ r61-hemr-e-rect1
 = Hémorroïdes internes : aspect des rectorragies ? ⇒ Sang rouge éclaboussant la cuvette
@@ -20992,6 +21018,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Thrombose hémorroïdaire externe douloureuse : traitement ? ⇒ AINS de courte durée ; Laxatifs ; Excision sous anesthésie locale
 ~ Boule anale bleue très douloureuse : que faire ?
 ~ Soulager une thrombose hémorroïdaire externe : par quels moyens ?
+~ Tuméfaction anale bleutée depuis la veille, assise impossible : quels soins proposer ?
 
 @ lot-286-12
 = Diarrhée aiguë liquidienne de l’enfant : affirmations exactes ? ⇒ Le rotavirus est une cause fréquente ; Un ionogramme est fait en cas de déshydratation sévère ; Une coproculture est indiquée si les selles sont sanglantes ; Une infection urinaire peut donner une diarrhée
@@ -21250,6 +21277,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Sujet âgé dénutri : conséquences à redouter ? ⇒ Infections ; Escarres ; Chutes ; Mortalité accrue
 ~ Dénutrition à 85 ans : que craindre ?
 ~ Quelles conséquences si un aîné reste dénutri ?
+~ Albumine basse, 6 kg perdus à 87 ans : quelles complications anticiper ?
 
 @ r61-dnsa-x2-cpl1
 = Complications de la dénutrition du sujet âgé ? ⇒ Retard de cicatrisation ; Toxicité médicamenteuse ; Entrée en institution
@@ -23264,6 +23292,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Range chaque mécanisme : hématurie glomérulaire ou urologique ? ⇒ Glomérulaire : lésion de la membrane basale ; urologique : saignement de la voie excrétrice
 ~ Hématurie : mécanisme du glomérule ou des voies urinaires ?
 ~ Trie ces mécanismes d’hématurie : glomérulaires ou urologiques.
+~ Globules déformés, caillots, cylindres : lesquels accusent le glomérule ?
 
 @ edn-263-dysplasie
 = Sténose athéromateuse ou fibrodysplasique ? ⇒ Femme jeune : fibrodysplasie
@@ -25993,6 +26022,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel côté du ventre choisir pour éviter le cæcum ?
 ~ Interne préparant sa première ponction d’ascite : quel côté désinfecter ?
 - Dans l’ombilic / Au-dessus du pubis / Dans le flanc droit
+~ Ponction d’ascite en fosse iliaque : laquelle préférer ?
 
 @ r61-v71-280-03
 = Épiploon épaissi « en gâteau » avec ascite : quelle maladie du péritoine ? ⇒ Carcinose péritonéale
@@ -26580,6 +26610,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel côté du ventre choisit-on pour l’aiguille d’ascite ?
 ~ Cirrhose, ventre tendu, matériel prêt : quel côté désinfecter ?
 - Sous le sternum / Sous les côtes droites / Au pubis
+~ Trocart d’ascite : quel flanc offre le plus de sécurité ?
 
 @ r61-v71-280-13
 = TP à 35 % et plaquettes à 45 G/L : que fait-on avant de ponctionner l’ascite ? ⇒ Rien, geste à faible risque
@@ -26850,6 +26881,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel aspect des genoux annonce un choc ?
 ~ Douleur abdominale, 85/50, extrémités froides : quel signe sur les genoux ?
 - Pétéchies / Cyanose des lèvres / Purpura
+~ Péritonite et hypotension : quel aspect violacé de la peau redouter ?
 
 @ r61-v71-269-08
 = Quelle urgence du thorax se cache derrière une douleur épigastrique ? ⇒ Infarctus inférieur
@@ -27225,6 +27257,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quelle maladie cause environ huit ascites sur dix en France ?
 ~ Homme de 55 ans, ventre distendu, angiomes stellaires : quelle cause probable ?
 - Pancréatite / Péricardite / Maladie de Whipple
+~ Ascite pauvre en protides, gradient élevé : quelle maladie du foie en premier ?
 
 @ r61-v71-280-18
 = Ascite riche en protéines et turgescence jugulaire : quelle origine ? ⇒ Cardiaque
@@ -27451,6 +27484,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel temps d’examen complète la palpation d’un abdomen aigu ?
 ~ Douleur basse, ventre souple, 38,5 °C chez un jeune homme : quel geste oublié ?
 - Manœuvre de Lasègue / Transillumination / Ébranlement du rein
+~ Pelvipéritonite suspectée chez un homme : quel examen clinique ne pas omettre ?
 
 @ r61-v71-269-14
 = Quel infarctus lié à la coronaire droite donne nausées et épigastralgie ? ⇒ Infarctus inférieur
@@ -28879,6 +28913,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quelle prescription ne pas interrompre longtemps après un saignement diverticulaire ?
 ~ Infarctus en 2022, rectorragie de diverticule tarie hier : que reprendre ?
 - Kétoprofène / Fluindione sans indication / Aspirine à visée antalgique
+~ Diverticule coagulé, coronarien porteur de stent : quel antiagrégant remettre vite ?
 
 @ r61-v71-290-23
 = Quel facteur explique à lui seul près de 20 % des cancers français ? ⇒ Tabac
@@ -29606,6 +29641,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Choc septique en aplasie : quel aminoside associer ?
 ~ Neutrophiles à 0,05, 75 de systolique, céfépime en cours : qu’ajouter ?
 - Clindamycine / Fosfomycine / Linézolide
+~ Neutropénie fébrile avec choc, bacille pyocyanique redouté : quel aminoside perfuser ?
 
 @ r61-v71-296-23
 = Angine nécrotique, aphtes creusants : quelle lésion révèle l’agranulocytose ? ⇒ Ulcération buccale

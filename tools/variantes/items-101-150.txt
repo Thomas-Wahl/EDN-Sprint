@@ -1181,6 +1181,7 @@ x Une primo-infection par le VIH est hors de cause ⇄ Une primo-infection par l
 = Associer chaque diplopie aiguë à l’imagerie urgente. ⇒ Appariement
 ~ Vision double soudaine : quelle imagerie selon le contexte ?
 ~ Relie chaque diplopie aiguë à son examen urgent.
+~ Pupille dilatée, choc de l’orbite ou autre : quel examen pour chaque diplopie ?
 
 @ r61-dipl-y-mb1
 = Diplopie : manœuvre clinique pour distinguer mono- et binoculaire ? ⇒ Cacher chaque œil alternativement
@@ -3964,6 +3965,7 @@ x Un traitement de fond est commencé ⇄ Aucun traitement de fond n’est comme
 = Parkinson avec fluctuations de fin de dose : options ? ⇒ Fractionner la lévodopa ; Ajouter un ICOMT ; Stimulation cérébrale profonde si sévère
 ~ Parkinsonien bloqué avant chaque prise : que proposer ?
 ~ Lévodopa qui n’agit plus assez longtemps : quelles solutions ?
+~ Akinésie de fin de dose après six ans de traitement : quels ajustements possibles ?
 
 @ r61-pk-h-cog1
 = Parkinson : proportion de démence après 15 à 20 ans d’évolution ? ⇒ Une majorité de patients
@@ -4000,12 +4002,14 @@ x Un traitement de fond est commencé ⇄ Aucun traitement de fond n’est comme
 ~ Combien de neurones a-t-on perdus quand le Parkinson devient visible ?
 ~ Premiers signes moteurs du Parkinson : quelle perte dopaminergique ?
 - ≈ 10 % / ≈ 95 %
+~ Tremblement tout juste apparu : quelle part des neurones dopaminergiques a déjà disparu ?
 
 @ r61-pk-o-phy2
 = Parkinson : extension des lésions, vrai ou faux ? ⇒ Évaluer
 ~ Où débute la maladie de Parkinson ? Vrai ou faux ?
 ~ Lésions du Parkinson : que sais-tu ?
 + La constipation peut précéder les signes moteurs ⇄ La démence précède les signes moteurs
+~ Odorat, tronc cérébral et progression du Parkinson : quelles affirmations sont exactes ?
 
 @ r61-pk-o3-med1
 = Associer chaque médicament à son risque de syndrome parkinsonien ⇒ Appariement
@@ -4793,6 +4797,7 @@ x Une atrophie prouve la maladie ⇄ Une atrophie peut avoir d’autres causes
 = Examen de médecine nucléaire et résultat évocateur : appariez. ⇒ Appariement
 ~ DaTscan, TEP : que signifie chaque anomalie ?
 ~ Quel diagnostic derrière chaque image nucléaire ?
+~ Scintigraphie ou TEP cérébrale : quelle maladie évoque chaque image ?
 
 @ r61-conf-r-top1
 = Associer profil cognitif et démence ⇒ Associer
@@ -5113,6 +5118,7 @@ x Une benzodiazépine est donnée en première intention ⇄ Les benzodiazépine
 ~ Patient confus qui tire sur sa sonde sans indication : quelle décision ?
 ~ Dispositifs invasifs et confusion : quelle règle pour la sonde ?
 - La changer chaque jour / La clamper / Donner un antibiotique préventif
+~ Confusion à l’hôpital, vessie drainée sans raison : quelle consigne à l’infirmière ?
 
 @ r61-v69-108-04
 = Confusion et maladie à corps de Lewy : quel médicament proscrire ? ⇒ Halopéridol
@@ -5698,6 +5704,7 @@ x Une benzodiazépine est donnée en première intention ⇄ Les benzodiazépine
 = Causes d’astasie-abasie ? ⇒ Hydrocéphalie à pression normale ; Atteinte vasculaire sous-corticale ; Trouble neurologique fonctionnel
 ~ Impossible de marcher malgré une force normale : quelles causes ?
 ~ Astasie-abasie : à quelles maladies penser ?
+~ Tient à peine debout, bouge bien les jambes au lit : quelles maladies évoquer ?
 
 @ r61-marc-a3-int1
 = Trouble de la marche : éléments à préciser à l’interrogatoire ? ⇒ Périmètre de marche ; Peur de tomber ; Médicaments
@@ -10618,6 +10625,7 @@ x Elle se limite aux maladies ⇄ Elle inclut l’autonomie et l’entourage
 = Agitation d’un patient atteint de trouble neurocognitif : causes à rechercher d’abord ? ⇒ Douleur ; Infection ; Iatrogénie ; Fécalome
 ~ Patient dément soudain agité : que chercher en premier ?
 ~ Agitation chez un patient Alzheimer : quelles causes corporelles ?
+~ Résident d’EHPAD Alzheimer qui crie depuis hier : quelles causes somatiques exclure ?
 
 @ r61-tnc-d-agit2
 = Agitation dangereuse dans un TNC : modalités d’un psychotrope ? ⇒ Faible dose, courte durée
@@ -10646,6 +10654,7 @@ x Elle se limite aux maladies ⇄ Elle inclut l’autonomie et l’entourage
 = Causes curables à éliminer devant un trouble cognitif ? ⇒ Hypothyroïdie ; Carence en vitamine B12 ; Hydrocéphalie à pression normale ; Hématome sous-dural chronique
 ~ Démence : quelles causes réversibles rechercher ?
 ~ Troubles cognitifs : quelles maladies traitables ne pas manquer ?
+~ Bilan d’une plainte mnésique : quelles affections guérissables rechercher ?
 
 @ r61-tnc-dlft
 = Signes évocateurs de la variante comportementale de DLFT ? ⇒ Désinhibition ; Perte d’empathie ; Comportements stéréotypés
@@ -11677,6 +11686,7 @@ x Une image normale prouve qu’elle est inventée ⇄ Une image normale n’exc
 = Gaz antalgique 50/50 : situations où il est contre-indiqué ? ⇒ Pneumothorax ; Chirurgie ophtalmique récente avec gaz ; Déficit en vitamine B12 non traité
 ~ MEOPA : quand s’abstenir ?
 ~ Protoxyde d’azote et oxygène : à qui ne pas en donner ?
+~ Suture d’un enfant au masque de MEOPA : quelles situations l’interdisent ?
 
 @ r61-alg-j-dr1
 = Droit d’être soulagé de sa douleur : vrai ou faux ? ⇒ Prévenue, évaluée, prise en compte, traitée
@@ -12177,6 +12187,7 @@ x Le soignant estime mieux que le patient ⇄ Le patient estime mieux sa douleur
 = Toxicité systémique des anesthésiques locaux : prise en charge ? ⇒ Émulsion lipidique IV ; Benzodiazépine si convulsions ; Arrêt de l’injection
 ~ Lidocaïne passée dans le sang : que faire ?
 ~ Convulsion après une anesthésie locale : quelles mesures ?
+~ Goût métallique, secousses pendant un bloc à la ropivacaïne : quels gestes immédiats ?
 
 @ r61-anst-g3-ob1
 = Céphalée post-brèche durale résistante : traitement de référence ? ⇒ Blood patch épidural
@@ -14549,6 +14560,7 @@ x Une radiographie des sinus est nécessaire au diagnostic ⇄ Le diagnostic de 
 ~ Sinusite maxillaire : quand prélever le pus ?
 ~ Prélever une sinusite maxillaire aiguë : dans quel cas ?
 - Souhait du patient / Toux nocturne associée
+~ Pus sinusien et bactériologie : dans quelle circonstance envoyer un échantillon ?
 
 @ r61-sin-d-prel2
 = Sinusite : site du prélèvement microbiologique ? ⇒ Méat moyen sous endoscopie
@@ -15489,12 +15501,14 @@ x Elle touche surtout l’enfant de 3 ans ⇄ Elle touche surtout l’adolescent
 ~ Angines de l’enfant : quelle part vient du streptocoque A ?
 ~ Sur 100 angines d’enfant, combien de streptocoque A ?
 - 5 à 10 % / 60 à 70 %
+~ Enfant de 6 ans et mal de gorge : quelle probabilité d’un streptocoque A ?
 
 @ r61-ang-j-sy1
 = Angine : place des corticoïdes ? ⇒ Pas d’indication
 ~ Mal de gorge : faut-il des corticoïdes ?
 ~ Angine simple : que penser des corticoïdes ?
 - Réservés aux angines virales / En spray pendant 10 jours
+~ Prednisolone réclamée pour un mal de gorge banal : que répondre ?
 
 @ r61-ang-j-ulc1
 = Angine de Vincent : facteur favorisant ? ⇒ Mauvaise hygiène bucco-dentaire
@@ -15575,6 +15589,7 @@ x Elle touche surtout l’enfant de 3 ans ⇄ Elle touche surtout l’adolescent
 = Angine ulcéreuse et cause : appariez. ⇒ Appariement
 ~ Ulcère de l’amygdale : quelle cause pour quel indice ?
 ~ Relie chaque aspect d’angine ulcéreuse à son origine.
+~ Ulcération d’une amygdale : quel aspect pour quelle maladie ?
 
 @ r61-ang-photo
 = Associe chaque aspect d’angine à sa description ⇒ Érythémato-pultacée : enduit blanchâtre
@@ -15654,6 +15669,7 @@ x Elle touche surtout l’enfant de 3 ans ⇄ Elle touche surtout l’adolescent
 ~ Angine de Vincent : quels germes associés ?
 ~ Quelles bactéries causent l’angine de Vincent ?
 - Candida et staphylocoque / Bacille diphtérique
+~ Haleine fétide, ulcère unilatéral, dents négligées : quelle association microbienne ?
 
 @ r61-ang-ulc-evol
 = Vrai ou faux sur l’évolution des angines ulcéreuses ⇒ Vincent : bonne évolution sous antibiotique
@@ -16085,6 +16101,7 @@ x Les membranes de la diphtérie se décollent facilement ⇄ Les membranes de l
 = OMA purulente : bactéries en cause ? ⇒ Pneumocoque ; Haemophilus influenzae ; Moraxella catarrhalis
 ~ OMA : quelles bactéries ?
 ~ Pus derrière le tympan : quels germes ?
+~ Otorrhée après perforation du tympan chez un petit : quels germes attendre ?
 
 @ r61-oto-imagerie
 = Quand demander un scanner devant une otite ? ⇒ Suspicion de mastoïdite ; Suspicion de complication intracrânienne ; Otite externe nécrosante ; Bilan d’un cholestéatome
@@ -19043,6 +19060,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Lévodopa stoppée d’un coup : que craindre ?
 ~ Pourquoi ne pas interrompre brutalement la L-dopa ?
 - Dyskinésies de pic / Hypertension maligne / Hyperthyroïdie
+~ Opéré parkinsonien sans son traitement depuis deux jours, fièvre et rigidité : quelle complication ?
 
 @ r61-anst-al-mecanisme
 = Mécanisme d’action des anesthésiques locaux ? ⇒ Blocage des canaux sodiques
@@ -19181,12 +19199,14 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Refuser un soin à cause de l’âge : quel mot ?
 ~ Que désigne le terme âgisme ?
 - Augmentation de la longévité / Étude des centenaires / Dépendance physique
+~ « Inutile de l’opérer, elle a 90 ans » : quelle attitude reconnaître ?
 
 @ r61-phan-iadl
 = Échelle des activités instrumentales de la vie quotidienne ? ⇒ IADL de Lawton
 ~ Téléphone, courses, budget : quelle échelle les évalue ?
 ~ Quel outil mesure les activités instrumentales ?
 - GIR / Score de Fried / Échelle de Braden
+~ Peut-elle gérer ses comptes et ses médicaments seule : quelle échelle remplir ?
 
 @ r61-dipl-horton
 = Diplopie, céphalées temporales, {65-85} ans : conduite immédiate ? ⇒ VS, CRP et corticothérapie urgente
@@ -20169,26 +20189,31 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Exanthème morbilliforme : principales causes ? ⇒ Rougeole ; Toxidermie maculopapuleuse ; Dengue
 ~ Taches rouges séparées par de la peau saine : quelles causes ?
 ~ Éruption de type rougeole : à quoi penser ?
+~ Fièvre et boutons qui confluent en nappes : quelles origines vérifier ?
 
 @ r61-erd-morbilliforme
 = Causes principales d’exanthème morbilliforme ? ⇒ Rougeole ; Toxidermie ; Mononucléose sous amoxicilline
 ~ Éruption morbilliforme : quelles étiologies ?
 ~ Maculopapules confluentes avec peau saine : quelles maladies ?
+~ Éruption en plaques avec intervalles sains : quels trois diagnostics retenir ?
 
 @ r61-erd-n3-mor1
 = Exanthème morbilliforme : causes principales ? ⇒ Rougeole ; Toxidermie ; Primo-infection VIH ; Mononucléose sous amoxicilline
 ~ Éruption ressemblant à la rougeole : quels diagnostics ?
 ~ Exanthème morbilliforme : que faut-il évoquer ?
+~ Jeune adulte fébrile, éruption maculopapuleuse diffuse : quelles hypothèses ?
 
 @ r61-erd-roseoliforme
 = Causes principales d’exanthème roséoliforme ? ⇒ Exanthème subit ; Rubéole ; Syphilis secondaire
 ~ Petites taches rose pâle : quelles causes ?
 ~ Éruption roséoliforme : quels diagnostics ?
+~ Macules pâles du tronc chez un adulte : quelles infections envisager ?
 
 @ r61-dfac-acne-physio
 = Quels mécanismes participent à la formation des lésions d’acné ? ⇒ Hyperséborrhée sous dépendance androgénique ; Hyperkératinisation du canal folliculaire ; Inflammation favorisée par Cutibacterium acnes
 ~ Comment naissent les lésions d’acné ?
 ~ Acné : quels mécanismes en cause ?
+~ Du sébum au bouton enflammé : quels phénomènes s’enchaînent dans l’acné ?
 
 @ r61-imob-y2-cpl1
 = Complications de l’alitement prolongé ? ⇒ Hypotension orthostatique ; Rétractions articulaires ; Escarres
@@ -21211,6 +21236,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = SAHOS avec somnolence chez un chauffeur routier : vrai ou faux ? ⇒ Conduite incompatible jusqu’au traitement efficace ; avis d’un médecin agréé
 ~ Apnées et conduite professionnelle : vrai ou faux ?
 ~ Chauffeur qui s’endort au volant : vrai ou faux ?
+~ Permis poids lourd et apnées du sommeil : quelles affirmations sont exactes ?
 
 @ r61-ang-epid
 = Vrai ou faux sur l’épidémiologie des angines ⇒ Surtout virales ; streptocoque A fréquent de 5 à 15 ans
@@ -21564,6 +21590,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Associe chaque molécule à sa classe. ⇒ Lévodopa, agoniste, IMAO-B, ICOMT, amantadine
 ~ Antiparkinsoniens : à quelle classe appartient chacun ?
 ~ Relie chaque médicament du Parkinson à sa famille.
+~ Quatre médicaments du Parkinson : à quelle famille rattacher chacun ?
 
 @ r61-dipl-noyaux
 = Associe chaque structure à sa localisation dans le tronc cérébral. ⇒ III et IV : mésencéphale ; VI : pont ; FLM : relie VI et III controlatéral
@@ -21712,16 +21739,19 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Associez chaque élément du modèle 1+2+3 de Bouchon à sa signification. ⇒ 1 → vieillissement de l’organe
 ~ Bouchon 1+2+3 : que représente chaque chiffre ?
 ~ Relie chaque étage du modèle de Bouchon à son sens.
+~ Schéma de Bouchon et décompensation d’organe : que désigne chaque élément ?
 
 @ r61-erd-e3-ros2
 = Indice et cause d’exanthème roséoliforme : appariez. ⇒ Appariement
 ~ Éruption rosée : quelle cause pour chaque indice ?
 ~ Relie chaque signe à la maladie roséoliforme.
+~ Fièvre qui tombe, ganglions occipitaux, paumes atteintes : quelle maladie à taches roses ?
 
 @ r61-pag-123
 = Associe chaque terme du modèle 1 + 2 + 3 de Bouchon à son contenu. ⇒ 1 : vieillissement ; 2 : maladies chroniques ; 3 : facteur précipitant
 ~ Décompensation du sujet âgé : que signifient 1, 2 et 3 ?
 ~ Modèle de Bouchon : à chaque chiffre son contenu.
+~ Courbe de Bouchon : que vaut chaque chiffre de l’addition ?
 
 @ r61-dipl-associes
 = Associe chaque signe associé à la diplopie à sa cause. ⇒ Exophtalmie : Basedow ; céphalée temporale : Horton ; chémosis : sinus caverneux
@@ -24650,6 +24680,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quelle bactérie associe otite et conjonctivite purulente ?
 ~ 18 mois, crèche, paupières collées, tympan bombé : quel germe ?
 - Moraxella / Streptocoque B / Staphylocoque blanc
+~ Syndrome otite-conjonctivite du nourrisson : quel agent viser ?
 
 @ r61-v71-101-20
 = Masse dure de la parotide avec visage paralysé : quel prélèvement sans ouvrir ? ⇒ Cytoponction
@@ -25326,6 +25357,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quel matériel posé aux urgences entretient souvent la confusion ?
 ~ Confuse, tire sur la poche du lit, aucun globe : que retirer ?
 - Oreiller / Dentier / Montre
+~ Désorientée depuis son passage aux urgences : quel tuyau superflu ôter en premier ?
 
 @ r61-v71-103-01
 = Quelle phase donne son nom au sens du nystagmus ? ⇒ Phase rapide
@@ -25404,6 +25436,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Que prévient-on par une injection quotidienne chez l’alité ?
 ~ Pneumonie, 80 ans, au lit depuis trois jours, énoxaparine 4 000 : pourquoi ?
 - Infection urinaire / Confusion / Rétractions
+~ Énoxaparine chez un sujet grabataire sans FA : quel accident évite-t-elle ?
 
 @ r61-v71-135-03
 = Quelle échelle de douleur observe dix items chez le sujet âgé dément ? ⇒ Doloplus
@@ -26089,12 +26122,14 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quel suivi proposer après une confusion résolue ?
 ~ Pneumonie guérie, de nouveau orientée, son fils la trouvait distraite : que prévoir ?
 - Coloscopie / Dosage de la cortisolémie / Polysomnographie
+~ Patient rétabli après un delirium : quel bilan prévoir à distance ?
 
 @ r61-v71-108-26
 = Dispositif urinaire posé sans indication chez un confus : quelle décision ? ⇒ La retirer
 ~ Une sonde vésicale agite un patient confus : que faire ?
 ~ Confuse depuis la pose aux urgences, tire sur sa sonde, urines claires : que décider ?
 - La fixer plus haut / La rincer au sérum / La remplacer par une plus grosse
+~ Agitation, drainage vésical posé par commodité : quelle décision ?
 
 @ r61-v71-108-27
 = Confus à corps de Lewy : quel neuroleptique classique peut provoquer un syndrome malin ? ⇒ Halopéridol
@@ -26576,18 +26611,21 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quel geste retire 40 mL de liquide pour juger la marche ?
 ~ Pas collés au sol, fuites urinaires, ventricules dilatés : quel test ?
 - Biopsie méningée / Angiographie / Potentiels évoqués
+~ Marche nettement améliorée le lendemain d’un geste au dos : quel test a-t-on fait ?
 
 @ r61-v71-132-19
 = Ancien notaire devenu grossier, glouton et indifférent à 58 ans : quelle maladie ? ⇒ Démence frontotemporale
 ~ Quelle maladie dégénérative débute par un changement de caractère ?
 ~ 56 ans, vole des bonbons, rit aux obsèques, MMS à 27 : quelle maladie ?
 - Dégénérescence corticobasale / Atrophie multisystématisée / Démence vasculaire
+~ Désinhibition et apathie, mémoire longtemps préservée : quelle maladie ?
 
 @ r61-v71-132-20
 = Troubles cognitifs et pupille d’Argyll-Robertson : quelle infection traiter ? ⇒ Neurosyphilis
 ~ Quelle infection le TPHA cherche-t-il devant une démence ?
 ~ Mégalomanie récente, pupilles inégales, chancre ancien : quelle infection ?
 - Maladie de Creutzfeldt-Jakob / Neurocysticercose / Leucoencéphalite
+~ VDRL et TPHA positifs dans le LCR, délire de grandeur : quelle maladie ?
 
 @ r61-v71-132-21
 = Langage fluide mais mots vidés de leur contenu, objets non reconnus : quelle maladie ? ⇒ Démence sémantique
@@ -27644,6 +27682,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quel effet des alphabloquants et de la chirurgie prostatique inquiète les hommes ?
 ~ Opéré de l’adénome, orgasme sans sperme, urines troubles ensuite : quel trouble ?
 - Anorgasmie / Prostatite / Hypospermie
+~ Plaisir intact mais rien ne sort, tamsulosine en cours : quel effet ?
 
 @ r61-v71-127-11
 = Quel trouble ionique définit le TURP syndrome ? ⇒ Hyponatrémie

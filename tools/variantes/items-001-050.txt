@@ -76,6 +76,7 @@
 = Attentes fréquentes d’un patient qui consulte ? ⇒ Réassurance ; Soulagement ; Certificat
 ~ Que vient souvent chercher un patient en consultation ?
 ~ Consultation : quelles demandes le patient peut-il avoir ?
+~ Derrière le motif annoncé, qu’espère souvent obtenir le patient ?
 
 @ r61-rais-d-incid1
 = Inconvénients possibles d’un examen complémentaire non indispensable ? ⇒ Irradiation ; Incidentalomes ; Iatrogénie
@@ -87,6 +88,7 @@
 ~ Comment nomme-t-on l’idée que le patient se fait de sa maladie ?
 ~ Le patient a sa propre explication de sa maladie : comment l’appelle-t-on ?
 - Alliance thérapeutique / Déni de la maladie
+~ « Mon eczéma vient du stress », affirme un patient : comment nommer cette théorie personnelle ?
 
 @ r61-rais-i-dec1
 = Modèle de décision et caractéristique : appariez. ⇒ Appariement
@@ -111,6 +113,7 @@
 ~ Patient inconscient : qui prend la décision d’arrêter les traitements ?
 ~ Arrêt des traitements chez un patient dans le coma : à qui revient la décision ?
 - Le directeur de l’hôpital / Le conjoint seul
+~ Réunion collégiale terminée, malade inconscient : qui tranche sur les traitements ?
 
 @ r61-rais-n-col2
 = Patient inconscient : ordre de recherche de sa volonté ? ⇒ Directives anticipées
@@ -1222,18 +1225,21 @@ x La famille peut imposer le soin à un majeur capable ⇄ La famille ne peut pa
 ~ Accès direct au dossier et consentement : quel nom de loi ?
 ~ Quel texte de 2002 consacre la démocratie sanitaire ?
 - Loi Veil / Loi Touraine / Loi Aubry
+~ Texte du 4 mars 2002 : sous quel nom de ministre le connaît-on ?
 
 @ r61-v70-007-02
 = En cas de litige, qui prouve que l’information a été donnée ? ⇒ Le médecin
 ~ Patient qui affirme n’avoir rien su du risque : à qui de démontrer le contraire ?
 ~ Sur qui repose la preuve de l’information ?
 - Le juge / L’infirmier / La mairie
+~ Dossier sans trace d’explication, plainte déposée : à qui de prouver qu’elle a eu lieu ?
 
 @ r61-v70-007-03
 = Avant un acte, quels risques le médecin doit-il annoncer ? ⇒ Fréquents ou graves prévisibles
 ~ Avant une coloscopie : quels types de risques expliquer ?
 ~ Quels risques la loi impose-t-elle de mentionner ?
 - Ceux des voisins / Uniquement les bénins / Ceux demandés par écrit
+~ Information préopératoire : quels dangers potentiels faut-il citer au patient ?
 
 @ r61-v70-007-04
 = Consentement donné la veille : le patient peut-il changer d’avis au bloc ? ⇒ Oui, à tout moment
@@ -1254,6 +1260,7 @@ x La famille peut imposer le soin à un majeur capable ⇄ La famille ne peut pa
 ~ Patient qui s’habille et mange seul : quel type d’autonomie ?
 ~ Quelle autonomie mesure la grille AGGIR ?
 - Juridique / Spirituelle / Politique
+~ Toilette, repas, transferts réalisés sans aide : quelle forme d’autonomie est conservée ?
 
 @ r61-v70-007-07
 = Étymologie d’« autonomie » : que signifie-t-elle ? ⇒ Se donner sa propre loi
@@ -1284,6 +1291,7 @@ x La famille peut imposer le soin à un majeur capable ⇄ La famille ne peut pa
 ~ Qui doit prouver que l’information a été délivrée ?
 ~ En cas de procès, qui démontre que le patient a été informé ?
 - Au juge / Au médecin conseil / À l’avocat du patient
+~ Patient au tribunal pour défaut d’information : à qui incombe la preuve ?
 
 @ r61-v70-007-12
 = Femme enceinte lucide refusant une césarienne : peut-on la lui imposer ? ⇒ Non, son refus prime
@@ -1721,11 +1729,13 @@ x Refuser à cause de l’origine est permis en libéral ⇄ Refuser à cause de
 = Associe chaque catégorie de RIPH (loi Jardé) à son exigence de consentement. ⇒ Catégorie 1 : écrit ; catégorie 2 : exprès ; catégorie 3 : non-opposition
 ~ Recherche sur l’être humain : quel consentement pour chaque catégorie ?
 ~ Loi Jardé : relie chaque catégorie à ce qu’elle exige.
+~ Trois catégories de recherche, trois régimes de consentement : lequel va avec laquelle ?
 
 @ lot-009-24
 = Constat de mort encéphalique chez un patient ventilé : critères requis ? ⇒ Abolition des réflexes du tronc cérébral ; Absence de ventilation spontanée ; Deux EEG nuls ou angiographie
 ~ Patient ventilé : que faut-il constater pour affirmer la mort encéphalique ?
 ~ Quels éléments établissent la mort encéphalique ?
+~ Coma aréactif sous respirateur : quels constats cliniques permettent de déclarer le décès ?
 
 @ r61-deon-m-def1
 = Déontologie médicale : vrai ou faux ? ⇒ Vrai/Faux
@@ -1846,6 +1856,7 @@ x Refuser à cause de l’origine est permis en libéral ⇄ Refuser à cause de
 ~ La loi Jardé : que sais-tu ?
 ~ Recherche sur l’être humain et loi : vrai ou faux ?
 + L’avis favorable d’un CPP est requis ⇄ L’avis de l’Ordre des médecins remplace le CPP
+~ Comités de protection, consentement, retrait : que retenir du cadre des RIPH ?
 
 @ r61-ethi-m-pri1
 = Quatre principes de l’éthique biomédicale ? ⇒ Autonomie ; Bienfaisance ; Non-malfaisance ; Justice
@@ -2197,6 +2208,7 @@ x Le CCNE vote les lois ⇄ Le Parlement vote les lois
 ~ « C’est toi qui m’as poussé à bout » : quelle phase du cycle ?
 ~ Quelle phase voit l’auteur minimiser son geste ?
 - Tension / Plainte / Deuil
+~ Conjoint violent qui rejette la faute sur sa compagne : quelle phase du cycle ?
 
 @ r61-v70-011-12
 = Violence contre un soignant en exercice : que risque l’auteur ? ⇒ Peine aggravée
@@ -3204,6 +3216,7 @@ x Une ancienne relation consentie vaut accord ⇄ Chaque rapport demande un acco
 ~ Viols et agressions sexuelles : que disent les chiffres ? Vrai ou faux ?
 ~ Violences sexuelles : que sais-tu des victimes ?
 + Beaucoup de faits surviennent avant 18 ans ⇄ Les faits sont rares avant 18 ans
+~ Profil des auteurs et des personnes agressées sexuellement : quelles affirmations sont exactes ?
 
 @ r61-vsx-exam
 = Ordonne la consultation d’une victime récente d’agression sexuelle ⇒ Accueil, consentement, récit, examen, prélèvements, certificat
@@ -3222,6 +3235,7 @@ x Une ancienne relation consentie vaut accord ⇄ Chaque rapport demande un acco
 ~ Viols et tentatives : combien de femmes majeures par an en France ?
 ~ Combien de femmes déclarent un viol ou une tentative chaque année ?
 - ≈ 10 millions / ≈ 20 000 à 30 000
+~ Enquête de victimation sur le viol : quel ordre de grandeur annuel chez les femmes ?
 
 @ r61-vsx-i3-req1
 = Associer chaque acte médico-judiciaire à sa définition ⇒ Appariement
@@ -5783,12 +5797,14 @@ x Le VIH est dépisté sans en parler ⇄ Le VIH est proposé avec accord
 ~ Le corps de la femme enceinte : que se passe-t-il ?
 ~ Adaptations du corps pendant la grossesse : vrai ou faux ?
 + Le débit cardiaque augmente ⇄ Le débit cardiaque diminue
+~ Sang, respiration et rein au cours d’une grossesse normale : quelles affirmations sont exactes ?
 
 @ r61-gn-i-phy2
 = Anémie au 2e trimestre de la grossesse : seuil d’hémoglobine ? ⇒ < 10,5 g/dL
 ~ Femme enceinte de 5 mois : sous quel taux d’hémoglobine parle-t-on d’anémie ?
 ~ 2e trimestre : quelle hémoglobine définit l’anémie ?
 - < 9 g/dL / < 11,5 g/dL
+~ NFS à 22 SA : au-dessous de quelle valeur d’hémoglobine traiter une anémie ?
 
 @ r61-gn-i3-alerte1
 = Associer chaque signe pendant la grossesse à sa complication ⇒ Appariement
@@ -6296,6 +6312,7 @@ x Une échographie normale exclut toute malformation ⇄ Une échographie normal
 = Prééclampsie sévère : critères de sévérité ? ⇒ Douleur épigastrique en barre ; Troubles visuels ; Oligurie
 ~ Quels signes rendent une prééclampsie sévère ?
 ~ Prééclampsie : que chercher pour juger la gravité ?
+~ 34 SA, 165/112 mmHg, protéinurie : quelles plaintes ou anomalies traduisent la gravité ?
 
 @ r61-cg-j-hpp1
 = Hémorragie du post-partum : période de définition après l’accouchement ? ⇒ 24 heures
@@ -6383,6 +6400,7 @@ x Une échographie normale exclut toute malformation ⇄ Une échographie normal
 ~ Enceinte, fièvre isolée : quelle infection ne pas manquer ?
 ~ Fièvre nue pendant la grossesse : quelle bactérie couvrir ?
 - Varicelle / Paludisme autochtone
+~ 26 SA, 38,9 °C, aucun signe d’appel, fromage au lait cru : quelle infection craindre ?
 
 @ r61-cg-n2-fie2
 = Fièvre pendant la grossesse : bilan initial ? ⇒ Hémocultures ; ECBU ; Bilan hépatique ; Échographie obstétricale
@@ -6455,6 +6473,7 @@ x Une échographie normale exclut toute malformation ⇄ Une échographie normal
 ~ Prévenir la prééclampsie : à quel terme commencer l’aspirine ?
 ~ Aspirine à faible dose en grossesse : quand débuter ?
 - À 24 SA / À 20 SA révolues
+~ Antécédent de prééclampsie sévère, nouvelle grossesse : à partir de quel terme l’aspirine ?
 
 @ r61-cg-s-fiev1
 = Fièvre pendant la grossesse : germe recherché par les hémocultures ? ⇒ Listeria monocytogenes
@@ -6739,6 +6758,7 @@ x Une échographie normale exclut toute malformation ⇄ Une échographie normal
 = Range chaque situation : salpingectomie ou salpingotomie ? ⇒ Trompe controlatérale saine : salpingectomie
 ~ GEU opérée : retirer la trompe ou la conserver ?
 ~ Chirurgie d’une GEU : quelle technique pour chaque cas ?
+~ Retirer ou ouvrir la trompe d’une GEU : quelle option pour chaque situation ?
 
 @ r61-gu-cinetique
 = Cinétique de l’hCG d’une grossesse intra-utérine évolutive ? ⇒ Doublement en 48 heures
@@ -6988,6 +7008,7 @@ x On l’utilise si la trompe est rompue ⇄ Une rupture impose la chirurgie
 ~ Opérer une GEU : que sais-tu ?
 ~ GEU au bloc : vrai ou faux ?
 + Une GEU rompue s’opère en urgence ⇄ Une GEU rompue se traite par méthotrexate
+~ Voie d’abord et suivi après chirurgie d’une GEU : quelles affirmations sont exactes ?
 
 @ r61-gu-r3-chl1
 = Après une GEU : infection à rechercher et traiter ? ⇒ Chlamydia trachomatis
@@ -8156,6 +8177,7 @@ x L’aspirine est donnée en urgence ⇄ L’aspirine est contre-indiquée
 ~ Rein infecté pendant la grossesse : que ressent-elle ? Vrai ou faux ?
 ~ PNA de la femme enceinte : quels signes ? Vrai ou faux ?
 + Une fièvre avec frissons est habituelle ⇄ L’apyrexie est habituelle
+~ Pyélonéphrite chez une femme enceinte, côté et symptômes : quelles affirmations sont exactes ?
 
 @ r61-iug-i3-pnac1
 = Pyélonéphrite gravidique : éléments cliniques à rechercher ? ⇒ Contractions utérines ; Modifications cervicales ; Rythme cardiaque fœtal
@@ -9853,6 +9875,7 @@ x La prise en charge est réservée au chirurgien seul ⇄ La prise en charge es
 = Complications de l’allaitement : facteurs favorisants ? ⇒ Mauvaise mise au sein ; Tétées limitées en durée ; Soutien-gorge serré ; Frein de langue court
 ~ Allaitement difficile : quelles erreurs ou anomalies en cause ?
 ~ Crevasses, engorgement : qu’est-ce qui les favorise ?
+~ Mère allaitante aux mamelons douloureux : quelles habitudes corriger ?
 
 @ r61-allm-m3-ben1
 = Bénéfices de l’allaitement maternel ? ⇒ Moins d’infections digestives ; Moindre risque de mort inattendue du nourrisson ; Moins de cancers du sein chez la mère
@@ -10153,6 +10176,7 @@ x Un mal de tête persistant est banal ⇄ Un mal de tête persistant fait cherc
 = Associez chaque thrombose du post-partum à son tableau et son examen. ⇒ Veine ovarienne → fièvre résistante, scanner
 ~ Thromboses du post-partum : relie chaque siège à l’examen utile.
 ~ Quel tableau et quel examen pour chaque thrombose après accouchement ?
+~ Accouchée avec thrombose : quelle imagerie selon la veine atteinte ?
 
 @ r61-spp-tv-ttt
 = Anticoagulation d’une thrombose veineuse chez une femme qui allaite : vrai ou faux ? ⇒ HBPM puis AVK compatibles allaitement
@@ -10548,6 +10572,7 @@ x Le risque cesse à la naissance ⇄ Le risque persiste plusieurs semaines
 ~ Pilules combinées : lesquelles exposent le plus à la phlébite ?
 ~ Quels progestatifs augmentent le plus le risque veineux de la pilule ?
 - Norgestimate seul / Progestatifs purs
+~ Long voyage et pilule : quels progestatifs ajoutent le plus de risque thromboembolique ?
 
 @ r61-ctr-b-ei2
 = Contraception hormonale : effets indésirables fréquents ? ⇒ Spotting ; Mastodynies ; Troubles du cycle
@@ -14759,6 +14784,7 @@ x L’aspect du visage suffit ⇄ L’aspect du visage ne suffit pas
 = Quel gène analyser pour confirmer un syndrome de l’X fragile ? ⇒ FMR1
 ~ X fragile : quel est le gène en cause ?
 ~ Quel gène porte l’expansion de triplets de l’X fragile ?
+~ Biologie moléculaire d’un garçon avec déficience intellectuelle et grandes oreilles : quel gène étudier ?
 
 @ r61-xf-v-clinique
 = Garçon avec déficience intellectuelle : signes évocateurs d’X fragile ? ⇒ Macro-orchidie postpubertaire ; Visage allongé ; Oreilles décollées ; Évitement du regard
@@ -18352,6 +18378,7 @@ x L’orthophonie débute à l’école ⇄ L’orthophonie débute avant 1 an
 ~ Rareté d’une maladie, repères : vrai ou faux ?
 x Le seuil est de 1 sur 500 ⇄ Le seuil est de 1 sur 2 000
 x Environ 30 000 Français sont touchés ⇄ Environ 3 millions de Français sont touchés
+~ Origine et traitement des maladies rares : quelles affirmations sont exactes ?
 
 @ r61-rais-a-aid1
 = Aide informatisée à la décision clinique : vrai ou faux ? ⇒ Évaluer
@@ -18359,6 +18386,7 @@ x Environ 30 000 Français sont touchés ⇄ Environ 3 millions de Français son
 ~ Logiciels d’alerte et de recommandation à l’écran : vrai ou faux ?
 x Ils remplacent le médecin ⇄ Ils laissent la décision au médecin
 x Ils suppriment les erreurs ⇄ Ils réduisent certaines erreurs
+~ Alertes et rappels du logiciel médical : quelles affirmations sont exactes ?
 
 @ r61-rais-l-sup1
 = Supports au raisonnement clinique : vrai ou faux ? ⇒ Évaluer
@@ -18366,6 +18394,7 @@ x Ils suppriment les erreurs ⇄ Ils réduisent certaines erreurs
 ~ Aides cognitives du médecin : vrai ou faux ?
 x Une check-list est réservée au débutant ⇄ Une check-list sert aussi à l’expert
 x Un score fait seul le diagnostic ⇄ Un score se lit avec la clinique
+~ Score, check-list, algorithme décisionnel : quelles affirmations sont exactes ?
 
 @ r61-gn-c-pmx3
 = Nausées et vomissements de grossesse : vrai ou faux ? ⇒ Vrai/Faux
@@ -20030,6 +20059,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ À quel âge l’absence de règles devient-elle anormale ?
 ~ Jamais réglée : à partir de quand parle-t-on d’aménorrhée primaire ?
 - Pas de règles à 13 ans / Pas de règles à 20 ans / Pas de règles à 11 ans
+~ Adolescente aux seins développés, jamais menstruée : à quel âge explorer ?
 
 @ r61-hgen-ov1-surv
 = Myome utérin asymptomatique de 3 cm découvert fortuitement : conduite ? ⇒ Surveillance simple
@@ -20061,12 +20091,14 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Avant une IVG : quelle analyse de sang faut-il ?
 ~ Pourquoi prélever une patiente avant son IVG : quel examen ?
 - Glycémie à jeun / TSH / Électrophorèse de l’hémoglobine
+~ Prévenir l’allo-immunisation lors d’une IVG : que faut-il connaître au préalable ?
 
 @ r61-ivg-p-min1
 = Mineure souhaitant garder le secret pour son IVG : possible ? ⇒ Oui, avec un adulte de son choix
 ~ IVG à 16 ans sans prévenir les parents : que dit la loi ?
 ~ Adolescente enceinte voulant le secret : peut-elle avorter ?
 - Non, sauf urgence vitale / Oui, mais seule et sans entretien / Oui, à l’étranger seulement
+~ Quinze ans, enceinte, parents non informés : l’IVG reste-t-elle possible ?
 
 @ r61-geno-c-dia1
 = Déficience intellectuelle inexpliquée : test génétique de première intention ? ⇒ Puce à ADN
@@ -21088,11 +21120,13 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Dispositifs favorisant le travail en équipe pluriprofessionnelle en ville ? ⇒ Maison de santé pluriprofessionnelle ; CPTS ; Dispositif d’appui à la coordination ; Messagerie sécurisée de santé
 ~ Travailler à plusieurs en ville : par quels dispositifs ?
 ~ Équipe de soins primaires : quels cadres ?
+~ Médecin, infirmière et kinésithérapeute de quartier : sous quelles formes s’organisent-ils ensemble ?
 
 @ r61-rfoet-y2-rub1
 = Rubéole congénitale : atteintes ? ⇒ Cataracte ; Surdité ; Persistance du canal artériel
 ~ Fœtus atteint de rubéole : quelles lésions ?
 ~ Que provoque la rubéole chez l’embryon ?
+~ Mère non immunisée, éruption à 9 SA, IgM positives : quelles malformations redouter ?
 
 @ r61-cg-htag-bilan
 = Bilan maternel d’une HTA gravidique ? ⇒ Plaquettes ; Transaminases ; Protéinurie des 24 heures ; Créatinine
@@ -23488,6 +23522,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Échantillonnage probabiliste ou non probabiliste ? ⇒ Probabiliste : tirage au sort ; non probabiliste : convenance, quotas
 ~ Échantillon : tiré au sort ou non ?
 ~ Trie ces méthodes d’échantillonnage : probabilistes ou non.
+~ Grappes, quotas, strates : quelles méthodes reposent sur le hasard ?
 
 @ r61-ampx-techniques-preservation
 = Technique de préservation possible avant ou après la puberté ? ⇒ Congélation de tissu testiculaire : avant
@@ -23766,6 +23801,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = IVG : ordonnez les étapes. ⇒ Consultation d’information
 ~ Interruption volontaire de grossesse : quelles étapes ?
 ~ Ordonne le déroulement d’une IVG.
+~ De la première demande au contrôle final : dans quel ordre se déroule une IVG ?
 
 @ r61-geno-c-dia2
 = Suspicion de maladie génétique : démarche ? ⇒ Arbre généalogique et examen clinique
@@ -25692,6 +25728,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Après l’entretien psychosocial, combien de temps attendre avant l’IVG ?
 ~ Entretien psychosocial fait : quand l’IVG devient-elle possible ?
 - 24 heures / 72 heures / 10 jours
+~ Mineure reçue par la psychologue ce matin : quel délai avant l’IVG ?
 
 @ r61-v71-004-01
 = AMDEC : fréquence, gravité et quel troisième critère ? ⇒ Détectabilité
@@ -26363,6 +26400,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quelle infection explique frissons et lombalgie chez une femme enceinte ?
 ~ 27 SA, 39,2 °C, frissons, contact lombaire droit : quel diagnostic ?
 - Lombosciatique / Pneumonie / Salpingite
+~ Grossesse, bandelette positive aux nitrites, fièvre et rein douloureux : quel diagnostic ?
 
 @ r61-v71-029-01
 = À quel trimestre un toxique du travail peut-il malformer l’embryon ? ⇒ Premier
@@ -26438,6 +26476,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ À qui revient la charge de la preuve de l’information ?
 ~ Complication opératoire, « on ne m’a rien dit » : qui doit apporter la preuve ?
 - Pharmacien / Juge / Mutuelle
+~ Défaut d’information allégué devant le tribunal : sur qui pèse la preuve ?
 
 @ r61-v71-026-01
 = Femme enceinte pâle quand elle est sur le dos : comment la tourner ? ⇒ Sur le côté gauche
@@ -26700,6 +26739,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quelle opération multiplie les thromboses des suites de couches ?
 ~ Mollet douloureux au quatrième jour des suites de couches : quel mode d’accouchement favorise ?
 - Ventouse / Accouchement à domicile / Accouchement dans l’eau
+~ Thromboprophylaxie des accouchées : quelle naissance fait le plus grimper le risque ?
 
 @ r61-v71-034-06
 = Quelle durée d’énoxaparine préventive après l’accouchement en cas d’antécédent d’embolie ? ⇒ 6 semaines
@@ -26972,6 +27012,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Que reçoit une femme A négatif après une fausse couche ?
 ~ O négatif, GEU traitée ce matin, mari O positif : quelle injection ?
 - Ocytocine / Vitamine K / Enoxaparine
+~ Métrorragies du premier trimestre chez une rhésus négatif : que lui injecter ?
 
 @ r61-v71-019-12
 = Quelle branche de la Sécurité sociale gère la CNSA ? ⇒ Autonomie
@@ -28177,6 +28218,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quelle mesure cervicale annonce une naissance dans les sept jours ?
 ~ 29 SA, contractions, canal cervical à 9 mm : sous quel seuil se trouve-t-on ?
 - < 40 mm / < 60 mm / > 30 mm
+~ Menace d’accouchement prématuré : au-dessous de quelle longueur cervicale traiter ?
 
 @ r61-v71-034-14
 = Saignement à J8 et image échogène vascularisée de l’utérus : quelle cause ? ⇒ Rétention placentaire

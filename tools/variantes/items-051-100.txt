@@ -6,6 +6,7 @@
 = Résultat de bandelette et orientation : appariez. ⇒ Appariement
 ~ Enfant et bandelette urinaire : que suggère chaque anomalie ?
 ~ Relie chaque résultat de bandelette à une cause.
+~ Sucre, nitrites ou densité basse sur la bandelette : quelle piste pour chacun ?
 
 @ r61-mict-b3-enq1
 = Trouble mictionnel de l’enfant : zones à examiner ? ⇒ Région lombosacrée ; Organes génitaux externes ; Examen neurologique
@@ -3236,12 +3237,14 @@ x Elle mène vite à la grande pauvreté ⇄ Elle ne mène à la pauvreté que s
 ~ Sans droits ouverts, malade : quelle permanence de l’hôpital l’accueille ?
 ~ Quel service hospitalier soigne et aide à ouvrir des droits ?
 - CPAM / HAD
+~ Étranger sans assurance maladie, fièvre et toux : quelle structure hospitalière lui indiquer ?
 
 @ r61-prc-q-plu2
 = Patient sans abri : numéro d’urgence pour l’hébergement ? ⇒ 115
 ~ Il dort dehors par grand froid : quel numéro appeler ?
 ~ Quel numéro trouve un abri pour la nuit ?
 - 3919 / 116 117
+~ Famille à la rue ce soir : quel numéro composer ?
 
 @ r61-prc-q-rep1
 = Score EPICES : vrai ou faux ? ⇒ Score de précarité individuel
@@ -3256,6 +3259,7 @@ x Il demande le montant du salaire ⇄ Il explore aussi les loisirs et les liens
 ~ Quel comportement de santé traduit souvent une précarité ?
 ~ Précarité : que chercher à l’interrogatoire sur l’accès aux soins ?
 - Automédication par compléments alimentaires / Consultations trop fréquentes
+~ Dents abîmées, ordonnances non retirées, « c’est trop cher » : quel comportement repérer ?
 
 @ r61-prc-r-def1
 = Associer notion et définition ⇒ Associer
@@ -3272,6 +3276,7 @@ x Il demande le montant du salaire ⇄ Il explore aussi les loisirs et les liens
 = Précarité : causes de renoncement aux soins ? ⇒ Restes à charge ; Barrière de la langue ; Complexité administrative ; Méconnaissance des droits
 ~ Pourquoi les personnes précaires renoncent-elles à se soigner ?
 ~ Quels obstacles éloignent des soins les personnes précaires ?
+~ « Je ne vais plus chez le médecin », dit-il : quels freins rechercher ?
 
 @ r61-prc-reciproque
 = Relation entre état de santé et précarité ? ⇒ Réciproque : chacune aggrave l’autre
@@ -3512,6 +3517,7 @@ x Un salarié ne peut pas être précaire ⇄ Un salarié peut être précaire
 ~ Sans couverture sociale, il doit voir un médecin à l’hôpital : par où passer ?
 ~ Quel dispositif hospitalier soigne avant même l’ouverture des droits ?
 - PMI / CSAPA
+~ Hypertendu sans droits ouverts : quelle permanence le reçoit gratuitement ?
 
 @ r61-prc-z-gr3
 = Bilan de santé gratuit proposé aux assurés précaires par l’Assurance maladie : structure ? ⇒ Centre d’examens de santé
@@ -3524,6 +3530,7 @@ x Un salarié ne peut pas être précaire ⇄ Un salarié peut être précaire
 ~ En dehors des dents, à quels soins renonce-t-on souvent faute d’argent ?
 ~ Budget serré : quel équipement de santé est reporté après les soins dentaires ?
 - Dialyse / Maternité / Chimiothérapie
+~ Reste à charge et renoncement : quel poste suit les prothèses dentaires ?
 
 @ r61-v70-059-01
 = Type de famille le plus exposé à la pauvreté ? ⇒ Monoparentale
@@ -3536,6 +3543,7 @@ x Un salarié ne peut pas être précaire ⇄ Un salarié peut être précaire
 ~ Combien d’items dans le score individuel de précarité ?
 ~ Questionnaire EPICES : quelle longueur ?
 - 5 / 20 / 100
+~ Score EPICES en consultation : combien de questions poser ?
 
 @ r61-v70-059-03
 = Quelle affection mentale grave est surreprésentée chez les personnes sans abri ? ⇒ Psychoses
@@ -3562,6 +3570,7 @@ x Un salarié ne peut pas être précaire ⇄ Un salarié peut être précaire
 ~ Droit à la C2S jamais demandé : quel phénomène ?
 ~ Quel terme décrit des droits sociaux non réclamés ?
 - Radiation / Aléa moral / Désistement
+~ RSA possible, dossier jamais déposé : comment nommer cette situation ?
 
 @ r61-v70-059-07
 = Structure hospitalière qui soigne sans avance de frais les plus démunis ? ⇒ PASS
@@ -3850,6 +3859,7 @@ x Un salarié ne peut pas être précaire ⇄ Un salarié peut être précaire
 = Santé mentale (OMS) : composantes ? ⇒ Santé mentale positive ; Détresse psychologique réactionnelle ; Troubles psychiatriques
 ~ Quels états l’OMS range-t-elle sous « santé mentale » ?
 ~ Santé mentale : quels trois états distingue-t-on ?
+~ Du bien-être à la maladie : quels trois états forment la santé mentale ?
 
 @ r61-v70-060-01
 = Trouble psychique : quelle proportion de Français sera touchée au cours de sa vie ? ⇒ ≈ 1 sur 3
@@ -4875,6 +4885,7 @@ x Un appétit augmenté écarte le diagnostic ⇄ L’appétit peut être augmen
 = Patient bipolaire sous lithium : surveillance par le médecin généraliste ? ⇒ Lithiémie ; Fonction rénale ; TSH et calcémie ; Interactions avec AINS et thiazidiques
 ~ Médecin traitant et lithium : que surveiller ?
 ~ Patient sous lithium vu en ville : quels points contrôler ?
+~ Ordonnance de lithium renouvelée au cabinet : que vérifier ?
 
 @ r61-bip-y-ma1
 = Syndrome maniaque : vrai ou faux ? ⇒ Vrai
@@ -5574,6 +5585,7 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 ~ Qui risque une dépression ? Vrai ou faux ?
 ~ Vulnérabilité à la dépression : que sais-tu ?
 + Un isolement social y expose ⇄ Un âge avancé en protège
+~ Gènes, enfance et pensées négatives dans la dépression : quelles affirmations sont exactes ?
 
 @ r61-p66-i-per1
 = Personnalité borderline : principes de prise en charge ? ⇒ Thérapie comportementale dialectique ; Thérapie basée sur la mentalisation ; Cadre cohérent et limité ; Prévention du suicide
@@ -5584,6 +5596,7 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 = Stress post-traumatique : facteurs de risque ? ⇒ Sexe féminin ; Intentionnalité de l’agression ; Blessure physique ; Trouble stress aigu initial
 ~ Qui risque de développer un stress post-traumatique ?
 ~ Après un traumatisme, quels éléments annoncent un TSPT ?
+~ Même accident, deux victimes : qu’est-ce qui prédispose l’une au stress post-traumatique ?
 
 @ r61-p66-i-tag1
 = Trouble anxieux généralisé : principes de prise en charge ? ⇒ TCC ; ISRS ou IRSNa ; Activité physique ; Benzodiazépines en cure courte
@@ -7252,12 +7265,14 @@ x Un défaut d’éducation parentale en est la cause ⇄ L’éducation parenta
 = Sujet âgé : règles de prescription d’un anxiolytique ou hypnotique ? ⇒ Mesures non médicamenteuses d’abord ; Demi-vie courte sans métabolite actif ; Durée de 4 à 12 semaines au maximum
 ~ Prescrire un somnifère à une personne âgée : quelles règles ?
 ~ Anxiolytique après 75 ans : comment le prescrire ?
+~ 82 ans, insomnie récente : quels principes avant de prescrire un hypnotique ?
 
 @ r61-psag-i-bzd2
 = Benzodiazépine préférée chez le sujet âgé ? ⇒ Oxazépam
 ~ Benzodiazépine inévitable chez une personne âgée : laquelle ?
 ~ Après 75 ans, quelle benzodiazépine sans métabolite actif ?
 - Nordazépam / Bromazépam
+~ Anxiété aiguë à 80 ans, foie fragile : quelle molécule choisir ?
 
 @ r61-psag-i-sem2
 = Mélancolie du sujet âgé avec idées de négation d’organes : syndrome ? ⇒ Syndrome de Cotard
@@ -8371,6 +8386,7 @@ x Une benzodiazépine se poursuit au long cours ⇄ Une benzodiazépine est à �
 ~ Somnifère chez une personne âgée : combien donner ?
 ~ Hypnotique après 65 ans : quelle dose ?
 - Dose adulte un soir sur deux / Dose croissante chaque semaine
+~ Zopiclone à 78 ans : quelle quantité par rapport à l’adulte jeune ?
 
 @ r61-psyt-e-hyp2
 = TCC de l’insomnie : technique comportementale clé ? ⇒ Restriction du temps au lit
@@ -9465,6 +9481,7 @@ x Il ne donne pas de cancer du sein ⇄ Il favorise aussi le cancer du sein
 = Quels marqueurs biologiques reflètent une consommation chronique d’alcool ? ⇒ Gamma-GT ; VGM ; Transferrine désialylée (CDT)
 ~ Alcoolisation chronique : quels dosages sanguins sont perturbés ?
 ~ Quels examens biologiques orientent vers un excès chronique d’alcool ?
+~ Buveur quotidien depuis dix ans : quelles anomalies attendre à la prise de sang ?
 
 @ r61-alc-motivationnel
 = Entretien motivationnel : vrai ou faux ? ⇒ Empathie, faire émerger l’ambivalence, éviter la confrontation
@@ -11497,6 +11514,7 @@ x La presbytie rend aveugle ⇄ La presbytie se corrige par des verres
 ~ Nerf optique droit coupé : que font les pupilles ? Vrai ou faux ?
 ~ Cécité droite par le nerf optique : que sais-tu des pupilles ?
 + Les deux pupilles ont la même taille ⇄ La pupille droite est plus large au repos
+~ Section du nerf optique droit et réflexe photomoteur : quelles affirmations sont exactes ?
 
 @ r61-avis-s2-cmt1
 = Cécité monoculaire transitoire : bilan à réaliser ? ⇒ Écho-Doppler des troncs supra-aortiques ; IRM cérébrale ; CRP après 50 ans ; ECG
@@ -11805,6 +11823,7 @@ x La presbytie rend aveugle ⇄ La presbytie se corrige par des verres
 ~ Fluorescéine : ulcère en feuille de fougère. Quel diagnostic ?
 ~ Lésion dendritique de la cornée : quelle cause ?
 - Ulcère traumatique / Kératite fongique
+~ Œil rouge larmoyant, ulcération en branches d’arbre : quelle maladie ?
 
 @ r61-oeil-prelevement
 = Prélèvement conjonctival : modalités ? ⇒ Avant tout collyre anti-infectieux ; Écouvillonnage du cul-de-sac inférieur ; Conjonctivite du nouveau-né ; PCR Chlamydia possible
@@ -11968,6 +11987,7 @@ x La presbytie rend aveugle ⇄ La presbytie se corrige par des verres
 ~ Tache de sang du blanc de l’œil après un éclat de métal : quel danger ?
 ~ Hématome conjonctival post-traumatique : quelle lésion grave rechercher ?
 - Allergie / Zona / Presbytie
+~ Coup de sécateur près de l’œil, conjonctive rouge sang : quelle lésion exclure ?
 
 @ r61-v70-083-02
 = Conjonctivite contagieuse avec ganglion prétragien : germe habituel ? ⇒ Adénovirus
@@ -12031,6 +12051,7 @@ x La presbytie rend aveugle ⇄ La presbytie se corrige par des verres
 ~ Que devient une épisclérite sans traitement ?
 ~ Rougeur sectorielle bénigne de l’œil : quel pronostic ?
 - Glaucome / Cataracte / Extension au vitré
+~ Œil rouge en secteur, pâlissant à la néosynéphrine : quelle évolution annoncer ?
 
 @ r61-v70-083-12
 = Collyre antibiotique dans la conjonctivite bactérienne : quel usage ? ⇒ Formes sévères seulement
@@ -13222,6 +13243,7 @@ x La vision reste normale ⇄ La vision chute
 ~ Sang au nez ou d’ailleurs ? Que sais-tu ?
 ~ Origine d’un saignement par le nez ou la bouche : tri du vrai et du faux.
 + Une hématémèse peut révéler une épistaxis ⇄ Une hématémèse exclut une épistaxis
+~ Sang au fond de la gorge ou craché : que retenir pour trouver l’origine ?
 
 @ r61-epis-tamponnement-ant
 = Quels principes du tamponnement antérieur sont exacts ? ⇒ Anesthésie locale préalable ; Introduction le long du plancher nasal ; Maintien 24 à 48 heures ; Matériel résorbable si trouble de l’hémostase
@@ -13246,6 +13268,7 @@ x La vision reste normale ⇄ La vision chute
 ~ Petit saignement de nez : que faire en premier ?
 ~ Épistaxis légère : quel geste apprendre au patient ?
 - Tête penchée en arrière / Glaçon sur la nuque
+~ Écolier qui saigne d’une narine en classe : que lui faire faire ?
 
 @ r61-epis-v-tamp
 = Tamponnement antérieur non résorbable pour épistaxis : durée habituelle ? ⇒ 24 à 48 heures
@@ -14433,6 +14456,7 @@ x Une lithiase siège surtout dans la parotide ⇄ Une lithiase siège surtout d
 = Déficit neurologique récent : examens biologiques immédiats ? ⇒ Glycémie capillaire ; NFS et plaquettes ; Hémostase
 ~ Un bras paralysé tout à coup : que doser en urgence ?
 ~ Déficit neurologique brutal : quelles prises de sang tout de suite ?
+~ Hémiplégie aux urgences, perfusion posée : que prélever sans attendre ?
 
 @ r61-defn-c-top1
 = Déficit et localisation : appariez. ⇒ Appariement
@@ -16864,6 +16888,7 @@ x Une douleur qui cède au repos est un drapeau rouge ⇄ Une douleur nocturne q
 = Associez le contexte à la cause extrarachidienne de la lombalgie. ⇒ Fièvre et brûlures mictionnelles : pyélonéphrite
 ~ Relie le contexte à la vraie cause du mal de dos.
 ~ Mal de dos qui ne vient pas du dos : quelle cause ?
+~ Rein, pancréas ou uretère : quelle cause derrière chaque lombalgie ?
 
 @ r61-rch-y-ex4
 = Lombalgie d’allure non mécanique : vrai ou faux ? ⇒ Vrai
@@ -17303,6 +17328,7 @@ x Une douleur qui cède au repos est un drapeau rouge ⇄ Une douleur nocturne q
 ~ Douleur derrière la jambe jusqu’au petit orteil : quelle racine ?
 ~ Bord externe du pied douloureux : quelle racine ?
 - S3 / L2
+~ Réflexe achilléen aboli et mollet douloureux : quelle racine ?
 
 @ r61-rad-ov3-tsh1
 = Canal carpien bilatéral, prise de poids, frilosité : dosage ? ⇒ TSH
@@ -20678,6 +20704,7 @@ x Le patient simule ⇄ La souffrance est réelle
 ~ Œil rouge douloureux et fluorescéine positive : vrai ou faux ?
 x La photophobie est absente ⇄ La photophobie est fréquente
 x Les lentilles protègent ⇄ Les lentilles sont un facteur de risque
+~ Cornée ulcérée, collyres et pansement : quelles affirmations sont exactes ?
 
 @ r61-psyt-m3-ad1
 = Antidépresseurs : effets indésirables et interactions, vrai ou faux ? ⇒ Vrai/Faux
@@ -20928,6 +20955,7 @@ x Le TAG porte sur un seul sujet ⇄ Le TAG porte sur plusieurs sujets
 ~ OMS et bien-être mental : vrai ou faux ?
 x Elle dépend de la seule génétique ⇄ Elle dépend aussi des conditions de vie
 x Elle est réservée aux psychiatres ⇄ Elle concerne la population entière
+~ Définition OMS de la santé mentale : quelles affirmations sont exactes ?
 
 @ r61-npp-k3-exc1
 = Examens devant une polyneuropathie : vrai ou faux ? ⇒ Vrai/Faux
@@ -20935,6 +20963,7 @@ x Elle est réservée aux psychiatres ⇄ Elle concerne la population entière
 ~ Neuropathie des membres, le bilan : vrai ou faux ?
 + La glycémie à jeun est dosée ⇄ La lipase est dosée
 + La vitamine B12 est dosée ⇄ La vitamine C est dosée
+~ ENMG, immunofixation, bilan d’une neuropathie des pieds : quelles affirmations sont exactes ?
 
 @ r61-voix-x2-dys1
 = Dysphonie traînante : vrai ou faux ? ⇒ Vrai/Faux
@@ -22325,12 +22354,14 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Premiers rituels à 70 ans : quelle origine chercher ?
 ~ TOC tardif : à quoi penser en premier ?
 - Un deuil ancien / Une carence en vitamine C / Une addiction au jeu
+~ Vérifications compulsives nouvelles chez un retraité : quelle origine éliminer ?
 
 @ r61-p66-x2-toc1
 = TOC débutant après 50 ans : conduite ? ⇒ Rechercher une cause organique
 ~ Obsessions apparues à 60 ans : que faire ?
 ~ TOC de début tardif : quelle démarche ?
 - Prescrire une benzodiazépine à vie / Attendre un an d’évolution / Orienter vers une sophrologue
+~ Lavages répétés depuis peu, 58 ans, aucun antécédent : que faire d’abord ?
 
 @ r61-taba-x2-mor1
 = Tabac en France : place dans la mortalité évitable ? ⇒ Première cause
@@ -22542,24 +22573,28 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Antidépresseur qui coupe l’envie : quelle dimension de la sexualité ?
 ~ Effet d’un médicament sur le désir : quel versant du modèle biopsychosocial ?
 - Éducative / Spirituelle / Conjugale
+~ Paroxétine et libido en berne : sur quelle composante agit le médicament ?
 
 @ r61-sexn-p3-mod1
 = Trouble sexuel : modèle de compréhension et de prise en charge recommandé ? ⇒ Biopsychosocial
 ~ Quel modèle guide la prise en charge d’un trouble sexuel ?
 ~ Corps, psychisme, relation : quel modèle les combine ?
 - Purement hormonal / Génétique / Moral
+~ Sexologue qui explore organes, pensées et contexte de vie : quel modèle suit-il ?
 
 @ r61-sexn-q3-rel1
 = Sexualité : composante dont relève la communication du couple ? ⇒ Relationnelle
 ~ Couple qui ne se parle plus : quelle dimension de la sexualité ?
 ~ Communication entre partenaires : à quelle composante la rattacher ?
 - Hormonale / Vasculaire / Neurologique
+~ Disputes, silence, perte de complicité : quelle composante de la sexualité souffre ?
 
 @ r61-npp-g3-mm1
 = Mononeuropathie multiple douloureuse, AEG, asthme : diagnostic ? ⇒ Granulomatose éosinophilique avec polyangéite
 ~ Asthmatique amaigri, plusieurs nerfs atteints : quelle vascularite ?
 ~ Pied tombant douloureux et asthme récent : à quoi penser ?
 - Artérite de Takayasu / Maladie de Behçet / Neuropathie diabétique
+~ Main puis pied paralysés, sinusite et crises d’asthme : quel diagnostic ?
 
 @ r61-paup-e3-pto1
 = Ptosis avec mydriase et diplopie douloureuse : cause à éliminer ? ⇒ Anévrisme de la communicante postérieure
@@ -22572,12 +22607,14 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Paralysie de Todd possible, IRM normale : quel examen ?
 ~ Déficit transitoire après convulsion : que demander ?
 - Artériographie / Polysomnographie / Biopsie musculaire
+~ Bras faible après des secousses, scanner normal : quel tracé demander ?
 
 @ r61-defn-c-exa3
 = Déficit focal fébrile avec confusion : examen après l’imagerie ? ⇒ Ponction lombaire
 ~ Fièvre, confusion et aphasie : que faire après le scanner ?
 ~ Encéphalite suspectée, imagerie faite : quel geste ?
 - Angiographie / Test d’inclinaison / Échographie cardiaque
+~ 39 °C, propos incohérents, hémiparésie, scanner sans masse : quel prélèvement ?
 
 @ r61-sexn-l-gen2
 = CIM-11 : place de l’incongruence de genre ? ⇒ Chapitre de la santé sexuelle
@@ -23392,6 +23429,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Cocaïne : complications cardiovasculaires et psychiatriques ? ⇒ Syndrome coronarien aigu ; AVC ischémique ; Dépression avec risque suicidaire à l’arrêt
 ~ Cocaïne : quels dégâts sur le cœur et le psychisme ?
 ~ Usager de cocaïne : quelles complications chercher ?
+~ 28 ans, « sniffe » chaque week-end : quels accidents cardiaques, cérébraux, psychiques craindre ?
 
 @ r61-addc-comorbidites
 = Comorbidités fréquentes du jeu pathologique ? ⇒ Dépression ; Trouble de l’usage d’alcool ; TDAH
@@ -23447,21 +23485,25 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Bilan biologique de première intention d’une polyneuropathie ? ⇒ Glycémie à jeun ; TSH ; Vitamine B12 ; Électrophorèse des protéines sériques
 ~ Polyneuropathie : quelle biologie d’abord ?
 ~ Neuropathie longueur-dépendante : que doser en premier ?
+~ Paresthésies symétriques des pieds : quelles analyses de première ligne ?
 
 @ lot-082-16
 = Quels facteurs favorisent un décollement de rétine rhegmatogène ? ⇒ Myopie forte ; Antécédent de chirurgie de la cataracte ; Traumatisme oculaire ; Décollement de rétine de l’autre œil
 ~ Qui risque un décollement de rétine ?
 ~ Rétine qui se déchire : quels terrains ?
+~ Éclairs et mouches volantes : qu’est-ce qui rend la rétine fragile ?
 
 @ r61-myas-associations
 = Pathologies à rechercher chez un patient myasthénique ? ⇒ Thymome ; Dysthyroïdie auto-immune ; Lupus
 ~ Myasthénique : quelles autres maladies chercher ?
 ~ Myasthénie : à quoi s’associe-t-elle ?
+~ Ptosis fluctuant confirmé myasthénique : quelles affections associées dépister ?
 
 @ r61-myas-j3-ass1
 = Myasthénie découverte : maladies associées à dépister ? ⇒ Thymome ; Dysthyroïdie auto-immune ; Anémie de Biermer
 ~ Myasthénie récente : que dépister en plus ?
 ~ Devant une myasthénie, quelles pathologies associées ?
+~ Anticorps anti-RAC positifs : quelles autres maladies faut-il chercher ?
 
 @ r61-voix-trainante
 = Éléments orientant vers un cancer du larynx devant une dysphonie traînante ? ⇒ Tabagisme ; Otalgie réflexe ; Adénopathie cervicale ; Dysphagie
@@ -23472,26 +23514,31 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Quatre composantes impliquées dans la sexualité ? ⇒ Biologique ; Psychologique ; Relationnelle ; Socioculturelle
 ~ Sexualité : sur quelles quatre dimensions repose-t-elle ?
 ~ Quelles dimensions explorer en sexologie ?
+~ Santé sexuelle selon l’OMS : quelles dimensions s’y mêlent ?
 
 @ r61-sexn-j3-comp1
 = Sexualité : composantes en interaction ? ⇒ Biologique ; Relationnelle ; Socioculturelle
 ~ De quoi dépend une vie sexuelle satisfaisante ?
 ~ Quelles dimensions se combinent dans la sexualité ?
+~ Trouble du désir : quels registres passer en revue ?
 
 @ r61-ehan-evaluation
 = Éléments de l’évaluation clinique d’un enfant handicapé ? ⇒ Développement psychomoteur ; Périmètre crânien ; Évaluation de l’audition et de la vision ; Recherche d’une épilepsie
 ~ Enfant handicapé : que faut-il évaluer ?
 ~ Consultation d’un enfant handicapé : quels domaines examiner ?
+~ Première consultation d’un enfant handicapé de 3 ans : que mesurer et tester ?
 
 @ r61-ehan-x2-eva1
 = Évaluation d’un enfant en situation de handicap ? ⇒ Évaluation sensorielle ; Examen neurologique ; Recherche d’une régression
 ~ Enfant en situation de handicap : quel bilan clinique ?
 ~ Handicap de l’enfant : que comporte l’évaluation ?
+~ Examiner un enfant porteur d’un handicap : quels points ne pas oublier ?
 
 @ r61-opsy-epidemio
 = Contexte épidémiologique des troubles psychiques en France ? ⇒ ≈ 1 personne sur 5 chaque année ; Premier poste de dépenses de l’Assurance maladie ; ≈ 9 000 suicides par an
 ~ Santé mentale en France : quels chiffres sont justes ?
 ~ Troubles psychiques : que disent les données françaises ?
+~ Fréquence, coût et mortalité en psychiatrie française : quelles données retenir ?
 
 @ r61-sexn-autres
 = Causes psychologiques et relationnelles de dysfonctions sexuelles ? ⇒ Anxiété de performance ; Dépression ; Conflit conjugal ; Antécédent de violences sexuelles
@@ -25048,6 +25095,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Contexte et cause de surdité de transmission : appariez. ⇒ Appariement
 ~ Surdité de transmission : quelle cause pour chaque patient ?
 ~ Oreille externe ou moyenne : relie chaque histoire à sa cause.
+~ Rinne négatif chez trois patients différents : quelle cause pour chaque histoire ?
 
 @ r61-avis-i3-no1
 = Baisse visuelle par atteinte du nerf optique : relier cause et terrain ⇒ Appariement
@@ -25076,6 +25124,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Associer chaque complication de la cocaïne à son mécanisme ou sa conduite ⇒ Appariement
 ~ Cocaïne : que retenir de chaque complication ?
 ~ Relie chaque accident de la cocaïne à sa réponse.
+~ Thorax, nez, humeur et cocaïne : que faire ou comprendre dans chaque cas ?
 
 @ r61-rch-etio-autres
 = Associe chaque cause rare de rachialgie à son argument. ⇒ Paget, myélome, ostéome ostéoïde, hyperparathyroïdie
@@ -25149,11 +25198,13 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Dispositif et rôle pour l’enfant handicapé : appariez. ⇒ Appariement
 ~ Handicap de l’enfant : à quoi sert chaque dispositif ?
 ~ AEEH, PPS, AESH, CAMSP : quel rôle pour chacun ?
+~ École, argent, soins précoces : quel dispositif du handicap répond à chaque besoin ?
 
 @ r61-rad-j3-can1
 = Associer chaque syndrome canalaire à son nerf ⇒ Appariement
 ~ Syndromes canalaires : quel nerf est comprimé ?
 ~ Relie chaque compression à son nerf.
+~ Cuisse, poignet, cheville ou pied : quel nerf est coincé dans chaque syndrome ?
 
 @ r61-rad-w2-dd1
 = Associer chaque diagnostic différentiel d’une sciatique à son indice. ⇒ Appariement
@@ -25164,11 +25215,13 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Associe chaque composant de la fumée à sa toxicité principale. ⇒ Nicotine : dépendance ; goudrons : cancers ; CO : hypoxie ; irritants : BPCO
 ~ Fumée de tabac : que provoque chaque composant ?
 ~ Relie chaque constituant de la cigarette à son effet.
+~ Goudrons, nicotine, CO : quel dommage pour chacun ?
 
 @ r61-sexn-l-gen1
 = Notion et définition : appariez. ⇒ Appariement
 ~ Genre et orientation : que désigne chaque notion ?
 ~ Relie identité, expression de genre et orientation à leur sens.
+~ Identité, expression, orientation : quelle définition correspond à chaque terme ?
 
 @ r61-pra-formes
 = Associez chaque forme de polyradiculonévrite à sa caractéristique. ⇒ PIDC → aggravation au-delà de 8 semaines
@@ -28832,12 +28885,14 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quel germe domine l’ostéomyélite de l’enfant d’âge scolaire ?
 ~ 9 ans, douleur au-dessus du genou, 39,5 °C après un coup : quel germe ?
 - Colibacille / Méningocoque / Haemophilus
+~ Hémoculture d’un écolier avec fièvre et métaphyse douloureuse : quelle bactérie attendre ?
 
 @ r61-v71-054-03
 = Quel examen trouve un épanchement de hanche chez l’enfant boiteux ? ⇒ Échographie
 ~ Quel examen montre du liquide dans la hanche sans irradier ?
 ~ 5 ans, boite depuis ce matin, cliché de face normal : quel examen ?
 - Arthrographie / Scanner / EMG
+~ Rhume suspecté de la hanche, radiographie normale : quel examen demander en complément ?
 
 @ r61-v71-054-04
 = Quelle céphalosporine vise staphylocoque et Kingella ? ⇒ Céfazoline
@@ -29356,6 +29411,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quelle source d’information révèle un passé d’euphorie chez un déprimé ?
 ~ Troisième dépression, dit n’avoir connu aucune période d’excitation : qui faut-il interroger ?
 - Le comptable / Le notaire / Le médecin du travail
+~ Dépression récidivante, phases d’exaltation niées : quel témoin entendre ?
 
 @ r61-v71-064-03
 = Comment nomme-t-on un épisode qui mêle dépression et excitation ? ⇒ Épisode mixte
@@ -30431,12 +30487,14 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Sevrage réussi : quel délai pour retrouver des gamma-GT normales ?
 ~ Abstinent depuis hier, GGT à 320 : en combien de temps redescendront-elles ?
 - 1 à 2 ans / 12 à 24 heures / 3 à 5 jours
+~ Arrêt de l’alcool et contrôle biologique : quand la GGT sera-t-elle normale ?
 
 @ r61-v71-076-13
 = Macrocytose alcoolique : en combien de temps disparaît-elle chez l’abstinent ? ⇒ 3 mois
 ~ VGM à 104 chez un abstinent récent : combien de temps patienter ?
 ~ Sevré depuis dix jours, toujours macrocytaire : dans combien de temps recontrôler ?
 - 48 heures / 5 ans / 18 mois
+~ Globules rouges géants de l’alcoolique sevré : quel délai de correction ?
 
 @ r61-v71-076-14
 = Quel profil de transaminases oriente vers l’alcool plutôt que vers un virus ? ⇒ ASAT/ALAT > 2
@@ -30584,30 +30642,35 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Agitation psychotique : quelle classe anxiolytique associer un temps ?
 ~ Il délire, n’a pas dormi depuis trois nuits, accepte un comprimé : quelle classe ajouter ?
 - Psychostimulant / ISRS / Morphinique
+~ Délire et insomnie aux urgences, antipsychotique débuté : quelle classe calmante associer ?
 
 @ r61-v71-063-14
 = Patient jamais traité et psychotique : comment choisir la dose ? ⇒ Minimale efficace
 ~ Rispéridone chez un sujet naïf : quel principe de dose ?
 ~ 19 ans, première bouffée délirante, rispéridone : quelle dose viser ?
 - Calculée sur la taille / Fixe à vie / Triplée le soir
+~ Premier antipsychotique d’une vie : quel niveau de dose rechercher ?
 
 @ r61-v71-063-15
 = Agitation dangereuse : quel neuroleptique sédatif injectable utilise-t-on souvent en France ? ⇒ Loxapine IM
 ~ Refus oral et danger immédiat : quelle injection sédative ?
 ~ Il brise une vitre, refuse le comprimé : quelle injection prescrire ?
 - Aripiprazole en implant / Lithium injectable / Quétiapine intraveineuse
+~ Contention décidée, délire aigu : quel sédatif intramusculaire préparer ?
 
 @ r61-v71-063-16
 = Antipsychotique bien pris : combien de temps avant de parler d’échec ? ⇒ 4 à 6 semaines
 ~ Rispéridone à bonne dose : quand décider d’un changement ?
 ~ Traité depuis huit jours, toujours des voix : combien de temps patienter ?
 - 6 à 9 mois / 1 à 3 heures / 2 à 3 ans
+~ Famille déçue après dix jours d’aripiprazole : quel délai d’efficacité lui annoncer ?
 
 @ r61-v71-063-17
 = Échec de combien d’antipsychotiques avant la clozapine ? ⇒ Deux
 ~ Schizophrénie résistante : quel nombre d’échecs la définit ?
 ~ Olanzapine inefficace, amisulpride en cours : combien d’échecs avant la clozapine ?
 - Six / Huit / Sept
+~ Clozapine envisagée : combien de traitements bien conduits doivent avoir échoué ?
 
 @ r61-v71-063-18
 = Halopéridol ou amisulpride : quel paramètre électrique surveiller ? ⇒ QT corrigé
@@ -30722,12 +30785,14 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quelle période de la vie féminine révèle souvent un trouble bipolaire ?
 ~ Bébé de dix jours, mère insomniaque, euphorique puis effondrée : quelle période en cause ?
 - Puberté / Allaitement prolongé / Interruption de grossesse
+~ Bipolarité féminine : quel moment de la vie déclenche volontiers un premier accès ?
 
 @ r61-v71-064-15
 = EDC récurrents : quel nombre fait rechercher une hypomanie passée ? ⇒ 3
 ~ Combien d’épisodes dépressifs orientent vers une bipolarité ?
 ~ Nouvelle dépression à 27 ans après deux autres : à partir de combien interroger l’humeur ?
 - 2 / 8 / 5
+~ Récidives dépressives : à partir de combien chercher une bipolarité ?
 
 @ r61-v71-090-35
 = Suspicion de Sjögren : quels autoanticorps demander ? ⇒ Anti-SSA et anti-SSB
@@ -30993,6 +31058,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quelle origine derrière un membre inutilisable à l’examen neurologique normal ?
 ~ Âgée, tombée, ne lève plus la jambe, réflexes vifs et symétriques : quelle origine ?
 - Cause toxique / Cause métabolique / Cause psychiatrique
+~ Fausse paralysie : quelle origine quand la force segmentaire est normale ?
 
 @ r61-v71-091-20
 = Impotence, jambe pâle et insensible depuis deux heures, fibrillation atriale : quel diagnostic ? ⇒ Ischémie aiguë de membre
@@ -31127,6 +31193,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quelle maladie raidit épaules et hanches après 50 ans avec une CRP haute ?
 ~ Se coiffer et se lever sont un calvaire, CRP à 60 : quel diagnostic ?
 - Fibromyalgie / Capsulite rétractile / Myasthénie
+~ Raideur matinale des deux ceintures à 74 ans, CRP élevée : quel diagnostic ?
 
 @ r61-v71-093-31
 = Syndrome de la queue de cheval, rétention complète : quel geste avant l’opération ? ⇒ Sondage vésical
@@ -31784,12 +31851,14 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quel type d’atteinte allonge les latences distales ?
 ~ ENMG : vitesses à 25 m/s, ondes F retardées. Quel type de neuropathie ?
 - Radiculaire pure / Jonctionnelle / Fonctionnelle
+~ Polyradiculonévrite aiguë, vitesses effondrées : quel type d’atteinte à l’ENMG ?
 
 @ r61-v71-096-04
 = Romberg positif et force normale : quel trouble de l’équilibre ? ⇒ Ataxie proprioceptive
 ~ Quel trouble fait talonner et regarder ses pieds ?
 ~ Il chute la nuit en allant aux toilettes, force intacte : quel trouble ?
 - Astasie-abasie psychogène / Syndrome vestibulaire / Marche dandinante
+~ Marche normale au grand jour, chutes les yeux fermés : quel type de trouble ?
 
 @ r61-v71-077-05
 = Bromazépam pris depuis des années : comment éviter les convulsions d’arrêt ? ⇒ Par paliers progressifs
@@ -31951,6 +32020,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Unilatérale, pulsatile, intense, aggravée par l’effort : combien suffisent pour la migraine ?
 ~ Douleur pulsatile et aggravée par l’escalier, mais des deux côtés : combien suffisent ?
 - 5 / 7 / 8
+~ Critères de la migraine sans aura : nombre minimal de caractéristiques de la douleur ?
 
 @ r61-v71-099-15
 = Pourquoi le migraineux s’isole-t-il dans le noir et le silence ? ⇒ Photophobie et phonophobie
