@@ -1208,6 +1208,7 @@ x Les cabines UV préparent la peau sans risque ⇄ Les cabines UV augmentent le
 = Facteur de risque du cholangiocarcinome ou du cancer de la vésicule ? ⇒ Cholangiocarcinome : CSP, Caroli, douves ; vésicule : lithiase, porcelaine, polype > 1 cm
 ~ Voies biliaires ou vésicule : quel risque pour quel cancer ? Trie.
 ~ Calcul, cholangite : quel cancer favorisent-ils ?
+~ Caroli, calculs, vésicule porcelaine : quel cancer biliaire favorisent-ils ?
 
 @ lot-304-10
 = Présentation typique d’un cholangiocarcinome péri-hilaire ? ⇒ Ictère progressif ; Prurit ; Selles décolorées ; Amaigrissement
@@ -7964,6 +7965,7 @@ x Le VIH ne se teste pas ⇄ Le VIH se teste
 ~ Douleurs osseuses et VS haute : quelle prise de sang ?
 ~ Chercher un pic monoclonal : quel examen ?
 - TSH / Ferritine
+~ Anémie, hypercalcémie, tassement : quel examen de sang cherche le pic ?
 
 @ r61-mye-q-cal1
 = Hypercalcémie myélomateuse avec insuffisance rénale sévère : alternative aux bisphosphonates ? ⇒ Dénosumab
@@ -9452,6 +9454,7 @@ x Au-dessus de 10 g/dL on transfuse souvent ⇄ Au-dessus de 10 g/dL on transfus
 ~ Groupes sanguins : que sais-tu ?
 ~ Compatibilité des culots : vrai ou faux ?
 + Le groupe O est donneur universel de globules ⇄ Le groupe AB est donneur universel de globules
+~ Commander un culot pour une femme de 25 ans : vrai ou faux ?
 
 @ r61-tf-q2-urg1
 = Urgence vitale immédiate, groupe inconnu, femme en âge de procréer : CGR ? ⇒ O RH:-1 (O négatif)
@@ -12034,6 +12037,7 @@ x Un lactate normal est attendu ⇄ Un lactate élevé est attendu
 ~ Choc chaud à diastolique basse, cœur qui bat fort : quel type ?
 ~ Vasoplégie et peau chaude : quel type de choc ?
 - Mixte par tamponnade / Hémorragique
+~ Paumes chaudes, PAD à 35 mmHg, bon cœur : quel type de choc ?
 
 @ r61-choc-q2-def1
 = État de choc : vrai ou faux ? ⇒ Vrai/Faux
@@ -12566,6 +12570,7 @@ x Une diurèse normale est la règle ⇄ Une oligurie est fréquente
 = Traumatisé : signes faisant suspecter une lésion médullaire ? ⇒ Respiration abdominale paradoxale ; Hypotension avec bradycardie ; Priapisme
 ~ Moelle épinière atteinte : quels signes chez un accidenté ?
 ~ Accidenté inconscient : quels signes trahissent une lésion médullaire ?
+~ Accidenté comateux, PAS à 80 et pouls à 50 : quels signes médullaires chercher ?
 
 @ r61-mb-i-cpl2
 = Traumatisé sévère : triade létale ? ⇒ Hypothermie ; Acidose ; Coagulopathie
@@ -12662,6 +12667,7 @@ x On assoit le blessé pour l’examiner ⇄ On garde le blessé allongé, tête
 = Traumatisme crânien léger de l’adulte : indications de scanner ? ⇒ Anticoagulant ; Suspicion de fracture du crâne ; Vomissements répétés ; Amnésie > 30 min
 ~ Choc à la tête sans gravité apparente : qui a droit au scanner ?
 ~ Traumatisme crânien léger : qu’est-ce qui impose un scanner ?
+~ Chute d’un escabeau, Glasgow à 15 : qu’est-ce qui justifie un scanner cérébral ?
 
 @ r61-mb-n3-abd1
 = Traumatisé : éléments faisant suspecter une lésion abdominale ? ⇒ Ecchymose en bandoulière de ceinture ; Choc hémorragique inexpliqué ; Défense abdominale ; Fractures des dernières côtes gauches
@@ -12855,6 +12861,7 @@ x On assoit le blessé pour l’examiner ⇄ On garde le blessé allongé, tête
 = Signes évoquant une lésion médullaire chez un traumatisé conscient ? ⇒ Niveau sensitif ; Priapisme ; Déficit moteur des 4 membres ; Rétention urinaire
 ~ Accidenté conscient : quels signes de lésion de la moelle ?
 ~ Traumatisé qui parle : que chercher pour la moelle ?
+~ Chute de cheval, elle ne sent plus ses pieds : quels signes médullaires ?
 
 @ r61-rach-w-asia
 = Échelle ASIA : grade d’une lésion médullaire sans fonction motrice ni sensitive sous la lésion ? ⇒ A
@@ -13446,6 +13453,7 @@ x La dent remise tient seule ⇄ Une contention la maintient quelques jours
 ~ Mandibule cassée : quelle image ?
 ~ Imagerie d’une fracture mandibulaire : tri du vrai et du faux.
 + Le panoramique montre l’ensemble de la mandibule ⇄ Le panoramique montre bien les parties molles
+~ Coup au menton, dents qui ne s’emboîtent plus, l’imagerie : vrai ou faux ?
 
 @ r61-tf-l-orb1
 = Blow-out : mécanisme et hernie, vrai ou faux ? ⇒ Évaluer
@@ -18323,6 +18331,7 @@ x Elle ne montre pas le sang ⇄ La séquence T2* montre le sang
 ~ Hématome cérébral profond : que montre le scanner ? Vrai ou faux ?
 ~ Scanner et sang dans le cerveau : que sais-tu ?
 + Une prise de contraste cherche un saignement actif ⇄ Un scanner normal est fréquent dans l’hématome
+~ Hypertendu hémiplégique, tache blanche au scanner : vrai ou faux ?
 
 @ r61-avc2-tvc
 = Arguments du diagnostic de thrombose veineuse cérébrale ? ⇒ Céphalée d’hypertension intracrânienne ; Crise épileptique ; Post-partum ; Contraception œstroprogestative
@@ -21726,6 +21735,7 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 = Malaise du nourrisson : critères de haut risque ? ⇒ Durée de plus de 1 minute ; Épisodes répétés ; Prématurité
 ~ Malaise d’un bébé : quels critères classent à haut risque ?
 ~ BRUE à haut risque : selon quels critères ?
+~ BRUE d’un bébé de six semaines : quels critères de haut risque ?
 
 @ r61-mgn-f-urg1
 = Malaise du nourrisson avec lésion du frein de langue : hypothèse à évoquer ? ⇒ Maltraitance
@@ -21737,6 +21747,7 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 = Nourrisson après un malaise : éléments imposant une prise en charge urgente ? ⇒ Stimulation vigoureuse nécessaire ; Lésion du frein de langue ; Détresse respiratoire
 ~ Bébé après un malaise : qu’est-ce qui oblige à agir vite ?
 ~ Malaise d’un nourrisson : quels signes imposent l’urgence ?
+~ Bébé redevenu rose après des secousses : quels éléments poussent à agir vite ?
 
 @ r61-mgn-m-def1
 = Malaise du nourrisson : vrai ou faux ? ⇒ Évaluer
@@ -21794,6 +21805,7 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 = Situations imposant une prise en charge urgente après un malaise du nourrisson ? ⇒ Âge inférieur à 1 mois ; Réanimation nécessaire ; Récidive ; Ecchymose chez un nourrisson qui ne se déplace pas
 ~ Malaise d’un bébé : quand hospitaliser sans discuter ?
 ~ BRUE : quelles situations n’autorisent pas le domicile ?
+~ Trois semaines de vie, malaise à la maison : quelles situations imposent l’hôpital ?
 
 @ r61-mgn-w-prev
 = Prévention de la mort inattendue du nourrisson : position de couchage ? ⇒ Sur le dos
@@ -25551,6 +25563,7 @@ x Le trouble cognitif antérieur en protège ⇄ Le trouble cognitif antérieur 
 ~ Rachis traumatisé, les règles : vrai ou faux ?
 + Le tonus anal est testé ⇄ Le tonus anal est inutile à tester
 + Une PAM suffisante protège la moelle ⇄ Une hypotension protège la moelle
+~ Plongeur remonté sans bouger les jambes, la moelle : vrai ou faux ?
 
 @ r61-estm-w2-mar1
 = Cancer gastrique, bilan biologique : vrai ou faux ? ⇒ Vrai/Faux
@@ -26870,6 +26883,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Accidenté dans le coma : que faire du cou ?
 ~ Trauma grave et inconscience : comment gérer le rachis cervical ?
 - Rotation douce de la tête / Traction cervicale manuelle / Position assise au transport
+~ Motard inconscient au sol : comment traiter son cou avant le scanner ?
 
 @ r61-ebm-u3-coi1
 = Liens d’intérêts des professionnels de santé : où sont-ils rendus publics ? ⇒ Base Transparence Santé
@@ -27151,18 +27165,21 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Brûlé grave : quelle fraction du volume avant la 8e heure ?
 ~ Formule de Parkland : que perfuser dans les 8 premières heures ?
 - Les trois quarts / Les deux tiers / Un dixième
+~ Premier jour d’un brûlé grave : quelle part du volume dès la 8e heure ?
 
 @ r61-mb-s3-age1
 = Brûlure : âges définissant un terrain de gravité ? ⇒ Moins de 3 ans ou plus de 60 ans
 ~ Brûlé : à quel âge le terrain est-il plus grave ?
 ~ Quels âges extrêmes aggravent une brûlure ?
 - Moins de 6 mois ou plus de 90 ans / Entre 20 et 40 ans / Moins de 18 ans ou plus de 45 ans
+~ Même brûlure, patient différent : à quels âges s’inquiéter davantage ?
 
 @ r61-ira-w2-nta2
 = Nécrose tubulaire aiguë : évolution habituelle ? ⇒ Récupération complète
 ~ Que devient le rein après une nécrose tubulaire ?
 ~ NTA : quel pronostic rénal le plus souvent ?
 - Atrophie rénale progressive / Transformation en syndrome néphrotique / Rechutes annuelles
+~ « Mes reins vont-ils repartir ? » après une NTA : quelle évolution annoncer ?
 
 @ r61-rau-b3-lev1
 = Après drainage d’une RAU avec insuffisance rénale : complication à surveiller ? ⇒ Polyurie de levée d’obstacle
@@ -27994,11 +28011,13 @@ x La dilution est faible ⇄ La dilution est extrême
 = Critères de gravité d’une brûlure chez l’adulte ? ⇒ Surface brûlée de 25 % ; Brûlure circulaire d’un membre ; Atteinte du visage ; Inhalation de fumées
 ~ Adulte brûlé : quand la brûlure est-elle grave ?
 ~ Brûlure : quels éléments orientent vers un centre spécialisé ?
+~ Casserole d’huile en feu, adulte : quels éléments mènent en centre spécialisé ?
 
 @ r61-mb-a3-brg1
 = Brûlure de l’adulte : localisations de gravité ? ⇒ Périnée ; Mains ; Brûlure circulaire
 ~ Quelles zones brûlées sont graves chez l’adulte ?
 ~ Brûlure : quels sièges aggravent le pronostic ?
+~ Petite surface brûlée mais mauvais endroit : quels sièges redouter ?
 
 @ r61-mb-m3-brul1
 = Brûlure : critères de gravité chez l’adulte ? ⇒ Suies narinaires ; Brûlure circulaire d’un membre ; Surface brûlée de 25 %
@@ -28010,16 +28029,19 @@ x La dilution est faible ⇄ La dilution est extrême
 = Brûlure chez l’adulte : critères de gravité ? ⇒ Surface brûlée > 20 % ; Brûlure circulaire d’un membre ; Inhalation de fumées ; Brûlure électrique
 ~ Brûlure sévère de l’adulte : selon quels critères ?
 ~ Quels éléments font classer un adulte comme brûlé grave ?
+~ Incendie d’appartement, victime adulte : quels critères de gravité vérifier ?
 
 @ r61-ira-d3-evo1
 = NTA, phase de reprise de diurèse : risques ? ⇒ Déshydratation ; Hypokaliémie ; Hypophosphatémie
 ~ Diurèse qui repart après une NTA : que craindre ?
 ~ Reprise de diurèse : quels troubles surveiller ?
+~ Cinq litres d’urine par jour après une NTA : quels déséquilibres prévenir ?
 
 @ r61-gjr-c3-fnec1
 = Grosse jambe rouge : signes évoquant une fasciite nécrosante ? ⇒ Douleur disproportionnée ; Crépitation sous-cutanée ; Hypoesthésie cutanée
 ~ Jambe rouge : quels signes font penser à une fasciite ?
 ~ Infection de jambe : qu’est-ce qui impose le chirurgien ?
+~ Jambe rouge, malade confus, PAS à 85 : quels signes locaux de fasciite ?
 
 @ r61-rau-bilan
 = Quels examens réaliser en première intention devant une RAU ? ⇒ Créatininémie et ionogramme ; ECBU ; Bandelette urinaire ; Bilan d’hémostase avant cathéter sus-pubien
@@ -29027,6 +29049,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Pronostic des carcinomes cutanés : vrai ou faux ? ⇒ CBC : récidive locale, pas de métastase ; CE : métastases dans quelques %
 ~ Basocellulaire ou épidermoïde : quel avenir ? Vrai ou faux ?
 ~ Carcinome de la peau : métastases et guérison. Vrai ou faux ?
+~ « Ce cancer de peau va-t-il me tuer ? » : vrai ou faux ?
 
 @ r61-estm-gastroscopie
 = Gastroscopie avec biopsies : vrai ou faux ? ⇒ Jeûne préalable, rétrovision du cardia
@@ -30156,6 +30179,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Nécrose tubulaire aiguë : ordonner les phases. ⇒ Ordre
 ~ Nécrose tubulaire : comment évolue-t-elle ?
 ~ De l’agression à la récupération : ordonne la nécrose tubulaire aiguë.
+~ Du choc à la guérison rénale : quelles étapes, dans quel ordre ?
 
 @ lot-349-07
 = Classe les phases évolutives d’un panaris. ⇒ Inoculation, phase phlegmasique, collection, complications
@@ -36483,30 +36507,35 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quelle part de peau représente la tête d’un adulte ?
 ~ Adulte brûlé au visage et au cou entiers : quelle surface compter ?
 - 4 % / 15 % / 36 %
+~ Visage, cuir chevelu et cou brûlés chez un adulte : quel pourcentage ?
 
 @ r61-v71-334-28
 = Organes génitaux externes : quelle part selon la règle de Wallace ? ⇒ 1 %
 ~ Quelle surface vaut le périnée dans la règle de Wallace ?
 ~ Soupe renversée sur les genoux, périnée seul touché : quelle surface ?
 - 4 % / 10 % / 20 %
+~ Brûlure limitée au périnée d’un adulte : combien selon Wallace ?
 
 @ r61-v71-334-29
 = Règle de Wallace fausse à trois ans : quel outil la remplace ? ⇒ Table de Lund et Browder
 ~ Quel schéma par tranche d’âge évalue une surface brûlée ?
 ~ Enfant de 18 mois ébouillanté : avec quoi calculer sa surface atteinte ?
 - Formule de Parkland / Score de Silverman / Abaque de Rumack
+~ Nourrisson ébouillanté : quel schéma tient compte de sa grosse tête ?
 
 @ r61-v71-347-06
 = Globe et créatinine élevée : quel examen cherche une dilatation des cavités ? ⇒ Échographie de l’appareil urinaire
 ~ Quelle imagerie sans injection explore des reins en amont d’un obstacle ?
 ~ Anurique, 81 ans, créatinine à 640 : quelle imagerie en premier ?
 - Artériographie rénale / Cystographie rétrograde / IRM prostatique
+~ Prostatique anurique à la créatinine élevée : quelle imagerie sans contraste ?
 
 @ r61-v71-347-07
 = Prostatite aiguë traitée : quand doser le PSA ? ⇒ À distance de l’épisode
 ~ Quand un PSA redevient-il fiable après une infection de la prostate ?
 ~ Sondé hier pour rétention, son fils réclame un PSA : quand le faire ?
 - Dans les 24 heures / Au retrait de la sonde / À la prochaine fièvre
+~ PSA à 30 pendant une prostatite : à quel moment le recontrôler ?
 
 @ r61-v71-347-08
 = Échographie au lit : quel contenu vésical confirme une rétention aiguë ? ⇒ Plus de 400 mL
@@ -36519,30 +36548,35 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel drainage évite l’urètre après un traumatisme du bassin ?
 ~ Deux échecs de sondage, globe très douloureux : quel drainage ?
 - Drain de Redon / Iléostomie / Sonde rectale
+~ Sonde impossible à passer, vessie pleine : quelle autre voie ?
 
 @ r61-v71-329-14
 = Anticorps anti-HLA du donneur : quel accident respiratoire transfusionnel ? ⇒ TRALI
 ~ Quel OAP lésionnel suit une transfusion de plasma ?
 ~ Plasma d’une donneuse multipare, SpO2 à 80 %, poumons blancs : quel accident ?
 - Pneumothorax / Infarctus pulmonaire / Bronchospasme isolé
+~ Poumons blancs trois heures après du plasma, cœur normal : quel accident ?
 
 @ r61-v71-329-15
 = Deux culots passés trop vite à 85 ans : quelle complication ? ⇒ Surcharge volémique (TACO)
 ~ Quelle complication transfusionnelle répond au furosémide ?
 ~ Cœur fragile, culot en 45 minutes, crépitants et tension à 190 : quelle complication ?
 - Hémolyse immédiate / Choc anaphylactique / Hypothermie
+~ OAP pendant un culot chez une femme de 88 ans : quelle complication ?
 
 @ r61-v71-329-16
 = Produit sanguin gardé à 22 °C : quel risque principal ? ⇒ Contamination bactérienne
 ~ Quelle cause de choc fébrile fait cultiver la poche transfusée ?
 ~ Frissons, 40 °C et PAS à 70 dix minutes après des plaquettes : quelle cause ?
 - Infection à CMV / Embolie graisseuse / Paludisme importé
+~ Fièvre à 40 °C et choc au début d’une transfusion plaquettaire : quelle cause ?
 
 @ r61-v71-329-17
 = Quel produit sanguin se garde sept jours au plus, sous agitation ? ⇒ Concentré plaquettaire
 ~ Quel produit transfuser quand le compte tombe sous 10 G/L ?
 ~ Leucémie, 6 G/L, purpura des jambes : quel produit commander ?
 - Immunoglobulines polyvalentes / Sang total / Cryoprécipité congelé
+~ Aplasie avec purpura : quel produit commander au centre de transfusion ?
 
 @ r61-v71-329-18
 = Choc après un culot chez un déficitaire en IgA : quel mécanisme ? ⇒ Allergie aux protéines du plasma
@@ -36555,6 +36589,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel ion injecter au cours d’une transfusion massive ?
 ~ Choc hémorragique, saignement diffus malgré le plasma, QT long : quel ion ?
 - Phosphate / Bicarbonate / Zinc
+~ Dix culots et du citrate : quel ion mesurer et corriger ?
 
 @ r61-v71-329-20
 = Anti-Kidd réveillés par un culot : quelle complication ? ⇒ Hémolyse retardée
@@ -36567,6 +36602,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel pigment libre dépasse l’haptoglobine et passe dans l’urine ?
 ~ Douleur lombaire et urines porto dès 50 mL de sang : quel pigment ?
 - Urobiline / Mélanine / Carotène
+~ Culot du mauvais groupe, urines sombres : quel pigment y passe ?
 
 @ r61-v71-329-22
 = Anti-HPA-1a une semaine après des culots : quel diagnostic ? ⇒ Purpura post-transfusionnel
@@ -36585,12 +36621,14 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel examen demander devant un enfoncement de la pommette ?
 ~ Bagarre, joue insensible, œil enfoncé : quelle imagerie ?
 - IRM de l’hypophyse / Scintigraphie / Angiographie
+~ Coup de coude, diplopie vers le haut : quelle imagerie demander ?
 
 @ r61-v71-335-32
 = Fracture orbitaire : quel spécialiste vérifie l’œil avant l’opération ? ⇒ Ophtalmologiste
 ~ Qui recherche une plaie du globe après un choc sur la face ?
 ~ Coup de poing, vision trouble, scanner montrant une fracture : quel avis d’abord ?
 - Stomatologue / Dermatologue / Oto-rhino-laryngologiste
+~ Avant d’opérer une orbite cassée : quel confrère appeler ?
 
 @ r61-v71-335-33
 = Fracture en trappe de l’enfant : quelle urgence même si l’œil est blanc ? ⇒ Incarcération musculaire
@@ -36603,48 +36641,56 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel trait chronologique appelle une enquête en urgence ?
 ~ « Mardi il faisait encore ses mots croisés » : quel critère de confusion ?
 - Début progressif / Début congénital / Déclin par paliers annuels
+~ Désorienté depuis hier seulement : quel critère temporel plaide pour la confusion ?
 
 @ r61-v71-343-18
 = Confusion : de quel type est la cause jusqu’à preuve du contraire ? ⇒ Organique
 ~ Quelle nature de cause cherche-t-on devant un delirium ?
 ~ 82 ans, agité et désorienté depuis la nuit : quelle nature de cause ?
 - Hystérique / Culturelle / Héréditaire
+~ Personne âgée soudain incohérente : quel type d’origine chercher aussitôt ?
 
 @ r61-v71-343-19
 = Quel outil au lit repère un delirium en quatre critères ? ⇒ Confusion Assessment Method
 ~ Quel outil exige début brutal et inattention ?
 ~ Opérée de la hanche, propos décousus au deuxième jour : quel outil utiliser ?
 - Clock Drawing Test / Timed Up and Go / Frontal Assessment Battery
+~ Dépister un delirium en trois minutes : avec quel outil ?
 
 @ r61-v71-343-20
 = Quel mot du DSM désigne la confusion mentale ? ⇒ Delirium
 ~ Quel mot anglais et latin figure dans les comptes rendus de réanimation ?
 ~ Lettre en anglais : « postoperative … on day 2 ». Quel mot attendre ?
 - Dysphoria / Derealization / Depression
+~ Confusion dans la nomenclature internationale : quel terme ?
 
 @ r61-v71-343-21
 = Pourquoi les atropiniques rendent-ils confus : quel neurotransmetteur manque ? ⇒ Acétylcholine
 ~ Quel neurotransmetteur l’hydroxyzine bloque-t-elle au risque d’un delirium ?
 ~ Oxybutynine débutée lundi, égaré jeudi : quel neurotransmetteur est bloqué ?
 - Noradrénaline / Glutamate / GABA
+~ Antihistaminique sédatif et propos incohérents : quel neurotransmetteur est freiné ?
 
 @ r61-v71-343-22
 = Après un delirium guéri : quel trouble surveiller les mois suivants ? ⇒ Démence
 ~ Quel déclin un épisode confusionnel peut-il révéler ?
 ~ Remise de sa confusion urinaire, elle oublie ses factures : que craindre ?
 - Bipolarité / Surdité / Narcolepsie
+~ Confusion régressive à 84 ans : quelle maladie peut se révéler plus tard ?
 
 @ r61-v71-343-23
 = Quel état fait passer une confusion pour une simple fatigue ? ⇒ Somnolence
 ~ Confusion hypoactive : dans quel état est la vigilance ?
 ~ « Elle est bien sage », dort tout le jour, répond à peine : quel état ?
 - Logorrhée / Tachypsychie / Excitation
+~ Confusion silencieuse d’un opéré qui ne réclame rien : quel état ?
 
 @ r61-v71-343-24
 = Répéter des chiffres à l’envers : quelle fonction, atteinte dans la confusion ? ⇒ Attention
 ~ Quelle fonction manque quand le patient perd le fil de la question ?
 ~ Il commence « décembre, novembre… » puis regarde la fenêtre : quelle fonction ?
 - Gnosies / Mémoire ancienne / Vision
+~ Épeler « monde » à l’envers : quelle fonction teste-t-on ?
 
 @ r61-v71-343-25
 = Signer ou écrire une phrase pendant une confusion : que voit-on ? ⇒ Dysgraphie

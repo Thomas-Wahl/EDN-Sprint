@@ -1683,6 +1683,7 @@ x Refuser à cause de l’origine est permis en libéral ⇄ Refuser à cause de
 ~ Limiter les traitements : qui décide ? Vrai ou faux ?
 ~ Décision collégiale en fin de vie : que sais-tu ?
 + Le médecin en charge du patient décide ⇄ Le directeur de l’hôpital décide
+~ Patient inconscient, arrêt du respirateur envisagé, la procédure : vrai ou faux ?
 
 @ lot-009-21
 = Associe chaque texte à son apport en éthique de la recherche. ⇒ Nuremberg : consentement ; Helsinki : comité d’éthique ; Belmont : trois principes
@@ -1720,6 +1721,7 @@ x Refuser à cause de l’origine est permis en libéral ⇄ Refuser à cause de
 ~ Avant d’arrêter un traitement chez un inconscient : que sais-tu ?
 ~ La concertation prévue par la loi Claeys-Leonetti : vrai ou faux ?
 + La décision est motivée par écrit ⇄ La décision reste orale
+~ Réanimation : décider à plusieurs selon la loi de 2016, vrai ou faux ?
 
 @ r61-ethi-a-da1
 = Directives anticipées : cas où le médecin peut les écarter ? ⇒ Urgence vitale, le temps d’évaluer ; Manifestement inappropriées
@@ -1730,6 +1732,7 @@ x Refuser à cause de l’origine est permis en libéral ⇄ Refuser à cause de
 = Diagnostic prénatal : moyens ? ⇒ Échographie ; Marqueurs sériques ; Caryotype fœtal
 ~ Comment explore-t-on un fœtus avant la naissance ?
 ~ Diagnostic prénatal : quels examens ?
+~ Couple inquiet pour le fœtus : de quels moyens dispose l’équipe prénatale ?
 
 @ r61-ethi-b-don1
 = Don d’organes après décès en France : principe ? ⇒ Consentement présumé
@@ -3364,6 +3367,7 @@ x Se laver avant l’examen facilite les prélèvements ⇄ Mieux vaut ne pas se
 = Éléments évocateurs de soumission chimique ? ⇒ Amnésie lacunaire ; Somnolence brutale après une boisson ; Réveil dans un lieu inconnu
 ~ Quels signes font penser qu’un verre a été drogué ?
 ~ Drogue administrée à son insu : quels indices ?
+~ « Trou noir » depuis le bar : quels éléments évocateurs de soumission chimique ?
 
 @ r61-vsx-urg
 = Associe chaque risque au traitement d’urgence ⇒ VIH : traitement post-exposition
@@ -4170,6 +4174,7 @@ x Mieux vaut interroger la femme devant son conjoint ⇄ La femme se reçoit seu
 = Pratiques sociales autour de la mort en France ? ⇒ Crémation en hausse ; Décès en EHPAD en hausse ; Médicalisation de la fin de vie
 ~ Comment la façon de mourir a-t-elle changé en France ?
 ~ Mort et société en France : quelles évolutions ?
+~ Obsèques, lieux, soignants : qu’est-ce qui a changé dans la mort en France ?
 
 @ r61-mort-defenses
 = Associez chaque mécanisme de défense à son expression. ⇒ Déni → ignore le diagnostic annoncé
@@ -4204,6 +4209,7 @@ x Mieux vaut interroger la femme devant son conjoint ⇄ La femme se reçoit seu
 = Représentations et pratiques sociales autour de la mort : vrai ou faux ? ⇒ La mort s’est médicalisée et institutionnalisée
 ~ Mourir en France : lieux, rites et croyances, que sais-tu ?
 ~ La mort dans la société française : tri du vrai et du faux.
+~ Où et comment meurt-on aujourd’hui en France ? Vrai ou faux ?
 
 @ r61-mort-r3-kub1
 = Étapes psychiques décrites par Kübler-Ross face à la maladie grave : ordonner ⇒ Ordre
@@ -4420,6 +4426,7 @@ x Nutrition artificielle : un soin de confort à maintenir ⇄ Nutrition artific
 ~ Procureur qui place un mineur en urgence : sous combien de temps saisit-il le juge ?
 ~ Placement en urgence d’un mineur : quel délai pour le juge des enfants ?
 - 24 heures / 15 jours
+~ Ordonnance de placement provisoire du parquet : quel délai avant le juge ?
 
 @ r61-sdc-choix-mode
 = Associez chaque situation au mode de soins le plus adapté. ⇒ Patient dangereux pour autrui → SDRE
@@ -4463,6 +4470,7 @@ x Nutrition artificielle : un soin de confort à maintenir ⇄ Nutrition artific
 ~ Le juge place un mineur en psychiatrie : que sais-tu ?
 ~ Mineur hospitalisé en psychiatrie sur décision du juge : vrai ou faux ?
 + Le juge des enfants ordonne la mesure ⇄ Le maire ordonne la mesure
+~ Adolescent en danger, juge des enfants et psychiatrie : vrai ou faux ?
 
 @ r61-sdc-p-mod1
 = Soins à la demande d’un tiers classiques : pièces nécessaires ? ⇒ Demande manuscrite du tiers ; Deux certificats circonstanciés
@@ -5477,6 +5485,7 @@ x Les accidents tuent plus que les cancers ⇄ Les cancers tuent plus que les ac
 ~ Comment s’appelle la différence entre naissances et décès ?
 ~ 640 000 naissances et 650 000 décès : quel solde devient négatif ?
 - Taux de natalité / Indice de vieillissement / Taux de dépendance
+~ Plus de cercueils que de berceaux en France : quel indicateur devient négatif ?
 
 @ r61-v70-021-06
 = Comparer la mortalité de régions d’âges différents : quelle méthode ? ⇒ Standardisation
@@ -5745,6 +5754,7 @@ x Le VIH est dépisté sans en parler ⇄ Le VIH est proposé avec accord
 ~ Projet de naissance : que sais-tu ?
 ~ Projet écrit pour l’accouchement : tri du vrai et du faux.
 + Il peut changer jusqu’à l’accouchement ⇄ Il est figé dès le 4e mois
+~ Accoucher sans péridurale, un projet de naissance écrit : vrai ou faux ?
 
 @ r61-gn-pros
 = Associe chaque professionnel à son rôle dans le suivi de grossesse. ⇒ Sage-femme, généraliste, obstétricien, PMI
@@ -5799,6 +5809,7 @@ x Le VIH est dépisté sans en parler ⇄ Le VIH est proposé avec accord
 ~ Projet de naissance : comment le préparer ?
 ~ Projet de naissance : tri du vrai et du faux.
 x C’est un contrat signé avec l’hôpital ⇄ C’est un échange sans valeur de contrat
+~ Quand rédige-t-on un projet de naissance, et peut-il changer ? Vrai ou faux ?
 
 @ r61-gn-t21-pos
 = ADN libre circulant positif pour la trisomie 21 : vrai ou faux ? ⇒ Confirmation par caryotype, CPDPN, choix éclairé
@@ -5959,6 +5970,7 @@ x Une échographie normale exclut toute malformation ⇄ Une échographie normal
 ~ L’entretien prénatal précoce est-il imposé à toutes les grossesses ?
 ~ Faut-il réaliser l’entretien prénatal précoce chez toutes les femmes enceintes ?
 - Non, sur demande du couple / Oui, mais en cas de violences / Non, supprimé en 2020
+~ Une femme enceinte peut-elle se passer de l’entretien prénatal précoce ? Est-il obligatoire ?
 
 @ r61-v70-023-07
 = Déclaration de grossesse : quel examen doit être fait avant ? ⇒ Premier examen prénatal
@@ -10273,12 +10285,14 @@ x Le risque cesse à la naissance ⇄ Le risque persiste plusieurs semaines
 = Saignement utérin abondant : ordonnez la prise en charge. ⇒ Évaluer les constantes
 ~ Hémorragie utérine : dans quel ordre agir ?
 ~ Remets en ordre la prise en charge d’un saignement utérin abondant.
+~ Métrorragies massives, elle est pâle : que fait-on d’abord, puis ensuite ?
 
 @ r61-cyme-p-urg2
 = Saignement utérin abondant : antifibrinolytique de première ligne ? ⇒ Acide tranexamique
 ~ Règles très abondantes : quel médicament réduit le saignement ?
 ~ Hémorragie utérine fonctionnelle : quel antifibrinolytique ?
 - Aspirine / Fer injectable
+~ Règles hémorragiques d’une adolescente : quel comprimé freine la fibrinolyse ?
 
 @ r61-cyme-q2-bil1
 = Saignements utérins anormaux : bilan initial ? ⇒ β-hCG ; NFS et ferritine ; Échographie pelvienne ; Bilan de Willebrand si ménorragies depuis la ménarche
@@ -10612,12 +10626,14 @@ x Le patch convient à une fumeuse de {38-45} ans ⇄ Le patch est déconseillé
 = Estroprogestatif : bilan biologique de suivi ? ⇒ Cholestérol total ; Triglycérides ; Glycémie à jeun
 ~ Femme sous pilule combinée : que doser au suivi ?
 ~ Pilule combinée : quelle prise de sang de contrôle ?
+~ Trois mois sous estroprogestatif : quels dosages demander ?
 
 @ r61-ctr-o-sui2
 = Après pose de DIU : contrôle ? ⇒ Consultation à 1-3 mois
 ~ DIU posé aujourd’hui : quand revoir la patiente ?
 ~ Quel suivi après la pose d’un DIU ?
 - Radiographie à 1 mois / Aucun contrôle prévu
+~ Stérilet mis en place ce matin : quel rendez-vous donner ?
 
 @ r61-ctr-o-urg1
 = Contraception d’urgence la plus efficace ? ⇒ DIU au cuivre
@@ -10777,6 +10793,7 @@ x Contre-indiquées pendant l’allaitement ⇄ Possibles pendant l’allaitemen
 ~ Femme sous pilule : quel suivi ? Vrai ou faux ?
 ~ Contraception débutée : que sais-tu du suivi ?
 + La tolérance est demandée à chaque visite ⇄ La tolérance est évaluée au bout de 5 ans
+~ Nouvelle pilule, organisation du suivi : vrai ou faux ?
 
 @ r61-ctr-t3-nat1
 = Méthodes d’abstinence périodique : efficacité contraceptive en usage courant ? ⇒ Faible
@@ -13341,6 +13358,7 @@ x Le souhait des parents suffit pour tester l’enfant ⇄ Le souhait des parent
 = Technique cytogénétique et indication : appariez. ⇒ Appariement
 ~ Quelle technique cytogénétique pour quelle anomalie ?
 ~ Caryotype, FISH et autres : relie chaque technique à son usage.
+~ Trisomie, translocation, microdélétion : quelle technique choisir ?
 
 @ r61-t21-formule
 = Formule du caryotype d’un garçon porteur d’une trisomie 21 libre ? ⇒ 47,XY,+21
@@ -13430,6 +13448,7 @@ x Le souhait des parents suffit pour tester l’enfant ⇄ Le souhait des parent
 ~ Déficience intellectuelle, petite perte de chromosome suspectée : quel examen ?
 ~ Quel examen détecte une microdélétion inconnue ?
 - Dosage enzymatique / Échographie cardiaque
+~ Dysmorphie et cardiopathie, caryotype normal : quel examen plus fin ?
 
 @ r61-t21-q2-fam1
 = Annonce d’une maladie génétique : vrai ou faux ? ⇒ Vrai/Faux
@@ -14757,6 +14776,7 @@ x Le garçon atteint a un petit volume testiculaire ⇄ Le garçon atteint a de 
 = Éléments de la définition de la carie dentaire ? ⇒ Maladie infectieuse ; Déminéralisation de l’émail ; Rôle des sucres fermentescibles
 ~ Qu’est-ce qu’une carie ?
 ~ Carie : quels éléments la définissent ?
+~ « Maman, j’ai un trou dans la dent » : comment définir la carie ?
 
 @ r61-suiv-carie-prev
 = Mesures de prévention de la carie chez l’enfant ? ⇒ Brossage deux fois par jour ; Dentifrice fluoré dès la première dent ; Pas de biberon sucré au coucher ; Examen M’T dents
@@ -14776,6 +14796,7 @@ x Le garçon atteint a un petit volume testiculaire ⇄ Le garçon atteint a de 
 ~ IMC de l’enfant : comment le lire ?
 ~ Corpulence de l’enfant : tri du vrai et du faux.
 + L’IMC baisse après 1 an puis remonte vers 6 ans ⇄ L’IMC monte de façon régulière dès la naissance
+~ IMC qui remonte à 4 ans, la corpulence : vrai ou faux ?
 
 @ r61-suiv-d3-cert1
 = Examens de santé obligatoires de l’enfant : caractéristiques ? ⇒ Pris en charge à 100 % ; Trois certificats ; Vingt examens
@@ -14953,6 +14974,7 @@ x Le garçon atteint a un petit volume testiculaire ⇄ Le garçon atteint a de 
 ~ Combien de visites obligatoires jusqu’à la majorité ?
 ~ Enfant suivi de la naissance à {17|18} ans : combien d’examens obligatoires ?
 - 9 / 25
+~ Examens pris en charge à 100 % pendant l’enfance : combien en tout ?
 
 @ r61-suiv-o-vis1
 = Facteurs de risque justifiant un bilan ophtalmologique précoce ? ⇒ Prématurité ; Strabisme familial ; Trisomie 21 ; Infection congénitale
@@ -16083,6 +16105,7 @@ x La vitamine C se donne chaque jour en gouttes ⇄ Seules les vitamines K et D 
 ~ Testicule absent d’un côté : faut-il des images ?
 ~ Cryptorchidie et imagerie : tri du vrai et du faux.
 + L’examen clinique décide de la chirurgie ⇄ L’IRM décide de la chirurgie
+~ Une seule bourse habitée à 8 mois, on parle d’échographie : vrai ou faux ?
 
 @ r61-scrot-cryptorchidie-diag
 = Cryptorchidie vraie ou testicule oscillant ? ⇒ Oscillant : abaissable en bourse, y reste ; cryptorchidie : non abaissable
@@ -16094,6 +16117,7 @@ x La vitamine C se donne chaque jour en gouttes ⇄ Seules les vitamines K et D 
 = Associe chaque aspect échographique au diagnostic. ⇒ Absence de flux : torsion ; hyperhémie : épididymite ; masse hypoéchogène : tumeur
 ~ Échographie des bourses : quelle image pour quelle maladie ?
 ~ Relie chaque image d’échographie scrotale à sa cause.
+~ Flux absent ou augmenté au Doppler testiculaire : quel diagnostic ?
 
 @ r61-scrot-examen
 = Éléments de l’examen clinique d’une bourse ? ⇒ Transillumination ; Réflexe crémastérien ; Palpation des orifices inguinaux ; Examen du testicule controlatéral
@@ -16186,6 +16210,7 @@ x La vitamine C se donne chaque jour en gouttes ⇄ Seules les vitamines K et D 
 ~ Cryptorchidie : que demander comme imagerie ?
 ~ Bourse vide chez un nourrisson : que penser de l’échographie ?
 - Obligatoire avant toute chirurgie / À répéter tous les 3 mois
+~ Testicule non palpé à 10 mois : que répondre aux parents qui veulent une échographie ?
 
 @ r61-scrot-oe-clinique
 = Arguments cliniques pour une orchi-épididymite ? ⇒ Fièvre ; Signes urinaires ; Épididyme induré ; Prehn positif
@@ -16230,6 +16255,7 @@ x La vitamine C se donne chaque jour en gouttes ⇄ Seules les vitamines K et D 
 ~ Grosse bourse qui laisse passer la lumière : quel diagnostic ?
 ~ Transillumination positive d’une bourse : que retenir ?
 - Torsion du testicule / Varicocèle
+~ Bourse indolore, gonflée comme un ballon d’eau : quel diagnostic ?
 
 @ r61-scrot-prepuce-ttt
 = Associe chaque situation à son traitement de première intention. ⇒ Phimosis : dermocorticoïde ; paraphimosis : réduction ; balanite candidosique : antifongique
@@ -17635,6 +17661,7 @@ x Les antécédents thromboemboliques familiaux sont secondaires ⇄ Les antéc�
 ~ Choisir son médecin et circuler dans les soins : vrai ou faux ?
 x Un enfant est privé de médecin traitant ⇄ Un enfant peut avoir un médecin traitant
 x Le médecin traitant est désigné par la CPAM ⇄ Le médecin traitant est choisi par le patient
+~ Sans médecin traitant déclaré, il voit un dermatologue : vrai ou faux ?
 
 @ r61-cyme-i3-spm1
 = Syndrome prémenstruel : vrai ou faux ? ⇒ Vrai/Faux
@@ -19485,6 +19512,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ PDCA : que décrit ce cycle ?
 ~ Plan, do, check, act : à quoi sert cette roue ?
 - Gestion des lits / Calcul du coût des soins / Recueil des plaintes
+~ À quelle démarche hospitalière sert la roue de Deming ?
 
 @ r61-suiv-x2-fdi1
 = Numérotation FDI : dent 36 ? ⇒ 1re molaire inférieure gauche
@@ -19498,6 +19526,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Avant quel âge une puberté de garçon est-elle précoce ?
 ~ Testicules qui grossissent tôt : avant quel âge s’inquiéter ?
 - 12 ans / 7 ans / 13 ans
+~ Volume testiculaire de 5 mL trop tôt : avant quel anniversaire est-ce anormal ?
 
 @ r61-cyme-q3-nne1
 = Nouveau-née de 5 jours, saignement vaginal minime : cause ? ⇒ Crise génitale du nouveau-né
@@ -20466,21 +20495,25 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Télémédecine (CSP) : actes réglementaires ? ⇒ Télésurveillance ; Téléassistance ; Régulation médicale
 ~ Quels actes de télémédecine le Code de la santé reconnaît-il ?
 ~ Télémédecine : quels actes sont définis par la loi ?
+~ Hors consultation à distance : quels autres actes de télémédecine existent ?
 
 @ r61-secp-a-rmm1
 = Revue de morbi-mortalité : caractéristiques ? ⇒ Analyse collective et rétrospective ; Non culpabilisante ; Actions d’amélioration suivies
 ~ RMM : qu’est-ce qui la caractérise ?
 ~ Réunion sur les décès et complications : quels principes ?
+~ Complication grave discutée entre soignants : quels traits doit avoir la réunion ?
 
 @ r61-rfoet-e3-vhb1
 = Mère AgHBs positive : prévention chez le nouveau-né ? ⇒ Immunoglobulines anti-HBs à la naissance ; Vaccination dans les 12 h ; Allaitement autorisé
 ~ Bébé né d’une mère AgHBs positive : quelles mesures ?
 ~ Accouchement d’une mère porteuse du VHB : que recevra l’enfant ?
+~ Accouchement en cours, mère porteuse du VHB : quels gestes pour le bébé ?
 
 @ r61-pub-j3-pp1
 = Puberté précoce : éléments à rechercher ? ⇒ Antécédent d’irradiation cérébrale ; Exposition à des estrogènes exogènes ; Champ visuel
 ~ Puberté avant l’âge : que chercher ?
 ~ Développement précoce : quels points de l’examen et du bilan ?
+~ Seins à 6 ans et demi : que rechercher à l’interrogatoire et à l’examen ?
 
 @ r61-cyme-r3-palm1
 = Saignements utérins anormaux : causes structurelles du groupe PALM ? ⇒ Polype ; Adénomyose ; Léiomyome ; Malignité
@@ -21754,6 +21787,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Vrai ou faux sur la revue de morbi-mortalité ? ⇒ Analyse collective, systémique et non punitive
 ~ Une RMM dans un service : vrai ou faux ?
 ~ Revue d’un cas grave en équipe : vrai ou faux ?
+~ Décès inattendu au bloc, une RMM est organisée : vrai ou faux ?
 
 @ edn-027-12-v58
 = CMV et grossesse : vrai ou faux ? ⇒ Première infection virale congénitale, première cause de surdité acquise
@@ -22185,11 +22219,13 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Associer chaque acte de télémédecine à sa définition ⇒ Appariement
 ~ Les actes de télémédecine : en quoi consiste chacun ?
 ~ Télésanté : relie chaque acte à son principe.
+~ Avis, suivi ou assistance à distance : quel nom pour chaque acte ?
 
 @ r61-suiv-fdi
 = Associe chaque numéro FDI à la dent ⇒ 11 : incisive centrale supérieure droite
 ~ Numérotation dentaire : quelle dent pour chaque chiffre ?
 ~ Relie chaque code à deux chiffres à sa dent.
+~ Le dentiste dicte « 11, 36 » : de quelles dents parle-t-il ?
 
 @ r61-cyme-f3-age1
 = Âge et cause typique de métrorragies : appariez. ⇒ Appariement
@@ -22980,11 +23016,13 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Transilluminable ou non transilluminable ? ⇒ Transilluminable : hydrocèle, kyste du cordon, spermatocèle
 ~ Bourse : la lumière passe-t-elle ?
 ~ Masse scrotale : transilluminable ou non ?
+~ Lampe posée contre la bourse : quelles masses laissent passer la lumière ?
 
 @ r61-pub-retard-def
 = Classez chaque situation : retard pubertaire ou non ? ⇒ Fille sans seins à 13 ans → retard
 ~ Puberté : est-ce un retard ?
 ~ Adolescent : retard pubertaire ou développement normal ?
+~ Seins ou testicules absents à l’adolescence : retard ou variante normale ?
 
 @ r61-ampx-fiv
 = Indication préférentielle de FIV conventionnelle ou d’ICSI ? ⇒ Altération sévère du sperme : ICSI
@@ -23251,11 +23289,13 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Ordonne les étapes de la roue de Deming. ⇒ Planifier, faire, vérifier, agir
 ~ Qualité : quelles sont les étapes du PDCA ?
 ~ Ordonne le cycle d’amélioration de Deming.
+~ Un service veut réduire ses chutes : dans quel ordre applique-t-il le PDCA ?
 
 @ r61-qs-j3-dem1
 = Roue de Deming : remettre les étapes dans l’ordre ⇒ Ordre
 ~ PDCA : que fait-on d’abord, puis ensuite ?
 ~ Amélioration continue : ordonne les quatre temps de Deming.
+~ Cycle qualité en quatre temps : par quoi commence-t-on, par quoi finit-on ?
 
 @ lot-006-08
 = Ordonnez la gestion d’un appel au SAMU-centre 15. ⇒ Réception par l’assistant de régulation médicale
@@ -27667,18 +27707,21 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quelle cause d’hémorragie secondaire l’échographie cherche-t-elle dans la cavité ?
 ~ Délivrance incomplète, retour des caillots au dixième jour : quelle cause ?
 - Fibrome sous-séreux / Déchirure vaginale / Retour de couches
+~ Dix jours après la naissance, le sang revient : que reste-t-il dans l’utérus ?
 
 @ r61-v71-034-15
 = Première cause infectieuse de fièvre après une césarienne ? ⇒ Endométrite du post-partum
 ~ Quelle infection utérine complique l’accouchement par césarienne ?
 ~ J4 d’une césarienne, 38,9 °C, utérus mou et douloureux : quel diagnostic ?
 - Cervicite à Chlamydia / Lymphangite du sein / Cystite aiguë
+~ Lochies nauséabondes et utérus mal involué au quatrième jour : quel diagnostic ?
 
 @ r61-v71-034-16
 = Utérus infecté après la naissance, sein maintenu : quel antibiotique ? ⇒ Amoxicilline-acide clavulanique
 ~ Quelle association orale traite une infection utérine simple en suites de couches ?
 ~ Lochies fétides, 38,5 °C, elle allaite et n’est pas allergique : quel traitement ?
 - Lévofloxacine / Nitrofurantoïne / Minocycline
+~ Fièvre des suites de couches d’origine utérine : que prescrire en première intention ?
 
 @ r61-v71-034-17
 = Après une naissance, à partir de quand ne palpe-t-on plus le fond utérin ? ⇒ ≈ 2 semaines
@@ -27703,6 +27746,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Que sécrète surtout le corps jaune ?
 ~ Courbe de température montée depuis cinq jours : quelle hormone l’explique ?
 - Prolactine / Inhibine B / Cortisol
+~ Plateau thermique de seconde partie de cycle : à quelle hormone le doit-on ?
 
 @ r61-v71-035-05
 = Cycles longs mais ovulatoires : quelle phase est allongée ? ⇒ Folliculaire
@@ -27721,18 +27765,21 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Père opéré d’une luxation congénitale : quel examen des hanches prévoir ?
 ~ Fille, siège, ressaut absent : quelle image de hanche, et quand ?
 - Radiographie à 1 semaine / Arthroscanner à 2 mois / IRM à la naissance
+~ Oligoamnios et présentation du siège : quand et comment contrôler les hanches ?
 
 @ r61-v71-047-10
 = Boiterie dès les premiers pas : quel cliché demander ? ⇒ Radiographie du bassin
 ~ Quel cliché cherche une luxation de hanche passée inaperçue ?
 ~ 18 mois, démarche dandinante, pli fessier asymétrique : quel cliché ?
 - Radiographie du genou / Radiographie du thorax / Radiographie des chevilles
+~ Une jambe paraît plus courte à la marche, 20 mois : quelle image demander ?
 
 @ r61-v71-034-19
 = Infection utérine des suites de couches : comment sont les pertes ? ⇒ Malodorantes
 ~ Quel caractère des lochies alerte la sage-femme ?
 ~ « Ça ne sent pas bon », fièvre à J5 : comment qualifier les pertes ?
 - Laiteuses / Inodores et claires / Jaunes et sèches
+~ Utérus douloureux et fébrile à J4 : quel caractère des lochies s’y ajoute ?
 
 @ r61-v71-027-08
 = Varicelle de la femme enceinte : quelle complication maternelle redouter ? ⇒ Pneumopathie
@@ -27751,18 +27798,21 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quel caryotype explique une azoospermie avec FSH à 40 ?
 ~ 1,92 m, seins développés, testicules de 3 mL : quel caryotype ?
 - 46,XY / 48,XXXX / 45,X/46,XX
+~ Homme grand, azoosperme, testicules petits et fermes : quelle formule chromosomique ?
 
 @ r61-v71-045-27
 = X fragile d’un garçon : quel parent lui a transmis le gène ? ⇒ La mère
 ~ Quel parent d’un garçon X fragile porte la prémutation ?
 ~ Frères déficients nés de deux pères différents : quel parent tester ?
 - La grand-mère paternelle / Les deux à parts égales / Le frère du père
+~ Fils atteint d’X fragile, père indemne : de qui vient la mutation ?
 
 @ r61-v71-045-28
 = Prémutation ou mutation complète de FMR1 : que compte le laboratoire ? ⇒ Nombre de répétitions CGG
 ~ Quelle mesure génétique confirme un syndrome de l’X fragile ?
 ~ Garçon de cinq ans, retard, battements des mains : que quantifie le test ?
 - Nombre de copies SMN2 / Taux de méthionine / Dosage de la créatine
+~ Analyse du gène FMR1 : quel chiffre figure sur le compte rendu ?
 
 @ r61-v71-045-29
 = Insuffisance ovarienne liée à FMR1 : quelle taille d’expansion ? ⇒ 55 à 200
@@ -27775,30 +27825,35 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quel mouvement répétitif fait penser à un trouble autistique ?
 ~ Il s’excite, saute et agite ses doigts devant lui : comment nommer ce geste ?
 - Clignements forcés / Balancement du bassin / Claquement de langue
+~ Regard fuyant, grandes oreilles : quel geste répétitif compléterait le tableau d’X fragile ?
 
 @ r61-v71-045-31
 = Anticipation dans la maladie de Steinert : que signifie-t-elle ? ⇒ Aggravation au fil des générations
 ~ Que voit-on de grand-père à petit-fils dans une maladie à triplets instables ?
 ~ Grand-mère avec cataracte, mère myotonique, bébé hypotonique : quel phénomène ?
 - Stabilité entre frères / Disparition spontanée / Alternance une fois sur deux
+~ Huntington, Steinert : pourquoi l’enfant est-il touché plus tôt que son parent ?
 
 @ r61-v71-043-01
 = Endomètre dans le myomètre après 40 ans : quelle maladie ? ⇒ Adénomyose
 ~ Quelle maladie épaissit la zone jonctionnelle à l’IRM ?
 ~ 44 ans, règles abondantes et douloureuses, utérus en ballon : quelle maladie ?
 - Synéchie / Môle / Sarcome utérin
+~ Zone jonctionnelle de 15 mm à l’IRM pelvienne : quelle maladie ?
 
 @ r61-v71-043-02
 = Lésion molle et pédiculée de la cavité utérine qui saigne : laquelle ? ⇒ Polype
 ~ Quelle lésion de l’endomètre s’enlève en hystéroscopie ambulatoire ?
 ~ Métrorragies, image échogène avec un pédicule vasculaire : quelle lésion ?
 - Hydrosalpinx / Ectropion / Varice
+~ Saignements entre les règles, hystéroscopie : une masse molle sur un pied. Laquelle ?
 
 @ r61-v71-043-03
 = Tampons et serviettes comptés : quel score marque des règles hémorragiques ? ⇒ 100
 ~ Quelle valeur du tableau de Higham définit une ménorragie ?
 ~ Adolescente anémiée, son tableau de règles donne 180 : quel seuil est dépassé ?
 - 20 / 50 / 300
+~ À partir de quel total de Higham parle-t-on de ménorragies ?
 
 @ r61-v71-043-04
 = Ménorragies, bilan normal, cycles réguliers : quelle cause du COEIN ? ⇒ Endométriale
@@ -27811,3 +27866,4 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quel type de faute conduit au blâme ou à la radiation ?
 ~ Il insulte un confrère devant un patient, plainte à l’Ordre : que sanctionne-t-on ?
 - Dette impayée / Retard de publication / Contravention routière
+~ Avertissement, blâme, radiation : quel type de faute vise cette justice ?

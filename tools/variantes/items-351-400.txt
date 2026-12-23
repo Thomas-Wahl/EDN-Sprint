@@ -2755,6 +2755,7 @@ x Un ulcère est impossible avant 10 ans ⇄ Un ulcère est possible avant 10 an
 = Ulcère hémorragique : prise en charge ? ⇒ IPP IV à forte dose ; Endoscopie dans les 24 h ; Hémostase endoscopique si stigmates à haut risque
 ~ Ulcère qui saigne : que faire ?
 ~ Hémorragie d’ulcère : quel traitement, quel délai ?
+~ Méléna sous aspirine, ulcère probable : que faire, et dans quel délai ?
 
 @ r61-hdig-q-ulc1
 = Hémorragie digestive haute stabilisée : délai de l’endoscopie ? ⇒ Dans les 24 heures
@@ -3407,6 +3408,7 @@ x Une diarrhée l’exclut ⇄ Une diarrhée est possible
 = Associe chaque forme compliquée à sa prise en charge ⇒ Appariement forme compliquée et traitement
 ~ Appendicite compliquée : que faire selon la forme ?
 ~ Relie chaque complication à son traitement.
+~ Abcès, plastron ou péritonite sur appendice : quelle conduite pour chacun ?
 
 @ r61-app-pec-enfant
 = Enfant avec douleur de fosse iliaque droite, examen douteux, biologie normale : conduite ? ⇒ Surveillance et réexamen
@@ -4585,6 +4587,7 @@ x Le ventre respire normalement ⇄ Le ventre ne suit plus la respiration
 = Complications tardives d’une pancréatite aiguë ? ⇒ Pseudokyste pancréatique ; Diabète ; Insuffisance pancréatique exocrine
 ~ Des semaines après une pancréatite : que craindre ?
 ~ Pancréatite passée : quelles séquelles ?
+~ Pancréatite nécrosante guérie depuis trois mois : quelles complications guetter ?
 
 @ r61-panc-b3-imag1
 = Pancréatite aiguë typique : moment du scanner pour évaluer la gravité ? ⇒ À 72-96 heures
@@ -4643,6 +4646,7 @@ x Le ventre respire normalement ⇄ Le ventre ne suit plus la respiration
 = Pancréatite aiguë : complications tardives ? ⇒ Pseudokyste après 4 semaines ; Insuffisance pancréatique exocrine ; Thrombose veineuse splénique
 ~ Pancréatite : quelles complications après un mois ?
 ~ Suites lointaines d’une pancréatite : lesquelles ?
+~ Pesanteur épigastrique, pancréatite il y a deux mois : quelles suites possibles ?
 
 @ r61-panc-m3-def1
 = Définition de la pancréatite aiguë : vrai ou faux ? ⇒ Vrai/Faux
@@ -5119,6 +5123,7 @@ x L’IRM ne voit pas les calculs du cholédoque ⇄ La bili-IRM voit les calcul
 = Associe chaque âge à la fréquence respiratoire anormale (polypnée) ⇒ Appariement âge et polypnée
 ~ Enfant qui respire vite : à partir de combien à chaque âge ?
 ~ Relie chaque âge à sa limite de fréquence respiratoire.
+~ 50 cycles par minute : normal ou non selon l’âge de l’enfant ?
 
 @ r61-dra-g-age1
 = Nourrisson en détresse respiratoire : signe d’épuisement ? ⇒ Apnées
@@ -5345,6 +5350,7 @@ x On balaye la bouche au doigt à l’aveugle ⇄ On ne retire que ce qu’on vo
 = Signes de lutte respiratoire du nourrisson ? ⇒ Tirage intercostal ; Entonnoir xiphoïdien ; Battement des ailes du nez ; Balancement thoraco-abdominal
 ~ Bébé qui peine à respirer : que voit-on sur le thorax et le nez ?
 ~ Score de Silverman : quels signes regarde-t-on ?
+~ Bronchiolite à trois mois : quels signes de lutte observer, torse nu ?
 
 @ r61-dra-r-inv1
 = Insuffisance respiratoire aiguë : examens de première intention ? ⇒ Gaz du sang ; Radiographie thoracique ; ECG ; Ionogramme et NFS
@@ -9563,6 +9569,7 @@ x L’atélectasie exclut l’obstacle ⇄ L’atélectasie évoque un obstacle 
 ~ Imagerie d’une cheville foulée : vrai ou faux ?
 x L’IRM est faite dès le premier jour ⇄ L’imagerie se limite aux critères positifs
 x Marcher 4 pas impose un cliché ⇄ Être incapable de 4 pas impose un cliché
+~ Malléole gonflée après le foot, il réclame une radio : vrai ou faux ?
 
 @ r61-pa-x2-lux1
 = Luxation antérieure de l’épaule, radiographie : vrai ou faux ? ⇒ Vrai/Faux
@@ -9570,6 +9577,7 @@ x Marcher 4 pas impose un cliché ⇄ Être incapable de 4 pas impose un cliché
 ~ Images d’une épaule en épaulette : vrai ou faux ?
 x Le cliché de contrôle est superflu ⇄ Un cliché suit la réduction
 x Une fracture associée est exclue ⇄ Une fracture du trochiter est recherchée
+~ Chute au rugby, bras écarté impossible à baisser, la radio : vrai ou faux ?
 
 @ r61-pa-j3-gen1
 = Imagerie d’un traumatisme du genou : vrai ou faux ? ⇒ Vrai/Faux
@@ -12097,12 +12105,14 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quel décollement laisse un simple moignon au hile ?
 ~ 1,90 m, douleur en coup de poignard, silence d’un côté : que montre la radiographie ?
 - Pleurésie abondante / Emphysème lobaire / Hernie diaphragmatique
+~ Radiographie : ligne pleurale visible, rien au-delà. Quel diagnostic ?
 
 @ r61-v71-360-05
 = Trachée déviée, coupole aplatie, collapsus : que traduit ce cliché ? ⇒ Pneumothorax sous tension
 ~ Quel danger annonce un médiastin poussé du côté opposé ?
 ~ Ventilé brutalement hypotendu, jugulaires gonflées, tympanisme : quel diagnostic ?
 - Tamponnade / Embolie pulmonaire / Bronchospasme sévère
+~ Collapsus et silence d’un hémithorax, veines du cou turgescentes : quel diagnostic ?
 
 @ r61-v71-360-06
 = Entre poumon et paroi, à la hauteur du hile : quelle valeur sépare petit et grand ? ⇒ 2 cm au niveau du hile
@@ -12121,6 +12131,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quel loisir expose à une surpression pulmonaire mortelle après un décollement ?
 ~ Moniteur de club à Marseille, pneumothorax guéri : quelle activité abandonner ?
 - Tennis / Yoga / Marche en montagne
+~ Pneumothorax guéri, projets de vacances en mer Rouge : quel loisir bannir ?
 
 @ r61-v71-363-06
 = Fourmillements des trois premiers doigts après une chute sur la main : quelle structure est touchée ? ⇒ Nerf médian
@@ -12171,6 +12182,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quelle urgence chirurgicale se cache derrière une fausse gastro-entérite ?
 ~ Deux ans, 39,5 °C, ventre tendu, diarrhée depuis trois jours : quelle cause ?
 - Adénite mésentérique / Pancréatite / Colite ischémique
+~ Ventre chirurgical avant l’âge de l’école : quelle cause ne pas rater ?
 
 @ r61-v71-356-17
 = Nourrisson avec péritonite : quel aspect a le ventre ? ⇒ Ballonné
@@ -12183,6 +12195,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quelle lésion tendineuse empêche de lever un bras souple ?
 ~ Chute dans l’escalier, bras qui retombe quand on le lâche : quelle cause ?
 - Fracture de la clavicule / Omarthrose / Névralgie cervicobrachiale
+~ Bras tombant, mobilité passive libre, 70 ans : quelle lésion ?
 
 @ r61-v71-361-09
 = Calcification de l’épaule qui se résorbe : quelle crise douloureuse ? ⇒ Bursite microcristalline
@@ -12195,36 +12208,42 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Comment nettoyer une muqueuse éclaboussée au bloc ?
 ~ Une éclaboussure franchit ses lunettes : que faire au point d’eau ?
 - Collyre antibiotique immédiat / Compression par une compresse / Application de Dakin concentré
+~ Crachat sanglant reçu sur les lèvres : que faire aussitôt ?
 
 @ r61-v71-366-10
 = Projection dans l’œil : quelle durée minimale de lavage ? ⇒ 5 minutes
 ~ Combien de temps rincer un œil souillé ?
 ~ Une infirmière se lave l’œil au robinet : quand peut-elle s’arrêter ?
 - 15 secondes / 45 secondes / 2 heures
+~ Lave-œil du bloc opératoire : pendant combien de temps au moins ?
 
 @ r61-v71-366-11
 = Coupure par un scalpel souillé : quel geste aggrave le risque ? ⇒ Presser la plaie
 ~ Quel réflexe perdre après une piqûre d’aiguille ?
 ~ L’interne piqué serre son doigt pour en faire sortir le sang : quel geste déconseiller ?
 - Retirer les gants / Prévenir un collègue / Sécher avec une compresse propre
+~ Doigt piqué par une aiguille creuse : que faut-il s’interdire ?
 
 @ r61-v71-366-12
 = Après lavage d’une piqûre souillée : quel dérivé chloré utiliser ? ⇒ Dakin
 ~ Quel antiseptique chloré un service garde-t-il pour les piqûres ?
 ~ Aiguille creuse dans le pouce, lavage fait : dans quoi tremper ?
 - Hexamidine / Sérum salé / Vinaigre blanc
+~ Piqûre avec une aiguille de prélèvement : quel antiseptique après le savon ?
 
 @ r61-v71-366-13
 = Soignant non vacciné piqué par une aiguille : quelle infection se transmet le plus ? ⇒ Hépatite B
 ~ Contre quelle infection liée au sang vaccine-t-on les étudiants en santé ?
 ~ Étudiant sans anti-HBs, source porteuse de l’AgHBs : quelle infection craindre ?
 - Hépatite A / Hépatite E / Infection à CMV
+~ Élève infirmier non immunisé piqué : pour quel virus le risque atteint-il 30 % ?
 
 @ r61-v71-366-14
 = Lentilles retirées après une projection de sang : avec quoi rincer ? ⇒ Sérum physiologique
 ~ Quel liquide non irritant lave une conjonctive souillée ?
 ~ Goutte de sang dans l’œil d’une sage-femme : quel liquide prendre ?
 - Chlorhexidine / Eau oxygénée / Collyre à la cortisone
+~ Éclaboussure oculaire au bloc : quel flacon saisir pour rincer ?
 
 @ r61-v71-355-28
 = Cathéter ombilical néonatal : quelle séquelle veineuse à l’entrée du foie ? ⇒ Cavernome porte
@@ -12237,12 +12256,14 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quelle imagerie sans irradiation explore d’abord la fosse iliaque d’un enfant ?
 ~ Dix ans, douleur à droite, 38,2 °C, CRP à 40 : quelle image ?
 - Lavement baryté / Coloscopie / Scintigraphie de Meckel
+~ Bébé aux pleurs paroxystiques : quel examen confirme l’invagination sans rayons ?
 
 @ r61-v71-356-19
 = Douleur de la fosse iliaque droite à 75 ans : quelle imagerie ? ⇒ Scanner abdominopelvien
 ~ Quelle imagerie de l’adulte montre appendicite, abcès et diagnostics voisins ?
 ~ Obèse de 55 ans, échographie inutile, fièvre et douleur à droite : que faire ?
 - Laparoscopie systématique / Entéro-IRM / Coloscopie en urgence
+~ Appendicite probable chez une femme de 80 ans : quel examen d’image ?
 
 @ r61-v71-356-20
 = Quel aspect flou au contact de l’appendice traduit l’inflammation ? ⇒ Infiltration de la graisse
@@ -12255,54 +12276,63 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quel caillou de matières séchées obstrue l’appendice ?
 ~ Appendicite simple, il refuse l’opération, scanner : bille calcifiée. Laquelle ?
 - Phlébolithe / Lithiase urinaire / Lithiase biliaire
+~ Appendicite non opérée : quelle image fait craindre la récidive ?
 
 @ r61-v71-353-17
 = VigilanS : sur quel principe repose ce dispositif après une tentative de suicide ? ⇒ Recontact
 ~ Quel principe réduit les récidives suicidaires après les urgences ?
 ~ Sortie des urgences, une carte arrive, puis un appel : quel principe ?
 - Surveillance électronique / Médiation familiale / Hypnose
+~ Un SMS trois semaines après une intoxication volontaire : quelle stratégie ?
 
 @ r61-v71-353-18
 = Filets sur les ponts, petites boîtes de paracétamol : quelle stratégie ? ⇒ Restriction des moyens létaux
 ~ Quelle stratégie retire les armes et les toxiques d’un foyer à risque ?
 ~ Mari chasseur, déprimé : que demander à sa femme en premier ?
 - Thérapie de couple / Traitement anxiolytique / Arrêt de travail prolongé
+~ Barrières dans le métro et paracétamol en petites boîtes : quel type de prévention ?
 
 @ r61-v71-356-22
 = Quel geste réveille la douleur du cul-de-sac de Douglas ? ⇒ Toucher rectal douloureux
 ~ Appendicite pelvienne : quel temps de l’examen fait mal ?
 ~ Brûlures urinaires, ECBU stérile, 38,3 °C : quel signe d’examen décide ?
 - Palpation splénique / Manœuvre de Lasègue / Auscultation du foie
+~ Appendice plongé dans le petit bassin : quel examen révèle la douleur ?
 
 @ r61-v71-356-23
 = Appendice rétrocæcal irritant le psoas : quelle attitude de la cuisse ? ⇒ Flexion de hanche
 ~ Quelle position de la jambe droite détend un psoas enflammé ?
 ~ Il garde la jambe droite repliée, douleur lombaire et fièvre : quelle attitude ?
 - Adduction du bras / Flexion plantaire / Extension du rachis
+~ Appendice caché derrière le cæcum : dans quelle posture souffre-t-il le moins ?
 
 @ r61-v71-357-25
 = « Gastro-entérite » fébrile qui dure chez un petit : quel piège chirurgical ? ⇒ Péritonite appendiculaire
 ~ Quel diagnostic manqué se cache sous une diarrhée fébrile avant trois ans ?
 ~ Trois ans, « gastro » depuis quatre jours, ventre dur : que craindre ?
 - Pancréatite virale / Maladie de Hirschsprung / Rotavirus persistant
+~ Diarrhée, 40 °C, ventre ballonné à deux ans : quelle urgence derrière la gastro ?
 
 @ r61-v71-357-26
 = Ventre d’un enfant qui résiste puis cède à la palpation : quel signe ? ⇒ Défense
 ~ Quel signe pariétal cherche-t-on doucement, mains chaudes, chez l’enfant ?
 ~ Il pousse la main quand on appuie à droite, puis se relâche : quel signe ?
 - Gargouillis / Ondulation / Clapotage
+~ Paroi qui se tend sous la main puis se détend : comment dit-on ?
 
 @ r61-v71-357-27
 = Enfant fébrile qui refuse d’étendre la cuisse : quel signe ? ⇒ Psoïtis
 ~ Quel signe fait confondre appendicite et arthrite de hanche ?
 ~ Boiterie, 38,9 °C, échographie de hanche normale : quel signe abdominal ?
 - Signe de Trendelenburg / Signe de Murphy / Signe de Brudzinski
+~ Il marche penché, cuisse fléchie, fébrile : quel signe d’irritation musculaire ?
 
 @ r61-v71-357-28
 = Quelle démarche trahit un ventre très douloureux ? ⇒ Plié en deux
 ~ Enfant avec péritonite : comment entre-t-il dans la salle d’examen ?
 ~ Il avance courbé, les mains sur le ventre : comment le décrire ?
 - Talons en avant / En fauchant / Les jambes écartées
+~ Dans le couloir des urgences pédiatriques : quelle allure évoque une péritonite ?
 
 @ r61-v71-357-29
 = Péritonite primitive de la fillette ou du néphrotique : quel germe ? ⇒ Pneumocoque
@@ -12315,15 +12345,18 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quel son accompagne un murmure aboli dans un épanchement gazeux ?
 ~ Longiligne essoufflé, hémithorax droit qui sonne creux : quel son ?
 - Bruit de galop / Son mat / Bruit hydro-aérique
+~ Hémithorax immobile et muet : que donne la percussion d’un pneumothorax ?
 
 @ r61-v71-360-11
 = « Trente-trois » devant un épanchement gazeux : que sont les vibrations ? ⇒ Abolies
 ~ Que devient la transmission vocale à travers une lame d’air pleurale ?
 ~ Côté droit muet et sonore, il dit « trente-trois » : que sent la main ?
 - Rythmées par le pouls / Doublées / Déplacées vers le haut
+~ Air dans la plèvre : que perçoit la main quand il parle ?
 
 @ r61-v71-360-12
 = Qui a souvent des blebs apicaux sans maladie pulmonaire connue ? ⇒ Homme jeune, grand, maigre
 ~ Quel profil fait le plus de pneumothorax spontanés primaires ?
 ~ Basketteur de 20 ans, fumeur, point de côté brutal : pourquoi est-il exposé ?
 - Femme enceinte multipare / Sujet trapu et musclé / Nourrisson prématuré
+~ Pneumothorax sans maladie pulmonaire : quel portrait-robot ?

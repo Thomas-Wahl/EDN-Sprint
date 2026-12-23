@@ -1826,6 +1826,7 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 ~ Effet différent selon l’âge : quel phénomène cherche-t-on à prouver ?
 ~ Comment appelle-t-on un effet qui diffère entre sous-groupes ?
 - Biais de mémorisation / Régression à la moyenne / Effet Hawthorne
+~ Bénéfice net chez les jeunes, nul chez les âgés : que teste-t-on ?
 
 @ r61-v69-lca-36
 = Que mesure la valeur p ? ⇒ Probabilité des données sous H0
@@ -2134,6 +2135,7 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 ~ Que devient l’odds ratio si les témoins sont trop souvent exposés ?
 ~ Cas-témoins : les témoins viennent du service de pneumologie : quel effet ?
 - Aucun effet / Biais de mémoire / Effet parfaitement mesuré
+~ Témoins recrutés chez de gros fumeurs : que devient le lien mesuré ?
 
 @ r61-v70-lca-107
 = Enquête de santé, la moitié ne répond pas : comment sont les répondants ? ⇒ En meilleure santé
@@ -2155,6 +2157,7 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 ~ Que fait une erreur de mesure aveugle au statut malade ?
 ~ Même questionnaire imprécis chez cas et témoins : comment bouge l’odds ratio ?
 - Biais d’avance / Causalité prouvée / Risque alpha nul
+~ Tensiomètre imprécis de la même façon chez tous : vers où va l’odds ratio ?
 
 @ r61-v70-lca-11
 = Quel opérateur relie des synonymes dans une équation ? ⇒ OR (OU)
@@ -2365,6 +2368,7 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 ~ Quel biais naît quand on contrôle un effet commun ?
 ~ Tabac et Covid étudiés seulement chez les hospitalisés : quel biais ?
 - Biais de mémorisation / Biais de publication / Biais de spectre
+~ Étudier un lien seulement parmi les hospitalisés : quel biais crée-t-on ?
 
 @ r61-v70-lca-137
 = Effet global inversé par rapport à chaque sous-groupe : quel nom ? ⇒ Paradoxe de Simpson
@@ -2378,6 +2382,7 @@ x L’alternance un sur deux vaut un tirage au sort ⇄ L’alternance un sur de
 ~ Quel phénomène améliore la survie de tous les stades sans rien changer ?
 ~ Depuis le TEP, survie en hausse aux stades II et IV : quel phénomène ?
 - Hardy-Weinberg / Collision / Nocebo
+~ Métastases minuscules mieux vues, malades reclassés plus haut : quel phénomène ?
 
 @ r61-v70-lca-139
 = Un relecteur ne retient que les études qui l’arrangent : quel biais ? ⇒ Biais de confirmation
@@ -4172,6 +4177,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Pourquoi les patients les plus traités semblent-ils aller plus mal ?
 ~ Registre : l’oxygène à domicile « double » la mortalité. Quelle explication ?
 - Biais de langue / Surdiagnostic / Biais d’avance
+~ Le traitement renforcé semble tuer davantage dans un registre : quelle explication ?
 
 @ r61-v71-lca-123
 = Mères d’enfants malformés interrogées sur leurs médicaments : quel biais ? ⇒ Biais de mémorisation
@@ -4199,60 +4205,70 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Quel biais quand la biopsie n’est faite qu’aux patients « positifs » ?
 ~ PSA normal, aucune biopsie ; PSA élevé, biopsie : quel biais dans l’étude du test ?
 - Biais de langue / Biais écologique / Biais d’attrition
+~ Seuls les tests positifs passent au gold standard : quel biais ?
 
 @ r61-v71-lca-127
 = Un comprimé et une injection pour chacun, l’un des deux factice : quelle technique ? ⇒ Double placebo
 ~ Quelle technique garde l’insu entre un patch et un sirop ?
 ~ Héparine injectable contre comprimé, tous piqués et tous avalant un comprimé : quelle technique ?
 - Bras parallèle / Plan de Zelen / Run-in
+~ Gélule contre inhalateur dans un essai en aveugle : quelle astuce ?
 
 @ r61-v71-lca-128
 = Soignants formés qui conseillent leurs collègues du groupe témoin : quel phénomène ? ⇒ Contamination
 ~ Que se passe-t-il quand le groupe témoin adopte l’intervention ?
 ~ Application mobile à l’essai, partagée entre voisins des deux bras : quel phénomène ?
 - Collision / Censure / Saturation
+~ Les témoins apprennent les conseils du groupe éduqué : quel phénomène ?
 
 @ r61-v71-lca-129
 = Mineurs en activité à mortalité plus basse que la population : quelle explication ? ⇒ Effet du travailleur sain
 ~ Pourquoi les salariés exposés paraissent-ils en meilleure santé ?
 ~ Pompiers à la mortalité inférieure à la moyenne nationale : quelle explication d’abord ?
 - Effet de cohorte / Effet de grappe / Effet rebond
+~ Salariés comparés à la population générale : quel biais de comparaison ?
 
 @ r61-v71-lca-130
 = Valeur extrême un jour, plus banale à la mesure suivante : quel phénomène ? ⇒ Régression à la moyenne
 ~ Pourquoi une crise traitée à son maximum semble-t-elle toujours céder ?
 ~ Cholestérol à 3,1 puis 2,7 g/L sans rien changer : quel phénomène ?
 - Effet nocebo / Dérive instrumentale / Effet d’apprentissage
+~ Tension très haute lors de l’inclusion, plus basse au contrôle : quel phénomène ?
 
 @ r61-v71-lca-131
 = Tabac noté « oui ou non » seulement, puis ajustement : que reste-t-il ? ⇒ Confusion résiduelle
 ~ Pourquoi un ajustement imparfait laisse-t-il un doute ?
 ~ Vin et longévité, revenu mal mesuré dans le modèle : quel défaut persiste ?
 - Risque alpha / Attrition / Contamination
+~ Niveau social codé en deux classes dans le modèle : quel défaut demeure ?
 
 @ r61-v71-lca-132
 = Obésité et infarctus, ajustement sur l’hypertension : quelle erreur commet-on ? ⇒ Sous-estimation de l’effet
 ~ Que risque-t-on en ajustant sur un intermédiaire ?
 ~ Tabac et mortalité, modèle ajusté sur la BPCO : quelle erreur ?
 - Biais de publication / Exclusion des témoins / Double comptage
+~ Ajuster sur une étape du chemin causal : que devient la force du lien ?
 
 @ r61-v71-lca-133
 = Diagnostic final posé en partie avec le dosage étudié : quel biais ? ⇒ Biais d’incorporation
 ~ Quel biais quand la référence n’est pas indépendante du test ?
 ~ Procalcitonine jugée face à un avis d’experts qui la connaissent : quel biais ?
 - Biais de survie / Biais de publication / Biais d’avance
+~ Le test évalué fait partie du critère diagnostique : quel biais ?
 
 @ r61-v71-lca-134
 = Test évalué chez des malades graves et des volontaires sains : quelle conséquence ? ⇒ Surestimation des performances
 ~ Pourquoi se méfier d’un test comparant cancers avancés et étudiants ?
 ~ Sensibilité de 99 % chez des patients en réanimation contre des donneurs de sang : que craindre ?
 - Sous-effectif des témoins / Suivi trop court / Aveugle rompu
+~ Sensibilité mesurée sur des cas extrêmes : que vaut-elle en ville ?
 
 @ r61-v71-lca-135
 = Conclure sur un individu à partir de moyennes de pays : quelle erreur ? ⇒ Biais écologique
 ~ Quel piège guette les corrélations entre nations ?
 ~ « Les pays buveurs de lait ont plus de fractures, donc évitez le lait » : quelle erreur ?
 - Biais de langue / Biais de mémorisation / Biais de vérification
+~ Déduire le risque d’une personne d’une moyenne régionale : quelle erreur ?
 
 @ r61-v71-lca-136
 = Briquet en poche et cancer du poumon : quel facteur explique le lien ? ⇒ Tabac
@@ -4266,18 +4282,21 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Bénéfice chez les uns, risque chez les autres : quel phénomène statistique ?
 ~ Amiante et tabac multiplient leurs risques au lieu de les additionner : quel phénomène ?
 - Collision / Surdiagnostic / Censure
+~ Effet du traitement différent selon le sexe, p significatif : de quoi parle-t-on ?
 
 @ r61-v71-lca-138
 = Consommation d’alcool déclarée très en dessous des ventes nationales : quel biais ? ⇒ Désirabilité sociale
 ~ Pourquoi les patients surestiment-ils leur activité physique dans un questionnaire ?
 ~ « Je prends tous mes comprimés », pilulier plein : quel biais du questionnaire ?
 - Biais d’incorporation / Biais de langue / Biais écologique
+~ Combien de verres par semaine ? « Un ou deux », sourit-il : quel biais ?
 
 @ r61-v71-lca-139
 = Microcancers de la thyroïde multipliés par dix, mortalité stable : quel phénomène ? ⇒ Surdiagnostic
 ~ Incidence en flèche, décès inchangés après un dépistage : que penser ?
 ~ Homme de 82 ans, petit cancer de prostate indolent trouvé par PSA : quel phénomène ?
 - Contamination / Interaction / Biais d’attrition
+~ Lésions trouvées qui n’auraient jamais parlé : quel phénomène ?
 
 @ r61-v71-lca-140
 = Pourquoi le tirage au sort autorise-t-il une conclusion causale ? ⇒ Groupes comparables
@@ -4298,6 +4317,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Quel défaut partagent l’alternance et la date de naissance paire ou impaire ?
 ~ « Les patients du lundi reçoivent A, ceux du mardi B » : quelle faille ?
 - Analyse aveugle / Marge trop large / Censure tardive
+~ Dossiers pairs dans un bras, impairs dans l’autre : quel problème ?
 
 @ r61-v71-lca-143
 = Groupes d’âges différents dans une cohorte : quel outil corrige l’analyse ? ⇒ Ajustement multivarié
@@ -4311,48 +4331,56 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Que ne corrige aucun modèle statistique ?
 ~ SNDS, deux millions de patients, tabagisme absent de la base : quelle limite ?
 - Erreurs de titre / Actes facturés / Âge et sexe
+~ Cohorte ajustée sur vingt variables : quelle limite demeure ?
 
 @ r61-v71-lca-145
 = Femmes sous hormones davantage suivies, plus de cancers trouvés : quel biais ? ⇒ Biais de détection
 ~ Quel biais naît d’une surveillance plus serrée dans un groupe ?
 ~ Bras traité échographié chaque mois, bras témoin chaque année : quel biais ?
 - Biais de langue / Biais de survie / Biais écologique
+~ Groupe exposé examiné deux fois plus souvent : quel biais ?
 
 @ r61-v71-lca-146
 = Témoins choisis parmi des malades eux aussi exposés : quel effet ? ⇒ Association sous-estimée
 ~ Témoins trop souvent exposés : dans quel sens se trompe-t-on ?
 ~ Alcool et cancer du foie, témoins hospitalisés pour pancréatite : quel effet ?
 - Association inversée / Association sans changement / Suivi rallongé
+~ Cas-témoins : les témoins partagent l’exposition des cas. Quel effet sur l’odds ratio ?
 
 @ r61-v71-lca-147
 = ROBINS-I : quelles études évalue-t-il ? ⇒ Études non randomisées
 ~ Quel type d’étude passe par la grille ROBINS-I ?
 ~ Revue systématique de huit cohortes : à quelles études s’applique la grille retenue ?
 - Études animales / Cas cliniques / Études qualitatives
+~ Essai sans tirage au sort : à quoi sert la grille ROBINS-I ?
 
 @ r61-v71-lca-148
 = Exposition mal notée au hasard dans les deux groupes : quel effet ? ⇒ Association atténuée
 ~ Des erreurs de mesure identiques chez malades et témoins : que devient le lien ?
 ~ Tabagisme noté de travers une fois sur cinq, partout : quel effet ?
 - Association doublée / Association prouvée / Temps immortel
+~ Erreur de classement non différentielle : dans quel sens va le résultat ?
 
 @ r61-v71-lca-149
 = Étude limitée aux hospitalisés, lien artificiel entre deux maladies : quel biais ? ⇒ Biais de collision
 ~ Quel biais explique le paradoxe de Berkson ?
 ~ Diabète et cholécystite liés à l’hôpital, pas en ville : quel biais ?
 - Biais de mémorisation / Biais d’attrition / Biais de confirmation
+~ Paradoxe de Berkson : quelle famille de biais ?
 
 @ r61-v71-lca-150
 = Meilleur pour les petits et les gros calculs, moins bon au total : quel nom ? ⇒ Paradoxe de Simpson
 ~ Quelle inversion disparaît quand on analyse par gravité ?
 ~ Hôpital A meilleur dans chaque service, mais mortalité globale plus haute : quel nom ?
 - Effet plateau / Règle de Bayes / Paradoxe de l’obésité
+~ Le sens de l’association change quand on regroupe les strates : quel nom ?
 
 @ r61-v71-lca-151
 = TEP généralisée, survie améliorée à chaque stade sans nouveau traitement : quel phénomène ? ⇒ Will Rogers
 ~ Comment un meilleur bilan d’extension embellit-il tous les stades ?
 ~ Survie des stades II et III en hausse depuis l’arrivée d’un scanner performant : quel phénomène ?
 - Hardy-Weinberg / Pygmalion / Bradford Hill
+~ Bilan d’extension plus performant, chaque stade va mieux : quel nom ?
 
 @ r61-v71-lca-152
 = Médecin qui ne retient que les signes en faveur de sa première idée : quel biais ? ⇒ Biais de confirmation
@@ -5481,6 +5509,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Que teste-t-on en comptant les disparus du bras traité comme des échecs ?
 ~ Scénario le plus défavorable, p reste à 0,01 : quelle qualité est montrée ?
 - Originalité du travail / Rapidité du suivi / Respect du budget
+~ Hypothèses changées une à une, conclusion stable : que voulait-on vérifier ?
 
 @ r61-v71-lca-325
 = 300 inclus, 75 sans nouvelles : que penser des résultats ? ⇒ Très douteux
@@ -5494,6 +5523,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Quel score estime la probabilité de recevoir le traitement ?
 ~ Appariement de 2 000 opérés à 2 000 non opérés semblables : quel score ?
 - Score de Jadad / Score de risque polygénique / Score QALY
+~ Étude observationnelle : quel score rend les groupes comparables ?
 
 @ r61-v71-lca-327
 = Questionnaire distribué au marché un mardi matin : qui sera sous-représenté ? ⇒ Actifs et jeunes
@@ -5514,6 +5544,7 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Quel outil Cochrane évalue les essais randomisés ?
 ~ Feux verts, jaunes, rouges en cinq colonnes, douze essais : quel outil ?
 - PRISMA / STROBE / CARE
+~ Randomisation, écarts, données manquantes : quel outil les juge dans un essai ?
 
 @ r61-v71-lca-330
 = Marge à 4 points, IC de la perte de − 1 à + 3 : que conclure ? ⇒ Non-infériorité démontrée
@@ -5823,12 +5854,14 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Quel calcul résume la probabilité de recevoir le traitement ?
 ~ Opérés et non opérés d’un registre, profils très différents : quel outil ?
 - Test de concordance / Taux de létalité / Méthode Delphi
+~ Registre de prothèses : quel outil statistique imite un tirage au sort ?
 
 @ r61-v71-lca-378
 = Test excellent en service spécialisé, médiocre en ville : quel biais l’explique ? ⇒ Biais de spectre
 ~ Quel biais gonfle la sensibilité quand on n’étudie que des formes sévères ?
 ~ BNP évalué sur des œdèmes pulmonaires et des sportifs : quel biais ?
 - Biais de lecture / Biais de performance / Biais d’indication
+~ Sensibilité excellente chez des malades graves seulement : quel biais ?
 
 @ r61-v71-lca-379
 = Remplacer OR par AND dans une équation : quel effet sur les résultats ? ⇒ Diminution

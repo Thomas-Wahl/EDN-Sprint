@@ -209,6 +209,7 @@
 ~ Quelle famille fait perdre du poids aujourd’hui ?
 ~ Sémaglutide et liraglutide : quelle classe contre l’obésité ?
 - Inhibiteurs de la pompe à protons / Laxatifs osmotiques
+~ IMC à 41, régime et sport insuffisants : quelle classe injectable proposer ?
 
 @ r61-obes-i-epi1
 = Obésité en France : données ? ⇒ Environ 17 % des adultes obèses ; Près de la moitié en surpoids ou obèses ; Plus fréquente chez les défavorisés ; Hausse surtout des obésités sévères
@@ -788,6 +789,7 @@ x La génétique y est étrangère ⇄ La génétique y prédispose
 ~ Enceinte à risque de diabète : que doser au début ?
 ~ Premier trimestre et risque de DG : quel examen ?
 - Glycémie postprandiale / Insulinémie
+~ IMC à 31, enceinte de 7 semaines : quel dosage de dépistage ?
 
 @ r61-dgest-h-lt1
 = Après un diabète gestationnel : examen de dépistage en post-partum ? ⇒ HGPO 75 g ou glycémie à jeun
@@ -4752,6 +4754,7 @@ x Le sel protège des calculs ⇄ Trop de sel favorise les calculs
 = Hypocalcémie confirmée : dosages d’orientation ? ⇒ PTH ; Magnésémie ; 25-OH vitamine D ; Phosphatémie
 ~ Calcium bas confirmé : que doser ensuite ?
 ~ Hypocalcémie : quel bilan pour trouver la cause ?
+~ Crampes et signe de Trousseau, calcémie corrigée basse : quel bilan étiologique ?
 
 @ r61-el-o3-hypk1
 = Associer chaque organe à sa manifestation d’hypokaliémie ⇒ Appariement
@@ -4829,6 +4832,7 @@ x Le sel protège des calculs ⇄ Trop de sel favorise les calculs
 = Hypokaliémie : manifestations ? ⇒ Faiblesse musculaire ; Constipation ; Polyurie ; Troubles du rythme
 ~ Manque de potassium : quels signes ?
 ~ Hypokaliémie : comment se manifeste-t-elle ?
+~ Kaliémie à 2,6 après des vomissements : que ressent le patient ?
 
 @ r61-el-p-hk2
 = Profil rénine-aldostérone d’une hypokaliémie rénale : appariez. ⇒ Appariement
@@ -7970,6 +7974,7 @@ x Un bébé trop calme a rarement mal ⇄ Un bébé trop calme peut avoir très 
 = Associez chaque examen de seconde intention à son indication. ⇒ Manométrie → endoscopie normale, trouble moteur
 ~ Dysphagie : quel examen après l’endoscopie ?
 ~ Relie chaque examen complémentaire à sa raison.
+~ Endoscopie normale mais il avale mal : quel examen pour quelle question ?
 
 @ lot-273-07
 = Quelles causes de dysphagie oropharyngée faut-il évoquer ? ⇒ AVC du tronc cérébral ; Sclérose latérale amyotrophique ; Cancer de l’hypopharynx ; Diverticule de Zenker
@@ -8379,6 +8384,7 @@ x La doxylamine est interdite pendant la grossesse ⇄ La doxylamine est possibl
 = Grosse rate : premier bilan sanguin à demander ? ⇒ Hémogramme avec frottis ; Bilan d’hémolyse ; Électrophorèse des protéines sériques ; Bilan hépatique
 ~ Rate augmentée de volume : que demander au laboratoire ?
 ~ Grosse rate inexpliquée : quelle prise de sang ?
+~ Bord de rate palpé sous les côtes : quelles premières analyses ?
 
 @ r61-splm-r-cli1
 = Splénomégalie : technique de palpation ? ⇒ Décubitus dorsal puis latéral droit ; De la fosse iliaque gauche vers l’hypochondre ; Mesure du débord costal
@@ -8996,6 +9002,7 @@ x La doxylamine est interdite pendant la grossesse ⇄ La doxylamine est possibl
 ~ Femme qui se gratte, PAL haute : quel anticorps ?
 ~ CBP : quel anticorps la signe ?
 - Anti-TPO / Anti-CCP
+~ 52 ans, prurit, fatigue, phosphatases alcalines élevées : quel anticorps chercher ?
 
 @ r61-ict-gilbert
 = Ictère modéré à bilirubine libre, majoré par le jeûne, bilan hépatique normal : diagnostic ? ⇒ Maladie de Gilbert
@@ -10294,6 +10301,7 @@ x Un calcul de la vésicule en est la cause habituelle ⇄ Un calcul de la vési
 = Associer chaque examen à la cause de cirrhose recherchée. ⇒ Appariement
 ~ D’où vient la cirrhose : quel examen, quelle maladie ?
 ~ Relie chaque examen à la maladie cherchée.
+~ Bilan étiologique d’une cirrhose : que cherche chaque examen ?
 
 @ r61-cir-r3-cut1
 = Cirrhose : angiomes stellaires, érythrose palmaire et hippocratisme digital, vrai ou faux ? ⇒ Vrai/Faux
@@ -12173,6 +12181,7 @@ x Un amaigrissement en fait partie ⇄ Un amaigrissement fait chercher autre cho
 = Diarrhée aiguë du nourrisson : critères d’hospitalisation ? ⇒ Perte de poids ≥ 10 % ; Échec de la réhydratation orale ; Surveillance familiale peu fiable ; Débit de selles très important
 ~ Bébé avec diarrhée : quand l’hospitaliser ?
 ~ Gastroentérite du nourrisson : quels critères pour l’hôpital ?
+~ Cinq mois, couches pleines toutes les heures : quels critères le gardent à l’hôpital ?
 
 @ r61-diar-o-sro1
 = Déshydratation légère à modérée de l’enfant : vrai ou faux ? ⇒ Évaluer
@@ -12909,6 +12918,7 @@ x Des diverticules sans symptôme s’opèrent ⇄ Des diverticules sans symptô
 ~ Thrombose hémorroïdaire externe : que sais-tu ?
 ~ Thrombose douloureuse à la marge anale : vrai ou faux ?
 + Elle guérit spontanément en une à trois semaines ⇄ Elle expose à une embolie pulmonaire
+~ Boule bleutée et très douloureuse de l’anus : vrai ou faux ?
 
 @ r61-hemr-x2-ttt1
 = Maladie hémorroïdaire, traitement : vrai ou faux ? ⇒ Vrai/Faux
@@ -13031,6 +13041,7 @@ x Des diverticules sans symptôme s’opèrent ⇄ Des diverticules sans symptô
 ~ Garçon : boule de l’aine qui rentre et ne laisse pas passer la lumière. Diagnostic ?
 ~ Grosseur qui descend dans la bourse quand il pleure, réductible : que suspecter ?
 - Varicocèle / Kyste épididymaire
+~ Aine d’un garçon de 2 ans gonflée aux pleurs, lampe sans effet : quel diagnostic ?
 
 @ r61-hern-r-enf1
 = Hernie inguinale de l’enfant, délai opératoire : vrai ou faux ? ⇒ Évaluer
@@ -14603,6 +14614,7 @@ x Un bilan sanguin normal élimine un cancer ⇄ Un bilan sanguin normal n’él
 = Quels éléments réunir avant de décider du traitement d’un cancer ? ⇒ Preuve histologique ; Bilan d’extension pour le stade TNM ; Indice de performance OMS ; Évaluation des comorbidités
 ~ Cancer : que faut-il savoir avant de choisir le traitement ?
 ~ Avant la RCP : quels éléments réunir ?
+~ Dossier présenté en RCP demain : quelles pièces y mettre ?
 
 @ lot-294-04
 = Quels facteurs augmentent l’efficacité des rayonnements sur les cellules tumorales ? ⇒ Bonne oxygénation tumorale ; Cellules en phase G2-M ; Chimiothérapie radiosensibilisante ; Respect de l’étalement prévu
@@ -14643,6 +14655,7 @@ x Un bilan sanguin normal élimine un cancer ⇄ Un bilan sanguin normal n’él
 = Type de traitement et objectif : appariez. ⇒ Appariement
 ~ Avant, après ou sans chirurgie : à quoi sert chaque traitement ?
 ~ Relie chaque traitement du cancer à son but.
+~ Néoadjuvant ou adjuvant : quel objectif pour chaque type de traitement ?
 
 @ r61-tcan-n-lys1
 = Syndrome de lyse : anomalies biologiques ? ⇒ Hyperkaliémie ; Hyperphosphatémie ; Hyperuricémie ; Hypocalcémie
@@ -14792,6 +14805,7 @@ x Un bilan sanguin normal élimine un cancer ⇄ Un bilan sanguin normal n’él
 = Associe chaque complication des traitements à sa prise en charge. ⇒ Nausées : sétron et aprépitant ; mucite : bains de bouche ; neutropénie fébrile : antibiotiques
 ~ Effets des traitements du cancer : que donner contre chacun ?
 ~ Relie chaque effet secondaire à son remède.
+~ Nausées, mucite, fièvre d’aplasie : quel traitement pour chaque effet ?
 
 @ lot-295-10
 = Classe les phases du parcours de soins en cancérologie. ⇒ Diagnostic, annonce, traitement, après-cancer, éventuelle rechute, palliatif
@@ -18017,6 +18031,7 @@ x Le seuil de 25 s’applique à 5 ans ⇄ Les seuils dépendent de l’âge et 
 ~ Douleur en coup de poignard et ulcère : vrai ou faux ?
 + Un pneumopéritoine est visible au scanner ⇄ Un iléus biliaire est visible au scanner
 + H. pylori est recherché ⇄ Une gastrectomie totale est faite
+~ Ventre de bois après des anti-inflammatoires : vrai ou faux ?
 
 @ r61-cnst-j3-rhd1
 = Règles hygiéno-diététiques de la constipation : vrai ou faux ? ⇒ Vrai/Faux
@@ -19378,6 +19393,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Ulcère duodénal perforé : quelle opération ?
 ~ Péritonite par ulcère perforé : que fait le chirurgien ?
 - Duodéno-pancréatectomie / Colostomie de décharge / Embolisation artérielle
+~ Pneumopéritoine sur ulcère : quel geste opératoire ?
 
 @ r61-ugd-z2-end1
 = Douleur ulcéreuse typique sans gravité : examen ? ⇒ Endoscopie programmée avec biopsies
@@ -20343,6 +20359,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Colique néphrétique : vrais énoncés ? ⇒ Douleur sans position antalgique ; Irradiation vers les organes génitaux ; Scanner sans injection ; Drainage urgent si fièvre
 ~ Que sait-on de la colique néphrétique ?
 ~ Calcul urétéral douloureux : quelles affirmations sont justes ?
+~ Il se tord sur le brancard, flanc droit : que sait-on de sa colique ?
 
 @ lot-299-05
 = Tableaux cliniques devant faire évoquer une tumeur intracrânienne ? ⇒ Crise d’épilepsie inaugurale ; Déficit d’installation progressive ; Hypertension intracrânienne ; Troubles du comportement
@@ -20658,16 +20675,19 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Quels sont les mécanismes de diarrhée chronique ? ⇒ Motrice ; Osmotique ; Malabsorption ; Sécrétoire ; Lésionnelle
 ~ Diarrhée chronique : quels grands mécanismes ?
 ~ Comment classe-t-on les diarrhées chroniques par mécanisme ?
+~ Trois mois de selles liquides : quels grands types de mécanismes envisager ?
 
 @ edn-263-flash
 = Éléments faisant évoquer une sténose de l’artère rénale ? ⇒ HTA résistante ; Œdème pulmonaire flash ; Insuffisance rénale aiguë sous IEC ; Asymétrie de taille des reins
 ~ HTA : quels indices font chercher une sténose artérielle rénale ?
 ~ Artère rénale rétrécie : quels éléments la suggèrent ?
+~ Fumeur artéritique à la tension indomptable : quels indices de sténose rénale ?
 
 @ lot-285-08
 = Examens biologiques systématiques devant une diarrhée chronique ? ⇒ TSH ; IgA anti-transglutaminase et IgA totales ; Ferritine, folates et vitamine B12 ; Albuminémie
 ~ Diarrhée depuis deux mois : quelles analyses de base ?
 ~ Diarrhée chronique : quel premier bilan sanguin ?
+~ Selles molles depuis sept semaines : quelles analyses prescrire d’emblée ?
 
 @ r61-tcan-a3-ki1
 = Traitements anticancéreux : complications urgentes ? ⇒ Neutropénie fébrile ; Thrombose sur chambre implantable ; Extravasation
@@ -22871,6 +22891,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Cause digestive ou extradigestive de vomissements ? ⇒ Hypercalcémie : extradigestive
 ~ Adulte qui vomit : cause digestive ou non ?
 ~ Trie ces causes de vomissements : digestives ou extradigestives.
+~ Vomissements depuis deux jours : le tube digestif est-il en cause ?
 
 @ r61-vomi-aigu-chronique
 = Vomissements : orientation aiguë ou chronique ? ⇒ Gastroparésie diabétique : chronique
@@ -28668,102 +28689,119 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Pourquoi une tumeur au-dessus de la selle turcique fait-elle grossir ?
 ~ Fille de 11 ans, 25 kg pris en un an après chirurgie cérébrale : quel mécanisme ?
 - Résistance à l’insuline primitive / Malabsorption / Hypercorticisme surrénalien
+~ Prise de poids massive après une tumeur suprasellaire : quelle explication ?
 
 @ r61-v71-257-27
 = Syndrome néphrotique majeur : quel mot pour œdèmes, ascite et épanchement pleural ? ⇒ Anasarque
 ~ Quel mot désigne une infiltration hydrique de tout le corps ?
 ~ Albumine à 12, ventre tendu, scrotum gonflé, souffle court : quel terme ?
 - Éléphantiasis / Angiœdème / Érythermalgie
+~ Œdèmes jusqu’au thorax, ascite et plèvres pleines : comment dit-on ?
 
 @ r61-v71-257-28
 = Flushs et chevilles gonflées sous amlodipine : quel mécanisme ? ⇒ Vasodilatation artériolaire
 ~ Pourquoi une dihydropyridine fait-elle gonfler les pieds ?
 ~ Chevilles gonflées un mois après la nicardipine, cœur et rein sains : quel mécanisme ?
 - Insuffisance veineuse aiguë / Fuite urinaire de protéines / Réaction allergique
+~ Lercanidipine et pieds enflés le soir : quel mécanisme ?
 
 @ r61-v71-298-31
 = Quel carcinome du cavum naît chez des patients du bassin méditerranéen ? ⇒ UCNT
 ~ Cancer lié à l’EBV en Asie du Sud-Est : quel type histologique ?
 ~ Tunisien de 40 ans, otite séreuse d’un seul côté, ganglion haut : quel type ?
 - Carcinome basocellulaire / Chondrosarcome / Carcinome à petites cellules
+~ Ganglion du cou et EBV positif : quel type de carcinome du cavum ?
 
 @ r61-v71-298-32
 = Cancer de l’ébéniste : quelle exposition est en cause ? ⇒ Poussières de bois
 ~ Quelle exposition fait dépister les fosses nasales après 30 ans de métier ?
 ~ Menuisier à la retraite, narine bouchée et saignante : quelle exposition ?
 - Peintures au plomb / Résines époxy / Farines de céréales
+~ Adénocarcinome de l’ethmoïde reconnu en tableau 47 : quelle exposition ?
 
 @ r61-v71-264-27
 = MRC sous ARA2 et spironolactone : quel dosage surveiller surtout ? ⇒ Kaliémie
 ~ Quel ion bloque l’escalade des bloqueurs du système rénine ?
 ~ DFG à 28, valsartan doublé la semaine passée, jambes molles : que doser ?
 - Bicarbonatémie / Magnésémie / Glycémie
+~ Double blocage du système rénine : quel ion peut arrêter le cœur ?
 
 @ r61-v71-264-28
 = Gastro-entérite sévère : que faire d’un ARA2 chez un insuffisant rénal ? ⇒ Le suspendre
 ~ Que faire d’un diurétique pendant une forte canicule avec diarrhée ?
 ~ MRC, dix selles depuis hier, PAS à 95 : que devient son irbésartan ?
 - Le fractionner en trois / Le poursuivre à l’identique / Le perfuser
+~ Vomissements répétés chez un malade sous IEC : que faire du comprimé ?
 
 @ r61-v71-279-70
 = Cirrhose et pancytopénie modérée : quel mécanisme ? ⇒ Hypersplénisme
 ~ Pourquoi une grosse rate fait-elle baisser les plaquettes ?
 ~ Plaquettes à 70 G/L, leucocytes à 3, rate à 17 cm : quel mécanisme ?
 - Coagulation disséminée / Envahissement de la moelle / Purpura immunologique
+~ Rate énorme, trois lignées un peu basses : comment l’expliquer ?
 
 @ r61-v71-279-71
 = TP bas, facteur V normal, selles décolorées : quelle cause ? ⇒ Cholestase
 ~ Quelle situation empêche d’absorber la vitamine K faute de bile ?
 ~ Ictère nu, TP à 45 % remonté à 90 % après une ampoule : quelle cause ?
 - Hépatite fulminante / Dysfibrinogénémie / Prise d’héparine
+~ Vitamine K injectée, le TP se normalise : quelle cause d’ictère ?
 
 @ r61-v71-279-72
 = Ascite et diurétiques : quel trouble ionique fait les arrêter ? ⇒ Hyponatrémie
 ~ Quel trouble de dilution assombrit le pronostic d’une cirrhose ?
 ~ Cirrhose Child C, ascite tendue, confusion légère : quel trouble chercher ?
 - Hypermagnésémie / Hyperchlorémie / Alcalose mixte
+~ Natrémie à 122 chez un cirrhotique sous diurétiques : quel trouble ?
 
 @ r61-v71-279-73
 = Quelle cytopénie fait suspecter une hypertension portale ? ⇒ Thrombopénie
 ~ Quelle anomalie de la NFS révèle souvent une cirrhose muette ?
 ~ Bilan d’assurance d’un gros buveur, plaquettes à 98 G/L : quelle cytopénie ?
 - Éosinopénie / Basopénie / Réticulopénie
+~ Prise de sang de routine : quelle lignée basse trahit une fibrose avancée ?
 
 @ r61-v71-279-74
 = Buveur chronique, VGM à 112 et mégaloblastes : quelle vitamine manque ? ⇒ Vitamine B9
 ~ Quelle vitamine des légumes verts manque au buveur dénutri ?
 ~ Alcool et repas sautés, macrocytose, B12 normale : quelle vitamine donner ?
 - Vitamine A / Vitamine K / Vitamine PP
+~ Alcool, alimentation pauvre en légumes, gros globules : que supplémenter ?
 
 @ r61-v71-279-75
 = Cystatine C préférée chez le cirrhotique : pour quelle raison ? ⇒ Masse musculaire réduite
 ~ Pourquoi une créatinine à 70 rassure-t-elle à tort dans une cirrhose ?
 ~ Cirrhotique décharné, créatinine à 60 µmol/L, oligurie : pourquoi se méfier ?
 - Urines trop concentrées / Rein unique / Foie augmenté de volume
+~ Pourquoi la créatinine ment-elle chez un cirrhotique maigre ?
 
 @ r61-v71-279-76
 = Quel dosage se transporte vite au froid devant un coma hépatique ? ⇒ Ammoniémie
 ~ Encéphalopathie hépatique : quel dosage normal fait douter du diagnostic ?
 ~ Cirrhotique confus, scanner normal : quel dosage discute-t-on ?
 - Uricémie / Calcémie / Troponinémie
+~ Coma chez un cirrhotique : quel dosage n’est utile que s’il est normal ?
 
 @ r61-v71-264-29
 = IEC débuté, créatinine en hausse de 15 % : que faire ? ⇒ Poursuivre
 ~ Baisse modérée du DFG après un bloqueur du SRA : quelle conduite ?
 ~ Dix jours de ramipril, DFG de 52 à 47, kaliémie normale : que faire ?
 - Doubler le diurétique / Biopsier le rein / Dialyser
+~ DFG en baisse de 10 % deux semaines après le ramipril : que décider ?
 
 @ r61-v71-260-07
 = Lavage vésical continu sur sonde à trois voies : avec quel liquide ? ⇒ Sérum physiologique
 ~ Quel soluté isotonique rince une vessie qui saigne ?
 ~ Urines rouges à caillots, sonde double courant en place : que brancher ?
 - Mannitol / Gélatine fluide / Glycocolle à 10 %
+~ Poches de trois litres pour rincer une vessie : quel liquide contiennent-elles ?
 
 @ r61-v71-288-07
 = Sang rouge à 55 ans, hémorroïdes visibles : quel examen reste utile ? ⇒ Coloscopie
 ~ Quel examen écarte une tumeur derrière un saignement anal banal ?
 ~ Père opéré du côlon, crise hémorroïdaire à 48 ans : quel examen ?
 - Manométrie / Défécographie / Échographie endoanale
+~ Hémorroïdes traitées, le sang persiste à 58 ans : quel examen proposer ?
 
 @ r61-v71-288-08
 = Après la selle, que fait un porteur d’hémorroïdes de grade 3 ? ⇒ Les réintégrer au doigt
@@ -28776,6 +28814,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quelle conséquence a une anurie par caillots ?
 ~ Hématurie à caillots, plus une goutte d’urine, créatinine à 500 : quelle cause ?
 - Nécrose corticale / Acidose tubulaire / Embolie de cholestérol
+~ Plus d’urines, caillots bilatéraux, créatinine qui flambe : quel diagnostic ?
 
 @ r61-v71-260-09
 = Vessie pleine de caillots : quel geste précède le lavage continu ? ⇒ Décaillotage à la seringue
@@ -28788,12 +28827,14 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quelle cytopénie brutale et isolée suit une prise de clozapine ou de dipyrone ?
 ~ PNN à 0,1 G/L trois semaines après la sulfasalazine : quel diagnostic ?
 - Neutropénie ethnique / Aplasie virale / Syndrome de Felty
+~ Fièvre et ulcères de gorge sous carbimazole : quel diagnostic évoquer ?
 
 @ r61-v71-296-14
 = Agranulocytose immunoallergique : comment sont hémoglobine et plaquettes ? ⇒ Normales
 ~ Comment sont les autres cellules du sang quand les PNN seuls disparaissent ?
 ~ PNN à 0, fièvre, clozapine : que montrent Hb et plaquettes ?
 - Fluctuantes / Doublées / Indosables
+~ PNN effondrés par un médicament : que valent les deux autres lignées ?
 
 @ r61-v71-296-15
 = Fin d’aplasie : quelle cellule annonce la remontée des neutrophiles ? ⇒ Monocyte
@@ -28812,6 +28853,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Neutropénie avec anémie et thrombopénie : quelle orientation ?
 ~ PNN à 0,3, Hb à 7, plaquettes à 20 G/L : vers quoi orienter ?
 - Effet du tabac / Séquestration simple / Carence en vitamine D
+~ PNN bas, mais aussi Hb et plaquettes : vers quelles causes ?
 
 @ r61-v71-251-04
 = Maladie cœliaque étendue avec ecchymoses : quel bilan de coagulation ? ⇒ TP bas, facteur V normal
@@ -28842,45 +28884,53 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel syndrome réunit schizocytes, plaquettes basses et rein défaillant ?
 ~ Trois ans, selles rouges puis teint pâle, une seule miction depuis hier : quel diagnostic ?
 - Syndrome de Reye / Acidocétose / Purpura fulminans
+~ E. coli producteur de shigatoxines : quelle complication guetter chez un petit ?
 
 @ r61-v71-269-18
 = Quelle affection virale bénigne imite l’appendicite ? ⇒ Adénolymphite mésentérique
 ~ Rhinopharyngite et douleur de la fosse iliaque droite, appendice normal : quel diagnostic ?
 ~ Neuf ans, 39 °C, gorge rouge, ventre souple à droite : quel diagnostic ?
 - Torsion de l’épiploon / Iléite tuberculeuse / Invagination chronique
+~ Fosse iliaque sensible, gros ganglions à l’échographie : quel diagnostic ?
 
 @ r61-v71-269-19
 = Enfant de 8 ans : quelle première urgence chirurgicale du ventre ? ⇒ Appendicite aiguë
 ~ Quelle urgence fait migrer la douleur de l’ombilic vers la droite ?
 ~ Dix ans, refuse son goûter, 38,2 °C, saute à peine : quelle urgence ?
 - Volvulus gastrique / Pancréatite / Hernie de Spiegel
+~ Ventre aigu à l’école primaire : quel diagnostic chirurgical en premier ?
 
 @ r61-v71-269-20
 = Écolier avec ventre douloureux et traces dans le slip : quelle cause médicale ? ⇒ Constipation
 ~ Quel trouble du transit cause la plupart des douleurs chroniques de l’enfant ?
 ~ Il se retient à l’école, selles énormes le samedi : quelle cause ?
 - Dyspepsie / Lithiase / Reflux
+~ Enfant qui salit ses sous-vêtements et a mal au ventre : que rechercher ?
 
 @ r61-v71-269-21
 = Accès de pleurs avec pâleur puis accalmie chez un bébé : quelle urgence ? ⇒ Invagination
 ~ Quelle urgence se réduit par un lavement sous contrôle radiologique ?
 ~ Neuf mois, replié par crises, sang dans la couche : quelle urgence ?
 - Hernie inguinale simple / Fissure anale / Poussée dentaire
+~ Boudin palpé et vomissements chez un bébé de huit mois : quelle urgence ?
 
 @ r61-v71-269-22
 = Aménorrhée primaire avec douleurs mensuelles : quel obstacle vaginal ? ⇒ Hymen imperforé
 ~ Quel obstacle retient les règles et bombe à la vulve ?
 ~ 13 ans, seins développés, douleur tous les 28 jours, masse sus-pubienne : quelle cause ?
 - Agénésie des ovaires / Fibrome / Prolapsus
+~ Pubère, jamais réglée, douleurs chaque mois : que montre l’inspection vulvaire ?
 
 @ r61-v71-269-23
 = Quelle maladie de l’enfant fait surveiller la bandelette urinaire pendant six mois ? ⇒ Vascularite à IgA
 ~ Quel nom actuel donne-t-on au purpura rhumatoïde ?
 ~ Sept ans, chevilles gonflées, coliques, taches qui ne s’effacent pas : quel diagnostic ?
 - Leucémie aiguë / Érythème noueux / Fièvre méditerranéenne
+~ Purpura des fesses et des jambes, plaquettes normales, sept ans : quel diagnostic ?
 
 @ r61-v71-269-24
 = Douleurs périombilicales par crises, entre elles tout va bien : quel diagnostic ? ⇒ Migraine abdominale
 ~ Quel trouble périodique du ventre précède souvent des céphalées à l’âge adulte ?
 ~ Six ans, crises de deux heures, blanc et nauséeux, bilan normal : quel diagnostic ?
 - Maladie périodique / Porphyrie / Purpura
+~ Enfant pâle et nauséeux une fois par mois, sans mal de tête : quel diagnostic ?
