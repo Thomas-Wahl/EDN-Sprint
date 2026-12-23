@@ -1482,6 +1482,7 @@ x Le dépistage s’arrête après guérison d’une hépatite C ⇄ Le dépista
 ~ Peut-on affirmer un CHC sans biopsie : sur quel aspect ?
 ~ Scanner d’un cirrhotique : quelle prise de contraste dispense de biopsie ?
 - Remplissage lent en mottes / Bulles d’air
+~ IRM injectée d’un cirrhotique : quelle séquence signe la tumeur sans aiguille ?
 
 @ r61-v69-304-01
 = Nodule du foie sous contraception œstroprogestative : quelle lésion craindre ? ⇒ Adénome
@@ -6460,6 +6461,7 @@ x Le tamoxifène protège de la phlébite ⇄ Le tamoxifène augmente le risque 
 ~ Palper une masse testiculaire : que sais-tu ?
 ~ Examen d’un testicule suspect : vrai ou faux ?
 + La masse est le plus souvent indolore ⇄ La masse est le plus souvent très douloureuse
+~ Bourse lourde et indolore à 28 ans : vrai ou faux ?
 
 @ r61-ttes-n-dem2
 = Tumeur testiculaire : voie de l’orchidectomie ? ⇒ Inguinale
@@ -6624,6 +6626,7 @@ x Des globules blancs normaux écartent le diagnostic ⇄ Les globules blancs pe
 ~ Hémogramme d’une leucémie aiguë : que voit-on ?
 ~ Leucémie aiguë au laboratoire : tri du vrai et du faux.
 + Les plaquettes sont souvent basses ⇄ Les plaquettes sont souvent élevées
+~ 60 % de blastes, Hb à 7 g/dL : vrai ou faux ?
 
 @ r61-lam-u-grav1
 = Suspicion de LAM3 promyélocytaire avec CIVD : traitement à débuter immédiatement ? ⇒ Acide tout-trans-rétinoïque
@@ -8183,6 +8186,7 @@ x Il faut une preuve certaine ⇄ Un doute suffit pour signaler
 = Décision médicale partagée : étapes ? ⇒ Informer sur les options
 ~ Décider avec le patient : quelles étapes, dans l’ordre ?
 ~ Range les temps d’une décision partagée.
+~ Deux traitements possibles, un patient hésitant : comment arriver à un choix commun ?
 
 @ r61-dtp-l-obe1
 = Obésité : antibiotiques, HBPM et DFG, vrai ou faux ? ⇒ Évaluer
@@ -9032,6 +9036,7 @@ x L’alcool est son champ principal ⇄ Les substances psychoactives, hors alco
 = Éléments à prendre en compte pour ajuster une prescription ? ⇒ Clairance de la créatinine ; Grossesse ; Interactions médicamenteuses ; Préférences du patient
 ~ Adapter une ordonnance au patient : que prendre en compte ?
 ~ Quels éléments font modifier une dose ou un médicament ?
+~ Même molécule, deux malades : quels éléments changent la dose ?
 
 @ r61-presc-c3-acces1
 = Cadres dérogatoires de prescription hors AMM ? ⇒ Accès précoce ; Accès compassionnel ; Durée limitée
@@ -9059,6 +9064,7 @@ x L’alcool est son champ principal ⇄ Les substances psychoactives, hors alco
 = Prescription chez le sujet âgé : précautions ? ⇒ Doses initiales réduites ; Clairance de la créatinine ; Éviter les anticholinergiques
 ~ Prescrire après 75 ans : quels réflexes ?
 ~ Ordonnance d’un sujet âgé : quelles prudences ?
+~ Nouvelle ordonnance d’une dame de 87 ans : comment limiter les risques ?
 
 @ r61-presc-h-br1
 = Bénéfice net d’un traitement : vrai ou faux ? ⇒ Exprimé en risque absolu
@@ -10118,12 +10124,14 @@ x Elles améliorent la mémoire ⇄ Elles peuvent troubler la mémoire
 ~ Stent après un infarctus : que sais-tu des antiagrégants ?
 ~ Aspirine et inhibiteur P2Y12 après un SCA : tri du vrai et du faux.
 + Un IPP protège l’estomac à risque ⇄ Un AINS protège l’estomac à risque
+~ Stent actif posé hier, deux antiagrégants : vrai ou faux ?
 
 @ r61-med-c-aep1
 = Lamotrigine : pourquoi une titration très progressive ? ⇒ Risque de toxidermie grave
 ~ Lamotrigine : pourquoi monter la dose semaine après semaine ?
 ~ Quel danger de peau freine l’augmentation de la lamotrigine ?
 - Risque de calcul rénal / Risque de surdité
+~ Syndrome de Stevens-Johnson : quelle crainte impose 25 mg puis une hausse lente ?
 
 @ r61-med-c-aep2
 = Antiépileptiques rendant la contraception hormonale inefficace ? ⇒ Carbamazépine ; Topiramate à forte dose
@@ -10213,6 +10221,7 @@ x Elles améliorent la mémoire ⇄ Elles peuvent troubler la mémoire
 = Associe chaque diurétique à son effet ionique principal ⇒ Appariement des diurétiques et effets ioniques
 ~ Diurétiques : quel effet sur les ions ?
 ~ Relie chaque diurétique au trouble qu’il provoque.
+~ Furosémide, spironolactone, thiazidique : que surveiller sur l’ionogramme ?
 
 @ r61-med-h3-op1
 = Morphine : surdosage et terrain à risque ? ⇒ Accumulation de la morphine-6-glucuronide ; Naloxone titrée IV ; Surveillance prolongée
@@ -10235,6 +10244,7 @@ x Elles améliorent la mémoire ⇄ Elles peuvent troubler la mémoire
 = Associe chaque inhibiteur calcique à son effet indésirable caractéristique ⇒ Appariement des inhibiteurs calciques
 ~ Inhibiteurs calciques : quel effet gênant pour lequel ?
 ~ Relie chaque inhibiteur calcique à son effet indésirable.
+~ Chevilles gonflées, constipation, hypotension brutale : quel inhibiteur calcique ?
 
 @ r61-med-iec
 = Surveillance biologique à l’instauration d’un IEC ? ⇒ Créatinine et kaliémie
@@ -10247,6 +10257,7 @@ x Elles améliorent la mémoire ⇄ Elles peuvent troubler la mémoire
 ~ IEC et sartans : que sais-tu ?
 ~ IEC et sartans : tri du vrai et du faux.
 + Ils peuvent élever la kaliémie ⇄ Ils font baisser la kaliémie
+~ Ramipril et valsartan, interdits et associations : vrai ou faux ?
 
 @ r61-med-insuline
 = Schéma insulinique de référence d’un diabète de type 1 ? ⇒ Basal-bolus
@@ -10302,6 +10313,7 @@ x Elles améliorent la mémoire ⇄ Elles peuvent troubler la mémoire
 ~ Avant une première statine : que demander au laboratoire ?
 ~ Statine prévue, muscles sains : quel bilan de départ ?
 - Créatinine urinaire / Vitamine D
+~ LDL à 2 g/L, atorvastatine demain : quel dosage hépatique prévoir ?
 
 @ r61-med-ov3-aod1
 = FA, clairance de la créatinine à {16-29} mL/min : AOD contre-indiqué ? ⇒ Dabigatran
@@ -10462,6 +10474,7 @@ x Elles soignent la dépression ⇄ Elles ne traitent pas la dépression
 ~ Prescrire un IEC : que sais-tu ?
 ~ IEC et ARA2 : effets et précautions, tri du vrai et du faux.
 + Créatinine contrôlée après le début ⇄ Créatinine contrôlée au bout d’un an
+~ Première ordonnance d’un IEC, effets et surveillance : vrai ou faux ?
 
 @ r61-med-v-aap
 = Associe chaque antiagrégant à son mécanisme. ⇒ Aspirine : COX-1 ; clopidogrel : P2Y12
@@ -10724,6 +10737,7 @@ x Le sport augmente le besoin d’insuline ⇄ Le sport diminue le besoin d’in
 = Associer chaque antiépileptique à son mécanisme principal. ⇒ Appariement
 ~ Antiépileptique : sur quoi agit chacun ?
 ~ Relie le médicament de l’épilepsie à sa cible.
+~ SV2A, sodium, GABA : quel antiépileptique vise cette cible ?
 
 @ r61-v69-330-01
 = 5 mg de prednisone : combien d’hydrocortisone équivalente ? ⇒ 20 mg
@@ -11992,6 +12006,7 @@ x Un lactate normal est attendu ⇄ Un lactate élevé est attendu
 ~ Reconnaître un choc : que sais-tu ?
 ~ Choc : tri du vrai et du faux.
 x Une diurèse normale est la règle ⇄ Une oligurie est fréquente
+~ 105/60, marbrures, lactates à 4 : vrai ou faux ?
 
 @ r61-choc-r-eco1
 = Associer aspect échographique et type de choc ⇒ Associer
@@ -13269,6 +13284,7 @@ x On assoit le blessé pour l’examiner ⇄ On garde le blessé allongé, tête
 = Dent définitive expulsée : quelle conduite immédiate ? ⇒ Réimplantation immédiate
 ~ Dent d’adulte tombée après un choc : que faire tout de suite ?
 ~ Incisive définitive arrachée retrouvée intacte : quel geste ?
+~ Chute à vélo à 11 ans, incisive définitive dans la main : que faire ?
 
 @ r61-tf-epistaxis
 = Épistaxis abondante persistante malgré compression : geste suivant ? ⇒ Méchage
@@ -13447,6 +13463,7 @@ x Tout enfant a un scanner ⇄ Le scanner se réserve aux enfants à risque
 ~ Enfant tombé, bien réveillé, aucun critère PECARN : que faire ?
 ~ Bosse sans signe inquiétant chez un enfant : quelle suite ?
 - Radiographie du crâne / EEG
+~ Chute du canapé, 3 ans, joue et mange normalement : scanner, surveillance ou autre ?
 
 @ r61-tf-ov2-lf1
 = Fracture faciale détachant le plateau palatin et l’arcade dentaire maxillaire : type ? ⇒ Le Fort I
@@ -14384,6 +14401,7 @@ x La vision est perdue d’emblée ⇄ La vision est en général conservée
 = Dans quelles situations une IRM cérébrale en urgence est-elle indiquée devant un coma ? ⇒ Suspicion de thrombose basilaire ; Suspicion d’encéphalite herpétique ; Suspicion de thrombophlébite cérébrale ; Coma inexpliqué malgré un scanner normal
 ~ Coma : quand passer par l’IRM ?
 ~ Comateux : quelles hypothèses justifient une IRM immédiate ?
+~ Comateux sans explication : quels diagnostics chercher à l’IRM sans attendre ?
 
 @ r61-coma-b-exa1
 = Coma : examen immédiat au lit ? ⇒ Glycémie capillaire
@@ -16237,6 +16255,7 @@ x Un œdème du visage isolé suffit au diagnostic ⇄ Il faut une atteinte resp
 = Associe chaque grade de réaction anaphylactique à sa description. ⇒ I cutané, II modéré multiviscéral, III menaçant, IV arrêt
 ~ Anaphylaxie : quel grade ?
 ~ Relie chaque grade à ses signes.
+~ Urticaire, hypotension, choc, arrêt : à quel niveau de Ring et Messmer ?
 
 @ r61-anaph-i-pre1
 = Dosage et délai de prélèvement : appariez. ⇒ Appariement
@@ -18807,6 +18826,7 @@ x Un scanner normal à J5 exclut le diagnostic ⇄ Un scanner normal à J5 n’e
 ~ Hémorragie méningée sans choc : quelle cause surtout ?
 ~ Sang dans les espaces méningés, d’un coup : d’où vient-il ?
 - Dissection vertébrale / Trouble de la coagulation
+~ Quelle lésion vasculaire provoque huit hémorragies méningées spontanées sur dix ?
 
 @ r61-hmen-j-lcs1
 = Ponction traumatique : évolution de la coloration sur les tubes successifs ? ⇒ Éclaircissement progressif
@@ -18832,6 +18852,7 @@ x Un scanner normal à J5 exclut le diagnostic ⇄ Un scanner normal à J5 n’e
 ~ Sang méningé et scanner : que sais-tu ?
 ~ Scanner d’une céphalée brutale : tri du vrai et du faux.
 + Quasi toujours positif dans les 6 premières heures ⇄ Souvent négatif dans les 6 premières heures
+~ Céphalée en coup de tonnerre, première imagerie : vrai ou faux ?
 
 @ r61-hmen-nimodipine
 = Objectif de la nimodipine dans l’hémorragie méningée anévrismale ? ⇒ Prévenir l’ischémie liée au vasospasme
@@ -19321,6 +19342,7 @@ x Elle remplace le traitement de l’anévrisme ⇄ L’anévrisme doit être tr
 = Anomalies ECG qui orientent vers une syncope rythmique ? ⇒ BAV du 2e degré Mobitz 2 ; Bloc de branche bifasciculaire ; QT long ; Aspect de Brugada
 ~ Syncope : quel ECG fait suspecter le cœur ?
 ~ Il est tombé : quels tracés accusent le rythme ?
+~ Syncope sans prodrome : quels tracés de repos accusent le rythme ?
 
 @ r61-syn-eeg
 = Examen de première crise épileptique, idéalement dans les 24-48 heures ? ⇒ EEG
@@ -19344,6 +19366,7 @@ x Elle remplace le traitement de l’anévrisme ⇄ L’anévrisme doit être tr
 = Premier traitement d’un état de mal tonico-clonique en préhospitalier sans voie veineuse ? ⇒ Midazolam
 ~ État de mal convulsif sans voie veineuse : quel médicament ?
 ~ SMUR devant des convulsions prolongées, veine impossible : que donner ?
+~ Crise de dix minutes, pas de perfusion possible : quelle benzodiazépine intramusculaire ?
 
 @ r61-syn-f-avi1
 = Syncope à l’effort, frère mort subitement à 30 ans : orientation ? ⇒ Avis cardiologique urgent
@@ -19367,11 +19390,13 @@ x Elle remplace le traitement de l’anévrisme ⇄ L’anévrisme doit être tr
 = Situation de syncope et examen : appariez. ⇒ Appariement
 ~ Syncope : quel examen pour quelle histoire ?
 ~ Relie la syncope à l’examen utile.
+~ Syncopes rares ou à l’effort : quel examen choisir ?
 
 @ r61-syn-gravite
 = Éléments de haut risque d’une syncope imposant une hospitalisation ? ⇒ Syncope en décubitus ; Palpitations précédant la syncope ; Cardiopathie connue ; Mort subite familiale jeune
 ~ Syncope : qu’est-ce qui interdit de rentrer chez soi ?
 ~ Quels éléments d’une syncope font craindre le cœur ?
+~ Il s’est évanoui allongé dans son lit : quels éléments imposent l’hospitalisation ?
 
 @ r61-syn-holter
 = Syncopes récidivantes inexpliquées suspectes d’arythmie : quel enregistrement prolongé ? ⇒ Moniteur ECG implantable
@@ -19445,6 +19470,7 @@ x Elle remplace le traitement de l’anévrisme ⇄ L’anévrisme doit être tr
 = Syncope : anomalies ECG décisives ? ⇒ BAV de haut degré ; Bradycardie < 40/min ; Aspect de Brugada ; QT long
 ~ Syncope : quelles anomalies d’ECG suffisent au diagnostic ?
 ~ ECG après un évanouissement : quels tracés imposent d’agir ?
+~ Chute brutale à 75 ans, ECG immédiat : quelles anomalies expliquent tout ?
 
 @ r61-syn-ov1-vv
 = Syncope chez l’adulte jeune : cause la plus fréquente ? ⇒ Syncope vasovagale
@@ -19600,6 +19626,7 @@ x Le patient ne peut plus travailler ⇄ Seuls certains postes sont interdits
 ~ Vasovagal typique : quel médicament ?
 ~ Jeune qui s’évanouit à la vue du sang : que prescrire ?
 - Pacemaker / Hydrocortisone
+~ Évanouissement bénin d’une collégienne : quel comprimé lui prescrire ?
 
 @ r61-syn-s3-veeg1
 = Crise non épileptique psychogène suspectée : examen de confirmation ? ⇒ Vidéo-EEG
@@ -22544,6 +22571,7 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 = Range chaque résultat urinaire : IRA fonctionnelle ou nécrose tubulaire ? ⇒ Fonctionnelle : FENa < 1 %, Na urinaire bas ; NTA : FENa > 2 %
 ~ Rein mal irrigué ou tubule mort : que disent les urines ?
 ~ Classe chaque résultat d’urines dans l’IRA.
+~ FENa, sodium urinaire, urée : rein fonctionnel ou tubules lésés ?
 
 @ r61-ira-nia
 = IRA, fièvre, éruption, éosinophilie sous antibiotique : quel diagnostic ? ⇒ Néphrite interstitielle aiguë
@@ -23751,6 +23779,7 @@ x Tout abcès simple est hospitalisé ⇄ Un abcès simple se soigne en ambulato
 ~ Mollet gonflé après un plâtre, sans fièvre : que craindre d’abord ?
 ~ Grosse jambe après immobilisation, peau peu rouge : quel diagnostic ?
 - Lymphœdème / Algodystrophie
+~ Botte plâtrée retirée hier, mollet gonflé, 37 °C : quel diagnostic en tête ?
 
 @ r61-gjr-b3-alg1
 = Grosse jambe rouge : diagnostics non infectieux ? ⇒ Eczéma de contact ; Dermite de stase ; Rupture de kyste poplité
@@ -23768,12 +23797,14 @@ x Tout abcès simple est hospitalisé ⇄ Un abcès simple se soigne en ambulato
 = Tableau de grosse jambe et diagnostic évoqué : appariez. ⇒ Appariement
 ~ Relie chaque grosse jambe à sa cause.
 ~ Jambe gonflée : fièvre ou pas, quel diagnostic ?
+~ Rouge et fébrile, ou apyrétique après un plâtre : quelle grosse jambe ?
 
 @ r61-gjr-c-alg2
 = Dermohypodermite avec crépitation : conduite ? ⇒ Avis chirurgical urgent
 ~ Peau de la jambe qui crépite : que faire ?
 ~ Du gaz sous une peau infectée : quelle décision ?
 - Marquage au feutre et retour / Bas de contention
+~ Crépitement sous les doigts, jambe rouge, fièvre : quelle décision sans délai ?
 
 @ r61-gjr-d-fn1
 = Signes évocateurs de dermohypodermite bactérienne nécrosante ? ⇒ Douleur disproportionnée ; Œdème dépassant l’érythème ; Extension rapide malgré le traitement
@@ -25553,6 +25584,7 @@ x La nimodipine remplace la chirurgie ⇄ La nimodipine prévient l’ischémie 
 ~ Somnolence après une surdose d’anxiolytique : vrai ou faux ?
 + Une dépression respiratoire est possible ⇄ Une hypertonie est habituelle
 + Les réflexes sont diminués ⇄ Les convulsions sont habituelles
+~ Vingt comprimés de bromazépam et du vin : vrai ou faux ?
 
 @ r61-iatr-l3-add1
 = Déclaration d’abus et d’usage détourné : vrai ou faux ? ⇒ Vrai/Faux
@@ -25560,6 +25592,7 @@ x La nimodipine remplace la chirurgie ⇄ La nimodipine prévient l’ischémie 
 ~ Signaler un mésusage de psychotrope : vrai ou faux ?
 + Le patient reste anonyme dans la déclaration ⇄ La police reçoit la déclaration
 + La prégabaline est souvent en cause ⇄ L’amoxicilline est souvent en cause
+~ Tampon volé, alprazolam réclamé au comptoir : vrai ou faux ?
 
 @ r61-iatr-o3-add1
 = Abus et usage détourné de médicaments : déclaration, vrai ou faux ? ⇒ Vrai/Faux
@@ -25567,6 +25600,7 @@ x La nimodipine remplace la chirurgie ⇄ La nimodipine prévient l’ischémie 
 ~ Médicament pris hors de son usage : vrai ou faux ?
 + Les médecins ont l’obligation de déclarer ⇄ La mairie reçoit la déclaration
 + Un cas grave est signalé sans délai ⇄ Un cas grave est signalé en fin d’année
+~ Pharmacien témoin d’un usage détourné : vrai ou faux ?
 
 @ r61-iatr-q3-age1
 = Sujet âgé : créatininémie, eau et graisse, modification récente de l’état, vrai ou faux ? ⇒ Vrai/Faux
@@ -25574,6 +25608,7 @@ x La nimodipine remplace la chirurgie ⇄ La nimodipine prévient l’ischémie 
 ~ Prescrire à 85 ans, ce qui change : vrai ou faux ?
 x La demi-vie des benzodiazépines raccourcit ⇄ La demi-vie des benzodiazépines s’allonge
 x La dose initiale est la même qu’à 40 ans ⇄ La dose initiale est réduite
+~ Créatinine à 80 µmol/L chez une dame de 42 kg : vrai ou faux ?
 
 @ r61-mb-x2-abd1
 = Traumatisme abdominal : vrai ou faux ? ⇒ Vrai/Faux
@@ -25581,6 +25616,7 @@ x La dose initiale est la même qu’à 40 ans ⇄ La dose initiale est réduite
 ~ Rate ou foie blessés : vrai ou faux ?
 x Un ventre souple exclut une hémorragie ⇄ Un ventre souple laisse possible une hémorragie
 x L’embolisation est contre-indiquée ⇄ L’embolisation est une option
+~ Coup de guidon et rate fissurée : vrai ou faux ?
 
 @ r61-mb-x2-tho1
 = Traumatisme thoracique : vrai ou faux ? ⇒ Vrai/Faux
@@ -25588,6 +25624,7 @@ x L’embolisation est contre-indiquée ⇄ L’embolisation est une option
 ~ Thorax traumatisé, les traitements : vrai ou faux ?
 x Un bandage serré du thorax aide ⇄ Un bandage serré gêne la ventilation
 x Une fracture de côte s’opère en règle ⇄ Une fracture de côte se traite par antalgique
+~ Hémothorax et volet costal : vrai ou faux ?
 
 @ r61-syn-d3-eeg1
 = EEG devant une perte de connaissance : vrai ou faux ? ⇒ Vrai/Faux
@@ -26921,36 +26958,42 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Tumeur rectale : quelle image juge l’envahissement local ?
 ~ Quel examen évalue le mésorectum ?
 - Scanner cérébral / Cystographie / Scintigraphie osseuse
+~ Adénocarcinome à 6 cm de la marge anale : quelle imagerie locale ?
 
 @ lot-325-12
 = Usage détourné de prégabaline chez un patient : à qui le déclarer ? ⇒ Au CEIP-A
 ~ Prégabaline détournée : quel organisme prévenir ?
 ~ Abus d’un médicament psychoactif : à qui adresser le signalement ?
 - À Santé publique France / À la CPAM / Au conseil départemental
+~ Prégabaline achetée dans la rue : à quel centre écrire ?
 
 @ r61-iatr-a3-ceip1
 = Usage détourné d’un médicament : qui doit le déclarer ? ⇒ Tout professionnel de santé informé
 ~ Qui signale un abus de médicament au CEIP-A ?
 ~ Pharmacodépendance constatée : à qui incombe la déclaration ?
 - Le laboratoire fabricant seul / Le directeur de la CPAM / Le médecin du travail seul
+~ Patient qui sniffe son traitement : quel soignant est tenu de le déclarer ?
 
 @ r61-iatr-age-presentation
 = Sujet âgé, confusion récente : première hypothèse à vérifier ? ⇒ Cause médicamenteuse
 ~ Aîné confus depuis hier : quelle cause vérifier d’abord ?
 ~ Confusion d’apparition rapide à 85 ans : que chercher en premier ?
 - Maladie de Parkinson débutante / Hydrocéphalie chronique / Épilepsie ancienne
+~ 88 ans, désorientée depuis un nouveau comprimé : quelle hypothèse en tête ?
 
 @ r61-iatr-q3-ord1
 = Médicaments à fort risque de détournement : support de prescription ? ⇒ Ordonnance sécurisée
 ~ Morphinique : sur quelle ordonnance le prescrire ?
 ~ Stupéfiant : quel type d’ordonnance ?
 - Ordonnance de transport / Ordonnance orale au téléphone / Bon de commande hospitalier
+~ Oxycodone, morphine, méthadone : sur quel support prescrire ?
 
 @ r61-iatr-r3-ceip1
 = Abus d’une substance psychoactive : organisme destinataire de la déclaration ? ⇒ CEIP-A (addictovigilance)
 ~ Où déclarer une pharmacodépendance ?
 ~ Signaler l’abus d’un psychotrope : quel destinataire ?
 - Centre antipoison seul / Haute Autorité de santé / Assurance maladie
+~ Dépendance à un antitussif codéiné : quel centre avertir ?
 
 @ r61-tf2-lefort-exam
 = Examen d’imagerie devant une fracture de Le Fort ? ⇒ Scanner craniofacial
@@ -27537,6 +27580,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Facteurs de risque d’adénocarcinome gastrique ? ⇒ Helicobacter pylori ; Maladie de Biermer ; Alimentation riche en sel ; Mutation de CDH1
 ~ Qui risque un cancer de l’estomac ?
 ~ Cancer gastrique : quels facteurs l’augmentent ?
+~ Salaisons, infection, gastrite auto-immune : quels terrains mènent au cancer gastrique ?
 
 @ lot-322-04
 = Quelles particularités imposent d’adapter les médicaments chez la personne âgée ? ⇒ Adapter à la clairance de la créatinine ; Commencer à faible dose ; Réévaluer et déprescrire ; Éviter les anticholinergiques
@@ -27673,41 +27717,49 @@ x La dilution est faible ⇄ La dilution est extrême
 = Cancer du côlon : bilan initial ? ⇒ Scanner thoraco-abdomino-pelvien injecté ; Coloscopie complète ; IRM hépatique si doute
 ~ Tumeur colique prouvée : que comporte le bilan ?
 ~ Cancer colique : quels premiers examens demander ?
+~ Adénocarcinome du sigmoïde découvert ce matin : quel bilan prévoir ?
 
 @ r61-tox-z2-flu1
 = Flumazénil : limites d’emploi ? ⇒ Convulsions si co-intoxication aux tricycliques ; Demi-vie courte avec resédation ; Sevrage brutal chez le dépendant
 ~ Flumazénil : quand s’en méfier ?
 ~ Antidote des benzodiazépines : quelles précautions et limites ?
+~ Coma mixte, plusieurs boîtes vides : pourquoi hésiter devant le flumazénil ?
 
 @ r61-iatr-f3-age1
 = Sujet âgé : classes souvent en cause dans les accidents iatrogènes ? ⇒ Anticoagulants ; Benzodiazépines ; Diurétiques
 ~ Aîné hospitalisé pour effet indésirable : quels médicaments surtout ?
 ~ Iatrogénie gériatrique : quelles classes accuser d’abord ?
+~ Chute, hémorragie, déshydratation après 80 ans : quelles classes sont responsables ?
 
 @ r61-iatr-g3-addv1
 = Médicaments fréquemment détournés en France ? ⇒ Prégabaline ; Tramadol ; Codéine
 ~ Quels médicaments sont détournés de leur usage ?
 ~ Mésusage et trafic : quels médicaments en France ?
+~ Ordonnances volées en pharmacie : quels produits sont recherchés ?
 
 @ r61-iatr-l3-age1
 = Sujet âgé : particularités des effets indésirables médicamenteux ? ⇒ Présentation atypique ; Risque croissant avec le nombre de médicaments ; Chute par hypotension orthostatique
 ~ Effets indésirables après 75 ans : en quoi diffèrent-ils ?
 ~ Iatrogénie de l’aîné : quelles caractéristiques ?
+~ Onze médicaments à 83 ans : comment se manifestent les effets indésirables ?
 
 @ r61-iatr-o3-sa1
 = Sujet âgé : facteurs favorisant les effets indésirables médicamenteux ? ⇒ Polymédication ; Baisse du débit de filtration glomérulaire ; Troubles cognitifs ; Hypoalbuminémie
 ~ Qu’est-ce qui rend un aîné vulnérable aux médicaments ?
 ~ Accidents médicamenteux du grand âge : quels facteurs ?
+~ Même dose à 40 et à 85 ans : pourquoi l’aîné la supporte-t-il moins ?
 
 @ r61-iatr-z2-age1
 = Sujet âgé : modifications favorisant les effets indésirables ? ⇒ Baisse de la filtration glomérulaire ; Volume de distribution modifié ; Sensibilité accrue aux psychotropes
 ~ Quels changements du corps âgé exposent à l’iatrogénie ?
 ~ Vieillissement et pharmacologie : quelles modifications à risque ?
+~ Rein, graisse, cerveau d’un octogénaire : quels changements favorisent l’accident médicamenteux ?
 
 @ r61-mb-e3-rach1
 = Traumatisé suspect du rachis : mesures préhospitalières ? ⇒ Matelas à dépression ; Maintien de la pression artérielle ; Collier cervical
 ~ Accidenté qui a mal au cou : que faire sur place ?
 ~ Rachis suspect avant l’hôpital : quels gestes ?
+~ Motard au sol, nuque douloureuse : comment le protéger avant le transport ?
 
 @ r61-syn-j3-eeg1
 = Perte de connaissance : éléments orientant vers un EEG ? ⇒ Morsure latérale de langue ; Confusion post-critique prolongée ; Mouvements tonico-cloniques
@@ -29084,16 +29136,19 @@ x La dilution est faible ⇄ La dilution est extrême
 = Associer chaque localisation de cancer colorectal à son bilan d’imagerie ⇒ Appariement
 ~ Cancer colorectal : quel examen pour chaque extension ?
 ~ Relie chaque question du bilan colorectal à son imagerie.
+~ Extension à distance ou locale d’une tumeur rectale : quel examen ?
 
 @ r61-tox-l3-tx1
 = Associer chaque toxidrome à ses signes ⇒ Appariement
 ~ Intoxications : quels signes pour chaque toxidrome ?
 ~ Relie chaque syndrome toxique à son tableau.
+~ Myosis, coma calme, peau sèche : quel toxidrome reconnaître ?
 
 @ r61-tox-q3-oth1
 = Relier chaque toxique à sa présentation ou à sa mesure clé ⇒ Appariement
 ~ Quel tableau ou quel geste pour chaque toxique ?
 ~ Relie chaque intoxication à son élément marquant.
+~ Barbituriques ou benzodiazépines : quel élément marque chaque intoxication ?
 
 @ r61-sca-q3-fon1
 = Angor stable : relier chaque objectif au traitement de fond ⇒ Appariement
@@ -29800,6 +29855,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Classez chaque situation : contre-indique la sonde urétrale ou le cathéter sus-pubien ? ⇒ Prostatite aiguë → pas de sonde urétrale
 ~ Sonde urétrale ou cathéter sus-pubien : lequel est interdit ?
 ~ Rétention d’urine : quel drainage contre-indique chaque situation ?
+~ Prostatite, traumatisme et globe vésical : quelle voie de drainage est proscrite ?
 
 @ lot-322-13
 = Classez chaque interaction : pharmacocinétique ou pharmacodynamique ? ⇒ Inhibition du CYP3A4 → pharmacocinétique
@@ -34882,30 +34938,35 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Moins de 2 % de risque de malignité à la mammographie : que proposer ?
 ~ Opacité ronde régulière classée ACR 3 à 48 ans : que proposer ?
 - Mastectomie / Marqueur CA 15-3 / Abstention définitive
+~ ACR 3 au dépistage : quelle est la suite ?
 
 @ r61-v71-312-22
 = Image mammaire suspecte : que faut-il avant tout traitement ? ⇒ Prélèvement histologique
 ~ Microcalcifications suspectes au dépistage : quelle étape suivante ?
 ~ Opacité spiculée de 12 mm chez une femme de 58 ans : que demander ?
 - Marqueur CA 15-3 / Scintigraphie osseuse / Antibiotique d’épreuve
+~ ACR 5 à la mammographie : quel examen avant le chirurgien ?
 
 @ r61-v71-312-23
 = Avant 50 ans, quelle partie du cycle préférer pour radiographier les seins ? ⇒ Première moitié
 ~ Seins tendus avant les règles : quand programmer la mammographie ?
 ~ 42 ans, règles le 3 du mois : pour quelle partie du cycle fixer l’examen ?
 - Phase lutéale / Jour de l’ovulation / Fin de cycle
+~ Mammographie d’une femme réglée : quel moment du cycle est le plus confortable ?
 
 @ r61-v71-312-24
 = Que signifie le zéro de la classification ACR ? ⇒ Examen incomplet
 ~ Quelle conclusion impose de rappeler la patiente pour d’autres clichés ?
 ~ Compte rendu « ACR 0 », patiente inquiète : que lui expliquer ?
 - Sein très dense / Appareil défaillant / Anomalie suspecte
+~ ACR 0 : comment interpréter ce résultat ?
 
 @ r61-v71-312-25
 = Quel défaut la mammographie présente-t-elle quand le sein est dense ? ⇒ Sensibilité diminuée
 ~ Femme jeune : pourquoi la mammographie seule rassure-t-elle peu ?
 ~ Masse palpable à 38 ans, mammographie normale : quelle limite de l’examen ?
 - Allergie au contraste / Rayons trop pénétrants / Cliché trop ancien
+~ Seins denses de catégorie D : quelle conséquence pour la mammographie ?
 
 @ r61-v71-312-26
 = Quelle consigne de toilette donner avant une mammographie ? ⇒ Ni crème ni déodorant
@@ -34919,6 +34980,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel aspect des calcifications du sein fait demander une macrobiopsie ?
 ~ Foyer de calcifications à 52 ans, biopsie demandée : quel aspect l’a motivée ?
 - En coquille d’œuf / Cutanées à centre clair / En tasses à thé
+~ Microcalcifications ACR 4 ou 5 : comment sont-elles ?
 
 @ r61-v71-312-28
 = Estrogènes et progestatif : quelle modification radiologique du sein ? ⇒ Densité augmentée
@@ -34937,6 +34999,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Clip mammaire laissé après macrobiopsie : quel but ?
 ~ « On m’a laissé un bout de métal dans le sein » : pourquoi ?
 - Fixer le contraste / Irradier localement / Empêcher l’infection
+~ À quoi sert un clip posé dans une tumeur du sein ?
 
 @ r61-v71-348-33
 = Fièvre et calcul enclavé : quel geste avant de retirer la pierre ? ⇒ Dérivation des urines
@@ -35100,6 +35163,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Avant les compressions, que réalise-t-on chez un enfant sans respiration ?
 ~ 2 ans, inerte, ne respire plus : par quoi le secouriste formé débute-t-il ?
 - Trois chocs successifs / Trente compressions rapides / Deux doses d’amiodarone
+~ Enfant noyé, sorti de l’eau, sans souffle : quel tout premier geste ?
 
 @ r61-v71-331-17
 = Effondrement brutal devant témoins chez un collégien : quelle origine privilégier ? ⇒ Cardiaque
@@ -35118,6 +35182,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Première cause de mort accidentelle estivale du petit enfant ?
 ~ Fête de famille, portillon resté ouvert, 3 ans, inconscient : quel accident ?
 - Chute de hauteur / Morsure / Insolation
+~ Piscine privée et enfant de 2 ans : quel drame la loi veut-elle éviter ?
 
 @ r61-v71-331-20
 = Arrêt pédiatrique : quelle fréquence pour une fibrillation ventriculaire initiale ? ⇒ Moins de 15 %
@@ -35172,6 +35237,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quelle tumeur dépiste-t-on tous les six mois chez un cirrhotique ?
 ~ Hépatite C ancienne, foie bosselé, nodule neuf : quel diagnostic par défaut ?
 - Abcès amibien / Lymphome primitif / Métastase d’un mélanome
+~ Nodule de 3 cm sur foie bosselé, AFP à 600 : quelle tumeur ?
 
 @ r61-v71-304-08
 = Lésion d’un cirrhotique : quel profil en trois temps dispense de biopsie ? ⇒ Hypervascularisation artérielle puis lavage
@@ -35184,6 +35250,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Que cache le plus souvent un nodule d’un organe normal ?
 ~ Échographie pour calculs, nodule de 2 cm, aucun antécédent : que lui dire d’abord ?
 - Tumeur maligne secondaire / Cirrhose débutante / Parasite actif
+~ Incidentalome hépatique sur organe sain : quel est le plus probable ?
 
 @ r61-v71-304-10
 = Quelle tumeur bénigne du foie les œstrogènes font-ils grossir ? ⇒ Adénome
@@ -35262,6 +35329,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quelle nature ont la plupart des tumeurs malignes de cet organe ?
 ~ Colon opéré il y a deux ans, trois nodules nouveaux au foie : quelle nature ?
 - Hépatoblastome / Lymphome primitif / Sarcome
+~ Tumeur maligne du foie en France : quelle nature le plus souvent ?
 
 @ r61-v71-304-21
 = Lésions secondaires du foie avec calcifications : quel tube digestif explorer ? ⇒ Côlon
@@ -35292,6 +35360,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel cliché simple ne jamais différer chez un collégien qui boite la nuit ?
 ~ Handballeuse de 14 ans, mal à la cuisse au repos, tuméfaction : quel premier examen ?
 - IRM cérébrale / Bilan phosphocalcique isolé / Échographie du genou opposé
+~ Mal à la jambe d’un adolescent, nuit et repos compris : par quel cliché commencer ?
 
 @ r61-v71-307-18
 = Prélèvement d’un ostéosarcome hors centre expert : quelle perte de chance ? ⇒ Compromettre la chirurgie conservatrice
@@ -35316,12 +35385,14 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quelle précaution protège la paternité future d’un adolescent traité pour un cancer ?
 ~ 16 ans, Ewing, première cure lundi : quel rendez-vous organiser vendredi ?
 - Vérifier son audition / Arracher ses dents de sagesse / Greffer un rein
+~ Alkylants chez un garçon pubère : que proposer pour sa fertilité ?
 
 @ r61-v71-307-22
 = Ostéosarcome : quel organe reçoit neuf métastases sur dix ? ⇒ Poumons
 ~ Quel organe surveiller par scanner après un ostéosarcome opéré ?
 ~ Un an après une tumeur du fémur, toux et nodules à l’imagerie : quel organe ?
 - Reins / Pancréas / Surrénales
+~ Sarcome d’Ewing opéré : quel organe scanner tous les trois mois ?
 
 @ r61-v71-310-29
 = Cancer masculin en France : quel rang occupe la glande qui sécrète le PSA ? ⇒ Premier
@@ -35442,12 +35513,14 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel signe d’hypoglycémie persiste malgré un bêtabloquant ?
 ~ Chemise trempée à 11 heures, insuline ce matin, 0,48 g/L : quel signe ?
 - Rougeurs / Prurit / Bâillements isolés
+~ Glycémie basse : quel signe cutané l’entourage remarque-t-il ?
 
 @ r61-v71-336-02
 = Suspicion d’AVC chez un patient sous sulfamide : quelle mesure passe avant l’imagerie ? ⇒ Glycémie capillaire
 ~ Quelle mesure au doigt démasque une fausse hémiplégie ?
 ~ Bras droit inerte, sueurs, stylo d’insuline sur la table : quel geste d’abord ?
 - Température / Saturation / Bandelette urinaire
+~ Aphasie soudaine sous insuline : que vérifier en trente secondes ?
 
 @ r61-v71-341-19
 = Sang autour du tronc cérébral et artères normales : quel avenir pour le malade ? ⇒ Excellent
@@ -35460,18 +35533,21 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quelle vérification s’impose devant toute plaie des doigts ?
 ~ Échardes, index gonflé, dernier rappel en 1994 : que vérifier ?
 - Groupe sanguin / Statut VHC / Allergie au latex
+~ Panaris du jardinier : quel statut contrôler dans son dossier ?
 
 @ r61-v71-349-14
 = Doigt rouge sans pus, bains antiseptiques prescrits : quand contrôler ? ⇒ À 48 heures
 ~ Quel délai pour savoir si l’infection du doigt régresse ?
 ~ Vendredi, bord de l’ongle rouge, pas de pus : à quand la prochaine visite ?
 - À 15 jours / Au bout d’un mois / À 7 jours
+~ Panaris au tout début, sans pus : quel délai avant de le revoir ?
 
 @ r61-v71-349-15
 = Infection du doigt : quel signe décide du passage au bloc ? ⇒ Douleur nocturne insomniante
 ~ À quel symptôme reconnaît-on le stade collecté d’une infection de la pulpe ?
 ~ « Ça bat dans mon doigt, je n’ai pas fermé l’œil » : quel symptôme retenir ?
 - Fourmillement au froid / Craquement du poignet / Desquamation indolore
+~ Panaris : quelle plainte annonce qu’il faut inciser ?
 
 @ r61-v71-349-16
 = Infection de la pulpe non soignée : quel os risque l’ostéite ? ⇒ Phalange distale
@@ -35484,6 +35560,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Après excision complète d’une infection du doigt : que prescrire comme antibiotique ?
 ~ Cuisinier de 30 ans, pus évacué au bloc, apyrétique : quelle antibiothérapie ?
 - Six semaines d’amoxicilline / Une cure de quinolones / Deux mois de rifampicine
+~ Panaris excisé en totalité, patient sans terrain : quelle antibiothérapie ensuite ?
 
 @ r61-v71-349-18
 = Collection cutanée à staphylocoque de 7 cm évacuée : quelle molécule en complément ? ⇒ Clindamycine
@@ -35508,3 +35585,4 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Diabétique conscient en malaise : quelle quantité de glucides rapides ?
 ~ Match de tennis, jambes molles, 0,58 g/L, bien éveillé : que lui donner ?
 - Insuline rapide / Boisson light / Fromage et beurre
+~ Malaise hypoglycémique d’un patient conscient : quel apport immédiat ?

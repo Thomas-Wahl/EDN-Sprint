@@ -47,6 +47,7 @@
 = Associe chaque mesure à sa durée maximale initiale (loi de 2022). ⇒ Isolement 12 h, contention 6 h, renouvelables
 ~ Isoler ou attacher : pour combien de temps au plus ?
 ~ Relie chaque mesure à sa durée légale.
+~ Isolement, contention : quelle limite horaire pour la première décision ?
 
 @ r61-agit-d-del1
 = Idée délirante : définition ? ⇒ Croyance erronée, inébranlable
@@ -209,6 +210,7 @@ x Le délire est bien organisé ⇄ Le délire est mal organisé
 = Associe chaque situation au traitement sédatif privilégié. ⇒ Sevrage alcoolique : benzodiazépine ; délire aigu : antipsychotique ; insuffisance respiratoire : pas de BZD
 ~ Agitation : quelle cause, quel calmant ?
 ~ Relie chaque agitation à son traitement.
+~ Sevrage alcoolique ou délire : quel sédatif d’abord ?
 
 @ r61-agit-t3-gly1
 = Patient agité : examen à réaliser immédiatement au lit ? ⇒ Glycémie capillaire
@@ -626,6 +628,7 @@ x Le délire est bien organisé ⇄ Le délire est mal organisé
 = Traitement de fond d’un trouble panique ? ⇒ Thérapie cognitivo-comportementale ; Inhibiteur sélectif de la recapture de la sérotonine ; Poursuite 6 à 12 mois après rémission ; Arrêt des excitants
 ~ Trouble panique : quel traitement de fond ?
 ~ Attaques de panique répétées : que proposer au long cours ?
+~ Peur d’avoir peur depuis six mois : quel traitement au long cours ?
 
 @ r61-panq-f-def1
 = Attaque de panique : durée habituelle de l’épisode ? ⇒ 20 à 30 minutes
@@ -1718,6 +1721,7 @@ x Seuls les dépressifs se suicident ⇄ On peut se suicider sans dépression
 = Associe chaque âge à une cause typique d’occlusion ⇒ Appariement âge et cause d’occlusion
 ~ Du nouveau-né au grand enfant : quelle occlusion ?
 ~ Relie chaque âge à une cause d’occlusion.
+~ Méconium absent ou crises de pleurs : quelle cause selon l’âge ?
 
 @ r61-occ-enfant-pec
 = Occlusion de l’enfant : vrai ou faux ? ⇒ Avis chirurgical pédiatrique urgent ; réhydratation ; sonde gastrique
@@ -1760,6 +1764,7 @@ x Une bouillie barytée orale est l’examen d’entrée ⇄ L’échographie es
 = Signes biologiques de gravité d’une occlusion ? ⇒ Acidose métabolique ; Hyperlactatémie ; Insuffisance rénale aiguë ; Hyperleucocytose
 ~ Occlusion : que montre le sang quand c’est grave ?
 ~ Quels résultats biologiques inquiètent dans une occlusion ?
+~ Ventre distendu depuis trois jours : quels dosages annoncent la souffrance ?
 
 @ r61-occ-gravite-enfant
 = Nouveau-né avec vomissements verts : quelle urgence suspecter ? ⇒ Volvulus sur mésentère commun
@@ -1845,6 +1850,7 @@ x Une bouillie barytée orale est l’examen d’entrée ⇄ L’échographie es
 = Associer chaque âge à une cause d’occlusion de l’enfant. ⇒ Appariement
 ~ Quelle occlusion à quel âge ? Relie.
 ~ Relie chaque petit patient à l’obstacle attendu.
+~ Vomissements verts d’un nouveau-né, ou cris du nourrisson : quelle cause ?
 
 @ r61-occ-s3-tdm1
 = Syndrome occlusif de l’adulte : apports du scanner ? ⇒ Confirmer l’occlusion ; Localiser l’obstacle ; Préciser la cause ; Rechercher une souffrance
@@ -3243,6 +3249,7 @@ x Une réévaluation est prévue à un mois ⇄ Une réévaluation est prévue �
 = Éléments en défaveur d’une appendicite aiguë ? ⇒ Fièvre à 40 °C d’emblée ; Diarrhée abondante ; Leucocytes et CRP normaux après 24 h ; Absence de douleur provoquée
 ~ Qu’est-ce qui fait douter d’une appendicite ?
 ~ Mal au ventre à droite : quels éléments plaident contre l’appendicite ?
+~ Score d’Alvarado bas : quels éléments écartent l’appendicite ?
 
 @ r61-app-d-age1
 = Appendicite du sujet âgé : diagnostic différentiel à éliminer ? ⇒ Cancer du cæcum
@@ -3370,6 +3377,7 @@ x Une diarrhée l’exclut ⇄ Une diarrhée est possible
 ~ Où appuie-t-on pour chercher McBurney ?
 ~ McBurney : quel repère entre l’ombilic et la hanche ?
 - Sous le mamelon droit / Pli de l’aine gauche
+~ Point douloureux de l’appendicite : où le situer sur une ligne ?
 
 @ r61-app-nourrisson
 = Appendicite du nourrisson : vrai ou faux ? ⇒ Rare, trompeuse, souvent perforée au diagnostic
@@ -3403,6 +3411,7 @@ x Une diarrhée l’exclut ⇄ Une diarrhée est possible
 = Complication de l’appendicite et caractéristique : appariez. ⇒ Appariement
 ~ Appendicite compliquée : quel nom, quel aspect ?
 ~ Relie chaque complication à sa description.
+~ Plastron, abcès : que trouve-t-on ?
 
 @ r61-app-r-gro1
 = Appendicite pendant la grossesse : vrai ou faux ? ⇒ Évaluer
@@ -3452,6 +3461,7 @@ x Une diarrhée l’exclut ⇄ Une diarrhée est possible
 ~ Appendice caché derrière le cæcum : quel signe le trahit ?
 ~ Il garde la cuisse pliée et a mal quand on l’étend : quel signe ?
 - Signe de Homans / Signe de Lasègue
+~ Hanche fléchie, extension douloureuse, fièvre : quel est ce signe ?
 
 @ r61-app-s3-rec1
 = Appendicite non compliquée traitée par antibiotiques seuls : principal inconvénient ? ⇒ Récidives fréquentes
@@ -5070,6 +5080,7 @@ x L’IRM ne voit pas les calculs du cholédoque ⇄ La bili-IRM voit les calcul
 ~ Enfant assis, qui bave et étouffe : que faire, ne pas faire ?
 ~ Épiglottite possible : tri du vrai et du faux.
 + Le transport est médicalisé ⇄ Le transport se fait en voiture familiale
+~ Il bave, refuse de boire et penche la tête en avant : vrai ou faux ?
 
 @ r61-dra-f3-enf1
 = Nourrisson qui s’étouffe, toux inefficace et conscient : geste ? ⇒ Claques dans le dos
@@ -5114,6 +5125,7 @@ x On balaye la bouche au doigt à l’aveugle ⇄ On ne retire que ce qu’on vo
 ~ Gaz du sang d’un patient qui étouffe : qu’est-ce qui est grave ?
 ~ Lire des gaz du sang en urgence : tri du vrai et du faux.
 + Une PaO2 inférieure à 60 mmHg est une hypoxémie sévère ⇄ Une PaO2 de 90 mmHg est une hypoxémie sévère
+~ pH à 7,20 et PaCO2 à 70 : vrai ou faux ?
 
 @ r61-dra-gravite
 = Signes de gravité d’une détresse respiratoire aiguë ? ⇒ Balancement thoraco-abdominal ; Cyanose ; Troubles de la conscience ; Battement des ailes du nez
@@ -5201,6 +5213,7 @@ x On balaye la bouche au doigt à l’aveugle ⇄ On ne retire que ce qu’on vo
 ~ Épiglottite : que sais-tu ?
 ~ Dysphagie, bave et fièvre d’un enfant : tri du vrai et du faux.
 + Le vaccin anti-Haemophilus l’a raréfiée ⇄ Le vaccin anti-coqueluche l’a raréfiée
+~ Enfant non vacciné contre Haemophilus, bave et fièvre à 40 °C : vrai ou faux ?
 
 @ r61-dra-neonat
 = Imagerie de première intention d’une détresse respiratoire du nouveau-né ? ⇒ Radiographie thoracique
@@ -8598,6 +8611,7 @@ x La peau abîmée se plâtre sans regarder ⇄ La peau est inspectée avant
 ~ Soignant vacciné et piqué : quel taux d’anticorps rassure ?
 ~ AES et hépatite B : anti-HBs au-dessus de combien ?
 - > 500 UI/L / > 1 UI/L
+~ Infirmière vaccinée, piquée ce matin : quel dosage d’anticorps clôt la question ?
 
 @ r61-aes-f-prev1
 = Prévention des piqûres : emplacement du collecteur à objets piquants ? ⇒ À portée de main
@@ -8762,6 +8776,7 @@ x Une source inconnue interdit le traitement ⇄ Un traitement reste possible si
 ~ Immunoglobulines contre l’hépatite B après une piqûre : quel délai ?
 ~ AES et VHB chez un non-vacciné : quand injecter les immunoglobulines ?
 - Dans les 15 jours / À 6 mois
+~ Étudiant non immunisé, source porteuse du VHB : jusqu’à quand injecter les immunoglobulines ?
 
 @ r61-aes-w-agents
 = Après piqûre avec source virémique, risque de transmission du VHC ? ⇒ ≈ 0,5 à 3 %
@@ -9476,6 +9491,7 @@ x Un cancer du cæcum est hors de cause ⇄ Un cancer du cæcum est recherché
 ~ Soigner un trouble panique au long cours : vrai ou faux ?
 x Une benzodiazépine quotidienne est la base ⇄ Une TCC est la base
 x L’effet d’un ISRS est immédiat ⇄ L’effet d’un ISRS prend quelques semaines
+~ Paroxétine, exposition, benzodiazépine dans le trouble panique : vrai ou faux ?
 
 @ r61-peri-j3-ast1
 = Péritonite asthénique : vrai ou faux ? ⇒ Vrai/Faux
@@ -10151,21 +10167,25 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 = Associer chaque anomalie de consolidation à sa définition. ⇒ Appariement
 ~ Os mal consolidé : que désigne chaque terme ?
 ~ Relie chaque défaut de consolidation à son sens.
+~ Retard, pseudarthrose, cal vicieux : que s’est-il passé dans l’os ?
 
 @ r61-aes-d3-ppe1
 = Paramètre de la prophylaxie post-exposition VIH et valeur : appariez. ⇒ Appariement
 ~ Après un risque VIH : quel délai ou quelle durée ?
 ~ Relie chaque repère du traitement post-exposition à son chiffre.
+~ Quatre heures, quarante-huit heures, vingt-huit jours : que mesure chaque durée ?
 
 @ r61-aes-ppe-delai
 = Associe chaque paramètre du traitement post-exposition à sa valeur. ⇒ Idéal : 4 h ; maximum : 48 h ; durée : 28 jours
 ~ Traitement post-exposition au VIH : à chaque repère son chiffre.
 ~ Risque VIH récent : quels délais pour traiter ?
+~ Trithérapie après un accident d’exposition : quand débuter, combien de jours ?
 
 @ lot-363-13
 = Associe chaque mécanisme à la fracture de l’extrémité inférieure du radius. ⇒ Chute paume en extension : Pouteau-Colles ; poignet en flexion : Goyrand-Smith
 ~ Poignet cassé : quelle fracture selon la chute ?
 ~ Relie chaque mécanisme à la fracture du radius distal.
+~ Tombé sur la paume ou sur le dos de la main : quelle fracture ?
 
 @ r61-occ-d3-img1
 = Suspicion chez l’enfant et imagerie : appariez. ⇒ Appariement
@@ -10344,6 +10364,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 = Traitement post-exposition au VIH recommandé ou non ? ⇒ Recommandé : source VIH+ avec charge virale détectable, exposition significative ; non : source indétectable
 ~ Exposition au VIH : faut-il un traitement préventif ?
 ~ Risque VIH : traitement post-exposition indiqué ou non ?
+~ Piqûre, crachat, rapport non protégé : quand lancer une trithérapie préventive ?
 
 @ edn-360-blebs
 = Pneumothorax spontané primaire ou secondaire ? ⇒ Primaire : poumon sain, homme jeune longiligne fumeur ; secondaire : poumon pathologique
@@ -10379,6 +10400,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 = Classe les étapes de la consolidation osseuse secondaire. ⇒ Hématome inflammatoire, cal mou, cal dur, remodelage
 ~ Os cassé qui se répare : quelles étapes ?
 ~ Ordonne la formation du cal osseux.
+~ De la fracture à l’os solide : quelle succession de tissus ?
 
 @ r61-plat-d3-isch1
 = Ischémie de membre sous plâtre : conduite dans l’ordre ? ⇒ Ordre
@@ -10910,6 +10932,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quel critère digestif du score d’Alvarado concerne l’envie de manger ?
 ~ Adolescent qui refuse son plat préféré et a mal à droite : quel signe a-t-il ?
 - Polyphagie / Méléna / Ictère
+~ Fosse iliaque droite douloureuse : que dit le patient de son appétit ?
 
 @ r61-v71-356-08
 = Fosse iliaque droite sensible : quel geste demander avant même de palper ? ⇒ La toux
@@ -11717,6 +11740,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Fièvre et désunion à la deuxième semaine d’une ostéosynthèse : que craindre ?
 ~ Clou tibial à J10, 39 °C, rougeur et pus : quel diagnostic ?
 - Hématome banal / Syndrome des loges / Cal vicieux
+~ Moins d’un mois après l’ostéosynthèse, plaie rouge et fébrile : que redouter ?
 
 @ r61-v71-362-05
 = Plaque infectée : quels échantillons pour identifier le germe ? ⇒ Prélèvements peropératoires
@@ -11771,6 +11795,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quel mot qualifie une crise faite d’idées noires envahissantes ?
 ~ Appel au 3114, pensées de mort, aucun passage à l’acte : comment le qualifier ?
 - Mutilant / Endeuillé / Survivant
+~ Projet de pendaison sans aucun geste : comment qualifie-t-on ce patient ?
 
 @ r61-v71-353-11
 = Pour chaque suicide en France, combien de gestes non mortels ? ⇒ Environ 20
@@ -11789,6 +11814,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Comment nommer des scarifications faites pour se soulager ?
 ~ Manches longues en été, coupures parallèles, « ça me calme » : quel comportement ?
 - Pathomimie / Trichotillomanie / Conduite ordalique
+~ Coupures superficielles répétées sans désir de mort : quel terme ?
 
 @ r61-v71-353-14
 = Vedette morte par pendaison, vague de gestes semblables : quel phénomène ? ⇒ Suicides par imitation médiatique
@@ -11801,6 +11827,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quel arrêt du transit suit une péritonite ou une colique néphrétique ?
 ~ Colique néphrétique, plus de gaz, ventre ballonné sans douleur en crampes : quel mécanisme ?
 - Bride postopératoire / Invagination / Iléus biliaire
+~ Morphine, hypokaliémie, chirurgie : quel arrêt du transit sans obstacle ?
 
 @ r61-v71-354-37
 = Anses grêles au scanner : quelle largeur devient anormale ? ⇒ 25 mm
@@ -11819,6 +11846,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quel profil de vomissements oriente vers un obstacle près de l’estomac ?
 ~ Bride du premier segment jéjunal, ventre plat : comment sont les vomissements ?
 - Provoqués par la toux / Matinaux et à jeun / Uniquement nocturnes
+~ Occlusion haute du grêle : quel est le rythme des vomissements ?
 
 @ r61-v71-354-40
 = Cæcum à 12 cm après une prothèse de hanche, aucun obstacle : quel nom propre ? ⇒ Ogilvie
@@ -11831,12 +11859,14 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quel obstacle digestif donne des vomissements tardifs ?
 ~ Ventre énorme, arrêt des gaz d’abord, vomissements brunâtres ensuite : quel niveau ?
 - Occlusion du premier duodénum / Hernie hiatale / Gastroparésie
+~ Fécaloïdes au bout de trois jours : à quelle hauteur est l’obstacle ?
 
 @ r61-v71-355-23
 = Hématémèse, pouls à 68 et marbrures : quel médicament fausse l’évaluation ? ⇒ Bêtabloquant
 ~ Quel traitement empêche le cœur d’accélérer malgré une hémorragie ?
 ~ Coronarien qui saigne, 82/50, pouls à 64 : quel médicament prend-il ?
 - Allopurinol / Metformine / Oméprazole
+~ Choc hémorragique sans tachycardie : quel traitement chercher sur l’ordonnance ?
 
 @ r61-v71-355-24
 = Rectorragie peu abondante aux urgences : quel score permet une sortie sans risque ? ⇒ Oakland
@@ -11849,12 +11879,14 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Que provoque l’activation prématurée du trypsinogène ?
 ~ Douleur en barre après un repas arrosé, lipase à 10 N : quel processus ?
 - Nécrose de la rate / Perforation gastrique / Kyste congénital
+~ Lipase libérée dans la glande par un calcul enclavé : quel processus ?
 
 @ r61-v71-358-10
 = Douleur épigastrique typique : quelle lipase confirme sans imagerie ? ⇒ > 3 fois la normale
 ~ Quel multiple de la normale affirme la maladie devant un tableau typique ?
 ~ Barre épigastrique depuis quatre heures, lipase à 900 : quel seuil retenir ?
 - > 1,5 fois la normale / > 20 fois la normale / > 30 fois la normale
+~ Lipasémie : à partir de combien de N le diagnostic est-il posé ?
 
 @ r61-v71-358-11
 = Pancréatites aiguës : quelle proportion évolue vers la nécrose ? ⇒ Environ 20 %
@@ -11867,6 +11899,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quel élément prime sur la taille du décollement ?
 ~ Grand décollement, patient souriant, SpO2 à 98 % : quel critère guide la conduite ?
 - Heure d’arrivée / Marque du drain / Profession
+~ Exsuffler ou attendre : quel critère compte plus que la radiographie ?
 
 @ r61-v71-360-02
 = Toux et désaturation une heure après un drainage aspiratif rapide : quelle complication ? ⇒ Œdème a vacuo
@@ -11885,6 +11918,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quelle lésion du carpe est la plus souvent manquée ?
 ~ Skateur, main en hyperextension, clichés sans anomalie, tabatière exquise : quelle lésion ?
 - Ténosynovite de De Quervain / Rhizarthrose / Kyste synovial
+~ Chute sur la main, douleur sous le pouce, cliché normal : que craindre ?
 
 @ r61-v71-363-05
 = Radius tassé après une chute : quel index chiffre le raccourcissement ? ⇒ Index radio-ulnaire
@@ -11897,12 +11931,14 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quel agent se transmet cent fois plus que le VIH par piqûre ?
 ~ Interne non vacciné, piqûre profonde, patient source polyinfecté : quel virus craindre d’abord ?
 - Virus d’Epstein-Barr / HTLV-1 / Parvovirus
+~ Accident d’exposition au sang : quel virus est le plus transmissible ?
 
 @ r61-v71-366-02
 = Avant tout stage infirmier : quelle protection contre l’hépatite B exiger ? ⇒ Vaccination avec anticorps
 ~ Quelle mesure rend le VHB inoffensif lors d’une piqûre ?
 ~ Aide-soignante piquée, anti-HBs à 250 : qu’est-ce qui la protège ?
 - Désinfection au savon / Sérologie du patient / Dépistage annuel
+~ Étudiant en santé et risque de VHB : quelle prévention est imposée ?
 
 @ r61-v71-353-15
 = Qu’est-ce qui caractérise un geste suicidaire, quelle que soit sa dangerosité ? ⇒ Intention de mourir, même ambivalente
@@ -11915,9 +11951,11 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Qu’explore-t-on par « avez-vous envie d’en finir » ?
 ~ Il imagine sa pendaison tous les soirs sans rien préparer : de quoi s’agit-il ?
 - Hallucinations mortuaires / Angoisse de séparation / Refus de soins
+~ « Idéation » dans un compte rendu de psychiatrie : que faut-il comprendre ?
 
 @ r61-v71-355-25
 = Vaisseau visible, caillot, fond propre : que classe Forrest ? ⇒ Aspect endoscopique de l’ulcère
 ~ Que décrit un « Forrest IIa » dans une hématémèse ?
 ~ Compte rendu : « Forrest Ib au niveau du bulbe ». Que décrit ce stade ?
 - Volume de sang perdu / Présence d’Helicobacter / Degré d’œsophagite
+~ Ia, IIb, III : que décrit la classification de Forrest ?
