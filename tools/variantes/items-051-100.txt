@@ -11,6 +11,7 @@
 = Trouble mictionnel de l’enfant : zones à examiner ? ⇒ Région lombosacrée ; Organes génitaux externes ; Examen neurologique
 ~ Enfant qui urine mal : que faut-il examiner ?
 ~ Trouble mictionnel de l’enfant : où porter l’examen ?
+~ Quels examens cliniques devant un trouble mictionnel de l’enfant ?
 
 @ r61-mict-c3-enu1
 = Énurésie primaire isolée : mécanismes ? ⇒ Défaut d’ADH nocturne ; Capacité vésicale nocturne faible ; Trouble de l’éveil
@@ -26,6 +27,7 @@
 = Éléments de l’enquête clinique devant un trouble mictionnel de l’enfant ? ⇒ Calendrier mictionnel ; Recherche d’une constipation ; Examen de la région lombo-sacrée ; Examen neurologique des membres inférieurs
 ~ Fuites d’urine chez un enfant : comment mener l’enquête ?
 ~ Miction anormale de l’enfant : que rechercher à la consultation ?
+~ De quoi se compose l’enquête devant un trouble mictionnel de l’enfant ?
 
 @ r61-mict-f-enu1
 = Énurésie primaire isolée : âge à partir duquel un traitement est proposé si gêne ? ⇒ 6-7 ans
@@ -60,11 +62,13 @@
 = Trouble mictionnel de l’enfant : éléments d’enquête clinique ? ⇒ Calendrier mictionnel ; Recherche de constipation ; Examen de la région lombosacrée ; Bandelette urinaire
 ~ Enfant aux fuites urinaires : quel premier bilan clinique ?
 ~ Bilan simple d’un trouble mictionnel de l’enfant : que contient-il ?
+~ Fuites chez un enfant : par quoi débute le bilan clinique ?
 
 @ r61-mict-q2-enq1
 = Trouble mictionnel de l’enfant : éléments d’interrogatoire ? ⇒ Âge d’acquisition de la propreté ; Manœuvres de retenue ; Apports hydriques ; Constipation
 ~ Fuites urinaires d’un enfant : que demander aux parents ?
 ~ Trouble mictionnel : quelles questions poser à l’enfant et aux parents ?
+~ Que faire préciser à l’interrogatoire d’un enfant qui urine mal ?
 
 @ r61-mict-q2-ori1
 = Trouble mictionnel de l’enfant : signes d’une cause organique ? ⇒ Anomalie cutanée lombo-sacrée ; Troubles neurologiques des membres inférieurs ; Mictions en plusieurs temps ; Infections urinaires fébriles
@@ -535,6 +539,7 @@ x L’amblyopie se traite mieux à l’adolescence ⇄ L’amblyopie se traite m
 = Retard pondéral précédant le retard statural : quelles causes évoquer ? ⇒ Maladie cœliaque ; Mucoviscidose ; Maladie de Crohn ; Négligence
 ~ Un enfant maigrit puis cesse de grandir : pourquoi ?
 ~ Cassure du poids, puis de la taille : quelles maladies ?
+~ Qu’est-ce qui freine d’abord le poids, ensuite la taille d’un enfant ?
 
 @ lot-053-04
 = Retard statural avec poids conservé : quelles causes rechercher ? ⇒ Déficit en hormone de croissance ; Hypothyroïdie ; Syndrome de Cushing ; Syndrome de Turner
@@ -913,6 +918,7 @@ x L’âge osseux se lit sur la radio du genou droit ⇄ L’âge osseux se lit 
 ~ Enfant qui bascule en marchant, sans douleur : quel mécanisme ?
 ~ Marche dandinante : quelle faiblesse en cause ?
 - Atteinte du cervelet / Blocage de la cheville
+~ D’où vient une boiterie d’équilibration ?
 
 @ r61-boit-e-ponc1
 = Boiterie fébrile, épanchement de hanche à l’échographie : geste ? ⇒ Ponction articulaire
@@ -1117,6 +1123,7 @@ x On attend 48 heures avant d’agir ⇄ C’est une urgence chirurgicale
 = Quand un trouble du sommeil ou de l’alimentation devient-il anormal ? ⇒ Cassure de la courbe de poids ; Ronflement avec pauses respiratoires ; Énurésie secondaire ; Retentissement sur le comportement diurne
 ~ Sommeil ou repas difficiles d’un enfant : quand explorer ?
 ~ Enfant qui dort ou mange mal : quels signes inquiètent ?
+~ Quels éléments rendent pathologique un trouble du sommeil de l’enfant ?
 
 @ r61-dpm-c-pm1
 = Préférence manuelle franche avant 1 an : signification ? ⇒ Déficit moteur controlatéral
@@ -1186,6 +1193,7 @@ x On attend 48 heures avant d’agir ⇄ C’est une urgence chirurgicale
 = Développement du nourrisson : signes d’alerte ? ⇒ Régression des acquisitions ; Asymétrie motrice ; Pas de station assise sans appui à 10 mois
 ~ Quels signes de développement doivent inquiéter chez un bébé ?
 ~ Motricité et acquis d’un bébé : quand s’inquiéter ?
+~ Quels constats alertent sur le développement d’un nourrisson ?
 
 @ r61-dpm-n-tsa2
 = Trouble spécifique des apprentissages : causes à exclure ? ⇒ Déficience intellectuelle ; Déficit sensoriel ; Défaut d’enseignement
@@ -1764,6 +1772,7 @@ x La couleur date un bleu au jour près ⇄ La couleur ne date pas un bleu avec 
 = Syndrome du bébé secoué : situations qui ne reproduisent pas ces lésions ? ⇒ Chute de faible hauteur ; Trajets en voiture ; Tapotements dans le dos
 ~ Bébé secoué : quelles explications ne tiennent pas ?
 ~ Quels gestes du quotidien ne donnent pas ces lésions ?
+~ Quelles circonstances n’expliquent pas les lésions d’un bébé secoué ?
 
 @ r61-mal-t3-pmi1
 = Protection maternelle et infantile : publics pris en charge ? ⇒ Femmes enceintes ; Enfants de moins de 6 ans ; Usagers des centres de santé sexuelle
@@ -1776,6 +1785,7 @@ x La couleur date un bleu au jour près ⇄ La couleur ne date pas un bleu avec 
 ~ Enfant en danger immédiat : à qui écrit le médecin ?
 ~ Bébé secoué hospitalisé : quelle autorité saisir ?
 - Conseil de l’Ordre / Directeur de l’école
+~ Enfant en danger grave : à quelle autorité judiciaire écrire ?
 
 @ r61-mal-t3-umj1
 = Abus sexuel de l’enfant : structure pour l’examen médico-légal ? ⇒ Unité médico-judiciaire
@@ -2084,6 +2094,7 @@ x Un enfant qui se rétracte a menti ⇄ Une rétractation ne prouve pas un mens
 = Lésions associées au syndrome du bébé secoué ? ⇒ Hématome sous-dural ; Hémorragies rétiniennes étendues ; Fractures costales postérieures ; Ecchymoses de préhension
 ~ Bébé secoué : quelles lésions rechercher ?
 ~ Quelles atteintes font suspecter un secouement chez un nourrisson ?
+~ Quelles lésions trouve-t-on chez un bébé secoué ?
 
 @ r61-mal2-sbs-meca
 = Mécanisme des lésions du bébé secoué : vrai ou faux ? ⇒ Accélération-décélération rotatoire, veines ponts, tractions vitréo-rétiniennes
@@ -2886,12 +2897,14 @@ x Une fracture avant l’âge de la marche est banale ⇄ Une fracture avant l�
 ~ Un médecin refuse un patient à la C2S : que peut faire le patient ?
 ~ Refus de soins illégal : à qui se plaindre ?
 - Demande au pharmacien / Lettre au ministère du Travail
+~ Quel recours a un patient refusé à cause de sa couverture sociale ?
 
 @ r61-prc-c3-lhss1
 = Personne sans domicile nécessitant des soins sans hospitalisation : structure ? ⇒ Lits halte soins santé
 ~ Sans-abri malade mais pas assez pour l’hôpital : où l’héberger ?
 ~ Quelle structure soigne et loge un sans-abri malade ?
 - Hôpital de jour / Hébergement chez un tiers rémunéré
+~ Où soigner une personne sans abri qui ne relève pas de l’hôpital ?
 
 @ r61-prc-c3-risq1
 = Personnes en grande précarité : risques surreprésentés ? ⇒ Renoncement aux soins ; Tabagisme ; Tuberculose
@@ -3221,6 +3234,7 @@ x La C2S impose une avance de frais ⇄ La C2S dispense d’avancer les frais
 = Situations à risque de précarité ? ⇒ Perte d’emploi ; Famille monoparentale ; Sortie de détention ; Maladie chronique invalidante
 ~ Qui risque de basculer dans la précarité ?
 ~ Quels événements de vie fragilisent ?
+~ Quels facteurs font glisser vers la précarité ?
 
 @ r61-prc-s2-iss1
 = Inégalités sociales de santé : vrai ou faux ? ⇒ Vrai/Faux
@@ -3259,6 +3273,7 @@ x La C2S impose une avance de frais ⇄ La C2S dispense d’avancer les frais
 ~ La police veut savoir de quoi souffre un patient : que répondre ?
 ~ Enquêteur au téléphone, pas de réquisition : que fait le médecin ?
 - Donner seulement le diagnostic / Prévenir la famille du patient
+~ Un policier réclame un diagnostic : quelle attitude adopter ?
 
 @ r61-prc-t3-puma1
 = Personne résidant régulièrement en France, sans emploi : assurance maladie de base ? ⇒ PUMa
@@ -3838,6 +3853,7 @@ x Un salarié ne peut pas être précaire ⇄ Un salarié peut être précaire
 = Schizophrénie en rechute avec refus de soins : modalités possibles ? ⇒ Demande d’un tiers ; Péril imminent ; Décision du représentant de l’État
 ~ Patient délirant qui refuse l’hôpital : par quelles voies l’admettre ?
 ~ Hospitaliser sans accord un patient en rechute : quelles modalités ?
+~ Patient schizophrène en rechute, opposé aux soins : quelles procédures ?
 
 @ r61-scz-c3-cog1
 = Schizophrénie et cognition : vrai ou faux ? ⇒ Vrai/Faux
@@ -3906,6 +3922,7 @@ x Une journée de délire suffit ⇄ Une journée de délire ne suffit pas
 = Patient schizophrène : rôle du médecin généraliste ? ⇒ Surveillance métabolique ; Sevrage tabagique ; Dépistages des cancers
 ~ Suivi du corps d’un patient schizophrène : que fait le généraliste ?
 ~ Schizophrénie : de quoi le médecin traitant s’occupe-t-il ?
+~ Schizophrénie : de quelles questions de santé physique le généraliste s’occupe-t-il ?
 
 @ r61-scz-f-des1
 = Schizophrénie : raisonnement abstrait, pseudo-logique, sans fondement : nom ? ⇒ Rationalisme morbide
@@ -3955,6 +3972,7 @@ x On arrête dès que les voix cessent ⇄ Le traitement se poursuit au moins un
 = Premier épisode psychotique : axes du suivi au long cours ? ⇒ Prise en charge précoce ; Suivi somatique par le médecin traitant ; Soins sans consentement si nécessaire
 ~ Première psychose d’un jeune : que prévoir pour la suite ?
 ~ Après un premier épisode psychotique : quels axes de soins ?
+~ Que comprend le suivi après une première psychose ?
 
 @ r61-scz-j3-nph1
 = Schizophrénie : traitements non pharmacologiques ? ⇒ Entraînement aux habiletés sociales ; TCC des hallucinations persistantes ; Remédiation cognitive
@@ -3992,6 +4010,7 @@ x On arrête dès que les voix cessent ⇄ Le traitement se poursuit au moins un
 = Schizophrénie : principes généraux de prise en charge ? ⇒ Psychoéducation du patient ; Réhabilitation psychosociale ; Surveillance du syndrome métabolique ; Antipsychotique à dose minimale efficace
 ~ Soigner une schizophrénie : quels grands principes ?
 ~ Schizophrénie stabilisée : de quoi se compose le traitement ?
+~ De quoi se compose la prise en charge d’une schizophrénie ?
 
 @ r61-scz-negatif
 = Symptômes du syndrome négatif ? ⇒ Émoussement affectif ; Alogie ; Apragmatisme ; Retrait social
@@ -4056,6 +4075,7 @@ x On arrête dès que les voix cessent ⇄ Le traitement se poursuit au moins un
 = Principes généraux de la prise en charge d’une schizophrénie ? ⇒ Alliance thérapeutique ; Psychoéducation ; Suivi en CMP ; Demande d’ALD
 ~ Accompagner un patient schizophrène : quels principes ?
 ~ Schizophrénie : sur quoi repose la prise en charge ?
+~ Quels piliers soutiennent le traitement d’une schizophrénie ?
 
 @ r61-scz-q2-dim1
 = Symptôme et dimension de la schizophrénie : appariez. ⇒ Appariement
@@ -4134,6 +4154,7 @@ x On arrête dès que les voix cessent ⇄ Le traitement se poursuit au moins un
 = Rôle du médecin généraliste dans le suivi d’un patient schizophrène ? ⇒ Surveiller glycémie et lipides ; Aide au sevrage tabagique ; Mesurer le périmètre abdominal ; Coordination avec le psychiatre
 ~ Patient sous antipsychotique : que fait le médecin traitant ?
 ~ Généraliste et schizophrénie : quelles tâches ?
+~ Quelles missions a le généraliste auprès d’un patient schizophrène ?
 
 @ r61-scz-t-def1
 = Schizophrénie : durée minimale ? ⇒ Appariement
@@ -4491,6 +4512,7 @@ x Ils traitent l’accès maniaque ⇄ Ils sont arrêtés en cas d’accès mani
 = Caractéristiques d’un épisode dépressif évocatrices d’un trouble bipolaire ? ⇒ Début avant 25 ans ; Hypersomnie ; Virage sous antidépresseur ; Antécédents familiaux de bipolarité
 ~ Dépression : quels indices font penser à une bipolarité ?
 ~ Quand suspecter un trouble bipolaire derrière une dépression ?
+~ Quels traits d’une dépression orientent vers un trouble bipolaire ?
 
 @ r61-bip-depression-semio
 = Symptômes du syndrome dépressif ? ⇒ Anhédonie ; Ralentissement psychomoteur ; Culpabilité ; Idées de mort
@@ -4610,6 +4632,7 @@ x Le retentissement est majeur ⇄ Le retentissement reste limité
 = Traitements non pharmacologiques au long cours du trouble bipolaire ? ⇒ Psychoéducation ; Thérapie des rythmes sociaux ; Thérapie familiale ; Repérage des signes précurseurs
 ~ Bipolaire stabilisé : quelles aides sans médicament ?
 ~ Éviter les rechutes bipolaires : quelles thérapies ?
+~ Hors médicaments, que proposer à un patient bipolaire ?
 
 @ r61-bip-o-eti1
 = Étiologie du trouble bipolaire : vrai ou faux ? ⇒ Évaluer
@@ -5196,6 +5219,7 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 = Facteurs de stress typiques d’un trouble de l’adaptation après 75 ans ? ⇒ Entrée en EHPAD ; Veuvage ; Perte d’autonomie ; Annonce d’une maladie
 ~ Sujet âgé : quels événements provoquent un trouble de l’adaptation ?
 ~ Quelles épreuves déstabilisent après 75 ans ?
+~ Après 75 ans, quels événements déclenchent un trouble de l’adaptation ?
 
 @ r61-p66-adapt-medic
 = Médicaments dans le trouble de l’adaptation : vrai ou faux ? ⇒ Pas de traitement de fond ; anxiolytique bref si besoin
@@ -5225,6 +5249,7 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 = Traitements de fond d’un trouble anxieux généralisé de l’adulte ? ⇒ Escitalopram ; Venlafaxine ; Prégabaline
 ~ TAG de l’adulte : quels médicaments au long cours ?
 ~ Traiter une anxiété généralisée : quelles molécules ?
+~ Quels médicaments prescrire au long cours dans l’anxiété généralisée ?
 
 @ r61-p66-anx-psy
 = Quand adresser au psychiatre un patient souffrant d’un trouble anxieux ? ⇒ Échec d’un traitement bien conduit ; Risque suicidaire ; Dépression sévère associée ; Doute diagnostique
@@ -5258,6 +5283,7 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 = Épisode dépressif : situations justifiant un avis psychiatrique ? ⇒ Suspicion de bipolarité ; Échec de deux antidépresseurs ; Caractéristiques psychotiques
 ~ Dépression : quand appeler le psychiatre ?
 ~ Épisode dépressif : dans quels cas passer la main ?
+~ Quelles dépressions adresser au psychiatre ?
 
 @ r61-p66-c3-sui1
 = Risque suicidaire élevé avec refus de soins : mesures ? ⇒ Hospitalisation sans consentement ; Retrait des moyens létaux ; Soins en péril imminent si pas de tiers
@@ -5269,6 +5295,7 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 = Trouble anxieux généralisé : critères ? ⇒ Durée d’au moins 6 mois ; Tension musculaire ; Inquiétudes sur plusieurs domaines
 ~ TAG : quels critères ?
 ~ Anxiété diffuse et permanente : que faut-il pour parler de TAG ?
+~ Quels éléments définissent le trouble anxieux généralisé ?
 
 @ r61-p66-d-anx1
 = Trouble anxiété généralisée : durée minimale des soucis excessifs ? ⇒ 6 mois
@@ -5298,11 +5325,13 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 = Personnalité borderline : traits ? ⇒ Peur de l’abandon ; Colères intenses ; Sentiment chronique de vide
 ~ Personnalité borderline : quels traits ?
 ~ Quels éléments font évoquer un trouble borderline ?
+~ À quoi reconnaît-on une personnalité borderline ?
 
 @ r61-p66-d3-pan1
 = Attaques de panique répétées : prise en charge de fond ? ⇒ TCC ; ISRS ; Psychoéducation
 ~ Trouble panique : quels traitements au long cours ?
 ~ Prévenir de nouvelles attaques de panique : comment ?
+~ Comment traiter au long cours un trouble panique ?
 
 @ r61-p66-e-trau1
 = Victime d’un attentat dans les premières heures : attitude d’écoute ? ⇒ Sans forcer le récit
@@ -5320,6 +5349,7 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 = Trouble de l’adaptation de l’enfant : prise en charge ? ⇒ Psychothérapie de soutien ; Guidance parentale ; Lien avec l’école
 ~ Enfant en trouble de l’adaptation : que faire ?
 ~ Aider un enfant déstabilisé par un divorce : comment ?
+~ Que proposer à un enfant qui réagit mal à un événement ?
 
 @ r61-p66-e3-tspt1
 = Stress post-traumatique : psychothérapies recommandées ? ⇒ TCC centrée sur le trauma ; EMDR ; Traitement des comorbidités
@@ -5354,11 +5384,13 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 = Indications d’hospitalisation en psychiatrie devant un EDC ? ⇒ Risque suicidaire élevé ; Caractéristiques psychotiques ; Refus alimentaire ; Isolement sans entourage
 ~ Quand hospitaliser un patient déprimé ?
 ~ Dépression : quels éléments font choisir l’hôpital ?
+~ Épisode dépressif : quelles situations conduisent à hospitaliser ?
 
 @ r61-p66-f3-somat1
 = Épisode dépressif : signes somatiques fréquents ? ⇒ Asthénie ; Baisse de la libido ; Anorexie
 ~ Dépression : comment le corps s’exprime-t-il ?
 ~ Quels signes physiques accompagnent souvent une dépression ?
+~ Quels symptômes physiques révèlent une dépression ?
 
 @ r61-p66-g3-psy1
 = Épisode dépressif : situations justifiant un avis psychiatrique ? ⇒ Caractéristiques psychotiques ; Suspicion de bipolarité ; Échec de deux traitements
@@ -5388,6 +5420,7 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 = Trouble anxieux ou dépressif : indications d’un avis psychiatrique ? ⇒ Trouble bipolaire suspecté ; Grossesse ; Besoin d’une TCC spécialisée
 ~ Anxieux ou déprimé : quand adresser au psychiatre ?
 ~ Trouble anxieux ou dépressif : quels motifs d’avis spécialisé ?
+~ Dans quels cas un trouble anxieux ou dépressif relève-t-il du psychiatre ?
 
 @ r61-p66-h3-psy2
 = Trouble de l’adaptation : quand demander un psychiatre ? ⇒ Aggravation malgré le soutien ; Évolution vers un EDC ; Comorbidité addictive
@@ -5471,6 +5504,7 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 = Trouble de l’adaptation du sujet âgé : particularités ? ⇒ Plaintes somatiques ; Retraite comme déclencheur ; Évaluation du risque suicidaire
 ~ Trouble de l’adaptation chez une personne âgée : à quoi veiller ?
 ~ Après {70-80} ans, comment se présente un trouble de l’adaptation ?
+~ Qu’a de particulier le trouble de l’adaptation chez une personne âgée ?
 
 @ r61-p66-j-psy1
 = Troubles anxieux : professionnel prenant en charge la plupart des patients ? ⇒ Médecin généraliste
@@ -5689,6 +5723,7 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 = Troubles anxieux ou dépressifs : situations justifiant un avis psychiatrique ? ⇒ Trouble bipolaire suspecté ; Caractéristiques mélancoliques ; Risque suicidaire élevé ; Échec du traitement de première ligne
 ~ Quand un généraliste demande-t-il l’avis du psychiatre ?
 ~ Anxiété ou dépression : quelles situations dépassent le médecin traitant ?
+~ Quels patients anxieux ou déprimés orienter vers un psychiatre ?
 
 @ r61-p66-r-age1
 = Troubles anxieux du sujet âgé : particularités ? ⇒ Plaintes somatiques ; Troubles du sommeil ; Facteurs de stress liés aux pertes ; Risque suicidaire à évaluer
@@ -5972,6 +6007,7 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 = Épisode dépressif caractérisé : symptômes associés ? ⇒ Ralentissement psychomoteur ; Idées de mort ; Troubles de concentration
 ~ Dépression : que chercher à côté de la tristesse ?
 ~ Quels autres symptômes comptent pour un EDC ?
+~ Tristesse et perte d’intérêt : quels symptômes associés rechercher ?
 
 @ r61-p66-z2-psy1
 = Trouble anxieux : situations justifiant un avis psychiatrique ? ⇒ Risque suicidaire ; Retentissement fonctionnel majeur ; Besoin d’une TCC spécialisée
@@ -6955,6 +6991,7 @@ x Un défaut d’éducation parentale en est la cause ⇄ L’éducation parenta
 = Adolescence : signes d’alerte ? ⇒ Rupture avec le fonctionnement antérieur ; Consommation régulière ; Troubles alimentaires
 ~ Adolescent qui va mal : quels signes inquiètent ?
 ~ Crise d’adolescence ou trouble : qu’est-ce qui alerte ?
+~ Quels signes doivent alerter chez un adolescent ?
 
 @ r61-tcea-d3-top1
 = Trouble oppositionnel avec provocation : critères ? ⇒ Humeur colérique ; Comportement querelleur ; Depuis au moins 6 mois
@@ -7116,11 +7153,13 @@ x Un défaut d’éducation parentale en est la cause ⇄ L’éducation parenta
 = Anorexie avec purges : signes associés ? ⇒ Érosions dentaires ; Hypertrophie parotidienne ; Hypokaliémie
 ~ Anorexique qui se fait vomir : quels signes ?
 ~ Quels indices montrent qu’une anorexique vomit ?
+~ Quels signes trahissent des vomissements provoqués chez une anorexique ?
 
 @ r61-am-b3-tca1
 = Troubles des conduites alimentaires : facteurs étiologiques ? ⇒ Perfectionnisme ; Idéal de minceur ; Régime restrictif
 ~ Qu’est-ce qui prépare le terrain d’une anorexie ou d’une boulimie ?
 ~ TCA : quels facteurs favorisants ?
+~ Quels facteurs prédisposent aux troubles des conduites alimentaires ?
 
 @ r61-am-c3-bcom1
 = Boulimie : comorbidités fréquentes ? ⇒ Trouble de l’usage de l’alcool ; Personnalité borderline ; Automutilations
@@ -7138,6 +7177,7 @@ x Un défaut d’éducation parentale en est la cause ⇄ L’éducation parenta
 = Signes physiques de la dénutrition anorexique ? ⇒ Bradycardie ; Aménorrhée ; Lanugo ; Hypothermie
 ~ Anorexie sévère : que montre l’examen physique ?
 ~ Corps d’une patiente anorexique : quels signes de dénutrition ?
+~ Quels signes physiques laisse une anorexie sévère ?
 
 @ r61-am-comorb
 = Troubles psychiatriques fréquemment associés à l’anorexie mentale ? ⇒ Épisode dépressif caractérisé ; Trouble obsessionnel compulsif ; Trouble anxieux ; Idées suicidaires
@@ -7165,6 +7205,7 @@ x Un défaut d’éducation parentale en est la cause ⇄ L’éducation parenta
 = Boulimie avec vomissements : complications à surveiller ? ⇒ Hypokaliémie ; Érosions dentaires ; Alcalose métabolique
 ~ Vomir après chaque crise : que surveiller ?
 ~ Boulimie purgative : quels risques physiques ?
+~ À quelles complications exposent des vomissements provoqués ?
 
 @ r61-am-f3-hb1
 = Hyperphagie boulimique : caractéristiques des crises ? ⇒ Manger seul par gêne ; Manger sans faim ; Culpabilité après la crise
@@ -7176,6 +7217,7 @@ x Un défaut d’éducation parentale en est la cause ⇄ L’éducation parenta
 = Hyperphagie boulimique : comorbidités psychiatriques fréquentes ? ⇒ Dépression ; Troubles anxieux ; TDAH
 ~ Hyperphagie boulimique : quels troubles psychiques associés ?
 ~ Patient hyperphage : que dépister en psychiatrie ?
+~ Hyperphagie boulimique : quelles maladies psychiatriques y sont liées ?
 
 @ r61-am-h-pec1
 = Anorexie mentale : critères somatiques d’hospitalisation ? ⇒ IMC < 14 ; Bradycardie < 40/min ; Hypokaliémie < 3 mmol/L
@@ -7198,6 +7240,7 @@ x Un défaut d’éducation parentale en est la cause ⇄ L’éducation parenta
 = Anorexie mentale avec purges : complications ? ⇒ Hypokaliémie ; Érosions dentaires ; Hypertrophie parotidienne
 ~ Anorexie et vomissements répétés : que craindre ?
 ~ Vomir en cachette quand on est anorexique : quelles conséquences ?
+~ Que provoquent les purges au cours d’une anorexie mentale ?
 
 @ r61-am-h3-hb1
 = Associer chaque trouble à sa caractéristique distinctive ⇒ Appariement
@@ -7208,6 +7251,7 @@ x Un défaut d’éducation parentale en est la cause ⇄ L’éducation parenta
 = Hyperphagie boulimique : caractéristiques des crises ? ⇒ Perte de contrôle ; Jusqu’à une sensation de distension ; Sans comportement compensatoire
 ~ Crise d’hyperphagie boulimique : quels traits la définissent ?
 ~ Hyperphagie boulimique : en quoi consiste une crise ?
+~ Comment se déroule une crise d’hyperphagie boulimique ?
 
 @ r61-am-i-med2
 = Anorexie mentale : désordre aggravant le risque de torsade sous psychotrope ? ⇒ Hypokaliémie
@@ -7236,6 +7280,7 @@ x Un défaut d’éducation parentale en est la cause ⇄ L’éducation parenta
 = Crises boulimiques avec purges : quand hospitaliser ? ⇒ Hypokaliémie sévère ; Risque suicidaire ; Addiction sévère associée
 ~ Boulimique : quand l’hôpital s’impose-t-il ?
 ~ Quels critères font hospitaliser une boulimie avec purges ?
+~ Boulimie avec vomissements : quelles situations font hospitaliser ?
 
 @ r61-am-l3-bou1
 = Boulimie : éléments cliniques associés ? ⇒ Hypertrophie parotidienne ; Érosions de l’émail dentaire ; Alcalose hypokaliémique
@@ -7246,6 +7291,7 @@ x Un défaut d’éducation parentale en est la cause ⇄ L’éducation parenta
 = Hyperphagie boulimique : diagnostics associés ? ⇒ Diabète de type 2 ; Syndrome d’apnées du sommeil ; Dépression
 ~ Hyperphagie boulimique : quelles maladies associées chercher ?
 ~ Patient hyperphage : que dépister, corps et esprit ?
+~ Quels diagnostics chercher chez un patient hyperphage boulimique ?
 
 @ r61-am-n2-ano1
 = Anorexie mentale selon le DSM-5 : vrai ou faux ? ⇒ Vrai/Faux
@@ -7267,6 +7313,7 @@ x Un défaut d’éducation parentale en est la cause ⇄ L’éducation parenta
 = Anorexie mentale : signes cliniques associés à la dénutrition ? ⇒ Bradycardie ; Lanugo ; Acrocyanose ; Hyperactivité physique
 ~ Anorexique dénutrie : que remarque-t-on ?
 ~ Jeune fille très maigre qui court sans cesse : quels autres signes d’anorexie ?
+~ Quels signes d’examen accompagnent la maigreur d’une anorexie mentale ?
 
 @ r61-am-n3-com1
 = Anorexie mentale : troubles associés à dépister ? ⇒ Épisode dépressif ; Trouble obsessionnel compulsif ; Risque suicidaire ; Troubles anxieux
@@ -7278,6 +7325,7 @@ x Un défaut d’éducation parentale en est la cause ⇄ L’éducation parenta
 = Hyperphagie boulimique : caractéristiques des crises et complications ? ⇒ Manger plus vite que la normale ; Culpabilité après la crise ; Diabète de type 2
 ~ Hyperphagie boulimique : quels signes, quelles suites ?
 ~ Que retenir des crises d’hyperphagie et de leurs suites ?
+~ Quels éléments décrivent l’hyperphagie boulimique et ses suites ?
 
 @ r61-am-o3-boul1
 = Boulimie : signes cliniques retrouvés autour des crises ? ⇒ Hypertrophie parotidienne ; Érosions dentaires ; Poids souvent normal ; Callosités du dos de la main
@@ -7338,6 +7386,7 @@ x Un défaut d’éducation parentale en est la cause ⇄ L’éducation parenta
 = Anorexie mentale : signes cliniques et biologiques associés ? ⇒ Bradycardie ; Hypothermie ; Lanugo ; Hypokaliémie si vomissements
 ~ Anorexie : que trouvent l’examen et le ionogramme ?
 ~ Quels signes du corps et du sang dans l’anorexie mentale ?
+~ Quelles anomalies cliniques et biologiques trouve-t-on dans l’anorexie mentale ?
 
 @ r61-am-r2-pec1
 = Prise en charge de l’anorexie mentale : vrai ou faux ? ⇒ Vrai/Faux
@@ -7418,6 +7467,7 @@ x Un défaut d’éducation parentale en est la cause ⇄ L’éducation parenta
 = Anorexie mentale : diagnostics différentiels psychiatriques ? ⇒ Dépression ; Phobie alimentaire ; Psychose
 ~ Refus de manger : quelles maladies psychiatriques autres que l’anorexie ?
 ~ Anorexie mentale : avec quels troubles psychiques la confondre ?
+~ Adolescente qui ne mange plus : quels autres troubles psychiatriques évoquer ?
 
 @ r61-am-z2-hb2
 = Hyperphagie boulimique : volets de la prise en charge ? ⇒ Dépister les complications de l’obésité ; Traiter les comorbidités psychiatriques ; TCC
@@ -8043,11 +8093,13 @@ x Une benzodiazépine se poursuit au long cours ⇄ Une benzodiazépine est à �
 = Indications reconnues des antipsychotiques ? ⇒ Schizophrénie ; Épisode maniaque ; Dépression avec caractéristiques psychotiques
 ~ Antipsychotiques : pour quelles maladies ?
 ~ Quand prescrit-on un antipsychotique ?
+~ Dans quelles situations un antipsychotique est-il indiqué ?
 
 @ lot-074-13
 = Contre-indications des benzodiazépines ? ⇒ Insuffisance respiratoire sévère ; Apnées du sommeil non appareillées ; Myasthénie ; Insuffisance hépatique sévère
 ~ À qui ne pas prescrire une benzodiazépine ?
 ~ Benzodiazépine interdite : dans quelles maladies ?
+~ Quelles situations contre-indiquent une benzodiazépine ?
 
 @ lot-074-17
 = Molécules commercialisées comme hypnotiques en France ? ⇒ Zolpidem ; Zopiclone ; Mélatonine à libération prolongée ; Lormétazépam
@@ -8065,6 +8117,7 @@ x Une benzodiazépine se poursuit au long cours ⇄ Une benzodiazépine est à �
 ~ TDAH : quel médicament en premier ?
 ~ Quelle molécule stimulante prescrit-on dans le TDAH ?
 - Atomoxétine / Clonidine
+~ Quel psychostimulant traite le TDAH ?
 
 @ r61-psyc-m-anx1
 = Associer molécule et classe ⇒ Associer
@@ -8118,6 +8171,7 @@ x Une benzodiazépine se poursuit au long cours ⇄ Une benzodiazépine est à �
 = Hypnotiques (Z-drugs) : contre-indications ? ⇒ Insuffisance respiratoire sévère ; Apnées du sommeil non traitées ; Myasthénie
 ~ Zolpidem, zopiclone : à qui les refuser ?
 ~ Quelles maladies interdisent un somnifère apparenté aux benzodiazépines ?
+~ Dans quelles situations ne pas prescrire de Z-drug ?
 
 @ r61-psyt-d-bzd1
 = Benzodiazépine prise depuis 3 mois : modalité d’arrêt ? ⇒ Arrêt progressif sur plusieurs semaines
@@ -8417,6 +8471,7 @@ x Une benzodiazépine se poursuit au long cours ⇄ Une benzodiazépine est à �
 = Éléments du test de Fagerström les plus prédictifs de la dépendance ? ⇒ Délai de la première cigarette après le réveil ; Nombre de cigarettes par jour
 ~ Dépendance à la nicotine : quelles deux questions comptent le plus ?
 ~ Mesurer vite une dépendance au tabac : que demander ?
+~ Test de Fagerström : quels items pèsent le plus ?
 
 @ lot-075-11
 = Associe chaque mode de consommation à sa particularité. ⇒ Cigarette roulée, narguilé, tabac chauffé, tabac à mâcher
@@ -8450,6 +8505,7 @@ x Une benzodiazépine se poursuit au long cours ⇄ Une benzodiazépine est à �
 = Complications médicales du tabagisme hors cancers et cardiovasculaire ? ⇒ Maladie de Crohn aggravée ; Dysfonction érectile ; Complications postopératoires ; DMLA
 ~ Tabac : quels dégâts hors du cœur et des cancers ?
 ~ Yeux, intestin, sexualité : que fait le tabac ?
+~ Quelles complications du tabac sortent du cœur, des vaisseaux et des tumeurs ?
 
 @ lot-075-25
 = Range ces mesures : prévention primaire ou secondaire ? ⇒ Primaire : prix, paquet neutre, mineurs ; secondaire : repérage et aide à l’arrêt
@@ -8648,6 +8704,7 @@ x Réduire sa consommation est inutile ⇄ Réduire sa consommation peut être u
 = Sevrage en nicotine : signes attendus ? ⇒ Irritabilité ; Augmentation de l’appétit ; Difficultés de concentration
 ~ Arrêt du tabac : que ressent-on les premiers jours ?
 ~ Manque de nicotine : quels signes ?
+~ Quels symptômes apparaissent quand un fumeur arrête ?
 
 @ r61-taba-non-pharma
 = Aides non médicamenteuses validées pour arrêter de fumer ? ⇒ Thérapie cognitivo-comportementale ; Entretien motivationnel ; Accompagnement téléphonique
@@ -8703,6 +8760,7 @@ x Réduire sa consommation est inutile ⇄ Réduire sa consommation peut être u
 = Complications non cancéreuses du tabac ? ⇒ BPCO ; Infarctus du myocarde ; Retards de cicatrisation ; Diabète de type 2
 ~ Fumer sans avoir de cancer : quelles autres maladies ?
 ~ Quelles maladies le tabac cause-t-il à part les tumeurs ?
+~ Hormis les cancers, à quoi expose le tabac ?
 
 @ r61-taba-s2-fag1
 = Test de Fagerström : vrai ou faux ? ⇒ Vrai/Faux
@@ -9065,6 +9123,7 @@ x Réduire sa consommation est inutile ⇄ Réduire sa consommation peut être u
 = AUDIT-C : thèmes des trois questions ? ⇒ Fréquence de consommation ; Verres un jour typique ; Fréquence de 6 verres ou plus
 ~ AUDIT-C : que demande-t-on au patient ?
 ~ Trois questions sur l’alcool : lesquelles ?
+~ Sur quoi portent les questions de l’AUDIT-C ?
 
 @ r61-alc-b3-cim1
 = Dépendance à l’alcool (CIM-11) : dimensions ? ⇒ Perte de contrôle ; Priorité donnée à l’alcool ; Tolérance ou sevrage
@@ -9150,6 +9209,7 @@ x Réduire sa consommation est inutile ⇄ Réduire sa consommation peut être u
 = Encéphalopathie de Gayet-Wernicke : signes ? ⇒ Confusion ; Ataxie ; Troubles oculomoteurs
 ~ Alcoolique carencé en B1 : quels signes au cerveau ?
 ~ Gayet-Wernicke : quels signes la composent ?
+~ Quelle triade évoque un Gayet-Wernicke ?
 
 @ r61-alc-g3-iaa1
 = Vitesse moyenne d’élimination de l’alcool ? ⇒ 0,10 à 0,15 g/L par heure
@@ -9167,6 +9227,7 @@ x Réduire sa consommation est inutile ⇄ Réduire sa consommation peut être u
 = AUDIT-C : éléments interrogés ? ⇒ Fréquence de consommation ; Quantité habituelle ; 6 verres ou plus en une occasion
 ~ Quels points l’AUDIT-C explore-t-il ?
 ~ Repérer l’excès d’alcool en une minute : que demander ?
+~ Quelles informations recueille l’AUDIT-C ?
 
 @ r61-alc-i-epi1
 = Consommation d’alcool : chiffres français, vrai ou faux ? ⇒ Évaluer
@@ -9297,6 +9358,7 @@ x Il argumente contre le patient ⇄ Il évite l’argumentation
 = Quels signes évoquent un syndrome de sevrage alcoolique ? ⇒ Tremblements ; Sueurs ; Tachycardie ; Anxiété
 ~ Dernier verre il y a {12-30} heures : quels signes de manque ?
 ~ Manque d’alcool : comment se voit-il ?
+~ À quoi reconnaît-on un sevrage alcoolique débutant ?
 
 @ r61-alc-t3-dur1
 = Usage nocif d’alcool (CIM-11), consommation continue : durée requise ? ⇒ Au moins 1 mois
@@ -9383,6 +9445,7 @@ x La CDT se normalise en 24 heures ⇄ La CDT se normalise en quelques semaines
 = Quantité d’alcool pur contenue dans un verre standard ? ⇒ 10 g
 ~ Un verre de bar : combien d’alcool pur ?
 ~ Un demi, un ballon de vin : combien de grammes d’alcool ?
+~ Verre standard : quelle masse d’éthanol ?
 
 @ r61-alc-w-auditc
 = AUDIT-C : vrai ou faux ? ⇒ Trois questions sur la consommation
@@ -9793,6 +9856,7 @@ x Le soignant fixe seul l’objectif ⇄ L’objectif se choisit ensemble
 = Prescription de benzodiazépine : mesures préventives de la dépendance ? ⇒ Annoncer l’arrêt dès le début ; Réévaluer régulièrement ; Privilégier les alternatives
 ~ Éviter qu’un patient devienne accro aux benzodiazépines : comment ?
 ~ Première ordonnance d’anxiolytique : comment prévenir la dépendance ?
+~ Quelles précautions prendre en prescrivant une benzodiazépine ?
 
 @ r61-abzd-g-mes1
 = Mésusage des benzodiazépines : vrai ou faux ? ⇒ Dépendance possible aux doses thérapeutiques
@@ -9979,11 +10043,13 @@ x Le flumazénil se donne d’emblée devant un coma ⇄ Le flumazénil se rése
 = Quels éléments définissent une addiction ? ⇒ Perte de contrôle de la consommation ; Craving ; Poursuite malgré les conséquences négatives
 ~ Qu’est-ce qu’une addiction ?
 ~ À quoi reconnaît-on une addiction ?
+~ Quels critères font parler d’addiction ?
 
 @ lot-078-04
 = Quelles voies d’administration exposent au risque de transmission VHC ? ⇒ Injection intraveineuse avec matériel partagé ; Sniff avec paille partagée ; Pipe à crack partagée
 ~ Hépatite C : quelles pratiques de consommation la transmettent ?
 ~ Usagers de drogues : comment attrape-t-on le VHC ?
+~ Par quelles pratiques le VHC passe-t-il entre usagers de drogues ?
 
 @ lot-078-07
 = Quelles comorbidités sont fréquemment associées aux addictions aux drogues illicites ? ⇒ Troubles anxieux ; Dépression ; TDAH ; Tabagisme ; Schizophrénie
@@ -10000,11 +10066,13 @@ x Le flumazénil se donne d’emblée devant un coma ⇄ Le flumazénil se rése
 = Quels examens proposer à un usager de drogues injectables ? ⇒ Sérologie VIH ; Sérologie VHC ; Sérologie VHB ; Bilan hépatique
 ~ Patient qui s’injecte des drogues : quel bilan ?
 ~ Injection de drogues : quelles prises de sang proposer ?
+~ Quel bilan sanguin proposer à une personne qui s’injecte des drogues ?
 
 @ r61-adro-a3-rdr1
 = Usager de drogues injectables : mesures de réduction des risques ? ⇒ Matériel stérile ; Naloxone ; Dépistage VIH et VHC
 ~ Il s’injecte de l’héroïne : comment limiter les dégâts ?
 ~ Réduire les risques chez un injecteur : que proposer ?
+~ Que proposer pour réduire les risques liés à l’injection de drogues ?
 
 @ r61-adro-c3-usg1
 = Usage à risque d’une substance : situations ? ⇒ Travail sur machine ; Grossesse ; Association de produits
@@ -10634,6 +10702,7 @@ x On attend le sevrage pour soigner la dépression ⇄ On soigne la dépression 
 = Maculopathie chronique : symptômes ? ⇒ Métamorphopsies ; Scotome central ; Baisse d’acuité
 ~ Macula malade : de quoi se plaint le patient ?
 ~ Lignes déformées, tache au centre : que signent-elles d’autre ?
+~ Que perçoit un patient atteint de maculopathie chronique ?
 
 @ r61-vis-cataracte
 = Baisse visuelle progressive, éblouissement, myopie d’indice chez un sujet âgé : diagnostic ? ⇒ Cataracte
@@ -10685,6 +10754,7 @@ x On attend le sevrage pour soigner la dépression ⇄ On soigne la dépression 
 = Syndrome maculaire : symptômes ? ⇒ Métamorphopsies ; Scotome central ; Micropsie
 ~ Macula malade : que voit le patient ?
 ~ De quoi se plaint un patient dont la macula souffre ?
+~ Quels troubles visuels révèlent une maladie de la macula ?
 
 @ r61-vis-g-med1
 = Corticothérapie générale prolongée : complications oculaires chroniques ? ⇒ Cataracte et glaucome
@@ -11008,6 +11078,7 @@ x La presbytie rend aveugle ⇄ La presbytie se corrige par des verres
 = Signes d’un syndrome maculaire ? ⇒ Métamorphopsies ; Scotome central ; Baisse d’acuité de près ; Grille d’Amsler anormale
 ~ Quels signes orientent vers la macula ?
 ~ Atteinte maculaire : que trouvent l’interrogatoire et l’examen ?
+~ Par quels signes se manifeste un syndrome maculaire ?
 
 @ r61-vis2-maculo
 = Associe chaque maculopathie à son traitement. ⇒ Membrane épirétinienne, trou maculaire, œdème maculaire
@@ -11035,6 +11106,7 @@ x La presbytie rend aveugle ⇄ La presbytie se corrige par des verres
 = Quels troubles visuels récents imposent une IRM cérébrale et orbitaire ? ⇒ Névrite optique rétrobulbaire ; Hémianopsie latérale homonyme ; Œdème papillaire bilatéral ; Hémianopsie bitemporale
 ~ Trouble visuel récent : dans quels cas demander une IRM ?
 ~ Quels signes visuels font chercher une lésion du cerveau ou du nerf optique ?
+~ Devant quels troubles visuels demander une IRM ?
 
 @ lot-082-04
 = Associe chaque atteinte au résultat du réflexe photomoteur. ⇒ Nerf optique : voie afférente ; III : voie efférente, mydriase aréactive
@@ -11416,6 +11488,7 @@ x La presbytie rend aveugle ⇄ La presbytie se corrige par des verres
 = Uvéite antérieure : complications ? ⇒ Synéchies iridocristalliniennes ; Hypertonie oculaire ; Cataracte
 ~ Uvéite antérieure qui traîne : que craindre ?
 ~ Uvéite antérieure mal soignée : quelles suites ?
+~ Que peut provoquer une uvéite antérieure ?
 
 @ r61-oeil-g-scl1
 = Rougeur oculaire en secteur qui blanchit après collyre vasoconstricteur : diagnostic ? ⇒ Épisclérite
@@ -11433,6 +11506,7 @@ x La presbytie rend aveugle ⇄ La presbytie se corrige par des verres
 = Kératite chez un porteur de lentilles : conduite ? ⇒ Retrait des lentilles ; Avis ophtalmologique urgent ; Culture des lentilles et de l’étui
 ~ Lentilles et cornée infectée : que faire ?
 ~ Ulcère de cornée sous lentilles : quelles mesures ?
+~ Infection de cornée chez un porteur de lentilles : que faire sans tarder ?
 
 @ r61-oeil-hsc
 = Hémorragie sous-conjonctivale spontanée : conduite ? ⇒ Mesure de la pression artérielle ; Contrôle de l’INR sous AVK ; Résorption spontanée ; Éliminer une plaie du globe si traumatisme
@@ -11457,6 +11531,7 @@ x La presbytie rend aveugle ⇄ La presbytie se corrige par des verres
 = Uvéite : éléments diagnostiques exacts ? ⇒ Lampe à fente pour l’uvéite antérieure ; Fond d’œil pour l’uvéite postérieure ; Uvéite antérieure aiguë unilatérale : HLA-B27
 ~ Uvéites : quels éléments pour le diagnostic ?
 ~ Explorer une uvéite : que retenir ?
+~ Quels éléments servent à diagnostiquer une uvéite ?
 
 @ r61-oeil-m3-exa1
 = Associer chaque élément d’un œil rouge à son orientation ⇒ Appariement
@@ -11785,6 +11860,7 @@ x La presbytie rend aveugle ⇄ La presbytie se corrige par des verres
 = Médicaments pouvant déclencher une crise de glaucome par fermeture de l’angle ? ⇒ Antihistaminiques ; Sympathomimétiques ; Antidépresseurs tricycliques
 ~ Quels médicaments ferment l’angle ?
 ~ Angle étroit : quels médicaments évitent-on de donner ?
+~ Quels traitements peuvent provoquer un glaucome aigu ?
 
 @ r61-glc-classes
 = Associe chaque collyre à son effet indésirable ou contre-indication ⇒ Bêtabloquant : contre-indiqué dans l’asthme
@@ -11944,6 +12020,7 @@ x La presbytie rend aveugle ⇄ La presbytie se corrige par des verres
 ~ Crise de glaucome d’un œil : que faire à l’autre ?
 ~ Fermeture de l’angle : comment protéger l’œil sain ?
 - Collyre corticoïde au long cours / Injection d’anti-VEGF
+~ Glaucome aigu d’un côté : quelle protection pour l’œil controlatéral ?
 
 @ r61-glc-r3-cor1
 = Crise de fermeture de l’angle : aspect de la cornée ? ⇒ Œdémateuse et trouble
@@ -12534,6 +12611,7 @@ x La vision reste normale ⇄ La vision chute
 = Ectropion : complications ? ⇒ Larmoiement ; Conjonctivite chronique ; Kératite d’exposition
 ~ Paupière inférieure retournée vers l’extérieur : que risque l’œil ?
 ~ Ectropion négligé : quelles conséquences ?
+~ Qu’entraîne un ectropion non traité ?
 
 @ r61-paup-d3-pseudo1
 = Pseudo-ptosis : causes ? ⇒ Dermatochalasis ; Énophtalmie ; Rétraction palpébrale controlatérale
@@ -12724,6 +12802,7 @@ x La vision reste normale ⇄ La vision chute
 = Épistaxis : éléments d’interrogatoire ? ⇒ Chirurgie nasale récente ; Traitement antithrombotique ; Récidives
 ~ Il saigne du nez : que lui demander ?
 ~ Épistaxis : quelles questions poser ?
+~ Épistaxis : quels antécédents rechercher ?
 
 @ r61-epis-b3-pec1
 = Épistaxis grave : mesures associées au geste local ? ⇒ Gestion des antithrombotiques ; Transfusion si besoin ; Traitement de la cause
@@ -15231,6 +15310,7 @@ x La moelle descend jusqu’au sacrum ⇄ La moelle finit bien au-dessus du sacr
 = Syndrome de la queue de cheval par hernie discale : quel traitement ? ⇒ Décompression chirurgicale
 ~ Hernie discale paralysant les racines sacrées : comment traiter ?
 ~ Queue de cheval sur hernie discale : quel geste thérapeutique ?
+~ Que faire d’une hernie discale qui comprime la queue de cheval ?
 
 @ r61-dexamethasone
 = Compression médullaire métastatique : quel traitement médical immédiat ? ⇒ Corticothérapie
@@ -15357,6 +15437,7 @@ x Un déficit discret permet d’attendre ⇄ Un déficit même discret la rend 
 = Quels signes composent un syndrome de la queue de cheval ? ⇒ Anesthésie en selle ; Rétention ou incontinence urinaire ; Abolition des réflexes achilléens
 ~ Comment se manifeste une compression de la queue de cheval ?
 ~ Queue de cheval : quels signes cliniques attendre ?
+~ Quels signes révèlent un syndrome de la queue de cheval ?
 
 @ r61-qdc-u-babinski
 = Syndrome de la queue de cheval : vrai ou faux ? ⇒ Atteinte périphérique, anesthésie en selle
@@ -15528,6 +15609,7 @@ x Une ponction lombaire est le premier examen ⇄ L’IRM est le premier examen
 ~ Sciatique avec anesthésie en selle aux urgences : le patient a faim. Que lui dire ?
 ~ Comment gagner du temps avant une décompression en urgence : quelle consigne alimentaire ?
 - Prendre un repas léger / Faire des étirements / Prendre un laxatif
+~ Chirurgie possible pour queue de cheval : que dire au patient qui veut manger ?
 
 @ r61-v70-093-01
 = Atteinte de la zone centrale de la moelle : quelle sensibilité disparaît d’abord ? ⇒ Thermoalgésique
@@ -15972,6 +16054,7 @@ x Une ponction lombaire est le premier examen ⇄ L’IRM est le premier examen
 = Principales causes de rachialgie secondaire ? ⇒ Métastase vertébrale ; Spondylodiscite ; Fracture ostéoporotique ; Spondyloarthrite
 ~ Mal de dos symptomatique : quelles grandes causes ?
 ~ Rachialgie : quelles maladies peuvent s’y cacher ?
+~ Quelles maladies chercher derrière une rachialgie secondaire ?
 
 @ r61-rach-m-sec1
 = Rachialgie : associer image et cause ⇒ Associer
@@ -16001,6 +16084,7 @@ x Une ponction lombaire est le premier examen ⇄ L’IRM est le premier examen
 = Drapeaux jaunes de passage à la chronicité ? ⇒ Peur du mouvement ; Catastrophisme ; Dépression ; Insatisfaction professionnelle
 ~ Mal de dos : qu’est-ce qui annonce une douleur qui dure ?
 ~ Lombalgie : quels freins psychologiques à la guérison ?
+~ Quels facteurs annoncent une lombalgie qui va durer ?
 
 @ r61-rch-coccygodynie
 = Coccygodynie : vrai ou faux ? ⇒ Douleur assise, femme, post-traumatique ; radiographies dynamiques assis-debout
@@ -16237,6 +16321,7 @@ x Une ponction lombaire est le premier examen ⇄ L’IRM est le premier examen
 ~ Peurs, travail, moral : comment appelle-t-on ces freins à la guérison du mal de dos ?
 ~ Lombalgie qui risque de durer : quel nom pour les facteurs psychosociaux ?
 - Drapeaux noirs / Critères de Waddell
+~ Mal de dos : comment nomme-t-on les facteurs psychosociaux de chronicité ?
 
 @ r61-rch-u2-sac1
 = Sacralgie : causes à rechercher ? ⇒ Fracture de fatigue chez la femme âgée ostéoporotique ; Sacro-iliite inflammatoire ; Métastase ou tumeur sacrée ; Fracture du sacrum du post-partum
@@ -16400,6 +16485,7 @@ x Une douleur qui cède au repos est un drapeau rouge ⇄ Une douleur nocturne q
 = Causes de rachialgie secondaire ? ⇒ Fracture ostéoporotique ; Spondylodiscite ; Anévrisme de l’aorte abdominale
 ~ Mal de dos non commun : quelles causes chercher ?
 ~ Quelles maladies provoquent une rachialgie secondaire ?
+~ À quelles maladies attribuer une rachialgie secondaire ?
 
 @ r61-rch-y-ex1
 = Homme âgé fumeur, lombalgie brutale avec instabilité hémodynamique : diagnostic à évoquer ? ⇒ Rupture d’anévrisme aortique
@@ -16427,6 +16513,7 @@ x Une douleur qui cède au repos est un drapeau rouge ⇄ Une douleur nocturne q
 = Rachialgie : causes extra-rachidiennes ? ⇒ Colique néphrétique ; Pancréatite ; Anévrisme aortique
 ~ Mal de dos dont l’origine n’est pas le dos : quelles causes ?
 ~ Quels organes donnent une fausse douleur vertébrale ?
+~ Rachialgie sans lésion du rachis : à quelles maladies penser ?
 
 @ r61-v70-094-01
 = Lombalgie brutale d’une femme ostéoporotique de 75 ans : premier examen ? ⇒ Radiographie du rachis
@@ -16672,6 +16759,7 @@ x Une douleur qui cède au repos est un drapeau rouge ⇄ Une douleur nocturne q
 = Canal carpien : diagnostics différentiels ? ⇒ Radiculopathie C6-C7 ; Syringomyélie ; Ténosynovite de De Quervain
 ~ Fourmis dans la main : qu’est-ce qui imite un canal carpien ?
 ~ Main douloureuse, canal carpien écarté : quelles autres causes ?
+~ Quelles maladies peut-on confondre avec un syndrome du canal carpien ?
 
 @ r61-rad-defs
 = Associe chaque terme à sa définition ⇒ Syndrome canalaire : compression d’un nerf dans un défilé
@@ -17232,6 +17320,7 @@ x Une IRM est faite dès le premier jour ⇄ Sans signe de gravité, l’imageri
 = Mononeuropathie multiple aiguë : bilan étiologique urgent ? ⇒ ANCA ; Cryoglobulinémie ; Sérologies VHB et VHC
 ~ Multinévrite brutale : quelles prises de sang en urgence ?
 ~ Vascularite suspectée devant une multinévrite : que doser ?
+~ Quels dosages demander vite devant une mononeuropathie multiple ?
 
 @ r61-npp-d-ax1
 = Médicaments responsables de polyneuropathie axonale ? ⇒ Sels de platine ; Métronidazole au long cours ; Vincristine
@@ -17457,6 +17546,7 @@ x Le LCS est purulent ⇄ Le LCS est clair
 = Polyradiculonévrite aiguë : signes de gravité ? ⇒ Impossibilité de compter jusqu’à 20 en une expiration ; Troubles de déglutition ; Dysautonomie
 ~ PRNA : quels signes mènent en réanimation ?
 ~ Guillain-Barré : qu’est-ce qui met la vie en danger ?
+~ Polyradiculonévrite aiguë : quels signes font appeler le réanimateur ?
 
 @ r61-pra-n2-gra1
 = Polyradiculonévrite aiguë : signes imposant la réanimation ? ⇒ Toux inefficace ; Troubles de déglutition ; Capacité vitale effondrée ; Dysautonomie
@@ -21150,12 +21240,14 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Lentilles et point blanc sur la cornée : que craindre ?
 ~ Infiltrat cornéen blanc chez un porteur de lentilles : diagnostic ?
 - Ptérygion / Uvéite antérieure / Kératite herpétique dendritique
+~ Lentilles gardées la nuit, douleur et point blanc cornéen : quelle maladie ?
 
 @ r61-oeil-z2-ker1
 = Kératite infectieuse : place des corticoïdes locaux ? ⇒ Contre-indiqués
 ~ Cornée infectée : faut-il un collyre corticoïde ?
 ~ Collyre corticoïde et kératite infectieuse : quelle règle ?
 - Débutés avant l’antibiotique / Autorisés si l’œil est rouge / Utiles pour calmer la douleur
+~ Que penser des corticoïdes locaux dans une kératite infectieuse ?
 
 @ r61-cm-z2-ves1
 = Vessie neurologique rétentionnelle : objectif des autosondages ? ⇒ Protéger le haut appareil urinaire
@@ -21224,60 +21316,70 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Santé mentale selon l’OMS : quelle idée centrale ?
 ~ Comment l’OMS décrit-elle la santé mentale ?
 - Absence d’émotion négative / Réussite professionnelle / Capacité à vivre seul
+~ La santé mentale, d’après l’OMS : de quoi s’agit-il ?
 
 @ r61-taba-u3-ec1
 = Cigarette électronique : principe de fonctionnement ? ⇒ Aérosol d’un liquide chauffé, sans combustion
 ~ Vapoter : que se passe-t-il dans l’appareil ?
 ~ Comment une e-cigarette délivre-t-elle la nicotine ?
 - Dissolution de nicotine dans la salive / Pyrolyse de feuilles de tabac / Gaz comprimé nicotiné
+~ Que produit une cigarette électronique ?
 
 @ r61-glc-c3-iri1
 = Glaucome aigu par fermeture de l’angle : traitement définitif ? ⇒ Iridotomie au laser bilatérale
 ~ Fermeture aiguë de l’angle : quel geste évite la récidive ?
 ~ Après une crise de glaucome aigu : que faire aux deux yeux ?
 - Vitrectomie / Injection intravitréenne d’anti-VEGF / Greffe de cornée
+~ Crise de fermeture de l’angle passée : quel traitement empêche le retour ?
 
 @ r61-alc-b3-sev1
 = Prévention du sevrage alcoolique : adaptation des benzodiazépines ? ⇒ Score de Cushman
 ~ Sevrage alcoolique : quel score guide la dose de diazépam ?
 ~ Quel score surveille l’intensité d’un sevrage alcoolique ?
 - Score CAGE / Score FACE / Score de Child-Pugh
+~ Sur quel score régler les benzodiazépines d’un sevrage alcoolique ?
 
 @ r61-pra-t3-inh1
 = Guillain-Barré avec troubles de déglutition : risque principal ? ⇒ Pneumopathie d’inhalation
 ~ Guillain-Barré et fausses routes : que craindre ?
 ~ Atteinte bulbaire d’une PRN aiguë : quelle complication ?
 - Perforation œsophagienne / Méningite bactérienne / Embolie gazeuse
+~ Que redouter quand un Guillain-Barré gêne la déglutition ?
 
 @ r61-pra-z2-gb1
 = Guillain-Barré : proportion de patients nécessitant une ventilation mécanique ? ⇒ Environ 25 %
 ~ Combien de Guillain-Barré finissent sous respirateur ?
 ~ Guillain-Barré : quelle part passe par la ventilation ?
 - Environ 5 % / Environ 50 % / Environ 75 %
+~ Quel pourcentage de Guillain-Barré requiert une assistance respiratoire ?
 
 @ r61-paup-iii
 = Ptosis brutal avec mydriase et céphalée : examen à faire en urgence ? ⇒ Angioscanner ou angio-IRM cérébrale
 ~ Paupière tombée, pupille dilatée et mal de tête : quel examen ?
 ~ III douloureux et mydriase : quelle imagerie sans attendre ?
 - Doppler des carotides / Scanner des orbites sans injection / Radiographie du crâne
+~ Paralysie douloureuse du III avec mydriase : quel examen demander tout de suite ?
 
 @ r61-p66-adapt-enfant-ttt
 = Traitement de première intention d’un trouble de l’adaptation chez l’enfant ? ⇒ Psychothérapie et soutien familial
 ~ Enfant mal adapté à un déménagement : quel traitement ?
 ~ Aider un enfant après un stress : que proposer d’abord ?
 - Mélatonine au long cours / Hospitalisation en pédopsychiatrie / Méthylphénidate
+~ Trouble de l’adaptation d’un enfant : par quel traitement commencer ?
 
 @ r61-rch-t3-met1
 = Rachialgie tumorale : cause la plus fréquente ? ⇒ Métastase vertébrale
 ~ Mal de dos d’origine tumorale : quelle lésion le plus souvent ?
 ~ Quelle tumeur de vertèbre est la plus fréquente ?
 - Ostéome ostéoïde / Chordome / Méningiome
+~ Tumeur du rachis de l’adulte : laquelle voit-on le plus souvent ?
 
 @ r61-paup-a3-ent1
 = Entropion en attente de chirurgie : mesure temporaire ? ⇒ Adhésif tirant la paupière
 ~ Paupière enroulée vers l’œil : que faire en attendant l’opération ?
 ~ Entropion : quel geste simple protège la cornée ?
 - Occlusion de l’œil sain / Compresses froides / Injection de corticoïde
+~ Que faire d’un entropion avant de pouvoir l’opérer ?
 
 @ r61-paup-a3-org1
 = Orgelet : de quelle infection s’agit-il ? ⇒ Furoncle du follicule d’un cil
@@ -21291,120 +21393,140 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Boule de paupière froide, présente depuis un mois : quel nom ?
 ~ Quel nodule palpébral est inflammatoire mais non infectieux ?
 - Carcinome sébacé / Xanthélasma / Molluscum
+~ Granulome d’une glande de Meibomius : quel nom porte-t-il ?
 
 @ r61-paup-f3-ect1
 = Ectropion sénile symptomatique : traitement ? ⇒ Chirurgie palpébrale
 ~ Paupière éversée qui larmoie chez un aîné : que proposer ?
 ~ Ectropion gênant : quel traitement définitif ?
 - Larmes artificielles seules / Toxine botulique / Laser argon
+~ Que proposer à un patient gêné par un ectropion sénile ?
 
 @ r61-paup-f3-ent1
 = Cils déviés vers la cornée sur un bord palpébral normalement positionné ? ⇒ Trichiasis
 ~ Cils qui frottent la cornée, paupière en place : quel nom ?
 ~ Comment appelle-t-on une mauvaise direction des cils ?
 - Distichiasis / Madarose / Blépharochalasis
+~ Paupière bien placée mais cils tournés vers l’œil : quel terme ?
 
 @ r61-paup-g3-ch1
 = Chalazion récent : traitement de première intention ? ⇒ Compresses chaudes et massages
 ~ Chalazion de quelques jours : que conseiller ?
 ~ Boule de paupière récente : quels soins ?
 - Collyre anesthésique / Aciclovir pommade / Occlusion palpébrale
+~ Par quoi commencer devant un chalazion récent ?
 
 @ r61-oeil-t3-hsc1
 = Hémorragie sous-conjonctivale isolée : délai de régression ? ⇒ 1 à 3 semaines
 ~ Tache rouge du blanc de l’œil : en combien de temps part-elle ?
 ~ Hémorragie sous-conjonctivale banale : quelle durée ?
 - 2 à 3 jours / 2 à 3 mois / Moins de 6 heures
+~ Hémorragie sous-conjonctivale simple : quand disparaît-elle ?
 
 @ r61-dpm-f3-som1
 = Jeune enfant, cris en début de nuit, amnésie au réveil : diagnostic ? ⇒ Terreurs nocturnes
 ~ Enfant qui hurle la nuit et oublie tout : quel trouble ?
 ~ Éveil en pleurs une heure après l’endormissement, sans souvenir : diagnostic ?
 - Somnambulisme / Insomnie d’endormissement / Narcolepsie
+~ Cris, agitation puis oubli total au réveil, chez un petit : quel trouble du sommeil ?
 
 @ r61-dpm-z2-enc1
 = Encoprésie : âge à partir duquel on la retient ? ⇒ 4 ans
 ~ À partir de quel âge parle-t-on d’encoprésie ?
 ~ Souillures fécales : quel âge minimal pour le diagnostic ?
 - 3 ans / 6 ans / 8 ans
+~ Quel âge minimal exige le diagnostic d’encoprésie ?
 
 @ r61-dpm-z2-reg1
 = Régression des acquisitions d’un nourrisson : conduite ? ⇒ Bilan neurologique rapide
 ~ Bébé qui perd ce qu’il savait faire : que faire ?
 ~ Perte d’acquisitions chez un nourrisson : quelle suite donner ?
 - Rassurer les parents / Contrôle au prochain vaccin / Entrée en crèche
+~ Un nourrisson perd ses acquisitions : que faire ?
 
 @ r61-mal2-sbs-tdm-cas
 = Nourrisson, HSD bilatéral et de la faux, récit absent : évoquer ? ⇒ Syndrome du bébé secoué
 ~ Bébé, sang sous-dural bilatéral sans explication : que suspecter ?
 ~ Quelle cause à un HSD interhémisphérique du nourrisson ?
 - Convulsion fébrile simple / Rupture d’anévrisme / Accouchement par ventouse
+~ Hématomes sous-duraux multiples chez un nourrisson : quelle maltraitance évoquer ?
 
 @ lot-074-16
 = Attaque de panique aux urgences, échec de la réassurance : traitement ? ⇒ Benzodiazépine per os, demi-vie courte
 ~ Crise d’angoisse persistante aux urgences : quel médicament ?
 ~ La réassurance échoue pendant une attaque de panique : que donner ?
 - Valproate intraveineux / Paroxétine en dose unique / Mélatonine
+~ Panique qui ne cède pas à la parole : que prescrire aux urgences ?
 
 @ lot-074-18
 = Traitement de première intention de l’insomnie chronique de l’adulte ? ⇒ TCC de l’insomnie
 ~ Dormir mal depuis plus de trois mois : quel traitement d’abord ?
 ~ Insomnie chronique : que recommander en premier ?
 - Mirtazapine / Alimémazine / Doxylamine chaque soir
+~ Par quoi commence le traitement d’une insomnie chronique ?
 
 @ r61-psyt-u2-hyp1
 = Hypnotique pour insomnie : durée maximale de prescription, sevrage compris ? ⇒ 4 semaines
 ~ Combien de temps au plus prescrire un somnifère ?
 ~ Zolpidem : quelle durée maximale ?
 - 2 semaines / 10 jours / 24 semaines
+~ Ordonnance d’un hypnotique : quelle limite de durée ?
 
 @ r61-am-z2-bou1
 = Boulimie : pourquoi régulariser les repas ? ⇒ Casser le cycle restriction-crise
 ~ Boulimie : quel intérêt à manger à heures fixes ?
 ~ Pourquoi demander des repas réguliers à une patiente boulimique ?
 - Éviter les vomissements par la fatigue / Prendre du poids vite / Remplacer la psychothérapie
+~ Dans la boulimie, à quoi servent des repas à heures régulières ?
 
 @ r61-rcsp-b3-sta1
 = Retard statural avec poids conservé : orientation ? ⇒ Cause endocrinienne
 ~ Enfant petit mais bien nourri : quelle piste ?
 ~ Taille qui ralentit, poids normal : quelle origine ?
 - Cause psychiatrique / Parasitose digestive / Maladie de Crohn
+~ Quelle origine suspecter quand la taille ralentit sans perte de poids ?
 
 @ r61-oeil-q3-her1
 = Uvéite antérieure : condition avant de prescrire des corticoïdes locaux ? ⇒ Exclure une kératite herpétique
 ~ Avant un collyre corticoïde dans une uvéite : que faut-il écarter ?
 ~ Uvéite antérieure : quelle infection cornéenne éliminer avant les corticoïdes ?
 - Une conjonctivite allergique / Une cataracte / Une myopie forte
+~ Uvéite antérieure à traiter par corticoïdes : quelle vérification préalable ?
 
 @ r61-oeil-uveite-cause
 = Homme jeune, lombalgies nocturnes, uvéite antérieure aiguë unilatérale : cause ? ⇒ Spondyloarthrite HLA-B27
 ~ Uvéite brutale d’un œil et dos raide la nuit : quelle maladie ?
 ~ Quel rhumatisme donne des uvéites antérieures à bascule ?
 - Polyarthrite rhumatoïde / Lupus / Sarcoïdose
+~ Uvéite antérieure et douleurs lombaires de seconde partie de nuit : quelle cause ?
 
 @ r61-tsom-a3-som1
 = Symptôme somatique pénible avec pensées et temps consacrés excessifs : trouble ? ⇒ Symptomatologie somatique
 ~ Douleur réelle et inquiétude envahissante pour sa santé : quel trouble ?
 ~ Symptôme physique plus pensées excessives : quel diagnostic DSM-5 ?
 - Trouble panique / Trouble obsessionnel-compulsif / Trouble dysmorphique
+~ Patient envahi par un symptôme physique bien réel : quel trouble évoquer ?
 
 @ r61-epis-a3-post1
 = Épistaxis : écoulement surtout pharyngé, signe de quel type ? ⇒ Postérieure
 ~ Sang qui coule dans la gorge plutôt que par le nez : quelle épistaxis ?
 ~ Saignement nasal visible au fond de la gorge : quelle origine ?
 - D’origine sinusienne / D’origine gingivale / D’origine digestive
+~ Épistaxis avec sang dans le pharynx : de quel type s’agit-il ?
 
 @ r61-avis-c3-eth1
 = Neuropathie optique sous éthambutol : conduite ? ⇒ Arrêt de l’éthambutol
 ~ Baisse de vision sous antituberculeux : que faire ?
 ~ Éthambutol et vision des couleurs altérée : quelle mesure ?
 - Ajout de vitamine B1 / Prescription de lunettes / Poursuite sous surveillance
+~ Vision qui baisse sous éthambutol : quelle décision prendre ?
 
 @ r61-paup-x2-org1
 = Photo : nodule douloureux du bord libre centré sur un cil avec point jaune ? ⇒ Orgelet
 ~ Point jaune douloureux à la racine d’un cil : diagnostic ?
 ~ Photo : petite pustule rouge au bord de la paupière, quel nom ?
 - Papillome / Blépharite / Kyste de Moll
+~ Furoncle d’un cil : quel est son nom ?
 
 @ r61-p66-b3-tsa1
 = Symptômes post-traumatiques de 3 jours à 1 mois : diagnostic ? ⇒ Trouble de stress aigu
@@ -21417,12 +21539,14 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ À partir de combien d’épisodes la dépression est-elle récurrente ?
 ~ Dépression récurrente : combien d’épisodes ?
 - 3 épisodes / 4 épisodes / 1 épisode de deux ans
+~ Combien d’épisodes faut-il pour un trouble dépressif récurrent ?
 
 @ r61-am-b3-hb1
 = Crises de boulimie sans vomissements ni jeûne compensatoire : trouble ? ⇒ Hyperphagie boulimique
 ~ Compulsions alimentaires sans compensation : quel TCA ?
 ~ Accès de gloutonnerie sans purge et prise de poids : diagnostic ?
 - Pica / Potomanie / Grignotage normal
+~ Crises alimentaires répétées, aucune purge : comment s’appelle ce trouble ?
 
 @ r61-am-f3-bou2
 = Vomissements provoqués répétés : glande salivaire hypertrophiée ? ⇒ Parotide
@@ -21441,12 +21565,14 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Boulimie ou hyperphagie boulimique : quelle différence ?
 ~ Qu’est-ce qui sépare l’hyperphagie boulimique de la boulimie ?
 - Présence de vomissements / Absence de culpabilité / Restriction alimentaire permanente
+~ Par quoi l’hyperphagie boulimique diffère-t-elle de la boulimie ?
 
 @ r61-am-s3-hyp1
 = Hyperphagie boulimique : fréquence et durée minimales des crises (DSM-5) ? ⇒ 1 fois par semaine pendant 3 mois
 ~ Hyperphagie boulimique : quel rythme de crises pour le diagnostic ?
 ~ Quel seuil DSM-5 pour l’hyperphagie boulimique ?
 - 5 fois par semaine pendant 1 an / 2 fois par mois pendant 2 mois / 1 fois par semaine pendant 2 semaines
+~ Hyperphagie boulimique : quelle fréquence de crises exige le DSM-5 ?
 
 @ r61-am-z2-bou2
 = Boulimie : pourquoi le trouble reste-t-il souvent caché ? ⇒ Poids habituellement normal
@@ -21459,12 +21585,14 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Corriger un astigmatisme : quels verres ?
 ~ Quelle forme de verre compense un astigmatisme ?
 - Verres teintés / Verres plans filtrants / Loupes biconvexes
+~ Par quels verres corrige-t-on un astigmatisme ?
 
 @ r61-refr-f3-pres1
 = Presbytie : mécanisme ? ⇒ Perte d’accommodation du cristallin
 ~ Lire de loin après 45 ans : que se passe-t-il dans l’œil ?
 ~ Pourquoi devient-on presbyte ?
 - Rétrécissement de la pupille / Déshydratation du vitré / Dégénérescence de la macula
+~ D’où vient la presbytie ?
 
 @ r61-ppsy-u3-umb1
 = Psychose puerpérale : lieu d’hospitalisation à privilégier ? ⇒ Unité mère-bébé
@@ -21483,30 +21611,35 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Débuter la méthadone : quel prescripteur ?
 ~ Qui a le droit d’initier un traitement par méthadone ?
 - Tout médecin généraliste seul / Tout infirmier scolaire / Tout chirurgien-dentiste
+~ Première ordonnance de méthadone : qui peut la rédiger ?
 
 @ r61-glc-o3-ref1
 = Après chirurgie réfractive cornéenne : effet sur la mesure de la PIO ? ⇒ PIO sous-estimée
 ~ Patient opéré de myopie au laser : que vaut sa PIO mesurée ?
 ~ Cornée amincie par le laser : quelle erreur sur la PIO ?
 - PIO variable selon la pupille / PIO égale au double / PIO nulle à l’air
+~ Cornée amincie par chirurgie réfractive : quelle conséquence sur la PIO mesurée ?
 
 @ r61-glc-ov2-pachy
 = Mesure de l’épaisseur cornéenne centrale : nom de l’examen ? ⇒ Pachymétrie
 ~ Glaucome : quel examen mesure l’épaisseur de la cornée ?
 ~ Comment s’appelle la mesure d’épaisseur de la cornée ?
 - Tonométrie / Périmétrie / Topographie rétinienne
+~ Quel examen chiffre l’épaisseur de la cornée ?
 
 @ r61-p66-b3-bip1
 = Avant de prescrire un antidépresseur : antécédent à rechercher ? ⇒ Épisode maniaque
 ~ Dépression : que chercher dans le passé avant l’antidépresseur ?
 ~ Quel antécédent contre-indique un antidépresseur seul ?
 - Crise d’épilepsie fébrile / Énurésie / Allergie au pollen
+~ Que chercher dans les antécédents d’un déprimé avant tout antidépresseur ?
 
 @ r61-p66-g3-edc1
 = Épisode dépressif caractérisé : durée minimale des symptômes ? ⇒ 2 semaines
 ~ Tristesse et anhédonie : depuis combien de temps pour un EDC ?
 ~ Quelle durée faut-il pour parler d’épisode dépressif ?
 - 5 jours / 3 mois / 1 an
+~ Combien de temps les symptômes doivent-ils durer pour un EDC ?
 
 @ r61-avis-d3-cmt1
 = Cécité monoculaire transitoire : pourquoi explorer la carotide homolatérale ? ⇒ Artère ophtalmique issue de la carotide interne
@@ -22093,6 +22226,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Effets indésirables des benzodiazépines ? ⇒ Amnésie antérograde ; Chutes chez le sujet âgé ; Dépendance ; Dépression respiratoire avec les opioïdes
 ~ Benzodiazépines : quels effets gênants ?
 ~ Que peut provoquer une benzodiazépine chez le patient ?
+~ Quels risques fait courir un traitement par benzodiazépine ?
 
 @ lot-074-21
 = Molécules thymorégulatrices ? ⇒ Lithium ; Valproate ; Lamotrigine ; Quétiapine
@@ -22104,66 +22238,79 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Facteurs impliqués dans l’apparition d’un trouble anxieux ? ⇒ Vulnérabilité génétique ; Inhibition comportementale de l’enfant ; Conditionnement ; Événements de vie stressants
 ~ Pourquoi développe-t-on un trouble anxieux ?
 ~ Trouble anxieux : quels facteurs y contribuent ?
+~ D’où vient un trouble anxieux ?
 
 @ r61-myas-diagnostic
 = Signes évocateurs d’une myasthénie ? ⇒ Ptosis fluctuant ; Diplopie ; Aggravation en fin de journée ; Voix nasonnée
 ~ Myasthénie : quels symptômes la suggèrent ?
 ~ Fatigue des muscles en fin de journée : quels signes de myasthénie ?
+~ Quels signes font évoquer une myasthénie ?
 
 @ r61-pra-declencheurs
 = Quels événements peuvent précéder un syndrome de Guillain-Barré ? ⇒ Gastro-entérite à Campylobacter jejuni ; Infection à CMV ; Primo-infection VIH ; Infection à Zika
 ~ Guillain-Barré : que retrouve-t-on dans les semaines précédentes ?
 ~ Quels facteurs déclenchent un syndrome de Guillain-Barré ?
+~ Après quels événements survient un Guillain-Barré ?
 
 @ r61-myas-medicaments
 = Médicaments à risque d’aggraver une myasthénie ? ⇒ Aminosides ; Fluoroquinolones ; Bêtabloquants ; Sulfate de magnésium IV
 ~ Myasthénique : quels médicaments éviter ?
 ~ Quels traitements peuvent déclencher une poussée myasthénique ?
+~ Quels médicaments sont dangereux dans la myasthénie ?
 
 @ lot-078-09
 = Quels signes évoquent un sevrage aux opioïdes ? ⇒ Mydriase ; Rhinorrhée et larmoiement ; Bâillements ; Diarrhée
 ~ Manque d’héroïne : quels signes ?
 ~ Sevrage en opioïdes : que constate-t-on ?
+~ Quels symptômes apparaissent quand un usager d’héroïne est en manque ?
 
 @ r61-paup-photo-orgelet
 = Que montre typiquement la photographie d’un orgelet ? ⇒ Tuméfaction du bord libre ; Pustule à son sommet ; Centrage par un cil ; Rougeur et œdème
 ~ Photo d’un orgelet : que voit-on ?
 ~ Orgelet : quels signes au bord de la paupière ?
+~ À quoi ressemble un orgelet ?
 
 @ r61-myas-paraclinique
 = Examens confirmant le diagnostic de myasthénie ? ⇒ Anticorps anti-RACh ; Décrément à la stimulation répétitive ; Test à la néostigmine
 ~ Myasthénie : quels examens la prouvent ?
 ~ Comment confirmer une myasthénie ?
+~ Quels examens apportent la preuve d’une myasthénie ?
 
 @ r61-oeil-secheresse-ttt
 = Traitements de la sécheresse oculaire ? ⇒ Larmes artificielles sans conservateur ; Hygiène palpébrale ; Pauses lors du travail sur écran ; Ciclosporine en collyre si forme sévère
 ~ Œil sec : que proposer ?
 ~ Yeux qui brûlent par manque de larmes : quels traitements ?
+~ Comment soulager un œil sec ?
 
 @ edn-096-06-v58
 = Causes principales de polyneuropathie axonale longueur-dépendante ? ⇒ Diabète ; Alcoolisme chronique ; Vincristine ; Carence en vitamine B12
 ~ Pieds engourdis en chaussettes : quelles causes ?
 ~ Neuropathie axonale en chaussettes : quelles étiologies principales ?
+~ Quelles maladies provoquent une polyneuropathie axonale longueur-dépendante ?
 
 @ r61-cm-a3-cau1
 = Queue de cheval : causes autres que la hernie discale ? ⇒ Canal lombaire étroit décompensé ; Hématome épidural sous anticoagulant ; Abcès épidural
 ~ Queue de cheval sans hernie : quelles causes ?
 ~ Hors hernie, qu’est-ce qui comprime la queue de cheval ?
+~ En dehors d’une hernie, quelles lésions compriment la queue de cheval ?
 
 @ r61-cm-m3-qdc1
 = Causes d’un syndrome de la queue de cheval ? ⇒ Hernie discale massive ; Épendymome ; Spondylodiscite
 ~ Qu’est-ce qui peut comprimer la queue de cheval ?
 ~ Queue de cheval : quelles lésions en sont responsables ?
+~ D’où vient une compression de la queue de cheval ?
 
 @ r61-cm-o3-qdc1
 = Syndrome de la queue de cheval : étiologies ? ⇒ Hernie discale volumineuse ; Canal lombaire étroit décompensé ; Hématome épidural ; Métastase
 ~ Anesthésie en selle et rétention : quelles étiologies ?
 ~ Compression de la queue de cheval : d’où vient-elle ?
+~ Quelles étiologies pour un syndrome de la queue de cheval ?
 
 @ r61-cm-t3-tum1
 = Syndrome de la queue de cheval : tumeurs en cause ? ⇒ Schwannome ; Méningiome ; Épendymome
 ~ Quelles tumeurs compriment la queue de cheval ?
 ~ Queue de cheval d’origine tumorale : lesquelles ?
+~ Tumeurs de la queue de cheval : quels types ?
 
 @ r61-rad-a3-cc1
 = Canal carpien : causes générales à rechercher ? ⇒ Hypothyroïdie ; Amylose ; Séquelle de fracture du poignet
@@ -28338,6 +28485,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quel signe cherche-t-on en grattant le bord externe du pied ?
 ~ Jambes raides, réflexes vifs, plante grattée : quel signe attendre ?
 - Signe de Homans / Signe de Froment / Signe de Kernig
+~ Quelle réponse plantaire signe une atteinte du faisceau pyramidal ?
 
 @ r61-v71-093-02
 = Quel dermatome correspond à l’ombilic ? ⇒ T10
@@ -28488,6 +28636,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quelle est la prévalence de la lombalgie au cours de la vie ?
 ~ Lumbago pour la première fois à 35 ans, se croit seul : quelle part lui citer ?
 - 1 % / 10 % / 20 %
+~ Combien de personnes souffriront un jour d’une lombalgie ?
 
 @ r61-v71-094-02
 = De quelle couleur sont les drapeaux des facteurs psychosociaux de la lombalgie ? ⇒ Jaunes

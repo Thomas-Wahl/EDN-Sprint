@@ -12,6 +12,7 @@
 = Lésions coliques augmentant le risque de cancer ultérieur ? ⇒ Adénome de 15 mm à contingent villeux ; Lésion festonnée sessile ; Rectocolite hémorragique pancolique depuis 12 ans
 ~ Quels côlons surveiller de près ?
 ~ Après la coloscopie : quelles lésions annoncent un risque futur ?
+~ Quelles lésions coliques exposent à un cancer futur ?
 
 @ lot-301-10
 = Indications d’une consultation d’oncogénétique devant un cancer colorectal ? ⇒ Cancer colorectal diagnostiqué à 45 ans ; Tumeur avec instabilité microsatellitaire ; Plus de 10 adénomes coliques ; Mère traitée pour un cancer de l’endomètre à 48 ans
@@ -98,6 +99,7 @@
 = Lésions coliques à risque de cancer ultérieur ? ⇒ Adénome de plus de 10 mm ; Lésion festonnée sessile ; RCH ancienne et étendue
 ~ Polype ou maladie du côlon : qu’est-ce qui prépare un cancer ?
 ~ Côlon : quelles anomalies imposent une surveillance ?
+~ Quelles lésions du côlon peuvent se cancériser ?
 
 @ r61-ccr-f-fil1
 = Adénome colique : taille associée à un risque accru de transformation ? ⇒ ≥ 1 cm
@@ -490,6 +492,7 @@ x Un ventre souple exclut le cancer ⇄ Un examen normal n’exclut pas le cance
 = Carcinome épidermoïde cutané : terrains favorisants ? ⇒ Transplantation d’organe ; Cicatrice de brûlure ; Ulcère chronique
 ~ Épidermoïde de la peau : sur quels terrains ?
 ~ Quels patients font des carcinomes épidermoïdes cutanés ?
+~ Qu’est-ce qui prédispose au carcinome épidermoïde cutané ?
 
 @ r61-tcut-c3-vpc1
 = Signe du vilain petit canard : définition ? ⇒ Lésion différente des autres nævus du patient
@@ -507,6 +510,7 @@ x Un ventre souple exclut le cancer ⇄ Un examen normal n’exclut pas le cance
 = Caractéristiques du carcinome épidermoïde cutané ? ⇒ Base indurée ; Kératose actinique préalable ; Possibles métastases ganglionnaires ; Atteinte possible des muqueuses
 ~ Épidermoïde de la peau : quels traits ?
 ~ Bourgeon ulcéré du visage : que retenir du carcinome épidermoïde ?
+~ Quels éléments caractérisent un carcinome épidermoïde de la peau ?
 
 @ r61-tcut-f-pre1
 = Lésion squameuse rugueuse du visage chez un sujet âgé exposé au soleil : nature ? ⇒ Lésion précancéreuse
@@ -1026,11 +1030,13 @@ x Les cabines UV préparent la peau sans risque ⇄ Les cabines UV augmentent le
 = Étapes de l’examen clinique d’un cancer gastrique suspecté ? ⇒ Pesée et perte de poids ; Palpation sus-claviculaire gauche ; Toucher rectal ; Recherche d’ascite
 ~ Cancer de l’estomac possible : que palper, que mesurer ?
 ~ Tumeur gastrique : quels temps de l’examen ?
+~ Que comporte l’examen clinique quand on suspecte un cancer gastrique ?
 
 @ lot-303-10
 = Bilan biologique d’un cancer gastrique ? ⇒ Hémogramme ; Ferritine ; Albuminémie ; Bilan hépatique
 ~ Cancer de l’estomac : que doser ?
 ~ Tumeur gastrique : quelles prises de sang ?
+~ Quels dosages demander devant un cancer gastrique ?
 
 @ r61-estm-b-bio2
 = ACE et CA 19-9 dans le cancer gastrique : intérêt ? ⇒ Suivi
@@ -1057,6 +1063,7 @@ x Les cabines UV préparent la peau sans risque ⇄ Les cabines UV augmentent le
 = Cancer gastrique : éléments de l’examen clinique ? ⇒ Ganglion sus-claviculaire gauche ; Examen gynécologique ; Toucher rectal
 ~ Cancer de l’estomac : que chercher à l’examen ?
 ~ Tumeur gastrique : où chercher une extension à la main ?
+~ Quels gestes d’examen cherchent l’extension d’un cancer gastrique ?
 
 @ r61-estm-m-ex1
 = Cancer gastrique : signes cliniques d’extension ? ⇒ Ganglion de Troisier ; Nodule du Douglas ; Ascite ; Hépatomégalie
@@ -1073,6 +1080,7 @@ x Les cabines UV préparent la peau sans risque ⇄ Les cabines UV augmentent le
 = Cancer de l’estomac : éléments de l’examen clinique ? ⇒ Ganglion de Troisier ; Masse épigastrique ; Ascite ; Perte de poids
 ~ Cancer de l’estomac : que trouve-t-on à l’examen ?
 ~ Quels signes physiques d’un cancer gastrique évolué ?
+~ Que révèle l’examen dans un cancer gastrique avancé ?
 
 @ r61-estm-n3-fdr1
 = Adénocarcinome gastrique : facteurs de risque ? ⇒ Helicobacter pylori ; Maladie de Biermer ; Syndrome de Lynch ; Gastrectomie partielle ancienne
@@ -1094,6 +1102,7 @@ x Les cabines UV préparent la peau sans risque ⇄ Les cabines UV augmentent le
 = Cancer gastrique : examen clinique ? ⇒ Ganglion de Troisier ; Toucher rectal ; Performance status
 ~ Cancer de l’estomac : comment examiner le patient ?
 ~ Tumeur gastrique : quels éléments de l’examen noter ?
+~ Quels éléments d’examen consigner devant un cancer gastrique ?
 
 @ r61-v70-303-01
 = Linite gastrique : quelle cellule caractérise ce cancer ? ⇒ Cellule en bague à chaton
@@ -1752,6 +1761,7 @@ x Le dépistage s’arrête après guérison d’une hépatite C ⇄ Le dépista
 = Reflux gastro-œsophagien : indications de l’endoscopie ? ⇒ Début après 50 ans ; Amaigrissement ; Dysphagie
 ~ Brûlures : quand demander une fibroscopie ?
 ~ Reflux acide : quels éléments mènent à l’endoscopie ?
+~ Dans quels cas un reflux impose-t-il une endoscopie ?
 
 @ r61-oeso-extension
 = Associez chaque signe à son mécanisme d’extension. ⇒ Dysphonie → paralysie récurrentielle
@@ -1773,6 +1783,7 @@ x Le dépistage s’arrête après guérison d’une hépatite C ⇄ Le dépista
 = Fibroscopie œsogastrique : indications ? ⇒ Odynophagie ; Anémie ferriprive inexpliquée ; Reflux débutant après 50 ans
 ~ Quand voir l’œsophage et l’estomac par endoscopie ?
 ~ EOGD : devant quels signes ?
+~ Quels symptômes justifient une endoscopie œsogastrique ?
 
 @ r61-oeso-m-fog1
 = Indications de la fibroscopie œsogastrique ? ⇒ Dysphagie ; Anémie ferriprive inexpliquée ; Hémorragie digestive haute ; Ingestion de caustiques
@@ -1843,6 +1854,7 @@ x Le dépistage s’arrête après guérison d’une hépatite C ⇄ Le dépista
 = Cancer de l’œsophage : examens du bilan ? ⇒ Fibroscopie avec biopsies ; Scanner thoraco-abdominal ; TEP-scanner si projet curatif
 ~ Cancer de l’œsophage : que demander ?
 ~ Tumeur œsophagienne : quels examens pour prouver et classer ?
+~ Quels examens composent le bilan d’un cancer de l’œsophage ?
 
 @ r61-oeso-y-ci1
 = Associez le signe à la structure envahie par le cancer de l’œsophage. ⇒ Claude Bernard-Horner : sympathique cervical
@@ -2074,6 +2086,7 @@ x Elle disparaît toute seule ⇄ Elle s’aggrave peu à peu
 = Métastases osseuses : cancers primitifs les plus fréquents ? ⇒ Prostate ; Poumon ; Rein ; Sein
 ~ Métastase osseuse : quels cancers chercher ?
 ~ Quels cancers vont vers l’os ?
+~ Quelles tumeurs donnent le plus de métastases osseuses ?
 
 @ r61-tos-orientation-regles
 = Biopsie d’une tumeur osseuse suspecte de sarcome : vrai ou faux ? ⇒ Après l’IRM, dans le centre de référence, trajet emporté lors de l’exérèse
@@ -2229,6 +2242,7 @@ x Une tumeur de l’os se biopsie n’importe où ⇄ La biopsie se fait en cent
 = Métastases osseuses : sites habituels ? ⇒ Rachis ; Bassin ; Fémur proximal
 ~ Métastases osseuses : quels os surtout ?
 ~ Où siègent d’ordinaire les métastases de l’os ?
+~ Quelles régions du squelette reçoivent le plus de métastases ?
 
 @ r61-v70-307-01
 = Exostose : de quelle tumeur bénigne est-ce l’autre nom ? ⇒ Ostéochondrome
@@ -2627,6 +2641,7 @@ x Le traitement est le même quelle que soit l’histologie ⇄ L’histologie g
 = Traitement de référence d’un cancer non à petites cellules localisé chez un patient opérable ? ⇒ Lobectomie avec curage ganglionnaire
 ~ Petit cancer du poumon chez un patient en bon état : quel traitement ?
 ~ Stade I d’un cancer non à petites cellules, EFR correctes : que faire ?
+~ Cancer bronchique non à petites cellules localisé : comment le traiter ?
 
 @ r61-kbp-pec-meta
 = Range chaque traitement : selon la cible moléculaire ou en l’absence de cible ? ⇒ Cible : inhibiteur de tyrosine kinase ; sans cible : immunothérapie ± chimiothérapie
@@ -2688,6 +2703,7 @@ x Une pneumonie qui récidive au même endroit est banale ⇄ Une pneumonie qui 
 = Deuxième facteur de risque environnemental du cancer bronchique après le tabac ? ⇒ Radon
 ~ Quel gaz radioactif naturel des maisons cause des cancers du poumon ?
 ~ Sous-sol granitique et maison peu aérée : quel cancérogène pulmonaire ?
+~ Cancer bronchique : quel facteur environnemental vient juste après le tabac ?
 
 @ r61-kbp-secondaire
 = Multiples nodules pulmonaires ronds, nets, en lâcher de ballons ? ⇒ Métastases pulmonaires
@@ -2725,6 +2741,7 @@ x Une pneumonie qui récidive au même endroit est banale ⇄ Une pneumonie qui 
 = Examens qui évaluent l’opérabilité respiratoire avant une lobectomie ? ⇒ EFR avec DLCO
 ~ Peut-on retirer un lobe à ce patient : quels tests de souffle demander ?
 ~ Chirurgie d’un cancer du poumon : comment prévoir la fonction respiratoire restante ?
+~ Avant une chirurgie pulmonaire, comment évalue-t-on le souffle ?
 
 @ r61-kbp-v-cibles
 = Associe chaque résultat du bilan tumoral à son traitement de référence. ⇒ EGFR : osimertinib ; ALK : alectinib
@@ -3419,6 +3436,7 @@ x Le cannabis fumé est sans effet ⇄ Le cannabis fumé augmente le risque
 = Gène dont la mutation constitutionnelle augmente le plus le risque de cancer prostatique agressif ? ⇒ BRCA2
 ~ Cancer de la prostate grave et familial : quelle mutation chercher ?
 ~ Quel gène connu en sénologie prédispose à un cancer prostatique agressif ?
+~ Cancer de la prostate agressif : quel gène de prédisposition rechercher ?
 
 @ r61-pros-fdr-hbp
 = Facteurs de risque du cancer de la prostate : vrai ou faux ? ⇒ L’HBP n’est pas un facteur de risque ; l’origine afro-antillaise l’est
@@ -3466,6 +3484,7 @@ x L’adénome de prostate devient un cancer ⇄ L’adénome et le cancer sont 
 = Homme, douleurs rachidiennes et lombaires, PSA à 450 ng/mL : diagnostic ? ⇒ Cancer de la prostate métastatique
 ~ Mal au dos et PSA à 450 ng/mL : quel diagnostic ?
 ~ Homme âgé aux os douloureux avec PSA très élevé : que conclure ?
+~ Douleurs osseuses et PSA à 450 ng/mL chez un homme : quel diagnostic ?
 
 @ r61-pros-ov3-5ari
 = Sous {dutastéride|finastéride} depuis {2-4} ans, PSA 3 ng/mL : PSA corrigé ? ⇒ 6 ng/mL
@@ -3816,6 +3835,7 @@ x Une scintigraphie est faite d’emblée ⇄ Le bilan dépend du niveau de risq
 ~ Castration et cancer de la prostate : quelle hormone supprime-t-on ?
 ~ Cancer prostatique hormonodépendant : de quelle hormone parle-t-on ?
 - Prolactine / Mélatonine / Parathormone
+~ De quelle hormone dépend le cancer de la prostate ?
 
 @ r61-v69-310-06
 = Sang dans le sperme après 50 ans : quel cancer chercher ? ⇒ Prostate
@@ -4392,6 +4412,7 @@ x Elle dissémine fréquemment la tumeur ⇄ Elle dissémine très rarement la t
 = Sites métastatiques principaux du cancer du rein ? ⇒ Poumon ; Os ; Cerveau ; Surrénale
 ~ Où un cancer du rein envoie-t-il ses métastases ?
 ~ Tumeur rénale : dans quels organes chercher une dissémination ?
+~ Vers quels organes diffuse un cancer du rein ?
 
 @ r61-rein-ov4-amp1
 = Masse rénale de densité négative, graisseuse, au scanner : diagnostic ? ⇒ Angiomyolipome
@@ -6683,6 +6704,7 @@ x Des globules blancs normaux écartent le diagnostic ⇄ Les globules blancs pe
 = Myélogramme d’un syndrome myélodysplasique ? ⇒ Moelle riche ; Dysplasie d’au moins une lignée ; Blastes inférieurs à 20 % ; Caryotype médullaire
 ~ SMD : que montre la moelle ?
 ~ Moelle d’un myélodysplasique : que cherche-t-on ?
+~ Que montre le myélogramme dans un syndrome myélodysplasique ?
 
 @ lot-316-06
 = Évolution des syndromes myélodysplasiques ? ⇒ Transformation en leucémie aiguë myéloïde ; Surcharge martiale post-transfusionnelle ; Infections liées à la neutropénie ; Pronostic évalué par l’IPSS-R
@@ -7137,6 +7159,7 @@ x Un prurit à l’eau l’écarte ⇄ Un prurit à l’eau est évocateur
 = Examens confirmant et caractérisant une LLC ? ⇒ Immunophénotypage lymphocytaire ; Score de Matutes ; Recherche de délétion 17p avant traitement
 ~ LLC : quels examens après la NFS ?
 ~ Prouver puis caractériser une LLC : avec quels tests ?
+~ Quels examens demander devant une LLC probable ?
 
 @ r61-llcx-b-bio2
 = Ombres de Gumprecht : définition ? ⇒ Cellules écrasées
@@ -7350,6 +7373,7 @@ x Un prurit à l’eau l’écarte ⇄ Un prurit à l’eau est évocateur
 ~ Quel lymphome non hodgkinien voit-on le plus ?
 ~ LNH de l’adulte : quel type en tête ?
 - Lymphome de la zone marginale / Lymphome lymphoplasmocytaire
+~ Parmi les LNH de l’adulte, lequel arrive en tête ?
 
 @ r61-lymph-hodgkin-clinique
 = Adulte jeune, adénopathie sus-claviculaire, prurit, masse médiastinale : diagnostic ? ⇒ Lymphome de Hodgkin
@@ -7367,6 +7391,7 @@ x Un prurit à l’eau l’écarte ⇄ Un prurit à l’eau est évocateur
 = Terrains d’immunodépression favorisant un lymphome ? ⇒ Infection par le VIH ; Transplantation d’organe ; Traitement immunosuppresseur ; Déficit immunitaire héréditaire
 ~ Défenses affaiblies et lymphome : dans quelles situations ?
 ~ Quels déficits immunitaires exposent au lymphome ?
+~ Quelles immunodépressions favorisent un lymphome ?
 
 @ r61-lymph-lyse
 = Syndrome de lyse tumorale : paramètre augmenté ou diminué ? ⇒ Kaliémie, phosphatémie, uricémie élevées ; calcémie basse
@@ -7759,6 +7784,7 @@ x Le VIH ne se teste pas ⇄ Le VIH se teste
 = Quels critères définissent une gammapathie monoclonale de signification indéterminée (MGUS) ? ⇒ Immunoglobuline monoclonale inférieure à 30 g/L ; Plasmocytose médullaire inférieure à 10 % ; Absence de critère CRAB
 ~ MGUS : quels critères ?
 ~ Pic monoclonal banal : quels critères le définissent ?
+~ Sur quels critères retenir un MGUS ?
 
 @ lot-320-08
 = Quels sont les trois types de complications rénales du myélome ? ⇒ Néphropathie à cylindres myélomateux ; Amylose AL ; Maladie des dépôts de chaînes légères
@@ -8076,6 +8102,7 @@ x Il faut une preuve certaine ⇄ Un doute suffit pour signaler
 = Quels principes guident la prescription chez la femme enceinte ? ⇒ Consulter le CRAT ; Tenir compte du terme de la grossesse ; Éviter les AINS à partir de 24 SA ; Le paracétamol est l’antalgique de référence
 ~ Prescrire à une femme enceinte : quels réflexes ?
 ~ Grossesse et ordonnance : quelles règles ?
+~ Quelles règles suivre avant de prescrire à une femme enceinte ?
 
 @ lot-322-06
 = Quels principes guident la prescription chez le cirrhotique ? ⇒ Tenir compte du score de Child-Pugh ; Éviter les benzodiazépines ; Éviter les AINS ; Paracétamol à dose réduite
@@ -8541,6 +8568,7 @@ x Les AINS sont permis au 3e trimestre ⇄ Les AINS sont interdits dès 24 SA
 = Automédication : situations concernées ? ⇒ Armoire à pharmacie familiale ; Médicaments de l’entourage ; Phytothérapie
 ~ Quels usages relèvent de l’automédication ?
 ~ Se soigner sans médecin : avec quels produits ?
+~ À quoi le terme « automédication » s’applique-t-il ?
 
 @ r61-etpo-i3-auto1
 = Patient qui se soigne seul avec des produits sans ordonnance : dangers ? ⇒ Surdosage par spécialités de même molécule ; Retard diagnostique ; Interactions médicamenteuses
@@ -8661,16 +8689,19 @@ x Les AINS sont permis au 3e trimestre ⇄ Les AINS sont interdits dès 24 SA
 = Pourquoi des effets indésirables apparaissent-ils après l’AMM ? ⇒ Effectifs limités des essais ; Durée courte des essais ; Populations exclues des essais
 ~ Effet découvert après la commercialisation : pourquoi si tard ?
 ~ Pourquoi un essai manque-t-il des effets rares ?
+~ Pourquoi l’AMM ne révèle-t-elle pas tous les effets indésirables ?
 
 @ r61-iatr-c3-anticho1
 = Sujet âgé : médicaments souvent inappropriés ? ⇒ Anticholinergiques ; Benzodiazépines à demi-vie longue ; AINS au long cours
 ~ Après 75 ans : quels médicaments éviter ?
 ~ Ordonnance d’un sujet âgé : que retirer d’abord ?
+~ Quels médicaments conviennent mal aux personnes âgées ?
 
 @ r61-iatr-c3-enj1
 = Hospitalisations pour effet indésirable : classes souvent en cause ? ⇒ Anticoagulants ; Antiagrégants ; Diurétiques
 ~ Quels médicaments amènent le plus souvent à l’hôpital ?
 ~ Iatrogénie : quelles classes causent des hospitalisations ?
+~ Quelles familles de médicaments font le plus hospitaliser ?
 
 @ r61-iatr-d3-err1
 = Catégorie d’erreur médicamenteuse et définition : appariez. ⇒ Appariement
@@ -8755,6 +8786,7 @@ x L’alcool est son champ principal ⇄ Les substances psychoactives, hors alco
 = Après une erreur médicamenteuse grave à l’hôpital : démarches ? ⇒ Information du patient ; Fiche d’événement indésirable ; Déclaration à l’ARS si événement grave associé aux soins ; Analyse en revue de morbi-mortalité
 ~ Erreur grave de médicament à l’hôpital : que faire ensuite ?
 ~ Un patient a reçu un mauvais produit et va mal : quelles démarches ?
+~ Quelles démarches suivent une erreur médicamenteuse grave ?
 
 @ r61-iatr-v-err-prev
 = Quelle démarche compare les traitements d’avant et d’après l’admission ? ⇒ Conciliation médicamenteuse
@@ -9137,6 +9169,7 @@ x Au-dessus de 10 g/dL on transfuse souvent ⇄ Au-dessus de 10 g/dL on transfus
 = Allo-immunisation anti-érythrocytaire : prévention ? ⇒ RAI avant transfusion ; Culots phénotypés Rh-Kell ; Limiter les transfusions inutiles
 ~ Éviter les anticorps anti-globules rouges : comment ?
 ~ Transfusé souvent : comment limiter l’allo-immunisation ?
+~ Par quelles mesures évite-t-on l’allo-immunisation anti-érythrocytaire ?
 
 @ r61-tf-enfant
 = Volume de CGR prescrit chez l’enfant ? ⇒ 15 mL/kg
@@ -9239,6 +9272,7 @@ x Au-dessus de 10 g/dL on transfuse souvent ⇄ Au-dessus de 10 g/dL on transfus
 = Plasma frais congelé : indications reconnues ? ⇒ Hémorragie massive ; CIVD avec saignement ; Échanges plasmatiques du PTT
 ~ Quand donner du plasma ?
 ~ PFC : pour quels malades ?
+~ Dans quelles situations transfuser du plasma frais congelé ?
 
 @ r61-tf-ov1-gs1
 = Avant une transfusion de CGR : examen réalisé sur deux prélèvements distincts ? ⇒ Groupe sanguin
@@ -9395,6 +9429,7 @@ x Au-dessus de 10 g/dL on transfuse souvent ⇄ Au-dessus de 10 g/dL on transfus
 ~ Plaquettes à transfuser : combien de temps se gardent-elles ?
 ~ Au bout de combien de jours jette-t-on des plaquettes ?
 - 21 jours / 12 heures
+~ Jusqu’à quand peut-on utiliser un concentré de plaquettes ?
 
 @ r61-tf-surveillance
 = Période de surveillance la plus rapprochée au cours d’une transfusion ? ⇒ 15 premières minutes
@@ -11929,6 +11964,7 @@ x Une diurèse normale est la règle ⇄ Une oligurie est fréquente
 = Mesures de la première heure du choc septique ? ⇒ Hémocultures avant antibiotiques ; Antibiothérapie dans l’heure ; Noradrénaline pour une PAM ≥ 65 mmHg ; Contrôle de la source infectieuse
 ~ Choc septique : que faire dans l’heure ?
 ~ Sepsis avec tension effondrée : quelles priorités ?
+~ Quels gestes dans la première heure d’un choc septique ?
 
 @ r61-choc-t-exp1
 = Choc hémorragique traumatique : vrai ou faux ? ⇒ Évaluer
@@ -12327,11 +12363,13 @@ x Une diurèse normale est la règle ⇄ Une oligurie est fréquente
 = Traumatisme abdominal fermé : signes faisant suspecter une lésion ? ⇒ Choc inexpliqué ; Ecchymose de ceinture ; Défense abdominale
 ~ Ventre d’un traumatisé : qu’est-ce qui inquiète ?
 ~ Choc sur le ventre : quels signes d’une lésion interne ?
+~ Quels signes font craindre une lésion après un choc abdominal ?
 
 @ r61-mb-a3-acsos1
 = Traumatisé crânien grave : objectifs de prévention des ACSOS ? ⇒ PAM ≥ 80 mmHg ; Natrémie normale ; Normocapnie
 ~ Traumatisé crânien grave : quels chiffres viser ?
 ~ Protéger un cerveau blessé : quels objectifs ?
+~ Quelles cibles maintenir pour éviter les ACSOS ?
 
 @ r61-mb-a3-sec1
 = Traumatisé sévère : étape après l’examen primaire ABCDE ? ⇒ Évaluation de la tête aux pieds
@@ -12442,6 +12480,7 @@ x Une diurèse normale est la règle ⇄ Une oligurie est fréquente
 = Choc hémorragique traumatique : mesures d’hémostase en urgence ? ⇒ Garrot si la compression ne suffit pas ; Ceinture pelvienne aux grands trochanters ; Acide tranexamique dans les 3 heures
 ~ Traumatisé qui saigne : comment arrêter l’hémorragie ?
 ~ Hémorragie d’un traumatisé : quels gestes ou médicaments ?
+~ Choc hémorragique d’un traumatisé : comment contrôler le saignement ?
 
 @ r61-mb-loges
 = Douleur croissante, résistante aux antalgiques, à l’étirement passif sous plâtre ? ⇒ Syndrome des loges
@@ -12481,6 +12520,7 @@ x On assoit le blessé pour l’examiner ⇄ On garde le blessé allongé, tête
 = Soins locaux initiaux d’une brûlure ? ⇒ Refroidir à l’eau tiède ; Retirer les bijoux ; Vérifier la vaccination antitétanique ; Nettoyage
 ~ Brûlure récente : quels premiers soins ?
 ~ Brûlure : que faire sur place puis au cabinet ?
+~ Que faire localement devant une brûlure récente ?
 
 @ r61-mb-n2-hem1
 = Traumatisé en choc hémorragique : gestes d’hémostase adaptés ? ⇒ Ceinture pelvienne ; Garrot ; Acide tranexamique ; Bloc si FAST positive et instable
@@ -12509,11 +12549,13 @@ x On assoit le blessé pour l’examiner ⇄ On garde le blessé allongé, tête
 = Traumatisé : éléments faisant suspecter une lésion abdominale ? ⇒ Ecchymose en bandoulière de ceinture ; Choc hémorragique inexpliqué ; Défense abdominale ; Fractures des dernières côtes gauches
 ~ Traumatisé : quand craindre un organe abdominal touché ?
 ~ Rate ou foie lésés : quels indices chez un accidenté ?
+~ Quels éléments orientent vers une lésion abdominale chez un traumatisé ?
 
 @ r61-mb-n3-frac1
 = Fracture de membre : mesures initiales ? ⇒ Ablation des bagues ; Immobilisation sus- et sous-jacente ; Examen vasculonerveux après le geste ; Antibioprophylaxie si fracture ouverte
 ~ Membre cassé : que faire d’abord ?
 ~ Fracture d’un membre : quels premiers gestes ?
+~ Que faire tout de suite devant une fracture de membre ?
 
 @ r61-mb-o-bru3
 = Profondeur de brûlure et aspect : appariez. ⇒ Appariement
@@ -12618,11 +12660,13 @@ x On assoit le blessé pour l’examiner ⇄ On garde le blessé allongé, tête
 = Fracture du rocher : signes otologiques ou faciaux ? ⇒ Otorrhée de liquide cérébrospinal ; Paralysie faciale ; Hémotympan
 ~ Rocher cassé : quels signes à l’oreille et au visage ?
 ~ Fracture du rocher : que voit-on ?
+~ Quels signes révèlent une fracture du rocher ?
 
 @ r61-mb-z2-fra1
 = Fracture de membre : gestes initiaux ? ⇒ Retrait des bijoux ; Immobilisation des articulations adjacentes ; Examen vasculo-nerveux
 ~ Membre fracturé : quelles étapes sur place ?
 ~ Immobiliser un membre cassé : que faire avant et après ?
+~ Comment prendre en charge un membre fracturé au début ?
 
 @ r61-rach-asia
 = Échelle de classification d’une lésion médullaire traumatique ? ⇒ ASIA
@@ -12846,6 +12890,7 @@ x On assoit le blessé pour l’examiner ⇄ On garde le blessé allongé, tête
 = Signes évoquant un traumatisme thoracique grave ? ⇒ Emphysème sous-cutané ; Abolition unilatérale du murmure ; Turgescence jugulaire ; Respiration paradoxale
 ~ Thorax blessé : quels signes inquiètent ?
 ~ Traumatisme du thorax : quels signes d’examen de gravité ?
+~ Quels signes font craindre un traumatisme thoracique grave ?
 
 @ r61-thx-w-exam
 = Traumatisé thoracique stable : examen de référence du bilan lésionnel ? ⇒ Scanner thoracique injecté
@@ -13473,6 +13518,7 @@ x Tout enfant a un scanner ⇄ Le scanner se réserve aux enfants à risque
 = Fracture de Le Fort : menaces vitales de la phase initiale ? ⇒ Obstruction des voies aériennes ; Hémorragie abondante
 ~ Le Fort : de quoi peut-on mourir au début ?
 ~ Visage disjoint : quels dangers immédiats ?
+~ Quels dangers vitaux accompagnent une fracture de Le Fort ?
 
 @ r61-tf-u-mand1
 = Fracture de la mandibule : signes cliniques ? ⇒ Trouble de l’articulé dentaire ; Hématome du plancher buccal ; Limitation de l’ouverture buccale ; Hypoesthésie labio-mentonnière
@@ -13795,6 +13841,7 @@ x La vision est perdue d’emblée ⇄ La vision est en général conservée
 = Risques vitaux et fonctionnels d’une fracture de Le Fort ? ⇒ Obstruction des voies aériennes ; Hémorragie massive ; Méningite ; Trouble de l’articulé séquellaire
 ~ Fracture de Le Fort : quels dangers, quelles séquelles ?
 ~ Le Fort : que craindre tôt et tard ?
+~ À quoi expose une fracture de Le Fort ?
 
 @ r61-tf2-lefort-signes
 = Signes communs aux fractures de Le Fort ? ⇒ Béance antérieure ; Mobilité du maxillaire ; Allongement de la face ; Épistaxis
@@ -13805,6 +13852,7 @@ x La vision est perdue d’emblée ⇄ La vision est en général conservée
 = Fracture de la mandibule : quelles régions peuvent être atteintes ? ⇒ Angle mandibulaire ; Condyle ; Parasymphyse ; Souvent deux foyers
 ~ Mâchoire inférieure cassée : où ?
 ~ Mandibule fracturée : que retenir des foyers de fracture ?
+~ Sur quels sites la mandibule se casse-t-elle ?
 
 @ r61-tf2-mandibule-tdm
 = Scanner d’une fracture de mandibule : vrai ou faux ? ⇒ Trait, déplacement, foyers multiples, reconstruction 3D
@@ -14302,6 +14350,7 @@ x La vision est perdue d’emblée ⇄ La vision est en général conservée
 = Hypoglycémie : manifestations neuroglucopéniques possibles ? ⇒ Troubles visuels ; Signe de Babinski bilatéral ; Troubles du comportement
 ~ Cerveau privé de sucre : quels signes ?
 ~ Hypoglycémie : quels signes neurologiques ?
+~ Comment le cerveau réagit-il à une hypoglycémie ?
 
 @ r61-coma-d-def2
 = Locked-in syndrome : moyen de communication ? ⇒ Mouvements verticaux des yeux
@@ -14409,6 +14458,7 @@ x La vision est perdue d’emblée ⇄ La vision est en général conservée
 = Coma inexpliqué : examens en urgence ? ⇒ Glycémie capillaire ; Scanner cérébral ; Ionogramme et calcémie
 ~ Coma sans cause évidente : que demander ?
 ~ Comateux : quels examens lancer d’emblée ?
+~ Quels examens demander d’emblée devant un coma inexpliqué ?
 
 @ r61-v70-336-01
 = Glasgow : combien de points pour une flexion adaptée, orientée, à la douleur ? ⇒ 5
@@ -14561,6 +14611,7 @@ x Une bouche intacte exclut une brûlure de l’œsophage ⇄ Une bouche intacte
 = Signes d’une intoxication digitalique ? ⇒ Vomissements ; Vision jaune-verte ; Bloc auriculo-ventriculaire ; Hyperkaliémie
 ~ Trop de digoxine : quels signes ?
 ~ Digoxinémie élevée : que ressent, que montre le patient ?
+~ Quels signes évoquent une intoxication à la digoxine ?
 
 @ r61-ix-principales
 = Range chaque situation : intoxication typique de l’adulte ou de l’enfant ? ⇒ Adulte : volontaire, psychotropes ; enfant : accidentelle, domestique
@@ -14629,6 +14680,7 @@ x Une bouche intacte exclut une brûlure de l’œsophage ⇄ Une bouche intacte
 ~ Intoxiqué : quand doser le poison ?
 ~ Dosage d’un toxique : dans quel cas est-il utile ?
 - Dès que la famille le demande / Pour toute somnolence
+~ À quelle condition doser un toxique ?
 
 @ r61-tox-a3-flu1
 = Flumazénil, précautions d’emploi : vrai ou faux ? ⇒ Vrai/Faux
@@ -14661,12 +14713,14 @@ x Une bouche intacte exclut une brûlure de l’œsophage ⇄ Une bouche intacte
 = Effet stabilisant de membrane : molécules en cause hors tricycliques ? ⇒ Carbamazépine ; Chloroquine ; Propranolol
 ~ Stabilisant de membrane : quels médicaments hormis les tricycliques ?
 ~ Effet quinidine-like : quels autres médicaments ?
+~ En dehors des tricycliques, qui possède un effet stabilisant de membrane ?
 
 @ r61-tox-b3-met1
 = Intoxication à la méthadone réveillée par naloxone : conduite ? ⇒ Perfusion et surveillance prolongée
 ~ Méthadone et naloxone : pourquoi garder le patient ?
 ~ Réveillé par la naloxone après de la méthadone : quelle suite ?
 - Seconde dose de méthadone / Charbon et retour chez soi
+~ Surdosage de méthadone levé par naloxone : que prévoir ensuite ?
 
 @ r61-tox-c-bzd1
 = Toxidrome sédatif (benzodiazépines) : signes ? ⇒ Coma calme hypotonique ; Dépression respiratoire modérée ; Pupilles intermédiaires
@@ -14843,6 +14897,7 @@ x Les médicaments sont rarement en cause ⇄ Les médicaments sont souvent en c
 = QRS élargis après intoxication : quels médicaments en cause ? ⇒ Antidépresseurs tricycliques ; Flécaïnide ; Propranolol ; Chloroquine
 ~ QRS larges après une prise massive : quels médicaments ?
 ~ Intoxiqué aux QRS larges : que chercher dans les boîtes ?
+~ Quels toxiques élargissent les QRS ?
 
 @ r61-tox-o3-enf1
 = Jeune enfant : toxiques dangereux dès une unité ingérée ? ⇒ Méthadone ; Sulfamide hypoglycémiant ; Antidépresseur tricyclique ; Inhibiteur calcique
@@ -14980,6 +15035,7 @@ x Les médicaments sont rarement en cause ⇄ Les médicaments sont souvent en c
 ~ Trop de sérotonine : que voit-on aux muscles ?
 ~ Syndrome sérotoninergique : quel examen neuromusculaire ?
 - Paralysie ascendante / Tremblement de repos unilatéral
+~ Quels signes neuromusculaires évoquent un excès de sérotonine ?
 
 @ r61-tox-r3-vig1
 = VigilanS après tentative de suicide : éléments du dispositif ? ⇒ Carte ressource ; Appel téléphonique entre J10 et J21 ; Information du médecin traitant
@@ -15441,6 +15497,7 @@ x Parler du suicide donne l’idée ⇄ Parler du suicide ne donne pas l’idée
 ~ Sirène d’alerte près d’une usine chimique : que faire ?
 ~ Accident chimique en ville : quel premier réflexe pour un riverain ?
 - Descendre dans la rue / Téléphoner au 15 / Prendre un bain
+~ Riverains d’un accident chimique : quel ordre leur donner ?
 
 @ r61-v69-337-04
 = Intoxication accidentelle du jeune enfant : où survient-elle surtout ? ⇒ À la maison
@@ -16169,6 +16226,7 @@ x Une urticaire est obligatoire ⇄ Une urticaire n’est pas obligatoire
 ~ Cortisone et choc allergique : à quoi sert-elle ?
 ~ Anaphylaxie : que penser des corticoïdes ?
 - À donner avant l’adrénaline / Obligatoires pendant un mois
+~ Que valent les corticoïdes dans l’anaphylaxie ?
 
 @ r61-anaph-r3-del1
 = Anaphylaxie : moment d’administration de l’adrénaline IM ? ⇒ Immédiatement
@@ -16877,6 +16935,7 @@ x Les femmes ne font pas d’infarctus ⇄ Les femmes consultent plus tard
 = Infarctus du myocarde : critères associés à l’élévation de troponine ? ⇒ Symptômes ischémiques ; Modifications ECG ischémiques ; Nouvelle onde Q ; Nouvelle anomalie de contraction
 ~ Troponine haute : que faut-il de plus pour dire infarctus ?
 ~ Infarctus : quels critères avec la troponine ?
+~ Outre la troponine, qu’exige le diagnostic d’infarctus du myocarde ?
 
 @ r61-sca-s3-thr1
 = SCA sans sus-décalage à très haut risque : délai de la coronarographie ? ⇒ Moins de 2 heures
@@ -17940,12 +17999,14 @@ x Le patient boit avant le test de déglutition ⇄ Rien par la bouche avant le 
 = Thrombophlébite cérébrale : circonstances favorisantes ? ⇒ Post-partum ; Contraception œstroprogestative ; Infection ORL de voisinage
 ~ Veine cérébrale bouchée : dans quels contextes ?
 ~ Thrombose veineuse cérébrale : qu’est-ce qui la favorise ?
+~ Quels contextes favorisent une thrombophlébite cérébrale ?
 
 @ r61-avc-w2-tvc2
 = Thrombophlébite cérébrale : examen diagnostique ? ⇒ IRM avec ARM veineuse
 ~ Thrombose d’un sinus veineux : quelle image ?
 ~ Céphalée du post-partum, sinus veineux suspect : quel examen ?
 - Radiographie du crâne / Scanner des sinus de la face
+~ Quel examen confirme une thrombophlébite cérébrale ?
 
 @ r61-avc-x-pre1
 = Suspicion d’AVC avant l’imagerie : vrai ou faux ? ⇒ Faux
@@ -18118,6 +18179,7 @@ x Elle ne montre pas le sang ⇄ La séquence T2* montre le sang
 = Arguments du diagnostic de thrombose veineuse cérébrale ? ⇒ Céphalée d’hypertension intracrânienne ; Crise épileptique ; Post-partum ; Contraception œstroprogestative
 ~ Quand penser à une thrombose veineuse cérébrale ?
 ~ TVC : quels indices cliniques et quels terrains ?
+~ Quels arguments orientent vers une thrombose veineuse cérébrale ?
 
 @ r61-v69-340-01
 = Déficit maximal en une seconde, réveil exclu : quel mécanisme d’infarctus ? ⇒ Embolique
@@ -19186,6 +19248,7 @@ x Elle remplace le traitement de l’anévrisme ⇄ L’anévrisme doit être tr
 = Durée d’une crise tonico-clonique définissant l’état de mal épileptique opérationnel ? ⇒ 5 minutes
 ~ Convulsions : à partir de quelle durée parler d’état de mal ?
 ~ Crise généralisée qui dure : au bout de combien de temps traiter en état de mal ?
+~ Quelle durée de convulsions définit l’état de mal tonico-clonique ?
 
 @ r61-syn-eme-tt
 = Premier traitement d’un état de mal tonico-clonique en préhospitalier sans voie veineuse ? ⇒ Midazolam
@@ -19202,11 +19265,13 @@ x Elle remplace le traitement de l’anévrisme ⇄ L’anévrisme doit être tr
 = Syncope : éléments évocateurs d’une cause cardiaque ? ⇒ Survenue à l’effort ; Cardiopathie connue ; Mort subite familiale
 ~ Syncope : qu’est-ce qui fait craindre le cœur ?
 ~ Quels éléments rendent une syncope inquiétante ?
+~ Quels indices orientent vers une syncope cardiaque ?
 
 @ r61-syn-g3-epi1
 = Perte de connaissance : arguments pour une crise épileptique ? ⇒ Morsure latérale de langue ; Confusion postcritique prolongée ; Courbatures au réveil
 ~ Qu’est-ce qui, après un malaise, fait penser à l’épilepsie ?
 ~ Il a convulsé ? Quels indices le confirment ?
+~ Quels éléments orientent vers une crise après une perte de connaissance ?
 
 @ r61-syn-g3-hol1
 = Situation de syncope et examen : appariez. ⇒ Appariement
@@ -19412,12 +19477,14 @@ x Le patient ne peut plus travailler ⇄ Seuls certains postes sont interdits
 = Perte de connaissance : arguments pour une syncope plutôt qu’une crise ? ⇒ Prodromes (sueurs, vision trouble) ; Récupération rapide ; Clonies brèves
 ~ Qu’est-ce qui fait pencher vers une simple syncope ?
 ~ Il a perdu connaissance : quels indices contre l’épilepsie ?
+~ Perte de connaissance : quels éléments écartent une crise épileptique ?
 
 @ r61-syn-s3-def1
 = Perte de connaissance brève par hypoperfusion cérébrale globale, récupération spontanée complète : terme ? ⇒ Syncope
 ~ Perte de connaissance courte, réveil complet et rapide : quel terme ?
 ~ Le cerveau manque de sang un instant puis tout revient : quel nom ?
 - Coma / Vertige
+~ Comment nomme-t-on une perte de connaissance brève avec récupération rapide ?
 
 @ r61-syn-s3-ecg1
 = Syncope : anomalies ECG de haut risque ? ⇒ Bloc de branche alternant ; BAV de haut degré ; QT long ; Aspect de Brugada
@@ -20079,6 +20146,7 @@ x Un scanner cérébral est souvent utile ⇄ Le scanner cérébral est rarement
 = Confusion : indications d’imagerie cérébrale ? ⇒ Signe focal ; Chute sous anticoagulant ; Hypertension intracrânienne
 ~ Confus : quand faire un scanner cérébral ?
 ~ Confusion : quels éléments justifient une image du cerveau ?
+~ Patient confus : quels éléments imposent une imagerie cérébrale ?
 
 @ r61-cfs-bio
 = Bilan biologique de première intention d’une confusion ? ⇒ Glycémie ; Natrémie ; Calcémie ; Bandelette urinaire
@@ -20575,6 +20643,7 @@ x Elle demande un bilan plus léger qu’une confusion agitée ⇄ Elle demande 
 ~ Il est confus depuis des heures, l’EEG donne la réponse : laquelle ?
 ~ Confusion sans convulsion visible : quel diagnostic l’EEG peut-il révéler ?
 - Hémorragie méningée / Méningite virale
+~ Confusion prolongée et EEG anormal : quelle cause épileptique ?
 
 @ r61-v69-343-01
 = Confusion hypoactive du sujet âgé : avec quel trouble la confond-on ? ⇒ Dépression
@@ -21274,6 +21343,7 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 ~ Mouvements fœtaux diminués au 3e trimestre : que conseiller au téléphone ?
 ~ Femme hypertendue qui ne sent plus bouger : dans quel délai la voir ?
 - Compter pendant une semaine / Prendre un antispasmodique / Marcher une heure
+~ Baisse des mouvements du bébé en fin de grossesse : que faire ?
 
 @ r61-v69-344-03
 = Pré-éclampsie : quelle mesure du fœtus s’infléchit en premier ? ⇒ Périmètre abdominal
@@ -21948,6 +22018,7 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 = Rétention aiguë d’urine : causes neurologiques à évoquer ? ⇒ Sclérose en plaques ; Syndrome de la queue de cheval ; Compression médullaire
 ~ RAU : quelles causes neurologiques ?
 ~ Vessie bloquée par un problème nerveux : à quoi penser ?
+~ Quelles maladies neurologiques bloquent la vessie ?
 
 @ r61-rau-c3-sus1
 = Cathéter sus-pubien : contre-indications ? ⇒ Troubles de l’hémostase non corrigés ; Tumeur de vessie ; Absence de globe vésical
@@ -21981,6 +22052,7 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 = Quels éléments témoignent de la gravité d’une RAU ? ⇒ Fièvre avec frissons ; Insuffisance rénale aiguë avec hyperkaliémie ; Anesthésie en selle ; Hématurie avec caillots
 ~ RAU : qu’est-ce qui est grave ?
 ~ Vessie bloquée : quels signes associés inquiètent ?
+~ Quels éléments rendent grave une rétention d’urine ?
 
 @ r61-rau-h3-cli1
 = Rétention aiguë d’urine de l’homme : que rechercher à l’examen ? ⇒ Globe vésical mat convexe ; Envie d’uriner douloureuse ; Examen neurologique chez l’homme jeune
@@ -22002,6 +22074,7 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 = Globe vésical aigu : quels éléments imposent une prise en charge urgente ? ⇒ Fièvre avec frissons ; Hyperkaliémie ; Déficit des membres inférieurs
 ~ Vessie bloquée : qu’est-ce qui oblige à agir tout de suite ?
 ~ RAU : quels éléments de gravité ?
+~ Quels signes imposent de drainer un globe sans délai ?
 
 @ r61-rau-n2-cli1
 = Rétention aiguë d’urine : éléments cliniques ? ⇒ Globe vésical ; Besoin d’uriner impérieux ; Douleur hypogastrique ; Matité sus-pubienne
@@ -22024,6 +22097,7 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 = Causes de rétention aiguë d’urine ? ⇒ Hypertrophie bénigne de prostate ; Sténose de l’urètre ; Caillotage vésical ; Anticholinergiques
 ~ RAU : quelles causes ?
 ~ Vessie qui ne se vide plus : pourquoi ?
+~ Qu’est-ce qui peut provoquer une rétention aiguë d’urine ?
 
 @ r61-rau-r2-pec1
 = Drainage d’une rétention aiguë d’urine : vrai ou faux ? ⇒ Vrai/Faux
@@ -22491,6 +22565,7 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 = IRA par obstacle urétéral fébrile : moyens de drainage ? ⇒ Néphrostomie percutanée ; Sonde urétérale (JJ)
 ~ Rein bouché et fièvre : quels deux moyens de dériver l’urine ?
 ~ Pus au-dessus d’un calcul : comment vider le rein ?
+~ Comment dériver les urines d’un rein obstrué et infecté ?
 
 @ r61-ira-u-med1
 = Associe chaque produit au mécanisme de l’IRA. ⇒ Aminoside : tubulotoxique ; méthotrexate : cristaux
@@ -26373,36 +26448,42 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Adrénaline dans la sonde d’intubation : pourquoi l’a-t-on abandonnée ?
 ~ Voie trachéale et réanimation : quel défaut ?
 - Risque de pneumothorax / Destruction de l’adrénaline par l’air / Obstruction de la sonde
+~ Quel est l’inconvénient de la voie intratrachéale en réanimation ?
 
 @ r61-tos-f3-meta1
 = Métastases osseuses typiquement ostéocondensantes : cancer primitif ? ⇒ Prostate
 ~ Métastases denses à la radiographie : quel cancer ?
 ~ Quel cancer donne surtout des métastases osseuses blanches ?
 - Poumon non à petites cellules / Côlon / Mélanome
+~ Lésions osseuses condensantes chez un homme : quel cancer primitif ?
 
 @ r61-tos-q3-mne1
 = Cancers ostéophiles : moyen mnémotechnique classique ? ⇒ PPRST
 ~ Comment retenir les cancers qui vont à l’os ?
 ~ Moyen mnémotechnique des cancers à métastases osseuses : lequel ?
 - SCORAD / CAGE / FAST
+~ Quel sigle résume les cancers ostéophiles ?
 
 @ r61-mb-f3-hem1
 = Traumatisé hémorragique : délai maximal d’administration de l’acide tranexamique ? ⇒ 3 heures
 ~ Acide tranexamique et trauma : jusqu’à quand ?
 ~ Hémorragie traumatique : au bout de combien d’heures l’Exacyl devient-il inutile ?
 - 1 heure / 6 heures / 8 heures
+~ Quel délai ne pas dépasser pour l’acide tranexamique après un traumatisme ?
 
 @ r61-mb-z2-bas1
 = Ceinture pelvienne : niveau de pose ? ⇒ Grands trochanters
 ~ Où serrer une ceinture pelvienne ?
 ~ Bassin fracturé : à quelle hauteur placer la ceinture ?
 - Crêtes sacrées / Mi-cuisses / Dernières côtes
+~ Sur quel repère osseux centrer une ceinture pelvienne ?
 
 @ edn-320-01-v58
 = Comment définit-on le myélome multiple ? ⇒ Prolifération plasmocytaire clonale
 ~ Myélome multiple : quelle cellule prolifère ?
 ~ Qu’est-ce qu’un myélome multiple ?
 - Prolifération de lymphocytes T / Prolifération de mastocytes / Aplasie de la moelle
+~ À quoi correspond un myélome multiple ?
 
 @ r61-ira-e3-eer1
 = Insuffisance rénale aiguë : kaliémie justifiant une épuration en urgence ? ⇒ Supérieure à 6,5 mmol/L réfractaire
@@ -26421,36 +26502,42 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Que signifie MIN ?
 ~ Quand parle-t-on de mort inattendue d’un nourrisson ?
 - Décès in utero après 28 SA / Décès à l’accouchement / Décès prévu à domicile
+~ Comment définit-on la MIN ?
 
 @ lot-313-08
 = Examen de première intention devant une masse testiculaire ? ⇒ Échographie scrotale
 ~ Grosseur d’un testicule : par quel examen commencer ?
 ~ Explorer une masse dans une bourse : quelle première image ?
 - TEP-scanner / Transillumination seule / Ponction à l’aiguille
+~ Quel examen demander d’abord devant une masse du testicule ?
 
 @ r61-rau-z2-lev1
 = Après drainage d’une rétention avec IRA : risque principal ? ⇒ Déshydratation par polyurie
 ~ Vessie vidée après une IRA obstructive : que surveiller ?
 ~ Syndrome de levée d’obstacle : quel danger ?
 - Œdème pulmonaire en règle / Hypoglycémie / Hypercalcémie
+~ Que craindre dans les heures suivant la levée d’un obstacle urinaire ?
 
 @ r61-mb-b3-thx1
 = Pneumothorax compressif après exsufflation à l’aiguille : geste suivant ? ⇒ Drainage thoracique
 ~ Pneumothorax suffocant exsufflé : que faire ensuite ?
 ~ Après décompression à l’aiguille : quel geste ?
 - Retrait de l’aiguille et sortie / Fibroscopie bronchique / Ponction péricardique
+~ Que faire après avoir ponctionné un pneumothorax compressif ?
 
 @ r61-mb-c3-tr1
 = Traumatisme médullaire : intérêt du toucher rectal ? ⇒ Distinguer lésion complète et incomplète
 ~ Paraplégie traumatique : que cherche le toucher rectal ?
 ~ Pourquoi tester la sensibilité anale après un trauma du rachis ?
 - Dépister une fracture du sacrum / Poser une sonde / Mesurer la pression abdominale
+~ Que renseigne le toucher rectal dans un traumatisme médullaire ?
 
 @ r61-mb-f3-tcd1
 = Trauma crânien : intervalle libre puis aggravation évoque ? ⇒ Hématome extradural
 ~ Choc sur la tempe, patient lucide puis comateux : quel hématome ?
 ~ Coma après une phase de lucidité : quelle lésion ?
 - Lésions axonales diffuses / Embarrure simple / Hygrome
+~ Quelle lésion crânienne laisse un intervalle libre avant le coma ?
 
 @ r61-tox-a3-par1
 = N-acétylcystéine : mécanisme dans l’intoxication au paracétamol ? ⇒ Restaure le glutathion
@@ -26469,24 +26556,28 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel test bref cherche une confusion au lit du malade ?
 ~ Confusion suspectée : quel outil court utiliser ?
 - MADRS / Test de l’horloge / Échelle de Rankin
+~ Par quelle échelle dépister vite une confusion ?
 
 @ r61-cfs-q3-icu1
 = Confusion en réanimation : version adaptée de la Confusion Assessment Method ? ⇒ CAM-ICU
 ~ Patient intubé : quel outil dépiste la confusion ?
 ~ Dépister un delirium chez un malade ventilé : avec quelle échelle ?
 - Mini-GDS / Score SOFA / Échelle de Braden
+~ Quel outil de réanimation cherche une confusion chez un patient ventilé ?
 
 @ r61-avc-b3-pa1
 = Prévention secondaire après infarctus cérébral : cible de PA ? ⇒ < 130/80 mmHg
 ~ Après un AVC ischémique : quelle tension viser au long cours ?
 ~ Infarctus cérébral ancien : sous quelle tension rester ?
 - < 170/95 mmHg / < 145/95 mmHg / < 100/50 mmHg
+~ Quelle pression artérielle viser après un infarctus cérébral ?
 
 @ r61-avc-g3-sec1
 = AIT ou AVC mineur non cardio-embolique : traitement antiplaquettaire initial ? ⇒ Aspirine et clopidogrel 21 jours
 ~ AIT d’origine athéromateuse : quels antiplaquettaires au début ?
 ~ Petit AVC sans cardiopathie : quelle prévention les trois premières semaines ?
 - Anticoagulant oral direct 21 jours / Ticagrélor et héparine 3 mois / Aspirine et AVK au long cours
+~ Quelle association antiplaquettaire au décours d’un AIT ?
 
 @ r61-mb-a3-med1
 = Traumatisé inconscient : attitude vis-à-vis du rachis ? ⇒ Immobilisation jusqu’à l’imagerie
@@ -26499,6 +26590,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Où vérifier les liens d’un médecin avec l’industrie ?
 ~ Avantages reçus par un médecin : quel site public les affiche ?
 - Base Ameli des tarifs / Répertoire RPPS / Site Santé publique France
+~ Sur quel site consulter les liens d’intérêts des soignants ?
 
 @ r61-ebm-u3-rct1
 = Évaluer l’efficacité d’un traitement : schéma d’étude de référence ? ⇒ Essai contrôlé randomisé
@@ -26511,18 +26603,21 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Médicaments à éviter après 75 ans : quelle liste française ?
 ~ Benzodiazépine longue chez un aîné : quelle liste la déconseille ?
 - Classification ATC / Score CHA2DS2-VASc / Échelle de Norton
+~ Quelle référence française recense les médicaments à éviter chez l’aîné ?
 
 @ r61-mye-radio
 = Aspect radiographique typique d’une lésion osseuse myélomateuse ? ⇒ Lacune à l’emporte-pièce
 ~ Radio du crâne d’un myélome : quelles lésions ?
 ~ Quel aspect ont les os atteints par un myélome ?
 - Appositions périostées en feu d’herbe / Ostéophytes marginaux / Os ivoire vertébral
+~ Quelle image osseuse évoque un myélome à la radiographie ?
 
 @ r61-mye-w2-mgu1
 = MGUS : risque annuel d’évolution maligne ? ⇒ Environ 1 %
 ~ MGUS : quelle proportion devient myélome chaque année ?
 ~ Pic monoclonal bénin : quel risque annuel de progression ?
 - Environ 15 % / Environ 50 % / Environ 5 pour 10 000
+~ Un MGUS devient myélome à quel rythme annuel ?
 
 @ r61-tpan-a3-cv1
 = Ictère et grosse vésicule palpable : nom du signe ? ⇒ Courvoisier-Terrier
@@ -26541,18 +26636,21 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Qu’est-ce qu’un coma ?
 ~ Patient non réveillable : comment définir cet état ?
 - Sommeil profond réversible / Mutisme volontaire / Perte de mémoire transitoire
+~ Que signifie « être dans le coma » ?
 
 @ r61-iatr-q3-mtx1
 = Méthotrexate oral : erreur médicamenteuse classique et grave ? ⇒ Prise quotidienne, non hebdomadaire
 ~ Quelle erreur de prise du méthotrexate peut tuer ?
 ~ Méthotrexate par la bouche : quel piège de rythme ?
 - Prise à jeun strict / Prise en deux fois le même jour / Oubli d’une semaine
+~ Quelle erreur redoute-t-on avec le méthotrexate en comprimés ?
 
 @ r61-iatr-r3-def1
 = Erreur médicamenteuse : caractère définissant ? ⇒ Non intentionnelle et évitable
 ~ Erreur médicamenteuse : qu’est-ce qui la caractérise ?
 ~ Quelle est la nature d’une erreur médicamenteuse ?
 - Liée à une allergie / Prévue par la notice / Toujours mortelle
+~ À quoi reconnaît-on une erreur médicamenteuse ?
 
 @ r61-mb-b3-rach1
 = Traumatisme rachidien : intérêt de l’IRM ? ⇒ Visualiser la moelle
@@ -26566,12 +26664,14 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Cou douloureux après accident : quelle règle évite la radio ?
 ~ Traumatisme cervical bénin : à quelle condition ne pas faire d’image ?
 - Si le patient refuse le collier / Si le Glasgow est à 13 / Si l’alcoolémie est positive
+~ Traumatisme cervical : quand l’imagerie est-elle inutile ?
 
 @ r61-mb-w2-art1
 = Fracture avec pouls distal aboli : examen ? ⇒ Angioscanner
 ~ Jambe cassée et pied froid sans pouls : quelle image ?
 ~ Fracture et ischémie distale : quel examen vasculaire ?
 - Doppler veineux / Scintigraphie osseuse / Électromyogramme
+~ Fracture de jambe sans pouls en aval : quel examen demander ?
 
 @ r61-mb-a3-hp1
 = Traumatisé hémorragique avec traumatisme crânien grave : objectif de PAM ? ⇒ PAM ≥ 80 mmHg
@@ -27244,11 +27344,13 @@ x La dilution est faible ⇄ La dilution est extrême
 = Quel est le rôle d’un placebo dans un essai thérapeutique ? ⇒ Permettre le maintien de l’insu ; Contrôler l’évolution naturelle de la maladie ; Contrôler la régression à la moyenne ; Estimer l’effet propre du traitement
 ~ À quoi sert le placebo ?
 ~ Essai contre placebo : quel intérêt ?
+~ Quel intérêt y a-t-il à comparer un traitement à un placebo ?
 
 @ lot-325-07
 = Facteurs favorisant les effets indésirables chez le sujet âgé ? ⇒ Polymédication ; Baisse de la filtration glomérulaire ; Troubles cognitifs ; Automédication
 ~ Pourquoi les aînés font-ils plus d’accidents médicamenteux ?
 ~ Iatrogénie du sujet âgé : quels facteurs de risque ?
+~ Qu’est-ce qui rend un sujet âgé plus exposé aux effets indésirables ?
 
 @ lot-303-03
 = Facteurs de risque d’adénocarcinome gastrique ? ⇒ Helicobacter pylori ; Maladie de Biermer ; Alimentation riche en sel ; Mutation de CDH1
@@ -27259,26 +27361,31 @@ x La dilution est faible ⇄ La dilution est extrême
 = Quelles particularités imposent d’adapter les médicaments chez la personne âgée ? ⇒ Adapter à la clairance de la créatinine ; Commencer à faible dose ; Réévaluer et déprescrire ; Éviter les anticholinergiques
 ~ Médicaments du sujet âgé : quels principes de prescription ?
 ~ Prescrire après 75 ans : quelles adaptations ?
+~ Que prendre en compte pour prescrire à une personne âgée ?
 
 @ lot-322-08
 = Quels médicaments nécessitent un arrêt progressif ? ⇒ Corticothérapie prolongée ; Bêtabloquants ; Benzodiazépines au long cours ; Antiépileptiques
 ~ Quels traitements ne jamais stopper d’un coup ?
 ~ Arrêt brutal dangereux : pour quels médicaments ?
+~ Quels médicaments faut-il diminuer par paliers ?
 
 @ lot-324-16
 = Classes médicamenteuses les plus utilisées en automédication ? ⇒ Paracétamol ; Ibuprofène ; Antitussifs ; Antiacides
 ~ Que prennent les Français sans ordonnance ?
 ~ Automédication : quels types de médicaments dominent ?
+~ Quels produits les patients achètent-ils le plus sans ordonnance ?
 
 @ lot-303-08
 = Circonstances de découverte d’un cancer gastrique ? ⇒ Anémie ferriprive ; Amaigrissement ; Épigastralgies ; Ganglion sus-claviculaire gauche
 ~ Cancer de l’estomac : comment le découvre-t-on ?
 ~ Quels signes révèlent un adénocarcinome gastrique ?
+~ Par quoi se révèle un cancer de l’estomac ?
 
 @ lot-313-05
 = Circonstances révélant une tumeur du testicule ? ⇒ Masse testiculaire indolore ; Gynécomastie ; Lombalgies ; Infertilité
 ~ Cancer du testicule : comment est-il découvert ?
 ~ Quels signes révèlent une tumeur testiculaire ?
+~ Par quoi se révèle un cancer du testicule ?
 
 @ r61-mb-c3-tc1
 = TC léger : indications du scanner immédiat ? ⇒ Vomissements répétés ; Fracture suspectée de la base ; Glasgow 14 à 2 heures
@@ -33517,12 +33624,14 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quelle membrane une carcinose envahit-elle ?
 ~ Cancer lobulaire du sein il y a six ans, ascite récente : quel site atteint ?
 - Synoviale / Endomètre / Vaginale
+~ Quelle membrane entoure les viscères de l’abdomen ?
 
 @ r61-v71-312-14
 = Où cherche-t-on d’abord les ganglions qui drainent le sein ? ⇒ Axillaire
 ~ Quel relais prélève la technique du ganglion sentinelle ?
 ~ Nodule du sein gauche, bras écarté pour l’examen : quel creux palper ?
 - Rétropéritonéal / Occipital / Iliaque
+~ Cancer du sein : quelle région ganglionnaire examiner en premier ?
 
 @ r61-v71-312-15
 = Quel cancer du sein n’exprime ni récepteur hormonal ni HER2 ? ⇒ Triple négatif

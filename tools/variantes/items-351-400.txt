@@ -110,6 +110,7 @@
 = Agitation aiguë : causes organiques à rechercher d’abord ? ⇒ Hypoglycémie ; Rétention urinaire ; Sevrage alcoolique
 ~ Agité : quelles causes physiques chercher ?
 ~ Agitation soudaine : que corriger avant de penser psychiatrie ?
+~ Quelles causes organiques éliminer devant une agitation aiguë ?
 
 @ r61-agit-g3-cont1
 = Patient délirant dangereux refusant les soins, aucun tiers joignable : mesure ? ⇒ Soins pour péril imminent
@@ -194,6 +195,7 @@ x Le délire est bien organisé ⇄ Le délire est mal organisé
 = Soins psychiatriques à la demande d’un tiers : conditions requises ? ⇒ Consentement impossible du fait des troubles ; Soins immédiats avec surveillance constante
 ~ Soins à la demande d’un tiers : que faut-il réunir ?
 ~ Hospitaliser sans consentement avec un proche : quelles conditions ?
+~ Qu’exige la loi pour des soins à la demande d’un tiers ?
 
 @ r61-agit-sdt
 = Associe chaque situation au mode d’hospitalisation adapté. ⇒ Tiers présent : SDT ; aucun tiers et péril imminent : péril imminent ; ordre public : SDRE
@@ -600,6 +602,7 @@ x Le délire est bien organisé ⇄ Le délire est mal organisé
 = Attaque de panique : symptômes ? ⇒ Peur de perdre le contrôle ; Douleur thoracique ; Bouffées de chaleur
 ~ Attaque de panique : que ressent-on ?
 ~ Panique : quels symptômes possibles ?
+~ Quels symptômes accompagnent une attaque de panique ?
 
 @ r61-panq-c3-sym1
 = Attaque de panique : critères diagnostiques ? ⇒ Pic en quelques minutes ; Au moins 4 symptômes ; Peur de mourir
@@ -807,6 +810,7 @@ x Les femmes âgées en meurent le plus ⇄ Les hommes âgés en meurent le plus
 ~ Quelle place tient le suicide dans la mortalité des 15-24 ans ?
 ~ Jeunes de 15 à 24 ans : que représente le suicide comme cause de décès ?
 - Cause limitée aux hommes de plus de 20 ans / Cause disparue
+~ À quel rang se place le suicide dans les décès des 15-24 ans ?
 
 @ r61-sui-e-hosp1
 = Tentative de suicide, risque modéré, aucun suivi rapproché possible : orientation ? ⇒ Hospitalisation
@@ -1834,6 +1838,7 @@ x Une bouillie barytée orale est l’examen d’entrée ⇄ L’échographie es
 = Syndrome occlusif de l’adulte : apports du scanner ? ⇒ Confirmer l’occlusion ; Localiser l’obstacle ; Préciser la cause ; Rechercher une souffrance
 ~ Occlusion de l’adulte : à quoi sert le scanner ?
 ~ Que répond le scanner devant un ventre bloqué ?
+~ Qu’apporte le scanner dans une occlusion ?
 
 @ r61-occ-tdm
 = Examen d’imagerie de référence devant un syndrome occlusif de l’adulte ? ⇒ Scanner abdominopelvien injecté
@@ -2533,6 +2538,7 @@ x Elle lève une strangulation ⇄ Elle ne lève pas une strangulation
 = Mesures de prévention du saignement digestif ? ⇒ IPP sous AINS après 65 ans ; Éradication de Helicobacter pylori ; Bêtabloquant non cardiosélectif si grosses varices ; Éviter les AINS chez le cirrhotique
 ~ Comment éviter un saignement digestif ?
 ~ Prévenir une hémorragie digestive : quelles mesures ?
+~ Que faire pour prévenir une hémorragie digestive ?
 
 @ lot-355-15
 = Hématémèse de l’enfant : vrai ou faux ? ⇒ Évaluer l’hémodynamique ; IPP ; endoscopie si abondante ; vitamine K chez le nouveau-né
@@ -2576,6 +2582,7 @@ x Un ulcère est impossible avant 10 ans ⇄ Un ulcère est possible avant 10 an
 ~ Sang rouge par l’anus, patient stabilisé : quel examen ?
 ~ Rectorragie arrêtée : comment trouver la cause ?
 - IRM pelvienne / Vidéocapsule d’emblée
+~ Quel examen recherche l’origine d’une hémorragie digestive basse ?
 
 @ r61-hdig-b3-grav1
 = Hémorragie digestive : signes de gravité ? ⇒ Lactates élevés ; Troubles de conscience ; Hématémèse persistante
@@ -2617,6 +2624,7 @@ x Un ulcère est impossible avant 10 ans ⇄ Un ulcère est possible avant 10 an
 = Hémorragie digestive haute : manifestations possibles ? ⇒ Hématémèse ; Méléna ; Rectorragies si saignement massif
 ~ Saignement au-dessus de l’angle de Treitz : comment se montre-t-il ?
 ~ Comment se révèle une hémorragie digestive haute ?
+~ Sous quelles formes s’extériorise une hémorragie digestive haute ?
 
 @ r61-hdig-g3-vx1
 = Cirrhose avec grosses varices œsophagiennes : prévention primaire ? ⇒ Propranolol ; Carvédilol ; Ligature élastique
@@ -2806,6 +2814,7 @@ x Une tension normale exclut une perte grave ⇄ Une tension normale n’exclut 
 = Mesures après une hémorragie sur ulcère duodénal ? ⇒ Éradication de Helicobacter pylori ; Contrôle de l’éradication ; Arrêt des AINS ; Reprise de l’aspirine sous IPP si indiquée
 ~ Ulcère duodénal qui a saigné : que faire ensuite ?
 ~ Empêcher un ulcère de resaigner : quelles mesures ?
+~ Quelles mesures suivent une hémorragie d’ulcère duodénal ?
 
 @ r61-hdig-v-bio
 = Biologie d’une hémorragie digestive : vrai ou faux ? ⇒ NFS, groupe, RAI, hémostase, urée
@@ -3263,6 +3272,7 @@ x Une réévaluation est prévue à un mois ⇄ Une réévaluation est prévue �
 ~ Enceinte, appendicite possible, échographie douteuse : quelle image ensuite ?
 ~ Grossesse et échographie abdominale peu claire : quel examen ?
 - Scintigraphie / Coloscopie
+~ Suspicion d’appendicite pendant la grossesse : quel examen après l’échographie ?
 
 @ r61-app-enfant
 = Associe chaque forme d’appendicite de l’enfant à sa présentation ⇒ Appariement formes de l’enfant
@@ -3434,6 +3444,7 @@ x Une diarrhée l’exclut ⇄ Une diarrhée est possible
 = Signes de l’appendicite aiguë typique ? ⇒ Douleur en fosse iliaque droite ; Fébricule à 38 °C ; Nausées ; Défense au point de McBurney
 ~ Appendicite : quels signes ?
 ~ Fosse iliaque droite douloureuse : quels signes pour une appendicite ?
+~ Par quels signes se présente une appendicite typique ?
 
 @ r61-app-t-img1
 = Appendicite : signes échographiques et place de l’imagerie ? ⇒ Évaluer
@@ -7102,6 +7113,7 @@ x Une plaque dispense l’os de consolider ⇄ L’os doit consolider malgré la
 = Complications des ostéosynthèses ? ⇒ Infection du site opératoire ; Pseudarthrose ; Syndrome douloureux régional complexe ; Gêne liée au matériel
 ~ Os fixé par plaque ou vis : quelles complications ?
 ~ Après une ostéosynthèse : que peut-il arriver ?
+~ Quelles complications suivent une ostéosynthèse ?
 
 @ r61-prot-v-def
 = Remplacement d’une articulation par un implant ? ⇒ Prothèse
@@ -9231,6 +9243,7 @@ x Le lever attend la consolidation ⇄ Le lever est précoce
 = Trois principales causes de péritonite secondaire chez l’adulte ? ⇒ Appendicite perforée ; Ulcère gastroduodénal perforé ; Sigmoïdite diverticulaire perforée
 ~ Ventre de bois : quelles perforations en sont responsables ?
 ~ Péritonite de l’adulte : quelles origines dominent ?
+~ Quelles sont les grandes causes de péritonite de l’adulte ?
 
 @ r61-panq-aigu
 = Prise en charge aiguë d’une attaque de panique ? ⇒ Isoler dans un endroit calme ; Rassurer et expliquer ; Contrôle de la respiration ; Anxiolytique oral si besoin
@@ -9633,24 +9646,28 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Alcool et pancréatite aiguë : quel pancréas sous-jacent ?
 ~ Poussée de pancréatite chez un buveur : sur quel terrain ?
 - Mucoviscidose / Pancréas sain après un seul verre / Lithiase vésiculaire associée
+~ Pancréatite aiguë chez un alcoolique : quelle maladie existe souvent déjà ?
 
 @ lot-364-12
 = Complication tardive à rechercher après un décollement épiphysaire tibial distal ? ⇒ Épiphysiodèse
 ~ Cartilage de croissance de la cheville blessé : que craindre à long terme ?
 ~ Fracture de Salter tibiale basse : quelle séquelle surveiller ?
 - Algodystrophie / Phlébite / Laxité ligamentaire
+~ Que surveiller à distance d’un décollement épiphysaire de la cheville ?
 
 @ r61-dra-w2-ceb2
 = Corps étranger bronchique suspecté : examen de référence ? ⇒ Bronchoscopie
 ~ Inhalation d’un objet probable : quel examen le confirme et le retire ?
 ~ Suspicion de corps étranger des bronches : quel geste ?
 - IRM thoracique / Laryngoscopie indirecte / Transit œsophagien
+~ Quel examen fait la preuve d’un corps étranger bronchique ?
 
 @ r61-panc-w2-cho1
 = Pancréatite biliaire : prévention de la récidive ? ⇒ Cholécystectomie
 ~ Après une pancréatite due à un calcul : quel geste évite la récidive ?
 ~ Calculs vésiculaires et pancréatite guérie : que proposer ?
 - Ursodésoxycholique à vie / Arrêt de l’alcool seul / Pancréatectomie
+~ Quel traitement évite le retour d’une pancréatite biliaire ?
 
 @ r61-occ-w2-asp1
 = Occlusion du grêle, radiographie d’abdomen : niveaux ? ⇒ Plus larges que hauts, centraux
@@ -9816,11 +9833,13 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 = Quelles sont les complications des prothèses articulaires ? ⇒ Luxation ; Infection ; Descellement aseptique ; Fracture périprothétique ; Thrombose veineuse
 ~ Prothèse de hanche ou genou : que peut-il arriver ?
 ~ Arthroplastie : quelles complications ?
+~ À quelles complications expose une prothèse articulaire ?
 
 @ r61-prot-h3-cplx1
 = Prothèse articulaire : complications tardives ? ⇒ Liseré à l’interface os-implant ; Usure du couple de frottement ; Infection hématogène d’origine dentaire
 ~ Prothèse posée il y a des années : quels problèmes ?
 ~ Complications à distance d’une prothèse articulaire : lesquelles ?
+~ Quels problèmes surviennent des années après une arthroplastie ?
 
 @ r61-pa-u2-coi1
 = Tendinopathie de la coiffe des rotateurs : éléments du diagnostic ? ⇒ Douleur nocturne au décubitus sur l’épaule atteinte ; Arc douloureux entre 60° et 120° d’abduction ; Manœuvres de conflit sous-acromial positives ; Échographie ou radiographies si imagerie
@@ -11198,6 +11217,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quel trouble cherche-t-on d’abord derrière des idées suicidaires ?
 ~ Retraité amaigri, réveils à 4 heures, veut en finir : quelle maladie ?
 - Phobie sociale / Kleptomanie / Démence
+~ Quel trouble psychique est le plus lié au suicide ?
 
 @ r61-v71-353-02
 = Quelle substance licite tue environ 41 000 personnes par an en France ? ⇒ Alcool
@@ -11228,3 +11248,4 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quelle infection superficielle guette après une appendicectomie ouverte ?
 ~ Opéré il y a sept jours, pus qui sourd entre deux agrafes : quelle complication ?
 - Occlusion / Fistule / Granulome sur fil
+~ Plaie opératoire rouge, chaude et collectée : quel diagnostic ?
