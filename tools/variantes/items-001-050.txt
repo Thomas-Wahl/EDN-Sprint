@@ -198,6 +198,7 @@
 = Associer précautions et germe ⇒ Associer
 ~ Quel type de précautions pour chaque germe ?
 ~ Relie chaque précaution complémentaire à un germe.
+~ Affiche sur la porte d’une chambre : quelles précautions selon l’agent infectieux ?
 
 @ r61-hyg-m-pc2
 = Précautions air : mesures ? ⇒ Masque FFP2 ; Porte fermée ; Pression négative si possible
@@ -404,12 +405,14 @@ x Une peau sale se désinfecte directement ⇄ Une peau sale se lave d’abord
 x Un laboratoire choisit les sujets ⇄ Les participants choisissent les sujets
 ~ Groupes de pairs, comment travaillent-ils ? Vrai ou faux ?
 ~ Formation continue par les groupes de pairs : vrai ou faux ?
+~ Généralistes réunis chaque mois autour de dossiers : vrai ou faux ?
 
 @ r61-qs-o-kt1
 = Cathéters : vrai ou faux ? ⇒ Évaluer
 ~ Soins d’un cathéter : que sais-tu ?
 ~ Poser et surveiller une voie veineuse : vrai ou faux ?
 + Un cathéter inutile est retiré ⇄ Un cathéter inutile est gardé par sécurité
+~ Point de ponction, durée et asepsie des voies veineuses : vrai ou faux ?
 
 @ r61-qs-o-pav1
 = Pneumopathie sous ventilation : prévention ? ⇒ Position demi-assise ; Intubation orotrachéale ; Sevrage précoce ; Pression du ballonnet contrôlée
@@ -594,6 +597,7 @@ x Les gants dispensent de se frotter les mains ⇄ On se frotte les mains après
 ~ Décès inattendu discuté en équipe : quelle finalité ?
 ~ Quel but poursuit une RMM ?
 - Fixer une sanction / Préparer un procès / Classer les services
+~ Le chef de service organise une RMM après un décès : qu’en attend-il ?
 
 @ r61-v70-004-10
 = Quel antiseptique est contre-indiqué avant l’âge d’un mois ? ⇒ Povidone iodée
@@ -658,6 +662,7 @@ x Les gants dispensent de se frotter les mains ⇄ On se frotte les mains après
 ~ Quels participants composent un groupe de pairs ?
 ~ Sept généralistes réunis chaque mois, un cas chacun : quel type de participants ?
 - Des juristes / Des étudiants seuls / Des représentants
+~ Réunion mensuelle de DPC entre pairs : quel profil ont les participants ?
 
 @ r61-v70-004-21
 = DPC : quels trois types d’actions associer ? ⇒ Formation, évaluation, gestion des risques
@@ -762,6 +767,7 @@ x Une complication prouve une faute ⇄ Une complication peut survenir sans faut
 ~ Un médecin peut-il être jugé au pénal et indemniser au civil ?
 ~ Une seule erreur : le médecin peut-il répondre devant plusieurs juges ?
 - Oui, si le patient renonce à l’indemnisation / Non, le premier jugement éteint les autres
+~ Faute opératoire grave : une plainte pénale exclut-elle une demande au civil ?
 
 @ r61-resp-r-adm1
 = Responsabilité administrative du praticien hospitalier : caractéristiques ? ⇒ Recours préalable auprès du directeur ; Tribunal administratif ; Prescription de 10 ans
@@ -1255,6 +1261,7 @@ x La famille peut imposer le soin à un majeur capable ⇄ La famille ne peut pa
 = Associe chaque notion à sa nature. ⇒ Stéréotype : croyance ; préjugé : attitude ; discrimination : acte
 ~ Stéréotype, préjugé et notions voisines : de quoi s’agit-il ?
 ~ Relie chaque notion à ce qu’elle désigne.
+~ De l’idée toute faite à l’acte : comment définir chaque étape ?
 
 @ r61-discr-criteres
 = Lesquels sont des critères de discrimination prohibés en France ? ⇒ Origine ; État de santé ; Lieu de résidence ; Vulnérabilité économique ; Handicap
@@ -1510,6 +1517,7 @@ x Refuser à cause de l’origine est permis en libéral ⇄ Refuser à cause de
 ~ Douleur thoracique d’une femme attribuée au stress : quel biais ?
 ~ Quel biais explique la sous-prise en charge coronaire des femmes ?
 - Biais de publication / Biais d’attrition / Biais de durée
+~ Infarctus étiqueté « crise d’angoisse » chez une femme de 48 ans : quel biais ?
 
 @ r61-v70-008-14
 = Patient bénéficiaire de la C2S : peut-on lui facturer un dépassement ? ⇒ Non, sauf exigence particulière
@@ -1627,6 +1635,7 @@ x Refuser à cause de l’origine est permis en libéral ⇄ Refuser à cause de
 ~ Où trouver le code de déontologie dans les textes ?
 ~ Quels articles contiennent les devoirs du médecin ?
 - L.3212-1 et suivants / R.6152-1 et suivants
+~ Référence juridique du code de déontologie médicale : quels articles citer ?
 
 @ r61-ethi-a-col1
 = Procédure collégiale (Claeys-Leonetti) : vrai ou faux ? ⇒ Évaluer
@@ -1701,6 +1710,7 @@ x Refuser à cause de l’origine est permis en libéral ⇄ Refuser à cause de
 ~ Curatelle : qui rédige le certificat ?
 ~ Mettre un proche sous tutelle : quel médecin consulter ?
 - Médecin conseil / Médecin de la famille
+~ Famille qui saisit le juge pour une tutelle : à quel praticien demander le certificat circonstancié ?
 
 @ r61-ethi-e-ref1
 = Refus d’un traitement vital : recours possible du médecin ? ⇒ Appel à un autre médecin
@@ -1799,6 +1809,7 @@ x Le CCNE vote les lois ⇄ Le Parlement vote les lois
 ~ Procès pour défaut d’information : qui doit prouver ?
 ~ « On ne m’a rien dit » : à qui de démontrer le contraire ?
 - À l’assureur / À l’ARS
+~ Plainte d’un opéré qui dit ignorer le risque : à qui revient la démonstration ?
 
 @ r61-ethi-w-ivg
 = IVG en France : délai légal maximal ? ⇒ 14 semaines de grossesse
@@ -1853,6 +1864,7 @@ x Le CCNE vote les lois ⇄ Le Parlement vote les lois
 ~ Patient inconscient : son représentant désigné signe-t-il pour lui ?
 ~ Le rôle de la personne désignée est-il de décider ?
 - Oui, dans tous les cas / Non, elle finance / Oui, par écrit
+~ Épouse désignée par écrit, malade dans le coma : son accord vaut-il consentement ?
 
 @ r61-v70-009-04
 = IVG médicamenteuse hors hôpital : jusqu’à quel terme ? ⇒ 7 semaines de grossesse
@@ -2700,6 +2712,7 @@ x Le médecin doit prouver les faits ⇄ Le médecin rapporte ce qu’il voit et
 ~ Définition pénale actuelle du viol : quelles qualités du consentement ?
 ~ Quels adjectifs qualifient le consentement sexuel dans le code pénal ?
 - Oral devant témoin / Valable un an / Donné une fois pour toutes
+~ Code pénal révisé fin 2025 : quels caractères doit avoir l’accord de la personne ?
 
 @ r61-v70-012-02
 = Victime figée et muette pendant l’acte : y a-t-il consentement ? ⇒ Non, le silence n’y suffit pas
@@ -2740,6 +2753,7 @@ x Le médecin doit prouver les faits ⇄ Le médecin rapporte ce qu’il voit et
 = Signalement judiciaire urgent : à qui l’adresse-t-on la nuit ? ⇒ Parquet de permanence
 ~ Enfant en danger immédiat à minuit : quel magistrat joindre ?
 - Mairie / Conseil de l’Ordre / Juge aux affaires familiales
+~ Garde de pédiatrie à 2 h, enfant battu à protéger : qui appeler au tribunal ?
 
 @ r61-v70-012-09
 = Médecin qui signale de bonne foi : quelle conséquence disciplinaire ? ⇒ Aucune
@@ -2800,6 +2814,7 @@ x Le médecin doit prouver les faits ⇄ Le médecin rapporte ce qu’il voit et
 ~ Jusqu’à quel âge l’inceste est-il un viol sans discuter le consentement ?
 ~ Quel seuil d’âge la loi de 2021 fixe-t-elle pour l’inceste ?
 - 12 ans / 14 ans / 21 ans
+~ Adolescente victime de son grand-père : jusqu’à quel âge la loi écarte-t-elle tout débat sur l’accord ?
 
 @ r61-v70-012-19
 = Viol commis par le conjoint : peine maximale encourue ? ⇒ 20 ans de réclusion
@@ -3036,6 +3051,7 @@ x Une ancienne relation consentie vaut accord ⇄ Chaque rapport demande un acco
 ~ Rapport forcé hier : quel moyen évite le mieux une grossesse ?
 ~ Quelle contraception d’urgence échoue le moins ?
 - Spermicide / Pilule progestative doublée
+~ Viol il y a trois jours, test de grossesse négatif : quel dispositif proposer en premier ?
 
 @ r61-vsx-i-epi1
 = Femmes majeures déclarant chaque année un viol ou une tentative ? ⇒ ≈ 90 000 à 100 000
@@ -3200,6 +3216,7 @@ x Se laver avant l’examen facilite les prélèvements ⇄ Mieux vaut ne pas se
 ~ Adulte ayant pénétré un enfant de {13-14} ans : comment la loi qualifie-t-elle l’acte ?
 ~ Mineur de moins de 15 ans pénétré par un majeur : quel crime ou délit ?
 - Corruption de mineur / Détournement de mineur
+~ Homme de 27 ans, rapport avec une collégienne de {13-14} ans : quelle infraction ?
 
 @ r61-vsx-s-def2
 = Attouchement imposé par surprise, sans pénétration : qualification ? ⇒ Agression sexuelle
@@ -3336,6 +3353,7 @@ x Un signalement de bonne foi expose à une sanction ⇄ Un signalement de bonne
 ~ Maltraitance sexuelle sur mineur : à qui envoyer le signalement judiciaire ?
 ~ Abus sexuel sur un enfant : quelle autorité saisir ?
 - Préfet du département / Agence régionale de santé
+~ Médecin scolaire recevant les confidences d’un élève agressé : à quel magistrat écrire ?
 
 @ r61-vsx-w-sig-maj
 = Femme majeure, viol conjugal, danger immédiat et emprise : signalement possible sans accord ? ⇒ Oui
@@ -3563,6 +3581,7 @@ x Une mort suspecte n’impose rien de particulier ⇄ Une mort suspecte impose 
 = Associe chaque lésion à sa définition. ⇒ Ecchymose : sang dans le derme ; hématome : collection ; excoriation : abrasion ; plaie contuse : bords irréguliers
 ~ Relie chaque lésion traumatique à sa définition.
 ~ Ecchymose, hématome et autres : comment les définir ?
+~ Rédiger un certificat de coups et blessures : quel mot pour quelle lésion ?
 
 @ r61-cert-m3-ml1
 = Mort suspecte et obstacle médico-légal : vrai ou faux ? ⇒ Vrai/Faux
@@ -3611,6 +3630,7 @@ x La grossesse protège des coups ⇄ La grossesse est une période à risque
 ~ Berges nettes, aucun pont de tissu : quel agent a fait la plaie ?
 ~ Plaie à bords francs : quel mécanisme ?
 - Arme à feu / Écrasement
+~ Avant-bras entaillé, bords réguliers, fond sans pont : quel type d’objet en cause ?
 
 @ r61-cert-q2-sig1
 = Violences conjugales : conditions du signalement sans accord de la victime ? ⇒ Danger immédiat pour la vie ; Victime sous emprise
@@ -3797,6 +3817,7 @@ x Mieux vaut interroger la femme devant son conjoint ⇄ La femme se reçoit seu
 ~ Coups et blessures : quel seuil d’ITT aggrave la peine ?
 ~ Quel nombre de jours sépare contravention et délit pour des violences ?
 - 1 jour / 15 jours / 60 jours
+~ Certificat médical après une bagarre : quelle durée d’ITT change la qualification pénale ?
 
 @ r61-v70-013-05
 = Enfant exposé aux violences conjugales : quel statut ? ⇒ Victime
@@ -4459,6 +4480,7 @@ x Un oncle peut signer seul ⇄ Il faut un titulaire de l’autorité parentale
 ~ Que peuvent faire des parents opposés à la décision du juge des enfants ?
 ~ Placement contesté, famille avec avocat : quelle voie ?
 - Cassation d’emblée / Conseil constitutionnel / Prud’hommes
+~ Enfant placé ce matin par ordonnance : par quel moyen les parents contestent-ils ?
 
 @ r61-v70-015-13
 = Soins psychiatriques sans consentement : que faire dans les 24 premières heures ? ⇒ Un examen somatique complet
@@ -4563,6 +4585,7 @@ x Un oncle peut signer seul ⇄ Il faut un titulaire de l’autorité parentale
 ~ Consulter en vidéo : que sais-tu ?
 ~ Téléconsultation : tri du vrai et du faux.
 + Le patient donne son accord ⇄ L’accord du patient est inutile
+~ Soigner à distance, qui décide et que noter ? Vrai ou faux ?
 
 @ r61-tlms-r-com1
 = Échanges à distance entre professionnels : vrai ou faux ? ⇒ Évaluer
@@ -4597,6 +4620,7 @@ x Un oncle peut signer seul ⇄ Il faut un titulaire de l’autorité parentale
 ~ Quelle vérification ouvre toute consultation à distance ?
 ~ Visage nouveau à l’écran : que confirmer avant l’interrogatoire ?
 - Son mode de paiement / Sa mutuelle / Son navigateur
+~ Début d’un acte par vidéo avec quelqu’un jamais rencontré : quel contrôle préalable ?
 
 @ r61-v70-017-03
 = Avis demandé à un confrère à distance, sans le patient : quel acte ? ⇒ Téléexpertise
@@ -4889,6 +4913,7 @@ x Financement par les seules mutuelles ⇄ Financement par cotisations et CSG
 = Données recueillies : exigences ? ⇒ Minimisation (RGPD) ; Reproductibilité inter-observateur ; Absence d’erreur de mesure
 ~ Données d’une étude : quelles qualités ?
 ~ Recueillir des données de recherche : quelles règles ?
+~ Thèse de médecine, fichier de patients à constituer : quelles exigences respecter ?
 
 @ r61-rech-m-inc1
 = Maladie chronique stable : relation prévalence-incidence ? ⇒ P ≈ I × durée
@@ -5100,6 +5125,7 @@ x Financement par les seules mutuelles ⇄ Financement par cotisations et CSG
 = Critères pour définir une priorité de santé publique ? ⇒ Fréquence du problème ; Gravité et années de vie perdues ; Existence d’interventions efficaces
 ~ Comment choisir un problème de santé prioritaire ?
 ~ Priorité de santé publique : quels arguments ?
+~ Budget limité, plusieurs maladies à combattre : sur quels critères l’État tranche-t-il ?
 
 @ r61-msp-d-cif1
 = Niveaux décrits par la CIF ? ⇒ Fonctions et structures corporelles ; Activités ; Participation
@@ -5116,6 +5142,7 @@ x Financement par les seules mutuelles ⇄ Financement par cotisations et CSG
 = Associez chaque dimension de la CIF à son exemple. ⇒ Déficience → paralysie d’un membre
 ~ Handicap : relie chaque niveau de la CIF à un exemple.
 ~ Déficience, limitation, restriction : quel exemple pour chacune ?
+~ Un même patient vu à travers la CIF : quel exemple pour quel terme ?
 
 @ r61-msp-handicap-ancien
 = Ancienne classification ou classification actuelle du handicap ? ⇒ Désavantage : ancienne (Wood 1980)
@@ -5338,6 +5365,7 @@ x Les accidents tuent plus que les cancers ⇄ Les cancers tuent plus que les ac
 ~ À quel terme fait-on l’échographie morphologique ?
 ~ Deuxième échographie systématique de la grossesse : quand ?
 - 11-13 SA / 30-35 SA
+~ Calendrier de grossesse : quelles semaines réserver à l’échographie morphologique ?
 
 @ r61-gn-b-echo2
 = Échographie de 30-35 SA : objectifs ? ⇒ Croissance fœtale ; Présentation ; Liquide amniotique
@@ -5536,6 +5564,7 @@ x Le VIH est dépisté sans en parler ⇄ Le VIH est proposé avec accord
 = Femme enceinte : signes imposant de consulter à la maternité ? ⇒ Saignements ; Traumatisme abdominal ; Diminution des mouvements actifs ; Perte de liquide
 ~ Enceinte : quand aller à la maternité sans attendre ?
 ~ Quels symptômes amènent une femme enceinte aux urgences ?
+~ Fin de grossesse : quelle liste de motifs de venue urgente remettre à la patiente ?
 
 @ r61-gn-r2-dec1
 = Déclaration de grossesse : délai et professionnels, vrai ou faux ? ⇒ Vrai/Faux
@@ -5620,6 +5649,7 @@ x Une échographie normale exclut toute malformation ⇄ Une échographie normal
 ~ Fin de grossesse, tension à {160-170}/105 et maux de tête : où l’envoyer ?
 ~ Prééclampsie sévère : quelle orientation ?
 - Kinésithérapie prénatale / Consultation d’ophtalmologie en ville
+~ Sage-femme à domicile : tension à 165/110, mouches volantes, 35 SA. Où adresser ?
 
 @ r61-gn-w-consult-bu
 = Consultation prénatale mensuelle : examen urinaire réalisé ? ⇒ Bandelette urinaire
@@ -5644,6 +5674,7 @@ x Une échographie normale exclut toute malformation ⇄ Une échographie normal
 ~ Que cherche surtout la deuxième échographie de grossesse ?
 ~ But premier de l’échographie du 2e trimestre ?
 - Recherche d’une grossesse extra-utérine / Mesure du bassin maternel
+~ Enceinte de 5 mois, échographie de routine : que contrôle-t-on principalement ?
 
 @ r61-gn-w-maux-crat
 = Source de référence française pour vérifier un médicament pendant la grossesse ? ⇒ CRAT
@@ -5668,6 +5699,7 @@ x Une échographie normale exclut toute malformation ⇄ Une échographie normal
 ~ Risque combiné intermédiaire (1/300) de trisomie 21 : étape suivante ?
 ~ Dépistage combiné à 1/300 : quel test non invasif proposer ?
 - Biopsie de trophoblaste d’emblée / Nouveau dosage de PAPP-A
+~ Dépistage du premier trimestre à 1/{200-900} : quelle prise de sang proposer à la mère ?
 
 @ r61-gn-w-terme-lcc
 = Datation de la grossesse : mesure échographique de référence ? ⇒ Longueur cranio-caudale
@@ -5758,6 +5790,7 @@ x Une échographie normale exclut toute malformation ⇄ Une échographie normal
 ~ Quel nombre d’échographies de dépistage pour une grossesse simple ?
 ~ Primipare sans risque : combien de rendez-vous d’échographie prévoir ?
 - 9 / 5 / 12
+~ Suivi d’une grossesse unique sans facteur de risque : une échographie par trimestre, soit combien ?
 
 @ r61-v70-023-14
 = Suture vulvaire plus serrée que nécessaire, sans accord : quel nom ? ⇒ Point du mari
@@ -5988,6 +6021,7 @@ x Une échographie normale exclut toute malformation ⇄ Une échographie normal
 ~ À partir de quel terme les AINS sont-ils formellement contre-indiqués ?
 ~ Femme enceinte et AINS : terme d’interdiction absolue ?
 - 6 SA / 32 SA
+~ Enceinte et mal de dos : à partir de quel terme refuser tout ibuprofène ?
 
 @ r61-cg-n-hta1
 = HELLP : signification du « EL » ? ⇒ Elevated Liver enzymes
@@ -6189,6 +6223,7 @@ x Une échographie normale exclut toute malformation ⇄ Une échographie normal
 ~ Éviter une nouvelle prééclampsie : quel médicament ?
 ~ Prééclampsie sévère passée : que prescrire dès le début de la grossesse suivante ?
 - Vitamine D forte dose / Magnésium oral
+~ Femme ayant accouché à 30 SA pour prééclampsie, nouveau projet : quel traitement préventif ?
 
 @ r61-cg-w-sev
 = Prééclampsie : signe neurologique de sévérité ? ⇒ Céphalées persistantes
@@ -6405,6 +6440,7 @@ x Un stérilet exclut une GEU ⇄ Une GEU peut survenir malgré un stérilet
 = Signes échographiques évocateurs de GEU ? ⇒ Vacuité utérine ; Masse latéro-utérine ; Épanchement dans le Douglas
 ~ Grossesse hors de l’utérus : que voit l’échographe ?
 ~ Échographie : quels signes orientent vers une grossesse extra-utérine ?
+~ Retard de règles, métrorragies et hCG positives : quelles images plaident contre une grossesse intra-utérine ?
 
 @ r61-gu-evol
 = Évolutions naturelles possibles d’une GEU tubaire ? ⇒ Régression spontanée ; Rupture tubaire avec hémopéritoine ; Hématosalpinx
@@ -6701,6 +6737,7 @@ x Une GEU protège d’une autre GEU ⇄ Une GEU expose à une autre GEU
 ~ Quelle image échographique affirme pratiquement la GEU ?
 ~ Échographie : quel aspect est quasi pathognomonique de la GEU ?
 - Pseudo-sac intra-utérin / Lame liquidienne isolée
+~ Utérus vide à 7 SA, douleur latérale : quelle image écho lève tout doute ?
 
 @ r61-gu-w-exam-hcg
 = Douleur pelvienne et métrorragies chez une femme en âge de procréer : premier examen ? ⇒ hCG plasmatique
@@ -6731,6 +6768,7 @@ x Une GEU protège d’une autre GEU ⇄ Une GEU expose à une autre GEU
 ~ GEU : quel élément interdit le traitement par méthotrexate ?
 ~ Quand récuser le méthotrexate devant une GEU ?
 - Première grossesse / GEU ampullaire de petite taille
+~ GEU stable, hCG à 4 000 : quelle donnée échographique oblige à opérer ?
 
 @ r61-gu-w-mtx-suivi
 = Après méthotrexate pour GEU : surveillance de l’hCG ? ⇒ Jusqu’à négativation
@@ -6786,6 +6824,7 @@ x L’opération supprime le besoin de doser les hCG ⇄ Les hCG peuvent être d
 ~ Trompe conservée après GEU : que redoute-t-on si l’hCG ne se négative pas ?
 ~ hCG qui stagne après salpingotomie : quelle cause ?
 - Endométrite / Insuffisance lutéale
+~ Trois semaines après une salpingotomie, hCG en plateau : que suspecter ?
 
 @ r61-gu-z-ex1
 = Échographie endovaginale et GEU : vrai ou faux ? ⇒ Vrai
@@ -7441,6 +7480,7 @@ x L’aspirine est donnée en urgence ⇄ L’aspirine est contre-indiquée
 = Associer examen et dose fœtale approximative ⇒ Associer
 ~ Irradiation du fœtus : quelle dose pour chaque examen ?
 ~ Relie chaque examen à la dose reçue par le fœtus.
+~ Enceinte ayant passé une imagerie : quel ordre de grandeur annoncer pour chaque situation ?
 
 @ r61-rfoet-r-lis1
 = Grossesse, prévention de la listériose : aliments à éviter ? ⇒ Fromages au lait cru ; Graines germées crues ; Poisson fumé ; Charcuterie à la coupe
@@ -7457,6 +7497,7 @@ x L’aspirine est donnée en urgence ⇄ L’aspirine est contre-indiquée
 = Quelles sont les conséquences d’une rougeole pendant la grossesse ? ⇒ Fausse couche ; Accouchement prématuré ; Mort fœtale in utero ; Pneumopathie maternelle
 ~ Rougeole chez une femme enceinte : que craindre ?
 ~ Enceinte et rougeole : quels risques ?
+~ Rougeole confirmée à 24 SA : quelles conséquences pour la mère et la grossesse ?
 
 @ r61-v70-027-01
 = Viande et toxoplasmose : quelle température à cœur tue les kystes ? ⇒ ≈ 70 °C
@@ -7499,6 +7540,7 @@ x L’aspirine est donnée en urgence ⇄ L’aspirine est contre-indiquée
 ~ Quelle surveillance oculaire après une contamination in utero ?
 ~ Nouveau-né infecté sans lésion : quel contrôle des yeux ?
 - Champ visuel annuel / Test de couleurs / Topographie cornéenne
+~ Enfant né d’une mère ayant contracté la toxoplasmose : quelle consultation oculaire organiser ?
 
 @ r61-v70-027-08
 = Toxoplasmose : à quel terme le risque de transmission au fœtus est-il maximal ? ⇒ Troisième trimestre
@@ -8019,12 +8061,14 @@ x Une manipulatrice radio est licenciée ⇄ Une manipulatrice radio change de p
 ~ Éthers de glycol et toluène : à quelle famille de toxiques appartiennent-ils ?
 ~ Peinture et colle pendant la grossesse : quels toxiques redouter ?
 - Métaux inertes / Fibres végétales / Poussières de bois
+~ Ouvrière en imprimerie qui prévoit une grossesse : quels produits volatils éviter ?
 
 @ r61-v70-029-04
 = Enseignante enceinte non immunisée : quel virus de classe donne une anémie fœtale ? ⇒ Parvovirus B19
 ~ Épidémie de mégalérythème en maternelle, enseignante enceinte : quel virus ?
 ~ Quel virus scolaire menace le fœtus d’anasarque ?
 - Adénovirus / Coxsackie A16 / Influenza A
+~ Enfant aux joues rouges à l’école, institutrice à 16 SA : quel agent redouter ?
 
 @ r61-v70-029-05
 = Port de charges répété en fin de grossesse : quel risque pour l’enfant ? ⇒ Prématurité
@@ -8121,6 +8165,7 @@ x Une manipulatrice radio est licenciée ⇄ Une manipulatrice radio change de p
 ~ Quel poids une salariée ne peut-elle dépasser à la main ?
 ~ Manutentionnaire enceinte, cartons empilés : quelle limite du Code du travail ?
 - 10 kg / 45 kg / 60 kg
+~ Magasinière enceinte de trois mois : au-dessus de quel poids le port de charge est-il interdit ?
 
 @ r61-v70-029-21
 = Grossesse et travail : comment rencontrer tôt le médecin du travail ? ⇒ Sur simple demande
@@ -8139,6 +8184,7 @@ x Une manipulatrice radio est licenciée ⇄ Une manipulatrice radio change de p
 ~ Quelle exposition chimique écarter à l’hôpital de jour de cancérologie ?
 ~ Prépare des poches de chimiothérapie, test positif : quelle exposition ?
 - Bruit / Chaleur / Amiante
+~ Préparatrice en pharmacie hospitalière enceinte : de quels produits l’éloigner ?
 
 # --- item 30 ---
 
@@ -8409,6 +8455,7 @@ x Une manipulatrice radio est licenciée ⇄ Une manipulatrice radio change de p
 ~ Travail sans risque : comment écouter le cœur du bébé ?
 ~ Accouchement physiologique : quelle alternative au monitoring continu ?
 - Lactates au scalp toutes les heures / Aucun contrôle du cœur
+~ Parturiente à bas risque qui veut déambuler : comment surveiller le fœtus ?
 
 @ r61-acch-r-bas1
 = Associer diamètre du bassin et valeur ⇒ Associer
@@ -8549,6 +8596,7 @@ x Une manipulatrice radio est licenciée ⇄ Une manipulatrice radio change de p
 = Signes imposant un avis pédiatrique urgent ? ⇒ Ictère avant 24 heures ; Vomissements bilieux ; Détresse respiratoire ; Hypothermie
 ~ Quels signes chez un nouveau-né font appeler le pédiatre ?
 ~ Bébé de moins d’une semaine : quels signes inquiètent ?
+~ Visite à domicile après la maternité : quels signes du bébé justifient un appel immédiat ?
 
 @ r61-nn-allait
 = Durée d’allaitement maternel exclusif recommandée par l’OMS ? ⇒ 6 mois
@@ -8575,6 +8623,7 @@ x Une manipulatrice radio est licenciée ⇄ Une manipulatrice radio change de p
 ~ Un bébé perd du poids à la maternité : à partir de combien s’inquiéter ?
 ~ Quelle perte de poids des premiers jours n’est plus normale ?
 - Toute perte, même minime / Plus de 25 %
+~ Allaitement maternel, bébé pesé au troisième jour : quel seuil d’amaigrissement alerte ?
 
 @ r61-nn-c-ris3
 = Nouveau-né à terme : reprise du poids de naissance vers ? ⇒ J10-J14
@@ -8644,6 +8693,7 @@ x Une manipulatrice radio est licenciée ⇄ Une manipulatrice radio change de p
 ~ Pas de première selle : au bout de combien de temps s’inquiéter ?
 ~ Mucoviscidose, Hirschsprung : quel retard de méconium y fait penser ?
 - 24 heures / 72 heures
+~ Bébé ballonné en maternité, couches sans selle : quel délai fait rechercher un obstacle ?
 
 @ r61-nn-k3-sdn1
 = Soins du nouveau-né en salle de naissance : vrai ou faux ? ⇒ Vrai/Faux
@@ -8835,6 +8885,7 @@ x Un bébé dort sur le ventre pour éviter la mort subite ⇄ Un bébé dort su
 ~ Nouveau-né jaune dès le premier jour : qu’en penser ?
 ~ Ictère visible à {10-20} heures de vie : quelle nature ?
 - Effet normal de la photothérapie / Ictère par excès de carotène
+~ Bébé jaune à la maternité au premier jour : physiologique ou non ?
 
 @ r61-nn-w-risq2
 = Nouveau-né : perte de poids maximale considérée comme normale ? ⇒ ≈ 7 à 10 %
@@ -9160,6 +9211,7 @@ x La prise en charge est réservée au chirurgien seul ⇄ La prise en charge es
 ~ Que redouter devant un vomissement bilieux chez un nouveau-né ?
 ~ Vomissements biliaires à J3 : quelle cause menace l’intestin ?
 - Régurgitations / Gastro-entérite / Excès de lait
+~ Bébé de 5 jours qui vomit vert, ventre encore souple : quelle urgence chirurgicale écarter ?
 
 @ r61-v70-032-35
 = Voix nasonnée, voile court, muqueuse intacte : quel signe à la luette ? ⇒ Luette bifide
@@ -9202,6 +9254,7 @@ x La prise en charge est réservée au chirurgien seul ⇄ La prise en charge es
 ~ Quelle durée d’ouverture de la poche des eaux augmente le risque de sepsis ?
 ~ Poche rompue hier matin, né ce soir : quel seuil est dépassé ?
 - 1 heure / 2 heures / 2 semaines
+~ Liquide clair depuis la veille au soir, travail débutant : quel délai impose la vigilance ?
 
 @ r61-v70-032-42
 = Fente palatine opérée, air qui fuit par le nez en parlant : quel trouble ? ⇒ Rhinolalie ouverte
@@ -9349,6 +9402,7 @@ x La prise en charge est réservée au chirurgien seul ⇄ La prise en charge es
 = Associer chaque bénéfice de l’allaitement maternel à son bénéficiaire ⇒ Appariement
 ~ Allaiter : qui en profite et comment ?
 ~ Relie chaque effet de l’allaitement à la mère ou à l’enfant.
+~ Promouvoir l’allaitement maternel : à qui profite chaque effet ?
 
 @ r61-allm-ov1-exc
 = Alimentation exclusive recommandée par l’OMS jusqu’à 6 mois ? ⇒ Allaitement maternel
@@ -9433,6 +9487,7 @@ x Une tétée douloureuse est normale ⇄ Une douleur persistante fait revoir la
 ~ Comment savoir si le bébé prend bien le sein ?
 ~ Tétée efficace : quel aspect de la bouche du bébé ?
 - Lèvres rentrées / Claquements de langue répétés
+~ Crevasses à J3 : quelle position de la bouche du bébé vérifier ?
 
 @ r61-allm-w-prat2
 = Nouveau-né allaité : nombre de tétées par 24 h au début ? ⇒ 8 à 12
@@ -9888,6 +9943,7 @@ x Le risque cesse à la naissance ⇄ Le risque persiste plusieurs semaines
 = Saignements utérins anormaux : bilan initial ? ⇒ β-hCG ; NFS et ferritine ; Échographie pelvienne ; Bilan de Willebrand si ménorragies depuis la ménarche
 ~ Femme qui saigne trop ou mal : quels premiers examens ?
 ~ Saignements de l’utérus : que demander d’abord ?
+~ Femme de 35 ans, règles devenues anarchiques et abondantes : quel premier bilan ?
 
 @ r61-cyme-r-cyc1
 = Cycle normal (FIGO 2018) : associer paramètre et valeur ⇒ Associer
@@ -9987,6 +10043,7 @@ x Le risque cesse à la naissance ⇄ Le risque persiste plusieurs semaines
 = Contraceptifs hormonaux : effets indésirables fréquents ? ⇒ Mastodynies ; Baisse de libido ; Spotting
 ~ Hormones contraceptives : de quoi les femmes se plaignent-elles ?
 ~ Pilule, implant : quels désagréments fréquents ?
+~ Trois mois après le début d’une contraception hormonale : quelles gênes évoque-t-elle volontiers ?
 
 @ r61-ctr-ancien
 = Contraception : ancienne règle ou règle actuelle ? ⇒ Actuelle : DIU possible chez la nullipare
@@ -10041,6 +10098,7 @@ x Le risque cesse à la naissance ⇄ Le risque persiste plusieurs semaines
 = Range chaque situation : contre-indication du DIU ou non ? ⇒ Infection génitale en cours : contre-indication
 ~ Peut-on poser un DIU dans cette situation ?
 ~ DIU : trie les vraies et les fausses contre-indications.
+~ Femme demandant un stérilet : cette situation empêche-t-elle vraiment la pose ?
 
 @ r61-ctr-d-nat1
 = Méthode de l’allaitement maternel (MAMA) : efficace jusqu’à quand ? ⇒ 6 mois
@@ -10107,6 +10165,7 @@ x L’accord du conjoint est exigé ⇄ L’accord du conjoint n’est pas oblig
 = Femme à risque vasculaire : contraception adaptée ? ⇒ DIU au cuivre ; Microprogestatif ; DIU au lévonorgestrel
 ~ Femme hypertendue et fumeuse : quelle contraception ?
 ~ Œstrogènes interdits par le risque vasculaire : que choisir ?
+~ Diabétique avec néphropathie souhaitant une contraception : quelles méthodes restent permises ?
 
 @ r61-ctr-j-ci1
 = Post-partum non allaitant : délai avant estroprogestatif ? ⇒ 6 semaines
@@ -10119,6 +10178,7 @@ x L’accord du conjoint est exigé ⇄ L’accord du conjoint n’est pas oblig
 ~ Quelle maladie interdit tout progestatif ?
 ~ Implant, micropilule, DIU hormonal : quelle maladie les exclut tous ?
 - Diabète gestationnel ancien / Migraine sans aura
+~ Antécédent récent contre-indiquant pilule, implant et stérilet au lévonorgestrel : lequel ?
 
 @ r61-ctr-j-op1
 = Estroprogestatifs non oraux : vrai ou faux ? ⇒ Même risque vasculaire
@@ -10145,6 +10205,7 @@ x Le patch convient à une fumeuse de {38-45} ans ⇄ Le patch est déconseillé
 ~ Limites des méthodes contraceptives : que sais-tu ?
 + Migraine avec aura : pas d’œstrogènes ⇄ Migraine avec aura : pas de progestatif
 ~ Fumeuse de 37 ans, migraine avec aura, quelle contraception ? Vrai ou faux ?
+~ Avant de poser un DIU ou de prescrire une pilule : vrai ou faux ?
 
 @ r61-ctr-meca
 = Associe chaque contraception à son mécanisme principal ⇒ Estroprogestatif : blocage de l’ovulation
@@ -10168,6 +10229,7 @@ x Le patch convient à une fumeuse de {38-45} ans ⇄ Le patch est déconseillé
 ~ Pilule combinée pour débuter : combien d’éthinylestradiol ?
 ~ Quelle quantité d’œstrogène dans une première pilule ?
 - ≥ 75 µg / 60 µg
+~ Étudiante sans antécédent, première contraception combinée : quel dosage en œstrogène choisir ?
 
 @ r61-ctr-n-qs1
 = Quick start : quand débuter la contraception ? ⇒ N’importe quel jour
@@ -10180,6 +10242,7 @@ x Le patch convient à une fumeuse de {38-45} ans ⇄ Le patch est déconseillé
 ~ Pilule progestative prise dès aujourd’hui : combien de temps avec préservatif ?
 ~ Microprogestatif commencé hors règles : quand est-il efficace ?
 - 14 jours / 10 minutes
+~ Désogestrel débuté au dixième jour du cycle : combien de temps ajouter un préservatif ?
 
 @ r61-ctr-n-urg1
 = Contraception d’urgence la plus efficace ? ⇒ DIU au cuivre
@@ -10309,6 +10372,7 @@ x Contre-indiquées pendant l’allaitement ⇄ Possibles pendant l’allaitemen
 ~ Migraine avec aura et tabac : quelle contraception prescrire ?
 ~ Femme à risque d’AVC : quel type de contraception ?
 - Pilule combinée en continu / Pilule combinée faiblement dosée
+~ Femme de 37 ans, un paquet par jour, scotomes migraineux : quelle pilule reste possible ?
 
 @ r61-ctr-r2-ei1
 = Contraceptif et effet indésirable typique : appariez. ⇒ Appariement
@@ -10343,6 +10407,7 @@ x Contre-indiquées pendant l’allaitement ⇄ Possibles pendant l’allaitemen
 = Associer chaque contraception à un avantage à expliquer. ⇒ Appariement
 ~ Contraception : quel point fort pour chaque méthode ?
 ~ Relie chaque contraceptif à son avantage.
+~ Choisir sa contraception : quel argument présenter en faveur de chaque méthode ?
 
 @ r61-ctr-steril
 = Conditions légales de la stérilisation à visée contraceptive ? ⇒ Personne majeure ; Délai de réflexion de 4 mois ; Consentement écrit
@@ -10654,6 +10719,7 @@ x Elle provoque un avortement ⇄ Elle retarde l’ovulation
 ~ Quel antiépileptique annule cette contraception sous-cutanée ?
 ~ Épilepsie équilibrée, implant posé, enceinte : quel comprimé ?
 - Oméprazole / Ibuprofène / Lévétiracétam
+~ Implant contraceptif et névralgie du trijumeau : quel traitement inducteur pose problème ?
 
 @ r61-v70-036-26
 = Pilule combinée : quelle migraine la contre-indique ? ⇒ Avec aura
@@ -10705,6 +10771,7 @@ x Elle provoque un avortement ⇄ Elle retarde l’ovulation
 = Règle de l’IVG : ancienne ou actuelle ? ⇒ Délai de 16 SA : actuelle
 ~ IVG : cette règle est-elle encore valable ?
 ~ Trie les règles de l’IVG selon l’époque.
+~ Fiche d’information sur l’IVG à mettre à jour : que garder, que barrer ?
 
 @ r61-ivg-c3-tele1
 = IVG médicamenteuse : lieux et modalités possibles ? ⇒ Cabinet de sage-femme ; Téléconsultation ; Centre de santé sexuelle
@@ -10751,6 +10818,7 @@ x Le mari doit donner son accord ⇄ La femme décide seule
 ~ Jusqu’à combien de semaines d’aménorrhée l’IVG est-elle possible ?
 ~ IVG en France : quelle limite en SA ?
 - 14 SA / 20 SA
+~ Femme enceinte de 13 SA qui demande une interruption : jusqu’à quel terme est-ce permis ?
 
 @ r61-ivg-o-ctr1
 = Contraception après IVG médicamenteuse : modalités ? ⇒ Pilule le jour du misoprostol ; Implant le jour de la mifépristone ; DIU dès l’expulsion confirmée
@@ -11358,6 +11426,7 @@ x Le mari doit donner son accord ⇄ La femme décide seule
 ~ Femme infertile : quelle probabilité d’endométriose ?
 ~ Combien de femmes infertiles ont une endométriose ?
 - ≈ 1 % / ≈ 80 %
+~ Couple consultant pour infertilité : quelle fréquence de l’endométriose chez la femme ?
 
 @ r61-endm-r-str1
 = Endométriose : vrai ou faux ? ⇒ Évaluer
@@ -11785,11 +11854,13 @@ x Il faut attendre un an sans règles pour explorer ⇄ Trois mois sans règles 
 = Associe chaque terrain à la cause la plus probable du saignement. ⇒ Grossesse débutante : GEU, fausse couche ; adolescente : anovulation ; ménopausée : cancer de l’endomètre
 ~ Saignement génital : quelle cause selon la patiente ?
 ~ Relie chaque femme à la cause probable de son saignement.
+~ Quatre patientes saignent hors des règles : quelle étiologie envisager pour chacune ?
 
 @ lot-043-01
 = Premiers gestes d’examen devant une hémorragie génitale ? ⇒ Examen au spéculum ; Toucher vaginal ; Prise du pouls et de la PA ; Recherche d’une grossesse
 ~ Femme qui saigne du vagin : par quoi commence l’examen ?
 ~ Hémorragie génitale : que faire dès l’accueil ?
+~ Métrorragies abondantes, patiente installée en salle d’examen : quelles premières actions ?
 
 @ lot-043-03
 = Range chaque cause de saignement utérin : organique ou fonctionnelle ? ⇒ Organique : polype, adénomyose, myome, cancer ; fonctionnelle : dysovulation, trouble de l’hémostase, iatrogène
@@ -11962,6 +12033,7 @@ x Un cancer de l’endomètre est une cause fonctionnelle ⇄ Un cancer de l’e
 ~ Règles trop abondantes : à partir de combien de points ?
 ~ Tampons et caillots comptés : quel total est anormal ?
 - > 200 / > 20
+~ Femme qui remplit la grille de Higham pendant ses règles : quel total signe l’excès ?
 
 @ r61-hgen-w-clin-ut
 = Examen d’une hémorragie génitale : geste qui confirme l’origine endo-utérine ? ⇒ Spéculum
@@ -12027,6 +12099,7 @@ x Un cancer de l’endomètre est une cause fonctionnelle ⇄ Un cancer de l’e
 ~ À partir de quel volume des règles sont-elles trop abondantes ?
 ~ Règles hémorragiques : combien de sang perdu par cycle ?
 - > 40 mL / > 150 mL
+~ Change sa protection toutes les heures, Higham à 150 : quelle perte par cycle ?
 
 @ r61-hgen-x-sp1
 = Associe chaque temps d’examen à ce qu’il établit. ⇒ Spéculum : origine endo-utérine
@@ -12167,6 +12240,7 @@ x Un cancer de l’endomètre est une cause fonctionnelle ⇄ Un cancer de l’e
 = Kyste ovarien : symptômes possibles ? ⇒ Pesanteur pelvienne ; Volume abdominal augmenté ; Troubles urinaires
 ~ Kyste de l’ovaire : comment peut-il se manifester ?
 ~ Quels signes un kyste ovarien peut-il donner ?
+~ Volumineux kyste ovarien découvert à 45 ans : de quoi la patiente se plaignait-elle ?
 
 @ r61-tpel-b-pro1
 = Prolapsus génital : symptôme typique ? ⇒ Boule vaginale à l’effort
@@ -12212,6 +12286,7 @@ x Un cancer de l’endomètre est une cause fonctionnelle ⇄ Un cancer de l’e
 ~ Avant de palper un bassin : que demander à la patiente ?
 ~ Masse pelvienne : quel geste simple évite une erreur ?
 - Boire un litre d’eau / Retenir ses urines
+~ Masse sus-pubienne mate et indolore : que demander avant de conclure ?
 
 @ r61-tpel-m-pro2
 = Prolapsus génital : facteurs de risque ? ⇒ Accouchements voie basse ; Âge ; Obésité ; Toux chronique
@@ -13002,6 +13077,7 @@ x Le souhait des parents suffit pour tester l’enfant ⇄ Le souhait des parent
 ~ 12 SA, clarté nucale très large : quel prélèvement pour le caryotype ?
 ~ Caryotype fœtal précoce : où prélève-t-on ?
 - Hystéroscopie / Biopsie de peau maternelle
+~ Diagnostic chromosomique dès le premier trimestre : quel tissu prélever ?
 
 @ r61-t21-u-ev1
 = Trisomie 21 : complications à surveiller ? ⇒ Hypothyroïdie ; Instabilité atlo-axoïdienne ; Leucémie aiguë ; Cardiopathie
@@ -13780,6 +13856,7 @@ x L’aspect du visage suffit ⇄ L’aspect du visage ne suffit pas
 ~ De quels cancers la trisomie 21 semble-t-elle protéger ?
 ~ Risque de cancer du sein diminué : quelle catégorie de cancers est concernée ?
 - Leucémie mégacaryoblastique / Myélodysplasie / Séminome
+~ Surveillance d’un adulte trisomique : quels cancers y sont moins fréquents qu’ailleurs ?
 
 @ r61-v70-045-70
 = Enfant trisomique 21 : quelle structure de rééducation avant 6 ans ? ⇒ CAMSP
@@ -13828,6 +13905,7 @@ x L’aspect du visage suffit ⇄ L’aspect du visage ne suffit pas
 ~ Quand et par qui se choisit l’annonce de résultats inattendus ?
 ~ Exome pour surdité, un gène de cancer apparaît muté : qui avait tranché ?
 - Le séquenceur / Le pharmacien / Le préfet
+~ Avant un séquençage étendu : qui choisit de connaître ou non les données incidentes ?
 
 @ r61-v70-045-78
 = Parent porteur d’une translocation 21;21 : quel risque pour l’enfant né vivant ? ⇒ 100 %
@@ -14129,6 +14207,7 @@ x Le garçon atteint a un petit volume testiculaire ⇄ Le garçon atteint a de 
 ~ Tester les gènes d’une personne : que dit la loi ? Vrai ou faux ?
 ~ Test génétique et droit : que sais-tu ?
 + Un consentement écrit est recueilli ⇄ Un accord oral suffit
+~ Proposer un test BRCA à un adulte ou à un mineur : vrai ou faux ?
 
 @ r61-geno-sequencage
 = Vrai ou faux sur le séquençage à haut débit ? ⇒ Découvertes incidentes possibles
@@ -14426,6 +14505,7 @@ x Le garçon atteint a un petit volume testiculaire ⇄ Le garçon atteint a de 
 = Enfant : situations justifiant un avis ophtalmologique ? ⇒ Strabisme ; Leucocorie ; Absence de poursuite oculaire ; Antécédents familiaux de strabisme
 ~ Quels signes ou antécédents mènent un enfant chez l’ophtalmologue ?
 ~ Enfant : qu’est-ce qui justifie un contrôle ophtalmologique ?
+~ Bilan des 9 mois : quels constats font adresser le nourrisson à un spécialiste des yeux ?
 
 @ r61-suiv-r2-orl1
 = Enfant : signes justifiant un avis ORL pour l’audition ? ⇒ Absence de babillage à 9-12 mois ; Pas d’association de deux mots à 2 ans ; Absence de réaction aux bruits ; Otites séromuqueuses récidivantes
@@ -14947,6 +15027,7 @@ x On diversifie dès 2 mois ⇄ On diversifie entre 4 et 6 mois
 ~ Pourquoi diversifier l’alimentation vers 6 mois ?
 ~ Quel manque du lait seul justifie la diversification ?
 - Besoins en eau excessifs / Prévention des caries
+~ Allaitement exclusif à 6 mois : quelle carence menace s’il se prolonge ?
 
 @ r61-nour-w-lait
 = Nourrisson non allaité de 0 à 4-6 mois : lait recommandé ? ⇒ Préparation pour nourrissons
@@ -15053,6 +15134,7 @@ x On force un bébé qui refuse ⇄ On respecte l’appétit du bébé
 = Préparation des biberons : bonnes pratiques ? ⇒ Eau froide du robinet ; Préparation juste avant la tétée ; Eau en bouteille adaptée
 ~ Biberon sans danger : quels gestes ?
 ~ Eau, moment, hygiène : que recommander pour un biberon ?
+~ Sortie de maternité d’un bébé non allaité : quels conseils pratiques pour ses biberons ?
 
 @ r61-nour-z2-vit1
 = Supplémentations du nourrisson : vrai ou faux ? ⇒ Vrai/Faux
@@ -15455,6 +15537,7 @@ x La vitamine C se donne chaque jour en gouttes ⇄ Seules les vitamines K et D 
 ~ Ado réveillé par une douleur d’une bourse : que craindre d’abord ?
 ~ Quel diagnostic impose d’opérer un testicule douloureux sans attendre l’image ?
 - Varicocèle / Cancer du testicule
+~ Vomissements et douleur testiculaire brutale à 13 ans, réflexe crémastérien absent : quelle urgence ?
 
 @ r61-scrot-b3-bal1
 = Balanoposthite candidosique : traitement ? ⇒ Antifongique local
@@ -15696,6 +15779,7 @@ x La vitamine C se donne chaque jour en gouttes ⇄ Seules les vitamines K et D 
 ~ Ado réveillé par une douleur d’un testicule : que penser d’abord ?
 ~ Bourse très douloureuse d’un coup chez un garçon : quelle urgence ?
 - Tumeur du testicule / Varicocèle essentielle
+~ Garçon de 14 ans, testicule ascensionné très douloureux depuis deux heures : diagnostic ?
 
 @ r61-scrot-urgences
 = Urgences chirurgicales génitales chez l’homme ? ⇒ Torsion du cordon spermatique ; Gangrène de Fournier ; Paraphimosis
@@ -15719,6 +15803,7 @@ x La vitamine C se donne chaque jour en gouttes ⇄ Seules les vitamines K et D 
 ~ Bourse douloureuse : quel test penche vers l’infection plutôt que la torsion ?
 ~ Signe de Prehn positif : que constate-t-on ?
 - Douleur maximale en moins d’une heure / Testicule horizontal
+~ Homme de 32 ans, bourse chaude et fébrile : qu’observe-t-on en la soulevant ?
 
 @ r61-scrot-w-oe-tt
 = Orchi-épididymite du sujet âgé : germes habituels ? ⇒ Entérobactéries
@@ -15839,6 +15924,7 @@ x Elle s’opère avant 3 mois ⇄ Elle s’opère seulement si elle persiste ap
 ~ Fracture du testicule : quel traitement ?
 ~ Rupture de l’albuginée après un coup : que faire ?
 - Antibiotiques seuls / Embolisation / AINS et glace
+~ Coup de pied dans les bourses, échographie : enveloppe testiculaire interrompue. Quelle suite ?
 
 @ r61-v70-050-09
 = Oreillons après la puberté : quand l’orchite suit-elle la parotidite ? ⇒ 4 à 8 jours après
@@ -16141,6 +16227,7 @@ x La palpation abdominale suffit à 5 SA ⇄ L’utérus devient palpable au-des
 ~ Demander un test génétique, les règles : vrai ou faux ?
 ~ Test ADN d’une maladie héréditaire : vrai ou faux ?
 + Le patient peut refuser de connaître le résultat ⇄ Le médecin informe lui-même les frères et sœurs
+~ Consentement, famille et rendu des résultats d’un test ADN : vrai ou faux ?
 
 @ edn-021-01-v58
 = Espérance de vie et espérance de santé : vrai ou faux ? ⇒ Calculée à partir des taux de mortalité par âge
@@ -16190,6 +16277,7 @@ x La palpation abdominale suffit à 5 SA ⇄ L’utérus devient palpable au-des
 ~ Virus grippal chez la femme enceinte : vrai ou faux ?
 + La grippe expose à une forme grave maternelle ⇄ La grippe donne des malformations dans la moitié des cas
 ~ Oseltamivir et vaccin inactivé pendant la grossesse : vrai ou faux ?
+~ Fièvre et toux en décembre à 30 SA : vrai ou faux ?
 
 @ r61-ethi-j3-deo1
 = Devoirs du médecin et code qui les fixe : vrai ou faux ? ⇒ Vrai/Faux
@@ -16216,6 +16304,7 @@ x La palpation abdominale suffit à 5 SA ⇄ L’utérus devient palpable au-des
 ~ Douleur du testicule avec fièvre : vrai ou faux ?
 + La douleur diminue au soulèvement du testicule ⇄ Le testicule est ascensionné et horizontal
 + Un ECBU est demandé ⇄ Un spermogramme est demandé
+~ Homme de 25 ans, brûlures urinaires et grosse bourse douloureuse : vrai ou faux ?
 
 @ r61-prem-i3-silv1
 = Score de Silverman du nouveau-né : vrai ou faux ? ⇒ Vrai/Faux
@@ -16303,6 +16392,7 @@ x Une infection apparue 6 heures après l’entrée est nosocomiale ⇄ Une infe
 ~ Combien de poudre de lait pour préparer un biberon ?
 ~ Biberon en poudre : quelle proportion d’eau et de poudre ?
 - Une mesure rase pour 90 mL d’eau / Trois mesures rases pour 30 mL d’eau / Une mesure rase pour 10 mL d’eau
+~ Jeune père qui prépare 120 mL de lait artificiel : quelle règle de dosage lui apprendre ?
 
 @ r61-nour-vitd
 = Supplémentation en vitamine D d’un enfant sain sans facteur de risque ? ⇒ 400 à 800 UI/j jusqu’à 18 ans
@@ -16367,6 +16457,7 @@ x Une infection apparue 6 heures après l’entrée est nosocomiale ⇄ Une infe
 = Contre-indications des estroprogestatifs ? ⇒ Antécédent de thrombose veineuse ; Migraine avec aura ; Tabagisme après 35 ans ; Cancer du sein
 ~ À qui ne pas prescrire une pilule combinée ?
 ~ Pilule avec œstrogène : quels antécédents l’interdisent ?
+~ Demande de contraception combinée : quels antécédents ou habitudes conduisent à refuser ?
 
 @ lot-030-01
 = Signes d’infection bactérienne néonatale précoce ? ⇒ Hypothermie ; Teint gris ; Refus de boire ; Temps de recoloration supérieur à 3 secondes
@@ -16517,6 +16608,7 @@ x Une infection apparue 6 heures après l’entrée est nosocomiale ⇄ Une infe
 = Associe chaque échographie à son objectif principal. ⇒ 11-13 SA datation ; 22 SA morphologie ; 32 SA croissance
 ~ Suivi de grossesse : à quoi sert chaque échographie ?
 ~ Relie chaque terme d’échographie à son but.
+~ Trois rendez-vous d’imagerie pendant la grossesse : que cherche-t-on à chacun ?
 
 @ edn-019-10-v57
 = Associez chaque terme à sa définition. ⇒ Tiers payant → pas d’avance de frais
@@ -16615,6 +16707,7 @@ x Une carte de donneur est requise ⇄ Le registre national recueille les refus
 ~ Prescrire pendant la grossesse : vrai ou faux ?
 + Valproate contre-indiqué ⇄ Lévothyroxine contre-indiquée
 + IEC contre-indiqués aux 2e et 3e trimestres ⇄ Labétalol contre-indiqué aux 2e et 3e trimestres
+~ Vitamine B9, anti-inflammatoires et site du CRAT : vrai ou faux ?
 
 @ r61-gn-o3-med1
 = Médicaments pendant la grossesse : principes, vrai ou faux ? ⇒ Vrai/Faux
@@ -16847,6 +16940,7 @@ x Le trouble de l’ovulation est une cause structurelle ⇄ Le trouble de l’o
 ~ Rayons X et fœtus : vrai ou faux ?
 x Une échographie est irradiante ⇄ Une échographie est sans rayonnement
 x Un cliché thoracique dépasse le seuil malformatif ⇄ Un cliché thoracique reste très en dessous du seuil malformatif
+~ Scanner abdominal chez une femme enceinte de 6 semaines sans le savoir : vrai ou faux ?
 
 @ r61-rais-j3-exc1
 = Prescrire un examen complémentaire : vrai ou faux ? ⇒ Vrai/Faux
@@ -16861,6 +16955,7 @@ x Un cliché thoracique dépasse le seuil malformatif ⇄ Un cliché thoracique 
 ~ Perte d’une grossesse débutante : vrai ou faux ?
 + Le misoprostol est une option ⇄ L’oxytocine IV est une option à 7 SA
 + Une anomalie chromosomique est la cause principale ⇄ Un effort physique est la cause principale
+~ Saignements à 9 SA, affirmer l’arrêt de la grossesse et la suite : vrai ou faux ?
 
 @ r61-qs-e3-dpi1
 = Déclarations publiques d’intérêts des experts : règles, vrai ou faux ? ⇒ Vrai/Faux
@@ -17141,6 +17236,7 @@ x Le dépistage débute au 8e mois ⇄ Le dépistage débute au 4e mois
 ~ Morbillivirus et fœtus : vrai ou faux ?
 x Le vaccin se fait pendant la grossesse ⇄ Des immunoglobulines se discutent après contact
 x Une fausse couche est exclue ⇄ Une fausse couche est possible
+~ Enceinte et en contact avec un enfant rougeoleux : vrai ou faux ?
 
 @ r61-dage-g3-pec1
 = Imagerie d’une douleur abdominale pendant la grossesse : vrai ou faux ? ⇒ Vrai/Faux
@@ -17211,6 +17307,7 @@ x La codéine est sûre ⇄ La codéine est à éviter
 ~ Toxoplasme, prévention pendant la grossesse : vrai ou faux ?
 + La viande est bien cuite ⇄ Le poisson est interdit
 + Un gant protège au jardin ⇄ Un masque protège au jardin
+~ Pas d’IgG ni d’IgM antitoxoplasme en début de grossesse, le suivi : vrai ou faux ?
 
 @ r61-rfoet-n3-rou1
 = Rougeole et grossesse : prévention, vrai ou faux ? ⇒ Vrai/Faux
@@ -17491,6 +17588,7 @@ x Le vaccin est une prévention tertiaire ⇄ Le vaccin est une prévention prim
 ~ Régression à plusieurs variables : vrai ou faux ?
 x L’ajustement corrige un biais de sélection ⇄ L’ajustement corrige une confusion mesurée
 x L’ajustement se décide après les résultats ⇄ Les variables sont choisies avant l’analyse
+~ Association qui disparaît après prise en compte de l’âge : vrai ou faux ?
 
 @ r61-rech-a-ome2
 = Données massives en recherche : vrai ou faux ? ⇒ Évaluer
@@ -17932,6 +18030,7 @@ x Le tabac après 35 ans est compatible ⇄ Le tabac après 35 ans est contre-in
 ~ Contraception et artères : vrai ou faux ?
 x Le patch combiné est plus sûr ⇄ Le patch combiné a le même risque
 x Une TVP passée est compatible ⇄ Une TVP passée contre-indique l’estrogène
+~ Pilules œstroprogestatives et risque artériel, les alternatives : vrai ou faux ?
 
 @ r61-ssan-c-dem1
 = Numerus apertus et féminisation des médecins : vrai ou faux ? ⇒ Vrai/Faux
@@ -18135,6 +18234,7 @@ x La mère et l’enfant sont séparés ⇄ La mère et l’enfant restent ensem
 ~ AMP en chiffres : vrai ou faux ?
 x Le succès par FIV est de 80 % ⇄ Le succès par FIV est d’environ 20 à 25 %
 x L’âge de la femme est neutre ⇄ L’âge de la femme est déterminant
+~ FIV et couples infertiles, les ordres de grandeur : vrai ou faux ?
 
 @ r61-pub-k3-gen1
 = Facteurs influençant l’âge de la puberté : vrai ou faux ? ⇒ Vrai/Faux
@@ -18657,6 +18757,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ À quelle dent correspond le numéro 36 ?
 ~ Dent 36 : laquelle ?
 - 2e prémolaire inférieure droite / Incisive centrale supérieure / 3e molaire inférieure gauche
+~ Compte rendu dentaire : carie sur la 36. Quelle dent est touchée ?
 
 @ r61-pub-e3-garc1
 = Garçon : puberté précoce si début avant quel âge ? ⇒ 9 ans
@@ -18837,6 +18938,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Suivi toxoplasmose : quand fait-on la dernière sérologie ?
 ~ Jusqu’à quand contrôler une mère séronégative pour la toxoplasmose ?
 - Au 3e mois de grossesse / À l’entrée en salle de naissance / Six mois après l’accouchement
+~ Accouchée séronégative pour la toxoplasmose : quand prélever une dernière fois ?
 
 @ r61-rfoet-rougeole-prev
 = Femme enceinte non immunisée contage de rougeole il y a 3 jours : conduite ? ⇒ Immunoglobulines IV sous 6 jours
@@ -18855,6 +18957,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Qu’est-ce que l’éthique médicale ?
 ~ Éthique : en quoi se distingue-t-elle du droit ?
 - Ensemble des sanctions ordinales / Protocole de recherche écrit / Tradition religieuse du soignant
+~ Ni loi ni code : comment définir la démarche éthique du soignant ?
 
 @ r61-valp-a-deo1
 = Liens d’intérêts des médecins : base publique de déclaration ? ⇒ Transparence-Santé
@@ -19097,6 +19200,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Conditions légales de l’IVG en France ? ⇒ Possible jusqu’à 16 SA ; Entretien psychosocial obligatoire pour une mineure ; Prise en charge à 100 % ; Mineure accompagnée d’un majeur de son choix
 ~ Que prévoit la loi française sur l’IVG ?
 ~ IVG : quelles règles s’appliquent aujourd’hui ?
+~ Mineure de 16 ans demandant une interruption de grossesse : que lui garantit la loi ?
 
 @ r61-rech-nsn
 = Paramètres du calcul du nombre de sujets nécessaire ? ⇒ Risque alpha ; Puissance souhaitée ; Différence attendue
@@ -19107,6 +19211,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Bilan d’une menace d’accouchement prématuré ? ⇒ Échographie du col ; ECBU ; Prélèvement vaginal ; Rythme cardiaque fœtal
 ~ Contractions avant terme : quels examens demander ?
 ~ Menace d’accouchement prématuré : que comporte le bilan initial ?
+~ Femme à 29 SA, utérus qui se contracte toutes les cinq minutes : quelles explorations ?
 
 @ lot-003-03
 = Quelles caractéristiques ont les recommandations de bonne pratique ? ⇒ Élaborées selon une méthode explicite ; Gradées selon le niveau de preuve ; À adapter au patient ; À actualiser régulièrement
@@ -19122,6 +19227,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Quels aliments éviter pendant la grossesse pour prévenir la listériose ? ⇒ Fromages au lait cru ; Rillettes et pâtés ; Saumon fumé ; Coquillages crus
 ~ Femme enceinte et listériose : que ne doit-elle pas manger ?
 ~ Prévenir la listériose pendant la grossesse : quels aliments écarter ?
+~ Menu d’un repas de fête pour une invitée enceinte : que retirer de la table ?
 
 @ edn-037-02-v58
 = Causes de grossesses non désirées ? ⇒ Oubli de pilule ; Accident de préservatif ; Méconnaissance de la contraception d’urgence ; Violences sexuelles
@@ -19162,6 +19268,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Pyrosis de la femme enceinte : mesures ? ⇒ Repas fractionnés ; Surélévation de la tête du lit ; Alginates
 ~ Brûlures d’estomac pendant la grossesse : que proposer ?
 ~ RGO de la femme enceinte : quels moyens ?
+~ Enceinte de 7 mois, remontées acides le soir : quels conseils et traitements ?
 
 @ lot-041-04
 = Symptômes évocateurs d’endométriose ? ⇒ Dysménorrhée intense ; Dyspareunie profonde ; Dyschésie cataméniale ; Infertilité
@@ -19492,6 +19599,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Fausse couche précoce : principes de prise en charge ? ⇒ Options choisies avec la patiente ; Soutien psychologique ; Bilan si fausses couches répétées
 ~ Fausse couche du premier trimestre : quelles règles de traitement ?
 ~ Grossesse arrêtée : comment la prendre en charge ?
+~ Œuf clair à 8 SA : comment accompagner la patiente ?
 
 @ r61-qs-pavm-prev
 = Mesures de prévention des pneumopathies sous ventilation ? ⇒ Tête surélevée à 30-45° ; Ventilation non invasive si possible ; Sédation minimale
@@ -19657,11 +19765,13 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Principes de l’approche centrée sur le patient ? ⇒ Explorer l’expérience de la maladie ; Comprendre la personne dans son contexte ; Trouver un terrain d’entente ; Décision partagée
 ~ Soins centrés sur le patient : sur quoi reposent-ils ?
 ~ Approche centrée sur le patient : quelles règles ?
+~ Médecin formé au modèle de Stewart : comment mène-t-il sa consultation ?
 
 @ lot-001-12
 = Principes de l’entretien motivationnel ? ⇒ Explorer l’ambivalence ; Questions ouvertes ; Reflets ; Respecter l’autonomie
 ~ Entretien motivationnel : comment le mener ?
 ~ Aider au changement sans convaincre : quels principes ?
+~ Fumeur qui hésite à arrêter : quelle posture et quelles techniques adopter ?
 
 @ r61-scrot-crypto-risques
 = Complications d’une cryptorchidie ? ⇒ Hypofertilité ; Cancer du testicule ; Torsion ; Hernie inguinale
@@ -20082,6 +20192,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Méthode de l’allaitement maternel et de l’aménorrhée : conditions ? ⇒ Allaitement exclusif ; Aménorrhée persistante ; Moins de 6 mois post-partum
 ~ Allaiter comme contraception : à quelles conditions ?
 ~ MAMA : quels critères d’efficacité ?
+~ Jeune mère qui compte sur l’allaitement pour ne pas être enceinte : que vérifier ?
 
 @ r61-suiv-i-sco1
 = Scoliose congénitale : malformations à rechercher ? ⇒ Cardiaques ; Rénales ; Médullaires
@@ -20347,6 +20458,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Offre médico-sociale : exemples ? ⇒ EHPAD ; Services de soins infirmiers à domicile ; Établissements pour handicapés
 ~ Médico-social : quelles structures citer ?
 ~ Quels services relèvent du secteur médico-social ?
+~ Sanitaire, social ou médico-social : que ranger dans cette dernière catégorie ?
 
 @ r61-ssan-offre
 = Trois composantes de l’offre de soins en France ? ⇒ Soins ambulatoires de ville ; Établissements de santé ; Secteur médico-social
@@ -20657,6 +20769,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Information du patient : vrai ou faux ? ⇒ Preuve à la charge du médecin, par tout moyen ; respecter le refus de savoir
 ~ Que doit-on dire au patient ? Vrai ou faux ?
 ~ Droit à l’information médicale : vrai ou faux ?
+~ Risques, preuve et volonté de ne pas savoir : vrai ou faux ?
 
 @ lot-020-05
 = Hypothèses d’une étude : vrai ou faux ? ⇒ H0 : pas de différence ; posée a priori ; critère principal unique
@@ -20687,6 +20800,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Toxoplasmose et grossesse : vrai ou faux ? ⇒ Transmission croît avec le terme, gravité décroît
 ~ Toxoplasme et fœtus : vrai ou faux ?
 ~ Séroconversion toxoplasmique pendant la grossesse : vrai ou faux ?
+~ Terme de la contamination et gravité pour le fœtus, la toxoplasmose : vrai ou faux ?
 
 @ edn-001-01-v58
 = Vrai ou faux sur la relation médecin-malade ? ⇒ Relation asymétrique fondée sur la confiance
@@ -20762,6 +20876,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Prévention des infections du site opératoire : vrai ou faux ? ⇒ Douche, pas de rasage, antibioprophylaxie courte, check-list
 ~ Éviter l’infection après une opération : vrai ou faux ?
 ~ Préparer la peau et antibioprophylaxie : vrai ou faux ?
+~ Rasage, badigeon et antibiotique avant le bloc : vrai ou faux ?
 
 @ lot-002-09
 = Vrai ou faux sur les acteurs de santé et leurs interactions ? ⇒ Le patient est un acteur de sa santé
@@ -20937,6 +21052,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Paramètres du travail normal : vrai ou faux ? ⇒ Phase active à partir de 5-6 cm
 ~ Durée et phases d’un accouchement normal : vrai ou faux ?
 ~ Travail obstétrical, les repères : vrai ou faux ?
+~ Dilatation, stagnation et poussées pendant un accouchement : vrai ou faux ?
 
 @ lot-031-11
 = Dégagement de la tête et périnée : vrai ou faux ? ⇒ La tête se défléchit sous la symphyse
@@ -21307,6 +21423,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Acteur du système de santé et rôle : appariez. ⇒ Appariement
 ~ Système de santé : qui fait quoi ?
 ~ ARS, HAS, ANSM, Assurance maladie : quel rôle pour chacune ?
+~ Quatre institutions sanitaires françaises : à qui revient quelle mission ?
 
 @ lot-043-07
 = Associe chaque situation de myome au traitement adapté. ⇒ Asymptomatique : abstention ; sous-muqueux type 0-1 : résection hystéroscopique ; désir de grossesse : myomectomie
@@ -21327,6 +21444,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Associe chaque structure à son rôle. ⇒ ARS, ANSM, CPias, EOH, HAS
 ~ Qualité et sécurité : quel rôle pour chaque structure ?
 ~ ANSM, ARS, CPias, EOH, HAS : que fait chacune ?
+~ Événement indésirable à l’hôpital : que fait chacun de ces organismes ?
 
 @ r61-cg-c-fc1
 = Fausse couche précoce et prise en charge : appariez. ⇒ Appariement
@@ -22047,6 +22165,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Contraception possible ou à éviter dans les 6 semaines du post-partum ? ⇒ Œstroprogestatif : à éviter
 ~ Juste après l’accouchement : quelles contraceptions sont possibles ?
 ~ Post-partum de moins de 6 semaines : contraception permise ou à éviter ?
+~ Visite de sortie de maternité : quelles méthodes contraceptives autoriser ou différer ?
 
 @ lot-019-13
 = Prestation en nature ou en espèces ? ⇒ Indemnités journalières : en espèces
@@ -22177,6 +22296,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Maladie génétique suspectée : ordonnez la démarche. ⇒ Ordre
 ~ Suspicion de maladie génétique : quelles étapes jusqu’au résultat ?
 ~ Ordonne la démarche avant un séquençage.
+~ Enfant au retard inexpliqué chez le généticien : quel cheminement jusqu’au compte rendu ?
 
 @ r61-geno-diagnostic
 = Ordonnez la démarche diagnostique d’une maladie génétique. ⇒ Consultation de génétique et arbre généalogique
@@ -22749,6 +22869,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Embryon de 10 mm sans activité cardiaque à l’échographie : conclusion ?
 ~ Quel diagnostic poser si un embryon de 9 mm n’a pas de battement ?
 - Grossesse évolutive / Menace de fausse couche / Erreur de datation
+~ Datation prévue à 9 SA, écho immobile malgré un embryon de {8-12} mm : que retenir ?
 
 @ r61-iug-o-fdr2
 = Pyélonéphrite gravidique : côté le plus souvent atteint ? ⇒ Droit
@@ -22905,6 +23026,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Loi de 2021 : quand un enfant né de don peut-il connaître le donneur ?
 ~ Né d’un don de gamètes : à quel âge demander l’identité du donneur ?
 - À 25 ans, sur décision du juge / À 12 ans, avec un psychologue / À la mort du donneur
+~ Adolescente née d’un don de sperme en 2023 : quand obtiendra-t-elle le nom du donneur ?
 
 @ r61-amen-e-iop2
 = Insuffisance ovarienne prématurée : durée du traitement hormonal substitutif ? ⇒ Jusqu’à l’âge de la ménopause
@@ -23049,6 +23171,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Fromage suisse de Reason : pourquoi l’accident survient-il ?
 ~ Selon Reason, que faut-il pour qu’une erreur atteigne le patient ?
 - Absence de déclaration / Manque de sanction / Fatigue du patient
+~ Erreur de site opératoire malgré trois contrôles : comment Reason l’explique-t-il ?
 
 @ r61-myo-m-trt2
 = Ulipristal acétate 5 mg : risque ayant restreint son usage ? ⇒ Hépatique
@@ -23793,6 +23916,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Après séroconversion toxoplasmique, quand ponctionner le liquide ?
 ~ Toxoplasmose maternelle récente : combien attendre avant l’amniocentèse ?
 - 2 semaines / 10 jours / 5 mois
+~ IgG toxoplasmiques apparues ce mois-ci : quel intervalle respecter avant la ponction amniotique ?
 
 @ r61-tpel-ov1-ss
 = Myome pédiculé, exposé à la torsion, rarement responsable de ménorragies : type ? ⇒ Fibrome sous-séreux
@@ -24183,6 +24307,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quel gène étudier avant une forte dose d’irinotécan ?
 ~ Maladie de Gilbert connue, irinotécan prévu : quel gène rend le traitement toxique ?
 - CYP2D6 / MTHFR / G6PD
+~ Chimiothérapie par FOLFIRI prévue : quel génotype renseigne sur la tolérance de l’irinotécan ?
 
 @ r61-ivg-b3-del1
 = IVG : délai après l’entretien psychosocial ? ⇒ Aucun délai imposé

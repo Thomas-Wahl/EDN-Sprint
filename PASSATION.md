@@ -124,11 +124,11 @@ Repères du simulateur, 100 questions par jour pendant 10 jours, moyenne de troi
 
 | Réussite du joueur | Affichage identique | Même énoncé | Même question, toutes formes |
 | --- | --- | --- | --- |
-| 10 % | 0,0 % (0,8) | 3,9 % (12,1) | 40,8 % (38,9) |
-| 30 % | 0,0 % (0,4) | 3,6 % (10,9) | 48,2 % (45,5) |
-| 50 % | 0,0 % (0,4) | 2,6 % (7,7) | 43,2 % (41,8) |
-| 70 % | 0,0 % (0,4) | 1,3 % (4,9) | 35,9 % (36,1) |
-| 90 % | 0,0 % (0,2) | 1,1 % (2,9) | 28,7 % (30,2) |
+| 10 % | 0,0 % (0,8) | 2,5 % (12,1) | 41,4 % (38,9) |
+| 30 % | 0,0 % (0,4) | 2,4 % (10,9) | 44,2 % (45,5) |
+| 50 % | 0,0 % (0,4) | 2,2 % (7,7) | 41,7 % (41,8) |
+| 70 % | 0,0 % (0,4) | 2,0 % (4,9) | 36,9 % (36,1) |
+| 90 % | 0,0 % (0,2) | 0,8 % (2,9) | 30,1 % (30,2) |
 
 Un écart d’un point sur « même énoncé » reste dans le bruit : à 10 % de réussite, un tirage isolé va de 3 à 7 %. Pour comparer deux versions, prendre au moins six graines. Les répétitions à l'identique viennent des questions sans déclinaison et des réponses à écrire, qui n'ont que leur énoncé à faire varier : ces dernières gagnent à avoir quatre reformulations. Les vrai/faux sont ceux dont l'énoncé revient le plus souvent, avec d'autres affirmations. Presque tous ont maintenant au moins trois énoncés. Toutes les questions sont déclinées. `tools/decliner.py liste saisie 0 100 3` montre les cartes les plus tirées qui ont au plus trois reformulations.
 

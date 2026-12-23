@@ -140,6 +140,7 @@ x Un antécédent psychiatrique dispense de chercher une cause organique ⇄ Une
 ~ Mineur à hospitaliser en psychiatrie : que dit la loi ?
 ~ Psychiatrie et mineur : tri du vrai et du faux.
 + L’adolescent est informé et écouté ⇄ L’adolescent signe seul son admission
+~ Adolescent délirant de 15 ans, qui signe l’admission ? Vrai ou faux ?
 
 @ r61-agit-n-def2
 = Agitation : grandes familles de causes ? ⇒ Organiques ; Toxiques ; Psychiatriques
@@ -484,6 +485,7 @@ x Le délire est bien organisé ⇄ Le délire est mal organisé
 ~ Quel syndrome associe agitation et désorientation ?
 ~ Homme de 70 ans, crie, ne reconnaît pas l’hôpital, tremble : quel cadre ?
 - Dépression mélancolique / Schizophrénie / Phobie
+~ Femme de 80 ans agitée, propos incohérents, fluctuations sur la journée : quel syndrome ?
 
 @ r61-v70-351-14
 = Fait réel auquel le délirant donne un sens faux : quel mécanisme ? ⇒ Interprétation
@@ -502,6 +504,7 @@ x Le délire est bien organisé ⇄ Le délire est mal organisé
 ~ Quel cadre assure la sécurité d’un entretien avec un malade agité ?
 ~ Homme qui frappe le mur, tension croissante : comment organiser l’entretien ?
 - Salle d’attente pleine / Cave / Ascenseur
+~ Homme menaçant aux urgences : quel lieu choisir pour lui parler ?
 
 @ r61-v70-351-17
 = Agitation non organique et refus de tout : quel neuroleptique IM ? ⇒ Loxapine
@@ -584,6 +587,7 @@ x Le délire est bien organisé ⇄ Le délire est mal organisé
 = Diagnostic différentiel psychiatrique ou non psychiatrique ? ⇒ Hypoglycémie : non psychiatrique
 ~ Ça ressemble à une panique : cause psychiatrique ou non ?
 ~ Trie les diagnostics proches de l’attaque de panique.
+~ Angoisse aiguë, diagnostics à discuter : lesquels relèvent d’une maladie organique ?
 
 @ r61-panq-distance
 = Traitement de fond d’un trouble panique ? ⇒ Thérapie cognitivo-comportementale ; Inhibiteur sélectif de la recapture de la sérotonine ; Poursuite 6 à 12 mois après rémission ; Arrêt des excitants
@@ -1228,6 +1232,7 @@ x Seuls les dépressifs se suicident ⇄ On peut se suicider sans dépression
 ~ Antidépresseur chez un patient à risque : quelle précaution de délivrance ?
 ~ Comment prescrire à domicile sans fournir un moyen de surdosage ?
 - Par boîtes de 90 / En une fois pour l’année / Sans prévenir la famille
+~ Retour à domicile après une crise suicidaire : quelle consigne donner au pharmacien ?
 
 @ r61-v70-353-01
 = Tentatives de suicide pour un décès : quel ordre de grandeur ? ⇒ Environ 20
@@ -1365,6 +1370,7 @@ x Seuls les dépressifs se suicident ⇄ On peut se suicider sans dépression
 ~ Patient suicidaire en attente de psychiatre : comment l’installer ?
 ~ Quelle surveillance en attendant l’avis psychiatrique ?
 - En salle d’attente / Par téléphone
+~ Tentative de suicide, box des urgences, avis psychiatrique dans deux heures : quelles précautions ?
 
 @ r61-v70-353-24
 = Quel numéro national de prévention du suicide ? ⇒ 3114
@@ -2102,6 +2108,7 @@ x Elle lève une strangulation ⇄ Elle ne lève pas une strangulation
 ~ Aérobilie et grêle dilaté : quel est le siège du calcul ?
 ~ Quel segment étroit retient un gros calcul biliaire migré ?
 - Œsophage / Cæcum / Rectum
+~ Femme âgée occluse, air dans les voies biliaires : où le chirurgien trouvera-t-il l’obstacle ?
 
 @ r61-v70-354-12
 = Occlusion colique du sujet âgé constipé : quel volvulus ? ⇒ Sigmoïde
@@ -2514,6 +2521,7 @@ x Un ulcère est impossible avant 10 ans ⇄ Un ulcère est possible avant 10 an
 = Hémorragie digestive : signes de gravité ? ⇒ Lactates élevés ; Troubles de conscience ; Hématémèse persistante
 ~ Sang digestif : quels signes disent que les organes souffrent ?
 ~ Hémorragie digestive : que redouter au lit et au laboratoire ?
+~ Méléna aux urgences : quels constats font appeler le réanimateur ?
 
 @ r61-hdig-c3-hp1
 = H. pylori : délai d’arrêt des IPP avant test respiratoire ? ⇒ 2 semaines
@@ -2653,12 +2661,14 @@ x Un ulcère est impossible avant 10 ans ⇄ Un ulcère est possible avant 10 an
 ~ Il vomit plusieurs fois après une soirée, puis du sang : diagnostic ?
 ~ Efforts de vomissement puis sang rouge : quelle déchirure ?
 - Rupture de varices / Syndrome de Boerhaave
+~ Femme enceinte, vomissements incoercibles puis filets de sang rouge : quelle lésion ?
 
 @ r61-hdig-q2-dia1
 = Hémorragie digestive : sonde et délai d’endoscopie, vrai ou faux ? ⇒ Vrai/Faux
 ~ Hémorragie digestive : quand faire l’endoscopie ? Vrai ou faux ?
 ~ Sonde gastrique et fibroscopie : que sais-tu ?
 + L’érythromycine vide l’estomac avant l’endoscopie ⇄ La morphine vide l’estomac avant l’endoscopie
+~ Hématémèse stabilisée, quels gestes et quand : vrai ou faux ?
 
 @ r61-hdig-r-ped1
 = Hématémèse de l’enfant : prise en charge ? ⇒ Voie veineuse ; Remplissage si besoin ; IPP ; Endoscopie si abondante ou récidivante
@@ -2980,6 +2990,7 @@ x Une hématémèse vient du côlon ⇄ Une hématémèse vient d’au-dessus du
 ~ Quelle valeur de l’index de choc signale une perte sanguine grave ?
 ~ Méléna, pouls 118, systolique 96 : quel seuil est franchi ?
 - Inférieur à 0,2 / Supérieur à 3 / Égal à 0,6
+~ Hématémèse, calcul pouls divisé par systolique : à partir de quel résultat s’alarmer ?
 
 @ r61-v70-355-24
 = Invagination compliquant un purpura rhumatoïde : quel segment ? ⇒ Iléo-iléale
@@ -3600,6 +3611,7 @@ x Le patient a très faim ⇄ Le patient n’a pas faim
 ~ Fièvre, gorge rouge et ventre douloureux à droite, appendice fin : quelle cause ?
 ~ Quelle cause virale bénigne mime une appendicite chez l’enfant ?
 - Hépatite aiguë / Pancréas divisum / Coqueluche
+~ Écolier enrhumé, douleur du flanc droit, ganglions à l’échographie : quel diagnostic ?
 
 @ r61-v70-356-03
 = Appendicite pelvienne : quel symptôme urinaire trompe ? ⇒ Pollakiurie
@@ -4021,6 +4033,7 @@ x Un enfant qui ne bouge plus va mieux ⇄ Un enfant figé dans son lit inquièt
 ~ Air libre dans le ventre : quelle cause le plus souvent ?
 ~ Pneumopéritoine : quel organe a percé ?
 - Rupture de vessie / Diverticule de Meckel
+~ Croissant clair sous la coupole droite : quelle lésion digestive en est le plus souvent responsable ?
 
 @ r61-peri-g3-trt1
 = Péritonite généralisée : prise en charge ? ⇒ Antibiothérapie IV précoce ; Chirurgie en urgence ; Réanimation hémodynamique
@@ -4831,6 +4844,7 @@ x L’IRM ne voit pas les calculs du cholédoque ⇄ La bili-IRM voit les calcul
 = Examens étiologiques de première intention d’une IRA de l’adulte ? ⇒ Gaz du sang artériel ; Radiographie thoracique ; ECG ; BNP
 ~ Adulte qui étouffe : quels examens d’abord ?
 ~ Insuffisance respiratoire aiguë : quel bilan de départ ?
+~ SpO2 à 84 %, dyspnée aiguë chez un homme de 70 ans : quel premier bilan ?
 
 @ r61-dra-c3-epig1
 = Épiglottite de l’enfant : signes ? ⇒ Position assise penchée en avant ; Hypersialorrhée ; Fièvre élevée
@@ -4851,6 +4865,7 @@ x L’IRM ne voit pas les calculs du cholédoque ⇄ La bili-IRM voit les calcul
 = Associe chaque tableau pédiatrique à sa cause ⇒ Appariement causes pédiatriques
 ~ Enfant qui respire mal : quelle cause pour quel tableau ?
 ~ Relie chaque tableau respiratoire de l’enfant à sa cause.
+~ Aux urgences pédiatriques, quatre enfants gênés pour respirer : de quoi souffre chacun ?
 
 @ r61-dra-ce-enfant
 = Accès brutal de suffocation et toux chez un enfant qui jouait avec de petits objets ? ⇒ Syndrome de pénétration
@@ -5110,6 +5125,7 @@ x On balaye la bouche au doigt à l’aveugle ⇄ On ne retire que ce qu’on vo
 ~ OAP : quel trouble du rythme le déclenche souvent ?
 ~ Cœur faible jusque-là stable, OAP soudain : quel déclencheur fréquent ?
 - Extrasystole isolée / Rythme sinusal
+~ Cardiopathe décompensé en quelques heures, pouls irrégulier à 150 : quel facteur a déclenché l’OAP ?
 
 @ r61-dra-q-ca2
 = Dyspnée brutale, douleur latérothoracique, abolition du murmure, tympanisme : cause ? ⇒ Pneumothorax
@@ -5193,6 +5209,7 @@ x On balaye la bouche au doigt à l’aveugle ⇄ On ne retire que ce qu’on vo
 x Un BNP bas confirme l’OAP ⇄ Un BNP bas écarte presque l’OAP
 ~ Détresse respiratoire, l’ordre des examens : vrai ou faux ?
 ~ D-dimères, échographie et angioscanner dans l’IRA : vrai ou faux ?
+~ Patient à 85 % de saturation, quel examen avant l’autre ? Vrai ou faux ?
 
 @ r61-dra-v-causes-adulte
 = Insuffisance respiratoire aiguë de l’adulte : vrai ou faux ? ⇒ Pneumonie, OAP, BPCO, EP : causes fréquentes
@@ -5400,6 +5417,7 @@ x L’âge typique est 10 ans ⇄ L’âge typique est de 1 à 3 ans
 ~ Plainte expiratoire à chaque souffle, tirage, fièvre : d’où vient la détresse ?
 ~ Geignement expiratoire du nourrisson : quel compartiment souffre ?
 - Pharynx / Cordes vocales / Choanes
+~ Bébé fébrile qui émet un petit bruit à l’expiration : quelle partie du poumon souffre ?
 
 @ r61-v69-359-02
 = Opacité qui efface la coupole droite, bord du cœur net : quel lobe ? ⇒ Lobe inférieur droit
@@ -5526,6 +5544,7 @@ x L’âge typique est 10 ans ⇄ L’âge typique est de 1 à 3 ans
 ~ Patient ventilé, pression haute et chute de tension : quelle complication pleurale ?
 ~ Quelle complication pleurale guette un malade ventilé ?
 - Hémothorax ancien / Chylothorax / Pleurésie tuberculeuse
+~ Asthmatique ventilé, désaturation soudaine et silence d’un côté : quelle complication ?
 
 @ r61-v70-359-20
 = Hypoxémie avec CO₂ élevé et poumons sains : quel mécanisme ? ⇒ Hypoventilation alvéolaire
@@ -5538,6 +5557,7 @@ x L’âge typique est 10 ans ⇄ L’âge typique est de 1 à 3 ans
 ~ Sur combien de points cote-t-on la lutte respiratoire du nouveau-né ?
 ~ Prématuré qui geint, battement des ailes du nez : score noté sur combien ?
 - 6 / 8 / 12
+~ Tirage, geignement, entonnoir xiphoïdien : quel score maximal peut atteindre ce nouveau-né ?
 
 @ r61-v70-359-22
 = Enfant polypnéique dont le tirage disparaît sans amélioration : que craindre ? ⇒ Épuisement
@@ -5585,6 +5605,7 @@ x L’âge typique est 10 ans ⇄ L’âge typique est de 1 à 3 ans
 ~ Que signifie un balancement thoraco-abdominal chez un dyspnéique ?
 ~ Asthmatique devenu calme et endormi, FR qui baisse : que craindre ?
 - Guérison / Hyperventilation / Syncope vagale
+~ BPCO en décompensation, ventre qui rentre à l’inspiration : que faut-il craindre ?
 
 @ r61-v70-359-30
 = Pneumonie grave en réanimation : quel test viral faire toujours en hiver ? ⇒ PCR grippe
@@ -5707,6 +5728,7 @@ x On pique au milieu du sternum ⇄ On ne pique jamais le sternum
 = Signes radiographiques d’un pneumothorax ? ⇒ Hyperclarté avasculaire périphérique ; Liseré pleural viscéral ; Poumon rétracté vers le hile
 ~ Pneumothorax : que montre la radio ?
 ~ Radio du thorax : à quoi voit-on un pneumothorax ?
+~ Longiligne brusquement essoufflé, murmure aboli à droite : quelles anomalies attendre sur le cliché ?
 
 @ edn-360-secondaire
 = Associe chaque contexte au type de pneumothorax. ⇒ Jeune fumeur sain : spontané primaire ; BPCO : secondaire ; pose de voie sous-clavière : iatrogène
@@ -5915,6 +5937,7 @@ x Le poumon se remplit de liquide ⇄ Le poumon se rétracte
 ~ Pneumothorax à la radio : que sais-tu ?
 ~ Lire la radio d’un pneumothorax : tri du vrai et du faux.
 + Le cliché se fait debout, en inspiration ⇄ Le cliché se fait couché de profil
+~ Liseré pleural, pli cutané et temps respiratoire du cliché : vrai ou faux ?
 
 @ r61-pnx-w-clin-tymp
 = Pneumothorax : résultat de la percussion du côté atteint ? ⇒ Tympanisme
@@ -6143,6 +6166,7 @@ x Le tabac n’a pas d’influence ⇄ Le tabac augmente les récidives
 ~ Quelles images verticales écartent un pneumothorax à cet endroit ?
 ~ Traumatisé, sonde posée sur le thorax, traits verticaux bien vus : lesquels ?
 - Lignes de Kerley / Lignes de Looser / Lignes de Shenton
+~ Suspicion de pneumothorax, sonde sur le thorax : quel artefact vertical manque ?
 
 @ r61-v70-360-27
 = Premier pneumothorax spontané peu symptomatique : quelle option sans geste ? ⇒ Surveillance ambulatoire
@@ -6269,6 +6293,7 @@ x Le tabac n’a pas d’influence ⇄ Le tabac augmente les récidives
 = Éléments évocateurs d’une rupture du LCA ? ⇒ Craquement ; Hémarthrose rapide ; Signe de Lachman ; Dérobements
 ~ LCA rompu : quels signes ?
 ~ Genou tordu au ski : qu’est-ce qui plaide pour le LCA ?
+~ Pivot au handball, genou aussitôt impotent : quels arguments pour une lésion du croisé antérieur ?
 
 @ r61-pa-h-ten1
 = Épaule douloureuse avec mobilité passive conservée, douleur à l’abduction contrariée : diagnostic ? ⇒ Tendinopathie de la coiffe
@@ -6639,6 +6664,8 @@ x Le patient dort bien ⇄ La douleur empêche de dormir
 = Genou bloqué en flexion après une torsion : quelle lésion ? ⇒ Anse de seau méniscale
 ~ Quelle déchirure du ménisque bloque le genou ?
 - Chondropathie / Entorse bénigne / Bursite prépatellaire
+~ Footballeur qui ne peut plus tendre le genou : quel type de déchirure méniscale ?
+~ Extension impossible depuis un pivot sur jambe fixe : quelle lésion interposée ?
 
 @ r61-v70-361-05
 = Choc antérieur du tibia, genou fléchi : quel ligament se rompt ? ⇒ Croisé postérieur
@@ -6693,6 +6720,7 @@ x Le patient dort bien ⇄ La douleur empêche de dormir
 ~ Quel tendon rompu donne un bras de Popeye ?
 ~ Claquement en portant une caisse, masse au bras à la flexion : quel tendon ?
 - Subscapulaire / Brachial / Coraco-brachial
+~ Déménageur de 60 ans, claquement puis boule au-dessus du coude : quel tendon a lâché ?
 
 @ r61-v70-361-14
 = Quel aspect musculaire à l’IRM rend la réparation de coiffe illusoire ? ⇒ Dégénérescence graisseuse
@@ -7202,6 +7230,7 @@ x On traite sans reprendre au bloc ⇄ Une reprise au bloc est en général néc
 ~ Mal à la base du pouce après une chute, radio normale : que craindre ?
 ~ Tabatière douloureuse : quelle fracture se cache ?
 - Fracture de l’ulna / Entorse du coude
+~ Skateur tombé sur la main, douleur en comprimant le pouce : quelle lésion suspecter ?
 
 @ r61-frac-h-eir1
 = Fracture du radius distal, paresthésies du médian croissantes : complication ? ⇒ Canal carpien aigu
@@ -7219,6 +7248,7 @@ x On traite sans reprendre au bloc ⇄ Une reprise au bloc est en général néc
 = Fracture de l’extrémité supérieure du fémur du sujet âgé : mesures associées ? ⇒ Prise en charge orthogériatrique ; Acide zolédronique après correction de la vitamine D ; Prévention des chutes
 ~ Hanche opérée d’un sujet âgé : que faire en plus ?
 ~ Après une fracture de hanche, quelles mesures associer ?
+~ Femme de 86 ans, col fémoral ostéosynthésé hier : que prévoir au-delà de la chirurgie ?
 
 @ r61-frac-m3-urg1
 = Fracture de hanche du sujet âgé, délai et analgésie : vrai ou faux ? ⇒ Vrai/Faux
@@ -7502,6 +7532,7 @@ x On attend une semaine pour opérer ⇄ On opère si possible dans les 48 heure
 ~ Quelle luxation du carpe comprime le nerf médian et passe inaperçue ?
 ~ Haute énergie, face « normale », profil : le grand os est en arrière : quelle luxation ?
 - Trapézo-métacarpienne / Sterno-claviculaire / Scapho-trapézienne isolée
+~ Chute de quatre mètres, poignet gonflé, paresthésies des trois premiers doigts : quelle luxation ?
 
 @ r61-v70-363-18
 = Fracture du col : que désigne Garden I ? ⇒ Coxa valga engrenée
@@ -7634,6 +7665,7 @@ x Elle se surveille sans radiographie ⇄ Elle peut se déplacer sous plâtre
 ~ Loges de l’avant-bras oubliées après une fracture du coude : que devient la main ?
 ~ Doigts en griffe des mois après un plâtre du coude : quelle séquelle ?
 - Doigt à ressaut / Maladie de Madelung
+~ Enfant plâtré du coude, douleurs négligées : quelle rétraction s’installe à la main ?
 
 @ r61-frenf-salter
 = Salter-Harris : quel type traverse épiphyse et métaphyse, donc articulaire ? ⇒ Type IV
@@ -7695,6 +7727,7 @@ x Une entorse est plus fréquente qu’une lésion osseuse avant 10 ans ⇄ L’
 ~ Coude cassé d’un enfant, main froide et sans pouls : que faire ?
 ~ Fracture du coude pédiatrique avec main blanche : que faire ?
 - Écharpe et rendez-vous / Glaçage
+~ Enfant de 6 ans, coude déformé, main pâle et sans pouls : quelle décision orthopédique ?
 
 @ r61-frenf-w-chev
 = Enfant, fracture de cheville : lésion du cartilage de croissance à classer selon ? ⇒ Salter et Harris
@@ -7902,6 +7935,7 @@ x Un plâtre serré soulage la douleur ⇄ Une douleur sous plâtre fait ouvrir 
 ~ À quel âge cette fracture articulaire du coude survient-elle ?
 ~ Coude gonflé en dehors après une cage à écureuil : quel âge attendre ?
 - 20 à 25 ans / 2 à 4 semaines / 11 à 13 ans
+~ Enfant tombé sur la main, fracture du condyle huméral externe : quelle tranche d’âge ?
 
 @ r61-v70-364-22
 = Suspicion de maltraitance : quelle anomalie du recours aux soins alerte ? ⇒ Retard de consultation
@@ -8182,6 +8216,7 @@ x La peau abîmée se plâtre sans regarder ⇄ La peau est inspectée avant
 ~ Patient plâtré depuis 10 jours, douleur thoracique : quelle urgence ?
 ~ Quelle complication mortelle suit une phlébite sous plâtre ?
 - Pneumonie virale / Reflux / Hyperventilation
+~ Fracture de cheville immobilisée, malaise et essoufflement soudains : quel diagnostic ?
 
 @ r61-v70-365-09
 = Résine plutôt que plâtre : quel avantage ? ⇒ Plus légère
@@ -8469,6 +8504,7 @@ x Une source inconnue interdit le traitement ⇄ Un traitement reste possible si
 ~ À partir de quel taux d’anticorps un soignant est-il protégé de l’hépatite B ?
 ~ Anti-HBs après vaccination : quel seuil de protection ?
 - > 0,1 UI/L / > 100 000 UI/L
+~ Étudiant en médecine vacciné, dosage d’anti-HBs : quel résultat minimal pour le stage ?
 
 @ r61-aes-w-prev1
 = Geste à proscrire pour prévenir les piqûres ? ⇒ Recapuchonner les aiguilles
@@ -8631,6 +8667,7 @@ x On attend la sérologie à 3 mois pour agir ⇄ On agit dans les 48 à 72 heur
 ~ À quelle date clore le suivi VIH après une prophylaxie complète ?
 ~ Traitement fini à J28, aucun symptôme : quand programmer le dernier test ?
 - Le lendemain / 2 semaines / 5 ans
+~ Interne piqué, trithérapie prophylactique terminée : quand sera-t-il définitivement rassuré ?
 
 @ r61-v70-366-17
 = Vaccination VHB : quand doser les anti-HBs après la dernière dose ? ⇒ 1 à 2 mois
@@ -8666,6 +8703,7 @@ x On attend la sérologie à 3 mois pour agir ⇄ On agit dans les 48 à 72 heur
 = AES : quelle sérologie faire chez la victime avant la 1re semaine ? ⇒ VIH, VHB, VHC initiales
 ~ Quel bilan de référence prescrire au soignant piqué ?
 - Syphilis et rubéole / Lyme et EBV / Hémogramme seul
+~ Aide-soignante piquée par une aiguille souillée : quelles sérologies prélever sur elle ?
 
 @ r61-v70-366-23
 = Piqûre, patient source inconnu : quand contrôler la sérologie VIH ? ⇒ À 6 semaines
@@ -9373,12 +9411,14 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Plâtre au bras, doigts blancs et sans pouls : que faire ?
 ~ Ischémie sous plâtre : quel geste immédiat ?
 - Injecter une héparine / Appeler le kinésithérapeute / Attendre le séchage du plâtre
+~ Enfant plâtré du coude revenu pour doigts froids et insensibles : que faire tout de suite ?
 
 @ r61-plat-w2-isc2
 = Ischémie aiguë de membre : délai des lésions irréversibles ? ⇒ Environ 6 heures
 ~ Jambe ischémique : au bout de combien de temps est-ce irréversible ?
 ~ Ischémie aiguë : quel délai pour sauver muscles et nerfs ?
 - Environ 24 heures / Environ 5 minutes / Environ 4 jours
+~ Embolie fémorale, pied froid et paralysé : de combien d’heures dispose le chirurgien ?
 
 @ r61-peri-w2-ast2
 = Péritonite asthénique suspectée : examen ? ⇒ Scanner abdominal
@@ -9979,6 +10019,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 = Ischémie de membre sous plâtre : ordonner la prise en charge. ⇒ Ordre
 ~ Membre plâtré qui blanchit : quelles mesures successives ?
 ~ Ischémie sous plâtre : quel geste d’abord, puis lesquels ?
+~ Enfant plâtré ce matin, doigts pâles et insensibles : que faire successivement ?
 
 @ r61-frenf-p-ini1
 = Traumatisme du membre chez l’enfant : ordonnez la prise en charge. ⇒ Antalgie adaptée
@@ -10294,6 +10335,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quel vaisseau vérifier avant de réduire une fracture supracondylienne ?
 ~ Chute à 6 ans, coude déformé, pouls radial absent : quelle artère est comprimée ?
 - Artère subclavière / Artère radiale / Artère thoracique interne
+~ Enfant tombé de vélo, fracture au-dessus du coude, main pâle : quel vaisseau explorer ?
 
 @ r61-v71-352-01
 = Crise d’angoisse avec hyperventilation : quel trouble acidobasique ? ⇒ Alcalose respiratoire

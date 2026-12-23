@@ -402,6 +402,7 @@ x Un antibiotique est donné d’emblée ⇄ Aucun antibiotique n’est nécessa
 ~ Paralysie faciale et cornée exposée : quelle complication craindre ?
 ~ Œil douloureux qui voit moins bien au cours d’une PFP : que suspecter ?
 - Uvéite postérieure / Cataracte
+~ Joue figée depuis dix jours, paupière qui ne ferme plus, vision trouble : quelle complication ?
 
 @ r61-pf-w-pec-oeil
 = Paralysie faciale avec lagophtalmie : protection oculaire ? ⇒ Larmes artificielles et occlusion nocturne
@@ -842,6 +843,7 @@ x Une primo-infection par le VIH est hors de cause ⇄ Une primo-infection par l
 ~ Quel pronostic moteur a un Ramsay Hunt non traité ?
 ~ Croûtes de l’oreille vues au dixième jour, aucun antiviral reçu : quelle chance ?
 - Environ 99 % / Environ 75 % / Plus de 95 %
+~ Vésicules de la conque et face paralysée, vu trop tard : quelle probabilité de récupérer ?
 
 @ r61-v70-101-56
 = Paralysie faciale, œil sec : quel rameau est touché ? ⇒ Grand nerf pétreux
@@ -968,6 +970,7 @@ x Une primo-infection par le VIH est hors de cause ⇄ Une primo-infection par l
 ~ Diabétique avec paralysie du III : que devient la pupille ?
 ~ III d’origine ischémique : la pupille est-elle touchée ?
 - Toujours dilatée / Déformée en poire
+~ Ptosis et diplopie chez un diabétique de 65 ans, artères normales : comment réagit la pupille ?
 
 @ r61-dipl-e-steno1
 = Diplopie monoculaire qui disparaît avec un trou sténopéique : origine ? ⇒ Réfractive
@@ -1006,6 +1009,7 @@ x Une primo-infection par le VIH est hors de cause ⇄ Une primo-infection par l
 = Signes d’une paralysie du IV droit ? ⇒ Diplopie verticale au regard vers le bas ; Gêne à la descente des escaliers ; Tête inclinée vers l’épaule gauche
 ~ Nerf trochléaire droit paralysé : que décrit le patient ?
 ~ Atteinte du IV droit : que trouve-t-on ?
+~ Traumatisé crânien, quatrième nerf droit lésé : quels éléments cliniques attendre ?
 
 @ r61-dipl-j-vi1
 = Paralysie du VI gauche : diplopie maximale dans quel regard ? ⇒ Vers la gauche
@@ -1061,11 +1065,13 @@ x Une primo-infection par le VIH est hors de cause ⇄ Une primo-infection par l
 = Associe chaque paralysie à la position compensatrice de la tête. ⇒ VI : tête tournée côté atteint ; IV : inclinée côté sain
 ~ Quelle position de tête pour quelle paralysie oculomotrice ?
 ~ Voir double et pencher la tête : relie chaque nerf à la posture.
+~ Pour fusionner les images, chaque patient tourne ou incline la tête : comment ?
 
 @ r61-dipl-u2-tet1
 = Associer chaque paralysie oculomotrice à son attitude de la tête. ⇒ Appariement
 ~ Il penche la tête pour ne pas voir double : quel nerf ?
 ~ Relie chaque nerf paralysé à la position de la tête.
+~ Torticolis d’origine oculaire : quelle posture trahit quel nerf ?
 
 @ r61-dipl-v-iii
 = Ptosis, œil en abduction, mydriase aréflexique, céphalée brutale. Évoquer ? ⇒ Anévrisme carotido-communicant
@@ -1096,6 +1102,7 @@ x Une primo-infection par le VIH est hors de cause ⇄ Une primo-infection par l
 ~ Troisième nerf crânien paralysé, douloureux, pupille large : quelle imagerie ?
 ~ Suspicion d’anévrisme comprimant le III : quel examen immédiat ?
 - Radiographie du crâne / Échographie oculaire
+~ Ptosis, œil dévié en dehors, pupille dilatée et céphalée : que demander sans délai ?
 
 @ r61-dipl-w-mono-cause
 = Cause ophtalmologique de diplopie monoculaire ? ⇒ Cataracte
@@ -1148,6 +1155,7 @@ x Une primo-infection par le VIH est hors de cause ⇄ Une primo-infection par l
 = Causes de diplopie monoculaire ? ⇒ Cataracte ; Astigmatisme ; Luxation du cristallin
 ~ Pourquoi voit-on double avec un seul œil ?
 ~ Diplopie d’un œil fermé l’autre : quelles causes dans l’œil ?
+~ Image dédoublée qui persiste quand l’autre œil est caché : quelles anomalies oculaires ?
 
 @ r61-dipl-y-mb3
 = Diplopie binoculaire : vrai ou faux ? ⇒ Vrai
@@ -1258,6 +1266,7 @@ x Le diabète protège du III ⇄ Le diabète peut léser le III en épargnant l
 ~ Quel mouvement du regard écarte le plus les images d’un déficit du droit latéral ?
 ~ Paralysie du VI droit, deux doigts vus : de quel côté regarder pour majorer ?
 - Vers le nez / En convergence
+~ Œil gauche qui n’abduque plus : de quel côté la vision double est-elle maximale ?
 
 @ r61-v70-102-14
 = III complet : pourquoi le patient voit-il rarement double ? ⇒ Le ptosis masque l’œil
@@ -1427,6 +1436,7 @@ x Le diabète protège du III ⇄ Le diabète peut léser le III en épargnant l
 ~ Grand vertige unique d’origine virale probable : résultat de l’audiogramme ?
 ~ Que devient l’audition dans une névrite vestibulaire ?
 - Abolie des deux côtés / Fluctuante / Diminuée dans les graves
+~ Vertige rotatoire de trois jours, nystagmus horizontal : qu’attendre de l’audiogramme ?
 
 @ r61-v70-103-16
 = Traitement de fond de la maladie de Ménière invalidante : quel antihistaminique ? ⇒ Bétahistine
@@ -1521,6 +1531,7 @@ x Le diabète protège du III ⇄ Le diabète peut léser le III en épargnant l
 ~ Que traduit un syndrome vestibulaire non harmonieux ?
 ~ Index déviés d’un côté, nystagmus lent du même côté absent : quelle origine ?
 - Visuelle / Proprioceptive / Métabolique
+~ Vertige où chute et nystagmus ne vont pas du côté attendu : quelle origine ?
 
 @ r61-v70-103-32
 = VPPB : quel geste quotidien déclenche typiquement la crise ? ⇒ Se tourner au lit
@@ -1662,6 +1673,7 @@ x Le diabète protège du III ⇄ Le diabète peut léser le III en épargnant l
 ~ Vertige qui dure des heures : que sais-tu du test HINTS ?
 ~ Grand vertige : périphérique ou central, tri du vrai et du faux.
 + Nystagmus changeant de sens : central ⇄ Nystagmus changeant de sens : périphérique
+~ Tout tourne depuis hier, l’examen des yeux et de la tête : vrai ou faux ?
 
 @ r61-vert-c3-trau1
 = Vertige après traumatisme crânien avec surdité et paralysie faciale : diagnostic ? ⇒ Fracture du rocher
@@ -1678,6 +1690,7 @@ x Le diabète protège du III ⇄ Le diabète peut léser le III en épargnant l
 = Nystagmus : caractères évoquant une origine centrale ? ⇒ Vertical pur ; Changeant de sens selon le regard ; Non inhibé par la fixation
 ~ Nystagmus : qu’est-ce qui accuse le cerveau ou le cervelet ?
 ~ Quels traits d’un nystagmus font craindre un AVC ?
+~ Grand malaise rotatoire aux urgences : quels caractères du nystagmus imposent une IRM ?
 
 @ r61-vert-ddx
 = Range chaque plainte : vertige vrai ou faux vertige ? ⇒ Vrai : rotation, nystagmus ; faux : flou, lipothymie, instabilité
@@ -1722,6 +1735,7 @@ x Le diabète protège du III ⇄ Le diabète peut léser le III en épargnant l
 = Éléments du test HINTS qui orientent vers un AVC devant un syndrome vestibulaire aigu ? ⇒ Head impulse test normal ; Nystagmus changeant de sens ; Skew deviation au test de l’écran
 ~ Vertige aigu : quels résultats du HINTS font craindre un AVC ?
 ~ HINTS central : quelles anomalies ?
+~ Vertige continu depuis dix heures, trois tests des yeux : quelles réponses inquiètent ?
 
 @ r61-vert-imagerie
 = Associe chaque situation à l’imagerie indiquée ⇒ Appariement situation et imagerie
@@ -1784,6 +1798,7 @@ x Le diabète protège du III ⇄ Le diabète peut léser le III en épargnant l
 ~ Vertige violent depuis {2-4} jours, il vomit, entend bien : diagnostic ?
 ~ Une oreille interne cesse brusquement d’informer sur l’équilibre, sans surdité : diagnostic ?
 ~ Vertige continu, nystagmus battant du côté sain, audition normale : cause ?
+~ Oreille interne muette d’un coup, audition intacte, marche encore possible : quel diagnostic ?
 
 @ r61-vert-nystag-mm
 = Vidéo : nystagmus horizonto-rotatoire unidirectionnel, à ressort, inhibé par la fixation ? ⇒ Nystagmus vestibulaire périphérique
@@ -1977,6 +1992,7 @@ x Le nystagmus est vertical pur et permanent ⇄ Le nystagmus est torsionnel et 
 ~ Après une névrite vestibulaire, qu’est-ce qui accélère la récupération ?
 ~ Névrite vestibulaire : que prescrire pour retrouver l’équilibre ?
 - Port d’une minerve / Repos dans le noir pendant un mois
+~ Patient qui sort après un grand vertige viral : quelle prise en charge débuter vite ?
 
 @ r61-vert-w-oto-neurinome
 = Surdité unilatérale progressive avec instabilité : examen à demander ? ⇒ IRM des angles pontocérébelleux
@@ -1995,6 +2011,7 @@ x Le nystagmus est vertical pur et permanent ⇄ Le nystagmus est torsionnel et 
 ~ Vestibule lésé : de quel côté les bras tendus dévient-ils ?
 ~ Épreuve des index dans un déficit vestibulaire : vers où ?
 - Alternativement des deux côtés / Vers le bas
+~ Névrite vestibulaire droite, bras tendus et yeux fermés : que font les index ?
 
 @ r61-vert-w-vppb-canal
 = Canal semi-circulaire le plus souvent atteint dans le VPPB ? ⇒ Postérieur
@@ -2249,6 +2266,7 @@ x Une faiblesse d’un bras est habituelle ⇄ Une faiblesse d’un bras fait cr
 = Associe chaque baisse visuelle à fond d’œil normal à sa cause ⇒ Appariement causes de baisse visuelle à FO normal
 ~ Relie chaque baisse de vision sans anomalie du fond d’œil à sa cause.
 ~ Fond d’œil normal : quel contexte pour quelle maladie ?
+~ L’œil paraît normal mais le patient voit mal : quelle étiologie selon l’histoire ?
 
 @ r61-sep-norb-evol
 = Évolution habituelle de l’acuité visuelle après une NORB ? ⇒ Récupération en quelques semaines
@@ -2615,6 +2633,7 @@ x Toute fatigue passagère est une poussée ⇄ La fatigue isolée ne suffit pas
 = Symptômes révélateurs possibles d’une SEP ? ⇒ Troubles sensitifs ; Diplopie ; Troubles urinaires
 ~ Par quels signes une SEP peut-elle débuter ?
 ~ Femme de {22-38} ans : quels troubles feraient évoquer une SEP ?
+~ Première poussée de sclérose en plaques : quelles plaintes amènent à consulter ?
 
 @ r61-sep-y-sy1
 = Signe de Lhermitte : lésion responsable ? ⇒ Cordons postérieurs cervicaux
@@ -2663,6 +2682,7 @@ x La maladie débute surtout après 70 ans ⇄ La maladie débute surtout entre 
 = Douleur de la NORB : qu’est-ce qui l’augmente ? ⇒ Bouger l’œil
 ~ NORB : quel mouvement réveille la douleur ?
 - Se pencher en avant / Se moucher / Manger
+~ Baisse visuelle d’un œil chez une femme jeune, douleur : quel facteur déclenchant rechercher ?
 
 @ r61-v70-104-04
 = NORB : délai habituel de récupération visuelle ? ⇒ 1 à 3 mois
@@ -3225,6 +3245,7 @@ x L’un des parents est en général épileptique ⇄ Les parents sont souvent 
 = Associe chaque description au type de crise ⇒ Rupture de contact de 10 s : absence
 ~ Reconnais le type de crise d’après la description.
 ~ Relie chaque scène à la crise épileptique correspondante.
+~ Témoignages de proches après une crise : quel diagnostic épileptologique pour chacun ?
 
 @ r61-epi-u-west1
 = Syndrome de West : âge de début typique (mois) ? ⇒ 6 mois
@@ -3242,6 +3263,7 @@ x L’un des parents est en général épileptique ⇄ Les parents sont souvent 
 ~ Bébé qui fait des spasmes en salves : que sais-tu du syndrome de West ?
 ~ Spasmes infantiles : tri du vrai et du faux.
 + Le développement régresse ou stagne ⇄ Le développement reste normal
+~ Nourrisson de 6 mois aux flexions répétées du tronc : vrai ou faux ?
 
 @ r61-epi-v-absence
 = Épilepsie-absences de l’enfant : associe chaque élément à sa donnée. ⇒ EEG : pointes-ondes 3 Hz ; déclencheur : hyperpnée
@@ -4813,6 +4835,7 @@ x Une benzodiazépine est donnée en première intention ⇄ Les benzodiazépine
 = Confusion du sujet âgé : mesures environnementales utiles ? ⇒ Remettre lunettes et appareils auditifs ; Horloge et calendrier visibles ; Présence des proches
 ~ Quels aménagements aident un patient âgé confus ?
 ~ Chambre d’un patient confus : que mettre en place ?
+~ Femme de 87 ans désorientée depuis son admission : comment aménager son séjour ?
 
 @ r61-conf-z2-apa1
 = Associer chaque structure d’aide Alzheimer à sa mission. ⇒ Appariement
@@ -4939,6 +4962,7 @@ x Une benzodiazépine est donnée en première intention ⇄ Les benzodiazépine
 ~ Quel domaine cognitif est le premier altéré dans un syndrome confusionnel ?
 ~ Mois récités à l’envers : que teste-t-on chez un patient confus ?
 - Mémoire ancienne / Praxies / Langage écrit
+~ Patient qui perd le fil de chaque question depuis hier : quelle fonction est défaillante ?
 
 @ r61-v70-108-03
 = Confusion : à quel moment de la journée s’aggrave-t-elle ? ⇒ Le soir et la nuit
@@ -4963,6 +4987,7 @@ x Une benzodiazépine est donnée en première intention ⇄ Les benzodiazépine
 ~ Hydroxyzine et confusion du sujet âgé : par quel effet ?
 ~ Quelle propriété commune à l’oxybutynine et aux tricycliques rend confus ?
 - Allergie / Hypercalcémie / Effet opioïde
+~ Oxybutynine pour fuites urinaires puis désorientation : quelle propriété du médicament accuser ?
 
 @ r61-v70-108-07
 = Confusion fébrile du sujet âgé : deux foyers infectieux les plus fréquents ? ⇒ Pulmonaire et urinaire
@@ -4975,6 +5000,7 @@ x Une benzodiazépine est donnée en première intention ⇄ Les benzodiazépine
 ~ Opéré âgé confus à J2 : quel facteur simple corriger ?
 ~ Quel inconfort sous-évalué déclenche une confusion postopératoire ?
 - Réhydratation / Lunettes / Lumière du jour
+~ Femme de 86 ans agitée au lendemain d’une prothèse de hanche : que réévaluer d’abord ?
 
 @ r61-v70-108-09
 = Confusion : bilan sanguin minimal en plus de la glycémie ? ⇒ Ionogramme et calcémie
@@ -5643,6 +5669,7 @@ x La plupart des nourrissons font leurs nuits à 1 mois ⇄ Les nuits complètes
 = Signes d’hypertrophie des végétations adénoïdes obstructive ? ⇒ Respiration buccale ; Otites séreuses ; Ronflement
 ~ Grosses végétations : à quoi les reconnaître ?
 ~ Végétations qui bouchent le nez : quels signes ?
+~ Enfant de 3 ans au faciès allongé : quels symptômes accusent les végétations ?
 
 @ r61-somm-amygdales
 = Signes d’hypertrophie amygdalienne obstructive chez l’enfant ? ⇒ Ronflement ; Voix de patate chaude ; Apnées du sommeil
@@ -5959,6 +5986,7 @@ x La plupart des nourrissons font leurs nuits à 1 mois ⇄ Les nuits complètes
 ~ Végétations trop grosses : comment l’enfant respire-t-il ?
 ~ Bouche ouverte jour et nuit : quel signe de grosses végétations ?
 - Toux aboyante / Respiration sifflante
+~ Enfant de 4 ans qui ronfle, nez libre de sécrétions : que fait-il jour et nuit ?
 
 @ r61-somm-w-amyg
 = Enfant ronfleur avec hypertrophie amygdalienne : signe diurne de SAOS ? ⇒ Hyperactivité, troubles de l’attention
@@ -6315,6 +6343,7 @@ x Percer les boutons accélère la guérison ⇄ Percer les boutons laisse des c
 ~ Quel parasite commensal du follicule est impliqué ?
 ~ Papulopustules des joues, blépharite, cils engainés : quel acarien ?
 - Ixodes / Cheyletiella / Pediculus
+~ Couperose avec pustules, traitement par ivermectine en crème : contre quel acarien ?
 
 @ r61-v70-111-11
 = Rosacée : quelle complication du nez chez l’homme ? ⇒ Rhinophyma
@@ -6731,6 +6760,7 @@ x Percer les boutons accélère la guérison ⇄ Percer les boutons laisse des c
 = Érythrodermie : complications générales ? ⇒ Hypoalbuminémie ; Thromboses veineuses ; Surinfections
 ~ Peau rouge sur tout le corps : que craindre pour l’organisme ?
 ~ Érythrodermie : quels risques généraux ?
+~ Psoriasis devenu érythrodermique : quelles conséquences systémiques surveiller à l’hôpital ?
 
 @ r61-erd-d3-esss1
 = Épidermolyse staphylococcique aiguë : caractéristiques ? ⇒ Muqueuses épargnées ; Bulles stériles ; Érythème douloureux des plis
@@ -6967,6 +6997,7 @@ x Percer les boutons accélère la guérison ⇄ Percer les boutons laisse des c
 = Éléments évocateurs d’un DRESS ? ⇒ Délai de 2 à 6 semaines après l’introduction ; Hyperéosinophilie ; Hépatite
 ~ DRESS : quels indices orientent ?
 ~ Éruption tardive et foie malade : qu’est-ce qui fait penser au DRESS ?
+~ Homme sous allopurinol, éruption et ganglions : quels arguments pour un DRESS ?
 
 @ r61-toxi-e-adr1
 = Anaphylaxie de l’adulte : dose maximale d’adrénaline IM par injection ? ⇒ 0,5 mg
@@ -7251,6 +7282,7 @@ x L’automédication ne compte pas ⇄ L’automédication est recherchée
 ~ Quel dosage hormonal refaire après un DRESS ?
 ~ Complication endocrinienne tardive du DRESS : laquelle ?
 - Maladie d’Addison / Pemphigus / Vitiligo
+~ Fatigue et prise de poids six mois après un DRESS : quelle atteinte auto-immune évoquer ?
 
 @ r61-v70-115-11
 = Lyell débutant : que ressent le patient au niveau de la peau ? ⇒ Douleur
@@ -7299,6 +7331,7 @@ x L’automédication ne compte pas ⇄ L’automédication est recherchée
 ~ Quel traitement ajouter quand le foie ou le cœur est touché ?
 ~ Transaminases à 20 fois la normale, visage œdématié, carbamazépine arrêtée : que prescrire ?
 - Aciclovir / Colchicine / Isotrétinoïne
+~ DRESS compliqué d’une hépatite sévère : quelle classe de médicaments débuter ?
 
 @ r61-v70-115-19
 = Prurit des paumes et des plantes après injection : que craindre ? ⇒ Anaphylaxie débutante
@@ -7838,6 +7871,7 @@ x La maladie est contagieuse ⇄ La maladie n’est pas contagieuse
 = Escarre : facteurs de risque extrinsèques ? ⇒ Cisaillement ; Macération ; Frottement
 ~ Escarre : quels facteurs viennent du support et des soins ?
 ~ Qu’est-ce qui abîme la peau de l’extérieur et crée une escarre ?
+~ Patient sur un matelas ordinaire, draps humides : quels mécanismes locaux agressent sa peau ?
 
 @ r61-imob-c3-prev1
 = Prévention des complications du décubitus : mesures ? ⇒ Inspection quotidienne de la peau ; Mobilisation passive quotidienne ; Maintien du lien social
@@ -7936,6 +7970,7 @@ x La maladie est contagieuse ⇄ La maladie n’est pas contagieuse
 ~ Qu’est-ce qui, de l’extérieur, crée une escarre ?
 ~ Escarre : quel facteur mécanique domine ?
 - Température de la chambre / Draps en coton
+~ Patient alité, talon rouge et induré : quel facteur mécanique supprimer en premier ?
 
 @ r61-imob-s-fdr2
 = Facteurs de risque d’escarre : vrai ou faux ? ⇒ Dénutrition, incontinence, sensibilité réduite
@@ -8075,6 +8110,7 @@ x Il faut masser les rougeurs ⇄ Masser une rougeur aggrave la peau
 = France : quelle part de la population a 75 ans ou plus ? ⇒ ≈ 10 %
 ~ Quelle proportion des habitants appartient au grand âge gériatrique ?
 - ≈ 25 % / ≈ 2 % / ≈ 60 %
+~ Sur dix habitants en France, combien ont dépassé 75 ans ?
 
 @ r61-v70-123-03
 = Sujet âgé : pourquoi le diazépam agit-il plus longtemps ? ⇒ Masse grasse augmentée
@@ -8737,6 +8773,7 @@ x Il faut masser les rougeurs ⇄ Masser une rougeur aggrave la peau
 ~ Éviter une fracture : quels facteurs corriger ? Vrai ou faux ?
 ~ Ostéoporose et mode de vie : que sais-tu ?
 + Une activité en charge renforce l’os ⇄ La natation est la meilleure activité pour l’os
+~ Prévenir la fracture par le mode de vie : vrai ou faux ?
 
 @ r61-osp-b3-odm1
 = Ostéodensitométrie remboursée : indications ? ⇒ Fracture du col chez un parent ; Ménopause avant 40 ans ; Corticothérapie prolongée
@@ -8748,6 +8785,7 @@ x Il faut masser les rougeurs ⇄ Masser une rougeur aggrave la peau
 ~ Fissures claires de l’ostéomalacie : où les chercher ?
 ~ Stries de Looser : sur quel os ?
 - Clavicule / Rotule
+~ Douleurs du bassin et démarche dandinante, vitamine D effondrée : où regarder sur la radiographie ?
 
 @ r61-osp-c3-sec1
 = Ostéoporose secondaire : maladies en cause ? ⇒ Maladie cœliaque ; Hyperthyroïdie ; Myélome
@@ -8834,6 +8872,7 @@ x Le calcium seul remplace le traitement de fond ⇄ Calcium et vitamine D ne so
 ~ Poignet cassé en tombant de sa hauteur après la ménopause : quel examen ensuite ?
 ~ Fracture de fragilité du poignet : que mesurer ?
 - Échographie du poignet / Électrophorèse des protéines seule
+~ Femme de 61 ans, fracture de Pouteau-Colles en glissant sur le trottoir : quel bilan osseux ?
 
 @ r61-osp-ov1-meno
 = Ostéoporose post-ménopausique : facteur de risque gynécologique ? ⇒ Ménopause précoce
@@ -8852,6 +8891,7 @@ x Le calcium seul remplace le traitement de fond ⇄ Calcium et vitamine D ne so
 ~ Radio : quelle image est propre à l’ostéomalacie ?
 ~ Fausse fracture du bassin chez un carencé : quel nom ?
 - Vertèbre en cadre / Image en cocarde
+~ Bandes claires perpendiculaires à la corticale du pubis : quel nom leur donne-t-on ?
 
 @ r61-osp-r2-sec1
 = Causes d’ostéoporose secondaire ? ⇒ Hyperparathyroïdie primaire ; Anorexie mentale ; Maladie cœliaque ; Corticothérapie prolongée
@@ -8881,6 +8921,7 @@ x Le calcium seul remplace le traitement de fond ⇄ Calcium et vitamine D ne so
 ~ Os fragile, palpitations et amaigrissement : que doser ?
 ~ Quelle hormone vérifier devant une ostéoporose et un cœur rapide ?
 - Gastrine / Érythropoïétine
+~ Femme de 58 ans, T-score à -3, tremblement et diarrhée : quel dosage hormonal ?
 
 @ r61-osp-u-om1
 = Radiographie : fissures perpendiculaires à la corticale des branches pubiennes : diagnostic ? ⇒ Ostéomalacie
@@ -9031,6 +9072,7 @@ x Le calcium seul remplace le traitement de fond ⇄ Calcium et vitamine D ne so
 = Indications d’ostéodensitométrie quel que soit l’âge ? ⇒ Fracture de fragilité ; Corticothérapie prolongée ; Hypogonadisme prolongé
 ~ À qui demander une densitométrie, même jeune ?
 ~ Quelles situations justifient une densitométrie à tout âge ?
+~ Femme de 42 ans et fragilité osseuse : dans quels cas l’ostéodensitométrie est-elle justifiée ?
 
 @ r61-ost-m-rx1
 = Tassement vertébral : associer signe et nature ⇒ Associer
@@ -9102,6 +9144,7 @@ x Le calcium seul remplace le traitement de fond ⇄ Calcium et vitamine D ne so
 ~ Bisphosphonate oral : quel dosage vérifie l’observance ?
 ~ Quel produit de dégradation du collagène dose-t-on dans l’ostéoporose ?
 - Ostéocalcine / IGF-1 / Albumine
+~ Suivi biologique sous risédronate : quel peptide du collagène mesurer le matin à jeun ?
 
 @ r61-v70-128-11
 = Ostéoporose : quelle cible de vitamine D sanguine ? ⇒ > 30 ng/mL
@@ -9132,6 +9175,7 @@ x Le calcium seul remplace le traitement de fond ⇄ Calcium et vitamine D ne so
 ~ Que montre le calcium urinaire d’une carence sévère en vitamine D ?
 ~ Carence profonde en vitamine D : quel taux de calcium urinaire ?
 - Variable selon l’heure / Inchangée / Très élevée
+~ Douleurs osseuses diffuses, 25-OH-D très basse : que trouver sur les urines de 24 heures ?
 
 @ r61-v70-128-16
 = Tassement vertébral ostéoporotique : comment est le mur postérieur ? ⇒ Respecté
@@ -9278,6 +9322,7 @@ x Le calcium seul remplace le traitement de fond ⇄ Calcium et vitamine D ne so
 = Associe chaque localisation au diagnostic différentiel à évoquer. ⇒ Hanche : cruralgie, ostéonécrose ; genou : douleur projetée de hanche, ménisque ; doigts : rhumatisme psoriasique, PR
 ~ Douleur qui vient d’ailleurs : quel piège pour quelle articulation ?
 ~ Fausse arthrose : relie le lieu au vrai coupable.
+~ Étiquette « arthrose » trop vite posée : quelle autre maladie selon le siège ?
 
 @ r61-arth-epaule
 = Associe chaque forme d’omarthrose à sa caractéristique. ⇒ Centrée : primitive, coiffe intacte ; excentrée : rupture massive de la coiffe, tête ascensionnée
@@ -9378,6 +9423,7 @@ x Le calcium seul remplace le traitement de fond ⇄ Calcium et vitamine D ne so
 ~ Aine douloureuse sous corticoïdes, radio normale : quel diagnostic ?
 ~ Os de la hanche mal irrigué après une corticothérapie : quel nom ?
 - Chondrocalcinose de hanche / Tendinite du psoas
+~ Prednisone au long cours, boiterie récente à 38 ans : quelle lésion à l’IRM de hanche ?
 
 @ r61-arth-w-ddx2
 = Liquide articulaire d’arthrose : caractéristique ? ⇒ Mécanique, < 1 000 éléments/mm³
@@ -9789,6 +9835,7 @@ x Elle se limite aux maladies ⇄ Elle inclut l’autonomie et l’entourage
 = Omission d’un traitement utile chez un sujet âgé : quel terme ? ⇒ Sous-prescription
 ~ Que cherche à repérer la liste START ?
 - Automédication / Polymédication / Substitution
+~ Fibrillation atriale à 85 ans sans anticoagulant malgré l’indication : comment nommer ce défaut ?
 
 @ r61-v70-130-04
 = Vieillissement : que mesure le phénotype de Fried ? ⇒ Fragilité
@@ -9961,6 +10008,7 @@ x Elle se limite aux maladies ⇄ Elle inclut l’autonomie et l’entourage
 ~ Chute d’une personne âgée : que sais-tu ?
 ~ La chute selon la HAS : vrai ou faux ?
 + Elle est souvent multifactorielle ⇄ Une cause unique l’explique en règle
+~ Madame R., 84 ans, s’est retrouvée par terre deux fois : vrai ou faux ?
 
 @ r61-tme-m-mar1
 = Sujet âgé : causes de troubles de la marche ? ⇒ Arthrose des membres inférieurs ; Parkinson ; Hydrocéphalie à pression normale ; Neuropathie
@@ -10579,6 +10627,8 @@ x Un MMSE bas suffit à affirmer un Alzheimer ⇄ Un MMSE bas appelle un bilan c
 = Désinhibition, gloutonnerie, apathie à 55 ans, mémoire correcte : diagnostic ? ⇒ Démence frontotemporale
 ~ Comptable de 56 ans devenu grossier et boulimique : quelle dégénérescence ?
 - Alzheimer / Trouble bipolaire / Creutzfeldt-Jakob
+~ Cadre de 58 ans, blagues déplacées, sucreries à toute heure : quelle maladie neurodégénérative ?
+~ Changement de personnalité avant 60 ans, atrophie antérieure à l’IRM : quel diagnostic ?
 
 @ r61-v70-132-06
 = Démence potentiellement curable d’origine infectieuse à dépister par le sang ? ⇒ Neurosyphilis
@@ -10710,6 +10760,7 @@ x Un MMSE bas suffit à affirmer un Alzheimer ⇄ Un MMSE bas appelle un bilan c
 ~ Combien de stades selon l’aide nécessaire ?
 ~ Ne gère plus ses comptes, se lave seule : sur combien de stades la classer ?
 - 4 / 8 / 10
+~ Trouble neurocognitif majeur léger, puis dépendance totale : combien de niveaux décrit le DSM-5 ?
 
 @ r61-v70-132-28
 = Maladie d’Alzheimer : qui annonce le diagnostic ? ⇒ Médecin spécialiste
@@ -10909,6 +10960,7 @@ x Une image normale prouve qu’elle est inventée ⇄ Une image normale n’exc
 ~ Vieux patient un peu confus mais qui parle : comment coter sa douleur ?
 ~ Quelle échelle de douleur garder si l’EVA n’est pas comprise ?
 - EVA / Questionnaire de Saint-Antoine
+~ Résidente de 88 ans, MMSE à 22, douleur du genou : quel outil d’autoévaluation choisir ?
 
 @ r61-dlr-f-ev1
 = Douleur chronique : outil d’évaluation multidimensionnelle du retentissement ? ⇒ Questionnaire concis sur les douleurs
@@ -10926,6 +10978,7 @@ x Une image normale prouve qu’elle est inventée ⇄ Une image normale n’exc
 = Douleur du cancer : causes possibles ? ⇒ Envahissement osseux ; Compression nerveuse ; Chimiothérapie neurotoxique ; Radiothérapie
 ~ Pourquoi un patient cancéreux a-t-il mal ?
 ~ Cancer : quelles sources de douleur ?
+~ Homme suivi pour un cancer du poumon, douleur nouvelle : d’où peut-elle provenir ?
 
 @ r61-dlr-o-def1
 = Douleur selon l’IASP 2020 : vrai ou faux ? ⇒ Évaluer
@@ -11204,12 +11257,14 @@ x Une image normale prouve qu’elle est inventée ⇄ Une image normale n’exc
 = Thiocolchicoside : restrictions ? ⇒ Durée limitée ; Contre-indiqué pendant l’allaitement ; Contraception chez la femme en âge de procréer
 ~ Thiocolchicoside : quelles limites ?
 ~ Prescrire un myorelaxant dérivé de la colchicine : quelles précautions ?
+~ Femme jeune, torticolis, demande de Miorel : que vérifier et que limiter ?
 
 @ r61-alg-o-myo2
 = Thiocolchicoside IM : durée maximale ? ⇒ 5 jours
 ~ Thiocolchicoside en piqûre : combien de jours au plus ?
 ~ Myorelaxant injectable : quelle durée à ne pas dépasser ?
 - 2 semaines / 6 semaines
+~ Lumbago traité par injections de thiocolchicoside : quand faut-il arrêter ?
 
 @ r61-alg-paliers
 = Associe chaque antalgique à son palier OMS. ⇒ Palier 1 : paracétamol ; 2 : tramadol ; 3 : morphine
@@ -11264,6 +11319,7 @@ x Une image normale prouve qu’elle est inventée ⇄ Une image normale n’exc
 = Questionnaire DN4 : signes recherchés à l’examen clinique ? ⇒ Hypoesthésie au tact ; Hypoesthésie à la piqûre ; Allodynie au frottement
 ~ DN4 : que teste-t-on sur la peau ?
 ~ Examen physique du DN4 : quels items ?
+~ Coton et pointe mousse en main, le médecin complète le DN4 : que cherche-t-il ?
 
 @ r61-alg-reeval
 = Éléments d’évaluation d’un traitement antalgique ? ⇒ Intensité avec la même échelle ; Effets indésirables ; Sommeil et activité
@@ -11320,6 +11376,7 @@ x Une image normale prouve qu’elle est inventée ⇄ Une image normale n’exc
 = Effets indésirables spécifiques du tramadol ? ⇒ Convulsions ; Syndrome sérotoninergique ; Hypoglycémie
 ~ Quels effets rendent le tramadol différent des autres opioïdes ?
 ~ Tramadol : quels accidents propres à la molécule ?
+~ Patient sous paroxétine à qui l’on ajoute du tramadol : quels accidents surveiller ?
 
 @ r61-alg-u-ev1
 = Évaluer un traitement antalgique : vrai ou faux ? ⇒ Auto-évaluation, réévaluation régulière
@@ -11334,6 +11391,7 @@ x Le soignant estime mieux que le patient ⇄ Le patient estime mieux sa douleur
 ~ Comment mesurer la douleur aiguë d’un patient âgé qui ne parle pas ?
 ~ Quelle échelle comportementale utiliser aux urgences chez un sujet âgé mutique ?
 - Score d’Apgar / Échelle MADRS
+~ Démence évoluée, fracture du col, visage crispé : quelle grille d’hétéroévaluation rapide ?
 
 @ r61-alg-v-droit
 = Loi qui reconnaît à toute personne le droit d’être soulagée de sa douleur ? ⇒ Loi du 4 mars 2002
@@ -11632,6 +11690,7 @@ x Le soignant estime mieux que le patient ⇄ Le patient estime mieux sa douleur
 = Décès imputables à l’anesthésie : causes principales ? ⇒ Défaut de surveillance postopératoire ; Hypoventilation par morphiniques ; Inhalation
 ~ Pourquoi meurt-on encore d’une anesthésie ?
 ~ Anesthésie : quelles causes de décès dominent ?
+~ Revue nationale des morts liées à l’anesthésie : quels mécanismes reviennent le plus ?
 
 @ r61-anst-o-rac1
 = RAAC : mesures ? ⇒ Chirurgie mini-invasive ; Prévention des NVPO ; Ablation rapide des sondes ; Alimentation précoce
@@ -12111,6 +12170,7 @@ x Les antalgiques lui sont interdits ⇄ Les antalgiques lui sont permis
 ~ Essoufflé en fin de vie : que faire ? Vrai ou faux ?
 ~ Soulager une dyspnée terminale : que sais-tu ?
 + Un ventilateur dirigé vers le visage aide ⇄ Un décubitus strict aide
+~ Suffocation d’un patient cancéreux en phase terminale : vrai ou faux ?
 
 @ r61-pall-c-sym3
 = Symptôme en phase palliative et traitement : appariez. ⇒ Appariement
@@ -12339,6 +12399,7 @@ x Ils ne servent qu’aux derniers jours ⇄ Ils peuvent commencer tôt
 ~ De quand date le droit d’accès aux soins palliatifs en France ?
 ~ Quelle année la loi crée-t-elle un droit aux soins palliatifs ?
 - 1968 / 1994 / 2009
+~ Accompagnement des mourants : à quand remonte le premier grand texte de loi ?
 
 @ r61-v70-139-03
 = Indice OMS à 4 : dans quel état est le patient ? ⇒ Alité en permanence
@@ -12554,6 +12615,7 @@ x Arrêter un traitement, c’est abandonner le malade ⇄ Les soins et la prés
 ~ Admettre ou non en réanimation : que sais-tu ?
 ~ Dire non à la réanimation : vrai ou faux ?
 + La décision peut être revue ⇄ La décision est irrévocable
+~ Pas de place en réanimation pour ce patient, sur quels motifs ? Vrai ou faux ?
 
 @ r61-larea-v-obst
 = Traitements inutiles ou disproportionnés, maintenant artificiellement la vie ? ⇒ Obstination déraisonnable
@@ -12584,6 +12646,7 @@ x Arrêter un traitement, c’est abandonner le malade ⇄ Les soins et la prés
 ~ Traitements arrêtés en réanimation : que continue-t-on ?
 ~ Après arrêt des suppléances, quels soins restent dus au patient ?
 - Bilans sanguins quotidiens / Aucun soin
+~ Famille inquiète après la décision de ne plus ventiler : que lui garantir ?
 
 @ r61-v69-143-01
 = Arrêt des traitements décidé : où en écrire les motifs ? ⇒ Dossier du patient
@@ -12667,6 +12730,7 @@ x Arrêter un traitement, c’est abandonner le malade ⇄ Les soins et la prés
 ~ Deuil qui n’en finit pas : que dit le DSM-5-TR ?
 ~ Deuil prolongé : que sais-tu ?
 + Le retentissement est important ⇄ Le fonctionnement reste intact
+~ Endeuillée depuis 18 mois, toujours tournée vers le défunt : vrai ou faux ?
 
 @ r61-deui-e3-pro1
 = Deuil compliqué : facteurs de risque liés à l’endeuillé ? ⇒ Isolement social ; Antécédent de dépression ; Relation de dépendance au défunt
@@ -12691,6 +12755,7 @@ x Les somnifères se donnent pendant un an ⇄ Un somnifère ne se donne que que
 = Associer chaque élément au deuil normal ou au deuil prolongé. ⇒ Appariement
 ~ Chagrin normal ou deuil bloqué ? Relie.
 ~ Deuil : ce signe est-il normal ou prolongé ?
+~ Après la perte d’un proche : quel élément relève de quel deuil ?
 
 @ r61-deui-v-pec
 = Deuil normal récent, tristesse et pleurs sans idée suicidaire : conduite ? ⇒ Soutien et réévaluation
@@ -12749,6 +12814,7 @@ x Les somnifères se donnent pendant un an ⇄ Un somnifère ne se donne que que
 ~ Quelle valeur a une brève perception du disparu ?
 ~ Veuve de trois semaines, a cru voir son mari dans le fauteuil : que lui dire ?
 - Épilepsie temporale / Intoxication / Mélancolie délirante
+~ Deuil récent, impression fugace d’avoir entendu son épouse : comment qualifier ce vécu ?
 
 # --- item 145 ---
 
@@ -12898,6 +12964,7 @@ x Les somnifères se donnent pendant un an ⇄ Un somnifère ne se donne que que
 ~ Migrant sans carnet : comment savoir s’il a été vacciné contre le tétanos ?
 ~ Quel dosage guide un rattrapage quand le carnet est perdu ?
 - NFS / Hémoculture / Électrophorèse
+~ Réfugié sans preuve de vaccination : que doser quelques semaines après une injection de rappel ?
 
 @ r61-v70-146-11
 = Hexavalent du nourrisson : âges des injections ? ⇒ 2, 4 et 11 mois
@@ -13105,6 +13172,7 @@ x Les somnifères se donnent pendant un an ⇄ Un somnifère ne se donne que que
 = Vaccins recommandés chez un patient splénectomisé ? ⇒ Pneumocoque ; Méningocoque B ; Haemophilus influenzae b
 ~ Plus de rate : quels vaccins faire ?
 ~ Splénectomie : contre quels germes vacciner ?
+~ Rate retirée après un accident de ski : quelles injections programmer ?
 
 @ r61-vacc-b-pra1
 = Après une vaccination : durée de surveillance ? ⇒ Environ 15 minutes
@@ -13178,6 +13246,7 @@ x Le vaccin ROR provoque l’autisme ⇄ Le vaccin ROR ne provoque pas l’autis
 ~ Il a sauté des doses de vaccin : faut-il tout refaire ?
 ~ Vaccins en retard : les doses déjà reçues sont-elles perdues ?
 - Oui, avec un double dosage / Oui, si le carnet est perdu depuis 6 mois
+~ Dernier rappel oublié il y a huit ans : reprend-on la vaccination à zéro ?
 
 @ r61-vacc-m-rat2
 = Rattrapage : associer vaccin et limite d’âge ⇒ Associer
@@ -13225,6 +13294,7 @@ x Le vaccin ROR provoque l’autisme ⇄ Le vaccin ROR ne provoque pas l’autis
 = Vaccinations des professionnels de santé ? ⇒ Hépatite B obligatoire ; Coqueluche recommandée ; ROR si non immun
 ~ Soignant : quels vaccins vérifier à l’embauche ?
 ~ Travailler à l’hôpital : contre quoi être protégé ?
+~ Nouvelle infirmière reçue en santé au travail : quel statut vaccinal contrôler ?
 
 @ r61-vacc-q2-cal1
 = Calendrier vaccinal français : vrai ou faux ? ⇒ Vrai/Faux
@@ -13239,6 +13309,7 @@ x Le BCG figure au calendrier de chaque nourrisson ⇄ Le BCG se réserve aux en
 ~ Vaccins en retard : que faire ? Vrai ou faux ?
 ~ Rattraper un calendrier vaccinal : que sais-tu ?
 + Plusieurs vaccins le même jour sont possibles ⇄ Un mois sépare deux vaccins inertes
+~ Adulte dont le carnet de vaccination est incomplet : vrai ou faux ?
 
 @ r61-vacc-t-pro1
 = Rappels, vaccins vivants et seuil de la rougeole ? ⇒ Évaluer
@@ -13369,6 +13440,7 @@ x Un rhume impose de reporter l’injection ⇄ Un rhume n’impose pas de repor
 ~ Adulte de {28-44} ans jamais vacciné contre la rougeole : combien d’injections ?
 ~ Né après 1980 et sans ROR : quel rattrapage ?
 - 4 doses / Une dose tous les 10 ans
+~ Femme de {28-44} ans, ni rougeole ni vaccin connus : combien de doses de ROR ?
 
 @ r61-vacc-w-surv
 = Durée de surveillance recommandée après une injection vaccinale ? ⇒ 15 minutes
@@ -13656,6 +13728,7 @@ x Un vaccin inactivé peut donner la maladie ⇄ Un vaccin inactivé ne donne pa
 = Fièvre aiguë de l’adulte : signes de localisation imposant une prise en charge urgente ? ⇒ Cellulite nécrosante ; Syndrome méningé ; Purpura extensif
 ~ Fièvre : quels signes ne laissent pas le temps d’attendre ?
 ~ Quels tableaux fébriles envoyer tout de suite à l’hôpital ?
+~ Régulateur du 15, adulte à 39,5 °C : quels foyers font envoyer une équipe ?
 
 @ r61-fiev-x-ad3
 = Fièvre au retour d’Afrique subsaharienne il y a 10 jours : diagnostic à éliminer d’abord ? ⇒ Paludisme à P. falciparum
@@ -13876,6 +13949,7 @@ x Une radiographie des sinus est nécessaire au diagnostic ⇄ Le diagnostic de 
 = Arguments en faveur d’une sinusite maxillaire aiguë bactérienne ? ⇒ Douleur unilatérale ; Douleur majorée tête penchée en avant ; Rhinorrhée purulente unilatérale
 ~ Rhume qui se complique : quels signes désignent une sinusite maxillaire bactérienne ?
 ~ Sinusite maxillaire purulente : quels arguments cliniques ?
+~ Au dixième jour d’un rhume, joue douloureuse : quels éléments confirment la sinusite ?
 
 @ r61-sin-ethmo-tt
 = Prise en charge d’une ethmoïdite aiguë de l’enfant ? ⇒ Amoxicilline-acide clavulanique si forme non compliquée ; Scanner si signe orbitaire ; Hospitalisation si forme sévère
@@ -13887,6 +13961,7 @@ x Une radiographie des sinus est nécessaire au diagnostic ⇄ Le diagnostic de 
 ~ Paupière gonflée et rouge, 39,5 °C, enfant de {1-4} ans : quelle sinusite ?
 ~ Quelle infection sinusienne du petit enfant menace l’orbite ?
 ~ Œdème douloureux de la paupière supérieure avec fièvre : infection de quel sinus ?
+~ Enfant de 2 ans, angle interne de l’œil gonflé, 39,5 °C : quel diagnostic ?
 
 @ r61-sin-ethmoidite-mm
 = Photographie d’une ethmoïdite aiguë de l’enfant : vrai ou faux ? ⇒ Œdème palpébral unilatéral prédominant à l’angle interne ; exophtalmie = complication
@@ -14208,6 +14283,7 @@ x Un mal de dents signe une complication ⇄ Un mal de dents évoque une cause d
 ~ Mauvaise odeur et pus d’un seul côté du nez à répétition : quelle cause ?
 ~ Sinusite d’un seul sinus maxillaire : où chercher la porte d’entrée ?
 - Reflux gastrique / Tabagisme passif
+~ Cacosmie et mouchage purulent du côté droit depuis deux mois : quelle origine ?
 
 @ r61-sin-w-diag-vf
 = Diagnostic de sinusite aiguë de l’adulte : vrai ou faux ? ⇒ Diagnostic clinique
@@ -14222,6 +14298,7 @@ x Un nez qui coule clair suffit au diagnostic ⇄ Un nez qui coule clair ne suff
 ~ Bébé fébrile dont le coin interne de l’œil gonfle : diagnostic ?
 ~ Œdème du canthus interne et 39 °C : quelle infection ?
 - Piqûre d’insecte / Chalazion
+~ Enfant de 18 mois, rhinite, paupière supérieure rouge près du nez : quelle sinusite ?
 
 @ r61-sin-w-eth-hospit
 = Ethmoïdite aiguë extériorisée du nourrisson : prise en charge ? ⇒ Hospitalisation et antibiotiques IV
@@ -14248,6 +14325,7 @@ x Un nez qui coule clair suffit au diagnostic ⇄ Un nez qui coule clair ne suff
 x L’œil est à l’abri ⇄ L’œil peut être menacé
 ~ L’ethmoïdite de l’enfant, gravité : vrai ou faux ?
 ~ Une ethmoïdite, âge et signes d’alarme : vrai ou faux ?
+~ L’ethmoïdite du tout-petit : vrai ou faux ?
 
 @ r61-sin-w-etio-virus
 = Agents les plus fréquents des rhinopharyngites aiguës ? ⇒ Virus
@@ -14319,6 +14397,7 @@ x L’œil est à l’abri ⇄ L’œil peut être menacé
 ~ Rhinoscopie d’une sinusite aiguë : où regarder ?
 ~ Par quel méat le sinus maxillaire se vide-t-il ?
 - Canal lacrymal / Fosse ptérygoïde / Choane opposée
+~ Fibroscopie nasale d’une douleur sous-orbitaire : où cherche-t-on la traînée purulente ?
 
 @ r61-v70-148-01
 = Sinusite de l’adulte : bactérie la plus fréquente avec Haemophilus ? ⇒ Pneumocoque
@@ -14331,11 +14410,14 @@ x L’œil est à l’abri ⇄ L’œil peut être menacé
 ~ Rhume qui traîne : après combien de temps penser à une sinusite ?
 ~ Nez purulent persistant : quel délai fait évoquer une surinfection ?
 - 3 jours / 5 heures / 6 mois
+~ Rhume traité par lavages de nez : à partir de quelle durée reconsidérer le diagnostic ?
 
 @ r61-v70-148-03
 = Douleur au-dessus de l’œil, pulsatile, matinale : quelle sinusite ? ⇒ Frontale
 ~ Pression douloureuse du rebord orbitaire supérieur : quel sinus est atteint ?
 - Ethmoïdale postérieure / Mastoïdienne / Pétreuse
+~ Douleur sus-orbitaire qui culmine en fin de matinée après un rhume : quel sinus ?
+~ Pus au méat moyen et douleur du sourcil : quelle localisation ?
 
 @ r61-v70-148-04
 = Rhinite allergique : quels mots résument les symptômes ? ⇒ PAREO
@@ -14450,6 +14532,7 @@ x L’œil est à l’abri ⇄ L’œil peut être menacé
 ~ Quelle imagerie prescrire devant une sinusite maxillaire simple ?
 ~ Douleur sous-orbitaire pulsatile, moucher purulent, sans gravité : quelle imagerie ?
 - Échographie des sinus / Cone beam / Scintigraphie
+~ Sinusite de la joue sans signe de complication, scanner demandé par le patient : que répondre ?
 
 @ r61-v70-148-23
 = Rhinopharyngite : après quel âge devient-elle moins fréquente ? ⇒ 7 ans
@@ -14468,6 +14551,7 @@ x L’œil est à l’abri ⇄ L’œil peut être menacé
 ~ Quel examen microbiologique sanguin faire devant un ethmoïde infecté ?
 ~ Paupière rouge, 39,8 °C, enfant de 3 ans hospitalisé : quel prélèvement ?
 - Test à la sueur / Sérologie EBV / Frottis vaginal
+~ Cellulite de l’orbite chez un enfant hospitalisé : que prélever avant la perfusion ?
 
 @ r61-v70-148-26
 = Sinusite maxillaire : quelle dose d’amoxicilline chez l’adulte ? ⇒ 1 g x 3/j
@@ -14552,12 +14636,14 @@ x L’œil est à l’abri ⇄ L’œil peut être menacé
 ~ Quel mouvement de tête réveille la douleur de la joue ?
 ~ Lace ses chaussures, douleur sous l’œil droit : quelle position ?
 - Bouche ouverte / Debout / Assis droit
+~ Rhume, puis douleur sous l’orbite : quelle posture demander pour la majorer ?
 
 @ r61-v70-148-40
 = Écoulement nasal devenu purulent chez l’enfant : que signifie-t-il ? ⇒ Évolution banale du rhume
 ~ Comment interpréter un nez jaune au quatrième jour ?
 ~ 3 ans, écoulement jaune depuis hier, joue bien : que penser ?
 - Corps étranger / Immunodépression / Otite associée
+~ Parents inquiets du mouchage jaune d’un enfant qui joue : que leur expliquer ?
 
 @ r61-v70-148-41
 = Rhinopharyngite du nourrisson : quel médicament nasal est interdit ? ⇒ Vasoconstricteur
@@ -14588,6 +14674,7 @@ x L’œil est à l’abri ⇄ L’œil peut être menacé
 ~ Quelle maladie génétique révèle une polypose précoce ?
 ~ 6 ans, nez bouché par des polypes, petit poids : quelle maladie ?
 - Drépanocytose / Hémophilie / Trisomie 21
+~ Garçon de 7 ans, polypose nasale et bronchites répétées : quelle maladie héréditaire dépister ?
 
 @ r61-v70-148-46
 = Sinusite sphénoïdale : où siège la douleur ? ⇒ Vertex
@@ -14878,6 +14965,7 @@ x Elle touche surtout l’enfant de 3 ans ⇄ Elle touche surtout l’adolescent
 = Associer chaque angine vésiculeuse à ses caractéristiques. ⇒ Appariement
 ~ Relie chaque angine à petites bulles à ses traits.
 ~ Vésicules dans la bouche : quelle angine ?
+~ Trois maladies virales à vésicules buccales : où siègent les lésions de chacune ?
 
 @ r61-ang-ulc
 = Associe chaque ulcération amygdalienne à sa cause ⇒ Unilatérale souple, haleine fétide : Vincent
@@ -14925,6 +15013,7 @@ x Les membranes de la diphtérie se décollent facilement ⇄ Les membranes de l
 ~ Soulager un mal de gorge : que sais-tu ?
 ~ Que donner en plus de l’antibiotique ? Angine : vrai ou faux ?
 + L’hydratation est conseillée ⇄ Les bains de bouche antibiotiques sont conseillés
+~ Antalgiques et anti-inflammatoires pour une gorge douloureuse : vrai ou faux ?
 
 @ r61-ang-v-ttt-sga
 = Angine à streptocoque A, TDR positif : vrai ou faux ? ⇒ Amoxicilline 6 jours
@@ -15284,6 +15373,7 @@ x Les membranes de la diphtérie se décollent facilement ⇄ Les membranes de l
 = Situation d’OMA de l’enfant et traitement : appariez. ⇒ Appariement
 ~ Relie chaque otite de l’enfant à son traitement.
 ~ Otite de l’enfant : quel antibiotique, ou aucun ?
+~ Tympans rouges et bombés au cabinet : quelle ordonnance selon le tableau ?
 
 @ r61-oto-c-ab2
 = OMA de l’enfant, traitements associés : vrai ou faux ? ⇒ Vrai/Faux
@@ -15388,6 +15478,7 @@ x Les membranes de la diphtérie se décollent facilement ⇄ Les membranes de l
 ~ Otite de l’enfant : que donner contre la douleur ?
 ~ Otalgie et fièvre d’une OMA : quel traitement pour tous ?
 - Aspirine / Antihistaminique
+~ Bébé de 14 mois, tympan bombé : que prescrire en plus de l’amoxicilline ?
 
 @ r61-oto-s3-aer1
 = Otite séromuqueuse de l’enfant : indication des aérateurs transtympaniques ? ⇒ Surdité > 30 dB persistante
@@ -15475,6 +15566,7 @@ x Les membranes de la diphtérie se décollent facilement ⇄ Les membranes de l
 ~ Œil collé et tympan bombé chez un petit : quel antibiotique ?
 ~ Otite et conjonctivite purulentes : quel antibiotique vise Haemophilus ?
 - Céfaclor / Oxacilline
+~ Enfant de 2 ans, tympan bombé et paupières collées : quelle ordonnance ?
 
 @ r61-oto-x2-cpl1
 = Complications de l’otite moyenne aiguë ? ⇒ Mastoïdite ; Thrombophlébite du sinus latéral ; Paralysie faciale
@@ -15954,6 +16046,7 @@ x Un antitussif opiacé calme l’angine ⇄ Une boisson fraîche peut calmer la
 ~ Comportement perturbé dans une maladie d’Alzheimer : vrai ou faux ?
 + Un changement de lieu peut le déclencher ⇄ Une benzodiazépine au long cours le prévient
 + Un neuroleptique augmente le risque d’AVC ⇄ Un neuroleptique protège des AVC
+~ Résidente agitée en EHPAD, chercher la cause et apaiser : vrai ou faux ?
 
 @ r61-pk-kine
 = Kinésithérapie dans la maladie de Parkinson : vrai ou faux ? ⇒ Dès le diagnostic, au long cours, chutes et posture
@@ -16072,11 +16165,13 @@ x Un corticoïde oral à vie est la base ⇄ Un dermocorticoïde très fort est 
 = Signes d’une paralysie complète du III droit ? ⇒ Ptosis droit ; Œil droit dévié en bas et en dehors ; Mydriase droite aréactive
 ~ Nerf oculomoteur commun droit lésé : que montre l’œil ?
 ~ Anévrisme comprimant le III droit : quels signes oculaires ?
+~ Mal de tête brutal et troisième nerf droit complètement atteint : que voit l’examinateur ?
 
 @ r61-dipl-vi
 = Signes d’une paralysie du VI gauche ? ⇒ Diplopie horizontale homonyme ; Diplopie maximale dans le regard à gauche ; Œil gauche dévié en dedans
 ~ Nerf abducens gauche atteint : que constate-t-on ?
 ~ Vision double par atteinte du droit latéral gauche : quels signes ?
+~ Hypertension intracrânienne avec atteinte du sixième nerf gauche : que trouver à l’examen ?
 
 @ r61-somm-b3-mnin1
 = Couchage du nourrisson : mesures préventives ? ⇒ Couchage sur le dos ; Turbulette sans couette ; Pièce à 18-20 °C
@@ -16167,6 +16262,7 @@ x Un corticoïde oral à vie est la base ⇄ Un dermocorticoïde très fort est 
 = Classez chaque caractéristique : douleur aiguë ou douleur chronique ? ⇒ Persistance au-delà de 3 mois → chronique
 ~ Douleur utile ou douleur-maladie : où ranger chaque trait ?
 ~ Trie ces traits selon l’ancienneté de la douleur.
+~ Symptôme utile ou maladie à part entière : à quelle douleur appartient ce trait ?
 
 @ r61-meno-oestro
 = Signe d’hypoœstrogénie ou d’hyperœstrogénie ? ⇒ Hypo : bouffées de chaleur, sécheresse vaginale ; hyper : mastodynies, ménorragies
@@ -16468,6 +16564,7 @@ x La fatigue d’un soir suffit ⇄ La difficulté doit être persistante
 ~ Échelles de douleur en gériatrie : vrai ou faux ?
 + Algoplus pour la douleur aiguë ⇄ Algoplus pour la douleur chronique
 + Une observation pendant les soins aide ⇄ Une seule mesure annuelle suffit
+~ EVS, EVA et ECPA chez un patient très âgé : vrai ou faux ?
 
 @ r61-dlr-m3-noc1
 = Douleur nociplastique : vrai ou faux ? ⇒ Vrai/Faux
@@ -16482,6 +16579,7 @@ x La fatigue d’un soir suffit ⇄ La difficulté doit être persistante
 ~ Quand suspecter une lésion nerveuse douloureuse ? Vrai ou faux ?
 + Une allodynie est évocatrice ⇄ Un dérouillage matinal est évocateur
 + L’examen teste la sensibilité ⇄ La CRP tranche
+~ Décharges électriques et peau engourdie, le questionnaire DN4 : vrai ou faux ?
 
 @ r61-arth-w2-def1
 = Arthrose : vrai ou faux ? ⇒ Vrai/Faux
@@ -16993,6 +17091,7 @@ x Un rhumatisme est rare ⇄ Un rhumatisme touche environ 20 à 30 % des patient
 ~ Bouffée climatérique : vrai ou faux ?
 x La température monte à 39 °C ⇄ La température reste normale
 x Elle débute par les pieds ⇄ Des sueurs la suivent
+~ Vague de chaleur nocturne chez une femme ménopausée : vrai ou faux ?
 
 @ r61-mvta-a-tre2
 = Tremblement essentiel : vrai ou faux ? ⇒ Évaluer
@@ -17007,6 +17106,7 @@ x La lévodopa est efficace ⇄ Le propranolol est efficace
 ~ Somnolence diurne, mesurer et classer : vrai ou faux ?
 + Un test itératif de latence mesure l’endormissement ⇄ Une spirométrie mesure l’endormissement
 + L’hypocrétine est effondrée dans la narcolepsie 1 ⇄ La mélatonine est effondrée dans la narcolepsie 1
+~ Échelle d’Epworth et narcolepsie : vrai ou faux ?
 
 @ r61-arth-l-trt1
 = Traitement de l’arthrose des membres : vrai ou faux ? ⇒ Évaluer
@@ -17448,6 +17548,7 @@ x Le gène est sur le chromosome 21 ⇄ Le gène est sur le chromosome 4
 ~ La réhabilitation d’une personne schizophrène : vrai ou faux ?
 x Elle attend la guérison ⇄ Elle débute tôt
 x Elle se limite au médicament ⇄ Elle inclut logement et emploi
+~ Pairs-aidants, centres référents et projet de vie en psychiatrie : vrai ou faux ?
 
 @ r61-tme-a-hto3
 = Rein âgé et orthostatisme : vrai ou faux ? ⇒ Évaluer
@@ -17919,6 +18020,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Pourquoi meurt-on encore d’une anesthésie ?
 ~ Quel manquement explique le plus de décès anesthésiques ?
 - Panne électrique du bloc / Toxicité du protoxyde d’azote / Phlébite du bras perfusé
+~ Opéré décédé dans la nuit suivant l’intervention : quelle carence retrouve-t-on le plus souvent ?
 
 @ r61-anst-mortalite
 = Mortalité totalement imputable à l’anesthésie en France ? ⇒ Environ 1 pour 145 000
@@ -18433,6 +18535,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Éléments clés de l’interrogatoire et de l’examen d’un prurit ? ⇒ Prurit dans l’entourage ; Médicaments récents ; Lésions dermatologiques spécifiques
 ~ Prurit : que demander et que regarder ?
 ~ Démangeaisons : quels éléments cliniques recueillir ?
+~ Patient qui se gratte jour et nuit : sur quoi porte l’enquête clinique ?
 
 @ edn-133-03-v58
 = Principales causes de perte d’indépendance fonctionnelle du sujet âgé ? ⇒ Maladie d’Alzheimer ; AVC ; Fracture du col du fémur
@@ -18483,6 +18586,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Interrogatoire d’un patient douloureux : éléments à recueillir ? ⇒ Mode de début ; Facteurs aggravants ; Retentissement ; Traitements antérieurs
 ~ Bilan d’une douleur : que recueillir en parlant au patient ?
 ~ Quels renseignements sur la douleur noter au dossier ?
+~ Première consultation pour douleur chronique : quelles informations faire préciser ?
 
 @ r61-arth-traitement
 = Traitements recommandés d’une gonarthrose symptomatique ? ⇒ Activité physique adaptée ; Perte de poids ; Infiltration de corticoïde lors d’une poussée
@@ -19473,6 +19577,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Arthrose secondaire : causes ? ⇒ Conflit fémoro-acétabulaire ; Dysplasie de hanche ; Hémochromatose ; Chondrocalcinose
 ~ Arthrose précoce : quelles causes chercher ?
 ~ Quelles maladies ou malformations donnent une arthrose ?
+~ Gonarthrose ou coxarthrose à 45 ans : quelles affections sous-jacentes rechercher ?
 
 @ r61-erd-i-meg1
 = Mégalérythème épidémique : éruption ? ⇒ Érythème œdémateux des joues ; Épargne du pourtour de la bouche ; Éruption réticulée en guirlandes ; Recrudescence au soleil
@@ -19883,6 +19988,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Éruption sous amoxicilline au cours d’une mononucléose : vrai ou faux ? ⇒ Exanthème morbilliforme fréquent, non allergique, sans contre-indication définitive
 ~ Éruption après amoxicilline dans une MNI : vrai ou faux ?
 ~ Éruption, EBV et pénicilline A : vrai ou faux ?
+~ Adolescent traité à tort pour une angine, plaques au cinquième jour : vrai ou faux ?
 
 @ r61-phan-cognitif
 = Vrai ou faux sur l’évaluation d’une déficience cognitive ? ⇒ Tests de dépistage puis bilan neuropsychologique
@@ -20163,6 +20269,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Douleur : relier chaque donnée recueillie à la rubrique de l’interrogatoire ⇒ Appariement
 ~ Interrogatoire d’une douleur : à quelle rubrique va chaque réponse ?
 ~ Relie chaque réponse du patient à la question posée.
+~ Dossier de consultation douleur à remplir : dans quelle case noter chaque réponse ?
 
 @ r61-marc-x2-cli1
 = Associer chaque signe à la marche évoquée. ⇒ Appariement
@@ -20343,6 +20450,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Complication et mécanisme ou traitement : appariez. ⇒ Appariement
 ~ ALR : quel mécanisme ou remède pour chaque complication ?
 ~ Relie chaque incident de rachianesthésie ou péridurale à sa clé.
+~ Incidents d’anesthésie locorégionale : quelle explication ou quel remède pour chacun ?
 
 @ r61-reed-auxiliaires
 = Associez chaque professionnel à son domaine principal. ⇒ Ergothérapeute → autonomie dans les activités quotidiennes
@@ -20703,6 +20811,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Démarche et objectif : appariez. ⇒ Appariement
 ~ Rééducation, réadaptation, réinsertion : quelle différence ?
 ~ Relie chaque étape du parcours de rééducation à son but.
+~ Après un AVC, trois démarches se succèdent : quel but poursuit chacune ?
 
 @ r61-reed-a-aux1
 = Auxiliaire médical et rôle : appariez. ⇒ Appariement
@@ -20823,6 +20932,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Âge de survenue et terme : appariez. ⇒ Appariement
 ~ Arrêt des règles : quel terme selon l’âge ?
 ~ Relie chaque âge de ménopause à son nom.
+~ Dernières règles à 38, 43 ou 51 ans : quels termes employer ?
 
 @ r61-hpsy-a-def1
 = Type de handicap et caractéristique : appariez. ⇒ Appariement
@@ -21387,6 +21497,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Il ne marche plus depuis ce matin : quand faire l’imagerie ?
 ~ Trouble de la marche brutal : quel délai d’imagerie ?
 - Dans le mois / Après l’avis du médecin du travail / Après 6 semaines sans amélioration
+~ Ataxie survenue en quelques minutes : dans quel délai demander l’IRM ou le scanner ?
 
 @ r61-prur-aquagenique
 = Cause classique de prurit aquagénique à rechercher ? ⇒ Polyglobulie de Vaquez
@@ -21477,6 +21588,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Éruption diffuse 5 jours après amoxicilline pour une angine : infection sous-jacente ?
 ~ Quelle angine virale se couvre d’une éruption sous amoxicilline ?
 - Diphtérie / Maladie de Kawasaki / Rubéole
+~ Lycéen très asthénique, angine, puis éruption diffuse sous amoxicilline : quelle maladie ?
 
 @ r61-toxi-a-mec2
 = Exanthème maculopapuleux médicamenteux : mécanisme ? ⇒ Hypersensibilité retardée T
@@ -22101,6 +22213,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quelle déformation de hanche donne un alitement long ?
 ~ Patient grabataire : dans quelle position la hanche se fige-t-elle ?
 - Extension fixée / Rotation médiale / Luxation antérieure
+~ Hémiplégique longtemps au lit, coussin sous les genoux : quelle déformation de hanche ?
 
 @ r61-tme-o-hto3
 = Hypotension orthostatique sans accélération cardiaque : orientation ? ⇒ Dysautonomie
@@ -22365,6 +22478,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Petite taille et arthrose de plusieurs articulations à 25 ans : cause ?
 ~ Arthrose familiale précoce avec petite taille : quelle maladie osseuse ?
 - Rachitisme guéri / Achondroplasie compliquée de goutte / Maladie de Paget
+~ Coxarthrose à 28 ans, taille de 1,48 m, frère atteint aussi : quelle maladie constitutionnelle ?
 
 @ r61-arth-i-sec3
 = Coxarthrose à 35 ans, sans dysplasie : cause mécanique à rechercher ? ⇒ Conflit fémoro-acétabulaire
@@ -22389,6 +22503,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Que vise la réhabilitation psychosociale ?
 ~ Schizophrénie stabilisée : à quoi sert la réhabilitation ?
 - Guérison biologique / Surveillance judiciaire / Placement en institution
+~ Remédiation cognitive, logement accompagné, emploi aidé : quel but commun ?
 
 @ r61-mvta-i-dsc3
 = Tremblement visible bras tendus, poignets en extension ? ⇒ Tremblement postural
@@ -22575,6 +22690,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quelle association d’usagers rompt l’isolement en santé mentale ?
 ~ Où des usagers de la psychiatrie s’entraident-ils entre eux ?
 - Hôpital de jour / Appartement relais / CATTP
+~ Patient stabilisé mais isolé, en quête de rencontres : quel lieu animé par des pairs ?
 
 @ r61-phan-a-lim2
 = Mesure d’indépendance fonctionnelle : nombre d’items ? ⇒ 18
