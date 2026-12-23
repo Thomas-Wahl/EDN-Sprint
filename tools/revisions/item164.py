@@ -720,3 +720,10 @@ C(Carte("v70-164-12", "164-02", "signes", "Exanthèmes fébriles", "unique", 7,
     "Sémiologie",
     "Avis en centre de référence.",
     ("Société française de pédiatrie · Référentiel de pédiatrie, item 164", "https://www.sfpediatrie.com"), saisie=unique("+Syndrome de Stevens-Johnson", "Roséole", "Mégalérythème", "Rubéole")))
+C(Carte("v71-164-01", "164-09", "prises-en-charge", "Scarlatine et école", "unique", 4,
+    "Scarlatine : quelle durée d’éviction après le début de l’antibiotique ?",
+    ["2 jours"],
+    ["Collectivité", "Amoxicilline"],
+    "Durée",
+    "Éviction jusqu’à 48 heures après le début de l’antibiothérapie (amoxicilline 6 jours).",
+    ("HCSP, 2012", "https://www.hcsp.fr/"), saisie=unique("+2 jours", "10 jours", "3 semaines", "Aucune")))

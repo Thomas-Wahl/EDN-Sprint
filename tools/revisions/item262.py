@@ -331,3 +331,10 @@ C(Carte("v70-262-11", "262-04", "etiologies", "Néphropathies interstitielles", 
     "Étiologie",
     "Plomb osseux par fluorescence.",
     ("CUEN · Néphrologie, référentiel du Collège universitaire des enseignants de néphrologie, item 262 Néphropathies interstitielles", "https://www.cuen.fr"), saisie=unique("+Saturnisme", "Arsenic", "Mercure", "Cadmium")))
+C(Carte("v71-262-01", "262-03", "mecanismes", "Syndrome de Fanconi", "unique", 7,
+    "Glycosurie à glycémie normale, hypophosphatémie, acidose : quel segment du tubule est atteint ?",
+    ["Tube proximal"],
+    ["Myélome, ténofovir", "Aminoacidurie"],
+    "Segment",
+    "Le syndrome de Fanconi traduit une perte de réabsorption proximale : glucose, phosphate, bicarbonate, acides aminés, urate.",
+    ("CUEN · Néphrologie, référentiel du Collège universitaire des enseignants de néphrologie, item 262 Néphropathies interstitielles", "https://www.cuen.fr"), saisie=unique("+Tube proximal", "Tube collecteur", "Anse de Henle", "Tube distal")))

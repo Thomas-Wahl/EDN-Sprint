@@ -657,3 +657,10 @@ C(Carte("v70-240-26", "240-05", "medicaments", "Hypoglycémie", "unique", 7,
     "Antibiothérapie",
     "La clarithromycine expose aussi.",
     ("Société francophone du diabète · Référentiels et prises de position", "https://www.sfdiabete.org"), saisie=unique("+Cotrimoxazole", "Amoxicilline", "Azithromycine", "Pristinamycine")))
+C(Carte("v71-240-01", "240-07", "medicaments", "Resucrage intraveineux", "unique", 6,
+    "Coma hypoglycémique de l’adulte : combien d’ampoules de G30 de 20 mL en IV ?",
+    ["2 à 3 ampoules"],
+    ["Puis relais par G10", "Contrôle à 15 minutes"],
+    "Dose",
+    "40 à 60 mL de G30 en IV lente, puis perfusion de G10 et sucres lents au réveil. Sans voie veineuse : glucagon 1 mg.",
+    ("Société francophone du diabète · Référentiels et prises de position", "https://www.sfdiabete.org"), saisie=unique("+2 à 3 ampoules", "Une demi-ampoule", "10 ampoules", "20 ampoules")))

@@ -1220,3 +1220,10 @@ C(Carte("v70-194-52", "194-10", "biologie", "Anticorps antinucléaires", "unique
     "Exploration",
     "L’anti-Sm est très spécifique du lupus.",
     ("HAS · PNDS lupus systémique", "https://www.has-sante.fr/jcms/c_2751893/fr/pnds-lupus-systemique"), saisie=unique("+Anti-antigènes nucléaires solubles", "Anticardiolipides", "Anti-CCP", "Anti-GBM")))
+C(Carte("v71-194-01", "194-16", "medicaments", "SAPL thrombotique", "unique", 6,
+    "Syndrome des antiphospholipides avec thrombose : quel anticoagulant au long cours ?",
+    ["Antivitamine K"],
+    ["INR cible 2 à 3", "Anticoagulants directs à éviter"],
+    "Traitement",
+    "Les anticoagulants oraux directs exposent à plus de récidives artérielles, surtout en cas de triple positivité.",
+    ("Critères de Sydney 2006 · SAPL", "https://doi.org/10.1111/j.1538-7836.2006.01753.x"), saisie=unique("+Antivitamine K", "Rivaroxaban", "Dabigatran", "Clopidogrel")))

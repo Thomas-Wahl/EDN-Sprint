@@ -805,3 +805,17 @@ C(Carte("v70-311-39", "311-06", "complications", "Kyste rénal", "unique", 7,
     "Complication",
     "Gènes PKD1 et PKD2.",
     ("Silverman SG et al. · Classification de Bosniak, version 2019", "https://doi.org/10.1148/radiol.2019182646"), saisie=unique("+Polykystose autosomique dominante", "Kystes simples", "Sclérose tubéreuse", "Rein en éponge")))
+C(Carte("v71-311-01", "311-05", "seuils", "Kyste Bosniak II", "unique", 6,
+    "Kyste rénal classé Bosniak II au scanner : quelle conduite tenir ?",
+    ["Aucune surveillance"],
+    ["Cloisons fines", "Calcifications minimes"],
+    "Conduite",
+    "Bosniak I et II sont bénins. Le IIF se surveille, le III et le IV relèvent le plus souvent de la chirurgie.",
+    ("CCAFU · Recommandations cancer du rein (2022-2024)", "https://www.urofrance.org"), saisie=unique("+Aucune surveillance", "Néphrectomie élargie", "Scanner tous les 3 mois", "Ponction-biopsie du kyste")))
+C(Carte("v71-311-02", "311-05", "seuils", "Tumeur T1a", "unique", 8,
+    "Cancer du rein : jusqu’à quel diamètre une tumeur localisée est-elle classée T1a ?",
+    ["4 cm"],
+    ["Limitée au rein", "Chirurgie partielle"],
+    "Taille",
+    "T1a jusqu’à 4 cm, T1b de 4 à 7 cm, T2 au-delà. La néphrectomie partielle est la référence des tumeurs T1a.",
+    ("CCAFU · Recommandations cancer du rein (2022-2024)", "https://www.urofrance.org"), saisie=unique("+4 cm", "1 cm", "7 cm", "10 cm")))

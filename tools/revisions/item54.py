@@ -374,3 +374,10 @@ C(Carte("v70-054-09", "054-04", "signes", "Boiterie de l’enfant", "unique", 7,
     "Seuil",
     "Ponction articulaire.",
     ("SOFOP · Collège de chirurgie orthopédique pédiatrique, item 54 Boiterie chez l’enfant", "https://www.sofop.org"), saisie=unique("+20 mg/L", "0,2 mg/L", "200 mg/L", "400 mg/L")))
+C(Carte("v71-054-01", "054-04", "imagerie", "Ostéochondrite de hanche", "unique", 8,
+    "Ostéochondrite primitive de hanche : quel signe radiographique précoce montre l’incidence de profil ?",
+    ["Fracture sous-chondrale en coup d’ongle"],
+    ["Garçon de 4 à 8 ans", "Boiterie indolore"],
+    "Signe",
+    "Cette ligne claire sous-chondrale précède la condensation puis la fragmentation de l’épiphyse. L’IRM est positive plus tôt.",
+    ("SOFOP · Collège de chirurgie orthopédique pédiatrique, item 54 Boiterie chez l’enfant", "https://www.sofop.org"), saisie=unique("+Fracture sous-chondrale en coup d’ongle", "Tête fémorale fragmentée", "Cotyle dysplasique", "Fermeture du cartilage de croissance")))

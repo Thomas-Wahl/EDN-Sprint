@@ -513,3 +513,10 @@ C(Carte("v70-193-15", "193-11", "signes", "Vascularites", "unique", 7,
     "Évaluation",
     "GEPA et GPA.",
     ("Collège des enseignants de médecine interne (CEMI) · Référentiel, item 193 Vascularites systémiques", "https://www.snfmi.org"), saisie=unique("+Son absence est défavorable", "Sa présence est défavorable", "Elle ne compte pas", "Elle impose une greffe")))
+C(Carte("v71-193-01", "193-08", "biologie", "Périartérite noueuse", "unique", 7,
+    "Périartérite noueuse : quelle sérologie virale demander systématiquement ?",
+    ["Hépatite B"],
+    ["Microanévrismes", "ANCA négatifs"],
+    "Virus",
+    "Une forme de périartérite noueuse est liée au virus de l’hépatite B : son traitement associe antiviral, corticoïdes courts et échanges plasmatiques.",
+    ("Collège des enseignants de médecine interne (CEMI) · Référentiel, item 193 Vascularites systémiques", "https://www.snfmi.org"), saisie=unique("+Hépatite B", "Hépatite E", "Rubéole", "Parvovirus B19")))

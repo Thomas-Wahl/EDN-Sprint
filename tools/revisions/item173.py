@@ -3,6 +3,7 @@
 from outils import Carte, Lot, appariement, curseur, multiple, ordre, tri, unique, vrai_faux
 
 PILLY = ("CMIT · E. Pilly, item 173 Zoonoses", "https://www.infectiologie.com")
+HASLYME = ("HAS 2025 · Antibiothérapie recommandée dans la borréliose de Lyme", "https://www.has-sante.fr/upload/docs/application/pdf/2025-02/fiche_pratique_-_antibiotherapie_recommandee_dans_la_borreliose_de_lyme.pdf")
 SPILF = ("SPILF 2019 · Recommandations Borréliose de Lyme et autres maladies vectorielles à tiques. Med Mal Infect 2019;49:318-34", "https://doi.org/10.1016/j.medmal.2019.04.381")
 ANOFEL = ("ANOFEL · Parasitologie et mycologie médicales, toxoplasmose, échinococcoses, leishmanioses", "https://anofel.net")
 
@@ -69,11 +70,11 @@ C(Carte("zoo-lyme-dx", "173-08", "biologie", "Diagnostic de la maladie de Lyme",
     SPILF, saisie=multiple("+Pas de sérologie devant un érythème migrant typique", "+ELISA puis Western blot", "+Synthèse intrathécale pour la neuroborréliose", "+Pas de sérologie de contrôle après traitement", "Traitement d’une sérologie positive asymptomatique", "Sérologie de contrôle après traitement")))
 C(Carte("zoo-lyme-ttt", "173-09", "medicaments", "Traitement de l’érythème migrant", "single", 2,
     "Traitement de première intention d’un érythème migrant isolé chez l’adulte ?",
-    ["Doxycycline 7 jours"],
+    ["Doxycycline 10 jours"],
     ["Cycline", "Durée courte"],
     "Prise en charge de la phase primaire",
-    "Érythème migrant isolé de l’adulte : doxycycline 100 mg deux fois par jour pendant 7 jours (SPILF 2019), ou amoxicilline 14 jours, ou azithromycine 7 jours en cas de contre-indication. Femme enceinte et enfant de moins de 8 ans : amoxicilline. Le traitement prévient la dissémination. Divergence : des référentiels plus anciens indiquent 14 jours de doxycycline (HAS 2018 et anciennes recommandations), la durée courte étant la recommandation SPILF actuelle.",
-    SPILF, saisie=unique("+Doxycycline pendant 7 jours", "Ceftriaxone IV pendant 21 jours", "Abstention et surveillance", "Ciprofloxacine pendant 10 jours")))
+    "Érythème migrant isolé de l’adulte : doxycycline 100 mg deux fois par jour pendant 10 jours (HAS 2025), sinon amoxicilline 14 jours, sinon azithromycine 5 jours. Enfant : doxycycline aussi, même avant 8 ans ; amoxicilline en suspension si moins de 20 kg. Le traitement prévient la dissémination. Divergence : la SPILF 2019 proposait 7 jours de doxycycline, la HAS 2018 14 jours.",
+    HASLYME, saisie=unique("+Doxycycline pendant 10 jours", "Ceftriaxone IV pendant 21 jours", "Abstention et surveillance", "Ciprofloxacine pendant 10 jours")))
 C(Carte("zoo-pasteurellose", "173-10", "maladies", "Diagnostic de la pasteurellose", "multi", 1,
     "Quels éléments évoquent une pasteurellose après une morsure de chat ?",
     ["Inflammation douloureuse en quelques heures"],
@@ -174,7 +175,7 @@ C(Carte("zoo-w-lyme", "173-08", "signes", "Diagnostic de Lyme", "single", 6,
     ["Aucun, diagnostic clinique"],
     ["Sérologie négative", "Phase précoce", "SPILF"],
     "Stade localisé",
-    "Érythème migrant : macule érythémateuse centrifuge ≥ 5 cm, 3-30 j après la piqûre ; diagnostic clinique, sérologie inutile (souvent négative). Doxycycline ou amoxicilline 14 jours.",
+    "Érythème migrant : macule érythémateuse centrifuge ≥ 5 cm, 3-30 j après la piqûre ; diagnostic clinique, sérologie inutile (souvent négative). Doxycycline 10 jours, sinon amoxicilline 14 jours (HAS 2025).",
     SPILF, saisie=unique("+Aucun, diagnostic clinique", "Sérologie ELISA", "Western blot", "PCR Borrelia sur biopsie cutanée de la lésion")))
 C(Carte("zoo-w-past", "173-10", "signes", "Pasteurellose", "single", 6,
     "Morsure de chat, douleur et inflammation locale en moins de 24 h : diagnostic ?",
@@ -306,19 +307,19 @@ C(Carte("zoo-o-tox2", "173-17", "medicaments", "Toxoplasmose de l’immunodépri
     "Toxoplasmose cérébrale (CD4 < 200/mm³) : abcès en cocarde, diagnostic souvent par test thérapeutique (pyriméthamine-sulfadiazine, amélioration en 10-15 jours) ; prophylaxie primaire et secondaire par cotrimoxazole.",
     PILLY, saisie=multiple("+Test thérapeutique", "+Prophylaxie par cotrimoxazole", "Biopsie cérébrale d’emblée", "Spiramycine en monothérapie", "Sérologie IgM indispensable")))
 C(Carte("zoo-o-lym1", "173-09", "medicaments", "Érythème migrant : traitement", "unique", 4,
-    "Érythème migrant isolé de l’adulte (SPILF 2019) : traitement ?",
-    ["Doxycycline 7 jours"],
+    "Érythème migrant isolé de l’adulte (HAS 2025) : traitement ?",
+    ["Doxycycline 10 jours"],
     ["Borrelia", "Tique"],
     "Traitement",
-    "Érythème migrant isolé de l’adulte : doxycycline 7 jours (SPILF 2019), ou amoxicilline 14 jours, ou azithromycine 7 jours en cas de contre-indication ; le traitement prévient la dissémination. Divergence : des référentiels plus anciens indiquent 14 jours de doxycycline.",
-    SPILF, saisie=unique("+Doxycycline 7 jours", "Ceftriaxone IV 21 jours", "Abstention et sérologie", "Corticothérapie locale")))
+    "Érythème migrant isolé de l’adulte : doxycycline 10 jours (HAS 2025), sinon amoxicilline 14 jours, sinon azithromycine 5 jours ; le traitement prévient la dissémination. Divergence : 7 jours de doxycycline selon la SPILF 2019.",
+    HASLYME, saisie=unique("+Doxycycline 10 jours", "Ceftriaxone IV 21 jours", "Abstention et sérologie", "Corticothérapie locale")))
 C(Carte("zoo-o-lym2", "173-09", "medicaments", "Lyme : alternatives", "multiple", 3,
     "Érythème migrant : alternatives à la doxycycline ?",
-    ["Amoxicilline 14 jours", "Azithromycine 7 jours"],
+    ["Amoxicilline 14 jours", "Azithromycine 5 jours"],
     ["Grossesse", "Enfant"],
     "Alternatives",
-    "Amoxicilline 14 jours (femme enceinte, enfant de moins de 8 ans) ou azithromycine 7 jours en cas de contre-indication aux autres.",
-    SPILF, saisie=multiple("+Amoxicilline 14 jours", "+Azithromycine 7 jours", "Fluoroquinolone 5 jours", "Métronidazole 7 jours")))
+    "Amoxicilline 14 jours en 2e intention (1er choix chez l’enfant de moins de 20 kg), azithromycine 5 jours en 3e intention (HAS 2025).",
+    HASLYME, saisie=multiple("+Amoxicilline 14 jours", "+Azithromycine 5 jours", "Fluoroquinolone 5 jours", "Métronidazole 7 jours")))
 C(Carte("zoo-o-lei1", "173-20", "maladies", "Leishmaniose cutanée", "multiple", 4,
     "Leishmaniose cutanée : éléments évocateurs ?",
     ["Ulcération chronique à bordure infiltrée", "Zone découverte", "Séjour en zone d’endémie"],
@@ -510,8 +511,8 @@ C(Carte("zoo-d3-lyme1", "173-09", "prises-en-charge", "Érythème migrant : diag
     ["Vrai/Faux"],
     ["Tique", "Peau"],
     "Érythème",
-    "L’érythème migrant (phase primaire de la borréliose de Lyme) est un diagnostic clinique : macule érythémateuse centrifuge ≥ 5 cm, 3 à 30 jours après la piqûre ; aucune sérologie n’est indiquée (souvent négative à ce stade) ; traitement : doxycycline 7 jours ou amoxicilline 14 jours (femme enceinte, enfant < 8 ans), azithromycine en alternative.",
-    SPILF, saisie=vrai_faux("V Diagnostic clinique | Diagnostic sérologique", "V Sérologie non indiquée | Sérologie indispensable", "F Doxycycline 21 jours | Doxycycline 7 jours")))
+    "L’érythème migrant (phase primaire de la borréliose de Lyme) est un diagnostic clinique : macule érythémateuse centrifuge ≥ 5 cm, 3 à 30 jours après la piqûre ; aucune sérologie n’est indiquée (souvent négative à ce stade) ; traitement : doxycycline 10 jours (HAS 2025), sinon amoxicilline 14 jours, azithromycine en dernier recours.",
+    HASLYME, saisie=vrai_faux("V Diagnostic clinique | Diagnostic sérologique", "V Sérologie non indiquée | Sérologie indispensable", "F Doxycycline 21 jours | Doxycycline 10 jours")))
 
 # --- couverture 2026-12 (vague 37) ---
 C(Carte("zoo-e3-fq1", "173-11", "biologie", "Fièvre Q : biologie", "multiple", 3,
@@ -537,8 +538,8 @@ C(Carte("zoo-k3-lyme1", "173-09", "prises-en-charge", "Lyme : phase primaire", "
     ["Vrai/Faux"],
     ["Tique", "Peau"],
     "Érythème migrant",
-    "Érythème migrant : macule érythémateuse centrifuge ≥ 5 cm, 3 à 30 jours après la piqûre, phase primaire de la borréliose de Lyme ; diagnostic clinique, sans sérologie ; traitement de l’adulte : doxycycline 100 mg deux fois par jour pendant 7 jours (des référentiels plus anciens indiquent 14 jours ; la durée courte étant la recommandation SPILF actuelle) ou amoxicilline ; le traitement prévient la dissémination.",
-    SPILF, saisie=vrai_faux("V Macule ≥ 5 cm | Macule ≥ 50 cm", "V Doxycycline 7 jours | Doxycycline 3 mois", "F Sérologie nécessaire au diagnostic | Diagnostic clinique sans sérologie")))
+    "Érythème migrant : macule érythémateuse centrifuge ≥ 5 cm, 3 à 30 jours après la piqûre, phase primaire de la borréliose de Lyme ; diagnostic clinique, sans sérologie ; traitement de l’adulte : doxycycline 100 mg deux fois par jour pendant 10 jours (HAS 2025 ; 7 jours selon la SPILF 2019), sinon amoxicilline 14 jours ; le traitement prévient la dissémination.",
+    HASLYME, saisie=vrai_faux("V Macule ≥ 5 cm | Macule ≥ 50 cm", "V Doxycycline 10 jours | Doxycycline 3 mois", "F Sérologie nécessaire au diagnostic | Diagnostic clinique sans sérologie")))
 
 # --- couverture 2026-12 (vague 46) ---
 C(Carte("zoo-n3-pas1", "173-10", "maladies", "Pasteurellose", "truefalse", 2,
@@ -665,3 +666,38 @@ C(Carte("v70-173-13", "173-07", "signes", "Lyme", "unique", 7,
     "Sémiologie",
     "Sérologie en deux temps.",
     ("CMIT · E. Pilly, item 173 Zoonoses", "https://www.infectiologie.com"), saisie=unique("+Semaines à mois", "Quelques heures", "Le jour même", "Plus de 20 ans")))
+C(Carte("v71-173-01", "173-09", "medicaments", "Lyme de l’enfant", "unique", 7,
+    "Érythème migrant de l’enfant : à partir de quel poids la doxycycline est-elle privilégiée ?",
+    ["20 kg"],
+    ["Possible avant 8 ans", "Traitement court"],
+    "Poids",
+    "HAS 2025 : doxycycline 4 mg/kg/j pendant 10 jours, même avant 8 ans ; en dessous de 20 kg, amoxicilline en suspension buvable pendant 14 jours.",
+    ("HAS, 2025", "https://www.has-sante.fr/upload/docs/application/pdf/2025-02/fiche_pratique_-_antibiotherapie_recommandee_dans_la_borreliose_de_lyme.pdf"), saisie=unique("+20 kg", "5 kg", "40 kg", "60 kg")))
+C(Carte("v71-173-02", "173-09", "medicaments", "Arthrite de Lyme", "unique", 8,
+    "Arthrite de Lyme : quelle durée de doxycycline ?",
+    ["28 jours"],
+    ["Monoarthrite du genou", "PCR sur liquide articulaire"],
+    "Durée",
+    "HAS 2025 : 28 jours pour l’arthrite, 14 jours pour des érythèmes multiples ou une neuroborréliose récente, 10 jours pour un érythème isolé.",
+    ("HAS, 2025", "https://www.has-sante.fr/upload/docs/application/pdf/2025-02/fiche_pratique_-_antibiotherapie_recommandee_dans_la_borreliose_de_lyme.pdf"), saisie=unique("+28 jours", "3 jours", "10 jours", "6 mois")))
+C(Carte("v71-173-03", "173-02", "germes", "Réservoir de la leptospirose", "unique", 5,
+    "Leptospirose : quel animal est le principal réservoir ?",
+    ["Rat"],
+    ["Eau douce souillée", "Urines"],
+    "Réservoir",
+    "Les rongeurs éliminent les leptospires dans leurs urines ; l’homme se contamine par la peau lésée ou les muqueuses au contact de l’eau douce.",
+    ("CMIT · E. Pilly, item 173 Zoonoses", "https://www.infectiologie.com"), saisie=unique("+Rat", "Chat", "Renard", "Pigeon")))
+C(Carte("v71-173-04", "173-02", "germes", "Réservoir de la tularémie", "unique", 7,
+    "Tularémie : quel gibier contamine classiquement le chasseur ?",
+    ["Lièvre"],
+    ["Dépeçage", "Ulcération et adénopathie"],
+    "Animal",
+    "Francisella tularensis se transmet par contact avec un lièvre infecté, par une tique ou par inhalation. Doxycycline ou ciprofloxacine.",
+    ("CMIT · E. Pilly, item 173 Zoonoses", "https://www.infectiologie.com"), saisie=unique("+Lièvre", "Faisan", "Sanglier", "Canard")))
+C(Carte("v71-173-05", "173-11", "germes", "Réservoir de la fièvre Q", "unique", 7,
+    "Fièvre Q : quels animaux d’élevage sont le principal réservoir ?",
+    ["Chèvres et moutons"],
+    ["Mise bas", "Aérosols"],
+    "Réservoir",
+    "Coxiella burnetii est très abondante dans les produits de mise bas ; elle se transmet surtout par inhalation, parfois à distance.",
+    ("CMIT · E. Pilly, item 173 Zoonoses", "https://www.infectiologie.com"), saisie=unique("+Chèvres et moutons", "Poules et dindes", "Porcs et sangliers", "Chevaux et ânes")))

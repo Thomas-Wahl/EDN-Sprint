@@ -360,3 +360,17 @@ C(Carte("v70-127-06", "127-04", "complications", "Hypertrophie bénigne de prost
     "Complication",
     "Résidu > 100 mL.",
     ("Collège français des urologues · Référentiel, item 127 Hypertrophie bénigne de la prostate", "https://www.urofrance.org"), saisie=unique("+Paroi épaissie, trabéculée", "Paroi fine", "Calcifications diffuses", "Aspect normal")))
+C(Carte("v71-127-01", "127-07", "seuils", "Résidu post-mictionnel", "unique", 7,
+    "Hypertrophie bénigne de la prostate : à partir de quel volume le résidu post-mictionnel est-il significatif ?",
+    ["100 mL"],
+    ["Échographie vésicale", "Risque d’infection"],
+    "Volume",
+    "Un résidu supérieur à 100 mL traduit une vidange incomplète. Une rétention chronique dépasse souvent 300 mL.",
+    ("AFU · Recommandations du CTMH sur la prise en charge de l’HBP (2023)", "https://www.urofrance.org"), saisie=unique("+100 mL", "10 mL", "30 mL", "500 mL")))
+C(Carte("v71-127-02", "127-08", "complications", "Résection au glycocolle", "unique", 8,
+    "Résection transurétrale de prostate au glycocolle : quel trouble ionique redouter ?",
+    ["Hyponatrémie"],
+    ["Résorption du liquide d’irrigation", "Confusion et troubles visuels"],
+    "Trouble",
+    "Le liquide hypotonique passe dans les sinus veineux : confusion, nausées, convulsions. L’irrigation au sérum salé (bipolaire) évite ce risque.",
+    ("AFU · Recommandations du CTMH sur la prise en charge de l’HBP (2023)", "https://www.urofrance.org"), saisie=unique("+Hyponatrémie", "Hyperkaliémie", "Hypercalcémie", "Hypophosphatémie")))

@@ -881,3 +881,17 @@ C(Carte("v70-344-31", "344-11", "complications", "Prééclampsie", "unique", 7,
     "Exploration",
     "Pression artérielle contrôlée.",
     ("SFAR-CNGOF 2020 · Prise en charge de la pré-éclampsie", "https://www.cngof.fr"), saisie=unique("+Antiphospholipides et protéinurie", "Caryotype", "Scanner thoracique", "Sérologies TORCH")))
+C(Carte("v71-344-01", "344-08", "medicaments", "Magnésium de l’éclampsie", "unique", 6,
+    "Éclampsie : quelle dose de charge de sulfate de magnésium IV ?",
+    ["4 g"],
+    ["En 20 minutes", "Puis 1 g/h"],
+    "Dose",
+    "4 g IV en 20 minutes, puis 1 g/h pendant 24 h, sous surveillance des réflexes, de la fréquence respiratoire et de la diurèse.",
+    ("SFAR-CNGOF, 2020", "https://sfar.org/prise-en-charge-de-la-patiente-avec-une-pre-eclampsie-severe/"), saisie=unique("+4 g", "400 mg", "20 g", "40 mg")))
+C(Carte("v71-344-02", "344-08", "medicaments", "Antihypertenseur de la grossesse", "unique", 5,
+    "HTA de la femme enceinte : quels médicaments oraux en première intention ?",
+    ["Labétalol ou nifédipine"],
+    ["Aussi méthyldopa", "IEC interdits"],
+    "Traitement",
+    "Labétalol, nifédipine, nicardipine ou alpha-méthyldopa. IEC, ARA2 et aliskirène sont contre-indiqués.",
+    ("SFHTA, 2015", "https://www.sfhta.eu/"), saisie=unique("+Labétalol ou nifédipine", "Ramipril ou valsartan", "Aliskirène ou périndopril", "Spironolactone ou furosémide")))

@@ -575,3 +575,10 @@ C(Carte("v70-007-18", "007-09", "sante-publique", "Refus de soins", "unique", 7,
     "Acteur",
     "Le patient réitère sa décision après un délai raisonnable.",
     ("Code de la santé publique · Loi du 4 mars 2002 relative aux droits des malades ; articles L.1110-1 à L.1111-11", "https://www.legifrance.gouv.fr"), saisie=unique("+Un confrère au choix du patient", "Un expert judiciaire", "Un médecin-conseil", "Le directeur médical imposé")))
+C(Carte("v71-007-01", "007-01", "seuils", "Dossier ancien", "unique", 7,
+    "Dossier médical de plus de 5 ans : quel délai maximal pour le communiquer ?",
+    ["2 mois"],
+    ["Réflexion de 48 heures", "Demande écrite"],
+    "Délai",
+    "Le délai est de 8 jours pour un dossier récent et de 2 mois quand les informations datent de plus de cinq ans.",
+    ("Code de la santé publique · Loi du 4 mars 2002 relative aux droits des malades ; articles L.1110-1 à L.1111-11", "https://www.legifrance.gouv.fr"), saisie=unique("+2 mois", "8 jours", "6 mois", "1 an")))

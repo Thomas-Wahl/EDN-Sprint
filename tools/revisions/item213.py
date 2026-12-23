@@ -1345,3 +1345,10 @@ C(Carte("v71-213-11", "213-07", "medicaments", "Carence martiale", "unique", 6,
     "Posologie",
     "Une prise un jour sur deux est une option : elle est mieux tolérée et bien absorbée.",
     ("Manuel MSD · Évaluation d’une anémie", "https://www.msdmanuals.com/fr/professional/hématologie-et-oncologie/prise-en-charge-du-patient-anémique/évaluation-d-une-anémie"), saisie=unique("+100 à 200 mg", "1 à 2 mg", "10 à 20 mg", "1 à 2 g")))
+C(Carte("v71-213-12", "213-09", "medicaments", "Vitamine B12 injectable", "unique", 5,
+    "Maladie de Biermer : quelle dose de vitamine B12 par injection ?",
+    ["1 mg"],
+    ["Attaque quotidienne puis mensuelle", "Voie intramusculaire"],
+    "Dose",
+    "1 mg IM par jour pendant une semaine, puis par semaine pendant un mois, puis par mois à vie. La voie orale à 1 mg par jour est une alternative.",
+    ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+1 mg", "1 µg", "50 mg", "1 g")))

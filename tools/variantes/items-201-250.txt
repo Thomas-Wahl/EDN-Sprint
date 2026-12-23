@@ -13922,7 +13922,7 @@ x Une radiographie normale élimine un infarctus ⇄ Une radiographie normale n�
 ~ Risque d’AVC d’une FA : comment le chiffrer ?
 
 @ r61-fa-d-bil1
-= FA de plus de 48 h sans anticoagulation : examen avant cardioversion ? ⇒ ETO
+= FA de plus de 24 h sans anticoagulation : examen avant cardioversion ? ⇒ ETO
 ~ FA depuis plus de 2 jours non anticoagulée : que faire avant de choquer ?
 ~ Quel examen élimine un thrombus de l’auricule avant cardioversion ?
 - Radiographie du thorax / Dosage des D-dimères
@@ -25301,7 +25301,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Biothérapie prévue : quel bilan préalable ?
 
 @ edn-245-corticotherapie
-= Quelles sont les deux principales causes d’insuffisance corticotrope ? ⇒ Arrêt d’une corticothérapie prolongée ; Adénome hypophysaire ; Craniopharyngiome
+= Quelles sont les principales causes d’insuffisance corticotrope ? ⇒ Arrêt d’une corticothérapie prolongée ; Adénome hypophysaire ; Craniopharyngiome
 ~ Déficit en ACTH : quelles causes envisager ?
 ~ D’où vient une insuffisance corticotrope ?
 
@@ -28485,10 +28485,10 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 - Syndrome de Leriche / Dysplasie fibromusculaire / Engelures
 
 @ r61-fa-q-pec1
-= FA > 48 h, cardioversion programmée : anticoagulation préalable ? ⇒ 3 semaines
+= FA de plus de 24 h, cardioversion programmée : anticoagulation préalable ? ⇒ 3 semaines
 ~ FA ancienne de plusieurs jours : combien anticoaguler avant le choc ?
 ~ Cardioversion réglée sans ETO : durée d’anticoagulation avant ?
-- 1 semaine / 5 jours / 3 mois
+- 1 semaine / 5 jours / 10 jours
 
 @ r61-fa-q-pec3
 = Après cardioversion d’une FA : durée minimale d’anticoagulation ? ⇒ 4 semaines
@@ -28633,3 +28633,141 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quelle part des gynécomasties vient d’un médicament ?
 ~ Gynécomastie iatrogène : fréquence ?
 - Environ 5 % / Environ 65 % / Environ 95 %
+
+@ r61-v71-246-01
+= Homme traité pour une hypertrophie bénigne de prostate, gynécomastie : quel médicament en cause ? ⇒ Finastéride
+~ Quel traitement de la prostate fait pousser les seins ?
+~ HBP et mamelons sensibles : lequel de ces traitements accuser ?
+- Alfuzosine / Silodosine / Solifénacine
+
+@ r61-v71-246-02
+= Gynécomastie : quel diamètre glandulaire minimal à la palpation ? ⇒ 2 cm
+~ Glande palpable chez l’homme : à partir de quelle taille est-ce pathologique ?
+~ Disque ferme sous l’aréole : quel seuil retenir ?
+- 1 mm / 6 cm / 12 cm
+
+@ r61-v71-238-01
+= Souffle innocent de l’enfant : que devient-il en position assise ? ⇒ Il diminue
+~ Souffle de l’enfant qui varie avec la position : qu’attendre en s’asseyant ?
+~ Quel effet la station assise a-t-elle sur un souffle fonctionnel ?
+- Il s’accompagne d’un frémissement / Il se renforce / Il gagne le cou
+
+@ r61-v71-238-02
+= Enfant : quel caractère d’un souffle affirme son organicité ? ⇒ Diastolique
+~ À quel temps du cœur un souffle de l’enfant est-il toujours pathologique ?
+~ Quel souffle ne peut pas être fonctionnel ?
+- Vibratoire / Proto-mésosystolique / Audible couché seulement
+
+@ r61-v71-238-03
+= Nourrisson, souffle continu sous-claviculaire gauche, pouls amples : quelle cardiopathie ? ⇒ Canal artériel persistant
+~ Souffle « en machinerie » : quelle cardiopathie congénitale ?
+~ Prématuré aux pouls bondissants avec souffle continu : quel diagnostic ?
+- Communication interatriale / Atrésie tricuspide / Rétrécissement aortique
+
+@ r61-v71-238-04
+= Enfant asymptomatique, dédoublement fixe du deuxième bruit : quelle cardiopathie ? ⇒ Communication interatriale
+~ Deuxième bruit dédoublé quelle que soit la respiration : quel shunt ?
+~ B2 dédoublé fixe au foyer pulmonaire : quelle cardiopathie ?
+- Tétralogie de Fallot / Bicuspidie aortique / Transposition des gros vaisseaux
+
+@ r61-v71-238-05
+= Tétralogie de Fallot : quelle position soulage un malaise anoxique ? ⇒ Genoux repliés sur le thorax
+~ Nourrisson porteur d’un Fallot qui devient bleu en pleurant : comment le placer ?
+~ Quelle posture réduit le shunt droite-gauche d’un Fallot en crise ?
+- Décubitus ventral / Station debout / Bras levés
+
+@ r61-v71-238-06
+= Dépistage néonatal des cardiopathies par oxymètre : quelle saturation est anormale ? ⇒ Moins de 95 %
+~ Saturation au pied d’un nouveau-né de 24 h : à partir de quel chiffre s’alarmer ?
+~ Oxymétrie avant la sortie de maternité : quel seuil impose un contrôle ?
+- Moins de 97,5 % / Moins de 85 % / Moins de 60 %
+
+@ r61-v71-250-01
+= Renutrition d’un dénutri sévère : quel ion chute en premier et menace la vie ? ⇒ Phosphore
+~ Syndrome de renutrition inappropriée : quel dosage quotidien est le plus utile ?
+~ Dénutri réalimenté trop vite, faiblesse diaphragmatique : quel ion manque ?
+- Calcium / Fer / Zinc
+
+@ r61-v71-240-01
+= Coma hypoglycémique de l’adulte : combien d’ampoules de G30 de 20 mL en IV ? ⇒ 2 à 3 ampoules
+~ Glycémie à 0,30 g/L, patient inconscient perfusé : quel volume de G30 ?
+~ Hypoglycémie sévère, voie veineuse en place : quelle quantité de G30 injecter ?
+- Une ampoule de 5 mL / 8 ampoules / 15 ampoules
+
+@ r61-v71-237-01
+= Tachycardie jonctionnelle chez un asthmatique : quel médicament IV si les manœuvres vagales échouent ? ⇒ Vérapamil
+~ Adénosine contre-indiquée par un asthme : quel ralentisseur nodal choisir ?
+~ Quel inhibiteur calcique IV réduit une tachycardie jonctionnelle ?
+- Digoxine en charge / Sotalol / Lidocaïne
+
+@ r61-v71-236-01
+= Bradycardie mal tolérée : dose cumulée maximale d’atropine ? ⇒ 3 mg
+~ Atropine par bolus de 0,5 mg : à quel total s’arrêter ?
+~ Combien d’atropine au plus avant de passer à l’isoprénaline ?
+- 1 mg / 6 mg / 20 mg
+
+@ r61-v71-247-01
+= Metformine : quelle dose de départ limite les troubles digestifs ? ⇒ 500 mg par jour
+~ Diabète de type 2 débutant : comment commencer la metformine ?
+~ Prévenir la diarrhée sous metformine : par quelle dose commencer ?
+- 10 mg par jour / 4 g par jour / 100 mg par semaine
+
+@ r61-v71-247-02
+= Diabète de type 2 du sujet âgé fragile : quelle cible d’HbA1c ? ⇒ 8 % ou moins
+~ Diabétique de 84 ans polymédiqué, chutes : quel objectif d’HbA1c ?
+~ Quel objectif glycémique assouplir chez un diabétique âgé fragile ?
+- 7 % ou moins / 5,5 % ou moins / 12 % ou moins
+
+@ r61-v71-245-01
+= Insuffisance surrénale de l’adulte : quelle dose quotidienne d’hydrocortisone ? ⇒ 15 à 25 mg
+~ Maladie d’Addison équilibrée : combien d’hydrocortisone par 24 h ?
+~ Substitution glucocorticoïde de fond : quelle dose totale par jour ?
+- 5 mg / 150 mg / 40 à 60 mg
+
+@ r61-v71-213-12
+= Maladie de Biermer : quelle dose de vitamine B12 par injection ? ⇒ 1 mg
+~ Anémie mégaloblastique par défaut de facteur intrinsèque : combien par injection ?
+~ Carence en B12 à traiter en intramusculaire : quelle dose ?
+- 10 µg / 100 mg / 25 mg
+
+@ r61-v71-201-01
+= Mycophénolate mofétil : quel effet indésirable digestif est le plus fréquent ? ⇒ Diarrhée
+~ Quel trouble digestif fait souvent réduire la dose de mycophénolate ?
+~ Greffé rénal, plainte digestive depuis l’ajout du mycophénolate, coproculture stérile : quel symptôme attendre ?
+- Dysphagie / Iléus / Hoquet
+
+@ r61-v71-201-02
+= Rejet hyperaigu d’un greffon rénal : quel mécanisme ? ⇒ Anticorps préformés du receveur
+~ Que recherche le cross-match pour éviter un rejet immédiat ?
+~ Greffon qui bleuit sur la table quelques minutes après le déclampage : quel mécanisme ?
+- Dépôts de complexes immuns / Infection à CMV / Ischémie froide prolongée
+
+@ r61-v71-202-01
+= Inhibiteurs de JAK (tofacitinib, baricitinib) : quelle infection virale est nettement plus fréquente ? ⇒ Zona
+~ Contre quelle infection vacciner avant un inhibiteur de JAK ?
+~ Patiente sous baricitinib, brûlure thoracique unilatérale puis vésicules : quelle infection ?
+- Grippe / Rougeole / Mononucléose
+
+@ r61-v71-202-02
+= Fièvre et hypotension quelques jours après des CAR-T cells : quelle complication ? ⇒ Syndrome de relargage cytokinique
+~ Quelle complication précoce des CAR-T cells se manifeste par de la fièvre ?
+~ Lymphome traité par CAR-T il y a trois jours, 39,5 °C, hypotension : quelle complication ?
+- Hémolyse intravasculaire / Embolie gazeuse / Syndrome d’activation surrénalien
+
+@ r61-v71-229-01
+= PICC-line posée sans contrôle électrique : quel examen vérifie la position de son extrémité ? ⇒ Radiographie thoracique
+~ Quel examen valide un PICC avant sa première utilisation ?
+~ Antibiothérapie de six semaines par PICC posé ce matin : quel examen avant de perfuser ?
+- IRM cardiaque / Phlébographie des jambes / Échographie transœsophagienne
+
+@ r61-v71-238-07
+= Après la période néonatale, quelle cardiopathie cyanogène est la plus fréquente ? ⇒ Tétralogie de Fallot
+~ Quelle cardiopathie associe CIV, sténose pulmonaire et aorte à cheval ?
+~ Nourrisson bleu au moment des pleurs, souffle au foyer pulmonaire : quelle cardiopathie ?
+- Sténose aortique / Bicuspidie aortique / Cardiomyopathie dilatée
+
+@ r61-fa-cardioversion
+= Durée de FA au-delà de laquelle une cardioversion programmée exige une anticoagulation préalable ? ⇒ 24 heures
+~ FA sans anticoagulation : durée au-delà de laquelle une ETO précède la cardioversion ?
+~ Cardioverser une FA sans ETO ni anticoagulation préalable : durée maximale ?
+~ FA et risque de thrombus : seuil de durée, ESC 2024 ?

@@ -1287,3 +1287,10 @@ C(Carte("v70-104-54", "104-15", "imagerie", "SEP", "unique", 7,
     "Imagerie",
     "Trois vertèbres ou plus : neuromyélite optique.",
     ("Critères de McDonald 2017", "https://doi.org/10.1016/S1474-4422(17)30470-2"), saisie=unique("+Moins de deux vertèbres", "Plus de trois vertèbres", "Toute la moelle", "Cinq vertèbres")))
+C(Carte("v71-104-01", "104-12", "complications", "Natalizumab", "unique", 7,
+    "Sclérose en plaques sous natalizumab : quelle infection cérébrale opportuniste redouter ?",
+    ["Leucoencéphalopathie multifocale progressive"],
+    ["Virus JC", "Troubles cognitifs ou visuels nouveaux"],
+    "Complication",
+    "Le virus JC se réactive sous natalizumab. La sérologie JC, la durée du traitement et un traitement immunosuppresseur antérieur estiment le risque.",
+    ("HAS · Guide ALD sclérose en plaques", "https://www.has-sante.fr"), saisie=unique("+Leucoencéphalopathie multifocale progressive", "Toxoplasmose cérébrale", "Neurosyphilis", "Abcès à pyogènes")))

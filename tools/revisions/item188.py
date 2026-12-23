@@ -1794,3 +1794,17 @@ C(Carte("v71-188-09", "188-17", "medicaments", "Asthme", "unique", 7,
     "Cible",
     "La dose dépend du poids et du taux d’IgE totales.",
     ("GINA 2025 · Guide de poche", "https://ginasthma.org/wp-content/uploads/2025/11/GINA-Summary-Guide-2025-WEB_FINAL-WMS.pdf"), saisie=unique("+IgE", "IL-5", "TNF alpha", "IL-17")))
+C(Carte("v71-188-10", "188-20", "medicaments", "Magnésium dans l’asthme", "unique", 7,
+    "Asthme aigu grave malgré les nébulisations : quelle quantité de sulfate de magnésium IV ?",
+    ["2 g"],
+    ["En 20 minutes", "Dose unique"],
+    "Dose",
+    "2 g IV en 20 minutes chez l’adulte, 40 à 50 mg/kg chez l’enfant (maximum 2 g).",
+    ("GINA, 2025", "https://ginasthma.org/"), saisie=unique("+2 g", "20 g", "200 mg", "50 mg")))
+C(Carte("v71-188-11", "188-20", "medicaments", "Salbutamol de l’enfant", "unique", 7,
+    "Crise d’asthme de l’enfant : combien de bouffées de salbutamol par prise ?",
+    ["1 bouffée pour 2 kg"],
+    ["Maximum 10", "Chambre d’inhalation"],
+    "Dose",
+    "Une bouffée de 100 µg pour 2 kg, sans dépasser 10 bouffées, toutes les 20 minutes pendant 1 heure, puis évaluer.",
+    ("GINA · Stratégie internationale asthme (2026)", "https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf"), saisie=unique("+1 bouffée pour 2 kg", "1 bouffée quel que soit le poids", "1 bouffée par kg", "1 bouffée pour 10 kg")))

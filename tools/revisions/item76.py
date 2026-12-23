@@ -1227,3 +1227,10 @@ C(Carte("v70-076-35", "076-19", "sante-publique", "Alcool", "unique", 7,
     "Santé publique",
     "Alateen pour les adolescents.",
     ("SFA · Mésusage de l’alcool : dépistage, diagnostic et traitement", "https://santepubliquefrance.fr/content/download/103886/1692014?version=2"), saisie=unique("+Al-Anon", "CAARUD", "CJC", "Narcotiques anonymes")))
+C(Carte("v71-076-01", "076-07", "seuils", "Delirium tremens", "unique", 6,
+    "Sevrage alcoolique : combien de temps après le dernier verre survient le delirium tremens ?",
+    ["48 à 72 heures"],
+    ["Confusion et hallucinations", "Sueurs et tremblements"],
+    "Délai",
+    "Les premiers signes de sevrage apparaissent dès 6 à 24 heures ; le delirium tremens survient en général entre 48 et 72 heures.",
+    ("SFA · Mésusage de l’alcool : dépistage, diagnostic et traitement", "https://santepubliquefrance.fr/content/download/103886/1692014?version=2"), saisie=unique("+48 à 72 heures", "1 à 2 heures", "7 à 10 jours", "3 à 4 semaines")))

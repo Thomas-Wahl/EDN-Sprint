@@ -309,3 +309,10 @@ C(Carte("v70-126-03", "126-02", "mecanismes", "Érection", "unique", 7,
     "Mécanisme",
     "Éjaculation : sympathique thoracolombaire.",
     ("Collège français des urologues · Référentiel, item 126 Trouble de l’érection", "https://www.urofrance.org"), saisie=unique("+S2 à S4", "C5 à T1", "T4 à T6", "L1 à L2")))
+C(Carte("v71-126-01", "126-07", "complications", "Érection et cœur", "unique", 6,
+    "Dysfonction érectile après 50 ans : quelle maladie peut-elle précéder de quelques années ?",
+    ["Maladie coronaire"],
+    ["Facteurs de risque vasculaire", "Dysfonction endothéliale"],
+    "Maladie",
+    "Les artères péniennes, plus fines, souffrent avant les coronaires. Il faut évaluer le risque cardiovasculaire avant de traiter.",
+    ("AFU · Recommandations de prise en charge de la dysfonction érectile", "https://www.urofrance.org"), saisie=unique("+Maladie coronaire", "Maladie de Parkinson", "Cancer du rein", "Polyarthrite rhumatoïde")))

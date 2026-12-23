@@ -239,3 +239,10 @@ C(Carte("v70-229-08", "229-06", "sante-publique", "Cathéter central", "unique",
     "Santé publique",
     "Thromboses aussi.",
     ("SF2H · Bonnes pratiques et gestion des risques associés au PICC et aux cathéters centraux (2013)", "https://www.sf2h.net"), saisie=unique("+Fémoral", "Sous-clavier", "Jugulaire interne", "Brachial")))
+C(Carte("v71-229-01", "229-06", "imagerie", "PICC-line", "unique", 6,
+    "PICC-line posée sans contrôle électrique : quel examen vérifie la position de son extrémité ?",
+    ["Radiographie thoracique"],
+    ["Jonction veine cave et atrium droit", "Avant la première perfusion"],
+    "Examen",
+    "L’extrémité doit se trouver à la jonction entre la veine cave supérieure et l’atrium droit.",
+    ("SF2H · Bonnes pratiques et gestion des risques associés au PICC et aux cathéters centraux (2013)", "https://www.sf2h.net"), saisie=unique("+Radiographie thoracique", "Scanner abdominal", "Échographie du bras", "Scintigraphie")))

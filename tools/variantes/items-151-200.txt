@@ -26375,7 +26375,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 - Port d’un tampon / Fumer pendant les règles / Âge supérieur à 40 ans
 
 @ r61-zoo-lyme-ttt
-= Traitement de première intention d’un érythème migrant isolé chez l’adulte ? ⇒ Doxycycline pendant 7 jours
+= Traitement de première intention d’un érythème migrant isolé chez l’adulte ? ⇒ Doxycycline pendant 10 jours
 ~ Érythème migrant : quel antibiotique, combien de temps ?
 ~ Lyme débutant de l’adulte : que prescrire ?
 - Azithromycine pendant 1 mois / Amoxicilline pendant 3 jours / Doxycycline pendant 3 mois
@@ -26781,7 +26781,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quels effets a la rifampicine sur les autres traitements ?
 
 @ lot-181-04
-= Produits de santé relevant de l’ANSM ? ⇒ Médicaments ; Dispositifs médicaux ; Produits cosmétiques ; Réactifs de diagnostic in vitro
+= Produits de santé relevant de l’ANSM ? ⇒ Médicaments ; Dispositifs médicaux ; Réactifs de diagnostic in vitro ; Produits sanguins labiles
 ~ De quels produits s’occupe l’ANSM ?
 ~ Compétence de l’ANSM : quels produits de santé ?
 
@@ -27451,7 +27451,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Cas infectieux étranges : quels indices de malveillance ?
 
 @ r61-zoo-o-lym2
-= Érythème migrant : alternatives à la doxycycline ? ⇒ Amoxicilline 14 jours ; Azithromycine 7 jours
+= Érythème migrant : alternatives à la doxycycline ? ⇒ Amoxicilline 14 jours ; Azithromycine 5 jours
 ~ Lyme cutané débutant sans doxycycline : que prescrire ?
 ~ Érythème migrant : quels autres antibiotiques ?
 
@@ -30458,7 +30458,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 - Passage transcutané / Translocation digestive / Inoculation par cathéter
 
 @ r61-zoo-o-lym1
-= Érythème migrant isolé de l’adulte (SPILF 2019) : traitement ? ⇒ Doxycycline 7 jours
+= Érythème migrant isolé de l’adulte (HAS 2025) : traitement ? ⇒ Doxycycline 10 jours
 ~ Lyme au stade d’érythème migrant : quel antibiotique ?
 ~ Érythème migrant : molécule et durée ?
 - Ciprofloxacine 3 jours / Pénicilline G IV 14 jours / Doxycycline 2 mois
@@ -31002,3 +31002,255 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Lettre poudreuse, puis fièvre et médiastin élargi : maladie ?
 ~ Quelle infection par spores élargit le médiastin ?
 - Tularémie cutanée / Coqueluche / Botulisme
+
+@ r61-v71-165-01
+= Oreillons, douleur épigastrique et vomissements : quelle complication ? ⇒ Pancréatite
+~ Parotidite puis épigastralgie : quel organe est touché ?
+~ Quelle complication abdominale des oreillons chercher ?
+- Cholécystite / Colite aiguë / Perforation digestive
+
+@ r61-v71-165-02
+= Rattrapage du ROR : quelle situation le contre-indique ? ⇒ Grossesse
+~ Femme de 25 ans non vaccinée : quand ne pas injecter le ROR ?
+~ Pourquoi vérifier la date des dernières règles avant un ROR ?
+- Asthme / Âge supérieur à 30 ans / Antécédent de rougeole
+
+@ r61-v71-188-10
+= Asthme aigu grave malgré les nébulisations : quelle quantité de sulfate de magnésium IV ? ⇒ 2 g
+~ Crise d’asthme résistant aux nébulisations : combien de magnésium perfuser ?
+~ Quelle dose de magnésium en 20 minutes dans une crise d’asthme grave ?
+- 10 g / 100 mg / 15 g
+
+@ r61-v71-161-11
+= Cystite aiguë simple : quelle dose de fosfomycine-trométamol ? ⇒ 3 g en une prise
+~ Brûlures mictionnelles isolées, bandelette positive : quelle posologie de fosfomycine ?
+~ Traitement minute de la cystite : combien de grammes ?
+- 200 mg deux fois par jour / 1 g en une prise / 3 g par jour pendant 10 jours
+
+@ r61-v71-154-01
+= Pneumonie communautaire ambulatoire : quelle posologie d’amoxicilline chez l’adulte ? ⇒ 1 g trois fois par jour
+~ Pneumonie franche lobaire aiguë d’un adulte sain : comment prescrire l’amoxicilline ?
+~ Adulte jeune, foyer de crépitants, sans gravité : quelle dose d’amoxicilline ?
+- 1 g par jour / 12 g par jour IV / 500 mg deux fois par jour
+
+@ r61-v71-154-02
+= Légionellose grave : quelle classe d’antibiotiques en première intention ? ⇒ Fluoroquinolone
+~ Antigénurie Legionella positive en réanimation : quel type d’antibiotique ?
+~ Pneumonie à Legionella avec détresse respiratoire : quelle famille choisir ?
+- Nitro-imidazolé / Fosfomycine / Lincosamide
+
+@ r61-v71-173-01
+= Érythème migrant de l’enfant : à partir de quel poids la doxycycline est-elle privilégiée ? ⇒ 20 kg
+~ Piqûre de tique et anneau rouge à 6 ans : quel poids fait choisir la doxycycline ?
+~ Lyme cutané de l’enfant : au-dessus de quel poids abandonner l’amoxicilline ?
+- 10 kg / 50 kg / 35 kg
+
+@ r61-v71-173-02
+= Arthrite de Lyme : quelle durée de doxycycline ? ⇒ 28 jours
+~ Gros genou récidivant, sérologie de Lyme fortement positive : combien de temps traiter ?
+~ Atteinte articulaire de la borréliose : quelle durée d’antibiotique ?
+- 5 jours / 3 mois / 1 an
+
+@ r61-v71-162-01
+= Vaginose bactérienne : quel score lit-on sur le frottis coloré au Gram ? ⇒ Score de Nugent
+~ Flore vaginale déséquilibrée : quel score microscopique ?
+~ Quel score va de 0 à 10 et compte les lactobacilles vaginaux ?
+- Score d’Apgar / Score de Ferriman / Score de Wells
+
+@ r61-v71-168-01
+= Zona après 50 ans : quelle posologie de valaciclovir ? ⇒ 1 g trois fois par jour
+~ Éruption thoracique en bande depuis 24 h à 68 ans : quelle dose d’antiviral ?
+~ Zona ophtalmique de l’adulte : combien de valaciclovir ?
+- 250 mg deux fois par jour / 1 g par jour / 4 g deux fois par jour
+
+@ r61-v71-171-01
+= Gale commune : quelle dose d’ivermectine par prise ? ⇒ 200 µg/kg
+~ Prurit nocturne familial et sillons : combien d’ivermectine par kilo ?
+~ Traitement oral de la gale : quelle posologie ?
+- 50 mg/kg / 1 mg/kg / 10 µg/kg
+
+@ r61-v71-164-01
+= Scarlatine : quelle durée d’éviction après le début de l’antibiotique ? ⇒ 2 jours
+~ Enfant scarlatineux sous amoxicilline : quand retourne-t-il à l’école ?
+~ Angine streptococcique avec éruption granitée : combien de temps garder l’enfant à la maison ?
+- 7 jours / 14 jours / 1 mois
+
+@ r61-v71-198-01
+= Goutte : à quelle dose débuter l’allopurinol ? ⇒ 50 à 100 mg par jour
+~ Deuxième accès goutteux : quelle posologie initiale d’allopurinol ?
+~ Pourquoi commencer bas l’allopurinol : quelle première dose ?
+- 400 mg par jour / 10 mg par semaine / 800 mg par jour
+
+@ r61-v71-195-01
+= Pseudopolyarthrite rhizomélique isolée : quelle dose de prednisone au départ ? ⇒ 0,2 à 0,3 mg/kg/j
+~ Raideur des ceintures à 74 ans, sans signe céphalique : combien de prednisone ?
+~ PPR sans artérite : quelle posologie de corticoïde ?
+- 0,5 à 0,7 mg/kg/j / 1,5 mg/kg/j / 0,05 mg/kg/j
+
+@ r61-v71-187-01
+= Dermocorticoïde : combien de grammes contient une unité phalangette ? ⇒ 0,5 g
+~ Quantité de crème sur la dernière phalange de l’index : quel poids ?
+~ Eczéma étendu à quatre paumes, deux phalangettes par jour : combien pèse chacune ?
+- 2 g / 0,1 g / 3 g
+
+@ r61-v71-188-11
+= Crise d’asthme de l’enfant : combien de bouffées de salbutamol par prise ? ⇒ 1 bouffée pour 2 kg
+~ Enfant de 12 kg qui siffle : comment calculer le nombre de bouffées ?
+~ Salbutamol en chambre d’inhalation dans une crise : quelle règle selon le poids ?
+- 2 bouffées par kg / 1 bouffée pour 20 kg / 2 bouffées au total
+
+@ r61-v71-192-01
+= Dermatomyosite de l’adulte : quelle maladie associée rechercher dès le diagnostic ? ⇒ Cancer
+~ Que dépister chez un adulte atteint de dermatomyosite ?
+~ Papules de Gottron et déficit des ceintures à 62 ans : quel bilan étiologique prioritaire ?
+- Diabète / Hépatite auto-immune / Hyperthyroïdie
+
+@ r61-v71-194-01
+= Syndrome des antiphospholipides avec thrombose : quel anticoagulant au long cours ? ⇒ Antivitamine K
+~ Quelle famille d’anticoagulants préférer dans le SAPL thrombotique ?
+~ Thrombose veineuse, triple positivité des antiphospholipides : quel relais oral après l’héparine ?
+- Apixaban / Aspirine seule / Édoxaban
+
+@ r61-v71-193-01
+= Périartérite noueuse : quelle sérologie virale demander systématiquement ? ⇒ Hépatite B
+~ Quel virus est classiquement associé à la périartérite noueuse ?
+~ Mononévrite multiple, HTA récente, microanévrismes rénaux : quelle infection virale rechercher ?
+- Hépatite A / Rougeole / Virus d’Epstein-Barr
+
+@ r61-v71-168-02
+= Adulte non immunisé exposé à la varicelle : sous combien de jours le vacciner ? ⇒ 3 jours
+~ Contage de varicelle : dans quel délai le vaccin reste-t-il utile ?
+~ Infirmier sans antécédent de varicelle, exposé ce matin : combien de jours pour le vacciner ?
+- 14 jours / 7 jours / 28 jours
+
+@ r61-v71-159-01
+= Isoniazide chez un patient dénutri : quelle vitamine prévient la neuropathie ? ⇒ Vitamine B6
+~ Quelle vitamine associer à l’isoniazide en cas de dénutrition ?
+~ Tuberculose chez un patient dépendant à l’alcool, fourmillements des pieds sous traitement : quelle vitamine manque ?
+- Vitamine C / Vitamine B9 / Vitamine A
+
+@ r61-v71-173-03
+= Leptospirose : quel animal est le principal réservoir ? ⇒ Rat
+~ Quel animal contamine l’eau douce en leptospires ?
+~ Ictère fébrile et insuffisance rénale après du canoë : quel animal réservoir incriminer ?
+- Chauve-souris / Hérisson / Tique
+
+@ r61-v71-173-04
+= Tularémie : quel gibier contamine classiquement le chasseur ? ⇒ Lièvre
+~ Dépecer quel animal expose à la tularémie ?
+~ Chasseur, ulcération du doigt et adénopathie épitrochléenne : quel gibier a-t-il manipulé ?
+- Chevreuil / Perdrix / Renard
+
+@ r61-v71-173-05
+= Fièvre Q : quels animaux d’élevage sont le principal réservoir ? ⇒ Chèvres et moutons
+~ Quel élevage expose à Coxiella burnetii ?
+~ Pneumopathie et hépatite fébriles chez un éleveur en période de mise bas : quels animaux ?
+- Bovins et poissons / Lapins et lièvres / Chiens et chats
+
+@ r61-v71-175-01
+= Fièvre jaune : quelle est la durée de validité du certificat international de vaccination ? ⇒ À vie
+~ Vaccin contre la fièvre jaune : combien de temps le certificat reste-t-il valable ?
+~ Voyageur vacciné contre la fièvre jaune en 2004, départ en Guyane : quelle validité du certificat ?
+- 3 ans / 20 ans / 6 mois
+
+@ r61-v71-175-02
+= Dengue : à quel moment surveiller la fuite plasmatique ? ⇒ À la chute de la fièvre
+~ À quel moment la dengue peut-elle devenir grave ?
+~ Retour des Antilles, dengue confirmée, fébrile depuis deux jours : quand débutera la phase critique ?
+- Un mois plus tard / Pendant l’incubation / À l’apparition des premiers frissons
+
+@ r61-v71-178-01
+= Chikungunya : quelle est la séquelle la plus fréquente ? ⇒ Arthralgies chroniques
+~ Quelle séquelle laisse souvent une infection à chikungunya ?
+~ Retour de La Réunion il y a six mois, chikungunya guéri : quelle plainte persiste souvent ?
+- Cécité / Épilepsie / Dilatation des bronches
+
+@ r61-v71-178-02
+= Infection à Zika pendant la grossesse : quelle malformation fœtale redouter ? ⇒ Microcéphalie
+~ Quelle anomalie cérébrale fœtale le virus Zika provoque-t-il ?
+~ Enceinte de 16 semaines, retour d’une zone de Zika : que cherche l’échographie en priorité ?
+- Omphalocèle / Agénésie rénale / Pied bot
+
+@ r61-v71-169-01
+= Méningite à cryptocoque : quelle coloration du LCR montre la capsule ? ⇒ Encre de Chine
+~ Que mélanger au LCR pour voir un cryptocoque au microscope ?
+~ VIH à 40 CD4, céphalées fébriles : quelle préparation du LCR demander pour un champignon ?
+- Giemsa / Acide périodique de Schiff / Safranine
+
+@ r61-v71-178-03
+= Ebola : pendant combien de jours surveiller une personne exposée ? ⇒ 21 jours
+~ Quelle est la durée maximale d’incubation d’Ebola ?
+~ Soignant exposé à Ebola, asymptomatique : combien de temps dure sa surveillance ?
+- 5 jours / 14 jours / 90 jours
+
+@ r61-v71-178-04
+= MERS-CoV : quel animal transmet le virus à l’homme ? ⇒ Dromadaire
+~ Contact avec quel animal expose au MERS-CoV ?
+~ Pneumopathie grave au retour d’Arabie saoudite, visite d’une ferme : quel animal suspecter ?
+- Buffle / Autruche / Singe vert
+
+@ r61-v71-180-01
+= Rejet d’iode radioactif après un accident nucléaire : quel comprimé protège la thyroïde ? ⇒ Iodure de potassium
+~ Que prendre, sur consigne, pour protéger sa thyroïde lors d’un accident nucléaire ?
+~ Famille vivant à 8 km d’une centrale, alerte nucléaire : quel comprimé gardé à domicile ?
+- Acide folique / Sélénium / Propylthiouracile
+
+@ r61-v71-189-01
+= Maladie de Bruton : quelles cellules manquent dans le sang ? ⇒ Lymphocytes B
+~ Quelle lignée est absente dans l’agammaglobulinémie liée à l’X ?
+~ Garçon de 10 mois, otites et pneumonies répétées, amygdales absentes : quelles cellules manquent ?
+- Polynucléaires éosinophiles / Lymphocytes NK / Mastocytes
+
+@ r61-v71-189-02
+= Syndrome de DiGeorge : quelle délétion chromosomique ? ⇒ 22q11
+~ Quelle microdélétion associe cardiopathie, hypocalcémie et thymus absent ?
+~ Nouveau-né, tronc artériel commun et convulsions hypocalcémiques : quelle région chromosomique étudier ?
+- 4p / 17p11 / 11p13
+
+@ r61-v71-189-03
+= Déficit immunitaire combiné sévère du nourrisson : quelle anomalie de l’hémogramme alerte ? ⇒ Lymphopénie
+~ Quel signe de l’hémogramme fait suspecter un DICS avant un an ?
+~ Nourrisson de 3 mois, muguet, diarrhée et cassure pondérale : quelle anomalie sanguine chercher ?
+- Hyperplaquettose / Macrocytose / Basophilie
+
+@ r61-v71-189-04
+= Granulomatose septique chronique : quelle fonction du polynucléaire est déficiente ? ⇒ Explosion oxydative
+~ Que mesure le test à la dihydrorhodamine d’un polynucléaire ?
+~ Garçon, abcès hépatiques à staphylocoque et aspergillose pulmonaire : quelle fonction phagocytaire explorer ?
+- Mobilité / Production d’histamine / Sécrétion d’interféron alpha
+
+@ r61-v71-190-01
+= Maladie de Still de l’adulte : quel dosage sanguin est très évocateur ? ⇒ Ferritine glyquée
+~ Quel dosage s’effondre sous 20 % dans la maladie de Still ?
+~ Fièvre à 40 °C chaque soir, éruption fugace, arthralgies, hémocultures négatives : quel dosage demander ?
+- Enzyme de conversion / Fer sérique / Bêta-2 microglobuline
+
+@ r61-v71-190-02
+= Fièvre méditerranéenne familiale : quel traitement de fond prévient les crises et l’amylose ? ⇒ Colchicine
+~ Quel médicament quotidien protège de l’amylose dans la fièvre méditerranéenne familiale ?
+~ Accès fébriles et douleurs abdominales de 48 heures depuis l’enfance, origine arménienne : quel traitement ?
+- Méthotrexate / Hydroxychloroquine / Paracétamol
+
+@ r61-v71-189-05
+= Lymphome B survenant après une greffe d’organe : quel virus est le plus souvent en cause ? ⇒ Virus d’Epstein-Barr
+~ Quel virus provoque le syndrome lymphoprolifératif post-greffe ?
+~ Greffé cardiaque, masse ganglionnaire à six mois, donneur séropositif, receveur séronégatif : quel virus ?
+- Virus BK / Virus de l’hépatite E / HHV-6
+
+@ lot-181-15
+= Agence en charge de la vigilance des produits de tatouage ? ⇒ Anses
+~ Réaction à une encre de tatouage : quelle agence recueille le signalement ?
+~ Tatouvigilance : quelle agence depuis 2024 ?
+- DGCCRF / HAS / Agence européenne des médicaments
+
+@ r61-secs-a-cos2
+= Effet indésirable grave d’un cosmétique : à qui déclarer ? ⇒ Anses
+~ Brûlure par une teinture capillaire : quelle agence prévenir ?
+~ Cosmétovigilance : quelle agence depuis 2024 ?
+- Santé publique France / HAS / DGCCRF
+
+@ r61-secs-a-tat3
+= Vigilance des produits de tatouage : autorité ? ⇒ Anses
+~ Tatouvigilance : qui l’assure depuis 2024 ?
+~ Encre de tatouage mal tolérée : autorité chargée de la vigilance ?
+- Santé publique France / DGCCRF / Ordre des médecins

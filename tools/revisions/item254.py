@@ -228,3 +228,10 @@ C(Carte("v70-254-06", "254-03", "sante-publique", "Nutrition et grossesse", "uni
     "Quantité",
     "Jusqu’à 10 SA.",
     ("CNGOF · Référentiel de gynécologie-obstétrique, item 254 Besoins nutritionnels de la femme enceinte", "https://www.cngof.fr"), saisie=unique("+5 mg", "0,4 mg", "0,1 mg", "0,04 mg")))
+C(Carte("v71-254-01", "254-03", "medicaments", "Folates avant la conception", "unique", 5,
+    "Acide folique avant la conception, sans antécédent particulier : quelle dose par jour ?",
+    ["400 µg"],
+    ["Un mois avant, trois mois après", "Fermeture du tube neural"],
+    "Dose",
+    "Dose portée à 5 mg par jour en cas d’antécédent d’anomalie de fermeture du tube neural ou d’antiépileptique.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique, item 254 Besoins nutritionnels de la femme enceinte", "https://www.cngof.fr"), saisie=unique("+400 µg", "40 µg", "5 mg", "50 mg")))

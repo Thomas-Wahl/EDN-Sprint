@@ -579,3 +579,10 @@ C(Carte("v70-250-19", "250-09", "complications", "Nutrition", "unique", 7,
     "Repère",
     "Site jéjunal si gastroparésie.",
     ("Collège des enseignants de nutrition (CEN) · Référentiel, item 250 ; SFNCM, syndrome de renutrition inappropriée", "https://www.sfncm.org"), saisie=unique("+Inhalation", "Hémoptysie", "Asthme", "Fibrose")))
+C(Carte("v71-250-01", "250-10", "complications", "Phosphore et renutrition", "unique", 6,
+    "Renutrition d’un dénutri sévère : quel ion chute en premier et menace la vie ?",
+    ["Phosphore"],
+    ["Insuline", "Premiers jours"],
+    "Biologie",
+    "L’insuline fait entrer phosphore, potassium et magnésium dans les cellules : arythmie, détresse respiratoire. Doser chaque jour la première semaine.",
+    ("HAS-FFN 2019 · Diagnostic de la dénutrition de l’enfant et de l’adulte", "https://www.has-sante.fr"), saisie=unique("+Phosphore", "Sodium", "Chlore", "Bicarbonate")))

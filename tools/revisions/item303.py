@@ -485,3 +485,17 @@ C(Carte("v70-303-07", "303-12", "signes", "Tumeurs de l’estomac", "unique", 7,
     "Sémiologie",
     "Écho-endoscopie avec ponction.",
     ("TNCD · Thésaurus national de cancérologie digestive, cancer de l’estomac", "https://www.snfge.org/tncd"), saisie=unique("+GIST", "Linite", "Lymphome du MALT", "Carcinoïde")))
+C(Carte("v71-303-01", "303-03", "mecanismes", "Cancer gastrique familial", "unique", 8,
+    "Cancer gastrique diffus héréditaire : quel gène est muté ?",
+    ["CDH1"],
+    ["E-cadhérine", "Cancer lobulaire du sein"],
+    "Gène",
+    "La mutation expose aussi au cancer lobulaire du sein. Une gastrectomie prophylactique est discutée chez l’adulte porteur.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 303 Tumeurs de l’estomac", "https://www.snfge.org"), saisie=unique("+CDH1", "BRCA1", "MLH1", "APC")))
+C(Carte("v71-303-02", "303-07", "mecanismes", "Tumeur stromale", "unique", 7,
+    "Tumeur stromale gastro-intestinale : quel gène est le plus souvent muté ?",
+    ["KIT"],
+    ["Marqueur CD117", "Réponse à l’imatinib"],
+    "Gène",
+    "La mutation de KIT, plus rarement de PDGFRA, active en permanence un récepteur à activité tyrosine kinase, cible de l’imatinib.",
+    ("TNCD · Thésaurus national de cancérologie digestive, cancer de l’estomac", "https://www.snfge.org/tncd"), saisie=unique("+KIT", "KRAS", "HER2", "RET")))

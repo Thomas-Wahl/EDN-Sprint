@@ -973,3 +973,10 @@ C(Carte("v70-106-25", "106-11", "etiologies", "Syndrome parkinsonien", "unique",
     "Étiologie",
     "Régresse en quelques mois après l’arrêt.",
     ("ANSM · Médicaments et syndromes parkinsoniens", "https://ansm.sante.fr"), saisie=unique("+Parkinsonisme réversible", "Hémiplégie", "Myopathie", "Dystonie définitive")))
+C(Carte("v71-106-01", "106-08", "complications", "Agonistes dopaminergiques", "unique", 6,
+    "Agoniste dopaminergique : quel trouble du comportement rechercher à chaque consultation ?",
+    ["Trouble du contrôle des impulsions"],
+    ["Jeu d’argent", "Achats compulsifs"],
+    "Effet",
+    "Jeu pathologique, hypersexualité, achats et prises alimentaires compulsifs : prévenir le patient et l’entourage, puis réduire ou arrêter l’agoniste.",
+    ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Trouble du contrôle des impulsions", "Trouble obsessionnel de lavage", "Mutisme akinétique", "Phobie sociale")))

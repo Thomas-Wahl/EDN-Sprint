@@ -253,3 +253,24 @@ C(Carte("v70-276-01", "276-06", "sante-publique", "Biopsie hépatique", "unique"
     "Santé publique",
     "Pas de brèche capsulaire.",
     ("AFEF · Recommandations sur la biopsie hépatique ; EASL · Lésions hépatiques focales (2016) et CHC (2018)", "https://afef.asso.fr"), saisie=unique("+Transjugulaire", "Percutanée intercostale", "Coloscopique", "Transgastrique")))
+C(Carte("v71-276-01", "276-05", "imagerie", "Angiome hépatique", "unique", 6,
+    "Nodule hépatique très hyperintense en T2, prise de contraste en mottes périphériques : quel diagnostic ?",
+    ["Hémangiome"],
+    ["Remplissage centripète", "Bénin"],
+    "Imagerie",
+    "Tumeur bénigne du foie la plus fréquente : ni biopsie, ni surveillance si l’aspect est typique.",
+    ("AFEF · Recommandations sur la biopsie hépatique ; EASL · Lésions hépatiques focales (2016) et CHC (2018)", "https://afef.asso.fr"), saisie=unique("+Hémangiome", "Adénome", "Métastase", "Carcinome hépatocellulaire")))
+C(Carte("v71-276-02", "276-05", "germes", "Abcès hépatique", "unique", 6,
+    "Fièvre, douleur hépatique, collection au scanner, retour des tropiques : quel parasite évoquer ?",
+    ["Entamoeba histolytica"],
+    ["Sérologie", "Pus chocolat"],
+    "Germe",
+    "Abcès amibien : sérologie presque toujours positive, métronidazole, puis tilbroquinol ou paromomycine contre les kystes.",
+    ("AFEF · Recommandations sur la biopsie hépatique ; EASL · Lésions hépatiques focales (2016) et CHC (2018)", "https://afef.asso.fr"), saisie=unique("+Entamoeba histolytica", "Giardia intestinalis", "Taenia saginata", "Ascaris lumbricoides")))
+C(Carte("v71-276-03", "276-04", "signes", "Reflux hépatojugulaire", "unique", 4,
+    "Foie cardiaque : que devient l’hépatomégalie sous diurétiques ?",
+    ["Elle régresse"],
+    ["Foie « accordéon »", "Congestion"],
+    "Évolution",
+    "Hépatomégalie lisse, sensible, avec reflux hépatojugulaire, qui diminue avec la congestion : « foie accordéon ».",
+    ("CDU-HGE · Référentiel, item 276 Hépatomégalie et masse abdominale", "https://www.snfge.org"), saisie=unique("+Elle régresse", "Elle durcit", "Elle se calcifie", "Elle devient nodulaire")))

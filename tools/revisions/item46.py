@@ -198,3 +198,17 @@ C(Carte("v70-046-02", "046-04", "mecanismes", "Génétique", "unique", 7,
     "Mécanisme",
     "PCR dédiée.",
     ("Plan France médecine génomique 2025", "https://pfmg2025.aviesan.fr"), saisie=unique("+Expansions de triplets", "Substitutions", "Petites insertions", "Mutations faux-sens")))
+C(Carte("v71-046-01", "046-03", "mecanismes", "Carbamazépine et HLA", "unique", 8,
+    "Carbamazépine chez un patient d’origine chinoise ou thaïlandaise : quel allèle rechercher ?",
+    ["HLA-B*15:02"],
+    ["Risque de Lyell", "Avant la première prise"],
+    "Allèle",
+    "Les porteurs ont un risque très augmenté de syndrome de Stevens-Johnson ou de Lyell sous carbamazépine.",
+    ("Collège national des enseignants et praticiens de génétique médicale · Référentiel, item 46 Médecine génomique", "https://www.sfgm.fr"), saisie=unique("+HLA-B*15:02", "HLA-B27", "HLA-DQ2", "HLA-DR4")))
+C(Carte("v71-046-02", "046-03", "mecanismes", "Irinotécan", "unique", 8,
+    "Irinotécan : quel gène expose à une toxicité sévère en cas de variant homozygote ?",
+    ["UGT1A1"],
+    ["Neutropénie et diarrhée", "Maladie de Gilbert"],
+    "Gène",
+    "UGT1A1 inactive le métabolite actif SN-38 par glucuronoconjugaison. Le même gène est en cause dans la maladie de Gilbert.",
+    ("Collège national des enseignants et praticiens de génétique médicale · Référentiel, item 46 Médecine génomique", "https://www.sfgm.fr"), saisie=unique("+UGT1A1", "DPYD", "TPMT", "BRCA2")))

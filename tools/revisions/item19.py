@@ -349,3 +349,10 @@ C(Carte("v70-019-08", "019-13", "sante-publique", "Assurance maladie", "unique",
     "Nombre",
     "AT-MP : aucune.",
     ("Assurance maladie · ameli.fr : participation forfaitaire, franchises, ALD, parcours de soins", "https://www.ameli.fr"), saisie=unique("+3", "7", "1", "15")))
+C(Carte("v71-019-01", "019-13", "seuils", "Pension d’invalidité", "unique", 8,
+    "Pension d’invalidité : quelle réduction de la capacité de travail ou de gain exige-t-on ?",
+    ["Au moins deux tiers"],
+    ["Avant l’âge de la retraite", "Médecin-conseil"],
+    "Seuil",
+    "La capacité de travail ou de gain doit être réduite d’au moins 66 %. Trois catégories selon la possibilité de travailler et le besoin d’une tierce personne.",
+    ("Assurance maladie · ameli.fr : participation forfaitaire, franchises, ALD, parcours de soins", "https://www.ameli.fr"), saisie=unique("+Au moins deux tiers", "Au moins un quart", "Au moins un tiers", "Au moins 90 %")))

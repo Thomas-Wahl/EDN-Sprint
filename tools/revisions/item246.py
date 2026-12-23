@@ -273,3 +273,17 @@ C(Carte("v70-246-03", "246-06", "medicaments", "Gynécomastie", "unique", 7,
     "Repère",
     "IPP : cas rares.",
     ("CEEDMM · Référentiel d’endocrinologie, item 246 Gynécomastie", "https://www.sfendocrino.org"), saisie=unique("+Cimétidine", "Oméprazole", "Sucralfate", "Alginate")))
+C(Carte("v71-246-01", "246-06", "medicaments", "Finastéride et sein", "unique", 5,
+    "Homme traité pour une hypertrophie bénigne de prostate, gynécomastie : quel médicament en cause ?",
+    ["Finastéride"],
+    ["5-alpha-réductase", "Testostérone"],
+    "Médicament",
+    "Les inhibiteurs de la 5-alpha-réductase bloquent la conversion en DHT ; plus de testostérone est aromatisée en œstradiol.",
+    ("CEEDMM · Référentiel d’endocrinologie, item 246 Gynécomastie", "https://www.sfendocrino.org"), saisie=unique("+Finastéride", "Tamsulosine", "Tadalafil", "Oxybutynine")))
+C(Carte("v71-246-02", "246-03", "seuils", "Taille d’une gynécomastie", "unique", 7,
+    "Gynécomastie : quel diamètre glandulaire minimal à la palpation ?",
+    ["2 cm"],
+    ["Disque rétro-aréolaire", "Pince entre deux doigts"],
+    "Mesure",
+    "On parle de gynécomastie dès 2 cm de tissu glandulaire ; moins de 2 cm est banal chez l’homme adulte.",
+    ("CEEDMM · Référentiel d’endocrinologie, item 246 Gynécomastie", "https://www.sfendocrino.org"), saisie=unique("+2 cm", "5 mm", "8 cm", "10 cm")))

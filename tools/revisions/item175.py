@@ -697,3 +697,17 @@ C(Carte("v70-175-13", "175-19", "medicaments", "Dermatoses d’importation", "un
     "Repère",
     "Prévention : chaussures, serviette.",
     ("CMIT · E. Pilly, item 175 Voyage en pays tropical", "https://www.infectiologie.com"), saisie=unique("+Ivermectine en dose unique", "Praziquantel", "Terbinafine", "Doxycycline")))
+C(Carte("v71-175-01", "175-05", "seuils", "Certificat antiamaril", "unique", 7,
+    "Fièvre jaune : quelle est la durée de validité du certificat international de vaccination ?",
+    ["À vie"],
+    ["Valable dès le dixième jour", "Centre agréé"],
+    "Durée",
+    "Depuis 2016, une seule dose suffit au regard du règlement sanitaire international. Une seconde dose reste conseillée dans certains cas (immunodépression, première dose avant 2 ans).",
+    ("HCSP · Recommandations sanitaires aux voyageurs (BEH, mise à jour annuelle)", "https://www.hcsp.fr"), saisie=unique("+À vie", "1 an", "5 ans", "10 ans")))
+C(Carte("v71-175-02", "175-08", "mecanismes", "Phase critique de la dengue", "unique", 8,
+    "Dengue : à quel moment surveiller la fuite plasmatique ?",
+    ["À la chute de la fièvre"],
+    ["Entre le quatrième et le sixième jour", "Hématocrite qui monte"],
+    "Moment",
+    "La phase critique débute quand la fièvre tombe : douleurs abdominales, vomissements, hémoconcentration et thrombopénie annoncent la forme grave.",
+    ("CMIT · E. Pilly, item 175 Voyage en pays tropical", "https://www.infectiologie.com"), saisie=unique("+À la chute de la fièvre", "Avant la fièvre", "Au premier jour", "Après deux semaines")))

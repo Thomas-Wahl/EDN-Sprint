@@ -1093,3 +1093,10 @@ C(Carte("v70-195-42", "195-16", "imagerie", "Artérite à cellules géantes", "u
     "Anatomie",
     "Intima épaissie, lumière réduite.",
     ("PNDS Artérite à cellules géantes (Horton), 2024", "https://has-sante.fr/upload/docs/application/pdf/2024-03/pnds_acg_vf_1.pdf"), saisie=unique("+Limitante élastique interne", "Adventice seule", "Endothélium seul", "Vasa nervorum")))
+C(Carte("v71-195-01", "195-13", "medicaments", "Pseudopolyarthrite : corticoïdes", "unique", 6,
+    "Pseudopolyarthrite rhizomélique isolée : quelle dose de prednisone au départ ?",
+    ["0,2 à 0,3 mg/kg/j"],
+    ["Réponse en quelques jours", "15 à 25 mg"],
+    "Dose",
+    "12,5 à 25 mg par jour, amélioration spectaculaire en moins d’une semaine, décroissance sur 12 mois environ. Une dose plus forte est réservée à l’artérite associée.",
+    ("EULAR-ACR, 2015", "https://doi.org/10.1136/annrheumdis-2015-207492"), saisie=unique("+0,2 à 0,3 mg/kg/j", "1 mg/kg/j", "2 mg/kg/j", "0,02 mg/kg/j")))

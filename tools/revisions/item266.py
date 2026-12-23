@@ -205,3 +205,24 @@ C(Carte("v70-266-02", "266-05", "complications", "Polykystose rénale", "unique"
     "Anatomie",
     "Éviter les œstrogènes si nombreux.",
     ("CUEN · Référentiel de néphrologie, item 266 Polykystose rénale ; KDIGO · ADPKD (2025)", "https://www.cuen.fr"), saisie=unique("+Foie", "Poumon", "Cerveau", "Rate")))
+C(Carte("v71-266-01", "266-06", "medicaments", "Tolvaptan", "unique", 7,
+    "Polykystose rénale d’évolution rapide : quel médicament ralentit la croissance des kystes ?",
+    ["Tolvaptan"],
+    ["Antagoniste V2", "Polyurie"],
+    "Traitement",
+    "Antagoniste du récepteur V2 de la vasopressine. Polyurie importante et surveillance mensuelle des transaminases.",
+    ("KDIGO, 2025", "https://kdigo.org/guidelines/autosomal-dominant-polycystic-kidney-disease-adpkd/"), saisie=unique("+Tolvaptan", "Furosémide", "Allopurinol", "Desmopressine")))
+C(Carte("v71-266-02", "266-06", "complications", "Surveillance du tolvaptan", "unique", 8,
+    "Tolvaptan dans la polykystose : quel bilan surveiller chaque mois au début ?",
+    ["Transaminases"],
+    ["Toxicité hépatique", "18 premiers mois"],
+    "Surveillance",
+    "Bilan hépatique mensuel pendant 18 mois, puis tous les 3 mois. Boire à volonté pour compenser la polyurie.",
+    ("CUEN · Référentiel de néphrologie, item 266 Polykystose rénale ; KDIGO · ADPKD (2025)", "https://www.cuen.fr"), saisie=unique("+Transaminases", "Lipase", "Uricémie", "CPK")))
+C(Carte("v71-266-03", "266-05", "germes", "Antibiotique d’un kyste infecté", "unique", 7,
+    "Infection de kyste rénal : quelle classe d’antibiotiques pénètre bien dans le kyste ?",
+    ["Fluoroquinolones"],
+    ["Lipophile", "Plusieurs semaines"],
+    "Diffusion",
+    "Les molécules lipophiles diffusent dans les kystes : fluoroquinolone ou cotrimoxazole, 3 à 6 semaines selon les prélèvements.",
+    ("CUEN · Référentiel de néphrologie, item 266 Polykystose rénale ; KDIGO · ADPKD (2025)", "https://www.cuen.fr"), saisie=unique("+Fluoroquinolones", "Aminosides", "Pénicillines", "Glycopeptides")))

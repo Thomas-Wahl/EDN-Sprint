@@ -260,3 +260,38 @@ C(Carte("v70-306-03", "306-04", "sante-publique", "Cancer de l’ovaire", "uniqu
     "Santé publique",
     "Pilule : protectrice aussi.",
     ("INCa · Cancer de l’ovaire ; CNGOF-FRANCOGYN · Tumeurs de l’ovaire présumées bénignes (2013) et cancers de l’ovaire (2019)", "https://www.e-cancer.fr"), saisie=unique("+Salpingectomie", "Pose d’un DIU", "Ligature des veines", "Myomectomie")))
+C(Carte("v71-306-01", "306-07", "scores", "Classification O-RADS", "unique", 8,
+    "Masse annexielle classée O-RADS 5 à l’IRM : quelle signification ?",
+    ["Malignité très probable"],
+    ["Valeur prédictive environ 90 %", "Centre expert"],
+    "Score",
+    "O-RADS IRM : 1 ovaire normal, 2 bénin, 3 risque faible, 4 intermédiaire, 5 élevé (environ 90 % de malignité).",
+    ("O-RADS MRI, 2020", "https://doi.org/10.1001/jamanetworkopen.2019.19896"), saisie=unique("+Malignité très probable", "Kyste fonctionnel banal", "Lésion bénigne certaine", "Examen incomplet")))
+C(Carte("v71-306-02", "306-09", "biologie", "HE4", "unique", 7,
+    "Cancer de l’ovaire : quel marqueur complète le CA 125 dans le score ROMA ?",
+    ["HE4"],
+    ["Moins élevé dans l’endométriose", "Statut ménopausique"],
+    "Marqueur",
+    "Le score ROMA associe HE4, CA 125 et le statut ménopausique. HE4 est moins souvent élevé dans l’endométriose.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique, item 306 Tumeurs de l’ovaire", "https://www.cngof.fr"), saisie=unique("+HE4", "CA 15-3", "SCC", "PSA")))
+C(Carte("v71-306-03", "306-04", "medicaments", "Cancer de l’ovaire : entretien", "unique", 7,
+    "Cancer ovarien avancé avec mutation BRCA : quelle classe en traitement d’entretien ?",
+    ["Inhibiteur de PARP"],
+    ["Réparation de l’ADN", "Olaparib"],
+    "Classe",
+    "Olaparib ou niraparib après réponse à la chimiothérapie par platine : ils exploitent le défaut de réparation de l’ADN.",
+    ("INCa · Cancer de l’ovaire ; CNGOF-FRANCOGYN · Tumeurs de l’ovaire présumées bénignes (2013) et cancers de l’ovaire (2019)", "https://www.e-cancer.fr"), saisie=unique("+Inhibiteur de PARP", "Inhibiteur de l’aromatase", "Anticorps anti-HER2", "Anticorps anti-CD20")))
+C(Carte("v71-306-04", "306-06", "prises-en-charge", "Stadification ovarienne", "unique", 8,
+    "Cancer de l’ovaire avancé : quel objectif de la chirurgie première ?",
+    ["Aucun résidu macroscopique"],
+    ["Laparotomie", "Survie"],
+    "Objectif",
+    "L’absence de résidu tumoral visible est le premier facteur pronostique accessible au traitement. Si ce n’est pas possible d’emblée, chimiothérapie puis chirurgie.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique, item 306 Tumeurs de l’ovaire", "https://www.cngof.fr"), saisie=unique("+Aucun résidu macroscopique", "Retirer un seul ovaire", "Drainer l’ascite", "Dériver le côlon")))
+C(Carte("v71-306-05", "306-02", "maladies", "Tumeur de Krukenberg", "unique", 7,
+    "Tumeur de Krukenberg : de quel organe vient-elle le plus souvent ?",
+    ["Estomac"],
+    ["Métastases ovariennes", "Cellules en bague à chaton"],
+    "Origine",
+    "Métastases ovariennes, souvent bilatérales, d’un adénocarcinome à cellules en bague à chaton, gastrique surtout.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique, item 306 Tumeurs de l’ovaire", "https://www.cngof.fr"), saisie=unique("+Estomac", "Thyroïde", "Rein", "Poumon")))

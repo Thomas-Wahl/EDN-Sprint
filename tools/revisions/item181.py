@@ -4,6 +4,7 @@ from outils import Carte, Lot, appariement, curseur, multiple, ordre, tri, uniqu
 
 CSP = ("Collège universitaire des enseignants de santé publique · Référentiel, item 181 Sécurité sanitaire", "https://www.cuesp.fr")
 ANSM = ("ANSM · Les vigilances et la déclaration des effets indésirables", "https://ansm.sante.fr")
+ANSES = ("Anses · Cosmétovigilance et tatouvigilance, missions reprises le 1er janvier 2024", "https://www.anses.fr/fr/actualite/nouvelles-missions-securite-sanitaire-produits-cosmetiques-tatouage")
 HAS = ("HAS · Événements indésirables graves associés aux soins, déclaration et accréditation", "https://www.has-sante.fr")
 
 LOT = Lot(items=[181], theme={181: "prevention"}, icone={181: "shield"}, etiquette={181: "Sécurité sanitaire et vigilances"})
@@ -38,8 +39,8 @@ C(Carte("secs-produits", "181-04", "medicaments", "Produits de santé destinés 
     ["Médicaments"],
     ["Large champ de compétence", "Hors aliments"],
     "Produits de santé",
-    "Produits de santé destinés à l’homme (compétence de l’ANSM) : médicaments, produits biologiques (vaccins, médicaments dérivés du sang), produits sanguins labiles (pour l’hémovigilance), dispositifs médicaux et dispositifs médicaux de diagnostic in vitro, produits cellulaires et de thérapie génique, cosmétiques et produits de tatouage, matières premières pharmaceutiques. Les aliments et compléments alimentaires relèvent de l’Anses et de la DGCCRF, les organes et tissus de l’Agence de la biomédecine.",
-    ANSM, saisie=multiple("+Médicaments", "+Dispositifs médicaux", "+Produits cosmétiques", "+Réactifs de diagnostic in vitro", "Aliments courants", "Vêtements")))
+    "Produits de santé destinés à l’homme (compétence de l’ANSM) : médicaments, produits biologiques (vaccins, médicaments dérivés du sang), produits sanguins labiles (pour l’hémovigilance), dispositifs médicaux et dispositifs médicaux de diagnostic in vitro, produits cellulaires et de thérapie génique, matières premières pharmaceutiques. Les cosmétiques et les produits de tatouage relèvent depuis 2024 de l’Anses (vigilance) et de la DGCCRF (contrôle), comme les aliments et compléments alimentaires ; les organes et tissus de l’Agence de la biomédecine.",
+    ANSM, saisie=multiple("+Médicaments", "+Dispositifs médicaux", "+Réactifs de diagnostic in vitro", "+Produits sanguins labiles", "Produits cosmétiques", "Compléments alimentaires")))
 V("secs-evaluation", "181-05", "Principe d’évaluation", "Principe de sécurité sanitaire fondé sur l’analyse bénéfice-risque d’un produit ?",
   "Principe d’évaluation", ["Bénéfice-risque", "Expertise"], "Évaluation",
   "Principe d’évaluation : toute décision de sécurité sanitaire repose sur une évaluation scientifique du rapport bénéfice-risque, par une expertise indépendante et pluridisciplinaire, réévaluée tout au long de la vie du produit (de l’autorisation à la surveillance après commercialisation). Il est complété par les principes de précaution, d’impartialité et de transparence, et par la séparation entre évaluation et gestion du risque.",
@@ -87,12 +88,12 @@ V("secs-reactovigilance", "181-13", "Réactovigilance", "Vigilance des dispositi
   ANSM, ["Matériovigilance", "Hémovigilance", "Toxicovigilance"], diff=3)
 V("secs-cosmetovigilance", "181-14", "Cosmétovigilance", "Vigilance des effets indésirables des produits cosmétiques ?",
   "Cosmétovigilance", ["Cosmétique", "Allergie"], "Cosmétiques",
-  "Cosmétovigilance : surveillance des effets indésirables liés à l’utilisation des produits cosmétiques (dermatite de contact allergique, brûlures par colorations capillaires). Déclaration des effets indésirables graves par les professionnels de santé, et possible par les consommateurs, à l’ANSM via le portail national des signalements.",
-  ANSM, ["Matériovigilance", "Nutrivigilance", "Biovigilance"], diff=3)
+  "Cosmétovigilance : surveillance des effets indésirables liés à l’utilisation des produits cosmétiques (dermatite de contact allergique, brûlures par colorations capillaires). Déclaration des effets indésirables graves par les professionnels de santé, et possible par les consommateurs, à l’Anses depuis 2024 (auparavant à l’ANSM), via le portail national des signalements.",
+  ANSES, ["Matériovigilance", "Nutrivigilance", "Biovigilance"], diff=3)
 V("secs-tatouage", "181-15", "Vigilance des produits de tatouage", "Agence en charge de la vigilance des produits de tatouage ?",
-  "ANSM", ["Tatouage", "Encres"], "Produits de santé et assimilés",
-  "La vigilance des produits de tatouage (encres) est assurée par l’ANSM : surveillance des effets indésirables (réactions allergiques, granulomes, infections, réactions à l’IRM) déclarés par les professionnels de santé et les usagers, et contrôle de la composition des encres (substances interdites).",
-  ANSM, ["Anses", "Agence de la biomédecine", "Santé publique France"], diff=3)
+  "Anses", ["Tatouage", "Encres"], "Produits de santé et assimilés",
+  "La vigilance des produits de tatouage (encres) est assurée depuis le 1er janvier 2024 par l’Anses (auparavant par l’ANSM) : surveillance des effets indésirables (réactions allergiques, granulomes, infections, réactions à l’IRM) déclarés par les professionnels de santé et les usagers. Le contrôle de la composition des encres (substances interdites) revient à la DGCCRF.",
+  ANSES, ["ANSM", "Agence de la biomédecine", "Santé publique France"], diff=3)
 C(Carte("secs-identitovigilance", "181-16", "methodologie", "Identitovigilance", "truefalse", 1,
     "Vrai ou faux sur l’identitovigilance ?",
     ["Vérifier l’identité à chaque étape du soin"],
@@ -264,7 +265,7 @@ C(Carte("secs-l-pro1", "181-04", "sante-publique", "Produits de santé", "multip
     ["Médicaments dérivés du sang", "Matières premières pharmaceutiques", "Dispositifs médicaux"],
     ["Agence", "Champ"],
     "Champ",
-    "Produits de compétence de l’ANSM : médicaments (dont dérivés du sang), matières premières pharmaceutiques, dispositifs médicaux et de diagnostic in vitro, produits sanguins labiles, cosmétiques. Les organes et tissus relèvent de l’Agence de la biomédecine ; les compléments alimentaires relèvent de l’Anses.",
+    "Produits de compétence de l’ANSM : médicaments (dont dérivés du sang), matières premières pharmaceutiques, dispositifs médicaux et de diagnostic in vitro, produits sanguins labiles. Les organes et tissus relèvent de l’Agence de la biomédecine ; les compléments alimentaires et, depuis 2024, les cosmétiques relèvent de l’Anses.",
     ANSM, saisie=multiple("+Médicaments dérivés du sang", "+Matières premières pharmaceutiques", "+Dispositifs médicaux", "Compléments alimentaires", "Greffons d’organes")))
 C(Carte("secs-l-cri1", "181-02", "sante-publique", "Crise sanitaire", "truefalse", 3,
     "Crise sanitaire : organisation et médias, vrai ou faux ?",
@@ -371,43 +372,43 @@ C(Carte("secs-a-cos1", "181-14", "sante-publique", "Cosmétovigilance", "truefal
     ["Évaluer"],
     ["Cosmétique", "Signalement"],
     "Cosmétovigilance",
-    "Déclaration des effets indésirables graves par les professionnels de santé (obligatoire) et possible par les consommateurs, à l’ANSM via le portail national des signalements. Exemples : dermatite de contact allergique, brûlures par colorations capillaires.",
-    ANSM, saisie=vrai_faux("V Déclaration possible par les consommateurs | Déclaration interdite aux consommateurs", "V Portail national des signalements | Courrier au fabricant", "V Brûlures par colorations capillaires | Effets des cosmétiques non surveillés")))
+    "Déclaration des effets indésirables graves par les professionnels de santé (obligatoire) et possible par les consommateurs, à l’Anses depuis 2024, via le portail national des signalements. Exemples : dermatite de contact allergique, brûlures par colorations capillaires.",
+    ANSES, saisie=vrai_faux("V Déclaration possible par les consommateurs | Déclaration interdite aux consommateurs", "V Portail national des signalements | Courrier au fabricant", "V Brûlures par colorations capillaires | Effets des cosmétiques non surveillés")))
 C(Carte("secs-a-cos2", "181-14", "sante-publique", "Cosmétique : agence", "unique", 3,
     "Effet indésirable grave d’un cosmétique : à qui déclarer ?",
-    ["ANSM"],
+    ["Anses"],
     ["Portail", "Allergie"],
     "Cosmétovigilance",
-    "Les effets indésirables graves des produits cosmétiques sont déclarés à l’ANSM, via le portail national des signalements.",
-    ANSM, saisie=unique("+ANSM", "Anses", "Agence de la biomédecine", "Ordre des pharmaciens")))
+    "Les effets indésirables graves des produits cosmétiques sont déclarés à l’Anses depuis le 1er janvier 2024 (auparavant à l’ANSM), via le portail national des signalements.",
+    ANSES, saisie=unique("+Anses", "ANSM", "Agence de la biomédecine", "Ordre des pharmaciens")))
 C(Carte("secs-a-cos3", "181-14", "complications", "Effets des cosmétiques", "multiple", 3,
     "Cosmétovigilance : effets typiquement déclarés ?",
     ["Dermatite de contact allergique", "Brûlure par coloration capillaire", "Œdème du visage"],
     ["Cosmétique", "Peau"],
     "Effets",
     "Effets typiques : dermatite de contact allergique (paraphénylènediamine des teintures), brûlures par colorations capillaires, œdème du visage.",
-    ANSM, saisie=multiple("+Dermatite de contact allergique", "+Brûlure par coloration capillaire", "+Œdème du visage", "Hépatite virale", "Fracture")))
+    ANSES, saisie=multiple("+Dermatite de contact allergique", "+Brûlure par coloration capillaire", "+Œdème du visage", "Hépatite virale", "Fracture")))
 C(Carte("secs-a-tat1", "181-15", "sante-publique", "Vigilance des tatouages", "truefalse", 3,
     "Vigilance des produits de tatouage : vrai ou faux ?",
     ["Évaluer"],
-    ["Encres", "ANSM"],
+    ["Encres", "Anses"],
     "Tatouage",
-    "La vigilance des produits de tatouage (ANSM) repose sur la surveillance des effets indésirables déclarés par les professionnels de santé et le contrôle de la composition des encres. Effets : réactions allergiques (encre rouge), infections, réactions à l’IRM (brûlures, pigments métalliques).",
-    ANSM, saisie=vrai_faux("V Composition des encres contrôlée | Encres sans contrôle", "V Réactions possibles à l’IRM | Interaction avec l’IRM inconnue", "V Déclaration par les professionnels de santé | Déclaration réservée aux tatoueurs")))
+    "La vigilance des produits de tatouage (Anses depuis 2024) repose sur la surveillance des effets indésirables déclarés par les professionnels de santé ; la DGCCRF contrôle la composition des encres. Effets : réactions allergiques (encre rouge), infections, réactions à l’IRM (brûlures, pigments métalliques).",
+    ANSES, saisie=vrai_faux("V Composition des encres contrôlée | Encres sans contrôle", "V Réactions possibles à l’IRM | Interaction avec l’IRM inconnue", "V Déclaration par les professionnels de santé | Déclaration réservée aux tatoueurs")))
 C(Carte("secs-a-tat2", "181-15", "complications", "Complications des tatouages", "multiple", 3,
     "Tatouage : effets indésirables surveillés ?",
     ["Réactions allergiques", "Infections", "Réactions à l’IRM"],
     ["Encre", "Pigments"],
     "Tatouage",
     "Effets surveillés : réactions allergiques (surtout encre rouge), infections, granulomes, réactions à l’IRM (sensation de brûlure liée aux pigments métalliques).",
-    ANSM, saisie=multiple("+Réactions allergiques", "+Infections", "+Réactions à l’IRM", "Hypoglycémie", "Fractures")))
+    ANSES, saisie=multiple("+Réactions allergiques", "+Infections", "+Réactions à l’IRM", "Hypoglycémie", "Fractures")))
 C(Carte("secs-a-tat3", "181-15", "sante-publique", "Tatouage : autorité", "unique", 3,
     "Vigilance des produits de tatouage : autorité ?",
-    ["ANSM"],
+    ["Anses"],
     ["Encres", "Signalement"],
     "Tatouage",
-    "L’ANSM assure la vigilance des produits de tatouage et contrôle la composition des encres.",
-    ANSM, saisie=unique("+ANSM", "Agence de la biomédecine", "Anses", "HAS")))
+    "L’Anses assure la vigilance des produits de tatouage depuis le 1er janvier 2024 (auparavant l’ANSM) ; la DGCCRF contrôle la composition des encres.",
+    ANSES, saisie=unique("+Anses", "Agence de la biomédecine", "ANSM", "HAS")))
 C(Carte("secs-a-tox1", "181-18", "sante-publique", "Toxicovigilance", "truefalse", 3,
     "Toxicovigilance : vrai ou faux ?",
     ["Évaluer"],

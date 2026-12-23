@@ -2280,3 +2280,17 @@ C(Carte("v70-247-96", "247-25", "mecanismes", "Hypoglycémie", "unique", 7,
     "Mécanisme",
     "Remonter temporairement les objectifs.",
     ("SFD · Référentiel et prises de position", "https://www.sfdiabete.org"), saisie=unique("+Seuil adrénergique abaissé", "Insuline périmée", "Rein lésé", "Glucagon excessif")))
+C(Carte("v71-247-01", "247-24", "medicaments", "Débuter la metformine", "unique", 4,
+    "Metformine : quelle dose de départ limite les troubles digestifs ?",
+    ["500 mg par jour"],
+    ["Au milieu du repas", "Paliers"],
+    "Dose",
+    "500 mg une à deux fois par jour au cours des repas, augmentés toutes les 1 à 2 semaines jusqu’à 2 à 3 g selon la tolérance et le DFG.",
+    ("HAS · Parcours de soins du diabète de type 2 (2025)", "https://www.has-sante.fr/upload/docs/application/pdf/2025-07/parcours_de_soins_du_patient_adulte_vivant_avec_un_diabete_de_type_2_-_guide_2025-07-15_16-42-8_797.pdf"), saisie=unique("+500 mg par jour", "3 g par jour", "50 mg par jour", "2 g par jour")))
+C(Carte("v71-247-02", "247-23", "seuils", "HbA1c du sujet âgé fragile", "unique", 5,
+    "Diabète de type 2 du sujet âgé fragile : quelle cible d’HbA1c ?",
+    ["8 % ou moins"],
+    ["Hypoglycémies", "Espérance de vie"],
+    "Objectif",
+    "Sujet âgé vigoureux : 7 %. Fragile : 8 %. Malade ou dépendant : éviter les symptômes, HbA1c < 9 %.",
+    ("HAS, 2024", "https://www.has-sante.fr/jcms/p_3191108/"), saisie=unique("+8 % ou moins", "6 % ou moins", "6,5 % ou moins", "10 % ou moins")))

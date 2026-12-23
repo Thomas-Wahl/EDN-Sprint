@@ -257,3 +257,10 @@ C(Carte("v70-065-03", "065-08", "medicaments", "Troubles délirants persistants"
     "Traitement",
     "Ne pas valider non plus.",
     ("Collège national des universitaires de psychiatrie · Référentiel, item 65 Trouble délirant persistant", "https://www.asso-aesp.fr"), saisie=unique("+Rupture de l’alliance", "Effet épileptogène", "Hallucination immédiate", "Risque de surdosage")))
+C(Carte("v71-065-01", "065-06", "signes", "Érotomanie", "unique", 7,
+    "Délire érotomaniaque : quelle est la première phase de son évolution ?",
+    ["Espoir"],
+    ["Conviction d’être aimé", "Personne souvent de rang supérieur"],
+    "Phase",
+    "L’évolution classique suit trois phases : espoir, dépit, puis rancune, avec un risque de passage à l’acte lors des deux dernières.",
+    ("Collège national des universitaires de psychiatrie · Référentiel, item 65 Trouble délirant persistant", "https://www.asso-aesp.fr"), saisie=unique("+Espoir", "Rancune", "Dépit", "Indifférence")))

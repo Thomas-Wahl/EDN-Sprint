@@ -1417,3 +1417,10 @@ C(Carte("v70-187-75", "187-18", "prises-en-charge", "Eczéma de contact", "uniqu
     "Délai",
     "Une lecture tardive à J7 est parfois utile.",
     ("CEDEF · Référentiel de dermatologie", "https://www.sfdermato.org/page-54-referentiel-de-dermatologie"), saisie=unique("+48 et 96 heures", "15 et 30 minutes", "7 et 14 jours", "1 et 2 heures")))
+C(Carte("v71-187-01", "187-12", "medicaments", "Unité phalangette", "unique", 6,
+    "Dermocorticoïde : combien de grammes contient une unité phalangette ?",
+    ["0,5 g"],
+    ["Extrémité de l’index", "Surface de deux paumes"],
+    "Quantité",
+    "0,5 g, soit la crème déposée sur la dernière phalange de l’index : elle couvre l’équivalent de deux paumes d’adulte.",
+    ("EuroGuiDerm · Eczéma atopique (2026)", "https://www.guidelines.edf.one/files/euroguiderm-guideline-on-atopic-eczema.pdf"), saisie=unique("+0,5 g", "5 g", "0,05 g", "10 g")))

@@ -355,3 +355,17 @@ C(Carte("v70-275-09", "275-10", "sante-publique", "Splénectomie", "unique", 7,
     "Santé publique",
     "Risque à vie.",
     ("HCSP · Vaccinations des personnes immunodéprimées ou aspléniques (2014)", "https://www.hcsp.fr"), saisie=unique("+Antibiotique immédiat et urgences", "Attendre 48 heures", "Paracétamol seul", "Vaccin le jour même")))
+C(Carte("v71-275-01", "275-09", "maladies", "Rate et hémolyse", "unique", 5,
+    "Anémie, ictère, grosse rate, lithiase pigmentaire familiale : quelle maladie du globule rouge ?",
+    ["Sphérocytose héréditaire"],
+    ["CCMH élevée", "Test EMA"],
+    "Étiologie",
+    "Hémolyse chronique par anomalie de membrane, transmission souvent dominante. Splénectomie réservée aux formes graves, si possible après 6 ans.",
+    ("Société française d’hématologie · Référentiel, item 275 Splénomégalie", "https://sfh.hematologie.net"), saisie=unique("+Sphérocytose héréditaire", "Thalassémie mineure", "Carence martiale", "Drépanocytose hétérozygote")))
+C(Carte("v71-275-02", "275-08", "etiologies", "Splénomégalie et thrombose", "unique", 7,
+    "Splénomégalie avec varices œsophagiennes, foie normal : quel obstacle chercher ?",
+    ["Thrombose porte"],
+    ["Doppler", "Cavernome"],
+    "Étiologie",
+    "Bloc préhépatique : thrombose porte ou splénique. Chercher syndrome myéloprolifératif (JAK2), thrombophilie, foyer infectieux.",
+    ("Société française d’hématologie · Référentiel, item 275 Splénomégalie", "https://sfh.hematologie.net"), saisie=unique("+Thrombose porte", "Thrombose rénale", "Embolie pulmonaire", "Sténose aortique")))

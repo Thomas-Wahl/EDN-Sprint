@@ -677,3 +677,10 @@ C(Carte("v70-237-22", "237-07", "maladies", "Tachycardie jonctionnelle", "unique
     "Diagnostic",
     "Risque faible de bloc AV.",
     ("ESC 2019 Guidelines for the management of patients with supraventricular tachycardia. Eur Heart J 2020;41:655-720", "https://doi.org/10.1093/eurheartj/ehz467"), saisie=unique("+Ablation par radiofréquence", "Stimulateur", "Amiodarone à vie", "Défibrillateur")))
+C(Carte("v71-237-01", "237-07", "medicaments", "Alternative à l’adénosine", "unique", 6,
+    "Tachycardie jonctionnelle chez un asthmatique : quel médicament IV si les manœuvres vagales échouent ?",
+    ["Vérapamil"],
+    ["Hémodynamique stable", "FEVG conservée"],
+    "Traitement",
+    "L’adénosine peut provoquer un bronchospasme, et le bêtabloquant est contre-indiqué : vérapamil IV si la fonction ventriculaire est normale.",
+    ("ESC 2019 Guidelines for the management of patients with supraventricular tachycardia. Eur Heart J 2020;41:655-720", "https://doi.org/10.1093/eurheartj/ehz467"), saisie=unique("+Vérapamil", "Adénosine", "Propranolol", "Flécaïnide")))

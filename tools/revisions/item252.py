@@ -290,3 +290,17 @@ C(Carte("v70-252-03", "252-09", "sante-publique", "Dénutrition du sujet âgé",
     "Dose",
     "Compléments : 400 kcal/j.",
     ("HAS-FFAMCO · Diagnostic de la dénutrition chez la personne de 70 ans et plus (2021)", "https://www.has-sante.fr"), saisie=unique("+1,2 à 1,5 g/kg/j", "0,3 à 0,5 g/kg/j", "5 g/kg/j", "0,8 g/kg/j")))
+C(Carte("v71-252-01", "252-09", "prises-en-charge", "Compléments oraux", "unique", 5,
+    "Compléments nutritionnels oraux du sujet âgé : à quel moment les donner ?",
+    ["À distance des repas"],
+    ["Collation", "Servis frais"],
+    "Conseil",
+    "En collation, au moins 2 h avant ou après un repas, pour ajouter des calories sans couper l’appétit. Objectif : 400 kcal ou 30 g de protéines par jour en plus.",
+    ("HAS-FFAMCO · Diagnostic de la dénutrition chez la personne de 70 ans et plus (2021)", "https://www.has-sante.fr"), saisie=unique("+À distance des repas", "Juste avant le repas", "À la place du dîner", "Au milieu du repas")))
+C(Carte("v71-252-02", "252-09", "prises-en-charge", "Indication de la nutrition entérale", "unique", 6,
+    "Sujet âgé dénutri malgré enrichissement et compléments : quelle étape suivante ?",
+    ["Nutrition entérale"],
+    ["Tube digestif fonctionnel", "Réflexion éthique"],
+    "Stratégie",
+    "Entérale en cas d’échec ou d’impossibilité de la voie orale ; déconseillée dans la démence avancée. Parentérale si tube digestif inutilisable.",
+    ("HAS-FFAMCO · Diagnostic de la dénutrition chez la personne de 70 ans et plus (2021)", "https://www.has-sante.fr"), saisie=unique("+Nutrition entérale", "Nutrition parentérale", "Régime hyperprotidique seul", "Anabolisants")))

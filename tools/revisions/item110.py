@@ -1080,3 +1080,10 @@ C(Carte("v70-110-23", "110-14", "sante-publique", "SAOS", "unique", 7,
     "Santé publique",
     "Accidents de la route.",
     ("SPLF · Recommandations pour la pratique clinique du SAHOS de l’adulte, 2010", "https://splf.fr"), saisie=unique("+≈ 10 à 20 %", "≈ 50 %", "≈ 70 %", "≈ 1 %")))
+C(Carte("v71-110-01", "110-19", "seuils", "SAOS sévère", "unique", 5,
+    "Apnées du sommeil : à partir de quel index d’apnées-hypopnées parle-t-on de forme sévère ?",
+    ["30 par heure"],
+    ["Polygraphie ventilatoire", "Somnolence"],
+    "Seuil",
+    "Léger de 5 à 15, modéré de 15 à 30, sévère à partir de 30 événements par heure. La pression positive continue est alors le traitement de référence.",
+    ("SFRMS · Société française de recherche et médecine du sommeil", "https://www.sfrms-sommeil.org"), saisie=unique("+30 par heure", "5 par heure", "15 par heure", "60 par heure")))

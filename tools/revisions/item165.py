@@ -253,3 +253,17 @@ C(Carte("v70-165-03", "165-06", "biologie", "Oreillons", "unique", 7,
     "Biologie",
     "Amylase : salivaire aussi.",
     ("CMIT · ECN Pilly, item 165 Oreillons", "https://www.infectiologie.com"), saisie=unique("+Lipase", "Phosphatases", "ALAT", "CPK")))
+C(Carte("v71-165-01", "165-05", "complications", "Pancréatite ourlienne", "unique", 5,
+    "Oreillons, douleur épigastrique et vomissements : quelle complication ?",
+    ["Pancréatite"],
+    ["Lipase", "Bénigne"],
+    "Complication",
+    "Pancréatite ourlienne, le plus souvent bénigne ; doser la lipase, car l’amylase monte déjà avec la parotidite.",
+    ("CMIT · ECN Pilly, item 165 Oreillons", "https://www.infectiologie.com"), saisie=unique("+Pancréatite", "Appendicite", "Hépatite fulminante", "Invagination")))
+C(Carte("v71-165-02", "165-09", "medicaments", "Vaccin ROR contre-indiqué", "unique", 5,
+    "Rattrapage du ROR : quelle situation le contre-indique ?",
+    ["Grossesse"],
+    ["Vaccin vivant", "Immunodépression"],
+    "Contre-indication",
+    "Vaccin vivant atténué : contre-indiqué pendant la grossesse et en cas d’immunodépression sévère ; éviter une grossesse dans le mois qui suit.",
+    ("Ministère de la santé · Calendrier des vaccinations 2025 ; HCSP · Conduite à tenir autour d’un cas d’oreillons", "https://sante.gouv.fr"), saisie=unique("+Grossesse", "Allergie à l’œuf", "Rhume banal", "Allaitement")))

@@ -827,3 +827,10 @@ C(Carte("v70-198-16", "198-20", "medicaments", "Goutte", "unique", 7,
     "Repère",
     "Colchicine, AINS, corticoïdes d’abord.",
     ("Collège français des enseignants en rhumatologie (COFER) · Item 198, arthropathies microcristallines", "https://www.rhumatologie.asso.fr"), saisie=unique("+Anti-IL-1", "Anti-TNF", "Anti-IL-17", "Anti-IgE")))
+C(Carte("v71-198-01", "198-19", "medicaments", "Débuter l’allopurinol", "unique", 6,
+    "Goutte : à quelle dose débuter l’allopurinol ?",
+    ["50 à 100 mg par jour"],
+    ["Paliers", "Fonction rénale"],
+    "Dose",
+    "Débuter à 100 mg (50 mg si DFG < 60), augmenter par paliers de 50 à 100 mg toutes les 2 à 4 semaines jusqu’à la cible, sous colchicine préventive.",
+    ("SFR, 2020", "https://sfr.larhumatologie.fr/"), saisie=unique("+50 à 100 mg par jour", "300 à 600 mg par jour", "5 mg par jour", "900 mg par jour")))

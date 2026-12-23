@@ -292,3 +292,17 @@ C(Carte("v70-367-06", "367-03", "etiologies", "Maladies professionnelles", "uniq
     "Étiologie",
     "Galvanisation.",
     ("Collège des enseignants hospitalo-universitaires de médecine et santé au travail · Référentiel, item 367", "https://www.chu-rouen.fr/sfmt"), saisie=unique("+Fièvre des métaux", "Paludisme", "Tuberculose", "Asthme à la farine")))
+C(Carte("v71-367-01", "367-04", "seuils", "Particules fines", "unique", 6,
+    "Pollution de l’air : quelle taille de particules atteint les alvéoles pulmonaires ?",
+    ["PM2,5"],
+    ["Trafic, chauffage au bois", "Risque cardiovasculaire"],
+    "Taille",
+    "Plus une particule est petite, plus elle pénètre loin. Les PM10 s’arrêtent surtout dans les bronches.",
+    ("Collège des enseignants hospitalo-universitaires de médecine et santé au travail · Référentiel, item 367", "https://www.chu-rouen.fr/sfmt"), saisie=unique("+PM2,5", "PM10", "PM50", "PM100")))
+C(Carte("v71-367-02", "367-01", "sante-publique", "Perturbateur endocrinien", "unique", 5,
+    "Biberons et tickets de caisse : quel perturbateur endocrinien a été interdit ?",
+    ["Bisphénol A"],
+    ["Plastiques et résines", "Effet hormonal"],
+    "Substance",
+    "Interdit dans les biberons depuis 2010 et dans les contenants alimentaires en France depuis 2015.",
+    ("Santé publique France · Pollution de l’air ambiant, impact sur la mortalité en France (2021)", "https://www.santepubliquefrance.fr"), saisie=unique("+Bisphénol A", "Benzène", "Dioxyde de titane", "Formaldéhyde")))

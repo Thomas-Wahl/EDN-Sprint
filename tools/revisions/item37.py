@@ -49,7 +49,7 @@ C(Carte("ivg-ancien", "37-05", "prises-en-charge", "Conditions légales de l’I
     ["Délai de 16 SA : actuelle"],
     ["2001", "2022"],
     "Ancien ou actuel",
-    "Règles abandonnées : délai de 12 SA (jusqu’en 2001) puis de 14 SA (jusqu’en 2022), délai de réflexion de 7 jours (supprimé en 2016), délai de 48 h après l’entretien psychosocial (supprimé en 2022 pour les majeures), notion de « situation de détresse » (supprimée en 2014), autorisation parentale obligatoire pour les mineures (supprimée en 2001). Règles actuelles : 16 SA, IVG médicamenteuse jusqu’à 9 SA y compris en ville, IVG instrumentale réalisable par les sages-femmes, liberté constitutionnelle (2024).",
+    "Règles abandonnées : délai de 12 SA (jusqu’en 2001) puis de 14 SA (jusqu’en 2022), délai de réflexion de 7 jours (supprimé en 2016), délai de 48 h après l’entretien psychosocial (supprimé en 2022, chez la majeure comme chez la mineure), notion de « situation de détresse » (supprimée en 2014), autorisation parentale obligatoire pour les mineures (supprimée en 2001). Règles actuelles : 16 SA, IVG médicamenteuse jusqu’à 9 SA y compris en ville, IVG instrumentale réalisable par les sages-femmes, liberté constitutionnelle (2024).",
     CSP, saisie=tri("Ancienne", "Actuelle", a=["Délai de 14 SA", "Délai de réflexion de 7 jours", "Notion de situation de détresse"], b=["Délai de 16 SA", "IVG médicamenteuse en ville jusqu’à 9 SA", "Sages-femmes réalisant l’IVG instrumentale"])))
 C(Carte("ivg-structures", "37-06", "prises-en-charge", "Structures de prise en charge", "multi", 2,
     "Où peut être réalisée une IVG ?",
@@ -130,7 +130,7 @@ C(Carte("ivg-w-etap", "37-07", "prises-en-charge", "Étapes de la prise en charg
     ["Aucun délai depuis 2016"],
     ["Loi Santé", "Supprimé", "Consentement"],
     "Réforme",
-    "Le délai de réflexion d’une semaine a été supprimé en 2016 ; 48 h après l’entretien psychosocial (obligatoire pour les mineures). IVG jusqu’à 14 semaines de grossesse (16 SA).",
+    "Le délai de réflexion d’une semaine a été supprimé en 2016, celui de 48 h après l’entretien psychosocial en 2022 (entretien toujours obligatoire pour les mineures). IVG jusqu’à 14 semaines de grossesse (16 SA).",
     CSP, saisie=unique("+Aucun délai depuis 2016", "48 heures", "7 jours", "Un mois après la consultation de recueil")))
 C(Carte("ivg-w-causes", "37-02", "etiologies", "Causes de grossesses non désirées", "single", 6,
     "Cause la plus fréquente de grossesse non désirée en France ?",
@@ -153,14 +153,14 @@ C(Carte("ivg-q-et1", "037-07", "methodologie", "IVG : contrôle", "single", 4,
     ["14 à 21 jours"],
     ["Vérification", "Suivi", "Échec"],
     "Contrôle",
-    "Étapes : demande, information et proposition d’entretien psychosocial (obligatoire chez la mineure), consentement, IVG (médicamenteuse ou instrumentale), consultation de contrôle 14 à 21 jours après ; pas de délai de réflexion obligatoire depuis 2016, sauf 48 h après l’entretien psychosocial.",
+    "Étapes : demande, information et proposition d’entretien psychosocial (obligatoire chez la mineure), consentement, IVG (médicamenteuse ou instrumentale), consultation de contrôle 14 à 21 jours après ; pas de délai de réflexion obligatoire depuis 2016 ; le délai de 48 h après l’entretien psychosocial a été supprimé en 2022.",
     CNGOF, saisie=unique("+14 à 21 jours", "24 heures", "3 mois", "6 mois et demi")))
 C(Carte("ivg-q-et2", "037-07", "methodologie", "Mineure : entretien", "single", 5,
     "IVG chez une mineure : étape obligatoire ?",
     ["Entretien psychosocial"],
     ["Accompagnement", "Mineure", "Adulte référent"],
     "Étape",
-    "L’entretien psychosocial est obligatoire chez la mineure (proposé chez la majeure) ; la mineure peut être accompagnée d’un adulte de son choix si elle souhaite garder le secret ; délai de 48 h après cet entretien.",
+    "L’entretien psychosocial est obligatoire chez la mineure (proposé chez la majeure) ; la mineure peut être accompagnée d’un adulte de son choix si elle souhaite garder le secret ; plus de délai minimal après cet entretien depuis la loi du 2 mars 2022.",
     CSP, saisie=unique("+Entretien psychosocial", "Autorisation des deux parents", "Échographie pelvienne", "Avis d’un juge")))
 
 # --- couverture 2026-12 (vague 8) ---
@@ -301,7 +301,7 @@ C(Carte("ivg-p-min1", "037-07", "prises-en-charge", "IVG chez la mineure", "uniq
     ["Oui, avec un adulte de son choix"],
     ["Adolescente", "Secret"],
     "Droit",
-    "La mineure peut être accompagnée d’un adulte de son choix si elle souhaite garder le secret vis-à-vis des titulaires de l’autorité parentale ; l’entretien psychosocial est obligatoire, l’IVG ne peut avoir lieu moins de 48 h après.",
+    "La mineure peut être accompagnée d’un adulte de son choix si elle souhaite garder le secret vis-à-vis des titulaires de l’autorité parentale ; l’entretien psychosocial est obligatoire, sans délai minimal avant l’IVG depuis la loi du 2 mars 2022.",
     CSP, saisie=unique("+Oui, avec un adulte de son choix", "Non, autorisation parentale requise", "Oui, après accord du juge", "Non avant 16 ans")))
 C(Carte("ivg-p-bil1", "037-07", "biologie", "Bilan avant IVG", "unique", 3,
     "Avant une IVG : examen biologique indispensable ?",
@@ -352,11 +352,11 @@ C(Carte("ivg-a3-dat1", "037-01", "sante-publique", "Délai légal d’IVG en Fra
 # --- couverture 2026-12 (vague 34) ---
 C(Carte("ivg-b3-del1", "037-07", "sante-publique", "IVG : délai après l’entretien psychosocial", "unique", 3,
     "IVG : délai après l’entretien psychosocial ?",
-    ["48 heures"],
+    ["Aucun délai imposé"],
     ["Avortement", "Mineure"],
     "Délai",
-    "Étapes : demande, information, consentement, entretien psychosocial (obligatoire chez la mineure, proposé chez la majeure), recueil du consentement, IVG, discussion de la contraception, consultation de contrôle à 14-21 jours ; plus de délai de réflexion obligatoire, sauf 48 h après l’entretien psychosocial ; groupe sanguin rhésus indispensable.",
-    CSP, saisie=unique("+48 heures", "7 jours", "24 heures", "15 jours")))
+    "Étapes : demande, information, consentement, entretien psychosocial (obligatoire chez la mineure, proposé chez la majeure), recueil du consentement, IVG, discussion de la contraception, consultation de contrôle à 14-21 jours ; plus de délai de réflexion obligatoire : le délai de 48 h après l’entretien psychosocial a été supprimé par la loi du 2 mars 2022, chez la majeure comme chez la mineure ; groupe sanguin rhésus indispensable.",
+    CSP, saisie=unique("+Aucun délai imposé", "48 heures", "7 jours", "15 jours")))
 
 # --- couverture 2026-12 (vague 35) ---
 C(Carte("ivg-c3-tele1", "037-06", "sante-publique", "IVG : lieux", "multiple", 2,

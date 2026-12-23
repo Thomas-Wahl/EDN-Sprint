@@ -415,3 +415,10 @@ C(Carte("v70-352-04", "352-07", "sante-publique", "Trouble panique", "unique", 7
     "Fréquence",
     "TCC efficace.",
     ("CNUP · Référentiel de psychiatrie et addictologie, item 352 Crise d’angoisse aiguë et attaque de panique", "https://www.asso-aesp.fr"), saisie=unique("+Un tiers à la moitié", "Aucune", "1 pour 1 000", "La totalité")))
+C(Carte("v71-352-01", "352-03", "biologie", "Hyperventilation", "unique", 6,
+    "Crise d’angoisse avec hyperventilation : quel trouble acidobasique ?",
+    ["Alcalose respiratoire"],
+    ["Paresthésies péribuccales", "Main d’accoucheur"],
+    "Trouble",
+    "La baisse de la PaCO₂ élève le pH et diminue le calcium ionisé : fourmillements, spasmes, sensation vertigineuse.",
+    ("CNUP · Référentiel de psychiatrie et addictologie, item 352 Crise d’angoisse aiguë et attaque de panique", "https://www.asso-aesp.fr"), saisie=unique("+Alcalose respiratoire", "Acidose métabolique", "Acidose hypercapnique", "Alcalose par vomissements")))

@@ -1014,3 +1014,10 @@ C(Carte("v70-074-23", "074-02", "sante-publique", "Psychotropes", "unique", 7,
     "Santé publique",
     "Prescription : 12 semaines au plus.",
     ("ANSM · État des lieux de la consommation des benzodiazépines en France ; valproate et grossesse", "https://ansm.sante.fr"), saisie=unique("+Anxiolytiques", "Antipsychotiques", "Lithium", "Psychostimulants")))
+C(Carte("v71-074-01", "074-06", "complications", "Clozapine et cœur", "unique", 8,
+    "Clozapine : quelle complication cardiaque inflammatoire survient surtout au premier mois ?",
+    ["Myocardite"],
+    ["Premières semaines de traitement", "CRP élevée"],
+    "Complication",
+    "Rare mais parfois mortelle, surtout dans les premières semaines : arrêt définitif de la clozapine et avis cardiologique.",
+    ("ANSM · État des lieux de la consommation des benzodiazépines en France ; valproate et grossesse", "https://ansm.sante.fr"), saisie=unique("+Myocardite", "Endocardite", "Dissection aortique", "Embolie graisseuse")))

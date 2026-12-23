@@ -676,3 +676,10 @@ C(Carte("v70-364-27", "364-04", "sante-publique", "Fractures de l’enfant", "un
     "Repère",
     "Nerf interosseux antérieur.",
     ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, traumatismes de l’enfant", "https://www.sfpediatrie.com"), saisie=unique("+5 à 7 ans", "Avant 1 an", "14 à 16 ans", "17 à 18 ans")))
+C(Carte("v71-364-01", "364-09", "complications", "Fracture supracondylienne", "unique", 7,
+    "Fracture supracondylienne déplacée du coude de l’enfant : quelle artère est menacée ?",
+    ["Artère brachiale"],
+    ["Pouls radial à palper", "Main pâle et froide"],
+    "Artère",
+    "Le fragment proximal déplacé en avant peut léser l’artère brachiale et le nerf médian : pouls, coloration et motricité avant et après réduction.",
+    ("Société française d’orthopédie pédiatrique (SOFOP) · Référentiel du collège d’orthopédie, item 364", "https://www.sofop.org"), saisie=unique("+Artère brachiale", "Artère axillaire", "Artère ulnaire", "Artère interosseuse")))

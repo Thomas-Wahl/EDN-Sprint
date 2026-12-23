@@ -894,3 +894,17 @@ C(Carte("v70-338-39", "338-05", "signes", "Angiœdème", "unique", 7,
     "Anatomie",
     "Mortalité de 25 % sans traitement dans la forme héréditaire.",
     ("SFMU-SRLF 2016 · Prise en charge de l’anaphylaxie en médecine d’urgence", "https://www.sfmu.org/upload/consensus/RFE_anaphylaxie_2016.pdf"), saisie=unique("+Larynx", "Avant-bras", "Pieds", "Organes génitaux")))
+C(Carte("v71-338-01", "338-12", "medicaments", "Stylo d’adrénaline de l’enfant", "unique", 6,
+    "Enfant de 20 kg allergique : quel dosage de stylo d’adrénaline prescrire ?",
+    ["0,15 mg"],
+    ["Deux stylos", "Face externe de cuisse"],
+    "Dose",
+    "0,15 mg de 7,5 à 25 kg environ, 0,3 mg au-delà, 0,5 mg chez l’adulte corpulent. Toujours deux stylos et un plan écrit.",
+    ("HAS, 2013", "https://www.has-sante.fr/jcms/c_1695744/fr/prise-en-charge-de-l-anaphylaxie"), saisie=unique("+0,15 mg", "0,5 mg", "1 mg", "0,01 mg")))
+C(Carte("v71-338-02", "338-10", "medicaments", "Crise d’angiœdème héréditaire", "unique", 7,
+    "Crise d’angiœdème héréditaire touchant le larynx : quel traitement sous-cutané ?",
+    ["Icatibant"],
+    ["Antagoniste B2", "Concentré de C1-inhibiteur"],
+    "Traitement",
+    "Icatibant SC ou concentré de C1-inhibiteur IV. Adrénaline, corticoïdes et antihistaminiques sont inefficaces.",
+    ("SFMU-SRLF 2016 · Prise en charge de l’anaphylaxie en médecine d’urgence", "https://www.sfmu.org/upload/consensus/RFE_anaphylaxie_2016.pdf"), saisie=unique("+Icatibant", "Adrénaline", "Dexchlorphéniramine", "Omalizumab")))

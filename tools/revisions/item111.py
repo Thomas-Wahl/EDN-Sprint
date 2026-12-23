@@ -728,3 +728,17 @@ C(Carte("v70-111-17", "111-13", "medicaments", "Dermatite séborrhéique", "uniq
     "Repère",
     "Chronique, poussées au stress.",
     ("Collège des enseignants en dermatologie de France (CEDEF) · Dermatologie, item 111 Dermatoses faciales", "https://www.sfdermato.org"), saisie=unique("+Kétoconazole topique", "Aciclovir crème", "Dermocorticoïde très fort", "Mupirocine")))
+C(Carte("v71-111-01", "111-08", "medicaments", "Isotrétinoïne et grossesse", "unique", 5,
+    "Isotrétinoïne chez une femme : à quel rythme refaire le test de grossesse ?",
+    ["Tous les mois"],
+    ["Contraception efficace obligatoire", "Tératogène"],
+    "Rythme",
+    "Test avant chaque prescription mensuelle, dans les 3 jours précédents, et un mois après l’arrêt. Contraception de 1 mois avant à 1 mois après.",
+    ("ANSM, 2024", "https://ansm.sante.fr/"), saisie=unique("+Tous les mois", "Tous les 6 mois", "Une fois par an", "Toutes les 2 semaines")))
+C(Carte("v71-111-02", "111-08", "seuils", "Isotrétinoïne : ordonnance", "unique", 8,
+    "Isotrétinoïne chez une femme en âge de procréer : combien de temps l’ordonnance est-elle valable ?",
+    ["7 jours"],
+    ["Test de grossesse négatif", "Carnet-patiente"],
+    "Délai",
+    "La délivrance se fait dans les 7 jours qui suivent la prescription, pour un mois de traitement, avec un test de grossesse récent.",
+    ("SFD · Recommandations de prise en charge de l’acné (2015) et ANSM, programme de prévention des grossesses sous isotrétinoïne", "https://www.sfdermato.org"), saisie=unique("+7 jours", "24 heures", "1 mois", "3 mois")))

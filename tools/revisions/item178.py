@@ -204,3 +204,31 @@ C(Carte("v70-178-01", "178-03", "sante-publique", "Infections émergentes", "uni
     "Santé publique",
     "Démoustication autour des cas.",
     ("CMIT · ECN Pilly, item 178 Risques émergents, bioterrorisme, maladies hautement transmissibles", "https://www.infectiologie.com"), saisie=unique("+Mai à novembre", "Décembre à février", "Toute l’année à l’identique", "Mars seulement")))
+C(Carte("v71-178-01", "178-03", "complications", "Chikungunya", "unique", 6,
+    "Chikungunya : quelle est la séquelle la plus fréquente ?",
+    ["Arthralgies chroniques"],
+    ["Mains et chevilles", "Raideur matinale"],
+    "Séquelle",
+    "Les douleurs articulaires durent des mois, parfois des années, surtout après 40 ans ou en cas de forme initiale sévère.",
+    ("CMIT · ECN Pilly, item 178 Risques émergents, bioterrorisme, maladies hautement transmissibles", "https://www.infectiologie.com"), saisie=unique("+Arthralgies chroniques", "Cirrhose", "Insuffisance rénale", "Surdité")))
+C(Carte("v71-178-02", "178-03", "complications", "Zika et grossesse", "unique", 5,
+    "Infection à Zika pendant la grossesse : quelle malformation fœtale redouter ?",
+    ["Microcéphalie"],
+    ["Moustique Aedes", "Transmission sexuelle possible"],
+    "Malformation",
+    "Le virus détruit les progéniteurs neuronaux du fœtus. Échographies rapprochées, IRM fœtale et préservatif pendant toute la grossesse.",
+    ("CMIT · ECN Pilly, item 178 Risques émergents, bioterrorisme, maladies hautement transmissibles", "https://www.infectiologie.com"), saisie=unique("+Microcéphalie", "Spina bifida", "Fente labiale", "Hernie diaphragmatique")))
+C(Carte("v71-178-03", "178-05", "seuils", "Incubation d’Ebola", "unique", 7,
+    "Ebola : pendant combien de jours surveiller une personne exposée ?",
+    ["21 jours"],
+    ["Température deux fois par jour", "Non contagieux avant les signes"],
+    "Durée",
+    "L’incubation va de 2 à 21 jours. Un patient n’est pas contagieux avant l’apparition des symptômes.",
+    ("CDC · Bioterrorism agents/diseases by category ; HCSP-COREB · Prise en charge des patients suspects de maladie infectieuse émergente", "https://www.coreb.infectiologie.com"), saisie=unique("+21 jours", "3 jours", "7 jours", "60 jours")))
+C(Carte("v71-178-04", "178-05", "germes", "Réservoir du MERS", "unique", 7,
+    "MERS-CoV : quel animal transmet le virus à l’homme ?",
+    ["Dromadaire"],
+    ["Péninsule arabique", "Syndrome respiratoire aigu"],
+    "Animal",
+    "Ce coronavirus circule dans la péninsule arabique. Isolement air et contact, PCR sur prélèvement respiratoire profond.",
+    ("CDC · Bioterrorism agents/diseases by category ; HCSP-COREB · Prise en charge des patients suspects de maladie infectieuse émergente", "https://www.coreb.infectiologie.com"), saisie=unique("+Dromadaire", "Pangolin", "Civette", "Vison")))

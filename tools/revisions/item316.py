@@ -386,3 +386,10 @@ C(Carte("v70-316-06", "316-04", "biologie", "Myélodysplasies", "unique", 7,
     "Génétique",
     "Épissage de l’ARN.",
     ("Khoury JD et al. The 5th edition of the WHO Classification of Haematolymphoid Tumours: myeloid neoplasms. Leukemia 2022;36:1703-19", "https://doi.org/10.1038/s41375-022-01613-1"), saisie=unique("+SF3B1", "BCR-ABL", "JAK2", "FLT3")))
+C(Carte("v71-316-01", "316-06", "medicaments", "Myélodysplasie de haut risque", "unique", 8,
+    "Myélodysplasie de haut risque non éligible à l’allogreffe : quel traitement de fond ?",
+    ["Azacitidine"],
+    ["Agent hypométhylant", "Injections sous-cutanées mensuelles"],
+    "Traitement",
+    "L’agent hypométhylant prolonge la survie des formes de haut risque. Les formes de faible risque relèvent surtout de l’érythropoïétine et des transfusions.",
+    ("Société française d’hématologie · Référentiel, item 316 Syndromes myélodysplasiques", "https://www.sfh.hematologie.net"), saisie=unique("+Azacitidine", "Imatinib", "Rituximab", "Hydroxycarbamide")))

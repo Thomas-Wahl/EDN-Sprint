@@ -461,3 +461,10 @@ C(Carte("v70-171-07", "171-14", "sante-publique", "Gale", "unique", 7,
     "Nombre",
     "Signaler à l’ARS.",
     ("HCSP · Recommandations relatives à la conduite à tenir devant un cas de gale (2012)", "https://www.hcsp.fr"), saisie=unique("+2", "1", "10", "25")))
+C(Carte("v71-171-01", "171-11", "medicaments", "Ivermectine", "unique", 5,
+    "Gale commune : quelle dose d’ivermectine par prise ?",
+    ["200 µg/kg"],
+    ["À jeun", "Deuxième prise à J7-J14"],
+    "Dose",
+    "200 µg/kg en une prise, à répéter 7 à 14 jours après. Traiter les contacts le même jour, et le linge à 60 °C.",
+    ("HCSP, 2012", "https://www.hcsp.fr/"), saisie=unique("+200 µg/kg", "20 mg/kg", "5 µg/kg", "2 mg/kg")))

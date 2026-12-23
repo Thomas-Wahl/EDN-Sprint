@@ -388,3 +388,17 @@ C(Carte("v70-088-05", "088-02", "mecanismes", "Voix", "unique", 7,
     "Mécanisme",
     "Articulation : langue, lèvres.",
     ("Collège français d’ORL et de chirurgie cervico-faciale · Référentiel, item 88 Dysphonie", "https://www.orlfrance.org"), saisie=unique("+Résonance", "Vibration", "Pression d’air", "Innervation")))
+C(Carte("v71-088-01", "088-08", "etiologies", "Récurrent gauche", "unique", 7,
+    "Paralysie laryngée gauche sans chirurgie préalable : quel cancer rechercher en priorité ?",
+    ["Cancer bronchique"],
+    ["Trajet sous la crosse de l’aorte", "Scanner du cou et du thorax"],
+    "Cancer",
+    "Le nerf récurrent gauche descend dans le médiastin et contourne la crosse aortique : tumeur pulmonaire ou ganglions peuvent le léser.",
+    ("Collège français d’ORL et de chirurgie cervico-faciale · Référentiel, item 88 Dysphonie", "https://www.orlfrance.org"), saisie=unique("+Cancer bronchique", "Cancer de la langue", "Cancer de la parotide", "Mélanome")))
+C(Carte("v71-088-02", "088-06", "etiologies", "Œdème de Reinke", "unique", 6,
+    "Voix grave d’une femme et cordes vocales gonflées (œdème de Reinke) : quelle cause ?",
+    ["Tabac"],
+    ["Bilatéral", "Lésion bénigne"],
+    "Cause",
+    "L’œdème de Reinke régresse en partie à l’arrêt de l’intoxication. Une laryngoscopie élimine un cancer associé.",
+    ("Collège français d’ORL et de chirurgie cervico-faciale · Référentiel, item 88 Dysphonie", "https://www.orlfrance.org"), saisie=unique("+Tabac", "Alcool", "Reflux biliaire", "Virus de l’herpès")))

@@ -190,3 +190,38 @@ C(Carte("v70-069-03", "069-02", "sante-publique", "Psychiatrie périnatale", "un
     "Seuil",
     "Récidive ≈ 30-50 %.",
     ("Santé publique France-Inserm · Enquête nationale confidentielle sur les morts maternelles (2013-2015)", "https://www.santepubliquefrance.fr"), saisie=unique("+1 à 2 pour 1 000", "1 à 2 pour 10", "1 pour 100 000", "1 pour 1 million")))
+C(Carte("v71-069-01", "069-01", "maladies", "Délai du baby blues", "unique", 4,
+    "Tristesse du post-partum : au-delà de quelle durée n’est-ce plus un baby blues ?",
+    ["2 semaines"],
+    ["Pleurs", "Échelle d’Édimbourg"],
+    "Durée",
+    "Le baby blues culmine vers J3 et cède en une dizaine de jours. S’il dure plus de 2 semaines, chercher une dépression.",
+    ("Collège national des universitaires de psychiatrie · Référentiel, item 69 Troubles psychiques de la grossesse et du post-partum", "https://www.asso-aesp.fr"), saisie=unique("+2 semaines", "2 jours", "3 mois", "6 mois")))
+C(Carte("v71-069-02", "069-08", "prises-en-charge", "Entretien postnatal", "unique", 5,
+    "Entretien postnatal précoce : à quel moment après l’accouchement ?",
+    ["4 à 8 semaines"],
+    ["Obligatoire", "Dépression"],
+    "Dépistage",
+    "Obligatoire depuis juillet 2022, entre la 4e et la 8e semaine, par une sage-femme ou un médecin. Un second est proposé aux femmes à risque.",
+    ("Assurance Maladie, 2024", "https://www.ameli.fr/"), saisie=unique("+4 à 8 semaines", "2 à 3 jours", "6 à 9 mois", "1 à 2 ans")))
+C(Carte("v71-069-03", "069-08", "medicaments", "Antidépresseur et allaitement", "unique", 6,
+    "Dépression du post-partum et allaitement : quel antidépresseur choisir ?",
+    ["Sertraline"],
+    ["Faible passage dans le lait", "CRAT"],
+    "Choix",
+    "Sertraline et paroxétine passent très peu dans le lait. Vérifier sur le site du CRAT.",
+    ("CRAT, 2024", "https://www.lecrat.fr/"), saisie=unique("+Sertraline", "Fluoxétine", "Doxépine", "Clomipramine")))
+C(Carte("v71-069-04", "069-06", "maladies", "Sheehan", "unique", 7,
+    "Accouchement hémorragique, puis absence de montée de lait et asthénie : quel diagnostic ?",
+    ["Syndrome de Sheehan"],
+    ["Nécrose hypophysaire", "Aménorrhée"],
+    "Diagnostic différentiel",
+    "Nécrose de l’antéhypophyse après choc hémorragique : agalactie, aménorrhée, insuffisance corticotrope. Substituer le cortisol en premier.",
+    ("Collège national des universitaires de psychiatrie · Référentiel, item 69 Troubles psychiques de la grossesse et du post-partum", "https://www.asso-aesp.fr"), saisie=unique("+Syndrome de Sheehan", "Dépression du post-partum", "Thyroïdite silencieuse", "Mastite débutante")))
+C(Carte("v71-069-05", "069-06", "etiologies", "Thyroïdite du post-partum", "unique", 6,
+    "Irritabilité et palpitations 3 mois après l’accouchement : quelle cause endocrinienne ?",
+    ["Thyroïdite du post-partum"],
+    ["Anti-TPO", "Hypothyroïdie ensuite"],
+    "Diagnostic différentiel",
+    "Hyperthyroïdie transitoire entre 1 et 6 mois, puis hypothyroïdie. Doser la TSH devant tout trouble de l’humeur du post-partum.",
+    ("Collège national des universitaires de psychiatrie · Référentiel, item 69 Troubles psychiques de la grossesse et du post-partum", "https://www.asso-aesp.fr"), saisie=unique("+Thyroïdite du post-partum", "Insuffisance surrénale", "Prolactinome", "Hyperparathyroïdie")))

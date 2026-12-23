@@ -395,3 +395,17 @@ C(Carte("v70-089-09", "089-06", "sante-publique", "Surdités", "unique", 7,
     "Échéance",
     "Puis implant à discuter.",
     ("Collège français d’ORL et de chirurgie cervico-faciale · Référentiel, item 89 Altération de la fonction auditive", "https://www.orlfrance.org"), saisie=unique("+Avant 3 mois", "À 24 heures", "À 2 ans", "À l’école")))
+C(Carte("v71-089-01", "089-03", "signes", "Épreuve de Weber", "unique", 6,
+    "Surdité de perception unilatérale : vers quelle oreille le Weber est-il latéralisé ?",
+    ["Oreille saine"],
+    ["Diapason sur le front", "Rinne positif"],
+    "Côté",
+    "Dans la surdité de transmission, le son est au contraire mieux perçu du côté atteint, avec un Rinne négatif.",
+    ("Collège français d’ORL et de chirurgie cervico-faciale · Référentiel, item 89 Altération de la fonction auditive", "https://www.orlfrance.org"), saisie=unique("+Oreille saine", "Oreille sourde", "Aucune des deux", "Oreille droite dans tous les cas")))
+C(Carte("v71-089-02", "089-15", "mecanismes", "Surdité congénitale", "unique", 7,
+    "Surdité congénitale isolée de l’enfant : quel gène est le plus souvent en cause ?",
+    ["GJB2"],
+    ["Connexine 26", "Transmission récessive"],
+    "Gène",
+    "Les mutations du gène de la connexine 26 expliquent une grande part des surdités génétiques non syndromiques.",
+    ("HAS · Surdité de l’enfant, accompagnement des familles et suivi (2009)", "https://www.has-sante.fr"), saisie=unique("+GJB2", "CFTR", "FMR1", "PAX3")))

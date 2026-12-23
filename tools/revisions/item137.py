@@ -297,3 +297,10 @@ C(Carte("v70-137-06", "137-02", "signes", "Douleur de l’enfant", "unique", 7,
     "Sémiologie",
     "Signe direct de la douleur.",
     ("Pediadol · Collège national des pédiatres universitaires, item 137 Douleur de l’enfant", "https://pediadol.org"), saisie=unique("+Protection de la zone", "Sourire", "Endormissement", "Regard fuyant")))
+C(Carte("v71-137-01", "137-04", "medicaments", "Ibuprofène de l’enfant", "unique", 5,
+    "Ibuprofène de l’enfant : quelle dose quotidienne ?",
+    ["20 à 30 mg/kg"],
+    ["Trois ou quatre prises", "Hydratation"],
+    "Dose",
+    "20 à 30 mg/kg par jour en 3 ou 4 prises, dès 3 mois. À éviter en cas de varicelle, de déshydratation ou d’infection sévère.",
+    ("Base publique des médicaments, 2024", "https://base-donnees-publique.medicaments.gouv.fr/"), saisie=unique("+20 à 30 mg/kg", "2 à 3 mg/kg", "60 mg/kg", "100 mg/kg")))

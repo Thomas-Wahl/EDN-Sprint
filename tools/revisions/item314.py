@@ -265,3 +265,31 @@ C(Carte("v70-314-03", "314-06", "prises-en-charge", "Tumeur vésicale", "unique"
     "Délai",
     "Surveillance par cystoscopie.",
     ("CFU · Référentiel d’urologie, item 314 Tumeurs vésicales", "https://www.urofrance.org"), saisie=unique("+4 à 6 semaines", "24 heures", "1 an", "6 mois")))
+C(Carte("v71-314-01", "314-07", "prises-en-charge", "Bilan d’une TVNIM", "unique", 7,
+    "Tumeur de vessie à haut risque sans infiltration : quel traitement après la résection ?",
+    ["Instillations de BCG"],
+    ["Traitement local", "Au moins un an"],
+    "Traitement",
+    "BCG endovésical : traitement d’attaque de 6 semaines puis entretien d’au moins un an. Contre-indiqué si hématurie macroscopique ou infection.",
+    ("CFU · Référentiel d’urologie, item 314 Tumeurs vésicales", "https://www.urofrance.org"), saisie=unique("+Instillations de BCG", "Radiothérapie externe", "Hormonothérapie", "Antibiotique prolongé")))
+C(Carte("v71-314-02", "314-02", "medicaments", "Tabac et vessie", "unique", 4,
+    "Cancer de vessie : quelle part des cas est liée au tabac ?",
+    ["Environ la moitié"],
+    ["Premier facteur de risque", "Arrêt utile"],
+    "Proportion",
+    "Le tabac explique environ 50 % des cas. L’arrêt réduit aussi le risque de récidive après traitement.",
+    ("AFU · Recommandations du CCAFU, tumeurs de la vessie (2024-2026) ; tableaux de maladies professionnelles 15 ter et 16 bis", "https://www.urofrance.org"), saisie=unique("+Environ la moitié", "Moins de 5 %", "Presque 100 %", "Environ 10 %")))
+C(Carte("v71-314-03", "314-06", "medicaments", "Instillation précoce", "unique", 8,
+    "Après résection d’une petite tumeur vésicale à faible risque : que peut-on instiller aussitôt ?",
+    ["Mitomycine C"],
+    ["Dans les 24 heures", "Récidive"],
+    "Traitement",
+    "Une instillation unique précoce de chimiothérapie réduit les récidives. Elle est contre-indiquée en cas de perforation vésicale.",
+    ("CFU · Référentiel d’urologie, item 314 Tumeurs vésicales", "https://www.urofrance.org"), saisie=unique("+Mitomycine C", "BCG", "Vancomycine", "Cortisone")))
+C(Carte("v71-314-04", "314-08", "medicaments", "Tumeur infiltrante", "unique", 7,
+    "Tumeur de vessie infiltrant le muscle, sans métastase : que faire avant la cystectomie ?",
+    ["Chimiothérapie à base de cisplatine"],
+    ["Fonction rénale", "Néoadjuvant"],
+    "Séquence",
+    "Chimiothérapie néoadjuvante par cisplatine si la clairance le permet, puis cystectomie avec curage.",
+    ("AFU · Recommandations du CCAFU, tumeurs de la vessie (2024-2026) ; tableaux de maladies professionnelles 15 ter et 16 bis", "https://www.urofrance.org"), saisie=unique("+Chimiothérapie à base de cisplatine", "Instillations hebdomadaires de BCG", "Hormonothérapie de blocage androgénique", "Irradiation prophylactique du foie")))

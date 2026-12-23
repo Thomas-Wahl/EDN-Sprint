@@ -103,11 +103,11 @@ C(Carte("fa-mal-toleree", "232-15", "prises-en-charge", "FA mal tolérée", "act
     ESC))
 C(Carte("fa-cardioversion", "232-14", "seuils", "Cardioversion et durée de FA", "time", 5,
     "Durée de FA au-delà de laquelle une cardioversion programmée exige une anticoagulation préalable ?",
-    ["48 heures", "48 h"],
+    ["24 heures", "24 h"],
     ["Sinon ETO pour éliminer un thrombus", "Anticoagulation 3 semaines avant", "Et 4 semaines après"],
     "Risque de thrombus",
-    "Au-delà de 48 h (ou durée inconnue) : 3 semaines d’anticoagulation efficace ou ETO avant cardioversion, puis 4 semaines après.",
-    ESC, saisie=curseur("Durée", 48, 6, 96, 6, "heures"),
+    "Au-delà de 24 h (seuil de l’ESC 2024 ; 48 h auparavant) ou si la durée est inconnue : 3 semaines d’anticoagulation efficace ou ETO avant cardioversion, puis 4 semaines après.",
+    ESC, saisie=curseur("Durée", 24, 6, 96, 6, "heures"),
     precisions=[P("Examen qui élimine un thrombus de l’auricule ?", ["ETO", "Échographie transœsophagienne"])]))
 C(Carte("fa-hasbled", "232-12", "scores", "Score HAS-BLED", "recall", 4,
     "Score du risque hémorragique sous anticoagulant dans la FA ?",
@@ -249,7 +249,7 @@ C(Carte("fa-v2-bilan-ett", "232-11", "imagerie", "Bilan initial d’une FA", "tr
     ["ECG, ETT, TSH, ionogramme, créatinine"],
     ["Cardiopathie", "Thyroïde", "Rein"],
     "Socle",
-    "Bilan initial d’une FA : ECG 12 dérivations, échocardiographie transthoracique (cardiopathie, valvulopathie, taille de l’OG, FEVG), TSH, ionogramme, créatinine (choix et dose de l’anticoagulant), NFS, bilan hépatique, glycémie. L’ETO recherche un thrombus de l’auricule avant une cardioversion si la FA dure plus de 24-48 h sans anticoagulation préalable.",
+    "Bilan initial d’une FA : ECG 12 dérivations, échocardiographie transthoracique (cardiopathie, valvulopathie, taille de l’OG, FEVG), TSH, ionogramme, créatinine (choix et dose de l’anticoagulant), NFS, bilan hépatique, glycémie. L’ETO recherche un thrombus de l’auricule avant une cardioversion si la FA dure plus de 24 h (ESC 2024) sans anticoagulation préalable.",
     ESC, saisie=vrai_faux("V La créatinine guide le choix de l’anticoagulant | La créatinine n’a pas d’impact sur l’anticoagulant",
                           "V L’ETT recherche une valvulopathie | L’ETT est inutile dans la FA",
                           "F L’ETO remplace l’ETT au bilan initial | L’ETT reste l’examen du bilan initial")))
@@ -469,12 +469,12 @@ C(Carte("fa-s-tol2", "232-15", "medicaments", "Contrôle de fréquence", "single
 
 # --- couverture 2026-12 (vague 6) ---
 C(Carte("fa-q-pec1", "232-14", "methodologie", "Cardioversion : anticoagulation", "single", 5,
-    "FA > 48 h, cardioversion programmée : anticoagulation préalable ?",
+    "FA de plus de 24 h, cardioversion programmée : anticoagulation préalable ?",
     ["3 semaines"],
     ["Avant", "Thrombus", "Efficace"],
     "Durée",
-    "FA > 48 h ou de durée inconnue : 3 semaines d’anticoagulation efficace avant cardioversion (ou ETO éliminant un thrombus), puis 4 semaines après ; contrôle de fréquence : bêtabloquant, vérapamil ou diltiazem seulement si FEVG > 40 %, digoxine.",
-    ESC, saisie=unique("+3 semaines", "24 heures", "6 mois", "1 an et demi")))
+    "FA de plus de 24 h (ESC 2024 ; 48 h auparavant) ou de durée inconnue : 3 semaines d’anticoagulation efficace avant cardioversion (ou ETO éliminant un thrombus), puis 4 semaines après ; contrôle de fréquence : bêtabloquant, vérapamil ou diltiazem seulement si FEVG > 40 %, digoxine.",
+    ESC, saisie=unique("+3 semaines", "3 jours", "3 mois", "6 mois")))
 C(Carte("fa-q-pec2", "232-14", "medicaments", "Diltiazem et FEVG", "single", 6,
     "FA rapide avec FEVG à 30 % : ralentisseur contre-indiqué ?",
     ["Diltiazem"],
@@ -533,11 +533,11 @@ C(Carte("fa-e-cha1", "232-12", "scores", "CHA₂DS₂-VA à 1", "single", 5,
 
 # --- couverture 2026-12 (vague 12) ---
 C(Carte("fa-d-bil1", "232-11", "imagerie", "ETO avant cardioversion", "single", 4,
-    "FA de plus de 48 h sans anticoagulation : examen avant cardioversion ?",
+    "FA de plus de 24 h sans anticoagulation : examen avant cardioversion ?",
     ["ETO"],
     ["Auricule", "Thrombus"],
     "Sécurité",
-    "Bilan d’une FA : ECG, ETT (cardiopathie sous-jacente, dysfonction VG, valvulopathie, taille de l’oreillette gauche), TSH, ionogramme, créatinine et clairance, NFS, glycémie, bilan hépatique. L’ETO recherche un thrombus de l’auricule avant une cardioversion si la FA dure plus de 24-48 h sans anticoagulation préalable.",
+    "Bilan d’une FA : ECG, ETT (cardiopathie sous-jacente, dysfonction VG, valvulopathie, taille de l’oreillette gauche), TSH, ionogramme, créatinine et clairance, NFS, glycémie, bilan hépatique. L’ETO recherche un thrombus de l’auricule avant une cardioversion si la FA dure plus de 24 h (ESC 2024) sans anticoagulation préalable.",
     ESC, saisie=unique("+ETO", "Holter ECG", "Épreuve d’effort", "Coroscanner")))
 C(Carte("fa-d-bil2", "232-11", "imagerie", "ETT dans la FA", "multi", 5,
     "FA : apports de l’échographie transthoracique ?",

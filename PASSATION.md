@@ -17,10 +17,10 @@ EDN Sprint est un jeu de révision pour les épreuves dématérialisées nationa
 
 | Repère | Valeur |
 | --- | --- |
-| Questions | 34 330, dont 8 506 ajoutées en v70 et 104 en v71 |
+| Questions | 34 603, dont 8 506 ajoutées en v70 et 377 en v71 |
 | Objectifs officiels couverts | 4 879 sur 4 879, au moins 2 questions chacun |
 | Rang des objectifs | A 2 717, B 2 155, LCA 7 |
-| Questions avec reformulations | 34 320, les plus souvent tirées |
+| Questions avec reformulations | 34 603, soit toutes |
 | Formats | choix unique, choix multiple, vrai/faux, appariement, tri, ordre, saisie, curseur, intervalle |
 
 `python3 -B tools/build_content.py` affiche le nombre de questions et d'objectifs à jour.
@@ -124,13 +124,13 @@ Repères du simulateur, 100 questions par jour pendant 10 jours, moyenne de troi
 
 | Réussite du joueur | Affichage identique | Même énoncé | Même question, toutes formes |
 | --- | --- | --- | --- |
-| 10 % | 0,0 % (0,8) | 2,9 % (12,1) | 40,3 % (38,9) |
-| 30 % | 0,0 % (0,4) | 2,8 % (10,9) | 44,4 % (45,5) |
-| 50 % | 0,1 % (0,4) | 2,8 % (7,7) | 42,6 % (41,8) |
-| 70 % | 0,0 % (0,4) | 1,8 % (4,9) | 37,4 % (36,1) |
-| 90 % | 0,0 % (0,2) | 1,4 % (2,9) | 30,8 % (30,2) |
+| 10 % | 0,0 % (0,8) | 4,3 % (12,1) | 42,4 % (38,9) |
+| 30 % | 0,0 % (0,4) | 3,5 % (10,9) | 46,4 % (45,5) |
+| 50 % | 0,0 % (0,4) | 3,1 % (7,7) | 42,5 % (41,8) |
+| 70 % | 0,0 % (0,4) | 1,7 % (4,9) | 37,0 % (36,1) |
+| 90 % | 0,0 % (0,2) | 1,1 % (2,9) | 30,3 % (30,2) |
 
-Un écart de quelques dixièmes sur une ligne reste dans le bruit. Les répétitions à l'identique viennent des questions sans déclinaison et des réponses à écrire, qui n'ont que leur énoncé à faire varier : ces dernières gagnent à avoir quatre reformulations. Les vrai/faux sont ceux dont l'énoncé revient le plus souvent, avec d'autres affirmations. Presque tous ont maintenant au moins trois énoncés. Toutes les questions sont déclinées, sauf une dizaine en attente d’une correction (IVG, cardioversion, cosmétiques et tatouages). `tools/decliner.py liste saisie 0 100 3` montre les cartes les plus tirées qui ont au plus trois reformulations.
+Un écart d’un point sur « même énoncé » reste dans le bruit : à 10 % de réussite, un tirage isolé va de 3 à 7 %. Pour comparer deux versions, prendre au moins six graines. Les répétitions à l'identique viennent des questions sans déclinaison et des réponses à écrire, qui n'ont que leur énoncé à faire varier : ces dernières gagnent à avoir quatre reformulations. Les vrai/faux sont ceux dont l'énoncé revient le plus souvent, avec d'autres affirmations. Presque tous ont maintenant au moins trois énoncés. Toutes les questions sont déclinées. `tools/decliner.py liste saisie 0 100 3` montre les cartes les plus tirées qui ont au plus trois reformulations.
 
 ## 5. Écrire une question
 

@@ -709,3 +709,10 @@ C(Carte("v70-323-20", "323-11", "methodologie", "Niveaux de preuve", "unique", 7
     "Méthode",
     "B : présomption, C : faible.",
     ("HAS · Niveau de preuve et gradation des recommandations de bonne pratique (2013)", "https://www.has-sante.fr"), saisie=unique("+A", "B", "AE", "D")))
+C(Carte("v71-323-01", "323-03", "methodologie", "Hétérogénéité", "unique", 7,
+    "Méta-analyse : quel indice chiffre l’hétérogénéité entre les essais ?",
+    ["I²"],
+    ["Exprimé en pourcentage", "Test Q de Cochran"],
+    "Indice",
+    "I² estime la part de variation entre essais qui n’est pas due au hasard. Au-delà de 50 %, l’hétérogénéité est jugée importante.",
+    ("Collège national de pharmacologie médicale (CNPM) · Référentiel, item 323 Analyse critique et niveaux de preuve", "https://pharmacomedicale.org"), saisie=unique("+I²", "Coefficient kappa", "Alpha de Cronbach", "Coefficient de Pearson")))

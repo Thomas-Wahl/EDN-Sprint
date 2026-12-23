@@ -310,3 +310,17 @@ C(Carte("v70-190-02", "190-07", "signes", "Fièvre prolongée", "unique", 7,
     "Durée",
     "Enfant : dès 5-7 jours.",
     ("Collège des enseignants de médecine interne · Référentiel, item 190 Fièvre prolongée", "https://www.snfmi.org"), saisie=unique("+Plus de 20 jours", "Plus de 90 jours", "Plus de 7 jours", "Plus de 10 jours")))
+C(Carte("v71-190-01", "190-05", "biologie", "Maladie de Still", "unique", 7,
+    "Maladie de Still de l’adulte : quel dosage sanguin est très évocateur ?",
+    ["Ferritine glyquée"],
+    ["Fièvre vespérale et éruption saumon", "Valeur inférieure à 20 %"],
+    "Dosage",
+    "Hyperferritinémie majeure avec fraction glyquée effondrée, hyperleucocytose à neutrophiles, éruption et arthralgies : diagnostic d’élimination.",
+    ("Collège des enseignants de médecine interne · Référentiel, item 190 Fièvre prolongée", "https://www.snfmi.org"), saisie=unique("+Ferritine glyquée", "Procalcitonine", "Haptoglobine", "Lysozyme")))
+C(Carte("v71-190-02", "190-05", "medicaments", "Fièvre méditerranéenne familiale", "unique", 6,
+    "Fièvre méditerranéenne familiale : quel traitement de fond prévient les crises et l’amylose ?",
+    ["Colchicine"],
+    ["Gène MEFV", "Accès de un à trois jours"],
+    "Traitement",
+    "Prise quotidienne à vie : elle espace les crises et prévient l’amylose AA. Les anti-IL-1 sont réservés aux échecs.",
+    ("Collège des enseignants de médecine interne · Référentiel, item 190 Fièvre prolongée", "https://www.snfmi.org"), saisie=unique("+Colchicine", "Allopurinol", "Ibuprofène", "Azithromycine")))

@@ -95,4 +95,6 @@ Les questions servent à apprendre le cours par cœur, pas à imiter l'épreuve.
 - Vaccins : les cartes suivent le calendrier 2026 depuis le 22 décembre 2026 (HPV jusqu'à 26 ans révolus pour tous, rappels de l'adulte en dTcaP, VPC20 ou VPC21). Refaire ce contrôle à chaque nouveau calendrier.
 - Réanimation : les cartes citent encore souvent l'ERC 2021. Les écarts connus avec 2025 sont corrigés (température après arrêt cardiaque, ordre de l'alerte).
 - Endocardite sur prothèse : les questions suivent l'ESC 2023, et la correction signale le consensus français de 2025.
+- Lyme : les cartes suivent la HAS 2025 pour l'érythème migrant (doxycycline 10 jours, amoxicilline 14 jours, azithromycine 5 jours). Reste à reprendre : la neuroborréliose (item 151) et la doxycycline avant 8 ans (item 177), que la HAS 2025 admet désormais.
+- Déjà alignés le 23 décembre 2026 : IVG (plus de délai de réflexion, loi du 2 mars 2022), cardioversion d'une FA (seuil de 24 h, ESC 2024), cosmétiques et tatouages (vigilance à l'Anses depuis 2024).
 - Quand une recommandation change, chercher le terme dans tous les modules (`grep -n clindamycine tools/revisions/*.py`) : le même fait est souvent repris dans plusieurs items.

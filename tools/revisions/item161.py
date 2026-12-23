@@ -146,7 +146,7 @@ C(Carte("iu2-exam2", "161-04", "imagerie", "Examens de deuxième intention", "mu
     ["Uroscanner", "Débitmétrie, cystoscopie"],
     "Échec",
     "Examens de deuxième intention (uroscanner, échographie, débitmétrie, cystographie, cystoscopie, consultation urologique) : évolution défavorable à 72 h (rechercher un abcès, un obstacle), PNA récidivante, IU masculine récidivante (rechercher une cause prostatique ou une sténose urétrale), cystites récidivantes avec anomalie clinique, hématurie persistante.",
-    PILLY, saisie=multiple("+Fièvre persistante à 72 h", "+PNA récidivante", "Premier épisode de cystite", "+Hématurie persistante", "Premier épisode de cystite simple", "Colonisation asymptomatique")))
+    PILLY, saisie=multiple("+Fièvre persistante à 72 h", "+PNA récidivante", "Premier épisode de cystite", "+Hématurie persistante", "Pyélonéphrite simple guérie", "Colonisation asymptomatique")))
 C(Carte("iu2-cystite-diag", "161-08", "signes", "Diagnostic d’une cystite aiguë", "truefalse", 2,
     "Cystite aiguë : vrai ou faux ?",
     ["Brûlures, pollakiurie, impériosités, sans fièvre ; BU positive"],
@@ -1500,3 +1500,10 @@ C(Carte("v71-161-10", "161-15", "prises-en-charge", "Infection urinaire gravidiq
     "Lieu",
     "Le retour à domicile se discute après 24 à 48 heures en cas d’évolution favorable. Durée totale : 10 à 14 jours.",
     ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+À l’hôpital", "Au domicile", "En maison de repos", "Au cabinet de ville")))
+C(Carte("v71-161-11", "161-10", "medicaments", "Fosfomycine", "unique", 3,
+    "Cystite aiguë simple : quelle dose de fosfomycine-trométamol ?",
+    ["3 g en une prise"],
+    ["À distance d’un repas", "Femme jeune"],
+    "Dose",
+    "3 g en prise unique, 2 à 3 h après un repas, de préférence au coucher après avoir uriné.",
+    ("SPILF, 2018", "https://www.infectiologie.com/"), saisie=unique("+3 g en une prise", "1 g par jour pendant 7 jours", "500 mg trois fois par jour", "6 g pendant 5 jours")))

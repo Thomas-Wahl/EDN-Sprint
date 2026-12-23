@@ -2713,3 +2713,10 @@ C(Carte("v70-267-83", "267-35", "etiologies", "Hypocalcémie", "unique", 7,
     "Étiologie",
     "Hungry bone syndrome.",
     ("MSD · Hypocalcémie", "https://www.msdmanuals.com/professional/nephrology/electrolyte-disorders/hypocalcemia"), saisie=unique("+Os avide de calcium", "Fuite urinaire", "Surdosage en vitamine D", "Intoxication")))
+C(Carte("v71-267-01", "267-33", "seuils", "Correction d’une hypernatrémie", "unique", 7,
+    "Hypernatrémie chronique : quelle vitesse maximale de correction ?",
+    ["0,5 mmol/L par heure"],
+    ["10 mmol/L par jour", "Œdème cérébral"],
+    "Vitesse",
+    "Au plus 10 à 12 mmol/L par 24 h : une correction trop rapide provoque un œdème cérébral. Hypernatrémie aiguë : 1 mmol/L/h.",
+    ("AAFP · Troubles de la natrémie (2023)", "https://www.aafp.org/afp/2023/1100/sodium-disorders-hyponatremia-hypernatremia.pdf"), saisie=unique("+0,5 mmol/L par heure", "5 mmol/L par heure", "0,05 mmol/L par heure", "3 mmol/L par heure")))

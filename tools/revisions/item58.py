@@ -247,3 +247,10 @@ C(Carte("v70-058-03", "058-06", "medicaments", "Dysfonctions sexuelles", "unique
     "Délai",
     "Tadalafil : durée 36 h.",
     ("Collège français des urologues · Troubles de la sexualité masculine", "https://www.urofrance.org"), saisie=unique("+1 heure avant le rapport", "Juste après", "Le matin à jeun", "Une semaine avant")))
+C(Carte("v71-058-01", "058-08", "medicaments", "Éjaculation prématurée", "unique", 8,
+    "Éjaculation prématurée : quel médicament a une AMM, pris à la demande ?",
+    ["Dapoxétine"],
+    ["Inhibiteur de recapture d’action courte", "Une à trois heures avant"],
+    "Traitement",
+    "La dapoxétine s’associe à une prise en charge sexologique. Contre-indiquée avec les autres sérotoninergiques et les IMAO.",
+    ("Collège national des universitaires de psychiatrie · Référentiel, item 58 Sexualité normale et ses troubles", "https://www.asso-aesp.fr"), saisie=unique("+Dapoxétine", "Sildénafil", "Finastéride", "Alprostadil")))

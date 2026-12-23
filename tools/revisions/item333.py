@@ -182,3 +182,10 @@ C(Carte("v70-333-01", "333-03", "prises-en-charge", "Situation sanitaire excepti
     "Prise en charge",
     "Zone d’exclusion, soignants protégés.",
     ("SFMU · Référentiel de médecine d’urgence, item 333 Situations sanitaires exceptionnelles", "https://www.sfmu.org"), saisie=unique("+Déshabillage", "Perfusion", "Vaccination", "Antibiotique")))
+C(Carte("v71-333-01", "333-02", "sante-publique", "Plan blanc", "unique", 6,
+    "Plan blanc d’un hôpital : qui le déclenche ?",
+    ["Directeur de l’établissement"],
+    ["Afflux de victimes", "Rappel du personnel"],
+    "Autorité",
+    "Le directeur déclenche le plan blanc, de lui-même ou à la demande du préfet. Le préfet, lui, active le dispositif ORSEC.",
+    ("Ministère de la santé · Guide d’aide à la préparation et à la gestion des tensions et SSE (ORSAN, plan blanc, 2019-2024)", "https://sante.gouv.fr"), saisie=unique("+Directeur de l’établissement", "Maire", "Chef des urgences", "Procureur de la République")))

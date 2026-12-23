@@ -270,3 +270,17 @@ C(Carte("v70-085-04", "085-06", "mecanismes", "Réfraction", "unique", 7,
     "Mécanisme",
     "1 mm ≈ 3 dioptries.",
     ("Collège des ophtalmologistes universitaires de France · Référentiel, item 85 Troubles de la réfraction", "https://www.sfo-online.fr"), saisie=unique("+Myopie", "Hypermétropie", "Aphakie", "Astigmatisme")))
+C(Carte("v71-085-01", "085-02", "seuils", "Myopie forte", "unique", 6,
+    "Myopie forte : à partir de quelle réfraction ?",
+    ["− 6 dioptries"],
+    ["Longueur axiale supérieure à 26 mm", "Fond d’œil régulier"],
+    "Seuil",
+    "Elle expose au décollement de rétine, au glaucome, à la cataracte précoce et aux complications maculaires.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel, item 85 Troubles de la réfraction", "https://www.sfo-online.fr"), saisie=unique("+− 6 dioptries", "− 1 dioptrie", "− 3 dioptries", "− 12 dioptries")))
+C(Carte("v71-085-02", "085-02", "mecanismes", "Verres de l’hypermétrope", "unique", 5,
+    "Hypermétropie : quel type de verre la corrige ?",
+    ["Verre convergent"],
+    ["Image en arrière de la rétine", "Œil trop court"],
+    "Verre",
+    "Une lentille positive ramène l’image sur la rétine. Le verre divergent corrige la myopie, le cylindrique l’astigmatisme.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel, item 85 Troubles de la réfraction", "https://www.sfo-online.fr"), saisie=unique("+Verre convergent", "Verre divergent", "Verre cylindrique", "Verre prismatique")))

@@ -313,3 +313,10 @@ C(Carte("v70-180-04", "180-03", "complications", "Radioprotection", "unique", 7,
     "Anatomie",
     "Limite : 20 mSv par an.",
     ("CIPR · Publication 103, recommandations 2007 de la Commission internationale de protection radiologique", "https://www.icrp.org"), saisie=unique("+Cristallin", "Conjonctive", "Rétine", "Sclère")))
+C(Carte("v71-180-01", "180-05", "medicaments", "Accident nucléaire", "unique", 5,
+    "Rejet d’iode radioactif après un accident nucléaire : quel comprimé protège la thyroïde ?",
+    ["Iodure de potassium"],
+    ["Sur consigne du préfet", "Le plus tôt possible"],
+    "Comprimé",
+    "L’iode stable sature la thyroïde : 130 mg chez l’adulte, pris dans l’heure qui précède ou au plus tard dans les 24 heures.",
+    ("Autorité de sûreté nucléaire et de radioprotection · Radioprotection des patients", "https://www.asnr.fr"), saisie=unique("+Iodure de potassium", "Bleu de Prusse", "Lévothyroxine", "Carbimazole")))

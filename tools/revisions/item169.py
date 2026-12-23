@@ -811,3 +811,10 @@ C(Carte("v70-169-33", "169-13", "biologie", "VIH", "unique", 7,
     "Exploration",
     "HLA : hypersensibilité à l’abacavir.",
     ("CMIT · E. Pilly, ECN Pilly, item 169", "https://www.infectiologie.com"), saisie=unique("+Génotypage de résistance", "Caryotype", "Électrophorèse", "Test à la tuberculine seul")))
+C(Carte("v71-169-01", "169-08", "biologie", "Cryptococcose", "unique", 7,
+    "Méningite à cryptocoque : quelle coloration du LCR montre la capsule ?",
+    ["Encre de Chine"],
+    ["CD4 inférieurs à 100", "Hypertension intracrânienne"],
+    "Coloration",
+    "La capsule du champignon apparaît en clair sur fond noir. L’antigène cryptococcique, plus sensible, se dose dans le sang et le LCR.",
+    ("CMIT · E. Pilly, ECN Pilly, item 169", "https://www.infectiologie.com"), saisie=unique("+Encre de Chine", "Ziehl-Neelsen", "Rouge Congo", "Bleu de Prusse")))

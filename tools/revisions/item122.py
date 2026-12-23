@@ -285,3 +285,10 @@ C(Carte("v70-122-01", "122-09", "sante-publique", "Rééducation", "unique", 7,
     "Santé publique",
     "Aussi langage et voix.",
     ("Collège français des enseignants universitaires de médecine physique et de réadaptation · Référentiel, item 122", "https://www.cofemer.fr"), saisie=unique("+Orthophoniste", "Ergothérapeute", "Psychomotricien", "Prothésiste")))
+C(Carte("v71-122-01", "122-10", "prises-en-charge", "Nombre de séances", "unique", 7,
+    "Ordonnance de rééducation sans nombre de séances : qui le fixe ?",
+    ["Kinésithérapeute"],
+    ["Bilan-diagnostic initial", "Fiche de synthèse au prescripteur"],
+    "Professionnel",
+    "Le prescripteur indique l’indication et la région à traiter. Le kinésithérapeute choisit les techniques et le nombre de séances.",
+    ("Assurance maladie · Prescription des actes de masso-kinésithérapie et d’orthophonie", "https://www.ameli.fr"), saisie=unique("+Kinésithérapeute", "Pharmacien", "Médecin-conseil", "Patient")))

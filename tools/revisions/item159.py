@@ -932,3 +932,10 @@ C(Carte("v70-159-26", "159-13", "medicaments", "Tuberculose", "unique", 7,
     "Traitement",
     "Total : six mois.",
     ("CMIT · ECN.Pilly, Maladies infectieuses et tropicales, item 159", "https://www.infectiologie.com"), saisie=unique("+Les 2 premiers", "Le premier jour", "Les 9 premiers", "Les 12 premiers")))
+C(Carte("v71-159-01", "159-14", "medicaments", "Isoniazide et nerfs", "unique", 6,
+    "Isoniazide chez un patient dénutri : quelle vitamine prévient la neuropathie ?",
+    ["Vitamine B6"],
+    ["Pyridoxine", "Alcool, dénutrition, grossesse"],
+    "Vitamine",
+    "L’isoniazide entraîne une carence en pyridoxine, source de neuropathie périphérique chez les sujets à risque.",
+    ("CMIT · ECN.Pilly, Maladies infectieuses et tropicales, item 159", "https://www.infectiologie.com"), saisie=unique("+Vitamine B6", "Vitamine B12", "Vitamine D", "Vitamine K")))

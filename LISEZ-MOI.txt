@@ -7,7 +7,7 @@ L’historique est stocké dans le navigateur. Utilise Exporter puis Importer
 pour le déplacer vers une autre installation. La démo a son propre historique.
 
 État de la banque (décembre 2026)
-  34 330 cartes révisées jouables (22 décembre 2026).
+  34 603 cartes révisées jouables (23 décembre 2026).
   Les 367 items et la LCA ont chacun leur module dans tools/revisions/
   (itemNNN.py, itemlca.py) : les 4 879 objectifs officiels sont couverts
   (2 717 de rang A, 2 155 de rang B, 7 de LCA), au moins une carte par
@@ -67,13 +67,22 @@ Nouveautés v61
     sont des tuiles avec anneau de maîtrise.
 
 Nouveautés v71 (moins de répétitions)
-  104 questions nouvelles, préfixe « v71- » (items 152, 161, 188, 209, 213,
-    226, 232, 279, 312, 330 et 340) : posologies, seuils et durées, chacune
-    avec sa source exacte, deux reformulations et trois pièges de rechange.
-  9 083 questions existantes déclinées pour la première fois, les plus tirées
-    d'abord : deux reformulations chacune, plus 3 304 affirmations vrai/faux
-    et 8 482 pièges de rechange. Aucune question n'a changé d'identifiant.
-  Pourquoi celles-là : le simulateur montre que presque toutes les questions
+  377 questions nouvelles, préfixe « v71- », chacune avec deux reformulations
+    et trois pièges de rechange : 104 sur les posologies, seuils et durées des
+    items fréquents (152, 161, 188, 209, 213, 226, 232, 279, 312, 330, 340),
+    puis 273 sur les items peu fournis (digestif, pédiatrie, psychiatrie,
+    urologie, rein, santé numérique, génétique, déficits immunitaires…) et
+    les doses d'urgence et d'ordonnance.
+  9 093 questions existantes déclinées pour la première fois, les plus tirées
+    d'abord : deux reformulations chacune, plus 3 305 affirmations vrai/faux
+    et 8 515 pièges de rechange. Aucune question n'a changé d'identifiant.
+  Réponses mises à jour (23 décembre 2026) : IVG, plus aucun délai de
+    réflexion imposé depuis la loi du 2 mars 2022 ; cardioversion d'une FA,
+    seuil de 24 h sans anticoagulation (ESC 2024) ; vigilance des cosmétiques
+    et des tatouages confiée à l'Anses depuis le 1er janvier 2024 ; érythème
+    migrant, doxycycline 10 jours (HAS 2025). Trois énoncés précisés
+    (angiocholite, insuffisance corticotrope, infection urinaire).
+  Pourquoi les déclinaisons : le simulateur montre que presque toutes les questions
     revues à l'identique n'avaient aucune déclinaison, et que deux sur trois
     étaient des vrai/faux à trois affirmations.
   tools/decliner.py liste ces questions et ajoute les déclinaisons en série.

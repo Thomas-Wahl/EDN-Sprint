@@ -443,3 +443,10 @@ C(Carte("v70-317-17", "317-01", "complications", "Syndrome myéloprolifératif",
     "Complication",
     "Après 10 à 20 ans.",
     ("OMS · Arber DA et al. The 2016 revision to the WHO classification of myeloid neoplasms. Blood 2016;127:2391-405", "https://doi.org/10.1182/blood-2016-03-643544"), saisie=unique("+Myélofibrose", "Myélome", "Lymphome de Hodgkin", "Hémophilie")))
+C(Carte("v71-317-01", "317-02", "mecanismes", "Cible de l’imatinib", "unique", 7,
+    "Leucémie myéloïde chronique : quelle activité de la protéine BCR-ABL l’imatinib bloque-t-il ?",
+    ["Tyrosine kinase"],
+    ["Chromosome Philadelphie", "Transcrit suivi par PCR"],
+    "Cible",
+    "La fusion BCR-ABL, née de la translocation t(9;22), produit une enzyme active en permanence. Son inhibition a transformé le pronostic.",
+    ("Société française d’hématologie · Référentiel d’hématologie, item 317 Syndromes myéloprolifératifs", "https://sfh.hematologie.net"), saisie=unique("+Tyrosine kinase", "Topoisomérase", "ADN polymérase", "Protéasome")))

@@ -1033,3 +1033,17 @@ C(Carte("v70-081-58", "081-11", "medicaments", "Toxicité oculaire", "unique", 7
     "Traitement",
     "Neuropathie ischémique rare.",
     ("Collège des ophtalmologistes universitaires de France · Référentiel", "https://www.sfo-online.fr"), saisie=unique("+Vision bleutée", "Vision double", "Cécité nocturne", "Champ tubulaire")))
+C(Carte("v71-081-01", "081-09", "medicaments", "Cataracte secondaire", "unique", 6,
+    "Cataracte secondaire, gêne visuelle nette : quel traitement ?",
+    ["Ouverture au laser YAG"],
+    ["Baisse d’acuité progressive", "Œil déjà opéré"],
+    "Traitement",
+    "L’opacification de la capsule postérieure survient des mois ou des années après l’opération. Un geste au laser, en consultation, rétablit la vision.",
+    ("Assurance Maladie · Cataracte", "https://www.ameli.fr/assure/sante/themes/cataracte/comprendre-cataracte"), saisie=unique("+Ouverture au laser YAG", "Nouvelle phacoémulsification", "Photocoagulation au laser argon", "Injection intravitréenne")))
+C(Carte("v71-081-02", "081-09", "complications", "Infection après cataracte", "unique", 7,
+    "Baisse de vision douloureuse dans la semaine suivant une chirurgie de cataracte : quelle complication ?",
+    ["Endophtalmie"],
+    ["Hypopion", "Urgence du jour même"],
+    "Complication",
+    "Infection intraoculaire : prélèvements et antibiotiques intravitréens le jour même, car le pronostic visuel est engagé en quelques heures.",
+    ("Assurance Maladie · Cataracte", "https://www.ameli.fr/assure/sante/themes/cataracte/comprendre-cataracte"), saisie=unique("+Endophtalmie", "Kératite sèche", "Conjonctivite allergique", "Épisclérite")))

@@ -292,3 +292,17 @@ C(Carte("v70-201-06", "201-09", "sante-publique", "Greffe d’organes", "unique"
     "Santé publique",
     "II : arrêt avec témoin non repris.",
     ("Code de la santé publique · Articles L1231-1 et suivants, R1232-1 à R1232-4 (prélèvement d’organes)", "https://www.legifrance.gouv.fr"), saisie=unique("+III", "VII", "IV", "V")))
+C(Carte("v71-201-01", "201-08", "complications", "Mycophénolate", "unique", 6,
+    "Mycophénolate mofétil : quel effet indésirable digestif est le plus fréquent ?",
+    ["Diarrhée"],
+    ["Dose-dépendant", "Fractionner les prises"],
+    "Effet",
+    "Les autres risques sont la leucopénie et la tératogénicité, qui impose une contraception efficace.",
+    ("Agence de la biomédecine · Rapport annuel prélèvement et greffe d’organes", "https://www.agence-biomedecine.fr"), saisie=unique("+Diarrhée", "Constipation", "Ulcère de l’œsophage", "Lithiase vésiculaire")))
+C(Carte("v71-201-02", "201-03", "mecanismes", "Rejet hyperaigu", "unique", 7,
+    "Rejet hyperaigu d’un greffon rénal : quel mécanisme ?",
+    ["Anticorps préformés du receveur"],
+    ["Dans les minutes suivant le déclampage", "Cross-match préventif"],
+    "Mécanisme",
+    "Des anticorps anti-HLA ou anti-ABO thrombosent le greffon en quelques minutes à heures. Le cross-match prévient ce rejet.",
+    ("Collège universitaire des enseignants de néphrologie · Référentiel, item 201 Transplantation d’organes", "https://www.cuen.fr"), saisie=unique("+Anticorps préformés du receveur", "Lymphocytes T du donneur", "Toxicité du tacrolimus", "Réactivation du virus BK")))

@@ -556,3 +556,17 @@ C(Carte("v70-136-11", "136-10", "prises-en-charge", "Analgésie obstétricale", 
     "Prise en charge",
     "Contre-indication : trouble de l’hémostase.",
     ("SFAR · Collège national des enseignants d’anesthésie-réanimation, item 136", "https://sfar.org"), saisie=unique("+Dès la demande de la patiente", "À 8 cm seulement", "Avant tout travail", "Après la délivrance")))
+C(Carte("v71-136-01", "136-06", "medicaments", "Succinylcholine et potassium", "unique", 7,
+    "Induction en séquence rapide : quel curare éviter en cas d’hyperkaliémie ?",
+    ["Succinylcholine"],
+    ["Curare dépolarisant", "Brûlé après 24 h"],
+    "Contre-indication",
+    "Elle élève la kaliémie de 0,5 mmol/L, bien plus chez le brûlé, le paraplégique ou le myopathe. Utiliser le rocuronium.",
+    ("SFAR · Collège national des enseignants d’anesthésie-réanimation, item 136", "https://sfar.org"), saisie=unique("+Succinylcholine", "Rocuronium", "Cisatracurium", "Atracurium")))
+C(Carte("v71-136-02", "136-06", "medicaments", "Sugammadex", "unique", 7,
+    "Fin d’anesthésie : quel médicament capte le rocuronium et lève la curarisation ?",
+    ["Sugammadex"],
+    ["Curamètre", "Action en 2 à 3 minutes"],
+    "Antagoniste",
+    "Il encapsule rocuronium et vécuronium. La néostigmine, avec atropine, antagonise les autres curares non dépolarisants. Contraception orale moins sûre 7 jours.",
+    ("SFAR · Collège national des enseignants d’anesthésie-réanimation, item 136", "https://sfar.org"), saisie=unique("+Sugammadex", "Flumazénil", "Naloxone", "Atropine")))

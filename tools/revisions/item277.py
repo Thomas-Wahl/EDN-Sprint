@@ -179,7 +179,7 @@ C(Carte("bili-delai", "277-26", "prises-en-charge", "Délai de la cholécystecto
     "La cholécystectomie est réalisée précocement, idéalement dans les 72 heures suivant le diagnostic (au plus dans la première semaine), ce qui réduit la durée d’hospitalisation et les récidives sans majorer les complications. Au-delà, l’intervention est souvent différée de 6 à 8 semaines.",
     TOKYO, saisie=unique("+Dans les 72 heures", "Après 3 mois", "En cas de récidive", "Après normalisation de la CRP à 1 mois")))
 C(Carte("bili-angio-ttt", "277-24", "prises-en-charge", "Traitement de l’angiocholite", "multi", 2,
-    "Deux principes du traitement de l’angiocholite aiguë lithiasique ?",
+    "Principes du traitement de l’angiocholite aiguë lithiasique ?",
     ["Antibiothérapie IV et drainage biliaire par CPRE"],
     ["Endoscopie", "Puis cholécystectomie"],
     "Angiocholite",

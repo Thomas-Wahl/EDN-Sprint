@@ -789,3 +789,10 @@ C(Carte("v70-083-20", "083-10", "signes", "Sécheresse oculaire", "unique", 7,
     "Seuil",
     "Rupture du film < 10 s.",
     ("Collège des ophtalmologistes universitaires de France · Référentiel d’ophtalmologie, item 83", "https://www.sfo-online.fr"), saisie=unique("+≤ 5 mm", "≤ 50 mm", "> 15 mm", "≤ 30 mm")))
+C(Carte("v71-083-01", "083-07", "germes", "Kératite des lentilles", "unique", 8,
+    "Kératite traînante et très douloureuse chez un porteur de lentilles : quel parasite chercher ?",
+    ["Acanthamoeba"],
+    ["Lentilles rincées à l’eau du robinet", "Douleur disproportionnée"],
+    "Parasite",
+    "Cette amibe libre vit dans l’eau. Il faut gratter la cornée et analyser les lentilles, le boîtier et le liquide.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel d’ophtalmologie, item 83", "https://www.sfo-online.fr"), saisie=unique("+Acanthamoeba", "Toxoplasma gondii", "Toxocara canis", "Onchocerca volvulus")))

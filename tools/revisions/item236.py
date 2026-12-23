@@ -590,3 +590,10 @@ C(Carte("v70-236-16", "236-03", "etiologies", "Conduction cardiaque", "unique", 
     "Étiologie",
     "Prévention de la mort subite.",
     ("Collège national des enseignants de cardiologie (CNEC) · Référentiel de cardiologie, item 236", "https://www.sfcardio.fr"), saisie=unique("+Steinert", "Myasthénie", "Dermatomyosite", "Myopathie cortisonique")))
+C(Carte("v71-236-01", "236-06", "medicaments", "Atropine : dose maximale", "unique", 7,
+    "Bradycardie mal tolérée : dose cumulée maximale d’atropine ?",
+    ["3 mg"],
+    ["Bolus répétés", "Isoprénaline ensuite"],
+    "Dose",
+    "0,5 mg IV répété toutes les 3 à 5 minutes jusqu’à 3 mg. Si échec : isoprénaline ou adrénaline, puis entraînement électrosystolique.",
+    ("ERC, 2021", "https://doi.org/10.1016/j.resuscitation.2021.02.010"), saisie=unique("+3 mg", "0,5 mg", "10 mg", "30 mg")))

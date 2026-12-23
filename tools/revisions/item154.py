@@ -1224,3 +1224,17 @@ C(Carte("v70-154-45", "154-17", "sante-publique", "Pneumonie", "unique", 7,
     "Santé publique",
     "Réévaluer leur indication.",
     ("Ministère de la santé · Calendrier vaccinal", "https://sante.gouv.fr"), saisie=unique("+Inhibiteurs de la pompe à protons", "Antispasmodiques", "Bêtabloquants", "Diurétiques")))
+C(Carte("v71-154-01", "154-13", "medicaments", "Amoxicilline et pneumonie", "unique", 4,
+    "Pneumonie communautaire ambulatoire : quelle posologie d’amoxicilline chez l’adulte ?",
+    ["1 g trois fois par jour"],
+    ["Pneumocoque", "Réévaluation à 72 h"],
+    "Dose",
+    "3 g par jour en 3 prises. Réévaluer à 48-72 h ; 3, 5 ou 7 jours selon le délai de stabilité.",
+    ("SPILF-SPLF, 2025", "https://www.infectiologie.com/"), saisie=unique("+1 g trois fois par jour", "250 mg deux fois par jour", "4 g en une prise", "500 mg par jour")))
+C(Carte("v71-154-02", "154-13", "medicaments", "Légionellose grave", "unique", 7,
+    "Légionellose grave : quelle classe d’antibiotiques en première intention ?",
+    ["Fluoroquinolone"],
+    ["Germe intracellulaire", "Antigénurie"],
+    "Classe",
+    "Lévofloxacine dans les formes graves, macrolide (azithromycine) dans les formes modérées. Les bêta-lactamines sont inefficaces.",
+    ("SPILF-SPLF · Pneumonies aiguës communautaires (2025)", "https://www.infectiologie.com"), saisie=unique("+Fluoroquinolone", "Bêta-lactamine", "Aminoside", "Glycopeptide")))

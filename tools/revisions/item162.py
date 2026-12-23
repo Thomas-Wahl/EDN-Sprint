@@ -1445,3 +1445,10 @@ C(Carte("v70-162-22", "162-32", "medicaments", "Phtiriase pubienne", "unique", 7
     "Repère",
     "Dépister les IST.",
     ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Vaseline et retrait à la pince", "Perméthrine sur l’œil", "Rasage du crâne", "Aciclovir")))
+C(Carte("v71-162-01", "162-10", "scores", "Score de Nugent", "unique", 7,
+    "Vaginose bactérienne : quel score lit-on sur le frottis coloré au Gram ?",
+    ["Score de Nugent"],
+    ["0 à 10", "Lactobacilles raréfiés"],
+    "Score",
+    "De 7 à 10 : vaginose. Cliniquement, critères d’Amsel : leucorrhées grises, pH > 4,5, odeur de poisson, clue-cells.",
+    ("CNGOF-SPILF 2019 · Infections génitales hautes", "https://www.cngof.fr"), saisie=unique("+Score de Nugent", "Score de Bishop", "Score de Gleason", "Score de Manning")))

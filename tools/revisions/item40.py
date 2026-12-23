@@ -545,3 +545,10 @@ C(Carte("v70-040-13", "040-05", "biologie", "Infection génitale haute", "unique
     "Microbiologie",
     "Au spéculum.",
     ("CNGOF · Référentiel de gynécologie, item 40 Algies pelviennes chez la femme", "https://cngof.fr"), saisie=unique("+Endocol", "Urètre seul", "Cul-de-sac postérieur seul", "Pharynx")))
+C(Carte("v71-040-01", "040-08", "signes", "Endométriose digestive", "unique", 7,
+    "Endométriose : quel organe profond suspecter devant une douleur à la défécation pendant les règles ?",
+    ["Rectum"],
+    ["Dyschésie cataméniale", "Nodule du cul-de-sac postérieur"],
+    "Organe",
+    "La dyschésie évoque une atteinte rectosigmoïdienne, les signes urinaires une atteinte vésicale, la scapulalgie droite une atteinte diaphragmatique.",
+    ("HAS-CNGOF · Prise en charge de l’endométriose (2017)", "https://www.has-sante.fr"), saisie=unique("+Rectum", "Vessie", "Uretère", "Diaphragme")))

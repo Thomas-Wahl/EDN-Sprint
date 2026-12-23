@@ -364,3 +364,17 @@ C(Carte("v70-039-06", "039-13", "complications", "AMP", "unique", 7,
     "Complication",
     "Ascite : ponction échoguidée.",
     ("CNGOF · Référentiel de gynécologie-obstétrique, item 39 Assistance médicale à la procréation", "https://www.cngof.fr"), saisie=unique("+HBPM", "Amoxicilline", "Corticoïdes", "Fer")))
+C(Carte("v71-039-01", "039-13", "complications", "Hyperstimulation ovarienne", "unique", 7,
+    "Hyperstimulation ovarienne sévère : quelle complication vasculaire prévenir ?",
+    ["Thrombose"],
+    ["Ascite et hémoconcentration", "Héparine préventive"],
+    "Complication",
+    "La fuite plasmatique concentre le sang : ascite, oligurie, hyperviscosité. L’héparine de bas poids moléculaire est prescrite à dose préventive.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique, item 39 Assistance médicale à la procréation", "https://www.cngof.fr"), saisie=unique("+Thrombose", "Anévrisme", "Vascularite", "Dissection carotidienne")))
+C(Carte("v71-039-02", "039-12", "seuils", "Âge et AMP", "unique", 8,
+    "Assistance médicale à la procréation : jusqu’à quel anniversaire de la femme transférer un embryon ?",
+    ["45e anniversaire"],
+    ["Décret de 2021", "Prélèvement d’ovocytes avant 43 ans"],
+    "Âge",
+    "La ponction d’ovocytes est possible jusqu’à 43 ans, l’insémination et le transfert jusqu’à 45 ans. Pour l’autre membre du couple : 60 ans.",
+    ("Loi n° 2021-1017 du 2 août 2021 relative à la bioéthique", "https://www.legifrance.gouv.fr"), saisie=unique("+45e anniversaire", "35e anniversaire", "40e anniversaire", "50e anniversaire")))

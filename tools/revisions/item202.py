@@ -371,3 +371,17 @@ C(Carte("v70-202-07", "202-09", "complications", "Greffe de CSH", "unique", 7,
     "Échéance",
     "Ciclosporine et méthotrexate en prévention.",
     ("SFGM-TC · Société francophone de greffe de moelle et de thérapie cellulaire", "https://www.sfgm-tc.com"), saisie=unique("+100 jours", "10 jours", "24 heures", "5 ans")))
+C(Carte("v71-202-01", "202-04", "germes", "Inhibiteurs de JAK", "unique", 7,
+    "Inhibiteurs de JAK (tofacitinib, baricitinib) : quelle infection virale est nettement plus fréquente ?",
+    ["Zona"],
+    ["Vaccin recombinant avant traitement", "Douleur en ceinture"],
+    "Infection",
+    "Les autres risques sont infectieux, thromboemboliques et cardiovasculaires. Le vaccin recombinant se fait idéalement avant l’instauration.",
+    ("Club Rhumatismes et Inflammation (SFR) · Fiches pratiques de gestion des risques des biothérapies", "https://cri-net.com"), saisie=unique("+Zona", "Hépatite A", "Oreillons", "Rubéole")))
+C(Carte("v71-202-02", "202-05", "complications", "CAR-T cells", "unique", 7,
+    "Fièvre et hypotension quelques jours après des CAR-T cells : quelle complication ?",
+    ["Syndrome de relargage cytokinique"],
+    ["Interleukine 6 élevée", "Infection à éliminer"],
+    "Complication",
+    "Il survient surtout la première semaine. Le tocilizumab est le traitement de référence des formes marquées.",
+    ("Club Rhumatismes et Inflammation (SFR) · Fiches pratiques de gestion des risques des biothérapies", "https://cri-net.com"), saisie=unique("+Syndrome de relargage cytokinique", "Réaction du greffon contre l’hôte", "Maladie sérique", "Paludisme transfusionnel")))

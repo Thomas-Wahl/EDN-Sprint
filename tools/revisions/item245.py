@@ -65,8 +65,8 @@ C(Carte("isur-causes-primaire", "245-08", "etiologies", "Causes d’insuffisance
     "Étiologies",
     "Causes de l’adulte : rétraction corticale auto-immune (première cause, anticorps anti-21-hydroxylase, parfois polyendocrinopathie auto-immune), tuberculose (surrénales calcifiées), hémorragie ou thrombose bilatérale (anticoagulants, syndrome des antiphospholipides, sepsis à méningocoque), métastases bilatérales (poumon, sein), infections de l’immunodéprimé (CMV), adrénoleucodystrophie chez l’homme jeune, causes iatrogènes (surrénalectomie bilatérale, mitotane, kétoconazole, inhibiteurs de checkpoint). Le syndrome de Sheehan donne une insuffisance corticotrope, pas primaire.",
     CEEDMM, saisie=multiple("+Rétraction corticale auto-immune", "+Tuberculose surrénalienne", "+Hémorragie bilatérale sous anticoagulant", "+Métastases bilatérales", "Syndrome de Sheehan", "Adénome hypophysaire")))
-C(Carte("isur-causes-corticotrope", "245-09", "etiologies", "Deux causes principales d’insuffisance corticotrope", "multi", 1,
-    "Quelles sont les deux principales causes d’insuffisance corticotrope ?",
+C(Carte("isur-causes-corticotrope", "245-09", "etiologies", "Causes principales d’insuffisance corticotrope", "multi", 1,
+    "Quelles sont les principales causes d’insuffisance corticotrope ?",
     ["Corticothérapie prolongée, tumeur hypothalamo-hypophysaire"],
     ["Freinage", "Tumeur de la selle turcique"],
     "Étiologies",
@@ -902,3 +902,10 @@ C(Carte("v70-245-10", "245-25", "etiologies", "Insuffisance surrénale", "unique
     "Étiologie",
     "Calcifications ensuite.",
     ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, insuffisance surrénale de l’enfant ; HAS PNDS hyperplasie congénitale des surrénales 2021", "https://www.has-sante.fr"), saisie=unique("+Hémorragie surrénalienne", "Hyperplasie congénitale", "Adénome", "Tuberculose")))
+C(Carte("v71-245-01", "245-12", "medicaments", "Hydrocortisone substitutive", "unique", 6,
+    "Insuffisance surrénale de l’adulte : quelle dose quotidienne d’hydrocortisone ?",
+    ["15 à 25 mg"],
+    ["Deux ou trois prises", "Plus forte le matin"],
+    "Dose",
+    "15 à 25 mg par jour en 2 à 3 prises, la plus forte au lever ; ajouter la fludrocortisone dans la forme primitive.",
+    ("SFE 2017 · Consensus sur l’insuffisance surrénale de l’adulte (Ann Endocrinol 2017)", "https://doi.org/10.1016/j.ando.2017.10.001"), saisie=unique("+15 à 25 mg", "100 à 200 mg", "1 à 2 mg", "60 à 80 mg")))

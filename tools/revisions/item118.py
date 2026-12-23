@@ -423,3 +423,10 @@ C(Carte("v70-118-06", "118-15", "sante-publique", "Handicap", "unique", 7,
     "Acteur",
     "Patient : démarche volontaire.",
     ("Collège français des enseignants universitaires de médecine physique et de réadaptation · Référentiel, item 118", "https://www.cofemer.fr"), saisie=unique("+Médecin agréé par la préfecture", "Médecin traitant", "Neurologue du service", "Assureur")))
+C(Carte("v71-118-01", "118-01", "sante-publique", "Auteur de la CIF", "unique", 5,
+    "Classification internationale du fonctionnement (CIF) : quelle organisation l’a publiée ?",
+    ["OMS"],
+    ["Adoptée en 2001", "Activité et participation"],
+    "Organisation",
+    "La CIF décrit fonctions, activités, participation et facteurs environnementaux. Elle a remplacé le modèle de Wood.",
+    ("OMS · Classification internationale du fonctionnement, du handicap et de la santé (CIF, 2001)", "https://www.who.int"), saisie=unique("+OMS", "Unesco", "Commission européenne", "Haute Autorité de santé")))

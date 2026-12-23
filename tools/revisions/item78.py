@@ -716,3 +716,10 @@ C(Carte("v70-078-12", "078-18", "sante-publique", "Opioïdes", "unique", 7,
     "Repère",
     "Buprénorphine : 28 jours.",
     ("HAS · Stratégies thérapeutiques pour les personnes dépendantes des opiacés : place des traitements de substitution (2004)", "https://www.has-sante.fr"), saisie=unique("+14 jours", "3 jours", "6 mois", "90 jours")))
+C(Carte("v71-078-01", "078-18", "biologie", "Méthadone et QT", "unique", 7,
+    "Méthadone à forte dose : quel examen complémentaire surveille son principal risque cardiaque ?",
+    ["Électrocardiogramme"],
+    ["QT long", "Hypokaliémie à corriger"],
+    "Examen",
+    "La méthadone allonge l’intervalle QT de façon dose-dépendante, avec un risque de torsades de pointes.",
+    ("HAS · Stratégies thérapeutiques pour les personnes dépendantes des opiacés : place des traitements de substitution (2004)", "https://www.has-sante.fr"), saisie=unique("+Électrocardiogramme", "Épreuve d’effort", "Coronarographie", "Holter tensionnel")))

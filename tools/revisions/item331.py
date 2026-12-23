@@ -1071,3 +1071,10 @@ C(Carte("v70-331-48", "331-14", "prises-en-charge", "Arrêt cardiaque de l’enf
     "Quantité",
     "Soit 0,1 mL/kg de la solution à 0,1 mg/mL.",
     ("ERC 2021 · Réanimation pédiatrique", "https://doi.org/10.1016/j.resuscitation.2021.02.015"), saisie=unique("+10 µg/kg", "1 mg/kg", "100 µg/kg", "1 µg/kg")))
+C(Carte("v71-331-01", "331-12", "prises-en-charge", "Arrêt par noyade", "unique", 5,
+    "Arrêt cardiaque par noyade : par quoi commence la réanimation ?",
+    ["5 insufflations"],
+    ["Cause asphyxique", "Puis 30/2"],
+    "Premier geste",
+    "L’arrêt est hypoxique : 5 insufflations initiales, puis compressions et insufflations 30/2. Ne pas chercher à vider l’eau.",
+    ("ERC, 2021", "https://doi.org/10.1016/j.resuscitation.2021.02.010"), saisie=unique("+5 insufflations", "Massage seul pendant 5 minutes", "Manœuvre de Heimlich", "Trois chocs électriques")))

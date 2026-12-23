@@ -834,3 +834,17 @@ C(Carte("v70-168-23", "168-02", "sante-publique", "Herpèsvirus", "unique", 7,
     "Santé publique",
     "Douleurs post-zostériennes : ≈ 10-20 %.",
     ("CMIT · E. Pilly, ECN Pilly, item 168", "https://www.infectiologie.com"), saisie=unique("+≈ 1 sur 4", "≈ 1 sur 2", "3 sur 4", "≈ 1 sur 1 000")))
+C(Carte("v71-168-01", "168-15", "medicaments", "Valaciclovir du zona", "unique", 6,
+    "Zona après 50 ans : quelle posologie de valaciclovir ?",
+    ["1 g trois fois par jour"],
+    ["7 jours", "Dans les 72 heures"],
+    "Dose",
+    "1 g × 3 par jour pendant 7 jours, à débuter dans les 72 h, pour prévenir les douleurs post-zostériennes. Adapter à la fonction rénale.",
+    ("SPILF, 1998", "https://www.infectiologie.com/"), saisie=unique("+1 g trois fois par jour", "500 mg par jour", "200 mg cinq fois par jour", "3 g en une prise")))
+C(Carte("v71-168-02", "168-18", "seuils", "Vaccin varicelle après contact", "unique", 7,
+    "Adulte non immunisé exposé à la varicelle : sous combien de jours le vacciner ?",
+    ["3 jours"],
+    ["Vaccin vivant atténué", "Contre-indiqué pendant la grossesse"],
+    "Délai",
+    "La vaccination dans les trois jours qui suivent l’exposition évite ou atténue la maladie. Femme enceinte ou immunodéprimé : immunoglobulines spécifiques.",
+    ("HAS · Recommandation vaccinale contre le zona, place du vaccin Shingrix, 2024", "https://www.has-sante.fr"), saisie=unique("+3 jours", "10 jours", "21 jours", "30 jours")))

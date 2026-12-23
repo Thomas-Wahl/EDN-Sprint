@@ -459,3 +459,38 @@ C(Carte("v70-189-11", "189-05", "medicaments", "Immunosuppresseurs", "unique", 7
     "Traitement",
     "Sérogroupes ACWY et B.",
     ("CMIT · E. Pilly, Infections chez l’immunodéprimé", "https://www.infectiologie.com"), saisie=unique("+Méningocoque", "Tétanos", "Rougeole", "Zona")))
+C(Carte("v71-189-01", "189-04", "mecanismes", "Maladie de Bruton", "unique", 7,
+    "Maladie de Bruton : quelles cellules manquent dans le sang ?",
+    ["Lymphocytes B"],
+    ["Garçon après 6 mois", "Agammaglobulinémie"],
+    "Cellules",
+    "La mutation du gène BTK bloque la maturation des cellules B. Traitement par immunoglobulines polyvalentes à vie.",
+    ("CEREDIH · Centre de référence des déficits immunitaires héréditaires, signes d’alerte et PNDS déficit immunitaire commun variable", "https://www.ceredih.fr"), saisie=unique("+Lymphocytes B", "Lymphocytes T", "Monocytes", "Plaquettes")))
+C(Carte("v71-189-02", "189-03", "mecanismes", "Syndrome de DiGeorge", "unique", 7,
+    "Syndrome de DiGeorge : quelle délétion chromosomique ?",
+    ["22q11"],
+    ["Hypocalcémie néonatale", "Cardiopathie conotroncale"],
+    "Délétion",
+    "Hypoplasie du thymus et des parathyroïdes, cardiopathie conotroncale, fente palatine : FISH ou puce à ADN.",
+    ("CEREDIH · Centre de référence des déficits immunitaires héréditaires, signes d’alerte et PNDS déficit immunitaire commun variable", "https://www.ceredih.fr"), saisie=unique("+22q11", "5p", "15q11", "7q11")))
+C(Carte("v71-189-03", "189-03", "biologie", "Déficit combiné sévère", "unique", 7,
+    "Déficit immunitaire combiné sévère du nourrisson : quelle anomalie de l’hémogramme alerte ?",
+    ["Lymphopénie"],
+    ["Diarrhée et muguet persistants", "BCG contre-indiqué"],
+    "Anomalie",
+    "Toute valeur de lymphocytes inférieure à 3 G/L avant un an doit faire évoquer un DICS : isolement, pas de vaccin vivant, greffe de moelle.",
+    ("CEREDIH · Centre de référence des déficits immunitaires héréditaires, signes d’alerte et PNDS déficit immunitaire commun variable", "https://www.ceredih.fr"), saisie=unique("+Lymphopénie", "Thrombocytose", "Polyglobulie", "Hyperéosinophilie isolée")))
+C(Carte("v71-189-04", "189-07", "mecanismes", "Granulomatose septique", "unique", 8,
+    "Granulomatose septique chronique : quelle fonction du polynucléaire est déficiente ?",
+    ["Explosion oxydative"],
+    ["NADPH oxydase", "Abcès à Aspergillus et à staphylocoque"],
+    "Fonction",
+    "La NADPH oxydase ne produit plus de dérivés actifs de l’oxygène. Le test à la dihydrorhodamine fait le diagnostic.",
+    ("Collège des enseignants d’immunologie (ASSIM) · Immunologie fondamentale et immunopathologie, item 189 Déficit immunitaire", "https://www.assim.refer.org"), saisie=unique("+Explosion oxydative", "Adhésion à l’endothélium", "Synthèse d’anticorps", "Présentation d’antigène")))
+C(Carte("v71-189-05", "189-05", "germes", "Lymphome après greffe", "unique", 6,
+    "Lymphome B survenant après une greffe d’organe : quel virus est le plus souvent en cause ?",
+    ["Virus d’Epstein-Barr"],
+    ["Immunosuppression profonde", "PCR quantitative"],
+    "Virus",
+    "La réduction de l’immunosuppression est la première mesure, complétée par le rituximab.",
+    ("CMIT · E. Pilly, Infections chez l’immunodéprimé", "https://www.infectiologie.com"), saisie=unique("+Virus d’Epstein-Barr", "Virus de l’hépatite A", "Virus varicelle-zona", "Parvovirus B19")))

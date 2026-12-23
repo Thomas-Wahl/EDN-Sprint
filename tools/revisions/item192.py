@@ -547,3 +547,10 @@ C(Carte("v70-192-20", "192-02", "sante-publique", "Maladies auto-immunes", "uniq
     "Santé publique",
     "Formes radiographiques : 2 à 3 pour 1.",
     ("Collège des enseignants d’immunologie (ASSIM) · Immunopathologie, item 192", "https://www.assim.refer.org"), saisie=unique("+Spondyloarthrite axiale", "Lupus", "Sjögren", "Hashimoto")))
+C(Carte("v71-192-01", "192-05", "prises-en-charge", "Dermatomyosite de l’adulte", "unique", 7,
+    "Dermatomyosite de l’adulte : quelle maladie associée rechercher dès le diagnostic ?",
+    ["Cancer"],
+    ["Érythème héliotrope", "Anticorps anti-TIF1 gamma"],
+    "Maladie associée",
+    "Le risque est maximal dans les trois ans qui entourent le diagnostic, surtout après 40 ans et avec des anticorps anti-TIF1 gamma.",
+    ("Collège de médecine interne (SNFMI) · Référentiel, maladies auto-immunes systémiques", "https://www.snfmi.org"), saisie=unique("+Cancer", "Sarcoïdose", "Tuberculose", "Maladie cœliaque")))

@@ -288,3 +288,17 @@ C(Carte("v70-256-06", "256-08", "sante-publique", "Sport", "unique", 7,
     "Santé publique",
     "30 à 60 g de glucides par heure.",
     ("Société française de médecine de l’exercice et du sport · Référentiel, item 256 Aptitude au sport", "https://www.sfmes.org"), saisie=unique("+Eau sucrée et peu salée", "Eau pure à volonté", "Boisson énergisante", "Lait")))
+C(Carte("v71-256-01", "256-05", "maladies", "Mort subite après 35 ans", "unique", 4,
+    "Mort subite du sportif après 35 ans : quelle est la première cause ?",
+    ["Maladie coronaire"],
+    ["Facteurs de risque", "Épreuve d’effort"],
+    "Étiologie",
+    "Après 35 ans, l’athérome coronaire domine : interroger sur les facteurs de risque avant une reprise intense.",
+    ("Société française de cardiologie · Recommandations du club des cardiologues du sport, ECG de repos du sportif", "https://www.sfcardio.fr"), saisie=unique("+Maladie coronaire", "Myocardite", "Syndrome de Brugada", "Cardiomyopathie hypertrophique")))
+C(Carte("v71-256-02", "256-03", "prises-en-charge", "Règles d’or du sportif", "unique", 4,
+    "Fièvre ou syndrome grippal : combien de temps suspendre le sport intense ?",
+    ["8 jours après la guérison"],
+    ["Myocardite", "Club des cardiologues du sport"],
+    "Conseil",
+    "Pas de sport intense pendant une fièvre ni dans les 8 jours qui suivent un syndrome grippal : risque de myocardite.",
+    ("Société française de médecine de l’exercice et du sport · Référentiel, item 256 Aptitude au sport", "https://www.sfmes.org"), saisie=unique("+8 jours après la guérison", "24 heures après la fièvre", "2 mois", "6 mois")))
