@@ -754,3 +754,10 @@ C(Carte("v71-242-12", "242-11", "maladies", "Un vieux goitre se réveille", "uni
     "Diagnostic",
     "Un scanner injecté peut le déclencher.",
     ("SFE · Consensus sur la prise en charge de la maladie de Basedow, Ann Endocrinol 2016;77:621-30", "https://doi.org/10.1016/j.ando.2016.10.001"), saisie=unique("+Goitre multinodulaire toxique", "Thyroïdite de Hashimoto débutante", "Maladie de Basedow", "Cancer vésiculaire")))
+C(Carte("v71-242-13", "242-03", "signes", "Un cœur pressé", "unique", 1,
+    "Excès d’hormones thyroïdiennes : quel rythme cardiaque observe-t-on le plus ?",
+    ["Tachycardie sinusale"],
+    ["Persiste au repos et la nuit", "Propranolol"],
+    "Signe",
+    "Elle persiste au repos et la nuit.",
+    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques (CEEDMM) · Item 242", "https://www.sfendocrino.org"), saisie=unique("+Tachycardie sinusale", "Bloc auriculoventriculaire", "Fibrillation ventriculaire", "Rythme jonctionnel lent")))

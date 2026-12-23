@@ -956,3 +956,10 @@ C(Carte("v71-129-14", "129-07", "prises-en-charge", "Bouger malgré le genou", "
     "Séances",
     "Une douleur légère pendant l’effort est acceptable.",
     ("Collège français des enseignants en rhumatologie (COFER) · Item 129, arthrose", "https://www.rhumatologie.asso.fr"), saisie=unique("+3 à 5", "0", "1", "14")))
+C(Carte("v71-129-15", "129-06", "maladies", "Une petite taille et des hanches usées", "unique", 3,
+    "Arthrose des hanches et du rachis à 25 ans chez un sujet petit : quelle maladie ?",
+    ["Dysplasie spondylo-épiphysaire"],
+    ["Génétique", "Vertèbres aplaties"],
+    "Maladie",
+    "Les vertèbres y sont aplaties sur la radiographie.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Item 129, arthrose", "https://www.rhumatologie.asso.fr"), saisie=unique("+Dysplasie spondylo-épiphysaire", "Maladie de Paget", "Spondyloarthrite axiale débutante", "Goutte")))

@@ -378,3 +378,17 @@ C(Carte("v71-039-02", "039-12", "seuils", "Âge et AMP", "unique", 8,
     "Âge",
     "La ponction d’ovocytes est possible jusqu’à 43 ans, l’insémination et le transfert jusqu’à 45 ans. Pour l’autre membre du couple : 60 ans.",
     ("Loi n° 2021-1017 du 2 août 2021 relative à la bioéthique", "https://www.legifrance.gouv.fr"), saisie=unique("+45e anniversaire", "35e anniversaire", "40e anniversaire", "50e anniversaire")))
+C(Carte("v71-039-03", "039-04", "seuils", "Une course contre la cure", "unique", 2,
+    "Stimulation ovarienne en urgence avant une chimiothérapie : combien de temps prévoir ?",
+    ["≈ 2 semaines"],
+    ["Démarrage à tout moment du cycle", "Ponction"],
+    "Délai",
+    "Elle peut débuter à n’importe quel jour du cycle.",
+    ("Agence de la biomédecine · Rapport médical et scientifique, assistance médicale à la procréation", "https://www.agence-biomedecine.fr"), saisie=unique("+≈ 2 semaines", "≈ 2 jours", "≈ 2 mois", "≈ 6 mois")))
+C(Carte("v71-039-04", "039-04", "prises-en-charge", "Avant tout traitement toxique", "unique", 1,
+    "Garçon pubère ou homme avant un traitement gonadotoxique : que proposer ?",
+    ["Conserver du sperme"],
+    ["CECOS", "Quelques jours suffisent"],
+    "Mesure",
+    "Le CECOS s’en charge en quelques jours.",
+    ("Agence de la biomédecine · Rapport médical et scientifique, assistance médicale à la procréation", "https://www.agence-biomedecine.fr"), saisie=unique("+Conserver du sperme", "Dosage de la testostérone", "Congeler un fragment de rein", "Attendre la guérison")))

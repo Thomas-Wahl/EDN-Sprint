@@ -2263,3 +2263,17 @@ C(Carte("v71-188-76", "188-10", "seuils", "Souffler après la nébulisation", "u
     "Seuil",
     "L’hospitalisation est alors décidée.",
     ("GINA · Stratégie internationale asthme (2026)", "https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf"), saisie=unique("+< 50 %", "< 80 %", "< 95 %", "< 5 %")))
+C(Carte("v71-188-77", "188-21", "prises-en-charge", "Une feuille sur le frigo", "unique", 1,
+    "Quel document, commenté avec l’asthmatique, réduit ses hospitalisations ?",
+    ["Plan d’action personnalisé"],
+    ["Trois zones de couleur", "Remis et expliqué"],
+    "Document",
+    "Il décrit quoi faire selon les symptômes ou le débit de pointe.",
+    ("GINA · Stratégie internationale asthme (2026)", "https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf"), saisie=unique("+Plan d’action personnalisé", "Certificat de non-contre-indication", "Compte rendu de spirométrie", "Déclaration de maladie")))
+C(Carte("v71-188-78", "188-21", "signes", "Une couleur pour l’urgence", "unique", 2,
+    "Débit de pointe sous la moitié de la valeur habituelle : quelle zone du plan d’asthme ?",
+    ["Rouge"],
+    ["Bronchodilatateur aussitôt", "Appel du 15"],
+    "Zone",
+    "Elle commande d’appeler le 15.",
+    ("GINA · Stratégie internationale asthme (2026)", "https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf"), saisie=unique("+Rouge", "Verte", "Orange", "Bleue")))

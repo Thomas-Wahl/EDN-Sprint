@@ -1192,3 +1192,17 @@ C(Carte("v71-230-43", "230-02", "signes", "Un brassard de chaque côté", "uniqu
     "Signe",
     "Un angioscanner de l’aorte suit sans délai.",
     ("Collège national des enseignants de cardiologie · Référentiel", "https://www.sfcardio.fr/page/referentiel-cardiologie"), saisie=unique("+Asymétrie tensionnelle", "Hypotension orthostatique", "Effet blouse blanche", "HTA masquée")))
+C(Carte("v71-230-44", "230-13", "signes", "De la neige sous les doigts", "unique", 2,
+    "Cou qui crépite après des vomissements violents : que contient le tissu ?",
+    ["Air sous la peau"],
+    ["Rupture de l’œsophage", "Urgence"],
+    "Contenu",
+    "L’œsophage s’est rompu, c’est un syndrome de Boerhaave.",
+    ("Collège national des enseignants de cardiologie · Référentiel", "https://www.sfcardio.fr/page/referentiel-cardiologie"), saisie=unique("+Air sous la peau", "Pus", "Sang coagulé", "Lymphe")))
+C(Carte("v71-230-45", "230-13", "complications", "Un poumon qui lâche", "unique", 1,
+    "Sujet longiligne, douleur brutale et silence d’un côté : quel diagnostic ?",
+    ["Pneumothorax"],
+    ["Tympanisme", "Bulles apicales"],
+    "Diagnostic",
+    "La percussion est tympanique du même côté.",
+    ("Collège national des enseignants de cardiologie · Référentiel", "https://www.sfcardio.fr/page/referentiel-cardiologie"), saisie=unique("+Pneumothorax", "Péricardite", "Dissection aortique", "Spasme de l’œsophage")))

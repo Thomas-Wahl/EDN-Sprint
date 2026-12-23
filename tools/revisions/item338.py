@@ -1125,3 +1125,31 @@ C(Carte("v71-338-33", "338-12", "medicaments", "La bonne dose pour un petit", "u
     "Dosage",
     "Au-delà de 25 à 30 kg, on passe à 0,30 mg.",
     ("World Allergy Organization · Anaphylaxis guidance 2020", "https://doi.org/10.1016/j.waojou.2020.100472"), saisie=unique("+0,15 mg", "0,50 mg", "1 mg", "0,01 mg")))
+C(Carte("v71-338-34", "338-08", "medicaments", "Un œdème sans histamine", "unique", 2,
+    "Langue énorme sous ramipril, adrénaline sans effet : quel traitement spécifique ?",
+    ["Icatibant ou C1-inhibiteur"],
+    ["Bradykinine", "Arrêt définitif de l’IEC"],
+    "Traitement",
+    "Il vise la voie de la bradykinine.",
+    ("SFMU-SRLF 2016 · Prise en charge de l’anaphylaxie en médecine d’urgence", "https://www.sfmu.org/upload/consensus/RFE_anaphylaxie_2016.pdf"), saisie=unique("+Icatibant ou C1-inhibiteur", "Antihistaminique à double dose", "Corticoïde inhalé", "Glucagon")))
+C(Carte("v71-338-35", "338-08", "medicaments", "Remplir vite", "unique", 2,
+    "Choc anaphylactique, tension à 70 après deux injections : quel remplissage ?",
+    ["Cristalloïdes 20 mL/kg"],
+    ["Vasodilatation et fuite capillaire", "Jambes surélevées"],
+    "Remplissage",
+    "La fuite capillaire vide les vaisseaux en quelques minutes.",
+    ("SFMU-SRLF 2016 · Prise en charge de l’anaphylaxie en médecine d’urgence", "https://www.sfmu.org/upload/consensus/RFE_anaphylaxie_2016.pdf"), saisie=unique("+Cristalloïdes 20 mL/kg", "Albumine 1 mL/kg", "Glucosé à 5 % 20 mL/kg", "Concentrés de globules rouges")))
+C(Carte("v71-338-36", "338-08", "prises-en-charge", "À travers le pantalon", "unique", 1,
+    "Stylo d’adrénaline : dans quelle partie du corps l’enfoncer ?",
+    ["Cuisse"],
+    ["Face externe", "Même à travers un jean"],
+    "Site",
+    "Le muscle y est gros et bien vascularisé.",
+    ("SFMU-SRLF 2016 · Prise en charge de l’anaphylaxie en médecine d’urgence", "https://www.sfmu.org/upload/consensus/RFE_anaphylaxie_2016.pdf"), saisie=unique("+Cuisse", "Fesse", "Ventre", "Bras, sous la peau")))
+C(Carte("v71-338-37", "338-08", "seuils", "Un deuxième stylo", "unique", 2,
+    "Quel délai en minutes justifie de porter deux stylos sur soi ?",
+    ["5"],
+    ["Deux stylos sur soi", "Même dose"],
+    "Délai",
+    "C’est pourquoi on porte deux stylos sur soi.",
+    ("SFMU-SRLF 2016 · Prise en charge de l’anaphylaxie en médecine d’urgence", "https://www.sfmu.org/upload/consensus/RFE_anaphylaxie_2016.pdf"), saisie=unique("+5", "1", "30", "60")))

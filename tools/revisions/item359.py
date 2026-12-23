@@ -1620,3 +1620,24 @@ C(Carte("v71-359-43", "359-05", "maladies", "Un poumon sans tensioactif", "uniqu
     "Maladie",
     "Des corticoïdes donnés à la mère la préviennent.",
     ("Définition de Berlin du SDRA", "https://doi.org/10.1001/jama.2012.5669"), saisie=unique("+Maladie des membranes hyalines", "Tachypnée transitoire du nouveau-né", "Inhalation méconiale", "Hernie diaphragmatique")))
+C(Carte("v71-359-44", "359-07", "signes", "Quelques secondes de panique", "unique", 1,
+    "Cacahuète, toux brutale, cyanose puis plus rien : comment nommer cet épisode ?",
+    ["Syndrome de pénétration"],
+    ["Récit des parents", "Bronchoscopie"],
+    "Épisode",
+    "Son récit suffit à indiquer une bronchoscopie.",
+    ("Société française de pédiatrie · Détresse respiratoire", "https://www.sfpediatrie.com"), saisie=unique("+Syndrome de pénétration", "Spasme du sanglot", "Crise de croup spasmodique", "Malaise vagal")))
+C(Carte("v71-359-45", "359-07", "complications", "Question d’angle", "unique", 1,
+    "Bronche souche la plus verticale et la plus large : de quel côté ?",
+    ["Droite"],
+    ["Fausses routes", "Angle de 25 degrés"],
+    "Côté",
+    "Les fausses routes et les sondes trop poussées y vont aussi.",
+    ("Société française de pédiatrie · Détresse respiratoire", "https://www.sfpediatrie.com"), saisie=unique("+Droite", "Gauche", "Les deux à égalité", "Variable selon le sexe")))
+C(Carte("v71-359-46", "359-07", "complications", "En bas à droite", "unique", 2,
+    "Corps étranger inhalé assis ou debout : dans quel territoire pulmonaire tombe-t-il ?",
+    ["Lobe inférieur droit"],
+    ["Bronche plus verticale", "Pneumonies récidivantes au même endroit"],
+    "Territoire",
+    "La gravité et l’axe de la bronche souche l’expliquent.",
+    ("Société française de pédiatrie · Détresse respiratoire", "https://www.sfpediatrie.com"), saisie=unique("+Lobe inférieur droit", "Lobe supérieur gauche", "Lingula", "Lobe azygos")))

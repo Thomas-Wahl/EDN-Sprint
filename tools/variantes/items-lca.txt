@@ -6049,3 +6049,479 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Rapport de vraisemblance négatif à 0,03 : que permet ce test ?
 - Mesurer la gravité / Suivre le traitement / Dater les lésions
 ~ Sensibilité à 99 %, test négatif : quelle décision devient possible ?
+
+@ r61-v71-lca-394
+= Fréquence d’un cas sur 100 000 : pourquoi une étude prospective est-elle irréaliste ? ⇒ Trop de sujets à suivre
+~ Quel obstacle fait préférer une étude cas-témoins dans une maladie très rare ?
+~ Sarcome touchant dix Français par an, équipe tentée par une cohorte : quel obstacle ?
+- Trop de critères de jugement / Accord éthique impossible / Témoins trop malades
+~ Maladie rarissime : quelle difficulté pratique condamne le suivi d’exposés et de non-exposés ?
+
+@ r61-v71-lca-395
+= Essai plateforme sur une épidémie : quelle souplesse le protocole autorise-t-il ? ⇒ Ajouter ou retirer des bras
+~ Quelle souplesse permet un groupe contrôle commun à plusieurs traitements ?
+~ RECOVERY, printemps 2020, une molécule abandonnée et une nouvelle testée : quelle souplesse ?
+- Modifier le seuil de 5 % / Recruter sans critères / Publier avant la fin
+~ RECOVERY pendant le Covid : que pouvait-on modifier en cours d’étude ?
+
+@ r61-v71-lca-396
+= Interdiction du tabac et infarctus mois par mois : que compare une série interrompue ? ⇒ La tendance avant et après
+~ Que compare-t-on quand une période sert de référence à une autre ?
+~ Taxe sur les sodas en 2018, ventes relevées chaque mois pendant dix ans : que compare-t-on ?
+- Le premier et le dernier mois seuls / Les cas et leurs témoins / Les régions riches et pauvres
+~ Loi entrée en vigueur en janvier : comment juger son effet sur des relevés mensuels ?
+
+@ r61-v71-lca-397
+= Cas-témoins : que risque-t-on en choisissant des témoins trop semblables aux cas ? ⇒ Masquer une association réelle
+~ Quel danger court-on si l’exposition devient identique dans les deux groupes ?
+~ Témoins pris parmi les collègues d’atelier, amiante étudiée, odds ratio à 1 : quel danger ?
+- Inverser cause et effet / Fausser le diagnostic / Allonger le suivi
+~ Apparier sur un facteur lié à l’exposition : quelle conséquence sur le résultat ?
+
+@ r61-v71-lca-398
+= Kappa nul entre deux lecteurs : que vaut leur concordance ? ⇒ Accord dû au hasard
+~ Que signifie un kappa que deux lecteurs répondant à l’aveugle égaleraient ?
+~ Deux internes classent cent électrocardiogrammes, kappa calculé à zéro : que conclure ?
+- Accord excellent / Mesure impossible / Erreur de calcul
+~ Reproductibilité entre deux radiologues : que révèle un coefficient de Cohen nul ?
+
+@ r61-v71-lca-399
+= Pharmacovigilance après l’AMM : dans quelle phase du médicament est-on ? ⇒ Phase IV
+~ Quelle phase expose assez de patients pour révéler les effets rares ?
+~ Trois cas de myocardite signalés chez un million de vaccinés : quelle phase ?
+- Phase préclinique / Phase 0 / Phase de dose-finding
+~ Médicament déjà en pharmacie : comment se nomme l’étape de surveillance ?
+
+@ r61-v71-lca-400
+= Quel type d’étude compare des moyennes nationales sans données individuelles ? ⇒ Écologique
+~ Quelle étude, faite sur des moyennes, ne conclut rien pour un individu ?
+~ Consommation de chocolat et prix Nobel, un point par pays : quel type d’étude ?
+- Transversale / Diagnostique / De phase I
+~ Un point du graphique égale un pays : comment appelle-t-on ce type d’étude ?
+
+@ r61-v71-lca-401
+= Quelle étude teste la faisabilité d’un protocole avant le grand essai ? ⇒ Étude pilote
+~ Quelle étude ne cherche pas à prouver l’efficacité, seulement la faisabilité ?
+~ Quinze volontaires, un questionnaire à roder, recrutement chronométré : quel type d’étude ?
+- Étude de cohorte / Revue systématique / Registre national
+~ Avant un essai de 2 000 patients : quel galop d’essai organise-t-on ?
+
+@ r61-v71-lca-402
+= Coefficient kappa : quelle valeur traduit une concordance obtenue par chance ? ⇒ 0
+~ Quelle valeur de kappa se trouve juste au-dessus du désaccord ?
+~ Deux dermatologues tirent à la courte paille leurs diagnostics : quel kappa attendre ?
+- 0,2 / 0,6 / 0,95
+~ Observateurs qui répondent au hasard : vers quelle valeur tend leur kappa ?
+
+@ r61-v71-lca-403
+= Essai de non-infériorité très favorable : peut-on ensuite tester la supériorité ? ⇒ Oui, si c’était prévu
+~ Peut-on enchaîner deux tests quand le protocole l’annonce d’avance ?
+~ Apixaban non inférieur à la warfarine, IC sous 1, plan hiérarchique publié : supériorité possible ?
+- Non, sauf en phase IV / Oui, si p < 0,2 / Non, il faut un second essai
+~ Passer de « pas moins bon » à « meilleur » : est-ce permis dans le même essai ?
+
+@ r61-v71-lca-404
+= Vingt comparaisons indépendantes sans correction : quelle chance d’une fausse alerte ? ⇒ 64 %
+~ Quelle probabilité une correction de Bonferroni ramènerait-elle près de 5 % ?
+~ Vingt gènes étudiés, aucun lié à la maladie, un article annonce une découverte : quel risque ?
+- 1 % / 36 % / 95 %
+~ Multiplier vingt hypothèses au risque de 5 % : quelle probabilité d’au moins une erreur ?
+
+@ r61-v71-lca-405
+= Risque bêta d’un essai dimensionné à 80 % de puissance : quelle valeur ? ⇒ 20 %
+~ Quelle erreur de deuxième espèce correspond à une puissance de 80 % ?
+~ Essai négatif, médicament pourtant efficace, puissance à 80 % : quelle était la probabilité ?
+- 1 % / 10 % / 40 %
+~ Quatre chances sur cinq de voir l’effet : quel risque de passer à côté ?
+
+@ r61-v71-lca-406
+= Médiane de survie « NR » dans un tableau : que s’est-il passé ? ⇒ Moins de la moitié d’événements
+~ Quelle explication donner à une courbe qui n’est pas descendue à 50 % ?
+~ Kaplan-Meier à 70 % après trois ans, colonne « médiane » vide : que comprendre ?
+- Trop de censures volontaires / Erreur du statisticien / Effectif inférieur à trente
+~ Courbe de Kaplan-Meier restée au-dessus de la ligne médiane : comment l’expliquer ?
+
+@ r61-v71-lca-407
+= Seuil de 5 %, vingt tests inutiles : combien de résultats « positifs » par hasard ? ⇒ 1
+~ Quel nombre obtient-on en multipliant vingt tests par le risque alpha ?
+~ Vingt dosages sans intérêt, un seul ressort « significatif » : combien en attendait-on ?
+- 2 / 4 / 20
+~ Vingt marqueurs sans lien avec la maladie : combien paraîtront liés à tort ?
+
+@ r61-v71-lca-408
+= Puissance statistique portée à 90 % : quel risque d’erreur de deuxième espèce ? ⇒ 10 %
+~ Quel risque bêta reste-t-il à 90 % de puissance, au prix d’un effectif plus grand ?
+~ Neuf essais sur dix verraient l’effet, le vôtre ne voit rien : quel était le risque ?
+- 2 % / 15 % / 45 %
+~ Recruter davantage pour atteindre 90 % de puissance : quelle erreur reste possible ?
+
+@ r61-v71-lca-409
+= Courbe de survie : quel statut pour un sujet sans événement à la date de point ? ⇒ Censurée
+~ Quel statut un petit trait vertical signale-t-il sur une courbe de survie ?
+~ Suivie huit mois, en pleine forme quand l’étude ferme : comment la coder ?
+- Guérie / Randomisée / Contaminée
+~ Observation arrêtée avant tout événement : quel adjectif emploie le statisticien ?
+
+@ r61-v71-lca-410
+= Que chiffre l’indice de fragilité d’un essai positif ? ⇒ Événements suffisant à perdre la significativité
+~ Que mesure un indice souvent inférieur à dix dans les grandes revues ?
+~ p = 0,04, et p = 0,06 si deux malades changeaient de case : que chiffre-t-on ?
+- Risque de chute des participants / Coût par vie sauvée / Erreurs de saisie tolérées
+~ Basculer deux patients de colonne annule le résultat : quel concept cela illustre-t-il ?
+
+@ r61-v71-lca-411
+= Ajouter les essais un par un par ordre de date : que voit-on se dessiner ? ⇒ L’évolution de l’effet avec le temps
+~ Que montre une analyse où l’on repère la date à laquelle la preuve suffisait ?
+~ Thrombolyse de l’infarctus, 1973 à 1988, une ligne ajoutée par essai : que lit-on ?
+- Le biais de chaque centre / L’âge moyen des patients / La marge de non-infériorité
+~ Preuves empilées année après année : quelle information en tirer ?
+
+@ r61-v71-lca-412
+= Mammographie : comment définir le nombre de femmes à dépister ? ⇒ Tests nécessaires pour éviter un décès
+~ Quelle définition donner à un nombre qui atteint souvent plusieurs centaines dans le dépistage ?
+~ « 700 à inviter pendant dix ans », dit la brochure : que veut dire ce nombre ?
+- Places disponibles par mois / Biopsies inutiles par an / Femmes refusant l’examen
+~ Efficacité d’un dépistage : que veut dire « il faut en inviter 500 » ?
+
+@ r61-v71-lca-413
+= Quel défaut cherche-t-on avec le test d’Egger et le funnel plot ? ⇒ Un biais de publication
+~ Quel défaut se révèle quand les petites études négatives manquent ?
+~ Entonnoir vide en bas à droite, p d’Egger à 0,02 : que soupçonner ?
+- Un effet centre / Un biais de classement / Un surappariement
+~ Études négatives restées au tiroir : comment nomme-t-on ce travers ?
+
+@ r61-v71-lca-414
+= Quel niveau initial, contre faible pour l’observationnel, accorde-t-on à l’essai randomisé ? ⇒ Élevé
+~ GRADE : quelle certitude initiale avant de déclasser un essai randomisé ?
+~ Dix essais tirés au sort, encore aucun défaut relevé : quel niveau inscrire au tableau ?
+- Nul / Intermédiaire / Indéterminé
+~ Preuves issues d’un tirage au sort : de quel niveau de confiance part-on ?
+
+@ r61-v71-lca-415
+= De la certitude « élevée » à « très faible » : combien d’échelons compte GRADE ? ⇒ Quatre
+~ Combien d’échelons de certitude, la force étant notée séparément ?
+~ Un, deux, trois ou quatre ronds pleins dans la colonne « qualité » : combien d’échelons ?
+- Trois / Six / Sept
+~ Ronds noirs et blancs d’un tableau de synthèse : combien de niveaux de preuve possibles ?
+
+@ r61-v71-lca-416
+= Fichiers patient par patient réunis : quel avantage sur les données publiées ? ⇒ Analyses en sous-groupes fiables
+~ Quel avantage tire-t-on de connaître l’âge et le stade de chaque patient ?
+~ Douze équipes envoient leurs fichiers bruts, question sur les plus de 75 ans : quel avantage ?
+- Randomisation refaite / Aveugle garanti / Résultats immédiats
+~ Réunir les fichiers bruts de vingt essais : que gagne-t-on par rapport aux tableaux publiés ?
+
+@ r61-v71-lca-417
+= p = 0,30 dans un essai de supériorité : écrire « traitements équivalents » est-il fautif ? ⇒ Oui, simple absence de preuve
+~ Conclure à l’égalité sans essai d’équivalence est-il une erreur ?
+~ Quarante patients, différence non significative, titre « même efficacité » : faut-il le contester ?
+- Non, si la revue est réputée / Non, p est assez grand / Non, si les groupes sont comparables
+~ « Aucune différence significative, donc efficacité identique » : ce raisonnement est-il faux ?
+
+@ r61-v71-lca-418
+= Pourquoi une étude à intervalle étroit compte-t-elle davantage dans une méta-analyse ? ⇒ De sa précision
+~ De quoi vient le poids, calculé comme l’inverse de la variance ?
+~ Essai de 9 000 patients parmi six petits essais : d’où vient son poids ?
+- Du pays d’origine / Du nombre d’auteurs / De sa durée de rédaction
+~ Contribution d’un essai au résultat global : de quelle qualité dépend-elle ?
+
+@ r61-v71-lca-419
+= Recommandation forte selon GRADE : quel choix attend-on de patients bien informés ? ⇒ La plupart l’accepteraient
+~ Quel choix attendre, à l’inverse d’une recommandation faible qui se discute ?
+~ Statine après infarctus, balance claire, brochure lue par cent malades : que feraient-ils ?
+- Ils attendraient dix ans / La moitié hésiterait / Presque tous diraient non
+~ Conseil qualifié de « fort » par un groupe d’experts : que feraient des patients éclairés ?
+
+@ r61-v71-lca-420
+= Douleur cotée sur 10, 100 ou 24 points selon l’essai : pourquoi standardiser ? ⇒ Échelles de mesure différentes
+~ Pour quelle raison diviser chaque différence moyenne par l’écart type ?
+~ Hamilton dans trois essais, MADRS dans cinq autres, une seule synthèse : pourquoi standardiser ?
+- Traducteurs différents / Trop de données manquantes / Pays trop nombreux
+~ SMD plutôt que moyenne brute dans un forest plot : pour quelle raison ?
+
+@ r61-v71-lca-421
+= Quel type évite l’erreur écologique liée aux moyennes de chaque essai ? ⇒ Sur données individuelles
+~ Quel type de méta-analyse étudie bien l’influence de l’âge sur l’effet ?
+~ Chaque équipe a envoyé une ligne par malade, avec sa date de naissance : quel type ?
+- Sur données publiées / Narrative / Bayésienne sans patient
+~ Une ligne par malade plutôt qu’une ligne par essai : comment nommer cette synthèse ?
+
+@ r61-v71-lca-422
+= Proportion de perdus de vue rendant un essai franchement suspect : laquelle ? ⇒ 20 %
+~ Quel seuil rend un essai suspect, alors que sous 5 % l’effet est négligeable ?
+~ Cent inclus, vingt-trois introuvables à un an : quel seuil usuel est dépassé ?
+- 3 % / 50 % / 80 %
+~ Biais d’attrition : à partir de quel taux d’abandon s’alarmer ?
+
+@ r61-v71-lca-423
+= Pour quel type d’études l’outil Cochrane RoB 2 est-il conçu ? ⇒ Essais randomisés
+~ Quelles études évalue-t-il, ROBINS-I se chargeant de celles sans tirage au sort ?
+~ Tableau de pastilles vertes et rouges, colonne « attribution » en tête : quelles études juge-t-on ?
+- Études animales / Enquêtes qualitatives / Registres
+~ Biais dû à l’attribution, aux écarts, aux données manquantes : quelles études note-t-on ainsi ?
+
+@ r61-v71-lca-424
+= Un participant sur quatre introuvable à la fin : quelle confiance dans les résultats ? ⇒ Très douteux
+~ Quel jugement porter si un scénario du pire inverse la conclusion ?
+~ 400 inclus, 300 analysés, traitement « gagnant » de deux décès : que penser du résultat ?
+- Solides par analyse per protocole / Valides en double aveugle / Généralisables à tous
+~ Beaucoup de sorties d’étude dans le groupe traité : que valent les conclusions ?
+
+@ r61-v71-lca-425
+= Quel outil note cinq domaines de biais dans un essai randomisé ? ⇒ RoB 2
+~ Quel outil classe chaque essai en risque faible, réserves ou élevé ?
+~ Rédaction d’une revue Cochrane, douze essais, deux lecteurs indépendants : quel outil de biais ?
+- STROBE / CONSORT / GRADE
+~ Attribution, écarts, données manquantes, mesure, sélection des résultats : quel outil les passe en revue ?
+
+@ r61-v71-lca-426
+= Annoncer un risque de 4 % : quelle image aide le mieux le patient ? ⇒ Cent pictogrammes, dont quatre colorés
+~ Quel support garde le même dénominateur pour chaque option expliquée au patient ?
+~ « 4 %, c’est beaucoup ? », demande une patiente fâchée avec les chiffres : que montrer ?
+- Un tableau de p / Un odds ratio / Une équation de régression
+~ Rendre un pourcentage parlant pendant la consultation : quel dessin utiliser ?
+
+@ r61-v71-lca-427
+= Forest plot : quel aspect du symbole reflète un essai aux nombreux participants ? ⇒ Carré plus grand
+~ Quel aspect accompagne un intervalle de confiance plus court dans un forest plot ?
+~ Six lignes, une énorme marque au milieu et un trait minuscule : que signale cette marque ?
+- Étoile au bout du trait / Cercle vide / Flèche vers la droite
+~ Contribution de chaque essai dans un graphique en forêt : à quoi la voit-on ?
+
+@ r61-v71-lca-428
+= Quelle unité combine durée de vie gagnée et qualité de cette vie ? ⇒ QALY
+~ Quelle unité sert aux analyses coût-utilité ?
+~ Prothèse de hanche, dix ans de vie bien meilleure : quelle unité compte ce gain ?
+- HbA1c / GIR / OR
+~ Année pondérée par l’état de santé : comment la nomme-t-on en économie ?
+
+@ r61-v71-lca-429
+= Étude sans tirage au sort : quel est le but d’un score de propension ? ⇒ Rapprocher deux groupes observés
+~ Quel but poursuit un score qui ne corrige que les facteurs mesurés ?
+~ Opérés plus jeunes que les non-opérés, chacun apparié à son semblable : dans quel but ?
+- Garantir l’aveugle / Vérifier le diagnostic / Mesurer l’observance
+~ Probabilité de recevoir le traitement calculée pour chacun : à quoi cela sert-il ?
+
+@ r61-v71-lca-430
+= Mortalité divisée par deux chez les traités : que vaut le risque relatif ? ⇒ 0,5
+~ Quelle valeur de risque relatif correspond à une réduction relative de 50 % ?
+~ Dix décès pour cent traités, vingt pour cent témoins : quel rapport calculer ?
+- 0,2 / 1 / 5
+~ Deux fois moins d’événements sous traitement : comment l’écrire en risque relatif ?
+
+@ r61-v71-lca-431
+= Quelle valeur d’odds ratio obtient-on par 3 200 divisé par 1 200 ? ⇒ 2,67
+~ Cas-témoins, (40 × 80) / (60 × 20) : quelle valeur trouve-t-on ?
+~ Quarante cas sur cent exposés, vingt témoins sur cent : quelle cote relative ?
+- 1 / 4 / 0,25
+~ Tableau croisé, 40 et 60 en haut, 20 et 80 en bas : quel OR ?
+
+@ r61-v71-lca-432
+= Effet visible chez les hommes seuls, interaction non significative : que conclure ? ⇒ Pas de différence d’effet démontrée
+~ Que conclure quand le résultat global reste le meilleur résumé ?
+~ Hommes p = 0,01, femmes p = 0,20, interaction p = 0,40 : que retenir ?
+- Femmes résistantes au traitement / Dose à doubler chez la femme / Biais de mémorisation
+~ Un sous-groupe « gagne », l’autre non, test d’interaction muet : quelle leçon ?
+
+@ r61-v71-lca-433
+= Vingt dosages, normes à 95 % : quelle chance d’une anomalie sans maladie ? ⇒ Environ 64 %
+~ Quelle probabilité de fausse anomalie plaide pour prescrire moins d’analyses ?
+~ « Bilan complet » demandé par un sportif bien portant : quel risque d’un astérisque au moins ?
+- Environ 1 % / Environ 36 % / Environ 80 %
+~ Prescrire vingt analyses à quelqu’un en pleine santé : à quelle fréquence l’une sort-elle des bornes ?
+
+@ r61-v71-lca-434
+= Effectif multiplié par quatre : quel effet sur la largeur de l’intervalle de confiance ? ⇒ Divisée par deux
+~ Quel effet a l’effectif, puisque l’intervalle suit la racine carrée de n ?
+~ Pilote de 100 malades puis essai de 400, même écart type : que devient l’intervalle ?
+- Divisée par seize / Triplée / Réduite de dix pour cent
+~ Précision d’une moyenne quand l’échantillon passe de 50 à 200 : quel changement ?
+
+@ r61-v71-lca-435
+= Test négatif : quel rapport de vraisemblance écarte presque la maladie ? ⇒ Moins de 0,1
+~ Quel seuil effondre la cote de départ d’une maladie après un test négatif ?
+~ D-dimères normaux, probabilité clinique faible, RV− publié : quelle valeur souhaiter ?
+- Moins de 0,9 / Exactement 2 / Plus de 5
+~ RV négatif d’un bon examen d’exclusion : quelle valeur vise-t-on ?
+
+@ r61-v71-lca-436
+= Inverse de la réduction absolue du risque : que calcule-t-on ? ⇒ Nombre de sujets à traiter
+~ Quel indicateur d’efficacité arrondit-on à l’unité supérieure ?
+~ 1 divisé par 0,04, le professeur écrit 25 au tableau : que représente ce résultat ?
+- Rapport de vraisemblance / Fraction attribuable / Valeur prédictive
+~ Réduction absolue de 2 % : quel indicateur vaut alors 50 ?
+
+@ r61-v71-lca-437
+= Réduction absolue du risque de 0,05 : combien de malades traiter pour un bénéfice ? ⇒ 20
+~ Quelle valeur obtient-on en divisant 1 par 0,05 ?
+~ Cinq événements évités pour cent malades traités : quel nombre à traiter ?
+- 4 / 25 / 50
+~ Réduction absolue du risque de 5 points : quel NNT en déduire ?
+
+@ r61-v71-lca-438
+= Non-infériorité : quelle comparaison entre l’intervalle et la marge permet de conclure ? ⇒ Borne défavorable sous la marge
+~ Quelle condition exige-t-on, la marge étant fixée avant de lancer l’étude ?
+~ Marge à 1,38, IC 0,79 à 1,19 : quelle condition est remplie ?
+- La médiane atteint 1 / Les deux groupes ont le même effectif / Le risque relatif vaut 0
+~ Nouveau traitement « pas moins bon » : que doit-on lire sur l’intervalle de confiance ?
+
+@ r61-v71-lca-439
+= Bioéquivalence d’un générique : où l’intervalle de confiance doit-il tomber ? ⇒ Entièrement entre les deux marges
+~ Quelle position l’intervalle doit-il occuper par rapport à 80 et 125 % ?
+~ Générique, IC du rapport des concentrations de 0,91 à 1,02 : où se trouve-t-il ?
+- Centré sur zéro / Hors des limites / Au contact de 1 seulement
+~ Montrer que deux médicaments se valent : quelle place pour l’intervalle ?
+
+@ r61-v71-lca-440
+= Se et Sp de 90 %, un malade sur cent : que vaut un résultat positif ? ⇒ Environ 8 %
+~ Quelle VPP obtient-on avec 9 vrais positifs et 99 faux ?
+~ Dépistage de masse, courrier « positif », maladie très rare : quelle probabilité d’être malade ?
+- Environ 30 % / Environ 70 % / Environ 100 %
+~ Maladie touchant une personne sur cent, test positif : quelle chance d’être vraiment atteint ?
+
+@ r61-v71-lca-441
+= OR ajusté de 1,05 pour l’âge en années : que se passe-t-il à chaque anniversaire ? ⇒ Cote multipliée par 1,05 par année
+~ Quelle lecture conduit à élever 1,05 à la puissance 10 pour dix ans ?
+~ Régression logistique, ligne « âge (ans) » : 1,05 [1,02-1,08]. Comment la lire ?
+- Risque absolu de 5 % / Âge moyen de 105 mois / Effet nul après 5 ans
+~ Variable continue dans un modèle logistique : comment traduire un coefficient de 1,05 ?
+
+@ r61-v71-lca-442
+= Que mettre au numérateur et au dénominateur de la létalité ? ⇒ Décès parmi les malades
+~ Quelle définition donner à la mesure de gravité qu’est la létalité ?
+~ Ebola, cent infectés, cinquante morts : quelle notion s’exprime ainsi ?
+- Nouveaux cas annuels / Survivants à cinq ans / Naissances vivantes
+~ Létalité et mortalité : que compte-t-on dans la première ?
+
+@ r61-v71-lca-443
+= Quelle valeur obtient-on en divisant 2 700 par 700 ? ⇒ 3,86
+~ (30 × 90) / (70 × 10) : quelle valeur d’odds ratio ?
+~ Trente cas sur cent ont fumé, dix témoins sur cent : quel rapport des cotes ?
+- 0,26 / 2 / 5,4
+~ Cas exposés 30 %, témoins exposés 10 % : que vaut l’odds ratio ?
+
+@ r61-v71-lca-444
+= Diviser par deux la largeur d’un intervalle : quel facteur appliquer au nombre de sujets ? ⇒ 4
+~ Quel facteur découle de la relation entre largeur et racine carrée de l’effectif ?
+~ Sondage de 250 personnes, on souhaite une marge d’erreur moitié moindre : quel facteur ?
+- 3 / 6 / 10
+~ Obtenir un intervalle deux fois plus étroit : combien de fois plus de patients ?
+
+@ r61-v71-lca-445
+= PubMed : comment croiser l’antidiabétique oral et la maladie de la grossesse étudiée ? ⇒ metformin AND gestational diabetes
+~ Quelle équation retient seulement les articles contenant les deux notions ?
+~ Mémoire de sage-femme, 40 000 références avec une union : quelle équation restreint ?
+- metformin OR insulin / gestational OR diet / NOT pregnancy
+~ Chercher les essais d’un antidiabétique oral chez la femme enceinte : quelle requête taper ?
+
+@ r61-v71-lca-446
+= Diagramme de flux d’un essai : quelle information y lire ? ⇒ Que devient chaque patient ?
+~ À quelle question répond une figure comptant inclus, perdus de vue et analysés ?
+~ Figure 1, flèches descendantes, « n = 312 » puis « n = 288 » : quelle question éclaire-t-elle ?
+- Quelle dose choisir ? / Qui finance ? / Où publier ?
+~ Première figure d’un essai CONSORT : que permet-elle de vérifier ?
+
+@ r61-v71-lca-447
+= Quelle grille guide la rédaction d’une étude observationnelle ? ⇒ STROBE
+~ Quelle grille de vingt-deux items guide les études sans intervention ?
+~ Cohorte de 12 000 infirmières, la revue réclame une liste remplie : laquelle ?
+- CARE / SPIRIT / ARRIVE
+~ Étude cas-témoins à soumettre : quelle liste de contrôle joindre ?
+
+@ r61-v71-lca-448
+= Revue scientifique douteuse : quelle promesse éditoriale doit alerter ? ⇒ Acceptation en quelques jours
+~ Quel indice trahit l’absence d’une vraie relecture par les pairs ?
+~ Courriel flatteur, 1 800 dollars, réponse garantie avant dimanche : quel indice ?
+- Indexation dans MEDLINE / Comité connu / Archives anciennes
+~ Invitation à publier contre paiement : quel délai annoncé doit éveiller la méfiance ?
+
+@ r61-v71-lca-449
+= Signature d’un article biomédical : où figure en général le directeur du laboratoire ? ⇒ La dernière
+~ Quelle place reste au directeur quand la première va à qui a fait le travail ?
+~ Doctorante, deux internes, ingénieure, professeur : où écrit-on ce professeur ?
+- La troisième / L’avant-première / Dans les remerciements
+~ Liste de huit auteurs : à quel rang cherche-t-on le responsable de l’équipe ?
+
+@ r61-v71-lca-450
+= Facteur continu, OR de 1,10 par unité : quel effet pour deux unités ? ⇒ 1,21
+~ Quelle valeur trouve-t-on en multipliant 1,10 par lui-même ?
+~ Patients de 60 et 62 ans, OR annuel de 1,10 : quel rapport des cotes ?
+- 1,15 / 1,55 / 0,91
+~ Effet par année de 1,10, comparaison à vingt-quatre mois d’intervalle : quel rapport ?
+
+@ r61-v71-lca-451
+= Interaction entre âge et traitement non significative : que penser chez les plus âgés ? ⇒ Même effet jusqu’à preuve contraire
+~ Que conclure, sachant que le sous-groupe manque de puissance ?
+~ « Après 75 ans, p = 0,12 », interaction à 0,55 : que dire de ces patients ?
+- Dose à réduire de moitié / Exclusion justifiée / Essai mal randomisé
+~ Bénéfice net avant 65 ans, incertain après, sans interaction : quelle attitude raisonnable ?
+
+@ r61-v71-lca-452
+= AGREE II : que note cette grille en vingt-trois items ? ⇒ Recommandation
+~ Quel document juge-t-on jusque dans l’indépendance de ses rédacteurs ?
+~ Guide de bonne pratique signé par douze experts payés par un laboratoire : que noter ?
+- Brevet / Protocole d’essai / Notice de médicament
+~ Texte d’une société savante qui dit quoi prescrire : que coter avec AGREE II ?
+
+@ r61-v71-lca-453
+= Quatre conditions de l’ICMJE à remplir : de quoi décident-elles ? ⇒ Qui peut signer un article
+~ Que règlent des critères qui écartent les auteurs de complaisance ?
+~ Chef jamais venu aux réunions, il exige son nom en tête : que tranchent ces critères ?
+- Quand arrêter l’essai / Quel test employer / Où archiver les données
+~ Conception, rédaction, accord final, responsabilité : que valident ces quatre critères ?
+
+@ r61-v71-lca-454
+= Pourquoi une amélioration avant-après, sans comparateur, ne prouve-t-elle rien ? ⇒ Connaître l’évolution sans l’intervention
+~ Que permet le groupe contrôle quand la guérison spontanée est possible ?
+~ Rhume traité par une plante, tous guéris en huit jours : que manque-t-il de savoir ?
+- Le prix du flacon / L’avis des soignants / Le nom du fabricant
+~ Groupe placebo d’un essai : quelle information irremplaçable apporte-t-il ?
+
+@ r61-v71-lca-455
+= Critère combiné positif grâce aux seules réhospitalisations : que dire de la mortalité ? ⇒ Aucune preuve sur la mortalité
+~ Que conclure sur les décès en lisant chaque composante séparément ?
+~ Décès 8 % contre 8 %, réhospitalisations 12 % contre 19 % : que dire des décès ?
+- Guérison prouvée / Risque annulé / Survie doublée
+~ Composante la plus fréquente seule améliorée : que sait-on des décès ?
+
+@ r61-v71-lca-456
+= Nouvelle molécule testée chez des patients déjà traités : que compare l’essai « add-on » ? ⇒ Traitement ajouté au traitement habituel
+~ Quel principe d’essai ne prive personne des soins validés ?
+~ Tous gardent IEC et bêtabloquant, la moitié reçoit en plus une gliflozine : quel principe ?
+- Traitement interrompu / Traitement tiré au sort chaque mois / Traitement à la demande
+~ Placebo en plus des soins courants : comment décrire ce plan d’essai ?
+
+@ r61-v71-lca-457
+= Win ratio : par quelle composante commence la comparaison de chaque paire de patients ? ⇒ Le plus grave
+~ Quel événement regarder d’abord, le décès passant avant l’hospitalisation ?
+~ Paire de malades, l’un mort au mois 10, l’autre hospitalisé au mois 2 : que regarde-t-on ?
+- Le plus précoce / Le plus long / Le plus facile à mesurer
+~ Comparer deux patients événement par événement : lequel examiner en tête ?
+
+@ r61-v71-lca-458
+= Critère combiné significatif, autant de morts dans les deux bras : quelle affirmation serait abusive ? ⇒ Une baisse de la mortalité
+~ Quelle affirmation est abusive si le nombre de morts est égal des deux côtés ?
+~ Communiqué de presse : « il sauve des vies », 41 décès contre 40 : qu’a-t-on inventé ?
+- Un effet sur les symptômes / Une tolérance correcte / Un effectif suffisant
+~ « Réduit les décès et hospitalisations » avec des décès stables : quelle promesse est fausse ?
+
+@ r61-v71-lca-459
+= Qu’assure la randomisation annoncée dans le titre d’un essai ? ⇒ Une attribution au hasard
+~ Quelle garantie équilibre même les facteurs inconnus entre deux groupes ?
+~ Un logiciel dit « bras B » au moment d’inclure la malade : quelle garantie donne-t-il ?
+- Une dose adaptée / Un coût réduit / Une analyse sans erreur
+~ Tirage au sort informatisé : que garantit-il au départ de l’étude ?
+
+@ r61-v71-lca-460
+= Critère principal « MACE » d’un essai : que rassemble-t-il ? ⇒ Événements cardiovasculaires majeurs
+~ Que rassemble un critère où figurent décès, infarctus et AVC ?
+~ Essai d’une gliflozine, HR 0,86 sur le « 3-point » : que compte-t-on ?
+- Épisodes d’hypoglycémie / Marches de six minutes / Consultations non programmées
+~ « 3-point MACE » dans un résumé : que recouvre ce sigle ?
+
+@ r61-v71-lca-461
+= Essai multicentrique : à quoi sert le comité qui relit les dossiers d’infarctus ? ⇒ Valider chaque événement en aveugle
+~ Quel rôle joue un comité appliquant la même définition à tous les centres ?
+~ Trois cardiologues reçoivent des dossiers sans nom ni traitement : que font-ils ?
+- Surveiller le budget / Lever l’insu / Choisir la dose
+~ Comité d’adjudication : à quoi sert-il quand le médecin connaît le traitement ?

@@ -1191,3 +1191,17 @@ C(Carte("v71-099-24", "099-15", "medicaments", "Ne pas renoncer trop vite", "uni
     "Nombre",
     "Un autre triptan peut ensuite réussir.",
     ("SFEMC · Recommandations migraine de l’adulte (2021)", "https://doi.org/10.1016/j.neurol.2021.07.006"), saisie=unique("+3 crises", "1 crise", "10 crises", "20 crises")))
+C(Carte("v71-099-25", "099-05", "imagerie", "Écarter une imitation", "unique", 2,
+    "Toute première algie vasculaire : quel examen écarte une cause secondaire ?",
+    ["IRM cérébrale"],
+    ["Hypophyse, sinus caverneux", "Angio-IRM associée"],
+    "Examen",
+    "Il recherche une lésion de l’hypophyse ou du sinus caverneux.",
+    ("IHS · ICHD-3, classification internationale des céphalées (2018)", "https://doi.org/10.1177/0333102417738202"), saisie=unique("+IRM cérébrale", "Radiographie des sinus", "Scanner des sinus sans injection", "Ponction lombaire")))
+C(Carte("v71-099-26", "099-05", "medicaments", "Une piqûre qui délivre", "unique", 1,
+    "Douleur orbitaire atroce avec larmoiement : quel traitement calme la crise en dix minutes ?",
+    ["Sumatriptan injectable"],
+    ["Six milligrammes sous-cutanés", "Coronaropathie : non"],
+    "Traitement",
+    "Une maladie coronarienne le contre-indique.",
+    ("IHS · ICHD-3, classification internationale des céphalées (2018)", "https://doi.org/10.1177/0333102417738202"), saisie=unique("+Sumatriptan injectable", "Paracétamol oral", "Vérapamil", "Ibuprofène en suppositoire")))

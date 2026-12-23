@@ -552,3 +552,38 @@ C(Carte("v71-040-01", "040-08", "signes", "Endométriose digestive", "unique", 7
     "Organe",
     "La dyschésie évoque une atteinte rectosigmoïdienne, les signes urinaires une atteinte vésicale, la scapulalgie droite une atteinte diaphragmatique.",
     ("HAS-CNGOF · Prise en charge de l’endométriose (2017)", "https://www.has-sante.fr"), saisie=unique("+Rectum", "Vessie", "Uretère", "Diaphragme")))
+C(Carte("v71-040-02", "040-08", "maladies", "Des règles qui empêchent de vivre", "unique", 1,
+    "Règles très douloureuses résistant aux AINS chez une adolescente : quelle maladie ?",
+    ["Endométriose"],
+    ["Absentéisme scolaire", "Pilule en continu"],
+    "Maladie",
+    "Une femme sur dix en est atteinte.",
+    ("HAS-CNGOF · Prise en charge de l’endométriose (2017)", "https://www.has-sante.fr"), saisie=unique("+Endométriose", "Fibrome utérin", "Syndrome des ovaires polykystiques", "Vaginose")))
+C(Carte("v71-040-03", "040-08", "complications", "Des organes collés", "unique", 2,
+    "Infection génitale haute ancienne : quelles séquelles provoquent des douleurs durables ?",
+    ["Adhérences pelviennes"],
+    ["Dyspareunie", "Infertilité tubaire"],
+    "Séquelles",
+    "Elles tirent sur les organes à chaque mouvement.",
+    ("HAS-CNGOF · Prise en charge de l’endométriose (2017)", "https://www.has-sante.fr"), saisie=unique("+Adhérences pelviennes", "Polypes de l’endomètre", "Calculs des uretères", "Varices vulvaires")))
+C(Carte("v71-040-04", "040-08", "signes", "Du sang dans les urines au bon moment", "unique", 2,
+    "Hématurie rythmée par les règles : quel organe l’endométriose a-t-elle envahi ?",
+    ["Vessie"],
+    ["Brûlures mictionnelles cycliques", "ECBU stérile"],
+    "Organe",
+    "L’ECBU reste stérile malgré les brûlures.",
+    ("HAS-CNGOF · Prise en charge de l’endométriose (2017)", "https://www.has-sante.fr"), saisie=unique("+Vessie", "Rein", "Rectum", "Trompe")))
+C(Carte("v71-040-05", "040-08", "signes", "Un siège qui soulage", "unique", 3,
+    "Brûlure du périnée du cycliste : dans quelle posture disparaît-elle ?",
+    ["Assise sur les toilettes"],
+    ["Nerf pudendal", "Aggravée par la selle"],
+    "Posture",
+    "Le périnée n’y est plus comprimé.",
+    ("HAS-CNGOF · Prise en charge de l’endométriose (2017)", "https://www.has-sante.fr"), saisie=unique("+Assise sur les toilettes", "Assise sur une chaise dure", "Debout penché en avant", "À genoux sur le lit")))
+C(Carte("v71-040-06", "040-08", "signes", "Un nodule derrière l’utérus", "unique", 3,
+    "Nodule d’endométriose entre vagin et tube digestif : quel organe risque l’infiltration ?",
+    ["Rectum"],
+    ["Selles douloureuses au moment des règles", "IRM"],
+    "Organe",
+    "L’échoendoscopie précise la profondeur atteinte.",
+    ("HAS-CNGOF · Prise en charge de l’endométriose (2017)", "https://www.has-sante.fr"), saisie=unique("+Rectum", "Estomac", "Cæcum", "Duodénum")))

@@ -287,3 +287,10 @@ C(Carte("v71-246-02", "246-03", "seuils", "Taille d’une gynécomastie", "uniqu
     "Mesure",
     "On parle de gynécomastie dès 2 cm de tissu glandulaire ; moins de 2 cm est banal chez l’homme adulte.",
     ("CEEDMM · Référentiel d’endocrinologie, item 246 Gynécomastie", "https://www.sfendocrino.org"), saisie=unique("+2 cm", "5 mm", "8 cm", "10 cm")))
+C(Carte("v71-246-03", "246-05", "mecanismes", "Angiomes et paumes rouges", "unique", 2,
+    "Angiomes stellaires et paumes rouges du cirrhotique : quel déséquilibre hormonal ?",
+    ["Excès relatif d’œstrogènes"],
+    ["Clairance diminuée du foie", "Testostérone basse"],
+    "Déséquilibre",
+    "Le foie malade épure mal ces hormones.",
+    ("CEEDMM · Référentiel d’endocrinologie, item 246 Gynécomastie", "https://www.sfendocrino.org"), saisie=unique("+Excès relatif d’œstrogènes", "Manque d’insuline", "Hypersécrétion d’hormone de croissance", "Excès de cortisol")))

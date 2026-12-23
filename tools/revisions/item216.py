@@ -1188,3 +1188,10 @@ C(Carte("v71-216-33", "216-01", "mecanismes", "Des corps en bâtonnet", "unique"
     "Tissu",
     "Les mégacaryocytes en fabriquent également.",
     ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+Endothélium", "Foie", "Moelle osseuse", "Muscle strié")))
+C(Carte("v71-216-34", "216-09", "medicaments", "Un dérivé de la vitamine A", "unique", 1,
+    "Leucémie promyélocytaire : quel dérivé de la vitamine A donner sans attendre ?",
+    ["Acide tout-trans-rétinoïque"],
+    ["Avant même la confirmation", "Différenciation"],
+    "Traitement",
+    "Il force les blastes à mûrir.",
+    ("ISTH · Score de CIVD", "https://doi.org/10.1055/s-0037-1616068"), saisie=unique("+Acide tout-trans-rétinoïque", "Hydroxocobalamine", "Isotrétinoïne en gélules", "Acide folinique")))

@@ -242,3 +242,10 @@ C(Carte("v71-254-02", "254-04", "complications", "Vitamine avant sucre", "unique
     "Encéphalopathie",
     "On donne la vitamine B1 avant toute perfusion de glucose.",
     ("CNGOF · Référentiel de gynécologie-obstétrique, item 254 Besoins nutritionnels de la femme enceinte", "https://www.cngof.fr"), saisie=unique("+Gayet-Wernicke", "Encéphalopathie hépatique", "Encéphalite herpétique", "Encéphalopathie de Hashimoto")))
+C(Carte("v71-254-03", "254-05", "medicaments", "L’ampoule du septième mois", "unique", 2,
+    "Cholécalciférol 100 000 UI chez la femme enceinte : à quel moment ?",
+    ["Dose unique au 3e trimestre"],
+    ["Début du septième mois", "Prescription systématique"],
+    "Moment",
+    "Elle est avalée au début du septième mois.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique, item 254 Besoins nutritionnels de la femme enceinte", "https://www.cngof.fr"), saisie=unique("+Dose unique au 3e trimestre", "Une ampoule chaque semaine", "Dose unique avant la conception", "Une ampoule à l’accouchement")))

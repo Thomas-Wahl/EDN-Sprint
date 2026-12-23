@@ -565,3 +565,10 @@ C(Carte("v71-185-12", "185-08", "etiologies", "La tempe et la mâchoire", "uniqu
     "Vascularite",
     "Elle peut rendre aveugle en quelques heures.",
     ("Collège français des enseignants en rhumatologie (COFER) et en médecine interne · Référentiel, item 185 Réaction inflammatoire", "https://www.lecofer.org"), saisie=unique("+Artérite à cellules géantes", "Périartérite noueuse", "Vascularite associée aux IgA", "Maladie de Behçet")))
+C(Carte("v71-185-13", "185-07", "biologie", "Presque une journée", "unique", 2,
+    "CRP : en combien de temps sa concentration est-elle divisée par deux ?",
+    ["≈ 19 heures"],
+    ["Suivi d’un antibiotique", "Constante"],
+    "Demi-vie",
+    "Elle permet de suivre l’effet d’un traitement au jour le jour.",
+    ("Collège français des enseignants en rhumatologie (COFER) et en médecine interne · Référentiel, item 185 Réaction inflammatoire", "https://www.lecofer.org"), saisie=unique("+≈ 19 heures", "≈ 1 heure", "≈ 4 heures", "≈ 21 jours")))

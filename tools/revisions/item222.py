@@ -1175,3 +1175,17 @@ C(Carte("v71-222-40", "222-06", "methodologie", "Ils ont arrêté parce que mala
     "Biais",
     "Ils ont souvent arrêté pour raison de santé.",
     ("Santé publique France · Repères alcool et activité physique", "https://www.santepubliquefrance.fr"), saisie=unique("+Anciens buveurs abstinents", "Buveurs perdus de vue", "Buveurs occasionnels du week-end", "Mesure de la tension")))
+C(Carte("v71-222-41", "222-01", "sante-publique", "Agir avant la maladie", "unique", 1,
+    "Empêcher la maladie d’apparaître : quel acte illustre ce niveau de prévention ?",
+    ["Vaccination"],
+    ["Prévention primaire", "Réduire l’incidence"],
+    "Acte",
+    "Il réduit l’incidence, et non la prévalence des complications.",
+    ("Collège national des enseignants de cardiologie · Référentiel", "https://www.sfcardio.fr"), saisie=unique("+Vaccination", "Dépistage par mammographie", "Rééducation après un AVC", "Déprescription")))
+C(Carte("v71-222-42", "222-01", "sante-publique", "Beaucoup de petits risques", "unique", 3,
+    "Selon Geoffrey Rose, d’où vient la majorité des infarctus d’une population ?",
+    ["Les sujets à risque modéré"],
+    ["Effectif bien plus nombreux", "Mesures pour tous"],
+    "Groupe",
+    "Ils sont bien plus nombreux que les malades à haut risque.",
+    ("Collège national des enseignants de cardiologie · Référentiel", "https://www.sfcardio.fr"), saisie=unique("+Les sujets à risque modéré", "Les sujets à très haut risque", "Les sujets sans aucun risque", "Les seuls fumeurs")))

@@ -1323,3 +1323,17 @@ C(Carte("v71-331-36", "331-08", "prises-en-charge", "Un boîtier sous la clavicu
     "Distance",
     "On peut aussi coller les patchs devant et derrière.",
     ("ERC 2021 · Réanimation de base de l’adulte", "https://doi.org/10.1016/j.resuscitation.2021.02.009"), saisie=unique("+À 8 cm du boîtier", "À 1 cm du boîtier", "Sur le boîtier", "À 40 cm du boîtier")))
+C(Carte("v71-331-37", "331-09", "medicaments", "Une voie abandonnée", "unique", 2,
+    "Adrénaline dans la sonde trachéale : quelle place dans un arrêt cardiaque ?",
+    ["Plus recommandée"],
+    ["Voie veineuse puis osseuse", "Concentrations aléatoires"],
+    "Place",
+    "La voie osseuse l’a remplacée.",
+    ("ERC 2021 · Réanimation avancée de l’adulte", "https://doi.org/10.1016/j.resuscitation.2021.02.010"), saisie=unique("+Plus recommandée", "Première intention", "Réservée à l’asystolie", "Équivalente à la voie veineuse")))
+C(Carte("v71-331-38", "331-09", "mecanismes", "Une dose incertaine", "unique", 2,
+    "Médicament versé dans la sonde d’intubation : quel défaut pharmacologique ?",
+    ["Absorption imprévisible"],
+    ["Concentration sanguine aléatoire", "Alvéoles inondées"],
+    "Défaut",
+    "Elle dépend de la perfusion pulmonaire, effondrée pendant l’arrêt.",
+    ("ERC 2021 · Réanimation avancée de l’adulte", "https://doi.org/10.1016/j.resuscitation.2021.02.010"), saisie=unique("+Absorption imprévisible", "Toxicité pour l’œsophage", "Élimination trop lente par le rein", "Destruction par la salive")))

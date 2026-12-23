@@ -2553,3 +2553,24 @@ C(Carte("v71-334-30", "334-05", "prises-en-charge", "Pas l’hôpital le plus pr
     "Destination",
     "Chirurgie et radiologie interventionnelle y sont disponibles jour et nuit.",
     ("SFAR-SFMU · Prise en charge du traumatisé sévère", "https://sfar.org"), saisie=unique("+Trauma center", "Clinique de proximité", "Maison médicale", "Hôpital psychiatrique")))
+C(Carte("v71-334-31", "334-10", "mecanismes", "L’étage qui répare", "unique", 3,
+    "Brûlure avec phlyctènes cicatrisant en deux semaines : quelle structure reste intacte ?",
+    ["La membrane basale en partie"],
+    ["Annexes préservées", "Peu de cicatrice"],
+    "Structure",
+    "Elle sert de support aux kératinocytes.",
+    ("SFB · Société française d’étude et de traitement des brûlures", "https://www.sfb-brulure.com"), saisie=unique("+La membrane basale en partie", "L’hypoderme seul", "Les glandes sudoripares détruites", "La couche cornée")))
+C(Carte("v71-334-32", "334-10", "seuils", "Compter en neuf", "unique", 1,
+    "Jambe et cuisse brûlées sur tout le tour : quel pourcentage de surface corporelle ?",
+    ["18 %"],
+    ["Deux fois neuf", "Adulte seulement"],
+    "Surface",
+    "C’est deux fois la valeur d’un membre supérieur.",
+    ("SFB · Société française d’étude et de traitement des brûlures", "https://www.sfb-brulure.com"), saisie=unique("+18 %", "9 %", "27 %", "36 %")))
+C(Carte("v71-334-33", "334-25", "imagerie", "Un voile de sang", "unique", 2,
+    "Blessé allongé, hémithorax gris uniforme : quel épanchement traumatique ?",
+    ["Hémothorax"],
+    ["Matité", "Drain et autotransfusion"],
+    "Diagnostic",
+    "Allongé, le sang s’étale en arrière au lieu de former un niveau.",
+    ("American College of Surgeons · ATLS", "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"), saisie=unique("+Hémothorax", "Pneumothorax", "Atélectasie", "Pneumomédiastin")))

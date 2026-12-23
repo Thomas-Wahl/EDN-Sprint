@@ -383,3 +383,10 @@ C(Carte("v71-326-09", "326-02", "medicaments", "Marge étroite", "unique", 6,
     "Propriété",
     "Lévothyroxine et immunosuppresseurs partagent ce souci.",
     ("Collège national de pharmacologie médicale · Référentiel, item 326 Cadre réglementaire de la prescription", "https://pharmacomedicale.org"), saisie=unique("+Marge thérapeutique étroite", "Prix bas", "Goût amer", "Demi-vie courte")))
+C(Carte("v71-326-10", "326-07", "biologie", "La créatinine ment", "unique", 1,
+    "Quelle estimation adapte la dose d’un anticoagulant oral chez un aîné maigre ?",
+    ["Débit de filtration"],
+    ["Cockcroft ou CKD-EPI", "Masse musculaire faible"],
+    "Calcul",
+    "La fonte musculaire masque sa baisse.",
+    ("Collège national de pharmacologie médicale · Référentiel, item 326 Cadre réglementaire de la prescription", "https://pharmacomedicale.org"), saisie=unique("+Débit de filtration", "Fraction d’éjection", "Taux de prothrombine", "Indice de masse corporelle")))

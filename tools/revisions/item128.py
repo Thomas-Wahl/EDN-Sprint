@@ -945,3 +945,38 @@ C(Carte("v71-128-22", "128-08", "complications", "Piqûre semestrielle oubliée"
     "Danger",
     "Un bisphosphonate prend le relais pour l’éviter.",
     ("SFR-GRIO · Actualisation des recommandations du traitement de l’ostéoporose post-ménopausique, Joint Bone Spine 2018", "https://doi.org/10.1016/j.jbspin.2018.02.009"), saisie=unique("+Fractures vertébrales multiples", "Hypercalcémie persistante", "Ostéonécrose bilatérale des hanches", "Arthrose précoce")))
+C(Carte("v71-128-23", "128-13", "biologie", "L’enzyme de l’os en chantier", "unique", 2,
+    "Douleurs osseuses et 25-OH-vitamine D effondrée : que deviennent les phosphatases alcalines ?",
+    ["Augmentées"],
+    ["Ostéoblastes actifs", "Repli après trois mois"],
+    "Sens",
+    "Elles se normalisent après plusieurs mois de vitamine D.",
+    ("COFER · Collège français des enseignants en rhumatologie, item 128", "https://www.rhumatologie.asso.fr"), saisie=unique("+Augmentées", "Effondrées", "Normales par définition", "Indosables")))
+C(Carte("v71-128-24", "128-13", "maladies", "Un os mou", "unique", 1,
+    "Adulte carencé en vitamine D : quelle maladie donne des stries de Looser-Milkman ?",
+    ["Ostéomalacie"],
+    ["Défaut de minéralisation", "Calcium et phosphore bas"],
+    "Maladie",
+    "Chez l’enfant, la même carence donne un rachitisme.",
+    ("COFER · Collège français des enseignants en rhumatologie, item 128", "https://www.rhumatologie.asso.fr"), saisie=unique("+Ostéomalacie", "Ostéoporose", "Maladie de Paget", "Ostéogenèse imparfaite")))
+C(Carte("v71-128-25", "128-13", "imagerie", "Où chercher les fissures", "unique", 2,
+    "Pseudo-fractures par défaut de minéralisation : quel site radiographier en priorité ?",
+    ["Branches pubiennes"],
+    ["Souvent symétriques", "Bassin de face"],
+    "Site",
+    "Un cliché du bassin suffit à les voir.",
+    ("COFER · Collège français des enseignants en rhumatologie, item 128", "https://www.rhumatologie.asso.fr"), saisie=unique("+Branches pubiennes", "Voûte du crâne", "Phalanges", "Clavicules")))
+C(Carte("v71-128-26", "128-13", "signes", "Une marche de canard", "unique", 2,
+    "Faiblesse des hanches par carence en vitamine D : quelle démarche observe-t-on ?",
+    ["Dandinante"],
+    ["Moyens fessiers faibles", "Lever de chaise difficile"],
+    "Démarche",
+    "Elle rappelle la marche du canard.",
+    ("COFER · Collège français des enseignants en rhumatologie, item 128", "https://www.rhumatologie.asso.fr"), saisie=unique("+Dandinante", "Talonnante", "En ciseaux", "À petits pas, bras immobiles")))
+C(Carte("v71-128-27", "128-13", "biologie", "La glande qui compense", "unique", 2,
+    "Calcium freiné par une carence en vitamine D : comment réagit la PTH ?",
+    ["Élevée"],
+    ["Hyperparathyroïdie secondaire", "Phosphore bas"],
+    "Taux",
+    "C’est une hyperparathyroïdie secondaire.",
+    ("COFER · Collège français des enseignants en rhumatologie, item 128", "https://www.rhumatologie.asso.fr"), saisie=unique("+Élevée", "Effondrée", "Indétectable", "Normale par définition")))

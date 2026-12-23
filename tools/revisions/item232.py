@@ -1720,3 +1720,24 @@ C(Carte("v71-232-51", "232-01", "sante-publique", "La maladie de l’âge", "uni
     "Fréquence",
     "Elle est souvent découverte lors d’un AVC.",
     ("ESC 2024 · Fibrillation atriale", "https://doi.org/10.1093/eurheartj/ehae176"), saisie=unique("+≈ 1 sur 10", "≈ 1 sur 100", "≈ 1 sur 2", "≈ 1 sur 1 000")))
+C(Carte("v71-232-52", "232-07", "maladies", "Le renoncement accepté", "unique", 2,
+    "Dans quelle forme de FA renonce-t-on à toute cardioversion ?",
+    ["Permanente"],
+    ["Fréquence ralentie seulement", "Anticoagulation inchangée"],
+    "Forme",
+    "Seul le contrôle de la fréquence y garde un sens.",
+    ("ESC 2024 · Fibrillation atriale", "https://doi.org/10.1093/eurheartj/ehae176"), saisie=unique("+Permanente", "Paroxystique", "Persistante depuis moins d’un mois", "Inaugurale")))
+C(Carte("v71-232-53", "232-09", "etiologies", "Le revers de l’effort", "unique", 2,
+    "Quel loisir, pratiqué des années, dilate les oreillettes et favorise la FA ?",
+    ["Sport d’endurance intensif"],
+    ["Marathoniens, skieurs de fond", "Tonus vagal élevé"],
+    "Facteur",
+    "Le tonus vagal élevé y contribue.",
+    ("ESC 2024 · Fibrillation atriale", "https://doi.org/10.1093/eurheartj/ehae176"), saisie=unique("+Sport d’endurance intensif", "Marche quotidienne", "Yoga et gymnastique douce au quotidien", "Jeûne intermittent")))
+C(Carte("v71-232-54", "232-07", "medicaments", "Aucun score à calculer", "unique", 2,
+    "Quelles anomalies valvulaires imposent d’anticoaguler une FA sans calculer de score ?",
+    ["Rétrécissement mitral serré ou valve mécanique"],
+    ["Antivitamine K", "INR surveillé"],
+    "Situations",
+    "L’antivitamine K y reste le seul choix oral.",
+    ("ESC 2024 · Fibrillation atriale", "https://doi.org/10.1093/eurheartj/ehae176"), saisie=unique("+Rétrécissement mitral serré ou valve mécanique", "Insuffisance mitrale ou bioprothèse ancienne", "Prolapsus ou stent coronaire", "Bicuspidie ou plastie")))

@@ -792,3 +792,17 @@ C(Carte("v71-260-12", "260-11", "seuils", "Au-delà, penser au glomérule", "uni
     "Seuil",
     "Des cylindres hématiques vont dans le même sens.",
     ("Collège universitaire des enseignants de néphrologie (CUEN) · Item 260, hématurie", "https://www.cuen.fr"), saisie=unique("+> 0,5 g/g de créatinine", "> 0,05 g/g de créatinine", "> 5 g/g de créatinine", "< 0,15 g/g de créatinine")))
+C(Carte("v71-260-13", "260-07", "etiologies", "Des caillots parlants", "unique", 1,
+    "Hématurie terminale avec caillots : quelle famille de causes ?",
+    ["Urologique"],
+    ["Uroscanner et cystoscopie", "Pas de cylindres"],
+    "Origine",
+    "Les maladies glomérulaires ne donnent pas de caillots.",
+    ("Collège français des urologues (CFU) · Item 260, hématurie", "https://www.urofrance.org"), saisie=unique("+Urologique", "Néphrologique", "Hématologique", "Alimentaire")))
+C(Carte("v71-260-14", "260-07", "mecanismes", "En aval du glomérule", "unique", 2,
+    "Caillots à la miction : à quel niveau de l’appareil excréteur saigne-t-il ?",
+    ["Voies urinaires"],
+    ["Urokinase dépassée", "Bassinet, uretère, vessie"],
+    "Siège",
+    "Le glomérule, lui, donne des urines « coca-cola ».",
+    ("Collège français des urologues (CFU) · Item 260, hématurie", "https://www.urofrance.org"), saisie=unique("+Voies urinaires", "Glomérule", "Tubule proximal", "Artériole afférente")))

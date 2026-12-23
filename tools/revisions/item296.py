@@ -996,3 +996,10 @@ C(Carte("v71-296-29", "296-06", "prises-en-charge", "Appuyer cinq minutes", "uni
     "Précaution",
     "Une transfusion préalable n’est pas nécessaire.",
     ("Société française d’hématologie · Référentiel d’hématologie, item 296", "https://sfh.hematologie.net"), saisie=unique("+Compression prolongée", "Glace seule", "Transfusion systématique avant", "Suture")))
+C(Carte("v71-296-30", "296-02", "seuils", "Le temps de se sensibiliser", "unique", 2,
+    "Chute immunoallergique des neutrophiles : quel délai après une première exposition au médicament ?",
+    ["7 à 14 jours environ"],
+    ["Plus court si déjà exposé", "Chute brutale"],
+    "Délai",
+    "Il se réduit à quelques heures en cas de réexposition.",
+    ("Société française d’hématologie · Référentiel d’hématologie, item 296", "https://sfh.hematologie.net"), saisie=unique("+7 à 14 jours environ", "1 à 2 heures", "6 à 12 mois", "3 ans")))

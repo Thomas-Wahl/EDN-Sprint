@@ -331,3 +331,31 @@ C(Carte("v71-263-04", "263-02", "mecanismes", "Microangiopathie sans E. coli", "
     "Mécanisme",
     "L’éculizumab bloque la fraction C5.",
     ("HAS · PNDS Syndrome hémolytique et urémique atypique / microangiopathies thrombotiques", "https://www.has-sante.fr"), saisie=unique("+Anomalie du complément", "Shigatoxine d’une bactérie digestive", "Déficit en ADAMTS13", "Carence en vitamine B12")))
+C(Carte("v71-263-05", "263-05", "germes", "Le steak haché en cause", "unique", 1,
+    "Steak haché mal cuit et SHU : quel sérotype d’E. coli est le plus célèbre ?",
+    ["O157:H7"],
+    ["Shigatoxine", "Bovins porteurs"],
+    "Sérotype",
+    "Les bovins le portent sans être malades.",
+    ("Collège universitaire des enseignants de néphrologie · Référentiel, item 263 Néphropathies vasculaires", "https://www.cuen.fr"), saisie=unique("+O157:H7", "O1:K1", "O25:H4", "O139")))
+C(Carte("v71-263-06", "263-05", "medicaments", "Le faux ami de l’intestin", "unique", 2,
+    "E. coli producteur de shigatoxines : quel remède contre la diarrhée aggrave le risque ?",
+    ["Ralentisseur du transit"],
+    ["Toxine retenue", "Lopéramide"],
+    "Médicament",
+    "Il retient la toxine dans le côlon.",
+    ("Collège universitaire des enseignants de néphrologie · Référentiel, item 263 Néphropathies vasculaires", "https://www.cuen.fr"), saisie=unique("+Ralentisseur du transit", "Soluté de réhydratation orale", "Paracétamol", "Régime sans résidu")))
+C(Carte("v71-263-07", "263-05", "medicaments", "Attendre et soutenir", "unique", 2,
+    "SHU après une diarrhée à STEC : de quelle nature est la prise en charge ?",
+    ["Symptomatique"],
+    ["Dialyse et transfusion au besoin", "Guérison habituelle"],
+    "Nature",
+    "Dialyse et transfusion couvrent la phase aiguë.",
+    ("Collège universitaire des enseignants de néphrologie · Référentiel, item 263 Néphropathies vasculaires", "https://www.cuen.fr"), saisie=unique("+Symptomatique", "Antibiotique", "Immunosuppressive", "Anticoagulante")))
+C(Carte("v71-263-08", "263-09", "maladies", "Une femme jeune, un souffle", "unique", 2,
+    "HTA d’une femme de 35 ans avec souffle lombaire : quelle maladie artérielle ?",
+    ["Dysplasie fibromusculaire"],
+    ["Angioplastie sans stent", "Tiers moyen de l’artère"],
+    "Maladie",
+    "Une dilatation au ballon la guérit souvent.",
+    ("Collège universitaire des enseignants de néphrologie · Référentiel, item 263 Néphropathies vasculaires", "https://www.cuen.fr"), saisie=unique("+Dysplasie fibromusculaire", "Athérome bilatéral", "Maladie de Horton", "Dissection aortique chronique")))

@@ -554,3 +554,10 @@ C(Carte("v71-116-04", "116-09", "etiologies", "Gratter sans boutons", "unique", 
     "Maladie",
     "NFS, ferritine, créatinine et bilan hépatique complètent le tri.",
     ("CEDEF · Dermatologie, référentiel du Collège des enseignants en dermatologie de France, item 116 Prurit", "https://www.sfdermato.org"), saisie=unique("+Hyperthyroïdie", "Acromégalie", "Maladie d’Addison", "Hyperprolactinémie")))
+C(Carte("v71-116-05", "116-02", "medicaments", "Une ordonnance peu utile", "unique", 2,
+    "Cholestase et démangeaisons : que valent la cétirizine et ses cousins ?",
+    ["Peu d’efficacité"],
+    ["Cholestyramine préférée", "Médiateur : pas l’histamine"],
+    "Valeur",
+    "L’histamine n’est pas le médiateur en cause.",
+    ("CEDEF · Dermatologie, référentiel du Collège des enseignants en dermatologie de France, item 116 Prurit", "https://www.sfdermato.org"), saisie=unique("+Peu d’efficacité", "Efficacité constante", "Toxicité hépatique majeure", "Efficacité après un mois de traitement")))

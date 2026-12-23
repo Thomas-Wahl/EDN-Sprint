@@ -842,3 +842,17 @@ C(Carte("v71-078-18", "078-12", "medicaments", "Un spasme de plus", "unique", 2,
     "Classe",
     "L’effet alpha de la drogue n’est plus opposé.",
     ("Collège universitaire national des enseignants d’addictologie (CUNEA) · Référentiel d’addictologie, item 78", "https://www.cunea.fr"), saisie=unique("+Bêtabloquants", "Inhibiteurs calciques", "Dérivés nitrés", "Benzodiazépines")))
+C(Carte("v71-078-19", "078-02", "mecanismes", "Les serrures du cerveau", "unique", 2,
+    "Endocannabinoïdes : à quelles cibles se fixent-ils ?",
+    ["CB1 et CB2"],
+    ["Cerveau et cellules immunitaires", "Protéines G"],
+    "Récepteurs",
+    "L’un domine dans le cerveau, l’autre dans l’immunité.",
+    ("Collège universitaire national des enseignants d’addictologie (CUNEA) · Référentiel d’addictologie, item 78", "https://www.cunea.fr"), saisie=unique("+CB1 et CB2", "Mu et kappa", "GABA-A et GABA-B", "D1 et D2")))
+C(Carte("v71-078-20", "078-02", "medicaments", "L’huile des boutiques", "unique", 1,
+    "Huile de chanvre en vente libre : quelle molécule non euphorisante contient-elle ?",
+    ["Cannabidiol"],
+    ["Épilepsies rares", "Interactions hépatiques"],
+    "Molécule",
+    "Une forme purifiée traite des épilepsies rares de l’enfant.",
+    ("Collège universitaire national des enseignants d’addictologie (CUNEA) · Référentiel d’addictologie, item 78", "https://www.cunea.fr"), saisie=unique("+Cannabidiol", "Tétrahydrocannabinol", "Nabilone", "Psilocybine")))

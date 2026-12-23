@@ -964,3 +964,17 @@ C(Carte("v71-349-26", "349-13", "complications", "Le doigt qui ne plie plus", "u
     "Séquelle",
     "La rééducation débute dès les premiers jours.",
     ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 349", "https://www.sofcot.fr"), saisie=unique("+Raideur du doigt", "Hyperlaxité", "Tremblement", "Gangrène sèche")))
+C(Carte("v71-349-27", "349-07", "signes", "Une nuit sans sommeil", "unique", 1,
+    "Panaris : quel symptôme indique qu’il faut l’inciser ?",
+    ["Douleur pulsatile insomniante"],
+    ["Pus collecté", "Bloc opératoire"],
+    "Symptôme",
+    "Il traduit la présence de pus sous tension.",
+    ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 349", "https://www.sofcot.fr"), saisie=unique("+Douleur pulsatile insomniante", "Démangeaison", "Simple rougeur indolore", "Froideur du doigt")))
+C(Carte("v71-349-28", "349-03", "germes", "Une toxine de caserne", "unique", 2,
+    "Pneumonie nécrosante et furoncles chez un même patient : quelle toxine staphylococcique ?",
+    ["Leucocidine de Panton-Valentine"],
+    ["Nécrose", "Contagion intrafamiliale"],
+    "Toxine",
+    "Elle détruit les globules blancs et nécrose la peau.",
+    ("SPILF, SFD · Prise en charge des infections cutanées bactériennes courantes, HAS 2019", "https://www.has-sante.fr"), saisie=unique("+Leucocidine de Panton-Valentine", "Toxine érythrogène", "Toxine tétanique", "Shigatoxine")))

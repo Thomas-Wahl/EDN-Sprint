@@ -902,3 +902,17 @@ C(Carte("v71-102-10", "102-12", "germes", "Un champignon qui dévore", "unique",
     "Infection",
     "Une escarre noire du palais est évocatrice.",
     ("Collège des enseignants de neurologie · Référentiel, item 102", "https://www.cen-neurologie.fr"), saisie=unique("+Mucormycose", "Candidose", "Cryptococcose", "Aspergillome")))
+C(Carte("v71-102-11", "102-03", "signes", "Le muscle qui en fait trop", "unique", 3,
+    "Paralysie du droit latéral droit : comment le droit médial gauche apparaît-il au Lancaster ?",
+    ["Hyperaction"],
+    ["Loi de Hering", "Schéma le plus grand"],
+    "Aspect",
+    "La loi de Hering l’explique.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel d’ophtalmologie, item 102", "https://www.sfo-online.fr"), saisie=unique("+Hyperaction", "Paralysie", "Contracture fixée", "Aspect normal")))
+C(Carte("v71-102-12", "102-03", "signes", "Là où le muscle devrait tirer", "unique", 2,
+    "Vision double : dans quel regard la séparation des images est-elle maximale ?",
+    ["Champ du muscle paralysé"],
+    ["Tête tournée pour compenser", "Images qui s’éloignent"],
+    "Direction",
+    "Le patient tourne la tête pour l’éviter.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel d’ophtalmologie, item 102", "https://www.sfo-online.fr"), saisie=unique("+Champ du muscle paralysé", "Regard opposé au muscle atteint", "Regard au loin, tout droit", "Yeux fermés")))

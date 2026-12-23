@@ -659,3 +659,17 @@ C(Carte("v71-124-02", "124-12", "seuils", "La fenêtre favorable", "unique", 3,
     "Ancienneté",
     "Commencé plus tard, il augmente le risque coronaire.",
     ("CNGOF-GEMVi 2021 · Recommandations pour la pratique clinique : prise en charge de la femme ménopausée", "https://www.cngof.fr"), saisie=unique("+Moins de 10 ans", "Moins de 30 ans", "Moins de 25 ans", "Moins de 20 ans")))
+C(Carte("v71-124-03", "124-18", "prises-en-charge", "Un chiffre à vérifier", "unique", 2,
+    "Testostérone basse sur un premier prélèvement : quelle étape avant tout traitement ?",
+    ["Redoser le matin"],
+    ["Variations d’un jour à l’autre", "LH ensuite"],
+    "Étape",
+    "Un tiers des hommes a une valeur normale au second dosage.",
+    ("Collège des enseignants d’endocrinologie (CEEDMM) · Référentiel, item 124 ; SFE-AFU, déficit androgénique lié à l’âge", "https://www.sfendocrino.org"), saisie=unique("+Redoser le matin", "Prescrire un gel d’emblée", "Biopsier la prostate", "Doser les œstrogènes seuls")))
+C(Carte("v71-124-04", "124-18", "biologie", "Un dosage à la bonne heure", "unique", 1,
+    "Hypogonadisme suspecté : comment programmer le dosage de testostérone ?",
+    ["Le matin, deux fois"],
+    ["Avant 10 heures", "À distance d’une maladie aiguë"],
+    "Moment",
+    "La sécrétion culmine au réveil et varie d’un jour à l’autre.",
+    ("Collège des enseignants d’endocrinologie (CEEDMM) · Référentiel, item 124 ; SFE-AFU, déficit androgénique lié à l’âge", "https://www.sfendocrino.org"), saisie=unique("+Le matin, deux fois", "Le soir, une seule fois", "À minuit", "Après un repas, une fois par an")))

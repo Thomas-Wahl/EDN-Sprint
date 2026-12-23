@@ -1157,3 +1157,17 @@ C(Carte("v71-269-31", "269-05", "mecanismes", "Un tissu qui gonfle", "unique", 2
     "Tissu",
     "L’adénovirus en est souvent responsable.",
     ("Société française de chirurgie pédiatrique · Collège", "https://www.chirpediatric.fr"), saisie=unique("+Plaques de Peyer", "Ganglions inguinaux", "Nodules spléniques", "Amygdales")))
+C(Carte("v71-269-32", "269-03", "maladies", "Un ventre qui trompe", "unique", 1,
+    "Vomissements et ventre douloureux chez un enfant qui boit beaucoup : quelle urgence ?",
+    ["Acidocétose diabétique"],
+    ["Glycémie au doigt", "Respiration ample"],
+    "Diagnostic",
+    "La respiration devient ample et bruyante.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie", "https://www.cnpu.fr"), saisie=unique("+Acidocétose diabétique", "Appendicite rétrocæcale", "Gastro-entérite virale", "Migraine abdominale")))
+C(Carte("v71-269-33", "269-03", "imagerie", "Une cible dans le ventre", "unique", 1,
+    "Boudin d’invagination coupé en travers : quel aspect à l’échographie ?",
+    ["Image en cocarde"],
+    ["Pleurs par accès", "Lavement thérapeutique"],
+    "Aspect",
+    "En coupe longitudinale, on parle d’image en sandwich.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie", "https://www.cnpu.fr"), saisie=unique("+Image en cocarde", "Image en tempête de neige", "Image en grain de café", "Image en double bulle")))

@@ -496,3 +496,17 @@ C(Carte("v71-217-14", "217-03", "biologie", "Un frottis bariolé", "unique", 2,
     "Trait",
     "Les cellules malignes, elles, se ressemblent toutes.",
     ("Société française d’hématologie · Référentiel d’hématologie, item 217 Syndrome mononucléosique", "https://sfh.hematologie.net"), saisie=unique("+Population polymorphe", "Population uniforme de blastes", "Corps d’Auer", "Érythroblastose")))
+C(Carte("v71-217-15", "217-05", "signes", "Un antibiotique révélateur", "unique", 1,
+    "Éruption maculeuse sous amoxicilline pour une angine : quelle maladie révèle-t-elle ?",
+    ["Mononucléose à EBV"],
+    ["Pas de contre-indication définitive", "MNI-test"],
+    "Maladie",
+    "Les pénicillines pourront être réutilisées plus tard.",
+    ("CMIT · E. Pilly, infections à EBV, CMV, primo-infection VIH, toxoplasmose", "https://www.infectiologie.com"), saisie=unique("+Mononucléose à EBV", "Allergie vraie à vie", "Scarlatine", "Rougeole")))
+C(Carte("v71-217-16", "217-05", "germes", "La maladie du baiser", "unique", 1,
+    "Maladie du baiser : quel est le virus en cause ?",
+    ["Virus d’Epstein-Barr"],
+    ["Salive", "Incubation de 4 à 6 semaines"],
+    "Virus",
+    "Il se transmet par la salive.",
+    ("CMIT · E. Pilly, infections à EBV, CMV, primo-infection VIH, toxoplasmose", "https://www.infectiologie.com"), saisie=unique("+Virus d’Epstein-Barr", "Cytomégalovirus", "Virus de l’herpès simplex", "Adénovirus")))

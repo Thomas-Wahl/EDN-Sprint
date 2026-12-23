@@ -2007,3 +2007,38 @@ C(Carte("v71-279-98", "279-01", "methodologie", "Un sigle venu de Baveno", "uniq
     "Sigle",
     "Il désigne fibrose sévère et cirrhose compensée.",
     ("AFEF · Recommandations et données sur les maladies du foie", "https://afef.asso.fr"), saisie=unique("+cACLD", "MASLD", "MELD", "TIPS")))
+C(Carte("v71-279-99", "279-07", "biologie", "Le premier pas vers C282Y", "unique", 2,
+    "Quelle mesure sanguine précède la recherche de la mutation C282Y ?",
+    ["Coefficient de saturation de la transferrine"],
+    ["À jeun", "Seuil de 45 %"],
+    "Mesure",
+    "Au-delà de 45 %, le test génétique se discute.",
+    ("EASL 2018 · Cirrhose décompensée", "https://doi.org/10.1016/j.jhep.2018.03.024"), saisie=unique("+Coefficient de saturation de la transferrine", "Dosage du cuivre dans les urines", "Fer sérique isolé", "Récepteur soluble")))
+C(Carte("v71-279-100", "279-07", "maladies", "Des saignées qui soignent", "unique", 1,
+    "Quelle maladie du foie se traite par saignées répétées ?",
+    ["Hémochromatose génétique"],
+    ["Mutation C282Y", "Fer en excès"],
+    "Maladie",
+    "Elle touche surtout les hommes d’origine bretonne ou celtique.",
+    ("EASL 2018 · Cirrhose décompensée", "https://doi.org/10.1016/j.jhep.2018.03.024"), saisie=unique("+Hémochromatose génétique", "Maladie de Wilson", "Hépatite auto-immune", "Cholangite sclérosante")))
+C(Carte("v71-279-101", "279-07", "imagerie", "Un anneau vert sur la cornée", "unique", 2,
+    "Quel appareil met en évidence l’anneau de Kayser-Fleischer ?",
+    ["Lampe à fente"],
+    ["Cornée", "Dépôts de cuivre"],
+    "Appareil",
+    "Il éclaire la cornée par un faisceau étroit.",
+    ("EASL 2018 · Cirrhose décompensée", "https://doi.org/10.1016/j.jhep.2018.03.024"), saisie=unique("+Lampe à fente", "Rétinographe", "Tomographie de la rétine", "Tonomètre")))
+C(Carte("v71-279-102", "279-07", "biologie", "La signature d’une cholangite", "unique", 1,
+    "Cholangite biliaire primitive : quel autoanticorps suffit presque au diagnostic ?",
+    ["Anti-mitochondries"],
+    ["Type M2", "Cholestase"],
+    "Autoanticorps",
+    "Associés à une cholestase, ils évitent souvent la biopsie.",
+    ("EASL 2018 · Cirrhose décompensée", "https://doi.org/10.1016/j.jhep.2018.03.024"), saisie=unique("+Anti-mitochondries", "Anti-muscle lisse", "Anti-LKM1", "Anti-transglutaminase tissulaire")))
+C(Carte("v71-279-103", "279-07", "mecanismes", "Un déficit, deux organes", "unique", 2,
+    "Quelle protéine fabriquée par le foie protège les alvéoles pulmonaires ?",
+    ["Alpha-1-antitrypsine"],
+    ["Élastase neutralisée", "Phénotype ZZ"],
+    "Protéine",
+    "Elle neutralise l’élastase des neutrophiles.",
+    ("EASL 2018 · Cirrhose décompensée", "https://doi.org/10.1016/j.jhep.2018.03.024"), saisie=unique("+Alpha-1-antitrypsine", "Céruléoplasmine", "Haptoglobine", "Thyroglobuline")))

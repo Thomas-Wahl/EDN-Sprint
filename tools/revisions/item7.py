@@ -617,3 +617,17 @@ C(Carte("v71-007-06", "007-08", "sante-publique", "Le sens des mots", "unique", 
     "Sens",
     "Elle fonde l’exigence du consentement.",
     ("Collège des enseignants de médecine légale et de santé publique · Item 7, droits du patient", "https://www.uness.fr"), saisie=unique("+Se donner sa propre loi", "Vivre sans aucune règle", "Obéir à la loi commune", "Penser comme son groupe")))
+C(Carte("v71-007-07", "007-10", "sante-publique", "Un écrit sans date limite", "unique", 1,
+    "Quelle durée de validité la loi de 2016 a-t-elle fixée pour les directives ?",
+    ["Illimitée"],
+    ["Révocables à tout moment", "Loi de 2016"],
+    "Durée",
+    "La loi de 2016 a supprimé l’ancienne limite de trois ans.",
+    ("Code de la santé publique · Loi du 4 mars 2002 relative aux droits des malades ; articles L.1110-1 à L.1111-11", "https://www.legifrance.gouv.fr"), saisie=unique("+Illimitée", "3 ans", "5 ans, renouvelable une fois", "Un an après une hospitalisation")))
+C(Carte("v71-007-08", "007-10", "sante-publique", "Quand l’écrit prend la parole", "unique", 2,
+    "Dans quelle situation le médecin suit-il les directives anticipées ?",
+    ["Patient hors d’état d’exprimer sa volonté"],
+    ["Coma, démence avancée", "Avant la personne de confiance"],
+    "Situation",
+    "Tant que le malade parle, sa parole prime.",
+    ("Code de la santé publique · Loi du 4 mars 2002 relative aux droits des malades ; articles L.1110-1 à L.1111-11", "https://www.legifrance.gouv.fr"), saisie=unique("+Patient hors d’état d’exprimer sa volonté", "Patient en désaccord avec ses enfants", "Patient âgé de plus de 80 ans", "Patient admis aux urgences")))

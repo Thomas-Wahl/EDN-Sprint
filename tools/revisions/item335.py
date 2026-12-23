@@ -2221,3 +2221,17 @@ C(Carte("v71-335-64", "335-04", "prises-en-charge", "Faire pression à l’inté
     "Geste",
     "L’embolisation vient en cas d’échec.",
     ("Collège de chirurgie maxillo-faciale et stomatologie · Référentiel", "https://www.sfscmfco.fr"), saisie=unique("+Tamponnement", "Cautérisation chimique", "Ligature carotidienne", "Surveillance")))
+C(Carte("v71-335-65", "335-08", "complications", "Le choc remonte", "unique", 1,
+    "Chute sur la pointe du menton : quelle fracture mandibulaire chercher à distance ?",
+    ["Condylienne"],
+    ["Devant l’oreille", "Trouble de l’articulé"],
+    "Fracture",
+    "La douleur siège juste devant l’oreille.",
+    ("Collège de chirurgie maxillo-faciale et stomatologie · Référentiel", "https://www.sfscmfco.fr"), saisie=unique("+Condylienne", "Coronoïdienne isolée", "Du ramus par traction musculaire", "Dentoalvéolaire supérieure")))
+C(Carte("v71-335-66", "335-08", "complications", "Devant le tragus", "unique", 2,
+    "Contact dentaire prématuré après un coup au menton : quelle zone osseuse palper ?",
+    ["Condyle"],
+    ["En avant du tragus", "Panoramique dentaire"],
+    "Zone",
+    "Il roule sous le doigt devant le tragus.",
+    ("Collège de chirurgie maxillo-faciale et stomatologie · Référentiel", "https://www.sfscmfco.fr"), saisie=unique("+Condyle", "Symphyse", "Os hyoïde", "Épine nasale")))

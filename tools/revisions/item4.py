@@ -1462,3 +1462,10 @@ C(Carte("v71-004-19", "004-17", "seuils", "Un corps étranger dans la hanche", "
     "Délai",
     "Sans matériel, on retient trente jours.",
     ("Ministère de la santé · Définition des infections associées aux soins (2007)", "https://sante.gouv.fr"), saisie=unique("+90 jours", "15 jours", "6 mois", "45 jours")))
+C(Carte("v71-004-20", "004-11", "prises-en-charge", "Laver avant de désinfecter", "unique", 2,
+    "Antisepsie du champ opératoire : quand laver d’abord au savon ?",
+    ["En cas de souillure visible"],
+    ["Antiseptique alcoolique ensuite", "SF2H"],
+    "Situation",
+    "Sinon, l’antiseptique alcoolique suffit d’emblée.",
+    ("SF2H 2017 · Actualisation des précautions standard", "https://www.sf2h.net"), saisie=unique("+En cas de souillure visible", "Toujours, avec un savon à la bétadine", "Jamais au bloc", "Seulement chez l’enfant")))

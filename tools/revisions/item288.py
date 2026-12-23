@@ -601,3 +601,10 @@ C(Carte("v71-288-08", "288-14", "signes", "Elles ne rentrent plus seules", "uniq
     "Geste",
     "Au grade 4, elles restent dehors.",
     ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 288 Pathologie hémorroïdaire", "https://www.snfge.org"), saisie=unique("+Les réintégrer au doigt", "Les inciser au rasoir", "Attendre leur retour spontané", "Les bander")))
+C(Carte("v71-288-09", "288-13", "prises-en-charge", "Un geste de cinq minutes", "unique", 1,
+    "Quel geste soulage surtout les trois premiers jours ?",
+    ["Incision-excision du caillot"],
+    ["Avant 72 heures", "Anesthésie locale"],
+    "Geste",
+    "Il soulage surtout pendant les trois premiers jours.",
+    ("SNFCP · Recommandations pour la pratique clinique sur le traitement de la maladie hémorroïdaire (2016)", "https://www.snfcp.org"), saisie=unique("+Incision-excision du caillot", "Ligature élastique", "Sclérose à la polidocanol", "Hémorroïdectomie")))

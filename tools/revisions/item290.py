@@ -1336,3 +1336,31 @@ C(Carte("v71-290-27", "290-15", "sante-publique", "Une affaire de famille", "uni
     "Critère",
     "Deux cas avant 55 ans suffisent aussi.",
     ("HAS · Dépistage du cancer de la prostate", "https://www.has-sante.fr"), saisie=unique("+Trois cas chez des apparentés", "Un seul cas après 80 ans", "Deux cousins par alliance", "Un cas et un PSA élevé")))
+C(Carte("v71-290-28", "290-14", "mecanismes", "Côlon et utérus", "unique", 1,
+    "Quel syndrome digestif vient d’un défaut de réparation de l’ADN ?",
+    ["Syndrome de Lynch"],
+    ["Instabilité microsatellitaire", "Gènes MMR"],
+    "Prédisposition",
+    "Il vient d’un défaut de réparation de l’ADN.",
+    ("HAS · Dépistage du cancer colorectal, niveaux de risque", "https://www.has-sante.fr"), saisie=unique("+Syndrome de Lynch", "Syndrome de Peutz-Jeghers", "Syndrome de Li-Fraumeni", "Syndrome de Cowden")))
+C(Carte("v71-290-29", "290-14", "seuils", "Une surveillance avant le collège", "unique", 2,
+    "Enfant porteur d’une mutation du gène APC : à quel âge débuter l’endoscopie ?",
+    ["10 à 12 ans"],
+    ["Centaines de polypes", "Colectomie à prévoir"],
+    "Âge",
+    "Les adénomes apparaissent à l’adolescence.",
+    ("HAS · Dépistage du cancer colorectal, niveaux de risque", "https://www.has-sante.fr"), saisie=unique("+10 à 12 ans", "2 à 3 ans", "18 à 20 ans", "30 ans")))
+C(Carte("v71-290-30", "290-14", "seuils", "Un suivi serré", "unique", 2,
+    "Porteur d’une mutation MSH2 : quel intervalle entre deux coloscopies ?",
+    ["Tous les 2 ans"],
+    ["Dès le début de l’âge adulte", "Chromoendoscopie"],
+    "Rythme",
+    "L’adénome y devient cancer très vite.",
+    ("HAS · Dépistage du cancer colorectal, niveaux de risque", "https://www.has-sante.fr"), saisie=unique("+Tous les 2 ans", "Tous les 5 ans", "Tous les 10 ans", "Tous les 6 mois")))
+C(Carte("v71-290-31", "290-14", "seuils", "Un côlon enflammé dix ans", "unique", 2,
+    "Rectocolite étendue depuis dix ans : quel niveau de risque colorectal ?",
+    ["Élevé"],
+    ["Coloscopies de suivi", "Test fécal inadapté"],
+    "Niveau",
+    "Des coloscopies avec biopsies remplacent le test fécal.",
+    ("HAS · Dépistage du cancer colorectal, niveaux de risque", "https://www.has-sante.fr"), saisie=unique("+Élevé", "Moyen", "Nul", "Identique à la population générale")))

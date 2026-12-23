@@ -409,3 +409,17 @@ C(Carte("v71-137-16", "137-03", "scores", "Une échelle aux urgences", "unique",
     "Seuil",
     "L’échelle EVENDOL s’utilise de 0 à 7 ans.",
     ("Pediadol · Collège national des pédiatres universitaires, item 137 Douleur de l’enfant", "https://pediadol.org"), saisie=unique("+4/15", "2/15", "8/15", "10/15")))
+C(Carte("v71-137-17", "137-06", "medicaments", "Le gaz des petits gestes", "unique", 1,
+    "Quel mélange inhalé apaise un enfant avant une ponction lombaire ?",
+    ["Oxygène et protoxyde d’azote 50/50"],
+    ["Effet en trois minutes", "Conscience gardée"],
+    "Mélange",
+    "Son effet disparaît en cinq minutes.",
+    ("Pediadol · Collège national des pédiatres universitaires, item 137 Douleur de l’enfant", "https://pediadol.org"), saisie=unique("+Oxygène et protoxyde d’azote 50/50", "Oxygène et hélium 20/80", "Oxygène et monoxyde de carbone", "Oxygène et sévoflurane 90/10")))
+C(Carte("v71-137-18", "137-06", "seuils", "Quand retirer le masque", "unique", 2,
+    "Gaz analgésique équimolaire : au bout de combien de temps interrompre l’inhalation ?",
+    ["60 minutes"],
+    ["Pas plus de 15 jours de suite", "Pièce ventilée"],
+    "Limite",
+    "Au-delà, le risque de nausées augmente.",
+    ("Pediadol · Collège national des pédiatres universitaires, item 137 Douleur de l’enfant", "https://pediadol.org"), saisie=unique("+60 minutes", "5 minutes", "4 heures", "24 heures")))

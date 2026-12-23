@@ -1460,3 +1460,10 @@ C(Carte("v71-264-35", "264-02", "prises-en-charge", "Un an d’avance", "unique"
     "Classe",
     "Le DFG se situe alors entre 15 et 29.",
     ("KDIGO 2024 · Évaluation et prise en charge de la maladie rénale chronique", "https://doi.org/10.1016/j.kint.2023.10.018"), saisie=unique("+G4", "G1", "G2", "G3a")))
+C(Carte("v71-264-36", "264-06", "seuils", "Ne pas viser trop haut", "unique", 2,
+    "Insuffisant rénal sous darbépoétine : quelle hémoglobine ne pas dépasser, en g/dL ?",
+    ["12"],
+    ["AVC et thromboses au-delà", "Réduire la dose"],
+    "Limite",
+    "Au-delà, AVC et thromboses augmentent.",
+    ("Collège universitaire des enseignants de néphrologie · Référentiel", "https://cuen.fr"), saisie=unique("+12", "9", "10", "16")))

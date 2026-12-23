@@ -1511,3 +1511,10 @@ C(Carte("v71-224-43", "224-06", "biologie", "Compléter le risque global", "uniq
     "Dosage",
     "Il sert au calcul du SCORE2.",
     ("HAS · Prise en charge de l’HTA de l’adulte (2016)", "https://www.has-sante.fr"), saisie=unique("+Bilan lipidique complet", "Bilan hépatique et coagulation", "Dosage de la TSH", "Troponine")))
+C(Carte("v71-224-44", "224-04", "signes", "Le bras à retenir", "unique", 1,
+    "Tension à 152 à droite et 138 à gauche : sur quel bras la suivre ?",
+    ["Le bras le plus élevé"],
+    ["Première consultation", "Sténose sous-clavière possible"],
+    "Bras",
+    "Un écart de plus de 15 mmHg oriente vers une sténose sous-clavière.",
+    ("ESC 2024 · Hypertension artérielle", "https://doi.org/10.1093/eurheartj/ehae178"), saisie=unique("+Le bras le plus élevé", "Le bras le plus bas", "Le bras non dominant", "La moyenne des deux bras")))
