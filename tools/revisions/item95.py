@@ -1272,3 +1272,24 @@ C(Carte("v71-095-15", "095-05", "signes", "Douleur ressentie ailleurs", "unique"
     "Nom",
     "Elle vient des articulations ou des disques et ne dépasse guère le genou.",
     ("COFER · Collège français des enseignants en rhumatologie, référentiel", "https://www.rhumatologie.asso.fr"), saisie=unique("+Douleur projetée", "Douleur fantôme", "Douleur neuropathique", "Douleur psychogène")))
+C(Carte("v71-095-16", "095-01", "signes", "La racine souffre", "unique", 2,
+    "Hernie discale L5-S1, douleur et réflexe achilléen aboli : quel terme anatomique ?",
+    ["Radiculopathie"],
+    ["Un dermatome, un myotome", "Lasègue"],
+    "Terme",
+    "Le trajet suit un dermatome.",
+    ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Radiculopathie", "Myélopathie", "Polyneuropathie", "Mononeuropathie")))
+C(Carte("v71-095-17", "095-01", "signes", "Entre racines et troncs", "unique", 4,
+    "Tumeur de l’apex pulmonaire, déficit C8 et T1 débordant : quelle atteinte ?",
+    ["Plexopathie"],
+    ["Plexus brachial", "Pancoast-Tobias"],
+    "Atteinte",
+    "L’ENMG confirme la topographie.",
+    ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Plexopathie", "Radiculopathie C6", "Myosite", "Mononeuropathie du radial")))
+C(Carte("v71-095-18", "095-01", "signes", "Le canal du pied", "unique", 3,
+    "Brûlures de la plante la nuit, Tinel positif sous la malléole médiale : quel nerf ?",
+    ["Tibial"],
+    ["Canal tarsien", "Branches plantaires"],
+    "Nerf",
+    "C’est l’équivalent du canal carpien au pied.",
+    ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Tibial", "Fibulaire", "Sural", "Saphène")))

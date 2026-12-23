@@ -845,3 +845,31 @@ C(Carte("v71-363-05", "363-15", "imagerie", "Deux styloïdes à comparer", "uniq
     "Mesure",
     "Il devient positif quand le radius se tasse.",
     ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 363", "https://www.sofcot.fr"), saisie=unique("+Index radio-ulnaire", "Index cardiothoracique", "Index de pression systolique", "Index de Sokolow")))
+C(Carte("v71-363-06", "363-17", "complications", "Trois doigts engourdis", "unique", 2,
+    "Fourmillements des trois premiers doigts après une chute sur la main : quelle structure est touchée ?",
+    ["Nerf médian"],
+    ["Canal carpien", "Opposition du pouce"],
+    "Structure",
+    "On le teste avant et après la réduction.",
+    ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 363", "https://www.sofcot.fr"), saisie=unique("+Nerf médian", "Nerf ulnaire", "Nerf axillaire", "Nerf musculo-cutané")))
+C(Carte("v71-363-07", "363-17", "signes", "Pouls et doigts d’abord", "unique", 2,
+    "Déformation en dos de fourchette : que contrôler avant le plâtre ?",
+    ["Trouble vasculo-nerveux"],
+    ["Pouls radial, couleur, sensibilité", "Noté au dossier"],
+    "Contrôle",
+    "On le note par écrit avant toute réduction.",
+    ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 363", "https://www.sofcot.fr"), saisie=unique("+Trouble vasculo-nerveux", "Raideur de l’épaule", "Trouble de la croissance", "Allergie au plâtre")))
+C(Carte("v71-363-08", "363-17", "complications", "Le tunnel se remplit", "unique", 4,
+    "Décharges insomniantes trois heures après une réduction plâtrée : quelle complication ?",
+    ["Canal carpien aigu"],
+    ["Fendre le plâtre", "Aponévrotomie du rétinaculum"],
+    "Complication",
+    "On ouvre le plâtre, puis on opère si besoin.",
+    ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 363", "https://www.sofcot.fr"), saisie=unique("+Canal carpien aigu", "Algodystrophie précoce", "Rupture du long extenseur", "Névrome cutané")))
+C(Carte("v71-363-09", "363-17", "imagerie", "Le semi-lunaire isolé", "unique", 5,
+    "Profil du poignet : le semi-lunaire reste sous le radius, le reste part en arrière. Lésion ?",
+    ["Périlunaire"],
+    ["Un quart passe inaperçu", "Réduction urgente"],
+    "Luxation",
+    "Un quart sont manquées aux urgences.",
+    ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 363", "https://www.sofcot.fr"), saisie=unique("+Périlunaire", "Radio-ulnaire distale", "Trapézo-métacarpienne", "Scapho-trapézienne")))

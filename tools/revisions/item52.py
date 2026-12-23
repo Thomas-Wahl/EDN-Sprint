@@ -571,3 +571,24 @@ C(Carte("v71-052-04", "052-03", "imagerie", "Deux gouttes avant de mesurer", "un
     "Mesure",
     "Elle se fait à tout âge, même chez le nourrisson.",
     ("Collège des ophtalmologistes universitaires de France (COUF) · Item 52, strabisme et amblyopie", "https://www.sfo-online.fr"), saisie=unique("+Skiascopie sous cycloplégie", "Lecture de l’échelle de Monoyer", "Mesure de la pression oculaire", "Champ visuel automatisé")))
+C(Carte("v71-052-05", "052-04", "complications", "L’œil qui n’apprend pas", "unique", 3,
+    "Ptosis masquant la pupille depuis la naissance : quelle conséquence visuelle ?",
+    ["Amblyopie par privation"],
+    ["Cortex visuel non stimulé", "Fenêtre des premiers mois"],
+    "Conséquence",
+    "Chaque semaine compte avant trois mois.",
+    ("Collège des ophtalmologistes universitaires de France (COUF) · Item 52, strabisme et amblyopie", "https://www.sfo-online.fr"), saisie=unique("+Amblyopie par privation", "Myopie bénigne", "Daltonisme acquis", "Presbytie précoce")))
+C(Carte("v71-052-06", "052-04", "sante-publique", "Un par classe", "unique", 3,
+    "Ville de 1 000 enfants : quelle proportion voit mal d’un œil malgré des yeux sains ?",
+    ["2 à 3 %"],
+    ["Vingt à trente enfants", "Dépistage dès la maternelle"],
+    "Fréquence",
+    "Le dépistage avant 3 ans change le pronostic.",
+    ("Collège des ophtalmologistes universitaires de France (COUF) · Item 52, strabisme et amblyopie", "https://www.sfo-online.fr"), saisie=unique("+2 à 3 %", "0,1 %", "15 à 20 %", "30 à 40 %")))
+C(Carte("v71-052-07", "052-04", "seuils", "La fenêtre se referme", "unique", 3,
+    "Baisse fonctionnelle découverte tard : quand le cache devient-il presque inutile ?",
+    ["Après 8 à 10 ans"],
+    ["Plasticité cérébrale", "Traiter avant 6 ans"],
+    "Âge",
+    "L’essentiel se joue avant 6 ans.",
+    ("Collège des ophtalmologistes universitaires de France (COUF) · Item 52, strabisme et amblyopie", "https://www.sfo-online.fr"), saisie=unique("+Après 8 à 10 ans", "Après 1 an", "Après 2 à 3 ans", "Après 4 à 5 ans")))

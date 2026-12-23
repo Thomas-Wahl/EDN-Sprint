@@ -563,3 +563,24 @@ C(Carte("v71-297-07", "297-03", "signes", "Les paires crâniennes parlent", "uni
     "Signe",
     "Une diplopie par atteinte du VI est fréquente.",
     ("Société française de lutte contre les cancers et leucémies de l’enfant et de l’adolescent (SFCE) · Référentiel du collège de pédiatrie, item 297", "https://www.sfce.org"), saisie=unique("+Paralysie des nerfs crâniens", "Aphasie de Broca", "Hémianopsie latérale homonyme", "Convulsions fébriles")))
+C(Carte("v71-297-08", "297-06", "signes", "Où la jambe grandit vite", "unique", 3,
+    "Adolescent, métaphyse douloureuse la nuit : quelle région l’ostéosarcome préfère-t-il ?",
+    ["Autour du genou"],
+    ["Cartilages les plus fertiles", "Fémur distal, tibia proximal"],
+    "Siège",
+    "Le fémur distal et le tibia proximal grandissent le plus.",
+    ("Société française de lutte contre les cancers et leucémies de l’enfant et de l’adolescent (SFCE) · Référentiel du collège de pédiatrie, item 297", "https://www.sfce.org"), saisie=unique("+Autour du genou", "Autour du coude", "Base du crâne", "Doigts et orteils")))
+C(Carte("v71-297-09", "297-06", "medicaments", "Avant le bistouri", "unique", 3,
+    "Ostéosarcome prouvé par biopsie : par quoi débute-t-on ?",
+    ["Chimiothérapie"],
+    ["Néoadjuvante", "Juge la réponse histologique"],
+    "Traitement",
+    "La réponse histologique guide la suite.",
+    ("Société française de lutte contre les cancers et leucémies de l’enfant et de l’adolescent (SFCE) · Référentiel du collège de pédiatrie, item 297", "https://www.sfce.org"), saisie=unique("+Chimiothérapie", "Amputation immédiate", "Radiothérapie seule", "Curiethérapie")))
+C(Carte("v71-297-10", "297-06", "signes", "Toujours le même côté", "unique", 4,
+    "Enfant réveillé par sa jambe gauche chaque nuit : quel détail doit alerter ?",
+    ["Siège unilatéral fixe"],
+    ["Les bénignes changent de place", "Radiographie"],
+    "Détail",
+    "Les douleurs de croissance touchent les deux jambes.",
+    ("Société française de lutte contre les cancers et leucémies de l’enfant et de l’adolescent (SFCE) · Référentiel du collège de pédiatrie, item 297", "https://www.sfce.org"), saisie=unique("+Siège unilatéral fixe", "Douleur calmée par un massage", "Examen normal le matin", "Survenue en fin de journée")))

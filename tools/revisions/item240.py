@@ -713,3 +713,31 @@ C(Carte("v71-240-08", "240-04", "medicaments", "Seringue ou narine", "unique", 4
     "Dose",
     "Il faut resucrer dès le réveil.",
     ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques · Référentiel, item 240", "https://www.sfendocrino.org"), saisie=unique("+1 mg IM, 3 mg nasal", "10 mg IM, 30 mg nasal", "0,1 mg IV toutes les minutes", "5 mg par voie orale")))
+C(Carte("v71-240-09", "240-05", "medicaments", "Le rein n’évacue plus", "unique", 3,
+    "Glibenclamide et DFG à 25 mL/min : quel mécanisme prolonge l’hypoglycémie ?",
+    ["Accumulation du médicament"],
+    ["Surveillance de 24 heures au moins", "Perfusion glucosée"],
+    "Mécanisme",
+    "On hospitalise car la rechute est fréquente.",
+    ("Société francophone du diabète · Référentiels et prises de position", "https://www.sfdiabete.org"), saisie=unique("+Accumulation du médicament", "Résistance à l’insuline", "Fuite urinaire de glucose", "Rupture brutale de traitement")))
+C(Carte("v71-240-10", "240-05", "medicaments", "Pas de malaise à jeun", "unique", 2,
+    "Jeûne du ramadan et diabète de type 2 : quel comprimé garder sans crainte ?",
+    ["Metformine"],
+    ["N’augmente pas la sécrétion d’insuline", "Biguanide"],
+    "Médicament",
+    "Elle diminue surtout la production hépatique de glucose.",
+    ("Société francophone du diabète · Référentiels et prises de position", "https://www.sfdiabete.org"), saisie=unique("+Metformine", "Glibenclamide", "Glimépiride", "Répaglinide")))
+C(Carte("v71-240-11", "240-05", "mecanismes", "Le foie occupé ailleurs", "unique", 4,
+    "Soirée arrosée sans manger : pourquoi la glycémie chute-t-elle la nuit ?",
+    ["Blocage de la néoglucogenèse"],
+    ["Foie", "Réserves de glycogène épuisées"],
+    "Mécanisme",
+    "Le glucagon devient alors peu efficace.",
+    ("Société francophone du diabète · Référentiels et prises de position", "https://www.sfdiabete.org"), saisie=unique("+Blocage de la néoglucogenèse", "Stimulation de la cellule bêta", "Fuite rénale de glucose", "Excès de cortisol")))
+C(Carte("v71-240-12", "240-05", "medicaments", "Une cystite qui tourne mal", "unique", 4,
+    "Gliclazide et infection urinaire : quel anti-infectieux risque de provoquer un malaise ?",
+    ["Cotrimoxazole"],
+    ["Contient lui-même un sulfamide", "Compétition"],
+    "Interaction",
+    "La fosfomycine n’expose pas à ce risque.",
+    ("Société francophone du diabète · Référentiels et prises de position", "https://www.sfdiabete.org"), saisie=unique("+Cotrimoxazole", "Fosfomycine", "Amoxicilline", "Pivmécillinam")))

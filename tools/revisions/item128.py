@@ -889,3 +889,31 @@ C(Carte("v71-128-14", "128-12", "medicaments", "Antirétroviral et rein", "uniqu
     "Molécule",
     "La forme alafénamide en donne beaucoup moins.",
     ("COFER · Collège français des enseignants en rhumatologie, item 128", "https://www.rhumatologie.asso.fr"), saisie=unique("+Ténofovir disoproxil", "Dolutégravir", "Efavirenz", "Abacavir")))
+C(Carte("v71-128-15", "128-10", "imagerie", "Une vertèbre écrasée sans choc", "unique", 2,
+    "Perte de 4 cm de taille, T12 en coin, bilan biologique normal : quelle fracture ?",
+    ["Fracture vertébrale ostéoporotique"],
+    ["Mur postérieur intact", "Faible traumatisme"],
+    "Fracture",
+    "Elle multiplie le risque d’une nouvelle fracture.",
+    ("COFER · Collège français des enseignants en rhumatologie, item 128", "https://www.rhumatologie.asso.fr"), saisie=unique("+Fracture vertébrale ostéoporotique", "Fracture vertébrale métastatique", "Fracture de l’odontoïde", "Spondylolyse isthmique")))
+C(Carte("v71-128-16", "128-10", "imagerie", "Un coin sur le profil", "unique", 3,
+    "Vertèbre dont le bord avant est tassé et l’arrière respecté : quelle forme ?",
+    ["Cunéiforme antérieur"],
+    ["Cyphose dorsale", "Profil"],
+    "Forme",
+    "Plusieurs tassements donnent une cyphose.",
+    ("COFER · Collège français des enseignants en rhumatologie, item 128", "https://www.rhumatologie.asso.fr"), saisie=unique("+Cunéiforme antérieur", "Biconcave latéral", "Galette régulière", "Hémivertèbre congénitale")))
+C(Carte("v71-128-17", "128-10", "seuils", "Un cinquième en moins", "unique", 3,
+    "Genant grade 1 : quelle réduction minimale de la hauteur vertébrale ?",
+    ["20 %"],
+    ["Un cinquième", "Fracture légère"],
+    "Réduction",
+    "Le grade 1 va jusqu’à 25 %.",
+    ("COFER · Collège français des enseignants en rhumatologie, item 128", "https://www.rhumatologie.asso.fr"), saisie=unique("+20 %", "5 %", "50 %", "75 %")))
+C(Carte("v71-128-18", "128-10", "scores", "La plus sévère", "unique", 4,
+    "Corps vertébral réduit de moitié : quel degré dans la classification de Genant ?",
+    ["Grade 3"],
+    ["Plus de 40 %", "Fracture sévère"],
+    "Degré",
+    "Le grade 2 va de 25 à 40 %.",
+    ("COFER · Collège français des enseignants en rhumatologie, item 128", "https://www.rhumatologie.asso.fr"), saisie=unique("+Grade 3", "Grade 1", "Grade 0", "Grade 5")))

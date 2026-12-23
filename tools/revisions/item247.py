@@ -2511,3 +2511,38 @@ C(Carte("v71-247-33", "247-15", "sante-publique", "Un surrisque chiffré", "uniq
     "Rapport",
     "L’excès de risque est plus marqué chez la femme.",
     ("Collège des enseignants d’endocrinologie (CEEDMM) · Référentiel", "https://www.sfendocrino.org"), saisie=unique("+≈ 2", "≈ 1,1", "≈ 8", "≈ 15")))
+C(Carte("v71-247-34", "247-06", "etiologies", "Le sucre avant tout", "unique", 2,
+    "HbA1c à 10 % pendant quinze ans : quel facteur a le plus abîmé la rétine ?",
+    ["Hyperglycémie chronique"],
+    ["Avec la pression artérielle", "Microangiopathie"],
+    "Facteur",
+    "La pression artérielle vient ensuite.",
+    ("HAS · Parcours de soins du diabète de type 2 (2025)", "https://www.has-sante.fr/upload/docs/application/pdf/2025-07/parcours_de_soins_du_patient_adulte_vivant_avec_un_diabete_de_type_2_-_guide_2025-07-15_16-42-8_797.pdf"), saisie=unique("+Hyperglycémie chronique", "Myopie forte", "Tabagisme passif", "Lecture prolongée")))
+C(Carte("v71-247-35", "247-06", "mecanismes", "Les gros vaisseaux d’abord", "unique", 3,
+    "LDL élevé chez un diabétique : quel type de complications favorise-t-il surtout ?",
+    ["Macroangiopathie"],
+    ["Coronaires, carotides, membres inférieurs", "Statine"],
+    "Type",
+    "L’hyperglycémie pèse davantage sur la rétine et le rein.",
+    ("HAS · Parcours de soins du diabète de type 2 (2025)", "https://www.has-sante.fr/upload/docs/application/pdf/2025-07/parcours_de_soins_du_patient_adulte_vivant_avec_un_diabete_de_type_2_-_guide_2025-07-15_16-42-8_797.pdf"), saisie=unique("+Macroangiopathie", "Microangiopathie", "Neuropathie", "Mal perforant infecté")))
+C(Carte("v71-247-36", "247-06", "prises-en-charge", "Tous les deux ans si tout va bien", "unique", 3,
+    "HbA1c à 6,5 %, tension équilibrée, rétine saine : quel espacement des photographies ?",
+    ["Tous les 1 à 2 ans"],
+    ["DT2 sans insuline", "Rétinographe"],
+    "Espacement",
+    "La grossesse et la puberté imposent un suivi serré.",
+    ("HAS · Parcours de soins du diabète de type 2 (2025)", "https://www.has-sante.fr/upload/docs/application/pdf/2025-07/parcours_de_soins_du_patient_adulte_vivant_avec_un_diabete_de_type_2_-_guide_2025-07-15_16-42-8_797.pdf"), saisie=unique("+Tous les 1 à 2 ans", "Tous les 2 mois", "Tous les 5 ans", "Une fois dans la vie")))
+C(Carte("v71-247-37", "247-06", "prises-en-charge", "Le rendez-vous du rein", "unique", 1,
+    "DT2 sans atteinte rénale : quelle périodicité pour DFG et microalbuminurie ?",
+    ["Annuel"],
+    ["Échantillon d’urines", "Dès le diagnostic"],
+    "Périodicité",
+    "On l’avance dès qu’une anomalie apparaît.",
+    ("HAS · Parcours de soins du diabète de type 2 (2025)", "https://www.has-sante.fr/upload/docs/application/pdf/2025-07/parcours_de_soins_du_patient_adulte_vivant_avec_un_diabete_de_type_2_-_guide_2025-07-15_16-42-8_797.pdf"), saisie=unique("+Annuel", "Mensuel", "Quinquennal", "Trimestriel")))
+C(Carte("v71-247-38", "247-06", "complications", "Trop bien, trop vite", "unique", 4,
+    "Insuline débutée après des années de déséquilibre : que contrôler avant de normaliser rapidement ?",
+    ["Rétinopathie"],
+    ["Fond d’œil préalable", "Aggravation paradoxale"],
+    "Complication",
+    "Un fond d’œil préalable est nécessaire.",
+    ("HAS · Parcours de soins du diabète de type 2 (2025)", "https://www.has-sante.fr/upload/docs/application/pdf/2025-07/parcours_de_soins_du_patient_adulte_vivant_avec_un_diabete_de_type_2_-_guide_2025-07-15_16-42-8_797.pdf"), saisie=unique("+Rétinopathie", "Cataracte", "Surdité", "Ostéoporose")))

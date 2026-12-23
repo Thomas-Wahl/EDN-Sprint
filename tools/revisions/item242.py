@@ -705,3 +705,24 @@ C(Carte("v71-242-05", "242-13", "medicaments", "Avant dix semaines d’aménorrh
     "Antithyroïdien",
     "Le carbimazole expose à l’aplasie du cuir chevelu.",
     ("SFE · Consensus sur la prise en charge de la maladie de Basedow, Ann Endocrinol 2016;77:621-30", "https://doi.org/10.1016/j.ando.2016.10.001"), saisie=unique("+Propylthiouracile", "Carbimazole", "Iode radioactif 131", "Perchlorate")))
+C(Carte("v71-242-06", "242-04", "prises-en-charge", "Pas en service ordinaire", "unique", 2,
+    "40 °C, FA rapide, délire, T4 effondrant l’automate : où admettre ce patient ?",
+    ["Réanimation"],
+    ["Mortalité de 10 à 20 %", "Scope"],
+    "Lieu",
+    "La mortalité dépasse 10 % même traitée.",
+    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques (CEEDMM) · Item 242", "https://www.sfendocrino.org"), saisie=unique("+Réanimation", "Hôpital de jour", "Médecine polyvalente", "Domicile avec infirmière")))
+C(Carte("v71-242-07", "242-04", "medicaments", "Un bêtabloquant à double effet", "unique", 3,
+    "Tachycardie d’une tempête thyroïdienne : quelle molécule freine aussi la conversion de T4 ?",
+    ["Propranolol"],
+    ["Non cardiosélectif", "5’-désiodase"],
+    "Molécule",
+    "Il diminue la conversion périphérique de T4 en T3.",
+    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques (CEEDMM) · Item 242", "https://www.sfendocrino.org"), saisie=unique("+Propranolol", "Bisoprolol", "Aténolol", "Carvédilol")))
+C(Carte("v71-242-08", "242-04", "scores", "Des points contre l’orage", "unique", 5,
+    "Fièvre, conscience, cœur et digestif cotés dans l’hyperthyroïdie grave : quel score ?",
+    ["Burch et Wartofsky"],
+    ["Plus de 45 points", "Tempête thyroïdienne"],
+    "Score",
+    "Au-delà de 45 points, le diagnostic est très probable.",
+    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques (CEEDMM) · Item 242", "https://www.sfendocrino.org"), saisie=unique("+Burch et Wartofsky", "Glasgow et Blatchford", "Mayo et Truelove", "Child et Pugh")))

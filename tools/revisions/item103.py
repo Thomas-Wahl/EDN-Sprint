@@ -1268,3 +1268,38 @@ C(Carte("v71-103-18", "103-07", "maladies", "Le vertige le plus fréquent", "uni
     "Diagnostic",
     "La manœuvre d’Epley guérit la plupart des patients.",
     ("Collège français d’ORL · Vertiges", "https://www.orlfrance.org"), saisie=unique("+VPPB", "Maladie de Ménière", "Névrite vestibulaire", "Neurinome de l’acoustique")))
+C(Carte("v71-103-19", "103-10", "imagerie", "Au fond du conduit auditif", "unique", 3,
+    "Acouphène d’un seul côté et audiogramme asymétrique : quelle imagerie demander ?",
+    ["IRM des angles pontocérébelleux"],
+    ["Schwannome du VIII", "Gadolinium"],
+    "Imagerie",
+    "Elle détecte des schwannomes de quelques millimètres.",
+    ("Collège français d’ORL · Vertiges", "https://www.orlfrance.org"), saisie=unique("+IRM des angles pontocérébelleux", "Scanner des sinus", "Échographie cervicale", "Radiographie du crâne")))
+C(Carte("v71-103-20", "103-10", "medicaments", "Pour espacer les crises", "unique", 3,
+    "Vertiges de quatre heures avec surdité fluctuante, deux fois par mois : quel comprimé quotidien ?",
+    ["Bétahistine"],
+    ["Analogue de l’histamine", "Régime peu salé"],
+    "Molécule",
+    "Son efficacité reste discutée.",
+    ("Collège français d’ORL · Vertiges", "https://www.orlfrance.org"), saisie=unique("+Bétahistine", "Cétirizine", "Dexchlorphéniramine", "Acétylleucine")))
+C(Carte("v71-103-21", "103-10", "signes", "Les sons du bas d’abord", "unique", 4,
+    "Audiogramme d’un hydrops débutant : quelles fréquences sont abaissées ?",
+    ["Graves"],
+    ["Courbe ascendante", "L’inverse de la presbyacousie"],
+    "Fréquences",
+    "La courbe est ascendante au début.",
+    ("Collège français d’ORL · Vertiges", "https://www.orlfrance.org"), saisie=unique("+Graves", "Aiguës", "Moyennes seules", "Ultrasons")))
+C(Carte("v71-103-22", "103-10", "maladies", "Des deux côtés chez un jeune", "unique", 4,
+    "Fils sourd à 20 ans, mère opérée de méningiomes : quelle maladie des nerfs auditifs ?",
+    ["Neurofibromatose de type 2"],
+    ["Chromosome 22", "Méningiomes associés"],
+    "Maladie",
+    "Le gène est porté par le chromosome 22.",
+    ("Collège français d’ORL · Vertiges", "https://www.orlfrance.org"), saisie=unique("+Neurofibromatose de type 2", "Sclérose tubéreuse", "Maladie de von Hippel-Lindau", "Maladie de Ménière")))
+C(Carte("v71-103-23", "103-10", "signes", "Comme en avion", "unique", 3,
+    "Quelques minutes avant un accès de Ménière : que ressent-on dans l’oreille ?",
+    ["Plénitude"],
+    ["Oreille pleine", "Acouphène plus grave"],
+    "Sensation",
+    "Le patient apprend à reconnaître ce prodrome.",
+    ("Collège français d’ORL · Vertiges", "https://www.orlfrance.org"), saisie=unique("+Plénitude", "Démangeaison", "Brûlure", "Écoulement tiède")))

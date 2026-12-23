@@ -1201,3 +1201,38 @@ C(Carte("v71-063-18", "063-16", "imagerie", "L’électrocardiogramme du psychia
     "Paramètre",
     "Une hypokaliémie majore le risque.",
     ("WFSBP · Traitement biologique de la schizophrénie", "https://doi.org/10.3109/15622975.2012.696143"), saisie=unique("+QT corrigé", "Axe du cœur", "Onde P", "Largeur du QRS en V1")))
+C(Carte("v71-063-19", "063-11", "signes", "Peu de mots", "unique", 3,
+    "Il répond par « oui », « non », rien de plus : quel symptôme négatif ?",
+    ["Alogie"],
+    ["Pauvreté de la parole", "Schizophrénie"],
+    "Symptôme",
+    "L’aphasie, elle, est un trouble du langage lésionnel.",
+    ("Collège national des universitaires de psychiatrie · Référentiel", "https://www.asso-aesp.fr"), saisie=unique("+Alogie", "Logorrhée", "Aphasie de Broca", "Mutisme akinétique")))
+C(Carte("v71-063-20", "063-11", "signes", "Plus rien ne lui fait envie", "unique", 2,
+    "Musique, amis, repas : plus rien ne lui procure de joie. Quel symptôme ?",
+    ["Anhédonie"],
+    ["Plaisir perdu", "Aussi dans la dépression"],
+    "Symptôme",
+    "On la retrouve aussi dans la dépression.",
+    ("Collège national des universitaires de psychiatrie · Référentiel", "https://www.asso-aesp.fr"), saisie=unique("+Anhédonie", "Anosognosie", "Alexithymie", "Ambivalence")))
+C(Carte("v71-063-21", "063-11", "medicaments", "Ralenti par le traitement", "unique", 4,
+    "Halopéridol débuté il y a un mois, visage figé et marche lente : quelle explication ?",
+    ["Akinésie sous antipsychotique"],
+    ["Rigidité en roue dentée", "Baisse de dose"],
+    "Explication",
+    "On réduit la dose ou on change de molécule.",
+    ("Collège national des universitaires de psychiatrie · Référentiel", "https://www.asso-aesp.fr"), saisie=unique("+Akinésie sous antipsychotique", "Aggravation dépressive", "Catatonie primitive", "Démence débutante")))
+C(Carte("v71-063-22", "063-11", "signes", "Un retrait silencieux", "unique", 2,
+    "Émoussement, apragmatisme et retrait social : quel syndrome reconnaît-on ?",
+    ["Syndrome négatif"],
+    ["Déficit", "Répond mal aux traitements"],
+    "Syndrome",
+    "Il pèse le plus sur la vie sociale.",
+    ("Collège national des universitaires de psychiatrie · Référentiel", "https://www.asso-aesp.fr"), saisie=unique("+Syndrome négatif", "Syndrome positif", "Syndrome maniaque", "Syndrome confusionnel")))
+C(Carte("v71-063-23", "063-11", "medicaments", "Un puissant antidopaminergique", "unique", 4,
+    "Visage figé et lenteur depuis le changement d’antipsychotique : quelle molécule suspecter ?",
+    ["Halopéridol"],
+    ["Première génération", "Forte affinité D2"],
+    "Molécule",
+    "Les molécules récentes donnent moins de parkinsonisme.",
+    ("Collège national des universitaires de psychiatrie · Référentiel", "https://www.asso-aesp.fr"), saisie=unique("+Halopéridol", "Clozapine", "Quétiapine", "Aripiprazole")))

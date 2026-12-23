@@ -1301,3 +1301,17 @@ C(Carte("v71-290-22", "290-08", "sante-publique", "Un pronostic sombre", "unique
     "Proportion",
     "Les formes opérées font beaucoup mieux.",
     ("INCa · Panorama des cancers en France (2024)", "https://www.e-cancer.fr"), saisie=unique("+Environ 20 %", "Environ 1 %", "Environ 50 %", "Environ 85 %")))
+C(Carte("v71-290-23", "290-10", "etiologies", "Un cancer sur cinq", "unique", 1,
+    "Quel facteur explique à lui seul près de 20 % des cancers français ?",
+    ["Tabac"],
+    ["Poumon, vessie, VADS", "Devant l’alcool"],
+    "Facteur",
+    "L’alcool vient ensuite, vers 8 %.",
+    ("CIRC · Cancers attribuables aux modes de vie et à l’environnement en France (2018)", "https://www.iarc.who.int"), saisie=unique("+Tabac", "Alcool", "Rayons UV", "Obésité")))
+C(Carte("v71-290-24", "290-10", "etiologies", "Bouger compte un peu", "unique", 5,
+    "Tabac 20 %, alcool 8 %, et le manque d’exercice : quelle part des cancers ?",
+    ["≈ 1 %"],
+    ["Faible part, mais modifiable", "Sein, côlon, endomètre"],
+    "Part",
+    "L’effet concerne surtout côlon, sein et endomètre.",
+    ("CIRC · Cancers attribuables aux modes de vie et à l’environnement en France (2018)", "https://www.iarc.who.int"), saisie=unique("+≈ 1 %", "≈ 15 %", "≈ 25 %", "≈ 40 %")))

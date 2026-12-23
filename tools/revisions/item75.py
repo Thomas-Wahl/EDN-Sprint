@@ -1226,3 +1226,31 @@ C(Carte("v71-075-09", "075-26", "medicaments", "Points d’oreille", "unique", 5
     "Méthode",
     "Aucun essai solide ne montre un bénéfice supérieur au placebo.",
     ("HAS 2014 · Arrêt de la consommation de tabac : du dépistage au maintien de l’abstinence", "https://www.has-sante.fr/jcms/c_1718021/fr/arret-de-la-consommation-de-tabac-du-depistage-individuel-au-maintien-de-l-abstinence-en-premier-recours"), saisie=unique("+Auriculothérapie", "Hypnose", "Sophrologie", "Ostéopathie")))
+C(Carte("v71-075-10", "075-22", "complications", "Des os plus fragiles", "unique", 3,
+    "Femme de 60 ans, un paquet par jour : quelle maladie du squelette chercher ?",
+    ["Ostéoporose"],
+    ["Ostéodensitométrie", "Baisse des œstrogènes"],
+    "Maladie",
+    "L’arrêt ralentit la perte osseuse.",
+    ("Collège universitaire national des enseignants d’addictologie · Référentiel", "https://www.cunea.fr"), saisie=unique("+Ostéoporose", "Maladie de Paget", "Ostéomalacie", "Rachitisme")))
+C(Carte("v71-075-11", "075-22", "complications", "Deux ans d’avance", "unique", 3,
+    "Fumeuse de 47 ans, bouffées de chaleur : comment le tabac décale-t-il la ménopause ?",
+    ["Plus précoce"],
+    ["Un à deux ans", "Toxicité ovarienne"],
+    "Décalage",
+    "L’écart est d’un à deux ans.",
+    ("Collège universitaire national des enseignants d’addictologie · Référentiel", "https://www.cunea.fr"), saisie=unique("+Plus précoce", "Plus tardive", "Inchangée", "Supprimée")))
+C(Carte("v71-075-12", "075-22", "complications", "Les doigts de l’homme jeune", "unique", 3,
+    "Homme de 32 ans, gros fumeur, ulcères des orteils et phlébites superficielles : quelle maladie ?",
+    ["Maladie de Buerger"],
+    ["Thromboangéite oblitérante", "Arrêt total indispensable"],
+    "Maladie",
+    "Seul l’arrêt total évite l’amputation.",
+    ("Collège universitaire national des enseignants d’addictologie · Référentiel", "https://www.cunea.fr"), saisie=unique("+Maladie de Buerger", "Maladie de Raynaud", "Maladie de Takayasu", "Maladie de Horton")))
+C(Carte("v71-075-13", "075-22", "complications", "Saignement noir au troisième trimestre", "unique", 3,
+    "Fumeuse enceinte de 34 SA : quel accident placentaire brutal est plus fréquent ?",
+    ["Hématome rétroplacentaire"],
+    ["Aussi placenta prævia", "Hypertonie utérine"],
+    "Accident",
+    "Le placenta prævia est aussi plus fréquent.",
+    ("Collège universitaire national des enseignants d’addictologie · Référentiel", "https://www.cunea.fr"), saisie=unique("+Hématome rétroplacentaire", "Placenta bilobé", "Placenta calcifié", "Môle hydatiforme")))

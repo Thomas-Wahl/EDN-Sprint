@@ -995,3 +995,24 @@ C(Carte("v71-225-09", "225-01", "complications", "Un pronostic de cancer", "uniq
     "Taux",
     "D’où une prise en charge multidisciplinaire rapide.",
     ("ESC/ESVS · Guidelines on the diagnosis and treatment of peripheral arterial diseases, Eur Heart J 2018", "https://doi.org/10.1093/eurheartj/ehx095"), saisie=unique("+≈ 50 %", "≈ 5 %", "≈ 15 %", "≈ 95 %")))
+C(Carte("v71-225-10", "225-12", "signes", "La voix casse", "unique", 4,
+    "Dysphonie et crosse aortique dilatée : quel nerf est étiré ?",
+    ["Laryngé inférieur gauche"],
+    ["Il contourne la crosse", "Corde vocale immobile"],
+    "Nerf",
+    "Le droit passe sous l’artère sous-clavière.",
+    ("Collège des enseignants de médecine vasculaire et de chirurgie vasculaire · Référentiel, item 225", "https://www.vasculaire.com"), saisie=unique("+Laryngé inférieur gauche", "Laryngé inférieur droit", "Phrénique droit", "Glossopharyngien gauche")))
+C(Carte("v71-225-11", "225-12", "signes", "Le ventre qui bat", "unique", 2,
+    "Fumeur de 70 ans, malaise et lombes brutalement douloureuses : quelle triade chercher ?",
+    ["Douleur, masse, hypotension"],
+    ["Aorte abdominale", "Chirurgien vasculaire aussitôt"],
+    "Triade",
+    "Elle est complète dans la moitié des cas.",
+    ("Collège des enseignants de médecine vasculaire et de chirurgie vasculaire · Référentiel, item 225", "https://www.vasculaire.com"), saisie=unique("+Douleur, masse, hypotension", "Fièvre, ictère, prurit", "Céphalées, sueurs, palpitations", "Hématurie, œdèmes, HTA")))
+C(Carte("v71-225-12", "225-12", "complications", "Le bout du pied vire", "unique", 3,
+    "Pouls présents, extrémités violacées et douloureuses : quel tableau dû à une aorte athéromateuse ?",
+    ["Orteils bleus"],
+    ["Emboles de cristaux", "Fragments de thrombus mural"],
+    "Tableau",
+    "Un écho-Doppler de l’aorte est indiqué.",
+    ("Collège des enseignants de médecine vasculaire et de chirurgie vasculaire · Référentiel, item 225", "https://www.vasculaire.com"), saisie=unique("+Orteils bleus", "Ongles incarnés", "Pied creux", "Maladie de Raynaud")))

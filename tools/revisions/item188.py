@@ -2053,3 +2053,38 @@ C(Carte("v71-188-46", "188-09", "seuils", "Souffler dans l’appareil", "unique"
     "Seuil",
     "Sous 33 %, la crise menace la vie.",
     ("GINA · Stratégie internationale asthme (2026)", "https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf"), saisie=unique("+Inférieur à 50 %", "Inférieur à 80 %", "Inférieur à 65 %", "Inférieur à 20 %")))
+C(Carte("v71-188-47", "188-01", "maladies", "Les bronches se ferment et s’ouvrent", "unique", 1,
+    "Sifflements nocturnes, VEMS normalisé après salbutamol : quelle maladie ?",
+    ["Asthme"],
+    ["Réversible", "Inflammation bronchique"],
+    "Maladie",
+    "La réversibilité est spontanée ou sous traitement.",
+    ("GINA · Stratégie internationale asthme (2026)", "https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf"), saisie=unique("+Asthme", "Bronchopneumopathie chronique obstructive", "Dilatation des bronches", "Insuffisance cardiaque")))
+C(Carte("v71-188-48", "188-01", "seuils", "Le troisième sifflement", "unique", 2,
+    "20 mois, deux bronchiolites sifflantes déjà : combien d’épisodes pour changer de diagnostic ?",
+    ["3 épisodes"],
+    ["Avant 36 mois", "Quel que soit le terrain atopique"],
+    "Nombre",
+    "L’existence d’une atopie n’est pas nécessaire.",
+    ("GINA · Stratégie internationale asthme (2026)", "https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf"), saisie=unique("+3 épisodes", "1 épisode", "6 épisodes", "10 épisodes")))
+C(Carte("v71-188-49", "188-01", "biologie", "Une cellule rose", "unique", 3,
+    "Expectoration d’un allergique à l’acarien : quelle cellule domine ?",
+    ["Éosinophile"],
+    ["IL-5", "Granulations orangées"],
+    "Cellule",
+    "L’IL-5 commande sa survie.",
+    ("GINA · Stratégie internationale asthme (2026)", "https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf"), saisie=unique("+Éosinophile", "Neutrophile", "Plasmocyte", "Érythrocyte")))
+C(Carte("v71-188-50", "188-01", "sante-publique", "Un élève sur dix", "unique", 2,
+    "Classe de trente élèves : quelle proportion est probablement asthmatique ?",
+    ["Environ 10 %"],
+    ["Trois enfants", "Maladie chronique la plus fréquente"],
+    "Proportion",
+    "C’est la première maladie chronique de l’enfant.",
+    ("GINA · Stratégie internationale asthme (2026)", "https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf"), saisie=unique("+Environ 10 %", "Environ 1 %", "Environ 30 %", "Environ 50 %")))
+C(Carte("v71-188-51", "188-01", "signes", "Nez bouché, nuits hachées", "unique", 3,
+    "Pollinose : quelle plainte nocturne fait passer au stade supérieur de sévérité ?",
+    ["Sommeil perturbé"],
+    ["Classification ARIA", "Aussi l’école et le travail"],
+    "Plainte",
+    "ARIA compte aussi l’école, le travail et les loisirs.",
+    ("GINA · Stratégie internationale asthme (2026)", "https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf"), saisie=unique("+Sommeil perturbé", "Éternuements matinaux", "Prurit du palais", "Larmoiement au soleil")))

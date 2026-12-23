@@ -580,3 +580,17 @@ C(Carte("v71-320-01", "320-09", "signes", "Calcium et conscience", "unique", 5,
     "Signes",
     "Sérum salé, puis bisphosphonate IV ; dialyse en cas d’anurie.",
     ("Société française d’hématologie · Référentiel d’hématologie, item 320 Myélome multiple", "https://sfh.hematologie.net"), saisie=unique("+Coma et troubles du rythme", "Crampes et fourmis", "Prurit et toux", "Fièvre et éruption")))
+C(Carte("v71-320-02", "320-08", "biologie", "Une bandelette aveugle", "unique", 4,
+    "IRA et os douloureux, bandelette muette, 5 g/L au laboratoire : quelle discordance ?",
+    ["Bandelette négative, protéines élevées"],
+    ["Chaînes légères", "La bandelette ne voit que l’albumine"],
+    "Discordance",
+    "La bandelette ne détecte que l’albumine.",
+    ("Société française d’hématologie · Référentiel d’hématologie, item 320 Myélome multiple", "https://sfh.hematologie.net"), saisie=unique("+Bandelette négative, protéines élevées", "Bandelette positive, protéines nulles", "Hématurie forte, protéines nulles", "Glycosurie forte, protéines nulles")))
+C(Carte("v71-320-03", "320-08", "medicaments", "Couper la source", "unique", 4,
+    "IRA révélant un myélome : quel corticoïde débuter sans attendre l’hématologue ?",
+    ["Dexaméthasone"],
+    ["Fortes doses sur 4 jours", "Avec bortézomib"],
+    "Molécule",
+    "Le bortézomib y est vite associé.",
+    ("Société française d’hématologie · Référentiel d’hématologie, item 320 Myélome multiple", "https://sfh.hematologie.net"), saisie=unique("+Dexaméthasone", "Hydrocortisone", "Fludrocortisone", "Prednisolone en collyre")))

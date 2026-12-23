@@ -1369,3 +1369,38 @@ C(Carte("v71-158-11", "158-02", "prises-en-charge", "Dans son portefeuille", "un
     "Objet",
     "La fièvre impose une prise immédiate puis les urgences.",
     ("Surviving Sepsis Campaign 2021", "https://doi.org/10.1007/s00134-021-06506-y"), saisie=unique("+Carte et antibiotique de réserve", "Stylo d’adrénaline et corticoïde", "Carnet de transfusion et fer", "Bracelet et anticoagulant")))
+C(Carte("v71-158-12", "158-03", "scores", "Le minimum pour s’alarmer", "unique", 2,
+    "qSOFA : à partir de combien d’items présents faut-il s’inquiéter ?",
+    ["2 critères"],
+    ["Trois items en tout", "Score de lit"],
+    "Nombre",
+    "Fréquence respiratoire, conscience et pression systolique.",
+    ("Sepsis-3 (JAMA 2016)", "https://doi.org/10.1001/jama.2016.0287"), saisie=unique("+2 critères", "1 critère", "4 critères", "5 critères")))
+C(Carte("v71-158-13", "158-03", "mecanismes", "L’infection ne suffit pas", "unique", 3,
+    "Angine fébrile sans retentissement : que manque-t-il pour parler de sepsis ?",
+    ["Défaillance d’organe"],
+    ["SOFA d’au moins 2 points", "Réponse dérégulée"],
+    "Critère",
+    "La définition ne demande pas d’hémoculture positive.",
+    ("Sepsis-3 (JAMA 2016)", "https://doi.org/10.1001/jama.2016.0287"), saisie=unique("+Défaillance d’organe", "Hémoculture positive", "Fièvre supérieure à 40 °C", "Hyperleucocytose")))
+C(Carte("v71-158-14", "158-03", "signes", "Trompeusement bien perfusé", "unique", 4,
+    "Vasoplégie débutante d’origine infectieuse : que sent-on en touchant les mains ?",
+    ["Mains chaudes"],
+    ["Vasodilatation", "Pouls bondissant"],
+    "Signe",
+    "Les marbrures signent une phase plus tardive.",
+    ("Sepsis-3 (JAMA 2016)", "https://doi.org/10.1001/jama.2016.0287"), saisie=unique("+Mains chaudes", "Mains froides et marbrées", "Mains moites et cyanosées", "Mains raides")))
+C(Carte("v71-158-15", "158-03", "signes", "L’écart se creuse", "unique", 4,
+    "Vasoplégie d’origine infectieuse, pouls bondissant : comment évolue la pression diastolique ?",
+    ["Elle s’effondre"],
+    ["Tonus des artérioles", "Pression différentielle large"],
+    "Évolution",
+    "Elle reflète le tonus des artérioles.",
+    ("Sepsis-3 (JAMA 2016)", "https://doi.org/10.1001/jama.2016.0287"), saisie=unique("+Elle s’effondre", "Elle s’élève la première", "Elle reste stable", "Elle rejoint la systolique")))
+C(Carte("v71-158-16", "158-03", "signes", "Des poumons innocents", "unique", 4,
+    "Infection urinaire grave, auscultation claire : quel trouble respiratoire précède le choc ?",
+    ["Polypnée"],
+    ["Compensation de l’acidose lactique", "≥ 22/min"],
+    "Trouble",
+    "Elle compense l’acidose lactique débutante.",
+    ("Sepsis-3 (JAMA 2016)", "https://doi.org/10.1001/jama.2016.0287"), saisie=unique("+Polypnée", "Bradypnée", "Stridor", "Wheezing")))

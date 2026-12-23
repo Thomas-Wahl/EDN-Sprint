@@ -1028,3 +1028,38 @@ C(Carte("v71-222-19", "222-03", "seuils", "Le bon cholestérol trop bas", "uniqu
     "Seuil",
     "Le seuil est de 0,50 g/L chez la femme.",
     ("Collège national des enseignants de cardiologie · Référentiel", "https://www.sfcardio.fr"), saisie=unique("+< 0,40 g/L", "< 1,60 g/L", "< 1,30 g/L", "< 2 g/L")))
+C(Carte("v71-222-20", "222-04", "prises-en-charge", "L’assiette du Sud", "unique", 2,
+    "Huile d’olive, noix, légumes et poisson : quel régime préventif reconnaît-on ?",
+    ["Méditerranéen"],
+    ["Essai PREDIMED", "Peu de viande rouge"],
+    "Régime",
+    "PREDIMED a montré moins d’AVC et d’infarctus.",
+    ("ESC 2021 · Prévention des maladies cardiovasculaires", "https://doi.org/10.1093/eurheartj/ehab484"), saisie=unique("+Méditerranéen", "Cétogène", "Hyperprotéiné", "Sans gluten")))
+C(Carte("v71-222-21", "222-04", "medicaments", "Un comprimé de trop", "unique", 3,
+    "55 ans, hypertendu, sans maladie athéromateuse : faut-il ajouter de l’aspirine ?",
+    ["Non recommandée"],
+    ["Bénéfice annulé par les hémorragies", "Jamais d’événement"],
+    "Place",
+    "Le risque de saignement annule le bénéfice.",
+    ("ESC 2021 · Prévention des maladies cardiovasculaires", "https://doi.org/10.1093/eurheartj/ehab484"), saisie=unique("+Non recommandée", "Recommandée à 75 mg", "Recommandée à 500 mg", "Recommandée un jour sur deux")))
+C(Carte("v71-222-22", "222-04", "seuils", "Une cuillère à café", "unique", 2,
+    "Salière, pain, charcuterie : quel plafond quotidien fixe l’OMS ?",
+    ["5 g"],
+    ["Une cuillère à café", "2 g de sodium"],
+    "Plafond",
+    "Les Français en consomment près du double.",
+    ("OMS, réduction du sodium", "https://www.who.int/news-room/fact-sheets/detail/sodium-reduction"), saisie=unique("+5 g", "1 g", "10 g", "15 g")))
+C(Carte("v71-222-23", "222-04", "seuils", "Marcher vite, mais combien", "unique", 2,
+    "Marche rapide cinq jours sur sept : quel total hebdomadaire viser au minimum ?",
+    ["150 minutes"],
+    ["Trente minutes par séance", "Intensité modérée"],
+    "Durée",
+    "Ou 75 minutes d’activité intense.",
+    ("ESC 2021 · Prévention des maladies cardiovasculaires", "https://doi.org/10.1093/eurheartj/ehab484"), saisie=unique("+150 minutes", "30 minutes", "60 minutes", "600 minutes")))
+C(Carte("v71-222-24", "222-04", "seuils", "Une question de famille savante", "unique", 5,
+    "LDL cible à 0,55 ou à 0,70 g/L : d’où vient cet écart ?",
+    ["Deux sources différentes"],
+    ["Société européenne", "Agence française"],
+    "Explication",
+    "On précise la source quand on cite une cible.",
+    ("ESC 2021 · Prévention des maladies cardiovasculaires", "https://doi.org/10.1093/eurheartj/ehab484"), saisie=unique("+Deux sources différentes", "Deux unités de mesure", "Erreur de laboratoire", "Deux maladies différentes")))

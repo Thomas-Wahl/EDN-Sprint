@@ -1249,3 +1249,17 @@ C(Carte("v71-036-06", "036-03", "seuils", "Un petit T bien durable", "unique", 2
     "Durée",
     "Les modèles faiblement dosés durent cinq ans au plus.",
     ("HAS · Fiches mémo contraception (2019)", "https://www.has-sante.fr"), saisie=unique("+5 à 8 ans", "1 à 2 ans", "15 à 20 ans", "6 à 12 mois")))
+C(Carte("v71-036-07", "036-20", "prises-en-charge", "Au cas où", "unique", 2,
+    "Homme de 38 ans décidé à une contraception définitive : quelle précaution lui offrir ?",
+    ["Conservation de sperme"],
+    ["CECOS", "Quatre mois de réflexion"],
+    "Précaution",
+    "La réversibilité chirurgicale n’est pas garantie.",
+    ("Légifrance · Code de la santé publique, stérilisation à visée contraceptive", "https://www.legifrance.gouv.fr"), saisie=unique("+Conservation de sperme", "Traitement par testostérone", "Biopsie testiculaire", "Port d’un suspensoir")))
+C(Carte("v71-036-08", "036-20", "sante-publique", "Une décision qui ne se délègue pas", "unique", 4,
+    "Majeure protégée, projet de ligature des trompes : quelle autorisation obtenir ?",
+    ["Décision du juge des tutelles"],
+    ["Audition de la personne", "Comité d’experts"],
+    "Autorisation",
+    "La personne est entendue et son avis recherché.",
+    ("Légifrance · Code de la santé publique, stérilisation à visée contraceptive", "https://www.legifrance.gouv.fr"), saisie=unique("+Décision du juge des tutelles", "Accord écrit du tuteur", "Avis du maire", "Signature de deux infirmiers")))

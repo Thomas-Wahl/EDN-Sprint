@@ -661,3 +661,10 @@ C(Carte("v71-287-04", "287-10", "medicaments", "Le comprimé de trop", "unique",
     "Classe",
     "Le paracétamol est l’antalgique à préférer.",
     ("HAS · Prise en charge médicale et chirurgicale de la diverticulite colique, recommandations 2017", "https://www.has-sante.fr"), saisie=unique("+AINS", "Paracétamol", "Phloroglucinol", "Antihistaminiques H1")))
+C(Carte("v71-287-05", "287-06", "medicaments", "Deux raisons de prendre de l’aspirine", "unique", 4,
+    "Saignement colique contrôlé : quelle prescription d’un patient stenté rétablir en quelques jours ?",
+    ["Aspirine en prévention secondaire"],
+    ["Bénéfice cardiaque", "Reprise précoce"],
+    "Prescription",
+    "L’arrêt prolongé augmente la mortalité cardiaque.",
+    ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 287, diverticulose et diverticulite", "https://www.snfge.org"), saisie=unique("+Aspirine en prévention secondaire", "Aspirine en prévention primaire", "Ibuprofène au long cours", "Corticoïde oral")))

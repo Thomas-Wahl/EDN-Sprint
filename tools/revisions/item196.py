@@ -1042,3 +1042,38 @@ C(Carte("v71-196-20", "196-11", "etiologies", "Mineur et polyarthritique", "uniq
     "Éponyme",
     "La radio évolue par poussées.",
     ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 196", "https://www.lecofer.org"), saisie=unique("+Caplan", "Felty", "Sjögren", "Löfgren")))
+C(Carte("v71-196-21", "196-08", "medicaments", "Une fois par semaine", "unique", 1,
+    "PR récente à six articulations gonflées : quel traitement de fond débuter ?",
+    ["Méthotrexate"],
+    ["Hebdomadaire", "Contraception"],
+    "Molécule",
+    "On vérifie foie, rein, hémogramme et radiographie du thorax.",
+    ("EULAR · Recommendations for the management of rheumatoid arthritis, 2022 update, Ann Rheum Dis 2023", "https://doi.org/10.1136/ard-2022-223356"), saisie=unique("+Méthotrexate", "Colchicine", "Allopurinol", "Paracétamol")))
+C(Carte("v71-196-22", "196-08", "medicaments", "Monter jusqu’à la bonne dose", "unique", 4,
+    "Méthotrexate débuté à 10 mg par semaine : quel palier hebdomadaire atteindre en deux mois ?",
+    ["15 à 25 mg"],
+    ["Environ 0,3 mg/kg", "Voie sous-cutanée possible"],
+    "Palier",
+    "La voie sous-cutanée améliore l’absorption.",
+    ("EULAR · Recommendations for the management of rheumatoid arthritis, 2022 update, Ann Rheum Dis 2023", "https://doi.org/10.1136/ard-2022-223356"), saisie=unique("+15 à 25 mg", "2,5 à 5 mg", "40 à 60 mg", "100 à 150 mg")))
+C(Carte("v71-196-23", "196-08", "medicaments", "Une alerte européenne", "unique", 5,
+    "Tofacitinib chez un fumeur de 68 ans : que dit l’agence européenne ?",
+    ["Faute d’alternative seulement"],
+    ["Infarctus, cancers, thromboses", "Réévaluation de 2022-2023"],
+    "Position",
+    "Les risques sont cardiovasculaires, thrombotiques et tumoraux.",
+    ("EULAR · Recommendations for the management of rheumatoid arthritis, 2022 update, Ann Rheum Dis 2023", "https://doi.org/10.1136/ard-2022-223356"), saisie=unique("+Faute d’alternative seulement", "En première intention", "Uniquement avant 40 ans", "Sans précaution particulière")))
+C(Carte("v71-196-24", "196-08", "medicaments", "Compatible avec bébé", "unique", 3,
+    "Arrêt du méthotrexate pour concevoir : quel relais de fond prescrire ?",
+    ["Sulfasalazine"],
+    ["Avec des folates", "Aussi l’hydroxychloroquine"],
+    "Relais",
+    "On y associe de l’acide folique.",
+    ("EULAR · Recommendations for the management of rheumatoid arthritis, 2022 update, Ann Rheum Dis 2023", "https://doi.org/10.1136/ard-2022-223356"), saisie=unique("+Sulfasalazine", "Léflunomide", "Mycophénolate", "Cyclophosphamide")))
+C(Carte("v71-196-25", "196-08", "medicaments", "Le comprimé du surlendemain", "unique", 1,
+    "Aphtes et transaminases sous méthotrexate : quel complément aurait dû être prescrit ?",
+    ["Acide folique"],
+    ["Un autre jour que la prise", "5 à 10 mg par semaine"],
+    "Complément",
+    "On le prend un autre jour que le méthotrexate.",
+    ("EULAR · Recommendations for the management of rheumatoid arthritis, 2022 update, Ann Rheum Dis 2023", "https://doi.org/10.1136/ard-2022-223356"), saisie=unique("+Acide folique", "Vitamine D", "Fer", "Vitamine C")))
