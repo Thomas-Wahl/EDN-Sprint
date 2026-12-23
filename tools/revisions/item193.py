@@ -590,3 +590,10 @@ C(Carte("v71-193-11", "193-06", "signes", "Un filet violet", "unique", 3,
     "Lésion",
     "Un aspect en mailles ouvertes est plus inquiétant.",
     ("Collège des enseignants de médecine interne (CEMI) · Référentiel, item 193 Vascularites systémiques", "https://www.snfmi.org"), saisie=unique("+Livedo", "Érythème noueux", "Lichen", "Pityriasis")))
+C(Carte("v71-193-12", "193-06", "signes", "Une posture à éviter", "unique", 1,
+    "Purpura vasculaire des jambes : quelle posture provoque de nouvelles poussées ?",
+    ["Debout"],
+    ["Zones déclives", "Repos au lit utile"],
+    "Posture",
+    "La pression dans les petits vaisseaux y est plus forte.",
+    ("Collège des enseignants de médecine interne (CEMI) · Référentiel, item 193 Vascularites systémiques", "https://www.snfmi.org"), saisie=unique("+Debout", "Couché sur le ventre", "Jambes surélevées", "Accroupi")))

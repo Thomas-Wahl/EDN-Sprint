@@ -1383,3 +1383,10 @@ C(Carte("v71-063-44", "063-17", "prises-en-charge", "Une gorge qui inquiète", "
     "Examen",
     "Un taux de neutrophiles bas impose l’arrêt définitif.",
     ("WFSBP · Traitement biologique de la schizophrénie", "https://doi.org/10.3109/15622975.2012.696143"), saisie=unique("+NFS en urgence", "TDR angine seul", "ECG de contrôle", "Lithiémie dans la semaine")))
+C(Carte("v71-063-45", "063-13", "etiologies", "Une psychose qui n’en est pas une", "unique", 2,
+    "Quelle maladie auto-immune, liée parfois à un tératome, simule une psychose aiguë ?",
+    ["Encéphalite anti-NMDA"],
+    ["Mouvements de la bouche", "LCR à prélever"],
+    "Maladie",
+    "Un tératome de l’ovaire se cherche chez la femme jeune.",
+    ("Collège national des universitaires de psychiatrie · Référentiel", "https://www.asso-aesp.fr"), saisie=unique("+Encéphalite anti-NMDA", "Neurolupus", "Maladie de Wilson", "Encéphalopathie de Wernicke")))

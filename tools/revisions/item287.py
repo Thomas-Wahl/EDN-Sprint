@@ -668,3 +668,10 @@ C(Carte("v71-287-05", "287-06", "medicaments", "Deux raisons de prendre de l’a
     "Prescription",
     "L’arrêt prolongé augmente la mortalité cardiaque.",
     ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 287, diverticulose et diverticulite", "https://www.snfge.org"), saisie=unique("+Aspirine en prévention secondaire", "Aspirine en prévention primaire", "Ibuprofène au long cours", "Corticoïde oral")))
+C(Carte("v71-287-06", "287-10", "prises-en-charge", "Une ordonnance allégée", "unique", 2,
+    "Sigmoïdite simple au scanner, terrain sain : faut-il prescrire un antibiotique ?",
+    ["Pas systématiquement"],
+    ["Ni abcès ni perforation", "Réévaluation à 48 heures"],
+    "Conduite",
+    "On le réserve aux terrains fragiles, aux signes de gravité et aux échecs.",
+    ("HAS · Prise en charge médicale et chirurgicale de la diverticulite colique, recommandations 2017", "https://www.has-sante.fr"), saisie=unique("+Pas systématiquement", "Oui, pendant sept jours", "Oui, en intraveineux", "Non, contre-indiqué")))

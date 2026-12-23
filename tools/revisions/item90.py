@@ -1622,3 +1622,17 @@ C(Carte("v71-090-71", "090-03", "complications", "Une glande bouchée longtemps"
     "Évolution",
     "La sécrétion ne reprend pas toujours après l’ablation du calcul.",
     ("Collège français d’ORL · Pathologie des glandes salivaires", "https://www.orlfrance.org"), saisie=unique("+Atrophie fibreuse", "Hypertrophie durable", "Transformation maligne", "Hypersécrétion compensatrice")))
+C(Carte("v71-090-72", "090-08", "medicaments", "Faire saliver", "unique", 1,
+    "Massage, hydratation et quel stimulant naturel contre un petit calcul salivaire ?",
+    ["Citron"],
+    ["Acide", "Avant les repas"],
+    "Aliment",
+    "Le flux de salive pousse le calcul vers l’orifice.",
+    ("Collège français d’ORL · Pathologie des glandes salivaires", "https://www.orlfrance.org"), saisie=unique("+Citron", "Lait", "Miel", "Menthe")))
+C(Carte("v71-090-73", "090-08", "prises-en-charge", "En dernier recours", "unique", 2,
+    "Calcul de Wharton inaccessible à l’endoscopie, infections répétées : quelle chirurgie ?",
+    ["Submandibulectomie"],
+    ["Nerf lingual à respecter", "Rameau mentonnier"],
+    "Intervention",
+    "Le rameau mentonnier du facial et le nerf lingual sont exposés.",
+    ("Collège français d’ORL · Pathologie des glandes salivaires", "https://www.orlfrance.org"), saisie=unique("+Submandibulectomie", "Parotidectomie superficielle", "Marsupialisation d’une ranule", "Ligature du canal de Sténon")))

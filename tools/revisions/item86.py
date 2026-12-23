@@ -785,3 +785,10 @@ C(Carte("v71-086-20", "086-06", "signes", "Le petit abcès du cil", "unique", 1,
     "Évolution",
     "Des compresses chaudes suffisent le plus souvent.",
     ("Collège des ophtalmologistes universitaires de France (COUF) · Ophtalmologie, item 86 Pathologie des paupières", "https://www.sfo-online.fr"), saisie=unique("+Pustule vidée en quelques jours", "Nodule indolore pendant des mois", "Extension constante à l’orbite", "Cicatrice du bord palpébral")))
+C(Carte("v71-086-21", "086-02", "prises-en-charge", "Éloigner les cils", "unique", 2,
+    "Entropion : quel moyen mécanique soulage la cornée avant l’opération ?",
+    ["Adhésif tirant la paupière"],
+    ["Traction vers la joue", "Larmes artificielles en plus"],
+    "Moyen",
+    "La chirurgie reste le seul traitement durable.",
+    ("Collège des ophtalmologistes universitaires de France (COUF) · Ophtalmologie, item 86 Pathologie des paupières", "https://www.sfo-online.fr"), saisie=unique("+Adhésif tirant la paupière", "Collyre corticoïde quotidien", "Occlusion de l’œil le jour", "Épilation de tous les cils")))

@@ -1521,3 +1521,24 @@ C(Carte("v71-209-71", "209-11", "prises-en-charge", "Deux contrôles préalables
     "Contrôles",
     "On exclut aussi une infection à mycobactéries.",
     ("GOLD · Global Strategy for COPD", "https://goldcopd.org"), saisie=unique("+QT et audition", "Fond d’œil et urines", "Densitométrie et calcium", "Thyroïde et glycémie")))
+C(Carte("v71-209-72", "209-04", "maladies", "Plus qu’un mauvais jour", "unique", 1,
+    "Crise ou simple gêne : quel changement définit l’exacerbation de BPCO ?",
+    ["Aggravation aiguë des symptômes respiratoires"],
+    ["Traitement à modifier", "Moins de deux semaines"],
+    "Définition",
+    "Elle dépasse les variations quotidiennes et fait modifier le traitement.",
+    ("SPLF · Prise en charge de la BPCO (2021)", "https://splf.fr"), saisie=unique("+Aggravation aiguë des symptômes respiratoires", "Baisse définitive du VEMS", "Apparition d’une hypertension pulmonaire", "Perte de poids progressive")))
+C(Carte("v71-209-73", "209-04", "etiologies", "Le déclencheur habituel", "unique", 1,
+    "Quel déclencheur domine les poussées aiguës de BPCO ?",
+    ["Infection bronchique"],
+    ["Purulence des crachats", "Saison froide"],
+    "Cause",
+    "Virus et bactéries se partagent la majorité des épisodes.",
+    ("SPLF · Prise en charge de la BPCO (2021)", "https://splf.fr"), saisie=unique("+Infection bronchique", "Embolie pulmonaire", "Pneumothorax", "Oubli du traitement de fond")))
+C(Carte("v71-209-74", "209-04", "sante-publique", "Un tournant dans la maladie", "unique", 2,
+    "Hospitalisation pour poussée grave de BPCO : quelle probabilité de décès dans l’année ?",
+    ["20 à 40 %"],
+    ["Âge et comorbidités", "Réadaptation utile"],
+    "Pronostic",
+    "L’hospitalisation marque un tournant et fait revoir tout le traitement.",
+    ("SPLF · Prise en charge de la BPCO (2021)", "https://splf.fr"), saisie=unique("+20 à 40 %", "1 à 2 %", "70 à 90 %", "5 à 6 %")))

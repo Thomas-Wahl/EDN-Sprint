@@ -1617,3 +1617,17 @@ C(Carte("v71-047-17", "047-21", "sante-publique", "Laisser les hanches libres", 
     "Conséquence",
     "Flexion et abduction centrent au contraire la tête fémorale.",
     ("SOFOP · Société française d’orthopédie pédiatrique", "https://www.sofop.org"), saisie=unique("+Favorise la luxation", "Protège la hanche", "Accélère la marche", "Prévient la scoliose")))
+C(Carte("v71-047-18", "047-22", "seuils", "Écarter les cuisses", "unique", 2,
+    "Dépistage de la luxation congénitale : en dessous de quelle abduction s’inquiéter ?",
+    ["60°"],
+    ["Bébé détendu, à plat dos", "Asymétrie"],
+    "Angle",
+    "Une limitation unilatérale est particulièrement suspecte.",
+    ("SOFOP · Société française d’orthopédie pédiatrique", "https://www.sofop.org"), saisie=unique("+60°", "20°", "110°", "10°")))
+C(Carte("v71-047-19", "047-22", "signes", "La fin d’un dépistage", "unique", 1,
+    "Quelle étape du développement clôt l’examen systématique des hanches ?",
+    ["Acquisition de la marche"],
+    ["Ortolani et Barlow", "À chaque visite obligatoire"],
+    "Étape",
+    "Après, une boiterie ou une inégalité de longueur alerte.",
+    ("SOFOP · Société française d’orthopédie pédiatrique", "https://www.sofop.org"), saisie=unique("+Acquisition de la marche", "Fermeture de la fontanelle", "Station assise sans appui", "Acquisition de la propreté")))

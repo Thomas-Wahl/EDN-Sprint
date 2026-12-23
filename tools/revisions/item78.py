@@ -856,3 +856,10 @@ C(Carte("v71-078-20", "078-02", "medicaments", "L’huile des boutiques", "uniqu
     "Molécule",
     "Une forme purifiée traite des épilepsies rares de l’enfant.",
     ("Collège universitaire national des enseignants d’addictologie (CUNEA) · Référentiel d’addictologie, item 78", "https://www.cunea.fr"), saisie=unique("+Cannabidiol", "Tétrahydrocannabinol", "Nabilone", "Psilocybine")))
+C(Carte("v71-078-21", "078-02", "mecanismes", "Un mélange explosif", "unique", 2,
+    "Mélange alcool et « coke » : quel composé cardiotoxique le foie fabrique-t-il ?",
+    ["Cocaéthylène"],
+    ["Demi-vie plus longue", "Risque coronaire"],
+    "Composé",
+    "Il prolonge l’euphorie et augmente le risque de mort subite.",
+    ("Collège universitaire national des enseignants d’addictologie (CUNEA) · Référentiel d’addictologie, item 78", "https://www.cunea.fr"), saisie=unique("+Cocaéthylène", "Benzoylecgonine", "Acétaldéhyde", "Méthylecgonine")))

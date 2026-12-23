@@ -773,3 +773,10 @@ C(Carte("v71-259-08", "259-05", "biologie", "Les graisses s’envolent", "unique
     "Sens",
     "Le foie fabrique plus de lipoprotéines.",
     ("Collège universitaire des enseignants de néphrologie (CUEN) · Item 259", "https://www.cuen.fr"), saisie=unique("+Il augmente", "Il s’effondre", "Il reste stable", "Il disparaît")))
+C(Carte("v71-259-09", "259-06", "seuils", "Deux chiffres pour un nom", "unique", 1,
+    "Œdèmes blancs et mous : quel couple biologique affirme une néphrose de l’adulte ?",
+    ["Protéinurie > 3 g/24 h, hypoalbuminémie"],
+    ["Prise de poids", "Urines mousseuses"],
+    "Seuils",
+    "Les œdèmes sont fréquents mais n’entrent pas dans la définition.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Item 259", "https://www.cuen.fr"), saisie=unique("+Protéinurie > 3 g/24 h, hypoalbuminémie", "Protéinurie < 1 g/24 h, hématurie", "Protéinurie > 3 g/24 h, albuminémie normale", "Protéinurie > 0,5 g/24 h, hypertension")))

@@ -1333,3 +1333,10 @@ C(Carte("v71-059-28", "059-07", "prises-en-charge", "Se retirer proprement", "un
     "Possibilité",
     "Il prévient le malade et transmet le dossier à un confrère.",
     ("Ordre des médecins · Code de déontologie", "https://www.conseil-national.medecin.fr"), saisie=unique("+Se dégager d’un suivi", "Imposer le traitement", "Le radier de l’assurance maladie", "Cesser sans prévenir")))
+C(Carte("v71-059-29", "059-12", "sante-publique", "Une exception d’âge", "unique", 2,
+    "Moins de 25 ans et future mère : quel droit au RSA ?",
+    ["Ouvert dès la grossesse"],
+    ["Sans condition d’âge", "Service social"],
+    "Droit",
+    "La maternité à venir lève la condition d’âge.",
+    ("Ministère de la Santé · Accès aux soins des personnes démunies", "https://sante.gouv.fr"), saisie=unique("+Ouvert dès la grossesse", "Fermé avant 25 ans", "Ouvert après l’accouchement", "Réservé aux couples mariés")))

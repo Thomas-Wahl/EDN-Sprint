@@ -1288,3 +1288,10 @@ C(Carte("v71-105-44", "105-06", "biologie", "Le doigt avant le scanner", "unique
     "Cause",
     "Elle se corrige par du glucosé intraveineux.",
     ("ILAE 2017 · Classification des crises et des épilepsies", "https://doi.org/10.1111/epi.13709"), saisie=unique("+Hypoglycémie", "Hypercalcémie", "Hypokaliémie", "Alcalose")))
+C(Carte("v71-105-45", "105-03", "maladies", "L’ancienne étiquette", "unique", 2,
+    "« Focale consciente » : quelle appellation trouve-t-on dans les anciens dossiers ?",
+    ["Partielle simple"],
+    ["Classification de 1981", "Contact conservé"],
+    "Appellation",
+    "La « partielle complexe » correspond à la forme avec altération de la conscience.",
+    ("ILAE 2017 · Classification des crises et des épilepsies", "https://doi.org/10.1111/epi.13709"), saisie=unique("+Partielle simple", "Partielle complexe", "Petit mal", "Grand mal")))

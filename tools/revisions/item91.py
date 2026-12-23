@@ -1048,3 +1048,10 @@ C(Carte("v71-091-26", "091-05", "signes", "Il ignore sa gauche", "unique", 2,
     "Hémisphère",
     "Le langage siège à gauche chez la plupart des droitiers.",
     ("Collège des enseignants de neurologie · Référentiel, item 91", "https://www.cen-neurologie.fr"), saisie=unique("+Hémisphère droit", "Hémisphère gauche", "Hémisphères cérébelleux", "Les deux hémisphères")))
+C(Carte("v71-091-27", "091-02", "etiologies", "Un faux déficit", "unique", 2,
+    "Faux déficit moteur : quelle origine si la douleur bloque le mouvement ?",
+    ["Cause ostéo-articulaire"],
+    ["Réflexes symétriques", "Mobilisation passive pénible"],
+    "Origine",
+    "Une fracture ou une arthrite peut mimer une paralysie.",
+    ("Collège des enseignants de neurologie · Référentiel, item 91", "https://www.cen-neurologie.fr"), saisie=unique("+Cause ostéo-articulaire", "Cause centrale", "Cause radiculaire", "Cause musculaire primitive")))

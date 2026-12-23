@@ -1279,3 +1279,31 @@ C(Carte("v71-025-35", "025-12", "prises-en-charge", "Quand elle le souhaite", "u
     "Réponse",
     "L’attente de trois mois ne concerne que le méthotrexate.",
     ("CNGOF · Recommandations Grossesse extra-utérine (2016)", "https://www.cngof.fr"), saisie=unique("+Aucun délai imposé", "Attendre trois mois", "Attendre un an", "Attendre une hystérographie")))
+C(Carte("v71-025-36", "025-06", "imagerie", "Voir le sac", "unique", 1,
+    "Quelle imagerie montre un sac dans l’utérus dès 5 SA ?",
+    ["Échographie endovaginale"],
+    ["Vessie vide", "Sans rayons"],
+    "Examen",
+    "La voie abdominale est moins précise à ce terme.",
+    ("CNGOF · Recommandations Grossesse extra-utérine (2016)", "https://www.cngof.fr"), saisie=unique("+Échographie endovaginale", "IRM pelvienne", "Scanner abdominopelvien injecté", "Hystérosalpingographie")))
+C(Carte("v71-025-37", "025-06", "imagerie", "Une fausse image", "unique", 2,
+    "Comment nomme-t-on un peu de sang intracavitaire qui mime une grossesse normale ?",
+    ["Pseudo-sac"],
+    ["Position centrale", "Pas de double couronne"],
+    "Nom",
+    "Le vrai sac est excentré, entouré d’une couronne trophoblastique.",
+    ("CNGOF · Recommandations Grossesse extra-utérine (2016)", "https://www.cngof.fr"), saisie=unique("+Pseudo-sac", "Œuf clair", "Caduque polypoïde", "Vésicule vitelline")))
+C(Carte("v71-025-38", "025-06", "seuils", "La zone discriminante", "unique", 2,
+    "Zone discriminante de l’hCG : quelle valeur par voie endovaginale ?",
+    ["1 500 UI/L"],
+    ["Utérus vide au-delà", "Varie avec l’appareil"],
+    "Valeur",
+    "Au-dessus, un utérus vide fait craindre une grossesse extra-utérine.",
+    ("CNGOF · Recommandations Grossesse extra-utérine (2016)", "https://www.cngof.fr"), saisie=unique("+1 500 UI/L", "150 UI/L", "15 000 UI/L", "50 UI/L")))
+C(Carte("v71-025-39", "025-06", "biologie", "Deux prises de sang", "unique", 1,
+    "Après un premier dosage d’hCG non conclusif, quand prélever le second ?",
+    ["À 48 heures"],
+    ["Même laboratoire", "Patiente stable"],
+    "Moment",
+    "Une stagnation oriente vers une grossesse ectopique ou arrêtée.",
+    ("CNGOF · Recommandations Grossesse extra-utérine (2016)", "https://www.cngof.fr"), saisie=unique("+À 48 heures", "À 6 heures", "À 3 semaines", "À 1 mois")))

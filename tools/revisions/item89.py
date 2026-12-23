@@ -507,3 +507,17 @@ C(Carte("v71-089-16", "089-05", "imagerie", "Pas seulement le tympan", "unique",
     "Mesure",
     "L’abolition du réflexe stapédien oriente vers une otospongiose.",
     ("Collège français d’ORL et de chirurgie cervico-faciale · Référentiel, item 89 Altération de la fonction auditive", "https://www.orlfrance.org"), saisie=unique("+Compliance tympano-ossiculaire", "Seuil auditif du nerf cochléaire", "Discrimination vocale", "Équilibre")))
+C(Carte("v71-089-17", "089-11", "signes", "Diapason et côté malade", "unique", 2,
+    "Rinne positif bilatéral, Weber entendu à droite : comment classer la surdité ?",
+    ["Perception gauche"],
+    ["Son vers l’oreille saine", "Tympans normaux"],
+    "Type",
+    "Dans une surdité de transmission, le Weber irait vers l’oreille malade.",
+    ("Collège français d’ORL et de chirurgie cervico-faciale · Référentiel, item 89 Altération de la fonction auditive", "https://www.orlfrance.org"), saisie=unique("+Perception gauche", "Transmission droite", "Perception droite", "Transmission gauche")))
+C(Carte("v71-089-18", "089-11", "seuils", "Une encoche précoce", "unique", 1,
+    "Bruit au travail : quelle fréquence de l’audiogramme se creuse la première ?",
+    ["4 000 Hz"],
+    ["Atteinte bilatérale", "Zones conversationnelles plus tard"],
+    "Fréquence",
+    "Les fréquences de la parole sont touchées ensuite.",
+    ("Collège français d’ORL et de chirurgie cervico-faciale · Référentiel, item 89 Altération de la fonction auditive", "https://www.orlfrance.org"), saisie=unique("+4 000 Hz", "250 Hz", "1 000 Hz", "500 Hz")))

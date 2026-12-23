@@ -725,3 +725,10 @@ C(Carte("v71-205-18", "205-03", "maladies", "Dans la paroi d’une caverne", "un
     "Lésion",
     "Il siège sur une branche de l’artère pulmonaire.",
     ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 205, hémoptysie", "https://cep.splf.fr"), saisie=unique("+Anévrisme de Rasmussen", "Fistule de Blalock", "Angiome de Kaposi", "Anévrisme de Charcot-Bouchard")))
+C(Carte("v71-205-19", "205-03", "prises-en-charge", "Pas de lit nécessaire", "unique", 2,
+    "Crachat strié de sang, état stable : quelle organisation du bilan ?",
+    ["En externe, rapidement"],
+    ["Scanner et fibroscopie", "Quelques jours"],
+    "Organisation",
+    "Le scanner et la fibroscopie se font en quelques jours.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 205, hémoptysie", "https://cep.splf.fr"), saisie=unique("+En externe, rapidement", "En réanimation, immédiatement", "En externe, dans six mois", "Au bloc, le soir même")))

@@ -1389,3 +1389,24 @@ C(Carte("v71-176-39", "176-07", "prises-en-charge", "Pas pour toutes les diarrh�
     "Tableaux",
     "Une diarrhée aqueuse banale se traite sans prélèvement.",
     ("IDSA 2017 · Infectious diarrhea", "https://doi.org/10.1093/cid/cix669"), saisie=unique("+Syndrome dysentérique ou fièvre", "Selles aqueuses de la veille", "Vomissements isolés", "Crampes sans autre signe")))
+C(Carte("v71-176-40", "176-14", "sante-publique", "Un vaccin qui se boit", "unique", 1,
+    "Rotarix ou RotaTeq : quelle place dans le calendrier français ?",
+    ["Recommandé depuis 2022"],
+    ["Nourrissons dès six semaines", "Risque d’invagination"],
+    "Statut",
+    "Les parents doivent connaître les signes d’une invagination.",
+    ("Santé publique France · Toxi-infections alimentaires collectives", "https://www.santepubliquefrance.fr"), saisie=unique("+Recommandé depuis 2022", "Obligatoire depuis 2018", "Retiré du marché en 2015", "Réservé aux prématurés")))
+C(Carte("v71-176-41", "176-04", "mecanismes", "Une fièvre avec les selles", "unique", 1,
+    "Fièvre, glaires et sang un à deux jours après un repas : quel type de germe ?",
+    ["Bactérie invasive"],
+    ["Salmonelle ou Campylobacter", "Atteinte du côlon"],
+    "Mécanisme",
+    "Une toxine préformée agit en quelques heures, sans fièvre.",
+    ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Bactérie invasive", "Toxine préformée", "Virus entérique", "Parasite intestinal")))
+C(Carte("v71-176-42", "176-04", "germes", "Barbecue et volaille", "unique", 1,
+    "Première cause bactérienne de diarrhée en France, liée à la volaille : quel germe ?",
+    ["Campylobacter jejuni"],
+    ["Incubation de quelques jours", "Guillain-Barré possible"],
+    "Germe",
+    "Un syndrome de Guillain-Barré peut suivre, une à trois semaines plus tard.",
+    ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Campylobacter jejuni", "Clostridium botulinum", "Vibrio cholerae", "Listeria monocytogenes")))

@@ -1413,3 +1413,24 @@ C(Carte("v71-214-46", "214-06", "prises-en-charge", "Pas dans le muscle", "uniqu
     "Voie",
     "La voie sous-cutanée est préférée si possible.",
     ("HAS · PNDS purpura thrombopénique immunologique", "https://www.has-sante.fr"), saisie=unique("+Intramusculaire", "Sous-cutanée", "Orale", "Intraveineuse")))
+C(Carte("v71-214-47", "214-04", "signes", "La peau des anticoagulés", "unique", 2,
+    "Surdosage en AVK : quelles lésions cutanées attendre ?",
+    ["Hématomes, pas de pétéchies"],
+    ["Coagulation en cause", "Plaquettes normales"],
+    "Lésions",
+    "Un défaut de coagulation donne des saignements profonds, pas de points rouges.",
+    ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+Hématomes, pas de pétéchies", "Pétéchies sans ecchymose", "Purpura palpable des jambes", "Bulles hémorragiques buccales")))
+C(Carte("v71-214-48", "214-04", "signes", "Une trace au bras", "unique", 2,
+    "Fragilité capillaire par manque de plaquettes : que révèle la prise de tension ?",
+    ["Pétéchies sous le brassard"],
+    ["Hémostase primaire", "Thrombopénie profonde"],
+    "Signe",
+    "C’est l’équivalent du signe du lacet.",
+    ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+Pétéchies sous le brassard", "Hématome profond du bras", "Livedo de l’avant-bras", "Cyanose des doigts")))
+C(Carte("v71-214-49", "214-06", "seuils", "Des muqueuses qui saignent", "unique", 2,
+    "Purpura muqueux : à quel niveau de plaquettes apparaît-il surtout ?",
+    ["< 10-20 G/L"],
+    ["Fond d’œil", "Risque cérébral"],
+    "Niveau",
+    "Il précède parfois une hémorragie cérébrale.",
+    ("HAS · PNDS purpura thrombopénique immunologique", "https://www.has-sante.fr"), saisie=unique("+< 10-20 G/L", "< 100-150 G/L", "< 80-100 G/L", "> 450 G/L")))

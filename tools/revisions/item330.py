@@ -1820,3 +1820,10 @@ C(Carte("v71-330-73", "330-04", "complications", "Le faux sel", "unique", 2,
     "Trouble",
     "Elle se traduit par une onde T pointue.",
     ("HAS · Fiches bon usage du médicament", "https://www.has-sante.fr"), saisie=unique("+Hyperkaliémie", "Hypernatrémie", "Hypocalcémie", "Hypoglycémie")))
+C(Carte("v71-330-74", "330-10", "mecanismes", "Une hormone de trop", "unique", 2,
+    "Quel effet d’un antidépresseur sérotoninergique fait chuter le sodium d’un sujet âgé ?",
+    ["SIADH induit par l’ISRS"],
+    ["Volume extracellulaire normal", "Urines concentrées"],
+    "Mécanisme",
+    "Le risque est maximal le premier mois, surtout avec un thiazidique.",
+    ("ANSM · Bon usage des médicaments", "https://ansm.sante.fr"), saisie=unique("+SIADH induit par l’ISRS", "Fuite surrénalienne d’aldostérone", "Tubulopathie toxique du lithium", "Polydipsie psychogène")))

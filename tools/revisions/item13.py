@@ -967,3 +967,10 @@ C(Carte("v71-013-20", "013-08", "complications", "Des coups sur le ventre", "uni
     "Urgence",
     "Un utérus contracturé et des métrorragies noires l’évoquent.",
     ("HAS · Repérage des femmes victimes de violences au sein du couple, 2019", "https://www.has-sante.fr"), saisie=unique("+Hématome rétroplacentaire", "Placenta prævia", "Môle hydatiforme", "Diabète gestationnel")))
+C(Carte("v71-013-21", "013-14", "seuils", "Le thermomètre du légiste", "unique", 1,
+    "Estimer l’heure d’un décès par la température : quelle baisse horaire compter ?",
+    ["≈ 1 °C"],
+    ["Mesure rectale", "Plateau initial"],
+    "Perte",
+    "Les vêtements, la corpulence et l’air ambiant modifient cette vitesse.",
+    ("Collège des enseignants de médecine légale · Référentiel, item 13", "https://www.sfmlegale.fr"), saisie=unique("+≈ 1 °C", "≈ 5 °C", "≈ 0,1 °C", "≈ 10 °C")))

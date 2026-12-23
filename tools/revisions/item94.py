@@ -1237,3 +1237,17 @@ C(Carte("v71-094-28", "094-12", "medicaments", "Tramadol avec retenue", "unique"
     "Place",
     "Durée courte et réévaluation limitent le mésusage.",
     ("HAS 2019 · Prise en charge du patient présentant une lombalgie commune", "https://www.has-sante.fr/jcms/c_2961499/fr/prise-en-charge-du-patient-presentant-une-lombalgie-commune"), saisie=unique("+En dernier recours", "En première intention", "En entretien prolongé", "En prévention")))
+C(Carte("v71-094-29", "094-07", "signes", "Une entrée tardive", "unique", 1,
+    "Premier mal de dos de l’existence : quel âge de survenue alerte ?",
+    ["Début après 50 ans"],
+    ["Métastase ou myélome", "Imagerie d’emblée"],
+    "Âge",
+    "Un cancer, une fracture ou une infection doivent être cherchés.",
+    ("HAS 2019 · Prise en charge du patient présentant une lombalgie commune", "https://www.has-sante.fr/jcms/c_2961499/fr/prise-en-charge-du-patient-presentant-une-lombalgie-commune"), saisie=unique("+Début après 50 ans", "Début vers 35 ans", "Début entre 25 et 45 ans", "Début à 30 ans")))
+C(Carte("v71-094-30", "094-07", "seuils", "Trop jeune pour souffrir", "unique", 1,
+    "Mal de dos de l’adolescent : quel âge limite en fait un drapeau rouge ?",
+    ["20 ans"],
+    ["Spondylolyse ou infection", "Tumeur possible"],
+    "Âge",
+    "Spondylolyse, infection et tumeur se cherchent avant de conclure.",
+    ("HAS 2019 · Prise en charge du patient présentant une lombalgie commune", "https://www.has-sante.fr/jcms/c_2961499/fr/prise-en-charge-du-patient-presentant-une-lombalgie-commune"), saisie=unique("+20 ans", "35 ans", "45 ans", "30 ans")))

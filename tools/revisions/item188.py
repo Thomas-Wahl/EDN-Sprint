@@ -2298,3 +2298,10 @@ C(Carte("v71-188-81", "188-14", "prises-en-charge", "Ne pas attendre", "unique",
     "Moment",
     "Plus l’exposition dure, plus l’asthme persiste après l’éviction.",
     ("CDC–NIOSH · Asthme lié au travail", "https://www.cdc.gov/niosh/asthma/about/index.html"), saisie=unique("+Le plus tôt possible", "Après un an de traitement", "À la retraite", "Après échec des corticoïdes")))
+C(Carte("v71-188-82", "188-09", "maladies", "Plus qu’une crise", "unique", 2,
+    "Crise d’asthme ou exacerbation : qu’est-ce qui caractérise la seconde ?",
+    ["Aggravation durable, traitement à modifier"],
+    ["Au moins deux jours", "Corticoïdes oraux souvent"],
+    "Caractère",
+    "Une crise brève cède spontanément ou sous bronchodilatateur.",
+    ("GINA · Stratégie internationale asthme (2026)", "https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf"), saisie=unique("+Aggravation durable, traitement à modifier", "Gêne brève cédant en une heure", "Baisse définitive du VEMS", "Toux isolée après l’effort")))

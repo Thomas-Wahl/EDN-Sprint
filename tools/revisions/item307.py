@@ -784,3 +784,10 @@ C(Carte("v71-307-26", "307-06", "etiologies", "Cinq organes, cinq lettres", "uni
     "Sigle",
     "Il réunit cinq cancers primitifs.",
     ("Collège français des enseignants en rhumatologie (COFER) · Item 307, tumeurs osseuses", "https://www.rhumatologie.asso.fr"), saisie=unique("+PPRST", "TNM", "ABCDE", "CRAB")))
+C(Carte("v71-307-27", "307-05", "prises-en-charge", "Un geste à planifier", "unique", 2,
+    "Biopsie d’une tumeur osseuse maligne : pourquoi choisir l’abord avec le chirurgien ?",
+    ["Trajet à réséquer ensuite"],
+    ["Centre expert", "Risque d’essaimage"],
+    "Raison",
+    "Une biopsie mal placée peut compromettre la conservation du membre.",
+    ("INCa · Réseau de référence des sarcomes (NETSARC+, RESOS) : prise en charge des sarcomes osseux", "https://www.e-cancer.fr"), saisie=unique("+Trajet à réséquer ensuite", "Anesthésie locale insuffisante", "Délai d’analyse plus court", "Fragments trop petits en ville")))

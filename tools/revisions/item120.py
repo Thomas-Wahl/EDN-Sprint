@@ -468,3 +468,10 @@ C(Carte("v71-120-03", "120-01", "signes", "Deux zones en décubitus dorsal", "un
     "Zones",
     "La rougeur persistante est le premier stade.",
     ("Collège national des enseignants de gériatrie (CNEG) · Référentiel, item 120 Complications de l’immobilité et du décubitus", "https://www.sfgg.org"), saisie=unique("+Talons et sacrum", "Genoux et coudes", "Trochanters et malléoles", "Oreilles et épaules")))
+C(Carte("v71-120-04", "120-01", "seuils", "Le prix du lit", "unique", 2,
+    "Alitement d’une semaine après 75 ans : quelle perte de force musculaire ?",
+    ["≈ 10 %"],
+    ["Lever précoce", "Kinésithérapie"],
+    "Perte",
+    "Les membres inférieurs fondent les premiers.",
+    ("Collège national des enseignants de gériatrie (CNEG) · Référentiel, item 120 Complications de l’immobilité et du décubitus", "https://www.sfgg.org"), saisie=unique("+≈ 10 %", "≈ 1 %", "≈ 50 %", "≈ 70 %")))

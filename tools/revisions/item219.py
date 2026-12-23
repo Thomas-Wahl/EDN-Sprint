@@ -1096,3 +1096,17 @@ C(Carte("v71-219-30", "219-11", "prises-en-charge", "Comme un don de sang", "uni
     "Traitement",
     "Elles sont hebdomadaires au début, puis espacées.",
     ("HAS · Choix des examens du métabolisme du fer en cas de suspicion de carence ou de surcharge, 2011", "https://www.has-sante.fr"), saisie=unique("+Saignées", "Régime sans fer", "Transfusions", "Vitamine C")))
+C(Carte("v71-219-31", "219-02", "biologie", "Un chiffre trompeur", "unique", 1,
+    "Ferritine élevée : signifie-t-elle un excès de fer ?",
+    ["Pas forcément"],
+    ["Alcool, inflammation, cytolyse", "Saturation à regarder"],
+    "Interprétation",
+    "C’est la saturation de la transferrine qui oriente vers une vraie surcharge.",
+    ("HAS · Choix des examens du métabolisme du fer en cas de suspicion de carence ou de surcharge, 2011", "https://www.has-sante.fr"), saisie=unique("+Pas forcément", "Oui, au-delà de 300 µg/L", "Oui, chez l’homme", "Non, elle l’exclut")))
+C(Carte("v71-219-32", "219-02", "seuils", "Un stock modeste", "unique", 2,
+    "Réserves totales de fer d’un adulte : quel ordre de grandeur ?",
+    ["3 à 4 g"],
+    ["Hémoglobine surtout", "Pas d’élimination active"],
+    "Masse",
+    "Les deux tiers se trouvent dans les globules rouges.",
+    ("HAS · Choix des examens du métabolisme du fer en cas de suspicion de carence ou de surcharge, 2011", "https://www.has-sante.fr"), saisie=unique("+3 à 4 g", "30 à 40 g", "0,3 à 0,4 g", "100 à 200 g")))

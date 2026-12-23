@@ -1774,3 +1774,10 @@ C(Carte("v71-151-49", "151-03", "signes", "Au-delà des méninges", "unique", 2,
     "Syndrome",
     "L’aciclovir se donne sans attendre la PCR.",
     ("CMIT · Pilly étudiant, item 151", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-151-web.pdf"), saisie=unique("+Encéphalitique", "Cérébelleux", "Pyramidal", "Méningé isolé")))
+C(Carte("v71-151-50", "151-13", "signes", "Injecter sans attendre", "unique", 1,
+    "Purpura fébrile non effaçable : quelle lésion fait injecter la ceftriaxone sur place ?",
+    ["Ecchymose ≥ 3 mm"],
+    ["Avant le transport", "Appel au 15"],
+    "Lésion",
+    "On injecte même si l’état général paraît conservé.",
+    ("SPILF · Méningites bactériennes aiguës communautaires", "https://recospilf.infectiologie.com/pathologie/neuromeningees/meningites-bacteriennes-aigues-communautaires-a-lexclusion-du-nouveau-ne/"), saisie=unique("+Ecchymose ≥ 3 mm", "Pétéchie isolée du thorax", "Macule effaçable ≥ 1 cm", "Vésicule ombiliquée")))

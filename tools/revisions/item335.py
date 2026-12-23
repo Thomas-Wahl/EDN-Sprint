@@ -2235,3 +2235,38 @@ C(Carte("v71-335-66", "335-08", "complications", "Devant le tragus", "unique", 2
     "Zone",
     "Il roule sous le doigt devant le tragus.",
     ("Collège de chirurgie maxillo-faciale et stomatologie · Référentiel", "https://www.sfscmfco.fr"), saisie=unique("+Condyle", "Symphyse", "Os hyoïde", "Épine nasale")))
+C(Carte("v71-335-67", "335-02", "complications", "Un nez qui goutte clair", "unique", 1,
+    "Liquide eau de roche par le nez après un accident : quelle lésion ?",
+    ["Brèche ostéoméningée"],
+    ["Risque de méningite", "Bêta-2-transferrine"],
+    "Lésion",
+    "Le mouchage est interdit et l’avis neurochirurgical demandé.",
+    ("Collège de chirurgie maxillo-faciale et stomatologie · Référentiel", "https://www.sfscmfco.fr"), saisie=unique("+Brèche ostéoméningée", "Fracture du nez isolée", "Rhinite vasomotrice", "Plaie de la cornée")))
+C(Carte("v71-335-68", "335-02", "signes", "Le café n’a plus d’odeur", "unique", 2,
+    "Perte de l’odorat après un choc frontal : quelle structure osseuse suspecter ?",
+    ["Lésion de la lame criblée"],
+    ["Filets olfactifs", "Étage antérieur du crâne"],
+    "Structure",
+    "Les filets du nerf I sont cisaillés à cet endroit.",
+    ("Collège de chirurgie maxillo-faciale et stomatologie · Référentiel", "https://www.sfscmfco.fr"), saisie=unique("+Lésion de la lame criblée", "Fracture du zygoma", "Hématome du sinus maxillaire", "Fracture du condyle mandibulaire")))
+C(Carte("v71-335-69", "335-02", "complications", "Avant que l’œil gonfle", "unique", 1,
+    "Fracture de l’orbite : quel signe fonctionnel impose un avis ophtalmologique immédiat ?",
+    ["Baisse d’acuité"],
+    ["Nerf optique comprimé", "Avant l’œdème des paupières"],
+    "Signe",
+    "Un hématome derrière l’œil peut rendre aveugle en deux heures.",
+    ("Collège de chirurgie maxillo-faciale et stomatologie · Référentiel", "https://www.sfscmfco.fr"), saisie=unique("+Baisse d’acuité", "Larmoiement", "Prurit palpébral", "Photophobie légère")))
+C(Carte("v71-335-70", "335-02", "signes", "Un choc sur le menton", "unique", 2,
+    "Chute sur le menton, béance antérieure, sang dans les oreilles : quelle fracture ?",
+    ["Deux condyles mandibulaires"],
+    ["Contact molaire prématuré", "Panoramique dentaire"],
+    "Fracture",
+    "La béance vient du recul de la mâchoire.",
+    ("Collège de chirurgie maxillo-faciale et stomatologie · Référentiel", "https://www.sfscmfco.fr"), saisie=unique("+Deux condyles mandibulaires", "Rocher unilatéral", "Arcade zygomatique", "Os propres du nez")))
+C(Carte("v71-335-71", "335-02", "signes", "Une lèvre endormie", "unique", 1,
+    "Hypoesthésie du menton après un choc : quel nerf est lésé ?",
+    ["Alvéolaire inférieur"],
+    ["Branche du V3", "Canal mandibulaire"],
+    "Nerf",
+    "Il traverse la mandibule dans un canal osseux.",
+    ("Collège de chirurgie maxillo-faciale et stomatologie · Référentiel", "https://www.sfscmfco.fr"), saisie=unique("+Alvéolaire inférieur", "Infra-orbitaire", "Facial", "Lingual")))

@@ -1642,3 +1642,10 @@ C(Carte("v71-158-50", "158-01", "signes", "Le dernier à tomber", "unique", 2,
     "Signe",
     "L’enfant maintient longtemps ses pressions, puis s’effondre.",
     ("Sepsis-3 (JAMA 2016)", "https://doi.org/10.1001/jama.2016.0287"), saisie=unique("+Hypotension", "Tachycardie", "Polypnée", "Recoloration allongée")))
+C(Carte("v71-158-51", "158-03", "scores", "Trois signes au lit", "unique", 1,
+    "Confusion, polypnée, hypotension réunies : combien de points au qSOFA ?",
+    ["3"],
+    ["Sans prise de sang", "Surmortalité dès deux points"],
+    "Points",
+    "Chaque critère vaut un point.",
+    ("Sepsis-3 (JAMA 2016)", "https://doi.org/10.1001/jama.2016.0287"), saisie=unique("+3", "5", "15", "8")))

@@ -1394,3 +1394,17 @@ C(Carte("v71-195-43", "195-04", "signes", "Un thermomètre pour seul indice", "u
     "Présentation",
     "Le TEP-scanner montre alors une aortite.",
     ("PNDS Artérite à cellules géantes (Horton), 2024", "https://has-sante.fr/upload/docs/application/pdf/2024-03/pnds_acg_vf_1.pdf"), saisie=unique("+Fièvre prolongée", "Hypothermie", "Diarrhée chronique", "Éruption fugace")))
+C(Carte("v71-195-44", "195-02", "sante-publique", "Une association à craindre", "unique", 2,
+    "Douleurs des ceintures du sujet âgé : quelle proportion cache une artérite temporale ?",
+    ["Environ 15 à 20 %"],
+    ["Céphalées à rechercher", "Risque visuel"],
+    "Proportion",
+    "Inversement, près d’une ACG sur deux s’accompagne d’une PPR.",
+    ("PNDS Artérite à cellules géantes (Horton), 2024", "https://has-sante.fr/upload/docs/application/pdf/2024-03/pnds_acg_vf_1.pdf"), saisie=unique("+Environ 15 à 20 %", "Environ 1 à 2 %", "Environ 70 à 80 %", "Environ 90 à 95 %")))
+C(Carte("v71-195-45", "195-02", "sante-publique", "Un critère d’état civil", "unique", 1,
+    "ACG et PPR : quelle tranche d’âge est touchée ?",
+    ["Plus de 50 ans"],
+    ["Pic vers la huitième décennie", "Femmes surtout"],
+    "Âge",
+    "Avant cet âge, il faut chercher un autre diagnostic.",
+    ("PNDS Artérite à cellules géantes (Horton), 2024", "https://has-sante.fr/upload/docs/application/pdf/2024-03/pnds_acg_vf_1.pdf"), saisie=unique("+Plus de 50 ans", "Plus de 30 ans", "Plus de 80 ans", "Moins de 40 ans")))

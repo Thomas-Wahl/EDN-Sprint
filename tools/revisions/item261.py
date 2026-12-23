@@ -814,3 +814,10 @@ C(Carte("v71-261-20", "261-17", "maladies", "Un complément qui reste effondré"
     "Diagnostic",
     "La biopsie montre des doubles contours.",
     ("Collège universitaire des enseignants de néphrologie (CUEN) · Néphrologie, item 261 Néphropathies glomérulaires", "https://cuen.fr"), saisie=unique("+Glomérulonéphrite membranoproliférative", "Néphrose lipoïdique", "Néphropathie diabétique", "Syndrome d’Alport")))
+C(Carte("v71-261-21", "261-04", "biologie", "Un marqueur qui suit la maladie", "unique", 2,
+    "Glomérulonéphrite extramembraneuse : quel anticorps suit-on pour juger la réponse ?",
+    ["Anti-PLA2R"],
+    ["Forme primitive", "Cible podocytaire"],
+    "Anticorps",
+    "Son taux baisse avant la protéinurie.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Néphrologie, item 261 Néphropathies glomérulaires", "https://cuen.fr"), saisie=unique("+Anti-PLA2R", "Anti-MBG", "ANCA anti-MPO", "Anti-C1q")))

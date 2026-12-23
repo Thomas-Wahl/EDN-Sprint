@@ -1075,3 +1075,10 @@ C(Carte("v71-215-40", "215-02", "mecanismes", "Un relief sous le doigt", "unique
     "Mécanisme",
     "Vascularite à IgA, cryoglobulinémie ou infection en sont les causes.",
     ("Collège français des enseignants d’hématologie · Référentiel, item 215", "https://doi.org/10.1016/B978-2-294-77587-5"), saisie=unique("+Vasculaire", "Plaquettaire", "Plasmatique", "Médullaire")))
+C(Carte("v71-215-41", "215-09", "prises-en-charge", "Une aiguille mal placée", "unique", 1,
+    "Thrombopénie profonde : quelle injection risque un hématome étendu ?",
+    ["Intramusculaire"],
+    ["Préférer la voie veineuse", "Compression prolongée"],
+    "Voie",
+    "Aspirine et sports de contact sont aussi écartés.",
+    ("HAS · PNDS Purpura thrombopénique immunologique de l’enfant et de l’adulte", "https://www.has-sante.fr"), saisie=unique("+Intramusculaire", "Intraveineuse", "Sous-cutanée", "Intradermique")))

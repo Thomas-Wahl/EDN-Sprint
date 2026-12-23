@@ -2574,3 +2574,10 @@ C(Carte("v71-334-33", "334-25", "imagerie", "Un voile de sang", "unique", 2,
     "Diagnostic",
     "Allongé, le sang s’étale en arrière au lieu de former un niveau.",
     ("American College of Surgeons · ATLS", "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"), saisie=unique("+Hémothorax", "Pneumothorax", "Atélectasie", "Pneumomédiastin")))
+C(Carte("v71-334-34", "334-48", "prises-en-charge", "Protéger l’axe", "unique", 1,
+    "Accidenté de la route sans connaissance : quelles immobilisations avant le transport ?",
+    ["Collier cervical et matelas à dépression"],
+    ["Axe tête-tronc", "Au moins quatre équipiers"],
+    "Matériel",
+    "Toute perte de connaissance traumatique fait supposer une lésion du rachis.",
+    ("American College of Surgeons · ATLS", "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"), saisie=unique("+Collier cervical et matelas à dépression", "Attelle de Donway et brancard souple", "Minerve en mousse seule", "Plan dur laissé jusqu’au scanner")))

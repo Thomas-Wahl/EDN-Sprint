@@ -978,3 +978,17 @@ C(Carte("v71-349-28", "349-03", "germes", "Une toxine de caserne", "unique", 2,
     "Toxine",
     "Elle détruit les globules blancs et nécrose la peau.",
     ("SPILF, SFD · Prise en charge des infections cutanées bactériennes courantes, HAS 2019", "https://www.has-sante.fr"), saisie=unique("+Leucocidine de Panton-Valentine", "Toxine érythrogène", "Toxine tétanique", "Shigatoxine")))
+C(Carte("v71-349-29", "349-10", "maladies", "Une main en danger", "unique", 2,
+    "Quelle urgence menace la gaine des fléchisseurs d’un doigt après une piqûre ?",
+    ["Ténosynovite septique"],
+    ["Signes de Kanavel", "Lavage au bloc"],
+    "Urgence",
+    "Sans lavage rapide, le tendon peut nécroser.",
+    ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 349", "https://www.sofcot.fr"), saisie=unique("+Ténosynovite septique", "Panaris périunguéal", "Arthrite interphalangienne", "Maladie de Dupuytren")))
+C(Carte("v71-349-30", "349-10", "signes", "Compter les signes", "unique", 2,
+    "Infection de la gaine des fléchisseurs : combien de signes Kanavel a-t-il décrits ?",
+    ["4"],
+    ["Doigt en fuseau", "Extension douloureuse"],
+    "Nombre",
+    "La douleur à l’extension passive est la plus précoce.",
+    ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 349", "https://www.sofcot.fr"), saisie=unique("+4", "2", "7", "10")))

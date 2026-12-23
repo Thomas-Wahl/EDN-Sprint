@@ -2207,3 +2207,10 @@ C(Carte("v71-278-96", "278-10", "seuils", "Un facteur sans vitamine K", "unique"
     "Seuil",
     "Associé à une encéphalopathie, il définit la forme fulminante.",
     ("SNFGE · Référentiel de l’item ictère", "https://www.snfge.org/sites/www.snfge.org/files/SNFGE/Formation/dsn_cdu-hge_2022-decembre.pdf"), saisie=unique("+50 %", "80 %", "90 %", "10 %")))
+C(Carte("v71-278-97", "278-01", "biologie", "Sans piquer le talon", "unique", 1,
+    "Courbes de risque d’ictère : quel appareil évite une prise de sang ?",
+    ["Bilirubinomètre transcutané"],
+    ["Front ou sternum", "Confirmation si valeur haute"],
+    "Appareil",
+    "Au-dessus d’un seuil, un dosage sanguin confirme.",
+    ("HAS · Ictère du nouveau-né, sortie de maternité", "https://www.has-sante.fr"), saisie=unique("+Bilirubinomètre transcutané", "Oxymètre de pouls", "Lecteur de glycémie capillaire", "Lampe de Wood")))

@@ -815,3 +815,17 @@ C(Carte("v71-280-36", "280-03", "complications", "Un liquide devenu rouge", "uni
     "Cause",
     "L’embolisation artérielle peut arrêter le saignement.",
     ("EASL Clinical Practice Guidelines for the management of patients with decompensated cirrhosis. J Hepatol 2018;69:406-60", "https://doi.org/10.1016/j.jhep.2018.03.024"), saisie=unique("+CHC rompu", "Varice œsophagienne rompue", "Ponction traumatique", "Tuberculose")))
+C(Carte("v71-280-37", "280-02", "biologie", "Un obstacle en amont", "unique", 3,
+    "Ascite par obstacle au-dessus du foie : quel profil du liquide ?",
+    ["Gradient élevé, riche en protides"],
+    ["Turgescence jugulaire", "Échographie cardiaque"],
+    "Profil",
+    "La cirrhose donne au contraire un liquide pauvre en protéines.",
+    ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 280, ascite", "https://www.snfge.org"), saisie=unique("+Gradient élevé, riche en protides", "Gradient bas, riche en protides", "Gradient élevé, pauvre en protides", "Gradient bas, pauvre en protides")))
+C(Carte("v71-280-38", "280-02", "sante-publique", "La première cause", "unique", 1,
+    "Ascite de l’adulte : quelle fréquence pour la cause cirrhotique ?",
+    ["Environ 80 %"],
+    ["Alcool, virus, stéatose", "Ponction quand même"],
+    "Fréquence",
+    "La carcinose et l’insuffisance cardiaque viennent ensuite.",
+    ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 280, ascite", "https://www.snfge.org"), saisie=unique("+Environ 80 %", "Environ 20 %", "Environ 5 %", "Environ 50 %")))

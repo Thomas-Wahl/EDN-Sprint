@@ -1492,3 +1492,10 @@ C(Carte("v71-103-50", "103-15", "imagerie", "Empêcher de se fixer", "unique", 3
     "But",
     "La fixation du regard freine le nystagmus d’origine périphérique.",
     ("Collège français d’ORL · Vertiges", "https://www.orlfrance.org"), saisie=unique("+Supprimer la fixation", "Corriger une hypermétropie", "Dilater la pupille", "Occlure un œil")))
+C(Carte("v71-103-51", "103-04", "signes", "Une question qui trie", "unique", 1,
+    "Vrai vertige ou étourdissement : que demander au patient ?",
+    ["« Les objets tournent-ils ? »"],
+    ["Illusion de mouvement", "Avant tout examen"],
+    "Question",
+    "Une illusion de rotation oriente vers le vestibule.",
+    ("Collège français d’ORL · Vertiges", "https://www.orlfrance.org"), saisie=unique("+« Les objets tournent-ils ? »", "« Avez-vous mangé ce matin ? »", "« Dormez-vous bien ? »", "« Avez-vous mal au cou ? »")))

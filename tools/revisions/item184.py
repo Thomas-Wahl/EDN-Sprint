@@ -786,3 +786,38 @@ C(Carte("v71-184-24", "184-06", "sante-publique", "Qui notifie la rente", "uniqu
     "Organisme",
     "Le salarié peut le contester dans les deux mois.",
     ("Code de la sécurité sociale · Livre IV, accidents du travail et maladies professionnelles (articles L.411-1, L.411-2, L.461-1)", "https://www.legifrance.gouv.fr"), saisie=unique("+Caisse d’assurance maladie", "Pôle emploi", "Conseil de prud’hommes", "Inspection du travail")))
+C(Carte("v71-184-25", "184-02", "methodologie", "Un choc ou une usure", "unique", 1,
+    "Lumbago en soulevant une charge ou usure lente : quel critère définit l’accident du travail ?",
+    ["Caractère soudain"],
+    ["Date certaine", "Lésion constatée"],
+    "Critère",
+    "La maladie professionnelle résulte d’une exposition prolongée.",
+    ("Code de la sécurité sociale · Livre IV, accidents du travail et maladies professionnelles (articles L.411-1, L.411-2, L.461-1)", "https://www.legifrance.gouv.fr"), saisie=unique("+Caractère soudain", "Gravité des lésions", "Ancienneté dans l’entreprise", "Présence d’un témoin")))
+C(Carte("v71-184-26", "184-02", "sante-publique", "Une chute à la maison", "unique", 1,
+    "Salarié en télétravail, blessé chez lui à 11 h : accident du travail ?",
+    ["Oui, présumée"],
+    ["Même droit qu’au bureau", "Employeur à prévenir sous 24 heures"],
+    "Réponse",
+    "C’est à l’employeur ou à la caisse de prouver le contraire.",
+    ("Code de la sécurité sociale · Livre IV, accidents du travail et maladies professionnelles (articles L.411-1, L.411-2, L.461-1)", "https://www.legifrance.gouv.fr"), saisie=unique("+Oui, présumée", "Non, faute de témoin", "Non, lieu privé", "Non, sauf accord de l’assureur")))
+C(Carte("v71-184-27", "184-02", "sante-publique", "Un malaise à l’atelier", "unique", 2,
+    "Mort subite d’un salarié à son poste : la famille peut-elle parler d’accident du travail ?",
+    ["Oui, par présomption"],
+    ["Temps et lieu du travail", "Preuve contraire possible"],
+    "Réponse",
+    "La caisse peut écarter ce lien si elle prouve une cause étrangère.",
+    ("Code de la sécurité sociale · Livre IV, accidents du travail et maladies professionnelles (articles L.411-1, L.411-2, L.461-1)", "https://www.legifrance.gouv.fr"), saisie=unique("+Oui, par présomption", "Non, cause naturelle", "Non, sauf effort violent", "Non, sauf surmenage prouvé")))
+C(Carte("v71-184-28", "184-02", "sante-publique", "Qui signe le premier papier ?", "unique", 1,
+    "Constater les lésions après un accident du travail : qui est habilité ?",
+    ["Tout médecin"],
+    ["Lésions décrites avec précision", "Libre choix du patient"],
+    "Rédacteur",
+    "Le patient choisit librement son praticien.",
+    ("Code de la sécurité sociale · Livre IV, accidents du travail et maladies professionnelles (articles L.411-1, L.411-2, L.461-1)", "https://www.legifrance.gouv.fr"), saisie=unique("+Tout médecin", "Médecin conseil", "Médecin du travail", "Employeur")))
+C(Carte("v71-184-29", "184-02", "seuils", "Il est encore temps", "unique", 2,
+    "Prescription d’un accident du travail non signalé par le patron : combien de temps ?",
+    ["2 ans"],
+    ["Déclaration directe à la caisse", "Certificat médical joint"],
+    "Délai",
+    "Passé ce délai, les droits sont prescrits.",
+    ("Code de la sécurité sociale · Livre IV, accidents du travail et maladies professionnelles (articles L.411-1, L.411-2, L.461-1)", "https://www.legifrance.gouv.fr"), saisie=unique("+2 ans", "24 heures", "10 ans", "3 mois")))

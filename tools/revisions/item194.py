@@ -1528,3 +1528,38 @@ C(Carte("v71-194-44", "194-01", "biologie", "Des anticorps contre ses hématies"
     "Type",
     "Elle fait partie des critères de classification.",
     ("HAS · PNDS lupus systémique", "https://www.has-sante.fr/jcms/c_2751893/fr/pnds-lupus-systemique"), saisie=unique("+Hémolytique à Coombs positif", "Microcytaire par carence en fer", "Macrocytaire par carence en B12", "Inflammatoire à ferritine haute")))
+C(Carte("v71-194-45", "194-02", "etiologies", "Un duo auto-immun", "unique", 1,
+    "Anticoagulant lupique et thromboses à 28 ans : quelle maladie associée rechercher ?",
+    ["Lupus systémique"],
+    ["Anticorps anti-ADN natif", "Un tiers des SAPL environ"],
+    "Maladie",
+    "Le bilan comporte anticorps antinucléaires et complément.",
+    ("Critères de Sydney 2006 · SAPL", "https://doi.org/10.1111/j.1538-7836.2006.01753.x"), saisie=unique("+Lupus systémique", "Sclérodermie", "Maladie de Basedow", "Polyarthrite rhumatoïde")))
+C(Carte("v71-194-46", "194-02", "complications", "Des grossesses qui s’arrêtent", "unique", 1,
+    "Trois pertes embryonnaires avant 10 SA : à quel critère du SAPL correspondent-elles ?",
+    ["Fausses couches précoces répétées"],
+    ["Anticardiolipines à doser", "Caryotypes normaux"],
+    "Critère",
+    "Il en faut au moins trois consécutives sans autre cause.",
+    ("Critères de Sydney 2006 · SAPL", "https://doi.org/10.1111/j.1538-7836.2006.01753.x"), saisie=unique("+Fausses couches précoces répétées", "Accouchements prématurés tardifs", "Grossesses extra-utérines multiples", "Infertilité primaire")))
+C(Carte("v71-194-47", "194-02", "complications", "Le danger d’un anticorps", "unique", 1,
+    "Triple positivité des antiphospholipides : quel danger pour la patiente ?",
+    ["Risque thrombotique accru"],
+    ["Veines et artères", "Œstrogènes déconseillés"],
+    "Danger",
+    "Malgré un TCA allongé, le sang coagule trop.",
+    ("Critères de Sydney 2006 · SAPL", "https://doi.org/10.1111/j.1538-7836.2006.01753.x"), saisie=unique("+Risque thrombotique accru", "Tendance hémorragique", "Sensibilité aux infections", "Allergie aux héparines")))
+C(Carte("v71-194-48", "194-02", "medicaments", "Deux piqûres pour deux", "unique", 1,
+    "Trois pertes de grossesse par SAPL : quelle association protège la suivante ?",
+    ["Aspirine et héparine"],
+    ["Dès le test positif", "Faibles doses"],
+    "Association",
+    "Les AVK sont tératogènes et donc écartés.",
+    ("Critères de Sydney 2006 · SAPL", "https://doi.org/10.1111/j.1538-7836.2006.01753.x"), saisie=unique("+Aspirine et héparine", "Warfarine et fer", "Corticoïdes et tocolytique", "Progestérone et repos strict")))
+C(Carte("v71-194-49", "194-02", "maladies", "Tout se bouche à la fois", "unique", 2,
+    "SAPL avec défaillance de plusieurs organes en quelques jours : quel qualificatif ?",
+    ["Catastrophique"],
+    ["Microthromboses", "Près d’un tiers de décès"],
+    "Forme",
+    "Le traitement associe héparine, corticoïdes et échanges plasmatiques.",
+    ("Critères de Sydney 2006 · SAPL", "https://doi.org/10.1111/j.1538-7836.2006.01753.x"), saisie=unique("+Catastrophique", "Séronégatif", "Obstétrical", "Néonatal")))

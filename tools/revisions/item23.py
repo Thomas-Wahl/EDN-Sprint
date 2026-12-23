@@ -1253,3 +1253,31 @@ C(Carte("v71-023-29", "023-06", "prises-en-charge", "La première visite", "uniq
     "Consultation",
     "Il comporte l’examen clinique et les sérologies obligatoires.",
     ("Assurance maladie · Grossesse et maternité", "https://www.ameli.fr"), saisie=unique("+Premier examen prénatal", "Entretien prénatal précoce", "Consultation d’anesthésie", "Échographie morphologique")))
+C(Carte("v71-023-30", "023-13", "prises-en-charge", "Un feu derrière le sternum", "unique", 1,
+    "Reflux de la femme enceinte : quelles premières mesures ?",
+    ["Antiacides et fractionnement"],
+    ["Petits repas répétés", "Dormir le buste surélevé"],
+    "Mesures",
+    "Un IPP est possible si ces mesures échouent.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique", "https://www.cngof.fr"), saisie=unique("+Antiacides et fractionnement", "Misoprostol et jeûne", "Ibuprofène et repos au lit", "Régime sans sel et diurétique")))
+C(Carte("v71-023-31", "023-13", "signes", "Le temps des haut-le-cœur", "unique", 1,
+    "Vomissements gravidiques banals : à quelle période culminent-ils ?",
+    ["Premier trimestre"],
+    ["Parallèles à l’hCG", "Cèdent vers 14 SA"],
+    "Période",
+    "Après 16 SA, des vomissements doivent faire chercher une autre cause.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique", "https://www.cngof.fr"), saisie=unique("+Premier trimestre", "Deuxième trimestre", "Troisième trimestre", "Suites de couches")))
+C(Carte("v71-023-32", "023-13", "signes", "Des varices sous pression", "unique", 1,
+    "Femme enceinte : à quelle période l’insuffisance veineuse gêne-t-elle le plus ?",
+    ["Fin de grossesse"],
+    ["Utérus qui comprime la veine cave", "Contention utile"],
+    "Période",
+    "L’utérus comprime les veines et la progestérone les relâche.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique", "https://www.cngof.fr"), saisie=unique("+Fin de grossesse", "Semaine de l’implantation", "Deuxième mois", "Un an après l’accouchement")))
+C(Carte("v71-023-33", "023-13", "complications", "Un seul mollet gonfle", "unique", 1,
+    "Œdème d’une seule jambe chez une femme enceinte : quelle urgence écarter ?",
+    ["Thrombose veineuse profonde"],
+    ["Écho-Doppler", "Héparine si confirmée"],
+    "Urgence",
+    "La jambe gauche est la plus souvent atteinte.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique", "https://www.cngof.fr"), saisie=unique("+Thrombose veineuse profonde", "Insuffisance veineuse banale", "Rupture de kyste poplité", "Crampe nocturne")))

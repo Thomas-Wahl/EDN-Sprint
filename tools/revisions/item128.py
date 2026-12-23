@@ -987,3 +987,10 @@ C(Carte("v71-128-28", "128-12", "biologie", "De larges bordures", "unique", 3,
     "Tissu",
     "La matrice est produite mais ne se minéralise pas.",
     ("COFER · Collège français des enseignants en rhumatologie, item 128", "https://www.rhumatologie.asso.fr"), saisie=unique("+Ostéoïde", "Cartilage", "Graisse médullaire", "Fibrose collagène")))
+C(Carte("v71-128-29", "128-10", "imagerie", "Un os trop transparent", "unique", 2,
+    "Déminéralisation diffuse du rachis : quel aspect de la trame osseuse ?",
+    ["Raréfiée, travées verticales accentuées"],
+    ["Transparence augmentée", "Plateaux bien visibles"],
+    "Aspect",
+    "Les lignes horizontales disparaissent les premières.",
+    ("COFER · Collège français des enseignants en rhumatologie, item 128", "https://www.rhumatologie.asso.fr"), saisie=unique("+Raréfiée, travées verticales accentuées", "Condensée, corticale épaissie", "Lysée, mur postérieur effacé", "Normale, liseré cortical rompu")))

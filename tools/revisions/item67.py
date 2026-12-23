@@ -1203,3 +1203,10 @@ C(Carte("v71-067-54", "067-01", "sante-publique", "Sans langage fonctionnel", "u
     "Proportion",
     "Pictogrammes et signes soutiennent alors la communication.",
     ("HAS 2018 · Trouble du spectre de l’autisme : signes d’alerte, repérage, diagnostic et évaluation chez l’enfant", "https://www.has-sante.fr"), saisie=unique("+Environ 30 %", "Environ 3 %", "Environ 70 %", "Environ 95 %")))
+C(Carte("v71-067-55", "067-03", "prises-en-charge", "Une initiation réservée", "unique", 2,
+    "TDAH : quels spécialistes peuvent initier un psychostimulant ?",
+    ["Neurologue, psychiatre ou pédiatre"],
+    ["Hôpital ou ville depuis 2021", "Ordonnance sécurisée"],
+    "Prescripteurs",
+    "Tout médecin peut ensuite renouveler l’ordonnance.",
+    ("HAS-ANESM 2012 · Autisme : interventions éducatives et thérapeutiques coordonnées chez l’enfant", "https://www.has-sante.fr"), saisie=unique("+Neurologue, psychiatre ou pédiatre", "Généraliste, après formation en ligne", "Psychologue ou neuropsychologue", "Médecin scolaire ou de PMI")))

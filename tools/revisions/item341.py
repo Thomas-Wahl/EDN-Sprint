@@ -910,3 +910,17 @@ C(Carte("v71-341-23", "341-09", "seuils", "Avant que ça ressaigne", "unique", 2
     "Fenêtre",
     "Le risque de resaignement est maximal le premier jour.",
     ("SFAR, SFNR, ANARLF · Prise en charge de l’hémorragie sous-arachnoïdienne anévrysmale grave, Anaesth Crit Care Pain Med 2023", "https://sfar.org"), saisie=unique("+Dans les 24 à 72 heures", "Après 7 à 10 jours", "Après 3 à 4 semaines", "Dans les 6 mois")))
+C(Carte("v71-341-24", "341-05", "imagerie", "Le premier signe d’un blocage", "unique", 2,
+    "Hydrocéphalie débutante : quelles cornes regarder d’abord au scanner ?",
+    ["Temporales"],
+    ["Presque virtuelles à l’état normal", "Somnolence"],
+    "Cornes",
+    "Leur élargissement précède celui du reste des ventricules.",
+    ("Collège des enseignants de neurologie · Référentiel, item 341", "https://www.cen-neurologie.fr"), saisie=unique("+Temporales", "Frontales", "Occipitales", "Postérieures de la moelle")))
+C(Carte("v71-341-25", "341-05", "etiologies", "Avant l’anévrisme", "unique", 1,
+    "Sang sous-arachnoïdien, toutes circonstances confondues : quelle cause est la plus fréquente ?",
+    ["Traumatisme"],
+    ["Sillons de la convexité", "Citernes libres"],
+    "Cause",
+    "L’anévrisme est la première cause des formes spontanées.",
+    ("Collège des enseignants de neurologie · Référentiel, item 341", "https://www.cen-neurologie.fr"), saisie=unique("+Traumatisme", "Anévrisme rompu", "Angiopathie amyloïde", "Malformation artérioveineuse")))
