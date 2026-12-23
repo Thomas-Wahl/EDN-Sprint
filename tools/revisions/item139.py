@@ -577,3 +577,38 @@ C(Carte("v71-139-05", "139-05", "sante-publique", "Soins lourds chez soi", "uniq
     "Service",
     "Elle intervient aussi en EHPAD.",
     ("SFAP · Outil PALLIA 10 et recommandations de la Société française d’accompagnement et de soins palliatifs", "https://www.sfap.org"), saisie=unique("+Hospitalisation à domicile", "Portage de repas", "Aide ménagère", "Accueil de jour")))
+C(Carte("v71-139-06", "139-03", "sante-publique", "Pas seulement à la fin", "unique", 1,
+    "À partir de quand peut-on proposer des soins palliatifs ?",
+    ["Dès l’annonce du diagnostic"],
+    ["Avec les traitements actifs", "Qualité de vie améliorée"],
+    "Moment",
+    "Ils améliorent la qualité de vie en parallèle des traitements.",
+    ("SFAP · Outil PALLIA 10 et recommandations de la Société française d’accompagnement et de soins palliatifs", "https://www.sfap.org"), saisie=unique("+Dès l’annonce du diagnostic", "Dans les dernières 48 heures", "Après l’arrêt de la nutrition", "Au premier comas")))
+C(Carte("v71-139-07", "139-03", "signes", "Une question pour soi-même", "unique", 2,
+    "Quel outil le médecin s’applique-t-il à lui-même pour repérer une fin de vie ?",
+    ["Question surprise"],
+    ["« Serais-je étonné… »", "Horizon d’un an"],
+    "Outil",
+    "Une réponse « non » invite à anticiper.",
+    ("SFAP · Outil PALLIA 10 et recommandations de la Société française d’accompagnement et de soins palliatifs", "https://www.sfap.org"), saisie=unique("+Question surprise", "Question à choix multiple", "Test de l’horloge", "Échelle de Glasgow")))
+C(Carte("v71-139-08", "139-03", "signes", "Au lit toute la journée", "unique", 1,
+    "Score de performance OMS le plus altéré avant le décès : quel état ?",
+    ["Alité en permanence"],
+    ["Stade 4", "Dépendance totale"],
+    "État",
+    "Une chimiothérapie est rarement utile à ce stade.",
+    ("SFAP · Outil PALLIA 10 et recommandations de la Société française d’accompagnement et de soins palliatifs", "https://www.sfap.org"), saisie=unique("+Alité en permanence", "Actif sans restriction", "Autonome mais fatigable", "Au fauteuil la moitié du jour")))
+C(Carte("v71-139-09", "139-03", "mecanismes", "En dents de scie", "unique", 2,
+    "Insuffisance cardiaque ou BPCO terminale : quelle trajectoire ?",
+    ["Déclin avec exacerbations"],
+    ["Récupération partielle", "Mort peu prévisible"],
+    "Trajectoire",
+    "Chaque épisode laisse un niveau plus bas.",
+    ("SFAP · Outil PALLIA 10 et recommandations de la Société française d’accompagnement et de soins palliatifs", "https://www.sfap.org"), saisie=unique("+Déclin avec exacerbations", "Déclin bref après stabilité", "Déclin lent en pente douce", "Plateau sans rechute")))
+C(Carte("v71-139-10", "139-03", "signes", "Dix items", "unique", 2,
+    "Quel outil de dix items aide à demander un avis en fin de vie ?",
+    ["PALLIA 10"],
+    ["Seuil à trois réponses positives", "Rempli en équipe"],
+    "Outil",
+    "Au-delà de trois oui, on demande un avis.",
+    ("SFAP · Outil PALLIA 10 et recommandations de la Société française d’accompagnement et de soins palliatifs", "https://www.sfap.org"), saisie=unique("+PALLIA 10", "ALGOPLUS 5", "DOLOPLUS 2", "EPICES 11")))

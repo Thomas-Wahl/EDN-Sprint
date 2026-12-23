@@ -616,3 +616,31 @@ C(Carte("v70-043-16", "043-09", "medicaments", "Hémorragie génitale", "unique"
     "Traitement",
     "Alternative à l’endométrectomie.",
     ("CNGOF · Ménométrorragies, recommandations 2008 ; prise en charge des myomes 2011, actualisation 2022", "https://www.cngof.fr"), saisie=unique("+DIU au lévonorgestrel", "DIU au cuivre", "Anneau de silicone vide", "Diaphragme")))
+C(Carte("v71-043-01", "043-03", "maladies", "L’endomètre dans le muscle", "unique", 1,
+    "Endomètre dans le myomètre après 40 ans : quelle maladie ?",
+    ["Adénomyose"],
+    ["Utérus globuleux", "Dysménorrhée secondaire"],
+    "Maladie",
+    "L’IRM montre une zone jonctionnelle épaissie.",
+    ("Munro MG et al. The two FIGO systems for normal and abnormal uterine bleeding symptoms and classification of causes. Int J Gynaecol Obstet 2018;143:393-408", "https://doi.org/10.1002/ijgo.12666"), saisie=unique("+Adénomyose", "Endométrite", "Léiomyome", "Hyperplasie simple")))
+C(Carte("v71-043-02", "043-03", "maladies", "Une masse sur un pied", "unique", 1,
+    "Lésion molle et pédiculée de la cavité utérine qui saigne : laquelle ?",
+    ["Polype"],
+    ["Hystéroscopie", "Centré par un vaisseau"],
+    "Lésion",
+    "On le retire sous hystéroscopie.",
+    ("Munro MG et al. The two FIGO systems for normal and abnormal uterine bleeding symptoms and classification of causes. Int J Gynaecol Obstet 2018;143:393-408", "https://doi.org/10.1002/ijgo.12666"), saisie=unique("+Polype", "Kyste", "Fibrome sous-séreux", "Synéchie")))
+C(Carte("v71-043-03", "043-03", "seuils", "Compter les tampons", "unique", 1,
+    "Tampons et serviettes comptés : quel score marque des règles hémorragiques ?",
+    ["100"],
+    ["Score de Higham", "Environ 80 mL de sang"],
+    "Score",
+    "Il correspond à plus de 80 mL perdus.",
+    ("Munro MG et al. The two FIGO systems for normal and abnormal uterine bleeding symptoms and classification of causes. Int J Gynaecol Obstet 2018;143:393-408", "https://doi.org/10.1002/ijgo.12666"), saisie=unique("+100", "10", "30", "500")))
+C(Carte("v71-043-04", "043-03", "mecanismes", "Hémostase locale défaillante", "unique", 3,
+    "Ménorragies, bilan normal, cycles réguliers : quelle cause du COEIN ?",
+    ["Endométriale"],
+    ["Acide tranexamique", "Diagnostic d’élimination"],
+    "Cause",
+    "C’est un défaut local d’hémostase.",
+    ("Munro MG et al. The two FIGO systems for normal and abnormal uterine bleeding symptoms and classification of causes. Int J Gynaecol Obstet 2018;143:393-408", "https://doi.org/10.1002/ijgo.12666"), saisie=unique("+Endométriale", "Coagulopathique", "Ovulatoire", "Iatrogène")))

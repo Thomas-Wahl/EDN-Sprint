@@ -426,3 +426,10 @@ C(Carte("v71-077-04", "077-03", "sante-publique", "Plusieurs prescripteurs", "un
     "Nom",
     "Il fait évoquer une dépendance ou un trafic.",
     ("CUNEA · Référentiel d’addictologie, item 77 Addiction aux benzodiazépines et apparentés", "https://www.cunea.fr"), saisie=unique("+Nomadisme médical", "Automédication", "Mauvaise observance", "Refus de soins")))
+C(Carte("v71-077-05", "077-01", "prises-en-charge", "Éviter les convulsions", "unique", 1,
+    "Bromazépam pris depuis des années : comment éviter les convulsions d’arrêt ?",
+    ["Par paliers progressifs"],
+    ["Sur plusieurs semaines à mois", "Rythme selon la tolérance"],
+    "Méthode",
+    "On réduit d’environ un quart à la fois, ou moins.",
+    ("CUNEA · Référentiel d’addictologie, item 77 Addiction aux benzodiazépines et apparentés", "https://www.cunea.fr"), saisie=unique("+Par paliers progressifs", "Par arrêt brutal hospitalier", "Par relais aux neuroleptiques", "Par une cure de sommeil")))

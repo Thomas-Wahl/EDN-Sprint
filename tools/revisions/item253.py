@@ -978,3 +978,17 @@ C(Carte("v71-253-09", "253-12", "complications", "Le dessert qui fait transpirer
     "Syndrome",
     "On fractionne les repas et on évite les sucres rapides.",
     ("HAS · Obésité : prise en charge chirurgicale chez l’adulte, 2009 (actualisée 2024)", "https://www.has-sante.fr"), saisie=unique("+Dumping syndrome", "Syndrome du côlon irritable", "Syndrome de l’anse borgne", "Syndrome carcinoïde")))
+C(Carte("v71-253-10", "253-06", "mecanismes", "Récepteur de la satiété", "unique", 3,
+    "Setmélanotide : quel récepteur de la satiété stimule-t-il ?",
+    ["MC4R"],
+    ["Voie leptine-mélanocortine", "Hypothalamus"],
+    "Récepteur",
+    "Il freine l’appétit dans l’hypothalamus.",
+    ("HAS · Surpoids et obésité de l’enfant et de l’adolescent, 2022", "https://www.has-sante.fr"), saisie=unique("+MC4R", "GLP-1R", "TRH-R", "D2R")))
+C(Carte("v71-253-11", "253-06", "complications", "Après un craniopharyngiome", "unique", 2,
+    "Craniopharyngiome opéré, faim constante : quel mécanisme ?",
+    ["Lésion hypothalamique"],
+    ["Centre de la satiété", "Diabète insipide possible"],
+    "Mécanisme",
+    "Le centre de la satiété est touché.",
+    ("HAS · Surpoids et obésité de l’enfant et de l’adolescent, 2022", "https://www.has-sante.fr"), saisie=unique("+Lésion hypothalamique", "Atteinte de la thyroïde", "Tumeur du pancréas", "Trouble du goût")))

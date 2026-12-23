@@ -1897,3 +1897,17 @@ C(Carte("v71-093-31", "093-18", "prises-en-charge", "Vessie à vider", "unique",
     "Geste",
     "On évite ainsi la distension irréversible du détrusor.",
     ("WFNS · Queue de cheval et cône médullaire (2024)", "https://doi.org/10.1016/j.wnsx.2024.100274"), saisie=unique("+Sondage vésical", "Manœuvre de Credé répétée", "Lithotritie", "Cystoscopie")))
+C(Carte("v71-093-32", "093-07", "complications", "Vitamine B12 effondrée", "unique", 2,
+    "Carence en vitamine B12 : quelle atteinte médullaire ?",
+    ["Sclérose combinée de la moelle"],
+    ["Cordons postérieurs et pyramidaux", "Romberg positif"],
+    "Atteinte",
+    "Le traitement précoce évite les séquelles.",
+    ("Collège d’orthopédie-traumatologie (SOFCOT)", "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/CollegeOrthope%CC%81dieTraumatologieELLIPSES%203e%CC%80me%20e%CC%81dition.pdf"), saisie=unique("+Sclérose combinée de la moelle", "Syringomyélie cervicale", "Myélite transverse", "Compression épidurale")))
+C(Carte("v71-093-33", "093-07", "complications", "Artère spinale antérieure", "unique", 2,
+    "Occlusion de l’artère spinale antérieure : quelle conséquence ?",
+    ["Ischémie médullaire"],
+    ["Proprioception préservée", "Début brutal"],
+    "Conséquence",
+    "Motricité et thermoalgésie sont perdues, le tact profond reste.",
+    ("Collège d’orthopédie-traumatologie (SOFCOT)", "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/CollegeOrthope%CC%81dieTraumatologieELLIPSES%203e%CC%80me%20e%CC%81dition.pdf"), saisie=unique("+Ischémie médullaire", "Hémorragie méningée", "Thrombophlébite cérébrale", "Syndrome de la queue de cheval")))

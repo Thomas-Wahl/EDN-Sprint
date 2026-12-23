@@ -1102,3 +1102,38 @@ C(Carte("v71-135-12", "135-05", "medicaments", "Un comprimé, puis on attend", "
     "Posologie",
     "Un intervalle de quatre heures reste le minimum.",
     ("ANSM · Médicaments antalgiques et sécurité", "https://ansm.sante.fr"), saisie=unique("+1 g toutes les 6 heures", "1 g toutes les 2 heures", "3 g en une prise", "100 mg toutes les 12 heures")))
+C(Carte("v71-135-13", "135-03", "medicaments", "Titrer jusqu’au soulagement", "unique", 1,
+    "Fracture ouverte, EN à 9 : quelle stratégie antalgique ?",
+    ["Opioïde fort en titration"],
+    ["Bolus répétés", "Sédation et respiration surveillées"],
+    "Stratégie",
+    "On surveille sédation et fréquence respiratoire.",
+    ("Collège des enseignants de la douleur (CNEUD) · Référentiel", "https://www.sfetd-douleur.org"), saisie=unique("+Opioïde fort en titration", "Paracétamol seul", "Antidépresseur à faible dose", "Anti-inflammatoire en gel")))
+C(Carte("v71-135-14", "135-03", "complications", "Pas d’accoutumance ici", "unique", 1,
+    "Opioïde au long cours : quel effet impose un laxatif d’emblée ?",
+    ["Constipation"],
+    ["Pas de tolérance", "Récepteurs intestinaux"],
+    "Effet",
+    "Nausées et somnolence s’estompent, pas elle.",
+    ("Collège des enseignants de la douleur (CNEUD) · Référentiel", "https://www.sfetd-douleur.org"), saisie=unique("+Constipation", "Prurit", "Somnolence", "Nausées")))
+C(Carte("v71-135-15", "135-03", "medicaments", "Coup de pouce contre l’inflammation", "unique", 1,
+    "Douleur osseuse ou articulaire : quelle classe ajouter aux antalgiques ?",
+    ["AINS"],
+    ["Rein, estomac, cœur", "Durée courte"],
+    "Classe",
+    "Rein, estomac et cœur limitent son usage.",
+    ("Collège des enseignants de la douleur (CNEUD) · Référentiel", "https://www.sfetd-douleur.org"), saisie=unique("+AINS", "Triptan", "Gabapentinoïde", "Benzodiazépine")))
+C(Carte("v71-135-16", "135-03", "medicaments", "Bouche impossible", "unique", 2,
+    "Quel rapport applique-t-on quand un malade ne peut plus avaler sa morphine ?",
+    ["Diviser par 2"],
+    ["Biodisponibilité orale faible", "Voie IV : par 3"],
+    "Calcul",
+    "La voie intraveineuse demande de diviser par trois.",
+    ("Collège des enseignants de la douleur (CNEUD) · Référentiel", "https://www.sfetd-douleur.org"), saisie=unique("+Diviser par 2", "Multiplier par 3", "Garder la même dose", "Diviser par 10")))
+C(Carte("v71-135-17", "135-03", "mecanismes", "Métaboliseur lent", "unique", 2,
+    "Métaboliseur lent : quelle enzyme n’active pas la codéine ?",
+    ["CYP2D6"],
+    ["Pas de morphine formée", "Ultrarapide : surdosage"],
+    "Enzyme",
+    "Chez les ultrarapides, le risque est le surdosage.",
+    ("Collège des enseignants de la douleur (CNEUD) · Référentiel", "https://www.sfetd-douleur.org"), saisie=unique("+CYP2D6", "CYP3A5", "UGT1A1", "TPMT")))

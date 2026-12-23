@@ -1406,3 +1406,17 @@ C(Carte("v71-104-17", "104-08", "maladies", "Poussées et guérisons", "unique",
     "Forme",
     "C’est celle que les traitements de fond freinent le mieux.",
     ("Collège des enseignants de neurologie · Sclérose en plaques", "https://www.cen-neurologie.fr"), saisie=unique("+Rémittente", "Primaire progressive", "Tumorale", "Secondairement progressive")))
+C(Carte("v71-104-18", "104-14", "imagerie", "Plaques d’âges différents", "unique", 2,
+    "SEP : quel aspect après gadolinium montre des plaques d’âges différents ?",
+    ["Lésions rehaussées et non rehaussées"],
+    ["Une seule séance suffit", "Récentes et anciennes"],
+    "Aspect",
+    "Les plaques récentes prennent le contraste.",
+    ("Critères de McDonald 2017", "https://doi.org/10.1016/S1474-4422(17)30470-2"), saisie=unique("+Lésions rehaussées et non rehaussées", "Lésions calcifiées en anneau", "Lésions hémorragiques en flamme", "Lésions kystiques du vermis")))
+C(Carte("v71-104-19", "104-14", "signes", "Décharge en baissant la tête", "unique", 1,
+    "Signe de Lhermitte : quelle zone est atteinte ?",
+    ["Moelle épinière"],
+    ["Décharge à la flexion du cou", "Cordons postérieurs"],
+    "Zone",
+    "Les cordons postérieurs cervicaux sont en cause.",
+    ("Critères de McDonald 2017", "https://doi.org/10.1016/S1474-4422(17)30470-2"), saisie=unique("+Moelle épinière", "Nerf optique", "Corps calleux", "Cortex moteur")))

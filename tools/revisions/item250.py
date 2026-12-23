@@ -649,3 +649,24 @@ C(Carte("v71-250-10", "250-05", "prises-en-charge", "Avant les compléments", "u
     "Mesure",
     "On augmente les calories sans augmenter le volume.",
     ("HAS-FFN 2019 · Diagnostic de la dénutrition de l’enfant et de l’adulte", "https://www.has-sante.fr"), saisie=unique("+Repas enrichis", "Sonde gastrique", "Nutrition parentérale", "Régime sans sel")))
+C(Carte("v71-250-11", "250-06", "signes", "Impédance et DEXA", "unique", 3,
+    "Impédancemétrie et DEXA : quel compartiment mesurent-elles dans la dénutrition ?",
+    ["Masse musculaire"],
+    ["Critère phénotypique", "Sarcopénie"],
+    "Compartiment",
+    "Sa réduction est un critère phénotypique de dénutrition.",
+    ("HAS-FFN 2019 · Diagnostic de la dénutrition de l’enfant et de l’adulte", "https://www.has-sante.fr"), saisie=unique("+Masse musculaire", "Volume plasmatique", "Masse minérale osseuse", "Volume pulmonaire")))
+C(Carte("v71-250-12", "250-06", "seuils", "Maigreur selon l’OMS", "unique", 1,
+    "Maigreur de l’adulte selon l’OMS : quel seuil d’IMC ?",
+    ["< 18,5 kg/m²"],
+    ["Poids sur taille au carré", "Seuil relevé après 70 ans"],
+    "Seuil",
+    "Après 70 ans, le seuil de dénutrition passe à 22.",
+    ("HAS-FFN 2019 · Diagnostic de la dénutrition de l’enfant et de l’adulte", "https://www.has-sante.fr"), saisie=unique("+< 18,5 kg/m²", "< 25 kg/m²", "< 30 kg/m²", "< 12 kg/m²")))
+C(Carte("v71-250-13", "250-06", "signes", "Serrer la poignée", "unique", 2,
+    "Sarcopénie : que mesure le dynamomètre à main ?",
+    ["Force de préhension"],
+    ["Facile au lit", "Seuil différent selon le sexe"],
+    "Mesure",
+    "Elle est abaissée dès le début de la dénutrition.",
+    ("HAS-FFN 2019 · Diagnostic de la dénutrition de l’enfant et de l’adulte", "https://www.has-sante.fr"), saisie=unique("+Force de préhension", "Vitesse de conduction", "Densité osseuse", "Amplitude du poignet")))

@@ -1016,3 +1016,31 @@ C(Carte("v71-225-12", "225-12", "complications", "Le bout du pied vire", "unique
     "Tableau",
     "Un écho-Doppler de l’aorte est indiqué.",
     ("Collège des enseignants de médecine vasculaire et de chirurgie vasculaire · Référentiel, item 225", "https://www.vasculaire.com"), saisie=unique("+Orteils bleus", "Ongles incarnés", "Pied creux", "Maladie de Raynaud")))
+C(Carte("v71-225-13", "225-13", "signes", "Entre les deux mains", "unique", 3,
+    "Palper un AAA à deux mains : quel mouvement écarte les doigts ?",
+    ["Expansion latérale"],
+    ["Masse battante", "Signe de De Bakey"],
+    "Mouvement",
+    "Une masse posée sur l’aorte bat sans s’élargir.",
+    ("ESVS · Clinical practice guidelines on the management of abdominal aorto-iliac artery aneurysms, Eur J Vasc Endovasc Surg 2024", "https://doi.org/10.1016/j.ejvs.2023.11.002"), saisie=unique("+Expansion latérale", "Frémissement diastolique", "Ondulation péristaltique", "Bascule respiratoire")))
+C(Carte("v71-225-14", "225-13", "imagerie", "Sang dans le thrombus", "unique", 3,
+    "Scanner sans injection d’un AAA : quel signe de rupture imminente ?",
+    ["Croissant hyperdense"],
+    ["Dans le thrombus mural", "Au temps sans contraste"],
+    "Signe",
+    "Du sang frais pénètre le thrombus.",
+    ("ESVS · Clinical practice guidelines on the management of abdominal aorto-iliac artery aneurysms, Eur J Vasc Endovasc Surg 2024", "https://doi.org/10.1016/j.ejvs.2023.11.002"), saisie=unique("+Croissant hyperdense", "Halo graisseux clair", "Bulle d’air pariétale", "Liseré calcique interne")))
+C(Carte("v71-225-15", "225-13", "imagerie", "Pourquoi venir à jeun", "unique", 2,
+    "Pourquoi demander le jeûne avant une échographie de l’aorte ?",
+    ["Gaz digestifs"],
+    ["Fenêtre acoustique", "Obésité, autre limite"],
+    "Raison",
+    "L’air arrête les ultrasons.",
+    ("ESVS · Clinical practice guidelines on the management of abdominal aorto-iliac artery aneurysms, Eur J Vasc Endovasc Surg 2024", "https://doi.org/10.1016/j.ejvs.2023.11.002"), saisie=unique("+Gaz digestifs", "Risque d’inhalation", "Allergie au gel", "Vessie pleine à éviter")))
+C(Carte("v71-225-16", "225-13", "imagerie", "Mesurer le collet", "unique", 2,
+    "Collet et diamètres avant la pose d’une endoprothèse : quel examen ?",
+    ["Angioscanner aortique"],
+    ["Trois dimensions", "Fonction rénale vérifiée"],
+    "Examen",
+    "Il donne le collet, les iliaques et les artères rénales.",
+    ("ESVS · Clinical practice guidelines on the management of abdominal aorto-iliac artery aneurysms, Eur J Vasc Endovasc Surg 2024", "https://doi.org/10.1016/j.ejvs.2023.11.002"), saisie=unique("+Angioscanner aortique", "Radiographie de l’abdomen", "Scintigraphie cardiaque", "Pléthysmographie")))

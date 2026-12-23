@@ -259,3 +259,10 @@ C(Carte("v71-251-03", "251-05", "maladies", "Maladie de Whipple", "unique", 8,
     "Étiologie",
     "Arthralgies intermittentes précédant de plusieurs années les signes digestifs. PCR, biopsies duodénales PAS+. Traitement long.",
     ("CDU-HGE · Malabsorption et maldigestion", "https://www.snfge.org"), saisie=unique("+Maladie de Whipple", "Giardiose", "Yersiniose", "Tuberculose ganglionnaire")))
+C(Carte("v71-251-04", "251-06", "biologie", "Mal digérer, mal coaguler", "unique", 2,
+    "Maladie cœliaque étendue avec ecchymoses : quel bilan de coagulation ?",
+    ["TP bas, facteur V normal"],
+    ["Vitamine liposoluble", "Correction par injection"],
+    "Bilan",
+    "Les vitamines A, D et E manquent aussi.",
+    ("CDU-HGE · Malabsorption et maldigestion", "https://www.snfge.org"), saisie=unique("+TP bas, facteur V normal", "TP normal, TCA très long", "TP bas, fibrinogène nul", "TP normal, plaquettes basses")))

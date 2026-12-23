@@ -330,3 +330,24 @@ C(Carte("v71-229-13", "229-03", "prises-en-charge", "Pas de date fixe", "unique"
     "Motif",
     "Le changement systématique ne réduit pas les infections.",
     ("SF2H · Prévention des infections liées aux cathéters périphériques vasculaires et sous-cutanés (2019)", "https://www.sf2h.net"), saisie=unique("+Signe local ou inutilité", "Délai de 96 heures atteint", "Changement d’équipe", "Nouvelle prescription d’antibiotiques")))
+C(Carte("v71-229-14", "229-07", "biologie", "Le flacon du cathéter pousse d’abord", "unique", 2,
+    "Hémocultures couplées cathéter et veine : quel argument accuse le cathéter ?",
+    ["Délai différentiel de positivité"],
+    ["Plus de deux heures", "Sans retirer la voie"],
+    "Argument",
+    "Un écart de plus de deux heures est retenu.",
+    ("SF2H · Prévention des infections liées aux cathéters périphériques vasculaires et sous-cutanés (2019)", "https://www.sf2h.net"), saisie=unique("+Délai différentiel de positivité", "Rapport des leucocytes", "Vitesse de sédimentation", "Écart de température")))
+C(Carte("v71-229-15", "229-07", "medicaments", "La peau brûle autour de la voie", "unique", 3,
+    "Doxorubicine passée sous la peau : quel antidote perfuser ?",
+    ["Dexrazoxane"],
+    ["Dans les six heures", "Veine à distance"],
+    "Antidote",
+    "Il se donne dans les six heures, sur trois jours.",
+    ("SF2H · Prévention des infections liées aux cathéters périphériques vasculaires et sous-cutanés (2019)", "https://www.sf2h.net"), saisie=unique("+Dexrazoxane", "Mesna", "Acide folinique", "Protamine")))
+C(Carte("v71-229-16", "229-07", "seuils", "La culture du bout de cathéter", "unique", 3,
+    "Extrémité de cathéter mise en culture : quel compte signe l’infection ?",
+    ["1 000 UFC/mL"],
+    ["Technique de Brun-Buisson", "Cathéter retiré"],
+    "Seuil",
+    "En dessous, on parle plutôt de colonisation faible.",
+    ("SF2H · Prévention des infections liées aux cathéters périphériques vasculaires et sous-cutanés (2019)", "https://www.sf2h.net"), saisie=unique("+1 000 UFC/mL", "10 UFC/mL", "50 UFC/mL", "10 000 000 UFC/mL")))

@@ -1554,3 +1554,17 @@ C(Carte("v71-047-08", "047-28", "scores", "La puberté accélère les courbures"
     "Cotation",
     "Le risque culmine au début de la puberté.",
     ("SOFOP · Société française d’orthopédie pédiatrique", "https://www.sofop.org"), saisie=unique("+Tanner", "Cobb", "Risser", "Greulich et Pyle")))
+C(Carte("v71-047-09", "047-22", "imagerie", "Né par le siège", "unique", 2,
+    "Bébé né par le siège, hanches stables : quel dépistage programmer ?",
+    ["Échographie à 1 mois"],
+    ["Facteur de risque", "Têtes non ossifiées"],
+    "Dépistage",
+    "Le siège et l’antécédent familial suffisent à la demander.",
+    ("SOFOP · Société française d’orthopédie pédiatrique", "https://www.sofop.org"), saisie=unique("+Échographie à 1 mois", "Radiographie à la naissance", "IRM à 6 mois", "Scanner à 3 mois")))
+C(Carte("v71-047-10", "047-22", "imagerie", "Il boite depuis ses premiers pas", "unique", 2,
+    "Boiterie dès les premiers pas : quel cliché demander ?",
+    ["Radiographie du bassin"],
+    ["Tête fémorale ossifiée", "Luxation méconnue"],
+    "Cliché",
+    "Une luxation méconnue se voit au premier coup d’œil.",
+    ("SOFOP · Société française d’orthopédie pédiatrique", "https://www.sofop.org"), saisie=unique("+Radiographie du bassin", "Radiographie du rachis entier", "Radiographie des pieds", "Radiographie des mains")))

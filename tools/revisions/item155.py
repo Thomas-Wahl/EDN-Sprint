@@ -1387,3 +1387,10 @@ C(Carte("v71-155-12", "155-23", "germes", "Du nez à la peau", "unique", 2,
     "Bactérie",
     "La décolonisation associe mupirocine et chlorhexidine.",
     ("CEDEF · Collège des enseignants en dermatologie de France, item 155", "https://www.sfdermato.org"), saisie=unique("+Staphylococcus aureus", "Streptococcus pyogenes", "Escherichia coli", "Cutibacterium acnes")))
+C(Carte("v71-155-13", "155-41", "complications", "Le triangle dangereux de la face", "unique", 3,
+    "Furoncle de la lèvre manipulé : quelle complication veineuse craindre ?",
+    ["Thrombophlébite caverneuse"],
+    ["Œdème de l’œil", "Staphylocoque doré"],
+    "Complication",
+    "Le staphylocoque passe par la veine angulaire de la face.",
+    ("Collège de chirurgie maxillo-faciale et stomatologie · Cellulites faciales", "https://www.sfscmfco.fr"), saisie=unique("+Thrombophlébite caverneuse", "Thrombose cave supérieure", "Varice sublinguale", "Phlébite temporale superficielle")))

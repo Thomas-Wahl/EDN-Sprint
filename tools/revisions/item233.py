@@ -895,3 +895,31 @@ C(Carte("v71-233-14", "233-03", "medicaments", "Un scandale sanitaire", "unique"
     "Molécule",
     "Il épaissit et rétracte les feuillets.",
     ("Collège national des enseignants de cardiologie · Référentiel, item 233", "https://www.sfcardio.fr"), saisie=unique("+Benfluorex", "Sibutramine", "Orlistat", "Rimonabant")))
+C(Carte("v71-233-15", "233-01", "imagerie", "Bas débit trompeur", "unique", 3,
+    "RA serré avec bas débit : que montre à tort l’échographie ?",
+    ["Gradient faussement bas"],
+    ["FE altérée", "Surface sous 1 cm²"],
+    "Piège",
+    "Un test sous dobutamine tranche.",
+    ("ESC/EACTS · Guidelines for the management of valvular heart disease, Eur Heart J 2021", "https://doi.org/10.1093/eurheartj/ehab395"), saisie=unique("+Gradient faussement bas", "Fuite mitrale massive", "Surface trop grande", "Aorte dilatée")))
+C(Carte("v71-233-16", "233-01", "imagerie", "Pseudo-sévère ou vrai ?", "unique", 2,
+    "RA à FE basse, sévère ou pseudo-sévère : quel examen ?",
+    ["Échographie de stress à la dobutamine"],
+    ["Réserve contractile", "Score calcique en complément"],
+    "Examen",
+    "La surface reste petite si la sténose est vraie.",
+    ("ESC/EACTS · Guidelines for the management of valvular heart disease, Eur Heart J 2021", "https://doi.org/10.1093/eurheartj/ehab395"), saisie=unique("+Échographie de stress à la dobutamine", "Épreuve d’effort maximale", "Scintigraphie osseuse", "Holter de 24 heures")))
+C(Carte("v71-233-17", "233-01", "mecanismes", "Un muscle sous pression", "unique", 1,
+    "HTA ancienne ou RA : que fait la paroi du ventricule gauche ?",
+    ["Il s’épaissit"],
+    ["Hypertrophie concentrique", "Remplissage gêné"],
+    "Adaptation",
+    "L’hypertrophie concentrique gêne le remplissage.",
+    ("ESC/EACTS · Guidelines for the management of valvular heart disease, Eur Heart J 2021", "https://doi.org/10.1093/eurheartj/ehab395"), saisie=unique("+Il s’épaissit", "Il se calcifie", "Il s’amincit d’emblée", "Il se vide mal à droite")))
+C(Carte("v71-233-18", "233-01", "mecanismes", "L’anneau est trop large", "unique", 2,
+    "Cardiopathie dilatée : pourquoi la valve gauche fuit-elle ?",
+    ["Défaut de coaptation mitrale"],
+    ["Anneau élargi", "Feuillets normaux"],
+    "Mécanisme",
+    "Les feuillets sont normaux : la fuite est fonctionnelle.",
+    ("ESC/EACTS · Guidelines for the management of valvular heart disease, Eur Heart J 2021", "https://doi.org/10.1093/eurheartj/ehab395"), saisie=unique("+Défaut de coaptation mitrale", "Perforation infectieuse", "Calcification de l’aorte", "Fusion des commissures")))

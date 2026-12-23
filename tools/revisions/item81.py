@@ -1131,3 +1131,38 @@ C(Carte("v71-081-14", "081-04", "mecanismes", "Constriction de la pupille", "uni
     "Nerf",
     "Sa compression par un anévrisme donne une mydriase.",
     ("Collège des ophtalmologistes universitaires de France · Référentiel", "https://www.sfo-online.fr"), saisie=unique("+Nerf oculomoteur droit", "Nerf trijumeau droit", "Nerf abducens droit", "Nerf facial droit")))
+C(Carte("v71-081-15", "081-11", "complications", "Crème sur les paupières", "unique", 3,
+    "Dermocorticoïdes appliqués longtemps sur les paupières : quels risques pour l’œil ?",
+    ["Cataracte et glaucome"],
+    ["Pression oculaire", "Opacité du cristallin"],
+    "Risques",
+    "Mesurer la pression oculaire et limiter la durée.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel", "https://www.sfo-online.fr"), saisie=unique("+Cataracte et glaucome", "Conjonctivite et chalazion", "Myopie et strabisme", "Kératocône et ptosis")))
+C(Carte("v71-081-16", "081-11", "signes", "En moustache de chat", "unique", 3,
+    "Dépôts de la maladie de Fabry ou de l’amiodarone : quelle structure de l’œil ?",
+    ["Cornée"],
+    ["Visibles à la lampe à fente", "Gêne modérée"],
+    "Structure",
+    "Ces dépôts gênent rarement la vision.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel", "https://www.sfo-online.fr"), saisie=unique("+Cornée", "Cristallin postérieur", "Rétine", "Iris")))
+C(Carte("v71-081-17", "081-11", "signes", "Planches d’Ishihara", "unique", 3,
+    "Test d’Ishihara sous quadrithérapie antituberculeuse : quelle anomalie cherche-t-on ?",
+    ["Dyschromatopsie rouge-vert"],
+    ["Avant la baisse d’acuité", "Névrite optique"],
+    "Anomalie",
+    "Elle précède la baisse d’acuité.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel", "https://www.sfo-online.fr"), saisie=unique("+Dyschromatopsie rouge-vert", "Hémianopsie bitemporale", "Diplopie verticale", "Myodésopsies nombreuses")))
+C(Carte("v71-081-18", "081-11", "signes", "Cyanopsie", "unique", 3,
+    "Cyanopsie après un traitement de l’érection : que voit le patient ?",
+    ["Vision bleutée"],
+    ["Réversible en quelques heures", "Phosphodiestérase rétinienne"],
+    "Vision",
+    "L’effet passe en quelques heures.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel", "https://www.sfo-online.fr"), saisie=unique("+Vision bleutée", "Vision double", "Vision jaune", "Vision en tunnel")))
+C(Carte("v71-081-19", "081-11", "imagerie", "L’œil de bœuf", "unique", 3,
+    "Maculopathie des antipaludéens de synthèse : quels examens la dépistent ?",
+    ["Champ visuel et OCT"],
+    ["Rythme annuel après cinq ans", "Lésion irréversible"],
+    "Examens",
+    "Le dépistage devient annuel après cinq ans de traitement.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel", "https://www.sfo-online.fr"), saisie=unique("+Champ visuel et OCT", "Tonométrie et gonioscopie", "Lampe à fente et réfraction", "Échographie et kératométrie")))

@@ -1254,3 +1254,38 @@ C(Carte("v71-075-13", "075-22", "complications", "Saignement noir au troisième 
     "Accident",
     "Le placenta prævia est aussi plus fréquent.",
     ("Collège universitaire national des enseignants d’addictologie · Référentiel", "https://www.cunea.fr"), saisie=unique("+Hématome rétroplacentaire", "Placenta bilobé", "Placenta calcifié", "Môle hydatiforme")))
+C(Carte("v71-075-14", "075-25", "sante-publique", "Loi de modernisation du système de santé", "unique", 2,
+    "Loi de santé de 2016 : quelle mesure efface l’identité des marques de cigarettes ?",
+    ["Paquet neutre"],
+    ["Avertissements agrandis", "Couleur terne"],
+    "Mesure",
+    "Couleur unique, avertissements sur 65 % des faces.",
+    ("Santé publique France · Baromètre de Santé publique France, tabac", "https://www.santepubliquefrance.fr/determinants-de-sante/tabac"), saisie=unique("+Paquet neutre", "Paquet de dix", "Paquet familial", "Paquet rechargeable")))
+C(Carte("v71-075-15", "075-20", "prises-en-charge", "À quoi sert le score ?", "unique", 2,
+    "Connaître la dépendance nicotinique : à quoi cela sert-il en pratique ?",
+    ["Doser les substituts"],
+    ["Patch et formes orales", "Ajustement ensuite"],
+    "Utilité",
+    "Plus la dépendance est forte, plus la dose initiale l’est.",
+    ("Collège universitaire national des enseignants d’addictologie · Référentiel", "https://www.cunea.fr"), saisie=unique("+Doser les substituts", "Prédire un cancer", "Fixer la date d’arrêt", "Rembourser la consultation")))
+C(Carte("v71-075-16", "075-20", "signes", "Patch et gommes ensemble", "unique", 2,
+    "Quel comportement justifie d’associer patch et gommes dès le début ?",
+    ["Fume dès le réveil"],
+    ["Forte dépendance", "Se lève la nuit"],
+    "Comportement",
+    "Il lui faut une forme rapide pour les envies.",
+    ("Collège universitaire national des enseignants d’addictologie · Référentiel", "https://www.cunea.fr"), saisie=unique("+Fume dès le réveil", "Fume en soirée seulement", "Fume moins de cinq par jour", "Fume le week-end")))
+C(Carte("v71-075-17", "075-25", "sante-publique", "Le portefeuille du fumeur", "unique", 1,
+    "Quelle mesure fiscale fait le plus reculer le tabagisme des jeunes ?",
+    ["Augmentation du prix du tabac"],
+    ["Effet surtout chez les moins aisés", "Taxe dissuasive"],
+    "Mesure",
+    "L’effet est net si la hausse est forte et répétée.",
+    ("Santé publique France · Baromètre de Santé publique France, tabac", "https://www.santepubliquefrance.fr/determinants-de-sante/tabac"), saisie=unique("+Augmentation du prix du tabac", "Baisse de la TVA des patchs", "Taxe sur les cendriers", "Impôt sur les bureaux de presse")))
+C(Carte("v71-075-18", "075-20", "signes", "Le premier geste du matin ?", "unique", 1,
+    "Dépendance nicotinique : quelle information demander en priorité ?",
+    ["Délai de la première cigarette"],
+    ["Moins de 5 minutes : forte", "Test de Fagerström"],
+    "Information",
+    "Moins de cinq minutes signe une dépendance forte.",
+    ("Collège universitaire national des enseignants d’addictologie · Référentiel", "https://www.cunea.fr"), saisie=unique("+Délai de la première cigarette", "Âge de la première bouffée", "Marque habituelle", "Nombre de tentatives d’arrêt")))

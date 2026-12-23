@@ -750,3 +750,24 @@ C(Carte("v71-260-06", "260-01", "etiologies", "Larmes et urines orange", "unique
     "Médicament",
     "Il est aussi un puissant inducteur enzymatique.",
     ("Collège universitaire des enseignants de néphrologie (CUEN) · Item 260, hématurie", "https://www.cuen.fr"), saisie=unique("+Rifampicine", "Isoniazide", "Pyrazinamide", "Éthambutol")))
+C(Carte("v71-260-07", "260-12", "prises-en-charge", "Trois voies, un seau", "unique", 1,
+    "Lavage vésical continu sur sonde à trois voies : avec quel liquide ?",
+    ["Sérum physiologique"],
+    ["Isotonique", "Jusqu’aux urines claires"],
+    "Liquide",
+    "L’eau pure ferait lyser les globules rouges.",
+    ("Collège français des urologues (CFU) · Item 260, hématurie", "https://www.urofrance.org"), saisie=unique("+Sérum physiologique", "Glucosé à 30 %", "Bicarbonate concentré", "Eau distillée")))
+C(Carte("v71-260-08", "260-12", "complications", "Uretères bouchés par le sang", "unique", 2,
+    "Caillots dans les deux uretères : quelle conséquence sur le rein ?",
+    ["Insuffisance rénale obstructive"],
+    ["Dilatation à l’échographie", "Drainage en urgence"],
+    "Conséquence",
+    "Dériver les urines fait repartir la diurèse.",
+    ("Collège français des urologues (CFU) · Item 260, hématurie", "https://www.urofrance.org"), saisie=unique("+Insuffisance rénale obstructive", "Syndrome néphrotique", "Tubulopathie toxique", "Glomérulonéphrite aiguë")))
+C(Carte("v71-260-09", "260-12", "prises-en-charge", "Avant d’ouvrir le robinet", "unique", 3,
+    "Vessie pleine de caillots : quel geste précède le lavage continu ?",
+    ["Décaillotage à la seringue"],
+    ["Aspirations répétées", "Grosse sonde rigide"],
+    "Geste",
+    "Sinon le liquide s’accumule et la vessie se rompt.",
+    ("Collège français des urologues (CFU) · Item 260, hématurie", "https://www.urofrance.org"), saisie=unique("+Décaillotage à la seringue", "Clampage de la sonde", "Massage sus-pubien", "Injection d’héparine")))

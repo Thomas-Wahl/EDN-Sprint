@@ -1674,3 +1674,31 @@ C(Carte("v71-213-58", "213-09", "medicaments", "Toujours la même ampoule", "uni
     "Dose",
     "On commence par une injection par jour.",
     ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+1 mg", "10 µg", "50 mg", "1 g")))
+C(Carte("v71-213-59", "213-01", "biologie", "Ni l’hématocrite, ni les globules", "unique", 1,
+    "Quelle valeur lire en premier devant une pâleur ?",
+    ["Hémoglobine"],
+    ["Seuil selon âge et sexe", "En g/dL"],
+    "Paramètre",
+    "L’hématocrite et le nombre de globules peuvent tromper.",
+    ("Assurance Maladie · Lire une prise de sang", "https://www.ameli.fr/assure/sante/examen/analyse/lire-resultats-prise-sang"), saisie=unique("+Hémoglobine", "Hématocrite", "Nombre de globules rouges", "Volume globulaire")))
+C(Carte("v71-213-60", "213-01", "mecanismes", "Moins de transporteur", "unique", 1,
+    "Pâleur et essoufflement d’effort : quel effet tissulaire de l’anémie ?",
+    ["Hypoxie"],
+    ["Débit cardiaque accru", "Extraction augmentée"],
+    "Effet",
+    "Le cœur accélère pour compenser.",
+    ("Assurance Maladie · Lire une prise de sang", "https://www.ameli.fr/assure/sante/examen/analyse/lire-resultats-prise-sang"), saisie=unique("+Hypoxie", "Hypercapnie", "Alcalose", "Déshydratation")))
+C(Carte("v71-213-61", "213-01", "biologie", "Après la réhydratation", "unique", 2,
+    "Déshydratation : pourquoi se méfier d’une hémoglobine normale ?",
+    ["Masque une anémie"],
+    ["Hémoconcentration", "Contrôle après perfusion"],
+    "Raison",
+    "Le contrôle après perfusion révèle la vraie valeur.",
+    ("Assurance Maladie · Lire une prise de sang", "https://www.ameli.fr/assure/sante/examen/analyse/lire-resultats-prise-sang"), saisie=unique("+Masque une anémie", "Traduit une polyglobulie vraie", "Annonce une hémolyse", "Prouve une carence en fer")))
+C(Carte("v71-213-62", "213-01", "signes", "Vite ou lentement", "unique", 2,
+    "Pourquoi 7 g/dL peut-il être bien toléré ou catastrophique ?",
+    ["Rapidité d’installation"],
+    ["Terrain aussi", "Adaptation du 2,3-DPG"],
+    "Facteur",
+    "Une baisse lente laisse le temps de s’adapter.",
+    ("Assurance Maladie · Lire une prise de sang", "https://www.ameli.fr/assure/sante/examen/analyse/lire-resultats-prise-sang"), saisie=unique("+Rapidité d’installation", "Groupe sanguin", "Couleur de peau", "Heure du prélèvement")))

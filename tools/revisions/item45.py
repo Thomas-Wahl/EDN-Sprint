@@ -2507,3 +2507,38 @@ C(Carte("v71-045-26", "045-14", "prises-en-charge", "Avant d’annoncer", "uniqu
     "Étape",
     "Deux dosages positifs sont exigés.",
     ("GeneReviews · Mucoviscidose", "https://www.ncbi.nlm.nih.gov/books/NBK1250/"), saisie=unique("+Second test", "Traitement d’épreuve d’un mois", "Scanner thoracique", "Biopsie bronchique")))
+C(Carte("v71-045-27", "045-20", "mecanismes", "Un X venu d’où ?", "unique", 1,
+    "X fragile d’un garçon : quel parent lui a transmis le gène ?",
+    ["La mère"],
+    ["Chromosome sexuel", "Prémutation fréquente"],
+    "Parent",
+    "Le fils reçoit de son père le chromosome Y.",
+    ("GeneReviews · Pathologies liées à FMR1", "https://www.ncbi.nlm.nih.gov/books/NBK1384/"), saisie=unique("+La mère", "Le père", "Le grand-père paternel seul", "Aucun des deux")))
+C(Carte("v71-045-28", "045-20", "biologie", "Compter les triplets", "unique", 2,
+    "Prémutation ou mutation complète de FMR1 : que compte le laboratoire ?",
+    ["Nombre de répétitions CGG"],
+    ["Plus de 200 pour la complète", "PCR et Southern"],
+    "Mesure",
+    "Au-delà de 200, le gène est éteint.",
+    ("GeneReviews · Pathologies liées à FMR1", "https://www.ncbi.nlm.nih.gov/books/NBK1384/"), saisie=unique("+Nombre de répétitions CGG", "Nombre de chromosomes 21", "Taux de protéine sérique", "Longueur des télomères")))
+C(Carte("v71-045-29", "045-20", "seuils", "Ovaires épuisés tôt", "unique", 3,
+    "Insuffisance ovarienne liée à FMR1 : quelle taille d’expansion ?",
+    ["55 à 200"],
+    ["Prémutation", "Triplets CGG"],
+    "Taille",
+    "En dessous de 45, l’allèle est normal.",
+    ("GeneReviews · Pathologies liées à FMR1", "https://www.ncbi.nlm.nih.gov/books/NBK1384/"), saisie=unique("+55 à 200", "5 à 44", "300 à 900", "1 000 à 4 000")))
+C(Carte("v71-045-30", "045-20", "signes", "Une stéréotypie en miroir", "unique", 2,
+    "Quelle stéréotypie gestuelle voit-on dans l’X fragile ?",
+    ["Battements des mains"],
+    ["Regard fuyant", "Anxiété sociale"],
+    "Geste",
+    "Regard fuyant et anxiété sociale l’accompagnent.",
+    ("GeneReviews · Pathologies liées à FMR1", "https://www.ncbi.nlm.nih.gov/books/NBK1384/"), saisie=unique("+Battements des mains", "Torsion du cou", "Frottement des yeux", "Reniflement")))
+C(Carte("v71-045-31", "045-20", "mecanismes", "Plus tôt, plus fort", "unique", 2,
+    "Anticipation dans la maladie de Steinert : que signifie-t-elle ?",
+    ["Aggravation au fil des générations"],
+    ["Expansion de triplets", "Début plus précoce"],
+    "Sens",
+    "Les triplets s’allongent à chaque transmission.",
+    ("GeneReviews · Pathologies liées à FMR1", "https://www.ncbi.nlm.nih.gov/books/NBK1384/"), saisie=unique("+Aggravation au fil des générations", "Diagnostic avant les symptômes", "Guérison chez les petits-enfants", "Transmission par le père seul")))

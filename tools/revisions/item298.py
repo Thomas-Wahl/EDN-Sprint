@@ -1108,3 +1108,17 @@ C(Carte("v71-298-30", "298-08", "signes", "Ni lichen, ni muguet", "unique", 3,
     "Définition",
     "Le tabac est la première cause.",
     ("Collège français d’ORL et de chirurgie cervico-faciale · Référentiel", "https://www.orlfrance.org"), saisie=unique("+Plaque blanche non détachable inclassable", "Dépôt crémeux facile à enlever", "Réseau blanc en feuille de fougère", "Ulcération à fond jaunâtre")))
+C(Carte("v71-298-31", "298-02", "maladies", "Le virus d’Epstein-Barr", "unique", 2,
+    "Quel carcinome du cavum naît chez des patients du bassin méditerranéen ?",
+    ["UCNT"],
+    ["Adénopathie cervicale révélatrice", "Très radiosensible"],
+    "Type",
+    "La radiothérapie en est la base.",
+    ("Collège français d’ORL et de chirurgie cervico-faciale · Référentiel", "https://www.orlfrance.org"), saisie=unique("+UCNT", "Mélanome muqueux", "Adénocarcinome tubuleux", "Sarcome")))
+C(Carte("v71-298-32", "298-02", "sante-publique", "Le cancer de l’ébéniste", "unique", 1,
+    "Cancer de l’ébéniste : quelle exposition est en cause ?",
+    ["Poussières de bois"],
+    ["Tableau 47", "Latence de 30 ans"],
+    "Exposition",
+    "Il relève du tableau 47 des maladies professionnelles.",
+    ("Collège français d’ORL et de chirurgie cervico-faciale · Référentiel", "https://www.orlfrance.org"), saisie=unique("+Poussières de bois", "Vapeurs de solvants", "Fumées de soudage", "Fibres d’amiante")))

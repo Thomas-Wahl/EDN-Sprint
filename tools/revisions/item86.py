@@ -687,3 +687,31 @@ C(Carte("v71-086-06", "086-05", "prises-en-charge", "Paupière et patience", "un
     "Conseil",
     "La chirurgie s’adresse aux formes qui durent.",
     ("Collège des ophtalmologistes universitaires de France (COUF) · Ophtalmologie, item 86 Pathologie des paupières", "https://www.sfo-online.fr"), saisie=unique("+Compresses chaudes et massages", "Incision au bloc le jour même", "Antibiotique par voie orale", "Collyre antiviral")))
+C(Carte("v71-086-07", "086-02", "mecanismes", "Pourquoi la cornée s’ulcère", "unique", 2,
+    "Trichiasis et ulcère de cornée : quel mécanisme ?",
+    ["Frottement des cils"],
+    ["Larmoiement, corps étranger", "Kératite en bas"],
+    "Mécanisme",
+    "Les épiler soulage mais ils repoussent.",
+    ("Collège des ophtalmologistes universitaires de France (COUF) · Ophtalmologie, item 86 Pathologie des paupières", "https://www.sfo-online.fr"), saisie=unique("+Frottement des cils", "Carence en vitamine A", "Hypertonie oculaire", "Exposition au soleil")))
+C(Carte("v71-086-08", "086-02", "mecanismes", "Paupière qui pend", "unique", 2,
+    "Ectropion sénile : quel mécanisme principal ?",
+    ["Laxité palpébrale"],
+    ["Œil qui pleure", "Test de pincement"],
+    "Mécanisme",
+    "La chirurgie retend la paupière.",
+    ("Collège des ophtalmologistes universitaires de France (COUF) · Ophtalmologie, item 86 Pathologie des paupières", "https://www.sfo-online.fr"), saisie=unique("+Laxité palpébrale", "Rétraction cicatricielle", "Paralysie du III", "Inflammation du tarse")))
+C(Carte("v71-086-09", "086-02", "maladies", "Cécité cornéenne en Afrique", "unique", 3,
+    "Trachome évolué : quelle déviation finit par abîmer la cornée ?",
+    ["Trichiasis"],
+    ["Cils tournés vers l’œil", "Chlamydia trachomatis"],
+    "Déviation",
+    "C’est la première cause infectieuse de cécité.",
+    ("Collège des ophtalmologistes universitaires de France (COUF) · Ophtalmologie, item 86 Pathologie des paupières", "https://www.sfo-online.fr"), saisie=unique("+Trichiasis", "Distichiasis congénital", "Madarose", "Blépharochalasis")))
+C(Carte("v71-086-10", "086-02", "signes", "Bord cicatriciel du trachome", "unique", 2,
+    "Trachome cicatriciel : dans quel sens tourne le bord de la paupière ?",
+    ["Vers l’intérieur"],
+    ["Entropion", "Cils contre l’œil"],
+    "Sens",
+    "C’est un entropion cicatriciel.",
+    ("Collège des ophtalmologistes universitaires de France (COUF) · Ophtalmologie, item 86 Pathologie des paupières", "https://www.sfo-online.fr"), saisie=unique("+Vers l’intérieur", "Vers la tempe", "Vers l’avant et le bas", "Vers le nez")))

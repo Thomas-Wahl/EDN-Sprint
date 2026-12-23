@@ -1298,3 +1298,10 @@ C(Carte("v71-027-07", "027-08", "complications", "Trois sens, trois organes", "u
     "Organes",
     "La surdité peut apparaître plus tard.",
     ("Ministère de la santé · Calendrier des vaccinations et recommandations vaccinales 2025", "https://sante.gouv.fr"), saisie=unique("+Oreille, cœur, œil", "Rein, vessie, urètre", "Peau, os, dents", "Foie, rate, côlon")))
+C(Carte("v71-027-08", "027-11", "complications", "Varicelle à terme", "unique", 2,
+    "Varicelle de la femme enceinte : quelle complication maternelle redouter ?",
+    ["Pneumopathie"],
+    ["Plus grave au 3e trimestre", "Tabac aggravant"],
+    "Complication",
+    "L’aciclovir IV est alors indiqué.",
+    ("Ministère de la santé · Calendrier des vaccinations et recommandations vaccinales 2025", "https://sante.gouv.fr"), saisie=unique("+Pneumopathie", "Colite", "Pancréatite", "Myocardite chronique")))

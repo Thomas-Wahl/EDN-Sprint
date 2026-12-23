@@ -503,3 +503,17 @@ C(Carte("v71-038-05", "038-03", "seuils", "Un an d’essais", "unique", 4,
     "Nombre",
     "Les quinze autres répondent à la définition de l’infertilité, mais la moitié d’entre eux concevront l’année suivante.",
     ("CNGOF · Gynécologie obstétrique, référentiel du Collège, item 38 Infertilité du couple ; recommandations 2010", "https://www.cngof.fr"), saisie=unique("+Environ 85", "Environ 25", "Environ 50", "Environ 60")))
+C(Carte("v71-038-06", "038-05", "maladies", "Pas de spermatozoïdes, testicules normaux", "unique", 2,
+    "Azoospermie obstructive congénitale : quelle maladie héréditaire ?",
+    ["Mucoviscidose"],
+    ["CFTR", "Dépister aussi la conjointe"],
+    "Maladie",
+    "On dépiste aussi la conjointe avant une FIV.",
+    ("CFEF · Collège français d’urologie · Andrologie, infertilité masculine, item 38", "https://www.urofrance.org"), saisie=unique("+Mucoviscidose", "Drépanocytose", "Hémochromatose", "Maladie de Wilson")))
+C(Carte("v71-038-07", "038-05", "mecanismes", "Syndrome de Klinefelter", "unique", 1,
+    "Syndrome de Klinefelter : quelle formule chromosomique ?",
+    ["47,XXY"],
+    ["Azoospermie", "FSH élevée"],
+    "Formule",
+    "C’est la première cause génétique d’azoospermie non obstructive.",
+    ("CFEF · Collège français d’urologie · Andrologie, infertilité masculine, item 38", "https://www.urofrance.org"), saisie=unique("+47,XXY", "45,X", "46,XX", "47,XYY")))

@@ -1397,3 +1397,24 @@ C(Carte("v71-264-26", "264-11", "biologie", "Fouiller le vieux dossier", "unique
     "Résultat",
     "Un appel au laboratoire évite parfois une biopsie.",
     ("Collège universitaire des enseignants de néphrologie · Référentiel", "https://cuen.fr"), saisie=unique("+Créatininémie de plus de 3 mois", "Cholestérol de l’an dernier", "Groupe sanguin", "Glycémie de la veille")))
+C(Carte("v71-264-27", "264-15", "biologie", "ARA2 plus spironolactone", "unique", 1,
+    "MRC sous ARA2 et spironolactone : quel dosage surveiller surtout ?",
+    ["Kaliémie"],
+    ["Risque de trouble du rythme", "Une semaine après chaque changement"],
+    "Dosage",
+    "Un ECG s’impose si elle dépasse 6 mmol/L.",
+    ("KDIGO 2024 · Évaluation et prise en charge de la maladie rénale chronique", "https://doi.org/10.1016/j.kint.2023.10.018"), saisie=unique("+Kaliémie", "Uricémie", "Phosphorémie", "Calcémie")))
+C(Carte("v71-264-28", "264-15", "prises-en-charge", "Règle des jours de maladie", "unique", 2,
+    "Gastro-entérite sévère : que faire d’un ARA2 chez un insuffisant rénal ?",
+    ["Le suspendre"],
+    ["Reprise après 48 heures d’alimentation", "Éviter l’IRA"],
+    "Conduite",
+    "On le reprend quand il boit et mange normalement.",
+    ("KDIGO 2024 · Évaluation et prise en charge de la maladie rénale chronique", "https://doi.org/10.1016/j.kint.2023.10.018"), saisie=unique("+Le suspendre", "Le doubler", "Le remplacer par un AINS", "Le prendre à jeun")))
+C(Carte("v71-264-29", "264-15", "prises-en-charge", "Une petite hausse attendue", "unique", 2,
+    "IEC débuté, créatinine en hausse de 15 % : que faire ?",
+    ["Poursuivre"],
+    ["Jusqu’à 30 % toléré", "Contrôle biologique"],
+    "Conduite",
+    "Au-delà de 30 %, on cherche une sténose artérielle.",
+    ("KDIGO 2024 · Évaluation et prise en charge de la maladie rénale chronique", "https://doi.org/10.1016/j.kint.2023.10.018"), saisie=unique("+Poursuivre", "Arrêter définitivement", "Ajouter un AINS", "Réduire l’eau")))

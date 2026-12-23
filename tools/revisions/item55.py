@@ -676,3 +676,17 @@ C(Carte("v71-055-03", "055-05", "seuils", "Besoin de sommeil", "unique", 5,
     "Durée",
     "De 3 à 5 ans, il faut 10 à 13 heures ; à l’adolescence, 8 à 10.",
     ("Collège national des pédiatres universitaires (CNPU) · Pédiatrie, item 55 Développement psychomoteur", "https://www.cnpu.fr"), saisie=unique("+11 à 14", "5 à 7", "8 à 9", "17 à 20")))
+C(Carte("v71-055-04", "055-12", "biologie", "Toute la génétique d’un coup", "unique", 3,
+    "Retard global et dysmorphie sans étiologie : quelles analyses génétiques ?",
+    ["ACPA ou exome"],
+    ["Rendement plus élevé", "Consentement écrit"],
+    "Analyses",
+    "Le caryotype standard passe au second plan.",
+    ("Inserm · Déficiences intellectuelles, expertise collective (2016)", "https://www.inserm.fr"), saisie=unique("+ACPA ou exome", "Caryotype du fœtus", "Électrophorèse des protéines", "Test de Guthrie")))
+C(Carte("v71-055-05", "055-12", "mecanismes", "Le grand-père tremble", "unique", 3,
+    "Insuffisance ovarienne précoce et grand-père ataxique : quel gène ?",
+    ["FMR1"],
+    ["Répétitions de triplets", "Lié au chromosome sexuel"],
+    "Gène",
+    "La prémutation donne ces deux tableaux.",
+    ("Inserm · Déficiences intellectuelles, expertise collective (2016)", "https://www.inserm.fr"), saisie=unique("+FMR1", "MECP2", "HTT", "SMN1")))

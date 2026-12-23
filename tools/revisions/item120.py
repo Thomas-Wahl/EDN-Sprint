@@ -454,3 +454,17 @@ C(Carte("v71-120-01", "120-03", "complications", "Immobilité et veines", "uniqu
     "Complication",
     "Bas de compression et mobilisation des chevilles s’y ajoutent.",
     ("Collège national des enseignants de gériatrie (CNEG) · Référentiel, item 120 Complications de l’immobilité et du décubitus", "https://www.sfgg.org"), saisie=unique("+Maladie thromboembolique veineuse", "Escarre", "Constipation", "Fonte musculaire")))
+C(Carte("v71-120-02", "120-01", "complications", "L’os se vide de son minéral", "unique", 3,
+    "Adolescent plâtré plusieurs semaines : quel trouble biologique osseux craindre ?",
+    ["Hypercalcémie"],
+    ["Résorption osseuse", "Lithiase possible"],
+    "Trouble",
+    "La résorption osseuse libère son minéral dans le sang.",
+    ("Collège national des enseignants de gériatrie (CNEG) · Référentiel, item 120 Complications de l’immobilité et du décubitus", "https://www.sfgg.org"), saisie=unique("+Hypercalcémie", "Hyperkaliémie", "Hypophosphatémie", "Hyponatrémie de dilution")))
+C(Carte("v71-120-03", "120-01", "signes", "Deux zones en décubitus dorsal", "unique", 1,
+    "Malade alité sur le dos : quelles zones protéger de l’escarre en priorité ?",
+    ["Talons et sacrum"],
+    ["Pression sur l’os", "Rougeur à surveiller"],
+    "Zones",
+    "La rougeur persistante est le premier stade.",
+    ("Collège national des enseignants de gériatrie (CNEG) · Référentiel, item 120 Complications de l’immobilité et du décubitus", "https://www.sfgg.org"), saisie=unique("+Talons et sacrum", "Genoux et coudes", "Trochanters et malléoles", "Oreilles et épaules")))

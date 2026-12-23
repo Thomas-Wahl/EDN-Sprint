@@ -639,3 +639,31 @@ C(Carte("v71-347-05", "347-03", "medicaments", "Vessie qui ne se contracte plus"
     "Classe",
     "Certains collyres et antihistaminiques en ont l’effet.",
     ("AFU · Recommandations sur la prise en charge de la rétention aiguë d’urine", "https://www.urofrance.org"), saisie=unique("+Anticholinergiques", "Bêtabloquants", "Statines", "Diurétiques")))
+C(Carte("v71-347-06", "347-08", "imagerie", "Les cavités sont-elles dilatées ?", "unique", 2,
+    "Globe et créatinine élevée : quel examen cherche une dilatation des cavités ?",
+    ["Échographie de l’appareil urinaire"],
+    ["Sans produit iodé", "Au lit possible"],
+    "Examen",
+    "Le produit iodé serait nocif pour ce rein.",
+    ("Collège français des urologues (CFU) · Référentiel d’urologie, item 347 Rétention aiguë d’urine", "https://www.urofrance.org"), saisie=unique("+Échographie de l’appareil urinaire", "Scintigraphie au DMSA", "Urographie intraveineuse", "Uroscanner injecté")))
+C(Carte("v71-347-07", "347-08", "biologie", "Après une prostatite aussi", "unique", 2,
+    "Prostatite aiguë traitée : quand doser le PSA ?",
+    ["À distance de l’épisode"],
+    ["Faussement élevé", "Six à huit semaines"],
+    "Moment",
+    "L’inflammation élève la valeur pendant des semaines.",
+    ("Collège français des urologues (CFU) · Référentiel d’urologie, item 347 Rétention aiguë d’urine", "https://www.urofrance.org"), saisie=unique("+À distance de l’épisode", "Pendant la fièvre", "Le jour du sondage", "Avant l’antibiotique")))
+C(Carte("v71-347-08", "347-08", "seuils", "L’appareil d’échographie de poche", "unique", 3,
+    "Échographie au lit : quel contenu vésical confirme une rétention aiguë ?",
+    ["Plus de 400 mL"],
+    ["Besoin impérieux et douleur", "Bladder-scan"],
+    "Volume",
+    "Au-delà d’un litre, penser à une rétention chronique.",
+    ("Collège français des urologues (CFU) · Référentiel d’urologie, item 347 Rétention aiguë d’urine", "https://www.urofrance.org"), saisie=unique("+Plus de 400 mL", "Moins de 50 mL", "Environ 100 mL", "Plus de 5 L")))
+C(Carte("v71-347-09", "347-08", "prises-en-charge", "Urètre infranchissable", "unique", 2,
+    "Rétention sur sténose de l’urètre : quel drainage ?",
+    ["Cathéter sus-pubien"],
+    ["Coagulation vérifiée", "Tumeur de vessie écartée"],
+    "Drainage",
+    "Troubles de coagulation et tumeur de vessie le contre-indiquent.",
+    ("Collège français des urologues (CFU) · Référentiel d’urologie, item 347 Rétention aiguë d’urine", "https://www.urofrance.org"), saisie=unique("+Cathéter sus-pubien", "Sonde de gros calibre forcée", "Néphrostomie bilatérale", "Sonde JJ")))

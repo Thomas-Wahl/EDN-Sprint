@@ -1144,3 +1144,17 @@ C(Carte("v71-353-16", "353-01", "scores", "Entre l’idée et le geste", "unique
     "Définition",
     "En parler n’augmente pas le risque.",
     ("HAS · La crise suicidaire : reconnaître et prendre en charge", "https://www.has-sante.fr/jcms/c_271964/fr"), saisie=unique("+Pensées de mort par suicide", "Peur de tomber malade", "Rituels de vérification", "Deuil d’un proche")))
+C(Carte("v71-353-17", "353-06", "prises-en-charge", "VigilanS", "unique", 1,
+    "VigilanS : sur quel principe repose ce dispositif après une tentative de suicide ?",
+    ["Recontact"],
+    ["Appels et cartes", "Six mois"],
+    "Principe",
+    "Appels et cartes postales pendant six mois.",
+    ("HAS · Idées et conduites suicidaires chez l’enfant et l’adolescent (2021)", "https://www.has-sante.fr/upload/docs/application/pdf/2021-09/reco348_argumentaire_idees_conduites_suicidaires_2021_09_29.pdf"), saisie=unique("+Recontact", "Isolement", "Contention", "Hospitalisation longue")))
+C(Carte("v71-353-18", "353-06", "sante-publique", "Filets, armes, conditionnements", "unique", 2,
+    "Filets sur les ponts, petites boîtes de paracétamol : quelle stratégie ?",
+    ["Restriction des moyens létaux"],
+    ["Prévention primaire", "Efficacité prouvée"],
+    "Stratégie",
+    "Gagner du temps laisse passer la crise.",
+    ("HAS · Idées et conduites suicidaires chez l’enfant et l’adolescent (2021)", "https://www.has-sante.fr/upload/docs/application/pdf/2021-09/reco348_argumentaire_idees_conduites_suicidaires_2021_09_29.pdf"), saisie=unique("+Restriction des moyens létaux", "Dépistage de masse de la dépression", "Postvention scolaire", "Information des médias")))

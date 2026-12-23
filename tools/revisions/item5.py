@@ -468,3 +468,10 @@ C(Carte("v71-005-02", "005-07", "sante-publique", "Erreur et faute", "unique", 5
     "Réponse",
     "La faute serait de ne pas avoir cherché ni pris avis.",
     ("Collège des enseignants de médecine légale · Référentiel, item 5 Responsabilités médicales", "https://www.legifrance.gouv.fr"), saisie=unique("+Non, erreur sans négligence", "Oui, dans tous les cas", "Oui, si plainte", "Oui, si séquelle")))
+C(Carte("v71-005-03", "005-05", "sante-publique", "Devant le conseil de l’Ordre", "unique", 1,
+    "Que juge la chambre disciplinaire de l’Ordre des médecins ?",
+    ["Manquement au Code de déontologie"],
+    ["Blâme, interdiction d’exercer", "Pas d’indemnité"],
+    "Objet",
+    "Elle ne verse pas d’indemnité à la victime.",
+    ("Collège des enseignants de médecine légale · Référentiel, item 5 Responsabilités médicales", "https://www.legifrance.gouv.fr"), saisie=unique("+Manquement au Code de déontologie", "Accident médical sans faute", "Conflit de voisinage", "Erreur de facturation fiscale")))

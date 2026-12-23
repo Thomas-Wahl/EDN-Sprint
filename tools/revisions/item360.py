@@ -826,3 +826,24 @@ C(Carte("v71-360-09", "360-06", "imagerie", "Allongé, l’air va devant", "uniq
     "Signe",
     "L’échographie fait mieux que ce cliché.",
     ("Collège des enseignants de pneumologie · Référentiel, item 360", "https://cep.splf.fr"), saisie=unique("+Cul-de-sac costal profond", "Signe de la silhouette", "Ligne bleue de Damoiseau", "Image en hamac")))
+C(Carte("v71-360-10", "360-03", "signes", "Le tambour", "unique", 1,
+    "Percuter un poumon décollé par l’air : quel son ?",
+    ["Tympanisme"],
+    ["Sonorité excessive", "Côté muet à l’auscultation"],
+    "Son",
+    "Une matité orienterait vers du liquide.",
+    ("Collège des enseignants de pneumologie · Référentiel, item 360", "https://cep.splf.fr"), saisie=unique("+Tympanisme", "Matité franche", "Submatité", "Wheezing")))
+C(Carte("v71-360-11", "360-03", "signes", "Dites « trente-trois »", "unique", 1,
+    "« Trente-trois » devant un épanchement gazeux : que sont les vibrations ?",
+    ["Abolies"],
+    ["Air entre poumon et paroi", "Même effet du liquide"],
+    "Vibrations",
+    "Seule la condensation les renforce.",
+    ("Collège des enseignants de pneumologie · Référentiel, item 360", "https://cep.splf.fr"), saisie=unique("+Abolies", "Augmentées", "Conservées", "Asymétriques du côté sain")))
+C(Carte("v71-360-12", "360-03", "maladies", "Le longiligne fumeur", "unique", 1,
+    "Qui a souvent des blebs apicaux sans maladie pulmonaire connue ?",
+    ["Homme jeune, grand, maigre"],
+    ["Tabac et cannabis", "Bulles apicales"],
+    "Profil",
+    "Le tabac multiplie nettement le risque.",
+    ("Collège des enseignants de pneumologie · Référentiel, item 360", "https://cep.splf.fr"), saisie=unique("+Homme jeune, grand, maigre", "Femme âgée et obèse", "Enfant asthmatique léger", "Homme de 70 ans, emphysémateux")))

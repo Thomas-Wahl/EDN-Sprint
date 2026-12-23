@@ -584,3 +584,10 @@ C(Carte("v71-136-04", "136-05", "mecanismes", "Autour de la moelle", "unique", 5
     "Espace",
     "La rachianesthésie s’y injecte, la péridurale reste en dehors.",
     ("SFAR · Collège national des enseignants d’anesthésie-réanimation, item 136", "https://sfar.org"), saisie=unique("+Sous-arachnoïdien", "Sous-dural", "Épidural", "Intradiscal")))
+C(Carte("v71-136-05", "136-07", "complications", "Assise elle a mal, couchée non", "unique", 2,
+    "Péridurale avec brèche de la dure-mère : quelle suite redouter ?",
+    ["Céphalées post-ponction"],
+    ["Soulagées en décubitus", "Blood patch si durable"],
+    "Suite",
+    "Le blood patch ferme la brèche.",
+    ("SFAR · Collège national des enseignants d’anesthésie-réanimation, item 136", "https://sfar.org"), saisie=unique("+Céphalées post-ponction", "Hypertension maligne", "Lombalgie chronique invalidante", "Rétention fécale")))

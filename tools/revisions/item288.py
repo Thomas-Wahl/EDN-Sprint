@@ -587,3 +587,17 @@ C(Carte("v71-288-06", "288-06", "scores", "Dehors en permanence", "unique", 2,
     "Numéro",
     "La chirurgie est souvent proposée.",
     ("SNFCP · Recommandations pour la pratique clinique sur le traitement de la maladie hémorroïdaire (2016)", "https://www.snfcp.org"), saisie=unique("+4", "1", "2", "3")))
+C(Carte("v71-288-07", "288-14", "imagerie", "Ne pas s’arrêter à l’anus", "unique", 1,
+    "Sang rouge à 55 ans, hémorroïdes visibles : quel examen reste utile ?",
+    ["Coloscopie"],
+    ["Cancer associé possible", "Après 45 à 50 ans surtout"],
+    "Examen",
+    "Hémorroïdes et cancer peuvent coexister.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 288 Pathologie hémorroïdaire", "https://www.snfge.org"), saisie=unique("+Coloscopie", "Fibroscopie gastrique", "Transit du grêle", "Scanner cérébral")))
+C(Carte("v71-288-08", "288-14", "signes", "Elles ne rentrent plus seules", "unique", 2,
+    "Après la selle, que fait un porteur d’hémorroïdes de grade 3 ?",
+    ["Les réintégrer au doigt"],
+    ["Après la selle", "Grade 4 : impossible"],
+    "Geste",
+    "Au grade 4, elles restent dehors.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 288 Pathologie hémorroïdaire", "https://www.snfge.org"), saisie=unique("+Les réintégrer au doigt", "Les inciser au rasoir", "Attendre leur retour spontané", "Les bander")))

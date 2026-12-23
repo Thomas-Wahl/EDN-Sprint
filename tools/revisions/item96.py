@@ -537,3 +537,24 @@ C(Carte("v71-096-01", "096-03", "etiologies", "Nerfs touchés un à un", "unique
     "Groupe",
     "Chaque nerf souffre d’ischémie à son tour.",
     ("Collège des enseignants de neurologie · Référentiel, item 96 Neuropathies périphériques", "https://www.cen-neurologie.fr"), saisie=unique("+Vascularites", "Myopathies", "Carences vitaminiques", "Dystrophies")))
+C(Carte("v71-096-02", "096-01", "signes", "Les fibres les plus longues", "unique", 1,
+    "Neuropathie diabétique : où commencent les fourmillements ?",
+    ["Aux pieds"],
+    ["Symétrique, en chaussettes", "Perte du réflexe achilléen"],
+    "Siège",
+    "Les mains sont prises quand le trouble atteint les genoux.",
+    ("Collège des enseignants de neurologie · Référentiel, item 96 Neuropathies périphériques", "https://www.cen-neurologie.fr"), saisie=unique("+Aux pieds", "Au visage", "Aux épaules", "Au tronc")))
+C(Carte("v71-096-03", "096-01", "imagerie", "Blocs de conduction", "unique", 2,
+    "Blocs de conduction à l’ENMG : quel type de neuropathie ?",
+    ["Démyélinisante"],
+    ["Latences allongées", "Guillain-Barré classique"],
+    "Type",
+    "La gaine est touchée, l’axone est d’abord épargné.",
+    ("Collège des enseignants de neurologie · Référentiel, item 96 Neuropathies périphériques", "https://www.cen-neurologie.fr"), saisie=unique("+Démyélinisante", "Axonale", "Neuronale motrice", "Musculaire")))
+C(Carte("v71-096-04", "096-01", "signes", "Les yeux fermés, il tombe", "unique", 2,
+    "Romberg positif et force normale : quel trouble de l’équilibre ?",
+    ["Ataxie proprioceptive"],
+    ["Talonnement", "Aggravée dans le noir"],
+    "Trouble",
+    "La vue compensait le sens de position perdu.",
+    ("Collège des enseignants de neurologie · Référentiel, item 96 Neuropathies périphériques", "https://www.cen-neurologie.fr"), saisie=unique("+Ataxie proprioceptive", "Ataxie cérébelleuse", "Syndrome extrapyramidal", "Paraparésie spastique")))

@@ -2870,3 +2870,17 @@ C(Carte("v71-066-51", "066-05", "maladies", "Pire le matin", "unique", 3,
     "Spécification",
     "Le risque suicidaire est très élevé.",
     ("AESP · Référentiel de psychiatrie et addictologie (4e éd.)", "https://www.asso-aesp.fr/wp-content/uploads/2024/04/EDN-Psychiatrie-et-addictologie-4ed-bd.pdf"), saisie=unique("+Caractéristiques mélancoliques", "Caractéristiques atypiques", "Caractéristiques mixtes", "Début saisonnier")))
+C(Carte("v71-066-52", "066-57", "mecanismes", "Troisième phase", "unique", 2,
+    "Contrainte qui dure des mois : quelle dernière phase décrit Selye ?",
+    ["Épuisement"],
+    ["Cortisol dérégulé", "Risque de burn-out"],
+    "Phase",
+    "Les réserves d’adaptation sont dépassées.",
+    ("AESP · Référentiel de psychiatrie et addictologie (4e éd.)", "https://www.asso-aesp.fr/wp-content/uploads/2024/04/EDN-Psychiatrie-et-addictologie-4ed-bd.pdf"), saisie=unique("+Épuisement", "Alarme", "Résistance", "Adaptation")))
+C(Carte("v71-066-53", "066-57", "mecanismes", "Cœur qui bat, mains moites", "unique", 1,
+    "Cœur qui bat et mains moites face au danger : quelle hormone ?",
+    ["Adrénaline"],
+    ["Médullosurrénale", "En quelques secondes"],
+    "Hormone",
+    "Le cortisol n’arrive que quelques minutes après.",
+    ("AESP · Référentiel de psychiatrie et addictologie (4e éd.)", "https://www.asso-aesp.fr/wp-content/uploads/2024/04/EDN-Psychiatrie-et-addictologie-4ed-bd.pdf"), saisie=unique("+Adrénaline", "Insuline", "Mélatonine", "Aldostérone")))

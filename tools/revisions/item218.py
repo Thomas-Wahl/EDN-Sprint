@@ -635,3 +635,17 @@ C(Carte("v71-218-08", "218-09", "complications", "Cœur menacé", "unique", 6,
     "Atteinte",
     "Une fibrose endomyocardique peut suivre.",
     ("Collège français des enseignants d’hématologie · Référentiel, item 218 Éosinophilie", "https://www.sfh.hematologie.net"), saisie=unique("+Myocardite à éosinophiles", "Infarctus par athérome", "Péricardite virale", "Endocardite bactérienne")))
+C(Carte("v71-218-09", "218-10", "maladies", "HHV-6 se réveille", "unique", 2,
+    "Éosinophilie et réactivation de HHV-6 : quelle toxidermie ?",
+    ["DRESS"],
+    ["Atteinte du foie fréquente", "Deux à huit semaines"],
+    "Toxidermie",
+    "Le foie est l’organe le plus touché.",
+    ("Collège français des enseignants d’hématologie · Référentiel, item 218 Éosinophilie", "https://www.sfh.hematologie.net"), saisie=unique("+DRESS", "Urticaire", "Érythème pigmenté fixe", "Photosensibilité")))
+C(Carte("v71-218-10", "218-10", "medicaments", "Pas d’organe touché", "unique", 3,
+    "DRESS modéré, foie et rein intacts : quel traitement local ?",
+    ["Dermocorticoïdes forts"],
+    ["Après arrêt du médicament", "Surveillance prolongée"],
+    "Traitement",
+    "La cortisone générale est pour les formes viscérales.",
+    ("Collège français des enseignants d’hématologie · Référentiel, item 218 Éosinophilie", "https://www.sfh.hematologie.net"), saisie=unique("+Dermocorticoïdes forts", "Antifongique local", "Antibiotique local", "Rétinoïde topique")))

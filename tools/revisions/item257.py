@@ -862,3 +862,17 @@ C(Carte("v71-257-26", "257-06", "biologie", "Deux bosses qui fusionnent", "uniqu
     "Tracé",
     "Le bloc est dû à l’élévation des IgA.",
     ("Collège universitaire des enseignants de néphrologie · Référentiel, item 257", "https://cuen.fr"), saisie=unique("+Albumine basse, bloc bêta-gamma", "Pic étroit des gamma isolé", "Alpha-2 élevées et gamma basses", "Tracé normal")))
+C(Carte("v71-257-27", "257-01", "signes", "Du visage aux séreuses", "unique", 2,
+    "Syndrome néphrotique majeur : quel mot pour œdèmes, ascite et épanchement pleural ?",
+    ["Anasarque"],
+    ["Poids en forte hausse", "Séreuses remplies"],
+    "Terme",
+    "Il traduit une rétention sodée massive.",
+    ("Collège universitaire des enseignants de néphrologie · Référentiel, item 257", "https://cuen.fr"), saisie=unique("+Anasarque", "Lymphœdème", "Myxœdème", "Lipœdème")))
+C(Carte("v71-257-28", "257-01", "mecanismes", "Rougeurs et chevilles gonflées", "unique", 2,
+    "Flushs et chevilles gonflées sous amlodipine : quel mécanisme ?",
+    ["Vasodilatation artériolaire"],
+    ["Diurétiques peu efficaces", "Dose-dépendant"],
+    "Mécanisme",
+    "Un IEC associé réduit cet effet.",
+    ("Collège universitaire des enseignants de néphrologie · Référentiel, item 257", "https://cuen.fr"), saisie=unique("+Vasodilatation artériolaire", "Rétention sodée rénale", "Hypoalbuminémie", "Obstruction lymphatique")))

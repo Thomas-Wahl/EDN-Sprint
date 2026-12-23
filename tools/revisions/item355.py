@@ -1124,3 +1124,24 @@ C(Carte("v71-355-25", "355-11", "scores", "De I à III au fond du cratère", "un
     "Objet",
     "Un fond propre permet la sortie rapide.",
     ("ESGE 2021 · Hémorragie digestive haute non variqueuse", "https://doi.org/10.1055/a-1369-5274"), saisie=unique("+Aspect endoscopique de l’ulcère", "Taille des varices œsophagiennes", "Gravité de la cirrhose", "Étendue du cancer")))
+C(Carte("v71-355-26", "355-05", "biologie", "Crevasse du sein", "unique", 3,
+    "Vomissement rouge à J3, crevasses du sein : quel test trancher ?",
+    ["Test d’Apt"],
+    ["Hémoglobine fœtale", "Soude"],
+    "Test",
+    "L’hémoglobine fœtale résiste à la soude.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie", "https://www.cnpu.fr"), saisie=unique("+Test d’Apt", "Test de Guthrie", "Test de Coombs", "Test de la sueur")))
+C(Carte("v71-355-27", "355-05", "maladies", "Double halo métallique", "unique", 1,
+    "Disque à double contour dans l’œsophage : quel corps étranger ?",
+    ["Pile bouton"],
+    ["Extraction en urgence", "Brûlure en deux heures"],
+    "Objet",
+    "La perforation peut survenir en quelques heures.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie", "https://www.cnpu.fr"), saisie=unique("+Pile bouton", "Pièce de monnaie", "Arête de poisson", "Épingle ouverte")))
+C(Carte("v71-355-28", "355-05", "complications", "Séquelle d’un cathéter ombilical", "unique", 3,
+    "Cathéter ombilical néonatal : quelle séquelle veineuse à l’entrée du foie ?",
+    ["Cavernome porte"],
+    ["Varices de l’enfant", "Foie normal"],
+    "Séquelle",
+    "L’hypertension portale est alors préhépatique.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie", "https://www.cnpu.fr"), saisie=unique("+Cavernome porte", "Anévrisme splénique", "Shunt porto-cave chirurgical", "Atrésie biliaire")))

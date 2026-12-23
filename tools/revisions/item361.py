@@ -1178,3 +1178,17 @@ C(Carte("v71-361-07", "361-01", "maladies", "Travail excentrique", "unique", 4,
     "Maladie",
     "La fibre s’étire pendant qu’elle freine la charge.",
     ("COFER · Collège français des enseignants en rhumatologie, référentiel", "https://www.rhumatologie.asso.fr"), saisie=unique("+Tendinopathie", "Entorse", "Arthrite goutteuse", "Fracture de fatigue")))
+C(Carte("v71-361-08", "361-09", "maladies", "Épaule pseudo-paralytique", "unique", 1,
+    "Épaule pseudo-paralytique après une chute à 68 ans : quelle cause ?",
+    ["Rupture de coiffe"],
+    ["Mobilité passive conservée", "Chute"],
+    "Cause",
+    "La mobilité passive reste entière.",
+    ("COFER · Collège français des enseignants en rhumatologie, référentiel", "https://www.rhumatologie.asso.fr"), saisie=unique("+Rupture de coiffe", "Capsulite rétractile", "Arthrose acromio-claviculaire", "Bursite calcifiante")))
+C(Carte("v71-361-09", "361-09", "maladies", "La calcification fond", "unique", 3,
+    "Calcification de l’épaule qui se résorbe : quelle crise douloureuse ?",
+    ["Bursite microcristalline"],
+    ["Apatite", "Glace et infiltration"],
+    "Crise",
+    "Les cristaux d’apatite migrent dans la bourse.",
+    ("COFER · Collège français des enseignants en rhumatologie, référentiel", "https://www.rhumatologie.asso.fr"), saisie=unique("+Bursite microcristalline", "Capsulite rétractile", "Arthrite septique", "Rupture du long biceps")))

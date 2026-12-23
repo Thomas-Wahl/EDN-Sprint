@@ -1169,3 +1169,31 @@ C(Carte("v71-105-27", "105-08", "maladies", "Ni épilepsie, ni simulation", "uni
     "Diagnostic",
     "Un ECG reste nécessaire.",
     ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Syncope convulsivante", "Crise généralisée tonico-clonique", "Crise psychogène", "Absence typique")))
+C(Carte("v71-105-28", "105-03", "maladies", "Déjà-vu et mâchonnements", "unique", 2,
+    "Déjà-vu puis mâchonnements : quel type de crise ?",
+    ["Focale temporale"],
+    ["Épilepsie la plus fréquente de l’adulte", "Sclérose hippocampique"],
+    "Type",
+    "Une sclérose de l’hippocampe en est souvent la cause.",
+    ("ILAE 2017 · Classification des crises et des épilepsies", "https://doi.org/10.1111/epi.13709"), saisie=unique("+Focale temporale", "Généralisée atonique", "Absence typique", "Focale occipitale")))
+C(Carte("v71-105-29", "105-03", "signes", "Le long du gyrus précentral", "unique", 3,
+    "Crise motrice qui progresse de proche en proche : quel nom ?",
+    ["Marche bravais-jacksonienne"],
+    ["Cortex moteur", "Quelques secondes à minutes"],
+    "Nom",
+    "Elle suit la carte du cortex moteur.",
+    ("ILAE 2017 · Classification des crises et des épilepsies", "https://doi.org/10.1111/epi.13709"), saisie=unique("+Marche bravais-jacksonienne", "Paralysie de Todd", "Automatisme ambulatoire", "Aura épigastrique")))
+C(Carte("v71-105-30", "105-15", "seuils", "L’âge des rêveurs", "unique", 1,
+    "Écolier « dans la lune » par absences typiques : à quel âge débutent-elles ?",
+    ["4 à 10 ans"],
+    ["Hyperpnée déclenchante", "Fille plus souvent"],
+    "Âge",
+    "L’hyperpnée déclenche les crises.",
+    ("ILAE 2014 · Définition clinique pratique de l’épilepsie", "https://doi.org/10.1111/epi.12550"), saisie=unique("+4 à 10 ans", "3 à 9 mois", "16 à 25 ans", "40 à 50 ans")))
+C(Carte("v71-105-31", "105-15", "medicaments", "Un traitement qui empire", "unique", 1,
+    "Quel bloqueur sodique éviter dans une épilepsie généralisée génétique ?",
+    ["Carbamazépine"],
+    ["Bloqueur sodique", "Myoclonies aggravées aussi"],
+    "Médicament",
+    "Éthosuximide et valproate sont les choix usuels.",
+    ("ILAE 2014 · Définition clinique pratique de l’épilepsie", "https://doi.org/10.1111/epi.12550"), saisie=unique("+Carbamazépine", "Valproate", "Éthosuximide", "Lamotrigine")))

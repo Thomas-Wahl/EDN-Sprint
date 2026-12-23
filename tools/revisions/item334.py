@@ -2525,3 +2525,24 @@ C(Carte("v71-334-26", "334-18", "prises-en-charge", "Un garrot de peau cuite", "
     "Geste",
     "On ouvre la peau rigide jusqu’au tissu sain.",
     ("SFB · Société française d’étude et de traitement des brûlures", "https://www.sfb-brulure.com"), saisie=unique("+Incisions de décharge", "Garrot artériel au bras", "Bande élastique", "Glaçage prolongé")))
+C(Carte("v71-334-27", "334-14", "seuils", "Tête et cou de l’adulte", "unique", 1,
+    "Tête et cou d’un adulte : quelle part de la surface selon Wallace ?",
+    ["9 %"],
+    ["Plus grande chez l’enfant", "Règle bien connue"],
+    "Pourcentage",
+    "Chez le nourrisson, la tête approche 18 à 20 %.",
+    ("SFB · Société française d’étude et de traitement des brûlures", "https://www.sfb-brulure.com"), saisie=unique("+9 %", "3 %", "18 %", "27 %")))
+C(Carte("v71-334-28", "334-14", "seuils", "Une petite zone à risque", "unique", 2,
+    "Organes génitaux externes : quelle part selon la règle de Wallace ?",
+    ["1 %"],
+    ["Zone fonctionnelle", "Avis spécialisé malgré la petite surface"],
+    "Pourcentage",
+    "Leur brûlure relève d’un avis spécialisé.",
+    ("SFB · Société française d’étude et de traitement des brûlures", "https://www.sfb-brulure.com"), saisie=unique("+1 %", "5 %", "12 %", "18 %")))
+C(Carte("v71-334-29", "334-14", "signes", "Grosse tête, petites jambes", "unique", 2,
+    "Règle de Wallace fausse à trois ans : quel outil la remplace ?",
+    ["Table de Lund et Browder"],
+    ["Proportions selon l’âge", "Schéma à colorier"],
+    "Outil",
+    "La tête compte plus, les jambes moins.",
+    ("SFB · Société française d’étude et de traitement des brûlures", "https://www.sfb-brulure.com"), saisie=unique("+Table de Lund et Browder", "Échelle de Glasgow", "Courbe de Fenton", "Score de Baux")))

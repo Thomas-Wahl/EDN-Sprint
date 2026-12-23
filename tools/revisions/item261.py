@@ -751,3 +751,10 @@ C(Carte("v71-261-11", "261-16", "medicaments", "Vider le petit bouffi", "unique"
     "Traitement",
     "La guérison est spontanée dans la grande majorité des cas.",
     ("Collège universitaire des enseignants de néphrologie (CUEN) · Néphrologie, item 261 Néphropathies glomérulaires", "https://cuen.fr"), saisie=unique("+Furosémide et restriction sodée", "Corticoïdes et albumine", "Aspirine et potassium", "Cyclophosphamide et plasmaphérèse")))
+C(Carte("v71-261-12", "261-04", "etiologies", "Anti-PLA2R absents", "unique", 2,
+    "Quelle cause secondaire de GEM le scanner cherche-t-il chez un fumeur ?",
+    ["Cancer solide"],
+    ["Poumon, côlon, sein", "Peut précéder la néphropathie"],
+    "Cause",
+    "Poumon, tube digestif et prostate sont en tête.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Néphrologie, item 261 Néphropathies glomérulaires", "https://cuen.fr"), saisie=unique("+Cancer solide", "Lymphome cutané", "Diabète latent", "Amylose familiale")))

@@ -1976,3 +1976,31 @@ C(Carte("v71-335-29", "335-29", "complications", "Enveloppes ouvertes", "unique"
     "Complication",
     "Elle peut provoquer une méningite des années plus tard.",
     ("Collège de chirurgie maxillo-faciale et stomatologie · Référentiel", "https://www.sfscmfco.fr"), saisie=unique("+Brèche méningée", "Thrombose du sinus", "Anosmie", "Fistule carotidienne")))
+C(Carte("v71-335-30", "335-20", "imagerie", "Image en goutte", "unique", 3,
+    "Image en goutte sous l’orbite : que contient-elle dans une trappe osseuse ?",
+    ["Muscle droit inférieur hernié"],
+    ["Diplopie verticale", "Chirurgie rapide"],
+    "Contenu",
+    "Pincé, il s’ischémie en quelques heures.",
+    ("Collège de chirurgie maxillo-faciale et stomatologie · Référentiel", "https://www.sfscmfco.fr"), saisie=unique("+Muscle droit inférieur hernié", "Glande lacrymale tuméfiée", "Nerf optique sectionné", "Sinus frontal déplacé")))
+C(Carte("v71-335-31", "335-20", "imagerie", "Coupes coronales", "unique", 1,
+    "Quelle imagerie montre le mieux une fracture du plancher de l’orbite ?",
+    ["Scanner du massif facial"],
+    ["Coupes coronales", "Fenêtres osseuses"],
+    "Imagerie",
+    "Les coupes coronales montrent la hernie.",
+    ("Collège de chirurgie maxillo-faciale et stomatologie · Référentiel", "https://www.sfscmfco.fr"), saisie=unique("+Scanner du massif facial", "Panoramique dentaire", "Radiographie du crâne", "Échographie oculaire")))
+C(Carte("v71-335-32", "335-20", "sante-publique", "Avis avant le bloc", "unique", 1,
+    "Fracture orbitaire : quel spécialiste vérifie l’œil avant l’opération ?",
+    ["Ophtalmologiste"],
+    ["Acuité et rétine", "Plaie du globe à écarter"],
+    "Spécialiste",
+    "Une plaie du globe passe avant l’os.",
+    ("Collège de chirurgie maxillo-faciale et stomatologie · Référentiel", "https://www.sfscmfco.fr"), saisie=unique("+Ophtalmologiste", "Orthoptiste", "Neuroradiologue", "Allergologue")))
+C(Carte("v71-335-33", "335-20", "complications", "Œil blanc, enfant pâle", "unique", 3,
+    "Fracture en trappe de l’enfant : quelle urgence même si l’œil est blanc ?",
+    ["Incarcération musculaire"],
+    ["Vomissements, bradycardie", "Opérer dans la journée"],
+    "Urgence",
+    "Le réflexe oculocardiaque ralentit le cœur.",
+    ("Collège de chirurgie maxillo-faciale et stomatologie · Référentiel", "https://www.sfscmfco.fr"), saisie=unique("+Incarcération musculaire", "Hémorragie du vitré", "Cellulite orbitaire", "Glaucome aigu")))

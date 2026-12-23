@@ -913,3 +913,38 @@ C(Carte("v71-357-24", "357-09", "methodologie", "Boîte à disques", "unique", 3
     "But",
     "On passe du spectre large au plus étroit efficace.",
     ("Collège français de chirurgie viscérale et digestive (CFCD) / CDU-HGE · Item 357, péritonite aiguë", "https://www.snfge.org"), saisie=unique("+Adapter l’antibiotique", "Identifier un virus", "Mesurer l’inflammation", "Dater l’infection")))
+C(Carte("v71-357-25", "357-05", "maladies", "Gastro qui ne guérit pas", "unique", 1,
+    "« Gastro-entérite » fébrile qui dure chez un petit : quel piège chirurgical ?",
+    ["Péritonite appendiculaire"],
+    ["Diarrhée glaireuse", "Ventre tendu"],
+    "Piège",
+    "L’iléus du bassin donne une fausse diarrhée.",
+    ("Société française de chirurgie pédiatrique · Référentiel, péritonites et appendicite de l’enfant", "https://www.sfcp.fr"), saisie=unique("+Péritonite appendiculaire", "Sténose du pylore", "Hernie ombilicale", "Maladie cœliaque")))
+C(Carte("v71-357-26", "357-05", "signes", "La main sent une résistance", "unique", 1,
+    "Ventre d’un enfant qui résiste puis cède à la palpation : quel signe ?",
+    ["Défense"],
+    ["Vaincue par une palpation douce", "Localisée ou diffuse"],
+    "Signe",
+    "La contracture, elle, ne cède pas.",
+    ("Société française de chirurgie pédiatrique · Référentiel, péritonites et appendicite de l’enfant", "https://www.sfcp.fr"), saisie=unique("+Défense", "Contracture", "Matité", "Météorisme")))
+C(Carte("v71-357-27", "357-05", "signes", "Il ne veut pas étendre la jambe", "unique", 2,
+    "Enfant fébrile qui refuse d’étendre la cuisse : quel signe ?",
+    ["Psoïtis"],
+    ["Appendice en arrière", "Boiterie trompeuse"],
+    "Signe",
+    "On croit à tort à une arthrite de hanche.",
+    ("Société française de chirurgie pédiatrique · Référentiel, péritonites et appendicite de l’enfant", "https://www.sfcp.fr"), saisie=unique("+Psoïtis", "Torticolis", "Opisthotonos", "Signe de Kernig")))
+C(Carte("v71-357-28", "357-05", "signes", "Entrer dans la salle", "unique", 1,
+    "Quelle démarche trahit un ventre très douloureux ?",
+    ["Plié en deux"],
+    ["Se tient le ventre", "Refuse de sauter"],
+    "Démarche",
+    "Observer la marche est le premier temps.",
+    ("Société française de chirurgie pédiatrique · Référentiel, péritonites et appendicite de l’enfant", "https://www.sfcp.fr"), saisie=unique("+Plié en deux", "Sur la pointe des pieds", "En courant", "Les bras levés")))
+C(Carte("v71-357-29", "357-05", "germes", "Le streptocoque des fillettes", "unique", 3,
+    "Péritonite primitive de la fillette ou du néphrotique : quel germe ?",
+    ["Pneumocoque"],
+    ["Diplocoque à Gram positif", "Vaccin existant"],
+    "Germe",
+    "Le néphrotique y est très exposé.",
+    ("Société française de chirurgie pédiatrique · Référentiel, péritonites et appendicite de l’enfant", "https://www.sfcp.fr"), saisie=unique("+Pneumocoque", "Gonocoque", "Méningocoque", "Colibacille seul")))

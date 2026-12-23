@@ -1136,3 +1136,10 @@ C(Carte("v71-230-35", "230-11", "imagerie", "Le cœur droit sous pression", "uni
     "Signe",
     "Ce signe suffit à traiter un malade en choc intransportable.",
     ("ESC 2024 · Maladies de l’aorte", "https://doi.org/10.1093/eurheartj/ehae179"), saisie=unique("+Dilatation du ventricule droit", "Hypertrophie du septum", "Végétation aortique", "Thrombus de l’apex gauche")))
+C(Carte("v71-230-36", "230-12", "mecanismes", "Angor de Prinzmetal", "unique", 1,
+    "Quel mécanisme coronarien les inhibiteurs calciques lèvent-ils ?",
+    ["Spasme"],
+    ["Artère coronaire", "Test au méthergin"],
+    "Mécanisme",
+    "Les inhibiteurs calciques sont le traitement.",
+    ("Collège national des enseignants de cardiologie · Référentiel", "https://www.sfcardio.fr/page/referentiel-cardiologie"), saisie=unique("+Spasme", "Embolie", "Dissection", "Sténose fixe serrée")))

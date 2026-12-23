@@ -1160,3 +1160,31 @@ C(Carte("v71-094-17", "094-06", "imagerie", "Une image qui ne dit rien", "unique
     "Découverte",
     "Il ne faut pas lui attribuer toute douleur.",
     ("HAS 2019 · Prise en charge du patient présentant une lombalgie commune", "https://www.has-sante.fr/jcms/c_2961499/fr/prise-en-charge-du-patient-presentant-une-lombalgie-commune"), saisie=unique("+Protrusion discale", "Spondylodiscite", "Fracture vertébrale", "Épidurite")))
+C(Carte("v71-094-18", "094-07", "maladies", "Mieux en bougeant", "unique", 1,
+    "Lombalgie soulagée par l’activité, réveils en fin de nuit : quelle maladie ?",
+    ["Spondyloarthrite"],
+    ["Avant 45 ans", "HLA-B27"],
+    "Maladie",
+    "L’IRM des sacro-iliaques la confirme tôt.",
+    ("HAS 2019 · Prise en charge du patient présentant une lombalgie commune", "https://www.has-sante.fr/jcms/c_2961499/fr/prise-en-charge-du-patient-presentant-une-lombalgie-commune"), saisie=unique("+Spondyloarthrite", "Arthrose lombaire", "Hernie discale", "Ostéoporose fracturaire")))
+C(Carte("v71-094-19", "094-07", "maladies", "Hypertendu pâle", "unique", 1,
+    "Lombalgie brutale avec malaise chez un hypertendu fumeur : que craindre ?",
+    ["Anévrisme de l’aorte"],
+    ["Fissuration", "Échographie au lit"],
+    "Diagnostic",
+    "La fissuration tue si elle n’est pas reconnue.",
+    ("HAS 2019 · Prise en charge du patient présentant une lombalgie commune", "https://www.has-sante.fr/jcms/c_2961499/fr/prise-en-charge-du-patient-presentant-une-lombalgie-commune"), saisie=unique("+Anévrisme de l’aorte", "Lumbago simple", "Sciatique hyperalgique", "Tassement ostéoporotique")))
+C(Carte("v71-094-20", "094-07", "etiologies", "Sang à la bandelette", "unique", 1,
+    "Douleur lombaire en crise avec hématurie : quelle origine ?",
+    ["Rénale"],
+    ["Position antalgique introuvable", "Colique"],
+    "Origine",
+    "Le calcul bloque l’uretère.",
+    ("HAS 2019 · Prise en charge du patient présentant une lombalgie commune", "https://www.has-sante.fr/jcms/c_2961499/fr/prise-en-charge-du-patient-presentant-une-lombalgie-commune"), saisie=unique("+Rénale", "Discale", "Pancréatique", "Musculaire")))
+C(Carte("v71-094-21", "094-07", "complications", "Après une endocardite", "unique", 2,
+    "Fièvre et raideur rachidienne au cours d’une endocardite : quelle complication ?",
+    ["Spondylodiscite"],
+    ["IRM du rachis", "Hémocultures positives"],
+    "Complication",
+    "Le germe se greffe sur le disque.",
+    ("HAS 2019 · Prise en charge du patient présentant une lombalgie commune", "https://www.has-sante.fr/jcms/c_2961499/fr/prise-en-charge-du-patient-presentant-une-lombalgie-commune"), saisie=unique("+Spondylodiscite", "Sacro-iliite rhumatismale", "Tassement bénin", "Hernie discale")))

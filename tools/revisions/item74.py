@@ -1154,3 +1154,17 @@ C(Carte("v71-074-20", "074-26", "medicaments", "Écouter le cœur d’abord", "u
     "Élément",
     "Le pouls et la tension sont suivis ensuite.",
     ("ANSM · État des lieux de la consommation des benzodiazépines en France ; valproate et grossesse", "https://ansm.sante.fr"), saisie=unique("+Cardiopathie ou mort subite familiale", "Souffle innocent connu de la mère", "Asthme dans la fratrie", "Hypertension du grand-père")))
+C(Carte("v71-074-21", "074-09", "complications", "Angine sous antidépresseur", "unique", 3,
+    "Mirtazapine et angine fébrile : quelle complication sanguine rare ?",
+    ["Agranulocytose"],
+    ["Hémogramme en urgence", "Arrêt immédiat"],
+    "Complication",
+    "L’hémogramme en urgence tranche.",
+    ("ANSM · État des lieux de la consommation des benzodiazépines en France ; valproate et grossesse", "https://ansm.sante.fr"), saisie=unique("+Agranulocytose", "Polyglobulie", "Thrombocytose", "Éosinophilie isolée")))
+C(Carte("v71-074-22", "074-09", "biologie", "Confuse depuis l’IRS", "unique", 1,
+    "Confusion à 80 ans après deux semaines d’IRS : que doser ?",
+    ["Sodium"],
+    ["SIADH", "Diurétique associé aggravant"],
+    "Dosage",
+    "Le SIADH apparaît dans les premières semaines.",
+    ("ANSM · État des lieux de la consommation des benzodiazépines en France ; valproate et grossesse", "https://ansm.sante.fr"), saisie=unique("+Sodium", "Magnésium", "Phosphore", "Zinc sérique")))

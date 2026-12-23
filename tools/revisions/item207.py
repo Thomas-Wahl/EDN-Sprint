@@ -664,3 +664,24 @@ C(Carte("v71-207-05", "207-01", "imagerie", "Une colline, pas une falaise", "uni
     "Aspect",
     "La limite interne se confond avec le cœur ou les vaisseaux.",
     ("Collège des enseignants de radiologie de France (CERF) · Imagerie thoracique", "https://www.sfrnet.org"), saisie=unique("+Raccordement en pente douce", "Bord spiculé", "Angle aigu avec la plèvre", "Contour polylobé à cavité")))
+C(Carte("v71-207-06", "207-05", "imagerie", "Lignes de Kerley", "unique", 1,
+    "Lignes de Kerley et épanchements bilatéraux : quelle cause ?",
+    ["Œdème pulmonaire"],
+    ["Redistribution vers les sommets", "Cœur gros"],
+    "Cause",
+    "Les lignes de Kerley traduisent l’œdème des septa.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 207 Opacités et masses intrathoraciques", "https://www.splf.fr"), saisie=unique("+Œdème pulmonaire", "Emphysème", "Pneumothorax", "Sarcoïdose ganglionnaire")))
+C(Carte("v71-207-07", "207-05", "imagerie", "Des bronches noires dans du blanc", "unique", 1,
+    "Bronchogramme aérien : que traduit-il ?",
+    ["Condensation"],
+    ["Alvéoles pleines", "Bronches perméables"],
+    "Lésion",
+    "Les alvéoles pleines font ressortir les bronches.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 207 Opacités et masses intrathoraciques", "https://www.splf.fr"), saisie=unique("+Condensation", "Hyperinflation", "Pneumothorax", "Bulle d’emphysème")))
+C(Carte("v71-207-08", "207-05", "maladies", "Rein et poumon", "unique", 2,
+    "Syndrome de Goodpasture : quelle atteinte pulmonaire ?",
+    ["Hémorragie intra-alvéolaire"],
+    ["Anti-membrane basale", "Hémoglobine en chute"],
+    "Atteinte",
+    "Le lavage ramène un liquide qui rosit au fil des tubes.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 207 Opacités et masses intrathoraciques", "https://www.splf.fr"), saisie=unique("+Hémorragie intra-alvéolaire", "Fibrose des sommets", "Pneumothorax récidivant", "Abcès excavé")))
