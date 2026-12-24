@@ -423,12 +423,14 @@ x Un ventre souple exclut le cancer ⇄ Un examen normal n’exclut pas le cance
 ~ Quelle imagerie explore le côlon au-delà de l’obstacle ?
 ~ Sigmoïde rétréci, endoscope bloqué : comment voir en amont ?
 - TEP cérébrale / Rectoscopie / Arthro-scanner
+~ Tumeur sténosante, endoscopie incomplète : quel complément en radiologie ?
 
 @ r61-v70-301-18
 = Cancer colique : à quoi sert l’ACE ? ⇒ Surveiller après traitement
 ~ Quel intérêt a ce marqueur tumoral digestif ?
 ~ Colectomie prévue lundi, le chirurgien prescrit ce marqueur : dans quel but ?
 - Confirmer le grade / Évaluer le rein / Prédire la douleur
+~ ACE dosé avant l’opération d’un cancer du côlon : à quoi servira ce chiffre ?
 
 @ r61-v70-301-19
 = Côlon : jusqu’où va une tumeur T3 ? ⇒ Sous-séreuse
@@ -1019,6 +1021,7 @@ x Les cabines UV préparent la peau sans risque ⇄ Les cabines UV augmentent le
 ~ Quel créneau horaire est le plus dangereux pour la peau ?
 ~ Plage avec deux enfants en juillet : quand rentrer s’abriter ?
 - 19 h à 21 h / 6 h à 8 h / 10 h à 11 h
+~ UV au zénith : entre quelles heures rester à l’ombre ?
 
 @ r61-v70-302-35
 = Carcinome épidermoïde cutané opéré : quelle surveillance ? ⇒ Annuelle, au moins 5 ans
@@ -1681,6 +1684,7 @@ x Le dépistage s’arrête après guérison d’une hépatite C ⇄ Le dépista
 ~ Quel geste coupe l’apport artériel d’un CHC non opérable ?
 ~ Plusieurs nodules de CHC, foie compensé, veine porte libre : quelle option ?
 - TIPS / Splénectomie / Shunt portocave
+~ CHC BCLC B : quel traitement par voie artérielle ?
 
 @ r61-v70-304-22
 = Quelle maladie inflammatoire des voies biliaires finit parfois en cancer biliaire ? ⇒ Cholangite sclérosante
@@ -1817,6 +1821,7 @@ x Le dépistage s’arrête après guérison d’une hépatite C ⇄ Le dépista
 ~ Vers quel organe essaime le plus souvent cette tumeur ?
 ~ CHC multifocal, toux récente, nodules en lâcher : quel organe est atteint ?
 - Reins / Thyroïde / Ovaires
+~ Dissémination hématogène du carcinome hépatocellulaire : quel organe d’abord ?
 
 # --- item 305 ---
 
@@ -2012,6 +2017,7 @@ x Elle disparaît toute seule ⇄ Elle s’aggrave peu à peu
 ~ Quel syndrome palpébro-pupillaire signe l’extension cervicale ?
 ~ Dysphagie, paupière tombante et petite pupille gauches : quel syndrome ?
 - Adie / Weber / Foville
+~ Ganglion stellaire envahi par une tumeur œsophagienne : quel syndrome de l’œil ?
 
 @ r61-v70-305-09
 = Endobrachyœsophage : quelle muqueuse remplace l’épithélium malpighien ? ⇒ Glandulaire intestinale
@@ -2031,6 +2037,7 @@ x Elle disparaît toute seule ⇄ Elle s’aggrave peu à peu
 ~ Quelle part de la lumière est comblée quand le malade s’en plaint ?
 ~ Bloque la viande depuis un mois : quelle part de la circonférence est atteinte ?
 - Un vingtième / Un cinquième / Aucune
+~ Lumière œsophagienne rétrécie : quel degré avant la première gêne ?
 
 @ r61-v70-305-12
 = Adénocarcinome de l’œsophage : quel terrain ? ⇒ Homme obèse avec reflux
@@ -2738,6 +2745,7 @@ x Le traitement est le même quelle que soit l’histologie ⇄ L’histologie g
 ~ Cancer du poumon métastatique chez un patient toujours au lit : que proposer ?
 ~ Performance status à 4 et cancer bronchique avancé : quelle prise en charge ?
 - Pneumonectomie / Inclusion en phase I
+~ Cancer bronchique diffus, patient dépendant pour tout : chimiothérapie ou autre projet ?
 
 @ r61-kbp-ov4-surr1
 = CBNPC opérable, fixation surrénalienne isolée en TEP : conduite ? ⇒ Biopsie de la surrénale
@@ -3434,12 +3442,14 @@ x Le cannabis fumé est sans effet ⇄ Le cannabis fumé augmente le risque
 ~ Quelles caractéristiques d’un sifflement font craindre une tumeur ?
 ~ Fumeur « asthmatique » depuis trois mois, sibilant d’un seul côté : quelle qualité alerte ?
 - Saisonnier / Inspiratoire et aigu / Variable au toucher
+~ Bronche obstruée par une tumeur : comment est le bruit à l’auscultation ?
 
 @ r61-v70-309-45
 = Cancer bronchique : quelle douleur thoracique traduit l’envahissement de la paroi ? ⇒ Fixe et insomniante
 ~ Quel caractère a la douleur d’une atteinte costale tumorale ?
 ~ Fumeur, point latéral permanent depuis six semaines : quel caractère ?
 - Constrictive à l’effort / Pulsatile / Positionnelle bénigne
+~ Côtes rongées par un cancer bronchique : comment décrire cette douleur ?
 
 @ r61-v70-309-46
 = Cancer du poumon : quel syndrome neurologique donne des troubles de mémoire et anti-Hu ? ⇒ Encéphalite limbique
@@ -3481,24 +3491,28 @@ x Le cannabis fumé est sans effet ⇄ Le cannabis fumé augmente le risque
 ~ Quelle molécule bloque cette mutation fréquente du fumeur ?
 ~ Fumeur, progression sous pembrolizumab, mutation G12C : quel comprimé ?
 - Lapatinib / Létrozole / Olaparib
+~ Inhibiteur covalent de KRAS G12C : lequel est utilisé dans le poumon ?
 
 @ r61-v70-309-52
 = Lobectomie pulmonaire : quelle complication laisse un bullage persistant du drain ? ⇒ Fuite aérienne prolongée
 ~ Quelle suite opératoire garde le drain qui bulle ?
 ~ J8 d’une résection du lobe supérieur, bulles à la toux : quelle complication ?
 - Paralysie du larynx / Pneumonie / Atélectasie
+~ Drain qui bulle encore une semaine après l’exérèse : quel diagnostic ?
 
 @ r61-v70-309-53
 = Métastase pulmonaire unique d’un cancer colique contrôlé : que discuter ? ⇒ Résection à visée curative
 ~ Quelle option chirurgicale face à une lésion secondaire isolée ?
 ~ Côlon opéré il y a trois ans, nodule unique de 14 mm : que proposer ?
 - Antibiothérapie / Drainage pleural / Vaccination
+~ Oligométastase d’un cancer digestif, bon état général : quelle stratégie ?
 
 @ r61-v70-309-54
 = Dépistage du cancer bronchique : quel examen réduit la mortalité ? ⇒ Scanner faible dose
 ~ Quelle imagerie sans injection propose-t-on au gros fumeur ?
 ~ 56 ans, 40 paquets-années, asymptomatique : quel examen de dépistage ?
 - Bronchoscopie / TEP / Marqueurs sanguins
+~ Essais NLST et NELSON : quelle imagerie y proposait-on ?
 
 @ r61-v70-309-55
 = Cancer du poumon du non-fumeur : quelle mutation chercher d’abord ? ⇒ EGFR
@@ -4664,12 +4678,14 @@ x Elle dissémine fréquemment la tumeur ⇄ Elle dissémine très rarement la t
 ~ Tumeur du rein et trop de globules rouges : pourquoi ?
 ~ Hémoglobine très haute et masse rénale : quelle hormone en cause ?
 - Transfusion clandestine / Sécrétion d’aldostérone
+~ Hématocrite à 60 %, SpO2 normale, nodule rénal : que fabrique la tumeur ?
 
 @ r61-rein-ov4-hca1
 = Tumeur rénale, hypercalcémie, PTH basse, scintigraphie osseuse normale : mécanisme ? ⇒ Sécrétion de PTHrp
 ~ Tumeur du rein, calcium haut, PTH basse, os normaux : quel mécanisme ?
 ~ Hypercalcémie paranéoplasique d’un cancer du rein : quelle protéine ?
 - Excès de vitamine D alimentaire / Sécrétion de rénine
+~ Calcémie à 3,2 sans métastase, tumeur rénale : quel peptide fabrique-t-elle ?
 
 @ r61-rein-ov4-hem1
 = Tabagisme, hématurie macroscopique totale, ECBU stérile : imagerie ? ⇒ Uroscanner
@@ -4881,6 +4897,7 @@ x Leur retour après chirurgie est sans valeur ⇄ Leur retour après chirurgie 
 ~ Tumeurs rénales multiples avant 40 ans et hémangioblastome : quel syndrome ?
 ~ Quelle maladie génétique donne des carcinomes à cellules claires bilatéraux ?
 - Polykystose rénale / Maladie de Cowden / Maladie de Fabry
+~ Hémangioblastomes, phéochromocytome, kystes du pancréas : quel éponyme ?
 
 @ r61-v69-311-02
 = Cancer du rein de {2-3} cm limité au rein : quel stade T ? ⇒ T1a
@@ -5073,6 +5090,7 @@ x Leur retour après chirurgie est sans valeur ⇄ Leur retour après chirurgie 
 ~ Quel stade de kyste correspond presque toujours à un cancer ?
 ~ Kyste du rein avec bourgeon rehaussé au scanner : quel stade ?
 - Stade 0 / Stade T1 / Stade M0
+~ Bosniak : quelle catégorie contient une portion charnue qui prend le contraste ?
 
 @ r61-v70-311-28
 = Kyste rénal : que voit-on à l’échographie si le contenu n’est pas pur ? ⇒ Échos internes
@@ -5085,24 +5103,28 @@ x Leur retour après chirurgie est sans valeur ⇄ Leur retour après chirurgie 
 ~ De quel segment tubulaire vient le carcinome le plus fréquent ?
 ~ Pièce opératoire, cytoplasmes clairs riches en lipides : quel segment d’origine ?
 - Anse de Henle / Papille / Capsule
+~ Bordure en brosse et cancer rénal à cellules claires : quel segment ?
 
 @ r61-v70-311-30
 = Cancer du rein : quel est le deuxième type histologique ? ⇒ Papillaire
 ~ Quel type vient juste après les cellules claires ?
 ~ Dialysé, tumeur peu vascularisée du rein : quel type fréquent ?
 - Sarcomatoïde / Urothélial / Lymphome
+~ Histologie rénale : quel type occupe la deuxième place ?
 
 @ r61-v70-311-31
 = Cancer du rein chez l’enfant de 3 ans : comment s’appelle-t-il ? ⇒ Néphroblastome
 ~ Quel nom porte la tumeur rénale du jeune enfant ?
 ~ Masse du flanc découverte au bain, enfant en bon état : quel nom ?
 - Médulloblastome / Hépatoblastome / Tératome
+~ Tumeur de Wilms : quel est son autre nom ?
 
 @ r61-v70-311-32
 = Angiomyolipome rompu : quel tableau brutal ? ⇒ Hématome rétropéritonéal
 ~ Quelle complication hémorragique menace au-delà de 4 cm ?
 ~ Femme enceinte, douleur lombaire atroce, TA 80/50, tumeur graisseuse connue : quel tableau ?
 - Anurie / Rétention aiguë / Fistule digestive
+~ Tumeur graisseuse du rein qui saigne : où s’accumule le sang ?
 
 @ r61-v70-311-33
 = Tumeur rénale : quels temps du scanner sont indispensables ? ⇒ Sans puis avec injection
@@ -5149,6 +5171,7 @@ x Leur retour après chirurgie est sans valeur ⇄ Leur retour après chirurgie 
 ~ Quelle maladie héréditaire couvre les deux reins de kystes ?
 ~ 36 ans, HTA, reins de 17 cm, père greffé : quelle maladie ?
 - Néphronophtise / Hydronéphrose / Néphroblastome
+~ Gène PKD1, gros reins bosselés, kystes du foie : quelle maladie ?
 
 # --- item 312 ---
 
@@ -5556,6 +5579,7 @@ x Le curage axillaire est fait d’emblée ⇄ Le curage axillaire n’est pas s
 = Associe chaque image mammographique à son interprétation. ⇒ Spiculée : maligne ; ovale nette : bénigne
 ~ Que veut dire cette image du sein ?
 ~ Relie chaque aspect mammographique à son diagnostic.
+~ Mammographie : associe la description à la nature de la lésion.
 
 @ r61-sein-v-biopsie
 = Masse mammaire classée ACR 4 à l’échographie : prélèvement de première intention ? ⇒ Microbiopsie échoguidée
@@ -5680,6 +5704,7 @@ x Il s’arrête à 65 ans ⇄ Il va jusqu’à 74 ans
 ~ Cancer du sein : quelle histologie est la plus courante ?
 ~ Comment nomme-t-on aujourd’hui l’ancien carcinome canalaire infiltrant ?
 - Mucineux / Tubuleux
+~ Trois quarts des cancers du sein infiltrants : quel type histologique ?
 
 @ r61-sein-w-hist-meta
 = Cancer du sein : site métastatique le plus fréquent ? ⇒ Os
@@ -5707,6 +5732,7 @@ x Les ganglions de l’aine sont le premier relais ⇄ Les ganglions de l’aiss
 = Associe chaque classe ACR à sa signification. ⇒ ACR 2 : bénigne ; ACR 3 : probablement bénigne ; ACR 5 : très suspecte
 ~ ACR 1 à 6 : que veut dire chaque chiffre ?
 ~ Relie chaque classe ACR à son sens.
+~ Compte rendu de mammographie : associe le chiffre ACR à son sens.
 
 @ r61-sein-w-mammo-acr4
 = Mammographie classée ACR 4 : conduite ? ⇒ Prélèvement histologique
@@ -5719,12 +5745,14 @@ x Les ganglions de l’aine sont le premier relais ⇄ Les ganglions de l’aiss
 = Range chaque microcalcification : suspecte ou plutôt bénigne ? ⇒ Suspectes : fines, linéaires, groupées ; bénignes : grossières
 ~ Microcalcifications : inquiétantes ou non ?
 ~ Trie ces calcifications du sein.
+~ Grains blancs à la mammographie : range-les selon le risque de cancer.
 
 @ r61-sein-w-mammo-homme
 = Homme, nodule rétroaréolaire dur, unilatéral : examen ? ⇒ Mammographie et échographie
 ~ Homme avec une boule dure derrière le mamelon : que demander ?
 ~ Suspicion de cancer du sein chez l’homme : quel bilan ?
 - Échographie testiculaire seule / IRM cérébrale
+~ Masse excentrée du sein d’un homme de 67 ans : quel couple d’examens ?
 
 @ r61-sein-w-mammo-vf
 = Indications de la mammographie : vrai ou faux ? ⇒ Surveillance annuelle après cancer traité
@@ -6193,12 +6221,14 @@ x Le tamoxifène protège de la phlébite ⇄ Le tamoxifène augmente le risque 
 ~ Quelle information l’architecture du tissu apporte-t-elle ?
 ~ Cytologie « cellules malignes » : quelle question reste sans carotte tissulaire ?
 - Âge de la tumeur / Présence de lait / Origine osseuse
+~ Aiguille fine ou carotte : que dit la seconde sur la membrane basale ?
 
 @ r61-v70-312-104
 = Biopsie du sein : que poser à la fin si la lésion est petite ? ⇒ Un clip repère
 ~ Quel marqueur laisser au site prélevé ?
 ~ Nodule de 6 mm presque entièrement prélevé : que laisser en place ?
 - Une prothèse / Un stent / Une mèche
+~ Prélèvement sous stéréotaxie, foyer entièrement retiré : comment retrouver l’endroit ?
 
 @ r61-v70-312-11
 = Dépistage du sein : combien de cancers trouvés pour 1 000 femmes dépistées ? ⇒ Environ 8
@@ -6632,12 +6662,14 @@ x Le tamoxifène protège de la phlébite ⇄ Le tamoxifène augmente le risque 
 ~ Quelle conduite quand l’histologie contredit une image très suspecte ?
 ~ Lésion spiculée, prélèvement rendu « fibrose » : quelle suite ?
 - Antibiotiques / Dosage du CA 15-3 / Mammographie dans deux ans
+~ Discordance radio-histologique du sein : peut-on s’arrêter là, ou que faire ?
 
 @ r61-v70-312-76
 = Microbiopsie du sein : quel calibre d’aiguille utilise-t-on ? ⇒ 14 à 16 gauges
 ~ Quel diamètre permet d’obtenir une vraie carotte de tissu ?
 ~ Prélèvement échoguidé d’une masse ACR 4 : quel calibre préparer ?
 - 27 gauges / 21 gauges / 32 gauges
+~ Pistolet à microbiopsie mammaire : quelle taille de l’aiguille ?
 
 @ r61-v70-312-77
 = Écoulement sanglant unipore du mamelon : quelle lésion bénigne domine ? ⇒ Papillome intracanalaire
@@ -7944,12 +7976,14 @@ x Un prurit à l’eau l’écarte ⇄ Un prurit à l’eau est évocateur
 ~ Cou et visage gonflés chez un patient au gros médiastin : quelle urgence ?
 ~ Tumeur médiastinale qui comprime une grosse veine : quel tableau ?
 - Pneumothorax / Œdème de Quincke
+~ Lymphome, veines du cou turgescentes, visage violacé le matin : que reconnaître ?
 
 @ r61-lymph-w-urg2
 = Syndrome de lyse tumorale : anomalie biologique attendue ? ⇒ Hyperkaliémie
 ~ Chimiothérapie d’une grosse tumeur : quel ion monte dangereusement ?
 ~ Cellules tumorales détruites en masse : quelle anomalie menace le cœur ?
 - Hyponatrémie / Hypomagnésémie
+~ Rituximab et chimiothérapie d’un Burkitt : quelle anomalie ionique surveiller au scope ?
 
 @ r61-lymph-w-urg3
 = Lymphome de Burkitt à fort risque de lyse : prévention de l’hyperuricémie ? ⇒ Rasburicase
@@ -7963,6 +7997,7 @@ x Un prurit à l’eau l’écarte ⇄ Un prurit à l’eau est évocateur
 ~ Patient traité pour lymphome dont les jambes se paralysent : quelle urgence ?
 ~ Lymphome et perte de sensibilité sous un certain niveau : que craindre ?
 - Sclérose en plaques / Ischémie de jambe
+~ Lymphome, jambes faibles et rétention d’urine depuis hier : quelle urgence ?
 
 @ r61-lymph-x-ad1
 = Adénopathie évocatrice de lymphome : durée de persistance justifiant une biopsie ? ⇒ Plus de 4 à 6 semaines
@@ -8227,12 +8262,14 @@ x Le VIH ne se teste pas ⇄ Le VIH se teste
 ~ Quelle granulomatose peut donner une fausse image de lymphome au TEP ?
 ~ Ganglions médiastinaux fixant fort, biopsie : granulomes sans nécrose : cause ?
 - Lupus discoïde / Hémangiome / Lipomatose
+~ Ganglions hilaires fixant au TEP sans être malins : quelle granulomatose ?
 
 @ r61-v70-319-24
 = Lymphome de Hodgkin : combien de cures avant la TEP d’évaluation précoce ? ⇒ Deux
 ~ Après combien de cycles réévaluer la réponse métabolique d’un Hodgkin ?
 ~ Fille de 19 ans, ABVD ou BEACOPP débuté : après combien de cures la TEP ?
 - Quatre et demie / Douze / Huit
+~ TEP précoce du Hodgkin : à la fin de quelle cure la programmer ?
 
 @ r61-v70-319-25
 = Lymphome folliculaire : quel comportement des ganglions est classique ? ⇒ Ils grossissent et régressent
@@ -8258,12 +8295,14 @@ x Le VIH ne se teste pas ⇄ Le VIH se teste
 ~ Quel fixateur empêche la cytogénétique ?
 ~ Ganglion retiré, l’infirmière tend un seul flacon : quel produit éviter pour tout le prélèvement ?
 - Azote liquide / Milieu RPMI / Compresse humide
+~ Chirurgien qui retire un ganglion suspect : quel liquide interdit la culture cellulaire ?
 
 @ r61-v70-319-29
 = Translocation t(14;18) : quel lymphome ? ⇒ Folliculaire
 ~ Quel lymphome indolent porte cette anomalie ?
 ~ 61 ans, ganglions fluctuant depuis des années, BCL2 positif : quel lymphome ?
 - Burkitt / Marginal du MALT / Leucémie à tricholeucocytes
+~ BCL2 réarrangé avec les chaînes lourdes, évolution lente : quel lymphome ?
 
 # --- item 320 ---
 
@@ -8395,6 +8434,7 @@ x Le VIH ne se teste pas ⇄ Le VIH se teste
 ~ Myélome, calcium haut, rein très abîmé : quel médicament des os ?
 ~ Pas de bisphosphonate possible : que donner contre l’hypercalcémie ?
 - Tériparatide / Ranélate de strontium
+~ Myélome avec DFG à 15 : quel anti-RANKL utiliser ?
 
 @ r61-mye-q-cal2
 = Hypercalcémie sévère du myélome : vrai ou faux ? ⇒ Réhydrater d’abord
@@ -10499,6 +10539,7 @@ x On transfuse d’emblée une anémie bien tolérée ⇄ On traite d’abord la
 ~ Que préviennent les rayons appliqués à une poche destinée à un allogreffé ?
 ~ Autogreffe la semaine passée, culot « irradié » demandé : pour éviter quoi ?
 - Allergie / TRALI / Alloimmunisation
+~ Lymphocytes du donneur inactivés par rayons X : quel accident prévient-on ?
 
 @ r61-v70-329-38
 = Chirurgie hémorragique : en quoi consiste la récupération peropératoire de sang ? ⇒ Lavage et restitution des hématies
@@ -10908,6 +10949,7 @@ x Elles améliorent la mémoire ⇄ Elles peuvent troubler la mémoire
 ~ {Sertraline|Paroxétine|Escitalopram} depuis un mois, confus, sodium à {118-127} : pourquoi ?
 ~ Antidépresseur et natrémie basse : quel mécanisme ?
 - Perte digestive de sel / Insuffisance cardiaque
+~ Fluoxétine, natrémie à 122, urines concentrées : quel mécanisme ?
 
 @ r61-med-ov3-met1
 = Sous metformine, scanner injecté prévu, DFG à {31-44} mL/min : conduite ? ⇒ Suspendre la metformine
@@ -11564,6 +11606,7 @@ x Le sport augmente le besoin d’insuline ⇄ Le sport diminue le besoin d’in
 ~ Quel antidépresseur sérotoninergique impose un ECG chez le cardiaque ?
 ~ QTc à 490 ms sous antidépresseur : lequel est le suspect principal ?
 - Vortioxétine / Duloxétine / Miansérine
+~ Antidépresseur plafonné à 20 mg après 60 ans pour le cœur : lequel ?
 
 @ r61-v70-330-41
 = Quel antipsychotique fait le plus grossir ? ⇒ Olanzapine
@@ -11633,6 +11676,7 @@ x Le sport augmente le besoin d’insuline ⇄ Le sport diminue le besoin d’in
 ~ Quelle classe est inutile contre l’œdème des dihydropyridines ?
 ~ Chevilles gonflées depuis l’amlodipine, furosémide ajouté sans succès : quelle erreur ?
 - Surélever les jambes / Passer à un sartan / Prendre la dose le soir
+~ Vasodilatation artériolaire et chevilles enflées : quelle classe n’y change rien ?
 
 @ r61-v70-330-52
 = Néfopam : quel effet indésirable limite son usage chez l’homme âgé ? ⇒ Rétention d’urine
@@ -12385,6 +12429,7 @@ x On masse avec les deux mains chez le nourrisson ⇄ On masse avec les doigts o
 ~ Quel dispositif adapte l’énergie de l’appareil automatique ?
 ~ 4 ans, inconscient, DAE du gymnase : que cherche-t-on sur l’appareil ?
 - Son coupé / Alarme de température / Mode manuel à 360 J
+~ DAE adulte et enfant de cinq ans : quel accessoire demander ?
 
 @ r61-v70-331-35
 = Enfant : quel pourcentage survit à un arrêt cardiaque extra-hospitalier ? ⇒ 5 à 10 %
@@ -12424,6 +12469,7 @@ x On masse avec les deux mains chez le nourrisson ⇄ On masse avec les doigts o
 ~ Quand injecter l’adrénaline si le rythme n’est pas choquable ?
 ~ 6 ans, tracé plat, cathéter intra-osseux en place : quand injecter ?
 - Jamais / Au bout d’une heure / À la reprise du pouls
+~ Rythme non choquable en pédiatrie : attendre deux cycles, ou quel délai ?
 
 @ r61-v70-331-41
 = France : combien d’arrêts cardiaques extrahospitaliers par an ? ⇒ ≈ 46 000
@@ -12436,6 +12482,7 @@ x On masse avec les deux mains chez le nourrisson ⇄ On masse avec les doigts o
 ~ Après combien de minutes sans massage l’espoir est-il faible ?
 ~ Retrouvé après un quart d’heure sans témoin actif : quel seuil est dépassé ?
 - 45 minutes / 90 secondes / 1 heure
+~ Durée sans massage avant l’arrivée des secours : quel cap est critique ?
 
 @ r61-v70-331-43
 = Défibrillateur : quel rythme ne se choque pas ? ⇒ Asystole
@@ -12472,6 +12519,7 @@ x On masse avec les deux mains chez le nourrisson ⇄ On masse avec les doigts o
 ~ Combien de microgrammes par kilo injecter ?
 ~ 5 ans, 20 kg, asystolie, voie tibiale posée : quelle dose par kilo ?
 - 50 µg/kg / 5 mg/kg / 500 µg/kg
+~ Seringue d’adrénaline pédiatrique : combien par kilo de poids ?
 
 # --- item 332 ---
 
@@ -12844,6 +12892,7 @@ x Une diurèse normale est la règle ⇄ Une oligurie est fréquente
 ~ Quelle protéine de la coagulation remplacer tôt dans l’hémorragie ?
 ~ Hémorragie de la délivrance, caillots fragiles : quel dosage urgent ?
 - Antithrombine / Facteur XII / Protéine S
+~ Polytraumatisé qui saigne : quel dosage passe d’abord sous 1,5 g/L ?
 
 @ r61-v70-332-10
 = Anaphylaxie : quel dosage confirme la dégranulation des mastocytes ? ⇒ Tryptase
@@ -13553,6 +13602,7 @@ x On assoit le blessé pour l’examiner ⇄ On garde le blessé allongé, tête
 ~ Il a cogné sa tête et prend un AOD : que faire ?
 ~ Bosse et anticoagulant, examen normal : quelle décision ?
 - Doppler du cou / Aspirine
+~ Chute de sa hauteur, apixaban, Glasgow 15 : rentrer chez lui ou autre décision ?
 
 @ r61-tc-w-susp
 = Ecchymose rétro-auriculaire après traumatisme crânien : lésion suspectée ? ⇒ Fracture du rocher
@@ -15067,6 +15117,7 @@ x La vision est perdue d’emblée ⇄ La vision est en général conservée
 ~ Combien de temps attacher une incisive replacée dans son alvéole ?
 ~ Incisive replacée hier aux urgences, fil collé aux voisines : quand l’ôter ?
 - 2 jours / 8 mois / 6 mois
+~ Luxation dentaire totale réimplantée : durée de l’attelle souple ?
 
 @ r61-v70-335-50
 = Fracture de mandibule : quel cliché de débrouillage ? ⇒ Panoramique dentaire
@@ -15789,18 +15840,21 @@ x Les médicaments sont rarement en cause ⇄ Les médicaments sont souvent en c
 ~ Buveur dénutri à perfuser avec du glucose : que donner d’abord ?
 ~ Prévenir un Gayet-Wernicke : quelle vitamine avant le sucre ?
 - Vitamine C / Vitamine D
+~ Ampoule IV avant la perfusion de G5 % d’un buveur : laquelle ?
 
 @ r61-tox-ov3-co1
 = Céphalées, {chaudière ancienne|chauffage d’appoint au gaz|poêle à charbon}, SpO2 à {97-100} % : dosage clé ? ⇒ Carboxyhémoglobine
 ~ SpO2 parfaite mais mal de tête près d’un {poêle|chauffage au gaz} : que doser ?
 ~ Quel dosage démasque une intoxication que l’oxymètre rate ?
 - Alcoolémie / Bicarbonates
+~ Toute la famille vomit sans fièvre un soir d’hiver : quel dosage sanguin ?
 
 @ r61-tox-ov3-co2
 = Intoxication au monoxyde de carbone : valeur affichée par l’oxymètre de pouls standard ? ⇒ Faussement normale
 ~ Que montre l’oxymètre du doigt en cas de CO ?
 ~ SpO2 et monoxyde de carbone : que penser du chiffre ?
 - Très variable d’un doigt à l’autre / Basse dès 5 % d’HbCO
+~ Oxymètre à 99 % chez un intoxiqué au CO : quelle fiabilité ?
 
 @ r61-tox-ov3-coc1
 = Cocaïne, douleur thoracique, HTA, tachycardie : classe à éviter ? ⇒ Bêtabloquants
@@ -16824,6 +16878,7 @@ x Parler du suicide donne l’idée ⇄ Parler du suicide ne donne pas l’idée
 ~ Quelle fraction de contamination enlève-t-on avec les vêtements ?
 ~ File de victimes, douche pas encore prête : combien gagne-t-on déjà ?
 - Environ 5 % / Environ 50 % / Environ 20 %
+~ Victime d’un agent chimique, vêtements retirés : quel gain de décontamination ?
 
 @ r61-v70-337-65
 = Enfant ayant avalé une dosette de lessive : quel risque principal ? ⇒ Mousse et inhalation
@@ -16836,24 +16891,28 @@ x Parler du suicide donne l’idée ⇄ Parler du suicide ne donne pas l’idée
 ~ Quel élément du chicha dégage du monoxyde de carbone ?
 ~ Étudiante, syncope après deux heures de chicha : quelle source ?
 - Filtre / Mélasse froide / Colorant
+~ Chicha en salle fermée : qu’est-ce qui se consume et intoxique ?
 
 @ r61-v70-337-67
 = Alcoolémie d’un adolescent en coma : pourquoi le taux renseigne-t-il mal ? ⇒ Tolérance variable
 ~ Quelle raison rend l’éthanolémie peu prédictive de la gravité ?
 ~ 2,1 g/L : l’un parle, l’autre dort profondément. Quelle raison ?
 - Interférence du sucre / Erreur du tube / Effet du froid
+~ Même alcoolémie, deux tableaux différents : comment l’expliquer ?
 
 @ r61-v70-337-68
 = Afflux de victimes chimiques : quel tri séparer à l’entrée de l’hôpital ? ⇒ Contaminés et non contaminés
 ~ Quelle séparation organiser avant l’accueil aux urgences ?
 ~ Autocars de victimes après une explosion d’usine : quel premier tri ?
 - Couchés et assis / Pompiers et civils / Fumeurs et non-fumeurs
+~ Accident industriel : en quels deux groupes répartir les victimes à la porte ?
 
 @ r61-v70-337-69
 = Attaque chimique : odeur d’amande amère, coma, lactates à 14 : quel toxique ? ⇒ Cyanure
 ~ Quel poison cellulaire bloque la chaîne respiratoire ?
 ~ Atelier de galvanoplastie, trois ouvriers inconscients en minutes : quel toxique ?
 - Ammoniac / Phosgène / Soufre
+~ Fumées d’incendie, collapsus et lactates très hauts : quel poison mitochondrial ?
 
 @ r61-v70-337-70
 = Un seul comprimé peut tuer un enfant de 2 ans : quelle classe cardiologique ? ⇒ Inhibiteur calcique
@@ -16918,6 +16977,7 @@ x Parler du suicide donne l’idée ⇄ Parler du suicide ne donne pas l’idée
 ~ Quel tableau provoquent les psychostimulants ?
 ~ Soirée, PA 190/110, pupilles larges, trempé de sueur : quel toxidrome ?
 - Anticholinergique / Extrapyramidal / Myorelaxant
+~ Cocaïne et amphétamines : quel syndrome partagent-elles ?
 
 @ r61-v70-337-80
 = Intoxication à l’aspirine : quel trouble acide-base mixte de l’adulte ? ⇒ Alcalose respiratoire, acidose métabolique
@@ -16956,12 +17016,14 @@ x Parler du suicide donne l’idée ⇄ Parler du suicide ne donne pas l’idée
 ~ Quel noyau gris souffre de cette hypoxie ?
 ~ Coma dans un garage, IRM : hypersignaux symétriques profonds. Quel noyau ?
 - Cervelet / Bulbe / Occiput
+~ Séquelle d’hypoxie au CO : quel noyau profond est bilatéralement anormal ?
 
 @ r61-v70-337-86
 = CO : à quelle protéine se fixe-t-il plus fort que l’oxygène ? ⇒ Hémoglobine
 ~ Sur quelle molécule du globule rouge ce gaz se lie-t-il ?
 ~ Chaudière défectueuse, famille endormie : quelle protéine le gaz bloque-t-il ?
 - Collagène / Transferrine / Kératine
+~ Affinité du CO 200 fois supérieure à celle de l’O2 : pour quelle molécule ?
 
 @ r61-v70-337-87
 = Ivresse chez un mineur : quelle durée minimale d’hospitalisation ? ⇒ 24 heures
@@ -20163,6 +20225,7 @@ x Elle remplace le traitement de l’anévrisme ⇄ L’anévrisme doit être tr
 ~ Quelle évolution attendre d’un saignement limité autour du mésencéphale ?
 ~ Céphalée brutale, sang autour du tronc, aucun anévrisme deux fois : quel avenir ?
 - Coma prolongé / Épilepsie constante / Paraplégie
+~ Sang devant le tronc cérébral, angiographies négatives : quel pronostic annoncer ?
 
 @ r61-v70-341-24
 = Hémorragie méningée : quel antalgique éviter ? ⇒ Aspirine
@@ -20511,6 +20574,7 @@ x Elle remplace le traitement de l’anévrisme ⇄ L’anévrisme doit être tr
 ~ Coronarien qui perd connaissance couché : que faire ?
 ~ Syncope allongé chez un patient qui a fait un infarctus : quelle décision ?
 - Consultation dans trois mois / Bas de contention et sortie
+~ Stent ancien, malaise complet au lit : où passera-t-il la nuit ?
 
 @ r61-syn-ov3-sino1
 = Syncopes en se rasant ou en tournant la tête : mécanisme ? ⇒ Hypersensibilité sinocarotidienne
@@ -21157,12 +21221,14 @@ x Un scanner cérébral est souvent utile ⇄ Le scanner cérébral est rarement
 ~ Quelle constatation du sommeil est normale chez un jeune entraîné ?
 ~ Coureur de 22 ans, aucun malaise, Holter de nuit : que peut-on négliger ?
 - Torsade de pointes / FA rapide / Pause de 5 secondes
+~ Pouls lent en plein sommeil chez un coureur de fond : quel tracé accepter ?
 
 @ r61-v70-342-30
 = Syncope et onde epsilon à l’ECG : quelle maladie suspecter ? ⇒ Cardiopathie arythmogène du VD
 ~ Quelle maladie du ventricule droit donne une petite encoche après le QRS ?
 ~ Cycliste de 24 ans, syncope, T négatives en V1-V3 : quelle maladie ?
 - Embolie pulmonaire / Wolff-Parkinson-White / QT court
+~ Postexcitation tardive en V1 et infiltration graisseuse du myocarde : quel diagnostic ?
 
 @ r61-v70-342-31
 = Syncopes rares et inexpliquées, ECG normal : quel enregistreur proposer ? ⇒ Holter implantable
@@ -21202,6 +21268,7 @@ x Un scanner cérébral est souvent utile ⇄ Le scanner cérébral est rarement
 ~ Quel terme désigne un dérobement des jambes sans perte de connaissance ?
 ~ 65 ans, tombe en marchant, se souvient de tout, sans vertige : quel nom ?
 - Cataplexie d’émotion / Ictus / Absence
+~ Chute sans malaise ni prodrome, relevé immédiat : quel terme ?
 
 @ r61-v70-342-37
 = Syncope, PR court et QRS empâté au début : quel syndrome ? ⇒ Wolff-Parkinson-White
@@ -21260,6 +21327,7 @@ x Un scanner cérébral est souvent utile ⇄ Le scanner cérébral est rarement
 ~ Quel caractère de la perte de connaissance est inquiétant ?
 ~ 60 ans, ancien infarctus, tombe « d’un coup » : quel élément alerte ?
 - Vue d’une piqûre / Réveil par la toux / Bouffées de chaleur
+~ Chez un cardiaque, quelle histoire de malaise oriente vers une arythmie grave ?
 
 @ r61-v70-342-46
 = Syncope : quel bloc à l’ECG justifie une pose de pacemaker en urgence ? ⇒ BAV II de type Mobitz II
@@ -23201,6 +23269,7 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 ~ Quel médicament réduit les spasmes du syndrome de West ?
 ~ Salves de flexions à 6 mois, régression : quelle molécule débuter ?
 - Gabapentine / Phénobarbital / Lacosamide
+~ Hypsarythmie et sclérose tubéreuse : quelle molécule surveillée par le champ visuel ?
 
 @ r61-v70-346-06
 = Crise fébrile avant six mois : quel examen est systématique ? ⇒ Ponction lombaire
@@ -23213,6 +23282,7 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 ~ Quelle épilepsie focale bénigne touche la face pendant le sommeil ?
 ~ Garçon réveillé, salive, ne peut plus parler, tout conscient : quelle épilepsie ?
 - Syndrome de West / Dravet / Rasmussen
+~ EEG de sommeil d’un écolier, crises de l’hémiface : quel syndrome électroclinique ?
 
 @ r61-v70-346-08
 = Crise fébrile à 14 mois, fontanelle normale, bon état : quel bilan ? ⇒ Aucun
@@ -23243,6 +23313,7 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 ~ Quelle manœuvre au cabinet provoque une absence épileptique ?
 ~ « Il est dans la lune vingt fois par jour » dit l’institutrice : que lui faire faire ?
 - Station debout / Percussion du genou / Fixation du nez
+~ Souffler sur un moulinet trois minutes : comment s’appelle cette épreuve ?
 
 @ r61-v70-346-13
 = Convulsion apyrétique d’un nourrisson nourri de biberons dilués : quelle cause ? ⇒ Hyponatrémie
@@ -23256,6 +23327,7 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 ~ Quel antiépileptique injecter si midazolam puis clonazépam échouent ?
 ~ 3 ans, convulse depuis 20 minutes malgré deux doses : que perfuser ?
 - Hydroxyzine / Éthosuximide / Vitamine C
+~ État de mal infantile, phénytoïne contre-indiquée : quelle autre perfusion ?
 
 @ r61-v70-346-15
 = Convulsion fébrile et purpura : quel geste avant la ponction lombaire ? ⇒ Injecter la ceftriaxone
@@ -24938,6 +25010,7 @@ x Tout abcès simple est hospitalisé ⇄ Un abcès simple se soigne en ambulato
 ~ Quelle infection virale imite un panaris ?
 ~ Dentiste, pulpe douloureuse, bouquet de vésicules : quelle origine ?
 - Bactérien / Allergique / Parasitaire
+~ Doigt douloureux sans pus, cellules géantes au Tzanck : quelle origine ?
 
 @ r61-v70-349-22
 = Infection cutanée : quel seuil de tension alerte au domicile ? ⇒ Systolique < 100 mmHg
@@ -25701,18 +25774,21 @@ x Un écho-Doppler est fait d’emblée ⇄ Un écho-Doppler se fait si une phl�
 ~ Quels germes trouve-t-on dans une forme post-chirurgicale abdominale ?
 ~ Diabétique, odeur fétide, crépitation de la paroi abdominale : quelle flore ?
 - Pseudomonas exclusif / Virale / Pneumocoque
+~ Gangrène de Fournier : une seule bactérie ou autre flore ?
 
 @ r61-v70-350-39
 = Test du doigt au bloc : que constate-t-on dans une fasciite ? ⇒ Décollement sans résistance
 ~ Que montre l’exploration des plans au doigt ?
 ~ Incision exploratrice de cuisse, peu de saignement : que sent le doigt ?
 - Calcifications / Adhérences solides / Kyste
+~ Aponévrose nécrosée : comment le doigt progresse-t-il entre les plans ?
 
 @ r61-v70-350-40
 = Fasciite nécrosante à streptocoque A avec choc : quel traitement adjuvant discuter ? ⇒ Immunoglobulines IV
 ~ Quel produit du plasma ajouter à la clindamycine ?
 ~ Débridement fait, noradrénaline en hausse, éruption scarlatiniforme : que discuter ?
 - Plasmaphérèse / Interféron / Vaccin
+~ Choc toxique streptococcique : quel dérivé sanguin neutralise les toxines ?
 
 @ r61-v70-350-41
 = Bébé à la jambe rouge, chaude, gonflée et pseudo-paralysée : quelle infection ? ⇒ Ostéomyélite aiguë
@@ -33289,12 +33365,14 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ « Choléra pancréatique » : quelle tumeur endocrine ?
 ~ Selles liquides de 5 L par jour et potassium à 2 mmol/L : quelle tumeur ?
 - Gastrinome / Cystadénome mucineux / Adénocarcinome canalaire
+~ Verner-Morrison : quelle tumeur neuroendocrine ?
 
 @ r61-v71-308-06
 = Diabète et érythème nécrolytique migrateur : quelle tumeur du pancréas ? ⇒ Glucagonome
 ~ Éruption érosive migratrice, diabète et maigreur : quelle tumeur endocrine ?
 ~ Quelle tumeur du pancréas donne une dermatose érosive caractéristique ?
 - Cystadénome séreux / Phéochromocytome / Somatotrope
+~ Tumeur des cellules alpha des îlots : quel nom ?
 
 @ r61-v71-308-07
 = Triade de Whipple de l’insulinome : signes, glycémie basse, et quoi d’autre ? ⇒ Correction par le sucre
@@ -33393,6 +33471,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Angiœdème bradykinique grave : quel antagoniste du récepteur B2 ?
 ~ Œdème laryngé sans urticaire, C4 bas : que donner en sous-cutané ?
 - Héparine / Anti-IgE / Glucagon
+~ Firazyr en seringue préremplie : quelle molécule contient-il ?
 
 @ r61-v71-339-01
 = Syndrome coronarien aigu : quelle dose de charge d’aspirine IV ? ⇒ 250 mg
@@ -33777,6 +33856,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quelle enquête s’appuie sur les autopsies et les experts toxicologues : que compte-t-elle ?
 ~ Homme trouvé mort, méthadone et cocaïne à l’autopsie : que recense l’enquête concernée ?
 - Accidents de la route / Saisies douanières / Grossesses exposées
+~ Toxicologues et médecins légistes : quels événements déclarent-ils à DRAMES ?
 
 @ r61-v71-311-03
 = Quel facteur de risque vasculaire favorise aussi le cancer du rein ? ⇒ Hypertension artérielle
@@ -33951,12 +34031,14 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel réseau repère les médicaments les plus demandés sur de fausses ordonnances ?
 ~ Tampon volé, ordonnance de codéine imitée : quel réseau d’observation ?
 - ESCAPAD / OSCOUR / SOPHIA
+~ Pharmacien face à une ordonnance falsifiée : à quelle enquête la signaler ?
 
 @ r61-v71-325-09
 = Analyses toxicologiques des morts par overdose : quelle enquête les rassemble ? ⇒ DRAMES
 ~ Quel registre suit les décès en relation avec l’abus de drogues ?
 ~ Expert toxicologue déclarant une overdose mortelle à la cocaïne : quelle enquête ?
 - SOPHIA / ESCAPAD / Sentinelles
+~ Sigle de l’enquête sur les morts par stupéfiants : lequel ?
 
 @ r61-v71-334-04
 = Père demandant « une radio du crâne » après une chute : quelle réponse ? ⇒ Aucune utilité
@@ -34039,6 +34121,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel nom porte le dérobement subit des jambes, conscience gardée ?
 ~ Femme de 60 ans, genoux écorchés trois fois, se souvient de tout : quel nom ?
 - Lipothymie / Cataplexie / Absence
+~ Genoux qui lâchent d’un coup en marchant, conscience intacte : comment dit-on ?
 
 @ r61-v71-335-05
 = Enfant, œil blanc, regard bloqué vers le haut, vomissements : quel délai opératoire ? ⇒ En urgence
@@ -34075,12 +34158,14 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Que voit-on aux deux jambes quand un thrombus tumoral bouche la cave ?
 ~ Cancer du rein droit, veines dilatées sur le ventre : quel signe aux jambes ?
 - Ulcères / Claudication / Crampes nocturnes
+~ Thrombus cave d’origine rénale : que montrent les membres inférieurs ?
 
 @ r61-v71-311-09
 = Polyglobulie d’un cancer du rein : quelle substance la tumeur sécrète-t-elle ? ⇒ Érythropoïétine
 ~ Quelle hormone rénale stimule la moelle en excès ?
 ~ Hématocrite à 60 %, saturation normale, EPO très haute : que sécrète la tumeur ?
 - Aldostérone / Cortisol / Vitamine D
+~ Polyglobulie avec image rénale : quelle cytokine circule en excès ?
 
 @ r61-v71-311-10
 = Calcémie à 3,1 mmol/L sans métastase osseuse, cancer du rein : quel mécanisme ? ⇒ Sécrétion de PTHrp
@@ -34094,6 +34179,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quelle maladie porte le nom du gène inactivé dans les cellules claires ?
 ~ Père opéré du cervelet, fille de 30 ans, trois tumeurs rénales : quelle maladie ?
 - Syndrome de Li-Fraumeni / Syndrome de Marfan / Maladie de Wilson
+~ Hémangioblastome du cervelet et reins tumoraux chez un même sujet : quelle maladie ?
 
 @ r61-v71-311-12
 = Sang présent dans les trois verres : quel type d’hématurie, évoquant le rein ? ⇒ Totale
@@ -34126,24 +34212,28 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quelle tumeur de l’adulte se révèle volontiers par une fièvre prolongée ?
 ~ Homme de 60 ans, 38,5 °C chaque soir, hémocultures stériles, microhématurie : quel cancer ?
 - Cancer de la peau / Cancer du sein / Cancer de la vessie
+~ Fièvre au long cours et hématurie à la bandelette : quelle tumeur chercher ?
 
 @ r61-v71-311-17
 = Métastase osseuse rénale à la radiographie : quel aspect ? ⇒ Lytique et soufflant
 ~ À quoi ressemble l’os envahi par une tumeur rénale ?
 ~ Fracture de l’humérus sur os fragilisé, tumeur du rein connue : quel aspect ?
 - Marbré / En bois mort / Épaissi
+~ Métastase d’un cancer rénal dans une côte : image condensante ou autre ?
 
 @ r61-v71-311-18
 = Hypertension apparue avec une tumeur du rein, kaliémie basse : quelle hormone ? ⇒ Rénine
 ~ Quelle enzyme rénale en excès fait monter la tension ?
 ~ Femme de 48 ans, tension à 190, masse du rein, potassium à 3 : quelle hormone ?
 - Calcitriol / Ocytocine / Mélatonine
+~ Tumeur rénale et hyperaldostéronisme secondaire : quelle sécrétion en excès ?
 
 @ r61-v71-311-19
 = Tumeur rénale de 9 cm sans envahissement : quel stade T ? ⇒ T2
 ~ Quel stade dépasse 7 cm sans sortir du rein ?
 ~ Masse de 85 mm du pôle supérieur, veine et graisse libres : quel stade ?
 - T1a / T3b / T3c
+~ Cancer du rein de 80 mm confiné à l’organe : quel T ?
 
 @ r61-v71-311-20
 = Bourgeon tumoral dans la veine rénale, cave libre : quel stade T ? ⇒ T3a
@@ -34164,6 +34254,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel cancer urologique récidive parfois plus de dix ans après ?
 ~ Nodule de la thyroïde à cellules claires, néphrectomie en 2009 : quelle origine ?
 - Cancer de la prostate / Cancer de l’ovaire / Cancer de l’anus
+~ Métastase tardive à cytoplasme clair dans la thyroïde : quelle tumeur primitive ?
 
 @ r61-v71-311-23
 = Carcinome rénal le plus fréquent : de quel segment du néphron vient-il ? ⇒ Tube proximal
@@ -34177,6 +34268,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel type de carcinome rénal est lié au gène MET ?
 ~ Dialysé, deux petites tumeurs peu rehaussées : quel type probable ?
 - Urothélial / Neuroendocrine / Épidermoïde
+~ Histiocytes spumeux, corps psammomateux dans une tumeur rénale : quel type ?
 
 @ r61-v71-311-25
 = Masse du flanc découverte au bain à 3 ans : quelle tumeur du rein ? ⇒ Néphroblastome
@@ -34189,6 +34281,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Que provoque la rupture d’un angiomyolipome de 6 cm ?
 ~ Femme enceinte, tumeur graisseuse du rein connue, malaise, flanc tendu : quelle complication ?
 - Infarctus rénal / Péritonite / Uropathie obstructive
+~ Bourneville, flanc douloureux et collapsus : que montre le scanner ?
 
 @ r61-v71-340-17
 = Quel facteur explique à lui seul près d’un AVC sur deux ? ⇒ HTA
@@ -34387,6 +34480,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Comment nomme-t-on la rechute neurologique après un intervalle libre ?
 ~ Sorti guéri du caisson, perdu et rigide un mois plus tard : quel syndrome ?
 - Syndrome des loges / Syndrome cérébelleux aigu / Syndrome de Guillain-Barré
+~ Troubles cognitifs retardés après le CO : quel nom porte ce tableau ?
 
 @ r61-v71-337-13
 = Combien d’heures d’oxygène au masque reçoit un intoxiqué au CO ? ⇒ 12 heures
@@ -34727,6 +34821,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ À partir de quel diamètre un cancer rénal limité est-il T2 ?
 ~ Tumeur de 8,5 cm contenue dans le rein : quelle limite est dépassée ?
 - 1 cm / 3 cm / 20 cm
+~ T1b ou T2 : quelle limite de taille pour le rein ?
 
 @ r61-v71-311-34
 = Quelle circonstance révèle plus de la moitié des cancers du rein ? ⇒ Par hasard
@@ -34740,6 +34835,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Combien de temps après la chirurgie un cancer du rein peut-il métastaser ?
 ~ Nodule du pancréas hypervasculaire, rein retiré en 2012 : quel délai est possible ?
 - Trois mois au plus / Dix-huit mois au plus / Trois ans au plus
+~ Rechutes tardives du cancer rénal : après combien de temps en voit-on encore ?
 
 @ r61-v71-348-06
 = Anurie et calcul d’un seul côté : quelle anatomie suspecter ? ⇒ Rein unique
@@ -35287,6 +35383,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Pourquoi irradier le sang destiné à un greffé de moelle ?
 ~ Allogreffe de moelle, poche étiquetée « irradiée » : quelle réaction veut-on éviter ?
 - Allergie au plasma / Choc septique / Œdème de surcharge
+~ Culot irradié pour immunodéprimé profond : quel risque baisse ?
 
 @ r61-v71-337-23
 = Quel toxidrome donne pupilles larges, sueurs et HTA ? ⇒ Adrénergique
@@ -35917,6 +36014,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel constat rend positif le test du doigt ?
 ~ Incision de 2 cm sur la cuisse, liquide « eau de vaisselle » : que sent le doigt ?
 - Pus franc / Battement artériel / Nodule calcifié
+~ Exploration sous anesthésie d’une jambe nécrotique : que ressent l’index du chirurgien ?
 
 @ r61-v71-350-13
 = Où siège la fasciite née d’un abcès anal ? ⇒ Périnée
