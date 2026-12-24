@@ -715,6 +715,7 @@ x Les gants dispensent de se frotter les mains ⇄ On se frotte les mains après
 ~ Quelle dimension de la qualité mesure la facilité à obtenir un soin ?
 ~ Service injoignable, rendez-vous à 9 mois : quelle dimension est défaillante ?
 - Continuité / Efficacité / Sécurité
+~ Aucun créneau avant six mois, standard saturé : quelle dimension de la qualité souffre ?
 
 @ r61-v70-004-14
 = Modèle du fromage suisse : que représentent les trous ? ⇒ Défenses défaillantes
@@ -735,6 +736,7 @@ x Les gants dispensent de se frotter les mains ⇄ On se frotte les mains après
 ~ Quel habillage exige l’abord d’une veine centrale ?
 ~ Interne prêt à piquer une veine jugulaire : que doit-il porter ?
 - Lunettes seules / Tablier plastique / Blouse de service
+~ Voie fémorale centrale à poser au lit : que revêtir avant le champ ?
 
 @ r61-v70-004-17
 = Détersion d’une peau saine avant chirurgie : quand la faire ? ⇒ En cas de souillure visible
@@ -754,6 +756,7 @@ x Les gants dispensent de se frotter les mains ⇄ On se frotte les mains après
 ~ Quel étalon sert de base à un audit de pratiques ?
 ~ Audit de l’antibioprophylaxie au bloc : à quoi compare-t-on les dossiers ?
 - À la presse / À l’activité / Aux plaintes
+~ Audit des prescriptions d’antalgiques : par rapport à quoi juge-t-on l’écart ?
 
 @ r61-v70-004-20
 = Groupe de pairs : qui y présente ses cas ? ⇒ Des médecins de même spécialité
@@ -1179,6 +1182,7 @@ x La perte d’indépendance supprime le droit de refuser un soin ⇄ Le droit d
 ~ Patiente de {15-17} ans : « ne dites rien à mes parents ». Que dit la loi ?
 ~ Soin nécessaire, mineure qui veut le secret : que répondre ?
 - Prévenir les parents après le soin / Demander l’autorisation du juge
+~ 16 ans, traitement nécessaire, parents tenus à l’écart à sa demande : à quelle condition ?
 
 @ r61-droi-v-refus
 = Refus de soins par un patient : vrai ou faux ? ⇒ Respecté, informé, tracé
@@ -1200,6 +1204,7 @@ x La famille peut imposer le soin à un majeur capable ⇄ La famille ne peut pa
 ~ Quelles qualités doit avoir l’accord d’un patient à un soin ?
 ~ Quand l’accord d’un patient à un soin est-il valable ?
 - Donné une fois pour toutes / Recueilli devant deux témoins
+~ Accord arraché par la peur, sans explication : quelles deux qualités lui manquent ?
 
 @ r61-droi-w-da
 = Directives anticipées : valeur pour le médecin ? ⇒ Elles s’imposent, sauf exceptions
@@ -2886,18 +2891,21 @@ x Le consentement donné une fois vaut pour la suite ⇄ Le consentement se rede
 ~ Femme sous emprise, danger vital immédiat, refus de porter plainte : que permet la loi ?
 ~ Violences conjugales, danger immédiat et emprise : le médecin peut-il signaler sans accord ?
 - Réservé aux mineurs / Soumis à l’accord de l’Ordre
+~ Menaces avec un couteau, emprise, plainte refusée : que peut faire le médecin ?
 
 @ r61-vio-w-dep-grossesse
 = Période à risque de début ou d’aggravation des violences conjugales ? ⇒ Grossesse
 ~ Violences conjugales : à quel moment de la vie faut-il redoubler de vigilance ?
 ~ Quel événement de vie favorise l’apparition de violences dans le couple ?
 - Départ des enfants / Premier emploi
+~ Violences qui débutent ou s’aggravent : quelle période de la vie d’une femme guetter ?
 
 @ r61-vio-w-dep-question
 = Repérage des violences conjugales selon la HAS : chez quelles patientes ? ⇒ Chez chaque patiente
 ~ HAS : à qui poser la question des violences conjugales ?
 ~ Questionnement sur les violences conjugales : quelle population cibler ?
 - Femmes enceintes uniquement / Femmes de moins de 30 ans
+~ « Avez-vous déjà eu peur de votre partenaire ? » : à qui le demander ?
 
 @ r61-vio-w-instit-discri
 = Cabinet refusant les patients bénéficiaires de la complémentaire santé solidaire : qualification ? ⇒ Refus de soins discriminatoire
@@ -3155,12 +3163,14 @@ x Le médecin doit prouver les faits ⇄ Le médecin rapporte ce qu’il voit et
 ~ Pendant combien de temps une victime majeure de viol peut-elle porter plainte ?
 ~ Passé quel délai un viol sur adulte n’est-il plus poursuivi ?
 - 1 an / 15 ans / 30 ans
+~ Violée à 30 ans en 2015 : pendant combien de temps la plainte est-elle possible ?
 
 @ r61-v70-012-21
 = Agression sexuelle sur une personne majeure : délai de prescription ? ⇒ 6 ans
 ~ Combien de temps une victime majeure d’attouchements peut-elle porter plainte ?
 ~ Passé quel délai une agression sexuelle sur adulte n’est-elle plus poursuivie ?
 - 2 ans / 10 ans / 30 ans
+~ Attouchements subis à 40 ans, sans pénétration : quel délai pour porter plainte ?
 
 @ r61-v70-012-22
 = Fillette victime d’agression : quelle position pour l’examen génital ? ⇒ Sur le dos, en grenouille
@@ -3207,6 +3217,7 @@ x Le médecin doit prouver les faits ⇄ Le médecin rapporte ce qu’il voit et
 ~ Contre quelle hépatite vaccine-t-on après une agression sexuelle ?
 ~ Agressée hier, jamais vaccinée : quel virus du foie prévenir par injection ?
 - Hépatite alcoolique / Hépatite auto-immune / Hépatite G
+~ Kit d’urgence après un viol, sérologie négative : quel vaccin ajouter ?
 
 @ r61-v70-012-29
 = Certificat après agression sexuelle : quelle mention est interdite ? ⇒ « Viol confirmé »
@@ -3694,6 +3705,7 @@ x Un signalement de bonne foi expose à une sanction ⇄ Un signalement de bonne
 ~ Victime d’agression sexuelle : que doit viser le médecin d’abord ?
 ~ Rôle du soignant après un viol : quelle priorité ?
 - Prévenir la famille / Dater l’agression au jour près
+~ Au-delà des preuves, que doit éviter le traitement donné après un viol ?
 
 @ r61-vsx-w-psy
 = Après un viol, reviviscences et évitement au-delà d’un mois : diagnostic ? ⇒ Trouble de stress post-traumatique
@@ -3740,12 +3752,14 @@ x Un signalement de bonne foi expose à une sanction ⇄ Un signalement de bonne
 ~ Viol conjugal, emprise et danger immédiat : peut-on signaler contre l’avis de la victime ?
 ~ Majeure sous emprise en danger immédiat : le signalement sans accord est-il permis ?
 - Seulement si elle est enceinte / Uniquement avec l’accord d’un proche
+~ Viol conjugal, couteau sorti ce soir, emprise : écrire au procureur sans son aval ?
 
 @ r61-vsx-w-sig-min
 = Violences sexuelles sur mineur : accord nécessaire pour signaler au procureur ? ⇒ Non
 ~ Faut-il un accord pour signaler au procureur un viol sur mineur ?
 ~ Mineur victime de violences sexuelles : le signalement exige-t-il un accord ?
 - Oui, celui du médecin traitant / Oui, celui du juge des enfants
+~ Fillette de 9 ans, agression révélée en consultation : attendre le feu vert des parents ?
 
 @ r61-vsx-x-ce1
 = Après une agression sexuelle : associe chaque contraception d’urgence à son délai maximal. ⇒ Lévonorgestrel : 72 h
@@ -4983,12 +4997,14 @@ x Un oncle peut signer seul ⇄ Il faut un titulaire de l’autorité parentale
 ~ Quel examen la loi impose-t-elle au début de l’hospitalisation contrainte ?
 ~ Admis cette nuit à la demande de sa mère : quel examen avant demain ?
 - Un électrochoc / Une ponction lombaire / Un test de QI
+~ Agitation délirante, hospitalisée sous contrainte à minuit : que doit-elle avoir avant demain soir ?
 
 @ r61-v70-015-14
 = Péril imminent : quelle particularité de l’admission ? ⇒ Aucun tiers disponible
 ~ Quelle situation permet une admission sans demande d’un proche ?
 ~ Mélancolique suicidaire, famille injoignable : quelle condition ouvre cette procédure ?
 - Garde à vue / Avis d’un notaire / Ordre public troublé
+~ Danger vital, entourage introuvable : quelle particularité a l’admission en péril imminent ?
 
 @ r61-v70-015-15
 = OPP du parquet : quel service cherche le lieu d’accueil ? ⇒ Aide sociale à l’enfance
@@ -6984,6 +7000,7 @@ x Une échographie normale exclut toute malformation ⇄ Une échographie normal
 ~ Quel examen élimine un placenta bas inséré avant tout toucher ?
 ~ Saignement rouge à 31 SA, col non examiné : quel examen d’abord ?
 - Radiographie / Amnioscopie / Doppler rénal
+~ Caillots rouges sans douleur à 34 SA : que faire avant de poser les doigts ?
 
 @ r61-v70-024-08
 = Listériose de la femme enceinte : quelle durée d’amoxicilline ? ⇒ 3 à 4 semaines au total
@@ -7312,6 +7329,7 @@ x On l’utilise si la trompe est rompue ⇄ Une rupture impose la chirurgie
 ~ Hypotension et liquide jusqu’à Morison sur GEU : quelle décision ?
 ~ GEU avec hémopéritoine et hypotension : que faire ?
 - Transfert différé au lendemain / IRM pelvienne
+~ Trompe rompue, pouls à 130, liquide autour du foie : que décider ?
 
 @ r61-gu-ov3-seuil1
 = Utérus vide en endovaginale, hCG {2 500|3 500|5 000} UI/L : orientation ? ⇒ GEU
@@ -7527,6 +7545,7 @@ x Une GEU protège d’une autre GEU ⇄ Une GEU expose à une autre GEU
 ~ Suspicion de GEU : quelle image échographique traduit un hémopéritoine important ?
 ~ Quel aspect échographique signe un saignement abdominal massif sur GEU ?
 - Trompe non visible / Vessie peu remplie
+~ hCG positives, malaise, sonde sous-costale droite : que craint-on de voir ?
 
 @ r61-gu-w-urg-vf
 = Signes de gravité d’une GEU : vrai ou faux ? ⇒ Choc, défense, scapulalgie
@@ -8050,6 +8069,7 @@ x Une radiographie du thorax est interdite ⇄ Une radiographie du thorax reste 
 ~ Appendicite suspectée enceinte, échographie peu contributive : quelle imagerie ?
 ~ Grossesse et douleur en fosse iliaque droite : après l’échographie, quel examen ?
 - Lavement baryté / Scanner double injection systématique
+~ 26 SA, douleur à droite, échographie douteuse : quel examen sans rayons ni produit injecté ?
 
 @ r61-dage-w-urg1
 = Femme enceinte douloureuse : premier examen pour le fœtus ? ⇒ Rythme cardiaque fœtal
@@ -9138,12 +9158,14 @@ x Une manipulatrice radio est licenciée ⇄ Une manipulatrice radio change de p
 ~ Tirage, geignement, narines : quel score les compte ?
 ~ Quel score chiffre la lutte respiratoire d’un nouveau-né ?
 - Score de Bishop / Score EVENDOL
+~ Cinq signes cotés de 0 à 2 en salle de naissance : quel score ?
 
 @ r61-prem-w-detr
 = Nouveau-né : signe de lutte respiratoire du score de Silverman ? ⇒ Geignement expiratoire
 ~ Quel bruit fait un nouveau-né qui lutte pour respirer ?
 ~ Silverman : quel signe s’entend ?
 - Pleurs vigoureux / Ronchus
+~ Bébé de 34 SA, petite plainte à chaque souffle : quel item du Silverman ?
 
 @ r61-prem-w-inn
 = Infection bactérienne néonatale précoce : germe principal ? ⇒ Streptocoque du groupe B
@@ -9416,6 +9438,7 @@ x Une manipulatrice radio est licenciée ⇄ Une manipulatrice radio change de p
 ~ À combien de centimètres débute la phase active ?
 ~ Contractions régulières, col à 3 cm : à partir de quelle ouverture parler de phase active ?
 - 8 cm / 9 cm / 3 cm
+~ Partogramme : quelle ouverture du col fait passer de la latence à la phase active ?
 
 @ r61-v70-031-08
 = Dystocie des épaules : quelle première manœuvre ? ⇒ Mac Roberts
@@ -13272,6 +13295,7 @@ x Un cancer de l’endomètre est une cause fonctionnelle ⇄ Un cancer de l’e
 ~ Image focale de l’endomètre à l’échographie : quel examen permet de la voir et biopsier ?
 ~ Femme qui saigne, suspicion de polype utérin : quel examen après l’échographie ?
 - Colposcopie / Échographie de contrôle à 2 ans
+~ Polype probable dans la cavité utérine : quel examen le montre à l’œil ?
 
 @ r61-hgen-w-bio-hcg
 = Femme en âge de procréer, saignement génital : examen biologique indispensable ? ⇒ βhCG
@@ -13327,12 +13351,14 @@ x Un cancer de l’endomètre est une cause fonctionnelle ⇄ Un cancer de l’e
 ~ Saignement utérin anormal : quelle imagerie demander d’abord ?
 ~ Quel examen d’imagerie débute le bilan d’une hémorragie génitale ?
 - Artériographie utérine / TEP-scanner
+~ Règles hémorragiques depuis trois mois : par quel examen commencer ?
 
 @ r61-hgen-w-img-endo
 = Femme ménopausée sans THS qui saigne : épaisseur endométriale anormale ? ⇒ > 4 mm
 ~ Métrorragies après la ménopause : au-delà de quelle épaisseur explorer l’endomètre ?
 ~ Seuil échographique d’épaisseur de l’endomètre chez une femme ménopausée qui saigne ?
 - > 8 mm / > 15 mm
+~ 63 ans, sans hormones, taches de sang : quelle épaisseur d’endomètre fait biopsier ?
 
 @ r61-hgen-w-pec
 = Ménorragies fonctionnelles abondantes : traitement non hormonal d’urgence ? ⇒ Acide tranexamique
@@ -13465,6 +13491,7 @@ x Un cancer de l’endomètre est une cause fonctionnelle ⇄ Un cancer de l’e
 ~ Quand programmer une échographie pour chercher un polype ?
 ~ Ménorragies à 38 ans : à quel moment fixer l’échographie ?
 - Au 21e jour / Pendant l’ovulation / Au 25e jour
+~ Endomètre au plus fin : à quel moment du cycle faire l’échographie ?
 
 @ r61-v70-043-12
 = Femme jeune qui saigne : quelle origine urinaire ou digestive écarter ? ⇒ Hématurie et rectorragie
@@ -13616,12 +13643,14 @@ x Un cancer de l’endomètre est une cause fonctionnelle ⇄ Un cancer de l’e
 ~ Quel état physiologique mime une masse pelvienne chez la femme jeune ?
 ~ Fond utérin entre pubis et ombilic, 3 mois sans règles : quel diagnostic ?
 - Hernie ombilicale / Fécalome / Lymphome
+~ Utérus augmenté de volume, seins tendus, jeune femme : que vérifier avant tout scanner ?
 
 @ r61-v70-044-02
 = Masse douloureuse fébrile latéro-utérine sous salpingite : quel diagnostic ? ⇒ Abcès tubo-ovarien
 ~ Quelle collection complique une infection génitale haute ?
 ~ 28 ans, DIU, 39 °C, masse annexielle de 6 cm : quel diagnostic ?
 - Endométriome / Hématosalpinx / Lipome
+~ Trompe et ovaire soudés dans une masse purulente : quel nom ?
 
 @ r61-v70-044-03
 = Fibromes : que deviennent-ils après la ménopause ? ⇒ Ils régressent
@@ -16292,12 +16321,14 @@ x Le garçon atteint a un petit volume testiculaire ⇄ Le garçon atteint a de 
 ~ Jusqu’à quel stade répéter les manœuvres ?
 ~ 10 mois, visite de contrôle, se tient debout : jusqu’à quand examiner encore ?
 - 6 semaines / 3 mois / 7 ans
+~ Barlow, Ortolani, abduction : jusqu’à quelle étape du développement les contrôler ?
 
 @ r61-v70-047-18
 = Luxation congénitale de hanche après 4 mois : quel examen remplace l’échographie ? ⇒ Radiographie du bassin
 ~ Quelle imagerie demander quand l’os ossifie ?
 ~ 7 mois, abduction limitée à gauche : quel examen ?
 - Radiographie du genou / Arthroscopie / Doppler
+~ Noyau fémoral ossifié, hanche asymétrique : quelle imagerie à six mois ?
 
 @ r61-v70-047-19
 = Scoliose : dans quelle position chercher la gibbosité ? ⇒ Penché en avant
@@ -16344,6 +16375,7 @@ x Le garçon atteint a un petit volume testiculaire ⇄ Le garçon atteint a de 
 ~ Quelle tumeur intraoculaire chercher devant une leucocorie ?
 ~ Photo au flash à 11 mois, un œil blanc : quelle tumeur craindre ?
 - Mélanome / Hémangiome / Gliome
+~ Strabisme récent et pupille blanche à 14 mois : quel cancer de l’œil ?
 
 @ r61-v70-047-26
 = Surdité acquise in utero : quelle infection en premier ? ⇒ CMV
@@ -17656,12 +17688,14 @@ x Elle s’opère avant 3 mois ⇄ Elle s’opère seulement si elle persiste ap
 ~ Quelle tumeur surveiller malgré l’abaissement chirurgical ?
 ~ 24 ans, opéré à 3 ans de la bourse droite : quel risque expliquer ?
 - Lithiase / Cancer de la vessie / Hernie discale
+~ Autopalpation apprise à l’adolescent opéré d’une bourse vide : pour dépister quoi ?
 
 @ r61-v70-050-23
 = Cryptorchidie : quel terrain néonatal la favorise ? ⇒ Prématurité
 ~ Quelle circonstance de naissance rend la bourse souvent vide ?
 ~ Garçon né à 30 SA, deux bourses plates : quel facteur l’explique ?
 - Macrosomie / Rang de naissance / Gémellité dizygote
+~ Testicules qui descendent au troisième trimestre : quelle naissance les prend de court ?
 
 @ r61-v70-050-24
 = Torsion du cordon : quel facteur anatomique favorise ? ⇒ Testicule en battant de cloche

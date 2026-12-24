@@ -1252,6 +1252,7 @@ x On attend 48 heures avant d’agir ⇄ C’est une urgence chirurgicale
 ~ À 4 ans, quel dessin raté doit inquiéter ?
 ~ Quel retard de graphisme alerte chez un enfant de 4 ans ?
 - Ne dessine pas de losange / Ne colorie pas sans dépasser
+~ Moyenne section de maternelle : quelle figure non reproduite inquiète la maîtresse ?
 
 @ r61-dpm-i-tnd1
 = Suspicion de TND : parcours ? ⇒ Consultation dédiée du médecin
@@ -1318,12 +1319,14 @@ x On attend 48 heures avant d’agir ⇄ C’est une urgence chirurgicale
 ~ Pipi au lit : à partir de quel âge est-ce une énurésie ?
 ~ Avant quel âge mouiller son lit est-il normal ?
 - 4 ans / 10 ans
+~ Draps mouillés chaque nuit, école primaire en vue : dès quel âge s’en occuper ?
 
 @ r61-dpm-v-langage
 = Signes d’alerte entre 2 et 6 ans : vrai ou faux ? ⇒ Pas de phrase à 3 ans, pas de jeu
 ~ Développement entre 2 et 6 ans : quand s’inquiéter ?
 ~ Retard de développement avant 6 ans : que sais-tu ?
 + Ne pas marcher à 18 mois alerte ⇄ Ne pas marcher à 18 mois est banal
+~ Langage, marche, jeux avant six ans : quelles affirmations sur les alertes sont exactes ?
 
 @ r61-dpm-v-tenue
 = Âge au-delà duquel l’absence de tenue de tête doit alerter ? ⇒ 4 mois
@@ -2908,6 +2911,7 @@ x Une fracture avant l’âge de la marche est banale ⇄ Une fracture avant l�
 ~ Quel segment costal casse lors d’un empoignement ?
 ~ 3 mois, cals alignés de chaque côté du rachis : quelle partie costale ?
 - Côtes flottantes / Extrémité sternale / Tubercule
+~ Thorax d’un bébé serré à deux mains : où la côte cède-t-elle ?
 
 @ r61-v70-057-71
 = Maltraitance : quelle fracture métaphysaire est évocatrice ? ⇒ Arrachement en coin
@@ -3516,7 +3520,7 @@ x La C2S impose une avance de frais ⇄ La C2S dispense d’avancer les frais
 = Associe chaque aide financière à son public. ⇒ RSA : sans ressources ; AAH : handicap ; ASPA : âgés
 ~ Quelle aide pour qui ?
 ~ Relie chaque allocation à son bénéficiaire.
-~ Trois minima sociaux, trois publics : fais les paires.
+~ Quatre aides sociales, quatre publics : fais les paires.
 
 @ r61-prc-v-couverture
 = Couverture maladie des personnes précaires : vrai ou faux ? ⇒ PUMa, C2S, AME selon la situation
@@ -3631,6 +3635,7 @@ x La précarité est irréversible ⇄ On peut sortir de la précarité
 ~ Quelle infection rechercher d’abord chez une personne à la rue ?
 ~ Sans-abri : quelle maladie contagieuse dépister par radiographie thoracique ?
 - Mononucléose / Toxocarose
+~ Foyer d’hébergement, toux depuis deux mois, sueurs : quelle infection chercher ?
 
 @ r61-prc-w-pluripro
 = Patient précaire hospitalisé sans droits ouverts : professionnel à solliciter en premier ? ⇒ Assistant de service social
@@ -3765,6 +3770,7 @@ x Un salarié ne peut pas être précaire ⇄ Un salarié peut être précaire
 ~ Quelle lésion des pieds donne l’humidité froide prolongée ?
 ~ Sans-abri aux chaussures trempées depuis une semaine : quelle atteinte ?
 - Mal perforant / Intertrigo / Goutte
+~ Soldats dans la boue, campeur aux bottes trempées : quelle lésion commune ?
 
 @ r61-v70-059-14
 = Personnes sans domicile : âge moyen au décès en France ? ⇒ ≈ 50 ans
@@ -3864,6 +3870,7 @@ x Un salarié ne peut pas être précaire ⇄ Un salarié peut être précaire
 ~ Quels vaccins respiratoires proposer à un homme vivant dehors ?
 ~ Accueil de nuit en novembre, tousseurs chroniques : quels vaccins proposer ?
 - Encéphalite japonaise et rage / Méningocoque B et typhoïde / Tétanos seul
+~ Maraude d’automne : quelles deux vaccinations respiratoires offrir ?
 
 @ r61-v70-059-29
 = Score EPICES : que mesure-t-il ? ⇒ Précarité individuelle
@@ -5040,6 +5047,7 @@ x Un appétit augmenté écarte le diagnostic ⇄ L’appétit peut être augmen
 ~ Bipolaire et projet d’enfant : quel médicament ne pas choisir ?
 ~ Quel thymorégulateur malforme le fœtus et abîme son cerveau ?
 - Olanzapine / Aripiprazole
+~ Bipolaire de 28 ans sans contraception : quel médicament proscrire ?
 
 @ r61-bip-v-virage
 = Dépression évocatrice de bipolarité : risque d’un antidépresseur en monothérapie ? ⇒ Virage maniaque
@@ -5089,6 +5097,7 @@ x Un appétit augmenté écarte le diagnostic ⇄ L’appétit peut être augmen
 ~ Trouble bipolaire : que proposer en plus des médicaments ?
 ~ Apprendre à reconnaître ses rechutes : quelle méthode ?
 - Hypnose isolée / Cure thermale
+~ Séances en groupe pour comprendre sa maladie bipolaire : quelle intervention ?
 
 @ r61-bip-w-prev
 = Prévalence vie entière des troubles bipolaires ? ⇒ Environ 1 à 2 %
@@ -5515,6 +5524,7 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 ~ Que risque-t-on à attaquer la conviction du patient ?
 ~ Persuadé que son voisin l’empoisonne : quel risque à lui prouver le contraire ?
 - Règle légale / Amnésie / Guérison brutale
+~ « C’est faux, personne ne vous suit » : que risque-t-on de perdre ?
 
 # --- item 66 ---
 
@@ -6991,6 +7001,7 @@ x Une IRM confirme le trouble ⇄ Le trouble se reconnaît à l’entretien
 ~ Il a {18|19|20} mois et ne dit aucun mot : qu’en penser ?
 ~ Aucun mot à un an et demi : que faut-il en conclure ?
 - Trait de caractère timide / Mutisme sélectif
+~ Vingt mois, pas même « papa » : simple variante ou autre chose ?
 
 @ r61-tnd-w-dsm
 = TSA selon le DSM-5 : deux domaines de critères ? ⇒ Communication sociale et comportements restreints
@@ -7113,6 +7124,7 @@ x Un seul milieu de vie suffit ⇄ Au moins deux milieux de vie sont touchés
 ~ Avant de prescrire du méthylphénidate : que vérifier ?
 ~ Enfant TDAH à traiter : que sais-tu du bilan ?
 x Un EEG est nécessaire au diagnostic ⇄ L’EEG n’est pas systématique
+~ Première ordonnance de méthylphénidate : quelles phrases sur le bilan sont justes ?
 
 @ r61-tnd-z-ts1
 = Trouble du spectre de l’autisme : vrai ou faux ? ⇒ Vrai
@@ -7623,6 +7635,7 @@ x Un défaut d’éducation parentale en est la cause ⇄ L’éducation parenta
 ~ Quel antipsychotique réserver à l’agressivité sévère d’Alzheimer ?
 ~ Frappe les soignants malgré les mesures d’environnement : quelle molécule ?
 - Olanzapine injectable / Chlorpromazine / Amisulpride
+~ Alzheimer sévère, coups répétés, six semaines au plus : quel antipsychotique ?
 
 @ r61-v70-070-03
 = Benzodiazépine du sujet âgé : quel accident surveiller ? ⇒ Chute
@@ -9627,12 +9640,14 @@ x Réduire sa consommation est inutile ⇄ Réduire sa consommation peut être u
 ~ Quels consultants interroger sur leur tabagisme ?
 ~ Certificat de sport d’un lycéen sans plainte : à qui poser cette question ?
 - Les sportifs / Les hospitalisés / Les diabétiques
+~ « Fumez-vous ? » : à quels consultants poser la question ?
 
 @ r61-v70-075-27
 = CO expiré : à partir de quelle valeur suspecter un fumeur ? ⇒ ≥ 10 ppm
 ~ Quel seuil de monoxyde dans l’air expiré est évocateur ?
 ~ Affirme avoir arrêté, souffle dans l’appareil : quel chiffre le contredit ?
 - ≥ 200 ppm / ≥ 2 ppm / ≥ 75 ppm
+~ Dans le tube du testeur, il souffle : quel seuil de CO trahit le tabac ?
 
 @ r61-v70-075-28
 = Fagerström : quel fumeur est le plus dépendant ? ⇒ Fume dès le réveil
@@ -9646,12 +9661,14 @@ x Réduire sa consommation est inutile ⇄ Réduire sa consommation peut être u
 ~ Quelle vascularite des extrémités guérit à l’arrêt du tabac ?
 ~ 34 ans, deux paquets par jour, orteil noir, pas d’athérome : quelle maladie ?
 - Raynaud / Fibrodysplasie / Behçet
+~ Artères de l’avant-bras bouchées, phlébites, gros fumeur jeune : quel diagnostic ?
 
 @ r61-v70-075-30
 = Tabac et grossesse : quel risque placentaire ? ⇒ Hématome rétroplacentaire
 ~ Quel accident du placenta favorise le tabagisme maternel ?
 ~ 33 SA, 15 cigarettes, douleur utérine permanente, saignement : quelle complication ?
 - Placenta accreta / Oligoamnios / Procidence
+~ Fumeuse enceinte, utérus de bois, bébé en souffrance : quel accident ?
 
 @ r61-v70-075-31
 = Mois sans tabac : par combien sont multipliées les chances d’arrêt après 30 jours ? ⇒ 5
@@ -12625,6 +12642,7 @@ x La presbytie rend aveugle ⇄ La presbytie se corrige par des verres
 ~ Quelle classe orale calme une inflammation de la sclère sans nécrose ?
 ~ Œil violacé, douleur réveillant la nuit, bilan en cours : quelle classe ?
 - Antibiotiques / Antihistaminiques / Diurétiques
+~ Rougeur profonde qui ne blanchit pas à la phényléphrine : quels comprimés d’abord ?
 
 @ r61-v70-083-18
 = Sclère amincie : quelle couleur prend l’œil ? ⇒ Bleutée
@@ -14054,6 +14072,7 @@ x La vision reste normale ⇄ La vision chute
 ~ Jusqu’à combien de décibels l’audition est-elle normale ?
 ~ Audiogramme : perte moyenne de 15 dB : quel seuil la rassure ?
 - 70 dB / 50 dB / 80 dB
+~ Audiogramme de médecine du travail : quelle perte moyenne reste physiologique ?
 
 @ r61-v70-089-03
 = Surdité de transmission : quelle perte maximale en décibels ? ⇒ 60 dB
@@ -14413,6 +14432,7 @@ x Une hypogammaglobulinémie est habituelle ⇄ Une hypergammaglobulinémie est 
 = Tumeur parotidienne : principes de prise en charge ? ⇒ IRM de la parotide ; Parotidectomie ; Préservation du nerf facial
 ~ Masse parotidienne : que comporte la prise en charge ?
 ~ Quelles étapes et précautions devant une tumeur de la parotide ?
+~ Nodule parotidien à opérer : quels temps prévoir avec le chirurgien ?
 
 @ r61-sal-w-bgsa
 = Biopsie des glandes salivaires accessoires : site du prélèvement ? ⇒ Lèvre inférieure
@@ -14492,12 +14512,14 @@ x Elle respecte l’angle de la mâchoire ⇄ Elle comble l’angle de la mâcho
 ~ Joues gonflées des deux côtés chez un enfant fébrile : quelle infection ?
 ~ Fièvre et parotides augmentées de volume chez un enfant : diagnostic ?
 - Cellulite dentaire / Mastoïdite
+~ Joues doublées de volume, mastication pénible, école non vaccinée : quelle infection ?
 
 @ r61-sal-w-photo-sm
 = Tuméfaction sous la branche horizontale de la mandibule : glande ? ⇒ Submandibulaire
 ~ Bosse palpée juste sous le corps de la mandibule : quelle glande ?
 ~ Quelle glande salivaire se palpe sous le bord inférieur de la mandibule ?
 - Thymus / Lacrymale
+~ Colique avant le repas, gonflement sous la mâchoire : quelle glande est bloquée ?
 
 @ r61-sal-w-sialite-photo
 = Photographie endobuccale : pus à l’ostium du canal de Sténon. Diagnostic ? ⇒ Parotidite bactérienne
@@ -14654,6 +14676,7 @@ x Une lithiase siège surtout dans la parotide ⇄ Une lithiase siège surtout d
 ~ Des mois après une chirurgie de la parotide, il transpire en mangeant : quel nom ?
 ~ Éphidrose de la joue aux repas : quelle séquelle opératoire ?
 - Syndrome de Ramsay Hunt / Syndrome de Mikulicz / Syndrome de Raynaud
+~ Repousse nerveuse aberrante vers les glandes sudorales de la joue : quel syndrome ?
 
 @ r61-v70-090-01
 = Lithiase salivaire bloquée, douleur intense quelques minutes au repas : diagnostic ? ⇒ Colique salivaire
@@ -14904,18 +14927,21 @@ x Une lithiase siège surtout dans la parotide ⇄ Une lithiase siège surtout d
 ~ Quelle imagerie caractérise le mieux un nodule parotidien ?
 ~ Masse prétragienne indolore de 2 cm : quelle imagerie demander ?
 - Radiographie / Panoramique dentaire / Artériographie
+~ Adénome pléomorphe probable : quelle imagerie le caractérise avant le bloc ?
 
 @ r61-v70-090-40
 = Nodule de la parotide : quel signe fait craindre un cancer ? ⇒ Paralysie faciale
 ~ Quelle atteinte nerveuse trahit une tumeur parotidienne maligne ?
 ~ Masse parotidienne et bouche déviée : quel signe rend le cancer probable ?
 - Mobilité / Indolence / Ancienneté
+~ Masse parotidienne dure, œil qui ferme mal du même côté : quel signe de malignité ?
 
 @ r61-v70-090-41
 = Granulomes sans nécrose sur glandes salivaires : quelle maladie ? ⇒ Sarcoïdose
 ~ Quelle granulomatose se prouve par la lèvre inférieure ?
 ~ Érythème noueux, ganglions hilaires, biopsie labiale positive : quelle maladie ?
 - Oreillons / Lymphome / Hémochromatose
+~ Uvéite, parotides gonflées, toux : que prouve un granulome sur la lèvre ?
 
 @ r61-v70-090-42
 = Chirurgie de la glande submandibulaire : quel nerf donne la sensibilité de la langue ? ⇒ Lingual
@@ -15021,6 +15047,7 @@ x Une lithiase siège surtout dans la parotide ⇄ Une lithiase siège surtout d
 ~ Quel trouble de la sensibilité peut suivre ce prélèvement ?
 ~ Biopsie il y a trois jours, engourdissement près du menton : quelle complication ?
 - Dysphonie / Anosmie / Trismus
+~ Consentement avant une biopsie de lèvre : quel risque sensitif annoncer ?
 
 @ r61-v70-090-57
 = Adénome pléomorphe : quel aspect typique en IRM T2 ? ⇒ Hypersignal intense
@@ -15951,6 +15978,7 @@ x L’ENMG se demande avant l’examen ⇄ L’ENMG suit l’examen clinique
 ~ Patient diabétique, pieds insensibles et vessie paresseuse : quel diagnostic évoquer aussi ?
 ~ Diabétique avec troubles sensitifs et sphinctériens : quelle cause non compressive ?
 - Maladie de Parkinson / Tétanie
+~ Rétention indolore, réflexes achilléens abolis, HbA1c à 11 % : quelle autre cause ?
 
 @ r61-cm-f3-esc1
 = Paraplégique en fauteuil : prévention des escarres ? ⇒ Coussin anti-escarres ; Soulèvements réguliers ; Inspection cutanée quotidienne
@@ -16237,6 +16265,7 @@ x Un patient qui marche encore peut attendre ⇄ Un patient qui marche encore es
 ~ Tétraplégique rouge, en sueur, tension à {200-230} mmHg : que chercher d’abord ?
 ~ Hyperréflexie autonome du blessé médullaire : déclencheur le plus courant ?
 - Crise d’angoisse / Infarctus du myocarde
+~ Blessé médullaire, 220/110, sonde coudée : quel déclencheur corriger ?
 
 @ r61-cm-w-irm
 = Compression médullaire suspectée, IRM contre-indiquée : examen de remplacement ? ⇒ Scanner rachidien injecté
@@ -16590,6 +16619,7 @@ x Une ponction lombaire est le premier examen ⇄ L’IRM est le premier examen
 ~ Queue de cheval par disque : que montre l’IRM lombaire ?
 ~ Quel type de hernie comprime toutes les racines sacrées ?
 - Hernie extraforaminale L3-L4 / Discopathie noire isolée
+~ L5-S1, anesthésie en selle : quelle image discale attendre ?
 
 @ r61-qdc-w-rpm
 = Lombosciatique avec rétention urinaire indolore : examen au lit le plus simple ? ⇒ Échographie vésicale du résidu
@@ -16603,6 +16633,7 @@ x Une ponction lombaire est le premier examen ⇄ L’IRM est le premier examen
 ~ Rétention de près d’un litre avant une chirurgie de queue de cheval : que faire ?
 ~ Patient incapable d’uriner, en attente de décompression : quel geste ?
 - Restriction hydrique / Cystectomie
+~ Globe à l’ombilic, bloc dans deux heures : que faire au lit ?
 
 @ r61-rpm
 = Quel examen simple objective une rétention urinaire débutante dans la queue de cheval ? ⇒ Résidu post-mictionnel
@@ -16999,6 +17030,7 @@ x Une ponction lombaire est le premier examen ⇄ L’IRM est le premier examen
 ~ Quelle portion de colonne explorer devant des signes médullaires ?
 ~ Cancer du sein, niveau sensitif T10 : jusqu’où étendre l’IRM ?
 - Rachis sacré seul / Rachis dorsal haut seul / Bassin seul
+~ Métastase probable en T8 : quelle hauteur d’IRM demander ?
 
 @ r61-v70-093-48
 = Sur l’IRM, que signifie un disque détruit entre deux vertèbres infectées ? ⇒ Spondylodiscite
@@ -18841,6 +18873,7 @@ x Le LCS est purulent ⇄ Le LCS est clair
 ~ Guillain-Barré : que mesurer pour surveiller le souffle ?
 ~ Paralysie ascendante : quelle mesure répéter au lit ?
 - Saturation seule / Périmètre thoracique
+~ Spiromètre de poche toutes les quatre heures dans un Guillain-Barré : que mesure-t-on ?
 
 @ r61-pra-v-diag
 = Clinique du syndrome de Guillain-Barré : vrai ou faux ? ⇒ Déficit ascendant symétrique, aréflexie
@@ -18877,6 +18910,7 @@ x Le LCS est purulent ⇄ Le LCS est clair
 ~ Guillain-Barré : lequel de ces signes est grave ?
 ~ Polyradiculonévrite aiguë : qu’est-ce qui fait transférer le malade ?
 - Douleurs radiculaires / Fourmillements des mains
+~ Guillain-Barré à J5, voix mouillée, il tousse en buvant : quel signe alarmant ?
 
 @ r61-pra-z2-gb2
 = Guillain-Barré : baisse de capacité vitale imposant la réanimation ? ⇒ Chute de 30 %
@@ -19417,6 +19451,7 @@ x L’aura est sans lien avec l’AVC ⇄ L’aura augmente le risque d’AVC
 ~ Triptan un jour sur deux depuis des mois : quelle complication ?
 ~ Migraine devenue quotidienne sous triptans fréquents : pourquoi ?
 - Résistance définitive aux triptans / Épilepsie
+~ Boîte de triptans vidée en deux semaines, tête douloureuse au réveil : quel diagnostic ?
 
 @ r61-mig-v-declench
 = Facteurs déclenchants de la migraine : vrai ou faux ? ⇒ Stress, règles, sommeil, jeûne, alcool
@@ -19437,6 +19472,7 @@ x L’aura est sans lien avec l’AVC ⇄ L’aura augmente le risque d’AVC
 ~ Triptans : fréquence mensuelle à ne pas dépasser ?
 ~ À partir de quelle consommation un triptan entretient-il les céphalées ?
 - > 20 jours par mois / > 1 jour par mois
+~ Agenda de la migraineuse : à partir de quelle fréquence le triptan est-il de trop ?
 
 @ r61-mig-w-diag-primaire
 = Diagnostic d’une céphalée primaire typique : examen complémentaire ? ⇒ Pas d’examen
@@ -19456,12 +19492,14 @@ x L’aura est sans lien avec l’AVC ⇄ L’aura augmente le risque d’AVC
 ~ Quand donner un médicament quotidien contre la migraine ?
 ~ Migraine : à partir de quand prévenir plutôt que traiter ?
 - Une crise tous les six mois / Antécédent familial de migraine
+~ Six jours de travail perdus chaque mois : qu’est-ce qui justifie une prévention ?
 
 @ r61-mig-z-cgrp
 = Migraine après échec de deux traitements de fond : classe proposée ? ⇒ Anticorps anti-CGRP
 ~ Deux préventions de la migraine ont échoué : que proposer ?
 ~ Quelle classe récente d’injections prévient la migraine ?
 - Interféron bêta / Antihistaminiques H1
+~ Propranolol puis topiramate sans effet : quelle injection mensuelle discuter ?
 
 @ r61-mig-z-crise
 = Traitement de la crise migraineuse : vrai ou faux ? ⇒ Précoce, AINS puis triptan
@@ -19653,6 +19691,7 @@ x L’aura est sans lien avec l’AVC ⇄ L’aura augmente le risque d’AVC
 ~ Quelle habitude alimentaire provoque des crises chez certains ?
 ~ Réunion jusqu’à 15 h sans déjeuner, crise à 16 h : quel facteur ?
 - Soupe / Yaourt / Petit déjeuner pris
+~ Jeûne du matin et crise l’après-midi : quel déclencheur noter dans l’agenda ?
 
 @ r61-v70-099-18
 = Triptan inefficace à la première prise : combien de crises tester avant l’échec ? ⇒ 3 crises
@@ -19969,6 +20008,7 @@ x Un examen normal dispense d’imagerie malgré un début brutal ⇄ Un début 
 ~ Crise autour d’un œil chez un homme agité : que donner aux urgences ?
 ~ Quel gaz calme une algie vasculaire de la face ?
 - Protoxyde d’azote / Air comprimé
+~ Larmoiement, narine bouchée, il tape sa tête : que brancher tout de suite ?
 
 @ r61-ceph-w-urg1
 = Céphalée brutale maximale d’emblée : diagnostic à éliminer ? ⇒ Hémorragie méningée
@@ -20131,12 +20171,14 @@ x Un examen normal dispense d’imagerie malgré un début brutal ⇄ Un début 
 ~ Quel tricyclique prévient les céphalées de tension très fréquentes ?
 ~ Casque serrant vingt jours par mois : quelle molécule quotidienne ?
 - Oxygène / Ergotamine / Codéine
+~ Pesanteur bilatérale presque quotidienne depuis un an : quel tricyclique au coucher ?
 
 @ r61-v70-100-15
 = Triptan : quel antécédent l’interdit ? ⇒ Infarctus
 ~ Quelle maladie coronaire contre-indique le sumatriptan ?
 ~ Migraineux de 55 ans porteur d’un stent : pourquoi pas de triptan ?
 - Goutte / Glaucome / Hypothyroïdie
+~ Avant d’écrire « sumatriptan » : quel accident coronaire passé recherche-t-on ?
 
 @ r61-v70-100-16
 = Céphalées chroniques quotidiennes : combien de jours par mois ? ⇒ 15 jours
@@ -29422,6 +29464,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Pourquoi une zone de lèvre peut-elle rester insensible après la biopsie ?
 ~ Trois semaines après le prélèvement, lèvre cartonnée d’un côté : quel mécanisme ?
 - Hématome du cou / Zona labial / Paralysie faciale
+~ Coup de bistouri dans la muqueuse labiale, zone endormie depuis : quelle explication ?
 
 @ r61-v71-066-13
 = DSM-5, trouble de stress post-traumatique du jeune enfant : critères adaptés jusqu’à quel âge ? ⇒ 6 ans
@@ -30002,6 +30045,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quel score histologique des glandes accessoires plaide pour un syndrome sec auto-immun ?
 ~ Bouche sèche, anti-SSA négatifs, biopsie labiale lue : quel grade minimal attendre ?
 - 5 / 6 / 7
+~ Un foyer lymphocytaire par 4 mm² : quel grade de Chisholm ?
 
 @ r61-v71-095-10
 = Pourquoi la femme enceinte a-t-elle souvent des fourmis dans les mains ? ⇒ Rétention hydrique
@@ -30662,6 +30706,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Comment l’anatomopathologiste note-t-il l’inflammation d’une biopsie labiale ?
 ~ Bouche sèche, biopsie de la lèvre, compte rendu gradé de 0 à 4 : quel score ?
 - Score de Ranson / Score de Kellgren / Score de Tanner
+~ Sialadénite lymphocytaire notée 4 : selon quel score ?
 
 @ r61-v71-059-07
 = Robert Castel : quelle zone suit la vulnérabilité sociale ? ⇒ Désaffiliation

@@ -230,6 +230,7 @@ x Les paupières gauches ne se ferment plus ⇄ Les paupières gauches se fermen
 ~ Visage totalement paralysé chez un diabétique âgé : que craindre ?
 ~ Paralysie de Bell complète après 70 ans : quel pronostic ?
 - Extension aux membres / Évolution vers un AVC
+~ 74 ans, glycémies hautes, hémiface totalement inerte : que dire de l’avenir ?
 
 @ r61-pf-ov4-recid1
 = {2e|3e} PFP du même côté en quelques années : examen ? ⇒ IRM du trajet du nerf facial
@@ -378,6 +379,7 @@ x L’otalgie est absente ⇄ L’otalgie est souvent intense
 ~ Il sourit bien à une blague mais pas sur demande : quelle dissociation ?
 ~ Quel contraste du mouvement distingue la PF centrale ?
 - Albumino-cytologique / Proximo-distale
+~ Bouche figée sur ordre, rire symétrique : quel adjectif pour cette dissociation ?
 
 @ r61-pf-w-centrale-vf
 = Paralysie faciale centrale, signes et cause : vrai ou faux ? ⇒ Territoire inférieur, front respecté
@@ -392,6 +394,7 @@ x Le signe de Charles Bell est présent ⇄ Le signe de Charles Bell est absent
 ~ Paralysie de Bell : que devient-elle le plus souvent ?
 ~ Que dire au patient sur l’avenir d’une paralysie faciale a frigore ?
 - Séquelles chez la majorité / Récidive chaque hiver
+~ Prednisolone commencée à 24 heures chez un jeune : quel avenir annoncer ?
 
 @ r61-pf-w-frigore-lyme
 = Paralysie faciale après une piqûre de tique en forêt : cause à rechercher ? ⇒ Borréliose de Lyme
@@ -789,6 +792,7 @@ x Une primo-infection par le VIH est hors de cause ⇄ Une primo-infection par l
 ~ Peut-on observer un signe de Charles Bell dans une atteinte centrale du visage ?
 ~ AVC avec bouche déviée, yeux bien fermés : trouve-t-on un signe de Charles Bell ?
 - Oui, dans tous les cas / Oui, après 24 heures / Oui, à l’effort
+~ Lésion de l’hémisphère, visage bas dévié : l’œil reste-t-il découvert ?
 
 @ r61-v70-101-39
 = PFP, uvéite et parotidomégalie : quelle maladie ? ⇒ Sarcoïdose
@@ -1633,12 +1637,14 @@ x Le diabète protège du III ⇄ Le diabète peut léser le III en épargnant l
 ~ Quel signe oculaire accompagne la crise vertigineuse ?
 ~ Malade qui voit tourner la pièce : que voir à l’examen des yeux ?
 - Opsoclonus / Mydriase / Convergence
+~ Lunettes de Frenzel sur un malade qui tourne : que cherche-t-on ?
 
 @ r61-v70-103-27
 = Faux vertige, palpitations, peur de mourir pendant quelques minutes : quel diagnostic ? ⇒ Attaque de panique
 ~ Quelle crise anxieuse se fait passer pour un vertige ?
 ~ Sensation d’irréalité, mains qui fourmillent dans le métro, examen normal : quel diagnostic ?
 - Névrite vestibulaire / Cholestéatome / AVC du tronc
+~ Pic d’angoisse en dix minutes, souffle court, tête légère : quel diagnostic ?
 
 @ r61-v70-103-28
 = Quel diurétique peut léser l’oreille interne ? ⇒ Furosémide
@@ -1720,6 +1726,7 @@ x Le diabète protège du III ⇄ Le diabète peut léser le III en épargnant l
 ~ Quelles structures de l’oreille interne perçoivent la gravité ?
 ~ Ascenseur qui démarre, yeux fermés : quels capteurs s’activent ?
 - Corpuscules de Pacini / Osselets / Cônes
+~ Utricule et saccule : quels cristaux y sentent l’accélération linéaire ?
 
 @ r61-v70-103-40
 = Mobilisation rapide de la tête : que montre une atteinte vestibulaire périphérique ? ⇒ Saccade de rattrapage
@@ -2080,6 +2087,7 @@ x Un vertige isolé écarte un AVC du cervelet ⇄ Un vertige isolé peut révé
 ~ Voile noir en se mettant debout, rien ne tourne : cause ?
 ~ Tête vide au lever, tension chutant de {25-40} mmHg : diagnostic ?
 - Labyrinthite / Paroxysmie vestibulaire
+~ Alphabloquant débuté lundi, voile noir au saut du lit : quel diagnostic ?
 
 @ r61-vert-v-def
 = Le vertige vrai se définit par ? ⇒ Illusion de mouvement
@@ -2135,12 +2143,14 @@ x Le nystagmus est vertical pur et permanent ⇄ Le nystagmus est torsionnel et 
 ~ Vieille personne chancelante sous plusieurs médicaments, rien ne tourne : est-ce un vertige ?
 ~ Instabilité sans rotation chez une personne âgée : trouble vestibulaire ?
 - Oui, fistule périlymphatique / Oui, vertige central aigu
+~ 85 ans, neuf médicaments, démarche hésitante sans rotation : l’oreille est-elle en cause ?
 
 @ r61-vert-w-def-vf
 = Vertige vrai : origine du symptôme ? ⇒ Atteinte du système vestibulaire
 ~ La pièce tourne : quelle partie de l’organisme est en cause ?
 ~ Vertige rotatoire : d’où vient-il ?
 - Anémie / Ralentissement du cœur
+~ Illusion de rotation : quelle est l’origine du trouble ?
 
 @ r61-vert-w-etio-orient
 = Crises de vertige de plusieurs heures, récidivantes, avec surdité fluctuante : orientation ? ⇒ Maladie de Ménière
@@ -2735,6 +2745,7 @@ x L’œil atteint ne peut plus s’abaisser ⇄ L’œil atteint ne peut plus a
 = Associe chaque signe ophtalmologique de la SEP à sa lésion. ⇒ NORB : nerf optique ; OIN : faisceau longitudinal médian
 ~ SEP et vision : quelle lésion pour quel signe ?
 ~ Relie chaque trouble visuel de la SEP à sa localisation.
+~ Trois troubles visuels de la SEP, trois lésions : fais les paires.
 
 @ r61-sep-v2-poussee
 = Aggravation transitoire de symptômes anciens lors d’une fièvre, cédant en quelques heures. Qualification ? ⇒ Pseudo-poussée
@@ -2828,6 +2839,7 @@ x Un fond d’œil normal rassure ⇄ Un fond d’œil normal n’exclut pas une
 ~ Quel faisceau est atteint dans une ophtalmoplégie internucléaire ?
 ~ Regard latéral dissocié de la SEP : quelle voie du tronc est touchée ?
 - Radiations optiques / Faisceau pyramidal
+~ Cordon nerveux entre noyau du VI et noyau du III opposé : lequel ?
 
 @ r61-sep-w-oph-vf
 = Atteintes oculaires de la SEP : vrai ou faux ? ⇒ NORB, OIN, paralysies oculomotrices, nystagmus
@@ -3107,6 +3119,7 @@ x La maladie débute surtout après 70 ans ⇄ La maladie débute surtout entre 
 ~ Pupille qui se dilate quand la lampe passe sur elle : quel éponyme ?
 ~ Lampe passée d’un œil à l’autre, la pupille se dilate : quel nom de signe ?
 - Parinaud / Hutchinson / Collier
+~ Déficit pupillaire afférent relatif d’une SEP : quel éponyme ?
 
 @ r61-v70-104-34
 = SEP : quel symptôme isolé ne définit pas une poussée ? ⇒ Fatigue
@@ -3643,6 +3656,7 @@ x Un traitement de fond est commencé ⇄ Aucun traitement de fond n’est comme
 ~ Gêne montant de l’estomac puis regard figé : quel type de crise ?
 ~ Aura épigastrique puis automatismes de mâchonnement : quelle crise ?
 - Focale occipitale / Tonico-clonique d’emblée
+~ Déjà-vu, boule qui monte, mâchonnement : quel type de crise ?
 
 @ r61-epi-w-def-ilae
 = Définition de l’épilepsie (ILAE 2014) : vrai ou faux ? ⇒ Une crise avec risque élevé de récidive suffit
@@ -3833,6 +3847,7 @@ x Un traitement de fond est commencé ⇄ Aucun traitement de fond n’est comme
 ~ Quelle région cérébrale donne des crises motrices courtes du sommeil ?
 ~ Pédalage et cris de 20 secondes la nuit : quelle origine ?
 - Cervelet / Occipital / Thalamus
+~ Hypermotricité nocturne, posture en escrimeur : dans quel lobe naît la crise ?
 
 @ r61-v70-105-19
 = Adolescent qui lâche son bol au réveil, secousses des bras : quelle épilepsie ? ⇒ Myoclonique juvénile
@@ -4348,6 +4363,7 @@ x Le tremblement est nécessaire au diagnostic ⇄ Le tremblement peut manquer
 ~ Une main tremble au repos, le visage se fige : quel diagnostic ?
 ~ Tremblement qui cesse dès que la main agit : quelle maladie ?
 - Dystonie de fonction / Maladie de Wilson
+~ Émiettement d’une main au repos, pas ralentis : quel diagnostic ?
 
 @ r61-pk-w-cogn
 = Parkinson évolué : hallucinations visuelles. Antipsychotique autorisé ? ⇒ Clozapine
@@ -4393,12 +4409,14 @@ x Le tremblement est nécessaire au diagnostic ⇄ Le tremblement peut manquer
 ~ Sans quel signe ne peut-on parler de syndrome parkinsonien ?
 ~ Quel élément est obligatoire pour parler de parkinsonisme ?
 - Micrographie / Trouble de l’odorat
+~ Gestes lents et rares : comment nomme-t-on ce signe obligatoire ?
 
 @ r61-pk-w-diag2
 = Rigidité parkinsonienne : phénomène à l’examen ? ⇒ Roue dentée
 ~ On plie le bras d’un parkinsonien : que sent-on ?
 ~ Raideur qui cède par à-coups : comment l’appelle-t-on ?
 - Paratonie oppositionnelle / Myotonie
+~ Manœuvre de Froment, poignet qui cède par crans : quel nom ?
 
 @ r61-pk-w-medic1
 = Antiémétique pouvant induire un syndrome parkinsonien ? ⇒ Métoclopramide
@@ -4844,6 +4862,7 @@ x Les souvenirs d’enfance disparaissent en premier ⇄ Les souvenirs d’enfan
 ~ Patient Alzheimer incapable de gérer ses affaires : quelle démarche ?
 ~ Perte de la capacité à défendre ses intérêts : que faut-il envisager ?
 - Déclaration de maladie professionnelle / Soins sur décision du préfet
+~ Chéquiers signés à des inconnus, MMSE à 14 : quelle démarche auprès du juge ?
 
 @ r61-alz-w-stades-apraxie
 = Associe chaque trouble de la maladie d’Alzheimer à sa définition. ⇒ Aphasie : langage ; apraxie : gestes ; agnosie : reconnaissance
@@ -5732,6 +5751,7 @@ x Une benzodiazépine est donnée en première intention ⇄ Les benzodiazépine
 ~ Quel pôle de jour accueille les résidents Alzheimer d’un EHPAD ?
 ~ Dans l’EHPAD, où se passent les ateliers adaptés aux malades d’Alzheimer ?
 - HAD / ESAT / EMPP
+~ EHPAD, 14 résidents, ateliers cuisine et mémoire en journée : quel sigle ?
 
 @ r61-v70-108-55
 = Troubles du comportement sévères en EHPAD : quelle unité dédiée ? ⇒ UHR
@@ -6642,6 +6662,7 @@ x La plupart des nourrissons font leurs nuits à 1 mois ⇄ Les nuits complètes
 ~ Quel tonus musculaire caractérise la phase des rêves ?
 ~ Frappe sa femme en rêvant, tremblement de repos : quel phénomène normal manque ?
 - Tétanie / Tonus de veille / Contracture
+~ Pendant les rêves, seuls les yeux bougent : dans quel état sont les muscles ?
 
 @ r61-v70-110-10
 = Insomnie : quelle envie irrépressible du soir faut-il rechercher ? ⇒ Bouger les jambes
@@ -6662,18 +6683,21 @@ x La plupart des nourrissons font leurs nuits à 1 mois ⇄ Les nuits complètes
 ~ Quelle respiration diurne évoque de grosses végétations ?
 ~ 4 ans, voix nasonnée, visage allongé, cernes : comment respire-t-il ?
 - Très vite / Bruit de sifflet / Par à-coups
+~ Végétations volumineuses : par où passe l’air chez cet enfant ?
 
 @ r61-v70-110-13
 = Hypertrophie amygdalienne : quelle échelle cote la taille ? ⇒ Friedman
 ~ Quelle classification décrit l’obstruction de l’oropharynx par les tonsilles ?
 ~ Ronflements, amygdales presque jointives : quelle échelle utiliser ?
 - Apgar / Cormack / Westley
+~ Amygdales grade 3 ou 4 avant chirurgie du ronflement : selon qui ?
 
 @ r61-v70-110-14
 = Apnées obstructives de l’enfant non traitées : quelle complication cardiaque ? ⇒ Hypertension pulmonaire
 ~ Quel retentissement cardiopulmonaire craindre ?
 ~ Trisomie 21, 6 ans, pauses nocturnes depuis des années : quelle complication ?
 - Myocardite / Canal artériel / Endocardite
+~ Cœur droit forcé chez un petit ronfleur jamais opéré : quelle complication ?
 
 @ r61-v70-110-15
 = SAOS de l’enfant : quel signe diurne remplace la somnolence ? ⇒ Hyperactivité
@@ -6687,6 +6711,7 @@ x La plupart des nourrissons font leurs nuits à 1 mois ⇄ Les nuits complètes
 ~ Quel dosage de mélatonine à libération prolongée a l’AMM ?
 ~ 63 ans, réveils nocturnes, TCC débutée : quel dosage de mélatonine ?
 - 100 mg / 50 mg / 30 mg
+~ Un comprimé de mélatonine LP avant le coucher à 60 ans : quel dosage ?
 
 @ r61-v70-110-17
 = Jambes sans repos : au-dessous de quelle ferritine donner du fer ? ⇒ 75 µg/L
@@ -6705,6 +6730,7 @@ x La plupart des nourrissons font leurs nuits à 1 mois ⇄ Les nuits complètes
 ~ Combien d’heures porter la machine pour rester apte ?
 ~ Livreur, compteur à 2 h 10 par nuit : quelle durée exiger ?
 - 2 heures / 12 heures / 45 minutes
+~ Permis et apnées traitées : quelle durée de masque chaque nuit ?
 
 @ r61-v70-110-20
 = SAOS de l’enfant : quel traitement de première ligne ? ⇒ Amygdalectomie et adénoïdectomie
@@ -6723,6 +6749,7 @@ x La plupart des nourrissons font leurs nuits à 1 mois ⇄ Les nuits complètes
 ~ Quel état bucco-dentaire empêche l’orthèse ?
 ~ IAH à 19, refuse le masque, dents mobiles : quel obstacle à l’orthèse ?
 - Tabagisme / Diabète / Rhinite
+~ Orthèse d’avancée mandibulaire envisagée, gencives rétractées : quel obstacle dentaire ?
 
 @ r61-v70-110-23
 = SAOS modéré à sévère : quelle fréquence chez l’homme d’âge moyen ? ⇒ ≈ 10 à 20 %
@@ -6888,18 +6915,21 @@ x Percer les boutons accélère la guérison ⇄ Percer les boutons laisse des c
 ~ Quelle forme aiguë d’acné donne des signes généraux ?
 ~ 16 ans, torse couvert de croûtes hémorragiques, 39 °C : quelle forme ?
 - Polymorphe juvénile / Mécanique / Chlorique
+~ Garçon sous isotrétinoïne, nodules nécrotiques, polyarthralgies : quelle forme d’acné ?
 
 @ r61-v70-111-08
 = Acné de la femme adulte : quelle zone du visage prédomine ? ⇒ Mandibule
 ~ Où siègent surtout les nodules de l’acné tardive féminine ?
 ~ 34 ans, boutons douloureux avant les règles : quelle région du visage ?
 - Oreilles / Front / Lèvre rouge
+~ Acné hormonale après trente ans : quel os du visage longe-t-elle ?
 
 @ r61-v70-111-09
 = Acné excoriée : quelle lésion domine ? ⇒ Croûtes de grattage
 ~ Quelle trace laisse la manipulation répétée du visage ?
 ~ Passe une heure devant le miroir, visage érodé : quelle lésion voit-on ?
 - Vésicules / Squames grasses / Nodules calcifiés
+~ Elle triture la moindre papule depuis des mois : quelles lésions dominent ?
 
 @ r61-v70-111-10
 = Rosacée : quel acarien cutané y prolifère ? ⇒ Demodex
@@ -6913,6 +6943,7 @@ x Percer les boutons accélère la guérison ⇄ Percer les boutons laisse des c
 ~ Comment appelle-t-on le gros nez bosselé de la rosacée ?
 ~ 62 ans, nez rouge qui s’élargit depuis dix ans : quelle complication ?
 - Épistaxis / Polype / Rhinosclérome
+~ Hyperplasie des glandes sébacées du nez chez un homme rosacé : quel nom ?
 
 @ r61-v70-111-12
 = Acné soudaine et monomorphe du tronc : quel médicament en cause ? ⇒ Corticoïde
@@ -7189,6 +7220,7 @@ x Percer les boutons accélère la guérison ⇄ Percer les boutons laisse des c
 ~ Vésicule ou bulle : à partir de quelle taille ?
 ~ Bulle cutanée : quel diamètre minimal ?
 - > 0,1 mm / > 3 cm
+~ Pemphigoïde, soulèvement à contenu clair : au-delà de quel diamètre dit-on « bulle » ?
 
 @ r61-dbai-x-ac
 = Pemphigus : autoanticorps recherchés par ELISA ? ⇒ Anti-desmogléines 1 et 3
@@ -9483,6 +9515,7 @@ x Il faut masser les rougeurs ⇄ Masser une rougeur aggrave la peau
 ~ Quelle enzyme bloque le dutastéride ?
 ~ Prostate de 70 mL, finastéride proposé : quelle enzyme cible-t-on ?
 - 21-hydroxylase / Xanthine oxydase / Lipase
+~ Finastéride et DHT : quelle enzyme est la cible ?
 
 @ r61-v70-127-04
 = Débitmétrie : quel débit maximal évoque un obstacle ? ⇒ < 10 mL/s
@@ -9779,12 +9812,14 @@ x Le calcium seul remplace le traitement de fond ⇄ Calcium et vitamine D ne so
 ~ Homme aux os fragiles et sans libido : quelle cause ?
 ~ Ostéoporose masculine : quel déficit hormonal chercher ?
 - Hypoparathyroïdie / Déficit en hormone antidiurétique
+~ Homme de 58 ans, tassements, testostérone basse : quelle cause ?
 
 @ r61-osp-w-def-fract
 = Fracture de l’extrémité supérieure du fémur après chute de sa hauteur, T-score -2 : ostéoporose ? ⇒ Oui, fracture sévère
 ~ Col du fémur cassé en tombant de sa hauteur, T-score à {-2,2|-1,9|-1,7} : ostéoporose ?
 ~ Fracture de hanche à faible énergie, T-score au-dessus de -2,5 : peut-on parler d’ostéoporose ?
 - Non, fracture traumatique banale / Impossible à dire sans second T-score
+~ Fémur cassé en glissant du trottoir, densité à −2,1 : faut-il parler d’ostéoporose ?
 
 @ r61-osp-w-dmo-site
 = Ostéodensitométrie : sites de mesure ? ⇒ Rachis lombaire et hanche
@@ -10414,6 +10449,7 @@ x Le calcium seul remplace le traitement de fond ⇄ Calcium et vitamine D ne so
 ~ Quelle vitesse de perte d’interligne définit la destruction rapide ?
 ~ Hanche normale en janvier, sans cartilage en décembre : quel critère chiffré ?
 - Pincement stable / Géode > 1 cm / Condensation
+~ Deux clichés de hanche à un an d’écart : quelle perte signe la destruction rapide ?
 
 @ r61-v70-129-17
 = Genou : quelle radio montre le mieux le pincement fémorotibial ? ⇒ Schuss
@@ -10432,6 +10468,7 @@ x Le calcium seul remplace le traitement de fond ⇄ Calcium et vitamine D ne so
 ~ Quelle opération déplace l’appui vers le compartiment sain ?
 ~ 52 ans, maçon, jambes arquées, usure interne isolée : quelle chirurgie ?
 - Lavage articulaire / Méniscectomie totale / Patellectomie
+~ Trop jeune pour une prothèse, compartiment médial usé : quelle opération pour gagner dix ans ?
 
 @ r61-v70-129-20
 = Arthrose de la base du pouce : quel nom ? ⇒ Rhizarthrose
@@ -10711,6 +10748,7 @@ x Elle se limite aux maladies ⇄ Elle inclut l’autonomie et l’entourage
 ~ Quelle classe cardiovasculaire fausse la fréquence d’un patient en choc ?
 ~ Méléna, tension basse, pouls à 62 à 84 ans : quelle prise médicamenteuse ?
 - Diurétique / IEC / Statine
+~ Hémorragie digestive, cœur à 60 chez une octogénaire hypertendue : quelle classe suspecter ?
 
 @ r61-v70-130-06
 = Vieillard fragile hospitalisé en chirurgie : quelle équipe demander ? ⇒ Équipe mobile de gériatrie
@@ -10794,12 +10832,14 @@ x Elle se limite aux maladies ⇄ Elle inclut l’autonomie et l’entourage
 ~ Quel modèle explique la défaillance d’un organe âgé ?
 ~ 82 ans, cœur vieilli, hypertrophie, FA sur infection : quel modèle illustre ce cas ?
 - Modèle de Cooley / Modèle de Fagerström / Modèle d’Oregon
+~ Bouchon et ses trois flèches : quel modèle gériatrique dessine-t-on ?
 
 @ r61-v70-130-19
 = Maladies chroniques multiples : quel objectif premier choisir ? ⇒ Celui du patient
 ~ Quelle priorité guide les soins d’un malade aux cinq diagnostics ?
 ~ « Je veux pouvoir garder mon potager » : quel objectif de soin retenir ?
 - Celui du voisin / Celui de la caisse / Celui de l’hôpital
+~ Cinq recommandations qui se contredisent chez un nonagénaire : quel objectif prime ?
 
 @ r61-v70-130-20
 = Embolie pulmonaire du sujet très âgé : quelle présentation trompeuse ? ⇒ Malaise ou chute
@@ -11447,12 +11487,14 @@ x Il est normal après 80 ans ⇄ Il n’est pas dû à l’âge seul
 ~ Proche épuisé d’un malade Alzheimer : que lui proposer ?
 ~ Maladie d’Alzheimer : quelle solution soulage l’aidant ?
 - Passage aux urgences / Mise sous tutelle
+~ Épouse à bout, mari désorienté : quelle structure le reçoit quelques heures par semaine ?
 
 @ r61-tnc-w-psy-mesure
 = Patient dément ne pouvant plus gérer ses biens : mesure à envisager ? ⇒ Mesure de protection juridique
 ~ Patient dément qui signe tous les contrats : que faut-il envisager ?
 ~ Dilapidation involontaire de ses biens par un malade : quelle réponse ?
 - Hospitalisation sans consentement / Directives anticipées
+~ Démarcheurs, crédits, comptes vidés : que demander pour ce malade ?
 
 @ r61-tnc-w-reperage-mmse
 = Test global de repérage cognitif côté sur 30 points ? ⇒ MMSE
@@ -11704,6 +11746,7 @@ x Un MMSE bas suffit à affirmer un Alzheimer ⇄ Un MMSE bas appelle un bilan c
 ~ Quelle unité accueille temporairement les troubles du comportement de l’Alzheimer ?
 ~ Cris, fugues, aidant débordé : quelle unité spécialisée demander ?
 - SESSAD / UTEP / UHSA
+~ Déambulation, cris, refus de soins : quel service de quelques semaines, en trois lettres ?
 
 @ r61-v70-132-25
 = Patient Alzheimer qui sort et se perd : quel dispositif respecte la liberté d’aller et venir ? ⇒ Géolocalisation avec accord
@@ -12874,6 +12917,7 @@ x Le soignant estime mieux que le patient ⇄ Le patient estime mieux sa douleur
 ~ Combien de temps sans manger avant l’induction ?
 ~ Bloc à 14 h, demande un petit-déjeuner à 10 h : quelle durée respecter ?
 - 3 heures / 12 heures / 30 minutes
+~ Endoscopie sous anesthésie à 13 h : quel délai depuis la dernière tartine ?
 
 @ r61-v70-136-11
 = Péridurale de travail : à quel moment peut-on la poser ? ⇒ Dès la demande de la patiente
@@ -13000,6 +13044,7 @@ x Le soignant estime mieux que le patient ⇄ Le patient estime mieux sa douleur
 ~ À {6-10} ans, comment un enfant note-t-il sa douleur ?
 ~ Quelle échelle proposer à un enfant de {6-10} ans qui a mal ?
 - Échelle Algoplus / Échelle de Borg
+~ Six dessins, du sourire à la grimace : quel outil pédiatrique ?
 
 @ r61-dlre-w-pec
 = Enfant de {4-11} ans, douleur modérée après amygdalectomie : opioïde contre-indiqué ? ⇒ Codéine
@@ -15137,6 +15182,7 @@ x Toute fièvre de 24 heures mérite un antibiotique ⇄ La plupart des fièvres
 ~ Quel médicament au long cours prescrire après une crise fébrile banale ?
 ~ 18 mois, 40 secondes de secousses à 39 °C, examen normal : quel traitement de fond ?
 - Lévétiracétam / Lamotrigine / Clobazam mensuel
+~ Parents qui réclament du valproate après une crise fébrile brève : que prescrire ?
 
 @ r61-v70-147-14
 = Fièvre : quelle structure règle la température centrale ? ⇒ Hypothalamus antérieur
@@ -15652,6 +15698,7 @@ x L’œil est à l’abri ⇄ L’œil peut être menacé
 ~ Rhume : quel type de microbe ?
 ~ Un antibiotique ne sert à rien dans un rhume : à cause de quel agent ?
 - Pneumocoque / Champignons
+~ Nez qui coule, gorge rouge, crèche entière touchée : quel type d’agent ?
 
 @ r61-sin-w-img
 = Sinusite récidivante de l’adulte : examen d’imagerie de référence ? ⇒ Scanner des sinus
@@ -16521,6 +16568,7 @@ x Les membranes de la diphtérie se décollent facilement ⇄ Les membranes de l
 ~ Cloques au fond de la gorge en plein été : quel virus ?
 ~ Herpangine : quel virus ?
 - Adénovirus / HHV-6
+~ Mains, pieds, bouche et gorge vésiculeuse : quel virus ?
 
 @ r61-ang-w-vesic-hsv
 = Enfant, gingivostomatite fébrile douloureuse avec vésicules sur les lèvres et la langue ? ⇒ Primo-infection herpétique
@@ -16670,12 +16718,14 @@ x Les membranes de la diphtérie se décollent facilement ⇄ Les membranes de l
 ~ Quel caractère au toucher sépare membrane et simple dépôt ?
 ~ Dépôt gris sur les tonsilles, on frotte avec l’abaisse-langue : que montre une membrane ?
 - Elles sont solubles / Elles sont pulsatiles / Elles sont transparentes
+~ Diphtérie possible : que donnent les fausses membranes au frottement ?
 
 @ r61-v70-149-19
 = Angine : quel aspect des amygdales n’indique pas le germe ? ⇒ Rouge ou à points blancs
 ~ Quel aspect impose un test pour trancher virus ou bactérie ?
 ~ 6 ans, amygdales tachetées de blanc, 39 °C : quel aspect ne permet pas de conclure ?
 - Vésicules / Nécrose / Vésicules unilatérales
+~ Angine érythématopultacée banale : quel aspect ont les amygdales ?
 
 @ r61-v70-149-20
 = Mac Isaac : quel âge ajoute un point ? ⇒ Moins de 15 ans
@@ -26625,6 +26675,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quel trouble oculomoteur naît entre les noyaux du III et du VI ?
 ~ Femme de 29 ans, regard à gauche, œil droit qui reste au milieu : quelle atteinte ?
 - Skew deviation / Syndrome de Horner / Paralysie du IV
+~ Adduction impossible d’un œil, nystagmus de l’autre : quel trouble ?
 
 @ r61-v71-104-03
 = Quelle maladie démyélinise le système nerveux central par poussées ? ⇒ Sclérose en plaques
@@ -26645,6 +26696,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ À quel ophtalmologiste rattache-t-on la pupille qui s’ouvre à l’éclairage alterné ?
 ~ Ancienne névrite optique droite, pupille droite qui se dilate à la lampe : quel nom ?
 - Holmes / Parinaud / Hutchinson
+~ Éclairage alterné des deux yeux : quel éponyme si la pupille se dilate ?
 
 @ r61-v71-127-05
 = Quelle enzyme bloque le finastéride ? ⇒ 5-alpha-réductase
@@ -26657,6 +26709,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quelle atteinte laisse plisser le front des deux côtés ?
 ~ Bouche déviée, front mobile, bras faible du même côté : quelle paralysie ?
 - Paralysie de Bell / Tétanie / Zona du ganglion géniculé
+~ Rire spontané intact, sourire commandé asymétrique : quelle paralysie ?
 
 @ r61-v71-149-04
 = À quelle classe appartiennent josamycine et azithromycine ? ⇒ Macrolide
