@@ -489,6 +489,8 @@ function reviewForm(card) {
   if (focusPlan && focusPlan.mode === 'errors') return card;
   const record = historyIndex().get(card.id);
   if (!record) return card;
+  // Affirmation ratée à revérifier : seule la forme d’origine la repose à coup sûr.
+  if (slipped(record.last)) return card;
   const missed = record.last.outcome !== 'correct';
   const forms = formsFor(card, record).filter(([form]) => !missed || form !== 'rappel');
   if (!forms.length || Math.random() >= (missed ? MISSED_FORM_SHARE : formShare())) return card;

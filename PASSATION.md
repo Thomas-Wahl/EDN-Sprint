@@ -133,6 +133,7 @@ Scripts classiques avec `defer`, sans modules ES. **L'ordre des balises dans `in
   - `markLesson` surligne dans l'explication la phrase qui parle de l'erreur.
   - La correction d'une erreur reste affichée selon sa longueur, 12 s au plus, au lieu de 4,8 s ; au doigt, la toucher la retient.
   - Le champ `rate` de la réponse garde l'empreinte de l'affirmation ou du piège raté : il fait partie du tirage suivant de la carte, si elle revient sous sa forme d'origine (`sampleMissed`).
+  - Une question comptée réussie avec une affirmation ratée (3 sur 4) garde son score, mais revient au bout de 5 min (`slip`, `progression.js`). Ce retour, s'il est réussi, n'allonge pas l'intervalle.
 - **Révisions à long terme** : au plus 35 % des tirages.
 - **Quand une question revient**, le jeu tire jusqu'à dix fois pour trouver un affichage jamais montré, et peut changer sa forme (choix unique en saisie, choix multiple en vrai/faux, etc.).
 - **Temps de réponse** : calculé sur la longueur du texte et le geste demandé (`roundSeconds` dans `src/game.js`).

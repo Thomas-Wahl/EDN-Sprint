@@ -136,7 +136,7 @@ function dueReview() {
     due.push({ card: cardsById.get(id), state });
   }
   if (!due.length) return null;
-  const relearning = due.filter(({ state }) => !state.lastOk);
+  const relearning = due.filter(({ state }) => !state.lastOk || state.slip);
   // Les rappels d’erreurs occupent au plus ≈ RELEARN_SHARE des tirages : un
   // joueur qui rate beaucoup voit encore surtout des questions nouvelles.
   if (relearning.length && Math.random() < RELEARN_SHARE) {
@@ -147,6 +147,8 @@ function dueReview() {
     const stale = relearning.filter(({ state }) => state.last <= now - 3 * 3600e3);
     const queue = fresh.length && (!stale.length || Math.random() < 0.75) ? fresh : stale;
     const { card, state } = queue.reduce((a, b) => (a.state.due <= b.state.due ? a : b));
+    // Une seule affirmation ratée : la même carte, qui la repose (sampleMissed, formes.js).
+    if (state.slip) return card;
     // Premier rappel : une variante (autre carte du même objectif), pour
     // réapprendre la notion et pas la forme ; la carte ratée revient ensuite
     // telle quelle, et ainsi de suite en alternance (choix de Neperion,
@@ -162,7 +164,7 @@ function dueReview() {
     }
     return card;
   }
-  const longTerm = due.filter(({ state }) => state.lastOk);
+  const longTerm = due.filter(({ state }) => state.lastOk && !state.slip);
   // Les révisions occupent au plus ≈ 35 % des tirages : la banque reste à découvrir.
   if (!longTerm.length || Math.random() >= Math.min(0.35, 0.15 + 0.02 * longTerm.length)) return null;
   // Les plus probables aux EDN et les plus oubliées d’abord.

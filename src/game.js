@@ -857,6 +857,16 @@ function finish(result) {
       ? 'Combo terminé'
       : 'La prochaine question arrive automatiquement · ' +
         (matchMedia('(hover: none)').matches ? 'touche' : 'survole') + ' la correction pour la garder.';
+  // Tri, appariement, ordre : la grille se corrige en place (vert, rouge, liens manquants).
+  if (round.phase === 'core' && fraction < 1) round.response.reveal?.();
+  // Ce qui a trompé le joueur : affirmation mal jugée, option ou réponse fausse.
+  const typed = round.coreMode === 'text' && round.coreFraction === 0 ? round.coreGiven : null;
+  const missed =
+    round.phase !== 'core' || fraction === 1
+      ? null
+      : typed
+        ? { label: typed, words: card.answers[0] }
+        : (round.response.missed?.() ?? null);
   const elapsed = Math.max(0, gameTime() - start);
   const fast = distance < length * 0.62;
   const bonus = comboSuccess ? combo.path.length * 75 : 0;
@@ -884,6 +894,8 @@ function finish(result) {
     relais: relayedBy.get(card.id),
     enonce: card.enonce || undefined,
     vu: card.vu,
+    // Avant l’ajout à l’historique : la mémoire s’en sert (slipped, progression.js).
+    rate: missed ? textPrint(missed.source ?? missed.label) : undefined,
   };
   standInFor.delete(card.id);
   relayedBy.delete(card.id);
@@ -938,17 +950,6 @@ function finish(result) {
   };
   const title = document.createElement('strong');
   title.textContent = label[outcome];
-  // Tri, appariement, ordre : la grille se corrige en place (vert, rouge, liens manquants).
-  if (round.phase === 'core' && fraction < 1) round.response.reveal?.();
-  // Ce qui a trompé le joueur : affirmation mal jugée, option ou réponse fausse.
-  const typed = round.coreMode === 'text' && round.coreFraction === 0 ? round.coreGiven : null;
-  const missed =
-    round.phase !== 'core' || fraction === 1
-      ? null
-      : typed
-        ? { label: typed, words: card.answers[0] }
-        : (round.response.missed?.() ?? null);
-  if (missed) attempt.rate = textPrint(missed.source ?? missed.label);
   // Rafale d’origine : la version juste de l’affirmation ratée remplace la réponse type.
   const factOnly = Boolean(missed?.fact) && !card.form;
   if (factOnly) {
@@ -1020,6 +1021,8 @@ function finish(result) {
   if (memory)
     notes.push(dashboardNode('p', !memory.lastOk
       ? 'Mémoire · notion en rouge · elle reviendra dans quelques questions'
+      : memory.slip
+      ? 'Mémoire · réussie, avec une erreur · elle reviendra dans environ ' + formatDelay(slipDelay)
       : 'Mémoire · acquise · ' + memory.ok + ' rappel' + (memory.ok > 1 ? 's' : '') +
         ' réussi' + (memory.ok > 1 ? 's' : '') + ' · demi-vie ' + formatDelay(memory.half) +
         ' · prochaine révision dans ' + formatDelay(memory.due - Date.now()),
