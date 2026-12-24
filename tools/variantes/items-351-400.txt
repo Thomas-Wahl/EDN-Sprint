@@ -153,6 +153,7 @@ x Un antécédent psychiatrique dispense de chercher une cause organique ⇄ Une
 = Agitation : arguments pour une cause non psychiatrique ? ⇒ Début brutal ; Troubles de la vigilance ; Anomalie des constantes ; Âge > 40 ans sans antécédent
 ~ Agité : qu’est-ce qui fait chercher une cause médicale ?
 ~ Agitation : quels indices contre une maladie psychiatrique ?
+~ Première agitation à 70 ans : quels éléments plaident pour une cause organique ?
 
 @ r61-agit-mineur
 = Hospitalisation psychiatrique d’un mineur : vrai ou faux ? ⇒ Décidée par les titulaires de l’autorité parentale ; pas de SDT ; SDRE possible
@@ -4844,12 +4845,14 @@ x Le ventre respire normalement ⇄ Le ventre ne suit plus la respiration
 ~ Pancréatite : que perfuser, quand remanger ?
 ~ Premiers jours d’une pancréatite : tri du vrai et du faux.
 + Un antalgique fort est souvent nécessaire ⇄ Un antalgique fort est contre-indiqué
+~ Remplissage, jeûne et sonde gastrique dans la pancréatite : vrai ou faux ?
 
 @ r61-panc-t-ttt2
 = Pancréatite sévère : voie de nutrition préférée ? ⇒ Entérale
 ~ Pancréatite grave : par où nourrir le patient ?
 ~ Nourrir pendant une pancréatite sévère : quelle voie choisir ?
 - Sous-cutanée / Aucune pendant 10 jours
+~ Pancréatite nécrosante, repas impossibles : comment apporter les calories ?
 
 @ r61-panc-t3-dd1
 = Douleur épigastrique aiguë : causes extra-digestives à évoquer ? ⇒ Infarctus inférieur ; Pneumopathie de la base ; Colique néphrétique
@@ -4964,18 +4967,21 @@ x L’IRM ne voit pas les calculs du cholédoque ⇄ La bili-IRM voit les calcul
 ~ Pancréatite : après combien de temps une défaillance devient-elle « persistante » ?
 ~ Atlanta : quelle durée de défaillance classe la pancréatite comme grave ?
 - Plus d’une heure / Plus de 30 jours
+~ Insuffisance rénale au cours d’une pancréatite : quelle persistance la rend grave ?
 
 @ r61-panc-y-ur3
 = Évaluation de la gravité d’une pancréatite aiguë à l’admission : vrai ou faux ? ⇒ Vrai
 ~ Pancréatite à l’arrivée : comment juger la gravité ?
 ~ Pancréatite du premier jour : tri du vrai et du faux.
 + L’état clinique est réévalué chaque jour ⇄ L’état clinique est jugé une seule fois
+~ Lipase, scanner et SIRS à l’admission : vrai ou faux ?
 
 @ r61-panc-y-ur4
 = Pancréatite aiguë avec polypnée et défaillance neurologique : orientation ? ⇒ Soins intensifs ou réanimation
 ~ Pancréatite et confusion, il respire à {30-36}/min : où le soigner ?
 ~ Deux organes lâchent dans une pancréatite : quel service ?
 - Service de gastro sans surveillance / Centre de rééducation
+~ Pancréatite avec hypoxémie et somnolence : vers quelle unité transférer ?
 
 @ r61-v69-358-01
 = Pancréatite aiguë : quelle raison de faire un scanner dès l’arrivée ? ⇒ Doute diagnostique
@@ -6863,12 +6869,14 @@ x L’IRM se fait d’emblée ⇄ L’IRM se discute après les radios et l’é
 ~ Cheville tordue : où appuyer pour savoir si une radio est utile ?
 ~ Ottawa : quelle partie des malléoles palpe-t-on ?
 - Milieu du mollet / Pli du genou
+~ Critères d’Ottawa : quelle portion osseuse de la cheville doit être indolore ?
 
 @ r61-pa-s-img2
 = Entorse de cheville : point osseux du pied imposant une radiographie ? ⇒ Base du 5e métatarsien
 ~ Cheville tordue : quel os du pied faut-il aussi palper ?
 ~ Entorse en dedans : quel relief du bord externe du pied peut casser ?
 - Tête du 1er métatarsien / Voûte plantaire
+~ Au-delà des malléoles et du naviculaire : quelle saillie latérale du pied palper ?
 
 @ r61-pa-s3-bur1
 = Bursite olécranienne septique : traitement ? ⇒ Antistaphylococcique, ± drainage
@@ -6896,11 +6904,13 @@ x L’IRM se fait d’emblée ⇄ L’IRM se discute après les radios et l’é
 ~ Épaule gelée : que sais-tu ?
 ~ Capsulite : vrai ou faux ?
 + La rotation externe est la plus limitée ⇄ La rotation interne est la seule limitée
+~ Épaule bloquée dans tous les plans, cliché demandé : vrai ou faux ?
 
 @ r61-pa-t-cap2
 = Capsulite rétractile : terrain favorisant ? ⇒ Diabète ; Dysthyroïdie ; Post-traumatique
 ~ Épaule gelée : chez qui la voit-on ?
 ~ Quels terrains favorisent une capsulite de l’épaule ?
+~ Perte de rotation externe passive de l’épaule : quels antécédents rechercher ?
 
 @ r61-pa-t3-ott1
 = Règles d’Ottawa de la cheville : âge imposant la radiographie selon certaines versions ? ⇒ Plus de 55 ans
@@ -7340,6 +7350,7 @@ x Une plaque dispense l’os de consolider ⇄ L’os doit consolider malgré la
 ~ Fémur cassé au milieu chez un adulte : que pose le chirurgien ?
 ~ Fracture de la diaphyse fémorale : quelle fixation ?
 - Fixateur externe définitif / Vis isolée
+~ Fémur brisé à mi-hauteur dans un accident de moto : quel implant ?
 
 @ r61-prot-r3-inf1
 = Prothèse articulaire restant douloureuse : complication à rechercher systématiquement ? ⇒ Infection
@@ -7466,6 +7477,7 @@ x On traite sans reprendre au bloc ⇄ Une reprise au bloc est en général néc
 ~ Fracture ouverte Gustilo III : quel type de fixation ?
 ~ Quelle fixation évite de placer du métal dans un foyer souillé ?
 - Cerclage / Plaque vissée / Vis canulée
+~ Os fracturé avec plaie souillée : quel dispositif stabilise à distance du foyer ?
 
 @ r61-v70-362-02
 = Remplacement de la seule tête fémorale : quel nom d’implant ? ⇒ Prothèse intermédiaire
@@ -8309,6 +8321,7 @@ x Un plâtre serré soulage la douleur ⇄ Une douleur sous plâtre fait ouvrir 
 ~ Bébé de 3 mois « tombé en marchant » : quelle discordance ?
 ~ Quelle incohérence de l’histoire fait penser à une maltraitance ?
 - Chute au sport / Témoin présent / Appel rapide
+~ Lésion que l’âge moteur du nourrisson rend impossible : que dire des explications données ?
 
 @ r61-v70-364-03
 = Fractures de côtes postérieures d’un nourrisson : quel mécanisme ? ⇒ Compression du thorax
@@ -11372,12 +11385,14 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quel comportement des parents face à une blessure éveille le doute ?
 ~ Brûlure vieille de quatre jours, « on pensait que ça passerait » : quel signe ?
 - Venue avec les grands-parents / Demande de certificat / Vaccins à jour
+~ Fracture montrée au médecin une semaine plus tard : quel élément suspect ?
 
 @ r61-v71-364-06
 = Quel désaccord entre récit et blessure évoque la maltraitance ? ⇒ Récit incompatible
 ~ Comment l’histoire racontée peut-elle trahir des sévices ?
 ~ « Il s’est retourné », fémur cassé à 6 semaines : que dire de l’explication ?
 - Récit bref / Récit écrit / Récit en langue étrangère
+~ Mécanisme décrit et lésion osseuse ne concordent pas : quel signal pour le pédiatre ?
 
 @ r61-v71-355-07
 = Quel rapport sanguin monte quand le saignement digestif vient du haut ? ⇒ Urée sur créatinine
@@ -11876,6 +11891,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quelle opération change l’axe d’un membre sans toucher au cartilage ?
 ~ Sportif, jambes arquées, gonarthrose médiale débutante : quelle opération ?
 - Méniscectomie / Ligamentoplastie / Curetage
+~ Usure interne du genou avant 60 ans, morphotype arqué : quelle chirurgie conservatrice ?
 
 @ r61-v71-362-03
 = Fracture ouverte souillée : quel montage laisse la plaie libre ? ⇒ Fixateur externe
@@ -12262,6 +12278,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Que redouter en réexpansant un poumon affaissé depuis une semaine ?
 ~ Drain posé, −30 cmH2O d’emblée, mousse et SpO2 à 84 % : quelle complication ?
 - Médiastinite / Bronchospasme allergique / Tamponnade
+~ Pneumothorax ancien évacué trop vite : quel accident pulmonaire ?
 
 @ r61-v71-360-03
 = Premier décollement chez un jeune qui respire bien : quelle conduite simple ? ⇒ Surveillance ambulatoire

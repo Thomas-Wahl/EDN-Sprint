@@ -106,6 +106,7 @@
 ~ Il a de la fièvre, délire et cherche ses mots : quel syndrome ?
 ~ Le cerveau lui-même est infecté : comment nommer ce syndrome ?
 - Vestibulaire / Extrapyramidal
+~ Fièvre avec troubles du comportement et crise convulsive : quel syndrome ?
 
 @ r61-men-e-hemo1
 = Suspicion de méningite : anomalie faisant différer la ponction lombaire ? ⇒ Trouble de l’hémostase connu
@@ -1182,6 +1183,7 @@ x Le méningocoque en est une cause rare ⇄ Le méningocoque en est la premièr
 = Endocardite suspectée : quand débuter l’antibiothérapie dès les hémocultures prélevées ? ⇒ Sepsis ou choc septique ; Forte suspicion avec échographie évocatrice ; Indication chirurgicale urgente
 ~ Dans quels cas d’endocardite traiter sans attendre le germe ?
 ~ Endocardite : quelles situations imposent un antibiotique immédiat ?
+~ Endocardite probable : qu’est-ce qui interdit d’attendre les cultures ?
 
 @ lot-152-16
 = Endocardite à streptocoque oral : quel examen d’imagerie cherche la porte d’entrée ? ⇒ Panoramique dentaire
@@ -1193,6 +1195,7 @@ x Le méningocoque en est une cause rare ⇄ Le méningocoque en est la premièr
 = Quelles consignes donner à un patient après une endocardite ? ⇒ Hygiène bucco-dentaire rigoureuse ; Consultation dentaire 1 à 2 fois par an ; Éviter piercings et tatouages
 ~ Que recommander après la guérison d’une endocardite ?
 ~ Prévenir une récidive d’endocardite : quels conseils ?
+~ Sortie d’hôpital après une endocardite : quelle éducation du patient ?
 
 @ lot-152-18
 = Patient du groupe A : quels gestes justifient une antibioprophylaxie ? ⇒ Extraction dentaire ; Détartrage
@@ -1273,6 +1276,7 @@ x L’échographie devient inutile ⇄ L’échographie reste le premier examen
 ~ Extraction dentaire chez un ancien malade d’endocardite : que prescrire avant ?
 ~ Antécédent d’endocardite et détartrage : quelle antibioprophylaxie ?
 - Métronidazole 3 jours avant / Chlorhexidine seule
+~ Avulsion d’une dent chez un porteur de prothèse valvulaire : quelle prophylaxie orale ?
 
 @ r61-ei-d-edu2
 = Après une endocardite : rythme du suivi dentaire ? ⇒ Deux fois par an
@@ -1470,6 +1474,7 @@ x Une seule hémoculture suffit avant de traiter ⇄ Trois paires d’hémocultu
 ~ Endocardite avec choc : à quel moment l’antibiotique ?
 ~ Suspicion d’endocardite et sepsis grave : quand traiter ?
 - Après avis chirurgical / Après la coloscopie
+~ Souffle récent et hypotension fébrile : à quel moment perfuser l’antibiotique ?
 
 @ r61-ei-ov3-eto1
 = {Bioprothèse|Valve mécanique} aortique, fièvre, ETT sans végétation : examen suivant ? ⇒ Échocardiographie transœsophagienne
@@ -1660,6 +1665,7 @@ x Traiter à l’aveugle ne change rien aux hémocultures ⇄ Traiter à l’ave
 ~ Valve native, sepsis venu de la ville : quel antibiotique probabiliste ?
 ~ Endocardite communautaire grave, germe inconnu : que perfuser ?
 - Aciclovir-cotrimoxazole / Métronidazole seul
+~ Endocardite aiguë sans prothèse, patient instable : quelle trithérapie de départ ?
 
 @ r61-ei-v2-def-duke
 = Diagnostic d’une endocardite infectieuse : vrai ou faux ? ⇒ Critères de Duke : microbiologie + imagerie
@@ -1716,12 +1722,14 @@ x Les flacons sont jetés après 2 jours ⇄ Les flacons sont gardés plus longt
 ~ Choc septique sur endocardite : quand injecter l’antibiotique ?
 ~ Endocardite avec défaillance hémodynamique : quel moment pour traiter ?
 - Le lendemain, après la réunion d’équipe / Après la chirurgie
+~ Noradrénaline en cours, végétation à l’échographie : quand commencer l’antibiotique ?
 
 @ r61-ei-w-atb-prothese
 = Endocardite précoce sur prothèse valvulaire, sepsis : antibiothérapie probabiliste ? ⇒ Vancomycine, gentamicine, rifampicine
 ~ Prothèse posée il y a 2 mois, endocardite avec sepsis : quel traitement ?
 ~ Endocardite précoce sur prothèse, germe inconnu : quelle association ?
 - Cotrimoxazole, macrolide / Pénicilline V orale
+~ Valve remplacée depuis moins d’un an, fièvre et sepsis : quels antibiotiques associer ?
 
 @ r61-ei-w-def-duke
 = Critères de Duke : combinaison diagnostique d’endocardite certaine ? ⇒ Deux critères majeurs
@@ -2361,6 +2369,7 @@ x Dix jours suffisent sur prothèse ⇄ Six semaines sont nécessaires sur proth
 ~ Quel rythme d’administration limite la toxicité rénale de l’aminoside ?
 ~ Endocardite à entérocoque, clairance 65 : à quel rythme injecter l’aminoside ?
 - Huit / Deux par semaine / Six
+~ Aminoside d’une endocardite à streptocoque : combien d’administrations quotidiennes ?
 
 @ r61-v70-152-65
 = Entérocoque résistant fort à la gentamicine : quelle association bactéricide ? ⇒ Amoxicilline et ceftriaxone
@@ -2466,12 +2475,14 @@ x Dix jours suffisent sur prothèse ⇄ Six semaines sont nécessaires sur proth
 = Prothèses valvulaires : complications ? ⇒ Thrombose de valve ; Endocardite ; Fuite paraprothétique ; Hémorragie sous AVK
 ~ Que peut-il arriver à une valve artificielle ?
 ~ Porteur de prothèse valvulaire : quelles complications surveiller ?
+~ Remplacement valvulaire ancien : quels accidents redouter au fil des années ?
 
 @ r61-prov-m-cpl2
 = Valve mécanique, dyspnée, clic disparu : diagnostic ? ⇒ Thrombose de valve
 ~ On n’entend plus le clic et il s’essouffle : que se passe-t-il ?
 ~ Valve mécanique silencieuse : complication ?
 - Embolie pulmonaire / Désadaptation du ventricule gauche
+~ INR négligé, prothèse mécanique devenue muette, œdème pulmonaire : quelle cause ?
 
 @ r61-prov-n-sur1
 = Prothèse valvulaire : ETT de référence quand ? ⇒ 6 à 12 semaines après
@@ -4625,6 +4636,7 @@ x Une CRP élevée prouve une origine bactérienne ⇄ Une CRP élevée n’est 
 ~ Bactériémie et choc : comment choisir l’antibiotique de départ ?
 ~ Choc septique : que faire du spectre de l’antibiotique ?
 - Garder la même molécule qu’en ville / Se limiter aux Gram positifs
+~ Hémocultures en cours, noradrénaline débutée : comment ajuster la couverture antibiotique ?
 
 @ r61-bcm-enfant
 = Associe chaque âge pédiatrique au germe de bactériémie typique. ⇒ Nouveau-né : streptocoque B, E. coli ; enfant : pneumocoque, méningocoque
@@ -5010,6 +5022,7 @@ x Un anaérobie évoque les poumons d’abord ⇄ Un anaérobie évoque le tube 
 ~ Angiocholite avec frissons : quels antibiotiques ?
 ~ Quel traitement probabiliste d’un sepsis à point de départ biliaire ?
 - Fosfomycine orale / Rifampicine et isoniazide / Oxacilline
+~ Hémocultures positives sur obstacle cholédocien : que perfuser en probabiliste ?
 
 @ r61-v70-157-06
 = Bactériémie à SARM : antibiotique de référence ? ⇒ Vancomycine
@@ -5212,6 +5225,7 @@ x Un anaérobie évoque les poumons d’abord ⇄ Un anaérobie évoque le tube 
 ~ Pneumonie : il respire à {24-32}, PAS à {85-98}, il est confus. Quel qSOFA ?
 ~ Trois signes présents sur trois : quel qSOFA ?
 - 4 / 15
+~ Fréquence respiratoire, pression, conscience toutes anormales : combien de points au qSOFA ?
 
 @ r61-sep-ov3-rem1
 = Choc septique, 70 kg : remplissage initial ? ⇒ 2 100 mL de cristalloïdes
@@ -5455,6 +5469,7 @@ x La PCT donne le nom du germe ⇄ La PCT ne donne pas le nom du germe
 = Associe chaque site au prélèvement microbiologique adapté ⇒ Appariement site et prélèvement
 ~ Quel prélèvement pour quelle infection ?
 ~ Relie chaque site infecté à son examen microbiologique.
+~ Foyer suspecté dans un sepsis : que prélever pour chaque localisation ?
 
 @ r61-sep3-q-pf1
 = Enfant avec purpura fulminans : quelle dose de ceftriaxone injecter ? ⇒ 50 à 100 mg/kg
@@ -9583,6 +9598,7 @@ x Toute la classe est renvoyée ⇄ Les enfants sans toux restent à l’école
 ~ À quel terme la rubéole donne-t-elle le plus de malformations ?
 ~ Séroconversion rubéolique : quand le risque malformatif est-il maximal ?
 - 20 à 24 SA / 36 à 40 SA / Post-partum
+~ Surdité, cataracte et cardiopathie par rubéole : à quel terme le risque culmine-t-il ?
 
 @ r61-v70-164-03
 = Scarlatine : lignes rouge foncé au pli du coude, quel signe ? ⇒ Signe de Pastia
@@ -10113,6 +10129,7 @@ x Le VHA laisse un portage chronique ⇄ Le VHA guérit sans portage chronique
 = Virus et manifestation extrahépatique : appariez. ⇒ Appariement
 ~ Hépatite virale hors du foie : quel virus ?
 ~ Relie chaque atteinte extrahépatique à son virus.
+~ Cryoglobulinémie, périartérite noueuse : quel virus de l’hépatite derrière chacune ?
 
 @ r61-hep-r3-med1
 = Hépatite médicamenteuse : antibiotique classiquement en cause ? ⇒ Amoxicilline-acide clavulanique
@@ -10931,6 +10948,7 @@ x L’aspirine est le bon antipyrétique ⇄ Le paracétamol est le bon antipyr�
 ~ Zona sur plusieurs dermatomes : que chercher ?
 ~ Zona des deux côtés : quel terrain suspecter ?
 - Hypertension / Hyperuricémie
+~ Zona étendu à plusieurs territoires cutanés : quel état général explorer ?
 
 @ r61-herp-q-z2
 = Éruption du zona : vrai ou faux ? ⇒ Topographie radiculaire
@@ -11019,6 +11037,7 @@ x Il n’est pas contagieux ⇄ Il est contagieux tant qu’il suinte
 ~ Zona typique : quel examen demander ?
 ~ Bande de vésicules d’un seul côté : que prescrire comme examen ?
 - PCR dans le sang / Radiographie du thorax
+~ Éruption métamérique douloureuse après 60 ans : faut-il une confirmation au laboratoire ?
 
 @ r61-herp-varicelle
 = Caractéristiques cliniques de la varicelle ? ⇒ Éléments d’âges différents ; Atteinte du cuir chevelu ; Prurit
@@ -13441,6 +13460,7 @@ x La viande cuite les transmet mieux ⇄ Une cuisson suffisante réduit le risqu
 ~ Enfant qui a la diarrhée : quel médicament est permis ?
 ~ Tiorfan : quelle molécule aide un enfant diarrhéique ?
 - Élixir parégorique / Ciprofloxacine
+~ Gastroentérite de l’enfant, soluté déjà donné : quel antisécrétoire peut s’ajouter ?
 
 @ r61-dia-d-tiac1
 = TIAC : nombre minimal de cas ? ⇒ 2
@@ -13756,6 +13776,7 @@ x Boire fait durer la diarrhée ⇄ Boire n’allonge pas la diarrhée
 = Associe chaque traitement symptomatique de la diarrhée à son usage. ⇒ Racécadotril : antisécrétoire ; lopéramide : ralentisseur
 ~ Diarrhée : quel médicament fait quoi ?
 ~ Relie chaque médicament de la diarrhée à son action.
+~ Smectite, lopéramide, racécadotril : quelle action pour chacun ?
 
 @ r61-dia-v-urg-signes
 = Signes imposant une prise en charge urgente d’une diarrhée aiguë ? ⇒ Temps de recoloration allongé ; Somnolence ; Vomissements incoercibles
@@ -13962,6 +13983,7 @@ x L’eau pure suffit ⇄ L’eau pure ne suffit pas
 ~ Que faire de l’alimentation pendant une gastroentérite bénigne ?
 ~ Gastroentérite depuis hier, faim revenue : quelle consigne ?
 - Alcool modéré / Régime sans sel / Régime hyperprotidique
+~ Adulte atteint de diarrhée banale : jeûner ou non ?
 
 @ r61-v70-176-14
 = Shigellose : pourquoi traiter même une forme peu sévère ? ⇒ Réduire la contagion
@@ -14218,6 +14240,7 @@ x L’eau pure suffit ⇄ L’eau pure ne suffit pas
 ~ Vancomycine contre E. coli : quel effet ?
 ~ Paroi à Gram négatif : que peut la vancomycine ?
 - Partielle à forte dose / Retardée de 24 heures
+~ Glycopeptide et entérobactérie : quelle efficacité attendre ?
 
 @ r61-ainf-f-av1
 = Infection virale sans antiviral spécifique en pratique courante ? ⇒ Rougeole
@@ -16800,6 +16823,7 @@ x Le prurit manque souvent ⇄ Le prurit est constant
 ~ Bébé qui se gratte, joues suintantes, fesses indemnes : quel diagnostic ?
 ~ Eczéma des convexités du visage chez un nourrisson : quelle maladie ?
 - Impétigo / Érythème fessier
+~ Lésions suintantes et prurigineuses du visage à 5 mois, asthme chez la mère : maladie ?
 
 @ r61-da-w-evol-adulte
 = Dermatite atopique selon l’âge : vrai ou faux ? ⇒ Adulte : visage, cou, plis
@@ -17142,6 +17166,7 @@ x Ils explorent une allergie immédiate ⇄ Ils explorent une allergie retardée
 = Associer caractéristique et dermatose ⇒ Associer
 ~ Durée et aspect d’une lésion : quelle dermatose ?
 ~ Relie chaque signe cutané à la maladie.
+~ Urticaire, angio-œdème, érythème polymorphe : quel aspect pour chacun ?
 
 @ r61-ur-r3-adr1
 = Anaphylaxie : site recommandé pour l’injection IM d’adrénaline ? ⇒ Face antérolatérale de la cuisse
@@ -17304,6 +17329,7 @@ x Les lésions desquament en guérissant ⇄ Les lésions disparaissent sans tra
 ~ Plaques qui grattent : quel comportement affirme l’urticaire ?
 ~ Urticaire ou érythème polymorphe : quel caractère tranche pour la première ?
 - Lésions en cocarde des paumes / Lésions douloureuses pigmentées
+~ Papules œdémateuses entourées au stylo : quelle évolution en 24 heures affirme l’urticaire ?
 
 @ r61-ur-w-ttt-cortico
 = Urticaire aiguë sans gravité : vrai ou faux ? ⇒ Corticoïdes non recommandés en routine
@@ -17399,18 +17425,21 @@ x Des tests allergologiques sont faits à chaque fois ⇄ Les tests se font si u
 ~ Gonflement indolore des lèvres sans rougeur : quel nom ?
 ~ Visage déformé par un œdème profond apparu en une heure : diagnostic ?
 - Rosacée / Cellulite / Lupus
+~ Gonflement brutal d’une paupière et de la langue, sans démangeaison : quel terme ?
 
 @ r61-v70-187-03
 = Photo : plaques urticariennes fixes depuis 3 jours, purpuriques. Diagnostic à évoquer ? ⇒ Vascularite urticarienne
 ~ Lésions fixes et douloureuses laissant une trace brune : quel diagnostic ?
 ~ Pseudo-urticaire persistante avec purpura : quel diagnostic ?
 - Eczéma nummulaire / Pityriasis / Lichen plan
+~ Plaques cuisantes durant plus de 24 heures et virant au brun : que confirmera la biopsie ?
 
 @ r61-v70-187-04
 = Photo : relief blanc rouge suivant le trait d’un stylo mousse. Nom ? ⇒ Dermographisme
 ~ Peau qui gonfle là où on l’a frottée : quel phénomène ?
 ~ Écrire sur la peau et voir apparaître des stries : quel nom ?
 - Larva migrans / Livedo / Vergetures
+~ Urticaire physique la plus fréquente, provoquée par la friction : laquelle ?
 
 @ r61-v70-187-05
 = Signe précurseur d’une anaphylaxie aux mains et aux pieds ? ⇒ Prurit palmoplantaire
@@ -17472,6 +17501,7 @@ x Des tests allergologiques sont faits à chaque fois ⇄ Les tests se font si u
 ~ Peau quadrillée et grise d’un atopique : quel mot ?
 ~ Quelle conséquence visible du grattage chronique dans l’eczéma ?
 - Xanthome / Chéloïde
+~ Eczéma ancien des plis : comment appeler la peau devenue épaisse ?
 
 @ r61-v70-187-15
 = Photo : eczéma couvert de croûtes jaune miel. Complication ? ⇒ Impétiginisation
@@ -17485,6 +17515,7 @@ x Des tests allergologiques sont faits à chaque fois ⇄ Les tests se font si u
 ~ Atopique fébrile, vésicules hémorragiques groupées : quel syndrome ?
 ~ Quelle complication herpétique menace l’atopique ?
 - Stevens-Johnson / Sweet / Impétigo simple
+~ HSV-1 sur une peau atopique, fièvre à 39 °C : quel nom porte cette pustulose ?
 
 @ r61-v70-187-17
 = Dermocorticoïde : quantité pour deux mains de surface chez l’adulte ? ⇒ Une phalangette
@@ -18103,6 +18134,7 @@ x Des tests allergologiques sont faits à chaque fois ⇄ Les tests se font si u
 = Asthme (GINA) : éléments de définition ? ⇒ Inflammation chronique ; Symptômes variables ; Obstruction réversible ; Hyperréactivité bronchique
 ~ Que retient GINA pour définir l’asthme ?
 ~ Asthme : quelles caractéristiques inflammatoires, cliniques et fonctionnelles ?
+~ Maladie asthmatique : quels éléments figurent dans sa définition internationale ?
 
 @ r61-as-r-efr1
 = Critère de réversibilité significative du VEMS ? ⇒ ≥ 12 % et ≥ 200 mL
@@ -18539,12 +18571,14 @@ x Les corticoïdes oraux sont le premier traitement de fond ⇄ Les corticoïdes
 = Diagnostics différentiels d’un asthme ? ⇒ Corps étranger ; Insuffisance cardiaque ; Dysfonction des cordes vocales
 ~ Ça siffle, mais est-ce un asthme ? Que discuter d’autre ?
 ~ Quelles maladies imitent un asthme ?
+~ Sifflements expiratoires résistants au traitement : quels autres diagnostics envisager ?
 
 @ r61-as-y-dg2
 = Suspicion d’asthme, spirométrie normale : examen à proposer ? ⇒ Test à la méthacholine
 ~ Sifflements nocturnes, EFR normale : comment prouver l’hyperréactivité ?
 ~ Quel test de provocation bronchique pour un asthme douteux ?
 - Test de marche de 6 minutes / Test à la sueur
+~ VEMS normal mais symptômes évocateurs : quel examen de seconde intention ?
 
 @ r61-as-y-dg3
 = Asthme et recherche d’une allergie : vrai ou faux ? ⇒ Vrai
@@ -18673,12 +18707,14 @@ x On arrête le traitement dès que tout va bien ⇄ Le traitement de fond se po
 ~ DEP matin et soir : quelle variabilité est anormale ?
 ~ Suivi du débit de pointe : quel pourcentage de variation oriente ?
 - > 80 % / > 2 % / > 45 %
+~ Carnet de débit expiratoire de pointe : à partir de quel écart quotidien moyen ?
 
 @ r61-v70-188-05
 = Sibilants chez un fumeur de 65 ans, VEMS non réversible : diagnostic ? ⇒ BPCO
 ~ VEMS/CVF bas inchangé après salbutamol chez un tabagique : maladie ?
 ~ Quelle maladie obstructive n’est pas complètement réversible ?
 - Trachéomalacie / Pneumopathie interstitielle / Pleurésie
+~ Toux chronique de fumeur et trouble ventilatoire obstructif permanent : quelle affection ?
 
 @ r61-v70-188-06
 = Asthme professionnel : premier métier touché en France ? ⇒ Boulanger
@@ -19906,6 +19942,7 @@ x Des antinucléaires à 1/80 prouvent un lupus ⇄ Des antinucléaires à 1/80 
 ~ Soigner une maladie auto-immune : que sais-tu ?
 ~ Traitements des connectivites : vrai ou faux ?
 + L’arrêt du tabac est conseillé ⇄ Le tabac est sans effet sur ces maladies
+~ Prise en charge médicamenteuse d’une connectivite : vrai ou faux ?
 
 @ r61-mai-v-def
 = Auto-immunité : définition ? ⇒ Rupture de tolérance au soi
@@ -20715,18 +20752,21 @@ x Le soleil l’améliore ⇄ Le soleil peut l’aggraver
 ~ Lupus cutané laissant des cicatrices : quelle forme ?
 ~ Placard rouge, squameux puis atrophique du visage : quel type de lupus ?
 - Engelure lupique / Lupus profond
+~ Atteinte cutanée chronique du visage et du cuir chevelu, cicatricielle : quel nom ?
 
 @ r61-lup-w-cut-non-spe
 = Lésion cutanée vasculaire non spécifique évocatrice de SAPL associé au lupus ? ⇒ Livedo
 ~ Marbrures violacées en mailles chez une patiente lupique : quel signe ?
 ~ Quel aspect de la peau des membres oriente vers un SAPL au cours du lupus ?
 - Ichtyose / Xanthélasma
+~ Thromboses et anticoagulant circulant chez une lupique : que chercher sur ses jambes ?
 
 @ r61-lup-w-cut-subaigu
 = Lésions annulaires photosensibles du tronc sans cicatrice, anti-SSA positifs : forme ? ⇒ Lupus cutané subaigu
 ~ Anneaux rouges du dos après le soleil, guérison sans trace, anti-SSA : quel lupus ?
 ~ Éruption annulaire photosensible avec anti-SSA : quel diagnostic ?
 - Granulome annulaire / Dermatophytie
+~ Lésions arciformes des zones découvertes, anticorps anti-Ro : quel diagnostic dermatologique ?
 
 @ r61-lup-w-def-arthr
 = Manifestation articulaire typique du lupus ? ⇒ Polyarthrite non destructrice
@@ -21011,6 +21051,7 @@ x Des plaquettes basses l’excluent ⇄ Des plaquettes basses sont possibles
 ~ Dos des mains rouge : quel siège oriente vers un lupus ?
 ~ Lupus ou dermatomyosite aux mains : quelle zone pour le lupus ?
 - Au bout des doigts / Sur les poignets seuls / Sur les coudes
+~ Érythème des mains lupiques : quelle partie des doigts est touchée ?
 
 @ r61-v69-194-02
 = Livedo racemosa et AVC du sujet jeune : quel syndrome ? ⇒ Syndrome de Sneddon
@@ -21244,12 +21285,14 @@ x Des plaquettes basses l’excluent ⇄ Des plaquettes basses sont possibles
 ~ Quelles stries sombres sous-unguéales peut-on observer ?
 ~ Lupus en poussée, traits rouge sombre sous trois ongles : quel nom ?
 - Leuconychie / Hippocratisme / Onycholyse
+~ Capillaires des doigts atteints au cours d’un lupus : quel aspect sous l’ongle ?
 
 @ r61-v70-194-37
 = Lupus en poussée : quelle chute de cheveux régresse avec le traitement ? ⇒ Alopécie diffuse non cicatricielle
 ~ Quel type d’alopécie suit l’activité de la maladie ?
 ~ Poussée depuis un mois, cheveux clairsemés partout, cuir normal : quel type ?
 - Trichotillomanie / Alopécie de traction / Folliculite décalvante
+~ Cheveux d’une patiente lupique en poussée : quelle perte réversible observer ?
 
 @ r61-v70-194-38
 = Anticorps anti-nucléaires d’aspect centromérique : quelle maladie évoquer ? ⇒ Sclérodermie limitée
@@ -22997,6 +23040,7 @@ x Une radiographie normale exclut la PR ⇄ Une radiographie normale est fréque
 ~ Combien de Français portent HLA-B27 ?
 ~ HLA-B27 : quelle fréquence chez les gens sans maladie ?
 - Environ 25 % / Environ 2 pour 1 000
+~ Antigène HLA-B27 : quelle proportion de porteurs dans la population ?
 
 @ r61-spa-s-ex2
 = IRM des sacro-iliaques : signe d’atteinte inflammatoire active ? ⇒ Œdème osseux sous-chondral
@@ -23104,17 +23148,20 @@ x Fumer calme l’inflammation ⇄ L’arrêt du tabac est conseillé
 ~ Lombalgie nocturne d’un sujet jeune : que sais-tu ?
 ~ Douleur vertébrale de rythme inflammatoire : vrai ou faux ?
 + L’activité la soulage ⇄ Le repos la soulage
+~ Dos douloureux au repos, amélioré par le mouvement : vrai ou faux ?
 
 @ r61-spa-z-ar2
 = Spondyloarthrite : doigt entièrement gonflé « en saucisse » ? ⇒ Dactylite
 ~ Doigt en saucisse : quel est le mot médical ?
 ~ Tout le doigt est gonflé et rouge : quel signe de spondyloarthrite ?
 - Hippocratisme digital / Nodule de Bouchard
+~ Arthrite et ténosynovite d’un même doigt : quel terme technique ?
 
 @ r61-spa-z-ar3
 = Spondyloarthrite : localisations fréquentes d’enthésite ? ⇒ Talon ; Tubérosité tibiale antérieure ; Grand trochanter
 ~ Où un tendon fait-il mal dans une spondyloarthrite ?
 ~ Spondyloarthrite : quelles attaches de tendon examiner ?
+~ Insertions tendineuses touchées par l’inflammation : quels sites palper ?
 
 @ r61-spa-z2-dac1
 = Dactylite : lésion anatomique principale ? ⇒ Ténosynovite des fléchisseurs
@@ -23141,6 +23188,7 @@ x Fumer calme l’inflammation ⇄ L’arrêt du tabac est conseillé
 ~ Quels critères gradent la sacro-iliite sur une radio du bassin ?
 ~ Spondylarthrite ankylosante : quels critères radiologiques ?
 - Amsterdam / Vienne / Jones
+~ Bassin de face, sacro-iliaques cotées de 0 à 4 : à quels critères se réfère-t-on ?
 
 @ r61-v70-197-02
 = Spondyloarthrite axiale : place du méthotrexate ? ⇒ Inefficace sur le rachis
@@ -23666,12 +23714,14 @@ x Fumer calme l’inflammation ⇄ L’arrêt du tabac est conseillé
 = SDRC : formes cliniques ? ⇒ Ostéoporose transitoire de hanche ; Forme pseudo-inflammatoire ; Forme dystrophique ; Douleurs chroniques
 ~ Algodystrophie : sous quelles formes se présente-t-elle ?
 ~ Quels visages cliniques peut prendre un SDRC ?
+~ Du pied froid au genou chaud : quelles variantes du SDRC ?
 
 @ r61-sdrc-m-for2
 = Femme enceinte au 3e trimestre, coxalgie : évoquer ? ⇒ Ostéoporose transitoire de hanche
 ~ Dernier trimestre de grossesse et hanche douloureuse : quelle cause typique ?
 ~ Hanche déminéralisée chez une femme enceinte : diagnostic ?
 - Pubalgie sportive / Rupture du tendon d’Achille
+~ Coxalgie peu avant l’accouchement, tête fémorale déminéralisée : que suspecter ?
 
 @ r61-sdrc-medic
 = Médicaments pouvant favoriser un SDRC ? ⇒ Phénobarbital ; Isoniazide
@@ -23710,12 +23760,14 @@ x Fumer calme l’inflammation ⇄ L’arrêt du tabac est conseillé
 ~ Pied froid, bleuté, raide des mois après une fracture : quelle phase du SDRC ?
 ~ Syndrome douloureux régional complexe sans chaleur ni rougeur : quelle forme ?
 - Forme aiguë chaude / Forme infectieuse
+~ Main glacée et atrophiée, un an après un poignet cassé : quel stade du SDRC ?
 
 @ r61-sdrc-ov4-hanche1
 = Grossesse de {28-36} SA, douleur de hanche mécanique progressive, boiterie : diagnostic ? ⇒ Ostéoporose transitoire
 ~ Enceinte de {30-36} SA, elle boite, la hanche fait mal à l’appui : diagnostic ?
 ~ Œdème de la tête fémorale à l’IRM en fin de grossesse : que conclure ?
 - Sciatique L5 / Luxation congénitale
+~ Coxalgie d’appui à 32 SA, sans fièvre : quelle affection bénigne ?
 
 @ r61-sdrc-ov4-rx1
 = Entorse à J{7-10}, pied œdématié, douleur disproportionnée : aspect radiographique ? ⇒ Normale à ce stade
@@ -24063,6 +24115,7 @@ x Le SDRC n’arrive qu’après une chirurgie ⇄ Le SDRC peut survenir sans ch
 ~ Fille de 12 ans avec un SDRC froid : quel siège habituel ?
 ~ Algodystrophie pédiatrique : où siège-t-elle ?
 - Coude / Rachis
+~ Adolescente et SDRC : quelle région du corps est en cause le plus souvent ?
 
 @ r61-v70-199-22
 = IRM précoce d’un SDRC : signal osseux ? ⇒ Œdème médullaire
@@ -24095,6 +24148,7 @@ x Le SDRC n’arrive qu’après une chirurgie ⇄ Le SDRC peut survenir sans ch
 ~ Quel nom actuel pour l’algodystrophie sans lésion de nerf ?
 ~ Algodystrophie après une entorse, sans atteinte nerveuse : quel type ?
 - SDRC de type 2 / Neurofibromatose / Dermatomyosite
+~ Classification du SDRC sans lésion nerveuse identifiable : quel type ?
 
 @ r61-v70-199-27
 = Syndrome douloureux régional complexe : que vaut la CRP ? ⇒ Normale
@@ -24313,6 +24367,7 @@ x Un liquide clair prouve l’infection ⇄ Un liquide trouble fait craindre l�
 ~ Genou gonflé : comment savoir ce que contient l’épanchement ?
 ~ Quel geste identifie la nature d’un épanchement articulaire ?
 - IRM avec injection / Scanner osseux
+~ Mécanique, inflammatoire ou septique : quel geste départage les épanchements ?
 
 @ r61-epan-n-def2
 = Associer liquide articulaire et type ⇒ Associer
@@ -28161,12 +28216,14 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Fièvre, diarrhée et sodium bas : quelle pneumonie ?
 ~ Grippe apparente avec hyponatrémie et confusion : à quoi penser ?
 - Tuberculose miliaire / Bronchiolite / Angine à streptocoque
+~ Pneumonie avec troubles digestifs après un séjour à l’hôtel : quel germe suspecter ?
 
 @ r61-grip-p-dd2
 = Primo-infection VIH : délai après l’exposition ? ⇒ 2 à 6 semaines
 ~ Primo-infection VIH : combien de temps après le rapport ?
 ~ Fièvre et éruption après un risque VIH : quel délai compatible ?
 - 3 à 5 jours / 3 à 6 mois / 1 à 5 ans
+~ Séroconversion VIH symptomatique : dans quel intervalle après le contage ?
 
 @ edn-165-01-v58
 = Agent des oreillons ? ⇒ Paramyxovirus ourlien
@@ -29210,11 +29267,13 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Formes sévères de goutte ? ⇒ Goutte tophacée ; Arthropathie destructrice ; Goutte polyarticulaire chronique
 ~ Goutte évoluée : sous quelles formes ?
 ~ Goutte : quels tableaux sont graves ?
+~ Goutte non traitée pendant dix ans : quelles présentations sévères ?
 
 @ r61-as-e3-rem1
 = Asthme : éléments du remodelage bronchique ? ⇒ Épaississement de la membrane basale ; Hypertrophie du muscle lisse ; Hyperplasie des glandes à mucus
 ~ Bronches d’un asthmatique ancien : quelles modifications ?
 ~ Remodelage de l’asthme : que voit-on dans la paroi ?
+~ Biopsie bronchique d’un asthme persistant : quelles lésions de structure ?
 
 @ r61-ei-e3-rein1
 = Endocardite infectieuse : atteintes rénales possibles ? ⇒ Glomérulonéphrite à complexes immuns ; Infarctus rénal embolique ; Néphrotoxicité des aminosides
@@ -29225,11 +29284,13 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Candidémie en réanimation : facteurs de risque ? ⇒ Cathéter veineux central ; Antibiothérapie à large spectre ; Colonisation multiple
 ~ Réanimation : qui risque une candidémie ?
 ~ Candida dans le sang : quels facteurs favorisants ?
+~ Levure aux hémocultures d’un opéré digestif : quels éléments l’ont favorisée ?
 
 @ r61-icut-cellulite-examens
 = Examens de première intention devant une cellulite faciale ? ⇒ Scanner injecté si gravité ; Prélèvement du pus ; NFS et CRP
 ~ Cellulite du visage : que demander d’abord ?
 ~ Joue rouge, chaude, d’origine dentaire : quels examens ?
+~ Cellulite cervicofaciale : quel bilan au service d’urgence ?
 
 @ edn-178-02-v58
 = Qu’est-ce qu’une infection émergente ou réémergente ? ⇒ Agent nouvellement identifié ; Infection connue qui s’étend ; Majoritairement zoonotiques
@@ -29315,6 +29376,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Syndrome grippal : diagnostics différentiels à rechercher ? ⇒ Paludisme au retour de zone d’endémie ; Primo-infection VIH ; COVID-19
 ~ Allure de grippe : quelles autres maladies évoquer ?
 ~ Fièvre et courbatures : que chercher à part la grippe ?
+~ Test grippal négatif malgré fièvre et myalgies : quelles autres maladies rechercher ?
 
 @ r61-ist-hpv-ttt
 = Traitements des condylomes génitaux ? ⇒ Cryothérapie ; Imiquimod ; Podophyllotoxine ; Laser
@@ -30550,6 +30612,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Virus et antiviral : appariez. ⇒ Appariement
 ~ Quel médicament contre quel virus ?
 ~ Herpès, grippe, CMV, hépatite C : quel traitement pour chacun ?
+~ Ganciclovir, oseltamivir, valaciclovir : quel virus pour chacun ?
 
 @ r61-palu-w2-sur1
 = Associer chaque jour de surveillance au contrôle attendu. ⇒ Appariement
@@ -30865,16 +30928,19 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Associez chaque courbe thermique à l’infection qu’elle évoque. ⇒ Plateau à 40 °C, pouls dissocié → typhoïde
 ~ Courbe de fièvre : quelle infection derrière chacune ?
 ~ Relie chaque profil de température à sa maladie tropicale.
+~ Fièvre en plateau, tierce ou biphasique : quelle infection pour chacune ?
 
 @ r61-fimd-a-fdr1
 = Infection fongique et facteur de risque : appariez. ⇒ Appariement
 ~ Champignons invasifs : quel terrain pour chacun ?
 ~ Relie chaque infection fongique profonde à son terrain.
+~ Neutropénie, chirurgie digestive, CD4 bas : quelle mycose profonde redouter ?
 
 @ r61-infl-j3-dis1
 = Associer chaque dissociation à sa cause ⇒ Appariement
 ~ VS et CRP discordantes : quelle explication ?
 ~ Relie chaque dissociation inflammatoire à sa cause.
+~ Vitesse de sédimentation et CRP qui divergent : à quoi penser dans chaque cas ?
 
 @ r61-ist-diag-agents
 = Associe chaque agent à son examen diagnostique ⇒ Chlamydia : TAAN
@@ -31328,6 +31394,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Prélèvement mycologique indispensable ou non nécessaire ? ⇒ Indispensable : onychomycose avant traitement oral, teigne, lésion atypique
 ~ Mycose : faut-il un prélèvement ?
 ~ Trie ces situations : prélèvement mycologique indispensable ou non.
+~ Mycose de la peau ou de l’ongle : quand prélever avant de traiter ?
 
 @ lot-155-03
 = Facteur favorisant local ou général d’une candidose ? ⇒ Local : macération, prothèse dentaire ; général : diabète, antibiotiques, immunodépression
@@ -31375,11 +31442,13 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 = Range chaque manifestation extrahépatique : VHC ou VHB ? ⇒ VHC : cryoglobulinémie, porphyrie ; VHB : périartérite noueuse
 ~ Signe hors du foie : hépatite B ou hépatite C ?
 ~ À quel virus se rattache chaque manifestation : VHB ou VHC ?
+~ Vascularite, lymphome, atteinte cutanée : quel virus hépatotrope pour chacune ?
 
 @ r61-infl-dissocie
 = Cause de VS élevée avec CRP normale, ou de CRP élevée avec VS normale ? ⇒ Myélome : VS élevée, CRP normale
 ~ VS et CRP discordantes : laquelle est élevée seule ?
 ~ Discordance inflammatoire : la cause élève-t-elle la VS ou la CRP seule ?
+~ Marqueurs de l’inflammation en désaccord : quelle cause explique chaque profil ?
 
 @ edn-198-diuretiques
 = Range chaque élément : terrain favorisant ou facteur déclenchant d’une crise ? ⇒ Terrain : homme, syndrome métabolique, IRC ; déclenchants : excès alimentaire, alcool, diurétique, début d’hypouricémiant
@@ -35624,6 +35693,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quelle mycose démange et donne des pertes en lait caillé ?
 ~ Angine traitée la semaine dernière, brûlures et pertes épaisses : quelle infection ?
 - Syphilis / Donovanose / Bartholinite
+~ Prurit vulvaire après antibiotique : quel diagnostic ?
 
 @ r61-v71-162-12
 = Quelle inflammation du col donne Chlamydia trachomatis ? ⇒ Cervicite
@@ -36194,12 +36264,14 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Sofosbuvir et velpatasvir : quelle infection font-ils disparaître ?
 ~ « Existe-t-il un virus chronique qu’on élimine vraiment ? » : lequel citer ?
 - HTLV-1 / Cytomégalovirus / Papillomavirus
+~ Antiviraux d’action directe, guérison dans plus de 95 % des cas : quelle infection ?
 
 @ r61-v71-177-28
 = Quel exanthème viral se traite sans aucun antiviral en ville ? ⇒ Rougeole
 ~ Koplik puis éruption : pour quelle maladie n’a-t-on pas d’antiviral courant ?
 ~ Fièvre, catarrhe, taches derrière les oreilles, parents réclamant un antiviral : quelle maladie ?
 - Grippe / Hépatite C / Covid-19
+~ Vitamine A parfois, mais aucun antiviral de routine : quelle maladie éruptive ?
 
 @ r61-v71-177-29
 = Sujet à risque, test SARS-CoV-2 positif : quelle association orale prescrire ? ⇒ Nirmatrelvir-ritonavir
@@ -36747,6 +36819,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Fièvre, éruption et ulcérations après un rapport à risque : quel délai typique ?
 ~ Rapport à risque le 1er août, fièvre et angine fin août : quel délai habituel ?
 - 8 à 12 mois / 1 à 2 jours / 5 à 10 ans
+~ Mononucléose sans EBV, VIH récent suspecté : à quand remonte habituellement le contage ?
 
 @ r61-v71-151-21
 = Plaques nécrotiques du sepsis à méningocoque : quel trouble sanguin les explique ? ⇒ Coagulation intravasculaire disséminée
@@ -36881,30 +36954,35 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Un nourrisson fait une maladie disséminée due au vaccin BCG : quel terrain ?
 ~ Frère mort en bas âge, ganglions et rate envahis par le BCG : quel terrain ?
 - Hypothyroïdie congénitale / Trisomie 21 isolée / Maladie cœliaque
+~ Vaccin vivant suivi d’une infection généralisée : quelle maladie sous-jacente chercher ?
 
 @ r61-v71-189-09
 = À quel moment les anticorps maternels cessent-ils de protéger un bébé agammaglobulinémique ? ⇒ Après 6 mois
 ~ Bruton : quand les infections bactériennes commencent-elles ?
 ~ Garçon sans amygdales, première pneumonie : vers quel âge attendait-on ce début ?
 - Vers 15 jours / Après 5 ans / Vers 10 ans
+~ Passage transplacentaire des IgG : quand leur protection s’épuise-t-elle ?
 
 @ r61-v71-189-10
 = Hypogammaglobulinémie découverte à 55 ans : quelles causes acquises chercher en premier ? ⇒ VIH, hémopathie, médicaments
 ~ Infections répétées après 50 ans : quelles trois pistes acquises ?
 ~ Trois pneumonies en un an à 60 ans, jamais malade avant : quelles pistes d’abord ?
 - Asthme, reflux, obésité / Hépatite A, gale, varicelle / Ménopause, arthrose, migraine
+~ Déficit immunitaire secondaire de l’adulte : par quelles causes commencer ?
 
 @ r61-v71-189-11
 = Fente palatine, cardiopathie et calcium bas chez un nouveau-né : quel syndrome ? ⇒ DiGeorge
 ~ Quel syndrome associe tétralogie de Fallot et convulsions hypocalcémiques ?
 ~ Convulsions à J3, calcémie à 1,6 mmol/L, tronc artériel commun : quel syndrome ?
 - Noonan / Williams / Klinefelter
+~ Délétion 22q11, thymus absent, cœur malformé : quel nom propre ?
 
 @ r61-v71-189-12
 = À partir de combien d’infections pulmonaires radiologiques par an explorer un adulte ? ⇒ 2
 ~ Combien de foyers pulmonaires annuels signalent une immunité défaillante ?
 ~ Femme de 40 ans, nouveau foyer pulmonaire cette année : combien suffisent pour explorer ?
 - 6 / 12 / 7
+~ Pneumopathies à répétition chez l’adulte : quel nombre annuel sert d’alerte ?
 
 @ r61-v71-189-13
 = Quelle région chromosomique manque dans le syndrome vélo-cardio-facial ? ⇒ 22q11
@@ -36924,6 +37002,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quel chiffre plaquettaire interdit de soigner à la maison un falciparum ?
 ~ Retour du Mali, plaquettes effondrées, état conservé : quel seuil impose le lit d’hôpital ?
 - < 200 G/L / < 120 G/L / < 300 G/L
+~ Thrombopénie du paludisme non compliqué : à partir de quel niveau refuser l’ambulatoire ?
 
 @ r61-v71-170-23
 = Falciparum : quel résultat de frottis à J3 prouve l’efficacité du traitement ? ⇒ Parasitémie très diminuée
@@ -36958,6 +37037,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quel plafond d’hématies parasitées autorise le retour à la maison ?
 ~ Adulte en bon état, frottis à 0,5 % : au-dessus de quel taux l’aurait-on gardé ?
 - 8 % / 12 % / 25 %
+~ Critères de traitement ambulatoire du paludisme : quelle parasitémie maximale ?
 
 @ r61-v71-170-28
 = Accès pernicieux, pharmacie en rupture d’artésunate : quelle perfusion ? ⇒ Quinine IV
@@ -37018,6 +37098,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quel chiffre de la formule sanguine trahit un bébé sans cellules T ?
 ~ 4 mois, muguet, diarrhée et pneumonie à Pneumocystis : que montre l’hémogramme ?
 - Monocytose / Polyglobulie / Basophilie
+~ Hémogramme d’un nourrisson aux infections opportunistes : quelle anomalie des globules blancs ?
 
 @ r61-v71-154-10
 = Première bronchiolite simple de l’hiver : que vaut un cliché du thorax ? ⇒ Non indiquée
@@ -37122,6 +37203,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quand la réapparition du même germe signe-t-elle un échec du traitement initial ?
 ~ Endocardite soignée en mars, même germe en mai : quelle limite pour dire rechute ?
 - Moins de 3 ans / Moins de 2 jours / Moins de 8 ans
+~ Rechute ou réinfection d’endocardite : quel délai les sépare ?
 
 @ r61-v71-152-58
 = Porteur de valve : dès quelle fièvre appeler son médecin ? ⇒ 38 °C
@@ -37559,6 +37641,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quel traitement réduit vite des amygdales obstructives à EBV ?
 ~ MNI, voix étouffée, ne peut plus avaler, SpO2 à 92 % : que prescrire ?
 - Valganciclovir / Aspirine / Adrénaline intramusculaire
+~ Mononucléose avec gêne respiratoire haute : quelle classe thérapeutique ?
 
 @ r61-v71-168-14
 = Vésicules grattées, croûtes mielleuses, fièvre qui remonte à J5 : quelle complication ? ⇒ Surinfection bactérienne cutanée
@@ -37641,6 +37724,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quelle maladie auto-immune bloque la jonction entre nerf et muscle ?
 ~ Paupière qui tombe le soir, anticorps anti-RAC : quelle maladie ?
 - Dermatomyosite / Vitiligo / Pemphigus
+~ Fatigabilité musculaire à l’effort et thymome : quelle maladie auto-immune ?
 
 @ r61-v71-192-14
 = Hypothyroïdie avec goitre ferme : quel anticorps demander d’abord ? ⇒ Anti-TPO
@@ -37865,18 +37949,21 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quel état des extrémités accompagne une vasodilatation périphérique ?
 ~ 39,5 °C, 85/35 mmHg, pouls ample, TRC court : comment sont les mains ?
 - Mains insensibles / Mains enflées / Mains livides
+~ Phase hyperkinétique du sepsis : quelle température ont les extrémités ?
 
 @ r61-v71-158-15
 = Vasoplégie d’origine infectieuse, pouls bondissant : comment évolue la pression diastolique ? ⇒ Elle s’effondre
 ~ Que fait la pression diastolique quand le tonus artériolaire disparaît ?
 ~ Sepsis à 100/35 mmHg, noradrénaline débutée tôt : qu’est devenue la diastolique ?
 - Elle double / Elle oscille / Elle s’inverse
+~ Pression différentielle élargie dans le sepsis : que devient la composante diastolique ?
 
 @ r61-v71-158-16
 = Infection urinaire grave, auscultation claire : quel trouble respiratoire précède le choc ? ⇒ Polypnée
 ~ Quel signe respiratoire compense une acidose lactique débutante ?
 ~ Péritonite opérée, SpO2 à 98 %, essoufflement sans foyer : quel signe ?
 - Apnée / Hoquet / Toux
+~ Sepsis débutant : quel changement de la respiration alerte avant l’hypotension ?
 
 @ r61-v71-154-25
 = Frissons, point de côté, crachats rouille : quel diagnostic confirmer par une radiographie ? ⇒ Pneumonie aiguë communautaire
@@ -38324,6 +38411,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quelle complication d’un furoncle du nez atteint les nerfs oculomoteurs ?
 ~ Bouton du nez pressé hier, œil saillant et immobile, 40 °C : quelle complication ?
 - Thrombose jugulaire externe / Phlébite linguale / Thrombose rétinienne
+~ Staphylococcie maligne de la face : quelle atteinte veineuse intracrânienne craindre ?
 
 @ r61-v71-183-14
 = Médecin du travail : peut-il suivre une hypertension comme médecin traitant ? ⇒ Non, rôle préventif
@@ -38609,6 +38697,7 @@ x Un virus en est la cause ⇄ Une bactérie sporulée en est la cause
 ~ Quel anticorps à fort taux donne une fluorescence mouchetée avec doigts boudinés ?
 ~ Raynaud, doigts gonflés, myalgies, ni lupus ni sclérodermie francs : quel anticorps ?
 - Anti-GBM / Anti-SRP / Anti-ARN polymérase III
+~ Connectivite mixte : quelle cible antigénique nucléaire ?
 
 @ r61-v71-195-33
 = Avant quel âge une ACG est-elle quasi exceptionnelle ? ⇒ 50 ans

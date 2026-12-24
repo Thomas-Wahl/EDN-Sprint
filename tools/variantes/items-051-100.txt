@@ -2325,6 +2325,7 @@ x Un cliché du seul membre douloureux suffit ⇄ Un bilan du squelette entier e
 = Fracture du nourrisson : très ou peu spécifique de maltraitance ? ⇒ Très : côtes postérieures, métaphyses ; peu : clavicule
 ~ Cette fracture de nourrisson fait-elle fortement penser à des sévices ?
 ~ Trie ces lésions osseuses selon leur valeur d’alerte pour la maltraitance.
+~ Côtes, clavicule, diaphyse, métaphyse : quel poids pour le diagnostic de sévices ?
 
 @ r61-silv-w-squel
 = Suspicion de maltraitance physique chez un enfant de {6-20} mois : examen radiologique systématique ? ⇒ Radiographies du squelette complet
@@ -2430,18 +2431,21 @@ x Une fracture avant l’âge de la marche est banale ⇄ Une fracture avant l�
 ~ Nourrisson : quelles fractures de côtes évoquent un serrage violent ?
 ~ Quelle portion de côte casse quand on comprime le thorax d’un bébé ?
 - Clavicule / Sternum / Apophyses épineuses
+~ Radiographie du thorax d’un bébé secoué : où chercher les cals ?
 
 @ r61-v70-057-08
 = Fracture d’un nourrisson en « anse de seau » : quel siège osseux ? ⇒ Métaphyse
 ~ « Anse de seau » à la radiographie : quelle partie de l’os est arrachée ?
 ~ Torsion violente d’un membre de nourrisson : quelle zone se fracture ?
 - Voûte crânienne / Corps vertébral / Diaphyse
+~ Arrachement par traction ou torsion chez un bébé : quelle région de l’os long ?
 
 @ r61-v70-057-09
 = Décollement périosté d’un os long de nourrisson, sans fracture visible : que craindre ? ⇒ Traumatisme infligé
 ~ Apposition périostée unilatérale chez un bébé : quelle cause à éliminer ?
 ~ Périoste soulevé sur un seul fémur : que suspecter ?
 - Drépanocytose / Rachitisme / Leucémie
+~ Liseré le long d’une diaphyse, sans chute racontée : quelle hypothèse grave ?
 
 @ r61-v70-057-10
 = Enfant de 5 ans, attitude figée, regard qui épie les adultes : quel terme ? ⇒ Vigilance gelée
@@ -3247,6 +3251,7 @@ x Elle mène vite à la grande pauvreté ⇄ Elle ne mène à la pauvreté que s
 ~ À partir de quel âge touche-t-on le RSA ?
 ~ RSA, cas général : quel âge faut-il avoir ?
 - 16 ans / 40 ans
+~ Jeune sans enfant ni emploi : à quel âge peut-il demander le RSA ?
 
 @ r61-prc-q-aid2
 = AAH avec restriction d’accès à l’emploi : taux d’incapacité requis ? ⇒ 50 à 79 %
@@ -5255,11 +5260,13 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 ~ Tout son village croit au mauvais œil, lui aussi : délire-t-il ?
 ~ Une croyance de groupe est-elle un délire ?
 - Oui, dès qu’elle fait peur / Oui, si elle dure un mois
+~ Conviction religieuse commune à tout un groupe : est-ce un délire ?
 
 @ r61-tdpe-a-pec1
 = Délire paranoïaque chronique : comment soigner ? ⇒ Alliance appuyée sur la souffrance ; Antipsychotique à faible dose ; Évaluer le risque hétéro-agressif
 ~ Paranoïaque convaincu de ses idées : comment l’aider ?
 ~ Délire paranoïaque : quels principes de soins ?
+~ Patient persécuté qui refuse l’idée d’être malade : quelle prise en charge ?
 
 @ r61-tdpe-b-for2
 = Délire de revendication avec procès répétés : forme ? ⇒ Quérulence processive
@@ -5874,11 +5881,13 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 ~ Depuis combien de temps au moins pour parler d’épisode dépressif ?
 ~ Tristesse et perte d’élan : quelle durée signe la dépression ?
 - 1 semaine / 3 mois
+~ Cinq symptômes presque chaque jour : pendant combien de temps au moins ?
 
 @ r61-p66-q-dep2
 = Épisode dépressif caractérisé : symptômes dont l’un est requis ? ⇒ Humeur dépressive ; Anhédonie
 ~ Dépression : quels symptômes cardinaux ?
 ~ Sans l’un de ces deux symptômes, pas de dépression : lesquels ?
+~ Critères du DSM-5 : quels deux symptômes majeurs de la dépression ?
 
 @ r61-p66-q-perso1
 = Détachement des relations sociales, froideur, préférence pour la solitude : personnalité ? ⇒ Schizoïde
@@ -10164,6 +10173,7 @@ x Le soignant fixe seul l’objectif ⇄ L’objectif se choisit ensemble
 = Phénomène à l’arrêt des benzodiazépines : appariez. ⇒ Appariement
 ~ Arrêt d’une benzodiazépine : sevrage, rebond ou rechute ?
 ~ Relie chaque phénomène d’arrêt à sa description.
+~ Après l’arrêt d’un anxiolytique : quel nom pour chaque évolution ?
 
 @ r61-abzd-c-sev2
 = Arrêt brutal d’une benzodiazépine : complications graves ? ⇒ Convulsions ; Confusion ; Délire
@@ -10232,6 +10242,7 @@ x La tolérance n’apparaît qu’après plusieurs années ⇄ La tolérance ap
 ~ L’anxiété revient plus forte à l’arrêt du médicament : quel nom ?
 ~ Arrêt d’un anxiolytique : comment nommer ce retour amplifié et bref ?
 - Syndrome sérotoninergique / Accoutumance
+~ Anxiété plus intense qu’avant le traitement, quelques jours après l’arrêt : quel terme ?
 
 @ r61-abzd-q-sev2
 = Benzodiazépines : sevrage plus intense avec quelles molécules ? ⇒ Demi-vie courte
@@ -10688,6 +10699,7 @@ x On attend le sevrage pour soigner la dépression ⇄ On soigne la dépression 
 ~ Quelle maladie oculaire prive le plus de vision centrale après 50 ans ?
 ~ Malvoyance du sujet âgé : quelle cause arrive en tête ?
 - Glaucome / Diabète / Rétinite pigmentaire
+~ Handicap visuel du sujet âgé en France : quelle maladie de la rétine domine ?
 
 @ r61-v70-081-02
 = Cécité nocturne puis rétrécissement du champ visuel, familial : maladie ? ⇒ Rétinopathie pigmentaire
@@ -11184,6 +11196,7 @@ x Elle rend l’œil rouge et douloureux ⇄ Elle laisse l’œil blanc et indol
 = Limite supérieure habituelle de la pression intraoculaire normale ? ⇒ 21 mmHg
 ~ Au-delà de quelle pression parle-t-on d’hypertonie oculaire ?
 ~ Pression intraoculaire : quelle est la limite haute de la normale ?
+~ Tonométrie : quelle valeur maximale reste dans la norme ?
 
 @ r61-vis-presbytie
 = Difficulté à lire de près apparaissant vers {42-50} ans : diagnostic ? ⇒ Presbytie
@@ -11399,6 +11412,7 @@ x Une lésion du nerf optique donne une anisocorie ⇄ Une lésion du nerf optiq
 = Causes fréquentes de baisse visuelle chronique ? ⇒ Cataracte ; DMLA ; Glaucome chronique
 ~ Vision qui baisse lentement chez un sujet âgé : quelles causes évoquer ?
 ~ Quelles maladies oculaires font baisser la vue progressivement ?
+~ Œil blanc et indolore, vue qui décline en plusieurs années : quelles maladies ?
 
 @ r61-vis-y-et2
 = Dépistage du glaucome chronique : à partir de quel âge ? ⇒ 40 ans
@@ -12333,6 +12347,7 @@ x La presbytie rend aveugle ⇄ La presbytie se corrige par des verres
 = Associe chaque technique à son indication ⇒ Trabéculoplastie laser : GPAO
 ~ Laser ou bistouri : quelle technique pour quel glaucome ?
 ~ Relie chaque geste au glaucome qui le justifie.
+~ Angle ouvert ou fermé : quel laser ou quelle chirurgie dans chaque cas ?
 
 @ r61-glc-meca
 = Associe chaque classe à son mécanisme ⇒ Prostaglandines : écoulement uvéoscléral
@@ -12972,6 +12987,7 @@ x La vision reste normale ⇄ La vision chute
 ~ Emmétropie : comment s’accordent longueur et puissance de l’œil ?
 ~ Œil normal : quel rapport entre sa taille et son optique ?
 - Cristallin trop bombé / Puissance trop faible
+~ Image nette sans accommoder : que dire de la puissance et de la longueur de l’œil ?
 
 @ r61-refr-o-mes1
 = Acuité améliorée par le trou sténopéique : orientation ? ⇒ Trouble de la réfraction
@@ -16008,6 +16024,7 @@ x Une ponction lombaire est le premier examen ⇄ L’IRM est le premier examen
 ~ Queue de cheval à 2 h du matin : que faire comme image ?
 ~ Périnée insensible et jambes faibles cette nuit : quel examen, quand ?
 - Scanner cérébral dans la semaine / Échographie de vessie, puis retour au domicile
+~ Rétention d’urine et sciatique bilatérale à minuit : quelle imagerie demander ?
 
 @ r61-qdc-w-irm-typ
 = IRM d’une queue de cheval : séquence la plus utile pour voir le conflit discoradiculaire ? ⇒ T2 sagittale et axiale
@@ -16167,12 +16184,14 @@ x Une ponction lombaire est le premier examen ⇄ L’IRM est le premier examen
 ~ Tumeur bénigne thoracique comprimant la moelle chez une femme âgée : nature ?
 ~ Quelle tumeur intradurale s’implante sur la dure-mère ?
 - Hémangioblastome / Lymphome / Lipome
+~ Compression médullaire lente, masse prenant le contraste avec la dure-mère : quelle tumeur ?
 
 @ r61-v70-093-09
 = IRM : tumeur en sablier traversant le foramen intervertébral. Laquelle ? ⇒ Neurinome
 ~ Foramen élargi et masse en haltère : quelle tumeur rachidienne ?
 ~ Quelle tumeur radiculaire donne une image en sablier ?
 - Épendymome / Hernie discale / Tératome
+~ Tumeur de la gaine d’une racine, passant du canal au foramen : laquelle ?
 
 @ r61-v70-093-10
 = Paraplégie brutale après ponction lombaire sous anticoagulant : cause ? ⇒ Hématome épidural
@@ -16722,12 +16741,14 @@ x Une ponction lombaire est le premier examen ⇄ L’IRM est le premier examen
 ~ Mal de dos, peur de bouger, arrêt qui dure : que craindre ?
 ~ Lombalgique qui évite tout mouvement : quel risque ?
 - Paralysie des membres inférieurs / Tassement vertébral
+~ Lombalgie commune avec peur du mouvement : quelle évolution redouter ?
 
 @ r61-rch-ov4-myelome1
 = Lombalgie, anémie, VS élevée, pic monoclonal IgG : diagnostic ? ⇒ Myélome multiple
 ~ Mal de dos, anémie et gammapathie monoclonale : quelle maladie ?
 ~ Lombalgie avec pic IgG et VS élevée : quel diagnostic ?
 - Maladie de Waldenström / Spondyloarthrite
+~ Protéine monoclonale, douleur osseuse et anémie : quelle hémopathie évoquer ?
 
 @ r61-rch-ov4-s1
 = Sciatique jusqu’à la plante du pied, réflexe achilléen aboli : racine ? ⇒ S1
@@ -16842,6 +16863,7 @@ x Une ponction lombaire est le premier examen ⇄ L’IRM est le premier examen
 = Lombalgie : facteurs de risque de chronicité ? ⇒ Croyance que douleur = lésion grave ; Attentes de traitements passifs ; Arrêt de travail prolongé
 ~ Quels lombalgiques risquent d’avoir mal longtemps ?
 ~ Lombalgie : quels éléments annoncent une évolution prolongée ?
+~ Mal de dos récent : quels facteurs psychosociaux font craindre un passage au long cours ?
 
 @ r61-rch-t3-jau1
 = Lombalgie : nom des facteurs psychosociaux de passage à la chronicité ? ⇒ Drapeaux jaunes
@@ -17290,6 +17312,7 @@ x Une douleur qui cède au repos est un drapeau rouge ⇄ Une douleur nocturne q
 ~ Sciatique qui dure malgré les médicaments, sans déficit : que proposer ?
 ~ Hernie discale douloureuse après échec des antalgiques : étape suivante ?
 - Traction vertébrale prolongée / Opioïdes forts au long cours
+~ Lomboradiculalgie sans signe de gravité, traitement oral en échec : quel geste discuter ?
 
 @ r61-rad-d3-diff1
 = Canal carpien : diagnostics différentiels ? ⇒ Radiculopathie C6-C7 ; Syringomyélie ; Ténosynovite de De Quervain
@@ -17451,6 +17474,7 @@ x Une douleur qui cède au repos est un drapeau rouge ⇄ Une douleur nocturne q
 ~ Le pouce ne rejoint plus le petit doigt : comment le nommer ?
 ~ Canal carpien : que traduit un pouce qui ne touche plus le 5e doigt ?
 - Rétraction de Dupuytren / Rhizarthrose
+~ Éminence thénar amyotrophiée : quel mouvement est perdu ?
 
 @ r61-rad-ov3-pan1
 = Tabagisme, douleur ulnaire du bras, ptosis et myosis : examen ? ⇒ Scanner thoracique
@@ -18877,6 +18901,7 @@ x L’aura est sans lien avec l’AVC ⇄ L’aura augmente le risque d’AVC
 ~ Trijumeau douloureux avec joue insensible : que redouter ?
 ~ Quelle forme de névralgie du V impose une IRM ?
 - Forme dentaire / Forme psychogène / Forme allergique
+~ Déficit sensitif associé à des décharges faciales : quelle catégorie de névralgie ?
 
 @ r61-v70-099-05
 = Outil simple à remettre à un migraineux pour suivre ses crises ? ⇒ Agenda des céphalées
@@ -19336,12 +19361,14 @@ x Un examen normal dispense d’imagerie malgré un début brutal ⇄ Un début 
 ~ Algie vasculaire en crise : que donner ? Vrai ou faux ?
 ~ Soulager une algie vasculaire : que sais-tu ?
 + Le vérapamil sert de traitement de fond ⇄ Le paracétamol sert de traitement de fond
+~ Oxygène et triptan dans l’algie vasculaire : vrai ou faux ?
 
 @ r61-ceph-z-ur2
 = Crise migraineuse sévère aux urgences : classe à éviter ? ⇒ Opioïdes
 ~ Migraine aux urgences : quels antalgiques ne pas donner ?
 ~ Crise de migraine : quelle classe aggrave nausées et abus ?
 - Antiémétiques / Paracétamol
+~ Migraine intense résistante aux AINS : quelle famille d’antalgiques proscrire ?
 
 @ r61-v70-100-01
 = Céphalée posturale, pire debout, soulagée couché : mécanisme ? ⇒ Hypotension du LCS
@@ -21248,6 +21275,7 @@ x Le secret est levé en entier ⇄ La réponse se limite à la mission
 ~ L’hyperphagie, crises alimentaires et surpoids : vrai ou faux ?
 + L’obésité est fréquente ⇄ La maigreur est fréquente
 + Les crises sont hebdomadaires depuis 3 mois ⇄ Les crises sont annuelles
+~ Hyperphagie, humeur et image de soi : vrai ou faux ?
 
 @ r61-surd-e3-img1
 = Surdité de transmission : place du scanner des rochers, vrai ou faux ? ⇒ Vrai/Faux
@@ -21255,6 +21283,7 @@ x Le secret est levé en entier ⇄ La réponse se limite à la mission
 ~ Entendre mal, tympan normal, quelle image ? Vrai ou faux ?
 + L’otospongiose en est la cause type ⇄ Le neurinome en est la cause type
 + L’IRM explore les surdités de perception ⇄ L’IRM explore les osselets
+~ Scanner des rochers dans une surdité de transmission : vrai ou faux ?
 
 @ r61-surd-o-ton1
 = Audiométrie tonale liminaire : vrai ou faux ? ⇒ Évaluer
@@ -21262,6 +21291,7 @@ x Le secret est levé en entier ⇄ La réponse se limite à la mission
 ~ Courbes d’un audiogramme : vrai ou faux ?
 x Un Rinne négatif signe une perception ⇄ Un écart aérien-osseux signe une transmission
 x La mesure s’exprime en hertz ⇄ La perte s’exprime en décibels
+~ Casque, vibrateur et sons purs : vrai ou faux ?
 
 @ r61-scz-k3-eti1
 = Étiologie de la schizophrénie : vrai ou faux ? ⇒ Vrai/Faux
@@ -21269,6 +21299,7 @@ x La mesure s’exprime en hertz ⇄ La perte s’exprime en décibels
 ~ Gènes, cannabis et psychose : vrai ou faux ?
 + Une souffrance obstétricale est un facteur ⇄ Une allergie est un facteur
 + Vivre en ville augmente le risque ⇄ Vivre à la campagne augmente le risque
+~ Hérédité et environnement dans la schizophrénie : vrai ou faux ?
 
 @ r61-opsy-o-sec2
 = Psychiatrie de secteur : vrai ou faux ? ⇒ Évaluer
@@ -23852,21 +23883,25 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Anorexie mentale : éléments du bilan ? ⇒ Kaliémie ; ECG ; Ostéodensitométrie si aménorrhée prolongée
 ~ Anorexique : que faut-il évaluer ?
 ~ Anorexie mentale : que contient le premier bilan ?
+~ IMC à 15 et vomissements : quels examens demander ?
 
 @ r61-am-n3-bil1
 = Anorexie mentale : éléments du bilan clinique et paraclinique ? ⇒ Kaliémie ; Phosphorémie ; ECG ; Ostéodensitométrie si aménorrhée prolongée
 ~ Anorexie mentale : que rechercher à l’examen et au laboratoire ?
 ~ Anorexique : quels examens cliniques et complémentaires ?
+~ Restriction alimentaire sévère : quels dosages et explorations prévoir ?
 
 @ r61-bip-i-pro1
 = Trouble bipolaire : morbi-mortalité ? ⇒ Suicide nettement plus fréquent ; Comorbidités anxieuses ; Addictions ; Comorbidités cardiovasculaires
 ~ Bipolarité : quelles conséquences sur la santé ?
 ~ Patient bipolaire : quels risques associés ?
+~ Espérance de vie réduite dans la bipolarité : quels risques l’expliquent ?
 
 @ r61-scz-y2-mul1
 = Schizophrénie : facteurs étiologiques ? ⇒ Cannabis ; Infections prénatales ; Traumatismes infantiles
 ~ D’où vient la schizophrénie ?
 ~ Schizophrénie : quelles origines combinées ?
+~ Vulnérabilité génétique mise à part : quels facteurs favorisent la schizophrénie ?
 
 @ r61-scz-a-fdr1
 = Schizophrénie : facteurs de risque ? ⇒ Complications obstétricales ; Âge paternel élevé ; Cannabis à l’adolescence
@@ -24932,11 +24967,13 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Trouble délirant (DSM-5) : vrai ou faux ? ⇒ Évaluer
 ~ Trouble délirant persistant, les critères : vrai ou faux ?
 ~ Critères du trouble délirant : vrai ou faux ?
+~ Trouble délirant du DSM-5, comportement et durée : vrai ou faux ?
 
 @ r61-myas-formes
 = Vrai ou faux sur les formes de myasthénie ? ⇒ La forme oculaire peut se généraliser
 ~ Myasthénie oculaire et généralisée : vrai ou faux ?
 ~ Formes cliniques de la myasthénie : vrai ou faux ?
+~ Ptosis isolé ou atteinte des membres : vrai ou faux ?
 
 @ edn-072-04-v58
 = Prévalence des troubles à symptomatologie somatique : vrai ou faux ? ⇒ Troubles fonctionnels fréquents en consultation de neurologie
@@ -25561,6 +25598,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 = Mode de conduction et structures explorées : appariez. ⇒ Appariement
 ~ Audiométrie : que teste chaque mode ?
 ~ Conduction aérienne, osseuse, vocale : qu’explore chacune ?
+~ Casque ou vibrateur osseux : quelle partie de l’oreille est testée ?
 
 @ r61-scz-epid
 = Associe chaque donnée épidémiologique à sa valeur ⇒ Prévalence : environ 0,7 à 1 %
@@ -26468,12 +26506,14 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Qu’est-ce qu’une psychothérapie ?
 ~ Comment définir un traitement psychothérapique ?
 - Accompagnement social / Rééducation des fonctions cognitives / Séjour en milieu hospitalier
+~ TCC, thérapie familiale, psychanalyse : quelle définition commune ?
 
 @ r61-refr-o-av2
 = Acuité visuelle attendue vers 3 ans ? ⇒ 6 à 7/10
 ~ À 3 ans, quelle acuité visuelle est normale ?
 ~ Test de vue à l’école maternelle, 3 ans : quel résultat attendre ?
 - 2/10 / 4/10 / 10/10
+~ Bilan visuel d’un enfant de petite section : quelle acuité est attendue ?
 
 @ r61-opsy-o-sec1
 = Secteur de psychiatrie adulte : population couverte ? ⇒ ≈ 70 000 habitants
@@ -28710,6 +28750,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quel événement récent retrouve-t-on deux fois sur trois avant un Guillain-Barré ?
 ~ Jambes faibles, « gastro » il y a quinze jours : quel événement déclencheur ?
 - Un accouchement / Une intoxication / Une insolation
+~ Polyradiculonévrite aiguë : quel antécédent récent rechercher à l’interrogatoire ?
 
 @ r61-v71-078-05
 = Overdose évitable après un sevrage : quel antidote confier au patient et à ses proches ? ⇒ Naloxone
@@ -29503,6 +29544,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quelle zone cautérise-t-on au nitrate d’argent pour une épistaxis ?
 ~ Enfant qui saigne du nez à chaque rhume : quelle zone regarder ?
 - Plancher de la fosse / Méat moyen / Voile du palais
+~ Épistaxis antérieure bénigne : de quelle zone du septum vient le sang ?
 
 @ r61-v71-063-06
 = Quel intervenant de psychiatrie s’appuie sur son propre vécu de la maladie ? ⇒ Pair-aidant
@@ -29570,6 +29612,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quel est le poids habituel d’une patiente boulimique ?
 ~ IMC à 22, mange en cachette puis vomit quatre fois par semaine : quel poids typique ?
 - Sous le 3e percentile / Obésité sévère / Imprévisible
+~ Crises avec vomissements provoqués, sans amaigrissement : où se situe l’IMC ?
 
 @ r61-v71-071-09
 = Combien de crises par semaine faut-il pour parler de boulimie ? ⇒ 1 par semaine
@@ -29870,12 +29913,14 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Comment appeler une prise dangereuse par son contexte mais sans conséquence ?
 ~ Zolpidem à 23 h, volant à 5 h, aucun accident à ce jour : quel usage ?
 - Usage simple / Dépendance / Usage détourné
+~ Alcool et hypnotique le même soir, rien de grave jusqu’ici : comment classer cet usage ?
 
 @ r61-v71-077-04
 = Comment nomme-t-on le fait de cumuler les médecins pour un même produit ? ⇒ Nomadisme médical
 ~ Quel comportement révèle trois ordonnances de zolpidem la même semaine ?
 ~ Pharmacien, quatre prescripteurs différents pour le même anxiolytique : quel comportement ?
 - Tiers payant / Compérage / Deuxième avis
+~ Assurance maladie qui repère dix médecins pour une même molécule : quel mot emploie-t-elle ?
 
 @ r61-v71-078-12
 = Quel examen mesure l’allongement du QT ? ⇒ Électrocardiogramme
@@ -30576,6 +30621,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quel trait physique distingue la boulimie de l’anorexie mentale ?
 ~ Crises quotidiennes depuis trois ans, son mari l’ignorait : pourquoi ?
 - Appétit diminué / Taille réduite / Retard pubertaire
+~ Boulimie cachée pendant des années : qu’est-ce qui n’alerte pas les proches ?
 
 @ r61-v71-064-13
 = Sel de lithium à libération immédiate : dans quelle fourchette viser le dosage ? ⇒ 0,5 à 0,8 mmol/L
@@ -30607,12 +30653,14 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quelle cause envisager d’abord devant une fracture inexpliquée à 6 mois ?
 ~ 7 mois, cuisse enflée, les parents « n’ont rien vu » : quelle hypothèse ?
 - Tumeur osseuse / Hémophilie / Drépanocytose
+~ Fémur cassé chez un nourrisson qui ne se déplace pas : quelle origine redouter ?
 
 @ r61-v71-057-31
 = Tibia cassé à 5 mois : quelle conduite intellectuelle adopter ? ⇒ Maltraitance jusqu’à preuve du contraire
 ~ Un bébé non marcheur et un os cassé : que retenir par principe ?
 ~ Bébé de 4 mois, plâtre demandé, « il a dû se coincer » : que retenir ?
 - Rachitisme sauf avis contraire / Chute du lit, rien à signaler / Traumatisme obstétrical tardif
+~ Fracture avant l’âge de la marche : quel diagnostic retenir par défaut ?
 
 @ r61-v71-057-32
 = Squelette d’un bébé avec trait frais et cal ancien : comment formuler ce constat ? ⇒ Fractures d’âges différents
@@ -30625,6 +30673,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Récit des parents : quelle discordance alerte devant un os cassé ?
 ~ Humérus en spirale, « il a roulé du tapis », il a 2 mois : que relever ?
 - Antécédent familial connu / Doudou absent / Inquiétude des parents
+~ Chute banale racontée, lésion grave constatée : quel élément noter au dossier ?
 
 @ r61-v71-057-34
 = Combien de temps faut-il pour qu’un cal apparaisse sur la radio ? ⇒ 10 à 14 jours
@@ -30649,6 +30698,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quel dosage vitaminique fait partie du bilan d’un bébé aux os cassés ?
 ~ Bébé allaité sans supplément, poignets élargis, côte cassée : que doser ?
 - Vitamine K / Folates / Vitamine B1
+~ Bilan de fragilité osseuse avant de conclure à des sévices : quel dosage ajouter ?
 
 @ r61-v71-057-38
 = Compression du thorax d’un bébé : quelle partie de la côte casse ? ⇒ Arc postérieur
@@ -31169,6 +31219,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quelle fourchette d’incapacité exige en plus une difficulté durable d’emploi ?
 ~ Épileptique licencié trois fois, incapacité modérée : quelle tranche pour l’AAH ?
 - 5 à 9 % / 30 à 39 % / 90 à 100 %
+~ AAH avec restriction substantielle d’accès à l’emploi : pour quels taux d’incapacité ?
 
 @ r61-v71-059-24
 = Mère seule de 20 ans, sans ressources : qu’est-ce qui lui ouvre le RSA ? ⇒ Enfant à charge ou à naître
@@ -31744,24 +31795,28 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quelle maladie silencieuse du squelette le tabac aggrave-t-il ?
 ~ Fumeuse mince, fracture du poignet à 58 ans : quelle maladie évoquer ?
 - Ostéopétrose / Ostéonécrose / Polyarthrite
+~ Tabagisme chronique chez une femme ménopausée : quel dépistage du squelette discuter ?
 
 @ r61-v71-075-11
 = Fumeuse de 47 ans, bouffées de chaleur : comment le tabac décale-t-il la ménopause ? ⇒ Plus précoce
 ~ Dans quel sens le tabac déplace-t-il la fin des règles ?
 ~ Deux sœurs, seule la fumeuse n’a plus de règles à 48 ans : quel effet ?
 - Plus longue / Plus irrégulière / Moins symptomatique
+~ Tabac et fonction ovarienne : quel effet sur l’âge de la ménopause ?
 
 @ r61-v71-075-12
 = Homme de 32 ans, gros fumeur, ulcères des orteils et phlébites superficielles : quelle maladie ? ⇒ Maladie de Buerger
 ~ Quelle artérite distale ne guérit que par l’arrêt complet du tabac ?
 ~ 30 ans, pouls pédieux absents, artères proximales saines, 20 cigarettes : quelle maladie ?
 - Maladie de Behçet / Maladie de Kawasaki / Maladie de Dupuytren
+~ Orteils nécrosés chez un jeune fumeur sans athérome : quel diagnostic ?
 
 @ r61-v71-075-13
 = Fumeuse enceinte de 34 SA : quel accident placentaire brutal est plus fréquent ? ⇒ Hématome rétroplacentaire
 ~ Quel accident aigu de la grossesse double chez les fumeuses ?
 ~ 15 cigarettes par jour, ventre dur et douloureux à 33 SA : quel accident ?
 - Rupture utérine / Procidence du cordon / Placenta accreta
+~ Tabac pendant la grossesse : quelle urgence du troisième trimestre favorise-t-il ?
 
 @ r61-v71-084-27
 = Avant du timolol : quelle maladie respiratoire rechercher à l’interrogatoire ? ⇒ Asthme

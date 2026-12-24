@@ -293,6 +293,7 @@
 ~ Se laver les mains à l’hôpital : que sais-tu ?
 ~ Friction hydroalcoolique : tri du vrai et du faux.
 + Des mains souillées se lavent au savon ⇄ Des mains souillées se frictionnent directement
+~ Gants, bijoux et solution hydroalcoolique : vrai ou faux ?
 
 @ r61-qs-d3-cert1
 = Certification périodique des médecins : composantes ? ⇒ Actualiser ses connaissances ; Améliorer la relation avec les patients ; Prendre soin de sa santé
@@ -363,6 +364,7 @@
 ~ Quel flacon d’antiseptique choisir pour le service ?
 ~ Antiseptique : quel contenant se contamine le moins ?
 - Bidons remplis au fur et à mesure / Flacons ouverts sans date
+~ Pharmacie du service : sous quelle forme commander les antiseptiques ?
 
 @ r61-qs-f-pc1
 = Patient porteur de BHRe transféré : mesure associée ? ⇒ Informer le service d’aval
@@ -424,6 +426,7 @@
 ~ Cordon et peau d’un nouveau-né : quel produit écarter ?
 ~ Quel antiseptique menace la thyroïde d’un nouveau-né ?
 - Eau et savon doux / Compresse sèche
+~ Antisepsie en maternité : quelle famille éviter sur la peau du bébé ?
 
 @ r61-qs-o-cult1
 = Culture de sécurité : éléments ? ⇒ Culture juste ; Engagement de la direction ; Méthode SAED ; Signalement des événements
@@ -641,12 +644,14 @@ x Les gants dispensent de se frotter les mains ⇄ On se frotte les mains après
 ~ Mains propres entre deux patients : combien de temps frictionner ?
 ~ Quelle durée rend efficace la solution hydroalcoolique ?
 - 1 seconde / 2 minutes / 15 minutes
+~ Paume, dos, pouces, ongles : combien de temps pour couvrir les sept étapes ?
 
 @ r61-v70-004-06
 = Gants à usage unique : quel danger s’ils sont gardés d’un patient à l’autre ? ⇒ Transmission croisée
 ~ Même paire de gants pour deux malades : quel risque ?
 ~ Quel risque infectieux créent des gants non changés ?
 - Brûlure / Allergie croisée au pollen / Surdosage
+~ Soignant qui garde ses gants dans le couloir : quel danger pour le malade suivant ?
 
 @ r61-v70-004-07
 = Roue de Deming : que signifie le « A » de PDCA ? ⇒ Ajuster
@@ -680,6 +685,7 @@ x Les gants dispensent de se frotter les mains ⇄ On se frotte les mains après
 ~ Que laisse en vie un gel hydroalcoolique ?
 ~ Soignant d’un patient à C. difficile : pourquoi l’alcool ne suffit-il pas ?
 - Entérocoques / Staphylocoques / Entérobactéries
+~ Chambre d’un patient à Clostridioides difficile : que ne détruit pas l’alcool ?
 
 @ r61-v70-004-12
 = Patient rapatrié d’un hôpital étranger : quel prélèvement systématique ? ⇒ Écouvillon rectal
@@ -1575,18 +1581,21 @@ x Refuser à cause de l’origine est permis en libéral ⇄ Refuser à cause de
 ~ « Pas de patients de plus de 80 ans » : quel type de mécanisme ?
 ~ Quel fonctionnement a une discrimination directe ?
 - Critère médical justifié / Oubli administratif / Moyenne statistique
+~ Refus opposé à une personne parce qu’elle est enceinte : à quoi reconnaît-on la forme directe ?
 
 @ r61-v70-008-02
 = Image simplifiée appliquée à tout un groupe : quel terme ? ⇒ Stéréotype
 ~ « Les gens du Sud exagèrent la douleur » : quel terme de psychologie sociale ?
 ~ Quelle croyance généralisée précède le préjugé ?
 - Phobie / Bouc émissaire / Harcèlement
+~ Croyance toute faite sur un groupe, sans jugement affectif : quel terme ?
 
 @ r61-v70-008-03
 = Jugement affectif négatif envers un groupe : quel terme ? ⇒ Préjugé
 ~ Antipathie a priori pour un groupe : quel mot ?
 ~ Quelle attitude relie la croyance et l’acte discriminatoire ?
 - Consensus / Hypothèse / Empathie
+~ Aversion ressentie avant même de connaître quelqu’un : quel terme ?
 
 @ r61-v70-008-04
 = Marque sociale qui dévalorise une personne : quel concept de Goffman ? ⇒ Stigmate
@@ -1599,6 +1608,7 @@ x Refuser à cause de l’origine est permis en libéral ⇄ Refuser à cause de
 ~ Refus de rendez-vous lié à l’origine : quelle autorité saisir ?
 ~ Quelle autorité reçoit gratuitement les plaintes pour discrimination ?
 - CNIL / HAS / ARS
+~ Autorité créée en 2011, compétente contre les discriminations : laquelle ?
 
 @ r61-v70-008-06
 = Menace du stéréotype : quel effet sur la personne visée ? ⇒ Performance réduite
@@ -1611,12 +1621,14 @@ x Refuser à cause de l’origine est permis en libéral ⇄ Refuser à cause de
 ~ Quota d’emploi de personnes handicapées : quel type de mesure ?
 ~ Quel terme décrit une aide ciblée pour rétablir l’égalité ?
 - Préjugé inversé / Ségrégation / Biais implicite
+~ Bourses réservées aux élèves de quartiers défavorisés : de quel type de politique s’agit-il ?
 
 @ r61-v70-008-08
 = Rampe ou interprète en langue des signes au cabinet : quelle notion juridique ? ⇒ Aménagement raisonnable
 ~ Cabinet équipé pour un patient sourd : à quelle obligation cela répond-il ?
 ~ Quel principe impose d’adapter l’accueil au handicap ?
 - Dérogation tarifaire / Option décorative / Privilège
+~ Poste de travail modifié pour un salarié malvoyant : quelle obligation légale ?
 
 @ r61-v70-008-09
 = Test qui envoie deux dossiers identiques sauf l’origine : quel nom ? ⇒ Testing
@@ -1629,12 +1641,14 @@ x Refuser à cause de l’origine est permis en libéral ⇄ Refuser à cause de
 ~ Traitement non proposé « à cause de l’âge » : quel mot ?
 ~ Quel mot désigne les préjugés envers les personnes âgées ?
 - Grossophobie / Racisme / Élitisme
+~ Vieux patient tutoyé et infantilisé : quel terme désigne cette attitude ?
 
 @ r61-v70-008-11
 = Discrimination envers les personnes en situation de handicap : quel terme ? ⇒ Validisme
 ~ Parler à l’accompagnant plutôt qu’à la personne en fauteuil : quel terme ?
 ~ Quel mot désigne la hiérarchie entre valides et handicapés ?
 - Paternalisme / Classisme / Homophobie
+~ Société pensée pour les corps sans déficience : quel mot nomme ce système ?
 
 @ r61-v70-008-12
 = Discrimination vécue : quel comportement de santé induit-elle ? ⇒ Retard de recours
@@ -1897,6 +1911,7 @@ x Refuser à cause de l’origine est permis en libéral ⇄ Refuser à cause de
 ~ Soignant qui renonce à un geste risqué et sans bénéfice : quel principe éthique ?
 ~ Éviter tout dommage au patient : quel principe ?
 - Équité / Dignité
+~ Hippocrate, « d’abord ne pas nuire » : quel principe de la bioéthique ?
 
 @ r61-ethi-n-aut1
 = Consentement aux soins : vrai ou faux ? ⇒ Vrai/Faux
@@ -3821,6 +3836,7 @@ x Une mort suspecte n’impose rien de particulier ⇄ Une mort suspecte impose 
 = Mort encéphalique : critères cliniques ? ⇒ Coma aréactif ; Abolition des réflexes du tronc ; Absence de ventilation spontanée
 ~ Mort du cerveau : quels signes à l’examen ?
 ~ Quels trois éléments cliniques affirment la mort encéphalique ?
+~ Avant l’EEG ou l’angioscanner d’un donneur potentiel : quels signes cliniques constater ?
 
 @ r61-cert-j-mort2
 = Mort encéphalique : examen alternatif aux deux EEG ? ⇒ Angiographie cérébrale
@@ -4127,6 +4143,7 @@ x Mieux vaut interroger la femme devant son conjoint ⇄ La femme se reçoit seu
 ~ Défunt appareillé et crémation prévue : que faut-il explanter ?
 ~ Quel implant risque d’exploser au four ?
 - Clou fémoral / Couronne dentaire / Valve biologique
+~ Certificat de décès et crémation : quel appareil implanté signaler ?
 
 @ r61-v70-013-10
 = Employeur demandant un certificat sur l’état d’un salarié : que répondre ? ⇒ Refus, secret médical
@@ -4620,6 +4637,7 @@ x Nutrition artificielle : un soin de confort à maintenir ⇄ Nutrition artific
 ~ SPDRE : sous quelle forme la décision tombe-t-elle ?
 ~ Soins imposés au nom de l’ordre public : par quel acte ?
 - Certificat du médecin traitant / Vote de la commission départementale
+~ Hospitalisation sans consentement par le représentant de l’État : quel acte écrit ?
 
 @ r61-sdc-r3-det1
 = Détenu nécessitant des soins psychiatriques sans consentement : cadre légal ? ⇒ Article D398 du CPP
@@ -4911,11 +4929,13 @@ x Un oncle peut signer seul ⇄ Il faut un titulaire de l’autorité parentale
 ~ Télésanté entre soignants : quelles règles ?
 ~ Échanger à distance sur un patient : que sais-tu ?
 + Téléexpertise : un médecin sollicite l’avis d’un confrère ⇄ Téléexpertise : un patient consulte en vidéo
+~ Partager un dossier de patient par messagerie : vrai ou faux ?
 
 @ r61-tlms-r-int1
 = Associer situation et apport de la télésanté ⇒ Associer
 ~ Télésanté : quel outil pour quel besoin ?
 ~ Relie chaque situation à l’acte de télésanté.
+~ À chaque besoin son acte à distance : relie-les.
 
 @ r61-tlms-w-proj
 = Téléconsultation : condition préalable à respecter ? ⇒ Consentement du patient
@@ -4934,6 +4954,7 @@ x Un oncle peut signer seul ⇄ Il faut un titulaire de l’autorité parentale
 ~ Quel acte à distance réalise le médecin du centre 15 ?
 ~ Appel au 15 : à quel acte de télémédecine correspond la réponse ?
 - Téléconsultation / Télésoin / Téléexpertise
+~ Médecin qui décide au téléphone d’envoyer un SMUR : quel acte de télésanté ?
 
 @ r61-v70-017-02
 = Téléconsultation d’un patient inconnu : que vérifier en premier ? ⇒ Son identité
@@ -4993,12 +5014,14 @@ x Un oncle peut signer seul ⇄ Il faut un titulaire de l’autorité parentale
 = Spécialistes en accès direct ? ⇒ Gynécologue ; Ophtalmologue ; Psychiatre de 16 à 25 ans
 ~ Quels médecins voir sans passer par son généraliste ?
 ~ Accès direct autorisé : quels spécialistes ?
+~ Parcours de soins : quels spécialistes consulter sans pénalité ni courrier ?
 
 @ r61-ps-m-pre2
 = Cinquième branche « autonomie » : gestionnaire ? ⇒ CNSA
 ~ Quelle caisse gère la branche autonomie ?
 ~ Dépendance et handicap : quel organisme tient les comptes ?
 - CNAV / CAF
+~ APA et PCH : quelle caisse nationale les finance ?
 
 @ r61-secu-c3-mis1
 = Assurance maladie du régime général : missions ? ⇒ Négociation des conventions ; Indemnités journalières ; Lutte contre la fraude
@@ -5133,6 +5156,7 @@ x Financement par les seules mutuelles ⇄ Financement par cotisations et CSG
 ~ VPP et VPN : qu’est-ce qui les fait varier d’une population à l’autre ?
 ~ Même test, autre population : pourquoi la VPP change-t-elle ?
 - Prix du test / Sexe du médecin
+~ Dépistage en population générale puis à l’hôpital : quel paramètre change VPP et VPN ?
 
 @ r61-rech-b-apd2
 = Probabilité pré-test de 20 % : cote pré-test ? ⇒ 0,25
@@ -5186,12 +5210,14 @@ x Financement par les seules mutuelles ⇄ Financement par cotisations et CSG
 ~ Hill : quel critère est obligatoire pour parler de cause ?
 ~ La cause précède l’effet : quel critère de Hill ?
 - Cohérence / Gradient dose-réponse
+~ Bradford Hill : quel critère, s’il manque, exclut un lien causal ?
 
 @ r61-rech-d-meth1
 = Exposition recherchée a posteriori chez des malades et des témoins : type d’étude ? ⇒ Étude cas-témoins
 ~ On part des malades et on remonte vers le passé : quelle étude ?
 ~ Comparer les expositions passées de malades et de non-malades : quel plan ?
 - Étude écologique / Méta-analyse
+~ Maladie rare, recherche rapide de facteurs de risque : quel schéma d’étude ?
 
 @ r61-rech-d-meth2
 = Éléments fixés dans le protocole avant de commencer une recherche ? ⇒ Critère de jugement principal ; Nombre de sujets ; Plan d’analyse
@@ -5566,6 +5592,7 @@ x Financement par les seules mutuelles ⇄ Financement par cotisations et CSG
 = Décès annuels en France : cause ? ⇒ Appariement
 ~ Relie chaque nombre de décès annuels à sa cause.
 ~ Mortalité évitable en France : associe chiffre et facteur.
+~ Tabac, alcool, suicide : combien de décès par an pour chacun ?
 
 @ r61-msp-t3-pre1
 = Mortalité prématurée : âge en dessous duquel les décès sont comptés ? ⇒ 65 ans
@@ -5635,6 +5662,7 @@ x Les accidents tuent plus que les cancers ⇄ Les cancers tuent plus que les ac
 ~ Avant 65 ans, de quoi meurt-on le plus en France ?
 ~ Quelle famille de maladies tue le plus avant 65 ans en France ?
 - Maladies respiratoires / Maladies digestives / Maladies neurologiques
+~ Mortalité prématurée française : quelle cause arrive en tête ?
 
 @ r61-v70-021-02
 = Quel document fixe les priorités de santé publique de l’État pour plusieurs années ? ⇒ Stratégie nationale de santé
@@ -5673,6 +5701,7 @@ x Les accidents tuent plus que les cancers ⇄ Les cancers tuent plus que les ac
 ~ Qui organise le Mois sans tabac ?
 ~ Épidémie de grippe : quel organisme publie le bulletin hebdomadaire ?
 - ANSES / CNAM / Institut Curie
+~ Surveillance des épidémies et prévention : quelle agence nationale en est chargée ?
 
 @ r61-v70-021-08
 = MDPH : quelle commission décide des droits et prestations ? ⇒ CDAPH
@@ -5755,6 +5784,7 @@ x Les accidents tuent plus que les cancers ⇄ Les cancers tuent plus que les ac
 = Suivi de grossesse : intervenants possibles ? ⇒ Sage-femme ; PMI ; Tabacologue
 ~ Qui peut suivre ou aider une femme enceinte ?
 ~ Autour d’une grossesse : quels professionnels ?
+~ Future mère fumeuse et précaire : quels professionnels mobiliser ?
 
 @ r61-gn-b-pro2
 = Grossesse à bas risque : professionnels habilités au suivi ? ⇒ Sage-femme ou médecin
@@ -6608,11 +6638,13 @@ x Une échographie normale exclut toute malformation ⇄ Une échographie normal
 ~ Rhésus négatif qui saigne : combien de temps pour injecter les anti-D ?
 ~ Anti-D après un saignement : jusqu’à quand est-ce utile ?
 - 12 heures / 3 semaines
+~ Prévention de l’allo-immunisation après un événement à risque : dans quel délai ?
 
 @ r61-cg-u-t2
 = Métrorragies du premier trimestre : causes à rechercher ? ⇒ Grossesse extra-utérine ; Fausse couche ; Môle hydatiforme ; Hématome décidual
 ~ Saignement en tout début de grossesse : quelles causes ?
 ~ Enceinte de {6-11} SA et saignements : à quoi penser ?
+~ Pertes de sang avant 14 SA : quelles origines évoquer ?
 
 @ r61-cg-v-geu
 = GEU non rompue, hCG à 1 200 UI/L, patiente stable et observante : traitement ? ⇒ Méthotrexate intramusculaire
@@ -6704,12 +6736,14 @@ x Une échographie normale exclut toute malformation ⇄ Une échographie normal
 ~ Placenta qui recouvre l’orifice interne du col en fin de grossesse : comment accoucher ?
 ~ Fin de grossesse, placenta inséré sur l’orifice cervical : quelle voie choisir ?
 - Ventouse à dilatation complète / Version par manœuvres externes / Attente du travail spontané
+~ Placenta bas inséré couvrant le col à terme : quelle décision obstétricale ?
 
 @ r61-v70-024-02
 = Saignement fœtal à la rupture des membranes, RCF effondré : diagnostic ? ⇒ Hémorragie de Benckiser
 ~ Poche des eaux rompue, sang rouge et bradycardie fœtale, mère stable : cause ?
 ~ Vaisseaux prævia rompus : quel nom porte ce saignement ?
 - Endométrite / Placenta accreta / Col inflammatoire
+~ Insertion vélamenteuse du cordon et saignement à la rupture : quel nom propre ?
 
 @ r61-v70-024-03
 = MAP à 28 SA : quel médicament accélère la maturation pulmonaire fœtale ? ⇒ Bétaméthasone
@@ -7862,6 +7896,7 @@ x L’aspirine est donnée en urgence ⇄ L’aspirine est contre-indiquée
 ~ Comment installer une femme enceinte hypotendue au 3e trimestre ?
 ~ Syndrome cave de fin de grossesse : quelle installation ?
 - Décubitus dorsal strict / Debout / Latéral droit
+~ Compression de la veine cave par l’utérus : comment tourner la patiente ?
 
 @ r61-v70-026-05
 = Enceinte de 35 SA, barre épigastrique et céphalées : que craindre ? ⇒ Pré-éclampsie sévère
@@ -10149,6 +10184,7 @@ x Elles imposent le sevrage ⇄ Elles n’imposent pas le sevrage
 ~ Mastite chez une mère allaitante : suspendre les tétées ?
 ~ Mastite sans abcès : faut-il sevrer le bébé ?
 - Oui, des deux côtés / Oui, jusqu’à l’apyrexie / Non, mais au biberon
+~ Sein rouge et fébrile d’une mère sous antibiotique : l’allaitement doit-il cesser ?
 
 @ r61-v70-033-03
 = Engorgement mammaire : quelle mesure aide le plus ? ⇒ Tétées fréquentes
@@ -10219,6 +10255,7 @@ x Elles imposent le sevrage ⇄ Elles n’imposent pas le sevrage
 ~ Accouchée fébrile, pertes malodorantes : quel diagnostic ?
 ~ L’utérus reste gros et sensible, elle a de la fièvre : quelle infection ?
 - Hématome du périnée / Appendicite
+~ Cinquième jour après une césarienne : fièvre, lochies malodorantes. Quelle infection ?
 
 @ r61-spp-b-fiev2
 = J10 du post-partum : fièvre élevée brutale, placard rouge du sein : diagnostic ? ⇒ Lymphangite
@@ -10385,6 +10422,7 @@ x La fluindione est l’AVK conseillé ⇄ La fluindione est déconseillée
 ~ Hémorragie « secondaire » après l’accouchement : quand survient-elle ?
 ~ Quelle période définit une hémorragie tardive du post-partum ?
 - De 2 à 24 heures / De 3 à 6 mois
+~ Rétention placentaire révélée après le retour à domicile : dans quelle période saigne-t-on ?
 
 @ r61-spp-x-hem3
 = Saignements persistant au-delà de 6 semaines du post-partum : dosage à faire ? ⇒ hCG
@@ -10871,6 +10909,7 @@ x Le patch convient à une fumeuse de {38-45} ans ⇄ Le patch est déconseillé
 = Associe chaque contraception à son mécanisme principal ⇒ Estroprogestatif : blocage de l’ovulation
 ~ Contraception : comment agit chaque méthode ?
 ~ Relie chaque contraceptif à sa façon d’agir.
+~ Ovulation, glaire, spermatozoïdes : quelle contraception agit sur quoi ?
 
 @ r61-ctr-mineure
 = Vrai ou faux sur la contraception chez une mineure ⇒ Pas de consentement parental requis
@@ -10917,6 +10956,7 @@ x Le patch convient à une fumeuse de {38-45} ans ⇄ Le patch est déconseillé
 = Contraceptif et mécanisme principal : appariez. ⇒ Appariement
 ~ Quel mode d’action pour quel contraceptif ?
 ~ Relie chaque méthode contraceptive à son effet principal.
+~ Pilule, stérilet, urgence : associe chaque méthode contraceptive à son effet.
 
 @ r61-ctr-o-sui1
 = Estroprogestatif : bilan biologique de suivi ? ⇒ Cholestérol total ; Triglycérides ; Glycémie à jeun
@@ -10936,6 +10976,7 @@ x Le patch convient à une fumeuse de {38-45} ans ⇄ Le patch est déconseillé
 ~ Rapport à risque de grossesse : quelle méthode de rattrapage marche le mieux ?
 ~ Rattraper un oubli : quel moyen échoue le moins ?
 - Pilule combinée en double dose / Douche vaginale
+~ Jusqu’à 5 jours après un rapport : quelle méthode évite le mieux la grossesse ?
 
 @ r61-ctr-op-gen
 = Associe chaque progestatif à sa génération ⇒ Lévonorgestrel : 2e génération
@@ -11759,6 +11800,7 @@ x Le mari doit donner son accord ⇄ La femme décide seule
 ~ Premier spermogramme mauvais : quand le refaire ?
 ~ Durée d’un cycle de spermatogenèse : quand contrôler un spermogramme ?
 - 1 mois / 6 mois
+~ Oligospermie sur un premier recueil : combien de temps avant le second ?
 
 @ r61-ifer-v-35
 = Femme de {36-40} ans sans grossesse malgré des rapports réguliers : délai avant bilan ? ⇒ 6 mois
@@ -12058,12 +12100,14 @@ x Le mari doit donner son accord ⇄ La femme décide seule
 = Algie pelvienne : associer situation et imagerie ⇒ Associer
 ~ Femme avec douleur pelvienne : quel examen pour quelle suspicion ?
 ~ Relie chaque contexte d’algie pelvienne au bon examen.
+~ Du dosage de β-hCG au scanner : quel examen pour quelle douleur pelvienne ?
 
 @ r61-v70-040-01
 = Torsion d’annexe : signe Doppler rassurant à tort ? ⇒ Flux ovarien présent
 ~ Douleur pelvienne brutale : quel résultat Doppler n’exclut pas une torsion ?
 ~ Torsion d’ovaire suspectée : quel aspect échographique ne doit pas rassurer ?
 - Ovaire volumineux / Kyste de 8 cm / Œdème du stroma
+~ Ovaire tordu : quel résultat du Doppler ne doit pas retarder la cœlioscopie ?
 
 @ r61-v70-040-02
 = Dyspareunie profonde et dysménorrhée, échographie normale : examen suivant ? ⇒ IRM pelvienne
@@ -12154,6 +12198,7 @@ x Le mari doit donner son accord ⇄ La femme décide seule
 = Traitements hormonaux de première intention d’une endométriose douloureuse ? ⇒ Contraception œstroprogestative ; DIU au lévonorgestrel
 ~ Endométriose qui fait mal : quel traitement hormonal en premier ?
 ~ Bloquer les règles dans l’endométriose : quelles options de départ ?
+~ Dysménorrhée d’une endométriose sans désir de grossesse : quelles hormones proposer ?
 
 @ r61-endm-ancien
 = Ancienne règle ou règle actuelle (HAS 2017) ? ⇒ Cœlioscopie diagnostique obligatoire : ancienne
@@ -13209,6 +13254,7 @@ x Un cancer de l’endomètre est une cause fonctionnelle ⇄ Un cancer de l’e
 = Mucoviscidose : quel examen visualise le mieux les dilatations des bronches ? ⇒ TDM thoracique
 ~ Bronchectasies de la mucoviscidose : quelle imagerie les montre le mieux ?
 ~ Quelle imagerie demander pour voir les bronchectasies ?
+~ Bronches élargies chez un enfant atteint de mucoviscidose : quel examen les précise ?
 
 @ edn-045-cf-malabsorption
 = Mucoviscidose, selles grasses et faible prise de poids : quelle atteinte ? ⇒ Insuffisance pancréatique
@@ -15268,6 +15314,7 @@ x Le garçon atteint a un petit volume testiculaire ⇄ Le garçon atteint a de 
 ~ Comment éviter qu’un petit se brûle en cuisine ?
 ~ Plaque de cuisson et enfant de 2 ans : quel réflexe ?
 - Friteuse au sol pour la surveiller / Bouilloire au bord de la table
+~ Conseil aux parents quand l’eau bout : quel geste simple protège l’enfant ?
 
 @ r61-suiv-h-scol1
 = Examen d’une scoliose de l’enfant : vrai ou faux ? ⇒ Gibbosité mesurée en antéflexion
@@ -15339,6 +15386,7 @@ x Le garçon atteint a un petit volume testiculaire ⇄ Le garçon atteint a de 
 = Range chaque signe : examen néonatal ou après quelques semaines ? ⇒ Néonatal : Barlow et Ortolani ; ensuite : limitation de l’abduction
 ~ Hanche luxée : quel signe à la naissance, quel signe plus tard ?
 ~ Trie les signes de hanche selon l’âge du bébé.
+~ Barlow, Ortolani, abduction limitée : à quel âge chercher chaque signe ?
 
 @ r61-suiv-m3-mal1
 = Signes évocateurs de malvoyance chez le nourrisson ? ⇒ Absence de poursuite oculaire après 3 mois ; Leucocorie ; Photophobie avec gros œil
@@ -15471,6 +15519,7 @@ x Le garçon atteint a un petit volume testiculaire ⇄ Le garçon atteint a de 
 ~ Dépister une hanche luxée chez le nourrisson : que sais-tu ?
 ~ Hanche instable du bébé : tri du vrai et du faux.
 + Un ressaut se cherche en douceur ⇄ La radiographie est l’examen du premier mois
+~ Hanche du nourrisson, qui surveiller et jusqu’à quand : vrai ou faux ?
 
 @ r61-suiv-vision
 = Associe chaque âge au test visuel adapté ⇒ Dès 2 ans et demi : acuité visuelle
@@ -15482,6 +15531,7 @@ x Le garçon atteint a un petit volume testiculaire ⇄ Le garçon atteint a de 
 = Situations à risque de troubles visuels justifiant un examen ophtalmologique ? ⇒ Prématurité ; Strabisme chez un parent ; Trisomie 21 ; Toxoplasmose congénitale
 ~ Quels enfants montrer d’emblée à l’ophtalmologiste ?
 ~ Trouble visuel de l’enfant : quels terrains à risque ?
+~ Avant 1 an : quels antécédents imposent un bilan ophtalmologique ?
 
 @ r61-suiv-w-acc
 = Nourrisson : position de couchage recommandée pour prévenir la mort inattendue ? ⇒ Sur le dos
@@ -16680,6 +16730,7 @@ x La vitamine C se donne chaque jour en gouttes ⇄ Seules les vitamines K et D 
 ~ Homme jeune, épididyme infecté après un rapport à risque : quels antibiotiques ?
 ~ Orchi-épididymite liée à une IST : quelle association ?
 - Ofloxacine seule / Pénicilline G et gentamicine
+~ Chlamydia et gonocoque visés dans une bourse douloureuse : quels antibiotiques ?
 
 @ r61-scrot-paraphimosis-diag
 = Prépuce rétracté, anneau serré, gland œdématié non recalottable : diagnostic ? ⇒ Paraphimosis
@@ -18772,6 +18823,7 @@ x La première molaire définitive sort à 12 ans ⇄ La première molaire défi
 ~ La CSS, complémentaire santé : vrai ou faux ?
 x Elle est réservée aux chômeurs ⇄ Elle dépend des ressources
 x Elle exclut lunettes et dentaire ⇄ Elle couvre lunettes et dentaire
+~ Droits d’un assuré couvert par la CSS : vrai ou faux ?
 
 @ r61-ssan-l-soi2
 = Définition OMS et prévention : vrai ou faux ? ⇒ Évaluer
@@ -18779,6 +18831,7 @@ x Elle exclut lunettes et dentaire ⇄ Elle couvre lunettes et dentaire
 ~ Santé et prévention, les mots : vrai ou faux ?
 x Le dépistage est une prévention primaire ⇄ Le dépistage est une prévention secondaire
 x Le vaccin est une prévention tertiaire ⇄ Le vaccin est une prévention primaire
+~ Santé selon l’OMS, soins et prévention : vrai ou faux ?
 
 @ r61-rech-a-aju1
 = Modèle multivarié : vrai ou faux ? ⇒ Évaluer
@@ -18794,6 +18847,7 @@ x L’ajustement se décide après les résultats ⇄ Les variables sont choisie
 ~ Omiques et entrepôts : vrai ou faux ?
 x Le protéome étudie les gènes ⇄ Le transcriptome étudie les ARN
 x La CNIL est absente du circuit ⇄ La CNIL encadre l’usage des données
+~ Épigénome et entrepôts de données : vrai ou faux ?
 
 @ r61-iug-s2-cys1
 = Cystite chez une femme enceinte : vrai ou faux ? ⇒ Vrai/Faux
@@ -18801,6 +18855,7 @@ x La CNIL est absente du circuit ⇄ La CNIL encadre l’usage des données
 ~ Cystite et grossesse, l’essentiel : vrai ou faux ?
 x Un traitement de 14 jours est la règle ⇄ Une dose unique convient
 x La bandelette négative clôt l’enquête ⇄ L’ECBU est nécessaire
+~ Traiter et surveiller une cystite de la grossesse : vrai ou faux ?
 
 @ r61-suiv-k3-scol2
 = Imagerie d’une scoliose de l’enfant : vrai ou faux ? ⇒ Vrai/Faux
@@ -18808,6 +18863,7 @@ x La bandelette négative clôt l’enquête ⇄ L’ECBU est nécessaire
 ~ Cliché du rachis d’une adolescente : vrai ou faux ?
 + L’angle de Cobb la quantifie ⇄ L’angle de Boehler la quantifie
 + Le test de Risser estime la maturité ⇄ Le test de Risser estime la douleur
+~ Dos asymétrique découvert à l’école, quel cliché : vrai ou faux ?
 
 @ r61-ampx-i-def1
 = Assistance médicale à la procréation : vrai ou faux ? ⇒ Évaluer
@@ -20483,6 +20539,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Combien d’hôpitaux et cliniques en France ?
 ~ Nombre d’établissements de santé français : quel ordre de grandeur ?
 - ≈ 10 000 / ≈ 100 / ≈ 100 000
+~ Hôpitaux publics, cliniques et ESPIC réunis : combien en France ?
 
 @ lot-040-06
 = Quelles causes de douleur pelvienne aiguë sont des urgences chirurgicales ? ⇒ Grossesse extra-utérine rompue ; Torsion d’annexe ; Appendicite aiguë ; Abcès tubo-ovarien rompu
@@ -21461,11 +21518,13 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Mesures rendant la complémentaire santé plus accessible ? ⇒ Complémentaire santé solidaire ; Complémentaire d’entreprise généralisée
 ~ Complémentaire santé : comment en faciliter l’accès ?
 ~ Payer moins cher sa mutuelle : quels dispositifs ?
+~ Renoncement aux soins pour raison financière : quelles mesures améliorent la couverture ?
 
 @ r61-rech-a-pub2
 = Journal scientifique douteux : indices ? ⇒ Comité éditorial fictif ; Absence d’indexation ; Nom imitant une revue connue
 ~ Revue prédatrice : à quoi la reconnaître ?
 ~ Quels signes trahissent une revue peu sérieuse ?
+~ Invitation à publier reçue par courriel : quels indices d’un journal frauduleux ?
 
 @ r61-ampx-i-def2
 = AMP : activités incluses ? ⇒ Insémination artificielle ; Fécondation in vitro ; Conservation des gamètes ; Conservation des tissus germinaux
@@ -23158,36 +23217,43 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Statut et caractéristique : appariez. ⇒ Appariement
 ~ Hôpitaux : quel trait pour chaque statut ?
 ~ Public, privé lucratif, ESPIC : que caractérise chacun ?
+~ Trois statuts d’hôpitaux : à chacun sa caractéristique ?
 
 @ r61-ssan-l-pmsi2
 = Nomenclature et objet : appariez. ⇒ Appariement
 ~ PMSI : que code chaque nomenclature ?
 ~ Relie chaque sigle hospitalier à ce qu’il décrit.
+~ CIM-10, CCAM, GHM : à quoi sert chaque sigle ?
 
 @ r61-rech-a-met1
 = Objectif de recherche et schéma adapté : appariez. ⇒ Appariement
 ~ Quel type d’étude pour chaque question ?
 ~ Relie chaque objectif de recherche au bon schéma.
+~ Traitement, pronostic, test, fréquence : quel schéma pour chacun ?
 
 @ r61-rech-a-ome1
 = Source de données et contenu : appariez. ⇒ Appariement
 ~ Mots en « ome » : que décrit chacun ?
 ~ Relie chaque ensemble de données biologiques à son contenu.
+~ Du gène à l’environnement : que contient chaque « ome » ?
 
 @ r61-rech-l-desc1
 = Paramètre et définition : appariez. ⇒ Appariement
 ~ Statistiques descriptives : que mesure chaque paramètre ?
 ~ Médiane, écart-type, erreur standard : quel sens pour chacun ?
+~ Position ou dispersion : que décrit chaque paramètre statistique ?
 
 @ r61-rech-omiques
 = Microbiome, exposome : associe chaque notion à sa définition. ⇒ Exposome : expositions de la vie ; microbiome : micro-organismes ; épigénome : marques sur l’ADN
 ~ Microbiome, exposome, épigénome, phénome : quelle différence ?
 ~ Relie chaque notion « omique » à sa définition.
+~ Suffixe « ome » : associe chaque terme à son objet d’étude.
 
 @ lot-003-10
 = Efficacité, effectivité, efficience : associez chaque notion à sa définition. ⇒ Efficience → résultat rapporté au coût
 ~ Efficacité, effectivité, efficience, utilité : quelle différence ?
 ~ Relie chaque notion d’évaluation à son sens.
+~ Évaluation d’un traitement : quel mot pour l’essai, la vraie vie, le coût ?
 
 @ r61-rfoet-imf-meca
 = Associe chaque voie de transmission à un germe typique. ⇒ Hématogène : Listeria ; ascendante : streptocoque B ; per partum : HSV
@@ -23752,6 +23818,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Standardisation directe ou indirecte ? ⇒ SMR : indirecte
 ~ Standardisation : directe ou indirecte ? À qui appartient chaque trait ?
 ~ Comparer des taux : méthode directe ou indirecte ?
+~ Taux de référence ou population de référence : quelle méthode de standardisation ?
 
 @ lot-009-26
 = Range chaque élément du corps humain selon le régime du don. ⇒ Gratuité et anonymat pour tous ; non-patrimonialité du corps
@@ -24115,6 +24182,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = PMSI : du séjour au financement ? ⇒ Résumé de sortie standardisé
 ~ Séjour hospitalier : du dossier au paiement, quelles étapes ?
 ~ Ordonne la tarification d’un séjour à l’hôpital.
+~ T2A : dans quel ordre passe-t-on du malade à la facture ?
 
 @ r61-ampx-l-tec1
 = FIV : étapes ? ⇒ Stimulation ovarienne
@@ -24372,18 +24440,21 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Santé d’une population : quelle part revient aux soins ?
 ~ Le système de soins explique quelle part de l’état de santé ?
 - ≈ 30 à 40 % / ≈ 60 à 70 % / ≈ 95 %
+~ Déterminants de santé : quel poids ont les soins face au mode de vie ?
 
 @ r61-rech-a-met2
 = Évaluer un test diagnostique : schéma ? ⇒ Comparaison à un examen de référence
 ~ Quel schéma d’étude pour évaluer un nouveau test diagnostique ?
 ~ Mesurer la performance d’un test : à quoi le comparer ?
 - Enquête transversale de satisfaction / Essai croisé contre un autre traitement / Suivi de patients guéris
+~ Sensibilité et spécificité d’un nouveau test : quel plan d’étude ?
 
 @ r61-rech-ajust-lecture
 = OR brut 2,5, OR ajusté sur le tabac 1,1 : interprétation ? ⇒ Le tabac confondait l’association
 ~ L’OR passe de 2,5 à 1,1 après ajustement sur le tabac : pourquoi ?
 ~ OR brut 2,5, ajusté 1,1 : quel rôle joue le tabac ?
 - Le tabac protège de la maladie / L’exposition cause la maladie par le tabac / Un biais de classement explique la baisse
+~ OR proche de 1 une fois le tabac pris en compte : que conclure ?
 
 @ r61-cg-ov1-mult
 = Atonie utérine du post-partum : facteur de risque classique ? ⇒ Multiparité
@@ -24396,12 +24467,14 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Femme enceinte, cystite à E. coli sensible à l’amoxicilline : que prescrire ?
 ~ Antibiogramme favorable, cystite de la grossesse : quel antibiotique ?
 - Ciprofloxacine 5 jours / Gentamicine 3 jours / Minocycline 7 jours
+~ Grossesse et cystite, antibiogramme rassurant : quel produit et quelle durée ?
 
 @ r61-suiv-e3-cobb1
 = Scoliose : seuil d’angle de Cobb définissant la scoliose ? ⇒ 10°
 ~ À partir de quel angle de Cobb parle-t-on de scoliose ?
 ~ Déviation du rachis : quel angle minimal définit la scoliose ?
 - 5° / 20° / 30°
+~ Radiographie du rachis entier : au-delà de quel angle retient-on une scoliose ?
 
 @ r61-ampx-l-tec2
 = Insémination intra-utérine : principe ? ⇒ Spermatozoïdes préparés déposés dans l’utérus
@@ -26210,6 +26283,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quelle cause physiologique d’augmentation de l’utérus faut-il exclure ?
 ~ Femme de 41 ans qui se croit ménopausée, ventre arrondi, seins tendus : que vérifier ?
 - Fécalome / Rein pelvien / Prolapsus
+~ Masse sus-pubienne chez une femme non ménopausée : quelle cause éliminer d’abord ?
 
 @ r61-v71-021-01
 = Décès avant 65 ans en France : quelles maladies arrivent en tête ? ⇒ Les tumeurs
@@ -26790,6 +26864,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quelle famille d’antibiotiques évite-t-on dans la pyélonéphrite de la grossesse ?
 ~ 26 SA, 39 °C, lombalgie, interne proposant l’ofloxacine : quelle famille écarter ?
 - Monobactames / Macrolides / Glycopeptides
+~ Pyélonéphrite gravidique : quels antibiotiques oraux habituels sont évités ?
 
 @ r61-v71-026-04
 = Combien de jours traite-t-on une pyélonéphrite de la grossesse ? ⇒ 10 à 14
@@ -27157,6 +27232,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quel mécanisme répand une bactérie résistante dans un service ?
 ~ Quatre porteurs du même Klebsiella dans un couloir : quel mécanisme ?
 - Contamination aérienne / Mutation / Sélection
+~ Bactérie passée d’une chambre à l’autre par les mains : comment nommer ce phénomène ?
 
 @ r61-v71-032-12
 = Quelle otite rend l’enfant malentendant sans douleur ni fièvre ? ⇒ Otite séromuqueuse
@@ -27198,6 +27274,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Que proscrire contre la douleur après 24 SA ?
 ~ Enceinte de 7 mois, migraine, reste d’ibuprofène dans le placard : quelle classe refuser ?
 - Triptans / Corticoïdes / Phloroglucinol
+~ Risque rénal et cardiaque fœtal dès 24 SA : quels antalgiques interdire ?
 
 @ r61-v71-024-21
 = Comment surveiller une patiente après l’évacuation d’une môle ? ⇒ hCG jusqu’à négativation
@@ -28420,6 +28497,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quelle preuve rend licite une règle neutre défavorable à un groupe ?
 ~ Règlement interdisant tout couvre-chef au bloc : qu’est-ce qui le rend licite ?
 - Tradition de la maison / Ancienneté du texte / Vote majoritaire
+~ Critère neutre mais désavantageux pour certains : à quelle condition reste-t-il légal ?
 
 @ r61-v71-008-10
 = Règlements et habitudes d’un hôpital qui pénalisent les non-francophones : quel type de discrimination ? ⇒ Discrimination systémique
@@ -28468,6 +28546,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Que provoque la peur de confirmer un cliché sur son groupe ?
 ~ Patient âgé testé après une remarque sur la mémoire des vieux : quel biais ?
 - Endurance accrue / Attention doublée / Motivation renforcée
+~ Menace du stéréotype pendant une épreuve : quelle conséquence mesurée ?
 
 @ r61-v71-008-17
 = Places réservées à des élèves de zones défavorisées : comment nommer cette politique ? ⇒ Action positive
@@ -28515,12 +28594,14 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quelle victime la justice européenne a-t-elle reconnue dans l’arrêt Coleman ?
 ~ Mari d’une femme séropositive, son contrat n’est pas renouvelé : à quel titre est-il victime ?
 - Le collègue jaloux / Le voisin anonyme / Le médecin traitant
+~ Discrimination « par association » : qui protège-t-elle ?
 
 @ r61-v71-008-24
 = Au civil, le salarié présente des faits troublants : que se passe-t-il ensuite ? ⇒ Au défendeur de se justifier
 ~ À qui revient la preuve quand des indices de discrimination existent ?
 ~ Augmentation refusée à la seule femme du service, tableau à l’appui : à qui le tour ?
 - À l’inspecteur de juger / Au médecin de témoigner / Au plaignant de se taire
+~ Partage de la preuve en matière de discrimination : quelle est la seconde étape ?
 
 @ r61-v71-008-25
 = Parler à l’accompagnant plutôt qu’au patient en fauteuil : quelle discrimination ? ⇒ Validisme

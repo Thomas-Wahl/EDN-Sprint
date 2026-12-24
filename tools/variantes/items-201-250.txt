@@ -328,6 +328,7 @@ x Un enfant qui va mieux peut rentrer sans avis ⇄ Un syndrome de pénétration
 ~ Fibrose pulmonaire suspectée : quel scanner prescrire ?
 ~ PID possible : comment faire le scanner ?
 - En apnée après repas / Cardiaque avec score calcique
+~ Crépitants secs des bases : quel protocole de scanner thoracique ?
 
 @ r61-dysp-e-mmrc1
 = Dyspnée obligeant à marcher plus lentement que les sujets de même âge : stade mMRC ? ⇒ 2
@@ -8791,18 +8792,21 @@ x Le TP est allongé ⇄ Le TP est normal
 = Homme, carence martiale sans cause évidente : exploration ? ⇒ Gastroscopie et coloscopie
 ~ Homme anémié par manque de fer : dans quel ordre l’explorer ?
 ~ Remets en ordre les explorations d’une carence martiale.
+~ Ferritine effondrée chez un homme de 60 ans : par quel examen commencer, puis continuer ?
 
 @ r61-fer-c-bil2
 = Femme réglée, carence martiale : première cause à rechercher ? ⇒ Ménorragies
 ~ Femme de {25-40} ans sans fer : que chercher d’abord ?
 ~ Carence en fer avant la ménopause : quelle cause en tête ?
 - Don d’organe / Polype de l’estomac
+~ Ferritine basse à 35 ans, transit normal : quelle origine gynécologique ?
 
 @ r61-fer-c-bil3
 = Bilan martial : vrai ou faux ? ⇒ Vrai/Faux
 ~ Ferritine et transferrine : que sais-tu ?
 ~ Lire un bilan de fer : vrai ou faux ?
 + Le fer sérique isolé ne suffit pas ⇄ Le fer sérique isolé fait le diagnostic
+~ Fer sérique, saturation, ferritine : vrai ou faux ?
 
 @ r61-fer-c3-adu1
 = Carence martiale de l’homme adulte : causes à rechercher ? ⇒ Cancer colorectal ; Maladie cœliaque ; Gastrite atrophique
@@ -8962,6 +8966,7 @@ x Le TP est allongé ⇄ Le TP est normal
 ~ Petits globules rouges : que doser d’abord ?
 ~ Quel test cherche en premier un manque de fer ?
 - Haptoglobine / Transferrine seule
+~ VGM à 72 fL : quel dosage demander avant tout autre ?
 
 @ r61-fer-q2-cau1
 = Terrain et cause principale de carence martiale : appariez. ⇒ Appariement
@@ -9271,6 +9276,7 @@ x Les ongles deviennent plus durs ⇄ Les ongles deviennent cassants
 ~ Lymphome possible : comment prélever le ganglion ?
 ~ Ganglion suspect de lymphome : quel geste donne le diagnostic ?
 - TEP-scanner sans prélèvement / Prise de sang seule
+~ Cytoponction insuffisante pour typer un lymphome : quel geste préférer ?
 
 @ r61-adp-b-pre2
 = Adénite suppurée : intérêt de la cytoponction ? ⇒ Bactériologie
@@ -9421,6 +9427,7 @@ x Les ongles deviennent plus durs ⇄ Les ongles deviennent cassants
 = Associer contexte d’adénopathie et examen de première intention ⇒ Associer
 ~ Ganglion : quel examen selon l’histoire ?
 ~ Relie chaque contexte au premier test.
+~ Angine, contage tuberculeux, griffure : quel premier examen devant chaque ganglion ?
 
 @ r61-adp-n2-dd1
 = Masse cervicale et diagnostic différentiel : appariez. ⇒ Appariement
@@ -9651,6 +9658,7 @@ x Tout ganglion palpable se biopsie ⇄ La plupart des ganglions de l’enfant s
 ~ Ganglion à l’échographie : quel aspect évoque un ganglion bénin ?
 ~ Quel élément échographique central signe un ganglion réactionnel ?
 - Nécrose / Contours flous / Taille de 4 cm
+~ Ganglion ovale exploré aux ultrasons : quel détail plaide pour la bénignité ?
 
 @ r61-v70-220-09
 = Triade de signes généraux d’un lymphome : fièvre, sueurs et quoi ? ⇒ Amaigrissement
@@ -10038,6 +10046,7 @@ x Deux facteurs modérés ne comptent pas ⇄ Deux facteurs modérés pèsent lo
 ~ Sport intense : combien de minutes par semaine ?
 ~ Courir plutôt que marcher : quelle durée hebdomadaire suffit ?
 - 30 à 45 minutes / 300 à 450 minutes
+~ Course à pied ou natation rapide : quel volume hebdomadaire conseille l’OMS ?
 
 @ r61-fdr-q-ap3
 = Intensité modérée : repère du test de la parole ? ⇒ Parler mais pas chanter
@@ -10691,12 +10700,14 @@ x Le poids est la donnée principale ⇄ Âge, sexe, tabac, pression et cholest�
 = Dyslipidémie : bilan d’une cause secondaire ? ⇒ TSH ; Glycémie ; Créatinine ; Bandelette urinaire
 ~ Cholestérol élevé : quelle autre maladie chercher ?
 ~ Bilan d’une dyslipidémie : quels examens pour une cause ?
+~ LDL élevé découvert à 45 ans : quels examens écartent une origine secondaire ?
 
 @ r61-dysl-t-sec2
 = Lp(a) : fréquence de dosage proposée par l’ESC ? ⇒ Une fois dans la vie
 ~ Lp(a) : combien de fois la doser ?
 ~ Lipoprotéine (a) : à quel rythme la mesurer ?
 - Tous les 5 ans / Chaque mois sous statine
+~ Lipoprotéine fixée par la génétique : combien de dosages au cours de l’existence ?
 
 @ r61-dysl-t3-cib1
 = Dyslipidémie : élément qui fixe la cible de LDL-cholestérol ? ⇒ Niveau de risque cardiovasculaire
@@ -12474,12 +12485,14 @@ x Une radiographie normale élimine une EP ⇄ Une radiographie normale n’éli
 ~ EP suspectée et tension effondrée : quel anticoagulant tout de suite ?
 ~ EP grave, thrombolyse possible : quel anticoagulant choisir ?
 - Fondaparinux sous-cutané / Tinzaparine en ville
+~ Embolie grave avec état de choc : quelle molécule injecter avant l’imagerie ?
 
 @ r61-mtev-s-hr2
 = EP à haut risque, angioscanner impossible : signe échographique qui suffit pour traiter ? ⇒ Dilatation du ventricule droit
 ~ EP en choc, pas de scanner : que doit montrer l’échographie ?
 ~ Quelle image échographique suffit à traiter une EP grave ?
 - Valve mitrale calcifiée / Oreillette gauche dilatée
+~ Au lit du malade en choc : quelle anomalie cardiaque affirme l’EP grave ?
 
 @ r61-mtev-s3-alt1
 = EP à haut risque, thrombolyse contre-indiquée : alternatives ? ⇒ Embolectomie chirurgicale ; Traitement percutané par cathéter
@@ -12824,6 +12837,7 @@ x Elle se garde à vie ⇄ Elle s’adapte aux symptômes
 ~ EP avec choc : quel antécédent interdit la fibrinolyse ?
 ~ Quel antécédent neurologique empêche la thrombolyse ?
 - Migraine / Diabète / Asthme
+~ Avant l’altéplase d’une EP grave : quel accident neurologique rechercher ?
 
 @ r61-v70-226-06
 = Écho-Doppler douteux au mollet : conduite ? ⇒ Contrôle à une semaine
@@ -13610,6 +13624,7 @@ x Palper les pouls est inutile ⇄ Les pouls sont palpés aussi
 ~ SCA : pourquoi faire une radio du thorax ?
 ~ Que cherche-t-on sur le cliché thoracique d’un infarctus ?
 - Voir une calcification coronaire / Dater la nécrose
+~ Infarctus en cours : quelle complication respiratoire le cliché peut-il révéler ?
 
 @ r61-dthx-b3-dis1
 = Dissection aortique : signes cliniques évocateurs ? ⇒ Asymétrie tensionnelle ; Douleur migratrice dans le dos ; Souffle d’insuffisance aortique
@@ -14010,6 +14025,7 @@ x La douleur monte peu à peu ⇄ La douleur est maximale d’emblée
 ~ La radio devant une douleur au thorax : que sais-tu ?
 ~ Radiographie et douleur thoracique : tri du vrai et du faux.
 x Une radiographie normale élimine un infarctus ⇄ Une radiographie normale n’élimine pas un infarctus
+~ Cliché de thorax normal ou anormal dans une douleur : vrai ou faux ?
 
 @ r61-dthx-w-bio-tropo
 = Suspicion de SCA sans sus-décalage : stratégie de dosage de la troponine ultrasensible ? ⇒ Dosage à H0 et H1
@@ -14095,6 +14111,7 @@ x Une radiographie normale élimine un infarctus ⇄ Une radiographie normale n�
 ~ Point de côté après une phlébite : quelle image chercher à la base ?
 ~ Signe de Hampton : quel aspect radiologique ?
 - Rayon de miel / Miliaire
+~ Infarctus pulmonaire sur un cliché de face : quelle forme a l’image ?
 
 @ r61-v70-230-03
 = Tamponnade : quelle triade de Beck ? ⇒ Hypotension, jugulaires, bruits sourds
@@ -15534,6 +15551,7 @@ x Une FA silencieuse n’expose pas à l’AVC ⇄ Une FA silencieuse expose à 
 ~ FA connue, pouls régulier à 35/min : quelle complication conductive ?
 ~ Quel trouble conductif régularise une FA ?
 - Maladie de l’oreillette / Wolff-Parkinson-White / Pause sinusale
+~ FA ancienne sous bêtabloquant, rythme devenu régulier à 38/min : quelle lecture de l’ECG ?
 
 @ r61-v70-232-33
 = FA : quelle glande vérifier par un dosage ? ⇒ Thyroïde
@@ -16052,6 +16070,7 @@ x Le repos strict au lit est la règle ⇄ Une activité physique adaptée reste
 = Associer chaque seuil à la valvulopathie où il indique la chirurgie. ⇒ Appariement
 ~ Fuite mitrale ou aortique : à quel diamètre opérer ?
 ~ Relie chaque diamètre à la fuite concernée.
+~ Ventricule gauche dilaté : quel seuil opératoire pour quelle fuite ?
 
 @ r61-valv-ra-seuils
 = Associe chaque paramètre échographique à son seuil de RA serré. ⇒ Surface < 1 cm², gradient moyen > 40 mmHg, vitesse max > 4 m/s
@@ -18614,6 +18633,7 @@ x Il laisse des ulcères de pulpe ⇄ Les ulcères de pulpe orientent vers une m
 ~ Extrémités brûlantes et rouges : quelle maladie du sang chercher ?
 ~ Quelle hémopathie se révèle par une érythermalgie ?
 - Drépanocytose / Hémophilie
+~ Accès de pieds rouges et brûlants calmés par l’aspirine : quelle origine hématologique ?
 
 @ r61-acro-photo
 = Aspect d’un doigt en phase syncopale de Raynaud ? ⇒ Doigt blanc exsangue ; Limite nette ; Froid et hypoesthésique
@@ -22507,6 +22527,7 @@ x L’insuline est donnée sous la peau d’emblée ⇄ L’insuline passe d’a
 ~ Diabète à l’école : quel document règle les soins et l’urgence ?
 ~ Élève sous insuline : que rédige-t-on avec l’école ?
 - Contrat de rééducation / Protocole de vaccination
+~ Rentrée d’un enfant sous pompe à insuline : quel document signer avec l’établissement ?
 
 @ r61-dt-y-ex1
 = Kaliémie au cours de l’acidocétose : vrai ou faux ? ⇒ Vrai
@@ -25528,6 +25549,7 @@ x L’éosinophilie sanguine est typique ⇄ Des signes surviennent 4 à 8 h apr
 ~ Faisceau accessoire à l’ECG : vrai ou faux ?
 + Des tachycardies jonctionnelles surviennent ⇄ Des pauses sinusales surviennent
 + Une mort subite est possible ⇄ Une embolie est la complication type
+~ Onde delta et accès de tachycardie : vrai ou faux ?
 
 @ r61-palp-o3-wpw1
 = Syndrome de Wolff-Parkinson-White : vrai ou faux ? ⇒ Vrai/Faux
@@ -25535,6 +25557,7 @@ x L’éosinophilie sanguine est typique ⇄ Des signes surviennent 4 à 8 h apr
 ~ Palpitations et QRS empâté : vrai ou faux ?
 + Le QRS débute par un empâtement ⇄ Le QRS finit par un empâtement
 + Un trouble de repolarisation l’accompagne ⇄ Un sus-décalage diffus l’accompagne
+~ Conduction par une voie accessoire et FA : vrai ou faux ?
 
 @ r61-athr-h3-pec1
 = Patient polyathéromateux : vrai ou faux ? ⇒ Vrai/Faux
@@ -25606,6 +25629,7 @@ x Le sel est limité à 12 g par jour ⇄ Le sel est limité à 5 g par jour
 ~ Enfant avec un ganglion du cou : vrai ou faux ?
 + Une taille > 2 cm persistante inquiète ⇄ Une taille de 5 mm inquiète
 + La maladie des griffes du chat est possible ⇄ La maladie de Horton est possible
+~ Traiter, doser ou prélever un ganglion pédiatrique : vrai ou faux ?
 
 @ r61-fa-t-epi2
 = Fibrillation atriale : vrai ou faux ? ⇒ Évaluer
@@ -26834,12 +26858,14 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ WPW avec palpitations : comment le guérir ?
 ~ Voie accessoire symptomatique : quel traitement choisir ?
 - Bêtabloquant au long cours / Choc électrique mensuel / Chirurgie valvulaire
+~ Faisceau de Kent responsable de tachycardies : quel geste curatif ?
 
 @ r61-palp-q3-ecg1
 = Pré-excitation de Wolff-Parkinson-White : aspect ECG ? ⇒ PR court, onde delta, QRS large
 ~ ECG de WPW : quels trois signes ?
 ~ Quel aspect du début du QRS trahit une préexcitation ?
 - PR long, QRS fin, onde T négative / PR variable, pauses, BBG / PR court, QRS fin, onde U
+~ Conduction par un faisceau de Kent : quelle triade électrique ?
 
 @ r61-ulj-g3-art1
 = Ulcère artériel avec IPS à 0,45 : traitement contre-indiqué ? ⇒ Compression veineuse forte
@@ -27536,6 +27562,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Signes ECG de pré-excitation (Wolff-Parkinson-White) ? ⇒ PR court ; Onde delta ; QRS élargi
 ~ Wolff-Parkinson-White : que montre l’ECG ?
 ~ Faisceau accessoire : quels signes sur le tracé ?
+~ Jeune sportif, ECG systématique avec préexcitation : quelles anomalies lit-on ?
 
 @ edn-235-cause-tamponnade
 = Quelles causes évoquer en priorité devant une tamponnade ? ⇒ Péricardite néoplasique ; Dissection aortique de type A ; Rupture de la paroi libre post-infarctus ; Perforation lors d’une procédure cardiaque
@@ -27593,11 +27620,13 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Insuffisance surrénale chronique : prévention de la crise ? ⇒ Doubler la dose si fièvre ; Injection avant acte invasif ; Carte d’insuffisant surrénalien ; Éducation de l’entourage
 ~ Addisonien : comment éviter la crise aiguë ?
 ~ Insuffisant surrénalien : que lui apprendre pour éviter une crise ?
+~ Consignes à un patient qui prend de l’hydrocortisone à vie : lesquelles ?
 
 @ r61-dnut-o-fdr1
 = Dénutrition de l’adulte : facteurs de risque ? ⇒ Anorexie ; Chirurgie digestive ; Insuffisances d’organe ; Cancer
 ~ Quels adultes risquent la dénutrition ?
 ~ Dénutrition : quelles situations y exposent ?
+~ Repérer la dénutrition avant 70 ans : quels terrains surveiller ?
 
 @ r61-pnut-e3-fib1
 = Fibres alimentaires : effets démontrés ? ⇒ Moindre risque de cancer colorectal ; Moindre risque de diabète de type 2 ; Amélioration du transit
@@ -27613,6 +27642,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Quelles causes déclenchent une insuffisance surrénale aiguë chez un patient traité ? ⇒ Gastroentérite avec vomissements ; Infection fébrile ; Chirurgie sans adaptation ; Introduction de rifampicine ; Introduction de lévothyroxine sans hydrocortisone
 ~ Addisonien traité : qu’est-ce qui provoque une crise ?
 ~ Crise surrénalienne sous traitement : quels facteurs déclenchants ?
+~ Traitement substitutif surrénalien au long cours : quels événements font basculer dans la crise ?
 
 @ lot-227-02
 = Mécanismes de l’insuffisance veineuse chronique ? ⇒ Incontinence valvulaire ; Obstruction post-thrombotique ; Défaillance de la pompe du mollet
@@ -28656,16 +28686,19 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Situation et adaptation : appariez. ⇒ Appariement
 ~ Addisonien malade : que faire du traitement ?
 ~ Relie chaque événement à l’adaptation de l’hormonothérapie surrénalienne.
+~ Rhume, vomissements ou chirurgie sous hydrocortisone : quelle dose dans chaque cas ?
 
 @ r61-adp-w2-enf1
 = Associer chaque adénopathie de l’enfant à la conduite de première intention. ⇒ Appariement
 ~ Ganglion chez l’enfant : que faire d’abord ?
 ~ Relie chaque adénopathie pédiatrique au premier geste.
+~ Ganglion pédiatrique cervical ou sus-claviculaire : quelle première mesure dans chaque cas ?
 
 @ r61-bioth-r2-tdf1
 = Léflunomide, adalimumab, tofacitinib : quelle catégorie ? ⇒ Appariement
 ~ Trois traitements de fond : à quelle catégorie appartient chacun ?
 ~ Relie chaque traitement de fond à son type.
+~ Classe chaque traitement de fond : chimique classique, ciblé ou biologique.
 
 @ r61-eos-autres-metro
 = Associez chaque helminthose autochtone à sa contamination. ⇒ Anisakiase → poisson cru
@@ -29382,6 +29415,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 = Classe les étapes de la formation du granulome sarcoïdien. ⇒ Antigène persistant, présentation aux lymphocytes CD4 Th1, cytokines (IFN-γ, TNF-α), différenciation des macrophages en cellules épithélioïdes
 ~ Granulome de sarcoïdose : comment se forme-t-il ?
 ~ Ordonne la réaction immunitaire de la sarcoïdose.
+~ De l’antigène au granulome : quelle suite d’événements dans la sarcoïdose ?
 
 @ r61-dt-r2-nep1
 = Ordonner les stades évolutifs de la néphropathie diabétique. ⇒ Ordre
@@ -31060,12 +31094,14 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel trouble des règles vide les réserves en fer ?
 ~ Femme de 44 ans, règles de neuf jours avec caillots, pâleur : quel symptôme en cause ?
 - Aménorrhée / Dysménorrhée / Métrite
+~ Déplétion martiale par saignement utérin : comment nommer ces règles trop abondantes ?
 
 @ r61-v71-219-05
 = Quel dosage chute le premier quand le fer manque ? ⇒ Ferritinémie
 ~ Quel dosage reflète les réserves de l’organisme en fer ?
 ~ Donneuse de sang fatiguée, hémoglobine normale : quel dosage demander ?
 - Fer sérique seul / Haptoglobine / Réticulocytes
+~ Stade précoce d’une carence martiale : quel examen biologique la révèle ?
 
 @ r61-v71-219-06
 = Carence martiale, anticorps anti-transglutaminase positifs : quel segment digestif biopsier ? ⇒ Duodénum
@@ -31340,12 +31376,14 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel taux est seul élevé dans l’hypercholestérolémie familiale ?
 ~ Père décédé à 44 ans, tendons d’Achille épais, triglycérides normaux : quelle fraction doser ?
 - Lipoprotéine de haute densité / Acides gras libres / Phospholipides
+~ Récepteurs hépatiques défaillants dès la naissance : quelle lipoprotéine s’accumule ?
 
 @ r61-v71-223-02
 = LDL à 1,9 et triglycérides à 3 g/L : quel type de dyslipidémie ? ⇒ Hyperlipidémie mixte
 ~ Quel nom si cholestérol et triglycérides montent ensemble ?
 ~ Tour de taille à 110 cm, LDL et triglycérides élevés : quel type ?
 - Hyperchylomicronémie / Dysbêtalipoprotéinémie / Hypoalphalipoprotéinémie
+~ Deux lipides augmentés sur le même bilan : quelle dyslipidémie ?
 
 @ r61-v71-211-05
 = Tuberculine négative chez un vacciné par le BCG, ganglions des hiles : que traduit-elle ? ⇒ Anergie
@@ -31505,6 +31543,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Qu’est-ce qui transforme une alerte de montre en diagnostic ?
 ~ Coureur de 50 ans, « rythme irrégulier détecté » trois fois : que lui demander ?
 - Photo du poignet / Relevé des pas / Autre marque de montre
+~ Montre connectée positive : quelle preuve exiger avant tout traitement ?
 
 @ r61-v71-232-22
 = Onde P prématurée cachée dans l’onde T, sans QRS : quel trouble ? ⇒ Extrasystole atriale bloquée
@@ -31691,6 +31730,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quelle position empêche d’inonder le poumon sain ?
 ~ Crache 300 mL de sang, caverne du lobe supérieur droit : comment l’allonger ?
 - À plat dos, tête basse / En Trendelenburg / À genoux
+~ Hémorragie bronchique massive et latéralisée : quelle installation avant l’artériographie ?
 
 @ r61-v71-205-02
 = Hémoptysie qui asphyxie : comment isoler le poumon sain ? ⇒ Intubation sélective
@@ -32177,6 +32217,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quelle maladie de l’hémoglobine essouffle à l’effort ?
 ~ Règles très abondantes, essoufflée dans l’escalier, auscultation normale : quelle cause ?
 - Hémophilie / Éosinophilie / Leucocytose
+~ Dyspnée d’effort, conjonctives pâles, poumons normaux : quelle origine ?
 
 @ r61-v71-203-05
 = Comment s’appelle la dyspnée soulagée par la position couchée ? ⇒ Platypnée
@@ -32931,6 +32972,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quelle recherche d’anticorps hétérophiles demander devant une angine traînante ?
 ~ 17 ans, amygdales blanches, ganglions, rate palpable, TROD négatif : quel test ?
 - Rose Bengale / VDRL / Sérodiagnostic de Widal
+~ Angine à fausses membranes et asthénie du lycéen : quelle sérologie rapide ?
 
 @ r61-v71-237-07
 = Comment le patient raconte-t-il ses battements prématurés ? ⇒ Raté puis coup fort
@@ -33194,6 +33236,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Comment nomme-t-on un territoire pulmonaire affaissé et sans air ?
 ~ Opéré de l’abdomen, hypoxémie à J2, base gauche rétractée et opaque : quel trouble ?
 - Bulle / Pneumatocèle / Abcès
+~ Bouchon muqueux postopératoire : quelle conséquence sur le territoire d’aval ?
 
 @ r61-v71-209-24
 = Quelle protéine manque dans un emphysème familial avec cirrhose ? ⇒ Alpha-1-antitrypsine
@@ -34133,6 +34176,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Échelle du MRC modifiée : quel stade si l’on marche moins vite que ses pairs ?
 ~ Ses amis du même âge le distancent à chaque promenade : quel stade ?
 - 5 / 6 / 7
+~ Dyspnée au rythme de marche habituel en terrain plat : quelle cotation mMRC ?
 
 @ r61-v71-203-21
 = Essoufflement ancien, cœur et poumons sains : quel dosage expliquerait tout ? ⇒ Hémoglobine
@@ -34408,12 +34452,14 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Insuffisance aortique sévère : quel signe d’hyperpulsatilité aux doigts ?
 ~ TA 170/40, la lunule blanchit puis rougit à chaque battement : quel signe ?
 - Placards de Janeway / Signe de Gottron / Ongles en cuillère
+~ Fuite aortique importante : quel signe se voit en appuyant sur l’ongle ?
 
 @ r61-v71-233-06
 = Rétrécissement aortique serré : comment est le pouls carotidien ? ⇒ Faible et retardé
 ~ Comment traduire le pouls « parvus et tardus » ?
 ~ Souffle râpeux à 80 ans, vous palpez la carotide : comment est le pouls ?
 - Bref et saccadé / Alternant, fort puis normal / Dicrote, à double battement
+~ Obstacle à l’éjection aortique : quel pouls sent-on au cou ?
 
 @ r61-v71-233-07
 = Rétrécissement aortique et manœuvre de Valsalva : que devient le souffle ? ⇒ Il diminue
@@ -34460,12 +34506,14 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Pieds brûlants et plaquettes à 900 G/L : quelle maladie sous-jacente ?
 ~ 60 ans, crises de pieds rouges, hématocrite à 56 % : quelle maladie du sang ?
 - Drépanocytose / Lymphome folliculaire / Déficit en G6PD
+~ Érythermalgie avec thrombocytose : quel groupe de maladies de la moelle ?
 
 @ r61-v71-239-13
 = Quelle complication d’un geste endo-aortique donne livedo et orteils pourpres ? ⇒ Emboles de cholestérol
 ~ Athérome aortique et cathétérisme : quelle cause à l’orteil pourpre ?
 ~ Coronarographie il y a dix jours, livedo, créatinine qui monte : quelle cause ?
 - Endocardite infectieuse / Phlébite bleue / Cryoglobulinémie
+~ Orteil bleu, pouls conservés, après une angioplastie : quel mécanisme ?
 
 @ r61-v71-239-14
 = Raynaud par accès : selon quel rythme l’acrocyanose se manifeste-t-elle ? ⇒ En continu
@@ -34486,6 +34534,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Comment définir l’acrorhigose ?
 ~ Acrorhigose chez une étudiante : que constate-t-on à l’examen des mains ?
 - Rougeur brûlante des paumes / Papules violacées des orteils / Pâleur en crises
+~ Mains glacées en permanence chez une jeune femme : quel critère définit l’acrorhigose ?
 
 @ r61-v71-239-17
 = Quelles lésions apparaissent aux orteils après une exposition au froid humide ? ⇒ Papules violacées prurigineuses
@@ -36557,6 +36606,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Douleurs nocturnes à coronaires saines, soulagées par la trinitrine : quel mécanisme ?
 ~ Fumeur, douleur à 4 heures du matin, ST qui monte puis redescend : quel mécanisme ?
 - Thrombose de stent / Compression / Athérome diffus
+~ Angor de Prinzmetal : quel phénomène artériel est en cause ?
 
 @ r61-v71-213-59
 = Quelle valeur lire en premier devant une pâleur ? ⇒ Hémoglobine
