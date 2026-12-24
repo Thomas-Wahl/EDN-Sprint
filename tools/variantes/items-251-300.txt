@@ -1701,6 +1701,7 @@ x Les œdèmes apparaissent avant toute prise de poids ⇄ Le poids augmente ava
 ~ Dose d’un médicament et reins malades : quelle formule utilise-t-on encore ?
 ~ Clairance avec âge, poids et créatinine : quelle formule ?
 - Bazett / Devine
+~ RCP d’un aminoside, dose selon la clairance estimée : par quelle formule ancienne ?
 
 @ r61-crea-w-fonc
 = Insuffisance rénale fonctionnelle : natriurèse ? ⇒ < 20 mmol/L
@@ -2812,12 +2813,14 @@ x Un anticoagulant suffit à expliquer une hématurie ⇄ Sous anticoagulant, on
 ~ Quel aspect ont les globules rouges d’origine glomérulaire ?
 ~ Hématurie microscopique, protéinurie à 1,2 g/g : quelles hématies attendre ?
 - Hypochromes / Sphériques / En cible
+~ Acanthocytes au microscope à contraste de phase : comment qualifier ces hématies ?
 
 @ r61-v70-261-05
 = Glomérulopathie : que recherche-t-on avec le C3 ? ⇒ Consommation du complément
 ~ Pourquoi doser cette fraction dans une néphropathie ?
 ~ Hématurie, HTA, angine récente, C3 effondré : que traduit ce dosage ?
 - Déficit immunitaire inné / Insuffisance hépatique / Dénutrition
+~ Fraction effondrée puis normalisée en huit semaines après une angine : quel phénomène ?
 
 @ r61-v70-261-06
 = Syndrome néphrotique de l’enfant : où apparaît le premier œdème ? ⇒ Paupières au réveil
@@ -3490,6 +3493,7 @@ x Un anticoagulant suffit à expliquer une hématurie ⇄ Sous anticoagulant, on
 ~ {Ramipril|Losartan} au maximum mais albumine encore haute : que joindre ?
 ~ Albuminurie qui persiste sous bloqueur du SRA : quelle classe ajouter ?
 - Colchicine / Aliskirène
+~ Non diabétique, albuminurie à 60 mg/mmol sous IEC maximal : quelle famille récente ?
 
 @ r61-irc-ov3-vhb1
 = MRC stade 4, préparation à la dialyse : mesure préventive ? ⇒ Vacciner contre l’hépatite B
@@ -3565,6 +3569,7 @@ x Un anticoagulant suffit à expliquer une hématurie ⇄ Sous anticoagulant, on
 ~ Albuminurie et IEC déjà pris : quelle famille protège encore le rein ?
 ~ MRC : quelle classe récente freine le déclin ?
 - Statine à forte dose / Allopurinol
+~ Essais DAPA-CKD et EMPA-KIDNEY : quelle classe protège les néphrons ?
 
 @ r61-irc-s2-prt1
 = Quantification de la protéinurie : vrai ou faux ? ⇒ Vrai/Faux
@@ -3675,6 +3680,7 @@ x Il faut manger beaucoup de sel ⇄ Le sel est limité à environ 6 g par jour
 ~ IEC au maximum et albuminurie persistante : quoi ajouter ?
 ~ Quel médicament protège le rein en plus du bloqueur du SRAA ?
 - Corticoïde au long cours / Bêtabloquant seul
+~ Dapagliflozine chez un insuffisant rénal sans diabète : quelle famille ?
 
 @ r61-irc-v2-prog
 = Ce qui aggrave une maladie rénale chronique : vrai ou faux ? ⇒ Protéinurie, HTA, tabac, diabète
@@ -3707,6 +3713,7 @@ x Il faut manger beaucoup de sel ⇄ Le sel est limité à environ 6 g par jour
 ~ Rein malade : que devient le cœur le plus souvent ?
 ~ MRC et échographie du cœur : quelle anomalie domine ?
 - Tamponnade / Rétrécissement mitral
+~ HTA, anémie et surcharge chronique du dialysé : quelle conséquence à l’échocardiographie ?
 
 @ r61-irc-w-def-albu
 = DFG à 75 mL/min, albuminurie à 50 mg/mmol depuis 6 mois : MRC ? ⇒ Oui
@@ -3731,6 +3738,7 @@ x Il faut manger beaucoup de sel ⇄ Le sel est limité à environ 6 g par jour
 ~ Rein malade et tension : combien de sel ?
 ~ MRC et HTA : quelle limite de sel par jour ?
 - Moins de 1 g par jour / Moins de 10 g par jour
+~ Natriurèse à 180 mmol/j chez un insuffisant rénal hypertendu : quel objectif alimentaire ?
 
 @ r61-irc-w-obst-echo
 = Homme âgé, MRC, dysurie : examen pour une cause obstructive ? ⇒ Échographie rénale et vésicale
@@ -3757,6 +3765,7 @@ x Il faut manger beaucoup de sel ⇄ Le sel est limité à environ 6 g par jour
 ~ Qu’est-ce qui prédit le mieux que le rein va se dégrader ?
 ~ MRC : quel marqueur annonce la dialyse ?
 - Protéines alimentaires basses / Poids stable
+~ Deux malades au même DFG, un seul ira vite en dialyse : quel dosage les distingue ?
 
 @ r61-irc-w-prot-rac
 = Rapport albuminurie/créatininurie entre 3 et 30 mg/mmol : catégorie ? ⇒ A2
@@ -5081,6 +5090,7 @@ x Le sel protège des calculs ⇄ Trop de sel favorise les calculs
 ~ Convulsions, sodium à {106-116} : que perfuser ?
 ~ Hyponatrémie qui fait convulser : quel soluté tout de suite ?
 - Ringer lactate / Eau par la sonde gastrique
+~ Indapamide, confusion puis crise convulsive, 109 mmol/L de sodium : quel bolus ?
 
 @ r61-el-p-ar1
 = Mécanisme et cause d’acidose respiratoire : appariez. ⇒ Appariement
@@ -5307,6 +5317,7 @@ x Elle vient en général d’un excès de sel mangé ⇄ Elle vient en généra
 ~ Sodium haut depuis des jours : à quelle vitesse le baisser ?
 ~ Baisse quotidienne maximale d’une natrémie élevée ancienne ?
 - 5 mmol/L par heure / 40 mmol/L par 24 h
+~ Patient âgé à 162 mmol/L depuis une semaine : quelle baisse quotidienne ne pas dépasser ?
 
 @ r61-el-v-hypoca-bilan
 = Associe chaque profil biologique à la cause de l’hypocalcémie. ⇒ PTH basse : hypoparathyroïdie ; PTH haute : carence D
@@ -5421,6 +5432,7 @@ x Un diurétique de l’anse aide ⇄ Un diurétique de l’anse fait perdre du 
 ~ Bicarbonates à {15-18}, potassium un peu haut, MRC : que donner ?
 ~ Quel comprimé corrige l’acidose et baisse le potassium du rénal ?
 - Amiloride / Sel de régime au potassium
+~ Eau de Vichy ou gélules chez un insuffisant rénal acidosique : quel produit ?
 
 @ r61-el-w-hyperk-calcium
 = Hyperkaliémie avec signes ECG : effet du gluconate de calcium sur la kaliémie ? ⇒ Aucun effet sur la kaliémie
@@ -5489,6 +5501,7 @@ x Un diurétique de l’anse aide ⇄ Un diurétique de l’anse fait perdre du 
 ~ Eau donnée trop vite dans une hypernatrémie ancienne : quel danger ?
 ~ Pourquoi corriger lentement un sodium élevé depuis longtemps ?
 - Rhabdomyolyse / Thrombose des sinus veineux
+~ Convulsions après une réhydratation à l’eau pure trop rapide : quelle complication ?
 
 @ r61-el-w-hyperna-soif
 = Conséquences d’une hypernatrémie : vrai ou faux ? ⇒ Soif, vigilance altérée, risque hémorragique
@@ -6130,12 +6143,14 @@ x L’ECG est inutile ⇄ L’ECG est fait même sans symptôme
 ~ Quel délai sépare le bolus de salé hypertonique du contrôle biologique ?
 ~ Convulsions à 112 mmol/L, premier bolus terminé : quand reprélever ?
 - Après 48 heures / À la sortie / Le lendemain
+~ 150 mL de NaCl à 3 % viennent de passer : à quel moment refaire l’ionogramme ?
 
 @ r61-v70-267-39
 = Myélinolyse centropontine : quel tableau moteur ? ⇒ Tétraparésie et dysarthrie
 ~ Quels signes neurologiques révèlent l’atteinte du pont après correction ?
 ~ Alcoolique, Na⁺ passé de 108 à 130 en un jour, ne parle plus : quel tableau ?
 - Cécité brutale / Tremblement de repos / Ptosis fluctuant
+~ Pont lésé trois jours après une correction brutale : quel tableau neurologique apparaît ?
 
 @ r61-v70-267-40
 = Hypernatrémie : que vaut toujours l’osmolalité plasmatique ? ⇒ Elle est élevée
@@ -6196,6 +6211,7 @@ x L’ECG est inutile ⇄ L’ECG est fait même sans symptôme
 ~ Comment le poumon compense-t-il un excès de bicarbonates ?
 ~ Vomissements répétés, bicarbonates à 38 : comment respire le patient ?
 - Hyperventilation / Soupirs / Bronchospasme
+~ Sténose du pylore, pH à 7,54 : comment les poumons limitent-ils l’écart ?
 
 @ r61-v70-267-49
 = pH 7,40, PaCO2 60, bicarbonates 36 : quelle association ? ⇒ Acidose respiratoire, alcalose métabolique
@@ -6298,6 +6314,7 @@ x L’ECG est inutile ⇄ L’ECG est fait même sans symptôme
 ~ Quel effet a le NaCl 0,9 % quand la vasopressine est excessive ?
 ~ Cancer bronchique, Na à 122 puis 118 après 2 L de NaCl 0,9 % : pourquoi ?
 - Glucose libéré / Cortisol freiné / Urée éliminée
+~ Rein sous excès d’ADH : que fait-il d’un litre de sérum physiologique ?
 
 @ r61-v70-267-64
 = Correction trop rapide de la natrémie : quelle cellule cérébrale meurt ? ⇒ Oligodendrocyte
@@ -6352,30 +6369,35 @@ x L’ECG est inutile ⇄ L’ECG est fait même sans symptôme
 ~ Quelle atteinte neurologique ouvre le bolus à 3 % ?
 ~ Natrémie à 114 mmol/L, Glasgow à 7 : quel signe décide du bolus ?
 - Nausée isolée / Soif / Prise de poids
+~ Natrémie à 118 : somnolent, nauséeux ou pire, quel signe déclenche le salé à 3 % ?
 
 @ r61-v70-267-72
 = Hyponatrémie de l’insuffisance cardiaque : quel diurétique associer à la restriction hydrique ? ⇒ Furosémide
 ~ Quel diurétique traite une hyponatrémie avec œdèmes ?
 ~ Natrémie à 127 mmol/L, jambes gonflées, FEVG à 25 % : quel diurétique ?
 - Hydrochlorothiazide / Acétazolamide / Amiloride
+~ Surcharge, natrémie basse, restriction hydrique insuffisante : quel diurétique plutôt qu’un thiazide ?
 
 @ r61-v70-267-73
 = SIADH : quelle classe de psychotropes arrêter d’abord ? ⇒ ISRS
 ~ Quels antidépresseurs font baisser la natrémie ?
 ~ 79 ans, confusion trois semaines après un traitement de la dépression : quelle classe ?
 - Hypnotiques / Antihistaminiques / Anticholinestérasiques
+~ Escitalopram, sodium à 121, volémie normale : quelle classe responsable ?
 
 @ r61-v70-267-74
 = Myélinolyse osmotique : quel facteur nutritionnel l’aggrave ? ⇒ Dénutrition
 ~ Quel état nutritionnel impose une correction plus prudente ?
 ~ IMC à 15, natrémie à 108 mmol/L : quel terrain expose à la myélinolyse ?
 - Végétarisme / Diabète équilibré / Surcharge en fer
+~ Alcool, foie malade, hypokaliémie : quel autre terrain fait craindre la démyélinisation osmotique ?
 
 @ r61-v70-267-75
 = Hyponatrémie corrigée trop vite : quel médicament aide à la rabaisser ? ⇒ Desmopressine
 ~ Quel analogue hormonal freine une remontée excessive du sodium ?
 ~ Plus 16 mmol/L en 14 heures, diurèse de 500 mL/h : quel médicament ?
 - Spironolactone / Chlorure de sodium / Somatostatine
+~ Minirin après une natrémie remontée trop vite : quelle molécule contient-il ?
 
 @ r61-v70-267-76
 = Hypernatrémie en réanimation : quelle cause digestive ? ⇒ Diarrhée osmotique
@@ -6648,6 +6670,7 @@ x L’albumine n’a pas d’influence ⇄ L’albumine modifie le calcium total
 ~ Hyperventilation brutale : que fait le calcium ionisé ?
 ~ Le pH monte d’un coup : le calcium libre monte-t-il ou baisse-t-il ?
 - Oscillation cyclique / Augmentation puis retour à zéro
+~ Fourmillements péribuccaux pendant une crise d’angoisse : comment varie le calcium ionisé ?
 
 @ r61-hca-r3-alc1
 = Alcalose : effet sur le calcium ionisé ? ⇒ Diminution
@@ -6781,12 +6804,14 @@ x Le QT s’allonge ⇄ Le QT se raccourcit
 ~ Calcium total : quelles bornes sont normales ?
 ~ Entre quelles valeurs se situe une calcémie totale normale ?
 - 2,70 à 3,10 mmol/L / 1,60 à 2,00 mmol/L
+~ Bilan phosphocalcique de routine : dans quel intervalle le calcium total rassure-t-il ?
 
 @ r61-hca-w-norm2
 = Calcémie ionisée normale ? ⇒ 1,15 à 1,30 mmol/L
 ~ Calcium libre du sang : quelles bornes normales ?
 ~ Un gaz du sang donne le calcium ionisé : quelle valeur est normale ?
 - 2,70 à 3,00 mmol/L / 0,10 à 0,30 mmol/L
+~ Fraction active du calcium lue sur l’automate des gaz : quel intervalle usuel ?
 
 @ r61-hca-w-ttt1
 = Hypercalcémie sévère : premier traitement ? ⇒ Réhydratation par sérum salé
@@ -6881,6 +6906,7 @@ x La vitamine D est utile ⇄ La vitamine D est arrêtée
 ~ Calcium un peu haut, calcium urinaire très bas : quel diagnostic ?
 ~ Rapport de clairance calcium/créatinine < 0,01 : à quoi penser ?
 - Lymphome / Sarcoïdose
+~ Père, frère et fils au calcium haut sans calcul ni symptôme, calciurie basse : quelle maladie ?
 
 @ r61-hca-z-et3
 = Hypercalcémie avec PTH basse chez un fumeur, sans métastase osseuse : mécanisme ? ⇒ Sécrétion de PTHrP
@@ -7004,6 +7030,7 @@ x La vitamine D est utile ⇄ La vitamine D est arrêtée
 ~ Calcémie 2,30 mmol/L, albumine à la moitié de la normale : quelle valeur corrigée ?
 ~ Cancer, dénutrition, calcium « normal » à 2,30, albumine 20 : quelle valeur retenir ?
 - 2,50 mmol/L / 2,10 mmol/L / 3,50 mmol/L
+~ Dénutri à 20 g/L d’albumine, calcium à 2,30 : quelle valeur corrigée ?
 
 @ r61-v70-268-18
 = Hypercalcémie : que devient l’intervalle PR ? ⇒ Allongé
@@ -8898,12 +8925,14 @@ x La doxylamine est interdite pendant la grossesse ⇄ La doxylamine est possibl
 ~ Quel test détecte des anticorps fixés aux globules rouges ?
 ~ Ictère, haptoglobine effondrée, réticulocytes à 250 G/L : quel test ?
 - Schilling / Rose Bengale / Paul-Bunnell
+~ Pâleur et ictère sous méthyldopa : quel examen montre l’IgG collée aux hématies ?
 
 @ r61-v70-275-06
 = Hémolyse : que devient l’haptoglobine ? ⇒ Elle s’effondre
 ~ Comment varie cette protéine lorsque les hématies éclatent ?
 ~ Anémie et urines foncées après un effort : que fait la protéine de liaison ?
 - Elle double / Elle se polymérise / Elle fluctue
+~ Valve mécanique qui casse les hématies : que devient la protéine captant l’hémoglobine ?
 
 @ r61-v70-275-07
 = Rupture spontanée de rate : quelle infection y expose ? ⇒ Mononucléose infectieuse
@@ -8916,6 +8945,7 @@ x La doxylamine est interdite pendant la grossesse ⇄ La doxylamine est possibl
 ~ Quelle hémopathie fibrosante évoque ce frottis ?
 ~ 70 ans, sueurs, rate ombilicale, érythromyélémie : quel diagnostic ?
 - Vaquez débutant / Thalassémie mineure / LLC
+~ Ponction médullaire blanche, dacryocytes, JAK2 muté : quel diagnostic ?
 
 @ r61-v70-275-09
 = Patient sans rate et fièvre : que doit-il faire ? ⇒ Antibiotique immédiat et urgences
@@ -9588,12 +9618,14 @@ x Les selles sont décolorées ⇄ Les selles sont colorées
 ~ Peau orange chez un grand mangeur de carottes : où est-ce le plus visible ?
 ~ Caroténodermie : quelle zone est la plus colorée ?
 - Sclères / Gencives
+~ Faux ictère d’un amateur de potiron, blanc de l’œil normal : quelle zone regarder ?
 
 @ r61-ict-ov3-conj1
 = Bilirubine totale à {40-60} µmol/L : où chercher l’ictère d’abord ? ⇒ Conjonctives
 ~ Jaunisse débutante : quelle zone examiner à la lumière du jour ?
 ~ Bilirubine à {40-60} µmol/L : où l’œil du médecin la voit-il en premier ?
 - Dos / Cuir chevelu
+~ Teint douteux sous les néons : quelle muqueuse regarder pour dépister une jaunisse légère ?
 
 @ r61-ict-ov3-echo1
 = Ictère, bilirubine conjuguée, PAL à {3-6} N : premier examen d’imagerie ? ⇒ Échographie abdominale
@@ -9828,6 +9860,7 @@ x Les sédatifs aident le malade agité ⇄ Les sédatifs sont évités
 ~ Petit calcul que l’échographie ne voit pas : quel examen ?
 ~ Cholestase et échographie normale : comment voir un microcalcul ?
 - Laparoscopie / TEP-scanner
+~ Douleurs après cholécystectomie, IRM normale, cholestase persistante : quelle exploration très sensible ?
 
 @ r61-ict-w-choc
 = Angiocholite avec hypotension malgré remplissage : délai du drainage biliaire ? ⇒ En urgence, sans attendre
@@ -10387,6 +10420,7 @@ x Un calcul de la vésicule en est la cause habituelle ⇄ Un calcul de la vési
 ~ Quel ictère héréditaire bénin colore le foie en noir ?
 ~ Bilirubine conjuguée isolée chez un sujet sain : quel syndrome ?
 - Alagille / Budd-Chiari / Caroli
+~ Gène MRP2 muté, bilans hépatiques normaux, bilirubine directe haute : quel syndrome ?
 
 @ r61-v70-278-45
 = Pourquoi le nouveau-né détruit-il beaucoup d’hémoglobine ? ⇒ Polyglobulie physiologique
@@ -10426,6 +10460,7 @@ x Un calcul de la vésicule en est la cause habituelle ⇄ Un calcul de la vési
 ~ Quelle gêne de la peau accompagne la rétention biliaire ?
 ~ Teint jaune, traces de grattage sur les bras : quelle plainte ?
 - Purpura / Engourdissement / Cyanose
+~ Obstacle biliaire : qu’est-ce qui empêche ce malade jaune de dormir ?
 
 @ r61-v70-278-51
 = Pourquoi la bilirubine libre ne colore-t-elle pas les urines ? ⇒ Elle est liée à l’albumine
@@ -12991,6 +13026,7 @@ x Le soda dégazé remplace le soluté ⇄ Le soda dégazé ne remplace pas le s
 ~ Bébé qui a perdu combien de son poids est en danger ?
 ~ Diarrhée du nourrisson : quel % de poids perdu impose la perfusion ?
 - ≥ 2 % / ≥ 50 %
+~ Bébé pesé 9 kg avant-hier, 8 kg ce matin, gastro-entérite : quel seuil franchi ?
 
 @ r61-diar-w2-dys1
 = Syndrome dysentérique : caractéristiques ? ⇒ Selles glairo-sanglantes ; Épreintes (douleurs coliques précédant l’exonération) ; Ténesme ; Atteinte colique invasive
@@ -13390,6 +13426,7 @@ x Des diverticules sans symptôme s’opèrent ⇄ Des diverticules sans symptô
 ~ Diverticulite : quel examen la prouve et cherche un abcès ?
 ~ « Appendicite à gauche » : comment confirmer ?
 - Rectoscopie / Entéro-IRM
+~ Fièvre, défense iliaque gauche, CRP à 140 : quelle imagerie demander ?
 
 @ r61-div-w-hemorr
 = Sujet âgé sous antiagrégant, rectorragie abondante indolore : cause fréquente ? ⇒ Hémorragie diverticulaire
@@ -13540,12 +13577,14 @@ x Des diverticules sans symptôme s’opèrent ⇄ Des diverticules sans symptô
 ~ Quel devenir a le plus souvent ce saignement ?
 ~ Sang rouge abondant, indolore, 74 ans, tension stable : quelle évolution prévoir ?
 - Transformation maligne / Perforation / Embolisation systématique
+~ Artère d’un diverticule rompue, un culot transfusé : que fait ce saignement le plus souvent ?
 
 @ r61-v70-287-19
 = Péritonite diverticulaire : quelle opération classique ? ⇒ Hartmann
 ~ Quelle intervention laisse un moignon rectal fermé ?
 ~ Ventre de bois, matières dans le péritoine : quelle intervention ?
 - Bricker / Miles / Kocher
+~ Péritonite stercorale sur diverticule : quel éponyme pour la résection sans rétablissement ?
 
 @ r61-v70-287-20
 = Quel facteur alimentaire protège des complications diverticulaires ? ⇒ Fibres
@@ -13558,6 +13597,7 @@ x Des diverticules sans symptôme s’opèrent ⇄ Des diverticules sans symptô
 ~ Quelle antibiothérapie d’emblée dans la forme simple ?
 ~ 50 ans, scanner : sigmoïdite sans abcès, bon état : quels antibiotiques ?
 - Rifampicine / Colimycine / Amikacine
+~ Sigmoïdite Hinchey 0, patient fiable, paracétamol prescrit : qu’ajouter comme anti-infectieux ?
 
 @ r61-v70-287-22
 = Diverticulose : quelle part des porteurs aura une diverticulite ? ⇒ < 5 %
@@ -14351,6 +14391,7 @@ x Il touche dix fois plus de femmes que d’hommes ⇄ Il touche un peu plus d�
 ~ Dépistage du col à {25-29} ans : quel test ?
 ~ Entre 25 et 29 ans, quelle analyse sur le frottis ?
 - Double test HPV / Échographie pelvienne
+~ Frottis de dépistage à 27 ans : test HPV ou autre lecture d’abord ?
 
 @ r61-kepi-w-cond
 = Critère de Wilson et Jungner portant sur l’histoire naturelle ? ⇒ Phase préclinique détectable
@@ -14401,6 +14442,7 @@ x Il touche dix fois plus de femmes que d’hommes ⇄ Il touche un peu plus d�
 ~ Cancer du poumon et travail : quel agent en tête ?
 ~ Quelle exposition professionnelle cause le plus de cancers bronchiques ?
 - Solvants chlorés / Plomb
+~ Calorifugeur retraité, tumeur du poumon : à quelle fibre penser ?
 
 @ r61-kepi-w-prost
 = Cancer de la prostate : facteur de risque non modifiable reconnu ? ⇒ Origine afro-caribéenne
@@ -15382,6 +15424,7 @@ x Un bilan sanguin normal élimine un cancer ⇄ Un bilan sanguin normal n’él
 ~ Quel prélèvement dur ne peut être coupé au cryostat pendant l’opération ?
 ~ Tumeur minéralisée du fémur au bloc : quel tissu échappe à la réponse rapide ?
 - Thyroïde / Peau / Rein
+~ Demander une réponse pendant l’opération : pour quel tissu calcifié est-ce impossible ?
 
 @ r61-v70-293-06
 = Pourquoi ne pas demander un extemporané par simple curiosité ? ⇒ Il consomme le tissu
@@ -15824,6 +15867,7 @@ x Un bilan sanguin normal élimine un cancer ⇄ Un bilan sanguin normal n’él
 ~ Annonce d’un cancer : que fait l’infirmière ?
 ~ Qui reformule et écoute après la consultation d’annonce : quel temps ?
 - Temps de visite médicale / Temps de rééducation
+~ Une infirmière reprend, au calme, les mots du cancérologue : comment appelle-t-on ce moment ?
 
 @ r61-canc-w-ecog
 = Patient ambulatoire, travail léger possible, gêné pour les efforts : score OMS ? ⇒ 1
@@ -16387,6 +16431,7 @@ x Le myélogramme passe avant l’hémogramme ⇄ Le myélogramme se discute si 
 ~ Quel champignon filamenteux redouter après dix jours sans neutrophiles ?
 ~ Fièvre persistante sous antibiotique, scanner : verre dépoli autour d’un nodule : germe ?
 - Legionella / Nocardia / Toxocara
+~ Galactomannane positif chez un leucémique en aplasie : quel genre de champignon ?
 
 @ r61-v70-296-15
 = Ponction sternale : quel antécédent chirurgical la contre-indique ? ⇒ Sternotomie
@@ -16452,6 +16497,7 @@ x Le myélogramme passe avant l’hémogramme ⇄ Le myélogramme se discute si 
 ~ Quelle zone examiner seulement du regard ?
 ~ PNN à 0,1 G/L, 39 °C, douleur à la selle : quelle zone regarder ?
 - Paumes / Ongles / Ombilic
+~ Aplasique fébrile, toucher rectal interdit : quel endroit regarder tout de même ?
 
 @ r61-v70-296-25
 = Myélogramme : quelle précaution si les plaquettes sont à 15 G/L ? ⇒ Compression prolongée
@@ -17877,6 +17923,7 @@ x Il touche surtout la femme de 30 ans ⇄ Il touche surtout la femme ménopaus�
 ~ Cancer du corps utérin : quel symptôme le révèle le plus souvent ?
 ~ Comment se manifeste un cancer du corps de l’utérus ?
 - Prurit vulvaire / Aménorrhée
+~ Sang retrouvé dans la culotte dix ans après les dernières règles : quel mode de révélation ?
 
 @ r61-colu-w2-end2
 = Cancer de l’endomètre : apports de l’IRM pelvienne ? ⇒ Infiltration du myomètre ; Atteinte du col ; Adénopathies pelviennes
@@ -27767,6 +27814,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel traitement veut-on garder grâce aux chélateurs du potassium ?
 ~ Protéinurie diabétique, K à 5,6 sous ramipril : que préfère-t-on ne pas arrêter ?
 - Triméthoprime / Digoxine / Héparine
+~ Patiromer ajouté chez un diabétique protéinurique : pour garder quel médicament ?
 
 @ r61-v71-264-15
 = Quelle substance le rein malade n’excrète-t-il plus assez pour éliminer les acides ? ⇒ Ammonium
@@ -28462,6 +28510,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quelle atteinte du côlon droit complique une chimiothérapie lourde ?
 ~ Leucémie en induction, aplasie, fosse iliaque droite douloureuse : quelle complication ?
 - Appendagite / Diverticulite / Iléite terminale
+~ Cæcum épaissi au scanner, aplasie, diarrhée fébrile : quel diagnostic ?
 
 @ r61-v71-256-10
 = Quelle lésion osseuse guette une sportive en déficit d’énergie ? ⇒ Fracture de fatigue

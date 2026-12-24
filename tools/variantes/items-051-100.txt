@@ -90,6 +90,7 @@
 ~ Enfant qui urine mal : que demander à la famille de remplir ?
 ~ Comprendre les mictions d’un enfant : avec quel outil simple ?
 - Courbe de croissance / Journal alimentaire
+~ Fuites diurnes à 7 ans : que rapporter à la prochaine consultation, rempli heure par heure ?
 
 @ r61-mict-w-enu
 = Enfant de {6-10} ans, mouille son lit la nuit, jamais sec, journées normales : diagnostic ? ⇒ Énurésie primaire isolée
@@ -331,6 +332,7 @@ x Loucher par moments à 1 mois est grave ⇄ Loucher par moments à 1 mois est 
 ~ Différence de réfraction importante entre les deux yeux : quelle amblyopie ?
 ~ Œil très hypermétrope, l’autre normal, axes alignés : quel mécanisme d’amblyopie ?
 - Amblyopie nutritionnelle / Amblyopie par nystagmus
+~ Plus 1 à droite, plus 5 à gauche, yeux bien alignés : quel type d’amblyopie ?
 
 @ r61-strab-w-binoc-age
 = Âge habituel de mise en place de la vision binoculaire ? ⇒ 4 à 6 mois
@@ -506,6 +508,7 @@ x L’amblyopie se traite mieux à l’adolescence ⇄ L’amblyopie se traite m
 ~ À partir de quel âge une amblyopie se récupère-t-elle mal ?
 ~ Œil gauche amblyope jamais traité : après quel âge espérer peu de résultat ?
 - Après 1 an / Après 15 ans / Après 2 ans
+~ Cache sur le bon œil : à partir de quel âge devient-il presque inutile ?
 
 @ r61-v70-052-17
 = Avant 6 mois, quel strabisme est physiologique ? ⇒ Intermittent
@@ -683,6 +686,7 @@ x L’amblyopie se traite mieux à l’adolescence ⇄ L’amblyopie se traite m
 ~ Diarrhée qui dure, ventre gonflé, poids puis taille en baisse : quel diagnostic ?
 ~ Enfant ballonné qui ne pousse plus : que suspecter ?
 - Constipation fonctionnelle / Puberté précoce
+~ Cassure de la courbe après l’introduction des farines, fesses plates : quel diagnostic ?
 
 @ r61-rcsp-v-vit
 = Croissance staturale normale de l’enfant : vrai ou faux ? ⇒ 25 cm puis 5-6 cm par an
@@ -1411,12 +1415,14 @@ x On attend 48 heures avant d’agir ⇄ C’est une urgence chirurgicale
 ~ À quel moment quitte-t-il le sol des deux pieds ?
 ~ Bilan de garde d’enfants, saute dans les flaques : quel âge minimal ?
 - 9 mois / 15 mois / 7 ans
+~ Saut des deux pieds ensemble : vers quel âge l’attendre ?
 
 @ r61-v70-055-10
 = Quel âge pour un bonhomme à trois éléments au moins ? ⇒ 4 ans
 ~ À quel âge dessine-t-il un personnage simple ?
 ~ Moyenne section, dessine sa maman avec bras et jambes : quel âge ?
 - 15 mois / 9 ans / 1 an
+~ Tête, tronc et membres sur une feuille : acquisition de quel âge ?
 
 @ r61-v70-055-11
 = Enfant de 5 ans : quel signe de motricité alerte ? ⇒ Ne tient pas à cloche-pied
@@ -3006,6 +3012,7 @@ x Une fracture avant l’âge de la marche est banale ⇄ Une fracture avant l�
 ~ Que sait-on de la répétition des secousses ?
 ~ Lésions d’un seul âge au scanner : l’acte a-t-il pu être répété ?
 - Rare après 2 mois / 1 cas sur 20 / Seulement chez la fille
+~ Aveux d’auteurs de secouements devant la justice : geste isolé ou reproduit ?
 
 @ r61-v70-057-87
 = Radiographie : quelle fracture métaphysaire est très évocatrice de violences ? ⇒ En coin ou anse de seau
@@ -3787,6 +3794,7 @@ x Un salarié ne peut pas être précaire ⇄ Un salarié peut être précaire
 ~ Quel loisir culturel figure dans les questions du score EPICES ?
 ~ Questionnaire EPICES en consultation : quelle sortie récente demander ?
 - Jardinage / Cuisine / Réseaux sociaux
+~ Onze questions sur la précarité, l’une parle de théâtre ou cinéma : sur quelle période ?
 
 @ r61-v70-059-20
 = Médecin qui refuse les bénéficiaires de la C2S : que commet-il ? ⇒ Discrimination
@@ -3799,6 +3807,7 @@ x Un salarié ne peut pas être précaire ⇄ Un salarié peut être précaire
 ~ Quelle condition autorise le partage avec un professionnel extérieur aux soins ?
 ~ Service social de la mairie au téléphone : quelle autorisation obtenir avant de répondre ?
 - Accord de l’Ordre / Accord du préfet / Accord d’un proche
+~ Travailleur social du CCAS qui réclame un diagnostic : que recueillir avant de répondre ?
 
 @ r61-v70-059-22
 = Expulsion locative, sans-abrisme : quelle place dans la causalité des maladies ? ⇒ Déterminant social
@@ -3914,24 +3923,28 @@ x Un salarié ne peut pas être précaire ⇄ Un salarié peut être précaire
 ~ Quel signe de la bouche fait penser à un défaut d’accès aux soins ?
 ~ 29 ans, douleurs dentaires depuis un an, « trop cher » : quel état trouver ?
 - Bague orthodontique / Piercing / Langue géographique
+~ Sourire caché, alimentation molle, renoncement aux soins : que montre l’examen de la bouche ?
 
 @ r61-v70-059-39
 = Quelle question simple dépiste les fins de mois difficiles ? ⇒ Avez-vous sauté des repas ?
 ~ Comment aborder les difficultés matérielles en consultation ?
 ~ Mère célibataire, amaigrie, réservoir vide : quelle question poser ?
 - Quel sport faites-vous ? / Fumez-vous le cigare ? / Avez-vous un animal ?
+~ Insécurité alimentaire suspectée : comment la demander sans gêner ?
 
 @ r61-v70-059-40
 = Bénéficiaire de l’AME : que facture un médecin de secteur 2 ? ⇒ Tarif opposable
 ~ Quels honoraires demander à un étranger couvert par l’AME ?
 ~ Spécialiste de secteur 2, patient avec AME : que facture-t-il ?
 - Double du tarif / Montant fixé par le patient / Tarif de nuit
+~ AME et dépassements : quel montant le spécialiste a-t-il le droit de demander ?
 
 @ r61-v70-059-41
 = Refus de soins : quel droit garde tout de même un médecin hors urgence ? ⇒ Se dégager d’un suivi
 ~ Quelle faculté la déontologie laisse-t-elle au médecin ?
 ~ Relation rompue après des insultes : que peut faire le médecin ?
 - Changer le diagnostic / Facturer l’absence / Divulguer le dossier
+~ Confiance perdue, relais organisé, aucune urgence : que permet l’article 47 au médecin ?
 
 @ r61-v70-059-42
 = Appartement de coordination thérapeutique : quelle condition d’admission ? ⇒ Maladie chronique
@@ -4001,6 +4014,7 @@ x Un salarié ne peut pas être précaire ⇄ Un salarié peut être précaire
 ~ Qu’explorer en premier quand un traitement n’est pas pris ?
 ~ Tuberculeux perdu de vue deux fois, vit chez des amis : qu’explorer ?
 - Sa nationalité / Son casier / Son passé scolaire
+~ « Il ne prend pas ses comprimés » : avant de parler de mauvaise volonté, que chercher ?
 
 @ r61-v70-059-52
 = Sans-abri : quel âge moyen au décès en France ? ⇒ Environ 49 ans
@@ -4172,6 +4186,7 @@ x Une journée de délire suffit ⇄ Une journée de délire ne suffit pas
 ~ Il démontre sans fin une théorie qui ne repose sur rien : quel signe ?
 ~ Logique froide et abstraite, coupée du réel : quel nom ?
 - Écholalie / Coq-à-l’âne
+~ Eugène Minkowski et la perte du contact vital : quelle pensée abstraite décrit-il ?
 
 @ r61-scz-g-del1
 = Analyse sémiologique d’un délire : vrai ou faux ? ⇒ Délire paranoïaque : systématisé
@@ -4292,6 +4307,7 @@ x On arrête dès que les voix cessent ⇄ Le traitement se poursuit au moins un
 ~ Il s’arrête net au milieu d’une phrase, puis repart : quel signe ?
 ~ Pensée brusquement coupée dans la schizophrénie : quel terme ?
 - Perplexité / Persévération
+~ Silence soudain, regard fixe, puis reprise sur un autre sujet : quel signe ?
 
 @ r61-scz-ov4-div1
 = « Tout le monde sait ce que je pense » : signe ? ⇒ Divulgation de la pensée
@@ -4506,6 +4522,7 @@ x Le début est plus précoce chez la femme ⇄ Le début est plus précoce chez
 ~ Désorganisation dans la schizophrénie : que sais-tu ?
 ~ Discours et gestes incohérents : quels signes sont exacts ?
 x Les hallucinations en font partie ⇄ Les hallucinations relèvent du syndrome positif
+~ Ambivalence, coq-à-l’âne, maniérisme : quelles phrases sur la désorganisation sont vraies ?
 
 @ r61-scz-w-diff-enceph
 = Psychose aiguë et causes organiques : vrai ou faux ? ⇒ Encéphalite auto-immune à évoquer si signes atypiques
@@ -4630,6 +4647,7 @@ x Les hallucinations en font partie ⇄ Les hallucinations relèvent du syndrome
 ~ Comment nommer des mimiques discordantes avec les propos ?
 ~ Rire en racontant un drame : quel signe de la mimique ?
 - Alogie / Apragmatisme / Clinophilie
+~ Visage hilare pendant le récit d’un deuil, schizophrénie connue : quel terme ?
 
 @ r61-v70-063-13
 = Agitation psychotique, traitement oral refusé : quel antipsychotique injecter ? ⇒ Loxapine IM
@@ -4733,6 +4751,7 @@ x Les hallucinations en font partie ⇄ Les hallucinations relèvent du syndrome
 ~ De combien la vie est-elle raccourcie dans cette maladie ?
 ~ Fumeur, obèse, sous olanzapine depuis quinze ans : quelle perte moyenne de vie ?
 - 2 ans / 35 ans / 50 ans
+~ Causes cardiovasculaires surtout, écart de longévité dans la schizophrénie : combien d’années ?
 
 # --- item 64 ---
 
@@ -5329,12 +5348,14 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 ~ Quel trouble cyclique reste sous les seuils d’épisode ?
 ~ 26 ans, humeur variable depuis cinq ans, jamais hospitalisé : quel trouble ?
 - Mélancolie / TAG / Borderline sévère
+~ Ni manie ni dépression franches, mais des hauts et des bas sans trêve : quel diagnostic ?
 
 @ r61-v70-064-32
 = Exaltation sous antidépresseur : comment la qualifier ? ⇒ Virage de l’humeur
 ~ Quel phénomène déclenche ce médicament chez un bipolaire ?
 ~ Sertraline depuis dix jours, euphorie, dort trois heures : quel phénomène ?
 - Tolérance / Guérison / Effet placebo
+~ Paroxétine débutée, dépenses folles une semaine après : que s’est-il produit ?
 
 @ r61-v70-064-33
 = Dépression bipolaire : quel sommeil typique ? ⇒ Hypersomnie
@@ -5389,6 +5410,7 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 ~ Qu’apprend un patient bipolaire en psychoéducation ?
 ~ Tient un agenda de l’humeur et du sommeil : dans quel but ?
 - Guérir en un mois / Dépister un cancer / Obtenir une invalidité
+~ Groupe de dix séances pour bipolaires stabilisés : quelle compétence veut-on transmettre ?
 
 @ r61-v70-064-41
 = Lithium : quelle endocrinopathie en premier ? ⇒ Hypothyroïdie
@@ -8092,6 +8114,7 @@ x Un défaut d’éducation parentale en est la cause ⇄ L’éducation parenta
 ~ Boulimie : quelle thérapie en premier ?
 ~ Quelle psychothérapie proposer à un adulte boulimique ?
 - Relaxation / Thérapie par le jeu
+~ Carnet de crises, exposition aux aliments évités, 16 à 20 séances : quelle approche ?
 
 @ r61-hb-clinique
 = Complications somatiques associées à l’hyperphagie boulimique ? ⇒ Obésité ; Diabète de type 2 ; Syndrome d’apnées obstructives du sommeil ; Stéatopathie métabolique
@@ -8177,6 +8200,7 @@ x Un défaut d’éducation parentale en est la cause ⇄ L’éducation parenta
 ~ Hyperphagie et obésité : que viser avant de parler de kilos ?
 ~ Gavages répétés chez un patient obèse : premier but du soin ?
 - Perte de 10 % du poids / Suppression des glucides
+~ BED et 110 kg, il réclame un régime strict : sur quoi travailler en premier ?
 
 @ r61-tca-b-def1
 = Troubles des conduites alimentaires : définition ? ⇒ Comportement alimentaire perturbé, préoccupation du poids
@@ -8503,6 +8527,7 @@ x Une benzodiazépine se poursuit au long cours ⇄ Une benzodiazépine est à �
 ~ Symptômes somatiques qui durent : comment suivre le patient ?
 ~ Quel rythme de suivi évite l’escalade d’examens ?
 - Hospitalisation à chaque crise / Rendez-vous à la demande aux urgences
+~ Douze spécialistes vus, urgences chaque mois : quel cadre proposer au généraliste ?
 
 @ r61-tsom-w-sem
 = Crise de type épileptique, yeux fermés, mouvements asynchrones, sans morsure latérale : diagnostic ? ⇒ Crise fonctionnelle (psychogène)
@@ -8555,6 +8580,7 @@ x Une benzodiazépine se poursuit au long cours ⇄ Une benzodiazépine est à �
 ~ Quelle phrase rompt l’alliance face à des examens normaux ?
 ~ Bilan normal, douleurs invalidantes : quelle phrase bannir ?
 - « Je vous crois » / « Reprenons la marche » / « Je reste votre médecin »
+~ Troubles fonctionnels : quelle conclusion maladroite blesse le malade après des examens rassurants ?
 
 @ r61-v70-072-07
 = Trouble factice : qu’est-ce qui le distingue de la simulation ? ⇒ Rechercher le rôle de malade
@@ -9586,6 +9612,7 @@ x Réduire sa consommation est inutile ⇄ Réduire sa consommation peut être u
 ~ Quelle heure de première cigarette traduit une forte dépendance ?
 ~ Se lève la nuit pour fumer, 35 cigarettes : quel comportement signe la dépendance ?
 - Fume en marchant / Fume au volant / Fume en soirée
+~ Test de Fagerström, question la plus discriminante : quelle réponse vaut le maximum ?
 
 @ r61-v70-075-29
 = Tabac : quelle artérite touche le jeune fumeur ? ⇒ Maladie de Buerger
@@ -9887,6 +9914,7 @@ x Il fait peur pour convaincre ⇄ L’empathie remplace la menace
 ~ Premier verre au lever, tentatives d’arrêt ratées : quel diagnostic ?
 ~ Il veut réduire mais n’y arrive pas et boit dès le matin : diagnostic ?
 - Usage simple / Consommation épisodique massive
+~ Tremble avant son premier verre, tolérance accrue, vie organisée autour du vin : quel diagnostic ?
 
 @ r61-alc-ov4-kors1
 = Ancien gros buveur, oublie à mesure et invente des souvenirs : diagnostic ? ⇒ Syndrome de Korsakoff
@@ -9983,6 +10011,7 @@ x Le sevrage impose une hospitalisation ⇄ Le sevrage peut se faire en ambulato
 = Critères de dépendance à l’alcool selon la CIM-11 ? ⇒ Perte de contrôle ; Consommation prioritaire malgré les dommages ; Syndrome de sevrage
 ~ Alcool : à quoi reconnaître une dépendance selon la CIM-11 ?
 ~ Quels signes font parler de dépendance à l’alcool ?
+~ Boire en cachette le matin, tremblements à jeun : quels critères CIM-11 rechercher ?
 
 @ r61-alc-v-coma-diff
 = Patient comateux sentant l’alcool : vrai ou faux ? ⇒ Éliminer hypoglycémie, traumatisme, co-intoxication
@@ -10057,6 +10086,7 @@ x La CDT se normalise en 24 heures ⇄ La CDT se normalise en quelques semaines
 ~ Alcool : que dit la CIM-11 ? Vrai ou faux ?
 ~ Usage nocif ou dépendance à l’alcool : que sais-tu ?
 + La perte de contrôle est un critère ⇄ Le type de boisson est un critère
+~ Hépatite alcoolique sans dépendance : que dit la CIM-11, quelles phrases sont vraies ?
 
 @ r61-alc-w-coma-glyc
 = Patient comateux sentant l’alcool : premier examen au lit ? ⇒ Glycémie capillaire
@@ -10604,6 +10634,7 @@ x Le flumazénil se donne d’emblée devant un coma ⇄ Le flumazénil se rése
 ~ Anxiolytique de type benzodiazépine : combien de temps au plus ?
 ~ Benzodiazépine contre l’anxiété : quelle durée légale maximale ?
 - 4 semaines / 24 semaines
+~ Alprazolam, réduction progressive comprise : quel plafond réglementaire ?
 
 @ r61-abzd-w-sev
 = Arrêt brutal d’une benzodiazépine à forte dose : complication grave à craindre ? ⇒ Crise convulsive
@@ -12403,6 +12434,7 @@ x La presbytie rend aveugle ⇄ La presbytie se corrige par des verres
 ~ Uvéite : que flotte-t-il dans la chambre antérieure ?
 ~ Protéines et cellules visibles dans l’humeur aqueuse : quel signe ?
 - Signe de Seidel / Anneau de Kayser-Fleischer
+~ Faisceau de la lampe rendu visible comme un phare dans la brume : quel signe ?
 
 @ r61-oeil-w2-pre1
 = Prélèvement conjonctival : vrai ou faux ? ⇒ Vrai/Faux
@@ -14381,6 +14413,7 @@ x Les antibiotiques dissolvent le calcul ⇄ Les antibiotiques ne traitent que l
 ~ Gonflement sous-mandibulaire aux repas : quel examen d’imagerie d’abord ?
 ~ Quel examen simple visualise un calcul salivaire ?
 - Scintigraphie thyroïdienne / Angioscanner cervical
+~ Glande sous la mâchoire tendue pendant le déjeuner : quel examen non irradiant ?
 
 @ r61-sal-w-lith-sialendo
 = Petit calcul du canal de Wharton, sans infection : traitement de choix ? ⇒ Sialendoscopie
@@ -14455,12 +14488,14 @@ x Une paralysie faciale est un signe de bénignité ⇄ Une paralysie faciale é
 ~ Visage paralysé du côté d’une masse parotidienne : que craindre ?
 ~ Tumeur de la parotide avec atteinte du VII : qu’en conclure ?
 - Tuberculose / Adénome pléomorphe
+~ Masse parotidienne dure, fixée, œil qui ne ferme plus : quelle nature suspecter ?
 
 @ r61-sal-w-types-sm
 = Tumeur de la glande submandibulaire : risque de malignité comparé à la parotide ? ⇒ Plus élevé
 ~ Submandibulaire ou parotide : où une tumeur est-elle plus souvent maligne ?
 ~ Tumeur submandibulaire : probabilité de cancer par rapport à la parotide ?
 - Dix fois plus faible / Variable selon le côté
+~ Plus la glande salivaire est petite, plus il faut se méfier : quel risque submandibulaire ?
 
 @ r61-sal-w-types-vf
 = Pathologies des glandes salivaires : vrai ou faux ? ⇒ Lithiase, infection, tumeur : trois groupes
@@ -14506,24 +14541,28 @@ x Une lithiase siège surtout dans la parotide ⇄ Une lithiase siège surtout d
 ~ Lithiase palpable sous la langue : comment le chirurgien y accède-t-il ?
 ~ Petit calcul antérieur du plancher buccal : quel abord ?
 - Par l’oreille / Par le nez / Par voie veineuse
+~ Calcul visible au plancher, à un centimètre de la caroncule : par où passer ?
 
 @ r61-v69-090-06
 = Adénome pléomorphe de la parotide non opéré : quel risque à long terme ? ⇒ Transformation maligne
 ~ Patient qui refuse l’opération d’une tumeur mixte de la parotide : de quoi l’avertir ?
 ~ Pourquoi opérer un adénome pléomorphe indolore ?
 - Calcul du canal / Sécheresse buccale / Abcès du cerveau
+~ Tumeur mixte parotidienne laissée en place vingt ans : quelle évolution redouter ?
 
 @ r61-v69-090-07
 = Loge submandibulaire gonflée : quel geste distingue glande et ganglion ? ⇒ Palpation bidigitale
 ~ Glande ou ganglion sous la mâchoire : comment le savoir au lit ?
 ~ Chercher un calcul du plancher buccal : quel geste d’examen ?
 - Auscultation / Vitropression / Biopsie
+~ Un doigt ganté sous la langue, l’autre main sous la mâchoire : quelle manœuvre ?
 
 @ r61-v69-090-08
 = Joue enflée et fébrile à répétition, enfant de 5 ans vacciné : quel diagnostic ? ⇒ Parotidite juvénile récidivante
 ~ Enfant vacciné, joue enflée pour la quatrième fois : à quoi penser ?
 ~ Poussées de sialite entre 3 et 6 ans : quelle maladie bénigne ?
 - Lithiase bilatérale / Lymphome / Diphtérie
+~ Oreillons impossibles, pus au canal de Sténon, quatrième épisode à 5 ans : quel diagnostic ?
 
 @ r61-v69-090-09
 = Deux joues gonflées et indolores chez une boulimique : quelle cause ? ⇒ Vomissements répétés
@@ -14785,6 +14824,7 @@ x Une lithiase siège surtout dans la parotide ⇄ Une lithiase siège surtout d
 ~ De quoi est fait un calcul du canal de Wharton ?
 ~ Quel sel minéral forme les calculs des glandes salivaires ?
 - Cholestérol / Bilirubine / Cystine
+~ Analyse d’un petit caillou blanc craché après une colique salivaire : quel minéral ?
 
 @ r61-v70-090-36
 = Quel nerf crânien commande la sécrétion de la parotide ? ⇒ Glossopharyngien
@@ -15200,6 +15240,7 @@ x On attend que le déficit régresse ⇄ On appelle le 15 aussitôt
 ~ Confus mais sans déficit : comment souffre le cerveau ?
 ~ Désorientation isolée : quelle atteinte ?
 - Atteinte d’un hémisphère / Atteinte du cervelet
+~ Vigilance fluctuante, réflexes symétriques, aucune paralysie : quelle atteinte supposer ?
 
 @ r61-defn-w-imag
 = Déficit brutal évoquant un AVC : imagerie de première intention ? ⇒ IRM cérébrale
@@ -17449,12 +17490,14 @@ x Une ponction lombaire est le premier examen ⇄ L’IRM est le premier examen
 ~ Mal de dos : quel horaire fait penser à une inflammation ?
 ~ Rachis : quel caractère de la douleur évoque une spondyloarthrite ?
 - Apparition après un effort / Douleur le soir seulement
+~ Se lève à 4 h pour marcher tant son dos le tire : quel argument ?
 
 @ r61-rch-w-int2
 = Lombalgie : signe neurologique à rechercher en urgence ? ⇒ Anesthésie en selle
 ~ Mal de dos : quel signe fait craindre une queue de cheval ?
 ~ Lombalgie : quel trouble sensitif impose l’urgence ?
 - Douleur à l’extension du dos / Raideur matinale brève
+~ Ne sent plus le papier en s’essuyant, lombalgie depuis hier : quel signe ?
 
 @ r61-rch-w-irm
 = Lombalgie : drapeau rouge lié à l’âge ? ⇒ Début après 50 ans
@@ -17687,12 +17730,14 @@ x Une douleur qui cède au repos est un drapeau rouge ⇄ Une douleur nocturne q
 ~ Quelle évolution naturelle annoncer au patient ?
 ~ « Je suis foutu pour le jardin » : quelle évolution lui annoncer ?
 - Paralysie progressive / Aggravation certaine / Invalidité
+~ Lumbago tout récent, aucun drapeau rouge : quel pronostic annoncer ?
 
 @ r61-v70-094-20
 = Lombalgie chronique : quel objectif principal ? ⇒ Fonction et activité
 ~ Quel but négocier avec le patient ?
 ~ Douleur depuis deux ans, veut une IRM : quel objectif fixer ?
 - Alitement / Corset permanent / Opération
+~ Programme de rééducation d’un lombalgique ancien : que vise-t-on plutôt que zéro douleur ?
 
 @ r61-v70-094-21
 = Coccygodynie : à quel moment la douleur est-elle maximale ? ⇒ Au lever d’un siège
@@ -17977,6 +18022,7 @@ x Une douleur qui cède au repos est un drapeau rouge ⇄ Une douleur nocturne q
 ~ Sous plâtre, le pied tombe mais tourne bien en dedans : quel nerf ?
 ~ Pied tombant par compression au genou : quel nerf ?
 - Nerf fémoral / Nerf saphène
+~ Jambes longtemps croisées, releveurs du pied paralysés, réflexe achilléen présent : quel nerf ?
 
 @ r61-rad-ov3-opp1
 = Canal carpien, pouce incapable de toucher l’auriculaire : déficit ? ⇒ Déficit de l’opposition du pouce
@@ -18245,6 +18291,7 @@ x Une IRM est faite dès le premier jour ⇄ Sans signe de gravité, l’imageri
 ~ Fourmis dans l’annulaire et l’auriculaire : où est coincé le nerf ?
 ~ Nerf ulnaire comprimé : à quel endroit le plus souvent ?
 - Loge de Guyon / Défilé des scalènes
+~ Signe de Froment positif, gouttière épitrochléenne sensible : où siège la compression ?
 
 @ r61-rad-w-plexo-pancoast
 = Douleur de l’épaule irradiant au bord ulnaire, Horner homolatéral, fumeur : diagnostic ? ⇒ Syndrome de Pancoast-Tobias
@@ -18263,6 +18310,7 @@ x Une IRM est faite dès le premier jour ⇄ Sans signe de gravité, l’imageri
 ~ La morphine ne calme pas la sciatique : quel nom ?
 ~ Sciatique atroce malgré la morphine : quelle forme ?
 - Paralysante / Symptomatique
+~ Oxycodone et position antalgique sans effet, hernie discale : comment qualifier cette radiculalgie ?
 
 @ r61-rad-z2-cc1
 = Canal carpien avec amyotrophie thénarienne : conduite ? ⇒ Chirurgie de libération
@@ -30207,6 +30255,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quelle forme de dépression garde une humeur réactive ?
 ~ Dort 12 heures, mange du sucré, s’égaie avec ses amis : quelle dépression ?
 - Dépression psychotique / Dépression catatonique / Dysthymie
+~ Membres de plomb, sensibilité au rejet, prise de poids : quel sous-type de dépression ?
 
 @ r61-v71-084-08
 = Quelle couche s’amincit en premier dans le glaucome ? ⇒ Fibres nerveuses rétiniennes
@@ -30523,12 +30572,14 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quel sel compose la plupart des calculs salivaires ?
 ~ Calcul blanc retiré du plancher de la bouche, analyse demandée : quel composant ?
 - Bilirubine / Struvite / Silice
+~ Lithiase submandibulaire, opaque aux rayons X : à cause de quel sel ?
 
 @ r61-v71-090-17
 = Quelle endoscopie explore les canaux salivaires ? ⇒ Sialendoscopie
 ~ Quelle technique retire un calcul salivaire en gardant la glande ?
 ~ Calcul de 4 mm au milieu du canal, craint la cicatrice au cou : quelle technique ?
 - Laryngoscopie / Ponction / Trachéoscopie
+~ Fibre optique d’un millimètre glissée dans l’ostium de Wharton : quelle technique ?
 
 @ r61-v71-075-09
 = Arrêt du tabac : quelle méthode non validée stimule le pavillon de l’oreille ? ⇒ Auriculothérapie
@@ -31025,6 +31076,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Comment nomme-t-on l’abcès formé autour du canal submandibulaire ?
 ~ Coliques salivaires, langue soulevée, 39 °C : quelle complication ?
 - Angine de Vincent / Parotidite / Stomatite
+~ Colique salivaire négligée, plancher buccal unilatéral bombé, pus à l’ostium : quel diagnostic ?
 
 @ r61-v71-090-25
 = Quatre calculs salivaires sur cinq dans la même glande : pourquoi ? ⇒ Salive épaisse, canal ascendant

@@ -322,6 +322,7 @@ x Le délire est bien organisé ⇄ Le délire est mal organisé
 ~ Premier délire chez un jeune à l’examen normal : faut-il une image du cerveau ?
 ~ Épisode psychotique inaugural : une imagerie cérébrale est-elle utile ?
 - Non, l’EEG suffit / Oui, une échographie transcrânienne
+~ Voix et persécution depuis trois semaines, 20 ans, aucun déficit : demander une imagerie ?
 
 @ r61-agit-w-hal
 = Hallucination : définition ? ⇒ Perception sans objet
@@ -761,6 +762,7 @@ x Le délire est bien organisé ⇄ Le délire est mal organisé
 ~ Panique et cœur normal : que faire en premier ?
 ~ Il étouffe d’angoisse, examens normaux : quel premier soin ?
 - Antidépresseur en perfusion / Adrénaline
+~ « Je vais mourir », ECG et troponine normaux, 28 ans : quel premier soin proposer ?
 
 @ r61-panq-v-ddx
 = Crise d’angoisse avec palpitations : examen à faire pour une cause organique ? ⇒ ECG
@@ -781,6 +783,7 @@ x Le délire est bien organisé ⇄ Le délire est mal organisé
 ~ Panique, bilan normal : comment le calmer ?
 ~ Attaque de panique aux urgences : quel premier geste humain ?
 - Contention au lit / Oxygène à haut débit
+~ Fourmillements, peur de mourir, box bruyant des urgences : par quoi commencer ?
 
 @ r61-panq-w-def
 = Trouble panique : définition ? ⇒ Attaques récurrentes et anxiété anticipatoire
@@ -1054,6 +1057,7 @@ x L’idée de mourir est normale avec l’âge ⇄ L’idée de se tuer n’est
 ~ Il a voulu mourir et a survécu : quel terme ?
 ~ Geste contre soi avec intention de mort, sans décès : comment dit-on ?
 - Conduite à risque / Scarification
+~ Médicaments avalés pour mourir, réveil en réanimation : quel terme dans le dossier ?
 
 @ r61-sui-v2-defs-vf
 = Vocabulaire du suicide : vrai ou faux ? ⇒ Suicidant : a survécu à une tentative
@@ -1157,6 +1161,7 @@ x Une personne qui en parle ne passe pas à l’acte ⇄ Une personne qui en par
 ~ Suicide : que veulent dire les mots ?
 ~ Suicidaire, suicidant, suicidé : tri du vrai et du faux.
 + Le suicidé est mort de son geste ⇄ Le suicidé a survécu à son geste
+~ Idées, geste, décès : à chacun son mot. Quelles définitions sont justes ?
 
 @ r61-sui-w-entretien
 = Parler à un patient suicidaire : vrai ou faux ? ⇒ Écoute empathique, questions directes
@@ -2025,6 +2030,7 @@ x Une fièvre haute est constante ⇄ La fièvre est en général absente au dé
 ~ Occlusion avec douleur permanente et lactates hauts : que craindre ?
 ~ Grêle occlus et ventre qui se défend : quel mécanisme menace l’anse ?
 - Constipation / Gastroparésie
+~ Anse en C au scanner, paroi non rehaussée, lactates hauts : que s’est-il produit ?
 
 @ r61-occ-v-bio-vf
 = Gravité biologique d’une occlusion : vrai ou faux ? ⇒ Lactates élevés, acidose : souffrance
@@ -2085,6 +2091,7 @@ x Un grêle dilaté mesure moins de 1 cm ⇄ Un grêle dilaté dépasse 2,5 cm
 ~ Vomir beaucoup dans une occlusion haute : quel trouble du sang ?
 ~ Perdre l’acide de l’estomac par des vomissements : que montre le bilan ?
 - Acidose lactique / Hypernatrémie isolée
+~ Sonde gastrique qui donne deux litres par jour : quel déséquilibre sur les gaz du sang ?
 
 @ r61-occ-w-bio-kali
 = Trouble ionique pouvant entretenir un iléus ? ⇒ Hypokaliémie
@@ -2470,12 +2477,14 @@ x Elle lève une strangulation ⇄ Elle ne lève pas une strangulation
 ~ Quelle cause d’occlusion suit une chirurgie bariatrique ?
 ~ Opérée de l’obésité, − 40 kg, douleurs brutales : quelle cause craindre ?
 - Fécalome / Hernie hiatale / Iléus biliaire
+~ Fenêtre mésentérique laissée par un by-pass, amaigrissement rapide : quel accident occlusif ?
 
 @ r61-v70-354-35
 = Occlusion des années après une irradiation pelvienne : quelle cause ? ⇒ Grêle radique
 ~ Quelle atteinte digestive tardive suit la radiothérapie pelvienne ?
 ~ Cancer du col irradié il y a 8 ans, syndromes occlusifs à répétition : quelle cause ?
 - Fécalome / Iléus biliaire / Diverticule de Meckel
+~ Tumeur de la prostate irradiée en 2012, sténoses intestinales étagées : quelle lésion ?
 
 @ r61-v70-354-36
 = Scanner d’un volvulus : quel aspect prennent les vaisseaux du méso ? ⇒ Tourbillon
@@ -3053,6 +3062,7 @@ x L’âge ne change pas le pronostic ⇄ L’âge aggrave le pronostic
 ~ Bébé pâle par crises, sang dans la couche : quel diagnostic ?
 ~ Pleurs par accès et boudin dans le ventre d’un bébé : que penser ?
 - Entérocolite virale / Hernie ombilicale
+~ Bébé de huit mois, léthargique entre deux accès de cris, image en cible : quel diagnostic ?
 
 @ r61-hdig-v-revelation
 = Modes de révélation d’une hémorragie digestive : vrai ou faux ? ⇒ Méléna : sang noir digéré
@@ -3066,6 +3076,7 @@ x Une hématémèse vient du côlon ⇄ Une hématémèse vient d’au-dessus du
 = Associe chaque élément de l’ulcère hémorragique à sa donnée. ⇒ Cause : AINS, H. pylori ; traitement : IPP, endoscopie
 ~ Ulcère qui saigne : relie chaque élément à sa donnée.
 ~ Relie chaque point clé de l’ulcère hémorragique.
+~ Ulcère hémorragique : associe médicament, bactérie, traitement à leur nom.
 
 @ r61-hdig-w-bio-uree
 = Anomalie biologique évoquant une hémorragie digestive haute ? ⇒ Urée augmentée
@@ -3098,6 +3109,7 @@ x Une hématémèse vient du côlon ⇄ Une hématémèse vient d’au-dessus du
 ~ Enfant de {2-4} ans, beaucoup de sang rouge, aucun mal au ventre : quelle cause ?
 ~ Saignement digestif sans douleur chez un petit : quel vestige embryonnaire ?
 - Colique du nourrisson / Hémorroïdes
+~ Muqueuse gastrique ectopique vue à la scintigraphie au technétium : quelle malformation ?
 
 @ r61-hdig-w-prev-ipp
 = Sujet de {70-85} ans sous AINS au long cours : prévention du saignement ? ⇒ IPP associé
@@ -3286,6 +3298,7 @@ x Une hématémèse vient du côlon ⇄ Une hématémèse vient d’au-dessus du
 ~ Quelle cause suit l’ulcère dans les saignements digestifs hauts ?
 ~ Hématémèse, angiomes stellaires, rate palpable : quelle cause ?
 - Œsophagite / Cancer gastrique / Fistule aortique
+~ Méléna chez un buveur à la circulation collatérale visible : quel mécanisme suspecter ?
 
 @ r61-v70-355-23
 = Hémorragie digestive : quel rapport pouls sur tension est alarmant ? ⇒ Supérieur à 1
@@ -4271,12 +4284,14 @@ x Le patient a très faim ⇄ Le patient n’a pas faim
 ~ Quel aspect abdominal prend l’appendicite chez les tout-petits ?
 ~ 16 mois, vomit, geint, 39 °C, diarrhée : comment trouver le ventre ?
 - En bateau / Asymétrique à gauche / Pulsatile
+~ Appendicite à 20 mois, défense difficile à trouver : que voit-on en découvrant le ventre ?
 
 @ r61-v70-356-50
 = Appendicite du nourrisson : quel taux de perforation au diagnostic ? ⇒ Plus de 70 %
 ~ Quelle proportion est déjà compliquée au diagnostic à cet âge ?
 ~ 22 mois, opéré, pus dans tout le ventre : quelle part évolue ainsi ?
 - ≈ 10 % / ≈ 30 % / ≈ 40 %
+~ Bébé de 18 mois, diagnostic d’appendicite souvent tardif : quelle part est déjà perforée ?
 
 @ r61-v70-356-51
 = Suspicion d’appendicite : quel symptôme digestif plaide contre ? ⇒ Appétit conservé
@@ -4573,6 +4588,7 @@ x Le ventre respire normalement ⇄ Le ventre ne suit plus la respiration
 ~ Péritonite, tension à {76-84} malgré 2 L, lactates à {4-6} : quel état ?
 ~ Infection du ventre, noradrénaline nécessaire, lactates hauts : quel nom ?
 - Choc cardiogénique / Malaise vagal
+~ Côlon perforé, 30 mL/kg passés, noradrénaline débutée, lactates à 4 : quel diagnostic ?
 
 @ r61-peri-v-img
 = Suspicion d’ulcère perforé : signe recherché au scanner ? ⇒ Pneumopéritoine
@@ -4617,6 +4633,7 @@ x Le ventre respire normalement ⇄ Le ventre ne suit plus la respiration
 ~ Quelle péritonite tue le plus ?
 ~ Péritonite : laquelle est la plus difficile à reconnaître et à guérir ?
 - Péritonite par rupture d’un kyste / Péritonite du nourrisson
+~ Lâchage d’anastomose au cinquième jour, signes frustes : quelle forme de péritonite ?
 
 @ r61-peri-w-img-instable
 = Péritonite avec choc septique : place du scanner avant chirurgie ? ⇒ Ne doit pas retarder
@@ -4711,6 +4728,7 @@ x Le ventre respire normalement ⇄ Le ventre ne suit plus la respiration
 ~ Quel organe perforé verse le plus de bactéries dans le péritoine ?
 ~ Ventre de bois et choc rapide : quel organe perforé suspecter ?
 - Vésicule / Bulbe / Œsophage
+~ Estomac, grêle, vésicule ou plus bas : quelle perforation inonde le péritoine d’anaérobies ?
 
 @ r61-v70-357-10
 = Péritonite : quels caractères a la contracture ? ⇒ Rigide, permanente, invincible
@@ -4868,6 +4886,7 @@ x Le ventre respire normalement ⇄ Le ventre ne suit plus la respiration
 ~ Douleur typique, lipase très haute : faut-il un scanner tout de suite ?
 ~ Pancréatite évidente à l’entrée : le scanner est-il utile au diagnostic ?
 - Oui, chez tout patient de plus de 40 ans / Non, sauf refus
+~ Épigastralgie en barre, enzyme à cinq fois la norme : prescrire un scanner d’emblée ?
 
 @ r61-panc-g3-grav1
 = Pancréatite aiguë : éléments prédictifs de gravité ? ⇒ CRP élevée à 48 heures ; SIRS persistant ; Défaillance d’organe
@@ -5071,6 +5090,7 @@ x Plus elle est haute, plus c’est grave ⇄ Son taux ne dit pas la gravité
 ~ Lipase : à partir de combien de fois la normale est-ce une pancréatite ?
 ~ Quelle limite de lipase retient-on ?
 - 1 fois la normale / 25 fois la normale
+~ Norme du laboratoire à 60 UI/L, lipase à 180 : quel multiple décisif est atteint ?
 
 @ r61-panc-v-scan
 = Imagerie de la pancréatite aiguë : vrai ou faux ? ⇒ Échographie précoce, scanner à 72 h
@@ -5103,6 +5123,7 @@ x L’IRM ne voit pas les calculs du cholédoque ⇄ La bili-IRM voit les calcul
 ~ Mal au ventre en barre : quelle lipase affirme la pancréatite ?
 ~ Quel taux de lipase suffit avec une douleur typique ?
 - 5 % de plus que la normale / 50 fois la normale
+~ Épigastralgie transfixiante depuis quatre heures : à quel niveau l’enzyme affirme-t-elle la pancréatite ?
 
 @ r61-panc-w-grav-sirs
 = Pancréatite aiguë : signe de gravité immédiate ? ⇒ Défaillance d’organe
@@ -5594,6 +5615,7 @@ x On balaye la bouche au doigt à l’aveugle ⇄ On ne retire que ce qu’on vo
 ~ Cœur ou bronches chez un BPCO cardiaque essoufflé : quel dosage aide ?
 ~ Quel dosage sépare OAP et exacerbation de BPCO ?
 - Troponine seule / Bicarbonates
+~ Sibilants, œdèmes, 78 ans, échographe indisponible : quelle prise de sang oriente vers le cœur ?
 
 @ r61-dra-ov4-bpco1
 = BPCO hypercapnique, exacerbation, SpO2 à {80-85} % : cible sous oxygène ? ⇒ Entre 88 et 92 %
@@ -6191,6 +6213,7 @@ x L’âge typique est 10 ans ⇄ L’âge typique est de 1 à 3 ans
 ~ Quel aspect prend la petite scissure lors d’une surcharge pulmonaire ?
 ~ Cardiaque essoufflé, trait horizontal droit bien visible : quel changement ?
 - Dédoublées en étoile / Rétractées / Radiotransparentes
+~ Lignes de Kerley et flou hilaire : quelle modification des scissures les accompagne ?
 
 @ r61-v70-359-35
 = Détresse respiratoire : à partir de quelle fréquence l’adulte est-il grave ? ⇒ 30/min
@@ -7491,6 +7514,7 @@ x Le patient dort bien ⇄ La douleur empêche de dormir
 ~ Quelle poche communique avec l’articulation en arrière ?
 ~ Gonarthrose, masse postérieure indolore, transilluminable : quel diagnostic ?
 - Lipome / Adénopathie / Tendinite du quadriceps
+~ Mollet douloureux après rupture d’une poche rétro-articulaire, phlébite écartée : quelle lésion ?
 
 @ r61-v70-361-30
 = Capsulite rétractile : quel mouvement passif est limité en premier ? ⇒ Rotation externe
@@ -7516,12 +7540,14 @@ x Le patient dort bien ⇄ La douleur empêche de dormir
 ~ Quel faisceau du ligament latéral cède d’abord ?
 ~ Pied tourné en dedans, douleur devant la malléole externe : quel ligament ?
 - Ligament en Y / Tendon d’Achille / Syndesmose postérieure
+~ Entorse bénigne typique, palpation en avant de la fibula : quel faisceau est touché ?
 
 @ r61-v70-361-34
 = Cheville : quel élément palper pour les critères d’Ottawa du médiopied ? ⇒ Naviculaire et base du 5e métatarsien
 ~ Quels os du pied font demander une radio s’ils sont douloureux ?
 ~ Torsion hier, marche, douleur du bord externe du pied : quels points palper ?
 - Cunéiformes et 2e orteil / Phalanges et astragale / Talon et plante
+~ Règles d’Ottawa, partie basse de la fiche : quels os du pied presser ?
 
 @ r61-v70-361-35
 = Luxation gléno-humérale : quel territoire sensitif tester ? ⇒ Moignon de l’épaule
@@ -7925,6 +7951,7 @@ x On traite sans reprendre au bloc ⇄ Une reprise au bloc est en général néc
 ~ Poignet en plusieurs morceaux dans l’articulation : quelle image ?
 ~ Avant d’opérer un poignet complexe : quel examen ?
 - Radiographie du coude / Arthrographie
+~ Marche d’escalier articulaire après une chute sur la paume : quelle imagerie préopératoire ?
 
 @ r61-frac-f-or1
 = Après fracture de hanche ostéoporotique : traitement anti-ostéoporotique de référence ? ⇒ Acide zolédronique IV
@@ -8160,6 +8187,7 @@ x On attend une semaine pour opérer ⇄ On opère si possible dans les 48 heure
 ~ Poignet cassé : quels clichés ?
 ~ Chute sur la main, poignet déformé : que demander en radio ?
 - Poignet de profil seul / Avant-bras de face seul
+~ Déformation en dos de fourchette : quelles incidences écrire sur l’ordonnance ?
 
 @ r61-frac-x2-gar1
 = Associer chaque stade de Garden au traitement habituel. ⇒ Appariement
@@ -8297,6 +8325,7 @@ x On attend une semaine pour opérer ⇄ On opère si possible dans les 48 heure
 ~ Quel rapport de longueur juge le tassement d’une fracture du poignet ?
 ~ Radius et ulna au même niveau sur le cliché de face : quel index est anormal ?
 - Index de Broca / Index de Quételet / Index glycémique
+~ Styloïde radiale remontée de 6 mm après une chute : quelle mesure traduit ce tassement ?
 
 @ r61-v70-363-20
 = Garden IV : quel risque pour la tête fémorale ? ⇒ Ostéonécrose
@@ -8488,6 +8517,7 @@ x Une entorse est plus fréquente qu’une lésion osseuse avant 10 ans ⇄ L’
 ~ Bébé au fémur cassé, récit flou : que suspecter ?
 ~ Fracture avant la marche, histoire qui change : quoi envisager ?
 - Marche précoce / Carence en fer
+~ Quatre mois, ne se retourne pas, diaphyse fémorale brisée « en dormant » : quelle hypothèse ?
 
 @ r61-frenf-v-supra
 = Fracture supracondylienne, main froide, pouls radial absent. Conduite ? ⇒ Réduction en urgence
@@ -8520,6 +8550,7 @@ x Une entorse est plus fréquente qu’une lésion osseuse avant 10 ans ⇄ L’
 ~ Enfant au bras cassé : que faire avant la radio ?
 ~ Fracture d’enfant à l’accueil : quel premier soin ?
 - Faire bouger le membre / Attendre les parents sans rien faire
+~ Coude gonflé, cris, six ans, file d’attente en imagerie : que faire dès l’accueil ?
 
 @ r61-frenf-w-sc-nerf
 = Fracture supracondylienne : nerf le plus souvent lésé ? ⇒ Nerf interosseux antérieur
@@ -11465,6 +11496,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quel est le segment le plus étroit du grêle ?
 ~ Femme de 80 ans, aérobilie, occlusion du grêle : où est le calcul ?
 - Estomac / Rectum / Angle colique droit
+~ Fistule cholécystoduodénale, calcul de 3 cm : à quel endroit arrête-t-il sa course ?
 
 @ r61-v71-354-04
 = Image en « grain de café » sur la radiographie : quelle portion du côlon s’est tordue ? ⇒ Sigmoïde
@@ -11484,6 +11516,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quelle séquelle intestinale laisse la radiothérapie du pelvis ?
 ~ Femme de 60 ans guérie d’un cancer utérin, douleurs après repas, anses rétrécies : quelle lésion ?
 - Colite ischémique / Amylose / Lymphome
+~ Rayons pelviens anciens, endartérite et fibrose de l’intestin : comment nommer la lésion ?
 
 @ r61-v71-357-09
 = Perforation sigmoïdienne minime : quel réglage du scanner montre les bulles ? ⇒ Fenêtre pulmonaire
@@ -11969,6 +12002,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quelle urgence digestive menace un prématuré nourri au lait artificiel ?
 ~ Né à 28 SA, abdomen luisant, sang dans les selles : quelle maladie ?
 - Allergie au lait / Sténose du pylore / Omphalocèle
+~ Gaz dans la paroi intestinale d’un grand prématuré de 15 jours : quel diagnostic ?
 
 @ r61-v71-359-15
 = Quel trouble du rythme décompense un rétrécissement mitral ? ⇒ Fibrillation atriale rapide
