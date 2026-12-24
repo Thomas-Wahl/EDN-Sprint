@@ -3318,3 +3318,17 @@ C(Carte("v71-066-115", "066-42", "sante-publique", "Une maladie cachée", "uniqu
     "Délai",
     "Poser la question suffit souvent à lever le secret.",
     ("NICE CG31 · Trouble obsessionnel compulsif", "https://www.nice.org.uk/guidance/cg31"), saisie=unique("+Environ 7 à 10 ans", "Environ 6 à 12 mois", "Environ 2 à 3 ans", "Environ 25 à 30 ans")))
+C(Carte("v71-066-116", "066-60", "signes", "Des larmes après une rupture", "unique", 2,
+    "Trouble de l’adaptation : quelle forme clinique comporte pleurs et tristesse ?",
+    ["Avec humeur dépressive"],
+    ["Perte récente", "Désespoir"],
+    "Forme",
+    "Il existe aussi une forme anxieuse et une forme mixte.",
+    ("AESP · Référentiel de psychiatrie et addictologie (4e éd.)", "https://www.asso-aesp.fr/wp-content/uploads/2024/04/EDN-Psychiatrie-et-addictologie-4ed-bd.pdf"), saisie=unique("+Avec humeur dépressive", "Avec trouble des conduites", "Avec accès maniaque", "Avec idées délirantes")))
+C(Carte("v71-066-117", "066-60", "signes", "Avant les symptômes", "unique", 2,
+    "Avant de retenir un trouble de l’adaptation : que faut-il retrouver dans l’histoire ?",
+    ["Facteur de stress identifiable"],
+    ["Séparation ou chômage", "Moins de trois mois"],
+    "Élément",
+    "Sans cet événement, on cherche un autre diagnostic.",
+    ("AESP · Référentiel de psychiatrie et addictologie (4e éd.)", "https://www.asso-aesp.fr/wp-content/uploads/2024/04/EDN-Psychiatrie-et-addictologie-4ed-bd.pdf"), saisie=unique("+Facteur de stress identifiable", "Antécédent familial psychiatrique", "Attaque de panique inaugurale", "Hallucinations brèves")))

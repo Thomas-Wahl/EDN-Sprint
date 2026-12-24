@@ -1163,3 +1163,17 @@ C(Carte("v71-225-33", "225-15", "prises-en-charge", "Direct au bloc", "unique", 
     "Suite",
     "Chez le patient stable, un angioscanner est fait.",
     ("ESVS · Clinical practice guidelines on the management of abdominal aorto-iliac artery aneurysms, Eur J Vasc Endovasc Surg 2024", "https://doi.org/10.1016/j.ejvs.2023.11.002"), saisie=unique("+Le bloc sans imagerie", "L’artériographie diagnostique", "L’IRM", "La coelioscopie exploratrice")))
+C(Carte("v71-225-34", "225-06", "sante-publique", "Une crainte fréquente", "unique", 7,
+    "Claudication stable : quelle probabilité d’amputation à moyen terme ?",
+    ["< 5 %"],
+    ["Marche entraînée", "Cœur plus menacé"],
+    "Probabilité",
+    "L’infarctus et l’AVC tuent bien plus souvent ces malades.",
+    ("ESC/ESVS · Guidelines on the diagnosis and treatment of peripheral arterial diseases, Eur Heart J 2018", "https://doi.org/10.1093/eurheartj/ehx095"), saisie=unique("+< 5 %", "≈ 25 %", "≈ 50 %", "> 80 %")))
+C(Carte("v71-225-35", "225-06", "seuils", "Un petit brassard", "unique", 7,
+    "Ulcère artériel du pied : quelle pression d’orteil annonce l’ischémie critique ?",
+    ["< 30 mmHg"],
+    ["Doigtier", "Artères calcifiées"],
+    "Seuil",
+    "La pression de cheville est peu fiable chez le diabétique.",
+    ("ESC/ESVS · Guidelines on the diagnosis and treatment of peripheral arterial diseases, Eur Heart J 2018", "https://doi.org/10.1093/eurheartj/ehx095"), saisie=unique("+< 30 mmHg", "< 70 mmHg", "< 100 mmHg", "< 120 mmHg")))

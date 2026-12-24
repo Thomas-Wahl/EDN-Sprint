@@ -905,3 +905,10 @@ C(Carte("v71-184-41", "184-05", "sante-publique", "Hors des tableaux", "unique",
     "Incapacité",
     "Le lien doit être direct et essentiel.",
     ("Assurance maladie · Accident du travail, accident de trajet, maladie professionnelle : démarches", "https://www.ameli.fr"), saisie=unique("+≥ 25 %", "≥ 2 %", "≥ 66 %", "≥ 80 %")))
+C(Carte("v71-184-42", "184-02", "sante-publique", "Deux notions suffisent", "unique", 6,
+    "Présomption d’imputabilité d’un accident : sur quelles notions repose-t-elle ?",
+    ["Temps et lieu de travail"],
+    ["Salarié dispensé de prouver", "Employeur qui conteste"],
+    "Notions",
+    "C’est à la caisse de démontrer une cause étrangère.",
+    ("Code de la sécurité sociale · Livre IV, accidents du travail et maladies professionnelles (articles L.411-1, L.411-2, L.461-1)", "https://www.legifrance.gouv.fr"), saisie=unique("+Temps et lieu de travail", "Faute et dommage", "Âge et ancienneté", "Gravité et durée d’arrêt")))

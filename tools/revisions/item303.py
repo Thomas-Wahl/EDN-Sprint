@@ -541,3 +541,17 @@ C(Carte("v71-303-08", "303-10", "medicaments", "Le facteur intrinsèque a dispar
     "Supplémentation",
     "Les réserves du foie durent quelques années.",
     ("TNCD · Thésaurus national de cancérologie digestive, cancer de l’estomac", "https://www.snfge.org/tncd"), saisie=unique("+B12 injectable", "Vitamine C orale", "Vitamine K orale", "Vitamine A injectable")))
+C(Carte("v71-303-09", "303-01", "maladies", "Une bosse sous la muqueuse", "unique", 4,
+    "Lésion sous-muqueuse gastrique exprimant c-KIT/CD117 : quelle nature ?",
+    ["Tumeur stromale"],
+    ["Imatinib", "Cellules de Cajal"],
+    "Nature",
+    "Elle saigne volontiers dans la lumière.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 303 Tumeurs de l’estomac", "https://www.snfge.org"), saisie=unique("+Tumeur stromale", "Adénocarcinome", "Lymphome du MALT", "Lipome")))
+C(Carte("v71-303-10", "303-01", "maladies", "Un estomac de cuir", "unique", 5,
+    "Paroi gastrique rigide et rétrécie : quelle cellule tumorale à la biopsie ?",
+    ["Cellule en bague à chaton"],
+    ["Biopsies profondes", "Noyau refoulé"],
+    "Cellule",
+    "La muqueuse peut sembler normale à l’endoscopie.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 303 Tumeurs de l’estomac", "https://www.snfge.org"), saisie=unique("+Cellule en bague à chaton", "Cellule de Reed-Sternberg", "Cellule caliciforme", "Cellule géante de Langhans")))

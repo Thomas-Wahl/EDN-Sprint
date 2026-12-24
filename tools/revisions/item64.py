@@ -1280,3 +1280,10 @@ C(Carte("v71-064-49", "064-01", "seuils", "Une semaine entière", "unique", 6,
     "Durée",
     "Une hospitalisation suffit, quelle que soit la durée.",
     ("American Psychiatric Association · DSM-5-TR, 2022", "https://doi.org/10.1176/appi.books.9780890425787"), saisie=unique("+7 jours", "1 jour", "14 jours", "30 jours")))
+C(Carte("v71-064-50", "064-14", "medicaments", "Une alternative au sel", "unique", 4,
+    "Traitement de fond du trouble bipolaire : quelle classe est possible sans lithium ?",
+    ["Antipsychotique de 2e génération"],
+    ["Quétiapine ou aripiprazole", "Poids et glycémie"],
+    "Classe",
+    "Un antidépresseur seul expose au virage maniaque.",
+    ("CANMAT-ISBD · Recommandations sur le trouble bipolaire, Bipolar Disord 2018", "https://doi.org/10.1111/bdi.12609"), saisie=unique("+Antipsychotique de 2e génération", "Antidépresseur tricyclique", "Benzodiazépine à demi-vie longue", "Psychostimulant")))

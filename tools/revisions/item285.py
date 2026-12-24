@@ -824,3 +824,17 @@ C(Carte("v71-285-21", "285-17", "complications", "Deux ans après", "unique", 2,
     "Bénéfice",
     "La densité osseuse s’améliore également.",
     ("Al-Toma A et al. European Society for the Study of Coeliac Disease guideline for adults. United European Gastroenterol J 2019;7:583-613", "https://doi.org/10.1177/2050640619844125"), saisie=unique("+Une repousse villositaire", "Une hypertrophie colique", "Un raccourcissement du grêle", "Une sécrétion acide accrue")))
+C(Carte("v71-285-22", "285-10", "biologie", "Une gélule colorée", "unique", 7,
+    "Transit trop rapide : quel test simple le mesure à la maison ?",
+    ["Test au rouge carmin"],
+    ["Première selle colorée", "Moins de huit heures"],
+    "Test",
+    "Le ralentisseur corrige l’accélération, pas la malabsorption.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 285 Diarrhée chronique", "https://www.snfge.org"), saisie=unique("+Test au rouge carmin", "Test à la sécrétine", "Test de Schilling", "Scotch-test")))
+C(Carte("v71-285-23", "285-10", "etiologies", "Des joues rouges et des urgences", "unique", 7,
+    "Bouffées de chaleur, valve tricuspide épaissie, selles motrices : quelle tumeur ?",
+    ["Tumeur neuroendocrine du grêle"],
+    ["5-HIAA urinaires", "Métastases hépatiques"],
+    "Tumeur",
+    "Les flushs signent presque toujours des métastases du foie.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 285 Diarrhée chronique", "https://www.snfge.org"), saisie=unique("+Tumeur neuroendocrine du grêle", "Phéochromocytome", "Insulinome", "Lymphome gastrique")))

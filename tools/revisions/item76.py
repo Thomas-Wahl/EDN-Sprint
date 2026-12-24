@@ -1675,3 +1675,10 @@ C(Carte("v71-076-64", "076-05", "scores", "Trois critères, deux suffisent", "un
     "Diagnostic",
     "Deux critères sur trois suffisent.",
     ("OMS · CIM-11, troubles dus à l’usage d’alcool", "https://icd.who.int/browse/2024-01/mms/fr"), saisie=unique("+Dépendance à l’alcool", "Usage simple", "Intoxication aiguë", "Usage à risque")))
+C(Carte("v71-076-65", "076-05", "signes", "La vie autour du verre", "unique", 6,
+    "Dépendance à l’alcool, CIM-11 : quel critère décrit la place prise par le produit ?",
+    ["Consommation prioritaire malgré les dommages"],
+    ["Activités délaissées", "Santé atteinte"],
+    "Critère",
+    "Deux des trois critères suffisent au diagnostic.",
+    ("OMS · CIM-11, troubles dus à l’usage d’alcool", "https://icd.who.int/browse/2024-01/mms/fr"), saisie=unique("+Consommation prioritaire malgré les dommages", "Quantité supérieure à dix verres", "Ivresses limitées au week-end", "Antécédent familial de cirrhose")))

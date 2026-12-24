@@ -933,3 +933,38 @@ C(Carte("v71-319-38", "319-01", "mecanismes", "Le trajet de la maladie", "unique
     "Extension",
     "Les lymphomes non hodgkiniens se dispersent davantage.",
     ("Collège français des enseignants d’hématologie · Référentiel, item 319", "https://www.sfh.hematologie.net"), saisie=unique("+De proche en proche", "Par voie sanguine d’emblée", "Par contact cutané", "Au hasard des organes")))
+C(Carte("v71-319-39", "319-02", "medicaments", "Quelques heures pour agir", "unique", 5,
+    "Compression médullaire par épidurite lymphomateuse : quel médicament en premier ?",
+    ["Corticothérapie à forte dose"],
+    ["Avant ou après l’IRM", "Radiothérapie ensuite"],
+    "Médicament",
+    "La biopsie est faite avant si l’état neurologique le permet.",
+    ("Collège français des enseignants d’hématologie · Référentiel, item 319", "https://www.sfh.hematologie.net"), saisie=unique("+Corticothérapie à forte dose", "Immunoglobulines", "Héparine curative", "Morphine seule")))
+C(Carte("v71-319-40", "319-02", "medicaments", "Une enzyme en perfusion", "unique", 5,
+    "Rasburicase dans la prévention de la lyse : que fait-elle ?",
+    ["Elle dégrade l’acide urique"],
+    ["Allantoïne", "Dosage du G6PD"],
+    "Action",
+    "L’allopurinol, lui, en bloque la formation.",
+    ("Collège français des enseignants d’hématologie · Référentiel, item 319", "https://www.sfh.hematologie.net"), saisie=unique("+Elle dégrade l’acide urique", "Elle capte le potassium", "Elle chélate le phosphate", "Elle élève le calcium")))
+C(Carte("v71-319-41", "319-02", "signes", "Un visage bouffi", "unique", 5,
+    "Syndrome cave supérieur révélant un lymphome : quelle position aggrave les signes ?",
+    ["Le décubitus"],
+    ["Turgescence des jugulaires", "Œdème en pèlerine"],
+    "Position",
+    "Les corticoïdes attendent la biopsie si l’état le permet.",
+    ("Collège français des enseignants d’hématologie · Référentiel, item 319", "https://www.sfh.hematologie.net"), saisie=unique("+Le décubitus", "La station debout", "La position assise", "Le bras levé")))
+C(Carte("v71-319-42", "319-02", "scores", "La division la plus rapide", "unique", 5,
+    "Syndrome de lyse tumorale : quelle hémopathie expose le plus ?",
+    ["Lymphome de Burkitt"],
+    ["Doublement en un jour", "Rasburicase"],
+    "Hémopathie",
+    "Les LDH très élevées signent une forte masse.",
+    ("Collège français des enseignants d’hématologie · Référentiel, item 319", "https://www.sfh.hematologie.net"), saisie=unique("+Lymphome de Burkitt", "Lymphome folliculaire", "Lymphome de la zone marginale", "Myélome indolent")))
+C(Carte("v71-319-43", "319-02", "prises-en-charge", "Quand le rein ne suit plus", "unique", 5,
+    "Lyse avec anurie et hyperkaliémie : quel recours ?",
+    ["Épuration extrarénale"],
+    ["Néphrologue", "Calcium-phosphate"],
+    "Recours",
+    "Les séances sont parfois quotidiennes au début.",
+    ("Collège français des enseignants d’hématologie · Référentiel, item 319", "https://www.sfh.hematologie.net"), saisie=unique("+Épuration extrarénale", "Alcalinisation des urines", "Restriction en phosphates", "Aspirine")))

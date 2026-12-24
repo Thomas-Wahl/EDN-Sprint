@@ -2477,3 +2477,24 @@ C(Carte("v71-340-130", "340-03", "seuils", "L’horloge du réveil", "unique", 6
     "Heure",
     "Une FLAIR négative peut rouvrir la porte de la thrombolyse.",
     ("ESO 2021 · Thrombolyse intraveineuse dans l’AVC ischémique", "https://doi.org/10.1177/2396987321989865"), saisie=unique("+Dernière heure vu sans déficit", "Heure du réveil", "Heure de l’appel au 15", "Heure d’arrivée au scanner")))
+C(Carte("v71-340-131", "340-04", "mecanismes", "Le deuxième domino", "unique", 4,
+    "Cascade ischémique : quel événement suit la défaillance énergétique ?",
+    ["Dépolarisation membranaire"],
+    ["Pompes à sodium arrêtées", "Glutamate ensuite"],
+    "Événement",
+    "Le calcium entre ensuite et active les enzymes.",
+    ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Dépolarisation membranaire", "Cicatrisation gliale", "Œdème vasogénique", "Cavitation")))
+C(Carte("v71-340-132", "340-11", "imagerie", "Une lumière immédiate", "unique", 6,
+    "IRM d’un déficit datant de vingt minutes : quelle séquence s’allume ?",
+    ["Diffusion"],
+    ["ADC abaissé", "Œdème cytotoxique"],
+    "Séquence",
+    "Le FLAIR se modifie après quatre heures environ.",
+    ("HAS · Parcours AVC", "https://www.has-sante.fr/upload/docs/application/pdf/2025-10/dir2/avc_-_guide_du_parcours_de_sante.pdf"), saisie=unique("+Diffusion", "FLAIR", "T2*", "T1")))
+C(Carte("v71-340-133", "340-04", "mecanismes", "Autour du foyer", "unique", 4,
+    "Ischémie cérébrale : que dire du tissu de la pénombre ?",
+    ["Encore viable"],
+    ["Mismatch", "Reperfusion"],
+    "État",
+    "Il meurt à raison de deux millions de neurones par minute.",
+    ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Encore viable", "Déjà nécrosé", "Envahi de sang", "Remplacé par la glie")))

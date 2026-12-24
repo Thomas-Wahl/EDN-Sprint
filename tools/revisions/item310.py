@@ -1686,3 +1686,10 @@ C(Carte("v71-310-83", "310-05", "signes", "Le cliché du rachis", "unique", 6,
     "Aspect",
     "Les douleurs du rachis font redouter une compression.",
     ("AFU · Recommandations cancer de la prostate (CCAFU)", "https://www.urofrance.org"), saisie=unique("+Souvent ostéocondensantes", "Souvent soufflantes", "Souvent invisibles à la scintigraphie", "Souvent kystiques")))
+C(Carte("v71-310-84", "310-05", "signes", "Un doigt ganté", "unique", 6,
+    "Cancer de la prostate localisé : que vaut un toucher rectal normal ?",
+    ["Il ne l’élimine pas"],
+    ["Zone antérieure", "PSA"],
+    "Valeur",
+    "La plupart des cancers dépistés sont T1c, donc non palpables.",
+    ("AFU · Recommandations cancer de la prostate (CCAFU)", "https://www.urofrance.org"), saisie=unique("+Il ne l’élimine pas", "Il écarte un haut grade", "Il dispense du PSA", "Il prouve une HBP")))

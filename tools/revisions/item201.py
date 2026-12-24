@@ -327,3 +327,10 @@ C(Carte("v71-201-05", "201-03", "biologie", "Le test de la dernière heure", "un
     "Test",
     "Positif, il contre-indique la greffe.",
     ("Collège universitaire des enseignants de néphrologie · Référentiel, item 201 Transplantation d’organes", "https://www.cuen.fr"), saisie=unique("+Crossmatch lymphocytaire", "Test de Coombs direct", "Électrophorèse", "Groupe Rhésus")))
+C(Carte("v71-201-06", "201-11", "biologie", "Un bilan de générosité", "unique", 7,
+    "Donneur vivant de rein : quel débit filtré minimal au bilan ?",
+    ["≥ 80-90 mL/min"],
+    ["Mesure isotopique", "Âge pris en compte"],
+    "Débit",
+    "Un DFG juste suffisant se discute selon l’âge.",
+    ("Code de la santé publique · Articles L1231-1 et suivants, R1232-1 à R1232-4 (prélèvement d’organes)", "https://www.legifrance.gouv.fr"), saisie=unique("+≥ 80-90 mL/min", "≥ 30-40 mL/min", "≥ 50-60 mL/min", "≥ 150-160 mL/min")))

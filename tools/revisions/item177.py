@@ -1637,3 +1637,17 @@ C(Carte("v71-177-58", "177-17", "medicaments", "Un taux qui s’effondre", "uniq
     "Traitement",
     "Augmenter la dose ne corrige pas l’interaction.",
     ("ANSM · Liste des antibiotiques critiques, 2015", "https://ansm.sante.fr"), saisie=unique("+Valproate", "Digoxine", "Ciclosporine", "Lévothyroxine")))
+C(Carte("v71-177-59", "177-21", "sante-publique", "Loin de l’hôpital", "unique", 6,
+    "Antibiotiques en France : quelle place tient la ville dans les volumes ?",
+    ["≈ 80 %"],
+    ["Généralistes en tête", "Infections respiratoires"],
+    "Part",
+    "L’hôpital garde les molécules les plus larges.",
+    ("ANSM · Liste des antibiotiques critiques, 2015", "https://ansm.sante.fr"), saisie=unique("+≈ 80 %", "≈ 20 %", "≈ 50 %", "≈ 5 %")))
+C(Carte("v71-177-60", "177-26", "medicaments", "Une levure dans le flacon", "unique", 6,
+    "Hémoculture à Candida en réanimation : quelle classe débuter ?",
+    ["Échinocandine"],
+    ["Cathéter à retirer", "Fond d’œil"],
+    "Classe",
+    "On passe au fluconazole si la souche est sensible.",
+    ("CMIT · ECN.Pilly, Maladies infectieuses et tropicales, item 177", "https://www.infectiologie.com"), saisie=unique("+Échinocandine", "Triazolé oral", "Allylamine", "Pyrimidine fluorée")))

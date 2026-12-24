@@ -908,3 +908,17 @@ C(Carte("v71-206-44", "206-05", "seuils", "Un sucre dévoré", "unique", 7,
     "Seuil",
     "Bactéries et neutrophiles consomment le sucre.",
     ("BTS Guideline for pleural disease. Thorax 2023;78(Suppl 3):s1-s42", "https://doi.org/10.1136/thorax-2022-219784"), saisie=unique("+< 2,2 mmol/L", "< 12 mmol/L", "< 8 mmol/L", "< 6 mmol/L")))
+C(Carte("v71-206-45", "206-06", "seuils", "Un liquide trouble", "unique", 6,
+    "Liquide pleural d’empyème : quelle glycopleurie attendre ?",
+    ["< 0,4 g/L"],
+    ["Cloisons", "pH bas"],
+    "Taux",
+    "Un pH sous 7,20 a la même valeur.",
+    ("BTS Guideline for pleural disease. Thorax 2023;78(Suppl 3):s1-s42", "https://doi.org/10.1136/thorax-2022-219784"), saisie=unique("+< 0,4 g/L", "> 1,5 g/L", "Entre 1 et 1,2 g/L", "> 3 g/L")))
+C(Carte("v71-206-46", "206-06", "prises-en-charge", "Un liquide à ne pas laisser", "unique", 6,
+    "Pleurésie purulente : quel geste s’ajoute aux antibiotiques ?",
+    ["Drainage pleural"],
+    ["Fibrinolytiques parfois", "Kinésithérapie"],
+    "Geste",
+    "La chirurgie vient en cas d’échec ou de cloisons.",
+    ("BTS Guideline for pleural disease. Thorax 2023;78(Suppl 3):s1-s42", "https://doi.org/10.1136/thorax-2022-219784"), saisie=unique("+Drainage pleural", "Talcage immédiat", "Fibroaspiration bronchique", "Pleurectomie d’emblée")))

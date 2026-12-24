@@ -942,3 +942,10 @@ C(Carte("v71-332-40", "332-01", "seuils", "La pression qui irrigue", "unique", 5
     "Pression",
     "On vise plus haut chez un hypertendu chronique.",
     ("Collège national des enseignants de réanimation (CNER) · Référentiel de médecine intensive-réanimation, item 332", "https://www.ce-mir.fr"), saisie=unique("+65 mmHg", "45 mmHg", "95 mmHg", "120 mmHg")))
+C(Carte("v71-332-41", "332-06", "imagerie", "Une sonde sous le sternum", "unique", 5,
+    "Échographie en état de choc : quel aspect évoque une hypovolémie ?",
+    ["Veine cave collabée"],
+    ["Inspiration", "Remplissage"],
+    "Aspect",
+    "Un ventricule gauche petit et vif s’y associe souvent.",
+    ("Collège national des enseignants de réanimation (CNER) · Référentiel de médecine intensive-réanimation, item 332", "https://www.ce-mir.fr"), saisie=unique("+Veine cave collabée", "Ventricule droit dilaté", "Épanchement compressif", "FEVG effondrée")))

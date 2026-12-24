@@ -1363,3 +1363,17 @@ C(Carte("v71-216-58", "216-01", "mecanismes", "Une réserve dans la paroi", "uni
     "Lieu",
     "Les plaquettes en stockent aussi dans leurs granules alpha.",
     ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+Cellules endothéliales", "Hépatocytes", "Globules rouges", "Cellules mésangiales")))
+C(Carte("v71-216-59", "216-02", "mecanismes", "Une brèche dans la paroi", "unique", 7,
+    "Vaisseau rompu : quelle protéine sous-endothéliale lance la cascade ?",
+    ["Facteur tissulaire"],
+    ["Complexe avec le VII activé", "Voie extrinsèque"],
+    "Protéine",
+    "On le trouve aussi dans le réactif du temps de Quick.",
+    ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+Facteur tissulaire", "Antithrombine", "Fibrinogène", "Plasminogène")))
+C(Carte("v71-216-60", "216-02", "mecanismes", "Un ion capturé", "unique", 7,
+    "Citrate des tubes de coagulation : quel ion capte-t-il ?",
+    ["Calcium"],
+    ["Bouchon bleu", "Ajouté au réactif"],
+    "Ion",
+    "On le rajoute pour mesurer le TCA.",
+    ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+Calcium", "Potassium", "Magnésium", "Chlore")))

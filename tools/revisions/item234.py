@@ -2328,3 +2328,10 @@ C(Carte("v71-234-103", "234-01", "sante-publique", "Une épidémie silencieuse",
     "Effectif",
     "Beaucoup l’ignorent encore.",
     ("Collège national des enseignants de cardiologie · Référentiel", "https://www.sfcardio.fr"), saisie=unique("+≈ 1,5 million", "≈ 15 000", "≈ 150 000", "≈ 15 millions")))
+C(Carte("v71-234-104", "234-04", "mecanismes", "Une pompe en panne", "unique", 6,
+    "Définition du choc cardiogénique : comment est la volémie ?",
+    ["Adéquate"],
+    ["Pompe défaillante", "Pressions gauches hautes"],
+    "Volémie",
+    "Le remplissage aggraverait la congestion.",
+    ("ESC 2021-2023 · Insuffisance cardiaque aiguë et chronique", "https://doi.org/10.1093/eurheartj/ehad195"), saisie=unique("+Adéquate", "Effondrée", "Captée par les tissus", "Doublée")))

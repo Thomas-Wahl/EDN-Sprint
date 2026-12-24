@@ -1316,3 +1316,17 @@ C(Carte("v71-325-49", "325-11", "sante-publique", "Un nom de théâtre", "unique
     "Dispositif",
     "Les opioïdes, la cocaïne et la méthadone y dominent.",
     ("Code de la santé publique, articles R5121-150 et suivants (pharmacovigilance), R5132-97 et suivants (addictovigilance), R5212-1 et suivants (matériovigilance)", "https://www.legifrance.gouv.fr"), saisie=unique("+DRAMES", "OPPIDUM", "OSIAP", "SINTES")))
+C(Carte("v71-325-50", "325-17", "prises-en-charge", "Cinq vérifications", "unique", 6,
+    "Au chevet, seringue en main : quelles cinq vérifications ?",
+    ["Patient, médicament, dose, voie, moment"],
+    ["Bracelet", "Lecture à voix haute"],
+    "Vérifications",
+    "La traçabilité immédiate est la sixième règle.",
+    ("HAS · Outils de sécurisation et d’auto-évaluation de l’administration des médicaments ; prévention de la iatrogénie chez le sujet âgé", "https://www.has-sante.fr"), saisie=unique("+Patient, médicament, dose, voie, moment", "Nom, âge, sexe, poids, taille", "Lot, date, prix, marque, notice", "Allergie, groupe, étage, lit, service")))
+C(Carte("v71-325-51", "325-20", "sante-publique", "Sans chiffre ni durée", "unique", 4,
+    "Aléa thérapeutique : quel critère ouvre l’ONIAM hors taux et arrêt de travail ?",
+    ["Troubles particulièrement graves"],
+    ["Conditions d’existence", "Titre exceptionnel"],
+    "Critère",
+    "Le déficit permanent doit sinon dépasser 24 %.",
+    ("ONIAM · Indemnisation des accidents médicaux", "https://www.oniam.fr"), saisie=unique("+Troubles particulièrement graves", "Douleur d’une semaine", "Cicatrice visible", "Séjour prolongé d’un jour")))

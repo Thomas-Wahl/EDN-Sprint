@@ -1170,3 +1170,17 @@ C(Carte("v71-304-54", "304-02", "maladies", "Une étoile au centre", "unique", 7
     "Tumeur",
     "Une IRM typique suffit, sans biopsie.",
     ("Collégiale des universitaires en hépato-gastro-entérologie · Référentiel, item 304", "https://www.cdu-hge.fr"), saisie=unique("+Hyperplasie nodulaire focale", "Adénome hépatocellulaire", "Cystadénome biliaire", "Angiomyolipome géant")))
+C(Carte("v71-304-55", "304-09", "etiologies", "Un poisson mal cuit", "unique", 5,
+    "Poisson d’eau douce cru en Asie du Sud-Est : quel parasite des voies biliaires ?",
+    ["Douve du foie"],
+    ["Opisthorchis", "Inflammation chronique"],
+    "Parasite",
+    "Il cause la plus forte incidence mondiale, au nord-est de la Thaïlande.",
+    ("TNCD · Thésaurus national de cancérologie digestive, CHC et cancers des voies biliaires", "https://www.snfge.org/tncd"), saisie=unique("+Douve du foie", "Amibe", "Anguillule", "Schistosome")))
+C(Carte("v71-304-56", "304-09", "etiologies", "Une maladie du même terrain", "unique", 5,
+    "Cancer des voies biliaires d’un malade atteint de rectocolite : quelle affection y prédisposait ?",
+    ["Cholangite sclérosante primitive"],
+    ["Bili-IRM en chapelet", "pANCA"],
+    "Affection",
+    "Le risque est de 10 à 15 % sur la vie.",
+    ("TNCD · Thésaurus national de cancérologie digestive, CHC et cancers des voies biliaires", "https://www.snfge.org/tncd"), saisie=unique("+Cholangite sclérosante primitive", "Kyste hydatique", "Stéatose hépatique", "Adénome hépatique")))

@@ -744,3 +744,38 @@ C(Carte("v71-236-22", "236-07", "medicaments", "Pas avant cet âge", "unique", 6
     "Âge",
     "Boire, saler et s’allonger restent la base.",
     ("ESC 2021 Guidelines on cardiac pacing and cardiac resynchronization therapy. Eur Heart J 2021;42:3427-520", "https://doi.org/10.1093/eurheartj/ehab364"), saisie=unique("+40 ans", "18 ans", "25 ans", "30 ans")))
+C(Carte("v71-236-23", "236-01", "mecanismes", "Une artère de la face inférieure", "unique", 7,
+    "BAV au cours d’un infarctus inférieur : quelle artère est en cause ?",
+    ["Coronaire droite"],
+    ["Réversible en quelques jours", "Dominance"],
+    "Artère",
+    "Un bloc sur infarctus antérieur est de bien plus mauvais pronostic.",
+    ("Collège national des enseignants de cardiologie (CNEC) · Référentiel de cardiologie, item 236", "https://www.sfcardio.fr"), saisie=unique("+Coronaire droite", "Interventriculaire antérieure", "Première diagonale", "Artère du cône seule")))
+C(Carte("v71-236-24", "236-01", "mecanismes", "Un frein venu du cou", "unique", 7,
+    "Bloc du premier degré du sportif : quel nerf en est responsable ?",
+    ["Vague"],
+    ["Repos", "Disparaît à l’effort"],
+    "Nerf",
+    "L’atropine et la course normalisent la conduction.",
+    ("Collège national des enseignants de cardiologie (CNEC) · Référentiel de cardiologie, item 236", "https://www.sfcardio.fr"), saisie=unique("+Vague", "Phrénique", "Récurrent", "Splanchnique")))
+C(Carte("v71-236-25", "236-06", "medicaments", "Un plafond à respecter", "unique", 7,
+    "Atropine par bolus de 0,5 mg : à quel total s’arrêter ?",
+    ["3 mg"],
+    ["Toutes les trois à cinq minutes", "Isoprénaline ensuite"],
+    "Total",
+    "Au-delà, le blocage vagal est complet et rien de plus n’est gagné.",
+    ("ESC 2021 Guidelines on cardiac pacing and cardiac resynchronization therapy. Eur Heart J 2021;42:3427-520", "https://doi.org/10.1093/eurheartj/ehab364"), saisie=unique("+3 mg", "1 mg", "10 mg", "30 mg")))
+C(Carte("v71-236-26", "236-06", "mecanismes", "Un frein sans pédale", "unique", 7,
+    "BAV à QRS larges : pourquoi passer directement à l’isoprénaline ?",
+    ["Pas d’action sous le nœud"],
+    ["Bloc infrahissien", "Atropine"],
+    "Raison",
+    "L’innervation vagale s’arrête au-dessus du faisceau de His.",
+    ("ESC 2021 Guidelines on cardiac pacing and cardiac resynchronization therapy. Eur Heart J 2021;42:3427-520", "https://doi.org/10.1093/eurheartj/ehab364"), saisie=unique("+Pas d’action sous le nœud", "Risque de convulsions", "Délai d’une heure", "Allergie croisée")))
+C(Carte("v71-236-27", "236-01", "mecanismes", "Un relais de secours", "unique", 7,
+    "BAV complet à QRS larges : d’où part l’échappement ?",
+    ["Réseau de Purkinje"],
+    ["Rythme lent et instable", "Stimulateur"],
+    "Origine",
+    "Un échappement jonctionnel est plus rapide et à QRS fins.",
+    ("Collège national des enseignants de cardiologie (CNEC) · Référentiel de cardiologie, item 236", "https://www.sfcardio.fr"), saisie=unique("+Réseau de Purkinje", "Nœud sinusal", "Oreillette gauche", "Sinus coronaire")))

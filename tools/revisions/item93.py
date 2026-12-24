@@ -2422,3 +2422,31 @@ C(Carte("v71-093-106", "093-09", "signes", "La douleur parle d’abord", "unique
     "Douleur",
     "Elle précède le déficit de plusieurs semaines.",
     ("NICE · Compression médullaire métastatique, NG234", "https://www.nice.org.uk/guidance/ng234/resources/spinal-metastases-and-metastatic-spinal-cord-compression-pdf-66143896133317"), saisie=unique("+Douleur thoracique progressive", "Douleur lombaire de l’effort", "Douleur cervicale matinale brève", "Douleur coccygienne assise")))
+C(Carte("v71-093-107", "093-09", "complications", "Marcher encore ou plus", "unique", 6,
+    "Compression médullaire : quel élément conditionne le pronostic fonctionnel ?",
+    ["L’état neurologique initial"],
+    ["Marche conservée", "Heures écoulées"],
+    "Élément",
+    "Un patient qui marche avant le traitement marche le plus souvent après.",
+    ("NICE · Compression médullaire métastatique, NG234", "https://www.nice.org.uk/guidance/ng234/resources/spinal-metastases-and-metastatic-spinal-cord-compression-pdf-66143896133317"), saisie=unique("+L’état neurologique initial", "Le sexe du patient", "Le côté de la douleur", "Le nombre de vertèbres")))
+C(Carte("v71-093-108", "093-10", "prises-en-charge", "Une colonne qui ne tient plus", "unique", 6,
+    "Compression médullaire métastatique : quel traitement si le rachis est instable ?",
+    ["Chirurgie de stabilisation"],
+    ["Score SINS", "Avis du neurochirurgien"],
+    "Traitement",
+    "La radiothérapie complète souvent le geste.",
+    ("NICE · Compression médullaire métastatique, NG234", "https://www.nice.org.uk/guidance/ng234/resources/spinal-metastases-and-metastatic-spinal-cord-compression-pdf-66143896133317"), saisie=unique("+Chirurgie de stabilisation", "Radiothérapie seule", "Corset souple", "Hormonothérapie seule")))
+C(Carte("v71-093-109", "093-10", "imagerie", "Plusieurs étages possibles", "unique", 6,
+    "Prise en charge urgente d’une compression médullaire : que doit couvrir l’IRM ?",
+    ["Tout le rachis"],
+    ["Séquences T1 et T2", "Lésions étagées"],
+    "Étendue",
+    "Un niveau sensitif peut tromper de plusieurs vertèbres.",
+    ("NICE · Compression médullaire métastatique, NG234", "https://www.nice.org.uk/guidance/ng234/resources/spinal-metastases-and-metastatic-spinal-cord-compression-pdf-66143896133317"), saisie=unique("+Tout le rachis", "Le seul étage douloureux", "Le bassin", "La charnière cervicale")))
+C(Carte("v71-093-110", "093-10", "prises-en-charge", "Une fois l’image lue", "unique", 6,
+    "Compression médullaire métastatique : que demander dès l’IRM du rachis lue ?",
+    ["Avis neurochirurgical et oncologique"],
+    ["Décision dans les heures", "Opérer ou irradier"],
+    "Demande",
+    "La décision dépend de la stabilité, de la tumeur et de l’état général.",
+    ("NICE · Compression médullaire métastatique, NG234", "https://www.nice.org.uk/guidance/ng234/resources/spinal-metastases-and-metastatic-spinal-cord-compression-pdf-66143896133317"), saisie=unique("+Avis neurochirurgical et oncologique", "Ponction lombaire et culture", "Myélogramme et caryotype", "Scintigraphie et marqueurs")))

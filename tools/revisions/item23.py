@@ -1463,3 +1463,31 @@ C(Carte("v71-023-59", "023-19", "sante-publique", "Une manœuvre bannie", "uniqu
     "Manœuvre",
     "Ventouse, forceps ou césarienne la remplacent.",
     ("Haut Conseil à l’égalité 2018 · Actes sexistes durant le suivi gynécologique et obstétrical", "https://www.haut-conseil-egalite.gouv.fr"), saisie=unique("+Expression abdominale", "Version externe", "Rupture des membranes", "Délivrance dirigée")))
+C(Carte("v71-023-60", "023-12", "seuils", "La morphologie au bon moment", "unique", 4,
+    "Échographie morphologique : dans quelle fenêtre la programmer ?",
+    ["20-25 SA"],
+    ["Cœur et cerveau visibles", "Sexe parfois"],
+    "Fenêtre",
+    "Le premier rendez-vous d’imagerie a lieu vers 12 SA.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique", "https://www.cngof.fr"), saisie=unique("+20-25 SA", "8-10 SA", "14-16 SA", "36-38 SA")))
+C(Carte("v71-023-61", "023-12", "imagerie", "Un terme à fixer", "unique", 4,
+    "Dater une grossesse vers 12 SA : quelle mesure est la plus fiable ?",
+    ["Longueur cranio-caudale"],
+    ["45 à 84 mm", "Cinq jours près"],
+    "Mesure",
+    "Plus tard, la croissance variable fausse la datation.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique", "https://www.cngof.fr"), saisie=unique("+Longueur cranio-caudale", "Longueur du fémur", "Diamètre du sac vitellin", "Hauteur utérine")))
+C(Carte("v71-023-62", "023-12", "sante-publique", "Des images prévues", "unique", 4,
+    "Suivi d’une grossesse simple : combien d’échographies proposer ?",
+    ["3"],
+    ["Dont une morphologique", "Remboursées"],
+    "Nombre",
+    "Elles restent facultatives pour la patiente.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique", "https://www.cngof.fr"), saisie=unique("+3", "1", "6", "9")))
+C(Carte("v71-023-63", "023-12", "imagerie", "Autour du bébé", "unique", 5,
+    "Échographie de 30-35 SA : que regarder autour du fœtus ?",
+    ["Liquide amniotique"],
+    ["Volume à dépister", "Grande citerne"],
+    "Objet",
+    "Croissance, présentation et placenta sont aussi vérifiés.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique", "https://www.cngof.fr"), saisie=unique("+Liquide amniotique", "Trompes de Fallope", "Clarté nucale", "Sac vitellin")))

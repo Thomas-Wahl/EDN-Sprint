@@ -1841,3 +1841,17 @@ C(Carte("v71-226-91", "226-05", "mecanismes", "Le ventricule écrasé", "unique"
     "Ventricule",
     "Le ventricule opposé, mal rempli, voit son débit chuter.",
     ("ESC 2019 · Embolie pulmonaire aiguë", "https://doi.org/10.1093/eurheartj/ehz405"), saisie=unique("+Le droit", "Le gauche", "Les deux", "Aucun")))
+C(Carte("v71-226-92", "226-05", "imagerie", "Trop instable pour bouger", "unique", 6,
+    "EP à haut risque, patient instable : quel examen peut suffire ?",
+    ["Échographie au lit"],
+    ["Ventricule droit dilaté", "Thrombolyse"],
+    "Examen",
+    "Le scanner reste préféré si le transport est possible.",
+    ("ESC 2019 · Embolie pulmonaire aiguë", "https://doi.org/10.1093/eurheartj/ehz405"), saisie=unique("+Échographie au lit", "Scintigraphie de ventilation", "Échographie des jambes seule", "D-dimères répétés")))
+C(Carte("v71-226-93", "226-13", "medicaments", "Cinq semaines de comprimés", "unique", 6,
+    "Après prothèse totale de hanche, prévention de la MTEV : quelle durée ?",
+    ["Plus longue que pour le genou"],
+    ["Dose préventive", "AOD possible"],
+    "Durée",
+    "La prothèse de genou demande dix à quatorze jours.",
+    ("SMV-SFMV 2019 · Prise en charge de la MTEV", "https://www.portailvasculaire.fr/sites/default/files/docs/2019_recommandations_mtev.pdf"), saisie=unique("+Plus longue que pour le genou", "Limitée au premier lever", "Trois jours pour tous", "Six mois pour tous")))

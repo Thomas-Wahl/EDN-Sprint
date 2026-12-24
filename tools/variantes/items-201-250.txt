@@ -31736,7 +31736,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 
 @ r61-v71-236-01
 = Bradycardie mal tolérée : dose cumulée maximale d’atropine ? ⇒ 3 mg
-~ Atropine par bolus de 0,5 mg : à quel total s’arrêter ?
+~ Seringue d’atropine, injections répétées : quelle dose totale ne pas dépasser ?
 ~ Combien d’atropine au plus avant de passer à l’isoprénaline ?
 - 1 mg / 6 mg / 20 mg
 ~ Pouls à 34, atropine répétée toutes les trois minutes : quel plafond ?
@@ -46393,3 +46393,360 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Coma, débit de la pompe augmenté, crachats couleur crème : que s’est-il produit ?
 - Hémothorax / Embolie pulmonaire / Atélectasie par bouchon
 ~ Régurgitation de la solution nutritive chez un malade somnolent : quel accident craindre ?
+
+@ r61-v71-201-06
+= Donneur vivant de rein : quel débit filtré minimal au bilan ? ⇒ ≥ 80-90 mL/min
+~ Mesure isotopique, âge pris en compte : quel débit ?
+~ Mère de 52 ans volontaire, pression normale, clairance mesurée : quel chiffre autorise le don ?
+- ≥ 20-25 mL/min / ≥ 45-55 mL/min / ≥ 180 mL/min
+~ Il ne restera qu’un rein au frère volontaire : quelle fonction de départ exiger ?
+
+@ r61-v71-202-15
+= Rougeole-oreillons-rubéole avant un anti-TNF : quel délai respecter ? ⇒ 4 semaines
+~ Virus atténué, sérologie vérifiée : quel délai ?
+~ Polyarthrite, non immunisée contre la varicelle, adalimumab prévu : combien de temps patienter après l’injection ?
+- 1 jour / 8 mois / 1 an
+~ Fièvre jaune puis rituximab : quel intervalle minimal entre les deux ?
+
+@ r61-v71-203-105
+= Détresse respiratoire : quel signe de gravité circulatoire se voit au cou ? ⇒ Turgescence jugulaire
+~ Demi-assis, cœur droit débordé : quel signe ?
+~ Asthme aigu, pouls paradoxal, veines du cou saillantes : quel signe noter ?
+- Emphysème sous-cutané / Cicatrice de trachéotomie / Pouls carotidien absent
+~ Embolie grave, malade à 45 degrés : quel signe cervical traduit la défaillance droite ?
+
+@ r61-v71-203-106
+= Exacerbation de BPCO : quelle saturation viser sous oxygène ? ⇒ 88-92 %
+~ Venturi, gaz du sang à trente minutes : quelle cible ?
+~ Ambulance, masque à 10 L/min, il s’endort : à quelle saturation redescendre ?
+- 82-85 % / 96-99 % / 70-78 %
+~ Obésité-hypoventilation décompensée : quelle fourchette d’oxymétrie prescrire ?
+
+@ r61-v71-203-107
+= Désobstruction d’un adulte conscient qui ne tousse plus : quelle séquence ? ⇒ 5 claques puis Heimlich
+~ Paume entre les omoplates, à répéter : quelle séquence ?
+~ Restaurant, main à la gorge, visage bleu, encore debout : quels gestes enchaîner ?
+- Position latérale puis appel / Pincement du nez puis eau / Tête en bas puis massage
+~ Morceau de viande coincé, plus aucun son : dans quel ordre agir ?
+
+@ r61-v71-203-108
+= Fausse route massive : comment reconnaître une asphyxie totale ? ⇒ Ni parler ni tousser
+~ Mains à la gorge, agir sans délai : quel signe ?
+~ Banquet, il se lève, rougit puis bleuit : quel constat impose les claques ?
+- Éternuer sans arrêt / Siffler à l’expiration / Vomir puis respirer
+~ Obstruction partielle ou complète : quelles deux capacités ont disparu dans la seconde ?
+
+@ r61-v71-204-36
+= Toux du nourrisson : quelle forme est un signe de gravité ? ⇒ La quinte asphyxiante
+~ Apnée, avant trois mois : quelle forme de toux ?
+~ Six semaines, accès de toux sans reprise, visage bleu puis vomissement : comment nommer l’accès ?
+- La toux aboyante brève / La toux rare de l’éveil / La toux des pleurs
+~ Mère qui tousse depuis trois semaines, bébé cyanosé par accès : quel signe d’alarme ?
+
+@ r61-v71-206-45
+= Liquide pleural d’empyème : quelle glycopleurie attendre ? ⇒ < 0,4 g/L
+~ Cloisons, pH bas : quel taux de glucose ?
+~ Pneumonie traitée, fièvre qui persiste, ponction trouble : quel glucose confirme l’infection de la plèvre ?
+- > 2 g/L / Égale à la glycémie / Entre 0,8 et 0,9 g/L
+~ Glycémie à 1 g/L et plèvre infectée : quelle valeur dans la seringue ?
+
+@ r61-v71-206-46
+= Pleurésie purulente : quel geste s’ajoute aux antibiotiques ? ⇒ Drainage pleural
+~ Fibrinolytiques parfois, kinésithérapie : quel geste ?
+~ Seringue remplie de pus franc, 39 °C, base gauche mate : quel geste aujourd’hui ?
+- Trachéotomie / Ponction péricardique / Lavage alvéolaire
+~ Streptocoque dans un épanchement cloisonné : que faire en plus de l’amoxicilline ?
+
+@ r61-v71-208-24
+= Œdèmes de l’insuffisant respiratoire : l’excès de quel gaz retient le sodium ? ⇒ CO2
+~ Bicarbonates réabsorbés, tubule proximal : quel gaz en excès ?
+~ Obèse somnolent, jambes gonflées, FEVG normale : quel gaz artériel explique la rétention ?
+- Méthane / Argon / Ozone
+~ Pourquoi ventiler la nuit fait-il uriner ce malade : quel gaz baisse ?
+
+@ r61-v71-211-39
+= Diagnostic de sarcoïdose : que faut-il exclure devant les nodules épithélioïdes ? ⇒ Les autres granulomatoses
+~ Tuberculose et béryllium, biopsie : que faut-il exclure ?
+~ Biopsie bronchique évocatrice, ancien prothésiste dentaire : quelles maladies écarter avant de conclure ?
+- Les autres fibroses / Les autres tumeurs bénignes / Les autres neuropathies
+~ Critères de sarcoïdose réunis, mycobactérie cherchée : que veut-on écarter ?
+
+@ r61-v71-211-40
+= Sarcoïdose pulmonaire : quelle évolution est irréversible ? ⇒ Fibrose
+~ Rétraction vers le haut, hypertension pulmonaire : quelle évolution ?
+~ Quinze ans de maladie, sommets rétractés, bronches étirées : quelle lésion domine ?
+- Verre dépoli / Granulome / Lymphangite
+~ Stade IV sur le cliché : quelle cicatrice remplace le tissu pulmonaire ?
+
+@ r61-v71-213-121
+= Hémolyse aiguë grave ou hémorragie : quel signe visible départage ? ⇒ Urines rouge porto
+~ Hémoglobinurie, douleurs lombaires : quel signe visible ?
+~ Transfusé depuis dix minutes, frissons, mal aux reins : que regarder dans la poche ?
+- Selles goudron / Vomissement marc de café / Hématome du flanc
+~ Déficit en G6PD après des fèves : quel signe le patient décrit-il en premier ?
+
+@ r61-v71-214-70
+= Thrombopénie : vers quoi orientent d’autres cytopénies ? ⇒ Une cause centrale
+~ Myélogramme, blastes à chercher : quelle orientation ?
+~ Plaquettes à 30, Hb à 7, neutrophiles à 0,6 : où chercher la maladie ?
+- Une consommation locale / Une dilution / Une erreur d’étiquette
+~ Isolée ou associée à une anémie et une neutropénie : que suggère le second tableau ?
+
+@ r61-v71-216-59
+= Vaisseau rompu : quelle protéine sous-endothéliale lance la cascade ? ⇒ Facteur tissulaire
+~ Complexe avec le VII activé, voie extrinsèque : quelle protéine ?
+~ Coupure au doigt, le caillot se forme en minutes : quelle protéine a rencontré le plasma ?
+- Protéine C / Albumine / Prékallicréine
+~ Leucémie promyélocytaire et CIVD : quelle protéine procoagulante les blastes libèrent-ils ?
+
+@ r61-v71-216-60
+= Citrate des tubes de coagulation : quel ion capte-t-il ? ⇒ Calcium
+~ Bouchon bleu, ajouté au réactif : quel ion ?
+~ Transfusion massive, fourmillements, QT long, saignement diffus : quel ion est chélaté par les poches ?
+- Sodium / Zinc / Phosphate
+~ Facteur IV de la nomenclature romaine : de quel ion s’agit-il ?
+
+@ r61-v71-219-53
+= Lait de vache avant un an : pourquoi l’anémie s’installe-t-elle ? ⇒ Apports insuffisants en fer
+~ Lait de croissance, diversification : quelle cause d’anémie ?
+~ 18 mois, pâle, biberons à volonté, peu de viande : quelle cause au VGM à 64 ?
+- Excès de vitamine D / Déficit en G6PD / Insuffisance rénale
+~ Petit mangeur nourri presque seulement de laitages : quelle cause de microcytose ?
+
+@ r61-v71-219-54
+= Ferritine basse après la ménopause : quelles explorations ? ⇒ Endoscopies digestives
+~ Haut et bas, biopsies duodénales : quelles explorations ?
+~ 62 ans, essoufflée, ferritine à 6, règles arrêtées depuis dix ans : que programmer ?
+- Échographies cardiaques / Artériographies rénales / IRM cérébrales
+~ Fer effondré chez un homme sans plainte : que faut-il explorer avant de le supplémenter ?
+
+@ r61-v71-222-52
+= Bilan lipidique anormal prélevé après un repas : comment le refaire ? ⇒ Après 12 heures de jeûne
+~ Sérum lactescent, triglycérides : dans quelle condition refaire le dosage ?
+~ Prélèvement à 15 h après le déjeuner, triglycérides à 3,1 g/L : quand recommencer ?
+- Après une nuit blanche / Après deux verres de vin / Après la sieste
+~ Dîner léger puis laboratoire à l’ouverture : quelle condition de dosage cherche-t-on ?
+
+@ r61-v71-222-53
+= Triglycérides à 8 g/L : quel composant d’une pilule éviter ? ⇒ Œstrogènes oraux
+~ Synthèse hépatique de VLDL, pancréatite : quel composant éviter ?
+~ Pilule combinée depuis deux mois, douleur épigastrique, plasma blanc : quel composant est en cause ?
+- Diénogest / Norgestimate / Cyprotérone
+~ Traitement hormonal de la ménopause et dyslipidémie : quelle forme abandonner ?
+
+@ r61-v71-222-54
+= Papules jaunes des fesses apparues en quelques jours : quel signe lipidique ? ⇒ Xanthomes éruptifs
+~ Chylomicrons, régression en semaines : quel signe ?
+~ Diabète déséquilibré, coudes couverts de grains jaunes, sérum laiteux : quel signe cutané ?
+- Molluscums contagieux / Nodules de Meynet / Xanthomes plans palmaires
+~ Risque de pancréatite annoncé par la peau : quel signe rechercher aux coudes ?
+
+@ r61-v71-224-65
+= HTA : quelle proportion des hypertendus français se sait malade ? ⇒ Environ 1 sur 2
+~ Étude Esteban, automesure : quelle proportion ?
+~ Tensiomètre à la pharmacie, 160/95, « première nouvelle » : quelle part des hypertendus l’ignore ?
+- Environ 1 sur 100 / Environ 19 sur 20 / Environ 1 sur 30
+~ Journée de dépistage : quelle part des hypertendus n’est pas encore informée ?
+
+@ r61-v71-211-41
+= Syndrome de Löfgren, stade I : quel aspect radiologique ? ⇒ Adénopathies hilaires seules
+~ Bilatérales et symétriques, poumons clairs : quel aspect ?
+~ Chevilles douloureuses, nodules rouges des jambes, cliché demandé : quel aspect attendre ?
+- Miliaire diffuse / Cavernes des sommets / Épanchement bilatéral
+~ Ombres polycycliques bilatérales, parenchyme clair, 30 ans : quel aspect ?
+
+@ r61-v71-213-122
+= Globules rouges en urgence vitale immédiate : quelle entorse est permise ? ⇒ Transfuser sans RAI
+~ CGR O, tube prélevé avant la poche : quelle entorse ?
+~ Plaie artérielle de cuisse, tension imprenable, aucun papier : quelle entorse aux règles accepter ?
+- Transfuser du plasma O / Transfuser une poche périmée / Transfuser sans prescription
+~ Le laboratoire demande quarante minutes, le malade n’en a pas cinq : que s’autoriser ?
+
+@ r61-v71-213-123
+= Urgence vitale (< 30 min), deux déterminations valides : quels CGR délivrer ? ⇒ CGR isogroupes, groupe connu
+~ RAI en cours, EFS prévenu : quels CGR ?
+~ Hémorragie de la délivrance, deux déterminations au dossier, RAI non rendue : que demander ?
+- CGR du conjoint / CGR phénotypés seulement / CGR irradiés
+~ Hématome qui saigne encore, vingt minutes possibles : quel sang commander avec deux déterminations ?
+
+@ r61-v71-214-71
+= Thrombopénie de découverte fortuite : que recherche le frottis ? ⇒ Des agrégats
+~ EDTA, tube citraté ensuite : que recherche le frottis ?
+~ Plaquettes à 40 G/L, aucun bleu : que cherche le biologiste sur la lame ?
+- Des bactéries / Des fibres / Des bulles
+~ Fausse baisse des plaquettes : quel artefact voit-on au microscope ?
+
+@ r61-v71-214-72
+= Thrombopénie : quel signe de gravité fait craindre un saignement cérébral ? ⇒ Céphalées inhabituelles
+~ Fond d’œil, scanner sans injection : quel signe de gravité ?
+~ Plaquettes à 6 G/L, infirmière de nuit : quelle plainte doit la faire appeler ?
+- Démangeaisons du dos / Bleu au point de ponction / Saignement du brossage
+~ Purpura immunologique sévère : quelle plainte fait demander une imagerie ce soir ?
+
+@ r61-v71-214-73
+= Thrombopénie centrale : quelle cause se corrige par de simples injections ? ⇒ Carence en vitamine B12
+~ Macrocytose, moelle bleue : quelle cause ?
+~ Gastrectomie ancienne, fourmillements, plaquettes à 70, VGM à 122 : quelle cause ?
+- Myélofibrose / Lymphome médullaire / Toxicité du benzène
+~ Pancytopénie avec mégaloblastes : quelle cause vérifier avant d’évoquer une hémopathie ?
+
+@ r61-v71-224-66
+= Hypertendu fatigué qui s’arrête de respirer la nuit : quel examen ? ⇒ Polygraphie ventilatoire
+~ Canule nasale, oxymétrie : quel examen ?
+~ Trois antihypertenseurs, tension toujours haute, somnolence au volant : quel examen à domicile ?
+- Pléthysmographie / Scintigraphie pulmonaire / Test de marche
+~ Ronflements entendus de la chambre voisine, HTA rebelle : quel enregistrement poser un soir ?
+
+@ r61-v71-224-67
+= Hypertendu très âgé : quelle quantité prescrire les premiers jours ? ⇒ Demi-dose
+~ Orthostatisme, paliers de quatre semaines : quelle quantité ?
+~ 84 ans, 172/80, chute l’hiver dernier : quelle posologie initiale d’amlodipine ?
+- Dose de charge / Dose quotidienne triplée / Dose du sujet jeune
+~ Boîte de comprimés sécables pour une hypertendue de 86 ans : pourquoi ce choix ?
+
+@ r61-v71-225-34
+= Claudication stable : quelle probabilité d’amputation à moyen terme ? ⇒ < 5 %
+~ Marche entraînée, cœur plus menacé : quelle probabilité ?
+~ Mollet douloureux à 300 mètres, peur de « finir sans jambe » : quel risque annoncer ?
+- ≈ 35 % / ≈ 65 % / ≈ 15 %
+~ Artériopathie au stade de la gêne à la marche : quel pourcentage finira amputé ?
+
+@ r61-v71-225-35
+= Ulcère artériel du pied : quelle pression d’orteil annonce l’ischémie critique ? ⇒ < 30 mmHg
+~ Doigtier, artères calcifiées : quel seuil à l’orteil ?
+~ Diabétique, talon noir, index de cheville à 1,4 : quel chiffre au gros orteil affole ?
+- < 90 mmHg / < 80 mmHg / < 110 mmHg
+~ Douleur nocturne et plaie du pied : sous quelle pression digitale revasculariser vite ?
+
+@ r61-v71-226-92
+= EP à haut risque, patient instable : quel examen peut suffire ? ⇒ Échographie au lit
+~ Ventricule droit dilaté, thrombolyse : quel examen ?
+~ Syncope puis tension à 70, SpO₂ à 82 %, postopéré : comment décider sans scanner ?
+- Radiographie de face / Angiographie droite / Épreuve d’effort
+~ Suspicion d’embolie avec choc, scanner loin : quelle image obtenir en cinq minutes ?
+
+@ r61-v71-226-93
+= Après prothèse totale de hanche, prévention de la MTEV : quelle durée ? ⇒ Plus longue que pour le genou
+~ Dose préventive, AOD possible : quelle durée ?
+~ Hanche remplacée hier, ordonnance de sortie d’apixaban : quelle durée écrire ?
+- Jusqu’à la cicatrice / Une seule nuit / Un an
+~ Apixaban préventif en orthopédie : que dire de sa durée après une hanche ?
+
+@ r61-v71-232-106
+= Fibrillation atriale sans symptôme : quel mode de révélation ? ⇒ Découverte fortuite à l’ECG
+~ Consultation d’anesthésie, montre connectée : quel mode de révélation ?
+~ Cataracte à opérer, pouls irrégulier, aucun essoufflement : comment la FA s’est-elle révélée ?
+- Syncope d’effort / Œdème aigu / Fièvre prolongée
+~ Un tiers des patients en FA ne sentent rien : comment l’apprennent-ils ?
+
+@ r61-v71-232-107
+= Anticoagulation de la FA : à quoi sert le HAS-BLED ? ⇒ Repérer des facteurs corrigibles
+~ HTA mal contrôlée, alcool : quel usage du HAS-BLED ?
+~ FA, ibuprofène en vente libre, 170/95, trois verres par jour : que faire du HAS-BLED ?
+- Contre-indiquer l’ablation / Prédire l’AVC / Estimer la FEVG
+~ Score à 4 chez un patient à anticoaguler : quelle utilité pratique en tirer ?
+
+@ r61-v71-234-104
+= Définition du choc cardiogénique : comment est la volémie ? ⇒ Adéquate
+~ Pompe défaillante, pressions gauches hautes : comment est la volémie ?
+~ Infarctus antérieur, tension à 75, crépitants, extrémités froides : que penser de la volémie ?
+- Fuyant vers le péritoine / Perdue par la peau / Réduite de moitié
+~ Pompe qui lâche après un infarctus : que penser du volume circulant ?
+
+@ r61-v71-235-21
+= Péricardite calcifiée : quel profil montre le cathétérisme droit ? ⇒ Dip-plateau
+~ Remplissage brutalement arrêté, égalisation des pressions : quel profil ?
+~ Ancienne tuberculose, foie gonflé, jugulaires turgescentes, cœur de taille normale : quel profil hémodynamique ?
+- Double onde a / Aplatissement systolique / Pression pulsée large
+~ Courbe en « racine carrée » dans le ventricule : quel est l’autre nom de cet aspect ?
+
+@ r61-v71-236-23
+= BAV au cours d’un infarctus inférieur : quelle artère est en cause ? ⇒ Coronaire droite
+~ Réversible en quelques jours, dominance : quelle artère ?
+~ Sus-décalage en DIII, bradycardie à 38, nausées : quel vaisseau est bouché ?
+- Marginale gauche / Tronc commun / Mammaire interne
+~ Rameau nourricier du nœud de Tawara chez neuf sujets sur dix : d’où naît-il ?
+
+@ r61-v71-236-24
+= Bloc du premier degré du sportif : quel nerf en est responsable ? ⇒ Vague
+~ Repos, disparaît à l’effort : quel nerf ?
+~ Marathonien, PR à 240 ms, aucun symptôme : quel nerf est à l’œuvre ?
+- Trijumeau / Hypoglosse / Accessoire
+~ Valsalva pour casser une tachycardie jonctionnelle : quel nerf met-on en jeu ?
+
+@ r61-v71-236-25
+= Atropine par bolus de 0,5 mg : à quel total s’arrêter ? ⇒ 3 mg
+~ Toutes les trois à cinq minutes, isoprénaline ensuite : à quel total s’arrêter ?
+~ Pouls à 35, sixième injection faite sans effet : quel plafond est atteint ?
+- 0,5 mg / 15 mg / 50 mg
+~ Vagolyse maximale chez l’adulte : quelle dose totale faut-il ?
+
+@ r61-v71-236-26
+= BAV à QRS larges : pourquoi passer directement à l’isoprénaline ? ⇒ Pas d’action sous le nœud
+~ Bloc infrahissien, atropine : quelle raison de son échec ?
+~ Trois injections, toujours 28/min, bloc de branche alterné : pourquoi cet échec ?
+- Élimination trop rapide / Veine trop petite / Inactivation par la lumière
+~ Le tronc de His échappe au vague : quelle conséquence pour l’atropine ?
+
+@ r61-v71-241-47
+= Crampes des mains après ablation de la thyroïde : quel dosage ? ⇒ Calcium
+~ Parathyroïdes, signe de Trousseau : quel dosage ?
+~ J1 d’un curage du cou, picotements des lèvres, main en « accoucheur » : que doser ?
+- Chlore / Zinc / Ammonium
+~ QT allongé au réveil d’une chirurgie cervicale : quel ion mesurer ?
+
+@ r61-v71-242-26
+= Maladie de Basedow : quelle anomalie lipidique est possible ? ⇒ Hypocholestérolémie
+~ Catabolisme accéléré, glycémie parfois haute : quelle anomalie lipidique ?
+~ Exophtalmie, tremblement, bilan de routine étonnamment « bon » : quelle anomalie des lipides ?
+- Chylomicronémie / Hypercholestérolémie / Dysbêtalipoprotéinémie
+~ Un LDL qui s’effondre sans régime chez une femme amaigrie : quelle anomalie signaler ?
+
+@ r61-v71-230-60
+= SCA ST+, salle de cathétérisme à 40 min : quelle stratégie ? ⇒ Angioplastie primaire
+~ Salle prévenue, voie radiale : quelle stratégie ?
+~ Sus-décalage en DII, DIII, aVF, hôpital à 25 minutes : que décide le régulateur ?
+- Héparine seule / Scanner coronaire / Épreuve d’effort
+~ Artère coronaire occluse, équipe de cardiologie disponible dans l’heure : quelle reperfusion ?
+
+@ r61-v71-236-27
+= BAV complet à QRS larges : d’où part l’échappement ? ⇒ Réseau de Purkinje
+~ Rythme lent et instable, stimulateur : d’où part l’échappement ?
+~ Syncopes à 82 ans, QRS larges, 32/min : quel tissu fait battre ce cœur ?
+- Septum interatrial / Nœud de Tawara / Veine cave
+~ Myocytes conducteurs les plus lents à se dépolariser seuls : lesquels ?
+
+@ r61-v71-235-22
+= Cortisone et inflammation du péricarde : à quel moment du traitement ? ⇒ Pas en première intention
+~ Risque de rechute, aspirine et colchicine : quelle place des corticoïdes ?
+~ 24 ans, douleur calmée penché en avant, il demande de la prednisone : que répondre ?
+- Pendant six mois / À vie / En bolus de trois jours
+~ Trois molécules pour une péricardite banale : quel rang tient la prednisone ?
+
+@ r61-v71-242-27
+= Biologie de la maladie de Basedow : que doser d’emblée ? ⇒ Les TRAK
+~ Évitent la scintigraphie, pronostic à l’arrêt : quel dosage ?
+~ TSH effondrée, goitre soufflant, yeux gonflés : quel dosage confirme la cause ?
+- L’iodurie / Les anti-GAD / La TBG
+~ Hyperthyroïdie et orbitopathie : quel dosage remplace l’imagerie isotopique ?
+
+@ r61-v71-242-28
+= Thyroïde déréglée dans les deux sens : quel antiarythmique riche en iode ? ⇒ Amiodarone
+~ TSH semestrielle, demi-vie de cinquante jours : quel médicament ?
+~ FA traitée depuis deux ans, amaigri, tremblant, peau ardoisée : quel comprimé est en cause ?
+- Digoxine / Diltiazem / Lidocaïne
+~ Dépôts cornéens, poumon et thyroïde à surveiller : quel médicament ?
+
+@ r61-v71-247-139
+= Diabète de type 2 : quelle cause de décès arrive en tête ? ⇒ Maladie cardiovasculaire
+~ LDL et tabac, insuffisance coronaire muette : quelle cause de décès ?
+~ HbA1c à 7 %, tabac, HTA, LDL haut : de quoi risque-t-il de mourir ?
+- Hypoglycémie nocturne / Acidocétose / Hémorragie rétinienne
+~ Pourquoi la statine passe avant le dernier demi-point d’HbA1c : quelle maladie prévient-elle ?
+
+@ r61-v71-247-140
+= Quel passé d’un diabétique suffit à le mettre au risque cardiovasculaire maximal ? ⇒ Antécédent d’infarctus
+~ LDL sous 0,55 g/L, prévention secondaire : quel antécédent ?
+~ Bonne glycémie, nécrose myocardique il y a trois ans : qu’est-ce qui dicte la cible lipidique ?
+- Antécédent de goutte / Antécédent d’ulcère / Antécédent de phlébite
+~ Deux diabétiques au même LDL, deux objectifs différents : quel passé les distingue ?

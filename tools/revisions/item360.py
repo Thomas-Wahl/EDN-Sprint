@@ -1043,3 +1043,10 @@ C(Carte("v71-360-40", "360-07", "etiologies", "Au rythme des cycles", "unique", 
     "Maladie",
     "Des perforations du diaphragme sont parfois visibles.",
     ("Collège des enseignants de pneumologie · Référentiel, item 360", "https://cep.splf.fr"), saisie=unique("+Endométriose thoracique", "Lymphangioléiomyomatose", "Tuberculose pleurale", "Sarcoïdose")))
+C(Carte("v71-360-41", "360-05", "imagerie", "Un grand mince essoufflé", "unique", 6,
+    "Pneumothorax : quel signe radiologique de gravité trahit du sang associé ?",
+    ["Niveau hydro-aérique"],
+    ["Cliché debout", "Bride rompue"],
+    "Signe",
+    "Déviation du médiastin et bilatéralité comptent aussi.",
+    ("British Thoracic Society · Guideline for pleural disease, Thorax 2023", "https://doi.org/10.1136/thorax-2022-219784"), saisie=unique("+Niveau hydro-aérique", "Décollement du sommet", "Ligne pleurale fine", "Côte ancienne")))

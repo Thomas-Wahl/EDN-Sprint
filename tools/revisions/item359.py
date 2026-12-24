@@ -1844,3 +1844,17 @@ C(Carte("v71-359-75", "359-01", "seuils", "Un gaz qui s’accumule", "unique", 6
     "Seuil",
     "L’insuffisance respiratoire aiguë se définit par une PaO₂ sous 60 mmHg.",
     ("SRLF · Insuffisance respiratoire aiguë", "https://www.srlf.org"), saisie=unique("+> 45 mmHg", "> 25 mmHg", "> 35 mmHg", "> 60 mmHg")))
+C(Carte("v71-359-76", "359-13", "imagerie", "Des poumons mouillés", "unique", 7,
+    "Surcharge hydrostatique interstitielle : comment deviennent les scissures ?",
+    ["Épaissies"],
+    ["Lignes de Kerley", "Redistribution vers les sommets"],
+    "Aspect",
+    "L’œdème alvéolaire vient ensuite, en « ailes de papillon ».",
+    ("SRLF · Insuffisance respiratoire aiguë", "https://www.srlf.org"), saisie=unique("+Épaissies", "Invisibles", "Rétractées vers le hile", "Calcifiées")))
+C(Carte("v71-359-77", "359-09", "biologie", "Un dosage à bon escient", "unique", 6,
+    "Bilan étiologique d’une dyspnée aiguë : quand les D-dimères servent-ils ?",
+    ["Probabilité d’EP faible"],
+    ["Seuil selon l’âge", "Score de Wells"],
+    "Situation",
+    "Un résultat négatif évite alors l’angioscanner.",
+    ("SRLF · Insuffisance respiratoire aiguë", "https://www.srlf.org"), saisie=unique("+Probabilité d’EP faible", "Probabilité d’EP forte", "État de choc constitué", "Pneumonie déjà prouvée")))

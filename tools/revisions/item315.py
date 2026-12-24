@@ -724,3 +724,10 @@ C(Carte("v71-315-20", "315-02", "biologie", "Un bâtonnet rose", "unique", 2,
     "Inclusion",
     "La myéloperoxydase est également positive.",
     ("Société française d’hématologie · Référentiel d’hématologie, item 315 Leucémies aiguës", "https://sfh.hematologie.net"), saisie=unique("+Les corps d’Auer", "Les corps de Howell-Jolly", "Les corps de Heinz", "Les corps de Lewy")))
+C(Carte("v71-315-21", "315-08", "sante-publique", "Une leucémie de l’enfant", "unique", 4,
+    "Leucémie aiguë lymphoblastique à cinq ans : quelle chance de guérir ?",
+    ["Environ 90 %"],
+    ["Protocoles nationaux", "Deux ans de traitement"],
+    "Chance",
+    "Le pronostic est moins bon avant un an et chez l’adulte.",
+    ("Collège national des pédiatres universitaires (CNPU) · Pédiatrie, leucémies de l’enfant", "https://www.cnpu.fr"), saisie=unique("+Environ 90 %", "Environ 30 %", "Environ 50 %", "Environ 10 %")))

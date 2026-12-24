@@ -827,3 +827,10 @@ C(Carte("v71-173-23", "173-15", "prises-en-charge", "Rosé sans danger", "unique
     "Alternative",
     "Le réfrigérateur ne tue pas les kystes.",
     ("ANOFEL · Parasitologie et mycologie médicales, toxoplasmose, échinococcoses, leishmanioses", "https://anofel.net"), saisie=unique("+−20 °C plusieurs jours", "4 °C une semaine", "Vinaigre pendant 24 heures", "Salaison d’une nuit")))
+C(Carte("v71-173-24", "173-14", "biologie", "Deux tubes avant le bloc", "unique", 4,
+    "Sérologie de toxoplasmose : qui tester avant une greffe ?",
+    ["Le donneur et le receveur"],
+    ["Risque de réactivation", "Cotrimoxazole ensuite"],
+    "Personnes",
+    "Le risque est maximal si le greffon vient d’un sujet immunisé.",
+    ("ANOFEL · Parasitologie et mycologie médicales, toxoplasmose, échinococcoses, leishmanioses", "https://anofel.net"), saisie=unique("+Le donneur et le receveur", "Le receveur et son conjoint", "Les soignants du bloc", "Les enfants du receveur")))

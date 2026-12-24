@@ -834,3 +834,10 @@ C(Carte("v71-192-41", "192-08", "biologie", "Un stock qui fond", "unique", 6,
     "Évolution",
     "Un déficit constitutionnel en C4 peut fausser la lecture.",
     ("Collège de médecine interne (SNFMI) · Référentiel, maladies auto-immunes systémiques", "https://www.snfmi.org"), saisie=unique("+Ils baissent", "Ils augmentent", "Ils ne changent pas", "Ils oscillent chaque jour")))
+C(Carte("v71-192-42", "192-08", "biologie", "Deux marqueurs qui divergent", "unique", 6,
+    "Poussée de lupus : quelle discordance des marqueurs inflammatoires ?",
+    ["VS élevée, CRP normale"],
+    ["Hypergammaglobulinémie", "Sérite à part"],
+    "Profil",
+    "Une CRP franchement haute fait chercher une infection.",
+    ("Collège de médecine interne (SNFMI) · Référentiel, maladies auto-immunes systémiques", "https://www.snfmi.org"), saisie=unique("+VS élevée, CRP normale", "VS normale, CRP élevée", "Deux marqueurs effondrés", "VS normale, procalcitonine élevée")))

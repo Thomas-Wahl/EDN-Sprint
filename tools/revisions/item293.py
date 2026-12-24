@@ -633,3 +633,10 @@ C(Carte("v71-293-23", "293-03", "sante-publique", "Ce que l’anatomopathologist
     "Rubrique",
     "Un antécédent de cancer doit toujours y figurer.",
     ("Collège français des pathologistes (CoPath) · Référentiel d’anatomie et cytologie pathologiques, item 293", "https://www.sfpathol.org"), saisie=unique("+Renseignements cliniques et hypothèse", "Adresse et profession du patient", "Tarif et code de l’acte", "Marque et taille de l’aiguille")))
+C(Carte("v71-293-24", "293-05", "biologie", "Une cible pour un comprimé", "unique", 6,
+    "Adénocarcinome bronchique : quelle analyse ouvre droit à l’osimertinib ?",
+    ["Recherche de mutation EGFR"],
+    ["Bloc de paraffine ou sang", "Non-fumeur"],
+    "Analyse",
+    "ALK, ROS1, KRAS et PD-L1 sont testés en même temps.",
+    ("INCa · Recommandations pré-analytiques pour les tests moléculaires et les tumorothèques", "https://www.e-cancer.fr"), saisie=unique("+Recherche de mutation EGFR", "Recherche de BCR-ABL", "Dosage de la NSE", "Typage HLA")))

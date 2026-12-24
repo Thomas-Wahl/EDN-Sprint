@@ -548,3 +548,24 @@ C(Carte("v71-317-15", "317-05", "medicaments", "La révolution des années 2000"
     "Classe",
     "L’allogreffe est devenue un recours exceptionnel.",
     ("Société française d’hématologie · Référentiel d’hématologie, item 317 Syndromes myéloprolifératifs", "https://sfh.hematologie.net"), saisie=unique("+Inhibiteur de tyrosine kinase", "Anticorps anti-CD20", "Inhibiteur du protéasome", "Agent hypométhylant")))
+C(Carte("v71-317-16", "317-03", "signes", "Un poids sous les côtes", "unique", 5,
+    "Leucémie myéloïde chronique : d’où vient la pesanteur de l’hypocondre gauche ?",
+    ["De la splénomégalie"],
+    ["Satiété précoce", "Palper en inspiration"],
+    "Origine",
+    "Elle régresse en quelques semaines sous imatinib.",
+    ("Société française d’hématologie · Référentiel d’hématologie, item 317 Syndromes myéloprolifératifs", "https://sfh.hematologie.net"), saisie=unique("+De la splénomégalie", "D’une ascite", "D’un infarctus rénal", "D’un ulcère")))
+C(Carte("v71-317-17", "317-03", "signes", "Un sang trop épais", "unique", 5,
+    "Polyglobulie de Vaquez : quel signe d’hyperviscosité le patient entend-il ?",
+    ["Acouphènes"],
+    ["Visage rouge", "Prurit à l’eau"],
+    "Signe",
+    "Céphalées, vertiges et troubles visuels complètent la liste.",
+    ("Société française d’hématologie · Référentiel d’hématologie, item 317 Syndromes myéloprolifératifs", "https://sfh.hematologie.net"), saisie=unique("+Acouphènes", "Souffle carotidien", "Craquement articulaire", "Borborygmes")))
+C(Carte("v71-317-18", "317-03", "medicaments", "Un traitement de base simple", "unique", 5,
+    "Vaquez du sujet jeune à faible risque : quelle association ?",
+    ["Saignées et aspirine"],
+    ["Hématocrite sous 45 %", "Pas de cytoréducteur"],
+    "Association",
+    "L’hydroxycarbamide s’ajoute après 60 ans ou après une thrombose.",
+    ("Société française d’hématologie · Référentiel d’hématologie, item 317 Syndromes myéloprolifératifs", "https://sfh.hematologie.net"), saisie=unique("+Saignées et aspirine", "Fer et héparine", "Corticoïde et clopidogrel", "Rituximab et plasmaphérèse")))

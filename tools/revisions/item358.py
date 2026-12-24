@@ -1146,3 +1146,10 @@ C(Carte("v71-358-42", "358-14", "prises-en-charge", "Un trou dans l’estomac", 
     "Geste",
     "Une collection sans symptôme se surveille.",
     ("IAP/APA evidence-based guidelines for the management of acute pancreatitis. Pancreatology 2013;13:e1-15", "https://doi.org/10.1016/j.pan.2013.07.063"), saisie=unique("+Drainage endoscopique", "Gastrectomie partielle", "Pancréatectomie totale", "Lavage péritonéal")))
+C(Carte("v71-358-43", "358-16", "maladies", "Un îlot emporté avec le reste", "unique", 7,
+    "Alcool, calcifications, stéatorrhée, puis glycémies à 3 g/L : quel type de diabète ?",
+    ["Pancréatoprive"],
+    ["Glucagon aussi absent", "Hypoglycémies brutales"],
+    "Type",
+    "L’insuline est presque toujours nécessaire.",
+    ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 358, pancréatite aiguë", "https://www.snfge.org"), saisie=unique("+Pancréatoprive", "Type 1 auto-immun", "MODY", "Lipoatrophique")))

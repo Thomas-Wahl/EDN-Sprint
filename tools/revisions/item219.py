@@ -1250,3 +1250,17 @@ C(Carte("v71-219-52", "219-14", "etiologies", "Un tour de taille et du fer", "un
     "Cause",
     "On corrige le mode de vie avant de parler de saignées.",
     ("HAS · Prise en charge de l’hémochromatose liée au gène HFE, 2005", "https://www.has-sante.fr"), saisie=unique("+Syndrome métabolique", "Hémochromatose HFE", "Anémie inflammatoire", "Porphyrie cutanée")))
+C(Carte("v71-219-53", "219-13", "etiologies", "Un biberon trop blanc", "unique", 6,
+    "Lait de vache avant un an : pourquoi l’anémie s’installe-t-elle ?",
+    ["Apports insuffisants en fer"],
+    ["Lait de croissance", "Diversification"],
+    "Cause",
+    "Un litre de lait de vache apporte moins de 0,5 mg de fer.",
+    ("Collège français des enseignants d’hématologie · Référentiel, item 219", "https://www.sfh.hematologie.net"), saisie=unique("+Apports insuffisants en fer", "Saignement digestif massif", "Hémolyse chronique", "Malabsorption des folates")))
+C(Carte("v71-219-54", "219-13", "imagerie", "Chercher le saignement", "unique", 6,
+    "Ferritine basse après la ménopause : quelles explorations ?",
+    ["Endoscopies digestives"],
+    ["Haut et bas", "Biopsies duodénales"],
+    "Explorations",
+    "Un cancer du côlon droit peut se cacher derrière.",
+    ("Collège français des enseignants d’hématologie · Référentiel, item 219", "https://www.sfh.hematologie.net"), saisie=unique("+Endoscopies digestives", "Scintigraphies osseuses", "Ponctions médullaires", "Radiographies thoraciques")))

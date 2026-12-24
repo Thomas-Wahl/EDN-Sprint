@@ -547,3 +547,10 @@ C(Carte("v71-284-19", "284-06", "seuils", "Un risque à dire", "unique", 6,
     "Probabilité",
     "Elle augmente avec la résection de grosses lésions.",
     ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 284 Colopathie fonctionnelle", "https://www.snfge.org"), saisie=unique("+Moins de 1 pour 1 000", "Environ 1 pour 10", "Environ 1 pour 100", "Environ 5 pour 100")))
+C(Carte("v71-284-20", "284-08", "prises-en-charge", "Une aide pour la tête et le ventre", "unique", 5,
+    "Syndrome de l’intestin irritable rebelle : quelle prise en charge non médicamenteuse ?",
+    ["Thérapies cognitivo-comportementales"],
+    ["Hypnose", "Axe cerveau-intestin"],
+    "Principe",
+    "On y recourt après l’échec des traitements de première ligne.",
+    ("SNFGE · Recommandations françaises sur la prise en charge du syndrome de l’intestin irritable, 2022", "https://www.snfge.org"), saisie=unique("+Thérapies cognitivo-comportementales", "Cure thermale annuelle", "Jeûne hebdomadaire", "Lavements quotidiens")))

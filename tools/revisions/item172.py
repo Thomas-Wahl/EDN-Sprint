@@ -739,3 +739,24 @@ C(Carte("v71-172-20", "172-10", "biologie", "La cellophane du réveil", "unique"
     "Moment",
     "La femelle pond la nuit sur les plis de l’anus.",
     ("ANOFEL · Parasitologie et mycologie médicales, parasitoses digestives", "https://anofel.net"), saisie=unique("+Le matin avant la toilette", "Le soir au coucher", "Après le bain", "Après une selle")))
+C(Carte("v71-172-21", "172-01", "maladies", "Un ruban adhésif au réveil", "unique", 7,
+    "Scotch-test anal du matin : quelle parasitose recherche-t-il ?",
+    ["Oxyurose"],
+    ["Prurit du soir", "Toute la famille"],
+    "Parasitose",
+    "On retraite deux semaines plus tard.",
+    ("ANOFEL · Parasitologie et mycologie médicales, parasitoses digestives", "https://anofel.net"), saisie=unique("+Oxyurose", "Ascaridiose", "Anguillulose", "Trichocéphalose")))
+C(Carte("v71-172-22", "172-01", "etiologies", "Une assiette à risque", "unique", 7,
+    "Ténia inerme : quelle habitude alimentaire en est la source ?",
+    ["Bœuf peu cuit"],
+    ["Niclosamide", "Anneaux dans les sous-vêtements"],
+    "Source",
+    "Le porc transmet Taenia solium, exceptionnel en France.",
+    ("ANOFEL · Parasitologie et mycologie médicales, parasitoses digestives", "https://anofel.net"), saisie=unique("+Bœuf peu cuit", "Porc fumé", "Poisson cru", "Cresson sauvage")))
+C(Carte("v71-172-23", "172-02", "medicaments", "Après le cresson", "unique", 7,
+    "Douve du foie : quel antiparasitaire prescrire ?",
+    ["Triclabendazole"],
+    ["Avis spécialisé", "Prise unique répétée"],
+    "Molécule",
+    "Le praziquantel, actif sur les autres trématodes, échoue ici.",
+    ("CMIT · E. Pilly, item 172 Parasitoses digestives", "https://www.infectiologie.com"), saisie=unique("+Triclabendazole", "Praziquantel", "Mébendazole", "Pyrantel")))

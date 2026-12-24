@@ -1518,3 +1518,38 @@ C(Carte("v71-290-53", "290-24", "sante-publique", "Pour qui sont ces invitations
     "Niveau",
     "Les personnes à risque élevé ont un suivi à part.",
     ("OMS · Principes et pratique du dépistage (Wilson et Jungner, 1968)", "https://www.who.int"), saisie=unique("+Risque moyen, sans symptôme", "Risque élevé, avec symptômes", "Risque nul, toute la vie", "Risque génétique, dès 20 ans")))
+C(Carte("v71-290-54", "290-03", "sante-publique", "Ce que l’on pourrait éviter", "unique", 4,
+    "Tabac, alcool, poids : quelle part des cancers pourrait ne pas survenir ?",
+    ["Environ 40 %"],
+    ["Tabac en premier", "Vaccin HPV"],
+    "Part",
+    "L’alcool vient au deuxième rang des facteurs.",
+    ("Santé publique France-Francim-HCL · Estimations nationales de l’incidence des cancers (2023)", "https://www.santepubliquefrance.fr"), saisie=unique("+Environ 40 %", "Environ 5 %", "Environ 90 %", "Environ 15 %")))
+C(Carte("v71-290-55", "290-05", "sante-publique", "Un pronostic qui s’améliore", "unique", 4,
+    "Cancer du sein en France : quelle survie nette à cinq ans ?",
+    ["Proche de 90 %"],
+    ["Dépistage", "Traitements ciblés"],
+    "Survie",
+    "Il reste pourtant la première cause de décès par cancer féminin.",
+    ("INCa · Panorama des cancers en France (2024)", "https://www.e-cancer.fr"), saisie=unique("+Proche de 90 %", "Proche de 50 %", "Proche de 25 %", "Proche de 65 %")))
+C(Carte("v71-290-56", "290-05", "sante-publique", "Chaque année en France", "unique", 5,
+    "Tumeur maligne du sein : combien de femmes l’apprennent chaque année ?",
+    ["≈ 60 000"],
+    ["Premier cancer féminin", "Registres"],
+    "Nombre",
+    "Un cas sur cinq survient avant 50 ans.",
+    ("INCa · Panorama des cancers en France (2024)", "https://www.e-cancer.fr"), saisie=unique("+≈ 60 000", "≈ 6 000", "≈ 200 000", "≈ 15 000")))
+C(Carte("v71-290-57", "290-07", "sante-publique", "Un cancer de l’âge mûr", "unique", 4,
+    "Tumeur maligne du côlon : vers quel âge médian la découvre-t-on ?",
+    ["Environ 70 ans"],
+    ["Test immunologique tous les deux ans", "Polypes lents"],
+    "Âge",
+    "Neuf cas sur dix surviennent après cinquante ans.",
+    ("INCa · Panorama des cancers en France (2024)", "https://www.e-cancer.fr"), saisie=unique("+Environ 70 ans", "Environ 45 ans", "Environ 55 ans", "Environ 85 ans")))
+C(Carte("v71-290-58", "290-06", "sante-publique", "Un classement masculin", "unique", 4,
+    "PSA et statistiques nationales : à quelle place se situe la prostate ?",
+    ["Premier"],
+    ["Près de 60 000 cas", "Usage du PSA"],
+    "Rang",
+    "L’incidence dépend beaucoup de l’usage du PSA.",
+    ("INCa · Panorama des cancers en France (2024)", "https://www.e-cancer.fr"), saisie=unique("+Premier", "Deuxième", "Troisième", "Cinquième")))

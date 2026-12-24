@@ -1346,3 +1346,17 @@ C(Carte("v71-302-56", "302-12", "seuils", "Le relais du premier ganglion", "uniq
     "Épaisseur",
     "Une ulcération abaisse le seuil.",
     ("AJCC Cancer Staging Manual, 8e édition · Mélanome", "https://doi.org/10.3322/caac.21409"), saisie=unique("+0,8 à 1 mm", "0,1 à 0,2 mm", "3 à 4 mm", "5 à 6 mm")))
+C(Carte("v71-302-57", "302-06", "prises-en-charge", "Une peau à revoir", "unique", 7,
+    "Carcinome spinocellulaire opéré : quel suivi dermatologique ?",
+    ["Annuelle, au moins 5 ans"],
+    ["Autoexamen", "Aires ganglionnaires"],
+    "Surveillance",
+    "Un tiers des malades fera une autre tumeur cutanée.",
+    ("INCa · Mélanome cutané, épidémiologie et prévention", "https://www.e-cancer.fr"), saisie=unique("+Annuelle, au moins 5 ans", "Aucune si marges saines", "Mensuelle, toute la vie", "Trimestrielle, pendant un an")))
+C(Carte("v71-302-58", "302-05", "maladies", "Une perle sur la peau", "unique", 7,
+    "Petite tumeur perlée négligée des années : quel risque de dissémination à distance ?",
+    ["Quasi nul"],
+    ["Destruction locale", "Aucun bilan d’extension"],
+    "Risque",
+    "Il peut détruire localement les os de la face.",
+    ("CEDEF · Collège des enseignants en dermatologie de France, item 302", "https://www.sfdermato.org"), saisie=unique("+Quasi nul", "Environ 20 %", "Environ 50 %", "Comparable au mélanome")))

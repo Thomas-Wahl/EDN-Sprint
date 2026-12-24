@@ -1522,3 +1522,17 @@ C(Carte("v71-353-70", "353-11", "signes", "Une humeur masquée", "unique", 6,
     "Masque",
     "Le veuvage récent augmente encore le risque.",
     ("Santé publique France · Suicides et tentatives de suicide", "https://www.santepubliquefrance.fr/maladies-et-traumatismes/sante-mentale/suicide-et-tentative-de-suicide"), saisie=unique("+Des plaintes somatiques", "Des achats compulsifs", "Des rires fréquents", "Des bouffées délirantes")))
+C(Carte("v71-353-71", "353-08", "scores", "Le dernier palier", "unique", 6,
+    "Urgence suicidaire élevée : comment est le passage à l’acte ?",
+    ["Planifié et imminent"],
+    ["Moyens à portée", "Ne pas laisser seul"],
+    "Description",
+    "L’hospitalisation est nécessaire, au besoin sans consentement.",
+    ("HAS · La crise suicidaire : reconnaître et prendre en charge", "https://www.has-sante.fr/jcms/c_271964/fr"), saisie=unique("+Planifié et imminent", "Évoqué sans scénario", "Reporté à plus tard", "Nié en entretien")))
+C(Carte("v71-353-72", "353-08", "prises-en-charge", "Un numéro pour les proches", "unique", 6,
+    "Crise suicidaire d’un proche : que peut faire l’entourage, jour et nuit ?",
+    ["Appeler le 3114"],
+    ["Gratuit et confidentiel", "Soignants formés"],
+    "Recours",
+    "Un geste en cours relève du 15.",
+    ("HAS · La crise suicidaire : reconnaître et prendre en charge", "https://www.has-sante.fr/jcms/c_271964/fr"), saisie=unique("+Appeler le 3114", "Appeler le 119", "Appeler le 3919", "Appeler le 116 117")))

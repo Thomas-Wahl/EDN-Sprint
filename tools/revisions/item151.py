@@ -2082,3 +2082,10 @@ C(Carte("v71-151-93", "151-12", "complications", "Une pupille qui parle", "uniqu
     "Complication",
     "L’antibiotique est donné avant l’imagerie.",
     ("SPILF · Méningites bactériennes aiguës communautaires", "https://recospilf.infectiologie.com/pathologie/neuromeningees/meningites-bacteriennes-aigues-communautaires-a-lexclusion-du-nouveau-ne/"), saisie=unique("+Un engagement", "Une uvéite", "Une hypoglycémie", "Une cataracte")))
+C(Carte("v71-151-94", "151-17", "medicaments", "Un virus de l’été", "unique", 6,
+    "Méningite à entérovirus confirmée par PCR : quel traitement ?",
+    ["Symptomatique"],
+    ["Paracétamol", "Guérison spontanée"],
+    "Traitement",
+    "Les antibiotiques débutés par prudence sont arrêtés.",
+    ("CMIT · Pilly étudiant, item 151", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-151-web.pdf"), saisie=unique("+Symptomatique", "Aciclovir", "Ceftriaxone", "Dexaméthasone")))

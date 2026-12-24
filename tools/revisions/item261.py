@@ -856,3 +856,17 @@ C(Carte("v71-261-26", "261-14", "biologie", "Deux chiffres à trois semaines", "
     "Évolution",
     "La biopsie rénale est alors urgente.",
     ("Collège universitaire des enseignants de néphrologie (CUEN) · Néphrologie, item 261 Néphropathies glomérulaires", "https://cuen.fr"), saisie=unique("+Créatininémie doublant en quelques semaines", "Créatininémie stable depuis des années", "Urée basse et isolée", "Kaliémie basse et fluctuante")))
+C(Carte("v71-261-27", "261-11", "biologie", "Un anticorps contre le podocyte", "unique", 4,
+    "GEM : dans quelle proportion des formes primitives les anti-PLA2R sont-ils trouvés ?",
+    ["70 % des formes primitives"],
+    ["Cible podocytaire", "Taux suivi"],
+    "Proportion",
+    "Leur absence fait chercher un cancer, un lupus ou un médicament.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Néphrologie, item 261 Néphropathies glomérulaires", "https://cuen.fr"), saisie=unique("+70 % des formes primitives", "10 % des formes primitives", "100 % des formes primitives", "30 % des formes primitives")))
+C(Carte("v71-261-28", "261-01", "mecanismes", "Une protéine qui disparaît", "unique", 7,
+    "GN aiguë post-infectieuse : que traduit un C3 bas ?",
+    ["Consommation du complément"],
+    ["Voie alterne", "Retour en huit semaines"],
+    "Mécanisme",
+    "Un C3 qui reste bas conduit à la biopsie.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Néphrologie, item 261 Néphropathies glomérulaires", "https://cuen.fr"), saisie=unique("+Consommation du complément", "Défaut de synthèse hépatique", "Fuite urinaire isolée", "Dilution plasmatique")))

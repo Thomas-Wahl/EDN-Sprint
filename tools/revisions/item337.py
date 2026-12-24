@@ -3259,3 +3259,10 @@ C(Carte("v71-337-163", "337-03", "sante-publique", "Un numéro ouvert la nuit", 
     "Service",
     "En cas de détresse vitale, on appelle le 15.",
     ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+Centre antipoison", "Agence régionale de santé", "Médecin du travail", "Laboratoire d’analyses")))
+C(Carte("v71-337-164", "337-10", "prises-en-charge", "Un coma à ne pas ventiler trop vite", "unique", 6,
+    "Intoxication avec coma hypoglycémique : quel geste précède l’intubation ?",
+    ["Le resucrage"],
+    ["Sulfamide en cause", "Réveil en minutes"],
+    "Geste",
+    "L’antidote ne dispense jamais de ventiler un malade en apnée.",
+    ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+Le resucrage", "Le lavage gastrique", "Le charbon activé", "La dialyse")))

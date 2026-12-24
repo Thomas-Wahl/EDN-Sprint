@@ -413,3 +413,10 @@ C(Carte("v71-001-11", "001-07", "sante-publique", "Un bien dans le mal", "unique
     "Action",
     "C’est une stratégie volontaire, à la différence d’un mécanisme de défense.",
     ("Collège des enseignants de sciences humaines et sociales en médecine · Référentiel, item 1 Relation médecin-malade", "https://www.cnfu-shs.fr"), saisie=unique("+Trouver un sens favorable", "Nier la maladie", "Chercher un coupable", "Attendre un miracle")))
+C(Carte("v71-001-12", "001-14", "prises-en-charge", "Un patient qui hoche la tête", "unique", 2,
+    "Communication avec le patient : quelle pratique aide à être compris ?",
+    ["Un langage clair, sans jargon"],
+    ["Faire reformuler", "Phrases courtes"],
+    "Pratique",
+    "S’asseoir à sa hauteur et baisser le bruit comptent aussi.",
+    ("Collège des enseignants de sciences humaines et sociales en médecine · Référentiel, item 1 Relation médecin-malade", "https://www.cnfu-shs.fr"), saisie=unique("+Un langage clair, sans jargon", "Un débit rapide et précis", "Un schéma en latin", "Un silence prolongé")))

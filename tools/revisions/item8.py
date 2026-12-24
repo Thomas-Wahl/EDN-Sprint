@@ -724,3 +724,10 @@ C(Carte("v71-008-37", "008-02", "mecanismes", "Un axe toujours allumé", "unique
     "Axe",
     "Il contribue au risque cardiovasculaire et métabolique.",
     ("Collège des enseignants de santé publique · Référentiel, item 8 Les discriminations", "https://www.cuesp.fr"), saisie=unique("+Corticotrope", "Thyréotrope", "Somatotrope", "Gonadotrope")))
+C(Carte("v71-008-38", "008-01", "sante-publique", "Une secrétaire trop sélective", "unique", 6,
+    "Discriminations en santé : quelle conduite d’un cabinet est sanctionnée ?",
+    ["Refuser un patient bénéficiaire de l’AME"],
+    ["Critère de ressources", "Ordre et assurance maladie"],
+    "Conduite",
+    "Le même principe protège les titulaires de la C2S.",
+    ("Code pénal, article 225-1 · Code de la santé publique, article L1110-3", "https://www.legifrance.gouv.fr"), saisie=unique("+Refuser un patient bénéficiaire de l’AME", "Fixer les rendez-vous par internet", "Limiter les visites à domicile", "Demander la carte Vitale")))

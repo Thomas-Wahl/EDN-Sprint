@@ -749,3 +749,24 @@ C(Carte("v71-191-19", "191-10", "medicaments", "Dents et rate absente", "unique"
     "Antibiotique",
     "Une fièvre impose une hospitalisation immédiate.",
     ("HCSP 2014 et calendrier vaccinal 2025 · Vaccination des personnes immunodéprimées ou aspléniques", "https://www.hcsp.fr"), saisie=unique("+Amoxicilline-acide clavulanique", "Gentamicine", "Vancomycine", "Fluconazole")))
+C(Carte("v71-191-20", "191-06", "prises-en-charge", "Un malade bien entouré", "unique", 6,
+    "Score MASCC à 24, aplasie brève : quelle modalité de soins proposer ?",
+    ["Traitement oral ambulatoire"],
+    ["Hôpital à moins d’une heure", "Contact quotidien"],
+    "Modalité",
+    "On réhospitalise si la fièvre dure plus de 48 heures.",
+    ("ECIL et IDSA 2010-2018 · Neutropénie fébrile : prise en charge empirique ; MASCC", "https://www.ecil-leukaemia.com"), saisie=unique("+Traitement oral ambulatoire", "Réanimation d’emblée", "Chambre stérile prolongée", "Surveillance sans antibiotique")))
+C(Carte("v71-191-21", "191-06", "medicaments", "Un malade gris et froid", "unique", 6,
+    "Aplasie fébrile avec marbrures : quelle antibiothérapie ?",
+    ["Large spectre IV immédiate"],
+    ["Aminoside associé", "Remplissage"],
+    "Antibiothérapie",
+    "Une bêta-lactamine active sur Pseudomonas est associée à l’amikacine.",
+    ("ECIL et IDSA 2010-2018 · Neutropénie fébrile : prise en charge empirique ; MASCC", "https://www.ecil-leukaemia.com"), saisie=unique("+Large spectre IV immédiate", "Orale à domicile", "Différée après cultures", "Ciblée sur les levures")))
+C(Carte("v71-191-22", "191-06", "medicaments", "Deux boîtes à emporter", "unique", 6,
+    "Fièvre d’aplasie traitée à domicile : quels deux antibiotiques ?",
+    ["Amoxicilline-clavulanate et ciprofloxacine"],
+    ["MASCC élevé", "Réévaluation à 48 heures"],
+    "Association",
+    "L’un couvre les cocci, l’autre Pseudomonas.",
+    ("ECIL et IDSA 2010-2018 · Neutropénie fébrile : prise en charge empirique ; MASCC", "https://www.ecil-leukaemia.com"), saisie=unique("+Amoxicilline-clavulanate et ciprofloxacine", "Métronidazole et cotrimoxazole", "Doxycycline et rifampicine", "Fosfomycine et nitrofurantoïne")))

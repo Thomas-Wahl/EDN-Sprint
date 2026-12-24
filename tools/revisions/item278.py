@@ -2445,3 +2445,24 @@ C(Carte("v71-278-130", "278-04", "medicaments", "La lumière et la bile", "uniqu
     "Résultat",
     "On cherche une atrésie des voies biliaires sans perdre de temps.",
     ("HAS · Ictère du nouveau-né, sortie de maternité", "https://www.has-sante.fr"), saisie=unique("+Inefficace, peau bronze", "Efficace, peau pâle", "Inefficace, peau bleue", "Efficace, brûlures fréquentes")))
+C(Carte("v71-278-131", "278-05", "signes", "Un teint de carotte", "unique", 6,
+    "Caroténodermie : quelle zone examiner en premier ?",
+    ["Paumes des mains"],
+    ["Couche cornée épaisse", "Conjonctives normales"],
+    "Zone",
+    "Les conjonctives restent blanches, contrairement à l’ictère.",
+    ("SNFGE · Référentiel de l’item ictère", "https://www.snfge.org/sites/www.snfge.org/files/SNFGE/Formation/dsn_cdu-hge_2022-decembre.pdf"), saisie=unique("+Paumes des mains", "Blanc des yeux", "Voile du palais", "Lit des ongles")))
+C(Carte("v71-278-132", "278-09", "maladies", "Une fatigue puis un teint jaune", "unique", 6,
+    "Prodromes grippaux puis ictère : quelle cause probable ?",
+    ["Hépatite virale aiguë"],
+    ["Transaminases à 50 fois la normale", "Arthralgies"],
+    "Cause",
+    "On surveille le TP à la recherche d’une forme grave.",
+    ("SNFGE · Référentiel de l’item ictère", "https://www.snfge.org/sites/www.snfge.org/files/SNFGE/Formation/dsn_cdu-hge_2022-decembre.pdf"), saisie=unique("+Hépatite virale aiguë", "Angiocholite", "Cancer de la tête du pancréas", "Maladie de Gilbert")))
+C(Carte("v71-278-133", "278-11", "prises-en-charge", "Un appel à ne pas retarder", "unique", 6,
+    "Insuffisance hépatique aiguë grave : qui contacter, à quel seuil ?",
+    ["Centre de transplantation, TP sous 50"],
+    ["Facteur V", "Encéphalopathie à guetter"],
+    "Contact et seuil",
+    "Attendre l’encéphalopathie fait perdre des chances.",
+    ("SNFGE · Référentiel de l’item ictère", "https://www.snfge.org/sites/www.snfge.org/files/SNFGE/Formation/dsn_cdu-hge_2022-decembre.pdf"), saisie=unique("+Centre de transplantation, TP sous 50", "Centre antipoison, ictère visible", "Bloc opératoire, coma profond", "Médecin traitant, ALAT doublées")))

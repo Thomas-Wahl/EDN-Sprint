@@ -594,3 +594,10 @@ C(Carte("v71-038-18", "038-01", "methodologie", "Fertile ou fécond", "unique", 
     "Preuve",
     "La fertilité est une capacité, la fécondité un résultat.",
     ("CNGOF · Gynécologie obstétrique, référentiel du Collège, item 38 Infertilité du couple ; recommandations 2010", "https://www.cngof.fr"), saisie=unique("+Avoir déjà obtenu une naissance", "Avoir un spermogramme normal", "Avoir des rapports réguliers", "Avoir une ovulation mensuelle")))
+C(Carte("v71-038-19", "038-04", "signes", "Une question sur le calendrier", "unique", 6,
+    "Couple infertile : quelle réponse sur les règles oriente vers les ovaires ?",
+    ["Cycles irréguliers"],
+    ["Hirsutisme", "Courbe de température plate"],
+    "Élément",
+    "Des cycles réguliers de 28 jours suggèrent une ovulation.",
+    ("CNGOF · Gynécologie obstétrique, référentiel du Collège, item 38 Infertilité du couple ; recommandations 2010", "https://www.cngof.fr"), saisie=unique("+Cycles irréguliers", "Règles douloureuses", "Règles à jour fixe", "Pertes blanches")))

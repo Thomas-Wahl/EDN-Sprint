@@ -1601,3 +1601,10 @@ C(Carte("v71-095-62", "095-07", "imagerie", "Le disque et la racine", "unique", 
     "Examen",
     "Elle est inutile dans les premières semaines sans gravité.",
     ("HAS · Prise en charge du patient présentant une lombalgie commune (2019)", "https://www.has-sante.fr"), saisie=unique("+IRM lombaire", "Radiographie standard", "Scintigraphie osseuse", "Électromyogramme")))
+C(Carte("v71-095-63", "095-18", "imagerie", "Un disque sans eau", "unique", 5,
+    "IRM lombaire : quel signal a un disque dégénératif ?",
+    ["Hyposignal T2"],
+    ["Perte d’eau", "Hauteur réduite"],
+    "Signal",
+    "L’aspect est fréquent sans aucune douleur.",
+    ("COFER · Collège français des enseignants en rhumatologie, référentiel", "https://www.rhumatologie.asso.fr"), saisie=unique("+Hyposignal T2", "Hypersignal T2", "Hypersignal T1", "Rehaussement annulaire")))

@@ -2608,3 +2608,24 @@ C(Carte("v71-152-124", "152-14", "prises-en-charge", "Savoir avant de tirer", "u
     "Raison",
     "Un sepsis impose l’antibiotique dès les prélèvements faits.",
     ("CMIT · Pilly étudiant, item 152", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-152-web.pdf"), saisie=unique("+Identifier le germe guide la molécule", "Laisser baisser la fièvre", "Réduire la taille des végétations", "Éviter une allergie")))
+C(Carte("v71-152-125", "152-04", "germes", "Des flacons gardés longtemps", "unique", 6,
+    "Endocardites infectieuses : quelle particularité de culture ont les agents HACEK ?",
+    ["Elles poussent lentement"],
+    ["Flore de la bouche", "Incubation prolongée"],
+    "Particularité",
+    "Prévenir le laboratoire fait prolonger les cultures.",
+    ("CMIT · Pilly étudiant, item 152", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-152-web.pdf"), saisie=unique("+Elles poussent lentement", "Elles exigent un milieu acide", "Elles meurent à 37 °C", "Elles colorent le flacon")))
+C(Carte("v71-152-126", "152-14", "prises-en-charge", "Sans attendre le laboratoire", "unique", 6,
+    "Endocardite suspectée, malade stable : dans quel cas débuter l’antibiothérapie d’emblée ?",
+    ["Échographie évocatrice, forte suspicion"],
+    ["Hémocultures prélevées", "Végétation"],
+    "Situation",
+    "Le sepsis et la chirurgie urgente sont les autres raisons.",
+    ("CMIT · Pilly étudiant, item 152", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-152-web.pdf"), saisie=unique("+Échographie évocatrice, forte suspicion", "Souffle ancien isolé", "Fièvre depuis deux jours", "Vitesse de sédimentation haute")))
+C(Carte("v71-152-127", "152-14", "prises-en-charge", "Quand on n’attend pas", "unique", 6,
+    "Suspicion d’endocardite : quelle situation impose une antibiothérapie immédiate ?",
+    ["Un choc septique"],
+    ["Deux hémocultures rapprochées", "Réanimation"],
+    "Situation",
+    "Hors urgence, on multiplie les prélèvements avant de traiter.",
+    ("CMIT · Pilly étudiant, item 152", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-152-web.pdf"), saisie=unique("+Un choc septique", "Un souffle ancien", "Une fièvre isolée", "Un purpura des jambes")))

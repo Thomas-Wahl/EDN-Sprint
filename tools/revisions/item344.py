@@ -1336,3 +1336,17 @@ C(Carte("v71-344-65", "344-07", "seuils", "Le mètre ruban", "unique", 6,
     "Hauteur",
     "La règle vaut du 4e au 7e mois.",
     ("CNGOF · Référentiel de gynécologie-obstétrique", "https://www.cngof.fr"), saisie=unique("+24 cm", "12 cm", "18 cm", "34 cm")))
+C(Carte("v71-344-66", "344-01", "scores", "Sans protéines dans les urines", "unique", 6,
+    "Pré-éclampsie selon l’ISSHP : quelle atteinte peut remplacer la protéinurie ?",
+    ["Une dysfonction placentaire"],
+    ["Retard de croissance", "Doppler"],
+    "Atteinte",
+    "Foie, rein, plaquettes et cerveau maternels comptent aussi.",
+    ("SFAR-CNGOF 2020 · Prise en charge de la pré-éclampsie", "https://www.cngof.fr"), saisie=unique("+Une dysfonction placentaire", "Une anémie ferriprive", "Un diabète gestationnel", "Une cystite")))
+C(Carte("v71-344-67", "344-08", "medicaments", "Un sel qui protège", "unique", 6,
+    "Convulsions du péripartum : quelle quantité initiale de MgSO4 IV ?",
+    ["4 g"],
+    ["Vingt minutes", "1 g par heure ensuite"],
+    "Quantité",
+    "Les réflexes rotuliens et la respiration se surveillent.",
+    ("SFAR-CNGOF 2020 · Prise en charge de la pré-éclampsie", "https://www.cngof.fr"), saisie=unique("+4 g", "0,4 g", "10 g", "20 g")))

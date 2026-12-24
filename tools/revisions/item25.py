@@ -1531,3 +1531,10 @@ C(Carte("v71-025-71", "025-03", "etiologies", "Le passé compte", "unique", 2,
     "Antécédent",
     "Une infection à Chlamydia abîme aussi la trompe.",
     ("CNGOF · Recommandations Grossesse extra-utérine (2016)", "https://www.cngof.fr"), saisie=unique("+Une chirurgie tubaire", "Une chirurgie thyroïdienne", "Une chirurgie du genou", "Une appendicectomie simple ancienne")))
+C(Carte("v71-025-72", "025-12", "medicaments", "Une injection à ne pas oublier", "unique", 6,
+    "Trompe rompue ou méthotrexate chez une femme O négatif : quelle mesure associée à la GEU ?",
+    ["Immunoglobulines anti-D"],
+    ["Dans les 72 heures", "Grossesses futures"],
+    "Mesure",
+    "Une échographie précoce est prévue à la grossesse suivante.",
+    ("CNGOF · Recommandations Grossesse extra-utérine (2016)", "https://www.cngof.fr"), saisie=unique("+Immunoglobulines anti-D", "Transfusion de plaquettes", "Fer injectable", "Progestérone vaginale")))

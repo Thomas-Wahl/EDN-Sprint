@@ -1184,3 +1184,17 @@ C(Carte("v71-168-50", "168-14", "medicaments", "Avant le résultat du laboratoir
     "Antiviral",
     "Le retard de traitement aggrave les séquelles.",
     ("CMIT · E. Pilly, ECN Pilly, item 168", "https://www.infectiologie.com"), saisie=unique("+Aciclovir IV", "Ganciclovir IV", "Oseltamivir", "Ribavirine")))
+C(Carte("v71-168-51", "168-09", "signes", "Le calendrier d’une séquelle", "unique", 6,
+    "Zona cicatrisé : quand parler d’algie post-zostérienne ?",
+    ["Douleur persistant plus de 3 mois"],
+    ["Âge élevé", "Allodynie"],
+    "Critère",
+    "Amitriptyline, gabapentine et lidocaïne locale sont utiles.",
+    ("CMIT · E. Pilly, ECN Pilly, item 168", "https://www.infectiologie.com"), saisie=unique("+Douleur persistant plus de 3 mois", "Douleur présente avant l’éruption", "Douleur finissant avec les croûtes", "Douleur réveillée au froid seul")))
+C(Carte("v71-168-52", "168-17", "medicaments", "Des cristaux à éviter", "unique", 5,
+    "Encéphalite herpétique : quelles précautions rénales avec l’antiviral intraveineux ?",
+    ["Hydratation et perfusion lente"],
+    ["Une heure par dose", "Créatinine suivie"],
+    "Précautions",
+    "La posologie s’adapte à la clairance.",
+    ("CMIT · E. Pilly, ECN Pilly, item 168", "https://www.infectiologie.com"), saisie=unique("+Hydratation et perfusion lente", "Furosémide et bolus rapide", "Restriction hydrique et bolus", "Alcalinisation et dose doublée")))

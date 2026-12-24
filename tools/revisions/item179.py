@@ -383,3 +383,17 @@ C(Carte("v71-179-07", "179-11", "seuils", "Un échantillon au froid", "unique", 
     "Durée",
     "Il sert à l’enquête en cas de toxi-infection.",
     ("Santé publique France · Toxi-infections alimentaires collectives", "https://www.santepubliquefrance.fr"), saisie=unique("+5 jours", "12 heures", "24 heures", "30 jours")))
+C(Carte("v71-179-08", "179-07", "germes", "Une épidémie d’hiver", "unique", 7,
+    "Épidémie digestive hivernale en maison de retraite : quel virus ?",
+    ["Norovirus"],
+    ["Incubation d’un jour", "Très contagieux"],
+    "Virus",
+    "L’eau et le savon valent mieux que le gel hydroalcoolique.",
+    ("Santé publique France · Toxi-infections alimentaires collectives", "https://www.santepubliquefrance.fr"), saisie=unique("+Norovirus", "Hantavirus", "Parvovirus B19", "Virus West Nile")))
+C(Carte("v71-179-09", "179-08", "germes", "Une mayonnaise maison", "unique", 4,
+    "Œufs crus et repas collectif : quelle bactérie redouter ?",
+    ["Salmonella"],
+    ["Fièvre", "Douze à trente-six heures"],
+    "Bactérie",
+    "La déclaration à l’ARS est obligatoire dès deux cas groupés.",
+    ("Santé publique France · Toxi-infections alimentaires collectives", "https://www.santepubliquefrance.fr"), saisie=unique("+Salmonella", "Clostridium botulinum", "Vibrio vulnificus", "Legionella")))

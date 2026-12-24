@@ -1077,3 +1077,10 @@ C(Carte("v71-301-42", "301-14", "imagerie", "Profond ou superficiel", "unique", 
     "Examen",
     "L’IRM est meilleure pour les tumeurs plus avancées.",
     ("SNFGE · Thésaurus national de cancérologie digestive, cancer du côlon et du rectum", "https://www.snfge.org/tncd"), saisie=unique("+Écho-endoscopie rectale", "Lavement baryté", "TEP-scanner", "Échographie abdominale")))
+C(Carte("v71-301-43", "301-09", "prises-en-charge", "Une histoire de famille", "unique", 6,
+    "Un parent au premier degré atteint à 60 ans : quelle surveillance du côlon ?",
+    ["Coloscopie dès 45 ans"],
+    ["Tous les cinq ans", "Hors dépistage organisé"],
+    "Surveillance",
+    "On avance l’âge si le cas index était plus jeune.",
+    ("INCa · Dépistage organisé du cancer colorectal ; panorama des cancers en France", "https://www.e-cancer.fr"), saisie=unique("+Coloscopie dès 45 ans", "Test immunologique dès 40 ans", "Coloscopie dès 25 ans", "Coloscanner dès 70 ans")))

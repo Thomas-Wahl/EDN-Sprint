@@ -1193,3 +1193,10 @@ C(Carte("v71-241-46", "241-09", "sante-publique", "Une boule qui inquiète", "un
     "Tranches",
     "La croissance rapide pèse aussi dans la balance.",
     ("SFE-AFCE-SFMN · Consensus sur la prise en charge des nodules thyroïdiens, Ann Endocrinol 2022", "https://doi.org/10.1016/j.ando.2022.10.001"), saisie=unique("+< 16 ans ou > 65", "25 à 35 ans", "35 à 45 ans", "45 à 55 ans")))
+C(Carte("v71-241-47", "241-13", "biologie", "Une chirurgie du cou", "unique", 5,
+    "Crampes des mains après ablation de la thyroïde : quel dosage ?",
+    ["Calcium"],
+    ["Parathyroïdes", "Signe de Trousseau"],
+    "Dosage",
+    "On dose aussi la PTH le soir même.",
+    ("SFE-AFCE-SFMN · Consensus sur la prise en charge des nodules thyroïdiens, Ann Endocrinol 2022", "https://doi.org/10.1016/j.ando.2022.10.001"), saisie=unique("+Calcium", "Sodium", "Fer", "Lithium")))

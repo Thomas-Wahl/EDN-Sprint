@@ -2147,3 +2147,10 @@ C(Carte("v71-279-118", "279-05", "seuils", "Rassurer par l’élasticité", "uni
     "Seuil",
     "On compte par paliers : 10, 15, 20, 25 kPa.",
     ("Baveno VII · Hypertension portale", "https://doi.org/10.1016/j.jhep.2021.12.022"), saisie=unique("+10 kPa", "25 kPa", "40 kPa", "75 kPa")))
+C(Carte("v71-279-119", "279-12", "prises-en-charge", "Une assiette en question", "unique", 7,
+    "Cirrhose décompensée : quelle consigne sur la viande et les laitages ?",
+    ["Apport maintenu"],
+    ["Sarcopénie", "Collation du soir"],
+    "Consigne",
+    "La cible est de 1,2 à 1,5 g/kg/j de protéines.",
+    ("EASL 2018 · Cirrhose décompensée", "https://doi.org/10.1016/j.jhep.2018.03.024"), saisie=unique("+Apport maintenu", "Suppression totale", "Une fois par semaine", "Réservé au matin")))

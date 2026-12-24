@@ -2340,3 +2340,17 @@ C(Carte("v71-161-130", "161-07", "seuils", "Une urine à traiter", "unique", 8,
     "Moment",
     "On l’arrête après le geste, au retrait de la sonde.",
     ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+48 heures avant", "Au moment du geste", "Dix jours avant", "Le lendemain du geste")))
+C(Carte("v71-161-131", "161-02", "germes", "Trop de résistances pour parier", "unique", 6,
+    "Cystite à E. coli : quel taux de résistance écarte l’amoxicilline-acide clavulanique en probabiliste ?",
+    ["20 à 25 %"],
+    ["Souches de ville", "Antibiogramme"],
+    "Taux",
+    "Au-delà de 20 %, une molécule n’est plus donnée à l’aveugle.",
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+20 à 25 %", "2 à 5 %", "45 à 50 %", "70 à 75 %")))
+C(Carte("v71-161-132", "161-02", "germes", "Un sachet suffit", "unique", 6,
+    "Résistance des E. coli urinaires communautaires : quelle molécule y échappe largement ?",
+    ["La fosfomycine"],
+    ["Prise unique", "Cystite simple"],
+    "Molécule",
+    "Elle ne traite ni la pyélonéphrite ni la prostatite.",
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+La fosfomycine", "L’amoxicilline", "Le cotrimoxazole", "La ciprofloxacine")))

@@ -934,3 +934,24 @@ C(Carte("v71-211-38", "211-08", "signes", "Devant plutôt que derrière", "uniqu
     "Siège",
     "Au mollet, on pense à l’érythème induré de Bazin.",
     ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 211, sarcoïdose", "https://cep.splf.fr"), saisie=unique("+Aux faces d’extension des jambes", "Aux paumes", "Au cuir chevelu", "Aux plis inguinaux")))
+C(Carte("v71-211-39", "211-04", "biologie", "Un diagnostic par élimination", "unique", 6,
+    "Diagnostic de sarcoïdose : que faut-il exclure devant les nodules épithélioïdes ?",
+    ["Les autres granulomatoses"],
+    ["Tuberculose et béryllium", "Biopsie"],
+    "À exclure",
+    "L’enzyme de conversion élevée ne suffit pas.",
+    ("HAS · PNDS sarcoïdose, 2019", "https://www.has-sante.fr"), saisie=unique("+Les autres granulomatoses", "Les autres anémies", "Les autres arthrites", "Les autres bronchites")))
+C(Carte("v71-211-40", "211-11", "complications", "Trop tard pour guérir", "unique", 5,
+    "Sarcoïdose pulmonaire : quelle évolution est irréversible ?",
+    ["Fibrose"],
+    ["Rétraction vers le haut", "Hypertension pulmonaire"],
+    "Évolution",
+    "Les corticoïdes n’y changent plus rien.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 211, sarcoïdose", "https://cep.splf.fr"), saisie=unique("+Fibrose", "Adénopathie", "Micronodulation", "Alvéolite")))
+C(Carte("v71-211-41", "211-11", "imagerie", "Un cliché et des chevilles", "unique", 4,
+    "Syndrome de Löfgren, stade I : quel aspect radiologique ?",
+    ["Adénopathies hilaires seules"],
+    ["Bilatérales et symétriques", "Poumons clairs"],
+    "Aspect",
+    "Ce stade guérit seul dans la majorité des cas.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 211, sarcoïdose", "https://cep.splf.fr"), saisie=unique("+Adénopathies hilaires seules", "Cliché normal", "Parenchyme seul atteint", "Fibrose rétractile")))

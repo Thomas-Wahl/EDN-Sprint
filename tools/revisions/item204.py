@@ -809,3 +809,10 @@ C(Carte("v71-204-35", "204-06", "imagerie", "La première image", "unique", 5,
     "Imagerie",
     "Un cliché normal n’exclut pas une cause bronchique.",
     ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 204 Toux", "https://www.splf.fr"), saisie=unique("+Radiographie thoracique", "Scanner cérébral", "Échographie cervicale", "TEP-scanner")))
+C(Carte("v71-204-36", "204-03", "signes", "Un nourrisson qui bleuit", "unique", 6,
+    "Toux du nourrisson : quelle forme est un signe de gravité ?",
+    ["La quinte asphyxiante"],
+    ["Apnée", "Avant trois mois"],
+    "Forme",
+    "Elle fait évoquer une coqueluche et hospitaliser.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 204 Toux", "https://www.splf.fr"), saisie=unique("+La quinte asphyxiante", "La toux matinale grasse", "La toux du coucher", "La toux après le bain")))

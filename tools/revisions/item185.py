@@ -614,3 +614,17 @@ C(Carte("v71-185-19", "185-01", "mecanismes", "Au-delà du foyer", "unique", 2,
     "Signification",
     "Elle ne dit rien de la cause.",
     ("Collège français des enseignants en rhumatologie (COFER) et en médecine interne · Référentiel, item 185 Réaction inflammatoire", "https://www.lecofer.org"), saisie=unique("+Une composante systémique", "Une guérison acquise", "Une allergie", "Une tumeur cachée")))
+C(Carte("v71-185-20", "185-10", "complications", "Des dépôts silencieux", "unique", 7,
+    "Amylose AA d’une vieille polyarthrite : quel organe fait le pronostic ?",
+    ["Rein"],
+    ["Bandelette urinaire", "Rouge Congo"],
+    "Organe",
+    "Un syndrome néphrotique révèle souvent la maladie.",
+    ("Collège français des enseignants en rhumatologie (COFER) et en médecine interne · Référentiel, item 185 Réaction inflammatoire", "https://www.lecofer.org"), saisie=unique("+Rein", "Poumon", "Thyroïde", "Peau")))
+C(Carte("v71-185-21", "185-06", "biologie", "Deux tubes à comparer", "unique", 7,
+    "CRP répétée au début d’une infection : quel temps de doublement ?",
+    ["≈ 8 heures"],
+    ["Foie", "Interleukine 6"],
+    "Durée",
+    "Elle culmine vers la 48e heure.",
+    ("Collège français des enseignants en rhumatologie (COFER) et en médecine interne · Référentiel, item 185 Réaction inflammatoire", "https://www.lecofer.org"), saisie=unique("+≈ 8 heures", "≈ 30 minutes", "≈ 3 jours", "≈ 1 heure")))

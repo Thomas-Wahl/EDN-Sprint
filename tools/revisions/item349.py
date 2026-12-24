@@ -1097,3 +1097,10 @@ C(Carte("v71-349-45", "349-08", "prises-en-charge", "Un bouquet au bout du doigt
     "Interdit",
     "Le contenu des vésicules n’est pas du pus.",
     ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 349", "https://www.sofcot.fr"), saisie=unique("+Inciser", "Couvrir", "Laver", "Anesthésier")))
+C(Carte("v71-349-46", "349-13", "prises-en-charge", "Une piqûre au doigt", "unique", 6,
+    "Gaine synoviale infectée d’un fléchisseur : de quel traitement relève-t-elle ?",
+    ["D’une chirurgie urgente"],
+    ["Lavage au cathéter", "Rééducation précoce"],
+    "Traitement",
+    "Les AINS sont à éviter.",
+    ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 349", "https://www.sofcot.fr"), saisie=unique("+D’une chirurgie urgente", "D’une infiltration", "D’une attelle seule", "D’un antifongique")))

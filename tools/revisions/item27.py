@@ -1424,3 +1424,10 @@ C(Carte("v71-027-25", "027-41", "sante-publique", "Un temps pour parler", "uniqu
     "Moment",
     "Il est distinct des sept consultations prénatales.",
     ("HAS · Suivi et orientation des femmes enceintes en fonction des situations à risque identifiées (2016)", "https://www.has-sante.fr"), saisie=unique("+Au 4e mois", "Au 6e mois", "Au 7e mois", "Au 9e mois")))
+C(Carte("v71-027-26", "027-39", "signes", "Un visage à reconnaître", "unique", 7,
+    "Syndrome d’alcoolisation fœtale : comment est la lèvre supérieure ?",
+    ["Fine, sillon effacé"],
+    ["Fentes palpébrales étroites", "Petite tête"],
+    "Aspect",
+    "Croissance et développement sont aussi touchés.",
+    ("HAS · Suivi et orientation des femmes enceintes en fonction des situations à risque identifiées (2016)", "https://www.has-sante.fr"), saisie=unique("+Fine, sillon effacé", "Épaisse, éversée", "Fendue, gencive ouverte", "Courte, dent visible")))

@@ -496,3 +496,10 @@ C(Carte("v71-282-27", "282-01", "maladies", "Des îlots de muqueuse saine", "uni
     "Maladie",
     "Le rectum est souvent épargné.",
     ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 282 MICI", "https://www.snfge.org"), saisie=unique("+Maladie de Crohn", "Rectocolite hémorragique", "Colite collagène", "Colite ischémique")))
+C(Carte("v71-282-28", "282-02", "signes", "Un coin de l’intestin", "unique", 7,
+    "Crohn : quelle zone atteindre à la coloscopie, au-delà du cæcum ?",
+    ["Iléon terminal"],
+    ["Valvule de Bauhin", "Vitamine B12"],
+    "Zone",
+    "Une atteinte étendue compromet l’absorption de la vitamine B12.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 282 MICI", "https://www.snfge.org"), saisie=unique("+Iléon terminal", "Jéjunum", "Duodénum", "Papille")))

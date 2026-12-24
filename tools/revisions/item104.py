@@ -1889,3 +1889,10 @@ C(Carte("v71-104-86", "104-12", "prises-en-charge", "Avant la perfusion", "uniqu
     "Préalable",
     "La fièvre réveille d’anciens symptômes sans nouvelle lésion.",
     ("HAS · Guide ALD sclérose en plaques", "https://www.has-sante.fr"), saisie=unique("+Chercher une infection", "Refaire l’IRM", "Changer le traitement de fond", "Doser les anti-AQP4")))
+C(Carte("v71-104-87", "104-18", "signes", "Une lampe qui passe d’un œil à l’autre", "unique", 6,
+    "Baisse visuelle aiguë, fond d’œil normal : quel signe attendre à la lampe ?",
+    ["Déficit pupillaire afférent relatif"],
+    ["Éclairement alterné", "Nerf optique"],
+    "Signe",
+    "On l’appelle aussi signe de Marcus Gunn.",
+    ("Collège des ophtalmologistes universitaires · Neuropathie optique", "https://www.sfo-online.fr"), saisie=unique("+Déficit pupillaire afférent relatif", "Myosis bilatéral serré", "Mydriase fixe bilatérale", "Anisocorie à l’obscurité")))

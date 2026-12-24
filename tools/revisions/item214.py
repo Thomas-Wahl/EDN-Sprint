@@ -1574,3 +1574,31 @@ C(Carte("v71-214-69", "214-03", "signes", "Du sang dans une articulation", "uniq
     "Maladie",
     "Les plaquettes basses saignent aux muqueuses et à la peau.",
     ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+Une hémophilie", "Une leucémie", "Une drépanocytose", "Une cirrhose")))
+C(Carte("v71-214-70", "214-10", "mecanismes", "D’autres lignées touchées", "unique", 6,
+    "Thrombopénie : vers quoi orientent d’autres cytopénies ?",
+    ["Une cause centrale"],
+    ["Myélogramme", "Blastes à chercher"],
+    "Orientation",
+    "L’hypersplénisme peut aussi toucher plusieurs lignées.",
+    ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+Une cause centrale", "Un artefact de tube", "Une cause médicamenteuse bénigne", "Un purpura immunologique")))
+C(Carte("v71-214-71", "214-01", "biologie", "Un tube trompeur", "unique", 6,
+    "Thrombopénie de découverte fortuite : que recherche le frottis ?",
+    ["Des agrégats"],
+    ["EDTA", "Tube citraté ensuite"],
+    "Recherche",
+    "On confirme par un prélèvement sur citrate.",
+    ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+Des agrégats", "Des cristaux", "Des parasites", "Des levures")))
+C(Carte("v71-214-72", "214-03", "signes", "Une plainte à ne pas banaliser", "unique", 6,
+    "Thrombopénie : quel signe de gravité fait craindre un saignement cérébral ?",
+    ["Céphalées inhabituelles"],
+    ["Fond d’œil", "Scanner sans injection"],
+    "Signe",
+    "Bulles buccales et hémorragies rétiniennes comptent aussi.",
+    ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+Céphalées inhabituelles", "Règles prolongées", "Ecchymoses des jambes", "Gencives sensibles")))
+C(Carte("v71-214-73", "214-09", "etiologies", "Une cause qui se corrige", "unique", 6,
+    "Thrombopénie centrale : quelle cause se corrige par de simples injections ?",
+    ["Carence en vitamine B12"],
+    ["Macrocytose", "Moelle bleue"],
+    "Cause",
+    "Les plaquettes remontent en une à deux semaines.",
+    ("GFHT · Thrombopénie induite par l’héparine", "https://site.geht.org"), saisie=unique("+Carence en vitamine B12", "Aplasie médullaire", "Leucémie aiguë", "Envahissement métastatique")))

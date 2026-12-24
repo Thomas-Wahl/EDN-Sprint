@@ -2108,3 +2108,24 @@ C(Carte("v71-213-120", "213-08", "signes", "L’habitude du manque", "unique", 6
     "Mode",
     "Une coronaropathie change tout, même à 9 g/dL.",
     ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+Une anémie chronique", "Une anémie aiguë", "Une anémie postopératoire", "Une anémie du choc")))
+C(Carte("v71-213-121", "213-08", "signes", "Un signe qui tranche", "unique", 6,
+    "Hémolyse aiguë grave ou hémorragie : quel signe visible départage ?",
+    ["Urines rouge porto"],
+    ["Hémoglobinurie", "Douleurs lombaires"],
+    "Signe",
+    "L’haptoglobine s’effondre dans le même temps.",
+    ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+Urines rouge porto", "Pâleur des conjonctives", "Pouls rapide", "Peau froide")))
+C(Carte("v71-213-122", "213-06", "prises-en-charge", "Une règle qui plie", "unique", 6,
+    "Globules rouges en urgence vitale immédiate : quelle entorse est permise ?",
+    ["Transfuser sans RAI"],
+    ["CGR O", "Tube prélevé avant la poche"],
+    "Entorse",
+    "Le tube part quand même, le résultat suivra.",
+    ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+Transfuser sans RAI", "Transfuser sans traçabilité", "Transfuser le sang d’un proche", "Transfuser sans contrôle au lit")))
+C(Carte("v71-213-123", "213-06", "prises-en-charge", "Vingt minutes devant soi", "unique", 6,
+    "Urgence vitale (< 30 min), deux déterminations valides : quels CGR délivrer ?",
+    ["CGR isogroupes, groupe connu"],
+    ["RAI en cours", "EFS prévenu"],
+    "Produit",
+    "Le résultat de la RAI est transmis dès que possible.",
+    ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+CGR isogroupes, groupe connu", "CGR AB d’emblée", "CGR congelés", "CGR O dans tous les cas")))

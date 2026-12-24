@@ -934,3 +934,17 @@ C(Carte("v71-336-28", "336-10", "imagerie", "Le tronc sur l’image", "unique", 
     "Imagerie",
     "Le scanner est peu sensible dans la fosse postérieure.",
     ("Collège des enseignants de neurologie · Référentiel, item 336 Coma non traumatique", "https://www.cen-neurologie.fr"), saisie=unique("+IRM avec séquence de diffusion", "Radiographie du crâne", "Échographie transfontanellaire", "Scintigraphie cérébrale")))
+C(Carte("v71-336-29", "336-01", "scores", "La main monte au cou", "unique", 7,
+    "Glasgow : la main chasse le stimulus, quel score moteur ?",
+    ["5"],
+    ["Franchit la ligne médiane", "Côté le meilleur"],
+    "Score",
+    "Un simple retrait vaut un point de moins.",
+    ("Collège des enseignants de neurologie · Référentiel, item 336 Coma non traumatique", "https://www.cen-neurologie.fr"), saisie=unique("+5", "3", "4", "6")))
+C(Carte("v71-336-30", "336-01", "signes", "Bras tendus vers l’intérieur", "unique", 7,
+    "Extension et rotation interne des membres à la douleur : quelle posture ?",
+    ["Décérébration"],
+    ["M2", "Lésion sous le noyau rouge"],
+    "Posture",
+    "Le pronostic est plus sombre que celui d’une réponse en flexion.",
+    ("Collège des enseignants de neurologie · Référentiel, item 336 Coma non traumatique", "https://www.cen-neurologie.fr"), saisie=unique("+Décérébration", "Décortication", "Chien de fusil", "Catalepsie")))

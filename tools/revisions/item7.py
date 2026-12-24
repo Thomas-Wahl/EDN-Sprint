@@ -778,3 +778,17 @@ C(Carte("v71-007-29", "007-04", "sante-publique", "Protégé mais pas muet", "un
     "Devenir",
     "Le protecteur est informé lui aussi, sans remplacer le patient.",
     ("Code de la santé publique · Loi du 4 mars 2002 relative aux droits des malades ; articles L.1110-1 à L.1111-11", "https://www.legifrance.gouv.fr"), saisie=unique("+Il le garde, de façon adaptée", "Il passe à la famille", "Il revient au seul tuteur", "Il s’éteint, sauf urgence")))
+C(Carte("v71-007-30", "007-08", "sante-publique", "Décider n’est pas marcher", "unique", 4,
+    "Autonomie d’une personne dépendante : quel droit fonde-t-elle ?",
+    ["Le consentement aux soins"],
+    ["Information adaptée", "Capacité de choisir"],
+    "Droit",
+    "Être aidé pour s’habiller n’empêche pas de choisir.",
+    ("Collège des enseignants de médecine légale et de santé publique · Item 7, droits du patient", "https://www.uness.fr"), saisie=unique("+Le consentement aux soins", "L’allocation logement", "La mise sous tutelle", "Le placement d’office")))
+C(Carte("v71-007-31", "007-10", "sante-publique", "Un papier en règle", "unique", 5,
+    "Directives anticipées : quelles conditions de forme les rendent valables ?",
+    ["Datées et signées"],
+    ["Papier libre accepté", "Sans limite de durée"],
+    "Forme",
+    "Nom, prénom, date et lieu de naissance y figurent.",
+    ("Code de la santé publique · Loi du 4 mars 2002 relative aux droits des malades ; articles L.1110-1 à L.1111-11", "https://www.legifrance.gouv.fr"), saisie=unique("+Datées et signées", "Tapées et tamponnées", "Lues et enregistrées", "Validées et facturées")))

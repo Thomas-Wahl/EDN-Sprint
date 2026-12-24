@@ -772,3 +772,10 @@ C(Carte("v71-347-24", "347-02", "etiologies", "Au réveil de l’anesthésie", "
     "Contexte",
     "Douleur, alitement et médicaments s’y additionnent.",
     ("AFU · Recommandations sur la prise en charge de la rétention aiguë d’urine", "https://www.urofrance.org"), saisie=unique("+Un stress post-opératoire", "Un jeûne avant une prise de sang", "Un séjour en maternité sans travail", "Une consultation")))
+C(Carte("v71-347-25", "347-09", "signes", "Un globe et une sonde", "unique", 6,
+    "Rétention aiguë d’urine : quel signe général fait craindre une prostatite ?",
+    ["Fièvre"],
+    ["Hémocultures", "Cathéter sus-pubien"],
+    "Signe",
+    "Le sondage par l’urètre est alors à éviter.",
+    ("Collège français des urologues (CFU) · Référentiel d’urologie, item 347 Rétention aiguë d’urine", "https://www.urofrance.org"), saisie=unique("+Fièvre", "Soif", "Pâleur", "Hoquet")))

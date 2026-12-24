@@ -733,3 +733,10 @@ C(Carte("v71-208-23", "208-11", "seuils", "Pas sur un seul chiffre", "unique", 7
     "Preuve",
     "Entre 56 et 59 mmHg, il faut un retentissement.",
     ("Collège des enseignants de pneumologie (CEP) · Référentiel de pneumologie, item 208 Insuffisance respiratoire chronique", "https://cep.splf.fr"), saisie=unique("+2, à 3 semaines d’écart", "1, pendant l’exacerbation", "5, sur la même journée", "10, sur une année")))
+C(Carte("v71-208-24", "208-08", "mecanismes", "Des chevilles gonflées au long cours", "unique", 7,
+    "Œdèmes de l’insuffisant respiratoire : l’excès de quel gaz retient le sodium ?",
+    ["CO2"],
+    ["Bicarbonates réabsorbés", "Tubule proximal"],
+    "Gaz",
+    "La ventilation non invasive fait fondre ces œdèmes.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel de pneumologie, item 208 Insuffisance respiratoire chronique", "https://cep.splf.fr"), saisie=unique("+CO2", "Azote", "Monoxyde d’azote", "Hélium")))

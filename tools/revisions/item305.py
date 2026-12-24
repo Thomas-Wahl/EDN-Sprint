@@ -488,3 +488,17 @@ C(Carte("v71-305-16", "305-02", "seuils", "Trois ans de répit", "unique", 8,
     "Rendez-vous",
     "Au-delà de 10 cm, un centre expert est conseillé.",
     ("TNCD · Thésaurus national de cancérologie digestive, cancer de l’œsophage", "https://www.snfge.org/tncd"), saisie=unique("+Dans 3 ans", "Dans 3 mois", "Dans 6 mois", "Dans 10 ans")))
+C(Carte("v71-305-17", "305-01", "etiologies", "Le malade du XXIe siècle", "unique", 7,
+    "Cancer du cardia : quel profil en Occident ?",
+    ["Homme obèse avec reflux"],
+    ["Barrett", "Incidence en hausse"],
+    "Profil",
+    "Le carcinome épidermoïde vise plutôt le fumeur buveur.",
+    ("TNCD · Thésaurus national de cancérologie digestive, cancer de l’œsophage", "https://www.snfge.org/tncd"), saisie=unique("+Homme obèse avec reflux", "Femme jeune et maigre", "Fumeur alcoolique dénutri", "Enfant atopique")))
+C(Carte("v71-305-18", "305-01", "mecanismes", "Un épithélium de remplacement", "unique", 7,
+    "Reflux chronique : quelle muqueuse prend place au-dessus du cardia ?",
+    ["Glandulaire intestinale"],
+    ["Biopsies étagées", "Cellules caliciformes"],
+    "Muqueuse",
+    "On surveille la dysplasie selon la longueur atteinte.",
+    ("TNCD · Thésaurus national de cancérologie digestive, cancer de l’œsophage", "https://www.snfge.org/tncd"), saisie=unique("+Glandulaire intestinale", "Malpighienne kératinisée", "Urothéliale", "Respiratoire ciliée")))

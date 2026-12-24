@@ -1304,3 +1304,10 @@ C(Carte("v71-230-59", "230-09", "seuils", "Une seule prise de sang", "unique", 7
     "Condition",
     "Sinon, on répète à 1 ou 2 heures.",
     ("ESC 2019 · Embolie pulmonaire aiguë", "https://doi.org/10.1093/eurheartj/ehz405"), saisie=unique("+Douleur depuis plus de 3 h", "Douleur depuis moins de 1 h", "Douleur finie depuis un mois", "Douleur sans horaire connu")))
+C(Carte("v71-230-60", "230-10", "prises-en-charge", "Loin de la salle de cathétérisme", "unique", 5,
+    "SCA ST+, salle de cathétérisme à 40 min : quelle stratégie ?",
+    ["Angioplastie primaire"],
+    ["Salle prévenue", "Voie radiale"],
+    "Stratégie",
+    "Au-delà de ce délai, on thrombolyse puis on transfère.",
+    ("ESC 2023 · Syndromes coronariens aigus", "https://doi.org/10.1093/eurheartj/ehad191"), saisie=unique("+Angioplastie primaire", "Thrombolyse d’emblée", "Coronarographie à 24 heures", "Pontage immédiat")))

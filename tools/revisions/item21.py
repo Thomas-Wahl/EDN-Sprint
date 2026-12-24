@@ -490,3 +490,10 @@ C(Carte("v71-021-19", "021-01", "sante-publique", "Quatre-vingt-cinq ans pour el
     "Sens",
     "Personne ne vivra exactement avec les taux d’une seule année.",
     ("INSEE · Bilan démographique 2024", "https://www.insee.fr"), saisie=unique("+Durée de vie moyenne théorique", "Âge médian de la population", "Âge maximal atteint", "Âge moyen des retraitées")))
+C(Carte("v71-021-20", "021-06", "sante-publique", "Trois étages d’une classification", "unique", 4,
+    "Hémiplégie, déplacements et emploi : à quel niveau de la CIF appartient la première ?",
+    ["Fonctions et structures corporelles"],
+    ["Déficience", "Avant l’activité"],
+    "Niveau",
+    "Ne plus marcher relève de l’activité, ne plus travailler de la participation.",
+    ("OMS · Classification internationale du fonctionnement, du handicap et de la santé (CIF), 2001", "https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health"), saisie=unique("+Fonctions et structures corporelles", "Activités de la vie quotidienne", "Participation sociale", "Facteurs environnementaux")))

@@ -1752,3 +1752,10 @@ C(Carte("v71-194-76", "194-06", "biologie", "Un médicament et des anticorps", "
     "Anticorps",
     "Il régresse à l’arrêt du médicament.",
     ("HAS · PNDS lupus systémique", "https://www.has-sante.fr/jcms/c_2751893/fr/pnds-lupus-systemique"), saisie=unique("+Anticorps anti-histones", "Anticorps anti-centromères", "Anticorps anti-mitochondries", "Anticorps anti-CCP")))
+C(Carte("v71-194-77", "194-09", "signes", "Des jambes au froid", "unique", 7,
+    "Marbrures bénignes dues au froid : comment sont les mailles du réseau ?",
+    ["Fermées et régulières"],
+    ["Jeune femme", "Réversible à la chaleur"],
+    "Mailles",
+    "Un réseau cassé fait chercher une vascularite ou des antiphospholipides.",
+    ("CEDEF · Référentiel de dermatologie", "https://www.sfdermato.org/page-54-referentiel-de-dermatologie"), saisie=unique("+Fermées et régulières", "Ouvertes et irrégulières", "Isolées et nécrotiques", "Ouvertes et infiltrées")))

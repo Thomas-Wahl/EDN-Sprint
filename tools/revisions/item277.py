@@ -1340,3 +1340,10 @@ C(Carte("v71-277-35", "277-22", "complications", "Un clip au mauvais endroit", "
     "Accident",
     "La dissection prudente du triangle de Calot la prévient.",
     ("Collège français de chirurgie digestive · Référentiel, item 277", "https://www.snfcp.org"), saisie=unique("+Une plaie de la voie principale", "Une hépatite virale", "Un lâchage de moignon appendiculaire", "Une plaie de rate")))
+C(Carte("v71-277-36", "277-28", "mecanismes", "Un passage anormal", "unique", 5,
+    "Iléus biliaire : par quelle voie le calcul gagne-t-il l’intestin ?",
+    ["Fistule bilio-digestive"],
+    ["Aérobilie", "Duodénum le plus souvent"],
+    "Voie",
+    "La vésicule adhère puis s’ouvre dans le duodénum.",
+    ("Collégiale des universitaires en hépato-gastro-entérologie (CDU-HGE) · Référentiel, item 277", "https://www.snfge.org"), saisie=unique("+Fistule bilio-digestive", "Papille dilatée", "Canal de Wirsung", "Diverticule de Meckel")))

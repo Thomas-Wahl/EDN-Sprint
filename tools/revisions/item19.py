@@ -503,3 +503,17 @@ C(Carte("v71-019-22", "019-12", "sante-publique", "Une liste officielle", "uniqu
     "Nombre",
     "S’y ajoutent les maladies hors liste et les polypathologies.",
     ("Assurance maladie · ameli.fr : participation forfaitaire, franchises, ALD, parcours de soins", "https://www.ameli.fr"), saisie=unique("+30 environ", "5 environ", "100 environ", "300 environ")))
+C(Carte("v71-019-23", "019-11", "sante-publique", "Sans déclaration à la caisse", "unique", 5,
+    "Parcours de soins coordonnés : quelle conséquence financière pour qui l’ignore ?",
+    ["Ticket modérateur majoré"],
+    ["Remboursement abaissé", "Médecin traitant absent"],
+    "Conséquence",
+    "L’urgence et l’éloignement du domicile échappent à cette pénalité.",
+    ("Assurance maladie · ameli.fr : participation forfaitaire, franchises, ALD, parcours de soins", "https://www.ameli.fr"), saisie=unique("+Ticket modérateur majoré", "Franchise médicale supprimée", "Tiers payant intégral", "Exonération des actes lourds")))
+C(Carte("v71-019-24", "019-11", "sante-publique", "Une tranche d’âge", "unique", 5,
+    "Spécialistes en accès direct : lequel l’est seulement pour les jeunes ?",
+    ["Psychiatre, de 16 à 25 ans"],
+    ["Sans pénalité", "Souffrance de l’étudiant"],
+    "Spécialiste",
+    "Gynécologue et ophtalmologue sont accessibles à tout âge.",
+    ("Assurance maladie · ameli.fr : participation forfaitaire, franchises, ALD, parcours de soins", "https://www.ameli.fr"), saisie=unique("+Psychiatre, de 16 à 25 ans", "Dermatologue, de 18 à 30 ans", "Cardiologue, de 20 à 35 ans", "Endocrinologue, de 12 à 18 ans")))

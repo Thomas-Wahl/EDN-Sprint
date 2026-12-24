@@ -1396,3 +1396,10 @@ C(Carte("v71-156-59", "156-11", "seuils", "Le cartilage n’attend pas", "unique
     "Délai",
     "Le lavage et l’antibiotique se font le jour même.",
     ("CMIT · ECN Pilly, infections ostéo-articulaires", "https://www.infectiologie.com"), saisie=unique("+Quelques jours", "Quelques minutes", "Quelques mois", "Quelques années")))
+C(Carte("v71-156-60", "156-10", "etiologies", "Une piqûre dans le genou", "unique", 6,
+    "Arthrite septique : quel geste récent peut en être la porte d’entrée ?",
+    ["Une infiltration"],
+    ["Asepsie", "Dans les jours suivants"],
+    "Geste",
+    "Le risque est faible, mais la douleur fébrile impose une ponction.",
+    ("CMIT · ECN Pilly, infections ostéo-articulaires", "https://www.infectiologie.com"), saisie=unique("+Une infiltration", "Une échographie", "Un massage", "Une radiographie")))

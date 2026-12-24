@@ -1523,3 +1523,17 @@ C(Carte("v71-343-63", "343-07", "prises-en-charge", "Au chevet dès le réveil",
     "Objets",
     "Une horloge et la visite des proches aident aussi.",
     ("HAS · Confusion aiguë chez la personne âgée", "https://www.has-sante.fr/jcms/c_819663/fr/confusion-aigue-chez-la-personne-agee-recommandations"), saisie=unique("+Lunettes et prothèses auditives", "Clés et papiers", "Bijoux et portefeuille", "Vêtements et chaussures")))
+C(Carte("v71-343-64", "343-06", "signes", "Un thermomètre utile", "unique", 6,
+    "Confusion aiguë aux urgences : que fait chercher la fièvre ?",
+    ["Une infection neuroméningée"],
+    ["Nuque à tester", "Ponction lombaire"],
+    "À chercher",
+    "Chez l’âgé, une pneumonie peut aussi donner ce tableau.",
+    ("Collège des enseignants de neurologie · Coma et confusion", "https://www.cen-neurologie.fr"), saisie=unique("+Une infection neuroméningée", "Un hématome sous-dural", "Une fracture du col", "Une hypothyroïdie")))
+C(Carte("v71-343-65", "343-06", "medicaments", "Le scanner peut patienter", "unique", 6,
+    "Confusion fébrile suspecte de méningite : quel traitement précède l’imagerie ?",
+    ["L’antibiothérapie"],
+    ["Hémocultures d’abord", "Aciclovir associé"],
+    "Traitement",
+    "La ponction suit le scanner s’il existe un signe focal.",
+    ("Collège des enseignants de neurologie · Coma et confusion", "https://www.cen-neurologie.fr"), saisie=unique("+L’antibiothérapie", "L’anticoagulation", "La vaccination", "L’insuline")))

@@ -1639,3 +1639,10 @@ C(Carte("v71-195-78", "195-06", "medicaments", "Sauver l’autre œil", "unique"
     "Conduite",
     "La biopsie reste positive plusieurs semaines après.",
     ("PNDS Artérite à cellules géantes (Horton), 2024", "https://has-sante.fr/upload/docs/application/pdf/2024-03/pnds_acg_vf_1.pdf"), saisie=unique("+Corticoïdes à forte dose en urgence", "Aspirine seule pendant une semaine", "Méthotrexate après un mois", "Antalgiques et contrôle au CHU")))
+C(Carte("v71-195-79", "195-10", "biologie", "Des épaules douloureuses à l’aube", "unique", 7,
+    "Pseudo-polyarthrite rhizomélique : que montrent les enzymes musculaires ?",
+    ["Normales"],
+    ["Diagnostic différentiel", "CRP haute"],
+    "Résultat",
+    "La CRP, elle, est franchement haute.",
+    ("PNDS Artérite à cellules géantes (Horton), 2024", "https://has-sante.fr/upload/docs/application/pdf/2024-03/pnds_acg_vf_1.pdf"), saisie=unique("+Normales", "Élevées à dix fois la norme", "Effondrées", "Élevées le matin seulement")))

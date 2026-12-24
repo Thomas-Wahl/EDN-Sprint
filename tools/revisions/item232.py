@@ -2098,3 +2098,17 @@ C(Carte("v71-232-105", "232-12", "scores", "Corriger plutôt qu’interdire", "u
     "Cible",
     "Un score élevé n’interdit pas l’anticoagulant.",
     ("ESC 2024 · Fibrillation atriale", "https://doi.org/10.1093/eurheartj/ehae176"), saisie=unique("+Les facteurs modifiables", "Le rythme cardiaque", "La dose d’AOD au hasard", "La taille de l’oreillette")))
+C(Carte("v71-232-106", "232-04", "signes", "Un tracé fait pour autre chose", "unique", 6,
+    "Fibrillation atriale sans symptôme : quel mode de révélation ?",
+    ["Découverte fortuite à l’ECG"],
+    ["Consultation d’anesthésie", "Montre connectée"],
+    "Mode de révélation",
+    "L’AVC peut aussi être le premier événement.",
+    ("ESC 2024 · Fibrillation atriale", "https://doi.org/10.1093/eurheartj/ehae176"), saisie=unique("+Découverte fortuite à l’ECG", "Hémoptysie", "Mort subite", "Douleur du mollet")))
+C(Carte("v71-232-107", "232-12", "scores", "Ce que l’on peut changer", "unique", 6,
+    "Anticoagulation de la FA : à quoi sert le HAS-BLED ?",
+    ["Repérer des facteurs corrigibles"],
+    ["HTA mal contrôlée", "Alcool"],
+    "Usage",
+    "Un score élevé fait surveiller de plus près, pas renoncer.",
+    ("ESC 2024 · Fibrillation atriale", "https://doi.org/10.1093/eurheartj/ehae176"), saisie=unique("+Repérer des facteurs corrigibles", "Interdire l’anticoagulant", "Choisir la cardioversion", "Calculer la dose d’AOD")))

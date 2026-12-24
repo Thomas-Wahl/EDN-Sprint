@@ -433,3 +433,17 @@ C(Carte("v71-345-15", "345-05", "mecanismes", "Bleu de colère", "unique", 7,
     "Mécanisme",
     "Une carence en fer en augmente la fréquence.",
     ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, item 345", "https://www.sfpediatrie.com"), saisie=unique("+Spasme du sanglot", "Crise d’épilepsie", "Fausse route", "Bronchospasme")))
+C(Carte("v71-345-16", "345-04", "sante-publique", "Un sigle en a chassé un autre", "unique", 4,
+    "Malaise du nourrisson : quel sigle a remplacé ALTE en 2016 ?",
+    ["BRUE"],
+    ["Moins d’une minute", "Académie américaine"],
+    "Sigle",
+    "Il suppose un examen normal et aucune explication.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, item 345", "https://www.sfpediatrie.com"), saisie=unique("+BRUE", "MIN", "SBS", "RGO")))
+C(Carte("v71-345-17", "345-04", "maladies", "Tout est rentré dans l’ordre", "unique", 4,
+    "Nourrisson redevenu normal, examen et histoire muets : quel diagnostic ?",
+    ["Événement bref résolutif inexpliqué"],
+    ["Diagnostic d’exclusion", "Risque faible ou non"],
+    "Diagnostic",
+    "Après 60 jours et un premier épisode court, le risque est faible.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, item 345", "https://www.sfpediatrie.com"), saisie=unique("+Événement bref résolutif inexpliqué", "Syndrome du bébé secoué", "Spasme du sanglot", "Convulsion hyperthermique")))

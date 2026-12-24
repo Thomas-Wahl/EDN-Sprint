@@ -526,3 +526,10 @@ C(Carte("v71-316-20", "316-05", "biologie", "Un diagnostic par élimination", "u
     "Carence",
     "L’alcool et le méthotrexate donnent aussi une macrocytose.",
     ("Société française d’hématologie · Référentiel, item 316 Syndromes myélodysplasiques", "https://www.sfh.hematologie.net"), saisie=unique("+Une carence en B12", "Une carence en zinc", "Une carence en vitamine C", "Une carence en iode")))
+C(Carte("v71-316-21", "316-05", "biologie", "Avant de ponctionner", "unique", 6,
+    "Cytopénie macrocytaire : que faut-il éliminer avant d’évoquer un SMD ?",
+    ["Une carence en B12"],
+    ["Alcool et médicaments aussi", "Moelle trompeuse"],
+    "À éliminer",
+    "Une moelle carencée peut simuler une dysplasie.",
+    ("Société française d’hématologie · Référentiel, item 316 Syndromes myélodysplasiques", "https://www.sfh.hematologie.net"), saisie=unique("+Une carence en B12", "Un déficit en G6PD", "Un manque de zinc", "Une thalassémie")))

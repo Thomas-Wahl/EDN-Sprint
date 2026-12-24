@@ -380,3 +380,10 @@ C(Carte("v71-263-11", "263-06", "imagerie", "Au ras de l’aorte", "unique", 7,
     "Segment",
     "La fibrodysplasie atteint plutôt les deux tiers distaux.",
     ("Collège universitaire des enseignants de néphrologie · Référentiel, item 263 Néphropathies vasculaires", "https://www.cuen.fr"), saisie=unique("+Ostium et tiers proximal", "Tiers moyen et branches", "Tiers distal et hile", "Artères arquées du cortex")))
+C(Carte("v71-263-12", "263-01", "biologie", "Des reins et des artères", "unique", 4,
+    "Néphropathies vasculaires : comment est le sédiment urinaire ?",
+    ["Pauvre"],
+    ["Reins de taille réduite", "HTA ancienne"],
+    "Sédiment",
+    "La protéinurie dépasse rarement 1 g/j.",
+    ("Collège universitaire des enseignants de néphrologie · Référentiel, item 263 Néphropathies vasculaires", "https://www.cuen.fr"), saisie=unique("+Pauvre", "Riche en leucocytes", "Chargé de cylindres hématiques", "Plein de cristaux")))

@@ -1589,3 +1589,17 @@ C(Carte("v71-148-71", "148-09", "sante-publique", "Un sinus déjà là", "unique
     "Âge",
     "Le sinus frontal n’apparaît que vers dix ans.",
     ("SPILF-SFP-GPIP · Infections respiratoires hautes (2021)", "https://www.infectiologie.com"), saisie=unique("+2 à 3 ans", "0 à 1 mois", "10 à 12 ans", "15 à 18 ans")))
+C(Carte("v71-148-72", "148-03", "signes", "Un rhume qui traîne", "unique", 6,
+    "Sinusite aiguë de l’adulte : quel caractère a la douleur ?",
+    ["Augmente en penchant la tête"],
+    ["Pulsatile", "Fin de journée"],
+    "Caractère",
+    "Elle siège sous l’œil dans la forme maxillaire.",
+    ("SPILF-SFP-GPIP · Infections respiratoires hautes (2021)", "https://www.infectiologie.com"), saisie=unique("+Augmente en penchant la tête", "Cède à la mastication", "Survient en éclairs", "Change de côté chaque jour")))
+C(Carte("v71-148-73", "148-06", "signes", "Une paupière d’enfant", "unique", 6,
+    "Ethmoïdite aiguë : quel coin de l’œil gonfle en premier ?",
+    ["À l’angle interne"],
+    ["Unilatéral", "Paupière supérieure"],
+    "Siège",
+    "Sa diffusion fait craindre une collection orbitaire.",
+    ("Collège français d’ORL · Rhinosinusites", "https://www.orlfrance.org"), saisie=unique("+À l’angle interne", "À la queue du sourcil", "Sous la mâchoire", "Au bord externe")))

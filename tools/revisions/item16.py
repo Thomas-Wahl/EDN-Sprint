@@ -490,3 +490,10 @@ C(Carte("v71-016-02", "016-17", "seuils", "La part de l’Assurance maladie", "u
     "Part",
     "Le ticket modérateur revient à la complémentaire.",
     ("Assurance maladie · Protection universelle maladie et complémentaire santé solidaire", "https://www.ameli.fr"), saisie=unique("+70 %", "10 %", "50 %", "95 %")))
+C(Carte("v71-016-03", "016-20", "sante-publique", "Un salaire contre des années", "unique", 7,
+    "Contrat d’engagement de service public : quelle allocation mensuelle ?",
+    ["≈ 1 200 € brut"],
+    ["Zone sous-dense", "Engagement de deux ans au moins"],
+    "Montant",
+    "La durée d’exercice due égale celle du versement.",
+    ("Collège universitaire des enseignants de santé publique · Référentiel, item 16 Organisation du système de soins", "https://www.cuesp.fr"), saisie=unique("+≈ 1 200 € brut", "≈ 300 € brut", "≈ 3 500 € brut", "≈ 5 000 € brut")))

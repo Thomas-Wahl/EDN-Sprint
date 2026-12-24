@@ -1405,3 +1405,10 @@ C(Carte("v71-157-67", "157-12", "prises-en-charge", "Un rein sous pression", "un
     "Geste",
     "Sans lui, l’antibiotique pénètre mal.",
     ("CMIT · Pilly étudiant, bactériémies et fongémies", "https://www.infectiologie.com/fr/pilly-etudiant.html"), saisie=unique("+Drainer les urines", "Retirer le rein", "Dialyser", "Perfuser un diurétique")))
+C(Carte("v71-157-68", "157-11", "biologie", "Un bilan fait très tôt", "unique", 6,
+    "Biomarqueurs inflammatoires bas au tout début : que dire d’une bactériémie ?",
+    ["Pas exclue"],
+    ["Prélèvement précoce", "Hémocultures quand même"],
+    "Conclusion",
+    "La CRP monte après six à douze heures.",
+    ("CMIT · Pilly étudiant, bactériémies et fongémies", "https://www.infectiologie.com/fr/pilly-etudiant.html"), saisie=unique("+Pas exclue", "Écartée sans culture", "Prouvée", "Limitée aux virus")))

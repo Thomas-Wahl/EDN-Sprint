@@ -792,3 +792,17 @@ C(Carte("v71-235-20", "235-08", "medicaments", "Le duo de trois mois", "unique",
     "Association",
     "Le repos sportif s’y ajoute.",
     ("ESC 2015 · Adler Y et al. Guidelines for the diagnosis and management of pericardial diseases. Eur Heart J 2015;36:2921-64", "https://doi.org/10.1093/eurheartj/ehv318"), saisie=unique("+AINS et colchicine", "Furosémide et amiodarone", "Prednisone et héparine", "Digoxine et nitrés")))
+C(Carte("v71-235-21", "235-13", "signes", "Une racine carrée", "unique", 7,
+    "Péricardite calcifiée : quel profil montre le cathétérisme droit ?",
+    ["Dip-plateau"],
+    ["Remplissage brutalement arrêté", "Égalisation des pressions"],
+    "Profil",
+    "Le signe de Kussmaul l’accompagne au lit du malade.",
+    ("ESC 2015 · Adler Y et al. Guidelines for the diagnosis and management of pericardial diseases. Eur Heart J 2015;36:2921-64", "https://doi.org/10.1093/eurheartj/ehv318"), saisie=unique("+Dip-plateau", "Onde v géante", "Pouls alternant", "Gradient sous-aortique")))
+C(Carte("v71-235-22", "235-12", "medicaments", "Un comprimé de côté", "unique", 6,
+    "Cortisone et inflammation du péricarde : à quel moment du traitement ?",
+    ["Pas en première intention"],
+    ["Risque de rechute", "Aspirine et colchicine"],
+    "Place",
+    "Ils servent si les AINS sont contre-indiqués.",
+    ("ESC 2015 · Adler Y et al. Guidelines for the diagnosis and management of pericardial diseases. Eur Heart J 2015;36:2921-64", "https://doi.org/10.1093/eurheartj/ehv318"), saisie=unique("+Pas en première intention", "Systématiques à forte dose", "En injection péricardique", "Associés d’emblée à la colchicine")))

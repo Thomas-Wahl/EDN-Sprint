@@ -3246,3 +3246,17 @@ C(Carte("v71-247-138", "247-29", "prises-en-charge", "Avant de brancher la pompe
     "Priorité",
     "L’insuline ferait encore chuter la kaliémie.",
     ("Consensus ADA/EASD · Crises hyperglycémiques (2024)", "https://www.diabetes.org.uk/sites/default/files/2024-07/Hyperglycaemic%20Crisis%20Global%20Consensus.pdf"), saisie=unique("+Corriger le potassium d’abord", "Débuter l’insuline d’abord", "Injecter du calcium d’abord", "Donner du bicarbonate d’abord")))
+C(Carte("v71-247-139", "247-07", "sante-publique", "Ce qui tue vraiment", "unique", 5,
+    "Diabète de type 2 : quelle cause de décès arrive en tête ?",
+    ["Maladie cardiovasculaire"],
+    ["LDL et tabac", "Insuffisance coronaire muette"],
+    "Cause",
+    "D’où l’importance de la pression artérielle et des statines.",
+    ("HAS · Parcours de soins du diabète de type 2 (2025)", "https://www.has-sante.fr/upload/docs/application/pdf/2025-07/parcours_de_soins_du_patient_adulte_vivant_avec_un_diabete_de_type_2_-_guide_2025-07-15_16-42-8_797.pdf"), saisie=unique("+Maladie cardiovasculaire", "Coma hyperosmolaire", "Insuffisance rénale terminale", "Infection du pied")))
+C(Carte("v71-247-140", "247-15", "scores", "Un événement déjà vécu", "unique", 6,
+    "Quel passé d’un diabétique suffit à le mettre au risque cardiovasculaire maximal ?",
+    ["Antécédent d’infarctus"],
+    ["LDL sous 0,55 g/L", "Prévention secondaire"],
+    "Antécédent",
+    "Une atteinte rénale sévère a le même poids.",
+    ("Collège des enseignants d’endocrinologie (CEEDMM) · Référentiel", "https://www.sfendocrino.org"), saisie=unique("+Antécédent d’infarctus", "Antécédent de zona", "Antécédent de pancréatite", "Antécédent de colique néphrétique")))

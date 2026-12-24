@@ -2135,3 +2135,17 @@ C(Carte("v71-330-118", "330-14", "prises-en-charge", "La trousse du frigo", "uni
     "Situation",
     "Il est inefficace si les réserves hépatiques sont vides.",
     ("HAS · Fiches bon usage du médicament", "https://www.has-sante.fr"), saisie=unique("+Inconscient sans voie veineuse", "Conscient et capable d’avaler", "Inconscient déjà perfusé", "Asymptomatique à 0,8 g/L")))
+C(Carte("v71-330-119", "330-06", "medicaments", "Un antiagrégant après le stent", "unique", 6,
+    "Ticagrélor : quel mécanisme, à la différence du clopidogrel ?",
+    ["Blocage P2Y12 réversible"],
+    ["Deux prises par jour", "Dyspnée"],
+    "Mécanisme",
+    "Il agit sans activation hépatique.",
+    ("HAS · Fiches bon usage du médicament", "https://www.has-sante.fr"), saisie=unique("+Blocage P2Y12 réversible", "Inhibition de la COX-1", "Blocage GPIIb/IIIa", "Activation du plasminogène")))
+C(Carte("v71-330-120", "330-11", "biologie", "Une prise de sang annuelle", "unique", 6,
+    "Surveillance d’un antipsychotique de 2e génération : quel bilan avec la glycémie ?",
+    ["Bilan lipidique"],
+    ["Tour de taille", "À trois mois puis chaque année"],
+    "Bilan",
+    "Le poids se mesure à chaque consultation.",
+    ("ANSM · Bon usage des médicaments", "https://ansm.sante.fr"), saisie=unique("+Bilan lipidique", "Bilan martial", "Bilan d’hémostase", "Bilan des porphyrines")))

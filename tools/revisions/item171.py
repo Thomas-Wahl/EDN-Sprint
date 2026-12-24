@@ -524,3 +524,10 @@ C(Carte("v71-171-09", "171-08", "mecanismes", "Pourquoi une IST", "unique", 7,
     "Raison",
     "On propose donc un dépistage des autres IST.",
     ("CEDEF · Dermatologie, référentiel du Collège des enseignants en dermatologie de France, item 171 Gale et pédiculose", "https://www.sfdermato.org"), saisie=unique("+Contact peau à peau prolongé", "Passage par le sperme", "Passage par le sang", "Gouttelettes de salive")))
+C(Carte("v71-171-10", "171-06", "signes", "Des endroits inattendus", "unique", 7,
+    "Scabiose avant l’âge de la marche : quelles localisations traiter en plus ?",
+    ["Paumes, plantes et visage"],
+    ["Vésiculopustules", "Agitation nocturne"],
+    "Localisations",
+    "Le cuir chevelu peut aussi être atteint.",
+    ("CEDEF · Dermatologie, référentiel du Collège des enseignants en dermatologie de France, item 171 Gale et pédiculose", "https://www.sfdermato.org"), saisie=unique("+Paumes, plantes et visage", "Ongles, cils et conjonctives", "Coudes, genoux et sacrum", "Lèvres, langue et palais")))

@@ -1726,3 +1726,10 @@ C(Carte("v71-264-73", "264-21", "seuils", "L’os et le muscle en paient le prix
     "Taux",
     "On vise ensuite 22 à 26 mmol/L.",
     ("KDIGO 2024 · Évaluation et prise en charge de la maladie rénale chronique", "https://doi.org/10.1016/j.kint.2023.10.018"), saisie=unique("+< 22 mmol/L", "< 10 mmol/L", "< 28 mmol/L", "< 35 mmol/L")))
+C(Carte("v71-264-74", "264-06", "signes", "Un rein discret", "unique", 6,
+    "Retentissement clinique de l’IRC aux premiers stades : que ressent le patient ?",
+    ["Rien, elle reste longtemps asymptomatique"],
+    ["Dépistage par la créatinine", "Terrain à risque"],
+    "Retentissement",
+    "Les symptômes n’apparaissent guère au-dessus de 30 mL/min.",
+    ("Collège universitaire des enseignants de néphrologie · Référentiel", "https://cuen.fr"), saisie=unique("+Rien, elle reste longtemps asymptomatique", "Un prurit féroce, surtout la nuit", "Des crampes et des nausées", "Une soif et une dyspnée")))

@@ -1747,3 +1747,10 @@ C(Carte("v71-158-65", "158-07", "seuils", "Tout en une ponction", "unique", 6,
     "Quantité",
     "Le volume de sang fait la sensibilité.",
     ("Surviving Sepsis Campaign 2021", "https://doi.org/10.1007/s00134-021-06506-y"), saisie=unique("+4 à 6 flacons", "1 seul flacon", "2 flacons", "12 flacons")))
+C(Carte("v71-158-66", "158-15", "sante-publique", "Un mauvais pari", "unique", 4,
+    "Sepsis : que provoque un premier antibiotique inadapté au germe ?",
+    ["Hausse de la mortalité"],
+    ["Première heure", "Documentation avant la dose"],
+    "Conséquence",
+    "Chaque heure compte surtout dans le choc septique.",
+    ("Surviving Sepsis Campaign 2021", "https://doi.org/10.1007/s00134-021-06506-y"), saisie=unique("+Hausse de la mortalité", "Baisse des lactates", "Stérilisation des hémocultures", "Allongement du QT")))

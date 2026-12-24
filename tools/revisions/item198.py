@@ -974,3 +974,17 @@ C(Carte("v71-198-21", "198-18", "medicaments", "Une rencontre fatale", "unique",
     "Antibiotique",
     "L’association a causé des décès par surdosage.",
     ("SFR · Recommandations pour la prise en charge de la goutte en France, 2020. Joint Bone Spine 2020;87:395-404", "https://doi.org/10.1016/j.jbspin.2020.05.002"), saisie=unique("+Pristinamycine", "Amoxicilline", "Doxycycline", "Fosfomycine")))
+C(Carte("v71-198-22", "198-14", "signes", "Une bosse qui s’ouvre", "unique", 5,
+    "Tophus goutteux ulcéré : que voit-on sortir ?",
+    ["Une substance crayeuse"],
+    ["Cristaux d’urate", "Microscope polarisé"],
+    "Contenu",
+    "Les dépôts siègent au pavillon, au coude, aux doigts.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Item 198, arthropathies microcristallines", "https://www.rhumatologie.asso.fr"), saisie=unique("+Une substance crayeuse", "Un pus verdâtre", "Un liquide clair", "Un sang noir")))
+C(Carte("v71-198-23", "198-14", "medicaments", "Faire fondre les dépôts", "unique", 5,
+    "Goutte ancienne : quelle classe fait disparaître les tophus ?",
+    ["Hypo-uricémiant"],
+    ["Cible sous 50 mg/L", "Colchicine au début"],
+    "Classe",
+    "L’allopurinol est la première molécule proposée.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Item 198, arthropathies microcristallines", "https://www.rhumatologie.asso.fr"), saisie=unique("+Hypo-uricémiant", "Anti-inflammatoire", "Corticoïde", "Immunosuppresseur")))

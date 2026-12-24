@@ -1339,3 +1339,10 @@ C(Carte("v71-269-57", "269-09", "signes", "Impossible de rester en place", "uniq
     "Attitude",
     "La péritonite, elle, impose l’immobilité.",
     ("Collégiale des universitaires en hépato-gastro-entérologie · Référentiel, item 269", "https://www.cdu-hge.fr"), saisie=unique("+Agité, sans position antalgique", "Immobile, ventre dur", "Prostré en chien de fusil", "Assis, penché en avant")))
+C(Carte("v71-269-58", "269-03", "imagerie", "Deuxième image", "unique", 5,
+    "Ventre aigu d’un enfant, échographie non contributive : quel examen discuter ?",
+    ["Un scanner"],
+    ["Faible dose", "Avis du chirurgien"],
+    "Examen",
+    "L’IRM est une option là où elle est disponible.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie", "https://www.cnpu.fr"), saisie=unique("+Un scanner", "Un transit baryté", "Une coloscopie", "Une scintigraphie")))

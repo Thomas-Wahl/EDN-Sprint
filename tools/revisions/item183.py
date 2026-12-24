@@ -872,3 +872,10 @@ C(Carte("v71-183-36", "183-02", "sante-publique", "Le tiers temps", "unique", 6,
     "Mission",
     "Le reste va surtout au suivi individuel.",
     ("Collège des enseignants hospitalo-universitaires de médecine et santé au travail · Référentiel, item 183", "https://www.chu-rouen.fr/cismef"), saisie=unique("+Action en milieu de travail", "Soins aux salariés malades", "Contrôle des arrêts maladie", "Recrutement du personnel")))
+C(Carte("v71-183-37", "183-04", "etiologies", "Un badge sur la blouse", "unique", 6,
+    "Suivi individuel renforcé : quelle exposition vise le dosimètre ?",
+    ["Rayonnements ionisants"],
+    ["Catégorie B", "Salle de scanner"],
+    "Exposition",
+    "Amiante, plomb et cancérogènes y ouvrent aussi droit.",
+    ("Code du travail · Articles R4624-10 à R4624-34 (suivi individuel de l’état de santé)", "https://www.legifrance.gouv.fr"), saisie=unique("+Rayonnements ionisants", "Champs magnétiques faibles", "Ultrasons", "Lumière bleue")))

@@ -1760,3 +1760,17 @@ C(Carte("v71-162-45", "162-23", "signes", "Une collerette aux paumes", "unique",
     "Lésion",
     "Elles suivent la roséole de quelques semaines.",
     ("CEDEF · Collège des enseignants de dermatologie, référentiel", "https://www.sfdermato.org"), saisie=unique("+Syphilides papuleuses", "Roséole maculeuse", "Gommes ulcérées", "Chancres multiples")))
+C(Carte("v71-162-46", "162-15", "biologie", "Le premier flacon du matin", "unique", 6,
+    "Chlamydia chez l’homme sans symptôme : quel prélèvement non invasif ?",
+    ["PCR sur 1er jet urinaire"],
+    ["Sans toilette préalable", "Deux heures sans miction"],
+    "Prélèvement",
+    "Chez la femme, c’est l’auto-prélèvement vaginal.",
+    ("HAS-CNS · Recommandations de prise en charge des IST (2024)", "https://www.has-sante.fr"), saisie=unique("+PCR sur 1er jet urinaire", "Sérologie IgM", "Spermoculture", "Écouvillon de gorge")))
+C(Carte("v71-162-47", "162-16", "medicaments", "Un comprimé avant", "unique", 4,
+    "IST à répétition chez un séronégatif : quelle mesure contre le VIH ?",
+    ["Proposer la PrEP"],
+    ["Ténofovir et emtricitabine", "Suivi trimestriel"],
+    "Mesure",
+    "Le préservatif reste conseillé contre les autres infections.",
+    ("HAS-CNS · Recommandations de prise en charge des IST (2024)", "https://www.has-sante.fr"), saisie=unique("+Proposer la PrEP", "Prescrire du valaciclovir", "Vacciner contre l’hépatite C", "Répéter la pénicilline")))

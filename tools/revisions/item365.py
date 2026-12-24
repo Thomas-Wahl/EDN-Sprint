@@ -617,3 +617,17 @@ C(Carte("v71-365-18", "365-04", "seuils", "Un plâtre de la veille", "unique", 7
     "Échéance",
     "La surveillance porte sur la douleur et la sensibilité.",
     ("SOFCOT · Référentiel du collège d’orthopédie et de traumatologie, item 365", "https://www.sofcot.fr"), saisie=unique("+Le lendemain", "Au dixième jour", "À trois semaines", "À six semaines")))
+C(Carte("v71-365-19", "365-10", "complications", "Un plâtre et un souffle court", "unique", 4,
+    "Jambe immobilisée depuis dix jours : quelle complication thoracique redouter ?",
+    ["Embolie pulmonaire"],
+    ["HBPM oubliée", "Angioscanner"],
+    "Complication",
+    "Le risque dépend du terrain et de l’appui.",
+    ("SFAR 2011 · Prévention de la maladie thromboembolique veineuse périopératoire et immobilisation du membre inférieur", "https://sfar.org"), saisie=unique("+Embolie pulmonaire", "Pneumothorax", "Pleurésie purulente", "Péricardite")))
+C(Carte("v71-365-20", "365-10", "imagerie", "Voir la jambe cachée", "unique", 5,
+    "Thrombose veineuse suspectée sous plâtre : quel examen, et comment ?",
+    ["Écho-doppler après fenêtrage"],
+    ["Scie à plâtre", "Compression de la veine"],
+    "Examen",
+    "On retire le plâtre si la fenêtre ne suffit pas.",
+    ("SFAR 2011 · Prévention de la maladie thromboembolique veineuse périopératoire et immobilisation du membre inférieur", "https://sfar.org"), saisie=unique("+Écho-doppler après fenêtrage", "Phlébographie sans ablation", "Angioscanner du mollet", "Pléthysmographie des orteils")))

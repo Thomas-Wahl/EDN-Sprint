@@ -1752,3 +1752,10 @@ C(Carte("v71-167-83", "167-11", "sante-publique", "Avant le départ", "unique", 
     "Public",
     "L’entourage d’un cas peut aussi être vacciné.",
     ("Ministère de la santé · Calendrier vaccinal", "https://sante.gouv.fr"), saisie=unique("+Voyageurs en zone d’endémie", "Voyageurs en Scandinavie", "Voyageurs en croisière alpine", "Voyageurs au Japon")))
+C(Carte("v71-167-84", "167-09", "maladies", "Un virus toléré", "unique", 7,
+    "Hépatite B : quelle phase était appelée immunotolérance ?",
+    ["Infection chronique AgHBe positif"],
+    ["Transmission à la naissance", "Foie peu lésé"],
+    "Phase",
+    "Le traitement n’est pas systématique à ce stade.",
+    ("AFEF · Recommandations hépatites virales", "https://afef.asso.fr"), saisie=unique("+Infection chronique AgHBe positif", "Hépatite chronique AgHBe négatif", "Infection chronique AgHBe négatif", "Phase AgHBs négatif")))

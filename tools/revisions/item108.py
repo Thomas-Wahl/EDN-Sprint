@@ -2423,3 +2423,10 @@ C(Carte("v71-108-123", "108-11", "sante-publique", "Une aide prévue par la loi"
     "Financement",
     "Les équipes spécialisées Alzheimer interviennent sur prescription médicale.",
     ("Assurance Maladie · Maladie d’Alzheimer", "https://www.ameli.fr/assure/sante/themes/maladie-alzheimer/symptomes-diagnostic"), saisie=unique("+Des aides humaines à domicile", "Des consultations de spécialiste", "Des séjours à l’hôpital", "Des médicaments de la mémoire")))
+C(Carte("v71-108-124", "108-10", "signes", "Des mots à retenir", "unique", 6,
+    "Test des cinq mots chez un déprimé âgé : quel profil attendre ?",
+    ["Rappel amélioré par l’indiçage"],
+    ["Plainte importante", "Réponses « je ne sais pas »"],
+    "Profil",
+    "La récupération est touchée, le stockage reste bon.",
+    ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Rappel amélioré par l’indiçage", "Intrusions et fausses reconnaissances", "Oubli à mesure massif", "Désorientation spatiale marquée")))

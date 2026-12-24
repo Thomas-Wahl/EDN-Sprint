@@ -1008,3 +1008,10 @@ C(Carte("v71-341-37", "341-06", "biologie", "Un liquide enrichi par le sang", "u
     "Protéinorachie",
     "La glycorachie reste normale.",
     ("Collège des enseignants de neurologie · Référentiel, item 341", "https://www.cen-neurologie.fr"), saisie=unique("+Élevées", "Abaissées", "Nulles", "Normales")))
+C(Carte("v71-341-38", "341-01", "imagerie", "Une cause évidente", "unique", 5,
+    "Sang méningé après une chute prouvée : faut-il une artériographie ?",
+    ["Pas nécessaire"],
+    ["Vallées sylviennes convexes", "Mécanisme certain"],
+    "Place",
+    "Un doute sur le malaise initial change la réponse.",
+    ("Collège des enseignants de neurologie · Référentiel, item 341", "https://www.cen-neurologie.fr"), saisie=unique("+Pas nécessaire", "Obligatoire dans l’heure", "À répéter à J7", "Réservée aux enfants")))

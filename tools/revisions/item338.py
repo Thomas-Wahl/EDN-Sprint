@@ -1307,3 +1307,10 @@ C(Carte("v71-338-59", "338-11", "biologie", "Un pic à calculer", "unique", 12,
     "Valeur",
     "La basale se dose plus de 24 h après l’épisode.",
     ("SFMU-SRLF 2016 · Prise en charge de l’anaphylaxie en médecine d’urgence", "https://www.sfmu.org/upload/consensus/RFE_anaphylaxie_2016.pdf"), saisie=unique("+8 µg/L", "5,5 µg/L", "15 µg/L", "24 µg/L")))
+C(Carte("v71-338-60", "338-06", "prises-en-charge", "Un dessin de jambe", "unique", 6,
+    "Notice d’un stylo d’adrénaline : quelle zone de la jambe est entourée ?",
+    ["Face antéro-externe, tiers moyen"],
+    ["Vaste latéral", "À travers le pantalon"],
+    "Zone",
+    "On maintient l’appui dix secondes.",
+    ("SFMU-SRLF 2016 · Prise en charge de l’anaphylaxie en médecine d’urgence", "https://www.sfmu.org/upload/consensus/RFE_anaphylaxie_2016.pdf"), saisie=unique("+Face antéro-externe, tiers moyen", "Face interne, tiers supérieur", "Face postérieure, pli fessier", "Face antérieure, genou")))

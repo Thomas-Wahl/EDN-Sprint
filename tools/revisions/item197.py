@@ -867,3 +867,17 @@ C(Carte("v71-197-16", "197-12", "imagerie", "Avant la radiographie", "unique", 6
     "Hypersignal",
     "Un œdème isolé se voit aussi chez le sportif.",
     ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 197", "https://www.lecofer.org"), saisie=unique("+Œdème osseux sous-chondral", "Épanchement du Douglas", "Graisse sous-cutanée", "Fracture du sacrum")))
+C(Carte("v71-197-17", "197-11", "imagerie", "Des fesses douloureuses au réveil", "unique", 4,
+    "Spondyloarthrite axiale : quelle répartition a l’atteinte des sacro-iliaques ?",
+    ["Souvent symétrique"],
+    ["Condensation des berges", "Stades 0 à 4"],
+    "Répartition",
+    "Une forme d’un seul côté fait évoquer une infection.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 197", "https://www.lecofer.org"), saisie=unique("+Souvent symétrique", "Limitée au coccyx", "Étendue au pubis seul", "Le plus souvent à droite")))
+C(Carte("v71-197-18", "197-11", "scores", "Une ville dans un score", "unique", 5,
+    "Critères radiologiques modifiés de 1984 : quelle ville leur a donné son nom ?",
+    ["New York"],
+    ["Sacro-iliaques", "Grade 2 bilatéral"],
+    "Ville",
+    "Les critères ASAS y ont ajouté l’IRM.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 197", "https://www.lecofer.org"), saisie=unique("+New York", "Berlin", "Amsterdam", "Rome")))

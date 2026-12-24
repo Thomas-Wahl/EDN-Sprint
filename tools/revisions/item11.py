@@ -1367,3 +1367,10 @@ C(Carte("v71-011-70", "011-03", "sante-publique", "Rien dans son dos", "unique",
     "Préalable",
     "En cas de danger immédiat et d’emprise, on peut s’en passer.",
     ("HAS · Repérage des femmes victimes de violences au sein du couple (2019)", "https://www.has-sante.fr"), saisie=unique("+L’accord de la victime", "L’aveu de l’auteur", "L’autorisation du maire", "L’avis de la famille")))
+C(Carte("v71-011-71", "011-08", "sante-publique", "Des gestes devenus habituels", "unique", 6,
+    "Violences en institution : lesquelles les soignants peuvent-ils commettre malgré eux ?",
+    ["Celles sans intention de nuire"],
+    ["Négligences ordinaires", "Toilette faite trop vite"],
+    "Forme",
+    "Tutoiement, attente, portes ouvertes en font partie.",
+    ("HAS · Bientraitance et maltraitance ordinaire", "https://www.has-sante.fr"), saisie=unique("+Celles sans intention de nuire", "Celles venues des visiteurs", "Celles commises entre résidents", "Celles qui laissent des traces")))

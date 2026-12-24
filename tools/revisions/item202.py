@@ -469,3 +469,10 @@ C(Carte("v71-202-14", "202-01", "medicaments", "La syllabe finale", "unique", 1,
     "Famille",
     "Le suffixe -mab désigne les anticorps monoclonaux.",
     ("Club Rhumatismes et Inflammation (SFR) · Fiches pratiques de gestion des risques des biothérapies", "https://cri-net.com"), saisie=unique("+Un inhibiteur de tyrosine kinase", "Un anticorps monoclonal", "Un agent alkylant", "Un antimétabolite")))
+C(Carte("v71-202-15", "202-06", "medicaments", "Avant de baisser les défenses", "unique", 7,
+    "Rougeole-oreillons-rubéole avant un anti-TNF : quel délai respecter ?",
+    ["4 semaines"],
+    ["Virus atténué", "Sérologie vérifiée"],
+    "Délai",
+    "Les vaccins inactivés n’imposent pas cette attente.",
+    ("Club Rhumatismes et Inflammation (SFR) · Fiches pratiques de gestion des risques des biothérapies", "https://cri-net.com"), saisie=unique("+4 semaines", "3 jours", "6 mois", "2 ans")))

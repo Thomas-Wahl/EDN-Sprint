@@ -1810,3 +1810,10 @@ C(Carte("v71-354-89", "354-08", "imagerie", "Trois signes sur une image", "uniqu
     "Éléments",
     "L’entérolithotomie traite l’urgence.",
     ("SFR · Guide du bon usage des examens d’imagerie", "https://gbu.radiologie.fr"), saisie=unique("+Aérobilie, calcul, occlusion", "Fièvre, ictère, douleur", "Ascite, splénomégalie, varices", "Pneumopéritoine, abcès, fistule")))
+C(Carte("v71-354-90", "354-05", "biologie", "Une sonde qui se remplit", "unique", 6,
+    "Occlusion : que donnent des vomissements abondants sur les gaz du sang ?",
+    ["Une alcalose"],
+    ["Chlore bas", "Potassium à corriger"],
+    "Trouble",
+    "Des lactates normaux n’éliminent pas une ischémie.",
+    ("SNFGE · Occlusions intestinales", "https://www.snfge.org"), saisie=unique("+Une alcalose", "Une hypercapnie primitive", "Une hyperoxie", "Une méthémoglobinémie")))

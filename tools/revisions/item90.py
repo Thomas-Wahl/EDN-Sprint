@@ -1748,3 +1748,10 @@ C(Carte("v71-090-89", "090-09", "prises-en-charge", "Un voisin précieux", "uniq
     "Devenir",
     "Une parésie transitoire reste fréquente.",
     ("Collège français d’ORL · Pathologie des glandes salivaires", "https://www.orlfrance.org"), saisie=unique("+Il est disséqué et préservé", "Il est coupé puis suturé", "Il est ignoré du chirurgien", "Il est retiré avec la glande")))
+C(Carte("v71-090-90", "090-03", "signes", "Pas de lien avec les repas", "unique", 6,
+    "Pathologies des glandes salivaires : quelle plainte fait suspecter une tumeur ?",
+    ["Un nodule permanent"],
+    ["Indolore", "Paralysie faciale à chercher"],
+    "Plainte",
+    "Une paralysie faciale associée évoque la malignité.",
+    ("Collège français d’ORL · Pathologie des glandes salivaires", "https://www.orlfrance.org"), saisie=unique("+Un nodule permanent", "Un gonflement aux repas", "Une bouche sèche", "Une fièvre avec trismus")))

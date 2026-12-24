@@ -622,3 +622,38 @@ C(Carte("v71-288-11", "288-03", "mecanismes", "Vingt minutes, porte fermée", "u
     "Mécanisme",
     "Fibres et temps court aux toilettes limitent ce phénomène.",
     ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 288 Pathologie hémorroïdaire", "https://www.snfge.org"), saisie=unique("+Une hyperpression lors de la poussée", "Une infection des glandes", "Une ischémie colique", "Une allergie locale")))
+C(Carte("v71-288-12", "288-04", "signes", "Elle rentre toute seule", "unique", 6,
+    "Hémorroïde extériorisée à la selle, réduction spontanée : quel grade ?",
+    ["Grade 2"],
+    ["Classification de Goligher", "Ligature élastique possible"],
+    "Grade",
+    "S’il faut la main pour la rentrer, on passe au suivant.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 288 Pathologie hémorroïdaire", "https://www.snfge.org"), saisie=unique("+Grade 2", "Grade 1", "Grade 3", "Grade 4")))
+C(Carte("v71-288-13", "288-10", "signes", "Lire les plis", "unique", 7,
+    "Prolapsus total du rectum : comment sont disposés les plis de la muqueuse ?",
+    ["Circulaires, concentriques"],
+    ["Cylindre extériorisé", "Femme âgée"],
+    "Disposition",
+    "Des plis radiaires orientent vers des hémorroïdes.",
+    ("SNFCP · Recommandations pour la pratique clinique sur le traitement de la maladie hémorroïdaire (2016)", "https://www.snfcp.org"), saisie=unique("+Circulaires, concentriques", "Radiaires, en rayons", "Longitudinaux, parallèles", "Absents, muqueuse lisse")))
+C(Carte("v71-288-14", "288-15", "medicaments", "Un mot qui inquiète", "unique", 5,
+    "Caillot d’une hémorroïde externe : faut-il un anticoagulant ?",
+    ["Aucune indication"],
+    ["Hors des veines profondes", "AINS et laxatif"],
+    "Place",
+    "Le mot « thrombose » trompe souvent les patients.",
+    ("SNFCP · Recommandations pour la pratique clinique sur le traitement de la maladie hémorroïdaire (2016)", "https://www.snfcp.org"), saisie=unique("+Aucune indication", "Trois mois d’AOD", "HBPM préventive dix jours", "Héparine en crème")))
+C(Carte("v71-288-15", "288-15", "prises-en-charge", "Une douleur à soulager", "unique", 5,
+    "Caillot anal unique de 24 heures, douleur intense : quel geste au cabinet ?",
+    ["Incision ou excision"],
+    ["Anesthésie locale", "Soulagement immédiat"],
+    "Geste",
+    "On s’abstient si l’œdème domine ou en cas de caillots multiples.",
+    ("SNFCP · Recommandations pour la pratique clinique sur le traitement de la maladie hémorroïdaire (2016)", "https://www.snfcp.org"), saisie=unique("+Incision ou excision", "Ligature élastique", "Injection sclérosante", "Dilatation anale")))
+C(Carte("v71-288-16", "288-04", "signes", "Un réveil pénible", "unique", 6,
+    "Douleur anale brutale après un effort : que voit-on dans la thrombose externe ?",
+    ["Tuméfaction bleue douloureuse"],
+    ["Marge anale", "Caillot palpable"],
+    "Aspect",
+    "Elle se résorbe seule en une à deux semaines.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 288 Pathologie hémorroïdaire", "https://www.snfge.org"), saisie=unique("+Tuméfaction bleue douloureuse", "Fente blanche postérieure", "Orifice punctiforme purulent", "Placard érythémateux")))

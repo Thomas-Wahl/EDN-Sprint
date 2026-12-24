@@ -2174,3 +2174,31 @@ C(Carte("v71-203-104", "203-09", "etiologies", "Plus de voix, plus d’air", "un
     "Diagnostic",
     "S’il passe dans une bronche, le cornage disparaît.",
     ("Collège des enseignants de pneumologie · Dyspnée", "https://cep-pneumo.org"), saisie=unique("+Corps étranger laryngé", "Laryngite sous-glottique", "Épiglottite", "Laryngomalacie")))
+C(Carte("v71-203-105", "203-04", "signes", "Regarder le cou", "unique", 6,
+    "Détresse respiratoire : quel signe de gravité circulatoire se voit au cou ?",
+    ["Turgescence jugulaire"],
+    ["Demi-assis", "Cœur droit débordé"],
+    "Signe",
+    "Marbrures et tension basse complètent la liste.",
+    ("Collège des enseignants de pneumologie · Dyspnée", "https://cep-pneumo.org"), saisie=unique("+Turgescence jugulaire", "Goitre plongeant", "Ganglion sus-claviculaire", "Torticolis")))
+C(Carte("v71-203-106", "203-11", "seuils", "Ni trop, ni trop peu", "unique", 4,
+    "Exacerbation de BPCO : quelle saturation viser sous oxygène ?",
+    ["88-92 %"],
+    ["Venturi", "Gaz du sang à trente minutes"],
+    "Cible",
+    "Trop d’oxygène aggrave l’hypercapnie.",
+    ("Collège des enseignants de pneumologie · Dyspnée", "https://cep-pneumo.org"), saisie=unique("+88-92 %", "94-98 %", "75-80 %", "99-100 %")))
+C(Carte("v71-203-107", "203-11", "prises-en-charge", "Un repas interrompu", "unique", 5,
+    "Désobstruction d’un adulte conscient qui ne tousse plus : quelle séquence ?",
+    ["5 claques puis Heimlich"],
+    ["Paume entre les omoplates", "À répéter"],
+    "Séquence",
+    "Chez la femme enceinte et l’obèse, on comprime le thorax.",
+    ("Collège des enseignants de pneumologie · Dyspnée", "https://cep-pneumo.org"), saisie=unique("+5 claques puis Heimlich", "Massage cardiaque puis insufflations", "Doigt au fond de la gorge puis eau", "Trachéotomie puis oxygène")))
+C(Carte("v71-203-108", "203-11", "signes", "Un repas qui tourne mal", "unique", 5,
+    "Fausse route massive : comment reconnaître une asphyxie totale ?",
+    ["Ni parler ni tousser"],
+    ["Mains à la gorge", "Agir sans délai"],
+    "Signe",
+    "Une toux efficace doit être respectée.",
+    ("Collège des enseignants de pneumologie · Dyspnée", "https://cep-pneumo.org"), saisie=unique("+Ni parler ni tousser", "Voix rauque et toux forte", "Pleurs bruyants", "Hoquet et salivation")))
