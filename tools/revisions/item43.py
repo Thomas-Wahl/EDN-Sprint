@@ -749,3 +749,17 @@ C(Carte("v71-043-19", "043-02", "signes", "Voir d’où vient le sang", "unique"
     "Examen",
     "Il montre aussi un col suspect.",
     ("CNGOF · Ménométrorragies, recommandations 2008 ; prise en charge des myomes 2011, actualisation 2022", "https://www.cngof.fr"), saisie=unique("+Examen au spéculum", "Bandelette urinaire", "Palpation du foie", "Toucher rectal")))
+C(Carte("v71-043-20", "043-09", "medicaments", "Cinq ans de tranquillité", "unique", 1,
+    "Règles trop abondantes depuis deux ans, utérus normal, contraception souhaitée : que poser ?",
+    ["DIU au lévonorgestrel"],
+    ["Endomètre atrophié", "Pertes réduites de plus de 80 %"],
+    "Dispositif",
+    "Il réduit les pertes de plus de 80 %.",
+    ("CNGOF · Ménométrorragies, recommandations 2008 ; prise en charge des myomes 2011, actualisation 2022", "https://www.cngof.fr"), saisie=unique("+DIU au lévonorgestrel", "DIU au cuivre", "Pessaire", "Anneau vaginal sans hormone")))
+C(Carte("v71-043-21", "043-09", "medicaments", "Arrêter le saignement ce soir", "unique", 2,
+    "Règles hémorragiques, Hb à 8, échographie normale : quel hormonal en attaque ?",
+    ["Œstroprogestatif à forte dose"],
+    ["Éliminer grossesse et contre-indication vasculaire", "Fer associé"],
+    "Traitement",
+    "On élimine d’abord grossesse et contre-indication vasculaire.",
+    ("CNGOF · Ménométrorragies, recommandations 2008 ; prise en charge des myomes 2011, actualisation 2022", "https://www.cngof.fr"), saisie=unique("+Œstroprogestatif à forte dose", "DIU au cuivre", "Agoniste de la GnRH", "Clomifène")))

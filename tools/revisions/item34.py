@@ -586,3 +586,31 @@ C(Carte("v71-034-20", "034-02", "maladies", "Sept jours après la naissance", "u
     "Diagnostic",
     "Le post-partum est la période la plus à risque.",
     ("CNGOF · Référentiel de gynécologie-obstétrique, item 34 Suites de couches pathologiques", "https://cngof.fr"), saisie=unique("+Thrombose veineuse profonde", "Rupture du tendon d’Achille", "Crampe musculaire", "Érysipèle")))
+C(Carte("v71-034-21", "034-07", "medicaments", "Du premier jour au relais", "unique", 2,
+    "Phlébite douze jours après l’accouchement, sein donné : quel schéma anticoagulant ?",
+    ["HBPM puis AVK"],
+    ["Passage lacté négligeable", "Relais selon l’INR"],
+    "Traitement",
+    "Leur passage dans le lait est négligeable.",
+    ("CNGOF · RPC Hémorragies du post-partum (2014) et Prévention de la maladie thromboembolique veineuse en post-partum (2015)", "https://cngof.fr"), saisie=unique("+HBPM puis AVK", "Rivaroxaban seul", "Aspirine puis clopidogrel", "Fluindione seule d’emblée")))
+C(Carte("v71-034-22", "034-07", "medicaments", "Pas de données, pas de prise", "unique", 1,
+    "Apixaban avant la grossesse, tétées exclusives aujourd’hui : que faire des AOD ?",
+    ["Les éviter"],
+    ["Passage dans le lait", "Alternative : AVK"],
+    "Conduite",
+    "Une AVK les remplace.",
+    ("CNGOF · RPC Hémorragies du post-partum (2014) et Prévention de la maladie thromboembolique veineuse en post-partum (2015)", "https://cngof.fr"), saisie=unique("+Les éviter", "Les reprendre à demi-dose", "Les prendre le soir", "Les associer à l’aspirine")))
+C(Carte("v71-034-23", "034-07", "medicaments", "Un vieux médicament rassurant", "unique", 2,
+    "Mère qui nourrit au sein, relais oral d’une héparine : quelle molécule choisir ?",
+    ["Warfarine"],
+    ["INR à surveiller", "Passage lacté quasi nul"],
+    "Molécule",
+    "L’INR reste à surveiller.",
+    ("CNGOF · RPC Hémorragies du post-partum (2014) et Prévention de la maladie thromboembolique veineuse en post-partum (2015)", "https://cngof.fr"), saisie=unique("+Warfarine", "Apixaban", "Dabigatran", "Phénindione")))
+C(Carte("v71-034-24", "034-07", "imagerie", "Le sein attendra une tétée ?", "unique", 2,
+    "Dyspnée brutale à J8 d’une césarienne, mère qui nourrit au sein : quelle image demander ?",
+    ["Angioscanner thoracique"],
+    ["Allaitement poursuivi", "Passage de l’iode dans le lait infime"],
+    "Examen",
+    "Le passage de l’iode dans le lait est infime.",
+    ("CNGOF · RPC Hémorragies du post-partum (2014) et Prévention de la maladie thromboembolique veineuse en post-partum (2015)", "https://cngof.fr"), saisie=unique("+Angioscanner thoracique", "IRM mammaire", "Radiographie seule", "Échographie abdominale")))

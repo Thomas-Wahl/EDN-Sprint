@@ -1259,3 +1259,17 @@ C(Carte("v71-074-35", "074-20", "complications", "Une chute qui coûte cher", "u
     "Accident",
     "La déprescription progressive réduit ce risque.",
     ("Collège national de pharmacologie médicale · Référentiel de pharmacologie, psychotropes", "https://pharmacomedicale.org"), saisie=unique("+Fracture du col fémoral", "Entorse de la cheville", "Fracture de fatigue", "Rupture du tendon d’Achille")))
+C(Carte("v71-074-36", "074-13", "medicaments", "Lent mais propre", "unique", 3,
+    "Agoniste partiel 5-HT1A contre l’anxiété généralisée : quelle molécule ?",
+    ["Buspirone"],
+    ["Pas de sevrage", "Effet retardé"],
+    "Molécule",
+    "Elle n’entraîne pas de sevrage.",
+    ("Collège national des universitaires en psychiatrie (CNUP) · Référentiel de psychiatrie, item 74", "https://www.asso-aesp.fr"), saisie=unique("+Buspirone", "Alprazolam", "Méprobamate", "Clonazépam")))
+C(Carte("v71-074-37", "074-13", "complications", "Un ECG avant l’Atarax", "unique", 2,
+    "Antihistaminique anxiolytique chez une femme de 80 ans sous amiodarone : quel danger ?",
+    ["Allongement du QT"],
+    ["Torsades de pointes", "Dose maximale réduite"],
+    "Risque",
+    "Il expose aux torsades de pointes.",
+    ("Collège national des universitaires en psychiatrie (CNUP) · Référentiel de psychiatrie, item 74", "https://www.asso-aesp.fr"), saisie=unique("+Allongement du QT", "Bloc de branche isolé", "HTA maligne", "Péricardite")))

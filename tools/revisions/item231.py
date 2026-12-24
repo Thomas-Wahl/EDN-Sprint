@@ -1684,3 +1684,31 @@ C(Carte("v71-231-31", "231-11", "imagerie", "Une pause sans rythme", "unique", 3
     "Trouble",
     "Le bloc sino-auriculaire donne un multiple exact.",
     ("ESC 2021 · Stimulation cardiaque et resynchronisation", "https://doi.org/10.1093/eurheartj/ehab364"), saisie=unique("+Arrêt sinusal", "Bloc sino-auriculaire", "Bloc de Mobitz 1", "Extrasystole bloquée")))
+C(Carte("v71-231-32", "231-02", "seuils", "Un peu plus long chez elle", "unique", 2,
+    "ECG d’une femme de 30 ans : jusqu’à quelle valeur le QT corrigé reste-t-il normal ?",
+    ["460 ms"],
+    ["Dix de plus que chez l’homme", "Formule de Bazett"],
+    "Limite",
+    "C’est 10 ms de plus que chez l’homme.",
+    ("Collège national des enseignants de cardiologie · Référentiel", "https://www.sfcardio.fr"), saisie=unique("+460 ms", "320 ms", "380 ms", "560 ms")))
+C(Carte("v71-231-33", "231-02", "seuils", "La règle des grands carreaux", "unique", 1,
+    "Entre deux QRS réguliers, 15 mm de papier à 25 mm/s : quelle fréquence ?",
+    ["100/min"],
+    ["300 divisé par le nombre de carreaux", "Papier à vitesse standard"],
+    "Fréquence",
+    "On divise 300 par le nombre de grands carreaux.",
+    ("Collège national des enseignants de cardiologie · Référentiel", "https://www.sfcardio.fr"), saisie=unique("+100/min", "50/min", "75/min", "150/min")))
+C(Carte("v71-231-34", "231-02", "imagerie", "Un axe très à gauche", "unique", 2,
+    "QRS à −60°, durée 100 ms, qR en DI, aVL : quel trouble de conduction ?",
+    ["Hémibloc antérieur gauche"],
+    ["S en DII, DIII et aVF", "QRS à peine élargis"],
+    "Diagnostic",
+    "On voit des ondes S en DII, DIII et aVF.",
+    ("Collège national des enseignants de cardiologie · Référentiel", "https://www.sfcardio.fr"), saisie=unique("+Hémibloc antérieur gauche", "Bloc de branche droit", "Hémibloc postérieur", "Préexcitation")))
+C(Carte("v71-231-35", "231-02", "seuils", "Le vecteur bascule à droite", "unique", 2,
+    "Cœur pulmonaire : à partir de quel axe du QRS parler de déviation droite ?",
+    ["110 degrés"],
+    ["DI négatif, aVF positif", "Morphologie longiligne tolérée"],
+    "Seuil",
+    "DI est négatif et aVF positif.",
+    ("Collège national des enseignants de cardiologie · Référentiel", "https://www.sfcardio.fr"), saisie=unique("+110 degrés", "30 degrés", "60 degrés", "250 degrés")))

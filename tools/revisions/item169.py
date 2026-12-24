@@ -1028,3 +1028,10 @@ C(Carte("v71-169-31", "169-01", "sante-publique", "Chaque année en France", "un
     "Nombre",
     "HSH et personnes nées à l’étranger sont les plus touchés.",
     ("Santé publique France · Bulletin de santé publique VIH et IST", "https://www.santepubliquefrance.fr"), saisie=unique("+≈ 5 000", "≈ 500", "≈ 50 000", "≈ 200 000")))
+C(Carte("v71-169-32", "169-10", "imagerie", "Des couronnes dans le cerveau", "unique", 2,
+    "VIH à 60 CD4, convulsions, scanner injecté : quel aspect évoque Toxoplasma gondii ?",
+    ["Abcès multiples en anneau, œdème"],
+    ["Noyaux gris souvent touchés", "Traitement d’épreuve"],
+    "Imagerie",
+    "Un traitement d’épreuve est débuté sans biopsie.",
+    ("CMIT · E. Pilly, ECN Pilly, item 169", "https://www.infectiologie.com"), saisie=unique("+Abcès multiples en anneau, œdème", "Lésion unique homogène périventriculaire", "Atrophie diffuse", "Démyélinisation sans effet de masse")))

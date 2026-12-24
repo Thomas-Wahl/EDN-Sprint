@@ -447,3 +447,17 @@ C(Carte("v71-041-17", "041-04", "sante-publique", "Des années de douleur", "uni
     "Durée",
     "Les douleurs de règles sont trop souvent banalisées.",
     ("HAS-CNGOF · Prise en charge de l’endométriose, recommandations de bonne pratique (2017)", "https://www.has-sante.fr"), saisie=unique("+≈ 7 ans", "≈ 2 mois", "≈ 30 ans", "≈ 6 semaines")))
+C(Carte("v71-041-18", "041-02", "sante-publique", "Une femme sur dix", "unique", 1,
+    "Douleurs de règles invalidantes : quelle proportion de femmes a une endométriose ?",
+    ["10 %"],
+    ["Retard diagnostique de sept ans", "Souvent méconnue"],
+    "Prévalence",
+    "Le retard au diagnostic est d’environ sept ans.",
+    ("HAS-CNGOF · Prise en charge de l’endométriose, recommandations de bonne pratique (2017)", "https://www.has-sante.fr"), saisie=unique("+10 %", "0,5 %", "40 %", "65 %")))
+C(Carte("v71-041-19", "041-02", "sante-publique", "Quand la grossesse ne vient pas", "unique", 2,
+    "Bilan d’infertilité féminine : quelle proportion révèle une endométriose ?",
+    ["20 à 50 %"],
+    ["Lésions souvent muettes", "Cœlioscopie si doute"],
+    "Proportion",
+    "Les lésions sont souvent peu symptomatiques.",
+    ("HAS-CNGOF · Prise en charge de l’endométriose, recommandations de bonne pratique (2017)", "https://www.has-sante.fr"), saisie=unique("+20 à 50 %", "1 à 2 %", "5 à 8 %", "80 à 90 %")))

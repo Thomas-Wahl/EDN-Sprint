@@ -479,3 +479,17 @@ C(Carte("v71-054-15", "054-04", "biologie", "Un critère de Kocher", "unique", 2
     "Seuil",
     "On ponctionne sans attendre si plusieurs critères sont réunis.",
     ("SOFOP · Collège de chirurgie orthopédique pédiatrique, item 54 Boiterie chez l’enfant", "https://www.sofop.org"), saisie=unique("+20 mg/L", "2 mg/L", "5 mg/L", "200 mg/L")))
+C(Carte("v71-054-16", "054-03", "signes", "Le premier mouvement perdu", "unique", 1,
+    "Boiterie de 5 ans, hanche examinée jambe pliée : quel mouvement est limité en premier ?",
+    ["Limitation de la rotation interne"],
+    ["Épanchement", "Comparer au côté sain"],
+    "Signe",
+    "On compare toujours au côté sain.",
+    ("SOFOP · Collège de chirurgie orthopédique pédiatrique, item 54 Boiterie chez l’enfant", "https://www.sofop.org"), saisie=unique("+Limitation de la rotation interne", "Extension du genou", "Flexion dorsale du pied", "Adduction active contre résistance")))
+C(Carte("v71-054-17", "054-03", "etiologies", "Fébrile et refuse de marcher", "unique", 1,
+    "Trois ans, fébrile, ne pose plus le pied, CRP à 90 : que chercher d’abord ?",
+    ["Infection ostéoarticulaire"],
+    ["Kingella kingae avant 4 ans", "Ponction et IRM"],
+    "Hypothèse",
+    "Avant 4 ans, Kingella kingae est fréquente.",
+    ("SOFOP · Collège de chirurgie orthopédique pédiatrique, item 54 Boiterie chez l’enfant", "https://www.sofop.org"), saisie=unique("+Infection ostéoarticulaire", "Synovite aiguë transitoire", "Ostéochondrite", "Fracture en cheveu")))

@@ -1375,3 +1375,17 @@ C(Carte("v71-036-24", "036-07", "medicaments", "Un implant court-circuité", "un
     "Antiépileptique",
     "Un DIU au cuivre évite cette interaction.",
     ("HAS · Fiches mémo contraception (2019)", "https://www.has-sante.fr"), saisie=unique("+Carbamazépine", "Lévétiracétam", "Valproate", "Lamotrigine")))
+C(Carte("v71-036-25", "036-10", "medicaments", "Pilules récentes, risque plus fort", "unique", 1,
+    "Désogestrel, gestodène ou drospirénone associés à l’éthinylestradiol : quelles générations majorent les phlébites ?",
+    ["3e-4e génération"],
+    ["Lévonorgestrel préféré", "Risque doublé environ"],
+    "Génération",
+    "On commence par le lévonorgestrel, moins à risque.",
+    ("HAS · Fiches mémo contraception (2019)", "https://www.has-sante.fr"), saisie=unique("+3e-4e génération", "1re génération", "2e génération", "Micropilules sans œstrogène")))
+C(Carte("v71-036-26", "036-10", "etiologies", "L’âge et le tabac", "unique", 1,
+    "Infarctus sous pilule combinée : chez quelle femme le risque est-il le plus fort ?",
+    ["Fumeuse de plus de 35 ans"],
+    ["Contre-indication", "Proposer un progestatif seul"],
+    "Terrain",
+    "On lui propose un progestatif seul ou un DIU.",
+    ("HAS · Fiches mémo contraception (2019)", "https://www.has-sante.fr"), saisie=unique("+Fumeuse de plus de 35 ans", "Sportive de 20 ans", "Végétarienne de 30 ans", "Mince de 25 ans")))

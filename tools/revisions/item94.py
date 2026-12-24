@@ -1300,3 +1300,10 @@ C(Carte("v71-094-37", "094-16", "signes", "Du bout du doigt", "unique", 2,
     "Geste",
     "Un toucher rectal permet aussi de le mobiliser.",
     ("COFER · Référentiel de rhumatologie, item 94", "https://www.lecofer.org"), saisie=unique("+Palpation du coccyx", "Percussion des lombaires", "Rotation des hanches", "Élévation de la jambe tendue")))
+C(Carte("v71-094-38", "094-02", "sante-publique", "Le temps travaille pour vous", "unique", 1,
+    "Lumbago sans drapeau rouge : quelle chance d’être rétabli au bout d’un mois et demi ?",
+    ["≈ 90 %"],
+    ["Rester actif", "Récidives fréquentes toutefois"],
+    "Proportion",
+    "Les récidives restent fréquentes.",
+    ("COFER · Référentiel de rhumatologie, item 94", "https://www.lecofer.org"), saisie=unique("+≈ 90 %", "≈ 20 %", "≈ 40 %", "≈ 60 %")))

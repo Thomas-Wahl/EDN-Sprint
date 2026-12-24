@@ -475,3 +475,10 @@ C(Carte("v71-005-03", "005-05", "sante-publique", "Devant le conseil de l’Ordr
     "Objet",
     "Elle ne verse pas d’indemnité à la victime.",
     ("Collège des enseignants de médecine légale · Référentiel, item 5 Responsabilités médicales", "https://www.legifrance.gouv.fr"), saisie=unique("+Manquement au Code de déontologie", "Accident médical sans faute", "Conflit de voisinage", "Erreur de facturation fiscale")))
+C(Carte("v71-005-04", "005-10", "sante-publique", "Prouver la faute, ou pas", "unique", 2,
+    "Infection après une arthroscopie en clinique : le patient doit-il démontrer une faute ? Quel régime ?",
+    ["De plein droit"],
+    ["Cause étrangère seule exonératoire", "Loi du 4 mars 2002"],
+    "Régime",
+    "La clinique s’exonère en prouvant une cause étrangère.",
+    ("Loi n° 2002-303 du 4 mars 2002 relative aux droits des malades (art. L. 1142-1 et suivants CSP)", "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000006171028"), saisie=unique("+De plein droit", "Pour faute prouvée", "Pour risque pénal", "Pour défaut d’assurance")))

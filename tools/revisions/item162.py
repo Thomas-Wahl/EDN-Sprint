@@ -1669,3 +1669,17 @@ C(Carte("v71-162-32", "162-12", "scores", "Trois sur quatre", "unique", 2,
     "Critères",
     "Trois critères sur quatre suffisent.",
     ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Amsel", "Nugent", "Centor", "Duke")))
+C(Carte("v71-162-33", "162-03", "prises-en-charge", "Le lendemain, pas la semaine d’après", "unique", 1,
+    "Préservatif rompu hier avec un partenaire séropositif non traité : que prescrire aux urgences ?",
+    ["Traitement post-exposition antirétroviral"],
+    ["Avant 48 heures", "Quatre semaines de comprimés"],
+    "Mesure",
+    "Il dure quatre semaines.",
+    ("HAS-CNS · Recommandations de prise en charge des IST (2024)", "https://www.has-sante.fr"), saisie=unique("+Traitement post-exposition antirétroviral", "Vaccin contre le virus", "Immunoglobulines", "Antibiotique préventif seul")))
+C(Carte("v71-162-34", "162-14", "maladies", "Pustules, poignet et tendon", "unique", 2,
+    "Fièvre, arthralgies migratrices, trois pustules des doigts, 24 ans : quelle IST ?",
+    ["Gonococcie disséminée"],
+    ["Hémocultures et PCR génitale", "Ceftriaxone"],
+    "Diagnostic",
+    "On la traite par ceftriaxone.",
+    ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Gonococcie disséminée", "Syphilis secondaire", "Herpès génital", "Chancre mou")))

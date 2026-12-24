@@ -392,3 +392,24 @@ C(Carte("v71-039-04", "039-04", "prises-en-charge", "Avant tout traitement toxiq
     "Mesure",
     "Le CECOS s’en charge en quelques jours.",
     ("Agence de la biomédecine · Rapport médical et scientifique, assistance médicale à la procréation", "https://www.agence-biomedecine.fr"), saisie=unique("+Conserver du sperme", "Dosage de la testostérone", "Congeler un fragment de rein", "Attendre la guérison")))
+C(Carte("v71-039-05", "039-01", "sante-publique", "Du laboratoire au transfert", "unique", 2,
+    "FIV, insémination, don d’ovocytes : comment la loi définit-elle ce qui les réunit ?",
+    ["Techniques cliniques et biologiques"],
+    ["Gamètes, embryons, conservation", "Centres autorisés"],
+    "Définition",
+    "Elles sont pratiquées dans des centres autorisés.",
+    ("Loi n° 2021-1017 du 2 août 2021 relative à la bioéthique", "https://www.legifrance.gouv.fr"), saisie=unique("+Techniques cliniques et biologiques", "Traitements hormonaux seuls", "Conseils de fertilité", "Chirurgie des trompes")))
+C(Carte("v71-039-06", "039-09", "sante-publique", "Le droit de savoir", "unique", 2,
+    "Né d’un don de sperme en 2024 : à quel moment pourra-t-il connaître l’identité du donneur ?",
+    ["À sa majorité, s’il le demande"],
+    ["Consentement obligatoire du donneur", "Commission dédiée"],
+    "Accès",
+    "Le donneur doit y consentir avant le don.",
+    ("Loi n° 2021-1017 du 2 août 2021 relative à la bioéthique", "https://www.legifrance.gouv.fr"), saisie=unique("+À sa majorité, s’il le demande", "À sa naissance, automatiquement", "À 12 ans, avec ses parents", "Après la mort du donneur")))
+C(Carte("v71-039-07", "039-07", "seuils", "Un âge limite légal", "unique", 2,
+    "Embryons congelés d’une femme de 44 ans : avant quel anniversaire doit-on les transférer ?",
+    ["45 ans"],
+    ["Décret de 2021", "Ponction d’ovocytes : 43 ans"],
+    "Limite",
+    "Pour la ponction d’ovocytes, la limite est de 43 ans.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique, item 39 Assistance médicale à la procréation", "https://www.cngof.fr"), saisie=unique("+45 ans", "38 ans", "50 ans", "55 ans")))

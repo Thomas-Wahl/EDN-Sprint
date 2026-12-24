@@ -407,3 +407,10 @@ C(Carte("v71-271-10", "271-07", "medicaments", "IPP du nourrisson", "unique", 6,
     "Indication",
     "Les pleurs et les régurgitations isolés ne relèvent pas d’un IPP : ils exposent à des infections digestives et respiratoires.",
     ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 271 Reflux gastro-œsophagien", "https://www.snfge.org"), saisie=unique("+Œsophagite érosive prouvée", "Pleurs inexpliqués", "Régurgitations simples", "Toux nocturne isolée")))
+C(Carte("v71-271-11", "271-02", "mecanismes", "Pas trop d’acide, mais au mauvais endroit", "unique", 2,
+    "Reflux gastro-œsophagien : que montre la mesure de la sécrétion de l’estomac ?",
+    ["Normale"],
+    ["Barrière du cardia en cause", "IPP efficaces quand même"],
+    "Sécrétion acide",
+    "C’est la barrière du cardia qui est défaillante.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 271 Reflux gastro-œsophagien", "https://www.snfge.org"), saisie=unique("+Normale", "Effondrée", "Multipliée par dix", "Absente la nuit")))

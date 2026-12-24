@@ -1680,3 +1680,38 @@ C(Carte("v71-047-26", "047-04", "signes", "Un œil qui part encore", "unique", 1
     "Âge",
     "Permanent, il est anormal d’emblée.",
     ("Société française d’ophtalmologie · Dépistage des troubles visuels de l’enfant", "https://www.sfo-online.fr"), saisie=unique("+4 mois", "1 semaine", "12 mois", "24 mois")))
+C(Carte("v71-047-27", "047-10", "imagerie", "Un écho dans l’oreille", "unique", 1,
+    "Deuxième jour de vie, sonde dans le conduit, bébé endormi : que recueille-t-on ?",
+    ["Otoémissions acoustiques"],
+    ["Cellules ciliées externes", "Autre test : PEA automatisés"],
+    "Test",
+    "Elles viennent des cellules ciliées externes.",
+    ("HAS · Surdité de l’enfant : repérage et diagnostic", "https://www.has-sante.fr"), saisie=unique("+Otoémissions acoustiques", "Potentiels visuels", "Réflexe rotulien", "Tympanogramme")))
+C(Carte("v71-047-28", "047-10", "etiologies", "Une oreille pleine de colle", "unique", 1,
+    "Écolier de maternelle qui fait répéter, tympans mats et rétractés : quelle maladie ?",
+    ["Otite séromuqueuse"],
+    ["Tympanogramme plat", "Hypertrophie adénoïdienne"],
+    "Cause",
+    "Le tympanogramme est plat.",
+    ("HAS · Surdité de l’enfant : repérage et diagnostic", "https://www.has-sante.fr"), saisie=unique("+Otite séromuqueuse", "Otospongiose", "Surdité brusque", "Neurinome")))
+C(Carte("v71-047-29", "047-14", "sante-publique", "Un bébé sur mille, ou presque", "unique", 1,
+    "Dépistage auditif systématique à la maternité : quelle fréquence le justifie ?",
+    ["1 à 2 pour 1 000"],
+    ["Déficit bilatéral permanent", "Plus fréquent en réanimation néonatale"],
+    "Fréquence",
+    "Elle est plus élevée en réanimation néonatale.",
+    ("HAS · Surdité de l’enfant : repérage et diagnostic", "https://www.has-sante.fr"), saisie=unique("+1 à 2 pour 1 000", "1 à 2 pour 100 000", "1 à 2 pour 20", "8 à 10 pour 1 000")))
+C(Carte("v71-047-30", "047-14", "sante-publique", "Signer, parler, ou les deux", "unique", 2,
+    "Langue des signes ou implant et oralisation d’un enfant sourd : comment trancher ?",
+    ["Avec la famille, selon son projet"],
+    ["Information complète et neutre", "Deux langues combinables"],
+    "Décision",
+    "Les deux modes peuvent se combiner.",
+    ("HAS · Surdité de l’enfant : repérage et diagnostic", "https://www.has-sante.fr"), saisie=unique("+Avec la famille, selon son projet", "Par l’école, selon la classe", "Par l’ORL seul", "Par la sécurité sociale")))
+C(Carte("v71-047-31", "047-14", "signes", "Le silence des syllabes", "unique", 1,
+    "Visite des 12 mois, pas de « bababa » : quel signe d’alerte auditive noter ?",
+    ["Babillage absent ou disparu"],
+    ["Sourd profond : vocalises avant 6 mois possibles", "Audiométrie"],
+    "Signe",
+    "Un bébé sourd peut vocaliser avant 6 mois.",
+    ("HAS · Surdité de l’enfant : repérage et diagnostic", "https://www.has-sante.fr"), saisie=unique("+Babillage absent ou disparu", "Marche non acquise", "Refus des morceaux", "Sommeil agité")))

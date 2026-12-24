@@ -425,3 +425,17 @@ C(Carte("v71-308-14", "308-01", "maladies", "Des bouchons de mucus", "unique", 3
     "Lésion",
     "L’atteinte du canal principal est souvent opérée.",
     ("TNCD · Thésaurus national de cancérologie digestive, cancer du pancréas", "https://www.snfge.org/tncd"), saisie=unique("+TIPMP", "Pseudokyste", "Cystadénome séreux", "Pancréas annulaire")))
+C(Carte("v71-308-15", "308-06", "maladies", "Un canal trop large", "unique", 2,
+    "Tumeur mucineuse du pancréas, canal de Wirsung à 12 mm : quelle forme fait opérer ?",
+    ["Atteinte du canal principal"],
+    ["Dégénérescence dans plus de la moitié des cas", "Chirurgie si état général bon"],
+    "Forme",
+    "La chirurgie se discute si l’état général est bon.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 308 Tumeurs du pancréas", "https://www.snfge.org"), saisie=unique("+Atteinte du canal principal", "Atteinte d’un canal secondaire fin", "Kyste séreux", "Pseudokyste")))
+C(Carte("v71-308-16", "308-06", "maladies", "Un kyste au féminin", "unique", 3,
+    "Kyste pancréatique à coque épaisse, sans lien avec le Wirsung, chez une femme : quelle tumeur ?",
+    ["Cystadénome mucineux"],
+    ["ACE élevé dans le liquide", "Potentiel malin, résection"],
+    "Diagnostic",
+    "On le résèque à cause de son potentiel malin.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 308 Tumeurs du pancréas", "https://www.snfge.org"), saisie=unique("+Cystadénome mucineux", "Cystadénome séreux", "TIPMP", "Tumeur neuroendocrine")))

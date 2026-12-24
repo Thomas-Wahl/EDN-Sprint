@@ -743,3 +743,17 @@ C(Carte("v71-173-11", "173-02", "germes", "La maladie du dépeceur", "unique", 1
     "Gibier",
     "Des gants suffisent souvent à se protéger.",
     ("CMIT · E. Pilly, item 173 Zoonoses", "https://www.infectiologie.com"), saisie=unique("+Lièvre", "Sanglier", "Chevreuil", "Canard sauvage")))
+C(Carte("v71-173-12", "173-11", "germes", "Un nuage invisible", "unique", 2,
+    "Agneaux nés la semaine dernière, pneumopathie de l’éleveur : comment Coxiella l’a-t-elle infecté ?",
+    ["Inhalation d’aérosols de mise bas"],
+    ["Placenta très riche en germes", "Vent et poussières"],
+    "Transmission",
+    "Le vent peut porter les poussières à distance.",
+    ("CMIT · E. Pilly, item 173 Zoonoses", "https://www.infectiologie.com"), saisie=unique("+Inhalation d’aérosols de mise bas", "Piqûre de tique systématique", "Contact avec un chat", "Eau de boisson")))
+C(Carte("v71-173-13", "173-11", "germes", "Un troupeau à risque", "unique", 1,
+    "Hépatite fébrile d’un vétérinaire rural, Coxiella positive : quels animaux soignait-il surtout ?",
+    ["Chèvres et moutons"],
+    ["Avortements dans le troupeau", "Fromagerie"],
+    "Réservoir",
+    "Les avortements du troupeau doivent alerter.",
+    ("CMIT · E. Pilly, item 173 Zoonoses", "https://www.infectiologie.com"), saisie=unique("+Chèvres et moutons", "Pigeons et perruches", "Chats et chiens", "Porcs et sangliers")))

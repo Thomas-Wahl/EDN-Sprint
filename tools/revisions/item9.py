@@ -1010,3 +1010,10 @@ C(Carte("v71-009-05", "009-26", "sante-publique", "Savoir d’où l’on vient",
     "Condition",
     "Le donneur accepte cette règle avant de donner.",
     ("Collège des enseignants de médecine légale et de santé publique · Item 9, éthique médicale", "https://www.uness.fr"), saisie=unique("+À sa majorité, s’il le demande", "À six ans, avec ses parents", "Jamais", "À la naissance")))
+C(Carte("v71-009-06", "009-22", "sante-publique", "Première case de la loi", "unique", 2,
+    "Molécule testée contre placebo, administration imposée par le protocole : quelle catégorie de recherche ?",
+    ["1"],
+    ["Interventionnelle à risque non minime", "Autorisation de l’ANSM et avis du CPP"],
+    "Catégorie",
+    "Il faut l’autorisation de l’ANSM et l’avis du CPP.",
+    ("Code de la santé publique · Droits des malades (loi du 4 mars 2002), loi Claeys-Leonetti du 2 février 2016", "https://www.legifrance.gouv.fr"), saisie=unique("+1", "2", "3", "4")))

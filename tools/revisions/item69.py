@@ -232,3 +232,10 @@ C(Carte("v71-069-06", "069-08", "medicaments", "Lithium et allaitement", "unique
     "Alimentation",
     "Le lithium passe largement dans le lait et le nouveau-né l’élimine mal : l’allaitement est déconseillé.",
     ("Collège national des universitaires de psychiatrie · Référentiel, item 69 Troubles psychiques de la grossesse et du post-partum", "https://www.asso-aesp.fr"), saisie=unique("+Lait infantile", "Allaitement exclusif", "Allaitement la nuit", "Lait de vache")))
+C(Carte("v71-069-07", "069-03", "etiologies", "Un antécédent à demander", "unique", 1,
+    "Grossesse en cours : quel antécédent psychiatrique fait craindre un délire en post-partum immédiat ?",
+    ["Trouble bipolaire"],
+    ["Risque de une femme sur quatre environ", "Lithium discuté"],
+    "Facteur",
+    "Le lithium se discute en prévention.",
+    ("Collège national des universitaires de psychiatrie · Référentiel, item 69 Troubles psychiques de la grossesse et du post-partum", "https://www.asso-aesp.fr"), saisie=unique("+Trouble bipolaire", "Phobie des araignées", "Trouble anxieux léger", "Boulimie")))

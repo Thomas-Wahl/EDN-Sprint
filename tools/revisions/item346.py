@@ -555,3 +555,10 @@ C(Carte("v71-346-06", "346-01", "signes", "Souffler pour déclencher", "unique",
     "Épreuve",
     "On fait souffler l’enfant trois minutes sur un moulin.",
     ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, item 346", "https://www.sfpediatrie.com"), saisie=unique("+Hyperpnée", "Fixation d’un point", "Manœuvre de Valsalva", "Marche sur les talons")))
+C(Carte("v71-346-07", "346-03", "prises-en-charge", "Trop petit pour attendre", "unique", 1,
+    "Fièvre et crise convulsive avant 6 mois : quel prélèvement discuter en premier ?",
+    ["Ponction lombaire"],
+    ["Méningite à éliminer", "Signes méningés souvent absents"],
+    "Examen",
+    "À cet âge, les signes méningés manquent souvent.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, item 346", "https://www.sfpediatrie.com"), saisie=unique("+Ponction lombaire", "Myélogramme", "Test de la sueur", "Biopsie musculaire")))

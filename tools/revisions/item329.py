@@ -1573,3 +1573,38 @@ C(Carte("v71-329-45", "329-10", "prises-en-charge", "Une poche qui attend", "uni
     "Conduite",
     "On transfuse dans les 6 heures suivant la réception.",
     ("Établissement français du sang", "https://www.efs.sante.fr"), saisie=unique("+Retour au site de délivrance", "Conservation dans le frigo du service", "Réchauffage au bain-marie", "Transfusion à son voisin")))
+C(Carte("v71-329-46", "329-10", "prises-en-charge", "Goutte à goutte", "unique", 1,
+    "Premier quart d’heure d’un culot chez un adulte stable : quel réglage de la perfusion ?",
+    ["Lent"],
+    ["Réaction repérée avec peu de volume", "Accélérer ensuite si tout va bien"],
+    "Réglage",
+    "On accélère ensuite si tout va bien.",
+    ("Établissement français du sang", "https://www.efs.sante.fr"), saisie=unique("+Lent", "Maximal d’emblée", "Alternant arrêts et bolus", "Sous pression")))
+C(Carte("v71-329-47", "329-10", "medicaments", "Une voie réservée", "unique", 1,
+    "Paracétamol à injecter pendant un culot globulaire : peut-on le glisser dans la poche ?",
+    ["Non, jamais"],
+    ["Risque d’hémolyse et d’infection", "Voie veineuse dédiée"],
+    "Réponse",
+    "On utilise une autre voie veineuse.",
+    ("Établissement français du sang", "https://www.efs.sante.fr"), saisie=unique("+Non, jamais", "Oui, s’il est dilué", "Oui, après la moitié", "Oui, avec accord du malade")))
+C(Carte("v71-329-48", "329-10", "signes", "Un signal dans la sonde", "unique", 2,
+    "Culot en cours, douleur lombaire, frissons : quel aspect du bocal d’urines confirme l’hémolyse ?",
+    ["Urines rouges"],
+    ["Incompatibilité ABO", "Arrêt immédiat de la poche"],
+    "Aspect",
+    "On arrête la poche aussitôt.",
+    ("Établissement français du sang", "https://www.efs.sante.fr"), saisie=unique("+Urines rouges", "Urines laiteuses", "Urines vertes", "Urines claires abondantes")))
+C(Carte("v71-329-49", "329-10", "biologie", "La goutte qui se met en grains", "unique", 2,
+    "Carte de contrôle : le sang du malade s’agglutine avec l’anti-A. Que porte son globule rouge ?",
+    ["Antigène présent"],
+    ["Anticorps du réactif fixé", "Même lecture pour la poche"],
+    "Interprétation",
+    "Le réactif s’est fixé sur l’hématie.",
+    ("Établissement français du sang", "https://www.efs.sante.fr"), saisie=unique("+Antigène présent", "Anticorps absent du sérum", "Facteur rhésus négatif", "Hématie fœtale")))
+C(Carte("v71-329-50", "329-10", "sante-publique", "Ne rien jeter trop vite", "unique", 2,
+    "Transfusion finie sans incident à 14 h : jusqu’à quand conserver poche et carte de contrôle ?",
+    ["Au moins 2 heures"],
+    ["Enquête en cas de réaction", "Avec la tubulure"],
+    "Durée",
+    "On garde aussi la tubulure et la carte.",
+    ("Établissement français du sang", "https://www.efs.sante.fr"), saisie=unique("+Au moins 2 heures", "Au moins 2 semaines", "Au moins 10 minutes", "Au moins 3 mois")))

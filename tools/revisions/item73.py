@@ -257,3 +257,10 @@ C(Carte("v71-073-03", "073-07", "maladies", "Troisième vague", "unique", 7,
     "Thérapie",
     "La MBCT réduit les rechutes chez les patients ayant eu au moins trois épisodes dépressifs.",
     ("AESP · Référentiel de psychiatrie, item 73 Techniques psychothérapeutiques", "https://www.asso-aesp.fr"), saisie=unique("+Pleine conscience (MBCT)", "Psychanalyse", "Thérapie systémique", "Psychodrame")))
+C(Carte("v71-073-04", "073-08", "medicaments", "Réentraîner le cerveau", "unique", 1,
+    "Schizophrène stabilisé, mémoire et attention en berne : que vise l’entraînement sur ordinateur ?",
+    ["Améliorer les fonctions cognitives"],
+    ["Attention, mémoire, planification", "Réinsertion facilitée"],
+    "Objectif",
+    "La réinsertion en est facilitée.",
+    ("AESP · Référentiel de psychiatrie, item 73 Techniques psychothérapeutiques", "https://www.asso-aesp.fr"), saisie=unique("+Améliorer les fonctions cognitives", "Supprimer les hallucinations", "Remplacer l’antipsychotique", "Réduire le poids")))

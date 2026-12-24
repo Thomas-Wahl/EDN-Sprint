@@ -1503,3 +1503,17 @@ C(Carte("v71-095-48", "095-10", "signes", "Le geste de la nuit", "unique", 1,
     "Geste",
     "Ce signe de Flick est très évocateur.",
     ("HAS · Syndrome du canal carpien : prise en charge (2012)", "https://www.has-sante.fr"), saisie=unique("+Secouer la main", "Lever le bras", "Plier le coude", "Serrer le poing")))
+C(Carte("v71-095-49", "095-02", "signes", "Le talon ne porte plus", "unique", 1,
+    "Sciatique : douleur du dessus du pied, marche sur le talon difficile. Quelle racine ?",
+    ["L5"],
+    ["Extension du gros orteil faible", "Réflexe achilléen présent"],
+    "Racine",
+    "Le réflexe achilléen est conservé.",
+    ("COFER · Collège français des enseignants en rhumatologie, référentiel", "https://www.rhumatologie.asso.fr"), saisie=unique("+L5", "L2", "L3", "S1")))
+C(Carte("v71-095-50", "095-02", "signes", "Le petit doigt fourmille", "unique", 2,
+    "Névralgie cervicobrachiale jusqu’au cinquième doigt, main maladroite : quelle racine ?",
+    ["C8"],
+    ["Muscles intrinsèques faibles", "Aucun réflexe franc touché"],
+    "Racine",
+    "Les muscles de la main sont faibles.",
+    ("COFER · Collège français des enseignants en rhumatologie, référentiel", "https://www.rhumatologie.asso.fr"), saisie=unique("+C8", "C4", "C5", "C6")))

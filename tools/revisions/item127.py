@@ -437,3 +437,31 @@ C(Carte("v71-127-11", "127-08", "biologie", "Trop de liquide absorbé", "unique"
     "Trouble",
     "Le sérum physiologique en bipolaire évite ce risque.",
     ("AFU · Recommandations du CTMH sur la prise en charge de l’HBP (2023)", "https://www.urofrance.org"), saisie=unique("+Hyponatrémie", "Hyperkaliémie par hémolyse", "Hypercalcémie", "Hypophosphatémie")))
+C(Carte("v71-127-12", "127-05", "imagerie", "Uriner dans un entonnoir", "unique", 1,
+    "Hypertrophie bénigne : quel examen trace la courbe du volume uriné par seconde ?",
+    ["Débitmétrie"],
+    ["Qmax inférieur à 15 mL/s", "Au moins 150 mL urinés"],
+    "Examen",
+    "Il faut uriner au moins 150 mL.",
+    ("AFU · Recommandations du CTMH sur la prise en charge de l’HBP (2023)", "https://www.urofrance.org"), saisie=unique("+Débitmétrie", "Cystoscopie", "Cystographie", "Scintigraphie rénale")))
+C(Carte("v71-127-13", "127-05", "imagerie", "Ce qui reste au fond", "unique", 1,
+    "Après la miction, combien reste-t-il dans la vessie d’un prostatique ? Par quel examen le savoir ?",
+    ["Échographie"],
+    ["Seuil souvent retenu : 100 à 150 mL", "Paroi et prostate vues aussi"],
+    "Examen",
+    "La paroi vésicale et la prostate sont vues aussi.",
+    ("AFU · Recommandations du CTMH sur la prise en charge de l’HBP (2023)", "https://www.urofrance.org"), saisie=unique("+Échographie", "Radiographie simple", "Urétroscopie", "Scanner injecté")))
+C(Carte("v71-127-14", "127-05", "scores", "Sept questions et un sourire", "unique", 1,
+    "Symptômes du bas appareil d’un homme : quel autoquestionnaire de 0 à 35 remplir ?",
+    ["IPSS"],
+    ["Sept items", "Question de qualité de vie en plus"],
+    "Score",
+    "Une huitième question porte sur la qualité de vie.",
+    ("AFU · Recommandations du CTMH sur la prise en charge de l’HBP (2023)", "https://www.urofrance.org"), saisie=unique("+IPSS", "IIEF-5", "MMSE", "Gleason")))
+C(Carte("v71-127-15", "127-05", "signes", "Quand la vessie ne sait pas attendre", "unique", 2,
+    "Homme qui court aux toilettes vingt fois par jour, bon jet : quels symptômes ?",
+    ["Pollakiurie, urgenturie"],
+    ["Phase de stockage", "Hyperactivité du détrusor"],
+    "Symptômes",
+    "Une hyperactivité du détrusor peut les expliquer.",
+    ("AFU · Recommandations du CTMH sur la prise en charge de l’HBP (2023)", "https://www.urofrance.org"), saisie=unique("+Pollakiurie, urgenturie", "Dysurie, jet faible", "Gouttes retardataires, attente", "Rétention, globe")))

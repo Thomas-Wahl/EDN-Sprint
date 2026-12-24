@@ -1811,3 +1811,17 @@ C(Carte("v71-232-64", "232-13", "biologie", "Une hormone derrière l’arythmie"
     "Organe",
     "On dose la TSH à tout premier accès.",
     ("ESC 2024 · Fibrillation atriale", "https://doi.org/10.1093/eurheartj/ehae176"), saisie=unique("+Thyroïde", "Pancréas", "Surrénale", "Prostate")))
+C(Carte("v71-232-65", "232-15", "medicaments", "Un antiarythmique qui épargne le cœur", "unique", 1,
+    "Arythmie atriale à 160 et OAP, FEVG à 25 % : quel antiarythmique injectable choisir ?",
+    ["Amiodarone"],
+    ["Peu inotrope négatif", "Thyroïde et veine périphérique à surveiller"],
+    "Médicament",
+    "Il irrite les veines périphériques.",
+    ("ESC 2024 · Fibrillation atriale", "https://doi.org/10.1093/eurheartj/ehae176"), saisie=unique("+Amiodarone", "Flécaïnide", "Propafénone", "Dronédarone")))
+C(Carte("v71-232-66", "232-15", "medicaments", "Une classe qui déprime le muscle", "unique", 2,
+    "FEVG à 30 %, arythmie atriale à 140 : quels médicaments ralentisseurs sont contre-indiqués ?",
+    ["Inhibiteurs calciques bradycardisants"],
+    ["Vérapamil, diltiazem", "Effet inotrope négatif"],
+    "Classe",
+    "Le vérapamil et le diltiazem en font partie.",
+    ("ESC 2024 · Fibrillation atriale", "https://doi.org/10.1093/eurheartj/ehae176"), saisie=unique("+Inhibiteurs calciques bradycardisants", "Digitaliques", "Bêtabloquants à dose progressive", "Antiarythmiques de classe III")))

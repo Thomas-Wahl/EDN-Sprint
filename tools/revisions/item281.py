@@ -327,3 +327,10 @@ C(Carte("v71-281-08", "281-10", "medicaments", "Dose d’extraits pancréatiques
     "Dose",
     "40 000 à 50 000 unités par repas principal, la moitié pour une collation, puis ajuster sur les selles et le poids.",
     ("HaPanEU, 2017", "https://doi.org/10.1177/2050640616684695"), saisie=unique("+40 000 à 50 000 unités", "1 000 à 2 000 unités", "200 000 à 300 000 unités", "5 000 à 8 000 unités")))
+C(Carte("v71-281-09", "281-01", "maladies", "Une glande qui durcit", "unique", 1,
+    "Alcoolique, calcifications pancréatiques, douleurs après les repas : comment définir sa maladie ?",
+    ["Inflammation chronique et fibrose"],
+    ["Insuffisance exocrine puis diabète", "Lésions irréversibles"],
+    "Définition",
+    "Insuffisance exocrine et diabète s’installent ensuite.",
+    ("CDU-HGE · Référentiel, item 281 Pancréatite chronique", "https://www.snfge.org"), saisie=unique("+Inflammation chronique et fibrose", "Nécrose aiguë et guérison", "Prolifération tumorale", "Infiltration graisseuse seule")))

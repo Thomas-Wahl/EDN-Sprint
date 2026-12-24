@@ -634,3 +634,10 @@ C(Carte("v71-044-04", "044-10", "maladies", "Tout s’est noué d’un coup", "u
     "Diagnostic",
     "Une cœlioscopie en urgence sauve l’ovaire.",
     ("CNGOF · Gynécologie obstétrique, référentiel du Collège, item 44 Tuméfaction pelvienne ; RPC tumeurs ovariennes présumées bénignes (2013) et fibromes (2011)", "https://www.cngof.fr"), saisie=unique("+Torsion d’annexe", "Colique néphrétique", "Ovulation douloureuse", "Cystite")))
+C(Carte("v71-044-05", "044-12", "signes", "Une boule à la vulve", "unique", 1,
+    "Pesanteur, boule gênante en fin de journée après trois enfants : que se passe-t-il ?",
+    ["Saillie vaginale des organes pelviens"],
+    ["Vessie, utérus ou rectum", "Aggravée debout"],
+    "Définition",
+    "Vessie, utérus ou rectum peuvent être concernés.",
+    ("CNGOF-SIFUD-PP · Recommandations pour la prise en charge du prolapsus génital (2021)", "https://www.cngof.fr"), saisie=unique("+Saillie vaginale des organes pelviens", "Tumeur de la vulve", "Fuite urinaire isolée", "Inversion utérine du post-partum")))

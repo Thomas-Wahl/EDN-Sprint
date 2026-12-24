@@ -1425,3 +1425,10 @@ C(Carte("v71-063-50", "063-01", "signes", "Des fourmis imaginaires", "unique", 2
     "Type",
     "Le delirium et la cocaïne en sont des causes classiques.",
     ("Collège national des universitaires de psychiatrie · Référentiel", "https://www.asso-aesp.fr"), saisie=unique("+Cénesthésique", "Gustative", "Olfactive", "Auditive")))
+C(Carte("v71-063-51", "063-12", "signes", "Un monde en équations", "unique", 3,
+    "Patient qui organise ses repas selon une théorie géométrique glacée : quel symptôme de dissociation ?",
+    ["Rationalisme morbide"],
+    ["Logique coupée du réel", "Décrit par Minkowski"],
+    "Symptôme",
+    "Cette logique est coupée du réel.",
+    ("Collège national des universitaires de psychiatrie · Référentiel", "https://www.asso-aesp.fr"), saisie=unique("+Rationalisme morbide", "Fuite des idées", "Pensée magique", "Obsession de propreté")))

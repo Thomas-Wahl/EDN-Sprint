@@ -1180,3 +1180,38 @@ C(Carte("v71-355-33", "355-09", "biologie", "Mesurer la dette en oxygène", "uni
     "Dosage",
     "Sa baisse en quelques heures est de bon augure.",
     ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 355", "https://www.snfge.org/content/referentiel-cdu-hge"), saisie=unique("+Lactate", "Bilirubine conjuguée", "Haptoglobine", "Ferritine")))
+C(Carte("v71-355-34", "355-02", "etiologies", "La première cause à chercher", "unique", 1,
+    "Méléna chez un homme sans cirrhose, sous ibuprofène : quelle lésion attendre à la fibroscopie ?",
+    ["Ulcère gastroduodénal"],
+    ["AINS, Helicobacter pylori", "Environ un tiers des cas"],
+    "Lésion",
+    "Les AINS et Helicobacter pylori en sont les causes principales.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 355", "https://www.snfge.org/content/referentiel-cdu-hge"), saisie=unique("+Ulcère gastroduodénal", "Varices œsophagiennes", "Angiodysplasie colique", "Cancer du pharynx")))
+C(Carte("v71-355-35", "355-02", "sante-publique", "Un pronostic encore sérieux", "unique", 2,
+    "Hématémèse hospitalisée, toutes causes confondues : quelle proportion de décès ?",
+    ["≈ 5 à 10 %"],
+    ["Plus élevée chez le cirrhotique et le sujet âgé", "Terrain déterminant"],
+    "Mortalité",
+    "Le terrain compte plus que la lésion.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 355", "https://www.snfge.org/content/referentiel-cdu-hge"), saisie=unique("+≈ 5 à 10 %", "≈ 0,1 %", "≈ 25 à 30 %", "≈ 40 à 50 %")))
+C(Carte("v71-355-36", "355-14", "medicaments", "Deux ampoules contre l’INR", "unique", 1,
+    "Méléna abondant, INR à 6 sous warfarine, pression à 80 : que perfuser pour corriger l’INR ?",
+    ["CCP et vitamine K"],
+    ["INR contrôlé à 30 minutes", "Objectif inférieur à 1,5"],
+    "Antagonisation",
+    "L’INR est contrôlé trente minutes après.",
+    ("ESGE 2021 · Hémorragie digestive haute non variqueuse", "https://doi.org/10.1055/a-1369-5274"), saisie=unique("+CCP et vitamine K", "Protamine seule", "Fer injectable", "Idarucizumab")))
+C(Carte("v71-355-37", "355-14", "seuils", "Un cœur qui réclame plus", "unique", 2,
+    "Hématémèse trois mois après un stent coronaire : sous quelle hémoglobine transfuser ?",
+    ["9 à 10 g/dL"],
+    ["Myocarde sensible à l’anémie", "Plus haut que pour les autres"],
+    "Seuil",
+    "Le myocarde supporte mal l’anémie.",
+    ("ESGE 2021 · Hémorragie digestive haute non variqueuse", "https://doi.org/10.1055/a-1369-5274"), saisie=unique("+9 à 10 g/dL", "5 à 6 g/dL", "12 à 13 g/dL", "14 à 15 g/dL")))
+C(Carte("v71-355-38", "355-14", "medicaments", "Un antibiotique détourné", "unique", 2,
+    "Hématémèse, endoscopie dans l’heure : pourquoi l’anesthésiste passe-t-il de l’érythromycine ?",
+    ["Vidanger l’estomac"],
+    ["Effet prokinétique", "QT à vérifier"],
+    "But",
+    "On vérifie le QT avant de la passer.",
+    ("ESGE 2021 · Hémorragie digestive haute non variqueuse", "https://doi.org/10.1055/a-1369-5274"), saisie=unique("+Vidanger l’estomac", "Tuer Helicobacter", "Prévenir une pneumonie", "Baisser l’acidité")))

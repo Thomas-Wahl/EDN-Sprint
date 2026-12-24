@@ -964,3 +964,17 @@ C(Carte("v71-363-22", "363-03", "signes", "Le pied posé à plat sur le drap", "
     "Siège",
     "La capsule ne retient plus le fragment distal.",
     ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 363", "https://www.sofcot.fr"), saisie=unique("+Trochantérienne", "Du col engrenée", "De la tête isolée", "Du grand trochanter sans déplacement")))
+C(Carte("v71-363-23", "363-02", "mecanismes", "Un tapis et un os poreux", "unique", 1,
+    "Hanche cassée à 85 ans : quel est le mécanisme le plus courant ?",
+    ["Chute de sa hauteur, os fragile"],
+    ["Énergie faible", "Ostéoporose à traiter ensuite"],
+    "Mécanisme",
+    "Il faut ensuite traiter l’ostéoporose.",
+    ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 363", "https://www.sofcot.fr"), saisie=unique("+Chute de sa hauteur, os fragile", "Accident de voiture, os sain", "Chute d’un toit", "Torsion en sport")))
+C(Carte("v71-363-24", "363-19", "complications", "Une main qui ne se calme pas", "unique", 2,
+    "Pouteau-Colles réduite il y a deux mois, main chaude, raide, moite : quelle complication ?",
+    ["SDRC"],
+    ["Critères de Budapest", "Rééducation douce"],
+    "Complication",
+    "Les critères de Budapest l’affirment.",
+    ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 363", "https://www.sofcot.fr"), saisie=unique("+SDRC", "Infection du plâtre", "Maladie de Dupuytren", "Tendinite de De Quervain")))

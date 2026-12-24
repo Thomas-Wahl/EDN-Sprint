@@ -2602,3 +2602,10 @@ C(Carte("v71-334-37", "334-15", "signes", "Une peau de cuir", "unique", 1,
     "Sensation",
     "Les terminaisons nerveuses sont détruites.",
     ("SFB · Société française d’étude et de traitement des brûlures", "https://www.sfb-brulure.com"), saisie=unique("+Rien", "Une douleur vive", "Des fourmillements", "Un prurit intense")))
+C(Carte("v71-334-38", "334-13", "etiologies", "Le gaz des matelas en feu", "unique", 2,
+    "Incendie d’appartement, coma, lactates à 14 : quel poison, à côté du CO ?",
+    ["Cyanure"],
+    ["Combustion des plastiques", "Hydroxocobalamine"],
+    "Toxique",
+    "L’hydroxocobalamine en est l’antidote.",
+    ("SFB · Société française d’étude et de traitement des brûlures", "https://www.sfb-brulure.com"), saisie=unique("+Cyanure", "Méthanol", "Ammoniac", "Arsenic")))

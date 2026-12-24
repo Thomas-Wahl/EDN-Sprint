@@ -1773,3 +1773,10 @@ C(Carte("v71-071-24", "071-16", "biologie", "Un cœur menacé par les vomissemen
     "Dosage",
     "Une alcalose métabolique l’accompagne.",
     ("APA · DSM-5-TR", "https://www.psychiatry.org/psychiatrists/practice/dsm"), saisie=unique("+Kaliémie", "Calcémie", "Ferritinémie", "Cholestérolémie")))
+C(Carte("v71-071-25", "071-24", "prises-en-charge", "Tout noter, même la crise", "unique", 1,
+    "TCC d’une boulimie, première tâche à domicile : que remplit la patiente ?",
+    ["Carnet alimentaire"],
+    ["Repas, émotions, vomissements", "Relu en séance"],
+    "Outil",
+    "Elle y note repas, émotions et vomissements.",
+    ("HAS · Boulimie et hyperphagie boulimique (2019)", "https://www.has-sante.fr"), saisie=unique("+Carnet alimentaire", "Arbre généalogique", "Test de personnalité", "Agenda du sommeil")))

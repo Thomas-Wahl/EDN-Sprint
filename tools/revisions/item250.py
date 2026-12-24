@@ -670,3 +670,17 @@ C(Carte("v71-250-13", "250-06", "signes", "Serrer la poignée", "unique", 2,
     "Mesure",
     "Elle est abaissée dès le début de la dénutrition.",
     ("HAS-FFN 2019 · Diagnostic de la dénutrition de l’enfant et de l’adulte", "https://www.has-sante.fr"), saisie=unique("+Force de préhension", "Vitesse de conduction", "Densité osseuse", "Amplitude du poignet")))
+C(Carte("v71-250-14", "250-07", "scores", "Six questions pour repérer", "unique", 1,
+    "MNA-SF rempli à l’entrée en EHPAD : à quoi sert-il ?",
+    ["Outil de dépistage"],
+    ["Score inférieur ou égal à 11 : suite du bilan", "Moins de cinq minutes"],
+    "Rôle",
+    "Il se remplit en moins de cinq minutes.",
+    ("HAS-FFN 2021 · Diagnostic de la dénutrition chez la personne de 70 ans et plus", "https://www.has-sante.fr"), saisie=unique("+Outil de dépistage", "Calcul des besoins caloriques", "Preuve d’un cancer", "Mesure de la fonction rénale")))
+C(Carte("v71-250-15", "250-07", "seuils", "Un mois, sept kilos", "unique", 2,
+    "Homme de 78 ans pesé chaque mois : quelle perte signe une dénutrition sévère ?",
+    ["≥ 10 %"],
+    ["Seuil à 15 % sur six mois", "Albumine en appui"],
+    "Seuil",
+    "Le seuil est de 15 % sur six mois.",
+    ("HAS-FFN 2021 · Diagnostic de la dénutrition chez la personne de 70 ans et plus", "https://www.has-sante.fr"), saisie=unique("+≥ 10 %", "≥ 1 %", "≥ 3 %", "≥ 40 %")))

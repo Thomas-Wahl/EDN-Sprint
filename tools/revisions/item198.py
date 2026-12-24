@@ -876,3 +876,24 @@ C(Carte("v71-198-07", "198-19", "prises-en-charge", "Une bouteille sur la table"
     "Type",
     "Son métabolisme hépatique produit de l’acide urique.",
     ("SFR · Recommandations pour la prise en charge de la goutte en France, 2020. Joint Bone Spine 2020;87:395-404", "https://doi.org/10.1016/j.jbspin.2020.05.002"), saisie=unique("+Sucré au fructose", "Gazeux et minéral", "Infusé à la menthe", "Lacté et écrémé")))
+C(Carte("v71-198-08", "198-12", "biologie", "Un cristal en petit bâton", "unique", 1,
+    "Pseudo-goutte d’une octogénaire : quels cristaux cherche le laboratoire dans le liquide articulaire ?",
+    ["Pyrophosphate de calcium"],
+    ["Parallélépipèdes, biréfringence faible positive", "Calcifications du cartilage"],
+    "Cristal",
+    "Ils sont faiblement biréfringents.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Item 198, arthropathies microcristallines", "https://www.rhumatologie.asso.fr"), saisie=unique("+Pyrophosphate de calcium", "Urate de sodium", "Cholestérol", "Oxalate")))
+C(Carte("v71-198-09", "198-13", "biologie", "Fin et pointu", "unique", 1,
+    "Liquide d’un gros orteil enflammé, lumière polarisée : quelle silhouette ont les cristaux ?",
+    ["Aiguilles à bouts pointus"],
+    ["Biréfringence négative forte", "Parfois dans les polynucléaires"],
+    "Forme",
+    "Leur biréfringence est négative et forte.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Item 198, arthropathies microcristallines", "https://www.rhumatologie.asso.fr"), saisie=unique("+Aiguilles à bouts pointus", "Losanges courts", "Sphères", "Plaques à coins échancrés")))
+C(Carte("v71-198-10", "198-06", "imagerie", "Des lignes blanches dans le cartilage", "unique", 1,
+    "Liserés calciques des ménisques et du ligament triangulaire du carpe : quelle maladie ?",
+    ["Chondrocalcinose"],
+    ["Pyrophosphate de calcium", "Après 60 ans"],
+    "Diagnostic",
+    "Elle est due au pyrophosphate de calcium.",
+    ("SFR · Recommandations pour la prise en charge de la goutte en France, 2020. Joint Bone Spine 2020;87:395-404", "https://doi.org/10.1016/j.jbspin.2020.05.002"), saisie=unique("+Chondrocalcinose", "Goutte", "Polyarthrite", "Ostéochondromatose")))

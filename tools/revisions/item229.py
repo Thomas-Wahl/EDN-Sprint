@@ -365,3 +365,10 @@ C(Carte("v71-229-18", "229-03", "prises-en-charge", "Pas de changement systémat
     "Règle",
     "Chaque jour, on se demande s’il sert encore.",
     ("SF2H · Prévention des infections liées aux cathéters périphériques vasculaires et sous-cutanés (2019)", "https://www.sf2h.net"), saisie=unique("+Si signe local ou inutile", "Toutes les 12 heures", "Une fois par semaine", "À la sortie du service")))
+C(Carte("v71-229-19", "229-05", "prises-en-charge", "Ne pas aspirer d’air", "unique", 2,
+    "Ablation d’une voie jugulaire interne : que demander au patient au moment de tirer ?",
+    ["Apnée ou expiration"],
+    ["Embolie gazeuse", "Tête basse, pansement occlusif"],
+    "Temps respiratoire",
+    "On l’allonge et on pose un pansement occlusif.",
+    ("SF2H · Bonnes pratiques et gestion des risques associés au PICC et aux cathéters centraux (2013)", "https://www.sf2h.net"), saisie=unique("+Apnée ou expiration", "Inspiration profonde", "Toux répétée", "Position assise")))

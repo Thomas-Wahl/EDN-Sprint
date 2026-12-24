@@ -873,3 +873,31 @@ C(Carte("v71-083-12", "083-12", "complications", "Une pupille à ne pas dilater"
     "Particularité",
     "La pupille dilatée bloque l’écoulement de l’humeur aqueuse.",
     ("ANSM · Collyres antibiotiques et corticoïdes, bon usage", "https://ansm.sante.fr"), saisie=unique("+Angle étroit", "Cornée épaisse", "Myopie forte", "Iris clair")))
+C(Carte("v71-083-13", "083-02", "prises-en-charge", "Le violet sous la conjonctive", "unique", 2,
+    "Douleur insomniante de l’œil, réveil à 4 heures, PR connue : que décider ?",
+    ["Avis ophtalmologique urgent"],
+    ["Sclérite", "Ne blanchit pas à la néosynéphrine"],
+    "Conduite",
+    "Une sclérite ne blanchit pas à la néosynéphrine.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel d’ophtalmologie, item 83", "https://www.sfo-online.fr"), saisie=unique("+Avis ophtalmologique urgent", "Larmes artificielles et retour à domicile", "Antihistaminique", "Verres correcteurs")))
+C(Carte("v71-083-14", "083-02", "complications", "Une dendrite qui s’étale", "unique", 2,
+    "Collyre à la dexaméthasone sur un œil qui gratte : quelle infection peut flamber ?",
+    ["Kératite herpétique aggravée"],
+    ["Ulcère en carte de géographie", "Fluorescéine avant"],
+    "Risque",
+    "L’ulcère s’étend en carte de géographie.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel d’ophtalmologie, item 83", "https://www.sfo-online.fr"), saisie=unique("+Kératite herpétique aggravée", "Blépharite séborrhéique", "Conjonctivite allergique", "Orgelet")))
+C(Carte("v71-083-15", "083-02", "medicaments", "Un flacon à laisser fermé", "unique", 1,
+    "Généraliste sans lampe à fente devant une rougeur oculaire : quel collyre refuser ?",
+    ["Corticoïde"],
+    ["Herpès aggravé", "Glaucome et cataracte à terme"],
+    "Collyre",
+    "Au long cours, il expose aussi au glaucome et à la cataracte.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel d’ophtalmologie, item 83", "https://www.sfo-online.fr"), saisie=unique("+Corticoïde", "Larme artificielle", "Sérum physiologique", "Antiseptique")))
+C(Carte("v71-083-16", "083-02", "signes", "Un œil spectaculaire mais calme", "unique", 1,
+    "Nappe rouge vif du blanc de l’œil après une quinte de toux : quand disparaît-elle ?",
+    ["1 à 3 semaines"],
+    ["Indolore, vision normale", "Tension artérielle à vérifier"],
+    "Délai",
+    "On vérifie la tension artérielle et l’INR éventuel.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel d’ophtalmologie, item 83", "https://www.sfo-online.fr"), saisie=unique("+1 à 3 semaines", "1 à 3 heures", "4 à 6 mois", "1 à 2 ans")))

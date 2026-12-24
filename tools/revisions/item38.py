@@ -559,3 +559,17 @@ C(Carte("v71-038-13", "038-02", "sante-publique", "Elle a déjà été enceinte"
     "Critère",
     "Peu importe l’issue de cette grossesse.",
     ("CNGOF · Gynécologie obstétrique, référentiel du Collège, item 38 Infertilité du couple ; recommandations 2010", "https://www.cngof.fr"), saisie=unique("+Grossesse antérieure", "Âge supérieur à 40 ans", "Échec d’une FIV", "Cause masculine identifiée")))
+C(Carte("v71-038-14", "038-09", "mecanismes", "Le cerveau coupe le signal", "unique", 1,
+    "IMC à 17, marathon chaque mois, FSH et LH basses : quel type d’aménorrhée ?",
+    ["Hypogonadotrope"],
+    ["Pulsatilité de la GnRH ralentie", "Reprise de poids"],
+    "Mécanisme",
+    "La reprise de poids relance l’axe.",
+    ("CNGOF · Gynécologie obstétrique, référentiel du Collège, item 38 Infertilité du couple ; recommandations 2010", "https://www.cngof.fr"), saisie=unique("+Hypogonadotrope", "Hypergonadotrope", "Utérine", "Hyperandrogénique")))
+C(Carte("v71-038-15", "038-09", "scores", "Deux arguments suffisent", "unique", 1,
+    "Cycles de 60 jours, acné sévère, échographie non faite : combien de critères exiger ?",
+    ["2 sur 3"],
+    ["Autres causes écartées", "Oligo-anovulation, hyperandrogénie, échographie"],
+    "Nombre",
+    "Il faut aussi écarter les autres causes.",
+    ("CNGOF · Gynécologie obstétrique, référentiel du Collège, item 38 Infertilité du couple ; recommandations 2010", "https://www.cngof.fr"), saisie=unique("+2 sur 3", "1 sur 3", "3 sur 3", "2 sur 5")))

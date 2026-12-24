@@ -1021,3 +1021,10 @@ C(Carte("v71-245-17", "245-04", "biologie", "Un sucre qui manque", "unique", 1,
     "Anomalie",
     "Elle est plus marquée chez l’enfant.",
     ("Collège des enseignants d’endocrinologie (CEEDMM) · Référentiel, item 245 Insuffisance surrénale", "https://www.sfendocrino.org"), saisie=unique("+Hypoglycémie", "Hyperglycémie", "Glycosurie rénale", "Acidocétose")))
+C(Carte("v71-245-18", "245-01", "mecanismes", "Une hormone épargnée", "unique", 2,
+    "Panhypopituitarisme, kaliémie normale : pourquoi l’aldostérone reste-t-elle sécrétée ?",
+    ["Régulation par la rénine-angiotensine"],
+    ["ACTH accessoire pour la zone glomérulée", "Pas de mélanodermie"],
+    "Explication",
+    "L’ACTH n’a qu’un rôle accessoire sur la zone glomérulée.",
+    ("Collège des enseignants d’endocrinologie (CEEDMM) · Référentiel, item 245 Insuffisance surrénale", "https://www.sfendocrino.org"), saisie=unique("+Régulation par la rénine-angiotensine", "Stockage dans le foie", "Sécrétion par l’hypophyse postérieure", "Demi-vie très longue")))

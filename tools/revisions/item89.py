@@ -521,3 +521,10 @@ C(Carte("v71-089-18", "089-11", "seuils", "Une encoche précoce", "unique", 1,
     "Fréquence",
     "Les fréquences de la parole sont touchées ensuite.",
     ("Collège français d’ORL et de chirurgie cervico-faciale · Référentiel, item 89 Altération de la fonction auditive", "https://www.orlfrance.org"), saisie=unique("+4 000 Hz", "250 Hz", "1 000 Hz", "500 Hz")))
+C(Carte("v71-089-19", "089-06", "seuils", "Une date butoir pour l’audition", "unique", 1,
+    "Test auditif de maternité non validé, retest identique : quand obtenir un bilan ORL ?",
+    ["Avant 3 mois"],
+    ["PEA diagnostiques", "Appareillage avant 6 mois si confirmé"],
+    "Délai",
+    "Un appareillage est visé avant 6 mois.",
+    ("Collège français d’ORL et de chirurgie cervico-faciale · Référentiel, item 89 Altération de la fonction auditive", "https://www.orlfrance.org"), saisie=unique("+Avant 3 mois", "Avant 3 ans", "Avant l’entrée au CP", "Avant 18 mois")))

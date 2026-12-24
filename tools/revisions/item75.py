@@ -1380,3 +1380,24 @@ C(Carte("v71-075-31", "075-22", "complications", "Un effet à double sens", "uni
     "Maladie",
     "La rectocolite, à l’inverse, est moins fréquente chez le fumeur.",
     ("Collège universitaire national des enseignants d’addictologie · Référentiel", "https://www.cunea.fr"), saisie=unique("+Maladie de Crohn", "Rectocolite hémorragique", "Maladie cœliaque", "Diverticulose colique")))
+C(Carte("v71-075-32", "075-08", "sante-publique", "Un adulte dans chaque groupe", "unique", 2,
+    "Enquête française : quelle part de fumeurs quotidiens parmi les adultes ?",
+    ["Un sur cinq"],
+    ["Gradient social marqué", "En recul depuis 2016"],
+    "Part",
+    "Le gradient social est très marqué.",
+    ("Santé publique France · Baromètre de Santé publique France, tabac", "https://www.santepubliquefrance.fr/determinants-de-sante/tabac"), saisie=unique("+Un sur cinq", "Un sur deux", "Un sur trente", "Deux sur trois")))
+C(Carte("v71-075-33", "075-08", "sante-publique", "Rattraper les hommes, hélas", "unique", 1,
+    "Générations de femmes fumeuses depuis les années 1970 : quel effet sur la mortalité ?",
+    ["Hausse du cancer du poumon"],
+    ["Mortalité proche ou au-dessus du cancer du sein", "Délai de vingt à trente ans"],
+    "Conséquence",
+    "L’effet suit la consommation de vingt à trente ans.",
+    ("Santé publique France · Baromètre de Santé publique France, tabac", "https://www.santepubliquefrance.fr/determinants-de-sante/tabac"), saisie=unique("+Hausse du cancer du poumon", "Baisse des infarctus", "Baisse de l’espérance de vie des hommes", "Hausse des cancers du sang de l’enfant")))
+C(Carte("v71-075-34", "075-17", "sante-publique", "La fumée des autres", "unique", 2,
+    "Non-fumeuse mariée à un fumeur : de combien son cancer bronchique devient-il plus probable ?",
+    ["≈ + 25 %"],
+    ["Tabagisme passif", "Infarctus également majoré"],
+    "Sur-risque",
+    "Le risque d’infarctus augmente dans la même proportion.",
+    ("Collège universitaire national des enseignants d’addictologie · Référentiel", "https://www.cunea.fr"), saisie=unique("+≈ + 25 %", "≈ + 2 %", "≈ + 150 %", "≈ + 400 %")))

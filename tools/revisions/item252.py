@@ -304,3 +304,10 @@ C(Carte("v71-252-02", "252-09", "prises-en-charge", "Indication de la nutrition 
     "Stratégie",
     "Entérale en cas d’échec ou d’impossibilité de la voie orale ; déconseillée dans la démence avancée. Parentérale si tube digestif inutilisable.",
     ("HAS-FFAMCO · Diagnostic de la dénutrition chez la personne de 70 ans et plus (2021)", "https://www.has-sante.fr"), saisie=unique("+Nutrition entérale", "Nutrition parentérale", "Régime hyperprotidique seul", "Anabolisants")))
+C(Carte("v71-252-03", "252-04", "biologie", "Une protéine en baisse", "unique", 2,
+    "80 ans, perte de poids de 12 % : quelle albuminémie classe la dénutrition comme sévère ?",
+    ["< 30 g/L"],
+    ["Marqueur de gravité, non de diagnostic", "CRP à regarder"],
+    "Seuil",
+    "La CRP aide à l’interpréter.",
+    ("HAS-FFAMCO · Diagnostic de la dénutrition chez la personne de 70 ans et plus (2021)", "https://www.has-sante.fr"), saisie=unique("+< 30 g/L", "< 45 g/L", "< 40 g/L", "< 10 g/L")))

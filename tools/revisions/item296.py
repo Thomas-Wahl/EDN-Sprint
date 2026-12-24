@@ -1003,3 +1003,17 @@ C(Carte("v71-296-30", "296-02", "seuils", "Le temps de se sensibiliser", "unique
     "Délai",
     "Il se réduit à quelques heures en cas de réexposition.",
     ("Société française d’hématologie · Référentiel d’hématologie, item 296", "https://sfh.hematologie.net"), saisie=unique("+7 à 14 jours environ", "1 à 2 heures", "6 à 12 mois", "3 ans")))
+C(Carte("v71-296-31", "296-07", "prises-en-charge", "Avant la première boîte", "unique", 2,
+    "Carbimazole prescrit pour une maladie de Basedow : quel calendrier de NFS ?",
+    ["Avant, puis chaque mois"],
+    ["Fièvre ou angine : arrêt et NFS", "Neutropénie"],
+    "Calendrier",
+    "Une fièvre ou une angine impose l’arrêt et une NFS.",
+    ("ANSM · Métamizole et risque d’agranulocytose ; antithyroïdiens de synthèse, rappel des règles de surveillance", "https://ansm.sante.fr"), saisie=unique("+Avant, puis chaque mois", "Une seule fois à un an", "Chaque jour pendant dix jours", "Aucun contrôle")))
+C(Carte("v71-296-32", "296-07", "medicaments", "Un neutrophile sous surveillance", "unique", 1,
+    "Schizophrénie résistante, prise de sang chaque semaine au début : quel antipsychotique ?",
+    ["Clozapine"],
+    ["Agranulocytose redoutée", "Carnet de suivi"],
+    "Médicament",
+    "On redoute l’agranulocytose.",
+    ("ANSM · Métamizole et risque d’agranulocytose ; antithyroïdiens de synthèse, rappel des règles de surveillance", "https://ansm.sante.fr"), saisie=unique("+Clozapine", "Rispéridone", "Aripiprazole", "Halopéridol")))

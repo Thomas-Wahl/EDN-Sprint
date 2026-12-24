@@ -2240,3 +2240,38 @@ C(Carte("v71-093-80", "093-03", "imagerie", "Ne pas s’arrêter au niveau", "un
     "Étendue",
     "D’autres localisations silencieuses changent le traitement.",
     ("NICE · Compression médullaire métastatique, NG234", "https://www.nice.org.uk/guidance/ng234/resources/spinal-metastases-and-metastatic-spinal-cord-compression-pdf-66143896133317"), saisie=unique("+Rachis entier", "Charnière lombosacrée", "Vertèbre douloureuse", "Crâne et cou")))
+C(Carte("v71-093-81", "093-05", "imagerie", "La moelle qui brille", "unique", 2,
+    "Moelle comprimée, tache claire intramédullaire en T2 : que signifie-t-elle pour le pronostic ?",
+    ["Souffrance médullaire"],
+    ["Œdème ou ischémie", "Récupération moins sûre"],
+    "Signification",
+    "La récupération devient moins sûre.",
+    ("NICE · Compression médullaire métastatique, NG234", "https://www.nice.org.uk/guidance/ng234/resources/spinal-metastases-and-metastatic-spinal-cord-compression-pdf-66143896133317"), saisie=unique("+Souffrance médullaire", "Moelle normale", "Artefact de mouvement", "Graisse épidurale")))
+C(Carte("v71-093-82", "093-05", "imagerie", "Deux plateaux et un disque", "unique", 1,
+    "T2 brillant d’un disque et des deux plateaux, fièvre : quelle maladie du rachis ?",
+    ["Spondylodiscite"],
+    ["Staphylocoque doré", "Abcès épidural à chercher"],
+    "Diagnostic",
+    "Le disque détruit distingue infection et tumeur.",
+    ("NICE · Compression médullaire métastatique, NG234", "https://www.nice.org.uk/guidance/ng234/resources/spinal-metastases-and-metastatic-spinal-cord-compression-pdf-66143896133317"), saisie=unique("+Spondylodiscite", "Métastase", "Hernie discale", "Hémangiome vertébral")))
+C(Carte("v71-093-83", "093-05", "imagerie", "La graisse a disparu", "unique", 2,
+    "Vertèbre envahie par un cancer du sein : quel aspect en T1 sans injection ?",
+    ["Hyposignal"],
+    ["Moelle graisseuse remplacée", "Prise de contraste ensuite"],
+    "Signal",
+    "La moelle graisseuse, brillante en T1, est remplacée.",
+    ("NICE · Compression médullaire métastatique, NG234", "https://www.nice.org.uk/guidance/ng234/resources/spinal-metastases-and-metastatic-spinal-cord-compression-pdf-66143896133317"), saisie=unique("+Hyposignal", "Hypersignal franc", "Isosignal parfait", "Signal en damier")))
+C(Carte("v71-093-84", "093-20", "prises-en-charge", "Décoller les fesses", "unique", 1,
+    "Paraplégique en fauteuil : quel mouvement des bras répéter contre les escarres ?",
+    ["Push-up toutes les 30 min"],
+    ["Ischions déchargés", "Coussin adapté en plus"],
+    "Geste",
+    "On y ajoute un coussin adapté.",
+    ("Collège d’orthopédie-traumatologie (SOFCOT)", "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/CollegeOrthope%CC%81dieTraumatologieELLIPSES%203e%CC%80me%20e%CC%81dition.pdf"), saisie=unique("+Push-up toutes les 30 min", "Rotation du cou chaque heure", "Étirement du dos une fois par jour", "Pédalage passif le soir")))
+C(Carte("v71-093-85", "093-20", "mecanismes", "Vider sans attendre l’envie", "unique", 2,
+    "Vessie paralysée qui ne se vide plus : pourquoi se sonder six fois par jour ?",
+    ["Protéger le haut appareil urinaire"],
+    ["Hautes pressions évitées", "Rein épargné, moins d’infections"],
+    "But",
+    "Les hautes pressions finissent par abîmer les reins.",
+    ("Collège d’orthopédie-traumatologie (SOFCOT)", "https://www.sofcot.fr/sites/www.sofcot.fr/medias/medias/documents/CollegeOrthope%CC%81dieTraumatologieELLIPSES%203e%CC%80me%20e%CC%81dition.pdf"), saisie=unique("+Protéger le haut appareil urinaire", "Restaurer la sensibilité", "Mesurer la diurèse", "Prévenir la constipation")))

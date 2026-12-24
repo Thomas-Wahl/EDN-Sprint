@@ -597,3 +597,10 @@ C(Carte("v71-193-12", "193-06", "signes", "Une posture à éviter", "unique", 1,
     "Posture",
     "La pression dans les petits vaisseaux y est plus forte.",
     ("Collège des enseignants de médecine interne (CEMI) · Référentiel, item 193 Vascularites systémiques", "https://www.snfmi.org"), saisie=unique("+Debout", "Couché sur le ventre", "Jambes surélevées", "Accroupi")))
+C(Carte("v71-193-13", "193-09", "biologie", "Ce qui précipite au froid", "unique", 2,
+    "Vascularite cutanée des jambes, hépatite C, C4 très bas : quel dosage transporter à 37 °C ?",
+    ["Cryoglobuline"],
+    ["Type II ou III", "Acral, au froid"],
+    "Dosage",
+    "Le tube doit rester à 37 °C.",
+    ("Collège des enseignants de médecine interne (CEMI) · Référentiel, item 193 Vascularites systémiques", "https://www.snfmi.org"), saisie=unique("+Cryoglobuline", "Anti-GBM", "Enzyme de conversion", "Complément C3 seul")))

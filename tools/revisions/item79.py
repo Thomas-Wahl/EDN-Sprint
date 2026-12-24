@@ -273,3 +273,10 @@ C(Carte("v71-079-02", "079-08", "prises-en-charge", "Interdiction volontaire de 
     "Durée",
     "Inscription à la demande du joueur, auprès de l’Autorité nationale des jeux, pour 3 ans au moins, renouvelable.",
     ("Autorité nationale des jeux, interdiction volontaire de jeux", "https://anj.fr"), saisie=unique("+3 ans", "1 mois", "6 mois", "10 ans")))
+C(Carte("v71-079-03", "079-05", "etiologies", "La chance ou l’humeur ?", "unique", 2,
+    "Casino tous les soirs depuis dix jours, dort peu, parle vite : quelle cause psychiatrique ?",
+    ["Épisode maniaque"],
+    ["Dépenses, euphorie, désinhibition", "Agoniste dopaminergique à écarter aussi"],
+    "Cause",
+    "On écarte aussi un agoniste dopaminergique.",
+    ("CUNEA · Référentiel d’addictologie, item 79 Addictions comportementales", "https://www.cunea.fr"), saisie=unique("+Épisode maniaque", "Phobie sociale", "Dépression mélancolique", "Trouble panique")))

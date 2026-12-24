@@ -791,3 +791,24 @@ C(Carte("v71-294-07", "294-02", "mecanismes", "Rien derrière la cible", "unique
     "Avantage",
     "Les tissus situés derrière la tumeur sont épargnés.",
     ("SFRO · Collège des enseignants de cancérologie, radiothérapie : principes et toxicités", "https://www.sfro.fr"), saisie=unique("+Arrêt net en profondeur", "Pénétration illimitée des tissus", "Absence de rayonnement ionisant", "Coût plus faible")))
+C(Carte("v71-294-08", "294-12", "seuils", "Le creux de la vague", "unique", 1,
+    "Après une cure de chimiothérapie, quand les polynucléaires sont-ils au plus bas ?",
+    ["7 à 15 jours"],
+    ["Remontée vers la troisième semaine", "NFS avant la cure suivante"],
+    "Délai",
+    "La remontée se fait vers la troisième semaine.",
+    ("Collège national des enseignants de cancérologie (CNEC) · Référentiel de cancérologie, item 294 Traitement des cancers", "https://www.sfcancer.org"), saisie=unique("+7 à 15 jours", "12 à 24 heures", "2 à 3 mois", "6 à 12 mois")))
+C(Carte("v71-294-09", "294-12", "complications", "La perfusion à arrêter", "unique", 1,
+    "Paclitaxel débuté il y a cinq minutes, malaise, bouffée de chaleur, sifflements : quelle réaction ?",
+    ["Hypersensibilité"],
+    ["Prémédication par corticoïdes", "Arrêt immédiat"],
+    "Réaction",
+    "Une prémédication par corticoïdes la prévient.",
+    ("Collège national des enseignants de cancérologie (CNEC) · Référentiel de cancérologie, item 294 Traitement des cancers", "https://www.sfcancer.org"), saisie=unique("+Hypersensibilité", "Extravasation", "Lyse tumorale", "Cardiotoxicité tardive")))
+C(Carte("v71-294-10", "294-12", "complications", "Trente-huit cinq et zéro globule", "unique", 1,
+    "Chimiothérapie il y a dix jours, frissons, 39 °C : quelle urgence confirmer ?",
+    ["Neutropénie fébrile"],
+    ["Hémocultures puis antibiotique dans l’heure", "Score MASCC"],
+    "Complication",
+    "L’antibiotique est donné dans l’heure.",
+    ("Collège national des enseignants de cancérologie (CNEC) · Référentiel de cancérologie, item 294 Traitement des cancers", "https://www.sfcancer.org"), saisie=unique("+Neutropénie fébrile", "Lyse tumorale", "Réaction allergique", "Hypercalcémie")))

@@ -576,3 +576,10 @@ C(Carte("v71-274-19", "274-08", "biologie", "Du chlore perdu", "unique", 1,
     "Trouble",
     "L’acide chlorhydrique perdu l’explique.",
     ("ANSM · Métoclopramide : restriction d’utilisation (2014) ; dompéridone : réévaluation du rapport bénéfice/risque (2014)", "https://ansm.sante.fr"), saisie=unique("+Alcalose métabolique", "Acidose métabolique", "Alcalose respiratoire", "Acidose respiratoire")))
+C(Carte("v71-274-20", "274-05", "complications", "Le cou qui se tord", "unique", 1,
+    "Vomissements de l’enfant, un antiémétique, puis yeux révulsés et mâchoire crispée : quel accident ?",
+    ["Syndrome extrapyramidal"],
+    ["Antagoniste dopaminergique", "Contre-indiqué avant 1 an"],
+    "Effet",
+    "Le métoclopramide bloque la dopamine.",
+    ("ANSM · Métoclopramide : restriction d’utilisation (2014) ; dompéridone : réévaluation du rapport bénéfice/risque (2014)", "https://ansm.sante.fr"), saisie=unique("+Syndrome extrapyramidal", "Syndrome sérotoninergique", "Choc anaphylactique", "Hépatite fulminante")))

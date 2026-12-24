@@ -1636,3 +1636,31 @@ C(Carte("v71-090-73", "090-08", "prises-en-charge", "En dernier recours", "uniqu
     "Intervention",
     "Le rameau mentonnier du facial et le nerf lingual sont exposés.",
     ("Collège français d’ORL · Pathologie des glandes salivaires", "https://www.orlfrance.org"), saisie=unique("+Submandibulectomie", "Parotidectomie superficielle", "Marsupialisation d’une ranule", "Ligature du canal de Sténon")))
+C(Carte("v71-090-74", "090-04", "imagerie", "Poser la sonde sur la joue", "unique", 1,
+    "Parotide gonflée d’un seul côté : quel examen simple pour commencer ?",
+    ["Échographie"],
+    ["Solide, liquide ou calcul", "Guide un prélèvement"],
+    "Examen",
+    "Elle distingue solide, liquide et calcul.",
+    ("Collège français d’ORL · Pathologie des glandes salivaires", "https://www.orlfrance.org"), saisie=unique("+Échographie", "Sialographie", "TEP", "IRM fonctionnelle")))
+C(Carte("v71-090-75", "090-04", "imagerie", "Une aiguille fine", "unique", 1,
+    "Nodule parotidien de 2 cm : quel prélèvement avant la chirurgie ?",
+    ["Cytoponction"],
+    ["Nerf facial épargné", "Résultat négatif non rassurant"],
+    "Geste",
+    "Un résultat négatif n’exclut pas un cancer.",
+    ("Collège français d’ORL · Pathologie des glandes salivaires", "https://www.orlfrance.org"), saisie=unique("+Cytoponction", "Biopsie chirurgicale à ciel ouvert", "Curetage", "Écouvillon buccal")))
+C(Carte("v71-090-76", "090-04", "imagerie", "Le caillou du repas", "unique", 2,
+    "Sous-maxillaire qui gonfle en mangeant, échographie douteuse : quel examen montre bien le calcul ?",
+    ["Scanner sans injection"],
+    ["Tonalité calcique", "Sialendoscopie ensuite"],
+    "Examen",
+    "La sialendoscopie peut ensuite l’extraire.",
+    ("Collège français d’ORL · Pathologie des glandes salivaires", "https://www.orlfrance.org"), saisie=unique("+Scanner sans injection", "Scintigraphie osseuse", "Radiographie du thorax", "TEP au FDG")))
+C(Carte("v71-090-77", "090-04", "maladies", "Le fumeur aux deux boules", "unique", 3,
+    "Gros fumeur de 65 ans, masses parotidiennes bilatérales qui fixent en scintigraphie : quelle tumeur ?",
+    ["Warthin"],
+    ["Cystadénolymphome", "Pas de dégénérescence"],
+    "Tumeur",
+    "On l’appelle aussi cystadénolymphome.",
+    ("Collège français d’ORL · Pathologie des glandes salivaires", "https://www.orlfrance.org"), saisie=unique("+Warthin", "Adénome pléomorphe", "Carcinome mucoépidermoïde", "Lymphome du MALT")))
