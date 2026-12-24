@@ -714,3 +714,10 @@ C(Carte("v71-191-14", "191-01", "seuils", "Le palier le plus bas", "unique", 2,
     "Seuil",
     "Agranulocytose signifie moins de 500, profonde encore moins.",
     ("ECIL et IDSA 2010-2018 · Neutropénie fébrile : prise en charge empirique ; MASCC", "https://www.ecil-leukaemia.com"), saisie=unique("+< 100/mm³", "< 1 500/mm³", "< 500/mm³", "< 1 000/mm³")))
+C(Carte("v71-191-15", "191-07", "germes", "Un halo au scanner", "unique", 1,
+    "Aplasie de quinze jours, nodule entouré de verre dépoli : quel agent rechercher ?",
+    ["Aspergillus"],
+    ["Signe du halo", "Antigène galactomannane"],
+    "Champignon",
+    "On dose l’antigène galactomannane.",
+    ("CMIT · ECN.Pilly, item 191 Fièvre chez le patient immunodéprimé", "https://www.infectiologie.com"), saisie=unique("+Aspergillus", "Candida albicans", "Pneumocystis", "Trichophyton")))

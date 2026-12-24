@@ -1151,3 +1151,24 @@ C(Carte("v71-239-43", "239-06", "medicaments", "La migraine soignée, les doigts
     "Classes",
     "Un gépant est une solution sans effet vasoconstricteur.",
     ("Collège des enseignants de médecine vasculaire · Référentiel", "https://www.portail-vasculaire.fr"), saisie=unique("+Triptans et ergotés", "Paracétamol et caféine", "AINS et antiémétiques", "Topiramate et amitriptyline")))
+C(Carte("v71-239-44", "239-05", "signes", "Une main qui reste blanche", "unique", 1,
+    "Artère radiale occluse, on libère l’ulnaire comprimée : que voit-on ?",
+    ["Main restant pâle"],
+    ["Arcade palmaire incomplète", "Prudence avant un cathéter radial"],
+    "Constat",
+    "Il faut éviter de piquer l’artère radiale.",
+    ("Collège des enseignants de médecine vasculaire · Référentiel", "https://www.portail-vasculaire.fr"), saisie=unique("+Main restant pâle", "Main violette et chaude", "Doigts qui gonflent", "Ongles striés")))
+C(Carte("v71-239-45", "239-05", "signes", "Deux pouces sur un poignet", "unique", 1,
+    "Avant d’ouvrir le poing, l’examinateur bloque le sang au poignet : combien de vaisseaux comprimés ?",
+    ["Deux"],
+    ["Pouls abolis au poignet", "Relâchement tour à tour"],
+    "Nombre",
+    "On les relâche ensuite tour à tour.",
+    ("Collège des enseignants de médecine vasculaire · Référentiel", "https://www.portail-vasculaire.fr"), saisie=unique("+Deux", "Un", "Trois", "Quatre")))
+C(Carte("v71-239-46", "239-05", "signes", "Le rose revient", "unique", 1,
+    "Artères du poignet perméables, on en libère une : que fait la paume aussitôt ?",
+    ["Recoloration rapide"],
+    ["Arcade palmaire complète", "Moins de cinq à sept secondes"],
+    "Constat",
+    "Elle prend moins de cinq à sept secondes.",
+    ("Collège des enseignants de médecine vasculaire · Référentiel", "https://www.portail-vasculaire.fr"), saisie=unique("+Recoloration rapide", "Pâleur prolongée", "Cyanose des ongles", "Œdème du dos")))

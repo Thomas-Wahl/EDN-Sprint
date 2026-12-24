@@ -949,3 +949,17 @@ C(Carte("v71-114-09", "114-02", "prises-en-charge", "La peau ne protège plus", 
     "Lieu",
     "Les pertes hydriques et le sepsis menacent.",
     ("Collège des enseignants en dermatologie de France (CEDEF) · Item 114, exanthème et érythrodermie", "https://www.sfdermato.org"), saisie=unique("+Hospitalisation", "Consultation dans un mois", "Cure thermale", "Téléconsultation")))
+C(Carte("v71-114-10", "114-17", "sante-publique", "Sans cause retrouvée", "unique", 3,
+    "Rougeur de plus de 90 % du corps, bilan complet négatif : quelle fréquence de ces formes ?",
+    ["10 à 20 %"],
+    ["Suivi et nouvelles biopsies", "Lymphome cutané révélé plus tard"],
+    "Proportion",
+    "On répète les biopsies, car un lymphome peut se révéler.",
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Item 114, exanthème et érythrodermie", "https://www.sfdermato.org"), saisie=unique("+10 à 20 %", "1 à 2 %", "60 à 70 %", "80 à 90 %")))
+C(Carte("v71-114-11", "114-17", "maladies", "Des îlots de peau saine", "unique", 3,
+    "Érythrodermie orangée laissant des îlots clairs, paumes épaissies : quelle dermatose rare ?",
+    ["Pityriasis rubra pilaire"],
+    ["Kératose folliculaire", "Kératodermie jaune des paumes"],
+    "Dermatose",
+    "Les follicules forment des papules râpeuses.",
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Item 114, exanthème et érythrodermie", "https://www.sfdermato.org"), saisie=unique("+Pityriasis rubra pilaire", "Pityriasis rosé de Gibert", "Pityriasis versicolor", "Lichen plan érosif")))

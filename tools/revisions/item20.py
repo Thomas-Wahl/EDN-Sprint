@@ -1125,3 +1125,17 @@ C(Carte("v71-020-10", "020-16", "methodologie", "Et si plus personne ne fumait ?
     "Indicateur",
     "Elle dépend du risque relatif et de la fréquence d’exposition.",
     ("CIMES (Collège des enseignants de biostatistique, informatique médicale et santé publique) · Référentiel, item 20", "https://www.cimes-sante.fr"), saisie=unique("+Fraction attribuable", "Incidence cumulée", "Risque relatif", "Létalité")))
+C(Carte("v71-020-11", "020-23", "methodologie", "Les malades ne sont pas tirés au sort", "unique", 2,
+    "Autant de cas que de témoins recrutés : pourquoi l’incidence y est-elle incalculable ?",
+    ["Proportion de cas fixée par l’investigateur"],
+    ["Odds ratio à la place", "Risque non observable"],
+    "Raison",
+    "On utilise l’odds ratio à la place.",
+    ("CIMES (Collège des enseignants de biostatistique, informatique médicale et santé publique) · Référentiel, item 20", "https://www.cimes-sante.fr"), saisie=unique("+Proportion de cas fixée par l’investigateur", "Exposition mesurée trop tard", "Témoins trop nombreux pour un calcul", "Maladie contagieuse entre témoins")))
+C(Carte("v71-020-12", "020-23", "methodologie", "Ni plus ni moins", "unique", 1,
+    "Cohorte, RR = 1,0 avec un intervalle très étroit : que conclure pour ce facteur ?",
+    ["Absence d’association"],
+    ["Risque identique dans les deux groupes", "Valeur neutre"],
+    "Conclusion",
+    "Le risque est le même dans les deux groupes.",
+    ("CIMES (Collège des enseignants de biostatistique, informatique médicale et santé publique) · Référentiel, item 20", "https://www.cimes-sante.fr"), saisie=unique("+Absence d’association", "Risque doublé chez les exposés", "Facteur protecteur majeur", "Étude ininterprétable")))

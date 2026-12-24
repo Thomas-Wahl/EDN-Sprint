@@ -567,3 +567,10 @@ C(Carte("v71-028-05", "028-10", "seuils", "Le seuil d’E. coli", "unique", 2,
     "Seuil",
     "Il vaut pour E. coli et Staphylococcus saprophyticus.",
     ("SPILF · Diagnostic et antibiothérapie des infections urinaires bactériennes communautaires de l’adulte (2015, actualisation 2017)", "https://www.infectiologie.com"), saisie=unique("+≥ 10³ UFC/mL", "≥ 10 UFC/mL", "≥ 100 000 UFC/mL", "≥ 1 000 000 UFC/mL")))
+C(Carte("v71-028-06", "028-02", "germes", "Un germe du tube digestif", "unique", 1,
+    "Bandelette positive chez une femme enceinte : quelle bactérie attendre à l’ECBU ?",
+    ["Escherichia coli"],
+    ["Bacille à Gram négatif", "Flore digestive"],
+    "Bactérie",
+    "C’est un bacille à Gram négatif de la flore digestive.",
+    ("SPILF · Diagnostic et antibiothérapie des infections urinaires bactériennes communautaires de l’adulte (2015, actualisation 2017)", "https://www.infectiologie.com"), saisie=unique("+Escherichia coli", "Streptococcus agalactiae", "Proteus mirabilis", "Staphylococcus saprophyticus")))

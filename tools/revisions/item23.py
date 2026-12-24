@@ -1281,3 +1281,10 @@ C(Carte("v71-023-33", "023-13", "complications", "Un seul mollet gonfle", "uniqu
     "Urgence",
     "La jambe gauche est la plus souvent atteinte.",
     ("CNGOF · Référentiel de gynécologie-obstétrique", "https://www.cngof.fr"), saisie=unique("+Thrombose veineuse profonde", "Insuffisance veineuse banale", "Rupture de kyste poplité", "Crampe nocturne")))
+C(Carte("v71-023-34", "023-09", "sante-publique", "Une signature avant le diagnostic", "unique", 1,
+    "Amniocentèse décidée après un risque élevé : quel document la femme doit-elle remettre ?",
+    ["Un consentement écrit"],
+    ["Information préalable tracée", "Conservé avec le résultat"],
+    "Document",
+    "L’information préalable est elle aussi tracée au dossier.",
+    ("HAS 2017 · Dépistage de la trisomie 21 par ADN libre circulant", "https://www.has-sante.fr"), saisie=unique("+Un consentement écrit", "Un accord du conjoint", "Une ordonnance du généraliste", "Un certificat de mariage")))

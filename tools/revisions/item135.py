@@ -1256,3 +1256,10 @@ C(Carte("v71-135-34", "135-04", "scores", "Les doigts et le pinceau", "unique", 
     "Nombre d’items",
     "Les sept autres viennent de l’interrogatoire.",
     ("SFETD 2020 · Recommandations douleur neuropathique", "https://doi.org/10.1016/j.douler.2020.04.003"), saisie=unique("+3", "1", "7", "10")))
+C(Carte("v71-135-35", "135-14", "medicaments", "Endormir la hanche", "unique", 2,
+    "Femme de 91 ans, hanche cassée, confuse à la morphine : quelle technique antalgique proposer ?",
+    ["Bloc iliofascial"],
+    ["Anesthésique local sous l’aine", "Épargne morphinique"],
+    "Technique",
+    "Il réduit le besoin de morphine et la confusion.",
+    ("SFAR · Anesthésiques locaux et toxicité systémique", "https://sfar.org"), saisie=unique("+Bloc iliofascial", "Rachianesthésie prolongée d’une semaine", "Patch de fentanyl", "Hypnose seule")))

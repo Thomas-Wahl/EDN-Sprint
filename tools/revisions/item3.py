@@ -577,3 +577,17 @@ C(Carte("v70-003-06", "003-18", "sante-publique", "Outils numériques", "unique"
     "Santé publique",
     "Un logiciel à visée diagnostique est un dispositif médical.",
     ("Collège des enseignants de sciences humaines et sociales en médecine et santé · Référentiel, item 3", "https://www.ecn-shs.fr"), saisie=unique("+Marquage CE", "Label bio", "Norme NF", "Visa de l’Ordre")))
+C(Carte("v71-003-01", "003-03", "sante-publique", "Sortir du sentier balisé", "unique", 1,
+    "Traitement différent de celui conseillé par la HAS : que doit pouvoir faire le prescripteur ?",
+    ["Justifier son choix"],
+    ["Intérêt du patient", "Raisons notées au dossier"],
+    "Obligation",
+    "Les raisons sont notées au dossier.",
+    ("HAS · Élaboration de recommandations de bonne pratique et niveaux de preuve (2013) ; patient et professionnels de santé : décider ensemble (2013)", "https://www.has-sante.fr"), saisie=unique("+Justifier son choix", "Demander l’accord du préfet", "Avertir la presse", "Suspendre le remboursement")))
+C(Carte("v71-003-02", "003-18", "sante-publique", "Un programme sous contrôle", "unique", 2,
+    "Algorithme qui lit les mammographies, vendu en Europe : que doit-il porter ?",
+    ["Marquage CE"],
+    ["Dispositif médical numérique", "Classe selon le risque"],
+    "Certification",
+    "C’est un dispositif médical, classé selon son risque.",
+    ("Collège des enseignants de sciences humaines et sociales en médecine et santé · Référentiel, item 3", "https://www.ecn-shs.fr"), saisie=unique("+Marquage CE", "Label bio", "Brevet américain", "Visa publicitaire")))

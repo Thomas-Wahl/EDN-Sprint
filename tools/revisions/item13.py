@@ -1037,3 +1037,10 @@ C(Carte("v71-013-30", "013-10", "sante-publique", "Un fusil à la maison", "uniq
     "Autorité",
     "Il peut ordonner le dessaisissement.",
     ("Code pénal · Articles 222-11 à 222-13, 222-19, 226-14", "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070719"), saisie=unique("+Le préfet", "Le maire", "Le président de la chasse", "Le notaire")))
+C(Carte("v71-013-31", "013-04", "mecanismes", "Un sillon qui ne remonte pas", "unique", 2,
+    "Marque circulaire basse et régulière autour du cou d’une victime : quel geste l’a produite ?",
+    ["Strangulation au lien"],
+    ["Continu, sous le larynx", "Pendaison : oblique et interrompu"],
+    "Mécanisme",
+    "Dans la pendaison, le sillon est oblique et interrompu.",
+    ("Collège des enseignants de médecine légale · Référentiel, item 13", "https://www.sfmlegale.fr"), saisie=unique("+Strangulation au lien", "Pendaison typique", "Suffocation par sac", "Noyade")))

@@ -453,3 +453,10 @@ C(Carte("v71-305-11", "305-04", "etiologies", "Le même poison, deux tumeurs", "
     "But",
     "Le lugol aide à voir les lésions débutantes.",
     ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 305 Tumeurs de l’œsophage", "https://www.snfge.org"), saisie=unique("+Second cancer synchrone", "Reflux acide", "Varices", "Hernie hiatale")))
+C(Carte("v71-305-12", "305-05", "imagerie", "La trachée est si proche", "unique", 2,
+    "Cancer épidermoïde œsophagien à 24 cm des arcades dentaires : pourquoi une endoscopie bronchique ?",
+    ["Tumeur haute ou moyenne"],
+    ["Envahissement trachéobronchique", "Second cancer du fumeur"],
+    "Indication",
+    "On cherche un envahissement de la trachée.",
+    ("TNCD · Thésaurus national de cancérologie digestive, cancer de l’œsophage", "https://www.snfge.org/tncd"), saisie=unique("+Tumeur haute ou moyenne", "Tumeur du cardia", "Tumeur superficielle distale", "Tumeur métastatique au foie")))

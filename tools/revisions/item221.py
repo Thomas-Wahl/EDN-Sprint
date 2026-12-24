@@ -415,3 +415,17 @@ C(Carte("v71-221-01", "221-04", "sante-publique", "Devant le cœur", "unique", 1
     "Famille",
     "Chez la femme, le cœur et les vaisseaux restent devant.",
     ("Santé publique France · Maladies cardiovasculaires et accident vasculaire cérébral", "https://www.santepubliquefrance.fr"), saisie=unique("+Cancers", "Maladies infectieuses", "Suicides", "Accidents de la route")))
+C(Carte("v71-221-02", "221-01", "mecanismes", "Sous l’endothélium", "unique", 1,
+    "Dépôt lipidique et chape fibreuse : dans quelle tunique de l’artère siègent-ils ?",
+    ["Intima"],
+    ["Entre endothélium et limitante élastique interne", "Épaississement progressif"],
+    "Tunique",
+    "Elle est bordée par la limitante élastique interne.",
+    ("Collège des enseignants de médecine vasculaire et de cardiologie · Référentiel, item 221 Athérome", "https://www.cemv.fr"), saisie=unique("+Intima", "Média", "Adventice", "Vasa vasorum")))
+C(Carte("v71-221-03", "221-01", "mecanismes", "Un éboueur débordé", "unique", 2,
+    "Monocyte entré dans la paroi artérielle, gorgé de LDL oxydé : quelle cellule est-il devenu ?",
+    ["Macrophage"],
+    ["Récepteurs éboueurs", "Stries lipidiques"],
+    "Cellule",
+    "Ses récepteurs éboueurs ne se saturent pas.",
+    ("Collège des enseignants de médecine vasculaire et de cardiologie · Référentiel, item 221 Athérome", "https://www.cemv.fr"), saisie=unique("+Macrophage", "Fibroblaste", "Lymphocyte B", "Mastocyte")))

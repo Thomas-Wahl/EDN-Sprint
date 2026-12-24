@@ -667,3 +667,10 @@ C(Carte("v71-117-16", "117-03", "etiologies", "Quinze jours après la gorge", "u
     "Infection",
     "Elle date souvent de deux semaines.",
     ("Collège des enseignants en dermatologie de France (CEDEF) · Référentiel, item 117 Psoriasis", "https://www.sfdermato.org"), saisie=unique("+Angine à streptocoque", "Gastro-entérite à rotavirus", "Varicelle", "Otite séreuse")))
+C(Carte("v71-117-17", "117-02", "mecanismes", "Un gène du chromosome 6", "unique", 3,
+    "Plaques squameuses avant 40 ans, plusieurs parents atteints : quel terrain génétique ?",
+    ["HLA-Cw6"],
+    ["Formes en gouttes également", "Début avant 40 ans"],
+    "Allèle",
+    "Il est aussi lié au psoriasis en gouttes.",
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Référentiel, item 117 Psoriasis", "https://www.sfdermato.org"), saisie=unique("+HLA-Cw6", "HLA-B27", "HLA-DQ2", "HLA-B*57:01")))

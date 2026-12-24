@@ -822,3 +822,17 @@ C(Carte("v71-211-22", "211-01", "signes", "Hiles et poumons", "unique", 1,
     "Territoire",
     "Il est atteint chez neuf patients sur dix.",
     ("HAS · PNDS sarcoïdose, 2019", "https://www.has-sante.fr"), saisie=unique("+Médiastinopulmonaire", "Cutané isolé", "Neurologique", "Rénal")))
+C(Carte("v71-211-23", "211-06", "biologie", "Trop de calcium dans les urines", "unique", 2,
+    "Granulomes producteurs de vitamine D active : quelle anomalie urinaire est la plus fréquente ?",
+    ["Hypercalciurie"],
+    ["Calculs possibles", "Éviter vitamine D et soleil"],
+    "Anomalie",
+    "Elle précède souvent l’élévation du calcium sanguin.",
+    ("HAS · PNDS sarcoïdose, 2019", "https://www.has-sante.fr"), saisie=unique("+Hypercalciurie", "Protéinurie massive", "Glycosurie", "Myoglobinurie")))
+C(Carte("v71-211-24", "211-06", "complications", "Une soif sans sucre", "unique", 3,
+    "Granulomatose des poumons, dix litres d’urine par jour, glycémie normale : quel territoire est infiltré ?",
+    ["Hypothalamo-hypophysaire"],
+    ["IRM de la selle", "Déficits antérieurs associés"],
+    "Territoire",
+    "On cherche aussi un déficit antéhypophysaire.",
+    ("HAS · PNDS sarcoïdose, 2019", "https://www.has-sante.fr"), saisie=unique("+Hypothalamo-hypophysaire", "Surrénalien", "Parathyroïdien", "Pancréatique")))

@@ -1146,3 +1146,38 @@ C(Carte("v71-253-33", "253-11", "complications", "Quand la bile se concentre", "
     "Complication",
     "L’acide ursodésoxycholique la prévient six mois.",
     ("HAS · Obésité de l’adulte : prise en charge de 2e et 3e niveaux, 2022-2023", "https://www.has-sante.fr"), saisie=unique("+Lithiase vésiculaire", "Cholangite sclérosante", "Atrésie biliaire", "Kyste du cholédoque")))
+C(Carte("v71-253-34", "253-10", "seuils", "Neuf cents calories", "unique", 1,
+    "900 kcal pour 100 g : quel aliment du quotidien ?",
+    ["Huile"],
+    ["Lipides purs", "Satiété faible"],
+    "Aliment",
+    "Un lipide pur apporte 9 kcal par gramme.",
+    ("HAS · Obésité de l’adulte : prise en charge de 2e et 3e niveaux, 2022-2023", "https://www.has-sante.fr"), saisie=unique("+Huile", "Pain blanc", "Riz cuit", "Viande maigre")))
+C(Carte("v71-253-35", "253-10", "signes", "Il me faut du chocolat", "unique", 1,
+    "Craving pour un produit précis, hors de toute faim : comment le définir ?",
+    ["Envie irrépressible d’un aliment"],
+    ["Notion commune avec les addictions", "Aliment gras ou sucré"],
+    "Définition",
+    "Le mot vient des addictions.",
+    ("HAS · Obésité de l’adulte : prise en charge de 2e et 3e niveaux, 2022-2023", "https://www.has-sante.fr"), saisie=unique("+Envie irrépressible d’un aliment", "Dégoût soudain des aliments", "Peur de grossir", "Faim physiologique avant le repas")))
+C(Carte("v71-253-36", "253-10", "maladies", "Le frigo à trois heures", "unique", 1,
+    "Quart des calories après le dîner, insomnie, réveils pour manger, souvenir intact : quel trouble ?",
+    ["Syndrome d’alimentation nocturne"],
+    ["Conscience conservée", "Anorexie du matin"],
+    "Diagnostic",
+    "Le patient n’a pas faim le matin.",
+    ("HAS · Obésité de l’adulte : prise en charge de 2e et 3e niveaux, 2022-2023", "https://www.has-sante.fr"), saisie=unique("+Syndrome d’alimentation nocturne", "Somnambulisme alimentaire", "Syndrome de Kleine-Levin", "Potomanie")))
+C(Carte("v71-253-37", "253-10", "sante-publique", "Pas de bloc maintenant", "unique", 2,
+    "Crises hyperphagiques hebdomadaires non traitées, demande de sleeve : quelle valeur a ce trouble ?",
+    ["Contre-indication relative"],
+    ["Suivi psychologique d’abord", "Réévaluation après stabilisation"],
+    "Valeur",
+    "On réévalue après stabilisation.",
+    ("HAS · Obésité de l’adulte : prise en charge de 2e et 3e niveaux, 2022-2023", "https://www.has-sante.fr"), saisie=unique("+Contre-indication relative", "Indication prioritaire", "Contre-indication définitive", "Élément sans importance")))
+C(Carte("v71-253-38", "253-10", "signes", "Un peu tout le temps", "unique", 1,
+    "Biscuits picorés toute la journée devant l’écran, sans perte de contrôle : quel trait typique ?",
+    ["Petites quantités répétées sans faim"],
+    ["Pas de honte ni de perte de contrôle", "Environnement alimentaire"],
+    "Trait",
+    "Le contrôle n’est pas perdu, contrairement à la crise.",
+    ("HAS · Obésité de l’adulte : prise en charge de 2e et 3e niveaux, 2022-2023", "https://www.has-sante.fr"), saisie=unique("+Petites quantités répétées sans faim", "Énorme quantité en vingt minutes", "Repas sautés puis jeûne", "Aliments mâchés et recrachés")))

@@ -930,3 +930,24 @@ C(Carte("v71-301-21", "301-15", "imagerie", "Le mésorectum en images", "unique"
     "Examen",
     "Il guide l’indication d’un traitement néoadjuvant.",
     ("SNFGE · Thésaurus national de cancérologie digestive, cancer du côlon et du rectum", "https://www.snfge.org/tncd"), saisie=unique("+IRM pelvienne", "Lavement baryté", "Cystoscopie", "Scanner cérébral")))
+C(Carte("v71-301-22", "301-09", "sante-publique", "Au menu du dimanche", "unique", 1,
+    "Côlon et assiette : quels aliments limiter en prévention du cancer ?",
+    ["Viande rouge et charcuterie"],
+    ["Moins de 500 g et de 150 g par semaine", "Fibres protectrices"],
+    "Aliments",
+    "Les fibres ont l’effet inverse.",
+    ("INCa · Dépistage organisé du cancer colorectal ; panorama des cancers en France", "https://www.e-cancer.fr"), saisie=unique("+Viande rouge et charcuterie", "Poisson et volaille", "Légumes secs et céréales complètes", "Produits laitiers")))
+C(Carte("v71-301-23", "301-09", "etiologies", "Un côlon enflammé depuis longtemps", "unique", 1,
+    "Colite étendue évoluant depuis douze ans : quelle maladie impose des coloscopies de surveillance ?",
+    ["Rectocolite hémorragique"],
+    ["Risque après huit à dix ans", "Biopsies et chromoendoscopie"],
+    "Maladie",
+    "Le risque monte avec la durée et l’étendue.",
+    ("INCa · Dépistage organisé du cancer colorectal ; panorama des cancers en France", "https://www.e-cancer.fr"), saisie=unique("+Rectocolite hémorragique", "Diverticulose colique", "Syndrome de l’intestin irritable", "Colite ischémique guérie")))
+C(Carte("v71-301-24", "301-09", "sante-publique", "Cinq ans plus tôt", "unique", 2,
+    "Frère opéré d’un cancer du côlon à 48 ans : quand débuter l’endoscopie chez sa sœur ?",
+    ["43 ans"],
+    ["Apparenté au premier degré", "Contrôle tous les cinq ans"],
+    "Âge",
+    "La règle : 45 ans, ou cinq ans avant l’âge du parent atteint.",
+    ("INCa · Dépistage organisé du cancer colorectal ; panorama des cancers en France", "https://www.e-cancer.fr"), saisie=unique("+43 ans", "48 ans", "25 ans", "55 ans")))

@@ -708,3 +708,17 @@ C(Carte("v71-235-08", "235-10", "medicaments", "L’anti-inflammatoire du corona
     "Médicament",
     "Les autres AINS gênent la cicatrisation.",
     ("ESC 2015 · Adler Y et al. Guidelines for the diagnosis and management of pericardial diseases. Eur Heart J 2015;36:2921-64", "https://doi.org/10.1093/eurheartj/ehv318"), saisie=unique("+Aspirine", "Ibuprofène", "Naproxène", "Célécoxib")))
+C(Carte("v71-235-09", "235-04", "signes", "Un détail avant le QRS", "unique", 2,
+    "Douleur soulagée assis penché en avant : quel signe électrique précoce, très évocateur, regarder en D2 ?",
+    ["Sous-décalage du segment PQ"],
+    ["Atteinte auriculaire", "Présent dès les premières heures"],
+    "Signe",
+    "Il traduit l’atteinte des oreillettes.",
+    ("ESC 2015 · Adler Y et al. Guidelines for the diagnosis and management of pericardial diseases. Eur Heart J 2015;36:2921-64", "https://doi.org/10.1093/eurheartj/ehv318"), saisie=unique("+Sous-décalage du segment PQ", "Onde Q large", "Bloc de branche gauche", "Allongement du QT")))
+C(Carte("v71-235-10", "235-04", "signes", "Des stades qui se suivent", "unique", 2,
+    "Du ST concave au retour à la normale : combien d’étapes selon Holzmann ?",
+    ["4"],
+    ["Diffuses, sans miroir", "Étalées sur plusieurs semaines"],
+    "Nombre",
+    "Elles s’étalent sur plusieurs semaines.",
+    ("ESC 2015 · Adler Y et al. Guidelines for the diagnosis and management of pericardial diseases. Eur Heart J 2015;36:2921-64", "https://doi.org/10.1093/eurheartj/ehv318"), saisie=unique("+4", "2", "3", "7")))

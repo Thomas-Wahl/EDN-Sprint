@@ -423,3 +423,17 @@ C(Carte("v71-137-18", "137-06", "seuils", "Quand retirer le masque", "unique", 2
     "Limite",
     "Au-delà, le risque de nausées augmente.",
     ("Pediadol · Collège national des pédiatres universitaires, item 137 Douleur de l’enfant", "https://pediadol.org"), saisie=unique("+60 minutes", "5 minutes", "4 heures", "24 heures")))
+C(Carte("v71-137-19", "137-02", "signes", "Il garde son bras contre lui", "unique", 1,
+    "Deux ans, coude blessé, s’approcher le fait se raidir : quel comportement décrit-on ?",
+    ["Protection de la zone"],
+    ["Attitude antalgique", "Item de l’échelle EVENDOL ou FLACC"],
+    "Comportement",
+    "Ce signe compte dans les échelles d’hétéroévaluation.",
+    ("Pediadol · Collège national des pédiatres universitaires, item 137 Douleur de l’enfant", "https://pediadol.org"), saisie=unique("+Protection de la zone", "Recherche du contact", "Indifférence complète", "Agitation des quatre membres")))
+C(Carte("v71-137-20", "137-02", "seuils", "Six visages dessinés", "unique", 1,
+    "Échelle FPS-R des six visages : à partir de quel âge l’enfant la comprend-il ?",
+    ["4 ans"],
+    ["Hétéroévaluation avant", "EVA vers 6 ans"],
+    "Âge",
+    "L’EVA vient un peu plus tard, vers 6 ans.",
+    ("Pediadol · Collège national des pédiatres universitaires, item 137 Douleur de l’enfant", "https://pediadol.org"), saisie=unique("+4 ans", "1 an", "2 ans", "10 ans")))

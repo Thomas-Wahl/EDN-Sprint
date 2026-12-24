@@ -828,3 +828,31 @@ C(Carte("v71-130-24", "130-08", "signes", "Un cœur qui souffre en silence", "un
     "Présentation",
     "Un ECG se fait donc au moindre malaise.",
     ("Collège national des enseignants de gériatrie (CNEG) · Référentiel de gériatrie, item 130", "https://www.sfgg.org"), saisie=unique("+Sans douleur", "Douleur intense typique", "Fièvre élevée", "Hémoptysie")))
+C(Carte("v71-130-25", "130-12", "scores", "Se laver, s’habiller, manger", "unique", 1,
+    "Toilette, habillage, repas, continence, transferts, WC : quelle échelle les regroupe ?",
+    ["Échelle ADL de Katz"],
+    ["Six items", "Score maximal de 6"],
+    "Échelle",
+    "Le score va de 0 à 6.",
+    ("Collège national des enseignants de gériatrie (CNEG) · Référentiel de gériatrie, item 130", "https://www.sfgg.org"), saisie=unique("+Échelle ADL de Katz", "Échelle IADL de Lawton", "Mini-GDS", "Échelle de Norton")))
+C(Carte("v71-130-26", "130-12", "scores", "Trois mètres, un fauteuil", "unique", 1,
+    "Se lever d’un siège, parcourir 3 m, revenir s’asseoir : quel est ce test ?",
+    ["Timed Up and Go"],
+    ["Risque de chute", "Seuil de 14 à 20 secondes"],
+    "Test",
+    "Au-delà de 14 à 20 secondes, le risque de chute augmente.",
+    ("Collège national des enseignants de gériatrie (CNEG) · Référentiel de gériatrie, item 130", "https://www.sfgg.org"), saisie=unique("+Timed Up and Go", "Test de Tinetti", "Appui unipodal", "Test de marche de 6 minutes")))
+C(Carte("v71-130-27", "130-12", "sante-publique", "Évaluer sauve des vies", "unique", 2,
+    "Équipe mobile et plan de soins personnalisé d’un aîné hospitalisé : quel effet prouvé ?",
+    ["Moins de décès"],
+    ["Plus de retours au domicile", "Essais randomisés"],
+    "Bénéfice",
+    "Les patients rentrent aussi plus souvent chez eux.",
+    ("Collège national des enseignants de gériatrie (CNEG) · Référentiel de gériatrie, item 130", "https://www.sfgg.org"), saisie=unique("+Moins de décès", "Moins de caries", "Guérison de la démence", "Suppression de toute aide à domicile")))
+C(Carte("v71-130-28", "130-12", "seuils", "Quatre mètres chronométrés", "unique", 2,
+    "Couloir de 4 mètres et chronomètre : au-dessous de quelle allure parler de fragilité ?",
+    ["0,8 m/s"],
+    ["Cinq secondes pour quatre mètres", "Sarcopénie"],
+    "Allure",
+    "Elle entre aussi dans la définition de la sarcopénie.",
+    ("Collège national des enseignants de gériatrie (CNEG) · Référentiel de gériatrie, item 130", "https://www.sfgg.org"), saisie=unique("+0,8 m/s", "0,1 m/s", "2 m/s", "3 m/s")))

@@ -546,3 +546,10 @@ C(Carte("v71-227-08", "227-09", "scores", "Plus de trois millimètres", "unique"
     "Signe",
     "Les télangiectasies, plus fines, sont au stade C1.",
     ("Collège des enseignants de médecine vasculaire · Référentiel, item 227 Insuffisance veineuse chronique, varices", "https://www.cemv.fr"), saisie=unique("+Varices", "Télangiectasies", "Œdème", "Ulcère cicatrisé")))
+C(Carte("v71-227-09", "227-04", "methodologie", "Quand le stéthoscope se tait", "unique", 2,
+    "Sensibilité de l’auscultation pour l’hypertrophie avec sténose de l’orifice aortique : quel ordre de grandeur ?",
+    ["Environ 70 à 80 %"],
+    ["Souffle parfois discret", "Écho en cas de doute"],
+    "Ordre de grandeur",
+    "Un doute conduit à l’échocardiographie.",
+    ("Collège des enseignants de médecine vasculaire · Référentiel, item 227 Insuffisance veineuse chronique, varices", "https://www.cemv.fr"), saisie=unique("+Environ 70 à 80 %", "Environ 10 à 20 %", "Environ 30 à 40 %", "Presque 100 %")))

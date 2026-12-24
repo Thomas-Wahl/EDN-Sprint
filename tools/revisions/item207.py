@@ -720,3 +720,24 @@ C(Carte("v71-207-13", "207-09", "complications", "Un côté trop clair", "unique
     "Cause",
     "Une bronchoscopie rigide l’enlève.",
     ("Collège des enseignants de radiologie de France (CERF) · Imagerie thoracique", "https://www.sfrnet.org"), saisie=unique("+Corps étranger bronchique", "Pneumonie franche lobaire aiguë", "Pleurésie", "Fracture de côte")))
+C(Carte("v71-207-14", "207-10", "imagerie", "Une voile sur le cliché", "unique", 1,
+    "Élargissement médiastinal antérieur en voile de bateau : jusqu’à quel âge est-ce banal ?",
+    ["2 à 3 ans"],
+    ["Bord ondulé par les côtes", "Involution ensuite"],
+    "Âge",
+    "Il involue ensuite progressivement.",
+    ("Société francophone d’imagerie pédiatrique et prénatale · Radiographie thoracique de l’enfant", "https://www.sfip-radiopediatrie.org"), saisie=unique("+2 à 3 ans", "2 à 3 jours", "10 à 12 ans", "15 à 18 ans")))
+C(Carte("v71-207-15", "207-10", "imagerie", "Sans rayons", "unique", 1,
+    "Ombre médiastinale douteuse à 6 mois : quel examen non irradiant demander ?",
+    ["Échographie"],
+    ["Aspect en ciel étoilé", "Sonde sus-sternale"],
+    "Examen",
+    "Le thymus y a un aspect en ciel étoilé.",
+    ("Société francophone d’imagerie pédiatrique et prénatale · Radiographie thoracique de l’enfant", "https://www.sfip-radiopediatrie.org"), saisie=unique("+Échographie", "Scanner injecté", "TEP", "Tomographie")))
+C(Carte("v71-207-16", "207-10", "imagerie", "Il ne pousse personne", "unique", 2,
+    "Médiastin large chez un nourrisson bien portant : quelle position garde la trachée ?",
+    ["Non déviée"],
+    ["Organe souple", "Vaisseaux visibles au travers"],
+    "Position",
+    "C’est un organe souple, qui ne comprime rien.",
+    ("Société francophone d’imagerie pédiatrique et prénatale · Radiographie thoracique de l’enfant", "https://www.sfip-radiopediatrie.org"), saisie=unique("+Non déviée", "Déviée à droite", "Déviée à gauche", "Écrasée d’avant en arrière")))

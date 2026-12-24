@@ -1434,3 +1434,17 @@ C(Carte("v71-177-29", "177-16", "medicaments", "Dans les cinq premiers jours", "
     "Association",
     "Le ritonavir bloque le CYP3A4.",
     ("CMIT · ECN.Pilly, Maladies infectieuses et tropicales, item 177", "https://www.infectiologie.com"), saisie=unique("+Nirmatrelvir-ritonavir", "Sofosbuvir-velpatasvir", "Lopinavir-ribavirine", "Ténofovir-emtricitabine")))
+C(Carte("v71-177-30", "177-19", "complications", "Une filtration à surveiller", "unique", 1,
+    "Prophylaxie ou traitement par ténofovir disoproxil : quelle toxicité dépister par la prise de sang ?",
+    ["Rein"],
+    ["Tubulopathie de Fanconi", "Créatinine et phosphore"],
+    "Organe",
+    "On dose la créatinine et le phosphore.",
+    ("CNS · Recommandations de prise en charge des personnes vivant avec le VIH", "https://cns.sante.fr"), saisie=unique("+Rein", "Moelle osseuse", "Muscle", "Thyroïde")))
+C(Carte("v71-177-31", "177-32", "prises-en-charge", "Pas d’étiquette à vie", "unique", 2,
+    "Petit garçon au septième jour d’amoxicilline, macules sans fièvre ni œdème : quelle suite donner ?",
+    ["Avis allergologique à distance"],
+    ["Test de réintroduction", "Neuf enfants sur dix tolèrent la reprise"],
+    "Suite",
+    "Neuf fois sur dix, l’allergie n’est pas confirmée.",
+    ("GPIP · Antibiothérapie de l’enfant", "https://www.gpip.fr"), saisie=unique("+Avis allergologique à distance", "Interdiction définitive des pénicillines", "Adrénaline en urgence", "Biopsie cutanée immédiate")))

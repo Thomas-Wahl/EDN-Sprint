@@ -2066,3 +2066,17 @@ C(Carte("v71-108-72", "108-05", "medicaments", "Avant le glucose", "unique", 1,
     "Vitamine",
     "Le glucose donné seul peut précipiter l’encéphalopathie.",
     ("HAS · Confusion aiguë chez la personne âgée", "https://www.has-sante.fr/jcms/c_819663/fr/confusion-aigue-chez-la-personne-agee-recommandations"), saisie=unique("+Thiamine", "Cobalamine", "Acide folique", "Vitamine K")))
+C(Carte("v71-108-73", "108-16", "imagerie", "Un rapport de largeurs", "unique", 2,
+    "Marche magnétique, ventricules élargis au scanner : quelle mesure objective la dilatation ?",
+    ["Index d’Evans supérieur à 0,3"],
+    ["Cornes frontales rapportées au crâne", "Sillons du vertex resserrés"],
+    "Mesure",
+    "Les sillons du vertex sont resserrés, contrairement à l’atrophie.",
+    ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Index d’Evans supérieur à 0,3", "Index de Pourcelot supérieur à 0,7", "Score de Fazekas à 3", "Atrophie de Scheltens de stade 4")))
+C(Carte("v71-108-74", "108-16", "prises-en-charge", "Trente à cinquante millilitres", "unique", 1,
+    "Troubles de la marche et gros ventricules : quel geste prédit l’effet d’une valve ?",
+    ["Ponction lombaire évacuatrice"],
+    ["Marche chronométrée avant et après", "30 à 50 mL"],
+    "Test",
+    "On chronomètre la marche avant et après.",
+    ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Ponction lombaire évacuatrice", "Test au glucagon", "Biopsie cérébrale", "Électroencéphalogramme de sommeil")))

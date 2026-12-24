@@ -732,3 +732,10 @@ C(Carte("v71-205-19", "205-03", "prises-en-charge", "Pas de lit nécessaire", "u
     "Organisation",
     "Le scanner et la fibroscopie se font en quelques jours.",
     ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 205, hémoptysie", "https://cep.splf.fr"), saisie=unique("+En externe, rapidement", "En réanimation, immédiatement", "En externe, dans six mois", "Au bloc, le soir même")))
+C(Carte("v71-205-20", "205-07", "maladies", "Du sang plein les alvéoles", "unique", 2,
+    "Opacités diffuses, hémoglobine tombée à 7, crachats rouges : quel tableau ?",
+    ["Hémorragie intra-alvéolaire"],
+    ["LBA rosé, sidérophages", "Anti-MBG et ANCA"],
+    "Diagnostic",
+    "Le lavage alvéolaire montre des sidérophages.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 205, hémoptysie", "https://cep.splf.fr"), saisie=unique("+Hémorragie intra-alvéolaire", "Œdème aigu lésionnel", "Pneumopathie à éosinophiles", "Embolie graisseuse")))

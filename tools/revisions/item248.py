@@ -390,3 +390,10 @@ C(Carte("v71-248-10", "248-02", "prises-en-charge", "Une ordonnance en quatre le
     "Rubrique",
     "On y ajoute parfois volume et progression.",
     ("OMS · Lignes directrices sur l’activité physique et la sédentarité (2020)", "https://www.who.int"), saisie=unique("+Type", "Temps", "Tension", "Technique")))
+C(Carte("v71-248-11", "248-13", "sante-publique", "De A à E", "unique", 1,
+    "Nutri-Score, du vert foncé à l’orange foncé : combien de niveaux ?",
+    ["5"],
+    ["Une lettre, une couleur", "Apposition volontaire en France"],
+    "Nombre",
+    "Les lettres vont de A à E.",
+    ("Santé publique France · Recommandations relatives à l’alimentation, à l’activité physique et à la sédentarité (PNNS 4, 2019)", "https://www.mangerbouger.fr"), saisie=unique("+5", "3", "7", "10")))

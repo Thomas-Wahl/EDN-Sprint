@@ -483,3 +483,38 @@ C(Carte("v71-289-11", "289-02", "sante-publique", "Petite et sous le pli", "uniq
     "Terrain",
     "L’étranglement en est souvent le mode de découverte.",
     ("Collège français de chirurgie digestive · Référentiel, item 289 Hernie pariétale", "https://www.snfcp.org"), saisie=unique("+Femme âgée", "Nourrisson garçon", "Homme jeune sportif", "Adolescente")))
+C(Carte("v71-289-12", "289-05", "complications", "Un an après, toujours mal", "unique", 2,
+    "Opéré de l’aine en 2023, brûlure et décharge à la marche : quelle séquelle fréquente ?",
+    ["Douleur chronique"],
+    ["Nerfs ilio-inguinal ou génitofémoral", "Un opéré sur dix environ"],
+    "Séquelle",
+    "Les nerfs ilio-inguinal et génitofémoral sont en cause.",
+    ("Collège français de chirurgie digestive · Référentiel, item 289 Hernie pariétale", "https://www.snfcp.org"), saisie=unique("+Douleur chronique", "Ascite cloisonnée", "Paralysie du quadriceps", "Fistule digestive")))
+C(Carte("v71-289-13", "289-05", "sante-publique", "Le palper suffit", "unique", 1,
+    "Tuméfaction de l’aine réductible, impulsive à la toux : quelle place pour l’échographie ?",
+    ["Pas nécessaire"],
+    ["Diagnostic clinique", "Utile si doute ou obésité"],
+    "Avis",
+    "On la réserve aux cas douteux.",
+    ("Collège français de chirurgie digestive · Référentiel, item 289 Hernie pariétale", "https://www.snfcp.org"), saisie=unique("+Pas nécessaire", "Obligatoire avant la chirurgie", "À répéter chaque semestre", "Utile pour mesurer le collet")))
+C(Carte("v71-289-14", "289-05", "maladies", "En dessous de la ligne", "unique", 2,
+    "Petite tuméfaction à la racine de la cuisse, femme mince : quelle hernie ?",
+    ["Hernie crurale"],
+    ["Étranglement fréquent", "Anneau fémoral étroit"],
+    "Type",
+    "Son collet étroit l’expose à l’étranglement.",
+    ("Collège français de chirurgie digestive · Référentiel, item 289 Hernie pariétale", "https://www.snfcp.org"), saisie=unique("+Hernie crurale", "Hernie ombilicale", "Hernie inguinale directe", "Hernie de Spiegel")))
+C(Carte("v71-289-15", "289-05", "prises-en-charge", "Un filet plutôt que des points", "unique", 1,
+    "Hernie de l’aine gênante d’un maçon : quelle opération diminue le plus les récidives ?",
+    ["Cure avec prothèse"],
+    ["Lichtenstein ou cœlioscopie", "Treillis synthétique"],
+    "Traitement",
+    "Elle se fait par voie ouverte ou cœlioscopique.",
+    ("Collège français de chirurgie digestive · Référentiel, item 289 Hernie pariétale", "https://www.snfcp.org"), saisie=unique("+Cure avec prothèse", "Suture simple du collet", "Port d’un bandage", "Résection du testicule")))
+C(Carte("v71-289-16", "289-05", "maladies", "Un signe à la cuisse", "unique", 3,
+    "Signe de Howship-Romberg et grêle dilaté chez une nonagénaire : quelle hernie ?",
+    ["Hernie obturatrice"],
+    ["Maigreur extrême", "Scanner décisif"],
+    "Type",
+    "Le scanner fait le diagnostic.",
+    ("Collège français de chirurgie digestive · Référentiel, item 289 Hernie pariétale", "https://www.snfcp.org"), saisie=unique("+Hernie obturatrice", "Hernie de Littré", "Hernie périnéale", "Hernie diaphragmatique")))

@@ -1434,3 +1434,38 @@ C(Carte("v71-214-49", "214-06", "seuils", "Des muqueuses qui saignent", "unique"
     "Niveau",
     "Il précède parfois une hémorragie cérébrale.",
     ("HAS · PNDS purpura thrombopénique immunologique", "https://www.has-sante.fr"), saisie=unique("+< 10-20 G/L", "< 100-150 G/L", "< 80-100 G/L", "> 450 G/L")))
+C(Carte("v71-214-50", "214-09", "maladies", "Une peau tachetée après un rhume", "unique", 1,
+    "Quatre ans, pétéchies diffuses, court partout, plaquettes à 9, autres lignées normales : quel diagnostic ?",
+    ["Purpura thrombopénique immunologique"],
+    ["Ni adénopathie ni grosse rate", "Guérison en quelques semaines souvent"],
+    "Diagnostic",
+    "Trois enfants sur quatre guérissent en moins de six mois.",
+    ("GFHT · Thrombopénie induite par l’héparine", "https://site.geht.org"), saisie=unique("+Purpura thrombopénique immunologique", "Leucémie aiguë", "Purpura rhumatoïde", "Syndrome hémolytique et urémique")))
+C(Carte("v71-214-51", "214-09", "biologie", "Regarder l’usine", "unique", 2,
+    "Destruction ou défaut de production des plaquettes : quel prélèvement tranche ?",
+    ["Myélogramme"],
+    ["Ponction sternale ou iliaque", "Après 60 ans dans un PTI"],
+    "Examen",
+    "Il est conseillé après 60 ans dans un PTI.",
+    ("GFHT · Thrombopénie induite par l’héparine", "https://site.geht.org"), saisie=unique("+Myélogramme", "Ponction de rate", "Biopsie cutanée", "Temps de saignement")))
+C(Carte("v71-214-52", "214-09", "biologie", "Une usine qui tourne à plein", "unique", 2,
+    "Plaquettes détruites dans la rate, moelle examinée : que montre-t-elle ?",
+    ["Mégacaryocytes nombreux"],
+    ["Production conservée", "Destruction accélérée"],
+    "Aspect",
+    "La production est normale ou augmentée.",
+    ("GFHT · Thrombopénie induite par l’héparine", "https://site.geht.org"), saisie=unique("+Mégacaryocytes nombreux", "Moelle désertique", "Blastes à 40 %", "Fibrose étendue")))
+C(Carte("v71-214-53", "214-09", "medicaments", "Une poche inutile", "unique", 2,
+    "PTI, quelques pétéchies, plaquettes à 12 : l’externe propose un concentré plaquettaire. Est-ce utile ?",
+    ["Non, pas de transfusion préventive"],
+    ["Plaquettes du donneur aussitôt détruites", "Réservée à l’hémorragie grave"],
+    "Réponse",
+    "Les autoanticorps détruisent aussi les plaquettes du donneur.",
+    ("GFHT · Thrombopénie induite par l’héparine", "https://site.geht.org"), saisie=unique("+Non, pas de transfusion préventive", "Oui, au-dessous de 50 G/L", "Oui, chaque semaine", "Oui, avant toute consultation")))
+C(Carte("v71-214-54", "214-09", "seuils", "La deuxième semaine", "unique", 1,
+    "Héparine débutée pour la première fois lundi : quand craindre une chute immuno-allergique des plaquettes ?",
+    ["5 à 10 jours"],
+    ["Anticorps anti-PF4", "Plus tôt en cas d’exposition récente"],
+    "Délai",
+    "Une exposition récente raccourcit ce délai.",
+    ("GFHT · Thrombopénie induite par l’héparine", "https://site.geht.org"), saisie=unique("+5 à 10 jours", "2 à 12 heures", "60 à 90 jours", "6 à 12 mois")))

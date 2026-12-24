@@ -587,3 +587,38 @@ C(Carte("v71-040-06", "040-08", "signes", "Un nodule derrière l’utérus", "un
     "Organe",
     "L’échoendoscopie précise la profondeur atteinte.",
     ("HAS-CNGOF · Prise en charge de l’endométriose (2017)", "https://www.has-sante.fr"), saisie=unique("+Rectum", "Estomac", "Cæcum", "Duodénum")))
+C(Carte("v71-040-07", "040-07", "mecanismes", "Une alarme qui sonne à vide", "unique", 1,
+    "Douleur depuis dix ans sans lésion évolutive : quel rôle utile a-t-elle perdu ?",
+    ["Fonction d’alarme"],
+    ["Signal sans utilité", "Devenue une maladie"],
+    "Rôle",
+    "Elle devient une maladie en soi.",
+    ("CNGOF · Référentiel de gynécologie, item 40 Algies pelviennes chez la femme", "https://cngof.fr"), saisie=unique("+Fonction d’alarme", "Intensité variable", "Caractère désagréable", "Composante émotionnelle")))
+C(Carte("v71-040-08", "040-07", "sante-publique", "Plus un symptôme", "unique", 2,
+    "Algies pelviennes de plus de six mois : quel statut leur reconnaît-on ?",
+    ["Maladie à part entière"],
+    ["Prise en charge globale", "Équipe pluridisciplinaire"],
+    "Statut",
+    "La prise en charge est globale, à plusieurs.",
+    ("CNGOF · Référentiel de gynécologie, item 40 Algies pelviennes chez la femme", "https://cngof.fr"), saisie=unique("+Maladie à part entière", "Symptôme simulé", "Réaction passagère", "Complication rare de l’endométriose")))
+C(Carte("v71-040-09", "040-07", "medicaments", "Un vieux comprimé à petite dose", "unique", 2,
+    "Douleur pelvienne amplifiée par le système nerveux, sommeil haché : quel tricyclique proposer ?",
+    ["Amitriptyline"],
+    ["10 mg le soir au début", "Voies descendantes renforcées"],
+    "Médicament",
+    "On débute vers 10 mg le soir.",
+    ("CNGOF · Référentiel de gynécologie, item 40 Algies pelviennes chez la femme", "https://cngof.fr"), saisie=unique("+Amitriptyline", "Clozapine", "Méprobamate", "Halopéridol")))
+C(Carte("v71-040-10", "040-07", "prises-en-charge", "Ne pas tout attribuer au passé", "unique", 1,
+    "Endométriose suivie, douleur brutale inhabituelle ce matin : quelle démarche ?",
+    ["Rechercher une cause nouvelle"],
+    ["β-hCG et échographie", "Torsion, GEU, infection"],
+    "Démarche",
+    "On pense à la torsion, à la GEU, à l’infection.",
+    ("CNGOF · Référentiel de gynécologie, item 40 Algies pelviennes chez la femme", "https://cngof.fr"), saisie=unique("+Rechercher une cause nouvelle", "Augmenter le traitement hormonal sans examen", "Rassurer par téléphone", "Adresser au psychologue")))
+C(Carte("v71-040-11", "040-07", "mecanismes", "Un volume réglé trop fort", "unique", 2,
+    "Effleurement devenu douloureux, vessie et côlon irritables, imagerie normale : quel phénomène nerveux ?",
+    ["Sensibilisation centrale"],
+    ["Amplification par la moelle et le cerveau", "Fibromyalgie, côlon irritable associés"],
+    "Mécanisme",
+    "La moelle et le cerveau amplifient le message.",
+    ("CNGOF · Référentiel de gynécologie, item 40 Algies pelviennes chez la femme", "https://cngof.fr"), saisie=unique("+Sensibilisation centrale", "Compression radiculaire", "Inflammation péritonéale", "Neuropathie des petites fibres diabétique")))

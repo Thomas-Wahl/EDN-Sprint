@@ -825,3 +825,17 @@ C(Carte("v71-164-15", "164-04", "signes", "Avant l’éruption", "unique", 1,
     "Aspect",
     "Elles disparaissent quand l’éruption se généralise.",
     ("CMIT · E. Pilly, ECN Pilly, item 164", "https://www.infectiologie.com"), saisie=unique("+Taches blanches sur les joues", "Langue framboisée luisante", "Vésicules du palais", "Ulcères des lèvres")))
+C(Carte("v71-164-16", "164-06", "imagerie", "Un doppler dans le crâne du fœtus", "unique", 3,
+    "Institutrice enceinte de 20 SA, parvovirus confirmé : que mesure le doppler chaque semaine ?",
+    ["Vélocité de l’artère cérébrale moyenne"],
+    ["Pic systolique élevé si anémie", "Transfusion in utero possible"],
+    "Mesure",
+    "Un pic élevé fait discuter une transfusion in utero.",
+    ("CMIT · E. Pilly, ECN Pilly, item 164", "https://www.infectiologie.com"), saisie=unique("+Vélocité de l’artère cérébrale moyenne", "Index de résistance de l’artère utérine", "Débit de l’aorte maternelle", "Longueur du col")))
+C(Carte("v71-164-17", "164-06", "signes", "Des arabesques sur les bras", "unique", 1,
+    "Joues rouges chez un écolier, puis cuisses et bras : quel dessin prend l’éruption ?",
+    ["Réticulée en dentelle"],
+    ["Réapparition au soleil ou à l’effort", "Contagion terminée à ce stade"],
+    "Aspect",
+    "Elle réapparaît à la chaleur ou à l’effort.",
+    ("CMIT · E. Pilly, ECN Pilly, item 164", "https://www.infectiologie.com"), saisie=unique("+Réticulée en dentelle", "Vésiculeuse en bouquet", "Purpurique et infiltrée", "Scarlatiniforme sans intervalle de peau saine")))

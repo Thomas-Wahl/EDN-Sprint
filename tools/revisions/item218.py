@@ -691,3 +691,10 @@ C(Carte("v71-218-16", "218-09", "germes", "Du gibier mal cuit", "unique", 1,
     "Parasitose",
     "Les larves s’enkystent dans les muscles et élèvent les CPK.",
     ("Collège français des enseignants d’hématologie · Référentiel, item 218 Éosinophilie", "https://www.sfh.hematologie.net"), saisie=unique("+Trichinellose", "Toxocarose", "Anguillulose", "Distomatose")))
+C(Carte("v71-218-17", "218-08", "imagerie", "Le cœur en danger silencieux", "unique", 2,
+    "Éosinophiles à 6 G/L depuis un an : quel examen refaire régulièrement même sans symptôme ?",
+    ["Échocardiographie"],
+    ["Fibrose endomyocardique", "Thrombus intraventriculaire"],
+    "Examen",
+    "Elle cherche fibrose et thrombus intraventriculaire.",
+    ("Collège français des enseignants d’hématologie · Référentiel, item 218 Éosinophilie", "https://www.sfh.hematologie.net"), saisie=unique("+Échocardiographie", "Coloscopie", "Audiogramme", "Ostéodensitométrie")))

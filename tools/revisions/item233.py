@@ -965,3 +965,31 @@ C(Carte("v71-233-24", "233-09", "complications", "Le faisceau de His voisin", "u
     "Trouble",
     "Il peut imposer un stimulateur définitif.",
     ("ESC/EACTS · Guidelines for the management of valvular heart disease, Eur Heart J 2021", "https://doi.org/10.1093/eurheartj/ehab395"), saisie=unique("+Bloc auriculoventriculaire", "Fibrillation ventriculaire", "Dysfonction sinusale", "Flutter")))
+C(Carte("v71-233-25", "233-12", "medicaments", "Soulager un cœur qui fuit", "unique", 2,
+    "IA chronique et hypertension associée : quelle classe préférer pour la pression ?",
+    ["IEC ou ARA2"],
+    ["Postcharge réduite", "Fréquence cardiaque non ralentie"],
+    "Classe",
+    "Ils baissent la postcharge sans ralentir le cœur.",
+    ("ESC/EACTS · Guidelines for the management of valvular heart disease, Eur Heart J 2021", "https://doi.org/10.1093/eurheartj/ehab395"), saisie=unique("+IEC ou ARA2", "Bêtabloquant", "Alphabloquant", "Antihypertenseur central")))
+C(Carte("v71-233-26", "233-12", "prises-en-charge", "Un rendez-vous d’écho", "unique", 2,
+    "IA de grade moyen, sans symptôme, ventricule normal : à quel rythme refaire l’échocardiographie ?",
+    ["Tous les 1 à 2 ans"],
+    ["Diamètres et FEVG", "Plus rapprochée si sévère"],
+    "Rythme",
+    "Elle est plus rapprochée si la fuite est sévère.",
+    ("ESC/EACTS · Guidelines for the management of valvular heart disease, Eur Heart J 2021", "https://doi.org/10.1093/eurheartj/ehab395"), saisie=unique("+Tous les 1 à 2 ans", "Tous les mois", "Tous les 10 ans", "Seulement en cas de syncope")))
+C(Carte("v71-233-27", "233-12", "medicaments", "Ralentir n’est pas toujours bon", "unique", 3,
+    "Pourquoi un bêtabloquant peut-il gêner un malade dont la valve aortique régurgite beaucoup ?",
+    ["Allonge la fuite diastolique"],
+    ["Bradycardie, remplissage plus long", "Exception : maladie de Marfan"],
+    "Raison",
+    "La maladie de Marfan reste une exception.",
+    ("ESC/EACTS · Guidelines for the management of valvular heart disease, Eur Heart J 2021", "https://doi.org/10.1093/eurheartj/ehab395"), saisie=unique("+Allonge la fuite diastolique", "Dilate la racine aortique", "Augmente la contractilité", "Rétrécit la valve")))
+C(Carte("v71-233-28", "233-12", "seuils", "Un ventricule qui s’élargit", "unique", 2,
+    "IA sévère asymptomatique : quel diamètre télésystolique du ventricule gauche fait opérer ?",
+    ["50 mm"],
+    ["Ou FEVG abaissée", "Ou apparition d’une dyspnée"],
+    "Seuil",
+    "Une FEVG ≤ 50 % fait aussi opérer.",
+    ("ESC/EACTS · Guidelines for the management of valvular heart disease, Eur Heart J 2021", "https://doi.org/10.1093/eurheartj/ehab395"), saisie=unique("+50 mm", "25 mm", "35 mm", "90 mm")))

@@ -608,3 +608,17 @@ C(Carte("v71-097-14", "097-01", "signes", "Un visage immobile", "unique", 2,
     "Nerf",
     "L’atteinte est souvent des deux côtés.",
     ("Collège des enseignants de neurologie (CEN) · Référentiel, item 97 Syndrome de Guillain-Barré", "https://www.cen-neurologie.fr"), saisie=unique("+Facial", "Trijumeau", "Glossopharyngien", "Oculomoteur")))
+C(Carte("v71-097-15", "097-05", "sante-publique", "Se relever", "unique", 1,
+    "Paralysé puis rééduqué, polyradiculonévrite aiguë : quelle chance de remarcher seul au bout d’un semestre ?",
+    ["Environ 80 %"],
+    ["Séquelles chez les autres", "Rééducation prolongée"],
+    "Pronostic",
+    "Les autres gardent des séquelles ou meurent.",
+    ("Collège des enseignants de neurologie (CEN) · Référentiel, item 97 Syndrome de Guillain-Barré", "https://www.cen-neurologie.fr"), saisie=unique("+Environ 80 %", "Environ 20 %", "Environ 40 %", "Environ 5 %")))
+C(Carte("v71-097-16", "097-05", "biologie", "Des protéines sans cellules", "unique", 1,
+    "Ponction lombaire au dixième jour d’une paralysie ascendante : quel profil attendre ?",
+    ["Dissociation albumino-cytologique"],
+    ["Cellules moins de 10/mm³", "Parfois normal la première semaine"],
+    "Profil",
+    "Le liquide peut être normal la première semaine.",
+    ("Collège des enseignants de neurologie (CEN) · Référentiel, item 97 Syndrome de Guillain-Barré", "https://www.cen-neurologie.fr"), saisie=unique("+Dissociation albumino-cytologique", "Pléiocytose à polynucléaires", "Hypoglycorachie", "Liquide hématique")))

@@ -357,3 +357,10 @@ C(Carte("v71-001-03", "001-07", "sante-publique", "Père du coping", "unique", 6
     "Auteurs",
     "Le coping regroupe les efforts pour faire face à une situation.",
     ("Collège des enseignants de sciences humaines et sociales en médecine · Référentiel, item 1 Relation médecin-malade", "https://www.cnfu-shs.fr"), saisie=unique("+Lazarus et Folkman", "Balint et Rogers", "Beck et Ellis", "Miller et Rollnick")))
+C(Carte("v71-001-04", "001-09", "sante-publique", "Se mettre à sa place, et le dire", "unique", 1,
+    "Reformuler la peur d’un malade sans la partager : quelle définition illustre-t-on ?",
+    ["Comprendre le ressenti et le signifier"],
+    ["Distinction soi-autrui conservée", "Différente de la sympathie"],
+    "Définition",
+    "La distinction entre soi et l’autre est gardée.",
+    ("Collège des enseignants de sciences humaines et sociales en médecine · Référentiel, item 1 Relation médecin-malade", "https://www.cnfu-shs.fr"), saisie=unique("+Comprendre le ressenti et le signifier", "Éprouver soi-même la douleur du patient", "Rassurer le patient à tout prix", "Consoler par le contact physique")))

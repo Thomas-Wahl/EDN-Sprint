@@ -1131,3 +1131,10 @@ C(Carte("v71-219-35", "219-17", "seuils", "Trop de biberons", "unique", 1,
     "Quantité",
     "Au-delà, il remplace les aliments riches en fer.",
     ("Collège national des pédiatres universitaires · Référentiel de pédiatrie", "https://www.cnpu.fr"), saisie=unique("+500 mL", "50 mL", "2 L", "1,5 L")))
+C(Carte("v71-219-36", "219-12", "biologie", "Un transporteur qui baisse", "unique", 2,
+    "CRP à 80, ferritine à 600 : que devient la protéine de transport du fer ?",
+    ["Basse ou normale"],
+    ["Synthèse hépatique réduite", "Élevée dans la carence martiale"],
+    "Transferrine",
+    "Dans la carence martiale, elle monte.",
+    ("Collège français des enseignants d’hématologie · Référentiel, item 219", "https://www.sfh.hematologie.net"), saisie=unique("+Basse ou normale", "Très élevée", "Remplacée par l’haptoglobine", "Indosable")))
