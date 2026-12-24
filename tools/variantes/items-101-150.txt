@@ -247,6 +247,7 @@ x Les paupières gauches ne se ferment plus ⇄ Les paupières gauches se fermen
 ~ Oreille douloureuse avec vésicules et PFP : que prescrire ?
 ~ Zona auriculaire avec paralysie faciale : quel traitement ?
 - Ciprofloxacine auriculaire / Corticoïde en crème seul
+~ Syndrome de Ramsay Hunt : quelle association médicamenteuse ?
 
 @ r61-pf-parot
 = PFP progressive avec masse parotidienne dure : quelle cause ? ⇒ Tumeur maligne de la parotide
@@ -1400,6 +1401,7 @@ x Le diabète protège du III ⇄ Le diabète peut léser le III en épargnant l
 ~ Phénomène de Tullio : quelle lésion chercher au scanner des rochers ?
 ~ Il entend ses yeux bouger et tourne au bruit : quelle cause ?
 - Perforation du tympan / Barotraumatisme / Presbyacousie
+~ Vertige au bruit et au mouchage, autophonie : quelle brèche osseuse ?
 
 @ r61-v69-103-02
 = Test d’impulsion de la tête avec saccade de rattrapage : quelle origine du vertige ? ⇒ Périphérique
@@ -1697,6 +1699,7 @@ x Le diabète protège du III ⇄ Le diabète peut léser le III en épargnant l
 ~ Quelle latence sépare la mise en position et les mouvements des yeux ?
 ~ Tête basculée à droite, rien, puis tout tourne : quel délai habituel ?
 - 5 minutes / 1 heure / 30 minutes
+~ VPPB du canal postérieur : combien de temps attendre avant de voir battre les yeux ?
 
 @ r61-v70-103-44
 = Vertiges et surdité déclenchés par le bruit : quelle anomalie du canal supérieur ? ⇒ Déhiscence
@@ -2485,18 +2488,21 @@ x La baisse de vision est en général définitive ⇄ La vision remonte le plus
 ~ Jeune adulte, regard de côté : les deux yeux n’adductent plus. Quelle maladie ?
 ~ Faisceau longitudinal médian lésé des deux côtés à {22-35} ans : quelle cause ?
 - Neuropathie diabétique / Glioblastome
+~ Bandelette longitudinale postérieure abîmée à 28 ans, des deux côtés : quelle maladie ?
 
 @ r61-sep-ov3-pse1
 = SEP, {pyélonéphrite|fièvre grippale|coup de chaleur}, réaggravation d’une parésie ancienne : diagnostic ? ⇒ Pseudo-poussée
 ~ SEP connue : une ancienne faiblesse revient avec la fièvre. Quel nom ?
 ~ Symptômes anciens réveillés par la chaleur dans la SEP : de quoi s’agit-il ?
 - Leucoencéphalopathie multifocale / Forme primaire progressive
+~ « Ma jambe faiblit quand j’ai de la fièvre » : quel mot rassure la patiente ?
 
 @ r61-sep-ov3-uvi1
 = SEP, myodésopsies et baisse visuelle bilatérale : type d’uvéite ? ⇒ Uvéite intermédiaire
 ~ SEP et mouches volantes dans les deux yeux : où siège l’uvéite ?
 ~ Inflammation du vitré dans une SEP : comment la classer ?
 - Panuvéite / Épisclérite
+~ Banquise sur la pars plana chez une patiente SEP : quel type d’uvéite ?
 
 @ r61-sep-pev
 = Examen qui montre une atteinte infraclinique du nerf optique ? ⇒ Potentiels évoqués visuels
@@ -3133,6 +3139,7 @@ x La maladie débute surtout après 70 ans ⇄ La maladie débute surtout entre 
 ~ Quelle transmission suit la neuropathie de Leber ?
 ~ 22 ans, œil droit puis gauche en un mois, oncle maternel aveugle : qui transmet ?
 - Le grand-père paternel / Un jumeau / Une transfusion
+~ ADN mitochondrial muté, cécité du jeune homme : quel parent le lègue ?
 
 @ r61-v70-104-51
 = SEP : quel risque pour l’enfant d’une mère atteinte ? ⇒ ≈ 2 à 3 %
@@ -3821,6 +3828,7 @@ x Un traitement de fond est commencé ⇄ Aucun traitement de fond n’est comme
 ~ Quel médicament est spécifique des absences typiques ?
 ~ Fille de 6 ans, dix ruptures de contact par jour : quoi prescrire ?
 - Prégabaline / Phénytoïne / Phénobarbital
+~ Pointes-ondes à 3 Hz chez un écolier rêveur : par quelle molécule commencer ?
 
 @ r61-v70-105-33
 = Une seule crise non provoquée : quel risque de récidive définit l’épilepsie ? ⇒ Au moins 60 %
@@ -3851,6 +3859,7 @@ x Un traitement de fond est commencé ⇄ Aucun traitement de fond n’est comme
 ~ Quel effet indésirable grave limite la durée du vigabatrin ?
 ~ Spasmes guéris sous vigabatrin depuis 6 mois : quel dépistage ?
 - Surdité / Hirsutisme / Ostéoporose
+~ Électrorétinogramme répété sous vigabatrin : quelle séquelle redoute-t-on ?
 
 @ r61-v70-105-38
 = Oubli de l’antiépileptique : quelle première conséquence redouter ? ⇒ Récidive de crise
@@ -4126,6 +4135,7 @@ x Un traitement de fond est commencé ⇄ Aucun traitement de fond n’est comme
 ~ Parkinson à {45-55} ans, peu gêné : par quoi commencer ?
 ~ Sujet jeune : quel traitement retarde les dyskinésies ?
 - Amantadine à vie / Clozapine
+~ Musicien de 48 ans au tremblement gênant : quelle classe avant la lévodopa ?
 
 @ r61-pk-ov4-orth1
 = Parkinson, voix faible et monotone : prise en charge ? ⇒ Rééducation orthophonique
@@ -4481,6 +4491,7 @@ x Le tremblement est nécessaire au diagnostic ⇄ Le tremblement peut manquer
 ~ Quelle règle alimentaire améliore l’effet de la lévodopa ?
 ~ Comprimé avalé avec le fromage, blocage ensuite : quelle consigne ?
 - Avec un yaourt / Avec du poisson / Après un jeûne d’un jour
+~ Viande au déjeuner et effet qui s’éteint : comment placer la lévodopa ?
 
 @ r61-v70-106-25
 = Valproate au long cours : quelle complication motrice ? ⇒ Parkinsonisme réversible
@@ -4594,6 +4605,7 @@ x Le tremblement est nécessaire au diagnostic ⇄ Le tremblement peut manquer
 ~ Le patient retrouve les mots dès qu’on lui donne un indice : quel mécanisme ?
 ~ Indices efficaces au test de mémoire : quel processus est en défaut ?
 - Défaut de stockage / Agnosie visuelle
+~ Lobe frontal en cause, mémoire aidée par les indices : quelle étape échoue ?
 
 @ r61-alz-stades
 = Quels troubles apparaissent au cours de la maladie d’Alzheimer ? ⇒ Troubles de la mémoire récente ; Aphasie ; Apraxie ; Perte d’autonomie
@@ -5534,6 +5546,7 @@ x Une benzodiazépine est donnée en première intention ⇄ Les benzodiazépine
 ~ Quel auto-anticorps donne des crises faciobrachiales et une hyponatrémie ?
 ~ Encéphalite limbique avec secousses du bras : que doser ?
 - Anti-Hu / Anti-GQ1b / Anti-tTG
+~ Bras et joue qui sursautent cinquante fois par jour, natrémie à 126 : quel anticorps ?
 
 @ r61-v70-108-48
 = Encéphalite à anticorps anti-NMDA d’une femme jeune : quelle tumeur chercher ? ⇒ Tératome de l’ovaire
@@ -7075,6 +7088,7 @@ x Percer les boutons accélère la guérison ⇄ Percer les boutons laisse des c
 ~ Comment se disposent les anticorps à la jonction dermo-épidermique ?
 ~ 82 ans, bulles tendues des cuisses, biopsie en fluorescence : quel dépôt attendre ?
 - Absent / Le long des nerfs / Dans la couche cornée
+~ Pemphigoïde ou pemphigus : quel dépôt d’IgG désigne la première ?
 
 @ r61-v70-112-07
 = Pemphigus vulgaire : quelle zone est atteinte en premier ? ⇒ Muqueuse buccale
@@ -7343,6 +7357,7 @@ x Percer les boutons accélère la guérison ⇄ Percer les boutons laisse des c
 ~ Quel type de défaillance cardiaque entraîne une peau rouge généralisée ?
 ~ 90 % de peau rouge, extrémités chaudes, œdème pulmonaire : quel mécanisme ?
 - Par bradycardie / Par endocardite / Par hypovolémie seule
+~ Peau entièrement inflammatoire et vaisseaux dilatés : quel type de défaillance cardiaque ?
 
 @ r61-v70-114-04
 = Épidermolyse staphylococcique du nourrisson : quel traitement ? ⇒ Antibiotique antistaphylococcique intraveineux
@@ -7752,6 +7767,7 @@ x L’automédication ne compte pas ⇄ L’automédication est recherchée
 ~ Quel outil mesure la responsabilité d’un médicament dans une nécrolyse ?
 ~ Lyell après allopurinol et amoxicilline : quel algorithme départage les deux ?
 - PASI / EASI / DLQI
+~ Imputabilité dans la nécrolyse épidermique : quel score remplit le pharmacovigilant ?
 
 @ r61-v70-115-16
 = Lyell : quel médicament de la goutte en est un grand pourvoyeur ? ⇒ Allopurinol
@@ -8865,6 +8881,7 @@ x Il faut masser les rougeurs ⇄ Masser une rougeur aggrave la peau
 ~ Quelle hormone doser quand l’absence de règles ne renseigne pas ?
 ~ Utérus retiré à 45 ans, sueurs nocturnes à 51 : quel dosage ?
 - Progestérone / Cortisol / Delta-4-androstènedione
+~ Bouffées de chaleur, pas d’utérus, 49 ans : quelle hormone hypophysaire tranche ?
 
 @ r61-v70-124-03
 = Bouffées de chaleur avec cycles réguliers : quelle cause endocrine éliminer ? ⇒ Hyperthyroïdie
@@ -8883,6 +8900,7 @@ x Il faut masser les rougeurs ⇄ Masser une rougeur aggrave la peau
 ~ Quel repère disparaît chez une porteuse de stérilet au lévonorgestrel ?
 ~ 52 ans, stérilet hormonal depuis quatre ans, sueurs la nuit : quel repère est perdu ?
 - Poids / Tension / Examen des seins
+~ Plus de règles depuis la pose du DIU : quel critère de ménopause perd-on ?
 
 @ r61-v70-124-06
 = Bouffée de chaleur : quelle durée habituelle d’un accès ? ⇒ Quelques minutes
@@ -11376,6 +11394,7 @@ x Un MMSE bas suffit à affirmer un Alzheimer ⇄ Un MMSE bas appelle un bilan c
 ~ Quel ratio amyloïde du LCR soutient le diagnostic ?
 ~ Trouble cognitif à 58 ans, ponction lombaire : quel rapport examiner ?
 - Urée/créatinine / Lactate/pyruvate / Sodium/potassium
+~ Marqueurs du LCR : quel rapport corrige les variations de production du peptide ?
 
 @ r61-v70-132-18
 = Dégénérescence neurofibrillaire : quelle protéine ? ⇒ Tau
@@ -11394,6 +11413,7 @@ x Un MMSE bas suffit à affirmer un Alzheimer ⇄ Un MMSE bas appelle un bilan c
 ~ Quelle dégénérescence efface la signification des mots ?
 ~ « C’est quoi, une girafe ? », parole fluide, orientation correcte : quel diagnostic ?
 - Aphasie de Broca / Surdité / Schizophasie
+~ Il lit « oignon » tout haut sans savoir ce que c’est : quelle maladie ?
 
 @ r61-v70-132-21
 = Quel trouble du sommeil accompagne souvent la maladie à corps de Lewy ? ⇒ Rêves agités
@@ -11444,6 +11464,7 @@ x Un MMSE bas suffit à affirmer un Alzheimer ⇄ Un MMSE bas appelle un bilan c
 ~ Quel professionnel informe le patient à l’issue du bilan ?
 ~ Bilan mémoire terminé, résultats prêts, épouse présente : qui parle au patient ?
 - Pharmacien / Assistante sociale / Kinésithérapeute
+~ Consultation d’annonce d’un trouble neurocognitif majeur : qui la conduit ?
 
 @ r61-v70-132-29
 = Leucoaraïose : à quel examen la voit-on mieux ? ⇒ IRM FLAIR
@@ -13206,6 +13227,7 @@ x Ils ne servent qu’aux derniers jours ⇄ Ils peuvent commencer tôt
 ~ Quel myorelaxant calme un hoquet persistant ?
 ~ Hoquet depuis 3 jours chez un patient cancéreux : que prescrire ?
 - Amoxicilline / Morphine / Lactulose
+~ Il hoquette jour et nuit, métoclopramide sans effet : quel médicament essayer ?
 
 @ r61-v70-139-05
 = Soif en fin de vie, langue sèche : quel soin soulage le mieux ? ⇒ Soins de bouche
@@ -13287,12 +13309,14 @@ x Ils ne servent qu’aux derniers jours ⇄ Ils peuvent commencer tôt
 ~ Quelle échelle de symptômes multiples remplit le patient ?
 ~ Mélanome métastatique, nausées, fatigue, tristesse : quelle échelle globale ?
 - Norton / Apgar / Wells
+~ Curseurs de douleur, nausée, anxiété remplis chaque matin : quelle échelle ?
 
 @ r61-v70-139-18
 = Râles agoniques : quelle classe de médicaments les diminue ? ⇒ Anticholinergiques
 ~ Quelle classe assèche les sécrétions des dernières heures ?
 ~ Dernières heures, respiration bruyante, proches angoissés : quelle classe ?
 - Antibiotiques / Corticoïdes inhalés / Mucolytiques
+~ Scopolamine contre l’encombrement terminal : à quelle classe appartient-elle ?
 
 # --- item 140 ---
 
@@ -13911,6 +13935,7 @@ x Les somnifères se donnent pendant un an ⇄ Un somnifère ne se donne que que
 ~ À quel âge propose-t-on aux adolescents le vaccin tétravalent ACWY ?
 ~ Collégienne de cinquième en visite : à quel âge fait-on l’ACWY ?
 - 6 à 8 ans / 16 à 18 ans / 5 à 6 ans
+~ Vaccin ACWY en milieu scolaire : quelle tranche d’âge vise-t-il ?
 
 @ r61-v70-146-28
 = Vaccin du nourrisson : quel site d’injection ? ⇒ Cuisse
@@ -13959,18 +13984,21 @@ x Les somnifères se donnent pendant un an ⇄ Un somnifère ne se donne que que
 ~ À partir de quel âge un greffé reçoit-il le vaccin recombinant du zona ?
 ~ 24 ans, greffé du rein, craint le zona : quel âge minimal ?
 - 40 ans / 60 ans / 80 ans
+~ Shingrix avant une chimiothérapie : à partir de quel âge ?
 
 @ r61-v70-146-36
 = Quel vaccin adulte interroger chez toute femme avant une grossesse ? ⇒ ROR
 ~ Quelle immunité vérifier avant l’arrêt de la contraception ?
 ~ Projet d’enfant, née en 1996, une seule injection dans l’enfance : quel vaccin compléter ?
 - Rage / Choléra / Poliomyélite orale
+~ Consultation préconceptionnelle, carnet incomplet : quel vaccin vivant faire d’abord ?
 
 @ r61-v70-146-37
 = Rotavirus : pourquoi le vaccin ne se donne-t-il plus après 6 à 8 mois ? ⇒ Risque d’invagination
 ~ Quel accident digestif limite l’âge de cette vaccination orale ?
 ~ 9 mois, jamais vacciné contre la gastro-entérite : pourquoi refuser maintenant ?
 - Allergie au lait / Coût / Risque de cataracte
+~ Pourquoi ce vaccin buvable doit-il être terminé avant l’âge de 8 mois ?
 
 @ r61-v70-146-38
 = Bébé de mère vaccinée contre la coqueluche : quels anticorps le protègent ? ⇒ IgG maternelles
@@ -15545,6 +15573,7 @@ x L’œil est à l’abri ⇄ L’œil peut être menacé
 ~ Quel marqueur prouve qu’un écoulement nasal est du LCR ?
 ~ Goutte claire d’une seule narine depuis l’accident de moto : que doser ?
 - Mucine / Lysozyme / Kératine
+~ Rhinorrhée claire unilatérale qui augmente tête penchée : quel dosage confirme l’origine ?
 
 @ r61-v70-148-34
 = Désensibilisation aux pollens : quelle durée minimale ? ⇒ 3 ans
@@ -16278,6 +16307,7 @@ x Les membranes de la diphtérie se décollent facilement ⇄ Les membranes de l
 ~ Quelle cause est quasi certaine chez le tout-petit ?
 ~ 2 ans, gorge rouge, nez qui coule : quelle origine retenir ?
 - Diphtérique / Syphilitique / Allergique
+~ À 2 ans, gorge rouge sans test rapide : quelle origine suppose-t-on ?
 
 @ r61-v70-149-23
 = Diphtérie suspectée : quel isolement ? ⇒ Gouttelettes
@@ -16296,12 +16326,14 @@ x Les membranes de la diphtérie se décollent facilement ⇄ Les membranes de l
 ~ Quelle virose associe lésions buccales et des extrémités ?
 ~ Crèche en juillet, refuse le biberon, boutons aux pieds : quel diagnostic ?
 - Scarlatine / Impétigo / Rougeole
+~ Épidémie de crèche, petites vésicules aux paumes et aux lèvres : quelle maladie ?
 
 @ r61-v70-149-26
 = Herpangine : quel traitement ? ⇒ Symptomatique
 ~ Quelle prise en charge d’une angine à coxsackie ?
 ~ 4 ans, petites vésicules du voile, boit bien : que prescrire ?
 - Aciclovir / Immunoglobulines / Valaciclovir
+~ Coxsackie A au fond de la gorge : antibiotique, antiviral, ou quoi d’autre ?
 
 @ r61-v70-149-27
 = Neutropénie et ulcérations de la gorge : quel médicament suspecter ? ⇒ Antithyroïdien
@@ -24813,6 +24845,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ D’où vient l’innervation corticale du muscle frontal ?
 ~ AVC sylvien droit, le patient plisse encore les deux côtés du front : quelle explication ?
 - Commande cérébelleuse / Commande sympathique / Commande spinale
+~ Le front est épargné dans une paralysie centrale : grâce à quelle innervation ?
 
 @ r61-v71-101-05
 = Dysgueusie après une chirurgie de l’oreille moyenne : quelle branche du VII ? ⇒ Corde du tympan
@@ -24831,12 +24864,14 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quelle sécrétion dépend du nerf grand pétreux superficiel ?
 ~ Fracture transversale du rocher, visage paralysé, œil sec : quelle sécrétion est perdue ?
 - Bile / Suc gastrique / Sébum
+~ Test de Schirmer très bas du côté paralysé : quelle sécrétion manque ?
 
 @ r61-v71-101-08
 = Syndrome de Millard-Gubler : quelle partie du tronc cérébral est lésée ? ⇒ Protubérance
 ~ Paralysie du VI, du VII et hémiplégie croisée : quel étage du tronc ?
 ~ Diplopie, visage tombant à droite, faiblesse des membres gauches : où est la lésion ?
 - Capsule interne / Moelle cervicale / Thalamus
+~ VI et VII d’un côté, bras et jambe de l’autre : à quel niveau ?
 
 @ r61-v71-101-09
 = Angle ponto-cérébelleux : quel nerf crânien chemine avec le facial ? ⇒ VIII
@@ -25111,6 +25146,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quelle prise de contraste du nerf VII rassure à l’IRM ?
 ~ IRM à trois semaines d’une paralysie faciale : quel aspect du nerf attendre ?
 - Kyste / Rupture du nerf / Prise de contraste annulaire
+~ Gadolinium et paralysie de Bell : quel aspect du nerf ne doit pas inquiéter ?
 
 @ r61-v71-150-01
 = Quel médicament soulage la douleur d’une otite, avec ou sans antibiotique ? ⇒ Paracétamol
@@ -26049,6 +26085,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quelle maladie donne un vertige déclenché par un bruit fort ?
 ~ Titube quand sa fille joue de la trompette, entend ses pas résonner : quelle anomalie ?
 - Otospongiose / Bouchon de cérumen / Mastoïdite
+~ Troisième fenêtre de l’oreille interne : quelle lésion osseuse la crée ?
 
 @ r61-v71-103-09
 = Quelle lésion de l’oreille moyenne érode le canal latéral et donne des vertiges ? ⇒ Cholestéatome
@@ -26061,6 +26098,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quelle communication anormale entre oreille interne et moyenne suit un traumatisme ?
 ~ Gifle sur l’oreille, vertige à chaque éternuement, entend moins : quelle cause ?
 - Hématome du pavillon / Labyrinthite virale / Méningocèle
+~ Barotraumatisme de plongée, surdité fluctuante, vertige à l’effort : quelle brèche ?
 
 @ r61-v71-103-11
 = Vertige en remontant de plongée : quelle urgence ? ⇒ Accident de décompression

@@ -741,6 +741,7 @@ x Les gants dispensent de se frotter les mains ⇄ On se frotte les mains après
 ~ Quelle application reçoit les signalements d’infections nosocomiales ?
 ~ Trois infections à la même bactérie rare dans un service : où les signaler ?
 - SIVIC / Ameli / Sentinelles
+~ Hygiéniste devant une épidémie sur sa réanimation : quel portail ouvre-t-il ?
 
 @ r61-v70-004-19
 = Audit clinique : à quoi compare-t-on la pratique ? ⇒ À un référentiel
@@ -1372,6 +1373,7 @@ x La famille peut imposer le soin à un majeur capable ⇄ La famille ne peut pa
 ~ Par qui le DMP est-il créé sauf refus de l’assuré ?
 ~ Assuré qui découvre « Mon espace santé » sans démarche : qui a ouvert le dossier ?
 - Le notaire / L’hôpital seul / La mutuelle
+~ Plus besoin du médecin pour ouvrir un DMP : qui s’en charge ?
 
 @ r61-v70-007-17
 = Dépendance physique, choix intact : quelle autonomie est atteinte ? ⇒ Fonctionnelle
@@ -2107,6 +2109,7 @@ x Le CCNE vote les lois ⇄ Le Parlement vote les lois
 ~ Quel principe veut que risques et bénéfices soient équitablement répartis ?
 ~ Recruter seulement des détenus pour un essai : quel principe est violé ?
 - Laïcité / Transparence / Gratuité
+~ Tester chez les pauvres un médicament réservé aux riches : quel principe est bafoué ?
 
 @ r61-v70-009-11
 = Défaut d’information avant un acte : quel préjudice est indemnisé ? ⇒ Perte de chance
@@ -3392,6 +3395,7 @@ x Une ancienne relation consentie vaut accord ⇄ Chaque rapport demande un acco
 ~ Adolescente révélant un viol intrafamilial : que doit faire le médecin ?
 ~ Viol d’une mineure par un proche : quelle démarche médicale ?
 - Convocation de l’oncle au cabinet / Secret absolu sans transmission
+~ Quinze ans, « mon oncle me force depuis un an » : que faites-vous aujourd’hui ?
 
 @ r61-vsx-ov4-soum1
 = Réveil en lieu inconnu, amnésie après un verre en soirée : hypothèse ? ⇒ Soumission chimique probable
@@ -4299,6 +4303,7 @@ x Mieux vaut interroger la femme devant son conjoint ⇄ La femme se reçoit seu
 ~ Quelle case envisager pour un décès inattendu au bloc ?
 ~ Cathéter en place, mort inexpliquée en salle : que cocher ?
 - Prélèvement d’organes / Crémation / Don du corps
+~ Le bas du certificat de décès comporte des cases : laquelle si la cause intrigue ?
 
 @ r61-v70-013-27
 = Certificat de décès : à quel organisme va le volet médical ? ⇒ CépiDc
@@ -5504,6 +5509,7 @@ x Financement par les seules mutuelles ⇄ Financement par cotisations et CSG
 ~ Sous quelle hypothèse calcule-t-on le petit p ?
 ~ p = 0,03 entre deux traitements : quelle hypothèse a servi au calcul ?
 - Hypothèse de non-infériorité seule / Hypothèse bayésienne / Hypothèse causale
+~ « Si les deux produits se valaient… » : quelle hypothèse ouvre ce raisonnement ?
 
 @ r61-v70-020-13
 = Quel échantillonnage garantit assez de sujets de chaque tranche d’âge ? ⇒ Stratifié
@@ -6335,6 +6341,7 @@ x Une échographie normale exclut toute malformation ⇄ Une échographie normal
 ~ Quel élément utile à l’accouchement précise l’échographie de 32 SA ?
 ~ 32 SA, tête en haut de l’utérus : qu’a vérifié l’échographiste ?
 - Longueur cranio-caudale / Nombre de chorions / Âge exact
+~ Avant de programmer un accouchement par voie basse : que précise la dernière échographie ?
 
 @ r61-v70-023-19
 = Femme enceinte salariée : que risque l’employeur s’il la licencie ? ⇒ La rupture est nulle
@@ -7661,6 +7668,7 @@ x Une échographie normale élimine la GEU ⇄ Une échographie normale n’éli
 ~ Que risque un œuf niché dans l’isthme cicatriciel ?
 ~ Deux césariennes, sac bas situé contre la vessie : quelle complication ?
 - Fibrome / Hydramnios / Endométriose
+~ Sac niché dans une ancienne suture de césarienne : que craint-on ?
 
 @ r61-v70-025-34
 = Salpingotomie pour GEU : quelle fréquence de trophoblaste persistant ? ⇒ ≈ 10 %
@@ -7685,12 +7693,14 @@ x Une échographie normale élimine la GEU ⇄ Une échographie normale n’éli
 ~ Quel dosage bas de l’hormone du corps jaune signe un arrêt de grossesse ?
 ~ Utérus vide, hCG à 600, progestérone à 2 : quel seuil est en jeu ?
 - Plus de 100 ng/mL / Entre 30 et 40 ng/mL / Plus de 15 ng/mL
+~ Hormone du corps jaune : sous quelle valeur la grossesse est-elle arrêtée ?
 
 @ r61-v70-025-38
 = hCG d’une grossesse normale : à quel terme culmine-t-elle ? ⇒ 8 à 10 SA
 ~ Quand la courbe de l’hCG atteint-elle son maximum ?
 ~ 14 SA, taux inférieur au précédent, fœtus bien vivant : quand était le pic ?
 - 28 à 30 SA / 33 à 35 SA / 24 à 26 SA
+~ Nausées du premier trimestre : à quel terme culmine l’hormone en cause ?
 
 @ r61-v70-025-39
 = Après méthotrexate pour GEU : quelle précaution pour le soleil ? ⇒ S’en protéger
@@ -7715,6 +7725,7 @@ x Une échographie normale élimine la GEU ⇄ Une échographie normale n’éli
 ~ Quelle partie de l’œuf produit l’hormone du test de grossesse ?
 ~ Môle hydatiforme, taux à 300 000 UI/L : quel tissu prolifère ?
 - Amnios / Myomètre / Hypothalamus
+~ Sous-unité bêta dosée dans le sang : de quelles cellules provient-elle ?
 
 @ r61-v70-025-43
 = GEU interstitielle ou cornuale : quel risque particulier ? ⇒ Hémorragie cataclysmique
@@ -7993,6 +8004,7 @@ x L’aspirine est donnée en urgence ⇄ L’aspirine est contre-indiquée
 ~ Quelle information donner après un cliché thoracique en début de grossesse ?
 ~ Cliché du poignet à 3 SA, grossesse découverte ensuite : que répondre ?
 - Césarienne prévue / Caryotype obligatoire / Arrêt de l’allaitement
+~ Panoramique dentaire au premier mois, future mère paniquée : comment la rassurer ?
 
 @ r61-v70-026-07
 = Fin de grossesse, douleur sous-costale droite irradiant à l’épaule, HTA : quel diagnostic hépatique ? ⇒ Hématome sous-capsulaire
@@ -8843,6 +8855,7 @@ x Une manipulatrice radio est licenciée ⇄ Une manipulatrice radio change de p
 ~ Comment obtenir vite un avis du service de santé au travail ?
 ~ Soudeuse à 6 SA, employeur non informé : comment consulter le médecin du travail ?
 - Par la caisse d’assurance / Par l’inspection / Avec l’accord du chef
+~ Voir le médecin du travail sans passer par son chef : comment ?
 
 @ r61-v70-029-22
 = Manutention et station debout de plus de 3 heures : quel effet sur le fœtus ? ⇒ Petit poids
@@ -9075,6 +9088,7 @@ x Une manipulatrice radio est licenciée ⇄ Une manipulatrice radio change de p
 ~ Quels vaisseaux de la mère étudier en cas d’antécédent vasculaire ?
 ~ Pré-éclampsie l’an passé, 22 SA aujourd’hui : quels vaisseaux maternels examiner ?
 - Artère mammaire / Carotides / Veine cave
+~ Notch bilatéral au deuxième trimestre : sur quels vaisseaux le cherche-t-on ?
 
 @ r61-v70-030-05
 = Né à 32 SA, il a 4 mois : quel âge corrigé ? ⇒ 2 mois
@@ -9974,6 +9988,7 @@ x La prise en charge est réservée au chirurgien seul ⇄ La prise en charge es
 ~ Quel aspect de la luette trahit une fente palatine sous-muqueuse ?
 ~ Fente cachée du palais : que montre l’inspection de la luette ?
 - Luette ulcérée / Luette pulsatile / Luette très longue
+~ « Dites A » : quelle anomalie au bout du voile évoque une division cachée ?
 
 @ r61-v70-032-36
 = Tête du bébé lâchée brusquement, bras qui s’écartent : quel réflexe ? ⇒ Moro
@@ -10020,6 +10035,7 @@ x La prise en charge est réservée au chirurgien seul ⇄ La prise en charge es
 ~ Quel trouble de la voix traduit une insuffisance vélaire ?
 ~ Enfant opéré du palais, voix nasonnée incompréhensible : quel terme ?
 - Aphonie / Dyslexie / Surdité
+~ Miroir embué sous les narines quand il dit « papa » : quel trouble vocal ?
 
 @ r61-v70-032-43
 = Nouveau-né : quelle fontanelle se ferme la dernière ? ⇒ Antérieure
@@ -10056,6 +10072,7 @@ x La prise en charge est réservée au chirurgien seul ⇄ La prise en charge es
 ~ Quel défaut de fusion embryonnaire donne une fente de la lèvre ?
 ~ Lèvre fendue à droite, palais intact : quels bourgeons en cause ?
 - Pharyngiens / Optiques / Otiques
+~ À la sixième semaine, la lèvre reste ouverte : quels bourgeons se sont manqués ?
 
 @ r61-v70-032-49
 = Attachement ambivalent : comment réagit l’enfant au retour du parent ? ⇒ Cherche et repousse le contact
@@ -10345,18 +10362,21 @@ x Elles imposent le sevrage ⇄ Elles n’imposent pas le sevrage
 ~ Quelle anomalie des petits vaisseaux rend l’allaitement douloureux ?
 ~ Douleur vive en fin de tétée, bout de sein livide : quelle cause ?
 - Abcès / Eczéma / Maladie de Paget
+~ Raynaud connu, douleur du sein après la tétée, au froid surtout : quel mécanisme ?
 
 @ r61-v70-033-09
 = Allaitement prolongé : quel cancer gynécologique est moins fréquent ? ⇒ Ovaire
 ~ Quel autre cancer que le sein recule chez la mère ?
 ~ Mère de trois enfants allaités un an : quel risque de cancer pelvien diminue ?
 - Placenta / Vessie / Col par HPV
+~ Moins d’ovulations grâce aux tétées : quel cancer s’en trouve réduit ?
 
 @ r61-v70-033-10
 = Crevasse du mamelon : quelle cause la plus fréquente ? ⇒ Mauvaise prise du sein
 ~ Quel défaut technique abîme le mamelon ?
 ~ J4, douleur vive, bébé qui pince le bout : quelle cause corriger ?
 - Excès de tétées / Manque de sommeil / Allergie au lait
+~ Que faut-il observer et corriger avant de prescrire une crème au mamelon ?
 
 @ r61-v70-033-11
 = Sein tendu et douloureux des deux côtés à J4, 38 °C : quel diagnostic ? ⇒ Engorgement
@@ -11530,6 +11550,7 @@ x Elle provoque un avortement ⇄ Elle retarde l’ovulation
 ~ Quel type de pilule fait grossir un méningiome ?
 ~ Céphalées, masse méningée à l’IRM, pilule depuis dix ans : quelle classe en cause ?
 - Barrière / Spermicide / Cape cervicale
+~ Acétate de cyprotérone, nomégestrol : quelle famille inquiète les neurochirurgiens ?
 
 @ r61-v70-036-16
 = Quelle question ouvre une consultation de contraception ? ⇒ « Qu’en attendez-vous ? »
@@ -11560,6 +11581,7 @@ x Elle provoque un avortement ⇄ Elle retarde l’ovulation
 ~ Quel rythme de contrôle sanguin sous pilule quand tout est normal ?
 ~ Pilule depuis un an, premier bilan normal : quand contrôler de nouveau ?
 - Chaque mois / Tous les 10 ans / Jamais
+~ Cholestérol normal sous pilule, aucun facteur de risque : à quel intervalle le recontrôler ?
 
 @ r61-v70-036-21
 = Oubli de plus de 12 h dans la 3e semaine : que faire de l’arrêt ? ⇒ Enchaîner les plaquettes
@@ -11578,6 +11600,7 @@ x Elle provoque un avortement ⇄ Elle retarde l’ovulation
 ~ Quelles conditions de délai et de forme avant une stérilisation tubaire ?
 ~ Femme de 34 ans qui ne veut plus d’enfant : quelles conditions avant l’opération ?
 - 15 jours et mairie / 1 an et enfants / 1 mois et bilan
+~ Elle signe sa demande de stérilisation aujourd’hui : que faut-il encore respecter ?
 
 @ r61-v70-036-24
 = Patch contraceptif : au-delà de quel poids perd-il en efficacité ? ⇒ 90 kg
@@ -11770,6 +11793,7 @@ x Le mari doit donner son accord ⇄ La femme décide seule
 ~ Quelle technique concerne la majorité des IVG ?
 ~ 6 SA, choisit de rester chez elle : quelle méthode, la plus courante ?
 - Injection intracardiaque / Curetage / Hystéroscopie
+~ Trois IVG sur quatre en France : par quelle technique ?
 
 @ r61-v70-037-06
 = IVG instrumentale : dans quelles structures ? ⇒ Hôpitaux et centres autorisés
@@ -13194,6 +13218,7 @@ x Un cancer de l’endomètre est une cause fonctionnelle ⇄ Un cancer de l’e
 ~ Quelle anomalie des vaisseaux utérins contre-indique un nouveau curetage ?
 ~ Trois semaines après une aspiration, saignement rouge, couleur intense dans le myomètre : quelle lésion ?
 - Cancer du col / Synéchie / Isthmocèle
+~ Métrorragies après une fausse couche aspirée : quelle lésion emboliser plutôt que cureter ?
 
 @ r61-v70-043-16
 = Ménorragies chroniques sans lésion : quel dispositif au long cours ? ⇒ DIU au lévonorgestrel
@@ -14534,12 +14559,14 @@ x L’aspect du visage suffit ⇄ L’aspect du visage ne suffit pas
 ~ Que recommander sur le calendrier d’un projet d’enfant ?
 ~ 24 ans, prémutée, règles qui se raccourcissent : quel conseil ?
 - Hystérectomie / Allaitement prolongé / Don de rein
+~ Risque d’insuffisance ovarienne chez une porteuse : que lui dire sur son calendrier ?
 
 @ r61-v70-045-115
 = X fragile : qu’appelle-t-on l’anticipation ? ⇒ Aggravation au fil des générations
 ~ Quel phénomène rend les petits-enfants plus atteints ?
 ~ Grand-père normal, mère prémutée, fils déficient : quel nom à ce phénomène ?
 - Pénétrance nulle / Consanguinité / Mutation somatique
+~ Tremblement chez l’aïeul, handicap chez le petit-fils : quelle logique familiale ?
 
 @ r61-v70-045-116
 = X fragile : quel aspect des oreilles ? ⇒ Grandes et décollées
@@ -14985,6 +15012,7 @@ x L’aspect du visage suffit ⇄ L’aspect du visage ne suffit pas
 ~ Quelle proportion d’enfants trisomiques si un parent porte cette fusion des deux 21 ?
 ~ Caryotype à 45 chromosomes, les deux 21 accolés : quel risque annoncer ?
 - 10 % / 3 % / 33 %
+~ Les deux chromosomes 21 soudés chez la mère : à quel pourcentage la trisomie revient-elle ?
 
 @ r61-v70-045-79
 = Trisomie 21 et rythme de suivi : à quelle fréquence contrôler la TSH ? ⇒ Chaque année
@@ -15100,18 +15128,21 @@ x L’aspect du visage suffit ⇄ L’aspect du visage ne suffit pas
 ~ Quel risque pour les fils d’un homme portant une anomalie de FMR1 ?
 ~ Homme porteur d’une prémutation, projet d’avoir un garçon : quel risque pour lui ?
 - Une forme atténuée / Un risque de 25 % / La maladie à 50 ans
+~ Un père X fragile attend un garçon : que lui lègue-t-il de sa maladie ?
 
 @ r61-v70-045-98
 = Prémutation FMR1 : combien de répétitions CGG ? ⇒ 55 à 200
 ~ Quel nombre de triplets définit cet état intermédiaire ?
 ~ Femme de 34 ans, FMR1 à 96 triplets : quelle fourchette ?
 - 500 à 800 / 10 à 20 / 20 à 40
+~ Entre l’allèle normal et la mutation complète de FMR1 : quel intervalle ?
 
 @ r61-v70-045-99
 = X fragile : quel comportement rapproche ces enfants de l’autisme ? ⇒ Battements des mains
 ~ Quelle stéréotypie motrice est fréquente dans cette maladie génétique ?
 ~ 5 ans, mord sa main et agite les doigts quand il est content : quel signe ?
 - Tics vocaux / Somnambulisme / Chutes volontaires
+~ Regard fuyant, oreilles grandes : quel geste répétitif complète le tableau ?
 
 @ r61-xf-cgg
 = Quel mécanisme mutationnel cause le syndrome de l’X fragile ? ⇒ Expansion de triplets CGG
@@ -15131,6 +15162,7 @@ x L’aspect du visage suffit ⇄ L’aspect du visage ne suffit pas
 ~ Insuffisance ovarienne prématurée et déficience intellectuelle dans la famille : quel gène ?
 ~ Femme de 32 ans, ovaires défaillants, garçon déficient dans la famille : gène suspect ?
 - SRY / BRCA1
+~ Ménopause à 34 ans, cousin au retard mental lié à l’X : que séquencer ?
 
 @ r61-xf-ov3-mut1
 = X fragile, {250-900} répétitions CGG méthylées : type d’anomalie ? ⇒ Mutation complète
@@ -16468,12 +16500,14 @@ x La vitamine C se donne chaque jour en gouttes ⇄ Seules les vitamines K et D 
 ~ Quel glucide principal apporte la mère à son bébé ?
 ~ Selles acides et liquides au sein, sans maladie : quel sucre en cause ?
 - Amidon / Galactose libre / Sorbitol
+~ Le lait de mère a un goût très doux : grâce à quel sucre ?
 
 @ r61-v70-048-23
 = Allaitement exclusif d’une mère végane non supplémentée : quelle carence menace l’enfant ? ⇒ Vitamine B12
 ~ Quel déficit vitaminique risque un bébé allaité dans ce contexte ?
 ~ 7 mois, ne sourit plus, mère sans produit animal ni complément : quel déficit ?
 - Vitamine E / Vitamine B1 / Vitamine B9
+~ Nourrisson apathique, anémie macrocytaire, mère végane qui l’allaite : que manque-t-il ?
 
 @ r61-v70-048-24
 = « 1 000 premiers jours » : quelle période couvrent-ils ? ⇒ Conception à 2 ans
@@ -26355,6 +26389,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quel allèle expose au syndrome de Lyell sous carbamazépine ?
 ~ Épilepsie chez un patient né à Bangkok, carbamazépine envisagée : quel test pharmacogénétique ?
 - HLA-DR3 / HLA-B51 / HLA-DQB1*06:02
+~ Avant un antiépileptique chez un patient Han : quel typage protège sa peau ?
 
 @ r61-v71-046-02
 = Irinotécan : quel gène expose à une toxicité sévère en cas de variant homozygote ? ⇒ UGT1A1
@@ -26952,12 +26987,14 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Pourquoi une même délétion 15q11 donne-t-elle deux maladies ?
 ~ Deux enfants, délétion 15q11, l’un rit, l’autre dévore : quel phénomène ?
 - Mosaïcisme / Pénétrance / Duplication
+~ Méthylation de l’ADN selon l’origine parentale : comment nomme-t-on cette marque ?
 
 @ r61-v71-045-08
 = Quelle anomalie cachée des gonades explique deux enfants atteints de parents sains ? ⇒ Mosaïque germinale
 ~ Pourquoi une mutation dite « de novo » peut-elle revenir dans une fratrie ?
 ~ Achondroplasie chez deux sœurs, parents de taille normale : quelle explication ?
 - Double paternité / Chimère du sang / Erreur de caryotype
+~ Test génétique des parents négatif, deux enfants malades : que peut porter une gonade ?
 
 @ r61-v71-005-01
 = Devant quelle juridiction de l’Ordre répond un médecin qui a manqué à la déontologie ? ⇒ Disciplinaire

@@ -584,6 +584,7 @@ x La génétique y est étrangère ⇄ La génétique y prédispose
 ~ Quelle hépatopathie métabolique accompagne l’excès de poids ?
 ~ IMC à 36, ALAT à deux fois la normale, sans alcool : quelle atteinte ?
 - Cholangite / Wilson / Hépatite E
+~ Foie brillant à l’échographie, patient obèse et sobre : quel diagnostic ?
 
 @ r61-v70-253-09
 = Chirurgie bariatrique : à partir de quel IMC sans comorbidité ? ⇒ 40
@@ -614,6 +615,7 @@ x La génétique y est étrangère ⇄ La génétique y prédispose
 ~ Quelle complication neuro-ophtalmologique menace la vision de ces patients ?
 ~ IMC 38, 27 ans, acouphènes pulsatiles, IRM normale : quelle maladie ?
 - Sclérose en plaques / Kératite / Tumeur du tronc
+~ Jeune femme obèse, éclipses visuelles, veines cérébrales libres : quelle maladie ?
 
 @ r61-v70-253-14
 = Obésité : quelle articulation s’use le plus ? ⇒ Genou
@@ -1759,6 +1761,7 @@ x Les œdèmes apparaissent avant toute prise de poids ⇄ Le poids augmente ava
 ~ Quelle lésion du rein domine en réanimation ?
 ~ Septique, créatinine à 400, sédiment pauvre : quelle lésion probable ?
 - Amylose AL / Embolies de cholestérol / Syndrome d’Alport
+~ Choc prolongé, cylindres granuleux bruns : quelle lésion rénale ?
 
 # --- item 259 ---
 
@@ -2110,12 +2113,14 @@ x Le risque infectieux est nul sans corticoïdes ⇄ Le risque infectieux existe
 ~ Quel accident vasculaire du rein complique une albuminémie effondrée ?
 ~ Extramembraneuse, albumine 17 g/L, flanc gauche douloureux : quelle complication ?
 - Abcès / Pyélonéphrite / Prostatite
+~ Rein gonflé et hématurie chez un néphrotique : quel vaisseau est bouché ?
 
 @ r61-v70-259-13
 = Syndrome néphrotique : contre quel germe vacciner en priorité ? ⇒ Pneumocoque
 ~ Contre quelle bactérie capsulée vacciner un enfant néphrotique ?
 ~ Garçon corticodépendant, fuite d’immunoglobulines : quel germe viser par le vaccin ?
 - Rage / Typhoïde / Choléra
+~ Péritonite primitive de l’enfant œdémateux : quel vaccin l’aurait évitée ?
 
 @ r61-v70-259-14
 = Rapport protéinurie/créatininurie : à combien de g/24 h équivaut 100 mg/mmol ? ⇒ 1 g
@@ -2526,6 +2531,7 @@ x Un anticoagulant suffit à expliquer une hématurie ⇄ Sous anticoagulant, on
 ~ Quelle particularité du glomérule donne une hématurie héréditaire peu évolutive ?
 ~ Mère et deux enfants, sang microscopique, audition normale : quelle cause ?
 - Dépôts amyloïdes / Sclérose segmentaire / Nécrose papillaire
+~ Collagène IV hétérozygote, hématurie isolée bénigne : que montre le microscope ?
 
 @ r61-v70-260-14
 = Hématurie : quelle image donne un caillot dans la voie excrétrice au scanner ? ⇒ Lacune qui se déplace
@@ -3029,6 +3035,7 @@ x Un anticoagulant suffit à expliquer une hématurie ⇄ Sous anticoagulant, on
 ~ Quelle fonction tubulaire s’altère tôt et fait uriner la nuit ?
 ~ Se lève trois fois la nuit, densité urinaire fixe à 1 010 : quelle perte ?
 - Filtration glomérulaire / Sécrétion de rénine / Sensation de besoin
+~ Boire et uriner beaucoup malgré une créatinine peu élevée : quelle fonction est atteinte ?
 
 @ r61-v70-262-08
 = Quelle maladie systémique à granulomes donne une néphrite interstitielle ? ⇒ Sarcoïdose
@@ -3394,6 +3401,7 @@ x Un anticoagulant suffit à expliquer une hématurie ⇄ Sous anticoagulant, on
 ~ Gros reins à bosses, un parent {dialysé|greffé du rein} : quelle maladie ?
 ~ Deux gros reins pleins de kystes dans la famille : quel diagnostic ?
 - Cancer du rein bilatéral / Hydronéphrose bilatérale
+~ Flancs bombés, HTA à 35 ans, oncle greffé : que montrera l’échographie ?
 
 @ r61-irc-ov3-rac1
 = Diabète de type 2, dépistage de néphropathie : examen urinaire ? ⇒ Rapport albuminurie sur créatininurie
@@ -3798,6 +3806,7 @@ x Il faut manger beaucoup de sel ⇄ Le sel est limité à environ 6 g par jour
 ~ Quel score estime le risque de dialyse à deux ou cinq ans ?
 ~ DFG à 34, albuminurie à 400 mg/g : quel calcul pour anticiper la dialyse ?
 - SCORE2 / FRAX / Child-Pugh
+~ Âge, sexe, DFG et albuminurie dans un calculateur : quel nom porte-t-il ?
 
 @ r61-v70-264-12
 = Albuminurie élevée la veille : quel événement a pu la fausser ? ⇒ Effort intense
@@ -3836,6 +3845,7 @@ x Il faut manger beaucoup de sel ⇄ Le sel est limité à environ 6 g par jour
 ~ Quelle attitude devant une petite baisse initiale du DFG sous gliflozine ?
 ~ Dapagliflozine depuis un mois, DFG de 48 à 44 : quelle décision ?
 - Doubler la dose / Hospitaliser / Passer à un AINS
+~ Créatinine un peu montée après quatre semaines d’empagliflozine : arrêter ou non ?
 
 @ r61-v70-264-18
 = Acidose chronique de l’IRC : quel tissu la tamponne et se fragilise ? ⇒ Os
@@ -3855,6 +3865,7 @@ x Il faut manger beaucoup de sel ⇄ Le sel est limité à environ 6 g par jour
 ~ Quelle complication vasculaire mortelle nécrose la peau de l’urémique ?
 ~ Hémodialysée obèse sous warfarine, plaques noires des cuisses, atroces : quelle cause ?
 - Porphyrie / Escarre / Ecthyma
+~ Escarres noires hyperalgiques chez un dialysé au produit phosphocalcique élevé : quel nom ?
 
 @ r61-v70-264-21
 = MRC : quelle taille des reins à l’échographie en faveur de l’ancienneté ? ⇒ Moins de 10 cm
@@ -4966,6 +4977,7 @@ x Le sel protège des calculs ⇄ Trop de sel favorise les calculs
 ~ Sodium à {102-112} chez un alcoolique dénutri : combien remonter par jour ?
 ~ Éviter la myélinolyse chez un patient à risque : quel plafond sur 24 h ?
 - 20 mmol/L / 1 mmol/L
+~ Patient à risque de démyélinisation osmotique : de combien remonter au plus en un jour ?
 
 @ r61-el-ov3-ssh1
 = Sous thiazidique, natrémie {108-120} mmol/L, convulsions : soluté en urgence ? ⇒ Sérum salé hypertonique
@@ -5983,6 +5995,7 @@ x L’ECG est inutile ⇄ L’ECG est fait même sans symptôme
 ~ Quel potassium plasmatique impose une surveillance sous scope ?
 ~ Diurétiques et laxatifs, jambes qui lâchent : quel chiffre signe la sévérité ?
 - Moins de 3,8 mmol/L / Moins de 0,5 mmol/L / Moins de 5 mmol/L
+~ Paralysie, onde U géante : sous quel chiffre le potassium devient-il grave ?
 
 @ r61-v70-267-35
 = Hypokaliémie : que devient le segment ST ? ⇒ Sous-décalage
@@ -6038,6 +6051,7 @@ x L’ECG est inutile ⇄ L’ECG est fait même sans symptôme
 ~ Quelle vitesse de baisse tolère une hypernatrémie toute récente ?
 ~ Erreur de perfusion salée il y a 6 heures, Na⁺ 160 : à quel rythme corriger ?
 - 5 mmol/L par semaine / 15 mmol/L par heure / 0,1 mmol/L par jour
+~ Sel ingéré par erreur ce matin, sodium à 162 : quelle vitesse de descente ?
 
 @ r61-v70-267-44
 = Hypocalcémie : quel seuil de calcium total ? ⇒ 2,20 mmol/L
@@ -6074,12 +6088,14 @@ x L’ECG est inutile ⇄ L’ECG est fait même sans symptôme
 ~ Quel trouble mixte cache un pH normal avec PaCO2 et bicarbonates hauts ?
 ~ BPCO traité par furosémide, gaz au pH parfait : quels deux troubles ?
 - Équilibre normal / Acidose lactique, alcalose respiratoire / Acidose tubulaire isolée
+~ Bronchiteux chronique sous diurétique de l’anse, pH idéal : que cache-t-il ?
 
 @ r61-v70-267-50
 = Hypercapnie aiguë, +10 mmHg de PaCO2 : quelle hausse des bicarbonates ? ⇒ 1 mmol/L
 ~ De combien montent les bicarbonates dans la première heure d’une hypoventilation ?
 ~ Surdose d’opiacé, PaCO2 passée de 40 à 50 : quelle hausse attendre ?
 - 0 / 7 mmol/L / 30 mmol/L
+~ Bicarbonates à 25 pour une PaCO2 montée de 10 en une heure : quelle hausse ?
 
 @ r61-v70-267-51
 = Hyperkaliémie sous ramipril : quel assaisonnement suspecter ? ⇒ Sel de régime
@@ -6141,6 +6157,7 @@ x L’ECG est inutile ⇄ L’ECG est fait même sans symptôme
 ~ Quel trouble provoque la consommation massive de pastis sans alcool ?
 ~ PA à 170/100, crampes, bonbons noirs chaque jour, aldostérone basse : quel mécanisme ?
 - Insuffisance surrénale / Syndrome de Bartter / Acidose tubulaire
+~ Amateur de réglisse, tension haute, rénine et aldostérone effondrées : quel mécanisme ?
 
 @ r61-v70-267-61
 = Potassium IV sur veine périphérique : quelle vitesse maximale par heure ? ⇒ 1 g de KCl
@@ -6185,6 +6202,7 @@ x L’ECG est inutile ⇄ L’ECG est fait même sans symptôme
 ~ Quelle perfusion corrige un déficit en eau pure chez un patient inconscient ?
 ~ Na à 162, coma, sonde impossible, PA normale : quel soluté ?
 - Mannitol / Gélatine / NaCl à 3 %
+~ Octogénaire comateux, sodium à 165, volémie correcte : que mettre dans la perfusion ?
 
 @ r61-v70-267-68
 = Hypocalcémie : quelle forme respiratoire peut mimer un asthme ? ⇒ Bronchospasme
@@ -6241,6 +6259,7 @@ x L’ECG est inutile ⇄ L’ECG est fait même sans symptôme
 ~ Quel trouble du transit fait perdre plus d’eau que de sel ?
 ~ Cirrhotique sous lactulose, huit selles, natrémie à 151 mmol/L : quelle cause ?
 - Iléus / Reflux / Hémorroïdes
+~ Laxatif sucré mal dosé, sodium qui monte : par quel mécanisme ?
 
 @ r61-v70-267-77
 = Hypocalcémie après une injection contre l’ostéoporose : quel médicament ? ⇒ Dénosumab
@@ -6260,6 +6279,7 @@ x L’ECG est inutile ⇄ L’ECG est fait même sans symptôme
 ~ Quelle perte digestive fait baisser les bicarbonates ?
 ~ pH 7,28, chlore à 115, trou anionique à 11 : quelle cause digestive ?
 - Ulcère / Aspiration gastrique / Pancréatite légère
+~ Trou anionique normal, trou urinaire négatif : quelle perte digestive ?
 
 @ r61-v70-267-80
 = Bêta-2 mimétique : quel effet sur le potassium ? ⇒ Entrée dans les cellules
@@ -6965,6 +6985,7 @@ x La vitamine D est utile ⇄ La vitamine D est arrêtée
 ~ Quelle mesure des 24 heures évite une chirurgie inutile ?
 ~ Père et fils à 2,75 mmol/L sans symptôme : que mesurer dans les urines ?
 - Glycosurie / Uricurie / Cétonurie
+~ Métabolisme minéral anormal chez trois parents bien portants : que doser sur 24 heures ?
 
 @ r61-v70-268-36
 = Hypercalcémie : quel trouble osseux radiologique signe l’hyperparathyroïdie ancienne ? ⇒ Résorption des phalanges
@@ -8512,6 +8533,7 @@ x L’endoscopie attend une perte de poids ⇄ L’endoscopie se fait devant tou
 ~ Quel nom porte la gêne à avaler due à une artère anormale ?
 ~ Encoche postérieure de l’œsophage, scanner : vaisseau aberrant : quel diagnostic ?
 - Œsophage de Barrett / Syndrome de Boerhaave / Syndrome de Mallory-Weiss
+~ Déglutition gênée par une malformation des gros vaisseaux : quel nom latin ?
 
 @ r61-v70-273-09
 = Dysphagie à endoscopie normale, sujet atopique : que doit-on faire pendant l’examen ? ⇒ Biopsies étagées
@@ -9390,6 +9412,7 @@ x Les selles sont décolorées ⇄ Les selles sont colorées
 ~ Jaune, fébrile, tension à {75-85} : quel geste sauve ?
 ~ Angiocholite avec choc : que faire en urgence ?
 - Lithotritie extracorporelle / Corticoïdes à forte dose
+~ Sepsis biliaire, calcul enclavé, lactates hauts : que faire sans attendre ?
 
 @ r61-ict-ov3-caro1
 = Teint orangé, bilirubine normale, {jus de carotte quotidien|carottes à chaque repas} : coloration maximale ? ⇒ Paumes des mains
@@ -9420,6 +9443,7 @@ x Les selles sont décolorées ⇄ Les selles sont colorées
 ~ Jaune et urines foncées après {des fèves|de la primaquine} : quelle maladie ?
 ~ Hémolyse brutale après {un plat de fèves|un antipaludique} : quel déficit ?
 - Déficit en pyruvate kinase / Déficit en vitamine B12
+~ Hématies mordues après des fèves chez un garçon sarde : quelle maladie ?
 
 @ r61-ict-ov3-k1
 = Ictère cholestatique, TP {35-55} %, facteur V {80-110} % : conduite ? ⇒ Vitamine K injectable
@@ -10230,6 +10254,7 @@ x Un calcul de la vésicule en est la cause habituelle ⇄ Un calcul de la vési
 ~ Quelle liaison empêche la bilirubine non conjuguée d’être filtrée par le rein ?
 ~ Ictère de Gilbert, urines claires : qu’est-ce qui retient la bilirubine dans le sang ?
 - Elle est réabsorbée / Elle est incolore / Elle est iodée
+~ Bilirubine libre haute, bandelette urinaire négative : pourquoi ?
 
 @ r61-v70-278-52
 = Ictère physiologique : quelle mesure simple favorise l’élimination ? ⇒ Tétées fréquentes
@@ -10248,6 +10273,7 @@ x Un calcul de la vésicule en est la cause habituelle ⇄ Un calcul de la vési
 ~ Quel pigment manque dans l’intestin quand la bile n’arrive plus ?
 ~ Selles mastic depuis dix jours, prurit : que manque-t-il au contenu intestinal ?
 - Excès de mucus / Défaut de lipase / Excès de fibres
+~ Tumeur de la tête du pancréas, selles décolorées : par quel mécanisme ?
 
 @ r61-v70-278-55
 = Ictère post-opératoire précoce : quel mécanisme évoquer après transfusion massive ? ⇒ Résorption de l’hématome et hémolyse
@@ -10332,12 +10358,14 @@ x Un calcul de la vésicule en est la cause habituelle ⇄ Un calcul de la vési
 ~ Quelle maladie du foie de la grossesse impose la naissance immédiate ?
 ~ 35 SA, soif intense, vomissements, glycémie 0,45, TP 40 % : quelle urgence ?
 - Hématome de paroi / Appendicite / Pancréatite lithiasique
+~ Fin de grossesse, polyurie, coagulopathie et sucre bas : quel foie faut-il craindre ?
 
 @ r61-v70-278-69
 = Ictère fébrile chez un égoutier : quel antibiotique débuter ? ⇒ Ceftriaxone
 ~ Quel traitement devant une forme ictéro-hémorragique liée aux rats ?
 ~ Kayakiste, jaune orangé, CPK 3 000, créatinine 320 : quel antibiotique ?
 - Isoniazide / Aciclovir / Linézolide
+~ Égouts, conjonctives rouges, mollets douloureux, jaunisse : quel antibiotique perfuser ?
 
 @ r61-v70-278-70
 = Ictère nu avec sténose des deux canaux hépatiques : quelle tumeur ? ⇒ Klatskin
@@ -11071,6 +11099,7 @@ x Les reins sont petits à l’échographie ⇄ Les reins sont normaux à l’é
 ~ Tronc porte au Doppler : quelle direction de flux inquiète ?
 ~ Hypertension portale sévère : que devient le sens du sang dans la veine porte ?
 - Flux hépatopète normal / Flux triphasique / Flux accéléré après repas
+~ Veine porte au Doppler couleur : que montre-t-elle quand le sang fuit le foie ?
 
 @ r61-v70-279-01
 = Cirrhose : combien de Français sont concernés ? ⇒ Environ 200 000
@@ -11404,12 +11433,14 @@ x Les reins sont petits à l’échographie ⇄ Les reins sont normaux à l’é
 ~ Quelle combinaison autorise à ne pas chercher de varices ?
 ~ Cirrhose compensée, élasticité et plaquettes connues : quelle combinaison dispense d’endoscopie ?
 - > 30 kPa, < 120 G/L / > 40 kPa, > 300 G/L / < 20 kPa, < 80 G/L
+~ Élastométrie rassurante chez un cirrhotique : quels deux seuils retenir ?
 
 @ r61-v70-279-53
 = Quel traitement réduit le risque de première décompensation (hypertension portale) ? ⇒ Carvédilol
 ~ Quel bêtabloquant proposer dès l’hypertension portale significative ?
 ~ Cirrhose compensée, 26 kPa, pas d’ascite : quel médicament ?
 - Rifaximine / Spironolactone / Terlipressine
+~ Pression portale élevée sans varice : quel médicament évite la première ascite ?
 
 @ r61-v70-279-54
 = Maladie chronique avancée compensée du foie : quel sigle ? ⇒ cACLD
@@ -11440,18 +11471,21 @@ x Les reins sont petits à l’échographie ⇄ Les reins sont normaux à l’é
 ~ Quel niveau a ce déchet azoté chez l’insuffisant hépatique ?
 ~ Child C, muscles fondus, DFG normal : que montre l’azote uréique ?
 - Elle fluctue selon l’heure / Elle devient toxique / Elle dépasse 30 mmol/L
+~ Cycle de l’uréogenèse en panne : que devient l’urée du bilan ?
 
 @ r61-v70-279-59
 = Cirrhose : pourquoi la créatinine surestime-t-elle la fonction rénale ? ⇒ Masse musculaire réduite
 ~ Quel facteur rend ce marqueur faussement rassurant ?
 ~ Ascite, 48 kg, créatinine 80 : quel facteur fait surestimer le DFG ?
 - Hyperglycémie / Régime carné / Fièvre
+~ Cirrhotique cachectique, créatinine « belle » : qu’est-ce qui trompe la formule ?
 
 @ r61-v70-279-60
 = Élastométrie juste après un repas : quel effet sur la mesure ? ⇒ Faussement élevée
 ~ Comment le repas modifie-t-il la dureté mesurée du foie ?
 ~ Sort de la cantine, 11 kPa au lieu de 7 : quel effet a joué ?
 - Divisée par dix / Inchangée / Stabilisée
+~ Sans jeûne avant un FibroScan, comment est la mesure ?
 
 @ r61-v70-279-61
 = Hémorragie variqueuse grave Child C10-13 : quel geste précoce discuter ? ⇒ TIPS
@@ -12762,6 +12796,7 @@ x Le soda dégazé remplace le soluté ⇄ Le soda dégazé ne remplace pas le s
 ~ Comment administrer la vancomycine quand l’intestin est paralysé ?
 ~ Choc, ventre distendu, toxine positive : par quelles voies traiter ?
 - Inhalée / Péritonéale / Intrathécale
+~ Mégacôlon à C. difficile, plus de transit : comment amener la vancomycine au côlon ?
 
 @ r61-v70-286-05
 = Gastro-entérite, SRO vomi à répétition : quelle voie ensuite ? ⇒ Sonde nasogastrique
@@ -12798,6 +12833,7 @@ x Le soda dégazé remplace le soluté ⇄ Le soda dégazé ne remplace pas le s
 ~ Quelle entérobactérie provoque une colite hémorragique sous pénicilline ?
 ~ Quatrième jour d’amoxicilline, sang et coliques, toxines négatives : quelle bactérie ?
 - Entérocoque / Shigella / Serratia
+~ Colite segmentaire droite sous pénicilline, sans toxine : quel germe cultiver ?
 
 @ r61-v70-286-11
 = Colite grave à C. difficile : quel examen évalue le mégacôlon ? ⇒ Scanner abdominal
@@ -13230,12 +13266,14 @@ x Des diverticules sans symptôme s’opèrent ⇄ Des diverticules sans symptô
 ~ Quel vestige embryonnaire du grêle imite l’appendicite ?
 ~ Au bloc, appendice sain mais poche enflammée à 60 cm du cæcum : quel diverticule ?
 - Diverticule duodénal / Diverticule de Killian / Diverticule urétral
+~ Rectorragie d’un jeune ou fausse appendicite : quel reste du canal omphalomésentérique ?
 
 @ r61-v70-287-15
 = Hémorragie diverticulaire : quel traitement reprendre sans tarder chez le coronarien ? ⇒ Aspirine en prévention secondaire
 ~ Quel antiagrégant ne pas suspendre longtemps après un stent ?
 ~ Stenté en 2021, rectorragie tarie depuis hier : quel comprimé redonner ?
 - Fluindione / Kétoprofène / Énoxaparine curative
+~ Saignement d’un diverticule tari chez un ancien infarctus : que faut-il represcrire vite ?
 
 @ r61-v70-287-16
 = Diverticules coliques : quel segment est presque toujours atteint ? ⇒ Sigmoïde
@@ -14653,6 +14691,7 @@ x Arrêter l’exposition annule aussitôt le risque ⇄ Le risque persiste apr�
 ~ Quelle démarche après une mutation découverte sur la pièce opératoire ?
 ~ Ovaire opéré, laboratoire de la tumeur : BRCA1 muté : où adresser la patiente ?
 - Hystérectomie des sœurs / Arrêt des traitements / Test des enfants mineurs
+~ Mutation tumorale peut-être héréditaire : quelle étape proposer à la patiente ?
 
 @ r61-v70-291-14
 = Biopsie unique d’une tumeur : que peut-elle manquer ? ⇒ Un sous-clone
@@ -14793,6 +14832,7 @@ x Un bilan sanguin normal élimine un cancer ⇄ Un bilan sanguin normal n’él
 ~ Comment interpréter un pic précoce de marqueur sous traitement ?
 ~ ACE en hausse à J15, état meilleur : quelle explication ?
 - Second cancer / Échec définitif / Grossesse
+~ CA 19-9 doublé puis effondré après la première cure : qu’a-t-on observé ?
 
 @ r61-v70-292-03
 = Démarche diagnostique d’un cancer : quelle preuve est indispensable ? ⇒ Histologique
@@ -16108,18 +16148,21 @@ x Le myélogramme passe avant l’hémogramme ⇄ Le myélogramme se discute si 
 ~ Quelle atteinte du cæcum menace un patient en aplasie ?
 ~ J10 d’une chimiothérapie, PNN à 0, ventre douloureux à droite : quelle cause ?
 - Diverticule de Meckel / Invagination / Hernie étranglée
+~ Leucémie traitée, paroi du cæcum épaissie, fièvre : quel diagnostic ?
 
 @ r61-v70-296-21
 = Sortie d’aplasie : quelle cellule remonte en premier ? ⇒ Monocyte
 ~ Quelle lignée blanche annonce la guérison d’une agranulocytose ?
 ~ PNN encore à 0,1, une autre cellule réapparaît à 0,6 : laquelle ?
 - Lymphoblaste / Plasmocyte / Basophile
+~ NFS quotidienne d’une aplasie : quelle cellule fait espérer la fin du tunnel ?
 
 @ r61-v70-296-22
 = Agranulocytose médicamenteuse : quel aspect de la moelle au début de la reprise ? ⇒ Blocage au promyélocyte
 ~ À quel stade semble s’arrêter la lignée granuleuse lors d’une agranulocytose ?
 ~ Myélogramme deux jours après l’arrêt du carbimazole : quel aspect ?
 - Excès de mégacaryocytes / Plasmocytose / Hémophagocytose
+~ Moelle sans formes mûres après un antithyroïdien : à quelle étape s’arrête-t-elle ?
 
 @ r61-v70-296-23
 = Agranulocytose : quelle lésion ouvre souvent le tableau ? ⇒ Ulcération buccale
@@ -16439,6 +16482,7 @@ x Un traumatisme récent exclut une tumeur ⇄ Un traumatisme peut faire découv
 ~ Quelle tumeur sympathique se révèle par des mouvements oculaires chaotiques ?
 ~ Fille de 18 mois, yeux et mains agités, irritable : quelle tumeur ?
 - Rétinoblastome / Hépatoblastome / Médulloblastome
+~ Syndrome des yeux dansants : quel cancer de l’enfant rechercher ?
 
 @ r61-v70-297-08
 = Lymphome lymphoblastique médiastinal : quelle complication à l’induction ? ⇒ Lyse tumorale
@@ -16451,6 +16495,7 @@ x Un traumatisme récent exclut une tumeur ⇄ Un traumatisme peut faire découv
 ~ Quelle anomalie de la tension artérielle évoque un Wilms ?
 ~ 3 ans, gros ventre sans douleur, mère qui sent une boule : que montre la tension ?
 - Collapsus / Pouls paradoxal / Tension normale
+~ Tumeur du rein à 3 ans et rénine élevée : que note-t-on au brassard ?
 
 @ r61-v70-297-10
 = Adolescent, adénopathie cervicale froide depuis six semaines : quel examen simple ? ⇒ Radiographie du thorax
@@ -16494,6 +16539,7 @@ x Un traumatisme récent exclut une tumeur ⇄ Un traumatisme peut faire découv
 ~ Que peut révéler un torticolis persistant du petit enfant ?
 ~ 4 ans, cou incliné depuis trois semaines, vomit le matin : que craindre ?
 - Luxation congénitale / Adénite / Tic
+~ Torticolis sans fièvre ni choc, marche instable à 5 ans : quelle cause ?
 
 # --- item 298 ---
 
@@ -17765,12 +17811,14 @@ x Il fait mal dès le début ⇄ Il est longtemps silencieux
 ~ Combien d’albumine perfuser à J1 d’une infection spontanée du liquide d’ascite ?
 ~ ILA confirmée : quelle dose d’albumine associer d’emblée à la céfotaxime ?
 - 0,2 g/kg / 8 g/kg / 15 g/kg
+~ Liquide d’ascite infecté : combien d’albumine par kilo dès le premier jour ?
 
 @ r61-v71-279-03
 = Cirrhose : quel taux de protides dans l’ascite expose à l’infection ? ⇒ < 15 g/L
 ~ Protides de l’ascite : quel seuil fait discuter une antibioprophylaxie primaire ?
 ~ Liquide d’ascite pauvre en protides : sous quelle valeur le risque infectieux monte-t-il ?
 - > 30 g/L / < 45 g/L / > 50 g/L
+~ Ponction claire mais très pauvre : quel chiffre de protides inquiète ?
 
 @ r61-v71-279-04
 = Ascite de la cirrhose : dose initiale habituelle de spironolactone ? ⇒ 100 mg/j
@@ -17795,12 +17843,14 @@ x Il fait mal dès le début ⇄ Il est longtemps silencieux
 ~ Prévention de la décompensation de la cirrhose : quelle dose de carvédilol viser ?
 ~ À combien monter le carvédilol chez un cirrhotique avec varices ?
 - 200 mg / 75 mg / 0,5 mg
+~ Débuté à 6,25 mg chez un cirrhotique : jusqu’où monter le carvédilol ?
 
 @ r61-v71-279-08
 = Encéphalopathie avec astérixis et désorientation dans le temps : quel grade de West Haven ? ⇒ 2
 ~ Cirrhotique apathique, désorienté dans le temps, astérixis : quel grade d’encéphalopathie ?
 ~ À quel grade de West Haven l’astérixis est-il habituellement net ?
 - 5 / 6 / 7
+~ Mains qui battent, date fausse, mais il répond encore : quel stade d’encéphalopathie ?
 
 @ r61-v71-279-09
 = Cirrhotique avec ascite, épanchement pleural transsudatif droit : quel nom ? ⇒ Hydrothorax hépatique
@@ -17813,6 +17863,7 @@ x Il fait mal dès le début ⇄ Il est longtemps silencieux
 ~ Cirrhose et hypoxémie en position assise : quel examen de dépistage ?
 ~ Quel examen non invasif détecte des dilatations vasculaires pulmonaires chez un cirrhotique ?
 - IRM hépatique / Mammographie / Test de marche
+~ Bulles vues à gauche après trois battements : de quel examen parle-t-on ?
 
 @ r61-v71-279-11
 = Infection chez un cirrhotique : quelle famille d’antibiotiques éviter si possible ? ⇒ Aminosides
@@ -17831,6 +17882,7 @@ x Il fait mal dès le début ⇄ Il est longtemps silencieux
 ~ Douleur thoracique ou orteils cyanosés sous terlipressine : quel mécanisme ?
 ~ Coronarien traité par terlipressine : quel accident craindre ?
 - Tamponnade / Endocardite / Myocardite
+~ ECG avant chaque vasoconstricteur du syndrome hépatorénal : que craint-on ?
 
 @ edn-269-03-qc
 = Examens devant une douleur abdominale aiguë de l’enfant : vrai ou faux ? ⇒ BU systématique ; échographie en première intention ; scanner rare
@@ -25701,6 +25753,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Exposition acide de l’œsophage : quel pourcentage est pathologique ?
 ~ Reflux sans œsophagite : quel résultat de pH-métrie le confirme ?
 - Plus de 1 % / Plus de 15 % / Plus de 40 %
+~ Consensus de Lyon : quelle part du temps à pH acide prouve le reflux ?
 
 @ r61-v71-271-09
 = Nourrisson souriant, bonne prise de poids, régurgitations : quel examen prescrire ? ⇒ Aucun examen
@@ -25973,6 +26026,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Natrémie à 165 depuis plusieurs jours : à quel rythme la faire baisser ?
 ~ Sujet âgé déshydraté, hypernatrémie ancienne : quelle baisse horaire ne pas dépasser ?
 - 2 mmol/L par heure / 8 mmol/L par heure / 0,01 mmol/L par heure
+~ Baisse de 30 mmol/L étalée sur trois jours : quel rythme ne pas dépasser ?
 
 @ r61-v71-254-01
 = Acide folique avant la conception, sans antécédent particulier : quelle dose par jour ? ⇒ 400 µg
@@ -25997,6 +26051,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Comment dépister un diabète gestationnel quand l’HGPO est mal supportée après bypass ?
 ~ 26 SA, bypass il y a trois ans : quelle méthode de dépistage du diabète ?
 - Peptide C / Fructosamine seule / Test au glucagon
+~ Dumping redouté chez une femme enceinte : comment surveiller son sucre une semaine ?
 
 @ r61-v71-255-02
 = Diabète gestationnel : quelle hormone fœtale explique la macrosomie ? ⇒ Insuline
@@ -26088,6 +26143,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quelle maladie lysosomale donne une grosse rate et des infarctus osseux ?
 ~ Adulte ashkénaze, rate énorme, plaquettes à 70 G/L, moelle sans blaste : quelle maladie ?
 - Maladie de Pompe / Amylose AL / Galactosémie
+~ Déficit en glucocérébrosidase, rate géante, os douloureux : quelle maladie ?
 
 @ r61-v71-276-04
 = Nodule hépatique avec cicatrice centrale vasculaire : quel diagnostic ? ⇒ Hyperplasie nodulaire focale
@@ -26418,6 +26474,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel groupe ganglionnaire suit le nerf accessoire en haut du cou ?
 ~ Tunisien de 40 ans, ganglions en arrière du sterno-mastoïdien : quelle chaîne ?
 - Faciale / Prétrachéale / Axillaire
+~ Triangle postérieur haut du cou, cancer du nasopharynx : quel relais est pris ?
 
 @ r61-v71-298-07
 = Ganglion médian sous le menton : quel groupe draine la lèvre inférieure ? ⇒ Sous-mental
@@ -26633,6 +26690,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel analogue de l’ADH freine une remontée trop rapide du sodium ?
 ~ Hyponatrémie corrigée plus vite que prévu, urines à 80 mOsm/kg : quel médicament ?
 - Hydrocortisone / Mannitol / Acétazolamide
+~ Sodium qui grimpe trop vite, urines claires et abondantes : que faut-il injecter ?
 
 @ r61-v71-255-03
 = Femme enceinte de 6 SA, IMC à 31 : quel dosage de dépistage ? ⇒ Glycémie à jeun
@@ -27153,6 +27211,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quelle fuite prouve un dosage de créatinine dans le péritoine ?
 ~ Hystérectomie il y a trois jours, ventre gonflé, liquide jaune : quelle origine ?
 - Intestin grêle / Estomac / Plèvre
+~ Uretère blessé au bloc, abdomen qui se remplit : d’où vient ce liquide ?
 
 @ r61-v71-280-15
 = Quel diagnostic évoque un épiploon épaissi en plaque avec ascite ? ⇒ Carcinose péritonéale
@@ -27249,6 +27308,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quelle faible hausse de bicarbonates accompagne une hypercapnie aiguë ?
 ~ Asphyxie récente, PaCO2 à 60, bicarbonates à 26 : quelle hausse par 10 mmHg ?
 - 3 mmol/L / 8 mmol/L / 15 mmol/L
+~ Rein pas encore adapté : quelle hausse par tranche de 10 mmHg ?
 
 @ r61-v71-272-12
 = Quelle partie de l’estomac détruit la gastrite auto-immune ? ⇒ Fundus
@@ -27533,6 +27593,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel système de réparation de l’ADN fait défaut dans le syndrome de Lynch ?
 ~ Côlon et endomètre dans la famille, tumeur MSI : quelle fonction est perdue ?
 - Contrôle du calcium / Dégradation des ARN / Réplication des télomères
+~ Instabilité des microsatellites : quelle fonction cellulaire est tombée ?
 
 @ r61-v71-253-04
 = Quelle habitude nocturne favorise l’obésité de l’enfant ? ⇒ Sommeil insuffisant
@@ -27619,6 +27680,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quelle urgence du foie en fin de grossesse impose la naissance ?
 ~ 36 SA, vomissements, jaune, glycémie à 0,4 g/L, créatinine à 180 : quelle maladie ?
 - Lithiase vésiculaire / Hépatite A / Adénome hépatique
+~ HELLP écarté, foie en échec à 36 SA, ammoniémie haute : quelle maladie ?
 
 @ r61-v71-288-02
 = Quel aspect a une hémorroïde interne sortie et thrombosée ? ⇒ Muqueuse violacée
@@ -27663,6 +27725,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel déficit hormonal explique une acidose tubulaire de type 4 ?
 ~ Diabétique, DFG à 55, K à 5,9, rénine basse : quelle hormone est basse aussi ?
 - Adrénaline / Parathormone / Calcitonine
+~ Hyporéninisme du diabétique, potassium haut : quel stéroïde fait défaut ?
 
 @ r61-v71-279-26
 = Quelle dose d’albumine compense chaque litre d’une grande ponction ? ⇒ 8 g
@@ -27772,6 +27835,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel est le but d’une perfusion de G5 % associée à la desmopressine ici ?
 ~ Sodium passé de 108 à 124 en vingt heures, desmopressine et eau : dans quel but ?
 - Corriger une acidose / Protéger l’estomac / Baisser la glycémie
+~ On a dépassé la vitesse permise de correction : que cherche-t-on à faire ensuite ?
 
 @ r61-v71-286-09
 = Syndrome dysentérique : quel signe rectal accompagne les épreintes ? ⇒ Ténesme
