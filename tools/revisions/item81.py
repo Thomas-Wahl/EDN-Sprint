@@ -1558,3 +1558,10 @@ C(Carte("v71-081-75", "081-10", "maladies", "Il ne lâche pas la poignée", "uni
     "Maladie",
     "L’atteinte cardiaque conditionne le pronostic.",
     ("Assurance Maladie · Cataracte", "https://www.ameli.fr/assure/sante/themes/cataracte/comprendre-cataracte"), saisie=unique("+Myotonie de Steinert", "Maladie de Wilson", "Myasthénie", "Maladie de Fabry")))
+C(Carte("v71-081-76", "081-08", "signes", "Une tache au milieu des mots", "unique", 1,
+    "Maculopathie chronique : quel symptôme efface les lettres fixées ?",
+    ["Un scotome central"],
+    ["Lecture difficile", "Champ périphérique gardé"],
+    "Symptôme",
+    "Les métamorphopsies peuvent précéder.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel", "https://www.sfo-online.fr"), saisie=unique("+Un scotome central", "Une vision en tunnel", "Une héméralopie", "Une hémianopsie")))

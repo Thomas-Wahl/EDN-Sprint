@@ -1173,3 +1173,31 @@ C(Carte("v71-215-54", "215-06", "biologie", "Un flacon avant l’injection", "un
     "Prélèvement",
     "La PCR méningocoque reste utile après l’antibiotique.",
     ("Collège français des enseignants d’hématologie · Référentiel, item 215", "https://doi.org/10.1016/B978-2-294-77587-5"), saisie=unique("+Hémoculture", "Hémoglobine glyquée", "Groupe HLA", "Sérologie lupique")))
+C(Carte("v71-215-55", "215-04", "signes", "La tache qui fait courir", "unique", 1,
+    "Purpura fulminans en ville : quel critère cutané s’ajoute à la fièvre ?",
+    ["Un élément ecchymotique ou nécrotique"],
+    ["≥ 3 mm", "Ne s’efface pas"],
+    "Critère",
+    "Un seul suffit pour injecter l’antibiotique.",
+    ("DGS · Instruction relative à la prophylaxie des infections invasives à méningocoque, 2018", "https://solidarites.gouv.fr"), saisie=unique("+Un élément ecchymotique ou nécrotique", "Une vésicule groupée", "Une plaque squameuse", "Une papule ombiliquée")))
+C(Carte("v71-215-56", "215-04", "prises-en-charge", "Et ensuite, le téléphone", "unique", 2,
+    "Purpura fulminans au cabinet : quel geste juste après l’injection de ceftriaxone ?",
+    ["L’appel du SAMU"],
+    ["15", "Transport médicalisé"],
+    "Geste",
+    "Le malade part en réanimation, pas aux urgences par ses propres moyens.",
+    ("DGS · Instruction relative à la prophylaxie des infections invasives à méningocoque, 2018", "https://solidarites.gouv.fr"), saisie=unique("+L’appel du SAMU", "Une ponction lombaire", "Un retour au domicile", "Une biopsie cutanée")))
+C(Carte("v71-215-57", "215-04", "biologie", "Il attendra l’hôpital", "unique", 2,
+    "Purpura fulminans : quel prélèvement n’est pas urgent ?",
+    ["La ponction lombaire"],
+    ["Choc", "Troubles de l’hémostase"],
+    "Prélèvement",
+    "Elle est même contre-indiquée tant que le choc et la CIVD persistent.",
+    ("DGS · Instruction relative à la prophylaxie des infections invasives à méningocoque, 2018", "https://solidarites.gouv.fr"), saisie=unique("+La ponction lombaire", "L’hémoculture", "Le bilan de coagulation", "La gazométrie")))
+C(Carte("v71-215-58", "215-04", "prises-en-charge", "Protéger les proches durablement", "unique", 2,
+    "Infection invasive à méningocoque : quelle mesure complète l’antibioprophylaxie ?",
+    ["La vaccination éventuelle des contacts"],
+    ["Selon le sérogroupe", "Proches"],
+    "Mesure",
+    "L’ARS coordonne ces mesures après la déclaration.",
+    ("DGS · Instruction relative à la prophylaxie des infections invasives à méningocoque, 2018", "https://solidarites.gouv.fr"), saisie=unique("+La vaccination éventuelle des contacts", "La fermeture de l’école", "La désinfection des locaux", "La quarantaine de la famille")))

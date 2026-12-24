@@ -1778,3 +1778,10 @@ C(Carte("v71-047-40", "047-32", "sante-publique", "Le feuillet qui part", "uniqu
     "Destinataire",
     "Les examens sont pris en charge à 100 %.",
     ("Assurance maladie · Les 20 examens obligatoires de l’enfant", "https://www.ameli.fr"), saisie=unique("+Au médecin de PMI", "Au maire", "Au directeur de la crèche", "Au médecin du travail")))
+C(Carte("v71-047-41", "047-32", "sante-publique", "Une enveloppe pour qui ?", "unique", 1,
+    "Examens obligatoires de l’enfant : à qui les certificats sont-ils adressés ?",
+    ["Au médecin de PMI"],
+    ["8 jours, 9 mois, 24 mois", "Département"],
+    "Destinataire",
+    "Ils servent au suivi de la santé des enfants.",
+    ("Assurance maladie · Les 20 examens obligatoires de l’enfant", "https://www.ameli.fr"), saisie=unique("+Au médecin de PMI", "À la mairie", "À l’école", "Au juge des enfants")))

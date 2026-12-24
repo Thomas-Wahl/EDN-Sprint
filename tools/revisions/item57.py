@@ -2667,3 +2667,31 @@ C(Carte("v71-057-109", "057-01", "sante-publique", "Tomber du canapé ne suffit 
     "Accident",
     "Jeux et trajets en voiture ne les expliquent pas non plus.",
     ("HAS · Syndrome du bébé secoué", "https://www.has-sante.fr/upload/docs/application/pdf/2017-09/reco239_argumentaire_syndrome_bebe_secoue.pdf"), saisie=unique("+Une chute de faible hauteur", "Une chute du troisième étage", "Un accident de la route à 90 km/h", "Un écrasement")))
+C(Carte("v71-057-110", "057-06", "imagerie", "Une photo ne suffit pas", "unique", 2,
+    "Imagerie devant une suspicion de maltraitance : quelle pratique est insuffisante ?",
+    ["Un cliché unique corps entier"],
+    ["Mauvaise résolution", "Fractures métaphysaires manquées"],
+    "Pratique",
+    "Chaque segment doit être radiographié séparément.",
+    ("HAS · Maltraitance chez l’enfant", "https://www.has-sante.fr/jcms/c_1760393/"), saisie=unique("+Un cliché unique corps entier", "Un squelette complet par segments", "Une double lecture", "Une IRM cérébrale complémentaire")))
+C(Carte("v71-057-111", "057-29", "prises-en-charge", "Il dit non, on s’arrête", "unique", 1,
+    "Abus sexuel chez l’enfant : quelle pratique est proscrite s’il refuse ?",
+    ["Un examen génital de force"],
+    ["Traumatisme supplémentaire", "UMJ"],
+    "Pratique",
+    "Un examen normal n’exclut pas l’abus.",
+    ("HAS · Maltraitance chez l’enfant", "https://www.has-sante.fr/jcms/c_1760393/"), saisie=unique("+Un examen génital de force", "Un entretien filmé", "Un signalement", "Un accueil en pédiatrie")))
+C(Carte("v71-057-112", "057-29", "signes", "Des jeux qui interrogent", "unique", 2,
+    "Enfant aux jeux troublants : quelle conduite fait craindre un abus ?",
+    ["Un comportement sexualisé inadapté"],
+    ["Connaissances précoces", "Répétition"],
+    "Signe",
+    "Une énurésie secondaire brutale peut aussi alerter.",
+    ("HAS · Maltraitance chez l’enfant", "https://www.has-sante.fr/jcms/c_1760393/"), saisie=unique("+Un comportement sexualisé inadapté", "Un jeu de cache-cache", "Un ami imaginaire", "Un dessin de la famille")))
+C(Carte("v71-057-113", "057-01", "mecanismes", "L’excuse qui ne tient pas", "unique", 1,
+    "Syndrome du bébé secoué : quelle explication est irrecevable ?",
+    ["Des jeux de bercement vigoureux"],
+    ["Pas de lésion", "Avis d’experts"],
+    "Explication",
+    "Les pleurs sont le déclencheur le plus fréquent.",
+    ("HAS · Syndrome du bébé secoué", "https://www.has-sante.fr/upload/docs/application/pdf/2017-09/reco239_argumentaire_syndrome_bebe_secoue.pdf"), saisie=unique("+Des jeux de bercement vigoureux", "Une violence répétée", "Une perte de contrôle", "Un geste d’exaspération")))

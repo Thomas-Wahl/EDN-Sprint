@@ -2784,3 +2784,10 @@ C(Carte("v71-312-129", "312-03", "sante-publique", "Très jeune, déjà malade",
     "Âge",
     "Un cancer de l’ovaire la justifie à tout âge ou presque.",
     ("INCa 2017 · Femmes porteuses d’une mutation BRCA1 ou BRCA2", "https://www.e-cancer.fr"), saisie=unique("+Un cancer mammaire à 34 ans", "Un cancer mammaire à 62 ans", "Un cancer mammaire à 75 ans", "Un cancer mammaire à 58 ans")))
+C(Carte("v71-312-130", "312-01", "sante-publique", "Le plus meurtrier", "unique", 1,
+    "Cancer du sein en France : quel rang parmi les décès par tumeur ?",
+    ["1re cause chez la femme"],
+    ["Devant le poumon", "12 000 par an"],
+    "Rang",
+    "C’est aussi le cancer féminin le plus fréquent.",
+    ("INCa · Cancer du sein, dépistage et prise en charge", "https://www.e-cancer.fr"), saisie=unique("+1re cause chez la femme", "3e cause chez la femme", "10e cause chez la femme", "5e cause chez la femme")))

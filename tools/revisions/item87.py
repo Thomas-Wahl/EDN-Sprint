@@ -653,3 +653,31 @@ C(Carte("v71-087-11", "087-10", "etiologies", "Le foie ne fabrique plus", "uniqu
     "Cause",
     "L’hypersplénisme aggrave le saignement.",
     ("Collège français d’ORL et de chirurgie cervicofaciale · Référentiel, item 87 Épistaxis", "https://www.orlfrance.org"), saisie=unique("+Une insuffisance hépatique", "Une insuffisance thyroïdienne", "Une hémophilie A", "Une polykystose")))
+C(Carte("v71-087-12", "087-03", "signes", "Regarder dans le nez", "unique", 2,
+    "Devant une épistaxis, comment repérer la tache vasculaire ?",
+    ["Examen endonasal après mouchage"],
+    ["Bonne lumière", "Cloison antérieure"],
+    "Moyen",
+    "Sans évacuer les caillots, on ne voit rien.",
+    ("SFORL 2016 · Recommandation pour la pratique clinique : prise en charge des épistaxis de l’adulte", "https://www.orlfrance.org"), saisie=unique("+Examen endonasal après mouchage", "Radiographie des sinus", "Palpation de l’arête", "Transillumination")))
+C(Carte("v71-087-13", "087-03", "prises-en-charge", "Le pouce et l’index", "unique", 1,
+    "Épistaxis antérieure : quelle conduite une fois les caillots évacués ?",
+    ["Compression bidigitale 10 min"],
+    ["Ailes du nez", "Tête en avant"],
+    "Geste",
+    "Un méchage suit en cas d’échec.",
+    ("SFORL 2016 · Recommandation pour la pratique clinique : prise en charge des épistaxis de l’adulte", "https://www.orlfrance.org"), saisie=unique("+Compression bidigitale 10 min", "Coton sec 2 h", "Glace sur la nuque 1 h", "Sonde à ballonnet d’emblée")))
+C(Carte("v71-087-14", "087-03", "etiologies", "Le nez déjà touché", "unique", 2,
+    "Épistaxis : quel acte des semaines passées chercher à l’interrogatoire ?",
+    ["Une chirurgie nasale récente"],
+    ["Septoplastie", "Turbinectomie"],
+    "Acte",
+    "On demande aussi les traitements antithrombotiques.",
+    ("SFORL 2016 · Recommandation pour la pratique clinique : prise en charge des épistaxis de l’adulte", "https://www.orlfrance.org"), saisie=unique("+Une chirurgie nasale récente", "Une extraction dentaire ancienne", "Une pose de lentilles", "Une épilation")))
+C(Carte("v71-087-15", "087-03", "prises-en-charge", "Ni en arrière, ni couché", "unique", 1,
+    "Épistaxis : dans quelle position comprimer ?",
+    ["Tête penchée en avant"],
+    ["Sang non dégluti", "Assis"],
+    "Position",
+    "En arrière, le sang coule dans la gorge.",
+    ("SFORL 2016 · Recommandation pour la pratique clinique : prise en charge des épistaxis de l’adulte", "https://www.orlfrance.org"), saisie=unique("+Tête penchée en avant", "Tête renversée en arrière", "Allongé sur le dos", "Debout bras levés")))

@@ -1448,3 +1448,38 @@ C(Carte("v71-290-43", "290-27", "sante-publique", "Tous les deux ans dès 20-25 
     "Dépistage",
     "Elle débute vers 20 à 25 ans.",
     ("HAS · Dépistage du cancer colorectal, niveaux de risque", "https://www.has-sante.fr"), saisie=unique("+Une coloscopie rapprochée", "Un test fécal bisannuel", "Une coloscopie à 60 ans", "Une rectoscopie unique")))
+C(Carte("v71-290-44", "290-25", "sante-publique", "Combien ça coûte ?", "unique", 2,
+    "Critères d’un dépistage selon Wilson et Jungner : quelle condition économique ?",
+    ["Un coût acceptable"],
+    ["Dépenses de santé", "Équilibre"],
+    "Condition",
+    "Le dépistage doit aussi être continu, pas ponctuel.",
+    ("OMS · Principes et pratique du dépistage (Wilson et Jungner, 1968)", "https://www.who.int"), saisie=unique("+Un coût acceptable", "Un bénéfice financier", "Une prise en charge privée", "Une gratuité totale du soin")))
+C(Carte("v71-290-45", "290-09", "methodologie", "La force du lien compte aussi", "unique", 2,
+    "Fraction attribuable dans la population : quelle mesure d’association entre dans le calcul ?",
+    ["Le risque relatif"],
+    ["Exposés contre non exposés", "Force du lien"],
+    "Mesure",
+    "La fréquence de l’exposition compte autant.",
+    ("HAS · Dépistage du cancer colorectal, niveaux de risque", "https://www.has-sante.fr"), saisie=unique("+Le risque relatif", "Le coefficient kappa", "La valeur prédictive positive", "L’écart-type")))
+C(Carte("v71-290-46", "290-23", "prises-en-charge", "Mieux que rien", "unique", 1,
+    "Prévention primaire du cancer du col : que vaut le préservatif ?",
+    ["Une protection partielle"],
+    ["HPV", "Zones non couvertes"],
+    "Valeur",
+    "La vaccination reste la mesure la plus efficace.",
+    ("HAS · Vaccination HPV, rattrapage jusqu’à 26 ans (2025)", "https://www.has-sante.fr"), saisie=unique("+Une protection partielle", "Une efficacité totale", "Une efficacité nulle", "Un risque accru")))
+C(Carte("v71-290-47", "290-24", "sante-publique", "Ils vont bien", "unique", 1,
+    "Vrai principe du dépistage des cancers : à qui s’adresse-t-il ?",
+    ["À des personnes asymptomatiques"],
+    ["Population cible", "Âge défini"],
+    "Public",
+    "Un symptôme impose une démarche diagnostique, pas un dépistage.",
+    ("OMS · Principes et pratique du dépistage (Wilson et Jungner, 1968)", "https://www.who.int"), saisie=unique("+À des personnes asymptomatiques", "À des patients en rémission", "À des malades douloureux", "À des personnes hospitalisées")))
+C(Carte("v71-290-48", "290-24", "sante-publique", "Un courrier pour tous", "unique", 1,
+    "Dépistage organisé : quelle caractéristique manque au dépistage individuel ?",
+    ["L’invitation de la population cible"],
+    ["Courrier", "Égalité d’accès"],
+    "Caractéristique",
+    "Il comporte aussi un contrôle qualité.",
+    ("OMS · Principes et pratique du dépistage (Wilson et Jungner, 1968)", "https://www.who.int"), saisie=unique("+L’invitation de la population cible", "La prescription médicale", "Le paiement à l’acte", "Le choix du laboratoire")))

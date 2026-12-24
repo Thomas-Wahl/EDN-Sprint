@@ -3382,3 +3382,24 @@ C(Carte("v71-045-151", "045-06", "sante-publique", "Le prix de la certitude", "u
     "Risque",
     "Les études récentes l’estiment même autour de 0,1 %.",
     ("HAS · Dépistage de la trisomie 21", "https://www.has-sante.fr/jcms/pprd_2974260/fr/trisomie-21-les-tests-adn-libre-circulant-integres-dans-le-depistage"), saisie=unique("+< 0,5 %", "≈ 5 %", "≈ 10 %", "≈ 20 %")))
+C(Carte("v71-045-152", "045-01", "mecanismes", "Le chromosome du père", "unique", 2,
+    "Maladie récessive liée à l’X : quelle situation est sans risque pour l’enfant ?",
+    ["Fils d’un homme atteint"],
+    ["Le père donne son Y", "Aucune transmission père-fils"],
+    "Situation",
+    "Toutes ses filles, en revanche, sont conductrices.",
+    ("CNEPGM · Polycopié de génétique médicale", "https://archives.uness.fr/sites/campus-unf3s-2015/UNF3Smiroir/campus-numeriques/genetique-medicale/poly-genetique-medicale.pdf"), saisie=unique("+Fils d’un homme atteint", "Fils d’une femme conductrice", "Fils de deux cousins porteurs", "Fille de deux parents atteints")))
+C(Carte("v71-045-153", "045-19", "biologie", "Entre normal et prémuté", "unique", 3,
+    "Nombre de répétitions CGG de 45 à 54 : quel statut ?",
+    ["La zone grise"],
+    ["Instabilité possible", "X fragile"],
+    "Statut",
+    "Au-delà de 200, la mutation est complète.",
+    ("GeneReviews · Pathologies liées à FMR1", "https://www.ncbi.nlm.nih.gov/books/NBK1384/"), saisie=unique("+La zone grise", "La mutation complète", "La prémutation", "Le statut normal")))
+C(Carte("v71-045-154", "045-19", "mecanismes", "Quand les triplets s’allongent", "unique", 3,
+    "Syndrome de l’X fragile : quand l’expansion se produit-elle ?",
+    ["Lors de la transmission maternelle"],
+    ["Prémutation", "Ovogenèse"],
+    "Moment",
+    "Un père prémuté transmet la prémutation à toutes ses filles.",
+    ("GeneReviews · Pathologies liées à FMR1", "https://www.ncbi.nlm.nih.gov/books/NBK1384/"), saisie=unique("+Lors de la transmission maternelle", "Lors de la puberté", "Lors d’une infection", "Lors de la transmission paternelle")))

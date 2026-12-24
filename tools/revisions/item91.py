@@ -1153,3 +1153,17 @@ C(Carte("v71-091-41", "091-12", "signes", "Tout de suite au maximum", "unique", 
     "Début",
     "L’aura migraineuse, elle, s’étend de proche en proche.",
     ("Collège des enseignants de neurologie · Référentiel, item 91", "https://www.cen-neurologie.fr"), saisie=unique("+Un début brutal maximal d’emblée", "Un début progressif sur 20 minutes", "Un début au réveil après cauchemar", "Un début rythmé par les saisons")))
+C(Carte("v71-091-42", "091-08", "scores", "Souffler dans l’appareil", "unique", 2,
+    "Syndrome de Guillain-Barré : quelle mesure surveille-t-on au lit ?",
+    ["La capacité vitale"],
+    ["Intubation si < 20 mL/kg", "Déglutition"],
+    "Mesure",
+    "L’intubation se décide avant l’hypercapnie.",
+    ("Collège des enseignants de neurologie · Référentiel, item 91", "https://www.cen-neurologie.fr"), saisie=unique("+La capacité vitale", "La diurèse horaire", "La pression oculaire", "La clairance")))
+C(Carte("v71-091-43", "091-08", "signes", "Le marteau tranche", "unique", 2,
+    "Déficit moteur récent : quel argument plaide pour une atteinte centrale ?",
+    ["Des réflexes ostéotendineux vifs"],
+    ["Babinski", "Spasticité"],
+    "Argument",
+    "Au début, l’atteinte centrale peut être flasque.",
+    ("Collège des enseignants de neurologie · Référentiel, item 91", "https://www.cen-neurologie.fr"), saisie=unique("+Des réflexes ostéotendineux vifs", "Une aréflexie", "Des fasciculations", "Un déficit tronculaire")))

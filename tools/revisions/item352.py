@@ -506,3 +506,38 @@ C(Carte("v71-352-13", "352-07", "sante-publique", "Quand on n’ose plus prendre
     "Proportion",
     "L’évitement fait une grande partie du handicap.",
     ("CNUP · Référentiel de psychiatrie et addictologie, item 352 Crise d’angoisse aiguë et attaque de panique", "https://www.asso-aesp.fr"), saisie=unique("+Un tiers à la moitié", "Un sur cent", "Un sur vingt", "La quasi-totalité")))
+C(Carte("v71-352-14", "352-01", "signes", "Une vague qui monte vite", "unique", 1,
+    "Attaque de panique : quand l’acmé est-elle atteinte ?",
+    ["En quelques minutes"],
+    ["Début brutal", "Décroissance spontanée"],
+    "Délai",
+    "Elle ne dure pas plusieurs jours.",
+    ("American Psychiatric Association · DSM-5-TR (2022), attaque de panique et trouble panique", "https://www.psychiatry.org/psychiatrists/practice/dsm"), saisie=unique("+En quelques minutes", "En quelques jours", "En une demi-journée", "En plusieurs semaines")))
+C(Carte("v71-352-15", "352-01", "signes", "Devenir fou", "unique", 1,
+    "Attaque de panique : quelle crainte, outre celle de mourir ?",
+    ["Peur de perdre le contrôle"],
+    ["Devenir fou", "Déréalisation"],
+    "Symptôme",
+    "Il faut au moins quatre symptômes.",
+    ("American Psychiatric Association · DSM-5-TR (2022), attaque de panique et trouble panique", "https://www.psychiatry.org/psychiatrists/practice/dsm"), saisie=unique("+Peur de perdre le contrôle", "Peur des araignées", "Peur du vide", "Peur du regard d’autrui")))
+C(Carte("v71-352-16", "352-01", "signes", "Peur de la prochaine", "unique", 2,
+    "Trouble panique : que faut-il entre les attaques ?",
+    ["Une anticipation ≥ 1 mois"],
+    ["Évitements", "Peur d’avoir peur"],
+    "Critère",
+    "Une crise isolée ne suffit pas.",
+    ("American Psychiatric Association · DSM-5-TR (2022), attaque de panique et trouble panique", "https://www.psychiatry.org/psychiatrists/practice/dsm"), saisie=unique("+Une anticipation ≥ 1 mois", "Une dépression ≥ 6 mois", "Une agoraphobie ≥ 2 ans", "Une insomnie ≥ 1 semaine")))
+C(Carte("v71-352-17", "352-01", "signes", "Sans crier gare", "unique", 1,
+    "Attaque de panique : que dire de son déclenchement ?",
+    ["Elle peut être inattendue"],
+    ["Repos", "Sommeil"],
+    "Déclenchement",
+    "Un symptôme isolé ne suffit pas à la définir.",
+    ("American Psychiatric Association · DSM-5-TR (2022), attaque de panique et trouble panique", "https://www.psychiatry.org/psychiatrists/practice/dsm"), saisie=unique("+Elle peut être inattendue", "Elle suit toujours un effort", "Elle exige un traumatisme", "Elle survient à heure fixe")))
+C(Carte("v71-352-18", "352-01", "maladies", "Plusieurs fois, sans raison", "unique", 2,
+    "Trouble panique, définition : quelles crises sont exigées ?",
+    ["Des attaques récurrentes inattendues"],
+    ["Répétition", "Hors contexte"],
+    "Critère",
+    "L’agoraphobie est fréquente, mais pas obligatoire.",
+    ("American Psychiatric Association · DSM-5-TR (2022), attaque de panique et trouble panique", "https://www.psychiatry.org/psychiatrists/practice/dsm"), saisie=unique("+Des attaques récurrentes inattendues", "Une crise unique et intense", "Des crises en public seulement", "Des crises après alcool")))

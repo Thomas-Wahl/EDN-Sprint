@@ -477,3 +477,17 @@ C(Carte("v71-316-13", "316-06", "biologie", "Prédire la réponse", "unique", 2,
     "Dosage",
     "Au-dessous de 500 UI/L, la réponse est probable.",
     ("Société française d’hématologie · Référentiel, item 316 Syndromes myélodysplasiques", "https://www.sfh.hematologie.net"), saisie=unique("+EPO sérique", "Haptoglobine", "Vitamine B12", "Hepcidine")))
+C(Carte("v71-316-14", "316-03", "biologie", "Des blancs trop pâles", "unique", 2,
+    "Hémogramme évocateur d’un SMD : quelle anomalie des globules blancs ?",
+    ["Des polynucléaires dégranulés"],
+    ["Frottis", "Dysgranulopoïèse"],
+    "Anomalie",
+    "L’anémie est macrocytaire et arégénérative.",
+    ("Société française d’hématologie · Référentiel, item 316 Syndromes myélodysplasiques", "https://www.sfh.hematologie.net"), saisie=unique("+Des polynucléaires dégranulés", "Des lymphocytes hyperbasophiles", "Des éosinophiles vacuolés", "Des monocytes binucléés")))
+C(Carte("v71-316-15", "316-03", "etiologies", "Vingt ans de station-service", "unique", 2,
+    "Syndrome myélodysplasique secondaire : quelle cause professionnelle ?",
+    ["Une exposition au benzène"],
+    ["Hydrocarbures", "Tableau n° 4"],
+    "Cause",
+    "Chimiothérapie et radiothérapie antérieures sont les autres causes.",
+    ("Société française d’hématologie · Référentiel, item 316 Syndromes myélodysplasiques", "https://www.sfh.hematologie.net"), saisie=unique("+Une exposition au benzène", "Une exposition au bruit", "Une exposition au froid", "Une exposition à la farine")))

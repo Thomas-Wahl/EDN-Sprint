@@ -2395,3 +2395,17 @@ C(Carte("v71-108-119", "108-01", "mecanismes", "L’interrupteur de l’éveil",
     "Formation",
     "Les troubles métaboliques la perturbent sans lésion visible.",
     ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Réticulée activatrice", "Pyramidale", "Hippocampique", "Cérébelleuse")))
+C(Carte("v71-108-120", "108-13", "imagerie", "Le lobe de la mémoire", "unique", 2,
+    "Trouble neurocognitif : que recherche l’IRM cérébrale pour l’Alzheimer ?",
+    ["Une atrophie hippocampique"],
+    ["Coupes coronales", "Score de Scheltens"],
+    "Anomalie",
+    "Les lésions vasculaires sont cherchées en même temps.",
+    ("HAS 2011 · Maladie d’Alzheimer et maladies apparentées : diagnostic", "https://www.has-sante.fr/jcms/c_1148883/fr/maladie-d-alzheimer-et-maladies-apparentees-diagnostic-et-prise-en-charge"), saisie=unique("+Une atrophie hippocampique", "Un épaississement méningé", "Une tumeur hypophysaire", "Un kyste arachnoïdien")))
+C(Carte("v71-108-121", "108-13", "imagerie", "Pas seulement confirmer", "unique", 1,
+    "Trouble neurocognitif débutant : pourquoi une IRM chez tous ?",
+    ["Éliminer une cause curable"],
+    ["Hématome sous-dural", "Tumeur"],
+    "Objectif",
+    "L’atrophie hippocampique est cherchée ensuite.",
+    ("HAS 2011 · Maladie d’Alzheimer et maladies apparentées : diagnostic", "https://www.has-sante.fr/jcms/c_1148883/fr/maladie-d-alzheimer-et-maladies-apparentees-diagnostic-et-prise-en-charge"), saisie=unique("+Éliminer une cause curable", "Chiffrer le quotient intellectuel", "Prédire la date du décès", "Obtenir le remboursement")))

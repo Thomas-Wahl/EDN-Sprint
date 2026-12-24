@@ -1265,3 +1265,10 @@ C(Carte("v71-020-30", "020-12", "methodologie", "Si le hasard seul jouait", "uni
     "Définition",
     "Il ne dit rien de la pertinence clinique.",
     ("CIMES (Collège des enseignants de biostatistique, informatique médicale et santé publique) · Référentiel, item 20", "https://www.cimes-sante.fr"), saisie=unique("+La probabilité des données sous H0", "La taille de l’effet", "La probabilité que H0 soit vraie", "La puissance de l’essai")))
+C(Carte("v71-020-31", "020-26", "methodologie", "Ils ont disparu", "unique", 2,
+    "Biais de sélection : quel exemple dans un essai ?",
+    ["Des perdus de vue inégaux"],
+    ["Attrition", "Groupes déséquilibrés"],
+    "Exemple",
+    "L’analyse en intention de traiter limite son effet.",
+    ("CIMES (Collège des enseignants de biostatistique, informatique médicale et santé publique) · Référentiel, item 20", "https://www.cimes-sante.fr"), saisie=unique("+Des perdus de vue inégaux", "Un rappel différent des cas", "Un tabagisme associé au café", "Un évaluateur informé")))

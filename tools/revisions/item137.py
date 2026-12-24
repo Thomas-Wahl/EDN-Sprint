@@ -465,3 +465,10 @@ C(Carte("v71-137-24", "137-05", "medicaments", "Avant qu’il ne pleure", "uniqu
     "Rythme",
     "Attendre la plainte laisse la douleur s’installer.",
     ("ANSM · Codéine chez l’enfant : contre-indication avant 12 ans (2013)", "https://ansm.sante.fr"), saisie=unique("+Systématique, à heures fixes", "À la demande des parents", "Une fois par jour", "Le soir seulement")))
+C(Carte("v71-137-25", "137-05", "prises-en-charge", "Avant l’aiguille", "unique", 1,
+    "Douleur de l’enfant : quelle précaution avant une prise de sang ?",
+    ["Des anesthésiques locaux"],
+    ["Patch", "Une heure avant"],
+    "Précaution",
+    "La distraction s’y associe.",
+    ("ANSM · Codéine chez l’enfant : contre-indication avant 12 ans (2013)", "https://ansm.sante.fr"), saisie=unique("+Des anesthésiques locaux", "Un jeûne de six heures", "Une contention ferme", "Un sirop de codéine")))

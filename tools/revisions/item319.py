@@ -863,3 +863,38 @@ C(Carte("v71-319-28", "319-06", "mecanismes", "BCL2 sous un autre moteur", "uniq
     "Type",
     "Il évolue lentement, par poussées.",
     ("INCa · Lymphomes, informations pour les professionnels", "https://www.e-cancer.fr"), saisie=unique("+Folliculaire", "Burkitt", "Manteau", "Lymphocytique")))
+C(Carte("v71-319-29", "319-05", "imagerie", "Avant la doxorubicine", "unique", 2,
+    "Lymphome diffus à grandes cellules B : que mesurer avant l’anthracycline ?",
+    ["La fraction d’éjection ventriculaire gauche"],
+    ["Échocardiographie", "R-CHOP"],
+    "Mesure",
+    "On propose aussi la conservation des gamètes.",
+    ("Cheson et al. · Classification de Lugano, J Clin Oncol 2014", "https://doi.org/10.1200/JCO.2013.54.8800"), saisie=unique("+La fraction d’éjection ventriculaire gauche", "La densité osseuse", "La capacité vitale", "L’acuité auditive")))
+C(Carte("v71-319-30", "319-05", "scores", "Deux territoires voisins", "unique", 1,
+    "Ann Arbor, stade II : quelle définition ?",
+    ["Plusieurs aires d’un même côté"],
+    ["Au moins deux", "Diaphragme"],
+    "Définition",
+    "Le stade III franchit le diaphragme.",
+    ("Cheson et al. · Classification de Lugano, J Clin Oncol 2014", "https://doi.org/10.1200/JCO.2013.54.8800"), saisie=unique("+Plusieurs aires d’un même côté", "Une seule aire atteinte", "Aires des deux côtés", "Atteinte de la moelle")))
+C(Carte("v71-319-31", "319-05", "imagerie", "Une aiguille de moins", "unique", 2,
+    "TEP-TDM au FDG dans le Hodgkin : de quoi dispense-t-elle ?",
+    ["De la biopsie ostéomédullaire"],
+    ["Moelle", "Crête iliaque"],
+    "Examen évité",
+    "Elle s’interprète avec le score de Deauville.",
+    ("Cheson et al. · Classification de Lugano, J Clin Oncol 2014", "https://doi.org/10.1200/JCO.2013.54.8800"), saisie=unique("+De la biopsie ostéomédullaire", "De la biopsie ganglionnaire", "De la chimiothérapie", "De la sérologie VIH")))
+C(Carte("v71-319-32", "319-05", "scores", "Un mot anglais sur le compte rendu", "unique", 2,
+    "Stadification d’Ann Arbor : que signale la mention bulky ?",
+    ["Une masse volumineuse"],
+    ["> 7 à 10 cm", "Médiastin"],
+    "Signification",
+    "Elle pèse sur le choix du traitement.",
+    ("Cheson et al. · Classification de Lugano, J Clin Oncol 2014", "https://doi.org/10.1200/JCO.2013.54.8800"), saisie=unique("+Une masse volumineuse", "Une fièvre", "Une rechute", "Une atteinte cutanée")))
+C(Carte("v71-319-33", "319-05", "biologie", "Vérifier les méninges", "unique", 3,
+    "Bilan initial d’un lymphome B agressif : quel prélèvement si risque méningé ?",
+    ["Une ponction lombaire"],
+    ["LCS", "Localisation testiculaire"],
+    "Prélèvement",
+    "La sérologie VHB est indispensable avant rituximab.",
+    ("Cheson et al. · Classification de Lugano, J Clin Oncol 2014", "https://doi.org/10.1200/JCO.2013.54.8800"), saisie=unique("+Une ponction lombaire", "Une ponction pleurale", "Une ponction d’ascite", "Une ponction sternale")))

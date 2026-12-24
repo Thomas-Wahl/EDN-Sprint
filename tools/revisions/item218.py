@@ -698,3 +698,10 @@ C(Carte("v71-218-17", "218-08", "imagerie", "Le cœur en danger silencieux", "un
     "Examen",
     "Elle cherche fibrose et thrombus intraventriculaire.",
     ("Collège français des enseignants d’hématologie · Référentiel, item 218 Éosinophilie", "https://www.sfh.hematologie.net"), saisie=unique("+Échocardiographie", "Coloscopie", "Audiogramme", "Ostéodensitométrie")))
+C(Carte("v71-218-18", "218-14", "etiologies", "Promenons-nous dans les bois", "unique", 2,
+    "Échinococcose alvéolaire autochtone : quelle contamination ?",
+    ["Baies sauvages et renard"],
+    ["Est de la France", "Foie"],
+    "Contamination",
+    "Congeler ne suffit pas toujours : il faut cuire.",
+    ("ANOFEL · Parasitologie et mycologie médicales, éosinophilies parasitaires", "https://anofel.net"), saisie=unique("+Baies sauvages et renard", "Poisson cru et hareng", "Viande de porc fumée", "Eau de piscine")))

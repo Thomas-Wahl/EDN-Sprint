@@ -921,3 +921,10 @@ C(Carte("v71-364-35", "364-05", "sante-publique", "Écrire à la cellule", "uniq
     "Destinataire",
     "Un danger grave et immédiat relève du procureur.",
     ("HAS 2017 · Maltraitance chez l’enfant : repérage et conduite à suivre ; Syndrome du bébé secoué (2017)", "https://www.has-sante.fr"), saisie=unique("+À la CRIP", "Au préfet", "Au conseil de l’Ordre", "Au juge des tutelles")))
+C(Carte("v71-364-36", "364-07", "imagerie", "Face et profil", "unique", 1,
+    "Imagerie d’une fracture de l’enfant : quels clichés demander ?",
+    ["Deux incidences orthogonales"],
+    ["Articulations incluses", "Radioprotection"],
+    "Clichés",
+    "Les clichés comparatifs ne sont pas systématiques.",
+    ("Société française d’orthopédie pédiatrique (SOFOP) · Référentiel du collège d’orthopédie, item 364", "https://www.sofop.org"), saisie=unique("+Deux incidences orthogonales", "Une face seule", "Un cliché du côté sain", "Un corps entier")))

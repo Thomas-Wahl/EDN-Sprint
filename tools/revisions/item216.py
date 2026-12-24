@@ -1328,3 +1328,10 @@ C(Carte("v71-216-53", "216-05", "medicaments", "Soigner un artefact", "unique", 
     "Traitement",
     "Des splénectomies inutiles ont aussi été décrites.",
     ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+Corticoïdes", "Antibiotiques", "Statines", "Antihistaminiques")))
+C(Carte("v71-216-54", "216-09", "biologie", "Le caillot se défait", "unique", 1,
+    "CIVD : quelle anomalie biologique traduit la fibrinolyse ?",
+    ["Des D-dimères élevés"],
+    ["Produits de dégradation", "Caillots"],
+    "Anomalie",
+    "Thrombopénie et fibrinogène bas traduisent la consommation.",
+    ("ISTH · Score de CIVD", "https://doi.org/10.1055/s-0037-1616068"), saisie=unique("+Des D-dimères élevés", "Un fibrinogène haut", "Des plaquettes hautes", "Un facteur V élevé")))

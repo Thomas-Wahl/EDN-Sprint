@@ -828,3 +828,38 @@ C(Carte("v71-048-31", "048-04", "prises-en-charge", "Des légumes à limiter", "
     "Légumes",
     "L’eau de puits en contient parfois trop.",
     ("Santé publique France · Pas à pas, votre enfant mange comme un grand (PNNS, 2021)", "https://www.mangerbouger.fr"), saisie=unique("+Épinards et betteraves", "Carottes et potirons", "Courgettes et concombres", "Tomates et poivrons")))
+C(Carte("v71-048-32", "048-02", "sante-publique", "Éduquer le palais", "unique", 1,
+    "Pourquoi diversifier l’alimentation : quel intérêt éducatif ?",
+    ["Apprendre goûts et textures"],
+    ["Mastication", "Fenêtre sensible"],
+    "Intérêt",
+    "Elle couvre aussi les besoins en fer.",
+    ("ESPGHAN Committee on Nutrition · Complementary feeding: a position paper, J Pediatr Gastroenterol Nutr 2017", "https://doi.org/10.1097/MPG.0000000000001454"), saisie=unique("+Apprendre goûts et textures", "Faire ses nuits plus tôt", "Apprendre la propreté", "Marcher plus tôt")))
+C(Carte("v71-048-33", "048-02", "prises-en-charge", "Danger d’étouffement", "unique", 1,
+    "Aliments allergisants : sous quelle forme l’arachide est-elle proscrite ?",
+    ["Les cacahuètes entières"],
+    ["Avant 5 à 6 ans", "Fausse route"],
+    "Forme",
+    "L’arachide en poudre s’introduit dès 4 à 6 mois.",
+    ("ESPGHAN Committee on Nutrition · Complementary feeding: a position paper, J Pediatr Gastroenterol Nutr 2017", "https://doi.org/10.1097/MPG.0000000000001454"), saisie=unique("+Les cacahuètes entières", "La poudre dans une compote", "La purée diluée", "Le beurre lisse étalé")))
+C(Carte("v71-048-34", "048-02", "medicaments", "Trois rendez-vous", "unique", 1,
+    "Vitamine K du nourrisson : quel schéma actuel ?",
+    ["Naissance, J2-J7 et 1 mois"],
+    ["Trois doses orales", "Maladie hémorragique"],
+    "Schéma",
+    "La vitamine D, elle, est quotidienne.",
+    ("ESPGHAN Committee on Nutrition · Complementary feeding: a position paper, J Pediatr Gastroenterol Nutr 2017", "https://doi.org/10.1097/MPG.0000000000001454"), saisie=unique("+Naissance, J2-J7 et 1 mois", "Chaque semaine jusqu’au sevrage", "Chaque jour jusqu’à 18 ans", "Une dose à 6 mois")))
+C(Carte("v71-048-35", "048-02", "prises-en-charge", "Le pilier de la première année", "unique", 1,
+    "Alimentation du nourrisson : quel aliment reste principal la 1re année ?",
+    ["Le lait"],
+    ["500 mL par jour", "Calcium"],
+    "Aliment",
+    "Les autres aliments le complètent sans le remplacer.",
+    ("ESPGHAN Committee on Nutrition · Complementary feeding: a position paper, J Pediatr Gastroenterol Nutr 2017", "https://doi.org/10.1097/MPG.0000000000001454"), saisie=unique("+Le lait", "La viande", "Le riz", "Les légumes")))
+C(Carte("v71-048-36", "048-02", "mecanismes", "Des morceaux assez tôt", "unique", 2,
+    "Diversification : que facilitent des morceaux proposés avant 10 mois ?",
+    ["L’acceptation des textures"],
+    ["Moins de sélectivité", "Mastication"],
+    "Bénéfice",
+    "Passé 10 mois, le refus est plus fréquent.",
+    ("ESPGHAN Committee on Nutrition · Complementary feeding: a position paper, J Pediatr Gastroenterol Nutr 2017", "https://doi.org/10.1097/MPG.0000000000001454"), saisie=unique("+L’acceptation des textures", "La poussée dentaire", "La digestion du gluten", "Le sommeil profond")))

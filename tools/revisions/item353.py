@@ -1452,3 +1452,17 @@ C(Carte("v71-353-60", "353-07", "signes", "Un calme qui trompe", "unique", 2,
     "Signification",
     "Cette accalmie impose de réévaluer.",
     ("HAS · La crise suicidaire : reconnaître et prendre en charge", "https://www.has-sante.fr/jcms/c_271964/fr"), saisie=unique("+Décision suicidaire prise", "Guérison rapide", "Effet du sommeil", "Virage maniaque")))
+C(Carte("v71-353-61", "353-05", "signes", "Ce qu’il a sous la main", "unique", 1,
+    "Urgence suicidaire : quel élément de l’environnement l’élève ?",
+    ["Un moyen létal accessible"],
+    ["Arme", "Stock de médicaments"],
+    "Élément",
+    "Un scénario précis et une date fixée comptent aussi.",
+    ("HAS · La crise suicidaire : reconnaître et prendre en charge", "https://www.has-sante.fr/jcms/c_271964/fr"), saisie=unique("+Un moyen létal accessible", "Un voisin bruyant", "Un logement étroit", "Un animal malade")))
+C(Carte("v71-353-62", "353-05", "etiologies", "Boire pour ne plus penser", "unique", 1,
+    "Évaluer un risque suicidaire : quelle comorbidité de consommation l’augmente ?",
+    ["Les addictions"],
+    ["Alcool", "Désinhibition"],
+    "Comorbidité",
+    "Après une tentative, la récidive est surtout à craindre dans l’année.",
+    ("HAS · La crise suicidaire : reconnaître et prendre en charge", "https://www.has-sante.fr/jcms/c_271964/fr"), saisie=unique("+Les addictions", "Le végétarisme", "La potomanie", "L’orthorexie")))

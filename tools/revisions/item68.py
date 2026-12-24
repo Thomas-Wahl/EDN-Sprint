@@ -281,3 +281,10 @@ C(Carte("v71-068-10", "068-04", "prises-en-charge", "Aider les adultes d’abord
     "Première étape",
     "Un médicament ne se discute qu’en cas d’échec ou d’agressivité majeure.",
     ("Collège national des universitaires de psychiatrie · Référentiel, item 68 Troubles du comportement de l’enfant et de l’adolescent", "https://www.asso-aesp.fr"), saisie=unique("+Guidance parentale", "Neuroleptique retard", "Placement immédiat", "Hospitalisation en psychiatrie")))
+C(Carte("v71-068-11", "068-02", "signes", "Toujours prêt à se disputer", "unique", 2,
+    "Trouble oppositionnel avec provocation : quelle attitude envers les adultes ?",
+    ["Un comportement querelleur"],
+    ["Défi", "Au moins 6 mois"],
+    "Attitude",
+    "L’humeur est colérique, sans violation grave des droits d’autrui.",
+    ("Collège national des universitaires de psychiatrie · Référentiel, item 68 Troubles du comportement de l’enfant et de l’adolescent", "https://www.asso-aesp.fr"), saisie=unique("+Un comportement querelleur", "Un mutisme sélectif", "Une indifférence affective", "Une obéissance excessive")))

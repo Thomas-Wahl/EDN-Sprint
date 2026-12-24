@@ -1725,3 +1725,10 @@ C(Carte("v71-162-40", "162-30", "medicaments", "Par le froid", "unique", 1,
     "Méthode",
     "Le laser est réservé aux lésions étendues.",
     ("CEDEF · Collège des enseignants de dermatologie, référentiel", "https://www.sfdermato.org"), saisie=unique("+La cryothérapie", "La radiothérapie", "La photothérapie UVB", "L’ionophorèse")))
+C(Carte("v71-162-41", "162-06", "signes", "Ça picote, ça revient", "unique", 2,
+    "Herpès génital : que signifient des picotements localisés ?",
+    ["Des prodromes avant récurrence"],
+    ["Même endroit", "24 heures"],
+    "Signification",
+    "Prendre l’antiviral à ce moment raccourcit la poussée.",
+    ("CEDEF · Collège des enseignants de dermatologie, référentiel", "https://www.sfdermato.org"), saisie=unique("+Des prodromes avant récurrence", "Une guérison définitive", "Une allergie au latex", "Une surinfection")))

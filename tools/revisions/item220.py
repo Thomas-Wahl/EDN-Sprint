@@ -861,3 +861,17 @@ C(Carte("v71-220-31", "220-12", "medicaments", "Rouge, chaud, en forme", "unique
     "Antibiotique",
     "Une fluctuation ferait drainer.",
     ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, adénopathies de l’enfant", "https://www.cnpu.fr"), saisie=unique("+Amoxicilline-clavulanate", "Azithromycine", "Ciprofloxacine", "Vancomycine")))
+C(Carte("v71-220-32", "220-09", "biologie", "Une aiguille très fine", "unique", 2,
+    "Prélèvements devant une adénopathie : à quoi sert la cytoponction ?",
+    ["Orienter vers une métastase"],
+    ["Ganglion dur", "Cellules carcinomateuses"],
+    "Utilité",
+    "Un lymphome, lui, se type sur un ganglion entier.",
+    ("Société française d’hématologie · Référentiel du collège d’hématologie, item 220", "https://sfh.hematologie.net"), saisie=unique("+Orienter vers une métastase", "Typer un lymphome", "Guérir l’infection", "Mesurer le ganglion")))
+C(Carte("v71-220-33", "220-12", "medicaments", "Dix jours avant d’aller plus loin", "unique", 1,
+    "Adénite isolée de l’enfant en bon état général : quel traitement ?",
+    ["Une antibiothérapie probabiliste"],
+    ["Staphylocoque et streptocoque", "Réévaluation à 48-72 h"],
+    "Traitement",
+    "Les corticoïdes sont proscrits sans diagnostic.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, adénopathies de l’enfant", "https://www.cnpu.fr"), saisie=unique("+Une antibiothérapie probabiliste", "Une corticothérapie", "Une chimiothérapie", "Une radiothérapie")))

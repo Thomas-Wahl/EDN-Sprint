@@ -1169,3 +1169,10 @@ C(Carte("v71-128-54", "128-11", "imagerie", "Tout le corps est noir", "unique", 
     "Signe",
     "Dans l’ostéoporose, une partie de la graisse persiste.",
     ("COFER · Collège français des enseignants en rhumatologie, item 128", "https://www.rhumatologie.asso.fr"), saisie=unique("+Un hyposignal T1 diffus", "Un hypersignal T1 diffus", "Une bande d’œdème", "Un gaz intrasomatique")))
+C(Carte("v71-128-55", "128-05", "imagerie", "Deux faisceaux de rayons X", "unique", 1,
+    "Ostéodensitométrie : quelle technique ?",
+    ["L’absorptiométrie biphotonique"],
+    ["DXA", "Rachis et hanche"],
+    "Technique",
+    "Son résultat s’exprime en T-score.",
+    ("HAS · Ostéodensitométrie, indications de remboursement, 2006", "https://www.has-sante.fr"), saisie=unique("+L’absorptiométrie biphotonique", "La scintigraphie au technétium", "L’échographie du talon", "L’arthroscanner")))

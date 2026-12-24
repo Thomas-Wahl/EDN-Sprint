@@ -605,3 +605,24 @@ C(Carte("v71-015-22", "015-01", "sante-publique", "Personne pour signer", "uniqu
     "Situation",
     "L’établissement informe ensuite les proches.",
     ("Code de la santé publique · Articles L3211-1 à L3222-5-1 (loi n° 2011-803 du 5 juillet 2011, modifiée en 2013 et 2022)", "https://www.legifrance.gouv.fr"), saisie=unique("+Aucun tiers disponible", "Un patient mineur", "Un refus de soins dentaires", "Un établissement complet")))
+C(Carte("v71-015-23", "015-03", "maladies", "Personne à prévenir", "unique", 2,
+    "Admission sans consentement, aucun tiers trouvé : quelle procédure à un seul certificat ?",
+    ["Le péril imminent"],
+    ["Médecin extérieur", "Danger pour la santé"],
+    "Procédure",
+    "La famille est recherchée et prévenue dans les 24 heures.",
+    ("Code de la santé publique · Articles L3211-1 à L3222-5-1 (loi n° 2011-803 du 5 juillet 2011, modifiée en 2013 et 2022)", "https://www.legifrance.gouv.fr"), saisie=unique("+Le péril imminent", "La décision du préfet", "La demande de l’employeur", "La procédure classique")))
+C(Carte("v71-015-24", "015-03", "maladies", "Deux avis valent mieux qu’un", "unique", 2,
+    "Soins à la demande d’un tiers classiques : que faut-il, outre la lettre ?",
+    ["Deux certificats circonstanciés"],
+    ["Moins de 15 jours", "Un médecin extérieur"],
+    "Pièces",
+    "Dans la procédure d’urgence, un seul suffit.",
+    ("Code de la santé publique · Articles L3211-1 à L3222-5-1 (loi n° 2011-803 du 5 juillet 2011, modifiée en 2013 et 2022)", "https://www.legifrance.gouv.fr"), saisie=unique("+Deux certificats circonstanciés", "Un arrêté préfectoral", "Une plainte déposée", "Une expertise psychologique")))
+C(Carte("v71-015-25", "015-03", "maladies", "Quand le préfet signe", "unique", 2,
+    "Soins sur décision du représentant de l’État : quel motif le permet ?",
+    ["Une atteinte grave à l’ordre public"],
+    ["Sûreté des personnes", "Troubles mentaux"],
+    "Motif",
+    "Un certificat circonstancié d’un médecin est joint.",
+    ("Code de la santé publique · Articles L3211-1 à L3222-5-1 (loi n° 2011-803 du 5 juillet 2011, modifiée en 2013 et 2022)", "https://www.legifrance.gouv.fr"), saisie=unique("+Une atteinte grave à l’ordre public", "Un refus de payer", "Une plainte du voisinage", "Un tiers introuvable")))

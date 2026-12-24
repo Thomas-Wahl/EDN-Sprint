@@ -818,3 +818,10 @@ C(Carte("v71-207-27", "207-03", "imagerie", "Au lit du malade", "unique", 1,
     "Examen",
     "Elle est plus sensible que la radiographie couchée.",
     ("Collège des enseignants de radiologie de France (CERF) · Imagerie thoracique", "https://www.sfrnet.org"), saisie=unique("+Échographie pleurale", "Radiographie de profil debout", "Scintigraphie", "IRM thoracique")))
+C(Carte("v71-207-28", "207-11", "imagerie", "Des bosses dans le médiastin", "unique", 2,
+    "Image médiastinale, thymus ou tumeur : quel contour inquiète ?",
+    ["Une masse polylobée"],
+    ["Compression des voies aériennes", "Calcifications"],
+    "Contour",
+    "Le thymus normal est souple et ne comprime rien.",
+    ("Société francophone d’imagerie pédiatrique et prénatale · Radiographie thoracique de l’enfant", "https://www.sfip-radiopediatrie.org"), saisie=unique("+Une masse polylobée", "Un bord ondulé", "Une forme en voile", "Un bord lisse et souple")))

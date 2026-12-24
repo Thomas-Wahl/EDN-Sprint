@@ -1703,3 +1703,10 @@ C(Carte("v71-167-76", "167-09", "complications", "Au bout du chemin", "unique", 
     "Stade",
     "La fibrose précède la cirrhose.",
     ("AFEF · Recommandations hépatites virales", "https://afef.asso.fr"), saisie=unique("+Le carcinome hépatocellulaire", "La stéatose simple", "L’hépatite fulminante", "Le portage inactif")))
+C(Carte("v71-167-77", "167-09", "complications", "Quand l’hépatite E s’installe", "unique", 2,
+    "Complication de l’hépatite E : chez qui peut-elle devenir chronique ?",
+    ["Chez le transplanté"],
+    ["Immunosuppresseurs", "Ribavirine"],
+    "Terrain",
+    "Chez la femme enceinte, elle peut être fulminante.",
+    ("AFEF · Recommandations hépatites virales", "https://afef.asso.fr"), saisie=unique("+Chez le transplanté", "Chez le nouveau-né", "Chez le sportif", "Chez le voyageur")))

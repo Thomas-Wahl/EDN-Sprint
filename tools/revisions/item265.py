@@ -911,3 +911,17 @@ C(Carte("v71-265-34", "265-10", "imagerie", "Sans attendre l’écho", "unique",
     "Examen",
     "La femme enceinte et l’enfant ont d’abord une échographie.",
     ("Comité lithiase de l’AFU 2022 · Recommandations sur la prise en charge des calculs ; SFMU-AFU, colique néphrétique de l’adulte", "https://www.urofrance.org"), saisie=unique("+Un scanner sans injection", "Un uroscanner avec temps tardif", "Une urographie intraveineuse", "Une IRM pelvienne")))
+C(Carte("v71-265-35", "265-14", "medicaments", "Des pierres qui fondent", "unique", 2,
+    "Prise en charge de la lithiase urinaire : qu’est-ce qui est dissous par alcalinisation ?",
+    ["Les calculs d’acide urique"],
+    ["pH > 6,5", "Radiotransparents"],
+    "Cible",
+    "Les autres types ne fondent pas.",
+    ("Comité lithiase de l’AFU 2022 · Recommandations sur la prise en charge des calculs ; SFMU-AFU, colique néphrétique de l’adulte", "https://www.urofrance.org"), saisie=unique("+Les calculs d’acide urique", "Les calculs de cystine seuls", "Les calculs d’oxalate", "Les calculs infectieux")))
+C(Carte("v71-265-36", "265-14", "medicaments", "Aider la descente", "unique", 2,
+    "Lithiase et tamsulosine : dans quel cas la prescrire ?",
+    ["Un calcul distal de 5-10 mm"],
+    ["Bas uretère", "Hors AMM"],
+    "Indication",
+    "Les plus petits passent seuls.",
+    ("Comité lithiase de l’AFU 2022 · Recommandations sur la prise en charge des calculs ; SFMU-AFU, colique néphrétique de l’adulte", "https://www.urofrance.org"), saisie=unique("+Un calcul distal de 5-10 mm", "Un calcul coralliforme", "Une colique avec fièvre", "Un calcul caliciel asymptomatique")))

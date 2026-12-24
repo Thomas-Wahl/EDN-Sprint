@@ -1609,3 +1609,10 @@ C(Carte("v71-224-57", "224-04", "signes", "Tranquille au cabinet, haute chez lui
     "Nom",
     "Son risque cardiovasculaire est proche de celui d’une HTA permanente.",
     ("ESC 2024 · Hypertension artérielle", "https://doi.org/10.1093/eurheartj/ehae178"), saisie=unique("+Une HTA masquée", "Une HTA blouse blanche", "Une HTA résistante", "Une HTA maligne")))
+C(Carte("v71-224-58", "224-04", "prises-en-charge", "Trop petit, trop haut", "unique", 1,
+    "Mesure correcte de la PA au cabinet : quel matériel choisir ?",
+    ["Brassard adapté au périmètre du bras"],
+    ["Obèse", "Surestimation"],
+    "Matériel",
+    "Trop étroit, il surestime la pression.",
+    ("ESC 2024 · Hypertension artérielle", "https://doi.org/10.1093/eurheartj/ehae178"), saisie=unique("+Brassard adapté au périmètre du bras", "Brassard unique pour tous", "Brassard de poignet", "Brassard par-dessus la manche")))

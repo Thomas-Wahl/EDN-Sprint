@@ -650,3 +650,10 @@ C(Carte("v71-097-20", "097-03", "imagerie", "À l’électromyogramme", "unique"
     "Résultat",
     "Le diagnostic reste d’abord clinique.",
     ("Collège des enseignants de neurologie (CEN) · Référentiel, item 97 Syndrome de Guillain-Barré", "https://www.cen-neurologie.fr"), saisie=unique("+Des vitesses de conduction ralenties", "Un décrément à la stimulation répétitive", "Un tracé myopathique", "Une fibrillation diffuse isolée")))
+C(Carte("v71-097-21", "097-07", "medicaments", "Filtrer plutôt que perfuser", "unique", 2,
+    "Syndrome de Guillain-Barré : quelle alternative aux immunoglobulines ?",
+    ["Les échanges plasmatiques"],
+    ["Efficacité égale", "Réanimation"],
+    "Alternative",
+    "Les corticoïdes sont inefficaces.",
+    ("Collège des enseignants de neurologie (CEN) · Référentiel, item 97 Syndrome de Guillain-Barré", "https://www.cen-neurologie.fr"), saisie=unique("+Les échanges plasmatiques", "Les corticoïdes", "Le méthotrexate", "La ciclosporine")))

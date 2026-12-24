@@ -1677,3 +1677,38 @@ C(Carte("v71-264-66", "264-16", "etiologies", "Deux artères trop étroites", "u
     "Cause",
     "Hypovolémie et AINS sont les autres causes.",
     ("KDIGO 2024 · Évaluation et prise en charge de la maladie rénale chronique", "https://doi.org/10.1016/j.kint.2023.10.018"), saisie=unique("+Une sténose artérielle rénale", "Une varice rénale", "Une dissection carotidienne", "Une artérite temporale")))
+C(Carte("v71-264-67", "264-12", "etiologies", "Des bulles partout", "unique", 1,
+    "Polykystose rénale : quel indice à l’échographie ?",
+    ["Gros reins kystiques et kystes hépatiques"],
+    ["Transmission dominante", "HTA précoce"],
+    "Indice",
+    "Un anévrysme cérébral est recherché dans certaines familles.",
+    ("Collège universitaire des enseignants de néphrologie · Référentiel", "https://cuen.fr"), saisie=unique("+Gros reins kystiques et kystes hépatiques", "Petits reins lisses et rate pleine", "Rein unique et calcul", "Reins normaux et ascite")))
+C(Carte("v71-264-68", "264-12", "etiologies", "Le rein, l’oreille et l’œil", "unique", 3,
+    "Néphropathie héréditaire avec surdité : quel signe oculaire associé ?",
+    ["Le lenticône antérieur"],
+    ["Collagène IV", "Hématurie"],
+    "Signe",
+    "C’est le syndrome d’Alport.",
+    ("Collège universitaire des enseignants de néphrologie · Référentiel", "https://cuen.fr"), saisie=unique("+Le lenticône antérieur", "Le ptérygion", "Le glaucome aigu", "Le chalazion")))
+C(Carte("v71-264-69", "264-12", "etiologies", "Il brûle des mains et des pieds", "unique", 3,
+    "Néphropathie héréditaire par déficit en alpha-galactosidase : quel indice clinique ?",
+    ["Angiokératomes et acroparesthésies"],
+    ["Lié à l’X", "Hypohidrose"],
+    "Indice",
+    "Une enzymothérapie substitutive existe.",
+    ("Collège universitaire des enseignants de néphrologie · Référentiel", "https://cuen.fr"), saisie=unique("+Angiokératomes et acroparesthésies", "Surdité et lenticône", "Kystes hépatiques", "Xanthomes et arc cornéen")))
+C(Carte("v71-264-70", "264-16", "prises-en-charge", "Vomissements et rein fragile", "unique", 1,
+    "Introduction d’un IEC dans la MRC : dans quel cas est-il suspendu ?",
+    ["En cas de gastro-entérite sévère"],
+    ["Déshydratation", "Jours de maladie"],
+    "Situation",
+    "On le reprend une fois l’hydratation rétablie.",
+    ("KDIGO 2024 · Évaluation et prise en charge de la maladie rénale chronique", "https://doi.org/10.1016/j.kint.2023.10.018"), saisie=unique("+En cas de gastro-entérite sévère", "En cas de rhinopharyngite", "En cas de migraine", "En cas d’entorse")))
+C(Carte("v71-264-71", "264-16", "biologie", "À chaque palier", "unique", 2,
+    "IEC dans l’IRC : quand contrôler créatinine et kaliémie ?",
+    ["Après chaque augmentation de dose"],
+    ["7 à 14 jours", "Titration"],
+    "Moment",
+    "Une hausse de créatinine jusqu’à 30 % est tolérée.",
+    ("KDIGO 2024 · Évaluation et prise en charge de la maladie rénale chronique", "https://doi.org/10.1016/j.kint.2023.10.018"), saisie=unique("+Après chaque augmentation de dose", "Une fois tous les cinq ans", "Seulement en cas de toux", "Avant chaque repas")))

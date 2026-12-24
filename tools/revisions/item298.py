@@ -1318,3 +1318,17 @@ C(Carte("v71-298-60", "298-01", "mecanismes", "La corde sans ganglion", "unique"
     "Raison",
     "La sus-glotte, très drainée, métastase au contraire tôt.",
     ("Collège français d’ORL et de chirurgie cervico-faciale · Référentiel", "https://www.orlfrance.org"), saisie=unique("+La glotte est pauvre en lymphatiques", "La glotte est trop vascularisée", "Le cartilage est poreux", "La glotte est innervée par le XII")))
+C(Carte("v71-298-61", "298-07", "signes", "Dix jours et c’est fini", "unique", 2,
+    "Ulcération linguale : quelle évolution est probablement bénigne ?",
+    ["Souple et guérie en 10 jours"],
+    ["Très douloureuse", "Halo rouge"],
+    "Évolution",
+    "Au-delà de trois semaines, on biopsie.",
+    ("Collège français d’ORL et de chirurgie cervico-faciale · Référentiel", "https://www.orlfrance.org"), saisie=unique("+Souple et guérie en 10 jours", "Indurée depuis 6 semaines", "Saignante au contact", "Bourgeonnante et indolore")))
+C(Carte("v71-298-62", "298-07", "signes", "La dent cassée d’en face", "unique", 2,
+    "Ulcération traumatique de la langue : quelle évolution écarte un carcinome ?",
+    ["Guérison après suppression de la cause"],
+    ["Dent cassée", "Prothèse mal ajustée"],
+    "Évolution",
+    "Sans guérison en deux à trois semaines, on biopsie.",
+    ("Collège français d’ORL et de chirurgie cervico-faciale · Référentiel", "https://www.orlfrance.org"), saisie=unique("+Guérison après suppression de la cause", "Douleur calmée par un antalgique", "Saignement à chaque brossage", "Extension vers le plancher")))

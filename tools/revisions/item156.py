@@ -1375,3 +1375,10 @@ C(Carte("v71-156-56", "156-05", "signes", "Le disque et ses voisins", "unique", 
     "Localisation",
     "On cherche une endocardite associée.",
     ("GPIP-SFP · Infections ostéo-articulaires de l’enfant", "https://gpip.sfpediatrie.com"), saisie=unique("+La spondylodiscite", "L’ostéomyélite du tibia proximal", "La sacro-iliite axiale", "L’ostéite du radius")))
+C(Carte("v71-156-57", "156-05", "etiologies", "Près du genou", "unique", 2,
+    "IOA, terrain de l’enfant : quelle localisation typique au membre inférieur ?",
+    ["Ostéomyélite du tibia proximal"],
+    ["Métaphyse fertile", "Voie hématogène"],
+    "Localisation",
+    "Le fémur distal est l’autre siège classique.",
+    ("GPIP-SFP · Infections ostéo-articulaires de l’enfant", "https://gpip.sfpediatrie.com"), saisie=unique("+Ostéomyélite du tibia proximal", "Ostéite du gros orteil", "Arthrite de cheville sur prothèse", "Ostéite du talon par escarre")))

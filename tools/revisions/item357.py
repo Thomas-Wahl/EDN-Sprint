@@ -1109,3 +1109,10 @@ C(Carte("v71-357-52", "357-11", "prises-en-charge", "Le ventre a déjà parlé",
     "Conduite",
     "Dans le doute, on demande une échographie.",
     ("Société française de chirurgie pédiatrique · Référentiel, péritonites et appendicite de l’enfant", "https://www.sfcp.fr"), saisie=unique("+Opérer sans attendre l’imagerie", "Opérer après une IRM", "Surveiller avec un scanner quotidien", "Attendre une échographie du lendemain")))
+C(Carte("v71-357-53", "357-06", "etiologies", "Né trop tôt, ventre ballonné", "unique", 2,
+    "Péritonite, contexte de prématuré : quelle cause évoquer ?",
+    ["L’entérocolite ulcéronécrosante"],
+    ["Pneumatose", "Selles sanglantes"],
+    "Cause",
+    "L’alimentation est arrêtée dès la suspicion.",
+    ("Société française de chirurgie pédiatrique · Référentiel, péritonites et appendicite de l’enfant", "https://www.sfcp.fr"), saisie=unique("+L’entérocolite ulcéronécrosante", "L’appendicite", "Le diverticule de Meckel", "La maladie de Crohn")))

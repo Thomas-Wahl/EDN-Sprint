@@ -1313,3 +1313,17 @@ C(Carte("v71-355-52", "355-06", "etiologies", "Le petit prématuré ballonné", 
     "Cause",
     "Une pneumopéritoine impose la chirurgie.",
     ("Collège national des pédiatres universitaires · Référentiel de pédiatrie", "https://www.cnpu.fr"), saisie=unique("+Une entérocolite ulcéronécrosante", "Un polype juvénile", "Une fissure", "Un purpura rhumatoïde")))
+C(Carte("v71-355-53", "355-04", "etiologies", "Avalé, pas digestif", "unique", 2,
+    "Hémorragie digestive apparente : quelle fausse piste éliminer dans la gorge ?",
+    ["Un saignement ORL dégluti"],
+    ["Épistaxis", "Mouchage"],
+    "Diagnostic différentiel",
+    "On inspecte le nez et l’oropharynx.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 355", "https://www.snfge.org/content/referentiel-cdu-hge"), saisie=unique("+Un saignement ORL dégluti", "Une angine virale", "Un reflux acide", "Une mycose buccale")))
+C(Carte("v71-355-54", "355-06", "etiologies", "Des accès qui reviennent", "unique", 2,
+    "Rectorragie de l’enfant par invagination : quel tableau typique ?",
+    ["Pleurs et selles gelée de groseille"],
+    ["Accès paroxystiques", "Pâleur"],
+    "Tableau",
+    "Le sang est un signe tardif.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie", "https://www.cnpu.fr"), saisie=unique("+Pleurs et selles gelée de groseille", "Constipation et sang sur la selle", "Prurit et glaires", "Fièvre et diarrhée verte")))

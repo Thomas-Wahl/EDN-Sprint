@@ -1513,3 +1513,10 @@ C(Carte("v71-075-50", "075-26", "signes", "Pas assez de nicotine", "unique", 2,
     "Symptôme",
     "On augmente la dose ou on ajoute une forme orale.",
     ("HAS 2014 · Arrêt de la consommation de tabac : du dépistage au maintien de l’abstinence", "https://www.has-sante.fr/jcms/c_1718021/fr/arret-de-la-consommation-de-tabac-du-depistage-individuel-au-maintien-de-l-abstinence-en-premier-recours"), saisie=unique("+Une envie de fumer persistante", "Une diarrhée", "Des palpitations", "Des vomissements")))
+C(Carte("v71-075-51", "075-28", "prises-en-charge", "Après l’hôpital, ça continue", "unique", 1,
+    "Fumeur hospitalisé pour infarctus : quelle structure poursuit l’accompagnement ?",
+    ["La réadaptation cardiaque"],
+    ["Effort encadré", "Éducation"],
+    "Structure",
+    "Les substituts nicotiniques sont possibles dès l’hospitalisation.",
+    ("HAS 2014 · Arrêt de la consommation de tabac : du dépistage au maintien de l’abstinence", "https://www.has-sante.fr/jcms/c_1718021/fr/arret-de-la-consommation-de-tabac-du-depistage-individuel-au-maintien-de-l-abstinence-en-premier-recours"), saisie=unique("+La réadaptation cardiaque", "La cure thermale", "Le centre de dialyse", "La maison de retraite")))

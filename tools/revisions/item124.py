@@ -792,3 +792,17 @@ C(Carte("v71-124-21", "124-01", "sante-publique", "Un an après le dernier tampo
     "Fin",
     "Elle débute avec les premières irrégularités.",
     ("CNGOF-GEMVi 2021 · Recommandations pour la pratique clinique : prise en charge de la femme ménopausée", "https://www.cngof.fr"), saisie=unique("+12 mois après les dernières règles", "Le jour des dernières règles", "6 semaines après les règles", "5 ans après la ménopause")))
+C(Carte("v71-124-22", "124-18", "medicaments", "Le traitement du cancer explique tout", "unique", 2,
+    "DALA : quelle cause iatrogène éliminer avant ?",
+    ["Un analogue de la GnRH"],
+    ["Cancer de la prostate", "Castration chimique"],
+    "Cause",
+    "Un SAOS peut aussi abaisser la testostérone.",
+    ("Collège des enseignants d’endocrinologie (CEEDMM) · Référentiel, item 124 ; SFE-AFU, déficit androgénique lié à l’âge", "https://www.sfendocrino.org"), saisie=unique("+Un analogue de la GnRH", "Un antihistaminique", "Un vaccin", "Un collyre bêtabloquant")))
+C(Carte("v71-124-23", "124-18", "biologie", "Tôt et sans petit-déjeuner", "unique", 1,
+    "Testostérone de l’homme âgé : quelles conditions de prélèvement ?",
+    ["Dosage matinal à jeun"],
+    ["Entre 8 h et 11 h", "À répéter"],
+    "Conditions",
+    "L’interprétation tient compte de la SHBG.",
+    ("Collège des enseignants d’endocrinologie (CEEDMM) · Référentiel, item 124 ; SFE-AFU, déficit androgénique lié à l’âge", "https://www.sfendocrino.org"), saisie=unique("+Dosage matinal à jeun", "Dosage vespéral après repas", "Dosage après un effort", "Dosage à toute heure")))

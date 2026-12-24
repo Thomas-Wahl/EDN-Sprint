@@ -2021,3 +2021,10 @@ C(Carte("v71-348-80", "348-05", "signes", "Un greffon ou un rein seul", "unique"
     "Terrain",
     "Le rein unique est l’autre terrain à signaler.",
     ("KDIGO · Acute Kidney Injury (2012)", "https://kdigo.org/guidelines/acute-kidney-injury/"), saisie=unique("+Un patient transplanté", "Un patient myope", "Un patient allergique", "Un patient sportif")))
+C(Carte("v71-348-81", "348-20", "complications", "Le frottement qui dialyse", "unique", 2,
+    "IRA : quelle atteinte du cœur fait dialyser en urgence ?",
+    ["La péricardite urémique"],
+    ["Frottement", "Risque de tamponnade"],
+    "Atteinte",
+    "On évite l’héparine pendant ces séances.",
+    ("KDIGO · Acute Kidney Injury (2012)", "https://kdigo.org/guidelines/acute-kidney-injury/"), saisie=unique("+La péricardite urémique", "L’endocardite infectieuse", "Le rétrécissement aortique", "La fibrillation atriale")))

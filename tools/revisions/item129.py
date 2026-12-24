@@ -1166,3 +1166,24 @@ C(Carte("v71-129-44", "129-05", "etiologies", "Le tiroir jamais réparé", "uniq
     "Lésion",
     "Le ménisque souffre ensuite.",
     ("Collège français des enseignants en rhumatologie (COFER) · Item 129, arthrose", "https://www.rhumatologie.asso.fr"), saisie=unique("+La rupture ligamentaire", "L’entorse bénigne", "La tendinite rotulienne", "La contracture")))
+C(Carte("v71-129-45", "129-13", "imagerie", "Des becs sur les bords", "unique", 1,
+    "Arthrose des IPD à la radiographie : quel signe osseux périphérique ?",
+    ["Des ostéophytes marginaux"],
+    ["Nodosités", "Pincement"],
+    "Signe",
+    "Une condensation sous-chondrale s’y associe.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Item 129, arthrose", "https://www.rhumatologie.asso.fr"), saisie=unique("+Des ostéophytes marginaux", "Des érosions marginales", "Des lacunes à l’emporte-pièce", "Des calcifications vasculaires")))
+C(Carte("v71-129-46", "129-13", "imagerie", "La base du pouce glisse", "unique", 2,
+    "Rhizarthrose évoluée à la radiographie : quel déplacement ?",
+    ["Une subluxation trapézométacarpienne"],
+    ["Pouce en Z", "Pince douloureuse"],
+    "Déplacement",
+    "Les métacarpophalangiennes sont en général épargnées.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Item 129, arthrose", "https://www.rhumatologie.asso.fr"), saisie=unique("+Une subluxation trapézométacarpienne", "Une luxation du lunatum", "Une ascension du scaphoïde", "Un recul du triquetrum")))
+C(Carte("v71-129-47", "129-05", "etiologies", "Trente ans de rugby", "unique", 1,
+    "Arthrose : quel loisir est un facteur local ?",
+    ["Le sport intensif"],
+    ["Microtraumatismes", "Genou"],
+    "Facteur",
+    "Une activité modérée est au contraire bénéfique.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Item 129, arthrose", "https://www.rhumatologie.asso.fr"), saisie=unique("+Le sport intensif", "La lecture", "La natation douce", "Le jardinage occasionnel")))

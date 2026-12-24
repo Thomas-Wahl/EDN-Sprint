@@ -2487,3 +2487,24 @@ C(Carte("v71-335-102", "335-03", "imagerie", "D’une oreille à l’autre", "un
     "Examen",
     "Le scanner précise les fractures complexes.",
     ("R2C · Item 335, traumatisme maxillo-facial et oculaire", "https://www.s-ecn.com/sites/default/files/ITEM-R2C%20335%20-%20TRAUMATISME%20MAXILLO-FACIAL%20ET%20OCULAIRE%20-V2.pdf"), saisie=unique("+Un panoramique dentaire", "Une IRM", "Une échographie", "Un transit")))
+C(Carte("v71-335-103", "335-26", "signes", "Le visage enfoncé", "unique", 2,
+    "Fracture de Le Fort : quel signe voit-on de profil ?",
+    ["Un recul du massif facial"],
+    ["Allongement du visage", "Trouble occlusal"],
+    "Signe",
+    "La mobilité du maxillaire confirme la disjonction.",
+    ("Collège de chirurgie maxillo-faciale et stomatologie · Référentiel", "https://www.sfscmfco.fr"), saisie=unique("+Un recul du massif facial", "Un menton proéminent", "Un nez busqué", "Un cou tuméfié")))
+C(Carte("v71-335-104", "335-03", "imagerie", "Le crâne qui tourne à l’écran", "unique", 1,
+    "Traumatisme facial : quelle imagerie aide le chirurgien à planifier ?",
+    ["Les reconstructions 3D"],
+    ["Scanner", "Déplacements osseux"],
+    "Imagerie",
+    "Le panoramique dentaire explore surtout la mandibule.",
+    ("R2C · Item 335, traumatisme maxillo-facial et oculaire", "https://www.s-ecn.com/sites/default/files/ITEM-R2C%20335%20-%20TRAUMATISME%20MAXILLO-FACIAL%20ET%20OCULAIRE%20-V2.pdf"), saisie=unique("+Les reconstructions 3D", "Les clichés de face seuls", "Les échographies répétées", "Les scintigraphies")))
+C(Carte("v71-335-105", "335-22", "signes", "Un muscle pris au piège", "unique", 1,
+    "Fracture en trappe de l’orbite chez l’enfant : quel signe oculomoteur ?",
+    ["Limitation de l’élévation du regard"],
+    ["Droit inférieur coincé", "Diplopie"],
+    "Signe",
+    "Vomissements et bradycardie signent l’urgence.",
+    ("Collège de chirurgie maxillo-faciale et stomatologie · Référentiel", "https://www.sfscmfco.fr"), saisie=unique("+Limitation de l’élévation du regard", "Ptosis bilatéral", "Nystagmus vertical", "Convergence excessive")))

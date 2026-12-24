@@ -1579,3 +1579,17 @@ C(Carte("v71-084-74", "084-09", "signes", "Il ne sent rien", "unique", 1,
     "Raison",
     "Les lésions du nerf optique sont définitives.",
     ("HAS · Glaucome primitif à angle ouvert, dépistage", "https://www.has-sante.fr"), saisie=unique("+Une maladie longtemps silencieuse", "Une maladie très douloureuse", "Une maladie contagieuse", "Une maladie vite réversible")))
+C(Carte("v71-084-75", "084-06", "signes", "Il ne s’en rend pas compte", "unique", 2,
+    "Glaucome primitif à angle ouvert : pourquoi le patient ne se plaint-il pas ?",
+    ["Vision centrale longtemps conservée"],
+    ["Lit sans peine", "Champ rétréci"],
+    "Raison",
+    "Le dépistage repose donc sur la papille et la PIO.",
+    ("European Glaucoma Society · Terminology and Guidelines (5e éd., 2020)", "https://doi.org/10.1136/bjophthalmol-2021-egsguidelines"), saisie=unique("+Vision centrale longtemps conservée", "Douleur masquée par le collyre", "Pression toujours basse", "Cristallin transparent")))
+C(Carte("v71-084-76", "084-06", "imagerie", "Le nerf se creuse", "unique", 1,
+    "Glaucome : quelle anomalie structurale au fond d’œil ?",
+    ["Une excavation papillaire élargie"],
+    ["Rapport cup/disc", "Anneau aminci"],
+    "Anomalie",
+    "Les déficits du champ visuel sont, eux, fonctionnels.",
+    ("European Glaucoma Society · Terminology and Guidelines (5e éd., 2020)", "https://doi.org/10.1136/bjophthalmol-2021-egsguidelines"), saisie=unique("+Une excavation papillaire élargie", "Un scotome arciforme", "Un ressaut nasal", "Un déficit fasciculaire")))

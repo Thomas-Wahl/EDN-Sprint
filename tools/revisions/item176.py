@@ -1515,3 +1515,31 @@ C(Carte("v71-176-57", "176-05", "germes", "La salle à manger de la maison de re
     "Virus",
     "Le savon est plus efficace que le gel hydroalcoolique.",
     ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Le norovirus", "Le rotavirus", "Le virus de la grippe", "L’adénovirus respiratoire")))
+C(Carte("v71-176-58", "176-01", "seuils", "Entre l’aigu et le chronique", "unique", 2,
+    "Diarrhée persistante : quelle durée la définit ?",
+    ["Entre 14 et 30 jours"],
+    ["Après l’aiguë", "Avant la chronique"],
+    "Durée",
+    "Au-delà de quatre semaines, elle devient chronique.",
+    ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Entre 14 et 30 jours", "Entre 3 et 7 jours", "Entre 2 et 6 mois", "Entre 24 et 72 heures")))
+C(Carte("v71-176-59", "176-01", "signes", "Pas seulement compter", "unique", 1,
+    "Durée et aspect d’une diarrhée : quel critère compte autant que la fréquence ?",
+    ["La consistance"],
+    ["Molle", "Liquide"],
+    "Critère",
+    "Trois selles moulées par jour ne font pas une diarrhée.",
+    ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+La consistance", "La couleur", "L’odeur", "L’horaire")))
+C(Carte("v71-176-60", "176-15", "sante-publique", "Déclarer sans attendre", "unique", 1,
+    "Toxi-infection alimentaire collective : quelle preuve n’est pas requise avant déclaration ?",
+    ["Une confirmation microbiologique"],
+    ["Coproculture en cours", "ARS"],
+    "Preuve",
+    "Deux cas groupés suffisent.",
+    ("Santé publique France · Toxi-infections alimentaires collectives", "https://www.santepubliquefrance.fr"), saisie=unique("+Une confirmation microbiologique", "Un tableau semblable", "Un repas commun", "Deux malades au moins")))
+C(Carte("v71-176-61", "176-15", "sante-publique", "Dans le frigo de la cantine", "unique", 1,
+    "Toxi-infection alimentaire collective : que garde la cuisine pour l’enquête ?",
+    ["Des repas témoins"],
+    ["5 jours", "Froid positif"],
+    "Élément",
+    "Ils servent à identifier l’aliment responsable.",
+    ("Santé publique France · Toxi-infections alimentaires collectives", "https://www.santepubliquefrance.fr"), saisie=unique("+Des repas témoins", "Des factures d’eau", "Des photos du personnel", "Des gants usagés")))

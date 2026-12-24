@@ -575,3 +575,31 @@ C(Carte("v71-029-24", "029-02", "germes", "La saison des mises bas", "unique", 2
     "Zoonose",
     "On évite les étables au moment des mises bas.",
     ("INRS · Grossesse, maternité et travail (ED 6375) ; Code du travail, articles D4152-1 à D4152-12 et L1225-1 à L1225-16", "https://www.inrs.fr"), saisie=unique("+Fièvre Q", "Maladie de Lyme", "Tularémie", "Pasteurellose")))
+C(Carte("v71-029-25", "029-01", "complications", "Trop petit à la naissance", "unique", 1,
+    "Exposition professionnelle et grossesse : quel effet sur le poids fœtal ?",
+    ["Un retard de croissance intra-utérin"],
+    ["Station debout", "Solvants"],
+    "Effet",
+    "La fausse couche et la prématurité sont d’autres effets.",
+    ("Collège des enseignants hospitalo-universitaires de médecine et santé au travail · Référentiel, item 29", "https://www.chu-rouen.fr/sante-travail"), saisie=unique("+Un retard de croissance intra-utérin", "Une macrosomie", "Un hydramnios", "Une post-maturité")))
+C(Carte("v71-029-26", "029-01", "sante-publique", "Déjà trop tard à huit semaines", "unique", 2,
+    "Prévention des risques au travail : quelle est la règle ?",
+    ["Elle commence avant la grossesse"],
+    ["Consultation préconceptionnelle", "Organogenèse"],
+    "Règle",
+    "L’exposition des premières semaines passe souvent inaperçue.",
+    ("Collège des enseignants hospitalo-universitaires de médecine et santé au travail · Référentiel, item 29", "https://www.chu-rouen.fr/sante-travail"), saisie=unique("+Elle commence avant la grossesse", "Elle commence au congé maternité", "Elle commence à la première échographie", "Elle commence au sixième mois")))
+C(Carte("v71-029-27", "029-01", "etiologies", "Le badge du radiologue", "unique", 2,
+    "Grossesse : quel agent physique professionnel cause des malformations ?",
+    ["Rayonnements ionisants à forte dose"],
+    ["Dosimètre", "Scopie"],
+    "Agent",
+    "La dose au fœtus doit rester sous 1 mSv.",
+    ("Collège des enseignants hospitalo-universitaires de médecine et santé au travail · Référentiel, item 29", "https://www.chu-rouen.fr/sante-travail"), saisie=unique("+Rayonnements ionisants à forte dose", "Le bruit modéré", "La lumière bleue", "Les ultrasons diagnostiques")))
+C(Carte("v71-029-28", "029-01", "sante-publique", "Lui dire, ou pas encore ?", "unique", 1,
+    "Risques au travail pendant la grossesse : la déclaration à l’employeur est-elle exigée ?",
+    ["Non, ce n’est pas obligatoire"],
+    ["Protection dès l’annonce", "Médecin du travail tenu au secret"],
+    "Réponse",
+    "L’annoncer tôt permet pourtant d’adapter le poste.",
+    ("Collège des enseignants hospitalo-universitaires de médecine et santé au travail · Référentiel, item 29", "https://www.chu-rouen.fr/sante-travail"), saisie=unique("+Non, ce n’est pas obligatoire", "Oui, sous huit jours", "Oui, avant dix semaines", "Oui, par lettre recommandée")))

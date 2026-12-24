@@ -1833,3 +1833,24 @@ C(Carte("v71-104-78", "104-19", "sante-publique", "Que dire à la patiente", "un
     "Risque",
     "Le risque dépasse la moitié si l’IRM montre déjà des lésions.",
     ("Collège des ophtalmologistes universitaires · Neuropathie optique", "https://www.sfo-online.fr"), saisie=unique("+Faible", "Quasi certain", "Majeur dès un an", "Identique en cas d’IRM anormale")))
+C(Carte("v71-104-79", "104-12", "complications", "Une vessie qui ne se vide pas", "unique", 1,
+    "SEP évoluée : quelle complication vésicale ?",
+    ["Une rétention urinaire"],
+    ["Résidu post-mictionnel", "Autosondages"],
+    "Complication",
+    "Les infections urinaires en sont souvent la conséquence.",
+    ("HAS · Guide ALD sclérose en plaques", "https://www.has-sante.fr"), saisie=unique("+Une rétention urinaire", "Une tumeur de vessie", "Une fistule", "Une lithiase rénale coralliforme")))
+C(Carte("v71-104-80", "104-16", "signes", "L’autre œil bat", "unique", 2,
+    "Ophtalmoplégie internucléaire : que fait l’œil abducteur ?",
+    ["Il présente un nystagmus"],
+    ["Côté du regard", "Adduction absente en face"],
+    "Signe",
+    "La convergence est en général conservée.",
+    ("Collège des enseignants de neurologie · Sclérose en plaques", "https://www.cen-neurologie.fr"), saisie=unique("+Il présente un nystagmus", "Il reste immobile", "Il dévie en bas", "Il se ferme")))
+C(Carte("v71-104-81", "104-16", "signes", "Des yeux qui dansent", "unique", 2,
+    "Atteintes oculaires de la SEP : que peut traduire un nystagmus ?",
+    ["Une atteinte cérébelleuse"],
+    ["Ataxie", "Voix scandée"],
+    "Origine",
+    "Une paralysie du VI peut aussi révéler la maladie.",
+    ("Collège des enseignants de neurologie · Sclérose en plaques", "https://www.cen-neurologie.fr"), saisie=unique("+Une atteinte cérébelleuse", "Une atteinte rétinienne", "Une cataracte débutante", "Une atteinte corticale occipitale")))

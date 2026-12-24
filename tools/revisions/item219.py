@@ -1187,3 +1187,24 @@ C(Carte("v71-219-43", "219-16", "prises-en-charge", "Un accord signé pour l’A
     "Formalité",
     "On le demande si la saturation dépasse 45 %.",
     ("HAS · Prise en charge de l’hémochromatose liée au gène HFE, 2005", "https://www.has-sante.fr"), saisie=unique("+Un consentement écrit", "Une autorisation du juge", "Un jeûne de trois jours", "Un avis de l’ARS")))
+C(Carte("v71-219-44", "219-18", "medicaments", "Annoncer la couleur", "unique", 1,
+    "Traitement de la carence martiale : quel effet banal annoncer ?",
+    ["Des selles noires"],
+    ["Sans gravité", "Comprimés de fer"],
+    "Effet",
+    "Cela ne traduit pas un méléna.",
+    ("Collège français des enseignants d’hématologie · Référentiel, item 219", "https://www.sfh.hematologie.net"), saisie=unique("+Des selles noires", "Des urines rouges", "Une peau jaune", "Une salive verte")))
+C(Carte("v71-219-45", "219-18", "medicaments", "Le comprimé ne passe pas", "unique", 2,
+    "Fer intraveineux : quelle indication après des troubles digestifs répétés ?",
+    ["L’intolérance au fer oral"],
+    ["Nausées", "Observance impossible"],
+    "Indication",
+    "La malabsorption est l’autre grande indication.",
+    ("Collège français des enseignants d’hématologie · Référentiel, item 219", "https://www.sfh.hematologie.net"), saisie=unique("+L’intolérance au fer oral", "La ferritine à 80 µg/L", "La grossesse débutante", "La polyglobulie")))
+C(Carte("v71-219-46", "219-18", "medicaments", "Ni thé ni café", "unique", 2,
+    "Modalités de prise du fer oral : comment le placer dans la journée ?",
+    ["À distance des repas"],
+    ["Estomac vide", "Absorption meilleure"],
+    "Moment",
+    "La prise un jour sur deux améliore aussi l’absorption.",
+    ("Collège français des enseignants d’hématologie · Référentiel, item 219", "https://www.sfh.hematologie.net"), saisie=unique("+À distance des repas", "Pendant le dîner", "Avec le thé du matin", "Juste après le fromage")))

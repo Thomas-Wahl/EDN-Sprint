@@ -2056,3 +2056,24 @@ C(Carte("v71-279-105", "279-02", "etiologies", "Encore et toujours elle", "uniqu
     "Part",
     "Le surpoids associé accélère la fibrose.",
     ("AFEF · Recommandations et données sur les maladies du foie", "https://afef.asso.fr"), saisie=unique("+La majorité, environ 60 %", "Une minorité, environ 5 %", "Le quart, environ 25 %", "La totalité")))
+C(Carte("v71-279-106", "279-06", "biologie", "Quand les chiffres se contredisent", "unique", 3,
+    "Diagnostic d’une cirrhose compensée : quand discuter la biopsie ?",
+    ["En cas de discordance"],
+    ["Tests non invasifs", "Cause incertaine"],
+    "Situation",
+    "Les tests non invasifs suffisent dans la majorité des cas.",
+    ("Baveno VII · Hypertension portale", "https://doi.org/10.1016/j.jhep.2021.12.022"), saisie=unique("+En cas de discordance", "En première intention", "Avant toute échographie", "Une fois par an")))
+C(Carte("v71-279-107", "279-06", "biologie", "La rate les retient", "unique", 2,
+    "Cirrhose compensée : quelle anomalie de la numération la fait suspecter ?",
+    ["Des plaquettes basses"],
+    ["Hypersplénisme", "Hypertension portale"],
+    "Anomalie",
+    "Moins de 150 G/L doit faire chercher une fibrose.",
+    ("Baveno VII · Hypertension portale", "https://doi.org/10.1016/j.jhep.2021.12.022"), saisie=unique("+Des plaquettes basses", "Des éosinophiles élevés", "Des blastes", "Une polyglobulie")))
+C(Carte("v71-279-108", "279-12", "prises-en-charge", "Ne pas l’affamer", "unique", 2,
+    "Prévention de l’encéphalopathie hépatique : quel régime est une erreur ?",
+    ["Une restriction protidique stricte"],
+    ["Dénutrition", "Sarcopénie"],
+    "Erreur",
+    "On lutte plutôt contre la constipation.",
+    ("EASL 2018 · Cirrhose décompensée", "https://doi.org/10.1016/j.jhep.2018.03.024"), saisie=unique("+Une restriction protidique stricte", "Un régime fractionné", "Une collation du soir", "Un régime riche en fibres")))

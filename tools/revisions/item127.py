@@ -507,3 +507,10 @@ C(Carte("v71-127-21", "127-07", "imagerie", "La vessie paresseuse", "unique", 3,
     "Examen",
     "Il distingue l’hypoactivité vésicale de l’obstruction.",
     ("AFU · Recommandations du CTMH sur la prise en charge de l’HBP (2023)", "https://www.urofrance.org"), saisie=unique("+Un bilan urodynamique", "Un test de Whitaker", "Un uroscanner", "Un PSA libre")))
+C(Carte("v71-127-22", "127-01", "complications", "Des pierres dans la réserve", "unique", 2,
+    "HBP : quelle complication évolutive se voit à l’échographie comme un calcul ?",
+    ["Une lithiase vésicale"],
+    ["Stase", "Mictions interrompues"],
+    "Complication",
+    "C’est une indication opératoire.",
+    ("Collège français des urologues · Référentiel, item 127 Hypertrophie bénigne de la prostate", "https://www.urofrance.org"), saisie=unique("+Une lithiase vésicale", "Une varicocèle", "Une hydrocèle", "Un kyste rénal")))

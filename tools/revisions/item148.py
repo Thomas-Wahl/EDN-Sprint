@@ -1512,3 +1512,24 @@ C(Carte("v71-148-60", "148-01", "complications", "Le sinus près du cerveau", "u
     "Localisation",
     "Elle s’hospitalise souvent.",
     ("Collège français d’ORL · Rhinosinusites", "https://www.orlfrance.org"), saisie=unique("+La sphénoïdite", "L’ethmoïdite antérieure", "La sinusite maxillaire", "La mastoïdite")))
+C(Carte("v71-148-61", "148-09", "medicaments", "La paupière du matin", "unique", 2,
+    "Ethmoïdite aiguë non compliquée de l’enfant : quel antibiotique ?",
+    ["L’amoxicilline-acide clavulanique"],
+    ["Per os", "Réévaluation à 48 h"],
+    "Antibiotique",
+    "Une forme sévère impose l’hospitalisation et la voie veineuse.",
+    ("SPILF-SFP-GPIP · Infections respiratoires hautes (2021)", "https://www.infectiologie.com"), saisie=unique("+L’amoxicilline-acide clavulanique", "La doxycycline", "La gentamicine", "Le métronidazole seul")))
+C(Carte("v71-148-62", "148-09", "complications", "Devant ou derrière le septum ?", "unique", 2,
+    "Complication orbitaire avec paupière gonflée sans exophtalmie : quel stade ?",
+    ["Une cellulite préseptale"],
+    ["Vision normale", "Oculomotricité normale"],
+    "Stade",
+    "Une exophtalmie ferait passer au stade suivant.",
+    ("SPILF-SFP-GPIP · Infections respiratoires hautes (2021)", "https://www.infectiologie.com"), saisie=unique("+Une cellulite préseptale", "Un abcès intraconique", "Une thrombophlébite caverneuse", "Une cellulite orbitaire")))
+C(Carte("v71-148-63", "148-13", "signes", "Le cou raide", "unique", 1,
+    "Sinusite aiguë : quel signe d’alerte fait craindre une méningite ?",
+    ["Une raideur de nuque"],
+    ["Photophobie", "Vomissements"],
+    "Signe",
+    "Une céphalée intense doit aussi alerter.",
+    ("Collège français d’ORL · Rhinosinusites", "https://www.orlfrance.org"), saisie=unique("+Une raideur de nuque", "Une narine bouchée", "Une voix nasonnée", "Une dent sensible")))

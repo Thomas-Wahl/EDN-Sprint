@@ -2063,3 +2063,17 @@ C(Carte("v71-232-100", "232-05", "imagerie", "Une demi-minute", "unique", 2,
     "Durée",
     "Le médecin doit relire le tracé.",
     ("ESC 2024 · Fibrillation atriale", "https://doi.org/10.1093/eurheartj/ehae176"), saisie=unique("+Un tracé de 30 secondes", "Un tracé de 3 minutes", "Un tracé de 24 heures", "Un tracé de 3 secondes")))
+C(Carte("v71-232-101", "232-02", "mecanismes", "D’où part l’étincelle", "unique", 2,
+    "Fibrillation atriale : que contiennent les veines pulmonaires ?",
+    ["Des foyers déclencheurs"],
+    ["Extrasystoles", "Cible de l’ablation"],
+    "Contenu",
+    "Isoler ces veines est le principe de l’ablation.",
+    ("ESC 2024 · Fibrillation atriale", "https://doi.org/10.1093/eurheartj/ehae176"), saisie=unique("+Des foyers déclencheurs", "Des valves calcifiées", "Des thrombus anciens", "Des nœuds sinusaux")))
+C(Carte("v71-232-102", "232-02", "mecanismes", "Un cercle vicieux", "unique", 3,
+    "FA : pourquoi un épisode prépare-t-il le suivant ?",
+    ["Un remodelage qui entretient l’arythmie"],
+    ["Atrium dilaté", "Fibrose"],
+    "Mécanisme",
+    "Plus la FA dure, plus le retour en rythme sinusal est difficile.",
+    ("ESC 2024 · Fibrillation atriale", "https://doi.org/10.1093/eurheartj/ehae176"), saisie=unique("+Un remodelage qui entretient l’arythmie", "Une allergie au potassium", "Une infection silencieuse", "Une fatigue du nœud AV")))

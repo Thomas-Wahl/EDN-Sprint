@@ -1066,3 +1066,24 @@ C(Carte("v71-296-39", "296-09", "prises-en-charge", "Visiteurs masqués, fleurs 
     "Isolement",
     "Il protège le patient de son entourage.",
     ("IDSA · Clinical practice guideline for the use of antimicrobial agents in neutropenic patients with cancer, Clin Infect Dis 2011", "https://doi.org/10.1093/cid/cir073"), saisie=unique("+Protecteur", "Contact", "Septique", "Gouttelettes")))
+C(Carte("v71-296-40", "296-04", "signes", "La gorge sans pus", "unique", 1,
+    "Agranulocytose : quel signe infectieux dans la gorge ?",
+    ["Une angine ulcéro-nécrotique"],
+    ["Pas de pus", "Clozapine"],
+    "Signe",
+    "Toute angine sous médicament à risque impose une NFS.",
+    ("Société française d’hématologie · Référentiel d’hématologie, item 296", "https://sfh.hematologie.net"), saisie=unique("+Une angine ulcéro-nécrotique", "Une angine vésiculeuse", "Un purpura du voile", "Une amygdale unique")))
+C(Carte("v71-296-41", "296-04", "complications", "Tout va très vite", "unique", 2,
+    "Infection d’un patient agranulocytaire : quelle évolution redouter en quelques heures ?",
+    ["Un choc septique"],
+    ["Antibiotique dans l’heure", "Fièvre seule"],
+    "Évolution",
+    "L’absence de pus ne rassure pas.",
+    ("Société française d’hématologie · Référentiel d’hématologie, item 296", "https://sfh.hematologie.net"), saisie=unique("+Un choc septique", "Une guérison spontanée", "Une allergie", "Une thrombose porte")))
+C(Carte("v71-296-42", "296-04", "germes", "Venus de la peau", "unique", 2,
+    "Agranulocytose fébrile sur cathéter : quelles bactéries en cause ?",
+    ["Des cocci à Gram positif"],
+    ["Staphylocoques", "Rougeur du tunnel"],
+    "Bactéries",
+    "Les bacilles à Gram négatif viennent surtout du tube digestif.",
+    ("Société française d’hématologie · Référentiel d’hématologie, item 296", "https://sfh.hematologie.net"), saisie=unique("+Des cocci à Gram positif", "Des spirochètes", "Des bacilles acido-alcoolo-résistants", "Des mycoplasmes")))

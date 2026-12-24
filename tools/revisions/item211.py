@@ -892,3 +892,17 @@ C(Carte("v71-211-32", "211-04", "biologie", "Le lavage raconte", "unique", 2,
     "Cellules",
     "Une pneumopathie d’hypersensibilité montre plutôt des CD8.",
     ("HAS · PNDS sarcoïdose, 2019", "https://www.has-sante.fr"), saisie=unique("+Lymphocytes CD4", "Neutrophiles", "Éosinophiles", "Mastocytes")))
+C(Carte("v71-211-33", "211-10", "biologie", "Normale, et alors ?", "unique", 2,
+    "Sarcoïdose : quel dosage peut être normal malgré la maladie ?",
+    ["L’enzyme de conversion"],
+    ["Peu sensible", "Peu spécifique"],
+    "Dosage",
+    "Le diagnostic repose sur l’histologie.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 211, sarcoïdose", "https://cep.splf.fr"), saisie=unique("+L’enzyme de conversion", "La troponine", "L’hémoglobine glyquée", "Le PSA")))
+C(Carte("v71-211-34", "211-10", "mecanismes", "Le soleil lui réussit mal", "unique", 3,
+    "Sarcoïdose et hypercalcémie : que produisent les granulomes ?",
+    ["Du calcitriol"],
+    ["1-alpha-hydroxylase", "Exposition solaire"],
+    "Substance",
+    "Vitamine D et soleil sont donc déconseillés.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 211, sarcoïdose", "https://cep.splf.fr"), saisie=unique("+Du calcitriol", "De la calcitonine", "De la PTH", "De la rénine")))

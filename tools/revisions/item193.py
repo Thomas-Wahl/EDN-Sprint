@@ -695,3 +695,10 @@ C(Carte("v71-193-26", "193-08", "biologie", "Trois virus à éliminer", "unique"
     "Examens",
     "Des hémocultures éliminent une endocardite qui peut tout mimer.",
     ("Collège des enseignants de médecine interne (CEMI) · Référentiel, item 193 Vascularites systémiques", "https://www.snfmi.org"), saisie=unique("+Sérologies VHB, VHC et VIH", "Sérologies VHA, VHE et rubéole", "Sérologies grippe et VRS", "Sérologies rougeole et oreillons")))
+C(Carte("v71-193-27", "193-04", "signes", "Le pied violet, le pouls présent", "unique", 2,
+    "Emboles de cholestérol : quel signe aux pieds ?",
+    ["Des orteils pourpres"],
+    ["Pouls conservés", "Après artériographie"],
+    "Signe",
+    "L’éosinophilie et l’insuffisance rénale complètent le tableau.",
+    ("Collège des enseignants de médecine interne (CEMI) · Référentiel, item 193 Vascularites systémiques", "https://www.snfmi.org"), saisie=unique("+Des orteils pourpres", "Des ongles striés", "Des œdèmes blancs", "Des mycoses interdigitales")))

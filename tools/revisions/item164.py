@@ -958,3 +958,24 @@ C(Carte("v71-164-34", "164-09", "signes", "Un masque autour des lèvres", "uniqu
     "Région",
     "Les joues donnent un aspect souffleté.",
     ("Société française de pédiatrie · Référentiel de pédiatrie, item 164", "https://www.sfpediatrie.com"), saisie=unique("+Pourtour de la bouche", "Sommet du front", "Bord des oreilles", "Racine du nez")))
+C(Carte("v71-164-35", "164-01", "signes", "Elle descend du visage", "unique", 2,
+    "Rougeole : quel type d’éruption ?",
+    ["Des maculopapules confluentes"],
+    ["Début derrière les oreilles", "Köplik"],
+    "Type",
+    "Elle s’étend de haut en bas en trois à quatre jours.",
+    ("Société française de pédiatrie · Référentiel de pédiatrie, item 164", "https://www.sfpediatrie.com"), saisie=unique("+Des maculopapules confluentes", "Des vésicules groupées", "Un érythème en nappe", "Des plaques en cocarde")))
+C(Carte("v71-164-36", "164-01", "signes", "Presque invisible", "unique", 2,
+    "Exanthème roséoliforme : quelle description ?",
+    ["Macules pâles bien séparées"],
+    ["Fugace", "Tronc"],
+    "Description",
+    "Le type morbilliforme est plus rouge et confluent par endroits.",
+    ("Société française de pédiatrie · Référentiel de pédiatrie, item 164", "https://www.sfpediatrie.com"), saisie=unique("+Macules pâles bien séparées", "Nappe granitée diffuse", "Vésicules d’âges différents", "Nodules sous-cutanés")))
+C(Carte("v71-164-37", "164-01", "signes", "Il va très bien, pourtant", "unique", 1,
+    "Parvovirus B19 de l’enfant : quel type d’éruption au visage ?",
+    ["Des joues giflées"],
+    ["Mégalérythème", "Guirlandes sur les bras"],
+    "Aspect",
+    "L’éviction scolaire est inutile.",
+    ("Société française de pédiatrie · Référentiel de pédiatrie, item 164", "https://www.sfpediatrie.com"), saisie=unique("+Des joues giflées", "Un masque lupique", "Des croûtes mélicériques", "Un triangle pâle autour des lèvres")))

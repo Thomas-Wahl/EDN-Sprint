@@ -1163,3 +1163,17 @@ C(Carte("v71-013-48", "013-09", "sante-publique", "Ses mots à lui", "unique", 1
     "Méthode",
     "On évite de lui faire répéter son récit.",
     ("Code pénal · Articles 222-11 à 222-13, 222-19, 226-14", "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070719"), saisie=unique("+Mot à mot, entre guillemets", "Résumé en termes médicaux", "Corrigé par un parent", "De mémoire, le lendemain")))
+C(Carte("v71-013-49", "013-02", "maladies", "Le médecin peut dire non", "unique", 1,
+    "Certificat non dû par le médecin : quel exemple scolaire ?",
+    ["Absence d’une journée à la cantine"],
+    ["Demande abusive", "Aucun texte"],
+    "Exemple",
+    "Un mot des parents suffit.",
+    ("Conseil national de l’Ordre des médecins · Certificats médicaux, article R4127-76 du CSP", "https://www.conseil-national.medecin.fr"), saisie=unique("+Absence d’une journée à la cantine", "Vaccination obligatoire à l’entrée", "Projet d’accueil individualisé", "Aménagement d’un examen")))
+C(Carte("v71-013-50", "013-02", "maladies", "Pour un adulte vulnérable", "unique", 2,
+    "Certificats médicaux prévus par les textes : lequel précède une curatelle ?",
+    ["Pour une mesure de protection juridique"],
+    ["Médecin inscrit sur une liste", "Juge"],
+    "Certificat",
+    "Le certificat circonstancié est joint à la requête.",
+    ("Conseil national de l’Ordre des médecins · Certificats médicaux, article R4127-76 du CSP", "https://www.conseil-national.medecin.fr"), saisie=unique("+Pour une mesure de protection juridique", "Pour une assurance de voyage", "Pour une adhésion au club", "Pour un congé d’été")))

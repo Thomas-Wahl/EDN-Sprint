@@ -612,3 +612,17 @@ C(Carte("v71-293-20", "293-06", "methodologie", "Une réponse avant de refermer"
     "But",
     "Le diagnostic définitif vient après inclusion en paraffine.",
     ("Collège français des pathologistes (CoPath) · Référentiel d’anatomie et cytologie pathologiques, item 293", "https://www.sfpathol.org"), saisie=unique("+Orienter le geste chirurgical en cours", "Donner le grade définitif", "Chercher une mutation", "Rassurer la famille")))
+C(Carte("v71-293-21", "293-03", "methodologie", "Des cellules qui font peur", "unique", 2,
+    "Traitements antérieurs sur la fiche ACP : lequel donne des atypies trompeuses ?",
+    ["Une radiothérapie"],
+    ["Noyaux monstrueux", "Champ irradié"],
+    "Traitement",
+    "Sans cette information, on peut conclure à tort à une récidive.",
+    ("Collège français des pathologistes (CoPath) · Référentiel d’anatomie et cytologie pathologiques, item 293", "https://www.sfpathol.org"), saisie=unique("+Une radiothérapie", "Un antalgique", "Un vaccin", "Un anticoagulant")))
+C(Carte("v71-293-22", "293-03", "seuils", "La pièce attend sur la paillasse", "unique", 2,
+    "Fiche de demande d’anatomopathologie : quelle ischémie froide viser ?",
+    ["< 1 h idéalement"],
+    ["Fixation rapide", "Immunohistochimie"],
+    "Durée",
+    "Un délai long fausse l’étude des récepteurs hormonaux.",
+    ("Collège français des pathologistes (CoPath) · Référentiel d’anatomie et cytologie pathologiques, item 293", "https://www.sfpathol.org"), saisie=unique("+< 1 h idéalement", "< 24 h au maximum", "< 1 semaine en général", "< 12 h le plus souvent")))

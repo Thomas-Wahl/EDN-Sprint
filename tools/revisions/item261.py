@@ -835,3 +835,24 @@ C(Carte("v71-261-23", "261-02", "biologie", "Un complément qui s’effondre", "
     "Fraction",
     "Elle se normalise en huit semaines.",
     ("Collège universitaire des enseignants de néphrologie (CUEN) · Néphrologie, item 261 Néphropathies glomérulaires", "https://cuen.fr"), saisie=unique("+C3", "C1 inhibiteur", "C5a", "C9")))
+C(Carte("v71-261-24", "261-14", "complications", "Le poumon saigne aussi", "unique", 2,
+    "Glomérulonéphrite rapidement progressive : quelle atteinte pulmonaire redouter ?",
+    ["Une hémorragie alvéolaire"],
+    ["Anémie brutale", "Hémoptysie"],
+    "Atteinte",
+    "C’est le syndrome pneumo-rénal.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Néphrologie, item 261 Néphropathies glomérulaires", "https://cuen.fr"), saisie=unique("+Une hémorragie alvéolaire", "Un emphysème", "Un cancer bronchique", "Une bronchite chronique")))
+C(Carte("v71-261-25", "261-14", "etiologies", "Des anticorps contre la membrane", "unique", 3,
+    "Syndrome pneumo-rénal, dépôts linéaires d’IgG : quelle cause ?",
+    ["La maladie de Goodpasture"],
+    ["Anti-membrane basale", "Fumeur jeune"],
+    "Cause",
+    "Les échanges plasmatiques font partie du traitement.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Néphrologie, item 261 Néphropathies glomérulaires", "https://cuen.fr"), saisie=unique("+La maladie de Goodpasture", "La vascularite à ANCA", "Le lupus systémique", "La cryoglobulinémie")))
+C(Carte("v71-261-26", "261-14", "biologie", "Deux chiffres à trois semaines", "unique", 2,
+    "Glomérulonéphrite rapidement progressive : quelle pente biologique ?",
+    ["Créatininémie doublant en quelques semaines"],
+    ["Hématurie", "Cylindres"],
+    "Évolution",
+    "La biopsie rénale est alors urgente.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Néphrologie, item 261 Néphropathies glomérulaires", "https://cuen.fr"), saisie=unique("+Créatininémie doublant en quelques semaines", "Créatininémie stable depuis des années", "Urée basse et isolée", "Kaliémie basse et fluctuante")))

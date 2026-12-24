@@ -1253,3 +1253,31 @@ C(Carte("v71-311-64", "311-04", "signes", "Trente-huit cinq chaque soir", "uniqu
     "Symptôme",
     "Ce syndrome régresse après l’exérèse.",
     ("Collège français des urologues · Référentiel", "https://www.urofrance.org"), saisie=unique("+Une fièvre prolongée inexpliquée", "Une hypothermie", "Une hyperacousie", "Une polyphagie")))
+C(Carte("v71-311-65", "311-04", "complications", "Il remonte la veine cave", "unique", 2,
+    "Cancer du rein, extension veineuse : quelle cavité le thrombus peut-il atteindre ?",
+    ["L’oreillette droite"],
+    ["Veine rénale", "Veine cave inférieure"],
+    "Cavité",
+    "L’IRM précise le niveau supérieur du thrombus.",
+    ("Collège français des urologues · Référentiel", "https://www.urofrance.org"), saisie=unique("+L’oreillette droite", "L’oreillette gauche", "Le ventricule gauche", "Le sinus coronaire")))
+C(Carte("v71-311-66", "311-02", "etiologies", "Rein et cervelet", "unique", 3,
+    "Cancer du rein héréditaire : quelle tumeur neurologique l’évoque ?",
+    ["Un hémangioblastome cérébelleux"],
+    ["Von Hippel-Lindau", "Rétine"],
+    "Tumeur",
+    "Le gène VHL est en cause.",
+    ("CCAFU · Recommandations cancer du rein (2022-2024)", "https://www.urofrance.org"), saisie=unique("+Un hémangioblastome cérébelleux", "Un méningiome", "Un glioblastome", "Un neurinome de l’acoustique")))
+C(Carte("v71-311-67", "311-02", "etiologies", "La question des parents", "unique", 1,
+    "Cancer du rein : quel argument de l’interrogatoire évoque une forme héréditaire ?",
+    ["Des antécédents familiaux"],
+    ["Plusieurs parents", "Même tumeur"],
+    "Argument",
+    "L’âge jeune et l’atteinte bilatérale comptent aussi.",
+    ("CCAFU · Recommandations cancer du rein (2022-2024)", "https://www.urofrance.org"), saisie=unique("+Des antécédents familiaux", "Des douleurs lombaires", "Un tabagisme ancien", "Une hypertension")))
+C(Carte("v71-311-68", "311-02", "etiologies", "Rein, peau, épilepsie", "unique", 3,
+    "Cancer du rein et angiomyolipomes : quelle maladie héréditaire ?",
+    ["La sclérose tubéreuse de Bourneville"],
+    ["Épilepsie", "Angiofibromes du visage"],
+    "Maladie",
+    "Les angiomyolipomes sont souvent multiples et bilatéraux.",
+    ("CCAFU · Recommandations cancer du rein (2022-2024)", "https://www.urofrance.org"), saisie=unique("+La sclérose tubéreuse de Bourneville", "La polypose adénomateuse", "Le syndrome de Marfan", "La neurofibromatose de type 1")))

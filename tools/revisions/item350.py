@@ -1362,3 +1362,10 @@ C(Carte("v71-350-55", "350-06", "signes", "Un ganglion du même côté", "unique
     "Adénopathie",
     "Une traînée de lymphangite peut y mener.",
     ("CEDEF · Collège des enseignants de dermatologie, référentiel", "https://www.sfdermato.org"), saisie=unique("+Inguinale homolatérale", "Axillaire droite", "Cervicale postérieure", "Sus-claviculaire gauche")))
+C(Carte("v71-350-56", "350-02", "prises-en-charge", "Entre les orteils", "unique", 1,
+    "Érysipèle : comment en prévenir la récidive ?",
+    ["Traiter l’intertrigo"],
+    ["Porte d’entrée", "Antifongique"],
+    "Mesure",
+    "Une antibioprophylaxie se discute après plusieurs épisodes.",
+    ("CEDEF · Collège des enseignants de dermatologie, référentiel", "https://www.sfdermato.org"), saisie=unique("+Traiter l’intertrigo", "Prendre des bains chauds", "Éviter la marche", "Porter des gants")))

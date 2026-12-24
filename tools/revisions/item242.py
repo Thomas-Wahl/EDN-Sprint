@@ -803,3 +803,17 @@ C(Carte("v71-242-19", "242-02", "sante-publique", "Une maladie de femmes", "uniq
     "Rapport",
     "Le pic se situe entre 40 et 60 ans.",
     ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques (CEEDMM) · Item 242", "https://www.sfendocrino.org"), saisie=unique("+5 à 10 pour 1", "1 pour 1", "2 pour 3", "1 pour 5")))
+C(Carte("v71-242-20", "242-03", "signes", "Se relever sans les mains", "unique", 2,
+    "Thyrotoxicose : que traduit le signe du tabouret ?",
+    ["Une amyotrophie proximale"],
+    ["Quadriceps", "Perte musculaire"],
+    "Signification",
+    "Il régresse avec le retour à l’euthyroïdie.",
+    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques (CEEDMM) · Item 242", "https://www.sfendocrino.org"), saisie=unique("+Une amyotrophie proximale", "Une arthrose de hanche", "Un vertige", "Une hypotension")))
+C(Carte("v71-242-21", "242-03", "signes", "La poignée de main", "unique", 1,
+    "Thyrotoxicose : quel signe cutané au premier contact ?",
+    ["Des mains chaudes et moites"],
+    ["Thermophobie", "Vasodilatation"],
+    "Signe",
+    "Les règles deviennent parfois rares.",
+    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques (CEEDMM) · Item 242", "https://www.sfendocrino.org"), saisie=unique("+Des mains chaudes et moites", "Des mains froides et sèches", "Des ongles en cuillère", "Une peau épaissie et jaune")))

@@ -662,3 +662,17 @@ C(Carte("v71-044-08", "044-01", "signes", "À côté de l’utérus", "unique", 
     "Origine",
     "Un fibrome sous-séreux pédiculé peut tromper.",
     ("CNGOF · Gynécologie obstétrique, référentiel du Collège, item 44 Tuméfaction pelvienne ; RPC tumeurs ovariennes présumées bénignes (2013) et fibromes (2011)", "https://www.cngof.fr"), saisie=unique("+Annexielle", "Utérine", "Vésicale", "Rectale")))
+C(Carte("v71-044-09", "044-07", "signes", "Un poids en bas", "unique", 1,
+    "Kyste ovarien : quelle gêne chronique ressent la patiente ?",
+    ["Une pesanteur pelvienne"],
+    ["Masse volumineuse", "Pas de fièvre"],
+    "Symptôme",
+    "Une douleur brutale ferait craindre une torsion.",
+    ("CNGOF · Gynécologie obstétrique, référentiel du Collège, item 44 Tuméfaction pelvienne ; RPC tumeurs ovariennes présumées bénignes (2013) et fibromes (2011)", "https://www.cngof.fr"), saisie=unique("+Une pesanteur pelvienne", "Une brûlure gastrique", "Une crampe du mollet", "Une raideur lombaire")))
+C(Carte("v71-044-10", "044-07", "signes", "Sous les doigts", "unique", 2,
+    "Kyste de l’ovaire : que retrouve le toucher vaginal ?",
+    ["Une masse mobile indépendamment de l’utérus"],
+    ["Latérale", "Sillon de séparation"],
+    "Constat",
+    "Une masse solidaire de l’utérus évoque un fibrome.",
+    ("CNGOF · Gynécologie obstétrique, référentiel du Collège, item 44 Tuméfaction pelvienne ; RPC tumeurs ovariennes présumées bénignes (2013) et fibromes (2011)", "https://www.cngof.fr"), saisie=unique("+Une masse mobile indépendamment de l’utérus", "Un col violacé", "Une cloison épaissie", "Un cul-de-sac bombant et douloureux")))

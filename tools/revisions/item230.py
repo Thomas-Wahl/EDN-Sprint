@@ -1255,3 +1255,24 @@ C(Carte("v71-230-52", "230-01", "sante-publique", "Pas toujours le cœur", "uniq
     "Étape",
     "Les causes pariétales et anxieuses sont fréquentes, mais viennent après.",
     ("Collège national des enseignants de cardiologie · Référentiel", "https://www.sfcardio.fr/page/referentiel-cardiologie"), saisie=unique("+Éliminer une urgence vitale", "Rassurer sur l’anxiété", "Prescrire un antalgique", "Programmer une épreuve d’effort")))
+C(Carte("v71-230-53", "230-09", "biologie", "L’air et le sang", "unique", 2,
+    "Embolie pulmonaire et gaz du sang : quel profil ?",
+    ["Une hypoxie-hypocapnie"],
+    ["Effet espace mort", "Hyperventilation"],
+    "Profil",
+    "Des gaz normaux n’éliminent pas le diagnostic.",
+    ("ESC 2019 · Embolie pulmonaire aiguë", "https://doi.org/10.1093/eurheartj/ehz405"), saisie=unique("+Une hypoxie-hypocapnie", "Une acidose hypercapnique", "Une hyperoxie", "Une alcalose métabolique")))
+C(Carte("v71-230-54", "230-09", "biologie", "Le test qui ferme la porte", "unique", 1,
+    "D-dimères et embolie pulmonaire : quelle qualité fait leur intérêt ?",
+    ["Une excellente valeur prédictive négative"],
+    ["Probabilité faible", "Exclusion"],
+    "Qualité",
+    "Ils sont inutiles si la probabilité clinique est forte.",
+    ("ESC 2019 · Embolie pulmonaire aiguë", "https://doi.org/10.1093/eurheartj/ehz405"), saisie=unique("+Une excellente valeur prédictive négative", "Une excellente spécificité", "Un seuil universel", "Une lecture instantanée")))
+C(Carte("v71-230-55", "230-01", "prises-en-charge", "Avant de chercher la cause banale", "unique", 1,
+    "Douleur thoracique aiguë : qu’est-ce qui doit être éliminé d’abord ?",
+    ["Une urgence vitale"],
+    ["ECG en 10 minutes", "PIED"],
+    "Priorité",
+    "Péricardite, infarctus, embolie et dissection sont à passer en revue.",
+    ("Collège national des enseignants de cardiologie · Référentiel", "https://www.sfcardio.fr/page/referentiel-cardiologie"), saisie=unique("+Une urgence vitale", "Une anxiété", "Une fracture de côte", "Un reflux")))

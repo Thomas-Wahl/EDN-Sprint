@@ -1245,3 +1245,17 @@ C(Carte("v71-064-44", "064-11", "prises-en-charge", "Un début bien tardif", "un
     "Réflexe",
     "La démence frontotemporale peut débuter par une désinhibition.",
     ("Collège national des universitaires de psychiatrie · Référentiel, item 64", "https://www.asso-aesp.fr"), saisie=unique("+Rechercher une cause organique", "Débuter un antidépresseur", "Conclure à une schizophrénie", "Attendre un second accès")))
+C(Carte("v71-064-45", "064-07", "etiologies", "Une enfance cabossée", "unique", 2,
+    "Étiologie des troubles bipolaires : quel événement précoce est un facteur de risque ?",
+    ["Les traumatismes infantiles"],
+    ["Maltraitance", "Vulnérabilité"],
+    "Facteur",
+    "L’héritabilité reste élevée.",
+    ("Collège national des universitaires de psychiatrie · Référentiel, item 64", "https://www.asso-aesp.fr"), saisie=unique("+Les traumatismes infantiles", "Les vaccins du nourrisson", "Les otites répétées", "Les déménagements")))
+C(Carte("v71-064-46", "064-07", "mecanismes", "Mille petits effets", "unique", 2,
+    "Étiologie du trouble bipolaire : quel type de déterminisme ?",
+    ["Polygénique"],
+    ["Héritabilité de 60 à 85 %", "Pas de test"],
+    "Type",
+    "Les rythmes circadiens sont aussi impliqués.",
+    ("Collège national des universitaires de psychiatrie · Référentiel, item 64", "https://www.asso-aesp.fr"), saisie=unique("+Polygénique", "Monogénique", "Mitochondrial", "Lié à l’X")))

@@ -1722,3 +1722,10 @@ C(Carte("v71-356-83", "356-15", "biologie", "Un piège urinaire", "unique", 2,
     "Réponse",
     "L’ECBU sera stérile.",
     ("WSES · Jerusalem guidelines, appendicite aiguë (2020)", "https://doi.org/10.1186/s13017-020-00306-3"), saisie=unique("+Non, elle peut être réactionnelle", "Oui, c’est une cystite", "Oui, si apyrexie", "Oui, chez la femme")))
+C(Carte("v71-356-84", "356-09", "mecanismes", "Quand on retire la main", "unique", 1,
+    "Appendicite : que traduit la douleur au relâchement ?",
+    ["Une irritation péritonéale"],
+    ["Signe de Blumberg", "Fosse iliaque droite"],
+    "Signification",
+    "La défense apparaît quand l’inflammation s’étend.",
+    ("WSES · Jerusalem guidelines, appendicite aiguë (2020)", "https://doi.org/10.1186/s13017-020-00306-3"), saisie=unique("+Une irritation péritonéale", "Une occlusion du grêle", "Une torsion ovarienne", "Une colique néphrétique")))

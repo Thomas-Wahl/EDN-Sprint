@@ -2118,3 +2118,10 @@ C(Carte("v71-203-96", "203-07", "imagerie", "Le cliché de base", "unique", 1,
     "Cliché",
     "Normale, elle fait penser à l’embolie pulmonaire.",
     ("Collège des enseignants de pneumologie · Dyspnée", "https://cep-pneumo.org"), saisie=unique("+Radiographie de thorax", "Radiographie des sinus", "Radiographie du rachis", "Radiographie du gril costal")))
+C(Carte("v71-203-97", "203-14", "signes", "Le mouchoir de 3 heures", "unique", 1,
+    "Dyspnée aiguë : quelle expectoration oriente vers l’OAP ?",
+    ["Mousseuse et rosée"],
+    ["Orthopnée", "Crépitants"],
+    "Aspect",
+    "L’embolie, elle, laisse souvent l’auscultation normale.",
+    ("Collège des enseignants de pneumologie · Dyspnée", "https://cep-pneumo.org"), saisie=unique("+Mousseuse et rosée", "Verte et épaisse", "Rouillée", "Perlée et visqueuse")))

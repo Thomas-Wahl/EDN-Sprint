@@ -1044,3 +1044,10 @@ C(Carte("v71-244-47", "244-06", "complications", "Sur les côtés de la selle", 
     "Sinus",
     "L’envahissement rend l’exérèse complète difficile.",
     ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques · Référentiel, item 244", "https://www.sfendocrino.org"), saisie=unique("+Caverneux", "Sagittal supérieur", "Droit", "Sigmoïde")))
+C(Carte("v71-244-48", "244-03", "medicaments", "L’ordre des hormones", "unique", 2,
+    "Insuffisance antéhypophysaire : quelle hormone substituer en premier ?",
+    ["Le cortisol, avant la thyroxine"],
+    ["Risque d’insuffisance surrénale aiguë", "Hydrocortisone"],
+    "Ordre",
+    "On double la dose d’hydrocortisone en cas de stress.",
+    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques · Référentiel, item 244", "https://www.sfendocrino.org"), saisie=unique("+Le cortisol, avant la thyroxine", "La thyroxine, avant le cortisol", "La GH, avant tout", "La testostérone, avant tout")))

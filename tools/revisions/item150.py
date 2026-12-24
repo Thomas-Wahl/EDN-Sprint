@@ -661,3 +661,17 @@ C(Carte("v71-150-18", "150-06", "prises-en-charge", "À partir de trente-neuf ci
     "Critère",
     "Sinon, on réévalue après 48 à 72 heures.",
     ("HAS-SPILF-GPIP 2016, actualisé 2021 · Choix et durées d’antibiothérapie : otite moyenne aiguë de l’enfant et de l’adulte", "https://www.has-sante.fr"), saisie=unique("+Fièvre à 39,5 °C", "Toux grasse", "Rhinorrhée claire", "Cérumen abondant")))
+C(Carte("v71-150-19", "150-09", "prises-en-charge", "Un conduit fermé", "unique", 1,
+    "Otite externe : que poser si le conduit est très œdématié ?",
+    ["Une mèche"],
+    ["Gouttes", "48 heures"],
+    "Matériel",
+    "Elle conduit les gouttes jusqu’au fond.",
+    ("Collège français d’ORL et de chirurgie cervicofaciale · Référentiel, item 150", "https://www.orlfrance.org"), saisie=unique("+Une mèche", "Un aérateur", "Un tamponnement nasal", "Un drain de Penrose")))
+C(Carte("v71-150-20", "150-09", "prises-en-charge", "Trois mois de coton", "unique", 2,
+    "Otite séromuqueuse de l’enfant : quand discuter les aérateurs ?",
+    ["Après 3 mois avec retentissement"],
+    ["Surdité", "Retard de langage"],
+    "Moment",
+    "Elle guérit souvent spontanément.",
+    ("Collège français d’ORL et de chirurgie cervicofaciale · Référentiel, item 150", "https://www.orlfrance.org"), saisie=unique("+Après 3 mois avec retentissement", "Dès le premier rhume", "Après 3 jours de fièvre", "Avant tout audiogramme")))

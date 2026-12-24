@@ -689,3 +689,10 @@ C(Carte("v71-297-25", "297-07", "imagerie", "La nuit, l’os", "unique", 2,
     "Plainte",
     "On ne parle de « douleurs de croissance » qu’après avoir éliminé une tumeur.",
     ("Société francophone d’imagerie pédiatrique et prénatale · Imagerie des tumeurs de l’enfant", "https://www.sfip-radiopediatrie.org"), saisie=unique("+Une douleur osseuse nocturne persistante", "Une courbature après le sport", "Une crampe au réveil", "Une raideur après immobilité prolongée")))
+C(Carte("v71-297-26", "297-07", "imagerie", "Sans rayons d’abord", "unique", 2,
+    "Imagerie d’une tumeur du ventre chez l’enfant : par quoi commencer ?",
+    ["Échographie de l’abdomen en première intention"],
+    ["Pas d’irradiation", "Disponible au lit"],
+    "Examen",
+    "L’IRM ou le scanner précisent ensuite l’extension.",
+    ("Société francophone d’imagerie pédiatrique et prénatale · Imagerie des tumeurs de l’enfant", "https://www.sfip-radiopediatrie.org"), saisie=unique("+Échographie de l’abdomen en première intention", "Scanner injecté du thorax en urgence", "TEP du corps entier d’emblée", "Radiographie du bassin de face")))

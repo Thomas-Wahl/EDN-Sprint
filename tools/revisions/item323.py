@@ -842,3 +842,10 @@ C(Carte("v71-323-19", "323-12", "methodologie", "Quarante mille patients", "uniq
     "Piège",
     "La taille de l’effet dit l’ampleur, la valeur p non.",
     ("Collège national de pharmacologie médicale (CNPM) · Référentiel, item 323 Analyse critique et niveaux de preuve", "https://pharmacomedicale.org"), saisie=unique("+Une différence minime mais significative", "Une absence de puissance", "Un effet placebo inversé", "Un aveugle impossible")))
+C(Carte("v71-323-20", "323-02", "methodologie", "Celui qui mesure ne sait pas", "unique", 2,
+    "Thérapeutique non médicamenteuse : comment compenser l’absence de masquage du patient ?",
+    ["Par l’insu de l’évaluateur"],
+    ["Chirurgie", "Kinésithérapie"],
+    "Moyen",
+    "L’expérience de l’opérateur peut aussi biaiser les résultats.",
+    ("Collège national de pharmacologie médicale (CNPM) · Référentiel, item 323 Analyse critique et niveaux de preuve", "https://pharmacomedicale.org"), saisie=unique("+Par l’insu de l’évaluateur", "Par un questionnaire plus long", "Par un suivi plus court", "Par un seul opérateur")))

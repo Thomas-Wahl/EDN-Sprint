@@ -952,3 +952,24 @@ C(Carte("v71-115-39", "115-01", "prises-en-charge", "Comprimés jetés lundi", "
     "Argument",
     "L’absence d’autre cause complète le raisonnement.",
     ("Collège des enseignants en dermatologie de France (CEDEF) · Item 115, toxidermies", "https://www.sfdermato.org"), saisie=unique("+Une évolution favorable à l’arrêt", "Une extension définitive", "Une absence de tout changement", "Une fièvre durable")))
+C(Carte("v71-115-40", "115-01", "mecanismes", "Par où est-il entré ?", "unique", 2,
+    "Définition d’une toxidermie : comment le médicament a-t-il pénétré ?",
+    ["Administré par voie systémique"],
+    ["Comprimé", "Perfusion"],
+    "Mode",
+    "Une réaction à une crème relève de la dermite de contact.",
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Item 115, toxidermies", "https://www.sfdermato.org"), saisie=unique("+Administré par voie systémique", "Appliqué en crème locale", "Déposé sur un patch cosmétique", "Manipulé à main nue")))
+C(Carte("v71-115-41", "115-09", "signes", "La tache qui reste", "unique", 2,
+    "Érythème fixe médicamenteux : que laisse-t-il en guérissant ?",
+    ["Une pigmentation résiduelle"],
+    ["Brune", "Même site à chaque prise"],
+    "Séquelle",
+    "La réintroduction le fait réapparaître au même endroit.",
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Item 115, toxidermies", "https://www.sfdermato.org"), saisie=unique("+Une pigmentation résiduelle", "Une cicatrice chéloïde", "Une atrophie blanche", "Une calcification")))
+C(Carte("v71-115-42", "115-09", "seuils", "Plus long que les autres", "unique", 2,
+    "DRESS : quel intervalle après la première prise ?",
+    ["2 à 8 semaines"],
+    ["Allopurinol", "Carbamazépine"],
+    "Intervalle",
+    "C’est la plus tardive des toxidermies graves.",
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Item 115, toxidermies", "https://www.sfdermato.org"), saisie=unique("+2 à 8 semaines", "2 à 8 heures", "4 à 14 jours", "6 à 12 mois")))

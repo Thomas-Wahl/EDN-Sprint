@@ -1548,3 +1548,10 @@ C(Carte("v71-103-58", "103-01", "mecanismes", "Un côté qui se tait", "unique",
     "Mécanisme",
     "La compensation se fait en quelques semaines, mieux en bougeant.",
     ("Collège français d’ORL · Vertiges", "https://www.orlfrance.org"), saisie=unique("+Asymétrie du tonus vestibulaire", "Excès de liquide cérébrospinal", "Décharge du cortex temporal", "Paralysie des muscles oculaires")))
+C(Carte("v71-103-59", "103-06", "signes", "Quelques secondes de retard", "unique", 2,
+    "Manœuvre de Dix-Hallpike dans un VPPB postérieur : quand le nystagmus se déclenche-t-il ?",
+    ["Il apparaît après une latence"],
+    ["2 à 20 secondes", "Épuisable"],
+    "Chronologie",
+    "L’audiométrie est normale.",
+    ("HAS · Vertige positionnel paroxystique bénin", "https://www.has-sante.fr"), saisie=unique("+Il apparaît après une latence", "Il précède la bascule", "Il est permanent", "Il dure plusieurs heures")))

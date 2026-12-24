@@ -790,3 +790,17 @@ C(Carte("v71-258-21", "258-12", "biologie", "Un myélome derrière le rein", "un
     "Dosage",
     "La bandelette ne détecte que l’albumine.",
     ("Collège universitaire des enseignants de néphrologie (CUEN) · Référentiel, item 258", "https://www.cuen.fr"), saisie=unique("+Les chaînes légères libres", "Les folates", "La lipase", "Les catécholamines")))
+C(Carte("v71-258-22", "258-02", "biologie", "Un critère abandonné", "unique", 2,
+    "Estimation du DFG : que retire la version 2021 de l’équation ?",
+    ["Le coefficient ethnique"],
+    ["CKD-EPI", "Équité"],
+    "Élément",
+    "La créatinine, l’âge et le sexe suffisent désormais.",
+    ("HAS 2011-2023 · Évaluation du débit de filtration glomérulaire et maladie rénale chronique ; KDIGO 2012 et 2024", "https://www.has-sante.fr"), saisie=unique("+Le coefficient ethnique", "Le sexe", "La créatinine", "L’âge")))
+C(Carte("v71-258-23", "258-12", "biologie", "Compter plutôt que colorer", "unique", 2,
+    "Insuffisance rénale présumée parenchymateuse : quel examen compte les hématies ?",
+    ["La cytologie urinaire quantitative"],
+    ["Cylindres", "Déformation"],
+    "Examen",
+    "Des cylindres hématiques signent l’origine glomérulaire.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Référentiel, item 258", "https://www.cuen.fr"), saisie=unique("+La cytologie urinaire quantitative", "La bandelette", "Le rapport protéinurie sur créatininurie", "L’uroculture")))

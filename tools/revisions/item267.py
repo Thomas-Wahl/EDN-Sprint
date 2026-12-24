@@ -3679,3 +3679,17 @@ C(Carte("v71-267-138", "267-07", "etiologies", "Les paupières tombent, puis le 
     "Maladie",
     "La gazométrie s’altère tardivement.",
     ("MSD · Troubles acido-basiques", "https://www.msdmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/acid-base-disorders"), saisie=unique("+Une myasthénie en crise", "Une sclérose en plaques", "Une migraine", "Une maladie de Parkinson")))
+C(Carte("v71-267-139", "267-17", "medicaments", "Une poudre peu appétissante", "unique", 2,
+    "Hyperkaliémie chronique modérée de l’insuffisant rénal : quel médicament digestif ?",
+    ["Une résine échangeuse de potassium"],
+    ["Poudre orale", "Côlon"],
+    "Médicament",
+    "On conseille aussi de limiter les aliments riches en potassium.",
+    ("UK Kidney Association · Hyperkaliémie (2023)", "https://www.ukkidney.org/sites/renal.org/files/FINAL%20VERSION%20-%20UKKA%20CLINICAL%20PRACTICE%20GUIDELINE%20-%20MANAGEMENT%20OF%20HYPERKALAEMIA%20IN%20ADULTS%20-%20191223_0.pdf"), saisie=unique("+Une résine échangeuse de potassium", "Un sel de lithium", "Un antiacide au magnésium", "Un inhibiteur de la pompe")))
+C(Carte("v71-267-140", "267-07", "etiologies", "Les nerfs du souffle", "unique", 2,
+    "Acidose respiratoire : quelle cause neurologique périphérique ?",
+    ["Un syndrome de Guillain-Barré"],
+    ["Hypoventilation", "Poumons sains"],
+    "Cause",
+    "Le poumon est normal, c’est la pompe qui lâche.",
+    ("MSD · Troubles acido-basiques", "https://www.msdmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/acid-base-disorders"), saisie=unique("+Un syndrome de Guillain-Barré", "Une sclérose en plaques", "Une migraine", "Une paralysie de Bell")))

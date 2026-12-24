@@ -1768,3 +1768,17 @@ C(Carte("v71-354-83", "354-06", "etiologies", "Sous le nombril", "unique", 2,
     "Cause",
     "On l’opère sans tenter de réduction forcée.",
     ("SNFGE · Occlusions intestinales", "https://www.snfge.org"), saisie=unique("+Une hernie étranglée", "Une éventration ancienne indolore", "Un granulome", "Une omphalite")))
+C(Carte("v71-354-84", "354-08", "imagerie", "Dilaté puis plat", "unique", 2,
+    "Scanner devant une occlusion : que dit la zone transitionnelle ?",
+    ["Elle situe l’obstacle"],
+    ["Amont dilaté", "Aval plat"],
+    "Information",
+    "On suit ensuite l’intestin pour trouver la cause.",
+    ("SFR · Guide du bon usage des examens d’imagerie", "https://gbu.radiologie.fr"), saisie=unique("+Elle situe l’obstacle", "Elle date la crise", "Elle prouve la nécrose", "Elle mesure la pression")))
+C(Carte("v71-354-85", "354-08", "imagerie", "Opérer ce soir ou demain", "unique", 2,
+    "Syndrome occlusif de l’adulte : quel apport du scanner fait opérer sans délai ?",
+    ["Rechercher une souffrance pariétale"],
+    ["Défaut de rehaussement", "Pneumatose"],
+    "Apport",
+    "Il confirme aussi l’occlusion et en précise la cause.",
+    ("SFR · Guide du bon usage des examens d’imagerie", "https://gbu.radiologie.fr"), saisie=unique("+Rechercher une souffrance pariétale", "Compter les anses", "Mesurer l’épaisseur du foie", "Chercher des calculs rénaux")))

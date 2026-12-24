@@ -1161,3 +1161,10 @@ C(Carte("v71-196-37", "196-04", "imagerie", "Ne pas s’arrêter aux mains", "un
     "Siège",
     "On refait les clichés chaque année au début.",
     ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 196", "https://www.lecofer.org"), saisie=unique("+Avant-pieds", "Genoux", "Rachis lombaire", "Épaules")))
+C(Carte("v71-196-38", "196-03", "scores", "Compter avec ses doigts", "unique", 2,
+    "Classification ACR/EULAR 2010 de la PR : que compte l’examinateur ?",
+    ["Nombre et type d’articulations atteintes"],
+    ["Jusqu’à 5 points", "Petites ou grosses"],
+    "Domaine",
+    "Biologie et durée des symptômes complètent le score.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 196", "https://www.lecofer.org"), saisie=unique("+Nombre et type d’articulations atteintes", "Vitesse de sédimentation", "Titre des autoanticorps", "Érosions radiologiques")))

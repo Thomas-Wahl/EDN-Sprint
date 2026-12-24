@@ -3176,3 +3176,38 @@ C(Carte("v71-247-128", "247-16", "sante-publique", "Une urgence qui tue", "uniqu
     "Mortalité",
     "L’acidocétose de l’adulte jeune tue moins de 1 % des patients.",
     ("Consensus ADA/EASD · Crises hyperglycémiques (2024)", "https://www.diabetes.org.uk/sites/default/files/2024-07/Hyperglycaemic%20Crisis%20Global%20Consensus.pdf"), saisie=unique("+10 à 20 %", "Moins de 1 %", "50 à 60 %", "80 à 90 %")))
+C(Carte("v71-247-129", "247-28", "prises-en-charge", "Ne plus poser le pied", "unique", 2,
+    "Plaie du pied diabétique : quelle mesure mécanique ?",
+    ["Une décharge stricte"],
+    ["Chaussure adaptée", "Appui supprimé"],
+    "Mesure",
+    "Sans elle, la cicatrisation échoue.",
+    ("SFD · Référentiel et prises de position", "https://www.sfdiabete.org"), saisie=unique("+Une décharge stricte", "Un massage quotidien", "Un bain chaud", "Un bandage compressif")))
+C(Carte("v71-247-130", "247-21", "biologie", "Trois mois, pas ce matin", "unique", 2,
+    "Autosurveillance glycémique du diabète de type 1 : quel dosage ne suffit pas ?",
+    ["L’HbA1c"],
+    ["Moyenne", "Variabilité masquée"],
+    "Dosage",
+    "Le temps dans la cible montre les excursions.",
+    ("SFD · Référentiel et prises de position", "https://www.sfdiabete.org"), saisie=unique("+L’HbA1c", "La glycémie capillaire", "Le glucose interstitiel", "La cétonémie")))
+C(Carte("v71-247-131", "247-21", "prises-en-charge", "Avant la clé de contact", "unique", 1,
+    "DT1 sans capteur : quand mesurer la glycémie pour la sécurité routière ?",
+    ["Avant de conduire"],
+    ["≥ 1 g/L", "Sucre à portée"],
+    "Moment",
+    "On mesure aussi avant chaque repas et devant un malaise.",
+    ("SFD · Référentiel et prises de position", "https://www.sfdiabete.org"), saisie=unique("+Avant de conduire", "Après chaque plein", "Pendant un feu rouge", "Le lendemain du trajet")))
+C(Carte("v71-247-132", "247-21", "prises-en-charge", "Un réveil à trois heures", "unique", 1,
+    "Diabète traité par insuline : à quoi sert une autosurveillance nocturne ?",
+    ["Détecter les hypoglycémies"],
+    ["3 h du matin", "Cauchemars, sueurs"],
+    "Utilité",
+    "Une dose basale trop forte peut être en cause.",
+    ("SFD · Référentiel et prises de position", "https://www.sfdiabete.org"), saisie=unique("+Détecter les hypoglycémies", "Calculer l’HbA1c", "Mesurer la créatinine", "Prévoir le poids")))
+C(Carte("v71-247-133", "247-14", "sante-publique", "Le podologue remboursé", "unique", 2,
+    "Pied diabétique : à partir de quel risque les soins de podologie sont-ils pris en charge ?",
+    ["Dès le grade 2"],
+    ["Neuropathie", "Artériopathie ou déformation"],
+    "Niveau",
+    "Un antécédent d’ulcère classe au grade 3.",
+    ("HAS · Parcours de soins du diabète de type 2 (2025)", "https://www.has-sante.fr/upload/docs/application/pdf/2025-07/parcours_de_soins_du_patient_adulte_vivant_avec_un_diabete_de_type_2_-_guide_2025-07-15_16-42-8_797.pdf"), saisie=unique("+Dès le grade 2", "Dès le grade 0", "Seulement au grade 3", "Après amputation")))

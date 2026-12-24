@@ -1330,3 +1330,24 @@ C(Carte("v71-106-51", "106-07", "medicaments", "Le médicament du joueur", "uniq
     "Classe",
     "Il faut interroger le patient et ses proches à chaque visite.",
     ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Agonistes dopaminergiques", "Anticholinergiques", "Inhibiteurs de la COMT", "Inhibiteurs de la MAO-B")))
+C(Carte("v71-106-52", "106-08", "complications", "Au volant, prudence", "unique", 2,
+    "Agonistes dopaminergiques et conduite : quel effet indésirable redouter ?",
+    ["Des accès de sommeil soudains"],
+    ["Sans prévenir", "Accident"],
+    "Effet",
+    "Le patient doit en être averti dès la prescription.",
+    ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Des accès de sommeil soudains", "Des douleurs du genou", "Des crises de toux", "Des vertiges positionnels")))
+C(Carte("v71-106-53", "106-08", "prises-en-charge", "Le jour de l’opération", "unique", 2,
+    "Traitement antiparkinsonien et chirurgie : quelle règle ?",
+    ["Maintenir la lévodopa en périopératoire"],
+    ["Risque de syndrome malin", "Sonde nasogastrique"],
+    "Règle",
+    "Le métoclopramide est contre-indiqué contre les nausées.",
+    ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Maintenir la lévodopa en périopératoire", "Tout arrêter une semaine avant", "Doubler les agonistes la veille", "Passer au métoclopramide")))
+C(Carte("v71-106-54", "106-05", "medicaments", "Moins, mais plus souvent", "unique", 2,
+    "Fluctuations de fin de dose du Parkinson : comment répartir le traitement ?",
+    ["Fractionner la lévodopa"],
+    ["Intervalles raccourcis", "Dose totale stable"],
+    "Adaptation",
+    "Un ICOMT ou un IMAO-B peut être ajouté.",
+    ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Fractionner la lévodopa", "Tout donner le soir", "Doubler chaque comprimé", "Arrêter une semaine")))

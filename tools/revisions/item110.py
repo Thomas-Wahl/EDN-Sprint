@@ -1367,3 +1367,10 @@ C(Carte("v71-110-41", "110-07", "prises-en-charge", "À portée de bras", "uniqu
     "Lieu",
     "Le partage du lit, lui, est déconseillé.",
     ("Collège national des pédiatres universitaires · Référentiel de pédiatrie", "https://www.cnpu.fr"), saisie=unique("+Dans la chambre des parents", "Dans le salon", "Dans le lit parental", "Contre un radiateur")))
+C(Carte("v71-110-42", "110-14", "sante-publique", "La partie cachée", "unique", 2,
+    "Épidémiologie du SAHOS : les chiffres officiels reflètent-ils la réalité ?",
+    ["Non, largement sous-diagnostiqué"],
+    ["Ronfleurs non explorés", "Fatigue banalisée"],
+    "Constat",
+    "Sa prévalence augmente avec l’âge et l’obésité.",
+    ("SPLF · Recommandations pour la pratique clinique du SAHOS de l’adulte, 2010", "https://splf.fr"), saisie=unique("+Non, largement sous-diagnostiqué", "Non, fortement surestimé", "Oui, presque exacts", "Oui, depuis le dépistage national")))

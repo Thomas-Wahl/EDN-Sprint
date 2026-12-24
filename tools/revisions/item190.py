@@ -436,3 +436,10 @@ C(Carte("v71-190-18", "190-05", "signes", "Elle suit la fièvre", "unique", 2,
     "Aspect",
     "Il faut venir voir le patient le soir pour ne pas la manquer.",
     ("Collège des enseignants de médecine interne · Référentiel, item 190 Fièvre prolongée", "https://www.snfmi.org"), saisie=unique("+Macules saumonées fugaces", "Vésicules en bouquet", "Nodules douloureux des jambes", "Purpura infiltré")))
+C(Carte("v71-190-19", "190-01", "etiologies", "Le thermomètre de l’ovulation", "unique", 2,
+    "Fièvre prolongée : quelle élévation bénigne éliminer d’abord ?",
+    ["Une hyperthermie physiologique"],
+    ["Effort", "Deuxième partie du cycle"],
+    "Situation",
+    "On vérifie aussi l’erreur de mesure et la fièvre factice.",
+    ("CMIT · ECN Pilly, item 190 Fièvre prolongée", "https://www.infectiologie.com"), saisie=unique("+Une hyperthermie physiologique", "Une septicémie", "Un paludisme", "Une tuberculose")))

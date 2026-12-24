@@ -1056,3 +1056,17 @@ C(Carte("v71-301-39", "301-03", "seuils", "Compter les ganglions malades", "uniq
     "Catégorie",
     "Un à trois ganglions atteints correspondent au N1.",
     ("SNFGE · Thésaurus national de cancérologie digestive, cancer du côlon et du rectum", "https://www.snfge.org/tncd"), saisie=unique("+N2", "N0", "N1", "M1")))
+C(Carte("v71-301-40", "301-05", "mecanismes", "Juste avant de franchir", "unique", 3,
+    "Filiation de l’adénome : quelle étape suit la dysplasie de haut grade ?",
+    ["Le cancer intramuqueux"],
+    ["Musculaire muqueuse respectée", "Pas de ganglion"],
+    "Étape",
+    "Le risque ganglionnaire apparaît avec l’envahissement de la sous-muqueuse.",
+    ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 301", "https://www.snfge.org"), saisie=unique("+Le cancer intramuqueux", "La muqueuse normale", "La métastase hépatique", "Le polype hyperplasique")))
+C(Carte("v71-301-41", "301-05", "mecanismes", "Doux comme du velours", "unique", 2,
+    "Séquence adénome-cancer colorectal : quel contingent accroît le risque ?",
+    ["Un contingent villeux"],
+    ["> 25 %", "> 1 cm"],
+    "Contingent",
+    "Plus de 80 % des cancers passent par un adénome.",
+    ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 301", "https://www.snfge.org"), saisie=unique("+Un contingent villeux", "Un contingent tubuleux pur", "Un contingent graisseux", "Un contingent musculaire")))

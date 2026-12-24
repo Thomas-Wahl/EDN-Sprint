@@ -1265,3 +1265,24 @@ C(Carte("v71-338-53", "338-01", "seuils", "Pourquoi il reste en observation", "u
     "Délai",
     "On surveille au moins 6 heures, 24 si le choc était grave.",
     ("World Allergy Organization · Anaphylaxis guidance 2020", "https://doi.org/10.1016/j.waojou.2020.100472"), saisie=unique("+Jusqu’à 72 heures, souvent 8", "Jusqu’à 30 minutes, souvent 5", "Jusqu’à 3 semaines, souvent 10 jours", "Jusqu’à 6 mois, souvent 2")))
+C(Carte("v71-338-54", "338-05", "scores", "La troisième marche", "unique", 2,
+    "Grades de gravité de l’anaphylaxie : que comporte le grade III ?",
+    ["Collapsus ou bronchospasme sévère"],
+    ["Menace vitale", "Adrénaline"],
+    "Contenu",
+    "Le grade IV est l’arrêt cardiorespiratoire.",
+    ("SFMU-SRLF 2016 · Prise en charge de l’anaphylaxie en médecine d’urgence", "https://www.sfmu.org/upload/consensus/RFE_anaphylaxie_2016.pdf"), saisie=unique("+Collapsus ou bronchospasme sévère", "Urticaire isolée", "Prurit et nausées", "Arrêt cardiorespiratoire")))
+C(Carte("v71-338-55", "338-05", "signes", "Il ne répond plus bien", "unique", 1,
+    "Gravité d’une anaphylaxie : quel signe neurologique l’affirme ?",
+    ["Des troubles de conscience"],
+    ["Hypoxie", "Chute de tension"],
+    "Signe",
+    "Une installation très rapide est aussi un signe de gravité.",
+    ("SFMU-SRLF 2016 · Prise en charge de l’anaphylaxie en médecine d’urgence", "https://www.sfmu.org/upload/consensus/RFE_anaphylaxie_2016.pdf"), saisie=unique("+Des troubles de conscience", "Des fourmillements des doigts", "Une céphalée légère", "Une photophobie")))
+C(Carte("v71-338-56", "338-05", "signes", "Au bout du fil", "unique", 1,
+    "Angiœdème : quel signe à l’écoute trahit l’atteinte laryngée ?",
+    ["Une voix rauque"],
+    ["Dysphagie", "Stridor"],
+    "Signe",
+    "L’hypersialorrhée est aussi un signe d’alarme.",
+    ("SFMU-SRLF 2016 · Prise en charge de l’anaphylaxie en médecine d’urgence", "https://www.sfmu.org/upload/consensus/RFE_anaphylaxie_2016.pdf"), saisie=unique("+Une voix rauque", "Un hoquet", "Un bégaiement", "Un rire nerveux")))

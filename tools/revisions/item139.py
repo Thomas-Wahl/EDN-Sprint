@@ -647,3 +647,24 @@ C(Carte("v71-139-15", "139-02", "sante-publique", "Prévenir les urgentistes", "
     "Document",
     "Elle précise les souhaits du patient et les traitements prévus.",
     ("SFAP · Outil PALLIA 10 et recommandations de la Société française d’accompagnement et de soins palliatifs", "https://www.sfap.org"), saisie=unique("+Fiche « Urgence Pallia »", "Fiche d’aptitude", "Carnet de vaccination", "Certificat de décès anticipé")))
+C(Carte("v71-139-16", "139-01", "sante-publique", "Jusqu’où aller ?", "unique", 1,
+    "Principes des soins palliatifs : que refusent-ils ?",
+    ["L’obstination déraisonnable"],
+    ["Actes inutiles", "Loi de 2005"],
+    "Refus",
+    "Ils ne hâtent pas la mort.",
+    ("Loi Claeys-Leonetti du 2 février 2016 · Code de la santé publique, articles L1110-5 à L1111-12", "https://www.legifrance.gouv.fr"), saisie=unique("+L’obstination déraisonnable", "Les antalgiques puissants", "La présence des proches", "La nutrition plaisir")))
+C(Carte("v71-139-17", "139-01", "sante-publique", "Pas seulement à la fin", "unique", 2,
+    "Soins palliatifs : à quel moment par rapport à la chimiothérapie ?",
+    ["En parallèle des traitements spécifiques"],
+    ["Précoces", "Qualité de vie"],
+    "Moment",
+    "Une introduction précoce améliore la qualité de vie.",
+    ("Loi Claeys-Leonetti du 2 février 2016 · Code de la santé publique, articles L1110-5 à L1111-12", "https://www.legifrance.gouv.fr"), saisie=unique("+En parallèle des traitements spécifiques", "Après le dernier échec", "Au moment du décès", "Avant toute biopsie")))
+C(Carte("v71-139-18", "139-05", "sante-publique", "Quatre lettres à déplier", "unique", 2,
+    "Structure de soins palliatifs LISP : à quoi correspond-elle ?",
+    ["Des lits identifiés en service"],
+    ["Oncologie", "Référent formé"],
+    "Réponse",
+    "L’USP accueille les situations les plus complexes.",
+    ("SFAP · Outil PALLIA 10 et recommandations de la Société française d’accompagnement et de soins palliatifs", "https://www.sfap.org"), saisie=unique("+Des lits identifiés en service", "Une équipe qui se déplace", "Un établissement autonome", "Une consultation externe")))

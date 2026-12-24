@@ -728,3 +728,17 @@ C(Carte("v71-131-08", "131-10", "imagerie", "Pourquoi est-il tombé ?", "unique"
     "Objectif",
     "Il montre aussi un éventuel hématome.",
     ("Collège national des enseignants de gériatrie (CNEG) · Référentiel, item 131 Troubles de la marche et de l’équilibre", "https://www.sfgg.org"), saisie=unique("+La cause", "Le degré d’autonomie", "Le stade de fragilité", "Le risque de récidive")))
+C(Carte("v71-131-09", "131-12", "signes", "Elle glisse du fauteuil", "unique", 2,
+    "Syndrome post-chute : quelle anomalie de posture au fauteuil ?",
+    ["Une rétropulsion en position assise"],
+    ["Tronc vers l’arrière", "Pieds en avant"],
+    "Anomalie",
+    "C’est une urgence gériatrique.",
+    ("Collège national des enseignants de gériatrie (CNEG) · Référentiel, item 131 Troubles de la marche et de l’équilibre", "https://www.sfgg.org"), saisie=unique("+Une rétropulsion en position assise", "Une inclinaison vers l’avant", "Une scoliose fixée", "Une rotation de la tête")))
+C(Carte("v71-131-10", "131-12", "signes", "Il ne tend plus les bras", "unique", 2,
+    "Syndrome post-chute : que montre une petite poussée du patient ?",
+    ["La disparition des réactions parachutes"],
+    ["Bras immobiles", "Déséquilibre"],
+    "Signe",
+    "La peur de tomber entretient le trouble.",
+    ("Collège national des enseignants de gériatrie (CNEG) · Référentiel, item 131 Troubles de la marche et de l’équilibre", "https://www.sfgg.org"), saisie=unique("+La disparition des réactions parachutes", "Un tremblement d’attitude", "Une paraplégie", "Une hyperréflexie")))

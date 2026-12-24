@@ -528,3 +528,17 @@ C(Carte("v71-125-13", "125-03", "mecanismes", "Un muscle trop pressé", "unique"
     "Muscle",
     "Les anticholinergiques le relâchent.",
     ("Collège français des urologues · Référentiel, item 125 Troubles de la miction et incontinence urinaire", "https://www.urofrance.org"), saisie=unique("+Détrusor", "Sphincter strié", "Releveur de l’anus", "Psoas")))
+C(Carte("v71-125-14", "125-10", "etiologies", "Le barrage du soir", "unique", 1,
+    "Nycturie avec jet faible chez l’homme : quelle cause rechercher ?",
+    ["Une hypertrophie bénigne de la prostate"],
+    ["Pollakiurie", "Vidange incomplète"],
+    "Cause",
+    "Un toucher rectal et un débit urinaire orientent.",
+    ("Collège français des urologues · Référentiel, item 125 Troubles de la miction et incontinence urinaire", "https://www.urofrance.org"), saisie=unique("+Une hypertrophie bénigne de la prostate", "Un diabète insipide", "Une insuffisance surrénale", "Un syndrome néphrotique")))
+C(Carte("v71-125-15", "125-10", "prises-en-charge", "Vider les chevilles avant la nuit", "unique", 2,
+    "Nycturie par œdèmes : quelle mesure simple dans la journée ?",
+    ["Surélever les jambes l’après-midi"],
+    ["Mobiliser l’eau", "Contention"],
+    "Mesure",
+    "L’eau des chevilles est ainsi éliminée avant le coucher.",
+    ("Collège français des urologues · Référentiel, item 125 Troubles de la miction et incontinence urinaire", "https://www.urofrance.org"), saisie=unique("+Surélever les jambes l’après-midi", "Boire davantage au dîner", "Prendre le diurétique au coucher", "Marcher pieds nus")))

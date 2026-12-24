@@ -2265,3 +2265,17 @@ C(Carte("v71-234-94", "234-21", "complications", "Le rein souffre avec le cœur"
     "Syndrome",
     "Une hausse modérée de créatinine ne doit pas faire arrêter les traitements de fond.",
     ("ESC 2021-2023 · Insuffisance cardiaque aiguë et chronique", "https://doi.org/10.1093/eurheartj/ehad195"), saisie=unique("+Syndrome cardio-rénal", "Syndrome néphrotique", "Syndrome hépato-rénal", "Syndrome de lyse")))
+C(Carte("v71-234-95", "234-09", "imagerie", "Quand la FEVG est normale", "unique", 3,
+    "Insuffisance cardiaque à FEVG conservée : que demander à l’échocardiographie ?",
+    ["Estimer les pressions de remplissage"],
+    ["E/E’", "Oreillette gauche dilatée"],
+    "Apport",
+    "Une valvulopathie est recherchée dans le même temps.",
+    ("ESC · Insuffisance cardiaque", "https://academic.oup.com/eurheartj/article/42/36/3599/6358045"), saisie=unique("+Estimer les pressions de remplissage", "Mesurer la PaO₂", "Compter les plaquettes", "Doser le BNP")))
+C(Carte("v71-234-96", "234-22", "signes", "Le froid du bas", "unique", 1,
+    "Choc cardiogénique : que montrent les genoux et les mains ?",
+    ["Des marbrures et extrémités froides"],
+    ["Genoux", "Vasoconstriction"],
+    "Argument",
+    "Les lactates mesurent la souffrance des tissus.",
+    ("ESC 2021-2023 · Insuffisance cardiaque aiguë et chronique", "https://doi.org/10.1093/eurheartj/ehad195"), saisie=unique("+Des marbrures et extrémités froides", "Des plaques urticariennes et chaudes", "Un érythème diffus", "Des mains moites et chaudes")))

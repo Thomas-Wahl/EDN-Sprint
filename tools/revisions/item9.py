@@ -1136,3 +1136,17 @@ C(Carte("v71-009-23", "009-11", "prises-en-charge", "Ni libre ni remplacée", "u
     "Situation",
     "Le curateur ne se substitue pas à la personne.",
     ("Code civil · Majeurs protégés, articles 415 à 495 (loi du 5 mars 2007)", "https://www.legifrance.gouv.fr"), saisie=unique("+Assistée pour les actes importants", "Représentée pour tous les actes", "Libre de tous ses actes", "Privée de tous les actes civils")))
+C(Carte("v71-009-24", "009-13", "sante-publique", "Un vote à Versailles", "unique", 1,
+    "IVG et loi fondamentale : que s’est-il passé en 2024 ?",
+    ["Liberté inscrite dans la Constitution"],
+    ["Congrès", "Mars"],
+    "Événement",
+    "Le délai légal reste de 14 semaines de grossesse.",
+    ("Code de la santé publique · Droits des malades (loi du 4 mars 2002), loi Claeys-Leonetti du 2 février 2016", "https://www.legifrance.gouv.fr"), saisie=unique("+Liberté inscrite dans la Constitution", "Délai porté à 20 semaines", "Clause de conscience supprimée", "Remboursement réduit")))
+C(Carte("v71-009-25", "009-13", "sante-publique", "Un secret bien gardé", "unique", 1,
+    "IVG en France : comment une mineure peut-elle avorter ?",
+    ["Sans autorisation parentale"],
+    ["Secret gardé", "Adulte de son choix"],
+    "Condition",
+    "Elle est accompagnée par un majeur de son choix.",
+    ("Code de la santé publique · Droits des malades (loi du 4 mars 2002), loi Claeys-Leonetti du 2 février 2016", "https://www.legifrance.gouv.fr"), saisie=unique("+Sans autorisation parentale", "Sans entretien psychosocial", "Sans majeur accompagnant", "Sans son propre accord")))

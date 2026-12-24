@@ -680,3 +680,10 @@ C(Carte("v71-116-22", "116-07", "prises-en-charge", "Partout ou à un endroit", 
     "Distinction",
     "Une forme diffuse fait rechercher une cause générale ou médicamenteuse.",
     ("CEDEF · Dermatologie, référentiel du Collège des enseignants en dermatologie de France, item 116 Prurit", "https://www.sfdermato.org"), saisie=unique("+Localisé ou généralisé", "Matinal ou vespéral", "Héréditaire ou acquis", "Sec ou suintant")))
+C(Carte("v71-116-23", "116-09", "etiologies", "Se gratter sans rien voir", "unique", 2,
+    "Prurit diffus sine materia : quelle cause hépatique auto-immune ?",
+    ["La cholangite biliaire primitive"],
+    ["Anti-mitochondries", "Femme de 50 ans"],
+    "Cause",
+    "Le prurit peut précéder l’ictère de plusieurs années.",
+    ("CEDEF · Dermatologie, référentiel du Collège des enseignants en dermatologie de France, item 116 Prurit", "https://www.sfdermato.org"), saisie=unique("+La cholangite biliaire primitive", "La stéatose simple", "L’angiome du foie", "La maladie de Gilbert")))

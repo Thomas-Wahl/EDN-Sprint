@@ -1216,3 +1216,17 @@ C(Carte("v71-272-51", "272-14", "mecanismes", "Plus profond que l’érosion", "
     "Limite",
     "L’ulcère chronique interrompt aussi la musculeuse.",
     ("Collégiale des universitaires en hépato-gastro-entérologie (CDU-HGE) · Référentiel, item 272", "https://www.snfge.org"), saisie=unique("+La musculaire muqueuse", "L’épithélium de surface", "Le péritoine", "Les ganglions")))
+C(Carte("v71-272-52", "272-13", "medicaments", "Inutile de continuer", "unique", 2,
+    "Ulcère duodénal non compliqué, éradication faite : quel traitement est superflu ?",
+    ["Un IPP prolongé"],
+    ["7 jours puis stop", "Helicobacter pylori"],
+    "Traitement",
+    "L’ulcère gastrique, lui, impose un contrôle endoscopique.",
+    ("HAS 2017 · Diagnostic et traitement de l’infection à Helicobacter pylori chez l’adulte", "https://www.has-sante.fr"), saisie=unique("+Un IPP prolongé", "Un contrôle par test respiratoire", "Un arrêt du tabac", "Un arrêt des AINS")))
+C(Carte("v71-272-53", "272-13", "medicaments", "Soupe et riz blanc ?", "unique", 1,
+    "Ulcère non compliqué : quelle mesure n’accélère pas la cicatrisation ?",
+    ["Un régime alimentaire strict"],
+    ["Idée reçue", "Lait, épices"],
+    "Mesure",
+    "L’arrêt des AINS et du tabac compte davantage.",
+    ("HAS 2017 · Diagnostic et traitement de l’infection à Helicobacter pylori chez l’adulte", "https://www.has-sante.fr"), saisie=unique("+Un régime alimentaire strict", "Un arrêt du tabac", "Un traitement par IPP", "Une éradication d’Helicobacter pylori")))

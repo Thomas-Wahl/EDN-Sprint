@@ -399,3 +399,17 @@ C(Carte("v71-001-09", "001-07", "mecanismes", "Un mal pour un bien", "unique", 2
     "Stratégie",
     "Elle modifie le regard porté sur la situation, pas la situation.",
     ("Collège des enseignants de sciences humaines et sociales en médecine · Référentiel, item 1 Relation médecin-malade", "https://www.cnfu-shs.fr"), saisie=unique("+La réévaluation positive", "La résignation", "La banalisation", "L’évitement")))
+C(Carte("v71-001-10", "001-07", "sante-publique", "Un appel à une amie", "unique", 2,
+    "Ajustement centré sur l’émotion : quelle stratégie l’illustre ?",
+    ["Rechercher du réconfort"],
+    ["Soutien", "Apaisement"],
+    "Stratégie",
+    "Aucune stratégie n’est mauvaise en soi.",
+    ("Collège des enseignants de sciences humaines et sociales en médecine · Référentiel, item 1 Relation médecin-malade", "https://www.cnfu-shs.fr"), saisie=unique("+Rechercher du réconfort", "Rechercher des informations", "Planifier les soins", "Modifier son mode de vie")))
+C(Carte("v71-001-11", "001-07", "sante-publique", "Un bien dans le mal", "unique", 2,
+    "Processus d’ajustement : que fait celui qui réévalue positivement ?",
+    ["Trouver un sens favorable"],
+    ["Croissance personnelle", "Conscient"],
+    "Action",
+    "C’est une stratégie volontaire, à la différence d’un mécanisme de défense.",
+    ("Collège des enseignants de sciences humaines et sociales en médecine · Référentiel, item 1 Relation médecin-malade", "https://www.cnfu-shs.fr"), saisie=unique("+Trouver un sens favorable", "Nier la maladie", "Chercher un coupable", "Attendre un miracle")))

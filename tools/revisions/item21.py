@@ -441,3 +441,10 @@ C(Carte("v71-021-12", "021-04", "sante-publique", "Le mal-être, priorité", "un
     "Domaine",
     "Le numéro national de prévention est joignable jour et nuit.",
     ("CUESP · Santé publique, référentiel du Collège universitaire des enseignants de santé publique, item 21", "https://www.cuesp.fr"), saisie=unique("+Santé mentale et suicide", "Santé environnementale", "Santé bucco-dentaire", "Santé au travail")))
+C(Carte("v71-021-13", "021-07", "sante-publique", "Cadres et ouvriers", "unique", 2,
+    "Espérance de vie sans incapacité : que montre la comparaison des métiers ?",
+    ["Des écarts sociaux importants"],
+    ["Pénibilité", "Accès aux soins"],
+    "Constat",
+    "L’écart entre hommes et femmes, lui, est faible.",
+    ("CUESP · Santé publique, référentiel du Collège universitaire des enseignants de santé publique, item 21", "https://www.cuesp.fr"), saisie=unique("+Des écarts sociaux importants", "Une égalité parfaite", "Un avantage aux ouvriers", "Une baisse chez les cadres")))

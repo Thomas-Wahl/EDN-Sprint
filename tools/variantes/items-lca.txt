@@ -7385,3 +7385,94 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ 2 000 références, l’asthme n’est souvent qu’évoqué : comment garder l’essentiel ?
 - Interroger une base de plus / Chercher en texte libre / Étendre aux termes voisins
 ~ Trop de résultats hors sujet avec un descripteur : comment resserrer ?
+
+@ r61-v71-lca-569
+= Résumé structuré : quelle rubrique vient en dernier ? ⇒ La conclusion
+~ Message principal, une à deux phrases : quelle rubrique ?
+~ Un lecteur pressé saute au bas de l’abstract : que lit-il ?
+- L’objectif / Les financements / Les mots-clés
+~ Abstract de 250 mots : par quoi se termine-t-il ?
+
+@ r61-v71-lca-570
+= Biais de classement (mesure) : quelle situation le crée ? ⇒ Un évaluateur connaissant le bras
+~ Essai ouvert, critère subjectif : quelle situation crée ce biais ?
+~ Le radiologue sait qui a reçu le traitement avant de lire les images : quel problème ?
+- Des refus de participer / Des malades hospitalisés seulement / Une randomisation déséquilibrée
+~ Pourquoi masquer l’allocation à celui qui cote la douleur : que veut-on éviter ?
+
+@ r61-v71-lca-571
+= PubMed : quel est le contenu de cette base ? ⇒ La littérature biomédicale (MEDLINE)
+~ Accès gratuit, NLM américaine : quel contenu ?
+~ Première recherche d’un interne pour sa thèse : que trouve-t-il dans PubMed ?
+- Les thèses françaises / Les recommandations de la HAS / Les données brutes des essais
+~ « Va voir sur PubMed » : que peut-on y chercher ?
+
+@ r61-v71-lca-572
+= Article en preprint sur medRxiv : que lui manque-t-il encore ? ⇒ Être relu par les pairs
+~ Diffusion rapide, version provisoire : quelle étape manque ?
+~ Une étude citée au journal télévisé, déposée hier en ligne : pourquoi rester prudent ?
+- Être traduit en français / Être illustré par des figures / Être indexé par un titre
+~ Manuscrit mis en ligne avant sa publication : quelle garantie n’a-t-il pas ?
+
+@ r61-v71-lca-573
+= Revue systématique : comment se fait la recherche des articles ? ⇒ Plusieurs bases sont interrogées
+~ Protocole enregistré, équation publiée : comment cherche-t-on les articles ?
+~ L’auteur n’a cherché que dans PubMed : quelle règle n’a-t-il pas suivie ?
+- Les revues francophones suffisent / Les congrès sont ignorés / Les études négatives sont écartées
+~ Qu’est-ce qui rend exhaustive la recherche bibliographique d’une telle synthèse ?
+
+@ r61-v71-lca-574
+= Survie de Kaplan-Meier : que penser de l’extrémité droite ? ⇒ La fin de courbe est imprécise
+~ Peu de sujets à risque, IC large : que penser du tracé ?
+~ Il ne reste que trois patients suivis à cinq ans : que vaut le plateau final ?
+- Le hasard y est nul / La puissance y est maximale / Les groupes y sont comparables
+~ Plateau rassurant à droite du graphique : pourquoi ne pas s’y fier ?
+
+@ r61-v71-lca-575
+= Analyse de survie : quelle décision du patient donne une donnée censurée ? ⇒ Un retrait de consentement
+~ Arrêt du suivi, événement non observé : quelle décision ?
+~ Au dixième mois, vivant, elle demande à quitter l’essai : quel motif de censure ?
+- Une réduction de dose / Un déménagement du service / Une prise de poids
+~ Motif de censure qui vient du participant lui-même : lequel ?
+
+@ r61-v71-lca-576
+= p = 0,03 : où lire l’ampleur du résultat ? ⇒ Sur l’estimation et son IC
+~ Différence, bornes : où lire l’ampleur ?
+~ « C’est très significatif, donc très efficace », dit-il : que regarder vraiment ?
+- Sur la puissance prévue / Sur le facteur d’impact / Sur le titre
+~ Résultat significatif : quelle donnée dit s’il est important ?
+
+@ r61-v71-lca-577
+= Effectif suffisant : quel facteur élargit encore l’intervalle de confiance ? ⇒ Une grande variabilité
+~ Écart-type élevé, mesures dispersées : quel facteur ?
+~ Tensions allant de 90 à 210 dans le même groupe : pourquoi l’IC est-il si large ?
+- Un tirage au sort / Une mesure automatique / Un double insu
+~ Deux essais de même taille, IC du second deux fois plus large : pourquoi ?
+
+@ r61-v71-lca-578
+= Quelle situation fait privilégier la sensibilité d’un test ? ⇒ Dépister la phénylcétonurie
+~ Maladie grave et traitable, deuxième test prévu : quelle situation ?
+~ Trois jours de vie, sang au talon : pourquoi accepter de nombreux faux positifs ?
+- Étayer un signalement judiciaire / Poser une indication d’amputation / Affirmer un cancer
+~ Exemple de programme où un faux négatif serait dramatique : lequel ?
+
+@ r61-v71-lca-579
+= Forest plot d’une méta-analyse : à quoi sert la ligne verticale ? ⇒ Elle marque l’absence d’effet
+~ RR = 1, différence = 0 : à quoi sert ce trait ?
+~ Un carré tombe pile sur le trait du milieu : que veut dire cette étude ?
+- Elle indique la date / Elle classe les études / Elle donne le poids
+~ Ligne centrale d’un graphique en forêt : à quoi sert-elle ?
+
+@ r61-v71-lca-580
+= Performances d’un test diagnostique : comment gagner en sensibilité ? ⇒ Abaisser le seuil de positivité
+~ Moins de malades manqués, spécificité sacrifiée : quel réglage ?
+~ Troponine, on veut ne manquer aucun infarctus : comment régler le test ?
+- Doubler le nombre de sujets sains / Exclure les cas douteux / Monter la limite supérieure
+~ Courbe ROC : comment se déplacer vers plus de sensibilité ?
+
+@ r61-v71-lca-581
+= Odds ratio et risque relatif : quand s’éloignent-ils l’un de l’autre ? ⇒ Si l’événement est fréquent
+~ Plus de 10 %, effet exagéré : dans quelle condition ?
+~ OR à 4, RR à 2 : quelle caractéristique du critère explique l’écart ?
+- Si l’exposition est ancienne / Si les groupes sont égaux / Si l’analyse est ajustée
+~ Cas où lire l’odds ratio comme un risque relatif trompe : lequel ?

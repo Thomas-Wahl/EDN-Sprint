@@ -793,3 +793,10 @@ C(Carte("v71-322-27", "322-13", "medicaments", "L’antibiotique qui vide les au
     "Antibiotique",
     "Il faut augmenter les AVK et revoir la contraception.",
     ("Collège national de pharmacologie médicale (CNPM) · Référentiel, item 322 Décision thérapeutique personnalisée", "https://pharmacomedicale.org"), saisie=unique("+La rifampicine", "La clarithromycine", "L’amoxicilline", "La fosfomycine")))
+C(Carte("v71-322-28", "322-13", "medicaments", "Pas avec un verre de lait", "unique", 2,
+    "Interaction pharmacocinétique : quel exemple dans le tube digestif ?",
+    ["Calcium diminuant l’absorption de la ciprofloxacine"],
+    ["Chélation", "Prises espacées"],
+    "Exemple",
+    "Une interaction pharmacodynamique joue sur l’effet, pas sur la concentration.",
+    ("Collège national de pharmacologie médicale (CNPM) · Référentiel, item 322 Décision thérapeutique personnalisée", "https://pharmacomedicale.org"), saisie=unique("+Calcium diminuant l’absorption de la ciprofloxacine", "IEC et spironolactone hyperkaliémiants", "Tramadol et ISRS", "Deux médicaments du QT")))

@@ -503,3 +503,17 @@ C(Carte("v71-005-07", "005-13", "methodologie", "Sûr de lui, mais à tort", "un
     "Catégorie",
     "Le plan était mauvais alors que son exécution était correcte.",
     ("HAS · Gestion des risques et sécurité du patient : erreur humaine, barrières, culture de sécurité", "https://www.has-sante.fr"), saisie=unique("+Faute", "Raté", "Violation", "Oubli")))
+C(Carte("v71-005-08", "005-07", "maladies", "L’ordonnance fautive", "unique", 2,
+    "Faute médicale : quel exemple à propos d’une ordonnance ?",
+    ["Prescription non conforme aux données acquises"],
+    ["État de la science", "Recommandations"],
+    "Exemple",
+    "Un mauvais résultat ne suffit pas à prouver une faute.",
+    ("Collège des enseignants de médecine légale · Référentiel, item 5 Responsabilités médicales", "https://www.legifrance.gouv.fr"), saisie=unique("+Prescription non conforme aux données acquises", "Prescription d’un générique", "Prescription dactylographiée", "Prescription renouvelée par téléphone")))
+C(Carte("v71-005-09", "005-07", "maladies", "Il ne lui a rien dit", "unique", 2,
+    "Responsabilité médicale : comment classe-t-on un défaut d’information ?",
+    ["Une faute d’humanisme"],
+    ["Perte de chance", "Dignité"],
+    "Catégorie",
+    "Le geste peut avoir été parfaitement réalisé.",
+    ("Collège des enseignants de médecine légale · Référentiel, item 5 Responsabilités médicales", "https://www.legifrance.gouv.fr"), saisie=unique("+Une faute d’humanisme", "Une faute technique", "Un aléa thérapeutique", "Une infraction routière")))

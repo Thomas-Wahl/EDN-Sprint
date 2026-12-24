@@ -851,3 +851,10 @@ C(Carte("v71-183-33", "183-04", "prises-en-charge", "Le badge dosimètre", "uniq
     "Surveillance",
     "L’examen par le médecin du travail est alors annuel.",
     ("Code du travail · Articles R4624-10 à R4624-34 (suivi individuel de l’état de santé)", "https://www.legifrance.gouv.fr"), saisie=unique("+Suivi individuel renforcé", "Suivi individuel simple", "Suivi par le médecin traitant", "Suivi à la demande seulement")))
+C(Carte("v71-183-34", "183-03", "sante-publique", "L’air de l’atelier", "unique", 2,
+    "Médecin du travail : quel outil quantifie les solvants dans un atelier ?",
+    ["Les prélèvements atmosphériques"],
+    ["Pompe portée par le salarié", "Valeur limite"],
+    "Outil",
+    "Les visites des lieux de travail guident ces mesures.",
+    ("Collège des enseignants hospitalo-universitaires de médecine et santé au travail · Référentiel, item 183", "https://www.chu-rouen.fr/cismef"), saisie=unique("+Les prélèvements atmosphériques", "Les visites médicales", "Le registre du personnel", "Les questionnaires de sommeil")))

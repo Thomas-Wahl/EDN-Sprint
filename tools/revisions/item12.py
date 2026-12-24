@@ -1506,3 +1506,17 @@ C(Carte("v71-012-75", "012-09", "signes", "Ni sa chambre ni la sienne", "unique"
     "Endroit",
     "Une somnolence brutale après une boisson est l’autre indice.",
     ("Société française de médecine légale · Prise en charge des victimes", "https://www.sfml.fr"), saisie=unique("+Dans un lieu inconnu", "Dans sa propre voiture au volant", "Dans un service de dialyse", "Dans son bureau")))
+C(Carte("v71-012-76", "012-01", "sante-publique", "Quatre mots du Code pénal", "unique", 2,
+    "Agression sexuelle en droit pénal : quels quatre moyens la caractérisent ?",
+    ["Violence, contrainte, menace ou surprise"],
+    ["Absence de consentement", "Un seul suffit"],
+    "Moyens",
+    "Avant 15 ans, ces moyens n’ont pas à être prouvés.",
+    ("Légifrance · Code pénal, articles 222-22 à 222-33 et 226-14", "https://www.legifrance.gouv.fr"), saisie=unique("+Violence, contrainte, menace ou surprise", "Insulte, mépris, retard ou silence", "Jalousie, colère, ivresse ou regret", "Moquerie, dispute, oubli ou refus")))
+C(Carte("v71-012-77", "012-01", "sante-publique", "Pas en état de dire oui", "unique", 2,
+    "Consentement à un acte sexuel : qui ne peut le donner librement ?",
+    ["Une personne sous l’effet de substances"],
+    ["Alcool", "GHB"],
+    "Situation",
+    "Le consentement peut aussi être retiré à tout moment.",
+    ("Légifrance · Code pénal, articles 222-22 à 222-33 et 226-14", "https://www.legifrance.gouv.fr"), saisie=unique("+Une personne sous l’effet de substances", "Une personne célibataire", "Une personne de 40 ans", "Une personne déjà mariée")))

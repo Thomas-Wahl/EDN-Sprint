@@ -709,3 +709,17 @@ C(Carte("v71-109-23", "109-05", "mecanismes", "La hanche sans hauban", "unique",
     "Cause",
     "Une canne du côté sain diminue la boiterie.",
     ("Collège des enseignants de neurologie · Référentiel, item 109 Troubles de la marche et de l’équilibre", "https://www.cen-neurologie.fr"), saisie=unique("+Insuffisance des moyens fessiers", "Raccourcissement du tendon d’Achille", "Raideur du genou", "Rétraction des ischiojambiers")))
+C(Carte("v71-109-24", "109-06", "etiologies", "Une cause que l’on peut drainer", "unique", 2,
+    "Astasie-abasie : quelle lésion curable en cause ?",
+    ["Une hydrocéphalie à pression normale"],
+    ["Ponction soustractive", "Troubles urinaires"],
+    "Cause",
+    "Une dérivation peut améliorer la marche.",
+    ("Collège des enseignants de neurologie · Référentiel, item 109 Troubles de la marche et de l’équilibre", "https://www.cen-neurologie.fr"), saisie=unique("+Une hydrocéphalie à pression normale", "Une atrophie du cervelet", "Une leucoaraïose", "Un infarctus frontal")))
+C(Carte("v71-109-25", "109-06", "signes", "Au lit, tout va bien", "unique", 2,
+    "Astasie-abasie : que montre l’examen au lit ?",
+    ["Aucun déficit suffisant"],
+    ["Force conservée", "Debout impossible"],
+    "Résultat",
+    "Le trouble apparaît dès la station debout.",
+    ("Collège des enseignants de neurologie · Référentiel, item 109 Troubles de la marche et de l’équilibre", "https://www.cen-neurologie.fr"), saisie=unique("+Aucun déficit suffisant", "Une paraplégie", "Une hémianesthésie", "Une surdité")))

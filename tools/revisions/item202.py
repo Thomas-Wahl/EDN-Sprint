@@ -448,3 +448,24 @@ C(Carte("v71-202-11", "202-07", "germes", "Avant le premier flacon", "unique", 3
     "Virus",
     "Un antiviral préventif est parfois donné.",
     ("Club Rhumatismes et Inflammation (SFR) · Fiches pratiques de gestion des risques des biothérapies", "https://cri-net.com"), saisie=unique("+Hépatite B", "Hépatite E", "Dengue", "Rubéole")))
+C(Carte("v71-202-12", "202-09", "mecanismes", "Le donneur combat aussi", "unique", 3,
+    "Allogreffe de cellules souches hématopoïétiques : quel bénéfice immunitaire attendre ?",
+    ["Le greffon exerce un effet antileucémique"],
+    ["Lymphocytes T", "Maladie résiduelle"],
+    "Bénéfice",
+    "Le revers est la réaction du greffon contre l’hôte.",
+    ("SFGM-TC · Société francophone de greffe de moelle et de thérapie cellulaire", "https://www.sfgm-tc.com"), saisie=unique("+Le greffon exerce un effet antileucémique", "Le receveur retrouve ses lymphocytes", "La rate se régénère", "Le vaccin devient inutile")))
+C(Carte("v71-202-13", "202-09", "prises-en-charge", "Sans frère ni sœur", "unique", 2,
+    "Greffe de moelle allogénique sans fratrie compatible : vers qui se tourner ?",
+    ["Un donneur non apparenté"],
+    ["Registre", "Typage HLA"],
+    "Recours",
+    "Le sang de cordon et le donneur haplo-identique sont d’autres options.",
+    ("SFGM-TC · Société francophone de greffe de moelle et de thérapie cellulaire", "https://www.sfgm-tc.com"), saisie=unique("+Un donneur non apparenté", "Le patient lui-même", "Un porc transgénique", "Un voisin tiré au sort")))
+C(Carte("v71-202-14", "202-01", "medicaments", "La syllabe finale", "unique", 1,
+    "Thérapie ciblée en -nib : de quelle famille s’agit-il ?",
+    ["Un inhibiteur de tyrosine kinase"],
+    ["Voie orale", "Interactions"],
+    "Famille",
+    "Le suffixe -mab désigne les anticorps monoclonaux.",
+    ("Club Rhumatismes et Inflammation (SFR) · Fiches pratiques de gestion des risques des biothérapies", "https://cri-net.com"), saisie=unique("+Un inhibiteur de tyrosine kinase", "Un anticorps monoclonal", "Un agent alkylant", "Un antimétabolite")))

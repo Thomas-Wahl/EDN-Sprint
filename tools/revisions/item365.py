@@ -603,3 +603,10 @@ C(Carte("v71-365-16", "365-03", "signes", "Le plâtre qui serre", "unique", 1,
     "Signe",
     "Il faut alors fendre le plâtre.",
     ("SFAR 2011 · Prévention de la maladie thromboembolique veineuse périopératoire et immobilisation du membre inférieur", "https://sfar.org"), saisie=unique("+Doigts bleus ou froids", "Doigts qui bougent bien", "Peau sèche", "Plâtre tiède au séchage")))
+C(Carte("v71-365-17", "365-01", "prises-en-charge", "Protéger avant de poser", "unique", 2,
+    "Confection d’une contention plâtrée ou résine : comment éviter une plaie d’appui ?",
+    ["Les reliefs osseux sont matelassés"],
+    ["Malléoles", "Coton"],
+    "Précaution",
+    "Un plâtre trop serré expose au syndrome des loges.",
+    ("SOFCOT · Référentiel du collège d’orthopédie et de traumatologie, item 365", "https://www.sofcot.fr"), saisie=unique("+Les reliefs osseux sont matelassés", "La peau est huilée", "Le plâtre est percé", "Le membre est rasé")))

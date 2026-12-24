@@ -493,3 +493,10 @@ C(Carte("v71-054-17", "054-03", "etiologies", "Fébrile et refuse de marcher", "
     "Hypothèse",
     "Avant 4 ans, Kingella kingae est fréquente.",
     ("SOFOP · Collège de chirurgie orthopédique pédiatrique, item 54 Boiterie chez l’enfant", "https://www.sofop.org"), saisie=unique("+Infection ostéoarticulaire", "Synovite aiguë transitoire", "Ostéochondrite", "Fracture en cheveu")))
+C(Carte("v71-054-18", "054-06", "signes", "La main sur le genou", "unique", 1,
+    "Arthrite septique de hanche chez l’enfant : que déclenche l’examinateur ?",
+    ["Une douleur à la mobilisation passive"],
+    ["Rotation interne", "Refus d’appui"],
+    "Signe",
+    "CRP élevée et épanchement renforcent la suspicion.",
+    ("GPIP-SFP · Infections ostéoarticulaires de l’enfant, propositions 2023", "https://gpip.sfpediatrie.com"), saisie=unique("+Une douleur à la mobilisation passive", "Un craquement indolore", "Une hyperlaxité", "Un ressaut de Barlow")))

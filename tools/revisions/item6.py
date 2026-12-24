@@ -238,3 +238,10 @@ C(Carte("v71-006-05", "006-05", "sante-publique", "Pas seulement le cancer", "un
     "Médecin de ville",
     "Ces réunions existent aussi hors cancer.",
     ("HAS · Outils de sécurisation et d’autoévaluation des soins : RMM, check-list, RCP, protocoles pluriprofessionnels", "https://www.has-sante.fr"), saisie=unique("+Le médecin traitant peut participer", "Le conjoint peut voter", "Le pharmacien d’industrie peut voter", "L’assureur peut assister")))
+C(Carte("v71-006-06", "006-05", "sante-publique", "Pas à deux dans un couloir", "unique", 2,
+    "Réunion de concertation pluridisciplinaire en cancérologie : quelle condition de validité ?",
+    ["Un quorum"],
+    ["≥ 3 spécialités", "Avis tracé"],
+    "Condition",
+    "L’avis est consigné dans le dossier et expliqué au patient.",
+    ("HAS · Outils de sécurisation et d’autoévaluation des soins : RMM, check-list, RCP, protocoles pluriprofessionnels", "https://www.has-sante.fr"), saisie=unique("+Un quorum", "Un notaire", "Un vote du patient", "Un délai de deux mois")))

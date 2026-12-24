@@ -1698,3 +1698,24 @@ C(Carte("v71-158-58", "158-16", "prises-en-charge", "Enlever le plastique coupab
     "Geste",
     "L’extrémité est envoyée au laboratoire.",
     ("Surviving Sepsis Campaign 2021", "https://doi.org/10.1007/s00134-021-06506-y"), saisie=unique("+Retrait du cathéter", "Rinçage au sérum", "Verrou antibiotique", "Changement du pansement")))
+C(Carte("v71-158-59", "158-14", "prises-en-charge", "Les poches de sérum", "unique", 1,
+    "Première heure d’un choc septique : quelle mesure hémodynamique d’abord ?",
+    ["Remplir par cristalloïdes"],
+    ["30 mL/kg", "Avant les amines"],
+    "Mesure",
+    "La noradrénaline est débutée si la PAM reste basse.",
+    ("Surviving Sepsis Campaign 2021", "https://doi.org/10.1007/s00134-021-06506-y"), saisie=unique("+Remplir par cristalloïdes", "Débuter la dobutamine", "Transfuser deux culots", "Poser un ballon aortique")))
+C(Carte("v71-158-60", "158-14", "prises-en-charge", "Encore une poche ?", "unique", 2,
+    "Prise en charge du choc septique : comment décider d’une nouvelle perfusion ?",
+    ["Remplissage réévalué selon la réponse"],
+    ["Lever de jambes passif", "Surcharge évitée"],
+    "Principe",
+    "Une surcharge aggrave le pronostic.",
+    ("Surviving Sepsis Campaign 2021", "https://doi.org/10.1007/s00134-021-06506-y"), saisie=unique("+Remplissage réévalué selon la réponse", "Volume fixe quelle que soit la réponse", "Arrêt dès la première heure", "Débit constant sur 24 h")))
+C(Carte("v71-158-61", "158-14", "prises-en-charge", "Le corps étranger coupable", "unique", 1,
+    "Choc septique sur cathéter : quelle mesure de contrôle de la source ?",
+    ["L’ablation du matériel infecté"],
+    ["Foyer", "Dès que possible"],
+    "Mesure",
+    "Un abcès se draine, un obstacle urinaire se lève.",
+    ("Surviving Sepsis Campaign 2021", "https://doi.org/10.1007/s00134-021-06506-y"), saisie=unique("+L’ablation du matériel infecté", "Le rinçage à l’alcool", "Le changement du pansement", "La pose d’un second capteur")))

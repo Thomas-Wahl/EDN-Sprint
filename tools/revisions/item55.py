@@ -746,3 +746,10 @@ C(Carte("v71-055-13", "055-05", "signes", "Une culotte pour dormir", "unique", 2
     "Acquisition",
     "On ne parle d’énurésie qu’après 5 ans.",
     ("Collège national des pédiatres universitaires (CNPU) · Pédiatrie, item 55 Développement psychomoteur", "https://www.cnpu.fr"), saisie=unique("+La propreté nocturne", "La marche autonome", "La pince fine", "La lecture")))
+C(Carte("v71-055-14", "055-05", "seuils", "Sans couche au lit", "unique", 1,
+    "Sommeil et propreté nocturne de l’enfant : à quel âge s’acquiert-elle ?",
+    ["Vers 3 à 4 ans"],
+    ["Après la propreté diurne", "Avant l’énurésie"],
+    "Âge",
+    "On ne parle d’énurésie qu’après 5 ans.",
+    ("Collège national des pédiatres universitaires (CNPU) · Pédiatrie, item 55 Développement psychomoteur", "https://www.cnpu.fr"), saisie=unique("+Vers 3 à 4 ans", "Vers 12 mois", "Vers 7 à 8 ans", "Vers 18 mois")))

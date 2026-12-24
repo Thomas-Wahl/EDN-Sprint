@@ -1611,3 +1611,10 @@ C(Carte("v71-195-74", "195-03", "sante-publique", "Le gradient nord-sud", "uniqu
     "Région",
     "Les femmes sont deux à trois fois plus atteintes.",
     ("PNDS Artérite à cellules géantes (Horton), 2024", "https://has-sante.fr/upload/docs/application/pdf/2024-03/pnds_acg_vf_1.pdf"), saisie=unique("+La Scandinavie", "L’Afrique subsaharienne", "L’Asie du Sud-Est", "L’Amérique centrale")))
+C(Carte("v71-195-75", "195-03", "sante-publique", "Jamais à trente ans", "unique", 1,
+    "Épidémiologie de l’ACG et de la PPR : à quel âge surviennent-elles ?",
+    ["Après 50 ans"],
+    ["Pic vers 75 ans", "Femmes surtout"],
+    "Âge",
+    "Elles touchent davantage l’Europe du Nord.",
+    ("PNDS Artérite à cellules géantes (Horton), 2024", "https://has-sante.fr/upload/docs/application/pdf/2024-03/pnds_acg_vf_1.pdf"), saisie=unique("+Après 50 ans", "Avant 20 ans", "Entre 20 et 40 ans", "Dès la puberté")))

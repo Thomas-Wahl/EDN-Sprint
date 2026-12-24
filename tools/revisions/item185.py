@@ -600,3 +600,17 @@ C(Carte("v71-185-17", "185-04", "biologie", "Prescrire ou s’abstenir", "unique
     "Marqueur",
     "Elle aide, mais ne remplace pas l’examen clinique.",
     ("Collège français des enseignants en rhumatologie (COFER) et en médecine interne · Référentiel, item 185 Réaction inflammatoire", "https://www.lecofer.org"), saisie=unique("+Procalcitonine", "D-dimères", "Ferritine", "Fibrinogène")))
+C(Carte("v71-185-18", "185-01", "mecanismes", "Refermer la plaie", "unique", 1,
+    "Inflammation : à quelle issue aboutit-elle normalement ?",
+    ["À la réparation"],
+    ["Détersion", "Cicatrisation"],
+    "Issue",
+    "La CRP, synthétisée par le foie, redescend en parallèle.",
+    ("Collège français des enseignants en rhumatologie (COFER) et en médecine interne · Référentiel, item 185 Réaction inflammatoire", "https://www.lecofer.org"), saisie=unique("+À la réparation", "À la dégénérescence maligne", "À la calcification", "À l’atrophie du thymus")))
+C(Carte("v71-185-19", "185-01", "mecanismes", "Au-delà du foyer", "unique", 2,
+    "Réaction inflammatoire : que comporte-t-elle en plus du foyer local ?",
+    ["Une composante systémique"],
+    ["Cytokines", "Foie"],
+    "Signification",
+    "Elle ne dit rien de la cause.",
+    ("Collège français des enseignants en rhumatologie (COFER) et en médecine interne · Référentiel, item 185 Réaction inflammatoire", "https://www.lecofer.org"), saisie=unique("+Une composante systémique", "Une guérison acquise", "Une allergie", "Une tumeur cachée")))

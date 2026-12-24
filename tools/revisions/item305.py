@@ -460,3 +460,24 @@ C(Carte("v71-305-12", "305-05", "imagerie", "La trachée est si proche", "unique
     "Indication",
     "On cherche un envahissement de la trachée.",
     ("TNCD · Thésaurus national de cancérologie digestive, cancer de l’œsophage", "https://www.snfge.org/tncd"), saisie=unique("+Tumeur haute ou moyenne", "Tumeur du cardia", "Tumeur superficielle distale", "Tumeur métastatique au foie")))
+C(Carte("v71-305-13", "305-02", "etiologies", "Des paumes épaisses", "unique", 3,
+    "Cancer de l’œsophage familial : quel terrain cutané y expose ?",
+    ["Une kératodermie palmoplantaire héréditaire"],
+    ["Tylose", "Transmission dominante"],
+    "Terrain",
+    "Une surveillance endoscopique est proposée aux familles.",
+    ("TNCD · Thésaurus national de cancérologie digestive, cancer de l’œsophage", "https://www.snfge.org/tncd"), saisie=unique("+Une kératodermie palmoplantaire héréditaire", "Un psoriasis en gouttes", "Un vitiligo généralisé", "Une ichtyose du nourrisson")))
+C(Carte("v71-305-14", "305-02", "etiologies", "Fer bas et gorge serrée", "unique", 3,
+    "Carcinome épidermoïde de l’œsophage : quelle maladie avec carence en fer y expose ?",
+    ["Le syndrome de Plummer-Vinson"],
+    ["Membranes cervicales", "Femme"],
+    "Maladie",
+    "Alcool et tabac restent les premiers facteurs.",
+    ("TNCD · Thésaurus national de cancérologie digestive, cancer de l’œsophage", "https://www.snfge.org/tncd"), saisie=unique("+Le syndrome de Plummer-Vinson", "Le syndrome de Zollinger-Ellison", "Le syndrome de Rendu-Osler", "Le syndrome de Mallory-Weiss")))
+C(Carte("v71-305-15", "305-02", "etiologies", "Ce que voit le pathologiste", "unique", 2,
+    "Endobrachyœsophage : quel facteur histologique module le risque d’adénocarcinome ?",
+    ["La présence de dysplasie"],
+    ["Biopsies étagées", "Bas ou haut grade"],
+    "Facteur",
+    "La longueur atteinte compte aussi.",
+    ("TNCD · Thésaurus national de cancérologie digestive, cancer de l’œsophage", "https://www.snfge.org/tncd"), saisie=unique("+La présence de dysplasie", "La couleur de la muqueuse", "Le nombre d’anneaux", "Le pH gastrique")))

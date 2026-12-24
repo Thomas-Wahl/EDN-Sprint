@@ -1580,3 +1580,10 @@ C(Carte("v71-095-59", "095-14", "etiologies", "Le marteau-piqueur", "unique", 1,
     "Cause",
     "Une déclaration en maladie professionnelle est possible.",
     ("HAS · Syndrome du canal carpien : prise en charge (2012)", "https://www.has-sante.fr"), saisie=unique("+Des microtraumatismes professionnels", "Une exposition au bruit", "Une station assise", "Un travail de nuit")))
+C(Carte("v71-095-60", "095-05", "signes", "Elle fait des détours", "unique", 2,
+    "Sciatique ou douleur référée : quel indice pour la seconde ?",
+    ["Une irradiation sans trajet précis"],
+    ["S’arrête au genou", "Pas de déficit"],
+    "Indice",
+    "Elle vient souvent des articulaires postérieures ou de la hanche.",
+    ("COFER · Collège français des enseignants en rhumatologie, référentiel", "https://www.rhumatologie.asso.fr"), saisie=unique("+Une irradiation sans trajet précis", "Un Lasègue à 30°", "Une aréflexie achilléenne", "Une hypoesthésie du cinquième orteil")))

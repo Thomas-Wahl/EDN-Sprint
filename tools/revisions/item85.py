@@ -410,3 +410,17 @@ C(Carte("v71-085-20", "085-01", "mecanismes", "Des bras trop courts", "unique", 
     "Mécanisme",
     "Vers 65 ans, l’addition nécessaire se stabilise autour de 3 dioptries.",
     ("Collège des ophtalmologistes universitaires de France · Référentiel, item 85 Troubles de la réfraction", "https://www.sfo-online.fr"), saisie=unique("+Perte d’accommodation du cristallin", "Allongement du globe", "Opacité de la cornée", "Atteinte de la macula")))
+C(Carte("v71-085-21", "085-03", "signes", "De près et de loin", "unique", 2,
+    "Presbytie : quel effet chez qui portait déjà des lunettes de loin ?",
+    ["Elle s’ajoute à une myopie existante"],
+    ["Verres progressifs", "Dès 45 ans"],
+    "Effet",
+    "Un myope léger peut lire en retirant ses lunettes.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel, item 85 Troubles de la réfraction", "https://www.sfo-online.fr"), saisie=unique("+Elle s’ajoute à une myopie existante", "Elle annule le défaut", "Elle provoque une cataracte", "Elle rend daltonien")))
+C(Carte("v71-085-22", "085-03", "medicaments", "La forme du verre", "unique", 1,
+    "Presbytie : quelle correction pour lire ?",
+    ["Des verres convexes"],
+    ["Addition", "Loupe"],
+    "Correction",
+    "L’addition augmente jusque vers 60 ans.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel, item 85 Troubles de la réfraction", "https://www.sfo-online.fr"), saisie=unique("+Des verres convexes", "Des verres concaves", "Des verres teintés", "Des verres prismatiques")))

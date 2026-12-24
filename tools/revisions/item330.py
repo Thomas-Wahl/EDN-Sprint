@@ -2107,3 +2107,31 @@ C(Carte("v71-330-114", "330-02", "medicaments", "Un effet hormonal", "unique", 1
     "Diurétique",
     "L’impuissance et les troubles des règles ont le même mécanisme.",
     ("ANSM · Base de données publique des médicaments", "https://base-donnees-publique.medicaments.gouv.fr"), saisie=unique("+Spironolactone", "Furosémide", "Hydrochlorothiazide", "Acétazolamide")))
+C(Carte("v71-330-115", "330-14", "medicaments", "Deux jours sans trou", "unique", 2,
+    "Insuline d’action au-delà de 24 h : laquelle ?",
+    ["La dégludec"],
+    ["Basale", "Horaire souple"],
+    "Insuline",
+    "La glargine U100 couvre environ 24 heures.",
+    ("HAS · Fiches bon usage du médicament", "https://www.has-sante.fr"), saisie=unique("+La dégludec", "La lispro", "L’asparte", "La rapide humaine")))
+C(Carte("v71-330-116", "330-14", "medicaments", "Juste avant l’assiette", "unique", 2,
+    "Analogue rapide de l’insuline : quel profil d’action ?",
+    ["Début 10-15 min, durée 3-4 h"],
+    ["Lispro", "Bolus du repas"],
+    "Profil",
+    "L’insuline humaine rapide s’injecte 30 minutes avant.",
+    ("HAS · Fiches bon usage du médicament", "https://www.has-sante.fr"), saisie=unique("+Début 10-15 min, durée 3-4 h", "Début 2 h, durée 24 h", "Début 30 min, durée 6 h", "Début 4 h, durée 42 h")))
+C(Carte("v71-330-117", "330-14", "medicaments", "L’alarme débranchée", "unique", 2,
+    "Insuline et interactions : que masquent les bêtabloquants ?",
+    ["Les signes d’hypoglycémie"],
+    ["Palpitations", "Tremblements"],
+    "Effet masqué",
+    "Les sueurs, elles, persistent souvent.",
+    ("HAS · Fiches bon usage du médicament", "https://www.has-sante.fr"), saisie=unique("+Les signes d’hypoglycémie", "Les signes d’acidose", "Les signes d’infection", "Les signes de neuropathie")))
+C(Carte("v71-330-118", "330-14", "prises-en-charge", "La trousse du frigo", "unique", 1,
+    "Hypoglycémie : dans quelle situation choisir le glucagon ?",
+    ["Inconscient sans voie veineuse"],
+    ["Injection par un proche", "IM ou nasal"],
+    "Situation",
+    "Il est inefficace si les réserves hépatiques sont vides.",
+    ("HAS · Fiches bon usage du médicament", "https://www.has-sante.fr"), saisie=unique("+Inconscient sans voie veineuse", "Conscient et capable d’avaler", "Inconscient déjà perfusé", "Asymptomatique à 0,8 g/L")))

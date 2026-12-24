@@ -1899,3 +1899,17 @@ C(Carte("v71-071-42", "071-18", "signes", "Manger sans vomir après", "unique", 
     "Diagnostic",
     "L’obésité y est fréquemment associée.",
     ("APA · DSM-5-TR", "https://www.psychiatry.org/psychiatrists/practice/dsm"), saisie=unique("+L’hyperphagie boulimique", "L’anorexie mentale restrictive", "La potomanie", "Le mérycisme")))
+C(Carte("v71-071-43", "071-30", "signes", "Ce qui suit la crise", "unique", 1,
+    "Boulimie ou hyperphagie boulimique : quel signe plaide pour la première ?",
+    ["Des vomissements provoqués"],
+    ["Signe de Russell", "Poids normal"],
+    "Signe",
+    "L’hyperphagie boulimique conduit plus souvent à l’obésité.",
+    ("APA · DSM-5-TR", "https://www.psychiatry.org/psychiatrists/practice/dsm"), saisie=unique("+Des vomissements provoqués", "Une obésité fréquente", "Une absence de compensation", "Une honte après la crise")))
+C(Carte("v71-071-44", "071-30", "signes", "Encore capable de sourire", "unique", 3,
+    "Épisode dépressif à caractéristiques atypiques : que garde-t-il devant une bonne nouvelle ?",
+    ["Une réactivité de l’humeur"],
+    ["Hyperphagie", "Hypersomnie"],
+    "Caractéristique",
+    "La forme mélancolique perd cette capacité.",
+    ("APA · DSM-5-TR", "https://www.psychiatry.org/psychiatrists/practice/dsm"), saisie=unique("+Une réactivité de l’humeur", "Un ralentissement figé", "Une insomnie matinale", "Un délire de ruine")))

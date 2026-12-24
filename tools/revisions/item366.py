@@ -916,3 +916,10 @@ C(Carte("v71-366-29", "366-05", "seuils", "Vite, avant le dîner", "unique", 1,
     "Délai",
     "Au-delà de 48 heures, il n’a plus d’intérêt.",
     ("CNS et ANRS-MIE · Prise en charge des accidents d’exposition au VIH, VHB et VHC, recommandations du groupe d’experts", "https://cns.sante.fr"), saisie=unique("+Dans les 4 heures", "Dans les 5 jours", "Dans la semaine", "Dans le mois")))
+C(Carte("v71-366-30", "366-08", "prises-en-charge", "Déjà protégée", "unique", 2,
+    "AES, source AgHBs positive : qui n’a pas besoin de sérovaccination VHB ?",
+    ["La victime vaccinée répondeuse"],
+    ["Anti-HBs > 10 UI/L", "Protection durable"],
+    "Situation",
+    "Le risque VIH et VHC reste à évaluer.",
+    ("CNS et ANRS-MIE · Prise en charge des accidents d’exposition au VIH, VHB et VHC, recommandations du groupe d’experts", "https://cns.sante.fr"), saisie=unique("+La victime vaccinée répondeuse", "La victime jamais vaccinée", "La victime non répondeuse", "La victime au statut inconnu")))

@@ -818,3 +818,10 @@ C(Carte("v71-197-09", "197-07", "methodologie", "Fait pour les études", "unique
     "But",
     "Le diagnostic reste clinique.",
     ("ASAS · Classification criteria for axial spondyloarthritis, Ann Rheum Dis 2009", "https://doi.org/10.1136/ard.2009.108233"), saisie=unique("+Classification", "Remboursement", "Dépistage de masse", "Pronostic vital")))
+C(Carte("v71-197-10", "197-12", "imagerie", "Le talon à la sonde", "unique", 2,
+    "Spondyloarthrite : quelle imagerie sans rayons pour un talon douloureux ?",
+    ["L’échographie des enthésites"],
+    ["Doppler", "Insertion tendineuse"],
+    "Imagerie",
+    "La radiographie reste longtemps normale.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 197", "https://www.lecofer.org"), saisie=unique("+L’échographie des enthésites", "La scintigraphie osseuse", "La radiographie du calcanéum", "Le scanner du pied")))

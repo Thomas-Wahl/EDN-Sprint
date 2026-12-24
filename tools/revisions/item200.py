@@ -812,3 +812,17 @@ C(Carte("v71-200-21", "200-11", "etiologies", "Le sang trop fluide", "unique", 2
     "Cause",
     "L’hémophilie est la grande cause constitutionnelle.",
     ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 200", "https://www.rhumatologie.asso.fr"), saisie=unique("+Un surdosage en anticoagulant", "Une ostéoporose", "Une goutte", "Une borréliose")))
+C(Carte("v71-200-22", "200-02", "maladies", "Ni une, ni cinq", "unique", 1,
+    "Nombre d’articulations entre 2 et 4 : quel terme ?",
+    ["Oligoarthrite"],
+    ["Genou et cheville", "Asymétrique"],
+    "Terme",
+    "Elle est aiguë en dessous de six semaines.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 200", "https://www.rhumatologie.asso.fr"), saisie=unique("+Oligoarthrite", "Monoarthrite", "Polyarthrite", "Périarthrite")))
+C(Carte("v71-200-23", "200-02", "signes", "Long à se mettre en route", "unique", 1,
+    "Arthrite aiguë : quel signe au lever ?",
+    ["Un dérouillage matinal prolongé"],
+    ["> 30 minutes", "Rythme inflammatoire"],
+    "Signe",
+    "L’arthrose dérouille en quelques minutes.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 200", "https://www.rhumatologie.asso.fr"), saisie=unique("+Un dérouillage matinal prolongé", "Un blocage bref et soudain", "Un craquement isolé", "Une hyperlaxité")))

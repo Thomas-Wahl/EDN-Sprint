@@ -1055,3 +1055,10 @@ C(Carte("v71-186-38", "186-11", "sante-publique", "Le gant du soignant", "unique
     "Allergène",
     "Les blocs opératoires utilisent désormais des gants sans cette matière.",
     ("Collège des enseignants d’allergologie (CEA/SFA) · Référentiel, item 186", "https://www.lefrancaisdesallergies.fr"), saisie=unique("+Le latex", "La farine", "Les persulfates", "Les isocyanates")))
+C(Carte("v71-186-39", "186-12", "biologie", "Une liste de couleurs, et après ?", "unique", 2,
+    "Tests IgE multiallergéniques : que ne remplacent-ils pas ?",
+    ["Le bilan allergologique"],
+    ["Interrogatoire", "Prick-tests"],
+    "Limite",
+    "Ils orientent, mais une sensibilisation peut rester muette.",
+    ("Collège des enseignants d’allergologie (CEA/SFA) · Référentiel, item 186", "https://www.lefrancaisdesallergies.fr"), saisie=unique("+Le bilan allergologique", "La prise de sang", "Le carnet de vaccination", "Le bilan lipidique")))

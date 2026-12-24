@@ -1492,3 +1492,10 @@ C(Carte("v71-132-60", "132-06", "signes", "Un jour oui, un jour non", "unique", 
     "Évolution",
     "Les neuroleptiques y sont dangereux.",
     ("Consensus DLB 2017 · McKeith", "https://doi.org/10.1212/WNL.0000000000004058"), saisie=unique("+Des fluctuations cognitives", "Une dégradation linéaire", "Une amélioration continue", "Une perte brutale par paliers")))
+C(Carte("v71-132-61", "132-06", "etiologies", "D’abord le caractère", "unique", 2,
+    "Trouble neurocognitif : quelle cause neurodégénérative commence par la conduite sociale ?",
+    ["La dégénérescence fronto-temporale"],
+    ["Désinhibition", "Avant 65 ans"],
+    "Cause",
+    "La mémoire est longtemps préservée.",
+    ("Consensus DLB 2017 · McKeith", "https://doi.org/10.1212/WNL.0000000000004058"), saisie=unique("+La dégénérescence fronto-temporale", "La maladie d’Alzheimer", "L’hydrocéphalie à pression normale", "L’encéphalopathie alcoolique")))

@@ -2027,3 +2027,24 @@ C(Carte("v71-342-84", "342-01", "signes", "Il ne se réveille pas entre deux", "
     "Définition",
     "Une crise tonico-clonique qui dure 5 minutes suffit aussi.",
     ("ESC 2018 · Syncope", "https://doi.org/10.1093/eurheartj/ehy037"), saisie=unique("+Crises sans reprise de conscience", "Crises dix fois par semaine", "Crises avec fièvre", "Crises avec morsure de langue")))
+C(Carte("v71-342-85", "342-04", "etiologies", "Dans le fauteuil du dentiste", "unique", 1,
+    "Syncope vasovagale : quel stimulus peut la déclencher ?",
+    ["Une douleur intense"],
+    ["Émotion", "Station debout prolongée"],
+    "Stimulus",
+    "Les prodromes permettent souvent de s’allonger à temps.",
+    ("ESC 2018 · Syncope", "https://doi.org/10.1093/eurheartj/ehy037"), saisie=unique("+Une douleur intense", "Un repas léger", "Une sieste", "Une lecture")))
+C(Carte("v71-342-86", "342-04", "etiologies", "L’arbre qui inquiète", "unique", 2,
+    "Syncope du sujet jeune : quel antécédent évoque une cause cardiaque ?",
+    ["Une mort subite familiale"],
+    ["Avant 40 ans", "Canalopathie"],
+    "Antécédent",
+    "On regarde l’ECG à la recherche d’un QT long ou d’un Brugada.",
+    ("ESC 2018 · Syncope", "https://doi.org/10.1093/eurheartj/ehy037"), saisie=unique("+Une mort subite familiale", "Une migraine maternelle", "Une allergie du frère", "Une épilepsie de l’oncle")))
+C(Carte("v71-342-87", "342-04", "signes", "Le cœur juste avant", "unique", 2,
+    "Cause cardiaque d’une syncope : de quelle sensation est-elle précédée ?",
+    ["Des palpitations"],
+    ["Début brutal", "Fin rapide"],
+    "Symptôme",
+    "Les nausées et les sueurs évoquent plutôt une cause vasovagale.",
+    ("ESC 2018 · Syncope", "https://doi.org/10.1093/eurheartj/ehy037"), saisie=unique("+Des palpitations", "Des bâillements", "Des nausées", "Des sueurs chaudes")))

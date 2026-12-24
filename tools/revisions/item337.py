@@ -3210,3 +3210,17 @@ C(Carte("v71-337-156", "337-17", "prises-en-charge", "Le chauffe-eau du voisin",
     "Recherche",
     "On coupe l’appareil, on aère, on évacue.",
     ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+Les autres occupants exposés", "Les porteurs de méningocoque", "Les donneurs de rein", "Les allergiques au latex")))
+C(Carte("v71-337-157", "337-22", "medicaments", "41 °C et des pilules", "unique", 2,
+    "Intoxication à la cocaïne avec hyperthermie : quelle mesure physique ?",
+    ["Le refroidissement"],
+    ["Glace", "Ventilateur"],
+    "Mesure",
+    "Les benzodiazépines traitent l’agitation et l’HTA.",
+    ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+Le refroidissement", "La contention", "La surélévation des jambes", "La décompression digestive")))
+C(Carte("v71-337-158", "337-12", "medicaments", "Le réveil ne dure pas", "unique", 2,
+    "Flumazénil injecté : que craindre une heure plus tard ?",
+    ["Une resédation possible"],
+    ["Demi-vie courte", "Surveillance"],
+    "Crainte",
+    "Il est contre-indiqué en cas de prise associée de tricycliques.",
+    ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+Une resédation possible", "Une hyperglycémie", "Une fièvre", "Une surdité")))

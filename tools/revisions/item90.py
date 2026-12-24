@@ -1692,3 +1692,17 @@ C(Carte("v71-090-81", "090-06", "signes", "À table, le cou gonfle", "unique", 1
     "Cause",
     "Le calcul est souvent senti au doigt dans le canal de Wharton.",
     ("Collège français d’ORL · Pathologie des glandes salivaires", "https://www.orlfrance.org"), saisie=unique("+Lithiase submandibulaire", "Lymphome cervical", "Tumeur de la thyroïde", "Kyste du tractus thyréoglosse")))
+C(Carte("v71-090-82", "090-07", "etiologies", "La joue du vieillard en été", "unique", 2,
+    "Sialite aiguë avec pus à l’ostium : quelle cause typique ?",
+    ["Parotidite bactérienne du sujet âgé déshydraté"],
+    ["Bouche sèche", "Staphylocoque doré"],
+    "Cause",
+    "On réhydrate et on traite par antibiotique.",
+    ("Collège français d’ORL · Pathologie des glandes salivaires", "https://www.orlfrance.org"), saisie=unique("+Parotidite bactérienne du sujet âgé déshydraté", "Oreillons du nourrisson vacciné", "Sarcoïdose de l’adulte", "Kyste branchial de l’enfant")))
+C(Carte("v71-090-83", "090-07", "etiologies", "Un côté, puis l’autre", "unique", 1,
+    "Inflammation des glandes salivaires : quelle cause est souvent bilatérale ?",
+    ["Les oreillons"],
+    ["Non-vacciné", "Contagieux"],
+    "Cause",
+    "La vaccination ROR les a rendus rares.",
+    ("Collège français d’ORL · Pathologie des glandes salivaires", "https://www.orlfrance.org"), saisie=unique("+Les oreillons", "La lithiase", "La parotidite à pyogènes", "La tumeur mixte")))

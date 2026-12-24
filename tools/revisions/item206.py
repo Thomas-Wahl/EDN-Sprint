@@ -880,3 +880,10 @@ C(Carte("v71-206-40", "206-03", "seuils", "Du sang ou du rosé", "unique", 2,
     "Seuil",
     "On compare avec un prélèvement veineux.",
     ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 206", "https://cep.splf.fr"), saisie=unique("+> 50 % du sang", "> 5 % du sang", "> 10 % du sang", "Égal à zéro")))
+C(Carte("v71-206-41", "206-07", "imagerie", "La courbe de Damoiseau", "unique", 2,
+    "Épanchement pleural, radiographie de face debout : comment est son bord ?",
+    ["Une limite supérieure concave"],
+    ["Cul-de-sac comblé", "Opacité dense"],
+    "Aspect",
+    "On n’y voit pas de bronchogramme aérien.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 206", "https://cep.splf.fr"), saisie=unique("+Une limite supérieure concave", "Une limite en escalier", "Une limite spiculée", "Une limite inférieure convexe")))

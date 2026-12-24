@@ -1434,3 +1434,17 @@ C(Carte("v71-149-44", "149-10", "mecanismes", "L’activation en masse", "unique
     "Mécanisme",
     "La clindamycine réduit la production de toxine.",
     ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Un superantigène", "Un anticorps bloquant", "Un complexe immun glomérulaire", "Un embole septique")))
+C(Carte("v71-149-45", "149-07", "medicaments", "Quatre jours au lieu de six", "unique", 2,
+    "Angine à streptocoque A, allergie à la pénicilline seule : quel antibiotique ?",
+    ["Céfuroxime-axétil, 4 jours"],
+    ["TDR positif", "Céphalosporine"],
+    "Antibiotique",
+    "L’azithromycine est réservée aux contre-indications à toutes les bêtalactamines.",
+    ("SPILF-SFP-GPIP 2021 · Antibiothérapie des infections ORL", "https://www.infectiologie.com"), saisie=unique("+Céfuroxime-axétil, 4 jours", "Amoxicilline, 6 jours", "Ciprofloxacine, 7 jours", "Doxycycline, 10 jours")))
+C(Carte("v71-149-46", "149-07", "prises-en-charge", "Une gorge, un cœur", "unique", 1,
+    "Angine à streptocoque A : que prévient l’antibiotique ?",
+    ["Le rhumatisme articulaire aigu"],
+    ["Cardite", "Bouillaud"],
+    "Complication",
+    "Il réduit aussi la contagion et la durée des symptômes.",
+    ("SPILF-SFP-GPIP 2021 · Antibiothérapie des infections ORL", "https://www.infectiologie.com"), saisie=unique("+Le rhumatisme articulaire aigu", "Le lupus", "La polyarthrite rhumatoïde", "La goutte")))

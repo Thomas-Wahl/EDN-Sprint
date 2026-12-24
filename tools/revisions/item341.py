@@ -966,3 +966,10 @@ C(Carte("v71-341-31", "341-11", "seuils", "Des artères sous surveillance", "uni
     "Période",
     "Le spasme artériel peut causer un infarctus cérébral retardé.",
     ("European Stroke Organisation · Guidelines for the management of intracranial aneurysms and subarachnoid haemorrhage, Cerebrovasc Dis 2013", "https://doi.org/10.1159/000346087"), saisie=unique("+J4 à J14", "J1 à J2", "J21 à J30", "Après J45")))
+C(Carte("v71-341-32", "341-06", "biologie", "Aucun tube ne s’éclaircit", "unique", 2,
+    "Hémorragie méningée : quel aspect du LCS au recueil ?",
+    ["Uniformément rosé dans les 3 tubes"],
+    ["Pas de caillot", "Xanthochromie après 12 h"],
+    "Aspect",
+    "Une piqûre traumatique s’éclaircit au fil des tubes.",
+    ("Collège des enseignants de neurologie · Référentiel, item 341", "https://www.cen-neurologie.fr"), saisie=unique("+Uniformément rosé dans les 3 tubes", "Trouble dans le premier tube", "Clair puis purulent", "Eau de roche")))

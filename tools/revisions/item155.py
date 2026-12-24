@@ -1478,3 +1478,17 @@ C(Carte("v71-155-25", "155-33", "germes", "Le rasoir et les petits boutons", "un
     "Bactérie",
     "L’épilation et le rasage favorisent l’inoculation.",
     ("CEDEF · Collège des enseignants en dermatologie de France, item 155", "https://www.sfdermato.org"), saisie=unique("+S. aureus", "P. aeruginosa", "S. pyogenes", "E. coli")))
+C(Carte("v71-155-26", "155-05", "etiologies", "Pas toujours un champignon", "unique", 2,
+    "Ongle épaissi, prélèvement mycologique négatif : quelle maladie évoquer ?",
+    ["Un psoriasis unguéal"],
+    ["Dépressions en dé à coudre", "Taches saumon"],
+    "Maladie",
+    "On répète l’examen avant de conclure.",
+    ("ANOFEL · Association française des enseignants de parasitologie et mycologie", "https://anofel.net"), saisie=unique("+Un psoriasis unguéal", "Un impétigo", "Une gale", "Un érysipèle")))
+C(Carte("v71-155-27", "155-05", "biologie", "On peut s’en passer", "unique", 2,
+    "Prélèvement mycologique non nécessaire : dans quelle situation ?",
+    ["Premier épisode typique de vulvovaginite"],
+    ["Prurit", "Leucorrhées blanches"],
+    "Situation",
+    "Une récidive ou un échec le rendrait utile.",
+    ("ANOFEL · Association française des enseignants de parasitologie et mycologie", "https://anofel.net"), saisie=unique("+Premier épisode typique de vulvovaginite", "Ongle épaissi avant terbinafine", "Teigne du cuir chevelu", "Échec du traitement local")))

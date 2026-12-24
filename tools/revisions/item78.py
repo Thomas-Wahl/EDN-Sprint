@@ -912,3 +912,17 @@ C(Carte("v71-078-28", "078-09", "signes", "La nuit d’après", "unique", 1,
     "Délai",
     "Avec la méthadone, le manque commence plus tard, vers 24 à 48 heures.",
     ("Collège universitaire national des enseignants d’addictologie (CUNEA) · Référentiel d’addictologie, item 78", "https://www.cunea.fr"), saisie=unique("+6 à 12 heures", "30 à 60 minutes", "5 à 7 jours", "3 à 4 semaines")))
+C(Carte("v71-078-29", "078-16", "medicaments", "Remplacer pour stabiliser", "unique", 1,
+    "Sevrage aux opioïdes : par quoi remplacer l’héroïne ?",
+    ["Buprénorphine ou méthadone"],
+    ["Sublinguale", "Sirop ou gélule"],
+    "Traitements",
+    "Le lopéramide et l’hydratation soulagent les symptômes.",
+    ("HAS · Stratégies thérapeutiques pour les personnes dépendantes des opiacés : place des traitements de substitution (2004)", "https://www.has-sante.fr"), saisie=unique("+Buprénorphine ou méthadone", "Naloxone ou naltrexone", "Diazépam ou baclofène", "Varénicline ou bupropion")))
+C(Carte("v71-078-30", "078-16", "complications", "La dose d’avant", "unique", 1,
+    "Syndrome de sevrage aux opioïdes passé : quel danger en cas de reprise ?",
+    ["Overdose après perte de tolérance"],
+    ["Sortie de prison", "Naloxone"],
+    "Danger",
+    "Un kit de naloxone est remis à la sortie.",
+    ("HAS · Stratégies thérapeutiques pour les personnes dépendantes des opiacés : place des traitements de substitution (2004)", "https://www.has-sante.fr"), saisie=unique("+Overdose après perte de tolérance", "Hépatite après jeûne", "Épilepsie après sommeil", "Allergie après repos")))

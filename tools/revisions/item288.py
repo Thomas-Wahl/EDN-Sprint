@@ -608,3 +608,17 @@ C(Carte("v71-288-09", "288-13", "prises-en-charge", "Un geste de cinq minutes", 
     "Geste",
     "Il soulage surtout pendant les trois premiers jours.",
     ("SNFCP · Recommandations pour la pratique clinique sur le traitement de la maladie hémorroïdaire (2016)", "https://www.snfcp.org"), saisie=unique("+Incision-excision du caillot", "Ligature élastique", "Sclérose à la polidocanol", "Hémorroïdectomie")))
+C(Carte("v71-288-10", "288-03", "mecanismes", "L’amarre qui lâche", "unique", 3,
+    "Physiopathologie hémorroïdaire : quelle attache cède ?",
+    ["Le ligament de Parks"],
+    ["Coussinets", "Prolapsus"],
+    "Attache",
+    "Les coussinets glissent alors vers le bas.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 288 Pathologie hémorroïdaire", "https://www.snfge.org"), saisie=unique("+Le ligament de Parks", "Le ligament rond", "Le ligament de Treitz", "Le ligament de Cooper")))
+C(Carte("v71-288-11", "288-03", "mecanismes", "Vingt minutes, porte fermée", "unique", 1,
+    "Maladie hémorroïdaire et constipation : quel mécanisme ?",
+    ["Une hyperpression lors de la poussée"],
+    ["Efforts", "Selles dures"],
+    "Mécanisme",
+    "Fibres et temps court aux toilettes limitent ce phénomène.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 288 Pathologie hémorroïdaire", "https://www.snfge.org"), saisie=unique("+Une hyperpression lors de la poussée", "Une infection des glandes", "Une ischémie colique", "Une allergie locale")))
