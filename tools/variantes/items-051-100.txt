@@ -688,6 +688,7 @@ x L’amblyopie se traite mieux à l’adolescence ⇄ L’amblyopie se traite m
 ~ Taille qui casse, poids qui se maintient : quel type de cause chercher ?
 ~ Ralentissement statural isolé chez un enfant bien nourri : quelle orientation ?
 - Anorexie mentale / Mucoviscidose
+~ Dix ans, dernier de la classe, plutôt rond, même pointure depuis deux ans : quelle orientation ?
 
 @ r61-rcsp-v-pond
 = Retard pondéral puis statural, diarrhée chronique, ballonnement. Évoquer ? ⇒ Maladie cœliaque
@@ -709,18 +710,21 @@ x Un enfant double sa taille de naissance à 1 an ⇄ Un enfant double sa taille
 ~ Retard de taille : à partir de quel écart à la moyenne ?
 ~ En dessous de quelle valeur parle-t-on de petite taille ?
 - < −1 DS / < −4 DS
+~ Courbe de croissance sous la dernière ligne du carnet : à quel écart cela correspond-il ?
 
 @ r61-rcsp-w-diag2
 = Retard statural, poids infléchi avant la taille : orientation ? ⇒ Cause nutritionnelle ou digestive
 ~ Poids qui décroche avant la taille : quel type de cause ?
 ~ Courbe de poids puis courbe de taille infléchies : quelle orientation ?
 - Excès de cortisol / Puberté précoce
+~ D’abord il maigrit, puis il ne grandit plus, ventre ballonné : quelle orientation ?
 
 @ r61-rcsp-w-diag3
 = Fille de petite taille inexpliquée : examen génétique à faire ? ⇒ Caryotype
 ~ Petite fille sans cause trouvée à son retard de taille : quel test génétique ?
 ~ Retard statural chez une fille : quel examen élimine un Turner ?
 - Recherche FMR1 / Typage HLA-B27
+~ Fille de 9 ans, 1,18 m, cou large : quel prélèvement demander ?
 
 @ r61-rcsp-w-norm
 = Vitesse de croissance normale entre 4 ans et la puberté ? ⇒ ≈ 5 à 6 cm/an
@@ -1088,16 +1092,19 @@ x On attend 48 heures avant d’agir ⇄ C’est une urgence chirurgicale
 ~ Rhume de hanche : que sais-tu ?
 ~ Hanche irritée après une rhinopharyngite : vrai ou faux ?
 + Le repos et un antalgique suffisent ⇄ Un antibiotique est nécessaire
+~ Hanche douloureuse après un rhume, 5 ans : quelles affirmations sont exactes ?
 
 @ r61-boit-y-ar4
 = Associez la situation à l’examen de première intention. ⇒ Hanche douloureuse : échographie
 ~ Enfant qui boite : quel examen selon la situation ?
 ~ Relie chaque boiterie à l’examen à faire d’abord.
+~ Enfant qui boite aux urgences : associe chaque tableau à son premier examen.
 
 @ r61-boit-y-ar5
 = Range chaque cause de boiterie selon l’âge typique. ⇒ 4-8 ans : ostéochondrite
 ~ Causes de boiterie : enfant ou adolescent ?
 ~ À quel âge chaque cause de boiterie survient-elle ?
+~ Boiterie à 5 ans ou à 13 ans : classe ces causes selon l’âge.
 
 @ r61-boit-z-aeg
 = Boiterie, fièvre et altération de l’état général chez l’enfant : hypothèse prioritaire ? ⇒ Infection ostéoarticulaire
@@ -1349,6 +1356,7 @@ x On attend 48 heures avant d’agir ⇄ C’est une urgence chirurgicale
 ~ Vers quel âge un bébé tient-il assis tout seul ?
 ~ Assis sans soutien : à quel âge ?
 - ≈ 5 mois / ≈ 14 mois
+~ Bébé de 7 mois qui bascule encore : vers quand tiendra-t-il assis seul ?
 
 @ r61-dpm-w-petit
 = Âge habituel de la copie d’un rond ? ⇒ 3 ans
@@ -1465,6 +1473,7 @@ x On attend 48 heures avant d’agir ⇄ C’est une urgence chirurgicale
 ~ Quel retard de parole inquiète à 2 ans ?
 ~ 2 ans, dit huit mots isolés : quel jalon manque ?
 - Phrases complexes absentes / Dessin d’un carré absent / Nom des couleurs inconnu
+~ Deux ans, une quinzaine de mots, jamais « encore gâteau » : quel jalon manque ?
 
 @ r61-v70-055-15
 = Plateforme TND : pour quels enfants est-elle ouverte ? ⇒ 0 à 12 ans
@@ -1484,6 +1493,7 @@ x On attend 48 heures avant d’agir ⇄ C’est une urgence chirurgicale
 ~ Comment appelle-t-on le trouble spécifique du nombre ?
 ~ CE2, lit bien, compte encore sur ses doigts, tables impossibles : quel trouble ?
 - Dyslexie / Dysgraphie / TDAH
+~ Élève vif, bon lecteur, incapable de comparer 47 et 74 : quel trouble ?
 
 # --- item 56 ---
 
@@ -4492,6 +4502,7 @@ x Deux antipsychotiques valent mieux qu’un ⇄ Un seul antipsychotique est don
 ~ Isolement et étrangetés s’installant lentement chez un étudiant : quel type de début ?
 ~ Schizophrénie débutant sur plusieurs mois sans épisode aigu : mode de début ?
 - Saisonnier / Post-partum
+~ Étudiant qui s’enferme peu à peu depuis un an : quel mode de début ?
 
 @ r61-scz-v-def-duree
 = Classe ces troubles psychotiques selon leur durée. ⇒ Bref, puis schizophréniforme, puis schizophrénie
@@ -4605,12 +4616,14 @@ x Les hallucinations en font partie ⇄ Les hallucinations relèvent du syndrome
 ~ « Une voix redit tout ce que je pense » : comment l’appelle-t-on ?
 ~ Automatisme mental : quel symptôme double chaque pensée ?
 - Rumination / Écholalie / Coq-à-l’âne
+~ « Tout ce que je pense est répété tout haut » : quel symptôme psychotique ?
 
 @ r61-v69-063-02
 = Visions que le patient sait irréelles : quel terme ? ⇒ Hallucinose
 ~ Il voit des petits personnages et dit qu’ils n’existent pas : quel mot ?
 ~ Perception sans objet, critiquée par le patient : comment l’appelle-t-on ?
 - Obsession / Confusion / Métamorphopsie
+~ Veuve qui voit des enfants au salon et en sourit, lucide : quel terme ?
 
 @ r61-v69-063-03
 = Repli et étrangeté des mois avant un premier épisode psychotique : quel nom ? ⇒ Prodromes
@@ -4693,6 +4706,7 @@ x Les hallucinations en font partie ⇄ Les hallucinations relèvent du syndrome
 ~ Combien de temps dure en moyenne une psychose avant d’être traitée ?
 ~ Durée habituelle de psychose non traitée ?
 - 2 à 3 jours / 6 à 8 semaines / 20 ans
+~ Voix entendues depuis longtemps, première consultation à 23 ans : quel retard habituel ?
 
 @ r61-v70-063-12
 = Sourires sans lien avec le discours chez un schizophrène : quel signe ? ⇒ Paramimies
@@ -4713,6 +4727,7 @@ x Les hallucinations en font partie ⇄ Les hallucinations relèvent du syndrome
 ~ Quelle hallucination porte sur les sensations du corps ?
 ~ Consommateur de cocaïne, « bêtes sous la peau » : quel sens est atteint ?
 - Auditive / Intrapsychique / Visuelle
+~ « On me tord les organes », dit un schizophrène : quel type d’hallucination ?
 
 @ r61-v70-063-15
 = Vrai jumeau d’un schizophrène : quel est son risque ? ⇒ ≈ 45 %
@@ -4740,6 +4755,7 @@ x Les hallucinations en font partie ⇄ Les hallucinations relèvent du syndrome
 ~ Quelle est la prévalence de la schizophrénie sur la vie entière ?
 ~ Ville de 100 000 habitants : quelle proportion de schizophrènes attendre ?
 - Environ 0,01 % / Environ 0,1 % / Environ 5 %
+~ « C’est très rare, non ? », demande la mère d’un schizophrène : quelle fréquence citer ?
 
 @ r61-v70-063-19
 = Schizophrénie : quel médicament aggrave l’akinésie et mime le négatif ? ⇒ Halopéridol
@@ -5088,6 +5104,7 @@ x Un appétit augmenté écarte le diagnostic ⇄ L’appétit peut être augmen
 ~ Pourquoi éviter un antidépresseur seul si une bipolarité est probable ?
 ~ Antidépresseur sans thymorégulateur dans une dépression bipolaire : quel danger ?
 - Dépendance physique / Dyskinésie tardive
+~ Dépression avec père bipolaire, paroxétine seule prescrite : que redouter ?
 
 @ r61-bip-valproate-ancien
 = Valproate chez la femme en âge de procréer : ancienne règle ou règle actuelle ? ⇒ Actuel : contre-indiqué sauf échec des alternatives, programme de prévention des grossesses
@@ -5106,12 +5123,14 @@ x Un appétit augmenté écarte le diagnostic ⇄ L’appétit peut être augmen
 ~ Quel profil de dépression fait penser à la bipolarité ?
 ~ Dépression : quelle présentation suggère un trouble bipolaire ?
 - Tristesse après un deuil récent / Fatigue matinale isolée
+~ Déprimée depuis ses 17 ans par épisodes, dort 14 heures : quel profil ?
 
 @ r61-bip-w-dep-semio
 = Épisode dépressif caractérisé : durée minimale des symptômes ? ⇒ 2 semaines
 ~ Depuis combien de temps au moins faut-il être déprimé pour poser le diagnostic ?
 ~ Durée requise pour un épisode dépressif caractérisé ?
 - 1 semaine / 3 mois
+~ Triste et sans envie depuis cinq jours : quelle durée manque au diagnostic ?
 
 @ r61-bip-w-ltt-tcc
 = Trouble bipolaire : approche visant à régulariser les rythmes de vie ? ⇒ Thérapie des rythmes sociaux
@@ -5194,6 +5213,7 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 ~ « Je n’aime même plus mes enfants » : quel symptôme de dépression ?
 ~ Dépression : comment nommer la perte de tout sentiment ?
 - Logorrhée / Exaltation / Hypermnésie
+~ « Je regarde mon bébé et je ne sens rien » : quel symptôme dépressif ?
 
 @ r61-v69-064-02
 = Manie aiguë chez un patient sous antidépresseur : que faire de celui-ci ? ⇒ L’arrêter
@@ -5388,6 +5408,7 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 ~ Quel trouble de l’humeur se cache souvent derrière une dépression très précoce ?
 ~ Dépression sévère à 19 ans, mère sous lithium : que suspecter ?
 - Trouble somatoforme / Deuil compliqué / Hypothyroïdie
+~ Étudiant de 20 ans, dépression brutale, oncle hospitalisé pour manie : quelle maladie craindre ?
 
 @ r61-v70-064-29
 = Dépression atypique : quel trouble du sommeil et de l’appétit ? ⇒ Hypersomnie et hyperphagie
@@ -6388,6 +6409,7 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 ~ Trouble de l’adaptation : quand appeler le psychiatre ?
 ~ Stress et tristesse : quel signe rend la situation grave ?
 - Pleurs pendant l’entretien / Fatigue en fin de journée
+~ Rupture récente, anxiété et pleurs : quel élément impose l’avis du psychiatre ?
 
 @ r61-p66-w-psy-anx
 = Trouble anxieux : indication d’un avis psychiatrique ? ⇒ Échec des traitements de première ligne
@@ -6590,6 +6612,7 @@ x Il s’agit d’une forme bénigne ⇄ Il s’agit d’une forme grave
 ~ Quel médecin prévenir pour un épuisement professionnel ?
 ~ Enseignante épuisée par ses classes, en arrêt : quel médecin peut adapter son poste ?
 - Médecin expert / Médecin de garde / Médecin scolaire
+~ Infirmière vidée par ses gardes, reprise envisagée : qui peut aménager son poste ?
 
 @ r61-v70-066-12
 = Trouble de l’adaptation avec insomnie : combien de temps au plus un hypnotique ? ⇒ 4 semaines
@@ -7612,6 +7635,7 @@ x Un défaut d’éducation parentale en est la cause ⇄ L’éducation parenta
 ~ Il refuse, provoque et s’emporte, sans jamais agresser : quel trouble ?
 ~ Colère et défi depuis {7-10} mois chez un enfant : quel nom ?
 - Dyslexie / Phobie scolaire
+~ « Non » à tout, accuse les autres, jamais de coups ni de vols : quel diagnostic ?
 
 @ r61-v70-068-01
 = Trouble des conduites : quel signe précoce est de mauvais pronostic ? ⇒ Cruauté envers les animaux
@@ -7632,6 +7656,7 @@ x Un défaut d’éducation parentale en est la cause ⇄ L’éducation parenta
 ~ Quel trouble transgresse les règles sociales de façon répétée ?
 ~ 12 ans, racket, fugues, incendie de poubelle : quel trouble ?
 - Trouble anxieux / Autisme / Mutisme
+~ 14 ans, exclu trois fois, vole et frappe sans remords : quel trouble ?
 
 # --- item 69 ---
 
@@ -7845,6 +7870,7 @@ x Un défaut d’éducation parentale en est la cause ⇄ L’éducation parenta
 = Amaigrissement de l’adolescente : causes organiques à éliminer ? ⇒ Hyperthyroïdie ; Maladie cœliaque ; Diabète de type 1
 ~ Adolescente qui maigrit : quelles maladies du corps écarter ?
 ~ Avant de conclure à une anorexie mentale : que rechercher ?
+~ 15 ans, 6 kg perdus, nie vouloir mincir : quels diagnostics organiques chercher ?
 
 @ r61-am-j3-bou1
 = Crises boulimiques avec purges : quand hospitaliser ? ⇒ Hypokaliémie sévère ; Risque suicidaire ; Addiction sévère associée
@@ -8047,6 +8073,7 @@ x Un défaut d’éducation parentale en est la cause ⇄ L’éducation parenta
 ~ Anorexie sans critère de gravité : quel mode de soins ?
 ~ Anorexie mentale débutante : quelle organisation des soins ?
 - Suivi par un nutritionniste isolé / Nutrition parentérale à domicile
+~ IMC à 17, pouls normal, famille motivée : quelle organisation des soins ?
 
 @ r61-am-z2-an1
 = Anorexie mentale : diagnostics différentiels psychiatriques ? ⇒ Dépression ; Phobie alimentaire ; Psychose
@@ -8187,6 +8214,7 @@ x Un défaut d’éducation parentale en est la cause ⇄ L’éducation parenta
 ~ Vomissements répétés chez une boulimique : quel ion doser ?
 ~ Boulimie et troubles du rythme : quelle anomalie du ionogramme ?
 - Hypermagnésémie / Hyperphosphatémie
+~ Émail abîmé, vomissements quotidiens, crampes : quel trouble ionique craindre ?
 
 @ r61-bou-w-clin
 = Boulimie avec vomissements provoqués : signe de Russell ? ⇒ Callosités du dos de la main
@@ -8329,6 +8357,7 @@ x Un défaut d’éducation parentale en est la cause ⇄ L’éducation parenta
 ~ Adolescent qui boit, urine beaucoup et maigrit malgré l’appétit : que craindre ?
 ~ Maigrir en mangeant et en buvant beaucoup : quel diagnostic ?
 - Maladie d’Addison / Boulimie
+~ « Anorexie » supposée, mais se lève quatre fois la nuit pour boire : quelle maladie ?
 
 @ r61-tca-ov3-hb1
 = Obésité, crises avec perte de contrôle, sans vomissements : diagnostic ? ⇒ Hyperphagie boulimique
@@ -8409,6 +8438,7 @@ x Un défaut d’éducation parentale en est la cause ⇄ L’éducation parenta
 ~ Quel rythme de gain de poids fixer à une anorexique suivie en ville ?
 ~ Objectif pondéral réaliste en consultation pour anorexie ?
 - 2 kg par jour / 4 kg par semaine / 100 g par an
+~ Contrat de poids avec une adolescente anorexique suivie en ville : quel gain fixer ?
 
 @ r61-v70-071-03
 = Boulimie : quelle comorbidité assombrit le plus le pronostic ? ⇒ Personnalité borderline
@@ -8422,6 +8452,7 @@ x Un défaut d’éducation parentale en est la cause ⇄ L’éducation parenta
 ~ D’où vient l’amylase élevée d’une patiente qui se fait vomir ?
 ~ Amylase haute sans pancréatite chez une boulimique : quelle glande ?
 - Intestinale / Osseuse / Musculaire
+~ Joues rondes, vomissements provoqués, amylase haute, ventre indolore : quelle origine ?
 
 @ r61-v70-071-05
 = Enfant hypotonique bébé, puis faim insatiable et obésité : quelle maladie ? ⇒ Prader-Willi
@@ -9015,12 +9046,14 @@ x Une benzodiazépine se poursuit au long cours ⇄ Une benzodiazépine est à �
 ~ Quel produit ne pas donner en même temps que cette ampoule d’olanzapine ?
 ~ Très agité, olanzapine IM à l’instant, interne tenté d’ajouter : quel produit éviter ?
 - Fer / Hydroxyzine orale / Mélatonine
+~ Ampoule d’olanzapine reçue, patient toujours agité : quelle association interdire ?
 
 @ r61-v70-074-08
 = Sédation d’une agitation par loxapine : quelle voie sauf refus ? ⇒ Orale
 ~ Quelle voie proposer d’abord au patient agité coopérant ?
 ~ Agité, accepte de parler et de boire : quelle voie choisir ?
 - Rectale / Transdermique / Nasale
+~ « D’accord, je prends quelque chose », dit un patient tendu : par quelle voie ?
 
 @ r61-v70-074-09
 = Zopiclone : quel effet indésirable gustatif ? ⇒ Goût amer
@@ -9763,6 +9796,7 @@ x Réduire sa consommation est inutile ⇄ Réduire sa consommation peut être u
 ~ Quelle substance agit sur le système de récompense ?
 ~ Fume dans les cinq minutes du réveil : quelle molécule manque la nuit ?
 - Benzène / Acétone / Ammoniac
+~ Patch, gomme et cigarette électronique : quelle molécule apportent-ils ?
 
 @ r61-v70-075-35
 = Arrêt du tabac : quel antipsychotique doser rapidement ? ⇒ Clozapine
@@ -9833,6 +9867,7 @@ x Réduire sa consommation est inutile ⇄ Réduire sa consommation peut être u
 ~ À quoi sert un CAARUD ?
 ~ CAARUD : quelle aide aux usagers de drogues ?
 - Hébergement définitif / Désintoxication obligatoire
+~ Local où l’on distribue des seringues stériles et du café : quelle mission ?
 
 @ r61-alc-b3-audit1
 = AUDIT-C : thèmes des trois questions ? ⇒ Fréquence de consommation ; Verres un jour typique ; Fréquence de 6 verres ou plus
@@ -10148,6 +10183,7 @@ x La dépression induite s’aggrave en général après sevrage ⇄ La dépress
 = Associe chaque complication de l’alcool à l’organe atteint. ⇒ Cirrhose : foie ; neuropathie : nerf ; cardiomyopathie : cœur
 ~ Alcool : quel organe pour quelle maladie ?
 ~ Relie chaque dégât de l’alcool à son organe.
+~ Service d’alcoologie : associe chaque maladie du buveur à l’organe touché.
 
 @ r61-alc-v-marqueurs-vf
 = Marqueurs biologiques de consommation d’alcool : vrai ou faux ? ⇒ GGT, VGM, CDT, chacun imparfait
@@ -10162,6 +10198,7 @@ x La CDT se normalise en 24 heures ⇄ La CDT se normalise en quelques semaines
 ~ Patient partagé entre boire et arrêter : que doit faire le soignant ?
 ~ Entretien motivationnel : comment traiter l’hésitation du patient ?
 - La résoudre à sa place / L’interpréter comme un mensonge
+~ « Je voudrais arrêter, mais j’aime ça » : comment traiter cette hésitation ?
 
 @ r61-alc-v-pec
 = Principes de prise en charge d’un trouble de l’usage d’alcool ? ⇒ Objectif décidé avec le patient ; Sevrage encadré ; Suivi au long cours
@@ -10179,6 +10216,7 @@ x La CDT se normalise en 24 heures ⇄ La CDT se normalise en quelques semaines
 = Complications sociales du mésusage d’alcool ? ⇒ Perte d’emploi ; Violences conjugales ; Accidents de la route
 ~ Boire trop : quels dégâts dans la vie sociale ?
 ~ Quels problèmes sociaux l’alcool entraîne-t-il ?
+~ Assistante sociale, dossier d’un buveur excessif : quelles conséquences y lire ?
 
 @ r61-alc-verre
 = Quantité d’alcool pur contenue dans un verre standard ? ⇒ 10 g
@@ -10251,6 +10289,7 @@ x Le soignant fixe seul l’objectif ⇄ L’objectif se choisit ensemble
 ~ Quel médicament aide à rester abstinent après un sevrage alcoolique ?
 ~ Prévenir la rechute alcoolique : quel traitement proposer d’abord ?
 - Méthadone / Morphine à libération prolongée
+~ Sevré depuis dix jours, « j’ai peur de replonger » : quel médicament proposer ?
 
 @ r61-alc-w-prev-evin
 = Prévention primaire du mésusage d’alcool : vrai ou faux ? ⇒ Loi Évin : encadre la publicité
@@ -10290,6 +10329,7 @@ x Le soignant fixe seul l’objectif ⇄ L’objectif se choisit ensemble
 ~ Buveur chronique et vitamine B1 : que sais-tu ?
 ~ Thiamine et alcool : tri du vrai et du faux.
 + Une voie injectable est préférée en urgence ⇄ Un régime riche en céréales suffit en urgence
+~ Buveur dénutri aux urgences, vitamine B1 : quelles affirmations sont exactes ?
 
 @ r61-alc-z-co2
 = Complication de l’alcool : digestive ou neurologique ? ⇒ Digestive : cirrhose, pancréatite, cancers ORL-œsophage ; neurologique : polyneuropathie, Wernicke, épilepsie de sevrage
@@ -10301,6 +10341,7 @@ x Le soignant fixe seul l’objectif ⇄ L’objectif se choisit ensemble
 = Complications cardiovasculaires de l’alcool ? ⇒ Cardiomyopathie dilatée ; Hypertension artérielle ; Fibrillation atriale
 ~ Alcool et cœur : quelles maladies ?
 ~ Quelles complications cardiovasculaires l’alcool provoque-t-il ?
+~ Cardiologue face à un gros buveur : quelles atteintes imputer à l’alcool ?
 
 @ r61-alc2-b-med1
 = Médicaments du maintien de l’abstinence en alcool ? ⇒ Acamprosate ; Naltrexone ; Disulfirame
@@ -10439,6 +10480,7 @@ x Le soignant fixe seul l’objectif ⇄ L’objectif se choisit ensemble
 ~ Jusqu’à quelle dose quotidienne prescrire le baclofène dans l’alcool ?
 ~ Quel plafond de dose fixe l’AMM du baclofène pour l’alcool ?
 - 20 mg / 150 mg / 200 mg
+~ Baclofène augmenté par paliers pour l’alcool : à quelle dose s’arrêter ?
 
 @ r61-v70-076-15
 = Entretien motivationnel : que fait coter une réglette de 0 à 10 ? ⇒ Importance et confiance
@@ -11131,12 +11173,14 @@ x On attend le sevrage pour soigner la dépression ⇄ On soigne la dépression 
 ~ Ptosis et œil dévié, pupille normale, diabète : quelle cause ?
 ~ Diabétique avec un III douloureux sans mydriase : que s’est-il passé ?
 - Tumeur du cerveau / Infection du sinus / Myasthénie
+~ Diplopie brutale à 65 ans, HbA1c à 10 %, pupilles égales : quel mécanisme ?
 
 @ r61-v69-081-05
 = Mydriase isolée qui résiste à la pilocarpine : quelle cause ? ⇒ Collyre atropinique
 ~ Pupille dilatée après avoir touché un patch de scopolamine : quel mécanisme ?
 ~ Pilocarpine sans effet sur une grande pupille : que soupçonner ?
 - Compression par anévrisme / Glaucome chronique / Névrite optique
+~ Infirmière à la pupille énorme après avoir préparé des gouttes : quelle cause ?
 
 @ r61-v69-081-06
 = Cataracte dense : quel examen explore la rétine derrière ? ⇒ Échographie B
@@ -11754,12 +11798,14 @@ x On attend que le cristallin soit blanc ⇄ On opère quand la gêne le justifi
 ~ Pupille droite qui s’ouvre quand la lumière revient sur elle : quelle structure est lésée ?
 ~ Signe de Marcus Gunn à droite : quelle atteinte ?
 - Ganglion ciliaire droit / Cristallin droit
+~ Lampe passée d’un œil à l’autre, la droite s’élargit : quelle structure touchée ?
 
 @ r61-vis-v-rpm-mydriase
 = Œil droit : mydriase, réflexe photomoteur direct et consensuel abolis, vision normale. Atteinte ? ⇒ Voie efférente droite (III)
 ~ Pupille droite large et figée, acuité normale : quelle voie est atteinte ?
 ~ Mydriase aréflexique sans baisse visuelle : quelle voie est lésée à droite ?
 - Voie sympathique droite / Rétine droite
+~ Voit 10/10 à droite, pupille large que rien ne contracte : quelle voie ?
 
 @ r61-vis-v2-cataracte
 = Cataracte, causes et traitement : vrai ou faux ? ⇒ Opacification du cristallin, surtout liée à l’âge
@@ -11801,6 +11847,7 @@ x L’angiographie se fait sans injection ⇄ L’angiographie nécessite une in
 ~ Névrite optique gauche complète : que font les pupilles quand on éclaire l’œil gauche ?
 ~ Éclairer un œil aveugle par atteinte du nerf optique : quel effet ?
 - La pupille droite seule se contracte / Les pupilles se dilatent fortement
+~ Lampe devant un œil gauche sans perception lumineuse : comment réagissent les pupilles ?
 
 @ r61-vis-v2-rpm-efferent
 = Paralysie du III droit et réflexe photomoteur : vrai ou faux ? ⇒ Mydriase droite aréflexique, consensuel gauche conservé
@@ -11814,6 +11861,7 @@ x La vision de l’œil droit est perdue ⇄ La vision de l’œil droit est con
 = Classe ces constats selon la voie atteinte. ⇒ Afférente : pupilles égales ; efférente : anisocorie
 ~ Réflexe pupillaire : l’anomalie est-elle afférente ou efférente ?
 ~ Trie ces signes pupillaires : nerf optique ou nerf III ?
+~ Examen des pupilles : range chaque anomalie, voie afférente ou voie efférente.
 
 @ r61-vis-w-cata-causes
 = Causes de cataracte en dehors de l’âge ? ⇒ Corticothérapie prolongée ; Diabète ; Traumatisme oculaire
@@ -11872,12 +11920,14 @@ x La vision périphérique disparaît d’abord ⇄ La vision centrale est touch
 ~ Petite pupille, paupière un peu tombante d’un même côté : quel syndrome ?
 ~ Atteinte sympathique cervicale : quel syndrome oculaire ?
 - Syndrome d’Horton / Myasthénie oculaire
+~ Fumeur, douleur du bras, petite pupille et paupière basse du même côté : quel syndrome ?
 
 @ r61-vis-w-rpm-iii
 = Mydriase droite aréflexique, ptosis, œil en bas et en dehors : atteinte ? ⇒ Nerf oculomoteur droit
 ~ Paupière fermée, œil dévié en dehors et pupille dilatée à droite : quel nerf ?
 ~ Ptosis, divergence et mydriase d’un côté : quelle atteinte ?
 - Nerf trochléaire droit / Nerf facial droit
+~ Anévrisme communicant postérieur, paupière tombée, grande pupille à droite : quel nerf ?
 
 @ r61-vis-w-rpm-optique
 = Atteinte du nerf optique droit et réflexes pupillaires : vrai ou faux ? ⇒ Pupilles égales, déficit pupillaire afférent
@@ -12286,12 +12336,14 @@ x La presbytie rend aveugle ⇄ La presbytie se corrige par des verres
 ~ Quel aspect maculaire signe une occlusion artérielle ?
 ~ Rideau noir total d’un œil au réveil, pupille peu réactive : quelle macula ?
 - Étoile d’exsudats / Trou maculaire / Pli rétinien
+~ Vue perdue d’un coup, rétine blanche : que voit-on au centre ?
 
 @ r61-v70-082-14
 = Scotome scintillant : combien de temps dure-t-il ? ⇒ 5 à 60 minutes
 ~ Quelle durée caractérise une aura visuelle typique ?
 ~ Zigzags brillants qui s’étendent vers la droite : quelle durée attendre ?
 - 12 heures / 24 heures / 10 secondes
+~ Arc brillant qui grandit puis s’efface avant le mal de tête : quelle durée ?
 
 @ r61-v70-082-15
 = Décollement de rétine : quels signes annoncent la déchirure ? ⇒ Myodésopsies et phosphènes
@@ -12699,12 +12751,14 @@ x La presbytie rend aveugle ⇄ La presbytie se corrige par des verres
 ~ Quand un antibiotique local est-il justifié dans une conjonctivite ?
 ~ Yeux collés le matin, adulte sans terrain : quand ajouter un antibiotique local ?
 - Dès la moindre rougeur / Pendant un mois / Après guérison
+~ Conjonctivite purulente banale, « il me faut un collyre antibiotique » : pour qui le réserver ?
 
 @ r61-v70-083-13
 = Atropine en collyre : dans quelle situation est-elle dangereuse ? ⇒ Angle étroit
 ~ Quelle particularité de la chambre antérieure contre-indique les cycloplégiques ?
 ~ Hypermétrope de 68 ans, on veut dilater sa pupille : que craindre ?
 - Astigmatisme / Kératite / Presbytie
+~ Uvéite à soigner chez une hypermétrope âgée : quelle anatomie contre-indique l’atropine ?
 
 @ r61-v70-083-14
 = Hémorragie sous-conjonctivale : quel effort peut la déclencher ? ⇒ Toux ou vomissements
@@ -13751,6 +13805,7 @@ x La vision reste normale ⇄ La vision chute
 ~ Quelle caractéristique sépare l’orgelet du chalazion ?
 ~ Bouton rouge du bord palpébral depuis deux jours : quel signe tranche ?
 - Récidive au même tarse / Consistance dure / Absence de rougeur
+~ Paupière gonflée, orgelet ou chalazion ? Quel détail à la base du cil décide ?
 
 @ r61-v70-086-08
 = Chalazion : quel traitement initial ? ⇒ Chaleur et massages
@@ -15442,6 +15497,7 @@ x On attend que le déficit régresse ⇄ On appelle le 15 aussitôt
 ~ Il ne bouge plus le bras mais tout est normal neurologiquement : où chercher ?
 ~ Quelle cause non neurologique empêche de bouger un membre ?
 - Tumeur cérébrale / Compression médullaire
+~ Enfant qui ne se sert plus de son bras, réflexes parfaits : où chercher la cause ?
 
 @ r61-defn-w-urg
 = Suspicion d’AVC à domicile : premier appel ? ⇒ 15
@@ -15618,6 +15674,7 @@ x On attend que le déficit régresse ⇄ On appelle le 15 aussitôt
 ~ Quelle faiblesse passagère suit une crise focale ?
 ~ Bras inerte vingt minutes après des secousses du même bras : quel phénomène ?
 - Aura migraineuse / Syndrome de Horner / Claudication médullaire
+~ Fausse alerte AVC : hémiparésie qui cède une heure après une convulsion : quel nom ?
 
 @ r61-v70-091-19
 = Faiblesse douloureuse des ceintures chez un sujet de 72 ans : quelle maladie ? ⇒ Pseudopolyarthrite rhizomélique
@@ -15967,6 +16024,7 @@ x L’ENMG se demande avant l’examen ⇄ L’ENMG suit l’examen clinique
 ~ Quelle maladie mêle signes centraux et périphériques ?
 ~ 61 ans, main creuse, langue qui frémit, sensibilité normale : quelle maladie ?
 - SEP / Guillain-Barré / Syndrome du canal carpien
+~ Pied qui steppe, mollet qui tressaute, Babinski, aucune perte de sensibilité : quelle maladie ?
 
 # --- item 93 ---
 
@@ -17975,6 +18033,7 @@ x Une douleur qui cède au repos est un drapeau rouge ⇄ Une douleur nocturne q
 ~ Quelle part des lombalgies évolue bien en un mois et demi ?
 ~ Lumbago avant-hier, craint l’invalidité : quelle évolution annoncer ?
 - ≈ 5 % / ≈ 20 % / ≈ 40 %
+~ Salle d’attente pleine de lumbagos récents : combien iront bien en six semaines ?
 
 @ r61-v70-094-25
 = Lombalgie aiguë : quel questionnaire repère le risque de passage à la chronicité ? ⇒ STarT Back
@@ -19611,6 +19670,7 @@ x L’aura est sans lien avec l’AVC ⇄ L’aura augmente le risque d’AVC
 ~ Migraine typique, examen normal : quel bilan demander ?
 ~ Céphalée de tension typique : quelle imagerie ?
 - EEG / Radiographie des sinus
+~ « Faites-moi un scanner », migraineuse connue, examen normal : que prescrire ?
 
 @ r61-mig-w-tension
 = Céphalée en casque, pression bilatérale, sans aggravation à l’effort : diagnostic ? ⇒ Céphalée de tension
@@ -28181,12 +28241,14 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Glaucome sans hypertonie : que cherche-t-on à obtenir ?
 ~ Traitement d’un glaucome à pression normale : quelle cible ?
 - Augmenter la perfusion par des lunettes / Remplacer le cristallin / Assécher la conjonctive
+~ Nerf optique creusé, tension oculaire à 14 : que doit faire le collyre ?
 
 @ r61-glc-w-formes-pn
 = Neuropathie glaucomateuse avec PIO restant inférieure à 21 mmHg : forme ? ⇒ Glaucome à pression normale
 ~ Excavation papillaire avec tension oculaire à 15 : quel glaucome ?
 ~ Quelle forme de glaucome a une pression inférieure à 21 ?
 - Glaucome néovasculaire / Glaucome pigmentaire / Glaucome cortisonique
+~ Migraineuse, champ visuel amputé, 16 mmHg aux deux yeux : quel glaucome ?
 
 @ r61-voix-parkinson
 = Caractéristiques de la dysarthrie parkinsonienne ? ⇒ Voix monotone et faible
@@ -29158,12 +29220,14 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Par quoi commencer devant un trouble des conduites ?
 ~ Garçon de 8 ans agressif partout depuis un an : que proposer d’abord ?
 - Lithium / Hospitalisation / Clonidine
+~ Fils bagarreur, foyer débordé : quelle prise en charge proposer avant tout médicament ?
 
 @ r61-v71-068-02
 = Colères extrêmes et irritabilité permanente avant 10 ans : quel diagnostic du DSM-5 ? ⇒ Dysrégulation d’humeur explosive
 ~ Quel trouble du DSM-5 décrit un enfant irritable en permanence avec accès de rage ?
 ~ Enfant de 9 ans, rages presque quotidiennes depuis 18 mois : quel diagnostic du DSM-5 ?
 - Trouble panique / Phobie scolaire / Encoprésie
+~ Sept ans, crises violentes trois fois par semaine, irritable entre-temps : quel diagnostic ?
 
 @ r61-v71-058-02
 = Vaginisme : quelle prise en charge en première intention ? ⇒ Sexothérapie et rééducation
@@ -29525,6 +29589,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quel examen montre des fractures de côtes trop récentes pour la radiographie ?
 ~ Bébé de 5 mois, ecchymoses, clichés sans fracture : quel examen ajouter ?
 - Ostéodensitométrie / Arthrographie / Doppler
+~ Côtes suspectes chez un bébé secoué, radiographies muettes : quel examen complémentaire ?
 
 @ r61-v71-057-04
 = Bilan osseux de maltraitance : pourquoi un cliché par segment ? ⇒ Lésions fines mieux vues
@@ -29931,12 +29996,14 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quelle pupille est malade dans un syndrome de Claude Bernard-Horner ?
 ~ Ptosis discret, écart de 2 mm lumière éteinte, 1 mm allumée : quelle pupille ?
 - La plus réactive / Celle de droite / La plus ovale
+~ Anisocorie qui se creuse quand on éteint la lampe : quel côté est malade ?
 
 @ r61-v71-081-05
 = En pleine lumière, l’écart entre pupilles augmente : laquelle fonctionne mal ? ⇒ La plus grande
 ~ Quelle pupille est malade dans une paralysie du nerf III ?
 ~ Écart de 3 mm au soleil, à peine visible dans l’ombre : quelle pupille ?
 - La plus réactive / Celle de gauche / La plus étroite
+~ Anisocorie qui se creuse quand on allume la lampe : quel côté est malade ?
 
 @ r61-v71-081-06
 = Pourquoi le diabétique garde-t-il sa pupille dans une paralysie du III ? ⇒ Ischémie du centre du nerf
@@ -30024,6 +30091,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Quel diagnostic évite d’étiqueter bipolaire un enfant irritable depuis un an ?
 ~ 8 ans, crises trois fois par semaine, grognon entre-temps depuis deux ans : quel diagnostic ?
 - Mutisme sélectif / Trouble cyclothymique / Trouble du langage
+~ « Est-il bipolaire ? », enfant toujours irritable, rages fréquentes : quel diagnostic proposer ?
 
 @ r61-v71-068-05
 = À partir de quand le mauvais comportement d’un enfant devient-il un trouble ? ⇒ Retentissement durable
@@ -30888,6 +30956,7 @@ x Le tabac et l’alcool y sont rares ⇄ Le tabac et l’alcool y sont fréquen
 ~ Par quel nerf passent les fibres du sphincter de l’iris droit ?
 ~ Pupille droite large, paupière tombante, engagement redouté : quel nerf comprimé ?
 - Nerf trochléaire droit / Nerf vague droit / Nerf accessoire droit
+~ Engagement temporal, pupille droite qui s’ouvre : quel nerf est écrasé ?
 
 @ r61-v71-096-01
 = Quel groupe de maladies donne une mononeuropathie multiple ? ⇒ Vascularites
