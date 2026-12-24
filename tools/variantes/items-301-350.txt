@@ -397,6 +397,7 @@ x Un ventre souple exclut le cancer ⇄ Un examen normal n’exclut pas le cance
 ~ Quelle pigmentation accompagne cette polypose hamartomateuse ?
 ~ Enfant, douleurs abdominales, invagination, bouche tachetée : quel signe ?
 - Angiomes stellaires / Xanthélasmas / Adénomes sébacés
+~ Taches brunes péribuccales et polypes du grêle : comment nommer ces taches ?
 
 @ r61-v70-301-14
 = Voie festonnée du cancer colique : quel gène est muté ? ⇒ BRAF
@@ -1054,6 +1055,7 @@ x Les cabines UV préparent la peau sans risque ⇄ Les cabines UV augmentent le
 ~ Quelle épaisseur fait discuter la recherche du ganglion sentinelle ?
 ~ Dos, Breslow à 1,6 mm, ganglions non palpables : quel seuil est franchi ?
 - 0,3 mm / 8 mm / 10 mm
+~ Mélanome fin ou épais : dès quel Breslow l’exérèse ganglionnaire se discute-t-elle ?
 
 @ r61-v70-302-41
 = Kératose de la lèvre inférieure d’un marin fumeur : quel nom ? ⇒ Chéilite actinique
@@ -1186,6 +1188,7 @@ x Les cabines UV préparent la peau sans risque ⇄ Les cabines UV augmentent le
 ~ Quelle supplémentation après l’ablation de l’estomac ?
 ~ Opéré d’une linite, sort demain : quelle vitamine programmer ?
 - B6 / K / PP
+~ Plus de facteur intrinsèque après chirurgie : que piquer chaque mois ?
 
 @ r61-v70-303-06
 = Cancer du cardia : pourquoi augmente-t-il ? ⇒ Reflux et obésité
@@ -3981,6 +3984,7 @@ x Une scintigraphie est faite d’emblée ⇄ Le bilan dépend du niveau de risq
 ~ Biopsie prostatique en 3+4 : comment la traduire en ISUP ?
 ~ Gleason 7 à grade 3 dominant : quel groupe pronostique ?
 - 4 / 0 / 6
+~ Prostate, grade 3 majoritaire et 4 minoritaire : quel chiffre ISUP ?
 
 @ r61-v69-310-02
 = Après 80 ans, quelle part des hommes a un cancer latent de la prostate ? ⇒ Plus de la moitié
@@ -4448,12 +4452,14 @@ x Une scintigraphie est faite d’emblée ⇄ Le bilan dépend du niveau de risq
 ~ Quel lien entre hypertrophie et tumeur maligne ?
 ~ Opéré d’un adénome, demande s’il est protégé du cancer : quel lien expliquer ?
 - Protection totale / Cause virale commune / Cancer devient HBP
+~ « Mon adénome va-t-il dégénérer ? » : que répondre sur le lien des deux maladies ?
 
 @ r61-v70-310-63
 = Cancer de la prostate : pourquoi reste-t-il longtemps muet ? ⇒ Loin de l’urètre
 ~ Quelle raison anatomique explique l’absence de signes urinaires ?
 ~ PSA élevé, aucun trouble pour uriner : comment l’expliquer ?
 - Lésion bénigne / Vessie forte / Traitement ancien
+~ Zone périphérique de la prostate : pourquoi la tumeur gêne-t-elle peu la miction ?
 
 @ r61-v70-310-64
 = Cancer de la prostate : quelle origine géographique augmente le risque ? ⇒ Afro-antillaise
@@ -5477,12 +5483,14 @@ x Une seule lecture suffit ⇄ Une seconde lecture est prévue
 ~ Petite tumeur du sein enlevée : que faire sur le reste du sein ?
 ~ Après une chirurgie conservatrice du sein, quel traitement local ?
 - Curage axillaire / Radiothérapie du sein opposé
+~ Quadrantectomie, marges saines : quel complément réduit la récidive locale ?
 
 @ r61-sein-ov3-tam1
 = Ménopausée sous tamoxifène, métrorragies : diagnostic à éliminer ? ⇒ Cancer de l’endomètre
 ~ Saignement sous tamoxifène après la ménopause : que chercher ?
 ~ Quel cancer le tamoxifène favorise-t-il ?
 - Cancer du vagin / Cancer de la vulve
+~ Muqueuse utérine à 15 mm sous anti-œstrogène mammaire : que craindre ?
 
 @ r61-sein-photo
 = Associe chaque anomalie cutanée à son interprétation. ⇒ Peau d’orange, rétraction, ulcération, eczéma du mamelon
@@ -5994,6 +6002,7 @@ x Le tamoxifène protège de la phlébite ⇄ Le tamoxifène augmente le risque 
 ~ Petites élevures dures de la peau près d’une tumeur mammaire : que sont-elles ?
 ~ Extension cutanée en grains d’un cancer du sein : comment l’appelle-t-on ?
 - Comédons / Kystes épidermiques / Nævus
+~ Peau du sein infiltrée de petits plombs à distance de la tumeur : quel terme ?
 
 @ r61-v69-312-17
 = Mammographie avant la ménopause : à quel moment du cycle ? ⇒ Première moitié
@@ -6054,12 +6063,14 @@ x Le tamoxifène protège de la phlébite ⇄ Le tamoxifène augmente le risque 
 ~ Porteuse de BRCA2, cancer du sein métastatique HER2 négatif : quelle classe ?
 ~ Olaparib : à quelle famille appartient-il ?
 - Anti-EGFR / Anti-VEGF / Inhibiteur de tyrosine kinase ALK
+~ Réparation de l’ADN déjà défaillante : quelle classe exploite cette faiblesse tumorale ?
 
 @ r61-v69-312-26
 = Cancer du sein métastatique hormonosensible, HER2 négatif : quelle classe ajouter à l’hormonothérapie ? ⇒ Anti-CDK4/6
 ~ Palbociclib, associé à l’hormonothérapie : quelle classe ?
 ~ RH+, HER2 négatif, métastases osseuses : quelle classe associer à l’hormonothérapie ?
 - Anti-BRAF / Anti-VEGF seul / Rituximab
+~ Bloquer le cycle cellulaire en G1 avec un anti-aromatase : quelle classe ?
 
 @ r61-v69-312-27
 = Cancer du sein triple négatif : quel traitement systémique de base ? ⇒ Chimiothérapie
@@ -6161,12 +6172,14 @@ x Le tamoxifène protège de la phlébite ⇄ Le tamoxifène augmente le risque 
 ~ À quel moment parler de refaire le sein ?
 ~ Mastectomie prévue dans deux semaines, elle demande « et après ? » : quand reconstruire ?
 - Uniquement si triple négatif / Après la ménopause / Sur avis du juge
+~ Lambeau ou prothèse après mastectomie : à quels moments est-ce possible ?
 
 @ r61-v70-312-101
 = Ménopause induite par la chimiothérapie : quel traitement des bouffées est interdit ? ⇒ Traitement hormonal substitutif
 ~ Quel traitement de la ménopause est contre-indiqué après un cancer du sein ?
 ~ 44 ans, RH+, dix bouffées par jour : que ne jamais prescrire ?
 - Gabapentine / Activité physique / Lubrifiants
+~ Sueurs nocturnes après une tumeur mammaire RH+ : quel traitement écarter ?
 
 @ r61-v70-312-102
 = Femme BRCA1 : à partir de quel âge discuter l’annexectomie ? ⇒ 40 ans
@@ -6579,6 +6592,7 @@ x Le tamoxifène protège de la phlébite ⇄ Le tamoxifène augmente le risque 
 ~ Quel cancer du sein imite une mastite ?
 ~ Sein rouge depuis 20 jours, antibiotique sans effet : quel type de cancer ?
 - Paget / Mucineux / Tubuleux
+~ Peau d’orange étendue et sein chaud chez une femme apyrétique : quelle forme ?
 
 @ r61-v70-312-70
 = Cancer du sein : quel type donne des métastases péritonéales ou digestives ? ⇒ Lobulaire infiltrant
@@ -6605,6 +6619,7 @@ x Le tamoxifène protège de la phlébite ⇄ Le tamoxifène augmente le risque 
 ~ Quelle topographie de la lésion oriente vers la maladie de Paget ?
 ~ Croûte du bout du sein gauche depuis 4 mois, étendue ensuite : quel argument ?
 - Vésicules suintantes / Allaitement récent / Atteinte du pli
+~ Eczéma ou Paget du sein : par quelle zone débute le second ?
 
 @ r61-v70-312-74
 = Sein : comment nomme-t-on un épaississement de la peau aux pores dilatés ? ⇒ Peau d’orange
@@ -6769,18 +6784,21 @@ x Le tamoxifène protège de la phlébite ⇄ Le tamoxifène augmente le risque 
 ~ Quel traitement par comprimé proposer à une patiente inopérable ?
 ~ 91 ans, démence évoluée, nodule de 3 cm RH+ : quelle option ?
 - Mastectomie double / Anti-HER2 seul / Curage seul
+~ Patiente de 91 ans, anesthésie refusée, tumeur RH+ : que prescrire ?
 
 @ r61-v70-312-98
 = Lymphœdème du bras après curage : quel traitement de base ? ⇒ Bandage puis manchon
 ~ Quelle prise en charge réduit durablement ce gros bras ?
 ~ Bras droit gonflé deux ans après le curage, peau souple : quel traitement ?
 - Garrot nocturne / Ponctions répétées / Corticoïde oral
+~ Gros bras après chirurgie axillaire : quelle contention, en deux temps ?
 
 @ r61-v70-312-99
 = Tumeur du sein luminale au risque intermédiaire : quel test aide à éviter la chimiothérapie ? ⇒ Signature génomique
 ~ Quel examen moléculaire de la tumeur guide la décision postopératoire ?
 ~ 56 ans, T2 N0, RH+, grade 2, Ki-67 à 20 % : quel test demander ?
 - Dosage du CA 15-3 / Frottis / Hémogramme
+~ Oncotype DX ou MammaPrint : quel type de test ?
 
 # --- item 313 ---
 
@@ -6877,6 +6895,7 @@ x Le tamoxifène protège de la phlébite ⇄ Le tamoxifène augmente le risque 
 ~ Quelle part des tumeurs vésicales se découvre par du sang dans les urines ?
 ~ 64 ans, fumeur, urines rouges une seule fois : à quelle fréquence est-ce le signe révélateur ?
 - Dans 5 % des cas / Dans 25 % des cas / Dans 40 % des cas
+~ Tumeur de vessie : quelle proportion révélée par des urines rouges ?
 
 @ r61-v70-314-03
 = TVNIM de haut grade : quand refaire une résection ? ⇒ 4 à 6 semaines
@@ -7068,6 +7087,7 @@ x Des globules blancs normaux écartent le diagnostic ⇄ Les globules blancs pe
 ~ Quelle leucémie débute souvent par une coagulation intravasculaire ?
 ~ Ecchymoses géantes, corps d’Auer en fagots : quel type de leucémie ?
 - Monoblastique / Érythroblastique
+~ Translocation t(15;17), saignements diffus : quelle leucémie aiguë ?
 
 @ r61-v70-315-08
 = Purpura thrombopénique immunologique typique de l’enfant : quelle place du myélogramme ? ⇒ Inutile
@@ -7273,6 +7293,7 @@ x Les réticulocytes sont très élevés ⇄ Les réticulocytes sont bas
 ~ Quelle mutation accompagne les anneaux de fer médullaires ?
 ~ Anémie macrocytaire, Perls positif en couronne : quelle mutation ?
 - CALR / NPM1 / MYD88
+~ Myélodysplasie avec fer autour du noyau : quel gène de l’épissage ?
 
 # --- item 317 ---
 
@@ -7370,6 +7391,7 @@ x Ils guérissent sans traitement ⇄ Ils évoluent sur des années
 ~ Démangeaisons après l’eau chaude et visage rouge : quelle maladie du sang ?
 ~ Hématocrite très élevé, grosse rate et prurit aquagénique : quel diagnostic ?
 - Leucémie myéloïde chronique / Hémochromatose
+~ « La douche me brûle et me démange », teint rouge vif : quelle maladie ?
 
 @ r61-smp-w-class
 = Syndrome myéloprolifératif défini par le chromosome de Philadelphie ? ⇒ Leucémie myéloïde chronique
@@ -7395,18 +7417,21 @@ x Ils guérissent sans traitement ⇄ Ils évoluent sur des années
 ~ Leucémie myéloïde chronique : que trouve-t-on à la palpation ?
 ~ Quel signe d’examen accompagne le plus souvent une LMC ?
 - Hypertrophie des gencives / Nodules sous-cutanés
+~ Myélémie, basophilie, BCR-ABL : quel organe déborde sous les côtes ?
 
 @ r61-smp-w-pv
 = Polyglobulie de Vaquez : mutation retrouvée dans plus de 95 % des cas ? ⇒ JAK2 V617F
 ~ Quelle mutation chercher devant une polyglobulie primitive ?
 ~ Hémoglobine haute sans cause respiratoire : quel test génétique ?
 - BRAF V600E / MYD88
+~ Hématocrite à 58 %, EPO basse : quelle anomalie moléculaire attendre ?
 
 @ r61-smp-w-te
 = Thrombocytémie essentielle : complication révélatrice classique ? ⇒ Érythromélalgie
 ~ Trop de plaquettes et doigts brûlants : quelle manifestation est typique ?
 ~ Thrombocytémie essentielle : quel trouble des extrémités la révèle ?
 - Hippocratisme digital / Goutte
+~ Orteils rouges et brûlants soulagés par l’aspirine : quel nom ?
 
 @ r61-smp-x-lm1
 = Leucémie myéloïde chronique : vrai ou faux ? ⇒ Vrai
@@ -7529,12 +7554,14 @@ x Un prurit à l’eau l’écarte ⇄ Un prurit à l’eau est évocateur
 ~ Quel troisième gène teste-t-on devant des plaquettes élevées ?
 ~ Plaquettes à 950 G/L, JAK2 et CALR normaux : quel gène demander ?
 - BRCA1 / APC / G6PD
+~ Thrombocytose « triple négative » : quel gène teste-t-on en dernier ?
 
 @ r61-v70-317-14
 = Prurit après la douche, visage rouge, Hb 19 g/dL : quelle maladie ? ⇒ Maladie de Vaquez
 ~ Quelle polyglobulie primitive donne un prurit à l’eau ?
 ~ Homme de 62 ans, démangeaisons au bain, hématocrite 57 % : quelle maladie ?
 - Waldenström / Hémochromatose / Biermer
+~ EPO effondrée, masse globulaire haute, bain insupportable : quelle maladie ?
 
 @ r61-v70-317-15
 = LMC : à quelle condition tenter l’arrêt de l’inhibiteur ? ⇒ Réponse moléculaire profonde prolongée
@@ -7548,12 +7575,14 @@ x Un prurit à l’eau l’écarte ⇄ Un prurit à l’eau est évocateur
 ~ Quel gène tester si JAK2 est normal et les plaquettes hautes ?
 ~ Plaquettes à 900 G/L, JAK2 absent, fer normal : quel gène suivant ?
 - TP53 / BRAF / RAS
+~ Exon 9 muté, plaquettes à 1 100 G/L, JAK2 normal : quel gène ?
 
 @ r61-v70-317-17
 = Polyglobulie de Vaquez : quelle hémopathie tardive redouter ? ⇒ Myélofibrose
 ~ Vers quelle fibrose évolue la moelle après des années ?
 ~ Vaquez depuis 18 ans, grosse rate, anémie, hématies en larme : quelle évolution ?
 - Purpura / Maladie de Waldenström / Aplasie congénitale
+~ Vaquez ancien, érythromyélémie, rate énorme : que devient la moelle ?
 
 # --- item 318 ---
 
@@ -8493,6 +8522,7 @@ x Le VIH ne se teste pas ⇄ Le VIH se teste
 ~ Quelle hémopathie sécrète une IgM ?
 ~ 69 ans, vision floue, saigne du nez, IgM à 45 g/L : quel diagnostic ?
 - LLC / Myélome / Hodgkin
+~ Hyperviscosité, lymphoplasmocytes médullaires, MYD88 muté : quel diagnostic ?
 
 @ r61-v70-320-07
 = Myélome : quelle atteinte rénale classique ? ⇒ Tubulopathie à cylindres
@@ -9395,6 +9425,7 @@ x L’alcool est son champ principal ⇄ Les substances psychoactives, hors alco
 ~ Quelle carte reçoit l’opéré d’une prothèse ?
 ~ Rappel d’un lot de prothèses de hanche : quel papier demander au patient ?
 - Carnet de vaccination / Livret de famille / Carnet de liaison
+~ Traçabilité d’un dispositif médical : que garde le patient dans son portefeuille ?
 
 @ r61-v70-325-08
 = Enfant et perfusion : quelle erreur de calcul est typique ? ⇒ Facteur 10
@@ -10533,6 +10564,7 @@ x On transfuse d’emblée une anémie bien tolérée ⇄ On traite d’abord la
 ~ Contre quel antigène hors RhD s’immunise-t-on le plus ?
 ~ RAI positives après une transfusion unique : quel antigène d’abord ?
 - MNS / Lutheran / Bombay
+~ Femme jeune à transfuser : quel antigène respecter après ABO et RhD ?
 
 @ r61-v70-329-48
 = CGR : quelle transformation pour un déficit en IgA ? ⇒ Déplasmatisation
@@ -10559,6 +10591,7 @@ x On transfuse d’emblée une anémie bien tolérée ⇄ On traite d’abord la
 ~ Quel pigment libéré par l’hémolyse colore les urines ?
 ~ Culot AB passé à un patient O, lombalgie, urines foncées : que contiennent-elles ?
 - Myoglobine / Globules blancs / Mélanine
+~ Sérum rose après une erreur ABO : quelle molécule libre circule ?
 
 @ r61-v70-329-52
 = Accident ABO suspecté : quel bilan de coagulation demander ? ⇒ Recherche de CIVD
@@ -11500,6 +11533,7 @@ x Le sport augmente le besoin d’insuline ⇄ Le sport diminue le besoin d’in
 ~ Quelle maladie passée interdit cet antiagrégant puissant ?
 ~ Infarctus avec stent, hémiparésie en 2019 : pourquoi pas de prasugrel ?
 - Ulcère cutané / Asthme / Phlébite
+~ Infarctus stenté, ancien ischémique cérébral : quel passé fait choisir le ticagrélor ?
 
 @ r61-v70-330-36
 = Protamine : quel anticoagulant neutralise-t-elle complètement ? ⇒ HNF
@@ -11618,12 +11652,14 @@ x Le sport augmente le besoin d’insuline ⇄ Le sport diminue le besoin d’in
 ~ Quel trouble nocturne donne le propranolol ?
 ~ Migraineuse sous propranolol depuis dix jours, nuits agitées : quel effet ?
 - Apnées / Narcolepsie / Bruxisme
+~ Bêtabloquant qui franchit la barrière hémato-encéphalique : de quoi se plaint le dormeur ?
 
 @ r61-v70-330-55
 = Bêtabloquants : quel récepteur du cœur bloquent-ils ? ⇒ Bêta-1
 ~ Quel récepteur explique l’effet chronotrope négatif ?
 ~ Aténolol, pouls passé de 92 à 61/min : quel récepteur ?
 - AT1 / Dopaminergique D2 / Alpha-2
+~ Bisoprolol cardiosélectif : sur quel récepteur agit-il ?
 
 @ r61-v70-330-56
 = IEC et suppléments de potassium : quel risque ? ⇒ Hyperkaliémie
@@ -12277,6 +12313,7 @@ x On masse avec les deux mains chez le nourrisson ⇄ On masse avec les doigts o
 ~ Quelle maladie génétique du myocarde tue le jeune sportif ?
 ~ Footballeur de 15 ans, paroi du septum à 28 mm : quelle cardiomyopathie ?
 - Carcinoïde / Valvulaire / Hypertensive
+~ ECG avec grandes ondes Q et T négatives, frère mort jeune : quelle cardiomyopathie ?
 
 @ r61-v70-331-24
 = Bradycardie < 60/min, enfant inconscient, mal perfusé : que faire ? ⇒ Masser
@@ -12354,12 +12391,14 @@ x On masse avec les deux mains chez le nourrisson ⇄ On masse avec les doigts o
 ~ Quelle part des enfants victimes sort vivante de l’hôpital ?
 ~ Témoin, RCP immédiate, SMUR en 9 minutes : quel taux de survie global ?
 - 60 à 65 % / 80 % / 35 à 45 %
+~ Pronostic d’un arrêt cardiaque pédiatrique en ville : quel ordre de survie ?
 
 @ r61-v70-331-36
 = Commotio cordis : quel mécanisme provoque l’arrêt chez un jeune sportif ? ⇒ Choc thoracique sur l’onde T
 ~ Quel impact déclenche une FV sans lésion cardiaque ?
 ~ 13 ans, balle reçue en pleine poitrine, s’effondre : quel mécanisme ?
 - Hypothermie brutale / Rupture myocardique / Hypoglycémie
+~ Palet de hockey sur le sternum, fibrillation immédiate : que s’est-il passé ?
 
 @ r61-v70-331-37
 = Arrêt cardiaque : quel mouvement peut tromper le témoin ? ⇒ Convulsion brève
@@ -13664,6 +13703,7 @@ x On assoit le blessé pour l’examiner ⇄ On garde le blessé allongé, tête
 ~ Traumatisé grave : quel moyen mnémotechnique suivre ?
 ~ Voies aériennes, respiration, circulation… : quel ordre d’examen ?
 - SOAP / FAST
+~ Polytraumatisé au déchocage : dans quel ordre l’examiner ?
 
 @ r61-trau-w-hemo
 = Choc hémorragique, fracture du bassin instable : geste d’hémostase préhospitalier ? ⇒ Ceinture pelvienne
@@ -14139,6 +14179,7 @@ x Tout enfant a un scanner ⇄ Le scanner se réserve aux enfants à risque
 ~ Visage fracassé et patient confus : quelle imagerie ?
 ~ GCS à {12-14} et face déformée : quel examen ?
 - Échographie des sinus / Tomographie dentaire seule
+~ Rixe, somnolence, face enfoncée : quelle imagerie, sur quelles régions ?
 
 @ r61-tf-ov3-pano1
 = Fracture de la branche horizontale suspectée : premier examen d’imagerie ? ⇒ Panoramique dentaire
@@ -14959,6 +15000,7 @@ x La vision est perdue d’emblée ⇄ La vision est en général conservée
 ~ Quel réglage du scanner montre un trait du rocher ?
 ~ Sang dans l’oreille après une chute de moto : quelle technique de scanner ?
 - Panoramique / Injection tardive / Reconstruction cardiaque
+~ Paralysie faciale après choc temporal : quels paramètres de scanner ?
 
 @ r61-v70-335-40
 = Fracture de mandibule : quelle zone est insensible si le nerf est lésé ? ⇒ Lèvre inférieure et menton
@@ -14984,6 +15026,7 @@ x La vision est perdue d’emblée ⇄ La vision est en général conservée
 ~ Quelle lésion laisse couler du liquide cérébrospinal par le nez ?
 ~ Choc du nez, goutte claire au penché avant, 24 h après : quelle lésion ?
 - Sinusite / Allergie / Épistaxis sèche
+~ Bêta-2 transferrine positive dans le mouchoir : quelle lésion ?
 
 @ r61-v70-335-44
 = Dent introuvable après fracture de mandibule : quelle radiographie demander ? ⇒ Thorax
@@ -15010,6 +15053,7 @@ x La vision est perdue d’emblée ⇄ La vision est en général conservée
 ~ Quelle lésion bilatérale donne béance antérieure et otorragies ?
 ~ Tombe à vélo sur le menton, dents de devant ne se touchent plus : quelle fracture ?
 - Paroi du sinus frontal / Os hyoïde / Bord alvéolaire
+~ Chute sur le menton, contacts molaires prématurés : quelles fractures ?
 
 @ r61-v70-335-48
 = Traumatisme facial : quel signe unit les fractures de Le Fort à l’examen ? ⇒ Mobilité du maxillaire
@@ -15035,6 +15079,7 @@ x La vision est perdue d’emblée ⇄ La vision est en général conservée
 ~ Quelle paroi de l’orbite s’effondre lors d’une hausse brutale de pression ?
 ~ Balle de tennis dans l’œil, voit double en haut : quelle paroi ?
 - Apex / Grande aile du sphénoïde / Arcade sourcilière
+~ Enophtalmie et joue engourdie après un coup de poing : quelle paroi rompue ?
 
 @ r61-v70-335-52
 = Fracture orbitaire de l’enfant : quel signe général évoque l’incarcération ? ⇒ Vomissements
@@ -16840,18 +16885,21 @@ x Parler du suicide donne l’idée ⇄ Parler du suicide ne donne pas l’idée
 ~ Quels trois signes orientent vers la morphine ?
 ~ Trouvé inerte dans des toilettes, garrot au bras : quelle triade attendre ?
 - Prurit, fièvre, toux / Nystagmus, ataxie, diarrhée / Ictère, ascite, prurit
+~ FR à 6, Glasgow 5, injecteur près de lui : quels trois signes ?
 
 @ r61-v70-337-75
 = Naloxone hors de l’hôpital : quelle voie pour un témoin ? ⇒ Nasale
 ~ Par où un proche administre-t-il l’antidote d’une surdose ?
 ~ Ami bleu et inconscient, kit reçu au CAARUD : quelle voie ?
 - Orale / Rectale / Sublinguale
+~ Naloxone prête à l’emploi en pharmacie : par quel orifice la donner ?
 
 @ r61-v70-337-76
 = Surdose de benzodiazépine : comment sont les pupilles, contrairement aux opioïdes ? ⇒ Normales
 ~ Quel aspect des pupilles plaide pour un hypnotique ?
 ~ Plaquette de zopiclone vide, dort profondément, naloxone sans effet : quelles pupilles ?
 - Ovales / Irrégulières / Blanches
+~ Coma calme après 30 comprimés d’oxazépam : quel diamètre pupillaire ?
 
 @ r61-v70-337-77
 = Intoxication aiguë à la digoxine : quel ion fait la gravité ? ⇒ Potassium élevé
@@ -17788,6 +17836,7 @@ x Les femmes ne font pas d’infarctus ⇄ Les femmes consultent plus tard
 ~ Angor qui s’aggrave de jour en jour, troponine négative : comment l’appeler ?
 ~ Douleurs de plus en plus faciles à déclencher, sans nécrose : diagnostic ?
 - Péricardite / Infarctus constitué
+~ Crises plus longues et plus fréquentes, ECG et troponine normaux : quel nom ?
 
 @ r61-sca-ov4-nst1
 = Infarctus sans sus-décalage, hémodynamique stable, sans douleur : coronarographie ? ⇒ Moins de 24 heures
@@ -18327,12 +18376,14 @@ x Le tabac ne joue pas avant 50 ans ⇄ Le tabac est la première cause avant 50
 ~ Quelle cardiomyopathie de stress imite un SCA ?
 ~ Femme de 68 ans, deuil la veille, apex immobile, coronaires saines : quel diagnostic ?
 - Myocardite virale / Rupture septale / Amylose
+~ Ventriculographie en « piège à poulpe » après une émotion : quel nom ?
 
 @ r61-v70-339-31
 = Sus-décalage ST qui cède sous trinitrine, sans lésion : quel angor ? ⇒ Vasospastique
 ~ Quel angor est dû au spasme d’une artère coronaire ?
 ~ Homme de 40 ans, douleur à 4 h du matin, ST+ fugace : quel angor ?
 - Post-prandial / Post-infarctus / De décubitus
+~ Prinzmetal : comment qualifie-t-on cet angor nocturne ?
 
 @ r61-v70-339-32
 = Douleur d’effort : quelle classe CCS si gêne aux gestes de la vie courante ? ⇒ Classe III
@@ -18388,12 +18439,14 @@ x Le tabac ne joue pas avant 50 ans ⇄ Le tabac est la première cause avant 50
 ~ Quelle propriété distingue ce stent d’un stent nu ?
 ~ Compte rendu : « stent à élution d’évérolimus » : que fait-il ?
 - Délivre de la trinitrine / Chauffe la plaque / Contient un antibiotique
+~ « Mon stent est actif, cela veut dire quoi ? » : que répondre ?
 
 @ r61-v70-339-41
 = Après coronarographie par le poignet : quelle complication locale chercher ? ⇒ Occlusion de l’artère radiale
 ~ Quelle artère peut se boucher après cet abord au poignet ?
 ~ Main fraîche, pouls au poignet absent après l’angioplastie : quelle complication ?
 - Rupture carotidienne / Phlébite cave / Hématome rétropéritonéal
+~ Test d’Allen inversé anormal au lendemain d’une coronarographie : quelle complication ?
 
 @ r61-v70-339-42
 = Infarctus de type 1 : quel phénomène sur la plaque ? ⇒ Rupture ou érosion
@@ -18406,6 +18459,7 @@ x Le tabac ne joue pas avant 50 ans ⇄ Le tabac est la première cause avant 50
 ~ Quel nombre de dérivations voisines faut-il ?
 ~ Douleur depuis une heure, 1,5 mm en DII et aVF : quel nombre est atteint ?
 - 5 / 8 / 12
+~ STEMI : combien de dérivations du même territoire au minimum ?
 
 @ r61-v70-339-44
 = Classe CCS 4 : quand survient la douleur ? ⇒ Au repos
@@ -19420,12 +19474,14 @@ x Elle ne montre pas le sang ⇄ La séquence T2* montre le sang
 ~ Quel noyau est le siège habituel d’un hématome hypertensif ?
 ~ HTA négligée, hémiplégie totale, hématome capsulo-lenticulaire : quel noyau saigne ?
 - Cervelet / Moelle / Corps calleux
+~ Hématome profond hypertensif, hémiparésie proportionnelle : quel noyau gris ?
 
 @ r61-v70-340-40
 = Hématome cérébral sous apixaban, sans andexanet disponible : que perfuser ? ⇒ CCP
 ~ Quel concentré donner sous anti-Xa oral en cas d’hémorragie cérébrale ?
 ~ Rivaroxaban pris il y a 3 h, hématome frontal : que perfuser ?
 - Plaquettes / Acide tranexamique / Fibrinogène seul
+~ Anti-Xa oral et saignement intracrânien : quel produit dérivé du sang ?
 
 @ r61-v70-340-41
 = AVC cryptogénique du sujet jeune : quelle cause cardiaque chercher ? ⇒ Foramen ovale perméable
@@ -19505,6 +19561,7 @@ x Elle ne montre pas le sang ⇄ La séquence T2* montre le sang
 ~ Quel mode d’acheminement organiser quand la conscience est normale ?
 ~ Bras lourd, conscience conservée, 130/80 : comment l’acheminer ?
 - Transport en commun / Passage par la pharmacie / Garde à domicile
+~ Régulateur du 15, hémiplégie sans détresse : quel vecteur, vers où ?
 
 @ r61-v70-340-53
 = Ténectéplase : quel avantage pratique sur l’altéplase ? ⇒ Bolus unique
@@ -19530,12 +19587,14 @@ x Elle ne montre pas le sang ⇄ La séquence T2* montre le sang
 ~ Quel geste du secouriste est à proscrire du côté déficitaire ?
 ~ Hémiplégie gauche au domicile, le SMUR prépare un garrot : quelle erreur ?
 - Lui parler / Le recouvrir / Le surélever légèrement
+~ Bras droit paralysé : que ne pas y faire avant l’arrivée à l’UNV ?
 
 @ r61-v70-340-57
 = AVC avec anticoagulant : quelle information préhospitalière est cruciale ? ⇒ Heure de la dernière prise
 ~ Quelle donnée sur le traitement transmettre au neurologue ?
 ~ Hémiparésie, apixaban dans le pilulier : que faire préciser à l’épouse ?
 - Prix du traitement / Nom du pharmacien / Forme générique ou non
+~ Thrombolyse envisagée chez un patient sous AOD : que demander à la famille ?
 
 @ r61-v70-340-58
 = Dissection de l’artère vertébrale : où siège la douleur ? ⇒ Nuque
@@ -20071,6 +20130,7 @@ x Elle remplace le traitement de l’anévrisme ⇄ L’anévrisme doit être tr
 ~ Quel plafond de pression artérielle avant de sécuriser l’anévrisme ?
 ~ Anévrisme rompu à 7 h, 205/100 mmHg, embolisation prévue ce soir : quelle cible ?
 - Moins de 90 mmHg / Moins de 180 mmHg / Moins de 220 mmHg
+~ Hémorragie méningée avant le coil : sous quelle systolique maintenir ?
 
 @ r61-v70-341-19
 = Hémorragie méningée avec sang dans le vitré : quel syndrome ? ⇒ Terson
@@ -20109,6 +20169,7 @@ x Elle remplace le traitement de l’anévrisme ⇄ L’anévrisme doit être tr
 ~ Quel médicament de la céphalée aggrave le saignement ?
 ~ Céphalée brutale, sang au scanner, mari propose un comprimé : lequel refuser ?
 - Néfopam / Codéine / Nalbuphine
+~ Coup de tonnerre et saignement : quel antidouleur en vente libre proscrire ?
 
 @ r61-v70-341-25
 = Hémorragie méningée : quand craindre le vasospasme ? ⇒ J4 à J14
@@ -21192,6 +21253,7 @@ x Un scanner cérébral est souvent utile ⇄ Le scanner cérébral est rarement
 ~ Quelle canalopathie provoque des syncopes lors d’une émotion sonore ?
 ~ 16 ans, s’effondre quand la sonnerie retentit, QTc à 510 ms : quelle maladie ?
 - Flutter / Wolff-Parkinson-White / Extrasystolie bénigne
+~ LQT2, frère noyé, syncope au téléphone : quelle canalopathie ?
 
 @ r61-v70-342-45
 = Malaise : quel élément fait craindre un trouble du rythme ventriculaire ? ⇒ Syncope sans prodrome
@@ -21988,18 +22050,21 @@ x Elle demande un bilan plus léger qu’une confusion agitée ⇄ Elle demande 
 ~ Quelle rapidité d’installation oriente vers un syndrome confusionnel ?
 ~ « Avant-hier, il faisait encore ses comptes » : quelle rapidité évoque ce récit ?
 - Installation insidieuse / Dix ans / Une décennie
+~ Fluctuations et inversion du cycle : en combien de temps cela s’est-il installé ?
 
 @ r61-v70-343-34
 = Confusion chez l’adulte : quelles hallucinations sont typiques ? ⇒ Visuelles, animales
 ~ Quel type de perception sans objet accompagne le délire onirique ?
 ~ Il chasse des rats sur les draps, regard effrayé : quel type d’hallucination ?
 - Tactiles agréables / Intrapsychiques / Kinesthésiques
+~ Araignées au plafond chez un malade confus : quel type d’hallucinations ?
 
 @ r61-v70-343-35
 = Confusion : quelle épreuve d’orientation poser en premier ? ⇒ Date et lieu
 ~ Quelles deux orientations tester au lit ?
 ~ Regard perplexe, on suspecte un trouble aigu : que lui demander ?
 - Poids et taille / Couleurs et formes / Recette de cuisine
+~ Deux questions simples pour dépister une confusion : lesquelles ?
 
 @ r61-v70-343-36
 = Confusion hyperactive : quel risque cardiovasculaire ou métabolique de l’agitation ? ⇒ Rhabdomyolyse
@@ -22041,30 +22106,35 @@ x Elle demande un bilan plus léger qu’une confusion agitée ⇄ Elle demande 
 ~ Quel cadre de séjour limite la désorientation ?
 ~ 87 ans, confuse depuis cette nuit, deux chambres libres : laquelle choisir ?
 - Chambre sans fenêtre / Salle d’attente / Chambre à quatre lits
+~ Patient confus : volets fermés, télévision, contention… que préférer ?
 
 @ r61-v70-343-42
 = Prévenir la confusion après chirurgie de hanche : quelle mesure d’alimentation ? ⇒ Reprise orale précoce
 ~ Quelle action nutritionnelle limite la confusion postopératoire ?
 ~ Fracture du col opérée ce midi, 90 ans : que proposer dès ce soir ?
 - Régime sans sel / Gavage / Suppression du petit-déjeuner
+~ Delirium post-opératoire : que faire du jeûne après une hanche ?
 
 @ r61-v70-343-43
 = Confusion : quel appareillage du patient ne jamais laisser au tiroir ? ⇒ Prothèses auditives
 ~ Quel objet personnel réduit la privation sensorielle à l’hôpital ?
 ~ N’entend pas les consignes, s’agite, sourd appareillé : quel objet réclamer ?
 - Téléphone / Bijoux / Canne
+~ Vieil homme confus qui répond à côté : quel appareil vérifier sur la table de nuit ?
 
 @ r61-v70-343-44
 = Confusion : quelle imagerie si le scanner est normal et l’aphasie fébrile ? ⇒ IRM cérébrale
 ~ Quel examen montre une lésion temporale précoce ?
 ~ 39 °C, ne trouve plus ses mots, scanner normal : quelle imagerie ?
 - Radiographie du crâne / Artériographie / Doppler
+~ Encéphalite herpétique soupçonnée, TDM sans anomalie : par quel examen continuer ?
 
 @ r61-v70-343-45
 = Confusion avec cancer connu : quel examen cérébral ? ⇒ IRM avec injection
 ~ Quelle imagerie recherche des métastases du cerveau ?
 ~ Cancer du sein, désorientée depuis hier, calcémie normale : quelle imagerie ?
 - Mammographie / Échographie / Radiographie
+~ Mélanome connu, confusion subaiguë : quelle imagerie encéphalique, comment ?
 
 @ r61-v70-343-46
 = Confusion : quel trouble du langage écrit est très sensible ? ⇒ Dysgraphie
@@ -22218,6 +22288,7 @@ x Elle demande un bilan plus léger qu’une confusion agitée ⇄ Elle demande 
 ~ À {28-36} SA, tension à {144-156}/{92-98} et protéines dans l’urine : diagnostic ?
 ~ HTA apparue après 20 SA avec protéinurie à {0,5-1,5} g/j : quel nom ?
 - HELLP syndrome isolé / Pyélonéphrite gravidique
+~ 150/95 et albumine à trois croix au huitième mois : quelle maladie ?
 
 @ r61-pe-ov4-ext1
 = {37-39} SA, pré-éclampsie sans signe de sévérité : conduite ? ⇒ Déclencher la naissance
@@ -22231,18 +22302,21 @@ x Elle demande un bilan plus léger qu’une confusion agitée ⇄ Elle demande 
 ~ Enceinte hypertendue, mal à l’estomac, plaquettes basses, foie souffrant : quel syndrome ?
 ~ Hémolyse et cytolyse avec {55-90} G/L de plaquettes en fin de grossesse : diagnostic ?
 - PTI de la grossesse / Hépatite virale E
+~ Schizocytes, ASAT à 300, plaquettes effondrées à 34 SA : quel acronyme ?
 
 @ r61-pe-ov4-hg1
 = À {30-36} SA, PA à {145-155}/{92-100} mmHg, protéinurie négative, bilan normal : diagnostic ? ⇒ Hypertension gravidique
 ~ HTA nouvelle à {28-36} SA, urine et bilan sans anomalie : diagnostic ?
 ~ Tension haute après 20 SA, rien d’autre : quel nom ?
 - Éclampsie / HTA blouse blanche certaine
+~ Tension élevée au troisième trimestre, protéinurie nulle : comment l’appeler ?
 
 @ r61-pe-ov4-oap1
 = {30-34} SA, pré-éclampsie sévère, remplissage abondant, dyspnée, crépitants bilatéraux : complication ? ⇒ Œdème aigu du poumon
 ~ Pré-éclampsique trop perfusée qui étouffe : que se passe-t-il ?
 ~ Pourquoi limiter les perfusions dans une pré-éclampsie grave ?
 - Embolie amniotique / Pneumothorax
+~ Gestante hypertendue, 3 litres de cristalloïdes, SpO2 à 86 % : quel accident ?
 
 @ r61-pe-ov4-rcf1
 = {32-36} SA, pré-éclampsie sévère, décélérations tardives répétées au rythme cardiaque fœtal : conduite ? ⇒ Césarienne en urgence
@@ -22638,24 +22712,28 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 ~ Quel ratio de facteurs placentaires a une forte valeur prédictive négative ?
 ~ Suspicion clinique à 30 SA, bilan douteux : quel ratio demander ?
 - T4 sur T3 / Kappa sur lambda / Sodium sur potassium
+~ Angiogenèse placentaire : quel rapport, s’il est bas, permet de rassurer ?
 
 @ r61-v70-344-22
 = Pré-éclampsie : quelle anomalie placentaire en est l’origine ? ⇒ Mauvaise invasion des artères spiralées
 ~ Quel défaut du remodelage utérin prépare la maladie ?
 ~ Doppler utérin anormal à 22 SA, HTA à 33 SA : quel défaut initial ?
 - Croissance tumorale / Hypercoagulabilité isolée / Séparation du cordon
+~ Placenta mal perfusé dès 16 SA : quelle étape vasculaire a échoué ?
 
 @ r61-v70-344-23
 = Pré-éclampsie et céphalées, cécité transitoire et IRM postérieure anormale : quel syndrome ? ⇒ PRES
 ~ Quel sigle anglais désigne cette encéphalopathie postérieure réversible ?
 ~ Post-partum immédiat, ne voit plus, TA 190/110, occiput hyperintense : quel sigle ?
 - Syndrome de Sheehan / CADASIL / MELAS
+~ Accouchée aveugle pendant deux heures, œdème pariéto-occipital : quel syndrome ?
 
 @ r61-v70-344-24
 = Éclampsie : jusqu’à quand peut-elle survenir ? ⇒ Plusieurs jours après l’accouchement
 ~ Jusqu’à quelle période reste le risque de crise convulsive ?
 ~ J3 du post-partum, TA 165/105, céphalées : le risque de crise est-il écarté ?
 - Au premier trimestre seulement / Avant la conception / Pendant la délivrance seule
+~ « Bébé est né, plus de risque » : jusqu’à quand craindre l’éclampsie ?
 
 @ r61-v70-344-25
 = Pré-éclampsie : quel intervalle respecter pour confirmer une HTA modérée ? ⇒ Deux mesures à 4 heures
@@ -24213,6 +24291,7 @@ x L’iode est formellement interdit ⇄ L’iode reste possible si l’examen e
 ~ Comment nomme-t-on la phase entre l’agression rénale et la chronicité ?
 ~ Créatinine encore haute à un mois d’une agression rénale : quel terme employer ?
 - Syndrome néphrotique / Insuffisance rénale terminale / Tubulopathie héréditaire
+~ Ni IRA récente ni MRC, sixième semaine d’altération : quel terme KDIGO ?
 
 @ r61-v70-348-23
 = Lithiase urétérale d’un seul côté et anurie : que faut-il suspecter ? ⇒ Rein unique fonctionnel
@@ -24270,6 +24349,7 @@ x L’iode est formellement interdit ⇄ L’iode reste possible si l’examen e
 ~ Quelle proportion d’enfants avec un SHU passe par l’épuration extrarénale ?
 ~ SHU post-diarrhée à 2 ans : quelle probabilité d’épuration annoncer ?
 - Environ 90 % / Environ 1 % / Moins de 10 %
+~ Parents d’un enfant atteint de SHU : quelle fréquence de dialyse leur dire ?
 
 @ r61-v70-348-32
 = Urée très élevée : quel bruit cardiaque impose une dialyse urgente ? ⇒ Frottement péricardique
@@ -24295,6 +24375,7 @@ x L’iode est formellement interdit ⇄ L’iode reste possible si l’examen e
 ~ Quel stade KDIGO correspond à une créatinine multipliée par trois ?
 ~ Créatinine de 70 à 230 µmol/L en 4 jours : quel stade ?
 - Stade 5 / Stade G4 / Stade 0
+~ Créatinine passée de 80 à 260 µmol/L, sans dialyse : quel stade d’IRA ?
 
 @ r61-v70-348-36
 = IRA obstructive : que montre l’échographie des reins ? ⇒ Cavités dilatées
@@ -24328,6 +24409,7 @@ x L’iode est formellement interdit ⇄ L’iode reste possible si l’examen e
 ~ Quelle classe peut accroître la shigatoxine libérée ?
 ~ 3 ans, selles sanglantes, E. coli O157 dans les selles : que ne pas prescrire ?
 - Albumine / Fer / Vitamine K
+~ STEC dans les selles d’un enfant : quel type de traitement éviter ?
 
 @ r61-v70-348-41
 = IRA sévère : quel anticoagulant injectable préférer ? ⇒ Héparine non fractionnée
@@ -24842,12 +24924,14 @@ x Tout abcès simple est hospitalisé ⇄ Un abcès simple se soigne en ambulato
 ~ Quel facteur de virulence rend les furoncles récidivants et contagieux ?
 ~ Rugbyman, son frère et son père, abcès des fesses depuis un an : quelle toxine ?
 - Entérotoxine A / Tétanospasmine / Toxine diphtérique
+~ Furoncles en série dans une équipe : quel facteur bactérien demander au CNR ?
 
 @ r61-v70-349-20
 = Phlegmon des gaines opéré tard : quelle séquelle redouter ? ⇒ Raideur du doigt
 ~ Quelle complication fonctionnelle suit la nécrose du tendon fléchisseur ?
 ~ Main d’un cuisinier opéré au 6e jour, l’index ne plie plus : quelle séquelle ?
 - Tremblement / Doigt surnuméraire / Syndrome de Raynaud
+~ Infection synoviale de l’index opérée tard : quelle séquelle motrice ?
 
 @ r61-v70-349-21
 = Vésicules groupées du doigt d’un soignant : quel faux panaris ? ⇒ Herpétique
@@ -25561,12 +25645,14 @@ x Un écho-Doppler est fait d’emblée ⇄ Un écho-Doppler se fait si une phl�
 ~ Quel délai avant de conclure à un échec de l’amoxicilline ?
 ~ Traitement commencé hier, jambe encore rouge : quand réévaluer ?
 - À 1 mois / À 10 jours / À 3 semaines
+~ Jambe toujours chaude au deuxième jour d’amoxicilline : quand juger un échec ?
 
 @ r61-v70-350-31
 = Érysipèle : quelle classe éviter car elle masque une fasciite ? ⇒ AINS
 ~ Quels antidouleurs déconseille-t-on lors d’une dermohypodermite ?
 ~ Jambe rouge, ibuprofène pris depuis 3 jours : quelle classe interrompre ?
 - Antihistaminiques / Antiémétiques / Émollients
+~ Jambe rouge fébrile, automédication : quels antalgiques déconseiller ?
 
 @ r61-v70-350-32
 = Photo : placard très étendu avec taches bleues et insensibles : quoi ? ⇒ Fasciite nécrosante
@@ -25587,6 +25673,7 @@ x Un écho-Doppler est fait d’emblée ⇄ Un écho-Doppler se fait si une phl�
 ~ Quel dosage sanguin traduit l’hypoperfusion d’une dermohypodermite ?
 ~ Jambe rouge, 39,8 °C, TA 95/50, confus : quel dosage en priorité ?
 - Acide urique / Procalcitonine seule / Vitamine C
+~ Dermohypodermite et marbrures : quel métabolite sanguin mesurer vite ?
 
 @ r61-v70-350-35
 = Grosse jambe rouge après une piqûre d’insecte, prurit sans fièvre : quel diagnostic ? ⇒ Réaction locale étendue
@@ -25782,6 +25869,7 @@ x Un écho-Doppler est fait d’emblée ⇄ Un écho-Doppler se fait si une phl�
 ~ Quelle contraception refuser après un cancer du sein ?
 ~ Femme jeune traitée pour un cancer du sein : quelle méthode contraceptive éviter ?
 - Ligature des trompes / Cape cervicale / Préservatif masculin
+~ Progestatif intra-utérin et tumeur RH+ traitée : quel dispositif refuser ?
 
 @ r61-v71-312-05
 = Bouffées de chaleur sous tamoxifène : quel antidépresseur peut les réduire ? ⇒ Venlafaxine
@@ -33280,6 +33368,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Rigidité et 41 °C sous halopéridol, réanimation débutée : quel médicament discuter ?
 ~ Quel relaxant musculaire direct utilise-t-on dans le syndrome malin ?
 - Méthocarbamol / Botulique / Curare dépolarisant
+~ CPK à 40 000 et rigidité sous antipsychotique : quel relaxant du réticulum ?
 
 @ r61-v71-337-08
 = Champignons : quel délai avant les troubles digestifs évoque l’amanite phalloïde ? ⇒ Plus de 6 heures
@@ -33411,6 +33500,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel gène codant l’E-cadhérine prédispose au cancer gastrique diffus ?
 ~ Linite à 34 ans, mère atteinte d’un cancer lobulaire du sein : quel gène étudier ?
 - TP53 / RET / VHL
+~ Gastrectomie prophylactique proposée à 25 ans : quelle mutation familiale ?
 
 @ r61-v71-303-02
 = Tumeur stromale gastro-intestinale : quel gène est le plus souvent muté ? ⇒ KIT

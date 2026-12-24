@@ -577,12 +577,14 @@ x Les gants dispensent de se frotter les mains ⇄ On se frotte les mains après
 ~ Sonde urinaire à poser : quel produit sur la muqueuse ?
 ~ Méat urinaire avant sondage : quel antiseptique ?
 - Eau oxygénée pure / Savon parfumé
+~ Sondage vésical : quel antiseptique tolèrent les muqueuses ?
 
 @ r61-qs-w-regles
 = Deux antiseptiques de familles différentes appliqués successivement : risque ? ⇒ Inactivation mutuelle
 ~ Bétadine puis chlorhexidine sur la même peau : que se passe-t-il ?
 ~ Pourquoi ne pas mélanger deux familles d’antiseptiques ?
 - Coloration définitive de la peau / Dégagement de chaleur
+~ Dakin puis chlorhexidine sur une plaie : que deviennent leurs effets ?
 
 @ r61-qs-w-std
 = Précautions standard : geste d’hygiène des mains de première intention ? ⇒ Friction hydro-alcoolique
@@ -690,6 +692,7 @@ x Les gants dispensent de se frotter les mains ⇄ On se frotte les mains après
 ~ Quel produit peut bloquer la thyroïde d’un nouveau-né ?
 ~ Désinfecter la peau d’un bébé de 10 jours : quel antiseptique éviter ?
 - Eau et savon / Solution de Dakin / Chlorhexidine faible
+~ Cordon d’un nouveau-né à nettoyer : quel produit laisser au placard ?
 
 @ r61-v70-004-11
 = Contre quelle forme bactérienne la friction alcoolique est-elle inefficace ? ⇒ Spores
@@ -1747,6 +1750,7 @@ x Refuser à cause de l’origine est permis en libéral ⇄ Refuser à cause de
 ~ Quel mot décrit une petite phrase dévalorisante du quotidien ?
 ~ « Vous venez vraiment d’où ? », demandé à chaque consultation : quel terme ?
 - Diffamation en ligne / Menace verbale / Harcèlement moral
+~ « Vous parlez bien français ! », dit à une Lyonnaise : comment nommer ce propos ?
 
 @ r61-v70-008-24
 = Discrimination par association : qui en est victime ? ⇒ Le proche d’une personne visée
@@ -1760,6 +1764,7 @@ x Refuser à cause de l’origine est permis en libéral ⇄ Refuser à cause de
 ~ À qui revient de démontrer l’absence de discrimination devant les prud’hommes ?
 ~ Statistiques d’embauche troublantes produites par la salariée : qui doit s’expliquer ?
 - Au Défenseur des droits / À l’inspecteur du travail / Au syndicat
+~ Refus de logement jugé raciste, indices réunis : que prévoit le tribunal civil ?
 
 # --- item 9 ---
 
@@ -2475,24 +2480,28 @@ x Le CCNE vote les lois ⇄ Le Parlement vote les lois
 ~ Quel dispositif de sécurité anticiper avec une victime à domicile ?
 ~ Trois enfants, conjoint violent, pas prête à porter plainte : que préparer ?
 - Testament / Thérapie de couple / Bail commun
+~ « Je partirai peut-être un jour » : quelle précaution matérielle anticiper avec elle ?
 
 @ r61-v70-011-40
 = Danger immédiat d’une victime de violences conjugales : quel objet augmente le plus le risque ? ⇒ Arme à feu
 ~ Quelle présence au domicile est un critère majeur de létalité ?
 ~ Conjoint chasseur, menaces la semaine dernière : quel élément demander ?
 - Alcool fort / Chien de garde / Outils de jardin
+~ Évaluer la dangerosité d’un conjoint violent : que rechercher à la maison ?
 
 @ r61-v70-011-41
 = Quel mot désigne des attitudes respectueuses de la dignité ? ⇒ Bientraitance
 ~ Quelle culture vise le bien-être de la personne soignée ?
 ~ Équipe d’EHPAD qui frappe avant d’entrer et propose des choix : quelle démarche ?
 - Compliance / Neutralité / Autonomisation tarifaire
+~ Tutoiement refusé, intimité respectée, choix du repas : quelle notion résume ces soins ?
 
 @ r61-v70-011-42
 = Patient douloureux, « c’est dans la tête » : quel nom pour ce rejet ? ⇒ Invalidation
 ~ Quel terme désigne la minimisation d’une plainte par un soignant ?
 ~ Douleurs pelviennes depuis six ans, « prenez sur vous » : quel comportement ?
 - Sublimation / Identification / Observance
+~ « Vous exagérez, toutes les femmes ont mal » : comment nommer cette attitude ?
 
 @ r61-v70-011-43
 = Maltraitance institutionnelle : quel facteur organisationnel la favorise ? ⇒ Sous-effectif chronique
@@ -2652,6 +2661,7 @@ x Une victime qui reste est consentante ⇄ Rester ne veut pas dire accepter
 ~ Victime de coups conjugaux en consultation : quel écrit lui remettre ?
 ~ Femme battue, lésions récentes : quel document médical établir ?
 - Ordonnance de protection / Arrêt de travail antidaté
+~ Coups du conjoint constatés ce matin : quelle pièce servira en justice ?
 
 @ r61-vio-ov4-danger1
 = Violences conjugales, strangulation récente, menaces de mort : évaluation du risque ? ⇒ Danger grave et immédiat
@@ -2689,6 +2699,7 @@ x Une victime qui reste est consentante ⇄ Rester ne veut pas dire accepter
 ~ Personne démente probablement maltraitée chez elle : peut-on signaler ?
 ~ Majeur vulnérable présentant des coups suspects : le signalement est-il permis ?
 - Seulement après accord du tuteur / Uniquement au conseil de l’Ordre
+~ Patiente Alzheimer couverte de bleus, incapable de consentir : peut-on alerter la justice ?
 
 @ r61-vio-p-typ1
 = Situation et forme de violence : appariez. ⇒ Appariement
@@ -4328,6 +4339,7 @@ x Mieux vaut interroger la femme devant son conjoint ⇄ La femme se reçoit seu
 ~ Combien de temps protège la mesure du juge aux affaires familiales ?
 ~ Conjoint tenu à distance par décision du juge : pendant combien de temps ?
 - 5 ans / 3 semaines / 24 heures
+~ Éloignement ordonné par le juge aux affaires familiales : quelle durée maximale initiale ?
 
 @ r61-v70-013-29
 = Violences au sein du couple : quelle question poser systématiquement ? ⇒ Vous sentez-vous en sécurité ?
@@ -4776,6 +4788,7 @@ x Nutrition artificielle : un soin de confort à maintenir ⇄ Nutrition artific
 ~ Enfant placé en psychiatrie par le juge : combien de temps au départ ?
 ~ OPP en hôpital psychiatrique : quelle durée avant réexamen ?
 - 24 heures / 3 mois
+~ Mineur hospitalisé en psychiatrie sur ordre du juge : premier terme fixé ?
 
 @ r61-sdc-w-princ
 = Soins sans consentement : contrôle systématique par le juge ? ⇒ Oui, par le JLD avant 12 jours
@@ -5506,6 +5519,7 @@ x Financement par les seules mutuelles ⇄ Financement par cotisations et CSG
 ~ Quel transfert désigne cette forme de recherche ?
 ~ Anticorps mis au point sur cellules, testé chez dix malades : quel passage ?
 - Du brevet au prix / Du public au privé / De l’article au cours
+~ « Bench to bedside » : que veut dire cette expression ?
 
 @ r61-v70-020-10
 = Données de santé d’une recherche : quelle autorité protège leur traitement ? ⇒ CNIL
@@ -6376,12 +6390,14 @@ x Une échographie normale exclut toute malformation ⇄ Une échographie normal
 ~ Quel délai de doublement attendre au premier mois ?
 ~ hCG 800 lundi, 1 650 mercredi : quel temps de doublement normal ?
 - 7 jours / 5 jours / 10 jours
+~ Grossesse évolutive de 5 SA : en combien de temps l’hCG double-t-elle ?
 
 @ r61-v70-023-22
 = Grossesse à haut risque : quel professionnel en assure le suivi ? ⇒ Gynécologue-obstétricien
 ~ À qui confier une grossesse à haut risque ?
 ~ Diabète de type 1, enceinte de 8 SA : quel professionnel référent ?
 - Ostéopathe / Kinésithérapeute / Pharmacien
+~ Utérus cicatriciel et placenta prævia : qui suit cette femme jusqu’au terme ?
 
 @ r61-v70-023-23
 = Accouchement : que faut-il obtenir avant tout geste hors urgence ? ⇒ Consentement
@@ -6774,6 +6790,7 @@ x Une échographie normale exclut toute malformation ⇄ Une échographie normal
 ~ Rhésus négatif et saignement précoce : quelle injection ?
 ~ Éviter l’allo-immunisation rhésus : quel traitement ?
 - Fer injectable / Progestérone
+~ Fausse couche chez une femme O négatif : quelle injection prévoir ?
 
 @ r61-cg-w-hpp
 = Hémorragie du post-partum sévère : seuil de pertes sanguines ? ⇒ ≥ 1 000 mL
@@ -6880,6 +6897,7 @@ x Une échographie normale exclut toute malformation ⇄ Une échographie normal
 ~ Quand place-t-on un cerclage prophylactique du col ?
 ~ Trois pertes à 20 SA, enceinte à nouveau : quand poser le fil ?
 - 24 à 26 SA / 38 à 40 SA / 20 à 22 SA
+~ Béance cervicale connue, nouvelle grossesse : à quel âge gestationnel opérer le col ?
 
 @ r61-v70-024-10
 = HTA découverte à 14 SA : comment la classer ? ⇒ HTA chronique
@@ -8976,12 +8994,14 @@ x Une manipulatrice radio est licenciée ⇄ Une manipulatrice radio change de p
 ~ Naissance prématurée : que sais-tu ?
 ~ Prématurité : tri du vrai et du faux.
 + Elle est extrême avant 28 SA ⇄ Elle est extrême avant 34 SA
+~ Naître trop tôt : que peut-on affirmer ?
 
 @ r61-prem-v-rciu
 = Facteur de risque maternel de retard de croissance intra-utérin ? ⇒ Tabagisme
 ~ Quelle habitude maternelle freine la croissance du fœtus ?
 ~ Quel facteur de RCIU peut-on supprimer pendant la grossesse ?
 - Obésité maternelle / Groupe sanguin O
+~ Placenta mal irrigué par la nicotine : quelle addiction en cause ?
 
 @ r61-prem-v-silv
 = Nouveau-né : score évaluant les signes de lutte respiratoire ? ⇒ Score de Silverman
@@ -9006,12 +9026,14 @@ x Une manipulatrice radio est licenciée ⇄ Une manipulatrice radio change de p
 ~ Que veut dire « grand prématuré » ?
 ~ Né à 30 SA : dans quelle tranche se situe la grande prématurité ?
 - 34 à 36 SA / 24 à 27 SA
+~ Ni extrême, ni modérée : quelles bornes pour la prématurité dite grande ?
 
 @ r61-prem-w-rciu
 = Petit poids pour l’âge gestationnel : seuil ? ⇒ < 10e percentile
 ~ À partir de quel percentile un nouveau-né est-il dit petit ?
 ~ Quelle limite définit un petit poids pour le terme ?
 - < 20e percentile / < 3 000 g
+~ Courbe Audipog : sous quelle ligne un nouveau-né est-il hypotrophe ?
 
 @ r61-prem-x-in1
 = Facteurs de risque d’infection bactérienne néonatale précoce ? ⇒ Fièvre maternelle > 38 °C ; Rupture des membranes > 12 h ; Prématurité spontanée < 37 SA ; Portage du streptocoque B non couvert
@@ -9114,6 +9136,7 @@ x Une manipulatrice radio est licenciée ⇄ Une manipulatrice radio change de p
 ~ Comment dater le développement d’un enfant né deux mois trop tôt ?
 ~ Né deux mois avant terme, fête ses quatre mois : à quel âge le comparer ?
 - 5 mois / 8 mois / 1 semaine
+~ Prématuré de 32 SA vu à 4 mois : quel âge utiliser pour ses acquisitions ?
 
 @ r61-v70-030-06
 = Cyanose du nouveau-né : quel siège est banal à la naissance ? ⇒ Mains et pieds
@@ -10695,6 +10718,7 @@ x Le risque cesse à la naissance ⇄ Le risque persiste plusieurs semaines
 ~ Quelle lésion de l’artère utérine complique une césarienne ?
 ~ Trois semaines après une césarienne, hémorragie rouge, poche tourbillonnante au Doppler : quelle lésion ?
 - Phlébolithe / Lymphocèle / Fibrome
+~ Hémorragie secondaire, image pulsée près de l’utérus : quelle lésion emboliser ?
 
 @ r61-v70-034-12
 = TVP du post-partum et allaitement : quel traitement oral est déconseillé ? ⇒ Anticoagulant oral direct
@@ -10708,12 +10732,14 @@ x Le risque cesse à la naissance ⇄ Le risque persiste plusieurs semaines
 ~ Quelle cause vasculaire de fébricule redouter en suites de couches ?
 ~ Césarisée, 38 °C, pouls accéléré, jambe gonflée : quel diagnostic ?
 - Sciatique / Lymphangite du sein / Hématome du psoas
+~ Accouchée alitée, mollet tendu et chaud : quelle complication ?
 
 @ r61-v70-034-14
 = Endométrite du post-partum : quel aspect des lochies ? ⇒ Malodorantes
 ~ Quelle caractéristique des pertes évoque une infection utérine ?
 ~ J4, 38,6 °C, douleur à la mobilisation utérine : comment sont les lochies ?
 - Absentes / Vertes et indolores / Desséchées
+~ Utérus mou et sensible, fièvre au retour de maternité : quelle odeur ont les pertes ?
 
 @ r61-v70-034-15
 = Reprise de saignements vers J12, courte, utérus normal : quelle cause bénigne ? ⇒ Petit retour de couches
@@ -12026,6 +12052,7 @@ x Le mari doit donner son accord ⇄ La femme décide seule
 ~ Qu’a déjà vécu un couple dont l’infertilité est dite secondaire ?
 ~ Une fausse couche il y a trois ans, rien depuis 14 mois : pourquoi « secondaire » ?
 - Échec d’une FIV / Un enfant adopté / Une opération
+~ Premier enfant sans peine, deuxième qui se fait attendre : qu’exige le mot « secondaire » ?
 
 @ r61-v70-038-02
 = Après 40 ans : quelle fécondabilité par cycle ? ⇒ ≈ 5 %
@@ -13084,6 +13111,7 @@ x Un cancer de l’endomètre est une cause fonctionnelle ⇄ Un cancer de l’e
 ~ Saignement après {48-60} ans : comment prélever la muqueuse utérine au cabinet ?
 ~ Quel prélèvement simple cherche un cancer du corps utérin ?
 - Conisation / Dosage du CA 125
+~ Métrorragies après la ménopause, endomètre à 9 mm : quel geste au cabinet ?
 
 @ r61-hgen-w-img-echo
 = Hémorragie génitale : imagerie de première intention ? ⇒ Échographie pelvienne
@@ -13208,6 +13236,7 @@ x Un cancer de l’endomètre est une cause fonctionnelle ⇄ Un cancer de l’e
 ~ Endomètre très fin et métrorragies post-ménopausiques : quelle explication ?
 ~ Que suggère un endomètre de 2 mm chez une femme ménopausée qui saigne ?
 - Polype / Adénomyose / Grossesse molaire
+~ Muqueuse utérine filiforme et petites pertes de sang à 65 ans : quelle cause ?
 
 @ r61-v70-043-09
 = PALM-COEIN : que désigne la lettre P ? ⇒ Polype
@@ -13239,6 +13268,7 @@ x Un cancer de l’endomètre est une cause fonctionnelle ⇄ Un cancer de l’e
 ~ Quelle cause fonctionnelle correspond au E de la classification FIGO ?
 ~ Cycles réguliers, utérus normal, hémostase normale, règles abondantes : quelle case ?
 - Épithéliale / Essentielle / Exogène
+~ Ménorragies à bilan entièrement normal : quelle cause FIGO reste-t-il ?
 
 @ r61-v70-043-14
 = Ménorragies, hémoglobine normale : que peut révéler la ferritine ? ⇒ Carence sans anémie
@@ -13405,6 +13435,7 @@ x Un cancer de l’endomètre est une cause fonctionnelle ⇄ Un cancer de l’e
 ~ Quelle tumeur bénigne contient des dents ?
 ~ 22 ans, radiographie du bassin montrant une dent : quel kyste ?
 - Cystadénome séreux / Adénocarcinome / Kyste lutéal
+~ Ovaire contenant poils et sébum : quelle tumeur bénigne ?
 
 @ r61-v70-044-07
 = Kyste ovarien : quel aspect échographique rassure ? ⇒ Anéchogène, paroi fine
@@ -14285,6 +14316,7 @@ x La langue est en général trop petite ⇄ La langue sort souvent de la bouche
 ~ Demander un caryotype après la naissance : quel document signer ?
 ~ Que faut-il obtenir avant un caryotype chez une personne ?
 - Extrait de naissance / Ordonnance d’un neurologue
+~ Suspicion de Klinefelter, prélèvement prévu : quelle signature recueillir ?
 
 @ r61-t21-w-risque
 = Risque combiné de trisomie 21 à 1/30 : conduite proposée ? ⇒ Caryotype fœtal d’emblée
@@ -14417,6 +14449,7 @@ x L’aspect du visage suffit ⇄ L’aspect du visage ne suffit pas
 ~ Mucoviscidose et fosse iliaque droite pleine : quelle complication digestive montrer ?
 ~ Adulte mucoviscidosique au ventre bloqué : quel diagnostic l’imagerie recherche-t-elle ?
 - Volvulus néonatal / Achalasie / Pneumopéritoine
+~ Mucus épais dans l’iléon terminal, arrêt des selles à 20 ans : quelle complication ?
 
 @ r61-v69-045-12
 = X fragile : quel rang parmi les déficiences intellectuelles héréditaires ? ⇒ Première cause
@@ -14436,6 +14469,7 @@ x L’aspect du visage suffit ⇄ L’aspect du visage ne suffit pas
 ~ Tremblement et ataxie tardifs dans une famille X fragile : quel nom ?
 ~ Homme prémuté FMR1 de 65 ans, ataxique : quelle maladie ?
 - Maladie de Wilson / Hydrocéphalie / Maladie de Charcot
+~ Tremblement d’action, démarche instable, 90 triplets CGG : quel sigle ?
 
 @ r61-v70-045-01
 = Frère sain d’un malade atteint d’une affection récessive : probabilité qu’il soit porteur ? ⇒ 2/3
@@ -14579,18 +14613,21 @@ x L’aspect du visage suffit ⇄ L’aspect du visage ne suffit pas
 ~ Où débutent les lésions au scanner thoracique ?
 ~ 5 ans, première TDM de suivi : où chercher les anomalies ?
 - Médiastin / Culs-de-sac / Plèvre
+~ Mucoviscidose débutante : quel étage pulmonaire se dilate d’abord ?
 
 @ r61-v70-045-112
 = Mucoviscidose : à quel rythme refaire la radiographie du thorax ? ⇒ Une fois par an
 ~ Quelle fréquence de cliché thoracique hors exacerbation ?
 ~ Patient stable de 14 ans : quand refaire son cliché ?
 - Chaque mois / Deux fois par semaine / Tous les 5 ans
+~ Suivi en CRCM, état stable : quel intervalle entre deux clichés pulmonaires ?
 
 @ r61-v70-045-113
 = X fragile : quel trouble neuropsychiatrique est au premier plan chez le garçon ? ⇒ Hyperactivité et anxiété sociale
 ~ Quel comportement domine chez ces garçons à l’école ?
 ~ Dit bonjour en se tournant, bouge sans cesse, oreilles grandes : quel trouble ?
 - Hallucinations / Conduites d’opposition isolées / Catatonie
+~ Garçon au grand visage qui fuit le regard : quel comportement au premier plan ?
 
 @ r61-v70-045-114
 = Prémutation FMR1 chez une femme jeune : quel conseil de fertilité ? ⇒ Grossesse non tardive
@@ -15139,30 +15176,35 @@ x L’aspect du visage suffit ⇄ L’aspect du visage ne suffit pas
 ~ Quel nom porte la cotation tomodensitométrique des bronches dans cette maladie ?
 ~ Scanner annuel, on veut chiffrer dilatations et mucus : quel score ?
 - Score d’Agatston / Score de Kellgren / Score de Ranson
+~ Bronchectasies et bouchons muqueux cotés au scanner : quel nom a l’échelle ?
 
 @ r61-v70-045-93
 = Mucoviscidose : quel examen osseux faire dès l’adolescence ? ⇒ Densitométrie
 ~ Quelle mesure dépiste la fragilité osseuse de ces patients ?
 ~ 17 ans, IMC à 17, fracture de côte après une toux : quel examen ?
 - Arthroscanner / Échographie du talon / TEP
+~ Mucoviscidose, dénutrition et corticoïdes répétés : comment évaluer le squelette ?
 
 @ r61-v70-045-94
 = Mucoviscidose : quel examen fonctionnel complète l’imagerie à chaque consultation ? ⇒ Spirométrie
 ~ Quelle mesure respiratoire suit l’évolution tous les trois mois ?
 ~ 9 ans, toux plus grasse depuis deux semaines : quelle mesure comparer ?
 - Capillaroscopie / Test cutané / Holter
+~ VEMS à surveiller chez un enfant atteint de mucoviscidose : par quel examen ?
 
 @ r61-v70-045-95
 = X fragile : quel tonus chez le nourrisson atteint ? ⇒ Hypotonie
 ~ Quel trouble du tonus précède le retard de langage ?
 ~ 10 mois, tient mal assis, oncle déficient intellectuel : quel tonus attendre ?
 - Rigidité / Dystonie / Trismus
+~ Bébé « poupée de chiffon », mutation FMR1 complète : quel signe neuromusculaire ?
 
 @ r61-v70-045-96
 = X fragile : que provoque la méthylation du gène FMR1 ? ⇒ Extinction de sa protéine
 ~ Quelle conséquence a l’expansion complète sur l’expression du gène ?
 ~ 850 triplets CGG, gène silencieux : quel effet sur FMRP ?
 - Fusion de deux gènes / Perte du chromosome Y / Mutation somatique
+~ Mutation complète de FMR1 : que devient la production de FMRP ?
 
 @ r61-v70-045-97
 = Garçon X fragile : un homme atteint transmet quoi à ses fils ? ⇒ Rien, il donne son Y
@@ -15818,6 +15860,7 @@ x Le garçon atteint a un petit volume testiculaire ⇄ Le garçon atteint a de 
 ~ Qui a le droit de lire le carnet de santé ?
 ~ L’école réclame le carnet de santé : quelle règle s’applique ?
 - Accessible à la mairie / Public jusqu’à 6 ans
+~ La directrice veut photocopier le carnet de santé : que lui opposer ?
 
 @ r61-suiv-w-lch1
 = Luxation congénitale de hanche : facteur de risque justifiant une échographie ? ⇒ Présentation du siège
@@ -15842,6 +15885,7 @@ x Le garçon atteint a un petit volume testiculaire ⇄ Le garçon atteint a de 
 ~ De quel ministère dépend le médecin scolaire ?
 ~ Qui emploie les médecins des écoles ?
 - Mairie / Ministère de la Justice
+~ Infirmières et médecins des écoles publiques : quelle administration les emploie ?
 
 @ r61-suiv-w-oph
 = Nourrisson : signe imposant un avis ophtalmologique urgent ? ⇒ Leucocorie
@@ -15959,6 +16003,7 @@ x Le garçon atteint a un petit volume testiculaire ⇄ Le garçon atteint a de 
 ~ Quel virus transmis in utero rend sourd parfois à distance ?
 ~ Né petit, PCR urinaire positive, audition normale à J2 : quel virus surveiller ?
 - Parvovirus B19 / VIH / Rougeole
+~ Surdité apparue à 3 ans, audition normale à la naissance : quelle fœtopathie ?
 
 @ r61-v70-047-13
 = Dent définitive : à quel âge sort la première molaire ? ⇒ 6 ans
@@ -16112,6 +16157,7 @@ x Le garçon atteint a un petit volume testiculaire ⇄ Le garçon atteint a de 
 ~ Combien d’enfants pour 1 000 naissances meurent avant un an ?
 ~ Comparaison européenne : quel chiffre français citer ?
 - ≈ 25 ‰ / ≈ 1 ‰ / ≈ 9 ‰
+~ Décès avant un an en France : quelle proportion de naissances vivantes ?
 
 @ r61-v70-047-38
 = Nourrisson : à quel âge la poursuite oculaire est-elle acquise ? ⇒ 3 mois
@@ -17318,6 +17364,7 @@ x Elle s’opère avant 3 mois ⇄ Elle s’opère seulement si elle persiste ap
 ~ Quelle urgence menace définitivement la fonction érectile ?
 ~ Drépanocytaire de 19 ans, verge rigide et douloureuse depuis l’aube : quelle urgence ?
 - Balanite / Torsion de verge / Urétrite
+~ Injection intracaverneuse hier soir, érection qui persiste : quelle urgence ?
 
 @ r61-v70-050-20
 = Orchi-épididymite du sujet jeune : quel germe domine ? ⇒ Chlamydia trachomatis
@@ -17331,6 +17378,7 @@ x Elle s’opère avant 3 mois ⇄ Elle s’opère seulement si elle persiste ap
 ~ Quel conduit embryonnaire persiste dans la bourse liquidienne du bébé ?
 ~ Bourse claire de 5 mois, plus grosse le soir : quel conduit est resté ouvert ?
 - Ouraque / Canal de Müller / Gubernaculum
+~ Bourse translucide variable d’un nourrisson : quel défaut de fermeture ?
 
 @ r61-v70-050-22
 = Cryptorchidie opérée : quel risque persiste à l’âge adulte ? ⇒ Cancer du testicule
@@ -17349,6 +17397,7 @@ x Elle s’opère avant 3 mois ⇄ Elle s’opère seulement si elle persiste ap
 ~ Quelle particularité de fixation expose à la rotation de la gonade ?
 ~ Douleur scrotale brutale, gonade horizontale en face : quelle particularité anatomique ?
 - Testicule unique / Épididyme absent / Rein ectopique
+~ Vaginale insérée trop haut sur le cordon : quelle anomalie anatomique ?
 
 @ r61-v70-050-25
 = Bourse opaque à la lumière : quel examen demander ? ⇒ Échographie
