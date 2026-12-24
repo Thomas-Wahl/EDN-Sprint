@@ -1892,6 +1892,7 @@ x Une bouillie barytée orale est l’examen d’entrée ⇄ L’échographie es
 ~ Réduire une invagination par lavement : quel contrôle visuel ?
 ~ Comment suit-on la progression d’un lavement qui réduit une invagination ?
 - Scintigraphique / À l’aveugle
+~ Boudin réduit par insufflation d’air sous surveillance : quelle surveillance ?
 
 @ r61-occ-f3-bio1
 = Occlusion intestinale : anomalies biologiques de gravité ? ⇒ Lactates élevés ; Insuffisance rénale fonctionnelle ; Hypokaliémie
@@ -2131,6 +2132,7 @@ x Un grêle dilaté mesure moins de 1 cm ⇄ Un grêle dilaté dépasse 2,5 cm
 ~ Occlusion avec douleur atroce d’emblée et continue : quel mécanisme ?
 ~ Que suggère une occlusion dont la douleur ne lâche jamais ?
 - Sténose tumorale / Constipation fonctionnelle
+~ Hernie devenue dure, douleur sans répit, marbrures : quel mécanisme d’occlusion ?
 
 @ r61-occ-w-card-vf
 = Signes cardinaux de l’occlusion : vrai ou faux ? ⇒ Douleur, vomissements, arrêt du transit, météorisme
@@ -2158,6 +2160,7 @@ x Des gaz encore émis écartent le diagnostic ⇄ L’arrêt des gaz peut manqu
 ~ Invagination avec air dans le péritoine : que faire ?
 ~ Bébé avec invagination perforée : quel traitement ?
 - Coloscopie / Antibiotique seul
+~ Croissant gazeux sous le diaphragme d’un bébé à l’invagination connue : quelle décision ?
 
 @ r61-occ-w-enf-stenose
 = Nourrisson de 5 semaines, vomissements en jet non bilieux, olive palpable : diagnostic ? ⇒ Sténose hypertrophique du pylore
@@ -2609,6 +2612,7 @@ x Elle lève une strangulation ⇄ Elle ne lève pas une strangulation
 ~ Quelle manifestation est précoce dans une occlusion du grêle proximal ?
 ~ Douleur puis rejet bilieux dès la première heure : quel signe traduit un obstacle haut ?
 - Diarrhée noire / Tympanisme majeur / Fièvre d’emblée
+~ Bride sur les premières anses, ventre encore plat : quel symptôme ouvre la scène ?
 
 @ r61-v70-354-49
 = Nouveau-né vomissant vert : quel examen confirme le volvulus ? ⇒ Transit œsogastroduodénal
@@ -3587,6 +3591,7 @@ x Une réévaluation est prévue à un mois ⇄ Une réévaluation est prévue �
 ~ Appendicite simple à 2 h du matin : opérer dans quel délai ?
 ~ Appendicite non compliquée : peut-on attendre le matin ?
 - Dans les 10 minutes / Dans 15 jours
+~ 3 h du matin, appendicite sans perforation, bloc occupé : quel délai accepter ?
 
 @ r61-app-g-enf1
 = Appendicite du jeune enfant : vrai ou faux ? ⇒ Péritonite plus fréquente
@@ -3822,6 +3827,7 @@ x Une CRP normale l’exclut au début ⇄ Une CRP normale au début ne l’excl
 ~ Appendicite simple d’un adulte : quel traitement standard ?
 ~ Comment opère-t-on habituellement une appendicite non compliquée ?
 - Laparotomie médiane / Coloscopie
+~ Appendice de 9 mm sans abcès, patient de 30 ans : que propose le chirurgien ?
 
 @ r61-app-w-age
 = Appendicite du sujet âgé : présentation fréquente ? ⇒ Occlusion fébrile
@@ -3954,18 +3960,21 @@ x Une CRP normale l’exclut au début ⇄ Une CRP normale au début ne l’excl
 ~ Relâcher brusquement la main à droite fait mal : quel signe ?
 ~ Quel nom porte la douleur au relâchement en fosse iliaque droite ?
 - Signe du psoas / Signe de Lasègue
+~ Main appuyée puis retirée d’un coup, il grimace : quel signe éponyme ?
 
 @ r61-app-w-sign-chrono
 = Évolution typique de la douleur appendiculaire ? ⇒ Péri-ombilicale puis fosse iliaque droite
 ~ Où l’appendicite fait-elle mal au début, puis ensuite ?
 ~ Douleur d’appendicite : quel trajet en quelques heures ?
 - Rétrosternale puis dorsale / Testiculaire puis lombaire
+~ « Ça a commencé au nombril », dit-il ce matin : quel parcours typique complète l’histoire ?
 
 @ r61-app-w-ttt-abx
 = Appendicite non compliquée prouvée au scanner, adulte : alternative à la chirurgie ? ⇒ Antibiothérapie seule
 ~ Appendicite simple au scanner, patient qui refuse l’opération : que proposer ?
 ~ Comment traiter une appendicite simple sans opérer ?
 - Jeûne prolongé / Corticothérapie
+~ « Je ne veux pas de cicatrice », appendice non perforé sans stercolithe : quelle option ?
 
 @ r61-app-w-ttt-vf
 = Appendicectomie pour appendicite non compliquée : vrai ou faux ? ⇒ Cœlioscopie de référence
@@ -4221,6 +4230,7 @@ x Le patient a très faim ⇄ Le patient n’a pas faim
 ~ Que devient l’envie de manger au cours d’une appendicite ?
 ~ Douleur à droite, plateau repas intact depuis la veille : quel signe est-ce ?
 - Pica / Hyperphagie / Potomanie
+~ Adolescent gourmand qui refuse son dessert, douleur iliaque droite : quel symptôme associé ?
 
 @ r61-v70-356-32
 = Bandelette avec leucocytes et nitrites, douleur du flanc droit : quoi ? ⇒ Pyélonéphrite
@@ -5872,6 +5882,7 @@ x Une SpO₂ à 98 % exclut toute gravité ⇄ Une SpO₂ normale n’exclut pas
 = Signes évocateurs d’épiglottite chez l’enfant ? ⇒ Hypersialorrhée ; Position assise penchée en avant ; Fièvre élevée
 ~ Enfant assis, penché, qui bave avec 40 °C : quels signes d’épiglottite ?
 ~ Épiglottite : qu’est-ce qui la distingue d’une laryngite ?
+~ Enfant non vacciné contre Haemophilus, voix étouffée : quels signes font craindre l’asphyxie ?
 
 @ r61-dra-v-o2-vf
 = Oxygénation initiale d’une détresse respiratoire : vrai ou faux ? ⇒ SpO₂ cible 92-96 %, 88-92 % si BPCO
@@ -6324,6 +6335,7 @@ x L’âge typique est 10 ans ⇄ L’âge typique est de 1 à 3 ans
 ~ Quel examen demander si la silhouette cardiaque est élargie chez un bébé qui suffoque ?
 ~ 2 mois, sue en tétant, foie à 4 cm, tachycardie à 190 : quel examen ?
 - EEG / Radiographie des os longs / Échographie rénale
+~ Nourrisson polypnéique, radio avec index cardiothoracique à 0,65 : quel examen appeler ?
 
 @ r61-v70-359-39
 = Nourrisson enrhumé, tirage modéré : quel geste simple faire en premier ? ⇒ Désobstruction du nez
@@ -6377,6 +6389,7 @@ x L’âge typique est 10 ans ⇄ L’âge typique est de 1 à 3 ans
 ~ Quelle bactérie creuse des pneumatocèles ?
 ~ 5 mois, furoncle chez la mère, choc, bulles à la radio : quel germe ?
 - Chlamydia / Rhinovirus / Haemophilus
+~ Nourrisson toxique, pleurésie purulente et cavités mobiles d’un cliché à l’autre : quel germe ?
 
 # --- item 360 ---
 
@@ -7266,6 +7279,7 @@ x L’IRM se fait d’emblée ⇄ L’IRM se discute après les radios et l’é
 ~ Genou qui « déboîte » à la rotation après un ski : quel ligament est rompu ?
 ~ Jerk test positif : quelle lésion affirme-t-il ?
 - Rupture du tendon rotulien / Luxation de la rotule
+~ Footballeur, craquement en pivot, hémarthrose immédiate : quelle lésion suspecter ?
 
 @ r61-pa-u-men
 = Lésions méniscales : vrai ou faux ? ⇒ Traumatique jeune, dégénérative après 40 ans
@@ -7455,6 +7469,7 @@ x Le patient dort bien ⇄ La douleur empêche de dormir
 ~ Accident, genou contre le tableau de bord : quelle rupture ligamentaire ?
 ~ Quel ligament empêche le recul du tibia ?
 - Collatéral médial / Annulaire / Méniscofémoral
+~ Tibia qui recule quand on le pousse, genou fléchi : quel ligament est touché ?
 
 @ r61-v70-361-06
 = Tendinopathie d’Achille : quelle première imagerie ? ⇒ Radiographie et échographie
@@ -8900,6 +8915,7 @@ x Un plâtre serré soulage la douleur ⇄ Une douleur sous plâtre fait ouvrir 
 ~ Quel risque après une compression du cartilage conjugal ?
 ~ 11 ans, chute de haut, écrasement du cartilage tibial : quel risque lui expliquer ?
 - Aucun / Pseudarthrose / Ostéomyélite
+~ Fracture-tassement du cartilage conjugal à 10 ans : quelle séquelle redouter ?
 
 @ r61-v70-364-25
 = Fracture de l’enfant : quel défaut ne se corrige jamais seul ? ⇒ Trouble de rotation
@@ -11470,6 +11486,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Nouveau-né qui vomit vert : quel examen au lit cherche le volvulus ?
 ~ Suspicion de malrotation compliquée : quelle imagerie non irradiante ?
 - Scintigraphie / Radiographie du bassin / Échographie rénale
+~ Premier vomissement vert à J3, abdomen plat : quel examen demander au radiologue ?
 
 @ r61-peri-i-cat2
 = Péritonite à pneumocoque chez une fillette sans brèche digestive : catégorie ? ⇒ Péritonite primaire
@@ -11746,6 +11763,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Comment nommer l’irritation du psoas ?
 ~ Homme de 25 ans, ventre peu sensible, ne peut étendre la jambe droite : quel signe ?
 - Lasègue / Blumberg / Trendelenburg
+~ Appendice rétrocæcal, hanche bloquée en flexion : quel est ce signe ?
 
 @ r61-v71-356-04
 = Appuyer à gauche réveille la douleur à droite : quel nom propre porte ce signe ? ⇒ Rovsing
@@ -11943,6 +11961,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quel effet de clapet cherche-t-on sur le cliché expiratoire ?
 ~ 18 mois, toux depuis le goûter, cliché en inspiration normal : que chercher en expiration ?
 - Pneumatocèle / Niveau liquide / Lyse costale
+~ Cacahuète dans une bronche souche : que devient ce poumon en fin d’expiration ?
 
 @ r61-v71-359-11
 = Enfant qui s’étouffe malgré cinq claques dans le dos : quelle manœuvre ? ⇒ Heimlich
@@ -12524,6 +12543,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Que fait le chirurgien devant un mésentère tourné autour de son axe ?
 ~ Bébé qui vomit vert, bloc immédiat, grêle violacé en spirale : quels gestes ?
 - Entérotomie et lavage / Anastomose et dérivation biliaire / Hernioplastie et plaque
+~ Mésentère commun compliqué chez un nouveau-né, ventre ouvert : que fait l’opérateur ?
 
 @ r61-v71-354-25
 = Désinvagination par lavement : sous quel contrôle la réalise-t-on ? ⇒ Échographique ou radiologique

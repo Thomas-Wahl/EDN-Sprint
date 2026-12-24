@@ -446,6 +446,7 @@ x Un antibiotique est donné d’emblée ⇄ Aucun antibiotique n’est nécessa
 ~ Paupière qui ne couvre plus l’œil : quelle prévention de la kératite ?
 ~ PFP avec œil ouvert la nuit : que prescrire ?
 - Compresses alcoolisées / Collyre bêtabloquant
+~ Paralysie faciale, l’œil reste entrouvert au coucher : quels soins locaux ?
 
 @ r61-pf-w-peri-centrale
 = Paralysie faciale avec fermeture incomplète de l’œil : nature ? ⇒ Périphérique
@@ -458,6 +459,7 @@ x Un antibiotique est donné d’emblée ⇄ Aucun antibiotique n’est nécessa
 ~ Front d’un patient atteint d’une PFP gauche : que voit-on à gauche ?
 ~ Paralysie faciale périphérique : que devient le front du côté touché ?
 - Rouge et chaud / Contracturé
+~ On lui demande de lever les sourcils : que fait l’hémifront paralysé ?
 
 @ r61-pf-w-peri-souffleur
 = Signes d’une paralysie faciale périphérique : vrai ou faux ? ⇒ Signe du souffleur, effacement du sillon nasogénien
@@ -494,6 +496,7 @@ x L’œil droit ne se ferme pas ⇄ L’œil gauche ne se ferme pas
 ~ Zona auriculaire : quel antiviral oral donner ?
 ~ Ramsay Hunt : quel médicament vise le virus ?
 - Ribavirine / Ténofovir
+~ Conque vésiculeuse, vertiges, visage paralysé depuis hier : quel antiviral associer aux corticoïdes ?
 
 @ r61-pf-w-zona-vf
 = Syndrome de Ramsay Hunt : vrai ou faux ? ⇒ Surdité et vertiges possibles
@@ -529,12 +532,14 @@ x Une primo-infection par le VIH est hors de cause ⇄ Une primo-infection par l
 ~ Paralysie faciale discrète : quel signe regarder à la fermeture forcée des yeux ?
 ~ Cils qui dépassent d’un seul côté : quel signe ?
 - Signe de Lhermitte / Signe de Romberg / Signe de Trousseau
+~ Parésie faciale minime, cils mal enfouis à l’occlusion forcée : quel nom propre ?
 
 @ r61-v69-101-02
 = Paralysie faciale a frigore sans récupération : à partir de quand imager ? ⇒ 3 mois
 ~ Visage toujours paralysé malgré les corticoïdes : au bout de combien de temps demander une IRM ?
 ~ Quel délai sans aucun progrès remet en cause le diagnostic d’a frigore ?
 - 1 semaine / 18 mois / 10 ans
+~ Bell présumée, aucun muscle ne repart : quel délai impose une IRM ?
 
 @ r61-v69-101-03
 = Photographie : front normal, bas du visage paralysé. Quelle origine ? ⇒ Centrale
@@ -554,6 +559,7 @@ x Une primo-infection par le VIH est hors de cause ⇄ Une primo-infection par l
 ~ Zona de l’oreille : dans quel ganglion dormait le virus ?
 ~ Zone de Ramsay Hunt : quel ganglion du nerf facial ?
 - Ptérygo-palatin / Otique / Ciliaire
+~ VZV réactivé, oreille et visage touchés : dans quel ganglion siégeait-il ?
 
 @ r61-v70-101-01
 = Pourquoi le front est-il épargné dans une paralysie faciale centrale ? ⇒ Commande bilatérale
@@ -789,6 +795,7 @@ x Une primo-infection par le VIH est hors de cause ⇄ Une primo-infection par l
 ~ Que devient le sifflement dans une paralysie du nerf VII ?
 ~ Bouche déviée, liquide qui coule au coin : peut-il siffler ?
 - Normal / Conservé / Bitonal
+~ Testing facial, « gonflez les joues, sifflez » : que constate-t-on dans une PFP ?
 
 @ r61-v70-101-38
 = Paralysie faciale centrale : le signe de Charles Bell est-il présent ? ⇒ Non
@@ -1178,6 +1185,7 @@ x Une primo-infection par le VIH est hors de cause ⇄ Une primo-infection par l
 ~ III douloureux avec pupille dilatée : quelle urgence vasculaire ?
 ~ Paupière tombante, pupille large et mal de tête soudain : cause à éliminer ?
 - Orbitopathie dysthyroïdienne / Sclérose en plaques
+~ « Le pire mal de tête de ma vie », paupière fermée, pupille large : cause ?
 
 @ r61-dipl-v-vi
 = Diplopie horizontale, œil gauche bloqué au milieu en regard à gauche ? ⇒ Paralysie du VI gauche
@@ -1197,6 +1205,7 @@ x Une primo-infection par le VIH est hors de cause ⇄ Une primo-infection par l
 ~ Quand les fibres pupillaires du III sont atteintes, que voit-on ?
 ~ Atteinte intrinsèque du III : aspect de la pupille ?
 - Pupille normale et réactive / Pupille blanche
+~ III comprimé par une masse : que devient la réaction de la pupille ?
 
 @ r61-dipl-w-iii-urg
 = III aigu douloureux avec mydriase : examen à faire en urgence ? ⇒ Angioscanner cérébral
@@ -3449,6 +3458,7 @@ x L’arrêt du traitement est libre après 1 mois sans crise ⇄ L’arrêt se 
 ~ Épilepsie et permis B : combien de temps faut-il être stabilisé ?
 ~ Épileptique traité : combien de temps sans crise avant de reconduire une voiture ?
 - 3 mois / 3 ans
+~ Dernière crise en mars, elle veut reprendre sa voiture : quel délai sans crise ?
 
 @ r61-epi-g-abs1
 = Enfant d’âge scolaire, ruptures de contact brèves pluriquotidiennes : aspect EEG attendu ? ⇒ Pointes-ondes à 3 Hz
@@ -3635,6 +3645,7 @@ x Une imagerie cérébrale est faite d’emblée ⇄ Aucune imagerie n’est né
 ~ Bébé qui se plie par salves et ne sourit plus : quel diagnostic ?
 ~ Spasmes en salves et hypsarythmie : quel syndrome ?
 - Myoclonies bénignes du sommeil / Syndrome de Sandifer
+~ Tracé anarchique, spasmes au réveil, bébé qui régresse à 6 mois : quel syndrome ?
 
 @ r61-epi-vie
 = Vrai ou faux : conseils au patient épileptique ⇒ Sommeil régulier, pas de baignade seul
@@ -3721,6 +3732,7 @@ x Un traitement de fond est commencé ⇄ Aucun traitement de fond n’est comme
 ~ Épilepsie : quel loisir ne jamais faire seul ?
 ~ Quelle activité est dangereuse sans surveillance pour un épileptique ?
 - Cuisine au micro-ondes / Couture à la main
+~ Vacances d’un adolescent épileptique : quelle activité exige un adulte à côté ?
 
 @ r61-epi-w-west-ttt
 = Syndrome de West : traitement de première intention ? ⇒ Vigabatrin ou corticoïdes
@@ -4470,6 +4482,7 @@ x Le tremblement est nécessaire au diagnostic ⇄ Le tremblement peut manquer
 ~ Parkinson à {74-82} ans : quel premier médicament ?
 ~ Après 70 ans, quel traitement du Parkinson choisir d’abord ?
 - Apomorphine en pompe / Agoniste dopaminergique à forte dose
+~ Akinésie gênante à 76 ans, diagnostic récent : quel médicament prescrire ?
 
 @ r61-pk-y-cl1
 = Tremblement de repos parkinsonien : vrai ou faux ? ⇒ Vrai
@@ -4627,6 +4640,7 @@ x Le tremblement est nécessaire au diagnostic ⇄ Le tremblement peut manquer
 ~ Quelle association évite la transformation périphérique de la lévodopa ?
 ~ Sur la boîte : lévodopa et bensérazide. À quoi sert le second ?
 - Inhibiteur calcique / Inhibiteur de la recapture / Inhibiteur de JAK
+~ Bensérazide, carbidopa : à quelle classe appartiennent ces compagnons de la lévodopa ?
 
 @ r61-v70-106-20
 = Écriture de plus en plus petite : quel terme ? ⇒ Micrographie
@@ -5341,6 +5355,7 @@ x Une benzodiazépine est donnée en première intention ⇄ Les benzodiazépine
 = Hydrocéphalie à pression normale : quels troubles forment la triade ? ⇒ Troubles de la marche ; Troubles cognitifs ; Troubles urinaires
 ~ Il marche mal, oublie, urine sur lui : quelle triade ?
 ~ Triade de Hakim et Adams : de quoi se compose-t-elle ?
+~ Ventricules dilatés, LCS à pression normale : quels signes cliniques attend-on ?
 
 @ r61-conf2-h-nuc1
 = Démence atypique : intérêt de la TEP au FDG ? ⇒ Hypométabolisme topographique
@@ -7252,6 +7267,7 @@ x Percer les boutons accélère la guérison ⇄ Percer les boutons laisse des c
 ~ Pourquoi une bulle auto-immune se forme-t-elle ?
 ~ Maladies bulleuses auto-immunes : que visent les anticorps ?
 - Allergie au soleil / Manque de vitamine C
+~ Dépôt d’IgG le long de la jonction dermo-épidermique : quel mécanisme produit la bulle ?
 
 @ r61-dbai-w-diag1
 = Dermatose bulleuse auto-immune : examen sur peau péribulleuse ? ⇒ Immunofluorescence directe
@@ -7861,6 +7877,7 @@ x L’automédication ne compte pas ⇄ L’automédication est recherchée
 ~ Plaques urticariennes sous amoxicilline, patient en forme : que faire ?
 ~ Urticaire simple sous antibiotique : quelle attitude ?
 - Adrénaline intramusculaire / Hospitalisation en réanimation
+~ Papules prurigineuses fugaces au 3e jour d’amoxicilline, tension normale : que décider ?
 
 @ r61-toxi-w-angio-ieca
 = Angioœdème de la langue sans urticaire chez un patient sous IEC : mécanisme ? ⇒ Bradykinique
@@ -7908,6 +7925,7 @@ x L’automédication ne compte pas ⇄ L’automédication est recherchée
 ~ Urticaire médicamenteuse : quand sortir l’adrénaline ?
 ~ Éruption après amoxicilline : quel signe signe l’anaphylaxie ?
 - Lésions du dos étendues / Fièvre à 38 °C
+~ Plaques prurigineuses dix minutes après l’antibiotique : quelle mesure fait injecter l’adrénaline ?
 
 @ r61-toxi-y-dr1
 = DRESS : anomalies biologiques évocatrices ? ⇒ Éosinophilie ; Lymphocytes hyperbasophiles ; Réactivation d’HHV-6
@@ -8417,6 +8435,7 @@ x La maigreur est plus fréquente ⇄ L’obésité est plus fréquente
 ~ Où se voit d’abord le psoriasis d’un bébé ?
 ~ Nourrisson : quelle zone le psoriasis touche-t-il ?
 - Coudes / Genoux
+~ Bébé de 5 mois, plaques rouges vernissées bien limitées : quelle région est atteinte ?
 
 @ r61-psor-w-grav
 = Psoriasis avec érythème de plus de 90 % de la surface corporelle : forme ? ⇒ Érythrodermie psoriasique
@@ -8718,6 +8737,7 @@ x La maladie est contagieuse ⇄ La maladie n’est pas contagieuse
 ~ Escarre toute noire : quel stade ?
 ~ Plaque noire sur le talon : peut-on dire le stade ?
 - Stade 5 / Stade 0
+~ Talon couvert d’une croûte noire sèche : quel stade noter dans le dossier ?
 
 @ r61-imob-e-pos1
 = Patient alité : position pour les repas ? ⇒ Demi-assise
@@ -8793,6 +8813,7 @@ x La maladie est contagieuse ⇄ La maladie n’est pas contagieuse
 ~ Qui risque une escarre ?
 ~ Escarre et terrain : tri du vrai et du faux.
 + Un trouble de la sensibilité expose davantage ⇄ Un trouble de la sensibilité protège
+~ Patient alité en gériatrie : quelles affirmations sur le risque d’escarre sont justes ?
 
 @ r61-imob-s2-dec1
 = Complications précoces de l’alitement ? ⇒ Hypotension orthostatique ; Perte musculaire ; Encombrement bronchique ; Thrombose veineuse
@@ -9250,12 +9271,14 @@ x Il faut masser les rougeurs ⇄ Masser une rougeur aggrave la peau
 ~ Quel bilan hormonal demander chez une femme de 52 ans sans règles ?
 ~ 53 ans, bouffées de chaleur, un an sans règles : quel dosage ?
 - Progestérone / Prolactine / Testostérone
+~ « Faut-il une prise de sang pour savoir si je suis ménopausée ? », 52 ans : laquelle ?
 
 @ r61-v70-124-09
 = Ménopause : quel âge définit une insuffisance ovarienne prématurée ? ⇒ Avant 40 ans
 ~ Sous quel âge l’arrêt des règles est-il pathologique ?
 ~ Bouffées de chaleur, dix mois sans règles, FSH à 60 : avant quel âge est-ce prématuré ?
 - Avant 45 ans / Avant 25 ans / Avant 52 ans
+~ Aménorrhée et FSH élevée chez une femme jeune : quel âge sert de limite ?
 
 @ r61-v70-124-10
 = Bouffées de chaleur avec diarrhée et tachycardie : quelle cause chercher ? ⇒ Tumeur carcinoïde
@@ -9320,6 +9343,7 @@ x Il faut masser les rougeurs ⇄ Masser une rougeur aggrave la peau
 ~ Fuites à l’effort : quand faire un bilan urodynamique ?
 ~ À quoi sert l’urodynamique dans les fuites d’effort ?
 - À la fin de la rééducation réussie / Chez toute femme de plus de 40 ans
+~ Fuites à la toux, bandelette urétrale envisagée : quand demander l’urodynamique ?
 
 @ r61-incu-m-def2
 = Incontinence : sévérité évaluée par ? ⇒ Nombre de protections
@@ -9355,6 +9379,7 @@ x Il faut masser les rougeurs ⇄ Masser une rougeur aggrave la peau
 ~ Fuites d’urine : quel test simple d’abord ?
 ~ Incontinence : comment chercher vite une infection ?
 - Échographie du rein / Créatininurie
+~ Elle perd ses urines depuis une semaine : quel test faire au cabinet ?
 
 @ r61-incu-w-dys
 = Dysurie chez la femme : cause à évoquer en premier ? ⇒ Prolapsus génital
@@ -9538,6 +9563,7 @@ x Il faut masser les rougeurs ⇄ Masser une rougeur aggrave la peau
 ~ Prostatite et vessie bloquée : comment drainer ?
 ~ Rétention avec prostate infectée : quelle voie choisir ?
 - Sonde de gros calibre à double courant / Ponction transrectale
+~ Fièvre à 39,5 °C, globe, prostate très douloureuse : par où évacuer la vessie ?
 
 @ r61-hbpr-j3-avis1
 = Hypertrophie bénigne de prostate : situations justifiant un avis urologique ? ⇒ Toucher rectal suspect ; Intolérance du traitement médical ; Diverticule vésical
@@ -9574,6 +9600,7 @@ x Il faut masser les rougeurs ⇄ Masser une rougeur aggrave la peau
 ~ Vessie pleine et douloureuse qui ne se vide plus : que faire tout de suite ?
 ~ Homme à grosse prostate qui n’urine plus : quel geste ?
 - Alpha-bloquant et retour à domicile / Remplissage vasculaire
+~ Voussure sous-ombilicale mate, agitation, aucune miction depuis hier : que faire d’urgence ?
 
 @ r61-hbpr-w-expl
 = HBP : examen mesurant la qualité du jet urinaire ? ⇒ Débitmétrie
@@ -10517,12 +10544,14 @@ x Le calcium seul remplace le traitement de fond ⇄ Calcium et vitamine D ne so
 ~ Quelle atteinte mécanique bloque un genou jeune ?
 ~ 32 ans, accroupissement douloureux, blocages, interligne conservé : quelle cause ?
 - Bursite / Kyste poplité isolé / Tendinite rotulienne
+~ Footballeur, genou coincé en flexion après une torsion : quelle structure est touchée ?
 
 @ r61-v70-129-13
 = Douleur latérale de hanche, rotation libre, pression du trochanter douloureuse : quelle cause ? ⇒ Tendinopathie glutéale
 ~ Quelle atteinte des tendons imite une coxarthrose ?
 ~ Ne dort plus sur le côté droit, monte mal l’escalier, radiographie normale : quelle cause ?
 - Cruralgie / Coxarthrose / Ostéonécrose
+~ Femme de 58 ans, douleur trochantérienne en appui sur une jambe : quel diagnostic ?
 
 @ r61-v70-129-14
 = Arthrose d’épaule évoluée : quelle prothèse si la coiffe est rompue ? ⇒ Prothèse inversée
@@ -12306,6 +12335,7 @@ x Une image normale prouve qu’elle est inventée ⇄ Une image normale n’exc
 ~ Après l’opération : quelle technique épargne les antalgiques par voie générale ?
 ~ Endormir un seul membre pour moins de morphine : quelle technique ?
 - Hypothermie contrôlée / Oxygène à fort débit
+~ Bloc fémoral avant une prothèse de genou : quelle est cette technique ?
 
 @ r61-alg-g3-droit1
 = Établissement de santé : instance chargée de la politique de lutte contre la douleur ? ⇒ CLUD
@@ -12598,6 +12628,7 @@ x Le soignant estime mieux que le patient ⇄ Le patient estime mieux sa douleur
 ~ Spasfon : quelle molécule ?
 ~ Coliques et règles douloureuses : quel antispasmodique est donné le plus souvent ?
 - Mébévérine / Scopolamine
+~ Colique, ordonnance d’un antispasmodique sans effet atropinique : quelle molécule courante ?
 
 @ r61-alg-w-droit
 = Code de la santé publique : soulagement de la douleur, nature ? ⇒ Droit du patient
@@ -12625,12 +12656,14 @@ x Le soignant estime mieux que le patient ⇄ Le patient estime mieux sa douleur
 ~ Pourquoi combiner plusieurs antalgiques après une opération ?
 ~ Paracétamol, AINS et bloc associés : que gagne-t-on ?
 - Raccourcir l’anesthésie générale / Prévenir l’infection du site opératoire
+~ Paracétamol, kétoprofène, infiltration du chirurgien : que cherche-t-on à réduire ?
 
 @ r61-alg-w-noci
 = Douleur nociceptive intense (EN 8) : stratégie initiale ? ⇒ Opioïde fort en titration
 ~ Douleur cotée 8/10 par excès de nociception : que donner d’emblée ?
 ~ Fracture très douloureuse : quelle stratégie antalgique initiale ?
 - Gabapentine / Tramadol à libération prolongée
+~ Fémur cassé, il hurle, EN à 9 : que lui administrer dès l’arrivée ?
 
 @ r61-alg-w-pal2
 = Tramadol : effet indésirable spécifique ? ⇒ Hypoglycémie
@@ -12644,6 +12677,7 @@ x Le soignant estime mieux que le patient ⇄ Le patient estime mieux sa douleur
 ~ Angle de l’œil étroit : quel antispasmodique peut déclencher une crise ?
 ~ Quel type d’antispasmodique dilate la pupille et bloque les urines ?
 - Mébévérine / Pinavérium
+~ Hypermétrope à l’angle étroit, crampes digestives : quelle famille d’antispasmodiques proscrire ?
 
 @ r61-alg-x-ai1
 = Antalgie par AINS : situations qui l’interdisent ? ⇒ Antécédent d’hémorragie digestive ; Insuffisance rénale sévère ; Insuffisance cardiaque sévère
@@ -12767,6 +12801,7 @@ x Le soignant estime mieux que le patient ⇄ Le patient estime mieux sa douleur
 ~ Quel cytochrome active la codéine ?
 ~ Paracétamol codéiné inefficace, sans aucun effet indésirable : quelle enzyme manque ?
 - CYP1A2 / CYP2C19 / Lactase
+~ Métaboliseur lent, codéine sans effet : quel gène est en cause ?
 
 @ r61-v70-135-11
 = Personne en fin de vie : quelle loi ouvre la sédation profonde jusqu’au décès ? ⇒ Claeys-Leonetti
@@ -13615,6 +13650,7 @@ x Ils ne servent qu’aux derniers jours ⇄ Ils peuvent commencer tôt
 ~ Malade en fin de vie qui parle bien : comment mesurer sa douleur ?
 ~ Patient palliatif lucide : quel outil d’autoévaluation ?
 - Échelle de Ramsay / Score de Karnofsky
+~ Cancer évolué, patient lucide qui cote lui-même sa douleur : avec quoi ?
 
 @ r61-pall-v-ident
 = Une démarche palliative peut débuter ? ⇒ Dès l’annonce du diagnostic
@@ -13641,6 +13677,7 @@ x Ils ne servent qu’aux derniers jours ⇄ Ils peuvent commencer tôt
 ~ Il ne parle plus et grimace aux soins : comment coter sa douleur ?
 ~ Douleur chez un mourant qui ne communique pas : quel type d’outil ?
 - Questionnaire DN4 rempli par le patient / Réglette donnée à la famille
+~ Mourant mutique, visage crispé à la toilette : quel genre d’outil de cotation utiliser ?
 
 @ r61-pall-w-dyspnee
 = Dyspnée réfractaire en phase palliative : médicament de première intention ? ⇒ Morphine à faible dose
@@ -13931,6 +13968,7 @@ x Arrêter un traitement, c’est abandonner le malade ⇄ Les soins et la prés
 ~ Patient inconscient en réanimation : à qui revient la décision d’arrêt ?
 ~ Arrêt des traitements sans avis possible du patient : qui en décide ?
 - Le directeur de l’hôpital / L’équipe infirmière
+~ Coma sans espoir, aucune directive écrite : qui signe l’arrêt du respirateur ?
 
 @ r61-larea-v-nonadm
 = Non-admission en réanimation : vrai ou faux ? ⇒ Bénéfice nul, refus du patient
@@ -13966,6 +14004,7 @@ x Arrêter un traitement, c’est abandonner le malade ⇄ Les soins et la prés
 ~ Comment se prend une décision de limitation de soins chez un patient inconscient ?
 ~ Limitation des traitements : comment la loi veut-elle que la décision soit prise ?
 - Prise par la personne de confiance / Prise par le seul interne de garde
+~ Patient sédaté, dialyse jugée déraisonnable : quel est le statut légal de la décision ?
 
 @ r61-larea-w-proc2
 = Après une décision d’arrêt des traitements : soin à maintenir ? ⇒ Soins palliatifs et confort
@@ -14407,6 +14446,7 @@ x Les somnifères se donnent pendant un an ⇄ Un somnifère ne se donne que que
 ~ Combien de temps attendre pour un vaccin vivant après des immunoglobulines ?
 ~ Enfant ayant reçu des immunoglobulines : quand vacciner contre la rougeole ?
 - 1 semaine / 2 semaines / 2 ans
+~ Perfusion d’immunoglobulines en janvier, ROR prévu : combien de temps patienter ?
 
 @ r61-v70-146-24
 = Vaccin grippe de l’enfant sans piqûre : quelle voie ? ⇒ Nasale
@@ -14879,6 +14919,7 @@ x Deux vaccins du même jour se mélangent dans la seringue ⇄ Deux vaccins du 
 ~ Premier vaccin hexavalent : dans quel site l’injecter ?
 ~ Injection IM chez un nourrisson qui ne marche pas : à quel endroit ?
 - Mollet / Avant-bras
+~ Bébé de 2 mois, aiguille prête pour l’hexavalent : où piquer ?
 
 @ r61-vacc-x-gr1
 = Vaccination pendant la grossesse : vrai ou faux ? ⇒ Vrai
@@ -15453,6 +15494,7 @@ x Une radiographie des sinus est nécessaire au diagnostic ⇄ Le diagnostic de 
 ~ Allergique aux bêta-lactamines avec sinusite frontale : quel antibiotique ?
 ~ Quelle fluoroquinolone remplace l’amoxicilline-acide clavulanique dans la sinusite frontale ?
 - Norfloxacine / Fosfomycine orale
+~ Front douloureux, pus nasal, choc à la pénicilline autrefois : quel antibiotique ?
 
 @ r61-sin-f-eth1
 = Ethmoïdite de l’enfant avec ophtalmoplégie et mydriase : signification ? ⇒ Complication orbitaire
@@ -15757,12 +15799,14 @@ x Des gouttes nasales suffisent ⇄ Un antibiotique est nécessaire
 ~ Combien de jours d’amoxicilline pour une sinusite maxillaire de l’adulte ?
 ~ Sinusite maxillaire bactérienne : durée du traitement antibiotique ?
 - 1 jour / 14 jours
+~ Joue douloureuse, sinusite maxillaire traitée par amoxicilline : quand arrête-t-elle ?
 
 @ r61-sin-w-adulte-indic
 = Sinusite maxillaire de l’adulte : critère justifiant l’antibiotique ? ⇒ Douleur unilatérale persistante
 ~ Quand donner un antibiotique dans une sinusite maxillaire ?
 ~ Sinusite maxillaire : quel élément fait passer à l’amoxicilline ?
 - Éternuements répétés / Toux nocturne
+~ Rhinite depuis cinq jours, une seule joue fait mal malgré le paracétamol : que retenir ?
 
 @ r61-sin-w-compl-frontal
 = Sinusite frontale avec céphalées intenses et œdème frontal : risque ? ⇒ Complication intracrânienne
@@ -16223,6 +16267,7 @@ x L’œil est à l’abri ⇄ L’œil peut être menacé
 ~ Quelle partie du crâne est douloureuse dans cette localisation ?
 ~ Céphalées rétro-orbitaires et du sommet, pus au cavum : où la douleur domine-t-elle ?
 - Mâchoire / Pommette / Aile du nez
+~ Sinus sphénoïdal infecté : où le patient pose-t-il la main ?
 
 @ r61-v70-148-47
 = Ethmoïdite : quel geste si l’abcès orbitaire comprime l’œil ? ⇒ Drainage chirurgical
@@ -16609,6 +16654,7 @@ x Les membranes de la diphtérie se décollent facilement ⇄ Les membranes de l
 ~ Amygdale ulcérée, dure, sans douleur, après un rapport oral : quel diagnostic ?
 ~ Quelle IST donne un ulcère induré de l’amygdale ?
 - Gonococcie pharyngée / Mononucléose infectieuse
+~ Amygdale indurée, ganglion satellite, TPHA demandé : quelle lésion soupçonne-t-on ?
 
 @ r61-ang-v-vesic
 = Associe chaque angine vésiculeuse à sa cause. ⇒ Herpangine : coxsackie ; gingivostomatite : HSV
@@ -16671,6 +16717,7 @@ x Les membranes de la diphtérie se décollent facilement ⇄ Les membranes de l
 ~ Membranes grises collées à la gorge et à la luette : quelle maladie ?
 ~ Angine pseudomembraneuse chez un voyageur non vacciné : quel diagnostic redouter ?
 - Candidose oropharyngée / Scarlatine
+~ Réfugié sans vaccins, cou proconsulaire, voile recouvert d’un enduit grisâtre : quelle maladie ?
 
 @ r61-ang-w-strat-adulte
 = Adulte, angine avec score de Mac Isaac à 1 : conduite ? ⇒ Traitement symptomatique
@@ -16712,6 +16759,7 @@ x Les membranes de la diphtérie se décollent facilement ⇄ Les membranes de l
 ~ Amygdale creusée d’un seul côté, mauvaises dents, haleine fétide : quelle angine ?
 ~ Association fusospirillaire : quelle angine provoque-t-elle ?
 - Angine de Ludwig / Mononucléose infectieuse
+~ Étudiant aux gencives négligées, ulcère amygdalien couvert d’un enduit fétide : quelle angine ?
 
 @ r61-ang-w-vesic-cox
 = Petites vésicules du voile et des piliers, enfant en été : virus ? ⇒ Coxsackie A
@@ -16750,6 +16798,7 @@ x Les membranes de la diphtérie se décollent facilement ⇄ Les membranes de l
 ~ Adolescent fatigué, fausses membranes, œdème palpébral : quel diagnostic ?
 ~ Angine pseudomembraneuse et taches purpuriques du voile : à quoi penser ?
 - Angine de Vincent / Muguet / Grippe
+~ Lycéen épuisé, ganglions partout, enduit blanc sur les amygdales, grosse rate : diagnostic ?
 
 @ r61-v70-149-01
 = Angine érythémateuse : aspect des amygdales ? ⇒ Rouges sans enduit
@@ -24406,6 +24455,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Dysfonction érectile avec érections nocturnes normales : quelle cause ?
 ~ Trouble de l’érection limité à une partenaire : quelle origine ?
 - Médicamenteuse / Veineuse / Tumorale
+~ Aucune panne seul ou au réveil, échec en couple : origine du trouble ?
 
 @ r61-erd-w-erythro-cause
 = Érythrodermie de l’adulte : cause dermatologique fréquente ? ⇒ Psoriasis
@@ -26423,6 +26473,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quelle phacomatose chercher devant un syndrome de West ?
 ~ Spasmes, taches en feuille de sorbier, tumeur du cœur vue avant la naissance : quelle maladie ?
 - Vitiligo familial / Maladie de Von Hippel-Lindau / Ataxie télangiectasie
+~ Bébé aux spasmes, taches hypochromiques, rhabdomyome cardiaque : quelle phacomatose ?
 
 @ r61-v71-105-17
 = Quel antiépileptique du syndrome de West rétrécit le champ visuel ? ⇒ Vigabatrin
@@ -26918,6 +26969,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Avec quoi cherche-t-on des macules achromiques chez un nourrisson épileptique ?
 ~ Spasmes infantiles, peau très claire, taches difficiles à voir : que faut-il utiliser ?
 - Lampe frontale / Loupe / Diascopie
+~ Taches achromiques invisibles à l’œil nu chez un bébé clair : quel instrument ?
 
 @ r61-v71-139-05
 = Quel service assure des soins techniques lourds chez le patient ? ⇒ Hospitalisation à domicile

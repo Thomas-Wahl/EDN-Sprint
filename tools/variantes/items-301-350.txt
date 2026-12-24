@@ -1184,6 +1184,7 @@ x Les cabines UV préparent la peau sans risque ⇄ Les cabines UV augmentent le
 ~ Cancer de l’estomac : quelle prise de sang avant de traiter ?
 ~ Avant de soigner un cancer gastrique : quel bilan ?
 - Calcitonine / TSH et T4
+~ Gastrectomie dans un mois, patient amaigri et pâle : quels dosages demander ?
 
 @ r61-estm-x2-exa1
 = Cancer gastrique : examen clinique ? ⇒ Ganglion de Troisier ; Toucher rectal ; Performance status
@@ -1203,12 +1204,14 @@ x Les cabines UV préparent la peau sans risque ⇄ Les cabines UV augmentent le
 ~ Quel groupe ABO est lié au cancer de l’estomac ?
 ~ Linite chez un homme sans H. pylori : quel groupe sanguin est surreprésenté ?
 - O négatif / AB positif / Rhésus nul
+~ Cancer gastrique et antigènes érythrocytaires : quel groupe est discrètement à risque ?
 
 @ r61-v70-303-03
 = Porteur d’une mutation CDH1 : quelle prévention proposer ? ⇒ Gastrectomie totale
 ~ Quelle chirurgie préventive dans le cancer gastrique héréditaire diffus ?
 ~ 25 ans, mère et tante mortes de linite, test positif : quelle prévention ?
 - Bypass / IPP à vie / Éradication seule
+~ Mutation germinale de l’E-cadhérine chez un jeune adulte : quelle opération préventive ?
 
 @ r61-v70-303-04
 = Éradication d’H. pylori sans antibiogramme : combien de jours de quadrithérapie bismuthée ? ⇒ 10 jours
@@ -1835,18 +1838,21 @@ x Le dépistage s’arrête après guérison d’une hépatite C ⇄ Le dépista
 ~ Quelle tumeur bénigne se remplit lentement de la périphérie au centre ?
 ~ Nodule découvert par hasard, IRM très blanche en T2 : quelle lésion ?
 - Kyste hydatique / Abcès / Cholangiocarcinome
+~ Lésion hépatique hyperéchogène homogène chez une femme sans symptôme : quel diagnostic d’abord ?
 
 @ r61-v70-304-38
 = Cicatrice centrale stellaire à l’IRM du foie : quelle lésion ? ⇒ HNF
 ~ Quelle lésion bénigne a un centre fibreux en étoile ?
 ~ 31 ans, foie sain, lésion hypervasculaire à centre sombre : quelle lésion ?
 - CHC / Lymphome / Lipome
+~ Femme de 35 ans, nodule hépatique bénin riche en artères, cloisons rayonnantes : quel sigle ?
 
 @ r61-v70-304-39
 = Adénome hépatique : quel traitement arrêter ? ⇒ Contraception œstroprogestative
 ~ Quel médicament hormonal favorise cette tumeur bénigne ?
 ~ 29 ans, douleur de l’hypocondre, lésion de 6 cm : quel comprimé arrêter ?
 - Fer / Antihistaminique / Oméprazole
+~ Adénome du foie de 4 cm chez une jeune femme : que modifier en premier ?
 
 @ r61-v70-304-40
 = Métastase d’un cancer du côlon : quel aspect au scanner injecté ? ⇒ Hypodense, prise en cible
@@ -7873,6 +7879,7 @@ x Un prurit à l’eau l’écarte ⇄ Un prurit à l’eau est évocateur
 ~ LLC : que voit-on sur la lame ?
 ~ Lymphocytes écrasés au frottis : quel nom ?
 - Corps de Heinz / Corps de Howell-Jolly
+~ 60 G/L de lymphocytes, frottis étalé, noyaux éclatés : que signale le biologiste ?
 
 @ r61-llcx-s-cli1
 = LLC : complication auto-immune hématologique classique ? ⇒ Hémolyse à Coombs positif
@@ -7910,6 +7917,7 @@ x Un prurit à l’eau l’écarte ⇄ Un prurit à l’eau est évocateur
 ~ LLC : quelles cellules s’accumulent ?
 ~ De quelles cellules est faite une LLC ?
 - Lymphocytes NK / Monocytes
+~ Phénotype CD5+, CD19+, CD23+ : quelle population prolifère ?
 
 @ r61-v70-318-01
 = LLC : quel aspect des ganglions ? ⇒ Symétriques, fermes, indolores
@@ -8712,6 +8720,7 @@ x Le VIH ne se teste pas ⇄ Le VIH se teste
 ~ Crâne d’un myélome à la radio : que voit-on ?
 ~ Myélome : quelle image osseuse ?
 - Feu d’herbe / Trait de fracture en bois vert
+~ Trous ronds à bord net sur un crâne de profil : comment les appelle-t-on ?
 
 @ r61-mye-z2-cir1
 = Myélome : mécanisme principal de l’anémie ? ⇒ Envahissement médullaire
@@ -9293,12 +9302,14 @@ x Les AINS sont permis au 3e trimestre ⇄ Les AINS sont interdits dès 24 SA
 ~ Quelle raison rend inutiles les p du tableau des caractéristiques initiales ?
 ~ Âge moyen 61 contre 63 ans, p = 0,04 : pourquoi ce p est-il sans intérêt ?
 - Le tableau est secret / Les moyennes sont fausses / L’aveugle serait levé
+~ Randomisation bien faite, relecteur qui exige des p au tableau 1 : que répondre ?
 
 @ r61-v70-323-14
 = Quel procédé équilibre un facteur pronostique majeur dès le tirage ? ⇒ Stratification
 ~ Comment garantir autant de stades III dans chaque bras ?
 ~ Essai de 80 malades, stade très pronostique : quel procédé prévoir ?
 - Censure / Analyse en sous-groupe / Croisement
+~ Petit essai, centre et stade influencent la survie : comment équilibrer dès l’inclusion ?
 
 @ r61-v70-323-15
 = Placebo donné à l’insu du patient en soin courant : que dit la déontologie ? ⇒ Contraire à l’information due
@@ -9324,6 +9335,7 @@ x Les AINS sont permis au 3e trimestre ⇄ Les AINS sont interdits dès 24 SA
 ~ Quelle validité concerne la transposition à son propre patient ?
 ~ Résultat solide mais obtenu en réanimation, exerce en ville : quelle validité discuter ?
 - De contenu / Apparente / Biologique
+~ Critères d’inclusion très stricts, patients loin des vôtres : quelle validité est fragile ?
 
 @ r61-v70-323-19
 = Où vérifier que le critère principal n’a pas changé en cours d’essai ? ⇒ Registre public d’essais
@@ -10586,12 +10598,14 @@ x On transfuse d’emblée une anémie bien tolérée ⇄ On traite d’abord la
 ~ Anémie chronique à 6,8 g/dL : combien de poches d’emblée ?
 ~ Quelle règle de quantité pour un patient stable ?
 - Quatre d’emblée / Un tous les matins / Deux au minimum
+~ Hb à 6,5 g/dL, patient calme, aucun saignement : que commander ce matin ?
 
 @ r61-v70-329-07
 = Drépanocytaire : pourquoi limiter les transfusions simples ? ⇒ Allo-immunisation et hyperviscosité
 ~ Crise drépanocytaire simple : quels risques d’une transfusion inutile ?
 ~ Quels dangers propres au drépanocytaire transfusé ?
 - Goutte et lithiase / Neutropénie fébrile
+~ Hb à 8 g/dL habituelle, crise osseuse banale : pourquoi se retenir de transfuser ?
 
 @ r61-v70-329-08
 = Récupération de sang en chirurgie : quelle contre-indication ? ⇒ Champ opératoire infecté
@@ -10727,6 +10741,7 @@ x On transfuse d’emblée une anémie bien tolérée ⇄ On traite d’abord la
 ~ En combien de temps passer un CGR stable ?
 ~ Anémie chronique, un CGR prescrit : quel débit choisir en durée ?
 - 10 minutes / 8 heures / 24 heures
+~ Poche branchée à 14 h chez un patient stable : quand finira-t-elle ?
 
 @ r61-v70-329-28
 = Femme enceinte ou transfusée récente : combien de temps une RAI est-elle valable ? ⇒ 3 jours
@@ -12356,6 +12371,7 @@ x On ventile avant tout chez l’adulte ⇄ On masse d’abord chez l’adulte
 ~ Combien de temps masser entre deux analyses du défibrillateur ?
 ~ RCP : au bout de combien de temps revérifier le rythme ?
 - 10 minutes / 15 secondes
+~ Le défibrillateur vient de choquer, on reprend le massage : jusqu’à quand ?
 
 @ r61-acr-w-algo-ped
 = Enfant en FV : énergie du choc électrique ? ⇒ 4 J/kg
@@ -12924,6 +12940,7 @@ x On masse avec les deux mains chez le nourrisson ⇄ On masse avec les doigts o
 ~ Choc avec poumons noyés et jugulaires pleines : faut-il remplir vite ?
 ~ Choc cardiogénique congestif : faut-il un remplissage abondant ?
 - Oui, sérum hypertonique / Oui, du plasma
+~ OAP, 75/50, extrémités froides : un litre de cristalloïdes en débit libre ?
 
 @ r61-choc-n-car1
 = Choc cardiogénique : mesures ? ⇒ Dobutamine ; Revascularisation si SCA ; Correction d’un trouble du rythme
@@ -12945,12 +12962,14 @@ x On masse avec les deux mains chez le nourrisson ⇄ On masse avec les doigts o
 = Choc septique : mesures initiales ? ⇒ Antibiothérapie dans l’heure ; 30 mL/kg de cristalloïdes ; Noradrénaline ; Contrôle de la source
 ~ Choc septique : que faire dans la première heure ?
 ~ Infection grave et choc : quels traitements lancer ?
+~ Pneumonie, 70/40, lactates à 5 : quelles actions sans attendre ?
 
 @ r61-choc-n-sep2
 = Choc septique : hydrocortisone si ? ⇒ Noradrénaline persistante
 ~ Choc septique : quand ajouter de l’hydrocortisone ?
 ~ Corticoïdes dans un choc septique : pour qui ?
 - Procalcitonine élevée / Hémocultures positives
+~ Choc infectieux depuis six heures malgré le remplissage : quel critère fait ajouter un corticoïde ?
 
 @ r61-choc-n2-ana1
 = Choc anaphylactique de l’adulte : vrai ou faux ? ⇒ Vrai/Faux
@@ -13143,6 +13162,7 @@ x Une diurèse normale est la règle ⇄ Une oligurie est fréquente
 ~ Quelle pression moyenne viser au début d’un choc ?
 ~ PAM cible sous noradrénaline : combien ?
 - 50 mmHg / 85 mmHg
+~ Sepsis sous noradrénaline, cathéter artériel en place : quel chiffre moyen viser ?
 
 @ r61-choc-w-signes
 = Signe précoce d’hypoperfusion tissulaire au cours d’un choc ? ⇒ Marbrures
@@ -13249,6 +13269,7 @@ x Une diurèse normale est la règle ⇄ Une oligurie est fréquente
 ~ Quel geste sans matériel augmente le retour veineux d’un choqué ?
 ~ Livide, 70/40, poumons libres, aucune perfusion encore : quelle position ?
 - Sur le ventre / Accroupi / Penché en avant
+~ Hémorragie dehors, secours dans dix minutes : comment installer la victime consciente ?
 
 @ r61-v70-332-15
 = Choc avec polypnée ample et haleine de pomme : quelle cause ? ⇒ Acidocétose
@@ -17624,17 +17645,20 @@ x Une urticaire est obligatoire ⇄ Une urticaire n’est pas obligatoire
 ~ Anaphylaxie qui résiste, tension basse : quelle dose d’adrénaline en veine ?
 ~ Grade II rebelle aux injections IM : quel bolus IV d’adrénaline ?
 - Bolus de 1 à 2 mg / Bolus de 0,1 µg
+~ Réanimateur au lit, anaphylaxie persistante, scope branché : combien titrer en intraveineux ?
 
 @ r61-anaph-n-iv2
 = Arrêt cardiaque anaphylactique : adrénaline ? ⇒ 1 mg toutes les 3-5 min
 ~ Cœur arrêté par une allergie : quelle dose d’adrénaline ?
 ~ Anaphylaxie et arrêt : comment injecter l’adrénaline ?
 - 50 µg toutes les 10 min / 3 mg en une fois
+~ Plus de pouls après une piqûre de frelon, voie veineuse posée : quel protocole d’adrénaline ?
 
 @ r61-anaph-n-iv3
 = Adrénaline IV : risques d’un surdosage ? ⇒ Arythmie ; Ischémie myocardique ; Poussée hypertensive
 ~ Trop d’adrénaline en veine : que craindre ?
 ~ Surdosage en adrénaline IV : quels accidents ?
+~ Ampoule entière poussée en veine chez un allergique encore conscient : que surveiller ?
 
 @ r61-anaph-n-pos1
 = Anaphylaxie : associer situation et position ⇒ Associer
@@ -17672,6 +17696,7 @@ x Une urticaire est obligatoire ⇄ Une urticaire n’est pas obligatoire
 ~ Quel médicament du cœur rend l’adrénaline moins efficace ?
 ~ Anaphylaxie qui résiste : quel traitement habituel chercher ?
 - Aspirine / Lévothyroxine
+~ Allergique suivi pour angor, choc réfractaire : quelle classe de son ordonnance incriminer ?
 
 @ r61-anaph-v-evic
 = Stopper l’exposition à l’allergène : vrai ou faux ? ⇒ Arrêter le produit, retirer le dard
@@ -17686,6 +17711,7 @@ x Chercher le dard passe avant l’adrénaline ⇄ L’adrénaline passe avant l
 ~ Allergique aux guêpes, il quitte l’hôpital : que lui prescrire ?
 ~ Que doit toujours porter un patient déjà choqué par une guêpe ?
 - Un inhalateur de salbutamol seul / Un collier cervical
+~ Sortie des urgences après un choc aux hyménoptères : quel matériel exiger sur l’ordonnance ?
 
 @ r61-anaph-w-adr-dose
 = Anaphylaxie de l’enfant : dose d’adrénaline IM ? ⇒ 0,01 mg/kg
@@ -17740,12 +17766,14 @@ x Chercher le dard passe avant l’adrénaline ⇄ L’adrénaline passe avant l
 ~ Visage gonflé : quel signe montre que le larynx est pris ?
 ~ Angiœdème : quel changement de la voix inquiète ?
 - Rougeur des joues / Éternuements
+~ Lèvres gonflées, il parle soudain d’une voix rauque : que traduit ce signe ?
 
 @ r61-anaph-w-grav2
 = Anaphylaxie de grade III : signe caractéristique ? ⇒ Collapsus
 ~ Anaphylaxie de grade III : que voit-on ?
 ~ Quel événement fait passer une réaction au grade III ?
 - Prurit isolé / Rhinite
+~ Urticaire puis 60/30 et perte de connaissance : quel élément définit ce grade ?
 
 @ r61-anaph-w-iv
 = Adrénaline IV dans l’anaphylaxie : mode d’administration ? ⇒ Titration par petits bolus sous scope
@@ -17759,12 +17787,14 @@ x Chercher le dard passe avant l’adrénaline ⇄ L’adrénaline passe avant l
 ~ Quand faire les tests après une anaphylaxie ?
 ~ Combien de temps attendre avant les prick-tests d’une anaphylaxie ?
 - 3 jours / 6 mois
+~ Choc allergique le 1er mars : vers quelle date programmer les tests cutanés ?
 
 @ r61-anaph-w-resp
 = Anaphylaxie avec bronchospasme persistant après adrénaline : traitement associé ? ⇒ Salbutamol inhalé
 ~ Adrénaline faite, il siffle encore : que donner ?
 ~ Bronches serrées malgré l’adrénaline : quel traitement ajouter ?
 - Bêtabloquant / Codéine
+~ Sifflements qui durent chez un allergique à l’arachide déjà injecté : quel aérosol ?
 
 @ r61-anaph-w-stop1
 = Anaphylaxie peropératoire : premier geste vis-à-vis de l’allergène ? ⇒ Arrêter les perfusions suspectes
@@ -17998,6 +18028,7 @@ x Une diarrhée exclut le diagnostic ⇄ Une diarrhée peut en faire partie
 ~ Quel type de produit anesthésique déclenche le plus de chocs allergiques ?
 ~ Choc à l’induction après trois injections : laquelle suspecter en premier ?
 - Gaz halogénés / Benzodiazépines / Antiémétiques
+~ Propofol, sufentanil, rocuronium, puis choc : quelle classe est la plus suspecte ?
 
 @ r61-v70-338-21
 = Anaphylaxie : dans quel muscle injecter l’adrénaline ? ⇒ Cuisse
@@ -19142,6 +19173,7 @@ x Le tabac ne joue pas avant 50 ans ⇄ Le tabac est la première cause avant 50
 = Range chaque argument : plutôt hémorragie ou plutôt ischémie ? ⇒ Hémorragie : céphalées, vomissements, troubles de conscience ; ischémie : déficit systématisé isolé
 ~ Sang ou caillot dans le cerveau : que suggère cet élément ?
 ~ Trie : hémorragie ou ischémie cérébrale.
+~ Avant l’imagerie, quel indice clinique penche vers quel type d’AVC ?
 
 @ r61-avc-j-dis1
 = Dissection carotidienne : atteinte nerveuse possible par compression locale ? ⇒ Derniers nerfs crâniens
@@ -19418,12 +19450,14 @@ x L’aspirine est inutile après un AIT ⇄ Un antiagrégant est débuté aprè
 ~ Trouble du langage de {15-40} min puis tout redevient normal, IRM normale : diagnostic ?
 ~ Déficit bref sans lésion à l’IRM : comment le nommer ?
 - Hématome cérébral / Syncope
+~ Bras lourd pendant dix minutes, plus rien ensuite, diffusion négative : quel diagnostic ?
 
 @ r61-avc-w-arg-isch
 = Hémiplégie à prédominance brachiofaciale avec aphasie : territoire ? ⇒ Sylvien superficiel gauche
 ~ Visage et bras droits paralysés, parole perdue : quel territoire cérébral ?
 ~ Aphasie de Broca et déficit du bras : quelle zone artérielle ?
 - Cérébral postérieur gauche / Cérébelleux
+~ Mots introuvables, main droite inerte, jambe presque intacte : quel territoire artériel ?
 
 @ r61-avc-w-bb
 = Principal risque à mettre en balance avant une thrombolyse IV ? ⇒ Hémorragie intracrânienne
@@ -19781,6 +19815,7 @@ x Elle ne montre pas le sang ⇄ La séquence T2* montre le sang
 ~ AVC installé d’un coup, en pleine activité : quel mécanisme évoquer ?
 ~ Déficit brutal d’emblée complet chez un patient en FA : comment l’artère s’est-elle bouchée ?
 - Vasospasme / Inflammatoire / Compressif
+~ FA non anticoagulée, hémiplégie totale en un instant : quel mécanisme ?
 
 @ r61-v70-340-01
 = AVC en France : quel nombre annuel ? ⇒ Environ 140 000
@@ -20472,6 +20507,7 @@ x Le sucre est effondré comme dans une méningite ⇄ Le sucre est normal en g�
 ~ Anévrisme rompu : que craindre dans les premières heures ?
 ~ Quelle complication tue tôt après une hémorragie méningée ?
 - Atrophie cérébrale / Phlébite du mollet
+~ Anévrisme non traité, patient conscient ce matin : quelle catastrophe veut-on devancer ?
 
 @ r61-hmen-v-scan
 = Scanner sans injection et hémorragie méningée : vrai ou faux ? ⇒ Hyperdensité des espaces sous-arachnoïdiens
@@ -20493,6 +20529,7 @@ x Le sang apparaît noir ⇄ Le sang apparaît blanc
 ~ LCR rosé : quel aspect après centrifugation prouve un vrai saignement méningé ?
 ~ Sang dans le LCR : quel signe exclut une simple piqûre de vaisseau ?
 - Hématies moins nombreuses au 3e tube / Liquide eau de roche
+~ Trois tubes également rouges, centrifugés aussitôt : quel résultat affirme l’hémorragie méningée ?
 
 @ r61-hmen-w-strat
 = Hémorragie méningée confirmée au scanner : examen suivant ? ⇒ Angioscanner cérébral
@@ -20506,6 +20543,7 @@ x Le sang apparaît noir ⇄ Le sang apparaît blanc
 ~ Scanner fait 4 h après une céphalée explosive : quelle sensibilité ?
 ~ Combien d’hémorragies méningées un scanner précoce détecte-t-il ?
 - ≈ 75 % / ≈ 35 %
+~ Céphalée en coup de tonnerre à midi, scanner à 15 h : quelle fiabilité ?
 
 @ r61-hmen-w-ttt
 = Hémorragie méningée anévrismale : médicament prévenant l’ischémie retardée ? ⇒ Nimodipine
@@ -20570,12 +20608,14 @@ x Elle remplace le traitement de l’anévrisme ⇄ L’anévrisme doit être tr
 ~ Fermer un anévrisme rompu : quelle méthode d’abord ?
 ~ Des spires de platine dans l’anévrisme : comment nomme-t-on ce geste ?
 - Radiothérapie / Ligature de la carotide externe
+~ Anévrisme de la communicante antérieure rompu hier : que propose le neuroradiologue ?
 
 @ r61-hmen-y-ur3
 = Vasospasme après hémorragie méningée : vrai ou faux ? ⇒ Vrai
 ~ Vasospasme : que sais-tu ?
 ~ Spasme artériel après une hémorragie méningée : tri du vrai et du faux.
 + La nimodipine le prévient ⇄ La noradrénaline le prévient
+~ Une semaine après une rupture d’anévrisme : quelles affirmations sur le vasospasme sont justes ?
 
 @ r61-hmen-z-cl1
 = Associez le score de l’hémorragie méningée à ce qu’il évalue. ⇒ WFNS : Glasgow et déficit moteur
@@ -20746,6 +20786,7 @@ x Elle remplace le traitement de l’anévrisme ⇄ L’anévrisme doit être tr
 ~ Quelle origine attribuer à un sang périphérique après un choc de tête ?
 ~ 80 ans, tombée hier, scanner : fin liseré dense en haut : quelle cause ?
 - Anévrisme / Sinusite / Tumeur
+~ Sang sous-arachnoïdien périphérique, citernes de la base libres : quelle origine ?
 
 @ r61-v70-341-22
 = Hémorragie méningée : que devient la protéinorachie ? ⇒ Élevée
@@ -20773,6 +20814,7 @@ x Elle remplace le traitement de l’anévrisme ⇄ L’anévrisme doit être tr
 ~ Quelle fenêtre expose à l’ischémie retardée ?
 ~ Anévrisme embolisé, aphasie nouvelle au huitième jour : quelle période typique ?
 - Après 3 mois / Après 6 semaines / J21 à J45
+~ Rupture d’anévrisme le 1er du mois : quels jours surveiller le spasme artériel ?
 
 @ r61-v70-341-26
 = Hémorragie méningée, somnolence à J2, hydrocéphalie au scanner : quel geste ? ⇒ Dérivation ventriculaire externe
@@ -21096,6 +21138,7 @@ x Elle remplace le traitement de l’anévrisme ⇄ L’anévrisme doit être tr
 ~ Langue mordue sur le côté et réveil confus : quel malaise ?
 ~ Quel malaise laisse une demi-heure de confusion ?
 - Syncope cardiaque / Drop attack
+~ Mari réveillé par ses secousses, elle ne le reconnaît qu’après vingt minutes : diagnostic ?
 
 @ r61-syn-ov3-qt1
 = Syncope déclenchée par {une sonnerie|un réveil}, QTc à {490-560} ms : diagnostic ? ⇒ Syndrome du QT long
@@ -21315,6 +21358,7 @@ x Le patient ne peut plus travailler ⇄ Seuls certains postes sont interdits
 = Associe chaque élément après un malaise à l’avis urgent. ⇒ BAV : cardiologue ; déficit : neurologue ; choc : réanimateur
 ~ Après un malaise : quel spécialiste pour quel signe ?
 ~ Relie chaque anomalie à l’avis à demander.
+~ Bilan d’un malaise aux urgences : à qui téléphoner selon l’anomalie trouvée ?
 
 @ r61-syn-v-cause-non
 = Associe chaque malaise à sa cause. ⇒ Sueurs, faim : hypoglycémie ; paresthésies : hyperventilation
@@ -21361,6 +21405,7 @@ x Un scanner cérébral est fait d’emblée ⇄ Le scanner cérébral n’est p
 ~ Il se lève, perd {22-35} mmHg et tombe : quel mécanisme ?
 ~ Malaise au saut du lit, tension qui chute debout : pourquoi ?
 - Hypersensibilité du sinus carotidien / Embolie pulmonaire
+~ Vertige puis chute en sortant du lit, 140 puis 110 au brassard : pourquoi ?
 
 @ r61-syn-v-vagal-ttt
 = Malaise vagal : vrai ou faux ? ⇒ Allonger, surélever les jambes
@@ -21389,6 +21434,7 @@ x Une syncope vasovagale typique impose l’hôpital ⇄ Une syncope vasovagale 
 ~ Il convulse encore à l’hôpital malgré le traitement : où le soigner ?
 ~ État de mal qui dure : quel service ?
 - Chambre seule de neurologie / Maison de repos
+~ Deux lignes d’antiépileptiques en échec, convulsions persistantes : vers quel service ?
 
 @ r61-syn-w-causes-autres
 = Causes métaboliques et autres de malaise ? ⇒ Hypoglycémie ; Hémorragie digestive ; Intoxication au monoxyde de carbone
@@ -21408,6 +21454,7 @@ x Une syncope vasovagale typique impose l’hôpital ⇄ Une syncope vasovagale 
 ~ Crise ou syncope : quel signe penche vers l’épilepsie ?
 ~ Quel détail dans la bouche fait penser à une crise ?
 - Vertige avant la chute / Chute sans traumatisme
+~ Malaise sans témoin, on examine la bouche : quel indice plaide pour l’épilepsie ?
 
 @ r61-syn-w-crise-causes
 = Première crise d’épilepsie 48 h après le dernier verre : cause probable ? ⇒ Sevrage alcoolique
@@ -21521,6 +21568,7 @@ x Une déshydratation ne la provoque pas ⇄ Une déshydratation peut la provoqu
 ~ Évanouissement vagal : que sais-tu ?
 ~ Syncope réflexe : tri du vrai et du faux.
 + La station debout prolongée la favorise ⇄ La position allongée la favorise
+~ Malaise à la prise de sang : quelles affirmations sont exactes ?
 
 @ r61-syn-w-vagal-prev
 = Syncopes vasovagales à prodromes : que conseiller dès les premiers signes ? ⇒ Manœuvres de contre-pression
@@ -21850,6 +21898,7 @@ x Un scanner cérébral est souvent utile ⇄ Le scanner cérébral est rarement
 ~ Qu’interroger sur l’état après le réveil ?
 ~ « Il ne savait plus où il était pendant un quart d’heure » : quel élément renseigne ?
 - Durée de la chute / Dernier repas / Position du lit
+~ Le témoin raconte le réveil : quel détail fait trancher entre épilepsie et syncope ?
 
 @ r61-v70-342-41
 = Syncope : quel PR ou QRS à l’ECG évoque un bloc paroxystique ? ⇒ QRS ≥ 120 ms
@@ -21898,6 +21947,7 @@ x Un scanner cérébral est souvent utile ⇄ Le scanner cérébral est rarement
 ~ Dans quelle posture une syncope fait-elle craindre une arythmie ?
 ~ Perd connaissance en lisant au lit : en quoi la posture inquiète-t-elle ?
 - Accroupi / Debout dans la chaleur / Penché sur un évier
+~ Debout, assis ou autrement : quelle circonstance de syncope évoque un trouble du rythme ?
 
 @ r61-v70-342-48
 = Après une syncope vasovagale : quelle erreur commet l’entourage ? ⇒ Relever trop vite
@@ -24154,6 +24204,7 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 ~ Vessie bloquée et créatinine haute : quelle image d’abord ?
 ~ RAU : comment chercher une dilatation des reins ?
 - Cystoscopie / Scanner injecté
+~ Globe drainé, créatinine à 350 µmol/L : quelle imagerie demander ce soir ?
 
 @ r61-rau-w-urg
 = RAU avec fièvre : mode de drainage privilégié ? ⇒ Cathéter sus-pubien
@@ -24622,12 +24673,14 @@ x La récupération demande des mois ⇄ La récupération est rapide après rem
 ~ Créatinine élevée, sodium urinaire très bas : quel type d’insuffisance rénale ?
 ~ Rein qui retient le sel et concentre l’urée : quel mécanisme d’IRA ?
 - Organique interstitielle / Terminale
+~ Fraction d’excrétion du sodium à 0,4 %, urines concentrées : quel mécanisme d’IRA ?
 
 @ r61-ira-v-iode
 = IRA 48 h après injection de produit de contraste iodé. Mécanisme ? ⇒ Nécrose tubulaire aiguë
 ~ Créatinine qui monte deux jours après un scanner injecté : pourquoi ?
 ~ Iode et rein : quel type de lésion ?
 - Cristaux d’acide urique / Microangiopathie thrombotique
+~ Coronarographie avant-hier, créatinine doublée chez un diabétique : quelle lésion rénale ?
 
 @ r61-ira-v-obst
 = Homme âgé, anurie, globe vésical palpable : cause probable ? ⇒ Hypertrophie prostatique
@@ -24685,6 +24738,7 @@ x La récupération demande des mois ⇄ La récupération est rapide après rem
 ~ Perfusé pour IRA fonctionnelle : quel signe montre que cela marche ?
 ~ Remplissage d’un déshydraté : que surveiller pour juger la réponse du rein ?
 - Hausse de la température / Baisse de la tension
+~ Deux litres de sérum salé passés, sonde urinaire en place : quel signe rassure ?
 
 @ r61-ira-w-def-base
 = Créatinine passée de 80 à 130 µmol/L en 5 jours : IRA selon KDIGO ? ⇒ Oui
@@ -24718,6 +24772,7 @@ x La récupération demande des mois ⇄ La récupération est rapide après rem
 ~ Déshydraté en IRA : l’urée monte-t-elle plus que la créatinine ?
 ~ IRA fonctionnelle : comment est le rapport entre urée et créatinine sanguines ?
 - Nul / Égal à 1
+~ Vomissements, hypovolémie, prise de sang : que devient le rapport urée sur créatinine ?
 
 @ r61-ira-w-ic
 = IRA fonctionnelle par bas débit cardiaque avec congestion : traitement ? ⇒ Diurétique de l’anse
@@ -24738,6 +24793,7 @@ x La récupération demande des mois ⇄ La récupération est rapide après rem
 ~ Quel antibiotique tue directement les cellules du tubule ?
 ~ Antibiotique et rein : lequel surveiller par des dosages sanguins ?
 - Fosfomycine / Doxycycline
+~ Gentamicine depuis dix jours, créatinine en hausse à diurèse conservée : quelle famille ?
 
 @ r61-ira-w-obst-echo
 = Signe échographique d’une IRA obstructive ? ⇒ Dilatation pyélocalicielle
@@ -25030,6 +25086,7 @@ x L’iode est formellement interdit ⇄ L’iode reste possible si l’examen e
 ~ Quel syndrome lie insuffisance cardiaque et rein ?
 ~ FEVG à 20 %, œdèmes, créatinine en hausse : quel syndrome rénal ?
 - Pneumorénal / Interstitiel / Goodpasture
+~ FEVG effondrée, diurèse en baisse, rein congestif : comment nommer ce syndrome ?
 
 @ r61-v70-348-26
 = AINS : quelle artériole du glomérule se resserre ? ⇒ Afférente
@@ -25050,6 +25107,7 @@ x L’iode est formellement interdit ⇄ L’iode reste possible si l’examen e
 ~ Quel type d’atteinte rénale l’oméprazole provoque-t-il ?
 ~ Oméprazole depuis un mois, leucocyturie stérile, créatinine doublée : quelle atteinte ?
 - Vasculaire / Obstructive / Fonctionnelle
+~ Éosinophilie, leucocyturie, IPP débuté il y a six semaines : quelle lésion rénale ?
 
 @ r61-v70-348-29
 = Quel antibiotique associé à la vancomycine majore le risque rénal ? ⇒ Pipéracilline-tazobactam
@@ -26130,18 +26188,21 @@ x L’absence de fièvre exclut une forme nécrosante ⇄ Une forme nécrosante 
 = Suspicion de TVP : associe la probabilité clinique à l’examen. ⇒ Faible : D-dimères
 ~ Phlébite possible : quelle probabilité, quel examen ?
 ~ Relie chaque probabilité à son examen.
+~ Mollet gonflé, score de Wells calculé : quel examen selon le résultat ?
 
 @ r61-gjr-x-al3
 = Jambes rouges bilatérales, chroniques, apyrétiques, varices, ocre : diagnostic ? ⇒ Dermite de stase
 ~ Deux jambes brunes et rouges depuis des mois, sans fièvre : quel diagnostic ?
 ~ Varices anciennes et peau ocre enflammée : que nommer ?
 - Psoriasis en plaques / Érythème noueux
+~ « Érysipèle » traité trois fois sans effet, jambes brunes et variqueuses : vrai diagnostic ?
 
 @ r61-gjr-x-al4
 = Diagnostic d’un érysipèle typique : vrai ou faux ? ⇒ Faux
 ~ Jambe rouge et fébrile à streptocoque : quelles affirmations sont exactes ?
 ~ L’érysipèle de jambe : tri du vrai et du faux.
 + L’amoxicilline est le traitement de référence ⇄ La gentamicine est le traitement de référence
+~ Placard rouge brutal du mollet, 39,5 °C : quelles affirmations sont justes ?
 
 @ r61-gjr-x-dn1
 = Dermohypodermite nécrosante des membres : ordonne la prise en charge. ⇒ Antibiothérapie IV probabiliste
@@ -26205,6 +26266,7 @@ x Un AINS accélère la guérison ⇄ Un AINS est déconseillé
 ~ Peau noire, gaz sous les doigts, choc : quel diagnostic ?
 ~ Infection de jambe qui crépite : quelle urgence ?
 - Gangrène sèche artéritique / Hypodermite de stase
+~ Douleur atroce, peau livide puis noire, SIRS en quelques heures : quelle infection ?
 
 @ r61-gjr-z-ex1
 = Examens devant un érysipèle : vrai ou faux ? ⇒ Vrai
@@ -33307,6 +33369,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Cancer de l’œsophage confirmé : quelle imagerie d’abord ?
 ~ Quel examen cherche les métastases d’un cancer de l’œsophage ?
 - Échographie hépatique seule / Radiographie du thorax / Coloscopie totale
+~ Biopsie œsophagienne positive : quelle imagerie demander avant l’écho-endoscopie ?
 
 @ r61-gjr-d-diff2
 = Diabétique neuropathe, pied chaud, rouge, peu douloureux, sans fièvre : diagnostic ? ⇒ Neuro-ostéoarthropathie de Charcot
@@ -33338,6 +33401,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Que veut dire le R de CRAB ?
 ~ Dans CRAB, quel organe le R désigne-t-il ?
 - Réticulocytose / Résorption osseuse / Rouleaux érythrocytaires
+~ Calcium, anémie, os… : que manque-t-il pour compléter l’acronyme du myélome ?
 
 @ r61-mye-w-mgus
 = MGUS : plasmocytose médullaire maximale ? ⇒ < 10 %
@@ -33588,6 +33652,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Angor d’effort : quel médicament de fond en premier ?
 ~ Quelle classe prévient les crises d’angor stable ?
 - Alphabloquant / Héparine / Antiarythmique de classe I
+~ Douleur thoracique à chaque côte, coronaires suivies en ville : quel traitement quotidien ?
 
 @ r61-tnmd-orthese-def
 = Définition d’une orthèse ? ⇒ Appareil externe suppléant une fonction
@@ -34106,6 +34171,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Intoxication au paracétamol traitée : combien de N-acétylcystéine au total ?
 ~ Protocole de NAC en deux ou trois perfusions : quelle somme par kilo ?
 - 600 mg/kg / 100 mg/kg / 50 mg/kg
+~ Adulte de 70 kg, 21 g d’antidote perfusés au total : combien par kilo ?
 
 @ r61-v71-337-03
 = Alcool frelaté, acidose, vision floue « en champ de neige » : quel toxique ? ⇒ Méthanol
@@ -34182,6 +34248,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Écolier de 18 kg, anaphylaxie à l’arachide : quel stylo dans la trousse ?
 ~ Stylo auto-injecteur entre 7,5 et 25 kg : quelle dose ?
 - 0,8 mg / 1,5 mg / 0,05 mg
+~ Projet d’accueil individualisé, enfant de 5 ans et 19 kg : quel stylo d’adrénaline ?
 
 @ r61-v71-338-02
 = Crise d’angiœdème héréditaire touchant le larynx : quel traitement sous-cutané ? ⇒ Icatibant
@@ -35397,6 +35464,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ À partir de quand la xanthochromie devient-elle fiable ?
 ~ Céphalée brutale à 8 h, scanner normal à 14 h : ponctionner à partir de quand ?
 - 1 heure / 48 heures / 7 jours
+~ Scanner normal fait à la 8e heure : quel délai avant une PL interprétable ?
 
 @ r61-v71-341-02
 = Combien de tubes recueille-t-on pour reconnaître une piqûre traumatique ? ⇒ Trois
@@ -35444,6 +35512,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quelle durée de QRS évoque un BAV paroxystique ?
 ~ Syncope sans prodrome à 79 ans, bloc de branche gauche : quel seuil de QRS ?
 - 40 ms / 100 ms / 300 ms
+~ Syncope inexpliquée, ECG de base : quel élargissement du QRS alerte ?
 
 @ r61-v71-348-04
 = Que faire d’une kaliémie à 7 qui résiste au traitement médical, sans urine ? ⇒ Dialyse en urgence
@@ -35703,6 +35772,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel BAV II laisse tomber une onde P sans prévenir ?
 ~ Syncope sans prodrome, PR fixe et une P sur trois sans QRS : quel bloc ?
 - Wenckebach / Bloc sino-auriculaire I / Hémibloc antérieur
+~ Onde P bloquée de façon intermittente, PR constant : quel nom donner à ce bloc ?
 
 @ r61-v71-342-18
 = Quel examen mesure la surface de la valve aortique après une syncope ? ⇒ Échographie cardiaque
@@ -36332,6 +36402,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Que donner quand l’adrénaline échoue chez un patient sous propranolol ?
 ~ Propranolol avalé en masse, bradycardie à 35, choc : quel antidote ?
 - Idarucizumab / Fomépizole / Physostigmine
+~ Anaphylaxie chez un patient sous bisoprolol, trois injections IM sans effet : que perfuser ?
 
 @ r61-v71-338-16
 = Quels produits d’anesthésie paralysent les muscles ? ⇒ Curares
@@ -36351,6 +36422,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ D’où vient le sang quand le surnageant reste incolore ?
 ~ Céphalée depuis deux jours, LCS rosé, surnageant limpide : quelle explication ?
 - Tumeur / Hyperprotéinorachie / Ictère
+~ Rouge dans le premier tube, clair dans le dernier : que conclure ?
 
 @ r61-v71-350-06
 = Quelle inflammation dessine un trait rouge remontant vers l’aine ? ⇒ Lymphangite
@@ -36730,6 +36802,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quelle artère passe dans la scissure latérale ?
 ~ Céphalée, aphasie, sang à gauche contre l’insula : quelle artère ?
 - Vertébrale / Cérébelleuse postéro-inférieure / Communicante postérieure
+~ Anévrisme rompu, hématome dans la vallée sylvienne : quel vaisseau le porte ?
 
 @ r61-v71-341-07
 = Artériographie normale, sang limité devant le tronc : quelle hémorragie ? ⇒ Périmésencéphalique
@@ -36743,6 +36816,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel score du scanner estime le risque de vasospasme ?
 ~ Caillots épais des citernes, malade éveillé : quel score coter ?
 - ASPECTS / NIHSS / Marshall
+~ WFNS pour la clinique : quel score pour l’image du scanner ?
 
 @ r61-v71-341-09
 = Scanner à deux heures d’un coup de tonnerre : quelle sensibilité ? ⇒ Environ 100 %
@@ -36860,6 +36934,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Par quel examen mesure-t-on la vitesse du sang sylvien ?
 ~ J6 en réanimation, vitesses à 210 cm/s : quel examen a donné ce chiffre ?
 - Échographie du nerf optique / Potentiels évoqués / Scintigraphie
+~ Surveillance quotidienne d’une hémorragie méningée, sonde sur la tempe : quel examen ?
 
 @ r61-v71-348-27
 = Homme de 78 ans en anurie, globe palpé : quelle cause d’abord ? ⇒ Hypertrophie prostatique

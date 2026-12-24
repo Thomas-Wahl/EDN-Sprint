@@ -829,12 +829,14 @@ x Les gants dispensent de se frotter les mains ⇄ On se frotte les mains après
 = Dommages liés aux soins : associer terme et définition ⇒ Associer
 ~ Vocabulaire médico-légal : relie chaque terme à son sens.
 ~ Droit de la responsabilité médicale : apparie mot et définition.
+~ Dossier de réclamation : relie chaque mot du juriste à sa définition.
 
 @ r61-resp-m-err1
 = Erreur médicale : est-ce une faute ? ⇒ Pas forcément
 ~ Le médecin s’est trompé : a-t-il commis une faute ?
 ~ Toute erreur est-elle fautive en médecine ?
 - Oui, si le patient se plaint / Uniquement à l’hôpital public
+~ Diagnostic manqué malgré des examens bien conduits : est-ce fautif ?
 
 @ r61-resp-m-fau1
 = Faute médicale : vrai ou faux ? ⇒ Vrai/Faux
@@ -849,17 +851,20 @@ x Une complication prouve une faute ⇄ Une complication peut survenir sans faut
 ~ Infection contractée dans une clinique : quel régime de responsabilité ?
 ~ Clinique et infection nosocomiale : quel régime de responsabilité ?
 - Aucune, c’est un aléa / Partagée avec l’assurance maladie
+~ Prothèse infectée dans un établissement privé : le patient doit-il prouver une faute ?
 
 @ r61-resp-m-pen1
 = Responsabilité pénale du médecin : infractions ? ⇒ Non-assistance à personne en péril ; Violation du secret ; Faux certificat ; Blessures involontaires
 ~ Pour quoi un médecin peut-il passer devant le tribunal correctionnel ?
 ~ Quels actes d’un médecin relèvent du pénal ?
+~ Un médecin est convoqué par le juge d’instruction : pour quels faits ?
 
 @ r61-resp-m-pen2
 = Médecin hospitalier condamné au pénal : qui répond ? ⇒ Le médecin lui-même
 ~ Faute pénale à l’hôpital : qui est puni ?
 ~ Un praticien hospitalier est condamné pénalement : qui paie l’amende ?
 - Le directeur général / La Sécurité sociale
+~ Amende infligée à un chirurgien hospitalier : à qui la réclame-t-on ?
 
 @ r61-resp-m-sf2
 = Infection nosocomiale : ONIAM si atteinte permanente supérieure à ? ⇒ 25 %
@@ -924,12 +929,14 @@ x Une complication prouve une faute ⇄ Une complication peut survenir sans faut
 ~ Aléa opératoire laissant un lourd handicap : quel organisme paie ?
 ~ Quel organisme indemnise au titre de la solidarité nationale ?
 - HAS / ANSM / Défenseur des droits
+~ Paralysie après une opération sans reproche technique : qui verse l’indemnité ?
 
 @ r61-v70-005-04
 = Où le patient dépose-t-il une demande amiable d’indemnisation ? ⇒ Commission de conciliation
 ~ Dommage après chirurgie, sans procès : quelle instance saisir ?
 ~ Quelle instance amiable examine les accidents médicaux ?
 - Conseil d’État / Commission des usagers seule / Prud’hommes
+~ « Je veux être dédommagé sans avocat ni tribunal » : où adresser ce patient ?
 
 # --- item 6 ---
 
@@ -1225,6 +1232,7 @@ x La famille peut imposer le soin à un majeur capable ⇄ La famille ne peut pa
 ~ Loi Kouchner de 2002 : quel nouveau droit pour le patient ?
 ~ Nouveauté apportée au patient par la loi du 4 mars 2002 ?
 - Droit de prescrire ses examens / Gratuité des soins dentaires
+~ Avant 2002, il fallait passer par un médecin : qu’a changé la loi ?
 
 @ r61-droi-w-info
 = Information du patient : forme principale requise ? ⇒ Entretien individuel oral
@@ -3174,6 +3182,7 @@ x Le médecin doit prouver les faits ⇄ Le médecin rapporte ce qu’il voit et
 ~ Quelle peine maximale encourt un conjoint violeur ?
 ~ Lien conjugal et viol : à combien passe la peine encourue ?
 - 3 ans d’emprisonnement / 15 ans de réclusion / 30 ans de réclusion
+~ Elle porte plainte contre son mari pour viol : combien risque-t-il ?
 
 @ r61-v70-012-20
 = Viol sur une personne majeure : délai de prescription ? ⇒ 20 ans
@@ -3270,12 +3279,14 @@ x Le médecin doit prouver les faits ⇄ Le médecin rapporte ce qu’il voit et
 ~ Quelle attitude face à une demande visant son propre malade ?
 ~ Gendarmes : examen de garde à vue de votre patient, un confrère est libre : que faire ?
 - Examiner sans rapport / Fuir / Demander un ordre écrit du maire
+~ Requis pour constater l’ivresse de votre propre patient : quelle réponse donner ?
 
 @ r61-v70-012-34
 = Refus injustifié de déférer à une réquisition : quelle sanction ? ⇒ Amende
 ~ Que risque le médecin qui ignore un officier de police judiciaire ?
 ~ De garde, disponible, ne répond pas à la gendarmerie : que risque ce médecin ?
 - Suspension du permis / Mise à la retraite / Travaux d’intérêt général
+~ Médecin requis qui raccroche au nez du procureur : quelle sanction encourt-il ?
 
 @ r61-v70-012-35
 = Victime âgée et dépendante : quelle règle de consentement pour signaler ? ⇒ Accord non exigé
@@ -3480,6 +3491,7 @@ x Une ancienne relation consentie vaut accord ⇄ Chaque rapport demande un acco
 ~ Femme enceinte, bleus de dates différentes, partenaire envahissant : que suspecter ?
 ~ Ecchymoses d’âges variés pendant une grossesse : hypothèse prioritaire ?
 - Thrombopénie gestationnelle / Carence en vitamine C
+~ Enceinte de 28 SA, elle se tait et regarde son compagnon : que craindre ?
 
 @ r61-vsx-ov4-ghb1
 = Amnésie d’une soirée il y a {2-3} jours, GHB suspecté : prélèvement ? ⇒ Cheveux à distance
@@ -3678,12 +3690,14 @@ x Un signalement de bonne foi expose à une sanction ⇄ Un signalement de bonne
 ~ Comment repérer les violences conjugales selon la HAS ?
 ~ Quelle attitude la HAS recommande-t-elle pour dépister les violences conjugales ?
 - Affiche en salle d’attente seule / Questionner après un dépôt de plainte
+~ Consultation banale, aucun bleu visible : chez qui parler des violences du couple ?
 
 @ r61-vsx-w-coupl2
 = Période à risque d’apparition des violences conjugales ? ⇒ Grossesse
 ~ Quand les violences conjugales débutent-elles souvent ?
 ~ Quel moment de la vie du couple expose au début des violences ?
 - Déménagement / Chômage du conjoint seul
+~ Premiers coups dans un couple : quel événement familial les précède souvent ?
 
 @ r61-vsx-w-def-age
 = Âge sous lequel un mineur ne peut consentir à un acte sexuel avec un majeur ? ⇒ 15 ans
@@ -3722,6 +3736,7 @@ x Un signalement de bonne foi expose à une sanction ⇄ Un signalement de bonne
 ~ OMS type III : comment est la vulve ?
 ~ Quelle mutilation rétrécit l’orifice vaginal ?
 - Section des trompes / Nymphoplastie esthétique
+~ Vulve presque fermée par une cicatrice, urines goutte à goutte : quelle mutilation ?
 
 @ r61-vsx-w-obj
 = Agression sexuelle récente : objectif médical prioritaire ? ⇒ Prévenir infections et grossesse
@@ -7034,6 +7049,7 @@ x Une échographie normale exclut toute malformation ⇄ Une échographie normal
 ~ Quel inhibiteur de l’enzyme de conversion est compatible avec l’allaitement ?
 ~ HTA à J5, bébé au sein : quel IEC prescrire ?
 - Trandolapril / Zofénopril / Fosinopril
+~ Pré-éclampsie, tension encore haute à J4, elle donne le sein : quel IEC ?
 
 @ r61-v70-024-07
 = Métrorragie du 3e trimestre : quel examen précède le toucher vaginal ? ⇒ Échographie
@@ -7072,6 +7088,7 @@ x Une échographie normale exclut toute malformation ⇄ Une échographie normal
 ~ À partir de quel délai cet antifibrinolytique perd-il son intérêt ?
 ~ Saigne depuis 40 minutes malgré l’ocytocine : à partir de quand serait-ce trop tard ?
 - Après 7 jours / Après 1 heure / Après 36 heures
+~ Hémorragie de la délivrance, acide tranexamique oublié : jusqu’à quand l’injecter ?
 
 @ r61-v70-024-13
 = Protéinurie de la grossesse : quel seuil sur 24 heures ? ⇒ ≥ 0,3 g
@@ -7111,6 +7128,7 @@ x Une échographie normale exclut toute malformation ⇄ Une échographie normal
 ~ Quel médicament de l’HTA est déconseillé au sein ?
 ~ Allaite, 158/102 au 5e jour : quel choix écarter ?
 - Énalapril / Captopril / Propranolol
+~ HTA du post-partum chez une mère qui allaite : quelle molécule centrale proscrire ?
 
 # --- item 25 ---
 
@@ -7518,12 +7536,14 @@ x Une GEU protège d’une autre GEU ⇄ Une GEU expose à une autre GEU
 ~ Sac intra-utérin sans embryon à 9 SA, saignements : que conclure ?
 ~ Œuf clair à l’échographie de 9 SA : diagnostic ?
 - Grossesse évolutive normale / Placenta prævia
+~ Pas d’embryon visible à 9 SA, l’hCG stagne, elle saigne : diagnostic ?
 
 @ r61-gu-w-clin-pauvre
 = GEU non rompue : présentation fréquente ? ⇒ Tableau pauvre
 ~ Comment se présente le plus souvent une GEU non rompue ?
 ~ GEU vue tôt : à quoi ressemble la clinique ?
 - Ictère fébrile / Coma d’emblée
+~ GEU de 6 SA, trompe intacte : que retrouve l’examen le plus souvent ?
 
 @ r61-gu-w-def-fdr
 = Principal facteur de risque de GEU ? ⇒ Antécédent d’infection génitale haute
@@ -7826,6 +7846,7 @@ x Une échographie normale élimine la GEU ⇄ Une échographie normale n’éli
 ~ Comment appeler l’association d’une grossesse intra-utérine et d’une GEU ?
 ~ Quel diagnostic évoquer après FIV devant un sac utérin et une masse annexielle ?
 - Grossesse arrêtée / Grossesse abdominale / Grossesse monochoriale
+~ Deux embryons transférés, un dans l’utérus, l’autre dans la trompe : quel terme ?
 
 @ r61-v70-025-26
 = GEU interstitielle (cornuale) : quel est son danger particulier ? ⇒ Rupture tardive très hémorragique
@@ -9488,6 +9509,7 @@ x Une manipulatrice radio est licenciée ⇄ Une manipulatrice radio change de p
 ~ Quelle présentation céphalique impose la césarienne ?
 ~ Toucher : grande fontanelle et racine du nez, pas de menton : quelle présentation ?
 - Bregma simple / Épaule / Sommet fléchi
+~ Tête ni fléchie ni défléchie, sinciput au centre : quelle présentation impose la césarienne ?
 
 @ r61-v70-031-05
 = Contractions : au-delà de combien par 10 minutes parle-t-on d’hypercinésie ? ⇒ 5
@@ -9501,6 +9523,7 @@ x Une manipulatrice radio est licenciée ⇄ Une manipulatrice radio change de p
 ~ Quel signe du cordon montre que le placenta est détaché ?
 ~ Dix minutes après la naissance, fond utérin repoussé : que voir au cordon ?
 - Le cordon bat / Le cordon se rompt / Le cordon se vide
+~ Délivrance, main au-dessus du pubis : quel signe affirme le décollement du placenta ?
 
 @ r61-v70-031-07
 = Travail : quelle dilatation marque l’entrée en phase active ? ⇒ 5 à 6 cm
@@ -10005,6 +10028,7 @@ x Seuls les bébés à risque sont prélevés ⇄ Tous les bébés sont prélev�
 = Maladies dépistées au buvard néonatal en France ? ⇒ Hyperplasie congénitale des surrénales ; Hypothyroïdie congénitale ; Déficit en MCAD ; Drépanocytose
 ~ Que recherche-t-on sur le buvard du troisième jour ?
 ~ Dépistage néonatal français sur sang séché : quelles maladies ?
+~ Trois gouttes de sang au talon à J3 : quelles maladies cherche-t-on ?
 
 @ r61-nn-y-fe1
 = Fentes labio-palatines : vrai ou faux ? ⇒ Vrai
@@ -10120,6 +10144,7 @@ x La prise en charge est réservée au chirurgien seul ⇄ La prise en charge es
 ~ Bloc en 21-hydroxylase : quel précurseur doser sur le buvard ?
 ~ Quel dosage néonatal évite les crises de perte de sel ?
 - Testostérone / TSH / ACTH
+~ Bébé virilisé, buvard anormal : quelle hormone a été dosée ?
 
 @ r61-v70-032-13
 = Fossette sacrée haute avec touffe de poils : que faut-il rechercher ? ⇒ Dysraphisme spinal
@@ -10574,6 +10599,7 @@ x Une tétée douloureuse est normale ⇄ Une douleur persistante fait revoir la
 ~ Allaitement en France : quelle infection de la mère l’interdit ?
 ~ Quelle infection maternelle fait refuser l’allaitement ?
 - Cystite / Angine virale
+~ Mère séropositive sans traitement efficace : pourquoi lui déconseiller le sein ?
 
 @ r61-allm-w-prat1
 = Allaitement : signe d’une prise du sein efficace ? ⇒ Bouche grande ouverte sur l’aréole
@@ -12574,6 +12600,7 @@ x Le mari doit donner son accord ⇄ La femme décide seule
 ~ Jusqu’à quand une douleur pelvienne est-elle dite aiguë ?
 ~ Aiguë ou chronique : quelle limite de temps pour une douleur pelvienne ?
 - Moins de 1 mois / Moins de 6 semaines
+~ Elle a mal au bas-ventre depuis {5-10} semaines : jusqu’à quand dit-on aigu ?
 
 @ r61-algp-w-dpc
 = Dysménorrhée secondaire, dyspareunie profonde, infertilité : diagnostic ? ⇒ Endométriose
@@ -12844,12 +12871,14 @@ x Le mari doit donner son accord ⇄ La femme décide seule
 ~ Comment classe-t-on les localisations de la maladie ?
 ~ Kyste brun et nodule du torus à l’IRM : quelle classification ?
 - Muqueuse, séreuse, osseuse / Haute, moyenne, basse / Sèche, humide, mixte
+~ Compte rendu d’IRM pelvienne : quelles trois formes d’endométriose distingue-t-on ?
 
 @ r61-v70-041-06
 = Kyste ovarien « chocolat », en verre dépoli à l’échographie : quel nom ? ⇒ Endométriome
 ~ Comment appelle-t-on un kyste rempli de sang ancien ?
 ~ Règles douloureuses, kyste au contenu finement échogène : quel nom ?
 - Hydrosalpinx / Fibrothécome / Kyste vestigial
+~ Ponction ramenant un liquide brun épais, douleurs cycliques : de quel kyste s’agit-il ?
 
 @ r61-v70-041-07
 = Endométriose profonde : quelle échographie de première intention ? ⇒ Endovaginale
@@ -13393,6 +13422,7 @@ x Un cancer de l’endomètre est une cause fonctionnelle ⇄ Un cancer de l’e
 ~ Saignement en dehors des règles à {16-45} ans : quel dosage d’abord ?
 ~ Métrorragies : quel test passe avant tous les autres ?
 - Fibrinogène / Testostérone
+~ Elle saigne depuis trois jours, 27 ans, sous pilule : quelle analyse d’abord ?
 
 @ r61-hgen-v-hysteroscopie
 = Ménométrorragies, échographie : épaississement focal de l’endomètre. Examen suivant ? ⇒ Hystéroscopie
@@ -13475,17 +13505,20 @@ x Un cancer de l’endomètre est une cause fonctionnelle ⇄ Un cancer de l’e
 ~ Adolescente qui saigne trop dès ses premières règles : quelle maladie du sang ?
 ~ Quelle maladie héréditaire fréquente donne règles abondantes et saignements de nez ?
 - Drépanocytose / Leucémie myéloïde chronique
+~ Quinze ans, règles de dix jours, bleus faciles, mère pareille : quelle maladie ?
 
 @ r61-hgen-x-bi2
 = Range chaque examen : systématique ou selon le contexte ? ⇒ β-hCG
 ~ Saignement génital : quels examens d’emblée, lesquels ensuite ?
 ~ Trie les examens d’un saignement utérin : tous ou au cas par cas ?
+~ Métrorragies aux urgences : quels tubes pour toutes, lesquels au cas par cas ?
 
 @ r61-hgen-x-bi3
 = Bilan d’une hémorragie génitale : vrai ou faux ? ⇒ Vrai
 ~ Femme qui saigne : quelles analyses demander ?
 ~ Hémorragie génitale et prise de sang : tri du vrai et du faux.
 + Les hCG se dosent avant la ménopause ⇄ Les hCG se dosent après la ménopause
+~ Ordonnance devant des ménorragies : quelles affirmations sont justes ?
 
 @ r61-hgen-x-hc1
 = Hémorragie génitale chez une femme jeune : vrai ou faux ? ⇒ Faux
@@ -13710,6 +13743,7 @@ x Un cancer de l’endomètre est une cause fonctionnelle ⇄ Un cancer de l’e
 = Prolapsus génital : facteurs de risque ? ⇒ Accouchements voie basse ; Âge ; Obésité ; Toux chronique
 ~ Descente d’organes : qu’est-ce qui la favorise ?
 ~ Prolapsus : quelles femmes sont exposées ?
+~ Boule vaginale à la toilette chez une grande multipare : quels facteurs l’expliquent ?
 
 @ r61-tpel-ov1-kf
 = Image ovarienne anéchogène uniloculaire de 4 cm, femme jeune asymptomatique : diagnostic probable ? ⇒ Kyste fonctionnel
@@ -13909,6 +13943,7 @@ x Un cancer de l’endomètre est une cause fonctionnelle ⇄ Un cancer de l’e
 = Quelles complications surveiller chez une personne avec trisomie 21 ? ⇒ Hypothyroïdie ; Leucémie aiguë ; Atrésie duodénale ; Maladie d’Alzheimer précoce
 ~ Suivi d’une personne trisomique 21 : quelles maladies guetter ?
 ~ À quoi expose la trisomie 21 au cours de la vie ?
+~ De la naissance à 50 ans, quelles maladies menacent une personne trisomique 21 ?
 
 @ muco-chlorure
 = Au-delà de quel chlore sudoral le test de la sueur est-il positif ? ⇒ 60 mmol/L
@@ -14177,6 +14212,7 @@ x Boire de l’eau pure suffit ⇄ L’eau pure ne remplace pas le sel perdu
 ~ Mucoviscidose : qu’est-ce qui décide des nouveaux traitements ?
 ~ Ivacaftor, elexacaftor : que faut-il connaître avant de prescrire ?
 - De la fonction pancréatique / Du germe bronchique
+~ Trithérapie de la mucoviscidose refusée à un patient : sur quel critère ?
 
 @ r61-gen-ad-risque
 = Parent atteint d’une maladie autosomique dominante : risque de transmission à chaque enfant ? ⇒ 50 %
@@ -14573,6 +14609,7 @@ x Le souhait des parents suffit pour tester l’enfant ⇄ Le souhait des parent
 = Trisomie 21 : complications à surveiller ? ⇒ Hypothyroïdie ; Instabilité atlo-axoïdienne ; Leucémie aiguë ; Cardiopathie
 ~ Enfant trisomique 21 : quels problèmes dépister ?
 ~ Complications fréquentes de la trisomie 21 ?
+~ Consultation annuelle d’un enfant trisomique 21 : quelles anomalies chercher ?
 
 @ r61-t21-u-ev2
 = Nouveau-né trisomique 21, hyperleucocytose avec blastes régressive : diagnostic ? ⇒ Syndrome myéloprolifératif transitoire
@@ -14640,6 +14677,7 @@ x C’est un test diagnostique ⇄ C’est un test de dépistage
 ~ Déclin cognitif chez un adulte trisomique 21 : quelle cause évoquer ?
 ~ Trisomie 21 après 40 ans, oublis et perte d’acquis : que suspecter ?
 - Démence frontotemporale / Encéphalopathie de Wernicke
+~ Trisomique 21 de 48 ans, ne s’habille plus seul, première crise d’épilepsie : cause ?
 
 @ r61-t21-w-amnio
 = ADN libre circulant positif à 17 SA : prélèvement diagnostique ? ⇒ Amniocentèse
@@ -14701,6 +14739,7 @@ x La langue est en général trop petite ⇄ La langue sort souvent de la bouche
 ~ Quel dosage refaire chaque année chez une personne trisomique 21 ?
 ~ Suivi de la trisomie 21 : hormone à contrôler tous les ans ?
 - Cortisolémie / Prolactinémie
+~ Adolescente trisomique 21 fatiguée et constipée : quel dosage aurait dû être annuel ?
 
 @ r61-t21-w-transloc
 = Trisomie 21 libre chez un premier enfant, parents jeunes : caryotype parental utile ? ⇒ Non
@@ -15072,6 +15111,7 @@ x L’aspect du visage suffit ⇄ L’aspect du visage ne suffit pas
 ~ Enfant trisomique 21 avant intubation : quelle fragilité cervicale craindre ?
 ~ Quel risque rachidien limite certains sports dans la trisomie 21 ?
 - Canal lombaire étroit / Hernie discale / Cyphose dorsale
+~ Adolescent trisomique 21 qui veut faire du judo : quelle anomalie écarter ?
 
 @ r61-v70-045-17
 = Mécanisme de la trisomie 21 dans 95 % des cas ? ⇒ Non-disjonction méiotique
@@ -15844,6 +15884,7 @@ x Le garçon atteint a un petit volume testiculaire ⇄ Le garçon atteint a de 
 = Bilan de santé scolaire : éléments dépistés ? ⇒ Vision ; Audition ; Langage ; Croissance
 ~ Visite à l’école : que vérifie-t-on ?
 ~ Bilan scolaire de 6 ans : quels dépistages ?
+~ L’infirmière scolaire reçoit les élèves de CP : que contrôle-t-elle ?
 
 @ r61-suiv-a3-oph1
 = Enfant : facteurs justifiant un examen ophtalmologique systématique ? ⇒ Prématurité ; Forte amétropie familiale ; Troubles neurologiques
@@ -16749,6 +16790,7 @@ x On diversifie dès 2 mois ⇄ On diversifie entre 4 et 6 mois
 ~ Bébé allaité : combien de couches mouillées prouvent un apport suffisant ?
 ~ Allaitement efficace : nombre d’urines attendu par 24 h ?
 - 0 à 1 / Plus de 20
+~ Mère inquiète pour son lait, bébé de 10 jours : combien de couches pleines la rassurent ?
 
 @ r61-nour-x-am1
 = OMS : après 6 mois, durée de poursuite de l’allaitement ? ⇒ Arrêt quand mère et enfant veulent
@@ -16762,12 +16804,14 @@ x On diversifie dès 2 mois ⇄ On diversifie entre 4 et 6 mois
 ~ Comment calculer le lait quotidien d’un bébé avec la règle d’Appert ?
 ~ Règle d’Appert : quel calcul ?
 - Taille en cm × 10 mL / Poids en grammes / 20 + 100 mL
+~ Bébé de 5 kg au biberon : avec quelle formule calculer sa ration ?
 
 @ r61-nour-x-app2
 = Nourrisson non allaité : plafond pratique du volume de lait quotidien ? ⇒ 800 à 900 mL
 ~ Quel volume de lait par jour ne pas dépasser chez un nourrisson au biberon ?
 ~ Biberons : total quotidien maximal en pratique ?
 - 500 mL / 1 200 mL
+~ Bébé de 5 mois au biberon, encore affamé : quelle limite de lait par jour ?
 
 @ r61-nour-x-bib1
 = Ordonne la préparation d’un biberon de préparation infantile. ⇒ Se laver les mains
@@ -16779,6 +16823,7 @@ x On diversifie dès 2 mois ⇄ On diversifie entre 4 et 6 mois
 = Associe chaque erreur de reconstitution à son risque. ⇒ Trop concentré : déshydratation hypernatrémique
 ~ Biberon mal dosé : quel risque pour chaque erreur ?
 ~ Relie l’erreur de préparation du lait à sa conséquence.
+~ Une dosette de trop ou de moins : que provoque chaque erreur ?
 
 @ r61-nour-x-bib3
 = Biberon de préparation infantile : vrai ou faux ? ⇒ Vrai
@@ -16940,6 +16985,7 @@ x La vitamine C se donne chaque jour en gouttes ⇄ Seules les vitamines K et D 
 ~ Bouteille d’eau « convient aux nourrissons » : quelle limite de nitrates ?
 ~ Nitrates dans l’eau des biberons : quel plafond pour l’eau embouteillée ?
 - 1 mg/L / 25 mg/L / 500 mg/L
+~ Eau minérale au rayon bébé : quel taux de nitrates à ne pas dépasser ?
 
 @ r61-v70-048-12
 = Biberon préparé à température ambiante : dans quel délai le consommer ? ⇒ Une heure
@@ -26327,6 +26373,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Plus de règles après une aspiration : quelle cause utérine ?
 ~ Aménorrhée post-curetage, test au progestatif négatif : lésion ?
 - Endométriose / Polype du col / Fibrome interstitiel
+~ Curetage il y a six mois, douleurs cycliques, aucun saignement : quelle cause ?
 
 @ r61-geno-q-dg2
 = Déficience intellectuelle avec dysmorphie : test génétique de première intention ? ⇒ ACPA
@@ -27615,6 +27662,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quel antibiotique inhalé freine Pseudomonas dans les bronches ?
 ~ 14 ans, crachats à Pseudomonas depuis un an : quel aérosol ?
 - Amoxicilline / Doxycycline / Vancomycine
+~ Nébulisations contre le bacille pyocyanique : quel aminoside utilise-t-on ?
 
 @ r61-v71-045-12
 = Quel soin quotidien désencombre les bronches dans la mucoviscidose ? ⇒ Kinésithérapie de drainage
@@ -29271,6 +29319,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quel marqueur témoigne de la sortie des lymphocytes T du thymus ?
 ~ Buvard anormal, bébé isolé avant tout vaccin vivant : quel marqueur était bas ?
 - KREC / CD20 / Phénylalanine
+~ Dépistage du déficit immunitaire combiné sévère : que mesure-t-on sur le buvard ?
 
 @ r61-v71-032-19
 = Déficit de la bêta-oxydation dépisté au buvard : que recommander aux parents ? ⇒ Éviter le jeûne
