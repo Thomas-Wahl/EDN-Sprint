@@ -1,0 +1,42 @@
+/* Écran de départ et écran de pause (src/pause.js), communs au jeu et à tous les
+   mini-jeux. */
+
+.launch-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 20;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 0.7rem;
+  overflow: auto;
+  background: #080d1cd9;
+  backdrop-filter: blur(3px);
+  color: #f2f6ff;
+}
+
+.launch-overlay[hidden] {
+  display: none;
+}
+
+.play-disc {
+  display: grid;
+  place-items: center;
+  width: 76px;
+  height: 76px;
+  padding: 0;
+  border-radius: 50%;
+  background: #d7f8ff;
+  color: #10293e;
+  border: 2px solid #fff;
+  box-shadow: 0 0 28px #7cd5ff55;
+}
+
+.play-disc:hover {
+  background: #fff;
+}
+
+.play-disc svg {
+  width: 30px;
+  fill: currentColor;
+}

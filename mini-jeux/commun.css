@@ -1,0 +1,296 @@
+/* Habillage commun aux mini-jeux : couleurs, cartes et commandes du jeu principal
+   (style.css). --subject-hue est la teinte du thème, ici « Prévention ». */
+:root {
+  color-scheme: dark;
+  font: 16px system-ui;
+  background: #10141f;
+  color: #f2f5fb;
+  --subject-hue: 87;
+  --accent: hsl(var(--subject-hue) 83% 77%);
+  --tint: hsl(var(--subject-hue) 37% 15%);
+}
+* {
+  box-sizing: border-box;
+  min-width: 0;
+}
+[hidden] {
+  display: none !important;
+}
+html,
+body {
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+}
+body {
+  -webkit-user-select: none;
+  user-select: none;
+}
+button {
+  font: inherit;
+  color: inherit;
+  background: #28344f;
+  border: 1px solid #62718f;
+  padding: 8px 12px;
+  border-radius: 9px;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+button.primary {
+  background: var(--accent);
+  color: #10201c;
+  font-weight: 700;
+  border-color: transparent;
+}
+button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+:focus-visible {
+  outline: 2px solid #ffd58d;
+  outline-offset: 3px;
+}
+small {
+  color: #bcc6db;
+}
+main {
+  width: min(94%, 1020px);
+  height: 100dvh;
+  margin: 0 auto;
+  padding: 10px 0;
+  display: flex;
+  flex-direction: column;
+}
+.game-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: 0.65rem;
+}
+h1 {
+  margin: 0;
+  font-size: clamp(20px, 2.5vw, 29px);
+  line-height: 1.15;
+  letter-spacing: -0.06em;
+}
+.arena {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  margin-top: 8px;
+  padding: clamp(13px, 2.2vw, 25px);
+  background: #1b2335;
+  border: 1px solid #35425c;
+  border-top: 4px solid var(--accent);
+  border-radius: 18px;
+}
+.outils {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 5px 12px;
+  min-height: 2.5rem;
+}
+.controls {
+  flex: none;
+  display: flex;
+  gap: 5px;
+}
+.icon-control {
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  padding: 7px;
+  width: 38px;
+  height: 38px;
+}
+.icon-control svg {
+  width: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linejoin: round;
+}
+#son[aria-pressed='true'] .muet,
+#son[aria-pressed='false'] .sonne {
+  display: none;
+}
+progress {
+  display: block;
+  appearance: none;
+  width: 100%;
+  height: 8px;
+  margin: 6px 0 10px;
+  border: 1px solid #62718f;
+  border-radius: 4px;
+  overflow: hidden;
+  background: #3a3d42;
+}
+progress::-webkit-progress-bar {
+  background: #3a3d42;
+}
+progress::-webkit-progress-value {
+  background: var(--accent);
+}
+progress::-moz-progress-bar {
+  background: var(--accent);
+}
+.course {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+  border: 1px solid hsl(var(--subject-hue) 46% 38%);
+  border-radius: 12px;
+  background: #0a0e1d;
+}
+canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--accent);
+  text-shadow:
+    0 1px 3px #080e20,
+    0 0 8px var(--accent);
+}
+.badge svg {
+  width: 38px;
+  padding: 5px;
+  background: #090f22;
+  border: 1px solid;
+  border-radius: 8px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.65;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  filter: drop-shadow(0 0 8px var(--accent));
+}
+.metrics {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  display: flex;
+  gap: 5px;
+}
+.metric {
+  min-width: 75px;
+  padding: 5px 11px;
+  border: 1px solid #8292af48;
+  border-radius: 12px;
+  background: #0b1225df;
+}
+.metric small {
+  display: block;
+  font-size: clamp(11px, 1vw, 14px);
+}
+.metric b {
+  color: var(--accent);
+  font-size: clamp(16px, 1.35vw, 23px);
+  font-variant-numeric: tabular-nums;
+}
+#bravo {
+  position: absolute;
+  left: 43%;
+  top: 24%;
+  translate: -50% 0;
+  max-width: 92%;
+  width: max-content;
+  padding: 8px 16px;
+  border: 1px solid #ffe3a2;
+  border-radius: 12px;
+  background: #181829ed;
+  box-shadow: 0 0 28px #ffc96350;
+  color: #fff2c2;
+  font-size: clamp(18px, 2.6vw, 28px);
+  font-weight: 850;
+  text-align: center;
+  pointer-events: none;
+  opacity: 0;
+}
+#bravo.vu {
+  animation: bravo 1.15s ease-out both;
+}
+@keyframes bravo {
+  0% {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  12% {
+    opacity: 1;
+    transform: scale(1.04);
+  }
+  20%,
+  70% {
+    opacity: 1;
+    transform: none;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+}
+/* L’écran de départ (src/pause.css) porte ici un texte et un choix de niveau. */
+.launch-overlay {
+  place-content: safe center;
+  padding: 12px;
+  text-align: center;
+}
+.bouton {
+  display: inline-grid;
+  place-items: center;
+  padding: 8px 12px;
+  border: 1px solid #62718f;
+  border-radius: 9px;
+  background: #28344f;
+  color: inherit;
+  text-decoration: none;
+}
+
+.launch-overlay .retour {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  padding: 5px 10px;
+}
+
+/* Écrans bas : l’écran de départ tient sans défiler. */
+@media (max-height: 700px) {
+  .launch-overlay {
+    gap: 0.35rem;
+    padding: 6px 12px;
+  }
+
+  .launch-overlay .play-disc {
+    width: 50px;
+    height: 50px;
+  }
+
+  .launch-overlay p {
+    font-size: 14px;
+    line-height: 1.3;
+  }
+
+  .launch-overlay .niveaux button,
+  .launch-overlay > button:not(.play-disc) {
+    padding: 4px 10px;
+  }
+}
+
+@media (max-height: 560px) {
+  main .launch-overlay p {
+    max-width: 48em;
+  }
+}

@@ -5,6 +5,7 @@ Jeu de révision pour les épreuves dématérialisées nationales (EDN) de méde
 - 34 226 questions, qui couvrent les 4 879 objectifs du programme et la lecture critique d'article
 - Neuf formats de réponse, corrigés immédiatement
 - Révisions espacées : les erreurs reviennent vite, sous une autre forme
+- Des mini-jeux par thème, pour savoir vite un petit domaine en entier (les vaccins pour commencer)
 - Aucune installation, aucun compte : la progression reste dans le navigateur
 
 ## Jouer

@@ -1,6 +1,8 @@
 # EDN Sprint : plan des mini-jeux thématiques
 
-Plan du 7 décembre 2026, rien n'est codé. La banque a grossi depuis (24 660 cartes à cette date).
+Plan du 7 décembre 2026. La banque a grossi depuis (24 660 cartes à cette date).
+
+**État au 25 décembre 2026** : les vaccins sont faits, sous une autre forme que celle décrite ici. L'auteur a écarté le moteur commun de séries, les distracteurs et le renvoi des erreurs vers le jeu principal : chaque mini-jeu a son gameplay, sa musique et sa progression. Les règles à suivre sont dans [PASSATION.md](../PASSATION.md), section « Mini-jeux ». Ce document reste utile pour choisir les thèmes et leur contenu. Prochain thème choisi : médicaments par classe.
 
 ## Résumé
 

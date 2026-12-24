@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Le centre de vaccination · EDN Sprint</title>
+    <link rel="stylesheet" href="../../src/pause.css?v=20261225" />
+    <link rel="stylesheet" href="../commun.css?v=20261225" />
+    <link rel="stylesheet" href="centre-de-vaccination.css?v=20261225" />
+  </head>
+  <body>
+<main>
+  <header class="game-header"><h1>EDN Sprint</h1><small>Mini-jeu · Le centre de vaccination</small></header>
+  <section class="arena" id="jeu">
+    <div class="outils">
+      <small id="type">Appelle un patient, puis réponds</small>
+      <div class="controls">
+        <button id="son" class="icon-control" type="button" aria-label="Son" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3z"/><path class="muet" d="m16 9 5 6m0-6-5 6"/><path class="sonne" d="M16 9q3 3 0 6m3-9q6 6 0 12"/></svg></button>
+        <button id="plein" class="icon-control" type="button" aria-label="Plein écran" title="Plein écran (F)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg></button>
+        <button id="pause" class="icon-control" type="button" aria-label="Mettre en pause" title="Mettre en pause (P)" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14m8-14v14"/></svg></button>
+      </div>
+    </div>
+    <progress id="jour" max="1" value="0" aria-label="Avancement de la journée"></progress>
+    <div class="course" id="scene">
+      <canvas id="toile" role="img" aria-label="La salle du centre de vaccination, avec trois places"></canvas>
+      <div class="badge"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 25 4 29m3-7 4 4m-1-8 6 6L27 13l-6-6Zm8-11 8 8m0-13 5 5M25 7l4-4"/></svg><span>Vaccins</span></div>
+      <div class="metrics" id="mesures"><div class="metric"><small>Patients</small><b id="mPatients">0 / 10</b></div><div class="metric"><small>Série</small><b id="mSerie">0</b></div><div class="metric"><small>Points</small><b id="mPoints">0</b></div><div class="metric"><small>Tempo</small><b id="mTempo">116</b></div></div>
+      <div class="salle" id="salle"></div>
+      <div id="bravo"></div>
+      <div class="launch-overlay" id="accueil">
+        <a class="bouton retour" href="../index.html">‹ Mini-jeux</a>
+        <button class="play-disc" id="jouer" type="button" aria-label="Commencer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4v16l13-8z"/></svg></button>
+        <strong id="nomNiveau"></strong>
+        <p id="reprise"></p>
+        <div class="niveaux" id="niveaux" role="group" aria-label="Niveau"></div>
+      </div>
+    </div>
+    <div class="dock" id="bas">
+      <div id="dit"></div>
+      <div class="geste vide" id="geste">
+        <div id="prop" role="status"><div id="nom"></div><div id="detail"></div><div id="pastilles"></div></div>
+        <div id="reponses" role="group" aria-label="Réponses"></div>
+        <button id="continuer" type="button" hidden>Continuer</button>
+      </div>
+      <div id="retour" role="status"></div>
+    </div>
+    <section id="bilan" hidden>
+      <h2 id="titre"></h2><p id="texte"></p>
+      <div class="suite"><button class="primary" id="encore" type="button">Journée suivante</button><button id="autre" type="button"></button><a class="bouton" href="../index.html">Mini-jeux</a></div>
+      <ol id="carnet"></ol>
+    </section>
+  </section>
+</main>
+    <script src="../../src/musique.js?v=20261225" defer></script>
+    <script src="../../src/pause.js?v=20261225" defer></script>
+    <script src="../bilans.js?v=20261225" defer></script>
+    <script src="centre-de-vaccination.js?v=20261225" defer></script>
+  </body>
+</html>

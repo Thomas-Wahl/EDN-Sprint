@@ -4,7 +4,7 @@ Ce document s'adresse à la personne ou au modèle qui reprend le développement
 
 - Mode d'emploi pour ajouter des questions : [tools/ATELIER.md](tools/ATELIER.md)
 - Règles de rédaction détaillées et divergences entre sources officielles : [docs/litiges-et-redaction.md](docs/litiges-et-redaction.md)
-- Plan des mini-jeux, non commencé : [docs/mini-jeux.md](docs/mini-jeux.md)
+- Mini-jeux thématiques : section « Mini-jeux » ci-dessous ; plan des thèmes à venir dans [docs/mini-jeux.md](docs/mini-jeux.md)
 - Fonctionnement du jeu et historique des versions : [LISEZ-MOI.txt](LISEZ-MOI.txt)
 
 LISEZ-MOI.txt est un journal : ses sections anciennes décrivent parfois un état dépassé et citent des dossiers de travail (`travail-vf`, `analyse-objectifs`, `plans`, `/mnt/project-files/…`) qui ne sont pas dans le dépôt. En cas de désaccord, le code l'emporte, puis ce document.
@@ -48,7 +48,7 @@ Ces choix sont faits. Ne pas revenir dessus sans le lui demander.
 - Pendant la correction, la musique peut ralentir mais ne perd pas ses couches.
 - La musique s'inspire de l'énergie de Geometry Dash et doit rester originale.
 - Phases secrètes : rares au début, plus fréquentes aux hautes difficultés, avec leurs propres décors, couleurs et musiques.
-- Un seul écran de pause pour le jeu et tous les mini-jeux : `createPauseScreen` dans `src/pause.js`, avec l'aspect de l'écran de départ (`.launch-overlay` et `.play-disc` dans `style.css`). Un nouveau jeu l'appelle, il ne refait pas le sien. « Quitter la partie » ramène à l'écran de départ sans compter la question en cours.
+- Un seul écran de pause pour le jeu et tous les mini-jeux : `createPauseScreen` dans `src/pause.js`, avec l'aspect de l'écran de départ (`.launch-overlay` et `.play-disc` dans `src/pause.css`). Un nouveau jeu l'appelle, il ne refait pas le sien. « Quitter la partie » ramène à l'écran de départ sans compter la question en cours.
 - Touches : F plein écran, P pause, ← ou V pour Vrai, → ou N pour Faux, 1 à 9 pour les choix (pavé numérique ou rangée du haut, sans Maj en AZERTY), Entrée pour valider ou continuer. Certaines sections anciennes de LISEZ-MOI.txt donnent E pour le plein écran et F pour Faux : c'est dépassé.
 
 ## 3. Organisation
@@ -103,7 +103,7 @@ Scripts classiques avec `defer`, sans modules ES. **L'ordre des balises dans `in
 | `src/progression.js` | Mémoire, score, niveau de difficulté |
 | `src/sauvegarde.js` | Lecture, écriture, export et import de la progression |
 | `src/reponses.js` | Tous les formats de réponse et leur correction |
-| `src/pause.js` | Écran de pause, commun à tous les jeux |
+| `src/pause.js`, `src/pause.css` | Écran de départ et écran de pause, communs à tous les jeux |
 | `src/game.js` | Déroulement d'une manche, clavier, panneau de réponse |
 | `src/dashboard.js` | Progression, grades, programme, statistiques |
 | `src/secrets.js`, `musique.js`, `decors.js`, `piste.js`, `propulsion.js`, `visuels.js` | Phases secrètes, son et rendu |
@@ -123,6 +123,24 @@ Scripts classiques avec `defer`, sans modules ES. **L'ordre des balises dans `in
 - **Ouverture de la page** : seuls les fichiers nécessaires à la première question sont dans `index.html`. `offline-variantes.js` puis `offline-details.js` (textes de correction, dans l'ordre des cartes) sont chargés ensuite par `loadLater` (`game.js`). Lire un texte de correction avec `detailOf(card)`, qui vaut `null` tant que le fichier n'est pas là, et une déclinaison avec `variantsOf(card)`.
 - Au chargement d'un script, éviter de recopier ou de parcourir la banque : préparer à la première utilisation (`cluesOf`, `cardType`, `kept`) ou avec `inSteps`.
 - Pour mesurer : Chrome, outils de développement, Performance, CPU « 4x slowdown ».
+
+### Mini-jeux
+
+Depuis l'écran de départ, « Mini-jeux » ouvre `mini-jeux/index.html`. Chaque jeu est une page à part : `mini-jeux/<thème>/<jeu>.html`, `.css` et `.js`. Ils ne partagent avec le jeu principal que `src/musique.js` et `src/pause.*`, et entre eux que `commun.css` (habillage) et `bilans.js` (progression affichée sur l'écran « Mini-jeux »). Leur progression est séparée, dans localStorage (`edn-sprint-mini-…`) ; Exporter et Importer ne la prennent pas.
+
+| Vaccins | Sens de restitution |
+| --- | --- |
+| `une-vie` | un âge, trouver tous ses vaccins, en rythme |
+| `centre-de-vaccination` | un patient, dire quoi faire (consultation, urgences) |
+| `calendrier-efface` | un vaccin, retrouver ses âges et ses caractères |
+
+Règles de l'auteur, valables pour les prochains :
+
+- Peu de jeux par thème, chacun dans un sens de restitution différent, avec son morceau et sa façon de jouer, mais dans les couleurs et avec le moteur musical du jeu principal.
+- Restitution directe : pas de distracteurs, pas de réponse toujours fausse, pas de propositions qui s'excluent, pas de feuille blanche à remplir au clavier.
+- Juste est toujours vert avec ✓, faux toujours rouge avec ✗. Un clic ne compte jamais pour la question précédente. Nommer le produit exact.
+- Une durée en rapport avec le nombre de connaissances : on ne refait que ce qui n'est pas su.
+- Contenu vaccins : calendrier 2026, sources en tête de chaque fichier. Les généralités (voies d'injection, effets indésirables, douleur, carnet) restent dans le jeu principal.
 
 ## 4. Comment le jeu choisit une question
 
@@ -233,10 +251,10 @@ Le contrôle du 22 décembre 2026 n'a trouvé ni mot de passe, ni clé, ni adres
 
 Par ordre d'intérêt :
 
-1. **Changer le numéro de version à chaque publication** : `index.html` ajoute `?v=20261224` aux adresses des scripts et de la feuille de style, pour qu'un navigateur ne mélange pas anciens et nouveaux fichiers. Remplacer ce numéro partout dans `index.html` quand le code ou les questions changent. Oublié, il ne casse rien : le navigateur peut seulement garder d'anciens fichiers environ dix minutes.
+1. **Changer le numéro de version à chaque publication** : `index.html` ajoute `?v=20261224` aux adresses des scripts et de la feuille de style, pour qu'un navigateur ne mélange pas anciens et nouveaux fichiers. Remplacer ce numéro partout dans `index.html` et dans les pages de `mini-jeux/` quand le code ou les questions changent. Oublié, il ne casse rien : le navigateur peut seulement garder d'anciens fichiers environ dix minutes.
 2. **Tester sous Safari et Firefox**, ordinateur et téléphone. Seul Chrome a été testé, le téléphone par simulation (de 360×640 à 430×932, et 844×390).
 3. **Vérifier l'exactitude** : un sondage par un médecin, puis les questions d'avant la v70. Remplacer aussi les sources génériques par la page exacte.
 4. **Coder la prochaine session des EDN** dans `data/annales.txt`.
 5. **Corriger et varier plutôt qu'ajouter** : sur les objectifs fréquents, environ 4 idées sur 10 sont déjà dans la banque. Écrire des reformulations pour les questions qui n'en ont pas encore, en commençant par les plus tirées.
-6. **Mini-jeux thématiques** (médicaments, biologie, scores, vaccins, ECG) : le plan est prêt, six choix de l'auteur sont attendus en fin de document.
+6. **Mini-jeux thématiques** : les vaccins sont faits (25 décembre 2026), les médicaments par classe viennent ensuite (choix de l'auteur).
 7. **Synchroniser la progression entre appareils** : aujourd'hui, Exporter puis Importer.

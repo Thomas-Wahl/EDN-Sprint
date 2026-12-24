@@ -1241,51 +1241,6 @@ button:disabled {
 
 /* The launch overlay and the fixed response dock keep the track in place. */
 
-/* Écran de départ et écran de pause (src/pause.js). Les mini-jeux reprennent ce
-   bloc tel quel, jusqu'à la ligne « fin ». */
-
-.launch-overlay {
-  position: absolute;
-  inset: 0;
-  z-index: 20;
-  display: grid;
-  place-content: center;
-  justify-items: center;
-  gap: 0.7rem;
-  overflow: auto;
-  background: #080d1cd9;
-  backdrop-filter: blur(3px);
-  color: #f2f6ff;
-}
-
-.launch-overlay[hidden] {
-  display: none;
-}
-
-.play-disc {
-  display: grid;
-  place-items: center;
-  width: 76px;
-  height: 76px;
-  padding: 0;
-  border-radius: 50%;
-  background: #d7f8ff;
-  color: #10293e;
-  border: 2px solid #fff;
-  box-shadow: 0 0 28px #7cd5ff55;
-}
-
-.play-disc:hover {
-  background: #fff;
-}
-
-.play-disc svg {
-  width: 30px;
-  fill: currentColor;
-}
-
-/* fin */
-
 /* En pause, le panneau de réponse redescend s'il cache plus que les 200 px dont
    l'écran de pause a besoin (--pause-room est posé par game.js). */
 .arena[data-paused] .answer-slot .answer-dock,
@@ -3345,6 +3300,22 @@ button:disabled {
 .launch-hint {
   color: #c7d0e3;
   opacity: 0.8;
+}
+
+.launch-links {
+  display: flex;
+  gap: 6px;
+}
+
+.launch-links a {
+  display: inline-grid;
+  place-items: center;
+  padding: 8px 12px;
+  border: 1px solid #62718f;
+  border-radius: 9px;
+  background: #28344f;
+  color: inherit;
+  text-decoration: none;
 }
 
 /* Grade d’une matière : annonce compacte, avec son pictogramme et sa couleur */

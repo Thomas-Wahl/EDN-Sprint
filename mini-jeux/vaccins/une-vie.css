@@ -1,0 +1,439 @@
+.dock {
+  margin-top: 12px;
+  padding: 12px;
+  background: #0e1527;
+  border: 1px solid #344362;
+  border-radius: 12px;
+}
+.tete {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 40px;
+  margin-bottom: 8px;
+}
+#dit {
+  flex: 1;
+  color: var(--accent);
+  font-weight: 700;
+  line-height: 1.25;
+}
+#dit.non {
+  color: #ff9b91;
+}
+#dit.moyen {
+  color: #ffe1a1;
+}
+#passer {
+  white-space: nowrap;
+}
+.choix-grille {
+  display: grid;
+  grid-template-columns: repeat(var(--n, 6), minmax(0, 1fr));
+  gap: 8px;
+}
+.flacon {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+  padding: 9px 10px;
+  border-radius: 10px;
+  border: 1px solid #8292af66;
+  background: #121c32;
+  color: #e3eaf7;
+  font-size: 15px;
+  line-height: 1.2;
+  text-align: left;
+  transition:
+    border-color 0.12s,
+    background 0.12s,
+    transform 0.12s;
+}
+.flacon:hover {
+  border-color: var(--c);
+  transform: translateY(-1px);
+}
+.flacon svg {
+  width: 24px;
+  fill: none;
+  stroke: var(--c);
+  stroke-width: 1.8;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+.flacon svg .plein {
+  fill: var(--c);
+  stroke: none;
+  opacity: 0.55;
+}
+.flacon kbd {
+  position: absolute;
+  right: 8px;
+  top: 9px;
+  min-width: 1.7em;
+  padding: 1px 4px;
+  border: 1px solid #8292af55;
+  border-radius: 5px;
+  color: #8f9cb6;
+  font: 12px system-ui;
+  text-align: center;
+}
+.flacon.aide {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 16%, #121c32);
+  animation: appel 0.47s ease-in-out infinite alternate;
+}
+.flacon.parti {
+  border-color: #8ff0b2;
+  background: #173a2a;
+  color: #e6fff0;
+}
+.flacon.parti span::before {
+  content: '✓ ';
+  color: #8ff0b2;
+  font-weight: 800;
+}
+.flacon.rate span::before {
+  content: '✗ ';
+  color: #ff9b91;
+  font-weight: 800;
+}
+.flacon.neutre {
+  border: 1px dashed #ffe1a1;
+  background: #2a2820;
+  color: #fff2c2;
+}
+.flacon.rate {
+  border-color: #ff9b91;
+  background: #3a1a1f;
+  animation: non 0.3s;
+}
+@keyframes appel {
+  to {
+    box-shadow: 0 0 14px var(--accent);
+  }
+}
+@keyframes non {
+  25% {
+    transform: translateX(-7px);
+  }
+  75% {
+    transform: translateX(7px);
+  }
+}
+.launch-overlay p {
+  margin: 0;
+  max-width: 36em;
+  line-height: 1.45;
+}
+.niveaux {
+  display: flex;
+  gap: 6px;
+}
+.niveaux button {
+  display: grid;
+  gap: 1px;
+  min-width: 9em;
+}
+.niveaux button[aria-pressed='true'] {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 16%, #121c32);
+}
+.niveaux small {
+  font-size: 12px;
+}
+#bilan {
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+  overflow: auto;
+  display: flex;
+  flex-direction: column;
+  padding: clamp(13px, 2.2vw, 25px);
+  border-radius: 14px;
+  background: #1b2335;
+}
+#bilan > * {
+  width: min(100%, 760px);
+  margin-inline: auto;
+}
+#bilan > :first-child {
+  margin-top: auto;
+}
+#bilan > :last-child {
+  margin-bottom: auto;
+}
+h2 {
+  margin: 0;
+  font-size: clamp(26px, 4.4vw, 44px);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  text-shadow: 0 0 24px var(--accent);
+}
+#texte {
+  margin-block: 8px 0;
+  line-height: 1.5;
+  color: #dfe6f5;
+}
+#carnet {
+  border-collapse: collapse;
+  margin-top: 14px;
+  table-layout: fixed;
+  font-size: 15px;
+}
+#carnet th {
+  padding: 5px 0;
+  text-align: center;
+  font-weight: 600;
+  color: #bcc6db;
+}
+#carnet tbody th {
+  text-align: left;
+  color: #f2f5fb;
+  padding-right: 10px;
+}
+#carnet th:first-child {
+  width: 27%;
+  text-align: left;
+}
+#carnet td {
+  height: 38px;
+  border-top: 1px solid #35425c;
+  text-align: center;
+  padding: 0;
+}
+#carnet tbody th {
+  border-top: 1px solid #35425c;
+}
+.t {
+  display: inline-grid;
+  place-items: center;
+  width: 27px;
+  height: 27px;
+  border-radius: 50%;
+  background: var(--c);
+  color: #0e1527;
+  font-weight: 800;
+  font-size: 15px;
+  line-height: 1;
+}
+.t.manque {
+  background: none;
+  border: 2px dashed #ff9b91;
+  color: #ff9b91;
+}
+.t.trop {
+  background: none;
+  color: #ff9b91;
+  font-size: 21px;
+}
+.t.neutre {
+  background: none;
+  color: #ffe1a1;
+  font-size: 21px;
+}
+#cle {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  margin-top: 8px;
+  font-size: 14px;
+  color: #bcc6db;
+}
+#cle .t {
+  width: 18px;
+  height: 18px;
+  font-size: 11px;
+  vertical-align: -3px;
+}
+.suite {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+@media (max-width: 900px) {
+  .huit .flacon {
+    font-size: 12px;
+    padding-inline: 5px;
+  }
+}
+@media (max-width: 700px) {
+  main {
+    padding: 8px 0;
+  }
+  .arena {
+    padding: 10px;
+  }
+  .badge span {
+    display: none;
+  }
+  .badge {
+    top: 8px;
+    left: 8px;
+  }
+  .badge svg {
+    width: 34px;
+  }
+  .metrics {
+    top: 8px;
+    right: 8px;
+    gap: 4px;
+  }
+  .metric {
+    min-width: 0;
+    padding: 4px 7px;
+  }
+  .metric small {
+    font-size: 11px;
+  }
+  .metric b {
+    font-size: 14px;
+  }
+  .dock {
+    margin-top: 8px;
+    padding: 9px;
+  }
+  .tete {
+    height: 58px;
+    margin-bottom: 6px;
+  }
+  #dit {
+    font-size: 15px;
+  }
+  #bravo {
+    left: 50%;
+    top: auto;
+    bottom: 4px;
+    font-size: 16px;
+  }
+  .choix-grille {
+    grid-template-columns: repeat(var(--m, 3), minmax(0, 1fr));
+    gap: 6px;
+  }
+  .flacon {
+    font-size: 13px;
+    padding: 7px 7px;
+    gap: 3px;
+  }
+  .flacon.parti span::before,
+  .flacon.rate span::before {
+    position: absolute;
+    right: 8px;
+    top: 8px;
+    font-size: 17px;
+  }
+  .huit .flacon {
+    font-size: 11.5px;
+    letter-spacing: -0.03em;
+    padding-inline: 4px;
+  }
+  .flacon kbd {
+    display: none;
+  }
+  #carnet {
+    font-size: 13px;
+  }
+  .t {
+    width: 23px;
+    height: 23px;
+    font-size: 13px;
+  }
+}
+@media (max-height: 560px) {
+  main {
+    padding: 4px 0;
+  }
+  .game-header {
+    display: none;
+  }
+  .arena {
+    margin-top: 0;
+    padding: 6px 10px;
+  }
+  #type {
+    display: none;
+  }
+  .outils {
+    min-height: 0;
+    position: absolute;
+    right: 18px;
+    top: 20px;
+    z-index: 4;
+  }
+  .icon-control {
+    width: 34px;
+    height: 34px;
+    padding: 6px;
+  }
+  .metrics {
+    right: 148px;
+  }
+  progress {
+    margin: 2px 0 5px;
+  }
+  .dock {
+    margin-top: 5px;
+    padding: 6px 8px;
+  }
+  .tete {
+    height: auto;
+    min-height: 36px;
+    margin-bottom: 4px;
+  }
+  #passer {
+    padding-block: 5px;
+  }
+  .choix-grille {
+    grid-template-columns: repeat(var(--n, 6), minmax(0, 1fr));
+  }
+  #bravo {
+    left: 43%;
+    top: 24%;
+    bottom: auto;
+  }
+  .flacon {
+    flex-direction: row;
+    align-items: center;
+    font-size: 12px;
+    padding: 6px;
+  }
+  .flacon svg {
+    width: 14px;
+    flex: none;
+  }
+  .flacon kbd {
+    display: none;
+  }
+  .huit .flacon {
+    font-size: 11.5px;
+  }
+  .huit .flacon svg {
+    display: none;
+  }
+  .play-disc {
+    width: 54px;
+    height: 54px;
+  }
+  .launch-overlay {
+    gap: 0.4rem;
+    font-size: 14px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .flacon,
+  .flacon.aide,
+  .flacon.rate {
+    animation: none;
+    transition: none;
+  }
+  .flacon.aide {
+    box-shadow: 0 0 12px var(--accent);
+  }
+  #bravo.vu {
+    animation-timing-function: steps(1);
+  }
+}

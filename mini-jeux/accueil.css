@@ -1,0 +1,214 @@
+/* Écran « Mini-jeux » : un thème par bloc, une carte par jeu. */
+.game-header {
+  align-items: center;
+}
+
+.game-header .bouton {
+  margin-left: auto;
+}
+
+.arena {
+  overflow: auto;
+}
+
+.theme {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 0 12px;
+  margin-top: auto;
+}
+
+.theme svg {
+  grid-row: 1 / 3;
+  width: 52px;
+  padding: 8px;
+  border: 1px solid;
+  border-radius: 10px;
+  background: #090f22;
+  color: var(--accent);
+  filter: drop-shadow(0 0 8px var(--accent));
+}
+
+.theme svg,
+.carte svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.65;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+h2 {
+  margin: 0;
+  font-size: clamp(24px, 3.4vw, 34px);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.theme p {
+  margin: 0;
+  color: #bcc6db;
+}
+
+.cartes {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-block: 18px auto;
+}
+
+.carte {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px 12px 14px;
+  border: 1px solid #35425c;
+  border-radius: 14px;
+  background: #0e1527;
+  color: #d2daea;
+  line-height: 1.4;
+  text-decoration: none;
+  transition:
+    border-color 0.15s,
+    transform 0.15s;
+}
+
+.carte:hover,
+.carte:focus-visible {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+}
+
+.carte strong {
+  color: #f2f5fb;
+  font-size: 20px;
+  line-height: 1.2;
+}
+
+.carte svg {
+  width: 100%;
+  border: 1px solid hsl(var(--subject-hue) 46% 30%);
+  border-radius: 9px;
+  background: linear-gradient(hsl(87 53% 16%), hsl(87 45% 8%) 80%, hsl(87 50% 13%));
+  color: var(--accent);
+}
+
+.carte svg .sol {
+  stroke-width: 1;
+  opacity: 0.35;
+}
+
+.carte svg .porte {
+  opacity: 0.6;
+}
+
+.carte svg .trait {
+  color: #fff1d2;
+  stroke: #fff1d2;
+  stroke-width: 2.4;
+}
+
+.carte svg .lueur {
+  stroke-width: 3;
+  filter: drop-shadow(0 0 5px var(--accent));
+}
+
+.carte svg .cases {
+  fill: #0b1225a6;
+  stroke: #ffffff30;
+  stroke-width: 1;
+}
+
+.bilan {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 5px 8px;
+  margin-top: auto;
+  padding-top: 4px;
+}
+
+.bilan progress {
+  margin: 0;
+}
+
+.bilan small {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+@media (max-width: 760px) {
+  main {
+    padding: 8px 0;
+  }
+
+  .arena {
+    padding: 12px;
+  }
+
+  .cartes {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+    margin-block: 12px auto;
+  }
+
+  .carte {
+    display: grid;
+    grid-template-columns: 34% 1fr;
+    gap: 4px 12px;
+    padding: 10px;
+    font-size: 14.5px;
+  }
+
+  .carte strong {
+    font-size: 18px;
+  }
+
+  .carte svg {
+    grid-row: 1 / 3;
+    align-self: center;
+  }
+
+  .bilan {
+    grid-column: 1 / 3;
+  }
+}
+
+@media (max-height: 560px) and (min-width: 561px) {
+  .theme svg {
+    width: 38px;
+    padding: 5px;
+  }
+
+  .theme p {
+    font-size: 14px;
+  }
+
+  .cartes {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    margin-block: 8px auto;
+  }
+
+  .carte {
+    display: flex;
+    gap: 4px;
+    padding: 8px;
+    font-size: 13px;
+  }
+
+  .carte strong {
+    font-size: 16px;
+  }
+
+  .carte svg {
+    height: 74px;
+    align-self: auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .carte {
+    transition: none;
+  }
+}

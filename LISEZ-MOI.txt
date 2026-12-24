@@ -481,6 +481,7 @@ Organisation du code
   src/formes.js              Formes de révision (rappel, vrai/faux, paire, tri) et mesure Transfert.
   src/reponses.js            Saisie, suggestions et contrôles de réponse.
   src/pause.js               Écran de pause, commun à tous les jeux.
+  mini-jeux/                 Mini-jeux par thème, une page par jeu (vaccins pour commencer).
   src/sauvegarde.js          Lecture, écriture, export et import de la progression.
   src/progression.js         Score, difficulté et mémoire, calculés depuis l’historique.
   src/dashboard.js           Consultation du référentiel et de la couverture.
