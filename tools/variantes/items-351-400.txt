@@ -277,6 +277,7 @@ x Le délire est bien organisé ⇄ Le délire est mal organisé
 ~ Un vieux monsieur délire depuis hier, jamais suivi en psychiatrie : que penser ?
 ~ Premier délire à {75-90} ans : quelle cause d’abord ?
 - Trouble délirant persistant / Dépression masquée
+~ 82 ans, voit des insectes depuis hier, sonde urinaire récente : que suspecter d’abord ?
 
 @ r61-agit-v-glyc
 = Patient agité aux urgences : premier examen au lit à faire ? ⇒ Glycémie capillaire
@@ -304,6 +305,7 @@ x Le délire est bien organisé ⇄ Le délire est mal organisé
 ~ BPCO agité puis endormi : quelle prise de sang ?
 ~ Emphysémateux confus : comment savoir s’il garde le CO₂ ?
 - Hémocultures / Ammoniémie
+~ Astérixis, sueurs, bronchite chronique, propos confus : quel examen immédiat ?
 
 @ r61-agit-w-etio-ag
 = Sujet âgé agité, globe vésical palpable : cause ? ⇒ Rétention aiguë d’urine
@@ -316,6 +318,7 @@ x Le délire est bien organisé ⇄ Le délire est mal organisé
 ~ Ado qui délire depuis hier : quel produit chercher ?
 ~ Quel toxique courant déclenche un délire chez le jeune ?
 - Vitamines / Nicotine
+~ Terminale, yeux rouges, persécuté depuis samedi : quel toxique urinaire chercher ?
 
 @ r61-agit-w-exam
 = Premier épisode délirant, examen neurologique normal : imagerie cérébrale ? ⇒ Oui, IRM de préférence
@@ -371,6 +374,7 @@ x Le délire est bien organisé ⇄ Le délire est mal organisé
 ~ BPCO qui s’énerve puis s’endort : que se passe-t-il ?
 ~ Trop de CO₂ chez un BPCO : quel tableau cérébral ?
 - Delirium tremens / Infarctus cérébral
+~ Oxygène à 6 L/min chez un BPCO, il s’endort en parlant : quel diagnostic ?
 
 @ r61-agit-y-de1
 = Causes psychiatriques d’un syndrome délirant aigu ? ⇒ Bouffée délirante aiguë ; Épisode maniaque ; Dépression avec caractéristiques psychotiques ; Psychose du post-partum
@@ -554,6 +558,7 @@ x Le délire est bien organisé ⇄ Le délire est mal organisé
 ~ Comment nomme-t-on un sens faux donné à un événement réel ?
 ~ « Le voisin a toussé, c’est un signal contre moi » : quel mécanisme ?
 - Confabulation / Illusion visuelle / Rationalisation
+~ Klaxon dans la rue pris pour un message codé : quel mécanisme délirant ?
 
 @ r61-v70-351-15
 = Premier épisode délirant : quel dépistage urinaire demander ? ⇒ Toxiques
@@ -1101,6 +1106,7 @@ x Un scénario précis rassure ⇄ Un scénario précis inquiète
 ~ Ado suicidant : quelle orientation est recommandée ?
 ~ Première tentative de suicide d’un adolescent : quelle décision ?
 - Suivi téléphonique seul / Ordonnance d’anxiolytique et sortie
+~ 15 ans, comprimés avalés, « ça va mieux » deux heures après : quelle suite ?
 
 @ r61-sui-w-agee-letal
 = Risque suicidaire chez une personne âgée : vrai ou faux ? ⇒ Taux de suicide le plus élevé chez l’homme âgé
@@ -5078,6 +5084,7 @@ x Plus elle est haute, plus c’est grave ⇄ Son taux ne dit pas la gravité
 ~ Mal à l’estomac mais ST surélevé en bas : quel diagnostic ?
 ~ Épigastralgie trompeuse et ST surélevé en DII, DIII, aVF : que se passe-t-il ?
 - Reflux / Péricardite
+~ Nausées, bradycardie, douleur « d’estomac », lipase normale : que montre l’ECG ?
 
 @ r61-panc-v-grav
 = Pancréatite aiguë, SpO2 88 %, créatinine qui monte malgré remplissage. Orientation ? ⇒ Réanimation
@@ -5111,12 +5118,14 @@ x L’IRM ne voit pas les calculs du cholédoque ⇄ La bili-IRM voit les calcul
 ~ Air dans le péritoine et lipase un peu haute : quelle cause ?
 ~ Douleur en coup de poignard, air sous le diaphragme : diagnostic ?
 - Occlusion du grêle / Rupture de rate
+~ Ventre de bois, ibuprofène quotidien, croissant gazeux sous-phrénique : quelle cause ?
 
 @ r61-panc-w-def
 = Pancréatite aiguë : définition ? ⇒ Inflammation aiguë du pancréas
 ~ Que veut dire « pancréatite aiguë » ?
 ~ Pancréatite aiguë : que se passe-t-il dans la glande ?
 - Calcul du canal salivaire / Fibrose définitive de la glande
+~ Enzymes activées trop tôt dans les acini : quelle maladie de la glande ?
 
 @ r61-panc-w-diag-lipase
 = Seuil de lipase affirmant le diagnostic avec une douleur typique ? ⇒ Plus de 3 fois la normale
@@ -5262,6 +5271,7 @@ x L’IRM ne voit pas les calculs du cholédoque ⇄ La bili-IRM voit les calcul
 ~ Quelle proportion évolue vers une nécrose de la glande ?
 ~ Lipase à 15 fois la normale, admis ce soir : quelle probabilité de nécrose ?
 - Environ 2 % / Environ 40 % / Environ 0,1 %
+~ Cent pancréatites aiguës admises : combien feront une nécrose ?
 
 @ r61-v70-358-15
 = Pancréatite aiguë : quel syndrome inflammatoire persistant annonce la sévérité ? ⇒ SRIS au-delà de 48 h
@@ -7218,12 +7228,14 @@ x Une radio normale l’exclut ⇄ La radio est souvent normale
 ~ Coude rouge et gonflé de pus : quelle bactérie ?
 ~ Bourse infectée : quel germe de la peau chercher ?
 - Streptococcus pneumoniae / Clostridium
+~ Carreleur, genou écorché, bourse remplie de pus : quel cocci ?
 
 @ r61-pa-w-burs-urg
 = Bursite olécranienne rouge fébrile : geste diagnostique urgent ? ⇒ Ponction de la bourse
 ~ Bosse chaude du coude et fièvre : que faire pour savoir ?
 ~ Quel geste distingue bursite infectée et goutte ?
 - Échographie cardiaque / Kinésithérapie
+~ Coude chaud, 38,5 °C, cristaux ou bactéries : quel geste tranche ?
 
 @ r61-pa-w-chev-img
 = Entorse de cheville : critère d’Ottawa imposant une radiographie ? ⇒ Appui impossible 4 pas
@@ -7435,12 +7447,14 @@ x Le patient dort bien ⇄ La douleur empêche de dormir
 ~ Quel antibiotique oral donner devant une bourse infectée de l’olécrane ?
 ~ Coude rouge, liquide trouble ponctionné, cocci à Gram positif : que prescrire ?
 - Nitrofurantoïne / Colistine / Fosfomycine
+~ Bourse du coude infectée à staphylocoque sensible, pas de sepsis : quels comprimés ?
 
 @ r61-v70-361-18
 = Bursite prérotulienne : quel métier typique ? ⇒ Carreleur
 ~ Quel travailleur à genoux développe une bourse gonflée devant la rotule ?
 ~ Tuméfaction molle devant le genou, travail au sol : quel métier exerce-t-il ?
 - Comptable / Dentiste / Caissier
+~ Genou de la « bonne sœur » : quel artisan en souffre aussi ?
 
 @ r61-v70-361-19
 = Rupture de la coiffe : quel examen avant la chirurgie ? ⇒ IRM ou arthroscanner
@@ -7642,6 +7656,7 @@ x Une plaque dispense l’os de consolider ⇄ L’os doit consolider malgré la
 ~ Hanche usée changée par un implant : quel mot ?
 ~ Comment appelle-t-on l’implant qui remplace une articulation ?
 - Attelle / Greffe de cartilage
+~ Cotyle et tige fémorale posés au bloc : comment nommer ce matériel ?
 
 @ r61-prot-v-lux
 = Complications urgentes d’une prothèse : vrai ou faux ? ⇒ Luxation, infection, ponction avant antibiotique
@@ -7661,6 +7676,7 @@ x Une plaque dispense l’os de consolider ⇄ L’os doit consolider malgré la
 ~ Plaque et vis sur un os cassé : que veut dire ostéosynthèse ?
 ~ Que fait-on quand on réalise une ostéosynthèse ?
 - Ablation d’un os malade / Allongement d’un membre
+~ Clou centromédullaire dans un tibia cassé : quel but a l’ostéosynthèse ?
 
 @ r61-prot-w-ost1
 = Ostéosynthèse de jambe, douleur croissante à l’étirement passif : diagnostic ? ⇒ Syndrome des loges
@@ -8251,6 +8267,7 @@ x On attend une semaine pour opérer ⇄ On opère si possible dans les 48 heure
 ~ Quelle fracture du poignet naît d’une réception en flexion ?
 ~ Cycliste tombé poignet fléchi, bascule palmaire : quelle fracture ?
 - Galeazzi / Scaphoïde / Boxeur
+~ Pouteau-Colles inversée : quel éponyme porte-t-elle ?
 
 @ r61-v70-363-09
 = Plissement de la corticale du radius chez un enfant : quelle fracture ? ⇒ En motte de beurre
@@ -8410,6 +8427,7 @@ x On attend une semaine pour opérer ⇄ On opère si possible dans les 48 heure
 ~ Pourquoi l’os de l’enfant plie-t-il sans se séparer ?
 ~ Fracture en motte de beurre : quelle enveloppe tient l’os ?
 - Cartilage absent / Ligaments trop lâches
+~ Bois vert, fracture incomplète à six ans : quelle membrane solide maintient l’os ?
 
 @ r61-frenf-f3-mal1
 = Fractures de l’enfant évocatrices de maltraitance ? ⇒ Fractures de côtes postérieures ; Fracture métaphysaire en anse de seau ; Fractures d’âges différents

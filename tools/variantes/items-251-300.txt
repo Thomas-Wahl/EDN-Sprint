@@ -963,12 +963,14 @@ x Il ne récidive pas aux grossesses suivantes ⇄ Il récidive souvent aux gros
 ~ Dans quel délai après l’accouchement dépister un diabète ?
 ~ Accouchée hier, insuline arrêtée : quand prévoir le contrôle glycémique ?
 - 1 semaine / 3 jours / 24 mois
+~ Glycémies redevenues normales à la maternité : quand boire de nouveau 75 g de glucose ?
 
 @ r61-v70-255-10
 = Diabète gestationnel : quelle complication mécanique de l’accouchement ? ⇒ Dystocie des épaules
 ~ Quel blocage redouter avec un gros bébé ?
 ~ Poids estimé à 4 400 g, tête sortie, ne progresse plus : quelle complication ?
 - Placenta accreta / Embolie amniotique / Présentation du siège
+~ Macrosome, signe de la tortue après la sortie de la tête : quel accident ?
 
 @ r61-v70-255-11
 = Quelle hormone du placenta rend la mère insulinorésistante ? ⇒ HPL (lactogène)
@@ -2221,6 +2223,7 @@ x Le risque infectieux est nul sans corticoïdes ⇄ Le risque infectieux existe
 ~ Quel changement lipidique accompagne la fuite d’albumine ?
 ~ Œdèmes, albumine à 17, bilan lipidique demandé : quel résultat attendre ?
 - Il diminue / Seul le HDL monte / Il devient indosable
+~ Foie stimulé par la chute d’albumine : comment évolue le LDL ?
 
 @ r61-v70-259-22
 = Œdèmes néphrotiques : quel aspect au doigt ? ⇒ Mous, prenant le godet
@@ -2467,6 +2470,7 @@ x Un anticoagulant suffit à expliquer une hématurie ⇄ Sous anticoagulant, on
 ~ Que veut dire « hématurie » ?
 ~ Comment définir une hématurie en quelques mots ?
 - Présence de protéines dans l’urine / Hémoglobine libre dans l’urine
+~ Plus de dix hématies par microlitre au sédiment : que cela signifie-t-il ?
 
 @ r61-hemu-w-micro
 = Hématurie microscopique : seuil au culot urinaire ? ⇒ > 10 hématies/mm³
@@ -2574,6 +2578,7 @@ x Un anticoagulant suffit à expliquer une hématurie ⇄ Sous anticoagulant, on
 ~ Quel complément vitaminique rend faussement négative la recherche d’hématurie ?
 ~ Urines rosées, case « sang » négative, compléments anti-fatigue : quelle vitamine ?
 - Vitamine A / Vitamine E
+~ Bandelette muette malgré des hématies au microscope, gélules d’acérola : quelle vitamine ?
 
 @ r61-v70-260-12
 = Caillots vésicaux : quel liquide de lavage utiliser ? ⇒ Sérum physiologique
@@ -3001,6 +3006,7 @@ x Un anticoagulant suffit à expliquer une hématurie ⇄ Sous anticoagulant, on
 ~ Quand l’hypertension apparaît-elle dans une néphropathie interstitielle chronique ?
 ~ Glomérule ou interstitium : quand la tension monte-t-elle dans l’atteinte interstitielle ?
 - Jamais, même au stade terminal / Dès l’enfance
+~ Interstitium malade depuis des années, tension encore normale : que dire de l’HTA ?
 
 @ r61-nic-w-leuco
 = NIC : anomalie du sédiment urinaire typique ? ⇒ Leucocyturie aseptique
@@ -3014,6 +3020,7 @@ x Un anticoagulant suffit à expliquer une hématurie ⇄ Sous anticoagulant, on
 ~ Rein qui ne concentre plus les urines : que remarque le patient ?
 ~ Quel symptôme urinaire trahit une néphropathie interstitielle chronique ?
 - Brûlures mictionnelles / Anurie
+~ Se lève trois fois la nuit, urines très claires, reins bosselés : quel symptôme ?
 
 @ r61-nic-w-prot
 = Protéinurie d’une NIC : caractéristiques habituelles ? ⇒ Faible, de bas poids moléculaire
@@ -3083,6 +3090,7 @@ x Un anticoagulant suffit à expliquer une hématurie ⇄ Sous anticoagulant, on
 ~ Quel thymorégulateur abîme les tubules rénaux ?
 ~ Bipolaire traité depuis 20 ans, DFG en baisse : quel traitement en cause ?
 - Diazépam / Quétiapine / Olanzapine
+~ Diabète insipide néphrogénique et microkystes rénaux : quel psychotrope ?
 
 @ r61-v70-262-05
 = Néphropathie des Balkans et tumeurs urothéliales : quelle toxine ? ⇒ Acide aristolochique
@@ -3179,6 +3187,7 @@ x Un anticoagulant suffit à expliquer une hématurie ⇄ Sous anticoagulant, on
 ~ Quelle voie immunitaire est déréglée dans le SHU atypique ?
 ~ Schizocytes, créatinine à 600, ADAMTS13 normal : quel dérèglement ?
 - Carence en B12 / Excès d’histamine / Défaut de vitamine K
+~ Éculizumab efficace dans un SHU sans diarrhée : qu’est-ce qui le provoque ?
 
 @ r61-v70-263-02
 = Artère rénale en collier de perles : quelle maladie ? ⇒ Dysplasie fibromusculaire
@@ -5645,6 +5654,7 @@ x Le danger survient dans la première heure ⇄ Les signes apparaissent après 
 ~ Il a bu un liquide de radiateur : quel toxique ?
 ~ Cristaux d’oxalate et acidose profonde : quel poison ?
 - Monoxyde de carbone / Digoxine
+~ Bidon d’antigel vide, reins bloqués, fomépizole demandé : quel produit ?
 
 @ r61-el-y-gr1
 = Conséquences d’une acidose sévère : vrai ou faux ? ⇒ Vrai
@@ -6081,6 +6091,7 @@ x L’ECG est inutile ⇄ L’ECG est fait même sans symptôme
 ~ Quel anticoagulant peut provoquer une hyperkaliémie ?
 ~ Diabétique alité, injections préventives depuis 5 jours, K⁺ 5,9 : quel médicament ?
 - Clopidogrel / Warfarine / Eptifibatide
+~ Aldostérone freinée par des piqûres sous-cutanées : quel anticoagulant ?
 
 @ r61-v70-267-30
 = Hyperkaliémie menaçante : quel traitement transfère via les récepteurs bêta-2 ? ⇒ Salbutamol
@@ -6205,6 +6216,7 @@ x L’ECG est inutile ⇄ L’ECG est fait même sans symptôme
 ~ Quel paramètre exige une ponction artérielle ?
 ~ Acidocétose, prélèvement veineux fait : quelle mesure ne pas lire ?
 - Lactates / Glycémie / Hémoglobine
+~ Tube veineux au lieu d’artériel : quel résultat jeter ?
 
 @ r61-v70-267-48
 = Alcalose métabolique : quelle réponse respiratoire ? ⇒ Hypoventilation
@@ -6438,6 +6450,7 @@ x L’ECG est inutile ⇄ L’ECG est fait même sans symptôme
 ~ Quel délai d’action a ce traitement du potassium ?
 ~ Kaliémie à 7,1, perfusion lancée : quand attendre son effet ?
 - 12 heures / 2 jours / 4 heures
+~ Kaliémie menaçante, insuline et glucose en cours : combien de temps avant l’effet ?
 
 @ r61-v70-267-82
 = Vieillard dément, natrémie à 158 : quelle cause la plus fréquente ? ⇒ Manque d’accès à l’eau
@@ -6779,12 +6792,14 @@ x Le QT s’allonge ⇄ Le QT se raccourcit
 ~ Calcium haut confirmé : quelle hormone doser d’abord ?
 ~ Quel dosage sépare hyperparathyroïdie et cancer ?
 - Calcitonine / Prolactine
+~ Calcémie à 2,85 deux fois de suite, patient en forme : que doser ensuite ?
 
 @ r61-hca-w-ex2
 = Hypercalcémie à PTH basse : examen orientant vers un myélome ? ⇒ Électrophorèse des protéines sériques
 ~ Calcium haut, PTH effondrée, anémie : quel examen des protéines ?
 ~ Quel examen sanguin cherche un pic monoclonal ?
 - Haptoglobine / Ferritine
+~ Lombalgies, calcium à 3,1, Hb à 9 : quel examen du sérum ?
 
 @ r61-hca-w-id1
 = Hypercalcémie : seuil de calcémie totale ? ⇒ > 2,60 mmol/L
@@ -7017,6 +7032,7 @@ x La vitamine D est utile ⇄ La vitamine D est arrêtée
 ~ Quel gène est muté dans l’hypercalcémie familiale bénigne ?
 ~ Père et fils hypercalcémiques, calciurie effondrée : quelle mutation chercher ?
 - HFE / PKD1 / COL1A1
+~ Récepteur sensible au calcium inactivé : quel gène séquencer ?
 
 @ r61-v70-268-16
 = Quelle hormone fait monter le calcium en réabsorbant l’os et au tubule ? ⇒ PTH
@@ -8367,6 +8383,7 @@ x Un bébé trop calme a rarement mal ⇄ Un bébé trop calme peut avoir très 
 ~ Quel tissu remplace le muscle au fond d’un ulcère ancien ?
 ~ Pièce opératoire : cratère, muscle interrompu : quel tissu à sa place ?
 - Os / Amylose / Tissu lymphoïde
+~ Cratère gastrique de dix ans : quel tissu cicatriciel a remplacé le muscle ?
 
 @ r61-v70-272-06
 = Biopsies d’H. pylori : combien de temps arrêter l’IPP avant ? ⇒ 2 semaines
@@ -8380,12 +8397,14 @@ x Un bébé trop calme a rarement mal ⇄ Un bébé trop calme peut avoir très 
 ~ Quelle suite donner à un ulcère sans stigmate de saignement ?
 ~ Endoscopie : cratère fibrineux net, hémoglobine stable : quelle décision ?
 - Embolisation / Chirurgie / Jeûne de cinq jours
+~ Forrest III, constantes normales, patient à jeun : que décider ?
 
 @ r61-v70-272-08
 = Ulcère : quelle couche est atteinte au-delà de la muqueuse ? ⇒ Musculeuse
 ~ Jusqu’à quelle couche creuse un ulcère chronique ?
 ~ Compte rendu : cratère profond à fond fibreux : quelle couche est touchée ?
 - Péritoine pariétal / Adventice / Hypoderme
+~ Muqueuse, sous-muqueuse, puis quelle tunique est entamée par l’ulcère vrai ?
 
 @ r61-v70-272-09
 = Ulcère gastroduodénal sous AINS indispensable : quelle association ? ⇒ Coxib et IPP
@@ -8919,6 +8938,7 @@ x La doxylamine est interdite pendant la grossesse ⇄ La doxylamine est possibl
 ~ Quel signe à deux mains distingue un gros rein d’une grosse rate ?
 ~ Masse du flanc gauche, ressentie par la main du dos : quel signe ?
 - Matité superficielle / Souffle de Durozier / Transillumination
+~ Main postérieure qui renvoie la masse vers l’avant : quel signe rénal ?
 
 @ r61-v70-275-05
 = Suspicion d’hémolyse auto-immune : quel test direct ? ⇒ Coombs
@@ -9322,6 +9342,7 @@ x La doxylamine est interdite pendant la grossesse ⇄ La doxylamine est possibl
 ~ Quel germe infecte le plus souvent la bile ?
 ~ Frissons, ictère, bacille à Gram négatif au flacon : quel germe probable ?
 - Legionella / Acinetobacter / Méningocoque
+~ Hémocultures d’une angiocholite lithiasique : quelle entérobactérie attendre ?
 
 @ r61-v70-277-12
 = Cholécystectomie : quelle complication redoutée du geste ? ⇒ Plaie de la voie principale
@@ -9799,6 +9820,7 @@ x La bilirubine en cause est surtout conjuguée ⇄ La bilirubine en cause est s
 = Ictère néonatal : ordonner la démarche diagnostique ? ⇒ Bilirubine transcutanée, sanguine, conjuguée, causes
 ~ Bébé jaune : que faire, dans l’ordre ?
 ~ Remets en ordre l’exploration d’un nouveau-né jaune.
+~ Flash cutané, prise de sang, courbe : dans quel ordre explorer un bébé jaune ?
 
 @ r61-ict-v2-nn-ttt
 = Photothérapie de l’ictère néonatal : vrai ou faux ? ⇒ Lumière bleue, seuils selon l’âge en heures
@@ -9951,12 +9973,14 @@ x L’œil suffit pour juger la gravité ⇄ L’œil ne suffit pas : on mesure
 ~ Bébé jaune avant 24 heures de vie : que doser d’urgence ?
 ~ Nouveau-né jaune dès le premier jour : quel dosage guide le traitement ?
 - Glycémie seule / Dépistage de la mucoviscidose
+~ Incompatibilité ABO, bébé doré à douze heures : quel dosage immédiat ?
 
 @ r61-ict-w-nn-selles
 = Ictère à 3 semaines de vie : examen clé pour l’orientation ? ⇒ Bilirubine conjuguée
 ~ Bébé jaune depuis 3 semaines : quelle fraction doser ?
 ~ Ictère prolongé : quel dosage distingue lait maternel et obstacle biliaire ?
 - Vitamine D / Lactates
+~ Selles mastic à J20, foie ferme : quelle fraction doser sans attendre ?
 
 @ r61-ict-w-nn-seuil
 = Ictère du nouveau-né : proportion de nouveau-nés à terme concernés ? ⇒ Environ 60 %
@@ -10006,6 +10030,7 @@ x L’œil suffit pour juger la gravité ⇄ L’œil ne suffit pas : on mesure
 ~ TP à 50 % et facteur V normal chez un patient jaune : quelle cause ?
 ~ Cholestase : pourquoi le TP baisse-t-il alors que le facteur V est normal ?
 - Déficit en fibrinogène / Hépatite fulminante
+~ Lithiase enclavée depuis un mois, TP qui remonte après injection : que manquait-il ?
 
 @ r61-ict-w-vbp
 = Ictère, anémie ferriprive, saignement occulte, petite masse de la papille : diagnostic ? ⇒ Ampullome vatérien
@@ -10515,6 +10540,7 @@ x Un calcul de la vésicule en est la cause habituelle ⇄ Un calcul de la vési
 ~ Quel examen microbiologique cible la bactériémie biliaire ?
 ~ Frissons à 39,8 °C, jaune depuis hier : que prélever d’abord ?
 - Prélèvement de gorge / Frottis vaginal / Écouvillon nasal
+~ Triade de Charcot aux urgences : quel prélèvement sanguin avant la perfusion ?
 
 @ r61-v70-278-59
 = Ictère nu de l’adulte : quel scanner cherche une tumeur du pancréas ? ⇒ Triphasique injecté
@@ -10598,12 +10624,14 @@ x Un calcul de la vésicule en est la cause habituelle ⇄ Un calcul de la vési
 ~ Quel cancer siège à la convergence biliaire ?
 ~ Ictère, prurit, cholédoque fin, canaux du foie larges : quelle tumeur ?
 - Lymphome / Gastrinome / Hépatoblastome
+~ Convergence envahie, vésicule plate, voie basse normale : quel éponyme ?
 
 @ r61-v70-278-71
 = Ictère obstructif : quelle grosse vésicule oriente vers le pancréas ? ⇒ Palpable et indolore
 ~ Quel aspect de la vésicule à l’examen évoque un cancer ?
 ~ Jaune depuis dix jours, −8 kg, masse lisse sous-costale : quelle vésicule ?
 - Absente à l’échographie / Fistulisée / Scléroatrophique
+~ Loi de Courvoisier-Terrier : comment est la vésicule sous les doigts ?
 
 @ r61-v70-278-72
 = Cholangite sclérosante primitive : quel examen digestif systématique ? ⇒ Coloscopie
@@ -10617,12 +10645,14 @@ x Un calcul de la vésicule en est la cause habituelle ⇄ Un calcul de la vési
 ~ Quel calibre reste acceptable avant de parler de dilatation ?
 ~ Jaune, voie biliaire principale mesurée à 12 mm : quelle est la limite ?
 - ≈ 3 cm / ≈ 10 mm / ≈ 20 mm
+~ Compte rendu d’échographie, voie principale fine : jusqu’à quel calibre est-ce normal ?
 
 @ r61-v70-278-74
 = Échographie d’un ictère : quelle condition de préparation ? ⇒ À jeun
 ~ Que demander au patient avant cet examen de la vésicule ?
 ~ Rendez-vous demain à 9 h pour yeux jaunes : quelle consigne ?
 - Boire deux litres de lait / Marcher une heure / Prendre un laxatif
+~ Vésicule contractée après un café au lait : quelle règle n’a-t-il pas suivie ?
 
 @ r61-v70-278-75
 = Syndrome de Gilbert : quel anticancéreux est plus toxique ? ⇒ Irinotécan
@@ -11610,6 +11640,7 @@ x Les reins sont petits à l’échographie ⇄ Les reins sont normaux à l’é
 ~ Quelle anomalie de la numération révèle souvent une hypertension portale ?
 ~ Buveur sans plainte, NFS de routine anormale : quelle lignée est basse ?
 - Agranulocytose / Éosinopénie / Monocytopénie
+~ Rate un peu grosse, bilan de médecine du travail : quelle anomalie de l’hémogramme ?
 
 @ r61-v70-279-43
 = Cirrhose, emphysème des bases, père atteint aussi : quel déficit chercher ? ⇒ Alpha-1-antitrypsine
@@ -11884,6 +11915,7 @@ x Une petite ascite se voit à l’œil nu ⇄ Une petite ascite ne se voit qu�
 ~ Ascite à faible gradient avec cellules anormales, foie normal : quelle cause ?
 ~ Femme avec ascite, cirrhose exclue et gradient bas : que suspecter ?
 - Syndrome de Budd-Chiari / Péricardite constrictive
+~ Ascite riche en protéines, CA 125 élevé, épiploon épaissi : quelle cause ?
 
 @ r61-asci-v-def
 = Définition et examen d’une ascite : vrai ou faux ? ⇒ Liquide intrapéritonéal non sanglant
@@ -11912,18 +11944,21 @@ x Le scanner sans injection étudie bien les veines ⇄ Le Doppler étudie bien 
 ~ Ascite et grosses veines du cou : quel organe est en cause ?
 ~ Quel diagnostic devant une ascite avec jugulaires gonflées ?
 - Pancréatite chronique / Syndrome néphrotique
+~ Ascite, œdèmes des jambes, veines jugulaires saillantes : quelle origine ?
 
 @ r61-asci-w-cause-cyto
 = Ascite exsudative avec cellules malignes à la cytologie : cause ? ⇒ Carcinose péritonéale
 ~ Cellules cancéreuses dans une ascite : quel diagnostic ?
 ~ Ascite néoplasique : quelle atteinte du péritoine ?
 - Hypertension portale / Péricardite
+~ Cancer gastrique connu, abdomen distendu, ponction hémorragique : quelle extension ?
 
 @ r61-asci-w-cause-gasa
 = Gradient d’albumine sérum-ascite ≥ 11 g/L : mécanisme ? ⇒ Hypertension portale
 ~ Beaucoup plus d’albumine dans le sang que dans l’ascite : quel mécanisme ?
 ~ Que traduit un gradient d’albumine élevé entre sérum et ascite ?
 - Rupture lymphatique / Infection à BK
+~ Sérum à 32, ascite à 8 g/L d’albumine : quel mécanisme déduire ?
 
 @ r61-asci-w-def-clin
 = Ascite de moyenne abondance : signe de percussion ? ⇒ Matité déclive des flancs
@@ -13133,6 +13168,7 @@ x Le soda dégazé remplace le soluté ⇄ Le soda dégazé ne remplace pas le s
 ~ Quelle est la place de la coproculture classique dans ce cas ?
 ~ Selles liquides au 6e jour de céfotaxime : que penser d’une coproculture classique ?
 - Obligatoire / Indiquée chaque jour / Seul examen utile
+~ Interne qui coche « coproculture » au dixième jour d’hospitalisation : que lui répondre ?
 
 @ r61-v70-286-15
 = TIAC : quel plat est typique de Clostridium perfringens ? ⇒ Viande en sauce réchauffée
@@ -14559,6 +14595,7 @@ x Il touche dix fois plus de femmes que d’hommes ⇄ Il touche un peu plus d�
 ~ Combien de temps sépare l’inhalation d’amiante de la tumeur pleurale ?
 ~ A isolé des tuyaux de 1980 à 1985, pleurésie en 2022 : quelle latence typique ?
 - 2 à 3 ans / 6 mois / 15 mois
+~ Chantier naval à vingt ans, plèvre malade : au bout de combien de temps en moyenne ?
 
 @ r61-v70-290-13
 = Prévention quaternaire : quel but ? ⇒ Éviter la surmédicalisation
@@ -14572,12 +14609,14 @@ x Il touche dix fois plus de femmes que d’hommes ⇄ Il touche un peu plus d�
 ~ Quel mode de vie freine l’élimination du papillomavirus ?
 ~ HPV 16 persistant, veut réduire son risque : quel comportement cesser ?
 - Café / Voyages / Natation
+~ Cofacteur du cancer du col autre que le virus : quelle habitude arrêter ?
 
 @ r61-v70-290-15
 = Dépistage organisé des cancers : quelle population invite-t-on ? ⇒ Risque moyen, sans symptôme
 ~ À qui s’adresse un programme national de dépistage ?
 ~ Rectorragies à 60 ans, a reçu l’invitation au test : pourquoi n’est-ce pas pour lui ?
 - Tout adulte dès 18 ans / Fumeurs seuls / Personnes hospitalisées
+~ Test immunologique envoyé à 50 ans par courrier : quel profil est concerné ?
 
 @ r61-v70-290-16
 = Dépistage : quel biais surreprésente les cancers peu agressifs ? ⇒ Biais de temps d’évolution
@@ -15193,6 +15232,7 @@ x Un bilan sanguin normal élimine un cancer ⇄ Un bilan sanguin normal n’él
 ~ Quelle tumeur désigne ce sigle ?
 ~ Pièce de mastectomie : « pTis N0 » : quelle lésion ?
 - Tumeur kystique / Tumeur interstitielle / Tumeur multiple
+~ Cellules malignes, membrane basale intacte : que veut dire « Tis » ?
 
 @ r61-v70-292-12
 = Hyponatrémie par SIADH : quel cancer du poumon ? ⇒ À petites cellules
@@ -15336,12 +15376,14 @@ x Un bilan sanguin normal élimine un cancer ⇄ Un bilan sanguin normal n’él
 ~ Envoyer une biopsie : qu’écrire pour le pathologiste ?
 ~ Bon d’anatomopathologie : quelle information aide le plus à lire la lame ?
 - Date de la dernière prise de sang / Taille du patient
+~ Bon de laboratoire réduit à « biopsie peau » : que manque-t-il au pathologiste ?
 
 @ r61-acp-w-fiche2
 = Fiche ACP d’une pièce tissulaire : horaire à noter pour les analyses moléculaires ? ⇒ Heure de mise en fixateur
 ~ Biopsie et génétique : quelle heure faut-il noter ?
 ~ Tissu fixé pour l’ADN : quel horaire compte ?
 - Heure d’arrivée à l’hôpital / Heure de la consultation
+~ Ischémie froide à limiter, recherche d’EGFR : quel horaire inscrire ?
 
 @ r61-acp-w-frais
 = Adénopathie suspecte de lymphome : modalité d’envoi de la biopsie ? ⇒ À l’état frais
@@ -16008,6 +16050,7 @@ x L’annonce se fait par courrier ⇄ L’annonce se fait en consultation
 ~ Quel plan organise la surveillance après la fin des cures ?
 ~ Dernière séance de rayons hier : quel document lui donner ?
 - Protocole d’essai / Certificat de guérison / Fiche RCP
+~ Chimiothérapie terminée, « et maintenant ? » : quel plan remettre au malade ?
 
 @ r61-v70-295-16
 = Neutropénie fébrile attendue ≥ 20 % : quelle prévention ? ⇒ G-CSF
@@ -16260,6 +16303,7 @@ x L’annonce se fait par courrier ⇄ L’annonce se fait en consultation
 ~ Agranulocytose due à un médicament : que valent hémoglobine et plaquettes ?
 ~ Un médicament détruit les neutrophiles : comment sont plaquettes et hématies ?
 - Lymphocytes atypiques en excès / Hyperplaquettose
+~ Métamizole, neutrophiles à zéro : que montre le reste de l’hémogramme ?
 
 @ r61-agra-w-pec1
 = Agranulocytose fébrile : délai d’administration de l’antibiothérapie ? ⇒ Dans l’heure
@@ -17112,6 +17156,7 @@ x Un traumatisme récent exclut une tumeur ⇄ Un traumatisme peut faire découv
 ~ Quelle anomalie du cou révèle souvent un carcinome viro-induit de l’oropharynx ?
 ~ Homme de 50 ans, non-fumeur, tuméfaction jugulaire d’aspect liquidien : quel signe est-ce ?
 - Rhinorrhée / Ptosis / Trismus isolé
+~ Cancer d’oropharynx à HPV, gorge peu gênante : qu’est-ce qui amène à consulter ?
 
 @ r61-v70-298-31
 = Photographie : quel aspect distingue la leucoplasie d’un muguet ? ⇒ Ne se détache pas
@@ -17891,6 +17936,7 @@ x Un frottis normal élimine un cancer visible ⇄ Un col suspect se biopsie mê
 ~ Elle saigne après un rapport : à quel cancer penser ?
 ~ Métrorragies provoquées : quelle tumeur chercher au spéculum ?
 - Cancer du rectum / Cancer de la vessie
+~ Condylomes anciens, jamais de frottis, saigne au contact : quel diagnostic redouter ?
 
 @ r61-colu-v-endo
 = Cancer du corps utérin : vrai ou faux ? ⇒ Métrorragies post-ménopausiques, échographie, biopsie
@@ -17911,6 +17957,7 @@ x Il touche surtout la femme de 30 ans ⇄ Il touche surtout la femme ménopaus�
 ~ Comment trouve-t-on le plus souvent un cancer du col au début ?
 ~ Col utérin : par quel moyen découvre-t-on un petit cancer ?
 - Anémie sévère / Phlébite
+~ Lésion microscopique du col chez une femme sans symptôme : comment l’a-t-on trouvée ?
 
 @ r61-colu-w-endo-clin
 = Cancer de l’endomètre suspecté : examen de preuve ? ⇒ Biopsie de l’endomètre
@@ -26537,6 +26584,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quelle hernie irradie à la face interne de la cuisse ?
 ~ Femme de 85 ans, 42 kg, occlusion sans cicatrice, orifices libres : quelle hernie ?
 - Hernie de Spiegel / Hernie lombaire / Hernie diaphragmatique
+~ Signe de Howship-Romberg, vieille dame amaigrie : quelle hernie étranglée ?
 
 @ r61-v71-275-06
 = Rate palpée : comment bouge-t-elle à l’inspiration ? ⇒ Elle descend
@@ -28006,6 +28054,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel seuil d’élastométrie évoque une maladie chronique avancée du foie ?
 ~ Ancien buveur, sonde entre les côtes, résultat 22 kPa : quelle limite est dépassée ?
 - 1 kPa / 3 kPa / 75 kPa
+~ Baveno VII et élastographie : quel seuil fait parler de cACLD ?
 
 @ r61-v71-279-24
 = Combien de selles par jour vise-t-on sous lactulose dans la cirrhose ? ⇒ 2 à 3 selles molles
@@ -28094,6 +28143,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel traitement préventif de la phlébite élève parfois la kaliémie ?
 ~ Diabétique alité, injections quotidiennes depuis dix jours, K à 5,9 : quel médicament ?
 - Dabigatran / Ticagrélor / Vitamine K
+~ Kaliémie qui grimpe sous prévention de la thrombose en réanimation : quel produit ?
 
 @ r61-v71-267-29
 = Quel réflexe devant une kaliémie élevée inattendue avec ECG normal ? ⇒ Refaire le prélèvement
@@ -28324,6 +28374,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Que signifie l’abréviation anglaise cACLD ?
 ~ Buveur asymptomatique, élastométrie à 19 kPa : quel terme employer ?
 - Insuffisance hépatique aiguë / Foie cardiaque / Hépatite chronique minime
+~ Pas de biopsie, foie très dur, aucun symptôme : quelle appellation préférer à « cirrhose » ?
 
 @ r61-v71-267-41
 = Quel en-cas riche en potassium déconseiller à un dialysé ? ⇒ Fruits secs
@@ -28357,6 +28408,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ TP bas : quel dosage dit si le foie est vraiment défaillant ?
 ~ Ictère, TP à 45 %, vitamine K non encore injectée : que doser ?
 - Facteur IX / Protéine C / Protéine S
+~ Insuffisance hépatique ou manque de vitamine K : quel dosage départage ?
 
 @ r61-v71-278-18
 = Quelle enzyme monte sous alcool et inducteurs enzymatiques ? ⇒ Gamma-GT
@@ -28391,6 +28443,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel mécanisme fait saigner un patient en cholestase prolongée ?
 ~ Cancer de la tête du pancréas, TP à 50 %, foie sain : quel mécanisme ?
 - CIVD / Hypersplénisme / Anticorps circulant
+~ Sels biliaires absents de l’intestin : quel défaut allonge le TP ?
 
 @ r61-v71-279-35
 = Hépatite B à haut risque de CHC : à quel intervalle échographier le foie ? ⇒ 6 mois

@@ -1977,6 +1977,7 @@ x La chirurgie est le premier geste ⇄ La chirurgie vient en dernier recours
 ~ Cracher 50 mL de sang avec une insuffisance respiratoire chronique : quelle gravité ?
 ~ Faible volume d’hémoptysie sur poumon déjà malade : comment le classer ?
 - Sans conséquence sous 200 mL / Bénigne si stoppée
+~ VEMS à 25 %, demi-verre de sang rouge : quel niveau de gravité ?
 
 @ r61-hemo-w-bilan
 = Hémoptysie : bilan biologique initial ? ⇒ NFS, hémostase, groupe-rhésus
@@ -2015,12 +2016,14 @@ x La chirurgie est le premier geste ⇄ La chirurgie vient en dernier recours
 ~ Quel antécédent aggrave d’emblée une hémoptysie ?
 ~ Hémoptysie : quel terrain rend dangereux même un petit saignement ?
 - Rhinite allergique / Sexe masculin
+~ Deux malades crachent 60 mL de sang : quel terrain fait hospitaliser le premier ?
 
 @ r61-hemo-w-grav2
 = Hémoptysie : risque vital principal ? ⇒ Asphyxie
 ~ De quoi meurt-on lors d’une hémoptysie massive ?
 ~ Hémoptysie abondante : quel mécanisme menace la vie en premier ?
 - Infection du sang / Arythmie par hypokaliémie
+~ Alvéoles noyées de sang, saturation à 78 % : de quoi va-t-il mourir ?
 
 @ r61-hemo-w-hier
 = Hémoptysie grave d’origine bronchique : traitement hémostatique de référence ? ⇒ Embolisation artérielle bronchique
@@ -2178,6 +2181,7 @@ x Le choc hémorragique tue avant l’asphyxie ⇄ L’asphyxie tue avant le cho
 ~ Quel bilan transfusionnel demander devant un saignement bronchique abondant ?
 ~ 300 mL de sang rouge aéré en une heure : quel tube prioritaire ?
 - Bilan lipidique / Vitamine B12 / PSA
+~ Artère bronchique qui saigne, embolisation prévue, Hb à 8 : quel bilan prélever ?
 
 @ r61-v70-205-19
 = Embolisation bronchique échouée, saignement localisé : quel recours ? ⇒ Chirurgie d’exérèse
@@ -2218,6 +2222,7 @@ x Le choc hémorragique tue avant l’asphyxie ⇄ L’asphyxie tue avant le cho
 ~ Quel contenu mobile occupe une ancienne cavité ?
 ~ Tuberculose guérie en 1990, crache du sang, opacité mobile : quel contenu ?
 - Tumeur carcinoïde / Corps étranger / Séquestre osseux
+~ Croissant d’air au-dessus d’une masse ronde du sommet : quelle est cette masse ?
 
 @ r61-v70-205-25
 = Hémoptysie, anémie et infiltrats bilatéraux : quel diagnostic ? ⇒ Hémorragie intra-alvéolaire
@@ -3388,6 +3393,7 @@ x Le poumon devient noir à cet endroit ⇄ La zone devient blanche
 ~ Quel groupe de la classification correspond au cœur gauche ?
 ~ Insuffisance cardiaque ancienne, PAPm à 38, PAPO à 24 : quel groupe ?
 - Groupe 5 / Groupe 6 / Hors classification
+~ HTP post-capillaire : quel numéro dans la classification ?
 
 @ r61-v70-208-04
 = Oxygène au long cours : combien d’heures par jour au minimum ? ⇒ 15 heures
@@ -4129,12 +4135,14 @@ x Quatre heures par jour suffisent ⇄ Il faut au moins 15 heures par jour
 ~ Quelle forme d’emphysème prédomine aux bases ?
 ~ Dyspnée à 42 ans, peu fumeur, destruction des bases : quel type ?
 - Cicatriciel / Interstitiel / Médiastinal
+~ Tout le lobule détruit de façon homogène : quel adjectif pour cet emphysème ?
 
 @ r61-v70-209-34
 = Emphysème panlobulaire : dans quelle partie du poumon prédomine-t-il ? ⇒ Bases
 ~ Quel territoire touche surtout la forme génétique d’emphysème ?
 ~ 38 ans, déficit enzymatique connu, scanner destructif : quel territoire ?
 - Lobe moyen / Segment apical / Plèvre pariétale
+~ Déficit en alpha-1-antitrypsine : quelle zone du poumon est la plus détruite ?
 
 @ r61-v70-209-35
 = BPCO : quel événement précoce de la vie réduit la fonction pulmonaire ? ⇒ Prématurité
@@ -4439,6 +4447,7 @@ x Quatre heures par jour suffisent ⇄ Il faut au moins 15 heures par jour
 ~ Éleveur de pigeons essoufflé après la volière : quel type de PID ?
 ~ Poumon d’éleveur d’oiseaux : quelle famille de maladies ?
 - Silicose / Pneumopathie médicamenteuse
+~ Fièvre et toux six heures après la grange au foin : quelle famille de PID ?
 
 @ r61-pid-w-bio
 = PID avec phénomène de Raynaud : examen immunologique de première intention ? ⇒ Anticorps antinucléaires
@@ -4452,6 +4461,7 @@ x Quatre heures par jour suffisent ⇄ Il faut au moins 15 heures par jour
 ~ PID : quelle partie du poumon est malade ?
 ~ Où siège la lésion dans une pneumopathie interstitielle ?
 - Diaphragme / Trachée
+~ Septa épaissis entre alvéole et capillaire : quel compartiment est touché ?
 
 @ r61-pid-w-efr
 = PID fibrosante : anomalie de la diffusion aux EFR ? ⇒ DLCO diminuée
@@ -5139,6 +5149,7 @@ x Des leucocytes à 8 G/L sont trop hauts ⇄ Des leucocytes à 8 G/L sont norma
 ~ Hyperthyroïdie traitée et angine avec fièvre : que demander en urgence ?
 ~ Carbimazole et mal de gorge fébrile : quel examen sanguin ?
 - Dosage de l’iodémie / Sérologie de la mononucléose
+~ Basedow sous antithyroïdien, 39,5 °C, ulcération de l’amygdale : quel tube envoyer ?
 
 @ r61-nfs-w-lignees
 = Hémogramme : associe chaque anomalie à une cause fréquente. ⇒ Polynucléose : bactérie ; éosinophilie : parasite ; lymphocytose : virus
@@ -8087,12 +8098,14 @@ x Un bilan standard normal exclut une maladie de Willebrand ⇄ Un bilan standar
 ~ Pourquoi l’automate compte-t-il trop peu de plaquettes sur EDTA ?
 ~ Artefact à l’EDTA : que font les plaquettes dans le tube ?
 - Hémolyse du prélèvement / Dilution par le plasma
+~ Tube violet à 30 G/L, tube bleu normal : quel phénomène ?
 
 @ r61-hem-w-citr2
 = Thrombopénie asymptomatique : élément du frottis évoquant un artefact ? ⇒ Amas plaquettaires
 ~ Frottis d’une thrombopénie sans saignement : que voir pour parler d’artefact ?
 ~ Pseudo-thrombopénie : quel aspect au microscope ?
 - Drépanocytes / Hématies en larme
+~ Automate à 25 G/L, aucun saignement, lame relue : que cherche le biologiste ?
 
 @ r61-hem-w-def
 = Syndrome hémorragique d’origine hématologique : définition ? ⇒ Saignement par anomalie de l’hémostase
@@ -8429,6 +8442,7 @@ x Le TP est allongé ⇄ Le TP est normal
 ~ Thrombopénie familiale, plaquettes géantes, surdité : nom ?
 ~ Quelle thrombopénie héréditaire donne des plaquettes géantes ?
 - Willebrand / Fanconi / Glanzmann
+~ Plaquettes géantes, corps de Döhle, cataracte, surdité : quelle maladie héréditaire ?
 
 @ r61-v70-216-20
 = Prélèvement difficile, tube coagulé : effet sur les plaquettes ? ⇒ Faussement basses
@@ -8735,6 +8749,7 @@ x Le TP est allongé ⇄ Le TP est normal
 ~ Ado, grosse angine, ganglions et rate palpable : quel test rapide ?
 ~ Mononucléose suspectée : quel test en quelques minutes ?
 - TDR de la grippe / Test de Coombs
+~ Lycéen, amygdales blanches, lymphocytes hyperbasophiles : quel test rapide ?
 
 @ r61-smn-w-frottis
 = Syndrome mononucléosique : aspect des lymphocytes au frottis ? ⇒ Polymorphes, hyperbasophiles
@@ -9005,6 +9020,7 @@ x Le TP est allongé ⇄ Le TP est normal
 ~ Quels antiparasitaires donner devant une éosinophilie inexpliquée du voyageur ?
 ~ Éosinophiles à 1,8 G/L, vécu au Cameroun, selles négatives : quel traitement ?
 - Doxycycline / Praziquantel seul / Fluconazole
+~ Expatrié, hyperéosinophilie, trois examens de selles négatifs : quelle association donner ?
 
 @ r61-v70-218-08
 = Toux nocturne en Inde, filaires dans le sang : quel syndrome pulmonaire ? ⇒ Poumon éosinophile tropical
@@ -9485,6 +9501,7 @@ x Les ongles deviennent plus durs ⇄ Les ongles deviennent cassants
 ~ Comment varie la transferrine au cours d’une inflammation ?
 ~ Fer sérique bas : quelle transferrine oriente vers l’inflammation ?
 - Doublée / Très élevée / Indétectable
+~ CRP à 80, hémoglobine à 10, ferritine haute : où se situe la transferrine ?
 
 @ r61-v70-219-10
 = Carence martiale : que devient l’hepcidine ? ⇒ Elle s’effondre
@@ -11215,12 +11232,14 @@ x Le poids est la donnée principale ⇄ Âge, sexe, tabac, pression et cholest�
 ~ Quelle donnée lipidique demande le calcul de SCORE2 ?
 ~ Homme de 52 ans, calculateur ouvert : quelle valeur du bilan lipidique saisir ?
 - Lipoprotéine (a) / Chylomicrons / HDL seul
+~ Âge, sexe, tabac, pression systolique : quelle donnée biologique complète SCORE2 ?
 
 @ r61-v70-223-12
 = Avant 50 ans, à partir de quel SCORE2 le risque est-il élevé ? ⇒ 2,5 %
 ~ Quel seuil de risque à dix ans qualifie un quadragénaire de « haut risque » ?
 ~ 45 ans, fumeur, SCORE2 à 4 % : quel seuil a-t-il franchi ?
 - 1 % / 15 % / 25 %
+~ Quadragénaire et SCORE2 : quel pourcentage fait passer en risque élevé ?
 
 @ r61-v70-223-13
 = Anneau blanc autour de l’iris avant 45 ans : quel nom ? ⇒ Gérontoxon
@@ -11486,6 +11505,7 @@ x Une chute est sans rapport avec le traitement ⇄ Une chute fait revoir le tra
 ~ HTA à {19-28} ans : quelle question se poser ?
 ~ Hypertendu très jeune : que faire avant de traiter à vie ?
 - Régime seul pendant cinq ans / Trithérapie d’emblée
+~ HTA avant trente ans, souffle abdominal : quelle étape avant le traitement au long cours ?
 
 @ r61-hta-ov4-masq1
 = PA au cabinet {124-134}/{76-84}, automesure {140-150}/{88-96} mmHg : diagnostic ? ⇒ HTA masquée
@@ -11759,6 +11779,7 @@ x Un scanner des surrénales est fait d’emblée ⇄ Le scanner des surrénales
 = Associe chaque signe d’orientation à l’HTA secondaire évoquée. ⇒ Hypokaliémie : hyperaldostéronisme ; triade : phéochromocytome
 ~ HTA : quel indice pour quelle cause ?
 ~ Relie chaque indice à la cause de l’HTA.
+~ Trois indices, trois causes curables d’hypertension : fais les paires.
 
 @ r61-hta-w-age-hypoto
 = HTA du sujet de plus de 80 ans : principe de traitement ? ⇒ Débuter en monothérapie à faible dose
@@ -11779,6 +11800,7 @@ x Un scanner des surrénales est fait d’emblée ⇄ Le scanner des surrénales
 ~ HTA : quel examen simple cherche un cœur épaissi ?
 ~ Indice de Sokolow : sur quel examen le calcule-t-on ?
 - Radiographie du poignet / Holter tensionnel
+~ Bilan initial d’un hypertendu : quel tracé cherche une hypertrophie du ventricule ?
 
 @ r61-hta-w-def-mapa
 = Seuil d’HTA en MAPA sur les 24 heures ? ⇒ 130/80 mmHg
@@ -11829,6 +11851,7 @@ x Un scanner des surrénales est fait d’emblée ⇄ Le scanner des surrénales
 ~ Hypertendu, potassium bas sans diurétique : quelle maladie ?
 ~ Quelle glande retient le sel et fait fuir le potassium ?
 - Hyperparathyroïdie / Acromégalie
+~ HTA résistante, nodule surrénalien, K⁺ à 2,9 : quelle cause ?
 
 @ r61-hta-w-strat-bi
 = HTA confirmée sans fragilité : traitement initial recommandé ? ⇒ Bithérapie fixe à faible dose
@@ -11945,6 +11968,7 @@ x Un scanner des surrénales est fait d’emblée ⇄ Le scanner des surrénales
 ~ Quels trois symptômes évoquent un phéochromocytome ?
 ~ HTA par accès : quels signes font doser les métanéphrines ?
 - Toux, dyspnée, œdèmes / Soif, faim, maigreur / Fièvre, frissons, myalgies
+~ Crises tensionnelles et tumeur de la surrénale : de quoi se plaint le malade ?
 
 @ r61-v70-224-11
 = HTA et consommation de réglisse : quel ion est perturbé ? ⇒ Potassium
@@ -11976,6 +12000,7 @@ x Un scanner des surrénales est fait d’emblée ⇄ Le scanner des surrénales
 ~ Quel indice électrique dépiste l’hypertrophie du ventricule gauche ?
 ~ Tracé d’un hypertendu, grandes ondes R en V5 : quel indice calculer ?
 - Onde delta / PR court / Onde U
+~ Onde S en V1 additionnée à l’onde R en V5 : quel résultat est anormal ?
 
 @ r61-v70-224-16
 = HTA : quel dosage urinaire précoce traduit un retentissement rénal ? ⇒ Albuminurie
@@ -14059,12 +14084,14 @@ x Palper les pouls est inutile ⇄ Les pouls sont palpés aussi
 ~ Quelle complication locale impose d’ôter le cathéter ?
 ~ Avant-bras chaud, trajet dur au-dessus de la perfusion : quel diagnostic ?
 - Nécrose / Fistule / Syndrome des loges
+~ Point de ponction rouge, veine dure sur dix centimètres : quelle complication ?
 
 @ r61-v70-229-07
 = Retrait d’un cathéter central : quel temps respiratoire choisir ? ⇒ Apnée ou expiration
 ~ À quel moment du cycle respiratoire retirer la voie jugulaire ?
 ~ Jugulaire interne à enlever : quelle consigne respiratoire donner ?
 - Hyperventilation / Soupir ample / Rire
+~ Embolie gazeuse à éviter au retrait d’une voie centrale : que demander au patient ?
 
 @ r61-v70-229-08
 = Quel site veineux central s’infecte le plus ? ⇒ Fémoral
@@ -14693,6 +14720,7 @@ x Une radiographie normale élimine un infarctus ⇄ Une radiographie normale n�
 ~ Quel territoire explorent les dérivations placées dans le dos ?
 ~ Douleur, sous-décalage en V1-V3, grandes ondes R : quel diagnostic confirmer ?
 - Embolie pulmonaire / Brugada / Tamponnade
+~ Miroir en V1-V2, électrodes déplacées sous l’omoplate : quelle nécrose rechercher ?
 
 @ r61-v70-230-19
 = Dissection aortique : que montre souvent un épanchement pleural gauche ? ⇒ Hémothorax
@@ -15294,6 +15322,7 @@ x Une radiographie normale élimine un infarctus ⇄ Une radiographie normale n�
 ~ Quel enregistrement ambulatoire choisir si les symptômes sont journaliers ?
 ~ Cœur qui s’emballe chaque soir, ECG normal : quel examen ?
 - Coronarographie / Électrophysiologie / Scintigraphie
+~ Boîtier porté du lundi au mardi avec journal des symptômes : quel examen ?
 
 # --- item 232 ---
 
@@ -15529,6 +15558,7 @@ x Une radiographie normale élimine un infarctus ⇄ Une radiographie normale n�
 ~ FA à {150-190}/min avec choc (PA {70-80}/{35-45}) : que faire ?
 ~ Patient en FA rapide, marbré et confus : quel traitement ?
 - Vérapamil IV / Ablation par radiofréquence
+~ FA à 180, 75 de systolique, genoux marbrés : quel geste d’abord ?
 
 @ r61-fa-prevalence
 = Prévalence approximative de la FA chez l’adulte ? ⇒ 2 %
@@ -15559,6 +15589,7 @@ x Une radiographie normale élimine un infarctus ⇄ Une radiographie normale n�
 ~ FA rapide et poumons pleins d’eau : quel antiarythmique IV ?
 ~ Cœur défaillant et FA rapide : quel médicament IV est permis ?
 - Sotalol / Propafénone
+~ Crépitants, FE à 25 %, FA à 150 : quelle ampoule reste autorisée ?
 
 @ r61-fa-s2-cli1
 = Examen clinique d’une fibrillation atriale : vrai ou faux ? ⇒ Vrai/Faux
@@ -15633,6 +15664,7 @@ x Un HAS-BLED élevé interdit l’anticoagulant ⇄ Un HAS-BLED élevé n’int
 ~ FA rapide, tension effondrée, patient confus : que faire tout de suite ?
 ~ FA mal supportée : quel traitement sans attendre ?
 - Anticoagulation seule / Vérapamil IV
+~ 65 de systolique, FA à 190, propos incohérents : quel geste immédiat ?
 
 @ r61-fa-v2-symptomes
 = Modes de révélation possibles d’une fibrillation atriale ? ⇒ AVC ischémique ; Découverte fortuite à l’ECG ; Palpitations
@@ -15650,6 +15682,7 @@ x Un HAS-BLED élevé interdit l’anticoagulant ⇄ Un HAS-BLED élevé n’int
 ~ FA nouvelle : quelle imagerie du cœur ?
 ~ Quel examen cherche une valvulopathie derrière une FA ?
 - Scintigraphie pulmonaire / Radiographie du rachis
+~ FA récente : par quel examen mesurer oreillette, valves et FEVG ?
 
 @ r61-fa-w-cha-aod
 = Anticoagulation de la FA non valvulaire : vrai ou faux ? ⇒ AOD préférés aux AVK
@@ -15749,6 +15782,7 @@ x Le poids est sans influence ⇄ Perdre du poids est utile
 ~ FA avec œdème pulmonaire : que faire ? Vrai ou faux ?
 ~ Réduire en urgence une FA : que sais-tu ?
 + Une ETO n’est pas attendue en cas de choc ⇄ Une ETO est exigée en cas de choc
+~ OAP sur FA rapide, défibrillateur en charge : quelles phrases sont justes ?
 
 @ r61-fa-w-sympt-avc
 = Hémiplégie brutale, pouls irrégulier découvert aux urgences : diagnostic rythmique à évoquer ? ⇒ Fibrillation atriale
@@ -16092,6 +16126,7 @@ x Une FA silencieuse n’expose pas à l’AVC ⇄ Une FA silencieuse expose à 
 ~ Quel score impose un anticoagulant dans la FA ?
 ~ FA non valvulaire : dès combien de points l’anticoagulation est-elle recommandée ?
 - 9 / 6 / 8
+~ FA à 70 ans, hypertendue : quel score la fait anticoaguler d’office ?
 
 @ r61-v70-232-36
 = FA rapide : quelle part du remplissage ventriculaire est perdue ? ⇒ ≈ 20 à 30 %
@@ -16300,6 +16335,7 @@ x Une FA silencieuse n’expose pas à l’AVC ⇄ Une FA silencieuse expose à 
 ~ Quelle valvulopathie donne la triade de Durozier ?
 ~ Femme essoufflée née hors d’Europe, roulement à la pointe : quel diagnostic ?
 - Insuffisance tricuspide / Rétrécissement pulmonaire / Communication interatriale
+~ Rhumatisme articulaire de l’enfance, crachats rosés à l’effort : quelle valve, quelle lésion ?
 
 @ r61-v70-233-08
 = RA serré à 82 ans, voie fémorale possible : quel traitement ? ⇒ TAVI
@@ -16332,6 +16368,7 @@ x Une FA silencieuse n’expose pas à l’AVC ⇄ Une FA silencieuse expose à 
 ~ Quel examen artériel précède une chirurgie valvulaire ?
 ~ Remplacement aortique prévu chez un fumeur de 68 ans : quel examen vasculaire ?
 - Scintigraphie osseuse / Phlébographie / EEG
+~ Bilan avant bioprothèse aortique, 72 ans : quelles artères opacifier ?
 
 @ r61-v70-233-13
 = IA modérée : à quel rythme refaire l’échographie ? ⇒ Tous les 1 à 2 ans
@@ -16682,12 +16719,14 @@ x Le repos strict au lit est la règle ⇄ Une activité physique adaptée reste
 ~ Souffle en jet de vapeur à la pointe, pendant toute la systole : quelle valve ?
 ~ Bruit systolique irradiant sous le bras gauche : diagnostic ?
 - Rétrécissement mitral / Sténose pulmonaire
+~ Rupture de cordage, souffle systolique de pointe, OAP : quelle valvulopathie ?
 
 @ r61-valv-w-aus2
 = RA serré : signe auscultatoire de sévérité ? ⇒ Abolition du B2
 ~ Valve aortique très rétrécie : que devient le deuxième bruit ?
 ~ Quel changement du B2 signe un RA serré ?
 - Dédoublement fixe du B2 / B1 éclatant
+~ Souffle rude carotidien, valve calcifiée : quel bruit manque au foyer aortique ?
 
 @ r61-valv-w-chir
 = RA serré asymptomatique : indication d’intervention ? ⇒ FEVG < 50 %
@@ -16706,6 +16745,7 @@ x Le repos strict au lit est la règle ⇄ Une activité physique adaptée reste
 ~ RA serré sans plainte : pourquoi faire un effort sous surveillance ?
 ~ À quoi sert l’épreuve d’effort chez un RA apparemment silencieux ?
 - Muscler le ventricule / Mesurer les pressions pulmonaires
+~ Surface à 0,8 cm², « je vais bien » : que peut révéler le tapis roulant ?
 
 @ r61-valv-w-eco1
 = Rétrécissement aortique serré : surface valvulaire seuil à l’échocardiographie ? ⇒ < 1 cm²
@@ -16815,6 +16855,7 @@ x Un médicament rouvre la valve ⇄ Aucun médicament ne rouvre la valve
 = Rétrécissement aortique : signes auscultatoires de sévérité ? ⇒ Abolition du B2 ; Souffle à maximum tardif
 ~ Au stéthoscope, comment sait-on qu’un RA est serré ?
 ~ RA : quels éléments d’auscultation inquiètent ?
+~ Syncope d’effort, sténose calcifiée : quels signes d’écoute disent « serré » ?
 
 @ r61-valv-z-et1
 = Causes d’insuffisance mitrale primaire ? ⇒ Dégénérescence myxoïde ; Endocardite infectieuse ; Rhumatisme articulaire aigu
@@ -18011,6 +18052,7 @@ x Des sifflements prouvent un asthme ⇄ Des sifflements ne prouvent pas un asth
 ~ Quelle maladie de surcharge épaissit le cœur du sujet âgé ?
 ~ 79 ans, opéré des deux canaux carpiens, dyspnée, septum à 16 mm : quelle maladie ?
 - Myocardite / Péricardite / Sarcome
+~ Scintigraphie osseuse qui fixe au myocarde, sujet âgé : quelle maladie ?
 
 @ r61-v70-234-68
 = Échocardiographie : quel rapport Doppler estime les pressions de remplissage ? ⇒ E/e’
@@ -18215,6 +18257,7 @@ x Des sifflements prouvent un asthme ⇄ Des sifflements ne prouvent pas un asth
 ~ Combien de temps sans symptôme sépare deux épisodes de péricardite ?
 ~ Guéri en avril, douleur identique en juillet : quel délai autorise à parler de récidive ?
 - 3 jours / 1 an / 10 mois
+~ Deuxième péricardite : quel intervalle libre faut-il depuis la première ?
 
 @ r61-v70-235-04
 = Péricardite : dans quelle dérivation le segment ST est-il sous-décalé ? ⇒ aVR
@@ -19444,12 +19487,14 @@ x Le pouce est touché en premier ⇄ Le pouce est souvent épargné
 ~ Mains toujours violettes et froides, sans douleur, chez une jeune femme : quel diagnostic ?
 ~ Quel acrosyndrome est permanent, bleu et indolore ?
 - Gelure / Cyanose centrale
+~ Adolescente aux mains violettes été comme hiver, pouls normaux : quel diagnostic ?
 
 @ r61-acro-w-def-isch
 = Doigt froid, douloureux, pâle de façon permanente avec nécrose pulpaire : nom ? ⇒ Ischémie digitale
 ~ Doigt blanc et froid qui ne se recolore plus : quel diagnostic ?
 ~ Nécrose du bout d’un doigt avec douleur continue : de quoi s’agit-il ?
 - Érythermalgie / Panaris
+~ Index violet et insensible depuis la veille chez un fumeur : quelle urgence ?
 
 @ r61-acro-w-engelure
 = Papules violacées douloureuses des orteils après exposition au froid humide : diagnostic ? ⇒ Engelures
@@ -19697,6 +19742,7 @@ x Le pouce est touché en premier ⇄ Le pouce est souvent épargné
 ~ Quelle infection virale a été associée à des pseudo-engelures ?
 ~ Orteils violacés au printemps chez un jeune sans froid : quel virus ?
 - VZV / Papillomavirus / Grippe B
+~ Confinement, dermatologues surpris par des « engelures » : quel virus incriminer ?
 
 @ r61-v70-239-26
 = Quel métier à outils vibrants favorise un phénomène de Raynaud ? ⇒ Bûcheron
@@ -21606,6 +21652,7 @@ x Une TSH basse prouve une hypothyroïdie ⇄ Une TSH basse évoque plutôt une 
 ~ Elle a accouché il y a {3-6} mois, fatigue et TSH haute : cause ?
 ~ TSH qui monte dans l’année suivant une naissance : quel diagnostic ?
 - Carence en iode de l’adulte / Adénome thyréotrope
+~ Bébé de cinq mois, mère épuisée et frileuse, anti-TPO positifs : quelle cause ?
 
 @ r61-hypot-w-age-angor
 = Coronarien hypothyroïdien : risque d’une dose initiale trop forte de lévothyroxine ? ⇒ Décompensation angineuse
@@ -21637,6 +21684,7 @@ x Une TSH basse prouve une hypothyroïdie ⇄ Une TSH basse évoque plutôt une 
 ~ Thyroïde douloureuse, d’abord trop puis pas assez d’hormones : quelle cause ?
 ~ Cou douloureux et VS très élevée après un rhume : quelle thyroïdite ?
 - Thyroïdite de Riedel / Thyroïdite à l’amiodarone
+~ Goitre dur et douloureux, scintigraphie blanche, CRP à 90 : quelle maladie ?
 
 @ r61-hypot-w-levo-prise
 = Lévothyroxine : modalité de prise optimale ? ⇒ Le matin à jeun
@@ -22007,12 +22055,14 @@ x Les urines sont très concentrées ⇄ Les urines sont très diluées
 ~ Patient avec diabète insipide qui boit librement : quelle natrémie attendre ?
 ~ Boire à volonté maintient quelle natrémie dans le diabète insipide ?
 - Supérieure à 170 mmol/L / Toujours sous 130 mmol/L
+~ Soif conservée, huit litres bus et urinés par jour : que donne le sodium ?
 
 @ r61-adhy-w-di2
 = Diabète insipide central confirmé : traitement ? ⇒ Desmopressine
 ~ Manque d’ADH : quel médicament la remplace ?
 ~ Diabète insipide d’origine hypophysaire : que prescrire ?
 - Lithium
+~ Tige pituitaire coupée, urines à 90 mOsm/kg : quelle hormone de synthèse donner ?
 
 @ r61-adhy-w-hyper
 = Élargissement des mains et des pieds, prognathisme, sueurs : hypersécrétion ? ⇒ Hormone de croissance
@@ -22182,6 +22232,7 @@ x La natrémie baisse en général ⇄ La natrémie est normale haute ou élevé
 ~ Syndrome polyuro-polydipsique : intérêt de la copeptine ?
 ~ Quel diagnostic la copeptine stimulée aide-t-elle à trancher ?
 - Évaluer le foie / Prouver une grossesse / Dater un AVC
+~ Boit six litres par jour sans raison claire : que tranche la copeptine ?
 
 @ r61-v70-244-09
 = Diabète insipide : risque principal si le patient ne peut pas boire ? ⇒ Déshydratation hypernatrémique
@@ -22213,6 +22264,7 @@ x La natrémie baisse en général ⇄ La natrémie est normale haute ou élevé
 ~ Quelle enzyme dégrade l’hormone antidiurétique pendant la grossesse ?
 ~ Femme à 34 SA qui urine 8 L par jour : quel mécanisme enzymatique ?
 - Rénine / Amylase / Phosphatase alcaline
+~ ADH détruite par le placenta au troisième trimestre : quelle enzyme ?
 
 @ r61-v70-244-14
 = Tumeur de l’hypophyse : où siège typiquement la céphalée ? ⇒ Rétro-orbitaire ou frontale
@@ -22999,6 +23051,7 @@ x Elles stimulent l’insuline ⇄ Elles font sortir le sucre dans l’urine
 = Acidocétose de l’enfant : spécificités de prise en charge ? ⇒ Réhydratation sur 48 heures ; Insuline IV sans bolus ; Potassium dès la diurèse ; Surveillance neurologique horaire
 ~ Acidocétose chez l’enfant : quelles règles propres ?
 ~ Enfant en acidocétose : comment traiter sans risquer l’œdème cérébral ?
+~ Huit ans, pH à 7,05, glycémie à 5 g/L : quelles règles suivre ?
 
 @ r61-dt-v-autosurv
 = Autosurveillance glycémique du diabète de type 1 : vrai ou faux ? ⇒ Mesure continue du glucose recommandée
@@ -23172,6 +23225,7 @@ x Sauter un repas est sans risque sous insuline ⇄ Sauter un repas expose à l�
 ~ Acidocétose traitée depuis {3-8} heures, l’enfant a mal à la tête et s’endort : pourquoi ?
 ~ Réhydratation trop rapide d’une acidocétose pédiatrique : quel danger ?
 - Embolie pulmonaire / Hyperkaliémie
+~ Dix ans, acidocétose sous perfusion, vomit et devient somnolent : que craindre ?
 
 @ r61-dt-w-enfant-rehyd
 = Acidocétose de l’enfant : vrai ou faux ? ⇒ Réhydratation progressive, insuline sans bolus
@@ -24128,6 +24182,7 @@ x On fait boire un jus de fruit ⇄ Rien par la bouche s’il est inconscient
 ~ Que craindre au fond d’œil en normalisant vite la glycémie ?
 ~ HbA1c de 13 à 7 % en trois mois, vision brouillée : que craindre ?
 - Strabisme / Conjonctivite / Ptosis
+~ Pompe à insuline posée, équilibre très rapide : pourquoi revoir l’ophtalmologiste ?
 
 @ r61-v70-247-89
 = DT2 à risque modéré : quel score radiologique peut reclasser le risque ? ⇒ Score calcique coronaire
@@ -24601,12 +24656,14 @@ x La faim suffit au diagnostic ⇄ Le poids et les muscles servent au diagnostic
 ~ Quelle malnutrition sévère comporte des œdèmes ?
 ~ Enfant de 2 ans au Sahel, ventre et jambes gonflés, apathie : quel tableau ?
 - Pellagre / Rachitisme / Obésité
+~ Cheveux roux et cassants, œdèmes, sevrage brutal : quelle dénutrition ?
 
 @ r61-v70-250-11
 = Enfant dénutri : quel premier aliment enrichir ? ⇒ Ses repas habituels
 ~ Quelle première étape nutritionnelle devant une dénutrition modérée ?
 ~ Écolier maigre qui mange encore : que modifier d’abord ?
 - Boissons gazeuses / Fruits crus seuls / Tisanes
+~ Avant les compléments oraux chez l’enfant maigre : que fortifier ?
 
 @ r61-v70-250-12
 = Dénutrition de l’adulte : quelle force mesurer au lit du malade ? ⇒ Force de préhension
@@ -24633,6 +24690,7 @@ x La faim suffit au diagnostic ⇄ Le poids et les muscles servent au diagnostic
 ~ Quel signe négatif oriente vers une carence calorique globale ?
 ~ 10 mois, côtes saillantes, peau plissée, regard vif : quel signe négatif attendre ?
 - Ascite / Peau écaillée / Cheveux roux
+~ Enfant décharné, peau sur les os : quel signe manque, présent dans le kwashiorkor ?
 
 @ r61-v70-250-16
 = Albuminémie basse chez l’adulte : à quoi sert-elle désormais ? ⇒ Grader la sévérité
@@ -24873,12 +24931,14 @@ x La faim suffit au diagnostic ⇄ Le poids et les muscles servent au diagnostic
 ~ BPCO : quel score CAT fait classer le patient comme très symptomatique ?
 ~ CAT rempli en consultation : quel seuil sépare peu et très symptomatique ?
 - 5 / 30 / 20
+~ Huit questions sur 40 points : dès quel total le retentissement est-il jugé important ?
 
 @ r61-v71-209-02
 = BPCO, mMRC {2|3}, aucune exacerbation dans l’année : quel groupe GOLD ? ⇒ B
 ~ BPCO très symptomatique sans exacerbation : quelle lettre GOLD ?
 ~ Groupe GOLD d’une BPCO essoufflée à plat, sans exacerbation dans l’année ?
 - D / F / 0
+~ S’arrête au premier étage, jamais hospitalisé, aucune cure de corticoïdes : quel groupe GOLD ?
 
 @ r61-v71-209-03
 = BPCO : sous quelle éosinophilie le corticoïde inhalé apporte-t-il peu ? ⇒ 100/mm³
@@ -31395,6 +31455,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Bradycardie et tachycardie qui alternent : quel syndrome ?
 ~ Pauses sinusales après des accès de FA : maladie ?
 - Bloc de branche alternant / Flutter permanent / Hypersensibilité du sinus carotidien
+~ Syncope à l’arrêt spontané d’une FA, pause de cinq secondes : quel diagnostic ?
 
 @ r61-ekg-s-qt3
 = Syncope à l’effort chez un adolescent, QTc 520 ms sans médicament : diagnostic ? ⇒ QT long congénital
@@ -31984,6 +32045,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Paralysie récurrentielle d’origine cardiovasculaire : quel nom ?
 ~ Hypertension pulmonaire ancienne, voix bitonale, scanner sans tumeur : quel syndrome ?
 - Syndrome de Dressler / Syndrome de Loeffler / Syndrome cave supérieur
+~ Nerf récurrent gauche coincé entre aorte et artère pulmonaire : quel éponyme ?
 
 @ r61-v71-231-03
 = Occlusion de l’artère circonflexe, ECG standard peu parlant : quel territoire explorer ? ⇒ Postérieur
@@ -32160,6 +32222,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel signe ECG traduit un cœur flottant dans le péricarde ?
 ~ Cancer du poumon, turgescence jugulaire, amplitude des QRS variable : quel signe ?
 - Pré-excitation / Bigéminisme / Microvoltage isolé
+~ Tamponnade débutante, QRS qui changent de taille un battement sur deux : quel nom ?
 
 @ r61-v71-230-04
 = Douleur migratrice, asymétrie tensionnelle : quel ECG attend-on le plus souvent ? ⇒ Normal
@@ -32192,6 +32255,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Que cherche-t-on avec le périmètre brachial chez le jeune enfant ?
 ~ Camp humanitaire, ruban coloré dans le rouge autour du bras : quel diagnostic ?
 - Paludisme / Hydrocéphalie / Déshydratation isolée
+~ Bras et crâne mesurés entre trois mois et quatre ans : que dépiste ce rapport ?
 
 @ r61-v71-250-05
 = Apports insuffisants depuis un an : quelle courbe s’infléchit après le poids ? ⇒ Celle de la taille
@@ -33509,6 +33573,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel syndrome cardio-vocal paralyse la corde vocale gauche ?
 ~ Hypertension pulmonaire ancienne, voix éteinte, corde gauche immobile : quel syndrome ?
 - Syndrome de Lutembacher / Syndrome de Barlow / Syndrome de Marfan
+~ Rétrécissement mitral serré, voix cassée depuis des mois : quel éponyme cardio-vocal ?
 
 @ r61-v71-231-07
 = Que fait-on dans la seconde qui suit un choc électrique ? ⇒ Reprendre le massage
@@ -34001,6 +34066,7 @@ x La graisse freine l’aromatase ⇄ La graisse contient de l’aromatase
 ~ Quel virus du groupe herpès donne une fièvre prolongée à MNI-test négatif ?
 ~ Auxiliaire de crèche, 38,5 °C depuis vingt jours, lymphocytes activés, gorge normale : quel virus ?
 - Norovirus / Adénovirus / Entérovirus
+~ Fièvre de trois semaines, foie touché, EBV ancien : quel autre herpèsvirus ?
 
 @ r61-v71-237-09
 = Comment nomme-t-on une extrasystole après chaque battement normal ? ⇒ Bigéminisme
