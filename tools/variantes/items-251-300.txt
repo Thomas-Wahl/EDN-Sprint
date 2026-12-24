@@ -108,6 +108,7 @@
 = Éléments du suivi après chirurgie bariatrique ? ⇒ Supplémentation vitaminique à vie ; Vitamine B12 après bypass ; Thiamine si vomissements ; Contraception efficace
 ~ Opéré de l’estomac pour obésité : que surveiller à vie ?
 ~ Après un bypass : quels suppléments et précautions ?
+~ Deux ans après une sleeve ou un montage en Y : que surveiller et prescrire ?
 
 @ r61-obes-bilan
 = Bilan biologique initial d’un adulte obèse ? ⇒ Glycémie à jeun ; Bilan lipidique ; Transaminases ; Créatininémie
@@ -120,6 +121,7 @@
 ~ Bypass récent et vomissements à répétition : quelle vitamine donner ?
 ~ Vomissements après sleeve : quelle carence menace le cerveau ?
 - Vitamine D / Vitamine B9
+~ Sleeve il y a six semaines, vomit chaque jour, voit double : que manque-t-il ?
 
 @ r61-obes-causes-adulte
 = Facteurs favorisant la prise de poids chez l’adulte ? ⇒ Arrêt du tabac ; Antipsychotiques ; Corticothérapie ; Réduction du sommeil
@@ -710,12 +712,14 @@ x La génétique y est étrangère ⇄ La génétique y prédispose
 = Femme enceinte non immunisée toxoplasmose : conseils ? ⇒ Viande bien cuite ; Laver fruits et légumes ; Gants pour jardiner ; Se laver les mains
 ~ Toxoplasmose et grossesse : comment se protéger ?
 ~ Enceinte non immunisée : quelles précautions contre la toxoplasmose ?
+~ Enceinte, un chaton à la maison, IgG négatives : quelles consignes ?
 
 @ r61-nfec-n-lt2
 = Grossesse, toxoplasmose non immunisée : sérologie ? ⇒ Mensuelle
 ~ Enceinte, toxoplasmose négative : tous les combien refaire le test ?
 ~ Femme enceinte séronégative pour la toxoplasmose : quel rythme de contrôle ?
 - Tous les 2 mois / Deux fois pendant la grossesse
+~ IgG et IgM antitoxoplasmiques négatives à 8 SA : à quel rythme refaire la sérologie ?
 
 @ r61-nfec-n-ris2
 = Vomissements incoercibles : encéphalopathie à prévenir ? ⇒ Gayet-Wernicke
@@ -781,6 +785,7 @@ x La génétique y est étrangère ⇄ La génétique y prédispose
 ~ Boire 75 g de sucre enceinte : à quel moment ?
 ~ Dépister le diabète de la grossesse : quel terme pour l’HGPO ?
 - 18-20 SA / 30-32 SA
+~ IMC à 32, glycémie normale au premier trimestre : quand programmer l’HGPO ?
 
 @ r61-dgest-d-dep2
 = Glycémie à jeun ≥ 1,26 g/L au premier trimestre : diagnostic ? ⇒ Diabète de type 2 méconnu
@@ -1274,12 +1279,14 @@ x Les œdèmes apparaissent avant toute prise de poids ⇄ Le poids augmente ava
 ~ La peau de l’orteil ne se laisse pas pincer : quel signe ?
 ~ Quel signe prouve un lymphœdème du pied ?
 - Signe du godet / Signe de Babinski
+~ Pied gonflé, orteils carrés, pli cutané impossible : quel éponyme ?
 
 @ r61-oedm-z-et2
 = Œdèmes et causes générales : vrai ou faux ? ⇒ Vrai
 ~ Œdème des jambes : que sais-tu de ses causes ?
 ~ Chevilles gonflées : tri du vrai et du faux.
 + Une insuffisance cardiaque droite en donne ⇄ Une hypotension orthostatique en donne
+~ Médicaments, foie, rein, cœur et œdèmes : vrai ou faux ?
 
 @ r61-oedm-z-et3
 = Œdème unilatéral récent du mollet : diagnostic à éliminer en premier ? ⇒ Thrombose veineuse profonde
@@ -2183,6 +2190,7 @@ x Le risque infectieux est nul sans corticoïdes ⇄ Le risque infectieux existe
 = Hématurie caillotante : mesures initiales ? ⇒ Voie veineuse ; NFS et groupe ; Lavage vésical continu
 ~ Caillots dans les urines : que faire d’abord ?
 ~ Hématurie abondante avec caillots : quels premiers gestes ?
+~ Urines rouges épaisses, pouls à 115 : que mettre en route aux urgences ?
 
 @ r61-hemu-b3-grav1
 = Hématurie caillotante : éléments imposant l’hospitalisation ? ⇒ Rétention aiguë d’urine ; Anémie mal tolérée ; Terrain fragile
@@ -2276,6 +2284,7 @@ x Elle distingue hématies et hémoglobine à coup sûr ⇄ Elle ne sépare pas 
 ~ Gros ventre et urines rouges chez un petit enfant : quelle tumeur ?
 ~ Masse du flanc à 3 ans : quelle tumeur du rein ?
 - Neuroblastome / Hépatoblastome
+~ 3 ans, HTA, masse lombaire ferme découverte au bain : quel cancer du rein ?
 
 @ r61-hemu-k3-orig1
 = Associer chaque hématurie à son origine probable ⇒ Appariement
@@ -3679,6 +3688,7 @@ x Il faut manger beaucoup de sel ⇄ Le sel est limité à environ 6 g par jour
 ~ Rein malade : récent ou ancien ? Que sais-tu ?
 ~ Chronicité d’une insuffisance rénale : tri du vrai et du faux.
 + Une hypocalcémie oriente vers la chronicité ⇄ Une hypercalcémie oriente vers la chronicité
+~ Taille des reins, calcémie, anémie : vrai ou faux sur l’ancienneté ?
 
 @ r61-irc-z-rc1
 = Anémie de l’IRC : ordre de la prise en charge ? ⇒ Corriger la carence martiale
@@ -3791,6 +3801,7 @@ x Il faut manger beaucoup de sel ⇄ Le sel est limité à environ 6 g par jour
 ~ Quelle longueur a un rein adulte sain ?
 ~ Compte-rendu : rein droit 8,2 cm : à quelles normes le comparer ?
 - 3 à 4 cm / 14 à 15 cm / 7 à 8 cm
+~ Échographe posé sur le flanc d’un adulte sain : quelle taille de rein mesurer ?
 
 @ r61-v70-264-15
 = MRC : quelle cible de bicarbonates ? ⇒ Plus de 22 mmol/L
@@ -6457,6 +6468,7 @@ x L’albumine n’a pas d’influence ⇄ L’albumine modifie le calcium total
 ~ Albumine à 25 g/L : comment corriger la calcémie ?
 ~ Quelle formule corrige le calcium selon l’albumine ?
 - Ca + 0,02 × (albumine − 20) / Ca − albumine / 40
+~ Calcémie à 2,1 mmol/L et protéines basses : par quel calcul la rectifier ?
 
 @ r61-hca-q-norm2
 = Alcalose respiratoire aiguë : effet sur la calcémie ionisée ? ⇒ Diminution
@@ -6713,6 +6725,7 @@ x La vitamine D est utile ⇄ La vitamine D est arrêtée
 ~ Quelle calcémie menace la vie ?
 ~ Calcium plasmatique : quel seuil impose le scope ?
 - > 2,8 mmol/L / > 2,1 mmol/L / > 2,5 mmol/L
+~ Myélome, confusion, calcium très haut : au-dessus de quel taux agir en réanimation ?
 
 @ r61-v70-268-02
 = Acidose et calcium : que devient la fraction ionisée ? ⇒ Elle augmente
@@ -6725,12 +6738,14 @@ x La vitamine D est utile ⇄ La vitamine D est arrêtée
 ~ Part du calcium transportée par les protéines du plasma ?
 ~ Calcémie totale : quelle fraction dépend de l’albumine ?
 - Environ 10 % / Environ 90 % / Moins de 0,1 %
+~ Calcium du plasma, ionisé ou fixé aux protéines : quelle part est fixée ?
 
 @ r61-v70-268-04
 = Hypercalcémie à l’hôpital : première cause ? ⇒ Cancer
 ~ Patient hospitalisé avec calcémie à 3,4 : quelle cause est la plus fréquente ?
 ~ Quelle maladie explique la plupart des hypercalcémies sévères ?
 - Insuffisance surrénale / Excès de lait / Maladie d’Addison
+~ Calcémie à 3,6, PTH effondrée, altération de l’état général : quelle cause en tête ?
 
 @ r61-v70-268-05
 = Quel diurétique peut augmenter la calcémie ? ⇒ Thiazidique
@@ -11735,6 +11750,7 @@ x Le scanner sans injection étudie bien les veines ⇄ Le Doppler étudie bien 
 ~ Quel récessus explorer pour une faible quantité de liquide ?
 ~ Où poser la sonde pour voir un épanchement péritonéal minime ?
 - Creux épigastrique / Fosse iliaque gauche / Bourse de Fabricius
+~ FAST écho chez un patient allongé : quelle première fenêtre à droite ?
 
 @ r61-v70-280-15
 = Ascite sans maladie du foie ni du cœur : quel examen après l’échographie ? ⇒ Scanner thoraco-abdomino-pelvien
@@ -13269,6 +13285,7 @@ x Des diverticules sans symptôme s’opèrent ⇄ Des diverticules sans symptô
 = Crise hémorroïdaire : traitement médical ? ⇒ Laxatifs ; Antalgiques ; Anesthésiques locaux ; Corticoïdes de courte durée
 ~ Hémorroïdes en crise : que prescrire ?
 ~ Soulager une crise hémorroïdaire : quels traitements ?
+~ Poussée hémorroïdaire, bain de siège insuffisant : quelle ordonnance ?
 
 @ r61-hemr-thrombose-ttt
 = Traitement d’une thrombose hémorroïdaire externe ? ⇒ AINS en cure courte ; Paracétamol ; Excision sous anesthésie locale si thrombose unique ; Régularisation du transit
@@ -15912,6 +15929,7 @@ x Le myélogramme passe avant l’hémogramme ⇄ Le myélogramme se discute si 
 ~ PNN à 0,1 G/L sous antithyroïdien : que faire du traitement ?
 ~ Quelle décision sur le traitement responsable ?
 - Passage en IV / Changement d’horaire / Pause de 48 heures
+~ Angine ulcéronécrotique sous carbimazole, neutrophiles à zéro : que devient le comprimé ?
 
 @ r61-v70-296-03
 = Agranulocytose : quelles lésions de la bouche ? ⇒ Ulcérations nécrotiques
@@ -15950,12 +15968,14 @@ x Le myélogramme passe avant l’hémogramme ⇄ Le myélogramme se discute si 
 ~ Fièvre et zéro neutrophile : quel antibiotique commencer ?
 ~ Quel spectre doit couvrir l’antibiotique d’une neutropénie fébrile ?
 - Pénicilline V / Nitrofuranes / Fosfomycine orale
+~ 39,5 °C, frissons, PNN à 0,05 : quelle molécule injecter dans l’heure ?
 
 @ r61-v70-296-09
 = Agranulocytose médicamenteuse : à qui déclarer l’accident ? ⇒ Centre de pharmacovigilance
 ~ Effet indésirable grave d’un médicament : quel organisme prévenir ?
 ~ Où signaler une agranulocytose due à un antithyroïdien ?
 - Conseil de l’Ordre / Haute Autorité de santé / Inspection du travail
+~ Neutropénie grave sous clozapine : où envoyer le signalement ?
 
 @ r61-v70-296-10
 = Agranulocytose médicamenteuse : durée habituelle avant la remontée ? ⇒ 7 à 14 jours
@@ -18937,6 +18957,7 @@ x Une FA est sans rapport ⇄ Une FA peut en être la source
 ~ Sleeve et bypass, conditions : vrai ou faux ?
 x Le suivi dure un an ⇄ Le suivi dure toute la vie
 x La grossesse est conseillée dans les 3 mois ⇄ La grossesse est déconseillée la première année
+~ IMC à 38 avec diabète, demande de sleeve : vrai ou faux ?
 
 @ r61-bili-k3-irm1
 = Bili-IRM d’une lithiase de la voie biliaire principale : vrai ou faux ? ⇒ Vrai/Faux
@@ -19140,6 +19161,7 @@ x Le soluté est donné en grande quantité ⇄ Le soluté est donné en petites
 ~ Radiosensibilité des cellules : vrai ou faux ?
 x L’oxygène protège la tumeur ⇄ L’oxygène augmente l’effet des rayons
 x Fractionner augmente la toxicité ⇄ Fractionner épargne les tissus sains
+~ Oxygène, cycle cellulaire et rayons : vrai ou faux ?
 
 @ r61-crea-j3-pbr1
 = Élévation de créatinine d’origine parenchymateuse : vrai ou faux ? ⇒ Vrai/Faux
@@ -21562,6 +21584,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Contre-indications à la pratique sportive intense ? ⇒ Cardiomyopathie hypertrophique ; Myocardite récente ; Syndrome du QT long ; Fièvre aiguë
 ~ Sport intense : quelles maladies l’interdisent ?
 ~ Certificat de sport : quelles contre-indications retenir ?
+~ Marathonien, visite annuelle : quels diagnostics stoppent la compétition ?
 
 @ edn-299-09-v58
 = Traitements de l’HTIC liée à l’œdème péritumoral ? ⇒ Corticothérapie ; Position demi-assise ; Mannitol en cas d’engagement ; Dérivation ventriculaire si hydrocéphalie
@@ -23051,6 +23074,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Associe chaque complication de la lithiase vésiculaire à son mécanisme. ⇒ Cholécystite : calcul enclavé dans le cystique ; migration : passage dans la VBP ; iléus biliaire : fistule
 ~ Calculs biliaires : comment naît chaque complication ?
 ~ Relie chaque complication lithiasique à l’obstacle.
+~ Où se bloque le calcul ? Relie obstacle et maladie biliaire.
 
 @ r61-dch-j3-mec1
 = Associer chaque mécanisme de diarrhée à son indice ⇒ Appariement
@@ -24118,6 +24142,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Caillots dans la vessie : quelle sonde poser ?
 ~ Rétention sur hématurie : quel matériel de sondage ?
 - Sonde JJ / Sonde sus-pubienne fine / Sonde béquillée CH 12
+~ Globe et caillots après résection de prostate : quel type de drainage vésical ?
 
 @ r61-irc-d-prot1
 = MRC stade 4 : apport protidique recommandé ? ⇒ 0,6 à 0,8 g/kg/j
@@ -26452,6 +26477,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel examen cherche une constriction du péricarde devant une ascite ?
 ~ Ancien tuberculeux, ascite riche en protides, jugulaires gonflées : quel examen ?
 - Biopsie hépatique / Électromyogramme / Gastroscopie
+~ Ascite et turgescence jugulaire : quel examen du cœur demander ?
 
 @ r61-v71-280-10
 = Contraception, foie douloureux et ascite rapide : quels vaisseaux sont thrombosés ? ⇒ Veines hépatiques
@@ -27753,6 +27779,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quelle maladie rend la peau de la cheville brune et cartonnée ?
 ~ Ancienne phlébite, cheville brune, œdème qui fond la nuit : quelle affection ?
 - Érysipèle / Neuropathie / Vascularite
+~ Dermite ocre et guêtre scléreuse : quelle maladie vasculaire ?
 
 @ r61-v71-257-13
 = Quel signe présent au pied distingue un lymphœdème d’un lipœdème ? ⇒ Signe de Stemmer
@@ -28011,6 +28038,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel diurétique arrêter devant un calcium à 2,75 ?
 ~ Hypertendue sous hydrochlorothiazide, calcium à 2,7 : quelle classe accuser ?
 - Osmotiques / Gliflozines / Digitaliques
+~ Hypercalcémie modérée d’une hypertendue : quel diurétique suspecter ?
 
 @ r61-v71-268-04
 = Hypercalcémie familiale bénigne : que montre le recueil de 24 heures ? ⇒ Calciurie basse
@@ -28779,12 +28807,14 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quelle famille couvre E. coli dans une infection spontanée du péritoine ?
 ~ Cirrhose, fièvre, liquide trouble : que perfuser avec l’albumine ?
 - Macrolide / Cycline orale / Glycopeptide seul
+~ Infection du liquide d’ascite confirmée : quel antibiotique probabiliste ?
 
 @ r61-v71-279-68
 = Cirrhose décompensée : quelle consigne pour la viande et les œufs ? ⇒ Normaux, non restreints
 ~ Faut-il réduire les protéines d’un malade du foie dénutri ?
 ~ « On m’a dit d’arrêter la viande », ascite, muscles fondus : quels apports conseiller ?
 - Interdits le soir / Réservés aux végétaux / Divisés par quatre
+~ Cirrhotique dénutri : quels apports protéiques prescrire ?
 
 @ r61-v71-279-69
 = Épanchement péritonéal d’un malade admis pour encéphalopathie : quel geste précoce ? ⇒ Ponction d’ascite
@@ -29071,12 +29101,14 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Combien de temps après le début survient la plupart des agranulocytoses ?
 ~ Fièvre à la sixième semaine de carbimazole : dans quelle fenêtre de risque est-on ?
 - 6 à 12 mois / Plus de 10 ans / Au-delà de 3 ans
+~ Surveiller l’hémogramme sous médicament à risque : pendant quels premiers temps surtout ?
 
 @ r61-v71-296-11
 = Triméthoprime associé à un sulfamide : quel antibiotique menace les neutrophiles ? ⇒ Cotrimoxazole
 ~ Quel antibiotique de la pneumocystose peut effondrer les neutrophiles ?
 ~ Prostatite traitée quinze jours, angine ulcérée, 200 neutrophiles : quel antibiotique ?
 - Amoxicilline / Ciprofloxacine / Doxycycline
+~ VIH, traitement d’une pneumocystose, neutrophiles à 0,3 : quel anti-infectieux suspecter ?
 
 @ r61-v71-296-12
 = Angine ulcérée chez une basedowienne traitée : quelle prise de sang immédiate ? ⇒ Hémogramme en urgence
@@ -29468,6 +29500,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel intervalle sépare bypass et conception ?
 ~ Moins 30 kg en six mois, elle veut arrêter son stérilet : combien attendre après l’intervention ?
 - 2 à 3 semaines / 6 à 8 semaines / 8 à 10 ans
+~ Contraception après chirurgie de l’obésité : jusqu’à quand la maintenir ?
 
 @ r61-v71-253-07
 = Vomissements un mois après une sleeve, nystagmus débutant : que perfuser d’abord ? ⇒ Vitamine B1
@@ -29488,6 +29521,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Quel syndrome naît d’une arrivée brutale de sucre dans l’intestin grêle ?
 ~ Bypass il y a un an, malaise après chaque soda : quel syndrome ?
 - Syndrome de renutrition / Syndrome de Mallory-Weiss / Allergie alimentaire
+~ Vidange gastrique accélérée après bypass, malaise postprandial : quel nom ?
 
 @ r61-v71-278-68
 = Nouveau-né jaune, dosage au-dessus de la courbe de traitement : que mettre en place ? ⇒ Photothérapie intensive

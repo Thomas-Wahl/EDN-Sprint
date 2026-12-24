@@ -121,12 +121,14 @@
 = Patient inconscient : ordre de recherche de sa volonté ? ⇒ Directives anticipées
 ~ Patient incapable de s’exprimer : où chercher sa volonté, dans quel ordre ?
 ~ Remets en ordre les sources de la volonté d’un patient inconscient.
+~ Coma prolongé : qui ou quoi interroger d’abord, puis ensuite, sur ses souhaits ?
 
 @ r61-rais-n-col3
 = Procédure collégiale : avis requis ? ⇒ Médecin consultant indépendant
 ~ Limitation des traitements : quel avis extérieur faut-il demander ?
 ~ Fin de vie, procédure collégiale : qui consulter en plus de l’équipe ?
 - Directeur de l’établissement / Médecin traitant obligatoirement
+~ Arrêt d’un traitement envisagé chez un patient inconscient : quel professionnel solliciter hors du service ?
 
 @ r61-rais-o-tic1
 = Outils numériques et décision clinique : vrai ou faux ? ⇒ Évaluer
@@ -1300,6 +1302,7 @@ x La famille peut imposer le soin à un majeur capable ⇄ La famille ne peut pa
 ~ Kant et l’autonomie : quel sens premier du mot ?
 ~ Quel sens littéral a le mot autonomie ?
 - Se déplacer seul / Refuser l’aide / Être riche
+~ Du grec autos et nomos : quelle idée porte ce principe éthique ?
 
 @ r61-v70-007-08
 = Refus d’un traitement vital : combien de temps laisser avant la confirmation ? ⇒ Délai raisonnable
@@ -2398,6 +2401,7 @@ x Le CCNE vote les lois ⇄ Le Parlement vote les lois
 ~ Quel dispositif d’alerte le procureur attribue-t-il à une victime menacée ?
 ~ Quel outil permet à la victime de déclencher l’envoi immédiat des forces de l’ordre ?
 - Alarme de domicile / Application de messagerie / Balise de détresse maritime
+~ Ex-conjoint violent bientôt libéré : quel boîtier d’appel d’urgence demander au procureur ?
 
 @ r61-v70-011-32
 = Tutoyer un résident et l’appeler « papy » : quelle atteinte ? ⇒ Infantilisation
@@ -2626,6 +2630,7 @@ x Une victime qui reste est consentante ⇄ Rester ne veut pas dire accepter
 ~ Conjoint ayant étranglé la victime et menaçant de la tuer : quel niveau de risque ?
 ~ Victime étranglée récemment par son conjoint : comment qualifier le danger ?
 - Danger différé, à revoir dans un mois / Situation sans caractère pénal
+~ « Il m’a serré le cou et dit qu’il me tuerait » : quelle évaluation écrire ?
 
 @ r61-vio-ov4-episio1
 = Accouchement, épisiotomie réalisée sans l’en informer : qualification ? ⇒ Acte non consenti
@@ -4938,6 +4943,7 @@ x Un oncle peut signer seul ⇄ Il faut un titulaire de l’autorité parentale
 = Téléconsultation remboursée sans médecin traitant : exceptions ? ⇒ Spécialistes en accès direct ; Absence de médecin traitant disponible ; Patient de moins de 16 ans
 ~ Téléconsultation sans passer par le médecin traitant : quand est-elle remboursée ?
 ~ Parcours de soins et téléconsultation : quelles exceptions ?
+~ Hors médecin traitant, dans quels cas l’Assurance maladie rembourse-t-elle une consultation vidéo ?
 
 @ r61-tlms-o-eth1
 = Téléconsultation : pertinence et éthique, vrai ou faux ? ⇒ Évaluer
@@ -10635,6 +10641,7 @@ x Le risque cesse à la naissance ⇄ Le risque persiste plusieurs semaines
 = Aménorrhée primaire, puberté normale : causes ? ⇒ Imperforation hyménéale ; Syndrome de MRKH ; Insensibilité aux androgènes
 ~ Jamais réglée mais pubère : quelles causes ?
 ~ Seins développés, pas de règles à {16-17} ans : que chercher ?
+~ Jamais de règles malgré une poitrine normale : quelles anomalies évoquer ?
 
 @ r61-cyme-n2-cau2
 = Règles abondantes : causes ? ⇒ Fibrome sous-muqueux ; Maladie de Willebrand ; Traitement anticoagulant ; Adénomyose
@@ -11146,6 +11153,7 @@ x Contre-indiquées pendant l’allaitement ⇄ Possibles pendant l’allaitemen
 ~ Quelles contraceptions échouent le moins en vie réelle ?
 ~ Efficacité au quotidien : quelles méthodes choisir ?
 - Spermicides / Diaphragmes
+~ DIU et implant : quel point commun explique si peu de grossesses ?
 
 @ r61-ctr-s-eff2
 = Femme sous inducteur enzymatique : contraception d’urgence recommandée ? ⇒ DIU au cuivre
@@ -12444,6 +12452,7 @@ x Le mari doit donner son accord ⇄ La femme décide seule
 = Insuffisance gonadotrope : causes ? ⇒ Craniopharyngiome ; Hémochromatose ; Traumatisme crânien
 ~ LH et FSH basses : quelles maladies de l’hypophyse ou autour ?
 ~ Quelles lésions détruisent la commande hypophysaire des gonades ?
+~ Aménorrhée, LH et FSH effondrées, IRM hypophysaire anormale : quelles causes lésionnelles ?
 
 @ r61-amen-def-cas
 = Jeune fille de {16-17} ans, seins développés depuis 4 ans, jamais réglée : diagnostic ? ⇒ Aménorrhée primaire
@@ -12521,6 +12530,7 @@ x Le mari doit donner son accord ⇄ La femme décide seule
 = Causes d’insuffisance gonadotrope (hypogonadisme hypogonadotrope) ? ⇒ Anorexie mentale ou sport intense ; Tumeur hypothalamo-hypophysaire ; Opioïdes au long cours ; Hyperprolactinémie
 ~ FSH et LH basses avec hypogonadisme : quelles causes ?
 ~ Hypogonadisme d’origine centrale : quelles causes ?
+~ Œstradiol bas sans élévation de la FSH : quelles étiologies ?
 
 @ r61-amen-u2-ut1
 = Aménorrhée primaire sans utérus : associer chaque élément à son diagnostic. ⇒ Appariement
@@ -14322,6 +14332,7 @@ x L’aspect du visage suffit ⇄ L’aspect du visage ne suffit pas
 ~ Test réalisé, patient qui ne veut plus savoir : conduite ?
 ~ Droit de ne pas savoir en génétique : comment l’appliquer ?
 - Attendre puis annoncer / Informer la famille d’abord / Saisir le juge
+~ « Finalement, gardez l’enveloppe » : quelle conduite après un test génétique réalisé ?
 
 @ r61-v70-045-09
 = Marqueurs du 1er trimestre en faveur d’une trisomie 21 : sens de variation ? ⇒ PAPP-A basse, β-hCG haute
@@ -14709,24 +14720,28 @@ x L’aspect du visage suffit ⇄ L’aspect du visage ne suffit pas
 ~ Fille avec mutation complète de l’X fragile : quelles difficultés attendre ?
 ~ Fille porteuse de la mutation X fragile : quelle expression ?
 - Surdité congénitale / Paraplégie / Hémophilie associée
+~ Plus de 200 triplets CGG chez une fille : quel retentissement scolaire possible ?
 
 @ r61-v70-045-53
 = Fréquence du syndrome de l’X fragile chez les garçons ? ⇒ 1/4 000 à 1/5 000
 ~ À quelle fréquence naissent les garçons atteints d’X fragile ?
 ~ Prévalence de l’X fragile masculin ?
 - 1/50 / 1/1 000 000 / 1/300
+~ Sur combien de naissances masculines compte-t-on un cas d’X fragile ?
 
 @ r61-v70-045-54
 = Prise en charge de l’hyperactivité d’un enfant X fragile ? ⇒ Méthylphénidate
 ~ X fragile avec TDAH invalidant : quel médicament proposer ?
 ~ Quel traitement symptomatique aide l’attention dans l’X fragile ?
 - Clozapine / Donépézil / Baclofène
+~ Garçon X fragile de 8 ans, inattentif et impulsif malgré la rééducation : quel psychostimulant ?
 
 @ r61-v70-045-55
 = X fragile confirmé chez un garçon : quelle démarche familiale ? ⇒ Conseil génétique maternel
 ~ Garçon atteint d’X fragile : qui dépister dans la famille ?
 ~ Après un diagnostic d’X fragile, quelle consultation organiser ?
 - Échographie des frères / Vaccination familiale / Aucune
+~ Mutation FMR1 complète chez un petit garçon, parents voulant un autre bébé : quelle consultation ?
 
 @ r61-v70-045-56
 = Deux parents porteurs d’un gène récessif : risque pour chaque enfant ? ⇒ 1 sur 4
@@ -14740,6 +14755,7 @@ x L’aspect du visage suffit ⇄ L’aspect du visage ne suffit pas
 ~ BRCA1 muté chez une femme : qui prévient ses sœurs ?
 ~ Sur qui repose d’abord l’information de la parentèle ?
 - Le médecin traitant / Le pharmacien / Le préfet
+~ Mutation familiale découverte : à qui revient d’avertir frères et cousins ?
 
 @ r61-v70-045-58
 = Trisomie 21 : quelle maladie digestive auto-immune dépister ? ⇒ Maladie cœliaque
@@ -14800,6 +14816,7 @@ x L’aspect du visage suffit ⇄ L’aspect du visage ne suffit pas
 ~ Mère porteuse de 90 triplets CGG : que devient la répétition chez l’enfant ?
 ~ Quel phénomène explique l’aggravation d’une génération à l’autre ?
 - Se raccourcir / S’inverser / Rester fixe
+~ Femme à 90 triplets CGG enceinte : quelle évolution craindre pour cette répétition ?
 
 @ r61-v70-045-67
 = Couple consanguin : quel mode de transmission est favorisé ? ⇒ Autosomique récessif
@@ -14825,6 +14842,7 @@ x L’aspect du visage suffit ⇄ L’aspect du visage ne suffit pas
 ~ Où adresser un nourrisson trisomique 21 pour des soins précoces ?
 ~ Quel centre suit les enfants handicapés de 0 à 6 ans ?
 - MAS / SAVS / IFSI
+~ Bébé trisomique de 6 mois, hypotonique : quel centre pluridisciplinaire de proximité ?
 
 @ r61-v70-045-71
 = Mucoviscidose : quelle bactérie peut contre-indiquer la greffe pulmonaire ? ⇒ Burkholderia cenocepacia
@@ -15015,6 +15033,7 @@ x L’aspect du visage suffit ⇄ L’aspect du visage ne suffit pas
 ~ Diagnostic d’X fragile chez un garçon : chez qui rechercher la prémutation ?
 ~ X fragile confirmé chez un garçon : par qui commencer l’enquête familiale ?
 - Les oncles paternels / Les cousins du côté du père
+~ Garçon porteur d’une mutation FMR1 complète : de qui vient le chromosome en cause ?
 
 @ r61-xf-ov3-iop1
 = Aménorrhée, FSH élevée, {neveu|frère} déficient intellectuel : gène à analyser ? ⇒ FMR1
@@ -15087,12 +15106,14 @@ x Les garçons sont épargnés ⇄ Les garçons sont les plus sévèrement attei
 ~ Retard de langage et antécédent de déficience du côté maternel : que rechercher ?
 ~ Garçon hyperactif, oncle maternel déficient intellectuel : quel test génétique ?
 - Test de la sueur / Dosage des immunoglobulines
+~ Grandes oreilles, contact visuel fuyant, oncle maternel en foyer spécialisé : que demander au généticien ?
 
 @ r61-xf-w-autisme
 = Première cause monogénique de troubles du spectre autistique ? ⇒ Syndrome de l’X fragile
 ~ Autisme : quelle maladie monogénique en est la première cause ?
 ~ TSA syndromique : quelle anomalie d’un seul gène est la plus fréquente ?
 - Syndrome de Rett / Phénylcétonurie
+~ Autisme lié à un seul gène : quel diagnostic vient en tête ?
 
 @ r61-xf-w-compor
 = Syndrome de l’X fragile : trouble du comportement typique chez le garçon ? ⇒ Évitement du regard
@@ -15131,6 +15152,7 @@ x Le diagnostic repose sur le caryotype standard ⇄ Le diagnostic repose sur l�
 ~ Autisme et retard de parole chez un garçon : quel test génétique d’emblée ?
 ~ Bilan génétique initial d’un garçon avec traits autistiques : que rechercher ?
 - Étude des gènes BRCA / Recherche de la mutation F508del
+~ TSA avec retard de parole chez un garçon : quel gène étudier d’emblée ?
 
 @ r61-xf-w-premut
 = Expansion CGG du gène FMR1 entre 55 et 200 répétitions : nom ? ⇒ Prémutation
@@ -15142,12 +15164,14 @@ x Le diagnostic repose sur le caryotype standard ⇄ Le diagnostic repose sur l�
 = Situations devant faire rechercher un X fragile ? ⇒ Déficience intellectuelle chez un garçon ; Traits autistiques ; Insuffisance ovarienne prématurée familiale ; Tremblement-ataxie chez un grand-père
 ~ Quand penser à un syndrome de l’X fragile ?
 ~ Quels contextes personnels ou familiaux évoquent un X fragile ?
+~ Consultation de génétique : quels motifs mènent à étudier le gène FMR1 ?
 
 @ r61-xf-x-pe2
 = X fragile : anomalie mesurée sur le gène FMR1 ? ⇒ Nombre de répétitions CGG
 ~ Que quantifie le test génétique de l’X fragile ?
 ~ X fragile : quel type d’anomalie recherche-t-on dans FMR1 ?
 - Taux de FSH / Nombre de copies du chromosome 21
+~ Compte rendu d’étude de FMR1 : quel chiffre sépare prémutation et mutation complète ?
 
 @ r61-xf-x-pe3
 = X fragile, autisme et génétique : vrai ou faux ? ⇒ Vrai
@@ -15337,6 +15361,7 @@ x Le garçon atteint a un petit volume testiculaire ⇄ Le garçon atteint a de 
 ~ Scoliose : quel élément de la radio annonce une aggravation ?
 ~ Radiographie d’une scoliose : que craindre pour la suite ?
 - Risser à 5 / Vertèbres de forme normale
+~ Fille de 11 ans avant ses règles, dos dévié : quelle mesure prédit l’aggravation ?
 
 @ r61-suiv-g-car1
 = Prévention de la carie chez l’enfant : vrai ou faux ? ⇒ Scellement des sillons si risque élevé
@@ -15404,6 +15429,7 @@ x Le garçon atteint a un petit volume testiculaire ⇄ Le garçon atteint a de 
 = Luxation congénitale de hanche : signes selon l’âge ? ⇒ Ortolani positif à la naissance ; Limitation de l’abduction ; Inégalité de longueur ; Boiterie à la marche
 ~ Luxation congénitale de hanche : que trouve-t-on de la naissance à la marche ?
 ~ Hanche luxée de l’enfant : quels signes au fil des mois ?
+~ Du nouveau-né à l’enfant de 18 mois : quels signes d’une hanche luxée ?
 
 @ r61-suiv-i3-orl1
 = Enfant : situations justifiant un avis ORL ? ⇒ Absence de babillage à 9-12 mois ; Otite séromuqueuse > 3 mois avec hypoacousie ; Retard de langage
@@ -15501,6 +15527,7 @@ x Le garçon atteint a un petit volume testiculaire ⇄ Le garçon atteint a de 
 ~ Hanche du nourrisson : que sais-tu de son dépistage ?
 ~ Luxation congénitale de hanche : tri du vrai et du faux.
 + Une limitation d’abduction alerte ⇄ Une abduction ample alerte
+~ Bébé né par le siège : vrai ou faux sur l’examen de ses hanches ?
 
 @ r61-suiv-q2-vis1
 = Signes d’alerte de malvoyance chez le nourrisson ? ⇒ Leucocorie ; Errance du regard ; Nystagmus ; Strabisme
@@ -16125,11 +16152,13 @@ x On diversifie dès 2 mois ⇄ On diversifie entre 4 et 6 mois
 = Nourrisson non allaité : laits à ne pas utiliser ? ⇒ Lait de vache ; Lait de chèvre ; Boisson au riz ; Boisson à l’amande
 ~ Quelles boissons ne remplacent jamais un lait infantile ?
 ~ Biberons d’un nourrisson : quels laits sont proscrits ?
+~ Avant un an, sans allaitement : quels « laits » du commerce refuser ?
 
 @ r61-nour-x-ch2
 = APLV du nourrisson non allaité : ordonne les laits de substitution. ⇒ Hydrolysat poussé de protéines
 ~ APLV sans allaitement : quel lait d’abord, lequel ensuite ?
 ~ Du premier lait de remplacement au dernier recours : remets en ordre.
+~ Bébé allergique au lait de vache : dans quel ordre essayer les préparations ?
 
 @ r61-nour-x-ci1
 = Allaitement maternel et maladies maternelles : vrai ou faux ? ⇒ Vrai
@@ -16151,6 +16180,7 @@ x Le lait maternel couvre les besoins ⇄ Le lait maternel ne couvre pas les bes
 ~ Vitamine K orale chez un nouveau-né au biberon : combien de prises ?
 ~ Bébé non allaité : combien de fois donner la vitamine K ?
 - Aucune dose / Une dose quotidienne pendant un an
+~ Biberon exclusif depuis la naissance : combien d’ampoules de vitamine K au total ?
 
 @ r61-nour-y-di1
 = Diversification alimentaire du nourrisson : vrai ou faux ? ⇒ Vrai
@@ -16206,6 +16236,7 @@ x La vitamine C se donne chaque jour en gouttes ⇄ Seules les vitamines K et D 
 ~ Quelle infection est nettement moins fréquente chez l’enfant allaité ?
 ~ Lait maternel : contre quelle infection digestive protège-t-il ?
 - Rougeole / Tuberculose / Gale
+~ Bienfait du sein chez le nourrisson : quelle maladie infectieuse très courante recule le plus ?
 
 @ r61-v70-048-02
 = Quelle infection maternelle contre-indique l’allaitement en France ? ⇒ HTLV-1
@@ -16219,12 +16250,14 @@ x La vitamine C se donne chaque jour en gouttes ⇄ Seules les vitamines K et D 
 ~ Nourrisson allergique au lait de vache : par quoi remplacer son biberon ?
 ~ APLV du nourrisson : quelle préparation infantile ?
 - Lait antireflux / Lait hypoallergénique partiel / Lait de brebis
+~ Sang dans les selles, APLV retenue, mère qui n’allaite plus : quelle préparation ?
 
 @ r61-v70-048-04
 = Teneur du lait maternel en protéines par rapport au lait de vache ? ⇒ Plus faible
 ~ Lait de femme et lait de vache : lequel a le moins de protéines ?
 ~ Protéines du lait maternel : quelle différence avec le lait de vache ?
 - Deux fois plus élevée / Très variable selon l’heure / Dix fois plus élevée
+~ Lait de femme : que dire de sa richesse en protéines face au lait de vache ?
 
 @ r61-v70-048-05
 = Diversification avant 4 mois : quel risque ? ⇒ Allergie et surpoids
@@ -16875,11 +16908,13 @@ x La vitamine C se donne chaque jour en gouttes ⇄ Seules les vitamines K et D 
 ~ Sonde posée, prépuce resté en arrière, gland gonflé : quel nom ?
 ~ Oubli de recalotter : quelle urgence ?
 - Hypertrophie du frein / Priapisme
+~ Patient sondé hier, verge douloureuse, anneau serré sous le gland : quel diagnostic ?
 
 @ r61-scrot-u-phim2
 = Associe chaque anomalie préputiale à sa définition. ⇒ Phimosis : décalottage impossible ; paraphimosis : étranglement
 ~ Prépuce qui bloque : quel mot pour quelle situation ?
 ~ Phimosis, paraphimosis, adhérences : relie à la définition.
+~ Prépuce de l’enfant : relie chaque terme à ce qu’il désigne.
 
 @ r61-scrot-u2-bou1
 = Adolescent, douleur scrotale brutale : diagnostic à retenir d’abord ? ⇒ Torsion du cordon spermatique
@@ -18988,6 +19023,7 @@ x Une visite est prévue chaque année jusqu’à 18 ans ⇄ Les visites s’esp
 ~ Se faire indemniser d’un aléa : vrai ou faux ?
 + La solidarité nationale paie ⇄ L’assureur du médecin paie
 + Le dommage est anormal au vu de l’état initial ⇄ Le dommage est prévisible et bénin
+~ Dommage lié aux soins, qui paie et quand : vrai ou faux ?
 
 @ r61-ethi-t-don2
 = Prélèvement d’organes post mortem : vrai ou faux ? ⇒ Évaluer
@@ -20412,6 +20448,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Fibrome de 3 cm sans symptôme : que proposer ?
 ~ Petit myome trouvé par hasard : quelle prise en charge ?
 - Embolisation / Agoniste de la GnRH / Biopsie du myome
+~ Échographie faite pour un DIU, fibrome intramural de 3 cm, aucune plainte : que faire ?
 
 @ edn-006-01-v58
 = Définition du travail en équipe pluriprofessionnelle ? ⇒ Métiers différents, objectifs communs
@@ -21683,21 +21720,25 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Facteurs de risque d’infection du site opératoire ? ⇒ Diabète déséquilibré ; Tabagisme ; Chirurgie contaminée ; Durée opératoire prolongée
 ~ Infection après chirurgie : qui est à risque ?
 ~ ISO : qu’est-ce qui l’augmente ?
+~ Bilan avant une opération : quels éléments font craindre une infection de la plaie ?
 
 @ r61-ssan-k3-eur1
 = Systèmes de santé en Europe : orientations communes ? ⇒ Recentrage sur les soins primaires ; Virage ambulatoire ; Développement de la prévention
 ~ Pays européens : vers quoi évoluent leurs systèmes de santé ?
 ~ Réformes de santé en Europe : quels traits communs ?
+~ Vieillissement et maladies chroniques : quelles réponses partagées par les pays européens ?
 
 @ lot-019-04
 = Sources de financement de la protection sociale ? ⇒ Cotisations sociales ; CSG ; Taxes sur le tabac
 ~ Protection sociale : d’où vient l’argent ?
 ~ Qu’est-ce qui finance la protection sociale ?
+~ Assurance maladie et retraites : quelles recettes les alimentent ?
 
 @ r61-mrar-a-org1
 = Maladies rares : organisation en France ? ⇒ Centres de référence ; Plans nationaux depuis 2005 ; Réseaux européens de référence
 ~ Maladies rares : quels dispositifs en France ?
 ~ Comment la France organise-t-elle les soins des maladies rares ?
+~ Affection touchant moins d’un sujet sur 2 000 : quelles structures françaises pour la soigner ?
 
 @ r61-rais-a-csa1
 = Controverse en santé : particularités ? ⇒ Enjeux vitaux individuels ; Conflits d’intérêts réels ; Rôle actif des patients
@@ -22696,6 +22737,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Vrai ou faux sur la démographie médicale en France ? ⇒ Inégale répartition territoriale
 ~ Médecins en France, nombre et répartition : vrai ou faux ?
 ~ Démographie des médecins français : vrai ou faux ?
+~ Nombre, âge et répartition des médecins français : vrai ou faux ?
 
 @ lot-003-17
 = Dynamique de la décision médicale : vrai ou faux ? ⇒ Processus dans le temps, révisable
@@ -23187,6 +23229,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Associe chaque situation de myome au traitement adapté. ⇒ Asymptomatique : abstention ; sous-muqueux type 0-1 : résection hystéroscopique ; désir de grossesse : myomectomie
 ~ Fibromes utérins : quelle prise en charge pour chaque patiente ?
 ~ Relie chaque situation de fibrome à son traitement.
+~ Fibrome : relie chaque présentation à la conduite qui convient.
 
 @ r61-pub-e3-lhrh1
 = Résultat et origine de la puberté précoce : appariez. ⇒ Appariement
@@ -23404,11 +23447,13 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Ressource de la protection sociale et nature : appariez. ⇒ Appariement
 ~ Financement de la Sécu : que désigne chaque terme ?
 ~ Cotisations, CSG, CRDS, ONDAM : quelle nature pour chacun ?
+~ Budget de la Sécurité sociale : relie chaque sigle ou ressource à sa définition.
 
 @ r61-mrar-a-org2
 = Dispositif et rôle : appariez. ⇒ Appariement
 ~ Maladies rares : à quoi sert chaque dispositif ?
 ~ Orphanet, France médecine génomique, réseaux européens : quel rôle ?
+~ Errance diagnostique : relie chaque dispositif à son rôle.
 
 @ lot-009-10
 = Associe chaque principe des mesures de protection à sa définition. ⇒ Nécessité, subsidiarité, proportionnalité, individualisation
@@ -23419,11 +23464,13 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Associe chaque forme clinique à sa description ⇒ Hanche luxable : sortie par Barlow
 ~ Luxation de hanche : que décrit chaque forme ?
 ~ Relie chaque constat de hanche à sa forme clinique.
+~ Instable, déjà sortie ou trop plate : relie chaque description à la forme de hanche.
 
 @ r61-suiv-o-hea1
 = HEADSS : lettre et thème exploré, appariez. ⇒ Appariement
 ~ HEADSS : quel sujet pour chaque lettre ?
 ~ Entretien avec un adolescent : que signifie chaque lettre ?
+~ Mener un entretien avec un adolescent grâce à HEADSS : relie lettres et sujets.
 
 @ r61-rech-m-pop1
 = Associer population et définition ⇒ Associer
@@ -23995,6 +24042,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Range chaque signe : cyphose posturale ou maladie de Scheuermann ? ⇒ Posturale : réductible ; Scheuermann : vertèbres cunéiformes
 ~ Dos rond de l’adolescent : postural ou Scheuermann ?
 ~ Trie ces signes : cyphose posturale ou maladie de Scheuermann.
+~ Adolescent voûté : à quelle cause rattacher chacun de ces signes ?
 
 @ r61-ampx-ancien
 = Règle d’avant la loi de bioéthique de 2021 ou règle actuelle ? ⇒ Infertilité pathologique exigée : avant
@@ -24660,12 +24708,14 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Couple infertile : quel facteur féminin pèse le plus ?
 ~ Chances de grossesse : quel critère compte le plus chez la femme ?
 - Régularité du sport / Taille de l’utérus / Âge des premières règles
+~ Deux ans d’essais sans grossesse : quelle donnée pèse le plus chez madame ?
 
 @ r61-mrar-b-def1
 = Maladie orpheline : définition ? ⇒ Maladie rare sans traitement curatif
 ~ Que désigne le terme « maladie orpheline » ?
 ~ Quand une maladie est-elle dite orpheline ?
 - Maladie sans antécédent familial / Maladie sans code dans la CIM / Maladie des patients sans aidant
+~ « Maladie orpheline » lu dans un dossier : que faut-il comprendre ?
 
 @ r61-ctr-n2-int2
 = Estroprogestatif chez une épileptique sous lamotrigine : risque ? ⇒ Baisse de la lamotrigine
@@ -27809,6 +27859,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Tête fémorale mal couverte : quelle usure attendre ?
 ~ Femme de 38 ans, boiterie depuis l’enfance, aine douloureuse : quelle complication ?
 - Gonarthrose isolée / Tendinite du moyen fessier / Fracture du col
+~ Toit du cotyle insuffisant depuis l’enfance : quelle maladie articulaire avant 50 ans ?
 
 @ r61-v71-012-26
 = Quel trouble la PCL-5 dépiste-t-elle après des violences ? ⇒ Trouble de stress post-traumatique
@@ -28816,6 +28867,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quel délai sépare l’injection d’ovulation de la libération de l’ovocyte ?
 ~ hCG injectée lundi à 21 heures en PMA : combien attendre pour la ponction ?
 - 2 heures environ / 72 heures environ / 10 jours environ
+~ FIV : combien de temps après le déclenchement programmer la ponction au bloc ?
 
 @ r61-v71-047-09
 = Bébé né par le siège, hanches stables : quel dépistage programmer ? ⇒ Échographie à 1 mois

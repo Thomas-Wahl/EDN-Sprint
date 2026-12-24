@@ -2201,6 +2201,7 @@ x Elle lève une strangulation ⇄ Elle ne lève pas une strangulation
 ~ Obstacle jéjunal : quand apparaissent les vomissements ?
 ~ Quel profil de vomissements situe l’obstacle en haut ?
 - Rares et fécaloïdes d’emblée / En fin d’évolution / Provoqués
+~ Grêle bloqué juste après l’angle de Treitz : quel caractère ont les vomissements ?
 
 @ r61-v70-354-02
 = Loi de Laplace dans l’occlusion colique : où se perfore le côlon ? ⇒ Cæcum
@@ -2321,6 +2322,7 @@ x Elle lève une strangulation ⇄ Elle ne lève pas une strangulation
 ~ Masse inguinale dure et vomissements : quel traitement ?
 ~ Quelle conduite devant une hernie irréductible douloureuse ?
 - Glace et repos / Antispasmodique
+~ Boule de l’aine irréductible depuis six heures, arrêt des gaz : quel traitement ?
 
 @ r61-v70-354-20
 = Cancer du côlon gauche en occlusion : quelle dérivation ? ⇒ Colostomie d’amont
@@ -3084,6 +3086,7 @@ x Une hématémèse vient du côlon ⇄ Une hématémèse vient d’au-dessus du
 ~ Hématémèse, toutes causes : laquelle est la plus fréquente ?
 ~ Quelle lésion saigne le plus souvent en amont du Treitz ?
 - Œsophagite / Angiodysplasie / Hémobilie
+~ Méléna isolé chez un consommateur d’ibuprofène : quelle lésion probable ?
 
 @ r61-v70-355-05
 = Hémoglobine à l’arrivée d’un saignement aigu : que vaut-elle ? ⇒ Faussement rassurante
@@ -3321,6 +3324,7 @@ x Une hématémèse vient du côlon ⇄ Une hématémèse vient d’au-dessus du
 = Associe chaque position de l’appendice à sa présentation clinique ⇒ Appariement position et forme clinique
 ~ Où est l’appendice d’après les signes ?
 ~ Relie chaque situation de l’appendice à ses signes.
+~ Dos, bassin, sous le foie : que ressent-on selon l’emplacement de l’appendice ?
 
 @ r61-app-atb-seule
 = Traitement de l’appendicite non compliquée : vrai ou faux ? ⇒ Antibiothérapie seule possible chez l’adulte sélectionné, mais récidive ≈ 30 % ; pas si stercolithe
@@ -3398,12 +3402,14 @@ x Une réévaluation est prévue à un mois ⇄ Une réévaluation est prévue �
 ~ Appendice dans le bassin : que trouve l’examen ?
 ~ Appendice plongeant dans le petit bassin : quel geste d’examen fait mal ?
 - Percussion lombaire indolore / Signe de Cullen
+~ Appendice pelvien, paroi abdominale souple : quelle exploration réveille la douleur ?
 
 @ r61-app-e-psoas1
 = Appendicite rétrocæcale : attitude antalgique du membre inférieur droit ? ⇒ Flexion de hanche
 ~ Appendice derrière le cæcum : comment le patient tient-il sa cuisse droite ?
 ~ Psoïtis : quelle position soulage la jambe droite ?
 - Extension du genou / Adduction de cuisse
+~ Appendicite et muscle psoas irrité : quelle posture adopte le patient couché ?
 
 @ r61-app-e3-gros1
 = Appendicite chez la femme enceinte, échographie non contributive : examen ? ⇒ IRM sans injection
@@ -3848,6 +3854,7 @@ x Le patient a très faim ⇄ Le patient n’a pas faim
 ~ Enfant suspect d’appendicite : quel petit exercice révèle la douleur ?
 ~ Quelle épreuve ludique teste l’irritation péritonéale chez l’enfant ?
 - Compter à l’envers / Écrire son nom
+~ 8 ans, douleur à droite : quel jeu proposer dans la salle d’examen ?
 
 @ r61-v70-356-02
 = Douleur de fosse iliaque droite de l’enfant après une rhinopharyngite : quel diagnostic différentiel ? ⇒ Adénolymphite mésentérique
@@ -3926,6 +3933,7 @@ x Le patient a très faim ⇄ Le patient n’a pas faim
 ~ Douleur de McBurney sans complication : quelle fièvre typique ?
 ~ Quelle élévation de température accompagne une appendicite débutante ?
 - 39 à 41 °C / Hypothermie / 36,5 °C
+~ Thermomètre d’une appendicite vue tôt : quelle fourchette ?
 
 @ r61-v70-356-14
 = Abcès du Douglas après appendicectomie : quel symptôme rectal ? ⇒ Ténesme et glaires
@@ -5323,6 +5331,7 @@ x On balaye la bouche au doigt à l’aveugle ⇄ On ne retire que ce qu’on vo
 ~ Il s’étouffe avec une cacahuète puis siffle d’un côté : quelle cause ?
 ~ Sifflement d’un seul poumon chez un petit : que craindre ?
 - Coqueluche / Mucoviscidose
+~ 2 ans, quinte soudaine en jouant avec des perles, un poumon muet : quelle cause ?
 
 @ r61-dra-j-enf2
 = Enfant polypnéique, poumons libres, polyurie et amaigrissement : cause ? ⇒ Acidocétose diabétique
@@ -5480,6 +5489,7 @@ x On balaye la bouche au doigt à l’aveugle ⇄ On ne retire que ce qu’on vo
 ~ Enfant essoufflé, poumons normaux : quel test au doigt ?
 ~ Polypnée sans bruit anormal : que vérifier tout de suite ?
 - Test à la sueur / Radiographie du bassin
+~ 6 ans, respire vite et fort, SpO2 à 100 %, boit beaucoup : que mesurer ?
 
 @ r61-dra-pneumo-radio
 = Radiographie : opacité alvéolaire systématisée avec bronchogramme aérique ? ⇒ Pneumonie
@@ -5702,6 +5712,7 @@ x L’âge typique est 10 ans ⇄ L’âge typique est de 1 à 3 ans
 ~ Il respire mal et s’endort : quel signe fait préparer l’intubation ?
 ~ Détresse respiratoire : quel signe l’emporte sur la saturation ?
 - Pouls à 95/min / Expectoration claire
+~ Asthme grave, FR qui ralentit : quel signe neurologique annonce l’épuisement ?
 
 @ r61-dra-w-gravite-ph
 = Gravité lue sur les gaz du sang : vrai ou faux ? ⇒ Acidose hypercapnique = gravité
@@ -9910,6 +9921,7 @@ x L’érythromycine gêne la vision ⇄ L’érythromycine vide l’estomac
 ~ Cercle vicieux de la panique : vrai ou faux ?
 + L’évitement entretient le trouble ⇄ L’exposition entretient le trouble
 + La caféine peut déclencher une crise ⇄ Le magnésium peut déclencher une crise
+~ Peur d’avoir peur, évitements, fausses alertes : vrai ou faux ?
 
 @ r61-pa-w2-epa2
 = Épaule douloureuse : vrai ou faux ? ⇒ Vrai/Faux
@@ -10374,6 +10386,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 = Complications d’une occlusion intestinale ? ⇒ Déshydratation extracellulaire ; Ischémie intestinale ; Perforation diastatique du cæcum ; Pneumopathie d’inhalation
 ~ Occlusion non traitée : que craindre ?
 ~ Intestin bloqué : quelles complications ?
+~ Occlusion vue au troisième jour : quels dangers locaux et généraux ?
 
 @ r61-panq-mecanismes
 = Mécanismes et facteurs de risque de l’attaque de panique ? ⇒ Hyperventilation avec hypocapnie ; Interprétation catastrophiste des sensations ; Consommation de cannabis ; Antécédents familiaux de troubles anxieux
@@ -10647,11 +10660,13 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 = Âge de l’enfant et traumatisme typique : appariez. ⇒ Appariement
 ~ Traumatismes de l’enfant : lequel à quel âge ?
 ~ Relie chaque âge à son accident typique.
+~ Avant la marche, puis école, puis adolescence : quelle lésion attendre ?
 
 @ r61-prot-m-cons1
 = Associer situation et délai ⇒ Associer
 ~ Fracture : combien de temps pour consolider ?
 ~ Relie chaque situation osseuse à son délai.
+~ Bras, jambe, retard : associe chaque os ou état à son temps de réparation.
 
 @ r61-panq-l-epi2
 = Phénomène et prévalence vie entière : appariez. ⇒ Appariement
@@ -10760,6 +10775,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 = Range chaque cause : occlusion par strangulation ou par obstruction ? ⇒ Strangulation : bride, volvulus, hernie étranglée ; obstruction : tumeur, iléus biliaire
 ~ Occlusion : strangulation ou obstruction ?
 ~ Trie ces causes d’occlusion selon leur mécanisme.
+~ Anse étranglée ou lumière bouchée : classe chaque cause d’occlusion.
 
 @ lot-363-11
 = Complication propre au col ou commune aux fractures du fémur proximal ? ⇒ Col : ostéonécrose, pseudarthrose ; communes : infection, luxation de prothèse, perte d’autonomie
@@ -10794,6 +10810,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 = Attaque de panique : enchaînement cognitif dans l’ordre ? ⇒ Ordre
 ~ Panique : comment s’emballe la crise, étape par étape ?
 ~ Ordonne le cercle vicieux cognitif de la panique.
+~ « Je vais faire une crise cardiaque » : dans quel ordre la panique s’emballe-t-elle ?
 
 @ r61-plat-m-isc1
 = Ischémie sous contention : ordonner la conduite ⇒ Ordonner
@@ -10835,12 +10852,14 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Nourrisson non marchant, fracture du fémur inexpliquée : que redouter ?
 ~ Fracture fémorale du nourrisson sans explication cohérente : première hypothèse ?
 - Rachitisme carentiel / Ostéosarcome / Ostéomyélite aiguë
+~ 5 mois, cuisse cassée, « il a roulé du canapé » : que suspecter ?
 
 @ r61-prot-m-cons2
 = Consolidation en mauvaise position : terme ? ⇒ Cal vicieux
 ~ Os consolidé avec un défaut d’axe : comment le nomme-t-on ?
 ~ Fracture consolidée mais déformée : nom de cette complication ?
 - Ostéite / Ostéonécrose / Cal hypertrophique
+~ Avant-bras soudé de travers après le plâtre : quel mot sur le compte rendu ?
 
 @ r61-pa-ov4-fq1
 = Sous ofloxacine, douleur brutale du tendon d’Achille : conduite ? ⇒ Arrêter la fluoroquinolone
@@ -11278,6 +11297,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quel signe décrit une douleur au relâchement brusque de la main ?
 ~ Enfant qui crie quand la main se lève, pas quand elle appuie : quel signe ?
 - Signe de Kernig / Signe de Grey-Turner / Signe de Giordano
+~ Décompression brusque de la fosse iliaque droite : quel éponyme ?
 
 @ r61-v71-356-03
 = Marche courbée, cuisse droite fléchie, fièvre : quel signe d’une appendicite cachée derrière le cæcum ? ⇒ Psoïtis
@@ -11296,6 +11316,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quelle température s’attend-on à lire dans une appendicite simple ?
 ~ Appendicite confirmée depuis douze heures, sans abcès : quelle température probable ?
 - 36 à 37 °C / 38,9 à 39,9 °C / 41 à 42 °C
+~ Appendice enflammé sans perforation : quelle fourchette thermique ?
 
 @ r61-v71-356-06
 = Appendicite avec pollakiurie, ténesme et toucher rectal douloureux : quel siège ? ⇒ Pelvien
@@ -11315,6 +11336,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quel ébranlement simple révèle une irritation péritonéale ?
 ~ Homme plié en deux à chaque quinte : quel geste reproduit sa douleur ?
 - Le sifflement / La déglutition / La rotation du cou
+~ Péritoine irrité à droite : quel effort, sans toucher le ventre, réveille la douleur ?
 
 @ r61-v71-357-13
 = Pleurs paroxystiques et pâleur à 9 mois : quelle image échographique en coupe transversale ? ⇒ Cocarde
@@ -11822,12 +11844,14 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quelle douleur fait confondre une appendicite avec une pyélonéphrite ?
 ~ 10 ans, 38 °C, mal au dos d’un côté, ventre souple : quel siège trompe ?
 - Hypochondre gauche / Mollet droit / Périnée
+~ Appendicite rétrocæcale : où la douleur se projette-t-elle ?
 
 @ r61-v71-356-13
 = Appendicite plongeant dans le petit bassin : quel signe urinaire apparaît ? ⇒ Pollakiurie
 ~ Quel signe fait prendre une appendicite basse pour une cystite ?
 ~ 12 ans, urine toutes les demi-heures, 38 °C, ECBU stérile : quel signe trompeur ?
 - Incontinence / Polyurie nocturne / Dysurie d’effort
+~ Appendice au contact de la vessie : quel trouble mictionnel ?
 
 @ r61-v71-363-01
 = Poignet cassé en compression-extension : vers où part le fragment du radius ? ⇒ Déplacement postérieur
@@ -11860,12 +11884,14 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quelle affection virale imite l’appendicite chez l’enfant ?
 ~ 7 ans, nez qui coule, fosse iliaque droite sensible, ganglions à l’échographie : quel diagnostic ?
 - Maladie de Crohn / Mucoviscidose / Constipation
+~ Fausse appendicite après une rhinopharyngite : quel nom lui donner ?
 
 @ r61-v71-356-15
 = Tout-petit fébrile : quelle posture de la jambe trahit l’appendicite ? ⇒ Cuisse droite fléchie
 ~ Quelle position un enfant prend-il quand l’appendice touche le psoas ?
 ~ 2 ans, 38,5 °C, pleure si on étend sa hanche : quelle position prend-il ?
 - Hanche en abduction forcée / Jambe pendante / Dos cambré
+~ Bébé fébrile, refus de marcher, psoas irrité : quelle attitude du membre inférieur ?
 
 @ r61-v71-352-02
 = Combien de temps dure le plus souvent une attaque de panique ? ⇒ 20 à 30 minutes
@@ -11879,6 +11905,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quel produit radio-opaque sert de test dans une occlusion du grêle ?
 ~ Bride probable, ventre peu douloureux, sonde en place : que donner par la sonde ?
 - Huile de paraffine / Bleu de méthylène / Gélatine
+~ Occlusion du grêle non compliquée : quel contraste hydrosoluble donner ?
 
 @ r61-v71-354-14
 = Syndrome d’Ogilvie qui dure : quel médicament peut contracter le côlon ? ⇒ Néostigmine
@@ -12158,6 +12185,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Pourquoi un polype retiré la semaine passée saigne-t-il tardivement ?
 ~ Coloscopie thérapeutique il y a neuf jours, sang rouge ce matin : quelle explication ?
 - Hémorroïde irritée / Colite infectieuse / Ischémie du rectum
+~ Hémorragie au huitième jour d’une polypectomie : quel phénomène local ?
 
 @ r61-v71-362-04
 = Plaque posée il y a douze jours, plaie qui coule : quelle complication ? ⇒ Infection précoce

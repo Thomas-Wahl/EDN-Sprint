@@ -2239,6 +2239,7 @@ x Une faiblesse d’un bras est habituelle ⇄ Une faiblesse d’un bras fait cr
 = Range chaque critère IRM : dissémination spatiale ou temporelle ? ⇒ Spatiale : lésions dans ≥ 2 zones typiques ; temporelle : lésions d’âges différents
 ~ IRM de SEP : preuve dans l’espace ou dans le temps ?
 ~ Critères IRM de SEP : trie espace et temps.
+~ Plusieurs endroits ou plusieurs époques : que démontre chaque image de SEP ?
 
 @ r61-sep-e-pev1
 = SEP : anomalie des potentiels évoqués visuels ? ⇒ Allongement de la latence P100
@@ -2361,6 +2362,7 @@ x Une faiblesse d’un bras est habituelle ⇄ Une faiblesse d’un bras fait cr
 ~ SEP : comment une seule IRM prouve-t-elle deux époques ?
 ~ Plaques anciennes et récentes sur la même IRM : à quoi les voit-on ?
 - Lésions toutes de même taille / Lésions calcifiées
+~ Premier épisode de SEP, IRM avec gadolinium : quel aspect prouve deux dates différentes ?
 
 @ r61-sep-n-dis2
 = McDonald 2017 : élément du LCS remplaçant la dissémination temporelle ? ⇒ Bandes oligoclonales
@@ -3275,6 +3277,7 @@ x L’arrêt du traitement est libre après 1 mois sans crise ⇄ L’arrêt se 
 ~ État de mal convulsif sans crise unique de plus de 5 minutes : quel critère ?
 ~ Deux crises convulsives rapprochées : qu’est-ce qui définit l’état de mal ?
 - Crise survenant au réveil / Morsure de langue pendant la crise
+~ Deux convulsions coup sur coup : quel constat entre elles définit l’état de mal ?
 
 @ r61-epi-e-eme2
 = État de mal persistant malgré benzodiazépine : délai avant la 2e ligne ? ⇒ 10 à 15 minutes
@@ -3310,6 +3313,7 @@ x L’arrêt du traitement est libre après 1 mois sans crise ⇄ L’arrêt se 
 ~ Écolier souvent dans la lune quelques secondes : que montre l’EEG ?
 ~ Absences typiques : quel tracé électrique ?
 - Ondes lentes triphasiques / Bouffées-suppressions
+~ Fille de 7 ans, dizaines de petites absences par jour : quelle signature EEG ?
 
 @ r61-epi-g-eme1
 = État de mal tonico-clonique : durée au-delà de laquelle le risque de séquelles augmente ? ⇒ 30 minutes
@@ -3368,6 +3372,7 @@ x Une crise myoclonique est focale par définition ⇄ Une crise myoclonique est
 = Classification ILAE 2017 : catégories de causes ? ⇒ Génétique ; Structurelle ; Infectieuse ; Métabolique
 ~ Quelles familles de causes d’épilepsie la ligue internationale retient-elle ?
 ~ Causes d’épilepsie : catégories de la classification de 2017 ?
+~ Étiologies des épilepsies selon l’ILAE : quelles cases dans le classement ?
 
 @ r61-epi-r-cf1
 = Associer caractéristique et type de convulsion fébrile ⇒ Associer
@@ -3679,12 +3684,14 @@ x Un traitement de fond est commencé ⇄ Aucun traitement de fond n’est comme
 ~ Absences plus fréquentes après un nouveau traitement : lequel ?
 ~ Quel médicament ne pas donner à un enfant qui a des absences ?
 - Valproate / Clobazam / Acide folique
+~ Petites absences de l’enfant : quel antiépileptique les fait empirer ?
 
 @ r61-v70-105-14
 = Enfant avec absences pluriquotidiennes : quel EEG ? ⇒ Pointes-ondes à 3 Hz
 ~ Écolier qui décroche 10 secondes, 20 fois par jour : quelle anomalie électrique ?
 ~ Quel tracé signe une épilepsie-absences ?
 - Suppression-bursts / Rythme alpha / Ondes triphasiques
+~ Hyperpnée au cabinet, regard vide dix secondes : quel tracé attendre ?
 
 @ r61-v70-105-15
 = Entre quels âges surviennent les convulsions fébriles ? ⇒ 3 mois à 5 ans
@@ -3698,6 +3705,7 @@ x Un traitement de fond est commencé ⇄ Aucun traitement de fond n’est comme
 ~ Crises persistantes après clonazépam : combien de doses au maximum ?
 ~ Quel nombre maximal de doses de clonazépam ?
 - 6 / 5 / 8
+~ Convulsions qui durent, clonazépam répété : après combien d’injections changer de classe ?
 
 @ r61-v70-105-17
 = État de mal tonico-clonique : quelle mortalité approximative ? ⇒ 10 à 20 %
@@ -3924,6 +3932,7 @@ x Un traitement de fond est commencé ⇄ Aucun traitement de fond n’est comme
 = Syndrome parkinsonien : signes contre une maladie de Parkinson ? ⇒ Chutes dans les 3 premières années ; Absence de réponse à la lévodopa ; Paralysie de la verticalité du regard
 ~ Qu’est-ce qui fait douter d’une maladie de Parkinson ?
 ~ Syndrome parkinsonien atypique : quels drapeaux rouges ?
+~ Parkinsonien depuis deux ans : quels éléments annoncent un syndrome plus grave ?
 
 @ r61-pk-b-flag2
 = Syndrome parkinsonien asymétrique avec apraxie et main étrangère : diagnostic ? ⇒ Dégénérescence corticobasale
@@ -4079,12 +4088,14 @@ x Un traitement de fond est commencé ⇄ Aucun traitement de fond n’est comme
 ~ Parkinsonien qui bouge trop une heure après sa lévodopa : quel phénomène ?
 ~ Mouvements involontaires quand la lévodopa agit au maximum : quel nom ?
 - Crise d’épilepsie / Syndrome des jambes sans repos
+~ Parkinson de longue date, danse involontaire au meilleur moment de la journée : quel nom ?
 
 @ r61-pk-ov4-fin1
 = Parkinson depuis {6-10} ans, blocages avant chaque prise de lévodopa : phénomène ? ⇒ Akinésie de fin de dose
 ~ Parkinsonien bloqué juste avant la prise suivante : quel nom ?
 ~ La lévodopa ne tient plus jusqu’à la prise suivante : de quoi parle-t-on ?
 - Dystonie focale primitive / Syndrome malin des neuroleptiques
+~ {6-10} ans de Parkinson, raideur qui revient une heure avant le comprimé : quel nom ?
 
 @ r61-pk-ov4-hto1
 = Parkinson, malaises au lever, PA couchée {140-150}, debout {100-110} mmHg : diagnostic ? ⇒ Hypotension orthostatique
@@ -4714,6 +4725,7 @@ x Une atrophie prouve la maladie ⇄ Une atrophie peut avoir d’autres causes
 ~ Saignement ancien sous la dure-mère : quelle forme au scanner ?
 ~ Hématome sous-dural : comment le reconnaître sur l’image ?
 - Anneau autour d’une nécrose / Triangle cortical hypodense
+~ Chute il y a six semaines, sujet sous AVK : quel aspect du saignement au scanner ?
 
 @ r61-conf-b-hsd2
 = HSD chronique bilatéral : piège au scanner ? ⇒ Pas de déviation de la ligne médiane
@@ -4899,6 +4911,7 @@ x La démence débute en quelques heures ⇄ La démence débute en plusieurs mo
 = Quelles mesures non médicamenteuses dans la confusion du sujet âgé ? ⇒ Repères temporels ; Lunettes et appareils auditifs ; Présence des proches
 ~ Comment apaiser un patient âgé confus sans médicament ?
 ~ Confusion : quels aménagements de l’environnement prévoir ?
+~ 85 ans, confuse la nuit dans une chambre inconnue : que mettre en place ?
 
 @ r61-conf-u-cau1
 = Confusion du sujet âgé : médicaments souvent en cause ? ⇒ Anticholinergiques ; Benzodiazépines ; Antihistaminiques de 1re génération
@@ -5296,6 +5309,7 @@ x Une benzodiazépine est donnée en première intention ⇄ Les benzodiazépine
 ~ Comment éclairer la chambre d’un sujet âgé confus ?
 ~ Quel aménagement nocturne diminue les hallucinations d’un confus ?
 - Lumière rouge vive / Volets ouverts / Écran allumé
+~ Il voit des ombres au mur à 3 heures du matin : quel éclairage installer ?
 
 @ r61-v70-108-15
 = Confusion par sevrage alcoolique : quelle classe devient le traitement de choix ? ⇒ Benzodiazépines
@@ -5314,6 +5328,7 @@ x Une benzodiazépine est donnée en première intention ⇄ Les benzodiazépine
 ~ Sujet âgé confus depuis ce matin : l’hôpital est-il nécessaire ?
 ~ Syndrome confusionnel au domicile : faut-il l’envoyer à l’hôpital ?
 - Non, EHPAD d’emblée / Oui, en rééducation / Non, sauf fièvre
+~ Aîné désorienté depuis hier : un passage à l’hôpital s’impose-t-il ?
 
 @ r61-v70-108-18
 = Contention physique d’un confus : quelle condition légale ? ⇒ Prescription médicale
@@ -5781,6 +5796,7 @@ x Une benzodiazépine est donnée en première intention ⇄ Les benzodiazépine
 = Astasie-abasie : lésions en cause ? ⇒ Atteinte frontale ; Atteinte sous-corticale ; Hydrocéphalie à pression normale
 ~ Il ne sait plus se tenir ni marcher : où est la lésion ?
 ~ Astasie-abasie : quelles causes cérébrales ?
+~ Perte de la station debout sans paralysie : quelles lésions rechercher à l’IRM ?
 
 @ r61-marc-c3-ex1
 = Examen d’un trouble de la marche : épreuves à réaliser ? ⇒ Lever de chaise ; Station unipodale ; Marche sur la pointe des pieds
@@ -5816,6 +5832,7 @@ x Une benzodiazépine est donnée en première intention ⇄ Les benzodiazépine
 ~ Yeux fermés, le patient dévie lentement d’un côté : quelle atteinte ?
 ~ Romberg qui penche toujours du même côté : quelle origine ?
 - Extrapyramidale / Musculaire
+~ Debout, yeux clos, il penche peu à peu à droite : quel système est touché ?
 
 @ r61-marc-f-int1
 = Faiblesse des jambes apparaissant à la marche, sans douleur, régressant au repos : origine ? ⇒ Médullaire
@@ -5879,6 +5896,7 @@ x Une benzodiazépine est donnée en première intention ⇄ Les benzodiazépine
 ~ Il ne tient plus debout, mais tout est normal allongé : quel terme ?
 ~ Marche impossible sans déficit au lit : quel nom ?
 - Drop attack / Steppage bilatéral
+~ Il pédale bien dans son lit mais s’effondre debout : quel terme ?
 
 @ r61-marc-x2-ppc1
 = Syndrome post-chute : signes ? ⇒ Rétropulsion ; Appui sur les talons ; Peur de tomber
@@ -6238,6 +6256,7 @@ x La plupart des nourrissons font leurs nuits à 1 mois ⇄ Les nuits complètes
 = SAOS : mesures thérapeutiques ? ⇒ Pression positive continue ; Perte de poids ; Arrêt de l’alcool le soir ; Orthèse d’avancée mandibulaire
 ~ Apnées du sommeil : que proposer ?
 ~ Traiter un SAOS : quels moyens ?
+~ IAH à 40, somnolence, IMC à 34 : quelles mesures ?
 
 @ r61-somm-r2-amy1
 = Aspect d’une hypertrophie amygdalienne obstructive à l’examen ? ⇒ Amygdales jointives sur la ligne médiane ; Plus de 75 % de l’oropharynx ; Débord des piliers
@@ -7800,6 +7819,7 @@ x L’automédication ne compte pas ⇄ L’automédication est recherchée
 = Prurit : éléments de l’examen clinique ? ⇒ Distinguer lésions primaires et de grattage ; Examiner les plis ; Examiner le cuir chevelu
 ~ Il se gratte : comment examiner sa peau ?
 ~ Prurit : que regarder pendant l’examen ?
+~ Prurit sans cause évidente : comment mener l’inspection du patient ?
 
 @ r61-prur-u2-pec1
 = Prurit : mesures de prise en charge ? ⇒ Traiter la cause ; Émollients et toilette au syndet ; Éviter les irritants ; Naltrexone dans les cholestases
@@ -8318,6 +8338,7 @@ x La maladie est contagieuse ⇄ La maladie n’est pas contagieuse
 ~ Escarre : combien de temps d’appui suffit ?
 ~ Appui prolongé d’un sujet âgé : quand une escarre peut-elle naître ?
 - Dix jours / Six semaines
+~ Fémur cassé, vieille dame au sol toute la nuit : quel délai pour une escarre ?
 
 @ r61-imob-d-prec2
 = Lever après alitement : complication cardiovasculaire précoce ? ⇒ Hypotension orthostatique
@@ -9554,17 +9575,20 @@ x Le calcium seul remplace le traitement de fond ⇄ Calcium et vitamine D ne so
 ~ Cortisone et os : que sais-tu ?
 ~ Os sous corticoïdes : vrai ou faux ?
 + Un bisphosphonate peut être donné ⇄ Une dose de fluor est donnée
+~ Trois mois de prednisone prévus : vrai ou faux sur le squelette ?
 
 @ r61-osp-z-ca2
 = Médicaments responsables d’ostéoporose secondaire ? ⇒ Corticoïdes au long cours ; Anti-aromatases ; Agonistes de la GnRH
 ~ Quels médicaments fragilisent l’os ?
 ~ Ostéoporose causée par un traitement : lequel suspecter ?
+~ Fracture vertébrale à 50 ans : quels traitements rechercher sur l’ordonnance ?
 
 @ r61-osp-z-ca3
 = Ostéoporose sans cause chez un homme de {28-40} ans, bilan normal : forme ? ⇒ Idiopathique du sujet jeune
 ~ Homme de {28-40} ans, fractures, aucune cause trouvée : quelle ostéoporose ?
 ~ Ostéoporose à la trentaine et bilan négatif : comment la nommer ?
 - Liée à l’immobilisation / Génétique dominante
+~ Deux fractures vertébrales à {28-40} ans, enquête étiologique négative : quel diagnostic ?
 
 @ r61-osp-z-dm1
 = Ostéodensitométrie : vrai ou faux ? ⇒ Vrai
@@ -10289,6 +10313,7 @@ x Elle se limite aux maladies ⇄ Elle inclut l’autonomie et l’entourage
 = Sujet âgé : syndromes gériatriques révélant une affection aiguë ? ⇒ Chute ; Confusion ; Perte d’autonomie
 ~ Personne âgée malade : quels signes trompeurs révèlent le problème ?
 ~ Il tombe, il se perd : quels syndromes cachent une maladie aiguë ?
+~ Pneumonie sans fièvre ni toux à 88 ans : quels tableaux peuvent la révéler ?
 
 @ r61-pag-r-vp1
 = Associer mode de vieillissement et définition ⇒ Associer
@@ -10755,6 +10780,7 @@ x Elle se limite aux maladies ⇄ Elle inclut l’autonomie et l’entourage
 ~ Agitation dangereuse d’un patient dément : comment prescrire un psychotrope ?
 ~ Neuroleptique dans une démence : quelle règle de prescription ?
 - Injection retard mensuelle / Dose croissante sans réévaluation
+~ Patient dément frappant les soignants malgré l’approche douce : quel mode d’emploi du neuroleptique ?
 
 @ r61-tnc-d3-dlft1
 = Variante comportementale de DLFT : signes précoces ? ⇒ Désinhibition ; Hyperoralité ; Perte d’empathie
@@ -11974,6 +12000,7 @@ x Une image normale prouve qu’elle est inventée ⇄ Une image normale n’exc
 = Associer antalgique et palier OMS ⇒ Associer
 ~ Palier 1, 2 ou 3 : où ranger chaque antalgique ?
 ~ Relie chaque médicament à son palier OMS.
+~ Du plus simple à l’opioïde fort : range chaque antalgique.
 
 @ r61-alg-r3-dn4e1
 = Questionnaire DN4 : signes recherchés à l’examen clinique ? ⇒ Hypoesthésie au tact ; Hypoesthésie à la piqûre ; Allodynie au frottement
@@ -12210,6 +12237,7 @@ x Le soignant estime mieux que le patient ⇄ Le patient estime mieux sa douleur
 ~ Entorse douloureuse et gonflée : quelle classe associer au paracétamol ?
 ~ Quelle classe agit sur la composante inflammatoire ?
 - Prégabaline / Lidocaïne en patch / Duloxétine
+~ Cheville gonflée, chaude, EVA à 4 : quoi ajouter au paracétamol ?
 
 @ r61-v70-135-06
 = Morphine orale remplacée par la voie sous-cutanée : quel calcul de dose ? ⇒ Diviser par 2
@@ -14568,6 +14596,7 @@ x Un vaccin inactivé peut donner la maladie ⇄ Un vaccin inactivé ne donne pa
 ~ Taches violacées qui s’étendent et fièvre à la maison : premier geste ?
 ~ Purpura fulminans vu en visite : que faire avant l’ambulance ?
 - Transport sans traitement / Corticoïde intramusculaire
+~ Adolescent fébrile, tache purpurique de 5 mm, SMUR à trente minutes : quel geste ?
 
 @ r61-fiev-y-at2
 = Antibiothérapie urgente d’une fièvre sans diagnostic : vrai ou faux ? ⇒ Vrai
@@ -14621,6 +14650,7 @@ x Toute fièvre de 24 heures mérite un antibiotique ⇄ La plupart des fièvres
 ~ Suspicion de méningite et scanner nécessaire : quel ordre des actes ?
 ~ Quelle conduite si la ponction lombaire ne peut être faite tout de suite ?
 - Sérologie d’abord / Transfert sans soin / Corticoïde seul
+~ Méningite probable, crise convulsive récente, scanner d’abord : que faire sans attendre ?
 
 @ r61-v70-147-05
 = Fièvre de l’enfant bien tolérée : à partir de combien de jours réexaminer ? ⇒ 3 jours
@@ -14753,6 +14783,7 @@ x Une radiographie des sinus est nécessaire au diagnostic ⇄ Le diagnostic de 
 ~ Sinusite à prélever : à quel endroit du nez ?
 ~ Où recueillir le pus d’un sinus sans ponction ?
 - Cavum à l’aveugle / Narine après mouchage
+~ Sinusite de l’immunodéprimé, bactériologie voulue : où passer l’écouvillon ?
 
 @ r61-sin-def
 = Infections ORL hautes : associe chaque infection à sa définition ⇒ Appariement infections naso-sinusiennes
@@ -14930,6 +14961,7 @@ x Une radiographie des sinus est nécessaire au diagnostic ⇄ Le diagnostic de 
 = Indications d’un prélèvement microbiologique dans une sinusite ? ⇒ Échec de deux antibiothérapies ; Sinusite compliquée ; Immunodépression
 ~ Quelles sinusites justifient une bactériologie ?
 ~ Sinusite : quand envoyer un prélèvement au laboratoire ?
+~ Pus sinusien : dans quelles situations la culture est-elle utile ?
 
 @ r61-sin-r2-eti1
 = Cause la plus fréquente des rhinosinusites aiguës de l’adulte ? ⇒ Virus
@@ -16295,6 +16327,7 @@ x Les membranes de la diphtérie se décollent facilement ⇄ Les membranes de l
 = OMA du jeune enfant : facteurs physiopathologiques ? ⇒ Trompe d’Eustache courte et horizontale ; Rhinopharyngite virale préalable ; Surinfection par la flore du rhinopharynx ; Hypertrophie adénoïdienne
 ~ Pourquoi le petit enfant fait-il tant d’otites ?
 ~ OMA : quels mécanismes chez le jeune enfant ?
+~ Crèche, 14 mois, quatrième otite : quelles particularités de l’âge l’expliquent ?
 
 @ r61-oto-i-phy2
 = OMA purulente : bactéries en cause ? ⇒ Pneumocoque ; Haemophilus influenzae ; Moraxella catarrhalis
@@ -16495,24 +16528,28 @@ x Les membranes de la diphtérie se décollent facilement ⇄ Les membranes de l
 ~ Gouttes dans l’oreille : que sais-tu ?
 ~ Traiter une otite externe : tri du vrai et du faux.
 + La baignade est à éviter pendant les soins ⇄ La baignade accélère la guérison
+~ Baigneur à l’oreille douloureuse, gouttes prescrites : vrai ou faux ?
 
 @ r61-oto-y-ex2
 = Diabétique âgé, otalgie intense persistante sous gouttes, otorrhée : diagnostic ? ⇒ Otite externe nécrosante
 ~ Diabétique de {70-85} ans, l’oreille fait mal malgré les gouttes : que craindre ?
 ~ Otite qui ronge l’os chez un diabétique : quel nom ?
 - Zona auriculaire / Cholestéatome
+~ {70-85} ans, diabète, douleur nocturne de l’oreille, paralysie faciale : quelle maladie ?
 
 @ r61-oto-y-se1
 = Otite séromuqueuse de l’enfant : vrai ou faux ? ⇒ Vrai
 ~ Otite séreuse de l’enfant : que sais-tu ?
 ~ Otite avec liquide derrière le tympan : tri du vrai et du faux.
 + Elle donne une surdité de transmission ⇄ Elle donne une surdité de perception
+~ Enfant qui monte le son de la télévision, tympans mats : vrai ou faux ?
 
 @ r61-oto-y-se2
 = Otite séromuqueuse non compliquée : traitement médicamenteux recommandé ? ⇒ Aucun
 ~ Otite séreuse : quel médicament donner ?
 ~ Liquide derrière le tympan : que prescrire en médicament ?
 - Vasoconstricteur nasal / Fluidifiant bronchique
+~ Tympan ambré à 4 ans, audition correcte, parents demandeurs d’un sirop : quelle ordonnance ?
 
 @ r61-v70-150-01
 = Otites moyennes aiguës récidivantes : combien d’épisodes en 6 mois ? ⇒ 3
@@ -18052,6 +18089,7 @@ x La coloscopie est systématique à 25 ans ⇄ La coloscopie est réservée aux
 ~ Marche perdue, force conservée : vrai ou faux ?
 + Une rétropulsion est fréquente ⇄ Un steppage est fréquent
 + Une hydrocéphalie à pression normale est évoquée ⇄ Une sciatique est évoquée
+~ 80 ans, rétropulsion, pieds aimantés au sol : vrai ou faux sur ce trouble ?
 
 @ r61-dipl-x2-plan1
 = Diplopie après fracture du plancher orbitaire : vrai ou faux ? ⇒ Vrai/Faux
@@ -18264,6 +18302,7 @@ x Le kinésithérapeute prescrit un arrêt ⇄ Le kinésithérapeute établit un
 ~ Angine puis frissons et toux : vrai ou faux ?
 x Le streptocoque A en est la cause ⇄ L’antibiotique dure 3 à 6 semaines
 x Le début suit l’angine de 2 mois ⇄ Le début suit l’angine d’environ une semaine
+~ Cou gonflé, frissons, nodules pulmonaires après une angine : vrai ou faux ?
 
 @ r61-ang-a-cpl2
 = Complications post-streptococciques : vrai ou faux ? ⇒ Évaluer
@@ -19343,6 +19382,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Trouble de l’érection : quelle image demander d’emblée ?
 ~ Bilan initial d’une dysfonction érectile : faut-il une imagerie ?
 - Scanner du pelvis / IRM hypophysaire de principe / Cystographie
+~ Homme de 58 ans, érections faibles, examen normal : quelle image prescrire ?
 
 @ r61-somm-d3-hyp1
 = Hypopnée : critères ? ⇒ Baisse ≥ 30 % avec désaturation ≥ 3 %
@@ -20328,11 +20368,13 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Quels diagnostics différentiels évoquer devant un déficit androgénique chez un homme âgé ? ⇒ Hyperprolactinémie ; Hémochromatose ; Traitement par opioïdes ; Dépression ; Hypothyroïdie
 ~ Homme âgé fatigué, testostérone basse : quels autres diagnostics ?
 ~ Déficit androgénique : avec quoi le confondre ?
+~ 72 ans, libido en baisse et fatigue : quelles maladies miment un DALA ?
 
 @ r61-meno-e3-dala1
 = Déficit androgénique de l’homme âgé : causes à éliminer ? ⇒ Hyperprolactinémie ; Syndrome d’apnées du sommeil ; Traitement opioïde
 ~ Avant de conclure à un DALA : quelles causes chercher ?
 ~ Testostérone basse à 70 ans : que faut-il exclure ?
+~ Testostérone basse confirmée chez un aîné : quelles étiologies écarter avant de substituer ?
 
 @ r61-dfac-acne-medic
 = Quels médicaments peuvent induire une éruption acnéiforme ? ⇒ Corticoïdes ; Stéroïdes anabolisants ; Lithium ; Anti-EGFR
@@ -20620,6 +20662,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Éléments du syndrome de Lemierre ? ⇒ Thrombose de la veine jugulaire interne ; Fusobacterium necrophorum ; Emboles septiques pulmonaires ; Douleur cervicale latérale
 ~ Syndrome de Lemierre : quels éléments ?
 ~ Angine compliquée de phlébite jugulaire : quels traits ?
+~ 19 ans, angine puis fièvre et cou douloureux : quels éléments font un Lemierre ?
 
 @ r61-mvta-dystonie
 = Quelles sont des dystonies focales ? ⇒ Torticolis spasmodique ; Blépharospasme ; Crampe de l’écrivain
@@ -22200,6 +22243,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Terrain et complication du parvovirus B19 : appariez. ⇒ Appariement
 ~ Parvovirus B19 : que redouter chez chacun ?
 ~ Relie chaque terrain à son atteinte par le parvovirus B19.
+~ Grossesse, hémolyse chronique, immunodépression : que provoque le parvovirus B19 ?
 
 @ r61-mvta-semio
 = Associez chaque mouvement anormal à sa description. ⇒ Chorée → brusque, irrégulier, imprévisible
@@ -23067,6 +23111,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Combien d’items comporte le DN4 ?
 ~ DN4 : quel est le nombre de questions et signes ?
 - 5 / 15 / 30
+~ Dépister une douleur neuropathique avec le DN4 : sur combien de points ?
 
 @ r61-marc-n-img1
 = Trouble de la marche d’installation brutale : imagerie ? ⇒ En urgence
@@ -23128,30 +23173,35 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Crise vertigineuse : combien de temps donner un sédatif vestibulaire ?
 ~ Antivertigineux sédatifs : au bout de combien de temps les arrêter ?
 - 7 jours / 10 jours / 1 mois
+~ Névrite vestibulaire, acétylleucine débutée : quelle durée ne pas dépasser ?
 
 @ r61-vert-e-epl1
 = VPPB du canal postérieur : séances de manœuvre libératoire habituellement nécessaires ? ⇒ Une à deux
 ~ VPPB postérieur : combien de manœuvres suffisent en général ?
 ~ Combien de séances d’Epley pour guérir un VPPB ?
 - Trois à cinq par jour / Dix à quinze / Une par trimestre
+~ Vertige bref au lever, Dix-Hallpike positif : combien de séances prévoir ?
 
 @ r61-vieil-u3-soc1
 = Vieillissement : transition sociale majeure exposant à l’isolement ? ⇒ Veuvage
 ~ Quel événement social du grand âge favorise le plus l’isolement ?
 ~ Sujet âgé : perte affective fréquente menant à l’isolement ?
 - Mariage d’un enfant / Reprise d’une activité associative / Départ en voyage
+~ 81 ans, ne sort plus, repas sautés : quel événement de vie rechercher ?
 
 @ r61-erd-photo-megalerytheme
 = Joues rouges en paire de gifles puis éruption en dentelle des membres : diagnostic ? ⇒ Mégalérythème épidémique
 ~ Enfant aux joues très rouges, puis éruption réticulée des bras : maladie ?
 ~ Aspect de joues giflées suivi d’un érythème en guirlande : diagnostic ?
 - Rubéole / Maladie de Kawasaki / Érythème polymorphe
+~ École maternelle, joues écarlates puis dentelle rosée sur les bras : quelle maladie ?
 
 @ r61-alg-o-meo2
 = Usage récréatif répété de protoxyde d’azote : complication neurologique ? ⇒ Sclérose combinée de la moelle
 ~ Protoxyde d’azote inhalé à répétition : quelle atteinte neurologique ?
 ~ Paresthésies et ataxie chez un consommateur de protoxyde d’azote : lésion ?
 - Maladie de Parkinson / Sclérose en plaques / Botulisme
+~ Étudiant, ballons chaque week-end, jambes engourdies, marche ébrieuse : quelle lésion ?
 
 @ r61-mvta-asterixis
 = Astérixis : quel type de mouvement anormal ? ⇒ Myoclonie négative
@@ -25163,6 +25213,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quelle destruction musculaire suit des crises qui durent ?
 ~ Quarante minutes de crise, urines couleur porto, CPK à 30 000 : quelle complication ?
 - Dystrophie / Tendinite / Syndrome de Volkmann
+~ État de mal convulsif, créatinine qui monte : quelle atteinte musculaire en cause ?
 
 @ r61-v71-105-11
 = Convulsions qui résistent au clonazépam : après combien de minutes passer à la suite ? ⇒ 10 à 15 minutes
@@ -25187,6 +25238,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quelle benzodiazépine intraveineuse arrête une crise qui dure ?
 ~ Crise de huit minutes, perfusion posée : que préparer dans la seringue ?
 - Prazépam / Alprazolam / Clorazépate oral
+~ Convulsions aux urgences, voie veineuse prête : quelle molécule en premier ?
 
 @ r61-v71-105-15
 = Quel barbiturique injecte-t-on quand la benzodiazépine a échoué ? ⇒ Phénobarbital
@@ -25712,6 +25764,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Que recherche-t-on derrière des lunettes de vidéonystagmoscopie ?
 ~ Vertige, yeux calmes à la lumière du jour, lunettes de Frenzel posées : que cherche-t-on ?
 - Tester les couleurs / Dilater la pupille / Lire de près
+~ Vertigineux examiné sous lunettes de Frenzel : quel intérêt ?
 
 @ r61-v71-103-04
 = Quelle atteinte signe un nystagmus vertical pur ? ⇒ Atteinte centrale
@@ -26113,6 +26166,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quelle infection du conduit menace le nerf facial du diabétique âgé ?
 ~ Homme de 78 ans, diabète, polype du conduit, CRP à 80 : quelle otite ?
 - Otomycose / Otite phlycténulaire / Otite adhésive
+~ Paralysie faciale et otorrhée chez un diabétique : de quelle otite s’agit-il ?
 
 @ r61-v71-150-04
 = Otite externe sur tympan perforé : quel traitement local ? ⇒ Gouttes de fluoroquinolone
@@ -26277,6 +26331,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quelle maladie le score de Scheltens aide-t-il à évoquer ?
 ~ 72 ans, répète ses questions, Scheltens à 3 des deux côtés : quelle maladie ?
 - Maladie de Wilson / Maladie de Binswanger / Sclérose en plaques
+~ Atrophie hippocampique bilatérale, amnésie qui progresse : quel diagnostic ?
 
 @ r61-v71-132-16
 = Quelle démence s’aggrave par paliers après de petits AVC ? ⇒ Trouble neurocognitif vasculaire
@@ -26467,6 +26522,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Que prescrire en dernier recours à un confus agité ?
 ~ Opérée de la hanche, arrache sa perfusion malgré sa fille à côté : que prescrire ?
 - Morphine titrée / Anticholinergique injectable / Contention seule
+~ Aidante présente, causes traitées, agitation toujours dangereuse : quel médicament ?
 
 @ r61-v71-108-25
 = Trois à six mois après une confusion : que programmer ? ⇒ Évaluation cognitive
@@ -26487,6 +26543,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quelle molécule des urgences bannir en cas de maladie de Lewy ?
 ~ Lewy connu, agité la nuit aux urgences : quelle ampoule laisser dans l’armoire ?
 - Rivastigmine / Donépézil / Paracétamol
+~ Sujet raide avec hallucinations visuelles, agité : quel antipsychotique éviter absolument ?
 
 @ r61-v71-108-28
 = Un sujet âgé brutalement désorienté relève-t-il de l’hôpital ? ⇒ Oui, urgence médicale
@@ -26500,12 +26557,14 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Pourquoi dépister la confusion chez un patient calme et ralenti ?
 ~ Cinquième jour d’hôpital, dort, mange peu, « très sage » : quel risque ?
 - Refus de soins agressif / Simulation fréquente / Crises convulsives
+~ Patient âgé trop sage : pourquoi rechercher une confusion ?
 
 @ r61-v71-108-30
 = Quel type de confusion passe pour une dépression ? ⇒ Forme hypoactive
 ~ Quel tableau confusionnel les équipes repèrent-elles le moins ?
 ~ Ralenti depuis l’opération, répond un mot sur deux, regard vide : quelle forme ?
 - Forme onirique / Forme maniaque / Forme convulsive
+~ Confusion sans agitation, patient apathique : quelle présentation ?
 
 @ r61-v71-108-31
 = Quel matériel posé à l’admission entretient la confusion et doit partir vite ? ⇒ Sonde urinaire
@@ -26657,18 +26716,21 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quel parkinsonisme touche surtout les jambes de l’hypertendu ?
 ~ Hypertendu, lacunes multiples, pieds collés au sol, mains agiles : quelle origine ?
 - Génétique / Traumatique / Métabolique
+~ Syndrome parkinsonien du bas du corps chez un hypertendu : quelle étiologie ?
 
 @ r61-v71-106-13
 = Quel neuroleptique caché, prescrit pour vomir moins, raidit le sujet âgé ? ⇒ Métopimazine
 ~ Quelle phénothiazine antiémétique peut imiter une maladie de Parkinson ?
 ~ 79 ans, nausées traitées un mois, depuis elle est raide et lente : quel médicament ?
 - Aprépitant / Scopolamine / Phloroglucinol
+~ Antivomitif courant et syndrome parkinsonien du sujet âgé : lequel suspecter ?
 
 @ r61-v71-106-14
 = Quel examen scintigraphique visualise les transporteurs de dopamine du striatum ? ⇒ DaTSCAN
 ~ Tremblement douteux : quel examen explore la voie nigrostriée ?
 ~ Tremblement d’attitude et de repos, neurologue hésitant : quel examen demander ?
 - Angio-IRM / Doppler des carotides / Ponction lombaire
+~ Tremblement essentiel ou Parkinson : quelle imagerie fonctionnelle départage ?
 
 @ r61-v71-138-05
 = Douleur décrite de façon délirante : quelle erreur le médecin risque-t-il ? ⇒ Méconnaître une cause organique
@@ -26999,6 +27061,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quelle dégénérescence temporale fait perdre le vocabulaire et les visages ?
 ~ Enseignante de 62 ans, « girafe ? je ne connais pas ce mot » : quelle maladie ?
 - Surdité verbale pure / Paralysie supranucléaire / Mutisme akinétique
+~ Atrophie temporale antérieure gauche, « c’est quoi, un citron ? » : quelle maladie ?
 
 @ r61-v71-132-22
 = Ronfleur somnolent aux trous de mémoire : quel traitement nocturne ? ⇒ Pression positive continue
@@ -27012,6 +27075,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quelle démence s’accompagne d’une perte des transporteurs de la dopamine ?
 ~ Hallucinations de petits animaux, raideur, chutes, fluctuations : quelle maladie ?
 - Dépression mélancolique / Encéphalopathie hépatique / Paralysie générale
+~ DaTSCAN anormal chez un patient dément qui voit des enfants au salon : quelle pathologie ?
 
 @ r61-v71-133-01
 = Salle de bains d’une octogénaire : par quoi remplacer la baignoire ? ⇒ Douche de plain-pied
