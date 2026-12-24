@@ -729,3 +729,10 @@ C(Carte("v71-035-15", "035-13", "maladies", "Le test avant tout", "unique", 1,
     "Urgence",
     "Un dosage d’hCG systématique y conduit.",
     ("CNGOF · Recommandations pour la pratique clinique, ménométrorragies (2008) et saignements utérins anormaux", "https://cngof.fr"), saisie=unique("+Grossesse extra-utérine", "Polype du col hémorragique", "Endométriose", "Vaginite")))
+C(Carte("v71-035-16", "035-03", "signes", "Un calendrier qui parle", "unique", 1,
+    "Irritabilité et seins tendus chaque mois : quand ces symptômes disparaissent-ils ?",
+    ["Avec l’arrivée des règles"],
+    ["Phase lutéale", "Agenda sur deux cycles"],
+    "Moment",
+    "Ils occupent la phase lutéale.",
+    ("CNGOF · Référentiel de gynécologie, item 35 Anomalies du cycle menstruel, métrorragies", "https://cngof.fr"), saisie=unique("+Avec l’arrivée des règles", "Au milieu du cycle", "À l’ovulation", "Après la ménopause seulement")))

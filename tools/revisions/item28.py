@@ -574,3 +574,10 @@ C(Carte("v71-028-06", "028-02", "germes", "Un germe du tube digestif", "unique",
     "Bactérie",
     "C’est un bacille à Gram négatif de la flore digestive.",
     ("SPILF · Diagnostic et antibiothérapie des infections urinaires bactériennes communautaires de l’adulte (2015, actualisation 2017)", "https://www.infectiologie.com"), saisie=unique("+Escherichia coli", "Streptococcus agalactiae", "Proteus mirabilis", "Staphylococcus saprophyticus")))
+C(Carte("v71-028-07", "028-11", "imagerie", "Deux cœurs à surveiller", "unique", 1,
+    "Fièvre et fosse lombaire douloureuse à 30 SA : quel enregistrement pour le bébé ?",
+    ["Rythme cardiaque fœtal"],
+    ["Contractions associées", "Menace d’accouchement prématuré"],
+    "Enregistrement",
+    "On cherche aussi des contractions.",
+    ("SPILF · Diagnostic et antibiothérapie des infections urinaires bactériennes communautaires de l’adulte (2015, actualisation 2017)", "https://www.infectiologie.com"), saisie=unique("+Rythme cardiaque fœtal", "Électroencéphalogramme", "Holter maternel", "Tocométrie seule")))

@@ -802,3 +802,10 @@ C(Carte("v71-166-17", "166-11", "medicaments", "Inutile contre un virus", "uniqu
     "Classe",
     "Il est réservé à la surinfection bactérienne.",
     ("CMIT · ECN.Pilly, item 166 Grippe", "https://www.infectiologie.com"), saisie=unique("+Antibiotique", "Antipyrétique", "Antiviral", "Antalgique")))
+C(Carte("v71-166-18", "166-14", "seuils", "Un anniversaire vaccinal", "unique", 1,
+    "Vaccin contre la grippe : à partir de quel âge le proposer sans autre condition ?",
+    ["65 ans"],
+    ["Avant, selon le terrain", "Chaque automne"],
+    "Âge",
+    "Avant, il dépend du terrain.",
+    ("Ministère de la santé · Calendrier des vaccinations et recommandations vaccinales 2025 ; HAS 2023, vaccination grippale des enfants", "https://sante.gouv.fr"), saisie=unique("+65 ans", "40 ans", "55 ans", "80 ans")))

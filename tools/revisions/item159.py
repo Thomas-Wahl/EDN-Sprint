@@ -1100,3 +1100,24 @@ C(Carte("v71-159-24", "159-04", "germes", "Un squatteur de caverne", "unique", 2
     "Champignon",
     "Il peut provoquer une hémoptysie grave.",
     ("CMIT · ECN.Pilly, Maladies infectieuses et tropicales, item 159", "https://www.infectiologie.com"), saisie=unique("+Aspergillus", "Candida", "Cryptococcus", "Pneumocystis jirovecii")))
+C(Carte("v71-159-25", "159-13", "seuils", "Rouge orangé au réveil", "unique", 2,
+    "Tuberculose, adulte de 60 kg, 600 mg de rifampicine : quelle dose par kilo ?",
+    ["10 mg/kg"],
+    ["Prise unique à jeun", "Urines orangées"],
+    "Posologie",
+    "Elle se prend en une fois, à jeun.",
+    ("CMIT · ECN.Pilly, Maladies infectieuses et tropicales, item 159", "https://www.infectiologie.com"), saisie=unique("+10 mg/kg", "1 mg/kg", "25 mg/kg", "50 mg/kg")))
+C(Carte("v71-159-26", "159-13", "seuils", "Quatre puis deux", "unique", 1,
+    "Tuberculose pulmonaire : pendant combien de temps donne-t-on quatre antibiotiques ?",
+    ["2 premiers mois"],
+    ["Puis bithérapie quatre mois", "Pyrazinamide et éthambutol arrêtés"],
+    "Période",
+    "Une bithérapie de quatre mois suit.",
+    ("CMIT · ECN.Pilly, Maladies infectieuses et tropicales, item 159", "https://www.infectiologie.com"), saisie=unique("+2 premiers mois", "2 premières semaines", "4 premiers mois", "6 premiers mois")))
+C(Carte("v71-159-27", "159-13", "medicaments", "Le nerf optique surveillé", "unique", 1,
+    "Tuberculose : quel antibiotique impose un contrôle des couleurs et de l’acuité visuelle ?",
+    ["Éthambutol"],
+    ["Névrite optique", "Arrêt au premier trouble"],
+    "Antibiotique",
+    "Il peut léser le nerf optique.",
+    ("CMIT · ECN.Pilly, Maladies infectieuses et tropicales, item 159", "https://www.infectiologie.com"), saisie=unique("+Éthambutol", "Rifampicine", "Isoniazide", "Pyrazinamide")))

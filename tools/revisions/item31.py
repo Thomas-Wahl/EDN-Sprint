@@ -571,3 +571,10 @@ C(Carte("v71-031-07", "031-10", "complications", "Mal au dos à chaque contracti
     "Conséquence",
     "Une extraction instrumentale est plus souvent nécessaire.",
     ("CNGOF · Gynécologie obstétrique, référentiel du Collège, item 31 Accouchement, délivrance et suites de couches ; RPC prévention de la protraction du travail (2020)", "https://www.cngof.fr"), saisie=unique("+Travail plus long, douleurs lombaires", "Expulsion en quelques minutes", "Hémorragie avant la naissance", "Rupture prématurée des membranes")))
+C(Carte("v71-031-08", "031-16", "mecanismes", "Fertile avant de le savoir", "unique", 2,
+    "Mère qui n’allaite pas : à partir de quel moment peut-elle ovuler de nouveau ?",
+    ["Dès le 21e jour"],
+    ["Avant le retour de couches", "Contraception à prévoir"],
+    "Moment",
+    "L’ovulation précède le retour de couches.",
+    ("HAS · Contraception chez la femme en post-partum (fiche mémo 2013, actualisée 2019)", "https://www.has-sante.fr"), saisie=unique("+Dès le 21e jour", "Dès le 3e jour", "Après 3 mois", "Après 6 mois")))

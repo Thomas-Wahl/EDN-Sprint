@@ -879,3 +879,17 @@ C(Carte("v71-364-29", "364-09", "complications", "L’artère du pli du coude", 
     "Vaisseau",
     "Le nerf médian l’accompagne.",
     ("Société française d’orthopédie pédiatrique (SOFOP) · Référentiel du collège d’orthopédie, item 364", "https://www.sofop.org"), saisie=unique("+Artère brachiale", "Artère axillaire", "Artère sous-clavière", "Artère carotide")))
+C(Carte("v71-364-30", "364-10", "signes", "Le doigt sur le bon versant", "unique", 2,
+    "Enfant tombé du toboggan, fracture du condyle latéral : où fait-on mal en appuyant ?",
+    ["Face externe du coude"],
+    ["Ecchymose du même côté", "Trait articulaire"],
+    "Siège",
+    "L’ecchymose apparaît du même côté.",
+    ("Société française d’orthopédie pédiatrique (SOFOP) · Référentiel du collège d’orthopédie, item 364", "https://www.sofop.org"), saisie=unique("+Face externe du coude", "Pli du coude", "Pointe de l’olécrane", "Face interne du coude")))
+C(Carte("v71-364-31", "364-10", "seuils", "L’âge des toboggans", "unique", 2,
+    "Fracture du condyle latéral de l’humérus : dans quelle tranche d’âge surtout ?",
+    ["5 à 7 ans"],
+    ["Noyau d’ossification visible", "Chute sur la main"],
+    "Tranche",
+    "Le trait se lit mal, car le cartilage est invisible.",
+    ("Société française d’orthopédie pédiatrique (SOFOP) · Référentiel du collège d’orthopédie, item 364", "https://www.sofop.org"), saisie=unique("+5 à 7 ans", "0 à 1 an", "12 à 14 ans", "16 à 18 ans")))

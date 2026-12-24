@@ -575,3 +575,31 @@ C(Carte("v71-365-12", "365-06", "maladies", "La main après la résine", "unique
     "Syndrome",
     "On l’appelle aujourd’hui SDRC de type 1.",
     ("SOFCOT · Référentiel du collège d’orthopédie et de traumatologie, item 365", "https://www.sofcot.fr"), saisie=unique("+Algodystrophie", "Ostéomyélite", "Neuropathie ulnaire", "Arthrose post-traumatique")))
+C(Carte("v71-365-13", "365-03", "prises-en-charge", "Contre l’œdème", "unique", 1,
+    "Poignet immobilisé depuis une heure : où tenir la main les deux premiers jours ?",
+    ["Au-dessus du cœur"],
+    ["Écharpe, coussin la nuit", "Moins d’œdème"],
+    "Position",
+    "Cela diminue l’œdème.",
+    ("SFAR 2011 · Prévention de la maladie thromboembolique veineuse périopératoire et immobilisation du membre inférieur", "https://sfar.org"), saisie=unique("+Au-dessus du cœur", "Le long du corps", "Sous l’oreiller, bras pendant", "Dans l’eau froide")))
+C(Carte("v71-365-14", "365-03", "complications", "Une lame qui chauffe", "unique", 3,
+    "Scie oscillante sur un plâtre épais : quelle lésion de la peau peut-elle causer ?",
+    ["Brûlure"],
+    ["Échauffement", "Mouvements de va-et-vient brefs"],
+    "Lésion",
+    "La lame s’échauffe si on la fait glisser.",
+    ("SFAR 2011 · Prévention de la maladie thromboembolique veineuse périopératoire et immobilisation du membre inférieur", "https://sfar.org"), saisie=unique("+Brûlure", "Engelure", "Tatouage", "Urticaire")))
+C(Carte("v71-365-15", "365-03", "prises-en-charge", "Un anneau dangereux", "unique", 1,
+    "Main qui va gonfler sous une immobilisation : quel objet enlever d’abord ?",
+    ["Bagues"],
+    ["Risque de garrot", "Savon ou coupe-anneau"],
+    "Objet",
+    "Elles feraient garrot.",
+    ("SFAR 2011 · Prévention de la maladie thromboembolique veineuse périopératoire et immobilisation du membre inférieur", "https://sfar.org"), saisie=unique("+Bagues", "Montre à l’autre bras", "Lunettes", "Boucles d’oreilles")))
+C(Carte("v71-365-16", "365-03", "signes", "Le plâtre qui serre", "unique", 1,
+    "Avant-bras plâtré ce matin, sortie des urgences : quel aspect doit faire revenir tout de suite ?",
+    ["Doigts bleus ou froids"],
+    ["Syndrome de loges", "Fendre le plâtre"],
+    "Signe",
+    "Il faut alors fendre le plâtre.",
+    ("SFAR 2011 · Prévention de la maladie thromboembolique veineuse périopératoire et immobilisation du membre inférieur", "https://sfar.org"), saisie=unique("+Doigts bleus ou froids", "Doigts qui bougent bien", "Peau sèche", "Plâtre tiède au séchage")))

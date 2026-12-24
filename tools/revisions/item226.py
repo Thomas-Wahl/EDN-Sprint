@@ -1603,3 +1603,17 @@ C(Carte("v71-226-57", "226-11", "medicaments", "Le bas ne suffit pas", "unique",
     "Réponse",
     "Elle soulage la jambe, l’anticoagulant évite l’embolie.",
     ("HAS 2010 · Dispositifs de compression médicale", "https://www.has-sante.fr/jcms/c_1056657/fr/la-compression-medicale-dans-les-affections-veineuses-chroniques"), saisie=unique("+Non, elle s’y ajoute", "Oui, si le caillot est distal", "Oui, après une semaine", "Oui, chez le sujet jeune")))
+C(Carte("v71-226-58", "226-16", "imagerie", "Des zones ventilées, vides de sang", "unique", 2,
+    "Trois mois d’anticoagulant après une embolie, toujours essoufflé : quel examen d’abord ?",
+    ["Scintigraphie de ventilation-perfusion"],
+    ["HTP thromboembolique chronique", "Normale, elle l’écarte"],
+    "Examen",
+    "Normale, elle écarte l’hypertension pulmonaire thromboembolique chronique.",
+    ("ESC 2019 · Embolie pulmonaire aiguë", "https://doi.org/10.1093/eurheartj/ehz405"), saisie=unique("+Scintigraphie de ventilation-perfusion", "Radiographie de thorax", "Coronarographie", "Bronchoscopie")))
+C(Carte("v71-226-59", "226-15", "sante-publique", "La tumeur derrière le caillot", "unique", 2,
+    "Sur cent phlébites sans cause apparente, combien révèlent un cancer dans l’année ?",
+    ["≈ 5 %"],
+    ["Examen clinique et dépistages à jour", "Pas de scanner systématique"],
+    "Fréquence",
+    "On se limite à l’examen et aux dépistages à jour.",
+    ("SMV-SFMV 2019 · Prise en charge de la MTEV", "https://www.portailvasculaire.fr/sites/default/files/docs/2019_recommandations_mtev.pdf"), saisie=unique("+≈ 5 %", "≈ 0,1 %", "≈ 25 %", "≈ 50 %")))

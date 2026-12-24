@@ -125,3 +125,17 @@ C(Carte("mchr-j3-hand1", "119-01", "sante-publique", "Handicap et aidants : déf
     "Loi 2005",
     "Loi du 11 février 2005 : constitue un handicap toute limitation d’activité ou restriction de participation à la vie en société subie dans son environnement par une personne en raison d’une altération substantielle, durable ou définitive d’une ou plusieurs fonctions physiques, sensorielles, mentales, cognitives ou psychiques, ou d’un trouble de santé invalidant ; l’aidant est une personne non professionnelle qui vient en aide de manière régulière à un proche (≈ 9 à 11 millions en France).",
     LOI, saisie=vrai_faux("V Loi du 11 février 2005 | Loi du 4 mars 2002", "V Aidant non professionnel | Aidant salarié du médico-social", "F Environ 1 million d’aidants | Environ 9 à 11 millions d’aidants")))
+C(Carte("v71-119-01", "119-01", "sante-publique", "Ce que l’environnement empêche", "unique", 2,
+    "Subie dans son environnement, altération durable d’une fonction : quelle limitation ?",
+    ["Limitation d’activité"],
+    ["Dans son environnement", "Altération durable"],
+    "Limitation",
+    "Elle est subie dans un environnement donné.",
+    ("Collège des enseignants de SHS en santé · Référentiel, item 119 Soins et accompagnement dans la maladie chronique et le handicap", "https://www.cdshs.fr"), saisie=unique("+Limitation d’activité", "Limitation de revenus", "Limitation de vitesse", "Limitation de séjour")))
+C(Carte("v71-119-02", "119-01", "sante-publique", "Le malade qui sait", "unique", 2,
+    "Patient expert dans une équipe soignante : comment situer son savoir d’expérience ?",
+    ["Complémentaire des savoirs médicaux"],
+    ["Vécu de la maladie", "Éducation thérapeutique"],
+    "Place",
+    "Il nourrit l’éducation thérapeutique.",
+    ("Collège des enseignants de SHS en santé · Référentiel, item 119 Soins et accompagnement dans la maladie chronique et le handicap", "https://www.cdshs.fr"), saisie=unique("+Complémentaire des savoirs médicaux", "Supérieur aux savoirs médicaux", "Sans valeur pour l’équipe", "Réservé aux associations")))

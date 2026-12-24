@@ -764,3 +764,17 @@ C(Carte("v71-192-31", "192-09", "biologie", "Fatigue et prise de sang", "unique"
     "Conclusion",
     "Seuls des signes associés feraient poursuivre.",
     ("GEAI · Recommandations pour la recherche et l’interprétation des autoanticorps", "https://www.geai-immunologie.fr"), saisie=unique("+Non significatif sans clinique", "Lupus débutant à traiter", "Sclérodermie probable à explorer", "Vascularite à biopsier")))
+C(Carte("v71-192-32", "192-02", "sante-publique", "Neuf pour une", "unique", 1,
+    "Service de médecine interne, dix lupus systémiques : combien de femmes attend-on ?",
+    ["9"],
+    ["Âge de procréation", "Rôle des estrogènes"],
+    "Nombre",
+    "La maladie débute surtout à l’âge de procréer.",
+    ("Collège des enseignants d’immunologie (ASSIM) · Immunopathologie, item 192", "https://www.assim.refer.org"), saisie=unique("+9", "2", "5", "6")))
+C(Carte("v71-192-33", "192-02", "sante-publique", "L’exception masculine", "unique", 2,
+    "Contrairement au lupus, quel rhumatisme inflammatoire touche davantage l’homme jeune ?",
+    ["Spondyloarthrite axiale"],
+    ["HLA-B27", "Réveils nocturnes"],
+    "Rhumatisme",
+    "Il est lié au HLA-B27.",
+    ("Collège des enseignants d’immunologie (ASSIM) · Immunopathologie, item 192", "https://www.assim.refer.org"), saisie=unique("+Spondyloarthrite axiale", "Polyarthrite rhumatoïde", "Syndrome de Sjögren", "Sclérodermie systémique")))

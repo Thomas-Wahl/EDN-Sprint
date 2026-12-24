@@ -863,3 +863,10 @@ C(Carte("v71-078-21", "078-02", "mecanismes", "Un mélange explosif", "unique", 
     "Composé",
     "Il prolonge l’euphorie et augmente le risque de mort subite.",
     ("Collège universitaire national des enseignants d’addictologie (CUNEA) · Référentiel d’addictologie, item 78", "https://www.cunea.fr"), saisie=unique("+Cocaéthylène", "Benzoylecgonine", "Acétaldéhyde", "Méthylecgonine")))
+C(Carte("v71-078-22", "078-04", "prises-en-charge", "Trente secondes d’alcool", "unique", 1,
+    "Usager injecteur : que faire au pli du coude avant de piquer pour éviter les abcès ?",
+    ["Désinfecter la peau"],
+    ["Alcool puis séchage", "Kit stérile"],
+    "Geste",
+    "On laisse ensuite sécher.",
+    ("Collège universitaire national des enseignants d’addictologie (CUNEA) · Référentiel d’addictologie, item 78", "https://www.cunea.fr"), saisie=unique("+Désinfecter la peau", "Masser avec une pommade", "Garrotter dix minutes", "Réchauffer à la bougie")))

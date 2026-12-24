@@ -440,3 +440,10 @@ C(Carte("v71-077-06", "077-04", "complications", "Le cerveau désinhibé", "uniq
     "Complication",
     "Une décroissance lente la prévient.",
     ("HAS · Arrêt des benzodiazépines et médicaments apparentés : démarche du médecin traitant en ambulatoire (2015)", "https://www.has-sante.fr"), saisie=unique("+Crise convulsive", "Hémorragie digestive", "Coma hypothyroïdien", "Pancréatite")))
+C(Carte("v71-077-07", "077-05", "complications", "Deux calmants, un silence", "unique", 1,
+    "Diazépam avalé avec de la méthadone : quel accident mortel craindre ?",
+    ["Dépression respiratoire"],
+    ["Sédation additionnée", "Bradypnée"],
+    "Accident",
+    "Les effets sédatifs s’additionnent.",
+    ("CUNEA · Référentiel d’addictologie, item 77 Addiction aux benzodiazépines et apparentés", "https://www.cunea.fr"), saisie=unique("+Dépression respiratoire", "Crise hypertensive", "Hépatite fulminante", "Insuffisance rénale")))

@@ -1456,3 +1456,31 @@ C(Carte("v71-331-55", "331-14", "seuils", "Le même tempo que l’adulte", "uniq
     "Rythme",
     "Le thorax doit remonter entre deux pressions.",
     ("ERC 2021 · Réanimation pédiatrique", "https://doi.org/10.1016/j.resuscitation.2021.02.015"), saisie=unique("+100 à 120 par minute", "40 à 60 par minute", "70 à 80 par minute", "160 à 180 par minute")))
+C(Carte("v71-331-56", "331-16", "seuils", "Souffler avant d’appuyer", "unique", 1,
+    "Enfant de 4 ans en arrêt respiratoire : combien d’insufflations avant de masser ?",
+    ["5"],
+    ["Cause hypoxique le plus souvent", "Signes de circulation ensuite"],
+    "Nombre",
+    "La cause est le plus souvent hypoxique.",
+    ("ERC 2021 · Réanimation pédiatrique", "https://doi.org/10.1016/j.resuscitation.2021.02.015"), saisie=unique("+5", "1", "2", "15")))
+C(Carte("v71-331-57", "331-16", "seuils", "Deux soignants, un enfant", "unique", 1,
+    "Changement de masseur toutes les deux minutes : quel rythme à deux soignants ?",
+    ["15:2"],
+    ["Rythme de 100 à 120 par minute", "Changer de masseur toutes les 2 minutes"],
+    "Rapport",
+    "On change de masseur toutes les deux minutes.",
+    ("ERC 2021 · Réanimation pédiatrique", "https://doi.org/10.1016/j.resuscitation.2021.02.015"), saisie=unique("+15:2", "30:2", "5:1", "3:1")))
+C(Carte("v71-331-58", "331-16", "prises-en-charge", "Aucune veine ne vient", "unique", 1,
+    "Enfant en arrêt, aucune veine : dans quel os poser le trocart ?",
+    ["Tibia proximal"],
+    ["Face interne, sous la tubérosité", "Hors fracture du membre"],
+    "Os",
+    "On évite un membre fracturé.",
+    ("ERC 2021 · Réanimation pédiatrique", "https://doi.org/10.1016/j.resuscitation.2021.02.015"), saisie=unique("+Tibia proximal", "Sternum", "Crête iliaque", "Calcanéus")))
+C(Carte("v71-331-59", "331-16", "prises-en-charge", "Trop lent pour irriguer", "unique", 2,
+    "Enfant inconscient, pouls à 45, peau marbrée malgré la ventilation : que faire ?",
+    ["Masser"],
+    ["Fréquence < 60/min", "Mauvaise perfusion"],
+    "Geste",
+    "Le débit cardiaque ne suffit plus.",
+    ("ERC 2021 · Réanimation pédiatrique", "https://doi.org/10.1016/j.resuscitation.2021.02.015"), saisie=unique("+Masser", "Attendre l’avis du cardiologue", "Injecter du salbutamol", "Le verticaliser")))

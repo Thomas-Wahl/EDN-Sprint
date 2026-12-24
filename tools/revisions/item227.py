@@ -553,3 +553,10 @@ C(Carte("v71-227-09", "227-04", "methodologie", "Quand le stéthoscope se tait",
     "Ordre de grandeur",
     "Un doute conduit à l’échocardiographie.",
     ("Collège des enseignants de médecine vasculaire · Référentiel, item 227 Insuffisance veineuse chronique, varices", "https://www.cemv.fr"), saisie=unique("+Environ 70 à 80 %", "Environ 10 à 20 %", "Environ 30 à 40 %", "Presque 100 %")))
+C(Carte("v71-227-10", "227-02", "mecanismes", "Le cœur du mollet", "unique", 1,
+    "Marcher soulage les jambes lourdes : quel moteur chasse le sang veineux vers le haut ?",
+    ["Pompe musculaire du mollet"],
+    ["Valvules antireflux", "Semelle plantaire auparavant"],
+    "Moteur",
+    "Les valvules empêchent le reflux.",
+    ("Collège des enseignants de médecine vasculaire · Référentiel, item 227 Insuffisance veineuse chronique, varices", "https://www.cemv.fr"), saisie=unique("+Pompe musculaire du mollet", "Contraction des artérioles", "Battement de l’aorte", "Osmose capillaire")))

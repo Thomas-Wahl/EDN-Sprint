@@ -57,10 +57,10 @@
 ~ Voisin sans antécédent ou fils de malade : quel dépistage colorectal ?
 
 @ r61-ccr-c-fdr2
-= Père atteint à 48 ans d’un cancer colorectal : 1re coloscopie du fils ? ⇒ 43 ans
+= Père atteint à 48 ans d’un cancer colorectal : 1re coloscopie du fils ? ⇒ 38 ans
 ~ Père malade à 48 ans : à quel âge le fils fait-il sa coloscopie ?
 ~ Cancer du côlon du père à 48 ans : quand explorer son enfant ?
-- 45 ans / 38 ans
+- 45 ans / 55 ans
 ~ Son père a eu un cancer du côlon à 48 ans : première coloscopie quand ?
 
 @ r61-ccr-c-fdr3
@@ -42681,8 +42681,8 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Chromoendoscopie régulière avec biopsies : pour quelle maladie du côlon ?
 
 @ r61-v71-301-24
-= Frère opéré d’un cancer du côlon à 48 ans : quand débuter l’endoscopie chez sa sœur ? ⇒ 43 ans
-~ Cinq ans avant l’âge du parent atteint : que retenir s’il avait 48 ans ?
+= Frère opéré d’un cancer du côlon à 48 ans : quand débuter l’endoscopie chez sa sœur ? ⇒ 38 ans
+~ Dix ans avant l’âge du parent atteint : que retenir s’il avait 48 ans ?
 ~ « Ma mère a eu son cancer du côlon à 48 ans » : première coloscopie quand ?
 - 30 ans / 50 ans / 60 ans
 ~ Cancer colique dans la fratrie à 48 ans : à quel âge explorer les autres ?
@@ -44079,3 +44079,241 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Canule, ampoule, deux adultes à genoux près du tapis : combien de mg par kilo ?
 - 0,1 / 1,5 / 3
 ~ Valium rectal de l’enfant : quelle posologie, en mg/kg ?
+
+@ r61-v71-301-28
+= Coloscopie de dépistage : quelle lésion bénigne enlève-t-on pour éviter le cancer ? ⇒ Adénome
+~ Dysplasie, dix ans avant la dégénérescence : quelle lésion ?
+~ Anse métallique refermée sur un petit champignon rose du sigmoïde : quelle lésion probable ?
+- Ulcération / Angiodysplasie / Mélanose
+~ Séquence vers le carcinome colique : par quelle tumeur bénigne commence-t-elle ?
+
+@ r61-v71-332-32
+= Cœur comprimé par un épanchement, malade conscient et polypnéique : quel geste respiratoire redouter ? ⇒ Intubation
+~ Pression positive et retour veineux effondré : quel geste retarder après le drainage ?
+~ Laryngoscope déjà ouvert, péricarde plein, l’anesthésiste senior crie « stop » : quel geste interrompt-il ?
+- Aérosol / Radiographie / Pose d’une sonde gastrique
+~ Tamponnade : quelle manœuvre d’anesthésie peut provoquer l’arrêt cardiaque ?
+
+@ r61-v71-332-33
+= Tamponnade et jugulaires gonflées, chevilles œdémateuses : quelle ampoule laisser fermée ? ⇒ Diurétique
+~ Précharge à maintenir à tout prix : quelle classe serait délétère ?
+~ « Il est en surcharge », pense l’externe, l’échographie montre le cœur nageant : quelle classe écarter ?
+- Colloïde / Dobutamine / Paracétamol
+~ Jugulaires turgescentes par compression du cœur : quelle classe de l’insuffisance cardiaque nuirait ?
+
+@ r61-v71-334-39
+= Amnésie post-traumatique : au-delà de combien de temps le traumatisme est-il jugé sévère ? ⇒ > 7 jours
+~ Durée qui prédit le devenir cognitif : à partir de quand parle-t-on de forme grave ?
+~ « Je me souviens du départ, puis de la rééducation », casque fendu : quelle amnésie est grave ?
+- > 15 minutes / > 30 minutes / > 6 heures
+~ Souvenirs absents après un choc à la tête : quelle durée signe la gravité ?
+
+@ r61-v71-336-12
+= Diabétique inconscient à 0,30 g/L, aucune veine : quel produit injecter ? ⇒ Glucagon IM
+~ Kit orange du réfrigérateur, resucrer au réveil : quel traitement ?
+~ Compagne qui ouvre la boîte orange, il ne répond plus : que va-t-elle injecter ?
+- Sérum salé SC / Atropine IM / Hydrocortisone IM
+~ Hypoglycémie sévère à domicile, malade dans le coma : quelle injection de secours ?
+
+@ r61-v71-336-13
+= Enfant inconscient, 0,35 g/L, perfusion posée : quel volume de glucosé à 10 % ? ⇒ 2 à 3 mL/kg
+~ Injection lente puis relais continu, solution à 10 % : quel volume par kilo ?
+~ Fillette de 15 kg, pompe à insuline, seringue de glucosé en main : combien par kilo ?
+- 0,1 mL/kg / 8 mL/kg / 15 mL/kg
+~ Coma hypoglycémique pédiatrique : quel bolus de glucosé à 10 % ?
+
+@ r61-v71-336-14
+= Glucagon sans effet chez un diabétique de type 2 âgé : quel antidiabétique l’explique ? ⇒ Hypoglycémie aux sulfamides
+~ Récidives pendant des heures, rein insuffisant : quelle situation rend le glucagon inutile ?
+~ Glimépiride, clairance à 25, deuxième malaise de la nuit malgré l’injection : quelle situation ?
+- Hypoglycémie au jeûne court / Hypoglycémie à la gliptine / Hypoglycémie d’effort
+~ Injection de glucagon contre-productive : dans quel type d’accident ?
+
+@ r61-v71-301-29
+= Frère opéré d’un cancer colique à 50 ans : quel âge pour la première coloscopie ? ⇒ 40 ans
+~ Examen répété tous les cinq ans ensuite : à quel âge commencer pour cet apparenté ?
+~ « Mon père l’a eu à cinquante ans », dit une femme jeune : à quel âge l’examiner ?
+- 25 ans / 55 ans / 65 ans
+~ Père opéré d’un cancer du côlon à 50 ans : quand commencer la surveillance endoscopique ?
+
+@ r61-v71-346-18
+= Enfant fébrile qui a convulsé : quel tableau clinique impose la ponction lombaire ? ⇒ Syndrome méningé
+~ Raideur de nuque ou fontanelle bombée : quel syndrome décide de la ponction ?
+~ Une heure après la crise, il crie dès qu’on fléchit son cou : quel syndrome ?
+- Éruption virale / Gorge rouge / Toux grasse
+~ Crise fébrile : quel tableau clinique fait soupçonner une infection du système nerveux ?
+
+@ r61-v71-346-19
+= École, crise de six minutes, ordonnance dans le cartable : quel médicament sans piqûre ? ⇒ Midazolam buccal
+~ Seringue préremplie, entre gencive et joue : quel médicament ?
+~ Institutrice formée, enfant couché sur le tapis, étui jaune ouvert : que donne-t-elle ?
+- Carbamazépine à croquer / Ibuprofène oral / Mélatonine
+~ Crise prolongée à la maison : quelle benzodiazépine sans injection ?
+
+@ r61-v71-349-39
+= Jambe rouge et fébrile soulagée par ibuprofène depuis trois jours : quel danger ? ⇒ Forme nécrosante masquée
+~ Douleur et fièvre rendues trompeuses : quel risque avec cette automédication ?
+~ « Ça allait mieux avec les comprimés », puis des taches grises sur le mollet : que cachaient-ils ?
+- Insuffisance veineuse / Eczéma variqueux / Kyste poplité
+~ AINS et infection des parties molles : que peuvent-ils dissimuler ?
+
+@ r61-v71-336-15
+= Coma sous glibenclamide : pourquoi une injection de glucagon serait-elle une mauvaise idée ? ⇒ Il stimule la sécrétion d’insuline
+~ Pancréas encore actif, glucosé IV préféré : que ferait le glucagon ?
+~ Kit orange dans le sac, patient sous gliclazide : pourquoi s’abstenir de l’injecter ?
+- Il ralentit le cœur / Il détruit le foie / Il inhibe le cortisol
+~ Hypoglycémie due à un sulfamide : quel effet paradoxal du glucagon ?
+
+@ r61-v71-346-20
+= Convulsion d’un enfant qui persiste : après combien de minutes la traiter en état de mal ? ⇒ 5 minutes
+~ Moment d’administrer la benzodiazépine et d’appeler le 15 : après quelle durée ?
+~ Père à genoux, montre en main, secousses des quatre membres : quel délai avant la canule ?
+- 1 minute / 15 minutes / 60 minutes
+~ État de mal convulsif opérationnel de l’enfant : quelle durée de crise ?
+
+@ r61-v71-340-98
+= Altéplase à la troisième heure d’un AVC : quelle complication redoute-t-on le plus ? ⇒ Transformation hémorragique
+~ Céphalée et aggravation soudaine, scanner en urgence : quelle complication ?
+~ Il reparlait déjà, puis vomit et s’endort, perfusion en cours : que montrera le scanner ?
+- Abcès cérébral / Hydrocéphalie congénitale / Thrombose de la jambe
+~ AVC ischémique traité par fibrinolyse : quel accident cérébral craindre ?
+
+@ r61-v71-340-99
+= Lèvres et langue gonflées pendant l’altéplase chez un patient sous IEC : quelle complication ? ⇒ Angio-œdème
+~ Voies aériennes menacées, bradykinine en cause : quelle complication ?
+~ Sa voix devient pâteuse, un côté de la langue déborde, perfusion en route : que suspecter ?
+- Fracture de mandibule / Hypoglycémie / Abcès amygdalien
+~ Thrombolyse et inhibiteur de l’enzyme de conversion : quelle réaction ORL ?
+
+@ r61-v71-303-04
+= Induration du nombril chez un malade amaigri : que signifie ce nodule de Sœur Marie-Joseph ? ⇒ Métastase ombilicale
+~ Cancer digestif ou ovarien évolué, pronostic sombre : que signifie ce nodule ?
+~ Infirmière de bloc, compresse iodée arrêtée sur un nombril dur comme une bille : que craindre ?
+- Omphalite / Endométriose cutanée / Lipome
+~ Nodule périombilical dur d’un cancer évolué : quelle nature ?
+
+@ r61-v71-303-05
+= Tumeurs ovariennes bilatérales à cellules en bague à chaton : quel nom leur donner ? ⇒ Tumeur de Krukenberg
+~ Origine gastrique le plus souvent, fibroscopie à faire : quel éponyme ?
+~ Anatomopathologiste perplexe : « ces ovaires viennent de l’estomac » : quel nom écrit-il ?
+- Tumeur d’Ewing / Tumeur de Pancoast / Tumeur de Warthin
+~ Dissémination ovarienne d’un adénocarcinome gastrique : quel éponyme ?
+
+@ r61-v71-303-06
+= Homme de 65 ans, satiété précoce et ferritine basse : quel examen en premier ? ⇒ Gastroscopie avec biopsies
+~ Preuve histologique d’abord, extension ensuite : quel examen ?
+~ « Je n’arrive plus à finir mon steak », ceinture resserrée de trois crans : quel examen ?
+- Coloscopie virtuelle / Test respiratoire à l’urée / pH-métrie
+~ Suspicion de cancer de l’estomac : par quel examen l’affirmer ?
+
+@ r61-v71-313-17
+= Grosse bourse indolore qui laisse passer la lumière : quel diagnostic ? ⇒ Hydrocèle
+~ Liquide dans la vaginale, testicule masqué : quel diagnostic ?
+~ Pièce éteinte, lampe de poche, la bourse rosit comme une lanterne : quel diagnostic ?
+- Varicocèle / Torsion / Orchi-épididymite
+~ Collection liquidienne autour du testicule : comment la nomme-t-on ?
+
+@ r61-v71-314-06
+= Tumeurs de vessie : si personne ne fumait, quelle part disparaîtrait ? ⇒ Environ la moitié
+~ Devant les amines aromatiques : quelle part des cas revient au tabac ?
+~ Urologue montrant le cendrier du patient : quelle fraction de ses malades lui doit-on ?
+- Environ un quart / Environ 1 % / Environ 95 %
+~ Fraction des cancers de vessie attribuable au tabagisme : combien ?
+
+@ r61-v71-323-10
+= Double aveugle réussi : que doit être l’aspect du placebo ? ⇒ Identique au traitement testé
+~ Même goût, même rythme de prise, insu préservé : quel aspect ?
+~ Deux gélules bleues au creux de la main du pharmacien, impossible de choisir : quelle règle ?
+- Transparent / Marqué d’un P / Au choix du promoteur
+~ Fabriquer le placebo d’un essai en insu : quelle exigence d’apparence ?
+
+@ r61-v71-323-11
+= Essai croisé sans pause suffisante : quel phénomène fausse la seconde période ? ⇒ Effet résiduel
+~ Période de lavage trop brève : quel phénomène persiste ?
+~ Médicament A à peine éliminé, on donne déjà B aux mêmes volontaires : quel danger ?
+- Effet cohorte / Effet nocebo / Régression vers la moyenne
+~ Plan expérimental croisé : quel risque quand le premier produit agit encore ?
+
+@ r61-v71-323-12
+= Nouveau traitement non inférieur à l’ancien : quelle conclusion autorise l’essai ? ⇒ Perte d’efficacité acceptable
+~ Marge fixée avant l’essai, autre bénéfice attendu : que conclure ?
+~ Une prise au lieu de trois, intervalle de confiance sous la marge : que dire ?
+- Inefficacité du comparateur / Tolérance supérieure / Coût réduit
+~ Intervalle de confiance entier sous la marge de non-infériorité : quelle interprétation ?
+
+@ r61-v71-330-88
+= Énoxaparine curative : quelle clairance de la créatinine l’interdit ? ⇒ < 30 mL/min
+~ Accumulation redoutée, HNF préférée : sous quelle clairance ?
+~ Dame de 88 ans, 42 kilos, embolie pulmonaire, créatinine « presque normale » : quel seuil vérifier ?
+- < 75 mL/min / < 100 mL/min / < 120 mL/min
+~ HBPM à dose curative : sous quel débit rénal les éviter ?
+
+@ r61-v71-330-89
+= Tinzaparine curative prescrite à un octogénaire : quelle fonction calculer d’abord ? ⇒ Clairance de la créatinine
+~ Formule de Cockcroft, poids à connaître : quel calcul ?
+~ Interne, téléphone en main : « elle pèse combien, votre maman ? » : que calcule-t-il ?
+- Surface corporelle / Osmolarité / Trou anionique
+~ Avant une HBPM curative : quelle estimation biologique est indispensable ?
+
+@ r61-v71-330-90
+= Plaquettes en chute sous héparine : quel score clinique avant les tests ? ⇒ 4T
+~ Délai, thrombose, intensité, autre cause : quel score sur huit ?
+~ Hématologue de garde : « faites-le avant d’envoyer les anticorps anti-PF4 » : de quoi parle-t-il ?
+- CHA2DS2-VASc / Padua / Caprini
+~ Probabilité clinique d’une TIH : quel score ?
+
+@ r61-v71-330-91
+= Héparine depuis huit jours : quelle chute des plaquettes fait suspecter une TIH ? ⇒ > 40 %
+~ Entre J5 et J10, thromboses possibles : quelle chute relative ?
+~ Courbe des plaquettes qui plonge, jambe qui gonfle : quelle baisse alerte ?
+- > 2 % / > 10 % / > 99 %
+~ Thrombopénie de l’héparine : quelle diminution relative la définit ?
+
+@ r61-v71-330-92
+= TIH confirmée, aucun saignement : quel produit sanguin ne pas donner ? ⇒ Transfusion de plaquettes
+~ Risque de thrombose aggravé : quel geste transfusionnel éviter ?
+~ « Elles sont basses, j’en commande ? » demande l’externe : à quoi répondre non ?
+- Injection de fer / Perfusion de glucose / Oxygénothérapie
+~ Thrombopénie induite par l’héparine confirmée : quel soin est à proscrire ?
+
+@ r61-v71-330-93
+= Quinze jours d’héparine, insuffisance rénale légère : quel trouble ionique craindre ? ⇒ Hyperkaliémie
+~ Aldostérone freinée, diabétiques exposés : quel trouble ionique ?
+~ Quinzième jour, onde T un peu pointue, seringue électrique au long cours : quel trouble ?
+- Hypernatrémie / Hypermagnésémie / Hypokaliémie
+~ Traitement héparinique prolongé : quel risque sur l’ionogramme ?
+
+@ r61-v71-330-94
+= HNF curative en seringue électrique : quelle zone d’anti-Xa viser ? ⇒ 0,3 à 0,7 UI/mL
+~ Contrôle quelques heures après chaque changement de débit : quelle zone ?
+~ Résultat téléphoné en pleine nuit, « on ne touche à rien » : dans quelle fourchette est-il ?
+- 0,05 à 0,1 UI/mL / 0,9 à 1,2 UI/mL / 7 à 10 UI/mL
+~ Anticoagulation par HNF : quelle activité anti-Xa thérapeutique ?
+
+@ r61-v71-331-56
+= Enfant de 4 ans en arrêt respiratoire : combien d’insufflations avant de masser ? ⇒ 5
+~ Cause hypoxique le plus souvent : combien d’insufflations d’emblée ?
+~ Bord de piscine, petit corps ruisselant, menton soulevé : combien de fois souffler pour commencer ?
+- 3 / 10 / 30
+~ Réanimation d’un enfant : combien de ventilations initiales ?
+
+@ r61-v71-331-57
+= Changement de masseur toutes les deux minutes : quel rythme à deux soignants ? ⇒ 15:2
+~ Arrêt cardiaque pédiatrique, deux soignants : quel rapport compressions-ventilations ?
+~ Une infirmière compte tout haut, l’autre tient le ballon, brancard d’enfant : quel rapport suivre ?
+- 10:1 / 20:2 / 50:2
+~ RCP de l’enfant par une équipe : combien de compressions pour combien d’insufflations ?
+
+@ r61-v71-331-58
+= Enfant en arrêt, aucune veine : dans quel os poser le trocart ? ⇒ Tibia proximal
+~ Face interne, sous la tubérosité, hors membre fracturé : quel os ?
+~ Perceuse stérile en main, le SMUR palpe sous le genou d’un petit garçon : quel os ?
+- Clavicule / Radius / Fibula distale
+~ Voie intra-osseuse pédiatrique : quel site ?
+
+@ r61-v71-331-59
+= Enfant inconscient, pouls à 45, peau marbrée malgré la ventilation : que faire ? ⇒ Masser
+~ Fréquence sous 60, mauvaise perfusion malgré l’oxygène : quel geste ?
+~ Scope qui ralentit, bip, long silence, bip, petite main grise : quel geste ?
+- Refroidir / Perfuser du calcium / Défibriller
+~ Bradycardie mal tolérée de l’enfant : quel geste immédiat ?

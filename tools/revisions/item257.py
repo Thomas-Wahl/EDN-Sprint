@@ -925,3 +925,17 @@ C(Carte("v71-257-35", "257-08", "medicaments", "Pas pour l’œdème seul", "uni
     "Indication",
     "L’albumine perfusée fuit en quelques heures dans les urines.",
     ("Collège universitaire des enseignants de néphrologie · Référentiel, item 257", "https://cuen.fr"), saisie=unique("+Hypovolémie symptomatique", "Œdèmes discrets", "Protéinurie isolée", "Cholestérol élevé")))
+C(Carte("v71-257-36", "257-02", "maladies", "Un membre qui ne prend pas le godet", "unique", 2,
+    "Bras gonflé un an après un curage axillaire, indolore, peau froide : quel œdème ?",
+    ["Lymphœdème"],
+    ["Signe de Stemmer", "Bandages, drainage"],
+    "Diagnostic",
+    "On le traite par bandages et drainage.",
+    ("Collège des enseignants de médecine vasculaire · Référentiel, item 257", "https://www.vasculaire.com"), saisie=unique("+Lymphœdème", "Thrombose veineuse", "Érysipèle", "Œdème cardiaque")))
+C(Carte("v71-257-37", "257-02", "signes", "Un pli impossible", "unique", 1,
+    "Jambe gonflée depuis un curage inguinal : quel signe cherche-t-on au deuxième orteil ?",
+    ["Signe de Stemmer"],
+    ["Peau impossible à pincer", "Œdème lymphatique"],
+    "Signe",
+    "La peau ne se laisse plus pincer.",
+    ("Collège des enseignants de médecine vasculaire · Référentiel, item 257", "https://www.vasculaire.com"), saisie=unique("+Signe de Stemmer", "Signe de Homans", "Signe de Babinski", "Signe de Trendelenburg")))

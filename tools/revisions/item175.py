@@ -767,3 +767,17 @@ C(Carte("v71-175-10", "175-09", "seuils", "Un calendrier qui innocente", "unique
     "Délai",
     "L’incubation de la dengue est de 3 à 14 jours.",
     ("SPILF · Recommandations paludisme d’importation (2017) et fièvre au retour de voyage", "https://www.infectiologie.com"), saisie=unique("+Plus de 14 jours", "Plus de 48 heures", "Plus de 5 jours", "Plus de 3 jours")))
+C(Carte("v71-175-11", "175-06", "biologie", "Peut-être déjà protégé", "unique", 2,
+    "Adulte né au Mali, départ prochain : quel dosage évite un vaccin hépatite A inutile ?",
+    ["Sérologie IgG anti-VHA"],
+    ["Immunité ancienne", "Immunité à vie"],
+    "Dosage",
+    "L’immunité acquise dure toute la vie.",
+    ("HCSP · Recommandations sanitaires aux voyageurs (BEH, mise à jour annuelle)", "https://www.hcsp.fr"), saisie=unique("+Sérologie IgG anti-VHA", "Sérologie IgM anti-VHA", "Antigène HBs", "ALAT")))
+C(Carte("v71-175-12", "175-06", "prises-en-charge", "Boire sans danger", "unique", 1,
+    "Eau du robinet douteuse en voyage, pas de bouteille : quel geste la rend sûre ?",
+    ["La faire bouillir"],
+    ["Une minute sur le réchaud", "Glaçons à refuser"],
+    "Geste",
+    "Une minute à gros bouillons suffit.",
+    ("HCSP · Recommandations sanitaires aux voyageurs (BEH, mise à jour annuelle)", "https://www.hcsp.fr"), saisie=unique("+La faire bouillir", "La mettre au réfrigérateur", "Y ajouter du citron", "La laisser décanter")))

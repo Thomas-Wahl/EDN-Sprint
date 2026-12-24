@@ -859,3 +859,17 @@ C(Carte("v71-291-19", "291-14", "etiologies", "Un gaz sorti du granit", "unique"
     "Siège",
     "Il en est la deuxième cause après le tabac.",
     ("INRS · Cancers professionnels, agents cancérogènes et tableaux de maladies professionnelles", "https://www.inrs.fr"), saisie=unique("+Bronchique", "Thyroïdien", "Cutané", "Osseux")))
+C(Carte("v71-291-20", "291-02", "biologie", "Un tube plutôt qu’un bistouri", "unique", 1,
+    "Rechercher une mutation héritée de BRCA1 : à partir de quoi travaille le laboratoire ?",
+    ["Prise de sang"],
+    ["ADN des leucocytes", "Consentement écrit"],
+    "Prélèvement",
+    "On extrait l’ADN des leucocytes.",
+    ("INCa · Oncogénétique et prédispositions héréditaires ; cancers professionnels", "https://www.e-cancer.fr"), saisie=unique("+Prise de sang", "Biopsie de la tumeur", "Frottis du col", "Urines du matin")))
+C(Carte("v71-291-21", "291-02", "prises-en-charge", "Du tissu à la famille", "unique", 3,
+    "Mutation BRCA2 dans la pièce opératoire d’un cancer ovarien : vers qui diriger la patiente ?",
+    ["Consultation d’oncogénétique"],
+    ["Mutation peut-être héritée", "Test des apparentés"],
+    "Orientation",
+    "Elle précise si la mutation est héritée.",
+    ("INCa · Oncogénétique et prédispositions héréditaires ; cancers professionnels", "https://www.e-cancer.fr"), saisie=unique("+Consultation d’oncogénétique", "Consultation d’addictologie", "Centre de dépistage du VIH", "Médecine du travail")))

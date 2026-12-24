@@ -451,3 +451,17 @@ C(Carte("v71-118-04", "118-11", "signes", "Un trait mal placé", "unique", 1,
     "Test",
     "On la complète par le barrage de cloches.",
     ("Collège français des enseignants universitaires de médecine physique et de réadaptation · Référentiel, item 118", "https://www.cofemer.fr"), saisie=unique("+Bissection de lignes", "Copie de la figure de Rey", "Test des trois papiers", "Fluence verbale")))
+C(Carte("v71-118-05", "118-05", "scores", "La gravité, rien de plus", "unique", 1,
+    "Le bras se lève mais retombe dès qu’on appuie : quelle cotation musculaire ?",
+    ["3"],
+    ["Échelle MRC", "Résistance non tenue"],
+    "Cotation",
+    "Le membre vainc la pesanteur seule.",
+    ("Collège français des enseignants universitaires de médecine physique et de réadaptation · Référentiel, item 118", "https://www.cofemer.fr"), saisie=unique("+3", "1", "2", "5")))
+C(Carte("v71-118-06", "118-05", "scores", "Un frémissement sous le doigt", "unique", 2,
+    "Tendon qui se tend, jambe immobile : quelle cote MRC ?",
+    ["1"],
+    ["Échelle MRC", "Tendon qui se tend"],
+    "Cotation",
+    "Le tendon se tend sans mouvement.",
+    ("Collège français des enseignants universitaires de médecine physique et de réadaptation · Référentiel, item 118", "https://www.cofemer.fr"), saisie=unique("+1", "0", "2", "4")))

@@ -348,3 +348,31 @@ C(Carte("v71-179-02", "179-06", "etiologies", "La charcuterie en cause", "unique
     "Cancer",
     "On conseille moins de 150 g par semaine.",
     ("CMIT · ECN Pilly, item 179 Risques sanitaires liés à l’eau et à l’alimentation", "https://www.infectiologie.com"), saisie=unique("+Colorectal", "Pulmonaire", "Cérébral", "Thyroïdien")))
+C(Carte("v71-179-03", "179-05", "seuils", "Un ballon trop tiède", "unique", 2,
+    "Prolifération entre 25 et 45 °C : quelle consigne pour le réseau ?",
+    ["Au-dessus de 50 à 55 °C"],
+    ["Prolifération entre 25 et 45 °C", "Risque de brûlure au robinet"],
+    "Température",
+    "Elles prolifèrent entre 25 et 45 °C.",
+    ("Santé publique France · Toxi-infections alimentaires collectives", "https://www.santepubliquefrance.fr"), saisie=unique("+Au-dessus de 50 à 55 °C", "Autour de 25 °C", "Autour de 37 °C", "Autour de 42 °C")))
+C(Carte("v71-179-04", "179-05", "biologie", "Une bactérie sentinelle", "unique", 1,
+    "Puits de campagne analysé : quelle bactérie prouve un mélange avec des matières fécales ?",
+    ["Escherichia coli"],
+    ["Zéro pour 100 mL exigé", "Entérocoques également"],
+    "Indicateur",
+    "La norme est de zéro pour 100 mL.",
+    ("Santé publique France · Toxi-infections alimentaires collectives", "https://www.santepubliquefrance.fr"), saisie=unique("+Escherichia coli", "Staphylococcus epidermidis", "Legionella pneumophila", "Pseudomonas")))
+C(Carte("v71-179-05", "179-10", "methodologie", "Qui a mangé quoi", "unique", 2,
+    "Mariage, quarante malades sur cent convives connus : quel type d’enquête mener ?",
+    ["Cohorte rétrospective en population fermée"],
+    ["Taux d’attaque par aliment", "Liste complète des convives"],
+    "Enquête",
+    "On compare les taux d’attaque par aliment.",
+    ("Santé publique France · Toxi-infections alimentaires collectives", "https://www.santepubliquefrance.fr"), saisie=unique("+Cohorte rétrospective en population fermée", "Essai randomisé", "Série de cas sans comparaison", "Étude écologique")))
+C(Carte("v71-179-06", "179-03", "complications", "Un bébé bleu-gris", "unique", 2,
+    "Biberon préparé avec l’eau d’un puits agricole, cyanose sans détresse : quelle maladie ?",
+    ["Méthémoglobinémie"],
+    ["Nitrates réduits en nitrites", "Sang couleur chocolat"],
+    "Maladie",
+    "Les nitrates sont réduits en nitrites.",
+    ("CMIT · ECN Pilly, item 179 Risques sanitaires liés à l’eau et à l’alimentation", "https://www.infectiologie.com"), saisie=unique("+Méthémoglobinémie", "Bronchiolite", "Cardiopathie cyanogène", "Mucoviscidose")))

@@ -195,3 +195,38 @@ C(Carte("v71-238-07", "238-04", "etiologies", "Cardiopathie cyanogène", "unique
     "Cardiopathie",
     "Communication interventriculaire, dextroposition de l’aorte, sténose pulmonaire et hypertrophie du ventricule droit.",
     ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, item 238 Souffle cardiaque chez l’enfant", "https://www.cnpu.fr"), saisie=unique("+Tétralogie de Fallot", "Communication interatriale", "Coarctation de l’aorte", "Canal artériel persistant")))
+C(Carte("v71-238-08", "238-01", "signes", "Le biberon en trois fois", "unique", 1,
+    "Bébé en sueur qui s’arrête de téter et ne grossit plus : quelle maladie évoquer ?",
+    ["Insuffisance cardiaque"],
+    ["Hépatomégalie", "Tachypnée"],
+    "Maladie",
+    "On cherche une hépatomégalie.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, item 238 Souffle cardiaque chez l’enfant", "https://www.cnpu.fr"), saisie=unique("+Insuffisance cardiaque", "Mucoviscidose", "Maladie cœliaque", "Allergie au lait")))
+C(Carte("v71-238-09", "238-01", "etiologies", "Un trou qui se dévoile", "unique", 2,
+    "Souffle, essoufflement et gros foie à 2 mois : quelle malformation cardiaque la plus fréquente ?",
+    ["Communication interventriculaire"],
+    ["Souffle holosystolique en rayon de roue", "Muette à la naissance"],
+    "Malformation",
+    "Elle est souvent muette à la naissance.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, item 238 Souffle cardiaque chez l’enfant", "https://www.cnpu.fr"), saisie=unique("+Communication interventriculaire", "Communication interauriculaire", "Sténose pulmonaire modérée", "Bicuspidie aortique")))
+C(Carte("v71-238-10", "238-01", "signes", "Bras forts, jambes faibles", "unique", 1,
+    "Nouveau-né gris, pouls bien frappés aux bras, absents à l’aine : quelle malformation ?",
+    ["Coarctation de l’aorte"],
+    ["Gradient tensionnel bras-jambes", "Fermeture du canal artériel"],
+    "Malformation",
+    "Elle se démasque quand le canal artériel se ferme.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, item 238 Souffle cardiaque chez l’enfant", "https://www.cnpu.fr"), saisie=unique("+Coarctation de l’aorte", "Tétralogie de Fallot", "Transposition des gros vaisseaux", "Persistance du canal artériel")))
+C(Carte("v71-238-11", "238-01", "mecanismes", "La naissance ne dit rien", "unique", 3,
+    "Pourquoi un shunt gauche-droite ne se révèle-t-il qu’après quelques semaines ?",
+    ["Baisse des résistances pulmonaires"],
+    ["Shunt qui grandit peu à peu", "Hypertension physiologique à la naissance"],
+    "Raison",
+    "Le shunt grandit alors peu à peu.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, item 238 Souffle cardiaque chez l’enfant", "https://www.cnpu.fr"), saisie=unique("+Baisse des résistances pulmonaires", "Croissance de la communication", "Fermeture du foramen ovale", "Hausse de l’hémoglobine")))
+C(Carte("v71-238-12", "238-01", "seuils", "Un capteur au pied", "unique", 3,
+    "Dépistage à la maternité par oxymètre au pied : sous quelle saturation s’inquiéter ?",
+    ["95 %"],
+    ["Mesure répétée", "Échographie cardiaque"],
+    "Seuil",
+    "On répète la mesure avant l’échographie.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, item 238 Souffle cardiaque chez l’enfant", "https://www.cnpu.fr"), saisie=unique("+95 %", "75 %", "85 %", "99 %")))

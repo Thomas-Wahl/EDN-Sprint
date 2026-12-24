@@ -1469,3 +1469,38 @@ C(Carte("v71-004-20", "004-11", "prises-en-charge", "Laver avant de désinfecter
     "Situation",
     "Sinon, l’antiseptique alcoolique suffit d’emblée.",
     ("SF2H 2017 · Actualisation des précautions standard", "https://www.sf2h.net"), saisie=unique("+En cas de souillure visible", "Toujours, avec un savon à la bétadine", "Jamais au bloc", "Seulement chez l’enfant")))
+C(Carte("v71-004-21", "004-52", "seuils", "Un cycle de formation", "unique", 2,
+    "Développement professionnel continu : quel rythme légal pour remplir son obligation ?",
+    ["Tous les 3 ans"],
+    ["Certification périodique, elle : six ans", "Financé par l’ANDPC"],
+    "Rythme",
+    "La certification périodique, elle, porte sur six ans.",
+    ("HAS · Qualité et sécurité des soins", "https://www.has-sante.fr"), saisie=unique("+Tous les 3 ans", "Tous les 6 mois", "Tous les 10 ans", "Tous les 15 ans")))
+C(Carte("v71-004-22", "004-52", "sante-publique", "Trois façons de progresser", "unique", 3,
+    "Parcours de DPC complet : quelles actions réunit-il ?",
+    ["Formation, évaluation, gestion des risques"],
+    ["Orientations nationales", "Audit clinique, RMM"],
+    "Types d’actions",
+    "L’audit clinique et la RMM en font partie.",
+    ("HAS · Qualité et sécurité des soins", "https://www.has-sante.fr"), saisie=unique("+Formation, évaluation, gestion des risques", "Recherche, voyage, publication", "Tutorat, vente, conseil", "Expertise, syndicat, audit comptable")))
+C(Carte("v71-004-23", "004-49", "methodologie", "Mesurer après le bistouri", "unique", 3,
+    "Hôpitaux comparés sur les complications : quel indicateur suit les infections en orthopédie ?",
+    ["ISO après prothèse de hanche"],
+    ["Indicateur de résultat", "Données du PMSI"],
+    "Indicateur",
+    "Il est calculé à partir du PMSI.",
+    ("HAS · Qualité et sécurité des soins", "https://www.has-sante.fr"), saisie=unique("+ISO après prothèse de hanche", "Taux de remplissage des lits", "Nombre d’infirmières", "Durée du repas")))
+C(Carte("v71-004-24", "004-10", "prises-en-charge", "Comme au bloc", "unique", 1,
+    "Voie veineuse centrale en réanimation : comment s’habille celui qui la pose ?",
+    ["Tenue et gants stériles"],
+    ["Champ large, calot, masque", "Friction hydro-alcoolique"],
+    "Protections",
+    "S’y ajoutent calot, masque et champ large.",
+    ("SF2H 2017 · Actualisation des précautions standard", "https://www.sf2h.net"), saisie=unique("+Tenue et gants stériles", "Blouse ouverte, gants propres", "Gants de ménage", "Mains nues désinfectées")))
+C(Carte("v71-004-25", "004-01", "sante-publique", "Une définition de 1980", "unique", 3,
+    "Pour l’OMS, que doit garantir la qualité des soins à chaque malade ?",
+    ["Meilleur résultat en santé"],
+    ["Moindre risque, satisfaction, coût", "État de la science"],
+    "Garantie",
+    "Elle tient compte du risque, du coût et de la satisfaction.",
+    ("HAS · Qualité et sécurité des soins", "https://www.has-sante.fr"), saisie=unique("+Meilleur résultat en santé", "Moindre dépense de santé", "Plus grand nombre d’actes", "Accès aux techniques les plus récentes")))

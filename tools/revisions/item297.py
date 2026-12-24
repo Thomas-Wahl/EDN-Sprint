@@ -654,3 +654,17 @@ C(Carte("v71-297-20", "297-05", "prises-en-charge", "Le laisser comme il est", "
     "Position",
     "On respecte la position que l’enfant choisit.",
     ("Société française de lutte contre les cancers et leucémies de l’enfant et de l’adolescent (SFCE) · Référentiel du collège de pédiatrie, item 297", "https://www.sfce.org"), saisie=unique("+Demi-assise", "Couché sur le dos", "Tête en bas", "Jambes surélevées")))
+C(Carte("v71-297-21", "297-01", "sante-publique", "Une tumeur de tout-petits", "unique", 2,
+    "Masse surrénalienne de l’enfant, catécholamines urinaires : à quel âge est-elle la plus fréquente ?",
+    ["Avant 5 ans"],
+    ["Crête neurale", "Régression spontanée possible"],
+    "Âge",
+    "Elle peut régresser seule chez le nourrisson.",
+    ("INCa · Les cancers de l’enfant et de l’adolescent, données épidémiologiques (registres nationaux)", "https://www.e-cancer.fr"), saisie=unique("+Avant 5 ans", "Après 15 ans", "Vers 10 ans", "À l’âge adulte")))
+C(Carte("v71-297-22", "297-01", "sante-publique", "Un message d’espoir", "unique", 2,
+    "Tous cancers de l’enfant confondus : quelle proportion est en vie cinq ans après ?",
+    ["Plus de 80 %"],
+    ["Centres spécialisés, protocoles", "Séquelles à surveiller"],
+    "Survie",
+    "Les séquelles tardives sont à surveiller.",
+    ("INCa · Les cancers de l’enfant et de l’adolescent, données épidémiologiques (registres nationaux)", "https://www.e-cancer.fr"), saisie=unique("+Plus de 80 %", "Moins de 10 %", "Environ 30 %", "Environ 50 %")))

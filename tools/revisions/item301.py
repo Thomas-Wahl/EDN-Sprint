@@ -174,7 +174,7 @@ C(Carte("ccr-v-fam", "301-09", "etiologies", "Risque familial de cancer colorect
     ["Coloscopie dès 45 ans"],
     ["Premier degré", "Risque élevé", "Avant 65 ans"],
     "Pas le test fécal",
-    "Facteurs de risque : âge, antécédent personnel ou familial (parent du premier degré atteint avant 65 ans, ou deux parents) : coloscopie dès 45 ans ou 5 ans avant l’âge du diagnostic du parent ; MICI, syndrome de Lynch, PAF : risque très élevé. Alimentation (viande rouge, charcuterie), alcool, tabac, obésité, sédentarité.",
+    "Facteurs de risque : âge, antécédent personnel ou familial (parent du premier degré atteint avant 65 ans, ou deux parents) : coloscopie dès 45 ans ou 10 ans avant l’âge du diagnostic du parent ; MICI, syndrome de Lynch, PAF : risque très élevé. Alimentation (viande rouge, charcuterie), alcool, tabac, obésité, sédentarité.",
     HAS, saisie=unique("+Coloscopie dès 45 ans", "Test fécal à 50 ans", "Coloscanner à 60 ans", "Dépistage non indiqué")))
 C(Carte("ccr-w-decouv", "301-06", "signes", "Circonstances de découverte", "single", 6,
     "Cancer du côlon droit : circonstance de découverte typique ?",
@@ -447,15 +447,15 @@ C(Carte("ccr-c-fdr1", "301-09", "etiologies", "Niveaux de risque de CCR", "match
     ["Appariement"],
     ["Côlon", "Dépistage"],
     "Niveaux",
-    "Risque moyen (50-74 ans) : test immunologique fécal. Risque élevé (parent du premier degré atteint avant 65 ans, ou deux parents) : coloscopie dès 45 ans ou 5 ans avant l’âge du diagnostic du parent ; MICI à atteinte colique étendue. Risque très élevé (Lynch, polypose adénomateuse familiale) : consultation d’oncogénétique et coloscopies rapprochées.",
+    "Risque moyen (50-74 ans) : test immunologique fécal. Risque élevé (parent du premier degré atteint avant 65 ans, ou deux parents) : coloscopie dès 45 ans ou 10 ans avant l’âge du diagnostic du parent ; MICI à atteinte colique étendue. Risque très élevé (Lynch, polypose adénomateuse familiale) : consultation d’oncogénétique et coloscopies rapprochées.",
     INCA, saisie=appariement(("Risque moyen", "Test immunologique fécal"), ("Parent du 1er degré avant 65 ans", "Coloscopie dès 45 ans"), ("Syndrome de Lynch", "Oncogénétique et coloscopies rapprochées"))))
 C(Carte("ccr-c-fdr2", "301-09", "etiologies", "Dépistage familial", "unique", 3,
     "Père atteint à 48 ans d’un cancer colorectal : 1re coloscopie du fils ?",
-    ["43 ans"],
+    ["38 ans"],
     ["Famille", "Calcul"],
     "Calcul",
-    "Parent du premier degré atteint avant 65 ans : coloscopie dès 45 ans ou 5 ans avant l’âge du diagnostic du parent (48 − 5 = 43 ans).",
-    INCA, saisie=unique("+43 ans", "50 ans", "65 ans", "30 ans")))
+    "Parent du premier degré atteint avant 65 ans : coloscopie dès 45 ans ou 10 ans avant l’âge du diagnostic du parent (48 − 10 = 38 ans).",
+    ("HAS · Cancer colorectal : sujets à risque élevé et très élevé (2017)", "https://www.has-sante.fr/jcms/c_2772744/fr/cancer-colorectal-modalites-de-depistage-et-de-prevention-chez-les-sujets-a-risque-eleve-et-tres-eleve"), saisie=unique("+38 ans", "50 ans", "65 ans", "25 ans")))
 C(Carte("ccr-c-fdr3", "301-09", "etiologies", "Aspirine et prévention", "truefalse", 3,
     "Facteurs de risque du cancer colorectal : vrai ou faux ?",
     ["Vrai/Faux"],
@@ -944,13 +944,13 @@ C(Carte("v71-301-23", "301-09", "etiologies", "Un côlon enflammé depuis longte
     "Maladie",
     "Le risque monte avec la durée et l’étendue.",
     ("INCa · Dépistage organisé du cancer colorectal ; panorama des cancers en France", "https://www.e-cancer.fr"), saisie=unique("+Rectocolite hémorragique", "Diverticulose colique", "Syndrome de l’intestin irritable", "Colite ischémique guérie")))
-C(Carte("v71-301-24", "301-09", "sante-publique", "Cinq ans plus tôt", "unique", 2,
+C(Carte("v71-301-24", "301-09", "sante-publique", "Un calcul de famille", "unique", 2,
     "Frère opéré d’un cancer du côlon à 48 ans : quand débuter l’endoscopie chez sa sœur ?",
-    ["43 ans"],
+    ["38 ans"],
     ["Apparenté au premier degré", "Contrôle tous les cinq ans"],
     "Âge",
-    "La règle : 45 ans, ou cinq ans avant l’âge du parent atteint.",
-    ("INCa · Dépistage organisé du cancer colorectal ; panorama des cancers en France", "https://www.e-cancer.fr"), saisie=unique("+43 ans", "48 ans", "25 ans", "55 ans")))
+    "La règle : 45 ans, ou dix ans avant l’âge du parent atteint.",
+    ("HAS · Cancer colorectal : sujets à risque élevé et très élevé (2017)", "https://www.has-sante.fr/jcms/c_2772744/fr/cancer-colorectal-modalites-de-depistage-et-de-prevention-chez-les-sujets-a-risque-eleve-et-tres-eleve"), saisie=unique("+38 ans", "48 ans", "25 ans", "55 ans")))
 C(Carte("v71-301-25", "301-04", "seuils", "Compter les polypes", "unique", 2,
     "Coloscopie : à partir de combien de lésions parle-t-on de polypose ?",
     ["Plus de 10 polypes coliques"],
@@ -972,3 +972,17 @@ C(Carte("v71-301-27", "301-04", "signes", "Des taches autour de la bouche", "uni
     "Signe",
     "La muqueuse des joues est aussi atteinte.",
     ("SNFGE · Thésaurus national de cancérologie digestive, cancer du côlon et du rectum", "https://www.snfge.org/tncd"), saisie=unique("+Lentigines des lèvres", "Taches café au lait", "Xanthélasma", "Angiomes stellaires")))
+C(Carte("v71-301-28", "301-02", "mecanismes", "Avant le cancer, le polype", "unique", 1,
+    "Coloscopie de dépistage : quelle lésion bénigne enlève-t-on pour éviter le cancer ?",
+    ["Adénome"],
+    ["Dysplasie", "Une dizaine d’années d’évolution"],
+    "Lésion",
+    "Il lui faut une dizaine d’années pour dégénérer.",
+    ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 301", "https://www.snfge.org"), saisie=unique("+Adénome", "Diverticule", "Hémorroïde", "Lipome")))
+C(Carte("v71-301-29", "301-02", "seuils", "Un calcul avec le cas index", "unique", 2,
+    "Frère opéré d’un cancer colique à 50 ans : quel âge pour la première coloscopie ?",
+    ["40 ans"],
+    ["Le plus précoce de deux repères", "Puis tous les cinq ans"],
+    "Âge",
+    "On répète l’examen tous les cinq ans.",
+    ("HAS · Cancer colorectal, sujets à risque élevé, 2017", "https://www.has-sante.fr/jcms/c_2772744/fr/cancer-colorectal-modalites-de-depistage-et-de-prevention-chez-les-sujets-a-risque-eleve-et-tres-eleve"), saisie=unique("+40 ans", "20 ans", "60 ans", "70 ans")))

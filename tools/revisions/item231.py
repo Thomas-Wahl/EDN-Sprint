@@ -1712,3 +1712,31 @@ C(Carte("v71-231-35", "231-02", "seuils", "Le vecteur bascule à droite", "uniqu
     "Seuil",
     "DI est négatif et aVF positif.",
     ("Collège national des enseignants de cardiologie · Référentiel", "https://www.sfcardio.fr"), saisie=unique("+110 degrés", "30 degrés", "60 degrés", "250 degrés")))
+C(Carte("v71-231-36", "231-23", "seuils", "Le QT de madame", "unique", 2,
+    "Un peu plus long que chez l’homme : quelle valeur maximale ?",
+    ["460 ms"],
+    ["Un peu plus que l’homme", "Hormones sexuelles"],
+    "Limite",
+    "Les hormones sexuelles expliquent la différence.",
+    ("ESC 2022 · Arythmies ventriculaires et mort subite", "https://doi.org/10.1093/eurheartj/ehac262"), saisie=unique("+460 ms", "320 ms", "380 ms", "620 ms")))
+C(Carte("v71-231-37", "231-23", "seuils", "La zone rouge", "unique", 1,
+    "QT allongé sous méthadone : quelle valeur de QTc fait craindre des torsades imminentes ?",
+    ["500 ms"],
+    ["Arrêt du médicament", "Potassium et magnésium"],
+    "Seuil",
+    "On arrête le médicament et on corrige le potassium.",
+    ("ESC 2022 · Arythmies ventriculaires et mort subite", "https://doi.org/10.1093/eurheartj/ehac262"), saisie=unique("+500 ms", "380 ms", "420 ms", "750 ms")))
+C(Carte("v71-231-38", "231-23", "prises-en-charge", "La torsade qui ne s’arrête pas", "unique", 1,
+    "Torsades de pointes, puis plus de pouls ni de conscience : quel geste ?",
+    ["Choc électrique externe"],
+    ["Massage cardiaque en attendant", "Magnésium ensuite"],
+    "Geste",
+    "Le magnésium est donné ensuite.",
+    ("ESC 2022 · Arythmies ventriculaires et mort subite", "https://doi.org/10.1093/eurheartj/ehac262"), saisie=unique("+Choc électrique externe", "Amiodarone IV", "Massage carotidien", "Bêtabloquant IV")))
+C(Carte("v71-231-39", "231-23", "seuils", "Le QT de monsieur", "unique", 2,
+    "ECG d’un homme : au-delà de quelle durée le QT corrigé est-il trop long ?",
+    ["440 ms"],
+    ["Vingt millisecondes de plus chez la femme", "Formule de Bazett"],
+    "Limite",
+    "La formule de Bazett corrige selon la fréquence.",
+    ("ESC 2022 · Arythmies ventriculaires et mort subite", "https://doi.org/10.1093/eurheartj/ehac262"), saisie=unique("+440 ms", "300 ms", "360 ms", "600 ms")))

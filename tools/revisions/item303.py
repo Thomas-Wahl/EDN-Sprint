@@ -506,3 +506,24 @@ C(Carte("v71-303-03", "303-05", "prises-en-charge", "Vérifier que la bactérie 
     "Contrôle",
     "Les IPP doivent être arrêtés deux semaines avant.",
     ("Malfertheiner P et al. Management of Helicobacter pylori infection: the Maastricht VI/Florence consensus report. Gut 2022;71:1724-62", "https://doi.org/10.1136/gutjnl-2022-327745"), saisie=unique("+Test respiratoire à 4 semaines", "Sérologie à six mois", "Endoscopie dès l’arrêt", "Coproculture à dix jours")))
+C(Carte("v71-303-04", "303-08", "signes", "Un petit bouton au nombril", "unique", 2,
+    "Induration du nombril chez un malade amaigri : que signifie ce nodule de Sœur Marie-Joseph ?",
+    ["Métastase ombilicale"],
+    ["Cancer digestif ou ovarien", "Mauvais pronostic"],
+    "Signification",
+    "Il annonce une carcinose.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 303 Tumeurs de l’estomac", "https://www.snfge.org"), saisie=unique("+Métastase ombilicale", "Hernie étranglée", "Kyste sébacé", "Granulome de suture")))
+C(Carte("v71-303-05", "303-08", "signes", "Des ovaires pleins d’anneaux", "unique", 3,
+    "Tumeurs ovariennes bilatérales à cellules en bague à chaton : quel nom leur donner ?",
+    ["Tumeur de Krukenberg"],
+    ["Origine gastrique", "Fibroscopie à faire"],
+    "Nom",
+    "On cherche le cancer primitif dans l’estomac.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 303 Tumeurs de l’estomac", "https://www.snfge.org"), saisie=unique("+Tumeur de Krukenberg", "Tumeur de Brenner", "Tératome mature", "Tumeur de Wilms")))
+C(Carte("v71-303-06", "303-08", "imagerie", "Voir et prélever", "unique", 1,
+    "Homme de 65 ans, satiété précoce et ferritine basse : quel examen en premier ?",
+    ["Gastroscopie avec biopsies"],
+    ["Diagnostic histologique", "Bilan d’extension ensuite"],
+    "Examen",
+    "Le bilan d’extension vient ensuite.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 303 Tumeurs de l’estomac", "https://www.snfge.org"), saisie=unique("+Gastroscopie avec biopsies", "Scanner cérébral", "Écho-doppler", "Transit du grêle")))

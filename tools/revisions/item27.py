@@ -1340,3 +1340,38 @@ C(Carte("v71-027-13", "027-27", "biologie", "Des hématies venues du fœtus", "u
     "Examen",
     "L’hémoglobine F résiste à l’acide.",
     ("Collège national des gynécologues et obstétriciens français (CNGOF) · Référentiel d’obstétrique, item 27", "https://www.cngof.fr"), saisie=unique("+Kleihauer", "Coombs direct", "Électrophorèse", "Guthrie")))
+C(Carte("v71-027-14", "027-23", "medicaments", "Sept jours pour elle", "unique", 2,
+    "Leucorrhées grises à odeur de poisson à 22 SA : quel traitement ?",
+    ["Métronidazole 7 jours"],
+    ["Gardnerella", "Voie orale possible pendant la grossesse"],
+    "Traitement",
+    "Il est possible pendant la grossesse.",
+    ("Centre de référence sur les agents tératogènes (CRAT) · Médicaments et grossesse", "https://www.lecrat.fr"), saisie=unique("+Métronidazole 7 jours", "Fluconazole dose unique", "Amoxicilline 7 jours", "Éconazole 3 jours")))
+C(Carte("v71-027-15", "027-23", "medicaments", "Un sachet et c’est fini", "unique", 3,
+    "Vaginose bactérienne : quel traitement tient en une prise orale ?",
+    ["Secnidazole 2 g en dose unique"],
+    ["Meilleure observance", "Granulés"],
+    "Schéma",
+    "L’observance est meilleure.",
+    ("Centre de référence sur les agents tératogènes (CRAT) · Médicaments et grossesse", "https://www.lecrat.fr"), saisie=unique("+Secnidazole 2 g en dose unique", "Métronidazole 500 mg pendant dix jours", "Clindamycine 3 semaines", "Azithromycine 1 g")))
+C(Carte("v71-027-16", "027-23", "signes", "Une odeur qui décide", "unique", 2,
+    "Vaginose découverte chez une femme enceinte : quelle plainte justifie de la traiter ?",
+    ["Leucorrhées malodorantes"],
+    ["Pas de dépistage systématique", "Test à la potasse"],
+    "Symptôme",
+    "On ne la dépiste pas en routine.",
+    ("Centre de référence sur les agents tératogènes (CRAT) · Médicaments et grossesse", "https://www.lecrat.fr"), saisie=unique("+Leucorrhées malodorantes", "Pollakiurie", "Pyrosis", "Crampes des mollets")))
+C(Carte("v71-027-17", "027-12", "biologie", "Chercher le virus où nage le fœtus", "unique", 2,
+    "Séroconversion CMV à 9 SA : par quel examen savoir si le fœtus est atteint ?",
+    ["PCR sur liquide amniotique"],
+    ["Après 17 SA et 8 semaines d’infection", "Amniocentèse"],
+    "Examen",
+    "On attend 17 SA et huit semaines après l’infection.",
+    ("Collège national des gynécologues et obstétriciens français (CNGOF) · Référentiel d’obstétrique, item 27", "https://www.cngof.fr"), saisie=unique("+PCR sur liquide amniotique", "IgM maternelles répétées", "Sang du cordon à 12 SA", "Culture d’urine maternelle")))
+C(Carte("v71-027-18", "027-12", "sante-publique", "Une cuillère chacun", "unique", 1,
+    "Enceinte et mère d’un enfant en crèche : quelle précaution prendre contre le CMV ?",
+    ["Ne pas partager les couverts"],
+    ["Salive et urines de l’enfant", "Lavage des mains"],
+    "Précaution",
+    "La salive et les urines transmettent le virus.",
+    ("Collège national des gynécologues et obstétriciens français (CNGOF) · Référentiel d’obstétrique, item 27", "https://www.cngof.fr"), saisie=unique("+Ne pas partager les couverts", "Ne pas porter de laine", "Ne pas prendre le métro", "Ne pas manger de poisson")))

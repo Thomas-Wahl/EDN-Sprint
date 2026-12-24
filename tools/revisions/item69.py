@@ -239,3 +239,17 @@ C(Carte("v71-069-07", "069-03", "etiologies", "Un antécédent à demander", "un
     "Facteur",
     "Le lithium se discute en prévention.",
     ("Collège national des universitaires de psychiatrie · Référentiel, item 69 Troubles psychiques de la grossesse et du post-partum", "https://www.asso-aesp.fr"), saisie=unique("+Trouble bipolaire", "Phobie des araignées", "Trouble anxieux léger", "Boulimie")))
+C(Carte("v71-069-08", "069-01", "sante-publique", "Des larmes ordinaires", "unique", 1,
+    "Sur dix accouchées, combien vivent un baby blues ?",
+    ["5 à 8"],
+    ["Entre J2 et J5", "Aucun médicament"],
+    "Nombre",
+    "Il survient entre J2 et J5.",
+    ("Collège national des universitaires de psychiatrie · Référentiel, item 69 Troubles psychiques de la grossesse et du post-partum", "https://www.asso-aesp.fr"), saisie=unique("+5 à 8", "0 à 1", "2 à 3", "9 à 10")))
+C(Carte("v71-069-09", "069-01", "seuils", "Quand la tristesse s’installe", "unique", 1,
+    "Pleurs débutés au troisième jour : passé quel délai évoquer une dépression du post-partum ?",
+    ["2 semaines"],
+    ["Échelle d’Édimbourg", "Retentissement sur le lien"],
+    "Délai",
+    "On propose l’échelle d’Édimbourg.",
+    ("Collège national des universitaires de psychiatrie · Référentiel, item 69 Troubles psychiques de la grossesse et du post-partum", "https://www.asso-aesp.fr"), saisie=unique("+2 semaines", "2 jours", "5 jours", "2 heures")))

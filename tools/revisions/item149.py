@@ -1329,3 +1329,24 @@ C(Carte("v71-149-29", "149-06", "biologie", "Un antécédent qui change tout", "
     "Suite",
     "Elle est plus sensible que le test rapide.",
     ("SPILF-SFP-GPIP 2021 · Antibiothérapie des infections ORL", "https://www.infectiologie.com"), saisie=unique("+Une culture", "Un simple paracétamol", "Un scanner du cou", "Un dosage de la CRP")))
+C(Carte("v71-149-30", "149-11", "prises-en-charge", "Bouche qui s’ouvre à peine", "unique", 1,
+    "Trismus, luette déviée, voile bombé : quel geste avec les antibiotiques ?",
+    ["Drainage chirurgical"],
+    ["Ponction ou incision", "Soulagement rapide"],
+    "Geste",
+    "Une ponction suffit parfois.",
+    ("Collège français d’ORL · Référentiel", "https://www.orlfrance.org"), saisie=unique("+Drainage chirurgical", "Amygdalectomie à froid", "Massage cervical", "Radiothérapie")))
+C(Carte("v71-149-31", "149-11", "medicaments", "Couvrir streptocoques et anaérobies", "unique", 2,
+    "Actif sur streptocoque A et anaérobies : quel antibiotique ?",
+    ["Amoxicilline-acide clavulanique"],
+    ["Streptocoque A et anaérobies", "10 jours environ"],
+    "Antibiotique",
+    "Il couvre streptocoques et anaérobies.",
+    ("Collège français d’ORL · Référentiel", "https://www.orlfrance.org"), saisie=unique("+Amoxicilline-acide clavulanique", "Azithromycine", "Fosfomycine", "Ciprofloxacine")))
+C(Carte("v71-149-32", "149-11", "germes", "Une veine infectée au cou", "unique", 3,
+    "Angine, puis frissons, cou douloureux et abcès pulmonaires : quel germe ?",
+    ["Fusobacterium necrophorum"],
+    ["Syndrome de Lemierre", "Anaérobie"],
+    "Germe",
+    "C’est le syndrome de Lemierre.",
+    ("Collège français d’ORL · Référentiel", "https://www.orlfrance.org"), saisie=unique("+Fusobacterium necrophorum", "Streptococcus pyogenes", "Epstein-Barr", "Haemophilus influenzae")))

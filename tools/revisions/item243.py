@@ -883,3 +883,31 @@ C(Carte("v71-243-31", "243-04", "signes", "Un sourcil à moitié effacé", "uniq
     "Signe",
     "Les cheveux sont aussi secs et cassants.",
     ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques (CEEDMM) · Item 243", "https://www.sfendocrino.org"), saisie=unique("+Queue du sourcil raréfiée", "Cils blanchis", "Moustache épaissie", "Front dégarni en golfes")))
+C(Carte("v71-243-32", "243-01", "etiologies", "Une thyroïde attaquée", "unique", 1,
+    "Hypothyroïdie d’une Française de 50 ans : quelle origine est la plus courante ?",
+    ["Thyroïdite auto-immune"],
+    ["Anticorps anti-TPO", "Hashimoto"],
+    "Cause",
+    "Les anticorps anti-TPO sont élevés.",
+    ("SFE · Consensus sur l’hypothyroïdie fruste de l’adulte, 2019 ; HAS, hypothyroïdies frustes 2007", "https://www.sfendocrino.org"), saisie=unique("+Thyroïdite auto-immune", "Carence iodée", "Amiodarone", "Déficit hypophysaire")))
+C(Carte("v71-243-33", "243-01", "signes", "Une peau qui s’épaissit", "unique", 2,
+    "Visage bouffi, langue épaisse, tibias infiltrés sans godet : quel nom pour cette infiltration ?",
+    ["Myxœdème"],
+    ["Mucopolysaccharides dans le derme", "TSH très haute"],
+    "Signe",
+    "Des mucopolysaccharides s’accumulent dans le derme.",
+    ("SFE · Consensus sur l’hypothyroïdie fruste de l’adulte, 2019 ; HAS, hypothyroïdies frustes 2007", "https://www.sfendocrino.org"), saisie=unique("+Myxœdème", "Lymphœdème", "Anasarque", "Lipœdème")))
+C(Carte("v71-243-34", "243-01", "seuils", "Ne pas se précipiter", "unique", 2,
+    "TSH à 7 mUI/L, aucun symptôme : dans quel délai la redoser ?",
+    ["4 à 12 semaines"],
+    ["Élévation parfois transitoire", "T4 libre associée"],
+    "Délai",
+    "L’élévation est parfois transitoire.",
+    ("SFE · Consensus sur l’hypothyroïdie fruste de l’adulte, 2019 ; HAS, hypothyroïdies frustes 2007", "https://www.sfendocrino.org"), saisie=unique("+4 à 12 semaines", "24 à 48 heures", "3 à 5 jours", "2 à 3 ans")))
+C(Carte("v71-243-35", "243-01", "mecanismes", "Une hypophyse très sensible", "unique", 3,
+    "T4 libre encore normale, TSH déjà doublée : quelle loi explique ce décalage ?",
+    ["Relation logarithmique"],
+    ["Petite baisse de T4, grande hausse de TSH", "Rétrocontrôle"],
+    "Explication",
+    "Une petite baisse de T4 fait bondir la TSH.",
+    ("SFE · Consensus sur l’hypothyroïdie fruste de l’adulte, 2019 ; HAS, hypothyroïdies frustes 2007", "https://www.sfendocrino.org"), saisie=unique("+Relation logarithmique", "Relation linéaire", "Erreur de dosage", "Demi-vie de l’iode")))

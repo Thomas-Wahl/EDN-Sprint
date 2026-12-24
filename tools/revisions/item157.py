@@ -1237,3 +1237,17 @@ C(Carte("v71-157-43", "157-13", "prises-en-charge", "Un relais plus étroit", "u
     "Changement",
     "Le relais oral est possible si l’état est stable.",
     ("CMIT · Pilly étudiant, bactériémies et fongémies", "https://www.infectiologie.com/fr/pilly-etudiant.html"), saisie=unique("+Relayer par amoxicilline", "Ajouter la vancomycine", "Passer au méropénème", "Prolonger six semaines")))
+C(Carte("v71-157-44", "157-15", "prises-en-charge", "Déboucher et drainer", "unique", 2,
+    "Angiocholite avec choc : que faire en plus des antibiotiques ?",
+    ["Drainage biliaire par voie endoscopique"],
+    ["Sphinctérotomie", "Dans les heures qui suivent"],
+    "Geste",
+    "Une sphinctérotomie est faite dans les heures suivantes.",
+    ("Surviving Sepsis Campaign 2021", "https://doi.org/10.1007/s00134-021-06506-y"), saisie=unique("+Drainage biliaire par voie endoscopique", "Cholécystectomie élective", "Lithotritie", "Surveillance simple")))
+C(Carte("v71-157-45", "157-15", "prises-en-charge", "Trop fragile pour le bloc", "unique", 3,
+    "Cholécystite aiguë à 91 ans, défaillance cardiaque : quel geste radiologique ?",
+    ["Cholécystostomie"],
+    ["Drain transhépatique", "Anesthésie locale"],
+    "Geste",
+    "Un drain est posé sous anesthésie locale.",
+    ("Surviving Sepsis Campaign 2021", "https://doi.org/10.1007/s00134-021-06506-y"), saisie=unique("+Cholécystostomie", "Cholécystectomie ouverte", "Gastrectomie", "Sphinctérotomie isolée")))

@@ -1095,3 +1095,31 @@ C(Carte("v71-241-32", "241-05", "mecanismes", "Des nodules avec les années", "u
     "Évolution",
     "Des nodules peuvent devenir autonomes.",
     ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques · Référentiel, item 241", "https://www.sfendocrino.org"), saisie=unique("+Devient multinodulaire", "Disparaît après la ménopause", "Reste homogène", "Se calcifie en bloc")))
+C(Carte("v71-241-33", "241-01", "signes", "Avalez, s’il vous plaît", "unique", 1,
+    "Boule en avant du cou : quel mouvement prouve son attache à la thyroïde ?",
+    ["Déglutition"],
+    ["Ascension du larynx", "Verre d’eau utile"],
+    "Mouvement",
+    "La thyroïde suit alors le larynx.",
+    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques · Référentiel, item 241", "https://www.sfendocrino.org"), saisie=unique("+Déglutition", "Rotation de la tête", "Inspiration profonde", "Toux")))
+C(Carte("v71-241-34", "241-01", "signes", "Dans le dos du patient", "unique", 2,
+    "Examen de la thyroïde : comment se placer et que demander au malade ?",
+    ["Par derrière, en avalant"],
+    ["Deux mains autour du cou", "Muscles relâchés"],
+    "Technique",
+    "Les deux mains entourent le cou.",
+    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques · Référentiel, item 241", "https://www.sfendocrino.org"), saisie=unique("+Par derrière, en avalant", "De face, tête en arrière", "Couché, bouche ouverte", "De profil, en toussant")))
+C(Carte("v71-241-35", "241-01", "etiologies", "Une racine qui bloque l’iode", "unique", 3,
+    "Village pauvre en iode, goitres nombreux : quel tubercule mal préparé aggrave la situation ?",
+    ["Manioc"],
+    ["Thiocyanates", "Trempage insuffisant"],
+    "Aliment",
+    "Il libère des thiocyanates.",
+    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques · Référentiel, item 241", "https://www.sfendocrino.org"), saisie=unique("+Manioc", "Pomme de terre", "Igname cuite", "Carotte")))
+C(Carte("v71-241-36", "241-01", "signes", "Un repère propre au malade", "unique", 2,
+    "Palper une thyroïde : quand un lobe est-il déclaré trop gros ?",
+    ["Phalange du pouce du patient"],
+    ["Palpation des deux lobes", "Échographie si doute"],
+    "Repère",
+    "On compare chaque lobe à ce repère.",
+    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques · Référentiel, item 241", "https://www.sfendocrino.org"), saisie=unique("+Phalange du pouce du patient", "Taille d’un œuf", "Largeur de deux doigts du médecin", "Largeur du cou")))

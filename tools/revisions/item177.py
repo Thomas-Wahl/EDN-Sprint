@@ -1448,3 +1448,10 @@ C(Carte("v71-177-31", "177-32", "prises-en-charge", "Pas d’étiquette à vie",
     "Suite",
     "Neuf fois sur dix, l’allergie n’est pas confirmée.",
     ("GPIP · Antibiothérapie de l’enfant", "https://www.gpip.fr"), saisie=unique("+Avis allergologique à distance", "Interdiction définitive des pénicillines", "Adrénaline en urgence", "Biopsie cutanée immédiate")))
+C(Carte("v71-177-32", "177-08", "medicaments", "Une ampoule sans attendre", "unique", 1,
+    "Visite à domicile, fièvre et taches nécrotiques qui s’étendent : quel antibiotique injecter ?",
+    ["Ceftriaxone"],
+    ["IV, sinon IM", "Appel du 15"],
+    "Antibiotique",
+    "On l’injecte en IM si la voie veineuse échoue.",
+    ("CMIT · ECN.Pilly, Maladies infectieuses et tropicales, item 177", "https://www.infectiologie.com"), saisie=unique("+Ceftriaxone", "Azithromycine", "Gentamicine seule", "Ciprofloxacine")))

@@ -1263,3 +1263,24 @@ C(Carte("v71-135-35", "135-14", "medicaments", "Endormir la hanche", "unique", 2
     "Technique",
     "Il réduit le besoin de morphine et la confusion.",
     ("SFAR · Anesthésiques locaux et toxicité systémique", "https://sfar.org"), saisie=unique("+Bloc iliofascial", "Rachianesthésie prolongée d’une semaine", "Patch de fentanyl", "Hypnose seule")))
+C(Carte("v71-135-36", "135-18", "mecanismes", "Bloquer l’attente", "unique", 3,
+    "Sucre présenté comme antalgique, il soulage : quelle molécule réduit cet effet ?",
+    ["Naloxone"],
+    ["Endorphines en jeu", "Antagoniste opioïde"],
+    "Molécule",
+    "Elle bloque les récepteurs des endorphines.",
+    ("Collège des enseignants de la douleur (CNEUD) · Référentiel", "https://www.sfetd-douleur.org"), saisie=unique("+Naloxone", "Caféine", "Flumazénil", "Atropine")))
+C(Carte("v71-135-37", "135-18", "mecanismes", "La notice qui rend malade", "unique", 2,
+    "Il lit « nausées fréquentes », il vomit dès la première gélule de lactose : quel phénomène ?",
+    ["Effet nocebo"],
+    ["Attente négative", "Mots du prescripteur"],
+    "Phénomène",
+    "Les mots du prescripteur y contribuent.",
+    ("Collège des enseignants de la douleur (CNEUD) · Référentiel", "https://www.sfetd-douleur.org"), saisie=unique("+Effet nocebo", "Allergie vraie", "Surdosage", "Effet rebond")))
+C(Carte("v71-135-38", "135-09", "medicaments", "Vingt-cinq milligrammes le soir", "unique", 2,
+    "Polyneuropathie diabétique brûlante, sommeil haché : quel tricyclique débuter à petite dose ?",
+    ["Amitriptyline"],
+    ["ECG après 65 ans", "Bouche sèche, constipation"],
+    "Molécule",
+    "Elle donne bouche sèche et constipation.",
+    ("Collège des enseignants de la douleur (CNEUD) · Référentiel", "https://www.sfetd-douleur.org"), saisie=unique("+Amitriptyline", "Fluoxétine", "Clomipramine à forte dose", "Miansérine")))

@@ -1410,3 +1410,17 @@ C(Carte("v71-036-29", "036-15", "medicaments", "Le petit bâtonnet capricieux", 
     "Inconvénient",
     "Il faut les annoncer avant la pose.",
     ("HAS · Fiches mémo contraception (2019)", "https://www.has-sante.fr"), saisie=unique("+Saignements irréguliers", "Thrombose", "Rejet cutané", "Oubli de prise")))
+C(Carte("v71-036-30", "036-16", "prises-en-charge", "Pilule et tuberculose", "unique", 2,
+    "DIU au cuivre par exemple, jusqu’à quatre semaines après l’arrêt : quel type de contraception ?",
+    ["Méthode non hormonale"],
+    ["DIU au cuivre", "Encore 4 semaines après l’arrêt"],
+    "Contraception",
+    "La précaution dure encore quatre semaines après l’arrêt.",
+    ("HAS · Fiches mémo contraception (2019)", "https://www.has-sante.fr"), saisie=unique("+Méthode non hormonale", "Pilule à demi-dose", "Patch hormonal", "Implant à l’étonogestrel")))
+C(Carte("v71-036-31", "036-16", "medicaments", "L’inducteur de la liste", "unique", 1,
+    "Grossesse imprévue sous pilule bien prise et antituberculeux : lequel est responsable ?",
+    ["Rifampicine"],
+    ["Induction du cytochrome P450", "Urines orangées"],
+    "Antituberculeux",
+    "Elle accélère la destruction des hormones.",
+    ("HAS · Fiches mémo contraception (2019)", "https://www.has-sante.fr"), saisie=unique("+Rifampicine", "Isoniazide", "Pyrazinamide", "Éthambutol")))

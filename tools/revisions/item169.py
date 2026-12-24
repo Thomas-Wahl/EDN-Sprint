@@ -1070,3 +1070,10 @@ C(Carte("v71-169-37", "169-15", "complications", "Un vaccin qui se répand", "un
     "Accident",
     "Le bacille vivant gagne ganglions, foie et moelle.",
     ("HAS · Calendrier des vaccinations et recommandations vaccinales, personnes immunodéprimées", "https://www.has-sante.fr"), saisie=unique("+Bécégite disséminée", "Anaphylaxie retardée", "Syndrome de Guillain-Barré", "Myocardite")))
+C(Carte("v71-169-38", "169-03", "complications", "Vieillir avec le VIH", "unique", 2,
+    "VIH contrôlé depuis vingt ans : de quelles maladies non infectieuses se méfier surtout ?",
+    ["Maladies cardiovasculaires"],
+    ["Inflammation persistante", "Tabac, dyslipidémie"],
+    "Maladies",
+    "L’inflammation persistante y contribue.",
+    ("CMIT · E. Pilly, ECN Pilly, item 169", "https://www.infectiologie.com"), saisie=unique("+Maladies cardiovasculaires", "Maladies prostatiques", "Hernies inguinales", "Glaucomes")))

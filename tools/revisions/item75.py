@@ -1401,3 +1401,31 @@ C(Carte("v71-075-34", "075-17", "sante-publique", "La fumée des autres", "uniqu
     "Sur-risque",
     "Le risque d’infarctus augmente dans la même proportion.",
     ("Collège universitaire national des enseignants d’addictologie · Référentiel", "https://www.cunea.fr"), saisie=unique("+≈ + 25 %", "≈ + 2 %", "≈ + 150 %", "≈ + 400 %")))
+C(Carte("v71-075-35", "075-19", "biologie", "La trace dans l’urine", "unique", 2,
+    "Fumeur qui nie : quel dosage urinaire trahit le tabac des trois derniers jours ?",
+    ["Cotinine"],
+    ["Demi-vie plus longue que la nicotine", "Positif aussi sous patch"],
+    "Dosage",
+    "Un patch le positive aussi.",
+    ("HAS 2014 · Arrêt de la consommation de tabac : du dépistage au maintien de l’abstinence", "https://www.has-sante.fr/jcms/c_1718021/fr/arret-de-la-consommation-de-tabac-du-depistage-individuel-au-maintien-de-l-abstinence-en-premier-recours"), saisie=unique("+Cotinine", "Carboxyhémoglobine", "Créatinine", "Éthylglucuronide")))
+C(Carte("v71-075-36", "075-19", "seuils", "Souffler dans l’appareil", "unique", 1,
+    "Monoxyde de carbone expiré : quel seuil évoque un tabagisme ?",
+    ["≥ 10 ppm"],
+    ["Test des dernières heures", "Outil de motivation"],
+    "Seuil",
+    "Il reflète les dernières heures.",
+    ("HAS 2014 · Arrêt de la consommation de tabac : du dépistage au maintien de l’abstinence", "https://www.has-sante.fr/jcms/c_1718021/fr/arret-de-la-consommation-de-tabac-du-depistage-individuel-au-maintien-de-l-abstinence-en-premier-recours"), saisie=unique("+≥ 10 ppm", "≥ 1 ppm", "≥ 50 ppm", "≥ 100 ppm")))
+C(Carte("v71-075-37", "075-19", "prises-en-charge", "Une question suffit", "unique", 1,
+    "Conseil minimal chez un fumeur : après « fumez-vous ? », que demander ?",
+    ["Souhaitez-vous arrêter de fumer ?"],
+    ["Moins de trois minutes", "Remise d’une brochure"],
+    "Question",
+    "Une brochure est ensuite remise.",
+    ("HAS 2014 · Arrêt de la consommation de tabac : du dépistage au maintien de l’abstinence", "https://www.has-sante.fr/jcms/c_1718021/fr/arret-de-la-consommation-de-tabac-du-depistage-individuel-au-maintien-de-l-abstinence-en-premier-recours"), saisie=unique("+Souhaitez-vous arrêter de fumer ?", "Combien dépensez-vous en tabac ?", "Quelle marque fumez-vous ?", "Vos parents fumaient-ils ?")))
+C(Carte("v71-075-38", "075-19", "seuils", "Trente ans de fumée", "unique", 1,
+    "Vingt cigarettes par jour de 18 à 48 ans : quelle consommation cumulée ?",
+    ["30 paquets-années"],
+    ["Paquets par jour fois années", "Un paquet, vingt cigarettes"],
+    "Total",
+    "On multiplie les paquets quotidiens par les années.",
+    ("HAS 2014 · Arrêt de la consommation de tabac : du dépistage au maintien de l’abstinence", "https://www.has-sante.fr/jcms/c_1718021/fr/arret-de-la-consommation-de-tabac-du-depistage-individuel-au-maintien-de-l-abstinence-en-premier-recours"), saisie=unique("+30 paquets-années", "18 paquets-années", "48 paquets-années", "600 paquets-années")))

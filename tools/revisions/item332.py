@@ -879,3 +879,17 @@ C(Carte("v71-332-31", "332-02", "biologie", "Un chiffre faussement rassurant", "
     "Type",
     "L’hémoglobine ne baisse qu’avec la dilution.",
     ("Collège national des enseignants de réanimation (CNER) · Référentiel de médecine intensive-réanimation, item 332", "https://www.ce-mir.fr"), saisie=unique("+Hémorragique", "Vagal", "Septique", "Neurogénique")))
+C(Carte("v71-332-32", "332-12", "prises-en-charge", "Un tube qui tue", "unique", 3,
+    "Cœur comprimé par un épanchement, malade conscient et polypnéique : quel geste respiratoire redouter ?",
+    ["Intubation"],
+    ["Pression positive, retour veineux effondré", "Drainer d’abord"],
+    "Geste",
+    "La pression positive effondre le retour veineux.",
+    ("Collège national des enseignants de réanimation (CNER) · Référentiel de médecine intensive-réanimation, item 332", "https://www.ce-mir.fr"), saisie=unique("+Intubation", "Lunettes à oxygène", "Position demi-assise", "Masque à haute concentration")))
+C(Carte("v71-332-33", "332-12", "medicaments", "Garder les veines pleines", "unique", 2,
+    "Tamponnade et jugulaires gonflées, chevilles œdémateuses : quelle ampoule laisser fermée ?",
+    ["Diurétique"],
+    ["Précharge à maintenir", "Remplissage"],
+    "Classe",
+    "Il réduit la précharge.",
+    ("Collège national des enseignants de réanimation (CNER) · Référentiel de médecine intensive-réanimation, item 332", "https://www.ce-mir.fr"), saisie=unique("+Diurétique", "Sérum salé", "Oxygène", "Adrénaline")))

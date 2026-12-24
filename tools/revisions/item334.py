@@ -2609,3 +2609,10 @@ C(Carte("v71-334-38", "334-13", "etiologies", "Le gaz des matelas en feu", "uniq
     "Toxique",
     "L’hydroxocobalamine en est l’antidote.",
     ("SFB · Société française d’étude et de traitement des brûlures", "https://www.sfb-brulure.com"), saisie=unique("+Cyanure", "Méthanol", "Ammoniac", "Arsenic")))
+C(Carte("v71-334-39", "334-51", "signes", "Le trou de mémoire", "unique", 3,
+    "Amnésie post-traumatique : au-delà de combien de temps le traumatisme est-il jugé sévère ?",
+    ["> 7 jours"],
+    ["Mémoire continue retrouvée", "Pronostic cognitif"],
+    "Durée",
+    "Elle prédit le devenir cognitif.",
+    ("SFMU · Traumatisme crânien léger (2012)", "https://www.sfmu.org"), saisie=unique("+> 7 jours", "> 5 minutes", "> 1 heure", "> 12 heures")))

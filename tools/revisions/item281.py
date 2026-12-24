@@ -334,3 +334,17 @@ C(Carte("v71-281-09", "281-01", "maladies", "Une glande qui durcit", "unique", 1
     "Définition",
     "Insuffisance exocrine et diabète s’installent ensuite.",
     ("CDU-HGE · Référentiel, item 281 Pancréatite chronique", "https://www.snfge.org"), saisie=unique("+Inflammation chronique et fibrose", "Nécrose aiguë et guérison", "Prolifération tumorale", "Infiltration graisseuse seule")))
+C(Carte("v71-281-10", "281-03", "etiologies", "Le verre et le pancréas", "unique", 1,
+    "Homme de 45 ans, calcifications pancréatiques : quelle cause envisager d’abord ?",
+    ["Alcool"],
+    ["Tabac, cofacteur", "Dix ans de consommation"],
+    "Cause",
+    "Le tabac aggrave son effet.",
+    ("CDU-HGE · Référentiel, item 281 Pancréatite chronique", "https://www.snfge.org"), saisie=unique("+Alcool", "Lithiase vésiculaire", "Mucoviscidose", "Hyperparathyroïdie")))
+C(Carte("v71-281-11", "281-03", "etiologies", "Douleurs de famille", "unique", 3,
+    "Pancréatites depuis l’âge de dix ans, père et tante atteints : quel gène analyser ?",
+    ["PRSS1"],
+    ["Trypsinogène", "Transmission dominante"],
+    "Gène",
+    "Il code le trypsinogène.",
+    ("CDU-HGE · Référentiel, item 281 Pancréatite chronique", "https://www.snfge.org"), saisie=unique("+PRSS1", "HFE", "ATP7B", "BRCA1")))

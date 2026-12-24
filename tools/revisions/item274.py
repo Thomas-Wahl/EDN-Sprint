@@ -583,3 +583,10 @@ C(Carte("v71-274-20", "274-05", "complications", "Le cou qui se tord", "unique",
     "Effet",
     "Le métoclopramide bloque la dopamine.",
     ("ANSM · Métoclopramide : restriction d’utilisation (2014) ; dompéridone : réévaluation du rapport bénéfice/risque (2014)", "https://ansm.sante.fr"), saisie=unique("+Syndrome extrapyramidal", "Syndrome sérotoninergique", "Choc anaphylactique", "Hépatite fulminante")))
+C(Carte("v71-274-21", "274-04", "prises-en-charge", "Plus épais, moins de rejets", "unique", 1,
+    "Bébé souriant qui régurgite après chaque biberon, bon poids : quelle mesure simple ?",
+    ["Épaississement du lait"],
+    ["Parents rassurés", "Pas de médicament"],
+    "Mesure",
+    "On rassure les parents sans médicament.",
+    ("Collège national des pédiatres universitaires · Pédiatrie, item 274 Vomissements de l’enfant", "https://www.sfpediatrie.com"), saisie=unique("+Épaississement du lait", "Inhibiteur de la pompe à protons", "Fibroscopie", "Chirurgie antireflux")))

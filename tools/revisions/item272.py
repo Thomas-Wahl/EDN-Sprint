@@ -1104,3 +1104,10 @@ C(Carte("v71-272-35", "272-18", "medicaments", "Quatre médicaments, dix jours",
     "Schéma",
     "Les selles noircissent sans gravité.",
     ("Maastricht VI / Florence consensus 2022 · Management of Helicobacter pylori infection (Gut 2022)", "https://doi.org/10.1136/gutjnl-2022-327745"), saisie=unique("+Quadrithérapie bismuthée 10 jours", "Trithérapie clarithromycine 7 jours", "Bithérapie 28 jours", "Monothérapie 5 jours")))
+C(Carte("v71-272-36", "272-07", "complications", "Un ventre de bois", "unique", 1,
+    "Ulcère connu, douleur brutale, contracture, pneumopéritoine : quelle complication ?",
+    ["Perforation"],
+    ["Air sous les coupoles", "Chirurgie en urgence"],
+    "Complication",
+    "De l’air apparaît sous les coupoles.",
+    ("Collégiale des universitaires en hépato-gastro-entérologie (CDU-HGE) · Référentiel, item 272", "https://www.snfge.org"), saisie=unique("+Perforation", "Hémorragie", "Sténose du pylore", "Pancréatite")))

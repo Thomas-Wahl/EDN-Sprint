@@ -489,3 +489,17 @@ C(Carte("v71-171-04", "171-04", "maladies", "Des hôtes de cour d’école", "un
     "Diagnostic",
     "On applique de la diméticone, à renouveler.",
     ("CEDEF · Dermatologie, référentiel du Collège des enseignants en dermatologie de France, item 171 Gale et pédiculose", "https://www.sfdermato.org"), saisie=unique("+Pédiculose", "Gale", "Teigne", "Impétigo")))
+C(Carte("v71-171-05", "171-13", "seuils", "Le second passage", "unique", 2,
+    "Ivermectine prise ce jour contre la gale : quand la seconde prise ?",
+    ["Entre J7 et J14"],
+    ["Œufs épargnés par la première", "Décontaminer à nouveau"],
+    "Moment",
+    "La première prise épargne les œufs.",
+    ("CEDEF · Dermatologie, référentiel du Collège des enseignants en dermatologie de France, item 171 Gale et pédiculose", "https://www.sfdermato.org"), saisie=unique("+Entre J7 et J14", "Entre J1 et J2", "Entre J30 et J40", "Entre J60 et J90")))
+C(Carte("v71-171-06", "171-13", "signes", "Gratte encore, mais guéri", "unique", 2,
+    "Gale traitée il y a trois semaines, sans nouveau sillon, démangeaisons tenaces : quelle explication ?",
+    ["Prurit post-scabieux"],
+    ["Quelques semaines", "Émollients et dermocorticoïdes"],
+    "Explication",
+    "Des émollients et dermocorticoïdes suffisent.",
+    ("CEDEF · Dermatologie, référentiel du Collège des enseignants en dermatologie de France, item 171 Gale et pédiculose", "https://www.sfdermato.org"), saisie=unique("+Prurit post-scabieux", "Résistance à l’ivermectine", "Réinfestation certaine", "Allergie au savon")))

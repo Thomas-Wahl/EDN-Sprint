@@ -455,3 +455,10 @@ C(Carte("v71-313-16", "313-07", "prises-en-charge", "Ce qui reste après la chim
     "Geste",
     "Le résidu peut contenir du tératome, insensible à la chimiothérapie.",
     ("CCAFU · Recommandations françaises du comité de cancérologie de l’AFU, tumeurs germinales du testicule", "https://www.urofrance.org"), saisie=unique("+Curage chirurgical", "Surveillance simple", "Radiothérapie", "Ponction à l’aiguille fine")))
+C(Carte("v71-313-17", "313-10", "signes", "La lampe derrière la bourse", "unique", 1,
+    "Grosse bourse indolore qui laisse passer la lumière : quel diagnostic ?",
+    ["Hydrocèle"],
+    ["Liquide dans la vaginale", "Testicule non palpable"],
+    "Diagnostic",
+    "Le liquide masque le testicule à la palpation.",
+    ("CCAFU · Recommandations françaises du comité de cancérologie de l’AFU, tumeurs germinales du testicule", "https://www.urofrance.org"), saisie=unique("+Hydrocèle", "Cancer du testicule", "Hernie inguino-scrotale", "Hématocèle")))

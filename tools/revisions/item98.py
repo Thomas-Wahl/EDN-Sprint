@@ -466,3 +466,17 @@ C(Carte("v71-098-04", "098-07", "seuils", "Mieux que l’oxymètre", "unique", 1
     "Mesure",
     "Compter à voix haute en une expiration l’estime.",
     ("HAS · PNDS Myasthénie autoimmune (2015)", "https://www.has-sante.fr"), saisie=unique("+Capacité vitale", "SpO2 seule", "Débit de pointe", "Périmètre thoracique")))
+C(Carte("v71-098-05", "098-08", "seuils", "Le souffle en litres", "unique", 3,
+    "Poussée myasthénique grave : sous quelle capacité vitale intuber ?",
+    ["< 15-20 mL/kg"],
+    ["Mesure répétée au lit", "Gaz du sang tardivement anormaux"],
+    "Seuil",
+    "Les gaz du sang se perturbent trop tard.",
+    ("HAS · PNDS Myasthénie autoimmune (2015)", "https://www.has-sante.fr"), saisie=unique("+< 15-20 mL/kg", "< 5 mL/kg", "< 40 mL/kg", "< 60 mL/kg")))
+C(Carte("v71-098-06", "098-08", "medicaments", "Deux traitements d’urgence", "unique", 2,
+    "Crise myasthénique en réanimation : quel traitement agit en quelques jours ?",
+    ["Immunoglobulines IV ou plasmaphérèse"],
+    ["Corticoïdes parfois aggravants au début", "Anticholinestérasiques suspendus si ventilé"],
+    "Traitement",
+    "Les corticoïdes peuvent aggraver au début.",
+    ("HAS · PNDS Myasthénie autoimmune (2015)", "https://www.has-sante.fr"), saisie=unique("+Immunoglobulines IV ou plasmaphérèse", "Thymectomie immédiate", "Azathioprine", "Rituximab")))

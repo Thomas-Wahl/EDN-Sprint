@@ -1017,3 +1017,31 @@ C(Carte("v71-296-32", "296-07", "medicaments", "Un neutrophile sous surveillance
     "Médicament",
     "On redoute l’agranulocytose.",
     ("ANSM · Métamizole et risque d’agranulocytose ; antithyroïdiens de synthèse, rappel des règles de surveillance", "https://ansm.sante.fr"), saisie=unique("+Clozapine", "Rispéridone", "Aripiprazole", "Halopéridol")))
+C(Carte("v71-296-33", "296-08", "seuils", "Le compte à rebours", "unique", 1,
+    "Fièvre à 38,5 °C et 200 neutrophiles : quel délai maximal avant l’antibiotique ?",
+    ["Dans l’heure"],
+    ["Hémocultures juste avant", "Urgence infectieuse"],
+    "Délai",
+    "On prélève les hémocultures juste avant.",
+    ("Société française d’hématologie · Référentiel d’hématologie, item 296", "https://sfh.hematologie.net"), saisie=unique("+Dans l’heure", "Dans les 6 heures", "Après les cultures positives", "Dans les 24 heures")))
+C(Carte("v71-296-34", "296-08", "medicaments", "Large d’emblée", "unique", 2,
+    "Neutropénie profonde fébrile : quel traitement probabiliste à l’hôpital ?",
+    ["β-lactamine IV à large spectre"],
+    ["Active sur le Pseudomonas", "Pipéracilline-tazobactam"],
+    "Traitement",
+    "Elle doit être active sur le Pseudomonas.",
+    ("Société française d’hématologie · Référentiel d’hématologie, item 296", "https://sfh.hematologie.net"), saisie=unique("+β-lactamine IV à large spectre", "Macrolide oral", "Doxycycline orale", "Vancomycine seule")))
+C(Carte("v71-296-35", "296-08", "prises-en-charge", "Plus jamais ce comprimé", "unique", 1,
+    "Agranulocytose due au néomercazole : quelle suite pour ce médicament ?",
+    ["Contre-indiquée définitivement"],
+    ["Carte remise au patient", "Pharmacovigilance"],
+    "Conduite",
+    "Une carte est remise au patient.",
+    ("Société française d’hématologie · Référentiel d’hématologie, item 296", "https://sfh.hematologie.net"), saisie=unique("+Contre-indiquée définitivement", "Reprise à demi-dose", "Reprise après un mois", "Reprise sous corticoïdes")))
+C(Carte("v71-296-36", "296-08", "seuils", "La moelle se réveille", "unique", 2,
+    "Médicament coupable arrêté : en combien de temps les neutrophiles remontent-ils ?",
+    ["1 à 3 semaines"],
+    ["Raccourci par le G-CSF", "Isolement protecteur"],
+    "Délai",
+    "Un facteur de croissance peut raccourcir ce délai.",
+    ("Société française d’hématologie · Référentiel d’hématologie, item 296", "https://sfh.hematologie.net"), saisie=unique("+1 à 3 semaines", "1 à 3 heures", "1 à 3 mois", "1 à 3 ans")))

@@ -374,3 +374,17 @@ C(Carte("v71-255-12", "255-07", "biologie", "Six à douze semaines après", "uni
     "Test",
     "Il est refait avant chaque nouvelle grossesse.",
     ("CNGOF-SFD · Le diabète gestationnel, recommandations pour la pratique clinique (2010)", "https://www.cngof.fr"), saisie=unique("+HGPO ou glycémie à jeun", "HbA1c isolée à J3", "Glycosurie du soir", "Peptide C")))
+C(Carte("v71-255-13", "255-02", "complications", "Une tension à surveiller", "unique", 1,
+    "Diabète gestationnel mal équilibré : quelle maladie du troisième trimestre redouter chez la mère ?",
+    ["Prééclampsie"],
+    ["Bandelette et tension à chaque visite", "Surpoids"],
+    "Complication",
+    "On mesure tension et bandelette à chaque visite.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique, item 255 Diabète gestationnel", "https://www.cngof.fr"), saisie=unique("+Prééclampsie", "Pancréatite", "Lupus", "Hypotension")))
+C(Carte("v71-255-14", "255-02", "mecanismes", "L’hormone qui fait grossir", "unique", 2,
+    "Mère hyperglycémique, fœtus trop gros : quelle hormone fœtale est produite en excès ?",
+    ["Insuline"],
+    ["Le glucose traverse le placenta", "Hypoglycémie à la naissance"],
+    "Hormone",
+    "Elle provoque aussi l’hypoglycémie à la naissance.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique, item 255 Diabète gestationnel", "https://www.cngof.fr"), saisie=unique("+Insuline", "Glucagon", "Cortisol", "Hormone thyroïdienne")))

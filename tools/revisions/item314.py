@@ -300,3 +300,10 @@ C(Carte("v71-314-05", "314-01", "sante-publique", "Couleurs et vessie", "unique"
     "Secteur",
     "La reconnaissance en maladie professionnelle est possible.",
     ("AFU · Recommandations du CCAFU, tumeurs de la vessie (2024-2026) ; tableaux de maladies professionnelles 15 ter et 16 bis", "https://www.urofrance.org"), saisie=unique("+Teinture et caoutchouc", "Boulangerie et meunerie", "Élevage bovin", "Menuiserie et ébénisterie")))
+C(Carte("v71-314-06", "314-02", "sante-publique", "Un cas sur deux", "unique", 2,
+    "Tumeurs de vessie : si personne ne fumait, quelle part disparaîtrait ?",
+    ["Environ la moitié"],
+    ["Amines aromatiques aussi", "Premier facteur de risque"],
+    "Part",
+    "Les amines aromatiques viennent ensuite.",
+    ("AFU · Recommandations du CCAFU, tumeurs de la vessie (2024-2026) ; tableaux de maladies professionnelles 15 ter et 16 bis", "https://www.urofrance.org"), saisie=unique("+Environ la moitié", "Environ un dixième", "Presque la totalité", "Environ un vingtième")))

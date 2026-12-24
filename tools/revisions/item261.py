@@ -821,3 +821,17 @@ C(Carte("v71-261-21", "261-04", "biologie", "Un marqueur qui suit la maladie", "
     "Anticorps",
     "Son taux baisse avant la protéinurie.",
     ("Collège universitaire des enseignants de néphrologie (CUEN) · Néphrologie, item 261 Néphropathies glomérulaires", "https://cuen.fr"), saisie=unique("+Anti-PLA2R", "Anti-MBG", "ANCA anti-MPO", "Anti-C1q")))
+C(Carte("v71-261-22", "261-02", "signes", "Quatre signes, un syndrome", "unique", 2,
+    "Glomérulonéphrite aiguë de l’enfant : quel tableau clinique réalise-t-elle ?",
+    ["Œdèmes, HTA, hématurie, oligurie"],
+    ["Début brutal", "Urines bouillon sale"],
+    "Tableau",
+    "Les urines ont l’aspect de bouillon sale.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Néphrologie, item 261 Néphropathies glomérulaires", "https://cuen.fr"), saisie=unique("+Œdèmes, HTA, hématurie, oligurie", "Polyurie, soif, amaigrissement, asthénie", "Fièvre, dysurie, frissons, lombalgie", "Pâleur, purpura, ictère, fièvre")))
+C(Carte("v71-261-23", "261-02", "biologie", "Un complément qui s’effondre", "unique", 2,
+    "Hématurie quinze jours après une angine : quelle fraction du complément est abaissée ?",
+    ["C3"],
+    ["Retour à la normale en huit semaines", "Voie alterne"],
+    "Fraction",
+    "Elle se normalise en huit semaines.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Néphrologie, item 261 Néphropathies glomérulaires", "https://cuen.fr"), saisie=unique("+C3", "C1 inhibiteur", "C5a", "C9")))

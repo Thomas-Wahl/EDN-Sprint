@@ -1288,3 +1288,10 @@ C(Carte("v71-023-34", "023-09", "sante-publique", "Une signature avant le diagno
     "Document",
     "L’information préalable est elle aussi tracée au dossier.",
     ("HAS 2017 · Dépistage de la trisomie 21 par ADN libre circulant", "https://www.has-sante.fr"), saisie=unique("+Un consentement écrit", "Un accord du conjoint", "Une ordonnance du généraliste", "Un certificat de mariage")))
+C(Carte("v71-023-35", "023-15", "biologie", "Des démangeaisons qui inquiètent l’obstétricien", "unique", 1,
+    "Paumes et plantes qui grattent la nuit à 33 SA, peau saine : quel dosage ?",
+    ["Acides biliaires"],
+    ["Plus de 10 µmol/L", "Risque fœtal au-delà de 100"],
+    "Dosage",
+    "Le risque fœtal augmente au-delà de 100 µmol/L.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique", "https://www.cngof.fr"), saisie=unique("+Acides biliaires", "Ferritine", "Cortisol", "IgE totales")))

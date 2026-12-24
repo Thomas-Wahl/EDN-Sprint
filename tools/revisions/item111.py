@@ -861,3 +861,10 @@ C(Carte("v71-111-19", "111-15", "medicaments", "Quelques jours, pas plus", "uniq
     "Complément",
     "Un usage prolongé expose à la couperose et à l’atrophie.",
     ("Collège des enseignants en dermatologie de France (CEDEF) · Dermatologie, item 111 Dermatoses faciales", "https://www.sfdermato.org"), saisie=unique("+Dermocorticoïde faible", "Isotrétinoïne orale", "Antibiotique oral", "Dermocorticoïde très fort")))
+C(Carte("v71-111-20", "111-06", "signes", "Des boutons de bon augure", "unique", 3,
+    "Cétuximab : que traduit souvent une éruption acnéiforme marquée ?",
+    ["Meilleure efficacité"],
+    ["Traiter sans arrêter", "Cyclines, émollients"],
+    "Signification",
+    "On la traite sans arrêter le produit.",
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Dermatologie, item 111 Dermatoses faciales", "https://www.sfdermato.org"), saisie=unique("+Meilleure efficacité", "Allergie grave", "Surdosage mortel", "Progression tumorale")))

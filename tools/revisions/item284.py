@@ -512,3 +512,17 @@ C(Carte("v71-284-14", "284-04", "signes", "Réveillé par le ventre", "unique", 
     "Horaire",
     "Une diarrhée fonctionnelle respecte le sommeil.",
     ("Lacy BE et al. Bowel disorders (Rome IV). Gastroenterology 2016;150:1393-407", "https://doi.org/10.1053/j.gastro.2016.02.031"), saisie=unique("+La nuit", "Au réveil", "Après le petit-déjeuner", "Avant un examen")))
+C(Carte("v71-284-15", "284-07", "maladies", "Un ventre qui gonfle après la ménopause", "unique", 2,
+    "Femme de 63 ans, ballonnements depuis deux mois, jamais avant : quel cancer écarter ?",
+    ["Cancer de l’ovaire"],
+    ["Échographie pelvienne et CA 125", "Ascite"],
+    "Cancer",
+    "Une échographie pelvienne s’impose.",
+    ("SNFGE · Recommandations françaises sur la prise en charge du syndrome de l’intestin irritable, 2022", "https://www.snfge.org"), saisie=unique("+Cancer de l’ovaire", "Cancer du sein", "Cancer de la thyroïde", "Mélanome")))
+C(Carte("v71-284-16", "284-07", "signes", "Ce qui ne colle pas", "unique", 2,
+    "Douleurs et transit capricieux depuis des années : quel symptôme oblige à chercher une autre maladie ?",
+    ["Réveil nocturne par diarrhée"],
+    ["Signe d’alarme", "Coloscopie avec biopsies"],
+    "Symptôme",
+    "C’est un signe d’alarme.",
+    ("SNFGE · Recommandations françaises sur la prise en charge du syndrome de l’intestin irritable, 2022", "https://www.snfge.org"), saisie=unique("+Réveil nocturne par diarrhée", "Ballonnement après le repas", "Douleur calmée par la selle", "Mucus dans les selles")))

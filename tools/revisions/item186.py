@@ -957,3 +957,24 @@ C(Carte("v71-186-24", "186-15", "maladies", "Des pavés sous la paupière", "uni
     "Forme",
     "Elle touche surtout le garçon avant la puberté.",
     ("Collège des ophtalmologistes universitaires de France (COUF) · Conjonctivites allergiques", "https://www.sfo-online.fr"), saisie=unique("+Vernale", "Virale", "Bactérienne", "Sèche")))
+C(Carte("v71-186-25", "186-05", "mecanismes", "Trop de venin d’un coup", "unique", 2,
+    "Cent dards après la chute d’un nid, vomissements, hémolyse : quel mécanisme ?",
+    ["Réaction toxique"],
+    ["Dose de venin", "Rhabdomyolyse, insuffisance rénale"],
+    "Mécanisme",
+    "La quantité de venin suffit.",
+    ("Collège des enseignants d’allergologie (CEA/SFA) · Référentiel, item 186", "https://www.lefrancaisdesallergies.fr"), saisie=unique("+Réaction toxique", "Anaphylaxie à IgE", "Hypersensibilité retardée", "Crise d’angoisse")))
+C(Carte("v71-186-26", "186-05", "medicaments", "Apprivoiser le venin", "unique", 2,
+    "Collapsus après une seule guêpe, IgE spécifiques positives : que proposer pour plusieurs années ?",
+    ["Désensibilisation au venin"],
+    ["Trois à cinq ans", "Deux stylos d’adrénaline en attendant"],
+    "Traitement",
+    "Elle dure trois à cinq ans.",
+    ("Collège des enseignants d’allergologie (CEA/SFA) · Référentiel, item 186", "https://www.lefrancaisdesallergies.fr"), saisie=unique("+Désensibilisation au venin", "Antihistaminique à vie", "Corticoïde chaque été", "Vaccin antitétanique répété")))
+C(Carte("v71-186-27", "186-03", "sante-publique", "Une allergie qui passe", "unique", 1,
+    "Nourrisson allergique aux protéines du lait : quand peut-on espérer la guérison ?",
+    ["Avant 3 à 5 ans"],
+    ["Réintroduction en milieu hospitalier", "Taux d’IgE en baisse"],
+    "Âge",
+    "On réintroduit sous surveillance.",
+    ("Collège des enseignants d’allergologie (CEA/SFA) · Référentiel, item 186", "https://www.lefrancaisdesallergies.fr"), saisie=unique("+Avant 3 à 5 ans", "Après 18 ans", "Vers 12 ans", "Vers 30 ans")))

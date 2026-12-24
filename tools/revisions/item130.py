@@ -856,3 +856,17 @@ C(Carte("v71-130-28", "130-12", "seuils", "Quatre mètres chronométrés", "uniq
     "Allure",
     "Elle entre aussi dans la définition de la sarcopénie.",
     ("Collège national des enseignants de gériatrie (CNEG) · Référentiel de gériatrie, item 130", "https://www.sfgg.org"), saisie=unique("+0,8 m/s", "0,1 m/s", "2 m/s", "3 m/s")))
+C(Carte("v71-130-29", "130-16", "signes", "Compter avant d’ausculter", "unique", 2,
+    "Pneumopathie à 88 ans, apyrexie, pas de toux : quel paramètre de surveillance bouge en premier ?",
+    ["Fréquence respiratoire"],
+    ["Au-delà de 25 par minute", "Se compte une minute"],
+    "Paramètre",
+    "On la compte pendant une minute entière.",
+    ("Collège national des enseignants de gériatrie (CNEG) · Référentiel de gériatrie, item 130", "https://www.sfgg.org"), saisie=unique("+Fréquence respiratoire", "Température", "Poids", "Diurèse")))
+C(Carte("v71-130-30", "130-16", "signes", "Un cœur sans douleur", "unique", 2,
+    "Syndrome coronaire à 86 ans : quels symptômes remplacent souvent la douleur thoracique ?",
+    ["Dyspnée ou malaise"],
+    ["Forme atypique fréquente", "ECG facile"],
+    "Symptômes",
+    "L’ECG doit être facile à demander.",
+    ("Collège national des enseignants de gériatrie (CNEG) · Référentiel de gériatrie, item 130", "https://www.sfgg.org"), saisie=unique("+Dyspnée ou malaise", "Toux et expectoration", "Prurit et ictère", "Fièvre et frissons")))

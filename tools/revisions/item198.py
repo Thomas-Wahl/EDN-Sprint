@@ -897,3 +897,31 @@ C(Carte("v71-198-10", "198-06", "imagerie", "Des lignes blanches dans le cartila
     "Diagnostic",
     "Elle est due au pyrophosphate de calcium.",
     ("SFR · Recommandations pour la prise en charge de la goutte en France, 2020. Joint Bone Spine 2020;87:395-404", "https://doi.org/10.1016/j.jbspin.2020.05.002"), saisie=unique("+Chondrocalcinose", "Goutte", "Polyarthrite", "Ostéochondromatose")))
+C(Carte("v71-198-11", "198-07", "seuils", "Le chiffre à atteindre", "unique", 2,
+    "Goutte tophacée sous allopurinol : quelle cible d’uricémie viser ?",
+    ["< 50 mg/L"],
+    ["Plus stricte que la cible habituelle", "Fonte des tophus"],
+    "Cible",
+    "La cible habituelle est de 60 mg/L.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Item 198, arthropathies microcristallines", "https://www.rhumatologie.asso.fr"), saisie=unique("+< 50 mg/L", "< 20 mg/L", "< 70 mg/L", "< 90 mg/L")))
+C(Carte("v71-198-12", "198-07", "sante-publique", "Un adulte sur cent", "unique", 2,
+    "Sur mille adultes français, combien souffrent de goutte ?",
+    ["Environ 10"],
+    ["Homme de plus de 50 ans", "En augmentation"],
+    "Nombre",
+    "Elle augmente avec l’âge et l’obésité.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Item 198, arthropathies microcristallines", "https://www.rhumatologie.asso.fr"), saisie=unique("+Environ 10", "Environ 1", "Environ 100", "Environ 300")))
+C(Carte("v71-198-13", "198-23", "signes", "Une nuit sans sommeil", "unique", 1,
+    "Épaule brutalement insupportable, toute mobilité impossible, sans fièvre : quel diagnostic ?",
+    ["Crise de résorption calcique"],
+    ["Début en quelques heures", "Régression en quelques jours"],
+    "Diagnostic",
+    "Elle régresse en quelques jours.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Item 198, arthropathies microcristallines", "https://www.rhumatologie.asso.fr"), saisie=unique("+Crise de résorption calcique", "Capsulite rétractile", "Rupture partielle de coiffe", "Arthrose acromio-claviculaire")))
+C(Carte("v71-198-14", "198-23", "imagerie", "Le nuage qui s’efface", "unique", 2,
+    "Épaule bloquée de douleur, calcification connue : quel aspect radiologique pendant la crise ?",
+    ["Calcification floue ou disparue"],
+    ["Résorption en cours", "Clichés antérieurs utiles"],
+    "Aspect",
+    "On compare aux clichés antérieurs.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Item 198, arthropathies microcristallines", "https://www.rhumatologie.asso.fr"), saisie=unique("+Calcification floue ou disparue", "Calcification plus dense et nette", "Fracture du trochiter", "Géode de la glène")))

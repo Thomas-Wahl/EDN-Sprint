@@ -549,3 +549,10 @@ C(Carte("v71-037-04", "037-04", "sante-publique", "Un chiffre à connaître", "u
     "Nombre",
     "La plupart sont médicamenteuses.",
     ("DREES · Interruptions volontaires de grossesse : statistiques annuelles", "https://drees.solidarites-sante.gouv.fr"), saisie=unique("+≈ 240 000", "≈ 24 000", "≈ 800 000", "≈ 2 400")))
+C(Carte("v71-037-05", "037-11", "seuils", "Fertile sans attendre", "unique", 2,
+    "IVG lundi dernier : à partir de quel jour une nouvelle ovulation est-elle possible ?",
+    ["Dès le 8e jour"],
+    ["Contraception commencée le jour même", "Avant les règles suivantes"],
+    "Moment",
+    "Une contraception se commence donc le jour même.",
+    ("CNGOF · Recommandations pour la pratique clinique : interruption volontaire de grossesse (2016) ; référentiel du Collège, item 37", "https://www.cngof.fr"), saisie=unique("+Dès le 8e jour", "Après 3 mois", "Après le retour de couches", "Après 6 semaines")))

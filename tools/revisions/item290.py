@@ -219,7 +219,7 @@ C(Carte("kepi-ccr-dep", "290-27", "prises-en-charge", "Dépistage du cancer colo
     ["50 à 74 ans, test immunologique fécal tous les 2 ans"],
     ["Exploration endoscopique ensuite", "Hors population à risque élevé"],
     "Côlon",
-    "Risque moyen, 50 à 74 ans : test immunologique fécal tous les 2 ans, coloscopie si positif. Risque élevé : coloscopie (dès 45 ans ou 5 ans avant l’âge du cas index). Risque très élevé : consultation d’oncogénétique et coloscopies rapprochées.",
+    "Risque moyen, 50 à 74 ans : test immunologique fécal tous les 2 ans, coloscopie si positif. Risque élevé : coloscopie (dès 45 ans ou 10 ans avant l’âge du cas index). Risque très élevé : consultation d’oncogénétique et coloscopies rapprochées.",
     HAS_CCR, saisie=multiple("+Test immunologique fécal", "+Tous les 2 ans", "+De 50 à 74 ans", "+Coloscopie si test positif", "Test au gaïac annuel", "De 40 à 60 ans")))
 C(Carte("kepi-col-dep", "290-28", "prises-en-charge", "Dépistage du cancer du col", "sort", 2,
     "Dépistage du col : ancienne règle ou règle actuelle ?",
@@ -751,7 +751,7 @@ C(Carte("kepi-w2-ccr1", "290-27", "sante-publique", "Dépistage du cancer colore
     ["Appariement"],
     ["Côlon", "Risque"],
     "Niveaux",
-    "Dépistage organisé du cancer colorectal (risque moyen) : test immunologique fécal tous les 2 ans de 50 à 74 ans. Risque élevé (antécédent personnel d’adénome avancé ou de cancer, antécédent familial au 1er degré < 65 ans, MICI) : coloscopie, dès 45 ans ou 5 ans avant l’âge du cas index. Risque très élevé (Lynch, polypose) : consultation d’oncogénétique et chromoendoscopie rapprochée.",
+    "Dépistage organisé du cancer colorectal (risque moyen) : test immunologique fécal tous les 2 ans de 50 à 74 ans. Risque élevé (antécédent personnel d’adénome avancé ou de cancer, antécédent familial au 1er degré < 65 ans, MICI) : coloscopie, dès 45 ans ou 10 ans avant l’âge du cas index. Risque très élevé (Lynch, polypose) : consultation d’oncogénétique et chromoendoscopie rapprochée.",
     HAS_CCR, saisie=appariement(("Risque moyen", "Test immunologique fécal"), ("Parent au 1er degré atteint à 55 ans", "Coloscopie"), ("Syndrome de Lynch", "Coloscopie rapprochée et oncogénétique"))))
 
 # --- couverture 2026-12 (vague 32) ---
@@ -1364,3 +1364,24 @@ C(Carte("v71-290-31", "290-14", "seuils", "Un côlon enflammé dix ans", "unique
     "Niveau",
     "Des coloscopies avec biopsies remplacent le test fécal.",
     ("HAS · Dépistage du cancer colorectal, niveaux de risque", "https://www.has-sante.fr"), saisie=unique("+Élevé", "Moyen", "Nul", "Identique à la population générale")))
+C(Carte("v71-290-32", "290-11", "sante-publique", "Juste derrière le tabac", "unique", 1,
+    "Cancers évitables : quel toxique vient au deuxième rang en France ?",
+    ["Alcool"],
+    ["8 % des cancers environ", "Foie, sein, côlon"],
+    "Toxique",
+    "Il cause environ 8 % des cancers.",
+    ("CIRC · Cancers attribuables aux modes de vie et à l’environnement en France (2018)", "https://www.iarc.who.int"), saisie=unique("+Alcool", "Amiante", "Soleil", "Pollution de l’air")))
+C(Carte("v71-290-33", "290-11", "etiologies", "Copeaux et narines", "unique", 2,
+    "Tableau 47, obstruction nasale unilatérale : quelle tumeur ?",
+    ["Adénocarcinome de l’ethmoïde"],
+    ["Tableau 47", "Obstruction nasale d’un seul côté"],
+    "Cancer",
+    "Il figure au tableau 47.",
+    ("CIRC · Cancers attribuables aux modes de vie et à l’environnement en France (2018)", "https://www.iarc.who.int"), saisie=unique("+Adénocarcinome de l’ethmoïde", "Cancer du cavum", "Carcinome de la langue", "Lymphome amygdalien")))
+C(Carte("v71-290-34", "290-11", "seuils", "Le poids des gènes", "unique", 2,
+    "Sur cent cancers, combien relèvent d’une prédisposition héréditaire ?",
+    ["5 à 10 %"],
+    ["BRCA, syndrome de Lynch", "Consultation d’oncogénétique"],
+    "Proportion",
+    "BRCA et le syndrome de Lynch en sont des exemples.",
+    ("CIRC · Cancers attribuables aux modes de vie et à l’environnement en France (2018)", "https://www.iarc.who.int"), saisie=unique("+5 à 10 %", "1 pour mille", "30 à 40 %", "60 à 70 %")))

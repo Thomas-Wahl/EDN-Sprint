@@ -413,3 +413,17 @@ C(Carte("v71-021-08", "021-03", "sante-publique", "Au-dessus de un", "unique", 3
     "Lecture",
     "Il compare les décès observés aux décès attendus.",
     ("INSEE · Bilan démographique 2024", "https://www.insee.fr"), saisie=unique("+Surmortalité de 30 %, âge égal", "Mortalité de 13 pour mille", "Mortalité identique à la référence", "Un décès sur trois évitable")))
+C(Carte("v71-021-09", "021-06", "seuils", "Quatre-vingts sur cent", "unique", 2,
+    "Allocation aux adultes handicapés : quel taux l’ouvre sans regarder l’emploi ?",
+    ["80 %"],
+    ["Entre 50 et 79 %, conditions ajoutées", "Décision de la CDAPH"],
+    "Taux",
+    "Entre 50 et 79 %, il faut une restriction d’accès à l’emploi.",
+    ("OMS · Classification internationale du fonctionnement, du handicap et de la santé (CIF), 2001", "https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health"), saisie=unique("+80 %", "20 %", "50 %", "100 %")))
+C(Carte("v71-021-10", "021-06", "sante-publique", "Ceux qui votent à la MDPH", "unique", 2,
+    "Dossier de handicap instruit : quelle instance vote l’AAH et la PCH ?",
+    ["CDAPH"],
+    ["Représentants d’associations", "Recours possible"],
+    "Instance",
+    "Elle compte des représentants d’associations.",
+    ("OMS · Classification internationale du fonctionnement, du handicap et de la santé (CIF), 2001", "https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health"), saisie=unique("+CDAPH", "CPAM", "ARS", "CCAS")))

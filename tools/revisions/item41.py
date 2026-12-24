@@ -461,3 +461,10 @@ C(Carte("v71-041-19", "041-02", "sante-publique", "Quand la grossesse ne vient p
     "Proportion",
     "Les lésions sont souvent peu symptomatiques.",
     ("HAS-CNGOF · Prise en charge de l’endométriose, recommandations de bonne pratique (2017)", "https://www.has-sante.fr"), saisie=unique("+20 à 50 %", "1 à 2 %", "5 à 8 %", "80 à 90 %")))
+C(Carte("v71-041-20", "041-03", "mecanismes", "Remonter par les trompes", "unique", 1,
+    "Fragments d’endomètre retrouvés dans le péritoine : quelle théorie l’explique ?",
+    ["Reflux menstruel"],
+    ["Théorie de Sampson", "Implantation puis inflammation"],
+    "Théorie",
+    "C’est la théorie de Sampson.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique, item 41 Endométriose", "https://www.cngof.fr"), saisie=unique("+Reflux menstruel", "Migration embryonnaire", "Dissémination aérienne", "Infection ascendante")))

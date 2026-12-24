@@ -2179,3 +2179,24 @@ C(Carte("v71-161-107", "161-08", "etiologies", "Trois critères de Fried", "uniq
     "État",
     "Après 75 ans, l’âge suffit.",
     ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+Fragilité gériatrique", "Port de lunettes", "Hypertension équilibrée", "Veuvage")))
+C(Carte("v71-161-108", "161-02", "germes", "La bactérie des vacances", "unique", 1,
+    "Étudiante, brûlures mictionnelles en été, Gram positif à l’ECBU : quelle bactérie ?",
+    ["Staphylococcus saprophyticus"],
+    ["Femme de 15 à 30 ans", "Nitrites négatifs"],
+    "Bactérie",
+    "Les nitrites de la bandelette restent négatifs.",
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+Staphylococcus saprophyticus", "Escherichia coli", "Proteus mirabilis", "Klebsiella pneumoniae")))
+C(Carte("v71-161-109", "161-02", "germes", "La reine des vessies", "unique", 1,
+    "Uropathogène retrouvé dans trois quarts des cystites de ville : lequel ?",
+    ["Escherichia coli"],
+    ["Bacille à Gram négatif", "Pili d’adhérence"],
+    "Germe",
+    "Ses pili adhèrent à l’urothélium.",
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+Escherichia coli", "Enterococcus faecalis", "Proteus mirabilis", "Staphylococcus aureus")))
+C(Carte("v71-161-110", "161-02", "sante-publique", "Encore efficaces, mais", "unique", 3,
+    "Fluoroquinolones et E. coli de ville, sans prise récente : quel taux de résistance ?",
+    ["Moins de 10 %"],
+    ["Pas de prise depuis 6 mois", "Usage à épargner"],
+    "Taux",
+    "On les épargne malgré ce bon chiffre.",
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+Moins de 10 %", "Environ 30 %", "Environ 50 %", "Plus de 70 %")))

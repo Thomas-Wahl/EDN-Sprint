@@ -619,3 +619,17 @@ C(Carte("v71-134-15", "134-08", "mecanismes", "Le câble est abîmé", "unique",
     "Définition",
     "L’atteinte est périphérique ou centrale.",
     ("Collège des enseignants de la douleur (SFETD) · Référentiel, item 134 Douleur aiguë et chronique", "https://www.sfetd-douleur.org"), saisie=unique("+Lésion du système somatosensoriel", "Stimulation excessive des nocicepteurs", "Trouble de l’humeur", "Inflammation articulaire")))
+C(Carte("v71-134-16", "134-01", "mecanismes", "Avoir mal sans pouvoir le dire", "unique", 2,
+    "Nourrisson, dément ou comateux : qu’a reconnu la définition de la douleur de 2020 ?",
+    ["Douleur même sans verbalisation"],
+    ["Expérience personnelle", "Échelles comportementales"],
+    "Apport",
+    "Des échelles comportementales servent alors.",
+    ("IASP 2020 · Raja SN et al. The revised IASP definition of pain. Pain 2020;161:1976-82", "https://doi.org/10.1097/j.pain.0000000000001939"), saisie=unique("+Douleur même sans verbalisation", "Douleur limitée aux lésions visibles", "Absence de souffrance", "Mesure par IRM obligatoire")))
+C(Carte("v71-134-17", "134-01", "maladies", "Un amplificateur déréglé", "unique", 2,
+    "Fibromyalgie : à quel mécanisme rattache-t-on cette douleur sans tissu lésé ?",
+    ["Nociplastique"],
+    ["Sensibilisation centrale", "Intestin irritable aussi"],
+    "Mécanisme",
+    "Le syndrome de l’intestin irritable en relève aussi.",
+    ("IASP 2020 · Raja SN et al. The revised IASP definition of pain. Pain 2020;161:1976-82", "https://doi.org/10.1097/j.pain.0000000000001939"), saisie=unique("+Nociplastique", "Neuropathique", "Nociceptive", "Psychogène pure")))

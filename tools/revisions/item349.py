@@ -1048,3 +1048,10 @@ C(Carte("v71-349-38", "349-01", "germes", "Des abcès en famille", "unique", 2,
     "Toxine",
     "Les contacts proches sont décolonisés.",
     ("SPILF, SFD · Prise en charge des infections cutanées bactériennes courantes, HAS 2019", "https://www.has-sante.fr"), saisie=unique("+Leucocidine de Panton-Valentine", "Toxine TSST-1", "Exfoliatine", "Toxine érythrogène")))
+C(Carte("v71-349-39", "349-06", "complications", "Un anti-inflammatoire traître", "unique", 2,
+    "Jambe rouge et fébrile soulagée par ibuprofène depuis trois jours : quel danger ?",
+    ["Forme nécrosante masquée"],
+    ["Douleur trompeuse", "Arrêt et surveillance rapprochée"],
+    "Danger",
+    "La douleur et la fièvre deviennent trompeuses.",
+    ("CMIT · E. Pilly, ECN Pilly, morsures et infections cutanées", "https://www.infectiologie.com"), saisie=unique("+Forme nécrosante masquée", "Thrombose artérielle", "Guérison retardée d’un jour", "Allergie croisée")))

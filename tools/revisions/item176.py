@@ -1410,3 +1410,10 @@ C(Carte("v71-176-42", "176-04", "germes", "Barbecue et volaille", "unique", 1,
     "Germe",
     "Un syndrome de Guillain-Barré peut suivre, une à trois semaines plus tard.",
     ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Campylobacter jejuni", "Clostridium botulinum", "Vibrio cholerae", "Listeria monocytogenes")))
+C(Carte("v71-176-43", "176-06", "medicaments", "Les CD4 avant tout", "unique", 3,
+    "Diarrhée aqueuse à Cryptosporidium, CD4 à 40 : quelle mesure guérit vraiment ?",
+    ["Restaurer l’immunité"],
+    ["Antirétroviraux", "Nitazoxanide peu efficace"],
+    "Priorité",
+    "Le nitazoxanide est peu efficace seul.",
+    ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Restaurer l’immunité", "Métronidazole prolongé", "Régime sans lactose", "Colectomie")))

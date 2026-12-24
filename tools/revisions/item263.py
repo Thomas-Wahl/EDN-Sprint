@@ -359,3 +359,17 @@ C(Carte("v71-263-08", "263-09", "maladies", "Une femme jeune, un souffle", "uniq
     "Maladie",
     "Une dilatation au ballon la guérit souvent.",
     ("Collège universitaire des enseignants de néphrologie · Référentiel, item 263 Néphropathies vasculaires", "https://www.cuen.fr"), saisie=unique("+Dysplasie fibromusculaire", "Athérome bilatéral", "Maladie de Horton", "Dissection aortique chronique")))
+C(Carte("v71-263-09", "263-08", "imagerie", "Le sang qui file", "unique", 2,
+    "Doppler d’une artère rénale rétrécie : que voit-on à l’endroit du rétrécissement ?",
+    ["Accélération des vitesses"],
+    ["Pic systolique élevé", "Signe direct"],
+    "Anomalie",
+    "C’est un signe direct.",
+    ("Collège universitaire des enseignants de néphrologie · Référentiel, item 263 Néphropathies vasculaires", "https://www.cuen.fr"), saisie=unique("+Accélération des vitesses", "Absence de flux veineux", "Inversion du flux", "Calcul enclavé")))
+C(Carte("v71-263-10", "263-08", "prises-en-charge", "Des poumons inondés en minutes", "unique", 3,
+    "Rétrécissement athéromateux d’une artère rénale : quels accidents pulmonaires font poser un stent ?",
+    ["OAP flash récidivants"],
+    ["HTA sévère", "Fonction cardiaque conservée"],
+    "Accidents",
+    "La fonction cardiaque est souvent conservée.",
+    ("Collège universitaire des enseignants de néphrologie · Référentiel, item 263 Néphropathies vasculaires", "https://www.cuen.fr"), saisie=unique("+OAP flash récidivants", "Embolies pulmonaires", "Pneumothorax", "Pneumonies répétées")))

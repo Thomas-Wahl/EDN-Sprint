@@ -978,3 +978,10 @@ C(Carte("v71-363-24", "363-19", "complications", "Une main qui ne se calme pas",
     "Complication",
     "Les critères de Budapest l’affirment.",
     ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 363", "https://www.sofcot.fr"), saisie=unique("+SDRC", "Infection du plâtre", "Maladie de Dupuytren", "Tendinite de De Quervain")))
+C(Carte("v71-363-25", "363-18", "maladies", "Le poignet à l’envers", "unique", 2,
+    "Fragment du radius déplacé vers la paume après une chute : quelle fracture ?",
+    ["Goyrand-Smith"],
+    ["Ventre de fourchette", "Instable, souvent opérée"],
+    "Éponyme",
+    "Elle est instable et souvent opérée.",
+    ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 363", "https://www.sofcot.fr"), saisie=unique("+Goyrand-Smith", "Pouteau-Colles", "Bennett", "Galeazzi")))

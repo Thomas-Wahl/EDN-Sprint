@@ -2246,3 +2246,17 @@ C(Carte("v71-340-97", "340-12", "imagerie", "Un vaisseau anormal derrière le sa
     "Examen",
     "L’artériographie vient ensuite si besoin.",
     ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Angio-IRM ou angioscanner", "EEG", "Scintigraphie de perfusion", "Doppler des membres")))
+C(Carte("v71-340-98", "340-19", "complications", "Déboucher sans faire saigner", "unique", 1,
+    "Altéplase à la troisième heure d’un AVC : quelle complication redoute-t-on le plus ?",
+    ["Transformation hémorragique"],
+    ["Céphalée, aggravation soudaine", "Scanner en urgence"],
+    "Complication",
+    "Une aggravation soudaine impose un scanner.",
+    ("ESO 2021 · Thrombolyse intraveineuse dans l’AVC ischémique", "https://doi.org/10.1177/2396987321989865"), saisie=unique("+Transformation hémorragique", "Embolie graisseuse", "Insuffisance rénale", "Méningite")))
+C(Carte("v71-340-99", "340-19", "prises-en-charge", "Un bras qui gonfle", "unique", 3,
+    "Lèvres et langue gonflées pendant l’altéplase chez un patient sous IEC : quelle complication ?",
+    ["Angio-œdème"],
+    ["Voies aériennes menacées", "Bradykinine"],
+    "Complication",
+    "Il peut menacer les voies aériennes.",
+    ("ESO 2021 · Thrombolyse intraveineuse dans l’AVC ischémique", "https://doi.org/10.1177/2396987321989865"), saisie=unique("+Angio-œdème", "Hématome cervical", "Infection dentaire", "Embolie gazeuse")))

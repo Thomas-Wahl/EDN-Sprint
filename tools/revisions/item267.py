@@ -3483,3 +3483,24 @@ C(Carte("v71-267-110", "267-05", "mecanismes", "Souffler l’acide", "unique", 1
     "Compensation",
     "C’est la respiration de Kussmaul.",
     ("Manuel MSD · Acidose métabolique", "https://www.msdmanuals.com/fr/professional/néphrologie/régulation-et-troubles-acido-basiques/acidose-métabolique"), saisie=unique("+Hyperventilation avec baisse de la PaCO2", "Hypoventilation avec hausse de la PaCO2", "Apnée réflexe", "Hypoxémie compensatrice")))
+C(Carte("v71-267-111", "267-03", "seuils", "Le tampon du sang", "unique", 1,
+    "Ionogramme sanguin normal : quelle concentration de bicarbonates ?",
+    ["24 mmol/L"],
+    ["Régulés par le rein", "Fourchette de 22 à 26"],
+    "Concentration",
+    "Le rein les régule.",
+    ("MSD · Troubles acido-basiques", "https://www.msdmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/acid-base-disorders"), saisie=unique("+24 mmol/L", "12 mmol/L", "34 mmol/L", "40 mmol/L")))
+C(Carte("v71-267-112", "267-03", "mecanismes", "Respirer moins pour compenser", "unique", 2,
+    "Vomissements prolongés, bicarbonates à 38 : que fait la respiration pour compenser ?",
+    ["Hypoventilation"],
+    ["PaCO2 qui monte", "Limitée par l’hypoxie"],
+    "Réponse",
+    "La PaCO2 monte, l’hypoxie limite cette réponse.",
+    ("MSD · Troubles acido-basiques", "https://www.msdmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/acid-base-disorders"), saisie=unique("+Hypoventilation", "Polypnée ample", "Apnée complète", "Toux réflexe")))
+C(Carte("v71-267-113", "267-03", "seuils", "La frontière de l’acidose", "unique", 1,
+    "Gaz du sang artériel : sous quel pH parle-t-on d’acidose ?",
+    ["7,38"],
+    ["Normale étroite", "Limite haute à 7,42"],
+    "pH",
+    "La limite haute est 7,42.",
+    ("MSD · Troubles acido-basiques", "https://www.msdmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/acid-base-disorders"), saisie=unique("+7,38", "7,10", "7,30", "7,45")))

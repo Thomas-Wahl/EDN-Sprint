@@ -1028,3 +1028,17 @@ C(Carte("v71-245-18", "245-01", "mecanismes", "Une hormone épargnée", "unique"
     "Explication",
     "L’ACTH n’a qu’un rôle accessoire sur la zone glomérulée.",
     ("Collège des enseignants d’endocrinologie (CEEDMM) · Référentiel, item 245 Insuffisance surrénale", "https://www.sfendocrino.org"), saisie=unique("+Régulation par la rénine-angiotensine", "Stockage dans le foie", "Sécrétion par l’hypophyse postérieure", "Demi-vie très longue")))
+C(Carte("v71-245-19", "245-11", "medicaments", "Pas un gramme de sel", "unique", 2,
+    "Œdème cérébral tumoral : quel corticoïde puissant choisir car il ne retient pas le sel ?",
+    ["Dexaméthasone"],
+    ["Vingt-cinq fois l’hydrocortisone", "Action longue"],
+    "Corticoïde",
+    "Son action dure plus de 36 heures.",
+    ("Collège des enseignants d’endocrinologie (CEEDMM) · Référentiel, item 245 Insuffisance surrénale", "https://www.sfendocrino.org"), saisie=unique("+Dexaméthasone", "Hydrocortisone", "Fludrocortisone", "Prednisolone")))
+C(Carte("v71-245-20", "245-11", "mecanismes", "Le corticoïde du sel", "unique", 2,
+    "Insuffisance surrénale primaire : quel stéroïde remplace l’aldostérone ?",
+    ["Fludrocortisone"],
+    ["Pression artérielle debout", "Inutile si cause hypophysaire"],
+    "Stéroïde",
+    "Il est inutile si la cause est hypophysaire.",
+    ("Collège des enseignants d’endocrinologie (CEEDMM) · Référentiel, item 245 Insuffisance surrénale", "https://www.sfendocrino.org"), saisie=unique("+Fludrocortisone", "Dexaméthasone", "Bétaméthasone", "Méthylprednisolone")))

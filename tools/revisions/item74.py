@@ -1273,3 +1273,24 @@ C(Carte("v71-074-37", "074-13", "complications", "Un ECG avant l’Atarax", "uni
     "Risque",
     "Il expose aux torsades de pointes.",
     ("Collège national des universitaires en psychiatrie (CNUP) · Référentiel de psychiatrie, item 74", "https://www.asso-aesp.fr"), saisie=unique("+Allongement du QT", "Bloc de branche isolé", "HTA maligne", "Péricardite")))
+C(Carte("v71-074-38", "074-01", "medicaments", "Un nom en -piprazole", "unique", 2,
+    "Agoniste partiel de la dopamine, peu de prise de poids : quelle classe ?",
+    ["Antipsychotique"],
+    ["Agoniste partiel dopaminergique", "Peu de prise de poids"],
+    "Classe",
+    "Il est agoniste partiel de la dopamine.",
+    ("Collège national de pharmacologie médicale · Référentiel de pharmacologie, psychotropes", "https://pharmacomedicale.org"), saisie=unique("+Antipsychotique", "Antidépresseur", "Anxiolytique", "Hypnotique")))
+C(Carte("v71-074-39", "074-01", "methodologie", "Ralentir, stimuler, dévier", "unique", 3,
+    "Classification de Delay et Deniker : quel groupe réunit hypnotiques, tranquillisants et neuroleptiques ?",
+    ["Psycholeptiques"],
+    ["Activité mentale ralentie", "Classification de 1957"],
+    "Groupe",
+    "Ils ralentissent l’activité mentale.",
+    ("Collège national de pharmacologie médicale · Référentiel de pharmacologie, psychotropes", "https://pharmacomedicale.org"), saisie=unique("+Psycholeptiques", "Psychoanaleptiques", "Psychodysleptiques", "Normothymiques")))
+C(Carte("v71-074-40", "074-12", "medicaments", "Inquiet de tout, traité au long cours", "unique", 1,
+    "Inquiétudes permanentes depuis des mois : quelle classe en traitement de fond ?",
+    ["ISRS"],
+    ["Effet en 2 à 4 semaines", "Six à douze mois"],
+    "Classe",
+    "L’effet demande deux à quatre semaines.",
+    ("Collège national de pharmacologie médicale · Référentiel de pharmacologie, psychotropes", "https://pharmacomedicale.org"), saisie=unique("+ISRS", "Benzodiazépine au long cours", "Lithium", "Neuroleptique sédatif")))

@@ -622,3 +622,17 @@ C(Carte("v71-040-11", "040-07", "mecanismes", "Un volume réglé trop fort", "un
     "Mécanisme",
     "La moelle et le cerveau amplifient le message.",
     ("CNGOF · Référentiel de gynécologie, item 40 Algies pelviennes chez la femme", "https://cngof.fr"), saisie=unique("+Sensibilisation centrale", "Compression radiculaire", "Inflammation péritonéale", "Neuropathie des petites fibres diabétique")))
+C(Carte("v71-040-12", "040-04", "biologie", "Avant l’échographie", "unique", 1,
+    "Femme de 28 ans, douleur pelvienne brutale : quel dosage ne pas oublier ?",
+    ["Dosage des hCG"],
+    ["Grossesse extra-utérine à écarter", "Même sous contraception"],
+    "Dosage",
+    "Une contraception n’écarte pas la grossesse.",
+    ("CNGOF · Référentiel de gynécologie, item 40 Algies pelviennes chez la femme", "https://cngof.fr"), saisie=unique("+Dosage des hCG", "Dosage de la prolactine", "Dosage du CA 125", "Dosage de la TSH")))
+C(Carte("v71-040-13", "040-04", "prises-en-charge", "Un ovaire à sauver", "unique", 1,
+    "Douleur pelvienne en coup de poignard, vomissements, kyste ovarien : quel geste sans attendre ?",
+    ["Cœlioscopie en urgence"],
+    ["Doppler normal n’écarte rien", "Détorsion conservatrice"],
+    "Geste",
+    "On détord l’ovaire en le conservant.",
+    ("CNGOF · Référentiel de gynécologie, item 40 Algies pelviennes chez la femme", "https://cngof.fr"), saisie=unique("+Cœlioscopie en urgence", "Contrôle échographique à 3 mois", "Pilule pendant un cycle", "Ponction par voie vaginale")))

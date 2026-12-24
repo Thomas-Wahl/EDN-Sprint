@@ -1429,3 +1429,10 @@ C(Carte("v71-155-18", "155-02", "signes", "Un anneau à l’aine", "unique", 2,
     "Aspect",
     "L’extension est centrifuge vers la face interne de la cuisse.",
     ("CEDEF · Collège des enseignants en dermatologie de France, item 155", "https://www.sfdermato.org"), saisie=unique("+Bordure active, centre plus clair", "Fond suintant, bord émietté", "Nappe brune homogène", "Bulle centrale tendue")))
+C(Carte("v71-155-19", "155-36", "complications", "Le triangle de la face", "unique", 2,
+    "Bouton pressé sur l’aile du nez, joue qui gonfle, 39 °C : quelle complication ?",
+    ["Staphylococcie maligne de la face"],
+    ["Thrombophlébite du sinus caverneux", "Hospitalisation"],
+    "Complication",
+    "Elle peut thromboser le sinus caverneux.",
+    ("CEDEF · Collège des enseignants en dermatologie de France, item 155", "https://www.sfdermato.org"), saisie=unique("+Staphylococcie maligne de la face", "Érysipèle banal", "Zona ophtalmique", "Rosacée fulminante")))
