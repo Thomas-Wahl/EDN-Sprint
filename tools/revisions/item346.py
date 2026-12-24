@@ -49,7 +49,7 @@ C(Carte("conv-gravite-cas", "346-04", "prises-en-charge", "Crise fébrile et pur
     ["Ceftriaxone immédiate"],
     ["Purpura fulminans", "Sans délai"],
     "Gravité",
-    "Un purpura fébrile avec au moins un élément nécrotique ou ecchymotique de plus de 3 mm fait suspecter un purpura fulminans : injection immédiate d’une céphalosporine de troisième génération (ceftriaxone 50 à 100 mg/kg, IV ou à défaut IM), avant tout examen, puis appel du SAMU et remplissage. La ponction lombaire est différée.",
+    "Un purpura fébrile avec au moins un élément nécrotique ou ecchymotique de plus de 3 mm fait suspecter un purpura fulminans : injection immédiate d’une céphalosporine de troisième génération (ceftriaxone 50 mg/kg sans dépasser 1 g, IV ou à défaut IM), avant tout examen, puis appel du SAMU et remplissage. La ponction lombaire est différée.",
     PED, saisie=unique("+Ceftriaxone immédiate", "Ponction lombaire immédiate", "Scanner cérébral", "Paracétamol et surveillance")))
 C(Carte("conv-ttt", "346-05", "medicaments", "Traitement de première intention", "single", 1,
     "Crise convulsive de plus de 5 minutes chez un enfant de 15 kg : traitement ?",
@@ -171,15 +171,15 @@ C(Carte("conv-x-gr2", "346-04", "prises-en-charge", "Purpura fulminans", "order"
     ["Ceftriaxone immédiate"],
     ["Antibiotique", "Transport", "Différé"],
     "Séquence",
-    "Un purpura fébrile avec au moins un élément nécrotique ou ecchymotique de plus de 3 mm fait suspecter un purpura fulminans : injection immédiate d’une C3G (ceftriaxone 50 à 100 mg/kg), puis appel du SAMU ; la ponction lombaire est différée.",
+    "Un purpura fébrile avec au moins un élément nécrotique ou ecchymotique de plus de 3 mm fait suspecter un purpura fulminans : injection immédiate d’une C3G (ceftriaxone 50 mg/kg sans dépasser 1 g), puis appel du SAMU ; la ponction lombaire est différée.",
     PED, saisie=ordre("Ceftriaxone immédiate", "Appel du SAMU", "Ponction lombaire différée")))
 C(Carte("conv-x-gr3", "346-04", "medicaments", "Purpura fulminans", "single", 5,
     "Purpura fulminans de l’enfant : dose de ceftriaxone ?",
-    ["50 à 100 mg/kg"],
+    ["50 mg/kg"],
     ["Poids", "Dose unique", "IM ou IV"],
     "Posologie",
-    "Purpura fulminans : ceftriaxone 50 à 100 mg/kg (maximum 1 g en extrahospitalier selon les recommandations, 2 g à l’hôpital) en IV ou IM, immédiatement, avant le transport médicalisé.",
-    PED, saisie=unique("+50 à 100 mg/kg", "5 mg/kg", "500 mg/kg", "1 mg/kg")))
+    "Purpura fulminans : ceftriaxone 50 mg/kg sans dépasser 1 g (instruction DGS 2018) en IV ou IM, immédiatement, avant le transport médicalisé.",
+    PED, saisie=unique("+50 mg/kg", "5 mg/kg", "500 mg/kg", "1 mg/kg")))
 C(Carte("conv-x-gr4", "346-04", "prises-en-charge", "Crise fébrile simple", "truefalse", 5,
     "Crise fébrile chez un enfant de {2-4} ans, réveillé, examen normal : vrai ou faux ?",
     ["Vrai"],

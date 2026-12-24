@@ -256,7 +256,7 @@ C(Carte("sep3-w-pf-vf", "158-04", "prises-en-charge", "Purpura fulminans", "true
     ["Ceftriaxone immédiate, puis transfert"],
     ["Délai", "SAMU", "Méningocoque"],
     "Urgence absolue",
-    "Devant un purpura fébrile, rechercher un élément > 3 mm ; purpura fulminans : C3G immédiate (ceftriaxone 50-100 mg/kg chez l’enfant, 1-2 g chez l’adulte), appel du 15, transfert médicalisé.",
+    "Devant un purpura fébrile, rechercher un élément > 3 mm ; purpura fulminans : C3G immédiate (ceftriaxone 50 mg/kg chez l’enfant sans dépasser 1 g, 1 g chez l’adulte), appel du 15, transfert médicalisé.",
     PF, saisie=vrai_faux("V L’antibiotique est injecté avant le transfert | L’antibiotique est injecté après l’arrivée à l’hôpital",
                          "V Le patient est déshabillé pour chercher un purpura | Le purpura est cherché sur le visage",
                          "V Le méningocoque est le germe le plus fréquent | Le staphylocoque est le germe le plus fréquent")))
@@ -304,11 +304,11 @@ C(Carte("sep3-w-def-sofa", "158-01", "scores", "Définition du sepsis", "single"
     SSC, saisie=unique("+2 points ou plus", "1 point", "5 points", "10 points sur une échelle de 24")))
 C(Carte("sep3-w-pf-dose", "158-13", "medicaments", "Purpura fulminans", "single", 6,
     "Ceftriaxone devant un purpura fulminans de l’enfant : quelle dose ?",
-    ["50 à 100 mg/kg"],
+    ["50 mg/kg"],
     ["Poids", "IV ou IM", "Enfant"],
     "Posologie pédiatrique",
-    "Purpura fulminans : ceftriaxone 50 à 100 mg/kg chez l’enfant (sans dépasser 1 g), 1 à 2 g chez l’adulte, IV ou à défaut IM, ou céfotaxime ; puis transfert médicalisé.",
-    PF, saisie=unique("+50 à 100 mg/kg", "5 mg/kg", "500 mg/kg", "1 mg/kg en intramusculaire")))
+    "Purpura fulminans : ceftriaxone 50 mg/kg chez l’enfant (sans dépasser 1 g), 1 g chez l’adulte, IV ou à défaut IM, ou céfotaxime ; puis transfert médicalisé.",
+    PF, saisie=unique("+50 mg/kg", "5 mg/kg", "500 mg/kg", "1 mg/kg")))
 C(Carte("sep3-w-pf-voie", "158-13", "medicaments", "Purpura fulminans", "single", 6,
     "Purpura fulminans, pas de voie veineuse : voie de la C3G ?",
     ["Intramusculaire"],
@@ -462,7 +462,7 @@ C(Carte("sep3-y-pf1", "158-13", "prises-en-charge", "Purpura fulminans : voie et
     ["Vrai"],
     ["Voie", "Adulte", "Ponction"],
     "Première injection",
-    "Injection immédiate de C3G : ceftriaxone 1 g chez l’adulte, 50 à 100 mg/kg chez l’enfant sans dépasser 1 g, IV ou IM si une voie veineuse ne peut être posée immédiatement (sinon céfotaxime, à défaut amoxicilline), sans retarder le traitement ; pas de ponction lombaire en phase de choc ; transfert médicalisé.",
+    "Injection immédiate de C3G : ceftriaxone 1 g chez l’adulte, 50 mg/kg chez l’enfant sans dépasser 1 g, IV ou IM si une voie veineuse ne peut être posée immédiatement (sinon céfotaxime, à défaut amoxicilline), sans retarder le traitement ; pas de ponction lombaire en phase de choc ; transfert médicalisé.",
     PF, saisie=vrai_faux("V La voie IM est possible sans voie veineuse | La voie IM est contre-indiquée",
                         "V La dose chez l’enfant ne dépasse pas 1 g | La dose chez l’enfant atteint 4 g",
                         "V Pas de ponction lombaire en phase de choc | Ponction lombaire avant l’injection")))
@@ -509,11 +509,11 @@ C(Carte("sep3-u-enf", "158-03", "signes", "Choc septique de l’enfant", "single
 # --- couverture 2026-12 (vague 6) ---
 C(Carte("sep3-q-pf1", "158-04", "medicaments", "Ceftriaxone : dose enfant", "single", 6,
     "Enfant avec purpura fulminans : quelle dose de ceftriaxone injecter ?",
-    ["50 à 100 mg/kg"],
+    ["50 mg/kg"],
     ["Pédiatrie", "IV ou IM", "Poids"],
     "Dose",
-    "Purpura fulminans (fièvre + purpura extensif avec au moins un élément nécrotique > 3 mm) : urgence absolue, ceftriaxone immédiate IV ou IM (enfant 50 à 100 mg/kg, adulte 1-2 g), appel du 15, ne pas retarder par une ponction lombaire.",
-    PF, saisie=unique("+50 à 100 mg/kg", "1 à 2 mg/kg", "5 mg/kg", "500 mg/kg en une prise")))
+    "Purpura fulminans (fièvre + purpura extensif avec au moins un élément nécrotique > 3 mm) : urgence absolue, ceftriaxone immédiate IV ou IM (enfant 50 mg/kg sans dépasser 1 g, adulte 1 g), appel du 15, ne pas retarder par une ponction lombaire.",
+    PF, saisie=unique("+50 mg/kg", "1 mg/kg", "5 mg/kg", "500 mg/kg")))
 
 # --- couverture 2026-12 (vague 7) ---
 C(Carte("sep3-j-def1", "158-01", "mecanismes", "Sepsis : définition", "single", 4,
@@ -754,8 +754,8 @@ C(Carte("sep3-a3-pf1", "158-04", "prises-en-charge", "Purpura fulminans : pas de
     ["Vrai/Faux"],
     ["Fièvre", "Nécrose"],
     "Urgence",
-    "Purpura fulminans : urgence absolue, C3G immédiate (ceftriaxone 1-2 g chez l’adulte, 50-100 mg/kg chez l’enfant) et appel du SAMU ; ne pas retarder par une ponction lombaire ni par des examens.",
-    PILLY, saisie=vrai_faux("V Ne pas retarder par une ponction lombaire | Ponction lombaire avant l’antibiotique", "V Adulte : 1 à 2 g de ceftriaxone | Adulte : 250 mg de ceftriaxone", "V Appel du SAMU après l’injection | Injection après l’arrivée à l’hôpital")))
+    "Purpura fulminans : urgence absolue, C3G immédiate (ceftriaxone 1 g chez l’adulte, 50 mg/kg chez l’enfant sans dépasser 1 g) et appel du SAMU ; ne pas retarder par une ponction lombaire ni par des examens.",
+    PILLY, saisie=vrai_faux("V Ne pas retarder par une ponction lombaire | Ponction lombaire avant l’antibiotique", "V Adulte : 1 g de ceftriaxone | Adulte : 250 mg de ceftriaxone", "V Appel du SAMU après l’injection | Injection après l’arrivée à l’hôpital")))
 C(Carte("sep3-a3-hc1", "158-07", "biologie", "Hémocultures du sepsis : volume", "truefalse", 2,
     "Hémocultures d’un sepsis : vrai ou faux ?",
     ["Vrai/Faux"],
@@ -1470,7 +1470,7 @@ C(Carte("v71-158-25", "158-04", "maladies", "La tache qui noircit", "unique", 1,
 C(Carte("v71-158-26", "158-04", "prises-en-charge", "La seringue avant l’ambulance", "unique", 1,
     "Suspicion d’infection à méningocoque avec nécrose cutanée : quel traitement sur place ?",
     ["Ceftriaxone immédiate"],
-    ["IV ou IM", "50 à 100 mg/kg"],
+    ["IV ou IM", "50 mg/kg chez l’enfant"],
     "Geste",
     "La voie intramusculaire convient si la veine est difficile.",
     ("Ministère de la santé · Purpura fulminans", "https://sante.gouv.fr"), saisie=unique("+Ceftriaxone immédiate", "Corticoïdes oraux", "Paracétamol et surveillance", "Vaccin en urgence")))
@@ -1553,11 +1553,11 @@ C(Carte("v71-158-37", "158-13", "biologie", "La peau garde la trace", "unique", 
     ("Ministère de la santé · Purpura fulminans", "https://sante.gouv.fr"), saisie=unique("+Biopsie d’une lésion purpurique", "Coproculture", "Prélèvement d’ongle", "Myélogramme")))
 C(Carte("v71-158-38", "158-13", "medicaments", "Selon le poids", "unique", 2,
     "Garçon de 20 kg en purpura fulminans : à quelle posologie la ceftriaxone ?",
-    ["50 à 100 mg/kg"],
-    ["Maximum 2 g", "IV ou IM"],
+    ["50 mg/kg"],
+    ["Maximum 1 g", "IV ou IM"],
     "Posologie",
     "La dose ne dépasse pas celle de l’adulte.",
-    ("Ministère de la santé · Purpura fulminans", "https://sante.gouv.fr"), saisie=unique("+50 à 100 mg/kg", "5 à 10 mg/kg", "1 à 2 mg/kg", "300 à 400 mg/kg")))
+    ("Ministère de la santé · Purpura fulminans", "https://sante.gouv.fr"), saisie=unique("+50 mg/kg", "5 mg/kg", "1 mg/kg", "300 mg/kg")))
 C(Carte("v71-158-39", "158-04", "signes", "Trois millimètres qui changent tout", "unique", 2,
     "Purpura fébrile : quel aspect d’une seule lésion suffit à déclencher l’urgence ?",
     ["Nécrose de plus de 3 mm"],

@@ -722,11 +722,11 @@ C(Carte("v70-164-12", "164-02", "signes", "Exanthèmes fébriles", "unique", 7,
     ("Société française de pédiatrie · Référentiel de pédiatrie, item 164", "https://www.sfpediatrie.com"), saisie=unique("+Syndrome de Stevens-Johnson", "Roséole", "Mégalérythème", "Rubéole")))
 C(Carte("v71-164-01", "164-09", "prises-en-charge", "Scarlatine et école", "unique", 4,
     "Scarlatine : quelle durée d’éviction après le début de l’antibiotique ?",
-    ["2 jours"],
+    ["24 heures"],
     ["Collectivité", "Amoxicilline"],
     "Durée",
-    "Éviction jusqu’à 48 heures après le début de l’antibiothérapie (amoxicilline 6 jours).",
-    ("HCSP, 2012", "https://www.hcsp.fr/"), saisie=unique("+2 jours", "10 jours", "3 semaines", "Aucune")))
+    "Le HCSP a ramené l’éviction de 48 à 24 heures d’antibiotique en 2023 (amoxicilline 6 jours).",
+    ("HCSP · Conduite à tenir autour des infections à streptocoque A (2023)", "https://www.hcsp.fr/Explore.cgi/Telecharger?NomFichier=hcspa20230707_contenautduncasdinfstrdegroa.pdf"), saisie=unique("+24 heures", "10 jours", "3 semaines", "Aucune")))
 C(Carte("v71-164-02", "164-01", "maladies", "Fièvre puis boutons", "unique", 3,
     "Quelle éruption du bébé apparaît quand la fièvre tombe ?",
     ["Exanthème subit"],

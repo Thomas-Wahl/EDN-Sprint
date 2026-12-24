@@ -18,11 +18,11 @@ C(Carte("aes-def", "366-01", "prises-en-charge", "Définition de l’AES", "mult
     PILLY, saisie=multiple("+Piqûre avec une aiguille souillée", "+Coupure par un bistouri souillé", "+Projection de sang dans l’œil", "+Contact sur une plaie cutanée", "Contact de sang sur une peau saine", "Contact avec des urines non sanglantes")))
 C(Carte("aes-agents", "366-02", "germes", "Agents transmissibles", "match", 1,
     "Associe chaque virus à son risque de transmission après piqûre.",
-    ["VHB : jusqu’à 30 % ; VHC : environ 1 % ; VIH : environ 0,3 %"],
+    ["VHB : jusqu’à 30 % ; VHC : environ 1 à 3 % ; VIH : environ 0,3 %"],
     ["Source positive", "Non vacciné"],
     "Risque",
-    "Les trois virus principaux sont le VHB, le VHC et le VIH. Risque après exposition percutanée à une source infectée : VHB jusqu’à 30 % chez un sujet non immunisé (source AgHBe positive), VHC environ 1 % (0,5 à 3 %), VIH environ 0,3 % (0,03 % après projection muqueuse).",
-    PILLY, saisie=appariement(("VHB, sujet non immunisé", "Jusqu’à 30 %"), ("VHC", "Environ 1 %"), ("VIH", "Environ 0,3 %"))))
+    "Les trois virus principaux sont le VHB, le VHC et le VIH. Risque après exposition percutanée à une source infectée : VHB jusqu’à 30 % chez un sujet non immunisé (source AgHBe positive), VHC environ 1 à 3 %, VIH environ 0,3 % (0,03 % après projection muqueuse).",
+    PILLY, saisie=appariement(("VHB, sujet non immunisé", "Jusqu’à 30 %"), ("VHC", "Environ 1 à 3 %"), ("VIH", "Environ 0,3 %"))))
 C(Carte("aes-facteurs", "366-03", "etiologies", "Facteurs de risque de transmission", "multi", 1,
     "Facteurs augmentant le risque de transmission après un AES ?",
     ["Blessure profonde, aiguille creuse intravasculaire, sang visible, charge virale élevée, pas de gants"],
@@ -145,7 +145,7 @@ C(Carte("aes-v-vhb", "366-02", "germes", "Agents transmis lors d’un AES", "sin
     ["Virus de l’hépatite B"],
     ["Charge virale", "Vaccin", "30 %"],
     "Non vacciné",
-    "Risque de transmission après piqûre contaminante : VHB jusqu’à 30 % (si la victime n’est pas immunisée), VHC environ 0,5-1 %, VIH environ 0,3 %. La vaccination contre l’hépatite B des soignants est obligatoire.",
+    "Risque de transmission après piqûre contaminante : VHB jusqu’à 30 % (si la victime n’est pas immunisée), VHC environ 1 à 3 %, VIH environ 0,3 %. La vaccination contre l’hépatite B des soignants est obligatoire.",
     PILLY, saisie=unique("+Virus de l’hépatite B", "VIH", "Virus de l’hépatite C", "Cytomégalovirus")))
 C(Carte("aes-v-fdr", "366-03", "etiologies", "Risque de transmission après AES", "single", 6,
     "Facteur de risque majeur de transmission après un AES ?",
@@ -177,11 +177,11 @@ C(Carte("aes-w-def", "366-01", "maladies", "Définition de l’AES", "single", 6
     CNS, saisie=unique("+Projection de sang sur une muqueuse", "Contact de sang sur peau saine", "Contact d’urine non sanglante sur peau saine", "Contact de salive non sanglante sur une peau intacte")))
 C(Carte("aes-w-agents", "366-02", "germes", "Agents transmissibles", "single", 6,
     "Après piqûre avec source virémique, risque de transmission du VHC ?",
-    ["≈ 0,5 à 3 %"],
+    ["≈ 1 à 3 %"],
     ["Hépatite C", "Piqûre", "Pourcentage"],
     "Risque intermédiaire",
-    "Risque après piqûre : VHB 6 à 30 % (non vacciné, source AgHBe+), VHC ≈ 0,5-3 %, VIH ≈ 0,3 %. La vaccination VHB des soignants rend ce risque négligeable.",
-    PILLY, saisie=unique("+≈ 0,5 à 3 %", "≈ 30 %", "≈ 0,003 %", "≈ 60 % comme pour la grippe")))
+    "Risque après piqûre : VHB 6 à 30 % (non vacciné, source AgHBe+), VHC ≈ 1 à 3 %, VIH ≈ 0,3 %. La vaccination VHB des soignants rend ce risque négligeable.",
+    PILLY, saisie=unique("+≈ 1 à 3 %", "≈ 30 %", "≈ 0,003 %", "≈ 60 %")))
 C(Carte("aes-w-fdr", "366-03", "etiologies", "Facteurs de risque de transmission", "single", 6,
     "Matériel exposant au plus fort risque de transmission du VIH ?",
     ["Aiguille creuse intravasculaire"],
@@ -270,7 +270,7 @@ C(Carte("aes-j-ag1", "366-02", "seuils", "VIH : piqûre", "single", 4,
     ["Environ 0,3 %"],
     ["Percutané", "Source", "Virémie"],
     "Risque",
-    "Risque après exposition percutanée à une source infectée : VHB jusqu’à 30 % (sujet non immunisé), VHC environ 0,5 à 3 %, VIH environ 0,3 % (0,03 % après projection muqueuse) ; le risque dépend du type d’exposition et de la charge virale de la source.",
+    "Risque après exposition percutanée à une source infectée : VHB jusqu’à 30 % (sujet non immunisé), VHC environ 1 à 3 %, VIH environ 0,3 % (0,03 % après projection muqueuse) ; le risque dépend du type d’exposition et de la charge virale de la source.",
     PILLY, saisie=unique("+Environ 0,3 %", "Environ 30 %", "Environ 10 %", "Environ 50 % en cas de virémie")))
 C(Carte("aes-j-ag2", "366-02", "methodologie", "VHB : protection", "single", 4,
     "Soignant piqué : protection la plus efficace contre le VHB ?",
@@ -286,7 +286,7 @@ C(Carte("aes-g-fdr1", "366-03", "seuils", "AES : risque VIH", "single", 6,
     ["0,3 %"],
     ["Percutané", "Charge virale"],
     "Ordre de grandeur",
-    "Risque moyen après exposition percutanée : VIH ≈ 0,3 %, VHC ≈ 0,5-3 %, VHB jusqu’à 30 % si non vacciné ; facteurs majorants : blessure profonde, aiguille creuse intravasculaire, sang visible, charge virale élevée, absence de gants.",
+    "Risque moyen après exposition percutanée : VIH ≈ 0,3 %, VHC ≈ 1 à 3 %, VHB jusqu’à 30 % si non vacciné ; facteurs majorants : blessure profonde, aiguille creuse intravasculaire, sang visible, charge virale élevée, absence de gants.",
     PILLY, saisie=unique("+0,3 %", "3 %", "30 %", "0,03 %")))
 
 # --- couverture 2026-12 (vague 10) ---
@@ -428,7 +428,7 @@ C(Carte("aes-z2-fdr1", "366-03", "seuils", "Risque de transmission après AES", 
     ["Piqûre", "Sang"],
     "Risque",
     "Risque moyen après exposition percutanée : VHB ≈ 30 % (en l’absence d’immunité contre le VHB), VHC ≈ 1 à 3 %, VIH ≈ 0,3 %. Facteurs augmentant le risque : blessure profonde, aiguille creuse intravasculaire ou intra-artérielle, sang visible, charge virale élevée, délai court entre le geste et l’accident.",
-    PILLY, saisie=appariement(("VHB sans immunité", "Environ 30 %"), ("VHC", "Environ 2 %"), ("VIH non traité", "Environ 0,3 %"))))
+    PILLY, saisie=appariement(("VHB sans immunité", "Environ 30 %"), ("VHC", "Environ 1 à 3 %"), ("VIH non traité", "Environ 0,3 %"))))
 
 # --- couverture 2026-12 (vague 34) ---
 C(Carte("aes-b3-hbs1", "366-08", "seuils", "AES : anti-HBs > 100", "unique", 3,
@@ -528,11 +528,11 @@ C(Carte("aes-t3-pea1", "366-01", "maladies", "AES : peau saine", "unique", 2,
     INRS, saisie=unique("+Non, pas d’effraction ni de lésion", "Oui, à haut risque", "Oui, traitement post-exposition systématique", "Non, sauf si la source est VIH+")))
 C(Carte("aes-t3-vhc1", "366-03", "seuils", "AES : risque VHC", "unique", 2,
     "Piqûre percutanée avec du sang VHC positif : risque moyen de transmission ?",
-    ["Environ 1 à 2 %"],
+    ["Environ 1 à 3 %"],
     ["Piqûre", "Hépatite"],
     "Risque",
-    "Risque moyen après exposition percutanée : VHB ≈ 30 % (sujet non vacciné, AgHBe+), VHC ≈ 1 à 2 %, VIH ≈ 0,3 % ; facteurs augmentant le risque de transmission : facteurs liés à l’exposition (aiguille creuse, profondeur, sang visible, délai court entre le geste et la piqûre) et au patient source (charge virale).",
-    PILLY, saisie=unique("+Environ 1 à 2 %", "Environ 30 %", "Environ 90 %", "Nul en l’absence de sang visible")))
+    "Risque moyen après exposition percutanée : VHB ≈ 30 % (sujet non vacciné, AgHBe+), VHC ≈ 1 à 3 %, VIH ≈ 0,3 % ; facteurs augmentant le risque de transmission : facteurs liés à l’exposition (aiguille creuse, profondeur, sang visible, délai court entre le geste et la piqûre) et au patient source (charge virale).",
+    PILLY, saisie=unique("+Environ 1 à 3 %", "Environ 30 %", "Environ 90 %", "Nul en l’absence de sang visible")))
 
 # --- questions nouvelles v70, lot 3 ---
 C(Carte("v70-366-01", "366-04", "prises-en-charge", "Accident d’exposition au sang", "unique", 4,
@@ -554,7 +554,7 @@ C(Carte("v70-366-03", "366-04", "sante-publique", "Accident d’exposition au sa
     ["Hépatite B"],
     ["30 %", "Victime non immunisée"],
     "Microbiologie",
-    "VHB 6-30 %, VHC 0,5-3 %, VIH 0,3 %.",
+    "VHB 6-30 %, VHC 1 à 3 %, VIH 0,3 %.",
     ("CMIT · E. Pilly, ECN Pilly, item 366", "https://www.infectiologie.com"), saisie=unique("+Hépatite B", "VIH", "Hépatite C", "CMV")))
 C(Carte("v70-366-04", "366-05", "biologie", "Accident d’exposition au sang", "unique", 4,
     "Personne source d’un AES : quels trois virus tester ?",

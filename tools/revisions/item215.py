@@ -64,9 +64,9 @@ C(Carte("purp-fulminans-ttt", "215-04", "medicaments", "Antibiothérapie du purp
     ["Ceftriaxone IV ou IM immédiate"],
     ["Avant tout transfert", "Appeler le SAMU"],
     "Sans délai",
-    "Devant un purpura fulminans, le premier geste est d’injecter immédiatement une C3G, au domicile, avant le transfert et sans attendre de prélèvement : ceftriaxone 1 à 2 g chez l’adulte, 50 à 100 mg/kg chez l’enfant (sans dépasser 1 g), par voie IV ou à défaut IM. Puis appel du SAMU et transfert médicalisé en réanimation, idéalement après hémocultures si elles ne retardent pas l’antibiotique.",
+    "Devant un purpura fulminans, le premier geste est d’injecter immédiatement une C3G, au domicile, avant le transfert et sans attendre de prélèvement : ceftriaxone 1 g chez l’adulte, 50 mg/kg chez l’enfant (sans dépasser 1 g), par voie IV ou à défaut IM. Puis appel du SAMU et transfert médicalisé en réanimation, idéalement après hémocultures si elles ne retardent pas l’antibiotique.",
     DGS, saisie=unique("+Ceftriaxone IV ou IM immédiate", "Hémocultures puis antibiotique à l’hôpital", "Ponction lombaire d’abord", "Amoxicilline orale"),
-    precisions=[P("Dose", "Ceftriaxone 1 à 2 g chez l’adulte ; 50 à 100 mg/kg chez l’enfant sans dépasser 1 g ; céfotaxime possible.")]))
+    precisions=[P("Dose", "Ceftriaxone 1 g chez l’adulte ; 50 mg/kg chez l’enfant sans dépasser 1 g ; céfotaxime possible.")]))
 C(Carte("purp-fulminans-suite", "215-04", "prises-en-charge", "Suite d’un purpura fulminans", "order", 2,
     "Ordonne la prise en charge d’un purpura fulminans.",
     ["C3G, SAMU, réanimation, déclaration ARS, prophylaxie des contacts"],
@@ -290,11 +290,11 @@ C(Carte("purp-x-in1", "215-05", "signes", "Interrogatoire d’un purpura", "sing
 # --- couverture 2026-12 (vague 2) ---
 C(Carte("purp-y-pf1", "215-04", "medicaments", "Purpura fulminans : antibiotique", "match", 5,
     "Associez le patient à la dose de ceftriaxone du purpura fulminans.",
-    ["Adulte : 1 à 2 g", "Enfant : 50 à 100 mg/kg"],
+    ["Adulte : 1 g", "Enfant : 50 mg/kg"],
     ["Poids", "Âge", "IM ou IV"],
     "Posologie",
-    "Purpura fulminans : ceftriaxone immédiate, 1 à 2 g chez l’adulte, 50 à 100 mg/kg chez l’enfant (sans dépasser 1 g en extrahospitalier chez l’enfant selon les recommandations), IV ou IM, puis transfert médicalisé en réanimation.",
-    DGS, saisie=appariement(("Adulte", "1 à 2 g"), ("Enfant", "50 à 100 mg/kg"), ("Voie", "IV ou IM"))))
+    "Purpura fulminans : ceftriaxone immédiate, 1 g chez l’adulte, 50 mg/kg chez l’enfant sans dépasser 1 g (instruction DGS 2018 ; l’avis de 2006 donnait 1 à 2 g et 50 à 100 mg/kg), IV ou IM, puis transfert médicalisé en réanimation.",
+    DGS, saisie=appariement(("Adulte", "1 g"), ("Enfant", "50 mg/kg"), ("Voie", "IV ou IM"))))
 C(Carte("purp-y-pf2", "215-04", "prises-en-charge", "Purpura fulminans : hémocultures", "truefalse", 5,
     "Purpura fulminans et prélèvements : vrai ou faux ?",
     ["Vrai"],
@@ -800,7 +800,7 @@ C(Carte("v71-215-01", "215-04", "medicaments", "Injection avant l’hôpital", "
     ["Ceftriaxone immédiate"],
     ["Sans attendre la biologie", "IV ou IM"],
     "Geste",
-    "1 à 2 g chez l’adulte, 50 à 100 mg/kg chez l’enfant. On appelle le 15 en même temps.",
+    "1 g chez l’adulte, 50 mg/kg chez l’enfant sans dépasser 1 g. On appelle le 15 en même temps.",
     ("DGS · Instruction relative à la prophylaxie des infections invasives à méningocoque, 2018", "https://solidarites.gouv.fr"), saisie=unique("+Ceftriaxone immédiate", "Ponction lombaire", "Scanner", "Corticoïdes oraux")))
 C(Carte("v71-215-02", "215-04", "maladies", "Purpura qui s’étend", "unique", 4,
     "Quelle forme foudroyante d’infection à méningocoque nécrose la peau ?",
@@ -891,8 +891,8 @@ C(Carte("v71-215-14", "215-09", "medicaments", "La trousse du généraliste", "u
     ["Ceftriaxone"],
     ["IV ou à défaut IM", "Ne pas attendre les prélèvements"],
     "Produit",
-    "La dose est de 50 à 100 mg/kg chez l’enfant.",
-    ("HAS · PNDS Purpura thrombopénique immunologique de l’enfant et de l’adulte", "https://www.has-sante.fr"), saisie=unique("+Ceftriaxone", "Gentamicine", "Vancomycine", "Méthylprednisolone")))
+    "La première dose est de 1 g chez l’adulte et de 50 mg/kg chez l’enfant, sans dépasser 1 g.",
+    ("DGS · Instruction relative à la prophylaxie des infections invasives à méningocoque, 2018", "https://www.infectiologie.com/UserFiles/File/spilf/recos/1-iim-instruction-dgs-07-2018.pdf"), saisie=unique("+Ceftriaxone", "Gentamicine", "Vancomycine", "Méthylprednisolone")))
 C(Carte("v71-215-15", "215-09", "medicaments", "En plus des corticoïdes", "unique", 4,
     "PTI et saignement menaçant : que perfuser pour remonter vite les plaquettes ?",
     ["Immunoglobulines IV"],

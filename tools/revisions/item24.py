@@ -18,9 +18,9 @@ C(Carte("cg-t1-bilan", "24-01", "prises-en-charge", "Métrorragies du premier tr
     ["Spéculum, échographie endovaginale, β-hCG, groupe Rhésus"],
     ["Éliminer une GEU", "Prévention de l’allo-immunisation"],
     "Localiser la grossesse",
-    "Devant des métrorragies du 1er trimestre : examen clinique (hémodynamique, spéculum, toucher vaginal), échographie pelvienne endovaginale, β-hCG plasmatique, groupe sanguin, Rhésus et RAI. Causes : fausse couche (la plus fréquente), grossesse extra-utérine (à éliminer), grossesse molaire, hématome décidual, cause cervicale. Si Rhésus négatif : immunoglobulines anti-D dans les 72 heures.",
+    "Devant des métrorragies du 1er trimestre : examen clinique (hémodynamique, spéculum, toucher vaginal), échographie pelvienne endovaginale, β-hCG plasmatique, groupe sanguin, Rhésus et RAI. Causes : fausse couche (la plus fréquente), grossesse extra-utérine (à éliminer), grossesse molaire, hématome décidual, cause cervicale. Rhésus négatif : pas d’immunoglobulines anti-D avant 12 SA (CNGOF 2024), injection dans les 72 heures au-delà.",
     CNGOF, saisie=multiple("+Échographie endovaginale", "+β-hCG plasmatique", "+Groupe et Rhésus", "+Examen au spéculum", "IRM pelvienne", "Hystéroscopie"),
-    precisions=[P("Délai d’injection des immunoglobulines anti-D après un saignement ?", ["72 heures", "72 h", "3 jours"])]))
+    precisions=[P("Délai d’injection des immunoglobulines anti-D après un saignement à 20 SA ?", ["72 heures", "72 h", "3 jours"])]))
 C(Carte("cg-fc-def", "24-02", "maladies", "Grossesse arrêtée", "multi", 2,
     "Critères échographiques de grossesse arrêtée ?",
     ["Embryon ≥ 7 mm sans activité cardiaque, sac ≥ 25 mm vide"],
@@ -33,7 +33,7 @@ C(Carte("cg-fc-ttt", "24-02", "prises-en-charge", "Prise en charge de la fausse 
     ["Expectative, misoprostol, aspiration"],
     ["Choix de la patiente", "Aspiration si hémorragie"],
     "Option",
-    "Fausse couche précoce : trois options, choisies avec la patiente. Expectative (expulsion spontanée en quelques semaines). Traitement médical : misoprostol (après mifépristone pour une grossesse arrêtée). Aspiration chirurgicale, d’emblée en cas d’hémorragie abondante ou d’infection. Rhésus négatif : immunoglobulines anti-D. Soutien psychologique.",
+    "Fausse couche précoce : trois options, choisies avec la patiente. Expectative (expulsion spontanée en quelques semaines). Traitement médical : misoprostol (après mifépristone pour une grossesse arrêtée). Aspiration chirurgicale, d’emblée en cas d’hémorragie abondante ou d’infection. Rhésus négatif : pas d’immunoglobulines anti-D avant 12 SA (CNGOF 2024). Soutien psychologique.",
     CNGOF_FC, saisie=appariement(("Expectative", "Attendre l’expulsion spontanée"), ("Misoprostol", "Traitement médical"),
                                  ("Aspiration", "Hémorragie abondante"))))
 C(Carte("cg-geu", "24-03", "prises-en-charge", "Traitement de la GEU", "match", 2,
@@ -301,12 +301,12 @@ C(Carte("cg-w-fievre", "024-25", "medicaments", "Fièvre au cours de la grossess
     "Fièvre inexpliquée chez la femme enceinte : hémocultures puis amoxicilline (couvrir Listeria) ; paracétamol si besoin ; les AINS sont à éviter.",
     CNGOF, saisie=unique("+Amoxicilline", "Ceftriaxone", "Fluoroquinolone", "Céphalosporine de troisième génération orale")))
 C(Carte("cg-w-hem1", "024-01", "prises-en-charge", "Hémorragie du premier trimestre", "single", 6,
-    "Métrorragies du premier trimestre, Rhésus négatif : mesure préventive ?",
-    ["Immunoglobulines anti-D"],
-    ["Allo-immunisation", "Groupe", "72 heures"],
+    "Métrorragies à 8 SA, femme Rhésus négatif : quelle conduite pour les anti-D ?",
+    ["Pas d’injection avant 12 SA"],
+    ["Recommandation de 2024", "Terme précoce"],
     "Prévention immunologique",
-    "Femme Rh négatif avec métrorragies du premier trimestre (fausse couche, GEU, môle, IVG) : immunoglobulines anti-D dans les 72 h, après RAI, pour prévenir l’allo-immunisation fœto-maternelle.",
-    CNGOF_FC, saisie=unique("+Immunoglobulines anti-D", "Vitamine K", "Aspirine faible dose", "Héparine de bas poids moléculaire préventive")))
+    "Depuis 2024, le CNGOF recommande de ne pas injecter d’immunoglobulines anti-D avant 12 SA en cas de métrorragies, de fausse couche ou d’IVG : le passage de sang fœtal est minime. Auparavant, on injectait dans les 72 heures dès le premier trimestre. Au-delà de 12 SA, l’injection dans les 72 heures reste la règle.",
+    ("CNGOF · Prévention de l’allo-immunisation anti-RH1 au premier trimestre (2024)", "https://cngof.fr/app/uploads/2025/11/Allo-immunisation20-20RhC3A9sus20D202024-Prevention20de20l27allo-immunisation20anti20RH1.pdf"), saisie=unique("+Pas d’injection avant 12 SA", "Injection dans les 72 heures", "Injection si le père est Rhésus positif", "Injection immédiate, puis à un mois")))
 C(Carte("cg-w-hpp", "024-05", "seuils", "Définition de l’hémorragie du post-partum", "single", 6,
     "Hémorragie du post-partum sévère : seuil de pertes sanguines ?",
     ["≥ 1 000 mL"],
@@ -360,12 +360,12 @@ C(Carte("cg-u-geu2", "024-03", "prises-en-charge", "Suivi après méthotrexate",
     CNGOF, saisie=vrai_faux("V Une contraception est conseillée pendant 3 mois | Une grossesse peut être débutée dès le mois suivant",
                             "V Une décroissance < 15 % entre J4 et J7 signe l’échec | Une décroissance < 15 % entre J4 et J7 signe le succès",
                             "V La prévention Rh est faite chez la femme Rh négatif | La prévention Rh est inutile dans la GEU")))
-C(Carte("cg-u-t1", "024-01", "prises-en-charge", "Métrorragies du premier trimestre", "single", 5,
-    "Rh négatif, métrorragies à 8 SA : délai maximal d’injection des anti-D ?",
+C(Carte("cg-u-t1", "024-01", "prises-en-charge", "Métrorragies et Rhésus négatif", "single", 5,
+    "Rh négatif, métrorragies à 20 SA : délai maximal d’injection des anti-D ?",
     ["72 heures"],
     ["Allo-immunisation", "Kleihauer", "Prévention"],
     "Délai",
-    "Chez une femme Rh négatif avec métrorragies du premier trimestre, injection d’immunoglobulines anti-D dans les 72 heures pour prévenir l’allo-immunisation fœto-maternelle ; démarche : hCG, échographie endovaginale, recherche de GEU ou de fausse couche.",
+    "Au-delà de 12 SA, une femme Rh négatif qui saigne reçoit des immunoglobulines anti-D dans les 72 heures, à dose adaptée au test de Kleihauer, pour prévenir l’allo-immunisation fœto-maternelle. Avant 12 SA, le CNGOF ne les recommande plus (2024).",
     CNGOF, saisie=unique("+72 heures", "24 heures", "7 jours", "1 mois")))
 C(Carte("cg-u-t2", "024-01", "maladies", "Hémorragie du premier trimestre", "multi", 5,
     "Métrorragies du premier trimestre : causes à rechercher ?",
@@ -648,7 +648,7 @@ C(Carte("cg-c-fc1", "024-02", "prises-en-charge", "Options de la fausse couche p
     ["Appariement"],
     ["Premier trimestre", "Évacuation"],
     "Options",
-    "Fausse couche précoce (perte d’une grossesse intra-utérine avant 14 SA) : expectative, traitement médical (misoprostol, après mifépristone pour une grossesse arrêtée) ou aspiration. Contrôle à 7 à 14 jours. Prévention de l’allo-immunisation si rhésus négatif selon le terme.",
+    "Fausse couche précoce (perte d’une grossesse intra-utérine avant 14 SA) : expectative, traitement médical (misoprostol, après mifépristone pour une grossesse arrêtée) ou aspiration. Contrôle à 7 à 14 jours. Rhésus négatif : pas d’immunoglobulines anti-D avant 12 SA (CNGOF 2024), injection dans les 72 heures au-delà.",
     CNGOF_FC, saisie=appariement(("Grossesse arrêtée, traitement médical", "Mifépristone puis misoprostol"), ("Échec ou hémorragie", "Aspiration"), ("Rhésus négatif", "Immunoglobulines anti-D selon le terme"))))
 C(Carte("cg-c-fc2", "024-02", "seuils", "Définition de la fausse couche précoce", "unique", 2,
     "Fausse couche précoce : terme limite ?",
@@ -772,12 +772,12 @@ C(Carte("cg-z2-hpp1", "024-05", "sante-publique", "Poids de l’hémorragie du p
 
 # --- couverture 2026-12 (vague 33) ---
 C(Carte("cg-a3-rh1", "024-01", "prises-en-charge", "Métrorragies et rhésus négatif", "unique", 1,
-    "Rh négatif, métrorragies du 1er trimestre : délai des anti-D ?",
-    ["72 heures"],
-    ["Rhésus", "Prévention"],
-    "Délai",
-    "Femme Rh négatif avec métrorragies du premier trimestre : injection d’immunoglobulines anti-D dans les 72 heures pour prévenir l’allo-immunisation fœto-maternelle ; examen au spéculum, toucher vaginal, échographie, βhCG ; GEU à éliminer en priorité.",
-    CNGOF, saisie=unique("+72 heures", "7 jours", "15 jours après le saignement", "À la consultation du 4e mois")))
+    "Rh négatif : avant quel terme le CNGOF déconseille-t-il les anti-D ?",
+    ["12 SA"],
+    ["Recommandation de 2024", "Fausse couche ou saignement"],
+    "Terme",
+    "Avant 12 SA, le CNGOF recommande depuis 2024 de ne pas injecter d’immunoglobulines anti-D en cas de fausse couche, d’IVG ou de métrorragies. Il ne tranche pas pour la GEU, faute de données. Au-delà de 12 SA, l’injection se fait dans les 72 heures.",
+    ("CNGOF · Prévention de l’allo-immunisation anti-RH1 au premier trimestre (2024)", "https://cngof.fr/app/uploads/2025/11/Allo-immunisation20-20RhC3A9sus20D202024-Prevention20de20l27allo-immunisation20anti20RH1.pdf"), saisie=unique("+12 SA", "6 SA", "20 SA", "28 SA")))
 C(Carte("cg-a3-map1", "024-20", "prises-en-charge", "Bilan de MAP : infection", "multiple", 2,
     "Menace d’accouchement prématuré : examens du bilan ?",
     ["Échographie du col", "ECBU", "Prélèvement vaginal"],
@@ -877,7 +877,7 @@ C(Carte("cg-f3-t1a", "024-01", "etiologies", "Métrorragies du 1er trimestre : c
     ["Appariement"],
     ["Obstétrique", "Saignement"],
     "Causes",
-    "Hémorragie du premier trimestre : fausse couche spontanée (sac intra-utérin, activité cardiaque absente ou expulsion), grossesse extra-utérine (utérus vide, hCG > seuil de discrimination, douleur latéralisée), môle hydatiforme (hCG très élevées, aspect en flocons de neige), décollement trophoblastique (hématome, embryon vivant) ; Rhésus négatif : anti-D dans les 72 h.",
+    "Hémorragie du premier trimestre : fausse couche spontanée (sac intra-utérin, activité cardiaque absente ou expulsion), grossesse extra-utérine (utérus vide, hCG > seuil de discrimination, douleur latéralisée), môle hydatiforme (hCG très élevées, aspect en flocons de neige), décollement trophoblastique (hématome, embryon vivant) ; Rhésus négatif : pas d’anti-D avant 12 SA (CNGOF 2024), sauf la GEU, non tranchée.",
     CNGOF, saisie=appariement(("Utérus vide et douleur latéralisée", "Grossesse extra-utérine"), ("hCG très élevées et images en flocons de neige", "Môle hydatiforme"), ("Hématome avec embryon vivant", "Décollement trophoblastique"))))
 
 # --- couverture 2026-12 (vague 39) ---
@@ -1001,8 +1001,8 @@ C(Carte("cg-m3-t1", "024-01", "prises-en-charge", "Hémorragie du premier trimes
     ["Vrai/Faux"],
     ["Grossesse", "Saignement"],
     "Premier trimestre",
-    "Hémorragie du premier trimestre : hCG, examen au spéculum et toucher vaginal, échographie pelvienne endovaginale (grossesse intra-utérine évolutive, fausse couche spontanée si activité cardiaque absente avec embryon ≥ 7 mm, grossesse extra-utérine, môle) ; groupe sanguin : femme Rh négatif avec métrorragies du premier trimestre : injection d’immunoglobulines anti-D dans les 72 heures pour prévenir l’allo-immunisation fœto-maternelle.",
-    CNGOF, saisie=vrai_faux("V Anti-D dans les 72 heures | Anti-D dans les 3 semaines", "V Échographie endovaginale | Scanner pelvien", "F Anti-D chez la femme Rh positif | Anti-D chez la femme Rh négatif")))
+    "Hémorragie du premier trimestre : hCG, examen au spéculum et toucher vaginal, échographie pelvienne endovaginale (grossesse intra-utérine évolutive, fausse couche spontanée si activité cardiaque absente avec embryon ≥ 7 mm, grossesse extra-utérine, môle) ; groupe sanguin et Rhésus : avant 12 SA, le CNGOF ne recommande plus d’immunoglobulines anti-D chez la femme Rh négatif qui saigne (2024) ; au-delà, injection dans les 72 heures.",
+    CNGOF, saisie=vrai_faux("V Pas d’anti-D avant 12 SA | Anti-D systématique dès 6 SA", "V Échographie endovaginale | Scanner pelvien", "F Anti-D chez la femme Rh positif | Pas d’anti-D chez la femme Rh positif")))
 C(Carte("cg-m3-hpp1", "024-05", "seuils", "Hémorragie du post-partum : définition", "truefalse", 2,
     "Définition de l’hémorragie du post-partum : vrai ou faux ?",
     ["Vrai/Faux"],
@@ -1017,8 +1017,8 @@ C(Carte("cg-n3-fc1", "024-02", "prises-en-charge", "Fausse couche du 1er trimest
     ["Vrai/Faux"],
     ["Grossesse", "Échographie"],
     "Fausse couche",
-    "Diagnostic échographique : embryon de longueur cranio-caudale ≥ 7 mm sans activité cardiaque ou sac ≥ 25 mm sans embryon ; prise en charge : expectative, misoprostol ou aspiration ; prévention de l’allo-immunisation si rhésus négatif selon le terme ; un bilan étiologique (caryotype du couple, thrombophilie, utérus) n’est justifié qu’après des fausses couches à répétition (≥ 3).",
-    CNGOF_FC, saisie=vrai_faux("V LCC ≥ 7 mm sans activité cardiaque | LCC ≥ 2 mm sans activité cardiaque", "V Rhésus négatif : prévention de l’allo-immunisation | Rhésus négatif : abstention", "F Bilan étiologique dès la première fausse couche | Bilan étiologique après fausses couches à répétition")))
+    "Diagnostic échographique : embryon de longueur cranio-caudale ≥ 7 mm sans activité cardiaque ou sac ≥ 25 mm sans embryon ; prise en charge : expectative, misoprostol ou aspiration ; pas d’immunoglobulines anti-D avant 12 SA si rhésus négatif (CNGOF 2024) ; un bilan étiologique (caryotype du couple, thrombophilie, utérus) n’est justifié qu’après des fausses couches à répétition (≥ 3).",
+    CNGOF_FC, saisie=vrai_faux("V LCC ≥ 7 mm sans activité cardiaque | LCC ≥ 2 mm sans activité cardiaque", "V Rhésus négatif à 8 SA : pas d’anti-D | Rhésus négatif à 8 SA : anti-D indispensables", "F Bilan étiologique dès la première fausse couche | Bilan étiologique après fausses couches à répétition")))
 
 # --- couverture 2026-12 (vague 47) ---
 C(Carte("cg-o3-map1", "024-20", "biologie", "Menace d’accouchement prématuré : bilan", "multiple", 2,

@@ -63,8 +63,8 @@ C(Carte("ivg-etapes", "37-07", "prises-en-charge", "Étapes de la prise en charg
     ["Demande, information, consentement, IVG, contrôle"],
     ["Consultations", "Contrôle"],
     "Étapes",
-    "1) Première consultation : demande, information sur les méthodes et les risques, datation (échographie recommandée), proposition d’entretien psychosocial, dépistage des IST (Chlamydia, gonocoque), groupe sanguin et rhésus, discussion de la contraception. 2) Recueil du consentement écrit. 3) Réalisation de l’IVG (médicamenteuse ou instrumentale), prévention de l’allo-immunisation anti-D si rhésus négatif. 4) Consultation de contrôle 14 à 21 jours après (hCG ou échographie), vérification de la contraception.",
-    CNGOF, saisie=ordre("Première consultation et information", "Consentement écrit", "Réalisation de l’IVG", "Prévention anti-D si rhésus négatif", "Consultation de contrôle à 2-3 semaines")))
+    "1) Première consultation : demande, information sur les méthodes et les risques, datation (échographie recommandée), proposition d’entretien psychosocial, dépistage des IST (Chlamydia, gonocoque), groupe sanguin et rhésus, discussion de la contraception. 2) Recueil du consentement écrit. 3) Réalisation de l’IVG (médicamenteuse ou instrumentale), prévention de l’allo-immunisation anti-D si rhésus négatif, au-delà de 12 SA (CNGOF 2024). 4) Consultation de contrôle 14 à 21 jours après (hCG ou échographie), vérification de la contraception.",
+    CNGOF, saisie=ordre("Première consultation et information", "Consentement écrit", "Réalisation de l’IVG", "Anti-D si rhésus négatif, au-delà de 12 SA", "Consultation de contrôle à 2-3 semaines")))
 C(Carte("ivg-techniques", "37-08", "medicaments", "Techniques d’IVG", "sort", 2,
     "Technique médicamenteuse ou instrumentale ?",
     ["Mifépristone puis misoprostol : médicamenteuse"],
@@ -304,11 +304,11 @@ C(Carte("ivg-p-min1", "037-07", "prises-en-charge", "IVG chez la mineure", "uniq
     "La mineure peut être accompagnée d’un adulte de son choix si elle souhaite garder le secret vis-à-vis des titulaires de l’autorité parentale ; l’entretien psychosocial est obligatoire, sans délai minimal avant l’IVG depuis la loi du 2 mars 2022.",
     CSP, saisie=unique("+Oui, avec un adulte de son choix", "Non, autorisation parentale requise", "Oui, après accord du juge", "Non avant 16 ans")))
 C(Carte("ivg-p-bil1", "037-07", "biologie", "Bilan avant IVG", "unique", 3,
-    "Avant une IVG : examen biologique indispensable ?",
+    "IVG à 14 SA : quelle analyse guide la prévention anti-D ?",
     ["Groupe sanguin rhésus"],
     ["Grossesse", "Prévention"],
     "Bilan",
-    "Le groupe sanguin rhésus est indispensable avant une IVG pour prévenir l’allo-immunisation par immunoglobulines anti-D chez la femme rhésus négatif.",
+    "Au-delà de 12 SA, le Rhésus décide de l’injection d’immunoglobulines anti-D dans les 72 heures. Avant 12 SA, le CNGOF ne recommande plus cette injection (2024).",
     CSP, saisie=unique("+Groupe sanguin rhésus", "Sérologie de la toxoplasmose", "Hémoglobine glyquée", "Bilan hépatique complet")))
 
 # --- couverture 2026-12 (vague 26) ---
@@ -355,7 +355,7 @@ C(Carte("ivg-b3-del1", "037-07", "sante-publique", "IVG : délai après l’entr
     ["Aucune attente imposée"],
     ["Avortement", "Mineure"],
     "Délai",
-    "Étapes : demande, information, consentement, entretien psychosocial (obligatoire chez la mineure, proposé chez la majeure), recueil du consentement, IVG, discussion de la contraception, consultation de contrôle à 14-21 jours ; plus de délai de réflexion obligatoire : le délai de 48 h après l’entretien psychosocial a été supprimé par la loi du 2 mars 2022, chez la majeure comme chez la mineure ; groupe sanguin rhésus indispensable.",
+    "Étapes : demande, information, consentement, entretien psychosocial (obligatoire chez la mineure, proposé chez la majeure), recueil du consentement, IVG, discussion de la contraception, consultation de contrôle à 14-21 jours ; plus de délai de réflexion obligatoire : le délai de 48 h après l’entretien psychosocial a été supprimé par la loi du 2 mars 2022, chez la majeure comme chez la mineure.",
     CSP, saisie=unique("+Aucune attente imposée", "48 heures", "7 jours", "15 jours")))
 
 # --- couverture 2026-12 (vague 35) ---
@@ -397,11 +397,11 @@ C(Carte("ivg-g3-loi1", "037-01", "sante-publique", "IVG : étapes législatives"
 # --- couverture 2026-12 (vague 40) ---
 C(Carte("ivg-h3-etap1", "037-07", "prises-en-charge", "IVG : bilan", "multiple", 2,
     "IVG : éléments de la prise en charge initiale ?",
-    ["Datation de la grossesse", "Groupe sanguin rhésus", "Dépistage de Chlamydia"],
+    ["Datation de la grossesse", "Information sur les méthodes", "Dépistage de Chlamydia"],
     ["Femme", "Loi"],
     "Bilan",
-    "IVG : datation (échographie), groupe sanguin rhésus pour prévenir l’allo-immunisation anti-D si rhésus négatif, dépistage des IST (Chlamydia), discussion de la contraception ; entretien psychosocial proposé chez la majeure, obligatoire chez la mineure, qui peut être accompagnée d’un adulte de son choix.",
-    CNGOF, saisie=multiple("+Datation de la grossesse", "+Groupe sanguin rhésus", "+Dépistage de Chlamydia", "Sérologie de la toxoplasmose avant le geste", "Accord du conjoint")))
+    "IVG : information sur les méthodes, datation (échographie), groupe sanguin rhésus si le terme dépasse 12 SA (prévention anti-D), dépistage des IST (Chlamydia), discussion de la contraception ; entretien psychosocial proposé chez la majeure, obligatoire chez la mineure, qui peut être accompagnée d’un adulte de son choix.",
+    CNGOF, saisie=multiple("+Datation de la grossesse", "+Information sur les méthodes", "+Dépistage de Chlamydia", "Sérologie de la toxoplasmose avant le geste", "Accord du conjoint")))
 C(Carte("ivg-h3-min1", "037-07", "methodologie", "IVG de la mineure", "truefalse", 2,
     "IVG chez la mineure : vrai ou faux ?",
     ["Vrai/Faux"],

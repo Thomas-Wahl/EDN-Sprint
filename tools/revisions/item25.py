@@ -162,7 +162,7 @@ C(Carte("gu-antid", "25-12", "medicaments", "Prévention anti-D", "recall", 1,
     ["Immunoglobulines anti-D", "Anti-D", "Rhophylac"],
     ["Dans les 72 heures", "Si conjoint non Rhésus négatif"],
     "Rhésus négatif",
-    "Toute patiente Rhésus négatif (conjoint Rhésus positif ou inconnu) reçoit des immunoglobulines anti-D dans les 72 heures, quel que soit le traitement de la GEU.",
+    "Toute patiente Rhésus négatif (conjoint Rhésus positif ou inconnu) reçoit des immunoglobulines anti-D dans les 72 heures, quel que soit le traitement de la GEU. L’abstention avant 12 SA recommandée en 2024 pour la fausse couche et l’IVG ne tranche pas pour la GEU, faute de données.",
     CNGOF_RH, precisions=[P("Délai d’injection ?", ["72 heures", "72 h"])]))
 C(Carte("gu-prev", "25-12", "prises-en-charge", "Prévention secondaire de la GEU", "multi", 2,
     "Mesures de prévention secondaire après une GEU ?",
@@ -273,7 +273,7 @@ C(Carte("gu-w-antid-dose", "025-12", "medicaments", "Prévention anti-D", "singl
     ["Dans les 72 heures"],
     ["Allo-immunisation", "Rhésus", "Fenêtre"],
     "Délai",
-    "Toute patiente RhD négatif ayant une GEU reçoit des immunoglobulines anti-D dans les 72 heures, sauf si le conjoint est RhD négatif de façon certaine.",
+    "Toute patiente RhD négatif ayant une GEU reçoit des immunoglobulines anti-D dans les 72 heures, sauf si le conjoint est RhD négatif de façon certaine. L’abstention avant 12 SA (CNGOF 2024) vise la fausse couche et l’IVG, pas la GEU, faute de données.",
     CNGOF_RH, saisie=unique("+Dans les 72 heures", "Dans l’heure", "Dans les 2 semaines", "Au cours de la grossesse suivante seulement")))
 C(Carte("gu-w-prev-echo", "025-12", "prises-en-charge", "Prévention secondaire", "single", 6,
     "Grossesse suivante après une GEU : examen précoce recommandé ?",
@@ -979,7 +979,7 @@ C(Carte("v70-025-44", "025-09", "medicaments", "Grossesse extra-utérine", "uniq
     ["Immunoglobuline anti-D"],
     ["Dans les 72 heures", "Allo-immunisation"],
     "Traitement",
-    "Même règle après fausse couche.",
+    "À faire dans les 72 heures. L’abstention avant 12 SA (CNGOF 2024) vise la fausse couche et l’IVG, pas la GEU, faute de données.",
     ("CNGOF · Recommandations Grossesse extra-utérine (2016)", "https://www.cngof.fr"), saisie=unique("+Immunoglobuline anti-D", "Méthotrexate systématique", "Progestérone", "Ocytocine")))
 C(Carte("v70-025-45", "025-10", "prises-en-charge", "Grossesse extra-utérine", "unique", 7,
     "Après cœlioscopie pour GEU : quelle douleur banale expliquer avant ?",
@@ -1046,7 +1046,7 @@ C(Carte("v71-025-02", "025-12", "medicaments", "Trois jours pour l’anti-D", "u
     ["72 heures"],
     ["Rhésus négatif", "Au plus tôt"],
     "Délai",
-    "Même délai après fausse couche, IVG ou traumatisme de l’abdomen.",
+    "Même délai après un traumatisme de l’abdomen, ou une fausse couche au-delà de 12 SA.",
     ("CNGOF · Recommandations Grossesse extra-utérine (2016)", "https://www.cngof.fr"), saisie=unique("+72 heures", "2 heures", "3 semaines", "3 mois")))
 C(Carte("v71-025-03", "025-12", "prises-en-charge", "Vitamine interdite", "unique", 5,
     "Quel complément arrête-t-on pendant un traitement de GEU par méthotrexate ?",
@@ -1100,7 +1100,7 @@ C(Carte("v71-025-09", "025-09", "medicaments", "Retirer une trompe", "unique", 2
 C(Carte("v71-025-10", "025-09", "medicaments", "Injection de 28 SA", "unique", 3,
     "Quelle injection prévient l’allo-immunisation rhésus à 28 SA ?",
     ["Immunoglobuline anti-D"],
-    ["Mère RhD négatif", "Aussi après saignement"],
+    ["Mère RhD négatif", "Aussi après traumatisme"],
     "Injection",
     "On la fait dans les 72 heures après un événement à risque.",
     ("CNGOF · Recommandations Grossesse extra-utérine (2016)", "https://www.cngof.fr"), saisie=unique("+Immunoglobuline anti-D", "Corticoïdes", "Fer intraveineux", "Vaccin contre la rubéole")))

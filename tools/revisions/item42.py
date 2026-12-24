@@ -574,11 +574,11 @@ C(Carte("v70-042-04", "042-09", "medicaments", "Aménorrhée hypothalamique", "u
 
 # --- questions nouvelles v70, lot 3 ---
 C(Carte("v70-042-05", "042-01", "maladies", "Aménorrhée", "unique", 4,
-    "Oligoménorrhée : que mesure-t-elle ?",
+    "Hypoménorrhée : que décrit ce mot ?",
     ["Faible abondance des règles"],
     ["Moins de 2 jours", "Flux"],
     "Diagnostic",
-    "Oligoménorrhée : peu abondantes ; spanioménorrhée : espacées.",
+    "Hypoménorrhée : règles peu abondantes ; spanioménorrhée : règles espacées. « Oligoménorrhée » s’emploie dans les deux sens.",
     ("Collège national des gynécologues et obstétriciens français (CNGOF) · Référentiel de gynécologie, item 42", "https://www.cngof.fr"), saisie=unique("+Faible abondance des règles", "Règles très douloureuses", "Cycles trop longs", "Absence de règles")))
 C(Carte("v70-042-06", "042-01", "maladies", "Aménorrhée", "unique", 4,
     "Aucun développement pubertaire chez la fille : à partir de quel âge explorer ?",

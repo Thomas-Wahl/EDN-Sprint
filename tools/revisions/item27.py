@@ -206,7 +206,7 @@ C(Carte("rfoet-alloimm-prev", "27-28", "prises-en-charge", "Prévention anti-D p
     ["Anti-D systématique à 28 SA et après tout événement à risque"],
     ["28 SA", "72 heures"],
     "Prévention",
-    "Chez une femme RhD négative non immunisée, on réalise le génotypage RHD fœtal sur sang maternel (dès 11-12 SA). Si le fœtus est RhD positif (ou de génotype inconnu) : immunoglobulines anti-D systématiques à 28 SA (300 µg), et injection dans les 72 heures après tout événement à risque d’hémorragie fœtomaternelle (fausse couche, IVG, grossesse extra-utérine, amniocentèse, traumatisme abdominal, métrorragies, version). Si le fœtus est RhD négatif, aucune prophylaxie n’est nécessaire.",
+    "Chez une femme RhD négative non immunisée, on réalise le génotypage RHD fœtal sur sang maternel (dès 11-12 SA). Si le fœtus est RhD positif (ou de génotype inconnu) : immunoglobulines anti-D systématiques à 28 SA (300 µg), et injection dans les 72 heures après tout événement à risque d’hémorragie fœtomaternelle (fausse couche, IVG, grossesse extra-utérine, amniocentèse, traumatisme abdominal, métrorragies, version). Avant 12 SA, pas d’anti-D pour une fausse couche, une IVG ou des métrorragies (CNGOF 2024). Si le fœtus est RhD négatif, aucune prophylaxie n’est nécessaire.",
     COLL, saisie=multiple("+Génotypage RHD fœtal sur sang maternel", "+Anti-D systématique à 28 SA", "+Anti-D dans les 72 h après un traumatisme abdominal", "+Anti-D après une amniocentèse", "Anti-D si le fœtus est RhD négatif", "Anti-D chez la mère RhD positive")))
 C(Carte("rfoet-alloimm-pp", "27-29", "prises-en-charge", "Prévention anti-D en post-partum", "single", 2,
     "Mère RhD négative, nouveau-né RhD positif : conduite en post-partum ?",
@@ -528,11 +528,11 @@ C(Carte("rfoet-l-rou1", "027-10", "complications", "Rougeole et grossesse", "tru
     CRAT, saisie=vrai_faux("V Pas de syndrome malformatif | Syndrome malformatif fréquent", "V Plus grave chez la femme enceinte | Plus bénigne chez la femme enceinte", "V Rougeole néonatale grave si près du terme | Nouveau-né protégé près du terme")))
 C(Carte("rfoet-l-rh1", "027-28", "prises-en-charge", "Prévention de l’allo-immunisation RhD", "multiple", 3,
     "Femme RhD négative non immunisée : situations d’injection d’immunoglobulines anti-D ?",
-    ["Fausse couche", "Grossesse extra-utérine", "Prophylaxie à 28 SA"],
+    ["Fausse couche à 16 SA", "Version par manœuvres externes", "Prophylaxie à 28 SA"],
     ["Rhésus", "Allo-immunisation"],
     "Indications",
-    "Chez une femme RhD négative non immunisée : génotypage RHD fœtal sur sang maternel dès 11-12 SA ; si le fœtus est RhD négatif, aucune prophylaxie n’est nécessaire. Sinon, immunoglobulines anti-D après tout événement à risque (fausse couche, IVG, grossesse extra-utérine, traumatisme, amniocentèse, version), prophylaxie systématique à 28 SA (300 µg) et après l’accouchement si l’enfant est RhD positif.",
-    COLL, saisie=multiple("+Fausse couche", "+Grossesse extra-utérine", "+Prophylaxie à 28 SA", "Fœtus génotypé RhD négatif", "Patiente déjà immunisée anti-D")))
+    "Chez une femme RhD négative non immunisée : génotypage RHD fœtal sur sang maternel dès 11-12 SA ; si le fœtus est RhD négatif, aucune prophylaxie n’est nécessaire. Sinon, immunoglobulines anti-D après tout événement à risque (fausse couche, IVG, grossesse extra-utérine, traumatisme, amniocentèse, version), prophylaxie systématique à 28 SA (300 µg) et après l’accouchement si l’enfant est RhD positif. Avant 12 SA, pas d’anti-D pour une fausse couche, une IVG ou des métrorragies (CNGOF 2024).",
+    COLL, saisie=multiple("+Fausse couche à 16 SA", "+Version par manœuvres externes", "+Prophylaxie à 28 SA", "Fœtus génotypé RhD négatif", "Patiente déjà immunisée anti-D")))
 C(Carte("rfoet-l-rh2", "027-28", "biologie", "Génotypage fœtal RHD", "unique", 3,
     "Génotypage RHD fœtal sur sang maternel : à partir de quand ?",
     ["11-12 SA"],
@@ -780,7 +780,7 @@ C(Carte("rfoet-c-all2", "027-26", "complications", "Situations d’immunisation 
     ["Accouchement", "Fausse couche", "Traumatisme abdominal"],
     ["Rhésus", "Prévention"],
     "Situations",
-    "Toute hémorragie fœtomaternelle : accouchement, fausse couche, IVG, grossesse extra-utérine, amniocentèse, traumatisme abdominal, version par manœuvres externes ; d’où les immunoglobulines anti-D.",
+    "Toute hémorragie fœtomaternelle : accouchement, fausse couche, IVG, grossesse extra-utérine, amniocentèse, traumatisme abdominal, version par manœuvres externes ; d’où les immunoglobulines anti-D. Avant 12 SA, ce passage est minime et l’injection n’est plus recommandée pour une fausse couche ou une IVG (CNGOF 2024).",
     COLL, saisie=multiple("+Accouchement", "+Fausse couche", "+Traumatisme abdominal", "Prise de sang maternelle", "Échographie abdominale")))
 C(Carte("rfoet-c-tab1", "027-34", "mecanismes", "Monoxyde de carbone et fœtus", "multiple", 3,
     "Tabac pendant la grossesse : mécanismes toxiques ?",
@@ -904,11 +904,11 @@ C(Carte("rfoet-e3-vhb1", "027-15", "prises-en-charge", "VHB : prévention néona
     VACC, saisie=multiple("+Immunoglobulines anti-HBs à la naissance", "+Vaccination dans les 12 h", "+Allaitement autorisé", "Césarienne programmée", "Contre-indication de l’allaitement")))
 C(Carte("rfoet-e3-rh1", "027-26", "prises-en-charge", "Prévention anti-D", "multiple", 2,
     "Femme RhD négative : situations justifiant des immunoglobulines anti-D ?",
-    ["Fausse couche", "Amniocentèse", "Traumatisme abdominal"],
+    ["Fausse couche à 16 SA", "Amniocentèse", "Traumatisme abdominal"],
     ["Rhésus", "Grossesse"],
     "Situations",
-    "Allo-immunisation anti-D : passage d’hématies fœtales RhD+ chez une mère RhD− (accouchement, fausse couche, IVG, GEU, amniocentèse, traumatisme abdominal, métrorragies, version) puis production d’anticorps anti-D qui traversent le placenta lors d’une grossesse ultérieure (hémolyse fœtale) ; prévention : génotypage RhD fœtal, immunoglobulines anti-D dans les 72 h, prophylaxie systématique à 28 SA.",
-    COLL, saisie=multiple("+Fausse couche", "+Amniocentèse", "+Traumatisme abdominal", "Échographie de datation", "Glycémie")))
+    "Allo-immunisation anti-D : passage d’hématies fœtales RhD+ chez une mère RhD− (accouchement, fausse couche, IVG, GEU, amniocentèse, traumatisme abdominal, métrorragies, version) puis production d’anticorps anti-D qui traversent le placenta lors d’une grossesse ultérieure (hémolyse fœtale) ; prévention : génotypage RhD fœtal, immunoglobulines anti-D dans les 72 h, prophylaxie systématique à 28 SA. Avant 12 SA, pas d’anti-D pour une fausse couche, une IVG ou des métrorragies (CNGOF 2024).",
+    COLL, saisie=multiple("+Fausse couche à 16 SA", "+Amniocentèse", "+Traumatisme abdominal", "Échographie de datation", "Glycémie")))
 
 # --- couverture 2026-12 (vague 42) ---
 C(Carte("rfoet-j3-ter1", "027-31", "medicaments", "Tératogènes majeurs", "multiple", 2,

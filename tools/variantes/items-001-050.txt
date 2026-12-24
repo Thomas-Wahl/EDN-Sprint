@@ -6936,9 +6936,9 @@ x Une échographie normale exclut toute malformation ⇄ Une échographie normal
 ~ Méthotrexate et grossesse tubaire : quelles affirmations sont exactes ?
 
 @ r61-cg-u-t1
-= Rh négatif, métrorragies à 8 SA : délai maximal d’injection des anti-D ? ⇒ 72 heures
-~ Rhésus négatif qui saigne : combien de temps pour injecter les anti-D ?
-~ Anti-D après un saignement : jusqu’à quand est-ce utile ?
+= Rh négatif, métrorragies à 20 SA : délai maximal d’injection des anti-D ? ⇒ 72 heures
+~ Rhésus négatif qui saigne au deuxième trimestre : combien de temps pour injecter les anti-D ?
+~ Anti-D après un saignement à 22 SA : jusqu’à quand est-ce utile ?
 - 12 heures / 3 semaines
 ~ Prévention de l’allo-immunisation après un événement à risque : dans quel délai ?
 
@@ -6982,11 +6982,11 @@ x Une échographie normale exclut toute malformation ⇄ Une échographie normal
 ~ Une semaine après l’injection pour GEU : quel dosage répéter, et quand l’arrêter ?
 
 @ r61-cg-w-hem1
-= Métrorragies du premier trimestre, Rhésus négatif : mesure préventive ? ⇒ Immunoglobulines anti-D
-~ Rhésus négatif et saignement précoce : quelle injection ?
-~ Éviter l’allo-immunisation rhésus : quel traitement ?
-- Fer injectable / Progestérone
-~ Fausse couche chez une femme O négatif : quelle injection prévoir ?
+= Métrorragies à 8 SA, femme Rhésus négatif : quelle conduite pour les anti-D ? ⇒ Pas d’injection avant 12 SA
+~ Rhésus négatif et saignement à 7 SA : que décider pour les anti-D ?
+~ Allo-immunisation et saignement du tout début de grossesse : que recommande le CNGOF ?
+- Injection après un test de Kleihauer / Injection chaque semaine jusqu’à 28 SA
+~ Fausse couche à 9 SA chez une femme O négatif : que faire pour les anti-D ?
 
 @ r61-cg-w-hpp
 = Hémorragie du post-partum sévère : seuil de pertes sanguines ? ⇒ ≥ 1 000 mL
@@ -7173,7 +7173,7 @@ x Une échographie normale exclut toute malformation ⇄ Une échographie normal
 ~ GEU chez une femme RhD négatif : que lui injecter ?
 ~ Patiente O négatif traitée pour GEU : prévention de l’allo-immunisation ?
 ~ Saignement de GEU et Rhésus négatif : quel produit ne pas oublier ?
-~ RhD négatif et saignement de grossesse : quelle injection ?
+~ RhD négatif et grossesse dans la trompe : quelle injection ?
 ~ Métrorragies de GEU, mère A négatif : quelle prévention ?
 
 @ r61-gu-b-geu1
@@ -13250,11 +13250,11 @@ x Il faut attendre un an sans règles pour explorer ⇄ Trois mois sans règles 
 - Cancer du sein / Diabète / Thrombose
 
 @ r61-v70-042-05
-= Oligoménorrhée : que mesure-t-elle ? ⇒ Faible abondance des règles
-~ Quel caractère des règles définit une oligoménorrhée ?
+= Hypoménorrhée : que décrit ce mot ? ⇒ Faible abondance des règles
+~ Quel caractère des règles définit une hypoménorrhée ?
 - Règles trop fréquentes / Saignement hors cycle / Règles prolongées
-~ Femme qui n’utilise qu’une protection par cycle : que veut dire oligoménorrhée ?
-~ Spanioménorrhée et oligoménorrhée : que décrit la seconde ?
+~ Femme qui n’utilise qu’une protection par cycle : que veut dire hypoménorrhée ?
+~ Spanioménorrhée et hypoménorrhée : que décrit la seconde ?
 
 @ r61-v70-042-06
 = Aucun développement pubertaire chez la fille : à partir de quel âge explorer ? ⇒ 13 ans
@@ -18427,11 +18427,11 @@ x Une infection apparue 6 heures après l’entrée est nosocomiale ⇄ Une infe
 ~ Couple jeune, rapports réguliers sans contraception : au bout de quelle durée explorer ?
 
 @ r61-cg-a3-rh1
-= Rh négatif, métrorragies du 1er trimestre : délai des anti-D ? ⇒ 72 heures
-~ Saignement à 9 SA chez une femme Rh négatif : dans quel délai injecter ?
-~ Immunoglobulines anti-D après un saignement : combien de temps a-t-on ?
-- 24 jours / 10 jours / Au 6e mois
-~ Fausse couche chez une femme O négatif : délai maximal de la prophylaxie anti-D ?
+= Rh négatif : avant quel terme le CNGOF déconseille-t-il les anti-D ? ⇒ 12 SA
+~ Saignement chez une femme A négatif : jusqu’à quel terme s’abstenir d’anti-D ?
+~ Rhésus négatif qui saigne : dès quel terme injecter des anti-D ?
+- 9 SA / 16 SA / 37 SA
+~ Fausse couche chez une femme O négatif : en deçà de quel terme ne pas injecter ?
 
 @ r61-ctr-d3-oub1
 = Oubli de pilule combinée de moins de 12 heures : conduite ? ⇒ Prendre le comprimé et continuer
@@ -21300,11 +21300,11 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Signe de Chaussier au troisième trimestre : quelle maladie suspecter ?
 
 @ r61-ivg-p-bil1
-= Avant une IVG : examen biologique indispensable ? ⇒ Groupe sanguin rhésus
-~ Avant une IVG : quelle analyse de sang faut-il ?
-~ Pourquoi prélever une patiente avant son IVG : quel examen ?
+= IVG à 14 SA : quelle analyse guide la prévention anti-D ? ⇒ Groupe sanguin rhésus
+~ IVG après 12 SA : quelle analyse de sang faut-il ?
+~ IVG instrumentale à 15 SA : quelle analyse ne pas oublier ?
 - Glycémie à jeun / TSH / Électrophorèse de l’hémoglobine
-~ Prévenir l’allo-immunisation lors d’une IVG : que faut-il connaître au préalable ?
+~ Prévenir l’allo-immunisation lors d’une IVG à 14 SA : que faut-il connaître ?
 
 @ r61-ivg-p-min1
 = Mineure souhaitant garder le secret pour son IVG : possible ? ⇒ Oui, avec un adulte de son choix
@@ -21893,7 +21893,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Tuberculeuse traitée six mois : quels contraceptifs échappent à l’induction ?
 
 @ r61-ivg-h3-etap1
-= IVG : éléments de la prise en charge initiale ? ⇒ Datation de la grossesse ; Groupe sanguin rhésus ; Dépistage de Chlamydia
+= IVG : éléments de la prise en charge initiale ? ⇒ Datation de la grossesse ; Information sur les méthodes ; Dépistage de Chlamydia
 ~ Demande d’IVG : que fait-on à la première consultation ?
 ~ Femme demandant une IVG : quelles étapes au début ?
 ~ Test positif, IVG souhaitée : que prévoir avant ?
@@ -22650,7 +22650,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Un système de santé : dans quels buts ?
 
 @ r61-rfoet-l-rh1
-= Femme RhD négative non immunisée : situations d’injection d’immunoglobulines anti-D ? ⇒ Fausse couche ; Grossesse extra-utérine ; Prophylaxie à 28 SA
+= Femme RhD négative non immunisée : situations d’injection d’immunoglobulines anti-D ? ⇒ Fausse couche à 16 SA ; Version par manœuvres externes ; Prophylaxie à 28 SA
 ~ Enceinte RhD négative : quand injecter les anti-D ?
 ~ Anti-D : quelles indications ?
 
@@ -22978,7 +22978,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quels rôles joue le Conseil de l’Ordre ?
 
 @ r61-rfoet-e3-rh1
-= Femme RhD négative : situations justifiant des immunoglobulines anti-D ? ⇒ Fausse couche ; Amniocentèse ; Traumatisme abdominal
+= Femme RhD négative : situations justifiant des immunoglobulines anti-D ? ⇒ Fausse couche à 16 SA ; Amniocentèse ; Traumatisme abdominal
 ~ RhD négative enceinte : quand protéger par anti-D ?
 ~ Quels événements de grossesse imposent des anti-D ?
 
@@ -28447,10 +28447,10 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 
 @ r61-v71-025-10
 = Quelle injection prévient l’allo-immunisation rhésus à 28 SA ? ⇒ Immunoglobuline anti-D
-~ Que reçoit une femme A négatif après une fausse couche ?
+~ Que reçoit une femme A négatif après un traumatisme abdominal à 24 SA ?
 ~ O négatif, GEU traitée ce matin, mari O positif : quelle injection ?
 - Ocytocine / Vitamine K / Enoxaparine
-~ Métrorragies du premier trimestre chez une rhésus négatif : que lui injecter ?
+~ Métrorragies à 22 SA chez une rhésus négatif : que lui injecter ?
 
 @ r61-v71-019-12
 = Quelle branche de la Sécurité sociale gère la CNSA ? ⇒ Autonomie
