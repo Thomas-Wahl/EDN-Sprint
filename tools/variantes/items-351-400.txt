@@ -1057,6 +1057,7 @@ x L’idée de mourir est normale avec l’âge ⇄ L’idée de se tuer n’est
 = Éléments à évaluer pour diagnostiquer une crise suicidaire ? ⇒ Existence d’un scénario ; Accès à un moyen létal ; Isolement social
 ~ Idées de suicide : que faut-il explorer à l’entretien ?
 ~ Évaluer une crise suicidaire : quelles questions poser ?
+~ « Je veux en finir », dit-il seul dans son studio : que faut-il explorer ?
 
 @ r61-sui-v2-def-ts
 = Acte auto-infligé, non mortel, avec intention de mourir : terme exact ? ⇒ Tentative de suicide
@@ -1078,16 +1079,19 @@ x Une idée noire est une tentative ⇄ Une idée noire n’est pas un geste
 ~ Parler de suicide à un patient déprimé : comment faire ?
 ~ Peut-on demander à un patient s’il pense à se tuer ?
 - Attendre le bilan sanguin / Changer de sujet pour ne pas l’influencer
+~ L’externe craint de « donner l’idée » du suicide : quelle attitude lui conseiller ?
 
 @ r61-sui-v2-epid-chiffres
 = Associe chaque population à sa caractéristique épidémiologique en France. ⇒ Hommes : décès ; femmes : tentatives ; âgés : taux max
 ~ Suicide en France : qui se distingue par quoi ?
 ~ Relie chaque population à son chiffre ou sa tendance.
+~ Femmes, hommes, hommes âgés : relie chaque groupe à sa particularité face au suicide.
 
 @ r61-sui-v2-hospit
 = Situations justifiant une hospitalisation après une tentative de suicide ? ⇒ Intention suicidaire persistante ; Mélancolie ; Isolement sans entourage
 ~ Après une tentative : qu’est-ce qui impose de garder le patient ?
 ~ Suicidant aux urgences : quels éléments empêchent le retour chez lui ?
+~ Intoxication volontaire, réveillé : quels éléments font refuser la sortie ?
 
 @ r61-sui-v2-moyens
 = Crise suicidaire à urgence élevée : vrai ou faux ? ⇒ Sécuriser, ne pas laisser seul, hospitaliser
@@ -1101,6 +1105,7 @@ x Un scénario précis rassure ⇄ Un scénario précis inquiète
 = Associe chaque niveau d’urgence suicidaire à sa description. ⇒ Élevée : passage à l’acte planifié, imminent
 ~ Urgence suicidaire : faible, moyenne ou élevée ?
 ~ Relie chaque niveau à ce que décrit le patient.
+~ Trois patients aux idées noires : attribue à chacun son niveau d’urgence.
 
 @ r61-sui-w-ado-hospit
 = Adolescent après tentative de suicide : orientation recommandée ? ⇒ Hospitalisation
@@ -1142,12 +1147,14 @@ x Les tentatives sont plus nombreuses que chez les jeunes ⇄ Les tentatives son
 ~ Crise suicidaire : comment évolue-t-elle dans le temps ?
 ~ Que dire à l’entourage sur l’évolution d’une crise suicidaire ?
 - Héréditaire / Sans issue thérapeutique
+~ « Il pense au suicide, est-ce pour toujours ? » : quelle évolution expliquer ?
 
 @ r61-sui-w-crise-scenario
 = Crise suicidaire : élément le plus inquiétant à l’entretien ? ⇒ Scénario précis avec moyen accessible
 ~ Quel propos du patient suicidaire fait hospitaliser tout de suite ?
 ~ Crise suicidaire : quel élément annonce un passage à l’acte proche ?
 - Envie de voyager / Dispute avec un collègue
+~ « J’ai rangé la corde au garage pour samedi » : quel élément de gravité ?
 
 @ r61-sui-w-crise-signes
 = Diagnostic d’une crise suicidaire : vrai ou faux ? ⇒ Calme soudain : signe d’alerte
@@ -1183,12 +1190,14 @@ x On promet de garder le secret ⇄ On ne promet pas un secret absolu
 ~ Combien de personnes meurent par suicide en France chaque année ?
 ~ Ordre de grandeur des suicides annuels en France ?
 - 45 000 / 2 000
+~ Rapport national sur le suicide, décès d’une année : quel ordre de grandeur ?
 
 @ r61-sui-w-hospit
 = Urgence suicidaire élevée, refus de l’hospitalisation, discernement altéré : modalité ? ⇒ Soins sans consentement
 ~ Danger suicidaire immédiat et refus des soins : quel cadre légal ?
 ~ Danger vital imminent, patient incapable d’accepter : quelle hospitalisation ?
 - Garde à vue / Accord écrit de l’employeur
+~ Mélancolique, veut mourir ce soir, refuse tout : dans quel cadre l’hospitaliser ?
 
 @ r61-sui-w-rud-dangerosite
 = Évaluation RUD : à quoi correspond la dangerosité ? ⇒ Létalité et accessibilité du moyen
@@ -1224,6 +1233,7 @@ x Il faut une ordonnance pour l’appeler ⇄ Toute personne peut l’appeler
 ~ Suicidant qui rentre chez lui : quel programme le rappelle ?
 ~ Quel réseau garde le contact après un passage à l’acte suicidaire ?
 - Médecine du travail / Planning familial
+~ Carte avec un numéro, appel prévu dans dix jours : quel dispositif ?
 
 @ r61-sui-z2-cri1
 = Idées suicidaires vagues sans plan : niveau d’urgence ? ⇒ Faible à moyenne
@@ -1353,6 +1363,7 @@ x Seuls les dépressifs se suicident ⇄ On peut se suicider sans dépression
 ~ Patient suicidaire isolé qui refuse l’hôpital : quelle procédure ?
 ~ Aucun tiers trouvé, danger vital : quelle forme de soins sans consentement ?
 - Ordre du préfet seul / Curatelle / Sauvegarde de justice
+~ Vit seul, pont repéré, veut quitter les urgences : quelle modalité sans tiers ?
 
 @ r61-v69-353-11
 = Sortie après une tentative de suicide : quand revoir le patient ? ⇒ Dans la semaine
@@ -1641,6 +1652,7 @@ x Seuls les dépressifs se suicident ⇄ On peut se suicider sans dépression
 ~ Quel est le nombre annuel de gestes suicidaires non mortels ?
 ~ Plan de prévention à écrire, 9 000 décès connus : combien de tentatives ?
 - Environ 9 000 / Environ 1 million / Environ 500
+~ Pour un suicide abouti, une vingtaine de gestes : quel total annuel en France ?
 
 @ r61-v70-353-41
 = Effet Werther : que désigne-t-il ? ⇒ Suicides par imitation médiatique
@@ -1661,6 +1673,7 @@ x Seuls les dépressifs se suicident ⇄ On peut se suicider sans dépression
 ~ Comment limiter l’accès aux comprimés après une crise ?
 ~ Sort après une prise de 30 comprimés, traitement nécessaire : quelle forme de remise ?
 - Envoi postal groupé / Double dosage / Livraison trimestrielle
+~ Suicidante stabilisée, ordonnance d’antidépresseur : que demander au pharmacien ?
 
 @ r61-v70-353-44
 = Suicide de l’adolescent : quel sexe fait le plus de tentatives ? ⇒ Les filles
@@ -3130,6 +3143,7 @@ x Une hématémèse vient du côlon ⇄ Une hématémèse vient d’au-dessus du
 ~ Sang rouge par l’anus venant de l’estomac : quel terme ?
 ~ Hémorragie haute si abondante que les selles sont rouges : comment le dire ?
 - Hémobilie / Stéatorrhée
+~ Ulcère duodénal qui saigne à flots, choc, sang rouge dans les selles : quel nom ?
 
 @ r61-hdig-y-ur1
 = Hémorragie digestive haute : intérêt de l’érythromycine IV avant l’endoscopie ? ⇒ Vidanger l’estomac
@@ -3771,6 +3785,7 @@ x Une CRP normale l’exclut au début ⇄ Une CRP normale au début ne l’excl
 ~ Petit enfant et appendicite : pourquoi est-elle souvent grave ?
 ~ Qu’est-ce qui explique les perforations avant 5 ans ?
 - Refus fréquent de la chirurgie / Appendice absent
+~ 3 ans, traité pour gastro-entérite, péritonite deux jours après : quelle explication ?
 
 @ r61-app-v-irm
 = Suspicion d’appendicite chez une femme enceinte, échographie non concluante. Examen suivant ? ⇒ IRM abdominopelvienne
@@ -3814,24 +3829,28 @@ x Une CRP normale l’exclut au début ⇄ Une CRP normale au début ne l’excl
 ~ La douleur cesse puis tout le ventre fait mal : qu’est-il arrivé à l’appendice ?
 ~ Faux répit au cours d’une appendicite : que craindre ?
 - Migration de l’appendice / Colique néphrétique
+~ « Ça allait mieux hier soir », ventre dur ce matin : quelle complication ?
 
 @ r61-app-w-compl-plast
 = Masse douloureuse mal limitée de FID, fièvre, après 5 jours de douleurs : complication ? ⇒ Plastron appendiculaire
 ~ Blindage de la fosse iliaque droite au {5-7}e jour : quel nom ?
 ~ Épiploon et anses collés autour de l’appendice : que palpe-t-on ?
 - Volvulus du cæcum / Lipome
+~ Empâtement de la fosse iliaque droite au sixième jour : quelle complication ?
 
 @ r61-app-w-contre-adeno
 = Enfant, rhinopharyngite, douleur de FID, échographie : appendice normal et gros ganglions ? ⇒ Adénolymphite mésentérique
 ~ Enfant enrhumé, mal à droite, appendice fin et gros ganglions : diagnostic ?
 ~ Ventre douloureux après un rhume, échographie rassurante : quel diagnostic ?
 - Pneumonie droite / Purpura rhumatoïde
+~ 9 ans, angine récente, ventre sensible, appendice de 4 mm : quel diagnostic ?
 
 @ r61-app-w-contre-fievre
 = Élément en défaveur d’une appendicite aiguë ? ⇒ Fièvre à 40 °C d’emblée
 ~ Quel signe s’accorde mal avec une appendicite qui commence ?
 ~ Appendicite : quel élément fait chercher un autre diagnostic ?
 - Anorexie / Migration de la douleur vers la droite
+~ Douleur de FID débutée ce matin : quelle température ferait douter ?
 
 @ r61-app-w-def-obstr
 = Mécanisme habituel de l’appendicite aiguë ? ⇒ Obstruction de la lumière
@@ -3850,6 +3869,7 @@ x Une CRP normale l’exclut au début ⇄ Une CRP normale au début ne l’excl
 ~ Pourquoi le ventre d’un petit se défend-il mal contre l’appendicite ?
 ~ Péritonite avant 5 ans : quelle double explication ?
 - Alimentation lactée / Foie trop volumineux
+~ 4 ans, pus libre dans tout l’abdomen : quelles deux raisons propres à l’âge ?
 
 @ r61-app-w-enf-reexam
 = Appendicite avant 3 ans : particularité au diagnostic ? ⇒ Perforation fréquente
@@ -4606,6 +4626,7 @@ x Le ventre respire normalement ⇄ Le ventre ne suit plus la respiration
 ~ Ulcère perforé : que cherche-t-on au scanner ?
 ~ De l’air là où il ne devrait pas être : quel signe de perforation ?
 - Pneumatose vésicale / Épaississement du cæcum
+~ Douleur en coup de poignard sous AINS : quelle image confirme au scanner ?
 
 @ r61-peri-w-bio-lip
 = Suspicion de péritonite : dosage pour écarter une pancréatite ? ⇒ Lipase
@@ -4651,6 +4672,7 @@ x Le ventre respire normalement ⇄ Le ventre ne suit plus la respiration
 ~ Péritonite, choc, bloc prêt : que penser d’un scanner avant d’opérer ?
 ~ Choc septique d’origine abdominale : quelle règle pour le scanner ?
 - Obligatoire avant toute anesthésie / Reporté au lendemain
+~ 70/40, abdomen de bois, chirurgien prêt : quelle place pour le scanner ?
 
 @ r61-peri-x2-enf1
 = Causes de péritonite chez l’enfant ? ⇒ Appendicite perforée ; Diverticule de Meckel ; Invagination négligée
@@ -4788,6 +4810,7 @@ x Le ventre respire normalement ⇄ Le ventre ne suit plus la respiration
 ~ À partir de quelle quantité d’air extradigestif le scanner est-il positif ?
 ~ Cliché debout normal, forte suspicion d’ulcère perforé : que peut voir le scanner ?
 - Au moins 200 mL / Au moins 2 L / Au moins 100 mL
+~ Trois bulles de gaz autour du duodénum : quelle quantité suffit au scanner ?
 
 @ r61-v70-357-17
 = Péritonite de l’enfant : que donne le saut à cloche-pied ? ⇒ Douleur vive
@@ -5083,6 +5106,7 @@ x Plus elle est haute, plus c’est grave ⇄ Son taux ne dit pas la gravité
 ~ Pancréatite, transaminases hautes puis normales, pas d’alcool : quelle cause ?
 ~ Femme sobre, pic bref de cytolyse et pancréatite : que suspecter ?
 - Mutation génétique / Hypercalcémie
+~ 51 ans, abstinente, ALAT à 400 puis 50 à J3 : quelle cause ?
 
 @ r61-panc-v-ddx
 = Douleur épigastrique, lipase normale, sus-décalage ST en DII, DIII, aVF ? ⇒ Infarctus inférieur
@@ -5096,6 +5120,7 @@ x Plus elle est haute, plus c’est grave ⇄ Son taux ne dit pas la gravité
 ~ Pancréatite, SpO2 à {84-88} %, urines rares : où le mettre ?
 ~ Le pancréas s’enflamme et deux organes lâchent : quelle orientation ?
 - Hôpital de jour / Chirurgie immédiate
+~ Pancréatite de 24 h, confusion, 12 L d’oxygène : dans quelle unité ?
 
 @ r61-panc-v-lipase
 = Seuil de lipasémie pour le diagnostic de pancréatite aiguë ? ⇒ 3 fois la normale
@@ -5117,6 +5142,7 @@ x L’IRM ne voit pas les calculs du cholédoque ⇄ La bili-IRM voit les calcul
 ~ Homme, pancréatite sans calcul retrouvé : quelle cause d’abord ?
 ~ Pancréatite non biliaire de l’homme : quelle est la cause en tête ?
 - Traumatisme / Auto-immunité
+~ 44 ans, apéritif quotidien, voies biliaires normales : quelle cause de pancréatite ?
 
 @ r61-panc-w-ddx
 = Douleur épigastrique, lipase à 2 N, pneumopéritoine au scanner : diagnostic ? ⇒ Ulcère perforé
@@ -5144,6 +5170,7 @@ x L’IRM ne voit pas les calculs du cholédoque ⇄ La bili-IRM voit les calcul
 ~ Pancréatite : quel signe dit qu’elle est grave ?
 ~ Qu’est-ce qui rend une pancréatite grave dès l’admission ?
 - Vomissements répétés / Amylase à 15 N
+~ Lipase à 3 000 chez l’un, anurie chez l’autre : quel critère de gravité ?
 
 @ r61-panc-w-img-delai
 = Pancréatite aiguë : délai optimal du scanner pour évaluer la nécrose ? ⇒ 72 à 96 heures
@@ -5835,6 +5862,7 @@ x Les images sont celles d’un seul lobe ⇄ Les images sont des deux côtés
 ~ Un côté du thorax sonne creux, tension effondrée : que faire tout de suite ?
 ~ Air sous pression dans la plèvre : quel geste sans attendre la radio ?
 - Intubation sélective / Diurétique IV
+~ Intubé qui se dégrade, hémithorax sonore, jugulaires gonflées : quel geste aussitôt ?
 
 @ r61-dra-v-pneumo-radio-vf
 = Radiographie d’une pneumonie franche lobaire : vrai ou faux ? ⇒ Opacité systématisée avec bronchogramme aérique
@@ -5927,12 +5955,14 @@ x L’âge typique est 10 ans ⇄ L’âge typique est de 1 à 3 ans
 = Détresse respiratoire : associe chaque situation au geste spécialisé urgent. ⇒ Corps étranger : bronchoscopie ; pneumothorax : drainage
 ~ Corps étranger ou air dans la plèvre : quel geste ?
 ~ Relie chaque urgence du thorax à son geste.
+~ Cacahuète inhalée, plèvre sous pression : relie chaque détresse à son geste.
 
 @ r61-dra-w-orient-hemopt
 = Hémoptysie de grande abondance : examen à visée thérapeutique en urgence ? ⇒ Artériographie bronchique
 ~ Il crache {250-400} mL de sang : quel examen peut aussi arrêter le saignement ?
 ~ Hémoptysie massive : comment boucher l’artère en cause ?
 - Radiographie de face / Échographie pleurale
+~ Mucoviscidose, bassine de sang rouge : quel examen traite aussi ?
 
 @ r61-dra-w-orient-orthopnee
 = Dyspnée aiguë, orthopnée, crépitants bilatéraux, turgescence jugulaire : hypothèse ? ⇒ Œdème pulmonaire cardiogénique
@@ -6561,6 +6591,7 @@ x Le poumon se remplit de liquide ⇄ Le poumon se rétracte
 = Radiographie d’un pneumothorax : signes radiologiques de gravité ? ⇒ Déviation médiastinale controlatérale ; Abaissement de la coupole ; Niveau hydro-aérique
 ~ Radio d’un pneumothorax : quels signes font peur ?
 ~ Pneumothorax sous tension : que montre la radio ?
+~ Poumon collabé sur le cliché, patient en sueur : quels signes lire autour ?
 
 @ r61-pnx-v-radio
 = Radiographie d’un pneumothorax : vrai ou faux ? ⇒ Hyperclarté sans trame, liseré viscéral
@@ -6616,6 +6647,7 @@ x Il touche surtout la femme âgée ⇄ Le primaire touche surtout l’homme jeu
 ~ Pneumothorax : à partir de quel décollement est-il grand pour les Britanniques ?
 ~ Mesure au hile : quelle distance définit un grand pneumothorax ?
 - Décollement ≥ 10 cm au hile / Décollement de 3 mm au sommet
+~ Règle posée sur le cliché, entre poumon et paroi : quel seuil britannique ?
 
 @ r61-pnx-w-radio-exp
 = Suspicion de pneumothorax : cliché recommandé ? ⇒ Face en inspiration
@@ -6977,6 +7009,7 @@ x Le tabac n’a pas d’influence ⇄ Le tabac augmente les récidives
 ~ Coiffe des rotateurs rompue : quel signe à la radiographie ?
 ~ Coiffe largement rompue : que montre la radio de l’épaule ?
 - Élargissement de l’espace sous-acromial / Fracture de clavicule
+~ 74 ans, bras tombant, espace sous-acromial pincé : que montre le cliché ?
 
 @ r61-pa-luxation-compl
 = Complications à rechercher dans une luxation de l’épaule ? ⇒ Hypoesthésie du moignon de l’épaule ; Fracture du tubercule majeur ; Rupture de coiffe chez le sujet âgé ; Récidive chez le sujet jeune
@@ -7216,6 +7249,7 @@ x Toute lésion se retire au bloc ⇄ Une lésion dégénérative se traite d’
 ~ Épaule qui fait mal depuis des mois, radio normale : quel examen ensuite ?
 ~ Comment voir les tendons de l’épaule simplement ?
 - Arthrographie / Électromyogramme
+~ Conflit sous-acromial depuis quatre mois, clichés normaux : quelle imagerie simple ?
 
 @ r61-pa-v-ottawa
 = Entorse de cheville, appui possible, aucune douleur osseuse. Radiographie ? ⇒ Non indiquée
@@ -7291,6 +7325,7 @@ x Une radio normale l’exclut ⇄ La radio est souvent normale
 ~ Tendinite de l’épaule : à quoi sert la radio ?
 ~ Épaule très douloureuse : que cherche-t-on sur le cliché ?
 - Voir le cartilage / Mesurer la force
+~ Épaule hyperalgique en une nuit : quelle image explique la crise sur le cliché ?
 
 @ r61-pa-w-tend-sig
 = Triade clinique d’une tendinopathie ? ⇒ Douleur palpation, étirement, contraction contrariée
@@ -7979,6 +8014,7 @@ x On traite sans reprendre au bloc ⇄ Une reprise au bloc est en général néc
 ~ Col du fémur cassé avec tête basculée en varus : comment classer ?
 ~ Garden III : quel type de fracture du col ?
 - Fracture sans déplacement / Tassement vertébral
+~ Travées rompues, tête en varus, contact partiel : comment qualifier cette fracture ?
 
 @ r61-frac-f-eir1
 = Fracture articulaire complexe du radius distal : examen avant chirurgie ? ⇒ Scanner du poignet
@@ -8189,6 +8225,7 @@ x On attend une semaine pour opérer ⇄ On opère si possible dans les 48 heure
 ~ Col du fémur déplacé : comment se place la jambe ?
 ~ Quelle déformation voit-on dans une fracture déplacée du col fémoral ?
 - Flexion du genou à 90° / Pied en varus équin
+~ 85 ans au sol, hanche douloureuse : quelle position du membre au premier coup d’œil ?
 
 @ r61-frac-w-colles
 = Fracture de Pouteau-Colles : sens du déplacement de l’épiphyse radiale ? ⇒ Postérieur
@@ -8831,6 +8868,7 @@ x Un plâtre serré soulage la douleur ⇄ Une douleur sous plâtre fait ouvrir 
 ~ À quel âge se casse-t-on le plus la palette humérale ?
 ~ Cage à poules, coude déformé, main pâle : quel est l’âge habituel ?
 - 6 mois / 12 à 13 ans / Après 20 ans
+~ Chute de trampoline, coude en S : à quel âge cette fracture est-elle fréquente ?
 
 # --- item 365 ---
 
@@ -9024,6 +9062,7 @@ x La peau abîmée se plâtre sans regarder ⇄ La peau est inspectée avant
 ~ Brûlure localisée sous la résine depuis {4-7} jours : que craindre pour la peau ?
 ~ Appui trop fort du plâtre sur un relief : quelle lésion ?
 - Mycose / Eczéma
+~ Plâtre de jambe, odeur et tache au talon : quelle lésion sous-jacente ?
 
 @ r61-plat-w-prev-tvp
 = Plâtre du membre inférieur avec appui interdit chez l’adulte : prévention à discuter ? ⇒ Anticoagulation préventive
@@ -9404,6 +9443,7 @@ x Une source inconnue interdit le traitement ⇄ Un traitement reste possible si
 ~ Quel accident faut-il déclarer comme AES ?
 ~ Sang et soignant : quel contact est à risque ?
 - Sang séché touché avec des gants / Sueur sur la main
+~ Drain qui éclabousse l’œil d’une infirmière : quelle définition s’applique ?
 
 @ r61-aes-w-fdr
 = Matériel exposant au plus fort risque de transmission du VIH ? ⇒ Aiguille creuse intravasculaire
@@ -9445,6 +9485,7 @@ x Une source inconnue interdit le traitement ⇄ Un traitement reste possible si
 ~ Doigt piqué : combien de temps le laisser dans le Dakin ?
 ~ AES : quelle durée de contact avec l’antiseptique ?
 - 1 minute / 2 heures
+~ « Je retire mon doigt du Dakin ? », demande l’interne piqué : combien de temps ?
 
 @ r61-aes-w-src-cons
 = Dépistage VIH de la personne source d’un AES : condition requise ? ⇒ Son consentement
@@ -9602,6 +9643,7 @@ x On attend la sérologie à 3 mois pour agir ⇄ On agit dans les 48 à 72 heur
 ~ Quel premier geste local après une piqûre ?
 ~ Aiguille plantée dans le gant à la relève : quel geste tout de suite ?
 - Serrer un garrot / Appeler le chirurgien / Mettre de l’alcool gel
+~ Interne coupé au bistouri, flacon de Dakin en main : que faire juste avant ?
 
 @ r61-v70-366-16
 = Soignant exposé au VIH traité 28 jours : quand faire le dernier contrôle sérologique ? ⇒ 3 mois après l’exposition
@@ -9712,6 +9754,7 @@ x On attend la sérologie à 3 mois pour agir ⇄ On agit dans les 48 à 72 heur
 ~ Chercher du plomb dans le sang des ouvriers : quel nom ?
 ~ Le salarié urine dans un flacon pour surveiller un solvant : quelle méthode ?
 - Prélèvement surfacique / Audiométrie
+~ Fondeur, plombémie semestrielle : comment appelle-t-on ce type de contrôle ?
 
 @ r61-v70-367-01
 = Valeur limite d’exposition professionnelle : moyenne sur quelle durée ? ⇒ 8 heures

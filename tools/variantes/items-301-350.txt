@@ -3112,6 +3112,7 @@ x Seuls les fumeurs en souffrent ⇄ Un non-fumeur peut en être atteint
 ~ Verre dépoli de 15 mm qui ne disparaît pas : que craindre ?
 ~ Nodule en verre dépoli de 15 mm toujours présent : quelle tumeur ?
 - Cancer à petites cellules / Embolie ancienne
+~ Non-fumeuse, plage dépolie de 15 mm identique à six mois : quel cancer ?
 
 @ r61-kbp-x-dg1
 = Associe chaque situation au moyen de preuve histologique. ⇒ Tumeur centrale : fibroscopie bronchique
@@ -5697,6 +5698,7 @@ x Le curage axillaire est fait d’emblée ⇄ Le curage axillaire n’est pas s
 ~ Masse du sein suspecte visible à l’échographie : comment la prélever ?
 ~ ACR 4 à l’échographie : quel geste pour l’histologie ?
 - Écouvillon du mamelon / Mastectomie
+~ Nodule de 14 mm aux contours flous, bien vu à la sonde : quel prélèvement ?
 
 @ r61-sein-v-depistage-vf
 = Dépistage mammographique organisé : vrai ou faux ? ⇒ 50-74 ans, mammographie tous les 2 ans
@@ -5754,6 +5756,7 @@ x Une tumeur triple négative reçoit du tamoxifène ⇄ Le tamoxifène est inut
 ~ Microcalcifications suspectes sans boule : comment les prélever ?
 ~ Quelle biopsie guidée par mammographie pour des microcalcifications ?
 - Biopsie cutanée / Ponction du ganglion sentinelle
+~ Mammographie : grains de sel groupés, échographie muette : quel prélèvement ?
 
 @ r61-sein-w-biop-vf
 = Prélever une lésion du sein : vrai ou faux ? ⇒ Preuve histologique avant tout traitement
@@ -6204,6 +6207,7 @@ x Le tamoxifène protège de la phlébite ⇄ Le tamoxifène augmente le risque 
 ~ Cancer du sein, ganglion à cortex épais en échographie : que faire ?
 ~ Comment prouver l’atteinte d’un ganglion axillaire suspect ?
 - Radiothérapie immédiate / Tomographie seule / Exérèse des deux aisselles
+~ T2 du sein, ganglion axillaire rond sans hile : quel geste avant la RCP ?
 
 @ r61-v69-312-24
 = Cancer infiltrant du sein : quels marqueurs lire sur la biopsie ? ⇒ Récepteurs hormonaux et HER2
@@ -7853,6 +7857,7 @@ x Un prurit à l’eau l’écarte ⇄ Un prurit à l’eau est évocateur
 ~ Frottis de LLC : que voit-on ?
 ~ LLC au microscope : quelles cellules ?
 - Cellules de Sézary / Cellules de Reed-Sternberg
+~ 72 ans, 40 G/L de lymphocytes, noyaux éclatés sur la lame : quel aspect ?
 
 @ r61-llcx-w-clin
 = LLC : circonstance de découverte la plus fréquente ? ⇒ Hémogramme systématique
@@ -8597,6 +8602,7 @@ x Le VIH ne se teste pas ⇄ Le VIH se teste
 ~ Myélome et VS normale : quel type ?
 ~ Quel myélome fait peu monter la VS ?
 - À IgD et IgM / Sans plasmocyte
+~ Plasmocytose à 40 %, VS à 12, protéinurie massive : quel myélome ?
 
 @ r61-mye-q-dec2
 = Myélome : type d’anémie habituel ? ⇒ Normocytaire arégénérative
@@ -8652,6 +8658,7 @@ x Le VIH ne se teste pas ⇄ Le VIH se teste
 ~ Myélome : quelle plainte mène au diagnostic ?
 ~ De quoi se plaint d’abord un patient atteint de myélome ?
 - Toux / Diarrhée
+~ Interrogatoire de cent myélomes au diagnostic : quelle plainte domine ?
 
 @ r61-mye-w-exam
 = Pic monoclonal à l’électrophorèse : examen qui le type ? ⇒ Immunofixation
@@ -9283,6 +9290,7 @@ x Les AINS sont permis au 3e trimestre ⇄ Les AINS sont interdits dès 24 SA
 ~ Quelle lettre porte la recommandation la mieux fondée ?
 ~ Recommandation appuyée sur une méta-analyse d’essais : quel grade ?
 - C / E / F
+~ Encadré de la HAS, essais randomisés concordants de forte puissance : quel grade ?
 
 # --- item 324 ---
 
@@ -9533,6 +9541,7 @@ x L’alcool est son champ principal ⇄ Les substances psychoactives, hors alco
 ~ Entrée à l’hôpital : comment éviter d’oublier un traitement du domicile ?
 ~ Quel travail croise ordonnances, pharmacie et dire du patient ?
 - Éducation thérapeutique / Dosage plasmatique
+~ Entrée en gériatrie, douze boîtes dans un sac : quelle démarche commencer ?
 
 @ r61-iatr-w-addv
 = Structure régionale d’addictovigilance ? ⇒ CEIP-A
@@ -9552,6 +9561,7 @@ x L’alcool est son champ principal ⇄ Les substances psychoactives, hors alco
 ~ Avant toute injection : quels cinq points vérifier ?
 ~ Que veulent dire les « 5 B » de l’infirmière ?
 - Service, étage, chambre, lit, médecin / Nom, âge, sexe, poids, taille
+~ Infirmière au lit, seringue à la main : que vérifie la règle des 5 B ?
 
 @ r61-iatr-w-decl
 = Déclaration d’un effet indésirable : condition sur la certitude du lien ? ⇒ Simple suspicion suffit
@@ -9613,6 +9623,7 @@ x L’alcool est son champ principal ⇄ Les substances psychoactives, hors alco
 ~ Quel terme désigne les événements graves toujours évitables ?
 ~ Vincristine injectée par voie intrathécale : dans quelle catégorie la classer ?
 - Effet paradoxal / Effet indésirable rare / Interaction
+~ Compresse oubliée, mauvais côté opéré : quelle catégorie d’événements ?
 
 @ r61-v70-325-06
 = Pacemaker défectueux : quelle action sur l’appareil retiré ? ⇒ Le conserver pour expertise
@@ -9633,6 +9644,7 @@ x L’alcool est son champ principal ⇄ Les substances psychoactives, hors alco
 ~ De combien se trompe-t-on classiquement en dilution pédiatrique ?
 ~ Nourrisson de 4 kg, morphine préparée d’une ampoule adulte : quelle erreur craindre ?
 - Facteur 2 / Facteur 1 000 000 / Facteur 1,2
+~ « 0,5 mg », lu 5 mg pour un bébé : quel type d’erreur ?
 
 @ r61-v70-325-09
 = Quel critère rend un effet indésirable « grave » ? ⇒ Hospitalisation
@@ -9711,6 +9723,7 @@ x L’alcool est son champ principal ⇄ Les substances psychoactives, hors alco
 ~ Quel organisme régional traite les accidents médicaux ?
 ~ Dossier d’accident médical à déposer sans procès : quelle commission ?
 - CNIL / CADA / MDPH
+~ Aléa thérapeutique, 40 % de séquelles, pas envie de tribunal : qui saisir ?
 
 # --- item 326 ---
 
@@ -11270,6 +11283,7 @@ x Elles soignent la dépression ⇄ Elles ne traitent pas la dépression
 = Associe chaque antiagrégant à son mécanisme. ⇒ Aspirine : COX-1 ; clopidogrel : P2Y12
 ~ Antiagrégants : qui bloque quoi ?
 ~ Relie chaque antiagrégant à sa cible.
+~ COX-1 ou P2Y12 : relie chaque comprimé à la cible qu’il touche.
 
 @ r61-med-v-ae-grossesse
 = Antiépileptique contre-indiqué chez la femme en âge de procréer, sauf exception ? ⇒ Valproate
@@ -11282,6 +11296,7 @@ x Elles soignent la dépression ⇄ Elles ne traitent pas la dépression
 = Surveillance d’un antipsychotique de 2e génération ? ⇒ Poids ; Glycémie à jeun ; Bilan lipidique ; ECG
 ~ Olanzapine au long cours : que contrôler ?
 ~ Suivi d’un patient sous antipsychotique récent : quelles mesures et analyses ?
+~ Rispéridone depuis trois mois, patient en surpoids : que contrôler ce jour ?
 
 @ r61-med-v-bb-ei
 = Effets indésirables des bêtabloquants ? ⇒ Bradycardie ; Bronchospasme ; Masquage d’une hypoglycémie
@@ -11340,6 +11355,7 @@ x Il diminue l’inflammation d’une articulation ⇄ Il n’a pas d’effet an
 ~ Stent posé pour infarctus : combien de temps deux antiagrégants ?
 ~ Aspirine et ticagrélor après un infarctus : jusqu’à quand ?
 - À vie / 1 semaine
+~ STEMI stenté en mars, faible risque hémorragique : quelle durée pour deux antiagrégants ?
 
 @ r61-med-w-ae-lamo
 = Antiépileptique exposant à un syndrome de Lyell si l’augmentation de dose est rapide ? ⇒ Lamotrigine
@@ -11389,12 +11405,14 @@ x La dose se prend le soir ⇄ La dose se prend le matin
 ~ Femme âgée confuse sous indapamide : quelle anomalie chercher ?
 ~ Quel trouble ionique grave un thiazidique donne-t-il au sujet âgé ?
 - Hypernatrémie / Hyperphosphatémie
+~ 84 ans, hydrochlorothiazide débuté en mai, chute et nausées : quel trouble ionique ?
 
 @ r61-med-w-icc-assoc
 = Association à éviter avec le vérapamil ? ⇒ Bêtabloquant
 ~ Avec quel autre médicament du cœur ne pas associer le vérapamil ?
 ~ Risque de bloc sous vérapamil : quelle classe ne pas ajouter ?
 - Aspirine / IEC
+~ Fibrillation atriale sous vérapamil, on veut ralentir davantage : quelle classe s’interdire ?
 
 @ r61-med-w-iec-toux
 = Toux sèche persistante sous IEC : relais possible ? ⇒ ARA2
@@ -11711,24 +11729,28 @@ x Le sport augmente le besoin d’insuline ⇄ Le sport diminue le besoin d’in
 ~ Quel organe des sens le furosémide peut-il léser ?
 ~ Insuffisant rénal, 250 mg de furosémide en bolus, acouphènes : quelle toxicité ?
 - Pulmonaire / Médullaire / Surrénalienne
+~ Furosémide poussé en deux minutes, « ça siffle » : quel type de toxicité ?
 
 @ r61-v70-330-27
 = Gynécomastie sous diurétique : lequel ? ⇒ Spironolactone
 ~ Quel diurétique fait gonfler les seins chez l’homme ?
 ~ Cirrhotique traité pour ascite, seins douloureux : quel diurétique ?
 - Bumétanide / Furosémide / Amiloride
+~ Insuffisant cardiaque, mamelons sensibles, K+ à 5,4 : quel diurétique ?
 
 @ r61-v70-330-28
 = Gencives épaissies sous amlodipine : quel nom ? ⇒ Hyperplasie gingivale
 ~ Quel effet buccal partagent amlodipine, phénytoïne et ciclosporine ?
 ~ Hypertendu dont les gencives recouvrent les dents : quel effet du traitement ?
 - Lichen buccal / Stomatite / Candidose
+~ Dentiste devant des gencives en bourrelets, amlodipine depuis un an : quel effet ?
 
 @ r61-v70-330-29
 = Clopidogrel : combien de jours l’arrêter avant une chirurgie hémorragique ? ⇒ 5 jours
 ~ Quel délai d’arrêt du clopidogrel avant une opération ?
 ~ Prothèse de hanche prévue sous clopidogrel : quand l’interrompre ?
 - 1 jour / 6 heures / 2 mois
+~ Résection de prostate prévue le 20, stent de 2015 : combien de jours sans clopidogrel ?
 
 @ r61-v70-330-30
 = Vertiges et décharges électriques après arrêt brutal de paroxétine : quel syndrome ? ⇒ Syndrome de discontinuation
@@ -11741,6 +11763,7 @@ x Le sport augmente le besoin d’insuline ⇄ Le sport diminue le besoin d’in
 ~ Quel paramètre électrique s’allonge sous halopéridol ?
 ~ Halopéridol et méthadone associés : quelle mesure sur l’ECG ?
 - Durée du QRS seule / Amplitude de l’onde P / Axe
+~ Hypokaliémie et amisulpride : quelle mesure lire sur le tracé ?
 
 @ r61-v70-330-32
 = Pioglitazone : pourquoi a-t-elle été suspendue en France ? ⇒ Cancer de la vessie
@@ -11806,6 +11829,7 @@ x Le sport augmente le besoin d’insuline ⇄ Le sport diminue le besoin d’in
 ~ Quelle molécule antipsychotique expose le plus au syndrome métabolique ?
 ~ 18 kg pris en un an, triglycérides en hausse, schizophrénie : quel médicament ?
 - Cariprazine / Lurasidone / Sulpiride
+~ Jeune homme très mince à traiter, craint de grossir : quelle molécule éviter d’abord ?
 
 @ r61-v70-330-42
 = Topiramate : quelle complication urinaire ? ⇒ Calculs
@@ -12689,6 +12713,7 @@ x On masse avec les deux mains chez le nourrisson ⇄ On masse avec les doigts o
 ~ Quel est le nombre annuel de morts subites hors hôpital ?
 ~ Formation aux gestes qui sauvent : quel chiffre national annoncer ?
 - ≈ 500 / ≈ 400 000 / ≈ 15 000
+~ Affiche pour un défibrillateur en mairie : combien de victimes d’arrêt par an ?
 
 @ r61-v70-331-42
 = Au-delà de quel no-flow le pronostic devient-il très sombre ? ⇒ 10 minutes
@@ -13150,12 +13175,14 @@ x Une diurèse normale est la règle ⇄ Une oligurie est fréquente
 ~ Quelle urgence diabétique donne un choc hypovolémique ?
 ~ 17 ans, pli cutané, tension à 75/40, respiration de Kussmaul : quelle cause ?
 - Insuffisance surrénale / Sepsis / Pancréatite
+~ Perte de poids, vomissements, collapsus, cétones à 6 mmol/L : quelle cause de choc ?
 
 @ r61-v70-332-16
 = Choc avec mélanodermie et hyponatrémie : quelle glande ? ⇒ Surrénale
 ~ Quel organe endocrine défaille dans ce choc ?
 ~ Bronzée, corticoïdes arrêtés, 70/40, natrémie à 121 : quelle glande ?
 - Hypophyse postérieure / Ovaire / Thymus
+~ Prednisone arrêtée net il y a trois jours, collapsus, K+ à 5,8 : quelle glande ?
 
 @ r61-v70-332-17
 = Choc cardiogénique avec PAM à 50 : quel vasopresseur ? ⇒ Noradrénaline
@@ -14258,6 +14285,7 @@ x On assoit le blessé pour l’examiner ⇄ On garde le blessé allongé, tête
 ~ Nez cassé : faut-il une radiographie ?
 ~ Suspicion de fracture du nez : que vaut la radio ?
 - Obligatoire dans l’heure / Remplacée par l’IRM
+~ « Mon fils a le nez de travers, vous lui faites une radio ? » : que répondre ?
 
 @ r61-tf-g3-hrb1
 = Hématome rétrobulbaire compressif : geste urgent ? ⇒ Canthotomie-cantholyse latérale
@@ -14384,6 +14412,7 @@ x La dent remise tient seule ⇄ Une contention la maintient quelques jours
 = Associe chaque fracture de Le Fort à son trait. ⇒ Le Fort I : horizontale basse ; II : pyramidale ; III : disjonction craniofaciale
 ~ Le Fort I, II, III : où passe la fracture ?
 ~ Relie chaque Le Fort à sa ligne.
+~ Trois traits du massif facial sur un schéma : nomme chaque fracture de Le Fort.
 
 @ r61-tf-m3-exa1
 = Associer chaque signe d’un traumatisme facial à sa lésion ⇒ Appariement
@@ -14492,6 +14521,7 @@ x Tout enfant a un scanner ⇄ Le scanner se réserve aux enfants à risque
 ~ Il voit double de haut en bas après un coup de poing : quelle image ?
 ~ Fracture de l’orbite suspectée : quel examen demander ?
 - Angiographie rétinienne / Panoramique dentaire
+~ Balle de squash, œil enfoncé, joue endormie : quelle imagerie ?
 
 @ r61-tf-plancher
 = Diplopie, limitation de l’élévation du regard et hypoesthésie sous-orbitaire après un coup de poing ? ⇒ Fracture du plancher de l’orbite
@@ -14666,6 +14696,7 @@ x Un trouble de l’articulé dentaire est banal ⇄ Un trouble de l’articulé
 ~ Choc sur l’œil et vision double : que sais-tu ?
 ~ Plancher de l’orbite : tri du vrai et du faux.
 + Un muscle incarcéré chez l’enfant est une urgence ⇄ Un muscle incarcéré chez l’enfant peut attendre
+~ Enfant, œil bloqué vers le haut après un coup : démêle le vrai du faux.
 
 @ r61-tf-v-plancher-vf
 = Signes d’une fracture du plancher orbitaire : vrai ou faux ? ⇒ Diplopie, élévation limitée, hypoesthésie V2
@@ -14776,6 +14807,7 @@ x L’adulte est le plus touché ⇄ L’enfant est le plus touché
 ~ Nez cassé : que faut-il inciser sans attendre ?
 ~ Choc nasal, deux narines bouchées par une tuméfaction molle : quelle urgence ?
 - Croûtes nasales / Fracture dentaire
+~ Rugbyman, nez obstrué et douloureux, fièvre le lendemain : quelle complication ?
 
 @ r61-tf-w-plaie-morsure
 = Morsure de chien au visage : antibiothérapie de choix ? ⇒ Amoxicilline-acide clavulanique
@@ -14788,6 +14820,7 @@ x L’adulte est le plus touché ⇄ L’enfant est le plus touché
 ~ Plancher de l’orbite cassé : quelle image dit que le muscle est coincé ?
 ~ Scanner de l’orbite : quel muscle descend dans le sinus ?
 - Muscle droit supérieur épaissi / Nerf optique allongé
+~ Coupe coronale, « goutte » pendante dans le sinus maxillaire : que contient-elle ?
 
 @ r61-tf-w-plancher-signes
 = Signes d’une fracture du plancher de l’orbite ? ⇒ Diplopie verticale ; Énophtalmie ; Hypoesthésie sous-orbitaire
@@ -15285,6 +15318,7 @@ x La vision est perdue d’emblée ⇄ La vision est en général conservée
 ~ Quel danger respiratoire prime devant un fracas de la face ?
 ~ Face écrasée, sang plein la bouche, voix étouffée : quel danger ?
 - Tétanos / Paralysie faciale / Trouble de l’odorat
+~ Mandibule brisée en deux endroits, langue qui bascule en arrière : quel danger ?
 
 @ r61-v70-335-39
 = Fracture du rocher : quelle technique de scanner demander ? ⇒ Coupes fines osseuses
@@ -15305,12 +15339,14 @@ x La vision est perdue d’emblée ⇄ La vision est en général conservée
 ~ Quelle fonction sensorielle tester en premier après un choc sur l’œil ?
 ~ Œil fermé par l’œdème : que tester en écartant les paupières ?
 - Toucher labial / Équilibre / Vibration
+~ Bouchon de champagne dans l’œil : que mesurer avant toute imagerie ?
 
 @ r61-v70-335-42
 = Trauma nasal : par quel examen explorer la cloison ? ⇒ Rhinoscopie antérieure
 ~ Quel examen dépiste un hématome septal après un coup sur le nez ?
 ~ Nez dévié, narine obstruée après un match : quel examen réaliser ?
 - Otoscopie / Lampe à fente / Transillumination
+~ Coup de coude sur le nez, narine bouchée : comment regarder la cloison ?
 
 @ r61-v70-335-43
 = Fracture du nez, liquide clair d’une narine : quelle origine ? ⇒ Brèche ostéoméningée
@@ -15578,6 +15614,7 @@ x La vision est perdue d’emblée ⇄ La vision est en général conservée
 ~ Coma sans explication : quelle image ?
 ~ Patient inconscient sans cause retrouvée : quel examen du cerveau ?
 - Doppler des carotides / Scintigraphie cérébrale
+~ Glasgow 6, glycémie normale, pas de témoin : quelle imagerie d’emblée ?
 
 @ r61-coma-w-hypo-sign
 = Hypoglycémie : signe adrénergique ? ⇒ Sueurs
@@ -15674,6 +15711,7 @@ x Une bouche intacte exclut une brûlure de l’œsophage ⇄ Une bouche intacte
 = Plusieurs victimes simultanées avec les mêmes signes : quel événement suspecter ? ⇒ Événement chimique
 ~ Dix personnes prises du même malaise en même temps : que craindre ?
 ~ Métro évacué, yeux qui piquent chez tous : quel type d’événement ?
+~ Bureau de poste, dix agents qui larmoient ensemble : quel accident envisager ?
 
 @ r61-co-diag
 = Céphalées et nausées chez plusieurs personnes d’un logement chauffé : quel diagnostic ? ⇒ Intoxication au monoxyde de carbone
@@ -15744,6 +15782,7 @@ x Une bouche intacte exclut une brûlure de l’œsophage ⇄ Une bouche intacte
 = Intoxication au CO : quelles situations font discuter l’oxygénothérapie hyperbare ? ⇒ Grossesse ; Perte de connaissance initiale ; Signes neurologiques
 ~ CO : à qui proposer le caisson ?
 ~ Quels critères font penser à l’oxygène hyperbare dans l’intoxication au CO ?
+~ HbCO à 28 %, chauffe-eau en cause : quels éléments font appeler le caisson ?
 
 @ r61-ihc
 = Complication grave d’une intoxication au paracétamol non traitée ? ⇒ Insuffisance hépatique
@@ -16305,6 +16344,7 @@ x Un café fort accélère l’élimination ⇄ Rien n’accélère l’élimina
 ~ Pupilles serrées, bave et muscles qui tressautent chez plusieurs personnes : quel toxique ?
 ~ Quel agent bloque l’acétylcholinestérase et provoque myosis et bronchorrhée ?
 - Atropine / Méthanol
+~ Trois ouvriers agricoles en sueur, pupilles en tête d’épingle : quel toxique ?
 
 @ r61-tox-v2-chim-protect
 = Événement chimique de grande ampleur : vrai ou faux ? ⇒ Protection des secours avant les soins
@@ -16318,6 +16358,7 @@ x La douche précède le déshabillage ⇄ Le déshabillage précède la douche
 = Indices faisant suspecter un événement chimique de grande ampleur ? ⇒ Plusieurs victimes simultanées ; Secouristes atteints à leur tour ; Mêmes signes chez les victimes
 ~ Qu’est-ce qui fait penser à une attaque chimique ?
 ~ Urgences : quels indices orientent vers un accident chimique collectif ?
+~ Appels groupés au SAMU depuis un même hall : quels indices de toxique ?
 
 @ r61-tox-v2-chim-zones
 = Associe chaque zone d’un événement chimique à sa fonction. ⇒ Exclusion : danger ; contrôlée : décontamination ; soutien : soins
@@ -16394,6 +16435,7 @@ x On fait vomir à la maison ⇄ On ne fait pas vomir
 ~ Alcoolémie qui baisse mais coma qui dure : quel examen ?
 ~ Ivresse et inconscience prolongée : comment chercher un hématome ?
 - Doppler cervical / Ponction lombaire première
+~ Ivre, bosse au front, 0,5 g/L ce matin mais toujours inconscient : quel examen ?
 
 @ r61-tox-w-anticho
 = Agitation, mydriase, peau sèche et chaude, rétention urinaire : toxidrome ? ⇒ Anticholinergique
@@ -16418,6 +16460,7 @@ x On fait vomir à la maison ⇄ On ne fait pas vomir
 ~ Intoxication au sarin avec cœur lent et bronches noyées : quel antidote ?
 ~ Quel médicament bloque les effets muscariniques d’un pesticide organophosphoré ?
 - Physostigmine / Adrénaline inhalée
+~ Insecticide avalé, 38 battements par minute, bronches encombrées : quel antidote ?
 
 @ r61-tox-w-chim-signes
 = Plusieurs personnes d’un métro : larmoiement, toux, gêne respiratoire simultanés. Hypothèse ? ⇒ Événement chimique
@@ -16430,6 +16473,7 @@ x On fait vomir à la maison ⇄ On ne fait pas vomir
 ~ Enceinte et intoxiquée au CO : quel traitement ?
 ~ Protéger le fœtus du CO : comment donner l’oxygène ?
 - Oxygène nasal 1 heure / Exsanguino-transfusion
+~ 22 SA, chaudière défectueuse, HbCO à 12 %, sans symptôme : quel traitement ?
 
 @ r61-tox-w-cocaine
 = Douleur thoracique chez un jeune après prise de cocaïne : diagnostic à éliminer en priorité ? ⇒ Syndrome coronarien aigu
@@ -17306,6 +17350,7 @@ x Parler du suicide donne l’idée ⇄ Parler du suicide ne donne pas l’idée
 ~ Combien de temps garder l’adolescent pour l’évaluer ?
 ~ 14 ans, 2,3 g/L, réveillé à 7 h : combien de temps le garder ?
 - 2 heures / 15 jours / 1 mois
+~ Lycéenne de 15 ans ivre morte, père pressé de la reprendre : quelle durée de séjour ?
 
 @ r61-v70-337-88
 = Quel domaine de la maison expose le plus aux ingestions accidentelles ? ⇒ Cuisine
@@ -19266,6 +19311,7 @@ x L’aspirine est inutile après un AIT ⇄ Un antiagrégant est débuté aprè
 ~ Alteplase : quel danger pèse face au bénéfice ?
 ~ Pourquoi hésiter avant une thrombolyse du cerveau ?
 - Fièvre / Hypertension oculaire
+~ « Quel est le danger de cette perfusion ? », AVC à deux heures : que dire ?
 
 @ r61-avc-w-bilan-ecg
 = Infarctus cérébral sans cause évidente : examen pour dépister une FA paroxystique ? ⇒ Holter ECG prolongé
@@ -23529,12 +23575,14 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 ~ Crise fébrile : combien d’enfants recommencent ?
 ~ Quelle chance qu’une crise fébrile simple se répète ?
 - ≈ 5 % / ≈ 60 %
+~ « Va-t-il refaire une crise à la prochaine fièvre ? » : quel risque annoncer ?
 
 @ r61-conv-w-tab
 = Syndrome de West : aspect EEG caractéristique ? ⇒ Hypsarythmie
 ~ Spasmes du nourrisson : quel tracé anarchique montre l’EEG ?
 ~ Quel nom porte l’EEG chaotique du syndrome de West ?
 - Tracé en suppression permanente / Ondes lentes frontales
+~ 6 mois, flexions en salves, ne sourit plus : quel tracé attendre ?
 
 @ r61-conv-w-ttt
 = Crise convulsive de l’enfant > 5 minutes à domicile : traitement ? ⇒ Midazolam buccal
@@ -23625,6 +23673,7 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 ~ Spasmes et taches blanches sur la peau : quelle maladie génétique ?
 ~ Taches achromiques visibles à la lampe de Wood chez un nourrisson qui convulse : cause ?
 - Trisomie 21 / Syndrome de l’X fragile
+~ Spasmes en salves, trois taches en feuille de sorbier : quelle maladie ?
 
 @ r61-conv-y-we3
 = Nourrisson de {4-8} mois, salves de flexions brèves au réveil : examen en urgence ? ⇒ EEG
@@ -23949,12 +23998,14 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 ~ Rétention aiguë d’urine : que se passe-t-il ?
 ~ Envie violente d’uriner mais rien ne sort : quelle définition ?
 - Brûlures à la miction / Urines rares dans l’insuffisance rénale
+~ 70 ans, plié en deux, aucune goutte depuis minuit : que définit ce tableau ?
 
 @ r61-rau-w-grav
 = RAU : élément de gravité ? ⇒ Fièvre
 ~ Rétention d’urine : lequel de ces signes alarme ?
 ~ RAU : quel signe fait craindre une prostatite ?
 - Matité sus-pubienne / Jet faible ancien
+~ Prostatique bloqué depuis ce matin, il grelotte : quel élément change l’urgence ?
 
 @ r61-rau-w-img
 = RAU avec insuffisance rénale : imagerie de première intention ? ⇒ Échographie de l’appareil urinaire
@@ -24007,6 +24058,7 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 ~ À partir de quel contenu vésical confirme-t-on une rétention ?
 ~ Opéré du genou, n’urine plus, appareil au lit : quel seuil retenir ?
 - Plus de 20 mL / Plus de 5 litres / Plus de 150 mL
+~ Bladder-scan à 650 mL, patient agité et muet : quel seuil est dépassé ?
 
 @ r61-v70-347-06
 = Vidange rapide d’un gros globe : quel risque prévenir par la surveillance ? ⇒ Syndrome de levée d’obstacle
@@ -24026,6 +24078,7 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 ~ Quel volume évacuer avant une pause ?
 ~ Globe de 1 400 mL, sonde posée : quand clamper une première fois ?
 - ≈ 10 mL / ≈ 3 L / ≈ 200 mL
+~ Poche de recueil qui se remplit vite, globe énorme : à quelle quantité s’arrêter ?
 
 # --- item 348 ---
 
@@ -24532,6 +24585,7 @@ x La récupération demande des mois ⇄ La récupération est rapide après rem
 ~ Après la levée d’un obstacle urinaire : que craindre ?
 ~ Il urine {5-9} litres par jour après la sonde : quel danger ?
 - Protéinurie massive / Hypertension maligne
+~ Sonde posée hier, 6 L dans la poche, PA qui baisse : que craindre ?
 
 @ r61-ira-w-med-aminos
 = Antibiotique néphrotoxique par toxicité tubulaire directe ? ⇒ Aminoside
@@ -24550,6 +24604,7 @@ x La récupération demande des mois ⇄ La récupération est rapide après rem
 ~ Prostate et vessie pleine, il ne peut uriner : quel geste ?
 ~ Rétention aiguë douloureuse, prostate volumineuse : que faire ?
 - Alphabloquant et attente / Prostatectomie en urgence
+~ 78 ans, globe douloureux, sans fièvre ni sténose connue : quel geste soulage ?
 
 @ r61-ira-w-suivi-kdigo
 = Après une IRA, délai de contrôle de la fonction rénale recommandé ? ⇒ 3 mois
@@ -24882,6 +24937,7 @@ x L’iode est formellement interdit ⇄ L’iode reste possible si l’examen e
 ~ Entre quels organes une double J fait-elle passer l’urine ?
 ~ Anurie obstructive drainée sans poche externe : quels organes relie la sonde ?
 - L’uretère et le côlon / La vessie et le vagin / L’uretère et la peau
+~ « Où est mon tuyau interne ? », après une colique fébrile : que relie-t-il ?
 
 @ r61-v70-348-34
 = Après une insuffisance rénale aiguë : quelle classe antalgique éviter ? ⇒ AINS
@@ -25248,6 +25304,7 @@ x On attend 48 heures sous antibiotique ⇄ On opère sans attendre
 ~ Abcès : que sent-on sous les doigts quand le pus est là ?
 ~ Abcès mûr : quel signe à la palpation ?
 - Induration ligneuse / Battement artériel
+~ Tuméfaction rouge qui « ondule » entre deux doigts : quel signe ?
 
 @ r61-pmol-w-compl
 = Complication d’un panaris mal traité ? ⇒ Ostéite de la phalange
@@ -34865,6 +34922,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Que permet un rapport sFlt-1/PlGF inférieur à 38 ?
 ~ Céphalées à 30 SA, tension à 142/88, rapport à 18 : que conclure ?
 - HELLP débutant / Retard de croissance / Rupture des membranes
+~ sFlt-1/PlGF à 31, HTA isolée à 32 SA : que conclure pour sept jours ?
 
 @ r61-v71-344-07
 = Tension à 170 à 33 SA, protéinurie : quel enregistrement du bébé tout de suite ? ⇒ Rythme cardiaque fœtal
@@ -35690,6 +35748,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quelle imagerie de l’os temporal après un traumatisme avec otorragie ?
 ~ Chute d’échelle, sang dans l’oreille, visage asymétrique : quelle imagerie ?
 - Échographie / Scintigraphie / Tympanométrie
+~ Hémotympan et surdité brutale après un choc latéral : quelle imagerie demander ?
 
 @ r61-v71-307-01
 = Quel aspect radiologique rassure devant une tumeur osseuse ? ⇒ Liseré de condensation
