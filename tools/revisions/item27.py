@@ -1417,3 +1417,10 @@ C(Carte("v71-027-24", "027-46", "prises-en-charge", "Une dose infime", "unique",
     "Attitude",
     "Le risque malformatif n’apparaît qu’au-delà de 100 mGy.",
     ("ASN-IRSN · Grossesse et rayonnements ionisants, CIPR 84", "https://www.irsn.fr"), saisie=unique("+La faire si utile", "La refuser", "Attendre l’accouchement", "La remplacer par un scanner")))
+C(Carte("v71-027-25", "027-41", "sante-publique", "Un temps pour parler", "unique", 7,
+    "Entretien obligatoire avec une sage-femme : à quel moment de la grossesse ?",
+    ["Au 4e mois"],
+    ["Besoins du couple", "Vulnérabilités repérées"],
+    "Moment",
+    "Il est distinct des sept consultations prénatales.",
+    ("HAS · Suivi et orientation des femmes enceintes en fonction des situations à risque identifiées (2016)", "https://www.has-sante.fr"), saisie=unique("+Au 4e mois", "Au 6e mois", "Au 7e mois", "Au 9e mois")))

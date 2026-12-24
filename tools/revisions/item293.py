@@ -626,3 +626,10 @@ C(Carte("v71-293-22", "293-03", "seuils", "La pièce attend sur la paillasse", "
     "Durée",
     "Un délai long fausse l’étude des récepteurs hormonaux.",
     ("Collège français des pathologistes (CoPath) · Référentiel d’anatomie et cytologie pathologiques, item 293", "https://www.sfpathol.org"), saisie=unique("+< 1 h idéalement", "< 24 h au maximum", "< 1 semaine en général", "< 12 h le plus souvent")))
+C(Carte("v71-293-23", "293-03", "sante-publique", "Ce que l’anatomopathologiste doit lire", "unique", 6,
+    "Bon d’anatomopathologie : quelle rubrique guide l’interprétation ?",
+    ["Renseignements cliniques et hypothèse"],
+    ["Siège du prélèvement", "Date et heure"],
+    "Rubrique",
+    "Un antécédent de cancer doit toujours y figurer.",
+    ("Collège français des pathologistes (CoPath) · Référentiel d’anatomie et cytologie pathologiques, item 293", "https://www.sfpathol.org"), saisie=unique("+Renseignements cliniques et hypothèse", "Adresse et profession du patient", "Tarif et code de l’acte", "Marque et taille de l’aiguille")))

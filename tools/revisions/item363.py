@@ -1020,3 +1020,10 @@ C(Carte("v71-363-30", "363-20", "medicaments", "Un poignet qui glisse en avant",
     "Montage",
     "Le plâtre seul laisserait la luxation se reproduire.",
     ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 363", "https://www.sofcot.fr"), saisie=unique("+Plaque antérieure", "Broches de Kapandji", "Clou centromédullaire", "Attelle dorsale")))
+C(Carte("v71-363-31", "363-06", "complications", "Une tête sans artère", "unique", 7,
+    "Col fémoral très déplacé chez un sujet de 45 ans : quel risque à distance ?",
+    ["Ostéonécrose"],
+    ["Artères circonflexes", "IRM si douleur"],
+    "Risque",
+    "D’où une réduction en urgence chez le sujet jeune.",
+    ("SOFCOT · Référentiel de chirurgie orthopédique et traumatologique, item 363", "https://www.sofcot.fr"), saisie=unique("+Ostéonécrose", "Algodystrophie du pied", "Ostéosarcome", "Pseudarthrose du tibia")))

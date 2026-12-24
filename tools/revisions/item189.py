@@ -669,3 +669,10 @@ C(Carte("v71-189-30", "189-07", "mecanismes", "Il avale mais ne tue pas", "uniqu
     "Fonction",
     "Le gène muté est le plus souvent porté par l’X.",
     ("Collège des enseignants d’immunologie (ASSIM) · Immunologie fondamentale et immunopathologie, item 189 Déficit immunitaire", "https://www.assim.refer.org"), saisie=unique("+Explosion oxydative", "Chimiotactisme", "Adhésion", "Dégranulation histaminique")))
+C(Carte("v71-189-31", "189-04", "mecanismes", "Un arrêt en cours de route", "unique", 7,
+    "Gène BTK muté : quelle lignée ne mûrit pas ?",
+    ["Lymphocytes B"],
+    ["Transmission liée à l’X", "Immunoglobulines effondrées"],
+    "Lignée",
+    "Les anticorps maternels protègent les six premiers mois.",
+    ("CEREDIH · Centre de référence des déficits immunitaires héréditaires, signes d’alerte et PNDS déficit immunitaire commun variable", "https://www.ceredih.fr"), saisie=unique("+Lymphocytes B", "Lymphocytes T", "Neutrophiles", "Monocytes")))

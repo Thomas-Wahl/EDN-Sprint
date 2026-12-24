@@ -813,3 +813,17 @@ C(Carte("v71-173-21", "173-08", "complications", "Une peau en papier à cigarett
     "Dermatose",
     "Elle se traite par un mois de doxycycline.",
     ("SPILF 2019 · Recommandations Borréliose de Lyme et autres maladies vectorielles à tiques. Med Mal Infect 2019;49:318-34", "https://doi.org/10.1016/j.medmal.2019.04.381"), saisie=unique("+Acrodermatite chronique atrophiante", "Érythème migrant", "Lymphocytome borrélien", "Dermatite herpétiforme")))
+C(Carte("v71-173-22", "173-06", "seuils", "Le tour du corps le soir", "unique", 7,
+    "Retour de forêt : dans quel délai retirer une tique pour éviter Lyme ?",
+    ["Avant 24 heures"],
+    ["Tire-tique", "Ni éther ni huile"],
+    "Délai",
+    "Le risque existe avant, mais il reste faible.",
+    ("SPILF 2019 · Recommandations Borréliose de Lyme et autres maladies vectorielles à tiques. Med Mal Infect 2019;49:318-34", "https://doi.org/10.1016/j.medmal.2019.04.381"), saisie=unique("+Avant 24 heures", "Avant 7 jours", "Avant 15 jours", "Avant 30 jours")))
+C(Carte("v71-173-23", "173-15", "prises-en-charge", "Rosé sans danger", "unique", 7,
+    "Agneau rosé et grossesse : quelle alternative à la cuisson à cœur ?",
+    ["−20 °C plusieurs jours"],
+    ["Kystes tissulaires", "Séronégative"],
+    "Alternative",
+    "Le réfrigérateur ne tue pas les kystes.",
+    ("ANOFEL · Parasitologie et mycologie médicales, toxoplasmose, échinococcoses, leishmanioses", "https://anofel.net"), saisie=unique("+−20 °C plusieurs jours", "4 °C une semaine", "Vinaigre pendant 24 heures", "Salaison d’une nuit")))

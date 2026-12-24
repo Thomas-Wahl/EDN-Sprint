@@ -402,3 +402,10 @@ C(Carte("v71-014-19", "014-01", "sante-publique", "Un quart chez eux", "unique",
     "Fraction",
     "L’hôpital en compte plus de la moitié.",
     ("Collège des enseignants de sciences humaines et sociales en médecine et santé · Médecine, santé et sciences humaines, item 14 La mort", "https://www.cnem.fr"), saisie=unique("+≈ 1 sur 4", "≈ 1 sur 20", "≈ 1 sur 2", "≈ 3 sur 4")))
+C(Carte("v71-014-20", "014-02", "sante-publique", "Dire sans brusquer", "unique", 6,
+    "Malade face à la mort : comment lui révéler le pronostic ?",
+    ["La vérité, au rythme du patient"],
+    ["Questions ouvertes", "Entretiens répétés"],
+    "Manière",
+    "On part de ce que la personne sait et veut savoir.",
+    ("SFAP · Accompagnement psychologique en fin de vie ; loi n° 2016-87 du 2 février 2016 (Claeys-Leonetti)", "https://www.sfap.org"), saisie=unique("+La vérité, au rythme du patient", "La vérité, en une fois", "Le silence, par compassion", "Le détail, par écrit")))

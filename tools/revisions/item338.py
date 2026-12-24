@@ -1300,3 +1300,10 @@ C(Carte("v71-338-58", "338-10", "medicaments", "Bloquer la bradykinine", "unique
     "Médicament",
     "Le concentré de C1-inhibiteur est l’autre option.",
     ("SFMU-SRLF 2016 · Prise en charge de l’anaphylaxie en médecine d’urgence", "https://www.sfmu.org/upload/consensus/RFE_anaphylaxie_2016.pdf"), saisie=unique("+Icatibant", "Omalizumab", "Ranitidine", "Montélukast")))
+C(Carte("v71-338-59", "338-11", "biologie", "Un pic à calculer", "unique", 12,
+    "Anaphylaxie, tryptase basale à 5 µg/L : au-dessus de quelle valeur le pic est-il significatif ?",
+    ["8 µg/L"],
+    ["Basale × 1,2 + 2", "Prélèvement à 1 ou 2 heures"],
+    "Valeur",
+    "La basale se dose plus de 24 h après l’épisode.",
+    ("SFMU-SRLF 2016 · Prise en charge de l’anaphylaxie en médecine d’urgence", "https://www.sfmu.org/upload/consensus/RFE_anaphylaxie_2016.pdf"), saisie=unique("+8 µg/L", "5,5 µg/L", "15 µg/L", "24 µg/L")))

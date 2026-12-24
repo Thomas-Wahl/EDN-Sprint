@@ -1355,3 +1355,17 @@ C(Carte("v71-355-58", "355-16", "maladies", "Un petit saignement sans douleur", 
     "Lésion",
     "On le résèque par endoscopie.",
     ("Collège national des pédiatres universitaires · Référentiel de pédiatrie", "https://www.cnpu.fr"), saisie=unique("+Polype juvénile", "Angiodysplasie", "Diverticule sigmoïdien", "Adénocarcinome")))
+C(Carte("v71-355-59", "355-09", "biologie", "Un chiffre trompeur", "unique", 7,
+    "Hématémèse récente et hémoglobine à 13 : au bout de quel délai s’y fier ?",
+    ["Après plusieurs heures"],
+    ["Hémodilution progressive", "Répéter le dosage"],
+    "Délai",
+    "Le pouls et la tension jugent mieux la perte au début.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 355", "https://www.snfge.org/content/referentiel-cdu-hge"), saisie=unique("+Après plusieurs heures", "Après quelques secondes", "Après deux minutes", "Après plusieurs semaines")))
+C(Carte("v71-355-60", "355-10", "imagerie", "Une fuite qui se voit", "unique", 4,
+    "Hémorragie digestive basse grave : quel examen localise le saignement ?",
+    ["Angioscanner"],
+    ["Fuite de contraste", "Avant l’embolisation"],
+    "Examen",
+    "La vidéocapsule vient si les endoscopies sont normales.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 355", "https://www.snfge.org/content/referentiel-cdu-hge"), saisie=unique("+Angioscanner", "Lavement baryté", "Échographie", "Coloscopie sans préparation d’emblée")))

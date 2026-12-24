@@ -408,3 +408,17 @@ C(Carte("v71-299-16", "299-08", "signes", "De la main vers le bras", "unique", 7
     "Crise",
     "Elle révèle volontiers une lésion corticale.",
     ("Collège des enseignants de neurologie · Référentiel, item 299 Tumeurs intracrâniennes", "https://www.cen-neurologie.fr"), saisie=unique("+Bravais-jacksonienne", "Absence typique", "Myoclonique juvénile", "Temporale interne")))
+C(Carte("v71-299-17", "299-05", "signes", "Un nerf qui s’éteint", "unique", 7,
+    "Schwannome vestibulaire : quel symptôme ouvre l’histoire ?",
+    ["Surdité unilatérale progressive"],
+    ["Acouphène du même côté", "IRM des conduits"],
+    "Symptôme",
+    "Une atteinte bilatérale évoque une neurofibromatose de type 2.",
+    ("Collège des enseignants de neurologie · Référentiel, item 299 Tumeurs intracrâniennes", "https://www.cen-neurologie.fr"), saisie=unique("+Surdité unilatérale progressive", "Surdité bilatérale brusque", "Paralysie faciale brutale", "Vertige rotatoire en crises")))
+C(Carte("v71-299-18", "299-07", "etiologies", "Une métastase rouge", "unique", 7,
+    "Lésions cérébrales hémorragiques multiples : quel cancer de la peau évoquer ?",
+    ["Mélanome"],
+    ["Hypersignal T1 spontané", "Mutation BRAF"],
+    "Cancer",
+    "Rein, thyroïde et choriocarcinome saignent aussi volontiers.",
+    ("Collège des enseignants de neurologie · Référentiel, item 299 Tumeurs intracrâniennes", "https://www.cen-neurologie.fr"), saisie=unique("+Mélanome", "Carcinome basocellulaire", "Carcinome épidermoïde", "Lymphome cutané")))

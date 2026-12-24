@@ -1820,3 +1820,24 @@ C(Carte("v71-226-88", "226-08", "imagerie", "De l’air mais pas de sang", "uniq
     "Image",
     "Une pneumonie donne au contraire un défaut concordant.",
     ("ESC 2019 · Embolie pulmonaire aiguë", "https://doi.org/10.1093/eurheartj/ehz405"), saisie=unique("+Une zone ventilée non perfusée", "Une zone perfusée non ventilée", "Une fixation diffuse", "Une double lacune concordante")))
+C(Carte("v71-226-89", "226-05", "imagerie", "Trop instable pour le scanner", "unique", 6,
+    "Suspicion d’EP chez un patient non transportable : quel examen ?",
+    ["Échocardiographie au lit"],
+    ["Ventricule droit dilaté", "Quelques minutes"],
+    "Examen",
+    "Elle suffit pour décider d’une reperfusion.",
+    ("ESC 2019 · Embolie pulmonaire aiguë", "https://doi.org/10.1093/eurheartj/ehz405"), saisie=unique("+Échocardiographie au lit", "Scintigraphie pulmonaire", "Angiographie pulmonaire", "Épreuve d’effort")))
+C(Carte("v71-226-90", "226-05", "medicaments", "Une heure pour agir", "unique", 6,
+    "EP avec tension à 70 mmHg : comment désobstruer rapidement ?",
+    ["Thrombolyse intraveineuse"],
+    ["Altéplase", "Contre-indications hémorragiques"],
+    "Traitement",
+    "L’embolectomie est l’alternative en cas de contre-indication.",
+    ("ESC 2019 · Embolie pulmonaire aiguë", "https://doi.org/10.1093/eurheartj/ehz405"), saisie=unique("+Thrombolyse intraveineuse", "Filtre cave", "Aspirine intraveineuse", "Anticoagulant oral direct")))
+C(Carte("v71-226-91", "226-05", "mecanismes", "Le ventricule écrasé", "unique", 6,
+    "Septum paradoxal au cours d’une EP : quel ventricule est surchargé ?",
+    ["Le droit"],
+    ["Postcharge brutale", "Paroi fine"],
+    "Ventricule",
+    "Le ventricule opposé, mal rempli, voit son débit chuter.",
+    ("ESC 2019 · Embolie pulmonaire aiguë", "https://doi.org/10.1093/eurheartj/ehz405"), saisie=unique("+Le droit", "Le gauche", "Les deux", "Aucun")))

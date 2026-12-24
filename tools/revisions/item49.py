@@ -914,3 +914,24 @@ C(Carte("v71-049-14", "049-12", "sante-publique", "Surtout des filles", "unique"
     "Rapport filles/garçons",
     "La forme idiopathique est surtout féminine.",
     ("SFEDP · Société française d’endocrinologie et diabétologie pédiatrique, puberté précoce centrale (PNDS 2023)", "https://www.sfedp.org"), saisie=unique("+≈ 10", "≈ 1", "≈ 2", "≈ 100")))
+C(Carte("v71-049-15", "049-11", "etiologies", "Petit et rond", "unique", 6,
+    "Hypothyroïdie, déficit en GH, corticoïdes : quel groupe de retards de croissance ?",
+    ["Cause endocrinienne"],
+    ["Poids conservé", "Âge osseux retardé"],
+    "Groupe",
+    "Une maladie digestive fait d’abord chuter le poids.",
+    ("Collège national des pédiatres universitaires (CNPU) · Pédiatrie, item 49 Puberté normale et pathologique", "https://www.cnpu.fr"), saisie=unique("+Cause endocrinienne", "Cause digestive", "Cause osseuse", "Cause psychologique")))
+C(Carte("v71-049-16", "049-01", "seuils", "Des bourgeons au calendrier", "unique", 4,
+    "Seins apparus à 11 ans : vers quel délai attendre la ménarche ?",
+    ["≈ 2 ans"],
+    ["Stade S2", "Pic de croissance entre les deux"],
+    "Délai",
+    "Plus de quatre ans d’écart doit faire explorer.",
+    ("Collège national des pédiatres universitaires (CNPU) · Pédiatrie, item 49 Puberté normale et pathologique", "https://www.cnpu.fr"), saisie=unique("+≈ 2 ans", "≈ 2 mois", "≈ 6 mois", "≈ 6 ans")))
+C(Carte("v71-049-17", "049-09", "prises-en-charge", "Mettre l’horloge en pause", "unique", 4,
+    "Agoniste de la LHRH chez une fille de six ans : quel bénéfice sur la croissance ?",
+    ["Éviter une petite taille adulte"],
+    ["Âge osseux avancé", "Difficultés psychologiques aussi"],
+    "Bénéfice",
+    "Les cartilages se soudent trop tôt sans traitement.",
+    ("Collège national des pédiatres universitaires (CNPU) · Pédiatrie, item 49 Puberté normale et pathologique", "https://www.cnpu.fr"), saisie=unique("+Éviter une petite taille adulte", "Éviter une grande taille adulte", "Éviter une obésité adulte", "Éviter une scoliose adulte")))

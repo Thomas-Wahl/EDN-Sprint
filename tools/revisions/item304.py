@@ -1163,3 +1163,10 @@ C(Carte("v71-304-53", "304-11", "prises-en-charge", "Une cicatrice au centre", "
     "Suivi",
     "Elle ne dégénère pas et ne saigne guère.",
     ("EASL · Clinical practice guidelines, hepatocellular carcinoma, J Hepatol 2018", "https://doi.org/10.1016/j.jhep.2018.03.019"), saisie=unique("+Aucune surveillance", "IRM tous les 6 mois", "Biopsie annuelle", "AFP trimestrielle")))
+C(Carte("v71-304-54", "304-02", "maladies", "Une étoile au centre", "unique", 7,
+    "Quelle tumeur bénigne du foie ne se surveille ni ne s’opère ?",
+    ["Hyperplasie nodulaire focale"],
+    ["Cicatrice stellaire", "Pilule sans effet net"],
+    "Tumeur",
+    "Une IRM typique suffit, sans biopsie.",
+    ("Collégiale des universitaires en hépato-gastro-entérologie · Référentiel, item 304", "https://www.cdu-hge.fr"), saisie=unique("+Hyperplasie nodulaire focale", "Adénome hépatocellulaire", "Cystadénome biliaire", "Angiomyolipome géant")))

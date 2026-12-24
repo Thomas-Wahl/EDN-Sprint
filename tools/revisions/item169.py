@@ -1203,3 +1203,10 @@ C(Carte("v71-169-56", "169-16", "signes", "Le blanc qui s’en va", "unique", 1,
     "Atteinte",
     "Elle peut révéler un VIH.",
     ("CMIT · E. Pilly, ECN Pilly, item 169", "https://www.infectiologie.com"), saisie=unique("+Une candidose buccale", "Une leucoplasie chevelue", "Un carcinome", "Un psoriasis lingual")))
+C(Carte("v71-169-57", "169-09", "signes", "Des plaques violines", "unique", 7,
+    "Kaposi du sujet âgé d’origine méditerranéenne : où débutent les lésions ?",
+    ["Jambes"],
+    ["Œdème associé", "Évolution lente"],
+    "Siège",
+    "La forme liée au sida touche plutôt la face et les muqueuses.",
+    ("CMIT · E. Pilly, ECN Pilly, item 169", "https://www.infectiologie.com"), saisie=unique("+Jambes", "Visage", "Palais", "Paumes")))

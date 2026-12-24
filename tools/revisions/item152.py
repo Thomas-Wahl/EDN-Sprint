@@ -2580,3 +2580,31 @@ C(Carte("v71-152-120", "152-07", "scores", "Deux flacons, même germe", "unique"
     "Critère",
     "Une seule sérologie Coxiella très élevée suffit.",
     ("CMIT · Pilly étudiant, item 152", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-152-web.pdf"), saisie=unique("+Hémocultures positives à germe typique", "CRP supérieure à 100", "Facteur rhumatoïde", "Hyperleucocytose")))
+C(Carte("v71-152-121", "152-06", "prises-en-charge", "Un groupe intermédiaire", "unique", 7,
+    "Prolapsus mitral et détartrage : quelle antibioprophylaxie ?",
+    ["Aucun antibiotique systématique"],
+    ["Risque modéré", "Hygiène dentaire"],
+    "Attitude",
+    "Seul le groupe A à haut risque reçoit une dose unique.",
+    ("CMIT · Pilly étudiant, item 152", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-152-web.pdf"), saisie=unique("+Aucun antibiotique systématique", "Amoxicilline pendant dix jours", "Pristinamycine trois jours", "Pénicilline retard mensuelle")))
+C(Carte("v71-152-122", "152-06", "sante-publique", "Un cœur ponté", "unique", 7,
+    "Pontage coronaire ancien : quel surrisque d’endocardite ?",
+    ["Négligeable"],
+    ["Aucune prothèse valvulaire", "Pas d’antibiotique préventif"],
+    "Niveau",
+    "La communication interauriculaire isolée est dans le même cas.",
+    ("CMIT · Pilly étudiant, item 152", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-152-web.pdf"), saisie=unique("+Négligeable", "Modéré", "Élevé", "Majeur")))
+C(Carte("v71-152-123", "152-12", "imagerie", "Silencieux mais présents", "unique", 6,
+    "Endocardite sans signe neurologique : que peut-on découvrir, et comment ?",
+    ["Emboles cérébraux à l’IRM cérébrale"],
+    ["Critère mineur", "Microsaignements"],
+    "Découverte",
+    "Ils aident au diagnostic et modifient parfois la date d’opération.",
+    ("ESC 2023 · Endocardite infectieuse", "https://academic.oup.com/eurheartj/article/44/39/3948/7243107"), saisie=unique("+Emboles cérébraux à l’IRM cérébrale", "Thrombus veineux au Doppler", "Abcès hépatique à la coloscopie", "Fibrose pulmonaire au scanner")))
+C(Carte("v71-152-124", "152-14", "prises-en-charge", "Savoir avant de tirer", "unique", 6,
+    "Endocardite sans urgence : pourquoi attendre les hémocultures ?",
+    ["Identifier le germe guide la molécule"],
+    ["Trois paires espacées", "Patient stable"],
+    "Raison",
+    "Un sepsis impose l’antibiotique dès les prélèvements faits.",
+    ("CMIT · Pilly étudiant, item 152", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-152-web.pdf"), saisie=unique("+Identifier le germe guide la molécule", "Laisser baisser la fièvre", "Réduire la taille des végétations", "Éviter une allergie")))

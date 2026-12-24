@@ -613,3 +613,17 @@ C(Carte("v71-031-13", "031-15", "seuils", "Avant de quitter la maternité", "uni
     "Délai",
     "Une injection plus tardive garde un intérêt jusqu’à 30 jours.",
     ("CNGOF · Gynécologie obstétrique, référentiel du Collège, item 31 Accouchement, délivrance et suites de couches ; RPC prévention de la protraction du travail (2020)", "https://www.cngof.fr"), saisie=unique("+72 heures", "6 heures", "7 jours", "28 jours")))
+C(Carte("v71-031-14", "031-08", "seuils", "Quand le col s’ouvre plus vite", "unique", 7,
+    "À partir de quelle ouverture du col la dilatation s’accélère-t-elle ?",
+    ["5 à 6 cm"],
+    ["Phase de latence terminée", "Partogramme"],
+    "Ouverture",
+    "Avant ce stade, une progression lente est normale.",
+    ("CNGOF · Gynécologie obstétrique, référentiel du Collège, item 31 Accouchement, délivrance et suites de couches ; RPC prévention de la protraction du travail (2020)", "https://www.cngof.fr"), saisie=unique("+5 à 6 cm", "1 à 2 cm", "3 à 4 cm", "8 à 9 cm")))
+C(Carte("v71-031-15", "031-06", "signes", "Juste avant le placenta", "unique", 7,
+    "Délivrance : quel test montre que le placenta est décollé ?",
+    ["Le cordon ne remonte pas"],
+    ["Main au-dessus du pubis", "Fond utérin refoulé"],
+    "Signe",
+    "On ne tire jamais avant ce signe.",
+    ("CNGOF · Gynécologie obstétrique, référentiel du Collège, item 31 Accouchement, délivrance et suites de couches ; RPC prévention de la protraction du travail (2020)", "https://www.cngof.fr"), saisie=unique("+Le cordon ne remonte pas", "Le cordon change de couleur", "Le cordon bat encore", "Le cordon se raccourcit")))

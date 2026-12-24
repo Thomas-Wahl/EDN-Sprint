@@ -2779,3 +2779,17 @@ C(Carte("v71-057-125", "057-29", "sante-publique", "L’inconnu du parc", "uniqu
     "Auteur",
     "Le lien affectif explique le silence de l’enfant.",
     ("HAS · Maltraitance chez l’enfant", "https://www.has-sante.fr/jcms/c_1760393/"), saisie=unique("+Un proche", "Un passant", "Un inconnu", "Un contact en ligne")))
+C(Carte("v71-057-126", "057-22", "sante-publique", "Un appel en pleine nuit", "unique", 4,
+    "Parents opposés à l’hospitalisation d’un enfant battu : quel magistrat joindre la nuit ?",
+    ["Le procureur de la République"],
+    ["Joignable à toute heure", "Placement immédiat possible"],
+    "Destinataire",
+    "Copie est faite au président du conseil départemental.",
+    ("Code de l’action sociale et des familles · Protection de l’enfance", "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006074069/LEGISCTA000006157594"), saisie=unique("+Le procureur de la République", "Le maire de la commune", "Le directeur de l’école", "Le préfet du département")))
+C(Carte("v71-057-127", "057-24", "sante-publique", "L’âge de tous les dangers", "unique", 6,
+    "Mort par violences dans l’enfance : quelle tranche d’âge est la plus exposée ?",
+    ["Avant 1 an"],
+    ["Secouement", "Pleurs inconsolables"],
+    "Âge",
+    "L’entourage proche est presque toujours en cause.",
+    ("HAS · Maltraitance chez l’enfant", "https://www.has-sante.fr/jcms/c_1760393/"), saisie=unique("+Avant 1 an", "Entre 3 et 5 ans", "Entre 6 et 10 ans", "Après 12 ans")))

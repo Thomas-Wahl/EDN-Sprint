@@ -2409,3 +2409,17 @@ C(Carte("v71-108-121", "108-13", "imagerie", "Pas seulement confirmer", "unique"
     "Objectif",
     "L’atrophie hippocampique est cherchée ensuite.",
     ("HAS 2011 · Maladie d’Alzheimer et maladies apparentées : diagnostic", "https://www.has-sante.fr/jcms/c_1148883/fr/maladie-d-alzheimer-et-maladies-apparentees-diagnostic-et-prise-en-charge"), saisie=unique("+Éliminer une cause curable", "Chiffrer le quotient intellectuel", "Prédire la date du décès", "Obtenir le remboursement")))
+C(Carte("v71-108-122", "108-10", "medicaments", "Raideur après une goutte", "unique", 6,
+    "Quelle démence rend les neuroleptiques dangereux ?",
+    ["Démence à corps de Lewy"],
+    ["Hallucinations visuelles", "Fluctuations"],
+    "Maladie",
+    "La clozapine à faible dose est la moins mal tolérée.",
+    ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Démence à corps de Lewy", "Démence vasculaire", "Démence frontotemporale", "Démence alcoolique")))
+C(Carte("v71-108-123", "108-11", "sante-publique", "Une aide prévue par la loi", "unique", 6,
+    "Alzheimer et soutien sans médicament : que finance l’APA ?",
+    ["Des aides humaines à domicile"],
+    ["Grille AGGIR", "Dès 60 ans"],
+    "Financement",
+    "Les équipes spécialisées Alzheimer interviennent sur prescription médicale.",
+    ("Assurance Maladie · Maladie d’Alzheimer", "https://www.ameli.fr/assure/sante/themes/maladie-alzheimer/symptomes-diagnostic"), saisie=unique("+Des aides humaines à domicile", "Des consultations de spécialiste", "Des séjours à l’hôpital", "Des médicaments de la mémoire")))

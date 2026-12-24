@@ -1243,3 +1243,10 @@ C(Carte("v71-219-51", "219-05", "maladies", "Fer, gorge et membrane", "unique", 
     "Syndrome",
     "On surveille l’œsophage après correction du fer.",
     ("Collège français des enseignants d’hématologie · Référentiel, item 219", "https://www.sfh.hematologie.net"), saisie=unique("+Syndrome de Plummer-Vinson", "Syndrome de Boerhaave", "Syndrome de Mallory-Weiss", "Syndrome de Zollinger-Ellison")))
+C(Carte("v71-219-52", "219-14", "etiologies", "Un tour de taille et du fer", "unique", 7,
+    "Obésité, HTA, ferritine à 700 : quelle cause ?",
+    ["Syndrome métabolique"],
+    ["Saturation normale", "Stéatose"],
+    "Cause",
+    "On corrige le mode de vie avant de parler de saignées.",
+    ("HAS · Prise en charge de l’hémochromatose liée au gène HFE, 2005", "https://www.has-sante.fr"), saisie=unique("+Syndrome métabolique", "Hémochromatose HFE", "Anémie inflammatoire", "Porphyrie cutanée")))

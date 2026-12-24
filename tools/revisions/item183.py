@@ -865,3 +865,10 @@ C(Carte("v71-183-35", "183-02", "sante-publique", "Traiter la source", "unique",
     "Mesure",
     "La protection individuelle ne vient qu’en dernier recours.",
     ("Collège des enseignants hospitalo-universitaires de médecine et santé au travail · Référentiel, item 183", "https://www.chu-rouen.fr/cismef"), saisie=unique("+Capoter la machine", "Distribuer des bouchons", "Faire un audiogramme annuel", "Afficher une consigne")))
+C(Carte("v71-183-36", "183-02", "sante-publique", "Le tiers temps", "unique", 6,
+    "Un tiers du temps du médecin d’entreprise : à quoi est-il réservé ?",
+    ["Action en milieu de travail"],
+    ["Étude de poste", "Métrologie"],
+    "Mission",
+    "Le reste va surtout au suivi individuel.",
+    ("Collège des enseignants hospitalo-universitaires de médecine et santé au travail · Référentiel, item 183", "https://www.chu-rouen.fr/cismef"), saisie=unique("+Action en milieu de travail", "Soins aux salariés malades", "Contrôle des arrêts maladie", "Recrutement du personnel")))

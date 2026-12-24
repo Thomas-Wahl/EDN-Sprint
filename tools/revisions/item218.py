@@ -712,3 +712,10 @@ C(Carte("v71-218-19", "218-01", "biologie", "L’ombre du cortisol", "unique", 6
     "Variation",
     "On compare donc des prélèvements faits à la même heure.",
     ("Collège français des enseignants d’hématologie · Référentiel, item 218 Éosinophilie", "https://www.sfh.hematologie.net"), saisie=unique("+Plus basse", "Plus élevée", "Identique", "Nulle")))
+C(Carte("v71-218-20", "218-06", "maladies", "Des sifflements à deux heures du matin", "unique", 7,
+    "Wuchereria et crises d’asthme nocturnes : quel syndrome ?",
+    ["Poumon éosinophile tropical"],
+    ["IgE très élevées", "Diéthylcarbamazine"],
+    "Syndrome",
+    "Les microfilaires sont piégées dans les capillaires pulmonaires.",
+    ("Collège français des enseignants d’hématologie · Référentiel, item 218 Éosinophilie", "https://www.sfh.hematologie.net"), saisie=unique("+Poumon éosinophile tropical", "Poumon de fermier", "Syndrome de Churg et Strauss", "Aspergillose allergique")))

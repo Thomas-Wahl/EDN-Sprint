@@ -730,3 +730,17 @@ C(Carte("v71-236-20", "236-05", "signes", "L’atropine répond", "unique", 7,
     "Siège",
     "Plus bas, l’atropine n’agit guère.",
     ("ESC 2021 Guidelines on cardiac pacing and cardiac resynchronization therapy. Eur Heart J 2021;42:3427-520", "https://doi.org/10.1093/eurheartj/ehab364"), saisie=unique("+Un BAV nodal", "Un BAV infrahissien", "Un bloc de branche", "Un bloc sino-auriculaire")))
+C(Carte("v71-236-21", "236-07", "imagerie", "L’intervalle HV", "unique", 6,
+    "Quel examen mesure la conduction sous le nœud atrioventriculaire ?",
+    ["Exploration électrophysiologique"],
+    ["Sonde près du faisceau de His", "HV ≥ 70 ms"],
+    "Examen",
+    "Un HV très allongé fait poser un stimulateur.",
+    ("ESC 2021 Guidelines on cardiac pacing and cardiac resynchronization therapy. Eur Heart J 2021;42:3427-520", "https://doi.org/10.1093/eurheartj/ehab364"), saisie=unique("+Exploration électrophysiologique", "Épreuve d’effort", "Échographie transœsophagienne", "Test d’inclinaison")))
+C(Carte("v71-236-22", "236-07", "medicaments", "Pas avant cet âge", "unique", 6,
+    "Asystoles vasovagales répétées et traumatisantes : stimulateur envisageable après quel âge ?",
+    ["40 ans"],
+    ["Pauses prouvées", "Mesures simples en échec"],
+    "Âge",
+    "Boire, saler et s’allonger restent la base.",
+    ("ESC 2021 Guidelines on cardiac pacing and cardiac resynchronization therapy. Eur Heart J 2021;42:3427-520", "https://doi.org/10.1093/eurheartj/ehab364"), saisie=unique("+40 ans", "18 ans", "25 ans", "30 ans")))

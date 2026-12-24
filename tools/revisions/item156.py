@@ -1389,3 +1389,10 @@ C(Carte("v71-156-58", "156-16", "seuils", "L’aiguille après les flacons", "un
     "Délai",
     "Un déficit neurologique supprime cette attente.",
     ("SPILF 2022 · Spondylodiscites infectieuses", "https://www.infectiologie.com"), saisie=unique("+Après 2 à 3 jours", "Dans l’heure", "Après 3 semaines", "Après 2 mois")))
+C(Carte("v71-156-59", "156-11", "seuils", "Le cartilage n’attend pas", "unique", 7,
+    "Genou infecté non lavé : en combien de temps les dégâts sont-ils définitifs ?",
+    ["Quelques jours"],
+    ["Enzymes des polynucléaires", "Urgence médico-chirurgicale"],
+    "Délai",
+    "Le lavage et l’antibiotique se font le jour même.",
+    ("CMIT · ECN Pilly, infections ostéo-articulaires", "https://www.infectiologie.com"), saisie=unique("+Quelques jours", "Quelques minutes", "Quelques mois", "Quelques années")))

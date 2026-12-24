@@ -1612,3 +1612,17 @@ C(Carte("v71-209-84", "209-09", "scores", "La lettre E du score", "unique", 7,
     "Mesure",
     "Les autres lettres : IMC, obstruction, dyspnée.",
     ("SPLF · Prise en charge de la BPCO (2021)", "https://splf.fr"), saisie=unique("+La marche de 6 minutes", "L’épreuve d’effort maximale", "Le temps de montée d’un étage", "La vitesse sur 4 mètres")))
+C(Carte("v71-209-85", "209-02", "complications", "Deux maladies la nuit", "unique", 6,
+    "BPCO, obésité et hypercapnie disproportionnée : quelle maladie du sommeil ?",
+    ["Apnées obstructives"],
+    ["Polygraphie", "Ronflements"],
+    "Maladie",
+    "La PPC réduit alors la mortalité.",
+    ("GOLD · Global Strategy for COPD", "https://goldcopd.org"), saisie=unique("+Apnées obstructives", "Narcolepsie", "Jambes sans repos", "Somnambulisme")))
+C(Carte("v71-209-86", "209-02", "sante-publique", "Mieux vaut tard", "unique", 6,
+    "Sevrage tabagique : quel effet sur le déclin respiratoire d’un BPCO ?",
+    ["Il ralentit"],
+    ["Bénéfice à tout âge", "Lésions non réversibles"],
+    "Évolution",
+    "Le souffle perdu ne revient pas, ou peu.",
+    ("GOLD · Global Strategy for COPD", "https://goldcopd.org"), saisie=unique("+Il ralentit", "Il s’accélère", "Il s’inverse", "Il reste identique")))

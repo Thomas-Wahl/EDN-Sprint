@@ -1611,3 +1611,10 @@ C(Carte("v71-103-67", "103-06", "signes", "Dans le noir, d’un côté à l’au
     "Action",
     "Lever la tête vers une étagère le déclenche aussi.",
     ("HAS · Vertige positionnel paroxystique bénin", "https://www.has-sante.fr"), saisie=unique("+Se tourner au lit", "Lire à la lampe", "Respirer fort", "Avaler sa salive")))
+C(Carte("v71-103-68", "103-02", "mecanismes", "Quand la pièce tourne", "unique", 6,
+    "Illusion de rotation de l’environnement : quel système est atteint ?",
+    ["Le système vestibulaire"],
+    ["Nystagmus", "Nausées"],
+    "Système",
+    "L’atteinte est périphérique ou centrale.",
+    ("Collège français d’ORL · Vertiges", "https://www.orlfrance.org"), saisie=unique("+Le système vestibulaire", "Le système lymphatique", "Le système pyramidal", "Le système extrapyramidal")))

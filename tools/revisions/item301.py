@@ -1070,3 +1070,10 @@ C(Carte("v71-301-41", "301-05", "mecanismes", "Doux comme du velours", "unique",
     "Contingent",
     "Plus de 80 % des cancers passent par un adénome.",
     ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 301", "https://www.snfge.org"), saisie=unique("+Un contingent villeux", "Un contingent tubuleux pur", "Un contingent graisseux", "Un contingent musculaire")))
+C(Carte("v71-301-42", "301-14", "imagerie", "Profond ou superficiel", "unique", 5,
+    "Exérèse locale d’une petite tumeur basse : quel examen mesure d’abord l’invasion ?",
+    ["Écho-endoscopie rectale"],
+    ["Haute fréquence", "Couches de la paroi"],
+    "Examen",
+    "L’IRM est meilleure pour les tumeurs plus avancées.",
+    ("SNFGE · Thésaurus national de cancérologie digestive, cancer du côlon et du rectum", "https://www.snfge.org/tncd"), saisie=unique("+Écho-endoscopie rectale", "Lavement baryté", "TEP-scanner", "Échographie abdominale")))

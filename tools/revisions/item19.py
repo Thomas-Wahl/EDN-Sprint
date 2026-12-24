@@ -482,3 +482,24 @@ C(Carte("v71-019-19", "019-09", "sante-publique", "Payer pour éviter", "unique"
     "Rôle",
     "Elle prend en charge à 100 % certains dépistages.",
     ("Assurance maladie · ameli.fr : participation forfaitaire, franchises, ALD, parcours de soins", "https://www.ameli.fr"), saisie=unique("+Financer des actions de prévention", "Juger les fautes médicales", "Fixer les études de médecine", "Nommer les chefs de service")))
+C(Carte("v71-019-20", "019-02", "sante-publique", "La plus jeune des branches", "unique", 5,
+    "Perte d’autonomie et handicap : quelle caisse finance cette branche de la Sécurité sociale ?",
+    ["CNSA"],
+    ["Créée après la canicule de 2003", "Branche depuis 2021"],
+    "Caisse",
+    "Elle finance l’APA et la PCH avec les départements.",
+    ("CUESP · Santé publique, référentiel du Collège universitaire des enseignants de santé publique, item 19", "https://www.cuesp.fr"), saisie=unique("+CNSA", "CNAF", "CNAV", "CNAM")))
+C(Carte("v71-019-21", "019-08", "sante-publique", "Un héritage de l’histoire", "unique", 4,
+    "Assurance maladie : quel territoire garde un régime local complémentaire obligatoire ?",
+    ["Alsace-Moselle"],
+    ["90 % des consultations", "Hérité de Bismarck"],
+    "Territoire",
+    "Une cotisation supplémentaire le finance.",
+    ("CUESP · Santé publique, référentiel du Collège universitaire des enseignants de santé publique, item 19", "https://www.cuesp.fr"), saisie=unique("+Alsace-Moselle", "Bretagne-Vendée", "Corse-du-Sud", "Savoie-Dauphiné")))
+C(Carte("v71-019-22", "019-12", "sante-publique", "Une liste officielle", "unique", 4,
+    "Affections de longue durée exonérantes : combien de groupes dans la liste ?",
+    ["30 environ"],
+    ["Décret", "Ticket modérateur supprimé"],
+    "Nombre",
+    "S’y ajoutent les maladies hors liste et les polypathologies.",
+    ("Assurance maladie · ameli.fr : participation forfaitaire, franchises, ALD, parcours de soins", "https://www.ameli.fr"), saisie=unique("+30 environ", "5 environ", "100 environ", "300 environ")))

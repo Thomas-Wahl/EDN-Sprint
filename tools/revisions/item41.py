@@ -468,3 +468,17 @@ C(Carte("v71-041-20", "041-03", "mecanismes", "Remonter par les trompes", "uniqu
     "Théorie",
     "C’est la théorie de Sampson.",
     ("CNGOF · Référentiel de gynécologie-obstétrique, item 41 Endométriose", "https://www.cngof.fr"), saisie=unique("+Reflux menstruel", "Migration embryonnaire", "Dissémination aérienne", "Infection ascendante")))
+C(Carte("v71-041-21", "041-06", "imagerie", "Du sang ancien dans un kyste", "unique", 7,
+    "Kyste ovarien « chocolat » : quel diagnostic ?",
+    ["Endométriome"],
+    ["Hypersignal T1 persistant", "Verre dépoli à l’échographie"],
+    "Diagnostic",
+    "Le tératome contient de la graisse, qui s’efface à la saturation.",
+    ("HAS-CNGOF · Prise en charge de l’endométriose, recommandations de bonne pratique (2017)", "https://www.has-sante.fr"), saisie=unique("+Endométriome", "Tératome mature", "Cystadénome séreux", "Corps jaune")))
+C(Carte("v71-041-22", "041-06", "imagerie", "Jusqu’où va le nodule", "unique", 7,
+    "Nodule d’endométriose digestive : quel examen juge l’infiltration de la paroi ?",
+    ["Écho-endoscopie rectale"],
+    ["Musculeuse atteinte ou non", "Avant une résection"],
+    "Examen",
+    "L’IRM pelvienne reste l’examen de cartographie.",
+    ("HAS-CNGOF · Prise en charge de l’endométriose, recommandations de bonne pratique (2017)", "https://www.has-sante.fr"), saisie=unique("+Écho-endoscopie rectale", "Colposcopie", "Hystérographie", "Fibroscopie gastrique")))

@@ -1486,3 +1486,17 @@ C(Carte("v71-361-51", "361-16", "signes", "Un bruit et plus d’appui", "unique"
     "Récit",
     "Le tiroir se teste mieux vers le cinquième jour.",
     ("Règles d’Ottawa de la cheville (Stiell, 1992)", "https://doi.org/10.1016/S0196-0644(05)82656-3"), saisie=unique("+Craquement avec impotence", "Douleur progressive au repos", "Raideur du matin", "Fourmillements nocturnes")))
+C(Carte("v71-361-52", "361-04", "sante-publique", "À genoux huit heures par jour", "unique", 6,
+    "Tableau 57 et hygroma du genou : quel métier y est le plus exposé ?",
+    ["Carreleur"],
+    ["Appui répété", "Genouillères"],
+    "Métier",
+    "La maladie peut être reconnue comme professionnelle.",
+    ("COFER · Collège français des enseignants en rhumatologie, référentiel", "https://www.rhumatologie.asso.fr"), saisie=unique("+Carreleur", "Chauffeur routier", "Coiffeur", "Boulanger")))
+C(Carte("v71-361-53", "361-03", "germes", "Le coude du plombier", "unique", 7,
+    "Bourse olécrânienne rouge, chaude, purulente : quel germe huit fois sur dix ?",
+    ["Staphylocoque doré"],
+    ["Effraction cutanée", "Ponction avant antibiotique"],
+    "Germe",
+    "L’articulation du coude reste mobile en extension.",
+    ("COFER · Collège français des enseignants en rhumatologie, référentiel", "https://www.rhumatologie.asso.fr"), saisie=unique("+Staphylocoque doré", "Pneumocoque", "Gonocoque", "Escherichia coli")))

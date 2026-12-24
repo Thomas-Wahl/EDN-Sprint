@@ -1196,3 +1196,10 @@ C(Carte("v71-102-52", "102-04", "signes", "Le nez au bout du crayon", "unique", 
     "Mouvement",
     "Son insuffisance donne des céphalées de lecture.",
     ("Collège des ophtalmologistes universitaires de France · Référentiel d’ophtalmologie, item 102", "https://www.sfo-online.fr"), saisie=unique("+Convergence", "Divergence", "Élévation", "Extorsion")))
+C(Carte("v71-102-53", "102-07", "mecanismes", "Un nerf très long", "unique", 6,
+    "HTIC et diplopie horizontale : que vaut l’atteinte du VI pour localiser la tumeur ?",
+    ["Rien"],
+    ["Long trajet", "« Faux signe de localisation »"],
+    "Valeur",
+    "Il est étiré à distance par la pression.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel d’ophtalmologie, item 102", "https://www.sfo-online.fr"), saisie=unique("+Rien", "Un siège frontal", "Un siège occipital", "Un siège médullaire")))

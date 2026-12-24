@@ -584,3 +584,17 @@ C(Carte("v71-037-09", "037-06", "sante-publique", "Où aspirer", "unique", 7,
     "Lieux",
     "Des centres de santé la proposent sous anesthésie locale.",
     ("Code de la santé publique, art. L. 2212-1 à L. 2212-11 (loi n° 2022-295 du 2 mars 2022)", "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000006171344"), saisie=unique("+Hôpitaux et centres autorisés", "Officines de pharmacie", "Domicile de la patiente", "Cabinets infirmiers")))
+C(Carte("v71-037-10", "037-09", "prises-en-charge", "Avant les comprimés", "unique", 7,
+    "Grossesse sur stérilet, IVG par mifépristone souhaitée : quel premier geste ?",
+    ["Retirer le DIU"],
+    ["Fils visibles", "Risque infectieux"],
+    "Geste",
+    "On élimine aussi une grossesse extra-utérine.",
+    ("CNGOF · Recommandations pour la pratique clinique : interruption volontaire de grossesse (2016) ; référentiel du Collège, item 37", "https://www.cngof.fr"), saisie=unique("+Retirer le DIU", "Doser la prolactine", "Poser un second DIU", "Attendre dix jours")))
+C(Carte("v71-037-11", "037-02", "sante-publique", "Deux femmes sur trois", "unique", 6,
+    "Demandes d’IVG en France : quelle circonstance est la plus fréquente ?",
+    ["Échec de contraception"],
+    ["Oubli, rupture, retard", "Deux cas sur trois"],
+    "Situation",
+    "D’où l’intérêt d’expliquer la conduite en cas d’oubli.",
+    ("DREES · Interruptions volontaires de grossesse : statistiques annuelles", "https://drees.solidarites-sante.gouv.fr"), saisie=unique("+Échec de contraception", "Désir de grossesse initial", "Viol", "Refus de toute méthode")))

@@ -719,3 +719,17 @@ C(Carte("v71-208-21", "208-13", "mecanismes", "L’hémoglobine lâche son gaz",
     "Effet",
     "On vise 88 à 92 % de saturation pour l’éviter.",
     ("Collège des enseignants de pneumologie (CEP) · Référentiel de pneumologie, item 208 Insuffisance respiratoire chronique", "https://cep.splf.fr"), saisie=unique("+L’effet Haldane", "L’effet Bohr", "L’effet Venturi", "L’effet Doppler")))
+C(Carte("v71-208-22", "208-02", "maladies", "Un souffle usé", "unique", 6,
+    "BPCO au stade d’hypoxémie chronique : quel type d’insuffisance respiratoire ?",
+    ["Obstructive"],
+    ["VEMS/CVF bas", "Hypercapnie possible"],
+    "Type",
+    "Les fibroses donnent l’autre grand type.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel de pneumologie, item 208 Insuffisance respiratoire chronique", "https://cep.splf.fr"), saisie=unique("+Obstructive", "Restrictive", "Neuromusculaire", "Vasculaire")))
+C(Carte("v71-208-23", "208-11", "seuils", "Pas sur un seul chiffre", "unique", 7,
+    "Oxygène à domicile au long cours : combien de gaz du sang avant ?",
+    ["2, à 3 semaines d’écart"],
+    ["Hors exacerbation", "PaO₂ ≤ 55 mmHg"],
+    "Preuve",
+    "Entre 56 et 59 mmHg, il faut un retentissement.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel de pneumologie, item 208 Insuffisance respiratoire chronique", "https://cep.splf.fr"), saisie=unique("+2, à 3 semaines d’écart", "1, pendant l’exacerbation", "5, sur la même journée", "10, sur une année")))

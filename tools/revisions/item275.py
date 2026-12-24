@@ -516,3 +516,10 @@ C(Carte("v71-275-23", "275-02", "signes", "Deux mains pour un organe", "unique",
     "Signe",
     "La rate, plus superficielle, ne le donne pas.",
     ("Société française d’hématologie · Référentiel, item 275 Splénomégalie", "https://sfh.hematologie.net"), saisie=unique("+Contact lombaire", "Bord crénelé", "Matité jusqu’au thorax", "Mobilité oblique vers l’ombilic")))
+C(Carte("v71-275-24", "275-08", "etiologies", "Barrage sans cirrhose", "unique", 7,
+    "HTP avec foie sain chez un jeune adulte : quel obstacle chercher ?",
+    ["Thrombose porte"],
+    ["Cavernome", "Syndrome myéloprolifératif"],
+    "Obstacle",
+    "On cherche JAK2 et une thrombophilie.",
+    ("Société française d’hématologie · Référentiel, item 275 Splénomégalie", "https://sfh.hematologie.net"), saisie=unique("+Thrombose porte", "Thrombose cave inférieure", "Sténose artérielle hépatique", "Lithiase cholédocienne")))

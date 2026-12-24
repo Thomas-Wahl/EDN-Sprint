@@ -987,3 +987,10 @@ C(Carte("v71-100-42", "100-06", "seuils", "Le jaune a besoin de temps", "unique"
     "Moment",
     "Trop tôt, on ne distingue pas saignement et piqûre traumatique.",
     ("Collège des enseignants de neurologie · Référentiel, item 100", "https://www.cen-neurologie.fr"), saisie=unique("+Après 6 à 12 heures", "Dans les 10 premières minutes", "Après 3 semaines", "Après 2 mois")))
+C(Carte("v71-100-43", "100-03", "imagerie", "Un spasme qui passe", "unique", 6,
+    "Coups de tonnerre répétés en deux semaines : quelle image des artères cérébrales ?",
+    ["Sténoses en collier de perles"],
+    ["Réversible en trois mois", "Segments dilatés entre eux"],
+    "Image",
+    "Elle peut manquer la première semaine.",
+    ("Collège des enseignants de neurologie · Référentiel, item 100", "https://www.cen-neurologie.fr"), saisie=unique("+Sténoses en collier de perles", "Occlusion du tronc basilaire", "Anévrisme du siphon carotidien", "Faux chenal vertébral")))

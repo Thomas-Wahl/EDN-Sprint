@@ -1712,3 +1712,17 @@ C(Carte("v71-264-71", "264-16", "biologie", "À chaque palier", "unique", 2,
     "Moment",
     "Une hausse de créatinine jusqu’à 30 % est tolérée.",
     ("KDIGO 2024 · Évaluation et prise en charge de la maladie rénale chronique", "https://doi.org/10.1016/j.kint.2023.10.018"), saisie=unique("+Après chaque augmentation de dose", "Une fois tous les cinq ans", "Seulement en cas de toux", "Avant chaque repas")))
+C(Carte("v71-264-72", "264-15", "seuils", "La salière et le rein", "unique", 6,
+    "Néphroprotection : quel apport quotidien en sel ne pas dépasser ?",
+    ["6 g"],
+    ["Natriurèse à contrôler", "Potentialise les IEC"],
+    "Apport",
+    "Cela correspond à environ 100 mmol de sodium urinaire.",
+    ("KDIGO 2024 · Évaluation et prise en charge de la maladie rénale chronique", "https://doi.org/10.1016/j.kint.2023.10.018"), saisie=unique("+6 g", "1 g", "15 g", "25 g")))
+C(Carte("v71-264-73", "264-21", "seuils", "L’os et le muscle en paient le prix", "unique", 7,
+    "Acidose de la MRC : au-dessous de quel taux de bicarbonates supplémenter ?",
+    ["< 22 mmol/L"],
+    ["Gélules ou eau de Vichy", "Fonte musculaire évitée"],
+    "Taux",
+    "On vise ensuite 22 à 26 mmol/L.",
+    ("KDIGO 2024 · Évaluation et prise en charge de la maladie rénale chronique", "https://doi.org/10.1016/j.kint.2023.10.018"), saisie=unique("+< 22 mmol/L", "< 10 mmol/L", "< 28 mmol/L", "< 35 mmol/L")))

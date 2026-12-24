@@ -1356,3 +1356,10 @@ C(Carte("v71-216-57", "216-05", "seuils", "Rare, mais on y pense", "unique", 7,
     "Fréquence",
     "Contrôler avant tout myélogramme.",
     ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+Environ 1 pour 1 000", "Environ 1 pour 10", "Environ 1 pour 50", "Environ 1 pour 1 million")))
+C(Carte("v71-216-58", "216-01", "mecanismes", "Une réserve dans la paroi", "unique", 7,
+    "Corps de Weibel-Palade : où se trouvent-ils ?",
+    ["Cellules endothéliales"],
+    ["Desmopressine", "Facteur VIII transporté"],
+    "Lieu",
+    "Les plaquettes en stockent aussi dans leurs granules alpha.",
+    ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+Cellules endothéliales", "Hépatocytes", "Globules rouges", "Cellules mésangiales")))

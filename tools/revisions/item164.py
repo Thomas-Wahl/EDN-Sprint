@@ -979,3 +979,10 @@ C(Carte("v71-164-37", "164-01", "signes", "Il va très bien, pourtant", "unique"
     "Aspect",
     "L’éviction scolaire est inutile.",
     ("Société française de pédiatrie · Référentiel de pédiatrie, item 164", "https://www.sfpediatrie.com"), saisie=unique("+Des joues giflées", "Un masque lupique", "Des croûtes mélicériques", "Un triangle pâle autour des lèvres")))
+C(Carte("v71-164-38", "164-11", "medicaments", "Le sirop à laisser au placard", "unique", 6,
+    "Quelle classe favorise les surinfections streptococciques pendant la varicelle ?",
+    ["AINS"],
+    ["Fasciite nécrosante", "Paracétamol préféré"],
+    "Classe",
+    "L’aspirine expose en plus au syndrome de Reye.",
+    ("Société française de pédiatrie · Référentiel de pédiatrie, item 164", "https://www.sfpediatrie.com"), saisie=unique("+AINS", "Antihistaminiques", "Antiseptiques", "Émollients")))

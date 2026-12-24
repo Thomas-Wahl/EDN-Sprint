@@ -443,3 +443,17 @@ C(Carte("v71-221-05", "221-02", "signes", "Où l’athérome bouche le plus", "u
     "Territoire",
     "Le tabac en est le premier facteur.",
     ("Collège des enseignants de médecine vasculaire et de cardiologie · Référentiel, item 221 Athérome", "https://www.cemv.fr"), saisie=unique("+Membres inférieurs", "Membres supérieurs", "Mésentère", "Cou")))
+C(Carte("v71-221-06", "221-07", "imagerie", "L’artère qui vole", "unique", 6,
+    "Vol vertébral : quel vaisseau est rétréci ?",
+    ["Artère sous-clavière proximale"],
+    ["Côté gauche surtout", "Asymétrie tensionnelle"],
+    "Vaisseau",
+    "L’effort du bras provoque alors un vertige.",
+    ("Collège des enseignants de médecine vasculaire et de cardiologie · Référentiel, item 221 Athérome", "https://www.cemv.fr"), saisie=unique("+Artère sous-clavière proximale", "Artère carotide externe", "Artère humérale distale", "Artère vertébrale distale")))
+C(Carte("v71-221-07", "221-07", "complications", "Le segment des veuves", "unique", 6,
+    "Interventriculaire antérieure et circonflexe : de quel segment naissent-elles ?",
+    ["Tronc commun gauche"],
+    ["Mort subite possible", "Pontage souvent discuté"],
+    "Segment",
+    "Une sténose de 50 % y est déjà significative.",
+    ("Collège des enseignants de médecine vasculaire et de cardiologie · Référentiel, item 221 Athérome", "https://www.cemv.fr"), saisie=unique("+Tronc commun gauche", "Coronaire droite moyenne", "Première diagonale", "Marginale du bord gauche")))

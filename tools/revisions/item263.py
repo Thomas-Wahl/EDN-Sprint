@@ -373,3 +373,10 @@ C(Carte("v71-263-10", "263-08", "prises-en-charge", "Des poumons inondés en min
     "Accidents",
     "La fonction cardiaque est souvent conservée.",
     ("Collège universitaire des enseignants de néphrologie · Référentiel, item 263 Néphropathies vasculaires", "https://www.cuen.fr"), saisie=unique("+OAP flash récidivants", "Embolies pulmonaires", "Pneumothorax", "Pneumonies répétées")))
+C(Carte("v71-263-11", "263-06", "imagerie", "Au ras de l’aorte", "unique", 7,
+    "Plaque d’athérome d’une artère rénale : quel segment est touché ?",
+    ["Ostium et tiers proximal"],
+    ["Fumeur âgé", "Fibrodysplasie : siège opposé"],
+    "Segment",
+    "La fibrodysplasie atteint plutôt les deux tiers distaux.",
+    ("Collège universitaire des enseignants de néphrologie · Référentiel, item 263 Néphropathies vasculaires", "https://www.cuen.fr"), saisie=unique("+Ostium et tiers proximal", "Tiers moyen et branches", "Tiers distal et hile", "Artères arquées du cortex")))

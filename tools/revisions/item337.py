@@ -3252,3 +3252,10 @@ C(Carte("v71-337-162", "337-16", "medicaments", "Nourrir un cœur empoisonné", 
     "Traitement",
     "L’assistance circulatoire est l’ultime recours.",
     ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+Insuline à forte dose", "Corticoïde à forte dose", "Hormone thyroïdienne", "Vitamine B6")))
+C(Carte("v71-337-163", "337-03", "sante-publique", "Un numéro ouvert la nuit", "unique", 7,
+    "Ingestion toxique sans signe de gravité : quel service conseille à toute heure ?",
+    ["Centre antipoison"],
+    ["Numéro propre à chaque région", "Emballage sous la main"],
+    "Service",
+    "En cas de détresse vitale, on appelle le 15.",
+    ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+Centre antipoison", "Agence régionale de santé", "Médecin du travail", "Laboratoire d’analyses")))

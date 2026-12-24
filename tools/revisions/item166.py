@@ -830,3 +830,10 @@ C(Carte("v71-166-21", "166-04", "signes", "Ça ne crache pas", "unique", 2,
     "Type",
     "Elle doit faire évoquer une surinfection bactérienne.",
     ("CMIT · ECN.Pilly, item 166 Grippe", "https://www.infectiologie.com"), saisie=unique("+Grasse et productive", "Sèche", "Douloureuse", "Quinteuse")))
+C(Carte("v71-166-22", "166-01", "mecanismes", "Deux virus dans un porc", "unique", 4,
+    "Réassortiment entre virus aviaire et humain : quel phénomène ?",
+    ["Cassure antigénique"],
+    ["Virus A seulement", "Population sans immunité"],
+    "Phénomène",
+    "Les petites mutations annuelles expliquent les épidémies saisonnières.",
+    ("CMIT · ECN.Pilly, item 166 Grippe", "https://www.infectiologie.com"), saisie=unique("+Cassure antigénique", "Glissement antigénique", "Latence virale", "Mimétisme moléculaire")))

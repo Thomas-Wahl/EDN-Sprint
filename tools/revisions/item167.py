@@ -1724,3 +1724,31 @@ C(Carte("v71-167-79", "167-10", "prises-en-charge", "Laisser le foie tranquille"
     "Consigne",
     "Le repos est adapté à la fatigue.",
     ("AFEF · Recommandations hépatites virales", "https://afef.asso.fr"), saisie=unique("+Alcool et hépatotoxiques", "Sel et eau", "Œufs et laitages", "Fruits et légumes")))
+C(Carte("v71-167-80", "167-03", "sante-publique", "Un même chemin", "unique", 6,
+    "VHE : quel mode de contamination ?",
+    ["Transmission entérale"],
+    ["Eau souillée ou porc", "Pas de vaccin en France"],
+    "Mode",
+    "Une transmission par le sang existe mais reste rare.",
+    ("CMIT · E. Pilly, hépatites virales", "https://www.infectiologie.com"), saisie=unique("+Transmission entérale", "Transmission sexuelle", "Transmission transfusionnelle", "Transmission aérienne")))
+C(Carte("v71-167-81", "167-05", "sante-publique", "Une hépatite dans l’assiette", "unique", 6,
+    "VHE autochtone : quel aliment est en cause ?",
+    ["Viande de porc mal cuite"],
+    ["Figatelli", "Zoonose"],
+    "Aliment",
+    "Le gibier est concerné aussi.",
+    ("CMIT · E. Pilly, hépatites virales", "https://www.infectiologie.com"), saisie=unique("+Viande de porc mal cuite", "Poisson de mer surgelé", "Œufs de poule durs", "Volaille bien rôtie")))
+C(Carte("v71-167-82", "167-08", "etiologies", "Une cueillette mortelle", "unique", 6,
+    "Hépatite fulminante d’automne : quel champignon ?",
+    ["Amanite phalloïde"],
+    ["Diarrhée après 6 à 12 h", "Silibinine"],
+    "Champignon",
+    "Plus les troubles digestifs sont tardifs, plus il faut s’inquiéter.",
+    ("AFEF · Recommandations hépatites virales", "https://afef.asso.fr"), saisie=unique("+Amanite phalloïde", "Cèpe de Bordeaux", "Amanite tue-mouches", "Coprin noir d’encre")))
+C(Carte("v71-167-83", "167-11", "sante-publique", "Avant le départ", "unique", 6,
+    "Hépatite A : quel public vacciner avant un départ lointain ?",
+    ["Voyageurs en zone d’endémie"],
+    ["Hygiène précaire", "Une dose avant de partir"],
+    "Public",
+    "L’entourage d’un cas peut aussi être vacciné.",
+    ("Ministère de la santé · Calendrier vaccinal", "https://sante.gouv.fr"), saisie=unique("+Voyageurs en zone d’endémie", "Voyageurs en Scandinavie", "Voyageurs en croisière alpine", "Voyageurs au Japon")))

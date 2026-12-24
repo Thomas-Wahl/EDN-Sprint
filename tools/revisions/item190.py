@@ -443,3 +443,10 @@ C(Carte("v71-190-19", "190-01", "etiologies", "Le thermomètre de l’ovulation"
     "Situation",
     "On vérifie aussi l’erreur de mesure et la fièvre factice.",
     ("CMIT · ECN Pilly, item 190 Fièvre prolongée", "https://www.infectiologie.com"), saisie=unique("+Une hyperthermie physiologique", "Une septicémie", "Un paludisme", "Une tuberculose")))
+C(Carte("v71-190-20", "190-07", "seuils", "Une fièvre qui s’éternise", "unique", 7,
+    "Fièvre prolongée inexpliquée de l’adulte : quelle durée la définit ?",
+    ["Plus de 20 jours"],
+    ["Température au-dessus de 38,3 °C", "Bilan initial négatif"],
+    "Durée",
+    "Chez le nourrisson, on parle de fièvre prolongée dès 5 jours.",
+    ("Collège des enseignants de médecine interne · Référentiel, item 190 Fièvre prolongée", "https://www.snfmi.org"), saisie=unique("+Plus de 20 jours", "Plus de 3 jours", "Plus de 7 jours", "Plus de 60 jours")))

@@ -675,3 +675,24 @@ C(Carte("v71-150-20", "150-09", "prises-en-charge", "Trois mois de coton", "uniq
     "Moment",
     "Elle guérit souvent spontanément.",
     ("Collège français d’ORL et de chirurgie cervicofaciale · Référentiel, item 150", "https://www.orlfrance.org"), saisie=unique("+Après 3 mois avec retentissement", "Dès le premier rhume", "Après 3 jours de fièvre", "Avant tout audiogramme")))
+C(Carte("v71-150-21", "150-09", "prises-en-charge", "Derrière le tympan", "unique", 6,
+    "Épanchement derrière le tympan, un mois après une otite, sans gêne : quelle conduite ?",
+    ["Surveillance"],
+    ["Résorption spontanée", "Contrôle à trois mois"],
+    "Conduite",
+    "Une perte auditive durable ou un retard de langage change la décision.",
+    ("Collège français d’ORL et de chirurgie cervicofaciale · Référentiel, item 150", "https://www.orlfrance.org"), saisie=unique("+Surveillance", "Aérateurs transtympaniques", "Antibiotique prolongé", "Corticoïde oral")))
+C(Carte("v71-150-22", "150-07", "maladies", "Trois signes, une pointe de rocher", "unique", 7,
+    "Pétrosite : quel syndrome associe otorrhée, algie orbitaire et diplopie ?",
+    ["Gradenigo"],
+    ["Paralysie du VI", "Pointe du rocher"],
+    "Syndrome",
+    "Il est devenu exceptionnel depuis les antibiotiques.",
+    ("Collège français d’ORL et de chirurgie cervicofaciale · Référentiel, item 150", "https://www.orlfrance.org"), saisie=unique("+Gradenigo", "Ramsay Hunt", "Ménière", "Tolosa-Hunt")))
+C(Carte("v71-150-23", "150-07", "signes", "L’oreille décollée", "unique", 7,
+    "Tuméfaction rétro-auriculaire fébrile : où l’oreille est-elle repoussée ?",
+    ["En avant et en bas"],
+    ["Sillon effacé", "Scanner du rocher"],
+    "Déplacement",
+    "Un abcès sous-périosté se draine en urgence.",
+    ("Collège français d’ORL et de chirurgie cervicofaciale · Référentiel, item 150", "https://www.orlfrance.org"), saisie=unique("+En avant et en bas", "En arrière et en haut", "En arrière et en bas", "Contre le crâne")))

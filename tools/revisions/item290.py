@@ -1511,3 +1511,10 @@ C(Carte("v71-290-52", "290-19", "sante-publique", "Classée cancérogène par le
     "Aliments",
     "Les fibres et les laitages sont plutôt protecteurs.",
     ("CIRC · Cancers attribuables aux modes de vie et à l’environnement en France (2018)", "https://www.iarc.who.int"), saisie=unique("+Viande rouge et charcuterie", "Poisson gras et volaille", "Lait et fromage", "Pain et légumes secs")))
+C(Carte("v71-290-53", "290-24", "sante-publique", "Pour qui sont ces invitations ?", "unique", 7,
+    "Dépistage organisé : à quel niveau de risque s’adresse-t-il ?",
+    ["Risque moyen, sans symptôme"],
+    ["Invitation par courrier", "Tranche d’âge fixée"],
+    "Niveau",
+    "Les personnes à risque élevé ont un suivi à part.",
+    ("OMS · Principes et pratique du dépistage (Wilson et Jungner, 1968)", "https://www.who.int"), saisie=unique("+Risque moyen, sans symptôme", "Risque élevé, avec symptômes", "Risque nul, toute la vie", "Risque génétique, dès 20 ans")))

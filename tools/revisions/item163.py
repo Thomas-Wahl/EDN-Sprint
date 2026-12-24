@@ -1099,3 +1099,10 @@ C(Carte("v71-163-45", "163-10", "complications", "Un cœur épuisé par la toux"
     "Anomalies",
     "Elles précèdent la défaillance multiviscérale.",
     ("CMIT · ECN.Pilly, Maladies infectieuses et tropicales", "https://www.infectiologie.com"), saisie=unique("+Tachycardie, HTA pulmonaire", "Bradycardie, péricardite", "Souffle aortique, HTA systémique", "Bloc complet, endocardite")))
+C(Carte("v71-163-46", "163-08", "sante-publique", "Une toux dans le service", "unique", 7,
+    "Soignant qui tousse, PCR Bordetella positive : combien de cas pour alerter l’hygiène ?",
+    ["1"],
+    ["Signalement interne", "Contacts à lister"],
+    "Nombre",
+    "En ville, on signale plutôt les cas groupés.",
+    ("HCSP · Conduite à tenir devant un ou plusieurs cas de coqueluche, 2014", "https://www.hcsp.fr/explore.cgi/avisrapportsdomaine?clefr=461"), saisie=unique("+1", "3", "5", "10")))

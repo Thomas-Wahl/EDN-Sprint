@@ -1297,3 +1297,10 @@ C(Carte("v71-230-58", "230-08", "complications", "Du sang du mauvais côté", "u
     "Épanchement",
     "Il annonce une rupture dans la plèvre.",
     ("Collège national des enseignants de cardiologie · Référentiel", "https://www.sfcardio.fr/page/referentiel-cardiologie"), saisie=unique("+Hémothorax", "Chylothorax", "Pyothorax", "Pneumothorax")))
+C(Carte("v71-230-59", "230-09", "seuils", "Une seule prise de sang", "unique", 7,
+    "Troponine unique très basse : quelle condition de temps pour exclure un infarctus ?",
+    ["Douleur depuis plus de 3 h"],
+    ["Dosage ultrasensible", "ECG normal"],
+    "Condition",
+    "Sinon, on répète à 1 ou 2 heures.",
+    ("ESC 2019 · Embolie pulmonaire aiguë", "https://doi.org/10.1093/eurheartj/ehz405"), saisie=unique("+Douleur depuis plus de 3 h", "Douleur depuis moins de 1 h", "Douleur finie depuis un mois", "Douleur sans horaire connu")))

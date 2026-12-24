@@ -1644,3 +1644,17 @@ C(Carte("v71-224-62", "224-17", "medicaments", "Commencer bas", "unique", 7,
     "Schéma",
     "La cible est une systolique sous 150 mmHg.",
     ("ESC 2024 · Hypertension artérielle", "https://doi.org/10.1093/eurheartj/ehae178"), saisie=unique("+Monothérapie à faible dose", "Trithérapie d’emblée", "Bithérapie à pleine dose", "Diurétique de l’anse seul")))
+C(Carte("v71-224-63", "224-13", "sante-publique", "Des tensions mal tenues", "unique", 6,
+    "Traités pour HTA en France : quelle proportion atteint l’objectif ?",
+    ["Environ la moitié"],
+    ["Observance insuffisante", "Bithérapie trop rare"],
+    "Proportion",
+    "L’inertie thérapeutique y contribue.",
+    ("HAS · Prise en charge de l’HTA de l’adulte (2016)", "https://www.has-sante.fr"), saisie=unique("+Environ la moitié", "Environ un dixième", "Environ neuf dixièmes", "La quasi-totalité")))
+C(Carte("v71-224-64", "224-19", "biologie", "Un suivi discret", "unique", 4,
+    "HTA équilibrée sous sartan : quelle biologie de suivi ?",
+    ["Créatinine et kaliémie annuelles"],
+    ["Rein", "Tolérance du traitement"],
+    "Biologie",
+    "On la rapproche en cas de maladie aiguë.",
+    ("HAS · Prise en charge de l’HTA de l’adulte (2016)", "https://www.has-sante.fr"), saisie=unique("+Créatinine et kaliémie annuelles", "TSH et cortisol annuels", "Ferritine et CRP trimestrielles", "Troponine et BNP mensuels")))

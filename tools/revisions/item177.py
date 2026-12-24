@@ -1609,3 +1609,31 @@ C(Carte("v71-177-54", "177-31", "medicaments", "Des cartilages à protéger", "u
     "Famille",
     "On les garde pour les impasses thérapeutiques.",
     ("GPIP · Antibiothérapie de l’enfant", "https://www.gpip.fr"), saisie=unique("+Fluoroquinolones", "Céphalosporines", "Macrolides", "Pénicillines")))
+C(Carte("v71-177-55", "177-27", "germes", "Un ver sous la conjonctive", "unique", 7,
+    "Ver qui traverse l’œil au Cameroun : quelle filariose ?",
+    ["Loase"],
+    ["Œdème de Calabar", "Taon chrysops"],
+    "Filariose",
+    "L’ivermectine peut y provoquer une encéphalopathie.",
+    ("CMIT · ECN.Pilly, Maladies infectieuses et tropicales, item 177", "https://www.infectiologie.com"), saisie=unique("+Loase", "Onchocercose", "Filariose lymphatique", "Dracunculose")))
+C(Carte("v71-177-56", "177-29", "medicaments", "La bonne dose", "unique", 6,
+    "Dose d’amoxicilline d’un enfant : sur quoi la fonder ?",
+    ["Selon le poids"],
+    ["Pipette graduée", "80 à 90 mg/kg/j dans l’otite"],
+    "Base",
+    "On arrondit sans dépasser la dose de l’adulte.",
+    ("GPIP · Antibiothérapie de l’enfant", "https://www.gpip.fr"), saisie=unique("+Selon le poids", "Selon l’âge", "Selon la taille", "Selon la fièvre")))
+C(Carte("v71-177-57", "177-31", "prises-en-charge", "Un nez qui coule", "unique", 6,
+    "Antibiothérapie d’un rhume purulent de l’enfant : quelle position ?",
+    ["Non indiquée"],
+    ["Virus", "Lavages de nez"],
+    "Position",
+    "Une sécrétion jaune ne signe pas une bactérie.",
+    ("GPIP · Antibiothérapie de l’enfant", "https://www.gpip.fr"), saisie=unique("+Non indiquée", "À débuter d’emblée", "À débuter au 3e jour", "À donner aux moins de 6 ans")))
+C(Carte("v71-177-58", "177-17", "medicaments", "Un taux qui s’effondre", "unique", 7,
+    "Méropénème : quel traitement antérieur voit son taux chuter ?",
+    ["Valproate"],
+    ["En moins de 48 heures", "Convulsions possibles"],
+    "Traitement",
+    "Augmenter la dose ne corrige pas l’interaction.",
+    ("ANSM · Liste des antibiotiques critiques, 2015", "https://ansm.sante.fr"), saisie=unique("+Valproate", "Digoxine", "Ciclosporine", "Lévothyroxine")))

@@ -262,3 +262,17 @@ C(Carte("v71-144-13", "144-02", "etiologies", "Sans elle, je ne sais rien faire"
     "Lien",
     "L’isolement social et une dépression passée s’y ajoutent.",
     ("Collège national des universitaires de psychiatrie · Référentiel, item 144 Deuil normal et pathologique", "https://www.asso-aesp.fr"), saisie=unique("+Une relation de dépendance au défunt", "Une différence d’âge", "Une langue maternelle différente", "Une séparation ancienne")))
+C(Carte("v71-144-14", "144-01", "signes", "Un chagrin normal", "unique", 7,
+    "Deuil ou dépression : comment est l’image de soi dans le premier ?",
+    ["Conservée"],
+    ["Tristesse par vagues", "Liée aux souvenirs"],
+    "Image de soi",
+    "L’autodépréciation oriente vers un épisode dépressif.",
+    ("American Psychiatric Association · DSM-5-TR, Prolonged grief disorder (2022)", "https://www.psychiatry.org"), saisie=unique("+Conservée", "Effondrée", "Délirante", "Exaltée")))
+C(Carte("v71-144-15", "144-01", "seuils", "Plus court que chez l’adulte", "unique", 7,
+    "Deuil prolongé avant 18 ans : quelle durée minimale selon le DSM ?",
+    ["6 mois"],
+    ["Douze mois chez l’adulte", "Retentissement scolaire"],
+    "Durée",
+    "La CIM-11 retient la même durée à tout âge.",
+    ("American Psychiatric Association · DSM-5-TR, Prolonged grief disorder (2022)", "https://www.psychiatry.org"), saisie=unique("+6 mois", "2 semaines", "2 mois", "24 mois")))

@@ -1745,3 +1745,10 @@ C(Carte("v71-194-75", "194-14", "complications", "La corticothérapie a son prix
     "Complication",
     "Une poussée simple élève peu la CRP.",
     ("HAS · PNDS lupus systémique", "https://www.has-sante.fr/jcms/c_2751893/fr/pnds-lupus-systemique"), saisie=unique("+Infection", "Fracture", "Goutte", "Glaucome")))
+C(Carte("v71-194-76", "194-06", "biologie", "Un médicament et des anticorps", "unique", 6,
+    "Lupus induit par l’isoniazide : quels anticorps l’accompagnent ?",
+    ["Anticorps anti-histones"],
+    ["Arthralgies, sérites", "Rein épargné"],
+    "Anticorps",
+    "Il régresse à l’arrêt du médicament.",
+    ("HAS · PNDS lupus systémique", "https://www.has-sante.fr/jcms/c_2751893/fr/pnds-lupus-systemique"), saisie=unique("+Anticorps anti-histones", "Anticorps anti-centromères", "Anticorps anti-mitochondries", "Anticorps anti-CCP")))

@@ -853,3 +853,17 @@ C(Carte("v71-197-14", "197-14", "complications", "Une racine qui s’élargit", 
     "Valve",
     "Le tissu de conduction voisin peut aussi être touché.",
     ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 197", "https://www.lecofer.org"), saisie=unique("+Aortique", "Mitrale", "Tricuspide", "Pulmonaire")))
+C(Carte("v71-197-15", "197-10", "imagerie", "Une colonne en bambou", "unique", 6,
+    "Colonne bambou : quelles ossifications la forment ?",
+    ["Syndesmophytes"],
+    ["Fins et verticaux", "HLA-B27 fréquent"],
+    "Ossifications",
+    "Les becs horizontaux et épais appartiennent à l’arthrose.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 197", "https://www.lecofer.org"), saisie=unique("+Syndesmophytes", "Ostéophytes", "Nodules de Schmorl", "Tophus calcifiés")))
+C(Carte("v71-197-16", "197-12", "imagerie", "Avant la radiographie", "unique", 6,
+    "Spondyloarthrite axiale débutante : quel hypersignal en STIR du bassin ?",
+    ["Œdème osseux sous-chondral"],
+    ["Sacro-iliaques", "Radiographies encore normales"],
+    "Hypersignal",
+    "Un œdème isolé se voit aussi chez le sportif.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 197", "https://www.lecofer.org"), saisie=unique("+Œdème osseux sous-chondral", "Épanchement du Douglas", "Graisse sous-cutanée", "Fracture du sacrum")))

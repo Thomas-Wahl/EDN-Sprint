@@ -1087,3 +1087,10 @@ C(Carte("v71-296-42", "296-04", "germes", "Venus de la peau", "unique", 2,
     "Bactéries",
     "Les bacilles à Gram négatif viennent surtout du tube digestif.",
     ("Société française d’hématologie · Référentiel d’hématologie, item 296", "https://sfh.hematologie.net"), saisie=unique("+Des cocci à Gram positif", "Des spirochètes", "Des bacilles acido-alcoolo-résistants", "Des mycoplasmes")))
+C(Carte("v71-296-43", "296-04", "signes", "Regarder sans toucher", "unique", 7,
+    "Aplasie fébrile : quelle région inspecter sans y introduire le doigt ?",
+    ["Région anale"],
+    ["Toucher rectal proscrit", "Fissure ou cellulite"],
+    "Région",
+    "La bouche et le cathéter font partie du même examen.",
+    ("Société française d’hématologie · Référentiel d’hématologie, item 296", "https://sfh.hematologie.net"), saisie=unique("+Région anale", "Région ombilicale", "Région axillaire", "Région plantaire")))

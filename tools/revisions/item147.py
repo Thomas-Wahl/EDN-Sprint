@@ -924,3 +924,10 @@ C(Carte("v71-147-42", "147-01", "mecanismes", "Un pic en fin de journée", "uniq
     "Moment",
     "37,8 °C le soir peut donc rester normal.",
     ("HAS · Prise en charge de la fièvre chez l’enfant, fiche mémo 2016", "https://www.has-sante.fr"), saisie=unique("+En fin d’après-midi", "Au milieu de la nuit", "Au réveil", "En milieu de matinée")))
+C(Carte("v71-147-43", "147-03", "prises-en-charge", "Avant le pourquoi", "unique", 6,
+    "Fièvre aiguë : que fait-on avant l’enquête étiologique ?",
+    ["On évalue la gravité"],
+    ["Constantes", "Purpura cherché dévêtu"],
+    "Première étape",
+    "Le terrain et les voyages viennent juste ensuite.",
+    ("CMIT · E. Pilly, ECN Pilly, fièvre aiguë", "https://www.infectiologie.com"), saisie=unique("+On évalue la gravité", "On prescrit un antibiotique", "On dose la ferritine", "On attend trois jours")))

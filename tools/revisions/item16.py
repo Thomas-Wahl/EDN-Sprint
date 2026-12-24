@@ -476,3 +476,17 @@ C(Carte("v70-016-05", "016-12", "sante-publique", "Systèmes de santé", "unique
     "Santé publique",
     "Bismarck : cotisations du travail.",
     ("DREES · Les dépenses de santé, édition annuelle", "https://drees.solidarites-sante.gouv.fr"), saisie=unique("+Beveridge", "Bismarck", "Libéral", "Mutualiste")))
+C(Carte("v71-016-01", "016-04", "sante-publique", "Un haut fonctionnaire de santé", "unique", 7,
+    "Agence régionale de santé : qui est à sa tête ?",
+    ["Un directeur nommé par l’État"],
+    ["Conseil des ministres", "Conseil d’administration à ses côtés"],
+    "Tête de l’agence",
+    "Il autorise les activités de soins de la région.",
+    ("Collège universitaire des enseignants de santé publique · Référentiel, item 16 Organisation du système de soins", "https://www.cuesp.fr"), saisie=unique("+Un directeur nommé par l’État", "Un médecin élu par ses pairs", "Un maire désigné par la région", "Un préfet de police")))
+C(Carte("v71-016-02", "016-17", "seuils", "La part de l’Assurance maladie", "unique", 7,
+    "Médecin traitant déclaré : quelle part de la consultation rembourse le régime général ?",
+    ["70 %"],
+    ["Participation forfaitaire déduite", "30 % hors parcours"],
+    "Part",
+    "Le ticket modérateur revient à la complémentaire.",
+    ("Assurance maladie · Protection universelle maladie et complémentaire santé solidaire", "https://www.ameli.fr"), saisie=unique("+70 %", "10 %", "50 %", "95 %")))

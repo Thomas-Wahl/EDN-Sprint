@@ -514,3 +514,10 @@ C(Carte("v71-127-22", "127-01", "complications", "Des pierres dans la réserve",
     "Complication",
     "C’est une indication opératoire.",
     ("Collège français des urologues · Référentiel, item 127 Hypertrophie bénigne de la prostate", "https://www.urofrance.org"), saisie=unique("+Une lithiase vésicale", "Une varicocèle", "Une hydrocèle", "Un kyste rénal")))
+C(Carte("v71-127-23", "127-09", "complications", "Quand la prostate gagne", "unique", 5,
+    "HBP : quelles complications font discuter la chirurgie ?",
+    ["Rétention, lithiase vésicale, infections récidivantes"],
+    ["Échec des alphabloquants", "Rein à protéger"],
+    "Complications",
+    "L’insuffisance rénale obstructive en est une autre.",
+    ("AFU · Recommandations du CTMH sur la prise en charge de l’HBP (2023)", "https://www.urofrance.org"), saisie=unique("+Rétention, lithiase vésicale, infections récidivantes", "Pollakiurie, nycturie, urgenturie", "Jet faible, dysurie, gouttes retardataires", "Âge, volume, PSA stable")))

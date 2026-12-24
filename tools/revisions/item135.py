@@ -1326,3 +1326,24 @@ C(Carte("v71-135-44", "135-13", "medicaments", "Le flacon blanc du bloc", "uniqu
     "Antidote",
     "Il capte l’anesthésique hors du myocarde.",
     ("SFAR · Anesthésiques locaux et toxicité systémique", "https://sfar.org"), saisie=unique("+Émulsion lipidique", "Naloxone", "Flumazénil", "Sugammadex")))
+C(Carte("v71-135-45", "135-11", "seuils", "Une cure très brève", "unique", 4,
+    "Coltramyl injectable : quel plafond de durée fixe le RCP ?",
+    ["5 jours"],
+    ["Risque d’aneuploïdie", "4 mg toutes les 12 heures"],
+    "Plafond",
+    "Par voie orale, le maximum est de 7 jours.",
+    ("ANSM · Médicaments antalgiques et sécurité", "https://ansm.sante.fr"), saisie=unique("+5 jours", "1 jour", "14 jours", "30 jours")))
+C(Carte("v71-135-46", "135-11", "medicaments", "Une femme et un myorelaxant", "unique", 4,
+    "Thiocolchicoside : quelles précautions chez une jeune femme ?",
+    ["Contraception, arrêt pendant l’allaitement"],
+    ["Aneuploïdie redoutée", "Cure brève"],
+    "Précautions",
+    "La même prudence vaut un temps chez l’homme.",
+    ("ANSM · Médicaments antalgiques et sécurité", "https://ansm.sante.fr"), saisie=unique("+Contraception, arrêt pendant l’allaitement", "Régime sans sel, arrêt du sport", "Éviction du soleil, port de gants", "Dose doublée, prise au coucher")))
+C(Carte("v71-135-47", "135-01", "sante-publique", "Souffrir n’est pas une fatalité", "unique", 6,
+    "Être soulagé quand on souffre : quel statut juridique depuis 2002 ?",
+    ["Droit du patient"],
+    ["Information et évaluation", "CLUD"],
+    "Statut",
+    "Le code dit : prévenue, évaluée, prise en compte et traitée.",
+    ("Code de la santé publique, art. L1110-5 · Légifrance", "https://www.legifrance.gouv.fr"), saisie=unique("+Droit du patient", "Faveur du médecin", "Option payante", "Règle de politesse")))

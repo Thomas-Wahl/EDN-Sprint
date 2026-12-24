@@ -1494,3 +1494,31 @@ C(Carte("v71-353-66", "353-10", "sante-publique", "Tentatives et décès", "uniq
     "Groupe",
     "Les décès concernent davantage l’autre groupe.",
     ("HAS · Idées et conduites suicidaires chez l’enfant et l’adolescent (2021)", "https://www.has-sante.fr/upload/docs/application/pdf/2021-09/reco348_argumentaire_idees_conduites_suicidaires_2021_09_29.pdf"), saisie=unique("+Les filles", "Les garçons", "Les deux à égalité", "Les élèves internes")))
+C(Carte("v71-353-67", "353-02", "sante-publique", "Plus que la route", "unique", 6,
+    "Mortalité par suicide en France : combien de personnes chaque année ?",
+    ["9 000"],
+    ["Trois hommes pour une femme", "Sous-déclaré"],
+    "Nombre",
+    "C’est environ trois fois plus que les accidents de la route.",
+    ("Santé publique France · Suicides et tentatives de suicide", "https://www.santepubliquefrance.fr/maladies-et-traumatismes/sante-mentale/suicide-et-tentative-de-suicide"), saisie=unique("+9 000", "90", "900", "90 000")))
+C(Carte("v71-353-68", "353-02", "sante-publique", "Vingt pour un", "unique", 6,
+    "Gestes suicidaires non mortels en France : quel ordre de grandeur annuel ?",
+    ["Environ 200 000"],
+    ["Jeunes femmes surtout", "Passage aux urgences fréquent"],
+    "Nombre",
+    "Une récidive survient souvent dans l’année.",
+    ("Santé publique France · Suicides et tentatives de suicide", "https://www.santepubliquefrance.fr/maladies-et-traumatismes/sante-mentale/suicide-et-tentative-de-suicide"), saisie=unique("+Environ 200 000", "Environ 2 000", "Environ 12 000", "Environ 2 millions")))
+C(Carte("v71-353-69", "353-05", "scores", "La troisième lettre", "unique", 6,
+    "Le D de RUD : que mesure-t-il chez le suicidaire ?",
+    ["Létalité et accessibilité du moyen"],
+    ["Arme au domicile", "Mise à distance"],
+    "Mesure",
+    "Le R est le risque, le U l’urgence.",
+    ("HAS · La crise suicidaire : reconnaître et prendre en charge", "https://www.has-sante.fr/jcms/c_271964/fr"), saisie=unique("+Létalité et accessibilité du moyen", "Durée et rythme de la crise", "Détresse et douleur morale", "Diagnostic et traitement passé")))
+C(Carte("v71-353-70", "353-11", "signes", "Une humeur masquée", "unique", 6,
+    "Suicide du sujet âgé : par quoi la dépression peut-elle se présenter ?",
+    ["Des plaintes somatiques"],
+    ["Douleurs, constipation, perte de poids", "Tristesse niée"],
+    "Masque",
+    "Le veuvage récent augmente encore le risque.",
+    ("Santé publique France · Suicides et tentatives de suicide", "https://www.santepubliquefrance.fr/maladies-et-traumatismes/sante-mentale/suicide-et-tentative-de-suicide"), saisie=unique("+Des plaintes somatiques", "Des achats compulsifs", "Des rires fréquents", "Des bouffées délirantes")))

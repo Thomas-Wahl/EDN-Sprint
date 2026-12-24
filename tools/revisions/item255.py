@@ -388,3 +388,10 @@ C(Carte("v71-255-14", "255-02", "mecanismes", "L’hormone qui fait grossir", "u
     "Hormone",
     "Elle provoque aussi l’hypoglycémie à la naissance.",
     ("CNGOF · Référentiel de gynécologie-obstétrique, item 255 Diabète gestationnel", "https://www.cngof.fr"), saisie=unique("+Insuline", "Glucagon", "Cortisol", "Hormone thyroïdienne")))
+C(Carte("v71-255-15", "255-01", "seuils", "Le rendez-vous d’après", "unique", 7,
+    "Post-partum : à quelle date vérifier que le trouble glycémique de la grossesse a disparu ?",
+    ["6 à 12 semaines après"],
+    ["75 g de glucose", "Puis tous les 1 à 3 ans"],
+    "Moment",
+    "Le risque de diabète de type 2 est multiplié par sept environ.",
+    ("CNGOF-SFD · Le diabète gestationnel, recommandations pour la pratique clinique (2010)", "https://www.cngof.fr"), saisie=unique("+6 à 12 semaines après", "6 à 12 heures après", "6 à 12 mois après", "6 à 12 ans après")))

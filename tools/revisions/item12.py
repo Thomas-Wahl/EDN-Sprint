@@ -1534,3 +1534,10 @@ C(Carte("v71-012-79", "012-01", "sante-publique", "Une blague de trop", "unique"
     "Caractère",
     "Une pression grave, même unique, y est assimilée.",
     ("Légifrance · Code pénal, articles 222-22 à 222-33 et 226-14", "https://www.legifrance.gouv.fr"), saisie=unique("+Répété et imposé", "Public et filmé", "Écrit et signé", "Nocturne et anonyme")))
+C(Carte("v71-012-80", "012-09", "medicaments", "La fenêtre des urines", "unique", 6,
+    "GHB : pourquoi recueillir les urines dans les 12 heures ?",
+    ["Élimination rapide"],
+    ["Demi-vie de 30 min", "Molécule endogène"],
+    "Raison",
+    "Passé ce délai, le taux rejoint celui du corps.",
+    ("Société française de médecine légale · Prise en charge des victimes", "https://www.sfml.fr"), saisie=unique("+Élimination rapide", "Dégradation à la lumière", "Fixation aux graisses", "Accumulation osseuse")))

@@ -689,3 +689,10 @@ C(Carte("v71-136-19", "136-03", "seuils", "Un regard pour trois", "unique", 6,
     "Effectif",
     "Un médecin anesthésiste doit pouvoir intervenir sans délai.",
     ("Décret n° 94-1050 du 5 décembre 1994 relatif à la sécurité anesthésique (articles D. 6124-91 à 103 CSP)", "https://www.legifrance.gouv.fr"), saisie=unique("+3", "1", "6", "10")))
+C(Carte("v71-136-20", "136-11", "complications", "Un bloc et des vaisseaux ouverts", "unique", 6,
+    "Rachianesthésie pour césarienne : quel effet hémodynamique précoce ?",
+    ["Hypotension artérielle"],
+    ["Bloc sympathique", "Phényléphrine prête"],
+    "Effet",
+    "Le décubitus latéral gauche et le remplissage aident.",
+    ("SFAR · Collège national des enseignants d’anesthésie-réanimation, item 136", "https://sfar.org"), saisie=unique("+Hypotension artérielle", "Hypertension artérielle", "Embolie pulmonaire", "Fibrillation auriculaire")))

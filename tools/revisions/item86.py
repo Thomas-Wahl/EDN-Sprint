@@ -876,3 +876,10 @@ C(Carte("v71-086-33", "086-07", "signes", "Pas un orgelet", "unique", 1,
     "Signe absent",
     "Le chalazion vient d’une glande de Meibomius bouchée.",
     ("Collège des ophtalmologistes universitaires de France (COUF) · Ophtalmologie, item 86 Pathologie des paupières", "https://www.sfo-online.fr"), saisie=unique("+La pustule centrée par un cil", "Le nodule sous la peau", "Le gonflement local", "Le siège palpébral")))
+C(Carte("v71-086-34", "086-09", "signes", "Un chalazion qui revient", "unique", 4,
+    "Bord de paupière : quel signe d’alerte fait craindre une tumeur maligne ?",
+    ["Une perte de cils"],
+    ["Nodule perlé", "Biopsie"],
+    "Signe",
+    "Le basocellulaire est le plus fréquent, en paupière inférieure.",
+    ("Collège des ophtalmologistes universitaires de France (COUF) · Ophtalmologie, item 86 Pathologie des paupières", "https://www.sfo-online.fr"), saisie=unique("+Une perte de cils", "Une rougeur au réveil", "Un clignement rapide", "Une paupière grasse")))

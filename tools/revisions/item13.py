@@ -1177,3 +1177,10 @@ C(Carte("v71-013-50", "013-02", "maladies", "Pour un adulte vulnérable", "uniqu
     "Certificat",
     "Le certificat circonstancié est joint à la requête.",
     ("Conseil national de l’Ordre des médecins · Certificats médicaux, article R4127-76 du CSP", "https://www.conseil-national.medecin.fr"), saisie=unique("+Pour une mesure de protection juridique", "Pour une assurance de voyage", "Pour une adhésion au club", "Pour un congé d’été")))
+C(Carte("v71-013-51", "013-08", "sante-publique", "La phrase qui ouvre", "unique", 7,
+    "Grossesse : quelle question dépiste les violences du partenaire ?",
+    ["Vous sentez-vous en sécurité ?"],
+    ["Posée seul à seul", "Sans jugement"],
+    "Question",
+    "Posée de façon systématique, elle est bien acceptée.",
+    ("HAS · Repérage des femmes victimes de violences au sein du couple, 2019", "https://www.has-sante.fr"), saisie=unique("+Vous sentez-vous en sécurité ?", "Avez-vous provoqué la dispute ?", "Pourquoi restez-vous avec lui ?", "Votre mari est-il gentil ?")))

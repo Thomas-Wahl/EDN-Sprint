@@ -1567,3 +1567,10 @@ C(Carte("v71-214-68", "214-05", "signes", "Moins de trois millimètres", "unique
     "Nom",
     "Leur présence dans la bouche est un signe de gravité.",
     ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+Pétéchies", "Ecchymoses", "Vibices", "Télangiectasies")))
+C(Carte("v71-214-69", "214-03", "signes", "Du sang dans une articulation", "unique", 6,
+    "Que font évoquer des hémarthroses plutôt qu’une thrombopénie ?",
+    ["Une hémophilie"],
+    ["TCA allongé", "Garçon"],
+    "Maladie",
+    "Les plaquettes basses saignent aux muqueuses et à la peau.",
+    ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+Une hémophilie", "Une leucémie", "Une drépanocytose", "Une cirrhose")))

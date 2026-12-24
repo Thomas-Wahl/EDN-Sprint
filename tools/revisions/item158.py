@@ -1740,3 +1740,10 @@ C(Carte("v71-158-64", "158-17", "medicaments", "L’enzyme qui casse les C3G", "
     "Classe",
     "On désescalade dès l’antibiogramme.",
     ("Surviving Sepsis Campaign 2021", "https://doi.org/10.1007/s00134-021-06506-y"), saisie=unique("+Carbapénème", "Aminopénicilline", "C3G", "Monobactame")))
+C(Carte("v71-158-65", "158-07", "seuils", "Tout en une ponction", "unique", 6,
+    "Stratégie d’hémocultures en prélèvement unique : que remplit-on ?",
+    ["4 à 6 flacons"],
+    ["40 à 60 mL au total", "Moins de contaminations"],
+    "Quantité",
+    "Le volume de sang fait la sensibilité.",
+    ("Surviving Sepsis Campaign 2021", "https://doi.org/10.1007/s00134-021-06506-y"), saisie=unique("+4 à 6 flacons", "1 seul flacon", "2 flacons", "12 flacons")))

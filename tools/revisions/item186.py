@@ -1090,3 +1090,10 @@ C(Carte("v71-186-43", "186-06", "medicaments", "La peau rendue muette", "unique"
     "Médicaments",
     "Le témoin à l’histamine vérifie leur élimination.",
     ("Collège des enseignants d’allergologie (CEA/SFA) · Référentiel, item 186", "https://www.lefrancaisdesallergies.fr"), saisie=unique("+Les antihistaminiques", "Les antihypertenseurs", "Les statines", "Les contraceptifs")))
+C(Carte("v71-186-44", "186-14", "sante-publique", "Un stylo dans la classe", "unique", 6,
+    "Adrénaline laissée à l’école : quel document l’autorise ?",
+    ["Projet d’accueil individualisé"],
+    ["Demandé par la famille", "Signé avec le médecin scolaire"],
+    "Document",
+    "Il précise les symptômes et les gestes à faire.",
+    ("EAACI · Guidelines food allergy 2021 ; venom immunotherapy 2018 ; anaphylaxis 2021", "https://www.eaaci.org"), saisie=unique("+Projet d’accueil individualisé", "Certificat d’aptitude sportive", "Carnet de correspondance", "Dossier médical partagé")))

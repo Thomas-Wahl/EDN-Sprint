@@ -825,3 +825,17 @@ C(Carte("v71-258-26", "258-11", "maladies", "Le tubule qui meurt", "unique", 6,
     "Lésion",
     "La récupération prend une à trois semaines.",
     ("Collège universitaire des enseignants de néphrologie (CUEN) · Référentiel, item 258", "https://www.cuen.fr"), saisie=unique("+Une nécrose tubulaire aiguë", "Une néphrite interstitielle", "Une glomérulonéphrite", "Une néphropathie vasculaire")))
+C(Carte("v71-258-27", "258-11", "maladies", "Des globules en morceaux", "unique", 6,
+    "Rein, schizocytes, plaquettes basses : quelle famille de maladies ?",
+    ["Microangiopathie thrombotique"],
+    ["SHU et PTT", "Haptoglobine effondrée"],
+    "Famille",
+    "Le dosage d’ADAMTS13 oriente ensuite.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Référentiel, item 258", "https://www.cuen.fr"), saisie=unique("+Microangiopathie thrombotique", "Glomérulonéphrite extracapillaire", "Néphrite interstitielle immunoallergique", "Néphropathie à cylindres")))
+C(Carte("v71-258-28", "258-11", "maladies", "Le filtre est percé", "unique", 6,
+    "IRA avec cylindres hématiques et albuminurie : quel secteur du rein est malade ?",
+    ["Glomérulaire"],
+    ["HTA, œdèmes", "Biopsie rénale"],
+    "Secteur",
+    "Une évolution rapide impose la biopsie en urgence.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Référentiel, item 258", "https://www.cuen.fr"), saisie=unique("+Glomérulaire", "Tubulaire", "Interstitiel", "Obstructif")))

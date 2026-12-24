@@ -296,3 +296,10 @@ C(Carte("v71-058-07", "058-03", "prises-en-charge", "Apprivoiser le geste", "uni
     "Prise en charge",
     "Le partenaire y est associé.",
     ("Collège national des universitaires de psychiatrie · Référentiel, item 58 Sexualité normale et ses troubles", "https://www.asso-aesp.fr"), saisie=unique("+Sexothérapie et rééducation", "Chirurgie de la vulve", "Œstrogènes locaux", "Antidépresseur à forte dose")))
+C(Carte("v71-058-08", "058-08", "medicaments", "Un antidépresseur très bref", "unique", 8,
+    "Quel ISRS de courte durée d’action se prend avant un rapport ?",
+    ["Dapoxétine"],
+    ["1 à 3 h avant", "Risque de syncope"],
+    "Médicament",
+    "Les autres molécules de la classe s’utilisent hors AMM.",
+    ("Collège national des universitaires de psychiatrie · Référentiel, item 58 Sexualité normale et ses troubles", "https://www.asso-aesp.fr"), saisie=unique("+Dapoxétine", "Fluoxétine", "Sertraline", "Escitalopram")))

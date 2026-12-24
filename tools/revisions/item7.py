@@ -771,3 +771,10 @@ C(Carte("v71-007-28", "007-06", "sante-publique", "Le dossier circule", "unique"
     "Condition",
     "Hors de l’équipe, il faut recueillir son consentement.",
     ("Code de la santé publique · Loi du 4 mars 2002 relative aux droits des malades ; articles L.1110-1 à L.1111-11", "https://www.legifrance.gouv.fr"), saisie=unique("+Patient informé, sans opposition", "Accord écrit du directeur", "Autorisation du juge", "Avis de l’assurance")))
+C(Carte("v71-007-29", "007-04", "sante-publique", "Protégé mais pas muet", "unique", 6,
+    "Déficience intellectuelle : que devient le droit d’être informé avant un soin ?",
+    ["Il le garde, de façon adaptée"],
+    ["Mots simples", "Avis recherché"],
+    "Devenir",
+    "Le protecteur est informé lui aussi, sans remplacer le patient.",
+    ("Code de la santé publique · Loi du 4 mars 2002 relative aux droits des malades ; articles L.1110-1 à L.1111-11", "https://www.legifrance.gouv.fr"), saisie=unique("+Il le garde, de façon adaptée", "Il passe à la famille", "Il revient au seul tuteur", "Il s’éteint, sauf urgence")))

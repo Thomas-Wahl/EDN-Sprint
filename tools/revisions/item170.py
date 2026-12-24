@@ -1675,3 +1675,24 @@ C(Carte("v71-170-82", "170-11", "sante-publique", "Au poignet seulement", "uniqu
     "Accessoire",
     "Vitamine B1 et ultrasons le sont aussi.",
     ("HCSP · Recommandations sanitaires aux voyageurs (BEH)", "https://www.hcsp.fr"), saisie=unique("+Les bracelets", "Les moustiquaires de berceau", "Les vêtements imprégnés", "Les répulsifs cutanés")))
+C(Carte("v71-170-83", "170-05", "germes", "Il dort puis revient", "unique", 7,
+    "Rechutes par hypnozoïtes au retour d’Inde : quelle espèce ?",
+    ["Plasmodium vivax"],
+    ["Fièvre tierce bénigne", "Primaquine"],
+    "Espèce",
+    "P. ovale garde aussi des formes dormantes, surtout en Afrique.",
+    ("OMS · Lignes directrices sur le paludisme", "https://www.who.int/publications/i/item/guidelines-for-malaria"), saisie=unique("+Plasmodium vivax", "Plasmodium falciparum", "Plasmodium malariae", "Plasmodium knowlesi")))
+C(Carte("v71-170-84", "170-05", "sante-publique", "Porter un seul gène S", "unique", 7,
+    "Hémoglobine AS en zone d’endémie : quelle forme évite-t-elle ?",
+    ["Accès palustre grave"],
+    ["Sélection naturelle", "Parasitémie limitée"],
+    "Forme évitée",
+    "La protection est partielle : la prophylaxie reste nécessaire.",
+    ("OMS · Lignes directrices sur le paludisme", "https://www.who.int/publications/i/item/guidelines-for-malaria"), saisie=unique("+Accès palustre grave", "Rechute tardive", "Splénomégalie palustre", "Portage asymptomatique")))
+C(Carte("v71-170-85", "170-10", "prises-en-charge", "Le relais des comprimés", "unique", 7,
+    "Artésunate IV à H0, H12 puis H24 : combien d’injections avant les comprimés ?",
+    ["Au moins 3"],
+    ["2,4 mg/kg par injection", "Relais oral ensuite"],
+    "Nombre",
+    "On complète par une cure orale entière d’une combinaison.",
+    ("SPILF · Prise en charge du paludisme d’importation (2017)", "https://www.infectiologie.com"), saisie=unique("+Au moins 3", "Au moins 1", "Au moins 7", "Au moins 14")))

@@ -844,3 +844,10 @@ C(Carte("v71-205-35", "205-05", "biologie", "Avant l’endoscopie", "unique", 6,
     "Bilan",
     "Les gaz du sang complètent en cas de gêne respiratoire.",
     ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 205, hémoptysie", "https://cep.splf.fr"), saisie=unique("+NFS, hémostase, groupe-rhésus", "Lipase, CRP, calcémie", "TSH, ferritine, B12", "Cortisol, ACTH, prolactine")))
+C(Carte("v71-205-36", "205-08", "prises-en-charge", "Du sang dans les bronches", "unique", 5,
+    "Hémoptysie massive : quelle priorité avant toute imagerie ?",
+    ["Protéger les voies aériennes"],
+    ["Décubitus sur le côté qui saigne", "Terlipressine"],
+    "Priorité",
+    "L’asphyxie tue avant la spoliation sanguine.",
+    ("SPLF · Prise en charge des hémoptysies, recommandations et revue Rev Mal Respir", "https://splf.fr"), saisie=unique("+Protéger les voies aériennes", "Transfuser deux culots", "Opérer le lobe", "Obtenir un crachat")))

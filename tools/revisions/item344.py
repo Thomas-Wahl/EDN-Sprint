@@ -1322,3 +1322,17 @@ C(Carte("v71-344-63", "344-08", "prises-en-charge", "Le tracé ne laisse pas le 
     "Issue",
     "Le sulfate de magnésium accompagne les formes sévères.",
     ("SFAR-CNGOF 2020 · Prise en charge de la pré-éclampsie", "https://www.cngof.fr"), saisie=unique("+Une césarienne en urgence", "Un déclenchement sur 48 heures", "Une maturation par corticoïdes", "Un retour à domicile")))
+C(Carte("v71-344-64", "344-07", "signes", "Ce que la mère remarque", "unique", 6,
+    "Pré-éclampsie : quel signe perçu par la mère alerte pour le fœtus ?",
+    ["Une baisse des mouvements fœtaux"],
+    ["Doppler ombilical", "Rythme cardiaque fœtal"],
+    "Signe",
+    "Un liquide amniotique rare va dans le même sens.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique", "https://www.cngof.fr"), saisie=unique("+Une baisse des mouvements fœtaux", "Une faim accrue", "Un hoquet du bébé", "Une envie d’uriner")))
+C(Carte("v71-344-65", "344-07", "seuils", "Le mètre ruban", "unique", 6,
+    "Terme de 28 SA : combien de centimètres entre pubis et fond utérin ?",
+    ["24 cm"],
+    ["Quatre de moins que le terme", "Retard dépisté"],
+    "Hauteur",
+    "La règle vaut du 4e au 7e mois.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique", "https://www.cngof.fr"), saisie=unique("+24 cm", "12 cm", "18 cm", "34 cm")))

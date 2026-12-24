@@ -1934,3 +1934,10 @@ C(Carte("v71-071-47", "071-32", "prises-en-charge", "Le poids viendra après", "
     "Objectif",
     "Un régime restrictif entretient les accès.",
     ("HAS · Anorexie mentale : prise en charge (2010)", "https://www.has-sante.fr"), saisie=unique("+Réduction des crises", "Restriction calorique", "Chirurgie rapide", "Perte de 10 kg")))
+C(Carte("v71-071-48", "071-01", "mecanismes", "Pourquoi elle, pourquoi lui ?", "unique", 6,
+    "Gènes, personnalité, société : quel type de modèle explique l’anorexie mentale ?",
+    ["Plurifactoriel"],
+    ["Vulnérabilité puis déclenchement", "Entretien par la dénutrition"],
+    "Modèle",
+    "Les parents ne sont pas la cause du trouble.",
+    ("HAS · Anorexie mentale : prise en charge (2010)", "https://www.has-sante.fr"), saisie=unique("+Plurifactoriel", "Monogénique", "Purement culturel", "Strictement familial")))

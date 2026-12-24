@@ -633,3 +633,17 @@ C(Carte("v71-134-17", "134-01", "maladies", "Un amplificateur déréglé", "uniq
     "Mécanisme",
     "Le syndrome de l’intestin irritable en relève aussi.",
     ("IASP 2020 · Raja SN et al. The revised IASP definition of pain. Pain 2020;161:1976-82", "https://doi.org/10.1097/j.pain.0000000000001939"), saisie=unique("+Nociplastique", "Neuropathique", "Nociceptive", "Psychogène pure")))
+C(Carte("v71-134-18", "134-07", "signes", "La carte de la douleur", "unique", 6,
+    "Douleur nociceptive : que montre le schéma corporel ?",
+    ["Topographie concordant avec la lésion"],
+    ["Rythme mécanique ou inflammatoire", "Examen neurologique normal"],
+    "Schéma",
+    "Une douleur neuropathique suit un territoire nerveux.",
+    ("Collège des enseignants de la douleur (SFETD) · Référentiel, item 134 Douleur aiguë et chronique", "https://www.sfetd-douleur.org"), saisie=unique("+Topographie concordant avec la lésion", "Topographie systématisée à un nerf", "Topographie en gants et chaussettes", "Topographie étendue au corps entier")))
+C(Carte("v71-134-19", "134-10", "signes", "Quand les mots manquent", "unique", 7,
+    "Démence évoluée : quel indice non verbal traduit une douleur ?",
+    ["Trouble récent du comportement"],
+    ["ALGOPLUS", "Refus de la toilette"],
+    "Indice",
+    "Un antalgique d’épreuve aide parfois à conclure.",
+    ("Collège des enseignants de la douleur (SFETD) · Référentiel, item 134 Douleur aiguë et chronique", "https://www.sfetd-douleur.org"), saisie=unique("+Trouble récent du comportement", "Trouble ancien du langage", "Trouble progressif de la mémoire", "Trouble constant de l’équilibre")))

@@ -1562,3 +1562,24 @@ C(Carte("v71-075-57", "075-27", "sante-publique", "Quatre chiffres sur le paquet
     "Service",
     "Plusieurs entretiens sont possibles avec la même personne.",
     ("Santé publique France · Baromètre de Santé publique France, tabac", "https://www.santepubliquefrance.fr/determinants-de-sante/tabac"), saisie=unique("+Un suivi par un tabacologue", "Une livraison de patchs", "Une cure thermale", "Une radiographie")))
+C(Carte("v71-075-58", "075-23", "medicaments", "Des fumées qui n’agissent plus", "unique", 7,
+    "Quel neuroleptique voit son taux monter quand le CYP1A2 n’est plus induit ?",
+    ["Clozapine"],
+    ["Fumées du tabac", "Dosage la première semaine"],
+    "Médicament",
+    "L’olanzapine est concernée elle aussi, à un moindre degré.",
+    ("Collège universitaire national des enseignants d’addictologie · Référentiel", "https://www.cunea.fr"), saisie=unique("+Clozapine", "Amisulpride", "Rispéridone", "Aripiprazole")))
+C(Carte("v71-075-59", "075-31", "medicaments", "Un seuil abaissé", "unique", 7,
+    "Zyban : quelle maladie neurologique interdit sa prescription ?",
+    ["Épilepsie"],
+    ["Seuil convulsif abaissé", "Interrogatoire"],
+    "Maladie",
+    "Le trouble bipolaire et les TCA l’excluent aussi.",
+    ("HAS 2014 · Arrêt de la consommation de tabac : du dépistage au maintien de l’abstinence", "https://www.has-sante.fr/jcms/c_1718021/fr/arret-de-la-consommation-de-tabac-du-depistage-individuel-au-maintien-de-l-abstinence-en-premier-recours"), saisie=unique("+Épilepsie", "Migraine", "Sclérose en plaques", "Maladie de Parkinson")))
+C(Carte("v71-075-60", "075-19", "sante-publique", "Une minute utile", "unique", 7,
+    "Conseil minimal : à qui demander « fumez-vous ? » ?",
+    ["Tous les patients"],
+    ["À chaque consultation", "Moins d’une minute"],
+    "Public",
+    "Le poser augmente le nombre d’arrêts à un an.",
+    ("HAS 2014 · Arrêt de la consommation de tabac : du dépistage au maintien de l’abstinence", "https://www.has-sante.fr/jcms/c_1718021/fr/arret-de-la-consommation-de-tabac-du-depistage-individuel-au-maintien-de-l-abstinence-en-premier-recours"), saisie=unique("+Tous les patients", "Aux seuls bronchitiques", "Aux plus de 40 ans", "Aux femmes enceintes")))

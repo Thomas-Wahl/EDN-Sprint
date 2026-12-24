@@ -1632,3 +1632,10 @@ C(Carte("v71-195-77", "195-12", "biologie", "L’anticorps qui dit non", "unique
     "Anticorps",
     "Une PR du sujet âgé peut débuter par les ceintures.",
     ("PNDS Artérite à cellules géantes (Horton), 2024", "https://has-sante.fr/upload/docs/application/pdf/2024-03/pnds_acg_vf_1.pdf"), saisie=unique("+L’anti-CCP", "L’anti-Sm", "L’anti-centromère", "L’anti-mitochondrie")))
+C(Carte("v71-195-78", "195-06", "medicaments", "Sauver l’autre œil", "unique", 6,
+    "Artérite temporale et vision menacée : quelle conduite sans attendre la biopsie ?",
+    ["Corticoïdes à forte dose en urgence"],
+    ["Bolus de méthylprednisolone", "Hospitalisation"],
+    "Conduite",
+    "La biopsie reste positive plusieurs semaines après.",
+    ("PNDS Artérite à cellules géantes (Horton), 2024", "https://has-sante.fr/upload/docs/application/pdf/2024-03/pnds_acg_vf_1.pdf"), saisie=unique("+Corticoïdes à forte dose en urgence", "Aspirine seule pendant une semaine", "Méthotrexate après un mois", "Antalgiques et contrôle au CHU")))

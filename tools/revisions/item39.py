@@ -420,3 +420,10 @@ C(Carte("v71-039-08", "039-10", "sante-publique", "Mettre du temps de côté", "
     "Âge",
     "La ponction est possible jusqu’au 37e anniversaire.",
     ("Agence de la biomédecine · Rapport médical et scientifique, assistance médicale à la procréation", "https://www.agence-biomedecine.fr"), saisie=unique("+29 ans", "18 ans", "25 ans", "35 ans")))
+C(Carte("v71-039-09", "039-08", "complications", "Un ventre qui gonfle", "unique", 7,
+    "Stimulation par FSH puis hCG : quel accident iatrogène redouter ?",
+    ["Hyperstimulation ovarienne"],
+    ["Ascite, hémoconcentration", "Risque thromboembolique"],
+    "Accident",
+    "Une ovaire polykystique y expose davantage.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique, item 39 Assistance médicale à la procréation", "https://www.cngof.fr"), saisie=unique("+Hyperstimulation ovarienne", "Ménopause définitive", "Torsion tubaire bilatérale", "Goitre toxique")))

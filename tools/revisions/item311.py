@@ -1309,3 +1309,10 @@ C(Carte("v71-311-72", "311-04", "scores", "Grosse, mais contenue", "unique", 7,
     "Stade",
     "Au-delà de 10 cm, on parle de T2b.",
     ("Collège français des urologues · Référentiel", "https://www.urofrance.org"), saisie=unique("+T2", "T1", "T3", "T4")))
+C(Carte("v71-311-73", "311-05", "complications", "Le trajet de l’aiguille", "unique", 6,
+    "Ponction percutanée d’une masse du rein : probabilité de semer des cellules ?",
+    ["Très faible"],
+    ["Aiguille coaxiale", "Rares cas publiés"],
+    "Probabilité",
+    "Ce risque ne doit pas faire renoncer à une biopsie utile.",
+    ("CCAFU · Recommandations cancer du rein (2022-2024)", "https://www.urofrance.org"), saisie=unique("+Très faible", "Modérée", "Élevée", "Presque constante")))

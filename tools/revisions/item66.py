@@ -3297,3 +3297,24 @@ C(Carte("v71-066-112", "066-19", "maladies", "Après la première crise au super
     "Trouble",
     "Le DSM-5 le code désormais séparément.",
     ("AESP · Référentiel de psychiatrie et addictologie (4e éd.)", "https://www.asso-aesp.fr/wp-content/uploads/2024/04/EDN-Psychiatrie-et-addictologie-4ed-bd.pdf"), saisie=unique("+Agoraphobie", "Trichotillomanie", "Kleptomanie", "Anorexie mentale")))
+C(Carte("v71-066-113", "066-42", "prises-en-charge", "Quand plus rien ne marche", "unique", 7,
+    "Compulsions invalidantes malgré tout : quelle technique implante des électrodes ?",
+    ["Stimulation cérébrale profonde"],
+    ["Centres experts", "Déjà utilisée dans la maladie de Parkinson"],
+    "Technique",
+    "Elle reste réservée à la recherche et aux formes extrêmes.",
+    ("NICE CG31 · Trouble obsessionnel compulsif", "https://www.nice.org.uk/guidance/cg31"), saisie=unique("+Stimulation cérébrale profonde", "Stimulation magnétique externe", "Électroconvulsivothérapie", "Luminothérapie matinale")))
+C(Carte("v71-066-114", "066-12", "biologie", "Penser à la thyroïde", "unique", 4,
+    "Syndrome dépressif : dans quelle circonstance faire un bilan biologique ?",
+    ["Devant un premier épisode"],
+    ["TSH et calcémie", "Cause organique cherchée"],
+    "Circonstance",
+    "On élimine surtout une hypothyroïdie et une prise de toxiques.",
+    ("AESP · Référentiel de psychiatrie et addictologie (4e éd.)", "https://www.asso-aesp.fr/wp-content/uploads/2024/04/EDN-Psychiatrie-et-addictologie-4ed-bd.pdf"), saisie=unique("+Devant un premier épisode", "Après la guérison", "Devant un deuil récent", "Avant chaque psychothérapie")))
+C(Carte("v71-066-115", "066-42", "sante-publique", "Une maladie cachée", "unique", 7,
+    "Retard au diagnostic du TOC : quel ordre de grandeur ?",
+    ["Environ 7 à 10 ans"],
+    ["Honte des symptômes", "Début jeune"],
+    "Délai",
+    "Poser la question suffit souvent à lever le secret.",
+    ("NICE CG31 · Trouble obsessionnel compulsif", "https://www.nice.org.uk/guidance/cg31"), saisie=unique("+Environ 7 à 10 ans", "Environ 6 à 12 mois", "Environ 2 à 3 ans", "Environ 25 à 30 ans")))

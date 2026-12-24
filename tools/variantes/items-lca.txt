@@ -7532,3 +7532,10 @@ x Un test très sensible confirme la maladie ⇄ Un test très sensible écarte 
 ~ Visiteur médical : « avec p = 0,01, il est efficace à 99 % ». Quelle confusion fait-il ?
 - Effet peu dû au hasard / Test bilatéral possible / H0 rejetée au seuil fixé
 ~ Petit p confondu avec la probabilité que le traitement ne marche pas : quel énoncé faux ?
+
+@ r61-v71-lca-590
+= Algorithme d’IA diagnostique : sur quelles données juger sa performance finale ? ⇒ Un jeu de test distinct
+~ Surapprentissage, autre hôpital si possible : quelles données ?
+~ 99 % de réussite sur les radios ayant servi à l’apprentissage : que faut-il réclamer ?
+- Les images recopiées / Un avis d’expert isolé / Les cas publiés par l’auteur
+~ Modèle réglé puis évalué : que doit-on garder de côté dès le départ ?

@@ -611,3 +611,10 @@ C(Carte("v71-274-24", "274-07", "mecanismes", "Hors de la barrière", "unique", 
     "Région",
     "Elle capte directement les substances du sang.",
     ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 274 Vomissements de l’adulte", "https://www.snfge.org"), saisie=unique("+Area postrema", "Substance noire", "Noyau caudé", "Vermis cérébelleux")))
+C(Carte("v71-274-25", "274-03", "imagerie", "Une olive mesurée", "unique", 8,
+    "Vomissements en jet à cinq semaines : quelle mesure du muscle pylorique est anormale ?",
+    ["Au moins 3 mm"],
+    ["Canal long de 15 mm ou plus", "Alcalose hypochlorémique"],
+    "Mesure",
+    "L’épaisseur prime sur la longueur.",
+    ("Collège national des pédiatres universitaires · Pédiatrie, item 274 Vomissements de l’enfant", "https://www.sfpediatrie.com"), saisie=unique("+Au moins 3 mm", "Au moins 1 mm", "Au moins 10 mm", "Au moins 15 mm")))

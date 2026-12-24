@@ -460,3 +460,10 @@ C(Carte("v71-326-20", "326-05", "methodologie", "Compter les évités", "unique"
     "Nombre",
     "Il faut toujours citer la durée avec le NNT.",
     ("Collège national de pharmacologie médicale · Référentiel, item 326 Cadre réglementaire de la prescription", "https://pharmacomedicale.org"), saisie=unique("+5", "20", "40", "160")))
+C(Carte("v71-326-21", "326-04", "seuils", "Avant que la boîte se vide", "unique", 8,
+    "Morphine : passé quel délai le pharmacien déduit-il les jours écoulés ?",
+    ["3 jours"],
+    ["Ordonnance sécurisée", "Quantité restante"],
+    "Délai",
+    "Il ne délivre alors que la durée restant à courir.",
+    ("Code de la santé publique, art. L. 5121-12-1 (prescription hors AMM) et L. 5125-23 (substitution)", "https://www.legifrance.gouv.fr"), saisie=unique("+3 jours", "1 jour", "10 jours", "28 jours")))

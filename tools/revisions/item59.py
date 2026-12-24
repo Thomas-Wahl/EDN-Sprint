@@ -1585,3 +1585,10 @@ C(Carte("v71-059-64", "059-15", "germes", "La maladie des soldats", "unique", 7,
     "Bactérie",
     "Elle réapparaît chez les personnes sans abri.",
     ("Santé publique France · Inégalités sociales de santé", "https://www.santepubliquefrance.fr"), saisie=unique("+Bartonella quintana", "Rickettsia prowazekii", "Borrelia recurrentis", "Coxiella burnetii")))
+C(Carte("v71-059-65", "059-14", "sante-publique", "Ce qui se voit en premier", "unique", 6,
+    "Personnes précaires : quel état de santé est souvent le plus visiblement dégradé ?",
+    ["L’état bucco-dentaire"],
+    ["Renoncement aux soins", "Coût des prothèses"],
+    "État",
+    "La tuberculose y est aussi surreprésentée.",
+    ("Santé publique France · Inégalités sociales de santé", "https://www.santepubliquefrance.fr"), saisie=unique("+L’état bucco-dentaire", "L’état auditif", "L’état capillaire", "L’état vestibulaire")))

@@ -2438,3 +2438,10 @@ C(Carte("v71-278-129", "278-12", "imagerie", "Voir les canaux sans y entrer", "u
     "Examen",
     "L’écho-endoscopie est une alternative très sensible.",
     ("SNFGE · Référentiel de l’item ictère", "https://www.snfge.org/sites/www.snfge.org/files/SNFGE/Formation/dsn_cdu-hge_2022-decembre.pdf"), saisie=unique("+Une cholangio-IRM", "Une CPRE diagnostique", "Une laparoscopie", "Une biopsie du foie")))
+C(Carte("v71-278-130", "278-04", "medicaments", "La lumière et la bile", "unique", 6,
+    "Cholestase néonatale et lumière bleue : quel résultat ?",
+    ["Inefficace, peau bronze"],
+    ["Bilirubine conjuguée", "Selles décolorées"],
+    "Résultat",
+    "On cherche une atrésie des voies biliaires sans perdre de temps.",
+    ("HAS · Ictère du nouveau-né, sortie de maternité", "https://www.has-sante.fr"), saisie=unique("+Inefficace, peau bronze", "Efficace, peau pâle", "Inefficace, peau bleue", "Efficace, brûlures fréquentes")))

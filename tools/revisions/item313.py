@@ -462,3 +462,10 @@ C(Carte("v71-313-17", "313-10", "signes", "La lampe derrière la bourse", "uniqu
     "Diagnostic",
     "Le liquide masque le testicule à la palpation.",
     ("CCAFU · Recommandations françaises du comité de cancérologie de l’AFU, tumeurs germinales du testicule", "https://www.urofrance.org"), saisie=unique("+Hydrocèle", "Cancer du testicule", "Hernie inguino-scrotale", "Hématocèle")))
+C(Carte("v71-313-18", "313-06", "prises-en-charge", "Avant le bloc", "unique", 7,
+    "Masse testiculaire suspecte à 26 ans : quelle mesure de fertilité avant l’opération ?",
+    ["Conservation du sperme"],
+    ["CECOS", "Traitements toxiques à venir"],
+    "Mesure",
+    "On ne retarde pas la chirurgie si l’état ne le permet pas.",
+    ("Collège français des urologues · Référentiel, item 313 Tumeurs du testicule", "https://www.urofrance.org"), saisie=unique("+Conservation du sperme", "Injection de testostérone", "Dosage de l’AMH", "Ponction de l’hydrocèle")))

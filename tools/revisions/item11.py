@@ -1346,3 +1346,24 @@ C(Carte("v71-011-67", "011-07", "sante-publique", "« Mais non, ce n’est rien 
     "Terme",
     "Elle retarde souvent le diagnostic d’endométriose.",
     ("CNGOF · Consentement aux actes gynécologiques et obstétricaux", "https://www.cngof.fr"), saisie=unique("+Invalidation", "Empathie", "Reformulation", "Transfert")))
+C(Carte("v71-011-68", "011-08", "sante-publique", "Personne n’a voulu faire mal", "unique", 6,
+    "Que reconnaît la notion de violence institutionnelle ?",
+    ["Une organisation peut maltraiter sans auteur"],
+    ["Rythmes imposés", "Règles sans souplesse"],
+    "Principe",
+    "Horaires, manque de personnel et routines peuvent suffire.",
+    ("HAS · Bientraitance et maltraitance ordinaire", "https://www.has-sante.fr"), saisie=unique("+Une organisation peut maltraiter sans auteur", "Un soignant maltraite par intention", "Un patient provoque souvent les faits", "Une famille porte seule la faute")))
+C(Carte("v71-011-69", "011-07", "sante-publique", "Un drap posé à temps", "unique", 6,
+    "Prévenir les violences liées au soin : que respecter pendant un examen intime ?",
+    ["La pudeur"],
+    ["Paravent", "Accord redemandé"],
+    "Point à respecter",
+    "On explique le geste avant de le faire.",
+    ("CNGOF · Consentement aux actes gynécologiques et obstétricaux", "https://www.cngof.fr"), saisie=unique("+La pudeur", "La durée affichée", "Le silence complet", "L’ordre alphabétique")))
+C(Carte("v71-011-70", "011-03", "sante-publique", "Rien dans son dos", "unique", 6,
+    "Signalement de violences conjugales : que s’efforce d’obtenir le médecin ?",
+    ["L’accord de la victime"],
+    ["Loi du 30 juillet 2020", "Emprise à évaluer"],
+    "Préalable",
+    "En cas de danger immédiat et d’emprise, on peut s’en passer.",
+    ("HAS · Repérage des femmes victimes de violences au sein du couple (2019)", "https://www.has-sante.fr"), saisie=unique("+L’accord de la victime", "L’aveu de l’auteur", "L’autorisation du maire", "L’avis de la famille")))

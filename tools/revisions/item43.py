@@ -805,3 +805,10 @@ C(Carte("v71-043-27", "043-06", "mecanismes", "Sans œstrogènes", "unique", 6,
     "Évolution",
     "C’est la première cause de saignement après 60 ans.",
     ("CNGOF · Ménométrorragies, recommandations 2008 ; prise en charge des myomes 2011, actualisation 2022", "https://www.cngof.fr"), saisie=unique("+Atrophie", "Hyperplasie", "Décidualisation", "Ossification")))
+C(Carte("v71-043-28", "043-05", "imagerie", "Quand la muqueuse est fine", "unique", 6,
+    "Échographie d’une femme de 44 ans avec ménorragies : quand mesurer l’endomètre ?",
+    ["Juste après les règles"],
+    ["Muqueuse au plus mince", "Polype mieux visible"],
+    "Moment",
+    "En phase lutéale, l’épaisseur physiologique gêne.",
+    ("Collège national des gynécologues et obstétriciens français · Référentiel de gynécologie, item 43", "https://www.cngof.fr"), saisie=unique("+Juste après les règles", "La veille des règles", "Au milieu du cycle", "Une semaine après l’ovulation")))

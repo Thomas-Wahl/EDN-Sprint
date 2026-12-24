@@ -3763,3 +3763,17 @@ C(Carte("v71-267-150", "267-11", "etiologies", "Le remède de la salière", "uni
     "Produit",
     "Il faut l’interdire en cas d’insuffisance rénale.",
     ("UK Kidney Association · Hyperkaliémie (2023)", "https://www.ukkidney.org/sites/renal.org/files/FINAL%20VERSION%20-%20UKKA%20CLINICAL%20PRACTICE%20GUIDELINE%20-%20MANAGEMENT%20OF%20HYPERKALAEMIA%20IN%20ADULTS%20-%20191223_0.pdf"), saisie=unique("+Sel de régime", "Édulcorant", "Levure de bière", "Vinaigre de cidre")))
+C(Carte("v71-267-151", "267-28", "signes", "Muet et paralysé", "unique", 7,
+    "Hyponatrémie corrigée trop vite : quels déficits au troisième jour ?",
+    ["Tétraparésie et dysarthrie"],
+    ["Démyélinisation du pont", "IRM retardée"],
+    "Déficits",
+    "Le malade peut évoluer vers un locked-in syndrome.",
+    ("AAFP · Troubles de la natrémie (2023)", "https://www.aafp.org/afp/2023/1100/sodium-disorders-hyponatremia-hypernatremia.pdf"), saisie=unique("+Tétraparésie et dysarthrie", "Cécité et surdité", "Chorée et tics", "Aphasie et hémianopsie")))
+C(Carte("v71-267-152", "267-33", "complications", "L’eau rentre trop vite", "unique", 6,
+    "Déshydratation chronique avec natrémie à 165 : que risque une correction rapide ?",
+    ["Œdème cérébral"],
+    ["Osmoles idiogènes", "10 mmol/L par jour au plus"],
+    "Risque",
+    "C’est l’inverse du danger des hyponatrémies.",
+    ("AAFP · Troubles de la natrémie (2023)", "https://www.aafp.org/afp/2023/1100/sodium-disorders-hyponatremia-hypernatremia.pdf"), saisie=unique("+Œdème cérébral", "Myélinolyse centropontine", "Hématome extradural", "Hydrocéphalie")))

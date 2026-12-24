@@ -1091,3 +1091,10 @@ C(Carte("v71-233-42", "233-08", "seuils", "Une valve qui vieillit", "unique", 7,
     "Échéance",
     "Une réintervention par cathéter est parfois possible.",
     ("ESC/EACTS · Guidelines for the management of valvular heart disease, Eur Heart J 2021", "https://doi.org/10.1093/eurheartj/ehab395"), saisie=unique("+Après 10 à 15 ans", "Après 1 à 2 ans", "Après 3 à 5 ans", "Après 30 à 40 ans")))
+C(Carte("v71-233-43", "233-11", "medicaments", "Sans ouvrir le thorax", "unique", 6,
+    "Valve aortique par voie fémorale : quel profil de patient ?",
+    ["Âge élevé ou haut risque"],
+    ["Décision en Heart Team", "Dès 75 ans environ"],
+    "Profil",
+    "Avant 70 ans, on préfère la chirurgie si le risque est faible.",
+    ("ESC/EACTS · Guidelines for the management of valvular heart disease, Eur Heart J 2021", "https://doi.org/10.1093/eurheartj/ehab395"), saisie=unique("+Âge élevé ou haut risque", "Âge jeune et bicuspidie", "Endocardite active", "Insuffisance mitrale pure")))

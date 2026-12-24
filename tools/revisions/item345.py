@@ -426,3 +426,10 @@ C(Carte("v71-345-14", "345-06", "etiologies", "Né trop tôt", "unique", 2,
     "Antécédent",
     "Des épisodes répétés comptent également.",
     ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, item 345", "https://www.sfpediatrie.com"), saisie=unique("+La prématurité", "La présentation du sommet", "Le poids élevé", "L’allaitement maternel")))
+C(Carte("v71-345-15", "345-05", "mecanismes", "Bleu de colère", "unique", 7,
+    "Pleurs, apnée en expiration, cyanose brève à 10 mois : quel mécanisme ?",
+    ["Spasme du sanglot"],
+    ["Reprise spontanée", "Facteur déclenchant constant"],
+    "Mécanisme",
+    "Une carence en fer en augmente la fréquence.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, item 345", "https://www.sfpediatrie.com"), saisie=unique("+Spasme du sanglot", "Crise d’épilepsie", "Fausse route", "Bronchospasme")))

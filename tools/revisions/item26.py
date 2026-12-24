@@ -660,3 +660,10 @@ C(Carte("v71-026-32", "026-05", "imagerie", "Sans rayons ni contraste", "unique"
     "Imagerie",
     "Le scanner reste possible si elle n’est pas disponible.",
     ("SFR-CIRTACI · Imagerie et grossesse : irradiation et produits de contraste (guide du bon usage des examens d’imagerie)", "https://gbu.radiologie.fr"), saisie=unique("+IRM sans gadolinium", "IRM avec gadolinium", "Scanner pelvien en premier", "Radiographie d’abdomen")))
+C(Carte("v71-026-33", "026-03", "seuils", "Avant de la laisser sortir", "unique", 7,
+    "Choc sur le ventre en fin de grossesse : quelle durée minimale de monitorage ?",
+    ["Au moins 4 heures"],
+    ["Risque d’hématome rétroplacentaire", "Contractions surveillées"],
+    "Durée",
+    "Un tracé anormal ou des contractions font prolonger.",
+    ("CNGOF · Référentiel d’obstétrique, item 26 Douleur abdominale aiguë chez la femme enceinte", "https://cngof.fr"), saisie=unique("+Au moins 4 heures", "Au moins 20 minutes", "Au moins 48 heures", "Au moins 7 jours")))

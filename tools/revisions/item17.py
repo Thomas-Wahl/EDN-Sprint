@@ -251,3 +251,10 @@ C(Carte("v71-017-04", "017-05", "prises-en-charge", "La balance connectée", "un
     "Acte",
     "Un professionnel interprète les données recueillies au domicile.",
     ("HAS · Qualité et sécurité des actes de téléconsultation et de téléexpertise, fiche mémo (2019)", "https://www.has-sante.fr"), saisie=unique("+Télésurveillance", "Téléexpertise", "Téléconsultation", "Télésoin")))
+C(Carte("v71-017-05", "017-03", "sante-publique", "Avant de commencer l’appel", "unique", 5,
+    "Consultation vidéo : par quelle vérification commencer ?",
+    ["Son identité"],
+    ["Pièce montrée à la caméra", "Consentement ensuite"],
+    "Vérification",
+    "On note aussi l’adresse, utile en cas d’urgence.",
+    ("HAS · Qualité et sécurité des actes de téléconsultation et de téléexpertise, fiche mémo (2019)", "https://www.has-sante.fr"), saisie=unique("+Son identité", "Sa fibre optique", "Sa profession", "Sa mutuelle")))

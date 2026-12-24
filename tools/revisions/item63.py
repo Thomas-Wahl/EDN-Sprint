@@ -1530,3 +1530,17 @@ C(Carte("v71-063-65", "063-04", "maladies", "L’humeur est neutre, le délire r
     "Diagnostic",
     "Les symptômes psychotiques y suivent les épisodes de l’humeur.",
     ("American Psychiatric Association · DSM-5-TR", "https://www.psychiatry.org/psychiatrists/practice/dsm"), saisie=unique("+Trouble bipolaire psychotique", "Trouble schizoaffectif", "Schizophrénie", "Trouble délirant persistant")))
+C(Carte("v71-063-66", "063-13", "etiologies", "Quand le cerveau est malade", "unique", 6,
+    "Délire aigu : quels signes neurologiques orientent vers une cause organique ?",
+    ["Des crises épileptiques"],
+    ["Imagerie et EEG", "Encéphalite à écarter"],
+    "Signes",
+    "Une confusion ou un début tardif orientent aussi.",
+    ("Collège national des universitaires de psychiatrie · Référentiel", "https://www.asso-aesp.fr"), saisie=unique("+Des crises épileptiques", "Des idées de grandeur", "Des voix intérieures", "Des insomnies répétées")))
+C(Carte("v71-063-67", "063-11", "signes", "Un faux syndrome négatif", "unique", 6,
+    "Visage figé sous halopéridol : qu’est-ce qui peut mimer un syndrome négatif ?",
+    ["Un syndrome extrapyramidal"],
+    ["Rigidité, akinésie", "Dose à réduire"],
+    "Imitation",
+    "Une dépression peut aussi donner cet aspect.",
+    ("Collège national des universitaires de psychiatrie · Référentiel", "https://www.asso-aesp.fr"), saisie=unique("+Un syndrome extrapyramidal", "Un syndrome cérébelleux", "Un syndrome confusionnel", "Un syndrome vestibulaire")))

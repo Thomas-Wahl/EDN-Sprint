@@ -1513,3 +1513,17 @@ C(Carte("v71-132-63", "132-12", "prises-en-charge", "Avant tout psychotrope", "u
     "Étape",
     "Fécalome, infection et iatrogénie sont les coupables habituels.",
     ("HAS · Maladie d’Alzheimer et troubles du comportement perturbateurs (2009)", "https://www.has-sante.fr"), saisie=unique("+Rechercher une cause somatique", "Augmenter le donépézil", "Prescrire un neuroleptique", "Organiser un placement")))
+C(Carte("v71-132-64", "132-09", "prises-en-charge", "Souffler sans séparer", "unique", 5,
+    "Quelle structure occupe le malade pendant que le conjoint souffle ?",
+    ["Accueil de jour"],
+    ["Retour chaque soir", "Financé en partie par l’APA"],
+    "Structure",
+    "L’hébergement temporaire prend le relais plusieurs semaines.",
+    ("HAS · Guide parcours de soins des patients présentant un trouble neurocognitif (2018)", "https://www.has-sante.fr"), saisie=unique("+Accueil de jour", "Unité de soins intensifs", "Foyer de vie", "Maison des adolescents")))
+C(Carte("v71-132-65", "132-07", "signes", "Dix heures dix", "unique", 7,
+    "Test de l’horloge : que teste-t-il en plus de la mémoire ?",
+    ["Fonctions exécutives et visuospatiales"],
+    ["Papier et crayon", "Deux minutes"],
+    "Domaines",
+    "Il complète le MMSE, peu sensible à ces atteintes.",
+    ("HAS · Maladie d’Alzheimer et maladies apparentées : diagnostic et prise en charge (2011)", "https://www.has-sante.fr"), saisie=unique("+Fonctions exécutives et visuospatiales", "Audition et langage parlé", "Humeur et motivation", "Praxies buccales et calcul")))

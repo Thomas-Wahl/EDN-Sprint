@@ -1902,3 +1902,10 @@ C(Carte("v71-101-96", "101-10", "imagerie", "L’oreille, la bulle, la face", "u
     "Image",
     "La PCR peut confirmer le virus varicelle-zona.",
     ("Collège français d’ORL · Paralysie faciale", "https://www.orlfrance.org"), saisie=unique("+Rehaussement des nerfs VII et VIII", "Atrophie du nerf optique", "Hypersignal du cervelet", "Dilatation des ventricules latéraux")))
+C(Carte("v71-101-97", "101-07", "medicaments", "Un antiviral, oui mais", "unique", 6,
+    "Paralysie a frigore : dans quel délai débuter les corticoïdes ?",
+    ["Dans les 72 h"],
+    ["Prednisone 1 mg/kg/j", "Œil protégé"],
+    "Délai",
+    "L’antiviral seul n’est pas recommandé.",
+    ("Collège français d’ORL · Paralysie faciale", "https://www.orlfrance.org"), saisie=unique("+Dans les 72 h", "Dans les 3 semaines", "Dans les 2 mois", "Après l’EMG")))

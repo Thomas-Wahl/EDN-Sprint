@@ -988,3 +988,17 @@ C(Carte("v71-257-44", "257-07", "signes", "Gonflées dès la naissance", "unique
     "Territoire",
     "Le lymphœdème primitif touche surtout les femmes.",
     ("Collège des enseignants de médecine vasculaire · Référentiel, item 257", "https://www.vasculaire.com"), saisie=unique("+Membres inférieurs", "Membres supérieurs", "Face", "Paroi abdominale")))
+C(Carte("v71-257-45", "257-01", "signes", "La marque du doigt", "unique", 6,
+    "Godet indolore aux chevilles : quel signe clinique ?",
+    ["Œdème"],
+    ["Mou, blanc, déclive", "Secteur interstitiel"],
+    "Signe",
+    "Il traduit une rétention de sel et d’eau ou une fuite.",
+    ("Collège universitaire des enseignants de néphrologie · Référentiel, item 257", "https://cuen.fr"), saisie=unique("+Œdème", "Lymphangite", "Érythème noueux", "Cellulite infectieuse")))
+C(Carte("v71-257-46", "257-01", "seuils", "La balance avant l’œil", "unique", 6,
+    "Combien de kilos d’eau et de sel avant de voir gonfler les jambes ?",
+    ["≈ 3 à 5 kg"],
+    ["Pesée quotidienne", "Rétention cachée"],
+    "Quantité",
+    "D’où l’intérêt de la balance dans l’insuffisance cardiaque.",
+    ("Collège universitaire des enseignants de néphrologie · Référentiel, item 257", "https://cuen.fr"), saisie=unique("+≈ 3 à 5 kg", "≈ 0,1 à 0,3 kg", "≈ 10 à 15 kg", "≈ 20 à 25 kg")))

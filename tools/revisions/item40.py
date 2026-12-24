@@ -685,3 +685,10 @@ C(Carte("v71-040-20", "040-09", "imagerie", "Une roue sur l’écran", "unique",
     "Infection",
     "Une image normale ne l’élimine pas.",
     ("CNGOF · Référentiel de gynécologie, item 40 Algies pelviennes chez la femme", "https://cngof.fr"), saisie=unique("+Salpingite", "Cystite", "Vaginose", "Bartholinite")))
+C(Carte("v71-040-21", "040-02", "complications", "Du pelvis au foie", "unique", 6,
+    "Quelle infection pelvienne se complique de périhépatite ?",
+    ["Salpingite aiguë"],
+    ["Chlamydia trachomatis", "Douleur de l’hypochondre droit"],
+    "Infection",
+    "C’est le syndrome de Fitz-Hugh-Curtis.",
+    ("CNGOF · Référentiel de gynécologie, item 40 Algies pelviennes chez la femme", "https://cngof.fr"), saisie=unique("+Salpingite aiguë", "Cystite aiguë", "Vaginose bactérienne", "Bartholinite aiguë")))

@@ -1727,3 +1727,24 @@ C(Carte("v71-090-86", "090-07", "germes", "Une bouche sèche infectée", "unique
     "Germe",
     "L’hydratation fait partie du traitement.",
     ("Collège français d’ORL · Pathologie des glandes salivaires", "https://www.orlfrance.org"), saisie=unique("+Staphylococcus aureus", "Streptococcus pneumoniae", "Escherichia coli", "Haemophilus influenzae")))
+C(Carte("v71-090-87", "090-10", "complications", "Prévenir avant de prélever", "unique", 7,
+    "Prélever la lèvre inférieure pour un Sjögren : de quelle suite prévenir ?",
+    ["Hypoesthésie labiale"],
+    ["Rare", "Régresse souvent en quelques mois"],
+    "Suite",
+    "Le geste reste simple, sous anesthésie locale.",
+    ("HAS · PNDS syndrome de Gougerot-Sjögren", "https://www.has-sante.fr"), saisie=unique("+Hypoesthésie labiale", "Paralysie faciale", "Sécheresse buccale", "Perte du goût")))
+C(Carte("v71-090-88", "090-10", "mecanismes", "Une lèvre endormie", "unique", 7,
+    "BGSA : que peut couper le bistouri sous la muqueuse ?",
+    ["Un filet nerveux"],
+    ["Branche du nerf mentonnier", "Zone engourdie"],
+    "Structure",
+    "Une incision parallèle à ses branches réduit le risque.",
+    ("HAS · PNDS syndrome de Gougerot-Sjögren", "https://www.has-sante.fr"), saisie=unique("+Un filet nerveux", "Un canal parotidien", "Un tendon masséter", "Un sinus veineux")))
+C(Carte("v71-090-89", "090-09", "prises-en-charge", "Un voisin précieux", "unique", 6,
+    "Parotidectomie : que devient le nerf facial pendant l’opération ?",
+    ["Il est disséqué et préservé"],
+    ["Monitorage", "Tumeur bénigne"],
+    "Devenir",
+    "Une parésie transitoire reste fréquente.",
+    ("Collège français d’ORL · Pathologie des glandes salivaires", "https://www.orlfrance.org"), saisie=unique("+Il est disséqué et préservé", "Il est coupé puis suturé", "Il est ignoré du chirurgien", "Il est retiré avec la glande")))

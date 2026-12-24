@@ -2578,3 +2578,31 @@ C(Carte("v71-335-115", "335-03", "imagerie", "Le visage et ce qu’il cache", "u
     "Territoires",
     "Le rachis cervical s’ajoute au moindre doute.",
     ("R2C · Item 335, traumatisme maxillo-facial et oculaire", "https://www.s-ecn.com/sites/default/files/ITEM-R2C%20335%20-%20TRAUMATISME%20MAXILLO-FACIAL%20ET%20OCULAIRE%20-V2.pdf"), saisie=unique("+Cérébral et massif facial", "Thorax et bassin seuls", "Rachis lombaire seul", "Orbites seules")))
+C(Carte("v71-335-116", "335-19", "prises-en-charge", "Un muscle pris au piège", "unique", 6,
+    "Plancher de l’orbite cassé : quel signe oculaire impose le bloc rapidement ?",
+    ["Limitation douloureuse du regard vertical"],
+    ["Droit inférieur", "Enfant"],
+    "Signe",
+    "Une bradycardie ou des vomissements renforcent l’urgence.",
+    ("Collège de chirurgie maxillo-faciale et stomatologie · Référentiel", "https://www.sfscmfco.fr"), saisie=unique("+Limitation douloureuse du regard vertical", "Ecchymose palpébrale en lunettes", "Hémorragie sous-conjonctivale étendue", "Hypoesthésie de la joue")))
+C(Carte("v71-335-117", "335-19", "signes", "Un nerf sous tension", "unique", 6,
+    "Réflexe oculocardiaque après un coup sur l’orbite : que montre le scope ?",
+    ["Une bradycardie"],
+    ["Nerf vague", "Désincarcération urgente"],
+    "Tracé",
+    "L’œil peut paraître presque blanc malgré la fracture.",
+    ("Collège de chirurgie maxillo-faciale et stomatologie · Référentiel", "https://www.sfscmfco.fr"), saisie=unique("+Une bradycardie", "Une fibrillation auriculaire", "Une extrasystolie", "Une tachycardie sinusale")))
+C(Carte("v71-335-118", "335-28", "prises-en-charge", "Ne pas pousser l’air", "unique", 6,
+    "Liquide clair du nez après un choc frontal : quel geste interdire ?",
+    ["Le mouchage"],
+    ["Risque de pneumencéphalie", "Beaucoup se tarissent seules"],
+    "Geste",
+    "La vaccination contre le pneumocoque est prescrite.",
+    ("R2C · Item 335, traumatisme maxillo-facial et oculaire", "https://www.s-ecn.com/sites/default/files/ITEM-R2C%20335%20-%20TRAUMATISME%20MAXILLO-FACIAL%20ET%20OCULAIRE%20-V2.pdf"), saisie=unique("+Le mouchage", "La position assise", "Le lavage des mains", "La lecture")))
+C(Carte("v71-335-119", "335-28", "sante-publique", "Un vaccin après la chute", "unique", 6,
+    "Rhinorrhée cérébrospinale : quelle vaccination est indiquée ?",
+    ["La vaccination antipneumococcique"],
+    ["Méningite à distance", "Bêta-2-transferrine"],
+    "Vaccination",
+    "Le risque infectieux dure des années si la fuite persiste.",
+    ("R2C · Item 335, traumatisme maxillo-facial et oculaire", "https://www.s-ecn.com/sites/default/files/ITEM-R2C%20335%20-%20TRAUMATISME%20MAXILLO-FACIAL%20ET%20OCULAIRE%20-V2.pdf"), saisie=unique("+La vaccination antipneumococcique", "La vaccination antitétanique seule", "La vaccination contre le zona", "La vaccination antirabique")))

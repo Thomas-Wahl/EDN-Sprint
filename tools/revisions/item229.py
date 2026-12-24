@@ -372,3 +372,10 @@ C(Carte("v71-229-19", "229-05", "prises-en-charge", "Ne pas aspirer d’air", "u
     "Temps respiratoire",
     "On l’allonge et on pose un pansement occlusif.",
     ("SF2H · Bonnes pratiques et gestion des risques associés au PICC et aux cathéters centraux (2013)", "https://www.sf2h.net"), saisie=unique("+Apnée ou expiration", "Inspiration profonde", "Toux répétée", "Position assise")))
+C(Carte("v71-229-20", "229-02", "prises-en-charge", "Piéger la bulle", "unique", 7,
+    "Bulles dans le ventricule droit : quelle position les immobilise ?",
+    ["Trendelenburg, décubitus latéral gauche"],
+    ["Oxygène à 100 %", "Aspiration par le cathéter"],
+    "Position",
+    "Occlure l’orifice de ponction est le tout premier geste.",
+    ("SF2H · Prévention des infections liées aux cathéters périphériques vasculaires et sous-cutanés (2019)", "https://www.sf2h.net"), saisie=unique("+Trendelenburg, décubitus latéral gauche", "Assis, jambes pendantes", "Décubitus ventral, tête haute", "Demi-assis, latéral droit")))

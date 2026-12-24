@@ -1567,3 +1567,31 @@ C(Carte("v71-004-34", "004-14", "medicaments", "Une glande sous la peau fine", "
     "Produit",
     "La peau immature laisse passer l’iode.",
     ("SF2H 2017 · Actualisation des précautions standard", "https://www.sf2h.net"), saisie=unique("+Povidone iodée", "Chlorhexidine alcoolique", "Hypochlorite de sodium", "Eau oxygénée")))
+C(Carte("v71-004-35", "004-09", "prises-en-charge", "Avant l’aiguille", "unique", 4,
+    "Pose de voie veineuse sur peau propre : quel antiseptique ?",
+    ["Solution alcoolique"],
+    ["Chlorhexidine 2 %", "Séchage spontané"],
+    "Produit",
+    "Elle agit plus vite que les solutions aqueuses.",
+    ("SF2H 2017 · Actualisation des précautions standard", "https://www.sf2h.net"), saisie=unique("+Solution alcoolique", "Eau oxygénée", "Sérum physiologique", "Hexamidine aqueuse")))
+C(Carte("v71-004-36", "004-09", "medicaments", "Une thyroïde trop jeune", "unique", 5,
+    "Bétadine chez un bébé de moins d’un mois : quelle famille d’antiseptiques éviter ?",
+    ["Dérivés iodés"],
+    ["Risque d’hypothyroïdie", "Passage cutané"],
+    "Famille",
+    "La grossesse et l’allaitement demandent la même prudence.",
+    ("SF2H 2017 · Actualisation des précautions standard", "https://www.sf2h.net"), saisie=unique("+Dérivés iodés", "Dérivés chlorés", "Biguanides aqueux", "Savons doux")))
+C(Carte("v71-004-37", "004-16", "prises-en-charge", "Quand l’œil voit la saleté", "unique", 4,
+    "Sang ou terre sur les mains : quelle technique d’hygiène ?",
+    ["Lavage au savon doux"],
+    ["Puis séchage par tamponnement", "Friction ensuite possible"],
+    "Technique",
+    "Le produit alcoolique ne nettoie pas.",
+    ("OMS · Recommandations pour l’hygiène des mains (2009)", "https://www.who.int"), saisie=unique("+Lavage au savon doux", "Friction hydroalcoolique seule", "Port de gants stériles", "Rinçage à l’eau chaude")))
+C(Carte("v71-004-38", "004-16", "germes", "Une coque trop dure", "unique", 5,
+    "C. difficile : quelle forme bactérienne résiste au gel des mains ?",
+    ["Spores"],
+    ["Survie des mois sur les surfaces", "Eau de Javel"],
+    "Forme bactérienne",
+    "Le lavage les élimine de façon mécanique.",
+    ("OMS · Recommandations pour l’hygiène des mains (2009)", "https://www.who.int"), saisie=unique("+Spores", "Biofilm", "Capsule polysaccharidique", "Pili sexuels")))

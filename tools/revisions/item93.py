@@ -2408,3 +2408,17 @@ C(Carte("v71-093-104", "093-04", "imagerie", "Ne pas s’arrêter à un étage",
     "Hauteur",
     "Un tiers des patients ont plusieurs étages atteints.",
     ("NICE · Compression médullaire métastatique, NG234", "https://www.nice.org.uk/guidance/ng234/resources/spinal-metastases-and-metastatic-spinal-cord-compression-pdf-66143896133317"), saisie=unique("+Rachis entier", "Rachis lombaire seul", "Rachis cervical seul", "Charnière thoracolombaire")))
+C(Carte("v71-093-105", "093-06", "complications", "Paralysé en deux heures", "unique", 6,
+    "AVK et paraplégie brutale avec douleur du dos : quelle compression ?",
+    ["Hématome épidural"],
+    ["IRM et antagonisation", "Laminectomie"],
+    "Compression",
+    "Une ponction lombaire sous anticoagulant y expose.",
+    ("NICE · Compression médullaire métastatique, NG234", "https://www.nice.org.uk/guidance/ng234/resources/spinal-metastases-and-metastatic-spinal-cord-compression-pdf-66143896133317"), saisie=unique("+Hématome épidural", "Hernie discale foraminale", "Méningiome", "Canal lombaire étroit")))
+C(Carte("v71-093-106", "093-09", "signes", "La douleur parle d’abord", "unique", 6,
+    "Dos douloureux d’un malade métastatique : quel siège et quelle évolution inquiètent ?",
+    ["Douleur thoracique progressive"],
+    ["Nocturne", "En ceinture"],
+    "Douleur",
+    "Elle précède le déficit de plusieurs semaines.",
+    ("NICE · Compression médullaire métastatique, NG234", "https://www.nice.org.uk/guidance/ng234/resources/spinal-metastases-and-metastatic-spinal-cord-compression-pdf-66143896133317"), saisie=unique("+Douleur thoracique progressive", "Douleur lombaire de l’effort", "Douleur cervicale matinale brève", "Douleur coccygienne assise")))

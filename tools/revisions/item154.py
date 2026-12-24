@@ -1763,3 +1763,17 @@ C(Carte("v71-154-77", "154-06", "scores", "Trois lettres sur quatre", "unique", 
     "Total",
     "L’âge ne rapporte de point qu’à partir de 65 ans.",
     ("SPILF-SPLF · Pneumonies aiguës communautaires (2025)", "https://www.infectiologie.com"), saisie=unique("+Score à 3", "Score à 1", "Score à 2", "Score à 4")))
+C(Carte("v71-154-78", "154-14", "signes", "Des crachats trompeurs", "unique", 6,
+    "Expectoration purulente d’un adulte sain : que prouve-t-elle ?",
+    ["Pas forcément une bactérie"],
+    ["Cellules desquamées", "Virus en cause 9 fois sur 10"],
+    "Valeur",
+    "Le changement de couleur ne justifie pas d’antibiotique.",
+    ("SPILF-SPLF · Pneumonies aiguës communautaires (2025)", "https://www.infectiologie.com"), saisie=unique("+Pas forcément une bactérie", "Une tuberculose active", "Une dilatation des bronches", "Une allergie saisonnière")))
+C(Carte("v71-154-79", "154-14", "seuils", "Tousser encore, c’est habituel", "unique", 6,
+    "Bronchite aiguë : jusqu’à combien de temps la toux est-elle compatible ?",
+    ["2 à 3 semaines"],
+    ["Guérison spontanée", "Prévenir évite une ordonnance"],
+    "Durée",
+    "Au-delà, on fait une radiographie.",
+    ("SPILF-SPLF · Pneumonies aiguës communautaires (2025)", "https://www.infectiologie.com"), saisie=unique("+2 à 3 semaines", "2 à 3 jours", "2 à 3 mois", "6 à 8 mois")))

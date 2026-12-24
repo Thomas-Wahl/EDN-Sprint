@@ -1665,3 +1665,24 @@ C(Carte("v71-310-80", "310-01", "mecanismes", "Deux zones, deux maladies", "uniq
     "Raison",
     "Elles coexistent souvent chez l’homme âgé.",
     ("AFU · Recommandations cancer de la prostate (CCAFU)", "https://www.urofrance.org"), saisie=unique("+Deux lésions indépendantes", "Fragments laissés en place", "Chirurgie trop tardive", "PSA resté élevé")))
+C(Carte("v71-310-81", "310-05", "medicaments", "Avant la paralysie", "unique", 6,
+    "Prostate métastatique et moelle menacée : quelle hormonothérapie agit le plus vite ?",
+    ["Une suppression androgénique rapide"],
+    ["Dégarélix", "Castration en quelques jours"],
+    "Hormonothérapie",
+    "Un agoniste seul exposerait à un pic de testostérone.",
+    ("AFU · Recommandations cancer de la prostate (CCAFU)", "https://www.urofrance.org"), saisie=unique("+Une suppression androgénique rapide", "Une supplémentation en testostérone", "Un œstrogène vaginal", "Un anti-aromatase")))
+C(Carte("v71-310-82", "310-06", "signes", "Un chiffre qui rassure trop", "unique", 6,
+    "PSA normal : quel signe d’examen justifie quand même un bilan prostatique ?",
+    ["Un toucher rectal suspect"],
+    ["Nodule dur", "IRM puis biopsies"],
+    "Signe",
+    "Le PSA est propre à l’organe, pas au cancer.",
+    ("AFU · Recommandations cancer de la prostate (CCAFU)", "https://www.urofrance.org"), saisie=unique("+Un toucher rectal suspect", "Une nycturie isolée", "Une hémorroïde", "Une prostate souple et grosse")))
+C(Carte("v71-310-83", "310-05", "signes", "Le cliché du rachis", "unique", 6,
+    "Métastases osseuses de la prostate : quel aspect radiologique ?",
+    ["Souvent ostéocondensantes"],
+    ["Vertèbre ivoire", "Phosphatases alcalines élevées"],
+    "Aspect",
+    "Les douleurs du rachis font redouter une compression.",
+    ("AFU · Recommandations cancer de la prostate (CCAFU)", "https://www.urofrance.org"), saisie=unique("+Souvent ostéocondensantes", "Souvent soufflantes", "Souvent invisibles à la scintigraphie", "Souvent kystiques")))

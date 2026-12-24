@@ -1549,3 +1549,24 @@ C(Carte("v71-032-82", "032-08", "mecanismes", "Rendez-vous manqué", "unique", 7
     "Accolement",
     "La fente palatine relève, elle, des processus palatins.",
     ("HAS · Sortie de maternité après accouchement (2014)", "https://www.has-sante.fr"), saisie=unique("+Bourgeons nasal médial et maxillaire", "Bourgeons mandibulaires droit et gauche", "Lames palatines entre elles", "Premier et deuxième arcs")))
+C(Carte("v71-032-83", "032-03", "scores", "Trois photos d’un nouveau-né", "unique", 6,
+    "Virginia Apgar : à quelles minutes de vie calcule-t-on son score ?",
+    ["1, 5 et 10 minutes"],
+    ["Cinq critères", "Cotation de 0 à 10"],
+    "Minutes",
+    "La réanimation n’attend pas la première cotation.",
+    ("ERC 2021 · Réanimation du nouveau-né", "https://doi.org/10.1016/j.resuscitation.2021.02.014"), saisie=unique("+1, 5 et 10 minutes", "0, 2 et 4 minutes", "5, 15 et 30 minutes", "10, 20 et 60 minutes")))
+C(Carte("v71-032-84", "032-08", "signes", "Une bouche à explorer", "unique", 6,
+    "Nouveau-né : comment ne pas méconnaître une fente postérieure de la bouche ?",
+    ["Inspection et palpation du palais"],
+    ["Doigt ganté", "Abaisse-langue et lampe"],
+    "Geste",
+    "Une forme sous-muqueuse se sent plus qu’elle ne se voit.",
+    ("HAS · Sortie de maternité après accouchement (2014)", "https://www.has-sante.fr"), saisie=unique("+Inspection et palpation du palais", "Percussion et auscultation du cou", "Mesure du périmètre crânien", "Radiographie du thorax")))
+C(Carte("v71-032-85", "032-08", "maladies", "Petit menton, langue en arrière", "unique", 6,
+    "Nouveau-né qui s’étouffe sur le dos, menton fuyant : quelle séquence ?",
+    ["Séquence de Pierre Robin"],
+    ["Couchage ventral", "Fente palatine"],
+    "Séquence",
+    "Une canule nasopharyngée aide dans les formes sévères.",
+    ("HAS · Sortie de maternité après accouchement (2014)", "https://www.has-sante.fr"), saisie=unique("+Séquence de Pierre Robin", "Séquence de Potter", "Syndrome de Turner", "Syndrome de Goldenhar")))

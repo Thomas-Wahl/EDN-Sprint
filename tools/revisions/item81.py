@@ -1600,3 +1600,24 @@ C(Carte("v71-081-81", "081-04", "signes", "La lampe qui passe d’un œil à l�
     "Nerf",
     "Les deux pupilles se dilatent quand la lumière passe du côté malade.",
     ("Collège des ophtalmologistes universitaires de France · Référentiel", "https://www.sfo-online.fr"), saisie=unique("+Optique gauche", "Optique droit", "Oculomoteur gauche", "Trochléaire gauche")))
+C(Carte("v71-081-82", "081-05", "mecanismes", "Une réponse électrique", "unique", 6,
+    "ERG plat et rétinite pigmentaire : quelles cellules ne répondent plus ?",
+    ["Les photorécepteurs"],
+    ["Flash lumineux", "Cônes et bâtonnets"],
+    "Cellules",
+    "Les potentiels évoqués étudient, eux, les voies optiques.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel", "https://www.sfo-online.fr"), saisie=unique("+Les photorécepteurs", "Les cellules cornéennes", "Les fibres du nerf optique", "Les cellules du cristallin")))
+C(Carte("v71-081-83", "081-06", "signes", "Une urgence de la rétine", "unique", 6,
+    "DMLA exsudative : quel symptôme récent impose un avis rapide ?",
+    ["Des métamorphopsies"],
+    ["Grille d’Amsler", "Injections intravitréennes"],
+    "Symptôme",
+    "La forme atrophique, elle, évolue lentement.",
+    ("Assurance Maladie · DMLA", "https://www.ameli.fr/assure/sante/themes/dmla/comprendre-dmla"), saisie=unique("+Des métamorphopsies", "Des larmoiements", "Des démangeaisons", "Des phosphènes au réveil")))
+C(Carte("v71-081-84", "081-05", "imagerie", "Derrière un rideau blanc", "unique", 6,
+    "Hémorragie dense du vitré : comment repérer un décollement de rétine ?",
+    ["L’échographie B"],
+    ["Sonde sur la paupière", "Décollement cherché"],
+    "Examen",
+    "Le champ visuel, lui, suit le glaucome.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel", "https://www.sfo-online.fr"), saisie=unique("+L’échographie B", "L’OCT", "L’angiographie", "Le champ visuel")))

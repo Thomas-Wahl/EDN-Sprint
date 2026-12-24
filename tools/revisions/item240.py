@@ -902,3 +902,10 @@ C(Carte("v71-240-35", "240-03", "biologie", "De l’insuline qui vient d’aille
     "Dosage",
     "Sous sulfamide pris en cachette, il est élevé.",
     ("Société francophone du diabète · Référentiels et prises de position", "https://www.sfdiabete.org"), saisie=unique("+Un peptide C bas", "Une proinsuline haute", "Un cortisol effondré", "Un glucagon haut")))
+C(Carte("v71-240-36", "240-02", "mecanismes", "Se taire d’abord", "unique", 5,
+    "Glycémie qui passe sous 0,8 g/L : que fait la cellule bêta ?",
+    ["Arrêt de l’insuline"],
+    ["Avant tout symptôme", "Glucagon ensuite"],
+    "Réponse",
+    "Dans le diabète de type 1, ce frein n’existe plus.",
+    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques · Référentiel, item 240", "https://www.sfendocrino.org"), saisie=unique("+Arrêt de l’insuline", "Sécrétion de glucagon", "Libération de cortisol", "Stockage du glycogène")))

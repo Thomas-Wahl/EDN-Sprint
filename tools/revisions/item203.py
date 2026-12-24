@@ -2160,3 +2160,17 @@ C(Carte("v71-203-102", "203-12", "imagerie", "Une sonde plutôt qu’un cliché 
     "Examen",
     "Elle fait mieux que la radiographie au lit pour le pneumothorax.",
     ("Collège des enseignants de pneumologie · Dyspnée", "https://cep-pneumo.org"), saisie=unique("+Échographie pleuropulmonaire", "Radiographie au lit", "Scanner spiralé", "Scintigraphie")))
+C(Carte("v71-203-103", "203-04", "signes", "Le cou qui se remplit", "unique", 6,
+    "Quel signe du cou traduit la défaillance droite d’un asphyxique ?",
+    ["Turgescence jugulaire"],
+    ["Assis à 45°", "Reflux hépatojugulaire"],
+    "Signe",
+    "Les marbrures traduisent, elles, un état de choc.",
+    ("Collège des enseignants de pneumologie · Dyspnée", "https://cep-pneumo.org"), saisie=unique("+Turgescence jugulaire", "Goitre plongeant", "Pouls carotidien ample", "Contracture du trapèze")))
+C(Carte("v71-203-104", "203-09", "etiologies", "Plus de voix, plus d’air", "unique", 7,
+    "Syndrome de pénétration avec aphonie : quel diagnostic ?",
+    ["Corps étranger laryngé"],
+    ["Apyrexie", "Manœuvre de Heimlich si asphyxie"],
+    "Diagnostic",
+    "S’il passe dans une bronche, le cornage disparaît.",
+    ("Collège des enseignants de pneumologie · Dyspnée", "https://cep-pneumo.org"), saisie=unique("+Corps étranger laryngé", "Laryngite sous-glottique", "Épiglottite", "Laryngomalacie")))

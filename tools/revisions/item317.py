@@ -527,3 +527,24 @@ C(Carte("v71-317-12", "317-05", "prises-en-charge", "Oser arrêter", "unique", 8
     "Condition",
     "Une reprise du traitement restaure presque toujours la réponse.",
     ("Société française d’hématologie · Référentiel d’hématologie, item 317 Syndromes myéloprolifératifs", "https://sfh.hematologie.net"), saisie=unique("+Une réponse moléculaire profonde prolongée", "Une rémission hématologique seule", "Une splénectomie préalable", "Une greffe autologue")))
+C(Carte("v71-317-13", "317-03", "seuils", "Un sang moins épais", "unique", 4,
+    "Vaquez et saignées : quelle cible d’hématocrite ?",
+    ["< 45 %"],
+    ["Aspirine associée", "Moins de thromboses"],
+    "Cible",
+    "Un essai a montré quatre fois moins d’accidents vasculaires.",
+    ("Société française d’hématologie · Référentiel d’hématologie, item 317 Syndromes myéloprolifératifs", "https://sfh.hematologie.net"), saisie=unique("+< 45 %", "< 25 %", "< 55 %", "< 65 %")))
+C(Carte("v71-317-14", "317-03", "biologie", "Un hémogramme qui parle", "unique", 4,
+    "Quel hémogramme fait découvrir une LMC sans aucun symptôme ?",
+    ["Hyperleucocytose avec myélémie"],
+    ["Basophilie", "Chromosome Philadelphie"],
+    "Hémogramme",
+    "La splénomégalie donne une pesanteur à gauche.",
+    ("Société française d’hématologie · Référentiel d’hématologie, item 317 Syndromes myéloprolifératifs", "https://sfh.hematologie.net"), saisie=unique("+Hyperleucocytose avec myélémie", "Neutropénie avec monocytose", "Lymphopénie avec anémie", "Pancytopénie avec blastes")))
+C(Carte("v71-317-15", "317-05", "medicaments", "La révolution des années 2000", "unique", 6,
+    "BCR-ABL1 positif : quelle classe prescrire d’abord ?",
+    ["Inhibiteur de tyrosine kinase"],
+    ["Imatinib", "Suivi par PCR"],
+    "Classe",
+    "L’allogreffe est devenue un recours exceptionnel.",
+    ("Société française d’hématologie · Référentiel d’hématologie, item 317 Syndromes myéloprolifératifs", "https://sfh.hematologie.net"), saisie=unique("+Inhibiteur de tyrosine kinase", "Anticorps anti-CD20", "Inhibiteur du protéasome", "Agent hypométhylant")))

@@ -1317,3 +1317,10 @@ C(Carte("v71-099-42", "099-04", "signes", "Ça rampe sur la peau", "unique", 2,
     "Trouble",
     "Le déficit de l’AIT est maximal d’emblée.",
     ("IHS · ICHD-3, classification internationale des céphalées (2018)", "https://doi.org/10.1177/0333102417738202"), saisie=unique("+Fourmillements qui remontent du bras", "Anesthésie brutale de tout l’hémicorps", "Douleur en éclair du V3", "Hypoesthésie en selle")))
+C(Carte("v71-099-43", "099-11", "imagerie", "Une névralgie trop engourdie", "unique", 5,
+    "Trijumeau douloureux et joue insensible entre les crises : que craindre ?",
+    ["Forme secondaire"],
+    ["SEP, neurinome", "IRM"],
+    "Type de névralgie",
+    "L’examen est normal dans la névralgie essentielle.",
+    ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Forme secondaire", "Forme familiale", "Forme psychogène", "Forme bénigne du sujet âgé")))

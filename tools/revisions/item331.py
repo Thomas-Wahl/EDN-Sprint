@@ -1589,3 +1589,10 @@ C(Carte("v71-331-74", "331-05", "seuils", "Le temps sans massage", "unique", 7,
     "Durée",
     "Chaque minute coûte environ 10 % de survie.",
     ("ERC 2021 · Réanimation avancée de l’adulte", "https://doi.org/10.1016/j.resuscitation.2021.02.010"), saisie=unique("+10 minutes", "1 minute", "30 minutes", "60 minutes")))
+C(Carte("v71-331-75", "331-12", "medicaments", "Un massage qui dure", "unique", 6,
+    "Arrêt cardiaque, ventricule droit dilaté à l’écho : quel traitement spécifique ?",
+    ["Thrombolyse"],
+    ["Alitement récent", "RCP prolongée 60 à 90 min"],
+    "Traitement",
+    "Le massage en cours ne la contre-indique pas.",
+    ("ERC 2021 · Réanimation avancée de l’adulte", "https://doi.org/10.1016/j.resuscitation.2021.02.010"), saisie=unique("+Thrombolyse", "Drainage pleural", "Calcium intraveineux", "Bicarbonate")))

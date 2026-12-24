@@ -603,3 +603,10 @@ C(Carte("v71-029-28", "029-01", "sante-publique", "Lui dire, ou pas encore ?", "
     "Réponse",
     "L’annoncer tôt permet pourtant d’adapter le poste.",
     ("Collège des enseignants hospitalo-universitaires de médecine et santé au travail · Référentiel, item 29", "https://www.chu-rouen.fr/sante-travail"), saisie=unique("+Non, ce n’est pas obligatoire", "Oui, sous huit jours", "Oui, avant dix semaines", "Oui, par lettre recommandée")))
+C(Carte("v71-029-29", "029-01", "complications", "Porter lourd en attendant", "unique", 7,
+    "Charges lourdes en fin de grossesse : que risque le nouveau-né ?",
+    ["Petit poids, prématurité"],
+    ["Contraintes physiques cumulées", "Aménagement possible"],
+    "Risque",
+    "Le médecin du travail peut faire adapter le poste.",
+    ("Collège des enseignants hospitalo-universitaires de médecine et santé au travail · Référentiel, item 29", "https://www.chu-rouen.fr/sante-travail"), saisie=unique("+Petit poids, prématurité", "Surdité, microcéphalie", "Macrosomie, hypoglycémie", "Fente palatine, cardiopathie")))

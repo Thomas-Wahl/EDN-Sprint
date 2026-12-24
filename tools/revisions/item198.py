@@ -953,3 +953,24 @@ C(Carte("v71-198-18", "198-15", "biologie", "Trouble, mais sans bactérie", "uni
     "Formule",
     "Un liquide mécanique contient moins de 1 000 éléments.",
     ("SFR · Recommandations pour la prise en charge de la goutte en France, 2020. Joint Bone Spine 2020;87:395-404", "https://doi.org/10.1016/j.jbspin.2020.05.002"), saisie=unique("+> 2 000, à neutrophiles", "< 500, à lymphocytes", "< 1 000, à monocytes", "< 200, sans cellule")))
+C(Carte("v71-198-19", "198-10", "signes", "Des boules blanches", "unique", 6,
+    "Dépôts visibles sous la peau de l’oreille : quelle forme de la maladie goutteuse ?",
+    ["Goutte tophacée"],
+    ["Avis du rhumatologue", "Cible d’uricémie plus basse"],
+    "Forme",
+    "La cible devient 300 µmol/L.",
+    ("EULAR · Recommendations for the management of calcium pyrophosphate deposition, 2023 ; gout 2016", "https://www.eular.org"), saisie=unique("+Goutte tophacée", "Goutte aiguë", "Goutte intercritique", "Goutte saturnine")))
+C(Carte("v71-198-20", "198-18", "medicaments", "Deux prises le premier jour", "unique", 6,
+    "Accès goutteux vu à la sixième heure : quel schéma de colchicine ?",
+    ["1 mg puis 0,5 mg"],
+    ["Une heure entre les deux", "Dose réduite si DFG bas"],
+    "Schéma",
+    "La diarrhée est un signe de surdosage.",
+    ("SFR · Recommandations pour la prise en charge de la goutte en France, 2020. Joint Bone Spine 2020;87:395-404", "https://doi.org/10.1016/j.jbspin.2020.05.002"), saisie=unique("+1 mg puis 0,5 mg", "3 mg puis 3 mg", "0,1 mg puis 0,1 mg", "6 mg en une prise")))
+C(Carte("v71-198-21", "198-18", "medicaments", "Une rencontre fatale", "unique", 6,
+    "Pyostacine et accès goutteux : quelle molécule s’oppose à la colchicine ?",
+    ["Pristinamycine"],
+    ["Pancytopénie", "Comme les macrolides"],
+    "Antibiotique",
+    "L’association a causé des décès par surdosage.",
+    ("SFR · Recommandations pour la prise en charge de la goutte en France, 2020. Joint Bone Spine 2020;87:395-404", "https://doi.org/10.1016/j.jbspin.2020.05.002"), saisie=unique("+Pristinamycine", "Amoxicilline", "Doxycycline", "Fosfomycine")))

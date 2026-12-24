@@ -814,3 +814,10 @@ C(Carte("v71-322-30", "322-01", "biologie", "Au-delà des abaques", "unique", 7,
     "Contrôle",
     "On le demande aussi en cas d’insuffisance rénale modérée.",
     ("Collège national de pharmacologie médicale (CNPM) · Référentiel, item 322 Décision thérapeutique personnalisée", "https://pharmacomedicale.org"), saisie=unique("+Activité anti-Xa", "TCA", "INR", "Temps de thrombine")))
+C(Carte("v71-322-31", "322-07", "sante-publique", "Choisir en connaissance", "unique", 4,
+    "Tableau comparant options, bénéfices et risques remis au patient : quel nom ?",
+    ["Aide à la décision"],
+    ["Choix partagé", "Valeurs du patient"],
+    "Outil",
+    "Elle ne remplace pas l’entretien.",
+    ("Collège national de pharmacologie médicale (CNPM) · Référentiel, item 322 Décision thérapeutique personnalisée", "https://pharmacomedicale.org"), saisie=unique("+Aide à la décision", "Consentement écrit", "Notice du médicament", "Lettre de liaison")))

@@ -2333,3 +2333,10 @@ C(Carte("v71-161-129", "161-10", "germes", "Une baie anti-adhérence", "unique",
     "Bactérie",
     "L’effet n’est pas démontré sur les autres germes.",
     ("HAS · Antibiothérapie de la cystite", "https://www.has-sante.fr/jcms/c_2722827/fr/choix-et-durees-d-antibiotherapies-cystite-aigue-simple-a-risque-de-complication-ou-recidivante-de-la-femme"), saisie=unique("+Escherichia coli", "Staphylococcus saprophyticus", "Proteus mirabilis", "Enterococcus faecalis")))
+C(Carte("v71-161-130", "161-07", "seuils", "Une urine à traiter", "unique", 8,
+    "Bactériurie sans symptôme et geste endo-urologique : quel moment pour l’antibiotique ?",
+    ["48 heures avant"],
+    ["ECBU préalable", "Risque de bactériémie"],
+    "Moment",
+    "On l’arrête après le geste, au retrait de la sonde.",
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+48 heures avant", "Au moment du geste", "Dix jours avant", "Le lendemain du geste")))

@@ -927,3 +927,10 @@ C(Carte("v71-280-52", "280-05", "imagerie", "Le flux dans la veine", "unique", 2
     "Vérification",
     "Un Budd-Chiari donne une ascite riche en protides.",
     ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 280, ascite", "https://www.snfge.org"), saisie=unique("+La perméabilité portale", "La vidange gastrique", "La densité osseuse", "Le transit colique")))
+C(Carte("v71-280-53", "280-05", "prises-en-charge", "Un ventre à piquer", "unique", 7,
+    "TP à 30 % chez un cirrhotique : la ponction d’ascite reste-t-elle permise ?",
+    ["Oui, sans transfusion"],
+    ["Saignement grave rare", "Fosse iliaque gauche"],
+    "Réponse",
+    "On évite seulement une CIVD ou une fibrinolyse patente.",
+    ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 280, ascite", "https://www.snfge.org"), saisie=unique("+Oui, sans transfusion", "Non, pas sous 50 %", "Oui, après plasma frais", "Non, sauf choc")))

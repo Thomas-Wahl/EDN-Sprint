@@ -1702,3 +1702,10 @@ C(Carte("v71-309-84", "309-07", "prises-en-charge", "Une fixation à prouver", "
     "Geste",
     "Une métastase isolée peut encore relever d’un traitement local.",
     ("IFCT · Référentiels cancer bronchique", "https://www.ifct.fr"), saisie=unique("+Biopsie de la surrénale", "Chimiothérapie palliative", "Surrénalectomie bilatérale", "Surveillance de six mois")))
+C(Carte("v71-309-85", "309-10", "medicaments", "Pas de cible, mais un marqueur", "unique", 6,
+    "CBNPC avancé : vers quoi oriente un PD-L1 ≥ 50 % sans addiction ?",
+    ["Vers l’immunothérapie"],
+    ["Pembrolizumab", "État général conservé"],
+    "Traitement",
+    "Une chimiothérapie est ajoutée si la tumeur est très évolutive.",
+    ("IFCT · Référentiels cancer bronchique", "https://www.ifct.fr"), saisie=unique("+Vers l’immunothérapie", "Vers la chirurgie d’emblée", "Vers une thérapie ciblée", "Vers les soins de support")))

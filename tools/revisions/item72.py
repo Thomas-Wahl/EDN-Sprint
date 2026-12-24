@@ -493,3 +493,10 @@ C(Carte("v71-072-13", "072-10", "prises-en-charge", "Avant qu’il ne le demande
     "Organisation",
     "La plainte ne conditionne plus l’accès au médecin.",
     ("CNUP · Référentiel de psychiatrie et addictologie, item 72 Troubles à symptomatologie somatique et apparentés", "https://www.asso-aesp.fr"), saisie=unique("+Rendez-vous fixes et rapprochés", "Rendez-vous à la demande", "Suivi par les urgences", "Suivi par trois spécialistes")))
+C(Carte("v71-072-14", "072-06", "maladies", "Des secousses dans tous les sens", "unique", 6,
+    "Mouvements asynchrones, yeux clos, conscience variable : quelle crise ?",
+    ["Crise fonctionnelle"],
+    ["Vidéo-EEG", "Pas de morsure latérale"],
+    "Crise",
+    "Le diagnostic s’annonce sans parler de simulation.",
+    ("American Psychiatric Association · DSM-5-TR (2022), troubles à symptomatologie somatique et apparentés", "https://www.psychiatry.org/psychiatrists/practice/dsm"), saisie=unique("+Crise fonctionnelle", "Crise tonicoclonique", "Crise focale temporale", "Crise d’absence")))

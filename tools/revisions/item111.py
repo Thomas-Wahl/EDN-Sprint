@@ -896,3 +896,10 @@ C(Carte("v71-111-24", "111-10", "medicaments", "La peau qui s’arrache", "uniqu
     "Soin",
     "Le délai se prolonge six mois après l’arrêt, comme pour le laser et la dermabrasion.",
     ("SFD · Recommandations de prise en charge de l’acné (2015) et ANSM, programme de prévention des grossesses sous isotrétinoïne", "https://www.sfdermato.org"), saisie=unique("+L’épilation à la cire", "Le vernis à ongles", "Le maquillage non comédogène", "La manucure")))
+C(Carte("v71-111-25", "111-08", "seuils", "Un feu vert très court", "unique", 8,
+    "Rétinoïde oral et prévention de la grossesse : quelle validité pour l’ordonnance ?",
+    ["7 jours"],
+    ["Test dans les 3 jours avant", "Carnet patiente"],
+    "Validité",
+    "Passé ce délai, il faut un nouveau test et une nouvelle prescription.",
+    ("SFD · Recommandations de prise en charge de l’acné (2015) et ANSM, programme de prévention des grossesses sous isotrétinoïne", "https://www.sfdermato.org"), saisie=unique("+7 jours", "3 jours", "30 jours", "3 mois")))

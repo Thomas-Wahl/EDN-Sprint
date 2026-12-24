@@ -848,3 +848,10 @@ C(Carte("v71-082-19", "082-11", "mecanismes", "Des éclairs et des couleurs", "u
     "Région",
     "Les images complexes viennent plutôt du lobe temporal.",
     ("Collège des enseignants de neurologie · Référentiel, troubles visuels d’origine neurologique", "https://www.cen-neurologie.fr"), saisie=unique("+Cortex occipital", "Cortex frontal", "Cortex pariétal", "Cervelet")))
+C(Carte("v71-082-20", "082-04", "mecanismes", "Deux yeux, une lampe", "unique", 7,
+    "III gauche comprimé : quelle partie du réflexe photomoteur est atteinte ?",
+    ["Voie efférente gauche"],
+    ["Pupille large de ce côté", "Vision conservée"],
+    "Partie",
+    "L’autre pupille réagit dans les deux éclairements.",
+    ("Collège des ophtalmologistes universitaires de France (COUF) · Ophtalmologie, item 82", "https://www.sfo-online.fr"), saisie=unique("+Voie efférente gauche", "Voie afférente gauche", "Voie afférente droite", "Voie efférente droite")))

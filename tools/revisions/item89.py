@@ -577,3 +577,10 @@ C(Carte("v71-089-26", "089-07", "seuils", "L’écart entre deux courbes", "uniq
     "Écart",
     "Au-delà, l’oreille interne participe à la perte.",
     ("Collège français d’ORL et de chirurgie cervico-faciale · Référentiel, item 89 Altération de la fonction auditive", "https://www.orlfrance.org"), saisie=unique("+60 dB", "20 dB", "35 dB", "110 dB")))
+C(Carte("v71-089-27", "089-02", "imagerie", "L’oreille vieillit", "unique", 4,
+    "Audiogramme : que montre une presbyacousie ?",
+    ["Aérienne et osseuse abaissées pareil"],
+    ["Aigus d’abord", "Bilatérale et symétrique"],
+    "Courbes",
+    "L’absence d’écart définit une surdité de perception.",
+    ("Collège français d’ORL et de chirurgie cervico-faciale · Référentiel, item 89 Altération de la fonction auditive", "https://www.orlfrance.org"), saisie=unique("+Aérienne et osseuse abaissées pareil", "Osseuse normale, aérienne abaissée", "Osseuse abaissée, aérienne normale", "Aérienne normale, osseuse normale")))

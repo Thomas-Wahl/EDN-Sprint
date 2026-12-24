@@ -697,3 +697,10 @@ C(Carte("v71-044-13", "044-04", "scores", "Ceux que l’on enlève par le col", 
     "Numéros",
     "Le type 2 est surtout enfoui dans le muscle.",
     ("CNGOF · Gynécologie obstétrique, référentiel du Collège, item 44 Tuméfaction pelvienne ; RPC tumeurs ovariennes présumées bénignes (2013) et fibromes (2011)", "https://www.cngof.fr"), saisie=unique("+0 à 2", "3 à 4", "5 à 6", "7 à 8")))
+C(Carte("v71-044-14", "044-07", "complications", "Un pédicule qui tourne", "unique", 7,
+    "Torsion d’annexe : quels diamètres de kyste y exposent le plus ?",
+    ["5 à 10 cm"],
+    ["Tératome souvent", "Pédicule long"],
+    "Diamètres",
+    "Très volumineux, il est coincé et tourne moins.",
+    ("CNGOF · Gynécologie obstétrique, référentiel du Collège, item 44 Tuméfaction pelvienne ; RPC tumeurs ovariennes présumées bénignes (2013) et fibromes (2011)", "https://www.cngof.fr"), saisie=unique("+5 à 10 cm", "1 à 2 cm", "2 à 3 cm", "20 à 30 cm")))

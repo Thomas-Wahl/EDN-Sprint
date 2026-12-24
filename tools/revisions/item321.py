@@ -212,3 +212,10 @@ C(Carte("v71-321-07", "321-02", "prises-en-charge", "Le creux avant la prise", "
     "Moment",
     "On note l’heure exacte de la prise et du prélèvement.",
     ("Collège national de pharmacologie médicale · Référentiel, item 321 Bon usage du médicament", "https://pharmacomedicale.org"), saisie=unique("+Juste avant la dose suivante", "Une heure après la prise", "Au milieu de la nuit", "N’importe quand")))
+C(Carte("v71-321-08", "321-04", "sante-publique", "Un geste pour les autres", "unique", 6,
+    "Choc après une injection de fer : quand prévenir la pharmacovigilance ?",
+    ["Immédiatement"],
+    ["Effet grave", "Portail de signalement"],
+    "Moment",
+    "Le doute suffit, l’imputabilité est jugée ensuite.",
+    ("Collège national de pharmacologie médicale · Référentiel, item 321 Bon usage du médicament", "https://pharmacomedicale.org"), saisie=unique("+Immédiatement", "Dans les 6 mois", "Après enquête judiciaire", "Après accord du laboratoire")))

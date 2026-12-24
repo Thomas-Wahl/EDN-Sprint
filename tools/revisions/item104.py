@@ -1875,3 +1875,17 @@ C(Carte("v71-104-84", "104-20", "etiologies", "Un héritage maternel", "unique",
     "Origine",
     "Un homme atteint ne la transmet jamais.",
     ("Collège des ophtalmologistes universitaires · Neuropathie optique", "https://www.sfo-online.fr"), saisie=unique("+De la mère", "Du père", "Des deux parents", "D’une mutation acquise")))
+C(Carte("v71-104-85", "104-20", "etiologies", "Un antituberculeux et deux yeux", "unique", 6,
+    "Éthambutol et baisse visuelle bilatérale : quel diagnostic ?",
+    ["Neuropathie optique toxique"],
+    ["Dyschromatopsie rouge-vert", "Surveillance mensuelle"],
+    "Diagnostic",
+    "L’arrêt immédiat du médicament conditionne la récupération.",
+    ("Collège des ophtalmologistes universitaires · Neuropathie optique", "https://www.sfo-online.fr"), saisie=unique("+Neuropathie optique toxique", "Névrite optique démyélinisante", "Neuropathie optique ischémique", "Rétinite infectieuse")))
+C(Carte("v71-104-86", "104-12", "prises-en-charge", "Avant la perfusion", "unique", 7,
+    "SEP, jambes plus faibles et brûlures mictionnelles : que faire avant un bolus ?",
+    ["Chercher une infection"],
+    ["ECBU", "Phénomène d’Uhthoff"],
+    "Préalable",
+    "La fièvre réveille d’anciens symptômes sans nouvelle lésion.",
+    ("HAS · Guide ALD sclérose en plaques", "https://www.has-sante.fr"), saisie=unique("+Chercher une infection", "Refaire l’IRM", "Changer le traitement de fond", "Doser les anti-AQP4")))

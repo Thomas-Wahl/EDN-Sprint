@@ -578,3 +578,10 @@ C(Carte("v71-283-31", "283-09", "complications", "Un lavement dangereux", "uniqu
     "Trouble",
     "Ce lavement est à éviter chez l’insuffisant rénal.",
     ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 283 Constipation", "https://www.snfge.org"), saisie=unique("+Hypocalcémie", "Hypercalcémie", "Hypouricémie", "Hypoglycémie")))
+C(Carte("v71-283-32", "283-04", "biologie", "Un sphincter qui ne cède pas", "unique", 8,
+    "Manométrie d’un nourrisson constipé : quelle réponse absente signe un Hirschsprung ?",
+    ["Réflexe recto-anal inhibiteur"],
+    ["Ballonnet rectal", "Biopsie ensuite"],
+    "Réponse",
+    "Sa présence élimine pratiquement la maladie.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 283 Constipation", "https://www.snfge.org"), saisie=unique("+Réflexe recto-anal inhibiteur", "Réflexe gastrocolique", "Réflexe crémastérien", "Réflexe de succion")))

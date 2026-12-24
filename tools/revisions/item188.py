@@ -2620,3 +2620,17 @@ C(Carte("v71-188-127", "188-18", "seuils", "Le tiroir plein de sprays bleus", "u
     "Nombre",
     "Au-delà de douze, le risque de décès augmente.",
     ("GINA · Stratégie internationale asthme (2026)", "https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf"), saisie=unique("+3 ou plus", "8 ou plus", "15 ou plus", "25 ou plus")))
+C(Carte("v71-188-128", "188-07", "etiologies", "Nettoyer fait siffler", "unique", 5,
+    "Ammoniums quaternaires, glutaraldéhyde : quelle famille d’agents d’asthme à l’hôpital ?",
+    ["Désinfectants"],
+    ["Endoscopie", "Agents de propreté"],
+    "Famille",
+    "Les aérosols sont plus nocifs que les lingettes.",
+    ("INRS · Tableau 66 du régime général (affections respiratoires allergiques)", "https://www.inrs.fr"), saisie=unique("+Désinfectants", "Antalgiques", "Gaz anesthésiants", "Colorants")))
+C(Carte("v71-188-129", "188-07", "etiologies", "Des gants et un choc", "unique", 5,
+    "Protéines de l’hévéa et rhinite au bloc : quel allergène ?",
+    ["Latex"],
+    ["Poudre des gants", "Réactions avec banane et avocat"],
+    "Allergène",
+    "Les gants sans poudre l’ont rendu plus rare.",
+    ("INRS · Tableau 66 du régime général (affections respiratoires allergiques)", "https://www.inrs.fr"), saisie=unique("+Latex", "Nitrile", "Chlorhexidine", "Nickel")))

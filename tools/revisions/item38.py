@@ -587,3 +587,10 @@ C(Carte("v71-038-17", "038-03", "sante-publique", "Un sur quatre", "unique", 2,
     "Probabilité",
     "Après un an, plus de huit couples sur dix ont conçu.",
     ("CNGOF · Gynécologie obstétrique, référentiel du Collège, item 38 Infertilité du couple ; recommandations 2010", "https://www.cngof.fr"), saisie=unique("+Environ 25 %", "Environ 75 %", "Environ 50 %", "Environ 5 %")))
+C(Carte("v71-038-18", "038-01", "methodologie", "Fertile ou fécond", "unique", 6,
+    "Couple dit fécond : quelle preuve faut-il ?",
+    ["Avoir déjà obtenu une naissance"],
+    ["Résultat constaté", "Différent d’une aptitude"],
+    "Preuve",
+    "La fertilité est une capacité, la fécondité un résultat.",
+    ("CNGOF · Gynécologie obstétrique, référentiel du Collège, item 38 Infertilité du couple ; recommandations 2010", "https://www.cngof.fr"), saisie=unique("+Avoir déjà obtenu une naissance", "Avoir un spermogramme normal", "Avoir des rapports réguliers", "Avoir une ovulation mensuelle")))

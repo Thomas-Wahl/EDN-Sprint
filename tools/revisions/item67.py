@@ -1252,3 +1252,17 @@ C(Carte("v71-067-61", "067-05", "seuils", "Deux classes derrière", "unique", 6,
     "Recul",
     "La rééducation, elle, commence dès les premières difficultés.",
     ("APA · DSM-5-TR (2022)", "https://www.psychiatry.org"), saisie=unique("+Environ 2 ans", "Environ 2 mois", "Environ 6 mois", "Environ 5 ans")))
+C(Carte("v71-067-62", "067-05", "signes", "Le doigt qui ne montre pas", "unique", 6,
+    "Pas de pointage du doigt à 18 mois : que faut-il y voir ?",
+    ["Signe d’alerte"],
+    ["Attention conjointe", "Évaluation rapide"],
+    "Sens",
+    "On évalue la communication sans attendre deux ans.",
+    ("APA · DSM-5-TR (2022)", "https://www.psychiatry.org"), saisie=unique("+Signe d’alerte", "Retard banal", "Trait familial", "Simple pudeur")))
+C(Carte("v71-067-63", "067-05", "medicaments", "Le carnet du stimulant", "unique", 6,
+    "Stimulant du TDAH : quelles constantes relever à chaque consultation ?",
+    ["Poids, taille, pression artérielle"],
+    ["Appétit diminué", "Pouls noté aussi"],
+    "Mesures",
+    "L’ECG est fait si antécédent cardiaque.",
+    ("APA · DSM-5-TR (2022)", "https://www.psychiatry.org"), saisie=unique("+Poids, taille, pression artérielle", "Glycémie, calcémie, ferritine", "Vision, audition, équilibre", "Température, saturation, débit de pointe")))

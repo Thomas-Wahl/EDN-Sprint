@@ -1175,3 +1175,24 @@ C(Carte("v71-196-39", "196-03", "imagerie", "Le long du cinquième métacarpien"
     "Ténosynovite",
     "Elle peut précéder les érosions de la styloïde ulnaire.",
     ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 196", "https://www.lecofer.org"), saisie=unique("+Celle de l’extenseur ulnaire du carpe", "Celle du long abducteur du pouce", "Celle du biceps", "Celle du fléchisseur profond du III")))
+C(Carte("v71-196-40", "196-03", "signes", "Des bagues trop serrées", "unique", 6,
+    "Gonflement symétrique des mains dans la PR débutante : quelles articulations ?",
+    ["MCP et IPP bilatérales"],
+    ["Poignets touchés aussi", "IPD épargnées"],
+    "Articulations",
+    "La raideur matinale dépasse souvent une heure.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 196", "https://www.lecofer.org"), saisie=unique("+MCP et IPP bilatérales", "IPD et pouces bilatéraux", "Coude et épaule d’un côté", "Sacro-iliaques et rachis")))
+C(Carte("v71-196-41", "196-10", "imagerie", "Un petit os en avance", "unique", 6,
+    "PR débutante : où guetter la première érosion sur les clichés des pieds ?",
+    ["5e tête métatarsienne"],
+    ["Avant-pied", "Bord externe"],
+    "Siège",
+    "L’échographie voit ces érosions plus tôt.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 196", "https://www.lecofer.org"), saisie=unique("+5e tête métatarsienne", "Calcanéum postérieur", "Base du 1er métatarsien", "Os naviculaire")))
+C(Carte("v71-196-42", "196-05", "scores", "Les oubliées du score", "unique", 7,
+    "Score articulaire de la PR sur 28 sites : quelles régions portantes manquent ?",
+    ["Cheville et pied"],
+    ["Activité sous-estimée", "Examen à compléter"],
+    "Régions",
+    "Un avant-pied actif peut coexister avec un score bas.",
+    ("Société française de rhumatologie · Recommandations pour la prise en charge de la polyarthrite rhumatoïde, 2024", "https://sfr.larhumatologie.fr"), saisie=unique("+Cheville et pied", "Genou et épaule", "Poignet et coude", "Mains et pouces")))

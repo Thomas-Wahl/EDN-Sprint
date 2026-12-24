@@ -1476,3 +1476,17 @@ C(Carte("v71-149-50", "149-20", "etiologies", "Une gorge nécrotique, un frottis
     "Cause",
     "Une leucémie aiguë peut débuter ainsi.",
     ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Hémopathie", "Mononucléose", "Diphtérie", "Syphilis")))
+C(Carte("v71-149-51", "149-13", "complications", "Une amygdale contre l’autre", "unique", 4,
+    "Mononucléose à grosses amygdales : quelle complication mécanique immédiate ?",
+    ["Obstruction des voies aériennes"],
+    ["Corticothérapie courte", "Voix couverte"],
+    "Complication",
+    "La rupture splénique est l’autre urgence.",
+    ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Obstruction des voies aériennes", "Sténose de l’œsophage", "Compression du nerf facial", "Luxation de la mandibule")))
+C(Carte("v71-149-52", "149-23", "biologie", "Une amygdale creusée", "unique", 5,
+    "Angine ulcéreuse unilatérale : quelle sérologie demander ?",
+    ["Sérologie syphilis"],
+    ["Avec l’hémogramme", "Chancre de l’amygdale"],
+    "Sérologie",
+    "L’hémogramme cherche une leucémie ou une agranulocytose.",
+    ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Sérologie syphilis", "Sérologie Lyme", "Sérologie toxocarose", "Sérologie rougeole")))

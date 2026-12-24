@@ -1423,3 +1423,10 @@ C(Carte("v71-110-49", "110-20", "complications", "Des dents pour la tenir", "uni
     "État",
     "L’articulation temporomandibulaire est examinée aussi.",
     ("HAS · Évaluation clinique et économique des dispositifs de traitement du SAHOS, 2014", "https://www.has-sante.fr"), saisie=unique("+Parodontite sévère", "Dents blanchies", "Langue géographique", "Carie soignée")))
+C(Carte("v71-110-50", "110-18", "prises-en-charge", "Dégager la gorge", "unique", 7,
+    "Enfant ronfleur avec pauses respiratoires : quelle chirurgie ?",
+    ["Amygdalectomie et adénoïdectomie"],
+    ["Hypertrophie lymphoïde", "Guérison fréquente"],
+    "Chirurgie",
+    "Un contrôle est prévu si l’enfant est obèse.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie", "https://www.cnpu.fr"), saisie=unique("+Amygdalectomie et adénoïdectomie", "Uvuloplastie et septoplastie", "Trachéotomie et turbinectomie", "Frénotomie et glossectomie")))

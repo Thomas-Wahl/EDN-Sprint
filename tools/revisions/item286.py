@@ -914,3 +914,24 @@ C(Carte("v71-286-34", "286-08", "mecanismes", "Un poisson mal réfrigéré", "un
     "Substance",
     "Un antihistaminique suffit le plus souvent.",
     ("CMIT · E. Pilly, ECN Pilly, diarrhées infectieuses et TIAC", "https://www.infectiologie.com"), saisie=unique("+Histamine", "Sérotonine", "Dopamine", "Tyramine")))
+C(Carte("v71-286-35", "286-03", "sante-publique", "Un fléau évitable", "unique", 7,
+    "Diarrhée : combien de jeunes enfants tue-t-elle par an dans le monde ?",
+    ["Environ 450 000"],
+    ["Moins de 5 ans", "SRO et eau potable"],
+    "Nombre",
+    "Le vaccin contre le rotavirus a fait baisser ce chiffre.",
+    ("CMIT · E. Pilly, ECN Pilly, diarrhées infectieuses et TIAC", "https://www.infectiologie.com"), saisie=unique("+Environ 450 000", "Environ 4 500", "Environ 45 000", "Environ 45 millions")))
+C(Carte("v71-286-36", "286-03", "germes", "L’hiver des toilettes", "unique", 7,
+    "Gastro-entérite aiguë hivernale : quelle origine le plus souvent ?",
+    ["Virale"],
+    ["Contagion familiale", "Guérison en 3 jours"],
+    "Origine",
+    "Aucune coproculture n’est utile dans ce cas.",
+    ("CMIT · E. Pilly, ECN Pilly, diarrhées infectieuses et TIAC", "https://www.infectiologie.com"), saisie=unique("+Virale", "Bactérienne", "Parasitaire", "Toxique")))
+C(Carte("v71-286-37", "286-05", "maladies", "Après une boîte de comprimés", "unique", 6,
+    "Amoxicilline et selles molles sans fièvre : que retenir en premier ?",
+    ["Diarrhée bénigne sans germe identifié"],
+    ["Cède à l’arrêt", "Toxines non cherchées"],
+    "Diagnostic",
+    "On cherche C. difficile si fièvre ou selles nombreuses.",
+    ("ESCMID 2021 · Update of treatment guidance document for Clostridioides difficile infection. Clin Microbiol Infect 2021;27:S1-21", "https://doi.org/10.1016/j.cmi.2021.09.038"), saisie=unique("+Diarrhée bénigne sans germe identifié", "Colite pseudomembraneuse sévère", "Colite ischémique débutante", "Salmonellose mineure")))

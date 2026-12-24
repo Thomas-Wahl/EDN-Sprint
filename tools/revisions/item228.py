@@ -958,3 +958,10 @@ C(Carte("v71-228-25", "228-01", "complications", "L’épanchement qui bat encor
     "Délai",
     "Il peut se rompre à tout moment.",
     ("Collège des enseignants en dermatologie de France (CEDEF) · Item 228, ulcère de jambe", "https://www.sfdermato.org"), saisie=unique("+> 1 mois", "> 1 heure", "> 6 heures", "> 24 heures")))
+C(Carte("v71-228-26", "228-12", "seuils", "Au bout du tapis", "unique", 7,
+    "Test de marche et index normal au repos : quelle baisse est pathologique ?",
+    ["> 20 %"],
+    ["Claudication typique", "IPS repris dès l’arrêt"],
+    "Baisse",
+    "Le retour à la valeur initiale demande plus de trois minutes.",
+    ("Collège des enseignants de médecine vasculaire (CEMV) · Ulcère de jambe et index de pression systolique", "https://www.portailvasculaire.fr"), saisie=unique("+> 20 %", "> 2 %", "> 5 %", "> 8 %")))

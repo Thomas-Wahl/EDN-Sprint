@@ -880,3 +880,10 @@ C(Carte("v71-291-22", "291-03", "mecanismes", "Trop loin du capillaire", "unique
     "Dimension",
     "L’hypoxie stabilise HIF, qui stimule le VEGF.",
     ("Collège national des enseignants de cancérologie (CNEC) · Référentiel d’oncologie, item 291", "https://www.e-cancer.fr"), saisie=unique("+1 à 2 mm", "0,01 mm", "1 à 2 cm", "5 cm")))
+C(Carte("v71-291-23", "291-01", "mecanismes", "Pas encore un vrai cancer", "unique", 6,
+    "Tumeur intraépithéliale : quelle limite n’a pas été dépassée ?",
+    ["Membrane basale non franchie"],
+    ["Aucune métastase possible", "pTis"],
+    "Limite",
+    "Sans vaisseau dans l’épithélium, elle ne peut pas essaimer.",
+    ("Collège national des enseignants de cancérologie (CNEC) · Référentiel d’oncologie, item 291", "https://www.e-cancer.fr"), saisie=unique("+Membrane basale non franchie", "Capsule de l’organe intacte", "Ganglion sentinelle sain", "Séreuse non perforée")))

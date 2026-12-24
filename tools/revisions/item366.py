@@ -958,3 +958,10 @@ C(Carte("v71-366-35", "366-08", "medicaments", "Pas de pilule du lendemain", "un
     "Prévention",
     "On traite l’infection si elle survient.",
     ("CNS et ANRS-MIE · Prise en charge des accidents d’exposition au VIH, VHB et VHC, recommandations du groupe d’experts", "https://cns.sante.fr"), saisie=unique("+Aucun", "Ribavirine un mois", "Interféron trois mois", "Sofosbuvir sept jours")))
+C(Carte("v71-366-36", "366-06", "seuils", "Deux dates à retenir", "unique", 7,
+    "AES sans traitement prophylactique : quand faire le dernier test VIH ?",
+    ["À 6 semaines"],
+    ["Test Ag/Ac combiné", "Sérologie initiale négative"],
+    "Date",
+    "Sous traitement post-exposition, on compte après son arrêt.",
+    ("CNS et ANRS-MIE · Prise en charge des accidents d’exposition au VIH, VHB et VHC, recommandations du groupe d’experts", "https://cns.sante.fr"), saisie=unique("+À 6 semaines", "À 6 jours", "À 6 mois", "À 2 ans")))

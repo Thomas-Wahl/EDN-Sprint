@@ -992,3 +992,10 @@ C(Carte("v71-083-29", "083-04", "etiologies", "Des pavés sous la paupière", "u
     "Origine",
     "La forme printanière touche surtout le garçon.",
     ("Collège des ophtalmologistes universitaires de France · Référentiel d’ophtalmologie, item 83", "https://www.sfo-online.fr"), saisie=unique("+Allergique", "Bactérienne", "Virale", "Traumatique")))
+C(Carte("v71-083-30", "083-09", "germes", "Trois jours après la naissance", "unique", 5,
+    "Paupières gonflées et pus abondant à J3 de vie : quel germe menace la cornée ?",
+    ["Gonocoque"],
+    ["Diplocoque à Gram négatif", "Ceftriaxone"],
+    "Germe",
+    "Chlamydia donne une forme plus tardive, vers J5 à J14.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel d’ophtalmologie, item 83", "https://www.sfo-online.fr"), saisie=unique("+Gonocoque", "Pneumocoque", "Staphylocoque blanc", "Adénovirus")))

@@ -1837,3 +1837,10 @@ C(Carte("v71-359-74", "359-19", "medicaments", "Chasser le gaz", "unique", 7,
     "Traitement",
     "La demi-vie de la HbCO tombe alors à 80 minutes.",
     ("SRLF · Insuffisance respiratoire aiguë", "https://www.srlf.org"), saisie=unique("+100 % au masque à réservoir", "Air enrichi aux lunettes", "Aérosol de salbutamol", "Air ambiant")))
+C(Carte("v71-359-75", "359-01", "seuils", "Un gaz qui s’accumule", "unique", 6,
+    "Hypercapnie : à partir de quelle PaCO₂ la définit-on ?",
+    ["> 45 mmHg"],
+    ["Hypoventilation alvéolaire", "pH à lire ensuite"],
+    "Seuil",
+    "L’insuffisance respiratoire aiguë se définit par une PaO₂ sous 60 mmHg.",
+    ("SRLF · Insuffisance respiratoire aiguë", "https://www.srlf.org"), saisie=unique("+> 45 mmHg", "> 25 mmHg", "> 35 mmHg", "> 60 mmHg")))

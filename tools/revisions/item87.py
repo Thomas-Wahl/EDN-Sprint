@@ -695,3 +695,24 @@ C(Carte("v71-087-17", "087-06", "mecanismes", "En amont du sphénopalatin", "uni
     "Artère",
     "C’est le territoire principal des épistaxis postérieures.",
     ("SFORL 2016 · Recommandation pour la pratique clinique : prise en charge des épistaxis de l’adulte", "https://www.orlfrance.org"), saisie=unique("+Maxillaire interne", "Carotide interne", "Faciale", "Ophtalmique")))
+C(Carte("v71-087-18", "087-05", "imagerie", "Voir avant de scanner", "unique", 7,
+    "Quel examen au cabinet visualise la cavité nasale et le cavum ?",
+    ["Nasofibroscopie"],
+    ["Optique souple", "Anesthésie locale"],
+    "Examen",
+    "Elle précède l’imagerie devant un signe unilatéral.",
+    ("Collège français d’ORL et de chirurgie cervicofaciale · Référentiel, item 87 Épistaxis", "https://www.orlfrance.org"), saisie=unique("+Nasofibroscopie", "Otoscopie", "Laryngoscopie indirecte", "Rhinomanométrie")))
+C(Carte("v71-087-19", "087-05", "prises-en-charge", "Le nez du garçon", "unique", 7,
+    "Angiofibrome nasopharyngien : quel geste diagnostique peut tuer ?",
+    ["Une biopsie"],
+    ["Tumeur très vascularisée", "Garçon pubère"],
+    "Geste",
+    "L’imagerie suffit, puis on embolise avant d’opérer.",
+    ("Collège français d’ORL et de chirurgie cervicofaciale · Référentiel, item 87 Épistaxis", "https://www.orlfrance.org"), saisie=unique("+Une biopsie", "Une IRM", "Une embolisation", "Un audiogramme")))
+C(Carte("v71-087-20", "087-04", "prises-en-charge", "Un mouchoir taché", "unique", 4,
+    "Saignement de nez banal chez un écolier : quelles analyses ?",
+    ["Aucun bilan"],
+    ["Tache vasculaire", "Compression dix minutes"],
+    "Analyses",
+    "On explore si récidives, antécédent familial ou ecchymoses.",
+    ("SFORL 2016 · Recommandation pour la pratique clinique : prise en charge des épistaxis de l’adulte", "https://www.orlfrance.org"), saisie=unique("+Aucun bilan", "Hémogramme et coagulation", "Scanner des sinus", "Test de Von Willebrand")))

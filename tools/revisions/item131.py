@@ -763,3 +763,24 @@ C(Carte("v71-131-13", "131-17", "mecanismes", "Un cœur qui ne réagit pas", "un
     "Type",
     "Une hypovolémie accélère au contraire le cœur.",
     ("Collège national des enseignants de gériatrie (CNEG) · Référentiel, item 131 Troubles de la marche et de l’équilibre", "https://www.sfgg.org"), saisie=unique("+Neurogène", "Hémorragique", "Septique", "Vagale")))
+C(Carte("v71-131-14", "131-18", "prises-en-charge", "Sans comprimé", "unique", 4,
+    "Hypotension orthostatique : quels moyens physiques conseiller ?",
+    ["Lever progressif, contention élastique"],
+    ["Tête du lit relevée", "Hydratation"],
+    "Moyens",
+    "On corrige d’abord la cause, souvent médicamenteuse.",
+    ("Collège national des enseignants de gériatrie (CNEG) · Référentiel, item 131 Troubles de la marche et de l’équilibre", "https://www.sfgg.org"), saisie=unique("+Lever progressif, contention élastique", "Repos strict, régime sans sel", "Bain chaud, longue sieste", "Marche rapide, petit verre de vin")))
+C(Carte("v71-131-15", "131-04", "signes", "Le pied qui claque", "unique", 5,
+    "Paralysie du nerf fibulaire : quelle marche ?",
+    ["Steppage"],
+    ["Releveurs du pied", "Attelle"],
+    "Marche",
+    "Le genou monte pour que la pointe ne racle pas.",
+    ("Collège des enseignants de neurologie (CEN) · Troubles de la marche et de l’équilibre", "https://www.cen-neurologie.fr"), saisie=unique("+Steppage", "Marche dandinante", "Marche talonnante", "Marche festinante")))
+C(Carte("v71-131-16", "131-06", "etiologies", "Trois troubles, une dérivation", "unique", 5,
+    "Marche magnétique, oubli, fuites urinaires : quelle maladie ?",
+    ["Hydrocéphalie à pression normale"],
+    ["Ventricules larges", "Ponction soustractive"],
+    "Maladie",
+    "La marche est le signe qui répond le mieux à la dérivation.",
+    ("Collège national des enseignants de gériatrie (CNEG) · Référentiel, item 131 Troubles de la marche et de l’équilibre", "https://www.sfgg.org"), saisie=unique("+Hydrocéphalie à pression normale", "Maladie de Parkinson", "Compression médullaire cervicale", "Dégénérescence cortico-basale")))

@@ -1746,3 +1746,17 @@ C(Carte("v71-162-43", "162-22", "medicaments", "Dans les trois jours", "unique",
     "Comprimé",
     "L’effet est net sur la syphilis et Chlamydia, faible sur le gonocoque.",
     ("HAS · Vaccination HPV, rattrapage jusqu’à 26 ans (2025)", "https://www.has-sante.fr"), saisie=unique("+La doxycycline", "La fosfomycine", "L’amoxicilline", "La nitrofurantoïne")))
+C(Carte("v71-162-44", "162-23", "signes", "La bouche qui contamine", "unique", 6,
+    "Syphilis secondaire : quelles lésions de la bouche grouillent de tréponèmes ?",
+    ["Plaques muqueuses"],
+    ["Langue « en prairie fauchée »", "Indolores"],
+    "Lésions",
+    "Elles contaminent lors des rapports oraux.",
+    ("CEDEF · Collège des enseignants de dermatologie, référentiel", "https://www.sfdermato.org"), saisie=unique("+Plaques muqueuses", "Gommes du palais", "Aphtes géants", "Leucoplasies")))
+C(Carte("v71-162-45", "162-23", "signes", "Une collerette aux paumes", "unique", 6,
+    "Collerette de Biett aux paumes : quelle lésion du secondarisme ?",
+    ["Syphilides papuleuses"],
+    ["Couleur cuivrée", "Prurit absent"],
+    "Lésion",
+    "Elles suivent la roséole de quelques semaines.",
+    ("CEDEF · Collège des enseignants de dermatologie, référentiel", "https://www.sfdermato.org"), saisie=unique("+Syphilides papuleuses", "Roséole maculeuse", "Gommes ulcérées", "Chancres multiples")))

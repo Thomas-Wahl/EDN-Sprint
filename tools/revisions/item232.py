@@ -2084,3 +2084,17 @@ C(Carte("v71-232-103", "232-01", "seuils", "Plus d’un an en arythmie", "unique
     "Type",
     "On dit permanente quand on renonce au rythme sinusal.",
     ("ESC 2024 · Fibrillation atriale", "https://doi.org/10.1093/eurheartj/ehae176"), saisie=unique("+Persistante de longue durée", "Paroxystique", "Permanente acceptée", "Postopératoire")))
+C(Carte("v71-232-104", "232-08", "maladies", "Trop vite puis trop lent", "unique", 7,
+    "Syndrome bradycardie-tachycardie : quel autre nom porte-t-il ?",
+    ["Maladie de l’oreillette"],
+    ["Stimulateur puis antiarythmique", "Sujet âgé"],
+    "Nom",
+    "Les bêtabloquants seuls aggravent les pauses.",
+    ("ESC 2024 · Fibrillation atriale", "https://doi.org/10.1093/eurheartj/ehae176"), saisie=unique("+Maladie de l’oreillette", "Syndrome de Wolff-Parkinson-White", "Syndrome du QT long", "Maladie de Lenègre")))
+C(Carte("v71-232-105", "232-12", "scores", "Corriger plutôt qu’interdire", "unique", 6,
+    "HAS-BLED élevé dans la FA : que faut-il corriger ?",
+    ["Les facteurs modifiables"],
+    ["HTA, alcool, AINS", "Suivi rapproché"],
+    "Cible",
+    "Un score élevé n’interdit pas l’anticoagulant.",
+    ("ESC 2024 · Fibrillation atriale", "https://doi.org/10.1093/eurheartj/ehae176"), saisie=unique("+Les facteurs modifiables", "Le rythme cardiaque", "La dose d’AOD au hasard", "La taille de l’oreillette")))

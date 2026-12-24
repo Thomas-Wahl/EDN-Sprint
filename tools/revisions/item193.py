@@ -702,3 +702,10 @@ C(Carte("v71-193-27", "193-04", "signes", "Le pied violet, le pouls présent", "
     "Signe",
     "L’éosinophilie et l’insuffisance rénale complètent le tableau.",
     ("Collège des enseignants de médecine interne (CEMI) · Référentiel, item 193 Vascularites systémiques", "https://www.snfmi.org"), saisie=unique("+Des orteils pourpres", "Des ongles striés", "Des œdèmes blancs", "Des mycoses interdigitales")))
+C(Carte("v71-193-28", "193-05", "signes", "La femme sans pouls", "unique", 6,
+    "Takayasu : quels vaisseaux sont enflammés ?",
+    ["Aorte et ses branches"],
+    ["Pouls abolis", "Souffles"],
+    "Vaisseaux",
+    "L’artérite temporale touche aussi ces vaisseaux, mais après 50 ans.",
+    ("Collège des enseignants de médecine interne (CEMI) · Référentiel, item 193 Vascularites systémiques", "https://www.snfmi.org"), saisie=unique("+Aorte et ses branches", "Artérioles et capillaires", "Veines profondes des jambes", "Artères digitales")))

@@ -327,3 +327,10 @@ C(Carte("v71-367-05", "367-05", "biologie", "Un micro sur l’épaule", "unique"
     "Instrument",
     "Le sonomètre, lui, mesure un instant et un lieu.",
     ("Collège des enseignants hospitalo-universitaires de médecine et santé au travail · Référentiel, item 367", "https://www.chu-rouen.fr/sfmt"), saisie=unique("+Exposimètre", "Audiomètre", "Spiromètre", "Luxmètre")))
+C(Carte("v71-367-06", "367-07", "sante-publique", "Un visiteur à la maison", "unique", 4,
+    "Asthme et moisissures au domicile : quel professionnel vient visiter le logement ?",
+    ["Conseiller en environnement intérieur"],
+    ["Sur prescription médicale", "Mesures d’humidité"],
+    "Professionnel",
+    "Il remet un rapport au médecin et à l’occupant.",
+    ("Collège des enseignants hospitalo-universitaires de médecine et santé au travail · Référentiel, item 367", "https://www.chu-rouen.fr/sfmt"), saisie=unique("+Conseiller en environnement intérieur", "Inspecteur du travail", "Architecte des bâtiments", "Expert en assurances")))

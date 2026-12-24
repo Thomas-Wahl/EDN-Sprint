@@ -774,3 +774,24 @@ C(Carte("v71-052-33", "052-06", "signes", "Après les gouttes qui dilatent", "un
     "Examen",
     "Il est obligatoire devant tout strabisme de l’enfant.",
     ("Collège des ophtalmologistes universitaires de France (COUF) · Item 52, strabisme et amblyopie", "https://www.sfo-online.fr"), saisie=unique("+Fond d’œil", "Champ visuel", "Tonométrie", "Test des couleurs")))
+C(Carte("v71-052-34", "052-01", "mecanismes", "Deux yeux, une image", "unique", 6,
+    "Strabisme intermittent d’un nourrisson : normal avant quel âge de la vision binoculaire ?",
+    ["4 à 6 mois"],
+    ["Fusion des images", "Tout strabisme ensuite est suspect"],
+    "Âge",
+    "Un strabisme constant est anormal à tout âge.",
+    ("Collège des ophtalmologistes universitaires de France (COUF) · Item 52, strabisme et amblyopie", "https://www.sfo-online.fr"), saisie=unique("+4 à 6 mois", "1 à 2 semaines", "18 à 24 mois", "5 à 6 ans")))
+C(Carte("v71-052-35", "052-01", "scores", "Une étoile, un chat, une voiture", "unique", 6,
+    "Planche à stéréogrammes sans lunettes : quel test de l’enfant ?",
+    ["Test de Lang"],
+    ["Dès 6 mois", "Vision stéréoscopique"],
+    "Test",
+    "Le réussir rend un strabisme très improbable.",
+    ("Collège des ophtalmologistes universitaires de France (COUF) · Item 52, strabisme et amblyopie", "https://www.sfo-online.fr"), saisie=unique("+Test de Lang", "Test d’Ishihara", "Test d’Amsler", "Test de Schirmer")))
+C(Carte("v71-052-36", "052-01", "complications", "L’œil que le cerveau oublie", "unique", 6,
+    "Œil dévié en permanence avant six ans : quelle baisse de vision s’installe ?",
+    ["Amblyopie fonctionnelle"],
+    ["Occlusion du bon œil", "Réversible avant 6 ans"],
+    "Baisse de vision",
+    "Plus la rééducation est tardive, moins elle est efficace.",
+    ("Collège des ophtalmologistes universitaires de France (COUF) · Item 52, strabisme et amblyopie", "https://www.sfo-online.fr"), saisie=unique("+Amblyopie fonctionnelle", "Cécité corticale", "Presbytie précoce", "Hémianopsie latérale")))

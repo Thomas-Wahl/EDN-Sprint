@@ -1115,3 +1115,10 @@ C(Carte("v71-300-40", "300-01", "sante-publique", "Trois sur cinq seulement", "u
     "Point faible",
     "L’incidence a pourtant baissé grâce au dépistage.",
     ("Institut national du cancer · Cancer du col de l’utérus, cancer de l’endomètre", "https://www.e-cancer.fr"), saisie=unique("+Un dépistage insuffisamment suivi", "Un frottis peu fiable", "Un vaccin retiré", "Un virus plus agressif")))
+C(Carte("v71-300-41", "300-05", "sante-publique", "Après le vaccin", "unique", 6,
+    "Femme vaccinée contre les HPV avant 14 ans : que devient son frottis dès 25 ans ?",
+    ["Le maintenir"],
+    ["Tous les HPV ne sont pas couverts", "Même calendrier"],
+    "Conduite",
+    "Le test HPV remplace la cytologie à partir de 30 ans.",
+    ("HAS · Évolution des recommandations de dépistage du cancer du col de l’utérus, 2019", "https://www.has-sante.fr"), saisie=unique("+Le maintenir", "Le supprimer", "Le faire une seule fois", "Le repousser à 40 ans")))

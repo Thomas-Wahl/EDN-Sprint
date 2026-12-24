@@ -519,3 +519,10 @@ C(Carte("v71-316-19", "316-05", "etiologies", "Avant la moelle", "unique", 6,
     "Carence",
     "Elle peut mimer une dysplasie à la ponction médullaire.",
     ("Société française d’hématologie · Référentiel, item 316 Syndromes myélodysplasiques", "https://www.sfh.hematologie.net"), saisie=unique("+Une carence en B12", "Une carence en fer", "Une carence en vitamine C", "Une carence en iode")))
+C(Carte("v71-316-20", "316-05", "biologie", "Un diagnostic par élimination", "unique", 6,
+    "Grands globules rouges et cytopénie : quelle carence éliminer avant un SMD ?",
+    ["Une carence en B12"],
+    ["Réticulocytes bas", "Folates dosés aussi"],
+    "Carence",
+    "L’alcool et le méthotrexate donnent aussi une macrocytose.",
+    ("Société française d’hématologie · Référentiel, item 316 Syndromes myélodysplasiques", "https://www.sfh.hematologie.net"), saisie=unique("+Une carence en B12", "Une carence en zinc", "Une carence en vitamine C", "Une carence en iode")))
