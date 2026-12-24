@@ -854,3 +854,17 @@ C(Carte("v71-200-27", "200-06", "prises-en-charge", "Un genou à ne pas traiter 
     "Geste",
     "Les hémocultures la complètent.",
     ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 200", "https://www.rhumatologie.asso.fr"), saisie=unique("+Ponction articulaire", "Arthrodèse", "Infiltration cortisonée", "Biopsie osseuse")))
+C(Carte("v71-200-28", "200-12", "imagerie", "L’aiguille suivie à l’écran", "unique", 3,
+    "Épanchement ou arthrite récente de hanche : quelle imagerie guide la ponction ?",
+    ["L’échographie"],
+    ["Sans irradiation", "Au lit du patient"],
+    "Imagerie",
+    "Une radiographie normale n’élimine pas une arthrite septique.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 200", "https://www.rhumatologie.asso.fr"), saisie=unique("+L’échographie", "La scintigraphie", "La radiographie", "L’arthroscanner")))
+C(Carte("v71-200-29", "200-12", "imagerie", "Des clichés simples d’abord", "unique", 3,
+    "Genou gonflé depuis peu : quelle première imagerie demander ?",
+    ["Des radiographies standard"],
+    ["Face et profil", "Comparatives"],
+    "Imagerie",
+    "Les clichés servent aussi de référence pour la suite.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 200", "https://www.rhumatologie.asso.fr"), saisie=unique("+Des radiographies standard", "Une IRM", "Une scintigraphie", "Un arthroscanner")))

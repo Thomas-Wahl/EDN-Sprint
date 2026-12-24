@@ -1275,3 +1275,17 @@ C(Carte("v71-159-49", "159-01", "sante-publique", "Un hôte silencieux", "unique
     "Fraction",
     "Seule une minorité développera la maladie.",
     ("OMS · Rapport mondial sur la tuberculose", "https://www.who.int/teams/global-tuberculosis-programme/tb-reports"), saisie=unique("+Un quart", "Un centième", "Un vingtième", "Les trois quarts")))
+C(Carte("v71-159-50", "159-07", "seuils", "Une toux qui s’installe", "unique", 4,
+    "Toux traînante : dès quelle ancienneté évoquer une tuberculose pulmonaire ?",
+    ["Plus de 3 semaines"],
+    ["Radiographie du thorax", "Isolement si doute"],
+    "Ancienneté",
+    "Fièvre du soir et amaigrissement renforcent la suspicion.",
+    ("CMIT · ECN.Pilly, Maladies infectieuses et tropicales, item 159", "https://www.infectiologie.com"), saisie=unique("+Plus de 3 semaines", "Plus de 3 jours", "Plus de 6 mois", "Plus d’un an")))
+C(Carte("v71-159-51", "159-07", "signes", "Le stéthoscope déçoit", "unique", 5,
+    "Tuberculose pulmonaire excavée : que donne l’auscultation, en général ?",
+    ["Un résultat souvent normal"],
+    ["Discordance avec l’image", "Crachats à prélever"],
+    "Auscultation",
+    "L’examen clinique ne suffit pas à écarter la maladie.",
+    ("CMIT · ECN.Pilly, Maladies infectieuses et tropicales, item 159", "https://www.infectiologie.com"), saisie=unique("+Un résultat souvent normal", "Un souffle tubaire", "Un frottement pleural", "Des sibilants diffus")))

@@ -1541,3 +1541,10 @@ C(Carte("v71-132-67", "132-09", "prises-en-charge", "Des chèques à des inconnu
     "Mesure",
     "Le mandat de protection future s’anticipe plus tôt.",
     ("HAS · Guide parcours de soins des patients présentant un trouble neurocognitif (2018)", "https://www.has-sante.fr"), saisie=unique("+Une protection juridique", "Une hospitalisation sans consentement", "Une expertise pénale", "Une interdiction de visite")))
+C(Carte("v71-132-68", "132-01", "signes", "Il ne gère plus son argent", "unique", 5,
+    "Trouble neurocognitif majeur : sur quoi retentit-il, contrairement au léger ?",
+    ["L’autonomie"],
+    ["Aide au quotidien", "Déclin par rapport à avant"],
+    "Retentissement",
+    "L’atteinte de la mémoire n’est pas obligatoire.",
+    ("American Psychiatric Association · DSM-5-TR", "https://www.psychiatry.org/psychiatrists/practice/dsm"), saisie=unique("+L’autonomie", "La mémoire", "La vigilance", "L’humeur")))

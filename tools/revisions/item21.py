@@ -504,3 +504,10 @@ C(Carte("v71-021-21", "021-05", "sante-publique", "Pouvoir agir", "unique", 3,
     "Critère",
     "Fréquence, gravité et possibilité d’agir vont ensemble.",
     ("CUESP · Santé publique, référentiel du Collège universitaire des enseignants de santé publique, item 21", "https://www.cuesp.fr"), saisie=unique("+Existence d’interventions efficaces", "Existence d’un lobby industriel", "Origine génétique connue", "Intérêt de la presse")))
+C(Carte("v71-021-22", "021-01", "sante-publique", "Cinq ans d’écart", "unique", 4,
+    "Espérance de vie à la naissance en France en 2024 : chez les hommes ?",
+    ["≈ 80 ans"],
+    ["Écart d’environ 5 à 6 ans avec les femmes", "INSEE"],
+    "Valeur",
+    "Celle des femmes dépasse 85 ans.",
+    ("INSEE · Bilan démographique 2024", "https://www.insee.fr"), saisie=unique("+≈ 80 ans", "≈ 70 ans", "≈ 74 ans", "≈ 88 ans")))

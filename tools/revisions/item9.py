@@ -1199,3 +1199,17 @@ C(Carte("v71-009-32", "009-15", "sante-publique", "Qui donne l’agrément ?", "
     "Institution",
     "Ils se prononcent sur les demandes d’interruption médicale.",
     ("Agence de la biomédecine · Don d’organes, DPN, DPI, génétique", "https://www.agence-biomedecine.fr"), saisie=unique("+L’Agence de la biomédecine", "La Haute Autorité de santé", "Le Comité national d’éthique", "L’Assurance maladie")))
+C(Carte("v71-009-33", "009-06", "sante-publique", "Prouver qu’on a expliqué", "unique", 6,
+    "Litige sur l’information d’un patient : sur qui pèse la charge de la preuve ?",
+    ["Sur le médecin"],
+    ["Depuis 1997", "Tout moyen, même le dossier"],
+    "Charge",
+    "Une fiche signée ne remplace pas l’entretien.",
+    ("Code de la santé publique · Droits des malades (loi du 4 mars 2002), loi Claeys-Leonetti du 2 février 2016", "https://www.legifrance.gouv.fr"), saisie=unique("+Sur le médecin", "Sur le patient", "Sur l’assureur", "Sur le juge")))
+C(Carte("v71-009-34", "009-27", "sante-publique", "Attendre qu’il choisisse", "unique", 7,
+    "Maladie de Huntington d’un parent : pourquoi refuser le test à son fils de 10 ans ?",
+    ["Aucun bénéfice dans l’enfance"],
+    ["Droit de ne pas savoir", "Majorité attendue"],
+    "Raison",
+    "Une polypose familiale justifie, elle, un test plus tôt.",
+    ("Agence de la biomédecine · Don d’organes, DPN, DPI, génétique", "https://www.agence-biomedecine.fr"), saisie=unique("+Aucun bénéfice dans l’enfance", "Un coût trop élevé", "Une technique impossible", "Une maladie bénigne")))

@@ -1545,3 +1545,17 @@ C(Carte("v71-025-73", "025-06", "imagerie", "La preuve à l’écran", "unique",
     "Image",
     "L’anneau tubaire est évocateur mais moins certain.",
     ("CNGOF · Recommandations Grossesse extra-utérine (2016)", "https://www.cngof.fr"), saisie=unique("+Activité cardiaque hors de l’utérus", "Épanchement minime du Douglas", "Kyste du corps jaune", "Endomètre épaissi")))
+C(Carte("v71-025-74", "025-12", "sante-publique", "Une habitude à perdre", "unique", 5,
+    "Prise en charge d’une GEU : quelle consommation influence le risque de récidive ?",
+    ["Le tabac"],
+    ["Cils tubaires altérés", "Arrêt conseillé"],
+    "Consommation",
+    "L’effet dépend du nombre de cigarettes.",
+    ("CNGOF · Recommandations Grossesse extra-utérine (2016)", "https://www.cngof.fr"), saisie=unique("+Le tabac", "Le café", "Le lait cru", "Les édulcorants")))
+C(Carte("v71-025-75", "025-07", "biologie", "Un taux qui traîne", "unique", 5,
+    "hCG en stagnation ou hausse insuffisante en 48 heures : quelle grossesse craindre ?",
+    ["Extra-utérine"],
+    ["Échographie vaginale", "Utérus vide"],
+    "Diagnostic",
+    "La fausse couche fait plutôt chuter le taux.",
+    ("CNGOF · Recommandations Grossesse extra-utérine (2016)", "https://www.cngof.fr"), saisie=unique("+Extra-utérine", "Gémellaire", "Molaire", "Normale évolutive")))

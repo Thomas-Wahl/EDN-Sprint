@@ -939,3 +939,10 @@ C(Carte("v71-265-38", "265-13", "prises-en-charge", "Un fromage innocent", "uniq
     "Conseil",
     "Sans calcium au repas, l’intestin absorbe plus d’oxalate.",
     ("Collège universitaire des enseignants de néphrologie (CUEN) · Lithiase urinaire, bilan métabolique", "https://www.cuen.fr"), saisie=unique("+En garder un apport normal", "Les remplacer par du sel", "Doubler les épinards", "Boire moins le soir")))
+C(Carte("v71-265-39", "265-12", "prises-en-charge", "Laisser passer l’orage", "unique", 6,
+    "Calcul récidivant : quand recueillir les urines de 24 heures après la crise ?",
+    ["Attendre plus de 6 semaines"],
+    ["Alimentation habituelle", "Loin de la colique"],
+    "Conduite",
+    "Le jeûne et la douleur fausseraient les résultats.",
+    ("Collège français des urologues (CFU) · Référentiel, item 265 Lithiase urinaire", "https://www.urofrance.org"), saisie=unique("+Attendre plus de 6 semaines", "Attendre 24 heures", "Attendre l’opération", "Attendre dix ans")))

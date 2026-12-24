@@ -1693,3 +1693,17 @@ C(Carte("v71-177-66", "177-07", "mecanismes", "Une ordonnance à revoir", "uniqu
     "Raison",
     "L’amoxicilline à forte dose reste la référence.",
     ("ANSM · Liste des antibiotiques critiques, 2015", "https://ansm.sante.fr"), saisie=unique("+Peu actif sur le pneumocoque", "Trop actif sur les anaérobies", "Néphrotoxique après trois jours", "Contre-indiqué chez le fumeur")))
+C(Carte("v71-177-67", "177-09", "seuils", "Un tube à la bonne heure", "unique", 7,
+    "Amikacine en dose unique : quand prélever le pic ?",
+    ["30 minutes après la perfusion"],
+    ["Efficacité jugée sur la CMI", "Dès la première dose"],
+    "Moment",
+    "La résiduelle, juste avant la dose suivante, juge la toxicité.",
+    ("CMIT · ECN.Pilly, Maladies infectieuses et tropicales, item 177", "https://www.infectiologie.com"), saisie=unique("+30 minutes après la perfusion", "Juste avant la perfusion", "12 heures après", "Au milieu de la perfusion")))
+C(Carte("v71-177-68", "177-31", "medicaments", "Des dents jaunies", "unique", 5,
+    "Doxycycline de l’enfant : à partir de quel âge le risque pour l’émail s’efface-t-il ?",
+    ["8 ans"],
+    ["Dents définitives", "Fixation au calcium"],
+    "Âge",
+    "La femme enceinte est concernée à partir du deuxième trimestre.",
+    ("GPIP · Antibiothérapie de l’enfant", "https://www.gpip.fr"), saisie=unique("+8 ans", "2 ans", "5 ans", "15 ans")))

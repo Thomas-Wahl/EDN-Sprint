@@ -1273,3 +1273,17 @@ C(Carte("v71-067-64", "067-04", "signes", "Sage à la maison", "unique", 6,
     "Critère",
     "Une gêne limitée à la classe fait chercher un trouble des apprentissages.",
     ("HAS 2024 · TDAH : diagnostic et interventions thérapeutiques auprès des enfants et adolescents", "https://www.has-sante.fr"), saisie=unique("+Présence dans plusieurs milieux", "Début après 12 ans", "Retard mental associé", "Sexe masculin")))
+C(Carte("v71-067-65", "067-04", "methodologie", "Maison, école, club de foot", "unique", 5,
+    "TDAH suspecté : pourquoi interroger les parents et l’enseignant ?",
+    ["Exiger plusieurs milieux de vie"],
+    ["Questionnaires croisés", "Critère du DSM-5"],
+    "Raison",
+    "Un seul lieu touché fait chercher une cause locale.",
+    ("HAS 2024 · TDAH : diagnostic et interventions thérapeutiques auprès des enfants et adolescents", "https://www.has-sante.fr"), saisie=unique("+Exiger plusieurs milieux de vie", "Obtenir un accord juridique", "Mesurer le niveau scolaire", "Répartir les traitements")))
+C(Carte("v71-067-66", "067-04", "signes", "Le petit agité a grandi", "unique", 5,
+    "Déficit de l’attention avec hyperactivité : quelle évolution est fréquente ?",
+    ["Il persiste à l’âge adulte"],
+    ["L’agitation devient intérieure", "Désorganisation"],
+    "Évolution",
+    "L’inattention gêne alors surtout au travail.",
+    ("HAS 2024 · TDAH : diagnostic et interventions thérapeutiques auprès des enfants et adolescents", "https://www.has-sante.fr"), saisie=unique("+Il persiste à l’âge adulte", "Il disparaît à la puberté", "Il devient une psychose", "Il guérit en un an")))

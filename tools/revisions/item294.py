@@ -868,3 +868,17 @@ C(Carte("v71-294-18", "294-08", "biologie", "Le feu vert de la chimiothérapie",
     "Taux",
     "Le seuil varie selon le protocole.",
     ("Collège national des enseignants de cancérologie (CNEC) · Référentiel de cancérologie, item 294 Traitement des cancers", "https://www.sfcancer.org"), saisie=unique("+1 à 1,5 G/L", "0,1 à 0,2 G/L", "4 à 5 G/L", "7 à 7,5 G/L")))
+C(Carte("v71-294-19", "294-06", "medicaments", "Six mois de patience", "unique", 7,
+    "Traitement par iode 131 chez une femme jeune : que faut-il exclure juste avant ?",
+    ["Une grossesse"],
+    ["hCG le jour même", "Contraception six mois"],
+    "Précaution",
+    "L’allaitement doit aussi être arrêté.",
+    ("SFRO · Collège des enseignants de cancérologie, radiothérapie : principes et toxicités", "https://www.sfro.fr"), saisie=unique("+Une grossesse", "Une carie", "Une myopie", "Une allergie au pollen")))
+C(Carte("v71-294-20", "294-07", "complications", "Du sang des années après", "unique", 7,
+    "Rectorragies deux ans après l’irradiation d’un cancer de prostate : quelle cause évoquer ?",
+    ["Une rectite radique"],
+    ["Télangiectasies en coloscopie", "Cancer à écarter"],
+    "Cause",
+    "Une coloscopie est faite avant de conclure.",
+    ("SFRO · Collège des enseignants de cancérologie, radiothérapie : principes et toxicités", "https://www.sfro.fr"), saisie=unique("+Une rectite radique", "Une appendicite", "Une angine", "Une gastrite")))

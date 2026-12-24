@@ -1180,3 +1180,10 @@ C(Carte("v71-146-56", "146-08", "seuils", "Né trop tôt, protégé plus fort", 
     "Schéma",
     "La primovaccination comporte une injection de plus.",
     ("Ministère de la Santé · Calendrier des vaccinations 2026", "https://sante.gouv.fr/prevention-en-sante/preserver-sa-sante/vaccination/calendrier-vaccinal"), saisie=unique("+Quatre doses", "Une dose", "Deux doses", "Aucune dose")))
+C(Carte("v71-146-57", "146-04", "sante-publique", "Le risque vient du renard", "unique", 5,
+    "Vaccination préventive contre la rage : quelle profession cible-t-elle ?",
+    ["Les vétérinaires"],
+    ["Chauves-souris", "Laboratoire"],
+    "Profession",
+    "Une morsure impose quand même des rappels.",
+    ("Ministère de la Santé · Calendrier des vaccinations 2026", "https://sante.gouv.fr/prevention-en-sante/preserver-sa-sante/vaccination/calendrier-vaccinal"), saisie=unique("+Les vétérinaires", "Les boulangers", "Les enseignants", "Les coiffeurs")))

@@ -1440,3 +1440,17 @@ C(Carte("v71-216-69", "216-04", "biologie", "Un long TCA sans danger", "unique",
     "Risque",
     "Le déficit en facteur XII se comporte de la même façon.",
     ("GFHT · Groupe français d’études sur l’hémostase et la thrombose", "https://site.geht.org"), saisie=unique("+Aucun", "Majeur", "Modéré", "Limité aux muqueuses")))
+C(Carte("v71-216-70", "216-03", "etiologies", "Un foie qui ne fabrique plus", "unique", 4,
+    "Saignements avec ascite et angiomes stellaires : quelle orientation étiologique ?",
+    ["Une insuffisance hépatocellulaire"],
+    ["Facteur V bas", "Splénomégalie"],
+    "Orientation",
+    "La fibrose et la grosse rate baissent aussi les plaquettes.",
+    ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+Une insuffisance hépatocellulaire", "Une vascularite", "Une hémophilie", "Une maladie de Willebrand")))
+C(Carte("v71-216-71", "216-03", "etiologies", "Un genou plein de sang", "unique", 4,
+    "Garçon aux hémarthroses répétées : quelle orientation étiologique ?",
+    ["Une hémophilie"],
+    ["TCA allongé", "Transmission par la mère"],
+    "Orientation",
+    "Le TP et les plaquettes sont normaux.",
+    ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+Une hémophilie", "Une vascularite à IgA", "Un scorbut", "Un purpura rhumatoïde")))

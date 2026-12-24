@@ -450,3 +450,10 @@ C(Carte("v71-190-20", "190-07", "seuils", "Une fièvre qui s’éternise", "uniq
     "Durée",
     "Chez le nourrisson, on parle de fièvre prolongée dès 5 jours.",
     ("Collège des enseignants de médecine interne · Référentiel, item 190 Fièvre prolongée", "https://www.snfmi.org"), saisie=unique("+Plus de 20 jours", "Plus de 3 jours", "Plus de 7 jours", "Plus de 60 jours")))
+C(Carte("v71-190-21", "190-02", "seuils", "Souvent sans étiquette", "unique", 5,
+    "Fièvre prolongée bien explorée : quelle part guérit sans cause retrouvée ?",
+    ["30 à 50 %"],
+    ["Évolution souvent favorable", "Surveillance"],
+    "Part",
+    "L’absence de diagnostic est plutôt de bon pronostic.",
+    ("Collège des enseignants de médecine interne · Référentiel, item 190 Fièvre prolongée", "https://www.snfmi.org"), saisie=unique("+30 à 50 %", "1 à 2 %", "5 à 10 %", "80 à 90 %")))

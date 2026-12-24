@@ -1050,3 +1050,24 @@ C(Carte("v71-360-41", "360-05", "imagerie", "Un grand mince essoufflé", "unique
     "Signe",
     "Déviation du médiastin et bilatéralité comptent aussi.",
     ("British Thoracic Society · Guideline for pleural disease, Thorax 2023", "https://doi.org/10.1136/thorax-2022-219784"), saisie=unique("+Niveau hydro-aérique", "Décollement du sommet", "Ligne pleurale fine", "Côte ancienne")))
+C(Carte("v71-360-42", "360-03", "complications", "Un drain mal placé", "unique", 5,
+    "Drain thoracique posé par erreur dans une bulle : quelle complication ?",
+    ["Une fistule bronchopleurale"],
+    ["Bullage persistant", "Avis chirurgical"],
+    "Complication",
+    "Le scanner départage les images douteuses.",
+    ("Collège des enseignants de pneumologie · Référentiel, item 360", "https://cep.splf.fr"), saisie=unique("+Une fistule bronchopleurale", "Une embolie graisseuse", "Un chylothorax", "Une paralysie diaphragmatique")))
+C(Carte("v71-360-43", "360-03", "imagerie", "Une fausse poche d’air", "unique", 5,
+    "Clarté arrondie du sommet chez un BPCO : quelle image peut simuler un pneumothorax ?",
+    ["Une bulle d’emphysème"],
+    ["Scanner avant de drainer", "Bord concave vers les côtes"],
+    "Diagnostic",
+    "Un drain posé dedans créerait une fistule.",
+    ("Collège des enseignants de pneumologie · Référentiel, item 360", "https://cep.splf.fr"), saisie=unique("+Une bulle d’emphysème", "Une caverne ancienne", "Un abcès", "Une hernie graisseuse")))
+C(Carte("v71-360-44", "360-03", "signes", "Une auscultation rassurante", "unique", 5,
+    "Pneumothorax au décollement minime : comment peut être l’examen ?",
+    ["Tout à fait normal"],
+    ["Radiographie nécessaire", "Douleur brève"],
+    "Résultat",
+    "Un grand décollement abolit le murmure vésiculaire.",
+    ("Collège des enseignants de pneumologie · Référentiel, item 360", "https://cep.splf.fr"), saisie=unique("+Tout à fait normal", "Silencieux des deux côtés", "Riche en crépitants", "Marqué par un souffle")))

@@ -3294,3 +3294,10 @@ C(Carte("v71-337-168", "337-19", "signes", "Quelques heures de répit", "unique"
     "Signe",
     "L’obstruction peut être complète en quelques heures.",
     ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+Raucité de la voix", "Hoquet persistant", "Toux grasse matinale", "Reniflement")))
+C(Carte("v71-337-169", "337-07", "prises-en-charge", "Pas de héros", "unique", 6,
+    "Événement chimique de grande ampleur : quelle première règle pour les secouristes ?",
+    ["Se protéger avant d’approcher"],
+    ["Zone d’exclusion", "Décontamination"],
+    "Règle",
+    "Déshabiller les victimes retire l’essentiel du toxique.",
+    ("CEMIR · Référentiel R2C, intoxications aiguës", "https://www.ce-mir.fr/enseignements/dfasm-edn/livre-referentiel-deuxieme-cycle-r2c-8eme-edition/chapitre-56-intoxications-aigues"), saisie=unique("+Se protéger avant d’approcher", "Courir vers la victime la plus grave", "Ventiler au bouche-à-bouche", "Perfuser sur place")))

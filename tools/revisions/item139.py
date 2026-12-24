@@ -752,3 +752,10 @@ C(Carte("v71-139-30", "139-04", "scores", "Quand il ne peut dire", "unique", 6,
     "Type",
     "Le soignant cote ce qu’il observe.",
     ("SFAP · Outil PALLIA 10 et recommandations de la Société française d’accompagnement et de soins palliatifs", "https://www.sfap.org"), saisie=unique("+Hétéroévaluation", "Autoévaluation", "Dépistage cognitif", "Qualité de vie")))
+C(Carte("v71-139-31", "139-09", "medicaments", "Tarir les sécrétions", "unique", 4,
+    "Phase palliative : quel traitement réduit les vomissements d’une occlusion inopérable ?",
+    ["L’octréotide"],
+    ["Analogue de la somatostatine", "Corticoïdes associés"],
+    "Traitement",
+    "Il évite parfois la sonde gastrique.",
+    ("SFAP · Outil PALLIA 10 et recommandations de la Société française d’accompagnement et de soins palliatifs", "https://www.sfap.org"), saisie=unique("+L’octréotide", "Le lactulose", "Le midazolam", "Le fentanyl")))

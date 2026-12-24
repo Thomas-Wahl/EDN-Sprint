@@ -427,3 +427,10 @@ C(Carte("v71-039-09", "039-08", "complications", "Un ventre qui gonfle", "unique
     "Accident",
     "Une ovaire polykystique y expose davantage.",
     ("CNGOF · Référentiel de gynécologie-obstétrique, item 39 Assistance médicale à la procréation", "https://www.cngof.fr"), saisie=unique("+Hyperstimulation ovarienne", "Ménopause définitive", "Torsion tubaire bilatérale", "Goitre toxique")))
+C(Carte("v71-039-10", "039-12", "seuils", "Un âge fixé par décret", "unique", 7,
+    "Embryons congelés d’un couple : à partir de quand ne peut-on plus les transférer ?",
+    ["Au 45e anniversaire de la femme"],
+    ["Loi de 2021", "Ponction limitée plus tôt"],
+    "Limite",
+    "La ponction d’ovocytes s’arrête, elle, au 43e anniversaire.",
+    ("Loi n° 2021-1017 du 2 août 2021 relative à la bioéthique", "https://www.legifrance.gouv.fr"), saisie=unique("+Au 45e anniversaire de la femme", "Au 40e anniversaire de la femme", "Au 50e anniversaire de la femme", "Au 60e anniversaire du père")))

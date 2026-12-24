@@ -838,3 +838,17 @@ C(Carte("v71-285-23", "285-10", "etiologies", "Des joues rouges et des urgences"
     "Tumeur",
     "Les flushs signent presque toujours des métastases du foie.",
     ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 285 Diarrhée chronique", "https://www.snfge.org"), saisie=unique("+Tumeur neuroendocrine du grêle", "Phéochromocytome", "Insulinome", "Lymphome gastrique")))
+C(Carte("v71-285-24", "285-03", "medicaments", "Un paquet à trier", "unique", 5,
+    "Maladie cœliaque : quels aliments autorisés remplacent le blé ?",
+    ["Riz, maïs, pomme de terre"],
+    ["Farine pour galettes", "Logo épi barré"],
+    "Aliment",
+    "L’avoine n’est admise que si elle est pure.",
+    ("Al-Toma A et al. European Society for the Study of Coeliac Disease guideline for adults. United European Gastroenterol J 2019;7:583-613", "https://doi.org/10.1177/2050640619844125"), saisie=unique("+Riz, maïs, pomme de terre", "Orge, seigle, épeautre", "Boulgour, semoule, kamut", "Malt, son, chapelure")))
+C(Carte("v71-285-25", "285-03", "medicaments", "Ne rien changer à table", "unique", 5,
+    "Éviction du gluten : à quel moment du parcours cœliaque la commencer ?",
+    ["Après le diagnostic histologique"],
+    ["Anticorps faussement négatifs sinon", "Atrophie qui guérit"],
+    "Moment",
+    "Il faut parfois réintroduire le gluten avant l’endoscopie.",
+    ("Al-Toma A et al. European Society for the Study of Coeliac Disease guideline for adults. United European Gastroenterol J 2019;7:583-613", "https://doi.org/10.1177/2050640619844125"), saisie=unique("+Après le diagnostic histologique", "Dès le premier rendez-vous", "Avant la prise de sang", "Entre sérologie et endoscopie")))

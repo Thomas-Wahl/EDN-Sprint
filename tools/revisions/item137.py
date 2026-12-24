@@ -479,3 +479,10 @@ C(Carte("v71-137-26", "137-01", "mecanismes", "Quatre sur dix", "unique", 6,
     "Mécanisme",
     "Les antalgiques usuels y sont peu efficaces.",
     ("Pediadol · Collège national des pédiatres universitaires, item 137 Douleur de l’enfant", "https://pediadol.org"), saisie=unique("+Neuropathique", "Nociceptif", "Inflammatoire", "Nociplastique")))
+C(Carte("v71-137-27", "137-01", "complications", "Une piqûre qui laisse une trace", "unique", 5,
+    "Nouveau-né piqué à répétition sans antalgie : que craindre aux soins suivants ?",
+    ["Des douleurs majorées"],
+    ["Hyperalgésie", "Saccharose et succion"],
+    "Conséquence",
+    "Le nouveau-né ressent la douleur dès la naissance.",
+    ("Pediadol · Collège national des pédiatres universitaires, item 137 Douleur de l’enfant", "https://pediadol.org"), saisie=unique("+Des douleurs majorées", "Des douleurs atténuées", "Une insensibilité", "Une épilepsie")))

@@ -424,3 +424,10 @@ C(Carte("v71-085-22", "085-03", "medicaments", "La forme du verre", "unique", 1,
     "Correction",
     "L’addition augmente jusque vers 60 ans.",
     ("Collège des ophtalmologistes universitaires de France · Référentiel, item 85 Troubles de la réfraction", "https://www.sfo-online.fr"), saisie=unique("+Des verres convexes", "Des verres concaves", "Des verres teintés", "Des verres prismatiques")))
+C(Carte("v71-085-23", "085-05", "signes", "Le petit trou magique", "unique", 3,
+    "Acuité non améliorée par le trou sténopéique : quelle orientation ?",
+    ["Une atteinte organique"],
+    ["Rétine, cornée, nerf optique", "Fond d’œil"],
+    "Orientation",
+    "Un trouble de la réfraction s’améliorerait.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel, item 85 Troubles de la réfraction", "https://www.sfo-online.fr"), saisie=unique("+Une atteinte organique", "Une myopie simple", "Une presbytie", "Un astigmatisme")))

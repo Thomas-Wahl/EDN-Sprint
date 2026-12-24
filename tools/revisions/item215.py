@@ -1201,3 +1201,17 @@ C(Carte("v71-215-58", "215-04", "prises-en-charge", "Protéger les proches durab
     "Mesure",
     "L’ARS coordonne ces mesures après la déclaration.",
     ("DGS · Instruction relative à la prophylaxie des infections invasives à méningocoque, 2018", "https://solidarites.gouv.fr"), saisie=unique("+La vaccination éventuelle des contacts", "La fermeture de l’école", "La désinfection des locaux", "La quarantaine de la famille")))
+C(Carte("v71-215-59", "215-06", "biologie", "Compter autrement", "unique", 5,
+    "Purpura et plaquettes en amas au frottis : quel tube corrige le chiffre ?",
+    ["Un tube citraté"],
+    ["Agglutination due à l’EDTA", "Fausse thrombopénie"],
+    "Tube",
+    "Aucun examen ne retarde l’antibiotique d’un purpura fulminans.",
+    ("Collège français des enseignants d’hématologie · Référentiel, item 215", "https://doi.org/10.1016/B978-2-294-77587-5"), saisie=unique("+Un tube citraté", "Un tube fluoré", "Un tube sec", "Un tube hépariné")))
+C(Carte("v71-215-60", "215-06", "prises-en-charge", "Un geste banal, chaque mois", "unique", 5,
+    "Purpura vasculaire guéri : quelle analyse répéter pour surveiller le rein ?",
+    ["La bandelette urinaire"],
+    ["Pendant 6 mois", "Avec la tension"],
+    "Analyse",
+    "L’atteinte rénale peut apparaître après la peau.",
+    ("Collège français des enseignants d’hématologie · Référentiel, item 215", "https://doi.org/10.1016/B978-2-294-77587-5"), saisie=unique("+La bandelette urinaire", "La cystoscopie", "La scintigraphie", "L’uroscanner")))

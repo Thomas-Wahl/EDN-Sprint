@@ -487,3 +487,10 @@ C(Carte("v71-098-07", "098-07", "medicaments", "Un muscle trop sensible", "uniqu
     "Mode d’emploi",
     "La succinylcholine, elle, agit moins bien chez lui.",
     ("HAS · PNDS Myasthénie autoimmune (2015)", "https://www.has-sante.fr"), saisie=unique("+Doses réduites, monitorage", "Doses doublées, réveil rapide", "Doses habituelles, sans suivi", "Perfusion continue, à l’aveugle")))
+C(Carte("v71-098-08", "098-02", "signes", "Fort le matin, faible le soir", "unique", 6,
+    "Faiblesse qui apparaît à la répétition du mouvement et cède au repos : quelle maladie ?",
+    ["Une myasthénie"],
+    ["Fatigabilité", "Anticorps anti-RACh"],
+    "Maladie",
+    "Il n’y a pas de trouble sensitif.",
+    ("Collège des enseignants de neurologie · Référentiel, item 98 Myasthénie", "https://www.cen-neurologie.fr"), saisie=unique("+Une myasthénie", "Une SLA", "Une polynévrite", "Une myopathie de Duchenne")))

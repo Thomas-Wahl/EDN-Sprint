@@ -1955,3 +1955,10 @@ C(Carte("v71-071-50", "071-28", "mecanismes", "Des crises sans suite", "unique",
     "Raison",
     "C’est aussi ce qui la distingue de la boulimie.",
     ("APA · DSM-5-TR", "https://www.psychiatry.org/psychiatrists/practice/dsm"), saisie=unique("+Absence de compensation", "Métabolisme ralenti", "Excès de cortisol", "Trouble du goût")))
+C(Carte("v71-071-51", "071-20", "signes", "Un trouble en chasse un autre", "unique", 4,
+    "Évolution de la boulimie : quel passage est fréquent ?",
+    ["D’un TCA à un autre"],
+    ["Anorexie possible", "Suivi prolongé"],
+    "Évolution",
+    "La guérison spontanée est peu fréquente.",
+    ("HAS · Boulimie et hyperphagie boulimique (2019)", "https://www.has-sante.fr"), saisie=unique("+D’un TCA à un autre", "D’un TCA à une psychose", "D’un TCA à une démence", "D’un TCA à un autisme")))

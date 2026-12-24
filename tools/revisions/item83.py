@@ -1034,3 +1034,10 @@ C(Carte("v71-083-35", "083-01", "maladies", "Une nuit de trop", "unique", 4,
     "Diagnostic",
     "C’est une urgence : la cornée peut se perforer.",
     ("Collège des ophtalmologistes universitaires de France · Référentiel d’ophtalmologie, item 83", "https://www.sfo-online.fr"), saisie=unique("+Kératite infectieuse", "Conjonctivite allergique", "Uvéite antérieure", "Ptérygion")))
+C(Carte("v71-083-36", "083-01", "signes", "Loin de la cornée", "unique", 2,
+    "Rougeur prédominant aux culs-de-sac, vision conservée : quel diagnostic ?",
+    ["Une conjonctivite"],
+    ["Sécrétions", "Pas de douleur vraie"],
+    "Diagnostic",
+    "Un cercle périkératique oriente vers la kératite ou l’uvéite.",
+    ("Collège des ophtalmologistes universitaires de France · Référentiel d’ophtalmologie, item 83", "https://www.sfo-online.fr"), saisie=unique("+Une conjonctivite", "Une kératite", "Une uvéite", "Un glaucome aigu")))

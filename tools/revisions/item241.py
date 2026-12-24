@@ -1200,3 +1200,10 @@ C(Carte("v71-241-47", "241-13", "biologie", "Une chirurgie du cou", "unique", 5,
     "Dosage",
     "On dose aussi la PTH le soir même.",
     ("SFE-AFCE-SFMN · Consensus sur la prise en charge des nodules thyroïdiens, Ann Endocrinol 2022", "https://doi.org/10.1016/j.ando.2022.10.001"), saisie=unique("+Calcium", "Sodium", "Fer", "Lithium")))
+C(Carte("v71-241-48", "241-03", "medicaments", "Avant le nuage", "unique", 6,
+    "Accident nucléaire : quel produit sature la thyroïde pour la protéger ?",
+    ["L’iode stable en comprimés"],
+    ["Sur consigne du préfet", "Enfants en priorité"],
+    "Produit",
+    "Il est distribué autour des centrales.",
+    ("SFE-AFCE-SFMN · Consensus sur la prise en charge des nodules thyroïdiens, Ann Endocrinol 2022", "https://doi.org/10.1016/j.ando.2022.10.001"), saisie=unique("+L’iode stable en comprimés", "Le sélénium", "La lévothyroxine en gouttes", "Le carbimazole")))

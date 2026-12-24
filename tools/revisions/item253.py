@@ -1279,3 +1279,31 @@ C(Carte("v71-253-52", "253-03", "mecanismes", "L’hormone de la faim", "unique"
     "Hormone",
     "La dépense de repos diminue en même temps.",
     ("HAS · Surpoids et obésité de l’enfant et de l’adolescent, 2022", "https://www.has-sante.fr"), saisie=unique("+La ghréline", "La leptine", "L’insuline", "Le GLP-1")))
+C(Carte("v71-253-53", "253-07", "scores", "Âge, enzymes, plaquettes", "unique", 5,
+    "Bilan de l’adulte obèse : quel score sanguin estime la fibrose hépatique ?",
+    ["Le FIB-4"],
+    ["Calcul gratuit", "FibroScan si élevé"],
+    "Score",
+    "Les dosages hormonaux ne se font que sur point d’appel.",
+    ("HAS · Obésité de l’adulte : prise en charge de 2e et 3e niveaux, 2022-2023", "https://www.has-sante.fr"), saisie=unique("+Le FIB-4", "Le SCORE2", "Le Child-Pugh", "Le CHA2DS2-VASc")))
+C(Carte("v71-253-54", "253-07", "imagerie", "Une nuit sous capteurs", "unique", 5,
+    "Obèse ronfleur somnolent : quel enregistrement suit le questionnaire de dépistage ?",
+    ["Une polygraphie ventilatoire"],
+    ["À domicile", "Index d’apnées"],
+    "Enregistrement",
+    "La polysomnographie se réserve aux cas douteux.",
+    ("HAS · Obésité de l’adulte : prise en charge de 2e et 3e niveaux, 2022-2023", "https://www.has-sante.fr"), saisie=unique("+Une polygraphie ventilatoire", "Un Holter tensionnel", "Un EEG de sieste", "Une spirométrie")))
+C(Carte("v71-253-55", "253-07", "signes", "Les genoux en X", "unique", 5,
+    "Enfant obèse : quelle déformation des membres inférieurs rechercher ?",
+    ["Un genu valgum"],
+    ["Genoux qui se touchent", "Douleur mécanique"],
+    "Déformation",
+    "Une épiphysiolyse se cherche devant une boiterie.",
+    ("HAS · Obésité de l’adulte : prise en charge de 2e et 3e niveaux, 2022-2023", "https://www.has-sante.fr"), saisie=unique("+Un genu valgum", "Un pied creux", "Un genu varum", "Une inégalité de longueur")))
+C(Carte("v71-253-56", "253-07", "complications", "Trop lourd pour bien ventiler", "unique", 5,
+    "Obésité sévère : quelle complication respiratoire associe-t-on à une hypercapnie de jour ?",
+    ["L’hypoventilation alvéolaire"],
+    ["PaCO2 > 45 mmHg", "Bicarbonates élevés"],
+    "Complication",
+    "Elle s’ajoute souvent aux apnées du sommeil.",
+    ("HAS · Obésité de l’adulte : prise en charge de 2e et 3e niveaux, 2022-2023", "https://www.has-sante.fr"), saisie=unique("+L’hypoventilation alvéolaire", "L’asthme allergique", "La fibrose", "Le pneumothorax")))

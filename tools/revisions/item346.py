@@ -716,3 +716,31 @@ C(Carte("v71-346-29", "346-06", "imagerie", "Un bras qui ne bouge plus", "unique
     "Préalable",
     "On débute aciclovir et antibiotique sans attendre.",
     ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, item 346", "https://www.sfpediatrie.com"), saisie=unique("+Imagerie cérébrale", "EEG de sommeil", "Électromyogramme", "Échographie de la hanche")))
+C(Carte("v71-346-30", "346-04", "signes", "Un bras qui ne répond plus", "unique", 5,
+    "Crise fébrile de l’enfant : quel signe après la crise fait craindre une forme grave ?",
+    ["Un déficit post-critique"],
+    ["Imagerie à discuter", "Crise focale"],
+    "Signe",
+    "Une hypertension intracrânienne ou une détresse respiratoire alertent aussi.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, item 346", "https://www.sfpediatrie.com"), saisie=unique("+Un déficit post-critique", "Un sommeil bref", "Une soif", "Une rougeur des joues")))
+C(Carte("v71-346-31", "346-04", "prises-en-charge", "Deux doses, puis on change", "unique", 5,
+    "Crise de l’enfant persistant après deux benzodiazépines : quelle étape suivante ?",
+    ["Un antiépileptique intraveineux"],
+    ["Phénytoïne ou lévétiracétam", "Avant la réanimation"],
+    "Étape",
+    "La première dose se donne à cinq minutes.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, item 346", "https://www.sfpediatrie.com"), saisie=unique("+Un antiépileptique intraveineux", "Une troisième puis quatrième dose", "Un antipyrétique rectal", "Un neuroleptique")))
+C(Carte("v71-346-32", "346-04", "imagerie", "Une fontanelle et des bleus", "unique", 5,
+    "Convulsion du nourrisson sans fièvre : quelle suspicion impose une imagerie en urgence ?",
+    ["Une maltraitance"],
+    ["Hématome sous-dural", "Fond d’œil"],
+    "Suspicion",
+    "Un déficit focal ou un traumatisme l’imposent aussi.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, item 346", "https://www.sfpediatrie.com"), saisie=unique("+Une maltraitance", "Une poussée dentaire", "Une allergie", "Une colique")))
+C(Carte("v71-346-33", "346-04", "prises-en-charge", "Une fièvre et une otite", "unique", 5,
+    "Crise fébrile simple à 3 ans, enfant réveillé et tonique : quel examen est nécessaire ?",
+    ["Aucun de façon systématique"],
+    ["Examen normal", "Informer les parents"],
+    "Examens",
+    "On traite la cause de la fièvre.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, item 346", "https://www.sfpediatrie.com"), saisie=unique("+Aucun de façon systématique", "Un EEG", "Une ponction lombaire", "Un scanner cérébral")))

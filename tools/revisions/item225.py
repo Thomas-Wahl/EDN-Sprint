@@ -1177,3 +1177,17 @@ C(Carte("v71-225-35", "225-06", "seuils", "Un petit brassard", "unique", 7,
     "Seuil",
     "La pression de cheville est peu fiable chez le diabétique.",
     ("ESC/ESVS · Guidelines on the diagnosis and treatment of peripheral arterial diseases, Eur Heart J 2018", "https://doi.org/10.1093/eurheartj/ehx095"), saisie=unique("+< 30 mmHg", "< 70 mmHg", "< 100 mmHg", "< 120 mmHg")))
+C(Carte("v71-225-36", "225-17", "signes", "Peu de signes, beaucoup de douleur", "unique", 4,
+    "Ischémie mésentérique aiguë débutante : que trouve-t-on à l’examen du ventre ?",
+    ["Un examen pauvre"],
+    ["Douleur intense et brutale", "Fibrillation atriale"],
+    "Examen",
+    "La rectorragie arrive tard, avec la nécrose.",
+    ("SNFGE · Ischémie mésentérique, Thésaurus et référentiel d’hépato-gastroentérologie", "https://www.snfge.org"), saisie=unique("+Un examen pauvre", "Un ventre de bois", "Une masse battante", "Un météorisme géant")))
+C(Carte("v71-225-37", "225-17", "signes", "La peur de manger", "unique", 4,
+    "Ischémie intestinale chronique : pourquoi le patient maigrit-il ?",
+    ["Restriction alimentaire volontaire"],
+    ["Douleur après les repas", "Athérome"],
+    "Raison",
+    "La douleur commence 15 à 30 minutes après le repas.",
+    ("SNFGE · Ischémie mésentérique, Thésaurus et référentiel d’hépato-gastroentérologie", "https://www.snfge.org"), saisie=unique("+Restriction alimentaire volontaire", "Vomissements incoercibles", "Diarrhée motrice", "Hypermétabolisme")))

@@ -334,3 +334,24 @@ C(Carte("v71-201-06", "201-11", "biologie", "Un bilan de générosité", "unique
     "Débit",
     "Un DFG juste suffisant se discute selon l’âge.",
     ("Code de la santé publique · Articles L1231-1 et suivants, R1232-1 à R1232-4 (prélèvement d’organes)", "https://www.legifrance.gouv.fr"), saisie=unique("+≥ 80-90 mL/min", "≥ 30-40 mL/min", "≥ 50-60 mL/min", "≥ 150-160 mL/min")))
+C(Carte("v71-201-07", "201-01", "sante-publique", "Une décision déjà prise", "unique", 3,
+    "Donneur Maastricht III : dans quelles circonstances survient l’arrêt circulatoire ?",
+    ["Après limitation des thérapeutiques"],
+    ["En réanimation", "Prélèvement après constat"],
+    "Circonstances",
+    "La décision d’arrêt précède et ignore la question du don.",
+    ("Code de la santé publique · Articles L1231-1 et suivants, R1232-1 à R1232-4 (prélèvement d’organes)", "https://www.legifrance.gouv.fr"), saisie=unique("+Après limitation des thérapeutiques", "Après un massage inefficace", "Sans témoin, à domicile", "Pendant une mort encéphalique")))
+C(Carte("v71-201-08", "201-10", "sante-publique", "Dès le collège", "unique", 3,
+    "Don d’organes post-mortem en France : dès quel âge le refus est-il exprimable ?",
+    ["13 ans"],
+    ["Registre national", "Sans accord parental"],
+    "Âge",
+    "Pour un mineur, le prélèvement exige l’accord des parents.",
+    ("Code de la santé publique · Articles L1231-1 et suivants, R1232-1 à R1232-4 (prélèvement d’organes)", "https://www.legifrance.gouv.fr"), saisie=unique("+13 ans", "7 ans", "18 ans", "21 ans")))
+C(Carte("v71-201-09", "201-10", "prises-en-charge", "Une consultation obligatoire", "unique", 3,
+    "Éthique du don d’organes : que consulte-t-on avant tout prélèvement ?",
+    ["Le registre national des refus"],
+    ["Consentement présumé", "Entretien avec les proches"],
+    "Vérification",
+    "Les équipes de constat et de greffe sont séparées.",
+    ("Code de la santé publique · Articles L1231-1 et suivants, R1232-1 à R1232-4 (prélèvement d’organes)", "https://www.legifrance.gouv.fr"), saisie=unique("+Le registre national des refus", "Le casier judiciaire", "Le dossier fiscal", "Le carnet de vaccination")))

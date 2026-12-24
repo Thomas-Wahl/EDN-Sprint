@@ -2187,3 +2187,17 @@ C(Carte("v71-187-110", "187-18", "prises-en-charge", "Des mains crevassées", "u
     "Mesure",
     "Dermocorticoïdes et émollients complètent le traitement.",
     ("CEDEF · Référentiel de dermatologie", "https://www.sfdermato.org/page-54-referentiel-de-dermatologie"), saisie=unique("+L’éviction de l’allergène", "Le régime sans lait", "La désensibilisation", "Le bain désinfectant")))
+C(Carte("v71-187-111", "187-02", "mecanismes", "Ni histamine ni plaques", "unique", 4,
+    "Gonflements récidivants sans prurit, résistants aux corticoïdes : quel médiateur en cause ?",
+    ["La bradykinine"],
+    ["Pas d’urticaire", "C4 à doser"],
+    "Médiateur",
+    "Un déficit en C1-inhibiteur se cherche par le dosage du C4.",
+    ("Recommandation internationale · Urticaire (2026)", "https://pubmed.ncbi.nlm.nih.gov/41649409/"), saisie=unique("+La bradykinine", "L’histamine", "La sérotonine", "Le leucotriène B4")))
+C(Carte("v71-187-112", "187-14", "signes", "Une plaque qui déborde", "unique", 4,
+    "Contact avec un allergène : quel aspect des bords oriente vers un eczéma aigu ?",
+    ["Des bords émiettés"],
+    ["Vésicules, prurit", "Débord au-delà de la zone"],
+    "Aspect",
+    "Une dermite d’irritation reste limitée au contact.",
+    ("CEDEF · Référentiel de dermatologie", "https://www.sfdermato.org/page-54-referentiel-de-dermatologie"), saisie=unique("+Des bords émiettés", "Des bords nets et surélevés", "Des bords en guirlande", "Des bords atones")))

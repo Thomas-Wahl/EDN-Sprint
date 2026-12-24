@@ -947,3 +947,10 @@ C(Carte("v71-078-33", "078-07", "prises-en-charge", "Un seul projet de soins", "
     "Moment",
     "L’un des troubles non traité fait rechuter l’autre.",
     ("Collège universitaire national des enseignants d’addictologie (CUNEA) · Référentiel d’addictologie, item 78", "https://www.cunea.fr"), saisie=unique("+En même temps", "L’alcool en premier", "La dépression en premier", "À un an d’intervalle")))
+C(Carte("v71-078-34", "078-10", "sante-publique", "Une scie devant lui", "unique", 3,
+    "Cannabis sans dépendance ni dommage : quelle activité en fait un usage à risque ?",
+    ["Travailler sur une machine"],
+    ["Accident possible", "Prévenir"],
+    "Activité",
+    "Conduire ou être enceinte place dans la même catégorie.",
+    ("Collège universitaire national des enseignants d’addictologie (CUNEA) · Référentiel d’addictologie, item 78", "https://www.cunea.fr"), saisie=unique("+Travailler sur une machine", "Regarder un film", "Faire les courses", "Dormir seul")))

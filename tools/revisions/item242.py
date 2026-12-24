@@ -873,3 +873,17 @@ C(Carte("v71-242-29", "242-11", "imagerie", "Une glande au repos", "unique", 6,
     "Aspect",
     "La TSH effondrée ne stimule plus le tissu sain.",
     ("SFE · Consensus sur la prise en charge de la maladie de Basedow, Ann Endocrinol 2016;77:621-30", "https://doi.org/10.1016/j.ando.2016.10.001"), saisie=unique("+Il est éteint", "Il est en damier", "Il est hyperactif", "Il est inflammatoire")))
+C(Carte("v71-242-30", "242-09", "etiologies", "Un examen à l’origine", "unique", 3,
+    "Goitre multinodulaire : quel produit injecté peut déclencher une hyperthyroïdie ?",
+    ["Un produit de contraste iodé"],
+    ["Quelques semaines après", "TSH à contrôler"],
+    "Cause",
+    "L’amiodarone apporte aussi beaucoup d’iode.",
+    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques (CEEDMM) · Item 242", "https://www.sfendocrino.org"), saisie=unique("+Un produit de contraste iodé", "Un vaccin vivant", "Un sérum salé", "Un anesthésique local")))
+C(Carte("v71-242-31", "242-09", "etiologies", "Une gélule de trop", "unique", 3,
+    "TSH basse, thyroglobuline effondrée : quelle cause médicamenteuse évoquer ?",
+    ["Un surdosage en lévothyroxine"],
+    ["Pas de goitre", "Scintigraphie blanche"],
+    "Cause",
+    "Dans la thyroïdite, la thyroglobuline est élevée.",
+    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques (CEEDMM) · Item 242", "https://www.sfendocrino.org"), saisie=unique("+Un surdosage en lévothyroxine", "Une prise d’aspirine", "Un excès de paracétamol", "Une cure de vitamine C")))

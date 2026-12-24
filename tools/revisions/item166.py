@@ -837,3 +837,24 @@ C(Carte("v71-166-22", "166-01", "mecanismes", "Deux virus dans un porc", "unique
     "Phénomène",
     "Les petites mutations annuelles expliquent les épidémies saisonnières.",
     ("CMIT · ECN.Pilly, item 166 Grippe", "https://www.infectiologie.com"), saisie=unique("+Cassure antigénique", "Glissement antigénique", "Latence virale", "Mimétisme moléculaire")))
+C(Carte("v71-166-23", "166-11", "prises-en-charge", "Le garder au chaud", "unique", 5,
+    "Grippe d’un enfant de crèche : quelle mesure limite la transmission au groupe ?",
+    ["L’éviction de la collectivité"],
+    ["Phase fébrile", "Hygiène des mains"],
+    "Mesure",
+    "Masque et lavage des mains complètent l’éloignement.",
+    ("CMIT · ECN.Pilly, item 166 Grippe", "https://www.infectiologie.com"), saisie=unique("+L’éviction de la collectivité", "L’antibiotique préventif", "Le lavage de nez", "La vitamine C")))
+C(Carte("v71-166-24", "166-12", "seuils", "Trop tard mardi", "unique", 6,
+    "Grippe : passé quel délai l’oseltamivir n’est-il plus débuté d’habitude ?",
+    ["48 heures"],
+    ["Dès les premiers signes", "Formes graves à part"],
+    "Délai",
+    "Une forme grave hospitalisée peut être traitée plus tard.",
+    ("SPILF-SFM 2024 · Antiviraux dans la grippe saisonnière ; HCSP 2018", "https://www.infectiologie.com"), saisie=unique("+48 heures", "12 heures", "5 jours", "10 jours")))
+C(Carte("v71-166-25", "166-14", "medicaments", "Sans aiguille", "unique", 5,
+    "Vaccin grippal de l’enfant : quelle forme existe sans piqûre ?",
+    ["Un vaccin nasal vivant"],
+    ["Virus atténué", "Interdit à l’immunodéprimé"],
+    "Forme",
+    "La composition change chaque année avec les souches.",
+    ("Ministère de la santé · Calendrier des vaccinations et recommandations vaccinales 2025 ; HAS 2023, vaccination grippale des enfants", "https://sante.gouv.fr"), saisie=unique("+Un vaccin nasal vivant", "Un vaccin oral inactivé", "Un vaccin cutané à ARN", "Un vaccin conjugué en sirop")))

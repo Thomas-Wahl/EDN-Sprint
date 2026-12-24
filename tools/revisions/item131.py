@@ -798,3 +798,10 @@ C(Carte("v71-131-18", "131-05", "sante-publique", "Se retrouver au sol", "unique
     "Définition",
     "Le malaise avec perte de connaissance se classe à part.",
     ("HAS · Évaluation et prise en charge des personnes âgées faisant des chutes répétées (2009)", "https://www.has-sante.fr"), saisie=unique("+Position involontaire de niveau inférieur", "Perte de connaissance brève", "Faiblesse des deux jambes", "Peur de marcher seul")))
+C(Carte("v71-131-19", "131-07", "seuils", "La seconde change tout", "unique", 6,
+    "Chutes : à partir de combien par an faire un bilan complet ?",
+    ["2"],
+    ["Chutes répétées", "Un an de recul"],
+    "Nombre",
+    "Une chute unique mais grave justifie aussi ce bilan.",
+    ("HAS · Évaluation et prise en charge des personnes âgées faisant des chutes répétées (2009)", "https://www.has-sante.fr"), saisie=unique("+2", "5", "7", "10")))

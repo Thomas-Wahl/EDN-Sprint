@@ -1903,3 +1903,10 @@ C(Carte("v71-104-88", "104-03", "signes", "Des fourmis dans les jambes", "unique
     "Symptôme",
     "Névrite optique et diplopie sont d’autres débuts classiques.",
     ("Collège des enseignants de neurologie · Sclérose en plaques", "https://www.cen-neurologie.fr"), saisie=unique("+Troubles sensitifs", "Crises d’épilepsie", "Aphasie", "Tremblement de repos")))
+C(Carte("v71-104-89", "104-14", "scores", "Côté ventricule et côté moelle", "unique", 6,
+    "SEP, lésions périventriculaire et médullaire à l’IRM : quel critère spatial est rempli ?",
+    ["2 zones sur 4"],
+    ["Quatre régions typiques", "McDonald 2017"],
+    "Critère",
+    "Cortex et étage infratentoriel sont les deux autres.",
+    ("Critères de McDonald 2017", "https://doi.org/10.1016/S1474-4422(17)30470-2"), saisie=unique("+2 zones sur 4", "1 zone sur 4", "3 zones sur 4", "4 zones sur 4")))

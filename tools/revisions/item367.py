@@ -334,3 +334,17 @@ C(Carte("v71-367-06", "367-07", "sante-publique", "Un visiteur à la maison", "u
     "Professionnel",
     "Il remet un rapport au médecin et à l’occupant.",
     ("Collège des enseignants hospitalo-universitaires de médecine et santé au travail · Référentiel, item 367", "https://www.chu-rouen.fr/sfmt"), saisie=unique("+Conseiller en environnement intérieur", "Inspecteur du travail", "Architecte des bâtiments", "Expert en assurances")))
+C(Carte("v71-367-07", "367-05", "sante-publique", "Dans le corps ou dans l’air", "unique", 6,
+    "Surveillance d’un toxique au travail : comment nomme-t-on sa mesure dans l’air de l’atelier ?",
+    ["La métrologie d’ambiance"],
+    ["Capteur porté ou fixe", "Valeurs limites"],
+    "Mesure",
+    "La biométrologie mesure, elle, dans le sang ou les urines.",
+    ("Collège des enseignants hospitalo-universitaires de médecine et santé au travail · Référentiel, item 367", "https://www.chu-rouen.fr/sfmt"), saisie=unique("+La métrologie d’ambiance", "La biométrologie", "La toxicovigilance", "L’épidémiologie")))
+C(Carte("v71-367-08", "367-05", "sante-publique", "Le plomb du vendredi", "unique", 6,
+    "Plombémie d’un ouvrier de fonderie : de quel type de surveillance s’agit-il ?",
+    ["Une biométrologie"],
+    ["Dose vraiment absorbée", "Sang ou urines"],
+    "Type",
+    "Elle tient compte de toutes les voies d’absorption.",
+    ("Collège des enseignants hospitalo-universitaires de médecine et santé au travail · Référentiel, item 367", "https://www.chu-rouen.fr/sfmt"), saisie=unique("+Une biométrologie", "Une métrologie d’ambiance", "Un dépistage de masse", "Une étude cas-témoins")))

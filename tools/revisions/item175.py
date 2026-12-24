@@ -858,3 +858,10 @@ C(Carte("v71-175-23", "175-15", "germes", "Malabsorption au retour", "unique", 6
     "Parasite",
     "Plusieurs examens de selles sont parfois nécessaires.",
     ("CMIT · E. Pilly, item 175 Voyage en pays tropical", "https://www.infectiologie.com"), saisie=unique("+Giardia intestinalis", "Entamoeba histolytica", "Trichomonas vaginalis", "Leishmania infantum")))
+C(Carte("v71-175-24", "175-01", "sante-publique", "La route avant les microbes", "unique", 4,
+    "Jeune adulte en voyage sous les tropiques : de quoi meurt-il le plus souvent ?",
+    ["D’un accident"],
+    ["Deux-roues sans casque", "Route de nuit à éviter"],
+    "Cause",
+    "Les infections tuent bien moins que la route et la noyade.",
+    ("HCSP · Recommandations sanitaires aux voyageurs (BEH, mise à jour annuelle)", "https://www.hcsp.fr"), saisie=unique("+D’un accident", "D’un paludisme", "D’une typhoïde", "D’une rage")))

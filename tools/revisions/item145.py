@@ -501,3 +501,10 @@ C(Carte("v71-145-10", "145-08", "prises-en-charge", "Des vésicules partout chez
     "Précautions",
     "Le soignant non immunisé n’entre pas.",
     ("CMIT · ECN Pilly, item 145 Surveillance des maladies infectieuses transmissibles", "https://www.infectiologie.com"), saisie=unique("+Air et contact", "Gouttelettes seules", "Contact seul", "Aucune en plus des précautions standard")))
+C(Carte("v71-145-11", "145-13", "prises-en-charge", "Des croûtes à attendre", "unique", 7,
+    "Varicelle, fréquentation de l’école déconseillée : jusqu’à quel stade de l’éruption ?",
+    ["Lésions toutes en croûtes"],
+    ["Contagieuse 48 h avant l’éruption", "Femme enceinte à protéger"],
+    "Stade",
+    "L’éviction n’est pas obligatoire, mais conseillée en phase aiguë.",
+    ("HCSP · Guide des conduites à tenir en cas de maladies infectieuses dans une collectivité d’enfants (2012)", "https://www.hcsp.fr"), saisie=unique("+Lésions toutes en croûtes", "Premières vésicules", "Chute des croûtes", "Fin du prurit")))

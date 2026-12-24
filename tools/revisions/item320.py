@@ -671,3 +671,10 @@ C(Carte("v71-320-14", "320-02", "seuils", "Dix grammes et rien d’autre", "uniq
     "Plasmocytose",
     "Au-dessus, on parle de myélome indolent.",
     ("IMWG · Rajkumar SV et al. Updated criteria for the diagnosis of multiple myeloma. Lancet Oncol 2014;15:e538-48", "https://doi.org/10.1016/S1470-2045(14)70442-5"), saisie=unique("+< 10 %", "< 30 %", "< 60 %", "< 1 %")))
+C(Carte("v71-320-15", "320-03", "prises-en-charge", "Attendre sans traiter", "unique", 6,
+    "Myélome indolent : quelle prise en charge habituelle ?",
+    ["Une surveillance"],
+    ["Pas de critère CRAB", "Bilan tous les trois mois"],
+    "Conduite",
+    "Une atteinte d’organe déclenche le traitement.",
+    ("IMWG · Rajkumar SV et al. Updated criteria for the diagnosis of multiple myeloma. Lancet Oncol 2014;15:e538-48", "https://doi.org/10.1016/S1470-2045(14)70442-5"), saisie=unique("+Une surveillance", "Une autogreffe", "Une chimiothérapie", "Une radiothérapie")))

@@ -2643,3 +2643,10 @@ C(Carte("v71-152-129", "152-01", "sante-publique", "Un visage qui a changé", "u
     "Tranche d’âge",
     "Le rhumatisme articulaire aigu a presque disparu en France.",
     ("ESC 2023 · Endocardite infectieuse", "https://academic.oup.com/eurheartj/article/44/39/3948/7243107"), saisie=unique("+Plus de 60 ans", "Moins de 5 ans", "15 à 25 ans", "30 à 40 ans")))
+C(Carte("v71-152-130", "152-05", "etiologies", "Le côlon à examiner", "unique", 4,
+    "Endocardite à Streptococcus gallolyticus : quelle porte d’entrée rechercher ?",
+    ["Une lésion colique"],
+    ["Coloscopie", "Adénome ou cancer"],
+    "Origine",
+    "Les streptocoques oraux viennent plutôt de la bouche.",
+    ("CMIT · Pilly étudiant, item 152", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-152-web.pdf"), saisie=unique("+Une lésion colique", "Une lésion dentaire", "Une lésion cutanée", "Une lésion pulmonaire")))

@@ -1618,3 +1618,24 @@ C(Carte("v71-103-68", "103-02", "mecanismes", "Quand la pièce tourne", "unique"
     "Système",
     "L’atteinte est périphérique ou centrale.",
     ("Collège français d’ORL · Vertiges", "https://www.orlfrance.org"), saisie=unique("+Le système vestibulaire", "Le système lymphatique", "Le système pyramidal", "Le système extrapyramidal")))
+C(Carte("v71-103-69", "103-06", "mecanismes", "Des cristaux baladeurs", "unique", 4,
+    "VPPB, otolithes égarés dans un canal : d’où viennent-ils ?",
+    ["De l’utricule"],
+    ["Débris de carbonate de calcium", "Canal postérieur surtout"],
+    "Origine",
+    "La manœuvre les y ramène.",
+    ("HAS · Vertige positionnel paroxystique bénin", "https://www.has-sante.fr"), saisie=unique("+De l’utricule", "De la cochlée", "De l’enclume", "Du tympan")))
+C(Carte("v71-103-70", "103-06", "signes", "Les yeux battent de côté", "unique", 5,
+    "Nystagmus horizontal quand on tourne la tête couché : quel VPPB ?",
+    ["Du canal latéral"],
+    ["Changement de sens selon le côté", "Rotation de la tête à plat"],
+    "Canal",
+    "Le canal postérieur donne un nystagmus vertical et rotatoire.",
+    ("HAS · Vertige positionnel paroxystique bénin", "https://www.has-sante.fr"), saisie=unique("+Du canal latéral", "Du canal postérieur", "Du canal antérieur", "Du saccule")))
+C(Carte("v71-103-71", "103-06", "signes", "Le temps d’un couloir", "unique", 5,
+    "Vertige positionnel déclenché en se retournant dans le lit : combien de temps dure-t-il ?",
+    ["Moins d’une minute"],
+    ["Latence de quelques secondes", "Fatigable"],
+    "Durée",
+    "Une crise de Menière dure, elle, plusieurs heures.",
+    ("HAS · Vertige positionnel paroxystique bénin", "https://www.has-sante.fr"), saisie=unique("+Moins d’une minute", "Une heure", "Une journée", "Une semaine")))

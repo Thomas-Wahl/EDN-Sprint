@@ -1223,3 +1223,10 @@ C(Carte("v71-091-51", "091-07", "etiologies", "Trop jeune pour un AVC", "unique"
     "Maladie",
     "Une hypoglycémie se vérifie d’abord au doigt.",
     ("Collège des enseignants de neurologie · Référentiel, item 91", "https://www.cen-neurologie.fr"), saisie=unique("+Une sclérose en plaques", "Une maladie de Parkinson", "Une sclérose latérale", "Une myasthénie")))
+C(Carte("v71-091-52", "091-09", "signes", "Une phrase à deux temps", "unique", 5,
+    "Myasthénie qui s’aggrave en quelques heures, toux inefficace : quel niveau de gravité ?",
+    ["Une crise menaçante"],
+    ["Encombrement", "Transfert en réanimation"],
+    "Risque",
+    "Une dyspnée ou une chute de la tête ont la même gravité.",
+    ("Collège des enseignants de neurologie · Référentiel, item 91", "https://www.cen-neurologie.fr"), saisie=unique("+Une crise menaçante", "Une poussée bénigne", "Une rémission", "Un effet placebo")))

@@ -2129,3 +2129,17 @@ C(Carte("v71-213-123", "213-06", "prises-en-charge", "Vingt minutes devant soi",
     "Produit",
     "Le résultat de la RAI est transmis dès que possible.",
     ("Société française d’hématologie · Référentiel", "https://sfh.hematologie.net"), saisie=unique("+CGR isogroupes, groupe connu", "CGR AB d’emblée", "CGR congelés", "CGR O dans tous les cas")))
+C(Carte("v71-213-124", "213-07", "biologie", "La protéine qui disparaît", "unique", 4,
+    "Hémolyse : quel marqueur s’effondre dans le sang ?",
+    ["L’haptoglobine"],
+    ["Capte l’hémoglobine libérée", "Test sensible"],
+    "Marqueur",
+    "LDH et bilirubine libre montent en même temps.",
+    ("Manuel MSD · Évaluation d’une anémie", "https://www.msdmanuals.com/fr/professional/hématologie-et-oncologie/prise-en-charge-du-patient-anémique/évaluation-d-une-anémie"), saisie=unique("+L’haptoglobine", "La LDH", "La bilirubine libre", "Les réticulocytes")))
+C(Carte("v71-213-125", "213-07", "etiologies", "Beaucoup de jeunes globules", "unique", 4,
+    "Anémie normocytaire régénérative : quelle cause, hors hémorragie ?",
+    ["Une hémolyse"],
+    ["Réticulocytes hauts", "Ictère modéré"],
+    "Cause",
+    "Les réticulocytes séparent moelle saine et moelle en panne.",
+    ("Manuel MSD · Évaluation d’une anémie", "https://www.msdmanuals.com/fr/professional/hématologie-et-oncologie/prise-en-charge-du-patient-anémique/évaluation-d-une-anémie"), saisie=unique("+Une hémolyse", "Une carence martiale", "Une insuffisance rénale", "Une aplasie")))

@@ -414,3 +414,24 @@ C(Carte("v71-126-15", "126-05", "prises-en-charge", "Avant la fibrose", "unique"
     "Orientation",
     "Au-delà, l’impuissance définitive menace.",
     ("Collège français des urologues · Référentiel, item 126 Trouble de l’érection", "https://www.urofrance.org"), saisie=unique("+Urgence urologique", "Consultation de sexologie", "Avis psychiatrique différé", "Téléconsultation")))
+C(Carte("v71-126-16", "126-05", "complications", "Une nuit sans détente", "unique", 4,
+    "Drépanocytose : quelle urgence de la verge craindre ?",
+    ["Le priapisme"],
+    ["Plus de quatre heures", "Douleur"],
+    "Urgence",
+    "L’ischémie laisse une fibrose des corps caverneux.",
+    ("Collège français des urologues · Référentiel, item 126 Trouble de l’érection", "https://www.urofrance.org"), saisie=unique("+Le priapisme", "La balanite", "Le phimosis", "La maladie de La Peyronie")))
+C(Carte("v71-126-17", "126-05", "signes", "Noir comme du café", "unique", 5,
+    "Aspect du sang aspiré noir dans un priapisme : quel mécanisme ?",
+    ["Ischémique"],
+    ["Douloureux", "Urgence avant 6 heures"],
+    "Type",
+    "À haut débit, le sang est rouge vif et l’érection moins douloureuse.",
+    ("Collège français des urologues · Référentiel, item 126 Trouble de l’érection", "https://www.urofrance.org"), saisie=unique("+Ischémique", "Artériel", "Traumatique à haut débit", "Neurogène indolore")))
+C(Carte("v71-126-18", "126-05", "medicaments", "Après la ponction", "unique", 5,
+    "Priapisme ischémique persistant après ponction-aspiration : qu’injecter dans le corps caverneux ?",
+    ["Un alpha-stimulant"],
+    ["Étiléfrine ou phényléphrine", "Surveiller la tension"],
+    "Injection",
+    "Une chirurgie de dérivation vient ensuite.",
+    ("Collège français des urologues · Référentiel, item 126 Trouble de l’érection", "https://www.urofrance.org"), saisie=unique("+Un alpha-stimulant", "Une prostaglandine", "Un anticoagulant", "Un anesthésique")))

@@ -709,3 +709,10 @@ C(Carte("v71-193-28", "193-05", "signes", "La femme sans pouls", "unique", 6,
     "Vaisseaux",
     "L’artérite temporale touche aussi ces vaisseaux, mais après 50 ans.",
     ("Collège des enseignants de médecine interne (CEMI) · Référentiel, item 193 Vascularites systémiques", "https://www.snfmi.org"), saisie=unique("+Aorte et ses branches", "Artérioles et capillaires", "Veines profondes des jambes", "Artères digitales")))
+C(Carte("v71-193-29", "193-02", "maladies", "Le nez, les bronches, les nerfs", "unique", 6,
+    "Anticorps anti-MPO, polypose nasale et éosinophilie : quelle vascularite ?",
+    ["La GEPA"],
+    ["Asthme tardif", "Infiltrats labiles"],
+    "Vascularite",
+    "L’atteinte cardiaque en fait la gravité.",
+    ("Chapel Hill 2012 · Jennette JC et al. Revised International Chapel Hill Consensus Conference Nomenclature of Vasculitides. Arthritis Rheum 2013;65:1-11", "https://doi.org/10.1002/art.37715"), saisie=unique("+La GEPA", "La PAN", "La maladie de Horton", "La maladie de Behçet")))

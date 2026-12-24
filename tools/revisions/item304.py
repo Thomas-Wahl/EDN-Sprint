@@ -1191,3 +1191,17 @@ C(Carte("v71-304-57", "304-07", "maladies", "Une cirrhose qui bascule", "unique"
     "Tumeur",
     "Un scanner injecté à trois phases l’explore.",
     ("EASL · Clinical practice guidelines, hepatocellular carcinoma, J Hepatol 2018", "https://doi.org/10.1016/j.jhep.2018.03.019"), saisie=unique("+Carcinome hépatocellulaire", "Angiome du foie", "Lymphome digestif", "Cholangite sclérosante")))
+C(Carte("v71-304-58", "304-07", "etiologies", "Un foie déjà malade", "unique", 6,
+    "Carcinome hépatocellulaire : sur quel terrain survient-il le plus souvent ?",
+    ["Une cirrhose"],
+    ["Virus B, alcool, stéatose", "Dépistage semestriel"],
+    "Terrain",
+    "Il peut se révéler par une décompensation.",
+    ("EASL · Clinical practice guidelines, hepatocellular carcinoma, J Hepatol 2018", "https://doi.org/10.1016/j.jhep.2018.03.019"), saisie=unique("+Une cirrhose", "Un foie sain", "Une lithiase vésiculaire", "Un angiome")))
+C(Carte("v71-304-59", "304-07", "imagerie", "Deux fois par an", "unique", 6,
+    "Cirrhose : quel examen dépiste le carcinome hépatocellulaire ?",
+    ["Une échographie semestrielle"],
+    ["Opérateur entraîné", "Nodule à caractériser"],
+    "Examen",
+    "Un scanner ou une IRM caractérise ensuite le nodule.",
+    ("EASL · Clinical practice guidelines, hepatocellular carcinoma, J Hepatol 2018", "https://doi.org/10.1016/j.jhep.2018.03.019"), saisie=unique("+Une échographie semestrielle", "Un scanner annuel", "Une IRM mensuelle", "Une biopsie annuelle")))

@@ -1633,3 +1633,24 @@ C(Carte("v71-209-87", "209-05", "complications", "Un silence sous le masque", "u
     "Complication",
     "Une bulle d’emphysème qui se rompt suffit.",
     ("GOLD · Global Strategy for COPD", "https://goldcopd.org"), saisie=unique("+Pneumothorax", "Atélectasie en bande", "Bronchorrhée", "Épanchement abondant")))
+C(Carte("v71-209-88", "209-03", "signes", "Déjà à l’école", "unique", 5,
+    "Sifflements : quel passé plaide pour l’asthme plutôt que la BPCO ?",
+    ["Un début dans l’enfance"],
+    ["Atopie", "Variabilité"],
+    "Argument",
+    "Le déclin de la BPCO commence le plus souvent après 40 ans.",
+    ("GOLD · Global Strategy for COPD", "https://goldcopd.org"), saisie=unique("+Un début dans l’enfance", "Un tabagisme de 40 paquets-années", "Une silicose", "Une toux du matin")))
+C(Carte("v71-209-89", "209-03", "imagerie", "Le diaphragme s’abaisse", "unique", 5,
+    "BPCO distendue : que voit-on des diaphragmes sur le cliché de profil ?",
+    ["Des coupoles aplaties"],
+    ["Espace clair rétrosternal", "Côtes horizontales"],
+    "Aspect",
+    "Une radiographie normale n’écarte pas la BPCO.",
+    ("GOLD · Global Strategy for COPD", "https://goldcopd.org"), saisie=unique("+Des coupoles aplaties", "Une coupole surélevée", "Des coupoles calcifiées", "Une hernie hiatale")))
+C(Carte("v71-209-90", "209-03", "scores", "Un chiffre à suivre chaque année", "unique", 4,
+    "BPCO : quelle mesure spirométrique chiffre l’obstruction au fil des années ?",
+    ["VEMS en % de la théorique"],
+    ["GOLD 1 à 4", "Après bronchodilatateur"],
+    "Mesure",
+    "Le rapport VEMS/CVF fait le diagnostic, pas la sévérité.",
+    ("GOLD · Global Strategy for COPD", "https://goldcopd.org"), saisie=unique("+VEMS en % de la théorique", "Capacité vitale lente", "DLCO", "Volume résiduel")))

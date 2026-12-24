@@ -1491,3 +1491,17 @@ C(Carte("v71-023-63", "023-12", "imagerie", "Autour du bébé", "unique", 5,
     "Objet",
     "Croissance, présentation et placenta sont aussi vérifiés.",
     ("CNGOF · Référentiel de gynécologie-obstétrique", "https://www.cngof.fr"), saisie=unique("+Liquide amniotique", "Trompes de Fallope", "Clarté nucale", "Sac vitellin")))
+C(Carte("v71-023-64", "023-16", "sante-publique", "Lumière tamisée et ballon", "unique", 3,
+    "Souhaits du couple pour l’accouchement, discutés avec l’équipe : dans quel document ?",
+    ["Un projet de naissance"],
+    ["Analgésie, allaitement", "Révisable"],
+    "Document",
+    "Il s’adapte si une complication survient.",
+    ("HAS 2016 · Suivi et orientation des femmes enceintes selon les situations à risque", "https://www.has-sante.fr"), saisie=unique("+Un projet de naissance", "Un acte de naissance", "Un congé maladie", "Un certificat médical")))
+C(Carte("v71-023-65", "023-16", "sante-publique", "Un rendez-vous pour parler", "unique", 3,
+    "Suivi de grossesse : quel rendez-vous sans examen est obligatoire depuis 2020 ?",
+    ["L’entretien prénatal précoce"],
+    ["Dès le premier trimestre", "Sage-femme ou médecin"],
+    "Rendez-vous",
+    "L’entretien postnatal précoce est lui aussi obligatoire.",
+    ("HAS 2016 · Suivi et orientation des femmes enceintes selon les situations à risque", "https://www.has-sante.fr"), saisie=unique("+L’entretien prénatal précoce", "La visite de chambre", "La réunion d’allaitement", "Le bilan dentaire")))

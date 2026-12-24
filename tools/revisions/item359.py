@@ -1858,3 +1858,38 @@ C(Carte("v71-359-77", "359-09", "biologie", "Un dosage à bon escient", "unique"
     "Situation",
     "Un résultat négatif évite alors l’angioscanner.",
     ("SRLF · Insuffisance respiratoire aiguë", "https://www.srlf.org"), saisie=unique("+Probabilité d’EP faible", "Probabilité d’EP forte", "État de choc constitué", "Pneumonie déjà prouvée")))
+C(Carte("v71-359-78", "359-03", "mecanismes", "La morphine et le souffle", "unique", 4,
+    "Hypoxémie avec hypercapnie et poumon normal : quel mécanisme ?",
+    ["Une hypoventilation alvéolaire"],
+    ["Surdosage en opiacés", "Maladie neuromusculaire"],
+    "Mécanisme",
+    "Le gradient alvéolo-artériel est alors normal.",
+    ("SRLF · Insuffisance respiratoire aiguë", "https://www.srlf.org"), saisie=unique("+Une hypoventilation alvéolaire", "Un shunt vrai", "Un trouble de diffusion", "Un effet shunt")))
+C(Carte("v71-359-79", "359-03", "mecanismes", "L’oxygène ne suffit pas", "unique", 4,
+    "Hypoxémie non corrigée par l’oxygène pur : quel mécanisme ?",
+    ["Un shunt vrai"],
+    ["Pneumonie lobaire, SDRA", "Alvéoles pleines"],
+    "Mécanisme",
+    "L’effet shunt, lui, cède sous oxygène.",
+    ("SRLF · Insuffisance respiratoire aiguë", "https://www.srlf.org"), saisie=unique("+Un shunt vrai", "Une hypoventilation", "Un effet shunt", "Un trouble de diffusion")))
+C(Carte("v71-359-80", "359-03", "mecanismes", "Le souffle court à l’escalier", "unique", 4,
+    "Hypoxémie surtout à l’effort dans une fibrose pulmonaire : quel mécanisme ?",
+    ["Un trouble de diffusion"],
+    ["DLCO abaissée", "Membrane épaissie"],
+    "Mécanisme",
+    "Au repos, la PaO2 peut rester normale.",
+    ("SRLF · Insuffisance respiratoire aiguë", "https://www.srlf.org"), saisie=unique("+Un trouble de diffusion", "Une hypoventilation", "Un shunt vrai", "Une anémie")))
+C(Carte("v71-359-81", "359-03", "mecanismes", "De l’air sans sang", "unique", 4,
+    "Embolie pulmonaire : quel mécanisme d’hypoxémie domine ?",
+    ["Inégalités ventilation-perfusion"],
+    ["Espace mort", "Hypocapnie associée"],
+    "Mécanisme",
+    "L’oxygène corrige en grande partie cette hypoxémie.",
+    ("SRLF · Insuffisance respiratoire aiguë", "https://www.srlf.org"), saisie=unique("+Inégalités ventilation-perfusion", "Hypoventilation alvéolaire", "Trouble de diffusion", "Hypoxie d’altitude")))
+C(Carte("v71-359-82", "359-19", "prises-en-charge", "Le ballon derrière le masque", "unique", 6,
+    "Détresse respiratoire aiguë : quel dispositif simple délivre jusqu’à 15 L/min ?",
+    ["Le masque à réservoir"],
+    ["Débit de 9 à 15 L/min", "Ballon bien gonflé"],
+    "Dispositif",
+    "Chez le BPCO, on titre au plus juste.",
+    ("SRLF · Insuffisance respiratoire aiguë", "https://www.srlf.org"), saisie=unique("+Le masque à réservoir", "Les lunettes nasales", "Le masque de Venturi", "La sonde nasale")))

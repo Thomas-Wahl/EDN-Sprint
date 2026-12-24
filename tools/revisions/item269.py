@@ -1353,3 +1353,10 @@ C(Carte("v71-269-59", "269-03", "biologie", "Un tube après la bandelette", "uni
     "Examen",
     "Une pyélonéphrite peut mimer une urgence chirurgicale.",
     ("Collège national des pédiatres universitaires · Référentiel de pédiatrie", "https://www.cnpu.fr"), saisie=unique("+Un ECBU", "Une coproculture", "Une hémoculture", "Un test respiratoire")))
+C(Carte("v71-269-60", "269-03", "biologie", "Avant de traiter", "unique", 5,
+    "Enfant au ventre douloureux, bandelette positive : par quoi confirmer l’infection urinaire ?",
+    ["Un ECBU"],
+    ["Recueil soigneux", "Antibiogramme"],
+    "Confirmation",
+    "L’ASP n’est utile que si l’on craint une occlusion.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie", "https://www.cnpu.fr"), saisie=unique("+Un ECBU", "Une cystographie", "Une uroculture à un mois", "Une NFS")))

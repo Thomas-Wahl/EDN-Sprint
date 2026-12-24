@@ -1613,3 +1613,10 @@ C(Carte("v71-176-71", "176-13", "prises-en-charge", "S’abstenir pour protéger
     "Motif",
     "L’antibiotique pourrait augmenter la libération de toxine.",
     ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Suspicion d’E. coli entérohémorragique", "Suspicion d’amibiase", "Suspicion de choléra", "Suspicion de giardiose")))
+C(Carte("v71-176-72", "176-10", "prises-en-charge", "Voir et prélever", "unique", 6,
+    "Diarrhée prolongée d’un transplanté, examens de selles négatifs : quelle étape suivante ?",
+    ["Une coloscopie avec biopsies"],
+    ["CMV à chercher", "Mycophénolate en cause possible"],
+    "Étape",
+    "La PCR CMV sanguine complète le bilan.",
+    ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Une coloscopie avec biopsies", "Une radiographie du ventre", "Un scanner cérébral", "Un test respiratoire")))

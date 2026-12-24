@@ -1084,3 +1084,10 @@ C(Carte("v71-245-26", "245-21", "medicaments", "Un jour d’opération", "unique
     "Schéma",
     "On revient à la dose habituelle en quelques jours.",
     ("SFE 2017 · Consensus sur l’insuffisance surrénale de l’adulte (Ann Endocrinol 2017)", "https://doi.org/10.1016/j.ando.2017.10.001"), saisie=unique("+100 mg puis 100-200 mg/24 h", "10 mg puis 5 mg/24 h", "20 mg sans relais", "1 g puis 2 g/24 h")))
+C(Carte("v71-245-27", "245-24", "biologie", "Une goutte au talon", "unique", 7,
+    "17-hydroxyprogestérone élevée au buvard du nouveau-né : quelle maladie confirmer ?",
+    ["Hyperplasie congénitale des surrénales"],
+    ["Déficit en 21-hydroxylase", "Perte de sel"],
+    "Maladie",
+    "Les prématurés donnent des faux positifs.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, insuffisance surrénale de l’enfant ; HAS PNDS hyperplasie congénitale des surrénales 2021", "https://www.has-sante.fr"), saisie=unique("+Hyperplasie congénitale des surrénales", "Mucoviscidose", "Phénylcétonurie", "Hypothyroïdie congénitale")))

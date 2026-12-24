@@ -923,3 +923,17 @@ C(Carte("v71-240-38", "240-06", "imagerie", "Huit millimètres", "unique", 6,
     "Examen",
     "Elle repère des lésions de moins de 1 cm.",
     ("SFE · Consensus sur l’exploration des hypoglycémies chez l’adulte non diabétique, Ann Endocrinol 2014", "https://www.sfendocrino.org"), saisie=unique("+Écho-endoscopie pancréatique", "Coloscopie", "Transit du grêle", "Scintigraphie osseuse")))
+C(Carte("v71-240-39", "240-04", "signes", "Une urgence déguisée en AVC", "unique", 5,
+    "Coma hypoglycémique : quel signe neurologique trompeur peut-il donner ?",
+    ["Un déficit focal"],
+    ["Glycémie capillaire d’abord", "Début brutal"],
+    "Signe",
+    "Il régresse avec la correction du glucose.",
+    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques · Référentiel, item 240", "https://www.sfendocrino.org"), saisie=unique("+Un déficit focal", "Une raideur de nuque", "Une aréflexie des quatre membres", "Une cécité")))
+C(Carte("v71-240-40", "240-04", "signes", "Une odeur de pomme", "unique", 5,
+    "Coma diabétique : quel signe d’haleine oriente vers l’acidocétose ?",
+    ["Une odeur acétonique"],
+    ["Douleurs abdominales", "Respiration ample"],
+    "Signe",
+    "Les sueurs profuses évoquent plutôt l’hypoglycémie.",
+    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques · Référentiel, item 240", "https://www.sfendocrino.org"), saisie=unique("+Une odeur acétonique", "Une odeur d’amande", "Une odeur d’ail", "Une odeur d’œuf pourri")))

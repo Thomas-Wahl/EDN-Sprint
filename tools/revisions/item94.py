@@ -1377,3 +1377,10 @@ C(Carte("v71-094-48", "094-14", "etiologies", "Un rachis trop souple", "unique",
     "Type",
     "Rein, aorte, pancréas et pelvis sont à passer en revue.",
     ("COFER · Référentiel de rhumatologie, item 94", "https://www.lecofer.org"), saisie=unique("+Une cause viscérale", "Une cause discale", "Une cause musculaire", "Une cause articulaire")))
+C(Carte("v71-094-49", "094-09", "signes", "Réveillé avant l’aube", "unique", 4,
+    "Lombalgie avec dérouillage matinal avant 40 ans : quelle maladie évoquer ?",
+    ["Une spondyloarthrite"],
+    ["Soulagée par l’exercice", "Réponse aux AINS"],
+    "Maladie",
+    "HLA-B27 et IRM des sacro-iliaques aident au diagnostic.",
+    ("COFER · Référentiel de rhumatologie, item 94", "https://www.lecofer.org"), saisie=unique("+Une spondyloarthrite", "Une arthrose", "Un tassement ostéoporotique", "Une scoliose")))

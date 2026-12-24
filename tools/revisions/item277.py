@@ -1354,3 +1354,10 @@ C(Carte("v71-277-37", "277-21", "complications", "Le lendemain d’une CPRE", "u
     "Complication",
     "Un suppositoire d’indométacine en réduit la fréquence.",
     ("Collégiale des universitaires en hépato-gastro-entérologie (CDU-HGE) · Référentiel, item 277", "https://www.snfge.org"), saisie=unique("+Pancréatite aiguë", "Perforation colique", "Fistule aortique", "Abcès splénique")))
+C(Carte("v71-277-38", "277-18", "prises-en-charge", "Ne rien faire, vraiment", "unique", 5,
+    "Calcul vésiculaire découvert par hasard, sans symptôme : quelle conduite ?",
+    ["Ni traitement ni surveillance"],
+    ["Expliquer la colique hépatique", "Consulter si douleur"],
+    "Conduite",
+    "Une vésicule porcelaine se discute à part.",
+    ("Collégiale des universitaires en hépato-gastro-entérologie (CDU-HGE) · Référentiel, item 277", "https://www.snfge.org"), saisie=unique("+Ni traitement ni surveillance", "Une cholécystectomie en urgence", "Une échographie tous les six mois", "Une CPRE")))

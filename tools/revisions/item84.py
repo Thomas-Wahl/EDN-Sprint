@@ -1607,3 +1607,10 @@ C(Carte("v71-084-78", "084-10", "mecanismes", "Moins d’eau, plus de sortie", "
     "Cible",
     "Il est contre-indiqué avant 2 ans.",
     ("Collège des ophtalmologistes universitaires de France · Référentiel", "https://www.sfo-online.fr"), saisie=unique("+Le récepteur alpha-2 adrénergique", "Le récepteur bêta-1", "Le récepteur muscarinique M3", "Le récepteur FP")))
+C(Carte("v71-084-79", "084-13", "medicaments", "Un patch au mauvais endroit", "unique", 5,
+    "Action anticholinergique chez un hypermétrope : quelle crise oculaire sous oxybutynine ?",
+    ["Un glaucome aigu"],
+    ["Mydriase", "Fermeture de l’angle"],
+    "Accident",
+    "Oxybutynine et amitriptyline sont en cause.",
+    ("ANSM · Médicaments contre-indiqués en cas de glaucome par fermeture de l’angle", "https://ansm.sante.fr"), saisie=unique("+Un glaucome aigu", "Une cataracte", "Une conjonctivite", "Un décollement de rétine")))

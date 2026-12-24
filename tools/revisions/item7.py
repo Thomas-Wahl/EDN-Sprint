@@ -799,3 +799,31 @@ C(Carte("v71-007-32", "007-02", "sante-publique", "Unis devant le juge", "unique
     "Objet",
     "Elle existe en santé depuis la loi de 2016.",
     ("Code de la santé publique · Loi du 4 mars 2002 relative aux droits des malades ; articles L.1110-1 à L.1111-11", "https://www.legifrance.gouv.fr"), saisie=unique("+Dommages sériels d’un produit", "Conflits d’horaires de service", "Erreurs isolées d’un soignant", "Impayés d’honoraires")))
+C(Carte("v71-007-33", "007-03", "sante-publique", "Au bureau des admissions", "unique", 4,
+    "Emprunter la carte Vitale d’un cousin à l’hôpital : quel devoir du patient bafoue-t-on ?",
+    ["Donner son identité exacte"],
+    ["Sécurité des soins", "Admission"],
+    "Devoir",
+    "Une identité fausse expose à une erreur de transfusion.",
+    ("Code de la santé publique · Loi du 4 mars 2002 relative aux droits des malades ; articles L.1110-1 à L.1111-11", "https://www.legifrance.gouv.fr"), saisie=unique("+Donner son identité exacte", "Choisir une personne de confiance", "Rédiger des directives anticipées", "Accepter les étudiants")))
+C(Carte("v71-007-34", "007-06", "sante-publique", "Une curiosité déplacée", "unique", 4,
+    "Partage d’informations entre soignants d’une équipe : quelle limite fixe la loi ?",
+    ["Le strictement nécessaire"],
+    ["Utile à la prise en charge", "Opposition possible"],
+    "Limite",
+    "Hors de l’équipe, le consentement du patient est requis.",
+    ("Code de la santé publique · Loi du 4 mars 2002 relative aux droits des malades ; articles L.1110-1 à L.1111-11", "https://www.legifrance.gouv.fr"), saisie=unique("+Le strictement nécessaire", "Tout le dossier", "Rien du tout", "Les seuls antécédents")))
+C(Carte("v71-007-35", "007-06", "sante-publique", "Une fille inquiète", "unique", 5,
+    "Proches d’un malade au diagnostic grave, sans opposition de sa part : quelle information ?",
+    ["Ce qui aide au soutien"],
+    ["Famille ou personne de confiance", "Oral"],
+    "Contenu",
+    "Son opposition, elle, s’impose au médecin.",
+    ("Code de la santé publique · Loi du 4 mars 2002 relative aux droits des malades ; articles L.1110-1 à L.1111-11", "https://www.legifrance.gouv.fr"), saisie=unique("+Ce qui aide au soutien", "Tout le dossier", "Ses antécédents intimes", "Rien, en aucun cas")))
+C(Carte("v71-007-36", "007-09", "sante-publique", "« Je sors contre avis »", "unique", 6,
+    "Patient majeur capable qui refuse un traitement : que doit d’abord faire le médecin ?",
+    ["L’informer des conséquences"],
+    ["Refus réitéré", "Trace dans le dossier"],
+    "Devoir",
+    "Un second avis peut lui être proposé.",
+    ("Code de la santé publique · Loi du 4 mars 2002 relative aux droits des malades ; articles L.1110-1 à L.1111-11", "https://www.legifrance.gouv.fr"), saisie=unique("+L’informer des conséquences", "Appeler la police", "Saisir le procureur", "Imposer un délai d’un mois")))

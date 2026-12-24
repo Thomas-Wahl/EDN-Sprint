@@ -609,3 +609,10 @@ C(Carte("v71-227-17", "227-01", "signes", "Taille fine, mollet rond", "unique", 
     "Comparaison",
     "Le tiers inférieur se rétrécit, l’œdème siège au-dessus.",
     ("Lurie F et al. The 2020 update of the CEAP classification system. J Vasc Surg Venous Lymphat Disord 2020;8:342-52", "https://doi.org/10.1016/j.jvsv.2019.12.075"), saisie=unique("+Une bouteille de champagne renversée", "Un poteau", "Une peau de crocodile", "Un tronc d’éléphant")))
+C(Carte("v71-227-18", "227-01", "seuils", "Trois millimètres debout", "unique", 6,
+    "Varice : quel diamètre minimal debout la distingue d’une veine réticulaire ?",
+    ["3 mm"],
+    ["Sous-cutanée, tortueuse", "Reflux au Doppler"],
+    "Diamètre",
+    "Sous 1 mm, on parle de télangiectasies.",
+    ("Lurie F et al. The 2020 update of the CEAP classification system. J Vasc Surg Venous Lymphat Disord 2020;8:342-52", "https://doi.org/10.1016/j.jvsv.2019.12.075"), saisie=unique("+3 mm", "1 mm", "10 mm", "20 mm")))

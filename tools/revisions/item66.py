@@ -3374,3 +3374,31 @@ C(Carte("v71-066-123", "066-40", "signes", "Sûr à cent pour cent", "unique", 7
     "Niveau",
     "L’adhésion au traitement en souffre.",
     ("AESP · Référentiel de psychiatrie et addictologie (4e éd.)", "https://www.asso-aesp.fr/wp-content/uploads/2024/04/EDN-Psychiatrie-et-addictologie-4ed-bd.pdf"), saisie=unique("+Insight absent ou délirant", "Insight bon ou correct", "Insight fluctuant", "Insight mauvais")))
+C(Carte("v71-066-124", "066-53", "signes", "Comme spectatrice de la scène", "unique", 4,
+    "Victime d’attentat vue aussitôt : quel signe repérer pour l’avenir ?",
+    ["La dissociation péritraumatique"],
+    ["Sentiment d’irréalité", "Risque de TSPT"],
+    "Signe",
+    "La mise en sécurité passe avant l’entretien.",
+    ("NICE NG116 · Trouble stress post-traumatique", "https://www.nice.org.uk/guidance/ng116"), saisie=unique("+La dissociation péritraumatique", "La fatigue passagère", "Les pleurs", "La colère contre l’État")))
+C(Carte("v71-066-125", "066-53", "prises-en-charge", "Une couverture, de l’eau, un téléphone", "unique", 3,
+    "Rescapés d’une catastrophe mis à l’abri : à quoi répondre ensuite ?",
+    ["Aux besoins de base"],
+    ["Boire, se réchauffer", "Contacter ses proches"],
+    "Priorité",
+    "Aucun récit n’est imposé dans les premières heures.",
+    ("NICE NG116 · Trouble stress post-traumatique", "https://www.nice.org.uk/guidance/ng116"), saisie=unique("+Aux besoins de base", "À un questionnaire diagnostique", "À une séance d’exposition", "À un récit détaillé")))
+C(Carte("v71-066-126", "066-17", "medicaments", "Après deux rechutes", "unique", 4,
+    "Épisodes dépressifs récurrents : quelle durée minimale de traitement de maintenance ?",
+    ["Au moins 2 ans"],
+    ["Trois épisodes ou plus", "Dose efficace conservée"],
+    "Durée",
+    "Un premier épisode se traite 6 mois à 1 an après la rémission.",
+    ("HAS · Épisode dépressif caractérisé de l’adulte", "https://www.has-sante.fr/jcms/c_1739917/fr/depression-de-l-adulte-reperage-et-prise-en-charge-initiale"), saisie=unique("+Au moins 2 ans", "6 semaines", "3 mois", "6 mois")))
+C(Carte("v71-066-127", "066-19", "signes", "Une inquiétude qui dure", "unique", 4,
+    "Soucis excessifs portant sur tout, depuis plus de 6 mois : quel diagnostic ?",
+    ["Trouble anxiété généralisée"],
+    ["Tension musculaire, fatigue", "Difficile à contrôler"],
+    "Diagnostic",
+    "Une dépression s’y associe volontiers.",
+    ("AESP · Référentiel de psychiatrie et addictologie (4e éd.)", "https://www.asso-aesp.fr/wp-content/uploads/2024/04/EDN-Psychiatrie-et-addictologie-4ed-bd.pdf"), saisie=unique("+Trouble anxiété généralisée", "Trouble panique", "Phobie spécifique", "Agoraphobie")))

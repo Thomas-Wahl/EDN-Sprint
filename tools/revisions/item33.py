@@ -480,3 +480,24 @@ C(Carte("v71-033-11", "033-06", "seuils", "Le temps d’éliminer un verre", "un
     "Durée",
     "Tirer son lait n’accélère pas l’élimination.",
     ("CRAT · Centre de référence sur les agents tératogènes, médicaments et allaitement", "https://www.lecrat.fr"), saisie=unique("+Environ 2 heures", "Environ 10 minutes", "Environ 12 heures", "Environ 48 heures")))
+C(Carte("v71-033-12", "033-03", "prises-en-charge", "Vider pour soulager", "unique", 4,
+    "Seins tendus et douloureux au troisième jour de l’allaitement : quel premier conseil ?",
+    ["Des tétées fréquentes"],
+    ["Engorgement", "Chaleur avant, froid après"],
+    "Conseil",
+    "Une fièvre avec un placard rouge évoque une mastite.",
+    ("CNGOF · RPC Allaitement maternel : bénéfices, conduite et complications (2015)", "https://cngof.fr"), saisie=unique("+Des tétées fréquentes", "Un arrêt de 48 heures", "Un bandage serré", "Un antibiotique")))
+C(Carte("v71-033-13", "033-03", "medicaments", "Rouge, chaud, fébrile", "unique", 5,
+    "Mastite infectieuse : que faire du sein atteint pendant le traitement ?",
+    ["Continuer à le vider"],
+    ["Antibiotique antistaphylococcique", "Lait non dangereux"],
+    "Conduite",
+    "Un abcès impose un drainage.",
+    ("CNGOF · RPC Allaitement maternel : bénéfices, conduite et complications (2015)", "https://cngof.fr"), saisie=unique("+Continuer à le vider", "Le bander", "Le laisser au repos", "Le ponctionner")))
+C(Carte("v71-033-14", "033-03", "seuils", "Une réserve au froid", "unique", 5,
+    "Lait maternel au réfrigérateur à 4 °C : combien de temps le garder ?",
+    ["48 heures"],
+    ["Au fond, pas dans la porte", "Congelé, quatre mois"],
+    "Durée",
+    "Un lait réchauffé se consomme dans l’heure ou se jette.",
+    ("CNGOF · RPC Allaitement maternel : bénéfices, conduite et complications (2015)", "https://cngof.fr"), saisie=unique("+48 heures", "1 heure", "8 jours", "15 jours")))

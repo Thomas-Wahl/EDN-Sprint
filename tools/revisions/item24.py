@@ -1730,3 +1730,24 @@ C(Carte("v71-024-70", "024-21", "medicaments", "Des poumons à mûrir", "unique"
     "Médicament",
     "Elle réduit aussi les hémorragies cérébrales du prématuré.",
     ("CNGOF 2016 · Prévention de la prématurité spontanée", "https://doi.org/10.1016/j.jgyo.2016.09.013"), saisie=unique("+Bétaméthasone", "Ocytocine", "Insuline", "Vitamine K")))
+C(Carte("v71-024-71", "024-17", "complications", "Le cœur dix ans après", "unique", 4,
+    "Antécédent de prééclampsie : quel risque à long terme expliquer à la patiente ?",
+    ["Un risque cardiovasculaire"],
+    ["HTA chronique, rein", "Suivi annuel"],
+    "Risque",
+    "Le rein est aussi concerné.",
+    ("SFAR-CNGOF 2020 · Hypertension artérielle et grossesse", "https://www.cngof.fr"), saisie=unique("+Un risque cardiovasculaire", "Un risque de cancer du sein", "Un risque de surdité", "Un risque de goitre")))
+C(Carte("v71-024-72", "024-19", "etiologies", "Un utérus trop plein", "unique", 2,
+    "Menace d’accouchement prématuré : quel excès de liquide la favorise ?",
+    ["Un hydramnios"],
+    ["Surdistension", "Grossesse gémellaire aussi"],
+    "Facteur",
+    "Une infection urinaire se cherche aussi.",
+    ("CNGOF 2016 · Prévention de la prématurité spontanée", "https://doi.org/10.1016/j.jgyo.2016.09.013"), saisie=unique("+Un hydramnios", "Un oligoamnios", "Une ascite maternelle", "Un œdème des jambes")))
+C(Carte("v71-024-73", "024-19", "etiologies", "Une bandelette au réflexe", "unique", 3,
+    "Contractions à 28 SA : quelle infection banale chercher aussitôt ?",
+    ["Une infection urinaire"],
+    ["ECBU", "Prélèvement vaginal aussi"],
+    "Cause",
+    "Un antécédent de prématurité pèse dans le risque.",
+    ("CNGOF 2016 · Prévention de la prématurité spontanée", "https://doi.org/10.1016/j.jgyo.2016.09.013"), saisie=unique("+Une infection urinaire", "Une otite", "Une mycose des pieds", "Une sinusite")))

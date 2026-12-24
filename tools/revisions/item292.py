@@ -608,3 +608,10 @@ C(Carte("v71-292-16", "292-07", "biologie", "Une prise de sang réclamée", "uni
     "Usage",
     "La biologie oriente, l’anatomopathologie affirme.",
     ("Collège national des enseignants de cancérologie · Référentiel, item 292 Diagnostic des cancers", "https://www.e-cancer.fr"), saisie=unique("+Inadaptés au dépistage", "Obligatoires dès 50 ans", "Remplacés par la CRP", "Suffisants pour conclure")))
+C(Carte("v71-292-17", "292-08", "biologie", "Un tube pour tout voir ?", "unique", 7,
+    "Dépistage organisé en population générale : quelle prise de sang prévoir ?",
+    ["Aucune"],
+    ["Réservés au suivi", "Trop de faux positifs"],
+    "Dosage",
+    "La cinétique après traitement est leur vrai usage.",
+    ("Collège national des enseignants de cancérologie · Référentiel, item 292 Diagnostic des cancers", "https://www.e-cancer.fr"), saisie=unique("+Aucune", "L’ACE", "Le CA 125", "Le CA 19-9")))

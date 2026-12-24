@@ -1084,3 +1084,10 @@ C(Carte("v71-301-43", "301-09", "prises-en-charge", "Une histoire de famille", "
     "Surveillance",
     "On avance l’âge si le cas index était plus jeune.",
     ("INCa · Dépistage organisé du cancer colorectal ; panorama des cancers en France", "https://www.e-cancer.fr"), saisie=unique("+Coloscopie dès 45 ans", "Test immunologique dès 40 ans", "Coloscopie dès 25 ans", "Coloscanner dès 70 ans")))
+C(Carte("v71-301-44", "301-08", "sante-publique", "Un chiffre à cinq zéros", "unique", 7,
+    "Cancer colorectal en France : quel est son rang parmi les causes de mort par cancer ?",
+    ["Deuxième"],
+    ["Après le poumon", "≈ 17 000 décès par an"],
+    "Rang",
+    "On compte environ 47 000 nouveaux cas par an.",
+    ("INCa · Dépistage organisé du cancer colorectal ; panorama des cancers en France", "https://www.e-cancer.fr"), saisie=unique("+Deuxième", "Première", "Cinquième", "Dixième")))

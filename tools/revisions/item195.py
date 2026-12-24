@@ -1688,3 +1688,10 @@ C(Carte("v71-195-85", "195-01", "medicaments", "Un œil en jeu", "unique", 5,
     "Moment",
     "La biopsie reste interprétable plusieurs jours sous corticoïdes.",
     ("PNDS Artérite à cellules géantes (Horton), 2024", "https://has-sante.fr/upload/docs/application/pdf/2024-03/pnds_acg_vf_1.pdf"), saisie=unique("+Immédiatement, sans attendre la biopsie", "Après le résultat histologique", "Après l’avis du rhumatologue", "Au bout de 48 heures")))
+C(Carte("v71-195-86", "195-12", "imagerie", "Un liquide autour du tendon", "unique", 5,
+    "Pseudo-polyarthrite rhizomélique : quelle bourse de l’épaule est enflammée à l’échographie ?",
+    ["La bourse sous-acromio-deltoïdienne"],
+    ["Atteinte des deux côtés", "Ténosynovite du biceps"],
+    "Bourse",
+    "Une artérite à cellules géantes se cherche toujours.",
+    ("PNDS Artérite à cellules géantes (Horton), 2024", "https://has-sante.fr/upload/docs/application/pdf/2024-03/pnds_acg_vf_1.pdf"), saisie=unique("+La bourse sous-acromio-deltoïdienne", "La bourse prérotulienne", "La bourse olécrânienne", "La bourse rétrocalcanéenne")))

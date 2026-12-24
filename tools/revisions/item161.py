@@ -2368,3 +2368,17 @@ C(Carte("v71-161-134", "161-09", "imagerie", "Appeler l’urologue", "unique", 6
     "Découverte",
     "Fièvre et obstruction peuvent conduire au choc en quelques heures.",
     ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+Un obstacle à drainer", "Un kyste cortical simple", "Un rein unique sain", "Une vessie vide")))
+C(Carte("v71-161-135", "161-02", "medicaments", "Une dose et peu d’échecs", "unique", 5,
+    "E. coli urinaires communautaires : quel antibiotique garde une résistance très faible ?",
+    ["La fosfomycine"],
+    ["Cystite simple", "Dose unique"],
+    "Antibiotique",
+    "L’amoxicilline échoue dans près d’un cas sur deux.",
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+La fosfomycine", "L’amoxicilline", "Le cotrimoxazole", "La ciprofloxacine")))
+C(Carte("v71-161-136", "161-02", "seuils", "Une chance sur deux", "unique", 5,
+    "Résistance des E. coli urinaires communautaires à l’amoxicilline : quelle part ?",
+    ["Environ la moitié"],
+    ["Pas de traitement probabiliste", "Antibiogramme"],
+    "Part",
+    "Elle ne s’emploie qu’après vérification de la sensibilité.",
+    ("CMIT · Pilly étudiant, item 161", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-161-web.pdf"), saisie=unique("+Environ la moitié", "Moins de 2 %", "Environ un dixième", "Presque la totalité")))

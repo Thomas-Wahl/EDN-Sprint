@@ -1245,3 +1245,10 @@ C(Carte("v71-196-49", "196-08", "prises-en-charge", "La cible à six mois", "uni
     "Cible",
     "On adapte tous les un à trois mois tant qu’elle n’est pas atteinte.",
     ("EULAR · Recommendations for the management of rheumatoid arthritis, 2022 update, Ann Rheum Dis 2023", "https://doi.org/10.1136/ard-2022-223356"), saisie=unique("+Rémission ou faible activité", "Disparition des érosions", "Négativation des ACPA", "Arrêt de tout traitement")))
+C(Carte("v71-196-50", "196-01", "sante-publique", "Une maladie peu rare", "unique", 4,
+    "Sur mille adultes français, combien ont une polyarthrite rhumatoïde ?",
+    ["Environ 3 à 5"],
+    ["Trois femmes pour un homme", "Début vers 50 ans"],
+    "Nombre",
+    "C’est le rhumatisme inflammatoire chronique le plus fréquent.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 196", "https://www.lecofer.org"), saisie=unique("+Environ 3 à 5", "Moins de 1", "Environ 30 à 50", "Plus de 100")))

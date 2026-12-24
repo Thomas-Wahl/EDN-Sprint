@@ -1152,3 +1152,10 @@ C(Carte("v71-351-48", "351-02", "maladies", "Une copie parfaite", "unique", 5,
     "Délire",
     "Il expose au passage à l’acte contre le proche.",
     ("American Psychiatric Association · DSM-5-TR, 2022", "https://doi.org/10.1176/appi.books.9780890425787"), saisie=unique("+Syndrome de Capgras", "Syndrome de Cotard", "Syndrome d’Ekbom", "Syndrome de Ganser")))
+C(Carte("v71-351-49", "351-07", "signes", "Un voisin nommé", "unique", 5,
+    "Syndrome délirant : quel élément du thème augmente le risque pour autrui ?",
+    ["Un persécuteur désigné"],
+    ["Nom et adresse précis", "Adhésion totale"],
+    "Élément",
+    "Des antécédents de violence pèsent aussi.",
+    ("Collège national des universitaires de psychiatrie · Référentiel, item 351", "https://www.asso-aesp.fr"), saisie=unique("+Un persécuteur désigné", "Un thème mystique ancien", "Un thème de grandeur isolé", "Un thème de filiation")))

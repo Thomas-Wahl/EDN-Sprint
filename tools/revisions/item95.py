@@ -1608,3 +1608,17 @@ C(Carte("v71-095-63", "095-18", "imagerie", "Un disque sans eau", "unique", 5,
     "Signal",
     "L’aspect est fréquent sans aucune douleur.",
     ("COFER · Collège français des enseignants en rhumatologie, référentiel", "https://www.rhumatologie.asso.fr"), saisie=unique("+Hyposignal T2", "Hypersignal T2", "Hypersignal T1", "Rehaussement annulaire")))
+C(Carte("v71-095-64", "095-07", "seuils", "Le temps fait le tri", "unique", 4,
+    "Sciatique sans signe de gravité : à partir de quand une IRM devient-elle utile ?",
+    ["Après 6 à 8 semaines"],
+    ["Échec du traitement", "Geste envisagé"],
+    "Moment",
+    "La plupart des sciatiques s’améliorent avant ce terme.",
+    ("HAS · Prise en charge du patient présentant une lombalgie commune (2019)", "https://www.has-sante.fr"), saisie=unique("+Après 6 à 8 semaines", "Dès le premier jour", "Après un an", "Avant le premier antalgique")))
+C(Carte("v71-095-65", "095-07", "biologie", "L’aiguille tranche", "unique", 5,
+    "Radiculalgie ou plexopathie, IRM douteuse : quel examen électrique tranche ?",
+    ["L’ENMG"],
+    ["Vitesse de conduction", "Trois semaines après le début"],
+    "Examen",
+    "Trop précoce, il peut être faussement normal.",
+    ("HAS · Prise en charge du patient présentant une lombalgie commune (2019)", "https://www.has-sante.fr"), saisie=unique("+L’ENMG", "L’EEG", "L’ECG", "Les potentiels visuels")))

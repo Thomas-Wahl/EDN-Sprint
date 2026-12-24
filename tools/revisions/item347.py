@@ -779,3 +779,17 @@ C(Carte("v71-347-25", "347-09", "signes", "Un globe et une sonde", "unique", 6,
     "Signe",
     "Le sondage par l’urètre est alors à éviter.",
     ("Collège français des urologues (CFU) · Référentiel d’urologie, item 347 Rétention aiguë d’urine", "https://www.urofrance.org"), saisie=unique("+Fièvre", "Soif", "Pâleur", "Hoquet")))
+C(Carte("v71-347-26", "347-10", "prises-en-charge", "Vider sans tout lâcher", "unique", 7,
+    "Vidange d’un gros globe : quel volume laisser couler avant la première pause ?",
+    ["Environ 500 mL"],
+    ["Clampage par paliers", "Hémorragie a vacuo"],
+    "Volume",
+    "Un syndrome de levée d’obstacle peut suivre.",
+    ("AFU · Recommandations sur la prise en charge de la rétention aiguë d’urine", "https://www.urofrance.org"), saisie=unique("+Environ 500 mL", "Environ 50 mL", "Environ 2 L", "Environ 5 mL")))
+C(Carte("v71-347-27", "347-10", "complications", "Le robinet grand ouvert", "unique", 7,
+    "Globe levé chez un insuffisant rénal : quel syndrome surveiller dans les heures suivantes ?",
+    ["Le syndrome de levée d’obstacle"],
+    ["Polyurie massive", "Compenser les pertes"],
+    "Syndrome",
+    "La diurèse se compte heure par heure.",
+    ("AFU · Recommandations sur la prise en charge de la rétention aiguë d’urine", "https://www.urofrance.org"), saisie=unique("+Le syndrome de levée d’obstacle", "Le syndrome des loges", "Le syndrome néphrotique", "Le SIADH")))

@@ -1825,3 +1825,10 @@ C(Carte("v71-329-81", "329-08", "sante-publique", "Donner pour soi", "unique", 5
     "Pratique",
     "Elle garde quelques indications d’immunisation complexe.",
     ("HAS · Transfusion de globules rouges homologues (2014)", "https://www.has-sante.fr"), saisie=unique("+Exceptionnelle", "Systématique", "Recommandée après 60 ans", "Imposée au donneur rare")))
+C(Carte("v71-329-82", "329-10", "biologie", "Trois semaines après", "unique", 6,
+    "RAI post-transfusionnelles : quand les prescrire ?",
+    ["À 1 à 3 mois"],
+    ["Allo-immunisation", "Ordonnance de sortie"],
+    "Délai",
+    "Le lendemain serait trop tôt pour voir les anticorps.",
+    ("Établissement français du sang", "https://www.efs.sante.fr"), saisie=unique("+À 1 à 3 mois", "À 24 heures", "À 1 semaine", "À 1 an")))

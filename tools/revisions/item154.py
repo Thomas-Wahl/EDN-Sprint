@@ -1777,3 +1777,10 @@ C(Carte("v71-154-79", "154-14", "seuils", "Tousser encore, c’est habituel", "u
     "Durée",
     "Au-delà, on fait une radiographie.",
     ("SPILF-SPLF · Pneumonies aiguës communautaires (2025)", "https://www.infectiologie.com"), saisie=unique("+2 à 3 semaines", "2 à 3 jours", "2 à 3 mois", "6 à 8 mois")))
+C(Carte("v71-154-80", "154-17", "complications", "De travers à chaque repas", "unique", 5,
+    "Terrain à risque de pneumonie : à quoi exposent les troubles de déglutition ?",
+    ["À l’inhalation"],
+    ["Lobe inférieur droit", "Après un AVC"],
+    "Risque",
+    "La vaccination antipneumococcique reste utile chez l’immunodéprimé.",
+    ("Ministère de la santé · Calendrier vaccinal", "https://sante.gouv.fr"), saisie=unique("+À l’inhalation", "À l’embolie", "À la fibrose", "À l’œdème")))

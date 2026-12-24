@@ -610,3 +610,17 @@ C(Carte("v71-029-29", "029-01", "complications", "Porter lourd en attendant", "u
     "Risque",
     "Le médecin du travail peut faire adapter le poste.",
     ("Collège des enseignants hospitalo-universitaires de médecine et santé au travail · Référentiel, item 29", "https://www.chu-rouen.fr/sante-travail"), saisie=unique("+Petit poids, prématurité", "Surdité, microcéphalie", "Macrosomie, hypoglycémie", "Fente palatine, cardiopathie")))
+C(Carte("v71-029-30", "029-02", "sante-publique", "La plongée attendra", "unique", 5,
+    "Grossesse et travail : quel milieu professionnel est interdit au-delà de 1,2 bar ?",
+    ["Le milieu hyperbare"],
+    ["Tubistes, plongeurs", "Dès la déclaration"],
+    "Milieu",
+    "Plomb et agents toxiques pour la reproduction sont aussi à écarter.",
+    ("INRS · Grossesse, maternité et travail (ED 6375) ; Code du travail, articles D4152-1 à D4152-12 et L1225-1 à L1225-16", "https://www.inrs.fr"), saisie=unique("+Le milieu hyperbare", "Le milieu bruyant", "Le milieu froid", "Le milieu scolaire")))
+C(Carte("v71-029-31", "029-02", "sante-publique", "Protéger dès la déclaration", "unique", 5,
+    "Travailleuse enceinte exposée aux rayons X : quelle dose fœtale maximale ?",
+    ["1 mSv"],
+    ["De la déclaration à l’accouchement", "Dosimétrie"],
+    "Limite",
+    "La dose reste aussi basse que raisonnablement possible.",
+    ("INRS · Grossesse, maternité et travail (ED 6375) ; Code du travail, articles D4152-1 à D4152-12 et L1225-1 à L1225-16", "https://www.inrs.fr"), saisie=unique("+1 mSv", "20 mSv", "50 mSv", "100 mSv")))

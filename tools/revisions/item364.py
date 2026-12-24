@@ -935,3 +935,10 @@ C(Carte("v71-364-37", "364-07", "imagerie", "Une douleur sans image", "unique", 
     "Résultat",
     "On immobilise sur la seule clinique.",
     ("Société française d’orthopédie pédiatrique (SOFOP) · Référentiel du collège d’orthopédie, item 364", "https://www.sofop.org"), saisie=unique("+Un os normal", "Un trait métaphysaire", "Un arrachement épiphysaire", "Une encoche en motte de beurre")))
+C(Carte("v71-364-38", "364-04", "mecanismes", "Une cage à poules", "unique", 7,
+    "Fracture supracondylienne à 6 ans : quelle chute en est responsable ?",
+    ["Une chute coude tendu"],
+    ["Déplacement postérieur", "Artère brachiale menacée"],
+    "Mécanisme",
+    "Le pic se situe entre 5 et 7 ans.",
+    ("Collège national des pédiatres universitaires · Référentiel de pédiatrie, traumatismes de l’enfant", "https://www.sfpediatrie.com"), saisie=unique("+Une chute coude tendu", "Une chute coude fléchi", "Une traction du bras", "Un choc direct latéral")))

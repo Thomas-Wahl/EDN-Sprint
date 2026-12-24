@@ -631,3 +631,31 @@ C(Carte("v71-365-20", "365-10", "imagerie", "Voir la jambe cachée", "unique", 5
     "Examen",
     "On retire le plâtre si la fenêtre ne suffit pas.",
     ("SFAR 2011 · Prévention de la maladie thromboembolique veineuse périopératoire et immobilisation du membre inférieur", "https://sfar.org"), saisie=unique("+Écho-doppler après fenêtrage", "Phlébographie sans ablation", "Angioscanner du mollet", "Pléthysmographie des orteils")))
+C(Carte("v71-365-21", "365-01", "prises-en-charge", "Pas trop chaud, le seau", "unique", 4,
+    "Confection d’un plâtre : quelle eau évite la brûlure sans trop ralentir la prise ?",
+    ["Une eau tiède"],
+    ["La prise dégage de la chaleur", "Bandes essorées"],
+    "Eau",
+    "L’eau chaude accélère aussi la prise.",
+    ("SOFCOT · Référentiel du collège d’orthopédie et de traumatologie, item 365", "https://www.sofcot.fr"), saisie=unique("+Une eau tiède", "Une eau bouillante", "Une eau glacée", "Une eau savonneuse")))
+C(Carte("v71-365-22", "365-01", "prises-en-charge", "Laisser de la place", "unique", 4,
+    "Jambe cassée ce matin et déjà gonflée : quelle contention poser d’abord ?",
+    ["Une attelle plâtrée postérieure"],
+    ["Premières 48 heures", "Surélever le membre"],
+    "Contention",
+    "Le plâtre circulaire fermé attend la fonte du gonflement.",
+    ("SOFCOT · Référentiel du collège d’orthopédie et de traumatologie, item 365", "https://www.sofcot.fr"), saisie=unique("+Une attelle plâtrée postérieure", "Une résine circulaire", "Un plâtre circulaire fermé", "Une botte de marche")))
+C(Carte("v71-365-23", "365-07", "complications", "La jambe trop serrée", "unique", 5,
+    "Plâtre bivalvé, douleur intense qui persiste : quel diagnostic ?",
+    ["Un syndrome des loges"],
+    ["Étirement passif douloureux", "Aponévrotomie"],
+    "Diagnostic",
+    "Les pouls peuvent rester présents.",
+    ("SOFCOT · Référentiel du collège d’orthopédie et de traumatologie, item 365", "https://www.sofcot.fr"), saisie=unique("+Un syndrome des loges", "Une algodystrophie", "Un cal vicieux", "Une allergie")))
+C(Carte("v71-365-24", "365-07", "complications", "Un mollet sous la coque", "unique", 5,
+    "Immobilisation plâtrée d’un membre inférieur : quelle complication veineuse prévenir ?",
+    ["Une thrombose profonde"],
+    ["Écho-Doppler au moindre doute", "HBPM selon risque"],
+    "Complication",
+    "Un essoufflement ferait craindre une embolie pulmonaire.",
+    ("SOFCOT · Référentiel du collège d’orthopédie et de traumatologie, item 365", "https://www.sofcot.fr"), saisie=unique("+Une thrombose profonde", "Une varice essentielle", "Une fistule artérioveineuse", "Un lymphœdème")))

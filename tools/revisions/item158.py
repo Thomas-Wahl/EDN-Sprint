@@ -1754,3 +1754,24 @@ C(Carte("v71-158-66", "158-15", "sante-publique", "Un mauvais pari", "unique", 4
     "Conséquence",
     "Chaque heure compte surtout dans le choc septique.",
     ("Surviving Sepsis Campaign 2021", "https://doi.org/10.1007/s00134-021-06506-y"), saisie=unique("+Hausse de la mortalité", "Baisse des lactates", "Stérilisation des hémocultures", "Allongement du QT")))
+C(Carte("v71-158-67", "158-14", "seuils", "La limite qui déclenche la seringue", "unique", 6,
+    "Choc septique malgré le remplissage : sous quelle PAM débuter la noradrénaline ?",
+    ["65 mmHg"],
+    ["Vasopresseur", "Diurèse et lactate à suivre"],
+    "Seuil",
+    "La même valeur sert ensuite d’objectif.",
+    ("Surviving Sepsis Campaign 2021", "https://doi.org/10.1007/s00134-021-06506-y"), saisie=unique("+65 mmHg", "45 mmHg", "85 mmHg", "100 mmHg")))
+C(Carte("v71-158-68", "158-17", "germes", "Trois semaines de réanimation", "unique", 6,
+    "Pneumonie acquise sous ventilation tardive : quel bacille non fermentant couvrir ?",
+    ["Pseudomonas aeruginosa"],
+    ["Antibiothérapies récentes", "Hôpital"],
+    "Germe",
+    "Le SARM se couvre par la vancomycine ou le linézolide.",
+    ("Surviving Sepsis Campaign 2021", "https://doi.org/10.1007/s00134-021-06506-y"), saisie=unique("+Pseudomonas aeruginosa", "Haemophilus influenzae", "Moraxella", "Bordetella")))
+C(Carte("v71-158-69", "158-17", "medicaments", "Résistant à l’oxacilline", "unique", 6,
+    "Choc septique sur cathéter, colonisation connue à SARM : quel glycopeptide ajouter ?",
+    ["La vancomycine"],
+    ["Dosage résiduel", "Retrait du cathéter"],
+    "Antibiotique",
+    "Le relais se fait selon l’antibiogramme.",
+    ("Surviving Sepsis Campaign 2021", "https://doi.org/10.1007/s00134-021-06506-y"), saisie=unique("+La vancomycine", "La ceftriaxone", "La colistine", "La fosfomycine orale")))

@@ -884,3 +884,10 @@ C(Carte("v71-261-30", "261-12", "maladies", "Le collagène IV", "unique", 7,
     "Maladie",
     "Un bloqueur du système rénine ralentit l’évolution.",
     ("Collège universitaire des enseignants de néphrologie (CUEN) · Néphrologie, item 261 Néphropathies glomérulaires", "https://cuen.fr"), saisie=unique("+Syndrome d’Alport", "Maladie de Fabry", "Cystinose", "Syndrome de Bartter")))
+C(Carte("v71-261-31", "261-05", "complications", "Au lit vingt-quatre heures", "unique", 7,
+    "Biopsie rénale percutanée : quelle surveillance des urines dans les heures suivantes ?",
+    ["Une hématurie"],
+    ["Repos allongé", "Tension et hémoglobine"],
+    "Signe",
+    "Un hématome périrénal peut faire chuter la tension.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Néphrologie, item 261 Néphropathies glomérulaires", "https://cuen.fr"), saisie=unique("+Une hématurie", "Une protéinurie", "Une glycosurie", "Une pyurie")))

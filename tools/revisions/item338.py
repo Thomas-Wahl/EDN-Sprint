@@ -1314,3 +1314,17 @@ C(Carte("v71-338-60", "338-06", "prises-en-charge", "Un dessin de jambe", "uniqu
     "Zone",
     "On maintient l’appui dix secondes.",
     ("SFMU-SRLF 2016 · Prise en charge de l’anaphylaxie en médecine d’urgence", "https://www.sfmu.org/upload/consensus/RFE_anaphylaxie_2016.pdf"), saisie=unique("+Face antéro-externe, tiers moyen", "Face interne, tiers supérieur", "Face postérieure, pli fessier", "Face antérieure, genou")))
+C(Carte("v71-338-61", "338-05", "signes", "La voix change", "unique", 6,
+    "Angiœdème de la langue : quel changement de voix alerte sur le larynx ?",
+    ["Une dysphonie"],
+    ["Dysphagie", "Stridor plus tardif"],
+    "Signe",
+    "La gêne à avaler sa salive a la même valeur.",
+    ("SFMU-SRLF 2016 · Prise en charge de l’anaphylaxie en médecine d’urgence", "https://www.sfmu.org/upload/consensus/RFE_anaphylaxie_2016.pdf"), saisie=unique("+Une dysphonie", "Un bégaiement", "Une voix chantante", "Une écholalie")))
+C(Carte("v71-338-62", "338-08", "medicaments", "La même famille interdite", "unique", 6,
+    "Après un angiœdème bradykinique sous énalapril : quelle mesure pour toute la classe ?",
+    ["Un arrêt définitif des IEC"],
+    ["Carte et courrier", "Sartan avec prudence"],
+    "Mesure",
+    "Le mécanisme passe par la bradykinine.",
+    ("SFMU-SRLF 2016 · Prise en charge de l’anaphylaxie en médecine d’urgence", "https://www.sfmu.org/upload/consensus/RFE_anaphylaxie_2016.pdf"), saisie=unique("+Un arrêt définitif des IEC", "Une reprise à demi-dose", "Une alternance des IEC", "Une pause d’un mois")))

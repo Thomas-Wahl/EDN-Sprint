@@ -2147,3 +2147,10 @@ C(Carte("v71-232-112", "232-13", "prises-en-charge", "Bouger sans excès", "uniq
     "Activité",
     "L’endurance extrême a l’effet inverse.",
     ("ESC 2024 · Fibrillation atriale", "https://doi.org/10.1093/eurheartj/ehae176"), saisie=unique("+Modérée et régulière", "Maximale et fractionnée", "Nulle et prolongée", "Compétitive et annuelle")))
+C(Carte("v71-232-113", "232-01", "mecanismes", "Une oreillette qui frémit", "unique", 5,
+    "FA : quel temps du remplissage du ventricule est perdu ?",
+    ["La systole atriale"],
+    ["Contraction désorganisée", "Débit réduit"],
+    "Temps perdu",
+    "Un ventricule rigide tolère mal cette perte.",
+    ("ESC 2024 · Fibrillation atriale", "https://doi.org/10.1093/eurheartj/ehae176"), saisie=unique("+La systole atriale", "La diastole précoce", "L’éjection aortique", "La relaxation")))

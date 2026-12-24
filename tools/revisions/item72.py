@@ -500,3 +500,10 @@ C(Carte("v71-072-14", "072-06", "maladies", "Des secousses dans tous les sens", 
     "Crise",
     "Le diagnostic s’annonce sans parler de simulation.",
     ("American Psychiatric Association · DSM-5-TR (2022), troubles à symptomatologie somatique et apparentés", "https://www.psychiatry.org/psychiatrists/practice/dsm"), saisie=unique("+Crise fonctionnelle", "Crise tonicoclonique", "Crise focale temporale", "Crise d’absence")))
+C(Carte("v71-072-15", "072-02", "signes", "Un arrêt bien pratique", "unique", 5,
+    "Bénéfice externe recherché par des symptômes inventés : quel diagnostic ?",
+    ["Une simulation"],
+    ["Procès, arrêt de travail", "Intention consciente"],
+    "Diagnostic",
+    "Dans le trouble factice, on recherche le rôle de malade.",
+    ("American Psychiatric Association · DSM-5-TR (2022), troubles à symptomatologie somatique et apparentés", "https://www.psychiatry.org/psychiatrists/practice/dsm"), saisie=unique("+Une simulation", "Un trouble factice", "Un trouble de conversion", "Une hypocondrie")))

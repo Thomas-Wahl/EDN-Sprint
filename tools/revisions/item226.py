@@ -1869,3 +1869,24 @@ C(Carte("v71-226-95", "226-09", "prises-en-charge", "Un score nul ne suffit pas"
     "Critère",
     "Les critères de Hestia complètent le score.",
     ("ESC 2019 · Embolie pulmonaire aiguë", "https://doi.org/10.1093/eurheartj/ehz405"), saisie=unique("+Hypoxie nécessitant de l’oxygène", "Prise d’un antalgique simple", "Traitement par anticoagulant oral", "Contrôle à un mois")))
+C(Carte("v71-226-96", "226-14", "medicaments", "La moitié de la dose", "unique", 6,
+    "EP non provoquée traitée six mois : quelle posologie réduite d’apixaban poursuivre ?",
+    ["2,5 mg deux fois par jour"],
+    ["Prévention des récidives", "Risque hémorragique modéré"],
+    "Posologie",
+    "La dose de traitement est de 5 mg deux fois par jour.",
+    ("ESC 2019 · Embolie pulmonaire aiguë", "https://doi.org/10.1093/eurheartj/ehz405"), saisie=unique("+2,5 mg deux fois par jour", "10 mg deux fois par jour", "20 mg une fois par jour", "15 mg par semaine")))
+C(Carte("v71-226-97", "226-14", "seuils", "Le risque survit à la naissance", "unique", 6,
+    "Phlébite de fin de grossesse : combien de temps traiter après l’accouchement, au moins ?",
+    ["Six semaines"],
+    ["Trois mois au total", "HBPM ou AVK"],
+    "Durée",
+    "Les anticoagulants oraux directs sont évités si elle allaite.",
+    ("ESC 2019 · Embolie pulmonaire aiguë", "https://doi.org/10.1093/eurheartj/ehz405"), saisie=unique("+Six semaines", "Six jours", "Deux ans", "Vingt-quatre heures")))
+C(Carte("v71-226-98", "226-18", "imagerie", "Une corde sous la peau", "unique", 4,
+    "TVS de la cuisse : quel examen recherche une TVP associée ?",
+    ["Un écho-doppler veineux"],
+    ["TVP associée", "Longueur du thrombus"],
+    "Examen",
+    "Au-delà de 5 cm, on anticoagule environ 45 jours.",
+    ("SMV-SFMV 2019 · Prise en charge de la MTEV", "https://www.portailvasculaire.fr/sites/default/files/docs/2019_recommandations_mtev.pdf"), saisie=unique("+Un écho-doppler veineux", "Un phléboscanner", "Une phlébographie", "Une capillaroscopie")))

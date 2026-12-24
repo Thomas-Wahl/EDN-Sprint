@@ -598,3 +598,17 @@ C(Carte("v71-037-11", "037-02", "sante-publique", "Deux femmes sur trois", "uniq
     "Situation",
     "D’où l’intérêt d’expliquer la conduite en cas d’oubli.",
     ("DREES · Interruptions volontaires de grossesse : statistiques annuelles", "https://drees.solidarites-sante.gouv.fr"), saisie=unique("+Échec de contraception", "Désir de grossesse initial", "Viol", "Refus de toute méthode")))
+C(Carte("v71-037-12", "037-01", "sante-publique", "Une loi, une date", "unique", 5,
+    "Dépénalisation de l’IVG en France : de quelle année date la loi Veil ?",
+    ["1975"],
+    ["Après la loi Neuwirth", "Santé publique"],
+    "Année",
+    "La loi Neuwirth, sur la contraception, date de 1967.",
+    ("Code de la santé publique, art. L. 2212-1 à L. 2212-11 (loi n° 2022-295 du 2 mars 2022)", "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000006171344"), saisie=unique("+1975", "1945", "1967", "1990")))
+C(Carte("v71-037-13", "037-07", "sante-publique", "Le jour même", "unique", 6,
+    "Deuxième consultation d’IVG : quel intervalle minimal la loi impose-t-elle après la première ?",
+    ["Aucun"],
+    ["Suppression en 2016", "Entretien psychosocial proposé"],
+    "Intervalle",
+    "Le consentement se recueille par écrit.",
+    ("Code de la santé publique, art. L. 2212-1 à L. 2212-11 (loi n° 2022-295 du 2 mars 2022)", "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000006171344"), saisie=unique("+Aucun", "Deux jours", "Une semaine", "Dix jours")))

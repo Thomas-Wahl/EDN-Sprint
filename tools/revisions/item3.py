@@ -668,3 +668,17 @@ C(Carte("v71-003-13", "003-04", "mecanismes", "Une seconde suffit", "unique", 4,
     "Raisonnement",
     "Rapide, il expose à la fermeture prématurée.",
     ("Collège des enseignants de sciences humaines et sociales en médecine et santé · Référentiel, item 3", "https://www.ecn-shs.fr"), saisie=unique("+Non analytique", "Hypothético-déductif", "Bayésien", "Exhaustif")))
+C(Carte("v71-003-14", "003-11", "methodologie", "Ce que le soignant met sur la table", "unique", 4,
+    "Décision médicale partagée : quel élément le médecin apporte-t-il ?",
+    ["Les données de la science"],
+    ["Essais et recommandations", "Expertise clinique"],
+    "Élément",
+    "Le patient apporte ses préférences et son mode de vie.",
+    ("Collège des enseignants de sciences humaines et sociales en médecine et santé · Référentiel, item 3", "https://www.ecn-shs.fr"), saisie=unique("+Les données de la science", "Le vécu de la maladie", "Les valeurs personnelles", "Les attentes de l’entourage")))
+C(Carte("v71-003-15", "003-13", "sante-publique", "La parole ne suffit pas", "unique", 4,
+    "Personne de confiance choisie à l’oral : que manque-t-il pour la désigner valablement ?",
+    ["Un écrit cosigné"],
+    ["Révocable à tout moment", "Dans le dossier"],
+    "Condition",
+    "Elle peut être désignée à l’occasion de toute hospitalisation.",
+    ("Code de la santé publique · Art. L1111-6 (personne de confiance), L1110-5-1 et R4127-37-2 (procédure collégiale)", "https://www.legifrance.gouv.fr"), saisie=unique("+Un écrit cosigné", "Un témoin médical", "Un acte notarié", "Un accord du juge")))

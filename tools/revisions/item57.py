@@ -2814,3 +2814,24 @@ C(Carte("v71-057-130", "057-27", "prises-en-charge", "Les autres enfants du foye
     "Conduite",
     "Un second enfant maltraité est fréquent.",
     ("HAS · Maltraitance chez l’enfant", "https://www.has-sante.fr/jcms/c_1760393/"), saisie=unique("+Les examiner aussi", "Les interroger par téléphone", "Les peser à l’école", "Les revoir après l’enquête")))
+C(Carte("v71-057-131", "057-03", "mecanismes", "L’œil suit le mouvement", "unique", 5,
+    "Bébé secoué : d’où viennent les saignements du fond d’œil ?",
+    ["De tractions vitréo-rétiniennes"],
+    ["Étendus et profus", "Plusieurs couches"],
+    "Mécanisme",
+    "Un jeu de bercement ordinaire ne les provoque pas.",
+    ("HAS · Syndrome du bébé secoué", "https://www.has-sante.fr/upload/docs/application/pdf/2017-09/reco239_argumentaire_syndrome_bebe_secoue.pdf"), saisie=unique("+De tractions vitréo-rétiniennes", "D’une hypertension artérielle", "D’un déficit en vitamine K", "D’un glaucome")))
+C(Carte("v71-057-132", "057-17", "sante-publique", "Un traité pour les enfants", "unique", 4,
+    "Droits de l’enfant : quel texte international date de 1989 ?",
+    ["La Convention des Nations unies"],
+    ["Ratifiée par la France en 1990", "Moins de 18 ans"],
+    "Texte",
+    "Elle est aussi connue sous le sigle CIDE.",
+    ("HAS · Maltraitance chez l’enfant", "https://www.has-sante.fr/jcms/c_1760393/"), saisie=unique("+La Convention des Nations unies", "Le serment d’Hippocrate", "Le code de Nuremberg", "La déclaration d’Helsinki")))
+C(Carte("v71-057-133", "057-29", "signes", "La parole avant le spéculum", "unique", 6,
+    "Abus sexuel révélé deux mois après, examen habituel sans lésion : que conclure ?",
+    ["Il n’élimine rien"],
+    ["Cicatrisation rapide", "Parole de l’enfant"],
+    "Conclusion",
+    "Les lésions sont rares, même après des faits prouvés.",
+    ("HAS · Maltraitance chez l’enfant", "https://www.has-sante.fr/jcms/c_1760393/"), saisie=unique("+Il n’élimine rien", "Il exclut les faits", "Il accuse l’enfant", "Il clôt le dossier")))

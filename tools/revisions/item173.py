@@ -841,3 +841,10 @@ C(Carte("v71-173-25", "173-12", "prises-en-charge", "Quinze jours sous surveilla
     "Durée",
     "Un animal resté sain sur cette période n’était pas contagieux.",
     ("CMIT · E. Pilly, item 173 Zoonoses", "https://www.infectiologie.com"), saisie=unique("+15 jours", "3 jours", "40 jours", "180 jours")))
+C(Carte("v71-173-26", "173-09", "medicaments", "Un genou de randonneur", "unique", 8,
+    "Arthrite de Lyme du genou : quel antibiotique oral pendant 28 jours ?",
+    ["La doxycycline"],
+    ["Sérologie positive", "Épanchement"],
+    "Antibiotique",
+    "Un érythème migrant se traite deux fois moins longtemps.",
+    ("HAS 2025 · Antibiothérapie recommandée dans la borréliose de Lyme", "https://www.has-sante.fr/upload/docs/application/pdf/2025-02/fiche_pratique_-_antibiotherapie_recommandee_dans_la_borreliose_de_lyme.pdf"), saisie=unique("+La doxycycline", "La ciprofloxacine", "La clindamycine", "Le métronidazole")))

@@ -517,3 +517,10 @@ C(Carte("v71-217-17", "217-02", "signes", "Des cellules bleues et variées", "un
     "Description",
     "Leur variété s’oppose à la monotonie d’une leucémie.",
     ("Société française d’hématologie · Référentiel d’hématologie, item 217 Syndrome mononucléosique", "https://sfh.hematologie.net"), saisie=unique("+Polymorphes, hyperbasophiles", "Monomorphes, à chromatine mottée", "Chevelues, à villosités", "Petites, à noyau encoché")))
+C(Carte("v71-217-18", "217-02", "biologie", "Une fausse alerte de l’automate", "unique", 4,
+    "Lymphocytose hyperbasophile de l’adolescent : quel aspect du frottis rassure ?",
+    ["Un polymorphisme cellulaire"],
+    ["Mononucléose, CMV", "MNI-test"],
+    "Aspect",
+    "Un aspect uniforme ferait craindre une hémopathie.",
+    ("Société française d’hématologie · Référentiel d’hématologie, item 217 Syndrome mononucléosique", "https://sfh.hematologie.net"), saisie=unique("+Un polymorphisme cellulaire", "Un aspect monomorphe", "Des blastes identiques", "Des ombres de Gumprecht")))

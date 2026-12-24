@@ -2994,3 +2994,38 @@ C(Carte("v71-312-159", "312-04", "complications", "Là où tout a commencé", "u
     "Zone",
     "Une récidive locale se traite souvent par mastectomie.",
     ("CNGOF · Référentiel de gynécologie-obstétrique, tumeurs du sein", "https://www.cngof.fr"), saisie=unique("+Le même quadrant", "Le mamelon opposé", "Le sillon sous-mammaire", "L’aisselle opposée")))
+C(Carte("v71-312-160", "312-08", "imagerie", "Les deux côtés, toujours", "unique", 5,
+    "Cancer du sein traité à gauche : quelle imagerie de surveillance chaque année ?",
+    ["Une mammographie des deux seins"],
+    ["Côté opéré et côté opposé", "Échographie associée"],
+    "Surveillance",
+    "Le bilan d’extension ne se refait que sur signe d’appel.",
+    ("ACR · BI-RADS Atlas, 5e édition", "https://www.acr.org"), saisie=unique("+Une mammographie des deux seins", "Un scanner thoracique", "Un PET-scan", "Une scintigraphie osseuse")))
+C(Carte("v71-312-161", "312-02", "etiologies", "Un effet de la durée", "unique", 5,
+    "Cancer du sein : quel traitement de la ménopause accroît le risque avec les années ?",
+    ["Le traitement hormonal"],
+    ["Œstroprogestatif surtout", "Réévaluer chaque année"],
+    "Facteur",
+    "L’allaitement prolongé a un effet protecteur.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique, tumeurs du sein", "https://www.cngof.fr"), saisie=unique("+Le traitement hormonal", "Le calcium", "La vitamine D", "Le bisphosphonate")))
+C(Carte("v71-312-162", "312-02", "etiologies", "Un geste qui protège deux personnes", "unique", 4,
+    "Allaitement prolongé : de quel cancer diminue-t-il le risque chez la mère ?",
+    ["Du cancer du sein"],
+    ["Effet selon la durée", "Grossesse précoce aussi"],
+    "Cancer",
+    "L’alcool augmente au contraire ce risque dès un verre par jour.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique, tumeurs du sein", "https://www.cngof.fr"), saisie=unique("+Du cancer du sein", "Du cancer du poumon", "Du mélanome", "Du cancer de la vessie")))
+C(Carte("v71-312-163", "312-04", "complications", "Une plèvre qui se remplit", "unique", 5,
+    "Antécédent de cancer du sein, essoufflement progressif, matité d’une base : que craindre ?",
+    ["Une métastase pleurale"],
+    ["Épanchement exsudatif", "Cytologie"],
+    "Complication",
+    "La plèvre est un site fréquent, même après cinq ans.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique, tumeurs du sein", "https://www.cngof.fr"), saisie=unique("+Une métastase pleurale", "Un asthme tardif", "Une phlébite", "Un œdème de Quincke")))
+C(Carte("v71-312-164", "312-06", "etiologies", "Un nodule sous le mamelon", "unique", 4,
+    "Homme de 66 ans, nodule dur rétro-aréolaire excentré : quel cancer évoquer ?",
+    ["Un cancer du sein"],
+    ["1 % des cas", "Recherche d’une mutation BRCA"],
+    "Cancer",
+    "Une gynécomastie est plutôt centrée et souple.",
+    ("CNGOF · Référentiel de gynécologie-obstétrique, tumeurs du sein", "https://www.cngof.fr"), saisie=unique("+Un cancer du sein", "Un cancer du testicule", "Un lipome", "Un kyste sébacé")))

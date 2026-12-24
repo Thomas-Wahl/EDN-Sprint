@@ -2177,3 +2177,10 @@ C(Carte("v71-330-124", "330-16", "mecanismes", "Refaire le stock", "unique", 5,
     "Mécanisme",
     "Au-delà, elle reste utile mais moins efficace.",
     ("ANSM · Bon usage des médicaments", "https://ansm.sante.fr"), saisie=unique("+Elle reconstitue le glutathion", "Elle inhibe l’absorption digestive", "Elle accélère la filtration rénale", "Elle bloque le récepteur opioïde")))
+C(Carte("v71-330-125", "330-16", "seuils", "Un foie qui ne suit plus", "unique", 4,
+    "Paracétamol chez un alcoolique chronique : quelle dose par jour ne pas dépasser ?",
+    ["2 g"],
+    ["Glutathion épuisé", "Dénutrition aussi"],
+    "Dose",
+    "Moins de 50 kg et insuffisance rénale sévère font aussi réduire.",
+    ("ANSM · Bon usage des médicaments", "https://ansm.sante.fr"), saisie=unique("+2 g", "4 g", "6 g", "500 mg")))

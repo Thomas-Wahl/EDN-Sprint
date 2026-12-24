@@ -533,3 +533,17 @@ C(Carte("v71-271-28", "271-05", "seuils", "Six pour cent du temps", "unique", 8,
     "Seuil",
     "En dessous de 4 %, l’exposition est normale.",
     ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 271 Reflux gastro-œsophagien", "https://www.snfge.org"), saisie=unique("+Plus de 6 % du temps", "Plus de 1 % du temps", "Plus de 2 % du temps", "Plus de 50 % du temps")))
+C(Carte("v71-271-29", "271-06", "signes", "Des bavoirs en moins", "unique", 4,
+    "Régurgitations simples du nourrisson : vers quel âge attendre la disparition ?",
+    ["Vers 1 an"],
+    ["Station debout", "Alimentation diversifiée"],
+    "Âge",
+    "Une cassure de la courbe de poids doit faire chercher autre chose.",
+    ("ESPGHAN-NASPGHAN · Pediatric gastroesophageal reflux clinical practice guidelines (2018), doi:10.1097/MPG.0000000000001889", "https://doi.org/10.1097/MPG.0000000000001889"), saisie=unique("+Vers 1 an", "Vers 3 mois", "Vers 4 ans", "Vers 7 ans")))
+C(Carte("v71-271-30", "271-06", "signes", "Le bon flanc", "unique", 5,
+    "Brûlures la nuit au lit : quelle position latérale limite le reflux ?",
+    ["À gauche"],
+    ["Tête du lit surélevée", "Dîner trois heures avant"],
+    "Position",
+    "Dormir sur la droite place le cardia sous le niveau du liquide.",
+    ("ESPGHAN-NASPGHAN · Pediatric gastroesophageal reflux clinical practice guidelines (2018), doi:10.1097/MPG.0000000000001889", "https://doi.org/10.1097/MPG.0000000000001889"), saisie=unique("+À gauche", "À droite", "Sur le ventre", "Sur le dos à plat")))

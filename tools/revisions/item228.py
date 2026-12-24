@@ -965,3 +965,17 @@ C(Carte("v71-228-26", "228-12", "seuils", "Au bout du tapis", "unique", 7,
     "Baisse",
     "Le retour à la valeur initiale demande plus de trois minutes.",
     ("Collège des enseignants de médecine vasculaire (CEMV) · Ulcère de jambe et index de pression systolique", "https://www.portailvasculaire.fr"), saisie=unique("+> 20 %", "> 2 %", "> 5 %", "> 8 %")))
+C(Carte("v71-228-27", "228-02", "signes", "À l’intérieur de la cheville", "unique", 4,
+    "Ulcère de jambe d’origine variqueuse : quel siège autour de la cheville ?",
+    ["Malléolaire interne"],
+    ["Dermite ocre", "Peu douloureuse"],
+    "Siège",
+    "Les plaies artérielles siègent plus loin et font plus mal.",
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Item 228, ulcère de jambe", "https://www.sfdermato.org"), saisie=unique("+Malléolaire interne", "Malléolaire externe", "Plantaire", "Rétrocalcanéen")))
+C(Carte("v71-228-28", "228-14", "prises-en-charge", "De l’eau suffit", "unique", 5,
+    "Soins locaux d’un ulcère : avec quoi le laver à chaque pansement ?",
+    ["Eau ou sérum physiologique"],
+    ["Sans antiseptique", "Puis détersion"],
+    "Produit",
+    "Les antiseptiques n’accélèrent pas la cicatrisation.",
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Item 228, ulcère de jambe", "https://www.sfdermato.org"), saisie=unique("+Eau ou sérum physiologique", "Eau oxygénée", "Alcool à 70°", "Povidone iodée")))

@@ -2485,3 +2485,24 @@ C(Carte("v71-093-115", "093-11", "mecanismes", "Assis sur du coton", "unique", 5
     "Signification",
     "Toucher le périnée fait partie de l’examen d’une sciatique.",
     ("WFNS · Queue de cheval et cône médullaire (2024)", "https://doi.org/10.1016/j.wnsx.2024.100274"), saisie=unique("+Atteinte des racines sacrées", "Atteinte des racines cervicales", "Atteinte du nerf fémoral", "Atteinte du plexus lombaire")))
+C(Carte("v71-093-116", "093-18", "prises-en-charge", "En attendant le chirurgien", "unique", 5,
+    "Syndrome de la queue de cheval avec rétention : quel geste au service ?",
+    ["Un sondage urinaire"],
+    ["Vessie distendue", "IRM en route"],
+    "Geste",
+    "Le pronostic sphinctérien dépend du délai opératoire.",
+    ("WFNS · Queue de cheval et cône médullaire (2024)", "https://doi.org/10.1016/j.wnsx.2024.100274"), saisie=unique("+Un sondage urinaire", "Une infiltration", "Une ponction lombaire", "Un corset")))
+C(Carte("v71-093-117", "093-18", "imagerie", "Un boîtier sous la clavicule", "unique", 5,
+    "Queue de cheval suspectée, stimulateur cardiaque incompatible : quelle imagerie du rachis ?",
+    ["Un scanner lombaire"],
+    ["IRM contre-indiquée", "Sans délai"],
+    "Imagerie",
+    "Il montre l’essentiel des hernies volumineuses.",
+    ("WFNS · Queue de cheval et cône médullaire (2024)", "https://doi.org/10.1016/j.wnsx.2024.100274"), saisie=unique("+Un scanner lombaire", "Une scintigraphie", "Une échographie", "Une radiographie simple")))
+C(Carte("v71-093-118", "093-11", "imagerie", "Une sonde posée sur le pubis", "unique", 5,
+    "Suspicion de queue de cheval : que mesure l’échographie au lit ?",
+    ["Le résidu post-mictionnel"],
+    ["Rétention indolore", "Tonus anal à tester"],
+    "Mesure",
+    "Un volume élevé renforce l’urgence de l’IRM.",
+    ("WFNS · Queue de cheval et cône médullaire (2024)", "https://doi.org/10.1016/j.wnsx.2024.100274"), saisie=unique("+Le résidu post-mictionnel", "Le canal lombaire", "Le reflux urétéral", "Le volume prostatique")))

@@ -233,3 +233,17 @@ C(Carte("v71-046-05", "046-04", "methodologie", "Un mot du laboratoire", "unique
     "Statut",
     "Elle ne change pas la prise en charge à elle seule.",
     ("Plan France médecine génomique 2025", "https://pfmg2025.aviesan.fr"), saisie=unique("+Signification inconnue", "Pathogénicité certaine", "Bénignité établie", "Pénétrance complète")))
+C(Carte("v71-046-06", "046-02", "biologie", "Des morceaux en trop ou en moins", "unique", 6,
+    "Retard de développement et dysmorphie : quel examen détecte les microremaniements du génome ?",
+    ["L’ACPA"],
+    ["Puce à ADN", "Microdélétions, microduplications"],
+    "Examen",
+    "Elle ne voit pas les translocations équilibrées.",
+    ("Collège national des enseignants et praticiens de génétique médicale · Référentiel, item 46 Médecine génomique", "https://www.sfgm.fr"), saisie=unique("+L’ACPA", "Le caryotype foliaire", "Le test de Guthrie", "L’électrophorèse")))
+C(Carte("v71-046-07", "046-01", "mecanismes", "Lire tous les exons", "unique", 6,
+    "Séquençage de l’exome : quelle fraction du génome analyse-t-il ?",
+    ["Les régions codantes"],
+    ["Environ 1 à 2 % de l’ADN", "Séquençage haut débit"],
+    "Cible",
+    "Le génome entier inclut en plus les zones non codantes.",
+    ("Plan France médecine génomique 2025", "https://pfmg2025.aviesan.fr"), saisie=unique("+Les régions codantes", "Les introns seuls", "Les télomères", "L’ADN mitochondrial seul")))

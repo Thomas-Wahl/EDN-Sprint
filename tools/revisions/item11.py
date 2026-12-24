@@ -1388,3 +1388,10 @@ C(Carte("v71-011-73", "011-08", "sante-publique", "Sans coup porté", "unique", 
     "Argument",
     "Les soignants peuvent alerter sans attendre une faute individuelle.",
     ("HAS · Bientraitance et maltraitance ordinaire", "https://www.has-sante.fr"), saisie=unique("+Elle existe sans intention de nuire", "Elle suppose un geste physique", "Elle exige un dépôt de plainte", "Elle impose une incapacité totale")))
+C(Carte("v71-011-74", "011-08", "mecanismes", "Trois soignants pour quatre-vingts lits", "unique", 5,
+    "Violences en institution : quel facteur collectif peut y contribuer ?",
+    ["Le manque de moyens"],
+    ["Épuisement des équipes", "Signalement possible"],
+    "Facteur",
+    "L’organisation peut maltraiter sans qu’un soignant soit malveillant.",
+    ("HAS · Bientraitance et maltraitance ordinaire", "https://www.has-sante.fr"), saisie=unique("+Le manque de moyens", "L’âge des bâtiments", "La taille des chambres", "La durée des séjours")))

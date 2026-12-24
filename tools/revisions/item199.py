@@ -1225,3 +1225,10 @@ C(Carte("v71-199-61", "199-04", "prises-en-charge", "Une CRP qui gêne", "unique
     "Conduite",
     "Un SDRC n’élève pas les marqueurs d’inflammation.",
     ("Harden RN et al. · Critères de Budapest validés (Pain 2010)", "https://doi.org/10.1016/j.pain.2010.04.020"), saisie=unique("+Chercher une autre cause", "Débuter la rééducation", "Prescrire un bisphosphonate", "Immobiliser deux mois")))
+C(Carte("v71-199-62", "199-03", "signes", "Un bras qui se fige", "unique", 5,
+    "Infarctus récent, membre supérieur gauche raide et gonflé : quelle complication régionale ?",
+    ["Une algodystrophie"],
+    ["Syndrome épaule-main", "Rééducation douce"],
+    "Diagnostic",
+    "Un traumatisme minime peut aussi déclencher un SDRC.",
+    ("COFER · Référentiel de rhumatologie", "https://www.lecofer.org"), saisie=unique("+Une algodystrophie", "Une capsulite tuberculeuse", "Une phlébite", "Une arthrite septique")))

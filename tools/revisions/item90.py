@@ -1790,3 +1790,17 @@ C(Carte("v71-090-95", "090-08", "prises-en-charge", "Au bout du canal", "unique"
     "Voie",
     "La sialendoscopie traite les calculs plus profonds.",
     ("Collège français d’ORL · Pathologie des glandes salivaires", "https://www.orlfrance.org"), saisie=unique("+Voie endobuccale", "Voie cervicale", "Voie temporale", "Voie endonasale")))
+C(Carte("v71-090-96", "090-07", "complications", "Une oreille éteinte", "unique", 5,
+    "Oreillons : quelle séquelle définitive rechercher chez l’enfant guéri ?",
+    ["Une surdité unilatérale"],
+    ["Audiogramme", "Rare mais brutale"],
+    "Séquelle",
+    "Le pancréas et les testicules peuvent aussi être touchés.",
+    ("Collège français d’ORL · Pathologie des glandes salivaires", "https://www.orlfrance.org"), saisie=unique("+Une surdité unilatérale", "Une paralysie des quatre membres", "Une cécité", "Un goitre")))
+C(Carte("v71-090-97", "090-08", "prises-en-charge", "Du bout du doigt", "unique", 6,
+    "Calcul palpable du plancher buccal : comment l’enlever ?",
+    ["Par voie endobuccale"],
+    ["Canal de Wharton", "Glande conservée"],
+    "Voie",
+    "Les calculs profonds relèvent de la sialendoscopie.",
+    ("Collège français d’ORL · Pathologie des glandes salivaires", "https://www.orlfrance.org"), saisie=unique("+Par voie endobuccale", "Par voie cervicale", "Par lithotritie rénale", "Par voie nasale")))

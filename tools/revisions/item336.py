@@ -948,3 +948,24 @@ C(Carte("v71-336-30", "336-01", "signes", "Bras tendus vers l’intérieur", "un
     "Posture",
     "Le pronostic est plus sombre que celui d’une réponse en flexion.",
     ("Collège des enseignants de neurologie · Référentiel, item 336 Coma non traumatique", "https://www.cen-neurologie.fr"), saisie=unique("+Décérébration", "Décortication", "Chien de fusil", "Catalepsie")))
+C(Carte("v71-336-31", "336-03", "scores", "Les bras se replient", "unique", 4,
+    "Glasgow : décortication au pincement, quelle réponse M ?",
+    ["M3"],
+    ["Flexion stéréotypée", "Poignets fléchis"],
+    "Cotation",
+    "L’extension stéréotypée se cote un point de moins.",
+    ("Collège des enseignants de neurologie · Référentiel, item 336 Coma non traumatique", "https://www.cen-neurologie.fr"), saisie=unique("+M3", "M5", "M4", "M1")))
+C(Carte("v71-336-32", "336-03", "scores", "Bras tendus, poignets tournés", "unique", 4,
+    "Glasgow : décérébration au pincement, quelle réponse M ?",
+    ["M2"],
+    ["Extension et pronation", "Tronc cérébral souffrant"],
+    "Cotation",
+    "La flexion stéréotypée se cote un point de plus.",
+    ("Collège des enseignants de neurologie · Référentiel, item 336 Coma non traumatique", "https://www.cen-neurologie.fr"), saisie=unique("+M2", "M4", "M5", "M6")))
+C(Carte("v71-336-33", "336-03", "scores", "La main vient chercher", "unique", 4,
+    "Glasgow : la main localise la douleur, quelle réponse M ?",
+    ["M5"],
+    ["Geste dirigé", "Passe la clavicule"],
+    "Cotation",
+    "Le simple retrait en flexion se cote un point de moins.",
+    ("Collège des enseignants de neurologie · Référentiel, item 336 Coma non traumatique", "https://www.cen-neurologie.fr"), saisie=unique("+M5", "M3", "M2", "M4")))

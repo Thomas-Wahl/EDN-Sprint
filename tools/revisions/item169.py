@@ -1210,3 +1210,10 @@ C(Carte("v71-169-57", "169-09", "signes", "Des plaques violines", "unique", 7,
     "Siège",
     "La forme liée au sida touche plutôt la face et les muqueuses.",
     ("CMIT · E. Pilly, ECN Pilly, item 169", "https://www.infectiologie.com"), saisie=unique("+Jambes", "Visage", "Palais", "Paumes")))
+C(Carte("v71-169-58", "169-08", "imagerie", "Un halo sur fond noir", "unique", 7,
+    "Sida et méningite subaiguë : quelle préparation du LCR montre des levures encapsulées ?",
+    ["L’encre de Chine"],
+    ["Halo clair", "Antigène en complément"],
+    "Préparation",
+    "La recherche d’antigène est plus sensible.",
+    ("CMIT · E. Pilly, ECN Pilly, item 169", "https://www.infectiologie.com"), saisie=unique("+L’encre de Chine", "Le bleu de méthylène", "La coloration de Ziehl", "Le rouge Congo")))

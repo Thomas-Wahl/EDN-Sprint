@@ -2498,3 +2498,17 @@ C(Carte("v71-340-133", "340-04", "mecanismes", "Autour du foyer", "unique", 4,
     "État",
     "Il meurt à raison de deux millions de neurones par minute.",
     ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Encore viable", "Déjà nécrosé", "Envahi de sang", "Remplacé par la glie")))
+C(Carte("v71-340-134", "340-19", "complications", "Le revers de la thrombolyse", "unique", 6,
+    "Thrombolyse d’un AVC : quelle aggravation fait refaire le scanner en urgence ?",
+    ["Une hémorragie intracrânienne"],
+    ["Céphalées et vomissements", "Anticoagulants à vérifier"],
+    "Complication",
+    "On vérifie avant tout INR, plaquettes et tension.",
+    ("ESO 2021 · Thrombolyse intraveineuse dans l’AVC ischémique", "https://doi.org/10.1177/2396987321989865"), saisie=unique("+Une hémorragie intracrânienne", "Une hydrocéphalie congénitale", "Un abcès", "Un kyste")))
+C(Carte("v71-340-135", "340-19", "scores", "Avant de déboucher", "unique", 6,
+    "Thrombolyse IV et risque d’hémorragie intracrânienne : quel seuil de tension respecter ?",
+    ["185/110 mmHg"],
+    ["Risque de saignement", "Traitement IV si besoin"],
+    "Seuil",
+    "Au-delà, on abaisse la tension avant de commencer.",
+    ("ESO 2021 · Thrombolyse intraveineuse dans l’AVC ischémique", "https://doi.org/10.1177/2396987321989865"), saisie=unique("+185/110 mmHg", "140/90 mmHg", "220/120 mmHg", "160/95 mmHg")))

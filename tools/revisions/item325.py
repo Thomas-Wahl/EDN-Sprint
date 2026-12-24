@@ -1344,3 +1344,10 @@ C(Carte("v71-325-53", "325-02", "sante-publique", "Une pompe en panne", "unique"
     "Produits",
     "Le signalement d’un incident grave est obligatoire.",
     ("Collège national de pharmacologie médicale · Référentiel de pharmacologie, item 325", "https://pharmacomedicale.org"), saisie=unique("+Dispositifs médicaux", "Produits cosmétiques", "Compléments alimentaires", "Vaccins")))
+C(Carte("v71-325-54", "325-16", "sante-publique", "Une vigilance pour chaque produit", "unique", 6,
+    "Erreur de dose ayant provoqué un malaise : quel type de vigilance alerter ?",
+    ["La pharmacovigilance"],
+    ["CRPV", "Portail des signalements"],
+    "Vigilance",
+    "Une erreur sans effet se signale aussi, dans l’établissement.",
+    ("ANSM · Déclarer un effet indésirable ; guichet erreurs médicamenteuses", "https://ansm.sante.fr"), saisie=unique("+La pharmacovigilance", "La matériovigilance", "L’hémovigilance", "La cosmétovigilance")))

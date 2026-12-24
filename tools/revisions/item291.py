@@ -915,3 +915,10 @@ C(Carte("v71-291-27", "291-07", "sante-publique", "Un point commun à trois noms
     "Catégorie",
     "Ils expliquent 5 à 10 % des cancers.",
     ("INCa · Oncogénétique et prédispositions héréditaires ; cancers professionnels", "https://www.e-cancer.fr"), saisie=unique("+Syndromes de prédisposition", "Syndromes paranéoplasiques", "Syndromes de lyse tumorale", "Syndromes carcinoïdes")))
+C(Carte("v71-291-28", "291-04", "mecanismes", "Du sucre même avec de l’air", "unique", 7,
+    "Cellule cancéreuse bien oxygénée : quelle voie du glucose préfère-t-elle pourtant ?",
+    ["La glycolyse"],
+    ["Lactate produit", "Principe de la TEP"],
+    "Voie",
+    "C’est l’effet Warburg.",
+    ("Hanahan D. Hallmarks of cancer: new dimensions. Cancer Discov 2022;12:31-46", "https://doi.org/10.1158/2159-8290.CD-21-1059"), saisie=unique("+La glycolyse", "La bêta-oxydation", "La cétogenèse", "Le cycle de l’urée")))

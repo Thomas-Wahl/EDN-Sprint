@@ -618,3 +618,10 @@ C(Carte("v71-274-25", "274-03", "imagerie", "Une olive mesurée", "unique", 8,
     "Mesure",
     "L’épaisseur prime sur la longueur.",
     ("Collège national des pédiatres universitaires · Pédiatrie, item 274 Vomissements de l’enfant", "https://www.sfpediatrie.com"), saisie=unique("+Au moins 3 mm", "Au moins 1 mm", "Au moins 10 mm", "Au moins 15 mm")))
+C(Carte("v71-274-26", "274-06", "etiologies", "Un ballon d’eau vidé", "unique", 6,
+    "Vomissements cycliques du jeune adulte : quel geste du patient oriente vers le cannabis ?",
+    ["Les douches chaudes"],
+    ["Soulagement transitoire", "Consommation quotidienne"],
+    "Geste",
+    "Seul l’arrêt du produit guérit.",
+    ("CDU-HGE · Référentiel d’hépato-gastro-entérologie, item 274 Vomissements de l’adulte", "https://www.snfge.org"), saisie=unique("+Les douches chaudes", "Le jeûne", "Le sport intense", "La lecture allongée")))

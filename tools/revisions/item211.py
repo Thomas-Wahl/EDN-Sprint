@@ -962,3 +962,17 @@ C(Carte("v71-211-42", "211-03", "mecanismes", "Autour des géantes", "unique", 6
     "Cellules",
     "Le même granulome avec caséum évoque la tuberculose.",
     ("Crouser ED et al. Diagnosis and detection of sarcoidosis. An official ATS clinical practice guideline. Am J Respir Crit Care Med 2020;201:e26-51", "https://doi.org/10.1164/rccm.202002-0251ST"), saisie=unique("+Cellules épithélioïdes", "Cellules de Langerhans", "Cellules de Reed-Sternberg", "Cellules mastocytaires")))
+C(Carte("v71-211-43", "211-01", "maladies", "Un caséum au milieu", "unique", 3,
+    "Ganglion à nécrose caséeuse : quelle maladie, et non une sarcoïdose ?",
+    ["La tuberculose"],
+    ["Culture sur milieu spécial", "PCR"],
+    "Maladie",
+    "Le granulome de la sarcoïdose n’a pas de nécrose caséeuse.",
+    ("HAS · PNDS sarcoïdose, 2019", "https://www.has-sante.fr"), saisie=unique("+La tuberculose", "La maladie de Crohn", "La toxoplasmose", "Le lymphome de Hodgkin")))
+C(Carte("v71-211-44", "211-01", "imagerie", "De part et d’autre des hiles", "unique", 3,
+    "Syndrome de Löfgren : que montre la radiographie du thorax ?",
+    ["Des adénopathies hilaires bilatérales"],
+    ["Érythème noueux", "Chevilles douloureuses"],
+    "Image",
+    "Ce tableau guérit spontanément le plus souvent.",
+    ("HAS · PNDS sarcoïdose, 2019", "https://www.has-sante.fr"), saisie=unique("+Des adénopathies hilaires bilatérales", "Une caverne apicale", "Une miliaire", "Un épanchement unilatéral")))

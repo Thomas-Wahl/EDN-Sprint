@@ -362,3 +362,10 @@ C(Carte("v71-281-13", "281-10", "medicaments", "Des gélules au milieu du repas"
     "Quantité",
     "On ajoute un inhibiteur de la pompe à protons si échec.",
     ("CDU-HGE · Référentiel, item 281 Pancréatite chronique", "https://www.snfge.org"), saisie=unique("+40 000 à 50 000 unités", "400 à 500 unités", "1 000 à 2 000 unités", "2 à 3 millions d’unités")))
+C(Carte("v71-281-14", "281-05", "complications", "Une douleur ancienne qui change", "unique", 7,
+    "Douleur épigastrique ancienne d’un alcoolotabagique, amaigrissement récent : quel cancer craindre ?",
+    ["Un cancer du pancréas"],
+    ["Tabac et alcool", "Diabète déséquilibré"],
+    "Cancer",
+    "Le scanner et l’écho-endoscopie cherchent une masse.",
+    ("CDU-HGE · Référentiel, item 281 Pancréatite chronique", "https://www.snfge.org"), saisie=unique("+Un cancer du pancréas", "Un cancer de la prostate", "Un lymphome cutané", "Un cancer de la thyroïde")))

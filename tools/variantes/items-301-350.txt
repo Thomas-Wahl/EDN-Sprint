@@ -9364,17 +9364,17 @@ x Les AINS sont permis au 3e trimestre ⇄ Les AINS sont interdits dès 24 SA
 
 @ r61-v70-324-02
 = Vasoconstricteur nasal oral contre le rhume : quel accident redouté ? ⇒ AVC
-~ Quel accident vasculaire a fait retirer ces rhumes en vente libre ?
+~ Quel accident vasculaire a mis ces comprimés sur ordonnance ?
 ~ Trois comprimés pour nez bouché, céphalée brutale : quel accident craindre ?
 - Thrombose veineuse du mollet / Hépatite / Glaucome chronique
 ~ Pseudoéphédrine en comprimés, 45 ans, hémiplégie : quel accident reconnaître ?
 
 @ r61-v70-324-03
-= Quel médicament du rhume en vente libre expose à l’AVC ? ⇒ Pseudoéphédrine
+= Quel comprimé du rhume, sur ordonnance depuis fin 2024, expose à l’AVC ? ⇒ Pseudoéphédrine
 ~ Quel décongestionnant oral est déconseillé pour un simple rhume ?
 ~ HTA, nez bouché, comprimé « rhume » jour et nuit : quelle molécule craindre ?
 - Carbocistéine / Cétirizine / Ibuprofène
-~ Rhume, infarctus cérébral à 45 ans, boîte achetée sans ordonnance : quelle molécule ?
+~ Rhume, infarctus cérébral à 45 ans, vieille boîte du placard : quelle molécule ?
 
 @ r61-v70-324-04
 = Automédication par paracétamol : quelle dose maximale par jour sans avis ? ⇒ 3 g
@@ -51046,3 +51046,451 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Village de montagne, hélicoptère bloqué, ST sus-décalé : quel délai fait choisir la ténectéplase ?
 - 15 minutes / 45 minutes / 480 minutes
 ~ Régulateur du SAMU, salle à deux heures et demie : quelle limite est dépassée ?
+
+@ r61-v71-301-44
+= Cancer colorectal en France : quel est son rang parmi les causes de mort par cancer ? ⇒ Deuxième
+~ Après le poumon, ≈ 17 000 décès par an : quel rang ?
+~ Campagne « Mars bleu », brochure à corriger : à quelle place des cancers tueurs ?
+- Septième / Huitième / Sixième
+~ « Le cancer du côlon est rare », dit-il : à quel rang des décès ?
+
+@ r61-v71-304-58
+= Carcinome hépatocellulaire : sur quel terrain survient-il le plus souvent ? ⇒ Une cirrhose
+~ Virus B, alcool, stéatose, dépistage semestriel : quel terrain ?
+~ Nodule de 3 cm rehaussé au temps artériel : quelle maladie du foie chercher ?
+- Une polykystose / Une hépatite A / Un foie cardiaque
+~ Alphafœtoprotéine à 900 ng/mL, ascite nouvelle : quel terrain y avait-il avant ?
+
+@ r61-v71-304-59
+= Cirrhose : quel examen dépiste le carcinome hépatocellulaire ? ⇒ Une échographie semestrielle
+~ Opérateur entraîné, nodule à caractériser : quel examen de dépistage ?
+~ Hépatite C guérie mais foie cirrhotique : quel rendez-vous garder ?
+- Une fibroscopie annuelle / Un TEP-scan annuel / Un dosage mensuel d’ACE
+~ Child A stable, « je vais bien » : que programmer tous les six mois ?
+
+@ r61-v71-312-160
+= Cancer du sein traité à gauche : quelle imagerie de surveillance chaque année ? ⇒ Une mammographie des deux seins
+~ Côté opéré et côté opposé, échographie associée : quelle imagerie annuelle ?
+~ Tumorectomie et rayons l’an dernier, aucun signe : quel rendez-vous d’imagerie ?
+- Une IRM cérébrale / Un scanner osseux / Une échographie du foie
+~ « Je suis guérie, j’arrête les examens ? », trois ans après : quelle image chaque année ?
+
+@ r61-v71-323-28
+= Régression à la moyenne : quel élément d’un essai permet de l’éviter ? ⇒ Un groupe témoin
+~ Randomisation, même critère d’entrée : quel élément de l’essai ?
+~ Série avant-après, « tous améliorés » par une tisane : que manque-t-il ?
+- Un logiciel certifié / Un second relecteur / Un titre plus prudent
+~ Migraineux recrutés en pleine mauvaise passe, amélioration à un mois : qu’aurait-il fallu ?
+
+@ r61-v71-323-29
+= Éléments d’un résultat pertinent : quel type de critère de jugement préférer ? ⇒ Un critère clinique dur
+~ Décès, infarctus, pas un marqueur : quel type de critère ?
+~ LDL réduit de moitié, « et alors ? », dit le lecteur : quel critère attend-il ?
+- Un critère intermédiaire / Un critère de tolérance locale / Un critère post hoc
+~ « Le biomarqueur chute de 40 % » : quel type de critère manque à l’essai ?
+
+@ r61-v71-324-01
+= Nez bouché, comprimé vasoconstricteur : quelle molécule expose à l’AVC ? ⇒ La pseudoéphédrine
+~ Vasoconstricteur, contre-indiqué si HTA sévère : quel médicament ?
+~ Comprimés « rhume » cinq jours, céphalée brutale, bras faible : quel composant en cause ?
+- L’acétylcystéine / Le menthol / Le propolis
+~ Hypertendu enrhumé, vieille boîte dans l’armoire : quel composant fait craindre un AVC ?
+
+@ r61-v71-324-02
+= Paracétamol en automédication : quel danger des spécialités contre le rhume associées ? ⇒ Un surdosage involontaire
+~ Même molécule, noms différents, 3 g par jour au plus : quel danger ?
+~ Doliprane, poudre pour rhume et sirop de nuit ensemble : que craindre ?
+- Une photosensibilité / Une rétention urinaire / Une hypoglycémie
+~ Trois boîtes sur la table d’un grippé, le même composant partout : quel risque ?
+
+@ r61-v71-329-82
+= RAI post-transfusionnelles : quand les prescrire ? ⇒ À 1 à 3 mois
+~ Allo-immunisation, ordonnance de sortie : quel délai ?
+~ Deux culots hier, ordonnance de sortie à remplir : pour quand la recherche d’anticorps ?
+- À 6 heures / À 5 ans / À 3 jours
+~ Femme de 28 ans transfusée après l’accouchement : quand contrôler ses agglutinines ?
+
+@ r61-v71-330-125
+= Paracétamol chez un alcoolique chronique : quelle dose par jour ne pas dépasser ? ⇒ 2 g
+~ Glutathion épuisé, dénutrition aussi : quelle dose par jour ?
+~ Child B, lombalgie, « j’en prends deux comprimés matin, midi et soir » : jusqu’où aller ?
+- 5 g / 8 g / 3,5 g
+~ Buveur dénutri de 48 kg avec douleur dentaire : combien de paracétamol par jour ?
+
+@ r61-v71-334-75
+= Critères de Vittel : quel traitement du blessé oriente vers un trauma center ? ⇒ Un anticoagulant
+~ Terrain, avec l’âge et la grossesse : quel traitement ?
+~ Chute d’un escabeau, stable, prend de l’apixaban : quel élément pèse dans l’orientation ?
+- Une statine / Une insuline / Un IPP
+~ Choc léger, carte de porteur de valve mécanique : quel médicament fait surtrier ?
+
+@ r61-v71-334-76
+= Critères de Vittel : quel état physiologique d’une femme compte comme terrain à risque ? ⇒ La grossesse
+~ Hématome rétroplacentaire, compression cave : quel état ?
+~ Accident à 40 km/h, ceinture sur un ventre de sept mois : quel terrain retenir ?
+- La prise de pilule / Le surpoids / L’anémie ferriprive
+~ Conductrice stable, contractions débutantes : quel critère de terrain est présent ?
+
+@ r61-v71-334-77
+= Rhabdomyolyse après écrasement : quel traitement protège le rein ? ⇒ Un remplissage par cristalloïdes
+~ Avant même la désincarcération, diurèse abondante : quel traitement ?
+~ Jambe coincée sous un tracteur, secours sur place : que perfuser avant de dégager ?
+- Un antibiotique / Un vasodilatateur / Un sérum hyperglucosé
+~ CPK à 45 000, urines foncées, tension basse : que perfuser en priorité ?
+
+@ r61-v71-323-30
+= Sujets inclus sur une mesure extrême, puis valeur habituelle au contrôle : quel nom ? ⇒ Une régression à la moyenne
+~ Sans aucun traitement, groupe témoin nécessaire : quel phénomène ?
+~ Cholestérol à 3,1 g/L lundi, 2,6 jeudi, sans rien changer : que voit-on ?
+- Un biais de mémoire / Un effet plafond / Une perte de vue
+~ Étude avant-après chez les plus douloureux, tous vont mieux : quel artefact redouter ?
+
+@ r61-v71-334-78
+= Écrasement prolongé d’un membre : quelle atteinte rénale redouter ? ⇒ Une nécrose tubulaire
+~ Myoglobine, remplissage précoce : quelle atteinte rénale ?
+~ Six heures sous une poutre, urines brun porto : que risque le rein ?
+- Une pyélonéphrite / Une néphrose / Une sténose artérielle
+~ Dégagé d’un éboulement, créatinine qui double en deux jours : quelle lésion rénale ?
+
+@ r61-v71-323-31
+= Résultat significatif sur 40 000 sujets : que lire avant de changer sa pratique ? ⇒ L’importance de l’effet
+~ Un p minuscule, un grand effectif : quel élément regarder ?
+~ p < 0,001 pour 1 mmHg de moins sur 40 000 sujets : que faut-il regarder ?
+- Le facteur d’impact / Le pays de l’étude / Le nombre de centres
+~ « Hautement significatif ! », annonce l’affiche, gain de deux jours : quel élément discuter ?
+
+@ r61-v71-334-79
+= Attelle posée sur un membre fracturé : quel contrôle refaire aussitôt ? ⇒ Pouls et sensibilité distale
+~ Comparer avant et après, trace écrite : quel contrôle ?
+~ Poignet réaligné et immobilisé, « j’ai des fourmis » : que recontrôler ?
+- La glycémie capillaire / La taille / Le fond d’œil
+~ Cheville immobilisée par les pompiers, arrivée aux urgences : que vérifier d’abord en aval ?
+
+@ r61-v71-334-80
+= Fracture ouverte avec perte de substance cutanée : quel Cauchoix-Duparc ? ⇒ Cauchoix-Duparc III
+~ Os impossible à couvrir, lambeau à prévoir : quel stade ?
+~ Tibia à nu sur cinq centimètres après un accident de moto : quel stade noter ?
+- Cauchoix-Duparc A / Cauchoix-Duparc IV / Cauchoix-Duparc B
+~ Parage terminé, les berges de peau ne se rejoignent pas : quel stade ?
+
+@ r61-v71-334-81
+= Choc sur la mastoïde, fracture du rocher : quel nerf crânien tester ? ⇒ Le nerf facial
+~ Paralysie immédiate ou retardée, otorragie : quel nerf ?
+~ Otorragie après une chute, un œil se ferme mal : quel nerf est lésé ?
+- Le nerf trijumeau / Le nerf spinal / Le nerf optique
+~ Traumatisme temporal, bouche déviée le lendemain : quel nerf explorer ?
+
+@ r61-v71-335-127
+= Nez tuméfié après un choc : quel examen suffit au diagnostic de fracture isolée ? ⇒ L’examen clinique
+~ Palpation, rhinoscopie : quel examen ?
+~ Arête déviée, mobile sous les doigts, aucun autre signe : quel examen a suffi ?
+- Un panoramique dentaire / Une scintigraphie / Un scanner injecté
+~ « On fait une radio ? », nez cassé au rugby sans autre lésion : sur quoi se fonder ?
+
+@ r61-v71-335-128
+= Fracture des os du nez : quelle complication chercher en rhinoscopie ? ⇒ Un hématome de la cloison
+~ Risque de nécrose du cartilage, drainage en urgence : quelle complication ?
+~ Nez bouché des deux côtés après un coup, bombement violacé : que voit-on ?
+- Un ostéome / Un rhinolithe / Un cornet hypertrophié
+~ Enfant frappé au nez, douleur et obstruction qui augmentent : que chercher au spéculum ?
+
+@ r61-v71-335-129
+= Fracture du condyle chez l’enfant : quel trouble de croissance de la mandibule redouter ? ⇒ Une rétrognathie
+~ Cartilage condylien, suivi orthodontique : quel trouble de croissance ?
+~ Chute de trottinette à 4 ans, menton fuyant à 9 ans : quelle séquelle ?
+- Une exophtalmie / Une craniosténose / Une hypodontie
+~ Menton recousu à 5 ans sans radiographie, profil d’oiseau à 12 ans : quelle séquelle ?
+
+@ r61-v71-335-130
+= Fracture du zygoma : quel territoire sensitif tester ? ⇒ Le V2
+~ Joue et lèvre supérieure, nerf infra-orbitaire : quel territoire ?
+~ Pommette aplatie, « ma lèvre du haut est anesthésiée » : quel territoire est touché ?
+- Le C3 / Le nerf mentonnier / Le nerf auriculaire
+~ Coup de poing sur la joue, incisives insensibles : quelle branche du trijumeau ?
+
+@ r61-v71-335-131
+= Fracture du zygoma : quel trouble visuel fait chercher une atteinte orbitaire ? ⇒ Une diplopie
+~ Regard vers le haut, plancher à explorer : quel trouble visuel ?
+~ Pommette enfoncée, il voit deux ballons en levant les yeux : quel signe noter ?
+- Une cataracte / Une presbytie / Un astigmatisme
+~ Choc malaire, images dédoublées en regardant le plafond : quel est ce trouble ?
+
+@ r61-v71-334-82
+= Cauchoix-Duparc I : quelle lésion cutanée ? ⇒ Une plaie punctiforme sans décollement
+~ Suture sans tension, parage quand même : quelle lésion ?
+~ Pointe osseuse ressortie par un trou minime, peau saine autour : quelle lésion ?
+- Une nécrose cutanée / Une contusion profonde / Un scalp
+~ Petit orifice en regard d’une fracture de jambe, bords nets : quelle lésion ?
+
+@ r61-v71-335-132
+= Fracture du condyle : quelle séquelle évite la rééducation précoce en ouverture buccale ? ⇒ Une ankylose de l’articulation
+~ Dents qui ne s’écartent plus, hémarthrose : quelle séquelle ?
+~ Chute sur le menton l’an dernier, bouche qui ne s’ouvre plus : quelle séquelle ?
+- Une fistule salivaire / Une névralgie / Une ptose
+~ « Pourquoi ouvrir la bouche si j’ai mal ? », condyle fracturé hier : que veut-on éviter ?
+
+@ r61-v71-334-83
+= Otorragie et surdité après un choc temporal : quel os est fracturé ? ⇒ Le rocher
+~ Ecchymose de la mastoïde, nerf facial à tester : quel os ?
+~ Chute de vélo hier, bleu derrière l’oreille ce matin : quelle fracture ?
+- L’ethmoïde / Les os du nez / Le condyle mandibulaire
+~ Liquide clair par l’oreille après un accident : quel os scanner en coupes fines ?
+
+@ r61-v71-335-133
+= Fracture du plancher de l’orbite avec incarcération : quel trouble du rythme cardiaque ? ⇒ Une bradycardie
+~ Réflexe oculocardiaque, vomissements : quel trouble du rythme ?
+~ Coude dans l’œil, 9 ans, vomit, pouls à 45 : que provoque le muscle coincé ?
+- Une extrasystolie / Une torsade de pointes / Un bloc de branche
+~ Enfant nauséeux après un ballon dans l’œil, muscle coincé : quel pouls attendre ?
+
+@ r61-v71-335-134
+= Fracture faciale mobilisant seulement l’arcade dentaire supérieure et le palais : quel type ? ⇒ Le Fort I
+~ Trait horizontal, nez et pommettes stables : quel type ?
+~ Palais mobile entre les doigts, racine du nez immobile : quel trait de fracture ?
+- Fracture du zygoma / Fracture du condyle / Fracture alvéolaire isolée
+~ Dentier qui ne s’emboîte plus après un choc, maxillaire mobile en bloc : quel type ?
+
+@ r61-v71-336-31
+= Glasgow : décortication au pincement, quelle réponse M ? ⇒ M3
+~ Flexion stéréotypée, poignets fléchis : quelle cotation ?
+~ Pincement du trapèze : coudes fléchis lentement, jambes tendues : quel M noter ?
+- M6 / M0 / M8
+~ Coma, bras repliés sur la poitrine à la stimulation : quelle réponse motrice coter ?
+
+@ r61-v71-336-32
+= Glasgow : décérébration au pincement, quelle réponse M ? ⇒ M2
+~ Extension et pronation, tronc cérébral souffrant : quelle cotation ?
+~ Stimulation du lit de l’ongle : bras qui s’étendent en tournant : quel M ?
+- M0 / M7 / M9
+~ Mydriase droite, membres raidis en extension au pincement : quelle réponse motrice noter ?
+
+@ r61-v71-336-33
+= Glasgow : la main localise la douleur, quelle réponse M ? ⇒ M5
+~ Geste dirigé, passe la clavicule : quelle cotation ?
+~ Yeux fermés, il attrape la main qui lui pince le trapèze : quel M ?
+- M1 / M0 / M7
+~ Somnolent, il repousse la main de l’examinateur avec précision : quelle réponse motrice ?
+
+@ r61-v71-338-61
+= Angiœdème de la langue : quel changement de voix alerte sur le larynx ? ⇒ Une dysphonie
+~ Dysphagie, stridor plus tardif : quel changement de voix ?
+~ Lèvres gonflées sous IEC, il téléphone d’une voix rauque : que signale cette voix ?
+- Une dysarthrie cérébelleuse / Un mutisme / Une palilalie
+~ Visage gonflé, « on ne me reconnaît plus au téléphone » : quel signe ?
+
+@ r61-v71-338-62
+= Après un angiœdème bradykinique sous énalapril : quelle mesure pour toute la classe ? ⇒ Un arrêt définitif des IEC
+~ Carte et courrier, sartan avec prudence : quelle mesure ?
+~ Lèvre dégonflée, ordonnance de périndopril au dossier : que faire de la classe ?
+- Une prise le soir / Une association à un antihistaminique / Une prise à jeun
+~ « Un autre IEC m’irait peut-être ? », après un œdème de la langue : que répondre ?
+
+@ r61-v71-340-134
+= Thrombolyse d’un AVC : quelle aggravation fait refaire le scanner en urgence ? ⇒ Une hémorragie intracrânienne
+~ Céphalées et vomissements, anticoagulants à vérifier : quelle complication ?
+~ Altéplase en cours, soudaine somnolence, tension à 210 : que craindre ?
+- Une sinusite / Une thrombophlébite / Une encéphalite
+~ Perfusion débutée à la deuxième heure, mal de tête violent : pourquoi l’arrêter ?
+
+@ r61-v71-340-135
+= Thrombolyse IV et risque d’hémorragie intracrânienne : quel seuil de tension respecter ? ⇒ 185/110 mmHg
+~ Risque de saignement, traitement IV si besoin : quel seuil de tension ?
+~ Aphasie depuis une heure, 200/115 à l’arrivée : sous quel chiffre descendre ?
+- 230/130 mmHg / 120/80 mmHg / 150/90 mmHg
+~ Éligible à l’altéplase, mais tensiomètre à 205/118 : quelle limite viser ?
+
+@ r61-v71-337-169
+= Événement chimique de grande ampleur : quelle première règle pour les secouristes ? ⇒ Se protéger avant d’approcher
+~ Zone d’exclusion, décontamination : quelle première règle ?
+~ Usine en alerte, trois corps près d’une cuve, vous arrivez le premier : que faire ?
+- Fermer la cuve à mains nues / Prélever le produit / Transporter en voiture
+~ Nuage jaune sur un quai, voyageurs au sol : quel premier réflexe ?
+
+@ r61-v71-342-101
+= Première crise épileptique de l’adulte : quel sevrage chercher à l’interrogatoire ? ⇒ Un sevrage en alcool
+~ Hospitalisé depuis 48 heures, tremblements : quel sevrage ?
+~ Opéré lundi, sueurs mardi, convulsion mercredi, voisin de bar inquiet : quelle cause ?
+- Un sevrage en nicotine / Un sevrage en AINS / Un sevrage en fer
+~ Gardé à vue depuis deux jours, tremble puis convulse : quel manque suspecter ?
+
+@ r61-v71-342-102
+= Syncope à faible risque, ECG normal : que délivrer avant la sortie ? ⇒ Une éducation sur les prodromes
+~ Absence de cardiopathie, signes à reconnaître : que délivrer ?
+~ Prise de sang, chute douce, 24 ans, cœur sain : que donner en partant ?
+- Un antiépileptique / Un tilt-test de contrôle / Une midodrine
+~ Malaise à la messe après une longue station debout : que lui apprendre avant la sortie ?
+
+@ r61-v71-342-103
+= Syncope : quel antécédent classe d’emblée le patient à haut risque ? ⇒ Une cardiopathie
+~ Infarctus ou FEVG basse, monitorage : quel antécédent ?
+~ Perdu connaissance en lisant, cicatrice de sternotomie : quel antécédent pèse le plus ?
+- Une hypothyroïdie / Une lithiase / Une arthrose
+~ Deux syncopes identiques, un seul patient est monitoré : quel antécédent a-t-il ?
+
+@ r61-v71-342-104
+= Hypotension orthostatique malgré les mesures simples : quel vasoconstricteur oral ? ⇒ La midodrine
+~ Dernière prise quatre heures avant le coucher, HTA couchée : quel vasoconstricteur ?
+~ Parkinson, bas de contention et sel sans effet, chute au lever : que prescrire ?
+- La prazosine / Le propranolol / L’amlodipine
+~ Ordonnance allégée, bas portés, vertiges persistants debout : quel comprimé ajouter ?
+
+@ r61-v71-342-105
+= Hypotension orthostatique : quelle classe urologique réévaluer ? ⇒ Les alpha-bloquants
+~ Tamsulosine, alfuzosine, malaise au lever : quelle classe ?
+~ Jet urinaire amélioré, mais vertiges chaque matin depuis l’ordonnance : quelle classe ?
+- Les antibiotiques urinaires / Les anti-aldostérones / Les analogues de la LHRH
+~ Homme de 78 ans, première gélule pour la prostate, chute dans la nuit : quelle classe ?
+
+@ r61-v71-343-66
+= Confusion du sujet âgé : quelle forme passe le plus inaperçue ? ⇒ La forme hypoactive
+~ Somnolence, apathie, pronostic plus sombre : quelle forme ?
+~ « Elle est sage, elle dort toute la journée », dit l’équipe, 86 ans, fébrile : quelle forme ?
+- La forme maniaque / La forme paroxystique / La forme hallucinée
+~ Patient ralenti, plateau intact, prend un mot pour un autre depuis hier : quelle confusion ?
+
+@ r61-v71-342-106
+= Syncope vasovagale annoncée par des sueurs : quelle position prendre ? ⇒ S’allonger jambes surélevées
+~ Dès les prodromes, contre-pression si impossible : quelle position ?
+~ Bourdonnements et vue trouble à la prise de sang : que lui dire de faire ?
+- Se lever aussitôt / Courir dehors / Se pencher en arrière
+~ Infirmière au don du sang, donneur livide : comment l’installer ?
+
+@ r61-v71-342-107
+= Sujet âgé qui chute au lever, tension qui s’effondre : que faire en premier ? ⇒ Réviser les traitements
+~ Alpha-bloquant, diurétique, psychotrope, déprescription : quelle priorité ?
+~ 82 ans, neuf boîtes sur la table, 150/80 puis 118/70 debout : que faire ?
+- Restreindre le sel / Imposer le lit / Prescrire un antivertigineux
+~ Chute la nuit en allant uriner, tamsulosine récente : quelle première mesure ?
+
+@ r61-v71-343-67
+= Confusion hypoactive : avec quelle maladie psychiatrique la confond-on ? ⇒ Une dépression
+~ Début brutal, fluctuations, attention altérée : quelle maladie psychiatrique ?
+~ « Moral à zéro » depuis trois jours, 84 ans, globe vésical : quelle fausse piste ?
+- Une anorexie mentale / Un trouble panique / Une hypomanie
+~ Antidépresseur prescrit à une dame muette depuis deux jours, CRP à 180 : quel diagnostic erroné ?
+
+@ r61-v71-344-68
+= Pré-éclampsie : comment installer la patiente pour mesurer la pression artérielle ? ⇒ Au repos, assise
+~ Brassard adapté, aux deux bras la première fois : quelle installation ?
+~ 35 SA, essoufflée d’avoir couru, 150/95 : comment refaire la mesure ?
+- En plein effort / Tête en bas / Bras pendant
+~ Chiffre élevé à l’accueil de la maternité, patiente anxieuse : dans quelle position recontrôler ?
+
+@ r61-v71-344-69
+= Examen d’une pré-éclampsie : quel signe rapporté par la mère juge du bien-être fœtal ? ⇒ Les mouvements actifs fœtaux
+~ Interrogatoire systématique, rythme cardiaque ensuite : quel signe ?
+~ Tension à 155/100 à 34 SA : que demander à la mère sur son bébé ?
+- La forme du ventre / Les crampes / Le sommeil
+~ « Il est bien calme depuis hier », HTA à 36 SA : de quoi parle la mère ?
+
+@ r61-v71-344-70
+= Pré-éclampsie sévère : quel traitement prévient l’éclampsie ? ⇒ Le sulfate de magnésium
+~ Réflexes à surveiller, diurèse : quel traitement ?
+~ Céphalées en casque, mouches volantes, réflexes vifs, 31 SA : que perfuser ?
+- Le lévétiracétam / Le diazépam oral / La carbamazépine
+~ Phosphènes et 170/110 en salle de naissance : quelle perfusion neuroprotectrice ?
+
+@ r61-v71-346-30
+= Crise fébrile de l’enfant : quel signe après la crise fait craindre une forme grave ? ⇒ Un déficit post-critique
+~ Imagerie à discuter, crise focale : quel signe ?
+~ Réveillé, il ne bouge plus le bras gauche, 39,5 °C : comment nommer ce signe ?
+- Un enrouement / Une toux / Une fatigue
+~ Secousses d’un seul côté à 2 ans, puis main inerte : quel signe de gravité ?
+
+@ r61-v71-346-31
+= Crise de l’enfant persistant après deux benzodiazépines : quelle étape suivante ? ⇒ Un antiépileptique intraveineux
+~ Phénytoïne ou lévétiracétam, avant la réanimation : quelle étape ?
+~ Midazolam buccal, puis clonazépam, il convulse encore à 20 minutes : que perfuser ?
+- Un antibiotique seul / Un antihistaminique / Un corticoïde
+~ État de mal d’un enfant de 5 ans, deux injections sans effet : que préparer ?
+
+@ r61-v71-346-32
+= Convulsion du nourrisson sans fièvre : quelle suspicion impose une imagerie en urgence ? ⇒ Une maltraitance
+~ Hématome sous-dural, fond d’œil : quelle suspicion ?
+~ Cinq mois, bleus d’âges différents, crise ce matin : quelle hypothèse fait scanner ?
+- Une constipation / Un érythème fessier / Un reflux
+~ « Il est tombé du canapé », nourrisson hypotonique qui convulse : que suspecter ?
+
+@ r61-v71-347-26
+= Vidange d’un gros globe : quel volume laisser couler avant la première pause ? ⇒ Environ 500 mL
+~ Clampage par paliers, hémorragie a vacuo : quel volume ?
+~ Deux litres attendus dans la vessie, sonde posée : après combien pincer ?
+- Environ 3 L / Environ 20 mL / Environ 100 mL
+~ Vieux globe énorme, « je vide tout d’un coup ? » : après quel volume s’arrêter ?
+
+@ r61-v71-347-27
+= Globe levé chez un insuffisant rénal : quel syndrome surveiller dans les heures suivantes ? ⇒ Le syndrome de levée d’obstacle
+~ Polyurie massive, compenser les pertes : quel syndrome ?
+~ Sondé à midi, six litres d’urine à minuit, tension qui baisse : quel syndrome ?
+- Le syndrome hépatorénal / Le syndrome de lyse / Le syndrome de Fanconi
+~ Créatinine à 600 qui chute, bocal qui déborde d’urine : à quoi s’attendre ?
+
+@ r61-v71-344-71
+= Pré-éclampsie : quelle douleur traduit la distension de la capsule de Glisson ? ⇒ Une douleur épigastrique en barre
+~ Critère de sévérité, antiacide inefficace : quelle douleur ?
+~ 33 SA, 165/110, « j’ai mal à l’estomac » : comment se décrit cette plainte ?
+- Une crampe du mollet / Une douleur du sacrum / Une brûlure urinaire
+~ Antiacide inefficace chez une femme enceinte hypertendue : quelle douleur se cache là ?
+
+@ r61-v71-346-33
+= Crise fébrile simple à 3 ans, enfant réveillé et tonique : quel examen est nécessaire ? ⇒ Aucun de façon systématique
+~ Examen normal, informer les parents : quel examen ?
+~ Otite, secousses d’une minute, il joue dans la salle d’attente : quel examen prescrire ?
+- Une IRM / Un Holter / Une NFS répétée
+~ « Il lui faut un électro ? », première crise fébrile brève à 2 ans : que répondre ?
+
+@ r61-v71-309-86
+= Cancer bronchique apparemment opérable : quel examen cherche des métastases à distance en un temps ? ⇒ Le TEP-TDM au FDG
+~ Ganglions du médiastin aussi, sucre marqué : quel examen ?
+~ Nodule de 3 cm du lobe supérieur, chirurgie envisagée : quel examen d’extension ?
+- La scintigraphie pulmonaire / La médiastinoscopie seule / L’ECBC
+~ Staff thoracique : « et les surrénales, les os ? » : quel examen unique proposer ?
+
+@ r61-v71-312-161
+= Cancer du sein : quel traitement de la ménopause accroît le risque avec les années ? ⇒ Le traitement hormonal
+~ Œstroprogestatif surtout, réévaluer chaque année : quel traitement ?
+~ 58 ans, patch et comprimé depuis neuf ans pour des bouffées de chaleur : quel facteur ?
+- La phytothérapie / Le magnésium / La paroxétine
+~ Cancer du sein à 62 ans, bouffées de chaleur traitées dix ans : quel facteur ?
+
+@ r61-v71-312-162
+= Allaitement prolongé : de quel cancer diminue-t-il le risque chez la mère ? ⇒ Du cancer du sein
+~ Effet selon la durée, grossesse précoce aussi : quel cancer ?
+~ Mère de trois enfants, sept ans de tétées au total : quel risque a-t-elle réduit ?
+- Du cancer du côlon / Du lymphome / Du cancer gastrique
+~ « Quel avantage pour moi ? », demande une future mère : quel cancer citer ?
+
+@ r61-v71-312-163
+= Antécédent de cancer du sein, essoufflement progressif, matité d’une base : que craindre ? ⇒ Une métastase pleurale
+~ Épanchement exsudatif, cytologie : que craindre ?
+~ Mastectomie il y a neuf ans, dyspnée progressive sans fièvre : que craindre ?
+- Une bronchiolite / Un pneumothorax / Une allergie
+~ Tamoxifène arrêté depuis quatre ans, liquide rosé à la ponction de plèvre : quelle cause ?
+
+@ r61-v71-312-164
+= Homme de 66 ans, nodule dur rétro-aréolaire excentré : quel cancer évoquer ? ⇒ Un cancer du sein
+~ 1 % des cas, recherche d’une mutation BRCA : quel cancer ?
+~ Mamelon rétracté chez un retraité, « ce n’est pas une maladie d’homme » : quel cancer ?
+- Un cancer de la thyroïde / Un sarcome / Un angiome
+~ Mutation BRCA2, père de 60 ans avec une boule au thorax : quel cancer ?
+
+@ r61-v71-320-15
+= Myélome indolent : quelle prise en charge habituelle ? ⇒ Une surveillance
+~ Pas de critère CRAB, bilan tous les trois mois : quelle conduite ?
+~ Pic à 35 g/L, 15 % de plasmocytes, calcium, rein, os normaux : que faire ?
+- Une corticothérapie / Une plasmaphérèse / Une splénectomie
+~ « Un myélome, et pas de traitement ? », aucun organe touché : quelle conduite ?
+
+@ r61-v71-325-54
+= Erreur de dose ayant provoqué un malaise : quel type de vigilance alerter ? ⇒ La pharmacovigilance
+~ CRPV, portail des signalements : quelle vigilance ?
+~ Insuline dix fois trop dosée, coma résolu : à quel système le déclarer ?
+- La biovigilance / La réactovigilance / L’addictovigilance
+~ Sirop pour adulte donné à un nourrisson, somnolence : quel réseau prévenir ?
+
+@ r61-v71-334-84
+= Lésion de l’artère méningée moyenne : quel hématome intracrânien ? ⇒ Un hématome extradural
+~ Lentille biconvexe, intervalle libre : quel hématome ?
+~ Balle de golf sur la tempe, parle, rit, puis s’endort : quel hématome ?
+- Une hémorragie méningée / Un hématome de la fosse postérieure / Un hygrome
+~ Fracture de l’écaille temporale, mydriase deux heures plus tard : quelle collection ?

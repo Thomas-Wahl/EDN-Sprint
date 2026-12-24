@@ -554,3 +554,24 @@ C(Carte("v71-284-20", "284-08", "prises-en-charge", "Une aide pour la tête et l
     "Principe",
     "On y recourt après l’échec des traitements de première ligne.",
     ("SNFGE · Recommandations françaises sur la prise en charge du syndrome de l’intestin irritable, 2022", "https://www.snfge.org"), saisie=unique("+Thérapies cognitivo-comportementales", "Cure thermale annuelle", "Jeûne hebdomadaire", "Lavements quotidiens")))
+C(Carte("v71-284-21", "284-01", "scores", "Bristol au bout de l’échelle", "unique", 6,
+    "SII diarrhéique : quelle part des selles doit être liquide ou molle ?",
+    ["Plus de 25 %"],
+    ["Rome IV", "Bristol 6 et 7"],
+    "Part",
+    "Moins d’un quart des selles sont alors dures.",
+    ("Lacy BE et al. Bowel disorders (Rome IV). Gastroenterology 2016;150:1393-407", "https://doi.org/10.1053/j.gastro.2016.02.031"), saisie=unique("+Plus de 25 %", "Plus de 5 %", "Plus de 75 %", "La totalité")))
+C(Carte("v71-284-22", "284-01", "signes", "Dur comme des billes", "unique", 6,
+    "SII à prédominance constipation (Rome IV) : types de Bristol dominants ?",
+    ["1-2"],
+    ["Plus d’un quart des selles", "Rome IV"],
+    "Types",
+    "Les types 6 et 7 définissent la forme diarrhéique.",
+    ("Lacy BE et al. Bowel disorders (Rome IV). Gastroenterology 2016;150:1393-407", "https://doi.org/10.1053/j.gastro.2016.02.031"), saisie=unique("+1-2", "3-4", "6-7", "4-5")))
+C(Carte("v71-284-23", "284-05", "seuils", "L’âge change la règle", "unique", 6,
+    "Transit perturbé sans signe d’alarme : quel âge fait demander une coloscopie ?",
+    ["Plus de 50 ans"],
+    ["Symptômes récents", "Cancer à écarter"],
+    "Âge",
+    "Un antécédent familial abaisse cet âge.",
+    ("SNFGE · Recommandations françaises sur la prise en charge du syndrome de l’intestin irritable, 2022", "https://www.snfge.org"), saisie=unique("+Plus de 50 ans", "Plus de 20 ans", "Plus de 30 ans", "Plus de 75 ans")))

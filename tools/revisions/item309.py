@@ -1709,3 +1709,10 @@ C(Carte("v71-309-85", "309-10", "medicaments", "Pas de cible, mais un marqueur",
     "Traitement",
     "Une chimiothérapie est ajoutée si la tumeur est très évolutive.",
     ("IFCT · Référentiels cancer bronchique", "https://www.ifct.fr"), saisie=unique("+Vers l’immunothérapie", "Vers la chirurgie d’emblée", "Vers une thérapie ciblée", "Vers les soins de support")))
+C(Carte("v71-309-86", "309-07", "imagerie", "Un examen pour tout le corps", "unique", 6,
+    "Cancer bronchique apparemment opérable : quel examen cherche des métastases à distance en un temps ?",
+    ["Le TEP-TDM au FDG"],
+    ["Ganglions du médiastin aussi", "Sucre marqué"],
+    "Examen",
+    "Le cerveau s’explore à part, par IRM.",
+    ("IFCT · Référentiels cancer bronchique", "https://www.ifct.fr"), saisie=unique("+Le TEP-TDM au FDG", "La spirométrie", "La fibroscopie", "L’échographie cardiaque")))

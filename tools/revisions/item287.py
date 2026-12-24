@@ -850,3 +850,10 @@ C(Carte("v71-287-31", "287-06", "prises-en-charge", "Une fuite au temps artérie
     "Geste",
     "La colectomie se discute en cas d’échec.",
     ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 287, diverticulose et diverticulite", "https://www.snfge.org"), saisie=unique("+Embolisation radiologique", "Anuscopie", "Drainage percutané", "Lavement froid")))
+C(Carte("v71-287-32", "287-01", "signes", "Des poches silencieuses", "unique", 6,
+    "Diverticules sigmoïdiens vus par hasard, aucun symptôme : quel nom ?",
+    ["Une diverticulose"],
+    ["Fréquente après 60 ans", "Aucun traitement"],
+    "Nom",
+    "La diverticulite suppose une inflammation.",
+    ("Collège des universitaires en hépato-gastro-entérologie (CDU-HGE) · Item 287, diverticulose et diverticulite", "https://www.snfge.org"), saisie=unique("+Une diverticulose", "Une diverticulite", "Une sigmoïdite", "Une polypose")))

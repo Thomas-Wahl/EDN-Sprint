@@ -1537,3 +1537,17 @@ C(Carte("v71-343-65", "343-06", "medicaments", "Le scanner peut patienter", "uni
     "Traitement",
     "La ponction suit le scanner s’il existe un signe focal.",
     ("Collège des enseignants de neurologie · Coma et confusion", "https://www.cen-neurologie.fr"), saisie=unique("+L’antibiothérapie", "L’anticoagulation", "La vaccination", "L’insuline")))
+C(Carte("v71-343-66", "343-04", "signes", "Trop calme pour être bien", "unique", 4,
+    "Confusion du sujet âgé : quelle forme passe le plus inaperçue ?",
+    ["La forme hypoactive"],
+    ["Somnolence, apathie", "Pronostic plus sombre"],
+    "Forme",
+    "Elle est la plus fréquente à cet âge.",
+    ("HAS · Confusion aiguë chez la personne âgée", "https://www.has-sante.fr/jcms/c_819663/fr/confusion-aigue-chez-la-personne-agee-recommandations"), saisie=unique("+La forme hypoactive", "La forme agitée", "La forme délirante", "La forme mixte")))
+C(Carte("v71-343-67", "343-04", "etiologies", "Un tableau de fausse tristesse", "unique", 4,
+    "Confusion hypoactive : avec quelle maladie psychiatrique la confond-on ?",
+    ["Une dépression"],
+    ["Début brutal, fluctuations", "Attention altérée"],
+    "Confusion",
+    "Le début en quelques heures ou jours redresse le diagnostic.",
+    ("HAS · Confusion aiguë chez la personne âgée", "https://www.has-sante.fr/jcms/c_819663/fr/confusion-aigue-chez-la-personne-agee-recommandations"), saisie=unique("+Une dépression", "Une manie", "Une phobie", "Un TOC")))

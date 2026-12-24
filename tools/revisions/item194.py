@@ -1766,3 +1766,10 @@ C(Carte("v71-194-78", "194-05", "signes", "Un masque incomplet", "unique", 5,
     "Zone",
     "La dermatite séborrhéique, elle, occupe ces plis.",
     ("CEDEF · Référentiel de dermatologie", "https://www.sfdermato.org/page-54-referentiel-de-dermatologie"), saisie=unique("+Les sillons nasogéniens", "Les pommettes", "Le dos du nez", "Le menton")))
+C(Carte("v71-194-79", "194-14", "signes", "Des années calmes, des mois difficiles", "unique", 5,
+    "Lupus systémique : quel profil justifie un suivi même sans plainte ?",
+    ["Poussées et rémissions"],
+    ["Hydroxychloroquine au long cours", "Protéinurie à surveiller"],
+    "Profil",
+    "Une poussée rénale peut rester sans symptôme.",
+    ("HAS · PNDS lupus systémique", "https://www.has-sante.fr/jcms/c_2751893/fr/pnds-lupus-systemique"), saisie=unique("+Poussées et rémissions", "Guérison en un an", "Aggravation linéaire", "Épisode unique")))

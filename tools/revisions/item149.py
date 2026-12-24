@@ -1504,3 +1504,10 @@ C(Carte("v71-149-54", "149-12", "maladies", "Une ordonnance révélatrice", "uni
     "Maladie",
     "Ce n’est pas une vraie allergie à la pénicilline.",
     ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+Mononucléose infectieuse", "Scarlatine", "Rubéole", "Maladie de Kawasaki")))
+C(Carte("v71-149-55", "149-18", "germes", "Gencives en feu", "unique", 3,
+    "Angine vésiculeuse avec gingivostomatite : quel agent ?",
+    ["L’herpès simplex"],
+    ["Lésions en bouquet", "Primo-infection"],
+    "Agent",
+    "Les coxsackies touchent surtout le voile du palais.",
+    ("CMIT · E. Pilly, référentiel ECN", "https://www.infectiologie.com"), saisie=unique("+L’herpès simplex", "Le streptocoque A", "Le virus d’Epstein-Barr", "Le Fusobacterium")))

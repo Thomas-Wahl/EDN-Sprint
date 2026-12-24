@@ -3295,3 +3295,17 @@ C(Carte("v71-247-145", "247-08", "sante-publique", "Un frère diabétique", "uni
     "Risque",
     "Un vrai jumeau est bien plus exposé.",
     ("SFD · Référentiel et prises de position", "https://www.sfdiabete.org"), saisie=unique("+≈ 6 %", "≈ 0,4 %", "≈ 25 %", "≈ 50 %")))
+C(Carte("v71-247-146", "247-17", "complications", "Le type 2 desséché", "unique", 5,
+    "DT2 âgé déshydraté : quelle complication métabolique aiguë craindre surtout ?",
+    ["Le syndrome hyperosmolaire"],
+    ["Osmolalité > 320 mOsm/kg", "Glycémie très haute"],
+    "Complication",
+    "L’acidocétose touche plutôt le type 1.",
+    ("SFD · Référentiel et prises de position", "https://www.sfdiabete.org"), saisie=unique("+Le syndrome hyperosmolaire", "L’acidose lactique", "Le coma myxœdémateux", "La cétose de jeûne")))
+C(Carte("v71-247-147", "247-13", "signes", "Même en dormant", "unique", 6,
+    "Holter d’un diabétique ancien : quel rythme trahit l’atteinte vagale ?",
+    ["Une tachycardie de repos fixe"],
+    ["Gastroparésie", "Infarctus indolore possible"],
+    "Rythme",
+    "Le cœur n’accélère plus à l’effort et ne ralentit plus au repos.",
+    ("SFD · Référentiel et prises de position", "https://www.sfdiabete.org"), saisie=unique("+Une tachycardie de repos fixe", "Une bradycardie nocturne", "Une arythmie complète", "Un bigéminisme")))

@@ -2131,3 +2131,24 @@ C(Carte("v71-151-100", "151-19", "prises-en-charge", "Le nez du guéri", "unique
     "Mesure",
     "La ceftriaxone, elle, élimine le portage.",
     ("CMIT · Pilly étudiant, item 151", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-151-web.pdf"), saisie=unique("+Antibioprophylaxie avant la sortie", "Isolement pendant un mois", "Ponction de contrôle", "Régime sans sel")))
+C(Carte("v71-151-101", "151-14", "prises-en-charge", "Le laboratoire attendra", "unique", 5,
+    "Purpura fulminans chez l’enfant : quel acte n’est pas un préalable à l’injection ?",
+    ["Le prélèvement sanguin"],
+    ["Minutes comptées", "PCR possible ensuite"],
+    "Étape",
+    "Un antibiotique fait avant n’empêche pas la PCR.",
+    ("SPILF · Méningites bactériennes aiguës communautaires", "https://recospilf.infectiologie.com/pathologie/neuromeningees/meningites-bacteriennes-aigues-communautaires-a-lexclusion-du-nouveau-ne/"), saisie=unique("+Le prélèvement sanguin", "L’examen de la peau", "Le calcul de la dose", "La recherche d’une allergie grave")))
+C(Carte("v71-151-102", "151-05", "etiologies", "Un sinus mal soigné", "unique", 6,
+    "Abcès cérébral frontal : quel foyer infectieux voisin rechercher ?",
+    ["Une sinusite"],
+    ["Scanner des cavités", "Otite pour le lobe temporal"],
+    "Foyer",
+    "Une endocardite sème plutôt des abcès multiples.",
+    ("CMIT · Pilly étudiant, item 151", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-151-web.pdf"), saisie=unique("+Une sinusite", "Une pyélonéphrite", "Une appendicite", "Une cholécystite")))
+C(Carte("v71-151-103", "151-05", "imagerie", "Un anneau brillant", "unique", 6,
+    "Fièvre, céphalées, lésion en cocarde au scanner injecté : quel diagnostic évoquer ?",
+    ["Un abcès cérébral"],
+    ["Déficit focal progressif", "Porte d’entrée ORL ou dentaire"],
+    "Diagnostic",
+    "En diffusion, le pus apparaît en hypersignal.",
+    ("CMIT · Pilly étudiant, item 151", "https://www.infectiologie.com/UserFiles/File/pilly-etudiant/ecn-2020-151-web.pdf"), saisie=unique("+Un abcès cérébral", "Un hématome extradural", "Une sclérose en plaques", "Un infarctus récent")))

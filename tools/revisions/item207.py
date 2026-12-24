@@ -860,3 +860,17 @@ C(Carte("v71-207-33", "207-01", "imagerie", "Un bord qui s’efface", "unique", 
     "Conclusion",
     "Si le bord reste visible, l’opacité est postérieure.",
     ("Collège des enseignants de radiologie de France (CERF) · Imagerie thoracique", "https://www.sfrnet.org"), saisie=unique("+Deux opacités au contact", "Deux opacités à distance", "Un cœur trop petit", "Un cliché surexposé")))
+C(Carte("v71-207-34", "207-04", "imagerie", "L’air monte, même couché", "unique", 5,
+    "Pneumothorax en position couchée : où poser la sonde d’échographie pour trouver l’air ?",
+    ["En avant du thorax"],
+    ["Air collecté au point haut", "Cliché de face trompeur"],
+    "Site",
+    "L’échographie ou le scanner est plus sensible.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 207 Opacités et masses intrathoraciques", "https://www.splf.fr"), saisie=unique("+En avant du thorax", "Dans le dos", "Au creux sus-claviculaire", "Sous l’omoplate")))
+C(Carte("v71-207-35", "207-04", "imagerie", "Un médiastin poussé", "unique", 5,
+    "Pneumothorax compressif à la radiographie : que devient la trachée ?",
+    ["Refoulée du côté sain"],
+    ["Coupole abaissée", "Exsufflation sans attendre"],
+    "Déviation",
+    "Une atélectasie attire, elle, le médiastin vers la lésion.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel, item 207 Opacités et masses intrathoraciques", "https://www.splf.fr"), saisie=unique("+Refoulée du côté sain", "Attirée vers le poumon décollé", "Toujours médiane", "Élargie en entonnoir")))

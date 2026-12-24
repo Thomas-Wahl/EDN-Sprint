@@ -1686,3 +1686,10 @@ C(Carte("v71-224-68", "224-23", "etiologies", "Une tension de petit", "unique", 
     "Cause",
     "Cicatrices de pyélonéphrite et uropathies dominent.",
     ("AAP · Hypertension de l’enfant (2017)", "https://doi.org/10.1542/peds.2017-1904"), saisie=unique("+Néphropathie", "Phéochromocytome", "Hyperthyroïdie", "Syndrome de Cushing")))
+C(Carte("v71-224-69", "224-05", "prises-en-charge", "Allongé puis levé", "unique", 5,
+    "HTA traitée : quel patient fait le plus d’hypotensions au lever ?",
+    ["Âgé ou diabétique"],
+    ["Chute de 20 mmHg", "Vertiges"],
+    "Patient",
+    "On mesure alors la pression debout à une et trois minutes.",
+    ("ESC 2024 · Hypertension artérielle", "https://doi.org/10.1093/eurheartj/ehae178"), saisie=unique("+Âgé ou diabétique", "Jeune et sportif", "Migraineux", "Anxieux")))

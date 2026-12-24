@@ -974,3 +974,10 @@ C(Carte("v71-243-44", "243-11", "complications", "Un cœur pris de vitesse", "un
     "Risque",
     "Un avis cardiologique précède parfois le traitement.",
     ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques (CEEDMM) · Item 243", "https://www.sfendocrino.org"), saisie=unique("+Une décompensation de l’angor", "Une embolie pulmonaire", "Une agranulocytose", "Une crise de goutte")))
+C(Carte("v71-243-45", "243-11", "complications", "Réveiller le cœur trop vite", "unique", 5,
+    "Lévothyroxine chez un coronarien âgé : que risque une dose de départ trop forte ?",
+    ["Une décompensation de l’angor"],
+    ["Paliers de quelques semaines", "ECG"],
+    "Risque",
+    "On commence à 12,5 ou 25 µg par jour.",
+    ("Collège des enseignants d’endocrinologie, diabète et maladies métaboliques (CEEDMM) · Item 243", "https://www.sfendocrino.org"), saisie=unique("+Une décompensation de l’angor", "Une insuffisance rénale", "Une cirrhose", "Une surdité")))

@@ -740,3 +740,10 @@ C(Carte("v71-208-24", "208-08", "mecanismes", "Des chevilles gonflées au long c
     "Gaz",
     "La ventilation non invasive fait fondre ces œdèmes.",
     ("Collège des enseignants de pneumologie (CEP) · Référentiel de pneumologie, item 208 Insuffisance respiratoire chronique", "https://cep.splf.fr"), saisie=unique("+CO2", "Azote", "Monoxyde d’azote", "Hélium")))
+C(Carte("v71-208-25", "208-01", "seuils", "Le CO2 en trop", "unique", 3,
+    "Gaz du sang au repos : à partir de quelle PaCO2 parler d’hypercapnie ?",
+    ["> 45 mmHg"],
+    ["Hypoventilation alvéolaire", "pH à regarder"],
+    "Seuil",
+    "Un pH normal oriente vers une forme chronique.",
+    ("Collège des enseignants de pneumologie (CEP) · Référentiel de pneumologie, item 208 Insuffisance respiratoire chronique", "https://cep.splf.fr"), saisie=unique("+> 45 mmHg", "> 25 mmHg", "> 60 mmHg", "> 75 mmHg")))

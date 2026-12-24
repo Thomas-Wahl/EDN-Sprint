@@ -828,3 +828,10 @@ C(Carte("v71-212-31", "212-07", "biologie", "La formule des petits", "unique", 6
     "Particularité",
     "Les normes de l’adulte ne s’appliquent pas à cet âge.",
     ("OMS · Haemoglobin concentrations for the diagnosis of anaemia, 2011 ; guideline 2024", "https://www.who.int"), saisie=unique("+Les lymphocytes dominent", "Les éosinophiles dominent", "Les monocytes dominent", "Les blastes dominent")))
+C(Carte("v71-212-32", "212-02", "maladies", "Des globules cisaillés", "unique", 5,
+    "PTT et SHU : sous quel nom réunit-on ces deux syndromes ?",
+    ["Microangiopathie thrombotique"],
+    ["Schizocytes au frottis", "Plaquettes basses"],
+    "Nom",
+    "Une activité ADAMTS13 effondrée désigne le PTT.",
+    ("Société française d’hématologie · Référentiel du collège d’hématologie, item 212, hémogramme", "https://sfh.hematologie.net"), saisie=unique("+Microangiopathie thrombotique", "Syndrome d’Evans", "Syndrome des anti-phospholipides", "Myélodysplasie")))

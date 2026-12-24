@@ -544,3 +544,17 @@ C(Carte("v71-153-18", "153-02", "mecanismes", "Pourquoi l’âge compte", "uniqu
     "Raison",
     "Le tissu se calcifie plus vite avant 60 ans.",
     ("ESC 2023 · Delgado V et al. Guidelines for the management of endocarditis. Eur Heart J 2023;44:3948-4042", "https://doi.org/10.1093/eurheartj/ehad193"), saisie=unique("+Dégénérescence", "Hémolyse", "Thrombose massive", "Rejet immunitaire aigu")))
+C(Carte("v71-153-19", "153-02", "complications", "Une valve qui broie", "unique", 5,
+    "Fuite autour d’une prothèse valvulaire, anémie, schizocytes : quelle cause ?",
+    ["Une hémolyse mécanique"],
+    ["Haptoglobine effondrée", "LDH hautes"],
+    "Cause",
+    "Une désinsertion paravalvulaire en est souvent la cause.",
+    ("ESC 2023 · Delgado V et al. Guidelines for the management of endocarditis. Eur Heart J 2023;44:3948-4042", "https://doi.org/10.1093/eurheartj/ehad193"), saisie=unique("+Une hémolyse mécanique", "Une aplasie médullaire", "Une carence en B12", "Une hémolyse auto-immune")))
+C(Carte("v71-153-20", "153-05", "medicaments", "Un seul choix pour le métal", "unique", 5,
+    "INR instable sur prothèse à ailettes : passer au dabigatran ?",
+    ["Non, contre-indiqué"],
+    ["AVK à vie", "Thrombose de prothèse"],
+    "Réponse",
+    "Une bioprothèse n’en demande que quelques mois.",
+    ("ESC/EACTS 2021 · Vahanian A et al. Guidelines for the management of valvular heart disease. Eur Heart J 2022;43:561-632", "https://doi.org/10.1093/eurheartj/ehab395"), saisie=unique("+Non, contre-indiqué", "Oui, à demi-dose", "Oui, après trois mois", "Oui, avec aspirine")))

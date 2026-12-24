@@ -253,3 +253,10 @@ C(Carte("v71-069-09", "069-01", "seuils", "Quand la tristesse s’installe", "un
     "Délai",
     "On propose l’échelle d’Édimbourg.",
     ("Collège national des universitaires de psychiatrie · Référentiel, item 69 Troubles psychiques de la grossesse et du post-partum", "https://www.asso-aesp.fr"), saisie=unique("+2 semaines", "2 jours", "5 jours", "2 heures")))
+C(Carte("v71-069-10", "069-05", "signes", "Des larmes sans raison", "unique", 5,
+    "Pleurs et irritabilité banals du post-partum : quand culminent-ils ?",
+    ["Vers le 3e jour"],
+    ["Disparition en moins de deux semaines", "Rassurer"],
+    "Moment",
+    "Au-delà de deux semaines, on évoque une dépression.",
+    ("Collège national des universitaires de psychiatrie · Référentiel, item 69 Troubles psychiques de la grossesse et du post-partum", "https://www.asso-aesp.fr"), saisie=unique("+Vers le 3e jour", "Dès la première heure", "Vers la 6e semaine", "Au retour des règles")))

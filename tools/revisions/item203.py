@@ -2209,3 +2209,10 @@ C(Carte("v71-203-109", "203-14", "imagerie", "La sonde au lit du malade", "uniqu
     "Examen",
     "Elle montre aussi une valvulopathie aiguë.",
     ("Collège des enseignants de pneumologie · Dyspnée", "https://cep-pneumo.org"), saisie=unique("+Échocardiographie", "Scintigraphie pulmonaire", "Spirométrie", "Gazométrie")))
+C(Carte("v71-203-110", "203-15", "signes", "Un calme trompeur", "unique", 5,
+    "Détresse respiratoire : que signifie une fréquence respiratoire qui baisse sans traitement ?",
+    ["Une aggravation par épuisement"],
+    ["Somnolence", "Balancement abdominal"],
+    "Signification",
+    "La somnolence confirme la rétention de CO2.",
+    ("Collège des enseignants de pneumologie · Dyspnée", "https://cep-pneumo.org"), saisie=unique("+Une aggravation par épuisement", "Une guérison proche", "Une baisse de la fièvre", "Un effet du repos")))

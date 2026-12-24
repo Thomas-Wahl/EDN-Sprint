@@ -922,3 +922,10 @@ C(Carte("v71-206-46", "206-06", "prises-en-charge", "Un liquide à ne pas laisse
     "Geste",
     "La chirurgie vient en cas d’échec ou de cloisons.",
     ("BTS Guideline for pleural disease. Thorax 2023;78(Suppl 3):s1-s42", "https://doi.org/10.1136/thorax-2022-219784"), saisie=unique("+Drainage pleural", "Talcage immédiat", "Fibroaspiration bronchique", "Pleurectomie d’emblée")))
+C(Carte("v71-206-47", "206-05", "seuils", "Un centimètre de liquide", "unique", 6,
+    "Épanchement parapneumonique : quelle épaisseur en décubitus latéral fait ponctionner ?",
+    ["Plus de 10 mm"],
+    ["Échographie de repérage", "pH pleural"],
+    "Épaisseur",
+    "Un pus franc ou un pH < 7,20 impose le drainage.",
+    ("BTS Guideline for pleural disease. Thorax 2023;78(Suppl 3):s1-s42", "https://doi.org/10.1136/thorax-2022-219784"), saisie=unique("+Plus de 10 mm", "Plus de 2 mm", "Plus de 50 mm", "Plus de 100 mm")))

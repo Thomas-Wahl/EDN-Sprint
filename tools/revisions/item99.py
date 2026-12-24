@@ -1338,3 +1338,10 @@ C(Carte("v71-099-45", "099-05", "signes", "Réglée comme une horloge", "unique"
     "Moment",
     "Cette horloge évoque un rôle de l’hypothalamus.",
     ("IHS · ICHD-3, classification internationale des céphalées (2018)", "https://doi.org/10.1177/0333102417738202"), saisie=unique("+Souvent à heure fixe", "Surtout au lever du corps", "Surtout pendant les règles", "Seulement à l’effort")))
+C(Carte("v71-099-46", "099-13", "etiologies", "Pire avant d’aller mieux", "unique", 3,
+    "Céphalée par abus médicamenteux : que fait d’abord le sevrage ?",
+    ["Il aggrave transitoirement la douleur"],
+    ["Quelques jours", "Prévenir le patient"],
+    "Effet",
+    "Le traitement de fond de la céphalée primaire aide à tenir.",
+    ("IHS · ICHD-3, classification internationale des céphalées (2018)", "https://doi.org/10.1177/0333102417738202"), saisie=unique("+Il aggrave transitoirement la douleur", "Il la supprime en une heure", "Il déclenche une fièvre", "Il reste sans effet")))

@@ -942,3 +942,10 @@ C(Carte("v71-286-38", "286-11", "prises-en-charge", "Un effet attendu", "unique"
     "Conduite",
     "La recherche de C. difficile se fait en cas de gravité ou de persistance.",
     ("ESCMID 2021 · Update of treatment guidance document for Clostridioides difficile infection. Clin Microbiol Infect 2021;27:S1-21", "https://doi.org/10.1016/j.cmi.2021.09.038"), saisie=unique("+Arrêter l’antibiotique si possible", "Ajouter du métronidazole", "Demander une coloscopie", "Prescrire du lopéramide")))
+C(Carte("v71-286-39", "286-01", "seuils", "Entre deux et quatre semaines", "unique", 4,
+    "Diarrhée persistante : au-delà de quelle durée le terme s’applique-t-il ?",
+    ["14 jours"],
+    ["Entre l’aiguë et la chronique", "Parasites à chercher"],
+    "Durée",
+    "Au-delà de quatre semaines, on parle de diarrhée chronique.",
+    ("CMIT · E. Pilly, ECN Pilly, diarrhées infectieuses et TIAC", "https://www.infectiologie.com"), saisie=unique("+14 jours", "3 jours", "6 semaines", "3 mois")))

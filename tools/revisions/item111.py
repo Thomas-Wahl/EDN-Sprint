@@ -917,3 +917,10 @@ C(Carte("v71-111-27", "111-03", "signes", "Des ongles trop actifs", "unique", 6,
     "Lésions",
     "Une souffrance psychique est à chercher.",
     ("Collège des enseignants en dermatologie de France (CEDEF) · Dermatologie, item 111 Dermatoses faciales", "https://www.sfdermato.org"), saisie=unique("+Croûtes de grattage", "Bulles tendues", "Squames blanches", "Placards lichénifiés")))
+C(Carte("v71-111-28", "111-14", "signes", "Bien au-delà des ailes du nez", "unique", 5,
+    "Dermatite séborrhéique liée au VIH : quelle présentation ?",
+    ["Étendue et sévère"],
+    ["Visage, tronc et plis", "Résistance aux soins"],
+    "Présentation",
+    "Un test de dépistage est alors proposé.",
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Dermatologie, item 111 Dermatoses faciales", "https://www.sfdermato.org"), saisie=unique("+Étendue et sévère", "Limitée au cuir chevelu", "Bulleuse", "Unilatérale")))

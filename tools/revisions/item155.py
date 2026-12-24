@@ -1541,3 +1541,10 @@ C(Carte("v71-155-34", "155-27", "complications", "Des croûtes puis des urines s
     "Complication",
     "L’évolution est le plus souvent favorable chez l’enfant.",
     ("HAS-SFD-SPILF · Prise en charge des infections cutanées bactériennes courantes, 2019", "https://www.has-sante.fr/jcms/p_3110542"), saisie=unique("+Glomérulonéphrite aiguë", "Pyélonéphrite", "Lithiase", "Tubulopathie")))
+C(Carte("v71-155-35", "155-07", "complications", "Le long du tendon", "unique", 5,
+    "Panaris négligé de la pulpe : quelle complication gagne les tendons fléchisseurs ?",
+    ["Le phlegmon des gaines"],
+    ["Doigt en crochet", "Pouce et auriculaire surtout"],
+    "Complication",
+    "La douleur remonte au cul-de-sac proximal.",
+    ("CEDEF · Collège des enseignants en dermatologie de France, item 155", "https://www.sfdermato.org"), saisie=unique("+Le phlegmon des gaines", "L’ostéite du poignet", "L’arthrite du coude", "L’érysipèle")))
