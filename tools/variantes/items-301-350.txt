@@ -118,6 +118,7 @@
 ~ Cancer du côlon : que palpe-t-on si le foie est envahi ?
 ~ Quel signe à la palpation fait craindre des métastases du foie ?
 - Vésicule tendue / Contact lombaire
+~ Cancer colique, main sous les côtes droites : quelle anomalie redouter ?
 
 @ r61-ccr-h-pol1
 = Polypes et polyposes : vrai ou faux ? ⇒ Polype : saillie quelle que soit l’histologie
@@ -341,6 +342,7 @@ x Un ventre souple exclut le cancer ⇄ Un examen normal n’exclut pas le cance
 ~ Cancer du rectum : jusqu’à quelle hauteur le doigt atteint-il ?
 ~ Quelle longueur de rectum explore-t-on au doigt ?
 - 12 à 14 cm / 1 cm / 30 cm
+~ Index ganté : jusqu’à quelle hauteur du rectum peut-on sentir une tumeur ?
 
 @ r61-v70-301-06
 = Quel examen évalue le mieux une petite tumeur superficielle du rectum ? ⇒ Écho-endoscopie rectale
@@ -366,6 +368,7 @@ x Un ventre souple exclut le cancer ⇄ Un examen normal n’exclut pas le cance
 ~ Quel antigène sérique surveiller après une colectomie pour cancer ?
 ~ Colectomie il y a six mois : quelle prise de sang trimestrielle ?
 - CA 15-3 / CA 125 / NSE
+~ Suivi après chirurgie d’un cancer colique : quel dosage sanguin répéter ?
 
 @ r61-v70-301-10
 = Endocardite à Streptococcus gallolyticus : que rechercher ? ⇒ Tumeur colique
@@ -2669,6 +2672,7 @@ x Le traitement est le même quelle que soit l’histologie ⇄ L’histologie g
 ~ Adénocarcinome du poumon avec métastases : que demander en plus sur le prélèvement ?
 ~ Avant de choisir une thérapie ciblée du poumon, quelle analyse ?
 - Dosage de la créatinine / Recherche de BK
+~ Cancer du poumon non épidermoïde de stade IV : quelle analyse complémentaire de la tumeur ?
 
 @ r61-kbp-ov4-nod1
 = Nodule calcifié en pop-corn, stable depuis {2-5} ans : nature ? ⇒ Hamartochondrome
@@ -2818,6 +2822,7 @@ x Une pneumonie qui récidive au même endroit est banale ⇄ Une pneumonie qui 
 = Associe chaque résultat du bilan tumoral à son traitement de référence. ⇒ EGFR : osimertinib ; ALK : alectinib
 ~ Cancer du poumon : quelle mutation, quel traitement ?
 ~ Relie chaque anomalie de la tumeur au traitement adapté.
+~ Une anomalie, un médicament : quelle paire dans le cancer du poumon ?
 
 @ r61-kbp-v-demarche-vf
 = Démarche devant une tumeur du poumon : vrai ou faux ? ⇒ Histologie, extension, opérabilité, RCP
@@ -2930,12 +2935,14 @@ x Seuls les fumeurs en souffrent ⇄ Un non-fumeur peut en être atteint
 ~ Ganglion du médiastin suspect : comment le piquer sans opérer ?
 ~ EBUS : quel est cet examen pour les ganglions médiastinaux ?
 - Échographie cervicale / Médiastinotomie
+~ Ganglion sous-carinaire à ponctionner sans chirurgie : quelle technique ?
 
 @ r61-kbp-w-inv-pdl1
 = Marqueur guidant l’indication de l’immunothérapie dans un cancer non à petites cellules ? ⇒ PD-L1
 ~ Quel test sur la tumeur prédit l’effet de l’immunothérapie du poumon ?
 ~ Pembrolizumab dans le cancer bronchique : quelle expression mesurer ?
 - HER2 / BRCA1
+~ Immunothérapie envisagée pour un cancer du poumon : quelle protéine quantifier ?
 
 @ r61-kbp-w-pec-egfr
 = Adénocarcinome métastatique avec mutation activatrice d’EGFR : traitement de première ligne ? ⇒ Osimertinib
@@ -3407,6 +3414,7 @@ x Le cannabis fumé est sans effet ⇄ Le cannabis fumé augmente le risque
 ~ Quelle fusion oncogénique est traitable par alectinib ?
 ~ 38 ans, jamais fumé, adénocarcinome métastatique, EGFR sauvage : quelle fusion ?
 - KIT / APC / VHL
+~ Adénocarcinome d’une jeune femme sans tabac : quel gène fusionné chercher ?
 
 @ r61-v70-309-51
 = KRAS G12C muté dans un cancer bronchique : quel traitement ciblé en deuxième ligne ? ⇒ Sotorasib
@@ -5230,6 +5238,7 @@ x Une seule lecture suffit ⇄ Une seconde lecture est prévue
 ~ Sur 100 femmes BRCA1, combien auront un cancer du sein avant 80 ans ?
 ~ BRCA1 : quel risque de cancer du sein au cours de la vie ?
 - Environ 5 % / Environ 99 %
+~ « Quel est mon risque ? » demande une porteuse de BRCA1 : quel chiffre ?
 
 @ r61-sein-e-her1
 = Cancers du sein héréditaires : proportion ? ⇒ 5 à 10 %
@@ -10326,6 +10335,7 @@ x On transfuse d’emblée une anémie bien tolérée ⇄ On traite d’abord la
 = Antiépileptiques inducteurs enzymatiques qui rendent la pilule inefficace ? ⇒ Carbamazépine ; Phénytoïne ; Phénobarbital
 ~ Pilule et épilepsie : quels médicaments l’annulent ?
 ~ Antiépileptiques : lesquels accélèrent le foie et la pilule ?
+~ Contraception orale inopérante : quels anticonvulsivants en cause ?
 
 @ r61-med-ains
 = Effets indésirables principaux des AINS ? ⇒ Ulcère gastroduodénal ; Insuffisance rénale aiguë ; Rétention hydrosodée ; Hyperkaliémie
@@ -10389,6 +10399,7 @@ x Elles améliorent la mémoire ⇄ Elles peuvent troubler la mémoire
 = Antiépileptiques rendant la contraception hormonale inefficace ? ⇒ Carbamazépine ; Topiramate à forte dose
 ~ Elle prend la pilule et un antiépileptique : lesquels posent problème ?
 ~ Risque de grossesse sous pilule : à cause de quels antiépileptiques ?
+~ Épileptique enceinte malgré sa pilule : quelles molécules l’expliquent ?
 
 @ r61-med-c3-hemo1
 = Anticoagulation orale : facteurs de risque hémorragique ? ⇒ Association à un AINS ; Insuffisance rénale ; Antécédent hémorragique
@@ -10419,6 +10430,7 @@ x Elles améliorent la mémoire ⇄ Elles peuvent troubler la mémoire
 = Thiazidiques : effets indésirables ? ⇒ Hyponatrémie ; Hypokaliémie ; Hyperuricémie
 ~ Hydrochlorothiazide : quelles anomalies du bilan sanguin ?
 ~ Diurétique thiazidique : que dérègle-t-il dans le sang ?
+~ Femme sous indapamide, ionogramme perturbé : quelles anomalies attendre ?
 
 @ r61-med-d-hep1
 = Thrombopénie induite par l’héparine : critère de baisse plaquettaire ? ⇒ > 40 %
@@ -12200,6 +12212,7 @@ x On masse avec les deux mains chez le nourrisson ⇄ On masse avec les doigts o
 ~ PAM : sous quel chiffre parle-t-on de choc ?
 ~ Hypotension du choc : quel seuil de PAM ?
 - < 80 mmHg / < 40 mmHg
+~ Scope à 58 mmHg de moyenne : sous quelle limite parle-t-on d’hypotension de choc ?
 
 @ r61-choc-g-et1
 = Choc avec urticaire généralisée quelques minutes après une injection d’antibiotique : type ? ⇒ Distributif anaphylactique
@@ -12977,6 +12990,7 @@ x On assoit le blessé pour l’examiner ⇄ On garde le blessé allongé, tête
 ~ {Jambe|Avant-bras} déformé, pouls perçus : que faire avant la radio ?
 ~ Fracture fermée, pouls présents : quelles premières mesures ?
 - Massage du foyer / Mise à jeun sans antalgique
+~ Os cassé sans plaie, main chaude, doigts mobiles : que faire avant l’imagerie ?
 
 @ r61-mb-pec
 = Principe de la prise en charge initiale d’une fracture déplacée d’un membre ? ⇒ Antalgie, alignement, immobilisation
@@ -13786,6 +13800,7 @@ x Tout enfant a un scanner ⇄ Le scanner se réserve aux enfants à risque
 ~ Œil dur qui sort après un choc, vue qui s’éteint : que faire à l’instant ?
 ~ Hématome derrière l’œil : quel geste libère le nerf optique ?
 - Glace et repos / Laser rétinien
+~ Orbite sous tension après un coup de poing : quelle incision au lit ?
 
 @ r61-tf-ov1-dom
 = Enfant, traumatisme crânien, Glasgow 15, sans critère de risque PECARN : conduite ? ⇒ Retour à domicile
@@ -14201,12 +14216,14 @@ x Il épargne l’enfant ⇄ Il touche aussi l’enfant
 + L’ouverture chirurgicale est rapide chez l’enfant ⇄ On attend 3 mois chez l’enfant
 x La vision est perdue d’emblée ⇄ La vision est en général conservée
 ~ Enfant qui ne lève plus l’œil après un coup de coude : vrai ou faux ?
+~ Muscle pincé dans le plancher de l’orbite : quelles affirmations sont exactes ?
 
 @ r61-tf-y-or2
 = Fracture du plancher orbitaire : bradycardie et nausées traduisent ? ⇒ Réflexe oculocardiaque
 ~ Coup dans l’orbite, pouls lent et nausées : quel réflexe ?
 ~ Traction sur un muscle de l’œil et cœur qui ralentit : comment dit-on ?
 - Réflexe de Cushing / Choc vagal émotif
+~ Enfant pâle, pouls à 45 après un coup dans l’orbite : quel phénomène vagal ?
 
 @ r61-tf-z-ex1
 = Associez le territoire anesthésié au nerf lésé lors d’un traumatisme facial. ⇒ Joue et lèvre supérieure : infra-orbitaire
@@ -14519,6 +14536,7 @@ x La vision est perdue d’emblée ⇄ La vision est en général conservée
 ~ Muscle oculaire pincé trop longtemps : quel trouble persistant ?
 ~ Quelle séquelle fonctionnelle justifie l’urgence de libérer le muscle ?
 - Daltonisme / Larmoiement
+~ Plancher orbitaire opéré trop tard : quelle gêne visuelle restera ?
 
 @ r61-v70-335-25
 = Fracture de l’orbite : quel spécialiste consulter avant toute chirurgie ? ⇒ Ophtalmologiste
@@ -14557,6 +14575,7 @@ x La vision est perdue d’emblée ⇄ La vision est en général conservée
 ~ Air dans le crâne après un choc : quel terme ?
 ~ Quel signe scannographique prouve une communication avec les sinus ?
 - Kyste / Hygrome / Œdème vasogénique
+~ Nez qui coule clair après un traumatisme : quelle image intracrânienne au scanner ?
 
 @ r61-v70-335-31
 = PECARN après 2 ans : à partir de quelle fréquence de vomissements s’inquiéter ? ⇒ Dès le premier
@@ -16965,6 +16984,7 @@ x Une diarrhée exclut le diagnostic ⇄ Une diarrhée peut en faire partie
 ~ Arrêt circulatoire par allergie : quel grade ?
 ~ Quel est le grade maximal de la classification des réactions immédiates ?
 - Grade V / Grade 0 / Grade VI
+~ Plus de pouls après une injection d’antibiotique : quel stade de Ring et Messmer ?
 
 @ r61-v70-338-07
 = Angiœdème de la face : quel signe annonce l’asphyxie ? ⇒ Voix modifiée
@@ -18869,6 +18889,7 @@ x Elle ne montre pas le sang ⇄ La séquence T2* montre le sang
 ~ IRM d’AVC : quelle information donne l’écho de gradient ?
 ~ Quelle anomalie détecte la séquence sensible au fer ?
 - Voir les nerfs / Trouver une plaque calcifiée / Évaluer la vision
+~ Tache noire en T2* : à quoi sert cette séquence ?
 
 @ r61-v70-340-22
 = Scanner précoce d’un AVC ischémique : quel signe artériel ? ⇒ Artère sylvienne dense
@@ -18881,12 +18902,14 @@ x Elle ne montre pas le sang ⇄ La séquence T2* montre le sang
 ~ Déficit à H1, bilan non revenu : quel résultat suffit pour thrombolyser ?
 ~ Quel dosage capillaire précède la ténectéplase ?
 - Ferritine / Bilirubine / Vitamine B12
+~ Doigt piqué juste avant la thrombolyse : quel résultat attend-on ?
 
 @ r61-v70-340-24
 = Bilan d’un AVC sans cause : quel examen cardiaque prolongé ? ⇒ Holter ECG long
 ~ AVC cryptogénique : quel enregistrement recherche une arythmie cachée ?
 ~ Quel examen dépiste une FA intermittente ?
 - Coroscanner / ECG de repos unique / Doppler rénal
+~ AVC du sujet âgé, bilan muet : quel enregistrement rythmique de plusieurs jours ?
 
 @ r61-v70-340-25
 = AVC embolique : quel examen voit l’auricule gauche et l’aorte ? ⇒ Échographie transœsophagienne
@@ -19272,6 +19295,7 @@ x Un scanner normal à J5 exclut le diagnostic ⇄ Un scanner normal à J5 n’e
 ~ Sang méningé après un accident prouvé : faut-il chercher un anévrisme ?
 ~ Hémorragie méningée clairement traumatique : quel bilan des artères ?
 - Artériographie après un mois / Clippage préventif
+~ Chute à vélo filmée, sang dans un sillon cortical : un angioscanner s’impose-t-il ?
 
 @ r61-hmen-j-def2
 = Hémorragie méningée spontanée : cause principale ? ⇒ Rupture d’anévrisme
@@ -19773,6 +19797,7 @@ x Elle remplace le traitement de l’anévrisme ⇄ L’anévrisme doit être tr
 ~ Première crise d’épilepsie : comment décider d’un traitement ?
 ~ Une seule crise : quand traiter au long cours ?
 - Selon le désir de conduire / Après un an sans crise
+~ « Dois-je prendre un médicament à vie après une seule crise ? » : de quoi cela dépend-il ?
 
 @ r61-syn-e-perm1
 = Épilepsie : qui évalue l’aptitude à la conduite ? ⇒ Médecin agréé
@@ -19891,6 +19916,7 @@ x Elle remplace le traitement de l’anévrisme ⇄ L’anévrisme doit être tr
 = État de mal convulsif : ordonner la prise en charge ⇒ Ordonner
 ~ Il convulse sans s’arrêter : que faire, dans l’ordre ?
 ~ Remets en ordre la prise en charge d’un état de mal.
+~ Convulsion prolongée aux urgences : dans quel ordre agir ?
 
 @ r61-syn-m-cc1
 = Crise convulsive généralisée : gestes immédiats ? ⇒ Protéger la tête ; Ne pas contenir les mouvements ; PLS après la crise ; Chronométrer
@@ -20204,6 +20230,7 @@ x Le patient ne peut plus travailler ⇄ Seuls certains postes sont interdits
 + On écarte les objets dangereux ⇄ On maintient ses membres avec force
 x On lui donne à boire aussitôt ⇄ On ne donne rien à boire avant le réveil complet
 ~ Convulsion devant vous dans la rue, les bons gestes : vrai ou faux ?
+~ Collègue qui convulse au bureau : quelles affirmations sont exactes ?
 
 @ r61-syn-v-epilepsie-ttt
 = Après une première crise épileptique non provoquée, conseils à donner ? ⇒ Suspendre la conduite automobile ; Régulariser le sommeil ; Éviter la baignade seul
@@ -20281,6 +20308,7 @@ x Une syncope vasovagale typique impose l’hôpital ⇄ Une syncope vasovagale 
 ~ Convulsions qui durent plus de 5 minutes : que donner ?
 ~ À partir de 5 minutes de crise généralisée, quelle classe injecter ?
 - Paracétamol / Neuroleptique
+~ Le chronomètre affiche cinq minutes de secousses : que faut-il injecter ?
 
 @ r61-syn-w-crise-pls
 = Après une crise tonico-clonique : vrai ou faux ? ⇒ PLS, surveillance, glycémie
@@ -20288,6 +20316,7 @@ x Une syncope vasovagale typique impose l’hôpital ⇄ Une syncope vasovagale 
 + On cherche une morsure de langue ⇄ La bouche n’est pas examinée
 x On laisse le patient seul dormir ⇄ On surveille jusqu’au réveil complet
 ~ Convulsion terminée, victime endormie, conduite du témoin : vrai ou faux ?
+~ Ronflement et confusion après les secousses : quelles affirmations sont exactes ?
 
 @ r61-syn-w-def-lipo
 = Malaise avec sensation de perte de connaissance imminente, sans perte de connaissance : terme ? ⇒ Lipothymie
@@ -20508,6 +20537,7 @@ x Un scanner cérébral est souvent utile ⇄ Le scanner cérébral est rarement
 ~ Crise généralisée continue : quel délai définit l’état de mal ?
 ~ Quelle durée déclenche le traitement d’urgence d’une crise ?
 - 10 secondes / 2 heures / 45 minutes
+~ Crise généralisée : au bout de combien de temps devient-elle un état de mal ?
 
 @ r61-v70-342-14
 = Clonazépam IV dans une crise : quelle dose chez l’adulte ? ⇒ 1 mg
@@ -20546,12 +20576,14 @@ x Un scanner cérébral est souvent utile ⇄ Le scanner cérébral est rarement
 ~ Crise persistante après deux clonazépam : que perfuser ?
 ~ Quel traitement de deuxième ligne arrête un état de mal ?
 - Antibiotique / Diurétique
+~ Deux ampoules de clonazépam sans effet : quelle famille perfuser ?
 
 @ r61-v70-342-20
 = Contre-indication de la carbamazépine à l’ECG ? ⇒ Bloc auriculoventriculaire
 ~ Épilepsie focale et PR très long : quel trouble interdit la carbamazépine ?
 ~ Quel trouble de conduction contre-indique cet antiépileptique ?
 - Axe droit / Bloc droit incomplet
+~ Carbamazépine prévue, ECG d’abord : quelle anomalie l’exclut ?
 
 @ r61-v70-342-21
 = Épilepsie : combien de temps sans crise pour conduire un véhicule léger ? ⇒ 1 an
@@ -20662,6 +20694,7 @@ x Un scanner cérébral est souvent utile ⇄ Le scanner cérébral est rarement
 ~ À quel moment faire la position latérale de sécurité lors d’une crise ?
 ~ Collègue qui convulse au sol, tête protégée : quand le basculer ?
 - Pendant la phase tonique / À l’arrivée de la police / Dans l’heure suivante
+~ Témoin d’une crise dans le métro : à quel moment tourner la victime ?
 
 @ r61-v70-342-39
 = Crise chez un épileptique connu : quelle cause chercher d’abord ? ⇒ Oubli du traitement
@@ -21195,6 +21228,7 @@ x La forme hypoactive a un meilleur pronostic ⇄ La forme hypoactive a un prono
 = Associez la valeur au score de Glasgow. ⇒ Minimum : 3
 ~ Glasgow : quelles limites ?
 ~ Relie chaque valeur de Glasgow à son sens.
+~ Du coma profond à l’éveil : que signifie chaque nombre du Glasgow ?
 
 @ r61-cfs-y-bi1
 = Confusion du sujet âgé, bandelette urinaire négative : ECBU ? ⇒ Non indiqué
@@ -21373,6 +21407,7 @@ x Elle demande un bilan plus léger qu’une confusion agitée ⇄ Elle demande 
 ~ Confusion apyrétique du sujet âgé : quel dosage dépiste une infection ?
 ~ Quel dosage simple oriente vers une infection dans une confusion ?
 - Haptoglobine / C3 / IgA
+~ Désorientée, 37,2 °C, 84 ans : quel marqueur inflammatoire demander ?
 
 @ r61-v70-343-17
 = Confusion du sujet âgé : quelle anomalie du sodium la plus fréquente ? ⇒ Hyponatrémie
@@ -21393,6 +21428,7 @@ x Elle demande un bilan plus léger qu’une confusion agitée ⇄ Elle demande 
 ~ Dans quelle situation imager le cerveau d’un patient confus ?
 ~ Quels éléments cliniques font demander une imagerie cérébrale ?
 - Si l’âge dépasse 60 ans / Si fièvre et toux / Si constipation
+~ Patient désorienté aux urgences : quels motifs justifient un scanner de la tête ?
 
 @ r61-v70-343-20
 = Confusion du sujet âgé : quelle cause pelvienne palper ? ⇒ Globe vésical
@@ -21605,6 +21641,7 @@ x Elle demande un bilan plus léger qu’une confusion agitée ⇄ Elle demande 
 = Pré-éclampsie : examens biologiques maternels ? ⇒ Groupe-Rhésus et RAI ; Haptoglobine ; Protéinurie des 24 heures
 ~ Pré-éclampsie : que doser chez la mère ?
 ~ HTA de la grossesse et protéinurie : quel bilan maternel ?
+~ 32 SA, 16/10, croix à la bandelette : quelles analyses prélever chez la mère ?
 
 @ r61-pe-clin
 = Éléments du bilan clinique d’une pré-éclampsie ? ⇒ Recherche de phosphènes ; Réflexes ostéotendineux ; Hauteur utérine ; Diurèse
@@ -22237,12 +22274,14 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 = Couchage sûr du nourrisson ? ⇒ Sur le dos ; Matelas ferme ; Chambre à 18-20 °C ; Lit à barreaux
 ~ Coucher un bébé sans danger : quelles règles ?
 ~ Chambre d’un nourrisson : que recommander ?
+~ Prévenir la mort inattendue : comment installer bébé pour la nuit ?
 
 @ r61-mgn-t-prev2
 = Sucette, allaitement et partage du lit : vrai ou faux ? ⇒ Évaluer
 ~ Sommeil du bébé : que sais-tu ?
 ~ Coucher un nourrisson : vrai ou faux ?
 + Une chambre à 18-20 °C est conseillée ⇄ Une chambre à 24-25 °C est conseillée
+~ Nuits d’un nourrisson : quelles affirmations sur la prévention sont exactes ?
 
 @ r61-mgn-u2-cau1
 = Mort inattendue du nourrisson : vrai ou faux ? ⇒ Vrai/Faux
@@ -22445,23 +22484,27 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 = Crise convulsive fébrile de l’enfant : signes de gravité ? ⇒ Âge inférieur à 6 mois ; Déficit post-critique ; Signes d’hypertension intracrânienne ; Crise de plus de 5 minutes
 ~ Convulsion et fièvre : quels signes font peur ?
 ~ Crise fébrile d’un enfant : quand n’est-elle plus simple ?
+~ Enfant chaud qui vient de convulser : quels éléments font craindre une cause grave ?
 
 @ r61-conv-x-gr2
 = Enfant fébrile, crise puis purpura extensif : ordonne la prise en charge. ⇒ Ceftriaxone immédiate
 ~ Fièvre, crise et taches de purpura chez un enfant : dans quel ordre agir ?
 ~ Remets en ordre la prise en charge d’un purpura fébrile avec crise.
+~ Convulsion fébrile, taches violettes qui s’étendent : par quel geste commencer, puis poursuivre ?
 
 @ r61-conv-x-gr3
 = Purpura fulminans de l’enfant : dose de ceftriaxone ? ⇒ 50 à 100 mg/kg
 ~ Taches violettes et fièvre chez un enfant : combien de ceftriaxone ?
 ~ Purpura fulminans pédiatrique : quelle dose de C3G par kilo ?
 - 10 mg/kg / 1 g/kg
+~ Purpura nécrotique d’un enfant de 12 kg : quelle posologie rapportée au poids ?
 
 @ r61-conv-x-gr4
 = Crise fébrile chez un enfant de {2-4} ans, réveillé, examen normal : vrai ou faux ? ⇒ Vrai
 ~ Enfant bien réveillé après une crise fébrile : que faire ? Vrai ou faux ?
 ~ Crise fébrile simple : que sais-tu ?
 + Une récidive est possible ⇄ Un traitement antiépileptique est débuté
+~ Il rejoue déjà après sa crise fébrile : quelles affirmations sont exactes ?
 
 @ r61-conv-x-gr5
 = Crise convulsive de l’enfant persistant : ordonne la prise en charge médicamenteuse. ⇒ Benzodiazépine à 5 minutes
@@ -22473,18 +22516,21 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 = Crise convulsive du nourrisson : contextes imposant une imagerie cérébrale ? ⇒ Contexte de traumatisme ; Suspicion de maltraitance ; Déficit neurologique focal
 ~ Bébé qui convulse : quand faire une image du cerveau ?
 ~ Première crise d’un nourrisson : quels contextes mènent au scanner ?
+~ Nourrisson de 5 mois, convulsion : quelles situations justifient un scanner ?
 
 @ r61-conv-y-gr2
 = Crise convulsive de l’enfant au domicile depuis 5 minutes : benzodiazépine possible ? ⇒ Midazolam buccal
 ~ Enfant qui convulse depuis 5 minutes à la maison : que donner ?
 ~ Quel médicament dans la joue arrête une crise ?
 - Lévétiracétam en sirop / Paracétamol en suppositoire
+~ Seringue sans aiguille, joue écartée, enfant en crise : quel médicament ?
 
 @ r61-conv-y-gr3
 = Crise fébrile de l’enfant : vrai ou faux ? ⇒ Vrai
 ~ Enfant qui convulse avec la fièvre : que sais-tu ?
 ~ Convulsion fébrile, est-ce grave ? Vrai ou faux ?
 + Un purpura est un signe de gravité ⇄ Une rhinite est un signe de gravité
+~ Fièvre et convulsions du jeune enfant : quelles affirmations sont exactes ?
 
 @ r61-conv-y-tb1
 = Crise tonicoclonique généralisée : ordre des phases ? ⇒ Tonique
@@ -22978,6 +23024,7 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 ~ Rein qui souffre d’un cœur congestif : faut-il remplir ?
 ~ IRA sur cœur défaillant avec œdèmes : un remplissage est-il utile ?
 - Oui, 500 mL de glucosé / Oui, jusqu’à reprise de la diurèse
+~ Jugulaires pleines, créatinine à 210, FEVG à 25 % : perfuser du sérum salé ?
 
 @ r61-ira-d-card2
 = Syndrome cardiorénal congestif : traitement ? ⇒ Diurétiques et amélioration du débit
@@ -23184,12 +23231,14 @@ x Des réflexes vifs rassurent ⇄ Des réflexes vifs inquiètent
 ~ IRA, leucocytes dans l’urine mais culture stérile : diagnostic ?
 ~ Après {10-15} jours d’antibiotique : fièvre, éruption, IRA. Quelle néphropathie ?
 - Pyélonéphrite bactérienne / Néphropathie diabétique
+~ Créatinine qui grimpe sous oméprazole, éosinophilie, urines stériles : quelle atteinte du rein ?
 
 @ r61-ira-q-bil2
 = IRA : FENa < 1 % oriente vers ? ⇒ IRA fonctionnelle
 ~ FENa à {0,1-0,9} % : quelle IRA ?
 ~ Le tubule réabsorbe bien le sodium : quelle IRA ?
 - Nécrose corticale / IRA glomérulaire
+~ Natriurèse effondrée, urée urinaire élevée : quel type d’IRA ?
 
 @ r61-ira-q2-avis1
 = Insuffisance rénale aiguë : situations nécessitant un avis néphrologique ? ⇒ Syndrome glomérulaire ; Suspicion de vascularite ; IRA sévère ; Hypocomplémentémie
@@ -23527,12 +23576,14 @@ x L’iode est formellement interdit ⇄ L’iode reste possible si l’examen e
 ~ Patient sous furosémide en IRA : quel indice calculer ?
 ~ Quel indice remplace la natriurèse faussée par un diurétique ?
 - Glycosurie / Kaliurèse seule
+~ Furosémide pris ce matin, natriurèse sans valeur : que calculer à la place ?
 
 @ r61-v70-348-03
 = Nécrose tubulaire aiguë : quelle natriurèse ? ⇒ Plus de 40 mmol/L
 ~ IRA après choc, sédiment granuleux : quel sodium urinaire ?
 ~ Quel taux de sodium urinaire oriente vers une atteinte organique ?
 - Moins de 20 mmol/L / 1 mmol/L / Environ 15 mmol/L
+~ Tubules détruits après un choc : quelle natriurèse au laboratoire ?
 
 @ r61-v70-348-04
 = IRA ou insuffisance rénale chronique : quel signe échographique ? ⇒ Taille des reins
@@ -26482,6 +26533,7 @@ x Le glucagon marche sous alcool ⇄ L’alcool gêne l’action du glucagon
 ~ Blastes de la moelle, le seuil : vrai ou faux ?
 + Le myélogramme fait le diagnostic ⇄ La biopsie ganglionnaire fait le diagnostic
 + Les blastes sanguins peuvent manquer ⇄ Les blastes sanguins sont nécessaires
+~ Porter le diagnostic de leucémie aiguë : quelles affirmations sont exactes ?
 
 @ r61-lam-o3-def1
 = Leucémie aiguë : seuil de blastes médullaires et critères, vrai ou faux ? ⇒ Vrai/Faux
@@ -26489,6 +26541,7 @@ x Le glucagon marche sous alcool ⇄ L’alcool gêne l’action du glucagon
 ~ Moelle à 25 % de blastes : vrai ou faux ?
 + L’immunophénotypage précise la lignée ⇄ La biochimie précise la lignée
 + Moins de 20 % oriente vers une myélodysplasie ⇄ Moins de 20 % oriente vers un myélome
+~ Myélogramme riche en cellules immatures : quelles affirmations sur les seuils sont exactes ?
 
 @ r61-etpo-o-obs2
 = Observance au fil du temps : vrai ou faux ? ⇒ Évaluer
@@ -26676,6 +26729,7 @@ x La natrémie suffit ⇄ La kaliémie est vérifiée
 ~ Rendre un malade compétent : vrai ou faux ?
 x Une brochure suffit ⇄ Des séances sont organisées
 x Un programme se passe de déclaration ⇄ Un programme est déclaré à l’ARS
+~ Apprendre à vivre avec sa maladie : quelles affirmations sur l’ETP sont exactes ?
 
 @ r61-etpo-l-aut1
 = Automédication : vrai ou faux ? ⇒ Évaluer
@@ -26683,6 +26737,7 @@ x Un programme se passe de déclaration ⇄ Un programme est déclaré à l’AR
 ~ Médicaments achetés librement : vrai ou faux ?
 x L’ibuprofène est en libre accès ⇄ L’ibuprofène est derrière le comptoir
 x L’automédication est rare en France ⇄ L’automédication est fréquente en France
+~ Armoire à pharmacie familiale : quelles affirmations sur l’automédication sont exactes ?
 
 @ r61-tf-i3-fer1
 = Surcharge martiale des polytransfusés : vrai ou faux ? ⇒ Vrai/Faux
@@ -27856,18 +27911,21 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ LAM ou LAL : quel examen tranche ?
 ~ Blastes au myélogramme : comment connaître leur lignée ?
 - Dosage de la LDH / Scanner thoraco-abdominal / Ponction lombaire
+~ Marqueurs CD13, CD19 ou CD3 des blastes : par quelle technique les lire ?
 
 @ r61-lam-q3-ins1
 = Leucémie aiguë : conséquence directe de l’envahissement de la moelle ? ⇒ Insuffisance médullaire
 ~ Blastes plein la moelle : que se passe-t-il pour le sang ?
 ~ Pourquoi un leucémique est-il pâle, infecté et saigne ?
 - Hémolyse mécanique / Carence en fer / Destruction par la rate
+~ Moelle étouffée par les blastes : quel syndrome en résulte ?
 
 @ r61-lam-s3-mol1
 = Leucémie aiguë : intérêt de la cytogénétique et de la biologie moléculaire ? ⇒ Classer et établir le pronostic
 ~ À quoi sert le caryotype des blastes ?
 ~ Pourquoi chercher des mutations dans une leucémie aiguë ?
 - Dépister la famille du patient / Dater le début de la maladie / Choisir le donneur de plaquettes
+~ FLT3, NPM1, t(8;21) : pourquoi les rechercher au diagnostic ?
 
 @ r61-rau-f3-grav1
 = Après drainage d’une rétention prolongée : complication à surveiller ? ⇒ Syndrome de levée d’obstacle
@@ -28113,6 +28171,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Nodule dur du nombril et cancer gastrique : que signifie-t-il ?
 ~ Sœur Marie-Joseph : quelle métastase porte ce nom ?
 - Hernie ombilicale / Métastase hépatique / Adénopathie axillaire
+~ Signe de Sœur Marie-Joseph chez un malade amaigri : que palpe-t-on ?
 
 @ lot-303-06
 = Type histologique le plus fréquent des cancers de l’estomac ? ⇒ Adénocarcinome
@@ -29004,6 +29063,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Choc hémorragique traumatique : réanimation à l’arrivée ? ⇒ Acide tranexamique précoce ; Plasma et CGR à ratio proche ; Réchauffement
 ~ Traumatisé exsangue : comment le réanimer ?
 ~ Hémorragie traumatique massive : que perfuser ou administrer ?
+~ Bassin fracassé, 70 mmHg, peau glacée : quelle réanimation au déchocage ?
 
 @ r61-ira-c3-ntia1
 = Néphrite tubulo-interstitielle aiguë : causes ? ⇒ Pyélonéphrite ; Leptospirose ; Sarcoïdose
@@ -30218,6 +30278,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Associer chaque signe au cancer gastrique ⇒ Appariement
 ~ Cancer de l’estomac : que révèle chaque signe ?
 ~ Relie chaque signe d’extension gastrique à son nom.
+~ Ganglion, ovaire, nombril : quel éponyme pour quelle extension du cancer gastrique ?
 
 @ r61-coma-w2-dif1
 = Associer chaque état à sa description. ⇒ Appariement
@@ -30721,6 +30782,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Facteur lié au traitement ou à la maladie ? ⇒ Maladie asymptomatique : maladie
 ~ Mauvaise observance : à cause du traitement ou de la maladie ?
 ~ Trie ces freins à l’observance : traitement ou maladie.
+~ « Je saute des prises » : quel frein vient du traitement, lequel de la maladie ?
 
 @ lot-306-01
 = Classez chaque tumeur ovarienne : bénigne ou maligne ? ⇒ Bénigne : tératome mature
@@ -30913,6 +30975,7 @@ x La dilution est faible ⇄ La dilution est extrême
 = Éducation thérapeutique : étapes ? ⇒ Bilan éducatif partagé
 ~ Programme d’ETP : que fait-on d’abord, puis ensuite ?
 ~ Éduquer un patient chronique : ordonne les étapes.
+~ Diabétique inscrit à un programme éducatif : quelles étapes successives ?
 
 @ lot-325-21
 = Classe les étapes d’une demande d’indemnisation d’un accident médical. ⇒ Saisine de la CCI, expertise, avis, offre de l’ONIAM ou de l’assureur
@@ -34639,6 +34702,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quelle classe provoque le plus de chocs allergiques à l’induction ?
 ~ Induction, choc deux minutes après le rocuronium : quelle classe suspecter ?
 - Anesthésiques locaux / Benzodiazépines / Antiémétiques
+~ Anaphylaxie au bloc opératoire : quelle famille de produits est la première suspecte ?
 
 @ r61-v71-338-17
 = Quelle famille d’antidiabétiques inhibe la DPP-4 ? ⇒ Gliptine
@@ -35811,6 +35875,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Pédiatrie : combien de souffles avant les premières compressions ?
 ~ Noyé de 3 ans sorti de la piscine, il ne respire pas : que faire d’abord ?
 - 2 minutes de massage / 100 compressions / 1 adrénaline intramusculaire
+~ Enfant inerte qui ne respire pas : quel geste précède le massage ?
 
 @ r61-v71-331-07
 = Bouche-à-masque : à quoi voit-on que l’air entre dans les poumons ? ⇒ Soulèvement visible du thorax
@@ -35843,12 +35908,14 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Quel dispositif oral maintient le passage de l’air chez un inconscient ?
 ~ Ventilation difficile, la langue retombe : que demander à l’infirmière ?
 - Masque laryngé pédiatrique / Lunettes à oxygène / Sonde de Salem
+~ Inconscient, ballon qui n’insuffle rien : quel petit tube courbe glisser dans la bouche ?
 
 @ r61-v71-331-12
 = Sonde trachéale posée dans l’arrêt cardiaque : comment vérifier sa position ? ⇒ Capnographe
 ~ Quel appareil mesure le CO₂ expiré pendant la réanimation ?
 ~ Sonde passée, thorax difficile à juger, bruit ambiant : quel appareil tranche ?
 - Glucomètre / Spiromètre / Débitmètre
+~ Trachée ou œsophage : quel appareil répond en quelques insufflations ?
 
 @ r61-v71-331-13
 = Voie aérienne protégée : comment organiser les compressions ? ⇒ En continu
@@ -35861,12 +35928,14 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Bouche pleine de liquide gastrique en pleine RCP : quel geste ?
 ~ Massage en cours, le masque se remplit de bile : quel geste rapide ?
 - Injecter un antiémétique / Comprimer l’estomac / Poser une sonde vésicale
+~ Vomissement pendant le massage cardiaque : comment dégager la bouche ?
 
 @ r61-v71-331-15
 = Ballon autoremplisseur et réservoir : quel débit régler sur la bouteille ? ⇒ 15 L/min
 ~ RCP : sur combien régler l’oxygène du masque-ballon ?
 ~ Vous branchez la bouteille sur le ballon : quel chiffre choisir ?
 - 1 L/min / 3 L/min / 6 L/min
+~ Oxygène sur le ballon pendant un arrêt cardiaque : quel débit ?
 
 @ r61-v71-319-07
 = Lymphome gastrique de la zone marginale, stade I : quelle première mesure ? ⇒ Éradiquer Helicobacter pylori
@@ -36347,6 +36416,7 @@ x La dilution est faible ⇄ La dilution est extrême
 ~ Que risque un malade dont le trajet d’aiguille traverse plusieurs loges ?
 ~ Tumeur du fémur ponctionnée en urgence dans une petite clinique : quel danger ?
 - Fausser la numération / Durcir la cicatrice / Accélérer la puberté
+~ Aiguille mal placée dans une tumeur osseuse : quel dommage pour l’opération ?
 
 @ r61-v71-307-19
 = Tumeurs malignes primitives de l’os : combien de Français touchés chaque année ? ⇒ ≈ 400

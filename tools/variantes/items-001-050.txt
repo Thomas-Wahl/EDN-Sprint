@@ -906,6 +906,7 @@ x Une complication prouve une faute ⇄ Une complication peut survenir sans faut
 = Structure et rôle : appariez. ⇒ Appariement
 ~ Quel rôle pour quelle structure de soins ?
 ~ Relie chaque structure à sa mission.
+~ Urgence hors de l’hôpital ou dedans : qui fait quoi ?
 
 @ r61-v70-006-01
 = Quel professionnel décroche en premier au 15 ? ⇒ Assistant de régulation médicale
@@ -1822,6 +1823,7 @@ x Refuser à cause de l’origine est permis en libéral ⇄ Refuser à cause de
 ~ Selon la loi de 2002, comment informer un patient ?
 ~ Information du patient : sous quelle forme d’abord ?
 - Message sur répondeur / Appel à la famille
+~ Expliquer une maladie à son patient : quel mode la loi privilégie-t-elle ?
 
 @ r61-ethi-b-info2
 = Situations dispensant le médecin d’informer ? ⇒ Urgence ; Impossibilité d’informer
@@ -1858,6 +1860,7 @@ x Refuser à cause de l’origine est permis en libéral ⇄ Refuser à cause de
 ~ Il refuse un soin qui le sauverait : quelle aide pour le médecin ?
 ~ Refus vital : vers qui le médecin peut-il se tourner ?
 - Demande au maire / Transfert dans un autre hôpital sans accord
+~ Transfusion refusée, pronostic engagé : quelle démarche le médecin peut-il faire ?
 
 @ r61-ethi-e-ref2
 = Refus parental d’une transfusion vitale chez un enfant : conduite ? ⇒ Délivrer les soins indispensables
@@ -2296,36 +2299,42 @@ x Le CCNE vote les lois ⇄ Le Parlement vote les lois
 ~ Résidents attendant des heures faute de personnel : quel type de maltraitance ?
 ~ Quelle violence naît de l’organisation d’un établissement ?
 - Interpersonnelle isolée / Numérique / Routière
+~ Repas servis à la chaîne, toilettes sautées par manque d’effectif : quelle forme de maltraitance ?
 
 @ r61-v70-011-22
 = Établissement de santé : quelle instance représente les patients ? ⇒ Commission des usagers
 ~ Plainte d’un patient hospitalisé : quelle instance interne l’examine ?
 ~ Quelle instance hospitalière traite les réclamations ?
 - CRIP / CNIL / Conseil de l’Ordre
+~ Courrier de mécontentement d’une famille : quelle instance de l’hôpital l’étudie ?
 
 @ r61-v70-011-23
 = Maltraitance d’un majeur vulnérable : quelle agence pilote la cellule de recueil ? ⇒ ARS
 ~ Alerte pour un résident d’EHPAD maltraité : quelle agence la centralise ?
 ~ Quelle autorité organise le recueil des maltraitances envers les adultes vulnérables ?
 - HAS / Santé publique France / CNSA
+~ Résidence pour personnes âgées, coups signalés : quelle autorité régionale coordonne la réponse ?
 
 @ r61-v70-011-24
 = Attente de 12 heures sur un brancard à 85 ans : quelle conséquence démontrée ? ⇒ Mortalité accrue
 ~ Patient âgé passant la nuit aux urgences : quel risque ?
 ~ Quel effet du manque de lits touche les plus de 75 ans ?
 - Autonomie améliorée / Coût nul / Guérison plus rapide
+~ Nuit sur un brancard dans un couloir : que prouvent les études après 75 ans ?
 
 @ r61-v70-011-25
 = Prison ou psychiatrie fermée : quelle autorité indépendante visite les lieux ? ⇒ Contrôleur général dédié
 ~ Isolement abusif en psychiatrie : quelle autorité indépendante peut visiter ?
 ~ Qui inspecte les lieux de privation de liberté ?
 - Mairie / Inspection du travail / Conseil constitutionnel
+~ Droits des détenus et des patients enfermés : quel inspecteur indépendant les défend ?
 
 @ r61-v70-011-26
 = Soignant témoin de maltraitance : est-il protégé s’il signale de bonne foi ? ⇒ Oui, contre toute sanction
 ~ Aide-soignante qui dénonce des coups : son emploi est-il à l’abri ?
 ~ Existe-t-il une protection légale pour qui signale une maltraitance ?
 - Non, sauf après jugement / Oui, avec deux témoins / Non, le secret l’interdit
+~ « Si je parle, je perds ma place » : la loi couvre-t-elle ce soignant ?
 
 @ r61-v70-011-27
 = Goffman : lieu où l’on vit, dort et mange sous une même autorité, quel concept ? ⇒ Institution totale
@@ -4388,6 +4397,7 @@ x Chaque étape dure un mois ⇄ La durée de chaque étape varie
 = Ordonne les étapes décrites par Kübler-Ross. ⇒ Déni
 ~ Kübler-Ross : de la première réaction à la dernière.
 ~ Annonce d’une mort prochaine : remets les étapes dans l’ordre.
+~ Face à sa propre fin : quel enchaînement classique de réactions ?
 
 @ r61-mort-x-lg1
 = Loi Claeys-Leonetti de 2016 : vrai ou faux ? ⇒ Vrai
@@ -4402,6 +4412,7 @@ x Nutrition artificielle : un soin de confort à maintenir ⇄ Nutrition artific
 ~ Où meurt-on le plus souvent en France ?
 ~ Lieu de décès le plus fréquent en France ?
 - Unité de soins palliatifs à domicile / Établissement pénitentiaire
+~ Statistiques de mortalité françaises : quel lieu de décès arrive en tête ?
 
 @ r61-mort-x-md1
 = Mécanismes de défense face à la mort annoncée : fonction ? ⇒ Protéger d’une angoisse intolérable
@@ -4420,18 +4431,21 @@ x Nutrition artificielle : un soin de confort à maintenir ⇄ Nutrition artific
 ~ Modèle classique des réactions du mourant : quel nombre d’étapes ?
 ~ Du déni à l’acceptation : combien d’étapes au total ?
 - 3 / 7 / 10
+~ Le mourant selon Kübler-Ross : combien de phases décrit-elle ?
 
 @ r61-v70-014-03
 = « Si je guéris, je promets d’arrêter de fumer » : quelle étape du mourir ? ⇒ Marchandage
 ~ Patient qui négocie un sursis jusqu’au mariage de sa fille : quelle étape ?
 ~ Quelle étape décrit une promesse contre un délai ?
 - Régression / Sublimation / Refoulement
+~ « Laissez-moi voir naître mon petit-fils, ensuite j’accepterai » : quelle étape ?
 
 @ r61-v70-014-04
 = Patient mourant agressif envers les soignants : quelle étape ? ⇒ Colère
 ~ « C’est votre faute ! » crie un patient condamné : quelle réaction psychique ?
 ~ Quelle étape s’exprime par des reproches ?
 - Sérénité / Déni total / Isolation
+~ « Vous ne servez à rien ! », lance un malade condamné : quelle phase traverse-t-il ?
 
 @ r61-v70-014-05
 = Patient qui parle de sa mort sans émotion, en termes techniques : quel mécanisme ? ⇒ Isolation
@@ -4456,6 +4470,7 @@ x Nutrition artificielle : un soin de confort à maintenir ⇄ Nutrition artific
 ~ Famille qui se détache d’un mourant : quel phénomène ?
 ~ Quel processus psychique précède parfois la perte réelle ?
 - Deuil traumatique / Mélancolie / Phobie
+~ Épouse qui pleure déjà son mari encore vivant : quel processus ?
 
 @ r61-v70-014-09
 = Soin de conservation du corps par injection de formol : quel nom ? ⇒ Thanatopraxie
@@ -5030,12 +5045,14 @@ x Financement par les seules mutuelles ⇄ Financement par cotisations et CSG
 ~ Grand âge et handicap : quelle branche les finance ?
 ~ Quelle est la dernière-née des branches de l’assurance sociale ?
 - Maladie / Accidents du travail / Recouvrement
+~ Cinquième branche de la Sécurité sociale : quel nom porte-t-elle ?
 
 @ r61-v70-019-02
 = Quel principe : chacun cotise selon ses moyens, reçoit selon ses besoins ? ⇒ Solidarité
 ~ Cotiser selon son revenu et être soigné selon son état : quel principe ?
 ~ Quel principe distingue l’assurance maladie d’un assureur privé ?
 - Rentabilité / Mérite / Concurrence
+~ Bien portants qui paient pour les malades : quel principe fondateur ?
 
 @ r61-v70-019-03
 = Protection universelle maladie : quelle condition pour un sans-emploi ? ⇒ Résidence stable en France
@@ -5226,12 +5243,14 @@ x Financement par les seules mutuelles ⇄ Financement par cotisations et CSG
 = Biais et mécanisme : appariez. ⇒ Appariement
 ~ Quel mécanisme derrière chaque biais ?
 ~ Relie chaque biais à son explication.
+~ Résultats d’étude faussés : quelle explication pour quel biais ?
 
 @ r61-rech-l-int1
 = OR 4 chez les fumeurs, 1 chez les non-fumeurs : interprétation ? ⇒ Modification d’effet
 ~ Le lien n’existe que chez les fumeurs : comment nommer ce phénomène ?
 ~ OR différent selon le tabagisme : quel phénomène ?
 - Biais de classement / Erreur de type I
+~ Association présente dans une strate et absente dans l’autre : quel phénomène ?
 
 @ r61-rech-l-per1
 = Données recueillies : exigences ? ⇒ Minimisation (RGPD) ; Reproductibilité inter-observateur ; Absence d’erreur de mesure
@@ -5280,6 +5299,7 @@ x Financement par les seules mutuelles ⇄ Financement par cotisations et CSG
 = Associer modification et effet sur la puissance ⇒ Associer
 ~ Qu’est-ce qui rend une étude plus ou moins puissante ?
 ~ Relie chaque changement à son effet sur la puissance.
+~ Gagner ou perdre en puissance : quel effet pour chaque changement ?
 
 @ r61-rech-retro
 = Étude rétrospective sur dossiers médicaux : cadre réglementaire ? ⇒ Information et non-opposition
@@ -5505,6 +5525,7 @@ x Financement par les seules mutuelles ⇄ Financement par cotisations et CSG
 ~ Maladie qui dure longtemps : comment la prévalence se calcule-t-elle ?
 ~ Quelle formule relie nouveaux cas, malades présents et durée ?
 - P ≈ durée / I / P ≈ I × population
+~ Passer de l’incidence à la prévalence : par quel calcul ?
 
 @ r61-msp-q-ind2
 = Décès par une maladie rapportés au nombre de malades : indicateur ? ⇒ Létalité
@@ -8255,6 +8276,7 @@ x L’aspirine est donnée en urgence ⇄ L’aspirine est contre-indiquée
 ~ Enceinte, bactéries dans les urines, aucun signe : comment la définit-on ?
 ~ Qu’appelle-t-on colonisation urinaire de la grossesse ?
 - Protéinurie avec bactéries / Bactériurie ≥ 10³ avec brûlures
+~ ECBU positif chez une femme enceinte sans plainte : quels critères définissent la colonisation ?
 
 @ r61-iug-n-col2
 = Colonisation gravidique traitée : surveillance ? ⇒ ECBU mensuel jusqu’à l’accouchement
@@ -8267,6 +8289,7 @@ x L’aspirine est donnée en urgence ⇄ L’aspirine est contre-indiquée
 ~ Enceinte et sujette aux cystites : que faire d’emblée ?
 ~ Cystites à répétition avant la grossesse : quel examen au début ?
 - Cystoscopie / Dosage de la créatinine
+~ Femme enceinte ayant eu cinq cystites l’an passé : quel examen urinaire, et quand ?
 
 @ r61-iug-o-fdr1
 = Grossesse : facteurs favorisant l’infection urinaire ? ⇒ Relâchement musculaire par la progestérone ; Compression urétérale par l’utérus ; Urètre court
@@ -9555,12 +9578,14 @@ x La prise en charge est réservée au chirurgien seul ⇄ La prise en charge es
 ~ Cœur d’un nouveau-né calme : combien de battements par minute ?
 ~ Nouveau-né bien portant : quel pouls est attendu ?
 - 40 à 60/min / 100 à 110/min / 200 à 250/min
+~ Stéthoscope sur la poitrine d’un bébé d’un jour : quelle fréquence cardiaque normale ?
 
 @ r61-v70-032-02
 = Fréquence respiratoire normale du nouveau-né à terme ? ⇒ 40 à 60/min
 ~ Combien de respirations par minute chez un nouveau-né calme ?
 ~ Nouveau-né à terme : quel rythme respiratoire est normal ?
 - 8 à 12/min / 25 à 35/min / 90 à 120/min
+~ Bébé d’un jour endormi : combien de mouvements respiratoires par minute ?
 
 @ r61-v70-032-03
 = Œdème du cuir chevelu franchissant les sutures, présent dès la naissance : diagnostic ? ⇒ Bosse sérosanguine
@@ -11881,6 +11906,7 @@ x Le mari doit donner son accord ⇄ La femme décide seule
 ~ Femme de 30 ans, mal au bas-ventre : quel dosage d’abord ?
 ~ Douleur pelvienne aiguë avant la ménopause : que doser d’emblée ?
 - Prolactine / CA 125
+~ Bas-ventre douloureux aux urgences, 28 ans : quel dosage avant l’échographie ?
 
 @ r61-algp-g3-urg1
 = GEU rompue : signes cliniques ? ⇒ Scapulalgie ; Cri du Douglas ; Tachycardie
@@ -12275,6 +12301,7 @@ x Le mari doit donner son accord ⇄ La femme décide seule
 = Associe chaque cause d’absence d’utérus à ses caractéristiques. ⇒ Rokitansky : 46,XX, pilosité normale ; insensibilité aux androgènes : 46,XY, pilosité absente, testicules
 ~ Pas d’utérus à l’échographie : quelle maladie pour quel caryotype ?
 ~ Absence d’utérus : relie chaque cause à ses caractéristiques.
+~ Utérus absent : quel caryotype et quels signes selon la maladie ?
 
 @ lot-042-08
 = Associe chaque tableau d’hyperandrogénie à sa cause. ⇒ SOPK : cause la plus fréquente ; 17-OHP élevée : bloc en 21-hydroxylase ; virilisation rapide : tumeur
@@ -12374,12 +12401,14 @@ x Le mari doit donner son accord ⇄ La femme décide seule
 = Aménorrhée primaire sans utérus : associer chaque élément à son diagnostic. ⇒ Appariement
 ~ Pas de règles, pas d’utérus : quels indices pour quel diagnostic ?
 ~ Rokitansky ou insensibilité aux androgènes : trie les indices.
+~ Pilosité, caryotype, gonades : à quel diagnostic d’absence utérine revient chaque indice ?
 
 @ r61-amen-v-hcg
 = Aménorrhée secondaire chez une femme jeune : premier examen ? ⇒ Dosage des β-hCG
 ~ Règles absentes depuis 3 mois chez une femme de {20-35} ans : examen initial ?
 ~ Que doser avant tout devant une aménorrhée secondaire ?
 - Testostérone libre / Hormone antimüllérienne
+~ Cycles réguliers puis plus rien depuis un trimestre : quelle analyse d’abord ?
 
 @ r61-amen-w-ahf
 = Aménorrhée hypothalamique fonctionnelle : profil hormonal ? ⇒ FSH et LH basses ou normales
@@ -12824,11 +12853,13 @@ x Un cancer de l’endomètre est une cause fonctionnelle ⇄ Un cancer de l’e
 = Associe chaque temps d’examen à ce qu’il établit. ⇒ Spéculum : origine endo-utérine
 ~ Saignement génital : quel geste apprend quoi ?
 ~ Relie chaque geste d’examen à ce qu’il montre.
+~ Examiner une femme qui saigne : quel renseignement tire-t-on de chaque temps ?
 
 @ r61-hgen-x-sp2
 = Hémorragie génitale : ordonne l’examen clinique. ⇒ Tolérance hémodynamique
 ~ Elle saigne : que regardes-tu en premier, puis ensuite ?
 ~ Range l’examen d’une femme qui saigne.
+~ Métrorragies aux urgences : dans quel ordre conduire l’examen ?
 
 @ r61-hgen-x-vo1
 = Associe chaque terme à sa définition. ⇒ Métrorragies : en dehors des règles
@@ -13834,6 +13865,7 @@ x Le souhait des parents suffit pour tester l’enfant ⇄ Le souhait des parent
 ~ Trisomie 21 avant la naissance : que valent les tests ?
 ~ Dépister et prouver une trisomie 21 : tri du vrai et du faux.
 + Le caryotype fœtal affirme le diagnostic ⇄ L’échographie affirme le diagnostic
+~ Tests anténataux de la trisomie 21 : quelles affirmations sont exactes ?
 
 @ r61-t21-u-dan2
 = Caryotype fœtal souhaité à 12 SA : prélèvement ? ⇒ Biopsie de trophoblaste
@@ -13915,6 +13947,7 @@ x C’est un test diagnostique ⇄ C’est un test de dépistage
 ~ 17 SA, ADN libre positif : comment en être sûr ?
 ~ Test ADN positif au deuxième trimestre : quel geste le confirme ?
 - IRM fœtale / Caryotype des parents
+~ Résultat positif sur le sang maternel à 17 SA : quel prélèvement pour le caryotype ?
 
 @ r61-t21-w-cn
 = Dépistage combiné du 1er trimestre : terme de mesure de la clarté nucale ? ⇒ 11 à 13 SA + 6 jours
@@ -14032,6 +14065,7 @@ x L’aspect du visage suffit ⇄ L’aspect du visage ne suffit pas
 ~ ADN libre circulant rassurant : que faire ensuite ?
 ~ Test ADN sur sang maternel normal : comment surveiller la grossesse ?
 - Amniocentèse de contrôle / IRM fœtale / Dosage des hCG chaque semaine
+~ DPNI rassurant, morphologie fœtale normale : quel programme pour la suite ?
 
 @ r61-v69-045-04
 = Dépistage de la trisomie 21 manqué au 1er trimestre : quel terme pour les marqueurs sériques ? ⇒ 14 à 17 SA + 6 jours
@@ -14160,6 +14194,7 @@ x L’aspect du visage suffit ⇄ L’aspect du visage ne suffit pas
 ~ Dépistage de la trisomie 21 : qui informe et fait signer la patiente ?
 ~ Avant les marqueurs sériques, à qui revient l’information de la femme ?
 - Généticien obligatoirement / Assistante sociale / Pharmacien
+~ Consentement au calcul de risque de trisomie 21 : qui le recueille ?
 
 @ r61-v70-045-100
 = Analyse chromosomique sur puce : que repère-t-elle de plus que le caryotype ? ⇒ Microremaniements déséquilibrés
@@ -14226,6 +14261,7 @@ x L’aspect du visage suffit ⇄ L’aspect du visage ne suffit pas
 ~ Dépistage de la trisomie 21 : la femme enceinte peut-elle dire non ?
 ~ Patiente qui ne souhaite pas de calcul de risque : est-ce possible ?
 - Oui, après accord du conjoint / Non, après 35 ans / Oui, contre décharge notariée
+~ « Je ne veux pas savoir », dit-elle au premier trimestre : a-t-elle ce droit ?
 
 @ r61-v70-045-110
 = Femme atteinte de mucoviscidose : que devient sa fertilité ? ⇒ Diminuée, grossesse possible
@@ -14660,6 +14696,7 @@ x L’aspect du visage suffit ⇄ L’aspect du visage ne suffit pas
 ~ Quelle probabilité de fausse couche annoncer avant une ponction amniotique ?
 ~ Patiente à 17 SA, ponction amniotique prévue : quel risque lui citer ?
 - ≈ 3 % / ≈ 15 % / ≈ 8 %
+~ « Et si je perds le bébé avec l’aiguille ? » : quel taux répondre ?
 
 @ r61-v70-045-74
 = Mucoviscidose : que découpe la dornase alfa inhalée ? ⇒ ADN du mucus
@@ -18657,6 +18694,7 @@ x Un traitement hormonal est inutile ⇄ Un traitement hormonal est donné jusqu
 ~ Tester la vue d’un petit : vrai ou faux ?
 + Un strabisme après 4 mois est anormal ⇄ Un strabisme à 2 ans est banal
 + L’amblyopie se traite avant 6 ans ⇄ L’amblyopie se traite après 12 ans
+~ Repérer un trouble visuel chez le petit : quelles affirmations sont exactes ?
 
 @ r61-rais-k3-ther1
 = Logique de la décision thérapeutique : vrai ou faux ? ⇒ Vrai/Faux
@@ -18664,6 +18702,7 @@ x Un traitement hormonal est inutile ⇄ Un traitement hormonal est donné jusqu
 ~ Choisir un traitement : vrai ou faux ?
 + Le bénéfice se compare au risque ⇄ Le prix prime sur le bénéfice
 + Les données probantes comptent ⇄ L’ancienneté du médicament décide
+~ Traiter ou s’abstenir : quelles affirmations sur ce choix sont exactes ?
 
 @ r61-suiv-a-dnt1
 = Calendrier dentaire : vrai ou faux ? ⇒ Évaluer
@@ -20333,18 +20372,21 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Œil qui se recentre quand on cache l’autre : que signifie ce mouvement ?
 ~ Cover test positif chez un enfant : que conclure ?
 - Myopie simple / Cataracte congénitale / Paralysie faciale
+~ Cache sur l’œil droit, le gauche bouge pour fixer : quel diagnostic ?
 
 @ r61-cg-mgso4
 = Indication du sulfate de magnésium dans la prééclampsie ? ⇒ Prévenir et traiter l’éclampsie
 ~ Prééclampsie sévère : à quoi sert le magnésium IV ?
 ~ Quel but a le sulfate de magnésium chez une prééclamptique ?
 - Accélérer la diurèse / Mûrir le col / Remonter les plaquettes
+~ Céphalées, réflexes vifs, tension à 17/11 à 34 SA : pourquoi perfuser du magnésium ?
 
 @ edn-019-07-v58
 = Définition de l’ONDAM ? ⇒ Objectif de dépenses voté en LFSS
 ~ ONDAM : que signifie ce sigle ?
 ~ Qui fixe et que fixe l’ONDAM ?
 - Nombre de médecins à former / Tarif de la consultation / Cotisation des mutuelles
+~ ONDAM : que vote le Parlement sous ce nom ?
 
 @ r61-suiv-a-dnt2
 = Première dent de lait : âge habituel ? ⇒ Environ 6 mois
@@ -21324,26 +21366,31 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Nourrisson : signes d’alerte visuelle ? ⇒ Leucocorie ; Nystagmus ; Strabisme persistant après 4 mois
 ~ Bébé qui voit mal : quels signes ?
 ~ Vision du nourrisson : qu’est-ce qui doit alerter ?
+~ Photo au flash, regard fuyant : quels signes oculaires inquiètent chez un nourrisson ?
 
 @ r61-rais-e3-log1
 = Choix d’un traitement : éléments de la balance bénéfice-risque ? ⇒ Efficacité sur un critère clinique ; Effets indésirables ; Interactions médicamenteuses
 ~ Bénéfice et risque : que mettre dans la balance ?
 ~ Choisir un traitement : que faut-il peser ?
+~ Peser le pour et le contre d’une ordonnance : avec quels éléments ?
 
 @ r61-cg-e3-anti1
 = Grossesse : antihypertenseurs contre-indiqués ? ⇒ IEC ; Antagonistes des récepteurs de l’angiotensine II ; Aliskiren
 ~ Enceinte hypertendue : quels médicaments proscrire ?
 ~ Quels antihypertenseurs sont toxiques pour le fœtus ?
+~ Hypertendue qui désire un enfant : quels médicaments remplacer avant la conception ?
 
 @ r61-ethi-e3-prot1
 = Demande de tutelle : pièces nécessaires ? ⇒ Requête au juge ; Certificat d’un médecin inscrit sur la liste ; Audition de la personne
 ~ Ouvrir une tutelle : quels documents ?
 ~ Dossier de protection juridique : que faut-il joindre ?
+~ Mère démente dilapidant ses biens : quelles pièces réunir pour une tutelle ?
 
 @ lot-019-06
 = Loi de financement de la Sécurité sociale : vrais énoncés ? ⇒ Votée chaque année par le Parlement ; Fixe l’ONDAM ; Prévoit les recettes
 ~ LFSS : que sait-on de cette loi ?
 ~ Budget de la Sécurité sociale : quelles affirmations sont exactes ?
+~ Texte budgétaire annuel de l’assurance maladie : que peut-on en dire ?
 
 @ r61-qs-e3-iqss1
 = Indicateurs de qualité et sécurité des soins : usages ? ⇒ Pilotage interne ; Diffusion publique ; Financement à la qualité
@@ -22269,6 +22316,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Prévention de la rubéole congénitale : vrai ou faux ? ⇒ ROR avant ou après la grossesse, jamais pendant
 ~ Vacciner contre la rubéole avant une grossesse : vrai ou faux ?
 ~ Éviter la rubéole chez la femme enceinte : vrai ou faux ?
+~ Rubéole et désir d’enfant : quelles affirmations sur la prévention sont exactes ?
 
 @ r61-gn-physio
 = Modifications physiologiques de la grossesse : vrai ou faux ? ⇒ Débit cardiaque et DFG augmentés, anémie de dilution
@@ -23003,11 +23051,13 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Associez chaque base d’information à son contenu. ⇒ Cochrane → revues systématiques
 ~ Chercher une information médicale : que trouve-t-on dans chaque base ?
 ~ Relie chaque base documentaire à ce qu’elle contient.
+~ Bibliothèques en ligne de médecine : quel contenu va avec quel nom ?
 
 @ r61-rais-e3-base1
 = Ressource et contenu : appariez. ⇒ Appariement
 ~ Cochrane, CRAT, PubMed : que contient chaque ressource ?
 ~ Relie chaque site médical à son contenu.
+~ Quel site ouvrir selon l’information cherchée ?
 
 @ r61-pub-imagerie
 = Associez chaque situation pubertaire à l’imagerie indiquée. ⇒ Puberté précoce centrale du garçon → IRM cérébrale
@@ -23994,6 +24044,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 = Classez les étapes de la logique thérapeutique. ⇒ Objectif, options, balance, choix partagé, réévaluation
 ~ Choisir un traitement : quelles étapes de réflexion ?
 ~ Ordonne le raisonnement avant une prescription.
+~ Prescrire en réfléchissant : quelle suite d’étapes ?
 
 @ r61-ssan-l-pmsi1
 = PMSI : du séjour au financement ? ⇒ Résumé de sortie standardisé
@@ -26033,6 +26084,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Partir de l’exposition pour attendre la maladie : quelle étude ?
 ~ Riverains d’une usine suivis quinze ans, cancers enregistrés : quel plan ?
 - Étude écologique / Cas clinique / Sondage
+~ Exposés et non-exposés suivis dans le temps : quel type d’enquête ?
 
 @ r61-v71-020-02
 = Un point par département, pollution et asthme : quel type d’étude ? ⇒ Écologique
@@ -27617,6 +27669,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quelle défense sépare l’émotion de la pensée ?
 ~ « Survie médiane, neuf mois », dit-il comme une statistique : quelle défense ?
 - Régression / Déni total / Identification
+~ Récit froid de sa propre maladie mortelle : quel mécanisme psychique ?
 
 @ r61-v71-014-08
 = Il réclame qu’on le nourrisse alors qu’il le peut : quelle défense ? ⇒ Régression
@@ -27637,12 +27690,14 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quel comportement reflète une défense mature devant la maladie ?
 ~ Atteinte de SEP, elle peint et expose : que traduit la sublimation ?
 - Contrôler tous les examens / Multiplier les avis / Oublier les rendez-vous
+~ Transformer l’épreuve en œuvre utile : que montre cette défense dite mature ?
 
 @ r61-v71-014-11
 = Stades de Kübler-Ross : pourquoi ne pas les attendre dans l’ordre ? ⇒ Étapes non linéaires
 ~ Quelle limite reconnaît-on au modèle de Kübler-Ross ?
 ~ Il acceptait hier, il nie aujourd’hui : quelle limite du modèle ?
 - Étapes trop nombreuses / Étapes propres aux croyants / Étapes toujours douloureuses
+~ Attendre la colère avant l’acceptation : pourquoi est-ce une erreur ?
 
 @ r61-v71-014-12
 = Perte de sens et de dignité en fin de vie : quel type de souffrance ? ⇒ Existentielle
@@ -27705,12 +27760,14 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Que prouve l’étude No Bed Night chez les sujets âgés ?
 ~ 87 ans, couloir des urgences jusqu’au matin faute de lit : quel danger est prouvé ?
 - Prise de poids / Guérison plus rapide / Économie de soins
+~ Dormir sur un brancard au-delà de 75 ans : quelle conséquence hospitalière mesurée ?
 
 @ r61-v71-011-07
 = Rétention, garde à vue, unité pour malades difficiles : qui peut entrer à tout moment ? ⇒ Contrôleur général dédié
 ~ Quelle autorité créée en 2007 inspecte les chambres d’isolement ?
 ~ Un détenu écrit pour dénoncer sa cellule surpeuplée : quelle autorité vient voir ?
 - Assurance maladie / Santé publique France / Académie de médecine
+~ Lettre d’un patient isolé depuis dix jours : quelle autorité peut se déplacer sans prévenir ?
 
 @ r61-v71-011-08
 = Aide-soignante qui dénonce des coups : la loi la protège-t-elle ? ⇒ Oui, contre toute sanction
@@ -27724,6 +27781,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Même toit, mêmes horaires, même autorité pour tout : quel concept sociologique ?
 ~ Résident sans clé, sans horaires choisis, sans vêtements à lui : quel concept ?
 - Habitus / Anomie / Stigmate
+~ Asile, caserne, prison : quel concept de Goffman les rassemble ?
 
 @ r61-v71-011-10
 = Deux aides-soignantes pour quarante résidents : quelle cause de maltraitance ? ⇒ Sous-effectif chronique
@@ -27865,12 +27923,14 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quelle fragilité guette une femme de 25 ans sans cycles depuis des années ?
 ~ Gymnaste, deux fractures de fatigue, jamais de règles : quelle maladie chercher ?
 - Ostéopétrose / Ostéomyélite / Rachitisme
+~ Hypo-œstrogénie depuis l’adolescence : quel risque osseux ?
 
 @ r61-v71-042-11
 = IMC à 16, règles absentes, gonadotrophines basses : quelle mesure rétablit les cycles ? ⇒ Reprise de poids
 ~ Quelle est la première étape quand la maigreur a fait disparaître les règles ?
 ~ Étudiante au régime, 12 kg perdus, plus de cycles : que viser d’abord ?
 - Clomifène / Progestatif seul / Pompe à GnRH
+~ Aménorrhée d’une coureuse trop mince : quel traitement avant toute hormone ?
 
 @ r61-v71-045-15
 = TIR élevée à J3 : quel examen non invasif réalise le CRCM ? ⇒ Test de la sueur
@@ -27976,6 +28036,7 @@ x Le patient perd son droit d’accès ⇄ Le patient garde son droit d’accès
 ~ Quelle instance peut radier un praticien pour faute professionnelle ?
 ~ Certificat de complaisance, plainte de l’ex-épouse : quelle juridiction professionnelle sera saisie ?
 - Cour d’assises / Conseil constitutionnel / Commission de surendettement
+~ Avertissement ou radiation d’un médecin de ville : qui en décide en première instance ?
 
 @ r61-v71-042-12
 = Syndrome de Turner découvert au lycée : quel trouble des règles le révèle ? ⇒ Aménorrhée primaire

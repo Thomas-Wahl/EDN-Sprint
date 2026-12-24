@@ -62,12 +62,14 @@ x Elle guérit avec des corticoïdes ⇄ Son traitement est celui de sa cause
 ~ Quel symptôme annonce souvent une paralysie de Bell ?
 ~ Avant une paralysie faciale a frigore, de quoi le patient se plaint-il souvent ?
 - Diplopie / Raideur de nuque
+~ La veille de la paralysie de Bell, quel endroit fait souvent mal ?
 
 @ r61-pf-e-rec1
 = Paralysie faciale supposée a frigore sans récupération à 3 mois : conduite ? ⇒ Remettre en cause le diagnostic
 ~ Paralysie de Bell inchangée après 3 mois : que faire ?
 ~ PFP étiquetée a frigore qui ne guérit pas : quelle attitude ?
 - Rassurer et revoir à un an / Refaire une cure d’antibiotiques
+~ Cent jours après une PFP « virale », aucun mouvement : que faire de l’étiquette ?
 
 @ r61-pf-f-cen1
 = Paralysie faciale centrale d’installation brutale : examen ? ⇒ Imagerie cérébrale en urgence
@@ -316,6 +318,7 @@ x Le goût est en général perdu ⇄ Le goût est en général conservé
 = Arguments en faveur d’une paralysie faciale a frigore ? ⇒ Installation en moins de 72 heures ; Otoscopie normale ; Paralysie isolée
 ~ Quels éléments soutiennent le diagnostic de paralysie de Bell ?
 ~ Sur quoi retenir une paralysie faciale idiopathique ?
+~ Visage figé d’un côté au réveil : quels éléments font retenir la forme idiopathique ?
 
 @ r61-pf-v-imagerie
 = PFP progressive sur 3 semaines avec spasme de l’hémiface. Examen ? ⇒ IRM du nerf facial
@@ -637,24 +640,28 @@ x Une primo-infection par le VIH est hors de cause ⇄ Une primo-infection par l
 ~ En combien de temps une paralysie de Bell est-elle complète ?
 ~ Installation d’une paralysie faciale : à partir de quand douter de l’idiopathique ?
 - 1 heure / 10 jours / 6 semaines
+~ Face qui s’affaisse en dix jours : quel délai maximal est dépassé pour une forme idiopathique ?
 
 @ r61-v70-101-18
 = Virus réactivé suspecté dans la paralysie de Bell ? ⇒ HSV-1
 ~ Paralysie faciale idiopathique : quel virus incrimine-t-on ?
 ~ Quel herpèsvirus serait à l’origine de la paralysie a frigore ?
 - Grippe / CMV / Parvovirus
+~ Ganglion géniculé enflammé : quel virus serait responsable de la paralysie de Bell ?
 
 @ r61-v70-101-19
 = Terrain augmentant le risque de paralysie de Bell ? ⇒ Grossesse
 ~ Chez quelles femmes la paralysie a frigore est-elle plus fréquente ?
 ~ Quel état physiologique favorise la paralysie de Bell ?
 - Ménopause / Allaitement prolongé / Puberté
+~ Paralysie faciale a frigore d’une femme de 30 ans : quelle situation la favorise ?
 
 @ r61-v70-101-20
 = Parmi ces signes, lequel exclut une paralysie a frigore ? ⇒ Déficit d’un membre
 ~ PFP : quel signe associé fait abandonner l’hypothèse idiopathique ?
 ~ Quel signe neurologique est incompatible avec une PFP de Bell ?
 - Œil sec / Larmoiement / Agueusie
+~ Visage figé et bras faible du même jour : quel signe contredit la paralysie de Bell ?
 
 @ r61-v70-101-21
 = Dose de corticoïde dans la PFP a frigore de l’adulte ? ⇒ 1 mg/kg/j
@@ -1207,12 +1214,14 @@ x Une primo-infection par le VIH est hors de cause ⇄ Une primo-infection par l
 ~ Diplopie quand les deux yeux sont ouverts : que sais-tu ?
 ~ Vision double : tri du vrai et du faux.
 x Elle vient surtout de la cataracte ⇄ Elle vient surtout des nerfs ou des muscles de l’œil
+~ Vision double avec les deux yeux ouverts : quelles affirmations sont exactes ?
 
 @ r61-dipl-y-mb4
 = Diplopie qui disparaît en cachant l’œil gauche seulement : interprétation ? ⇒ Monoculaire gauche
 ~ Il voit double seulement quand l’œil gauche est ouvert : que conclure ?
 ~ Main sur l’œil gauche, une seule image ; sur le droit, deux : quel type ?
 - Binoculaire par convergence / Binoculaire par paralysie du VI
+~ L’image double persiste quand l’œil droit est caché : quel type de diplopie ?
 
 @ r61-dipl-z-fibres
 = Paralysie du III : pourquoi une mydriase évoque-t-elle une compression ? ⇒ Fibres pupillomotrices périphériques
@@ -1514,18 +1523,21 @@ x Le diabète protège du III ⇄ Le diabète peut léser le III en épargnant l
 ~ Vertige, voix nasonnée et face insensible du même côté : syndrome ?
 ~ Infarctus de la région latérale du bulbe : quel éponyme ?
 - Benedikt / Claude / Foville
+~ Artère vertébrale occluse, hoquet, déséquilibre et dysphonie : quel syndrome alterne ?
 
 @ r61-v70-103-20
 = Vertige aigu, station debout impossible sans aide : que craindre ? ⇒ Infarctus cérébelleux
 ~ Vertigineux incapable de s’asseoir seul : quelle lésion ?
 ~ Quel AVC se cache derrière un vertige avec ataxie majeure ?
 - Infarctus lacunaire / Hématome lobaire / Thrombose sylvienne
+~ Vertige brutal, il tombe dès qu’on le lâche, audition normale : quel accident redouter ?
 
 @ r61-v70-103-21
 = Infarctus cérébelleux étendu : complication des premiers jours ? ⇒ Hydrocéphalie
 ~ AVC du cervelet puis somnolence à J2 : quelle complication ?
 ~ Pourquoi surveiller en soins intensifs un gros infarctus du cervelet ?
 - Démence / Aphasie / Hyperthermie
+~ Quatrième ventricule écrasé par un cervelet gonflé : quelle conséquence sur les ventricules ?
 
 @ r61-v70-103-22
 = Sujet jeune, cervicalgie puis vertige et ataxie : mécanisme de l’AVC ? ⇒ Dissection vertébrale
@@ -3917,6 +3929,7 @@ x Un traitement de fond est commencé ⇄ Aucun traitement de fond n’est comme
 ~ Un parkinsonien voit des gens absents : quel neuroleptique est permis ?
 ~ Hallucinations du Parkinson : quelle molécule choisir ?
 - Olanzapine / Cyamémazine
+~ Voir des enfants dans le salon sous L-dopa : quel antipsychotique n’aggrave pas la raideur ?
 
 @ r61-pk-cogn
 = Manifestations cognitives et comportementales de la maladie évoluée ? ⇒ Syndrome dysexécutif ; Hallucinations visuelles ; Apathie
@@ -6500,6 +6513,7 @@ x Percer les boutons accélère la guérison ⇄ Percer les boutons laisse des c
 = Lésion du visage et diagnostic : appariez. ⇒ Appariement
 ~ Rougeur du visage : lupus, psoriasis ou autre ?
 ~ Relie chaque aspect du visage à sa maladie.
+~ Joues, ailes du nez, front : quel aspect pour quelle dermatose ?
 
 @ r61-dfac-o-for1
 = Forme d’acné et caractéristique : appariez. ⇒ Appariement
@@ -6706,6 +6720,7 @@ x Percer les boutons accélère la guérison ⇄ Percer les boutons laisse des c
 = Causes de bulles non auto-immunes ? ⇒ Dermatite de contact bulleuse ; Épidermolyse staphylococcique ; Bulles de coma
 ~ Des bulles sans anticorps : quelles causes ?
 ~ Bulles : à quoi penser hors maladie auto-immune ?
+~ Peau décollée, immunofluorescence négative : quelles causes envisager ?
 
 @ r61-dbai-b-aut2
 = Bulles aux frottements depuis la naissance : diagnostic ? ⇒ Épidermolyse bulleuse héréditaire
@@ -7120,6 +7135,7 @@ x Percer les boutons accélère la guérison ⇄ Percer les boutons laisse des c
 ~ Érythrodermie ou exanthème étendu : qu’est-ce qui tranche ?
 ~ Toute la peau est rouge : quel élément fait dire érythrodermie ?
 - Présence d’un prurit / Couleur plus claire
+~ Un exanthème s’efface en quelques jours : et l’érythrodermie, qu’a-t-elle de différent ?
 
 @ r61-erd-n-ery2
 = Érythrodermie : surface atteinte ? ⇒ ≥ 90 %
@@ -8609,6 +8625,7 @@ x Il faut masser les rougeurs ⇄ Masser une rougeur aggrave la peau
 ~ Testostérone et vieillissement : que sais-tu ?
 ~ Andropause : vrai ou faux ?
 + Une baisse de libido est évocatrice ⇄ Une prise de muscle est évocatrice
+~ Fatigue et libido en baisse à 65 ans : quelles affirmations sur l’andropause sont exactes ?
 
 @ r61-meno-n-def1
 = Ménopause : après combien de mois d’aménorrhée ? ⇒ 12 mois
@@ -10758,6 +10775,7 @@ x Elle se limite aux maladies ⇄ Elle inclut l’autonomie et l’entourage
 ~ Alzheimer et médicament de la vessie : que faire de l’{oxybutynine|solifénacine} ?
 ~ Mémoire qui chute depuis un traitement des fuites : quelle décision ?
 - Ajout d’un somnifère / Passage à deux prises
+~ Plus confus depuis un médicament contre les urgenturies : que faire du traitement ?
 
 @ r61-tnc-ov3-b12
 = Troubles cognitifs, régime végétalien, paresthésies : dosage à ajouter ? ⇒ Vitamine B12
@@ -10782,6 +10800,7 @@ x Elle se limite aux maladies ⇄ Elle inclut l’autonomie et l’entourage
 ~ Malade d’Alzheimer qui fait répéter : que corriger ?
 ~ Quel appareil peut ralentir le déclin d’un malade qui entend mal ?
 - Loupe électronique / Semelles
+~ Télévision à fond, conversations fuies, mémoire fragile : quelle mesure utile ?
 
 @ r61-tnc-ov3-irm1
 = Trouble neurocognitif, IRM : atrophie hippocampique bilatérale. Orientation ? ⇒ Maladie d’Alzheimer
@@ -10831,6 +10850,7 @@ x Seule la mémoire compte ⇄ Le langage et l’attention comptent aussi
 ~ La femme d’un malade d’Alzheimer s’épuise : que proposer ?
 ~ Souffler quelques heures par semaine : quelle structure pour le malade ?
 - Divorce pour raison médicale / Mise sous clé
+~ « Je n’ai plus une minute à moi », dit son épouse : quelle solution de répit ?
 
 @ r61-tnc-s-vasc1
 = Trouble neurocognitif vasculaire : profil évolutif classique ? ⇒ En marches d’escalier
@@ -10898,6 +10918,7 @@ x Seule la mémoire compte ⇄ Le langage et l’attention comptent aussi
 = TNC : mesures psycho-sociales et juridiques à anticiper ? ⇒ Directives anticipées ; Personne de confiance ; Sauvegarde de justice
 ~ Troubles cognitifs débutants : quelles dispositions juridiques prévoir ?
 ~ Quels outils protègent la volonté et les biens d’un patient atteint de TNC ?
+~ Maladie d’Alzheimer annoncée hier : quels documents et protections anticiper ?
 
 @ r61-tnc-v-def
 = Définition d’un trouble neurocognitif : vrai ou faux ? ⇒ Déclin cognitif, autonomie altérée si majeur
@@ -11166,18 +11187,21 @@ x Un MMSE bas suffit à affirmer un Alzheimer ⇄ Un MMSE bas appelle un bilan c
 ~ Conjoint épuisé d’un patient dément : quelle échelle ?
 ~ Quel score chiffre l’épuisement de l’entourage ?
 - Hamilton / Katz / Lawton
+~ Fille qui s’occupe jour et nuit de sa mère : quel questionnaire évalue sa charge ?
 
 @ r61-v70-132-10
 = Alzheimer débutant à domicile : équipe qui fait 12 à 15 séances ? ⇒ ESA
 ~ Quelle équipe mobile rééduque au domicile un patient Alzheimer ?
 ~ Séances de réhabilitation cognitive à domicile : quel sigle ?
 - EHPAD / CMP / PMI
+~ Ergothérapeute et assistante de soins viennent au domicile d’un malade d’Alzheimer : quelle équipe ?
 
 @ r61-v70-132-11
 = Allocation finançant l’aide à domicile après 60 ans ? ⇒ APA
 ~ Perte d’autonomie à 82 ans, GIR 3 : quelle aide demander ?
 ~ Qui dit GIR 1 à 4 dit quelle allocation ?
 - ASS / AEEH / ASPA
+~ Plan d’aide du département pour un homme de 85 ans dépendant : quelle allocation ?
 
 @ r61-v70-132-12
 = AVC à 45 ans, migraines avec aura, leucopathie temporale : quel gène ? ⇒ NOTCH3
@@ -11202,6 +11226,7 @@ x Un MMSE bas suffit à affirmer un Alzheimer ⇄ Un MMSE bas appelle un bilan c
 ~ Combien de temps au total un salarié peut-il s’arrêter pour aider un proche ?
 ~ Aidant salarié : quel plafond légal de congé ?
 - 1 semaine / 2 ans / 10 ans
+~ Congé pour s’occuper de sa mère dépendante, renouvelé deux fois : quelle limite totale ?
 
 @ r61-v70-132-16
 = DSM-5 : combien de domaines cognitifs atteints faut-il au minimum ? ⇒ 1
@@ -13597,6 +13622,7 @@ x Les somnifères se donnent pendant un an ⇄ Un somnifère ne se donne que que
 ~ Vacciner les parents pour protéger le bébé : quel nom ?
 ~ Quelle stratégie vaccinale vise l’entourage d’un nouveau-né ?
 - Antibioprophylaxie / Désensibilisation / Vaccination en anneau
+~ Bébé de trois semaines, grands-parents revaccinés contre la coqueluche : quel nom de stratégie ?
 
 @ r61-v70-146-10
 = Statut vaccinal inconnu, tétanos : quel test aide au rattrapage ? ⇒ Anticorps après une dose
@@ -13991,12 +14017,14 @@ x Le BCG figure au calendrier de chaque nourrisson ⇄ Le BCG se réserve aux en
 = Associe chaque vaccination à la population concernée. ⇒ Grippe : 65 ans ; rage : vétérinaire
 ~ Quel vaccin pour qui ?
 ~ Relie chaque vaccin à la personne visée.
+~ Métier ou âge : quel vaccin pour quelle personne ?
 
 @ r61-vacc-u-pop2
 = Vaccination recommandée en raison d’un terrain exposant à une forme grave : catégorie ? ⇒ Population à risque
 ~ Vacciner car la maladie serait plus grave chez lui : quel type de cible ?
 ~ Insuffisant cardiaque et vaccin antigrippal : dans quelle catégorie le ranger ?
 - Population scolaire / Population migrante
+~ Asthmatique ou diabétique vacciné contre la grippe : à quel titre ?
 
 @ r61-vacc-v-conj
 = Pourquoi conjuguer les vaccins polysaccharidiques chez le nourrisson ? ⇒ Réponse T-dépendante
@@ -16388,6 +16416,7 @@ x Les membranes de la diphtérie se décollent facilement ⇄ Les membranes de l
 ~ Quelle tranche d’âge a le plus d’otites moyennes aiguës ?
 ~ Pic d’incidence de l’otite moyenne aiguë : quel âge ?
 - 4 à 6 ans / 12 à 14 ans / Après 20 ans
+~ Tympan bombé chez le petit enfant : à quel âge est-ce le plus courant ?
 
 @ r61-v70-150-04
 = Enfant fébrile, tympan caché par du cérumen : que faire avant de décider ? ⇒ Nettoyer le conduit
@@ -19384,6 +19413,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Que détruit d’abord l’arthrose ?
 ~ Dans l’arthrose, quel tissu s’use surtout ?
 - Moelle osseuse / Nerf articulaire / Ménisque isolé
+~ Genou de 70 ans, interligne pincé : quel tissu a disparu ?
 
 @ r61-sep-u2-norb1
 = Après une névrite optique rétrobulbaire, facteur prédictif de SEP ultérieure ? ⇒ Lésions de substance blanche à l’IRM
@@ -20340,6 +20370,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Prise en charge d’une angine diphtérique suspectée ? ⇒ Sérothérapie antidiphtérique ; Antibiothérapie ; Isolement ; Déclaration obligatoire
 ~ Fausses membranes et suspicion de diphtérie : que faire ?
 ~ Angine diphtérique : quelles mesures immédiates ?
+~ Voile gris qui saigne quand on le décolle, retour d’Afrique : quelles mesures ?
 
 @ r61-arth-evaluation
 = Outils d’évaluation du retentissement d’une arthrose ? ⇒ Indice algofonctionnel de Lequesne ; Échelle visuelle analogique de douleur ; WOMAC
@@ -21341,6 +21372,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Épidémiologie des fractures ostéoporotiques : vrai ou faux ? ⇒ Environ 400 000 par an en France ; mortalité d’environ 20 % à un an après fracture de hanche
 ~ Fractures par fragilité osseuse en France : vrai ou faux ?
 ~ Ostéoporose fracturaire : fréquence et gravité : vrai ou faux ?
+~ Os fragiles et chutes : quelles affirmations sur ces fractures sont exactes ?
 
 @ r61-tme-b-spc1
 = Syndrome post-chute : vrai ou faux ? ⇒ Vrai/Faux
@@ -21937,6 +21969,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 = Associer chaque dermatose prurigineuse à son argument. ⇒ Appariement
 ~ Ça gratte : quel argument pour chaque dermatose ?
 ~ Relie chaque maladie prurigineuse à ce qui la trahit.
+~ Il se gratte : quel indice pour quelle maladie de peau ?
 
 @ r61-hbpr-a-exp1
 = Contexte et examen : appariez. ⇒ Appariement
@@ -25382,12 +25415,14 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quel arrêt inquiétant entend celui qui dort à côté d’un ronfleur ?
 ~ « Il ronfle puis plus rien, et il repart en sursaut » : que décrit-elle ?
 - Paralysie du sommeil / Bruxisme / Myoclonies
+~ Nuits d’un apnéique : quel phénomène l’entourage raconte-t-il ?
 
 @ r61-v71-110-13
 = Quel mal du matin accompagne les apnées du sommeil ? ⇒ Céphalées
 ~ Quelle douleur matinale fait penser à un SAHOS ?
 ~ Conducteur de bus, ronfle, front douloureux jusqu’à 9 heures : quel symptôme ?
 - Crampes / Gastralgies / Myalgies
+~ Une barre au front au réveil, disparue à midi : quel symptôme du SAHOS ?
 
 @ r61-v71-137-07
 = Sous quel âge la codéine est-elle interdite ? ⇒ 12 ans
@@ -25664,6 +25699,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quel malaise bénin fait bleuir un enfant de deux ans qui pleure ?
 ~ On lui retire son jouet, crie, bloque sa respiration, bleuit, mou dix secondes : quel diagnostic ?
 - Stridor / Coqueluche / Asthme
+~ « Il a pleuré puis il est devenu tout bleu », dit la crèche : quel diagnostic ?
 
 @ r61-v71-105-22
 = Quel trouble donne des fourmillements qui montent en 20 minutes avant la céphalée ? ⇒ Migraine avec aura
@@ -26597,6 +26633,7 @@ x Une IVG y donne droit ⇄ Une fausse couche précoce en est exclue
 ~ Quel malaise vagal est souvent pris pour une épilepsie ?
 ~ Debout à la messe, sueurs, chute, trois sursauts, conscient aussitôt : quel diagnostic ?
 - Drop attack / Narcolepsie / Crise focale
+~ Prise de sang, malaise, quelques secousses, lucide aussitôt : quel diagnostic ?
 
 @ r61-v71-146-17
 = Fébricule et taches roses une semaine après le ROR : de quoi s’agit-il ? ⇒ Réaction vaccinale attendue

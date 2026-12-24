@@ -348,6 +348,7 @@
 ~ Plis bruns et veloutés chez un patient obèse : que traduisent-ils ?
 ~ Acanthosis nigricans : quel trouble révèle-t-il ?
 - Allergie au nickel / Frottement des vêtements
+~ Nuque sombre et épaissie d’un adolescent en surpoids : quel trouble métabolique ?
 
 @ r61-obes-v-alim
 = Habitudes alimentaires du patient obèse : vrai ou faux ? ⇒ Rythme, grignotage, boissons, compulsions
@@ -448,22 +449,26 @@
 = Obèse : signes cutanés à rechercher à l’examen ? ⇒ Acanthosis nigricans ; Mycoses des plis ; Vergetures ; Hirsutisme
 ~ Peau d’un patient obèse : que regarder ?
 ~ Obésité : quels signes cutanés chercher ?
+~ IMC à 41, déshabillage complet : que chercher sur la peau ?
 
 @ r61-obes-x-ex2
 = Obèse, vergetures pourpres larges, amyotrophie proximale, ecchymoses : diagnostic à éliminer ? ⇒ Hypercorticisme
 ~ Vergetures larges et pourpres, cuisses fondues, bleus : que chercher ?
 ~ Obésité avec peau fine et muscles fondus : quelle maladie hormonale ?
 - Hyperthyroïdie / Diabète insipide
+~ Obésité du tronc, membres grêles, HTA récente : quelle maladie écarter ?
 
 @ r61-obes-x-ex3
 = Enfant obèse : éléments spécifiques de l’examen ? ⇒ Courbes de croissance ; Stade pubertaire ; Examen des hanches et genoux ; Pression artérielle adaptée
 ~ Enfant obèse : que contrôler à l’examen ?
 ~ Consultation d’un enfant obèse : quels points propres à son âge ?
+~ Garçon de 11 ans, IMC trop haut pour son âge : que vérifier particulièrement ?
 
 @ r61-obes-x-ex4
 = Adulte obèse : retentissements à rechercher à l’examen ? ⇒ Signes d’insuffisance cardiaque ; Hépatomégalie ; Atteinte ostéo-articulaire ; Retentissement psychologique
 ~ Adulte obèse : quels organes souffrent ?
 ~ Obésité de l’adulte : que chercher à l’examen ?
+~ Homme de 130 kg vu pour la première fois : quelles conséquences rechercher ?
 
 @ r61-obes-x-pc1
 = Obésité de l’enfant : vrai ou faux ? ⇒ Vrai
@@ -500,6 +505,7 @@ x Un régime strict est prescrit ⇄ Un régime strict est déconseillé
 ~ L’obésité du ventre : que sais-tu ?
 ~ Obésité du tronc : vrai ou faux ?
 + Elle augmente le risque de diabète ⇄ Elle diminue le risque de diabète
+~ Obésité centrale au mètre ruban : quelles affirmations sont exactes ?
 
 @ r61-obes-z-et1
 = Excès pondéral de l’adulte : vrai ou faux ? ⇒ Vrai
@@ -1504,6 +1510,7 @@ x Les œdèmes apparaissent avant toute prise de poids ⇄ Le poids augmente ava
 ~ Rein sain mais mal irrigué : quelle fraction de sodium excrétée ?
 ~ IRA prérénale : que vaut la FENa ?
 - > 20 % / Exactement 4 %
+~ Créatinine qui monte après une gastro-entérite : quelle fraction de sodium excrétée ?
 
 @ r61-crea-e-obs1
 = Toute insuffisance rénale : diagnostic à éliminer d’abord ? ⇒ Obstacle
@@ -3269,6 +3276,7 @@ x Un anticoagulant suffit à expliquer une hématurie ⇄ Sous anticoagulant, on
 ~ Protéines à la bandelette : que demander au laboratoire ?
 ~ Bandelette à deux croix de protéines : comment chiffrer ?
 - Clairance de l’inuline / Protidémie
+~ Bandelette à une croix d’albumine : quel dosage sur le même flacon ?
 
 @ r61-irc-l-her1
 = Néphropathie héréditaire et signe associé : appariez. ⇒ Appariement
@@ -3339,6 +3347,7 @@ x Un anticoagulant suffit à expliquer une hématurie ⇄ Sous anticoagulant, on
 ~ Rein qui se dégrade et vessie qui se vide mal : quelle cause ?
 ~ Insuffisance rénale avec gros résidu vésical : où est le problème ?
 - Syndrome hépatorénal / Glomérulonéphrite
+~ Prostatique, créatinine qui grimpe, vessie jamais vide : quel mécanisme ?
 
 @ r61-irc-ov3-pkd1
 = MRC, gros reins bosselés, {père dialysé|mère dialysée} : cause ? ⇒ Polykystose rénale
@@ -3515,6 +3524,7 @@ x Il faut manger beaucoup de sel ⇄ Le sel est limité à environ 6 g par jour
 = MRC : arguments pour une origine obstructive ? ⇒ Résidu post-mictionnel ; Antécédent de lithiase ; Chirurgie pelvienne ; Dilatation des cavités
 ~ Insuffisance rénale chronique : quels éléments font chercher un obstacle ?
 ~ MRC : que retrouver pour parler de cause obstructive ?
+~ Reins qui s’altèrent en silence : quels indices accusent les voies urinaires ?
 
 @ r61-irc-v2-aggrav
 = MRC stade 3, gastro-entérite, créatinine qui double. Cause probable ? ⇒ Déshydratation extracellulaire
@@ -3685,12 +3695,14 @@ x Il faut manger beaucoup de sel ⇄ Le sel est limité à environ 6 g par jour
 ~ Vessie toujours pleine qui déborde : quel nom porte ce phénomène ?
 ~ Rétention chronique : qu’est-ce qui trompe sur la quantité d’urine ?
 - Brûlure mictionnelle / Dysurie d’effort / Pneumaturie
+~ « J’urine tout le temps, docteur », globe palpable : quel phénomène ?
 
 @ r61-v70-264-03
 = MRC obstructive de la femme : quelle cause gynécologique chercher ? ⇒ Cancer du col
 ~ Hydronéphrose bilatérale chez une femme : quelle tumeur pelvienne évoquer ?
 ~ Quel cancer féminin comprime souvent les deux uretères ?
 - Cancer de la vulve / Polype endocervical / Endométrite
+~ Métrorragies et créatinine à 400 : quelle tumeur coince les uretères ?
 
 @ r61-v70-264-04
 = MRC : classe à arrêter temporairement en cas de déshydratation ? ⇒ IEC ou ARA2
@@ -4103,6 +4115,7 @@ x Le sel protège des calculs ⇄ Trop de sel favorise les calculs
 ~ Prévention des récidives de calcul : quel volume d’urines par jour ?
 ~ Lithiase : combien uriner par 24 heures ?
 - 750 mL / 8 litres / 250 mL
+~ Troisième colique néphrétique : quel objectif quotidien d’urines fixer ?
 
 @ r61-v70-265-01
 = Colique néphrétique fébrile : quel examen d’imagerie en urgence ? ⇒ Scanner sans injection
@@ -4470,6 +4483,7 @@ x Le sel protège des calculs ⇄ Trop de sel favorise les calculs
 = Quelles causes d’hypoventilation alvéolaire donnent une acidose respiratoire ? ⇒ BPCO décompensée ; Surdosage en opioïdes ; Myasthénie en crise
 ~ Le patient ne ventile plus assez : quelles maladies en cause ?
 ~ CO₂ qui monte et pH qui baisse : quelles causes ?
+~ PaCO₂ à 70, pH à 7,24 : quelles causes possibles ?
 
 @ r61-ab-ph-normal
 = Limite inférieure du pH artériel normal ? ⇒ 7,38
@@ -5690,12 +5704,14 @@ x L’ECG est inutile ⇄ L’ECG est fait même sans symptôme
 ~ Kaliémie qui monte : quelle onde s’efface après les T pointues ?
 ~ Quelle modification auriculaire suit les ondes T amples ?
 - Onde delta / Sus-décalage localisé / Inversion du QRS
+~ Potassium à 7 : que devient l’onde des oreillettes sur le tracé ?
 
 @ r61-v70-267-05
 = Hyperkaliémie : où les ondes T pointues se voient-elles le mieux ? ⇒ Dérivations précordiales
 ~ Sur quelles électrodes chercher les ondes T en tente ?
 ~ T symétriques à base étroite : dans quel groupe de dérivations ?
 - Dérivation D1 seule / Dérivations postérieures / aVL seule
+~ Kaliémie haute : sur quelle partie du tracé les pics de T sautent-ils aux yeux ?
 
 @ r61-v70-267-06
 = Hyperkaliémie sous chimiothérapie d’un lymphome : quel syndrome ? ⇒ Lyse tumorale
@@ -6313,6 +6329,7 @@ x L’albumine n’a pas d’influence ⇄ L’albumine modifie le calcium total
 = Hypercalcémie avec PTH basse : examens ? ⇒ Électrophorèse et chaînes légères ; Scanner thoraco-abdomino-pelvien ; Enzyme de conversion ; PTHrp
 ~ Calcium haut, PTH écrasée : quelles recherches ?
 ~ Hypercalcémie qui ne vient pas des parathyroïdes : que demander ?
+~ Parathyroïdes freinées, calcémie haute : quel bilan étiologique ?
 
 @ r61-hca-o-bil2
 = Hyperparathyroïdie primaire : but de l’échographie cervicale ? ⇒ Localiser avant chirurgie
@@ -6344,6 +6361,7 @@ x L’albumine n’a pas d’influence ⇄ L’albumine modifie le calcium total
 ~ Calcium à {3,2-3,7} et malade confus : quel examen faire dans la minute ?
 ~ Hypercalcémie grave : quel examen évalue le risque immédiat ?
 - Densitométrie osseuse / Échographie rénale
+~ Hypercalcémie sévère et malaise : quel tracé demander aussitôt ?
 
 @ r61-hca-ov4-hpt1
 = Calcémie à {2,68-2,85} mmol/L, PTH normale, phosphatémie basse : diagnostic ? ⇒ Hyperparathyroïdie primaire probable
@@ -6584,12 +6602,14 @@ x Boire peu est conseillé ⇄ Boire beaucoup est conseillé
 = Hypercalcémie à PTH basse, douleurs osseuses : examens orientant vers un myélome ? ⇒ Électrophorèse des protéines ; Immunofixation ; Chaînes légères libres
 ~ Os douloureux, calcium haut, PTH basse : quels dosages de protéines ?
 ~ Quels examens du sang cherchent un myélome ?
+~ Vertèbre tassée, calcémie à 3, PTH effondrée : quelles analyses cherchent une gammapathie ?
 
 @ r61-hca-y-bi3
 = Hypercalcémie à PTH basse avec altération de l’état général chez un fumeur : examen ? ⇒ Scanner thoraco-abdomino-pelvien
 ~ Fumeur amaigri, calcium haut, PTH basse : quelle imagerie ?
 ~ Hypercalcémie probablement paranéoplasique : quel examen cherche la tumeur ?
 - IRM hypophysaire / Radiographie des mains
+~ Tabac, 8 kg perdus, calcémie à 3,1 : quel examen localise la tumeur ?
 
 @ r61-hca-y-tt1
 = Traitement de l’hypercalcémie sévère : vrai ou faux ? ⇒ Vrai
@@ -6694,6 +6714,7 @@ x La vitamine D est utile ⇄ La vitamine D est arrêtée
 ~ Calciurie effondrée et PTH non freinée : quel diagnostic évite la chirurgie ?
 ~ Quelle cause génétique imite l’hyperparathyroïdie primaire ?
 - Maladie de Paget / Syndrome de Gitelman / Ostéopétrose
+~ Père et fils au calcium un peu haut, calciurie très basse : quel diagnostic ?
 
 @ r61-v70-268-11
 = Hyperparathyroïdie primaire : comment est la phosphatémie ? ⇒ Basse
@@ -8233,6 +8254,7 @@ x L’endoscopie attend une perte de poids ⇄ L’endoscopie se fait devant tou
 ~ Il s’étouffe dès qu’il avale : à quel niveau est le problème ?
 ~ Toux et liquide par le nez en buvant : quel étage ?
 - Intestinale / Cardiale
+~ Il tousse au milieu de chaque gorgée : quelle dysphagie ?
 
 @ r61-dysph-t-ce1
 = Corps étranger œsophagien : vrai ou faux ? ⇒ Évaluer
@@ -9158,6 +9180,7 @@ x La doxylamine est interdite pendant la grossesse ⇄ La doxylamine est possibl
 = Associer chaque tableau à sa cause d’obstruction biliaire ⇒ Appariement
 ~ Jaunisse par obstacle : quel tableau pour quelle cause ?
 ~ Relie chaque ictère obstructif à son origine.
+~ Voies biliaires bouchées : quel récit évoque quel obstacle ?
 
 @ r61-ict-ihc
 = Quels signes cliniques évoquent une insuffisance hépatocellulaire ? ⇒ Angiomes stellaires ; Érythrose palmaire ; Astérixis
@@ -9292,6 +9315,7 @@ x Les selles sont décolorées ⇄ Les selles sont colorées
 = Associer chaque tableau d’ictère à sa cause d’obstruction. ⇒ Appariement
 ~ Calcul ou tumeur : que raconte chaque ictère ?
 ~ Relie chaque histoire de jaunisse à son obstacle.
+~ Avec ou sans douleur, avec ou sans fièvre : quelle cause pour quel ictère ?
 
 @ r61-ict-r3-cho1
 = Ictère du nouveau-né : signes évoquant une cholestase ? ⇒ Selles décolorées ; Urines foncées ; Hépatomégalie
@@ -11703,6 +11727,7 @@ x Le scanner sans injection étudie bien les veines ⇄ Le Doppler étudie bien 
 = Maladie de Crohn : lésions macroscopiques typiques ? ⇒ Ulcérations aphtoïdes ; Aspect pavimenteux ; Intervalles sains
 ~ Crohn : que voit l’endoscopiste ?
 ~ Intestin d’un patient atteint de Crohn : quelles lésions ?
+~ Iléon terminal de Crohn à la coloscopie : quelles images décrire ?
 
 @ r61-mici-r-def1
 = Associer caractéristique et MICI ⇒ Associer
@@ -13372,23 +13397,27 @@ x Elle se ferme seule comme une hernie ombilicale ⇄ Elle ne se ferme pas seule
 ~ Dépistage du col : que fait-on à 25 ans ?
 ~ Premier dépistage du col : quel rythme au départ ?
 - Aucun examen avant 30 ans / Frottis tous les 6 mois
+~ Elle fête ses 25 ans : quel schéma de frottis pour débuter ?
 
 @ r61-kepi-b-col2
 = Cancers avec dépistage organisé en France ? ⇒ Sein ; Côlon-rectum ; Col de l’utérus
 ~ Quels cancers la France dépiste-t-elle de façon organisée ?
 ~ Dépistages organisés : lesquels ?
+~ Courriers de dépistage reçus par la population : pour quels organes ?
 
 @ r61-kepi-b-niv1
 = Prévention primaire : effet attendu ? ⇒ Réduire l’incidence
 ~ Empêcher la maladie d’apparaître : quel effet mesure-t-on ?
 ~ À quoi sert la prévention primaire ?
 - Accélérer le diagnostic / Réduire la létalité
+~ Vaccin HPV, arrêt du tabac : quel objectif chiffré en population ?
 
 @ r61-kepi-b-niv2
 = Test immunologique fécal : niveau de prévention ? ⇒ Secondaire
 ~ Test des selles pour le côlon : quel type de prévention ?
 ~ FIT : à quel niveau de prévention appartient-il ?
 - Primordiale / Individuelle
+~ Sang invisible recherché dans les selles à 55 ans : quel niveau de prévention ?
 
 @ r61-kepi-b-niv3
 = Rééducation après cancer : niveau de prévention ? ⇒ Tertiaire
@@ -13457,6 +13486,7 @@ x Elle se ferme seule comme une hernie ombilicale ⇄ Elle ne se ferme pas seule
 ~ Prévention visant seulement un groupe exposé : comment la nommer ?
 ~ Cibler une tranche de population plus à risque : quel type de prévention ?
 - Primordiale / Quaternaire
+~ Prévention universelle, indiquée, et celle des groupes exposés : quel nom ?
 
 @ r61-kepi-d-prev2
 = Coloscopie chez un apparenté de patient Lynch : type de prévention ? ⇒ Indiquée (ciblée)
@@ -13482,6 +13512,7 @@ x Elle se ferme seule comme une hernie ombilicale ⇄ Elle ne se ferme pas seule
 ~ Femme BRCA1 de 30 ans : quelle image des seins chaque année ?
 ~ Quel examen voit le mieux les seins jeunes et à haut risque ?
 - Radiographie du thorax / Scintigraphie osseuse
+~ Mutation BRCA1 découverte à 31 ans : quelle imagerie annuelle des seins ?
 
 @ r61-kepi-e-cond1
 = Dépistage organisé : condition portant sur l’organisation des soins ? ⇒ Structures de prise en charge disponibles
@@ -13574,6 +13605,7 @@ x Elle se ferme seule comme une hernie ombilicale ⇄ Elle ne se ferme pas seule
 = Type de dépistage et caractéristique : appariez. ⇒ Appariement
 ~ Dépister un cancer : programme national ou choix du médecin ?
 ~ Relie chaque type de dépistage à ce qui le définit.
+~ Lettre d’invitation ou proposition en consultation : quel type de dépistage ?
 
 @ r61-kepi-i3-ccr1
 = Associer chaque situation à son niveau de risque colorectal ⇒ Appariement
@@ -13930,6 +13962,7 @@ x Il touche dix fois plus de femmes que d’hommes ⇄ Il touche un peu plus d�
 ~ Combien de cancers font l’objet d’une invitation nationale ?
 ~ Sein et côlon : combien de programmes nationaux avec eux ?
 - 6 / 5 / 8
+~ Programmes nationaux de dépistage des cancers : quel nombre en France ?
 
 @ r61-v70-290-06
 = Test immunologique colorectal : quelle fréquence ? ⇒ Tous les 2 ans
@@ -15114,6 +15147,7 @@ x Un bilan sanguin normal élimine un cancer ⇄ Un bilan sanguin normal n’él
 = Morphine en cancérologie : mesures associées dès l’initiation ? ⇒ Laxatif ; Antiémétique les premiers jours si besoin
 ~ On débute la morphine : que prescrire en plus ?
 ~ Constipation et nausées sous morphine : comment les prévenir ?
+~ Morphine débutée ce soir : quelles prescriptions l’accompagnent ?
 
 @ r61-canc-g-pps1
 = Programme personnalisé de soins : vrai ou faux ? ⇒ Issu de la proposition de la RCP
@@ -15225,12 +15259,14 @@ x Un bilan sanguin normal élimine un cancer ⇄ Un bilan sanguin normal n’él
 = Associe chaque score OMS/ECOG à l’état du patient. ⇒ 0 : normal ; 3 : soins limités ; 4 : alité
 ~ Score OMS : quel chiffre pour quel état ?
 ~ Relie chaque PS à la vie du patient.
+~ De l’activité complète à l’alitement : quel score OMS pour quel patient ?
 
 @ r61-canc-u-ps2
 = Cancer, performance status OMS à 4 : conséquence habituelle ? ⇒ Chimiothérapie contre-indiquée
 ~ Cancer et patient confiné au lit toute la journée : que devient la chimiothérapie ?
 ~ PS 4 : quelle conséquence pour le traitement ?
 - Radiothérapie curative d’office / Greffe de moelle programmée
+~ Grabataire, cancer évolué : que dire des cytotoxiques ?
 
 @ r61-canc-v-compr
 = Cancer du sein, rachialgie et déficit des membres inférieurs : première mesure ? ⇒ Corticothérapie à forte dose
@@ -15243,6 +15279,7 @@ x Un bilan sanguin normal élimine un cancer ⇄ Un bilan sanguin normal n’él
 ~ Morphine LP {60 mg matin et soir|120 mg par jour} : quelle interdose ?
 ~ Accès de douleur sous 120 mg de morphine par jour : combien donner ?
 - 60 à 80 mg / 0,5 mg
+~ Pic douloureux entre deux prises de morphine LP, 120 mg par jour : quelle dose rapide ?
 
 @ r61-canc-w-annonce
 = Dispositif d’annonce : temps assuré par l’infirmière ? ⇒ Temps d’accompagnement soignant
@@ -17300,6 +17337,7 @@ x Il fait mal dès le début ⇄ Il est longtemps silencieux
 ~ Quel état nutritionnel augmente le risque de cancer du corps utérin ?
 ~ Saignement après la ménopause : quel terrain favorise un cancer ?
 - Dénutrition / Hypotension / Anémie
+~ Tissu adipeux qui fabrique des œstrogènes : quel facteur de cancer endométrial ?
 
 @ r61-v70-300-07
 = Femme ménopausée : à partir de quelle épaisseur d’endomètre biopsier ? ⇒ Plus de 4 mm
@@ -17312,6 +17350,7 @@ x Il fait mal dès le début ⇄ Il est longtemps silencieux
 ~ Contraception prise pendant dix ans : laquelle protège l’utérus du cancer ?
 ~ Quel contraceptif oral diminue durablement ce risque utérin ?
 - Méthode Ogino / Cape cervicale / Spermicide seul
+~ Endomètre au repos pendant des années : quelle contraception abaisse le risque de cancer ?
 
 @ r61-v70-300-09
 = Biopsie d’endomètre en consultation : avec quel instrument ? ⇒ Pipelle de Cormier
@@ -18856,6 +18895,7 @@ x B27 est l’allèle lié ⇄ DQ2 est l’allèle le plus lié
 ~ Selles juste après le repas : vrai ou faux ?
 x Le volume dépasse 2 litres ⇄ Les selles sont petites et fréquentes
 x Un cancer colique en est la cause type ⇄ Un carcinoïde peut en être la cause
+~ Diarrhée motrice : quelles affirmations sont exactes ?
 
 @ r61-hemr-i-pho3
 = Hémorroïdes externes : vrai ou faux ? ⇒ Vrai/Faux
@@ -18863,6 +18903,7 @@ x Un cancer colique en est la cause type ⇄ Un carcinoïde peut en être la cau
 ~ Plexus hémorroïdaire inférieur : vrai ou faux ?
 x Elles se lient à l’élastique ⇄ Elles relèvent d’une incision si thrombose
 x Elles saignent souvent ⇄ Leur thrombose est douloureuse
+~ Hémorroïdes du bord de l’anus : quelles affirmations sont exactes ?
 
 @ r61-cnst-r2-sii1
 = Constipation de l’adulte : vrai ou faux ? ⇒ Vrai/Faux
@@ -20010,6 +20051,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Sans quel agent n’y a-t-il pas de cancer du col ?
 ~ Qu’est-ce qui cause le cancer du col utérin ?
 - Infection à Chlamydia / Carence en folates / Multiparité seule
+~ Lésions précancéreuses du col : quelle condition est nécessaire à leur évolution ?
 
 @ r61-colu-w2-irm1
 = Cancer du col : examen clé du bilan locorégional ? ⇒ IRM pelvienne
@@ -20279,6 +20321,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Alcool : quelle proportion des cancers français ?
 ~ Combien de cancers sur cent sont dus à l’alcool en France ?
 - Environ 15 % / Environ 30 % / Environ 0,1 %
+~ Verre de vin quotidien : quelle part des cancers français l’alcool explique-t-il ?
 
 @ r61-asci-c-dem4
 = Ascite d’apparition brutale, foie douloureux : diagnostic à chercher au Doppler ? ⇒ Syndrome de Budd-Chiari
@@ -20410,6 +20453,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Photo : boule bleutée au bord de l’anus. Que voit-on ?
 ~ Marge anale bleue et tendue : quel diagnostic ?
 - Mélanome anal / Marisque / Fistule
+~ Douleur anale brutale, petite bille violacée sous la peau : quel diagnostic ?
 
 @ r61-diar-ov1-gev
 = Nourrisson, diarrhée aqueuse et vomissements en hiver, sans sang ni forte fièvre ? ⇒ Gastro-entérite virale
@@ -22117,6 +22161,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Cancer du col en France : vrai ou faux ? ⇒ Environ 3 000 cas et 1 100 décès par an, pic vers 50 ans, incidence en baisse
 ~ Col de l’utérus : chiffres français du cancer. Vrai ou faux ?
 ~ Fréquence et mortalité du cancer du col : vrai ou faux ?
+~ Chiffres français du cancer du col utérin : quelles affirmations sont exactes ?
 
 @ edn-261-corticoides
 = Traitement d’un syndrome néphrotique idiopathique de l’enfant : vrai ou faux ? ⇒ Corticothérapie orale sans biopsie
@@ -22208,6 +22253,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Vrai ou faux sur les lésions des MICI ? ⇒ Granulome épithélioïde : Crohn
 ~ Crohn ou RCH, les lésions à la biopsie : vrai ou faux ?
 ~ Lésions intestinales des MICI : vrai ou faux ?
+~ Côlon et grêle inflammés : quelles affirmations sur les lésions sont exactes ?
 
 @ lot-284-03
 = Épidémiologie du syndrome de l’intestin irritable : vrai ou faux ? ⇒ Prévalence ≈ 5 % selon Rome IV
@@ -22721,6 +22767,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Associe chaque gastrite à sa caractéristique. ⇒ H. pylori : antrale ; auto-immune : fundique ; chimique : AINS ; granulomateuse : Crohn
 ~ Gastrites : quel trait pour chacune ?
 ~ Relie chaque type de gastrite à sa particularité.
+~ Muqueuse gastrique enflammée : quelle particularité pour quelle gastrite ?
 
 @ r61-oedm-generalise
 = Associe chaque cause d’œdèmes généralisés à son mécanisme principal. ⇒ Insuffisance cardiaque : baisse du débit, système rénine-angiotensine ; néphrotique : hypoalbuminémie et rétention ; cirrhose : vasodilatation splanchnique
@@ -23595,6 +23642,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 = Cancers attribuables en France : classez du plus au moins fréquent. ⇒ Ordre
 ~ Cancers évitables : quel facteur en cause le plus, puis lesquels ?
 ~ Range ces facteurs par part de cancers attribuables.
+~ Quatre causes évitables de cancer : dans quel ordre décroissant pèsent-elles ?
 
 @ edn-260-lavage
 = Classe la prise en charge d’une hématurie caillotante avec rétention. ⇒ Sonde double courant, décaillotage, lavage continu, éclaircissement, bilan étiologique
@@ -26291,6 +26339,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Combien uriner chaque jour pour diluer les cristaux ?
 ~ Couvreur travaillant en plein soleil, troisième calcul : quel objectif d’urines ?
 - 0,5 litre / 1 litre / 8 litres
+~ Bouteille graduée confiée à un lithiasique : quel volume uriné attend-on par jour ?
 
 @ r61-v71-265-04
 = Colique néphrétique en cours : faut-il forcer les boissons ? ⇒ Non, boire selon la soif
@@ -28669,6 +28718,7 @@ x La durée est de 5 jours ⇄ La durée est de 3 à 6 semaines
 ~ Jusqu’à quand attendre avant d’opérer un nombril saillant ?
 ~ Grand-mère inquiète, pièce scotchée sur le nombril : quelle évolution annoncer ?
 - Opération à 3 mois / Aggravation à la marche / Fistule digestive
+~ Hernie ombilicale d’un nourrisson : quelle évolution naturelle ?
 
 @ r61-v71-289-05
 = Lichtenstein ou cœlioscopie de l’aine : quel matériel renforce la paroi ? ⇒ Filet synthétique

@@ -722,12 +722,14 @@ x Le délire est bien organisé ⇄ Le délire est mal organisé
 = Attaque de panique : diagnostics non psychiatriques à éliminer ? ⇒ Hyperthyroïdie ; Crise d’asthme ; Crise focale ; Hypoglycémie
 ~ Crise d’angoisse : quelles maladies du corps lui ressemblent ?
 ~ Palpitations et peur de mourir : que faut-il exclure ?
+~ Peur soudaine, tremblements, cœur qui bat : quelles causes organiques écarter ?
 
 @ r61-panq-u-ddx2
 = Anxiété intense déclenchée par la crainte de contamination, lavages répétés : diagnostic ? ⇒ Trouble obsessionnel compulsif
 ~ Il se lave les mains cent fois par peur des microbes : quel diagnostic ?
 ~ Idée qui obsède, geste qui soulage : quel trouble ?
 - Phobie sociale / Trouble délirant
+~ Il revérifie le gaz trente fois malgré lui : quel diagnostic ?
 
 @ r61-panq-v-aigu
 = Attaque de panique, bilan somatique rassurant. Première mesure ? ⇒ Réassurance et respiration lente
@@ -791,6 +793,7 @@ x Le délire est bien organisé ⇄ Le délire est mal organisé
 ~ Paniques avec poussées tensionnelles : quelle tumeur surrénalienne ?
 ~ Quelle tumeur sécrétante mime une attaque de panique ?
 - Corticosurrénalome / Craniopharyngiome / Séminome
+~ Triade céphalées, sueurs, palpitations par accès : quelle tumeur ?
 
 @ r61-v70-352-03
 = Panique : pourquoi des fourmillements des mains ? ⇒ Hypocapnie
@@ -3118,6 +3121,7 @@ x Une hématémèse vient du côlon ⇄ Une hématémèse vient d’au-dessus du
 ~ Quel légume colore les selles en rouge ?
 ~ Selles rouges un lendemain de repas, hémoglobine stable : quel aliment ?
 - Banane / Réglisse / Fromage
+~ Faux saignement digestif après une salade : quel légume accuser ?
 
 @ r61-v70-355-15
 = Rectorragie huit jours après une polypectomie : quelle cause ? ⇒ Chute d’escarre
@@ -3154,6 +3158,7 @@ x Une hématémèse vient du côlon ⇄ Une hématémèse vient d’au-dessus du
 ~ Quel agent noircit le sang vomi ?
 ~ Vomit un liquide noir granuleux, n’a rien mangé de sombre : quel agent a agi ?
 - Suc pancréatique / Bismuth / Salive
+~ Sang digéré, noir et granuleux : quelle substance l’a transformé ?
 
 @ r61-v70-355-21
 = Hémorragie digestive : quel rapport sanguin oriente vers le haut ? ⇒ Urée sur créatinine
@@ -3358,6 +3363,7 @@ x Une réévaluation est prévue à un mois ⇄ Une réévaluation est prévue �
 ~ Douleur depuis 6 h et CRP normale : quand pourra-t-on s’y fier ?
 ~ À partir de quand un bilan normal rend-il une appendicite improbable ?
 - Après 3 heures / Après 10 jours
+~ Fosse iliaque douloureuse, CRP et leucocytes normaux : quand ce bilan devient-il rassurant ?
 
 @ r61-app-e-pelv1
 = Appendicite pelvienne : signe d’examen évocateur ? ⇒ Toucher rectal douloureux
@@ -3915,6 +3921,7 @@ x Le patient a très faim ⇄ Le patient n’a pas faim
 ~ Douleur abdominale depuis 6 heures : quel paramètre est déjà anormal ?
 ~ Quelle anomalie biologique précède la CRP dans l’appendicite ?
 - Fibrinogène / Lipase / Ferritine
+~ Appendicite débutante, CRP encore basse : quel paramètre sanguin a déjà bougé ?
 
 @ r61-v70-356-18
 = Échographie sans appendice visible : que conclure ? ⇒ Examen non contributif
@@ -4535,6 +4542,7 @@ x Le ventre respire normalement ⇄ Le ventre ne suit plus la respiration
 ~ Ventre chirurgical et créatinine à 180 : quelle interprétation ?
 ~ Quelle signification a l’IRA au cours d’une péritonite ?
 - Hépatite / Déficit en fer
+~ Péritonite, diurèse en baisse : que signifie cette atteinte du rein ?
 
 @ r61-v70-357-09
 = Quelle perforation donne la péritonite la plus septique ? ⇒ Côlon
@@ -5441,6 +5449,7 @@ x On balaye la bouche au doigt à l’aveugle ⇄ On ne retire que ce qu’on vo
 ~ Douleur d’un côté, souffle court, thorax sonore : quelle cause ?
 ~ Grand jeune mince, douleur du thorax en respirant, poumon muet : quel diagnostic ?
 - Embolie pulmonaire / Pneumonie lobaire
+~ Hémithorax sonore et silencieux, douleur vive au repos : quelle cause ?
 
 @ r61-dra-q2-enf1
 = Signes de lutte respiratoire du nourrisson ? ⇒ Tirage intercostal ; Entonnoir xiphoïdien ; Battement des ailes du nez ; Balancement thoraco-abdominal
@@ -5452,6 +5461,7 @@ x On balaye la bouche au doigt à l’aveugle ⇄ On ne retire que ce qu’on vo
 = Insuffisance respiratoire aiguë : examens de première intention ? ⇒ Gaz du sang ; Radiographie thoracique ; ECG ; Ionogramme et NFS
 ~ Détresse respiratoire : quels examens tout de suite ?
 ~ Il étouffe : que demander avec les premiers gestes ?
+~ SpO₂ à 82 %, tirage : quels examens lancer pendant l’oxygénation ?
 
 @ r61-dra-r-ori1
 = Associer élément clinique et orientation ⇒ Associer
@@ -5541,6 +5551,7 @@ x Un BNP bas confirme l’OAP ⇄ Un BNP bas écarte presque l’OAP
 ~ Un adulte s’étouffe devant toi : que faire ?
 ~ Corps étranger des voies aériennes : tri du vrai et du faux.
 x Une femme enceinte reçoit des compressions abdominales ⇄ Une femme enceinte reçoit des compressions thoraciques
+~ Bouchée de travers, plus un mot : quelles affirmations sur les gestes sont exactes ?
 
 @ r61-dra-v-def-vf
 = Détresse et insuffisance respiratoire aiguë : vrai ou faux ? ⇒ IRA = gazométrique ; détresse = clinique
@@ -5652,12 +5663,14 @@ x L’âge typique est 10 ans ⇄ L’âge typique est de 1 à 3 ans
 ~ Heimlich sans effet, il perd connaissance : que faire ?
 ~ L’adulte étouffé tombe inanimé : quel geste après l’appel au 15 ?
 - Heimlich couché pendant 5 minutes / Trachéotomie par le témoin
+~ Étouffement au restaurant, la victime s’écroule : que commencer ?
 
 @ r61-dra-w-heimlich-vf
 = Adulte qui s’étouffe avec un aliment : vrai ou faux ? ⇒ Toux inefficace : claques puis compressions
 ~ Fausse route à table : que faire ?
 ~ Morceau de viande coincé dans la gorge : tri du vrai et du faux.
 + Les secours sont alertés si l’obstruction persiste ⇄ Les secours sont alertés le lendemain
+~ Convive qui porte les mains à son cou : quelles affirmations sont exactes ?
 
 @ r61-dra-w-laryngite
 = Laryngite sous-glottique avec tirage : traitement de première intention ? ⇒ Corticoïde oral
@@ -5812,6 +5825,7 @@ x L’âge typique est 10 ans ⇄ L’âge typique est de 1 à 3 ans
 ~ BNP à 40 devant une détresse respiratoire : quel seuil d’exclusion a-t-on ?
 ~ Quel taux de BNP écarte un œdème cardiogénique ?
 - < 5 000 ng/L / < 800 ng/L / < 600 ng/L
+~ Essoufflé, cœur ou poumon ? Sous quel BNP innocenter le cœur ?
 
 @ r61-v70-359-12
 = OAP ou SDRA : quel signe radiographique manque dans le SDRA ? ⇒ Cardiomégalie
@@ -6990,6 +7004,7 @@ x Une radio normale l’exclut ⇄ La radio est souvent normale
 ~ Bourse séreuse infectée : que faire ?
 ~ Hygroma infecté : tri du vrai et du faux.
 + Le staphylocoque doré est le germe habituel ⇄ Le pneumocoque est le germe habituel
+~ Coude chaud, bourse pleine de pus : quelles affirmations sur la conduite sont exactes ?
 
 @ r61-pa-y-bu2
 = Bursite septique : germes par fréquence décroissante ? ⇒ Staphylococcus aureus
@@ -7037,6 +7052,7 @@ x Le patient dort bien ⇄ La douleur empêche de dormir
 ~ Coude rouge et gonflé en arrière : quelle mobilité écarte une arthrite ?
 ~ Quel geste passif indolore plaide pour une atteinte de la bourse ?
 - Flexion du poignet seule / Rotation du genou / Hyperabduction
+~ Tuméfaction olécrânienne rouge : quel mouvement indolore innocente l’articulation ?
 
 @ r61-v70-361-02
 = Épicondylite latérale : quel mouvement contrarié fait mal ? ⇒ Extension du poignet
@@ -7598,6 +7614,7 @@ x On traite sans reprendre au bloc ⇄ Une reprise au bloc est en général néc
 ~ Pouteau-Colles : comment est-il tombé ?
 ~ Dos de fourchette : quelle chute donne cette fracture ?
 - Chute sur le coude / Écrasement du pouce
+~ Verglas, main tendue vers l’avant, poignet déformé : quel mécanisme ?
 
 @ r61-frac-b3-dep1
 = Fracture du radius distal et déplacement : appariez. ⇒ Appariement
@@ -8125,6 +8142,7 @@ x Elle se surveille sans radiographie ⇄ Elle peut se déplacer sous plâtre
 = Fracture de cheville : complications à surveiller ? ⇒ Déplacement secondaire sous plâtre ; Arthrose post-traumatique ; Épiphysiodèse chez l’enfant
 ~ Cheville cassée : que peut-il arriver ensuite ?
 ~ Fracture de cheville : quelles suites surveiller ?
+~ Malléoles cassées, réduites puis immobilisées : quelles évolutions craindre ?
 
 @ r61-frenf-t3-ine1
 = Fracture de cheville de l’enfant touchant le cartilage de croissance : séquelle à surveiller ? ⇒ Inégalité de longueur des membres
@@ -8230,6 +8248,7 @@ x Un enfant de 3 mois se casse le fémur en roulant ⇄ Un bébé qui ne marche 
 = Fracture de membre chez l’enfant : mesures initiales ? ⇒ Retrait des bagues ; Mise à jeun si geste prévu ; Recherche de complications vasculonerveuses ; Vérification des vaccinations
 ~ Bras cassé d’un enfant : que faire à l’arrivée ?
 ~ Fracture d’enfant : quelles précautions avant le plâtre ?
+~ Enfant tombé du portique, avant-bras gonflé : quels réflexes avant de réduire ?
 
 @ r61-frenf-y-pc2
 = Douleur de fracture chez l’enfant : antalgiques par intensité croissante ? ⇒ Paracétamol et ibuprofène
@@ -9053,17 +9072,20 @@ x On attend la sérologie à 3 mois pour agir ⇄ On agit dans les 48 à 72 heur
 ~ Anti-HBs autrefois à 150, aujourd’hui à 5 UI/L : est-on encore à l’abri ?
 ~ Ancien répondeur dont les anticorps ont baissé : quel statut ?
 - En phase d’incubation / Exclu des soins
+~ Infirmier vacciné en 2005, anti-HBs à 180 puis à 4 : que penser de son immunité ?
 
 @ r61-aes-z-so1
 = Personne source d’un AES : associez le virus au test à demander. ⇒ VIH : test rapide ou ELISA combiné
 ~ Patient source : quel test pour quel virus ?
 ~ Relie chaque virus au dosage à demander.
+~ Piqûre d’aiguille : quel test demander chez le patient source pour chaque virus ?
 
 @ r61-aes-z-so2
 = AES à risque VIH : délai idéal pour débuter le traitement post-exposition ? ⇒ Dans les 4 heures
 ~ Traitement préventif du VIH après piqûre : quand commencer au mieux ?
 ~ TPE : dans combien d’heures viser la première prise ?
 - Dans les 5 jours / Dans les 2 semaines
+~ Piqûre ce matin, source séropositive : quelle échéance idéale pour le premier comprimé ?
 
 @ r61-aes-z2-fdr1
 = Associer chaque virus à son risque après piqûre percutanée. ⇒ Appariement
@@ -9101,6 +9123,7 @@ x On attend la sérologie à 3 mois pour agir ⇄ On agit dans les 48 à 72 heur
 ~ Aiguille d’un patient séropositif bien contrôlé : quelle prophylaxie ?
 ~ Quelle conduite antirétrovirale si la source est indétectable ?
 - Monothérapie d’un mois / Immunoglobulines / Trithérapie de trois mois
+~ Charge virale indétectable chez le patient source : quels antirétroviraux pour la victime ?
 
 @ r61-v70-366-06
 = Soignant non vacciné piqué, patient AgHBs positif : que faire ? ⇒ Vaccin et immunoglobulines
@@ -11528,18 +11551,21 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quel prélèvement oriente devant une tuméfaction chaude du coude ?
 ~ Plombier, genou rouge, éraflure, 38,3 °C : quel geste fait le diagnostic ?
 - Biopsie synoviale / Arthroscopie / Écouvillon cutané
+~ Boule chaude devant la rotule : quel geste départage goutte, choc et infection ?
 
 @ r61-v71-361-05
 = Quelle bourse séreuse s’enflamme à force de s’agenouiller ? ⇒ Prérotulienne
 ~ Où siège l’hygroma des religieuses et des poseurs de parquet ?
 ~ Femme de ménage, boule molle devant le genou, flexion libre : quelle bourse ?
 - Rétrocalcanéenne / Poplitée / Iliopectinée
+~ Carreleur, tuméfaction indolore en avant du genou : quelle bourse ?
 
 @ r61-v71-361-06
 = Quelle association couvre staphylocoque, pasteurelle et anaérobies ? ⇒ Amoxicilline-acide clavulanique
 ~ Quel antibiotique en premier après une morsure de chat ?
 ~ Main griffée et mordue, douleur vive en six heures : quel antibiotique oral ?
 - Céfixime / Fosfomycine / Linézolide
+~ Morsure de chien à la main ce matin : quel antibiotique prescrire en prévention ?
 
 @ r61-v71-355-12
 = Quelle urgence du nourrisson se réduit par lavement à l’air ? ⇒ Invagination intestinale aiguë
@@ -11571,6 +11597,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Que redouter quand un côté du thorax ne bouge plus et sonne creux ?
 ~ Asthme grave ventilé, SpO2 qui s’effondre, un côté muet : quelle cause ?
 - Atélectasie / Hémothorax / Fibrose
+~ Pressions de ventilation qui montent, thorax asymétrique : quel accident ?
 
 @ r61-v71-361-07
 = Quelle maladie soigne-t-on par renforcement excentrique ? ⇒ Tendinopathie
@@ -11591,6 +11618,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quel dosage chute quand une infection bactérienne guérit ?
 ~ Péritonite opérée, quatrième jour, apyrexie : quel marqueur autorise à raccourcir ?
 - Troponine / Lipase / Complément
+~ Courbe biologique affichée chaque matin en réanimation : quel marqueur guide l’arrêt antibiotique ?
 
 @ r61-v71-357-24
 = À quoi sert un antibiogramme ? ⇒ Adapter l’antibiotique
@@ -12235,6 +12263,7 @@ x La perforation donne une primaire ⇄ La perforation donne une secondaire
 ~ Quel index de face compare la hauteur des deux os de l’avant-bras ?
 ~ Fracture de Pouteau-Colles, radius plus court de 5 mm : quel index est modifié ?
 - Index de Pearl / Index glycémique / Index de Pourcelot
+~ Poignet cassé, styloïdes au même niveau : quel index a changé ?
 
 @ r61-v71-366-01
 = Soignant non immunisé, aiguille creuse : quel virus se transmet le plus facilement ? ⇒ Virus de l’hépatite B
