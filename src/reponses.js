@@ -97,6 +97,7 @@ function prepareChoices(host, options, single, finish) {
   const total = options.filter((option) => option.correct).length;
   let found = 0;
   let over = false;
+  let missed = null;
   const cards = shuffledCopy(options).map((option) => {
     const button = document.createElement('button');
     button.type = 'button';
@@ -129,6 +130,8 @@ function prepareChoices(host, options, single, finish) {
     } else {
       button.dataset.state = 'wrong';
       juice(button, 'wrong');
+      // Ce qui a trompé le joueur : la correction l’explique (lessonFor, game.js).
+      missed = { label: option.label, pair: option.pair, words: option.label };
       reveal();
       finish(single ? 0 : found / total);
     }
@@ -139,6 +142,7 @@ function prepareChoices(host, options, single, finish) {
     live: true,
     focus: cards[0].button,
     check: null,
+    missed: () => missed,
     // Temps écoulé ou question passée : les bonnes réponses non trouvées
     // apparaissent en pointillé, comme après une erreur.
     reveal: () => over || reveal(),
@@ -156,9 +160,17 @@ function prepareChoices(host, options, single, finish) {
 function prepareTrueFalse(host, source, finish) {
   // Une affirmation peut avoir sa version de vérité opposée : chacune est tirée
   // au sort à chaque passage, si bien que le nombre de vrais varie aussi.
-  const statements = source.map(([text, truth, inverse]) =>
-    inverse && Math.random() < 0.5 ? [inverse, !truth] : [text, truth],
-  );
+  // « fact » est la version juste, montrée à côté de l’erreur : l’affirmation
+  // elle-même, sa version opposée, ou celle que fournit une autre forme (formes.js).
+  const statements = source.map(([text, truth, inverse, fact]) => {
+    const flipped = inverse && Math.random() < 0.5;
+    return {
+      text: flipped ? inverse : text,
+      truth: flipped ? !truth : truth,
+      fact: truth ? text : (inverse ?? fact ?? null),
+      source: text,
+    };
+  });
   const box = document.createElement('div');
   box.className = 'truefalse';
   const statement = document.createElement('p');
@@ -189,7 +201,7 @@ function prepareTrueFalse(host, source, finish) {
   box.tabIndex = -1;
   box.append(trail, statement, row);
   function show() {
-    statement.textContent = statements[order[index]][0];
+    statement.textContent = statements[order[index]].text;
     pips.forEach((pip, i) => (pip.dataset.current = String(i === index)));
     setProgress(index + 1 + ' / ' + order.length);
   }
@@ -199,18 +211,41 @@ function prepareTrueFalse(host, source, finish) {
       button.blur();
     }
   }
+  // Correction en place : le verdict, la version juste si l’affirmation était
+  // fausse, puis ce qu’enseignaient les affirmations pas encore vues.
+  let missed = null;
+  function correct(state) {
+    const current = statements[order[index]];
+    buttons.forEach((button) => (button.disabled = true));
+    row.hidden = true;
+    statement.textContent = (current.truth ? 'Vrai · ' : 'Faux · ') + current.text;
+    statement.dataset.state = state;
+    statement.dataset.truth = String(current.truth);
+    const fact = current.truth ? null : current.fact;
+    if (fact) statement.after(dashboardNode('p', fact, 'tf-fact'));
+    const rest = order.slice(index + 1).map((i) => statements[i]);
+    if (rest.length && rest.every((other) => source.some(([text, , inverse]) => text === other.source && inverse))) {
+      const list = dashboardNode('ul', undefined, 'tf-rest');
+      list.append(...rest.map((other) => dashboardNode('li', other.fact)));
+      box.append(dashboardNode('small', 'À savoir aussi', 'tf-rest-title'), list);
+    }
+    missed = {
+      label: current.truth ? null : current.text,
+      fact: current.fact,
+      source: current.source,
+      words: current.text + ' ' + (current.fact ?? ''),
+    };
+  }
   function answer(value) {
     if (over) return;
-    const [, truth] = statements[order[index]];
+    const { truth } = statements[order[index]];
     const ok = value === truth;
     pips[index].dataset.state = ok ? 'right' : 'wrong';
     pips[index].textContent = truth ? 'V' : 'F';
     juice(ok ? buttons[value ? 0 : 1] : statement, ok ? 'tf-right' : 'wrong', index, order.length);
     if (!ok) {
       over = true;
-      buttons.forEach((button) => (button.disabled = true));
-      statement.textContent = (truth ? 'Vrai · ' : 'Faux · ') + statements[order[index]][0];
-      statement.dataset.state = 'wrong';
+      correct('wrong');
       finish(index / order.length);
       return;
     }
@@ -244,23 +279,22 @@ function prepareTrueFalse(host, source, finish) {
     live: true,
     focus: box,
     check: null,
+    missed: () => missed,
     // Temps écoulé ou rafale passée : l’affirmation en cours est corrigée et
     // les boutons se figent, comme après une erreur.
     reveal() {
       if (over) return;
       over = true;
-      const [text, truth] = statements[order[index]];
-      buttons.forEach((button) => (button.disabled = true));
+      const { truth } = statements[order[index]];
       settleButtons();
       statement.classList.remove('tf-out');
-      statement.textContent = (truth ? 'Vrai · ' : 'Faux · ') + text;
-      statement.dataset.state = 'missed';
+      correct('missed');
       pips[index].dataset.state = 'missed';
       pips[index].textContent = truth ? 'V' : 'F';
     },
     fill: (progress) => {
       const target = Math.ceil(order.length * progress);
-      while (!over && index < target) answer(statements[order[index]][1]);
+      while (!over && index < target) answer(statements[order[index]].truth);
     },
   };
 }

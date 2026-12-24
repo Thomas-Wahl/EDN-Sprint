@@ -34,6 +34,17 @@
 const variantsOf = (card) => (typeof ednVariantes === 'undefined' ? undefined : ednVariantes[card.id]);
 const randomInt = (low, high) => low + Math.floor(Math.random() * (high - low + 1));
 const sample = (list, size) => shuffled(list).slice(0, Math.max(0, size));
+// Comme sample, en gardant d’abord l’élément qui a trompé le joueur la dernière
+// fois (champ « rate » de la réponse) : l’erreur elle-même est revérifiée.
+const textPrint = (text) => {
+  let hash = 5381;
+  for (const char of text) hash = (Math.imul(hash, 33) ^ char.codePointAt(0)) >>> 0;
+  return hash.toString(36);
+};
+function sampleMissed(list, size, print, textOf) {
+  const missed = print && size > 0 ? list.find((entry) => textPrint(textOf(entry)) === print) : undefined;
+  return missed === undefined ? sample(list, size) : [missed, ...sample(list.filter((entry) => entry !== missed), size - 1)];
+}
 
 // Énoncé qui annonce un nombre ou réclame la liste entière : ses bonnes réponses
 // restent toutes affichées. Énoncé négatif : pas de forme qui l’inverserait.
@@ -56,7 +67,7 @@ function enrichCard(card) {
   const record = historyIndex().get(card.id);
   const extra = variantsOf(card) ?? {};
   const enonce = pickWording(card, record);
-  const next = { ...card, enonce, seenBefore: Boolean(record) };
+  const next = { ...card, enonce, seenBefore: Boolean(record), missedPrint: record?.last.rate };
   if (enonce) next.opening = { ...card.opening, context: extra.e[enonce - 1] };
   const input = card.input;
   if (input?.options && extra.d)
@@ -75,19 +86,19 @@ function drawContent(card, original) {
   if (input.mode === 'single') {
     const right = input.options.filter((option) => option.correct);
     const wrong = input.options.filter((option) => !option.correct);
-    next.input = { ...input, options: [...right, ...sample(wrong, original.input.options.length - 1)] };
+    next.input = { ...input, options: [...right, ...sampleMissed(wrong, original.input.options.length - 1, card.missedPrint, (option) => option.label)] };
   } else if (input.mode === 'multi') {
     const right = input.options.filter((option) => option.correct);
     const wrong = input.options.filter((option) => !option.correct);
     const wrongBase = original.input.options.filter((option) => !option.correct).length;
     const shown = again && !whole ? sample(right, randomInt(2, right.length)) : right;
     const size = again ? Math.max(wrongBase > 1 ? 2 : 1, randomInt(5, 6) - shown.length) : wrongBase;
-    next.input = { ...input, options: [...shown, ...sample(wrong, Math.min(size, wrong.length))] };
+    next.input = { ...input, options: [...shown, ...sampleMissed(wrong, Math.min(size, wrong.length), card.missedPrint, (option) => option.label)] };
     const rest = right.filter((option) => !shown.includes(option)).map((option) => option.label);
     if (rest.length) next.restAnswers = rest;
     next.type = answerTypeLabel(kindByCard.get(card.id), next.input, card.answers);
   } else if (input.mode === 'truefalse') {
-    if (again) next.input = { ...input, statements: sample(input.statements, Math.min(randomInt(3, 4), input.statements.length)) };
+    if (again) next.input = { ...input, statements: sampleMissed(input.statements, Math.min(randomInt(3, 4), input.statements.length), card.missedPrint, ([text]) => text) };
     else next.input = original.input;
   } else if (input.mode === 'match') {
     const base = original.input.pairs.length;
@@ -135,10 +146,7 @@ function displayPrint(card) {
     input.items?.map(([label]) => label) ??
     input.steps ??
     [];
-  let hash = 5381;
-  for (const char of [card.opening.context, input.mode ?? 'text', ...[...content].sort()].join('|'))
-    hash = (Math.imul(hash, 33) ^ char.codePointAt(0)) >>> 0;
-  return hash.toString(36);
+  return textPrint([card.opening.context, input.mode ?? 'text', ...[...content].sort()].join('|'));
 }
 // Point d’entrée du jeu. Un maillon de combo garde sa modalité ; hors combo, une
 // carte déjà vue peut en plus changer de forme (reviewForm). Dix tirages au plus
@@ -276,7 +284,12 @@ function buildForm(card, form, missed = false) {
       : sample(input.options, size);
     const right = input.options.filter((option) => option.correct).map((option) => option.label);
     return formCard(card, form, {
-      input: { mode: 'truefalse', statements: picked.map((option) => [option.label, option.correct]) },
+      input: { mode: 'truefalse', statements: picked.map((option) => [
+        option.label,
+        option.correct,
+        undefined,
+        input.mode === 'single' ? 'Réponse · ' + right[0] : undefined,
+      ]) },
       answers: [right.join(' ; ')],
       formParts: right,
     });
@@ -292,7 +305,12 @@ function buildForm(card, form, missed = false) {
       opening: { ...card.opening, context },
       input: {
         mode: 'single',
-        options: [...new Set(pairs.map(([l, r]) => (reverse ? l : r)))].map((label) => ({ label, correct: label === target })),
+        // « pair » : l’association juste d’une mauvaise réponse, montrée à la correction.
+        options: [...new Set(pairs.map(([l, r]) => (reverse ? l : r)))].map((label) => ({
+          label,
+          correct: label === target,
+          pair: pairs.find((pair) => pair[reverse ? 0 : 1] === label).join(' → '),
+        })),
       },
       answers: [target],
       formParts: [target],
@@ -321,7 +339,7 @@ function buildForm(card, form, missed = false) {
       if (Math.random() < 0.5) return [left + ' → ' + right, true];
       // Deux éléments peuvent partager le même vis-à-vis : l’échange doit être faux.
       const [other] = sample(input.pairs.filter((pair) => pair[1] !== right), 1);
-      return other ? [left + ' → ' + other[1], false] : [left + ' → ' + right, true];
+      return other ? [left + ' → ' + other[1], false, undefined, left + ' → ' + right] : [left + ' → ' + right, true];
     });
     const parts = picked.map(([left, right]) => left + ' → ' + right);
     return formCard(card, form, {
@@ -379,7 +397,7 @@ function buildForm(card, form, missed = false) {
     const picked = shuffledCopy(input.items).slice(0, Math.min(4, input.items.length));
     const statements = picked.map(([label, column]) => {
       const shown = Math.random() < 0.5 ? column : 1 - column;
-      return [label + ' → ' + input.columns[shown], shown === column];
+      return [label + ' → ' + input.columns[shown], shown === column, undefined, label + ' → ' + input.columns[column]];
     });
     const parts = picked.map(([label, column]) => label + ' → ' + input.columns[column]);
     return formCard(card, form, {

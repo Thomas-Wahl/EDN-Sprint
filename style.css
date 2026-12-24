@@ -4568,3 +4568,71 @@ body:not(.immersive) .arena[data-compact="true"] .course {
 .save-alert[hidden] {
   display: none;
 }
+
+/* Leçon d'une erreur : la version juste à côté de l'affirmation ratée, les
+   affirmations non vues, la mauvaise réponse remise à sa place, et la phrase
+   utile surlignée dans l'explication. */
+#specialAnswer .truefalse p[data-truth="true"],
+#feedback .truefalse p[data-truth="true"] {
+  border-left-color: #8ff0b2;
+  color: #d8f8e4;
+}
+
+#feedback .truefalse p {
+  position: relative;
+  margin: 0 0 6px;
+  padding: 8px 12px;
+  border-radius: 10px;
+  background: #ffffff0a;
+  border-left: 4px solid #ff9b91;
+  line-height: 1.3;
+}
+
+#feedback .truefalse p.tf-fact {
+  border-left-color: #8ff0b2;
+  background: #173a2a;
+  color: #eafff2;
+  font-weight: 700;
+}
+
+.tf-fact::before {
+  content: "✓ ";
+  color: #8ff0b2;
+}
+
+.tf-rest-title {
+  display: block;
+  margin: 8px 0 2px;
+  color: #9fb3d6;
+}
+
+#feedback .tf-rest {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  line-height: 1.35;
+}
+
+#feedback .tf-rest li {
+  margin: 0;
+  padding: 2px 12px;
+  border: 0;
+  border-left: 2px solid #8ff0b266;
+  border-radius: 0;
+  background: none;
+}
+
+.contrast {
+  margin: 6px 0;
+  padding: 4px 10px;
+  border-left: 3px solid #f5d27a;
+  color: #f8e6b6;
+  font-size: 0.92rem;
+}
+
+#feedback mark {
+  padding: 1px 3px;
+  border-radius: 4px;
+  background: #f5d27a2e;
+  color: #fff4d2;
+}

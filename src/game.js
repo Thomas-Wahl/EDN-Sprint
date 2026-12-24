@@ -12,6 +12,7 @@ let braking = false;
 let nextAt = Infinity;
 let nextSpan = 1;
 let readingHold = false;
+let touchHold = false;
 let previousTime;
 let pausedAt = null;
 let pausedDuration = 0;
@@ -428,7 +429,7 @@ function tick(timestamp) {
   } else {
     showCourse(now);
     // La correction survolée ou parcourue au clavier retient la question suivante.
-    const holding = readingHold && !demoAttempts && round && nextAt !== Infinity;
+    const holding = (readingHold || touchHold) && !demoAttempts && round && nextAt !== Infinity;
     if (holding) nextAt = Math.max(nextAt, now + 1200);
     el('arena').toggleAttribute('data-reading', Boolean(holding));
     if (round && nextAt !== Infinity)
@@ -446,6 +447,7 @@ function planRoundCombo(card) {
 function startRound() {
   if (round?.active) return;
   el('arena').removeAttribute('data-reading');
+  touchHold = false;
   const connection = pendingLink;
   // Énoncé et contenu tirés au sort ; hors combo, une carte déjà réussie peut
   // aussi revenir sous une autre forme (formes.js).
@@ -755,6 +757,70 @@ function preciseAnswer(step) {
   if (input?.options) return input.options.filter((o) => o.correct).map((o) => o.label).join(', ');
   return '';
 }
+// Leçon d’une erreur (2026-12-24). Une mauvaise réponse est souvent la bonne
+// réponse d’une autre question : la rappeler montre ce qui sépare les deux
+// notions. Bonnes réponses de la banque → leurs cartes, préparé pendant les temps
+// libres (warmUp) ; tant que ce n’est pas prêt, la correction s’en passe.
+const answerHomes = new Map();
+let answerHomesReady = false;
+const listAnswerHomes = inSteps(function* () {
+  for (const [index, card] of cards.entries()) {
+    if (index % 200 === 199) yield;
+    const answer = card.input
+      ? card.input.mode === 'single' && card.input.options.find((option) => option.correct).label
+      : card.answers[0];
+    if (!answer) continue;
+    const key = labelKey(answer);
+    if (answerHomes.has(key)) answerHomes.get(key).push(index);
+    else answerHomes.set(key, [index]);
+  }
+  answerHomesReady = true;
+});
+// Hors de l’item, seules ces cases donnent un rappel utile (« 10 % » ou « Tous les
+// ans » répondent à trop de questions sans rapport).
+const contrastKinds = new Set(['maladies', 'germes', 'medicaments', 'imagerie', 'biologie', 'signes', 'scores', 'mecanismes']);
+function contrastFor(label, card) {
+  const key = labelKey(label);
+  if (!answerHomesReady || key.length < 3 || recallStoplist.has(key)) return null;
+  if (card.answers.some((answer) => labelKey(answer) === key)) return null;
+  const kind = kindByCard.get(card.id);
+  let best = null;
+  for (const index of answerHomes.get(key) ?? []) {
+    const home = cards[index];
+    if (home.id === card.id) continue;
+    const near = home.item === card.item;
+    if (!near && (/\d/.test(key) || !contrastKinds.has(kind) || kindByCard.get(home.id) !== kind)) continue;
+    // Le plus proche d’abord (item, puis matière), puis le plus simple.
+    const rank = (near ? 0 : home.theme === card.theme ? 100 : 200) + home.difficulty;
+    if (!best || rank < best.rank) best = { rank, home };
+  }
+  return best && fillTemplate(best.home.opening.context, false);
+}
+// Explication courte : la phrase de la correction qui parle de l’erreur est
+// surlignée. Deux au plus (la bonne notion et celle
+// qu’on a confondue) ; si trop de phrases conviennent, aucune ne l’est.
+const lessonWords = (text) =>
+  labelKey(text)
+    .split(' ')
+    .filter((word) => word.length >= 5 || /\d/.test(word))
+    .map((word) => word.slice(0, 6)); // « surélevé » et « surélévation » se répondent
+function markLesson(node, text, words, context) {
+  node.textContent = text;
+  const parts = text.split(/(?<=[.;])\s+/);
+  if (!words || parts.length < 2) return;
+  const common = new Set(lessonWords(context));
+  const wanted = new Set(lessonWords(words).filter((word) => !common.has(word)));
+  const scores = parts.map((part) => new Set(lessonWords(part).filter((word) => wanted.has(word))).size);
+  const top = Math.max(...scores);
+  const ties = scores.filter((score) => score === top).length;
+  if (!top || ties > 2 || ties > parts.length / 2) return;
+  node.replaceChildren(
+    ...parts.flatMap((part, i) => [scores[i] === top ? dashboardNode('mark', part) : part, ' ']),
+  );
+}
+// Après une erreur, le temps de lire l’explication et les notes, à environ 28
+// caractères par seconde, 12 secondes au plus. « Question suivante » passe avant.
+const lessonDuration = (length) => Math.max(correctionDuration(false), Math.min(12000, 2500 + length * 36));
 function correctionDuration(comboSuccess) {
   if (!demoAttempts) return braking ? 7600 : 4800;
   if (comboSuccess) return 1900;
@@ -789,7 +855,8 @@ function finish(result) {
     ? 'Combo · ' + pendingLink.label
     : comboSuccess
       ? 'Combo terminé'
-      : 'La prochaine question arrive automatiquement · survole la correction pour la lire.';
+      : 'La prochaine question arrive automatiquement · ' +
+        (matchMedia('(hover: none)').matches ? 'touche' : 'survole') + ' la correction pour la garder.';
   const elapsed = Math.max(0, gameTime() - start);
   const fast = distance < length * 0.62;
   const bonus = comboSuccess ? combo.path.length * 75 : 0;
@@ -871,34 +938,54 @@ function finish(result) {
   };
   const title = document.createElement('strong');
   title.textContent = label[outcome];
+  // Tri, appariement, ordre : la grille se corrige en place (vert, rouge, liens manquants).
+  if (round.phase === 'core' && fraction < 1) round.response.reveal?.();
+  // Ce qui a trompé le joueur : affirmation mal jugée, option ou réponse fausse.
+  const typed = round.coreMode === 'text' && round.coreFraction === 0 ? round.coreGiven : null;
+  const missed =
+    round.phase !== 'core' || fraction === 1
+      ? null
+      : typed
+        ? { label: typed, words: card.answers[0] }
+        : (round.response.missed?.() ?? null);
+  if (missed) attempt.rate = textPrint(missed.source ?? missed.label);
+  // Rafale d’origine : la version juste de l’affirmation ratée remplace la réponse type.
+  const factOnly = Boolean(missed?.fact) && !card.form;
+  if (factOnly) {
+    el('trackOutcome').textContent = 'À retenir';
+    el('trackSolution').textContent = missed.fact;
+  }
   // Sous-réponses : défilé en grand sur la piste, synchronisé avec les pastilles.
   const multi = round.coreMode === 'multi';
   const parts =
     card.formParts ??
     (multi ? card.input.options.filter((option) => option.correct).map((option) => option.label) : splitAnswer(card.answers[0]));
-  const sequenced = parts.length > 1 && !(multi && fraction === 1);
+  const sequenced = parts.length > 1 && !(multi && fraction === 1) && !factOnly;
   const timing = sequenced
     ? { start: 320, gap: Math.max(demoAttempts ? 180 : 420, Math.min(760, (correctionDuration(comboSuccess) - 900) / parts.length)) }
     : null;
   clearSpotlight();
   if (multi && fraction === 1 && parts.length > 1) el('trackSolution').textContent = parts.length + ' / ' + parts.length + ' trouvées';
   if (sequenced) trackSequence(parts, el('trackOutcome').textContent, timing.gap, timing.start);
-  // Tri, appariement, ordre : la grille se corrige en place (vert, rouge, liens manquants).
-  if (round.phase === 'core' && fraction < 1) round.response.reveal?.();
   const answeredGrid =
     round.phase === 'core' && fraction < 1 && (round.response.live || Boolean(round.response.reveal));
   const reveal = revealAnswer(
-    multi && answeredGrid ? null : card.answers[0],
+    (multi && answeredGrid) || factOnly ? null : card.answers[0],
     round.precisionLog,
     outcome === 'correct',
     timing,
     card.formParts,
   );
   const detail = document.createElement('p');
-  detail.textContent = detailOf(card) ?? '';
+  const explain = () =>
+    markLesson(detail, detailOf(card) ?? '', missed && missed.words + (factOnly ? '' : ' ' + card.answers[0]), card.opening.context);
+  explain();
   // Réponse donnée avant l’arrivée des corrections : le texte se complète tout seul.
   if (detailOf(card) === null)
-    detailsReady.then((ready) => (detail.textContent = ready ? detailOf(card) : 'Explication indisponible : recharge la page.'));
+    detailsReady.then((ready) => {
+      if (ready) explain();
+      else detail.textContent = 'Explication indisponible : recharge la page.';
+    });
   const source = document.createElement('a');
   [source.textContent, source.href] = card.source;
   source.target = '_blank';
@@ -919,6 +1006,12 @@ function finish(result) {
     notes.push(dashboardNode('p', 'Ta réponse · ' + round.coreGiven, 'given-answer'));
   else if (round.coreTypo)
     notes.push(dashboardNode('p', 'Faute de frappe tolérée · tu as écrit « ' + round.coreGiven + ' »', 'given-answer typo'));
+  // La mauvaise réponse choisie, remise à sa place.
+  if (missed?.pair) notes.push(dashboardNode('p', 'À ne pas confondre · ' + missed.pair, 'contrast'));
+  else if (missed?.label && (round.coreMode === 'single' || typed || card.form === 'vf') && (!card.form || card.form === 'vf' || card.form === 'rappel')) {
+    const other = contrastFor(missed.label, card);
+    if (other) notes.push(dashboardNode('p', '« ' + missed.label + ' » répond à une autre question · ' + other, 'contrast'));
+  }
   // Bonnes réponses de la carte que ce tirage n’affichait pas.
   if (card.restAnswers)
     notes.push(dashboardNode('p', (card.restLabel ?? 'À savoir aussi') + ' · ' + card.restAnswers.join(card.form === 'rang' ? ' → ' : ' ; '), 'rest-answers'));
@@ -931,8 +1024,14 @@ function finish(result) {
         ' réussi' + (memory.ok > 1 ? 's' : '') + ' · demi-vie ' + formatDelay(memory.half) +
         ' · prochaine révision dans ' + formatDelay(memory.due - Date.now()),
     'memory-note' + (memory.lastOk ? '' : ' box-0')));
-  el('feedback').replaceChildren(title, reveal.node, ...notes, ...(answered ? [answered] : []), detail, footer);
+  el('feedback').replaceChildren(title, reveal.node, ...(answered ? [answered] : []), ...notes, detail, footer);
   if (answered) round.response.decorate?.(answered);
+  if (fraction < 1 && !demoAttempts) {
+    nextSpan = lessonDuration(
+      [...el('feedback').querySelectorAll('p:not(.memory-note), .tf-rest')].reduce((sum, node) => sum + node.textContent.length, 0),
+    );
+    nextAt = gameTime() + nextSpan;
+  }
   if (fraction > 0 && fraction < 1) sfx('partial');
   if (outcome === 'incorrect' && round.response.mode === 'text') {
     const review = document.createElement('button');
@@ -1241,7 +1340,7 @@ const saveReady = loadSave().then(() => {
   resetRankBaseline();
   render();
   drawPatience = 10;
-  for (const work of [fillCatalog, findTwins, countKinWords, listKnownAnswers]) warmUp(work);
+  for (const work of [fillCatalog, findTwins, countKinWords, listKnownAnswers, listAnswerHomes]) warmUp(work);
 });
 drawScenery(offset);
 
@@ -1264,6 +1363,12 @@ el('focusExit').onclick = () => {
 const answerDock = document.querySelector('.answer-dock');
 answerDock.addEventListener('pointerenter', (event) => {
   if (event.pointerType === 'mouse') readingHold = true;
+});
+// Au doigt, il n’y a pas de survol : toucher la correction la garde affichée, la
+// toucher encore la libère.
+answerDock.addEventListener('pointerup', (event) => {
+  if (event.pointerType === 'mouse' || round?.active || event.target.closest('a, button')) return;
+  touchHold = !touchHold;
 });
 answerDock.addEventListener('pointerleave', () => (readingHold = false));
 answerDock.addEventListener('focusin', () => (readingHold = !round?.active));

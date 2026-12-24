@@ -127,6 +127,12 @@ Scripts classiques avec `defer`, sans modules ES. **L'ordre des balises dans `in
 - **Poids d'une question** = probabilité de son objectif aux EDN, partagée entre ses questions, × proximité entre le niveau et la difficulté × priorité aux questions jamais vues. Le niveau oriente le tirage, il ne ferme jamais une partie de la banque.
 - **Probabilités** : elles combinent les sujets officiels 2023-2026 et une note par item. Après une nouvelle session, la coder dans `data/annales.txt`, puis lancer `build_model.py` et `build_content.py`.
 - **Après une erreur** : une autre question du même objectif revient au bout d'une minute, puis l'originale. Ratée encore, elle s'espace : 5 min, 20 min, 2 h, le lendemain (`relearnSteps`). Les rappels d'erreurs prennent au plus 75 % des tirages.
+- **Leçon d'une erreur** (24 décembre 2026, demandée par l'auteur ; `finish` dans `game.js`, `prepareTrueFalse` dans `reponses.js`) :
+  - Vrai/faux : la version juste s'affiche sous l'affirmation ratée, puis celle des affirmations pas encore vues. Elle vient de la version opposée écrite dans la carte (`"V texte vrai | texte faux"`), d'où l'intérêt de toujours l'écrire.
+  - Mauvaise réponse choisie ou écrite : `contrastFor` rappelle une question dont elle est la bonne réponse (même item, ou même case de notion), quand il y en a une.
+  - `markLesson` surligne dans l'explication la phrase qui parle de l'erreur.
+  - La correction d'une erreur reste affichée selon sa longueur, 12 s au plus, au lieu de 4,8 s ; au doigt, la toucher la retient.
+  - Le champ `rate` de la réponse garde l'empreinte de l'affirmation ou du piège raté : il fait partie du tirage suivant de la carte, si elle revient sous sa forme d'origine (`sampleMissed`).
 - **Révisions à long terme** : au plus 35 % des tirages.
 - **Quand une question revient**, le jeu tire jusqu'à dix fois pour trouver un affichage jamais montré, et peut changer sa forme (choix unique en saisie, choix multiple en vrai/faux, etc.).
 - **Temps de réponse** : calculé sur la longueur du texte et le geste demandé (`roundSeconds` dans `src/game.js`).
