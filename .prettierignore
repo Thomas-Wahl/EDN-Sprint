@@ -4,3 +4,5 @@ data/graphe-edn.json
 data/couverture.csv
 # Référentiel importé, conservé dans sa représentation d'origine.
 data/referentiel.json
+# Formules produites par un script.
+mini-jeux/medicaments/formules.js

@@ -5,6 +5,9 @@
   const calme = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   // ---------- Contenu : famille « Tension et cœur » (objectifs 330-02 à 330-05) ----------
+  // Couleur, pictogramme et motifs d’arpège viennent de la matière du jeu principal (data/themes.js).
+  const matiere = themes.cardio;
+  const morceau = (id) => musicBanks.find((b) => b.id === id);
   // Une clé par tiroir ; l’ordre des tiroirs ne change jamais.
   const tiroirs = {
     anse: { nom: 'Diurétique de l’anse' },
@@ -27,7 +30,10 @@
       nom: 'Molécules',
       titre: 'Molécules',
       quoi: ['molécule', 'molécules'],
-      chutes: [10, 10, 8, 8],
+      morceau: morceau('systole'),
+      tempos: [112, 120, 128, 138],
+      cran: 1, // temps de musique par cran de l’éprouvette
+      chutes: [11, 11, 9, 9], // crans avant le fond, à chaque tempo
       depart: 'Chaque molécule dans sa classe, avec des indices puis de mémoire.',
       indices: {
         anse: 'furosémide, bumétanide',
@@ -74,7 +80,10 @@
       nom: 'Mécanismes et indications',
       titre: 'Mécanismes et indications',
       quoi: ['carte', 'cartes'],
-      chutes: [14, 14, 12, 12],
+      morceau: morceau('tachycardie'),
+      tempos: [152, 160, 172, 184],
+      cran: 2,
+      chutes: [10, 10, 9, 9],
       depart: 'À quelle classe penser en premier ? Avec des indices, puis de mémoire.',
       indices: {
         anse: 'NKCC2, œdème aigu, rein abîmé',
@@ -157,7 +166,6 @@
       const [debut, fin = ''] = texte.split('|');
       return { id: debut + fin, tiroir, debut, fin, retenir, montree: Boolean(montree) };
     });
-  const tempos = [108, 120, 132, 146];
 
   // ---------- Progression par niveau : « su » vaut 1 quand la gélule a été rangée du premier coup, sans indice ----------
   const lire = (n) => {
@@ -185,52 +193,8 @@
     );
   }
 
-  // ---------- Musique : le moteur du jeu principal (musique.js) avec un morceau écrit pour ce mini-jeu ----------
-  // Chaque tiroir est une note de la gamme : bien ranger joue la mélodie. La série ajoute les couches.
-  niveaux[0].morceau = {
-    id: 'le-tri',
-    label: 'Le tri',
-    style: 'Piano house',
-    key: 45,
-    scale: [0, 2, 3, 5, 7, 8, 10],
-    chords: [
-      [0, 5, 2, 6],
-      [3, 0, 5, 6],
-    ],
-    kick: 'x... x... x... x...',
-    snare: '.... x... .... x...',
-    hat: '..x. ..x. ..x. .xx.',
-    bass: { synth: 'pluck', pattern: '..0. ..0. ..0. 0.4.' },
-    arp: 'pluck',
-    lead: 'square',
-    pianoChords: true,
-    stabs: true,
-    melodies: [
-      '4-2-..4- ..6-4--- 2-4-..2- 0-------',
-      '7-..6-4- ..4-6--- 4-2-..4- 2-------',
-      '0-2-4-.. 4-6-7--- 6-4-..2- 4-------',
-    ],
-    bright: 5600,
-  };
-  niveaux[1].morceau = {
-    ...niveaux[0].morceau,
-    id: 'le-tri-2',
-    style: 'Électro-swing',
-    key: 43,
-    swing: 0.28,
-    chords: [
-      [0, 3, 5, 4],
-      [5, 6, 0, 0],
-    ],
-    hat: 'x.xx x.xx x.xx x.xx',
-    bass: { synth: 'saw', pattern: '0... 4... 0... 4.2.' },
-    arp: 'piano',
-    lead: 'pluck',
-    stabs: false,
-    melodies: ['0-2-4-.. 6-..4--- 2-..4-2- 0-------', '4-..4-6- 7---6-4- 2-4-..2- 4-------'],
-    bright: 4800,
-  };
-  const theme = { motif: [0, 2, 1, 3, 2, 1, 3, 2], drive: [0, 1, 2, 3, 2, 3, 1, 2] };
+  // ---------- Musique : les morceaux « Systole » et « Tachycardie » du jeu principal ----------
+  // Chaque tiroir est une note de leur gamme : bien ranger joue une mélodie. La série ajoute les couches.
   let audio,
     musique,
     voileSon,
@@ -256,7 +220,7 @@
       pas,
       15 / partie.bpm,
       energie(t),
-      theme,
+      matiere,
       niveau.morceau,
       partie.passe && partie.serie >= 9 ? 4 : 1,
       t,
@@ -315,7 +279,7 @@
     ouvrirSon();
     await holdClock(audio, false);
     partie = {
-      bpm: tempos[sauve.tempo],
+      bpm: niveau.tempos[sauve.tempo],
       chute: niveau.chutes[sauve.tempo],
       debut: audio.currentTime + 0.12,
       pas: 0,
@@ -351,7 +315,7 @@
         : 'Plus d’indices : range chaque gélule de mémoire.',
     );
     partie.active = { attend: true };
-    partie.reprise = surLeTemps(temps() * 3);
+    partie.reprise = surLeTemps(1.6);
     mesurer();
   }
   // La gélule suivante est cliquable tout de suite, puis elle tombe sur le temps.
@@ -412,7 +376,7 @@
       ? `${partie.rangees.length} / ${partie.total}`
       : `0 / ${niveau.gelules.length}`;
     $('mSerie').textContent = partie?.serie ?? 0;
-    $('mTempo').textContent = partie?.bpm ?? tempos[sauve.tempo];
+    $('mTempo').textContent = partie?.bpm ?? niveau.tempos[sauve.tempo];
   }
   const annoncer = (texte, genre = '') => {
     $('dit').textContent = texte;
@@ -423,7 +387,7 @@
     const { nom } = tiroirs[g.tiroir];
     return `${nom === 'IEC' ? nom : nom[0].toLowerCase() + nom.slice(1)}. ${g.retenir}.`;
   };
-  const place = () => (audio.currentTime - partie.active.t0) / temps(); // temps écoulés depuis le lâcher
+  const place = () => (audio.currentTime - partie.active.t0) / (temps() * niveau.cran); // crans parcourus
   function ranger(k) {
     if (!partie || partie.finie || enPause || partie.correction || !partie.active?.g) return;
     const { g, libre } = partie.active,
@@ -448,7 +412,7 @@
     }
     noteDuTiroir(k);
     eclairer(k, 'juste', true);
-    annoncer(`✓ ${g.id} : ${fiche(g)}`);
+    annoncer(`✓ ${g.id} : ${fiche(g)}`, 'oui');
     if (partie.passe && partie.serie % 10 === 0) feliciter(`Série de ${partie.serie}`);
     mesurer();
     suivante();
@@ -482,9 +446,9 @@
     let suite;
     if (ratees.length)
       suite = `${ratees.length > 1 ? 'Celles-ci ne sont pas encore sues' : 'Celle-ci n’est pas encore sue'} : range-${ratees.length > 1 ? 'les' : 'la'} du premier coup au prochain passage.`;
-    else if (sauve.tempo < tempos.length - 1) {
+    else if (sauve.tempo < niveau.tempos.length - 1) {
       sauve.tempo++;
-      suite = `Le tempo passe de ${partie.bpm} à ${tempos[sauve.tempo]}.`;
+      suite = `Le tempo passe de ${partie.bpm} à ${niveau.tempos[sauve.tempo]}.`;
     } else suite = 'C’est le tempo maximal : ce niveau est terminé.';
     garder();
     musique.releasePad();
@@ -539,10 +503,10 @@
   }
   setInterval(horloge, 25);
 
-  // ---------- Dessin : une éprouvette graduée, un cran par temps, devant les étagères de l’officine ----------
+  // ---------- Dessin : une éprouvette graduée où la formule se construit, sur le sol et le ciel de la piste ----------
   const toile = $('toile'),
     c = toile.getContext('2d');
-  const teinte = 265;
+  const teinte = matiere.hue;
   const accent = `hsl(${teinte} 83% 77%)`,
     vert = '#8ff0b2',
     rouge = '#ff9b91',
@@ -619,6 +583,10 @@
       bas: H - 14,
       attente: large ? x - l / 2 - 30 : 0,
     });
+    // Sur un grand écran, la formule a son propre écran à droite ; sinon elle se construit dans l’éprouvette.
+    const g = x + l / 2 + 34,
+      e = { x: (g + L - 14) / 2, y: (haut + H * 0.8) / 2, l: L - 14 - g, h: H * 0.8 - haut };
+    tube.ecran = noms && large && e.l >= 190 && e.h >= 180 ? e : null;
   }
   const hauteurA = (b) => {
     const { haut, bas, h } = tube,
@@ -629,18 +597,34 @@
     return haut + h / 2 + 6 + ((bas - haut - h - 12) * Math.min(n, f >= n ? n : q)) / n;
   };
   const hauteur = () => (partie.active?.g ? hauteurA(place()) : tube.haut);
-  // Décor : deux étagères de flacons en silhouette, peintes une fois par taille d’écran.
+  // Décor : ciel, horizon et rails de la piste, avec les flacons de l’officine. Peint une fois par taille d’écran.
   function peindreFond(d) {
     fond = document.createElement('canvas');
     fond.width = Math.ceil(L * d);
     fond.height = Math.ceil(H * d);
-    const p = fond.getContext('2d');
+    const p = fond.getContext('2d'),
+      u = H / 220,
+      rail = 177 * u;
     p.scale(d, d);
     const ciel = p.createLinearGradient(0, 0, 0, H);
-    ciel.addColorStop(0, `hsl(${teinte} 45% 17%)`);
+    ciel.addColorStop(0, `hsl(${teinte} 53% 19%)`);
     ciel.addColorStop(1, `hsl(${teinte} 40% 7%)`);
     p.fillStyle = ciel;
     p.fillRect(0, 0, L, H);
+    const terre = p.createLinearGradient(0, rail, 0, H);
+    terre.addColorStop(0, `hsl(${teinte} 52% 21%)`);
+    terre.addColorStop(1, '#080d1a');
+    p.fillStyle = terre;
+    p.fillRect(0, rail, L, H - rail);
+    p.lineJoin = 'round';
+    p.lineWidth = 1.2;
+    p.strokeStyle = voile(0.18);
+    p.beginPath();
+    for (let x = -40 * u; x < L + 40 * u; x += 40 * u) {
+      p.moveTo(x, H);
+      p.lineTo(x + 41 * u, rail);
+    }
+    p.stroke();
     const formes = [
       [34, 46, 'M4 46V16q0-6 6-6V4h14v6q6 0 6 6v30ZM4 24h26M4 38h26M8 0h18v5H8Z'], // bocal
       [24, 60, 'M3 60V26q0-7 6-9V6h6v11q6 2 6 9v34ZM3 34h18M3 50h18M7 0h10v7H7Z'], // flacon
@@ -648,39 +632,101 @@
       [30, 40, 'M0 40V6h30v34ZM0 14h30M11 27h8m-4-4v8'], // boîte
       [30, 38, 'M10 0h10v14l10 20q1 4-4 4H4q-5 0-4-4l10-20ZM6 26h18'], // fiole
     ];
-    p.lineJoin = 'round';
-    p.lineWidth = 1.2;
-    const e = Math.max(1, Math.min(2.1, H / 210));
-    for (const [rang, y] of [H * 0.42, H * 0.86].entries()) {
-      p.strokeStyle = voile(0.5);
-      p.beginPath();
-      p.moveTo(0, y);
-      p.lineTo(L, y);
-      p.moveTo(0, y + 5);
-      p.lineTo(L, y + 5);
-      p.stroke();
-      let x = 10 - rang * 17;
-      for (let i = rang * 2; x < L; i++) {
-        const [l, h, dessin] = formes[(i * 3 + rang) % formes.length],
-          chemin = new Path2D(dessin);
-        p.save();
-        p.translate(x, y - h * e);
-        p.scale(e, e);
-        p.fillStyle = `hsl(${teinte} 37% 14%)`;
-        p.fill(chemin);
-        p.strokeStyle = voile(0.26);
-        p.stroke(chemin);
-        p.restore();
-        x += (l + 16) * e;
-      }
+    let x = 14 * u;
+    for (let i = 0; x < L; i++) {
+      const [l, h, dessin] = formes[(i * 3) % formes.length],
+        chemin = new Path2D(dessin);
+      p.save();
+      p.translate(x, rail - h * u);
+      p.scale(u, u);
+      p.fillStyle = `hsl(${teinte} 37% 16%)`;
+      p.fill(chemin);
+      p.strokeStyle = `hsl(${teinte} 46% 36%)`;
+      p.stroke(chemin);
+      p.restore();
+      x += (l + 18) * u;
     }
+    p.strokeStyle = voile(0.7);
+    p.lineWidth = 1.8;
+    p.beginPath();
+    p.moveTo(0, rail);
+    p.lineTo(L, rail);
+    p.moveTo(0, 212 * u);
+    p.lineTo(L, 212 * u);
+    p.stroke();
+  }
+  // Le tracé d’ECG traverse la scène : un QRS par temps fort passe derrière l’éprouvette.
+  const onde = (p) => {
+    const bosse = (centre, large, haut) => haut * Math.exp(-(((p - centre) / large) ** 2));
+    return (
+      bosse(0.3, 0.035, 0.16) +
+      bosse(0.462, 0.012, -0.16) +
+      bosse(0.5, 0.016, 1) +
+      bosse(0.54, 0.014, -0.3) +
+      bosse(0.72, 0.05, 0.26)
+    );
+  };
+  function ecg(battue, bat) {
+    const y = H * 0.4,
+      haut = H * 0.2,
+      periode = Math.max(190, H * 0.8);
+    c.beginPath();
+    for (let x = 0; x <= L; x += 2) {
+      const p = (((x - tube.x) / periode + battue / 2 + 0.5) % 1) + 1;
+      c.lineTo(x, y - haut * onde(p % 1));
+    }
+    c.lineJoin = 'round';
+    c.strokeStyle = voile(0.14 + bat * 0.14);
+    c.lineWidth = 7;
+    c.stroke();
+    c.strokeStyle = voile(0.6);
+    c.lineWidth = 1.8;
+    c.stroke();
+  }
+  // Formule développée (formules.js), au fond de l’éprouvette ; « part » : fraction déjà tracée.
+  function formule(g, part, { couleur = accent, alpha = 1 } = {}) {
+    const f = formules[g.id];
+    if (!f || alpha <= 0) return;
+    const { x, y, l, h } = tube.ecran ?? {
+        x: tube.x,
+        y: (tube.haut + tube.bas) / 2,
+        l: tube.l,
+        h: tube.bas - tube.haut,
+      },
+      s = Math.min(34, l / (f.l + 1.9), h / (f.h + 1.6)), // une marge pour les atomes du bord
+      n = Math.ceil(f.t.length * part);
+    c.save();
+    c.translate(x, y);
+    c.globalAlpha = alpha;
+    c.strokeStyle = c.fillStyle = couleur;
+    c.lineWidth = Math.max(1.3, s * 0.075);
+    c.lineCap = 'round';
+    c.beginPath();
+    for (const [a, b, d, e] of f.t.slice(0, n)) {
+      c.moveTo(a * s, b * s);
+      c.lineTo(d * s, e * s);
+    }
+    c.stroke();
+    if (couleur === accent) c.fillStyle = blanc;
+    police(s * 0.5, 600);
+    c.textBaseline = 'middle';
+    for (const [a, b, symbole, hydrogenes, cote, rang] of f.a) {
+      if (rang >= n) continue;
+      c.textAlign = 'center';
+      c.fillText(symbole, a * s, b * s);
+      if (!hydrogenes) continue;
+      const bord = (c.measureText(symbole).width / 2) * [1, -1, 0, 0][cote];
+      c.textAlign = ['left', 'right', 'center', 'center'][cote];
+      c.fillText(hydrogenes, a * s + bord, b * s + [0, 0, -0.44, 0.44][cote] * s);
+    }
+    c.restore();
   }
   function eprouvette(bat, drop) {
     const { x, l, haut, bas, h } = tube,
       g = x - l / 2 - 10,
       d = x + l / 2 + 10,
       n = partie?.chute ?? 10;
-    c.fillStyle = 'rgba(8,11,28,.82)';
+    c.fillStyle = 'rgba(9,13,28,.86)';
     c.beginPath();
     c.roundRect(g, haut - 4, d - g, bas - haut + 4, [6, 6, 18, 18]);
     c.fill();
@@ -730,14 +776,13 @@
     c.globalAlpha = alpha;
     const r = Math.min(h / 2, 28);
     boite(0, 0, l, h, r);
-    c.fillStyle =
-      etat === 'juste' ? '#173a2a' : etat === 'faux' ? '#3a1a1f' : `hsl(${teinte} 42% 13%)`;
+    c.fillStyle = etat === 'juste' ? '#173a2a' : etat === 'faux' ? '#5a141c' : '#131b30';
     c.fill();
     if (!etat) {
       // La moitié gauche est plus claire, comme une gélule à deux couleurs.
       c.save();
       c.clip();
-      c.fillStyle = `hsl(${teinte} 45% 26%)`;
+      c.fillStyle = `hsl(${teinte} 52% 38%)`;
       c.fillRect(-l / 2, -h / 2, l / 2, h);
       c.restore();
     }
@@ -792,7 +837,17 @@
     c.drawImage(fond, 0, 0, L, H);
     c.save();
     if (enJeu && !calme && t < partie.choc + 0.3) c.translate(Math.sin(t * 90) * 5, 0);
+    ecg(calme ? 0 : battue, bat);
     eprouvette(bat, drop);
+    if (tube.ecran) {
+      const { x, y, l, h } = tube.ecran;
+      boite(x, y, l, h, 12);
+      c.fillStyle = 'rgba(9,13,28,.86)';
+      c.fill();
+      c.strokeStyle = voile(0.45);
+      c.lineWidth = 1.4;
+      c.stroke();
+    }
     if (!enJeu) {
       c.restore();
       return;
@@ -800,6 +855,14 @@
     const montre = partie.passe === 0 && niveau === niveaux[0];
     if (!partie.correction || tube.large) enAttente(partie.file[0]);
     const a = partie.active;
+    // La formule de la gélule rangée s’efface en vert ; la suivante se construit en quatre temps.
+    const rangee = partie.envols.at(-1);
+    if (rangee) formule(rangee.g, 1, { couleur: vert, alpha: 1 - (t - rangee.t) / 0.3 });
+    if (a?.g) {
+      const q = calme ? 1 : Math.min(1, (t - a.appel) / (temps() * 4));
+      formule(a.g, q, { alpha: 0.9 });
+    } else if (partie.correction)
+      formule(partie.correction.g, 1, { alpha: tube.ecran ? 0.9 : 0.3 });
     if (a?.g) {
       // Arrivée en haut de l’éprouvette, puis un cran par temps.
       const q = Math.min(1, (t - a.appel) / 0.16);
@@ -962,7 +1025,7 @@
     garnir(true);
     annoncer('Un tiroir par classe.');
     mesurer();
-    $('famille').textContent = 'Tension et cœur';
+    $('famille').textContent = matiere.label;
     $('nomNiveau').textContent = `Le tri · ${niveau.titre}`;
     $('niveaux').innerHTML = niveaux
       .map(
@@ -973,7 +1036,7 @@
     $('reprise').textContent = sauve.indices
       ? niveau.depart
       : n === total
-        ? `Tout est su sans indice. Tempo actuel : ${tempos[sauve.tempo]} bpm.`
+        ? `Tout est su sans indice. Tempo actuel : ${niveau.tempos[sauve.tempo]} bpm.`
         : `Tu ranges déjà ${n} ${niveau.quoi[n > 1 ? 1 : 0]} sur ${total} du premier coup.`;
     $('sans').hidden = !sauve.indices;
     taille();

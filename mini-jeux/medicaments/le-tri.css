@@ -1,5 +1,6 @@
+/* Teinte de la matière « Cardiologie » du jeu principal (data/themes.js). */
 :root {
-  --subject-hue: 265;
+  --subject-hue: 347;
 }
 .dock {
   margin-top: 12px;
@@ -15,9 +16,12 @@
   margin-bottom: 8px;
 }
 #dit {
-  color: var(--accent);
+  color: #dfe6f5;
   font-weight: 700;
   line-height: 1.25;
+}
+#dit.oui {
+  color: #8ff0b2;
 }
 #dit.non {
   color: #ff9b91;
@@ -71,7 +75,7 @@
 }
 @media (hover: hover) {
   .tiroir:hover {
-    border-color: var(--accent);
+    border-color: #c6d3ed;
   }
 }
 .pastilles {
@@ -97,7 +101,7 @@
 }
 .tiroir.faux {
   border-color: #ff9b91;
-  background: #3a1a1f;
+  background: #5a141c;
   color: #ffe3df;
   animation: refuse 0.3s;
 }
@@ -243,6 +247,9 @@ h2 {
 }
 
 @media (max-width: 900px) {
+  .badge span {
+    display: none;
+  }
   .tiroir {
     height: 70px;
     padding-right: 8px;
@@ -270,9 +277,6 @@ h2 {
   .badge {
     top: 8px;
     left: 8px;
-  }
-  .badge span {
-    display: none;
   }
   .badge svg {
     width: 34px;
