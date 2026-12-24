@@ -1949,3 +1949,24 @@ C(Carte("v71-151-74", "151-08", "sante-publique", "Randonner en forêt d’Europ
     "Vaccin du voyageur",
     "Le lait cru de chèvre peut aussi la transmettre.",
     ("SPILF · Méningites bactériennes aiguës communautaires", "https://recospilf.infectiologie.com/pathologie/neuromeningees/meningites-bacteriennes-aigues-communautaires-a-lexclusion-du-nouveau-ne/"), saisie=unique("+Encéphalite à tiques", "Encéphalite japonaise", "Encéphalite de West Nile", "Maladie de Lyme neurologique")))
+C(Carte("v71-151-75", "151-15", "medicaments", "Avec la première dose", "unique", 2,
+    "Méningite à pneumocoque de l’adulte : quelle posologie de dexaméthasone ?",
+    ["10 mg/6 h, 4 jours"],
+    ["Avec l’antibiotique", "Baisse surdité et décès"],
+    "Posologie",
+    "Elle débute avec ou juste avant la première injection d’antibiotique.",
+    ("SPILF · Méningites bactériennes aiguës communautaires", "https://recospilf.infectiologie.com/pathologie/neuromeningees/meningites-bacteriennes-aigues-communautaires-a-lexclusion-du-nouveau-ne/"), saisie=unique("+10 mg/6 h, 4 jours", "1 mg/jour, 10 jours", "40 mg/jour, 1 mois", "5 mg/12 h, 24 heures")))
+C(Carte("v71-151-76", "151-15", "germes", "L’exception aux corticoïdes", "unique", 2,
+    "Dexaméthasone débutée à l’aveugle : quel germe isolé la fait interrompre ?",
+    ["Listeria"],
+    ["Bacille à Gram positif", "Amoxicilline"],
+    "Germe",
+    "Sa poursuite y est associée à une surmortalité.",
+    ("SPILF · Méningites bactériennes aiguës communautaires", "https://recospilf.infectiologie.com/pathologie/neuromeningees/meningites-bacteriennes-aigues-communautaires-a-lexclusion-du-nouveau-ne/"), saisie=unique("+Listeria", "Pneumocoque", "Haemophilus", "Méningocoque B")))
+C(Carte("v71-151-77", "151-15", "biologie", "Un rapport à deux termes", "unique", 1,
+    "Sucre du LCR interprétable : quel dosage prélever au même moment ?",
+    ["Glycémie"],
+    ["Rapport à 0,4", "Même heure"],
+    "Dosage",
+    "Un diabétique peut avoir une glycorachie faussement normale.",
+    ("SPILF · Méningites bactériennes aiguës communautaires", "https://recospilf.infectiologie.com/pathologie/neuromeningees/meningites-bacteriennes-aigues-communautaires-a-lexclusion-du-nouveau-ne/"), saisie=unique("+Glycémie", "Calcémie", "Natrémie", "Ferritinémie")))

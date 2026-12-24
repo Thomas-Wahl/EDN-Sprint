@@ -3609,3 +3609,24 @@ C(Carte("v71-267-128", "267-29", "mecanismes", "Une défense qui cède", "unique
     "Défense",
     "Un adulte valide et conscient ne reste pas hypernatrémique.",
     ("AAFP · Troubles de la natrémie (2023)", "https://www.aafp.org/afp/2023/1100/sodium-disorders-hyponatremia-hypernatremia.pdf"), saisie=unique("+La soif", "La faim", "La fièvre", "Le sommeil")))
+C(Carte("v71-267-129", "267-23", "scores", "Sous 125", "unique", 1,
+    "Sodium à 118 mmol/L : comment qualifier cette hyponatrémie ?",
+    ["Profonde"],
+    ["Moins de 125", "Risque de convulsions"],
+    "Qualificatif",
+    "Ce terme décrit le chiffre et non la gravité clinique.",
+    ("AAFP · Troubles de la natrémie (2023)", "https://www.aafp.org/afp/2023/1100/sodium-disorders-hyponatremia-hypernatremia.pdf"), saisie=unique("+Profonde", "Légère", "Modérée", "Factice")))
+C(Carte("v71-267-130", "267-23", "biologie", "Une femme âgée devenue confuse", "unique", 1,
+    "Hydrochlorothiazide et confusion récente à 84 ans : que doser en premier ?",
+    ["Natrémie"],
+    ["Effet des thiazidiques", "Ionogramme"],
+    "Dosage",
+    "Le risque est maximal dans les premières semaines.",
+    ("AAFP · Troubles de la natrémie (2023)", "https://www.aafp.org/afp/2023/1100/sodium-disorders-hyponatremia-hypernatremia.pdf"), saisie=unique("+Natrémie", "Ferritine", "Uricémie", "Lipasémie")))
+C(Carte("v71-267-131", "267-23", "prises-en-charge", "Ce qui fait courir", "unique", 2,
+    "Hyponatrémie : qu’est-ce qui décide du sérum salé hypertonique ?",
+    ["Sévérité des symptômes"],
+    ["Convulsions, coma", "Pas le seul chiffre"],
+    "Critère",
+    "Un bolus de 150 mL de NaCl à 3 % est alors recommandé.",
+    ("AAFP · Troubles de la natrémie (2023)", "https://www.aafp.org/afp/2023/1100/sodium-disorders-hyponatremia-hypernatremia.pdf"), saisie=unique("+Sévérité des symptômes", "Cause retrouvée", "Âge du patient", "Volume des urines")))

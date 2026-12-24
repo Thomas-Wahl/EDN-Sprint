@@ -1972,3 +1972,38 @@ C(Carte("v71-348-73", "348-19", "mecanismes", "Le filtre du ventre", "unique", 1
     "Membrane",
     "La fonction rénale résiduelle est mieux préservée au début.",
     ("KDIGO · Acute Kidney Injury (2012)", "https://kdigo.org/guidelines/acute-kidney-injury/"), saisie=unique("+Péritoine", "Plèvre", "Péricarde", "Méninges")))
+C(Carte("v71-348-74", "348-12", "etiologies", "Après la coronarographie", "unique", 1,
+    "Créatinine en hausse deux jours après une coronarographie : quel coupable ?",
+    ["Produit de contraste iodé"],
+    ["Diabète et insuffisance rénale", "Hydrater avant"],
+    "Cause",
+    "La fonction rénale revient souvent à la normale en dix jours.",
+    ("Collège universitaire des enseignants de néphrologie", "https://cuen.fr"), saisie=unique("+Produit de contraste iodé", "Produit de contraste gadoliné", "Lidocaïne locale", "Verre d’eau du soir")))
+C(Carte("v71-348-75", "348-12", "etiologies", "Une cure dangereuse", "unique", 3,
+    "Fibrose rénale et tumeur des voies excrétrices après une cure minceur : quel toxique ?",
+    ["Acide aristolochique"],
+    ["Plantes chinoises", "Endémie des Balkans"],
+    "Toxique",
+    "La surveillance des voies urinaires se poursuit des années.",
+    ("Collège universitaire des enseignants de néphrologie", "https://cuen.fr"), saisie=unique("+Acide aristolochique", "Acide folique", "Acide ascorbique", "Acide salicylique")))
+C(Carte("v71-348-76", "348-12", "maladies", "Un IPP suspect", "unique", 2,
+    "Pantoprazole depuis un mois, leucocyturie, créatinine à 250 : quelle néphropathie ?",
+    ["Interstitielle aiguë"],
+    ["Éosinophilie possible", "Arrêt du médicament"],
+    "Type",
+    "Fièvre et éruption manquent souvent avec les IPP.",
+    ("Collège universitaire des enseignants de néphrologie", "https://cuen.fr"), saisie=unique("+Interstitielle aiguë", "Glomérulaire à croissants", "Vasculaire thrombotique", "Obstructive basse")))
+C(Carte("v71-348-77", "348-12", "medicaments", "Un duo à surveiller", "unique", 3,
+    "Vancomycine et créatinine qui grimpe : quelle association fréquente incriminer ?",
+    ["Pipéracilline-tazobactam"],
+    ["Infection sévère à l’hôpital", "Changer de bêtalactamine"],
+    "Antibiotique",
+    "Le céfépime expose moins à cette toxicité rénale.",
+    ("Collège universitaire des enseignants de néphrologie", "https://cuen.fr"), saisie=unique("+Pipéracilline-tazobactam", "Amoxicilline", "Doxycycline", "Azithromycine")))
+C(Carte("v71-348-78", "348-12", "mecanismes", "Des urines couleur cola", "unique", 1,
+    "CPK à 50 000 et urines rouge-brun : quelle protéine obstrue les tubules ?",
+    ["Myoglobine"],
+    ["Muscle détruit", "Bandelette positive sans hématies"],
+    "Protéine",
+    "Le remplissage abondant et précoce protège le rein.",
+    ("Collège universitaire des enseignants de néphrologie", "https://cuen.fr"), saisie=unique("+Myoglobine", "Albumine", "Haptoglobine", "Ferritine")))

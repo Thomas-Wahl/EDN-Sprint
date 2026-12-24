@@ -252,3 +252,31 @@ C(Carte("tnmd-n3-aid1", "328-10", "prises-en-charge", "Aides techniques", "truef
     "Aides techniques",
     "Une aide technique est tout produit compensant une limitation d’activité pour l’autonomie (fauteuil roulant, déambulateur, canne, aides à la toilette) ; évaluation par un ergothérapeute en situation, préconisation par l’ergothérapeute, prescription médicale ; financement partiel LPPR par l’assurance maladie, complété par la prestation de compensation du handicap (MDPH) ou l’APA.",
     COFEMER, saisie=vrai_faux("V Évaluation par un ergothérapeute | Évaluation par un orthophoniste", "V PCH possible | PCH réservée aux enfants", "F Financement intégral par la LPPR | Financement partiel par la LPPR")))
+C(Carte("v71-328-01", "328-02", "sante-publique", "Ni molécule ni hormone", "unique", 2,
+    "Stent, pansement ou lit médicalisé : qu’est-ce qui les sépare d’un médicament ?",
+    ["Action non pharmacologique"],
+    ["Effet mécanique ou physique", "Marquage CE"],
+    "Critère",
+    "Un préservatif est aussi un dispositif médical.",
+    ("HAS · Développement de la prescription de thérapeutiques non médicamenteuses validées (2011) ; règlement (UE) 2017/745 sur les dispositifs médicaux", "https://www.has-sante.fr"), saisie=unique("+Action non pharmacologique", "Prix plus élevé", "Vente hors pharmacie", "Usage unique")))
+C(Carte("v71-328-02", "328-10", "prises-en-charge", "Vivre chez soi", "unique", 1,
+    "Barre d’appui, lève-personne, enfile-bas : quelle catégorie de matériel ?",
+    ["Aides techniques"],
+    ["Ergothérapeute", "Compenser une limitation"],
+    "Catégorie",
+    "Un essai au domicile évite les achats inutiles.",
+    ("COFEMER · Référentiel de médecine physique et de réadaptation, item 328", "https://www.cofemer.fr"), saisie=unique("+Aides techniques", "Aides humaines", "Dispositifs implantables", "Aides financières")))
+C(Carte("v71-328-03", "328-05", "medicaments", "Aider sans remplacer", "unique", 1,
+    "Attelle releveuse d’un pied tombant : à quelle définition répond-elle ?",
+    ["Appareil externe suppléant une fonction"],
+    ["Orthèse", "Ne remplace pas un segment"],
+    "Famille",
+    "La prothèse, elle, remplace un segment absent.",
+    ("COFEMER · Référentiel de médecine physique et de réadaptation, item 328", "https://www.cofemer.fr"), saisie=unique("+Appareil externe suppléant une fonction", "Implant remplaçant un os", "Greffon biologique autologue", "Médicament à libération lente")))
+C(Carte("v71-328-04", "328-10", "sante-publique", "Qui paie le lève-personne ?", "unique", 2,
+    "Fauteuil et aménagement du logement : quel droit ouvert à la MDPH les finance ?",
+    ["Prestation de compensation du handicap"],
+    ["Aides humaines aussi", "Avant 60 ans sauf exception"],
+    "Droit",
+    "Elle n’est pas soumise à condition de ressources.",
+    ("COFEMER · Référentiel de médecine physique et de réadaptation, item 328", "https://www.cofemer.fr"), saisie=unique("+Prestation de compensation du handicap", "Allocation de rentrée", "Prime d’activité", "Pension de réversion")))

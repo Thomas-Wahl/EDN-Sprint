@@ -1632,3 +1632,17 @@ C(Carte("v71-024-56", "024-13", "medicaments", "Changer tout de suite", "unique"
     "Adaptation",
     "Une échographie de référence vérifie la morphologie fœtale.",
     ("SFAR-CNGOF 2020 · Hypertension artérielle et grossesse", "https://www.cngof.fr"), saisie=unique("+Relais par labétalol", "Poursuite jusqu’à 20 SA", "Relais par ARA2", "Dose divisée par deux")))
+C(Carte("v71-024-57", "024-02", "prises-en-charge", "S’assurer que tout est parti", "unique", 1,
+    "Échographie deux semaines après une fausse couche médicamenteuse : dans quel but ?",
+    ["Vérifier la vacuité utérine"],
+    ["Rétention possible", "Aspiration si échec"],
+    "But",
+    "Une rétention expose au saignement et à l’infection.",
+    ("CNGOF 2014 · Pertes de grossesse", "https://doi.org/10.1016/j.jgyn.2014.10.004"), saisie=unique("+Vérifier la vacuité utérine", "Mesurer les ovaires", "Dater le cycle suivant", "Chercher un fibrome")))
+C(Carte("v71-024-58", "024-02", "maladies", "Le silence à l’écran", "unique", 1,
+    "Embryon de 9 mm immobile, sans battement : quel diagnostic ?",
+    ["Grossesse arrêtée"],
+    ["Plus de 7 mm", "Deuil à accompagner"],
+    "Diagnostic",
+    "Sous 7 mm, on recontrôle avant de conclure.",
+    ("CNGOF 2014 · Pertes de grossesse", "https://doi.org/10.1016/j.jgyn.2014.10.004"), saisie=unique("+Grossesse arrêtée", "Grossesse évolutive", "Grossesse molaire", "Grossesse ectopique")))

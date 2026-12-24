@@ -83,3 +83,10 @@ C(Carte("mint-a-def1", "327-01", "sante-publique", "Médecine intégrative", "ma
     "Définitions",
     "Médecine intégrative : associe à la médecine conventionnelle des interventions complémentaires dont l’efficacité est évaluée, dans un cadre coordonné. Médecine traditionnelle (OMS) : pratiques fondées sur les théories propres à une culture (chinoise, ayurvédique). Le médecin repère ce qui est dangereux (interactions, retard de soins).",
     SHS, saisie=appariement(("Médecine intégrative", "Cadre coordonné et évalué"), ("Médecine traditionnelle", "Théories propres à une culture"), ("Thérapie complémentaire", "Associée au traitement conventionnel"))))
+C(Carte("v71-327-01", "327-02", "prises-en-charge", "Méditer pour ne pas replonger", "unique", 2,
+    "Humeur rétablie après trois épisodes : à quoi sert un programme MBCT ?",
+    ["Prévention de la rechute dépressive"],
+    ["Huit séances en groupe", "Hors phase aiguë"],
+    "Indication",
+    "Son efficacité approche celle du traitement antidépresseur d’entretien.",
+    ("Inserm · Évaluations de l’hypnose (2015), de l’acupuncture (2014) et de la méditation ; HAS · Déremboursement de l’homéopathie (2019-2021) ; Miviludes", "https://www.inserm.fr"), saisie=unique("+Prévention de la rechute dépressive", "Traitement de la manie aiguë", "Sevrage de l’alcool", "Guérison de l’insomnie")))

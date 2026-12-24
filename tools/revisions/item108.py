@@ -2388,3 +2388,10 @@ C(Carte("v71-108-118", "108-17", "imagerie", "Le cœur perd ses nerfs", "unique"
     "Traceur",
     "Elle est normale dans la maladie d’Alzheimer.",
     ("HAS 2011 · Maladie d’Alzheimer et maladies apparentées : diagnostic", "https://www.has-sante.fr/jcms/c_1148883/fr/maladie-d-alzheimer-et-maladies-apparentees-diagnostic-et-prise-en-charge"), saisie=unique("+MIBG", "Thallium", "Technétium-HMPAO", "Iode 131")))
+C(Carte("v71-108-119", "108-01", "mecanismes", "L’interrupteur de l’éveil", "unique", 3,
+    "Vigilance fluctuante du confus : quelle formation du tronc est en cause ?",
+    ["Réticulée activatrice"],
+    ["Éveil et attention", "Projections diffuses"],
+    "Formation",
+    "Les troubles métaboliques la perturbent sans lésion visible.",
+    ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Réticulée activatrice", "Pyramidale", "Hippocampique", "Cérébelleuse")))

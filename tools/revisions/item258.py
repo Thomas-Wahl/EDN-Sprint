@@ -734,3 +734,24 @@ C(Carte("v71-258-13", "258-07", "imagerie", "Le rein en patte d’ours", "unique
     "Argument",
     "Une dérivation des urines s’impose.",
     ("Collège universitaire des enseignants de néphrologie (CUEN) · Référentiel, item 258", "https://www.cuen.fr"), saisie=unique("+Dilatation des cavités pyélocalicielles", "Petits reins hyperéchogènes", "Kystes corticaux multiples", "Angiomyolipome")))
+C(Carte("v71-258-14", "258-04", "prises-en-charge", "Une prise de sang par an", "unique", 1,
+    "Diabète de type 2 stable : quelle périodicité pour contrôler le rein ?",
+    ["Au moins annuelle"],
+    ["Avec l’albuminurie", "DFG estimé"],
+    "Périodicité",
+    "Un déclin rapide du DFG rapproche les contrôles.",
+    ("HAS 2011-2023 · Évaluation du débit de filtration glomérulaire et maladie rénale chronique ; KDIGO 2012 et 2024", "https://www.has-sante.fr"), saisie=unique("+Au moins annuelle", "Tous les cinq ans", "Une seule fois au diagnostic", "Tous les dix ans")))
+C(Carte("v71-258-15", "258-04", "medicaments", "Avant la gabapentine", "unique", 2,
+    "Créatinine demandée avant de prescrire de la gabapentine : dans quel but ?",
+    ["Adapter la posologie au DFG"],
+    ["Élimination urinaire", "Risque de surdosage"],
+    "But",
+    "Metformine, digoxine et anticoagulants oraux suivent la même règle.",
+    ("HAS 2011-2023 · Évaluation du débit de filtration glomérulaire et maladie rénale chronique ; KDIGO 2012 et 2024", "https://www.has-sante.fr"), saisie=unique("+Adapter la posologie au DFG", "Prévoir une dialyse préventive", "Choisir le goût du sirop", "Éviter une hépatite")))
+C(Carte("v71-258-16", "258-04", "biologie", "Peu de muscle, peu de créatinine", "unique", 2,
+    "Patient dénutri et sarcopénique : que penser du DFG calculé ?",
+    ["Surestimé"],
+    ["Masse musculaire faible", "Cystatine C utile"],
+    "Interprétation",
+    "Une créatinine « normale » peut cacher une insuffisance rénale.",
+    ("HAS 2011-2023 · Évaluation du débit de filtration glomérulaire et maladie rénale chronique ; KDIGO 2012 et 2024", "https://www.has-sante.fr"), saisie=unique("+Surestimé", "Exact", "Sous-estimé", "Ininterprétable chez l’homme")))

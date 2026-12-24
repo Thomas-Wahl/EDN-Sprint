@@ -135,3 +135,38 @@ C(Carte("hpsy-e3-psy1", "121-03", "prises-en-charge", "Handicap psychique : psyc
     "Approches",
     "Handicap psychique : psychothérapies de soutien, psychoéducation du patient et des familles (connaissance de la maladie, gestion des crises, réduction des rechutes et de l’expression émotionnelle), remédiation cognitive, entraînement aux habiletés sociales, TCC, réhabilitation psychosociale, pair-aidance.",
     AESP, saisie=multiple("+Psychoéducation des familles", "+Remédiation cognitive", "+Habiletés sociales", "Psychanalyse exclusive", "Hypnose seule")))
+C(Carte("v71-121-01", "121-04", "sante-publique", "Un café entre pairs", "unique", 2,
+    "GEM : que signifie ce sigle pour un usager en psychiatrie ?",
+    ["Groupe d’entraide mutuelle"],
+    ["Association d’usagers", "Pas un lieu de soins"],
+    "Lieu",
+    "On y vient sans prescription.",
+    ("AESP · Référentiel de psychiatrie, item 121 Handicap psychique", "https://www.asso-aesp.fr"), saisie=unique("+Groupe d’entraide mutuelle", "Gestion d’établissement médical", "Garde d’enfants malades", "Guide d’évaluation mentale")))
+C(Carte("v71-121-02", "121-05", "sante-publique", "Un certificat particulier", "unique", 2,
+    "Certificat circonstancié, coût forfaitaire : quel rédacteur ?",
+    ["Médecin de la liste du procureur"],
+    ["Certificat circonstancié", "Coût forfaitaire"],
+    "Rédacteur",
+    "Le médecin traitant peut donner son avis au confrère.",
+    ("Loi n° 2005-102 du 11 février 2005 ; Code civil art. 425 et suivants (protection juridique des majeurs)", "https://www.legifrance.gouv.fr"), saisie=unique("+Médecin de la liste du procureur", "Notaire de la famille", "Maire de la commune", "Infirmier coordinateur")))
+C(Carte("v71-121-03", "121-05", "sante-publique", "Qui signe la décision", "unique", 1,
+    "Majeur protégé : quel magistrat ouvre la mesure ?",
+    ["Juge des contentieux de la protection"],
+    ["Ancien juge des tutelles", "Tribunal judiciaire"],
+    "Magistrat",
+    "La mesure est limitée dans le temps et révisée.",
+    ("Loi n° 2005-102 du 11 février 2005 ; Code civil art. 425 et suivants (protection juridique des majeurs)", "https://www.legifrance.gouv.fr"), saisie=unique("+Juge des contentieux de la protection", "Juge d’instruction", "Juge de l’application des peines", "Juge des enfants")))
+C(Carte("v71-121-04", "121-02", "sante-publique", "Un service qui vient chez soi", "unique", 3,
+    "Schizophrène vivant seul, soins et courses difficiles : quel service vient à domicile ?",
+    ["SAMSAH"],
+    ["Équipe médico-sociale", "Orientation MDPH"],
+    "Service",
+    "Le SAVS offre un appui semblable sans volet soignant.",
+    ("AESP · Référentiel de psychiatrie, item 121 Handicap psychique", "https://www.asso-aesp.fr"), saisie=unique("+SAMSAH", "EHPAD", "CSAPA", "SESSAD")))
+C(Carte("v71-121-05", "121-04", "prises-en-charge", "Au-delà des symptômes", "unique", 2,
+    "Schizophrénie stabilisée : que vise la réhabilitation psychosociale ?",
+    ["Rétablissement et inclusion"],
+    ["Emploi, logement, relations", "Remédiation cognitive"],
+    "But",
+    "Elle s’appuie sur les forces de la personne.",
+    ("AESP · Référentiel de psychiatrie, item 121 Handicap psychique", "https://www.asso-aesp.fr"), saisie=unique("+Rétablissement et inclusion", "Hospitalisation prolongée et repos", "Sédation et surveillance", "Isolement et protection")))

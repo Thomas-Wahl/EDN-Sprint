@@ -1254,3 +1254,24 @@ C(Carte("v71-268-52", "268-06", "biologie", "Avant d’opérer la parathyroïde"
     "Dosage",
     "Sa carence majore la PTH.",
     ("Collège universitaire des enseignants de néphrologie · Référentiel", "https://www.cuen.fr"), saisie=unique("+Vitamine D", "Vitamine C", "Vitamine K", "Vitamine B12")))
+C(Carte("v71-268-53", "268-01", "mecanismes", "Le grand réservoir", "unique", 1,
+    "Où l’organisme stocke-t-il presque tout son calcium ?",
+    ["Squelette"],
+    ["Hydroxyapatite", "Environ 1 kg"],
+    "Réserve",
+    "Le plasma en contient moins de 1 %.",
+    ("Collège universitaire des enseignants de néphrologie · Référentiel", "https://www.cuen.fr"), saisie=unique("+Squelette", "Foie", "Muscles", "Plasma")))
+C(Carte("v71-268-54", "268-01", "mecanismes", "La vitamine devenue hormone", "unique", 2,
+    "Quelle hormone rénale fait entrer le calcium des aliments ?",
+    ["Calcitriol"],
+    ["1,25-dihydroxyvitamine D", "Entérocyte"],
+    "Hormone",
+    "Sa synthèse chute dans l’insuffisance rénale chronique.",
+    ("Collège universitaire des enseignants de néphrologie · Référentiel", "https://www.cuen.fr"), saisie=unique("+Calcitriol", "Calcitonine", "Aldostérone", "Érythropoïétine")))
+C(Carte("v71-268-55", "268-01", "biologie", "Un garrot trop long", "unique", 2,
+    "Prélèvement laborieux, garrot serré cinq minutes : que devient le calcium total ?",
+    ["Il l’augmente"],
+    ["Hémoconcentration locale", "Refaire sans garrot"],
+    "Effet",
+    "La protidémie monte en même temps.",
+    ("Collège universitaire des enseignants de néphrologie · Référentiel", "https://www.cuen.fr"), saisie=unique("+Il l’augmente", "Il l’abaisse", "Il le rend indosable", "Il ne change rien")))

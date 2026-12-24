@@ -1113,3 +1113,38 @@ C(Carte("v71-128-46", "128-04", "sante-publique", "Des règles arrêtées trop t
     "Facteur",
     "Un traitement hormonal est proposé dans ce cas jusqu’à 50 ans environ.",
     ("SFR-GRIO · Actualisation des recommandations du traitement de l’ostéoporose post-ménopausique, Joint Bone Spine 2018", "https://doi.org/10.1016/j.jbspin.2018.02.009"), saisie=unique("+Ménopause précoce", "Premières règles tardives", "Première grossesse", "Première contraception")))
+C(Carte("v71-128-47", "128-09", "imagerie", "Les vertèbres qui cèdent", "unique", 2,
+    "Fracture vertébrale par fragilité : entre quels étages siège-t-elle d’ordinaire ?",
+    ["T7 à L2"],
+    ["Charnière thoracolombaire", "Au-dessus de T4 : suspect"],
+    "Siège",
+    "Une fracture haute fait chercher un cancer.",
+    ("COFER · Collège français des enseignants en rhumatologie, item 128", "https://www.rhumatologie.asso.fr"), saisie=unique("+T7 à L2", "C1 à C4", "T1 à T4", "S1 à S3")))
+C(Carte("v71-128-48", "128-09", "imagerie", "Le mur tient", "unique", 1,
+    "Fracture vertébrale bénigne à la radio : que devient le mur postérieur ?",
+    ["Respecté"],
+    ["Pas de recul", "Pédicules visibles"],
+    "Aspect",
+    "Un recul fait chercher une lésion maligne ou un traumatisme.",
+    ("COFER · Collège français des enseignants en rhumatologie, item 128", "https://www.rhumatologie.asso.fr"), saisie=unique("+Respecté", "Rompu", "Soufflé", "Lysé")))
+C(Carte("v71-128-49", "128-09", "imagerie", "Une vertèbre borgne", "unique", 2,
+    "Vertèbre tassée de face : quelle anomalie oriente vers un cancer ?",
+    ["Pédicule effacé"],
+    ["Vertèbre « borgne »", "Mur postérieur atteint"],
+    "Signe",
+    "Une IRM précise l’extension épidurale.",
+    ("COFER · Collège français des enseignants en rhumatologie, item 128", "https://www.rhumatologie.asso.fr"), saisie=unique("+Pédicule effacé", "Plateau supérieur creusé", "Ostéophyte latéral", "Pincement discal")))
+C(Carte("v71-128-50", "128-02", "sante-publique", "Tomber sur la main", "unique", 1,
+    "Chute sur la paume, avertissement : quelle première fracture ?",
+    ["Poignet"],
+    ["Chute sur la paume", "Avertissement"],
+    "Siège",
+    "Elle doit faire mesurer la densité osseuse.",
+    ("COFER · Collège français des enseignants en rhumatologie, item 128", "https://www.rhumatologie.asso.fr"), saisie=unique("+Poignet", "Hanche", "Vertèbre", "Bassin")))
+C(Carte("v71-128-51", "128-03", "medicaments", "Bloquer l’ostéoclaste", "unique", 2,
+    "Dénosumab tous les six mois : quelle molécule neutralise-t-il ?",
+    ["RANKL"],
+    ["Anticorps", "Rebond à l’arrêt"],
+    "Cible",
+    "L’arrêt sans relais expose à des fractures vertébrales multiples.",
+    ("COFER · Collège français des enseignants en rhumatologie, item 128", "https://www.rhumatologie.asso.fr"), saisie=unique("+RANKL", "Sclérostine", "PTH", "IL-6")))

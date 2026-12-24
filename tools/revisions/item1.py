@@ -364,3 +364,24 @@ C(Carte("v71-001-04", "001-09", "sante-publique", "Se mettre à sa place, et le 
     "Définition",
     "La distinction entre soi et l’autre est gardée.",
     ("Collège des enseignants de sciences humaines et sociales en médecine · Référentiel, item 1 Relation médecin-malade", "https://www.cnfu-shs.fr"), saisie=unique("+Comprendre le ressenti et le signifier", "Éprouver soi-même la douleur du patient", "Rassurer le patient à tout prix", "Consoler par le contact physique")))
+C(Carte("v71-001-05", "001-05", "sante-publique", "Ce que le patient croit", "unique", 2,
+    "« Mon diabète vient d’une émotion » : comment nomme-t-on cette idée ?",
+    ["Croyances du patient sur sa maladie"],
+    ["Cause, évolution, contrôle", "Influence l’observance"],
+    "Notion",
+    "Les explorer améliore l’adhésion au traitement.",
+    ("Collège des enseignants de sciences humaines et sociales en médecine · Référentiel, item 1 Relation médecin-malade", "https://www.cnfu-shs.fr"), saisie=unique("+Croyances du patient sur sa maladie", "Délire de persécution", "Mensonge volontaire", "Diagnostic médical")))
+C(Carte("v71-001-06", "001-01", "sante-publique", "Un texte fondateur", "unique", 1,
+    "Accès direct au dossier et consentement : quel texte les garantit ?",
+    ["Loi du 4 mars 2002"],
+    ["Dite loi Kouchner", "Droits des malades"],
+    "Texte",
+    "Elle crée aussi l’indemnisation de l’aléa thérapeutique.",
+    ("Collège des enseignants de sciences humaines et sociales en médecine · Référentiel, item 1 Relation médecin-malade", "https://www.cnfu-shs.fr"), saisie=unique("+Loi du 4 mars 2002", "Loi du 1er juillet 1901", "Loi du 9 décembre 1905", "Loi du 31 décembre 1970")))
+C(Carte("v71-001-07", "001-11", "sante-publique", "Il a repris à Noël", "unique", 1,
+    "Fumeur qui a repris après trois mois : que dit le modèle de Prochaska ?",
+    ["Partie normale du processus"],
+    ["Cycle, pas ligne droite", "Sans culpabiliser"],
+    "Interprétation",
+    "Plusieurs tentatives précèdent souvent l’arrêt durable.",
+    ("Miller WR, Rollnick S · L’entretien motivationnel (3e édition, 2013)", "https://www.guilford.com"), saisie=unique("+Partie normale du processus", "Échec définitif", "Preuve de mauvaise volonté", "Contre-indication à un nouvel essai")))

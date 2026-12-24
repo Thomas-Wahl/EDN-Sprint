@@ -17,10 +17,10 @@ EDN Sprint est un jeu de révision pour les épreuves dématérialisées nationa
 
 | Repère | Valeur |
 | --- | --- |
-| Questions | 46 777, dont 8 506 ajoutées en v70 et 12 551 en v71 |
+| Questions | 47 118, dont 8 506 ajoutées en v70 et 12 892 en v71 |
 | Objectifs officiels couverts | 4 879 sur 4 879, au moins 2 questions chacun |
 | Rang des objectifs | A 2 717, B 2 155, LCA 7 |
-| Questions avec reformulations | 46 777, soit toutes |
+| Questions avec reformulations | 47 118, soit toutes |
 | Formats | choix unique, choix multiple, vrai/faux, appariement, tri, ordre, saisie, curseur, intervalle |
 
 `python3 -B tools/build_content.py` affiche le nombre de questions et d'objectifs à jour.

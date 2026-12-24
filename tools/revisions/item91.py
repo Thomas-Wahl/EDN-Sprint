@@ -1132,3 +1132,17 @@ C(Carte("v71-091-38", "091-07", "signes", "Tout un côté, à parts égales", "u
     "Siège",
     "Une atteinte corticale prédomine sur la face et le bras ou sur la jambe.",
     ("Collège des enseignants de neurologie · Référentiel, item 91", "https://www.cen-neurologie.fr"), saisie=unique("+Capsule interne", "Cortex pariétal", "Cervelet", "Moelle lombaire")))
+C(Carte("v71-091-39", "091-10", "biologie", "Un doigt piqué d’abord", "unique", 1,
+    "Aphasie brutale : à quoi sert le dextro avant l’imagerie ?",
+    ["Éliminer une hypoglycémie"],
+    ["Imitateur d’AVC", "Resucrage immédiat"],
+    "But",
+    "Un déficit focal peut disparaître dès la correction.",
+    ("Collège des enseignants de neurologie · Référentiel, item 91", "https://www.cen-neurologie.fr"), saisie=unique("+Éliminer une hypoglycémie", "Choisir le contraste", "Dater le déficit", "Prévoir une craniotomie")))
+C(Carte("v71-091-40", "091-10", "imagerie", "Une cause à chercher dans le cœur", "unique", 3,
+    "Infarctus cérébral cryptogénique à 35 ans : quelle imagerie cardiaque discuter ?",
+    ["Échographie transœsophagienne"],
+    ["Foramen ovale perméable", "Sonde avalée"],
+    "Examen",
+    "L’épreuve de contraste révèle un passage entre les oreillettes.",
+    ("Collège des enseignants de neurologie · Référentiel, item 91", "https://www.cen-neurologie.fr"), saisie=unique("+Échographie transœsophagienne", "Coronarographie", "Scintigraphie myocardique", "Radiographie de face")))

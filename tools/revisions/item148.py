@@ -1435,3 +1435,38 @@ C(Carte("v71-148-49", "148-02", "maladies", "Une boule au fond du sinus", "uniqu
     "Diagnostic",
     "On l’enlève par méatotomie, sans antifongique.",
     ("SPILF-SFP-GPIP · Infections respiratoires hautes (2021)", "https://www.infectiologie.com"), saisie=unique("+Balle fongique", "Mucocèle", "Papillome inversé", "Polypose nasale")))
+C(Carte("v71-148-50", "148-04", "germes", "Le nez qui coule", "unique", 1,
+    "Rhinorrhée et fièvre modérée d’un enfant de crèche : quelle origine ?",
+    ["Virale"],
+    ["Rhinovirus", "Guérison en dix jours"],
+    "Origine",
+    "Un antibiotique ne change ni la durée ni les complications.",
+    ("SPILF-SFP-GPIP · Infections respiratoires hautes (2021)", "https://www.infectiologie.com"), saisie=unique("+Virale", "Bactérienne", "Fongique", "Allergique")))
+C(Carte("v71-148-51", "148-04", "medicaments", "Du sérum et de la patience", "unique", 1,
+    "Enfant enrhumé et fébrile, gênant ses nuits : que prescrire ?",
+    ["Lavages de nez et antipyrétique"],
+    ["Sérum physiologique", "Paracétamol"],
+    "Traitement",
+    "Une fièvre au-delà de trois jours fait réexaminer l’enfant.",
+    ("SPILF-SFP-GPIP · Infections respiratoires hautes (2021)", "https://www.infectiologie.com"), saisie=unique("+Lavages de nez et antipyrétique", "Amoxicilline et corticoïde", "Antitussif et antihistaminique", "Vasoconstricteur et mucolytique")))
+C(Carte("v71-148-52", "148-04", "sante-publique", "Encore malade !", "unique", 2,
+    "Petit en collectivité : combien de rhumes annuels rester serein ?",
+    ["6 à 8"],
+    ["Première année de crèche", "Croissance normale"],
+    "Nombre",
+    "Le chiffre décroît après 6 ans.",
+    ("SPILF-SFP-GPIP · Infections respiratoires hautes (2021)", "https://www.infectiologie.com"), saisie=unique("+6 à 8", "1 à 2", "15 à 20", "25 à 30")))
+C(Carte("v71-148-53", "148-04", "medicaments", "Un spray à bannir", "unique", 2,
+    "Nez bouché du petit enfant : quel type de goutte peut provoquer convulsions ou bradycardie ?",
+    ["Vasoconstricteur"],
+    ["Contre-indiqué avant 15 ans", "Passage systémique"],
+    "Médicament",
+    "Le lavage au sérum salé suffit.",
+    ("SPILF-SFP-GPIP · Infections respiratoires hautes (2021)", "https://www.infectiologie.com"), saisie=unique("+Vasoconstricteur", "Sérum physiologique", "Eau de mer isotonique", "Larme artificielle")))
+C(Carte("v71-148-54", "148-04", "signes", "Jaune ne veut pas dire antibiotique", "unique", 1,
+    "Mouchage jaune-vert au quatrième jour, enfant en forme : qu’en conclure ?",
+    ["Évolution banale du rhume"],
+    ["Polynucléaires morts", "Pas d’antibiotique"],
+    "Interprétation",
+    "Un écoulement d’un seul côté et fétide a un autre sens.",
+    ("SPILF-SFP-GPIP · Infections respiratoires hautes (2021)", "https://www.infectiologie.com"), saisie=unique("+Évolution banale du rhume", "Surinfection à traiter", "Sinusite ethmoïdale", "Corps étranger nasal")))

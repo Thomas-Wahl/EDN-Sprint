@@ -938,3 +938,10 @@ C(Carte("v71-115-37", "115-04", "medicaments", "Le gel et le soleil", "unique", 
     "Produit",
     "Il faut se protéger du soleil deux semaines après l’arrêt.",
     ("Collège des enseignants en dermatologie de France (CEDEF) · Item 115, toxidermies", "https://www.sfdermato.org"), saisie=unique("+Kétoprofène", "Diclofénac", "Paracétamol", "Lidocaïne")))
+C(Carte("v71-115-38", "115-02", "mecanismes", "Une allergie à cellules", "unique", 2,
+    "Éruption maculopapuleuse au huitième jour d’un antibiotique : quel mécanisme ?",
+    ["Hypersensibilité retardée T"],
+    ["4 à 14 jours", "Lymphocytes"],
+    "Mécanisme",
+    "Lors d’une réintroduction, elle survient plus vite.",
+    ("Collège des enseignants en dermatologie de France (CEDEF) · Item 115, toxidermies", "https://www.sfdermato.org"), saisie=unique("+Hypersensibilité retardée T", "Hypersensibilité immédiate à IgE", "Toxicité directe dose-dépendante", "Dépôts de complexes immuns")))

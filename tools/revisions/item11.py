@@ -1290,3 +1290,31 @@ C(Carte("v71-011-59", "011-03", "sante-publique", "Ce que l’on cherche à la m
     "Objet",
     "Sa saisie peut être ordonnée.",
     ("HAS · Repérage des femmes victimes de violences au sein du couple (2019)", "https://www.has-sante.fr"), saisie=unique("+Arme à feu", "Ordinateur partagé", "Voiture familiale", "Alcool de cuisine")))
+C(Carte("v71-011-60", "011-04", "sante-publique", "Protéger malgré elle", "unique", 3,
+    "Emprise et risque de mort, elle refuse toute aide : que permet la loi ?",
+    ["Signaler au procureur en l’informant"],
+    ["Loi de 2020", "Exception au secret"],
+    "Conduite",
+    "Le médecin s’efforce d’abord d’obtenir l’accord de la victime.",
+    ("HAS · Repérage des femmes victimes de violences au sein du couple (2019)", "https://www.has-sante.fr"), saisie=unique("+Signaler au procureur en l’informant", "Prévenir le conjoint par courrier", "Ne rien écrire au dossier", "Attendre son accord écrit")))
+C(Carte("v71-011-61", "011-04", "complications", "Un cou marqué", "unique", 1,
+    "Conjoint violent, étranglement et arme au domicile : comment coter le risque ?",
+    ["Danger grave et immédiat"],
+    ["Mise à l’abri", "Signalement possible"],
+    "Risque",
+    "La strangulation multiplie le risque de féminicide.",
+    ("HAS · Repérage des femmes victimes de violences au sein du couple (2019)", "https://www.has-sante.fr"), saisie=unique("+Danger grave et immédiat", "Danger faible et lointain", "Danger théorique seul", "Danger limité aux enfants")))
+C(Carte("v71-011-62", "011-04", "prises-en-charge", "Un appel, une patrouille", "unique", 2,
+    "Ex-conjoint interdit de contact qui rôde encore : que peut attribuer le procureur ?",
+    ["Téléphone grave danger"],
+    ["Plateforme d’assistance", "Six mois renouvelables"],
+    "Dispositif",
+    "Le bracelet anti-rapprochement peut le compléter.",
+    ("HAS · Repérage des femmes victimes de violences au sein du couple (2019)", "https://www.has-sante.fr"), saisie=unique("+Téléphone grave danger", "Bracelet de piscine", "Caméra individuelle", "Alarme incendie")))
+C(Carte("v71-011-63", "011-04", "sante-publique", "Écrire ce que l’on voit", "unique", 1,
+    "Ecchymoses après des coups du conjoint : quel document rédiger et remettre ?",
+    ["Certificat médical initial"],
+    ["Dires entre guillemets", "Jours d’ITT"],
+    "Document",
+    "Il se remet à la victime en main propre et jamais à un tiers.",
+    ("HAS · Repérage des femmes victimes de violences au sein du couple (2019)", "https://www.has-sante.fr"), saisie=unique("+Certificat médical initial", "Certificat de décès", "Certificat prénuptial", "Certificat de bonne santé")))

@@ -1197,3 +1197,38 @@ C(Carte("v71-311-56", "311-05", "imagerie", "Regarder la tête seulement si", "u
     "Indication",
     "Ce n’est pas un examen de routine.",
     ("CCAFU · Recommandations cancer du rein (2022-2024)", "https://www.urofrance.org"), saisie=unique("+Si signes neurologiques", "Si créatinine élevée", "Si tumeur bilatérale", "Si patient de moins de 60 ans")))
+C(Carte("v71-311-57", "311-06", "prises-en-charge", "Bien rond, bien noir", "unique", 1,
+    "Lésion rénale anéchogène à paroi fine : que prévoir ensuite ?",
+    ["Pas de suivi"],
+    ["Bosniak I", "Bénin"],
+    "Conduite",
+    "Un adulte sur trois en a après 50 ans.",
+    ("Silverman SG et al. · Classification de Bosniak, version 2019", "https://doi.org/10.1148/radiol.2019182646"), saisie=unique("+Pas de suivi", "Ponction évacuatrice", "Néphrectomie partielle", "Scanner semestriel")))
+C(Carte("v71-311-58", "311-06", "imagerie", "Le kyste qui intrigue", "unique", 2,
+    "Kyste du rein aux parois irrégulières à l’échographie : comment le caractériser ?",
+    ["Scanner avec classification de Bosniak"],
+    ["Avec injection", "Rehaussement des cloisons"],
+    "Examen",
+    "L’IRM ou l’échographie de contraste sont des alternatives.",
+    ("Silverman SG et al. · Classification de Bosniak, version 2019", "https://doi.org/10.1148/radiol.2019182646"), saisie=unique("+Scanner avec classification de Bosniak", "Urographie intraveineuse simple", "Scintigraphie au DMSA", "Cystoscopie souple")))
+C(Carte("v71-311-59", "311-06", "scores", "Du tissu dans le kyste", "unique", 2,
+    "Bourgeon charnu rehaussé dans un kyste rénal : quel stade de Bosniak ?",
+    ["Stade IV"],
+    ["Neuf fois sur dix malin", "Chirurgie"],
+    "Stade",
+    "Le stade III comporte environ une chance sur deux de malignité.",
+    ("Silverman SG et al. · Classification de Bosniak, version 2019", "https://doi.org/10.1148/radiol.2019182646"), saisie=unique("+Stade IV", "Stade I", "Stade II", "Stade IIF")))
+C(Carte("v71-311-60", "311-06", "imagerie", "Du sang dans le kyste", "unique", 3,
+    "Kyste rénal hémorragique : que voit la sonde dans la lésion ?",
+    ["Échos internes"],
+    ["Contenu impur", "Renforcement moindre"],
+    "Aspect",
+    "Un kyste infecté peut avoir la même image.",
+    ("Silverman SG et al. · Classification de Bosniak, version 2019", "https://doi.org/10.1148/radiol.2019182646"), saisie=unique("+Échos internes", "Vide sonore parfait", "Double contour osseux", "Queue de comète")))
+C(Carte("v71-311-61", "311-06", "maladies", "Des reins énormes", "unique", 1,
+    "Gros reins bosselés, HTA à 35 ans, mère greffée : quelle maladie ?",
+    ["Polykystose autosomique dominante"],
+    ["PKD1", "Kystes hépatiques"],
+    "Maladie",
+    "Un anévrisme cérébral se cherche en cas d’antécédent familial.",
+    ("Silverman SG et al. · Classification de Bosniak, version 2019", "https://doi.org/10.1148/radiol.2019182646"), saisie=unique("+Polykystose autosomique dominante", "Syndrome d’Alport", "Sclérose tubéreuse", "Néphronophtise")))

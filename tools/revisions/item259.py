@@ -941,3 +941,17 @@ C(Carte("v71-259-32", "259-09", "seuils", "Le sang qui caille", "unique", 3,
     "Albuminémie",
     "Le risque est le plus grand dans la glomérulonéphrite extramembraneuse.",
     ("Collège universitaire des enseignants de néphrologie (CUEN) · Item 259", "https://www.cuen.fr"), saisie=unique("+< 20-25 g/L", "< 40-45 g/L", "< 30-35 g/L", "< 5-10 g/L")))
+C(Carte("v71-259-33", "259-07", "complications", "Un sang qui coagule", "unique", 2,
+    "Syndrome néphrotique : quelle anomalie du sang annonce la thrombose ?",
+    ["Albuminémie très basse"],
+    ["Fuite d’antithrombine", "Veine rénale"],
+    "Anomalie",
+    "La glomérulonéphrite extramembraneuse y expose le plus.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Item 259", "https://www.cuen.fr"), saisie=unique("+Albuminémie très basse", "Cholestérol modérément haut", "Natrémie normale", "Hémoglobine normale")))
+C(Carte("v71-259-34", "259-07", "seuils", "Le seuil de l’anticoagulant", "unique", 3,
+    "Néphrotique alité : en dessous de quelle albuminémie prévenir les thromboses ?",
+    ["Inférieure à 20-25 g/L"],
+    ["HBPM ou AVK", "Selon le risque hémorragique"],
+    "Seuil",
+    "Mobilisation et correction d’une hypovolémie complètent la prévention.",
+    ("Collège universitaire des enseignants de néphrologie (CUEN) · Item 259", "https://www.cuen.fr"), saisie=unique("+Inférieure à 20-25 g/L", "Inférieure à 40-45 g/L", "Inférieure à 35-38 g/L", "Inférieure à 5-8 g/L")))

@@ -139,3 +139,10 @@ C(Carte("v71-119-02", "119-01", "sante-publique", "Le malade qui sait", "unique"
     "Place",
     "Il nourrit l’éducation thérapeutique.",
     ("Collège des enseignants de SHS en santé · Référentiel, item 119 Soins et accompagnement dans la maladie chronique et le handicap", "https://www.cdshs.fr"), saisie=unique("+Complémentaire des savoirs médicaux", "Supérieur aux savoirs médicaux", "Sans valeur pour l’équipe", "Réservé aux associations")))
+C(Carte("v71-119-03", "119-02", "sante-publique", "Garder son emploi", "unique", 1,
+    "Sclérose en plaques et bureau à aménager : quelle reconnaissance demander ?",
+    ["RQTH"],
+    ["MDPH", "Obligation d’emploi de 6 %"],
+    "Statut",
+    "Le salarié n’est pas obligé d’en informer son employeur.",
+    ("Loi n° 2005-102 pour l’égalité des droits et des chances ; OMS · Classification internationale du fonctionnement (CIF, 2001)", "https://www.legifrance.gouv.fr"), saisie=unique("+RQTH", "CMU", "AGIRC", "RTT")))

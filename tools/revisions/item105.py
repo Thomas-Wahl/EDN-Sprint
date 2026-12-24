@@ -1470,3 +1470,24 @@ C(Carte("v71-105-70", "105-01", "seuils", "Deux, et pas le même jour", "unique"
     "Critère",
     "Des crises groupées en une journée comptent pour une.",
     ("ILAE 2014 · Définition clinique pratique de l’épilepsie", "https://doi.org/10.1111/epi.12550"), saisie=unique("+2 à plus de 24 h", "1 seule suffit toujours", "5 en un an", "2 dans l’heure")))
+C(Carte("v71-105-71", "105-11", "medicaments", "Par le rectum", "unique", 2,
+    "Convulsions de l’enfant à domicile : combien de diazépam par voie rectale ?",
+    ["0,5 mg/kg"],
+    ["Sans dépasser 10 mg", "Après cinq minutes"],
+    "Dose",
+    "Le midazolam buccal est l’alternative la plus simple.",
+    ("SRLF-SFMU 2018 · Prise en charge de l’état de mal épileptique", "https://doi.org/10.1007/s13546-018-1428-3"), saisie=unique("+0,5 mg/kg", "0,05 mg/kg", "5 mg/kg", "2 mg/kg")))
+C(Carte("v71-105-72", "105-05", "medicaments", "L’antibiotique qui fait convulser", "unique", 2,
+    "Bêtalactamine à risque chez l’épileptique : laquelle éviter surtout ?",
+    ["Imipénème"],
+    ["Carbapénème", "Risque accru si insuffisance rénale"],
+    "Antibiotique",
+    "Le méropénème expose moins à ce risque.",
+    ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Imipénème", "Amoxicilline orale", "Céfalexine", "Pénicilline V")))
+C(Carte("v71-105-73", "105-05", "prises-en-charge", "Un loisir interdit", "unique", 1,
+    "Épileptique avec crises persistantes : quel loisir aquatique refuser formellement ?",
+    ["Plongée sous-marine"],
+    ["Bouteille et profondeur", "Noyade assurée"],
+    "Loisir",
+    "La baignade se fait accompagnée et prévenue.",
+    ("Collège des enseignants de neurologie · Référentiel", "https://www.cen-neurologie.fr"), saisie=unique("+Plongée sous-marine", "Aquagym encadrée", "Pêche au bord", "Marche dans l’eau")))

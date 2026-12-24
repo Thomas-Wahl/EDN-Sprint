@@ -2090,3 +2090,31 @@ C(Carte("v71-203-92", "203-06", "etiologies", "Un sang couleur chocolat", "uniqu
     "Anomalie",
     "Le bleu de méthylène est contre-indiqué en cas de déficit en G6PD.",
     ("Collège des enseignants de pneumologie · Dyspnée", "https://cep-pneumo.org"), saisie=unique("+Méthémoglobinémie", "Carboxyhémoglobine", "Drépanocytose", "Thalassémie")))
+C(Carte("v71-203-93", "203-07", "biologie", "Le cœur innocenté", "unique", 2,
+    "Essoufflement brutal aux urgences : quel BNP oriente hors du cœur ?",
+    ["< 100 pg/mL"],
+    ["Excellente valeur négative", "Prudence si obésité"],
+    "Seuil",
+    "Au-dessus de 400 pg/mL, l’origine cardiaque est probable.",
+    ("Collège des enseignants de pneumologie · Dyspnée", "https://cep-pneumo.org"), saisie=unique("+< 100 pg/mL", "< 400 pg/mL", "< 900 pg/mL", "< 1 800 pg/mL")))
+C(Carte("v71-203-94", "203-07", "biologie", "Un score bas", "unique", 1,
+    "Dyspnée aiguë, score de Genève bas : quel dosage peut écarter l’embolie ?",
+    ["D-dimères"],
+    ["Seuil ajusté à l’âge", "Utile s’il est négatif"],
+    "Dosage",
+    "Positif, il ne prouve rien et mène à l’angioscanner.",
+    ("Collège des enseignants de pneumologie · Dyspnée", "https://cep-pneumo.org"), saisie=unique("+D-dimères", "Fibrinogène", "Troponine", "Plaquettes")))
+C(Carte("v71-203-95", "203-07", "imagerie", "La sonde avant tout", "unique", 2,
+    "Détresse respiratoire indéplaçable : quel examen montre lignes B et glissement ?",
+    ["Échographie pulmonaire"],
+    ["Au lit", "Deux minutes"],
+    "Examen",
+    "Le protocole BLUE en fait un arbre décisionnel.",
+    ("Collège des enseignants de pneumologie · Dyspnée", "https://cep-pneumo.org"), saisie=unique("+Échographie pulmonaire", "Scintigraphie de ventilation", "Bronchoscopie souple", "Spirométrie")))
+C(Carte("v71-203-96", "203-07", "imagerie", "Le cliché de base", "unique", 1,
+    "Dyspnée aiguë hospitalisée : quel cliché oriente vite vers la cause ?",
+    ["Radiographie de thorax"],
+    ["Transparence, silhouette, culs-de-sac", "Peu irradiant"],
+    "Cliché",
+    "Normale, elle fait penser à l’embolie pulmonaire.",
+    ("Collège des enseignants de pneumologie · Dyspnée", "https://cep-pneumo.org"), saisie=unique("+Radiographie de thorax", "Radiographie des sinus", "Radiographie du rachis", "Radiographie du gril costal")))

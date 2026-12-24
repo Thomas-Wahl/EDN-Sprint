@@ -552,3 +552,10 @@ C(Carte("v71-120-15", "120-02", "signes", "Bord du lit, puis debout", "unique", 
     "Manœuvre",
     "Le soignant se place devant pour rassurer et retenir.",
     ("Collège national des enseignants de gériatrie (CNEG) · Référentiel, item 120 Complications de l’immobilité et du décubitus", "https://www.sfgg.org"), saisie=unique("+S’asseoir et se lever", "Compter à rebours", "Dessiner une horloge", "Serrer la main")))
+C(Carte("v71-120-16", "120-04", "sante-publique", "Le lit fait fondre", "unique", 2,
+    "Repos strict au lit d’un octogénaire : quelle force perd-il chaque jour ?",
+    ["1 à 5 %"],
+    ["Quadriceps surtout", "Récupération longue"],
+    "Perte",
+    "Trois semaines de lit peuvent coûter l’autonomie.",
+    ("Collège national des enseignants de gériatrie (CNEG) · Référentiel, item 120 Complications de l’immobilité et du décubitus", "https://www.sfgg.org"), saisie=unique("+1 à 5 %", "0,01 %", "15 à 20 %", "30 à 50 %")))

@@ -171,3 +171,10 @@ C(Carte("v71-140-03", "140-08", "sante-publique", "Juge de l’hôpital", "uniqu
     "Juge",
     "En clinique privée, c’est le tribunal judiciaire. Le Conseil d’État juge en appel.",
     ("Loi n° 2016-87 du 2 février 2016 créant de nouveaux droits en faveur des malades et des personnes en fin de vie (Claeys-Leonetti)", "https://www.legifrance.gouv.fr"), saisie=unique("+Tribunal administratif", "Tribunal de police", "Conseil de prud’hommes", "Cour d’assises")))
+C(Carte("v71-140-04", "140-03", "prises-en-charge", "Il ne veut pas savoir", "unique", 2,
+    "Cancer métastatique, « ce n’est qu’un kyste », dit-il : quelle attitude ?",
+    ["Respecter sans forcer"],
+    ["Mécanisme de défense", "Rester disponible"],
+    "Attitude",
+    "On explore ce qu’il sait et souhaite savoir.",
+    ("Collège national des enseignants pour la formation universitaire en soins palliatifs · Référentiel, items 139-140", "https://www.sfap.org"), saisie=unique("+Respecter sans forcer", "Répéter le mot cancer", "Convoquer la famille", "Demander un avis psychiatrique d’office")))

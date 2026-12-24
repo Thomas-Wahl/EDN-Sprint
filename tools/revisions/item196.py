@@ -1133,3 +1133,31 @@ C(Carte("v71-196-33", "196-09", "complications", "L’annulaire ne se relève pl
     "Structure",
     "La tête de l’ulna l’a usé.",
     ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 196", "https://www.lecofer.org"), saisie=unique("+Tendon extenseur", "Nerf médian", "Ligament annulaire", "Tendon fléchisseur profond")))
+C(Carte("v71-196-34", "196-04", "biologie", "Un anticorps qui prédit", "unique", 2,
+    "PR avec anti-CCP à titre fort : quelle évolution des articulations craindre ?",
+    ["Érosions plus fréquentes"],
+    ["Facteur de mauvais pronostic", "Traiter tôt"],
+    "Évolution",
+    "Le tabac favorise leur apparition.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 196", "https://www.lecofer.org"), saisie=unique("+Érosions plus fréquentes", "Guérison spontanée", "Ankylose du rachis", "Tophus sous-cutanés")))
+C(Carte("v71-196-35", "196-04", "biologie", "Une bandelette dans le bilan", "unique", 2,
+    "Polyarthrite récente : pourquoi rechercher sang et protéines dans les urines ?",
+    ["Dépister une atteinte rénale"],
+    ["Lupus ou vascularite", "Avant l’AINS"],
+    "But",
+    "Une anomalie fait contrôler le diagnostic.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 196", "https://www.lecofer.org"), saisie=unique("+Dépister une atteinte rénale", "Confirmer une goutte", "Mesurer l’observance", "Doser les corticoïdes")))
+C(Carte("v71-196-36", "196-04", "biologie", "Une seringue jaune", "unique", 2,
+    "Genou gonflé d’une polyarthrite rhumatoïde : que montre la ponction ?",
+    ["Inflammatoire, sans cristaux"],
+    ["Polynucléaires nombreux", "Culture stérile"],
+    "Aspect",
+    "Il compte en général plus de 2 000 éléments par mm³.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 196", "https://www.lecofer.org"), saisie=unique("+Inflammatoire, sans cristaux", "Mécanique, pauvre en cellules", "Purulent, avec bactéries", "Hématique, avec graisse")))
+C(Carte("v71-196-37", "196-04", "imagerie", "Ne pas s’arrêter aux mains", "unique", 2,
+    "Mains normales à la radio, PR débutante : où guetter les érosions ?",
+    ["Avant-pieds"],
+    ["Cinquième métatarsien", "Parfois sans douleur"],
+    "Siège",
+    "On refait les clichés chaque année au début.",
+    ("Collège français des enseignants en rhumatologie (COFER) · Référentiel, item 196", "https://www.lecofer.org"), saisie=unique("+Avant-pieds", "Genoux", "Rachis lombaire", "Épaules")))

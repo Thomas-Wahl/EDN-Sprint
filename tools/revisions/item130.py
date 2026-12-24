@@ -870,3 +870,17 @@ C(Carte("v71-130-30", "130-16", "signes", "Un cœur sans douleur", "unique", 2,
     "Symptômes",
     "L’ECG doit être facile à demander.",
     ("Collège national des enseignants de gériatrie (CNEG) · Référentiel de gériatrie, item 130", "https://www.sfgg.org"), saisie=unique("+Dyspnée ou malaise", "Toux et expectoration", "Prurit et ictère", "Fièvre et frissons")))
+C(Carte("v71-130-31", "130-10", "seuils", "Une boîte bien remplie", "unique", 1,
+    "Ordonnance d’un aîné : dès combien de lignes quotidiennes est-elle « polymédiquée » ?",
+    ["5"],
+    ["Risque iatrogène", "Révision annuelle"],
+    "Nombre",
+    "Chaque médicament ajouté accroît le risque de chute.",
+    ("Collège national des enseignants de gériatrie (CNEG) · Référentiel de gériatrie, item 130", "https://www.sfgg.org"), saisie=unique("+5", "2", "12", "20")))
+C(Carte("v71-130-32", "130-10", "scores", "Trop, ou pas assez", "unique", 2,
+    "Quel outil liste les prescriptions à arrêter et celles à commencer après 65 ans ?",
+    ["Critères STOPP/START"],
+    ["Deux volets", "Par appareil"],
+    "Outil",
+    "La troisième version date de 2023.",
+    ("Collège national des enseignants de gériatrie (CNEG) · Référentiel de gériatrie, item 130", "https://www.sfgg.org"), saisie=unique("+Critères STOPP/START", "Critères de Rome", "Critères de Light", "Critères de Beers seuls")))
